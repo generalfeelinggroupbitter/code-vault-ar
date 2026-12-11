@@ -138,5 +138,19 @@
  ],
  "sources": [],
  "note": "eBay per card, offset 0. Only rows with #076 in the title; rows with no card number (many 2026 rows at $130-400) left out. PSA 10 $1,199 (2026-04-04) and $1,100 are above the $800 before; not checked on lot page.",
- "asOf": "2026-12-07"
+ "asOf": "2026-12-07",
+ "story": [
+  [
+   "Artist",
+   "The Special Full Art Rayquaza V, #076/067, is Ryuta Fuse's work."
+  ],
+  [
+   "Set",
+   "Blue Sky Stream left out Psychic, Darkness and Metal types entirely."
+  ],
+  [
+   "English",
+   "Its cards were localised in Evolving Skies, a set that put Rayquaza front and centre."
+  ]
+ ]
 }

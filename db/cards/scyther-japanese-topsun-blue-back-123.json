@@ -208,5 +208,19 @@
    "PSA 1",
    1
   ]
+ ],
+ "story": [
+  [
+   "Card",
+   "Scyther #123 has a split red/green background. Topsun usually used a split for Pokémon found in both games, but Scyther got one even though it was only available in one version."
+  ],
+  [
+   "Version",
+   "Blue back, from the first print run."
+  ],
+  [
+   "Set",
+   "Topsun printed this in 1997 as part of its candy line."
+  ]
  ]
 }

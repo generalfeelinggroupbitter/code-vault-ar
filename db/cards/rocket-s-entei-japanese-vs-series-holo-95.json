@@ -39,5 +39,19 @@
    "usd": 224.99,
    "v": "eBay (fixed price)"
   }
+ ],
+ "story": [
+  [
+   "Artist",
+   "A Hironobu Yoshida illustration, holo 095/141 in Pokémon VS."
+  ],
+  [
+   "Set",
+   "Pokémon VS arrived July 19, 2001 as a Japan-only set with no English counterpart."
+  ],
+  [
+   "Collector note",
+   "VS was the first Japanese set with secret cards; the secret is Rocket's Tyranitar, numbered 142/141."
+  ]
  ]
 }

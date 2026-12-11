@@ -1,1 +1,47 @@
-{"id": "wo-chien-ex-paldea-evolved-special-illustration-rare-257", "name": "2023 Pokémon Paldea Evolved Wo-Chien ex #257 Special Illustration Rare", "game": "pokemon", "match": ["WO-CHIEN", "PALDEA EVOLVED", "257"], "not": [], "lang": "en", "nonHolo": false, "why": "other-grades", "certs": {}, "sales": [{"d": "2025-04-09", "g": "CGC 10", "usd": 134.0, "v": "Heritage"}], "searched": ["Heritage", "eBay", "Alt", "Fanatics", "Goldin"], "sources": [], "note": "Heritage set search: CGC 10 $134 (2024-04-09 listed Apr 9 2025). Only sale seen so far. Set-level Fanatics (?title=paldea evolved, page 1 only, Dec 2026 rows), Goldin, Heritage and Alt searches done 2026-12-07; per-card Fanatics/Alt/Goldin not done. PSA 9/8 per-card eBay not done.", "asOf": "2026-12-07"}
+{
+ "id": "wo-chien-ex-paldea-evolved-special-illustration-rare-257",
+ "name": "2023 Pokémon Paldea Evolved Wo-Chien ex #257 Special Illustration Rare",
+ "game": "pokemon",
+ "match": [
+  "WO-CHIEN",
+  "PALDEA EVOLVED",
+  "257"
+ ],
+ "not": [],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "other-grades",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2025-04-09",
+   "g": "CGC 10",
+   "usd": 134.0,
+   "v": "Heritage"
+  }
+ ],
+ "searched": [
+  "Heritage",
+  "eBay",
+  "Alt",
+  "Fanatics",
+  "Goldin"
+ ],
+ "sources": [],
+ "note": "Heritage set search: CGC 10 $134 (2024-04-09 listed Apr 9 2025). Only sale seen so far. Set-level Fanatics (?title=paldea evolved, page 1 only, Dec 2026 rows), Goldin, Heritage and Alt searches done 2026-12-07; per-card Fanatics/Alt/Goldin not done. PSA 9/8 per-card eBay not done.",
+ "asOf": "2026-12-07",
+ "story": [
+  [
+   "Artist",
+   "Illustrated by takuyoa; the regular and Full Art prints are by 5ban Graphics."
+  ],
+  [
+   "Origin",
+   "First released in Japan's Snow Hazard as 092/071, rarity SAR."
+  ],
+  [
+   "Set",
+   "One of 15 special illustration rares in Paldea Evolved (June 9, 2023)."
+  ]
+ ]
+}

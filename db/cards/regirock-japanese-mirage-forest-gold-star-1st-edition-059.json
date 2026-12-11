@@ -56,5 +56,23 @@
    "usd": 3000,
    "v": "eBay (fixed price)"
   }
+ ],
+ "story": [
+  [
+   "Origin",
+   "Regirock ☆ is 059/086 in Mirage Forest (June 30, 2005), which became EX Legend Maker in English."
+  ],
+  [
+   "Version",
+   "This is the 1st Edition copy. Mirage Forest was printed in both 1st Edition and Unlimited, and Japanese 1st Editions carry their own 'Edition 1' symbol."
+  ],
+  [
+   "Card quirk",
+   "Final Blast jumps from 30 to 100 damage if Regirock ☆ is your last Pokémon standing and your opponent has one Prize left."
+  ],
+  [
+   "Artist",
+   "Masakazu Fukuda drew it, as he did all Gold Stars."
+  ]
  ]
 }

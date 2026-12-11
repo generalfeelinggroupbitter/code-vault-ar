@@ -38,5 +38,23 @@
    "usd": 4000,
    "v": "eBay (fixed price)"
   }
+ ],
+ "story": [
+  [
+   "Version",
+   "This is the Unlimited Metagross ☆, without the 'Edition 1' symbol found on the 1st Edition run."
+  ],
+  [
+   "Card quirk",
+   "Critical Collection lets it pull Metal Energy back from the discard pile, one for each Prize your opponent has taken."
+  ],
+  [
+   "Artist",
+   "Masakazu Fukuda illustrated it. Japanese numbering lists it as 075/086, ShinyRare Holo."
+  ],
+  [
+   "Set",
+   "Holon Research Tower was the sixth main PCG-era expansion, and its Delta Species cards carry a double-helix art border."
+  ]
  ]
 }

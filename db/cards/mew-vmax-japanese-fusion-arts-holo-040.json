@@ -54,5 +54,19 @@
  ],
  "sources": [],
  "note": "Set sweep 2026-12-07: eBay per card for the chase cards, Fanatics/Heritage/Goldin at set level; Alt not productive. Gengar VMAX alt art 020/019 is a High Class Deck card, not Fusion Arts.",
- "asOf": "2026-12-07"
+ "asOf": "2026-12-07",
+ "story": [
+  [
+   "Artist",
+   "The regular RRR Mew VMAX, #040/100, uses 5ban Graphics art."
+  ],
+  [
+   "Card",
+   "Its Cross Fusion Strike attack borrows an attack from a benched Fusion Strike Pokémon."
+  ],
+  [
+   "English",
+   "Became Fusion Strike 114/264 in English."
+  ]
+ ]
 }

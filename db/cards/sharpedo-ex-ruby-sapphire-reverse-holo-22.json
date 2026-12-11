@@ -33,5 +33,19 @@
    "v": "eBay (fixed price)"
   }
  ],
- "asOf": "2026-12-05"
+ "asOf": "2026-12-05",
+ "story": [
+  [
+   "Artist",
+   "Hajime Kusajima illustrated this Rare, 22/109."
+  ],
+  [
+   "Quirk",
+   "Italian and German prints say its Rough Skin does 1 damage counter, but they're ruled to mean 2, like this card."
+  ],
+  [
+   "Set",
+   "EX Ruby & Sapphire grew from 55 Japanese cards to 109 in English."
+  ]
+ ]
 }

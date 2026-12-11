@@ -167,5 +167,19 @@
    "BGS 8.5",
    3
   ]
+ ],
+ "story": [
+  [
+   "Label",
+   "#304 is Sceptile's DPBP#, not a set number: Japanese DP cards had no collector numbers."
+  ],
+  [
+   "Artist",
+   "Drawn by Masakazu Fukuda; its Leaf Blade attack is a move Sceptile learns in the games."
+  ],
+  [
+   "Set",
+   "Dawn Dash and Moonlit Pursuit were released together on October 26, 2007."
+  ]
  ]
 }

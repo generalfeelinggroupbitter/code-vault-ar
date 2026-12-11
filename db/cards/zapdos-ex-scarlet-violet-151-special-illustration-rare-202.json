@@ -146,5 +146,19 @@
  ],
  "asOf": "2026-12-06",
  "why": "set-sweep",
- "note": "eBay research 'pokemon 151 special illustration rare zapdos 202 psa 10' offset 0, single rows only (grouped rows skipped); titles truncated, PSA 10 taken from the search keywords and PSA-label titles. Highest $280, no >2x outlier."
+ "note": "eBay research 'pokemon 151 special illustration rare zapdos 202 psa 10' offset 0, single rows only (grouped rows skipped); titles truncated, PSA 10 taken from the search keywords and PSA-label titles. Highest $280, no >2x outlier.",
+ "story": [
+  [
+   "Artist",
+   "Illustrated by Shiburingaru; Japan's Pokémon Card 151 numbered it 204/165, rarity SAR."
+  ],
+  [
+   "Rarity",
+   "One of only seven special illustration rares in Scarlet & Violet 151."
+  ],
+  [
+   "Set",
+   "151 (September 22, 2023) covers only the original 151 Pokémon, in Pokédex order."
+  ]
+ ]
 }

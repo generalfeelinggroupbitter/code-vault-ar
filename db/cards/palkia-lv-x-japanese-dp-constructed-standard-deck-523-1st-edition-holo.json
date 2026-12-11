@@ -367,5 +367,23 @@
  "searched": [
   "Alt"
  ],
- "asOf": "2026-12-08"
+ "asOf": "2026-12-08",
+ "story": [
+  [
+   "Origin",
+   "This Palkia LV.X came in the Japanese-exclusive Palkia LV.X Constructed Standard Deck, released July 5, 2007 alongside Shining Darkness."
+  ],
+  [
+   "Label",
+   "The '#523' is not a set number: it is Palkia's DPBP# (Diamond & Pearl Battle Pokédex number), printed at the bottom of the card."
+  ],
+  [
+   "Artist",
+   "The deck version is the Japanese counterpart of the English DP18 promo, with different Ryo Ueda artwork from the booster card."
+  ],
+  [
+   "Product",
+   "Besides its cards, the deck shipped with a rulebook, damage and status counters and a pink Palkia coin."
+  ]
+ ]
 }

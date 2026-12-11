@@ -375,5 +375,19 @@
    "PSA 1",
    8
   ]
+ ],
+ "story": [
+  [
+   "Artist",
+   "Kazuo Yazawa illustrated this Rare Holo, number 9 of 95."
+  ],
+  [
+   "Event",
+   "Four copies anchored Magma Spirit, which won the first-ever Pokémon TCG World Championships in 2004."
+  ],
+  [
+   "Card",
+   "Like its rival Kyogre, it needs four or more Team Magma Pokémon in play before it can attack."
+  ]
  ]
 }
