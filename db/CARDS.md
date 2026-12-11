@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 242065 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 242050 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -43178,19 +43178,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-12-06 at $44
 
 ## 2007 Pokémon Diamond & Pearl Mysterious Treasures Garchomp Lv.66 Holo #9
-`garchomp-mysterious-treasures-9-holo` · checked 2026-12-07 · -
+`garchomp-mysterious-treasures-9-holo` · checked 2026-12-11 · https://alt.xyz/itm/c9fe9cc9-e1a1-415f-ba19-ad38481ad56c/sold
 > ⚠️ PSA 8 sale of $54 on 2026-09-20 is far from the usual $304 (left out of the price)
 > ⚠️ PSA 8 sale of $54 on 2026-09-20 is far from the usual $304 (left out of the price)
 
-- **PSA 9**: 37 sales, newest 2026-12-06 at $399
-- **PSA 8**: 27 sales, newest 2026-11-05 at $310
+- **PSA 9**: 16 sales, newest 2026-12-06 at $399
+- **PSA 8**: 16 sales, newest 2026-12-08 at $400
 - **PSA 7**: 8 sales, newest 2026-11-05 at $70
-- **PSA 6**: 1 sale, newest 2026-09-29 at $67
+- **PSA 6**: 2 sales, newest 2026-09-29 at $67
+- **PSA 5**: 2 sales, newest 2026-09-24 at $30
+- **PSA 1**: 1 sale, newest 2026-07-13 at $120
 - **CGC 10**: 2 sales, newest 2026-12-06 at $1,230
 - **CGC 9.5**: 2 sales, newest 2026-08-02 at $110
-- **CGC 9**: 7 sales, newest 2026-10-26 at $347
-- **CGC 8.5**: 7 sales, newest 2026-11-16 at $77
+- **CGC 9**: 9 sales, newest 2026-10-26 at $347
+- **CGC 8.5**: 8 sales, newest 2026-11-16 at $77
 - **CGC 8**: 3 sales, newest 2026-11-22 at $86
+- **CGC 7**: 1 sale, newest 2026-10-25 at $52
+- **CGC 6.5**: 2 sales, newest 2026-09-13 at $29
+- **CGC 7.5**: 2 sales, newest 2026-10-02 at $39
 
 ## 2007 Pokémon Diamond & Pearl Mysterious Treasures Meganium #13 Holo
 `meganium-mysterious-treasures-holo-13` · checked 2026-12-08 · -
@@ -45905,11 +45910,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 2 sales, newest 2026-04-25 at $3
 
 ## 2008 Pokémon Diamond & Pearl Majestic Dawn Darkrai #3 Holo
-`darkrai-majestic-dawn-holo-3` · checked 2026-12-08 · -
+`darkrai-majestic-dawn-holo-3` · checked 2026-12-11 · https://alt.xyz/itm/b1c69881-c629-451d-8990-7fbd3f2a6676/sold
 
 - **PSA 10**: 1 sale, newest 2026-04-12 at $6,000
 - **PSA 9**: 2 sales, newest 2026-08-18 at $595
 - **PSA 8**: 10 sales, newest 2026-10-05 at $383
+- **PSA 7**: 3 sales, newest 2026-09-30 at $60
+- **PSA 6**: 1 sale, newest 2026-10-16 at $62
+- **PSA 4**: 1 sale, newest 2026-10-12 at $52
 - **CGC 10**: 1 sale, newest 2026-04-19 at $540
 - **CGC 9**: 6 sales, newest 2026-10-08 at $900
 - **CGC 8.5**: 4 sales, newest 2026-12-06 at $67
