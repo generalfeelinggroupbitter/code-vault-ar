@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 240651 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 240692 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -21119,10 +21119,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8**: 1 sale, newest 2026-10-28 at $385
 
 ## 2001 Pokémon Japanese Web Series 1st Edition Zapdos #46 Holo
-`zapdos-japanese-web-1st-edition-holo-46` · checked 2026-12-05 · -
+`zapdos-japanese-web-1st-edition-holo-46` · checked 2026-12-11 · https://alt.xyz/itm/43d9136c-316d-4a50-9b48-209c4c019be6/sold
 
-- **PSA 10**: 7 sales, newest 2026-11-28 at $1,800
-- **PSA 7**: 1 sale, newest 2026-11-23 at $264
+- **PSA 10**: 17 sales, newest 2026-12-09 at $1,436
+- **PSA 9**: 7 sales, newest 2026-10-15 at $840
+- **PSA 7**: 1 sale, newest 2026-11-22 at $264
+- **CGC 10**: 1 sale, newest 2026-04-16 at $1,000
+- **CGC 7**: 1 sale, newest 2026-03-23 at $150
+- **BGS 10**: 2 sales, newest 2026-10-16 at $2,494
+- **BGS 9**: 1 sale, newest 2026-12-06 at $399
+- **CGC Pristine 10**: 1 sale, newest 2026-05-17 at $1,096
 
 ## 2001 Pokémon Japanese Web Series Articuno #45 Holo
 `articuno-japanese-web-holo-45` · checked 2026-12-09 · https://alt.xyz/itm/7e60d327-38af-4e28-b971-dbe7a17ada90/sold
@@ -21191,11 +21197,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8**: 1 sale, newest 2026-10-28 at $385
 
 ## 2001 Pokémon Japanese Web Series Zapdos #46 Holo
-`zapdos-japanese-web-holo-46` · checked 2026-12-05 · -
+`zapdos-japanese-web-holo-46` · checked 2026-12-11 · https://alt.xyz/itm/75cca9f0-f92a-48f7-a7e6-9de7cdb22ea7/sold
 
-- **PSA 10**: 7 sales, newest 2026-11-24 at $1,609
-- **PSA 9**: 2 sales, newest 2026-10-14 at $900
-- **PSA 8**: 1 sale, newest 2026-11-27 at $405
+- **PSA 10**: 18 sales, newest 2026-12-06 at $1,750
+- **PSA 9**: 5 sales, newest 2026-12-03 at $493
+- **PSA 8**: 2 sales, newest 2026-11-27 at $405
+- **CGC 9**: 1 sale, newest 2026-02-22 at $275
+- **BGS 9**: 1 sale, newest 2026-01-04 at $179
+- **CGC Pristine 10**: 1 sale, newest 2026-03-08 at $791
 
 ## 2001 Pokémon Neo Discovery 1st Edition Espeon #1/75 Holo
 `espeon-neo-discovery-1st-edition-holo-1` · checked 2026-12-09 · Fanatics, Goldin, https://alt.xyz/itm/5ce929a4-f2b1-4375-819c-02f16440a721/sold

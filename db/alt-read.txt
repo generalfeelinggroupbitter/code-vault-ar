@@ -5347,3 +5347,5 @@ zapdos-japanese-the-town-on-no-map-1st-edition-holo-38 | ONEREAD-DONE | 2026-12-
 zapdos-japanese-the-town-on-no-map-holo-38 | ONEREAD-DONE | 2026-12-11 | replaced 7 sales of the last 12 months with 23 from Alt; pop 22 grades
 zapdos-japanese-topsun-blue-back-145 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 16 from Alt; pop 25 grades
 zapdos-japanese-vending-series-2-145 | ONEREAD-DONE | 2026-12-11 | replaced 9 sales of the last 12 months with 73 from Alt; pop 35 grades
+zapdos-japanese-web-1st-edition-holo-46 | ONEREAD-DONE | 2026-12-11 | replaced 7 sales of the last 12 months with 30 from Alt; pop 20 grades
+zapdos-japanese-web-holo-46 | ONEREAD-DONE | 2026-12-11 | replaced 8 sales of the last 12 months with 26 from Alt; pop 15 grades
