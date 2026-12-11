@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 235239 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 235351 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -21245,11 +21245,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2026-07-04 at $837
 
 ## 2001 Pokémon Neo Discovery 1st Edition Unown A #14/75 Holo
-`unown-a-neo-discovery-1st-edition-holo-14` · checked 2026-12-04 · Fanatics, Goldin
+`unown-a-neo-discovery-1st-edition-holo-14` · checked 2026-12-11 · Fanatics, Goldin, https://alt.xyz/itm/a5f3519f-3625-41cc-8b06-f312c37af7ef/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-16 at $1,830
-- **PSA 9**: 1 sale, newest 2024-04-05 at $49
-- **CGC 9.5**: 1 sale, newest 2026-11-09 at $504
+- **PSA 10**: 16 sales, newest 2026-12-03 at $4,038
+- **PSA 9**: 17 sales, newest 2026-10-25 at $430
+- **PSA 8**: 15 sales, newest 2026-12-08 at $120
+- **PSA 7**: 5 sales, newest 2026-12-10 at $157
+- **PSA 6**: 4 sales, newest 2026-12-08 at $37
+- **PSA 5**: 1 sale, newest 2026-10-11 at $22
+- **PSA 4**: 1 sale, newest 2026-06-19 at $60
+- **CGC 10**: 11 sales, newest 2026-12-06 at $396
+- **CGC 9**: 4 sales, newest 2026-11-18 at $180
+- **CGC 8.5**: 5 sales, newest 2026-10-30 at $152
+- **CGC 8**: 2 sales, newest 2026-09-21 at $45
+- **CGC 7**: 1 sale, newest 2025-12-26 at $40
+- **BGS 9**: 1 sale, newest 2026-07-03 at $150
+- **BGS 8.5**: 2 sales, newest 2026-11-08 at $150
+- **CGC 6.5**: 1 sale, newest 2026-01-27 at $32
+- **CGC Pristine 10**: 1 sale, newest 2026-11-19 at $1,870
 
 ## 2001 Pokémon Neo Discovery 1st Edition Ursaring #15/75 Holo
 `ursaring-neo-discovery-1st-edition-holo-15` · checked 2026-12-09 · Fanatics, Goldin, https://alt.xyz/itm/3241e2a7-ddae-4be0-ac9a-6da6e5f3f246/sold
@@ -37524,9 +37537,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 4 sales, newest 2026-12-08 at $3,700
 
 ## 2005 Pokémon EX Unseen Forces Unown L #L/28 Holo
-`unown-l-ex-unseen-forces-holo-l28` · checked 2026-12-05 · eBay, Goldin, Heritage
+`unown-l-ex-unseen-forces-holo-l28` · checked 2026-12-11 · eBay, Goldin, Heritage, https://alt.xyz/itm/6c2ff1b1-bb37-43fb-87e5-8ceeddca1339/sold
 
-- **PSA 10**: 1 sale, newest 2025-11-25 at $221
+- **PSA 10**: 3 sales, newest 2026-10-29 at $3,720
+- **PSA 9**: 7 sales, newest 2026-12-05 at $186
+- **PSA 8**: 6 sales, newest 2026-11-08 at $63
+- **PSA 7**: 1 sale, newest 2025-12-28 at $25
+- **CGC 10**: 4 sales, newest 2026-06-05 at $142
+- **CGC 9**: 2 sales, newest 2026-10-17 at $70
+- **CGC 8**: 1 sale, newest 2026-03-28 at $11
+- **CGC 5.5**: 1 sale, newest 2026-08-09 at $12
+- **CGC 6**: 1 sale, newest 2026-05-17 at $15
+- **CGC Pristine 10**: 2 sales, newest 2026-03-10 at $250
+- **PSA 8.5**: 1 sale, newest 2026-05-11 at $49
 
 ## 2005 Pokémon EX Unseen Forces Ursaring #18 Holo
 `ursaring-ex-unseen-forces-holo-18` · checked 2026-12-06 · Fanatics, Goldin, Heritage, eBay

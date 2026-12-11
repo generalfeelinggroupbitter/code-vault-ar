@@ -5249,3 +5249,5 @@ umbreon-skyridge-reverse-holo-32 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales 
 umbreon-v-japanese-eevee-heroes-alt-art-085 | ONEREAD-DONE | 2026-12-11 | replaced 21 sales of the last 12 months with 81 from Alt; pop 23 grades
 umbreon-vmax-japanese-eevee-heroes-holo-048 | ONEREAD-DONE | 2026-12-11 | replaced 9 sales of the last 12 months with 142 from Alt; pop 30 grades
 unown-a-japanese-neo-discovery-holo-201 | ONEREAD-DONE | 2026-12-11 | replaced 9 sales of the last 12 months with 42 from Alt; pop 13 grades
+unown-a-neo-discovery-1st-edition-holo-14 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 86 from Alt; pop 30 grades
+unown-l-ex-unseen-forces-holo-l28 | ONEREAD-DONE | 2026-12-11 | replaced 0 sales of the last 12 months with 28 from Alt; pop 20 grades
