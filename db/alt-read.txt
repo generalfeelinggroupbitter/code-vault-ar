@@ -5239,3 +5239,5 @@ umbreon-japanese-diamond-pearl-moonlit-pursuit-holo-164 | ONEREAD-DONE | 2026-12
 umbreon-japanese-neo-discovery-holo-197 | ONEREAD-DONE | 2026-12-11 | replaced 33 sales of the last 12 months with 294 from Alt; pop 46 grades
 umbreon-japanese-split-earth-1st-edition-71 | ONEREAD-DONE | 2026-12-11 | replaced 9 sales of the last 12 months with 43 from Alt; pop 26 grades
 umbreon-japanese-split-earth-1st-edition-holo-72 | ONEREAD-DONE | 2026-12-11 | replaced 64 sales of the last 12 months with 88 from Alt; pop 35 grades
+umbreon-japanese-split-earth-holo-72 | ONEREAD-DONE | 2026-12-11 | replaced 28 sales of the last 12 months with 55 from Alt; pop 30 grades
+umbreon-japanese-the-town-on-no-map-1st-edition-67 | ONEREAD-DONE | 2026-12-11 | replaced 13 sales of the last 12 months with 50 from Alt; pop 28 grades

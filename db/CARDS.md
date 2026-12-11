@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 234428 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 234492 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20326,9 +20326,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-09-23 at $1,825
 
 ## 2001 Pokémon Japanese The Town on No Map Umbreon #067 1st Edition
-`umbreon-japanese-the-town-on-no-map-1st-edition-67` · checked 2026-12-04 · eBay (3-year)
+`umbreon-japanese-the-town-on-no-map-1st-edition-67` · checked 2026-12-11 · eBay (3-year), https://alt.xyz/itm/2692e63e-702f-413b-a6f1-b877cadb3fd6/sold
 
-- **PSA 10**: 13 sales, newest 2026-11-28 at $1,625
+- **PSA 10**: 15 sales, newest 2026-12-09 at $1,894
+- **PSA 9**: 11 sales, newest 2026-12-06 at $480
+- **PSA 8**: 4 sales, newest 2026-08-15 at $500
+- **PSA 7**: 6 sales, newest 2026-11-28 at $234
+- **PSA 6**: 2 sales, newest 2026-07-26 at $216
+- **PSA 5**: 1 sale, newest 2026-08-25 at $238
+- **PSA 4**: 1 sale, newest 2026-08-18 at $203
+- **PSA 1**: 2 sales, newest 2026-11-12 at $214
+- **CGC 10**: 1 sale, newest 2026-01-18 at $309
+- **CGC 9**: 3 sales, newest 2026-09-13 at $281
+- **CGC 8**: 2 sales, newest 2026-08-27 at $279
+- **BGS 9.5**: 1 sale, newest 2026-01-18 at $267
+- **CGC 5**: 1 sale, newest 2026-10-18 at $110
 
 ## 2001 Pokémon Japanese The Town on No Map Umbreon #068 Holo (Unlimited)
 `umbreon-japanese-the-town-on-no-map-holo-68` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
@@ -25634,15 +25646,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 3**: 1 sale, newest 2026-01-01 at $49
 
 ## 2002 Pokémon Japanese Split Earth Umbreon #072 Holo (Unlimited)
-`umbreon-japanese-split-earth-holo-72` · checked 2026-12-04 · Fanatics Collect, Goldin, eBay (3-year), Alt
+`umbreon-japanese-split-earth-holo-72` · checked 2026-12-11 · Fanatics Collect, Goldin, eBay (3-year), Alt, https://alt.xyz/itm/1a468ffb-99ce-44b9-b527-2986009d4467/sold
 
-- **PSA 10**: 16 sales, newest 2026-11-26 at $13,860
-- **PSA 9**: 10 sales, newest 2026-11-30 at $3,600
-- **PSA 8**: 1 sale, newest 2026-09-16 at $2,400
-- **PSA 7**: 3 sales, newest 2026-11-23 at $2,000
-- **CGC 9.5**: 1 sale, newest 2026-01-15 at $2,900
-- **CGC 5.5**: 1 sale, newest 2026-11-16 at $930
-- **TAG 10**: 2 sales, newest 2026-12-03 at $12,600
+- **PSA 10**: 18 sales, newest 2026-12-08 at $12,600
+- **PSA 9**: 18 sales, newest 2026-11-29 at $3,600
+- **PSA 8**: 3 sales, newest 2026-11-08 at $2,310
+- **PSA 7**: 5 sales, newest 2026-11-23 at $2,000
+- **PSA 6**: 2 sales, newest 2026-07-03 at $1,615
+- **PSA 5**: 1 sale, newest 2026-10-11 at $1,590
+- **PSA 4**: 1 sale, newest 2026-04-01 at $700
+- **PSA 1**: 4 sales, newest 2026-09-05 at $860
+- **CGC 8**: 1 sale, newest 2025-12-11 at $835
+- **BGS 9.5**: 2 sales, newest 2026-11-25 at $5,400
+- **BGS 9**: 1 sale, newest 2026-10-05 at $3,900
+- **BGS 8.5**: 2 sales, newest 2026-12-04 at $2,275
+- **BGS 8**: 1 sale, newest 2025-12-14 at $870
+- **CGC 5.5**: 1 sale, newest 2026-11-15 at $930
+- **TAG 10**: 1 sale, newest 2026-12-03 at $12,600
 
 ## 2002 Pokémon Japanese Split Earth Umbreon #072 Holo 1st Edition
 `umbreon-japanese-split-earth-1st-edition-holo-72` · checked 2026-12-11 · Fanatics Collect, Goldin, eBay (3-year), Alt, https://alt.xyz/itm/af38d42d-b26e-467a-b466-f8b868c14bcb/sold
