@@ -1,5 +1,6 @@
 <!doctype html><html><head><meta charset=utf8><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover, maximum-scale=1"><style>:root{color-scheme:light;box-sizing:border-box;background:var(--stage,#fff)}html{scroll-padding-top:env(safe-area-inset-top,0px);height:100%;overflow:hidden}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}.info.v2 .v2tabs button.haslive::after, .cvd.v2 .v2tabs button.haslive::after { content: ""; display: inline-block; width: 6px; height: 6px; margin-left: 5px; border-radius: 50%; background: #e80012; vertical-align: middle; animation: blink 1.4s infinite; }
 @keyframes blink { 50% { opacity: .25; } }
+.gremember{display:flex;align-items:center;justify-content:center;gap:8px;margin:14px 0 0;font-size:14px;font-weight:600;line-height:1.3;color:#555}.gremember input{width:18px;height:18px;accent-color:#e80012;margin:0}
 </style><script>addEventListener("scroll", function () { if (scrollY) scrollTo(0, 0); }, { passive: true });</script>
 
 <title>code</title>
@@ -3762,7 +3763,9 @@ function showGate(mode) {
   const providers = '<button class="gbtn alt" id="gGoogle" type="button">' + GOOGLE + verb + " with Google</button>";
   if (gateMode === "login") {
     const face = canFace && store.get(KEY, "");   // 10 Dec 17:00 (owner): Face ID always on the log-in page; set up once after logging in with Google
-    body.innerHTML = tabs + "<h2>The vault's locked.</h2><p>You're the code.</p>" + (canFace ? '<button class="gbtn" id="gFace" type="button">' + FACE + "Log in with Face ID</button>" + '<div class="gor">or</div>' : "") + providers;
+    body.innerHTML = tabs + "<h2>The vault's locked.</h2><p>You're the code.</p>" + (canFace ? '<button class="gbtn" id="gFace" type="button">' + FACE + "Log in with Face ID</button>" + '<div class="gor">or</div>' : "") + providers +
+      '<label class="gremember"><input type="checkbox" id="gRemember"' + (localStorage.getItem("cv.remember") === "0" ? "" : " checked") + '> Remember me on this phone</label>';
+    $("gRemember").addEventListener("change", (e) => { try { localStorage.setItem("cv.remember", e.target.checked ? "1" : "0"); } catch (er) {} });   // 11 Dec (owner): "add a remember me"
     if (canFace) $("gFace").addEventListener("click", async () => { err("");
       if (!face) { err("Face ID isn't set up on this phone yet. Log in with Google once, then turn it on in Settings › Face ID log-in."); return; }
       try { await faceLogIn(); } catch (e) { err(faceError(e)); } });
@@ -3928,7 +3931,7 @@ let unlocked = false; try { unlocked = sessionStorage.getItem("cv.unlocked") ===
 window.__cvGate = { showGate, done, onboard, startTour: () => startTour(true), confirmFresh, logOut: sbLogOut, canFace, faceOn: () => !!store.get(KEY, ""), turnOnFace: () => turnOnFace(store.get(ME, {}).code || "me"), faceOff: () => { try { localStorage.removeItem(KEY); } catch (e) {} } };
 if (!VISIT) (async () => {
   if (await finishOAuth()) return;
-  if (!unlocked && store.get(AUTH, null)) { const a = await sbRefresh(); const me = store.get(ME, {}); if (a && me.code && me.onboarded) { unlock(); return; } }   // still signed in with Google: straight into your vault
+  if (!unlocked && store.get(AUTH, null) && localStorage.getItem("cv.remember") !== "0") { const a = await sbRefresh(); const me = store.get(ME, {}); if (a && me.code && me.onboarded) { unlock(); return; } }   // still signed in with Google: straight into your vault
   if (!unlocked) showGate(); else if (!store.get(ME, {}).onboarded && store.get(ME, {}).provider) onboard();
 })();
 })();
