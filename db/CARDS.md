@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 260352 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 260638 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -3753,9 +3753,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 1 sale, newest 2026-04-20 at $370
 
 ## 1997 Pokémon Japanese Fossil Golem #76
-`golem-japanese-fossil-76` · checked 2026-12-04 · Fanatics Collect
+`golem-japanese-fossil-76` · checked 2026-12-12 · Fanatics Collect, https://alt.xyz/itm/8357a1d9-07e5-4605-85c1-ba32be8e5a1e/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-10 at $50
+- **PSA 10**: 7 sales, newest 2026-12-06 at $156
+- **PSA 9**: 15 sales, newest 2026-12-08 at $20
+- **PSA 8**: 2 sales, newest 2026-08-25 at $25
+- **PSA 7**: 3 sales, newest 2026-09-21 at $22
+- **BGS 9.5**: 2 sales, newest 2026-10-18 at $22
+- **BGS 8**: 1 sale, newest 2026-10-19 at $14
 
 ## 1997 Pokémon Japanese Fossil Graveler #75
 `graveler-japanese-fossil-75` · checked 2026-12-09 · Goldin, Fanatics Collect, https://alt.xyz/itm/46270f3f-a599-4b09-9811-d802240fa435/sold
@@ -10970,19 +10975,42 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 7**: 1 sale, newest 2026-09-20 at $10
 
 ## 1999 Pokémon Fossil Unlimited Articuno #2/62 Holo
-`articuno-fossil-unlimited-holo-2` · checked 2026-12-04 · Alt, Fanatics, eBay (3-year)
+`articuno-fossil-unlimited-holo-2` · checked 2026-12-12 · Alt, Fanatics, eBay (3-year), https://alt.xyz/itm/2cb8764e-b057-4216-ad40-63f1c57311c5/sold
 > ⚠️ PSA 6 sale of $203 on 2026-02-04 is far from the usual $35 (left out of the price)
 
-- **PSA 10**: 2 sales, newest 2026-09-23 at $4,500
-- **PSA 9**: 12 sales, newest 2026-11-21 at $315
-- **PSA 8**: 21 sales, newest 2026-11-30 at $106
-- **PSA 7**: 24 sales, newest 2026-12-01 at $75
-- **PSA 6**: 9 sales, newest 2026-07-19 at $44
-- **PSA 5**: 10 sales, newest 2026-11-16 at $59
-- **PSA 4**: 6 sales, newest 2026-11-11 at $28
-- **PSA 3**: 1 sale, newest 2026-02-14 at $29
-- **PSA 2**: 2 sales, newest 2026-06-24 at $40
-- **PSA 1**: 2 sales, newest 2026-06-04 at $70
+- **PSA 10**: 15 sales, newest 2026-12-09 at $8,000
+- **PSA 9**: 20 sales, newest 2026-11-20 at $315
+- **PSA 8**: 22 sales, newest 2026-12-09 at $86
+- **PSA 7**: 24 sales, newest 2026-12-04 at $87
+- **PSA 6**: 21 sales, newest 2026-12-09 at $70
+- **PSA 5**: 19 sales, newest 2026-12-06 at $50
+- **PSA 4**: 19 sales, newest 2026-12-05 at $21
+- **PSA 3**: 10 sales, newest 2026-11-02 at $26
+- **PSA 2**: 3 sales, newest 2026-07-01 at $21
+- **PSA 1**: 11 sales, newest 2026-11-03 at $54
+- **CGC 10**: 13 sales, newest 2026-11-02 at $426
+- **CGC 9.5**: 6 sales, newest 2026-07-30 at $150
+- **CGC 9**: 16 sales, newest 2026-11-23 at $164
+- **CGC 8.5**: 15 sales, newest 2026-12-06 at $91
+- **CGC 8**: 14 sales, newest 2026-12-09 at $81
+- **CGC 7**: 14 sales, newest 2026-12-04 at $45
+- **BGS 9.5**: 2 sales, newest 2026-11-16 at $638
+- **BGS 9**: 9 sales, newest 2026-09-29 at $270
+- **BGS 8.5**: 10 sales, newest 2026-08-02 at $51
+- **BGS 8**: 5 sales, newest 2026-10-19 at $105
+- **BGS 6**: 2 sales, newest 2026-02-18 at $30
+- **BGS 7**: 3 sales, newest 2026-12-03 at $80
+- **BGS 7.5**: 3 sales, newest 2026-11-08 at $46
+- **CGC 3**: 1 sale, newest 2026-02-27 at $12
+- **CGC 4.5**: 4 sales, newest 2026-11-26 at $31
+- **CGC 5**: 7 sales, newest 2026-10-25 at $17
+- **CGC 5.5**: 7 sales, newest 2026-10-25 at $31
+- **CGC 6**: 6 sales, newest 2026-09-27 at $37
+- **CGC 6.5**: 16 sales, newest 2026-11-15 at $30
+- **CGC 7.5**: 16 sales, newest 2026-11-29 at $61
+- **CGC Authentic**: 11 sales, newest 2026-11-15 at $47
+- **SGC 7**: 1 sale, newest 2026-10-29 at $27
+- **SGC 8**: 1 sale, newest 2025-12-21 at $55
 
 ## 1999 Pokémon Fossil Unlimited Dragonite #4/62 Holo
 `dragonite-fossil-unlimited-holo-4` · checked 2026-12-09 · Alt, Fanatics, https://alt.xyz/itm/352c9b37-540f-43e4-8c74-0cb00a315b57/sold

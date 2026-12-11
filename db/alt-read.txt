@@ -5674,3 +5674,5 @@ venusaur-japanese-base-expansion-pack-1st-edition-holo-97 | ONEREAD-DONE | 2026-
 wartortle-ar-japanese-151-171 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 213 from Alt; pop 34 grades
 yokohama-pikachu-sm-promo-center-281 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 25 from Alt; pop 14 grades
 zekrom-brilliant-stars-tg05 | ONEREAD-DONE | 2026-12-12 | replaced 3 sales of the last 12 months with 152 from Alt; pop 35 grades
+articuno-fossil-unlimited-holo-2 | ONEREAD-DONE | 2026-12-12 | replaced 51 sales of the last 12 months with 307 from Alt; pop 53 grades
+golem-japanese-fossil-76 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 30 from Alt; pop 17 grades
