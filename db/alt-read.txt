@@ -5477,3 +5477,5 @@ charizard-japanese-vmax-climax-holo-017 | ONEREAD-DONE | 2026-12-11 | replaced 4
 charizard-v-brilliant-stars-154 | ONEREAD-DONE | 2026-12-11 | replaced 80 sales of the last 12 months with 204 from Alt; pop 43 grades
 charmander-ar-japanese-151-168 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 227 from Alt; pop 34 grades
 cherry-blossom-afro-pikachu-sm-promo-center-211 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 75 from Alt; pop 34 grades
+charizard-japanese-base-expansion-pack-1st-edition-71 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 70 from Alt; pop 28 grades
+charmeleon-stormfront-secret-rare-holo | ONEREAD-DONE | 2026-12-11 | replaced 104 sales of the last 12 months with 109 from Alt; pop 32 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 247876 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 247949 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19418,10 +19418,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 1 sale, newest 2025-07-06 at $304
 
 ## 2001 Pokémon Japanese Base Expansion Pack (PSA: Expedition) Charizard #071 1st Edition
-`charizard-japanese-base-expansion-pack-1st-edition-71` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
+`charizard-japanese-base-expansion-pack-1st-edition-71` · checked 2026-12-11 · Fanatics Collect, eBay (3-year), https://alt.xyz/itm/e49b386e-42f8-496d-88ff-ed93ae7a7ccc/sold
 
-- **PSA 10**: 1 sale, newest 2026-06-24 at $2,350
-- **CGC 9**: 1 sale, newest 2026-11-23 at $312
+- **PSA 10**: 14 sales, newest 2026-11-24 at $1,681
+- **PSA 9**: 15 sales, newest 2026-11-08 at $492
+- **PSA 8**: 11 sales, newest 2026-11-15 at $221
+- **PSA 7**: 3 sales, newest 2026-12-01 at $300
+- **PSA 6**: 7 sales, newest 2026-12-07 at $158
+- **PSA 5**: 4 sales, newest 2026-11-24 at $119
+- **PSA 4**: 2 sales, newest 2026-12-07 at $123
+- **PSA 3**: 1 sale, newest 2026-06-01 at $90
+- **PSA 2**: 2 sales, newest 2026-07-22 at $83
+- **PSA 1**: 1 sale, newest 2026-08-16 at $255
+- **CGC 10**: 1 sale, newest 2026-04-12 at $542
+- **CGC 9.5**: 1 sale, newest 2026-04-28 at $390
+- **CGC 9**: 4 sales, newest 2026-11-22 at $312
+- **CGC 8.5**: 2 sales, newest 2026-12-06 at $151
+- **CGC 7**: 1 sale, newest 2026-11-01 at $94
+- **CGC Authentic**: 1 sale, newest 2026-07-06 at $90
 
 ## 2001 Pokémon Japanese Base Expansion Pack (PSA: Expedition) Charizard #103 Holo 1st Edition
 `charizard-japanese-base-expansion-pack-1st-edition-holo-103` · checked 2026-12-11 · Fanatics Collect, eBay (3-year), https://alt.xyz/itm/6dde45fd-15d9-4ca0-87e7-e0ac56980201/sold
@@ -46465,21 +46479,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 3 sales, newest 2026-10-28 at $2,600
 
 ## 2008 Pokémon Diamond & Pearl Stormfront Charmeleon Secret Rare
-`charmeleon-stormfront-secret-rare-holo` · checked 2026-12-07 · -
+`charmeleon-stormfront-secret-rare-holo` · checked 2026-12-11 · https://alt.xyz/itm/19a2f39c-ba17-4d60-8497-e2f9f20df5c0/sold
 
-- **PSA 10**: 13 sales, newest 2026-11-26 at $24,484
-- **PSA 9**: 35 sales, newest 2026-11-17 at $543
-- **PSA 8**: 31 sales, newest 2026-11-30 at $250
-- **PSA 7**: 5 sales, newest 2026-11-30 at $120
-- **PSA 6**: 4 sales, newest 2026-10-13 at $100
+- **PSA 10**: 14 sales, newest 2026-11-26 at $24,484
+- **PSA 9**: 20 sales, newest 2026-12-09 at $513
+- **PSA 8**: 20 sales, newest 2026-11-30 at $250
+- **PSA 7**: 18 sales, newest 2026-11-30 at $120
+- **PSA 6**: 9 sales, newest 2026-10-13 at $100
 - PSA 5: *none found*
+- **PSA 4**: 2 sales, newest 2026-08-28 at $32
+- **PSA 1**: 1 sale, newest 2025-12-14 at $37
 - **CGC 9.5**: 2 sales, newest 2026-11-26 at $166
-- **CGC 9**: 5 sales, newest 2026-10-22 at $550
+- **CGC 9**: 6 sales, newest 2026-10-22 at $550
 - **CGC 8.5**: 12 sales, newest 2026-11-18 at $103
 - **CGC 8**: 3 sales, newest 2026-07-11 at $115
+- **CGC 7**: 1 sale, newest 2026-02-25 at $50
 - **BGS 9.5**: 3 sales, newest 2026-05-21 at $480
 - **BGS 9**: 1 sale, newest 2026-10-10 at $460
 - **BGS 8.5**: 3 sales, newest 2026-11-19 at $128
+- **CGC 5.5**: 1 sale, newest 2026-01-16 at $20
+- **CGC 7.5**: 3 sales, newest 2026-07-11 at $140
+- **CGC Authentic**: 1 sale, newest 2026-11-15 at $67
+- **SGC 7**: 1 sale, newest 2026-02-28 at $51
+- **SGC 8**: 1 sale, newest 2026-01-16 at $67
 
 ## 2008 Pokémon Diamond & Pearl Stormfront Dusknoir Lv.X Holo #96
 `dusknoir-lv-x-stormfront-96-holo` · checked 2026-12-10 · https://alt.xyz/itm/34495be1-27bb-4a04-a6c5-fb7cef5b1578/sold
