@@ -5463,3 +5463,5 @@ lapras-ex-fa-japanese-stellar-miracle-117 | MACHINE-FAIL | 2026-12-11 | no exact
 alakazam-lv-x-japanese-bonds-end-of-time-holo-42 | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: nothing
 arceus-japanese-platinum-promo-theatrical-release-41 | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: nothing
 bills-pc-japanese-vending-series-3 | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: nothing
+blastoise-japanese-base-expansion-pack-1st-edition-holo-108 | ONEREAD-DONE | 2026-12-11 | replaced 37 sales of the last 12 months with 6 from Alt; pop 6 grades
+blissey-japanese-heartgold-collection-1st-edition-holo-54 | ONEREAD-DONE | 2026-12-11 | replaced 90 sales of the last 12 months with 58 from Alt; pop 27 grades
