@@ -1,5 +1,5 @@
 // Code Vault app: pages and data open at once from the phone's copy and refresh in the background; live data asked fresh comes from the network; slab photos are kept.
-const V = "cv-app-369", SHELL = ["./", "./index.html", "./case.html", "./hub.html", "./list.html", "./vlist.js", "./config.js", "./modfilter.js", "./sync.js", "./gallery.js", "./social.js", "./foil.js", "./market.js", "./plans.js", "./slabs.json", "./db/index.json", "./manifest.webmanifest", "./icons/code3-icon-192.png", "./icons/code3-apple-touch-icon.png"];
+const V = "cv-app-370", SHELL = ["./", "./index.html", "./case.html", "./hub.html", "./list.html", "./vlist.js", "./config.js", "./modfilter.js", "./sync.js", "./gallery.js", "./social.js", "./foil.js", "./market.js", "./plans.js", "./slabs.json", "./db/index.json", "./manifest.webmanifest", "./icons/code3-icon-192.png", "./icons/code3-apple-touch-icon.png"];
 self.addEventListener("install", (e) => { e.waitUntil(caches.open(V).then((c) => c.addAll(SHELL.map((u) => new Request(u, { cache: "reload" })))).then(() => self.skipWaiting())); });   // 9 Dec 21:26 (owner: "I want it immediate"): the new version stores fresh files, never the browser's 10-minute-old copies
 // 9 Dec 09:10 (owner: "laggy again"): a new version used to throw away the phone's whole copy (every slab photo and data file),
 // so each release made every page download again. Now the new version carries the old copies over (they still refresh in the background).
@@ -26,12 +26,5 @@ self.addEventListener("fetch", (e) => {
   // for the next visit. Live data the page asks for fresh (cache no-cache / no-store, e.g. visitor profiles) still comes from the network first.
   if (e.request.cache === "no-cache" || e.request.cache === "no-store" || e.request.cache === "reload" || /[?&]t=\d{12,}/.test(u.search)) {
     e.respondWith(fresh().catch(() => caches.match(key).then((r) => r || caches.match("./index.html")))); return; }
-  // 12 Dec 2026 (owner: "updates are not showing", "clear its cache every now and then"): the app's own code (pages and scripts) now comes
-  // from the network first, so every update shows the first time you open the app. If the network is slow (1.5 s) or off, the phone's copy is used.
-  if (/\.(html|js|css)$|\/$/.test(u.pathname)) {
-    e.respondWith((async () => { const net = fresh(); const t = new Promise((r) => setTimeout(r, 1500, null));
-      const first = await Promise.race([net.catch(() => null), t]); if (first) return first;
-      const hit = await caches.match(key); if (hit) { e.waitUntil(net.then(() => {}, () => {})); return hit; }
-      return net.catch(() => caches.match("./index.html")); })()); return; }
   e.respondWith(caches.match(key).then((hit) => { const net = fresh().catch(() => hit || caches.match("./index.html")); if (hit) { e.waitUntil(net.then(() => {}, () => {})); return hit; } return net; }));
 });
