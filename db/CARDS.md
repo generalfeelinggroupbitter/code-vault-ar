@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 240524 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 240573 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20563,15 +20563,31 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2026-11-23 at $750
 
 ## 2001 Pokémon Japanese The Town on No Map Zapdos #038 Holo (Unlimited)
-`zapdos-japanese-the-town-on-no-map-holo-38` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
+`zapdos-japanese-the-town-on-no-map-holo-38` · checked 2026-12-11 · Fanatics Collect, eBay (3-year), https://alt.xyz/itm/b73c627f-0441-4af0-9d88-617be4924807/sold
 
-- **PSA 10**: 6 sales, newest 2026-09-28 at $2,300
-- **PSA 8**: 1 sale, newest 2026-11-30 at $276
+- **PSA 10**: 10 sales, newest 2026-10-15 at $2,880
+- **PSA 9**: 5 sales, newest 2026-12-03 at $373
+- **PSA 8**: 3 sales, newest 2026-11-29 at $276
+- **PSA 7**: 1 sale, newest 2026-11-08 at $370
+- **PSA 6**: 1 sale, newest 2026-06-01 at $155
+- **PSA 1**: 1 sale, newest 2026-09-21 at $136
+- **BGS 9**: 1 sale, newest 2026-10-27 at $406
+- **BGS 8**: 1 sale, newest 2025-12-18 at $146
 
 ## 2001 Pokémon Japanese The Town on No Map Zapdos #038 Holo 1st Edition
-`zapdos-japanese-the-town-on-no-map-1st-edition-holo-38` · checked 2026-12-04 · eBay (3-year), Heritage
+`zapdos-japanese-the-town-on-no-map-1st-edition-holo-38` · checked 2026-12-11 · eBay (3-year), Heritage, https://alt.xyz/itm/70b68a25-9020-4d24-be81-f295cee88fc9/sold
 
-- **PSA 10**: 10 sales, newest 2026-12-01 at $2,205
+- **PSA 10**: 16 sales, newest 2026-12-01 at $2,205
+- **PSA 9**: 15 sales, newest 2026-11-21 at $627
+- **PSA 8**: 2 sales, newest 2026-12-07 at $393
+- **PSA 7**: 1 sale, newest 2026-10-18 at $312
+- **PSA 6**: 2 sales, newest 2026-09-11 at $193
+- **PSA 5**: 1 sale, newest 2026-04-03 at $91
+- **CGC 9.5**: 1 sale, newest 2026-12-05 at $420
+- **CGC 8**: 2 sales, newest 2026-08-04 at $360
+- **BGS 9**: 1 sale, newest 2026-07-01 at $209
+- **BGS 8.5**: 1 sale, newest 2026-02-09 at $123
+- **CGC 6**: 1 sale, newest 2026-09-28 at $175
 
 ## 2001 Pokémon Japanese VS Series 1st Edition Bruno's Steelix #84 Holo
 `bruno-s-steelix-japanese-vs-series-1st-edition-holo-84` · checked 2026-12-09 · https://alt.xyz/itm/9268b110-c7b3-41de-bf80-01b48360b752/sold
