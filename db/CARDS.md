@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 260936 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 261081 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -987,9 +987,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2024-08-07 at $105
 
 ## 1996 Pokémon Japanese Bandai Carddass Vending Green Prism Blastoise #9
-`blastoise-bandai-carddass-vending-1996-green-prism-9` · checked 2026-12-05 · -
+`blastoise-bandai-carddass-vending-1996-green-prism-9` · checked 2026-12-12 · https://alt.xyz/itm/1993dce1-7720-4bec-9912-f07b5e94b7af/sold
 
-- **PSA 9**: 1 sale, newest 2026-11-30 at $1,200
+- **CGC 10**: 5 sales, newest 2026-10-13 at $3,000
+- **CGC 9.5**: 1 sale, newest 2026-03-06 at $350
+- **CGC 9**: 7 sales, newest 2026-10-07 at $575
+- **CGC 8.5**: 5 sales, newest 2026-10-29 at $900
+- **CGC 8**: 9 sales, newest 2026-12-06 at $210
+- **CGC 7**: 1 sale, newest 2026-11-16 at $430
+- **BGS 10**: 1 sale, newest 2026-11-29 at $9,760
+- **BGS 9**: 2 sales, newest 2026-10-31 at $1,000
+- **BGS 8.5**: 2 sales, newest 2026-04-23 at $230
+- **CGC 2.5**: 1 sale, newest 2025-12-15 at $22
+- **CGC 5**: 1 sale, newest 2026-06-23 at $42
+- **CGC 6**: 3 sales, newest 2026-12-05 at $128
+- **CGC 7.5**: 1 sale, newest 2025-12-30 at $65
 
 ## 1996 Pokémon Japanese Bandai Carddass Vending Green Prism Charizard #006
 `charizard-bandai-carddass-vending-1996-green-prism-6` · checked 2026-12-05 · -
@@ -34572,10 +34584,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-08-16 at $25
 
 ## 2004 Pokémon POP Series 1 Blaziken #1 Holo
-`blaziken-pop-series-1-holo-1` · checked 2026-12-05 · -
+`blaziken-pop-series-1-holo-1` · checked 2026-12-12 · https://alt.xyz/itm/95156c6b-848b-4b07-8946-317a7cde7aae/sold
 
-- **PSA 10**: 1 sale, newest 2025-12-29 at $1,555
-- **PSA 7**: 1 sale, newest 2026-12-03 at $148
+- **PSA 10**: 6 sales, newest 2026-11-01 at $24,600
+- **PSA 9**: 14 sales, newest 2026-12-06 at $613
+- **PSA 8**: 15 sales, newest 2026-11-22 at $264
+- **PSA 7**: 14 sales, newest 2026-12-06 at $103
+- **PSA 6**: 6 sales, newest 2026-10-04 at $240
+- **PSA 5**: 5 sales, newest 2026-10-05 at $35
+- **PSA 4**: 3 sales, newest 2026-08-11 at $35
+- **PSA 2**: 2 sales, newest 2026-09-25 at $34
+- **PSA 1**: 1 sale, newest 2026-08-26 at $75
+- **CGC 10**: 2 sales, newest 2026-01-15 at $248
+- **CGC 9.5**: 9 sales, newest 2026-11-15 at $193
+- **CGC 9**: 15 sales, newest 2026-10-29 at $277
+- **CGC 8.5**: 5 sales, newest 2026-11-22 at $53
+- **CGC 5.5**: 4 sales, newest 2026-06-14 at $11
+- **CGC 6.5**: 2 sales, newest 2026-07-26 at $19
+- **CGC 7.5**: 2 sales, newest 2026-10-25 at $74
+- **CGC Authentic**: 4 sales, newest 2026-07-05 at $16
 
 ## 2004 Pokémon POP Series 1 Rayquaza #3 Holo
 `rayquaza-pop-series-1-holo-3` · checked 2026-12-05 · -
