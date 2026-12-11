@@ -5595,3 +5595,5 @@ mew-vmax-fusion-strike-alt-art-269 | ONEREAD-DONE | 2026-12-11 | replaced 50 sal
 mewtwo-ar-japanese-151-183 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 218 from Alt; pop 30 grades
 mewtwo-japanese-base-expansion-pack-1st-edition-holo-118 | ONEREAD-DONE | 2026-12-11 | replaced 59 sales of the last 12 months with 90 from Alt; pop 35 grades
 mewtwo-japanese-gift-box-mew-gold-star-002 | ONEREAD-DONE | 2026-12-11 | replaced 22 sales of the last 12 months with 180 from Alt; pop 47 grades
+mewtwo-japanese-vending-series-3-150 | ONEREAD-DONE | 2026-12-11 | replaced 24 sales of the last 12 months with 148 from Alt; pop 40 grades
+mewtwo-vstar-crown-zenith-gg44 | ONEREAD-DONE | 2026-12-11 | replaced 6 sales of the last 12 months with 182 from Alt; pop 35 grades

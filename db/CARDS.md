@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 254969 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 255269 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -8074,15 +8074,33 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-11-02 at $23
 
 ## 1998 Pokémon Japanese Vending Series 3 Mewtwo #150
-`mewtwo-japanese-vending-series-3-150` · checked 2026-12-04 · Fanatics, Goldin, eBay, eBay (3-year)
+`mewtwo-japanese-vending-series-3-150` · checked 2026-12-11 · Fanatics, Goldin, eBay, eBay (3-year), https://alt.xyz/itm/2e6e983e-68e6-4b15-8353-856b2ffa0888/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-02 at $2,800
-- **PSA 9**: 13 sales, newest 2026-11-16 at $552
-- **PSA 8**: 5 sales, newest 2026-04-19 at $174
-- **CGC 10**: 2 sales, newest 2026-05-02 at $950
-- **CGC 9**: 3 sales, newest 2026-11-16 at $499
-- **CGC 6.5**: 1 sale, newest 2026-11-23 at $110
-- **CGC Pristine 10**: 1 sale, newest 2024-09-22 at $159
+- **PSA 10**: 16 sales, newest 2026-12-06 at $2,325
+- **PSA 9**: 23 sales, newest 2026-12-06 at $385
+- **PSA 8**: 19 sales, newest 2026-12-10 at $450
+- **PSA 7**: 14 sales, newest 2026-12-07 at $202
+- **PSA 6**: 4 sales, newest 2026-12-02 at $135
+- **PSA 5**: 3 sales, newest 2026-10-21 at $176
+- **PSA 4**: 7 sales, newest 2026-12-09 at $85
+- **PSA 3**: 2 sales, newest 2026-10-01 at $140
+- **PSA 1**: 16 sales, newest 2026-12-09 at $100
+- **CGC 10**: 13 sales, newest 2026-08-20 at $660
+- **CGC 9.5**: 4 sales, newest 2026-07-16 at $186
+- **CGC 9**: 13 sales, newest 2026-11-16 at $499
+- **CGC 8.5**: 6 sales, newest 2026-11-09 at $400
+- **CGC 8**: 3 sales, newest 2026-10-29 at $269
+- **BGS 9**: 1 sale, newest 2026-09-29 at $405
+- **BGS 8.5**: 6 sales, newest 2026-10-21 at $455
+- **BGS 8**: 1 sale, newest 2026-06-07 at $174
+- **BGS 7**: 1 sale, newest 2026-08-17 at $275
+- **CGC 3**: 1 sale, newest 2026-10-18 at $98
+- **CGC 4.5**: 1 sale, newest 2026-08-02 at $62
+- **CGC 5.5**: 1 sale, newest 2026-07-26 at $38
+- **CGC 6.5**: 3 sales, newest 2026-11-23 at $110
+- **CGC 7.5**: 3 sales, newest 2026-11-11 at $163
+- **CGC Pristine 10**: 2 sales, newest 2026-11-01 at $2,880
+- **PSA Authentic**: 2 sales, newest 2026-11-30 at $203
 
 ## 1998 Pokémon Japanese Vending Series 3 Nidorina #030
 `nidorina-japanese-vending-series-3-30` · checked 2026-12-10 · Fanatics, Goldin, eBay, eBay (3-year), https://alt.xyz/itm/7e12951b-2929-4dd3-a761-f078ff5f90b9/sold
@@ -51455,12 +51473,33 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG 9**: 1 sale, newest 2026-11-12 at $71
 
 ## 2023 Pokémon Crown Zenith Mewtwo VSTAR #GG44 Galarian Gallery
-`mewtwo-vstar-crown-zenith-gg44` · checked 2026-12-06 · Alt (90-day), Fanatics Collect, Goldin, Heritage, eBay (3 yr, single-sale rows only)
+`mewtwo-vstar-crown-zenith-gg44` · checked 2026-12-11 · Alt (90-day), Fanatics Collect, Goldin, Heritage, eBay (3 yr, single-sale rows only), https://alt.xyz/itm/9e5662f9-2c8e-4626-b54a-292d30b7c3f5/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-05 at $390
-- **CGC 9**: 1 sale, newest 2026-08-05 at $209
-- **BGS Black Label 10**: 1 sale, newest 2025-08-03 at $3,660
-- **CGC Pristine 10**: 3 sales, newest 2026-12-03 at $460
+- **PSA 10**: 13 sales, newest 2026-12-10 at $375
+- **PSA 9**: 13 sales, newest 2026-12-09 at $220
+- **PSA 8**: 14 sales, newest 2026-12-05 at $201
+- **PSA 7**: 5 sales, newest 2026-12-02 at $221
+- **PSA 5**: 2 sales, newest 2026-09-26 at $150
+- **PSA 1**: 1 sale, newest 2026-04-16 at $149
+- **CGC 10**: 15 sales, newest 2026-12-06 at $265
+- **CGC 9.5**: 15 sales, newest 2026-11-08 at $215
+- **CGC 9**: 16 sales, newest 2026-12-04 at $200
+- **CGC 8.5**: 5 sales, newest 2026-10-11 at $216
+- **CGC 8**: 6 sales, newest 2026-11-02 at $195
+- **CGC 7**: 1 sale, newest 2026-09-27 at $156
+- **BGS 10**: 12 sales, newest 2026-11-13 at $750
+- **BGS 9.5**: 16 sales, newest 2026-11-05 at $258
+- **BGS 9**: 10 sales, newest 2026-08-02 at $303
+- **BGS 8.5**: 2 sales, newest 2026-03-06 at $155
+- **BGS 8**: 1 sale, newest 2026-01-18 at $129
+- **BGS Black Label 10**: 9 sales, newest 2026-07-01 at $8,850
+- **CGC Authentic**: 3 sales, newest 2026-07-26 at $222
+- **CGC Pristine 10**: 16 sales, newest 2026-12-09 at $420
+- **PSA 8.5**: 1 sale, newest 2026-05-27 at $274
+- **SGC 10**: 5 sales, newest 2026-08-14 at $328
+- **SGC 8.5**: 1 sale, newest 2026-07-16 at $213
+- **SGC 9**: 1 sale, newest 2026-07-16 at $188
+- **SGC 9.5**: 4 sales, newest 2026-10-25 at $178
 
 ## 2023 Pokémon Crown Zenith Origin Forme Palkia VSTAR #GG67 Galarian Gallery Secret Rare
 `origin-forme-palkia-vstar-crown-zenith-gg67` · checked 2026-12-06 · Alt (90-day), Goldin, Heritage
