@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 237322 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 237561 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -41960,9 +41960,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-06-22 at $16
 
 ## 2006 Pokémon EX Legend Maker Vibrava #46 Reverse Holo
-`vibrava-ex-legend-maker-reverse-holo-46` · checked 2026-12-06 · eBay, Heritage
+`vibrava-ex-legend-maker-reverse-holo-46` · checked 2026-12-11 · eBay, Heritage, https://alt.xyz/itm/a3d0ea2b-ffda-4e1d-b2fe-212f23d5adc6/sold
 
-- **PSA 9**: 1 sale, newest 2026-06-05 at $242
+- **PSA 10**: 14 sales, newest 2026-11-18 at $1,325
+- **PSA 9**: 3 sales, newest 2026-11-04 at $365
+- **PSA 8**: 4 sales, newest 2026-10-25 at $86
+- **PSA 6**: 2 sales, newest 2026-10-21 at $47
+- **PSA 4**: 1 sale, newest 2026-07-31 at $18
+- **CGC 10**: 2 sales, newest 2026-03-12 at $71
+- **CGC 9.5**: 1 sale, newest 2026-04-12 at $36
+- **CGC 9**: 1 sale, newest 2026-10-11 at $130
+- **CGC 8.5**: 3 sales, newest 2026-11-01 at $46
+- **CGC Authentic**: 2 sales, newest 2026-04-28 at $17
+- **CGC Pristine 10**: 1 sale, newest 2026-07-12 at $1,076
 
 ## 2006 Pokémon EX Legend Maker Victreebel #13 Holo
 `victreebel-ex-legend-maker-holo-13` · checked 2026-12-06 · eBay, Heritage
@@ -52256,9 +52266,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2026-12-01 at $180
 
 ## Pokémon SV Black Star Promo #208 Victini
-`victini-sv-black-star-promo-208-holo` · checked 2026-12-07 · -
+`victini-sv-black-star-promo-208-holo` · checked 2026-12-11 · https://alt.xyz/itm/a98f51d2-c6e1-46ff-9764-e8d554b9c12f/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-05 at $162
+- **PSA 10**: 16 sales, newest 2026-12-09 at $194
+- **PSA 9**: 16 sales, newest 2026-12-09 at $26
+- **PSA 8**: 15 sales, newest 2026-12-07 at $14
+- **PSA 7**: 14 sales, newest 2026-10-28 at $20
+- **PSA 6**: 11 sales, newest 2026-11-18 at $14
+- **PSA 5**: 2 sales, newest 2026-07-17 at $20
+- **PSA 3**: 1 sale, newest 2026-02-05 at $11
+- **PSA 1**: 2 sales, newest 2026-08-23 at $94
+- **CGC 10**: 15 sales, newest 2026-12-08 at $32
+- **CGC 9.5**: 16 sales, newest 2026-11-29 at $11
+- **CGC 9**: 15 sales, newest 2026-12-10 at $11
+- **CGC 8.5**: 14 sales, newest 2026-12-06 at $7
+- **CGC 8**: 16 sales, newest 2026-10-15 at $12
+- **CGC 7**: 2 sales, newest 2026-10-16 at $14
+- **BGS 9.5**: 16 sales, newest 2026-11-21 at $95
+- **BGS 9**: 13 sales, newest 2026-11-22 at $17
+- **BGS 8.5**: 1 sale, newest 2026-08-03 at $20
+- **CGC 7.5**: 6 sales, newest 2026-11-11 at $11
+- **CGC Authentic**: 2 sales, newest 2026-06-21 at $14
+- **CGC Pristine 10**: 15 sales, newest 2026-11-28 at $122
+- **PSA 8.5**: 6 sales, newest 2026-07-10 at $27
 
 ## Pokémon SV Black Star Promo #209 Thundurus
 `thundurus-sv-black-star-promo-209-holo` · checked 2026-12-07 · -

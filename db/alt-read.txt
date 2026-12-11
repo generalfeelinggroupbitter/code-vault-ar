@@ -5277,3 +5277,5 @@ venusaur-japanese-topsun-blue-back-3 | ONEREAD-DONE | 2026-12-11 | replaced 2 sa
 venusaur-japanese-topsun-green-back-3 | ONEREAD-DONE | 2026-12-11 | replaced 7 sales of the last 12 months with 45 from Alt; pop 31 grades
 venusaur-legendary-collection-reverse-holo-18 | ONEREAD-DONE | 2026-12-11 | replaced 5 sales of the last 12 months with 234 from Alt; pop 53 grades
 vibrava-ex-dragon-reverse-holo-46 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 22 from Alt; pop 18 grades
+vibrava-ex-legend-maker-reverse-holo-46 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 34 from Alt; pop 23 grades
+victini-sv-black-star-promo-208-holo | ONEREAD-DONE | 2026-12-11 | replaced 8 sales of the last 12 months with 214 from Alt; pop 31 grades
