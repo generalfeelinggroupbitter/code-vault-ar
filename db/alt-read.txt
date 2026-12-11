@@ -5353,3 +5353,5 @@ zeraora-v-chilling-reign-alt-art-166 | ONEREAD-DONE | 2026-12-11 | replaced 3 sa
 zigzagoon-ex-emerald-reverse-holo-74 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 34 from Alt; pop 20 grades
 zigzagoon-ex-ruby-sapphire-reverse-holo-79 | ONEREAD-DONE | 2026-12-11 | replaced 3 sales of the last 12 months with 17 from Alt; pop 15 grades
 zorua-sv-black-star-promo-189-holo | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 123 from Alt; pop 24 grades
+zubat-japanese-vending-series-1-41 | ONEREAD-DONE | 2026-12-11 | replaced 8 sales of the last 12 months with 28 from Alt; pop 8 grades
+zubat-skyridge-reverse-holo-118 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 21 from Alt; pop 20 grades

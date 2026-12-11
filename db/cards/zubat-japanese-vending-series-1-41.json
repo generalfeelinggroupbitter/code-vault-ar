@@ -24,65 +24,186 @@
  "certs": {},
  "sales": [
   {
-   "d": "2026-11-21",
+   "d": "2026-12-09",
    "g": "PSA 10",
-   "usd": 811.0,
-   "v": "eBay (auction, 31 bids)"
+   "usd": 500,
+   "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-11-02",
-   "g": "CGC 8.5",
-   "usd": 31.2,
-   "v": "Fanatics Collect (auction)"
+   "d": "2026-11-25",
+   "g": "PSA 10",
+   "usd": 558,
+   "v": "Alt-reported CardHobby (auction)"
+  },
+  {
+   "d": "2026-11-22",
+   "g": "PSA 10",
+   "usd": 680,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-21",
+   "g": "PSA 10",
+   "usd": 811,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-16",
+   "g": "PSA 9",
+   "usd": 106,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-15",
+   "g": "PSA 9",
+   "usd": 169,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-27",
+   "g": "PSA 4",
+   "usd": 26,
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-10-25",
    "g": "PSA 10",
-   "usd": 1350.0,
-   "v": "eBay (buy now)"
+   "usd": 1350,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-23",
+   "g": "PSA 9",
+   "usd": 157,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-22",
+   "g": "PSA 10",
+   "usd": 947,
+   "v": "Alt-reported Alt (auction)"
   },
   {
    "d": "2026-10-18",
    "g": "PSA 10",
-   "usd": 1030.0,
-   "v": "eBay (auction, 7 bids)"
+   "usd": 1030,
+   "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-10-12",
-   "g": "CGC 5.5",
-   "usd": 19.2,
-   "v": "Fanatics Collect (auction)"
-  },
-  {
-   "d": "2026-10-08",
-   "g": "CGC 8.5",
-   "usd": 49.0,
-   "v": "Fanatics Collect (buy now)"
-  },
-  {
-   "d": "2026-09-13",
+   "d": "2026-10-18",
    "g": "PSA 10",
-   "usd": 1300.0,
-   "v": "eBay (buy now)"
+   "usd": 1000,
+   "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-09-03",
+   "d": "2026-10-18",
+   "g": "PSA 9",
+   "usd": 271,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-06",
+   "g": "PSA 9",
+   "usd": 114,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-05",
+   "g": "PSA 9",
+   "usd": 115,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-30",
+   "g": "PSA 9",
+   "usd": 130,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-22",
+   "g": "PSA 9",
+   "usd": 100,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-09-20",
+   "g": "PSA 9",
+   "usd": 133,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-20",
+   "g": "PSA 7",
+   "usd": 35,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-09-18",
+   "g": "PSA 9",
+   "usd": 121,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-06",
    "g": "PSA 10",
-   "usd": 750.0,
-   "v": "eBay (buy now)"
+   "usd": 661,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-07-21",
+   "g": "PSA 9",
+   "usd": 51,
+   "v": "Alt-reported CardHobby (auction)"
+  },
+  {
+   "d": "2026-05-25",
+   "g": "PSA 10",
+   "usd": 400,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-05-18",
+   "g": "PSA 9",
+   "usd": 75,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-05-17",
+   "g": "PSA 10",
+   "usd": 305,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-03-01",
+   "g": "PSA 9",
+   "usd": 40,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-02-17",
+   "g": "PSA 9",
+   "usd": 39,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2025-12-13",
+   "g": "PSA 9",
+   "usd": 40,
+   "v": "Alt-reported eBay (auction)"
   }
  ],
  "note": "Japanese Vending Series 1 (Blue) (1998) sticker-sheet card, regular (non-glossy) finish. Glossy copies and the 1996 Bandai Carddass vending cards are different cards and are not counted here. Sales from eBay sold research (3 years); rows with an unclear grade, glossy finish or lots were left out. PSA 1 rows were left out pending a check.",
  "sources": [
   "eBay (3-year)",
-  "Fanatics Collect"
+  "Fanatics Collect",
+  "https://alt.xyz/itm/7da9b4b1-08a9-42a3-a569-0658dd5fbe1f/sold"
  ],
  "searched": [
   "eBay",
   "Heritage",
   "Goldin"
  ],
- "asOf": "2026-12-04",
+ "asOf": "2026-12-11",
  "why": "set",
  "story": [
   [
@@ -101,7 +222,7 @@
   ],
   [
    "PSA 9",
-   185
+   186
   ],
   [
    "PSA 8",

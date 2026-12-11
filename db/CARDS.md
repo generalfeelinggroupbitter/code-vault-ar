@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 240952 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 240992 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -6882,11 +6882,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 8 sales, newest 2026-12-08 at $175
 
 ## 1998 Pokémon Japanese Vending Series 1 (Blue) Zubat #41
-`zubat-japanese-vending-series-1-41` · checked 2026-12-04 · eBay (3-year), Fanatics Collect
+`zubat-japanese-vending-series-1-41` · checked 2026-12-11 · eBay (3-year), Fanatics Collect, https://alt.xyz/itm/7da9b4b1-08a9-42a3-a569-0658dd5fbe1f/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-21 at $811
-- **CGC 8.5**: 2 sales, newest 2026-11-02 at $31
-- **CGC 5.5**: 1 sale, newest 2026-10-12 at $19
+- **PSA 10**: 11 sales, newest 2026-12-09 at $500
+- **PSA 9**: 15 sales, newest 2026-11-16 at $106
+- **PSA 7**: 1 sale, newest 2026-09-20 at $35
+- **PSA 4**: 1 sale, newest 2026-10-27 at $26
 
 ## 1998 Pokémon Japanese Vending Series 1 Abra #063
 `abra-japanese-vending-series-1-63` · checked 2026-12-09 · Fanatics, Goldin, eBay, eBay (3-year), https://alt.xyz/itm/2276326f-6676-406f-8f48-b2cd7f3cf4d8/sold
@@ -30571,10 +30572,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 3 sales, newest 2026-10-08 at $1,099
 
 ## 2002 Pokémon Skyridge Reverse Holo Zubat #118/165
-`zubat-skyridge-reverse-holo-118` · checked 2026-12-04 · Fanatics, Goldin
+`zubat-skyridge-reverse-holo-118` · checked 2026-12-11 · Fanatics, Goldin, https://alt.xyz/itm/327c07bd-69f6-4391-8eb1-8e202826c4c0/sold
 
+- **PSA 10**: 1 sale, newest 2026-10-29 at $2,351
+- **PSA 9**: 7 sales, newest 2026-11-15 at $300
+- **PSA 8**: 4 sales, newest 2026-09-29 at $159
+- **PSA 7**: 1 sale, newest 2026-02-21 at $40
 - **PSA 5**: 1 sale, newest 2023-04-21 at $8
+- **CGC 10**: 3 sales, newest 2026-09-21 at $300
+- **CGC 9**: 2 sales, newest 2026-04-19 at $74
 - **CGC 5**: 1 sale, newest 2026-11-27 at $85
+- **CGC 6.5**: 1 sale, newest 2026-10-11 at $86
+- **CGC Pristine 10**: 1 sale, newest 2026-11-12 at $850
 
 ## 2003 Pokémon EX Dragon Absol #1 Holo
 `absol-ex-dragon-holo-1` · checked 2026-12-09 · https://alt.xyz/itm/19924265-22b0-4ba8-91e6-7045524670b4/sold
