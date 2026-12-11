@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 243969 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 244046 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -45982,16 +45982,35 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2026-11-01 at $305
 
 ## 2008 Pokémon Diamond & Pearl Legends Awakened Dragonite #2 Holo
-`dragonite-legends-awakened-2-holo` · checked 2026-12-08 · -
+`dragonite-legends-awakened-2-holo` · checked 2026-12-11 · https://alt.xyz/itm/559e9ac6-4e9a-4017-b5de-6f7adca9e06a/sold
 
 - **PSA 10**: 2 sales, newest 2026-10-25 at $161,040
 - **PSA 9**: 9 sales, newest 2026-10-29 at $9,332
-- **PSA 8**: 36 sales, newest 2026-11-23 at $1,800
+- **PSA 8**: 14 sales, newest 2026-11-23 at $1,800
+- **PSA 7**: 16 sales, newest 2026-12-06 at $600
+- **PSA 6**: 15 sales, newest 2026-11-30 at $350
+- **PSA 5**: 7 sales, newest 2026-11-28 at $186
+- **PSA 4**: 1 sale, newest 2026-06-14 at $153
+- **PSA 3**: 2 sales, newest 2026-11-18 at $76
+- **PSA 2**: 3 sales, newest 2026-10-08 at $113
+- **PSA 1**: 6 sales, newest 2026-09-22 at $260
+- **CGC 10**: 1 sale, newest 2026-11-19 at $7,950
 - **CGC 9**: 5 sales, newest 2026-11-19 at $990
-- **CGC 8.5**: 9 sales, newest 2026-12-04 at $515
-- **CGC 8**: 5 sales, newest 2026-10-30 at $865
+- **CGC 8.5**: 11 sales, newest 2026-12-04 at $515
+- **CGC 8**: 6 sales, newest 2026-10-30 at $865
+- **CGC 7**: 1 sale, newest 2026-08-02 at $132
 - **BGS 9**: 2 sales, newest 2026-09-12 at $2,750
 - **BGS 8**: 1 sale, newest 2026-05-21 at $269
+- **BGS 6.5**: 1 sale, newest 2026-05-17 at $90
+- **BGS 7.5**: 1 sale, newest 2026-09-05 at $300
+- **CGC 3.5**: 1 sale, newest 2026-12-06 at $90
+- **CGC 4.5**: 1 sale, newest 2026-04-17 at $67
+- **CGC 5**: 1 sale, newest 2026-10-16 at $150
+- **CGC 5.5**: 1 sale, newest 2026-09-29 at $199
+- **CGC 6**: 2 sales, newest 2026-11-21 at $250
+- **CGC 6.5**: 1 sale, newest 2026-09-22 at $215
+- **CGC 7.5**: 4 sales, newest 2026-09-25 at $750
+- **CGC Authentic**: 2 sales, newest 2026-10-14 at $80
 
 ## 2008 Pokémon Diamond & Pearl Legends Awakened Dragonite #2 Reverse Holo
 `dragonite-legends-awakened-reverse-holo-2` · checked 2026-12-08 · -
@@ -48875,10 +48894,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-10-21 at $460
 
 ## 2021 Pokémon Japanese Blue Sky Stream Dragonite V #074/067 Alt Art
-`dragonite-v-japanese-blue-sky-stream-alt-art-074` · checked 2026-12-07 · -
+`dragonite-v-japanese-blue-sky-stream-alt-art-074` · checked 2026-12-11 · https://alt.xyz/itm/0bcd5d74-3a20-4c97-bff8-89b9b7af5796/sold
 
-- **PSA 10**: 31 sales, newest 2026-12-04 at $570
-- **PSA 9**: 8 sales, newest 2026-09-08 at $350
+- **PSA 10**: 28 sales, newest 2026-12-09 at $563
+- **PSA 9**: 16 sales, newest 2026-10-10 at $435
+- **CGC 10**: 9 sales, newest 2026-11-08 at $260
+- **CGC 8**: 1 sale, newest 2026-09-06 at $408
+- **BGS 10**: 2 sales, newest 2026-09-21 at $1,121
+- **BGS 9.5**: 3 sales, newest 2026-08-06 at $450
+- **BGS 9**: 1 sale, newest 2026-05-17 at $495
+- **CGC Pristine 10**: 8 sales, newest 2026-11-28 at $372
 
 ## 2021 Pokémon Japanese Blue Sky Stream Gyarados VMAX #081/067 Hyper Rare
 `gyarados-vmax-japanese-blue-sky-stream-hyper-rare-081` · checked 2026-12-07 · -
