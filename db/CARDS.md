@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 240573 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 240651 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -470,10 +470,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 4**: 1 sale, newest 2026-10-24 at $31
 
 ## 1995 Pokémon Japanese Topsun Blue Back Zapdos #145
-`zapdos-japanese-topsun-blue-back-145` · checked 2026-12-05 · -
+`zapdos-japanese-topsun-blue-back-145` · checked 2026-12-11 · https://alt.xyz/itm/f287cd40-70da-4163-b156-3ff14caec196/sold
 
 - **PSA 10**: 1 sale, newest 2025-09-26 at $1,000
-- **CGC 8.5**: 2 sales, newest 2026-11-16 at $216
+- **PSA 9**: 5 sales, newest 2026-10-29 at $275
+- **PSA 8**: 3 sales, newest 2026-11-17 at $100
+- **PSA 7**: 2 sales, newest 2026-09-18 at $73
+- **CGC 9**: 1 sale, newest 2026-09-04 at $220
+- **CGC 8.5**: 2 sales, newest 2026-11-15 at $216
+- **CGC 8**: 1 sale, newest 2026-11-02 at $90
+- **CGC 5**: 2 sales, newest 2026-11-08 at $12
 
 ## 1995 Pokémon Japanese Topsun Green Back Abra #63
 `abra-japanese-topsun-green-back-63` · checked 2026-12-09 · https://alt.xyz/itm/e4c98113-4ea1-4146-98a6-adcba2d8d3ef/sold
@@ -7602,12 +7608,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-10-22 at $1,000
 
 ## 1998 Pokémon Japanese Vending Series 2 Zapdos #145
-`zapdos-japanese-vending-series-2-145` · checked 2026-12-04 · Fanatics Collect, eBay, eBay (3-year)
+`zapdos-japanese-vending-series-2-145` · checked 2026-12-11 · Fanatics Collect, eBay, eBay (3-year), https://alt.xyz/itm/34641667-4e3e-4bac-bd98-0a73228780f8/sold
 
-- **PSA 10**: 6 sales, newest 2026-11-08 at $2,900
-- **PSA 9**: 1 sale, newest 2026-11-09 at $580
-- **CGC 4**: 1 sale, newest 2026-10-26 at $38
-- **CGC 5.5**: 1 sale, newest 2026-10-19 at $110
+- **PSA 10**: 14 sales, newest 2026-11-28 at $9,500
+- **PSA 9**: 16 sales, newest 2026-12-02 at $860
+- **PSA 8**: 16 sales, newest 2026-12-09 at $556
+- **PSA 7**: 3 sales, newest 2026-11-22 at $405
+- **PSA 6**: 3 sales, newest 2026-12-01 at $311
+- **PSA 5**: 2 sales, newest 2026-05-10 at $250
+- **PSA 3**: 1 sale, newest 2026-10-21 at $154
+- **PSA 2**: 1 sale, newest 2026-04-26 at $76
+- **CGC 10**: 2 sales, newest 2026-03-25 at $1,125
+- **CGC 9.5**: 1 sale, newest 2026-08-12 at $900
+- **CGC 9**: 5 sales, newest 2026-05-02 at $917
+- **CGC 8.5**: 2 sales, newest 2026-11-01 at $800
+- **BGS 9**: 1 sale, newest 2026-08-30 at $690
+- **CGC 5.5**: 1 sale, newest 2026-08-31 at $150
+- **CGC 7.5**: 3 sales, newest 2026-11-08 at $372
+- **CGC Pristine 10**: 2 sales, newest 2026-07-09 at $4,240
 
 ## 1998 Pokémon Japanese Vending Series 3 (Green) Arbok #24
 `arbok-japanese-vending-series-3-24` · checked 2026-12-09 · Fanatics Collect, Goldin, eBay, eBay (3-year), https://alt.xyz/itm/65918c0f-427f-4b87-a98f-63df683bc135/sold
