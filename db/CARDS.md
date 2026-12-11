@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 234370 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 234428 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -25620,9 +25620,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-11-23 at $468
 
 ## 2002 Pokémon Japanese Split Earth Umbreon #071 1st Edition
-`umbreon-japanese-split-earth-1st-edition-71` · checked 2026-12-04 · eBay (3-year)
+`umbreon-japanese-split-earth-1st-edition-71` · checked 2026-12-11 · eBay (3-year), https://alt.xyz/itm/bba9fb7b-2871-4e33-8a9f-ee2bc5f6f5d6/sold
 
-- **PSA 10**: 9 sales, newest 2026-11-01 at $2,650
+- **PSA 10**: 13 sales, newest 2026-12-08 at $2,000
+- **PSA 9**: 14 sales, newest 2026-11-15 at $427
+- **PSA 8**: 4 sales, newest 2026-11-22 at $465
+- **PSA 7**: 2 sales, newest 2026-11-25 at $420
+- **PSA 6**: 1 sale, newest 2026-10-27 at $400
+- **PSA 5**: 1 sale, newest 2026-02-10 at $150
+- **PSA 1**: 2 sales, newest 2026-11-12 at $237
+- **CGC 9**: 4 sales, newest 2026-11-08 at $408
+- **CGC 8**: 1 sale, newest 2026-03-22 at $204
+- **CGC 3**: 1 sale, newest 2026-01-01 at $49
 
 ## 2002 Pokémon Japanese Split Earth Umbreon #072 Holo (Unlimited)
 `umbreon-japanese-split-earth-holo-72` · checked 2026-12-04 · Fanatics Collect, Goldin, eBay (3-year), Alt
@@ -25636,21 +25645,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG 10**: 2 sales, newest 2026-12-03 at $12,600
 
 ## 2002 Pokémon Japanese Split Earth Umbreon #072 Holo 1st Edition
-`umbreon-japanese-split-earth-1st-edition-holo-72` · checked 2026-12-04 · Fanatics Collect, Goldin, eBay (3-year), Alt
+`umbreon-japanese-split-earth-1st-edition-holo-72` · checked 2026-12-11 · Fanatics Collect, Goldin, eBay (3-year), Alt, https://alt.xyz/itm/af38d42d-b26e-467a-b466-f8b868c14bcb/sold
 
-- **PSA 10**: 35 sales, newest 2026-11-29 at $14,100
-- **PSA 9**: 32 sales, newest 2026-11-19 at $3,448
-- **PSA 8**: 6 sales, newest 2026-11-08 at $2,201
-- **PSA 7**: 2 sales, newest 2026-10-19 at $1,890
-- **PSA 6**: 3 sales, newest 2026-10-26 at $1,260
-- **PSA 5**: 1 sale, newest 2026-10-26 at $930
-- **PSA 4**: 1 sale, newest 2026-10-28 at $1,900
-- **CGC 9.5**: 1 sale, newest 2026-10-20 at $8,000
+- **PSA 10**: 35 sales, newest 2026-12-03 at $12,102
+- **PSA 9**: 18 sales, newest 2026-12-03 at $3,550
+- **PSA 8**: 13 sales, newest 2026-11-08 at $2,630
+- **PSA 7**: 6 sales, newest 2026-12-04 at $2,076
+- **PSA 6**: 12 sales, newest 2026-12-04 at $1,600
+- **PSA 5**: 6 sales, newest 2026-11-03 at $1,250
+- **PSA 4**: 3 sales, newest 2026-10-28 at $1,900
+- **PSA 2**: 3 sales, newest 2026-11-04 at $1,000
+- **PSA 1**: 5 sales, newest 2026-11-15 at $990
+- **CGC 10**: 1 sale, newest 2026-09-06 at $5,612
 - **CGC 9**: 1 sale, newest 2026-11-15 at $3,100
-- **BGS 9**: 1 sale, newest 2026-10-05 at $3,900
-- **BGS 8.5**: 2 sales, newest 2026-07-27 at $1,708
+- **CGC 8**: 1 sale, newest 2026-03-22 at $1,425
+- **CGC 7**: 1 sale, newest 2026-09-29 at $1,500
+- **BGS 8.5**: 2 sales, newest 2026-07-26 at $1,708
+- **BGS 7.5**: 1 sale, newest 2026-02-08 at $950
 - **CGC 6.5**: 1 sale, newest 2026-08-31 at $1,709
-- **TAG 10**: 1 sale, newest 2026-02-16 at $6,262
+- **CGC 7.5**: 2 sales, newest 2026-02-14 at $767
 
 ## 2002 Pokémon Japanese Split Earth Vaporeon #027 Holo (Unlimited)
 `vaporeon-japanese-split-earth-holo-27` · checked 2026-12-04 · eBay (3-year)
