@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 240298 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 240391 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -16685,14 +16685,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-11-19 at $350
 
 ## 2000 Pokémon Japanese Neo 2 (Crossing the Ruins) Yanma #193 Holo
-`yanma-japanese-neo-discovery-holo-193` · checked 2026-12-05 · -
+`yanma-japanese-neo-discovery-holo-193` · checked 2026-12-11 · https://alt.xyz/itm/b8b7e04e-c2c4-46d8-8f0b-37b2b99b7ea3/sold
 
-- **PSA 10**: 6 sales, newest 2026-10-26 at $720
-- **PSA 9**: 6 sales, newest 2026-09-21 at $51
-- **PSA 8**: 2 sales, newest 2026-11-24 at $36
-- **CGC 10**: 1 sale, newest 2026-09-21 at $252
-- **CGC 9**: 2 sales, newest 2026-11-29 at $60
-- **CGC 8.5**: 1 sale, newest 2026-11-29 at $40
+- **PSA 10**: 16 sales, newest 2026-11-19 at $347
+- **PSA 9**: 14 sales, newest 2026-12-03 at $45
+- **PSA 8**: 15 sales, newest 2026-12-03 at $26
+- **PSA 7**: 3 sales, newest 2026-08-18 at $13
+- **PSA 6**: 2 sales, newest 2026-04-11 at $15
+- **PSA 4**: 3 sales, newest 2026-09-09 at $26
+- **PSA 3**: 1 sale, newest 2026-08-24 at $20
+- **CGC 10**: 8 sales, newest 2026-11-24 at $164
+- **CGC 9.5**: 3 sales, newest 2026-11-03 at $46
+- **CGC 9**: 9 sales, newest 2026-11-29 at $60
+- **CGC 8.5**: 7 sales, newest 2026-12-04 at $40
+- **CGC 8**: 3 sales, newest 2026-10-25 at $23
+- **CGC 7**: 1 sale, newest 2026-06-14 at $14
+- **BGS 9.5**: 1 sale, newest 2026-02-19 at $54
+- **BGS 9**: 3 sales, newest 2026-10-18 at $40
+- **BGS 8.5**: 1 sale, newest 2026-07-26 at $23
+- **BGS 8**: 1 sale, newest 2026-11-08 at $42
+- **CGC 5.5**: 1 sale, newest 2026-11-29 at $12
+- **CGC 6**: 2 sales, newest 2026-09-13 at $16
+- **CGC 6.5**: 6 sales, newest 2026-11-15 at $16
+- **CGC 7.5**: 5 sales, newest 2026-11-22 at $16
+- **CGC Authentic**: 1 sale, newest 2026-01-18 at $10
 
 ## 2000 Pokémon Japanese Neo 3 (Awakening Legends) Aerodactyl #142 Holo
 `aerodactyl-japanese-neo-revelation-holo-142` · checked 2026-12-09 · https://alt.xyz/itm/1d2310f6-5873-4f82-b455-0babf74f9959/sold
@@ -46231,9 +46247,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 2 sales, newest 2026-12-09 at $36
 
 ## 2008 Pokémon Japanese Diamond & Pearl Cry from the Mysterious Yanmega Holo
-`yanmega-japanese-diamond-pearl-cry-from-the-mysterious-holo` · checked 2026-12-07 · -
+`yanmega-japanese-diamond-pearl-cry-from-the-mysterious-holo` · checked 2026-12-11 · https://alt.xyz/itm/b6e37fc4-427a-4f49-8b51-66946012a744/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-23 at $235
+- **PSA 10**: 6 sales, newest 2026-11-23 at $235
+- **PSA 9**: 1 sale, newest 2026-08-19 at $38
 
 ## 2008 Pokémon Japanese Diamond & Pearl Heatran Half Deck 1st Edition Lucario Holo
 `lucario-japanese-diamond-pearl-heatran-half-deck-1st-edition-holo` · checked 2026-12-08 · -
