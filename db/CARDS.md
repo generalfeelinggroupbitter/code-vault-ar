@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 230439 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 230479 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -871,9 +871,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2026-11-15 at $17
 
 ## 1995 Pokémon Japanese Topsun Green Back Tentacruel #73
-`tentacruel-japanese-topsun-green-back-73` · checked 2026-12-05 · -
+`tentacruel-japanese-topsun-green-back-73` · checked 2026-12-11 · https://alt.xyz/itm/155a930e-eaa9-4e66-9834-1b47ebd875b9/sold
 
-- **PSA 10**: 1 sale, newest 2026-03-02 at $196
+- **PSA 9**: 5 sales, newest 2026-12-08 at $47
+- **PSA 8**: 3 sales, newest 2026-08-16 at $32
+- **PSA 6**: 2 sales, newest 2026-11-20 at $15
 
 ## 1995 Pokémon Japanese Topsun Green Back Vaporeon #134
 `vaporeon-japanese-topsun-green-back-134` · checked 2026-12-05 · -
@@ -25881,12 +25883,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6**: 1 sale, newest 2026-11-09 at $30
 
 ## 2002 Pokémon Japanese Wind from the Sea Tentacruel #030 Holo 1st Edition
-`tentacruel-japanese-wind-from-the-sea-1st-edition-holo-30` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
+`tentacruel-japanese-wind-from-the-sea-1st-edition-holo-30` · checked 2026-12-11 · Fanatics Collect, eBay (3-year), https://alt.xyz/itm/2efdc8da-bdb5-488a-8684-1137d77dc7fa/sold
 
-- **PSA 10**: 6 sales, newest 2026-11-18 at $906
-- **PSA 7**: 1 sale, newest 2026-11-26 at $105
-- **BGS 9.5**: 1 sale, newest 2026-11-23 at $240
-- **CGC 6**: 1 sale, newest 2026-11-09 at $29
+- **PSA 10**: 14 sales, newest 2026-11-17 at $906
+- **PSA 9**: 11 sales, newest 2026-12-01 at $246
+- **PSA 8**: 7 sales, newest 2026-11-27 at $203
+- **PSA 7**: 3 sales, newest 2026-11-25 at $105
+- **PSA 6**: 1 sale, newest 2026-02-26 at $29
+- **PSA 5**: 1 sale, newest 2026-04-14 at $81
+- **BGS 9.5**: 2 sales, newest 2026-11-22 at $240
+- **BGS 7.5**: 1 sale, newest 2026-11-15 at $84
 
 ## 2002 Pokémon Japanese Wind from the Sea Tyranitar #070 (Unlimited)
 `tyranitar-japanese-wind-from-the-sea-70` · checked 2026-12-04 · eBay (3-year)

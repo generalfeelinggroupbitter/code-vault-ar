@@ -5178,3 +5178,5 @@ tentacool-ex-legend-maker-reverse-holo-66 | ONEREAD-DONE | 2026-12-11 | replaced
 tentacool-legendary-collection-reverse-holo-96 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 108 from Alt; pop 34 grades
 tentacruel-aquapolis-holo-h26 | ONEREAD-DONE | 2026-12-11 | replaced 5 sales of the last 12 months with 99 from Alt; pop 32 grades
 tentacruel-japanese-southern-islands-73 | ONEREAD-DONE | 2026-12-11 | replaced 12 sales of the last 12 months with 87 from Alt; pop 30 grades
+tentacruel-japanese-topsun-green-back-73 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 10 from Alt; pop 9 grades
+tentacruel-japanese-wind-from-the-sea-1st-edition-holo-30 | ONEREAD-DONE | 2026-12-11 | replaced 9 sales of the last 12 months with 40 from Alt; pop 13 grades
