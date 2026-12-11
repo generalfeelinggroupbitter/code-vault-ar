@@ -6064,3 +6064,7 @@ aggron-ex-power-keepers-reverse-holo-1 | ONEREAD-DONE | 2026-12-12 | replaced 2 
 arceus-vstar-japanese-star-birth-gold-ur-125 | ONEREAD-DONE | 2026-12-12 | replaced 3 sales of the last 12 months with 37 from Alt; pop 25 grades
 azelf-lv-x-japanese-diamond-pearl-temple-of-anger-1st-edition-holo | ONEREAD-DONE | 2026-12-12 | replaced 52 sales of the last 12 months with 57 from Alt; pop 21 grades
 beedrill-ex-firered-leafgreen-holo-1 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 96 from Alt; pop 31 grades
+blastoise-ex-ex-firered-leafgreen-holo-104 | ONEREAD-DONE | 2026-12-12 | replaced 4 sales of the last 12 months with 193 from Alt; pop 48 grades
+blaziken-ex-emerald-holo-1 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 86 from Alt; pop 31 grades
+blissey-japanese-diamond-pearl-secret-of-the-lakes-holo | ONEREAD-DONE | 2026-12-12 | replaced 12 sales of the last 12 months with 12 from Alt; pop 6 grades
+bronzong-japanese-diamond-pearl-secret-of-the-lakes-holo | ONEREAD-DONE | 2026-12-12 | replaced 6 sales of the last 12 months with 8 from Alt; pop 6 grades

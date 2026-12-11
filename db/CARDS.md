@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 262682 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 262958 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -32300,12 +32300,41 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 5 sales, newest 2026-11-01 at $990
 
 ## 2004 Pokémon EX FireRed & LeafGreen Blastoise ex #104 Holo
-`blastoise-ex-ex-firered-leafgreen-holo-104` · checked 2026-12-08 · eBay, Fanatics, Alt, Goldin, Heritage
+`blastoise-ex-ex-firered-leafgreen-holo-104` · checked 2026-12-12 · eBay, Fanatics, Alt, Goldin, Heritage, https://alt.xyz/itm/682d9651-9b00-4036-9221-04f7ef84e005/sold
 
-- **PSA 10**: 2 sales, newest 2026-06-17 at $15,000
-- **PSA 9**: 2 sales, newest 2025-06-11 at $749
-- **PSA 8**: 1 sale, newest 2025-12-17 at $600
-- **PSA 2**: 1 sale, newest 2026-12-04 at $230
+- **PSA 10**: 16 sales, newest 2026-11-29 at $13,200
+- **PSA 9**: 18 sales, newest 2026-12-09 at $1,500
+- **PSA 8**: 15 sales, newest 2026-12-06 at $885
+- **PSA 7**: 16 sales, newest 2026-12-10 at $690
+- **PSA 6**: 16 sales, newest 2026-12-05 at $750
+- **PSA 5**: 14 sales, newest 2026-11-22 at $372
+- **PSA 4**: 6 sales, newest 2026-12-07 at $500
+- **PSA 3**: 8 sales, newest 2026-10-11 at $248
+- **PSA 2**: 11 sales, newest 2026-12-04 at $230
+- **PSA 1**: 13 sales, newest 2026-11-17 at $350
+- **CGC 10**: 5 sales, newest 2026-12-06 at $1,780
+- **CGC 9.5**: 1 sale, newest 2026-04-30 at $1,200
+- **CGC 9**: 3 sales, newest 2026-11-01 at $1,412
+- **CGC 8.5**: 5 sales, newest 2026-11-01 at $1,350
+- **CGC 8**: 4 sales, newest 2026-11-01 at $990
+- **CGC 7**: 1 sale, newest 2026-11-08 at $576
+- **BGS 10**: 2 sales, newest 2026-07-09 at $19,393
+- **BGS 9.5**: 6 sales, newest 2026-11-19 at $1,795
+- **BGS 9**: 6 sales, newest 2026-10-25 at $1,657
+- **BGS 8.5**: 6 sales, newest 2026-08-09 at $873
+- **BGS 8**: 2 sales, newest 2026-05-22 at $700
+- **BGS 2.5**: 1 sale, newest 2026-08-11 at $130
+- **BGS 6**: 1 sale, newest 2026-10-14 at $675
+- **CGC 3**: 1 sale, newest 2026-04-29 at $120
+- **CGC 4**: 2 sales, newest 2026-10-22 at $350
+- **CGC 5**: 1 sale, newest 2026-10-04 at $350
+- **CGC 5.5**: 2 sales, newest 2026-11-23 at $435
+- **CGC 6.5**: 2 sales, newest 2026-09-24 at $539
+- **CGC 7.5**: 3 sales, newest 2026-10-09 at $785
+- **CGC Authentic**: 2 sales, newest 2026-07-12 at $89
+- **PSA 8.5**: 3 sales, newest 2026-11-19 at $1,200
+- **PSA Authentic**: 2 sales, newest 2026-03-29 at $153
+- **SGC 2**: 1 sale, newest 2026-03-06 at $150
 
 ## 2004 Pokémon EX FireRed & LeafGreen Bulbasaur #54 Reverse Holo
 `bulbasaur-ex-firered-leafgreen-reverse-holo-54` · checked 2026-12-08 · eBay, Alt, Goldin, Heritage, Fanatics
@@ -36681,9 +36710,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2026-01-04 at $61
 
 ## 2005 Pokémon EX Emerald Blaziken #1 Holo
-`blaziken-ex-emerald-holo-1` · checked 2026-12-08 · eBay
+`blaziken-ex-emerald-holo-1` · checked 2026-12-12 · eBay, https://alt.xyz/itm/9ec122a3-ea11-478c-b175-485c6b078165/sold
 
-- **PSA 9**: 2 sales, newest 2026-03-13 at $136
+- **PSA 10**: 9 sales, newest 2026-11-15 at $4,560
+- **PSA 9**: 14 sales, newest 2026-11-22 at $385
+- **PSA 8**: 16 sales, newest 2026-10-19 at $450
+- **PSA 7**: 6 sales, newest 2026-11-15 at $112
+- **PSA 6**: 3 sales, newest 2026-08-17 at $31
+- **PSA 5**: 6 sales, newest 2026-08-18 at $50
+- **PSA 4**: 1 sale, newest 2026-01-31 at $17
+- **PSA 1**: 1 sale, newest 2026-10-25 at $96
+- **CGC 10**: 9 sales, newest 2026-11-07 at $1,200
+- **CGC 9.5**: 3 sales, newest 2026-12-06 at $162
+- **CGC 9**: 3 sales, newest 2026-08-30 at $87
+- **CGC 8.5**: 7 sales, newest 2026-10-31 at $75
+- **CGC 8**: 2 sales, newest 2026-11-16 at $59
+- **BGS 9.5**: 2 sales, newest 2026-11-17 at $2,950
+- **BGS 9**: 1 sale, newest 2026-05-21 at $126
+- **BGS 8.5**: 1 sale, newest 2026-07-12 at $38
+- **BGS 8**: 1 sale, newest 2026-07-16 at $125
+- **CGC 4**: 1 sale, newest 2026-09-13 at $17
+- **CGC 7.5**: 1 sale, newest 2026-09-28 at $55
 
 ## 2005 Pokémon EX Emerald Blaziken #1 Reverse Holo
 `blaziken-ex-emerald-reverse-holo-1` · checked 2026-12-09 · eBay, https://alt.xyz/itm/c9f29b9b-77f0-454b-9275-0daf1b44c86b/sold
@@ -45825,11 +45872,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 3 sales, newest 2026-11-01 at $109
 
 ## 2007 Pokémon Japanese Diamond & Pearl Secret of the Lakes Blissey Holo
-`blissey-japanese-diamond-pearl-secret-of-the-lakes-holo` · checked 2026-12-08 · -
+`blissey-japanese-diamond-pearl-secret-of-the-lakes-holo` · checked 2026-12-12 · https://alt.xyz/itm/83b00d3c-b502-4884-a4df-b576144dc224/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-01 at $435
+- **PSA 10**: 4 sales, newest 2026-10-30 at $600
 - **PSA 9**: 6 sales, newest 2026-10-31 at $85
 - **PSA 8**: 1 sale, newest 2026-11-21 at $49
+- **PSA 7**: 1 sale, newest 2026-07-12 at $24
 
 ## 2007 Pokémon Japanese Diamond & Pearl Secret of the Lakes Celebi Holo
 `celebi-japanese-diamond-pearl-secret-of-the-lakes-holo` · checked 2026-12-09 · https://alt.xyz/itm/9cafb19d-2348-4148-a529-1fbb0722984e/sold
@@ -55309,10 +55357,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 1 sale, newest 2026-04-05 at $57
 
 ## Pokémon Japanese Diamond & Pearl Secret Of The Lakes Bronzong Holo
-`bronzong-japanese-diamond-pearl-secret-of-the-lakes-holo` · checked 2026-12-08 · -
+`bronzong-japanese-diamond-pearl-secret-of-the-lakes-holo` · checked 2026-12-12 · https://alt.xyz/itm/792e645b-ebd4-46c8-abef-4f31f62b8902/sold
 
-- **PSA 10**: 5 sales, newest 2026-10-11 at $240
-- **PSA 9**: 1 sale, newest 2026-02-24 at $30
+- **PSA 10**: 5 sales, newest 2026-10-01 at $150
+- **PSA 9**: 2 sales, newest 2026-09-09 at $31
+- **PSA 1**: 1 sale, newest 2026-12-06 at $26
 
 ## Pokémon Japanese Diamond & Pearl Secret Of The Lakes Magmortar Lv.X Holo
 `magmortar-lv-x-japanese-diamond-pearl-secret-of-the-lakes-holo` · checked 2026-12-10 · https://alt.xyz/itm/ef56f777-6670-484c-a738-d5fd39e69665/sold
