@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 266269 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 266458 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -27337,9 +27337,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG**: 1 sale, newest 2026-09-04 at $113
 
 ## 2002 Pokémon Legendary Collection Holo Dark Vaporeon #9/110
-`dark-vaporeon-legendary-collection-holo-9` · checked 2026-12-03 · Fanatics
+`dark-vaporeon-legendary-collection-holo-9` · checked 2026-12-12 · Fanatics, https://alt.xyz/itm/c4409b2f-9b3b-4a0b-916a-1f3b87cece70/sold
 
-- **PSA 7**: 1 sale, newest 2026-12-01 at $129
+- **PSA 10**: 2 sales, newest 2026-09-13 at $66,000
+- **PSA 9**: 14 sales, newest 2026-11-22 at $621
+- **PSA 8**: 16 sales, newest 2026-12-09 at $200
+- **PSA 7**: 14 sales, newest 2026-12-01 at $129
+- **PSA 6**: 6 sales, newest 2026-10-04 at $150
+- **PSA 5**: 3 sales, newest 2026-10-15 at $63
+- **PSA 4**: 2 sales, newest 2026-08-31 at $78
+- **PSA 1**: 1 sale, newest 2025-12-23 at $80
+- **CGC 10**: 13 sales, newest 2026-12-06 at $1,680
+- **CGC 9.5**: 1 sale, newest 2026-09-07 at $318
+- **CGC 9**: 6 sales, newest 2026-12-02 at $199
+- **CGC 8.5**: 5 sales, newest 2026-11-24 at $214
+- **CGC 8**: 5 sales, newest 2026-11-08 at $144
+- **CGC 7**: 3 sales, newest 2026-10-28 at $166
+- **BGS 9**: 1 sale, newest 2026-08-21 at $600
+- **BGS 6.5**: 1 sale, newest 2026-05-07 at $75
+- **BGS 7.5**: 1 sale, newest 2026-08-26 at $203
+- **BGS Authentic**: 1 sale, newest 2026-07-14 at $129
+- **CGC 3.5**: 1 sale, newest 2026-09-22 at $71
+- **CGC 5.5**: 4 sales, newest 2026-11-30 at $78
+- **CGC 6**: 5 sales, newest 2026-10-12 at $70
+- **CGC 6.5**: 3 sales, newest 2026-08-01 at $60
+- **CGC 7.5**: 2 sales, newest 2026-11-29 at $87
+- **PSA 8.5**: 1 sale, newest 2026-02-10 at $250
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Alakazam #1/110
 `alakazam-legendary-collection-reverse-holo-1` · checked 2026-12-09 · Alt, Fanatics, eBay (3-year), Heritage, Goldin, https://alt.xyz/itm/67a9af74-7583-4be8-8672-50a3b726feb9/sold
@@ -29221,10 +29244,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2026-06-28 at $290
 
 ## 2002 Pokémon Neo Destiny 1st Edition Dark Typhlosion #10/105 Holo
-`dark-typhlosion-neo-destiny-1st-edition-holo-10` · checked 2026-12-04 · Fanatics
+`dark-typhlosion-neo-destiny-1st-edition-holo-10` · checked 2026-12-12 · Fanatics, https://alt.xyz/itm/32aa9a87-c13f-4603-9c2d-d682029099a8/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-16 at $10,200
-- **PSA 8**: 1 sale, newest 2026-11-23 at $504
+- **PSA 10**: 15 sales, newest 2026-11-26 at $19,597
+- **PSA 9**: 16 sales, newest 2026-11-26 at $576
+- **PSA 8**: 15 sales, newest 2026-11-29 at $610
+- **PSA 7**: 8 sales, newest 2026-11-02 at $510
+- **PSA 6**: 3 sales, newest 2026-03-28 at $325
+- **PSA 5**: 1 sale, newest 2026-08-24 at $510
+- **PSA 2**: 1 sale, newest 2026-07-26 at $311
+- **PSA 1**: 2 sales, newest 2026-10-17 at $350
+- **CGC 10**: 5 sales, newest 2026-11-15 at $4,000
+- **CGC 9**: 7 sales, newest 2026-11-08 at $927
+- **CGC 8.5**: 2 sales, newest 2026-09-11 at $650
+- **CGC 8**: 3 sales, newest 2026-10-13 at $675
+- **BGS 8.5**: 1 sale, newest 2026-03-08 at $360
+- **CGC 5**: 1 sale, newest 2026-04-05 at $138
+- **CGC 7.5**: 1 sale, newest 2026-03-01 at $275
 
 ## 2002 Pokémon Neo Destiny 1st Edition Light Arcanine #12/105 Holo
 `light-arcanine-neo-destiny-1st-edition-holo-12` · checked 2026-12-10 · Fanatics, https://alt.xyz/itm/8bbe6e1a-0cf8-4439-81fb-276154522cc6/sold
