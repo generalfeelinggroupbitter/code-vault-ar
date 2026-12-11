@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 232582 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 232906 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -24026,18 +24026,39 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-11-26 at $29,296
 
 ## 2002 Pokémon Expedition Holo Tyranitar #29/165
-`tyranitar-expedition-holo-29` · checked 2026-12-04 · Fanatics, Goldin
+`tyranitar-expedition-holo-29` · checked 2026-12-11 · Fanatics, Goldin, https://alt.xyz/itm/28bcb9f2-dff7-47fd-9b6b-2ad82d4b5706/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-30 at $17,400
-- **PSA 9**: 4 sales, newest 2026-11-23 at $2,520
-- **PSA 8**: 3 sales, newest 2026-03-16 at $866
-- **PSA 6**: 2 sales, newest 2023-12-01 at $60
-- **PSA 4**: 1 sale, newest 2023-12-22 at $32
-- **PSA 3**: 1 sale, newest 2023-06-16 at $25
-- **CGC 9.5**: 1 sale, newest 2024-02-18 at $305
-- **CGC 9**: 1 sale, newest 2026-11-30 at $1,470
-- **BGS 9**: 1 sale, newest 2025-08-22 at $580
-- **CGC 6.5**: 1 sale, newest 2026-11-23 at $384
+- **PSA 10**: 16 sales, newest 2026-11-26 at $33,000
+- **PSA 9**: 10 sales, newest 2026-12-06 at $3,950
+- **PSA 8**: 15 sales, newest 2026-12-06 at $2,025
+- **PSA 7**: 16 sales, newest 2026-11-07 at $785
+- **PSA 6**: 18 sales, newest 2026-12-06 at $536
+- **PSA 5**: 15 sales, newest 2026-10-13 at $500
+- **PSA 4**: 10 sales, newest 2026-09-10 at $375
+- **PSA 3**: 4 sales, newest 2026-11-12 at $241
+- **PSA 2**: 7 sales, newest 2026-10-07 at $300
+- **PSA 1**: 16 sales, newest 2026-11-01 at $350
+- **CGC 10**: 7 sales, newest 2026-11-04 at $4,245
+- **CGC 9.5**: 6 sales, newest 2026-12-06 at $3,500
+- **CGC 9**: 12 sales, newest 2026-11-29 at $1,470
+- **CGC 8.5**: 5 sales, newest 2026-11-14 at $1,279
+- **CGC 8**: 4 sales, newest 2026-09-11 at $809
+- **CGC 7**: 2 sales, newest 2026-10-18 at $580
+- **BGS 9.5**: 2 sales, newest 2026-09-02 at $2,431
+- **BGS 9**: 13 sales, newest 2026-11-12 at $2,101
+- **BGS 8.5**: 10 sales, newest 2026-10-08 at $1,152
+- **BGS 8**: 2 sales, newest 2026-09-22 at $335
+- **BGS 6.5**: 2 sales, newest 2026-11-11 at $208
+- **BGS 7**: 1 sale, newest 2026-04-05 at $360
+- **BGS 7.5**: 2 sales, newest 2026-07-28 at $403
+- **CGC 3.5**: 1 sale, newest 2026-03-09 at $115
+- **CGC 4.5**: 1 sale, newest 2026-03-18 at $200
+- **CGC 5.5**: 3 sales, newest 2026-09-29 at $400
+- **CGC 6**: 3 sales, newest 2026-10-06 at $599
+- **CGC 6.5**: 6 sales, newest 2026-12-04 at $450
+- **CGC 7.5**: 5 sales, newest 2026-11-01 at $1,000
+- **CGC Authentic**: 1 sale, newest 2026-04-19 at $276
+- **PSA 1.5**: 1 sale, newest 2026-04-02 at $225
 
 ## 2002 Pokémon Expedition Holo Weezing #32/165
 `weezing-expedition-holo-32` · checked 2026-12-04 · Fanatics, Goldin
@@ -49090,9 +49111,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2026-07-11 at $42
 
 ## 2023 Pokémon Obsidian Flames Tyranitar ex #211 Full Art Ultra Rare
-`tyranitar-ex-obsidian-flames-ultra-rare-211` · checked 2026-12-06 · eBay (3-year)
+`tyranitar-ex-obsidian-flames-ultra-rare-211` · checked 2026-12-11 · eBay (3-year), https://alt.xyz/itm/c4397444-3608-4656-8bf3-179406b96e9f/sold
 
-- **PSA 10**: 3 sales, newest 2026-04-11 at $70
+- **PSA 10**: 16 sales, newest 2026-12-09 at $38
+- **PSA 9**: 12 sales, newest 2026-12-08 at $30
+- **PSA 8**: 13 sales, newest 2026-11-28 at $21
+- **PSA 6**: 1 sale, newest 2026-11-04 at $6
+- **CGC 10**: 15 sales, newest 2026-12-06 at $16
+- **CGC 9.5**: 16 sales, newest 2026-11-01 at $25
+- **CGC 9**: 16 sales, newest 2026-12-06 at $13
+- **CGC 8.5**: 10 sales, newest 2026-11-29 at $12
+- **CGC 8**: 1 sale, newest 2026-05-07 at $30
+- **BGS 9.5**: 3 sales, newest 2026-10-06 at $55
+- **BGS 9**: 3 sales, newest 2026-10-15 at $16
+- **BGS 8.5**: 2 sales, newest 2026-08-26 at $17
+- **CGC Pristine 10**: 10 sales, newest 2026-11-13 at $75
+- **PSA 8.5**: 1 sale, newest 2026-04-21 at $15
+- **SGC 10**: 7 sales, newest 2026-08-06 at $26
+- **SGC 9.5**: 1 sale, newest 2026-05-30 at $12
 
 ## 2023 Pokémon Paldea Evolved Chien-Pao ex #261 Special Illustration Rare
 `chien-pao-ex-paldea-evolved-special-illustration-rare-261` · checked 2026-12-07 · -
