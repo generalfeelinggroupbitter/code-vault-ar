@@ -6104,3 +6104,5 @@ dark-typhlosion-neo-destiny-1st-edition-holo-10 | ONEREAD-DONE | 2026-12-12 | re
 dark-vaporeon-legendary-collection-holo-9 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 111 from Alt; pop 37 grades
 darkrai-lv-x-diamond-pearl-black-star-promo-dp19-holo | ONEREAD-DONE | 2026-12-12 | replaced 116 sales of the last 12 months with 117 from Alt; pop 21 grades
 darkrai-lv-x-japanese-dp-shining-darkness-1st-edition-holo | ONEREAD-DONE | 2026-12-12 | replaced 43 sales of the last 12 months with 45 from Alt; pop 24 grades
+deck-battle-extra-rule-japanese-vending-series-3 | ONEREAD-DONE | 2026-12-12 | replaced 3 sales of the last 12 months with 74 from Alt; pop 23 grades
+deoxys-ex-emerald-holo-2 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 117 from Alt; pop 33 grades

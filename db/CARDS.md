@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 266461 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 266648 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -7919,9 +7919,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 3 sales, newest 2026-12-08 at $100
 
 ## 1998 Pokémon Japanese Vending Series 3 Deck Battle (Extra Rule)
-`deck-battle-extra-rule-japanese-vending-series-3` · checked 2026-12-05 · eBay
+`deck-battle-extra-rule-japanese-vending-series-3` · checked 2026-12-12 · eBay, https://alt.xyz/itm/4a8e5a46-ff15-4b47-9852-5ff7764fd92e/sold
 
-- **PSA 10**: 3 sales, newest 2026-03-29 at $137
+- **PSA 10**: 16 sales, newest 2026-12-09 at $218
+- **PSA 9**: 16 sales, newest 2026-12-10 at $47
+- **PSA 8**: 4 sales, newest 2026-10-27 at $49
+- **PSA 7**: 3 sales, newest 2026-09-06 at $26
+- **PSA 6**: 5 sales, newest 2026-09-02 at $60
+- **PSA 4**: 2 sales, newest 2026-12-07 at $25
+- **CGC 10**: 13 sales, newest 2026-12-02 at $68
+- **CGC 9.5**: 3 sales, newest 2026-09-11 at $34
+- **CGC 9**: 5 sales, newest 2026-11-17 at $46
+- **CGC 8**: 2 sales, newest 2026-08-02 at $40
+- **BGS 9**: 1 sale, newest 2026-07-20 at $40
+- **CGC 6**: 2 sales, newest 2026-01-18 at $12
+- **CGC 6.5**: 1 sale, newest 2026-09-20 at $31
+- **CGC Pristine 10**: 1 sale, newest 2026-09-27 at $275
 
 ## 1998 Pokémon Japanese Vending Series 3 Deck Exchange (Extra Rule)
 `deck-exchange-extra-rule-japanese-vending-series-3` · checked 2026-12-10 · eBay, https://alt.xyz/itm/d74abafe-bf5f-4256-8583-75026e6a38ef/sold
@@ -37301,10 +37314,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-07-12 at $71
 
 ## 2005 Pokémon EX Emerald Deoxys #2 Holo
-`deoxys-ex-emerald-holo-2` · checked 2026-12-08 · eBay
+`deoxys-ex-emerald-holo-2` · checked 2026-12-12 · eBay, https://alt.xyz/itm/65c95c6d-0051-423a-bf62-a2be92eb6f5d/sold
 
-- **PSA 10**: 1 sale, newest 2025-12-27 at $1,775
-- **PSA 9**: 2 sales, newest 2025-11-09 at $175
+- **PSA 10**: 9 sales, newest 2026-11-19 at $10,430
+- **PSA 9**: 15 sales, newest 2026-12-06 at $630
+- **PSA 8**: 15 sales, newest 2026-11-25 at $425
+- **PSA 7**: 13 sales, newest 2026-12-08 at $168
+- **PSA 6**: 8 sales, newest 2026-11-29 at $103
+- **PSA 5**: 4 sales, newest 2026-10-27 at $168
+- **PSA 4**: 1 sale, newest 2026-10-17 at $150
+- **PSA 1**: 4 sales, newest 2026-10-23 at $200
+- **CGC 10**: 13 sales, newest 2026-10-21 at $1,775
+- **CGC 9**: 15 sales, newest 2026-10-16 at $520
+- **CGC 8.5**: 5 sales, newest 2026-06-21 at $144
+- **CGC 8**: 5 sales, newest 2026-12-05 at $183
+- **CGC 7**: 2 sales, newest 2026-03-01 at $40
+- **BGS 9.5**: 2 sales, newest 2026-11-19 at $1,026
+- **BGS 9**: 1 sale, newest 2026-07-06 at $450
+- **CGC 4**: 1 sale, newest 2026-09-20 at $23
+- **CGC 6**: 1 sale, newest 2026-12-06 at $60
+- **CGC 7.5**: 1 sale, newest 2026-10-06 at $170
+- **CGC Authentic**: 3 sales, newest 2026-11-08 at $60
+- **PSA 8.5**: 1 sale, newest 2026-09-24 at $501
 
 ## 2005 Pokémon EX Emerald Deoxys #2 Reverse Holo
 `deoxys-ex-emerald-reverse-holo-2` · checked 2026-12-10 · Fanatics, https://alt.xyz/itm/3ec7dd4a-e51c-4199-aefc-a6db10bcbdff/sold
