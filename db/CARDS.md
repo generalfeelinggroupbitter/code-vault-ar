@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 268882 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 268955 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -701,9 +701,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 3**: 1 sale, newest 2026-11-05 at $24
 
 ## 1995 Pokémon Japanese Topsun Green Back Jolteon #135
-`jolteon-japanese-topsun-green-back-135` · checked 2026-12-05 · -
+`jolteon-japanese-topsun-green-back-135` · checked 2026-12-12 · https://alt.xyz/itm/bf787eee-cd5f-4c56-bba9-133542f49fd5/sold
 
-- **PSA 10**: 1 sale, newest 2024-03-22 at $300
+- **PSA 10**: 4 sales, newest 2026-11-01 at $900
+- **PSA 9**: 6 sales, newest 2026-12-02 at $112
+- **PSA 6**: 1 sale, newest 2026-09-13 at $25
+- **PSA 5**: 1 sale, newest 2026-09-06 at $26
+- **PSA 3**: 1 sale, newest 2026-10-04 at $40
 
 ## 1995 Pokémon Japanese Topsun Green Back Kabuto #140
 `kabuto-japanese-topsun-green-back-140` · checked 2026-12-10 · https://alt.xyz/itm/344e33f0-0bbb-43d0-823e-1a4ad46c02f5/sold
@@ -42037,10 +42041,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-10-23 at $340
 
 ## 2006 Pokémon EX Holon Phantoms Kabutops #9 Reverse Holo
-`kabutops-ex-holon-phantoms-reverse-holo-9` · checked 2026-12-07 · eBay
+`kabutops-ex-holon-phantoms-reverse-holo-9` · checked 2026-12-12 · eBay, https://alt.xyz/itm/d57a26a9-3194-4cde-bc2a-ca5a6eadd17c/sold
 
-- **PSA 10**: 1 sale, newest 2024-01-30 at $350
-- **PSA 8**: 1 sale, newest 2026-03-25 at $250
+- **PSA 10**: 5 sales, newest 2026-05-17 at $6,200
+- **PSA 9**: 16 sales, newest 2026-10-26 at $1,800
+- **PSA 8**: 12 sales, newest 2026-10-26 at $1,000
+- **PSA 7**: 7 sales, newest 2026-11-23 at $243
+- **PSA 6**: 1 sale, newest 2026-08-26 at $175
+- **PSA 5**: 2 sales, newest 2026-07-12 at $87
+- **PSA 4**: 3 sales, newest 2026-07-23 at $133
+- **CGC 10**: 3 sales, newest 2026-08-30 at $630
+- **CGC 9.5**: 2 sales, newest 2026-10-04 at $500
+- **CGC 9**: 1 sale, newest 2026-06-21 at $198
+- **CGC 8.5**: 6 sales, newest 2026-11-16 at $355
+- **CGC 8**: 1 sale, newest 2026-02-10 at $67
+- **BGS 9**: 2 sales, newest 2026-07-12 at $214
+- **CGC 5.5**: 1 sale, newest 2026-01-03 at $80
+- **CGC 6**: 1 sale, newest 2026-05-03 at $65
 
 ## 2006 Pokémon EX Holon Phantoms Kingdra #10 Holo
 `kingdra-ex-holon-phantoms-holo-10` · checked 2026-12-10 · eBay, https://alt.xyz/itm/005c30a0-ce6e-42ec-9700-0d06e02f93e6/sold

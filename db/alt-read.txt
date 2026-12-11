@@ -6153,3 +6153,5 @@ ivysaur-ex-firered-leafgreen-reverse-holo-35 | ONEREAD-DONE | 2026-12-12 | repla
 jasmine-s-steelix-japanese-vs-series-1st-edition-holo-32 | ONEREAD-DONE | 2026-12-12 | replaced 17 sales of the last 12 months with 84 from Alt; pop 37 grades
 jigglypuff-japanese-topsun-blue-back-39 | ONEREAD-DONE | 2026-12-12 | replaced 0 sales of the last 12 months with 14 from Alt; pop 10 grades
 jolteon-japanese-diamond-pearl-dawn-dash-1st-edition-holo-162 | ONEREAD-DONE | 2026-12-12 | replaced 17 sales of the last 12 months with 18 from Alt; pop 6 grades
+jolteon-japanese-topsun-green-back-135 | ONEREAD-DONE | 2026-12-12 | replaced 0 sales of the last 12 months with 12 from Alt; pop 9 grades
+kabutops-ex-holon-phantoms-reverse-holo-9 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 62 from Alt; pop 32 grades
