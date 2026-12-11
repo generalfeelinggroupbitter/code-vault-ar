@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 259048 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 258967 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -48400,9 +48400,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2026-11-16 at $285
 
 ## 2010 Pokémon Heartgold & Soulsilver Undaunted German #10 Umbreon Holo
-`umbreon-undaunted-german-holo-10` · checked 2026-12-08 · -
+`umbreon-undaunted-german-holo-10` · checked 2026-12-12 · https://alt.xyz/itm/ab3301d8-d424-4082-8176-ee621317ad5b/sold
 
-- **CGC 9**: 1 sale, newest 2026-10-15 at $306
+- **CGC 6**: 2 sales, newest 2026-11-15 at $34
+- **CGC Authentic**: 1 sale, newest 2026-09-27 at $49
 
 ## 2010 Pokémon HeartGold & SoulSilver Undaunted Umbreon #86 Holo
 `umbreon-undaunted-86-holo` · checked 2026-12-07 · -
@@ -48511,17 +48512,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8.5**: 1 sale, newest 2026-08-17 at $118
 
 ## 2010 Pokémon Japanese HeartGold & SoulSilver Reviving Legends 1st Edition Tyranitar #44 Holo
-`tyranitar-japanese-reviving-legends-1st-edition-holo-44` · checked 2026-12-08 · -
+`tyranitar-japanese-reviving-legends-1st-edition-holo-44` · checked 2026-12-12 · https://alt.xyz/itm/ca072064-ebdb-4ffe-acd9-f68f33c5a521/sold
 
-- **PSA 10**: 82 sales, newest 2026-12-06 at $1,470
-- **PSA 9**: 33 sales, newest 2026-12-07 at $435
+- **PSA 10**: 14 sales, newest 2026-12-06 at $1,470
+- **PSA 9**: 16 sales, newest 2026-12-07 at $435
 - **PSA 8**: 7 sales, newest 2026-11-24 at $203
 - **PSA 7**: 2 sales, newest 2026-08-21 at $200
+- **PSA 5**: 1 sale, newest 2026-09-22 at $111
 - **CGC 10**: 2 sales, newest 2026-08-02 at $850
 - **CGC 9.5**: 1 sale, newest 2026-10-08 at $499
 - **CGC 9**: 1 sale, newest 2026-05-07 at $187
 - **CGC 8**: 1 sale, newest 2026-01-06 at $70
 - **BGS 10**: 1 sale, newest 2026-10-11 at $3,840
+- **CGC 4**: 1 sale, newest 2026-12-06 at $51
 
 ## 2010 Pokémon Japanese LEGEND Promo Center Giveaway Shopping Pikachu #79
 `giveaway-shopping-pikachu-legend-promo-center-79` · checked 2026-12-07 · -

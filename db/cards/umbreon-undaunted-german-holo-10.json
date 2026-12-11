@@ -18,13 +18,25 @@
  "searched": [
   "Alt"
  ],
- "asOf": "2026-12-08",
+ "asOf": "2026-12-12",
  "sales": [
   {
-   "d": "2026-10-15",
-   "g": "CGC 9",
-   "usd": 306.0,
-   "v": "Alt-reported eBay (best offer)"
+   "d": "2026-11-15",
+   "g": "CGC 6",
+   "usd": 34,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-27",
+   "g": "CGC Authentic",
+   "usd": 49,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-07-19",
+   "g": "CGC 6",
+   "usd": 50,
+   "v": "Alt-reported eBay (auction)"
   }
  ],
  "story": [
@@ -39,6 +51,39 @@
   [
    "Collector note",
    "Its attack Quick Blow first appeared as Quick Attack on Sabrina's Abra in Gym Challenge."
+  ]
+ ],
+ "sources": [
+  "https://alt.xyz/itm/ab3301d8-d424-4082-8176-ee621317ad5b/sold"
+ ],
+ "pop": [
+  [
+   "CGC 8.5",
+   2
+  ],
+  [
+   "CGC 8",
+   1
+  ],
+  [
+   "CGC 7.5",
+   4
+  ],
+  [
+   "CGC 7",
+   2
+  ],
+  [
+   "CGC 6",
+   2
+  ],
+  [
+   "CGC 5",
+   1
+  ],
+  [
+   "CGC Authentic",
+   1
   ]
  ]
 }

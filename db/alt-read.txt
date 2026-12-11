@@ -5662,3 +5662,5 @@ sylveon-vmax-evolving-skies-alt-art-212 | ONEREAD-DONE | 2026-12-11 | replaced 3
 tohoku-pikachu-special-box-promo-center-260 | ONEREAD-DONE | 2026-12-11 | replaced 5 sales of the last 12 months with 211 from Alt; pop 33 grades
 tohoku-reopening-pikachu-promo-center-88 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 84 from Alt; pop 34 grades
 tropical-wind-1999-tropical-mega-battle-promo | ONEREAD-DONE | 2026-12-11 | replaced 5 sales of the last 12 months with 20 from Alt; pop 35 grades
+tyranitar-japanese-reviving-legends-1st-edition-holo-44 | ONEREAD-DONE | 2026-12-12 | replaced 129 sales of the last 12 months with 46 from Alt; pop 35 grades
+umbreon-undaunted-german-holo-10 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 3 from Alt; pop 7 grades
