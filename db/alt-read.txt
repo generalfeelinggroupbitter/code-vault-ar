@@ -5613,3 +5613,5 @@ persian-poke-ball-reverse-japanese-151-053 | ONEREAD-DONE | 2026-12-11 | replace
 pichu-japanese-base-expansion-pack-1st-edition-holo-114 | ONEREAD-DONE | 2026-12-11 | replaced 8 sales of the last 12 months with 17 from Alt; pop 21 grades
 pichu-japanese-soulsilver-collection-1st-edition-holo-31 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 62 from Alt; pop 30 grades
 pikachu-ar-japanese-151-173 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 214 from Alt; pop 35 grades
+pikachu-crown-zenith-gg30 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 199 from Alt; pop 32 grades
+pikachu-illustrator-1998-corocoro-promo | ONEREAD-DONE | 2026-12-11 | replaced 12 sales of the last 12 months with 13 from Alt; pop 18 grades

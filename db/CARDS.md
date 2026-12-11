@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 256535 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 256733 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -6087,12 +6087,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2026-11-30 at $4,320
 
 ## 1998 Pokémon Japanese CoroCoro Comics Illustrator Pikachu Promo
-`pikachu-illustrator-1998-corocoro-promo` · checked 2026-12-03 · Alt, Fanatics, Goldin, Heritage, Online auction, PWCC
+`pikachu-illustrator-1998-corocoro-promo` · checked 2026-12-11 · Alt, Fanatics, Goldin, Heritage, Online auction, PWCC, https://alt.xyz/itm/17888d26-c780-454e-83fe-615de0c75f48/sold
 
-- **PSA 10**: 1 sale, newest 2026-02-16 at $16,492,000
+- **PSA 10**: 1 sale, newest 2026-02-15 at $16,492,000
 - **PSA 9**: 7 sales, newest 2026-10-22 at $3,237,954
 - **PSA 8**: 3 sales, newest 2025-06-27 at $360,000
 - **PSA 7**: 1 sale, newest 2022-02-24 at $720,000
+- **PSA 6**: 1 sale, newest 2026-12-06 at $1,159,000
+- **PSA 5**: 1 sale, newest 2026-05-17 at $344,040
+- **PSA 4**: 1 sale, newest 2026-02-12 at $680,000
 - **CGC 10**: 1 sale, newest 2023-09 at $495,000
 - **CGC 9.5**: 1 sale, newest 2022-10 at $672,000
 - **CGC 9**: 2 sales, newest 2026-09-19 at $2,806,271
@@ -6102,9 +6105,8 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8.5**: 1 sale, newest 2026-08-15 at $1,006,500
 - **PSA 7.5**: 1 sale, newest 2023-09-14 at $289,200
 - **PSA 8.5**: 3 sales, newest 2026-06-27 at $843,750
-- **PSA Authentic**: 1 sale, newest 2026-08-10 at $585,600
+- **PSA Authentic**: 1 sale, newest 2026-08-09 at $585,600
 - **PSA Authentic Altered**: 1 sale, newest 2023-12-17 at $137,500
-- **TAG 8**: 2 sales, newest 2026-11-30 at $1,830,012
 
 ## 1998 Pokémon Japanese Family Event Trophy Kangaskhan #115 Holo
 `kangaskhan-family-event-trophy-1998-jp` · checked 2026-12-03 · Alt, Fanatics, Goldin, Heritage, eBay
@@ -51645,9 +51647,34 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 3 sales, newest 2026-09-25 at $100
 
 ## 2023 Pokémon Crown Zenith Pikachu #GG30 Galarian Gallery
-`pikachu-crown-zenith-gg30` · checked 2026-12-06 · Fanatics Collect, Goldin, Heritage
+`pikachu-crown-zenith-gg30` · checked 2026-12-11 · Fanatics Collect, Goldin, Heritage, https://alt.xyz/itm/325daebe-1ab6-4465-9729-52110ceda642/sold
 
-- **CGC 10**: 2 sales, newest 2026-12-06 at $74
+- **PSA 10**: 13 sales, newest 2026-12-10 at $475
+- **PSA 9**: 13 sales, newest 2026-12-07 at $50
+- **PSA 8**: 16 sales, newest 2026-12-07 at $50
+- **PSA 7**: 15 sales, newest 2026-07-16 at $32
+- **PSA 6**: 3 sales, newest 2026-09-02 at $28
+- **PSA 5**: 1 sale, newest 2026-09-02 at $33
+- **PSA 4**: 1 sale, newest 2026-10-28 at $15
+- **PSA 3**: 1 sale, newest 2026-11-03 at $25
+- **PSA 1**: 1 sale, newest 2026-10-15 at $79
+- **CGC 10**: 16 sales, newest 2026-12-07 at $95
+- **CGC 9.5**: 15 sales, newest 2026-12-06 at $30
+- **CGC 9**: 16 sales, newest 2026-12-04 at $46
+- **CGC 8.5**: 16 sales, newest 2026-11-25 at $31
+- **CGC 8**: 6 sales, newest 2026-11-22 at $31
+- **CGC 7**: 5 sales, newest 2026-12-06 at $20
+- **BGS 9.5**: 4 sales, newest 2026-10-29 at $169
+- **BGS 9**: 5 sales, newest 2026-11-18 at $50
+- **CGC 5.5**: 1 sale, newest 2026-04-06 at $29
+- **CGC 6.5**: 1 sale, newest 2026-09-13 at $34
+- **CGC 7.5**: 5 sales, newest 2026-09-27 at $31
+- **CGC Authentic**: 16 sales, newest 2026-11-24 at $31
+- **CGC Pristine 10**: 16 sales, newest 2026-10-31 at $504
+- **PSA Authentic**: 2 sales, newest 2026-05-02 at $280
+- **SGC 10**: 7 sales, newest 2026-09-02 at $95
+- **SGC 9**: 1 sale, newest 2026-02-06 at $10
+- **SGC 9.5**: 3 sales, newest 2026-09-30 at $75
 
 ## 2023 Pokémon Crown Zenith Raikou V #GG41 Galarian Gallery
 `raikou-v-crown-zenith-gg41` · checked 2026-12-06 · Fanatics Collect, Goldin, Heritage
