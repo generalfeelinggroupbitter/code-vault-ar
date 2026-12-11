@@ -6084,3 +6084,5 @@ clefairy-japanese-vending-series-1-35 | ONEREAD-DONE | 2026-12-12 | replaced 18 
 cloyster-ex-firered-leafgreen-reverse-holo-20 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 40 from Alt; pop 24 grades
 cresselia-lv-x-japanese-diamond-pearl-moonlit-pursuit-holo | ONEREAD-DONE | 2026-12-12 | replaced 41 sales of the last 12 months with 38 from Alt; pop 23 grades
 crystal-celebi-skyridge-holo-145 | ONEREAD-DONE | 2026-12-12 | replaced 4 sales of the last 12 months with 129 from Alt; pop 51 grades
+crystal-crobat-skyridge-holo-147 | ONEREAD-DONE | 2026-12-12 | replaced 6 sales of the last 12 months with 132 from Alt; pop 43 grades
+crystal-golem-skyridge-holo-148 | ONEREAD-DONE | 2026-12-12 | replaced 10 sales of the last 12 months with 148 from Alt; pop 47 grades
