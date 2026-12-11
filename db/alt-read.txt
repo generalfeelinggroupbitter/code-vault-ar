@@ -5401,3 +5401,5 @@ electivire-japanese-diamond-pearl-space-time-creation-holo | MACHINE-FAIL | 2026
 espeon-heartgold-soulsilver-undaunted-81-holo | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: nothing
 hops-zacian-ex-journey-together-special-illustration-rare-186 | ONEREAD-DONE | 2026-12-11 | replaced 6 sales of the last 12 months with 129 from Alt; pop 29 grades
 latias-japanese-clash-of-the-blue-sky-gold-star-065 | ONEREAD-DONE | 2026-12-11 | replaced 7 sales of the last 12 months with 45 from Alt; pop 33 grades
+mudkip-japanese-rocket-gang-strikes-back-gold-star-033 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 17 from Alt; pop 27 grades
+acerolas-mischief-sar-japanese-mega-symphonia-90 | ONEREAD-DONE | 2026-12-11 | replaced 3 sales of the last 12 months with 101 from Alt; pop 27 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 242508 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 242621 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -34099,11 +34099,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1**: 1 sale, newest 2025-11-19 at $1,233
 
 ## 2004 Pokémon Japanese Rocket Gang Strikes Back Gold Star Mudkip #033 Holo Unlimited
-`mudkip-japanese-rocket-gang-strikes-back-gold-star-033` · checked 2026-12-05 · -
+`mudkip-japanese-rocket-gang-strikes-back-gold-star-033` · checked 2026-12-11 · https://alt.xyz/itm/8f256858-a3e9-43de-8226-cd451994b44a/sold
 
-- **PSA 9**: 1 sale, newest 2026-01-16 at $7,300
-- **PSA 6**: 1 sale, newest 2026-03-29 at $5,700
+- **PSA 10**: 1 sale, newest 2026-10-22 at $255,565
+- **PSA 9**: 5 sales, newest 2026-06-04 at $12,750
+- **PSA 8**: 3 sales, newest 2026-08-31 at $5,000
+- **PSA 7**: 1 sale, newest 2026-11-25 at $7,588
+- **PSA 6**: 1 sale, newest 2026-03-07 at $3,450
 - **PSA 5**: 1 sale, newest 2025-08-16 at $2,500
+- **PSA 4**: 2 sales, newest 2026-11-03 at $8,500
+- **PSA 1**: 1 sale, newest 2026-12-07 at $5,459
+- **BGS 8.5**: 1 sale, newest 2026-07-07 at $6,600
+- **BGS 8**: 2 sales, newest 2026-07-26 at $5,500
 
 ## 2004 Pokémon Japanese Rocket Gang Strikes Back Gold Star Torchic #020 Holo 1st Edition
 `torchic-japanese-rocket-gang-strikes-back-gold-star-1st-edition-020` · checked 2026-12-07 · -
@@ -52025,10 +52032,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-12-06 at $75
 
 ## 2025 Pokémon Japanese Mega Symphonia Acerola's Mischief #090 SAR
-`acerolas-mischief-sar-japanese-mega-symphonia-90` · checked 2026-12-07 · -
+`acerolas-mischief-sar-japanese-mega-symphonia-90` · checked 2026-12-11 · https://alt.xyz/itm/55d9ccfd-5324-48bf-a696-a7f09885cb1e/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-05 at $73
-- **PSA 9**: 3 sales, newest 2026-08-15 at $85
+- **PSA 10**: 14 sales, newest 2026-12-08 at $61
+- **PSA 9**: 16 sales, newest 2026-12-09 at $13
+- **PSA 8**: 9 sales, newest 2026-09-20 at $20
+- **PSA 7**: 6 sales, newest 2026-09-20 at $25
+- **PSA 6**: 2 sales, newest 2026-06-29 at $15
+- **CGC 10**: 15 sales, newest 2026-12-07 at $11
+- **CGC 9**: 4 sales, newest 2026-09-09 at $9
+- **CGC 8.5**: 5 sales, newest 2026-09-24 at $17
+- **CGC 7**: 2 sales, newest 2026-11-22 at $12
+- **BGS 10**: 3 sales, newest 2026-10-14 at $144
+- **BGS 9.5**: 10 sales, newest 2026-12-05 at $17
+- **CGC 7.5**: 1 sale, newest 2026-07-12 at $17
+- **CGC Pristine 10**: 15 sales, newest 2026-11-16 at $100
 
 ## 2025 Pokémon Japanese Mega Symphonia Mega Gardevoir ex #087 SAR
 `mega-gardevoir-ex-sar-japanese-mega-symphonia-87` · checked 2026-12-07 · -
