@@ -5547,3 +5547,5 @@ hiroshima-pikachu-special-box-promo-center-261 | ONEREAD-DONE | 2026-12-11 | rep
 ho-oh-legend-japanese-heartgold-collection-1st-edition-holo-15-16 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 68 from Alt; pop 35 grades
 ho-oh-pop-series-5-holo-1 | ONEREAD-DONE | 2026-12-11 | replaced 17 sales of the last 12 months with 4 from Alt; pop 11 grades
 horsea-of-the-seafoam-islands-japanese-vending-series-3-4 | ONEREAD-DONE | 2026-12-11 | replaced 3 sales of the last 12 months with 6 from Alt; pop 12 grades
+imakunis-corner-japanese-vending-series-3 | ONEREAD-DONE | 2026-12-11 | replaced 4 sales of the last 12 months with 62 from Alt; pop 27 grades
+kanazawa-pikachu-swsh-promo-center-144 | ONEREAD-DONE | 2026-12-11 | replaced 6 sales of the last 12 months with 153 from Alt; pop 37 grades

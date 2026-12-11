@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 252589 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 252794 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -7969,9 +7969,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-08-23 at $84
 
 ## 1998 Pokémon Japanese Vending Series 3 Imakuni?'s Corner
-`imakunis-corner-japanese-vending-series-3` · checked 2026-12-04 · Alt, eBay
+`imakunis-corner-japanese-vending-series-3` · checked 2026-12-11 · Alt, eBay, https://alt.xyz/itm/809e57e8-0ab6-45fa-b18e-6cb9b4f94ea9/sold
 
-- **PSA 10**: 9 sales, newest 2026-12-02 at $640
+- **PSA 10**: 21 sales, newest 2026-11-25 at $500
+- **PSA 9**: 9 sales, newest 2026-08-27 at $160
+- **PSA 8**: 4 sales, newest 2026-11-15 at $102
+- **PSA 7**: 1 sale, newest 2026-10-02 at $140
+- **PSA 6**: 2 sales, newest 2026-09-24 at $110
+- **CGC 10**: 10 sales, newest 2026-10-22 at $250
+- **CGC 9**: 4 sales, newest 2026-03-09 at $26
+- **CGC 8.5**: 2 sales, newest 2026-10-18 at $100
+- **CGC 8**: 2 sales, newest 2026-11-24 at $80
+- **CGC 7**: 1 sale, newest 2026-04-12 at $79
+- **BGS 9.5**: 2 sales, newest 2026-04-20 at $36
+- **BGS 8.5**: 1 sale, newest 2026-07-03 at $76
+- **CGC 5.5**: 1 sale, newest 2026-01-19 at $35
+- **CGC Pristine 10**: 7 sales, newest 2026-12-07 at $291
 
 ## 1998 Pokémon Japanese Vending Series 3 Imakuni?'s Nasty Plot
 `imakunis-nasty-plot-japanese-vending-series-3` · checked 2026-12-10 · eBay, https://alt.xyz/itm/efba9b5a-2da9-4517-9593-4f9bb75ceb80/sold
@@ -49108,10 +49121,33 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 34 sales, newest 2026-08-31 at $55
 
 ## 2020 Pokémon Japanese Sword & Shield Promo Center Holo Kanazawa's Pikachu #144
-`kanazawa-pikachu-swsh-promo-center-144` · checked 2026-12-07 · -
+`kanazawa-pikachu-swsh-promo-center-144` · checked 2026-12-11 · https://alt.xyz/itm/655baffe-9aeb-4a6b-9ca4-287385939680/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-30 at $252
-- **PSA 9**: 1 sale, newest 2026-12-06 at $110
+- **PSA 10**: 11 sales, newest 2026-12-09 at $290
+- **PSA 9**: 16 sales, newest 2026-12-10 at $116
+- **PSA 8**: 13 sales, newest 2026-12-09 at $80
+- **PSA 7**: 6 sales, newest 2026-09-20 at $55
+- **PSA 6**: 2 sales, newest 2026-07-13 at $95
+- **PSA 5**: 3 sales, newest 2026-09-16 at $61
+- **PSA 4**: 2 sales, newest 2026-07-26 at $81
+- **PSA 3**: 1 sale, newest 2026-10-25 at $74
+- **PSA 1**: 6 sales, newest 2026-08-16 at $108
+- **CGC 10**: 16 sales, newest 2026-12-07 at $136
+- **CGC 9.5**: 6 sales, newest 2026-11-05 at $116
+- **CGC 9**: 16 sales, newest 2026-10-22 at $87
+- **CGC 8.5**: 6 sales, newest 2026-09-25 at $70
+- **CGC 8**: 6 sales, newest 2026-09-03 at $86
+- **BGS 10**: 6 sales, newest 2026-11-15 at $324
+- **BGS 9.5**: 10 sales, newest 2026-11-08 at $113
+- **BGS 8**: 1 sale, newest 2026-01-29 at $88
+- **BGS Black Label 10**: 2 sales, newest 2026-08-27 at $2,944
+- **CGC 6**: 2 sales, newest 2026-09-04 at $85
+- **CGC 6.5**: 2 sales, newest 2026-04-26 at $84
+- **CGC 7.5**: 1 sale, newest 2026-09-27 at $62
+- **CGC Authentic**: 2 sales, newest 2026-12-06 at $55
+- **CGC Pristine 10**: 15 sales, newest 2026-11-29 at $203
+- **PSA 8.5**: 1 sale, newest 2026-05-11 at $138
+- **SGC 10**: 1 sale, newest 2026-05-03 at $295
 
 ## 2021 Pokémon Celebrations Classic Collection Charizard #4/102 Holo
 `charizard-celebrations-classic-collection-holo-4` · checked 2026-12-11 · eBay (3-year), https://alt.xyz/itm/c9479f7e-ab38-47e8-9e72-446bdbba1cbf/sold
