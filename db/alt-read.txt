@@ -5190,3 +5190,5 @@ togetic-japanese-the-town-on-no-map-1st-edition-holo-62 | ONEREAD-DONE | 2026-12
 togetic-japanese-the-town-on-no-map-holo-62 | ONEREAD-DONE | 2026-12-11 | replaced 5 sales of the last 12 months with 17 from Alt; pop 24 grades
 torchic-ex-crystal-guardians-reverse-holo-65 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 107 from Alt; pop 28 grades
 torchic-ex-crystal-guardians-reverse-holo-66 | ONEREAD-DONE | 2026-12-11 | replaced 10 sales of the last 12 months with 51 from Alt; pop 26 grades
+torchic-ex-holon-phantoms-reverse-holo-83 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 81 from Alt; pop 28 grades
+torchic-ex-power-keepers-reverse-holo-67 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 48 from Alt; pop 22 grades
