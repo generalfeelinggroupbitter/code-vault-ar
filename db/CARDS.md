@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 257576 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 257654 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -47848,20 +47848,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8**: 1 sale, newest 2026-10-15 at $100
 
 ## 2009 Pokémon Platinum Arceus #98 Salamence Lv.X Holo
-`salamence-lv-x-platinum-arceus-98-holo` · checked 2026-12-08 · -
+`salamence-lv-x-platinum-arceus-98-holo` · checked 2026-12-11 · https://alt.xyz/itm/76cf169c-20c2-4b2f-bf1d-ddfd169cb5d8/sold
 
 - **PSA 10**: 7 sales, newest 2026-11-19 at $21,665
-- **PSA 9**: 18 sales, newest 2026-11-17 at $1,275
-- **PSA 8**: 41 sales, newest 2026-12-06 at $372
+- **PSA 9**: 16 sales, newest 2026-12-09 at $960
+- **PSA 8**: 16 sales, newest 2026-12-06 at $372
+- **PSA 7**: 15 sales, newest 2026-11-29 at $171
+- **PSA 6**: 10 sales, newest 2026-12-05 at $125
+- **PSA 5**: 2 sales, newest 2026-03-31 at $67
+- **PSA 3**: 3 sales, newest 2026-09-30 at $75
+- **PSA 1**: 6 sales, newest 2026-12-08 at $87
 - **CGC 10**: 1 sale, newest 2026-02-06 at $1,200
 - **CGC 9.5**: 1 sale, newest 2026-02-13 at $70
 - **CGC 9**: 3 sales, newest 2026-11-08 at $355
 - **CGC 8.5**: 10 sales, newest 2026-11-16 at $178
 - **CGC 8**: 4 sales, newest 2026-10-12 at $300
+- **CGC 7**: 2 sales, newest 2026-11-08 at $108
 - **BGS 9**: 1 sale, newest 2026-05-31 at $255
 - **BGS 8.5**: 5 sales, newest 2026-11-29 at $193
-- **CGC 5**: 3 sales, newest 2026-12-07 at $75
+- **CGC 3**: 1 sale, newest 2026-10-09 at $45
+- **CGC 5**: 2 sales, newest 2026-10-09 at $89
+- **CGC 5.5**: 1 sale, newest 2026-10-09 at $92
+- **CGC 6**: 2 sales, newest 2026-11-15 at $52
+- **CGC 7.5**: 3 sales, newest 2026-11-11 at $147
+- **CGC Authentic**: 1 sale, newest 2026-06-07 at $18
 - **PSA 8.5**: 1 sale, newest 2026-04-29 at $248
+- **SGC 8.5**: 1 sale, newest 2026-06-17 at $79
 
 ## 2009 Pokémon Platinum Arceus Arceus Lv.X Holo #96
 `arceus-lv-x-platinum-arceus-96-holo` · checked 2026-12-11 · https://alt.xyz/itm/57fd7b61-cc5f-4798-acff-61619bfb5e75/sold
@@ -48732,9 +48744,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 10**: 1 sale, newest 2026-09-24 at $2,112
 
 ## 2016 Pokémon Japanese Sun & Moon Promo Center Sapporo's Pikachu #5
-`sapporo-pikachu-sm-promo-center-5` · checked 2026-12-07 · -
+`sapporo-pikachu-sm-promo-center-5` · checked 2026-12-11 · https://alt.xyz/itm/2903d2ee-0d6d-4a39-9b63-b2a3d7054d5d/sold
 
-- **PSA 9**: 3 sales, newest 2026-11-30 at $750
+- **PSA 10**: 16 sales, newest 2026-12-10 at $1,776
+- **PSA 9**: 18 sales, newest 2026-12-06 at $541
+- **PSA 8**: 16 sales, newest 2026-12-06 at $360
+- **PSA 7**: 3 sales, newest 2026-07-14 at $400
+- **PSA 3**: 1 sale, newest 2026-11-22 at $320
+- **CGC 9.5**: 1 sale, newest 2026-11-05 at $792
+- **CGC 9**: 2 sales, newest 2026-10-04 at $564
+- **CGC 8**: 2 sales, newest 2026-11-08 at $405
+- **BGS 9.5**: 1 sale, newest 2026-11-22 at $983
+- **BGS 9**: 2 sales, newest 2026-11-12 at $720
 
 ## 2016 Pokémon Japanese XY Promo Center Kyoto Okuge-Sama & Maiko-Han Pikachu #221
 `kyoto-okuge-sama-maiko-han-pikachu-promo-center-221` · checked 2026-12-11 · https://alt.xyz/itm/eec1867a-8ab8-4dfc-8a34-647ebaeb4296/sold
