@@ -5251,3 +5251,5 @@ umbreon-vmax-japanese-eevee-heroes-holo-048 | ONEREAD-DONE | 2026-12-11 | replac
 unown-a-japanese-neo-discovery-holo-201 | ONEREAD-DONE | 2026-12-11 | replaced 9 sales of the last 12 months with 42 from Alt; pop 13 grades
 unown-a-neo-discovery-1st-edition-holo-14 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 86 from Alt; pop 30 grades
 unown-l-ex-unseen-forces-holo-l28 | ONEREAD-DONE | 2026-12-11 | replaced 0 sales of the last 12 months with 28 from Alt; pop 20 grades
+ursaring-ex-unseen-forces-holo-18 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 61 from Alt; pop 22 grades
+ursaring-japanese-neo-discovery-holo-217 | ONEREAD-DONE | 2026-12-11 | replaced 39 sales of the last 12 months with 126 from Alt; pop 35 grades
