@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 230099 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 230270 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -27648,11 +27648,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 2 sales, newest 2026-10-21 at $1,525
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Tentacool #96/110
-`tentacool-legendary-collection-reverse-holo-96` · checked 2026-12-04 · Fanatics, Heritage, Goldin
+`tentacool-legendary-collection-reverse-holo-96` · checked 2026-12-11 · Fanatics, Heritage, Goldin, https://alt.xyz/itm/8925d4d1-6a32-46c1-aee6-ed61733bfe59/sold
 
-- **PSA 10**: 1 sale, newest 2022-11-10 at $492
-- **PSA 8**: 2 sales, newest 2026-10-19 at $549
-- **PSA 6**: 1 sale, newest 2026-11-30 at $108
+- **PSA 10**: 5 sales, newest 2026-10-18 at $21,000
+- **PSA 9**: 16 sales, newest 2026-12-09 at $700
+- **PSA 8**: 16 sales, newest 2026-11-26 at $405
+- **PSA 7**: 15 sales, newest 2026-11-22 at $223
+- **PSA 6**: 12 sales, newest 2026-11-29 at $108
+- **PSA 5**: 6 sales, newest 2026-11-01 at $180
+- **PSA 4**: 1 sale, newest 2026-03-02 at $60
+- **PSA 2**: 1 sale, newest 2026-09-16 at $80
+- **PSA 1**: 2 sales, newest 2026-04-06 at $150
+- **CGC 10**: 7 sales, newest 2026-10-25 at $1,950
+- **CGC 9.5**: 2 sales, newest 2026-06-25 at $316
+- **CGC 9**: 6 sales, newest 2026-11-04 at $550
+- **CGC 8.5**: 7 sales, newest 2026-12-06 at $228
+- **CGC 8**: 4 sales, newest 2026-12-02 at $284
+- **CGC 7**: 1 sale, newest 2026-02-01 at $50
+- **BGS 9.5**: 2 sales, newest 2026-11-05 at $1,380
+- **BGS 9**: 2 sales, newest 2026-08-30 at $540
+- **BGS 8.5**: 3 sales, newest 2026-12-01 at $299
+- **CGC 5**: 1 sale, newest 2026-10-13 at $225
+- **CGC 6.5**: 1 sale, newest 2026-10-28 at $250
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Venusaur #18/110
 `venusaur-legendary-collection-reverse-holo-18` · checked 2026-12-04 · Fanatics, Heritage, Goldin
@@ -40975,9 +40992,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6**: 1 sale, newest 2026-06-20 at $40
 
 ## 2006 Pokémon EX Legend Maker Tentacool #66 Reverse Holo
-`tentacool-ex-legend-maker-reverse-holo-66` · checked 2026-12-06 · eBay, Heritage
+`tentacool-ex-legend-maker-reverse-holo-66` · checked 2026-12-11 · eBay, Heritage, https://alt.xyz/itm/4a85b7c0-6e96-4487-877f-448132124cc7/sold
 
-- **PSA 10**: 1 sale, newest 2024-09-10 at $120
+- **PSA 10**: 11 sales, newest 2026-11-08 at $1,830
+- **PSA 9**: 15 sales, newest 2026-11-29 at $225
+- **PSA 8**: 10 sales, newest 2026-11-22 at $62
+- **PSA 7**: 3 sales, newest 2026-09-12 at $46
+- **PSA 6**: 3 sales, newest 2026-10-09 at $60
+- **PSA 5**: 2 sales, newest 2026-09-30 at $56
+- **PSA 3**: 3 sales, newest 2026-11-15 at $16
+- **CGC 10**: 6 sales, newest 2026-11-19 at $275
+- **CGC 9.5**: 1 sale, newest 2026-11-12 at $93
+- **CGC 9**: 6 sales, newest 2026-10-18 at $75
+- **CGC 8.5**: 2 sales, newest 2026-10-18 at $49
+- **CGC 8**: 2 sales, newest 2026-11-11 at $28
+- **CGC 6.5**: 1 sale, newest 2026-03-23 at $15
+- **CGC Pristine 10**: 1 sale, newest 2026-09-18 at $536
 
 ## 2006 Pokémon EX Legend Maker Tentacruel #45 Reverse Holo
 `tentacruel-ex-legend-maker-reverse-holo-45` · checked 2026-12-06 · eBay, Heritage
