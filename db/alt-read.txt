@@ -5305,3 +5305,5 @@ wailord-ex-legend-maker-holo-14 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales o
 wailord-ex-legend-maker-reverse-holo-14 | ONEREAD-DONE | 2026-12-11 | replaced 4 sales of the last 12 months with 60 from Alt; pop 25 grades
 wailord-ex-ruby-sapphire-holo-14 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 86 from Alt; pop 33 grades
 wailord-ex-ruby-sapphire-reverse-holo-14 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 32 from Alt; pop 28 grades
+walrein-ex-ex-legend-maker-holo-89 | ONEREAD-DONE | 2026-12-11 | replaced 8 sales of the last 12 months with 93 from Alt; pop 37 grades
+walrein-ex-ex-power-keepers-holo-99 | ONEREAD-DONE | 2026-12-11 | replaced 10 sales of the last 12 months with 98 from Alt; pop 34 grades

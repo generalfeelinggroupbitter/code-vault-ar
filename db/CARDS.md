@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 238861 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 239034 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -42260,14 +42260,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-10-25 at $52
 
 ## 2006 Pokémon EX Legend Maker Walrein ex #89 Holo
-`walrein-ex-ex-legend-maker-holo-89` · checked 2026-12-06 · eBay, Fanatics, Heritage
+`walrein-ex-ex-legend-maker-holo-89` · checked 2026-12-11 · eBay, Fanatics, Heritage, https://alt.xyz/itm/3975c541-e392-4bd8-a717-c51321336a3d/sold
 
-- **PSA 10**: 1 sale, newest 2025-01-16 at $425
-- **PSA 9**: 3 sales, newest 2026-12-02 at $505
-- **PSA 8**: 2 sales, newest 2026-11-25 at $189
-- **PSA 7**: 3 sales, newest 2026-04-25 at $152
+- **PSA 10**: 14 sales, newest 2026-11-19 at $4,187
+- **PSA 9**: 16 sales, newest 2026-12-01 at $505
+- **PSA 8**: 15 sales, newest 2026-12-02 at $305
+- **PSA 7**: 13 sales, newest 2026-12-09 at $134
+- **PSA 6**: 4 sales, newest 2026-11-18 at $150
+- **PSA 5**: 6 sales, newest 2026-09-01 at $82
+- **PSA 1**: 4 sales, newest 2026-11-14 at $64
+- **CGC 10**: 8 sales, newest 2026-11-11 at $444
 - **CGC 9.5**: 1 sale, newest 2022-10-12 at $388
-- **CGC 9**: 1 sale, newest 2026-09-23 at $199
+- **CGC 9**: 3 sales, newest 2026-11-08 at $213
+- **CGC 8.5**: 3 sales, newest 2026-10-18 at $226
+- **CGC 8**: 3 sales, newest 2026-06-18 at $150
+- **CGC 7**: 1 sale, newest 2026-11-22 at $101
+- **BGS 9.5**: 1 sale, newest 2026-07-16 at $964
+- **BGS 4.5**: 1 sale, newest 2026-11-19 at $48
+- **CGC 5**: 1 sale, newest 2026-11-28 at $45
+- **CGC 6**: 1 sale, newest 2026-09-20 at $49
+- **PSA 8.5**: 1 sale, newest 2026-07-22 at $260
 
 ## 2006 Pokémon EX Legend Maker Weepinbell #47 Reverse Holo
 `weepinbell-ex-legend-maker-reverse-holo-47` · checked 2026-12-06 · Fanatics, Heritage
@@ -44108,15 +44120,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2024-11-13 at $100
 
 ## 2007 Pokémon EX Power Keepers Walrein ex #99 Holo
-`walrein-ex-ex-power-keepers-holo-99` · checked 2026-12-08 · Heritage, eBay, Fanatics, Alt
+`walrein-ex-ex-power-keepers-holo-99` · checked 2026-12-11 · Heritage, eBay, Fanatics, Alt, https://alt.xyz/itm/a7cbcd43-291f-495c-b598-5be5f1763ddf/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-30 at $2,130
-- **PSA 9**: 3 sales, newest 2026-11-24 at $435
-- **PSA 8**: 1 sale, newest 2026-02-04 at $76
-- **PSA 7**: 1 sale, newest 2026-07-18 at $65
-- **CGC 9.5**: 1 sale, newest 2022-10-05 at $169
-- **CGC 8.5**: 1 sale, newest 2026-04-29 at $100
-- **CGC 8**: 1 sale, newest 2026-09-30 at $100
+- **PSA 10**: 14 sales, newest 2026-11-29 at $2,130
+- **PSA 9**: 17 sales, newest 2026-12-08 at $600
+- **PSA 8**: 12 sales, newest 2026-12-05 at $201
+- **PSA 7**: 8 sales, newest 2026-11-29 at $103
+- **PSA 6**: 7 sales, newest 2026-12-05 at $71
+- **PSA 5**: 4 sales, newest 2026-07-19 at $53
+- **PSA 1**: 4 sales, newest 2026-12-05 at $57
+- **CGC 10**: 12 sales, newest 2026-10-19 at $788
+- **CGC 9.5**: 4 sales, newest 2026-11-15 at $204
+- **CGC 9**: 5 sales, newest 2026-11-03 at $280
+- **CGC 8.5**: 5 sales, newest 2026-10-18 at $210
+- **CGC 8**: 1 sale, newest 2026-11-01 at $126
+- **CGC 7**: 2 sales, newest 2026-11-10 at $93
+- **BGS 9**: 1 sale, newest 2026-11-15 at $281
+- **BGS 8.5**: 1 sale, newest 2026-10-21 at $500
+- **CGC 5.5**: 1 sale, newest 2026-11-08 at $61
+- **CGC 6**: 1 sale, newest 2026-10-17 at $56
+- **CGC 7.5**: 1 sale, newest 2026-04-30 at $70
+- **PSA 8.5**: 1 sale, newest 2026-09-23 at $335
 
 ## 2007 Pokémon EX Power Keepers Water Energy #105 Holo
 `water-energy-ex-power-keepers-holo-105` · checked 2026-12-08 · eBay
