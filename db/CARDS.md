@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 242741 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 242835 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -3443,9 +3443,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 2 sales, newest 2026-11-30 at $300
 
 ## 1997 Pokémon Japanese Bandai Carddass Vending Prism Articuno #144
-`articuno-bandai-carddass-vending-1997-prism-144` · checked 2026-12-05 · -
+`articuno-bandai-carddass-vending-1997-prism-144` · checked 2026-12-11 · https://alt.xyz/itm/8c22c413-f577-4ff5-8081-a78bd644e2d6/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-03 at $4,691
+- **PSA 10**: 14 sales, newest 2026-11-23 at $3,250
+- **PSA 9**: 15 sales, newest 2026-12-05 at $511
+- **PSA 8**: 15 sales, newest 2026-12-06 at $215
+- **PSA 7**: 10 sales, newest 2026-12-07 at $104
+- **PSA 6**: 7 sales, newest 2026-11-22 at $203
+- **PSA 5**: 1 sale, newest 2026-09-26 at $48
+- **PSA 4**: 2 sales, newest 2026-02-24 at $27
+- **PSA 3**: 1 sale, newest 2026-10-03 at $39
+- **CGC 10**: 5 sales, newest 2026-10-21 at $1,525
+- **CGC 9.5**: 2 sales, newest 2026-10-08 at $500
+- **CGC 9**: 10 sales, newest 2026-11-30 at $450
+- **CGC 8.5**: 5 sales, newest 2026-11-13 at $154
+- **CGC 8**: 5 sales, newest 2026-11-02 at $294
+- **CGC 7**: 1 sale, newest 2026-12-06 at $79
+- **BGS 9**: 1 sale, newest 2026-10-09 at $400
+- **BGS 8.5**: 1 sale, newest 2026-10-26 at $360
+- **CGC 5.5**: 1 sale, newest 2026-10-16 at $100
+- **CGC 6**: 2 sales, newest 2026-11-30 at $104
+- **CGC 6.5**: 1 sale, newest 2026-11-13 at $102
+- **CGC 7.5**: 2 sales, newest 2026-09-02 at $36
+- **CGC Pristine 10**: 1 sale, newest 2026-04-23 at $1,287
 
 ## 1997 Pokémon Japanese Bandai Carddass Vending Prism Pikachu #025
 `pikachu-bandai-carddass-vending-1997-prism-25` · checked 2026-12-05 · -
@@ -47095,22 +47115,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-04-29 at $248
 
 ## 2009 Pokémon Platinum Arceus Arceus Lv.X Holo #96
-`arceus-lv-x-platinum-arceus-96-holo` · checked 2026-12-08 · -
+`arceus-lv-x-platinum-arceus-96-holo` · checked 2026-12-11 · https://alt.xyz/itm/57fd7b61-cc5f-4798-acff-61619bfb5e75/sold
 
 - **PSA 10**: 4 sales, newest 2026-12-02 at $39,000
-- **PSA 9**: 23 sales, newest 2026-11-08 at $1,170
-- **PSA 8**: 34 sales, newest 2026-11-29 at $397
-- **PSA 7**: 9 sales, newest 2026-09-27 at $310
-- **PSA 6**: 5 sales, newest 2026-11-01 at $300
-- **PSA 5**: 1 sale, newest 2026-03-25 at $40
-- **PSA 1**: 4 sales, newest 2026-11-02 at $125
-- **CGC 9**: 6 sales, newest 2026-12-05 at $260
-- **CGC 8.5**: 8 sales, newest 2026-11-11 at $214
+- **PSA 9**: 16 sales, newest 2026-11-08 at $1,170
+- **PSA 8**: 14 sales, newest 2026-11-29 at $397
+- **PSA 7**: 16 sales, newest 2026-12-07 at $200
+- **PSA 6**: 11 sales, newest 2026-11-01 at $300
+- **PSA 5**: 6 sales, newest 2026-11-19 at $103
+- **PSA 1**: 3 sales, newest 2026-09-30 at $110
+- **CGC 9**: 5 sales, newest 2026-12-05 at $260
+- **CGC 8.5**: 9 sales, newest 2026-11-11 at $214
 - **CGC 8**: 3 sales, newest 2026-11-22 at $163
-- **CGC 7**: 1 sale, newest 2026-01-21 at $55
 - **BGS 9**: 1 sale, newest 2026-02-15 at $175
 - **BGS 8.5**: 2 sales, newest 2026-05-17 at $84
-- **CGC 1**: 1 sale, newest 2026-08-17 at $1,200
+- **CGC 6**: 1 sale, newest 2026-03-04 at $30
+- **CGC 7.5**: 2 sales, newest 2026-11-08 at $132
+- **CGC Authentic**: 1 sale, newest 2026-01-11 at $28
+- **SGC 8.5**: 1 sale, newest 2026-07-07 at $125
 
 ## 2009 Pokémon Platinum Arceus Gengar Lv.X Holo #97
 `gengar-lv-x-platinum-arceus-97-holo` · checked 2026-12-07 · -

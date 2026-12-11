@@ -5405,3 +5405,5 @@ mudkip-japanese-rocket-gang-strikes-back-gold-star-033 | ONEREAD-DONE | 2026-12-
 acerolas-mischief-sar-japanese-mega-symphonia-90 | ONEREAD-DONE | 2026-12-11 | replaced 3 sales of the last 12 months with 101 from Alt; pop 27 grades
 aipom-paradox-rift-illustration-rare-211 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 73 from Alt; pop 22 grades
 altaria-ex-sar-japanese-future-flash-90 | ONEREAD-DONE | 2026-12-11 | replaced 3 sales of the last 12 months with 51 from Alt; pop 22 grades
+arceus-lv-x-platinum-arceus-96-holo | ONEREAD-DONE | 2026-12-11 | replaced 102 sales of the last 12 months with 95 from Alt; pop 36 grades
+articuno-bandai-carddass-vending-1997-prism-144 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 102 from Alt; pop 31 grades
