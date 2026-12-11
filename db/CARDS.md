@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 268955 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 269053 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -243,9 +243,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2025-09-13 at $375
 
 ## 1995 Pokémon Japanese Topsun Blue Back Kadabra #64
-`kadabra-japanese-topsun-blue-back-64` · checked 2026-12-05 · -
+`kadabra-japanese-topsun-blue-back-64` · checked 2026-12-12 · https://alt.xyz/itm/7109df6a-0c44-4f59-bdc3-a86f1b1a6cfa/sold
 
-- **PSA 10**: 1 sale, newest 2025-07-07 at $305
+- **PSA 10**: 4 sales, newest 2026-11-29 at $6,100
+- **PSA 9**: 8 sales, newest 2026-10-25 at $180
+- **PSA 8**: 9 sales, newest 2026-10-17 at $200
+- **PSA 7**: 5 sales, newest 2026-10-23 at $46
+- **PSA 6**: 4 sales, newest 2026-08-15 at $35
+- **PSA 5**: 2 sales, newest 2026-10-14 at $36
+- **PSA 1**: 1 sale, newest 2026-04-08 at $46
 
 ## 1995 Pokémon Japanese Topsun Blue Back Machop #66
 `machop-japanese-topsun-blue-back-66` · checked 2026-12-05 · -
@@ -33169,9 +33175,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-11-26 at $252
 
 ## 2004 Pokémon EX FireRed & LeafGreen Kangaskhan #6 Holo
-`kangaskhan-ex-firered-leafgreen-holo-6` · checked 2026-12-08 · eBay, Alt, Goldin, Heritage, Fanatics
+`kangaskhan-ex-firered-leafgreen-holo-6` · checked 2026-12-12 · eBay, Alt, Goldin, Heritage, Fanatics, https://alt.xyz/itm/a893a7b2-5d36-44aa-97d2-2866806d02da/sold
 
-- **PSA 10**: 2 sales, newest 2026-09-17 at $2,989
+- **PSA 10**: 16 sales, newest 2026-11-18 at $3,377
+- **PSA 9**: 15 sales, newest 2026-11-26 at $240
+- **PSA 8**: 6 sales, newest 2026-12-06 at $160
+- **PSA 7**: 1 sale, newest 2026-09-20 at $66
+- **PSA 5**: 1 sale, newest 2026-06-19 at $30
+- **PSA 4**: 1 sale, newest 2026-06-03 at $20
+- **PSA 1**: 1 sale, newest 2026-08-01 at $43
+- **CGC 10**: 12 sales, newest 2026-11-15 at $315
+- **CGC 9.5**: 3 sales, newest 2026-06-03 at $110
+- **CGC 9**: 3 sales, newest 2026-09-21 at $71
+- **CGC 8.5**: 1 sale, newest 2026-11-04 at $81
+- **CGC 8**: 1 sale, newest 2026-06-30 at $32
+- **BGS 9.5**: 1 sale, newest 2026-10-01 at $300
+- **CGC 5.5**: 1 sale, newest 2026-10-19 at $40
+- **CGC 7.5**: 2 sales, newest 2026-10-19 at $70
+- **CGC Authentic**: 1 sale, newest 2026-11-08 at $25
+- **CGC Pristine 10**: 2 sales, newest 2026-11-22 at $2,640
 
 ## 2004 Pokémon EX FireRed & LeafGreen Kangaskhan #6 Reverse Holo
 `kangaskhan-ex-firered-leafgreen-reverse-holo-6` · checked 2026-12-08 · Fanatics, eBay, Alt, Goldin, Heritage
