@@ -5563,3 +5563,5 @@ lugia-v-alt-art-japanese-paradigm-trigger-110 | ONEREAD-DONE | 2026-12-11 | repl
 lugia-v-silver-tempest-alt-art-186 | ONEREAD-DONE | 2026-12-11 | replaced 120 sales of the last 12 months with 207 from Alt; pop 44 grades
 luxray-gl-lv-x-platinum-rising-rivals-109-holo | ONEREAD-DONE | 2026-12-11 | replaced 27 sales of the last 12 months with 60 from Alt; pop 36 grades
 machamp-japanese-base-expansion-pack-1st-edition-holo-121 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 2 from Alt; pop 4 grades
+machoke-master-ball-reverse-japanese-151-067 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 37 from Alt; pop 18 grades
+magikarp-japanese-base-expansion-pack-1st-edition-12 | ONEREAD-DONE | 2026-12-11 | replaced 14 sales of the last 12 months with 131 from Alt; pop 25 grades
