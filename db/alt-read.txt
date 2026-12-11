@@ -5566,3 +5566,22 @@ machamp-japanese-base-expansion-pack-1st-edition-holo-121 | ONEREAD-DONE | 2026-
 machoke-master-ball-reverse-japanese-151-067 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 37 from Alt; pop 18 grades
 magikarp-japanese-base-expansion-pack-1st-edition-12 | ONEREAD-DONE | 2026-12-11 | replaced 14 sales of the last 12 months with 131 from Alt; pop 25 grades
 mareep-ex-dragon-reverse-holo-64 | ONEREAD-DONE | 2026-12-11 | replaced 4 sales of the last 12 months with 34 from Alt; pop 21 grades
+feraligatr-japanese-base-expansion-pack-1st-edition-holo-112 | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: 2001 Pokemon Expedition Japanese Holo 1st Edition Feraligatr #112
+garchomp-lv-x-majestic-dawn-97 | MACHINE-FAIL | 2026-12-11 | no sales on https://alt.xyz/itm/d78059f2-3a15-4dcd-b028-08ebe1f1d884/sold
+gengar-japanese-base-expansion-pack-1st-edition-85 | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: nothing
+gengar-japanese-base-expansion-pack-1st-edition-holo-117 | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: 2001 Pokemon Expedition Japanese 1st Edition Holo Gengar #117
+giveaway-shopping-pikachu-legend-promo-center-79 | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: 2010 Pokemon Japanese Legend Promo Pokemon Center Shopping Pikachu #079
+gliscor-lv-x-legends-awakened-141-holo | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: nothing
+grey-star-ivy-pikachu-corocoro-comics-promo-glossy-025 | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: nothing
+haunter-japanese-base-expansion-pack-1st-edition-41 | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: nothing
+infernape-lv-x-japanese-diamond-pearl-winter-challenge-promo-71 | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: 2006 Pokemon Diamond and Pearl Japanese Promos Infernape Lvx #071DPP
+infernape-lv-x-japanese-winter-challenge-promo-holo-71 | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: nothing
+kangaskhan-family-event-trophy-1998-jp | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: nothing
+kyoto-tea-party-pikachu-promo-center-325 | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: nothing
+latias-crown-zenith-gg20 | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: nothing
+lt-surge-s-magneton-japanese-kuchiba-city-gym-deck-82-holo | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: nothing
+lucario-japanese-diamond-pearl-heatran-half-deck-1st-edition-holo | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: nothing
+lucario-lv-x-japanese-black-star-promo-4 | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: nothing
+lugia-v-sp-324-get-challenge-jp | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: 2022 Pokemon Promo Lugia Get Challenge Japanese Lugia V #324/S-P
+mareep-japanese-hgss-campaign-promo-holo-8 | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: 2009 Pokemon Legend Promos Heartgold and Soulsilver Collection Mareep #008LP
+marill-japanese-base-expansion-pack-1st-edition-13 | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: 2001 Pokemon Expedition Japanese 1st Edition Marill #13
