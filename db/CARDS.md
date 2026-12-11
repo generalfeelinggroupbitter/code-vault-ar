@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 253350 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 253422 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -38793,13 +38793,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1**: 2 sales, newest 2026-11-27 at $92
 
 ## 2006 Pokémon Diamond & Pearl Japanese Promo Official Visual Book Lucario Lv.X #004DPP Holo
-`lucario-lv-x-japanese-diamond-pearl-promo-official-visual-book-004dpp-holo` · checked 2026-12-08 · -
+`lucario-lv-x-japanese-diamond-pearl-promo-official-visual-book-004dpp-holo` · checked 2026-12-11 · https://alt.xyz/itm/92477165-b0ef-445f-9944-07dc1ca6a055/sold
 
-- **PSA 10**: 10 sales, newest 2026-11-19 at $4,440
+- **PSA 10**: 11 sales, newest 2026-12-08 at $4,827
 - **PSA 9**: 15 sales, newest 2026-11-25 at $837
 - **PSA 8**: 4 sales, newest 2026-08-18 at $370
+- **PSA 6**: 1 sale, newest 2026-09-23 at $77
+- **PSA 5**: 1 sale, newest 2026-03-27 at $28
 - **CGC 10**: 5 sales, newest 2026-03-07 at $281
 - **CGC 9**: 1 sale, newest 2026-08-20 at $175
+- **CGC Authentic**: 3 sales, newest 2026-06-28 at $17
 
 ## 2006 Pokémon EX Crystal Guardians Aggron ex #89 Holo
 `aggron-ex-ex-crystal-guardians-holo-89` · checked 2026-12-09 · eBay, Heritage, Fanatics, https://alt.xyz/itm/e665dacd-44ec-424e-b87f-7d7fa4b8a348/sold
@@ -47575,10 +47578,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2026-09-27 at $16
 
 ## 2009 Pokémon Japanese SoulSilver Collection 1st Edition Lugia LEGEND #29 Holo
-`lugia-legend-japanese-soulsilver-collection-1st-edition-holo-29` · checked 2026-12-05 · -
+`lugia-legend-japanese-soulsilver-collection-1st-edition-holo-29` · checked 2026-12-11 · https://alt.xyz/itm/7cca6629-67f6-4fa4-a9e9-d15bd2d18967/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-30 at $1,050
-- **PSA 9**: 1 sale, newest 2026-12-04 at $300
+- **PSA 10**: 17 sales, newest 2026-11-29 at $1,050
+- **PSA 9**: 15 sales, newest 2026-12-04 at $200
+- **PSA 8**: 9 sales, newest 2026-11-13 at $200
+- **PSA 7**: 7 sales, newest 2026-12-06 at $156
+- **PSA 6**: 2 sales, newest 2026-11-15 at $114
+- **PSA 5**: 3 sales, newest 2026-10-29 at $156
+- **PSA 2**: 1 sale, newest 2026-06-07 at $139
+- **PSA 1**: 1 sale, newest 2026-07-05 at $108
+- **CGC 10**: 2 sales, newest 2026-01-29 at $129
+- **CGC 8**: 1 sale, newest 2026-03-29 at $158
+- **CGC 7**: 2 sales, newest 2026-07-19 at $74
+- **BGS 10**: 1 sale, newest 2026-04-23 at $1,062
+- **BGS 9**: 1 sale, newest 2026-11-11 at $188
+- **CGC 4**: 2 sales, newest 2026-10-15 at $84
+- **CGC 5**: 1 sale, newest 2026-11-08 at $174
+- **CGC 5.5**: 2 sales, newest 2026-11-15 at $52
+- **CGC 6**: 1 sale, newest 2025-12-28 at $50
+- **CGC 7.5**: 1 sale, newest 2026-02-09 at $85
 
 ## 2009 Pokémon Japanese SoulSilver Collection 1st Edition Lugia LEGEND #30 Holo
 `lugia-legend-japanese-soulsilver-collection-1st-edition-holo-30` · checked 2026-12-05 · -
