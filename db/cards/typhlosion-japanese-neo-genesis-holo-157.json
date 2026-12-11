@@ -19,22 +19,16 @@
  "certs": {},
  "sales": [
   {
-   "d": "2026-10-04",
-   "g": "PSA 10",
-   "usd": 370,
-   "v": "eBay (auction, 31 bids)"
+   "d": "2026-09-04",
+   "g": "CGC 9",
+   "usd": 256,
+   "v": "Alt-reported Alt (auction)"
   },
   {
-   "d": "2026-10-01",
-   "g": "PSA 10",
-   "usd": 851,
-   "v": "eBay (auction, 65 bids)"
-  },
-  {
-   "d": "2026-04-07",
-   "g": "PSA 10",
-   "usd": 2300,
-   "v": "eBay (buy now)"
+   "d": "2026-06-25",
+   "g": "CGC 7.5",
+   "usd": 46,
+   "v": "Alt-reported Alt (auction)"
   },
   {
    "d": "2026-02-02",
@@ -115,7 +109,7 @@
   "Alt"
  ],
  "note": "eBay Seller Hub 3-yr, single-sale rows only; Premium File and unclear-title rows left out.",
- "asOf": "2026-12-04",
+ "asOf": "2026-12-11",
  "story": [
   [
    "Origin",
@@ -128,6 +122,19 @@
   [
    "Collector note",
    "The first Japanese print run listed Flame Burst as 60 instead of 60+. It was fixed late in the run, so the erroneous version is the much more common one."
+  ]
+ ],
+ "sources": [
+  "https://alt.xyz/itm/cc04f114-89a5-40b8-b5d3-40245bbeb7a2/sold"
+ ],
+ "pop": [
+  [
+   "CGC 9",
+   384
+  ],
+  [
+   "CGC 7.5",
+   167
   ]
  ]
 }

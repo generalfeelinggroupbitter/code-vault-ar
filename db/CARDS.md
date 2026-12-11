@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 232074 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 232072 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -12148,11 +12148,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2026-02-08 at $252
 
 ## 1999 Pokémon Japanese Neo Genesis Typhlosion #157 Holo
-`typhlosion-japanese-neo-genesis-holo-157` · checked 2026-12-04 · -
+`typhlosion-japanese-neo-genesis-holo-157` · checked 2026-12-11 · https://alt.xyz/itm/cc04f114-89a5-40b8-b5d3-40245bbeb7a2/sold
 
-- **PSA 10**: 9 sales, newest 2026-10-04 at $370
+- **PSA 10**: 6 sales, newest 2024-12-10 at $212
 - **PSA 9**: 3 sales, newest 2024-09-25 at $55
 - **PSA 8**: 1 sale, newest 2025-02-07 at $47
+- **CGC 9**: 1 sale, newest 2026-09-04 at $256
+- **CGC 7.5**: 1 sale, newest 2026-06-25 at $46
 
 ## 1999 Pokémon Japanese Secret Super Battle Promo No. 3 Trainer
 `no-3-trainer-secret-super-battle-1999-jp` · checked 2026-12-03 · Alt, Goldin, Goldin / Fanatics, Heritage, eBay, Fanatics
@@ -43756,10 +43758,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2026-08-16 at $18
 
 ## 2007 Pokémon Japanese Diamond & Pearl Secret of the Lakes Typhlosion Holo
-`typhlosion-japanese-diamond-pearl-secret-of-the-lakes-holo` · checked 2026-12-08 · -
+`typhlosion-japanese-diamond-pearl-secret-of-the-lakes-holo` · checked 2026-12-11 · https://alt.xyz/itm/d816c1e0-e6aa-4baf-b747-bdb7bcb904ec/sold
 
-- **PSA 10**: 15 sales, newest 2026-11-20 at $625
+- **PSA 10**: 13 sales, newest 2026-10-31 at $1,000
 - **PSA 9**: 7 sales, newest 2026-11-30 at $84
+- **PSA 7**: 1 sale, newest 2026-10-15 at $46
 - **BGS 9**: 1 sale, newest 2026-04-15 at $50
 
 ## 2007 Pokémon Japanese Diamond & Pearl Secret of the Lakes Tyranitar Holo

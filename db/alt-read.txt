@@ -5204,3 +5204,5 @@ typhlosion-ex-ex-unseen-forces-holo-110 | ONEREAD-DONE | 2026-12-11 | replaced 8
 typhlosion-ex-unseen-forces-holo-17 | ONEREAD-DONE | 2026-12-11 | replaced 5 sales of the last 12 months with 83 from Alt; pop 32 grades
 typhlosion-ex-unseen-forces-reverse-holo-17 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 81 from Alt; pop 32 grades
 typhlosion-expedition-holo-28 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 139 from Alt; pop 38 grades
+typhlosion-japanese-diamond-pearl-secret-of-the-lakes-holo | ONEREAD-DONE | 2026-12-11 | replaced 23 sales of the last 12 months with 22 from Alt; pop 9 grades
+typhlosion-japanese-neo-genesis-holo-157 | ONEREAD-DONE | 2026-12-11 | replaced 3 sales of the last 12 months with 2 from Alt; pop 2 grades
