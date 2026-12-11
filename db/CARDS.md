@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 236513 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 236719 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -48063,9 +48063,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 10 Pristine**: 1 sale, newest 2026-03-02 at $4,002
 
 ## 2021 Pokémon Japanese Eevee Heroes Vaporeon V #075/069 Alt Art
-`vaporeon-v-japanese-eevee-heroes-alt-art-075` · checked 2026-12-07 · -
+`vaporeon-v-japanese-eevee-heroes-alt-art-075` · checked 2026-12-11 · https://alt.xyz/itm/91bebaaa-a839-48ee-942d-1c23e84f3cd7/sold
 
-- **PSA 10**: 4 sales, newest 2025-06-04 at $153
+- **PSA 10**: 18 sales, newest 2026-12-04 at $200
+- **PSA 9**: 14 sales, newest 2026-11-15 at $85
+- **PSA 7**: 1 sale, newest 2026-05-27 at $89
+- **CGC 10**: 7 sales, newest 2026-09-02 at $81
+- **CGC 9**: 2 sales, newest 2026-08-09 at $67
+- **BGS 10**: 1 sale, newest 2026-12-06 at $222
+- **BGS 9.5**: 2 sales, newest 2026-08-04 at $86
+- **CGC Pristine 10**: 11 sales, newest 2026-10-26 at $185
 
 ## 2021 Pokémon Japanese Fusion Arts Mew V #106/100 SR Alt Art
 `mew-v-japanese-fusion-arts-alt-art-106` · checked 2026-12-07 · -
@@ -51914,9 +51921,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 16 sales, newest 2026-11-15 at $38
 
 ## Pokémon SV Black Star Promo #168 Vaporeon
-`vaporeon-sv-black-star-promo-168-holo` · checked 2026-12-07 · -
+`vaporeon-sv-black-star-promo-168-holo` · checked 2026-12-11 · https://alt.xyz/itm/6f43c143-0d5e-4ac9-b90d-6c0ffd098701/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-30 at $96
+- **PSA 10**: 16 sales, newest 2026-12-07 at $63
+- **PSA 9**: 15 sales, newest 2026-12-05 at $30
+- **PSA 8**: 16 sales, newest 2026-12-02 at $12
+- **PSA 7**: 4 sales, newest 2026-06-20 at $19
+- **PSA 6**: 1 sale, newest 2026-06-08 at $6
+- **CGC 10**: 16 sales, newest 2026-12-09 at $17
+- **CGC 9.5**: 16 sales, newest 2026-11-21 at $9
+- **CGC 9**: 15 sales, newest 2026-12-06 at $10
+- **CGC 8.5**: 16 sales, newest 2026-11-29 at $7
+- **CGC 8**: 12 sales, newest 2026-11-08 at $7
+- **CGC 7**: 3 sales, newest 2026-10-06 at $10
+- **BGS 9.5**: 1 sale, newest 2026-09-13 at $11
+- **CGC 7.5**: 3 sales, newest 2026-07-10 at $10
+- **CGC Authentic**: 5 sales, newest 2026-08-23 at $5
+- **CGC Pristine 10**: 16 sales, newest 2026-11-15 at $36
 
 ## Pokémon SV Black Star Promo #169 Jolteon
 `jolteon-sv-black-star-promo-169-holo` · checked 2026-12-10 · https://alt.xyz/itm/e63767b9-0aa2-4f69-9765-6d852f487cc8/sold

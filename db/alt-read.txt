@@ -5267,3 +5267,5 @@ vaporeon-japanese-split-earth-1st-edition-holo-27 | ONEREAD-DONE | 2026-12-11 | 
 vaporeon-japanese-split-earth-holo-27 | ONEREAD-DONE | 2026-12-11 | replaced 5 sales of the last 12 months with 25 from Alt; pop 20 grades
 vaporeon-japanese-topsun-green-back-134 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 25 from Alt; pop 24 grades
 vaporeon-skyridge-holo-h31 | ONEREAD-DONE | 2026-12-11 | replaced 9 sales of the last 12 months with 125 from Alt; pop 39 grades
+vaporeon-sv-black-star-promo-168-holo | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 155 from Alt; pop 28 grades
+vaporeon-v-japanese-eevee-heroes-alt-art-075 | ONEREAD-DONE | 2026-12-11 | replaced 0 sales of the last 12 months with 52 from Alt; pop 24 grades
