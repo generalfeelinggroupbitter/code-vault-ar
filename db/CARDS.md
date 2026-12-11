@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 238281 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 238395 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -42129,9 +42129,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 2 sales, newest 2026-12-06 at $50
 
 ## 2006 Pokémon EX Legend Maker Voltorb #68 Reverse Holo
-`voltorb-ex-legend-maker-reverse-holo-68` · checked 2026-12-06 · eBay, Heritage
+`voltorb-ex-legend-maker-reverse-holo-68` · checked 2026-12-11 · eBay, Heritage, https://alt.xyz/itm/b2ced360-601e-43d8-8de8-10a12c786cb3/sold
 
-- **PSA 9**: 1 sale, newest 2026-03-19 at $81
+- **PSA 10**: 2 sales, newest 2026-11-22 at $4,440
+- **PSA 9**: 11 sales, newest 2026-11-29 at $210
+- **PSA 8**: 13 sales, newest 2026-10-12 at $200
+- **PSA 7**: 4 sales, newest 2026-09-17 at $50
+- **PSA 6**: 5 sales, newest 2026-10-22 at $78
+- **PSA 5**: 2 sales, newest 2026-09-02 at $35
+- **CGC 10**: 6 sales, newest 2026-11-01 at $255
+- **CGC 9.5**: 1 sale, newest 2026-10-11 at $203
+- **CGC 9**: 6 sales, newest 2026-10-26 at $100
+- **CGC 8.5**: 2 sales, newest 2026-11-27 at $82
+- **CGC 8**: 1 sale, newest 2026-10-04 at $37
+- **BGS 9**: 1 sale, newest 2026-08-22 at $69
+- **CGC 6**: 1 sale, newest 2026-03-01 at $9
+- **CGC 6.5**: 1 sale, newest 2026-12-06 at $14
+- **CGC Authentic**: 1 sale, newest 2026-05-17 at $18
 
 ## 2006 Pokémon EX Legend Maker Wailmer #69 Reverse Holo
 `wailmer-ex-legend-maker-reverse-holo-69` · checked 2026-12-06 · eBay, Heritage
@@ -51042,9 +51056,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 13 sales, newest 2026-11-21 at $32
 
 ## 2025 Pokémon Japanese Battle Partners Volcanion ex #124 SAR
-`volcanion-ex-sar-japanese-battle-partners-124` · checked 2026-12-07 · -
+`volcanion-ex-sar-japanese-battle-partners-124` · checked 2026-12-11 · https://alt.xyz/itm/e8236c72-346b-41e9-acd8-6ec3db4177fd/sold
 
-- **PSA 10**: 1 sale, newest 2026-06-06 at $58
+- **PSA 10**: 15 sales, newest 2026-11-24 at $27
+- **PSA 9**: 4 sales, newest 2026-07-27 at $10
+- **PSA 8**: 3 sales, newest 2026-09-20 at $14
+- **CGC 10**: 13 sales, newest 2026-10-12 at $22
+- **CGC 9**: 3 sales, newest 2026-09-13 at $3
+- **CGC 8**: 2 sales, newest 2026-09-27 at $8
+- **BGS 9.5**: 3 sales, newest 2026-10-22 at $25
+- **CGC Pristine 10**: 16 sales, newest 2026-12-04 at $20
 
 ## 2025 Pokémon Japanese Black Bolt Cinccino #078 Master Ball Reverse Holo
 `cinccino-master-ball-japanese-black-bolt-78` · checked 2026-12-07 · -
