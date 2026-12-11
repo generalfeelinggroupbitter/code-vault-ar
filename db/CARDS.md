@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 267457 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 267709 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -6314,22 +6314,36 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-11-04 at $700
 
 ## 1998 Pokémon Japanese Leaders' Stadium (Gym 1) Erika's Clefable #36 Holo
-`erika-s-clefable-japanese-leaders-stadium-36-holo` · checked 2026-12-04 · Alt, Fanatics, eBay
+`erika-s-clefable-japanese-leaders-stadium-36-holo` · checked 2026-12-12 · Alt, Fanatics, eBay, https://alt.xyz/itm/cb553ad8-9654-447c-ba64-c0a9e4371b68/sold
 
-- **PSA 10**: 4 sales, newest 2026-10-02 at $455
-- **PSA 9**: 6 sales, newest 2026-11-11 at $100
-- **PSA 7**: 1 sale, newest 2025-07-27 at $20
-- **PSA 5**: 1 sale, newest 2025-08-22 at $14
-- **CGC 9.5**: 1 sale, newest 2026-09-16 at $87
-- **CGC 9**: 3 sales, newest 2026-11-18 at $61
-- **CGC 8.5**: 3 sales, newest 2026-11-16 at $37
-- **CGC 8**: 2 sales, newest 2026-11-01 at $34
-- **CGC 7**: 2 sales, newest 2026-11-12 at $37
-- **BGS 9**: 1 sale, newest 2026-09-23 at $36
-- **BGS 8.5**: 1 sale, newest 2026-11-18 at $38
-- **BGS 7.5**: 2 sales, newest 2026-11-16 at $22
-- **CGC 6.5**: 1 sale, newest 2026-11-27 at $21
-- **CGC 7.5**: 3 sales, newest 2026-11-14 at $26
+- **PSA 10**: 16 sales, newest 2026-11-27 at $560
+- **PSA 9**: 13 sales, newest 2026-12-06 at $109
+- **PSA 8**: 13 sales, newest 2026-12-07 at $85
+- **PSA 7**: 11 sales, newest 2026-11-29 at $19
+- **PSA 6**: 11 sales, newest 2026-09-19 at $30
+- **PSA 5**: 5 sales, newest 2026-11-07 at $20
+- **PSA 4**: 2 sales, newest 2026-07-26 at $40
+- **PSA 3**: 2 sales, newest 2026-04-30 at $16
+- **CGC 10**: 6 sales, newest 2026-08-24 at $123
+- **CGC 9.5**: 4 sales, newest 2026-09-29 at $73
+- **CGC 9**: 13 sales, newest 2026-12-09 at $80
+- **CGC 8.5**: 16 sales, newest 2026-12-01 at $50
+- **CGC 8**: 7 sales, newest 2026-11-29 at $46
+- **CGC 7**: 4 sales, newest 2026-11-12 at $37
+- **BGS 9.5**: 1 sale, newest 2026-12-06 at $116
+- **BGS 9**: 2 sales, newest 2026-09-23 at $36
+- **BGS 8.5**: 2 sales, newest 2026-11-18 at $38
+- **BGS 8**: 2 sales, newest 2026-05-21 at $50
+- **BGS 5**: 1 sale, newest 2026-03-01 at $27
+- **BGS 7.5**: 2 sales, newest 2026-11-15 at $22
+- **CGC 2**: 1 sale, newest 2026-08-02 at $11
+- **CGC 3.5**: 2 sales, newest 2026-10-21 at $20
+- **CGC 5.5**: 2 sales, newest 2026-09-10 at $20
+- **CGC 6**: 2 sales, newest 2026-10-09 at $24
+- **CGC 6.5**: 2 sales, newest 2026-11-27 at $21
+- **CGC 7.5**: 6 sales, newest 2026-11-14 at $26
+- **CGC Authentic**: 1 sale, newest 2026-06-14 at $16
+- **CGC Pristine 10**: 1 sale, newest 2026-09-03 at $450
 
 ## 1998 Pokémon Japanese Leaders' Stadium (Gym 1) Erika's Dragonair #148 Holo
 `erika-s-dragonair-japanese-leaders-stadium-148-holo` · checked 2026-12-10 · Alt, Fanatics, Heritage, eBay, https://alt.xyz/itm/f7bd43ff-b9e3-418e-8ac2-c45f3d53e885/sold
@@ -23492,14 +23506,33 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7.5**: 1 sale, newest 2026-12-02 at $396
 
 ## 2002 Pokémon Aquapolis Holo Espeon #H9/165
-`espeon-aquapolis-holo-h9` · checked 2026-12-04 · Fanatics, Goldin
+`espeon-aquapolis-holo-h9` · checked 2026-12-12 · Fanatics, Goldin, https://alt.xyz/itm/d5a22cdd-d169-47e7-8f4a-081d726e17bd/sold
 
-- **PSA 10**: 2 sales, newest 2026-05-11 at $13,420
-- **PSA 9**: 1 sale, newest 2026-03-02 at $1,598
-- **PSA 8**: 1 sale, newest 2023-12-22 at $173
-- **PSA 6**: 1 sale, newest 2023-12-22 at $87
-- **PSA 4**: 1 sale, newest 2026-11-30 at $360
-- **CGC 9**: 1 sale, newest 2024-12-01 at $305
+- **PSA 10**: 16 sales, newest 2026-11-15 at $27,600
+- **PSA 9**: 14 sales, newest 2026-12-09 at $2,657
+- **PSA 8**: 15 sales, newest 2026-12-08 at $1,569
+- **PSA 7**: 15 sales, newest 2026-11-05 at $1,575
+- **PSA 6**: 13 sales, newest 2026-11-03 at $900
+- **PSA 5**: 7 sales, newest 2026-10-31 at $595
+- **PSA 4**: 7 sales, newest 2026-11-29 at $360
+- **PSA 3**: 1 sale, newest 2026-07-05 at $396
+- **PSA 2**: 2 sales, newest 2026-07-26 at $312
+- **PSA 1**: 11 sales, newest 2026-07-26 at $264
+- **CGC 10**: 4 sales, newest 2026-11-01 at $4,320
+- **CGC 9.5**: 1 sale, newest 2026-02-01 at $870
+- **CGC 9**: 6 sales, newest 2026-12-02 at $1,899
+- **CGC 8.5**: 4 sales, newest 2026-11-28 at $1,300
+- **BGS 9.5**: 2 sales, newest 2026-10-04 at $8,400
+- **BGS 9**: 5 sales, newest 2026-11-24 at $2,145
+- **BGS 8.5**: 5 sales, newest 2026-10-18 at $1,776
+- **BGS 8**: 4 sales, newest 2026-10-28 at $1,650
+- **BGS 6.5**: 1 sale, newest 2026-09-07 at $600
+- **BGS 7.5**: 2 sales, newest 2026-11-11 at $810
+- **CGC 3**: 1 sale, newest 2026-11-18 at $199
+- **CGC 4**: 1 sale, newest 2026-08-30 at $288
+- **CGC 6**: 1 sale, newest 2026-09-25 at $850
+- **CGC 6.5**: 1 sale, newest 2026-10-19 at $800
+- **CGC 7.5**: 1 sale, newest 2026-10-03 at $999
 
 ## 2002 Pokémon Aquapolis Holo Exeggutor #H10/165
 `exeggutor-aquapolis-holo-h10` · checked 2026-12-10 · Fanatics, Goldin, https://alt.xyz/itm/079dfe4d-bc68-4adc-ad61-3ffee16bb832/sold

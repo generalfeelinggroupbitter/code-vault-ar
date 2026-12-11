@@ -6131,3 +6131,5 @@ dialga-lv-x-japanese-dp-shining-darkness-1st-edition-holo | MACHINE-FAIL | 2026-
 dragonite-expedition-reverse-holo-9 | ONEREAD-DONE | 2026-12-12 | replaced 2 sales of the last 12 months with 107 from Alt; pop 35 grades
 dragapult-shining-fates-shiny-vault-sv062 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
 dugtrio-3v3-team-battle-extra-rule-japanese-vending-series-3 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
+erika-s-clefable-japanese-leaders-stadium-36-holo | ONEREAD-DONE | 2026-12-12 | replaced 27 sales of the last 12 months with 146 from Alt; pop 44 grades
+espeon-aquapolis-holo-h9 | ONEREAD-DONE | 2026-12-12 | replaced 3 sales of the last 12 months with 136 from Alt; pop 40 grades
