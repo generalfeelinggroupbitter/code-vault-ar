@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 231666 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 231857 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -36989,12 +36989,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-07-12 at $192
 
 ## 2005 Pokémon EX Unseen Forces Typhlosion #17 Holo
-`typhlosion-ex-unseen-forces-holo-17` · checked 2026-12-06 · Fanatics, Goldin, Heritage, eBay
+`typhlosion-ex-unseen-forces-holo-17` · checked 2026-12-11 · Fanatics, Goldin, Heritage, eBay, https://alt.xyz/itm/9460dbdf-4477-45f7-b176-f5e8f7b6f232/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-30 at $4,320
-- **PSA 9**: 1 sale, newest 2025-08-30 at $115
-- **PSA 8**: 2 sales, newest 2026-05-07 at $200
-- **CGC 7**: 1 sale, newest 2026-11-16 at $56
+- **PSA 10**: 15 sales, newest 2026-12-03 at $4,020
+- **PSA 9**: 15 sales, newest 2026-11-12 at $605
+- **PSA 8**: 15 sales, newest 2026-12-06 at $275
+- **PSA 7**: 5 sales, newest 2026-11-09 at $170
+- **PSA 5**: 4 sales, newest 2026-10-08 at $90
+- **CGC 10**: 12 sales, newest 2026-10-18 at $660
+- **CGC 9.5**: 5 sales, newest 2026-10-03 at $499
+- **CGC 9**: 4 sales, newest 2026-11-07 at $340
+- **CGC 8.5**: 4 sales, newest 2026-12-08 at $171
+- **CGC 8**: 1 sale, newest 2026-09-06 at $103
+- **CGC 7**: 1 sale, newest 2026-11-15 at $56
+- **BGS 3.5**: 1 sale, newest 2026-05-25 at $62
+- **CGC 4.5**: 1 sale, newest 2026-11-09 at $89
+- **CGC 6.5**: 1 sale, newest 2026-11-09 at $170
 - **CGC 7.5**: 1 sale, newest 2026-03-04 at $62
 
 ## 2005 Pokémon EX Unseen Forces Typhlosion #17 Reverse Holo
@@ -37004,14 +37014,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2025-12-24 at $230
 
 ## 2005 Pokémon EX Unseen Forces Typhlosion ex #110 Holo
-`typhlosion-ex-ex-unseen-forces-holo-110` · checked 2026-12-06 · Fanatics, Goldin, Heritage, eBay
+`typhlosion-ex-ex-unseen-forces-holo-110` · checked 2026-12-11 · Fanatics, Goldin, Heritage, eBay, https://alt.xyz/itm/36c104c0-de7a-4f58-ade4-0b14fc8aa913/sold
 
-- **PSA 10**: 1 sale, newest 2025-12-19 at $2,600
-- **PSA 9**: 8 sales, newest 2026-11-30 at $1,020
-- **PSA 8**: 2 sales, newest 2025-09-10 at $175
-- **CGC 10**: 2 sales, newest 2025-07-15 at $400
-- **CGC 8.5**: 1 sale, newest 2026-02-01 at $160
-- **CGC 4**: 1 sale, newest 2026-11-16 at $79
+- **PSA 10**: 5 sales, newest 2026-11-12 at $24,450
+- **PSA 9**: 19 sales, newest 2026-12-04 at $950
+- **PSA 8**: 17 sales, newest 2026-12-06 at $293
+- **PSA 7**: 13 sales, newest 2026-12-08 at $325
+- **PSA 6**: 10 sales, newest 2026-11-02 at $480
+- **PSA 5**: 4 sales, newest 2026-06-19 at $85
+- **PSA 4**: 1 sale, newest 2026-09-19 at $110
+- **PSA 2**: 2 sales, newest 2026-09-24 at $58
+- **PSA 1**: 13 sales, newest 2026-11-29 at $107
+- **CGC 10**: 4 sales, newest 2026-12-06 at $1,650
+- **CGC 9.5**: 3 sales, newest 2026-07-13 at $925
+- **CGC 9**: 6 sales, newest 2026-11-01 at $588
+- **CGC 8.5**: 9 sales, newest 2026-10-22 at $504
+- **CGC 8**: 4 sales, newest 2026-09-20 at $198
+- **BGS 9.5**: 6 sales, newest 2026-12-03 at $1,340
+- **BGS 8.5**: 1 sale, newest 2026-06-28 at $286
+- **BGS 8**: 1 sale, newest 2026-10-12 at $1,150
+- **BGS 6**: 1 sale, newest 2026-11-19 at $128
+- **CGC 3.5**: 1 sale, newest 2026-11-20 at $110
+- **CGC 4**: 1 sale, newest 2026-11-15 at $79
+- **CGC 5**: 1 sale, newest 2026-10-04 at $105
+- **CGC 6.5**: 3 sales, newest 2026-11-01 at $110
+- **CGC 7.5**: 1 sale, newest 2026-10-08 at $265
+- **PSA 8.5**: 2 sales, newest 2026-12-01 at $469
 
 ## 2005 Pokémon EX Unseen Forces Tyranitar ex #111 Holo
 `tyranitar-ex-ex-unseen-forces-holo-111` · checked 2026-12-07 · Fanatics, Goldin, Heritage, eBay

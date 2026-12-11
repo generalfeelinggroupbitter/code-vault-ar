@@ -5200,3 +5200,5 @@ torterra-lv-x-diamond-pearl-black-star-promo-dp09-holo | ONEREAD-DONE | 2026-12-
 totodile-ex-unseen-forces-reverse-holo-78 | ONEREAD-DONE | 2026-12-11 | replaced 4 sales of the last 12 months with 89 from Alt; pop 28 grades
 treecko-ex-crystal-guardians-reverse-holo-67 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 93 from Alt; pop 32 grades
 treecko-ex-crystal-guardians-reverse-holo-68 | ONEREAD-DONE | 2026-12-11 | replaced 3 sales of the last 12 months with 115 from Alt; pop 29 grades
+typhlosion-ex-ex-unseen-forces-holo-110 | ONEREAD-DONE | 2026-12-11 | replaced 8 sales of the last 12 months with 121 from Alt; pop 42 grades
+typhlosion-ex-unseen-forces-holo-17 | ONEREAD-DONE | 2026-12-11 | replaced 5 sales of the last 12 months with 83 from Alt; pop 32 grades
