@@ -3662,6 +3662,20 @@ const SB = window.CV_SUPABASE || null, AUTH = "cv.auth";
 function viaProvider(who) {
   if (!SB) { const me = store.get(ME, {}); store.set(ME, { visibility: "public", color: "#e80012", bio: "", ...me, provider: who }); done(); return; }
   try { sessionStorage.setItem("cv.authMode", gateMode || "login"); } catch (e) {}
+  const cap = window.Capacitor;
+  if (cap && cap.isNativePlatform && cap.isNativePlatform() && cap.nativePromise && cap.nativeCallback) {
+    // 11 Dec 2026 (owner): in the iPhone app, Google opens in a sheet inside the app (Google blocks sign-in in app web views),
+    // and Supabase sends the session back to codevault://auth, which reopens the app; we close the sheet and finish here.
+    cap.nativeCallback("App", "addListener", { eventName: "appUrlOpen" }, (d) => {
+      const u = String((d && d.url) || ""); if (!u.startsWith("codevault://auth")) return;
+      cap.nativePromise("Browser", "close", {}).catch(() => {});
+      const i = u.indexOf("#"), qi = u.indexOf("?"), frag = i >= 0 ? u.slice(i) : qi >= 0 ? "#" + u.slice(qi + 1) : "";
+      history.replaceState(null, "", location.pathname + location.search + frag); finishOAuth();
+    });
+    cap.nativePromise("Browser", "open", { url: SB.url + "/auth/v1/authorize?provider=" + who + "&redirect_to=" + encodeURIComponent("codevault://auth"), presentationStyle: "popover" })
+      .catch(() => { location.href = SB.url + "/auth/v1/authorize?provider=" + who + "&redirect_to=" + encodeURIComponent(location.origin + location.pathname); });
+    return;
+  }
   const back = location.origin + location.pathname;
   location.href = SB.url + "/auth/v1/authorize?provider=" + who + "&redirect_to=" + encodeURIComponent(back);
 }
