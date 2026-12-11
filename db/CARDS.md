@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 246060 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 246254 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -46203,12 +46203,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 5 sales, newest 2026-10-29 at $1,771
 
 ## 2008 Pokémon Diamond & Pearl Legends Awakened Prerelease Staff #130 Buck's Training
-`buck-s-training-legends-awakened-prerelease-staff-130` · checked 2026-12-07 · -
+`buck-s-training-legends-awakened-prerelease-staff-130` · checked 2026-12-11 · https://alt.xyz/itm/c77d4dc6-8bba-420f-baac-234bd1f69c3c/sold
 
 - **PSA 10**: 1 sale, newest 2026-07-16 at $565
 - **PSA 9**: 1 sale, newest 2026-04-26 at $50
 - **PSA 8**: 1 sale, newest 2026-07-20 at $89
+- **PSA 6**: 1 sale, newest 2026-03-12 at $11
 - **CGC 9**: 1 sale, newest 2026-04-04 at $80
+- **CGC 7.5**: 2 sales, newest 2026-11-15 at $16
 
 ## 2008 Pokémon Diamond & Pearl Legends Awakened Regigigas #15 Holo
 `regigigas-legends-awakened-15-holo` · checked 2026-12-08 · -
@@ -50635,9 +50637,31 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 10**: 1 sale, newest 2026-03-07 at $95
 
 ## 2023 Pokémon Japanese Pokémon Card 151 Bulbasaur #166/165 AR
-`bulbasaur-ar-japanese-151-166` · checked 2026-12-07 · -
+`bulbasaur-ar-japanese-151-166` · checked 2026-12-11 · https://alt.xyz/itm/de7e3fb3-1517-4a65-987b-1a04b1fc6618/sold
 
-- **CGC Pristine 10**: 2 sales, newest 2026-12-05 at $50
+- **PSA 10**: 16 sales, newest 2026-12-10 at $77
+- **PSA 9**: 15 sales, newest 2026-12-07 at $55
+- **PSA 8**: 16 sales, newest 2026-10-18 at $23
+- **PSA 7**: 6 sales, newest 2026-08-09 at $15
+- **PSA 6**: 3 sales, newest 2026-10-13 at $45
+- **PSA 5**: 1 sale, newest 2026-03-05 at $25
+- **CGC 10**: 15 sales, newest 2026-12-06 at $35
+- **CGC 9.5**: 16 sales, newest 2026-10-18 at $12
+- **CGC 9**: 16 sales, newest 2026-12-07 at $30
+- **CGC 8.5**: 15 sales, newest 2026-12-04 at $15
+- **CGC 8**: 10 sales, newest 2026-11-08 at $16
+- **CGC 7**: 3 sales, newest 2026-10-04 at $8
+- **BGS 10**: 13 sales, newest 2026-11-26 at $94
+- **BGS 9.5**: 15 sales, newest 2026-11-29 at $26
+- **BGS 9**: 3 sales, newest 2026-08-17 at $27
+- **BGS Black Label 10**: 3 sales, newest 2026-07-13 at $2,595
+- **CGC 6**: 1 sale, newest 2026-06-28 at $17
+- **CGC 6.5**: 1 sale, newest 2026-05-20 at $12
+- **CGC 7.5**: 3 sales, newest 2026-08-11 at $19
+- **CGC Authentic**: 2 sales, newest 2026-04-27 at $24
+- **CGC Pristine 10**: 16 sales, newest 2026-12-06 at $46
+- **SGC 10**: 3 sales, newest 2026-07-16 at $35
+- **SGC 9.5**: 1 sale, newest 2026-05-18 at $17
 
 ## 2023 Pokémon Japanese Pokémon Card 151 Charizard ex #201/165 SAR
 `charizard-ex-sar-japanese-151-201` · checked 2026-12-07 · -
