@@ -5620,3 +5620,25 @@ poliwrath-japanese-base-expansion-pack-1st-edition-holo-109 | ONEREAD-DONE | 202
 poncho-wearing-pikachu-mega-campaign-promo-center-203 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 105 from Alt; pop 32 grades
 raikou-call-of-legends-sl9-holo | ONEREAD-DONE | 2026-12-11 | replaced 79 sales of the last 12 months with 123 from Alt; pop 33 grades
 raikou-v-crown-zenith-gg41 | ONEREAD-DONE | 2026-12-11 | replaced 3 sales of the last 12 months with 155 from Alt; pop 38 grades
+meowth-wizards-black-star-promo-10-game-boy-holo | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: nothing
+mew-japanese-base-expansion-pack-1st-edition-87 | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: 2001 Pokemon Expedition Japanese Holo Mew #87
+mew-japanese-base-expansion-pack-1st-edition-holo-119 | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: nothing
+mewtwo-japanese-base-expansion-pack-1st-edition-86 | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: nothing
+mewtwo-mew-gx-tag-all-stars-222-jp | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: 2019 Pokemon Tag All Stars Ur Japanese Mewtwo Mew Gx #222 / 2019 Pokemon Sun and Moon Tag Team Gx All Stars Japanese Mew/Mewtwo Gx #222
+mismagius-diamond-pearl-holo-10 | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: nothing
+n-s-zoroark-ex-ur-texture-error-japanese-battle-partners-131 | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: 2025 Pokemon Battle Partners Japanese Ultra Rare Incorrect Texture N's Zoroark Ex #131
+naruto-ccg-promo-pr061-gen-con-indy | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: nothing
+no-3-trainer-secret-super-battle-1999-jp | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: nothing
+palkia-great-encounters-burger-king-reverse-holo-26 | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: nothing
+palkia-lv-x-japanese-dp-1st-edition-holo-promo | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: nothing
+phanpy-japanese-hgss-campaign-promo-holo-9 | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: 2009 Pokemon Legend Promos Japanese Heartgold and Soulsilver Release Campaign Holo Phanpy #009LP
+pidgeot-japanese-base-expansion-pack-1st-edition-holo-123 | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: nothing
+pikachu-japanese-base-expansion-pack-16 | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: nothing
+porygon-z-lv-x-japanese-official-visual-book-promo | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: 2007 Diamond & Pearl Promos Japanese Moonlit Pursuit Dawn Dash Book Porygon Z Lv X #75
+raichu-japanese-base-expansion-pack-1st-edition-holo-113 | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: nothing
+raichu-spanish-heartgold-soulsilver-holo-10 | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: 2010 Pokemon Heartgold Soulsilver Spanish Raichu #10
+raikou-suicune-legend-japanese-reviving-legends-1st-edition-holo-67 | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: nothing
+ramos-select-la-liga-2023-white-sparkle-183 | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: nothing
+rapidash-japanese-base-expansion-pack-1st-edition-holo-105 | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: nothing
+rayquaza-dragon-selection-1st-edition-011-jp | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: 2012 Pokemon Black and White Expansion Pack Dragon Selection Japanese 1st Edition Rayquaza #011
+rayquaza-ex-bw-promo-145-jp | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: nothing
