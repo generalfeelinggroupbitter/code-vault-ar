@@ -5497,3 +5497,5 @@ deoxys-vmax-crown-zenith-gg45 | ONEREAD-DONE | 2026-12-11 | replaced 0 sales of 
 deoxys-vstar-crown-zenith-gg46 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 119 from Alt; pop 31 grades
 dialga-g-lv-x-japanese-galactics-conquest-holo-66 | ONEREAD-DONE | 2026-12-11 | replaced 22 sales of the last 12 months with 21 from Alt; pop 16 grades
 dragonite-japanese-base-expansion-pack-1st-edition-holo-126 | ONEREAD-DONE | 2026-12-11 | replaced 30 sales of the last 12 months with 90 from Alt; pop 34 grades
+dragonite-v-evolving-skies-alt-art-192 | ONEREAD-DONE | 2026-12-11 | replaced 3 sales of the last 12 months with 169 from Alt; pop 36 grades
+drapion-lv-x-japanese-dp-promo-holo-123 | ONEREAD-DONE | 2026-12-11 | replaced 0 sales of the last 12 months with 20 from Alt; pop 8 grades

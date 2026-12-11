@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 248722 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 248908 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -46969,9 +46969,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 1 sale, newest 2026-11-29 at $7
 
 ## 2008 Pokémon Japanese DP Promo Drapion Lv.X #123 Holo
-`drapion-lv-x-japanese-dp-promo-holo-123` · checked 2026-12-05 · -
+`drapion-lv-x-japanese-dp-promo-holo-123` · checked 2026-12-11 · https://alt.xyz/itm/4461721d-a79e-40e2-82fd-64c7ad9b0923/sold
 
-- **PSA 9**: 1 sale, newest 2025-10-07 at $90
+- **PSA 10**: 14 sales, newest 2026-11-24 at $921
+- **PSA 9**: 5 sales, newest 2026-11-22 at $126
+- **PSA 7**: 1 sale, newest 2026-04-29 at $80
+- **PSA 5**: 1 sale, newest 2026-11-18 at $28
 
 ## 2008 Pokémon Japanese Galactic's Conquest Dialga G Lv.X #66 Holo
 `dialga-g-lv-x-japanese-galactics-conquest-holo-66` · checked 2026-12-11 · https://alt.xyz/itm/6082e9ad-952e-4e91-9d68-44c80fe4705f/sold
@@ -49197,11 +49200,33 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2026-10-06 at $51
 
 ## 2021 Pokémon Evolving Skies Dragonite V #192/203 Alternate Art
-`dragonite-v-evolving-skies-alt-art-192` · checked 2026-12-06 · Alt (90 days), Fanatics Collect, Goldin, Heritage (archive)
+`dragonite-v-evolving-skies-alt-art-192` · checked 2026-12-11 · Alt (90 days), Fanatics Collect, Goldin, Heritage (archive), https://alt.xyz/itm/e8993852-51e1-45d8-af24-555d890b2fa3/sold
 
-- **PSA 10**: 39 sales, newest 2026-09-30 at $944
-- **PSA 9**: 6 sales, newest 2026-10-21 at $412
-- **CGC 9**: 1 sale, newest 2026-12-04 at $350
+- **PSA 10**: 53 sales, newest 2026-12-09 at $880
+- **PSA 9**: 20 sales, newest 2026-12-09 at $390
+- **PSA 8**: 16 sales, newest 2026-12-05 at $355
+- **PSA 7**: 4 sales, newest 2026-09-05 at $400
+- **PSA 6**: 2 sales, newest 2026-02-13 at $270
+- **PSA 5**: 1 sale, newest 2026-08-02 at $225
+- **PSA 3**: 2 sales, newest 2026-12-06 at $255
+- **PSA 1**: 4 sales, newest 2026-10-12 at $193
+- **CGC 10**: 12 sales, newest 2026-12-09 at $428
+- **CGC 9.5**: 10 sales, newest 2026-09-09 at $539
+- **CGC 9**: 16 sales, newest 2026-12-10 at $375
+- **CGC 8.5**: 8 sales, newest 2026-10-17 at $400
+- **CGC 8**: 2 sales, newest 2026-04-26 at $312
+- **BGS 10**: 4 sales, newest 2026-07-29 at $1,575
+- **BGS 9.5**: 15 sales, newest 2026-12-04 at $450
+- **BGS 9**: 6 sales, newest 2026-07-18 at $625
+- **BGS 8.5**: 9 sales, newest 2026-07-27 at $400
+- **BGS 8**: 2 sales, newest 2026-05-18 at $432
+- **CGC 7.5**: 2 sales, newest 2026-08-19 at $350
+- **CGC Authentic**: 2 sales, newest 2026-09-13 at $360
+- **CGC Pristine 10**: 14 sales, newest 2026-11-26 at $1,075
+- **PSA 8.5**: 1 sale, newest 2026-05-25 at $475
+- **SGC 10**: 5 sales, newest 2026-11-15 at $480
+- **SGC 9**: 1 sale, newest 2026-02-16 at $325
+- **SGC 9.5**: 1 sale, newest 2026-09-13 at $408
 
 ## 2021 Pokémon Evolving Skies Espeon V #180/203 Alternate Art
 `espeon-v-evolving-skies-alt-art-180` · checked 2026-12-06 · Alt (90 days), Fanatics Collect, Goldin, Heritage (archive), eBay (3-year)
