@@ -1,0 +1,55 @@
+# Codemagic: builds the Code Vault iPhone app on Codemagic's own Macs and sends it to TestFlight.
+# (11 Dec 2026: GitHub's cloud Macs were jammed all evening.)
+# Needs, in Codemagic (set up once by the owner):
+#   Team settings › Integrations › Developer Portal: an App Store Connect API key named "codevault_asc"
+#   Team settings › Code signing identities › iOS certificates: an Apple Distribution certificate (Generate certificate)
+workflows:
+  ios-testflight:
+    name: iPhone app → TestFlight
+    max_build_duration: 60
+    instance_type: mac_mini_m2
+    integrations:
+      app_store_connect: codevault_asc
+    environment:
+      ios_signing:
+        distribution_type: app_store
+        bundle_identifier: com.generalfeeling.codevault
+      node: 22
+      xcode: latest
+      cocoapods: default
+    triggering:
+      events: [push]
+      branch_patterns:
+        - pattern: main
+      cancel_previous_builds: true
+    when:
+      changeset:
+        includes: ["native/**", "codemagic.yaml"]
+    scripts:
+      - name: Install the app's parts
+        script: |
+          cd native
+          npm install --no-audit --no-fund
+          npx cap sync ios
+      - name: Signing
+        script: xcode-project use-profiles --project native/ios/App/App.xcodeproj
+      - name: Build number
+        script: |
+          /usr/libexec/PlistBuddy -c "Set :CFBundleVersion $((BUILD_NUMBER + 100))" native/ios/App/App/Info.plist
+      - name: Build the iPhone app
+        script: |
+          xcode-project build-ipa \
+            --workspace native/ios/App/App.xcworkspace \
+            --scheme App
+    artifacts:
+      - build/ios/ipa/*.ipa
+    publishing:
+      email:
+        recipients:
+          - support@crackthehiddencode.com
+        notify:
+          success: true
+          failure: true
+      app_store_connect:
+        auth: integration
+        submit_to_testflight: false
