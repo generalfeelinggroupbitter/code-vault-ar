@@ -597,6 +597,8 @@ input, textarea, select { font-size: 16px !important; }
 .reportbtn { color: #8a8f99; }
 .thcmod .reportbtn { background: none; border: 0; font-size: 12px; padding: 2px 0; }
 .legal { text-align: center; font-size: 12px; color: #9aa0ab; margin: 6px 0 24px; } .legal a { color: #8a8f99; }
+.yourplan { display: grid; gap: 2px; margin: 6px 0 14px; padding: 14px 16px; border-radius: 18px; background: #f3f4f6; } .yourplan small { font: 700 11px Poppins, sans-serif; letter-spacing: .08em; text-transform: uppercase; color: #6d7178; } .yourplan b { font: 800 24px Poppins, sans-serif; } .yourplan span { color: #6d7178; font-size: 14px; }
+.yourplan.p-creator, .yourplan.p-unlimited { background: #141414; color: #fff; } .yourplan.p-creator b { color: #ff3b47; } .hint.planchk.small { font-size: 11px; opacity: .55; font-weight: 500; }
 </style>
 <script src="config.js"></script><script src="modfilter.js"></script><script src="sync.js"></script><script src="gallery.js"></script><script src="market.js"></script><script src="plans.js"></script><script>window.CV_SOCIAL_MANUAL = true;</script><script src="social.js"></script>
 </head>
@@ -2177,11 +2179,12 @@ function renderPlans(main) {
   main.append(el("div", "plantag", "Crack the hidden code."));   // owner, 9 Dec 18:01
   const cur = CVPlans.plan(), own = false;
   const till = CVPlans.until();
-  main.append(el("div", "hint", cur.id === "creator" ? "You're a Creator: everything is unlimited" + (till ? " until " + till.toLocaleDateString(undefined, { day: "numeric", month: "short", year: "numeric" }) : "") + "." : "You're on the " + cur.name + " plan" + (till && cur.id !== "free" ? " until " + till.toLocaleDateString(undefined, { day: "numeric", month: "short", year: "numeric" }) : "")));   // owner, 9 Dec 17:56: just say which plan
+  { const fmt = (d) => d.toLocaleDateString(undefined, { day: "numeric", month: "short", year: "numeric" });   // 12 Dec (owner: "am I on free or creator?"): one clear box
+    const yb = el("div", "yourplan p-" + cur.id); yb.append(el("small", "", "Your plan"), el("b", "", cur.name), el("span", "", cur.id === "creator" ? "Unlimited everything, free" + (till ? " until " + fmt(till) : "") : cur.id === "free" ? "Upgrade below for unlimited scans and slabs" : till ? "Until " + fmt(till) : "Renews monthly")); main.append(yb); }
   { let pc = {}; try { pc = JSON.parse(localStorage.getItem("cv.planCheck") || "{}"); } catch (e) {} const me2 = myProfile();   // 12 Dec (owner: "I can't see Creator"): which account the server checked, and its answer
-    main.append(el("div", "hint planchk", "Signed in as " + (me2.code ? "@" + me2.code : "?") + (me2.email ? " · " + me2.email : "") + " · account " + String(pc.uid || "?").slice(0, 8) + " · server plan: " + (pc.plan || (localStorage.getItem("cv.auth") ? "not checked yet" : "not logged in to the server: log out, then log in with Google")))); }
+    main.append(el("div", "hint planchk small", "Signed in as " + (me2.code ? "@" + me2.code : "?") + (me2.email ? " · " + me2.email : "") + " · account " + String(pc.uid || "?").slice(0, 8) + " · server plan: " + (pc.plan || (localStorage.getItem("cv.auth") ? "not checked yet" : "not logged in to the server: log out, then log in with Google")))); }
   const box = el("div", "plans");
-  [...CVPlans.PLANS].filter((p) => !p.hidden || p.id === cur.id).sort((a, b) => b.price - a.price).forEach((p) => {   // the best-value plan sits on top
+  [...CVPlans.PLANS].sort((a, b) => b.price - a.price).forEach((p) => {   // the best-value plan sits on top
     const c = el("div", "plan p-" + p.id + (p.tag ? " best" : "") + (p.id === cur.id ? " cur" : "")); c.dataset.plan = p.id;
     if (p.tag) c.append(el("div", "ptag", p.tag));
     c.append(el("h3", "", p.name)); const pp = el("div", "pprice", CVPlans.price(p)); if (p.per) pp.append(el("small", "", " / " + p.per)); c.append(pp);
@@ -2192,8 +2195,8 @@ function renderPlans(main) {
     same.forEach((x) => ul.append(el("li", "", x)));
     if (more.length) { ul.append(el("li", "pkey", below ? "Extra with " + p.name : "")); more.forEach((x) => ul.append(el("li", "hl", x))); }
     c.append(ul);
-    const b = el("button", "big", p.id === cur.id ? "Your plan" : p.id === "free" ? "Free" : p.id === "unlimited" ? "Go Unlimited" : "Choose Plus"); b.type = "button";
-    if (p.id === cur.id || p.id === "free") b.disabled = true; else b.addEventListener("click", () => toast("Subscriptions open when Code Vault launches on the App Store and Google Play"));
+    const b = el("button", "big", p.id === cur.id ? "Your plan" : p.id === "free" ? "Free" : p.id === "creator" ? "By invitation" : p.id === "unlimited" ? "Go Unlimited" : "Choose Plus"); b.type = "button";
+    if (p.id === cur.id || p.id === "free" || p.id === "creator") b.disabled = true; else b.addEventListener("click", () => toast("Subscriptions open when Code Vault launches on the App Store and Google Play"));
     c.append(b); box.append(c);
   });
   main.append(box, el("div", "plannote", CVPlans.LAUNCH_NOTE));

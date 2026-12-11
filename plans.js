@@ -11,7 +11,7 @@
       perks: ["Unlimited scans, scan every slab you see", "Add all your slabs to your vault", "Access to AR mode with your slabs", "View and tap your friends' slabs in AR", "Join as many public bases as you like", "Start your own public base", "Start at Gold in every base", "Price alerts on slabs you watch (coming soon)", "Unlimited badge on your @name"] },
     // 11 Dec 2026 (owner): Creator, everything unlimited, only unlocked with a Creator code (checked on the server). Not for sale, so it's hidden from the list.
     { id: "creator", name: "Creator", price: 0, per: "", scans: Infinity, vault: Infinity, groups: Infinity, tag: "Creator", hidden: true,
-      perks: ["Everything in Unlimited", "Unlimited scans and slabs", "Join and start as many bases as you like", "The Creator badge"] },
+      day: "Unlimited, free for 10 years", perks: ["Everything in Unlimited, free for 10 years", "Unlimited scans and slabs", "Join and start as many bases as you like", "The Creator badge on your @name", "Given by Code Vault to partner creators"] },
   ];
   const get = (k, d) => { try { return localStorage.getItem(k) || d; } catch (e) { return d; } };
   const tier = () => { const t = get("cv.plan", "free"), u = get("cv.planUntil", ""); if (u && Date.parse(u) < Date.now()) return "free";   // a redeemed code ends on its date
@@ -19,7 +19,7 @@
   const until = () => { const u = get("cv.planUntil", ""); return u && Date.parse(u) > Date.now() ? new Date(u) : null; };
   const plan = () => PLANS.find((p) => p.id === tier());
   const floorOf = (t) => ({ plus: 20, unlimited: 50, creator: 50 })[t] || 0;   // badge points a plan starts you at: Plus = 🥈 Silver (20), Unlimited = 🥇 Gold (50)
-  const price = (p) => (p.price ? "$" + (p.price % 1 ? p.price.toFixed(2) : p.price) : "$0");
+  const price = (p) => p.id === "creator" ? "Free" : (p.price ? "$" + (p.price % 1 ? p.price.toFixed(2) : p.price) : "$0");
   const unlimited = () => tier() === "unlimited" || tier() === "creator";
   window.CVPlans = { PLANS, tier, until, plan, price, floorOf, unlimited, PLANS_URL: "hub.html#me/plans",
     LAUNCH_NOTE: "Subscriptions open when Code Vault launches on the App Store and Google Play. You'll pay through your Apple or Google account, and you can manage or cancel any time here." };
