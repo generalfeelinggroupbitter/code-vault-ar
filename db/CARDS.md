@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 269248 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 269417 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -8196,10 +8196,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 10**: 1 sale, newest 2026-11-01 at $137
 
 ## 1998 Pokémon Japanese Vending Series 3 Lose?
-`lose-japanese-vending-series-3` · checked 2026-12-05 · eBay
+`lose-japanese-vending-series-3` · checked 2026-12-12 · eBay, https://alt.xyz/itm/a27128b5-3b21-46fc-b530-72d5c4054a8c/sold
 
-- **PSA 10**: 5 sales, newest 2026-04-28 at $800
-- **CGC Pristine 10**: 1 sale, newest 2025-12-15 at $106
+- **PSA 10**: 18 sales, newest 2026-12-10 at $308
+- **PSA 9**: 15 sales, newest 2026-12-04 at $110
+- **PSA 8**: 14 sales, newest 2026-12-10 at $68
+- **PSA 7**: 3 sales, newest 2026-10-27 at $109
+- **PSA 6**: 4 sales, newest 2026-10-07 at $75
+- **PSA 5**: 2 sales, newest 2026-08-04 at $43
+- **PSA 4**: 1 sale, newest 2026-10-27 at $51
+- **CGC 10**: 2 sales, newest 2026-04-17 at $200
+- **CGC 9.5**: 1 sale, newest 2026-05-17 at $49
+- **CGC 9**: 3 sales, newest 2026-10-30 at $143
+- **CGC 8.5**: 8 sales, newest 2026-11-20 at $129
+- **CGC 8**: 3 sales, newest 2026-12-03 at $81
+- **CGC 4**: 1 sale, newest 2026-08-02 at $25
+- **CGC 6.5**: 1 sale, newest 2026-05-17 at $20
+- **CGC 7.5**: 1 sale, newest 2026-10-01 at $66
+- **CGC Pristine 10**: 3 sales, newest 2026-08-21 at $395
 
 ## 1998 Pokémon Japanese Vending Series 3 Machoke #067
 `machoke-japanese-vending-series-3-67` · checked 2026-12-10 · Fanatics Collect, Goldin, eBay, eBay (3-year), https://alt.xyz/itm/8172200b-d214-4f09-8bd5-87608c9fae02/sold
@@ -50527,13 +50541,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 10**: 1 sale, newest 2026-11-28 at $71
 
 ## 2019 Pokémon Hidden Fates Lucario GX #SV64/SV94 Shiny Vault Holo
-`lucario-gx-hidden-fates-shiny-vault-sv64` · checked 2026-12-06 · eBay (3-year), Fanatics sales history
+`lucario-gx-hidden-fates-shiny-vault-sv64` · checked 2026-12-12 · eBay (3-year), Fanatics sales history, https://alt.xyz/itm/7d81a3f2-d524-442d-8b25-bdb8388a7c31/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-19 at $204
-- **PSA 9**: 2 sales, newest 2025-09-11 at $70
-- **PSA 8**: 2 sales, newest 2026-10-19 at $55
-- **CGC 10**: 1 sale, newest 2026-11-21 at $99
-- **CGC Pristine 10**: 1 sale, newest 2026-11-02 at $168
+- **PSA 10**: 17 sales, newest 2026-12-10 at $220
+- **PSA 9**: 18 sales, newest 2026-12-10 at $65
+- **PSA 8**: 16 sales, newest 2026-10-25 at $41
+- **CGC 10**: 15 sales, newest 2026-12-06 at $99
+- **CGC 9.5**: 3 sales, newest 2026-08-09 at $70
+- **CGC 9**: 11 sales, newest 2026-10-16 at $72
+- **CGC 8.5**: 6 sales, newest 2026-11-24 at $50
+- **CGC 8**: 2 sales, newest 2026-04-28 at $45
+- **BGS 10**: 3 sales, newest 2026-11-15 at $277
+- **BGS 9.5**: 2 sales, newest 2025-12-31 at $86
+- **CGC Pristine 10**: 9 sales, newest 2026-11-01 at $240
+- **SGC 9**: 1 sale, newest 2026-08-31 at $26
 
 ## 2019 Pokémon Hidden Fates Lycanroc GX #SV66/SV94 Shiny Vault Holo
 `lycanroc-gx-hidden-fates-shiny-vault-sv66` · checked 2026-12-10 · Fanatics sales history, https://alt.xyz/itm/fb2500a9-19f8-426d-a4cc-48a28c6be3a2/sold
