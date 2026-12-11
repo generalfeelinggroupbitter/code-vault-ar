@@ -6123,3 +6123,5 @@ ditto-bulbasaur-ex-delta-species-reverse-holo-36 | ONEREAD-DONE | 2026-12-12 | r
 ditto-charmander-ex-delta-species-reverse-holo-37 | ONEREAD-DONE | 2026-12-12 | replaced 4 sales of the last 12 months with 76 from Alt; pop 29 grades
 ditto-charmander-ex-delta-species-reverse-holo-61 | ONEREAD-DONE | 2026-12-12 | replaced 3 sales of the last 12 months with 81 from Alt; pop 31 grades
 ditto-ex-firered-leafgreen-holo-4 | ONEREAD-DONE | 2026-12-12 | replaced 0 sales of the last 12 months with 61 from Alt; pop 29 grades
+ditto-geodude-ex-delta-species-reverse-holo-62 | ONEREAD-DONE | 2026-12-12 | replaced 2 sales of the last 12 months with 55 from Alt; pop 25 grades
+ditto-squirtle-ex-delta-species-reverse-holo-40 | ONEREAD-DONE | 2026-12-12 | replaced 5 sales of the last 12 months with 91 from Alt; pop 30 grades
