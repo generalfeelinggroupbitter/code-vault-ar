@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 258951 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 259048 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -12853,21 +12853,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2026-04-01 at $100
 
 ## 1999 Pokémon Japanese Tropical Mega Battle Promo Tropical Wind
-`tropical-wind-1999-tropical-mega-battle-promo` · checked 2026-12-03 · eBay (3-year)
+`tropical-wind-1999-tropical-mega-battle-promo` · checked 2026-12-11 · eBay (3-year), https://alt.xyz/itm/5e875d88-73f6-4624-9379-191907053679/sold
 
-- **PSA 9**: 2 sales, newest 2025-09-24 at $25,000
-- **PSA 8**: 2 sales, newest 2026-02-21 at $19,999
+- **PSA 9**: 3 sales, newest 2026-09-20 at $104,920
+- **PSA 8**: 4 sales, newest 2026-10-25 at $33,600
 - **PSA 7**: 1 sale, newest 2025-07-05 at $10,000
-- **PSA 6**: 2 sales, newest 2026-10-05 at $25,000
+- **PSA 6**: 6 sales, newest 2026-10-05 at $25,000
 - **PSA 4**: 1 sale, newest 2024-05-26 at $4,251
-- **PSA 1**: 1 sale, newest 2024-04-25 at $4,350
+- **PSA 1**: 2 sales, newest 2026-11-15 at $10,500
 - **CGC 10**: 1 sale, newest 2024-09-15 at $14,401
 - **CGC 8.5**: 1 sale, newest 2025-07-05 at $6,544
-- **CGC 8**: 1 sale, newest 2024-05-19 at $6,442
+- **CGC 8**: 3 sales, newest 2026-10-18 at $24,000
+- **CGC 7**: 1 sale, newest 2026-11-24 at $15,100
+- **BGS 6**: 2 sales, newest 2026-01-08 at $5,200
 - **BGS 7.5**: 1 sale, newest 2026-02-09 at $8,000
 - **CGC 4**: 1 sale, newest 2024-12-21 at $3,000
-- **CGC 7.5**: 1 sale, newest 2025-12-21 at $6,437
-- **PSA Authentic**: 2 sales, newest 2026-05-19 at $8,000
+- **PSA Authentic**: 5 sales, newest 2026-06-23 at $6,286
 
 ## 1999 Pokémon Japanese Vending Masaki Promo Alakazam #65 Holo
 `alakazam-japanese-vending-masaki-promo-65-holo` · checked 2026-12-09 · Alt, eBay, https://alt.xyz/itm/9bd2e1be-4c77-4cd1-b18a-711a4bf0d606/sold
@@ -48794,10 +48795,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-10-07 at $3,750
 
 ## 2017 Pokémon Japanese SM Promo Center Tohoku Reopening Tohoku's Pikachu #88
-`tohoku-reopening-pikachu-promo-center-88` · checked 2026-12-07 · -
+`tohoku-reopening-pikachu-promo-center-88` · checked 2026-12-11 · https://alt.xyz/itm/70ab2c0c-2058-48cb-b557-0d8a08473708/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-05 at $1,675
-- **PSA 8**: 1 sale, newest 2026-12-01 at $395
+- **PSA 10**: 14 sales, newest 2026-12-06 at $1,561
+- **PSA 9**: 12 sales, newest 2026-11-19 at $420
+- **PSA 8**: 16 sales, newest 2026-11-30 at $395
+- **PSA 7**: 10 sales, newest 2026-11-27 at $450
+- **PSA 5**: 2 sales, newest 2026-07-27 at $225
+- **PSA 3**: 1 sale, newest 2026-10-11 at $300
+- **CGC 10**: 10 sales, newest 2026-09-20 at $626
+- **CGC 9**: 4 sales, newest 2026-08-30 at $599
+- **CGC 8.5**: 3 sales, newest 2026-10-28 at $877
+- **BGS 9.5**: 2 sales, newest 2026-01-27 at $545
+- **BGS 9**: 4 sales, newest 2026-07-27 at $550
+- **BGS Authentic**: 1 sale, newest 2026-03-15 at $1,560
+- **CGC 6**: 1 sale, newest 2026-07-18 at $300
+- **CGC 7.5**: 1 sale, newest 2026-08-02 at $276
+- **CGC Pristine 10**: 1 sale, newest 2026-03-17 at $1,900
+- **SGC 9**: 1 sale, newest 2026-02-03 at $258
+- **SGC 9.5**: 1 sale, newest 2026-03-10 at $475
 
 ## 2017 Pokémon Japanese Sun & Moon Promo Center Tohoku Pack Holo Jirachi #89
 `tohoku-pack-holo-jirachi-promo-center-89` · checked 2026-12-07 · -

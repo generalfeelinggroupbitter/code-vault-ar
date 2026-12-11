@@ -5660,3 +5660,5 @@ sylveon-v-evolving-skies-alt-art-184 | ONEREAD-DONE | 2026-12-11 | replaced 25 s
 sylveon-vmax-brilliant-stars-tg15 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 73 from Alt; pop 25 grades
 sylveon-vmax-evolving-skies-alt-art-212 | ONEREAD-DONE | 2026-12-11 | replaced 33 sales of the last 12 months with 145 from Alt; pop 35 grades
 tohoku-pikachu-special-box-promo-center-260 | ONEREAD-DONE | 2026-12-11 | replaced 5 sales of the last 12 months with 211 from Alt; pop 33 grades
+tohoku-reopening-pikachu-promo-center-88 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 84 from Alt; pop 34 grades
+tropical-wind-1999-tropical-mega-battle-promo | ONEREAD-DONE | 2026-12-11 | replaced 5 sales of the last 12 months with 20 from Alt; pop 35 grades
