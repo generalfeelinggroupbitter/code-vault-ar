@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 269053 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 269197 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -21257,9 +21257,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-05-06 at $465
 
 ## 2001 Pokémon Japanese VS Series 1st Edition Karen's Rapidash #87 Holo
-`karen-s-rapidash-japanese-vs-series-1st-edition-holo-87` · checked 2026-12-05 · -
+`karen-s-rapidash-japanese-vs-series-1st-edition-holo-87` · checked 2026-12-12 · https://alt.xyz/itm/f760299a-06b1-4848-87bb-89231441c5c8/sold
 
-- **PSA 10**: 1 sale, newest 2025-06-04 at $55
+- **PSA 10**: 17 sales, newest 2026-12-08 at $320
+- **PSA 9**: 15 sales, newest 2026-11-17 at $76
+- **PSA 8**: 5 sales, newest 2026-12-09 at $36
+- **PSA 7**: 2 sales, newest 2026-11-14 at $26
+- **PSA 5**: 1 sale, newest 2026-02-17 at $20
+- **PSA 4**: 1 sale, newest 2026-05-31 at $17
+- **CGC 10**: 6 sales, newest 2026-10-22 at $99
+- **CGC 9.5**: 2 sales, newest 2026-05-31 at $21
+- **CGC 9**: 12 sales, newest 2026-12-06 at $29
+- **CGC 8.5**: 4 sales, newest 2026-12-06 at $22
+- **CGC 8**: 1 sale, newest 2026-02-20 at $17
+- **CGC 7**: 2 sales, newest 2026-10-18 at $19
+- **CGC Authentic**: 1 sale, newest 2026-08-14 at $14
+- **CGC Pristine 10**: 4 sales, newest 2026-10-13 at $228
 
 ## 2001 Pokémon Japanese VS Series 1st Edition Karen's Tyranitar #90 Holo
 `karen-s-tyranitar-japanese-vs-series-1st-edition-holo-90` · checked 2026-12-10 · https://alt.xyz/itm/84ac59ce-fab2-4287-a6fa-e0dba8878a29/sold
@@ -33196,9 +33209,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-11-22 at $2,640
 
 ## 2004 Pokémon EX FireRed & LeafGreen Kangaskhan #6 Reverse Holo
-`kangaskhan-ex-firered-leafgreen-reverse-holo-6` · checked 2026-12-08 · Fanatics, eBay, Alt, Goldin, Heritage
+`kangaskhan-ex-firered-leafgreen-reverse-holo-6` · checked 2026-12-12 · Fanatics, eBay, Alt, Goldin, Heritage, https://alt.xyz/itm/fc3fcea4-cc5d-4ac6-9b32-dac25ed597ec/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-14 at $399
+- **PSA 10**: 13 sales, newest 2026-11-12 at $3,739
+- **PSA 9**: 15 sales, newest 2026-12-09 at $385
+- **PSA 8**: 15 sales, newest 2026-12-01 at $300
+- **PSA 7**: 3 sales, newest 2026-11-24 at $73
+- **PSA 5**: 1 sale, newest 2026-07-28 at $30
+- **CGC 10**: 12 sales, newest 2026-11-12 at $650
+- **CGC 9.5**: 2 sales, newest 2026-09-28 at $150
+- **CGC 9**: 6 sales, newest 2026-10-18 at $222
+- **CGC 8.5**: 2 sales, newest 2026-11-22 at $186
+- **CGC 8**: 2 sales, newest 2026-10-25 at $118
+- **BGS 9**: 1 sale, newest 2026-02-01 at $23
+- **CGC Pristine 10**: 1 sale, newest 2026-02-15 at $350
 
 ## 2004 Pokémon EX FireRed & LeafGreen Krabby #66 Reverse Holo
 `krabby-ex-firered-leafgreen-reverse-holo-66` · checked 2026-12-08 · eBay, Alt, Goldin, Heritage, Fanatics
