@@ -38,9 +38,18 @@ workflows:
           /usr/libexec/PlistBuddy -c "Set :CFBundleVersion $((BUILD_NUMBER + 100))" native/ios/App/App/Info.plist
       - name: Build the iPhone app
         script: |
+          if ! xcodebuild -showsdks | grep -q iphoneos; then
+            echo "iOS platform missing, downloading it"
+            xcodebuild -downloadPlatform iOS
+          fi
+          xcodebuild -showsdks | grep -i ios || true
           xcode-project build-ipa \
             --workspace native/ios/App/App.xcworkspace \
-            --scheme App
+            --scheme App || {
+            echo "==== Xcode errors ===="
+            grep -h -E "error:|error -|❌|Supported platforms|No profile|requires a provisioning" /tmp/xcodebuild_logs/*.log | sort -u | head -60
+            exit 1
+          }
     artifacts:
       - build/ios/ipa/*.ipa
     publishing:
