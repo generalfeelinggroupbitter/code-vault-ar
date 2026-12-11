@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 266458 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 266461 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -46771,14 +46771,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-07-19 at $25
 
 ## 2007 Pokémon Japanese Shining Darkness Darkrai Lv.X 1st Edition Holo
-`darkrai-lv-x-japanese-dp-shining-darkness-1st-edition-holo` · checked 2026-12-08 · -
+`darkrai-lv-x-japanese-dp-shining-darkness-1st-edition-holo` · checked 2026-12-12 · https://alt.xyz/itm/00b8d65a-bc3d-4e6e-a4fb-6ed919421d0e/sold
 
-- **PSA 10**: 21 sales, newest 2026-11-19 at $2,450
-- **PSA 9**: 11 sales, newest 2026-10-11 at $1,076
+- **PSA 10**: 16 sales, newest 2026-11-19 at $2,450
+- **PSA 9**: 13 sales, newest 2026-10-11 at $1,076
 - **PSA 8**: 4 sales, newest 2026-09-27 at $250
-- **CGC 9**: 3 sales, newest 2026-11-05 at $156
+- **PSA 6**: 1 sale, newest 2026-11-03 at $153
+- **PSA 5**: 1 sale, newest 2026-10-01 at $199
+- **PSA 4**: 1 sale, newest 2026-05-10 at $22
+- **CGC 9**: 4 sales, newest 2026-12-07 at $240
 - **CGC 8.5**: 2 sales, newest 2026-10-11 at $192
 - **BGS 10**: 2 sales, newest 2026-08-13 at $3,057
+- **CGC 5.5**: 1 sale, newest 2026-01-11 at $26
 
 ## 2007 Pokémon Japanese Shining Darkness Dialga Lv.X 1st Edition Holo
 `dialga-lv-x-japanese-dp-shining-darkness-1st-edition-holo` · checked 2026-12-08 · -
@@ -46902,17 +46906,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-11-23 at $3,960
 
 ## 2008 Pokémon Diamond & Pearl Black Star Promo #DP19 Darkrai Lv.X Holo
-`darkrai-lv-x-diamond-pearl-black-star-promo-dp19-holo` · checked 2026-12-07 · -
+`darkrai-lv-x-diamond-pearl-black-star-promo-dp19-holo` · checked 2026-12-12 · https://alt.xyz/itm/03475ca0-e594-4362-bd47-be2a5e310eef/sold
 
 - **PSA 10**: 11 sales, newest 2026-11-15 at $43,200
-- **PSA 9**: 21 sales, newest 2026-12-03 at $1,620
-- **PSA 8**: 46 sales, newest 2026-11-28 at $530
-- **PSA 7**: 5 sales, newest 2026-10-23 at $580
-- **PSA 6**: 36 sales, newest 2026-12-01 at $208
-- **PSA 5**: 6 sales, newest 2026-09-18 at $118
-- **PSA 4**: 1 sale, newest 2026-03-13 at $44
-- **PSA 2**: 2 sales, newest 2026-10-06 at $200
-- **PSA 1**: 4 sales, newest 2026-10-20 at $168
+- **PSA 9**: 20 sales, newest 2026-12-03 at $1,620
+- **PSA 8**: 21 sales, newest 2026-11-28 at $530
+- **PSA 7**: 18 sales, newest 2026-12-06 at $326
+- **PSA 6**: 18 sales, newest 2026-12-10 at $223
+- **PSA 5**: 20 sales, newest 2026-12-07 at $250
+- **PSA 4**: 5 sales, newest 2026-10-01 at $140
+- **PSA 3**: 6 sales, newest 2026-12-07 at $280
+- **PSA 2**: 4 sales, newest 2026-12-07 at $125
+- **PSA 1**: 10 sales, newest 2026-12-07 at $200
 - **BGS 8.5**: 1 sale, newest 2026-11-24 at $292
 - **BGS 8**: 2 sales, newest 2026-10-31 at $860
 
