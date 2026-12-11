@@ -26,7 +26,7 @@ env:
 
 jobs:
   build:
-    runs-on: macos-14   # 11 Dec: macos-15 and macos-latest queues were full (GitHub capacity)
+    runs-on: macos-26   # 11 Dec: macos-15/latest queues full, macos-14 retired
     timeout-minutes: 60
     defaults:
       run:
