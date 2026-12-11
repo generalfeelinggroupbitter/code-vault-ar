@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 236373 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 236513 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -878,9 +878,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 2 sales, newest 2026-11-20 at $15
 
 ## 1995 Pokémon Japanese Topsun Green Back Vaporeon #134
-`vaporeon-japanese-topsun-green-back-134` · checked 2026-12-05 · -
+`vaporeon-japanese-topsun-green-back-134` · checked 2026-12-11 · https://alt.xyz/itm/10d739b9-e8bc-4497-b1fa-b6b2a2c0fd88/sold
 
-- **PSA 8**: 1 sale, newest 2026-07-02 at $150
+- **PSA 10**: 7 sales, newest 2026-12-02 at $1,050
+- **PSA 9**: 9 sales, newest 2026-12-06 at $118
+- **PSA 8**: 4 sales, newest 2026-09-17 at $90
+- **PSA 7**: 2 sales, newest 2026-08-02 at $27
+- **CGC 8.5**: 1 sale, newest 2026-09-13 at $31
+- **CGC 8**: 1 sale, newest 2026-03-04 at $40
+- **CGC 6**: 1 sale, newest 2026-07-27 at $21
 
 ## 1995 Pokémon Japanese Topsun Green Back Venusaur #3
 `venusaur-japanese-topsun-green-back-3` · checked 2026-12-05 · -
@@ -29733,13 +29739,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 3 sales, newest 2026-12-06 at $7,200
 
 ## 2002 Pokémon Skyridge Holo Vaporeon #H31/165
-`vaporeon-skyridge-holo-h31` · checked 2026-12-04 · Fanatics, Goldin
+`vaporeon-skyridge-holo-h31` · checked 2026-12-11 · Fanatics, Goldin, https://alt.xyz/itm/b6dcf989-4ba4-4b2e-97d6-7955952a7a0e/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-30 at $15,860
-- **PSA 9**: 3 sales, newest 2026-06-08 at $2,442
-- **PSA 8**: 4 sales, newest 2026-11-30 at $1,170
-- **PSA 7**: 3 sales, newest 2026-11-30 at $870
-- **BGS 8**: 1 sale, newest 2026-04-27 at $610
+- **PSA 10**: 16 sales, newest 2026-11-29 at $15,860
+- **PSA 9**: 17 sales, newest 2026-12-03 at $2,025
+- **PSA 8**: 15 sales, newest 2026-11-30 at $1,430
+- **PSA 7**: 17 sales, newest 2026-11-29 at $870
+- **PSA 6**: 13 sales, newest 2026-12-08 at $860
+- **PSA 5**: 3 sales, newest 2026-08-20 at $691
+- **PSA 4**: 3 sales, newest 2026-12-03 at $430
+- **PSA 3**: 3 sales, newest 2026-06-04 at $455
+- **PSA 2**: 1 sale, newest 2026-11-05 at $511
+- **PSA 1**: 1 sale, newest 2026-10-11 at $352
+- **CGC 10**: 6 sales, newest 2026-11-09 at $3,100
+- **CGC 9.5**: 1 sale, newest 2026-03-05 at $940
+- **CGC 9**: 2 sales, newest 2026-09-23 at $1,899
+- **CGC 8**: 2 sales, newest 2026-10-28 at $1,394
+- **BGS 9.5**: 7 sales, newest 2026-12-03 at $3,378
+- **BGS 9**: 11 sales, newest 2026-12-01 at $1,175
+- **BGS 8.5**: 5 sales, newest 2026-10-17 at $1,800
+- **BGS 8**: 1 sale, newest 2026-04-26 at $610
+- **BGS 4.5**: 1 sale, newest 2026-12-06 at $381
+- **CGC Pristine 10**: 1 sale, newest 2026-10-11 at $25,200
+- **PSA 8.5**: 3 sales, newest 2026-09-28 at $2,500
 
 ## 2002 Pokémon Skyridge Holo Xatu #H32/165
 `xatu-skyridge-holo-h32` · checked 2026-12-04 · Fanatics, Goldin
