@@ -6135,3 +6135,5 @@ erika-s-clefable-japanese-leaders-stadium-36-holo | ONEREAD-DONE | 2026-12-12 | 
 espeon-aquapolis-holo-h9 | ONEREAD-DONE | 2026-12-12 | replaced 3 sales of the last 12 months with 136 from Alt; pop 40 grades
 falkner-s-skarmory-japanese-vs-series-1st-edition-holo-7 | ONEREAD-DONE | 2026-12-12 | replaced 19 sales of the last 12 months with 79 from Alt; pop 32 grades
 gengar-ex-ex-firered-leafgreen-holo-108 | ONEREAD-DONE | 2026-12-12 | replaced 16 sales of the last 12 months with 293 from Alt; pop 53 grades
+gengar-ex-legend-maker-reverse-holo-5 | ONEREAD-DONE | 2026-12-12 | replaced 16 sales of the last 12 months with 175 from Alt; pop 39 grades
+gengar-japanese-mysterious-mountains-1st-edition-holo-44 | ONEREAD-DONE | 2026-12-12 | replaced 109 sales of the last 12 months with 87 from Alt; pop 39 grades

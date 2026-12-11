@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 268046 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 268183 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -26082,23 +26082,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 1 sale, newest 2026-06-18 at $3,950
 
 ## 2002 Pokémon Japanese Mysterious Mountains Gengar #044 Holo 1st Edition
-`gengar-japanese-mysterious-mountains-1st-edition-holo-44` · checked 2026-12-07 · Fanatics Collect, Goldin, eBay (3-year), Heritage, Alt
+`gengar-japanese-mysterious-mountains-1st-edition-holo-44` · checked 2026-12-12 · Fanatics Collect, Goldin, eBay (3-year), Heritage, Alt, https://alt.xyz/itm/708b8914-c0e1-49b4-a384-b5909b80c437/sold
 
-- **PSA 10**: 172 sales, newest 2026-11-30 at $12,810
-- **PSA 9**: 95 sales, newest 2026-12-01 at $4,800
-- **PSA 8**: 50 sales, newest 2026-09-13 at $3,600
-- **PSA 7**: 5 sales, newest 2026-11-23 at $3,240
-- **PSA 6**: 1 sale, newest 2026-10-31 at $2,850
-- **PSA 5**: 2 sales, newest 2026-08-29 at $2,250
-- **PSA 4**: 4 sales, newest 2026-01-12 at $1,250
-- **PSA 3**: 3 sales, newest 2026-11-30 at $1,484
-- **PSA 2**: 1 sale, newest 2025-07-15 at $425
-- **PSA 1**: 1 sale, newest 2026-01-22 at $500
+- **PSA 10**: 137 sales, newest 2026-11-29 at $12,810
+- **PSA 9**: 85 sales, newest 2026-12-01 at $4,800
+- **PSA 8**: 49 sales, newest 2026-09-13 at $3,600
+- **PSA 7**: 8 sales, newest 2026-11-22 at $3,240
+- **PSA 6**: 3 sales, newest 2026-10-31 at $2,850
+- **PSA 5**: 8 sales, newest 2026-08-29 at $2,250
+- **PSA 4**: 6 sales, newest 2026-08-25 at $1,025
+- **PSA 3**: 4 sales, newest 2026-12-01 at $1,500
+- **PSA 2**: 2 sales, newest 2026-06-07 at $1,225
+- **PSA 1**: 2 sales, newest 2026-01-22 at $500
 - **CGC 10**: 2 sales, newest 2026-10-22 at $11,750
-- **CGC 9**: 2 sales, newest 2026-08-24 at $4,544
-- **CGC 8**: 1 sale, newest 2026-06-21 at $2,650
-- **BGS 8**: 2 sales, newest 2026-12-02 at $3,500
-- **TAG 9**: 1 sale, newest 2026-11-22 at $4,051
+- **CGC 9.5**: 1 sale, newest 2026-10-04 at $5,520
+- **CGC 9**: 1 sale, newest 2026-08-24 at $4,544
+- **CGC 8**: 2 sales, newest 2026-06-21 at $2,650
+- **BGS 8.5**: 4 sales, newest 2026-10-07 at $4,715
+- **BGS 8**: 5 sales, newest 2026-12-02 at $3,500
+- **BGS 6.5**: 1 sale, newest 2026-12-04 at $1,375
 
 ## 2002 Pokémon Japanese Mysterious Mountains Gyarados #028 Holo (Unlimited)
 `gyarados-japanese-mysterious-mountains-holo-28` · checked 2026-12-10 · Fanatics Collect, eBay (3-year), https://alt.xyz/itm/b18af313-f47f-4b4a-b505-c13eeed03d13/sold
@@ -43152,15 +43154,37 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 2 sales, newest 2026-11-08 at $335
 
 ## 2006 Pokémon EX Legend Maker Gengar #5 Reverse Holo
-`gengar-ex-legend-maker-reverse-holo-5` · checked 2026-12-06 · eBay, Fanatics, Heritage
+`gengar-ex-legend-maker-reverse-holo-5` · checked 2026-12-12 · eBay, Fanatics, Heritage, https://alt.xyz/itm/282ee538-f5a2-4e6c-b616-3757b355f30c/sold
 
-- **PSA 8**: 6 sales, newest 2026-11-06 at $2,700
-- **PSA 7**: 7 sales, newest 2026-12-03 at $910
-- **PSA 6**: 2 sales, newest 2026-11-28 at $510
-- **PSA 4**: 1 sale, newest 2026-05-12 at $400
-- **CGC 9**: 1 sale, newest 2024-02-04 at $118
-- **BGS 9.5**: 1 sale, newest 2026-06-07 at $4,349
-- **BGS 9**: 1 sale, newest 2026-10-25 at $4,551
+- **PSA 10**: 10 sales, newest 2026-11-28 at $31,312
+- **PSA 9**: 12 sales, newest 2026-12-06 at $3,050
+- **PSA 8**: 15 sales, newest 2026-12-08 at $2,375
+- **PSA 7**: 16 sales, newest 2026-12-03 at $910
+- **PSA 6**: 13 sales, newest 2026-11-29 at $711
+- **PSA 5**: 6 sales, newest 2026-11-20 at $850
+- **PSA 4**: 12 sales, newest 2026-11-19 at $289
+- **PSA 3**: 10 sales, newest 2026-11-29 at $450
+- **PSA 2**: 5 sales, newest 2026-11-25 at $310
+- **PSA 1**: 12 sales, newest 2026-10-12 at $625
+- **CGC 10**: 10 sales, newest 2026-11-29 at $4,560
+- **CGC 9.5**: 7 sales, newest 2026-11-02 at $2,789
+- **CGC 9**: 9 sales, newest 2026-11-19 at $1,756
+- **CGC 8.5**: 9 sales, newest 2026-11-26 at $1,110
+- **CGC 8**: 1 sale, newest 2026-09-22 at $1,139
+- **CGC 7**: 1 sale, newest 2026-09-25 at $750
+- **BGS 9.5**: 3 sales, newest 2026-08-13 at $4,836
+- **BGS 9**: 8 sales, newest 2026-11-11 at $2,939
+- **BGS 8.5**: 3 sales, newest 2026-11-26 at $635
+- **BGS 3.5**: 1 sale, newest 2026-09-22 at $260
+- **BGS 6.5**: 1 sale, newest 2026-09-09 at $390
+- **BGS 7**: 2 sales, newest 2026-09-20 at $460
+- **CGC 1.5**: 1 sale, newest 2026-11-11 at $225
+- **CGC 3**: 1 sale, newest 2026-09-07 at $299
+- **CGC 5.5**: 3 sales, newest 2026-09-07 at $550
+- **CGC 6**: 2 sales, newest 2026-10-06 at $599
+- **CGC 7.5**: 1 sale, newest 2026-11-17 at $646
+- **PSA 8.5**: 2 sales, newest 2026-11-19 at $1,460
+- **PSA Authentic**: 2 sales, newest 2026-03-21 at $350
 
 ## 2006 Pokémon EX Legend Maker Geodude #53 Reverse Holo
 `geodude-ex-legend-maker-reverse-holo-53` · checked 2026-12-06 · Fanatics, Heritage
