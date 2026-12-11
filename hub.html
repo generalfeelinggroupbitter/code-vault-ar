@@ -2160,7 +2160,10 @@ function renderMe(main) {
     box.append(el("b", "", "Delete your account?"), el("p", "", "This deletes your Code Name, your crew, the bases you made, your threads, comments, messages and photos, and the slabs saved on this phone. It can't be undone. Any subscription is cancelled in Apple or Google settings."));
     const go_ = el("button", "big wide danger", "Delete forever"); go_.type = "button";
     twoTap(go_, "Tap again to delete forever", async () => {
-      if (live() && CVSocial.deleteMe) { const ok = await CVSocial.deleteMe().then(() => true, (er) => { console.warn(er); toast("Couldn't delete it. Check your connection and try again"); return false; }); if (!ok) return; }
+      // 12 Dec 2026 (owner: a deleted account could still log in): the account is always deleted on the server first. If that can't happen
+      // (no connection, or the login has expired), nothing is wiped and you're told why, instead of only clearing this phone.
+      if (!window.CVSocial || !CVSocial.deleteMe) { toast("Couldn't delete it. Try again in a moment"); return; }
+      const ok = await CVSocial.deleteMe().then(() => true, (er) => { console.warn(er); toast(/signed out/i.test(String(er && er.message)) ? "Log in again, then delete your account" : "Couldn't delete it. Check your connection and try again"); return false; }); if (!ok) return;
       try { localStorage.clear(); sessionStorage.clear(); } catch (e) {}
       try { indexedDB.deleteDatabase("codevault-ar"); } catch (e) {}
       toast("Your account is deleted"); setTimeout(() => (location.href = "case.html"), 900);

@@ -2196,9 +2196,12 @@ function genSlabCanvas(slab, side, cardImg) {
 }
 // auto levels + gentle S-curve so flat scans get rich blacks and bright highlights
 function autoContrast(img) {
-  const W = img.naturalWidth || img.width, H = img.naturalHeight || img.height;
+  // 12 Dec 2026 (owner: an uploaded slab scan showed cut off at the bottom in the iPhone app): iPhones can't draw a very large picture
+  // in one go and silently drop the rest. Big scans are scaled down to at most 2400 px on the long side first (still sharp on any screen).
+  const W0 = img.naturalWidth || img.width, H0 = img.naturalHeight || img.height, sc = Math.min(1, 2400 / Math.max(W0, H0));
+  const W = Math.round(W0 * sc), H = Math.round(H0 * sc);
   const c = document.createElement("canvas"); c.width = W; c.height = H;
-  const g = c.getContext("2d", { willReadFrequently: true }); g.drawImage(img, 0, 0);
+  const g = c.getContext("2d", { willReadFrequently: true }); g.drawImage(img, 0, 0, W, H);
   let data; try { data = g.getImageData(0, 0, W, H); } catch (e) { return c; }
   const d = data.data, hist = new Uint32Array(256);
   for (let i = 0; i < d.length; i += 16) hist[(d[i]*77 + d[i+1]*150 + d[i+2]*29) >> 8]++;
