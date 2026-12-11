@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 236719 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 236808 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -7520,10 +7520,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-11-03 at $700
 
 ## 1998 Pokémon Japanese Vending Series 2 Venomoth #49
-`venomoth-japanese-vending-series-2-49` · checked 2026-12-05 · eBay
+`venomoth-japanese-vending-series-2-49` · checked 2026-12-11 · eBay, https://alt.xyz/itm/d4f0bf09-ac88-428c-a348-8eaef9fd6d09/sold
 
-- **PSA 10**: 5 sales, newest 2026-04-21 at $132
-- **CGC Pristine 10**: 1 sale, newest 2026-03-27 at $135
+- **PSA 10**: 18 sales, newest 2026-11-28 at $500
+- **PSA 9**: 16 sales, newest 2026-12-06 at $75
+- **PSA 8**: 3 sales, newest 2026-09-27 at $40
+- **PSA 6**: 2 sales, newest 2026-09-14 at $7
+- **PSA 5**: 1 sale, newest 2026-08-03 at $16
+- **CGC 10**: 3 sales, newest 2026-09-13 at $47
+- **CGC 9**: 1 sale, newest 2026-06-30 at $33
+- **CGC 8.5**: 2 sales, newest 2026-11-01 at $24
+- **CGC 3.5**: 1 sale, newest 2026-11-19 at $12
+- **CGC 4**: 1 sale, newest 2026-12-03 at $13
+- **CGC 4.5**: 1 sale, newest 2026-12-03 at $11
+- **CGC 5.5**: 2 sales, newest 2026-10-11 at $14
+- **CGC 7.5**: 1 sale, newest 2026-07-05 at $16
+- **CGC Authentic**: 5 sales, newest 2026-08-29 at $165
+- **CGC Pristine 10**: 4 sales, newest 2026-09-06 at $256
+- **PSA Authentic**: 1 sale, newest 2026-06-06 at $219
 
 ## 1998 Pokémon Japanese Vending Series 2 Voltorb #100
 `voltorb-japanese-vending-series-2-100` · checked 2026-12-04 · Fanatics, eBay, eBay (3-year)
@@ -7590,12 +7604,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 1 sale, newest 2026-07-27 at $57
 
 ## 1998 Pokémon Japanese Vending Series 3 (Green) Venonat #48
-`venonat-japanese-vending-series-3-48` · checked 2026-12-04 · Fanatics Collect, Goldin, eBay, eBay (3-year)
+`venonat-japanese-vending-series-3-48` · checked 2026-12-11 · Fanatics Collect, Goldin, eBay, eBay (3-year), https://alt.xyz/itm/4dc5470d-c2ae-4eca-ab91-eee0efb6c30a/sold
 
-- **PSA 10**: 7 sales, newest 2026-10-19 at $499
-- **PSA 8**: 1 sale, newest 2026-10-16 at $100
-- **CGC 9**: 2 sales, newest 2026-10-26 at $35
-- **CGC 8**: 2 sales, newest 2026-10-25 at $25
+- **PSA 10**: 2 sales, newest 2025-11-22 at $80
+- **CGC 10**: 16 sales, newest 2026-10-19 at $125
+- **CGC 9**: 4 sales, newest 2026-10-25 at $35
+- **CGC 8.5**: 4 sales, newest 2026-12-06 at $26
+- **CGC 8**: 2 sales, newest 2026-10-24 at $25
+- **CGC 6**: 1 sale, newest 2026-08-23 at $13
+- **CGC 6.5**: 1 sale, newest 2026-08-23 at $11
+- **CGC 7.5**: 3 sales, newest 2026-11-22 at $22
+- **CGC Authentic**: 3 sales, newest 2026-07-19 at $10
+- **CGC Pristine 10**: 9 sales, newest 2026-12-06 at $264
 
 ## 1998 Pokémon Japanese Vending Series 3 Bellsprout #069
 `bellsprout-japanese-vending-series-3-69` · checked 2026-12-09 · Fanatics, Goldin, eBay, https://alt.xyz/itm/feb74791-9696-4aca-9ce6-d1daec2ba9b6/sold
