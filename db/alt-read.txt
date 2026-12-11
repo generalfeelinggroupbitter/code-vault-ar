@@ -5341,3 +5341,5 @@ xatu-skyridge-holo-h32 | ONEREAD-DONE | 2026-12-11 | replaced 8 sales of the las
 yanma-ex-unseen-forces-reverse-holo-50 | ONEREAD-DONE | 2026-12-11 | replaced 4 sales of the last 12 months with 36 from Alt; pop 20 grades
 yanma-japanese-neo-discovery-holo-193 | ONEREAD-DONE | 2026-12-11 | replaced 17 sales of the last 12 months with 105 from Alt; pop 34 grades
 yanmega-japanese-diamond-pearl-cry-from-the-mysterious-holo | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 7 from Alt; pop 5 grades
+zangoose-ex-holon-phantoms-reverse-holo-34 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 25 from Alt; pop 22 grades
+zapdos-aquapolis-holo-h32 | ONEREAD-DONE | 2026-12-11 | replaced 5 sales of the last 12 months with 115 from Alt; pop 39 grades

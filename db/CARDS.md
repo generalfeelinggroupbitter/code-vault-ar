@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 240391 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 240524 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -23279,14 +23279,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-11-29 at $103
 
 ## 2002 Pokémon Aquapolis Holo Zapdos #H32/165
-`zapdos-aquapolis-holo-h32` · checked 2026-12-04 · Fanatics, Goldin
+`zapdos-aquapolis-holo-h32` · checked 2026-12-11 · Fanatics, Goldin, https://alt.xyz/itm/1bc38578-7f35-45d4-8b6c-3639a61dab0d/sold
 
-- **PSA 10**: 1 sale, newest 2023-10-06 at $756
-- **PSA 9**: 2 sales, newest 2026-03-02 at $1,098
-- **PSA 8**: 3 sales, newest 2026-09-10 at $854
-- **PSA 7**: 1 sale, newest 2023-12-22 at $82
-- **CGC 8**: 1 sale, newest 2026-09-28 at $570
-- **CGC 5**: 1 sale, newest 2026-11-23 at $174
+- **PSA 10**: 16 sales, newest 2026-11-29 at $9,444
+- **PSA 9**: 17 sales, newest 2026-12-04 at $1,725
+- **PSA 8**: 17 sales, newest 2026-11-10 at $1,135
+- **PSA 7**: 17 sales, newest 2026-11-09 at $825
+- **PSA 6**: 7 sales, newest 2026-10-23 at $650
+- **PSA 5**: 3 sales, newest 2026-08-31 at $387
+- **PSA 4**: 1 sale, newest 2026-12-01 at $300
+- **PSA 3**: 3 sales, newest 2026-08-31 at $300
+- **PSA 2**: 1 sale, newest 2026-10-27 at $129
+- **PSA 1**: 14 sales, newest 2026-11-27 at $172
+- **CGC 10**: 2 sales, newest 2026-11-01 at $2,280
+- **CGC 9**: 3 sales, newest 2026-09-20 at $925
+- **CGC 8.5**: 2 sales, newest 2026-10-08 at $999
+- **CGC 8**: 3 sales, newest 2026-10-11 at $750
+- **CGC 7**: 2 sales, newest 2026-08-31 at $675
+- **BGS 9.5**: 2 sales, newest 2026-08-19 at $3,275
+- **BGS 9**: 2 sales, newest 2026-05-29 at $1,150
+- **BGS 8.5**: 2 sales, newest 2026-11-19 at $1,045
+- **BGS 8**: 1 sale, newest 2026-01-18 at $265
+- **BGS 7**: 1 sale, newest 2026-08-10 at $456
+- **CGC 5**: 2 sales, newest 2026-11-22 at $174
+- **PSA 8.5**: 1 sale, newest 2026-06-07 at $1,080
 
 ## 2002 Pokémon Aquapolis Reverse Holo Aipom #67/147
 `aipom-aquapolis-reverse-holo-67` · checked 2026-12-09 · Alt, Fanatics, eBay (3-year), https://alt.xyz/itm/45f86040-5d00-47f4-83b4-9cadd5e05271/sold
@@ -41048,10 +41064,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2026-04-15 at $180
 
 ## 2006 Pokémon EX Holon Phantoms Zangoose #34 Reverse Holo
-`zangoose-ex-holon-phantoms-reverse-holo-34` · checked 2026-12-07 · Fanatics, eBay
+`zangoose-ex-holon-phantoms-reverse-holo-34` · checked 2026-12-11 · Fanatics, eBay, https://alt.xyz/itm/334ed4f7-454d-4e77-b2f2-3a12eecf401f/sold
 
-- **PSA 9**: 1 sale, newest 2026-03-15 at $92
-- **CGC 9.5**: 1 sale, newest 2026-11-30 at $110
+- **PSA 10**: 1 sale, newest 2026-11-29 at $2,273
+- **PSA 9**: 5 sales, newest 2026-07-29 at $200
+- **PSA 8**: 2 sales, newest 2026-11-29 at $155
+- **PSA 7**: 1 sale, newest 2026-05-03 at $23
+- **CGC 10**: 9 sales, newest 2026-10-28 at $455
+- **CGC 9.5**: 2 sales, newest 2026-11-29 at $110
+- **CGC 9**: 1 sale, newest 2026-05-31 at $46
+- **CGC 8**: 2 sales, newest 2026-12-06 at $37
+- **BGS 9**: 1 sale, newest 2026-08-30 at $53
+- **CGC Pristine 10**: 1 sale, newest 2026-06-12 at $1,500
 
 ## 2006 Pokémon EX Legend Maker Absol #15 Reverse Holo
 `absol-ex-legend-maker-reverse-holo-15` · checked 2026-12-09 · eBay, Heritage, https://alt.xyz/itm/0a7bd6b5-3626-47f5-9408-fb6dee14b013/sold
