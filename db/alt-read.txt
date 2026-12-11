@@ -5359,3 +5359,5 @@ zygarde-gx-hidden-fates-shiny-vault-sv65 | ONEREAD-DONE | 2026-12-11 | replaced 
 alakazam-bandai-carddass-vending-1996-green-prism-65 | ONEREAD-DONE | 2026-12-11 | replaced 0 sales of the last 12 months with 26 from Alt; pop 22 grades
 alolan-dugtrio-ar-japanese-super-electric-breaker-116 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 131 from Alt; pop 29 grades
 buizel-diamond-pearl-reverse-holo-72 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 5 from Alt; pop 16 grades
+charizard-ex-japanese-ruler-of-the-black-flame-66 | ONEREAD-DONE | 2026-12-11 | replaced 3 sales of the last 12 months with 186 from Alt; pop 34 grades
+eevee-ex-prismatic-evolutions-special-illustration-rare-167 | ONEREAD-DONE | 2026-12-11 | replaced 43 sales of the last 12 months with 150 from Alt; pop 30 grades
