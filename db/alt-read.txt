@@ -5611,3 +5611,5 @@ palkia-dialga-legend-japanese-clash-at-the-summit-1st-edition-holo-72 | ONEREAD-
 palkia-lv-x-japanese-dawn-dash-special-pack-105dpp-holo | ONEREAD-DONE | 2026-12-11 | replaced 9 sales of the last 12 months with 54 from Alt; pop 26 grades
 persian-poke-ball-reverse-japanese-151-053 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 10 from Alt; pop 13 grades
 pichu-japanese-base-expansion-pack-1st-edition-holo-114 | ONEREAD-DONE | 2026-12-11 | replaced 8 sales of the last 12 months with 17 from Alt; pop 21 grades
+pichu-japanese-soulsilver-collection-1st-edition-holo-31 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 62 from Alt; pop 30 grades
+pikachu-ar-japanese-151-173 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 214 from Alt; pop 35 grades

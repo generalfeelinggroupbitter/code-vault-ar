@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 256262 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 256535 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -47735,9 +47735,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 3 sales, newest 2026-12-04 at $500
 
 ## 2009 Pokémon Japanese SoulSilver Collection 1st Edition Pichu #31 Holo
-`pichu-japanese-soulsilver-collection-1st-edition-holo-31` · checked 2026-12-05 · -
+`pichu-japanese-soulsilver-collection-1st-edition-holo-31` · checked 2026-12-11 · https://alt.xyz/itm/f272f8df-e9a1-497c-ba8a-752a00def48a/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-04 at $421
+- **PSA 10**: 16 sales, newest 2026-12-08 at $393
+- **PSA 9**: 15 sales, newest 2026-11-12 at $172
+- **PSA 8**: 5 sales, newest 2026-07-05 at $72
+- **PSA 7**: 1 sale, newest 2026-08-28 at $60
+- **PSA 6**: 1 sale, newest 2026-10-11 at $50
+- **PSA 4**: 1 sale, newest 2026-09-20 at $26
+- **PSA 1**: 1 sale, newest 2026-07-10 at $100
+- **CGC 10**: 6 sales, newest 2026-11-23 at $150
+- **CGC 9**: 7 sales, newest 2026-11-07 at $67
+- **BGS 9.5**: 1 sale, newest 2026-05-13 at $170
+- **BGS 9**: 1 sale, newest 2026-09-06 at $61
+- **CGC 4.5**: 1 sale, newest 2026-08-02 at $11
+- **CGC Pristine 10**: 6 sales, newest 2026-10-22 at $540
 
 ## 2009 Pokémon Japanese SoulSilver Collection 1st Edition Raichu #33 Holo
 `raichu-japanese-soulsilver-collection-1st-edition-holo-33` · checked 2026-12-05 · -
@@ -51912,10 +51924,31 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 5 sales, newest 2026-12-05 at $50
 
 ## 2023 Pokémon Japanese Pokémon Card 151 Pikachu #173/165 AR
-`pikachu-ar-japanese-151-173` · checked 2026-12-07 · -
+`pikachu-ar-japanese-151-173` · checked 2026-12-11 · https://alt.xyz/itm/b73d1c4c-4cc2-4809-8d3c-bc4f8f780561/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-07 at $110
-- **CGC Pristine 10**: 1 sale, newest 2026-12-04 at $70
+- **PSA 10**: 12 sales, newest 2026-12-09 at $114
+- **PSA 9**: 16 sales, newest 2026-12-06 at $45
+- **PSA 8**: 16 sales, newest 2026-12-04 at $28
+- **PSA 7**: 5 sales, newest 2026-05-31 at $40
+- **PSA 6**: 8 sales, newest 2026-12-07 at $11
+- **PSA 5**: 1 sale, newest 2026-06-23 at $31
+- **PSA 4**: 1 sale, newest 2026-04-01 at $29
+- **CGC 10**: 13 sales, newest 2026-12-09 at $29
+- **CGC 9.5**: 15 sales, newest 2026-11-30 at $23
+- **CGC 9**: 16 sales, newest 2026-12-07 at $40
+- **CGC 8.5**: 16 sales, newest 2026-11-25 at $25
+- **CGC 8**: 12 sales, newest 2026-12-06 at $12
+- **CGC 7**: 1 sale, newest 2026-02-22 at $13
+- **BGS 10**: 14 sales, newest 2026-11-06 at $119
+- **BGS 9.5**: 16 sales, newest 2026-12-06 at $40
+- **BGS 9**: 3 sales, newest 2026-10-02 at $35
+- **BGS Black Label 10**: 10 sales, newest 2026-10-17 at $2,650
+- **CGC 5.5**: 1 sale, newest 2026-01-06 at $13
+- **CGC 7.5**: 6 sales, newest 2026-11-21 at $16
+- **CGC Authentic**: 9 sales, newest 2026-12-06 at $13
+- **CGC Pristine 10**: 16 sales, newest 2026-12-10 at $70
+- **PSA Authentic**: 1 sale, newest 2026-04-18 at $270
+- **SGC 10**: 6 sales, newest 2026-12-08 at $17
 
 ## 2023 Pokémon Japanese Pokémon Card 151 Squirtle #170/165 AR
 `squirtle-ar-japanese-151-170` · checked 2026-12-07 · -
