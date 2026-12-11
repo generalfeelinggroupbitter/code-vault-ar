@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 263857 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 263851 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -46112,16 +46112,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 4 sales, newest 2026-12-01 at $111
 
 ## 2007 Pokémon Japanese Diamond & Pearl Shining Darkness Charizard Holo
-`charizard-japanese-diamond-pearl-shining-darkness-holo` · checked 2026-12-08 · -
+`charizard-japanese-diamond-pearl-shining-darkness-holo` · checked 2026-12-12 · https://alt.xyz/itm/775ea996-b971-4dba-942b-69b8a2711703/sold
 
-- **PSA 10**: 37 sales, newest 2026-11-28 at $2,225
-- **PSA 9**: 36 sales, newest 2026-11-04 at $455
+- **PSA 10**: 15 sales, newest 2026-11-24 at $1,700
+- **PSA 9**: 16 sales, newest 2026-12-05 at $270
 - **PSA 8**: 12 sales, newest 2026-11-14 at $156
+- **PSA 7**: 9 sales, newest 2026-12-08 at $100
+- **PSA 6**: 6 sales, newest 2026-08-17 at $65
+- **PSA 5**: 3 sales, newest 2026-11-09 at $134
+- **PSA 3**: 3 sales, newest 2026-10-16 at $100
+- **PSA 2**: 1 sale, newest 2026-11-25 at $100
+- **PSA 1**: 3 sales, newest 2026-10-12 at $130
+- **CGC 10**: 1 sale, newest 2026-10-06 at $495
 - **CGC 9**: 3 sales, newest 2026-07-19 at $174
 - **CGC 8.5**: 4 sales, newest 2026-08-02 at $82
-- **CGC 8**: 5 sales, newest 2026-11-18 at $150
+- **CGC 8**: 6 sales, newest 2026-11-18 at $150
+- **CGC 7**: 1 sale, newest 2026-02-05 at $37
 - **BGS 9.5**: 1 sale, newest 2026-06-18 at $512
 - **BGS 9**: 2 sales, newest 2026-09-29 at $183
+- **CGC 3.5**: 2 sales, newest 2026-12-06 at $25
+- **CGC 5**: 1 sale, newest 2026-03-18 at $41
+- **CGC 6.5**: 1 sale, newest 2026-01-08 at $35
+- **CGC 7.5**: 2 sales, newest 2026-07-25 at $70
+- **CGC Pristine 10**: 3 sales, newest 2026-09-21 at $3,000
 
 ## 2007 Pokémon Japanese Diamond & Pearl Shining Darkness Darkrai Lv.X Holo
 `darkrai-lv-x-japanese-diamond-pearl-shining-darkness-holo` · checked 2026-12-10 · https://alt.xyz/itm/e4ffa996-7902-45af-9abf-6b572b2c9da5/sold
@@ -46311,17 +46324,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2024-07-24 at $112
 
 ## 2007 Pokémon Japanese Shining Darkness Charizard #006 1st Edition Holo
-`charizard-japanese-dp-shining-darkness-1st-edition-holo-6` · checked 2026-12-08 · -
+`charizard-japanese-dp-shining-darkness-1st-edition-holo-6` · checked 2026-12-12 · https://alt.xyz/itm/80311340-eb83-4a8d-ac34-e578aedfecd4/sold
 
-- **PSA 10**: 30 sales, newest 2026-12-06 at $1,825
-- **PSA 9**: 22 sales, newest 2026-12-06 at $500
+- **PSA 10**: 13 sales, newest 2026-12-06 at $1,825
+- **PSA 9**: 14 sales, newest 2026-12-09 at $362
 - **PSA 8**: 12 sales, newest 2026-11-15 at $194
+- **PSA 7**: 6 sales, newest 2026-10-10 at $170
+- **PSA 6**: 6 sales, newest 2026-11-08 at $86
+- **PSA 5**: 3 sales, newest 2026-11-01 at $55
+- **PSA 4**: 1 sale, newest 2026-05-12 at $30
+- **PSA 1**: 2 sales, newest 2026-09-30 at $140
 - **CGC 10**: 1 sale, newest 2026-01-12 at $300
 - **CGC 9.5**: 1 sale, newest 2026-08-11 at $850
 - **CGC 8.5**: 2 sales, newest 2026-10-07 at $153
 - **CGC 8**: 3 sales, newest 2026-11-01 at $182
+- **CGC 7**: 1 sale, newest 2026-02-08 at $42
 - **BGS 9.5**: 1 sale, newest 2026-09-09 at $2,000
 - **BGS 9**: 1 sale, newest 2026-02-18 at $352
+- **CGC 3**: 1 sale, newest 2026-08-02 at $20
+- **CGC 4**: 1 sale, newest 2026-05-03 at $36
+- **CGC 6**: 2 sales, newest 2026-11-22 at $42
+- **CGC Authentic**: 1 sale, newest 2026-07-19 at $25
 
 ## 2007 Pokémon Japanese Shining Darkness Darkrai Lv.X 1st Edition Holo
 `darkrai-lv-x-japanese-dp-shining-darkness-1st-edition-holo` · checked 2026-12-08 · -
