@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 262517 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 262582 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -44210,9 +44210,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 1 sale, newest 2026-11-03 at $41
 
 ## 2007 Pokémon EX Power Keepers Aggron #1 Reverse Holo
-`aggron-ex-power-keepers-reverse-holo-1` · checked 2026-12-08 · eBay
+`aggron-ex-power-keepers-reverse-holo-1` · checked 2026-12-12 · eBay, https://alt.xyz/itm/64b98489-64df-4368-9146-573da2c3c079/sold
 
-- **PSA 7**: 2 sales, newest 2026-10-24 at $195
+- **PSA 9**: 6 sales, newest 2026-11-04 at $523
+- **PSA 8**: 5 sales, newest 2026-11-26 at $179
+- **PSA 7**: 6 sales, newest 2026-11-27 at $150
+- **PSA 6**: 5 sales, newest 2026-09-23 at $43
+- **PSA 4**: 1 sale, newest 2026-04-23 at $30
+- **PSA 1**: 2 sales, newest 2026-10-22 at $140
+- **CGC 8.5**: 1 sale, newest 2026-01-27 at $35
+- **CGC 8**: 1 sale, newest 2026-03-13 at $30
+- **BGS 8.5**: 1 sale, newest 2026-09-27 at $98
+- **CGC 6.5**: 2 sales, newest 2026-10-16 at $40
+- **CGC 7.5**: 1 sale, newest 2026-07-12 at $31
+- **CGC Authentic**: 2 sales, newest 2026-09-20 at $28
 
 ## 2007 Pokémon EX Power Keepers Altaria #2 Holo
 `altaria-ex-power-keepers-holo-2` · checked 2026-12-09 · Alt, Fanatics, https://alt.xyz/itm/552da308-470a-47f5-8e0e-bcf639f4df9d/sold
@@ -51373,9 +51384,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 13 sales, newest 2026-11-01 at $31
 
 ## 2022 Pokémon Japanese Star Birth Arceus VSTAR #125/100 Gold UR
-`arceus-vstar-japanese-star-birth-gold-ur-125` · checked 2026-12-07 · -
+`arceus-vstar-japanese-star-birth-gold-ur-125` · checked 2026-12-12 · https://alt.xyz/itm/6bfa4c0a-eb23-46ef-b302-ddcf5aff9eca/sold
 
-- **PSA 10**: 4 sales, newest 2026-10-21 at $54
+- **PSA 10**: 15 sales, newest 2026-11-30 at $42
+- **PSA 9**: 1 sale, newest 2026-02-20 at $13
+- **PSA 8**: 2 sales, newest 2026-08-10 at $16
+- **PSA 6**: 1 sale, newest 2026-01-24 at $13
+- **CGC 10**: 2 sales, newest 2026-09-01 at $55
+- **CGC 9**: 1 sale, newest 2026-08-12 at $6
+- **CGC 8**: 1 sale, newest 2026-06-07 at $13
+- **BGS 10**: 2 sales, newest 2026-10-04 at $31
+- **CGC Authentic**: 1 sale, newest 2026-10-04 at $6
+- **CGC Pristine 10**: 12 sales, newest 2026-12-07 at $34
 
 ## 2022 Pokémon Japanese Star Birth Charizard V #014/100 Holo
 `charizard-v-japanese-star-birth-holo-014` · checked 2026-12-09 · https://alt.xyz/itm/c1d8bd02-3f24-42e4-83f0-554eaf3c7391/sold

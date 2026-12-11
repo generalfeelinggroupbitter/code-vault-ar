@@ -6060,3 +6060,5 @@ charizard-ex-ur-gold-japanese-ruler-of-the-black-flame-139 | MACHINE-RETRY | 202
 charizard-japanese-base-expansion-pack-71 | MACHINE-RETRY | 2026-12-12 | Alt showed nothing or resting junk; read again with the fixed names
 tohoku-pack-holo-jirachi-promo-center-89 | Alt only lists a Tohoku Booster Pack Jirachi #08, not #89 | ALT-SKIP | 2026-12-12
 articuno-bandai-carddass-vending-1996-green-prism-144 | Alt only lists 'Prism Articuno #144' with no colour, can't tell if it is the green prism | ALT-SKIP | 2026-12-12
+aggron-ex-power-keepers-reverse-holo-1 | ONEREAD-DONE | 2026-12-12 | replaced 2 sales of the last 12 months with 33 from Alt; pop 28 grades
+arceus-vstar-japanese-star-birth-gold-ur-125 | ONEREAD-DONE | 2026-12-12 | replaced 3 sales of the last 12 months with 37 from Alt; pop 25 grades
