@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 265081 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 265416 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -23293,42 +23293,83 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-03-22 at $30
 
 ## 2002 Pokémon Aquapolis Holo Crystal Kingdra #148/165
-`crystal-kingdra-aquapolis-holo-148` · checked 2026-12-03 · Fanatics
+`crystal-kingdra-aquapolis-holo-148` · checked 2026-12-12 · Fanatics, https://alt.xyz/itm/b5e7d6d1-33b5-45b8-8d4b-d44bef0ecd1c/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-30 at $12,600
+- **PSA 10**: 16 sales, newest 2026-11-29 at $12,600
+- **PSA 9**: 16 sales, newest 2026-12-06 at $1,920
+- **PSA 8**: 16 sales, newest 2026-12-10 at $1,100
+- **PSA 7**: 15 sales, newest 2026-11-05 at $870
+- **PSA 6**: 16 sales, newest 2026-11-27 at $1,000
+- **PSA 5**: 16 sales, newest 2026-11-29 at $622
+- **PSA 4**: 14 sales, newest 2026-12-04 at $325
+- **PSA 3**: 5 sales, newest 2026-09-18 at $350
+- **PSA 2**: 7 sales, newest 2026-11-22 at $332
+- **PSA 1**: 14 sales, newest 2026-11-04 at $375
+- **CGC 10**: 1 sale, newest 2026-10-18 at $6,766
+- **CGC 9**: 1 sale, newest 2026-08-23 at $1,020
+- **CGC 8.5**: 7 sales, newest 2026-11-23 at $820
+- **CGC 8**: 1 sale, newest 2026-01-11 at $468
+- **BGS 9.5**: 5 sales, newest 2026-10-08 at $4,642
+- **BGS 9**: 11 sales, newest 2026-11-01 at $2,008
+- **BGS 8.5**: 5 sales, newest 2026-11-24 at $809
+- **BGS 8**: 5 sales, newest 2026-11-06 at $999
+- **BGS 6.5**: 2 sales, newest 2026-10-24 at $598
+- **BGS 7**: 1 sale, newest 2026-09-24 at $694
+- **BGS 7.5**: 2 sales, newest 2026-09-02 at $753
+- **CGC 3**: 1 sale, newest 2026-09-06 at $432
+- **CGC 5**: 1 sale, newest 2026-10-02 at $390
+- **CGC 6.5**: 1 sale, newest 2026-11-28 at $735
+- **PSA 7.5**: 1 sale, newest 2026-12-10 at $976
+- **PSA 8.5**: 1 sale, newest 2026-06-07 at $1,290
+- **PSA Authentic**: 1 sale, newest 2026-11-21 at $289
 
 ## 2002 Pokémon Aquapolis Holo Crystal Lugia #149/165
-`crystal-lugia-aquapolis-holo-149` · checked 2026-12-04 · Alt, eBay (3-year), Goldin, Heritage, Fanatics
+`crystal-lugia-aquapolis-holo-149` · checked 2026-12-12 · Alt, eBay (3-year), Goldin, Heritage, Fanatics, https://alt.xyz/itm/c41b523c-b975-4c47-8f0a-3168e93f2725/sold
 
-- **PSA 10**: 17 sales, newest 2026-11-16 at $240,000
-- **PSA 9**: 7 sales, newest 2026-11-29 at $16,322
-- **PSA 8**: 7 sales, newest 2026-12-02 at $11,500
-- **PSA 7**: 7 sales, newest 2026-12-01 at $7,200
-- **PSA 6**: 7 sales, newest 2026-11-30 at $5,760
-- **PSA 5**: 7 sales, newest 2026-12-01 at $4,650
-- **PSA 4**: 7 sales, newest 2026-11-29 at $4,250
-- **PSA 3**: 7 sales, newest 2026-11-24 at $3,350
-- **PSA 2**: 7 sales, newest 2026-11-28 at $2,095
-- **PSA 1**: 7 sales, newest 2026-12-01 at $2,426
-- **CGC 10**: 2 sales, newest 2026-06-08 at $27,000
+- **PSA 10**: 20 sales, newest 2026-11-15 at $240,000
+- **PSA 9**: 15 sales, newest 2026-12-10 at $19,200
+- **PSA 8**: 14 sales, newest 2026-12-02 at $11,500
+- **PSA 7**: 13 sales, newest 2026-12-10 at $9,000
+- **PSA 6**: 15 sales, newest 2026-11-29 at $5,760
+- **PSA 5**: 16 sales, newest 2026-12-01 at $4,650
+- **PSA 4**: 14 sales, newest 2026-12-05 at $4,637
+- **PSA 3**: 15 sales, newest 2026-11-24 at $3,350
+- **PSA 2**: 15 sales, newest 2026-11-28 at $2,095
+- **PSA 1**: 12 sales, newest 2026-12-06 at $3,480
+- **CGC 10**: 4 sales, newest 2026-08-13 at $47,851
 - **CGC 9.5**: 1 sale, newest 2025-06-02 at $4,680
-- **CGC 9**: 3 sales, newest 2026-11-09 at $10,800
-- **CGC 8**: 1 sale, newest 2026-09-21 at $9,900
-- **BGS 9.5**: 5 sales, newest 2026-10-26 at $32,400
-- **BGS 9**: 2 sales, newest 2026-11-16 at $12,600
-- **BGS 8.5**: 3 sales, newest 2026-11-16 at $13,499
-- **BGS 8**: 3 sales, newest 2026-11-16 at $8,100
-- **Raw**: 1 sale, newest 2026-05-11 at $3,000
-- **BGS 6.5**: 1 sale, newest 2026-09-14 at $4,800
-- **CGC 1.5**: 2 sales, newest 2026-11-30 at $1,740
-- **CGC 2.5**: 2 sales, newest 2026-11-30 at $1,999
-- **CGC 4**: 1 sale, newest 2026-11-16 at $2,220
-- **CGC 5**: 1 sale, newest 2026-05-22 at $3,700
-- **CGC 6**: 1 sale, newest 2025-11-17 at $2,520
-- **CGC Authentic**: 1 sale, newest 2026-04-20 at $3,000
-- **PSA 1.5**: 2 sales, newest 2026-12-02 at $3,600
+- **CGC 9**: 5 sales, newest 2026-12-10 at $9,000
+- **CGC 8.5**: 2 sales, newest 2026-11-21 at $8,150
+- **CGC 8**: 6 sales, newest 2026-11-07 at $11,000
+- **CGC 7**: 1 sale, newest 2026-09-16 at $7,700
+- **BGS 9.5**: 12 sales, newest 2026-12-03 at $26,488
+- **BGS 9**: 16 sales, newest 2026-12-06 at $10,200
+- **BGS 8.5**: 15 sales, newest 2026-12-02 at $7,295
+- **BGS 8**: 8 sales, newest 2026-11-19 at $7,148
+- **BGS 2**: 1 sale, newest 2026-11-11 at $2,445
+- **BGS 3.5**: 1 sale, newest 2026-11-24 at $2,281
+- **BGS 4.5**: 2 sales, newest 2026-11-22 at $3,828
+- **BGS 5**: 1 sale, newest 2026-10-20 at $4,451
+- **BGS 5.5**: 2 sales, newest 2026-11-29 at $2,425
+- **BGS 6**: 2 sales, newest 2026-08-16 at $4,998
+- **BGS 6.5**: 3 sales, newest 2026-09-13 at $4,800
+- **BGS 7.5**: 7 sales, newest 2026-12-10 at $5,970
+- **BGS Authentic**: 2 sales, newest 2026-10-11 at $5,600
+- **CGC 1.5**: 3 sales, newest 2026-11-29 at $1,740
+- **CGC 2**: 1 sale, newest 2026-10-25 at $3,200
+- **CGC 2.5**: 2 sales, newest 2026-11-29 at $1,999
+- **CGC 3.5**: 1 sale, newest 2026-10-14 at $3,999
+- **CGC 4**: 1 sale, newest 2026-11-15 at $2,220
+- **CGC 5**: 2 sales, newest 2026-11-15 at $3,979
+- **CGC 5.5**: 1 sale, newest 2026-10-11 at $5,500
+- **CGC 6**: 4 sales, newest 2026-11-19 at $5,500
+- **CGC 6.5**: 4 sales, newest 2026-10-29 at $4,693
+- **CGC 7.5**: 1 sale, newest 2026-09-26 at $7,039
+- **CGC Authentic**: 2 sales, newest 2026-05-17 at $1,590
+- **PSA 1.5**: 3 sales, newest 2026-12-02 at $3,600
 - **PSA 7.5**: 1 sale, newest 2025-09-20 at $4,050
-- **PSA 8.5**: 7 sales, newest 2026-11-16 at $13,800
+- **PSA 8.5**: 7 sales, newest 2026-11-15 at $13,800
+- **PSA Authentic**: 1 sale, newest 2026-01-13 at $880
 
 ## 2002 Pokémon Aquapolis Holo Crystal Nidoking #150/165
 `crystal-nidoking-aquapolis-holo-150` · checked 2026-12-03 · Fanatics

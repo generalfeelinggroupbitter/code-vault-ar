@@ -6090,3 +6090,5 @@ crystal-golem-skyridge-reverse-holo-148 | ONEREAD-DONE | 2026-12-12 | replaced 3
 crystal-ho-oh-skyridge-holo-149 | ONEREAD-DONE | 2026-12-12 | replaced 7 sales of the last 12 months with 154 from Alt; pop 52 grades
 crystal-ho-oh-skyridge-reverse-holo-149 | ONEREAD-DONE | 2026-12-12 | replaced 3 sales of the last 12 months with 105 from Alt; pop 42 grades
 crystal-kabutops-skyridge-holo-150 | ONEREAD-DONE | 2026-12-12 | replaced 8 sales of the last 12 months with 160 from Alt; pop 51 grades
+crystal-kingdra-aquapolis-holo-148 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 182 from Alt; pop 47 grades
+crystal-lugia-aquapolis-holo-149 | ONEREAD-DONE | 2026-12-12 | replaced 106 sales of the last 12 months with 260 from Alt; pop 56 grades
