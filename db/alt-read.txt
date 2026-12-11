@@ -5337,3 +5337,5 @@ wobbuffet-japanese-neo-discovery-holo-202 | ONEREAD-DONE | 2026-12-11 | replaced
 wobbuffet-neo-discovery-1st-edition-holo-16 | ONEREAD-DONE | 2026-12-11 | replaced 5 sales of the last 12 months with 103 from Alt; pop 30 grades
 wurmple-ex-legend-maker-reverse-holo-70 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 57 from Alt; pop 27 grades
 xatu-japanese-mysterious-mountains-holo-47 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 44 from Alt; pop 27 grades
+xatu-skyridge-holo-h32 | ONEREAD-DONE | 2026-12-11 | replaced 8 sales of the last 12 months with 94 from Alt; pop 33 grades
+yanma-ex-unseen-forces-reverse-holo-50 | ONEREAD-DONE | 2026-12-11 | replaced 4 sales of the last 12 months with 36 from Alt; pop 20 grades

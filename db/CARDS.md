@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 240180 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 240298 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -30073,13 +30073,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 3 sales, newest 2026-09-28 at $2,500
 
 ## 2002 Pokémon Skyridge Holo Xatu #H32/165
-`xatu-skyridge-holo-h32` · checked 2026-12-04 · Fanatics, Goldin
+`xatu-skyridge-holo-h32` · checked 2026-12-11 · Fanatics, Goldin, https://alt.xyz/itm/760e7f08-6c43-4943-9981-3d73737b3bc0/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-30 at $2,880
-- **PSA 9**: 2 sales, newest 2026-11-30 at $564
-- **PSA 8**: 1 sale, newest 2026-06-08 at $256
-- **PSA 7**: 1 sale, newest 2023-02-24 at $61
-- **CGC Pristine 10**: 1 sale, newest 2026-06-18 at $1,342
+- **PSA 10**: 13 sales, newest 2026-11-29 at $3,000
+- **PSA 9**: 16 sales, newest 2026-11-29 at $564
+- **PSA 8**: 10 sales, newest 2026-09-28 at $500
+- **PSA 7**: 6 sales, newest 2026-11-15 at $313
+- **PSA 6**: 2 sales, newest 2026-12-06 at $210
+- **PSA 4**: 1 sale, newest 2026-06-02 at $200
+- **PSA 3**: 1 sale, newest 2026-03-16 at $123
+- **PSA 1**: 3 sales, newest 2026-11-08 at $230
+- **CGC 10**: 15 sales, newest 2026-11-29 at $430
+- **CGC 9.5**: 2 sales, newest 2026-11-19 at $425
+- **CGC 9**: 4 sales, newest 2026-10-09 at $499
+- **CGC 8.5**: 2 sales, newest 2026-10-07 at $357
+- **CGC 8**: 2 sales, newest 2026-04-28 at $275
+- **BGS 9.5**: 5 sales, newest 2026-12-06 at $660
+- **BGS 9**: 3 sales, newest 2026-11-30 at $355
+- **CGC 5.5**: 1 sale, newest 2026-09-22 at $199
+- **CGC 7.5**: 1 sale, newest 2026-11-11 at $159
+- **CGC Pristine 10**: 8 sales, newest 2026-11-22 at $2,125
 
 ## 2002 Pokémon Skyridge Reverse Holo Aerodactyl #1/144
 `aerodactyl-skyridge-reverse-holo-1` · checked 2026-12-09 · Alt, Fanatics, Goldin, eBay (3-year), Heritage, https://alt.xyz/itm/017fa343-9e87-42ed-9174-93316c8f94ae/sold
@@ -38117,10 +38130,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2026-11-17 at $160
 
 ## 2005 Pokémon EX Unseen Forces Yanma #50 Reverse Holo
-`yanma-ex-unseen-forces-reverse-holo-50` · checked 2026-12-06 · Fanatics, Goldin, Heritage, eBay
+`yanma-ex-unseen-forces-reverse-holo-50` · checked 2026-12-11 · Fanatics, Goldin, Heritage, eBay, https://alt.xyz/itm/d214da4a-2dc2-4fa3-a252-2962e49f9618/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-23 at $2,760
-- **PSA 9**: 2 sales, newest 2026-11-30 at $198
+- **PSA 10**: 9 sales, newest 2026-11-22 at $2,760
+- **PSA 9**: 10 sales, newest 2026-11-29 at $198
+- **PSA 8**: 4 sales, newest 2026-10-16 at $133
+- **PSA 6**: 1 sale, newest 2026-08-17 at $16
+- **CGC 10**: 7 sales, newest 2026-06-12 at $99
+- **CGC 9**: 2 sales, newest 2026-06-21 at $46
+- **CGC 8.5**: 1 sale, newest 2025-12-18 at $25
+- **CGC 7**: 1 sale, newest 2026-10-04 at $35
+- **CGC Authentic**: 1 sale, newest 2026-05-20 at $15
+- **CGC Pristine 10**: 1 sale, newest 2026-02-02 at $220
 
 ## 2005 Pokémon Japanese Gift Box Mew Gold Star Mewtwo #002 Holo Unlimited
 `mewtwo-japanese-gift-box-mew-gold-star-002` · checked 2026-12-05 · -
