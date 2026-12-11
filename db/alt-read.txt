@@ -5599,3 +5599,5 @@ mewtwo-japanese-vending-series-3-150 | ONEREAD-DONE | 2026-12-11 | replaced 24 s
 mewtwo-vstar-crown-zenith-gg44 | ONEREAD-DONE | 2026-12-11 | replaced 6 sales of the last 12 months with 182 from Alt; pop 35 grades
 milotic-dragon-frontiers-reverse-foil-5 | ONEREAD-DONE | 2026-12-11 | replaced 96 sales of the last 12 months with 88 from Alt; pop 35 grades
 mimikyu-v-brilliant-stars-tg16 | ONEREAD-DONE | 2026-12-11 | replaced 8 sales of the last 12 months with 136 from Alt; pop 35 grades
+mimikyu-vmax-brilliant-stars-tg17 | ONEREAD-DONE | 2026-12-11 | replaced 8 sales of the last 12 months with 119 from Alt; pop 32 grades
+misty-s-tears-japanese-hanada-city-gym-deck | ONEREAD-DONE | 2026-12-11 | replaced 22 sales of the last 12 months with 150 from Alt; pop 14 grades

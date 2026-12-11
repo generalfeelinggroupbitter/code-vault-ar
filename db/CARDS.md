@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 255390 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 255629 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -6123,17 +6123,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 2 sales, newest 2025-10-24 at $60,000
 
 ## 1998 Pokémon Japanese Hanada City Gym Deck Misty's Tears
-`misty-s-tears-japanese-hanada-city-gym-deck` · checked 2026-12-04 · Alt, eBay
+`misty-s-tears-japanese-hanada-city-gym-deck` · checked 2026-12-11 · Alt, eBay, https://alt.xyz/itm/9e6155cb-88fa-4b18-8865-b7dd9b789395/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-29 at $1,284
-- **PSA 9**: 13 sales, newest 2026-11-28 at $299
-- **PSA 8**: 7 sales, newest 2026-11-29 at $168
-- **PSA 7**: 1 sale, newest 2026-11-26 at $150
-- **PSA 6**: 2 sales, newest 2026-12-02 at $115
-- **PSA 5**: 1 sale, newest 2024-05-07 at $50
-- **PSA 2**: 1 sale, newest 2026-11-27 at $115
-- **PSA 1**: 2 sales, newest 2026-11-29 at $110
-- **Raw**: 9 sales, newest 2026-12-02 at $60
+- **PSA 10**: 18 sales, newest 2026-12-09 at $1,500
+- **PSA 9**: 25 sales, newest 2026-11-28 at $330
+- **PSA 8**: 17 sales, newest 2026-12-06 at $186
+- **PSA 7**: 15 sales, newest 2026-11-26 at $150
+- **PSA 6**: 13 sales, newest 2026-12-06 at $62
+- **PSA 5**: 17 sales, newest 2026-12-06 at $65
+- **PSA 4**: 16 sales, newest 2026-12-05 at $100
+- **PSA 3**: 15 sales, newest 2026-10-02 at $56
+- **PSA 2**: 15 sales, newest 2026-11-27 at $115
+- **PSA 1**: 16 sales, newest 2026-12-05 at $115
+- **PSA 8.5**: 1 sale, newest 2026-11-12 at $132
 
 ## 1998 Pokémon Japanese Hanada City Gym Deck Misty's Tentacruel #73 Holo
 `misty-s-tentacruel-japanese-hanada-city-gym-deck-73-holo` · checked 2026-12-04 · Alt, eBay
@@ -50426,11 +50428,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 10**: 3 sales, newest 2026-11-19 at $132
 
 ## 2022 Pokémon Brilliant Stars Trainer Gallery Mimikyu VMAX #TG17
-`mimikyu-vmax-brilliant-stars-tg17` · checked 2026-12-06 · Fanatics Collect, Goldin, Heritage, eBay
+`mimikyu-vmax-brilliant-stars-tg17` · checked 2026-12-11 · Fanatics Collect, Goldin, Heritage, eBay, https://alt.xyz/itm/3480f44d-374f-4a60-a2c3-46491d09e355/sold
 
-- **PSA 10**: 29 sales, newest 2026-05-02 at $190
-- **CGC 10**: 2 sales, newest 2026-10-31 at $95
-- **CGC 8.5**: 1 sale, newest 2026-11-02 at $75
+- **PSA 10**: 39 sales, newest 2026-12-10 at $195
+- **PSA 9**: 15 sales, newest 2026-12-02 at $74
+- **PSA 8**: 16 sales, newest 2026-12-04 at $64
+- **PSA 7**: 4 sales, newest 2026-10-08 at $50
+- **PSA 6**: 1 sale, newest 2026-02-23 at $35
+- **PSA 5**: 2 sales, newest 2026-06-25 at $35
+- **PSA 3**: 1 sale, newest 2025-12-17 at $19
+- **PSA 2**: 1 sale, newest 2026-08-13 at $71
+- **CGC 10**: 16 sales, newest 2026-12-06 at $86
+- **CGC 9.5**: 1 sale, newest 2026-11-22 at $56
+- **CGC 9**: 16 sales, newest 2026-11-12 at $51
+- **CGC 8.5**: 3 sales, newest 2026-11-01 at $75
+- **CGC 8**: 1 sale, newest 2026-05-05 at $22
+- **CGC 7**: 1 sale, newest 2026-09-13 at $49
+- **BGS 10**: 1 sale, newest 2026-09-07 at $500
+- **BGS 9.5**: 1 sale, newest 2026-06-28 at $86
+- **CGC 7.5**: 2 sales, newest 2026-11-08 at $60
+- **CGC Authentic**: 2 sales, newest 2026-10-11 at $48
+- **CGC Pristine 10**: 16 sales, newest 2026-11-22 at $103
+- **PSA 8.5**: 1 sale, newest 2025-12-12 at $75
+- **SGC 10**: 3 sales, newest 2026-06-09 at $75
 
 ## 2022 Pokémon Brilliant Stars Trainer Gallery Octillery #TG03
 `octillery-brilliant-stars-tg03` · checked 2026-12-06 · Goldin
