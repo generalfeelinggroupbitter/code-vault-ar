@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 266793 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 266835 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -25958,10 +25958,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 5**: 1 sale, newest 2026-11-22 at $600
 
 ## 2002 Pokémon Japanese Mysterious Mountains Dewgong #025 Holo (Unlimited)
-`dewgong-japanese-mysterious-mountains-holo-25` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
+`dewgong-japanese-mysterious-mountains-holo-25` · checked 2026-12-12 · Fanatics Collect, eBay (3-year), https://alt.xyz/itm/1bbde725-2a62-4d0b-9eab-05eb2b815881/sold
 
-- **CGC 7**: 1 sale, newest 2026-11-02 at $62
-- **CGC 6.5**: 1 sale, newest 2026-11-02 at $44
+- **PSA 10**: 3 sales, newest 2026-10-25 at $1,525
+- **PSA 9**: 2 sales, newest 2026-04-16 at $143
+- **PSA 8**: 1 sale, newest 2026-09-22 at $133
+- **CGC 7**: 1 sale, newest 2026-11-01 at $62
+- **CGC 6.5**: 1 sale, newest 2026-11-01 at $44
 
 ## 2002 Pokémon Japanese Mysterious Mountains Dewgong #025 Holo 1st Edition
 `dewgong-japanese-mysterious-mountains-1st-edition-holo-25` · checked 2026-12-10 · Fanatics Collect, eBay (3-year), https://alt.xyz/itm/28863956-6ecc-4383-ac88-1341985630d5/sold
@@ -32889,9 +32892,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-07-12 at $1,350
 
 ## 2004 Pokémon EX FireRed & LeafGreen Diglett #61 Reverse Holo
-`diglett-ex-firered-leafgreen-reverse-holo-61` · checked 2026-12-08 · eBay, Alt, Goldin, Heritage, Fanatics
+`diglett-ex-firered-leafgreen-reverse-holo-61` · checked 2026-12-12 · eBay, Alt, Goldin, Heritage, Fanatics, https://alt.xyz/itm/f97518f3-8fc4-46a2-b7f8-b468dca0439c/sold
 
-- **PSA 10**: 2 sales, newest 2026-08-05 at $1,400
+- **PSA 10**: 6 sales, newest 2026-11-18 at $2,125
+- **PSA 9**: 10 sales, newest 2026-12-02 at $228
+- **PSA 8**: 6 sales, newest 2026-10-20 at $200
+- **PSA 7**: 2 sales, newest 2026-10-12 at $60
+- **PSA 6**: 2 sales, newest 2026-02-25 at $20
+- **CGC 10**: 5 sales, newest 2026-11-08 at $224
+- **CGC 9.5**: 4 sales, newest 2026-12-01 at $110
+- **CGC 9**: 3 sales, newest 2026-10-11 at $77
 
 ## 2004 Pokémon EX FireRed & LeafGreen Ditto #4 Holo
 `ditto-ex-firered-leafgreen-holo-4` · checked 2026-12-08 · eBay, Alt, Goldin, Heritage, Fanatics
