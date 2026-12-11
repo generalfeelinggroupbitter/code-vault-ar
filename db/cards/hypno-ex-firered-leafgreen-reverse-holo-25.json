@@ -10,6 +10,168 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-11-22",
+   "g": "CGC 8",
+   "usd": 10,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-16",
+   "g": "CGC 10",
+   "usd": 37,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-08",
+   "g": "PSA 9",
+   "usd": 35,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-22",
+   "g": "CGC 10",
+   "usd": 40,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-09-13",
+   "g": "CGC 9.5",
+   "usd": 17,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-08-23",
+   "g": "CGC 9",
+   "usd": 13,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-07-26",
+   "g": "PSA 9",
+   "usd": 40,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-07-26",
+   "g": "PSA 9",
+   "usd": 25,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-07-25",
+   "g": "PSA 9",
+   "usd": 35,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-07-25",
+   "g": "PSA 9",
+   "usd": 30,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-07-25",
+   "g": "PSA 9",
+   "usd": 23,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-07-19",
+   "g": "CGC 8.5",
+   "usd": 11,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-07-17",
+   "g": "PSA 8",
+   "usd": 11,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-07-12",
+   "g": "CGC 10",
+   "usd": 20,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-07-05",
+   "g": "PSA 9",
+   "usd": 10,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-07-04",
+   "g": "PSA 9",
+   "usd": 27,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-06-26",
+   "g": "CGC 10",
+   "usd": 43,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-06-21",
+   "g": "CGC 9",
+   "usd": 13,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-06-17",
+   "g": "CGC Authentic",
+   "usd": 95,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-06-16",
+   "g": "CGC 10",
+   "usd": 31,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-06-14",
+   "g": "CGC 9.5",
+   "usd": 12,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-06-14",
+   "g": "PSA 10",
+   "usd": 225,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-05-21",
+   "g": "CGC 9",
+   "usd": 6,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-05-19",
+   "g": "PSA 10",
+   "usd": 125,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-04-12",
+   "g": "PSA 9",
+   "usd": 30,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-03-02",
+   "g": "PSA 9",
+   "usd": 24,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-02-04",
+   "g": "PSA 10",
+   "usd": 60,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2025-03-02",
    "g": "PSA 10",
    "usd": 144.98,
@@ -37,9 +199,10 @@
   "Alt",
   "Goldin",
   "Heritage",
-  "Fanatics"
+  "Fanatics",
+  "https://alt.xyz/itm/34fcbd85-4870-474f-a0fe-3939a3b14e36/sold"
  ],
- "asOf": "2026-12-08",
+ "asOf": "2026-12-12",
  "noSales": [],
  "story": [
   [
@@ -54,15 +217,79 @@
  "pop": [
   [
    "PSA 10",
-   35
+   9
   ],
   [
    "PSA 9",
-   77
+   26
   ],
   [
    "PSA 8",
-   62
+   7
+  ],
+  [
+   "PSA 5",
+   2
+  ],
+  [
+   "BGS 9",
+   2
+  ],
+  [
+   "BGS 8",
+   2
+  ],
+  [
+   "CGC 10",
+   12
+  ],
+  [
+   "CGC 9.5",
+   5
+  ],
+  [
+   "CGC 9",
+   29
+  ],
+  [
+   "CGC 8.5",
+   11
+  ],
+  [
+   "CGC 8",
+   7
+  ],
+  [
+   "CGC 7.5",
+   4
+  ],
+  [
+   "CGC 7",
+   1
+  ],
+  [
+   "CGC 6.5",
+   1
+  ],
+  [
+   "CGC 6",
+   1
+  ],
+  [
+   "CGC 5.5",
+   1
+  ],
+  [
+   "CGC 5",
+   1
+  ],
+  [
+   "CGC Authentic",
+   1
+  ],
+  [
+   "CGC Pristine 10",
+   2
   ],
   [
    "PSA 7",
@@ -71,10 +298,6 @@
   [
    "PSA 6",
    14
-  ],
-  [
-   "PSA 5",
-   4
   ]
  ]
 }

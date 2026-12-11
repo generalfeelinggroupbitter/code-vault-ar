@@ -6145,3 +6145,5 @@ haunter-ex-firered-leafgreen-reverse-holo-34 | ONEREAD-DONE | 2026-12-12 | repla
 haunter-japanese-topsun-green-back-93 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 13 from Alt; pop 10 grades
 hitmonchan-japanese-topsun-green-back-107 | ONEREAD-DONE | 2026-12-12 | replaced 0 sales of the last 12 months with 8 from Alt; pop 9 grades
 houndoom-great-encounters-reverse-holo-18 | ONEREAD-DONE | 2026-12-12 | replaced 25 sales of the last 12 months with 27 from Alt; pop 18 grades
+houndoom-japanese-mysterious-mountains-holo-70 | ONEREAD-DONE | 2026-12-12 | replaced 14 sales of the last 12 months with 16 from Alt; pop 22 grades
+hypno-ex-firered-leafgreen-reverse-holo-25 | ONEREAD-DONE | 2026-12-12 | replaced 0 sales of the last 12 months with 27 from Alt; pop 19 grades

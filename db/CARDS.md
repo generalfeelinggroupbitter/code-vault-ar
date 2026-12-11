@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 268582 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 268611 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -26150,11 +26150,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 5**: 1 sale, newest 2026-01-09 at $300
 
 ## 2002 Pokémon Japanese Mysterious Mountains Houndoom #070 Holo (Unlimited)
-`houndoom-japanese-mysterious-mountains-holo-70` · checked 2026-12-08 · eBay (3-year)
+`houndoom-japanese-mysterious-mountains-holo-70` · checked 2026-12-12 · eBay (3-year), https://alt.xyz/itm/0956c11d-5979-41f1-b684-585a0f09c650/sold
 
 - **PSA 10**: 6 sales, newest 2026-10-05 at $6,000
 - **PSA 9**: 5 sales, newest 2026-11-15 at $1,300
 - **PSA 8**: 2 sales, newest 2026-09-15 at $540
+- **PSA 7**: 1 sale, newest 2026-09-01 at $474
+- **PSA 6**: 1 sale, newest 2026-01-20 at $213
 - **CGC 9.5**: 1 sale, newest 2026-09-13 at $750
 
 ## 2002 Pokémon Japanese Mysterious Mountains Houndoom #070 Holo 1st Edition
@@ -33117,9 +33119,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-11-26 at $300
 
 ## 2004 Pokémon EX FireRed & LeafGreen Hypno #25 Reverse Holo
-`hypno-ex-firered-leafgreen-reverse-holo-25` · checked 2026-12-08 · eBay, Alt, Goldin, Heritage, Fanatics
+`hypno-ex-firered-leafgreen-reverse-holo-25` · checked 2026-12-12 · eBay, Alt, Goldin, Heritage, Fanatics, https://alt.xyz/itm/34fcbd85-4870-474f-a0fe-3939a3b14e36/sold
 
-- **PSA 10**: 1 sale, newest 2025-03-02 at $145
+- **PSA 10**: 4 sales, newest 2026-06-14 at $225
+- **PSA 9**: 10 sales, newest 2026-10-08 at $35
+- **PSA 8**: 1 sale, newest 2026-07-17 at $11
+- **CGC 10**: 5 sales, newest 2026-11-16 at $37
+- **CGC 9.5**: 2 sales, newest 2026-09-13 at $17
+- **CGC 9**: 3 sales, newest 2026-08-23 at $13
+- **CGC 8.5**: 1 sale, newest 2026-07-19 at $11
+- **CGC 8**: 1 sale, newest 2026-11-22 at $10
+- **CGC Authentic**: 1 sale, newest 2026-06-17 at $95
 
 ## 2004 Pokémon EX FireRed & LeafGreen Ivysaur #35 Reverse Holo
 `ivysaur-ex-firered-leafgreen-reverse-holo-35` · checked 2026-12-08 · Fanatics, eBay, Alt, Goldin, Heritage
