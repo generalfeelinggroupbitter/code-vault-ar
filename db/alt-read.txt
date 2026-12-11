@@ -5297,3 +5297,5 @@ volcanion-ex-sar-japanese-battle-partners-124 | ONEREAD-DONE | 2026-12-11 | repl
 voltorb-ex-legend-maker-reverse-holo-68 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 57 from Alt; pop 25 grades
 voltorb-japanese-topsun-blue-back-100 | ONEREAD-DONE | 2026-12-11 | replaced 0 sales of the last 12 months with 5 from Alt; pop 9 grades
 voltorb-japanese-vending-series-2-100 | ONEREAD-DONE | 2026-12-11 | replaced 33 sales of the last 12 months with 84 from Alt; pop 26 grades
+vulpix-aquapolis-reverse-holo-116 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 36 from Alt; pop 23 grades
+vulpix-ex-hidden-legends-reverse-holo-81 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 24 from Alt; pop 16 grades

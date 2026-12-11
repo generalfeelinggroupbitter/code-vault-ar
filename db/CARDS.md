@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 238451 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 238509 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -23560,10 +23560,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-08-02 at $53
 
 ## 2002 Pokémon Aquapolis Reverse Holo Vulpix #116/165
-`vulpix-aquapolis-reverse-holo-116` · checked 2026-12-04 · Fanatics, Goldin
+`vulpix-aquapolis-reverse-holo-116` · checked 2026-12-11 · Fanatics, Goldin, https://alt.xyz/itm/c8d94a83-3d6e-455a-822c-68cfcaed5d43/sold
 
-- **PSA 9**: 1 sale, newest 2023-05-19 at $32
-- **CGC 8.5**: 1 sale, newest 2026-11-23 at $118
+- **PSA 10**: 2 sales, newest 2026-12-06 at $9,000
+- **PSA 9**: 9 sales, newest 2026-11-26 at $468
+- **PSA 8**: 8 sales, newest 2026-11-19 at $250
+- **PSA 7**: 3 sales, newest 2026-09-23 at $200
+- **PSA 6**: 2 sales, newest 2026-09-26 at $65
+- **PSA 1**: 2 sales, newest 2026-10-01 at $166
+- **CGC 9**: 2 sales, newest 2026-03-01 at $110
+- **CGC 8.5**: 2 sales, newest 2026-11-22 at $118
+- **CGC 8**: 3 sales, newest 2026-11-16 at $150
+- **BGS 8.5**: 1 sale, newest 2026-12-02 at $141
+- **CGC 7.5**: 1 sale, newest 2026-08-30 at $103
+- **CGC Authentic**: 2 sales, newest 2026-09-27 at $56
 
 ## 2002 Pokémon Expedition Holo Alakazam #1/165
 `alakazam-expedition-holo-1` · checked 2026-12-09 · Alt, Fanatics, eBay (3-year), Heritage, Goldin, https://alt.xyz/itm/8e3e1691-5de3-4328-9b12-74928b3ee7b4/sold
@@ -32455,9 +32465,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 14 sales, newest 2026-11-18 at $1,475
 
 ## 2004 Pokémon EX Hidden Legends Vulpix #81 Reverse Holo
-`vulpix-ex-hidden-legends-reverse-holo-81` · checked 2026-12-06 · eBay
+`vulpix-ex-hidden-legends-reverse-holo-81` · checked 2026-12-11 · eBay, https://alt.xyz/itm/091272a5-23e8-4583-9539-bfb915168f62/sold
 
-- **PSA 9**: 1 sale, newest 2026-03-28 at $104
+- **PSA 9**: 5 sales, newest 2026-10-08 at $150
+- **PSA 8**: 3 sales, newest 2026-11-25 at $155
+- **PSA 7**: 2 sales, newest 2026-10-01 at $110
+- **CGC 10**: 2 sales, newest 2026-10-25 at $432
+- **CGC 9.5**: 1 sale, newest 2026-07-12 at $65
+- **CGC 9**: 7 sales, newest 2026-11-22 at $138
+- **CGC 8.5**: 3 sales, newest 2026-11-25 at $79
+- **CGC 7**: 1 sale, newest 2026-09-06 at $30
 
 ## 2004 Pokémon EX Hidden Legends Walrein #15 Holo
 `walrein-ex-hidden-legends-holo-15` · checked 2026-12-06 · eBay
