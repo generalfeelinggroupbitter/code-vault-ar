@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 230582 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 230702 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -12356,15 +12356,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-10-01 at $134
 
 ## 1999 Pokémon Japanese Southern Islands (Rainbow Island) Togepi #175 Holo
-`togepi-japanese-southern-islands-175` · checked 2026-12-04 · Alt, eBay (3-year), Fanatics
+`togepi-japanese-southern-islands-175` · checked 2026-12-11 · Alt, eBay (3-year), Fanatics, https://alt.xyz/itm/19e7d190-0798-41df-8d32-f2e9f68a5945/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-19 at $9,354
-- **PSA 9**: 8 sales, newest 2026-11-22 at $343
-- **PSA 8**: 1 sale, newest 2026-11-12 at $390
-- **PSA 6**: 1 sale, newest 2024-12-12 at $8
-- **CGC 8.5**: 2 sales, newest 2026-11-30 at $86
-- **CGC 8**: 1 sale, newest 2026-11-09 at $94
-- **CGC 7**: 2 sales, newest 2026-11-15 at $35
+- **PSA 10**: 16 sales, newest 2026-11-19 at $9,354
+- **PSA 9**: 14 sales, newest 2026-12-08 at $340
+- **PSA 8**: 16 sales, newest 2026-12-10 at $150
+- **PSA 7**: 14 sales, newest 2026-12-06 at $89
+- **PSA 6**: 12 sales, newest 2026-12-07 at $65
+- **PSA 5**: 5 sales, newest 2026-11-08 at $55
+- **PSA 4**: 1 sale, newest 2026-10-18 at $47
+- **PSA 1**: 1 sale, newest 2026-06-15 at $275
+- **CGC 10**: 3 sales, newest 2026-11-15 at $810
+- **CGC 9.5**: 1 sale, newest 2026-03-03 at $105
+- **CGC 9**: 4 sales, newest 2026-11-01 at $203
+- **CGC 8.5**: 7 sales, newest 2026-11-29 at $86
+- **CGC 8**: 6 sales, newest 2026-11-11 at $203
+- **CGC 7**: 2 sales, newest 2026-11-14 at $35
+- **BGS 9**: 1 sale, newest 2026-08-07 at $269
+- **BGS 8.5**: 3 sales, newest 2026-11-15 at $174
+- **BGS 8**: 1 sale, newest 2026-04-23 at $66
+- **BGS 4**: 1 sale, newest 2026-03-12 at $35
+- **CGC 4.5**: 1 sale, newest 2026-07-20 at $27
+- **CGC 6**: 1 sale, newest 2026-02-27 at $25
+- **CGC 7.5**: 3 sales, newest 2026-06-21 at $56
+- **CGC Authentic**: 1 sale, newest 2026-04-26 at $20
+- **PSA 8.5**: 2 sales, newest 2026-05-12 at $199
+- **PSA Authentic**: 1 sale, newest 2026-02-15 at $5,270
 
 ## 1999 Pokémon Japanese Southern Islands (Tropical Island) Exeggutor #103
 `exeggutor-japanese-southern-islands-103` · checked 2026-12-10 · Alt, eBay (3-year), Fanatics, https://alt.xyz/itm/01f6596e-af25-483c-a7ad-f32cc0ff71c0/sold
@@ -23222,10 +23239,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 2 sales, newest 2026-11-25 at $100
 
 ## 2002 Pokémon Aquapolis Reverse Holo Togetic #39/165
-`togetic-aquapolis-reverse-holo-39` · checked 2026-12-04 · Fanatics, Goldin
+`togetic-aquapolis-reverse-holo-39` · checked 2026-12-11 · Fanatics, Goldin, https://alt.xyz/itm/80f15704-43c4-4f2e-9849-dbb6f693eda2/sold
 
-- **PSA 7**: 1 sale, newest 2023-04-28 at $17
-- **CGC 10**: 1 sale, newest 2026-11-23 at $630
+- **PSA 9**: 7 sales, newest 2026-09-15 at $300
+- **PSA 8**: 4 sales, newest 2026-09-25 at $127
+- **PSA 7**: 3 sales, newest 2026-10-02 at $200
+- **PSA 5**: 1 sale, newest 2026-10-04 at $80
+- **PSA 4**: 1 sale, newest 2026-04-10 at $40
+- **CGC 10**: 2 sales, newest 2026-11-22 at $630
+- **CGC 9**: 2 sales, newest 2026-11-26 at $222
+- **CGC 8.5**: 2 sales, newest 2026-12-09 at $175
+- **CGC 5**: 1 sale, newest 2026-07-26 at $65
 
 ## 2002 Pokémon Aquapolis Reverse Holo Victreebel #42/165
 `victreebel-aquapolis-reverse-holo-42` · checked 2026-12-04 · Fanatics, Goldin
