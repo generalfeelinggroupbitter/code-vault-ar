@@ -365,3 +365,5 @@ leafeon-lv-x-majestic-dawn-99 | BGS 8.5 | $557 | 2026-07-15 | Alt-reported eBay 
 leafeon-lv-x-majestic-dawn-99 | PSA 4 | $100 | 2026-05-22 | Alt-reported eBay (best offer) | grade median $750 | OPEN
 leafeon-vstar-crown-zenith-gg35 | CGC 9 | $6 | 2026-11-03 | Alt-reported PWCC/Fanatics Collect (best offer) | grade median $65 | OPEN
 lucario-lv-x-japanese-diamond-pearl-promo-official-visual-book-004dpp-holo | PSA 8 | $56 | 2026-03-03 | Alt-reported eBay (auction) | grade median $250 | OPEN
+lugia-v-alt-art-japanese-paradigm-trigger-110 | PSA 9 | $25 | 2026-11-15 | Alt-reported PWCC/Fanatics Collect (best offer) | grade median $548 | OPEN
+lugia-v-silver-tempest-alt-art-186 | SGC 10 | $6 | 2026-10-18 | Alt-reported eBay (auction) | grade median $565 | OPEN

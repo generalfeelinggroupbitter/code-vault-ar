@@ -5559,3 +5559,5 @@ leafeon-vmax-evolving-skies-alt-art-205 | ONEREAD-DONE | 2026-12-11 | replaced 2
 leafeon-vstar-crown-zenith-gg35 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 137 from Alt; pop 31 grades
 lucario-lv-x-japanese-diamond-pearl-promo-official-visual-book-004dpp-holo | ONEREAD-DONE | 2026-12-11 | replaced 35 sales of the last 12 months with 41 from Alt; pop 22 grades
 lugia-legend-japanese-soulsilver-collection-1st-edition-holo-29 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 68 from Alt; pop 33 grades
+lugia-v-alt-art-japanese-paradigm-trigger-110 | ONEREAD-DONE | 2026-12-11 | replaced 17 sales of the last 12 months with 99 from Alt; pop 29 grades
+lugia-v-silver-tempest-alt-art-186 | ONEREAD-DONE | 2026-12-11 | replaced 120 sales of the last 12 months with 207 from Alt; pop 44 grades
