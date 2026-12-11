@@ -461,7 +461,7 @@ html.direct.dlight .directload { color: #6d7178; }
 
 /* the vault: My Vault and Scans only (the grail slabs are still there to hold when your vault is empty) */
 #vtGrail { display: none !important; }
-.vtabs { grid-template-columns: 1fr 1fr !important; }
+.vtabs { display: flex !important; gap: 2px; } .vtabs button { flex: 1 1 0; min-width: 0; white-space: nowrap; font-size: 12px !important; padding: 10px 4px !important; } .vtabs button[hidden] { display: none; }   /* 12 Dec (owner): all tabs on one line */
 
 /* details card v2 (matches the display case) */
 .cvd.v2.solid, .info.v2.solid { background: rgba(17,17,17,.97) !important; -webkit-backdrop-filter: none; backdrop-filter: none; }
@@ -1320,6 +1320,17 @@ function holdToMove(t, grid, tab) {
   t.addEventListener("contextmenu", (e) => e.preventDefault());
   t.addEventListener("dragstart", (e) => e.preventDefault()); t.querySelectorAll("img").forEach((im) => (im.draggable = false));
 }
+// 12 Dec 2026 (owner: "card lag"): the vault list showed every full-size photo (several MB each). Each slab now gets a small copy
+// (500 px wide) made once and kept for this visit, so the list opens and scrolls smoothly. If that fails, the full photo is used.
+const smalls = new Map();
+function smallOf(s) {
+  const k = s.id + ":" + (s.front && s.front.size);
+  if (!smalls.has(k)) smalls.set(k, (async () => { try {
+    const bm = await createImageBitmap(s.front); const w = Math.min(500, bm.width), h = Math.round(bm.height * w / bm.width);
+    const c = document.createElement("canvas"); c.width = w; c.height = h; c.getContext("2d").drawImage(bm, 0, 0, w, h); try { bm.close(); } catch (e) {}
+    return c.toDataURL("image/jpeg", 0.8); } catch (e) { return ""; } })());
+  return smalls.get(k);
+}
 function renderList() {
   const grid = $("vGrid"); if (!grid) return; grid.textContent = "";
   const mine = slabs.filter((s) => !s.grail), grails = slabs.filter((s) => s.grail), g = vaultTab === "grail";
@@ -1338,7 +1349,8 @@ function renderList() {
   if (!g && !vaultPick && !VISITOR) valueTracker(group, vals); else $("vStat").querySelectorAll(".vt2").forEach((n) => n.remove());
   group.forEach((s, i) => {
     const d = s.info || {}, v = vals[i], t = el("div", "vt" + (s.grail ? " grail" : "") + (s.id === currentId && !vaultPick ? " active" : "")); t.tabIndex = 0; t.setAttribute("role", "button");
-    const ph = el("div", "ph"), im = el("img"); im.alt = ""; if (s.builtin) im.loading = "lazy"; im.decoding = "async"; im.src = urlOf(s, "front"); ph.append(im);
+    const ph = el("div", "ph"), im = el("img"); im.alt = ""; if (s.builtin) im.loading = "lazy"; im.decoding = "async"; ph.append(im);
+    if (!s.builtin && s.front instanceof Blob) smallOf(s).then((u) => { im.src = u || urlOf(s, "front"); }); else im.src = urlOf(s, "front");   // 12 Dec (owner: "card lag"): a small copy for the list
     im.onerror = () => {   // a photo that didn't load (iPhone can drop a large photo's link): make a fresh link from the saved photo, else show the back
       if (im.dataset.retry) return; im.dataset.retry = 1; const k = s.id + ":front"; if (!s.builtin && s.front instanceof Blob) { try { URL.revokeObjectURL(urls.get(k)); } catch (e) {} urls.delete(k); im.src = urlOf(s, "front"); } else if (s.back) im.src = urlOf(s, "back"); };
     const gr = ((d.grader || "") + " " + (d.grade || "")).trim(); if (gr) ph.append(el("span", "gr", gr));
