@@ -5227,3 +5227,11 @@ umbreon-ex-ex-unseen-forces-holo-112 | ONEREAD-DONE | 2026-12-11 | replaced 15 s
 umbreon-ex-sar-japanese-terastal-festival-217 | ONEREAD-DONE | 2026-12-11 | replaced 9 sales of the last 12 months with 170 from Alt; pop 35 grades
 umbreon-gx-hidden-fates-shiny-vault-sv69 | ONEREAD-DONE | 2026-12-11 | replaced 14 sales of the last 12 months with 146 from Alt; pop 34 grades
 umbreon-japanese-diamond-pearl-moonlit-pursuit-1st-edition-holo-164 | ONEREAD-DONE | 2026-12-11 | replaced 41 sales of the last 12 months with 32 from Alt; pop 10 grades
+tauros-ex-firered-leafgreen-holo-16 | MACHINE-FAIL | 2026-12-11 | no sales on https://alt.xyz/itm/fcb5f3c8-82a4-4ebf-a370-584de69976ee/sold
+tauros-ex-firered-leafgreen-reverse-holo-16 | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: nothing
+team-aquas-manectric-ex-team-magma-vs-team-aqua-reverse-holo-4 | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: 2004 Pokemon Ex Team Magma Vs Team Aqua Team Aqua's Manectric #4 (x3, no reverse holo listing)
+team-magmas-claydol-ex-team-magma-vs-team-aqua-reverse-holo-33 | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: nothing
+tentacruel-ex-legend-maker-reverse-holo-45 | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: nothing
+the-last-cave-cerulean-japanese-vending-series-3 | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: 1998 Pokemon Vending Series 3 Japanese the Last Cave Cerulean #5 (x3)
+thundurus-sv-black-star-promo-209-holo | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: nothing
+umbreon-ex-sv-black-star-promo-176-holo | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: 2023 Pokemon Scarlet and Violet Black Star Promo Prismatic Evolutions Spanish Premium Figure Collection Umbreon Ex #176 (x2) / 2025 Pokemon Scarlet and Violet Prismatic Evolutions Premium Figure Collection Umbreon Ex #176
