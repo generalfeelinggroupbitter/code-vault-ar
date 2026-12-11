@@ -5589,3 +5589,5 @@ mega-battle-creature-challenge-tokyo-pikachu-promo-center-204 | ONEREAD-DONE | 2
 mega-tokyo-pikachu-xy-promo-center-98 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 209 from Alt; pop 42 grades
 meganium-japanese-base-expansion-pack-1st-edition-holo-102 | ONEREAD-DONE | 2026-12-11 | replaced 3 sales of the last 12 months with 70 from Alt; pop 27 grades
 meowth-japanese-base-expansion-pack-1st-edition-29 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 73 from Alt; pop 26 grades
+mew-crown-zenith-gg10 | ONEREAD-DONE | 2026-12-11 | replaced 5 sales of the last 12 months with 203 from Alt; pop 37 grades
+mew-ex-sar-japanese-151-205 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 101 from Alt; pop 29 grades
