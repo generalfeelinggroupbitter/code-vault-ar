@@ -5555,3 +5555,5 @@ kyoto-okuge-sama-maiko-han-pikachu-promo-center-221 | ONEREAD-DONE | 2026-12-11 
 lanturn-heartgold-soulsilver-unleashed-86-holo | ONEREAD-DONE | 2026-12-11 | replaced 6 sales of the last 12 months with 78 from Alt; pop 28 grades
 lapras-crown-zenith-gg05 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 131 from Alt; pop 31 grades
 leafeon-lv-x-majestic-dawn-99 | ONEREAD-DONE | 2026-12-11 | replaced 154 sales of the last 12 months with 136 from Alt; pop 36 grades
+leafeon-vmax-evolving-skies-alt-art-205 | ONEREAD-DONE | 2026-12-11 | replaced 29 sales of the last 12 months with 149 from Alt; pop 36 grades
+leafeon-vstar-crown-zenith-gg35 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 137 from Alt; pop 31 grades

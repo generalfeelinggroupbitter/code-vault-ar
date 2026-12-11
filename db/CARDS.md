@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 253094 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 253350 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -49509,12 +49509,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 10**: 2 sales, newest 2026-08-03 at $351
 
 ## 2021 Pokémon Evolving Skies Leafeon VMAX #205/203 Alternate Art
-`leafeon-vmax-evolving-skies-alt-art-205` · checked 2026-12-06 · Fanatics Collect, Goldin, Heritage (archive), eBay (3-year)
+`leafeon-vmax-evolving-skies-alt-art-205` · checked 2026-12-11 · Fanatics Collect, Goldin, Heritage (archive), eBay (3-year), https://alt.xyz/itm/cdd2dd01-c12d-4eeb-afe7-dbe2c8be30cc/sold
 
-- **PSA 10**: 25 sales, newest 2026-11-04 at $500
-- **PSA 9**: 47 sales, newest 2026-11-01 at $320
-- **BGS 9.5**: 1 sale, newest 2023-09-08 at $157
-- **BGS 8.5**: 1 sale, newest 2023-12-01 at $87
+- **PSA 10**: 34 sales, newest 2026-12-09 at $450
+- **PSA 9**: 40 sales, newest 2026-12-07 at $265
+- **PSA 8**: 15 sales, newest 2026-12-06 at $255
+- **PSA 7**: 3 sales, newest 2026-11-06 at $210
+- **PSA 6**: 1 sale, newest 2026-03-26 at $150
+- **PSA 1**: 3 sales, newest 2026-09-27 at $198
+- **CGC 10**: 16 sales, newest 2026-12-06 at $324
+- **CGC 9.5**: 3 sales, newest 2026-06-28 at $288
+- **CGC 9**: 14 sales, newest 2026-12-09 at $228
+- **CGC 8**: 2 sales, newest 2026-06-28 at $324
+- **CGC 7**: 1 sale, newest 2026-03-01 at $174
+- **BGS 10**: 16 sales, newest 2026-10-01 at $800
+- **BGS 9.5**: 17 sales, newest 2026-12-09 at $340
+- **BGS 9**: 2 sales, newest 2026-04-13 at $331
+- **BGS 8.5**: 2 sales, newest 2026-09-20 at $300
+- **BGS Black Label 10**: 6 sales, newest 2026-09-15 at $6,500
+- **CGC Authentic**: 2 sales, newest 2026-07-13 at $425
+- **CGC Pristine 10**: 15 sales, newest 2026-11-08 at $495
+- **PSA 8.5**: 1 sale, newest 2026-08-25 at $354
+- **SGC 9.5**: 1 sale, newest 2026-06-12 at $400
 
 ## 2021 Pokémon Evolving Skies Rayquaza V #194/203 Alternate Art
 `rayquaza-v-evolving-skies-alt-art-194` · checked 2026-12-06 · Alt (90 days), Fanatics Collect, Goldin, Heritage (archive)
@@ -51213,9 +51229,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2026-12-02 at $399
 
 ## 2023 Pokémon Crown Zenith Leafeon VSTAR #GG35 Galarian Gallery
-`leafeon-vstar-crown-zenith-gg35` · checked 2026-12-06 · Fanatics Collect, Goldin, Heritage
+`leafeon-vstar-crown-zenith-gg35` · checked 2026-12-11 · Fanatics Collect, Goldin, Heritage, https://alt.xyz/itm/d6bd46c4-23fa-40e4-a180-3cc63d6a3611/sold
 
-- **CGC Pristine 10**: 1 sale, newest 2026-12-02 at $220
+- **PSA 10**: 16 sales, newest 2026-12-10 at $170
+- **PSA 9**: 12 sales, newest 2026-12-08 at $67
+- **PSA 8**: 15 sales, newest 2026-12-08 at $70
+- **PSA 7**: 2 sales, newest 2026-06-08 at $75
+- **CGC 10**: 15 sales, newest 2026-12-09 at $132
+- **CGC 9.5**: 15 sales, newest 2026-11-10 at $51
+- **CGC 9**: 16 sales, newest 2026-11-29 at $62
+- **CGC 8.5**: 6 sales, newest 2026-10-04 at $61
+- **CGC 8**: 2 sales, newest 2026-02-22 at $41
+- **BGS 10**: 3 sales, newest 2026-08-07 at $475
+- **BGS 9.5**: 6 sales, newest 2026-04-18 at $135
+- **BGS 9**: 3 sales, newest 2026-09-27 at $46
+- **BGS 8.5**: 1 sale, newest 2026-01-29 at $40
+- **CGC 7.5**: 3 sales, newest 2026-11-08 at $49
+- **CGC Authentic**: 1 sale, newest 2026-10-11 at $59
+- **CGC Pristine 10**: 16 sales, newest 2026-11-22 at $173
+- **SGC 10**: 2 sales, newest 2026-07-07 at $90
+- **SGC 8**: 1 sale, newest 2026-04-03 at $50
+- **SGC 9.5**: 2 sales, newest 2026-09-27 at $30
 
 ## 2023 Pokémon Crown Zenith Mew #GG10 Galarian Gallery
 `mew-crown-zenith-gg10` · checked 2026-12-06 · Fanatics Collect, Goldin, Heritage
