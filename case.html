@@ -3717,6 +3717,9 @@ async function finishOAuth() {   // back from Google: the session arrives in the
   const md = (u && u.user_metadata) || {}, prev = store.get(ME, {});
   const same = !prev.uid || (u && prev.uid === u.id);
   const base = same ? prev : {};   // a different Google account on this phone starts its own Code Name
+  // 11 Dec 2026 (owner saw another account's crew): a different Google account on this phone also starts with its own crew, requests,
+  // bases and chats. That list is only this phone's copy; the real one is kept online per account and comes back when you log in again.
+  if (!same) { try { Object.keys(localStorage).filter((k) => k.indexOf("cv.social.") === 0).forEach((k) => localStorage.removeItem(k)); } catch (e) {} }
   const ident = { provider: "google", uid: u ? u.id : base.uid, email: u ? u.email : base.email, gname: md.full_name || md.name || base.gname || "", gpic: md.avatar_url || md.picture || base.gpic || "" };
   if (u) sess.uid = u.id, store.set(AUTH, sess);
   store.set(ME, { visibility: "public", color: "#e80012", bio: "", ...base, ...ident });
