@@ -21,22 +21,79 @@
    "d": "2026-09-23",
    "g": "PSA 8",
    "usd": 399,
-   "v": "eBay"
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-07-30",
+   "g": "PSA 7",
+   "usd": 39,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-06-01",
+   "g": "PSA 7",
+   "usd": 41,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-05-17",
+   "g": "PSA 7",
+   "usd": 25,
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-03-31",
    "g": "PSA 8",
-   "usd": 79.99,
-   "v": "eBay"
+   "usd": 80,
+   "v": "Alt-reported eBay (auction)"
   }
  ],
  "noSales": [],
  "sources": [
-  "eBay"
+  "eBay",
+  "https://alt.xyz/itm/c6ca7776-b3b8-4685-9658-a3a1981122c4/sold"
  ],
  "searched": [
   "eBay"
  ],
- "asOf": "2026-12-06",
- "note": "High-price note: PSA 8 $399 on 2026-09-23 (eBay fixed price) is more than 2x the next-lower PSA 8 sale ($79.99, 2026-03-31); kept as a real sale, lot page not checked. Signed (Midori Harada) copies left out."
+ "asOf": "2026-12-11",
+ "note": "High-price note: PSA 8 $399 on 2026-09-23 (eBay fixed price) is more than 2x the next-lower PSA 8 sale ($79.99, 2026-03-31); kept as a real sale, lot page not checked. Signed (Midori Harada) copies left out.",
+ "pop": [
+  [
+   "PSA 10",
+   1
+  ],
+  [
+   "PSA 9",
+   18
+  ],
+  [
+   "PSA 8",
+   23
+  ],
+  [
+   "PSA 7",
+   19
+  ],
+  [
+   "PSA 6",
+   22
+  ],
+  [
+   "PSA 5",
+   4
+  ],
+  [
+   "PSA 4",
+   1
+  ],
+  [
+   "PSA 1",
+   2
+  ],
+  [
+   "PSA Authentic",
+   2
+  ]
+ ]
 }

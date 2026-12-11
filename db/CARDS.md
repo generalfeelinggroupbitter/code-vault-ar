@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 244046 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 244079 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -38369,12 +38369,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 2**: 1 sale, newest 2026-03-06 at $500
 
 ## 2005 Pokémon Japanese Golden Sky, Silvery Ocean Gold Star Raikou #039 Holo Unlimited
-`raikou-japanese-golden-sky-silvery-ocean-gold-star-039` · checked 2026-12-05 · -
+`raikou-japanese-golden-sky-silvery-ocean-gold-star-039` · checked 2026-12-11 · https://alt.xyz/itm/3617289c-a5e8-4f26-b6b3-8a3cdc89c795/sold
 
-- **PSA 10**: 1 sale, newest 2025-10-13 at $4,500
+- **PSA 10**: 16 sales, newest 2026-10-29 at $19,200
+- **PSA 9**: 2 sales, newest 2026-09-09 at $3,950
+- **PSA 8**: 5 sales, newest 2026-07-19 at $1,475
+- **PSA 7**: 1 sale, newest 2026-08-08 at $1,250
+- **PSA 6**: 1 sale, newest 2026-02-13 at $625
+- **PSA 5**: 3 sales, newest 2026-07-08 at $900
 - **PSA 4**: 1 sale, newest 2025-10-29 at $553
-- **PSA 2**: 1 sale, newest 2026-11-11 at $910
-- **CGC 4**: 1 sale, newest 2026-11-23 at $840
+- **PSA 2**: 2 sales, newest 2026-11-11 at $910
+- **PSA 1**: 1 sale, newest 2026-07-05 at $1,200
+- **BGS 7**: 1 sale, newest 2026-09-11 at $1,400
+- **CGC 4**: 1 sale, newest 2026-11-22 at $840
 
 ## 2005 Pokémon Japanese Golden Sky, Silvery Ocean Gold Star Suicune #032 Holo 1st Edition
 `suicune-japanese-golden-sky-silvery-ocean-gold-star-1st-edition-032` · checked 2026-12-05 · -
@@ -47406,9 +47413,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8.5**: 3 sales, newest 2026-12-02 at $625
 
 ## 2009 Pokémon POP Series 9 Lopunny #9 Holo
-`lopunny-pop-series-9-holo-9` · checked 2026-12-06 · eBay
+`lopunny-pop-series-9-holo-9` · checked 2026-12-11 · eBay, https://alt.xyz/itm/c6ca7776-b3b8-4685-9658-a3a1981122c4/sold
 
 - **PSA 8**: 2 sales, newest 2026-09-23 at $399
+- **PSA 7**: 3 sales, newest 2026-07-30 at $39
 
 ## 2009 Pokémon POP Series 9 Manaphy #2 Holo
 `manaphy-pop-series-9-holo-2` · checked 2026-12-05 · -
