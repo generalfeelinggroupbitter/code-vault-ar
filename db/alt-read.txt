@@ -5615,3 +5615,5 @@ pichu-japanese-soulsilver-collection-1st-edition-holo-31 | ONEREAD-DONE | 2026-1
 pikachu-ar-japanese-151-173 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 214 from Alt; pop 35 grades
 pikachu-crown-zenith-gg30 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 199 from Alt; pop 32 grades
 pikachu-illustrator-1998-corocoro-promo | ONEREAD-DONE | 2026-12-11 | replaced 12 sales of the last 12 months with 13 from Alt; pop 18 grades
+pikachu-japanese-diamond-pearl-promo-pokemon-quiz-rally-prize-113 | ONEREAD-DONE | 2026-12-11 | replaced 72 sales of the last 12 months with 66 from Alt; pop 35 grades
+poliwrath-japanese-base-expansion-pack-1st-edition-holo-109 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 2 from Alt; pop 2 grades

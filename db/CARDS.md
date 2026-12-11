@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 256733 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 256728 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19782,9 +19782,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 1 sale, newest 2026-05-03 at $711
 
 ## 2001 Pokémon Japanese Base Expansion Pack (PSA: Expedition) Poliwrath #109 Holo 1st Edition
-`poliwrath-japanese-base-expansion-pack-1st-edition-holo-109` · checked 2026-12-04 · Fanatics Collect
+`poliwrath-japanese-base-expansion-pack-1st-edition-holo-109` · checked 2026-12-11 · Fanatics Collect, https://alt.xyz/itm/48fbbc41-e94c-4496-8ace-22fbf8711188/sold
 
-- **CGC 9**: 1 sale, newest 2026-11-16 at $138
+- **BGS Authentic**: 2 sales, newest 2026-10-29 at $213
 
 ## 2001 Pokémon Japanese Base Expansion Pack (PSA: Expedition) Raichu #113 Holo 1st Edition
 `raichu-japanese-base-expansion-pack-1st-edition-holo-113` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
@@ -47037,12 +47037,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 9 sales, newest 2026-10-20 at $158
 
 ## 2008 Pokémon Japanese Diamond & Pearl Promos Pokémon Quiz Rally Prize Pikachu #113
-`pikachu-japanese-diamond-pearl-promo-pokemon-quiz-rally-prize-113` · checked 2026-12-08 · -
+`pikachu-japanese-diamond-pearl-promo-pokemon-quiz-rally-prize-113` · checked 2026-12-11 · https://alt.xyz/itm/6bcf597b-acb4-4083-b23b-a3e0a3d4249c/sold
 
-- **PSA 10**: 45 sales, newest 2026-12-03 at $3,500
+- **PSA 10**: 16 sales, newest 2026-12-03 at $3,500
 - **PSA 9**: 15 sales, newest 2026-11-01 at $710
 - **PSA 8**: 11 sales, newest 2026-11-12 at $475
+- **PSA 7**: 4 sales, newest 2026-11-29 at $297
+- **PSA 6**: 2 sales, newest 2026-09-15 at $200
+- **PSA 5**: 1 sale, newest 2026-07-21 at $306
+- **PSA 1**: 11 sales, newest 2026-11-15 at $103
 - **CGC 8**: 2 sales, newest 2026-11-11 at $250
+- **CGC 4**: 1 sale, newest 2026-08-09 at $53
+- **CGC 5.5**: 1 sale, newest 2026-01-15 at $32
+- **CGC 7.5**: 2 sales, newest 2026-11-15 at $92
+- **CGC Pristine 10**: 1 sale, newest 2026-10-25 at $2,828
 
 ## 2008 Pokémon Japanese Diamond & Pearl Regigigas Half Deck Mewtwo Lv.X 1st Edition Holo
 `mewtwo-lv-x-japanese-diamond-pearl-regigigas-half-deck-1st-edition-holo` · checked 2026-12-08 · -
