@@ -6070,3 +6070,5 @@ blissey-japanese-diamond-pearl-secret-of-the-lakes-holo | ONEREAD-DONE | 2026-12
 bronzong-japanese-diamond-pearl-secret-of-the-lakes-holo | ONEREAD-DONE | 2026-12-12 | replaced 6 sales of the last 12 months with 8 from Alt; pop 6 grades
 bulbasaur-ex-firered-leafgreen-reverse-holo-54 | ONEREAD-DONE | 2026-12-12 | replaced 0 sales of the last 12 months with 59 from Alt; pop 26 grades
 chansey-ex-ex-ruby-sapphire-holo-96 | ONEREAD-DONE | 2026-12-12 | replaced 37 sales of the last 12 months with 180 from Alt; pop 39 grades
+charizard-ex-ex-firered-leafgreen-holo-105 | ONEREAD-DONE | 2026-12-12 | replaced 8 sales of the last 12 months with 250 from Alt; pop 55 grades
+charizard-ex-obsidian-flames-double-rare-125 | ONEREAD-DONE | 2026-12-12 | replaced 6 sales of the last 12 months with 57 from Alt; pop 17 grades

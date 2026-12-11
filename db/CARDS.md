@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 263160 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 263453 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -32371,14 +32371,48 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-09-02 at $3,383
 
 ## 2004 Pokémon EX FireRed & LeafGreen Charizard ex #105 Holo
-`charizard-ex-ex-firered-leafgreen-holo-105` · checked 2026-12-08 · eBay, Goldin, Heritage, Alt, Fanatics
+`charizard-ex-ex-firered-leafgreen-holo-105` · checked 2026-12-12 · eBay, Goldin, Heritage, Alt, Fanatics, https://alt.xyz/itm/76da80cb-371d-44d4-b3e2-2cceac43087e/sold
 
-- **PSA 10**: 20 sales, newest 2026-08-22 at $45,655
-- **PSA 9**: 4 sales, newest 2026-04-16 at $4,900
-- **PSA 8**: 2 sales, newest 2025-06-04 at $1,000
-- **PSA 7**: 4 sales, newest 2026-03-08 at $1,402
-- **PSA 6**: 4 sales, newest 2025-12-13 at $626
-- **PSA 5**: 1 sale, newest 2024-06-26 at $350
+- **PSA 10**: 30 sales, newest 2026-11-15 at $38,400
+- **PSA 9**: 15 sales, newest 2026-12-09 at $7,900
+- **PSA 8**: 16 sales, newest 2026-11-28 at $3,200
+- **PSA 7**: 17 sales, newest 2026-12-09 at $1,975
+- **PSA 6**: 18 sales, newest 2026-11-29 at $1,352
+- **PSA 5**: 16 sales, newest 2026-11-01 at $1,275
+- **PSA 4**: 16 sales, newest 2026-12-07 at $1,100
+- **PSA 3**: 8 sales, newest 2026-11-29 at $660
+- **PSA 2**: 13 sales, newest 2026-11-15 at $449
+- **PSA 1**: 15 sales, newest 2026-12-07 at $629
+- **CGC 10**: 15 sales, newest 2026-11-22 at $7,200
+- **CGC 9.5**: 1 sale, newest 2026-04-05 at $3,600
+- **CGC 9**: 9 sales, newest 2026-11-22 at $2,684
+- **CGC 8.5**: 5 sales, newest 2026-10-29 at $1,986
+- **CGC 8**: 4 sales, newest 2026-10-09 at $2,750
+- **CGC 7**: 3 sales, newest 2026-12-01 at $961
+- **BGS 9.5**: 10 sales, newest 2026-10-01 at $15,060
+- **BGS 9**: 13 sales, newest 2026-12-06 at $3,300
+- **BGS 8.5**: 7 sales, newest 2026-11-08 at $1,680
+- **BGS 8**: 6 sales, newest 2026-10-24 at $2,337
+- **BGS 5.5**: 1 sale, newest 2025-12-21 at $305
+- **BGS 6**: 2 sales, newest 2026-09-29 at $1,575
+- **BGS 6.5**: 1 sale, newest 2026-02-25 at $760
+- **BGS 7**: 2 sales, newest 2026-12-02 at $1,550
+- **BGS 7.5**: 4 sales, newest 2026-09-26 at $1,500
+- **CGC 1**: 1 sale, newest 2026-05-09 at $200
+- **CGC 3**: 3 sales, newest 2026-10-12 at $699
+- **CGC 3.5**: 1 sale, newest 2026-09-20 at $432
+- **CGC 4**: 2 sales, newest 2026-10-16 at $899
+- **CGC 5**: 1 sale, newest 2025-12-12 at $699
+- **CGC 5.5**: 3 sales, newest 2026-10-12 at $1,700
+- **CGC 6**: 1 sale, newest 2026-08-29 at $1,299
+- **CGC 6.5**: 3 sales, newest 2026-10-15 at $1,999
+- **CGC 7.5**: 4 sales, newest 2026-08-04 at $1,950
+- **CGC Authentic**: 1 sale, newest 2026-04-19 at $456
+- **CGC Pristine 10**: 4 sales, newest 2026-10-22 at $46,500
+- **PSA 7.5**: 1 sale, newest 2026-07-23 at $3,061
+- **PSA 8.5**: 3 sales, newest 2026-10-25 at $6,000
+- **SGC 6**: 1 sale, newest 2026-09-05 at $1,400
+- **SGC 9**: 1 sale, newest 2026-10-25 at $3,951
 
 ## 2004 Pokémon EX FireRed & LeafGreen Charmander #113 Secret Rare Holo
 `charmander-ex-firered-leafgreen-secret-rare-holo-113` · checked 2026-12-08 · eBay, Alt, Goldin, Heritage, Fanatics
@@ -53071,9 +53105,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 5 sales, newest 2026-12-03 at $105
 
 ## 2023 Pokémon Obsidian Flames Charizard ex #125 Holo Double Rare
-`charizard-ex-obsidian-flames-double-rare-125` · checked 2026-12-06 · Fanatics, eBay (3-year)
+`charizard-ex-obsidian-flames-double-rare-125` · checked 2026-12-12 · Fanatics, eBay (3-year), https://alt.xyz/itm/a9ff5e96-32e9-42ab-b070-abb559b1d0c5/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-05 at $85
+- **PSA 10**: 25 sales, newest 2026-11-15 at $245
+- **PSA 9**: 16 sales, newest 2026-12-10 at $100
+- **PSA 8**: 11 sales, newest 2026-12-04 at $30
+- **CGC 10**: 11 sales, newest 2026-11-16 at $53
+- **CGC 9.5**: 1 sale, newest 2026-02-17 at $80
+- **CGC 7**: 1 sale, newest 2026-04-04 at $30
+- **CGC 4**: 1 sale, newest 2026-09-24 at $17
+- **CGC Pristine 10**: 1 sale, newest 2026-11-23 at $65
 
 ## 2023 Pokémon Obsidian Flames Charizard ex #215 Full Art Ultra Rare
 `charizard-ex-obsidian-flames-full-art-ultra-rare-215` · checked 2026-12-09 · Fanatics, eBay (3-year), https://alt.xyz/itm/fc0001f7-35cc-43b3-80bf-925a7ced26b7/sold
