@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 259521 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 259904 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -50928,10 +50928,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 10**: 4 sales, newest 2026-07-16 at $104
 
 ## 2022 Pokémon Brilliant Stars Trainer Gallery Vaporeon #TG02
-`vaporeon-brilliant-stars-tg02` · checked 2026-12-06 · Fanatics Collect, Heritage, Goldin
+`vaporeon-brilliant-stars-tg02` · checked 2026-12-12 · Fanatics Collect, Heritage, Goldin, https://alt.xyz/itm/fbf77b8b-1330-4eaf-8e32-c044c865ae1c/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-27 at $399
-- **CGC Pristine 10**: 2 sales, newest 2026-10-22 at $300
+- **PSA 10**: 16 sales, newest 2026-12-10 at $450
+- **PSA 9**: 14 sales, newest 2026-12-06 at $59
+- **PSA 8**: 13 sales, newest 2026-12-03 at $31
+- **PSA 7**: 15 sales, newest 2026-11-22 at $30
+- **PSA 6**: 4 sales, newest 2026-06-08 at $20
+- **PSA 4**: 1 sale, newest 2026-06-17 at $30
+- **CGC 10**: 14 sales, newest 2026-11-30 at $75
+- **CGC 9.5**: 8 sales, newest 2026-11-11 at $41
+- **CGC 9**: 16 sales, newest 2026-12-06 at $17
+- **CGC 8.5**: 16 sales, newest 2026-12-07 at $30
+- **CGC 8**: 8 sales, newest 2026-11-10 at $16
+- **CGC 7**: 1 sale, newest 2026-05-24 at $24
+- **BGS 9.5**: 3 sales, newest 2026-10-07 at $51
+- **BGS 9**: 3 sales, newest 2026-05-23 at $35
+- **CGC 4.5**: 1 sale, newest 2026-08-02 at $8
+- **CGC 6**: 1 sale, newest 2026-11-11 at $13
+- **CGC 7.5**: 5 sales, newest 2026-09-13 at $18
+- **CGC Authentic**: 3 sales, newest 2026-10-04 at $23
+- **CGC Pristine 10**: 14 sales, newest 2026-11-02 at $375
+- **PSA 8.5**: 2 sales, newest 2026-10-26 at $30
+- **SGC 10**: 4 sales, newest 2026-10-20 at $100
+- **SGC 9.5**: 1 sale, newest 2025-12-20 at $18
 
 ## 2022 Pokémon Brilliant Stars Trainer Gallery Zekrom #TG05
 `zekrom-brilliant-stars-tg05` · checked 2026-12-06 · Fanatics Collect, Goldin, Heritage
@@ -52980,10 +53000,37 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 3 sales, newest 2026-11-13 at $49
 
 ## 2023 Pokémon Scarlet & Violet 151 Venusaur ex #198/165 Special Illustration Rare
-`venusaur-ex-scarlet-violet-151-special-illustration-rare-198` · checked 2026-12-06 · Fanatics sales history, eBay sold
+`venusaur-ex-scarlet-violet-151-special-illustration-rare-198` · checked 2026-12-12 · Fanatics sales history, eBay sold, https://alt.xyz/itm/387f4cd1-fb24-4ae5-a39b-51ad36577ac1/sold
 
-- **PSA 10**: 9 sales, newest 2025-05-04 at $300
-- **PSA 9**: 1 sale, newest 2026-11-26 at $90
+- **PSA 10**: 24 sales, newest 2026-12-11 at $465
+- **PSA 9**: 15 sales, newest 2026-12-10 at $101
+- **PSA 8**: 14 sales, newest 2026-12-10 at $70
+- **PSA 7**: 15 sales, newest 2026-11-26 at $99
+- **PSA 6**: 10 sales, newest 2026-12-08 at $60
+- **PSA 1**: 2 sales, newest 2026-11-12 at $200
+- **CGC 10**: 16 sales, newest 2026-12-06 at $174
+- **CGC 9.5**: 15 sales, newest 2026-11-25 at $118
+- **CGC 9**: 16 sales, newest 2026-12-08 at $81
+- **CGC 8.5**: 16 sales, newest 2026-11-11 at $76
+- **CGC 8**: 10 sales, newest 2026-11-30 at $80
+- **CGC 7**: 3 sales, newest 2026-08-23 at $84
+- **BGS 10**: 1 sale, newest 2026-06-21 at $1,550
+- **BGS 9.5**: 15 sales, newest 2026-09-30 at $350
+- **BGS 9**: 15 sales, newest 2026-12-05 at $60
+- **BGS 8.5**: 5 sales, newest 2026-08-13 at $103
+- **BGS 8**: 1 sale, newest 2026-09-06 at $106
+- **BGS 7.5**: 1 sale, newest 2026-11-01 at $59
+- **BGS Authentic**: 1 sale, newest 2026-03-23 at $111
+- **BGS Black Label 10**: 1 sale, newest 2026-08-09 at $7,501
+- **CGC 7.5**: 1 sale, newest 2026-09-06 at $82
+- **CGC Authentic**: 4 sales, newest 2026-11-01 at $72
+- **CGC Pristine 10**: 16 sales, newest 2026-12-09 at $355
+- **PSA 7.5**: 1 sale, newest 2026-09-21 at $120
+- **PSA 8.5**: 3 sales, newest 2026-06-29 at $100
+- **SGC 10**: 4 sales, newest 2026-08-17 at $174
+- **SGC 8.5**: 1 sale, newest 2026-10-18 at $86
+- **SGC 9**: 2 sales, newest 2026-05-02 at $104
+- **SGC 9.5**: 5 sales, newest 2026-10-06 at $85
 
 ## 2023 Pokémon Scarlet & Violet 151 Zapdos ex #202/165 Special Illustration Rare
 `zapdos-ex-scarlet-violet-151-special-illustration-rare-202` · checked 2026-12-06 · eBay sold
