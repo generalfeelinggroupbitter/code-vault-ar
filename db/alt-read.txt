@@ -5263,3 +5263,5 @@ vaporeon-ex-unseen-forces-reverse-holo-19 | ONEREAD-DONE | 2026-12-11 | replaced
 vaporeon-gold-star-ex-power-keepers-holo-102 | ONEREAD-DONE | 2026-12-11 | replaced 24 sales of the last 12 months with 207 from Alt; pop 52 grades
 vaporeon-japanese-diamond-pearl-moonlit-pursuit-1st-edition-holo-160 | ONEREAD-DONE | 2026-12-11 | replaced 8 sales of the last 12 months with 9 from Alt; pop 7 grades
 vaporeon-japanese-diamond-pearl-moonlit-pursuit-holo-160 | ONEREAD-DONE | 2026-12-11 | replaced 6 sales of the last 12 months with 7 from Alt; pop 5 grades
+vaporeon-japanese-split-earth-1st-edition-holo-27 | ONEREAD-DONE | 2026-12-11 | replaced 18 sales of the last 12 months with 52 from Alt; pop 26 grades
+vaporeon-japanese-split-earth-holo-27 | ONEREAD-DONE | 2026-12-11 | replaced 5 sales of the last 12 months with 25 from Alt; pop 20 grades

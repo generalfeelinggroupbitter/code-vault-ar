@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 236319 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 236373 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -25759,16 +25759,31 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 2 sales, newest 2026-02-14 at $767
 
 ## 2002 Pokémon Japanese Split Earth Vaporeon #027 Holo (Unlimited)
-`vaporeon-japanese-split-earth-holo-27` · checked 2026-12-04 · eBay (3-year)
+`vaporeon-japanese-split-earth-holo-27` · checked 2026-12-11 · eBay (3-year), https://alt.xyz/itm/0f4c4d65-c721-4d9a-9941-68dd03a807ca/sold
 
-- **PSA 10**: 4 sales, newest 2026-10-22 at $5,650
+- **PSA 10**: 10 sales, newest 2026-11-11 at $4,650
+- **PSA 9**: 7 sales, newest 2026-10-11 at $1,092
+- **PSA 8**: 2 sales, newest 2026-08-13 at $492
+- **PSA 6**: 2 sales, newest 2026-06-21 at $375
+- **CGC 10**: 1 sale, newest 2026-02-03 at $650
+- **CGC 9**: 1 sale, newest 2026-07-05 at $700
+- **CGC 8**: 1 sale, newest 2026-04-12 at $255
 - **BGS 9.5**: 1 sale, newest 2026-10-04 at $2,500
 
 ## 2002 Pokémon Japanese Split Earth Vaporeon #027 Holo 1st Edition
-`vaporeon-japanese-split-earth-1st-edition-holo-27` · checked 2026-12-04 · Fanatics Collect, eBay (3-year), Heritage
+`vaporeon-japanese-split-earth-1st-edition-holo-27` · checked 2026-12-11 · Fanatics Collect, eBay (3-year), Heritage, https://alt.xyz/itm/4031d0f4-897f-47b1-8fa5-6ce0375c2915/sold
 
-- **PSA 10**: 18 sales, newest 2026-11-27 at $2,600
-- **PSA 9**: 1 sale, newest 2023-10-11 at $149
+- **PSA 10**: 16 sales, newest 2026-11-27 at $2,600
+- **PSA 9**: 17 sales, newest 2026-12-07 at $857
+- **PSA 8**: 10 sales, newest 2026-11-29 at $422
+- **PSA 7**: 3 sales, newest 2026-11-15 at $406
+- **PSA 6**: 1 sale, newest 2026-09-11 at $280
+- **PSA 5**: 1 sale, newest 2026-12-08 at $280
+- **PSA 2**: 1 sale, newest 2026-06-23 at $127
+- **PSA 1**: 1 sale, newest 2026-09-28 at $399
+- **CGC 9**: 1 sale, newest 2026-07-05 at $482
+- **BGS 9**: 1 sale, newest 2026-07-15 at $310
+- **CGC 7.5**: 1 sale, newest 2026-03-26 at $220
 
 ## 2002 Pokémon Japanese Wind from the Sea Ampharos #049 Holo (Unlimited)
 `ampharos-japanese-wind-from-the-sea-holo-49` · checked 2026-12-09 · eBay (3-year), https://alt.xyz/itm/6cc55978-835a-4d85-89dc-355b74853220/sold
