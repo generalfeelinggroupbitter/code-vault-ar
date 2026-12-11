@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 245646 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 245766 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -48085,9 +48085,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-06-17 at $15,010
 
 ## 2014 Pokémon Japanese XY Promo Center Battle Charizard EX #75
-`battle-charizard-ex-xy-promo-center-75` · checked 2026-12-07 · -
+`battle-charizard-ex-xy-promo-center-75` · checked 2026-12-11 · https://alt.xyz/itm/a61fdea2-0ee2-4a87-a1d6-724f672e1a62/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-30 at $600
+- **PSA 10**: 10 sales, newest 2026-11-29 at $600
+- **PSA 8**: 1 sale, newest 2026-03-12 at $111
+- **CGC 5.5**: 2 sales, newest 2026-05-07 at $50
 
 ## 2014 Pokémon Japanese XY Promo Center M Gengar EX #79
 `m-gengar-ex-xy-promo-center-79` · checked 2026-12-07 · -
@@ -51983,9 +51985,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-12-04 at $100
 
 ## 2025 Pokémon Destined Rivals Arven's Mabosstiff ex #235 Special Illustration Rare
-`arvens-mabosstiff-ex-destined-rivals-special-illustration-rare-235` · checked 2026-12-07 · -
+`arvens-mabosstiff-ex-destined-rivals-special-illustration-rare-235` · checked 2026-12-11 · https://alt.xyz/itm/8c30c5f4-fa88-47d2-9611-4d04f623f992/sold
 
-- **PSA 10**: 6 sales, newest 2026-11-15 at $52
+- **PSA 10**: 15 sales, newest 2026-12-01 at $50
+- **PSA 9**: 14 sales, newest 2026-12-05 at $20
+- **PSA 8**: 14 sales, newest 2026-11-26 at $22
+- **PSA 7**: 4 sales, newest 2026-07-17 at $23
+- **PSA 6**: 2 sales, newest 2026-12-03 at $9
+- **CGC 10**: 16 sales, newest 2026-11-11 at $23
+- **CGC 9.5**: 4 sales, newest 2026-11-01 at $18
+- **CGC 9**: 14 sales, newest 2026-11-14 at $18
+- **CGC 8**: 2 sales, newest 2026-08-16 at $22
+- **BGS 10**: 1 sale, newest 2026-08-08 at $109
+- **BGS 9.5**: 6 sales, newest 2026-10-18 at $81
+- **BGS 9**: 2 sales, newest 2026-05-23 at $23
+- **BGS 8.5**: 2 sales, newest 2026-07-19 at $19
+- **CGC 5.5**: 1 sale, newest 2026-02-22 at $16
+- **CGC Authentic**: 1 sale, newest 2026-06-14 at $28
+- **CGC Pristine 10**: 16 sales, newest 2026-12-01 at $40
 
 ## 2025 Pokémon Destined Rivals Cynthia's Garchomp ex #232 Special Illustration Rare
 `cynthias-garchomp-ex-destined-rivals-special-illustration-rare-232` · checked 2026-12-07 · -
