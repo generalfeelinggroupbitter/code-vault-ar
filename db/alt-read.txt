@@ -5541,3 +5541,5 @@ giovannis-charisma-scarlet-violet-151-special-illustration-rare-204 | ONEREAD-DO
 giratina-lv-x-dp38-black-star-promo | ONEREAD-DONE | 2026-12-11 | replaced 106 sales of the last 12 months with 107 from Alt; pop 29 grades
 giratina-v-lost-origin-alt-art-186 | ONEREAD-DONE | 2026-12-11 | replaced 47 sales of the last 12 months with 221 from Alt; pop 46 grades
 giratina-vstar-crown-zenith-gg69 | ONEREAD-DONE | 2026-12-11 | replaced 32 sales of the last 12 months with 200 from Alt; pop 40 grades
+glaceon-vmax-evolving-skies-alt-art-209 | ONEREAD-DONE | 2026-12-11 | replaced 36 sales of the last 12 months with 141 from Alt; pop 37 grades
+goldeen-master-ball-reverse-japanese-151-118 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 29 from Alt; pop 13 grades

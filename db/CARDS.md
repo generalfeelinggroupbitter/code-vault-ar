@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 252208 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 252341 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -49410,13 +49410,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2026-04-17 at $165
 
 ## 2021 Pokémon Evolving Skies Glaceon VMAX #209/203 Alternate Art
-`glaceon-vmax-evolving-skies-alt-art-209` · checked 2026-12-06 · Alt (90 days), Fanatics Collect, Goldin, Heritage (archive), eBay (3-year)
+`glaceon-vmax-evolving-skies-alt-art-209` · checked 2026-12-11 · Alt (90 days), Fanatics Collect, Goldin, Heritage (archive), eBay (3-year), https://alt.xyz/itm/7a142546-7a04-4a99-bf5a-34185d26d48a/sold
 
-- **PSA 10**: 29 sales, newest 2026-12-03 at $445
-- **PSA 9**: 43 sales, newest 2026-12-03 at $202
-- **PSA 8**: 1 sale, newest 2026-04-12 at $198
-- **CGC 10**: 1 sale, newest 2025-04-02 at $400
-- **BGS 9.5**: 1 sale, newest 2026-12-02 at $290
+- **PSA 10**: 35 sales, newest 2026-12-08 at $440
+- **PSA 9**: 35 sales, newest 2026-12-06 at $213
+- **PSA 8**: 11 sales, newest 2026-11-30 at $240
+- **PSA 6**: 2 sales, newest 2026-07-05 at $170
+- **PSA 2**: 1 sale, newest 2026-12-07 at $110
+- **CGC 10**: 16 sales, newest 2026-12-07 at $329
+- **CGC 9.5**: 3 sales, newest 2026-09-20 at $228
+- **CGC 9**: 16 sales, newest 2026-12-09 at $189
+- **CGC 8.5**: 3 sales, newest 2026-11-08 at $210
+- **BGS 10**: 16 sales, newest 2026-11-22 at $662
+- **BGS 9.5**: 14 sales, newest 2026-12-02 at $290
+- **BGS 9**: 3 sales, newest 2026-09-13 at $293
+- **BGS 8.5**: 1 sale, newest 2026-10-07 at $203
+- **BGS Black Label 10**: 3 sales, newest 2026-11-15 at $3,960
+- **CGC 7.5**: 1 sale, newest 2026-09-20 at $228
+- **CGC Authentic**: 1 sale, newest 2026-11-29 at $210
+- **CGC Pristine 10**: 15 sales, newest 2026-11-06 at $499
+- **PSA 1.5**: 1 sale, newest 2026-08-29 at $127
+- **PSA 8.5**: 1 sale, newest 2026-05-04 at $300
+- **SGC 10**: 2 sales, newest 2026-08-03 at $351
 
 ## 2021 Pokémon Evolving Skies Leafeon VMAX #205/203 Alternate Art
 `leafeon-vmax-evolving-skies-alt-art-205` · checked 2026-12-06 · Fanatics Collect, Goldin, Heritage (archive), eBay (3-year)
@@ -51311,9 +51326,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 5 sales, newest 2026-11-22 at $14
 
 ## 2023 Pokémon Japanese Pokémon Card 151 Goldeen #118 Master Ball Reverse Holo
-`goldeen-master-ball-reverse-japanese-151-118` · checked 2026-12-07 · -
+`goldeen-master-ball-reverse-japanese-151-118` · checked 2026-12-11 · https://alt.xyz/itm/7300e8d5-afee-4438-b32f-f0ee5b8c9b7e/sold
 
-- **CGC Pristine 10**: 1 sale, newest 2026-12-04 at $72
+- **PSA 10**: 15 sales, newest 2026-12-02 at $48
+- **PSA 9**: 4 sales, newest 2026-09-13 at $76
+- **PSA 6**: 2 sales, newest 2026-10-02 at $17
+- **CGC 10**: 4 sales, newest 2026-08-02 at $30
+- **CGC Pristine 10**: 4 sales, newest 2026-12-04 at $72
 
 ## 2023 Pokémon Japanese Pokémon Card 151 Machoke #067 Master Ball Reverse Holo
 `machoke-master-ball-reverse-japanese-151-067` · checked 2026-12-07 · -
