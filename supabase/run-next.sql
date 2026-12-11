@@ -541,3 +541,6 @@ alter table public.people alter column dm set default 'everyone';
 -- Grant Creator by Code Name (owner runs this; swap the code name for each creator):
 -- insert into public.code_redemptions (code, user_id, plan, until)
 --   select '<CODE>', user_id, 'creator', now() + interval '3650 days' from public.people where code = '<codename>' on conflict do nothing;
+-- 17. (12 Dec 2026) Give Creator by the person's Google EMAIL, not their Code Name (a Code Name can belong to an older account id):
+-- insert into public.code_redemptions (code, user_id, plan, until)
+--   select '<CODE>', id, 'creator', now() + interval '3650 days' from auth.users where email = '<their google email>' on conflict do nothing;
