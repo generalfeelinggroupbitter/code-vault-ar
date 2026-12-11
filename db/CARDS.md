@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 237653 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 237755 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -26342,10 +26342,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7**: 1 sale, newest 2026-11-02 at $52
 
 ## 2002 Pokémon Japanese Wind from the Sea Victreebel #011 Holo 1st Edition
-`victreebel-japanese-wind-from-the-sea-1st-edition-holo-11` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
+`victreebel-japanese-wind-from-the-sea-1st-edition-holo-11` · checked 2026-12-11 · Fanatics Collect, eBay (3-year), https://alt.xyz/itm/555125a5-60a6-4061-aa05-7ef128e182ea/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-06 at $799
-- **PSA 8**: 1 sale, newest 2026-11-30 at $70
+- **PSA 10**: 16 sales, newest 2026-12-06 at $510
+- **PSA 9**: 12 sales, newest 2026-12-09 at $301
+- **PSA 8**: 5 sales, newest 2026-11-29 at $70
+- **PSA 7**: 3 sales, newest 2026-10-16 at $64
+- **PSA 6**: 2 sales, newest 2026-11-01 at $80
+- **CGC 10**: 3 sales, newest 2026-09-17 at $195
+- **CGC 9**: 1 sale, newest 2026-08-29 at $86
+- **CGC 8.5**: 1 sale, newest 2026-01-11 at $54
+- **CGC 8**: 2 sales, newest 2026-11-01 at $52
+- **CGC 4.5**: 1 sale, newest 2026-11-01 at $30
+- **CGC 7.5**: 1 sale, newest 2026-09-27 at $600
+- **CGC Authentic**: 1 sale, newest 2026-08-17 at $49
 
 ## 2002 Pokémon Japanese Wind from the Sea Vileplume #004 Holo (Unlimited)
 `vileplume-japanese-wind-from-the-sea-holo-4` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
@@ -42000,10 +42010,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-11-04 at $125
 
 ## 2006 Pokémon EX Legend Maker Victreebel #13 Reverse Holo
-`victreebel-ex-legend-maker-reverse-holo-13` · checked 2026-12-06 · eBay, Heritage
+`victreebel-ex-legend-maker-reverse-holo-13` · checked 2026-12-11 · eBay, Heritage, https://alt.xyz/itm/a9d02316-5e58-4541-82d6-4ee310b06e02/sold
 
-- **PSA 10**: 1 sale, newest 2024-05-27 at $225
-- **PSA 9**: 4 sales, newest 2026-10-02 at $350
+- **PSA 10**: 7 sales, newest 2026-10-25 at $5,400
+- **PSA 9**: 16 sales, newest 2026-11-29 at $315
+- **PSA 8**: 12 sales, newest 2026-11-22 at $111
+- **PSA 7**: 6 sales, newest 2026-12-05 at $95
+- **PSA 4**: 1 sale, newest 2026-03-15 at $37
+- **CGC 10**: 9 sales, newest 2026-11-05 at $406
+- **CGC 9.5**: 1 sale, newest 2026-03-29 at $143
+- **CGC 9**: 4 sales, newest 2026-10-11 at $144
+- **CGC 8.5**: 2 sales, newest 2026-11-08 at $65
+- **CGC 8**: 1 sale, newest 2026-12-06 at $50
+- **CGC 7.5**: 2 sales, newest 2026-12-06 at $50
 
 ## 2006 Pokémon EX Legend Maker Voltorb #68 Reverse Holo
 `voltorb-ex-legend-maker-reverse-holo-68` · checked 2026-12-06 · eBay, Heritage
