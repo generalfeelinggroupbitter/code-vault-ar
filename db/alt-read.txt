@@ -5433,3 +5433,5 @@ mew-v-japanese-fusion-arts-alt-art-106 | ONEREAD-DONE | 2026-12-11 | replaced 24
 morpeko-ar-japanese-ancient-roar-76 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 94 from Alt; pop 26 grades
 mudkip-team-rocket-returns-gold-star-107 | ONEREAD-DONE | 2026-12-11 | replaced 227 sales of the last 12 months with 204 from Alt; pop 52 grades
 regice-ex-legend-maker-gold-star-holo-90 | ONEREAD-DONE | 2026-12-11 | replaced 21 sales of the last 12 months with 176 from Alt; pop 49 grades
+10th-anniversary-tokyo-pikachu-promo-center-98 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 35 from Alt; pop 28 grades
+15th-anniversary-full-art-pikachu-bw-promo-center-229 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 77 from Alt; pop 41 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 244747 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 244856 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -46903,9 +46903,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-03 at $3,995
 
 ## 2008 Pokémon Japanese Promo Pokemon Center 10th Anniversary Tokyo Pikachu #98
-`10th-anniversary-tokyo-pikachu-promo-center-98` · checked 2026-12-07 · -
+`10th-anniversary-tokyo-pikachu-promo-center-98` · checked 2026-12-11 · https://alt.xyz/itm/019d2df2-466b-492f-a9c4-30d83f974269/sold
 
-- **PSA 9**: 3 sales, newest 2026-12-01 at $1,750
+- **PSA 10**: 16 sales, newest 2026-11-23 at $3,383
+- **PSA 9**: 12 sales, newest 2026-11-30 at $1,750
+- **PSA 8**: 2 sales, newest 2026-10-28 at $1,000
+- **PSA 6**: 1 sale, newest 2026-08-16 at $552
+- **PSA 4**: 2 sales, newest 2026-10-28 at $460
+- **PSA 3**: 1 sale, newest 2026-10-09 at $360
+- **Factory Sealed**: 1 sale, newest 2026-11-03 at $1,150
+- **SGC 9.5**: 1 sale, newest 2026-10-01 at $846
 
 ## 2008 Pokémon Japanese Stormfront Giratina #48 1st Edition Holo
 `giratina-japanese-stormfront-1st-edition-holo-48` · checked 2026-12-10 · https://alt.xyz/itm/7038a96c-6ae5-4a59-bd89-90c002ba4566/sold
@@ -47911,9 +47918,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2026-11-08 at $84
 
 ## 2010 Pokémon Japanese Black & White Promo Center 15th Anniversary Full Art Pikachu #229
-`15th-anniversary-full-art-pikachu-bw-promo-center-229` · checked 2026-12-07 · -
+`15th-anniversary-full-art-pikachu-bw-promo-center-229` · checked 2026-12-11 · https://alt.xyz/itm/1c519f53-42e7-4c66-abf3-23b1abaf7061/sold
 
-- **BGS 8**: 1 sale, newest 2026-11-30 at $1,410
+- **PSA 10**: 16 sales, newest 2026-11-29 at $12,600
+- **PSA 9**: 16 sales, newest 2026-12-04 at $3,500
+- **PSA 8**: 13 sales, newest 2026-11-29 at $1,710
+- **PSA 7**: 8 sales, newest 2026-09-10 at $2,400
+- **PSA 6**: 1 sale, newest 2026-03-05 at $1,336
+- **PSA 5**: 2 sales, newest 2026-12-06 at $1,590
+- **PSA 4**: 2 sales, newest 2026-10-11 at $1,894
+- **CGC 10**: 2 sales, newest 2026-08-04 at $6,800
+- **CGC 9.5**: 1 sale, newest 2026-08-16 at $2,760
+- **BGS 9.5**: 3 sales, newest 2026-09-17 at $5,369
+- **BGS 9**: 2 sales, newest 2026-09-20 at $4,695
+- **BGS 8**: 1 sale, newest 2026-11-29 at $1,410
+- **BGS 6.5**: 2 sales, newest 2026-07-23 at $2,726
+- **CGC 1.5**: 2 sales, newest 2026-03-31 at $700
+- **CGC 5.5**: 1 sale, newest 2026-09-30 at $1,619
+- **CGC 6**: 2 sales, newest 2026-05-24 at $1,440
+- **CGC 6.5**: 1 sale, newest 2026-05-10 at $2,300
+- **CGC Pristine 10**: 2 sales, newest 2026-08-06 at $17,640
 
 ## 2010 Pokémon Japanese Clash at the Summit 1st Edition Palkia & Dialga LEGEND #72 Holo
 `palkia-dialga-legend-japanese-clash-at-the-summit-1st-edition-holo-72` · checked 2026-12-05 · -
