@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 233465 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 233824 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -35244,12 +35244,39 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-09-20 at $11,700
 
 ## 2005 Pokémon EX Delta Species Umbreon #17 Reverse Holo
-`umbreon-ex-delta-species-reverse-holo-17` · checked 2026-12-06 · eBay
+`umbreon-ex-delta-species-reverse-holo-17` · checked 2026-12-11 · eBay, https://alt.xyz/itm/7de2ea44-4c63-49fa-9981-c6c367842639/sold
 
-- **PSA 9**: 2 sales, newest 2026-11-16 at $2,760
-- **PSA 8**: 2 sales, newest 2026-11-23 at $1,320
-- **PSA 7**: 2 sales, newest 2026-05-09 at $650
-- **CGC 10**: 1 sale, newest 2026-11-02 at $4,920
+- **PSA 10**: 16 sales, newest 2026-11-28 at $22,000
+- **PSA 9**: 17 sales, newest 2026-12-06 at $2,520
+- **PSA 8**: 13 sales, newest 2026-12-07 at $1,275
+- **PSA 7**: 15 sales, newest 2026-12-01 at $842
+- **PSA 6**: 12 sales, newest 2026-11-22 at $602
+- **PSA 5**: 10 sales, newest 2026-12-08 at $510
+- **PSA 4**: 5 sales, newest 2026-11-09 at $425
+- **PSA 3**: 4 sales, newest 2026-09-02 at $305
+- **PSA 2**: 3 sales, newest 2026-09-09 at $179
+- **PSA 1**: 9 sales, newest 2026-12-09 at $400
+- **CGC 10**: 8 sales, newest 2026-12-06 at $3,840
+- **CGC 9.5**: 1 sale, newest 2026-10-10 at $6,700
+- **CGC 9**: 9 sales, newest 2026-10-26 at $1,881
+- **CGC 8.5**: 4 sales, newest 2026-09-29 at $1,250
+- **CGC 8**: 4 sales, newest 2026-09-29 at $1,000
+- **CGC 7**: 2 sales, newest 2026-11-24 at $1,000
+- **BGS 9.5**: 2 sales, newest 2026-10-25 at $5,160
+- **BGS 9**: 1 sale, newest 2026-05-14 at $1,325
+- **BGS 8.5**: 5 sales, newest 2026-11-01 at $2,000
+- **BGS 8**: 5 sales, newest 2026-12-03 at $690
+- **BGS 7.5**: 1 sale, newest 2026-05-05 at $300
+- **CGC 2.5**: 1 sale, newest 2026-08-14 at $190
+- **CGC 3.5**: 1 sale, newest 2026-10-06 at $299
+- **CGC 4.5**: 1 sale, newest 2026-11-15 at $281
+- **CGC 5**: 1 sale, newest 2026-10-04 at $499
+- **CGC 7.5**: 2 sales, newest 2026-11-19 at $799
+- **CGC Authentic**: 2 sales, newest 2026-11-01 at $312
+- **CGC Pristine 10**: 2 sales, newest 2026-08-28 at $16,149
+- **PSA 1.5**: 1 sale, newest 2026-08-06 at $508
+- **PSA 8.5**: 1 sale, newest 2026-07-13 at $1,068
+- **TAG 9**: 2 sales, newest 2026-12-03 at $2,820
 
 ## 2005 Pokémon EX Delta Species Vaporeon #18 Holo
 `vaporeon-ex-delta-species-holo-18` · checked 2026-12-06 · eBay
@@ -37310,18 +37337,42 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-08-02 at $1,000
 
 ## 2005 Pokémon EX Unseen Forces Umbreon ex #112 Holo
-`umbreon-ex-ex-unseen-forces-holo-112` · checked 2026-12-06 · Fanatics, Goldin, Heritage, eBay
+`umbreon-ex-ex-unseen-forces-holo-112` · checked 2026-12-11 · Fanatics, Goldin, Heritage, eBay, https://alt.xyz/itm/f1469aa9-72a5-4155-9e7e-2a641019aa3b/sold
 
-- **PSA 9**: 2 sales, newest 2026-01-09 at $3,249
-- **PSA 8**: 6 sales, newest 2026-11-23 at $2,160
-- **PSA 7**: 1 sale, newest 2026-11-16 at $1,800
-- **PSA 4**: 1 sale, newest 2026-11-09 at $990
-- **CGC 10**: 2 sales, newest 2026-11-23 at $22,800
-- **CGC 9**: 1 sale, newest 2026-11-09 at $2,760
-- **BGS 8.5**: 1 sale, newest 2026-11-23 at $1,650
-- **BGS 8**: 1 sale, newest 2026-11-16 at $1,950
-- **CGC 2**: 2 sales, newest 2026-11-30 at $288
-- **CGC 6.5**: 1 sale, newest 2026-02-24 at $640
+- **PSA 10**: 8 sales, newest 2026-12-03 at $121,200
+- **PSA 9**: 16 sales, newest 2026-12-03 at $6,617
+- **PSA 8**: 17 sales, newest 2026-12-03 at $2,950
+- **PSA 7**: 15 sales, newest 2026-12-05 at $2,565
+- **PSA 6**: 15 sales, newest 2026-11-26 at $1,757
+- **PSA 5**: 16 sales, newest 2026-12-08 at $1,009
+- **PSA 4**: 13 sales, newest 2026-12-07 at $777
+- **PSA 3**: 6 sales, newest 2026-09-17 at $650
+- **PSA 2**: 4 sales, newest 2026-08-31 at $550
+- **PSA 1**: 13 sales, newest 2026-11-30 at $730
+- **CGC 10**: 8 sales, newest 2026-12-06 at $20,400
+- **CGC 9.5**: 3 sales, newest 2026-08-16 at $3,873
+- **CGC 9**: 6 sales, newest 2026-11-08 at $2,760
+- **CGC 8.5**: 6 sales, newest 2026-10-12 at $5,999
+- **CGC 8**: 4 sales, newest 2026-12-07 at $2,000
+- **CGC 7**: 5 sales, newest 2026-11-17 at $1,500
+- **BGS 9.5**: 2 sales, newest 2026-03-16 at $5,000
+- **BGS 9**: 14 sales, newest 2026-10-22 at $5,880
+- **BGS 8.5**: 12 sales, newest 2026-12-02 at $1,328
+- **BGS 8**: 10 sales, newest 2026-11-15 at $1,950
+- **BGS 5.5**: 1 sale, newest 2026-10-19 at $1,100
+- **BGS 6.5**: 2 sales, newest 2026-03-15 at $550
+- **BGS 7**: 2 sales, newest 2026-01-28 at $910
+- **BGS 7.5**: 2 sales, newest 2026-08-23 at $1,220
+- **CGC 2**: 3 sales, newest 2026-11-29 at $288
+- **CGC 3**: 1 sale, newest 2026-01-23 at $299
+- **CGC 3.5**: 1 sale, newest 2026-11-11 at $759
+- **CGC 4**: 1 sale, newest 2026-09-06 at $396
+- **CGC 4.5**: 2 sales, newest 2026-04-07 at $516
+- **CGC 5.5**: 2 sales, newest 2026-09-30 at $860
+- **CGC 6**: 3 sales, newest 2026-10-18 at $1,628
+- **CGC 6.5**: 3 sales, newest 2026-11-16 at $1,100
+- **CGC 7.5**: 4 sales, newest 2026-12-06 at $1,125
+- **PSA 8.5**: 4 sales, newest 2026-12-08 at $3,700
 
 ## 2005 Pokémon EX Unseen Forces Unown L #L/28 Holo
 `unown-l-ex-unseen-forces-holo-l28` · checked 2026-12-05 · eBay, Goldin, Heritage
