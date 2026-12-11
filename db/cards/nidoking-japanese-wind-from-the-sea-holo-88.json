@@ -226,16 +226,20 @@
  "why": "set",
  "story": [
   [
-   "Pokedex",
-   "Red and Blue's Pokédex says Nidoking uses its tail to smash, constrict and then break the prey's bones."
-  ],
-  [
    "Card",
    "A 'Crystal type' card from Japan's e-Card era."
   ],
   [
    "Set",
    "Unlimited Wind from the Sea, no 1st Edition mark."
+  ],
+  [
+   "Rarity",
+   "Hironobu Yoshida drew this SuperRare Holo, numbered 088/087, beyond the set's printed total. In English it became the Aquapolis secret 150/147."
+  ],
+  [
+   "Error",
+   "Its Crystal Type power lets Nidoking take on the type of attached Grass, Lightning or Fire Energy; the English print didn't match its own attacks, so errata swapped Fire for Fighting."
   ]
  ],
  "pop": [

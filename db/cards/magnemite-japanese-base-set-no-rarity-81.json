@@ -845,12 +845,16 @@
  "why": "set",
  "story": [
   [
-   "Game Boy",
-   "In Red and Blue, you find Magnemite in the Power Plant, its metal body floating on magnetic force."
-  ],
-  [
    "Japan",
    "An early print of the 1996 Japanese Base Set with no rarity symbol. Its number 081 matches Magnemite's Pokédex number."
+  ],
+  [
+   "Artist",
+   "Keiji Kinebuchi illustrated it; the English version became Base Set 53/102, a Common. Its attack is spelled 'Selfdestruct', a move Magnemite can't actually learn in the games."
+  ],
+  [
+   "Set",
+   "In Japan the whole line launched as 'Pocket Monsters Card Series Volume 1', with booster packs simply called Expansion Pack."
   ]
  ],
  "foil": {

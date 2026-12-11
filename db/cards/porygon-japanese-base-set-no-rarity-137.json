@@ -534,12 +534,16 @@
  "why": "set",
  "story": [
   [
-   "Game Boy",
-   "Porygon is the Pokémon made of computer code. In Red and Blue it was a Celadon Game Corner prize, bought with coins."
-  ],
-  [
    "Set",
    "A No Rarity Symbol print from the 1996 Japanese Base Set. #137 matches Porygon's Pokédex number."
+  ],
+  [
+   "Artist",
+   "It is the odd one out: every other Base Set card was drawn by Sugimori, Arita or Kinebuchi, but Porygon is by Tomoaki Imakuni, in a style close enough to Kinebuchi's that few notice."
+  ],
+  [
+   "Card",
+   "It became 39/102 in English, with attacks called Conversion 1 and Conversion 2."
   ]
  ],
  "foil": {

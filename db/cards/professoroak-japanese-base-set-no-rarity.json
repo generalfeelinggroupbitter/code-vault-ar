@@ -219,12 +219,16 @@
  "why": "set",
  "story": [
   [
-   "Game Boy",
-   "In Red and Blue, Professor Oak is your rival's grandfather, which explains why your rival always gets the better Pokémon first."
-  ],
-  [
    "Card",
    "Discard your hand, then draw seven new cards. A fresh start from the Pokémon professor."
+  ],
+  [
+   "Artist",
+   "Ken Sugimori drew Professor Oak, Base Set 88/102 in English. This copy has no rarity symbol, marking Japan's first 1996 print run."
+  ],
+  [
+   "Rules",
+   "In Japan, every print was later errata'd into a Supporter when that card type arrived. The change never happened elsewhere, so English Oaks stay ordinary Trainers."
   ]
  ],
  "foil": {

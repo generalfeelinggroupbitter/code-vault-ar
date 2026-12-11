@@ -1030,12 +1030,16 @@
  "why": "set",
  "story": [
   [
-   "Game Boy",
-   "Grimer evolves into Muk at level 38. In Red and Blue, Cinnabar Island's Pokémon Mansion is a good place to meet them."
-  ],
-  [
    "Set",
    "Japanese Fossil holo from 1997. Its card number, #89, is Muk's Pokédex number."
+  ],
+  [
+   "Artist",
+   "Mitsuhiro Arita drew it; in English it is Fossil 13/62. The card says Level 34, even though Grimer doesn't evolve into Muk until level 38 in the games."
+  ],
+  [
+   "Card",
+   "Its Pokémon Power, Toxic Gas, has a Japanese name that later became the Neutralizing Gas Ability, which fits: it switches off other Pokémon Powers."
   ]
  ],
  "pop": [

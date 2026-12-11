@@ -480,16 +480,16 @@
  "why": "set",
  "story": [
   [
-   "Fun fact",
-   "Sandshrew got a snowy Alolan form in Sun and Moon (2016) and became an Ice/Steel type."
-  ],
-  [
-   "Japan",
-   "Sand is Sandshrew in Japan."
-  ],
-  [
    "Set",
    "1996 Japanese Base Set first print, no rarity symbol. #027 is Sandshrew's Pokédex number."
+  ],
+  [
+   "Artist",
+   "Ken Sugimori drew it, English Base Set 62/102. Before the English launch it was also in Trainer Deck A, the prototype League deck with red borders."
+  ],
+  [
+   "Error",
+   "Early English prints garbled its Sand-attack text, reading 'this attack does nothing' where 'that attack does nothing' was meant."
   ]
  ],
  "foil": {

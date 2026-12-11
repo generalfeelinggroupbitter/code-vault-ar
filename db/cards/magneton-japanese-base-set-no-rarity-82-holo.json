@@ -565,12 +565,16 @@
  "why": "set",
  "story": [
   [
-   "Game Boy",
-   "Magneton's base Special stat of 120 made it a surprisingly strong Electric attacker in Red and Blue."
-  ],
-  [
    "Set",
    "The original October 1996 Japanese Base Set printing, with no rarity symbol. These are among the very first Pokémon holos."
+  ],
+  [
+   "Artist",
+   "Keiji Kinebuchi drew this Magneton, which became Rare Holo 9/102 in the English Base Set and returned as 9/130 in Base Set 2."
+  ],
+  [
+   "Print",
+   "The symbol-less run is thought to be the earlier one, since it shipped with mistakes, Venusaur numbered #68 rather than #3 among them, that the rarity-symbol printing corrected."
   ]
  ],
  "foil": {

@@ -688,12 +688,16 @@
  "why": "set",
  "story": [
   [
-   "Game Boy",
-   "Red and Blue's Pokédex says Raticate's whiskers help it balance, and it slows down if they are cut off."
-  ],
-  [
    "Set",
    "From the October 1996 Japanese Base Set first run, with no rarity symbol. Raticate is number 020."
+  ],
+  [
+   "Artist",
+   "Ken Sugimori drew it; in English it is Base Set 40/102. Its Bite attack was a move Raticate couldn't learn until Gold and Silver."
+  ],
+  [
+   "Prototype",
+   "Before Base Set launched, it was part of Trainer Deck A, the red-bordered deck sent out to the prototype Pokémon Leagues."
   ]
  ],
  "foil": {
