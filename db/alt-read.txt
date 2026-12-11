@@ -5309,3 +5309,5 @@ walrein-ex-ex-legend-maker-holo-89 | ONEREAD-DONE | 2026-12-11 | replaced 8 sale
 walrein-ex-ex-power-keepers-holo-99 | ONEREAD-DONE | 2026-12-11 | replaced 10 sales of the last 12 months with 98 from Alt; pop 34 grades
 walrein-ex-hidden-legends-holo-15 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 61 from Alt; pop 28 grades
 wartortle-ex-crystal-guardians-reverse-holo-43 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 60 from Alt; pop 26 grades
+wartortle-japanese-southern-islands-8 | ONEREAD-DONE | 2026-12-11 | replaced 18 sales of the last 12 months with 97 from Alt; pop 30 grades
+water-energy-ex-power-keepers-holo-105 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 25 from Alt; pop 26 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 239153 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 239256 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -12639,13 +12639,31 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2026-03-08 at $140
 
 ## 1999 Pokémon Japanese Southern Islands (Tropical Island) Wartortle #8
-`wartortle-japanese-southern-islands-8` · checked 2026-12-04 · Alt, eBay (3-year), Fanatics
+`wartortle-japanese-southern-islands-8` · checked 2026-12-11 · Alt, eBay (3-year), Fanatics, https://alt.xyz/itm/cc3f51ed-0273-4b92-9c4a-4676392dba9c/sold
 
-- **PSA 10**: 11 sales, newest 2026-11-21 at $660
-- **PSA 9**: 7 sales, newest 2026-11-29 at $103
-- **PSA 4**: 1 sale, newest 2025-12-24 at $24
-- **CGC 9**: 2 sales, newest 2026-11-23 at $56
-- **CGC 5**: 1 sale, newest 2026-11-15 at $55
+- **PSA 10**: 15 sales, newest 2026-11-21 at $660
+- **PSA 9**: 15 sales, newest 2026-12-09 at $89
+- **PSA 8**: 9 sales, newest 2026-11-12 at $106
+- **PSA 7**: 3 sales, newest 2026-11-30 at $100
+- **PSA 6**: 4 sales, newest 2026-10-20 at $75
+- **PSA 5**: 2 sales, newest 2026-11-07 at $41
+- **PSA 4**: 3 sales, newest 2026-08-29 at $35
+- **PSA 2**: 1 sale, newest 2026-04-17 at $25
+- **PSA 1**: 1 sale, newest 2026-04-20 at $90
+- **CGC 10**: 16 sales, newest 2026-12-06 at $120
+- **CGC 9.5**: 3 sales, newest 2026-05-16 at $95
+- **CGC 9**: 9 sales, newest 2026-11-27 at $67
+- **CGC 8.5**: 4 sales, newest 2026-11-01 at $62
+- **CGC 8**: 1 sale, newest 2026-10-02 at $70
+- **BGS 8.5**: 1 sale, newest 2026-04-23 at $35
+- **BGS 8**: 1 sale, newest 2026-09-02 at $44
+- **CGC 4.5**: 2 sales, newest 2026-11-10 at $21
+- **CGC 5**: 3 sales, newest 2026-11-14 at $55
+- **CGC 5.5**: 1 sale, newest 2026-07-16 at $16
+- **CGC 6.5**: 4 sales, newest 2026-10-09 at $27
+- **CGC 7.5**: 1 sale, newest 2026-07-05 at $23
+- **CGC Pristine 10**: 1 sale, newest 2026-02-25 at $299
+- **SGC 9.5**: 1 sale, newest 2026-04-01 at $100
 
 ## 1999 Pokémon Japanese Tropical Mega Battle Promo Tropical Wind
 `tropical-wind-1999-tropical-mega-battle-promo` · checked 2026-12-03 · eBay (3-year)
@@ -44164,10 +44182,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-09-23 at $335
 
 ## 2007 Pokémon EX Power Keepers Water Energy #105 Holo
-`water-energy-ex-power-keepers-holo-105` · checked 2026-12-08 · eBay
+`water-energy-ex-power-keepers-holo-105` · checked 2026-12-11 · eBay, https://alt.xyz/itm/260dbc21-4331-4f33-abe1-20c2ab6e08a2/sold
 
-- **PSA 10**: 1 sale, newest 2025-09-02 at $61
-- **PSA 9**: 1 sale, newest 2026-10-05 at $90
+- **PSA 10**: 4 sales, newest 2026-08-23 at $128
+- **PSA 9**: 6 sales, newest 2026-11-01 at $21
+- **PSA 8**: 9 sales, newest 2026-11-05 at $9
+- **CGC 10**: 2 sales, newest 2026-04-19 at $19
+- **CGC 9**: 1 sale, newest 2026-05-03 at $8
+- **CGC 8**: 2 sales, newest 2026-10-14 at $12
+- **BGS 8.5**: 1 sale, newest 2026-04-09 at $13
+- **CGC Authentic**: 1 sale, newest 2026-11-19 at $5
 
 ## 2007 Pokémon Japanese Dawn Dash 1st Edition Glaceon Lv.X Holo
 `glaceon-lv-x-japanese-dawn-dash-1st-edition-holo` · checked 2026-12-10 · https://alt.xyz/itm/e0eb1f31-7553-4eb3-9d95-8ebe9e160f3e/sold
