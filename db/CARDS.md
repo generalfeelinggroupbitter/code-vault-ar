@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 230270 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 230439 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -12499,11 +12499,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-11-08 at $3,738
 
 ## 1999 Pokémon Japanese Southern Islands (Tropical Island) Tentacruel #73
-`tentacruel-japanese-southern-islands-73` · checked 2026-12-04 · Alt, eBay (3-year), Fanatics
+`tentacruel-japanese-southern-islands-73` · checked 2026-12-11 · Alt, eBay (3-year), Fanatics, https://alt.xyz/itm/fbf07492-3b25-4cc5-bdf3-2d6baa69bebf/sold
 
-- **PSA 10**: 14 sales, newest 2026-12-01 at $401
-- PSA 9: *none found*
-- **CGC 7**: 1 sale, newest 2026-11-15 at $25
+- **PSA 10**: 18 sales, newest 2026-12-01 at $401
+- **PSA 9**: 15 sales, newest 2026-11-09 at $76
+- **PSA 8**: 7 sales, newest 2026-11-22 at $46
+- **PSA 7**: 3 sales, newest 2026-09-12 at $47
+- **PSA 6**: 3 sales, newest 2026-07-05 at $27
+- **PSA 5**: 3 sales, newest 2026-05-18 at $28
+- **CGC 10**: 14 sales, newest 2026-11-10 at $65
+- **CGC 9.5**: 7 sales, newest 2026-10-11 at $50
+- **CGC 9**: 4 sales, newest 2026-11-15 at $43
+- **CGC 8.5**: 4 sales, newest 2026-11-27 at $29
+- **CGC 8**: 1 sale, newest 2026-11-22 at $23
+- **CGC 7**: 2 sales, newest 2026-11-14 at $25
+- **BGS 8.5**: 1 sale, newest 2026-08-20 at $37
+- **CGC 2**: 1 sale, newest 2026-09-04 at $40
+- **CGC 7.5**: 3 sales, newest 2026-12-06 at $24
+- **CGC Authentic**: 2 sales, newest 2026-10-10 at $22
+- **CGC Pristine 10**: 2 sales, newest 2026-10-25 at $206
 
 ## 1999 Pokémon Japanese Southern Islands (Tropical Island) Vileplume #45 Holo
 `vileplume-japanese-southern-islands-45` · checked 2026-12-04 · Alt, eBay (3-year), Fanatics
@@ -22771,13 +22785,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2026-10-21 at $240
 
 ## 2002 Pokémon Aquapolis Holo Tentacruel #H26/165
-`tentacruel-aquapolis-holo-h26` · checked 2026-12-04 · Fanatics, Goldin
+`tentacruel-aquapolis-holo-h26` · checked 2026-12-11 · Fanatics, Goldin, https://alt.xyz/itm/f8379afe-d40a-4263-b343-5021e680f485/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-30 at $5,856
-- **PSA 9**: 2 sales, newest 2026-11-30 at $516
-- **PSA 8**: 3 sales, newest 2026-06-29 at $275
-- **PSA 7**: 1 sale, newest 2023-12-22 at $27
-- **CGC 4.5**: 1 sale, newest 2026-11-23 at $91
+- **PSA 10**: 12 sales, newest 2026-11-29 at $5,856
+- **PSA 9**: 14 sales, newest 2026-11-29 at $590
+- **PSA 8**: 17 sales, newest 2026-11-07 at $455
+- **PSA 7**: 17 sales, newest 2026-12-09 at $199
+- **PSA 6**: 6 sales, newest 2026-11-15 at $172
+- **PSA 5**: 4 sales, newest 2026-08-26 at $135
+- **PSA 4**: 1 sale, newest 2026-08-30 at $145
+- **PSA 2**: 1 sale, newest 2026-10-04 at $110
+- **PSA 1**: 5 sales, newest 2026-10-14 at $115
+- **CGC 10**: 4 sales, newest 2026-12-03 at $902
+- **CGC 9.5**: 2 sales, newest 2026-04-12 at $625
+- **CGC 9**: 5 sales, newest 2026-12-06 at $372
+- **CGC 8.5**: 2 sales, newest 2026-12-04 at $285
+- **BGS 9**: 3 sales, newest 2026-07-21 at $369
+- **BGS 8.5**: 4 sales, newest 2026-11-19 at $231
+- **CGC 4.5**: 1 sale, newest 2026-11-22 at $91
+- **CGC 7.5**: 1 sale, newest 2026-11-10 at $390
+- **CGC Authentic**: 1 sale, newest 2026-08-23 at $138
+- **CGC Pristine 10**: 1 sale, newest 2026-09-18 at $4,800
+- **Factory Sealed**: 1 sale, newest 2026-09-15 at $65
 
 ## 2002 Pokémon Aquapolis Holo Tyranitar #H28/165
 `tyranitar-aquapolis-holo-h28` · checked 2026-12-07 · Fanatics, Goldin
