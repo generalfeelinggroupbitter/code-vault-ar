@@ -54,7 +54,11 @@ jobs:
 
       - name: Pick the newest Xcode
         if: steps.key.outputs.ok == 'true'
-        run: sudo xcode-select -s "$(ls -d /Applications/Xcode_*.app | sort -V | tail -1)" && xcodebuild -version
+        run: |
+          sudo xcode-select -s "$(ls -d /Applications/Xcode_*.app | sort -V | tail -1)" && xcodebuild -version
+          xcodebuild -showsdks | grep -i iphoneos || true
+          # 11 Dec: "Supported platforms for the buildables is empty" = the iOS platform isn't installed for this Xcode
+          if ! xcodebuild -showsdks | grep -qi "iphoneos"; then xcodebuild -downloadPlatform iOS; fi
 
       - name: Make the iPhone project
         if: steps.key.outputs.ok == 'true'
@@ -93,7 +97,8 @@ jobs:
             -authenticationKeyPath "$RUNNER_TEMP/keys/AuthKey_${{ secrets.ASC_KEY_ID }}.p8" \
             -authenticationKeyID "${{ secrets.ASC_KEY_ID }}" \
             -authenticationKeyIssuerID "${{ secrets.ASC_ISSUER_ID }}" \
-            archive | tail -40
+            archive > "$RUNNER_TEMP/archive.log" 2>&1 || { grep -E "error:|ERROR|FAILED|not installed|No profiles|Signing" "$RUNNER_TEMP/archive.log" | head -40; tail -60 "$RUNNER_TEMP/archive.log"; exit 1; }
+          tail -15 "$RUNNER_TEMP/archive.log"
 
       - name: Upload to App Store Connect (TestFlight)
         if: steps.key.outputs.ok == 'true'
@@ -110,5 +115,6 @@ jobs:
             -allowProvisioningUpdates \
             -authenticationKeyPath "$RUNNER_TEMP/keys/AuthKey_${{ secrets.ASC_KEY_ID }}.p8" \
             -authenticationKeyID "${{ secrets.ASC_KEY_ID }}" \
-            -authenticationKeyIssuerID "${{ secrets.ASC_ISSUER_ID }}" | tail -40
+            -authenticationKeyIssuerID "${{ secrets.ASC_ISSUER_ID }}" > "$RUNNER_TEMP/export.log" 2>&1 || { grep -E "error|Error|FAILED" "$RUNNER_TEMP/export.log" | head -40; tail -60 "$RUNNER_TEMP/export.log"; exit 1; }
+          tail -15 "$RUNNER_TEMP/export.log"
           echo "Uploaded build ${{ github.run_number }}. It shows in TestFlight after Apple finishes processing (usually 5–30 minutes)."
