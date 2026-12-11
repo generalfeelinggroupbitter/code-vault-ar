@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 244615 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 244747 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -33631,29 +33631,44 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 2 sales, newest 2026-04-05 at $19
 
 ## 2004 Pokémon EX Team Rocket Returns Gold Star Mudkip #107 Holo
-`mudkip-team-rocket-returns-gold-star-107` · checked 2026-12-07 · eBay (3-year)
+`mudkip-team-rocket-returns-gold-star-107` · checked 2026-12-11 · eBay (3-year), https://alt.xyz/itm/d0f75720-e9da-4bfd-acb2-c9fd8ec8e284/sold
 > ⚠️ PSA 9 sale of $9,600 on 2022-08-10 is far from the usual $1,692 (left out of the price)
 
-- **PSA 10**: 17 sales, newest 2026-11-30 at $436,488
-- **PSA 9**: 100 sales, newest 2026-11-26 at $30,000
-- **PSA 8**: 100 sales, newest 2026-12-02 at $15,050
-- **PSA 7**: 56 sales, newest 2026-12-06 at $9,455
-- **PSA 6**: 36 sales, newest 2026-12-02 at $6,500
-- **PSA 5**: 25 sales, newest 2026-11-29 at $6,250
-- **PSA 4**: 13 sales, newest 2026-11-30 at $4,800
-- **PSA 3**: 1 sale, newest 2024-06-19 at $375
+- **PSA 10**: 17 sales, newest 2026-11-29 at $436,488
+- **PSA 9**: 87 sales, newest 2026-11-26 at $30,000
+- **PSA 8**: 70 sales, newest 2026-12-06 at $15,311
+- **PSA 7**: 42 sales, newest 2026-12-09 at $8,000
+- **PSA 6**: 30 sales, newest 2026-12-02 at $6,500
+- **PSA 5**: 23 sales, newest 2026-11-29 at $6,250
+- **PSA 4**: 14 sales, newest 2026-12-06 at $4,901
+- **PSA 3**: 10 sales, newest 2026-10-11 at $8,000
 - **PSA 2**: 11 sales, newest 2026-12-02 at $4,600
-- **PSA 1**: 14 sales, newest 2026-12-05 at $4,950
+- **PSA 1**: 15 sales, newest 2026-12-05 at $4,950
 - **CGC 10**: 11 sales, newest 2026-11-29 at $19,248
-- **CGC 9.5**: 8 sales, newest 2026-11-12 at $15,697
-- **CGC 9**: 17 sales, newest 2026-11-01 at $10,500
+- **CGC 9.5**: 9 sales, newest 2026-11-12 at $15,697
+- **CGC 9**: 18 sales, newest 2026-11-01 at $10,500
 - **CGC 8.5**: 7 sales, newest 2026-11-19 at $10,075
 - **CGC 8**: 9 sales, newest 2026-11-26 at $10,500
 - **BGS 9.5**: 4 sales, newest 2026-11-19 at $45,000
 - **BGS 9**: 6 sales, newest 2026-11-15 at $10,100
-- **BGS 8.5**: 23 sales, newest 2026-11-08 at $10,200
-- **BGS 8**: 7 sales, newest 2026-11-16 at $6,900
+- **BGS 8.5**: 26 sales, newest 2026-11-08 at $10,200
+- **BGS 8**: 8 sales, newest 2026-11-15 at $6,900
+- **BGS 3**: 1 sale, newest 2026-03-18 at $2,700
+- **BGS 5**: 1 sale, newest 2026-06-28 at $3,961
+- **BGS 6.5**: 2 sales, newest 2026-06-21 at $4,818
+- **BGS 7.5**: 2 sales, newest 2026-10-11 at $13,200
+- **CGC 2.5**: 1 sale, newest 2026-11-18 at $3,150
+- **CGC 3.5**: 1 sale, newest 2026-10-11 at $7,000
+- **CGC 4**: 1 sale, newest 2026-04-26 at $2,640
+- **CGC 5.5**: 4 sales, newest 2026-09-13 at $6,500
+- **CGC 6**: 5 sales, newest 2026-11-22 at $5,280
+- **CGC 7.5**: 2 sales, newest 2026-11-28 at $6,200
+- **PSA 1.5**: 1 sale, newest 2026-11-15 at $2,928
+- **PSA 2.5**: 1 sale, newest 2026-12-03 at $5,041
+- **PSA 7.5**: 1 sale, newest 2026-10-23 at $12,000
 - **PSA 8.5**: 8 sales, newest 2026-11-29 at $18,300
+- **SGC 9.5**: 1 sale, newest 2026-06-13 at $7,500
+- **SGC Authentic**: 1 sale, newest 2026-09-06 at $3,480
 
 ## 2004 Pokémon EX Team Rocket Returns Gold Star Treecko #109 Holo
 `treecko-team-rocket-returns-gold-star-109` · checked 2026-12-07 · eBay (3-year)
@@ -42445,18 +42460,40 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 5.5**: 1 sale, newest 2026-06-24 at $10
 
 ## 2006 Pokémon EX Legend Maker Regice #90 Gold Star Holo
-`regice-ex-legend-maker-gold-star-holo-90` · checked 2026-12-07 · eBay, Fanatics, Heritage
+`regice-ex-legend-maker-gold-star-holo-90` · checked 2026-12-11 · eBay, Fanatics, Heritage, https://alt.xyz/itm/e957e539-6400-470c-aa36-332d6bd9b1d1/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-17 at $65,000
-- **PSA 9**: 3 sales, newest 2026-09-26 at $6,000
-- **PSA 8**: 5 sales, newest 2026-07-07 at $2,800
-- **PSA 7**: 6 sales, newest 2026-10-13 at $4,190
-- **PSA 6**: 2 sales, newest 2025-09-06 at $1,100
-- **PSA 5**: 1 sale, newest 2026-11-07 at $1,800
-- **PSA 4**: 4 sales, newest 2026-09-26 at $1,421
-- **PSA 3**: 9 sales, newest 2026-11-15 at $1,350
-- **PSA 2**: 2 sales, newest 2026-07-03 at $1,050
-- **PSA 1**: 2 sales, newest 2026-05-31 at $910
+- **PSA 10**: 9 sales, newest 2026-12-03 at $46,500
+- **PSA 9**: 15 sales, newest 2026-11-26 at $10,811
+- **PSA 8**: 16 sales, newest 2026-12-06 at $3,150
+- **PSA 7**: 17 sales, newest 2026-11-30 at $2,175
+- **PSA 6**: 17 sales, newest 2026-11-22 at $2,000
+- **PSA 5**: 11 sales, newest 2026-12-01 at $1,345
+- **PSA 4**: 17 sales, newest 2026-12-06 at $1,075
+- **PSA 3**: 11 sales, newest 2026-11-29 at $870
+- **PSA 2**: 11 sales, newest 2026-12-06 at $840
+- **PSA 1**: 12 sales, newest 2026-11-22 at $930
+- **CGC 10**: 8 sales, newest 2026-08-26 at $5,600
+- **CGC 9.5**: 5 sales, newest 2026-09-27 at $3,240
+- **CGC 9**: 4 sales, newest 2026-09-07 at $2,650
+- **CGC 8.5**: 3 sales, newest 2026-09-06 at $2,089
+- **BGS 9.5**: 1 sale, newest 2026-09-13 at $6,100
+- **BGS 9**: 6 sales, newest 2026-11-01 at $3,600
+- **BGS 8.5**: 3 sales, newest 2026-11-08 at $2,855
+- **BGS 8**: 2 sales, newest 2026-09-21 at $2,274
+- **BGS 4**: 1 sale, newest 2026-10-11 at $1,351
+- **BGS 6.5**: 2 sales, newest 2026-08-31 at $1,275
+- **BGS 7**: 2 sales, newest 2026-11-16 at $2,205
+- **BGS 7.5**: 2 sales, newest 2026-11-07 at $2,550
+- **CGC 3.5**: 1 sale, newest 2026-04-14 at $825
+- **CGC 4.5**: 2 sales, newest 2026-11-06 at $1,399
+- **CGC 5.5**: 1 sale, newest 2026-04-14 at $899
+- **CGC 6**: 1 sale, newest 2026-11-06 at $1,899
+- **CGC 6.5**: 1 sale, newest 2026-09-16 at $1,301
+- **CGC Authentic**: 1 sale, newest 2026-07-14 at $2,500
+- **CGC Pristine 10**: 1 sale, newest 2026-09-27 at $38,400
+- **PSA 8.5**: 5 sales, newest 2026-11-29 at $3,872
+- **PSA Authentic**: 2 sales, newest 2026-05-26 at $3,000
+- **TAG 4.5**: 1 sale, newest 2026-10-15 at $1,560
 
 ## 2006 Pokémon EX Legend Maker Regirock #91 Gold Star Holo
 `regirock-ex-legend-maker-gold-star-holo-91` · checked 2026-12-07 · eBay, Fanatics, Heritage, Goldin
