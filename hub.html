@@ -2178,6 +2178,8 @@ function renderPlans(main) {
   const cur = CVPlans.plan(), own = false;
   const till = CVPlans.until();
   main.append(el("div", "hint", cur.id === "creator" ? "You're a Creator: everything is unlimited" + (till ? " until " + till.toLocaleDateString(undefined, { day: "numeric", month: "short", year: "numeric" }) : "") + "." : "You're on the " + cur.name + " plan" + (till && cur.id !== "free" ? " until " + till.toLocaleDateString(undefined, { day: "numeric", month: "short", year: "numeric" }) : "")));   // owner, 9 Dec 17:56: just say which plan
+  { let pc = {}; try { pc = JSON.parse(localStorage.getItem("cv.planCheck") || "{}"); } catch (e) {} const me2 = myProfile();   // 12 Dec (owner: "I can't see Creator"): which account the server checked, and its answer
+    main.append(el("div", "hint planchk", "Signed in as " + (me2.code ? "@" + me2.code : "?") + (me2.email ? " · " + me2.email : "") + " · account " + String(pc.uid || "?").slice(0, 8) + " · server plan: " + (pc.plan || "not checked yet"))); }
   const box = el("div", "plans");
   [...CVPlans.PLANS].filter((p) => !p.hidden || p.id === cur.id).sort((a, b) => b.price - a.price).forEach((p) => {   // the best-value plan sits on top
     const c = el("div", "plan p-" + p.id + (p.tag ? " best" : "") + (p.id === cur.id ? " cur" : "")); c.dataset.plan = p.id;
