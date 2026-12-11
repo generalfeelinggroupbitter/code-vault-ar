@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 253808 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 254041 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -48451,11 +48451,34 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-30 at $810
 
 ## 2014 Pokémon Japanese XY Promo Center Mega Tokyo's Pikachu #98
-`mega-tokyo-pikachu-xy-promo-center-98` · checked 2026-12-07 · -
+`mega-tokyo-pikachu-xy-promo-center-98` · checked 2026-12-11 · https://alt.xyz/itm/5cbf0995-dcd7-44ca-b675-b510479b82ca/sold
 
-- **PSA 10**: 1 sale, newest 2022-11-10 at $456
-- **BGS 10 Black Label**: 1 sale, newest 2026-11-30 at $9,300
-- **CGC 2.5**: 1 sale, newest 2026-11-30 at $168
+- **PSA 10**: 16 sales, newest 2026-12-10 at $2,250
+- **PSA 9**: 16 sales, newest 2026-12-09 at $930
+- **PSA 8**: 14 sales, newest 2026-12-08 at $598
+- **PSA 7**: 15 sales, newest 2026-11-30 at $700
+- **PSA 6**: 15 sales, newest 2026-12-08 at $435
+- **PSA 5**: 15 sales, newest 2026-12-06 at $574
+- **PSA 4**: 16 sales, newest 2026-12-06 at $396
+- **PSA 3**: 15 sales, newest 2026-12-08 at $382
+- **PSA 2**: 11 sales, newest 2026-11-26 at $250
+- **PSA 1**: 12 sales, newest 2026-12-04 at $445
+- **CGC 10**: 9 sales, newest 2026-11-01 at $1,716
+- **CGC 9**: 11 sales, newest 2026-11-11 at $700
+- **CGC 8.5**: 2 sales, newest 2026-06-24 at $700
+- **CGC 8**: 8 sales, newest 2026-11-15 at $400
+- **CGC 7**: 5 sales, newest 2026-10-20 at $438
+- **BGS 9**: 3 sales, newest 2026-06-29 at $900
+- **BGS Black Label 10**: 4 sales, newest 2026-09-20 at $23,400
+- **CGC 2.5**: 1 sale, newest 2026-11-29 at $168
+- **CGC 5**: 4 sales, newest 2026-11-26 at $350
+- **CGC 5.5**: 2 sales, newest 2026-11-15 at $305
+- **CGC 6**: 3 sales, newest 2026-11-03 at $415
+- **CGC 6.5**: 1 sale, newest 2026-04-17 at $450
+- **CGC 7.5**: 4 sales, newest 2026-11-14 at $680
+- **CGC Authentic**: 2 sales, newest 2026-06-28 at $468
+- **CGC Pristine 10**: 3 sales, newest 2026-08-02 at $2,625
+- **PSA 8.5**: 3 sales, newest 2026-10-27 at $1,070
 
 ## 2014 Pokémon XY Phantom Forces Gengar EX #34/119
 `gengar-ex-phantom-forces-34` · checked 2026-12-11 · Alt, eBay (3-year), Goldin, Heritage, Fanatics, https://alt.xyz/itm/5356dac6-db99-4ebf-b50f-7a7f011f25c5/sold
@@ -48518,9 +48541,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 2 sales, newest 2026-04-27 at $1,453
 
 ## 2016 Pokémon Japanese XY Promo Center Mega Battle Creature Challenge Tokyo's Pikachu #204
-`mega-battle-creature-challenge-tokyo-pikachu-promo-center-204` · checked 2026-12-07 · -
+`mega-battle-creature-challenge-tokyo-pikachu-promo-center-204` · checked 2026-12-11 · https://alt.xyz/itm/808f2a7b-857c-4efc-8c4c-81484f9961a5/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-30 at $11,400
+- **PSA 10**: 16 sales, newest 2026-11-29 at $11,400
+- **PSA 9**: 3 sales, newest 2026-09-17 at $5,151
+- **PSA 8**: 2 sales, newest 2026-12-02 at $6,088
+- **PSA 7**: 2 sales, newest 2026-08-23 at $5,600
+- **PSA 6**: 2 sales, newest 2026-11-15 at $4,871
+- **CGC 8.5**: 1 sale, newest 2026-12-06 at $4,200
+- **BGS Authentic**: 1 sale, newest 2026-06-20 at $3,850
 
 ## 2016 Pokémon Japanese XY Promo Center Skytree Cracked Ice Holo Rayquaza #232
 `skytree-cracked-ice-rayquaza-promo-center-232` · checked 2026-12-07 · -

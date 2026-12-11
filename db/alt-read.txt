@@ -5585,3 +5585,5 @@ lucario-lv-x-japanese-black-star-promo-4 | MACHINE-FAIL | 2026-12-11 | no exact 
 lugia-v-sp-324-get-challenge-jp | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: 2022 Pokemon Promo Lugia Get Challenge Japanese Lugia V #324/S-P
 mareep-japanese-hgss-campaign-promo-holo-8 | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: 2009 Pokemon Legend Promos Heartgold and Soulsilver Collection Mareep #008LP
 marill-japanese-base-expansion-pack-1st-edition-13 | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: 2001 Pokemon Expedition Japanese 1st Edition Marill #13
+mega-battle-creature-challenge-tokyo-pikachu-promo-center-204 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 27 from Alt; pop 26 grades
+mega-tokyo-pikachu-xy-promo-center-98 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 209 from Alt; pop 42 grades
