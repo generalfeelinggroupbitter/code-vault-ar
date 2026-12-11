@@ -5511,3 +5511,15 @@ espeon-v-evolving-skies-alt-art-180 | ONEREAD-DONE | 2026-12-11 | replaced 28 sa
 espeon-vmax-fusion-strike-alt-art-270 | ONEREAD-DONE | 2026-12-11 | replaced 47 sales of the last 12 months with 154 from Alt; pop 40 grades
 ethans-ho-oh-ex-destined-rivals-special-illustration-rare-230 | ONEREAD-DONE | 2026-12-11 | replaced 47 sales of the last 12 months with 179 from Alt; pop 31 grades
 exeggutor-master-ball-reverse-japanese-151-103 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 31 from Alt; pop 17 grades
+blastoise-japanese-base-expansion-pack-1st-edition-76 | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: nothing
+butterfree-japanese-base-expansion-pack-1st-edition-holo-98 | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: 2001 Pokemon Expedition Japanese Holo 1st Edition Butterfree #98 / 2001 Pokemon-E Base Expansion Pack 1st Edition Japanese Butterfree Holo R #98
+charizard-e-card-promo-014-p-jp | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: nothing
+cinccino-master-ball-japanese-black-bolt-78 | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: nothing
+dark-charizard-dark-gyarados-team-rocket-test-print-holo | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: nothing
+dark-persian-wizards-black-star-promo-17-holo-60-hp | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: nothing
+dark-persian-wizards-black-star-promo-17-holo-no-hp-error | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: 2000 Pokemon Black Star Promo Nintendo Power Magazine Holo Dark Persian #17
+darkrai-fan-club-promo-007 | MACHINE-FAIL | 2026-12-11 | no sales on https://alt.xyz/itm/bcdc4c24-e97e-4a71-a097-39bef4ae37e6/sold
+ditto-crown-zenith-gg22 | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: nothing
+ducklett-master-ball-japanese-white-flare-22 | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: nothing
+electabuzz-japanese-legend-promo-holo-69 | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: 2009 Pokemon Legend Promos Electabuzz #069LP
+espeon-vmax-japanese-eevee-heroes-set-promo-189-s-p | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: 2021 Pokemon Sword and Shield Japanese Heroes Eeveelution Set Espeon Vmax #189
