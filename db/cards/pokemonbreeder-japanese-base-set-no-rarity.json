@@ -296,12 +296,16 @@
  "why": "set",
  "story": [
   [
-   "Game Boy",
-   "Breeding arrived in Gold and Silver, where you leave two Pokémon at the Day-Care and come back to find an egg."
-  ],
-  [
    "Card",
    "The Trainer lets you evolve a Basic Pokémon straight into a Stage 2, skipping the middle step. A very impatient way to raise a Pokémon."
+  ],
+  [
+   "Name",
+   "The Japanese card is titled ポケモン育て屋さん, the Pokémon Day-Care Man; English renamed him Pokémon Breeder. His skip-a-stage trick came back years later as Rare Candy in EX Sandstorm."
+  ],
+  [
+   "Print",
+   "Like every card in Japan's 1996 Expansion Pack, it also exists with a rarity symbol; this symbol-less copy is from the run believed to be first."
   ]
  ],
  "foil": {

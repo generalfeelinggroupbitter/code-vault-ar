@@ -581,12 +581,16 @@
  "why": "set",
  "story": [
   [
-   "Fun fact",
-   "Bulbasaur's bulb is a seed planted when it's born, and it grows along with the Pokémon until it blooms into Venusaur's flower."
-  ],
-  [
    "Set",
    "The first Japanese print run of 1996, with the Japanese 'Pocket Monsters' logo on the back. Early copies like this have no rarity symbol on the front."
+  ],
+  [
+   "Artist",
+   "Mitsuhiro Arita drew the original; English Base Set made it 15/102, home of the Energy Trans Power and a 60-damage Solarbeam."
+  ],
+  [
+   "Promo",
+   "A Ken Sugimori Venusaur came from the 1998 Trade Please mail-in: send two cards and a flyer, pick course C, and get that version with the Pikachu Records logo."
   ]
  ],
  "foil": {

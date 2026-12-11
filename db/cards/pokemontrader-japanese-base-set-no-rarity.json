@@ -155,12 +155,16 @@
  "why": "set",
  "story": [
   [
-   "Game Boy",
-   "Trading is the heart of Red and Blue: some Pokémon, like Machamp and Alakazam, only evolve by trade. One Route 2 gate NPC even swaps your Abra for a Mr. Mime."
-  ],
-  [
    "Set",
    "Pokémon Trader from the 1996 first print of the Japanese Base Set, with no rarity symbol. The card trades a Pokémon in your hand for one in your deck."
+  ],
+  [
+   "Artist",
+   "Ken Sugimori drew it. In English it became Base Set 77/102, a Rare, and both cards have to be shown to your opponent before you shuffle."
+  ],
+  [
+   "Print",
+   "The symbol-free run is believed to be the first, because it carried errors that later prints fixed, such as Venusaur numbered #68 instead of #3."
   ]
  ],
  "foil": {

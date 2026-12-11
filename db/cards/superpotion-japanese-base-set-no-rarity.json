@@ -356,12 +356,16 @@
  "why": "set",
  "story": [
   [
-   "Game Boy",
-   "In Red and Blue, Super Potion restores 50 HP, more than a basic Potion's 20. It's the sweet spot of early-game healing."
-  ],
-  [
    "Card",
    "The Super Potion card asks you to discard an Energy from a Pokémon to remove four damage counters from it. A tough trade."
+  ],
+  [
+   "Artist",
+   "Keiji Kinebuchi drew this Uncommon Trainer, reprinted in Base Set 2 and Japan's Kuchiba City Gym deck."
+  ],
+  [
+   "Quirk",
+   "The Japanese card writes its name fully in hiragana, いいきずぐすり, while the games put part of it in katakana."
   ]
  ],
  "foil": {

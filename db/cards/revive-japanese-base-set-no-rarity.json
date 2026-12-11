@@ -299,16 +299,16 @@
  "why": "set",
  "story": [
   [
-   "Game Boy",
-   "The Revive card mirrors the Revive item in Red and Blue, bringing a fainted Pokémon back with half its HP."
-  ],
-  [
    "Set",
    "This Japanese Base Set card has no rarity symbol, marking an original 1996 print."
   ],
   [
    "Print",
    "Every card in the first Japanese set exists with and without a rarity symbol. The symbol-free ones are believed to be the earlier run, since it contained errors that were later fixed."
+  ],
+  [
+   "Release",
+   "The set launched on 20 October 1996 as Pocket Monsters Card Series Volume 1, sold as a Starter Pack deck plus Expansion Pack boosters."
   ]
  ],
  "foil": {

@@ -725,12 +725,16 @@
  "why": "set",
  "story": [
   [
-   "Game Boy",
-   "In Viridian Forest, Bug Catchers love Weedle and Kakuna, so your first big trainer fights are against a pile of them."
-  ],
-  [
    "Card",
    "Weedle's card has a single attack, Poison Sting, which poisons on a coin flip. That tiny stinger is a real threat."
+  ],
+  [
+   "Artist",
+   "Mitsuhiro Arita drew this 40 HP Common. In English it became Base Set 69/102."
+  ],
+  [
+   "Reprints",
+   "The art came back as a retro card in English Evolutions (5/108) and in Japan's 20th Anniversary Expansion Pack reprint."
   ]
  ],
  "foil": {

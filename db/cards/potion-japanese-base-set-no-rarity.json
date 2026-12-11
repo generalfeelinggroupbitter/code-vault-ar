@@ -232,12 +232,16 @@
  "why": "set",
  "story": [
   [
-   "Game Boy",
-   "In Red and Blue, a Potion restores 20 HP and costs 300 yen in the shops."
-  ],
-  [
    "Card",
    "A Trainer from the first Japanese Base Set. In the card game, it heals 20 damage from one of your Pokémon. In Japan it is Kizugusuri."
+  ],
+  [
+   "Artist",
+   "Keiji Kinebuchi drew the original. Its first wording removes up to 2 damage counters; Black & White-era prints later upped it to 30 damage."
+  ],
+  [
+   "Legacy",
+   "Potion has been reprinted in almost every era since, and was reclassified from Trainer to Item during the Black & White Series."
   ]
  ],
  "foil": {

@@ -277,12 +277,16 @@
  "why": "set",
  "story": [
   [
-   "Game Boy",
-   "In Red and Blue, throw a Poké Ball at another trainer's Pokémon and the game scolds you: 'The trainer blocked the BALL! Don't be a thief!'"
-  ],
-  [
    "Card",
    "The Poké Ball Trainer card asks for a coin flip. Heads, and you can search your deck for a Basic Pokémon or an Evolution card."
+  ],
+  [
+   "Set",
+   "Poké Ball is the last card in Jungle, 64/64, a Common in both languages. In Japan it also went into the Hanada City Gym and Kuchiba City Gym theme decks."
+  ],
+  [
+   "Legacy",
+   "It became one of the most reprinted Trainers, returning in Base Set 2, EX Ruby & Sapphire, Diamond & Pearl and many later sets."
   ]
  ],
  "pop": [

@@ -392,12 +392,16 @@
  "why": "set",
  "story": [
   [
-   "Game Boy",
-   "In Red and Blue every Pokémon Center heals your team in seconds, and its PC lets you reach Pokémon stored in Bill's system."
-  ],
-  [
    "Set",
    "A Trainer that removes all damage from your Pokémon, but discards the Energy attached to them. This is the 1996 Japanese Base Set print without a rarity symbol."
+  ],
+  [
+   "Artist",
+   "Keiji Kinebuchi drew this Uncommon. His art was reused in Base Set 2 and Japan's Nivi City Gym and Yamabuki City Gym decks."
+  ],
+  [
+   "Quirk",
+   "Its English Base Set counterpart is one of the few English cards to say 'Pocket Monsters' instead of Pokémon."
   ]
  ],
  "foil": {

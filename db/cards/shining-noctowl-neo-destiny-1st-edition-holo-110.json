@@ -659,12 +659,16 @@
  ],
  "story": [
   [
-   "Game Boy",
-   "Hoothoot has an internal clock and hoots at the same time every day. Noctowl, its evolution, sees well in dim light and can turn its head far around."
-  ],
-  [
    "Set",
    "Shining cards echo the shiny Pokémon of Gold and Silver. This 1st Edition #110/105 is a secret rare, numbered beyond the set's 105."
+  ],
+  [
+   "Card",
+   "A 60 HP Colorless Basic, so unlike a normal Noctowl it needs no Hoothoot. Its Japanese name is Shining Yorunozuku."
+  ],
+  [
+   "Edition",
+   "Neo Destiny was the last English set printed with a 1st Edition symbol, which makes stamped copies like this the end of that line."
   ]
  ],
  "foil": {

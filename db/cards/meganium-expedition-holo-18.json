@@ -680,12 +680,16 @@
  ],
  "story": [
   [
-   "Game Boy",
-   "Meganium's Pokedex entries say the aroma from its petals calms emotions. It is the final form of the Gold and Silver Grass starter, Chikorita."
-  ],
-  [
    "Set",
    "Expedition, from 2002, was the first e-Card set in English, built around the e-Reader. This is the holo, with a dot code strip along the bottom of the card."
+  ],
+  [
+   "Artist",
+   "Hajime Kusajima supplied the art. Japan first had it as Base Expansion Pack 102/128, and Expedition also has a non-holo Meganium at 54/165."
+  ],
+  [
+   "Card",
+   "Soothing Aroma heals one damage counter from each of your damaged Pokémon on a heads, and the holo's e-Reader ID is B-66."
   ]
  ],
  "foil": {

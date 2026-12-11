@@ -792,12 +792,16 @@
  "why": "set",
  "story": [
   [
-   "Game Boy",
-   "In Gold and Silver, Youngster Joey phones you to brag that his Rattata is in the top percentage of all Rattata. He just can't stop talking about it."
-  ],
-  [
    "Card",
    "Rattata's Japanese Base Set card has just one attack, Bite, which makes it about as direct as a Pokémon can be."
+  ],
+  [
+   "Artist",
+   "Mitsuhiro Arita drew this Rattata. A red-bordered copy was in the prototype Trainer Deck A sent to early Pokémon Leagues before English Base Set was out."
+  ],
+  [
+   "Print",
+   "No rarity mark sits in the corner, which places it in the symbol-less Japanese run, thought to be the first because its errors were fixed later."
   ]
  ],
  "foil": {

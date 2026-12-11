@@ -194,12 +194,16 @@
  "why": "set",
  "story": [
   [
-   "Game Boy",
-   "In Red and Blue, the Poké Flute from Mr. Fuji in Lavender Town wakes the sleeping Snorlax blocking Routes 12 and 16."
-  ],
-  [
    "Card",
    "A Trainer card from the first Japanese Base Set. It lets you pull a Basic Pokémon from the opponent's discard pile onto their Bench."
+  ],
+  [
+   "Artist",
+   "Keiji Kinebuchi drew this Uncommon, which became Base Set 86/102 in English. Its English name translates the Japanese one literally."
+  ],
+  [
+   "Legacy",
+   "Later Trainers copied its effect exactly: Target Whistle in Phantom Forces and Echoing Horn in Chilling Reign."
   ]
  ],
  "foil": {

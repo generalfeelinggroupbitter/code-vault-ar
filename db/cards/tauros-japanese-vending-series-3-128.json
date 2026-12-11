@@ -578,12 +578,16 @@
  "why": "set",
  "story": [
   [
-   "Game Boy",
-   "Tauros has three tails, and its Pokedex entries say it whips itself with them to get fired up for a charge."
-  ],
-  [
    "Set",
    "From Vending Series 3, sold from vending machines in 1998. Like early Japanese cards, it uses Tauros's Pokedex number, 128."
+  ],
+  [
+   "Artist",
+   "Yukiko Baba drew this 70 HP Common. Kicking and Stamping does 20 plus 10 on heads, and on tails forces the opponent to switch."
+  ],
+  [
+   "Collector note",
+   "Tauros from this sheet set never got an official English printing; outside Japan it only turned up in the Game Boy Color sequel TCG GB2."
   ]
  ],
  "pop": [

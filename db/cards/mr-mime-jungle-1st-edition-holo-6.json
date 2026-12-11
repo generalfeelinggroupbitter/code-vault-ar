@@ -1463,12 +1463,16 @@
  ],
  "story": [
   [
-   "Game Boy",
-   "In Red and Blue you cannot catch Mr. Mime in the wild. A man at the Route 2 gate swaps one for your Abra."
-  ],
-  [
    "Set",
    "The 1st Edition stamp marks the first 1999 print run of Jungle. Mr. Mime is holo #6/64."
+  ],
+  [
+   "Artist",
+   "Ken Sugimori drew this 40 HP Mr. Mime. Its Pokémon Power, Invisible Wall, blocks any attack doing 30 or more damage to it, even your own."
+  ],
+  [
+   "Print quirk",
+   "Early Unlimited holo prints left off the Jungle set symbol, an error fixed later in the run; 1st Edition copies like this one were not affected."
   ]
  ],
  "foil": {

@@ -1122,12 +1122,16 @@
  "why": "set",
  "story": [
   [
-   "Pokédex",
-   "The Pokédex says the direction of the spiral on Poliwag's belly differs from place to place, and that it swims better than it walks."
-  ],
-  [
    "Set",
    "From the 1996 first print of the Japanese Base Set, with no rarity symbol. The number #060 is Poliwag's Pokédex number."
+  ],
+  [
+   "Artist",
+   "Ken Sugimori drew this 40 HP Common, which became Base Set 59/102 in English. Water Gun adds 10 damage per spare Water Energy."
+  ],
+  [
+   "Rare twin",
+   "A Japanese Best Photo Contest version swaps the art for a reader's photo and the set symbol for a camera. It was a prize from a 1999 CoroCoro Pokémon Snap contest."
   ]
  ],
  "foil": {

@@ -2383,12 +2383,16 @@
  ],
  "story": [
   [
-   "Game Boy",
-   "Poliwrath can't be caught in the wild in Red and Blue. You have to raise a Poliwag all the way, using a Water Stone."
-  ],
-  [
    "Set",
    "The Unlimited Base Set printing has the drop shadow and no 1st Edition stamp. This is the most widely printed version."
+  ],
+  [
+   "Card",
+   "Its big attack does 30 plus 10 for each spare Energy beyond its cost, counting up to two, and discards an Energy from the Defending Pokémon."
+  ],
+  [
+   "Reprint",
+   "Base Set 2 reprinted it with the bonus reworded as 'You can't add more than 20 damage in this way.'"
   ]
  ],
  "foil": {
