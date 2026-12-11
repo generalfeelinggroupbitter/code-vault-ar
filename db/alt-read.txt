@@ -6098,3 +6098,5 @@ dark-electrode-japanese-rocket-101 | ONEREAD-DONE | 2026-12-12 | replaced 1 sale
 dark-gengar-japanese-neo-destiny-holo-94 | ONEREAD-DONE | 2026-12-12 | replaced 69 sales of the last 12 months with 139 from Alt; pop 28 grades
 dark-hypno-japanese-rocket-97-holo | ONEREAD-DONE | 2026-12-12 | replaced 13 sales of the last 12 months with 188 from Alt; pop 40 grades
 dark-muk-japanese-rocket-89 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 75 from Alt; pop 28 grades
+dark-raticate-japanese-rocket-20 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 55 from Alt; pop 25 grades
+dark-scizor-neo-destiny-unlimited-holo-9 | ONEREAD-DONE | 2026-12-12 | replaced 4 sales of the last 12 months with 121 from Alt; pop 42 grades

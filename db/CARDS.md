@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 266098 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 266269 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -5975,9 +5975,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-11-06 at $348
 
 ## 1997 Pokémon Japanese Rocket Gang Dark Raticate #20
-`dark-raticate-japanese-rocket-20` · checked 2026-12-04 · Fanatics Collect
+`dark-raticate-japanese-rocket-20` · checked 2026-12-12 · Fanatics Collect, https://alt.xyz/itm/4fb77c24-4719-47d4-b75e-a9dfb5833aa8/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-12 at $150
+- **PSA 10**: 14 sales, newest 2026-11-04 at $220
+- **PSA 9**: 10 sales, newest 2026-10-16 at $26
+- **PSA 8**: 2 sales, newest 2026-10-26 at $20
+- **CGC 10**: 13 sales, newest 2026-11-08 at $25
+- **CGC 9.5**: 3 sales, newest 2026-09-25 at $22
+- **CGC 9**: 4 sales, newest 2026-10-03 at $22
+- **CGC 8.5**: 1 sale, newest 2026-08-02 at $8
+- **CGC 8**: 2 sales, newest 2026-10-14 at $19
+- **CGC 7**: 1 sale, newest 2026-08-02 at $11
+- **CGC 5.5**: 1 sale, newest 2026-10-04 at $8
+- **CGC 6.5**: 1 sale, newest 2026-01-11 at $6
+- **CGC 7.5**: 1 sale, newest 2026-06-14 at $10
+- **CGC Pristine 10**: 2 sales, newest 2026-05-10 at $132
 
 ## 1997 Pokémon Japanese Rocket Gang Dark Slowbro #80 Holo
 `dark-slowbro-japanese-rocket-80-holo` · checked 2026-12-10 · eBay (3-year), Goldin, Heritage, Fanatics Collect, Alt, https://alt.xyz/itm/b403106a-e9cd-482e-b324-cf6ed70fb449/sold
@@ -29604,13 +29616,33 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-07-08 at $170
 
 ## 2002 Pokémon Neo Destiny Unlimited Dark Scizor #9/105 Holo
-`dark-scizor-neo-destiny-unlimited-holo-9` · checked 2026-12-04 · Fanatics, Goldin
+`dark-scizor-neo-destiny-unlimited-holo-9` · checked 2026-12-12 · Fanatics, Goldin, https://alt.xyz/itm/0657a6ab-e0bb-461f-b4ca-3e8e60980bef/sold
 
-- **PSA 10**: 1 sale, newest 2026-07-27 at $4,270
-- **PSA 8**: 2 sales, newest 2026-01-26 at $137
-- **PSA 6**: 1 sale, newest 2023-02-03 at $16
-- **PSA 1**: 1 sale, newest 2026-11-20 at $50
-- **CGC 2.5**: 1 sale, newest 2026-11-23 at $23
+- **PSA 10**: 6 sales, newest 2026-11-01 at $9,000
+- **PSA 9**: 16 sales, newest 2026-11-24 at $510
+- **PSA 8**: 15 sales, newest 2026-11-25 at $313
+- **PSA 7**: 15 sales, newest 2026-10-29 at $255
+- **PSA 6**: 15 sales, newest 2026-12-02 at $205
+- **PSA 5**: 6 sales, newest 2026-11-11 at $121
+- **PSA 4**: 6 sales, newest 2026-11-20 at $110
+- **PSA 2**: 2 sales, newest 2026-11-01 at $82
+- **PSA 1**: 3 sales, newest 2026-11-19 at $50
+- **CGC 10**: 4 sales, newest 2026-09-20 at $1,000
+- **CGC 9**: 5 sales, newest 2026-10-09 at $325
+- **CGC 8.5**: 6 sales, newest 2026-11-07 at $379
+- **CGC 8**: 7 sales, newest 2026-11-21 at $133
+- **CGC 7**: 1 sale, newest 2026-12-09 at $108
+- **BGS 9**: 1 sale, newest 2026-08-20 at $266
+- **BGS 8.5**: 2 sales, newest 2026-07-05 at $270
+- **CGC 2.5**: 1 sale, newest 2026-11-22 at $23
+- **CGC 3**: 1 sale, newest 2026-07-02 at $71
+- **CGC 3.5**: 1 sale, newest 2026-08-23 at $26
+- **CGC 4.5**: 2 sales, newest 2026-10-17 at $125
+- **CGC 5.5**: 1 sale, newest 2026-08-16 at $115
+- **CGC 6**: 1 sale, newest 2026-12-06 at $140
+- **CGC 7.5**: 3 sales, newest 2026-10-14 at $150
+- **PSA 1.5**: 2 sales, newest 2026-05-24 at $71
+- **PSA 8.5**: 1 sale, newest 2026-09-21 at $400
 
 ## 2002 Pokémon Neo Destiny Unlimited Dark Typhlosion #10/105 Holo
 `dark-typhlosion-neo-destiny-unlimited-holo-10` · checked 2026-12-10 · Fanatics, Goldin, https://alt.xyz/itm/b7663c64-f366-4ea5-8e27-1a52e7381f2a/sold
