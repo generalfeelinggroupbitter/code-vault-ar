@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 255269 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 255390 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -40398,32 +40398,31 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG 1**: 1 sale, newest 2026-10-29 at $3,960
 
 ## 2006 Pokémon EX Dragon Frontiers Milotic δ #5 Reverse Foil
-`milotic-dragon-frontiers-reverse-foil-5` · checked 2026-12-03 · Alt, eBay (3-year), Goldin, Fanatics Collect
+`milotic-dragon-frontiers-reverse-foil-5` · checked 2026-12-11 · Alt, eBay (3-year), Goldin, Fanatics Collect, https://alt.xyz/itm/897f99b4-52f5-43af-8a4a-37c0f6c9c7f9/sold
 > ⚠️ CGC 9 sale of $687 on 2026-10-15 is far from the usual $140 (left out of the price)
 
-- **PSA 10**: 8 sales, newest 2026-11-29 at $16,470
-- **PSA 9**: 12 sales, newest 2026-11-30 at $1,625
-- **PSA 8**: 12 sales, newest 2026-11-29 at $375
-- **PSA 7**: 12 sales, newest 2026-10-21 at $325
+- **PSA 10**: 7 sales, newest 2026-11-29 at $16,470
+- **PSA 9**: 13 sales, newest 2026-11-30 at $1,625
+- **PSA 8**: 16 sales, newest 2026-11-29 at $375
+- **PSA 7**: 12 sales, newest 2026-10-21 at $360
 - **PSA 6**: 8 sales, newest 2026-12-02 at $110
 - **PSA 5**: 3 sales, newest 2026-09-11 at $60
 - **PSA 4**: 3 sales, newest 2026-10-02 at $75
 - **PSA 3**: 1 sale, newest 2026-08-23 at $32
 - PSA 2: *none found*
-- **PSA 1**: 3 sales, newest 2026-10-26 at $101
-- **CGC 10**: 6 sales, newest 2026-10-07 at $1,877
+- **PSA 1**: 4 sales, newest 2026-10-25 at $101
+- **CGC 10**: 8 sales, newest 2026-10-07 at $1,877
 - **CGC 9.5**: 1 sale, newest 2024-08-20 at $110
-- **CGC 9**: 11 sales, newest 2026-09-30 at $499
-- **CGC 8.5**: 7 sales, newest 2026-10-11 at $250
+- **CGC 9**: 11 sales, newest 2026-10-15 at $687
+- **CGC 8.5**: 5 sales, newest 2026-07-08 at $68
 - **CGC 8**: 2 sales, newest 2026-10-05 at $285
 - **CGC 7**: 1 sale, newest 2026-07-01 at $133
-- **BGS 9**: 1 sale, newest 2026-09-23 at $400
+- **BGS 9**: 4 sales, newest 2026-09-23 at $400
 - **BGS 8.5**: 2 sales, newest 2024-11-25 at $37
-- **Raw**: 15 sales, newest 2026-11-30 at $63
 - **BGS 4**: 1 sale, newest 2025-01-30 at $33
 - **CGC 5.5**: 1 sale, newest 2026-05-12 at $51
 - **CGC 7.5**: 2 sales, newest 2026-11-14 at $152
-- **CGC Authentic**: 2 sales, newest 2026-09-28 at $115
+- **CGC Authentic**: 2 sales, newest 2026-09-27 at $115
 - **CGC Pristine 10**: 2 sales, newest 2026-09-02 at $3,900
 - **PSA 8.5**: 1 sale, newest 2026-12-01 at $500
 - **TAG 10**: 1 sale, newest 2026-11-19 at $4,920
@@ -50405,14 +50404,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 13 sales, newest 2026-11-17 at $438
 
 ## 2022 Pokémon Brilliant Stars Trainer Gallery Mimikyu V #TG16
-`mimikyu-v-brilliant-stars-tg16` · checked 2026-12-06 · Fanatics Collect, Alt, Goldin, Heritage, eBay
+`mimikyu-v-brilliant-stars-tg16` · checked 2026-12-11 · Fanatics Collect, Alt, Goldin, Heritage, eBay, https://alt.xyz/itm/1faac90e-e620-4427-98d7-22d73a5053b7/sold
 
-- **PSA 10**: 35 sales, newest 2026-12-05 at $410
-- **PSA 9**: 1 sale, newest 2026-11-02 at $111
-- **CGC 10**: 1 sale, newest 2026-10-21 at $160
-- **CGC 9**: 1 sale, newest 2026-10-26 at $75
-- **CGC 8**: 1 sale, newest 2026-11-08 at $69
-- **CGC Pristine 10**: 1 sale, newest 2026-10-30 at $350
+- **PSA 10**: 48 sales, newest 2026-12-10 at $425
+- **PSA 9**: 16 sales, newest 2026-12-09 at $106
+- **PSA 8**: 16 sales, newest 2026-12-06 at $71
+- **PSA 7**: 6 sales, newest 2026-08-19 at $60
+- **PSA 6**: 3 sales, newest 2026-09-29 at $57
+- **PSA 5**: 2 sales, newest 2026-05-28 at $51
+- **CGC 10**: 15 sales, newest 2026-12-09 at $150
+- **CGC 9.5**: 7 sales, newest 2026-10-26 at $100
+- **CGC 9**: 16 sales, newest 2026-11-27 at $82
+- **CGC 8.5**: 5 sales, newest 2026-11-28 at $67
+- **CGC 8**: 5 sales, newest 2026-11-08 at $50
+- **BGS 10**: 2 sales, newest 2026-06-28 at $950
+- **BGS 9.5**: 6 sales, newest 2026-10-23 at $200
+- **BGS 9**: 1 sale, newest 2026-01-22 at $60
+- **CGC 7.5**: 1 sale, newest 2026-09-13 at $65
+- **CGC Authentic**: 2 sales, newest 2026-03-15 at $35
+- **CGC Pristine 10**: 14 sales, newest 2026-11-01 at $360
+- **SGC 10**: 3 sales, newest 2026-11-19 at $132
 
 ## 2022 Pokémon Brilliant Stars Trainer Gallery Mimikyu VMAX #TG17
 `mimikyu-vmax-brilliant-stars-tg17` · checked 2026-12-06 · Fanatics Collect, Goldin, Heritage, eBay
