@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 240992 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 241095 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -949,9 +949,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-06-29 at $552
 
 ## 1996 Pokémon Japanese Bandai Carddass Vending Green Prism Alakazam #065
-`alakazam-bandai-carddass-vending-1996-green-prism-65` · checked 2026-12-05 · -
+`alakazam-bandai-carddass-vending-1996-green-prism-65` · checked 2026-12-11 · https://alt.xyz/itm/725330e1-dabb-43d3-af0c-98d4d89b9449/sold
 
 - **PSA 10**: 2 sales, newest 2025-08-28 at $550
+- **PSA 9**: 1 sale, newest 2026-11-12 at $774
+- **CGC 10**: 3 sales, newest 2026-12-05 at $831
+- **CGC 9**: 5 sales, newest 2026-11-21 at $475
+- **CGC 8.5**: 1 sale, newest 2026-04-16 at $90
+- **CGC 8**: 6 sales, newest 2026-11-16 at $280
+- **CGC 7**: 1 sale, newest 2026-04-05 at $41
+- **BGS 9**: 1 sale, newest 2026-03-18 at $150
+- **BGS 8**: 1 sale, newest 2026-11-22 at $172
+- **CGC 5.5**: 1 sale, newest 2026-08-27 at $32
+- **CGC 6**: 2 sales, newest 2026-09-10 at $51
+- **CGC 6.5**: 1 sale, newest 2026-02-09 at $26
+- **CGC 7.5**: 3 sales, newest 2026-10-09 at $125
 
 ## 1996 Pokémon Japanese Bandai Carddass Vending Green Prism Articuno #144
 `articuno-bandai-carddass-vending-1996-green-prism-144` · checked 2026-12-05 · -
@@ -48216,10 +48228,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG**: 1 sale, newest 2026-05-21 at $750
 
 ## 2019 Pokémon Hidden Fates Zygarde GX #SV65/SV94 Shiny Vault Holo
-`zygarde-gx-hidden-fates-shiny-vault-sv65` · checked 2026-12-06 · eBay (3-year), Fanatics sales history
+`zygarde-gx-hidden-fates-shiny-vault-sv65` · checked 2026-12-11 · eBay (3-year), Fanatics sales history, https://alt.xyz/itm/7b76872a-e112-4ce4-b81f-a616e0f6696e/sold
 
-- **PSA 10**: 1 sale, newest 2025-07-17 at $90
-- **CGC Pristine 10**: 5 sales, newest 2026-12-01 at $70
+- **PSA 10**: 16 sales, newest 2026-12-09 at $113
+- **PSA 9**: 13 sales, newest 2026-11-27 at $50
+- **PSA 8**: 2 sales, newest 2026-06-23 at $35
+- **PSA 7**: 1 sale, newest 2025-12-28 at $25
+- **CGC 10**: 13 sales, newest 2026-11-23 at $31
+- **CGC 9.5**: 7 sales, newest 2026-12-03 at $35
+- **CGC 9**: 12 sales, newest 2026-10-31 at $8
+- **BGS 10**: 1 sale, newest 2026-03-15 at $370
+- **BGS 9**: 2 sales, newest 2026-04-22 at $60
+- **BGS 8.5**: 1 sale, newest 2025-12-17 at $50
+- **CGC Pristine 10**: 15 sales, newest 2026-11-30 at $70
 
 ## 2019 Pokémon Japanese S-P Promo Center Shibuya Opening Shibuya's Pikachu #002 Holo
 `shibuya-pikachu-promo-center-2` · checked 2026-12-07 · -
