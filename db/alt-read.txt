@@ -5327,3 +5327,5 @@ weezing-ex-ruby-sapphire-reverse-holo-24 | ONEREAD-DONE | 2026-12-11 | replaced 
 weezing-expedition-holo-32 | ONEREAD-DONE | 2026-12-11 | replaced 4 sales of the last 12 months with 108 from Alt; pop 32 grades
 weezing-expedition-reverse-holo-32 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 48 from Alt; pop 26 grades
 whismur-ex-crystal-guardians-reverse-holo-69 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 37 from Alt; pop 26 grades
+wigglytuff-ex-crystal-guardians-holo-13 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 88 from Alt; pop 29 grades
+wigglytuff-ex-crystal-guardians-reverse-holo-13 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 56 from Alt; pop 26 grades

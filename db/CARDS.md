@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 239621 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 239762 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -39649,15 +39649,41 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9.5**: 1 sale, newest 2026-04-06 at $35
 
 ## 2006 Pokémon EX Crystal Guardians Wigglytuff #13 Holo
-`wigglytuff-ex-crystal-guardians-holo-13` · checked 2026-12-08 · Fanatics, eBay
+`wigglytuff-ex-crystal-guardians-holo-13` · checked 2026-12-11 · Fanatics, eBay, https://alt.xyz/itm/bfc0b137-b44d-4b10-9276-6849c24d51ea/sold
 
-- **CGC 10**: 1 sale, newest 2026-06-05 at $120
-- **CGC 8.5**: 1 sale, newest 2026-11-28 at $50
+- **PSA 10**: 16 sales, newest 2026-11-15 at $1,260
+- **PSA 9**: 15 sales, newest 2026-10-25 at $475
+- **PSA 8**: 16 sales, newest 2026-11-18 at $160
+- **PSA 7**: 8 sales, newest 2026-10-15 at $50
+- **PSA 6**: 1 sale, newest 2026-03-14 at $17
+- **PSA 5**: 4 sales, newest 2026-10-21 at $40
+- **CGC 10**: 7 sales, newest 2026-12-06 at $133
+- **CGC 9.5**: 1 sale, newest 2025-12-25 at $39
+- **CGC 9**: 9 sales, newest 2026-09-24 at $50
+- **CGC 8.5**: 3 sales, newest 2026-11-27 at $50
+- **CGC 8**: 2 sales, newest 2026-11-11 at $14
+- **CGC 7.5**: 1 sale, newest 2026-10-12 at $21
+- **CGC Authentic**: 3 sales, newest 2026-03-29 at $18
+- **CGC Pristine 10**: 1 sale, newest 2026-03-13 at $350
+- **SGC 7**: 1 sale, newest 2026-10-31 at $17
 
 ## 2006 Pokémon EX Crystal Guardians Wigglytuff #13 Reverse Holo
-`wigglytuff-ex-crystal-guardians-reverse-holo-13` · checked 2026-12-08 · Fanatics
+`wigglytuff-ex-crystal-guardians-reverse-holo-13` · checked 2026-12-11 · Fanatics, https://alt.xyz/itm/dd8e85bf-af31-4eb4-9797-d5d5253b400e/sold
 
-- **CGC 8**: 1 sale, newest 2026-11-24 at $64
+- **PSA 10**: 7 sales, newest 2026-11-08 at $3,720
+- **PSA 9**: 15 sales, newest 2026-11-25 at $335
+- **PSA 8**: 10 sales, newest 2026-10-29 at $160
+- **PSA 7**: 1 sale, newest 2026-08-27 at $26
+- **PSA 6**: 2 sales, newest 2026-08-23 at $26
+- **PSA 1**: 3 sales, newest 2026-11-01 at $88
+- **CGC 10**: 7 sales, newest 2026-09-18 at $279
+- **CGC 9**: 3 sales, newest 2026-10-06 at $154
+- **CGC 8.5**: 1 sale, newest 2026-05-08 at $45
+- **CGC 8**: 1 sale, newest 2026-11-23 at $64
+- **CGC 5.5**: 1 sale, newest 2026-08-02 at $16
+- **CGC 6**: 1 sale, newest 2026-11-27 at $50
+- **CGC Authentic**: 1 sale, newest 2026-09-27 at $22
+- **CGC Pristine 10**: 3 sales, newest 2026-12-06 at $1,500
 
 ## 2006 Pokémon EX Dragon Frontiers Charizard Gold Star #100/101
 `charizard-dragon-frontiers-gold-star-100` · checked 2026-12-05 · eBay (3-year)
