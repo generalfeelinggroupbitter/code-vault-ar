@@ -5390,3 +5390,5 @@ blastoise-pop-series-3-holo-1 | MACHINE-FAIL | 2026-12-11 | no exact match in Al
 charizard-v-japanese-shiny-star-v-ssr-307 | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: 2020 Pokemon Sword and Shield Shiny Star V Japanese Charizard V #307
 combusken-pop-series-4-holo-6 | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: nothing
 gallade-4-lv-x-japanese-half-deck-holo | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: nothing
+armaldo-ex-pop-series-1-holo-16 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 50 from Alt; pop 23 grades
+carmine-twilight-masquerade-special-illustration-rare-217 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 108 from Alt; pop 29 grades

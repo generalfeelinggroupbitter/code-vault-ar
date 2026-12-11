@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 242183 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 242338 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -34132,10 +34132,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 2**: 1 sale, newest 2025-09-27 at $1,175
 
 ## 2004 Pokémon POP Series 1 Armaldo ex #16 Holo
-`armaldo-ex-pop-series-1-holo-16` · checked 2026-12-05 · -
+`armaldo-ex-pop-series-1-holo-16` · checked 2026-12-11 · https://alt.xyz/itm/a7bcb486-d586-444f-a763-35ba1e408d90/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-28 at $1,581
-- **PSA 7**: 1 sale, newest 2025-06-12 at $60
+- **PSA 9**: 2 sales, newest 2026-10-25 at $13,200
+- **PSA 8**: 16 sales, newest 2026-11-19 at $715
+- **PSA 7**: 4 sales, newest 2026-11-07 at $600
+- **PSA 6**: 8 sales, newest 2026-10-17 at $300
+- **PSA 5**: 3 sales, newest 2026-10-09 at $120
+- **PSA 4**: 3 sales, newest 2026-12-10 at $150
+- **PSA 1**: 6 sales, newest 2026-09-01 at $69
+- **CGC 8.5**: 3 sales, newest 2026-09-21 at $350
+- **CGC 8**: 1 sale, newest 2026-11-16 at $330
+- **BGS 8.5**: 1 sale, newest 2026-09-24 at $650
+- **BGS 7.5**: 1 sale, newest 2026-11-19 at $153
+- **CGC 6.5**: 1 sale, newest 2026-11-22 at $74
+- **CGC 7.5**: 1 sale, newest 2026-01-13 at $118
+- **CGC Authentic**: 1 sale, newest 2026-08-16 at $25
 
 ## 2004 Pokémon POP Series 1 Blaziken #1 Holo
 `blaziken-pop-series-1-holo-1` · checked 2026-12-05 · -
@@ -51370,10 +51382,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-06-11 at $80
 
 ## 2024 Pokémon Twilight Masquerade Carmine #217 Special Illustration Rare
-`carmine-twilight-masquerade-special-illustration-rare-217` · checked 2026-12-07 · -
+`carmine-twilight-masquerade-special-illustration-rare-217` · checked 2026-12-11 · https://alt.xyz/itm/af296d0b-a3db-407d-8692-cad63cf1293f/sold
 
-- **PSA 10**: 20 sales, newest 2026-01-01 at $159
-- **CGC 10**: 1 sale, newest 2026-02-08 at $90
+- **PSA 10**: 33 sales, newest 2026-12-09 at $99
+- **PSA 9**: 15 sales, newest 2026-12-04 at $49
+- **PSA 8**: 16 sales, newest 2026-12-04 at $35
+- **PSA 7**: 7 sales, newest 2026-09-17 at $54
+- **PSA 6**: 1 sale, newest 2026-05-02 at $55
+- **CGC 10**: 16 sales, newest 2026-11-16 at $49
+- **CGC 9.5**: 4 sales, newest 2026-08-20 at $72
+- **CGC 9**: 11 sales, newest 2026-11-11 at $33
+- **CGC 8.5**: 1 sale, newest 2026-08-16 at $52
+- **CGC 8**: 1 sale, newest 2026-03-22 at $44
+- **BGS 9.5**: 3 sales, newest 2026-10-08 at $65
+- **BGS 9**: 1 sale, newest 2026-11-07 at $52
+- **CGC 5.5**: 1 sale, newest 2026-01-04 at $28
+- **CGC 6.5**: 1 sale, newest 2026-08-02 at $27
+- **CGC 7.5**: 1 sale, newest 2026-03-22 at $43
+- **CGC Authentic**: 1 sale, newest 2026-10-04 at $34
+- **CGC Pristine 10**: 12 sales, newest 2026-07-24 at $138
+- **SGC 10**: 2 sales, newest 2026-09-18 at $110
 
 ## 2024 Pokémon Twilight Masquerade Chansey #187 Illustration Rare
 `chansey-twilight-masquerade-illustration-rare-187` · checked 2026-12-07 · -
