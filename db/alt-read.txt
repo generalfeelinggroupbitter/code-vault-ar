@@ -5394,3 +5394,8 @@ armaldo-ex-pop-series-1-holo-16 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales o
 carmine-twilight-masquerade-special-illustration-rare-217 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 108 from Alt; pop 29 grades
 charizard-secret-wonders-3-holo | ONEREAD-DONE | 2026-12-11 | replaced 215 sales of the last 12 months with 210 from Alt; pop 46 grades
 groudon-japanese-holon-research-tower-gold-star-056 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 15 from Alt; pop 26 grades
+carnivine-pop-series-8-reverse-holo-7 | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: 2008 Pokemon Pop Series 8 Carnivine-Holo #7
+dialga-japanese-diamond-pearl-space-time-creation-holo | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: nothing
+eevee-ar-japanese-crimson-haze-78 | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: nothing
+electivire-japanese-diamond-pearl-space-time-creation-holo | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: nothing
+espeon-heartgold-soulsilver-undaunted-81-holo | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: nothing
