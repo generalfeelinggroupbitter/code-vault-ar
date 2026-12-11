@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 268183 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 268284 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -40540,9 +40540,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-09-11 at $1,300
 
 ## 2006 Pokémon EX Crystal Guardians Gulpin #33 Reverse Holo
-`gulpin-ex-crystal-guardians-reverse-holo-33` · checked 2026-12-08 · eBay
+`gulpin-ex-crystal-guardians-reverse-holo-33` · checked 2026-12-12 · eBay, https://alt.xyz/itm/ab707d11-3498-42fb-ad8a-aeade2cabd33/sold
 
-- **PSA 10**: 1 sale, newest 2025-05-26 at $84
+- **PSA 10**: 8 sales, newest 2026-11-01 at $3,720
+- **PSA 9**: 4 sales, newest 2026-09-17 at $134
+- **PSA 8**: 4 sales, newest 2026-10-11 at $85
+- **PSA 7**: 2 sales, newest 2026-10-30 at $55
+- **PSA 6**: 4 sales, newest 2026-10-14 at $40
+- **PSA 5**: 1 sale, newest 2026-08-09 at $30
+- **CGC 10**: 4 sales, newest 2026-04-06 at $50
+- **CGC 9.5**: 3 sales, newest 2026-05-24 at $22
+- **CGC 9**: 1 sale, newest 2026-03-22 at $30
+- **CGC 8.5**: 1 sale, newest 2026-11-01 at $36
+- **CGC 8**: 1 sale, newest 2026-11-08 at $46
 
 ## 2006 Pokémon EX Crystal Guardians Igglybuff #21 Reverse Holo
 `igglybuff-ex-crystal-guardians-reverse-holo-21` · checked 2026-12-10 · eBay, https://alt.xyz/itm/5cfcc448-c052-4919-bb7a-16954c8117ab/sold
@@ -43187,9 +43197,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 2 sales, newest 2026-03-21 at $350
 
 ## 2006 Pokémon EX Legend Maker Geodude #53 Reverse Holo
-`geodude-ex-legend-maker-reverse-holo-53` · checked 2026-12-06 · Fanatics, Heritage
+`geodude-ex-legend-maker-reverse-holo-53` · checked 2026-12-12 · Fanatics, Heritage, https://alt.xyz/itm/992ece98-09db-43b4-a3b2-0838e235b461/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-29 at $3,600
+- **PSA 10**: 16 sales, newest 2026-11-29 at $2,220
+- **PSA 9**: 16 sales, newest 2026-11-08 at $420
+- **PSA 8**: 11 sales, newest 2026-11-08 at $103
+- **PSA 7**: 2 sales, newest 2026-12-09 at $55
+- **PSA 6**: 2 sales, newest 2026-09-28 at $50
+- **PSA 5**: 1 sale, newest 2026-06-07 at $35
+- **PSA 3**: 1 sale, newest 2026-06-14 at $13
+- **CGC 10**: 6 sales, newest 2026-11-01 at $288
+- **CGC 9.5**: 2 sales, newest 2026-09-20 at $101
+- **CGC 9**: 5 sales, newest 2026-09-27 at $59
+- **CGC 8.5**: 3 sales, newest 2026-10-01 at $82
+- **CGC 8**: 1 sale, newest 2026-11-01 at $65
+- **CGC 7.5**: 1 sale, newest 2026-10-04 at $55
+- **CGC Authentic**: 1 sale, newest 2026-08-16 at $14
+- **CGC Pristine 10**: 2 sales, newest 2025-12-21 at $172
 
 ## 2006 Pokémon EX Legend Maker Girafarig #16 Reverse Holo
 `girafarig-ex-legend-maker-reverse-holo-16` · checked 2026-12-10 · Heritage, https://alt.xyz/itm/c29fa48f-4d15-4510-a55c-9e161b7ae1ac/sold
