@@ -5533,3 +5533,5 @@ garchomp-lv-x-japanese-moonlit-pursuit-1st-edition-holo | ONEREAD-DONE | 2026-12
 garchomp-lv-x-japanese-official-book-promo-58 | ONEREAD-DONE | 2026-12-11 | replaced 0 sales of the last 12 months with 39 from Alt; pop 22 grades
 gardevoir-sm-promo-center-408 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 56 from Alt; pop 21 grades
 gengar-chr-japanese-dark-phantasma-full-art-074 | ONEREAD-DONE | 2026-12-11 | replaced 5 sales of the last 12 months with 202 from Alt; pop 29 grades
+gengar-ex-phantom-forces-34 | ONEREAD-DONE | 2026-12-11 | replaced 108 sales of the last 12 months with 278 from Alt; pop 48 grades
+gengar-vmax-fusion-strike-alt-art-271 | ONEREAD-DONE | 2026-12-11 | replaced 90 sales of the last 12 months with 222 from Alt; pop 43 grades

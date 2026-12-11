@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 251346 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 251648 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -48356,31 +48356,43 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 2.5**: 1 sale, newest 2026-11-30 at $168
 
 ## 2014 Pokémon XY Phantom Forces Gengar EX #34/119
-`gengar-ex-phantom-forces-34` · checked 2026-12-03 · Alt, eBay (3-year), Goldin, Heritage, Fanatics
+`gengar-ex-phantom-forces-34` · checked 2026-12-11 · Alt, eBay (3-year), Goldin, Heritage, Fanatics, https://alt.xyz/itm/5356dac6-db99-4ebf-b50f-7a7f011f25c5/sold
 
-- **PSA 10**: 61 sales, newest 2026-12-03 at $800
-- **PSA 9**: 14 sales, newest 2026-12-02 at $205
-- **PSA 8**: 6 sales, newest 2026-11-29 at $105
-- **PSA 7**: 4 sales, newest 2026-11-29 at $86
-- **PSA 6**: 1 sale, newest 2026-11-18 at $100
-- **PSA 5**: 3 sales, newest 2026-12-02 at $50
-- **PSA 1**: 1 sale, newest 2026-12-01 at $110
-- **CGC 10**: 6 sales, newest 2026-12-01 at $400
-- **CGC 9.5**: 2 sales, newest 2026-10-21 at $437
-- **CGC 9**: 3 sales, newest 2026-12-02 at $105
-- **CGC 8.5**: 2 sales, newest 2026-11-11 at $91
-- **CGC 8**: 2 sales, newest 2026-11-21 at $91
-- **CGC 7**: 1 sale, newest 2026-10-16 at $101
-- **BGS 8**: 1 sale, newest 2025-09-05 at $50
-- **Raw**: 2 sales, newest 2026-11-29 at $62
-- **CGC 5**: 1 sale, newest 2026-10-24 at $48
-- **CGC 5.5**: 1 sale, newest 2026-11-23 at $47
-- **CGC 6**: 1 sale, newest 2026-11-20 at $61
-- **CGC 6.5**: 1 sale, newest 2026-09-25 at $55
-- **CGC 7.5**: 1 sale, newest 2026-11-16 at $54
-- **CGC Authentic**: 1 sale, newest 2026-10-09 at $82
-- **CGC Pristine 10**: 3 sales, newest 2026-11-09 at $830
-- **TAG 10**: 1 sale, newest 2026-11-06 at $1,035
+- **PSA 10**: 25 sales, newest 2026-12-09 at $695
+- **PSA 9**: 16 sales, newest 2026-12-09 at $189
+- **PSA 8**: 15 sales, newest 2026-12-07 at $88
+- **PSA 7**: 12 sales, newest 2026-12-07 at $99
+- **PSA 6**: 14 sales, newest 2026-12-09 at $77
+- **PSA 5**: 15 sales, newest 2026-12-03 at $56
+- **PSA 4**: 8 sales, newest 2026-10-30 at $50
+- **PSA 3**: 2 sales, newest 2026-10-22 at $85
+- **PSA 2**: 5 sales, newest 2026-10-28 at $83
+- **PSA 1**: 16 sales, newest 2026-12-05 at $125
+- **CGC 10**: 17 sales, newest 2026-12-04 at $430
+- **CGC 9.5**: 4 sales, newest 2026-10-12 at $235
+- **CGC 9**: 14 sales, newest 2026-12-03 at $90
+- **CGC 8.5**: 14 sales, newest 2026-11-11 at $91
+- **CGC 8**: 15 sales, newest 2026-12-10 at $90
+- **CGC 7**: 7 sales, newest 2026-10-15 at $101
+- **BGS 9.5**: 15 sales, newest 2026-12-08 at $400
+- **BGS 9**: 8 sales, newest 2026-11-11 at $204
+- **BGS 8.5**: 3 sales, newest 2026-11-26 at $100
+- **BGS 8**: 2 sales, newest 2026-11-02 at $123
+- **BGS 5.5**: 1 sale, newest 2025-12-29 at $49
+- **CGC 4.5**: 1 sale, newest 2026-09-20 at $28
+- **CGC 5**: 1 sale, newest 2026-07-03 at $45
+- **CGC 5.5**: 2 sales, newest 2026-11-23 at $47
+- **CGC 6**: 8 sales, newest 2026-11-19 at $61
+- **CGC 6.5**: 5 sales, newest 2026-09-24 at $55
+- **CGC 7.5**: 16 sales, newest 2026-12-07 at $69
+- **CGC Authentic**: 7 sales, newest 2026-09-27 at $62
+- **CGC Pristine 10**: 15 sales, newest 2026-12-08 at $900
+- **PSA 1.5**: 1 sale, newest 2026-07-25 at $201
+- **PSA 8.5**: 1 sale, newest 2026-07-22 at $61
+- **SGC 10**: 1 sale, newest 2026-05-24 at $275
+- **SGC 4**: 1 sale, newest 2026-12-05 at $30
+- **SGC 8.5**: 1 sale, newest 2026-10-08 at $55
+- **TAG 6**: 1 sale, newest 2026-04-09 at $54
 
 ## 2015 Pokémon Japanese XY Promo Mega Campaign Center Poncho Wearing Pikachu #203
 `poncho-wearing-pikachu-mega-campaign-promo-center-203` · checked 2026-12-07 · -
@@ -49468,18 +49480,34 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 8.5**: 1 sale, newest 2026-08-31 at $289
 
 ## 2021 Pokémon Fusion Strike Gengar VMAX #271/264 Alternate Art
-`gengar-vmax-fusion-strike-alt-art-271` · checked 2026-12-06 · eBay (3-year)
+`gengar-vmax-fusion-strike-alt-art-271` · checked 2026-12-11 · eBay (3-year), https://alt.xyz/itm/d803b6f7-f197-40f5-9c5d-592020007a47/sold
 
-- **PSA 10**: 23 sales, newest 2026-12-03 at $1,900
-- **PSA 9**: 18 sales, newest 2026-12-05 at $830
-- **PSA 8**: 39 sales, newest 2026-11-29 at $800
-- **PSA 7**: 2 sales, newest 2026-11-24 at $600
-- **CGC 10**: 21 sales, newest 2026-11-23 at $990
-- **CGC 9.5**: 6 sales, newest 2026-07-22 at $880
-- **CGC 9**: 8 sales, newest 2026-10-03 at $800
-- **BGS 9.5**: 1 sale, newest 2026-11-16 at $1,050
-- **CGC 7.5**: 1 sale, newest 2026-05-14 at $750
-- **CGC Pristine 10**: 1 sale, newest 2025-05-13 at $1,700
+- **PSA 10**: 14 sales, newest 2026-12-09 at $2,187
+- **PSA 9**: 16 sales, newest 2026-12-09 at $825
+- **PSA 8**: 31 sales, newest 2026-12-04 at $790
+- **PSA 7**: 10 sales, newest 2026-11-15 at $516
+- **PSA 6**: 10 sales, newest 2026-12-09 at $799
+- **PSA 5**: 3 sales, newest 2026-03-27 at $750
+- **PSA 4**: 8 sales, newest 2026-11-03 at $495
+- **PSA 3**: 3 sales, newest 2026-10-24 at $350
+- **PSA 2**: 1 sale, newest 2026-02-12 at $475
+- **PSA 1**: 13 sales, newest 2026-12-09 at $280
+- **CGC 10**: 25 sales, newest 2026-12-09 at $1,080
+- **CGC 9.5**: 17 sales, newest 2026-11-23 at $740
+- **CGC 9**: 19 sales, newest 2026-11-01 at $744
+- **CGC 8.5**: 6 sales, newest 2026-08-16 at $690
+- **CGC 8**: 2 sales, newest 2026-09-27 at $1,675
+- **BGS 10**: 11 sales, newest 2026-10-22 at $4,016
+- **BGS 9.5**: 13 sales, newest 2026-11-25 at $800
+- **BGS 9**: 9 sales, newest 2026-09-14 at $832
+- **BGS 8.5**: 5 sales, newest 2026-10-20 at $732
+- **BGS 2.5**: 3 sales, newest 2026-03-02 at $360
+- **BGS Black Label 10**: 2 sales, newest 2026-10-22 at $36,000
+- **CGC 7.5**: 2 sales, newest 2026-05-14 at $750
+- **CGC Authentic**: 2 sales, newest 2026-03-22 at $630
+- **CGC Pristine 10**: 17 sales, newest 2026-11-19 at $1,620
+- **PSA 8.5**: 6 sales, newest 2026-12-09 at $710
+- **PSA Authentic**: 4 sales, newest 2026-10-27 at $760
 
 ## 2021 Pokémon Fusion Strike Mew VMAX #269/264 Alternate Art
 `mew-vmax-fusion-strike-alt-art-269` · checked 2026-12-06 · eBay (3-year), Alt, Fanatics Collect, Goldin, Heritage
