@@ -5664,3 +5664,5 @@ tohoku-reopening-pikachu-promo-center-88 | ONEREAD-DONE | 2026-12-11 | replaced 
 tropical-wind-1999-tropical-mega-battle-promo | ONEREAD-DONE | 2026-12-11 | replaced 5 sales of the last 12 months with 20 from Alt; pop 35 grades
 tyranitar-japanese-reviving-legends-1st-edition-holo-44 | ONEREAD-DONE | 2026-12-12 | replaced 129 sales of the last 12 months with 46 from Alt; pop 35 grades
 umbreon-undaunted-german-holo-10 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 3 from Alt; pop 7 grades
+umbreon-v-brilliant-stars-tg22 | ONEREAD-DONE | 2026-12-12 | replaced 9 sales of the last 12 months with 138 from Alt; pop 38 grades
+umbreon-v-evolving-skies-alt-art-189 | ONEREAD-DONE | 2026-12-12 | replaced 23 sales of the last 12 months with 185 from Alt; pop 37 grades

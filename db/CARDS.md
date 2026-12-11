@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 258967 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 259258 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -50024,10 +50024,34 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 10**: 2 sales, newest 2026-08-03 at $456
 
 ## 2021 Pokémon Evolving Skies Umbreon V #189/203 Alternate Art
-`umbreon-v-evolving-skies-alt-art-189` · checked 2026-12-06 · Fanatics Collect, Goldin, Heritage (archive), eBay (3-year)
+`umbreon-v-evolving-skies-alt-art-189` · checked 2026-12-12 · Fanatics Collect, Goldin, Heritage (archive), eBay (3-year), https://alt.xyz/itm/1e47bca7-aa84-4d03-af97-ccb0ed081eab/sold
 
-- **PSA 10**: 26 sales, newest 2026-01-13 at $900
-- **PSA 9**: 45 sales, newest 2026-06-05 at $385
+- **PSA 10**: 39 sales, newest 2026-12-10 at $880
+- **PSA 9**: 41 sales, newest 2026-12-09 at $310
+- **PSA 8**: 16 sales, newest 2026-11-24 at $275
+- **PSA 7**: 11 sales, newest 2026-11-15 at $211
+- **PSA 6**: 5 sales, newest 2026-09-07 at $275
+- **PSA 5**: 1 sale, newest 2026-07-26 at $230
+- **PSA 4**: 1 sale, newest 2026-12-04 at $179
+- **PSA 2**: 1 sale, newest 2026-11-15 at $110
+- **PSA 1**: 5 sales, newest 2026-09-06 at $165
+- **CGC 10**: 14 sales, newest 2026-12-06 at $348
+- **CGC 9.5**: 15 sales, newest 2026-10-21 at $285
+- **CGC 9**: 16 sales, newest 2026-12-07 at $300
+- **CGC 8.5**: 6 sales, newest 2026-08-01 at $317
+- **CGC 8**: 2 sales, newest 2026-11-29 at $279
+- **BGS 10**: 4 sales, newest 2026-05-24 at $1,825
+- **BGS 9.5**: 14 sales, newest 2026-10-27 at $355
+- **BGS 9**: 9 sales, newest 2026-11-18 at $342
+- **BGS 8.5**: 3 sales, newest 2026-11-01 at $305
+- **BGS 8**: 1 sale, newest 2026-06-15 at $328
+- **CGC 7.5**: 1 sale, newest 2026-05-24 at $312
+- **CGC Authentic**: 6 sales, newest 2026-11-15 at $222
+- **CGC Pristine 10**: 14 sales, newest 2026-10-25 at $960
+- **PSA 8.5**: 1 sale, newest 2026-04-26 at $340
+- **SGC 10**: 4 sales, newest 2026-08-25 at $405
+- **SGC 9.5**: 2 sales, newest 2026-10-18 at $25
+- **TAG 10**: 1 sale, newest 2026-09-10 at $1,044
 
 ## 2021 Pokémon Evolving Skies Umbreon VMAX #215/203 Alternate Art
 `umbreon-vmax-evolving-skies-alt-art-215` · checked 2026-12-04 · Fanatics Collect, Goldin, Heritage, Heritage (archive), eBay (3-year)
@@ -50830,12 +50854,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 8**: 1 sale, newest 2026-09-22 at $55
 
 ## 2022 Pokémon Brilliant Stars Trainer Gallery Umbreon V #TG22
-`umbreon-v-brilliant-stars-tg22` · checked 2026-12-06 · Fanatics Collect, Alt, Goldin, Heritage, eBay
+`umbreon-v-brilliant-stars-tg22` · checked 2026-12-12 · Fanatics Collect, Alt, Goldin, Heritage, eBay, https://alt.xyz/itm/562f1c21-ec85-45f6-aa5e-906bc2881b56/sold
 
-- **PSA 10**: 31 sales, newest 2026-11-01 at $240
-- **PSA 9**: 2 sales, newest 2026-12-04 at $65
-- **CGC 10**: 4 sales, newest 2026-12-04 at $84
-- **CGC 9**: 1 sale, newest 2026-11-21 at $64
+- **PSA 10**: 45 sales, newest 2026-12-10 at $200
+- **PSA 9**: 15 sales, newest 2026-12-04 at $65
+- **PSA 8**: 14 sales, newest 2026-11-29 at $36
+- **PSA 7**: 7 sales, newest 2026-09-24 at $53
+- **PSA 6**: 3 sales, newest 2026-10-10 at $80
+- **PSA 5**: 2 sales, newest 2026-08-01 at $80
+- **PSA 2**: 1 sale, newest 2026-07-15 at $34
+- **PSA 1**: 1 sale, newest 2026-08-22 at $190
+- **CGC 10**: 15 sales, newest 2026-12-08 at $130
+- **CGC 9.5**: 5 sales, newest 2026-09-06 at $56
+- **CGC 9**: 16 sales, newest 2026-11-22 at $56
+- **CGC 8.5**: 4 sales, newest 2026-09-29 at $60
+- **CGC 8**: 3 sales, newest 2026-09-20 at $49
+- **CGC 7**: 1 sale, newest 2026-11-09 at $50
+- **BGS 10**: 1 sale, newest 2025-12-14 at $513
+- **BGS 9.5**: 6 sales, newest 2026-11-23 at $80
+- **BGS 9**: 3 sales, newest 2026-04-16 at $70
+- **BGS 8.5**: 2 sales, newest 2026-06-12 at $70
+- **CGC 4.5**: 1 sale, newest 2026-11-04 at $32
+- **CGC 7.5**: 2 sales, newest 2026-04-19 at $37
+- **CGC Authentic**: 1 sale, newest 2026-06-04 at $74
+- **CGC Pristine 10**: 15 sales, newest 2026-10-11 at $276
+- **SGC 10**: 2 sales, newest 2026-11-30 at $76
+- **SGC 9.5**: 2 sales, newest 2026-05-18 at $65
 
 ## 2022 Pokémon Brilliant Stars Trainer Gallery Umbreon VMAX #TG23
 `umbreon-vmax-brilliant-stars-tg23` · checked 2026-12-06 · Fanatics Collect, Goldin, Heritage, eBay
