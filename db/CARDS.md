@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 252341 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 252599 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -47482,10 +47482,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2026-12-03 at $1,127
 
 ## 2009 Pokémon Japanese HeartGold Collection 1st Edition Ho-Oh LEGEND #15/#16 Holo
-`ho-oh-legend-japanese-heartgold-collection-1st-edition-holo-15-16` · checked 2026-12-05 · -
+`ho-oh-legend-japanese-heartgold-collection-1st-edition-holo-15-16` · checked 2026-12-11 · https://alt.xyz/itm/9bf90640-08b3-49ce-b77c-67cba9bda692/sold
 
-- **PSA 10**: 5 sales, newest 2026-10-05 at $1,275
-- **PSA 9**: 3 sales, newest 2024-11-16 at $154
+- **PSA 10**: 19 sales, newest 2026-12-06 at $488
+- **PSA 9**: 19 sales, newest 2026-11-12 at $215
+- **PSA 8**: 9 sales, newest 2026-11-14 at $130
+- **PSA 7**: 5 sales, newest 2026-11-29 at $59
+- **PSA 6**: 3 sales, newest 2026-10-14 at $100
+- **PSA 5**: 2 sales, newest 2026-10-28 at $100
+- **PSA 4**: 2 sales, newest 2026-07-06 at $50
+- **PSA 3**: 2 sales, newest 2026-04-26 at $23
+- **PSA 2**: 2 sales, newest 2026-04-26 at $23
+- **PSA 1**: 1 sale, newest 2026-04-26 at $44
+- **CGC 10**: 1 sale, newest 2026-10-07 at $399
+- **CGC 8**: 2 sales, newest 2026-11-15 at $63
+- **BGS 9.5**: 1 sale, newest 2026-03-18 at $185
+- **CGC 5.5**: 2 sales, newest 2026-08-30 at $55
+- **CGC 6**: 2 sales, newest 2026-02-01 at $28
+- **CGC Pristine 10**: 2 sales, newest 2026-09-13 at $750
 
 ## 2009 Pokémon Japanese Legend Promo Electabuzz #069/L-P Holo
 `electabuzz-japanese-legend-promo-holo-69` · checked 2026-12-05 · -
@@ -53506,11 +53520,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 2 sales, newest 2026-09-26 at $116
 
 ## 2025 Pokémon Japanese SV Promo Center Special Box Hiroshima's Pikachu #261
-`hiroshima-pikachu-special-box-promo-center-261` · checked 2026-12-07 · -
+`hiroshima-pikachu-special-box-promo-center-261` · checked 2026-12-11 · https://alt.xyz/itm/03516654-1b37-4952-a55f-2e4d36c56aee/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-05 at $137
-- **PSA 9**: 2 sales, newest 2026-12-06 at $80
-- **CGC 10**: 1 sale, newest 2026-12-04 at $99
+- **PSA 10**: 16 sales, newest 2026-12-10 at $150
+- **PSA 9**: 16 sales, newest 2026-12-09 at $82
+- **PSA 8**: 14 sales, newest 2026-12-02 at $56
+- **PSA 7**: 16 sales, newest 2026-10-07 at $71
+- **PSA 6**: 16 sales, newest 2026-11-27 at $65
+- **PSA 5**: 7 sales, newest 2026-10-19 at $103
+- **PSA 4**: 3 sales, newest 2026-09-13 at $61
+- **PSA 3**: 2 sales, newest 2026-10-23 at $48
+- **CGC 10**: 15 sales, newest 2026-12-09 at $71
+- **CGC 9.5**: 4 sales, newest 2026-09-01 at $97
+- **CGC 9**: 14 sales, newest 2026-11-22 at $89
+- **CGC 8.5**: 7 sales, newest 2026-11-29 at $60
+- **CGC 8**: 5 sales, newest 2026-10-18 at $67
+- **BGS 10**: 15 sales, newest 2026-11-30 at $278
+- **BGS 9.5**: 14 sales, newest 2026-12-05 at $100
+- **BGS 9**: 7 sales, newest 2026-11-15 at $67
+- **BGS 8.5**: 2 sales, newest 2026-11-30 at $61
+- **BGS Black Label 10**: 2 sales, newest 2026-04-19 at $6,000
+- **CGC 5**: 1 sale, newest 2026-05-31 at $84
+- **CGC 7.5**: 1 sale, newest 2026-08-23 at $70
+- **CGC Pristine 10**: 14 sales, newest 2026-12-06 at $76
+- **Factory Sealed**: 8 sales, newest 2026-12-06 at $81
 
 ## 2025 Pokémon Japanese SV Promo Center Special Box Tohoku's Pikachu #260
 `tohoku-pikachu-special-box-promo-center-260` · checked 2026-12-07 · -

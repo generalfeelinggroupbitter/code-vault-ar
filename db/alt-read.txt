@@ -5543,3 +5543,5 @@ giratina-v-lost-origin-alt-art-186 | ONEREAD-DONE | 2026-12-11 | replaced 47 sal
 giratina-vstar-crown-zenith-gg69 | ONEREAD-DONE | 2026-12-11 | replaced 32 sales of the last 12 months with 200 from Alt; pop 40 grades
 glaceon-vmax-evolving-skies-alt-art-209 | ONEREAD-DONE | 2026-12-11 | replaced 36 sales of the last 12 months with 141 from Alt; pop 37 grades
 goldeen-master-ball-reverse-japanese-151-118 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 29 from Alt; pop 13 grades
+hiroshima-pikachu-special-box-promo-center-261 | ONEREAD-DONE | 2026-12-11 | replaced 7 sales of the last 12 months with 199 from Alt; pop 32 grades
+ho-oh-legend-japanese-heartgold-collection-1st-edition-holo-15-16 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 68 from Alt; pop 35 grades
