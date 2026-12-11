@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 231015 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 231085 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -39826,9 +39826,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 3 sales, newest 2026-05-01 at $135
 
 ## 2006 Pokémon EX Holon Phantoms Torkoal #33 Reverse Holo
-`torkoal-ex-holon-phantoms-reverse-holo-33` · checked 2026-12-07 · Fanatics
+`torkoal-ex-holon-phantoms-reverse-holo-33` · checked 2026-12-11 · Fanatics, https://alt.xyz/itm/79362cba-ed05-4783-8e32-0c94085827c3/sold
 
-- **PSA 9**: 1 sale, newest 2026-11-23 at $222
+- **PSA 10**: 2 sales, newest 2026-06-10 at $625
+- **PSA 9**: 3 sales, newest 2026-11-22 at $222
+- **PSA 8**: 1 sale, newest 2026-06-21 at $53
+- **PSA 7**: 1 sale, newest 2026-05-07 at $40
+- **PSA 6**: 2 sales, newest 2026-04-19 at $19
+- **PSA 1**: 1 sale, newest 2026-10-06 at $130
+- **CGC 10**: 7 sales, newest 2026-10-15 at $499
+- **CGC 9.5**: 3 sales, newest 2026-09-01 at $95
+- **CGC 9**: 1 sale, newest 2026-04-10 at $40
+- **CGC 8.5**: 1 sale, newest 2026-03-18 at $40
+- **BGS 9**: 1 sale, newest 2026-10-16 at $13
+- **CGC 7.5**: 1 sale, newest 2025-12-27 at $15
+- **CGC Authentic**: 1 sale, newest 2026-05-03 at $8
 
 ## 2006 Pokémon EX Holon Phantoms Vileplume #17 Holo
 `vileplume-ex-holon-phantoms-holo-17` · checked 2026-12-07 · Fanatics
@@ -41153,10 +41165,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2025-09-21 at $265
 
 ## 2006 Pokémon EX Legend Maker Torkoal #27 Reverse Holo
-`torkoal-ex-legend-maker-reverse-holo-27` · checked 2026-12-06 · eBay, Heritage
+`torkoal-ex-legend-maker-reverse-holo-27` · checked 2026-12-11 · eBay, Heritage, https://alt.xyz/itm/814986c4-8e14-4b93-adcb-c1c897d3007f/sold
 
-- **PSA 10**: 1 sale, newest 2025-08-28 at $350
-- **PSA 9**: 1 sale, newest 2026-11-28 at $349
+- **PSA 10**: 8 sales, newest 2026-12-03 at $5,040
+- **PSA 9**: 15 sales, newest 2026-12-07 at $270
+- **PSA 8**: 6 sales, newest 2026-11-09 at $160
+- **PSA 7**: 2 sales, newest 2026-03-22 at $35
+- **PSA 1**: 1 sale, newest 2026-10-02 at $125
+- **CGC 10**: 8 sales, newest 2026-10-04 at $444
+- **CGC 9.5**: 3 sales, newest 2026-10-18 at $174
+- **CGC 9**: 4 sales, newest 2026-10-18 at $123
+- **CGC Authentic**: 1 sale, newest 2026-06-22 at $16
 
 ## 2006 Pokémon EX Legend Maker Vibrava #46 Reverse Holo
 `vibrava-ex-legend-maker-reverse-holo-46` · checked 2026-12-06 · eBay, Heritage
