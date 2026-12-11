@@ -138,5 +138,19 @@
    "PSA 3",
    5
   ]
+ ],
+ "story": [
+  [
+   "Print",
+   "This Electabuzz skips the Pokédex number in the top left. Some Topsun cards left the factory that way, and collectors prize the misprints as the rarest first-print variants."
+  ],
+  [
+   "Origin",
+   "It has a blue back, Topsun's first print run, so it earns the nicknames 'blueback' and 1st Edition. The later green back used identical fronts."
+  ],
+  [
+   "Set",
+   "Topsun's gum-pack cards came from candy maker Top Seika, two per pack. They were collectibles rather than a game, and a touch smaller than TCG cards at 58.7 x 85.7mm."
+  ]
  ]
 }

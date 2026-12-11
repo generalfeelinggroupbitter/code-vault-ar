@@ -66,5 +66,19 @@
    "usd": 900.0,
    "v": "eBay (buy now)"
   }
+ ],
+ "story": [
+  [
+   "Print",
+   "Turn Gyarados over to spot the difference: blue is the first print, green the later run. Fronts are identical either way."
+  ],
+  [
+   "Set",
+   "Don't trust the date: (c)1995 marks the Pokemon copyright, not when Gyarados was printed. Topsun's Pocket Monsters licence only came in 1997."
+  ],
+  [
+   "Set",
+   "Topsun is not Topps. It is a separate Osaka candy firm, and its logo shrank to just 'Top' in 1998."
+  ]
  ]
 }
