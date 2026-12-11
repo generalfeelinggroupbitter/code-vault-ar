@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 255875 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 256179 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -49227,10 +49227,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2026-10-28 at $750
 
 ## 2019 Pokémon Japanese SM Promo Center Osaka DX Pretend Comedian Pikachu #407
-`osaka-dx-pretend-comedian-pikachu-promo-center-407` · checked 2026-12-07 · -
+`osaka-dx-pretend-comedian-pikachu-promo-center-407` · checked 2026-12-11 · https://alt.xyz/itm/cabff90a-288f-4433-af70-e521cac32ced/sold
 
-- **PSA 9**: 1 sale, newest 2026-06-10 at $425
-- **CGC Pristine 10**: 2 sales, newest 2026-11-30 at $542
+- **PSA 10**: 16 sales, newest 2026-12-06 at $804
+- **PSA 9**: 15 sales, newest 2026-12-06 at $264
+- **PSA 8**: 16 sales, newest 2026-12-09 at $173
+- **PSA 7**: 15 sales, newest 2026-11-25 at $160
+- **PSA 6**: 9 sales, newest 2026-12-07 at $114
+- **PSA 5**: 2 sales, newest 2026-10-13 at $120
+- **PSA 4**: 2 sales, newest 2026-12-04 at $72
+- **PSA 1**: 4 sales, newest 2026-09-30 at $154
+- **CGC 10**: 14 sales, newest 2026-10-02 at $400
+- **CGC 9.5**: 2 sales, newest 2026-04-19 at $421
+- **CGC 9**: 6 sales, newest 2026-10-25 at $168
+- **CGC 8.5**: 3 sales, newest 2026-11-14 at $160
+- **CGC 8**: 6 sales, newest 2026-09-13 at $160
+- **CGC 7**: 1 sale, newest 2025-12-28 at $163
+- **BGS 10**: 3 sales, newest 2026-09-10 at $901
+- **BGS 9.5**: 6 sales, newest 2026-04-26 at $826
+- **BGS 9**: 1 sale, newest 2026-02-13 at $251
+- **CGC 6.5**: 1 sale, newest 2026-05-11 at $174
+- **CGC 7.5**: 2 sales, newest 2026-11-07 at $180
+- **CGC Authentic**: 2 sales, newest 2026-07-12 at $174
+- **CGC Pristine 10**: 13 sales, newest 2026-11-29 at $552
 
 ## 2019 Pokémon Japanese Sun & Moon Promo Center Gardevoir #408
 `gardevoir-sm-promo-center-408` · checked 2026-12-11 · https://alt.xyz/itm/7ed5a37b-a588-4990-902d-102667d8f980/sold
@@ -51562,9 +51581,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 4 sales, newest 2026-10-25 at $178
 
 ## 2023 Pokémon Crown Zenith Origin Forme Palkia VSTAR #GG67 Galarian Gallery Secret Rare
-`origin-forme-palkia-vstar-crown-zenith-gg67` · checked 2026-12-06 · Alt (90-day), Goldin, Heritage
+`origin-forme-palkia-vstar-crown-zenith-gg67` · checked 2026-12-11 · Alt (90-day), Goldin, Heritage, https://alt.xyz/itm/eb6aa5d0-8542-4b76-835d-3d238cbe1d77/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-04 at $294
+- **PSA 10**: 15 sales, newest 2026-12-09 at $250
+- **PSA 9**: 16 sales, newest 2026-12-08 at $90
+- **PSA 8**: 16 sales, newest 2026-11-23 at $90
+- **PSA 7**: 5 sales, newest 2026-11-05 at $64
+- **PSA 6**: 3 sales, newest 2026-12-09 at $55
+- **PSA 1**: 1 sale, newest 2025-12-19 at $120
+- **CGC 10**: 13 sales, newest 2026-12-02 at $145
+- **CGC 9.5**: 16 sales, newest 2026-12-06 at $67
+- **CGC 9**: 15 sales, newest 2026-11-29 at $67
+- **CGC 8.5**: 15 sales, newest 2026-12-04 at $80
+- **CGC 8**: 3 sales, newest 2026-09-13 at $96
+- **BGS 10**: 3 sales, newest 2026-12-07 at $324
+- **BGS 9.5**: 12 sales, newest 2026-11-12 at $140
+- **BGS 9**: 4 sales, newest 2026-06-11 at $150
+- **BGS Black Label 10**: 1 sale, newest 2025-12-21 at $2,550
+- **CGC 5.5**: 1 sale, newest 2026-02-15 at $55
+- **CGC 6**: 1 sale, newest 2026-09-20 at $91
+- **CGC 6.5**: 1 sale, newest 2026-02-25 at $60
+- **CGC 7.5**: 4 sales, newest 2026-11-07 at $79
+- **CGC Authentic**: 1 sale, newest 2026-11-15 at $86
+- **CGC Pristine 10**: 16 sales, newest 2026-11-28 at $380
+- **SGC 10**: 3 sales, newest 2026-07-17 at $210
+- **SGC 9**: 1 sale, newest 2026-05-31 at $99
+- **SGC 9.5**: 3 sales, newest 2026-09-25 at $100
 
 ## 2023 Pokémon Crown Zenith Pikachu #GG30 Galarian Gallery
 `pikachu-crown-zenith-gg30` · checked 2026-12-06 · Fanatics Collect, Goldin, Heritage
