@@ -2267,6 +2267,7 @@ function drawDetail() {   // the details card: dark glass, the number first, pri
     top.append(el("span", "v2chip", myG), el("span", "v2cap", vh ? vh.cap : mk && (mk.cap || (/^✓? ?Market/.test(mk.label || "") ? "Market" : "")) || "Estimate")); if (window.CVMarket && CVMarket.ruleBtn) top.append(CVMarket.ruleBtn());   // 11 Dec: "i" opens how we price a slab
     L.append(top, el("div", "v2big", vh ? vh.big : mk ? mk.text : est ? money(est.v) : data.pending ? "Checking…" : "—"),
       el("div", "v2meta", vh ? vh.meta : mk ? (mk.meta || mk.sub || "") : est ? "from nearby grades" : data.pending ? "new card · checked tonight" : "no sales yet")); }
+  if (window.CVMarket && CVMarket.nfaLine) L.append(CVMarket.nfaLine());   // 11 Dec: not financial advice
   hd.append(L, x); info.append(hd, el("div", "v2name", s.name || "")); { const fw = s.foil && s.foil.front && s.foil.front.why; if (fw) { const fl = el("div", "v2meta", "Holo pattern: " + fw); fl.style.cssText = "margin-top:6px;font-size:12px;opacity:.75"; info.append(fl); } }
   const tabs = el("div", "v2tabs");
   [["market", "Market", "value"], ["sales", "Sales", "sales"], ["live", "Live", "live"], ["related", "Related", "related"], ["story", "History", "history"]].forEach(([id, t, tab]) => {

@@ -541,6 +541,7 @@ body.visiting #tbSettings { display: none; }
 .gbtn svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; }
 .gbtn:disabled { opacity: .5; }
 .glink { border: 0; background: none; color: #6d7178; font: 700 13px Poppins, sans-serif; margin-top: 14px; cursor: pointer; text-decoration: underline; }
+.glegal { font: 500 11.5px/1.5 Poppins, sans-serif; color: #8a8f99; margin-top: 14px; text-align: center; } .glegal a { color: #555; }
 .gerr { color: #e80012; font: 700 13px Poppins, sans-serif; min-height: 18px; margin-top: 12px; }
 .gnote { font: 600 11.5px/1.4 Poppins, sans-serif !important; color: #9a9da3 !important; margin-top: 16px !important; }
 
@@ -973,6 +974,7 @@ window.__fitBrand = function () { const h = document.querySelector(".brand h1");
     <div class="gword">code</div>
     <div id="gateBody"></div>
     <p class="gerr" id="gateErr" role="alert"></p>
+    <p class="glegal">By continuing, you agree to our <a href="https://crackthehiddencode.com/terms" target="_blank" rel="noopener">Terms of use</a> and <a href="https://crackthehiddencode.com/privacy" target="_blank" rel="noopener">Privacy policy</a>.</p>
   </div>
 </div>
 <script src="config.js"></script><script src="sync.js"></script><script src="social.js"></script><script src="foil.js"></script><script src="market.js"></script><script src="vlist.js"></script>
@@ -2596,6 +2598,7 @@ function cvDetail() {   // the details card: dark, visual. Price bars by grade (
     top.append(el("span", "v2chip", myG), el("span", "v2cap", vh ? vh.cap : est && est.last5 ? "Market" : "Estimate")); if (window.CVMarket && CVMarket.ruleBtn) top.append(CVMarket.ruleBtn());   // 11 Dec: "i" opens how we price a slab
     L.append(top, el("div", "v2big", vh ? vh.big : est ? est.t : "—"), el("div", "v2meta", vh ? vh.meta : est && est.m ? est.m.meta : est && est.br ? est.sub : ""));
   }
+  if (window.CVMarket && CVMarket.nfaLine) L.append(CVMarket.nfaLine());   // 11 Dec: not financial advice
   hd.append(L, x); cvDrawer.append(hd);
   // tabs
   const tabs = el("div", "seg2 v2tabs");

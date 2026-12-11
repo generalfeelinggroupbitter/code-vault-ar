@@ -596,6 +596,7 @@ input, textarea, select { font-size: 16px !important; }
 .big.danger { background: #e80012; color: #fff; }
 .reportbtn { color: #8a8f99; }
 .thcmod .reportbtn { background: none; border: 0; font-size: 12px; padding: 2px 0; }
+.legal { text-align: center; font-size: 12px; color: #9aa0ab; margin: 6px 0 24px; } .legal a { color: #8a8f99; }
 </style>
 <script src="config.js"></script><script src="sync.js"></script><script src="gallery.js"></script><script src="market.js"></script><script src="plans.js"></script><script>window.CV_SOCIAL_MANUAL = true;</script><script src="social.js"></script>
 </head>
@@ -2166,6 +2167,7 @@ function renderMe(main) {
     box.append(go_, no); del.replaceWith(box);
   });
   main.append(del);
+  const lg = el("p", "legal"); lg.innerHTML = '<a href="https://crackthehiddencode.com/terms" target="_blank" rel="noopener">Terms of use</a> · <a href="https://crackthehiddencode.com/privacy" target="_blank" rel="noopener">Privacy policy</a> · <a href="https://crackthehiddencode.com/support" target="_blank" rel="noopener">Support</a>'; main.append(lg);
 }
 
 /* ---------- Code Name › Subscription plans (owner, 9 Dec 2026 17:37) ---------- */
@@ -2192,7 +2194,10 @@ function renderPlans(main) {
     if (p.id === cur.id || p.id === "free") b.disabled = true; else b.addEventListener("click", () => toast("Subscriptions open when Code Vault launches on the App Store and Google Play"));
     c.append(b); box.append(c);
   });
-  main.append(box, el("div", "plannote", CVPlans.LAUNCH_NOTE));   // 10 Dec 17:06 (owner): the free trial and creator codes come from Apple and Google at launch, not the app
+  main.append(box, el("div", "plannote", CVPlans.LAUNCH_NOTE));
+  // Apple 3.1.2: auto-renew terms and links next to the plans (11 Dec 2026)
+  main.append(el("div", "plannote", "Plus and Unlimited are monthly subscriptions that renew automatically until you cancel. Payment is charged to your Apple ID or Google Play account. Cancel any time, at least 24 hours before renewal, in your account settings."));
+  const pl = el("p", "legal"); pl.innerHTML = '<a href="https://crackthehiddencode.com/terms" target="_blank" rel="noopener">Terms of use</a> · <a href="https://crackthehiddencode.com/privacy" target="_blank" rel="noopener">Privacy policy</a>'; main.append(pl);   // 10 Dec 17:06 (owner): the free trial and creator codes come from Apple and Google at launch, not the app
 }
 
 /* ---------- routing ---------- */

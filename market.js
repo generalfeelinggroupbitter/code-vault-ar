@@ -337,5 +337,8 @@
   function ruleBtn() { const i = document.createElement("button"); i.type = "button"; i.className = "cvrulei"; i.textContent = "i"; i.setAttribute("aria-label", "How we price a slab");
     i.style.cssText = "margin-left:6px;width:18px;height:18px;border-radius:50%;border:1.5px solid currentColor;background:none;color:inherit;font:700 11px/15px Georgia,serif;padding:0;vertical-align:middle;opacity:.75;cursor:pointer";
     i.addEventListener("click", (e) => { e.stopPropagation(); ruleSheet(); }); return i; }
-  window.CVMarket = { of, ruleSheet, ruleBtn, confidence, confBar, money, vendor, setVendor, vendorBox, vendorHead, salesView, popBar, SIX_MONTHS_DAYS: 31, RECENT_DAYS: 31 };
+  // owner, 11 Dec 2026 15:01: say plainly, wherever a price shows, that it's information only and not financial advice
+  function nfaLine() { const n = document.createElement("div"); n.className = "cvnfa"; n.textContent = "From past sales, for information only · not financial advice";
+    n.style.cssText = "font:500 10.5px/1.3 Poppins,sans-serif;opacity:.6;margin-top:4px;letter-spacing:0;text-transform:none"; return n; }
+  window.CVMarket = { of, ruleSheet, ruleBtn, nfaLine, confidence, confBar, money, vendor, setVendor, vendorBox, vendorHead, salesView, popBar, SIX_MONTHS_DAYS: 31, RECENT_DAYS: 31 };
 })();
