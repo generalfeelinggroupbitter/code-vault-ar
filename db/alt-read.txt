@@ -5259,3 +5259,5 @@ vaporeon-ex-delta-species-reverse-holo-18 | ONEREAD-DONE | 2026-12-11 | replaced
 vaporeon-ex-ex-delta-species-holo-110 | ONEREAD-DONE | 2026-12-11 | replaced 6 sales of the last 12 months with 140 from Alt; pop 36 grades
 vaporeon-ex-sar-japanese-terastal-festival-205 | ONEREAD-DONE | 2026-12-11 | replaced 3 sales of the last 12 months with 136 from Alt; pop 31 grades
 vaporeon-ex-unseen-forces-holo-19 | ONEREAD-DONE | 2026-12-11 | replaced 4 sales of the last 12 months with 86 from Alt; pop 33 grades
+vaporeon-ex-unseen-forces-reverse-holo-19 | ONEREAD-DONE | 2026-12-11 | replaced 3 sales of the last 12 months with 65 from Alt; pop 29 grades
+vaporeon-gold-star-ex-power-keepers-holo-102 | ONEREAD-DONE | 2026-12-11 | replaced 24 sales of the last 12 months with 207 from Alt; pop 52 grades

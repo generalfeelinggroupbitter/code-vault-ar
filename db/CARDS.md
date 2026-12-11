@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 236072 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 236317 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -37655,12 +37655,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-10-10 at $550
 
 ## 2005 Pokémon EX Unseen Forces Vaporeon #19 Reverse Holo
-`vaporeon-ex-unseen-forces-reverse-holo-19` · checked 2026-12-06 · Fanatics, Goldin, Heritage, eBay
+`vaporeon-ex-unseen-forces-reverse-holo-19` · checked 2026-12-11 · Fanatics, Goldin, Heritage, eBay, https://alt.xyz/itm/e6e39c01-7613-4638-8d06-43d50a9f2fe4/sold
 
-- **PSA 10**: 1 sale, newest 2023-12-07 at $220
-- **PSA 9**: 2 sales, newest 2026-03-12 at $340
-- **CGC 10**: 1 sale, newest 2026-02-15 at $476
-- **BGS 9**: 1 sale, newest 2026-11-20 at $450
+- **PSA 10**: 4 sales, newest 2026-11-01 at $8,100
+- **PSA 9**: 16 sales, newest 2026-12-06 at $900
+- **PSA 8**: 14 sales, newest 2026-11-22 at $570
+- **PSA 7**: 4 sales, newest 2026-10-28 at $300
+- **PSA 6**: 1 sale, newest 2026-06-14 at $60
+- **PSA 5**: 3 sales, newest 2026-10-26 at $252
+- **PSA 1**: 4 sales, newest 2026-12-06 at $173
+- **CGC 10**: 4 sales, newest 2026-09-09 at $1,044
+- **CGC 9.5**: 1 sale, newest 2026-01-04 at $186
+- **CGC 9**: 6 sales, newest 2026-09-28 at $250
+- **CGC 8.5**: 5 sales, newest 2026-11-20 at $275
+- **CGC 8**: 1 sale, newest 2026-08-09 at $101
+- **BGS 9**: 2 sales, newest 2026-08-06 at $265
+- **BGS 8**: 1 sale, newest 2026-11-07 at $322
+- **CGC 4.5**: 1 sale, newest 2026-08-02 at $62
 
 ## 2005 Pokémon EX Unseen Forces Wooper #79 Reverse Holo
 `wooper-ex-unseen-forces-reverse-holo-79` · checked 2026-12-06 · Fanatics, Goldin, Heritage, eBay
@@ -43654,19 +43665,43 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2026-01-03 at $125
 
 ## 2007 Pokémon EX Power Keepers Vaporeon Gold Star #102 Holo
-`vaporeon-gold-star-ex-power-keepers-holo-102` · checked 2026-12-06 · Heritage, eBay, Fanatics
+`vaporeon-gold-star-ex-power-keepers-holo-102` · checked 2026-12-11 · Heritage, eBay, Fanatics, https://alt.xyz/itm/e5280c83-2fec-4f2d-813e-18a17e8cb940/sold
 
-- **PSA 10**: 1 sale, newest 2026-02-24 at $25,000
-- **PSA 9**: 2 sales, newest 2026-03-20 at $3,550
-- **PSA 8**: 5 sales, newest 2026-03-09 at $1,999
-- **PSA 7**: 5 sales, newest 2026-09-04 at $2,600
-- **PSA 6**: 4 sales, newest 2026-11-30 at $1,920
-- **PSA 5**: 8 sales, newest 2026-12-04 at $1,700
-- **PSA 4**: 2 sales, newest 2026-07-02 at $1,200
-- **PSA 3**: 1 sale, newest 2024-05-10 at $325
-- **PSA 2**: 1 sale, newest 2026-11-23 at $2,160
-- **PSA 1**: 2 sales, newest 2026-11-30 at $1,050
-- **CGC 9**: 1 sale, newest 2022-06-11 at $630
+- **PSA 10**: 11 sales, newest 2026-11-05 at $73,800
+- **PSA 9**: 15 sales, newest 2026-11-05 at $8,263
+- **PSA 8**: 16 sales, newest 2026-12-06 at $4,340
+- **PSA 7**: 14 sales, newest 2026-12-09 at $4,198
+- **PSA 6**: 13 sales, newest 2026-12-02 at $2,499
+- **PSA 5**: 14 sales, newest 2026-12-04 at $2,100
+- **PSA 4**: 14 sales, newest 2026-12-01 at $1,334
+- **PSA 3**: 16 sales, newest 2026-12-06 at $1,250
+- **PSA 2**: 14 sales, newest 2026-12-01 at $1,800
+- **PSA 1**: 15 sales, newest 2026-12-06 at $1,275
+- **CGC 10**: 4 sales, newest 2026-09-03 at $11,500
+- **CGC 9**: 6 sales, newest 2026-12-06 at $2,760
+- **CGC 8.5**: 4 sales, newest 2026-11-13 at $3,100
+- **CGC 8**: 5 sales, newest 2026-11-07 at $3,250
+- **BGS 9.5**: 4 sales, newest 2026-09-10 at $7,100
+- **BGS 9**: 8 sales, newest 2026-12-09 at $3,100
+- **BGS 8.5**: 5 sales, newest 2026-09-29 at $4,201
+- **BGS 8**: 2 sales, newest 2026-08-20 at $2,340
+- **BGS 4**: 1 sale, newest 2025-12-26 at $615
+- **BGS 6**: 1 sale, newest 2026-12-02 at $1,377
+- **BGS 6.5**: 1 sale, newest 2026-03-02 at $809
+- **BGS 7.5**: 6 sales, newest 2026-07-20 at $2,000
+- **BGS Authentic**: 1 sale, newest 2026-09-29 at $2,750
+- **CGC 3**: 1 sale, newest 2026-03-09 at $675
+- **CGC 3.5**: 1 sale, newest 2026-11-19 at $1,000
+- **CGC 4**: 1 sale, newest 2026-09-04 at $1,050
+- **CGC 5**: 3 sales, newest 2026-11-08 at $2,000
+- **CGC 5.5**: 3 sales, newest 2026-11-16 at $1,626
+- **CGC 6**: 2 sales, newest 2026-09-20 at $2,149
+- **CGC 6.5**: 4 sales, newest 2026-11-01 at $2,350
+- **CGC 7.5**: 2 sales, newest 2026-11-15 at $2,250
+- **CGC Authentic**: 1 sale, newest 2026-07-12 at $7,930
+- **CGC Pristine 10**: 2 sales, newest 2026-11-01 at $90,000
+- **PSA 1.5**: 1 sale, newest 2026-10-13 at $3,600
+- **PSA 8.5**: 4 sales, newest 2026-11-26 at $4,800
 
 ## 2007 Pokémon EX Power Keepers Vigoroth #41 Reverse Holo
 `vigoroth-ex-power-keepers-reverse-holo-41` · checked 2026-12-08 · eBay
