@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 240692 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 240817 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -36822,10 +36822,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 1 sale, newest 2026-06-22 at $457
 
 ## 2005 Pokémon EX Emerald Zigzagoon #74 Reverse Holo
-`zigzagoon-ex-emerald-reverse-holo-74` · checked 2026-12-08 · eBay
+`zigzagoon-ex-emerald-reverse-holo-74` · checked 2026-12-11 · eBay, https://alt.xyz/itm/7700be06-228c-48ae-bd37-a1fc5fe5fb21/sold
 
-- **PSA 10**: 1 sale, newest 2026-02-05 at $400
-- **CGC 7**: 1 sale, newest 2026-11-30 at $59
+- **PSA 10**: 4 sales, newest 2026-03-24 at $1,081
+- **PSA 9**: 7 sales, newest 2026-12-07 at $273
+- **PSA 8**: 5 sales, newest 2026-10-15 at $300
+- **PSA 7**: 1 sale, newest 2026-03-03 at $70
+- **PSA 6**: 1 sale, newest 2026-04-01 at $45
+- **CGC 10**: 9 sales, newest 2026-11-19 at $500
+- **CGC 9**: 2 sales, newest 2026-12-08 at $118
+- **CGC 8.5**: 1 sale, newest 2026-11-15 at $74
+- **CGC 7**: 1 sale, newest 2026-11-29 at $59
+- **CGC Pristine 10**: 3 sales, newest 2026-12-03 at $810
 
 ## 2005 Pokémon EX Unseen Forces Ampharos #1 Holo
 `ampharos-ex-unseen-forces-holo-1` · checked 2026-12-09 · eBay, Goldin, Heritage, https://alt.xyz/itm/8ef00f5a-03fe-4364-8732-c7dc2f8de6ce/sold
@@ -48484,10 +48492,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 5 sales, newest 2026-05-17 at $113
 
 ## 2021 Pokémon Chilling Reign Zeraora V #166/198 Alternate Art
-`zeraora-v-chilling-reign-alt-art-166` · checked 2026-12-06 · -
+`zeraora-v-chilling-reign-alt-art-166` · checked 2026-12-11 · https://alt.xyz/itm/f08a7889-9d0d-4a14-9d75-8c2dd7f0e75a/sold
 
-- **PSA 10**: 11 sales, newest 2026-09-06 at $222
-- **PSA 9**: 5 sales, newest 2026-06-04 at $110
+- **PSA 10**: 24 sales, newest 2026-12-07 at $277
+- **PSA 9**: 17 sales, newest 2026-12-02 at $90
+- **PSA 8**: 10 sales, newest 2026-10-31 at $66
+- **PSA 5**: 1 sale, newest 2026-06-07 at $63
+- **CGC 10**: 16 sales, newest 2026-11-21 at $95
+- **CGC 9.5**: 1 sale, newest 2026-05-03 at $77
+- **CGC 9**: 13 sales, newest 2026-10-13 at $75
+- **CGC 8.5**: 4 sales, newest 2026-09-06 at $79
+- **CGC 8**: 5 sales, newest 2026-11-29 at $52
+- **CGC 7**: 1 sale, newest 2026-10-04 at $74
+- **BGS 9.5**: 2 sales, newest 2026-03-28 at $85
+- **BGS 9**: 1 sale, newest 2026-04-30 at $63
+- **BGS Black Label 10**: 1 sale, newest 2026-06-18 at $3,032
+- **CGC 7.5**: 1 sale, newest 2026-06-21 at $62
+- **CGC Pristine 10**: 8 sales, newest 2026-12-05 at $95
+- **PSA 3.5**: 1 sale, newest 2026-05-07 at $50
+- **SGC 10**: 2 sales, newest 2026-10-09 at $25
+- **SGC 9.5**: 1 sale, newest 2026-10-06 at $51
 
 ## 2021 Pokémon Evolving Skies Dragonite V #192/203 Alternate Art
 `dragonite-v-evolving-skies-alt-art-192` · checked 2026-12-06 · Alt (90 days), Fanatics Collect, Goldin, Heritage (archive)

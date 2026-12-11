@@ -5349,3 +5349,5 @@ zapdos-japanese-topsun-blue-back-145 | ONEREAD-DONE | 2026-12-11 | replaced 2 sa
 zapdos-japanese-vending-series-2-145 | ONEREAD-DONE | 2026-12-11 | replaced 9 sales of the last 12 months with 73 from Alt; pop 35 grades
 zapdos-japanese-web-1st-edition-holo-46 | ONEREAD-DONE | 2026-12-11 | replaced 7 sales of the last 12 months with 30 from Alt; pop 20 grades
 zapdos-japanese-web-holo-46 | ONEREAD-DONE | 2026-12-11 | replaced 8 sales of the last 12 months with 26 from Alt; pop 15 grades
+zeraora-v-chilling-reign-alt-art-166 | ONEREAD-DONE | 2026-12-11 | replaced 3 sales of the last 12 months with 96 from Alt; pop 32 grades
+zigzagoon-ex-emerald-reverse-holo-74 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 34 from Alt; pop 20 grades
