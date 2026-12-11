@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 256875 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 257027 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -51717,11 +51717,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 3 sales, newest 2026-09-30 at $75
 
 ## 2023 Pokémon Crown Zenith Raikou V #GG41 Galarian Gallery
-`raikou-v-crown-zenith-gg41` · checked 2026-12-06 · Fanatics Collect, Goldin, Heritage
+`raikou-v-crown-zenith-gg41` · checked 2026-12-11 · Fanatics Collect, Goldin, Heritage, https://alt.xyz/itm/2a5beb3f-7af1-4fa8-a17f-998d7c743584/sold
 
-- **PSA 9**: 1 sale, newest 2026-11-26 at $53
-- **CGC 10**: 1 sale, newest 2026-12-05 at $66
-- **CGC Pristine 10**: 1 sale, newest 2026-07-29 at $209
+- **PSA 10**: 16 sales, newest 2026-12-11 at $180
+- **PSA 9**: 15 sales, newest 2026-12-10 at $42
+- **PSA 8**: 14 sales, newest 2026-12-05 at $40
+- **PSA 7**: 1 sale, newest 2026-09-04 at $35
+- **PSA 6**: 2 sales, newest 2026-09-27 at $55
+- **PSA 1**: 1 sale, newest 2026-12-06 at $90
+- **CGC 10**: 15 sales, newest 2026-12-06 at $75
+- **CGC 9.5**: 16 sales, newest 2026-11-29 at $38
+- **CGC 9**: 13 sales, newest 2026-12-02 at $36
+- **CGC 8.5**: 8 sales, newest 2026-08-26 at $72
+- **CGC 8**: 7 sales, newest 2026-11-10 at $23
+- **BGS 10**: 1 sale, newest 2026-07-19 at $365
+- **BGS 9.5**: 7 sales, newest 2026-09-23 at $150
+- **BGS 9**: 2 sales, newest 2026-02-11 at $38
+- **BGS 8.5**: 3 sales, newest 2026-12-03 at $40
+- **CGC 5.5**: 1 sale, newest 2026-03-24 at $55
+- **CGC 6**: 1 sale, newest 2026-03-01 at $20
+- **CGC 7.5**: 3 sales, newest 2026-09-18 at $40
+- **CGC Authentic**: 4 sales, newest 2026-08-23 at $40
+- **CGC Pristine 10**: 16 sales, newest 2026-12-05 at $160
+- **SGC 10**: 7 sales, newest 2026-10-18 at $154
+- **SGC 9**: 2 sales, newest 2026-08-28 at $40
 
 ## 2023 Pokémon Crown Zenith Riolu #GG26 Galarian Gallery
 `riolu-crown-zenith-gg26` · checked 2026-12-06 · Fanatics Collect, Goldin, Heritage
