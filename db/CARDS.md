@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 249721 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 249919 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -48193,10 +48193,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 4.5**: 1 sale, newest 2026-11-30 at $70
 
 ## 2010 Pokémon Japanese Reviving Legends 1st Edition Espeon #24 Holo
-`espeon-japanese-reviving-legends-1st-edition-holo-24` · checked 2026-12-05 · -
+`espeon-japanese-reviving-legends-1st-edition-holo-24` · checked 2026-12-11 · https://alt.xyz/itm/55bff4c9-e0a5-451e-986a-2022c569e57e/sold
 
-- **PSA 10**: 1 sale, newest 2024-01-07 at $180
-- **PSA 9**: 1 sale, newest 2024-03-03 at $55
+- **PSA 10**: 16 sales, newest 2026-12-07 at $735
+- **PSA 9**: 17 sales, newest 2026-12-01 at $300
+- **PSA 8**: 8 sales, newest 2026-11-19 at $139
+- **PSA 7**: 4 sales, newest 2026-12-09 at $80
+- **PSA 6**: 2 sales, newest 2026-08-31 at $42
+- **PSA 5**: 1 sale, newest 2026-09-07 at $40
+- **PSA 4**: 1 sale, newest 2026-03-22 at $22
+- **BGS 10**: 2 sales, newest 2026-11-15 at $610
+- **BGS 9**: 1 sale, newest 2026-08-09 at $94
 
 ## 2010 Pokémon Japanese Reviving Legends 1st Edition Raikou & Suicune LEGEND (Top) #67 Holo
 `raikou-suicune-legend-japanese-reviving-legends-1st-edition-holo-67` · checked 2026-12-05 · -
@@ -51650,10 +51657,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 8 sales, newest 2026-10-18 at $276
 
 ## 2023 Pokémon Scarlet & Violet 151 Erika's Invitation #203/165 Special Illustration Rare
-`erikas-invitation-scarlet-violet-151-special-illustration-rare-203` · checked 2026-12-06 · eBay sold
+`erikas-invitation-scarlet-violet-151-special-illustration-rare-203` · checked 2026-12-11 · eBay sold, https://alt.xyz/itm/5dd4d367-48db-460c-8307-5f5e1e5b418a/sold
 > ⚠️ PSA 10 sale of $800 on 2026-05-01 is far from the usual $100 (left out of the price)
 
-- **PSA 10**: 18 sales, newest 2026-09-02 at $115
+- **PSA 10**: 25 sales, newest 2026-12-10 at $85
+- **PSA 9**: 16 sales, newest 2026-12-09 at $19
+- **PSA 8**: 15 sales, newest 2026-11-29 at $19
+- **PSA 7**: 9 sales, newest 2026-09-22 at $13
+- **PSA 6**: 4 sales, newest 2026-09-22 at $20
+- **CGC 10**: 15 sales, newest 2026-12-07 at $27
+- **CGC 9.5**: 16 sales, newest 2026-11-23 at $15
+- **CGC 9**: 16 sales, newest 2026-11-17 at $22
+- **CGC 8.5**: 7 sales, newest 2026-08-16 at $16
+- **CGC 8**: 3 sales, newest 2026-11-24 at $30
+- **CGC 7**: 1 sale, newest 2026-10-04 at $11
+- **BGS 9.5**: 5 sales, newest 2026-09-05 at $35
+- **BGS 9**: 4 sales, newest 2026-11-01 at $14
+- **CGC Authentic**: 6 sales, newest 2026-10-25 at $12
+- **CGC Pristine 10**: 15 sales, newest 2026-11-24 at $150
+- **PSA 8.5**: 2 sales, newest 2026-02-22 at $22
+- **PSA Authentic**: 3 sales, newest 2026-03-10 at $145
+- **SGC 10**: 3 sales, newest 2026-06-07 at $23
+- **SGC 9**: 1 sale, newest 2026-09-05 at $14
 
 ## 2023 Pokémon Scarlet & Violet 151 Giovanni's Charisma #204/165 Special Illustration Rare
 `giovannis-charisma-scarlet-violet-151-special-illustration-rare-204` · checked 2026-12-06 · Fanatics sales history
