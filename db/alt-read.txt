@@ -5688,3 +5688,5 @@ celebi-japanese-miracle-crystal-gold-star-004 | ONEREAD-DONE | 2026-12-12 | repl
 celebi-japanese-miracle-crystal-gold-star-1st-edition-004 | ONEREAD-DONE | 2026-12-12 | replaced 5 sales of the last 12 months with 57 from Alt; pop 38 grades
 chansey-twilight-masquerade-illustration-rare-187 | ONEREAD-DONE | 2026-12-12 | replaced 3 sales of the last 12 months with 134 from Alt; pop 31 grades
 charizard-bandai-carddass-vending-1996-green-prism-6 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 173 from Alt; pop 40 grades
+charizard-chr-japanese-vmax-climax-187 | ONEREAD-DONE | 2026-12-12 | replaced 5 sales of the last 12 months with 161 from Alt; pop 31 grades
+charizard-ex-holo-japanese-shiny-treasure-115 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 208 from Alt; pop 29 grades

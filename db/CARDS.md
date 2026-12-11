@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 261809 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 262172 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -50663,9 +50663,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 4 sales, newest 2026-09-23 at $34
 
 ## 2021 Pokémon Japanese VMAX Climax Charizard CHR #187/184
-`charizard-chr-japanese-vmax-climax-187` · checked 2026-12-07 · -
+`charizard-chr-japanese-vmax-climax-187` · checked 2026-12-12 · https://alt.xyz/itm/3e5b5cd2-3962-4ad5-9c7b-eddd85378093/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-04 at $90
+- **PSA 10**: 17 sales, newest 2026-12-10 at $70
+- **PSA 9**: 11 sales, newest 2026-12-02 at $34
+- **PSA 8**: 8 sales, newest 2026-11-24 at $19
+- **PSA 7**: 1 sale, newest 2026-12-03 at $18
+- **PSA 6**: 1 sale, newest 2026-09-26 at $20
+- **CGC 10**: 16 sales, newest 2026-12-06 at $35
+- **CGC 9.5**: 10 sales, newest 2026-10-27 at $35
+- **CGC 9**: 14 sales, newest 2026-11-19 at $22
+- **CGC 8.5**: 11 sales, newest 2026-11-06 at $17
+- **CGC 8**: 4 sales, newest 2026-10-05 at $26
+- **BGS 10**: 15 sales, newest 2026-10-08 at $120
+- **BGS 9.5**: 16 sales, newest 2026-10-18 at $36
+- **BGS 9**: 3 sales, newest 2026-09-10 at $38
+- **BGS Black Label 10**: 5 sales, newest 2026-07-08 at $1,194
+- **CGC 6.5**: 1 sale, newest 2026-11-23 at $10
+- **CGC 7.5**: 7 sales, newest 2026-11-01 at $10
+- **CGC Authentic**: 6 sales, newest 2026-09-13 at $22
+- **CGC Pristine 10**: 14 sales, newest 2026-12-08 at $55
+- **SGC 10**: 2 sales, newest 2026-06-27 at $31
 
 ## 2021 Pokémon Japanese VMAX Climax Gloria #276/184 Full Art
 `gloria-japanese-vmax-climax-full-art-276` · checked 2026-12-07 · -
@@ -52800,10 +52818,34 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2026-11-23 at $64
 
 ## 2023 Pokémon Japanese Shiny Treasure ex Charizard ex #115 Holo
-`charizard-ex-holo-japanese-shiny-treasure-115` · checked 2026-12-07 · -
+`charizard-ex-holo-japanese-shiny-treasure-115` · checked 2026-12-12 · https://alt.xyz/itm/eee8d692-5672-4632-9e96-b0867589b232/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-04 at $52
-- **CGC 10**: 1 sale, newest 2025-10-17 at $74
+- **PSA 10**: 15 sales, newest 2026-12-10 at $70
+- **PSA 9**: 13 sales, newest 2026-12-10 at $35
+- **PSA 8**: 1 sale, newest 2026-01-14 at $18
+- **PSA 7**: 1 sale, newest 2026-09-01 at $15
+- **PSA 5**: 1 sale, newest 2026-02-03 at $15
+- **CGC 10**: 12 sales, newest 2026-12-09 at $27
+- **CGC 9.5**: 16 sales, newest 2026-12-09 at $3
+- **CGC 9**: 13 sales, newest 2026-12-09 at $12
+- **CGC 8.5**: 14 sales, newest 2026-12-09 at $6
+- **CGC 8**: 16 sales, newest 2026-12-10 at $7
+- **CGC 7**: 6 sales, newest 2026-09-16 at $7
+- **BGS 10**: 2 sales, newest 2026-12-02 at $75
+- **BGS 9.5**: 16 sales, newest 2026-12-10 at $25
+- **BGS 9**: 3 sales, newest 2026-07-27 at $30
+- **BGS 8.5**: 1 sale, newest 2026-08-15 at $13
+- **BGS Authentic**: 1 sale, newest 2026-04-19 at $68
+- **CGC 5.5**: 3 sales, newest 2026-09-22 at $6
+- **CGC 6**: 3 sales, newest 2026-08-13 at $11
+- **CGC 6.5**: 11 sales, newest 2026-10-06 at $8
+- **CGC 7.5**: 10 sales, newest 2026-10-22 at $10
+- **CGC Authentic**: 15 sales, newest 2026-11-29 at $6
+- **CGC Pristine 10**: 13 sales, newest 2026-12-10 at $21
+- **SGC 10**: 15 sales, newest 2026-10-18 at $10
+- **SGC 9**: 1 sale, newest 2026-01-28 at $6
+- **SGC 9.5**: 6 sales, newest 2026-11-25 at $11
+- **SGC Authentic**: 1 sale, newest 2026-03-08 at $34
 
 ## 2023 Pokémon Japanese Shiny Treasure ex Charizard ex #331/190 Shiny Full Art
 `charizard-ex-fa-shiny-japanese-shiny-treasure-331` · checked 2026-12-07 · -
