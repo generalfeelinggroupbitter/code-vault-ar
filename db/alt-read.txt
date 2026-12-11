@@ -5467,3 +5467,5 @@ blastoise-japanese-base-expansion-pack-1st-edition-holo-108 | ONEREAD-DONE | 202
 blissey-japanese-heartgold-collection-1st-edition-holo-54 | ONEREAD-DONE | 2026-12-11 | replaced 90 sales of the last 12 months with 58 from Alt; pop 27 grades
 buck-s-training-legends-awakened-prerelease-staff-130 | ONEREAD-DONE | 2026-12-11 | replaced 4 sales of the last 12 months with 7 from Alt; pop 13 grades
 bulbasaur-ar-japanese-151-166 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 193 from Alt; pop 36 grades
+bulbasaur-ar-japanese-mega-brave-64 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 200 from Alt; pop 30 grades
+charizard-celebrations-classic-collection-holo-4 | ONEREAD-DONE | 2026-12-11 | replaced 120 sales of the last 12 months with 228 from Alt; pop 46 grades

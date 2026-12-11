@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 246254 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 246561 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -48789,13 +48789,43 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-12-06 at $110
 
 ## 2021 Pokémon Celebrations Classic Collection Charizard #4/102 Holo
-`charizard-celebrations-classic-collection-holo-4` · checked 2026-12-06 · eBay (3-year)
+`charizard-celebrations-classic-collection-holo-4` · checked 2026-12-11 · eBay (3-year), https://alt.xyz/itm/c9479f7e-ab38-47e8-9e72-446bdbba1cbf/sold
 > ⚠️ PSA 10 sale of $2,275 on 2026-10-10 is far from the usual $535 (left out of the price)
 
-- **PSA 10**: 112 sales, newest 2026-12-05 at $419
-- **PSA 9**: 3 sales, newest 2026-11-29 at $169
-- **CGC 10**: 2 sales, newest 2026-12-02 at $178
-- **CGC Pristine 10**: 2 sales, newest 2026-11-30 at $384
+- **PSA 10**: 9 sales, newest 2026-12-10 at $370
+- **PSA 9**: 15 sales, newest 2026-12-10 at $133
+- **PSA 8**: 16 sales, newest 2026-12-10 at $118
+- **PSA 7**: 14 sales, newest 2026-11-05 at $180
+- **PSA 6**: 2 sales, newest 2026-03-01 at $98
+- **PSA 5**: 1 sale, newest 2026-07-21 at $133
+- **PSA 4**: 1 sale, newest 2026-05-28 at $85
+- **PSA 3**: 1 sale, newest 2026-10-15 at $185
+- **PSA 2**: 1 sale, newest 2026-03-13 at $150
+- **PSA 1**: 3 sales, newest 2026-10-15 at $168
+- **CGC 10**: 14 sales, newest 2026-12-08 at $178
+- **CGC 9.5**: 15 sales, newest 2026-12-07 at $123
+- **CGC 9**: 14 sales, newest 2026-12-09 at $175
+- **CGC 8.5**: 15 sales, newest 2026-11-08 at $86
+- **CGC 8**: 13 sales, newest 2026-12-03 at $140
+- **CGC 7**: 1 sale, newest 2026-07-26 at $96
+- **BGS 10**: 10 sales, newest 2026-09-15 at $855
+- **BGS 9.5**: 14 sales, newest 2026-12-06 at $365
+- **BGS 9**: 10 sales, newest 2026-10-15 at $47
+- **BGS 8.5**: 1 sale, newest 2026-02-17 at $138
+- **BGS 8**: 2 sales, newest 2026-03-27 at $195
+- **BGS Black Label 10**: 3 sales, newest 2026-07-01 at $11,600
+- **CGC 4.5**: 1 sale, newest 2026-02-03 at $80
+- **CGC 6**: 1 sale, newest 2026-03-22 at $74
+- **CGC 7.5**: 2 sales, newest 2026-09-20 at $126
+- **CGC Authentic**: 8 sales, newest 2026-09-20 at $108
+- **CGC Pristine 10**: 16 sales, newest 2026-11-29 at $384
+- **Factory Sealed**: 1 sale, newest 2026-10-27 at $147
+- **PSA 8.5**: 3 sales, newest 2026-09-12 at $160
+- **PSA Authentic**: 2 sales, newest 2026-10-03 at $225
+- **SGC 10**: 11 sales, newest 2026-11-28 at $163
+- **SGC 7**: 1 sale, newest 2026-06-30 at $115
+- **SGC 9**: 3 sales, newest 2026-07-02 at $160
+- **SGC 9.5**: 4 sales, newest 2026-10-06 at $250
 
 ## 2021 Pokémon Celebrations Classic Collection Umbreon Gold Star #17/17 Holo
 `umbreon-gold-star-celebrations-classic-collection-holo-17` · checked 2026-12-06 · eBay (3-year)
@@ -52641,10 +52671,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-11-21 at $85
 
 ## 2025 Pokémon Japanese Mega Brave Bulbasaur #064 AR
-`bulbasaur-ar-japanese-mega-brave-64` · checked 2026-12-07 · -
+`bulbasaur-ar-japanese-mega-brave-64` · checked 2026-12-11 · https://alt.xyz/itm/2aee0165-d7fc-4d53-9559-b4ac04d12ebd/sold
 
-- **PSA 10**: 1 sale, newest 2026-09-03 at $109
-- **BGS 10 Pristine**: 1 sale, newest 2026-12-03 at $110
+- **PSA 10**: 14 sales, newest 2026-12-09 at $50
+- **PSA 9**: 13 sales, newest 2026-12-05 at $22
+- **PSA 8**: 14 sales, newest 2026-11-27 at $30
+- **PSA 7**: 9 sales, newest 2026-12-06 at $22
+- **PSA 6**: 2 sales, newest 2026-03-21 at $17
+- **PSA 5**: 1 sale, newest 2026-02-03 at $9
+- **CGC 10**: 16 sales, newest 2026-12-09 at $22
+- **CGC 9.5**: 16 sales, newest 2026-11-30 at $7
+- **CGC 9**: 15 sales, newest 2026-12-07 at $9
+- **CGC 8.5**: 16 sales, newest 2026-12-04 at $5
+- **CGC 8**: 15 sales, newest 2026-10-13 at $19
+- **BGS 10**: 12 sales, newest 2026-12-03 at $110
+- **BGS 9.5**: 15 sales, newest 2026-12-06 at $14
+- **BGS 9**: 2 sales, newest 2026-10-18 at $15
+- **BGS Black Label 10**: 2 sales, newest 2026-05-20 at $1,180
+- **CGC 6.5**: 1 sale, newest 2026-06-19 at $13
+- **CGC 7.5**: 4 sales, newest 2026-10-30 at $9
+- **CGC Authentic**: 16 sales, newest 2026-11-08 at $12
+- **CGC Pristine 10**: 16 sales, newest 2026-12-06 at $25
+- **SGC 10**: 1 sale, newest 2026-09-16 at $50
 
 ## 2025 Pokémon Japanese Mega Brave Mega Venusaur ex #087 SAR
 `mega-venusaur-ex-sar-japanese-mega-brave-87` · checked 2026-12-07 · -
