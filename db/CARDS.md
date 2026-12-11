@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 242338 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 242347 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -38330,9 +38330,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1**: 1 sale, newest 2026-05-17 at $1,050
 
 ## 2005 Pokémon Japanese Holon Research Tower Gold Star Groudon #056 Holo Unlimited
-`groudon-japanese-holon-research-tower-gold-star-056` · checked 2026-12-05 · -
+`groudon-japanese-holon-research-tower-gold-star-056` · checked 2026-12-11 · https://alt.xyz/itm/e1bfacca-fcc7-4525-9ec2-a711c8714f77/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-23 at $19,200
+- **PSA 10**: 6 sales, newest 2026-11-22 at $19,200
+- **PSA 9**: 1 sale, newest 2026-10-25 at $5,280
+- **PSA 8**: 2 sales, newest 2026-10-18 at $3,840
+- **PSA 4**: 2 sales, newest 2026-11-15 at $1,830
+- **PSA 3**: 1 sale, newest 2026-08-17 at $1,400
+- **PSA 1**: 2 sales, newest 2026-10-11 at $1,140
+- **CGC 4**: 1 sale, newest 2026-10-24 at $1,000
 
 ## 2005 Pokémon Japanese Holon Research Tower Gold Star Kyogre #028 Holo 1st Edition
 `kyogre-japanese-holon-research-tower-gold-star-1st-edition-028` · checked 2026-12-05 · -
@@ -43285,24 +43291,39 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-12-02 at $294
 
 ## 2007 Pokémon Diamond & Pearl Secret Wonders Charizard Holo #3
-`charizard-secret-wonders-3-holo` · checked 2026-12-07 · -
+`charizard-secret-wonders-3-holo` · checked 2026-12-11 · https://alt.xyz/itm/4e21cbb4-a201-41e3-bf4f-18d436758c83/sold
 
-- **PSA 10**: 15 sales, newest 2026-11-11 at $60,100
-- **PSA 9**: 54 sales, newest 2026-11-29 at $2,400
-- **PSA 8**: 75 sales, newest 2026-12-03 at $621
-- **PSA 7**: 2 sales, newest 2026-11-23 at $650
-- **PSA 6**: 1 sale, newest 2026-10-01 at $226
-- **PSA 4**: 1 sale, newest 2026-12-01 at $100
-- **PSA 1**: 1 sale, newest 2026-10-22 at $176
+- **PSA 10**: 14 sales, newest 2026-11-11 at $60,100
+- **PSA 9**: 11 sales, newest 2026-11-29 at $2,400
+- **PSA 8**: 16 sales, newest 2026-12-07 at $455
+- **PSA 7**: 13 sales, newest 2026-11-30 at $365
+- **PSA 6**: 12 sales, newest 2026-12-03 at $170
+- **PSA 5**: 13 sales, newest 2026-10-29 at $199
+- **PSA 4**: 13 sales, newest 2026-12-01 at $100
+- **PSA 3**: 5 sales, newest 2026-11-24 at $88
+- **PSA 2**: 4 sales, newest 2026-08-07 at $57
+- **PSA 1**: 15 sales, newest 2026-11-28 at $178
 - **CGC 10**: 7 sales, newest 2026-11-08 at $5,520
 - **CGC 9.5**: 1 sale, newest 2026-07-30 at $943
 - **CGC 9**: 14 sales, newest 2026-12-02 at $811
-- **CGC 8.5**: 13 sales, newest 2026-12-06 at $360
+- **CGC 8.5**: 15 sales, newest 2026-12-06 at $360
 - **CGC 8**: 15 sales, newest 2026-11-29 at $449
+- **CGC 7**: 2 sales, newest 2026-08-13 at $201
 - **BGS 9.5**: 2 sales, newest 2026-06-17 at $2,900
 - **BGS 9**: 8 sales, newest 2026-11-11 at $1,026
 - **BGS 8.5**: 6 sales, newest 2026-10-28 at $1,100
+- **BGS 7**: 3 sales, newest 2026-10-30 at $450
+- **CGC 3**: 3 sales, newest 2026-11-17 at $100
+- **CGC 3.5**: 1 sale, newest 2026-11-27 at $99
+- **CGC 5**: 2 sales, newest 2026-09-20 at $65
+- **CGC 5.5**: 4 sales, newest 2026-07-11 at $105
+- **CGC 6**: 2 sales, newest 2026-07-26 at $103
+- **CGC 6.5**: 1 sale, newest 2026-12-08 at $220
+- **CGC 7.5**: 4 sales, newest 2026-11-01 at $288
 - **PSA 8.5**: 2 sales, newest 2026-09-29 at $1,249
+- **PSA Authentic**: 2 sales, newest 2026-06-10 at $559
+- **SGC 9.5**: 1 sale, newest 2026-11-02 at $1,776
+- **TAG 7**: 1 sale, newest 2026-04-23 at $115
 
 ## 2007 Pokémon Diamond & Pearl Secret Wonders Entei #4 Cracked Ice Holo
 `entei-secret-wonders-cracked-ice-holo-4` · checked 2026-12-07 · -

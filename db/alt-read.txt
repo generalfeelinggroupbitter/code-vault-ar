@@ -5392,3 +5392,5 @@ combusken-pop-series-4-holo-6 | MACHINE-FAIL | 2026-12-11 | no exact match in Al
 gallade-4-lv-x-japanese-half-deck-holo | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: nothing
 armaldo-ex-pop-series-1-holo-16 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 50 from Alt; pop 23 grades
 carmine-twilight-masquerade-special-illustration-rare-217 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 108 from Alt; pop 29 grades
+charizard-secret-wonders-3-holo | ONEREAD-DONE | 2026-12-11 | replaced 215 sales of the last 12 months with 210 from Alt; pop 46 grades
+groudon-japanese-holon-research-tower-gold-star-056 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 15 from Alt; pop 26 grades
