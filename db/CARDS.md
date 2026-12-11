@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 256728 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 256875 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -48506,16 +48506,31 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 3 sales, newest 2026-09-12 at $300
 
 ## 2011 Pokémon HeartGold & SoulSilver Call of Legends Raikou #SL9 Holo
-`raikou-call-of-legends-sl9-holo` · checked 2026-12-07 · -
+`raikou-call-of-legends-sl9-holo` · checked 2026-12-11 · https://alt.xyz/itm/25c5cee6-ec48-4c90-9c6b-f16d4b0eea59/sold
 
 - **PSA 10**: 5 sales, newest 2026-09-20 at $204,000
-- **PSA 9**: 31 sales, newest 2026-12-03 at $1,980
-- **PSA 8**: 24 sales, newest 2026-12-06 at $824
+- **PSA 9**: 13 sales, newest 2026-12-03 at $1,980
+- **PSA 8**: 15 sales, newest 2026-12-06 at $824
+- **PSA 7**: 16 sales, newest 2026-12-07 at $800
+- **PSA 6**: 16 sales, newest 2026-11-28 at $477
+- **PSA 5**: 10 sales, newest 2026-10-02 at $650
+- **PSA 4**: 5 sales, newest 2026-12-02 at $454
+- **PSA 3**: 1 sale, newest 2026-11-08 at $200
+- **PSA 2**: 1 sale, newest 2026-08-09 at $108
+- **PSA 1**: 11 sales, newest 2026-12-08 at $191
+- **CGC 9.5**: 1 sale, newest 2026-09-15 at $2,499
 - **CGC 8.5**: 5 sales, newest 2026-10-30 at $667
 - **CGC 8**: 7 sales, newest 2026-10-18 at $810
+- **CGC 7**: 2 sales, newest 2026-09-24 at $405
 - **BGS 9.5**: 1 sale, newest 2026-10-02 at $9,099
 - **BGS 9**: 5 sales, newest 2026-11-08 at $2,025
 - **BGS 8.5**: 1 sale, newest 2026-12-05 at $676
+- **BGS 7**: 2 sales, newest 2026-09-20 at $390
+- **CGC 4.5**: 1 sale, newest 2026-10-12 at $250
+- **CGC 5**: 1 sale, newest 2026-05-10 at $100
+- **CGC 6**: 1 sale, newest 2026-05-05 at $275
+- **CGC 6.5**: 2 sales, newest 2026-11-17 at $325
+- **CGC Authentic**: 1 sale, newest 2026-04-29 at $111
 
 ## 2011 Pokémon HeartGold & SoulSilver Call of Legends Rayquaza #SL10 Holo
 `rayquaza-call-of-legends-sl10-holo` · checked 2026-12-07 · -
@@ -48656,10 +48671,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG 6**: 1 sale, newest 2026-04-09 at $54
 
 ## 2015 Pokémon Japanese XY Promo Mega Campaign Center Poncho Wearing Pikachu #203
-`poncho-wearing-pikachu-mega-campaign-promo-center-203` · checked 2026-12-07 · -
+`poncho-wearing-pikachu-mega-campaign-promo-center-203` · checked 2026-12-11 · https://alt.xyz/itm/81022f1f-fc48-44fc-9698-04072f964d2e/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-30 at $1,860
-- **PSA 8**: 1 sale, newest 2026-11-29 at $740
+- **PSA 10**: 14 sales, newest 2026-12-08 at $1,950
+- **PSA 9**: 15 sales, newest 2026-12-09 at $810
+- **PSA 8**: 16 sales, newest 2026-12-02 at $640
+- **PSA 7**: 8 sales, newest 2026-11-18 at $660
+- **PSA 6**: 5 sales, newest 2026-08-16 at $700
+- **PSA 5**: 7 sales, newest 2026-09-27 at $515
+- **PSA 1**: 5 sales, newest 2026-10-26 at $650
+- **CGC 9**: 7 sales, newest 2026-11-15 at $780
+- **CGC 8.5**: 5 sales, newest 2026-05-09 at $1,087
+- **CGC 8**: 1 sale, newest 2026-11-30 at $800
+- **BGS 10**: 3 sales, newest 2026-11-05 at $2,095
+- **BGS 9.5**: 1 sale, newest 2025-12-26 at $603
+- **BGS 9**: 1 sale, newest 2026-06-11 at $1,188
+- **BGS Black Label 10**: 1 sale, newest 2026-01-04 at $6,600
+- **CGC 7.5**: 1 sale, newest 2026-08-30 at $550
+- **CGC Authentic**: 2 sales, newest 2026-03-15 at $690
+- **CGC Pristine 10**: 11 sales, newest 2026-12-09 at $1,475
+- **PSA 8.5**: 1 sale, newest 2026-09-04 at $899
+- **SGC 10**: 1 sale, newest 2026-09-24 at $2,112
 
 ## 2016 Pokémon Japanese Sun & Moon Promo Center Sapporo's Pikachu #5
 `sapporo-pikachu-sm-promo-center-5` · checked 2026-12-07 · -
