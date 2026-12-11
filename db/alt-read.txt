@@ -5323,3 +5323,5 @@ weedle-japanese-vending-series-1-13 | ONEREAD-DONE | 2026-12-11 | replaced 14 sa
 weepinbell-ex-legend-maker-reverse-holo-47 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 20 from Alt; pop 18 grades
 weepinbell-japanese-topsun-green-back-70 | ONEREAD-DONE | 2026-12-11 | replaced 0 sales of the last 12 months with 7 from Alt; pop 22 grades
 weepinbell-japanese-vending-series-3-70 | ONEREAD-DONE | 2026-12-11 | replaced 8 sales of the last 12 months with 69 from Alt; pop 25 grades
+weezing-ex-ruby-sapphire-reverse-holo-24 | ONEREAD-DONE | 2026-12-11 | replaced 7 sales of the last 12 months with 49 from Alt; pop 25 grades
+weezing-expedition-holo-32 | ONEREAD-DONE | 2026-12-11 | replaced 4 sales of the last 12 months with 108 from Alt; pop 32 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 239393 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 239539 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -24377,12 +24377,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1.5**: 1 sale, newest 2026-04-02 at $225
 
 ## 2002 Pokémon Expedition Holo Weezing #32/165
-`weezing-expedition-holo-32` · checked 2026-12-04 · Fanatics, Goldin
+`weezing-expedition-holo-32` · checked 2026-12-11 · Fanatics, Goldin, https://alt.xyz/itm/ef6f79ef-294c-4330-a3df-e34a848d0678/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-30 at $21,600
-- **PSA 8**: 2 sales, newest 2026-06-29 at $287
-- **PSA 7**: 1 sale, newest 2023-12-15 at $28
-- **CGC 9.5**: 1 sale, newest 2026-11-30 at $288
+- **PSA 10**: 15 sales, newest 2026-11-29 at $21,600
+- **PSA 9**: 16 sales, newest 2026-11-26 at $550
+- **PSA 8**: 15 sales, newest 2026-12-07 at $400
+- **PSA 7**: 13 sales, newest 2026-12-09 at $179
+- **PSA 6**: 6 sales, newest 2026-10-14 at $167
+- **PSA 5**: 5 sales, newest 2026-10-23 at $190
+- **PSA 4**: 2 sales, newest 2026-10-08 at $110
+- **PSA 1**: 4 sales, newest 2026-05-25 at $113
+- **CGC 10**: 8 sales, newest 2026-10-22 at $2,000
+- **CGC 9.5**: 3 sales, newest 2026-11-29 at $288
+- **CGC 9**: 6 sales, newest 2026-11-27 at $315
+- **CGC 8.5**: 7 sales, newest 2026-11-20 at $250
+- **CGC 8**: 2 sales, newest 2026-10-04 at $186
+- **CGC 7**: 1 sale, newest 2026-12-07 at $140
+- **BGS 9.5**: 1 sale, newest 2026-04-12 at $510
+- **CGC 6.5**: 1 sale, newest 2026-06-12 at $40
+- **CGC 7.5**: 3 sales, newest 2026-08-13 at $70
+- **PSA 8.5**: 1 sale, newest 2026-08-16 at $319
 
 ## 2002 Pokémon Expedition Reverse Holo Blastoise #37/165
 `blastoise-expedition-reverse-holo-37` · checked 2026-12-09 · Fanatics, Goldin, https://alt.xyz/itm/d282c9c3-f72b-4cbd-9523-e25b069451a3/sold
@@ -31583,9 +31597,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-09-21 at $1,250
 
 ## 2003 Pokémon EX Ruby & Sapphire Weezing #24 Reverse Holo
-`weezing-ex-ruby-sapphire-reverse-holo-24` · checked 2026-12-05 · -
+`weezing-ex-ruby-sapphire-reverse-holo-24` · checked 2026-12-11 · https://alt.xyz/itm/aad69b24-49cb-42bb-9cb0-e6693c591063/sold
 
-- **PSA 10**: 10 sales, newest 2026-10-16 at $7,600
+- **PSA 10**: 9 sales, newest 2026-09-06 at $630
+- **PSA 9**: 7 sales, newest 2026-11-10 at $173
+- **PSA 8**: 4 sales, newest 2026-10-22 at $120
+- **PSA 7**: 3 sales, newest 2026-08-16 at $35
+- **PSA 6**: 1 sale, newest 2026-12-08 at $80
+- **PSA 4**: 1 sale, newest 2026-11-05 at $30
+- **CGC 10**: 2 sales, newest 2026-03-18 at $65
+- **CGC 9.5**: 2 sales, newest 2026-10-04 at $100
+- **CGC 9**: 11 sales, newest 2026-12-10 at $65
+- **CGC 8.5**: 4 sales, newest 2026-11-08 at $28
+- **CGC 8**: 1 sale, newest 2026-05-17 at $23
+- **CGC 7**: 1 sale, newest 2026-03-29 at $30
+- **CGC 6**: 1 sale, newest 2026-09-10 at $16
+- **CGC Authentic**: 3 sales, newest 2026-10-04 at $30
+- **CGC Pristine 10**: 2 sales, newest 2026-08-24 at $500
 
 ## 2003 Pokémon EX Ruby & Sapphire Zigzagoon #79 Reverse Holo
 `zigzagoon-ex-ruby-sapphire-reverse-holo-79` · checked 2026-12-05 · -
