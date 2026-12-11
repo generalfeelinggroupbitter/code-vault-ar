@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 229969 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 230099 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -32360,10 +32360,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-11-12 at $1,000
 
 ## 2004 Pokémon EX Team Magma vs Team Aqua Team Magma's Torkoal #12 Holo
-`team-magmas-torkoal-ex-team-magma-vs-team-aqua-holo-12` · checked 2026-12-06 · eBay
+`team-magmas-torkoal-ex-team-magma-vs-team-aqua-holo-12` · checked 2026-12-11 · eBay, https://alt.xyz/itm/4570d36e-27a2-4b61-8c32-7cc605159546/sold
 
-- **PSA 10**: 1 sale, newest 2025-07-08 at $246
-- **PSA 9**: 2 sales, newest 2026-09-28 at $158
+- **PSA 10**: 6 sales, newest 2026-10-29 at $3,720
+- **PSA 9**: 17 sales, newest 2026-12-08 at $229
+- **PSA 8**: 13 sales, newest 2026-11-04 at $81
+- **PSA 7**: 4 sales, newest 2026-12-07 at $70
+- **PSA 6**: 2 sales, newest 2026-09-02 at $75
+- **PSA 5**: 1 sale, newest 2026-03-21 at $33
+- **CGC 10**: 7 sales, newest 2026-10-25 at $240
+- **CGC 9.5**: 3 sales, newest 2026-10-18 at $129
+- **CGC 9**: 14 sales, newest 2026-11-11 at $125
+- **CGC 8.5**: 4 sales, newest 2026-11-03 at $39
+- **CGC 8**: 2 sales, newest 2026-10-25 at $32
+- **CGC 7**: 2 sales, newest 2026-11-21 at $54
+- **BGS 9**: 2 sales, newest 2026-10-18 at $143
+- **CGC 2.5**: 1 sale, newest 2026-09-13 at $12
+- **CGC 4**: 1 sale, newest 2026-10-18 at $32
+- **CGC 5.5**: 1 sale, newest 2026-11-22 at $56
+- **CGC 6.5**: 2 sales, newest 2026-09-16 at $22
+- **CGC Authentic**: 1 sale, newest 2026-05-09 at $28
 
 ## 2004 Pokémon EX Team Rocket Returns Azumarill #1 Holo
 `azumarill-ex-team-rocket-returns-holo-1` · checked 2026-12-09 · https://alt.xyz/itm/4e102ba8-9b4f-4e50-a7f9-4cd995a134e7/sold
@@ -36833,9 +36849,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2026-06-07 at $34
 
 ## 2005 Pokémon EX Unseen Forces Teddiursa #77 Reverse Holo
-`teddiursa-ex-unseen-forces-reverse-holo-77` · checked 2026-12-06 · Fanatics
+`teddiursa-ex-unseen-forces-reverse-holo-77` · checked 2026-12-11 · Fanatics, https://alt.xyz/itm/caa5d2a9-dc10-4c2f-a2b1-823540b8a10c/sold
 
-- **PSA 9**: 1 sale, newest 2026-11-16 at $408
+- **PSA 10**: 3 sales, newest 2026-12-03 at $9,986
+- **PSA 9**: 15 sales, newest 2026-11-19 at $425
+- **PSA 8**: 4 sales, newest 2026-10-11 at $175
+- **PSA 7**: 6 sales, newest 2026-09-01 at $50
+- **PSA 6**: 3 sales, newest 2026-11-19 at $91
+- **CGC 10**: 8 sales, newest 2026-10-11 at $600
+- **CGC 9.5**: 3 sales, newest 2026-10-10 at $190
+- **CGC 9**: 6 sales, newest 2026-10-07 at $125
+- **CGC 8.5**: 1 sale, newest 2026-10-04 at $56
+- **BGS 9**: 1 sale, newest 2026-09-03 at $103
+- **CGC 7.5**: 1 sale, newest 2026-11-16 at $31
 
 ## 2005 Pokémon EX Unseen Forces Totodile #78 Reverse Holo
 `totodile-ex-unseen-forces-reverse-holo-78` · checked 2026-12-06 · Fanatics, Goldin, Heritage, eBay

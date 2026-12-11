@@ -5172,3 +5172,5 @@ team-magmas-groudon-ex-team-magma-vs-team-aqua-reverse-holo-9 | ONEREAD-DONE | 2
 team-magmas-houndoom-ex-team-magma-vs-team-aqua-holo-10 | ONEREAD-DONE | 2026-12-11 | replaced 10 sales of the last 12 months with 114 from Alt; pop 33 grades
 team-magmas-houndoom-ex-team-magma-vs-team-aqua-reverse-holo-10 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 41 from Alt; pop 29 grades
 team-magmas-rhydon-ex-team-magma-vs-team-aqua-holo-11 | ONEREAD-DONE | 2026-12-11 | replaced 3 sales of the last 12 months with 82 from Alt; pop 27 grades
+team-magmas-torkoal-ex-team-magma-vs-team-aqua-holo-12 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 81 from Alt; pop 30 grades
+teddiursa-ex-unseen-forces-reverse-holo-77 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 51 from Alt; pop 18 grades
