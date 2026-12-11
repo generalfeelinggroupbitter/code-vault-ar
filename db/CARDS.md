@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 243836 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 243969 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -47158,17 +47158,35 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2026-12-04 at $303
 
 ## 2009 Pokémon Platinum Arceus #1 Charizard Cracked Ice Holo
-`charizard-platinum-arceus-cracked-ice-holo-1` · checked 2026-12-08 · -
+`charizard-platinum-arceus-cracked-ice-holo-1` · checked 2026-12-11 · https://alt.xyz/itm/b5ac9ec5-f754-4248-a3d0-a1e8b4026a31/sold
 
 - **PSA 10**: 7 sales, newest 2026-11-05 at $20,599
-- **PSA 9**: 25 sales, newest 2026-12-06 at $1,311
-- **PSA 8**: 54 sales, newest 2026-11-29 at $500
-- **PSA 6**: 44 sales, newest 2026-12-07 at $225
+- **PSA 9**: 14 sales, newest 2026-12-06 at $1,311
+- **PSA 8**: 13 sales, newest 2026-11-29 at $500
+- **PSA 7**: 12 sales, newest 2026-11-25 at $300
+- **PSA 6**: 14 sales, newest 2026-12-07 at $225
+- **PSA 5**: 14 sales, newest 2026-12-06 at $140
+- **PSA 4**: 14 sales, newest 2026-12-06 at $80
+- **PSA 3**: 6 sales, newest 2026-10-24 at $87
+- **PSA 2**: 4 sales, newest 2026-10-21 at $67
+- **PSA 1**: 16 sales, newest 2026-11-26 at $114
 - **CGC 9.5**: 1 sale, newest 2026-02-19 at $405
 - **CGC 9**: 2 sales, newest 2026-03-19 at $200
 - **CGC 8.5**: 8 sales, newest 2026-12-06 at $210
 - **CGC 8**: 11 sales, newest 2026-12-01 at $200
+- **CGC 7**: 10 sales, newest 2026-11-12 at $138
+- **CGC 3.5**: 1 sale, newest 2026-02-01 at $19
+- **CGC 4**: 1 sale, newest 2026-12-06 at $55
+- **CGC 4.5**: 2 sales, newest 2026-11-25 at $67
+- **CGC 5.5**: 3 sales, newest 2026-10-08 at $55
+- **CGC 6**: 3 sales, newest 2026-11-29 at $144
+- **CGC 6.5**: 2 sales, newest 2026-12-07 at $225
+- **CGC 7.5**: 10 sales, newest 2026-10-11 at $195
+- **CGC Authentic**: 2 sales, newest 2026-10-07 at $99
+- **CGC Pristine 10**: 1 sale, newest 2026-10-25 at $17,400
+- **PSA 1.5**: 1 sale, newest 2026-12-01 at $118
 - **PSA 8.5**: 2 sales, newest 2026-08-06 at $600
+- **PSA Authentic**: 2 sales, newest 2026-11-01 at $126
 
 ## 2009 Pokémon Platinum Arceus #12 Zapdos G Holo
 `zapdos-g-platinum-arceus-12-holo` · checked 2026-12-08 · -
@@ -50934,9 +50952,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2026-11-24 at $50
 
 ## 2024 Pokémon Japanese Night Wanderer Cresselia #71 AR
-`cresselia-ar-japanese-night-wanderer-71` · checked 2026-12-07 · -
+`cresselia-ar-japanese-night-wanderer-71` · checked 2026-12-11 · https://alt.xyz/itm/8bc4461f-719c-4424-b35c-728c5a51d3de/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-02 at $81
+- **PSA 10**: 15 sales, newest 2026-12-02 at $81
+- **PSA 9**: 16 sales, newest 2026-11-15 at $82
+- **PSA 8**: 2 sales, newest 2026-09-22 at $20
+- **CGC 10**: 16 sales, newest 2026-11-09 at $12
+- **CGC 9.5**: 8 sales, newest 2026-11-08 at $7
+- **CGC 9**: 15 sales, newest 2026-12-05 at $19
+- **CGC 8.5**: 11 sales, newest 2026-11-01 at $7
+- **CGC 8**: 7 sales, newest 2026-12-06 at $7
+- **CGC 7**: 1 sale, newest 2026-10-05 at $8
+- **BGS 9.5**: 1 sale, newest 2026-10-08 at $19
+- **BGS 9**: 1 sale, newest 2026-10-08 at $13
+- **CGC 5**: 1 sale, newest 2026-09-18 at $9
+- **CGC 7.5**: 2 sales, newest 2026-07-05 at $2
+- **CGC Pristine 10**: 16 sales, newest 2026-11-26 at $29
 
 ## 2024 Pokémon Japanese Night Wanderer Houndoom #66 AR
 `houndoom-ar-japanese-night-wanderer-66` · checked 2026-12-07 · -
