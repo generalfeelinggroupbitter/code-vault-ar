@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 268611 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 268741 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -40631,10 +40631,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-09-16 at $144
 
 ## 2006 Pokémon EX Crystal Guardians Ivysaur #35 Reverse Holo
-`ivysaur-ex-crystal-guardians-reverse-holo-35` · checked 2026-12-08 · eBay
+`ivysaur-ex-crystal-guardians-reverse-holo-35` · checked 2026-12-12 · eBay, https://alt.xyz/itm/0ab83b01-4305-49e4-8ca1-30bd964a5849/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-05 at $7,540
-- **PSA 6**: 1 sale, newest 2026-03-25 at $60
+- **PSA 10**: 10 sales, newest 2026-12-06 at $5,700
+- **PSA 9**: 13 sales, newest 2026-11-30 at $1,550
+- **PSA 8**: 11 sales, newest 2026-11-19 at $208
+- **PSA 7**: 4 sales, newest 2026-09-17 at $65
+- **PSA 6**: 6 sales, newest 2026-12-10 at $74
+- **PSA 5**: 1 sale, newest 2026-01-03 at $30
+- **PSA 1**: 2 sales, newest 2026-10-02 at $110
+- **CGC 10**: 2 sales, newest 2026-06-28 at $279
+- **CGC 9.5**: 2 sales, newest 2026-02-22 at $88
+- **CGC 9**: 2 sales, newest 2026-10-16 at $455
+- **CGC 8.5**: 3 sales, newest 2026-05-03 at $89
+- **CGC 7**: 1 sale, newest 2026-10-21 at $93
+- **BGS 9.5**: 2 sales, newest 2026-11-01 at $770
+- **CGC 2.5**: 2 sales, newest 2026-11-25 at $35
+- **CGC 7.5**: 1 sale, newest 2026-11-22 at $42
 
 ## 2006 Pokémon EX Crystal Guardians Jirachi ex #94 Holo
 `jirachi-ex-ex-crystal-guardians-holo-94` · checked 2026-12-10 · eBay, Heritage, Fanatics, https://alt.xyz/itm/e0016b2e-d3c0-445e-b69a-27ae0004ee16/sold
@@ -44737,17 +44750,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 5 sales, newest 2026-09-04 at $55
 
 ## 2007 Pokémon Diamond & Pearl Black Star Promo #10 Infernape Lv.X
-`infernape-lv-x-diamond-pearl-black-star-promo-10` · checked 2026-12-08 · -
+`infernape-lv-x-diamond-pearl-black-star-promo-10` · checked 2026-12-12 · https://alt.xyz/itm/7b70a426-8893-49ec-91a1-7d68140d6f3b/sold
 
 - **PSA 10**: 4 sales, newest 2026-10-15 at $84,568
 - **PSA 9**: 11 sales, newest 2026-11-29 at $2,130
-- **PSA 8**: 26 sales, newest 2026-11-22 at $650
-- **PSA 7**: 3 sales, newest 2026-11-29 at $394
-- **PSA 6**: 34 sales, newest 2026-12-01 at $140
+- **PSA 8**: 15 sales, newest 2026-11-22 at $650
+- **PSA 7**: 16 sales, newest 2026-11-29 at $394
+- **PSA 6**: 17 sales, newest 2026-12-01 at $140
+- **PSA 5**: 13 sales, newest 2026-11-11 at $116
+- **PSA 4**: 8 sales, newest 2026-11-09 at $67
+- **PSA 3**: 8 sales, newest 2026-11-29 at $46
+- **PSA 2**: 4 sales, newest 2026-11-16 at $42
+- **PSA 1**: 16 sales, newest 2026-12-07 at $145
 - **CGC 10**: 1 sale, newest 2026-05-17 at $5,520
 - **CGC 9**: 1 sale, newest 2025-12-28 at $144
 - **CGC 8.5**: 1 sale, newest 2026-06-09 at $155
 - **CGC 8**: 6 sales, newest 2026-10-20 at $599
+- **CGC 7**: 7 sales, newest 2026-11-22 at $138
+- **BGS 7.5**: 3 sales, newest 2026-10-30 at $300
+- **CGC 1.5**: 1 sale, newest 2026-09-20 at $16
+- **CGC 3.5**: 2 sales, newest 2026-11-06 at $50
+- **CGC 4.5**: 1 sale, newest 2026-03-15 at $26
+- **CGC 5.5**: 5 sales, newest 2026-11-18 at $100
+- **CGC 6**: 2 sales, newest 2026-10-31 at $78
+- **CGC 6.5**: 4 sales, newest 2026-08-20 at $70
+- **CGC 7.5**: 7 sales, newest 2026-12-06 at $136
+- **CGC Authentic**: 4 sales, newest 2026-10-25 at $28
 
 ## 2007 Pokémon Diamond & Pearl Black Star Promo #DP09 Torterra Lv.X Holo
 `torterra-lv-x-diamond-pearl-black-star-promo-dp09-holo` · checked 2026-12-11 · https://alt.xyz/itm/299478e3-f12f-4e47-8c48-8cee844a5b40/sold

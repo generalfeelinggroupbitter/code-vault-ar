@@ -6147,3 +6147,5 @@ hitmonchan-japanese-topsun-green-back-107 | ONEREAD-DONE | 2026-12-12 | replaced
 houndoom-great-encounters-reverse-holo-18 | ONEREAD-DONE | 2026-12-12 | replaced 25 sales of the last 12 months with 27 from Alt; pop 18 grades
 houndoom-japanese-mysterious-mountains-holo-70 | ONEREAD-DONE | 2026-12-12 | replaced 14 sales of the last 12 months with 16 from Alt; pop 22 grades
 hypno-ex-firered-leafgreen-reverse-holo-25 | ONEREAD-DONE | 2026-12-12 | replaced 0 sales of the last 12 months with 27 from Alt; pop 19 grades
+infernape-lv-x-diamond-pearl-black-star-promo-10 | ONEREAD-DONE | 2026-12-12 | replaced 86 sales of the last 12 months with 156 from Alt; pop 39 grades
+ivysaur-ex-crystal-guardians-reverse-holo-35 | ONEREAD-DONE | 2026-12-12 | replaced 2 sales of the last 12 months with 62 from Alt; pop 31 grades
