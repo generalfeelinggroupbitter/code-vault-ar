@@ -5551,3 +5551,5 @@ imakunis-corner-japanese-vending-series-3 | ONEREAD-DONE | 2026-12-11 | replaced
 kanazawa-pikachu-swsh-promo-center-144 | ONEREAD-DONE | 2026-12-11 | replaced 6 sales of the last 12 months with 153 from Alt; pop 37 grades
 keldeo-crown-zenith-gg07 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 106 from Alt; pop 28 grades
 kingler-japanese-base-expansion-pack-1st-edition-holo-111 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 1 from Alt; pop 2 grades
+kyoto-okuge-sama-maiko-han-pikachu-promo-center-221 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 12 from Alt; pop 20 grades
+lanturn-heartgold-soulsilver-unleashed-86-holo | ONEREAD-DONE | 2026-12-11 | replaced 6 sales of the last 12 months with 78 from Alt; pop 28 grades
