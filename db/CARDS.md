@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 237755 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 237832 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -23108,13 +23108,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 2 sales, newest 2026-08-24 at $4,093
 
 ## 2002 Pokémon Aquapolis Holo Vileplume #H31/165
-`vileplume-aquapolis-holo-h31` · checked 2026-12-04 · Fanatics, Goldin
+`vileplume-aquapolis-holo-h31` · checked 2026-12-11 · Fanatics, Goldin, https://alt.xyz/itm/ba5f8faa-bfb1-404e-a031-ee00bf567e50/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-30 at $8,100
-- **PSA 9**: 3 sales, newest 2026-09-10 at $561
-- **PSA 8**: 1 sale, newest 2026-06-08 at $153
-- **PSA 6**: 1 sale, newest 2023-12-22 at $18
+- **PSA 10**: 16 sales, newest 2026-11-29 at $8,100
+- **PSA 9**: 17 sales, newest 2026-11-26 at $512
+- **PSA 8**: 12 sales, newest 2026-10-19 at $460
+- **PSA 7**: 8 sales, newest 2026-11-02 at $230
+- **PSA 6**: 4 sales, newest 2026-11-09 at $185
+- **PSA 5**: 1 sale, newest 2026-06-19 at $100
 - **PSA 4**: 1 sale, newest 2023-12-22 at $12
+- **PSA 3**: 1 sale, newest 2026-04-25 at $84
+- **PSA 2**: 1 sale, newest 2026-11-19 at $160
+- **PSA 1**: 1 sale, newest 2026-07-15 at $68
+- **CGC 10**: 1 sale, newest 2026-11-29 at $1,025
+- **CGC 9.5**: 2 sales, newest 2026-09-19 at $250
+- **CGC 9**: 4 sales, newest 2026-10-04 at $300
+- **CGC 8.5**: 3 sales, newest 2026-10-04 at $300
+- **CGC 8**: 3 sales, newest 2026-11-05 at $475
+- **BGS 9.5**: 1 sale, newest 2025-12-14 at $360
+- **BGS 8.5**: 1 sale, newest 2026-11-19 at $233
+- **CGC 3.5**: 1 sale, newest 2026-12-01 at $70
+- **CGC 6.5**: 1 sale, newest 2026-11-11 at $118
+- **CGC 7.5**: 1 sale, newest 2026-11-29 at $103
 
 ## 2002 Pokémon Aquapolis Holo Zapdos #H32/165
 `zapdos-aquapolis-holo-h32` · checked 2026-12-04 · Fanatics, Goldin
@@ -26336,10 +26351,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-11-03 at $4,424
 
 ## 2002 Pokémon Japanese Wind from the Sea Victreebel #011 Holo (Unlimited)
-`victreebel-japanese-wind-from-the-sea-holo-11` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
+`victreebel-japanese-wind-from-the-sea-holo-11` · checked 2026-12-11 · Fanatics Collect, eBay (3-year), https://alt.xyz/itm/94dd50c4-4360-414f-b00a-1e71d69a0254/sold
 
-- **CGC 8**: 1 sale, newest 2026-11-02 at $53
-- **CGC 7**: 1 sale, newest 2026-11-02 at $52
+- **CGC 10**: 1 sale, newest 2026-02-15 at $88
+- **CGC 8.5**: 1 sale, newest 2026-03-22 at $78
+- **CGC 8**: 1 sale, newest 2026-11-01 at $53
+- **CGC 7**: 1 sale, newest 2026-11-01 at $52
+- **BGS 9**: 1 sale, newest 2026-12-09 at $144
+- **CGC 5.5**: 1 sale, newest 2026-11-01 at $43
 
 ## 2002 Pokémon Japanese Wind from the Sea Victreebel #011 Holo 1st Edition
 `victreebel-japanese-wind-from-the-sea-1st-edition-holo-11` · checked 2026-12-11 · Fanatics Collect, eBay (3-year), https://alt.xyz/itm/555125a5-60a6-4061-aa05-7ef128e182ea/sold
