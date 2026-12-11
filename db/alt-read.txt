@@ -6128,3 +6128,4 @@ ditto-squirtle-ex-delta-species-reverse-holo-40 | ONEREAD-DONE | 2026-12-12 | re
 ditto-squirtle-ex-delta-species-reverse-holo-64 | ONEREAD-DONE | 2026-12-12 | replaced 3 sales of the last 12 months with 80 from Alt; pop 32 grades
 doduo-ex-firered-leafgreen-reverse-holo-62 | ONEREAD-DONE | 2026-12-12 | replaced 0 sales of the last 12 months with 30 from Alt; pop 17 grades
 dialga-lv-x-japanese-dp-shining-darkness-1st-edition-holo | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
+dragonite-expedition-reverse-holo-9 | ONEREAD-DONE | 2026-12-12 | replaced 2 sales of the last 12 months with 107 from Alt; pop 35 grades
