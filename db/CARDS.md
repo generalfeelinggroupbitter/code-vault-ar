@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 249317 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 249721 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -6620,19 +6620,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-10-18 at $630
 
 ## 1998 Pokémon Japanese Tamamushi City Gym Deck Erika's Vileplume #45 Holo
-`erika-s-vileplume-japanese-tamamushi-city-gym-deck-45-holo` · checked 2026-12-04 · Alt, eBay
+`erika-s-vileplume-japanese-tamamushi-city-gym-deck-45-holo` · checked 2026-12-11 · Alt, eBay, https://alt.xyz/itm/1ab989bd-8d78-4ccd-b4f2-b117e4189ff2/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-17 at $650
-- **PSA 9**: 4 sales, newest 2026-12-02 at $60
-- **PSA 8**: 4 sales, newest 2026-10-18 at $50
-- **PSA 7**: 1 sale, newest 2026-11-12 at $44
-- **PSA 6**: 1 sale, newest 2026-10-30 at $25
-- **CGC 9**: 2 sales, newest 2026-11-29 at $54
-- **CGC 8.5**: 2 sales, newest 2026-11-08 at $31
-- **CGC 8**: 3 sales, newest 2026-11-29 at $31
+- **PSA 10**: 15 sales, newest 2026-10-17 at $650
+- **PSA 9**: 16 sales, newest 2026-12-03 at $99
+- **PSA 8**: 14 sales, newest 2026-10-18 at $50
+- **PSA 7**: 7 sales, newest 2026-11-12 at $44
+- **PSA 6**: 2 sales, newest 2026-10-30 at $25
+- **PSA 5**: 2 sales, newest 2026-08-13 at $30
+- **PSA 2**: 1 sale, newest 2026-09-20 at $14
+- **CGC 10**: 3 sales, newest 2026-09-26 at $100
+- **CGC 9**: 4 sales, newest 2026-11-29 at $54
+- **CGC 8.5**: 9 sales, newest 2026-11-08 at $31
+- **CGC 8**: 4 sales, newest 2026-11-29 at $31
 - **CGC 3.5**: 1 sale, newest 2026-11-13 at $31
 - **CGC 5**: 1 sale, newest 2026-10-25 at $13
-- **CGC 5.5**: 1 sale, newest 2026-11-06 at $13
+- **CGC 5.5**: 2 sales, newest 2026-11-06 at $13
+- **CGC 6**: 2 sales, newest 2026-09-13 at $13
+- **CGC 6.5**: 5 sales, newest 2026-09-27 at $18
+- **CGC 7.5**: 1 sale, newest 2026-03-18 at $26
+- **PSA Authentic**: 1 sale, newest 2026-09-12 at $170
 
 ## 1998 Pokémon Japanese Vending Mail-In Masaki Promo Machamp #68 Holo
 `machamp-japanese-vending-masaki-mail-in-promo-68-holo` · checked 2026-12-10 · Alt, https://alt.xyz/itm/97d31c35-af44-4ea4-a612-82469995d161/sold
@@ -22855,26 +22862,45 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 8.5**: 1 sale, newest 2026-01-10 at $145
 
 ## 2001 Pokémon Wizards Black Star Promo #34 Entei Reverse Holo (Pokémon 3 Movie)
-`entei-wizards-black-star-promo-34-reverse-holo` · checked 2026-12-03 · Alt, Fanatics Collect, Goldin, eBay (3-year), Heritage
+`entei-wizards-black-star-promo-34-reverse-holo` · checked 2026-12-11 · Alt, Fanatics Collect, Goldin, eBay (3-year), Heritage, https://alt.xyz/itm/45ad246a-b942-4b88-9390-4b59865f601f/sold
 
-- **PSA 10**: 6 sales, newest 2026-11-23 at $900
-- **PSA 9**: 31 sales, newest 2026-12-02 at $112
-- **PSA 8**: 14 sales, newest 2026-12-01 at $40
-- **PSA 7**: 3 sales, newest 2026-07-28 at $40
-- **PSA 6**: 4 sales, newest 2026-06-13 at $20
-- **PSA 5**: 2 sales, newest 2025-03-16 at $20
-- **PSA 4**: 1 sale, newest 2023-05-26 at $8
-- PSA 3: *none found*
-- PSA 2: *none found*
-- **PSA 1**: 3 sales, newest 2026-11-27 at $45
-- **CGC 10**: 4 sales, newest 2026-12-02 at $150
-- **CGC 9**: 3 sales, newest 2026-12-01 at $64
-- **BGS 8**: 1 sale, newest 2026-12-03 at $45
+- **PSA 10**: 19 sales, newest 2026-11-26 at $970
+- **PSA 9**: 39 sales, newest 2026-12-07 at $135
+- **PSA 8**: 22 sales, newest 2026-12-06 at $50
+- **PSA 7**: 17 sales, newest 2026-12-08 at $35
+- **PSA 6**: 18 sales, newest 2026-12-08 at $35
+- **PSA 5**: 14 sales, newest 2026-12-05 at $37
+- **PSA 4**: 16 sales, newest 2026-11-24 at $27
+- **PSA 3**: 12 sales, newest 2026-12-09 at $37
+- **PSA 2**: 5 sales, newest 2026-11-20 at $129
+- **PSA 1**: 15 sales, newest 2026-12-05 at $135
+- **CGC 10**: 14 sales, newest 2026-12-10 at $75
+- **CGC 9.5**: 16 sales, newest 2026-11-19 at $130
+- **CGC 9**: 15 sales, newest 2026-12-06 at $48
+- **CGC 8.5**: 14 sales, newest 2026-12-03 at $70
+- **CGC 8**: 16 sales, newest 2026-12-02 at $26
+- **CGC 7**: 15 sales, newest 2026-12-06 at $26
+- **BGS 9.5**: 15 sales, newest 2026-10-19 at $262
+- **BGS 9**: 15 sales, newest 2026-11-12 at $87
+- **BGS 8.5**: 4 sales, newest 2026-09-23 at $54
+- **BGS 8**: 4 sales, newest 2026-11-01 at $80
 - Raw: *none found*
-- **CGC 2.5**: 1 sale, newest 2026-11-23 at $19
-- **CGC 5.5**: 1 sale, newest 2026-11-23 at $25
-- **CGC 7.5**: 1 sale, newest 2026-11-09 at $14
-- **CGC Authentic**: 1 sale, newest 2026-11-30 at $19
+- **BGS 4**: 1 sale, newest 2026-04-16 at $31
+- **CGC 1**: 1 sale, newest 2026-10-19 at $58
+- **CGC 2.5**: 2 sales, newest 2026-11-22 at $19
+- **CGC 3.5**: 1 sale, newest 2026-07-23 at $18
+- **CGC 4**: 3 sales, newest 2026-08-23 at $29
+- **CGC 4.5**: 6 sales, newest 2026-11-15 at $26
+- **CGC 5**: 8 sales, newest 2026-11-10 at $14
+- **CGC 5.5**: 8 sales, newest 2026-11-22 at $25
+- **CGC 6**: 11 sales, newest 2026-11-05 at $35
+- **CGC 6.5**: 13 sales, newest 2026-11-28 at $12
+- **CGC 7.5**: 16 sales, newest 2026-11-08 at $14
+- **CGC Authentic**: 15 sales, newest 2026-12-04 at $170
+- **CGC Pristine 10**: 13 sales, newest 2026-11-22 at $735
+- **Factory Sealed**: 2 sales, newest 2026-10-29 at $51
+- **PSA 8.5**: 4 sales, newest 2026-11-03 at $85
+- **PSA Authentic**: 3 sales, newest 2026-11-16 at $200
 
 ## 2001 Pokémon Wizards Black Star Promo #35 Pichu Reverse Holo (Pokémon League)
 `pichu-wizards-black-star-promo-35-reverse-holo` · checked 2026-12-03 · Alt, Fanatics Collect, Goldin, eBay (3-year), Heritage
