@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 234546 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 234909 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -21207,17 +21207,40 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 2 sales, newest 2026-10-03 at $1,490
 
 ## 2001 Pokémon Neo Discovery 1st Edition Umbreon #13/75 Holo
-`umbreon-neo-discovery-1st-edition-holo-13` · checked 2026-12-04 · Fanatics, Heritage, Goldin
+`umbreon-neo-discovery-1st-edition-holo-13` · checked 2026-12-11 · Fanatics, Heritage, Goldin, https://alt.xyz/itm/f69725bb-8ee8-4e68-ba8d-0afa64b23200/sold
 
-- **PSA 10**: 6 sales, newest 2026-11-30 at $91,500
-- **PSA 9**: 7 sales, newest 2026-11-23 at $6,000
-- **PSA 8**: 5 sales, newest 2026-11-30 at $3,422
-- **PSA 7**: 2 sales, newest 2026-11-23 at $1,860
-- **CGC 10**: 1 sale, newest 2026-02-16 at $6,454
-- **CGC 9**: 2 sales, newest 2022-03-05 at $900
-- **CGC 8.5**: 1 sale, newest 2025-06-28 at $1,375
-- **BGS 9.5**: 2 sales, newest 2026-11-30 at $8,248
+- **PSA 10**: 15 sales, newest 2026-11-29 at $91,500
+- **PSA 9**: 17 sales, newest 2026-11-29 at $5,945
+- **PSA 8**: 16 sales, newest 2026-12-07 at $4,000
+- **PSA 7**: 16 sales, newest 2026-11-22 at $1,860
+- **PSA 6**: 16 sales, newest 2026-11-18 at $1,851
+- **PSA 5**: 10 sales, newest 2026-11-12 at $2,064
+- **PSA 4**: 4 sales, newest 2026-03-09 at $928
+- **PSA 3**: 2 sales, newest 2026-11-02 at $970
+- **PSA 2**: 2 sales, newest 2026-06-29 at $1,057
+- **PSA 1**: 9 sales, newest 2026-11-01 at $623
+- **CGC 10**: 15 sales, newest 2026-09-22 at $13,500
+- **CGC 9.5**: 1 sale, newest 2026-02-20 at $4,200
+- **CGC 9**: 8 sales, newest 2026-09-03 at $5,463
+- **CGC 8.5**: 3 sales, newest 2026-09-28 at $3,299
+- **CGC 8**: 5 sales, newest 2026-11-01 at $2,200
+- **CGC 7**: 1 sale, newest 2026-12-03 at $2,500
+- **BGS 10**: 1 sale, newest 2026-10-01 at $287,857
+- **BGS 9.5**: 5 sales, newest 2026-11-29 at $8,248
+- **BGS 9**: 12 sales, newest 2026-10-25 at $5,280
+- **BGS 8.5**: 12 sales, newest 2026-12-06 at $2,374
+- **BGS 8**: 2 sales, newest 2026-10-17 at $2,550
+- **BGS 4**: 1 sale, newest 2026-06-21 at $705
+- **BGS 6.5**: 2 sales, newest 2026-08-08 at $2,106
+- **BGS 7.5**: 2 sales, newest 2026-05-14 at $2,100
+- **CGC 1**: 1 sale, newest 2025-12-26 at $507
+- **CGC 2**: 1 sale, newest 2026-11-10 at $750
+- **CGC 5.5**: 2 sales, newest 2026-07-09 at $1,999
+- **CGC 6**: 2 sales, newest 2026-11-28 at $1,125
+- **CGC 6.5**: 1 sale, newest 2026-11-14 at $1,725
+- **CGC 7.5**: 1 sale, newest 2026-12-01 at $1,375
 - **CGC Pristine 10**: 1 sale, newest 2024-05-18 at $7,500
+- **PSA Authentic**: 1 sale, newest 2026-07-04 at $837
 
 ## 2001 Pokémon Neo Discovery 1st Edition Unown A #14/75 Holo
 `unown-a-neo-discovery-1st-edition-holo-14` · checked 2026-12-04 · Fanatics, Goldin
@@ -29630,18 +29653,40 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-06-07 at $630
 
 ## 2002 Pokémon Skyridge Holo Umbreon #H30/165
-`umbreon-skyridge-holo-h30` · checked 2026-12-04 · Fanatics, Heritage, Goldin
+`umbreon-skyridge-holo-h30` · checked 2026-12-11 · Fanatics, Heritage, Goldin, https://alt.xyz/itm/e5077432-9baa-4ced-93c9-332d15683037/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-30 at $97,601
-- **PSA 9**: 4 sales, newest 2026-11-30 at $9,300
-- **PSA 8**: 1 sale, newest 2026-11-23 at $1,280
-- **PSA 7**: 2 sales, newest 2026-11-16 at $1,098
-- **PSA 5**: 1 sale, newest 2026-11-30 at $2,250
-- **PSA 1**: 1 sale, newest 2025-03-14 at $458
-- **CGC 10**: 1 sale, newest 2026-11-30 at $14,877
-- **BGS 9.5**: 2 sales, newest 2026-11-23 at $8,400
-- **BGS 7.5**: 1 sale, newest 2026-11-09 at $2,684
-- **CGC Pristine 10**: 2 sales, newest 2026-11-30 at $41,480
+- **PSA 10**: 15 sales, newest 2026-11-29 at $97,601
+- **PSA 9**: 16 sales, newest 2026-11-29 at $9,300
+- **PSA 8**: 15 sales, newest 2026-11-26 at $6,101
+- **PSA 7**: 14 sales, newest 2026-12-05 at $3,392
+- **PSA 6**: 14 sales, newest 2026-12-07 at $3,000
+- **PSA 5**: 12 sales, newest 2026-12-07 at $2,663
+- **PSA 4**: 5 sales, newest 2026-08-06 at $2,500
+- **PSA 3**: 5 sales, newest 2026-11-29 at $1,750
+- **PSA 2**: 4 sales, newest 2026-11-22 at $1,150
+- **PSA 1**: 15 sales, newest 2026-11-29 at $1,692
+- **CGC 10**: 16 sales, newest 2026-11-29 at $14,877
+- **CGC 9.5**: 1 sale, newest 2026-03-22 at $7,600
+- **CGC 9**: 8 sales, newest 2026-09-20 at $6,588
+- **CGC 8.5**: 3 sales, newest 2026-08-21 at $5,150
+- **CGC 8**: 4 sales, newest 2026-11-28 at $3,305
+- **CGC 7**: 2 sales, newest 2026-08-09 at $2,850
+- **BGS 9.5**: 13 sales, newest 2026-12-03 at $9,000
+- **BGS 9**: 14 sales, newest 2026-11-19 at $5,238
+- **BGS 8.5**: 16 sales, newest 2026-12-03 at $4,332
+- **BGS 8**: 2 sales, newest 2026-10-22 at $4,080
+- **BGS 5.5**: 1 sale, newest 2026-09-08 at $3,222
+- **BGS 6**: 2 sales, newest 2026-11-08 at $2,300
+- **BGS 7**: 2 sales, newest 2026-11-22 at $2,850
+- **BGS 7.5**: 3 sales, newest 2026-11-08 at $2,684
+- **CGC 2.5**: 1 sale, newest 2026-10-25 at $1,699
+- **CGC 3**: 2 sales, newest 2026-11-14 at $1,799
+- **CGC 3.5**: 1 sale, newest 2026-11-14 at $1,725
+- **CGC 5**: 1 sale, newest 2026-09-08 at $2,200
+- **CGC 7.5**: 3 sales, newest 2026-05-24 at $2,550
+- **CGC Pristine 10**: 9 sales, newest 2026-11-29 at $41,480
+- **PSA 1.5**: 1 sale, newest 2026-09-14 at $1,550
+- **PSA 8.5**: 3 sales, newest 2026-12-06 at $7,200
 
 ## 2002 Pokémon Skyridge Holo Vaporeon #H31/165
 `vaporeon-skyridge-holo-h31` · checked 2026-12-04 · Fanatics, Goldin

@@ -5243,3 +5243,5 @@ umbreon-japanese-split-earth-holo-72 | ONEREAD-DONE | 2026-12-11 | replaced 28 s
 umbreon-japanese-the-town-on-no-map-1st-edition-67 | ONEREAD-DONE | 2026-12-11 | replaced 13 sales of the last 12 months with 50 from Alt; pop 28 grades
 umbreon-japanese-the-town-on-no-map-1st-edition-holo-68 | ONEREAD-DONE | 2026-12-11 | replaced 60 sales of the last 12 months with 85 from Alt; pop 39 grades
 umbreon-japanese-the-town-on-no-map-holo-68 | ONEREAD-DONE | 2026-12-11 | replaced 8 sales of the last 12 months with 37 from Alt; pop 33 grades
+umbreon-neo-discovery-1st-edition-holo-13 | ONEREAD-DONE | 2026-12-11 | replaced 17 sales of the last 12 months with 177 from Alt; pop 45 grades
+umbreon-skyridge-holo-h30 | ONEREAD-DONE | 2026-12-11 | replaced 15 sales of the last 12 months with 218 from Alt; pop 50 grades
