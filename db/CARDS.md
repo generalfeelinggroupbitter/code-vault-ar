@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 234108 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 234370 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -16448,17 +16448,47 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-10-28 at $1,024
 
 ## 2000 Pokémon Japanese Neo 2 (Crossing the Ruins) Umbreon #197 Holo
-`umbreon-japanese-neo-discovery-holo-197` · checked 2026-12-05 · -
+`umbreon-japanese-neo-discovery-holo-197` · checked 2026-12-11 · https://alt.xyz/itm/297e56b5-ce48-4e24-aa29-19aed5b1fe55/sold
 
-- **PSA 10**: 13 sales, newest 2026-11-30 at $3,172
-- **PSA 9**: 7 sales, newest 2026-12-03 at $900
-- **PSA 8**: 5 sales, newest 2026-11-26 at $435
-- **PSA 7**: 11 sales, newest 2026-09-09 at $425
-- **PSA 6**: 1 sale, newest 2026-05-11 at $200
-- **CGC 10**: 3 sales, newest 2026-11-23 at $1,260
-- **CGC 9**: 1 sale, newest 2026-06-07 at $800
-- **CGC 8**: 2 sales, newest 2024-12-12 at $110
-- **CGC 7**: 2 sales, newest 2026-11-02 at $348
+- **PSA 10**: 14 sales, newest 2026-12-02 at $6,900
+- **PSA 9**: 17 sales, newest 2026-12-09 at $780
+- **PSA 8**: 16 sales, newest 2026-12-08 at $2,275
+- **PSA 7**: 18 sales, newest 2026-12-09 at $379
+- **PSA 6**: 15 sales, newest 2026-12-08 at $203
+- **PSA 5**: 16 sales, newest 2026-12-02 at $188
+- **PSA 4**: 14 sales, newest 2026-11-02 at $255
+- **PSA 3**: 7 sales, newest 2026-11-12 at $170
+- **PSA 2**: 7 sales, newest 2026-09-05 at $180
+- **PSA 1**: 15 sales, newest 2026-12-10 at $190
+- **CGC 10**: 18 sales, newest 2026-11-22 at $1,260
+- **CGC 9.5**: 7 sales, newest 2026-10-25 at $767
+- **CGC 9**: 15 sales, newest 2026-11-30 at $401
+- **CGC 8.5**: 15 sales, newest 2026-12-01 at $445
+- **CGC 8**: 17 sales, newest 2026-12-01 at $325
+- **CGC 7**: 9 sales, newest 2026-11-16 at $348
+- **BGS 10**: 2 sales, newest 2026-09-29 at $8,500
+- **BGS 9.5**: 12 sales, newest 2026-10-11 at $2,500
+- **BGS 9**: 12 sales, newest 2026-12-01 at $255
+- **BGS 8.5**: 14 sales, newest 2026-12-09 at $500
+- **BGS 8**: 5 sales, newest 2026-08-09 at $336
+- **BGS 5.5**: 1 sale, newest 2026-07-25 at $120
+- **BGS 6**: 3 sales, newest 2026-09-13 at $280
+- **BGS 6.5**: 1 sale, newest 2025-12-28 at $108
+- **BGS 7**: 1 sale, newest 2026-09-24 at $355
+- **BGS 7.5**: 2 sales, newest 2026-11-30 at $325
+- **CGC 3.5**: 1 sale, newest 2026-12-03 at $180
+- **CGC 4**: 2 sales, newest 2026-09-09 at $300
+- **CGC 4.5**: 2 sales, newest 2026-09-04 at $37
+- **CGC 5**: 4 sales, newest 2026-12-06 at $160
+- **CGC 5.5**: 3 sales, newest 2026-11-21 at $150
+- **CGC 6**: 4 sales, newest 2026-11-11 at $155
+- **CGC 6.5**: 2 sales, newest 2026-09-06 at $210
+- **CGC 7.5**: 6 sales, newest 2026-10-29 at $282
+- **CGC Pristine 10**: 3 sales, newest 2026-11-09 at $7,000
+- **PSA 8.5**: 2 sales, newest 2026-11-07 at $560
+- **PSA Authentic**: 2 sales, newest 2026-10-03 at $2,755
+- **SGC 8**: 1 sale, newest 2026-05-28 at $300
+- **SGC 9.5**: 1 sale, newest 2026-03-01 at $810
 
 ## 2000 Pokémon Japanese Neo 2 (Crossing the Ruins) Unown A #201 Holo
 `unown-a-japanese-neo-discovery-holo-201` · checked 2026-12-05 · -
@@ -43831,11 +43861,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 3 sales, newest 2026-07-22 at $40
 
 ## 2007 Pokémon Japanese Diamond & Pearl Moonlit Pursuit Umbreon #164 Holo
-`umbreon-japanese-diamond-pearl-moonlit-pursuit-holo-164` · checked 2026-12-08 · -
+`umbreon-japanese-diamond-pearl-moonlit-pursuit-holo-164` · checked 2026-12-11 · https://alt.xyz/itm/3b1cca7a-bb44-47d6-bc67-005c2d551939/sold
 
 - **PSA 10**: 5 sales, newest 2026-07-19 at $810
 - **PSA 9**: 7 sales, newest 2026-10-18 at $168
-- **PSA 8**: 3 sales, newest 2026-11-10 at $85
+- **PSA 8**: 2 sales, newest 2026-10-18 at $61
+- **PSA 6**: 1 sale, newest 2026-11-05 at $65
+- **PSA 5**: 1 sale, newest 2026-06-17 at $39
 - **PSA 8.5**: 1 sale, newest 2026-09-17 at $100
 
 ## 2007 Pokémon Japanese Diamond & Pearl Moonlit Pursuit Vaporeon #160 Holo

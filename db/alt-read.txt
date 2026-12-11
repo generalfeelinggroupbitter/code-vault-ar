@@ -5235,3 +5235,5 @@ tentacruel-ex-legend-maker-reverse-holo-45 | MACHINE-FAIL | 2026-12-11 | no exac
 the-last-cave-cerulean-japanese-vending-series-3 | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: 1998 Pokemon Vending Series 3 Japanese the Last Cave Cerulean #5 (x3)
 thundurus-sv-black-star-promo-209-holo | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: nothing
 umbreon-ex-sv-black-star-promo-176-holo | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: 2023 Pokemon Scarlet and Violet Black Star Promo Prismatic Evolutions Spanish Premium Figure Collection Umbreon Ex #176 (x2) / 2025 Pokemon Scarlet and Violet Prismatic Evolutions Premium Figure Collection Umbreon Ex #176
+umbreon-japanese-diamond-pearl-moonlit-pursuit-holo-164 | ONEREAD-DONE | 2026-12-11 | replaced 16 sales of the last 12 months with 17 from Alt; pop 10 grades
+umbreon-japanese-neo-discovery-holo-197 | ONEREAD-DONE | 2026-12-11 | replaced 33 sales of the last 12 months with 294 from Alt; pop 46 grades
