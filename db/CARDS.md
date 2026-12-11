@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 241095 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 241229 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -43093,9 +43093,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 3 sales, newest 2026-10-31 at $850
 
 ## 2007 Pokémon Diamond & Pearl Buizel #72 Reverse Holo
-`buizel-diamond-pearl-reverse-holo-72` · checked 2026-12-07 · -
+`buizel-diamond-pearl-reverse-holo-72` · checked 2026-12-11 · https://alt.xyz/itm/42828fb7-d9a0-4691-a548-0fe60b4e9d7b/sold
 
-- **PSA 9**: 1 sale, newest 2026-12-02 at $255
+- **PSA 9**: 3 sales, newest 2026-12-02 at $255
+- **PSA 7**: 1 sale, newest 2026-05-03 at $38
+- **CGC 6**: 1 sale, newest 2026-09-22 at $18
 
 ## 2007 Pokémon Diamond & Pearl Empoleon Lv.X #120 Holo
 `empoleon-lv-x-diamond-pearl-holo-120` · checked 2026-12-07 · -
@@ -50710,9 +50712,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2026-11-24 at $70
 
 ## 2024 Pokémon Japanese Super Electric Breaker Alolan Dugtrio #116 AR
-`alolan-dugtrio-ar-japanese-super-electric-breaker-116` · checked 2026-12-07 · -
+`alolan-dugtrio-ar-japanese-super-electric-breaker-116` · checked 2026-12-11 · https://alt.xyz/itm/c8fc3b83-3669-4e93-a533-d3fa264f1276/sold
 
-- **PSA 10**: 1 sale, newest 2026-05-18 at $55
+- **PSA 10**: 16 sales, newest 2026-12-09 at $36
+- **PSA 9**: 14 sales, newest 2026-12-03 at $15
+- **PSA 8**: 6 sales, newest 2026-07-05 at $15
+- **PSA 7**: 1 sale, newest 2025-12-17 at $30
+- **PSA 5**: 1 sale, newest 2025-12-17 at $22
+- **CGC 10**: 16 sales, newest 2026-12-07 at $15
+- **CGC 9.5**: 6 sales, newest 2026-11-06 at $23
+- **CGC 9**: 16 sales, newest 2026-12-03 at $12
+- **CGC 8.5**: 16 sales, newest 2026-11-15 at $11
+- **CGC 8**: 7 sales, newest 2026-12-06 at $7
+- **CGC 7**: 1 sale, newest 2026-07-16 at $2
+- **BGS 10**: 3 sales, newest 2026-07-12 at $51
+- **BGS 9.5**: 2 sales, newest 2026-10-27 at $30
+- **BGS 9**: 1 sale, newest 2026-06-27 at $17
+- **CGC 6**: 1 sale, newest 2026-09-06 at $6
+- **CGC 6.5**: 2 sales, newest 2026-08-20 at $4
+- **CGC 7.5**: 1 sale, newest 2026-01-19 at $133
+- **CGC Authentic**: 6 sales, newest 2026-11-02 at $9
+- **CGC Pristine 10**: 15 sales, newest 2026-12-02 at $17
 
 ## 2024 Pokémon Japanese Super Electric Breaker Hydreigon ex #133 SAR
 `hydreigon-ex-sar-japanese-super-electric-breaker-133` · checked 2026-12-07 · -

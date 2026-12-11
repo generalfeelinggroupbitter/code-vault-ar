@@ -5357,3 +5357,5 @@ zubat-japanese-vending-series-1-41 | ONEREAD-DONE | 2026-12-11 | replaced 8 sale
 zubat-skyridge-reverse-holo-118 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 21 from Alt; pop 20 grades
 zygarde-gx-hidden-fates-shiny-vault-sv65 | ONEREAD-DONE | 2026-12-11 | replaced 5 sales of the last 12 months with 82 from Alt; pop 25 grades
 alakazam-bandai-carddass-vending-1996-green-prism-65 | ONEREAD-DONE | 2026-12-11 | replaced 0 sales of the last 12 months with 26 from Alt; pop 22 grades
+alolan-dugtrio-ar-japanese-super-electric-breaker-116 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 131 from Alt; pop 29 grades
+buizel-diamond-pearl-reverse-holo-72 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 5 from Alt; pop 16 grades
