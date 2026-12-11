@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 241958 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 242065 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -48898,10 +48898,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 1 sale, newest 2026-04-15 at $700
 
 ## 2021 Pokémon Japanese Skyscraping Perfection Copycat #079/067 Full Art
-`copycat-japanese-skyscraping-perfection-full-art-079` · checked 2026-12-07 · -
+`copycat-japanese-skyscraping-perfection-full-art-079` · checked 2026-12-11 · https://alt.xyz/itm/84e2a8e4-76cd-43e0-990e-00e748dd0471/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-20 at $55
-- **CGC 10**: 1 sale, newest 2023-10-27 at $56
+- **PSA 10**: 15 sales, newest 2026-11-20 at $55
+- **PSA 9**: 1 sale, newest 2026-06-24 at $16
+- **CGC 10**: 2 sales, newest 2026-04-19 at $12
+- **BGS 9.5**: 3 sales, newest 2026-03-01 at $12
+- **BGS 9**: 1 sale, newest 2026-02-22 at $11
+- **CGC Pristine 10**: 7 sales, newest 2026-07-05 at $35
 
 ## 2021 Pokémon Japanese Skyscraping Perfection Cresselia #087/067 Full Art
 `cresselia-japanese-skyscraping-perfection-full-art-087` · checked 2026-12-07 · -
@@ -51881,10 +51885,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-12-03 at $55
 
 ## 2025 Pokémon Japanese Heat Wave Arena Cynthia's Garchomp ex #87 SAR
-`cynthia-s-garchomp-ex-sar-japanese-heat-wave-arena-87` · checked 2026-12-07 · -
+`cynthia-s-garchomp-ex-sar-japanese-heat-wave-arena-87` · checked 2026-12-11 · https://alt.xyz/itm/9d769741-1afd-4a18-b82e-cd3b4f38c7b8/sold
 
-- **PSA 10**: 22 sales, newest 2026-07-30 at $315
-- **CGC Pristine 10**: 1 sale, newest 2026-12-04 at $218
+- **PSA 10**: 31 sales, newest 2026-12-09 at $950
+- **PSA 9**: 15 sales, newest 2026-12-06 at $132
+- **PSA 8**: 2 sales, newest 2026-09-07 at $209
+- **CGC 10**: 15 sales, newest 2026-10-13 at $240
+- **CGC 9.5**: 1 sale, newest 2026-06-01 at $180
+- **CGC 9**: 2 sales, newest 2026-11-02 at $160
+- **CGC 8**: 1 sale, newest 2026-03-05 at $71
+- **BGS 10**: 14 sales, newest 2026-08-30 at $283
+- **BGS 9.5**: 4 sales, newest 2026-05-03 at $206
+- **BGS Black Label 10**: 2 sales, newest 2026-09-27 at $2,070
+- **CGC 7.5**: 1 sale, newest 2026-08-01 at $88
+- **CGC Pristine 10**: 15 sales, newest 2026-12-04 at $218
 
 ## 2025 Pokémon Japanese Heat Wave Arena Ethan's Adventure #89 SAR
 `ethan-s-adventure-sar-japanese-heat-wave-arena-89` · checked 2026-12-07 · -
