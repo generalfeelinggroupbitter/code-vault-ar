@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 261506 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 261809 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -1004,9 +1004,35 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2025-12-30 at $65
 
 ## 1996 Pokémon Japanese Bandai Carddass Vending Green Prism Charizard #006
-`charizard-bandai-carddass-vending-1996-green-prism-6` · checked 2026-12-05 · -
+`charizard-bandai-carddass-vending-1996-green-prism-6` · checked 2026-12-12 · https://alt.xyz/itm/21cbbbd0-c5ee-4942-9c85-a88284897703/sold
 
-- **PSA 10**: 1 sale, newest 2026-01-11 at $9,500
+- **PSA 10**: 14 sales, newest 2026-11-29 at $30,600
+- **PSA 9**: 14 sales, newest 2026-12-06 at $16,200
+- **PSA 8**: 16 sales, newest 2026-12-02 at $2,349
+- **PSA 7**: 16 sales, newest 2026-12-10 at $1,530
+- **PSA 6**: 15 sales, newest 2026-12-05 at $1,400
+- **PSA 5**: 15 sales, newest 2026-11-29 at $1,451
+- **PSA 4**: 6 sales, newest 2026-11-10 at $880
+- **PSA 3**: 2 sales, newest 2026-11-24 at $1,000
+- **PSA 2**: 1 sale, newest 2025-12-28 at $103
+- **PSA 1**: 1 sale, newest 2026-02-15 at $400
+- **CGC 10**: 12 sales, newest 2026-12-08 at $22,500
+- **CGC 9.5**: 3 sales, newest 2026-07-08 at $3,600
+- **CGC 9**: 12 sales, newest 2026-11-24 at $4,000
+- **CGC 8.5**: 7 sales, newest 2026-12-02 at $2,000
+- **CGC 8**: 3 sales, newest 2026-08-27 at $1,140
+- **CGC 7**: 2 sales, newest 2026-09-06 at $1,025
+- **BGS 10**: 1 sale, newest 2026-03-08 at $40,800
+- **BGS 9.5**: 4 sales, newest 2026-10-07 at $32,000
+- **BGS 9**: 8 sales, newest 2026-12-06 at $3,960
+- **BGS 8.5**: 3 sales, newest 2026-11-15 at $2,520
+- **BGS 8**: 3 sales, newest 2026-10-12 at $4,050
+- **BGS 7**: 3 sales, newest 2026-11-14 at $2,700
+- **CGC 5**: 1 sale, newest 2025-12-29 at $270
+- **CGC 6**: 2 sales, newest 2026-05-31 at $600
+- **CGC 6.5**: 1 sale, newest 2026-10-07 at $1,000
+- **CGC 7.5**: 5 sales, newest 2026-11-15 at $1,300
+- **CGC Pristine 10**: 3 sales, newest 2026-08-02 at $16,600
 
 ## 1996 Pokémon Japanese Bandai Carddass Vending Green Prism Gengar
 `gengar-bandai-carddass-vending-1996-green-prism` · checked 2026-12-05 · -
@@ -54070,10 +54096,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 10**: 2 sales, newest 2026-09-18 at $110
 
 ## 2024 Pokémon Twilight Masquerade Chansey #187 Illustration Rare
-`chansey-twilight-masquerade-illustration-rare-187` · checked 2026-12-07 · -
+`chansey-twilight-masquerade-illustration-rare-187` · checked 2026-12-12 · https://alt.xyz/itm/a6d07394-6e2c-4b7b-9fda-3eb30126f63d/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-04 at $298
-- **CGC 10 Pristine**: 1 sale, newest 2026-12-06 at $162
+- **PSA 10**: 14 sales, newest 2026-12-08 at $250
+- **PSA 9**: 16 sales, newest 2026-12-10 at $65
+- **PSA 8**: 14 sales, newest 2026-12-06 at $55
+- **PSA 7**: 4 sales, newest 2026-10-07 at $35
+- **PSA 6**: 3 sales, newest 2026-12-09 at $60
+- **CGC 10**: 16 sales, newest 2026-11-29 at $56
+- **CGC 9.5**: 8 sales, newest 2026-12-04 at $45
+- **CGC 9**: 16 sales, newest 2026-12-09 at $50
+- **CGC 8.5**: 4 sales, newest 2026-11-10 at $36
+- **CGC 8**: 2 sales, newest 2026-06-25 at $46
+- **BGS 10**: 1 sale, newest 2026-05-14 at $400
+- **BGS 9.5**: 11 sales, newest 2026-11-27 at $100
+- **BGS 9**: 4 sales, newest 2026-10-25 at $53
+- **BGS 8.5**: 1 sale, newest 2026-06-29 at $56
+- **CGC 7.5**: 3 sales, newest 2026-02-22 at $25
+- **CGC Authentic**: 1 sale, newest 2026-01-25 at $130
+- **CGC Pristine 10**: 16 sales, newest 2026-12-05 at $162
 
 ## 2024 Pokémon Twilight Masquerade Eevee #188 Illustration Rare
 `eevee-twilight-masquerade-illustration-rare-188` · checked 2026-12-07 · -
