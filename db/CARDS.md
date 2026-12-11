@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 248908 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 249104 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -47445,9 +47445,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 1 sale, newest 2026-02-14 at $35
 
 ## 2009 Pokémon Japanese Platinum Collection Pack Dusknoir #7 Holo
-`dusknoir-japanese-collection-pack-holo-7` · checked 2026-12-05 · -
+`dusknoir-japanese-collection-pack-holo-7` · checked 2026-12-11 · https://alt.xyz/itm/03e5eea1-9d86-4c0d-b402-dcc3702c25f5/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-30 at $186
+- **PSA 10**: 16 sales, newest 2026-12-01 at $143
+- **PSA 9**: 4 sales, newest 2026-11-01 at $72
+- **PSA 7**: 1 sale, newest 2026-08-16 at $20
+- **CGC 10**: 13 sales, newest 2026-10-18 at $61
+- **CGC 9.5**: 1 sale, newest 2026-01-04 at $17
+- **CGC 9**: 1 sale, newest 2026-05-10 at $17
+- **CGC 8.5**: 3 sales, newest 2026-11-01 at $25
+- **BGS 9.5**: 1 sale, newest 2026-11-01 at $110
+- **BGS 9**: 1 sale, newest 2026-11-01 at $55
+- **CGC 6.5**: 2 sales, newest 2026-08-16 at $11
+- **CGC Authentic**: 1 sale, newest 2026-08-23 at $6
+- **CGC Pristine 10**: 6 sales, newest 2026-10-24 at $200
 
 ## 2009 Pokémon Japanese Platinum Promo #41 Arceus: To A Conquering Spacetime Theatrical Release
 `arceus-japanese-platinum-promo-theatrical-release-41` · checked 2026-12-08 · -
@@ -49883,10 +49894,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 2 sales, newest 2026-04-16 at $326
 
 ## 2022 Pokémon Brilliant Stars Trainer Gallery Eevee #TG11
-`eevee-brilliant-stars-tg11` · checked 2026-12-06 · Fanatics Collect, Goldin, Heritage, eBay
+`eevee-brilliant-stars-tg11` · checked 2026-12-11 · Fanatics Collect, Goldin, Heritage, eBay, https://alt.xyz/itm/4fcfa2f5-540b-45e4-9c22-85982268d70d/sold
 
-- **PSA 10**: 36 sales, newest 2026-11-12 at $575
-- **CGC 10**: 2 sales, newest 2026-10-31 at $95
+- **PSA 10**: 27 sales, newest 2026-12-06 at $384
+- **PSA 9**: 16 sales, newest 2026-12-09 at $36
+- **PSA 8**: 15 sales, newest 2026-11-29 at $16
+- **PSA 7**: 16 sales, newest 2026-11-28 at $19
+- **PSA 6**: 8 sales, newest 2026-11-05 at $14
+- **PSA 5**: 2 sales, newest 2026-04-23 at $17
+- **CGC 10**: 15 sales, newest 2026-12-06 at $74
+- **CGC 9.5**: 16 sales, newest 2026-12-06 at $22
+- **CGC 9**: 15 sales, newest 2026-12-04 at $10
+- **CGC 8.5**: 13 sales, newest 2026-11-22 at $24
+- **CGC 8**: 8 sales, newest 2026-10-04 at $20
+- **CGC 7**: 2 sales, newest 2026-10-04 at $11
+- **BGS 9.5**: 3 sales, newest 2026-03-07 at $62
+- **BGS 9**: 1 sale, newest 2026-01-23 at $13
+- **BGS 8.5**: 2 sales, newest 2026-07-19 at $20
+- **CGC 5**: 1 sale, newest 2026-07-12 at $8
+- **CGC 5.5**: 3 sales, newest 2026-10-25 at $13
+- **CGC 7.5**: 3 sales, newest 2026-10-25 at $20
+- **CGC Authentic**: 5 sales, newest 2026-07-28 at $12
+- **CGC Pristine 10**: 11 sales, newest 2026-11-03 at $455
+- **PSA 8.5**: 1 sale, newest 2026-06-20 at $25
+- **SGC 9.5**: 2 sales, newest 2026-10-20 at $25
 
 ## 2022 Pokémon Brilliant Stars Trainer Gallery Flareon #TG01
 `flareon-brilliant-stars-tg01` · checked 2026-12-06 · Goldin
