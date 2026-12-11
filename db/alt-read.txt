@@ -5495,3 +5495,5 @@ cynthias-garchomp-ex-destined-rivals-special-illustration-rare-232 | ONEREAD-DON
 darkrai-vstar-crown-zenith-gg50 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 157 from Alt; pop 32 grades
 deoxys-vmax-crown-zenith-gg45 | ONEREAD-DONE | 2026-12-11 | replaced 0 sales of the last 12 months with 25 from Alt; pop 9 grades
 deoxys-vstar-crown-zenith-gg46 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 119 from Alt; pop 31 grades
+dialga-g-lv-x-japanese-galactics-conquest-holo-66 | ONEREAD-DONE | 2026-12-11 | replaced 22 sales of the last 12 months with 21 from Alt; pop 16 grades
+dragonite-japanese-base-expansion-pack-1st-edition-holo-126 | ONEREAD-DONE | 2026-12-11 | replaced 30 sales of the last 12 months with 90 from Alt; pop 34 grades

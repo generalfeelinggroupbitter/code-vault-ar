@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 248663 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 248722 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19512,11 +19512,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 6 sales, newest 2026-09-19 at $450
 
 ## 2001 Pokémon Japanese Base Expansion Pack (PSA: Expedition) Dragonite #126 Holo 1st Edition
-`dragonite-japanese-base-expansion-pack-1st-edition-holo-126` · checked 2026-12-04 · Fanatics Collect, eBay (3-year), Heritage
+`dragonite-japanese-base-expansion-pack-1st-edition-holo-126` · checked 2026-12-11 · Fanatics Collect, eBay (3-year), Heritage, https://alt.xyz/itm/6a36c841-5034-43ba-853d-d5ffbda811d2/sold
 
-- **PSA 10**: 29 sales, newest 2026-11-12 at $6,300
-- **PSA 9**: 1 sale, newest 2026-10-28 at $2,000
-- **PSA 8**: 1 sale, newest 2026-11-30 at $690
+- **PSA 10**: 17 sales, newest 2026-12-06 at $6,400
+- **PSA 9**: 15 sales, newest 2026-11-25 at $1,150
+- **PSA 8**: 16 sales, newest 2026-11-29 at $690
+- **PSA 7**: 9 sales, newest 2026-11-14 at $550
+- **PSA 6**: 4 sales, newest 2026-12-09 at $425
+- **PSA 5**: 5 sales, newest 2026-08-16 at $400
+- **PSA 4**: 2 sales, newest 2026-11-23 at $294
+- **PSA 1**: 5 sales, newest 2026-12-03 at $241
+- **CGC 10**: 3 sales, newest 2026-11-26 at $1,442
+- **CGC 9**: 5 sales, newest 2026-08-12 at $630
+- **CGC 8.5**: 1 sale, newest 2026-06-14 at $480
+- **CGC 8**: 2 sales, newest 2026-10-09 at $650
+- **CGC 7**: 2 sales, newest 2026-07-22 at $352
+- **BGS 9.5**: 2 sales, newest 2026-10-05 at $2,468
+- **BGS 9**: 2 sales, newest 2026-11-08 at $930
+- **CGC 4.5**: 1 sale, newest 2026-01-29 at $159
 
 ## 2001 Pokémon Japanese Base Expansion Pack (PSA: Expedition) Feraligatr #112 Holo 1st Edition
 `feraligatr-japanese-base-expansion-pack-1st-edition-holo-112` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
@@ -46961,17 +46974,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2025-10-07 at $90
 
 ## 2008 Pokémon Japanese Galactic's Conquest Dialga G Lv.X #66 Holo
-`dialga-g-lv-x-japanese-galactics-conquest-holo-66` · checked 2026-12-07 · -
+`dialga-g-lv-x-japanese-galactics-conquest-holo-66` · checked 2026-12-11 · https://alt.xyz/itm/6082e9ad-952e-4e91-9d68-44c80fe4705f/sold
 
-- **PSA 10**: 12 sales, newest 2026-11-07 at $1,500
-- **PSA 9**: 2 sales, newest 2026-11-22 at $550
-- **PSA 8**: 3 sales, newest 2026-10-16 at $250
-- **PSA 7**: 1 sale, newest 2026-12-06 at $103
-- **PSA 5**: 1 sale, newest 2026-11-29 at $57
-- **CGC 10**: 1 sale, newest 2026-10-06 at $400
-- **CGC 9.5**: 1 sale, newest 2026-09-24 at $199
-- **CGC 8**: 1 sale, newest 2026-10-10 at $150
-- **CGC 7.5**: 1 sale, newest 2026-09-13 at $30
+- **PSA 10**: 14 sales, newest 2026-11-19 at $1,484
+- **PSA 9**: 1 sale, newest 2026-12-09 at $231
+- **PSA 8**: 4 sales, newest 2026-08-30 at $116
+- **CGC 10**: 1 sale, newest 2026-03-14 at $225
+- **CGC 4**: 1 sale, newest 2026-08-23 at $22
+- **CGC 6**: 1 sale, newest 2026-08-23 at $20
 
 ## 2008 Pokémon Japanese Gallade Half Deck Gallade 4 Lv.X Holo
 `gallade-4-lv-x-japanese-half-deck-holo` · checked 2026-12-05 · -
