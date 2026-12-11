@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 250291 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 250478 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -47853,14 +47853,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-08-02 at $31
 
 ## 2010 Pokémon HeartGold & SoulSilver #111 Ho-Oh LEGEND (top half) Holo
-`ho-oh-legend-heartgold-soulsilver-111-top-half-holo` · checked 2026-12-07 · -
+`ho-oh-legend-heartgold-soulsilver-111-top-half-holo` · checked 2026-12-11 · https://alt.xyz/itm/4369b227-994a-4073-9a22-4c76b7b28216/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-18 at $19,200
-- **PSA 9**: 1 sale, newest 2026-11-05 at $1,575
-- **PSA 8**: 2 sales, newest 2026-12-06 at $350
-- **CGC 9**: 2 sales, newest 2026-12-06 at $325
-- **CGC 8.5**: 4 sales, newest 2026-12-05 at $286
-- **CGC 8**: 1 sale, newest 2026-11-16 at $173
+- **PSA 10**: 5 sales, newest 2026-10-18 at $19,200
+- **PSA 9**: 9 sales, newest 2026-11-05 at $1,575
+- **PSA 8**: 14 sales, newest 2026-12-06 at $350
+- **PSA 7**: 15 sales, newest 2026-10-11 at $204
+- **PSA 6**: 12 sales, newest 2026-10-14 at $120
+- **PSA 5**: 4 sales, newest 2026-08-16 at $86
+- **PSA 4**: 5 sales, newest 2026-08-31 at $100
+- **PSA 3**: 2 sales, newest 2026-09-15 at $110
+- **PSA 1**: 3 sales, newest 2026-04-17 at $75
+- **CGC 9**: 4 sales, newest 2026-12-06 at $325
+- **CGC 8.5**: 9 sales, newest 2026-12-05 at $286
+- **CGC 8**: 5 sales, newest 2026-11-16 at $173
+- **CGC 7**: 1 sale, newest 2026-06-28 at $144
+- **BGS 9**: 1 sale, newest 2026-10-27 at $425
+- **BGS 8**: 1 sale, newest 2026-09-30 at $176
+- **BGS 5**: 1 sale, newest 2026-03-15 at $60
+- **CGC 5**: 1 sale, newest 2026-06-14 at $52
+- **CGC 6**: 2 sales, newest 2026-05-18 at $49
+- **CGC 6.5**: 1 sale, newest 2026-01-31 at $135
+- **CGC 7.5**: 3 sales, newest 2026-11-08 at $113
 
 ## 2010 Pokémon HeartGold & SoulSilver #112 Ho-Oh LEGEND (bottom half) Holo
 `ho-oh-legend-heartgold-soulsilver-112-bottom-half-holo` · checked 2026-12-07 · -
@@ -48951,12 +48965,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-11-03 at $240
 
 ## 2020 Pokémon Japanese Shiny Star V Charizard V #307/190 SSR
-`charizard-v-japanese-shiny-star-v-ssr-307` · checked 2026-12-07 · -
+`charizard-v-japanese-shiny-star-v-ssr-307` · checked 2026-12-11 · https://alt.xyz/itm/30106b50-07cd-4c0c-8cf8-8aef11a8e88e/sold
 
-- **PSA 10**: 9 sales, newest 2026-11-03 at $189
-- **PSA 9**: 3 sales, newest 2026-12-05 at $87
-- **CGC 10**: 3 sales, newest 2026-11-13 at $185
-- **CGC 8.5**: 1 sale, newest 2026-10-02 at $128
+- **PSA 10**: 22 sales, newest 2026-12-09 at $151
+- **PSA 9**: 17 sales, newest 2026-12-05 at $87
+- **PSA 8**: 4 sales, newest 2026-09-04 at $79
+- **PSA 7**: 1 sale, newest 2026-05-23 at $80
+- **PSA 6**: 1 sale, newest 2026-10-13 at $37
+- **CGC 10**: 16 sales, newest 2026-11-22 at $79
+- **CGC 9.5**: 1 sale, newest 2026-06-14 at $91
+- **CGC 9**: 13 sales, newest 2026-11-01 at $58
+- **CGC 8.5**: 2 sales, newest 2026-10-02 at $128
+- **CGC 8**: 2 sales, newest 2026-09-06 at $38
+- **BGS 9.5**: 16 sales, newest 2026-11-03 at $132
+- **BGS 9**: 5 sales, newest 2026-06-21 at $138
+- **CGC Pristine 10**: 16 sales, newest 2026-12-06 at $186
 
 ## 2020 Pokémon Japanese Shiny Star V Charizard VMAX #308/190 SSR
 `charizard-vmax-japanese-shiny-star-v-ssr-308` · checked 2026-12-07 · -

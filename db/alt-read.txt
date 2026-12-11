@@ -5523,3 +5523,5 @@ ditto-crown-zenith-gg22 | MACHINE-FAIL | 2026-12-11 | no exact match in Alt sear
 ducklett-master-ball-japanese-white-flare-22 | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: nothing
 electabuzz-japanese-legend-promo-holo-69 | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: 2009 Pokemon Legend Promos Electabuzz #069LP
 espeon-vmax-japanese-eevee-heroes-set-promo-189-s-p | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: 2021 Pokemon Sword and Shield Japanese Heroes Eeveelution Set Espeon Vmax #189
+charizard-v-japanese-shiny-star-v-ssr-307 | ONEREAD-DONE | 2026-12-11 | replaced 7 sales of the last 12 months with 107 from Alt; pop 33 grades
+ho-oh-legend-heartgold-soulsilver-111-top-half-holo | ONEREAD-DONE | 2026-12-11 | replaced 11 sales of the last 12 months with 98 from Alt; pop 37 grades
