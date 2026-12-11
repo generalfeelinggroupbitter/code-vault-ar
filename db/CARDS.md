@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 257511 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 257576 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -12953,12 +12953,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8.5**: 1 sale, newest 2026-09-27 at $1,267
 
 ## 1999 Pokémon Japanese Yamabuki City Gym Deck Sabrina's Alakazam #65 Holo
-`sabrina-s-alakazam-japanese-yamabuki-city-gym-deck-65-holo` · checked 2026-12-04 · eBay
+`sabrina-s-alakazam-japanese-yamabuki-city-gym-deck-65-holo` · checked 2026-12-11 · eBay, https://alt.xyz/itm/d621228a-d06e-43dc-8fab-31b0e6b4796b/sold
 
 - **PSA 10**: 1 sale, newest 2025-11-12 at $319
-- **PSA 9**: 3 sales, newest 2026-04-14 at $160
-- **PSA 8**: 1 sale, newest 2026-01-02 at $50
-- **PSA 7**: 1 sale, newest 2026-02-23 at $41
+- **PSA 9**: 1 sale, newest 2025-08-27 at $53
+- **CGC 10**: 3 sales, newest 2026-11-30 at $198
+- **CGC 9.5**: 1 sale, newest 2026-09-03 at $131
+- **CGC 9**: 10 sales, newest 2026-12-10 at $103
+- **CGC 8.5**: 4 sales, newest 2026-11-08 at $35
+- **CGC 8**: 6 sales, newest 2026-11-30 at $68
+- **CGC 7**: 2 sales, newest 2026-11-01 at $37
+- **BGS 8.5**: 2 sales, newest 2026-11-10 at $38
+- **CGC 4.5**: 1 sale, newest 2026-01-18 at $9
+- **CGC 5**: 3 sales, newest 2026-11-22 at $36
+- **CGC 5.5**: 1 sale, newest 2026-03-26 at $18
+- **CGC 6**: 1 sale, newest 2026-04-05 at $50
+- **CGC 6.5**: 2 sales, newest 2026-12-02 at $14
+- **CGC 7.5**: 1 sale, newest 2026-08-01 at $30
+- **CGC Authentic**: 1 sale, newest 2026-09-11 at $58
 
 ## 1999 Pokémon Jungle 1st Edition Clefable #1/64 Holo
 `clefable-jungle-1st-edition-holo-1` · checked 2026-12-08 · Alt, Fanatics, https://alt.xyz/itm/7c26a721-737d-4d8a-a121-e952bb4772e8/sold
@@ -46937,9 +46949,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2024-08-29 at $245
 
 ## 2008 Pokémon Japanese Cry from the Mysterious Rhyperior Lv.X Holo
-`rhyperior-lv-x-japanese-cry-from-the-mysterious-holo` · checked 2026-12-05 · -
+`rhyperior-lv-x-japanese-cry-from-the-mysterious-holo` · checked 2026-12-11 · https://alt.xyz/itm/88da3fd8-d758-483f-bca6-981f0dadd730/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-30 at $516
+- **PSA 10**: 13 sales, newest 2026-11-29 at $516
+- **PSA 9**: 9 sales, newest 2026-12-04 at $121
+- **PSA 8**: 1 sale, newest 2026-05-09 at $40
+- **CGC 10**: 4 sales, newest 2026-09-29 at $150
+- **CGC 9.5**: 2 sales, newest 2026-09-29 at $100
+- **CGC 9**: 2 sales, newest 2026-04-12 at $24
+- **CGC 8**: 1 sale, newest 2026-07-06 at $40
 
 ## 2008 Pokémon Japanese Diamond & Pearl Cry from the Mysterious Dragonite #180 1st Edition Holo
 `dragonite-japanese-diamond-pearl-cry-from-the-mysterious-1st-edition-holo-180` · checked 2026-12-10 · https://alt.xyz/itm/bacb63e4-1889-489f-9468-1a588583937f/sold
