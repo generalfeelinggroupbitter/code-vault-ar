@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 266835 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 266967 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -35415,20 +35415,46 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-04-26 at $2,225
 
 ## 2005 Pokémon EX Delta Species Ditto [Bulbasaur] #36 Reverse Holo
-`ditto-bulbasaur-ex-delta-species-reverse-holo-36` · checked 2026-12-06 · eBay
+`ditto-bulbasaur-ex-delta-species-reverse-holo-36` · checked 2026-12-12 · eBay, https://alt.xyz/itm/262535cd-419e-4b2e-8d06-edda1960815e/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-09 at $8,400
-- **PSA 9**: 1 sale, newest 2026-11-02 at $1,410
-- **PSA 8**: 1 sale, newest 2026-03-19 at $400
-- **CGC 4**: 1 sale, newest 2026-11-22 at $145
+- **PSA 10**: 9 sales, newest 2026-11-08 at $8,400
+- **PSA 9**: 16 sales, newest 2026-11-30 at $1,025
+- **PSA 8**: 12 sales, newest 2026-10-15 at $1,100
+- **PSA 7**: 6 sales, newest 2026-11-14 at $450
+- **PSA 6**: 3 sales, newest 2026-11-05 at $315
+- **PSA 5**: 3 sales, newest 2026-11-10 at $228
+- **PSA 1**: 2 sales, newest 2026-10-15 at $540
+- **CGC 10**: 2 sales, newest 2026-05-19 at $1,000
+- **CGC 9.5**: 2 sales, newest 2026-05-31 at $540
+- **CGC 9**: 3 sales, newest 2026-06-07 at $612
+- **CGC 8.5**: 2 sales, newest 2026-10-03 at $650
+- **BGS 8**: 1 sale, newest 2026-11-24 at $320
+- **CGC 4**: 1 sale, newest 2026-11-21 at $145
+- **CGC 6**: 1 sale, newest 2026-10-11 at $198
+- **CGC 7.5**: 1 sale, newest 2026-09-06 at $264
 
 ## 2005 Pokémon EX Delta Species Ditto [Charmander] #37 Reverse Holo
-`ditto-charmander-ex-delta-species-reverse-holo-37` · checked 2026-12-06 · eBay
+`ditto-charmander-ex-delta-species-reverse-holo-37` · checked 2026-12-12 · eBay, https://alt.xyz/itm/5de514b1-6ed1-4a13-9584-895e48987cbc/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-16 at $7,200
-- **PSA 8**: 2 sales, newest 2026-07-21 at $550
-- **PSA 7**: 1 sale, newest 2026-01-18 at $143
-- **CGC 7.5**: 1 sale, newest 2026-11-30 at $264
+- **PSA 10**: 5 sales, newest 2026-11-15 at $7,200
+- **PSA 9**: 9 sales, newest 2026-11-26 at $1,025
+- **PSA 8**: 16 sales, newest 2026-11-14 at $881
+- **PSA 7**: 9 sales, newest 2026-10-20 at $800
+- **PSA 5**: 3 sales, newest 2026-10-31 at $203
+- **PSA 4**: 1 sale, newest 2026-03-15 at $150
+- **PSA 3**: 2 sales, newest 2026-02-21 at $55
+- **PSA 2**: 1 sale, newest 2026-10-27 at $299
+- **PSA 1**: 4 sales, newest 2026-10-15 at $500
+- **CGC 10**: 4 sales, newest 2026-10-25 at $2,070
+- **CGC 9**: 5 sales, newest 2026-10-18 at $736
+- **CGC 8.5**: 3 sales, newest 2026-11-10 at $525
+- **CGC 8**: 7 sales, newest 2026-12-01 at $361
+- **CGC 7**: 1 sale, newest 2026-11-23 at $280
+- **BGS 9.5**: 1 sale, newest 2026-08-30 at $2,040
+- **BGS 8.5**: 1 sale, newest 2026-12-02 at $435
+- **CGC 4**: 1 sale, newest 2026-12-05 at $90
+- **CGC 5.5**: 1 sale, newest 2026-12-06 at $110
+- **CGC 7.5**: 3 sales, newest 2026-11-29 at $264
 
 ## 2005 Pokémon EX Delta Species Ditto Charmander #61 Reverse Holo
 `ditto-charmander-ex-delta-species-reverse-holo-61` · checked 2026-12-06 · eBay
