@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 256244 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 256262 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19754,9 +19754,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8**: 1 sale, newest 2026-08-14 at $70
 
 ## 2001 Pokémon Japanese Base Expansion Pack (PSA: Expedition) Pichu #114 Holo 1st Edition
-`pichu-japanese-base-expansion-pack-1st-edition-holo-114` · checked 2026-12-04 · eBay (3-year)
+`pichu-japanese-base-expansion-pack-1st-edition-holo-114` · checked 2026-12-11 · eBay (3-year), https://alt.xyz/itm/5313b347-169a-40a1-b325-238746e0c0d1/sold
 
-- **PSA 10**: 8 sales, newest 2026-11-29 at $2,670
+- **PSA 10**: 2 sales, newest 2026-10-29 at $2,712
+- **CGC 10**: 3 sales, newest 2026-10-24 at $1,200
+- **CGC 9.5**: 2 sales, newest 2026-10-25 at $525
+- **CGC 9**: 1 sale, newest 2026-11-01 at $610
+- **CGC 8.5**: 4 sales, newest 2026-10-25 at $210
+- **CGC 8**: 1 sale, newest 2026-01-11 at $84
+- **BGS 9.5**: 1 sale, newest 2026-11-11 at $1,420
+- **BGS 9**: 1 sale, newest 2026-06-21 at $345
+- **CGC 5**: 1 sale, newest 2026-01-29 at $40
+- **CGC 7.5**: 1 sale, newest 2026-08-23 at $168
 
 ## 2001 Pokémon Japanese Base Expansion Pack (PSA: Expedition) Pidgeot #123 Holo 1st Edition
 `pidgeot-japanese-base-expansion-pack-1st-edition-holo-123` · checked 2026-12-04 · Fanatics Collect
@@ -51896,9 +51905,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 10**: 1 sale, newest 2026-04-19 at $30
 
 ## 2023 Pokémon Japanese Pokémon Card 151 Persian #053 Poke Ball Reverse Holo
-`persian-poke-ball-reverse-japanese-151-053` · checked 2026-12-07 · -
+`persian-poke-ball-reverse-japanese-151-053` · checked 2026-12-11 · https://alt.xyz/itm/cb19faa3-b6a1-4909-8c27-1d1ec7839e1d/sold
 
-- **CGC Pristine 10**: 1 sale, newest 2026-12-05 at $50
+- **CGC 10**: 3 sales, newest 2026-12-03 at $40
+- **CGC 9**: 2 sales, newest 2026-10-15 at $9
+- **CGC Pristine 10**: 5 sales, newest 2026-12-05 at $50
 
 ## 2023 Pokémon Japanese Pokémon Card 151 Pikachu #173/165 AR
 `pikachu-ar-japanese-151-173` · checked 2026-12-07 · -
