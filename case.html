@@ -2230,6 +2230,10 @@ async function sideSource(slab, side) {
     if (u) { try { const raw = await loadImage(u); const cv = autoContrast(raw); return { img: cv, raw, url: thumbOf(cv) }; } catch (e) { /* fall through */ } }
     const bl = slab[side + "Blob"];   // a saved photo whose link the iPhone dropped: make a fresh link and try once more
     if (bl instanceof Blob) { try { const u2 = URL.createObjectURL(bl); const raw = await loadImage(u2); slab[side + "Url"] = u2; const cv = autoContrast(raw); return { img: cv, raw, url: thumbOf(cv) }; } catch (e) { /* fall through */ } }
+    // 12 Dec 2026: WebKit in the iPhone app can lose the phone's copy of a photo. Try it as plain data, then the copy saved online.
+    const asData = (b) => new Promise((ok, no) => { const fr = new FileReader(); fr.onload = () => ok(fr.result); fr.onerror = no; fr.readAsDataURL(b); });
+    if (bl instanceof Blob) { try { const d = await asData(bl); const raw = await loadImage(d); slab[side + "Url"] = d; const cv = autoContrast(raw); return { img: cv, raw, url: thumbOf(cv) }; } catch (e) { /* fall through */ } }
+    if (window.CVSync && CVSync.photo && /^app-/.test(slab.id || "")) { try { const ob = await CVSync.photo(slab.id.slice(4), side); if (ob && ob.size) { const d = await asData(ob); const raw = await loadImage(d); slab[side + "Url"] = d; const cv = autoContrast(raw); return { img: cv, raw, url: thumbOf(cv) }; } } catch (e) { /* fall through */ } }
     const cv = genSlabCanvas(slab, side, null); return { img: cv, url: cv.toDataURL("image/jpeg", 0.85) };
   }
   let photo = null;
@@ -3612,9 +3616,9 @@ function renderSettings() {
     const acct = document.createElement("div"); acct.className = "acct";
     acct.innerHTML = '<span>Signed in as <b></b></span><button type="button" class="logout">Log out</button>';
     acct.querySelector("b").textContent = (me.code ? "@" + me.code : "you") + (me.email ? " · " + me.email : "");
-    acct.querySelector(".logout").addEventListener("click", () => {
+    acct.querySelector(".logout").addEventListener("click", async () => {
       try { sessionStorage.removeItem("cv.unlocked"); } catch (e) {}
-      if (window.__cvGate && window.__cvGate.logOut) window.__cvGate.logOut();
+      if (window.__cvGate && window.__cvGate.logOut) await window.__cvGate.logOut();   // 12 Dec: wait until the session is really gone
       closeSet(); if (window.__cvGate) window.__cvGate.showGate("login");
     });
     const G = window.__cvGate; if (G && G.canFace) {   // 10 Dec 17:00: Face ID log-in on/off
@@ -3955,6 +3959,9 @@ let unlocked = false; try { unlocked = sessionStorage.getItem("cv.unlocked") ===
 window.__cvGate = { showGate, done, onboard, startTour: () => startTour(true), confirmFresh, logOut: sbLogOut, canFace, faceOn: () => !!store.get(KEY, ""), turnOnFace: () => turnOnFace(store.get(ME, {}).code || "me"), faceOff: () => { try { localStorage.removeItem(KEY); } catch (e) {} } };
 if (!VISIT) (async () => {
   if (await finishOAuth()) return;
+  // 12 Dec 2026 (owner: "I can't log out"): Log out in Code Base only went back here, and the saved Google session signed you straight
+  // back in. Now Log out (from anywhere) really ends the session here and shows the log-in page.
+  if (location.hash === "#logout") { history.replaceState(null, "", location.pathname + location.search); try { sessionStorage.removeItem("cv.unlocked"); } catch (e) {} await sbLogOut(); showGate("login"); return; }
   if (!unlocked && store.get(AUTH, null) && localStorage.getItem("cv.remember") !== "0") { const a = await sbRefresh(); const me = store.get(ME, {}); if (a && me.code && me.onboarded) { unlock(); return; } }   // still signed in with Google: straight into your vault
   if (!unlocked) showGate(); else if (!store.get(ME, {}).onboarded && store.get(ME, {}).provider) onboard();
 })();

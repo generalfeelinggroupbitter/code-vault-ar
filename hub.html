@@ -2150,7 +2150,7 @@ function renderMe(main) {
   });
   main.append(save);
   const out = el("button", "big ghost wide", "Log out"); out.type = "button"; out.style.marginTop = "18px";
-  out.addEventListener("click", () => { try { sessionStorage.removeItem("cv.unlocked"); } catch (e) {} location.href = "case.html"; }); main.append(out);
+  out.addEventListener("click", () => { try { sessionStorage.removeItem("cv.unlocked"); } catch (e) {} location.href = "case.html#logout"; }); main.append(out);   // 12 Dec: really logs out
   // Delete my account (owner, 11 Dec 2026: Apple needs it inside the app). Two steps, then everything goes.
   const del = el("button", "linkbtn delacct", "Delete my account"); del.type = "button";
   del.addEventListener("click", () => {

@@ -112,7 +112,10 @@
   function forget(id) { const g = jget(GONE, []); if (!g.includes(id)) { g.push(id); jset(GONE, g); } setTimeout(push, 500); }
   function reset() { try { localStorage.removeItem(SENT); localStorage.removeItem(GONE); } catch (e) {} }
 
-  window.CVSync = { push, pullAll, forget, reset, signedIn: () => !!jget(AUTH, null) };
+  // 12 Dec 2026 (owner: the slab showed "Add a card photo" in the iPhone app): when the phone's own copy of a photo can't be opened,
+  // fetch the copy saved online for your account (same photo, uploaded when the slab synced).
+  async function photo(id, side) { const a = await session(); if (!a) return null; try { return await downPhoto(a, photoPath(uidOf(a), id, side)); } catch (e) { return null; } }
+  window.CVSync = { push, pullAll, forget, reset, photo, signedIn: () => !!jget(AUTH, null) };
   // keep the account up to date: shortly after opening, every minute while open, and when you leave the app
   if (jget(AUTH, null)) {
     setTimeout(push, 4000); setInterval(() => { if (document.visibilityState === "visible") push(); }, 60000);
