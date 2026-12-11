@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 256179 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 256244 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -46434,13 +46434,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 5 sales, newest 2026-11-07 at $720
 
 ## 2008 Pokémon Diamond & Pearl Japanese Moonlit Pursuit Dawn Dash Special Pack #105DPP Palkia Lv.X Holo
-`palkia-lv-x-japanese-dawn-dash-special-pack-105dpp-holo` · checked 2026-12-07 · -
+`palkia-lv-x-japanese-dawn-dash-special-pack-105dpp-holo` · checked 2026-12-11 · https://alt.xyz/itm/2b9c33e8-8ec1-4b7b-8501-fb110d62f7ec/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-05 at $1,325
-- **PSA 9**: 1 sale, newest 2026-11-08 at $435
-- **CGC 10**: 2 sales, newest 2026-11-15 at $264
+- **PSA 10**: 15 sales, newest 2026-12-08 at $1,625
+- **PSA 9**: 15 sales, newest 2026-12-09 at $376
+- **PSA 8**: 4 sales, newest 2026-10-13 at $300
+- **PSA 7**: 3 sales, newest 2026-09-29 at $200
+- **PSA 6**: 1 sale, newest 2026-09-01 at $103
+- **CGC 10**: 7 sales, newest 2026-11-15 at $264
+- **CGC 9.5**: 1 sale, newest 2026-03-19 at $105
 - **CGC 9**: 1 sale, newest 2026-11-01 at $280
 - **CGC 8**: 1 sale, newest 2026-11-01 at $305
+- **CGC 4.5**: 1 sale, newest 2026-10-09 at $49
+- **CGC 6**: 3 sales, newest 2026-12-06 at $80
+- **CGC 7.5**: 2 sales, newest 2026-12-06 at $62
 
 ## 2008 Pokémon Diamond & Pearl Legends Awakened Dragonite #2 Holo
 `dragonite-legends-awakened-2-holo` · checked 2026-12-11 · https://alt.xyz/itm/559e9ac6-4e9a-4017-b5de-6f7adca9e06a/sold
@@ -48411,9 +48418,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-08-06 at $17,640
 
 ## 2010 Pokémon Japanese Clash at the Summit 1st Edition Palkia & Dialga LEGEND #72 Holo
-`palkia-dialga-legend-japanese-clash-at-the-summit-1st-edition-holo-72` · checked 2026-12-05 · -
+`palkia-dialga-legend-japanese-clash-at-the-summit-1st-edition-holo-72` · checked 2026-12-11 · https://alt.xyz/itm/36967aec-2124-4eaf-b0a5-0abb2f8c83cb/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-30 at $690
+- **PSA 10**: 9 sales, newest 2026-11-29 at $690
+- **PSA 9**: 4 sales, newest 2026-10-11 at $325
+- **PSA 8**: 2 sales, newest 2026-11-17 at $212
+- **PSA 6**: 1 sale, newest 2026-11-08 at $86
+- **PSA 3**: 1 sale, newest 2026-04-12 at $37
+- **CGC 10**: 1 sale, newest 2026-11-26 at $288
+- **CGC 9**: 1 sale, newest 2026-09-07 at $143
+- **CGC 7**: 1 sale, newest 2026-01-11 at $29
+- **BGS 8.5**: 1 sale, newest 2026-08-17 at $118
 
 ## 2010 Pokémon Japanese HeartGold & SoulSilver Reviving Legends 1st Edition Tyranitar #44 Holo
 `tyranitar-japanese-reviving-legends-1st-edition-holo-44` · checked 2026-12-08 · -

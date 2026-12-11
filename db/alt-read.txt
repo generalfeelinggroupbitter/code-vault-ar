@@ -5607,3 +5607,5 @@ omanyte-ar-japanese-151-180 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of th
 ooyamas-pikachu-japanese-vending-series-3-25 | ONEREAD-DONE | 2026-12-11 | replaced 120 sales of the last 12 months with 226 from Alt; pop 47 grades
 origin-forme-palkia-vstar-crown-zenith-gg67 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 169 from Alt; pop 37 grades
 osaka-dx-pretend-comedian-pikachu-promo-center-407 | ONEREAD-DONE | 2026-12-11 | replaced 3 sales of the last 12 months with 139 from Alt; pop 41 grades
+palkia-dialga-legend-japanese-clash-at-the-summit-1st-edition-holo-72 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 21 from Alt; pop 26 grades
+palkia-lv-x-japanese-dawn-dash-special-pack-105dpp-holo | ONEREAD-DONE | 2026-12-11 | replaced 9 sales of the last 12 months with 54 from Alt; pop 26 grades
