@@ -5279,3 +5279,5 @@ venusaur-legendary-collection-reverse-holo-18 | ONEREAD-DONE | 2026-12-11 | repl
 vibrava-ex-dragon-reverse-holo-46 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 22 from Alt; pop 18 grades
 vibrava-ex-legend-maker-reverse-holo-46 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 34 from Alt; pop 23 grades
 victini-sv-black-star-promo-208-holo | ONEREAD-DONE | 2026-12-11 | replaced 8 sales of the last 12 months with 214 from Alt; pop 31 grades
+victreebel-aquapolis-reverse-holo-42 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 27 from Alt; pop 20 grades
+victreebel-ex-legend-maker-holo-13 | ONEREAD-DONE | 2026-12-11 | replaced 5 sales of the last 12 months with 71 from Alt; pop 27 grades
