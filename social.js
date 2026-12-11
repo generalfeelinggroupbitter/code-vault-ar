@@ -242,6 +242,9 @@
     setInterval(tick, 20000);
   }
 
-  window.CVSocial = { S, load, upPic, redeem, myPlan, on: () => S.on, uid: () => S.uid, crew, requests, sent, index, bases, myBaseIds, dmWith, dmThreads, iFollow: (c) => iFollow(uidFor(c)), followsMe: (c) => followsMe(uidFor(c)),
+  // Report and delete account (owner, 11 Dec 2026: Apple needs both before review; Supabase section 13)
+  async function report(kind, target, code, reason, text) { await rest("reports", { method: "POST", headers: { Prefer: "return=minimal" }, body: JSON.stringify({ kind, target: String(target || ""), about_code: code || null, reason, excerpt: String(text || "").slice(0, 300) }) }); }
+  async function deleteMe() { await rest("rpc/delete_my_account", { method: "POST", body: "{}" }); }
+  window.CVSocial = { S, load, upPic, redeem, myPlan, report, deleteMe, on: () => S.on, uid: () => S.uid, crew, requests, sent, index, bases, myBaseIds, dmWith, dmThreads, iFollow: (c) => iFollow(uidFor(c)), followsMe: (c) => followsMe(uidFor(c)),
     publishMe, publishShowcase, autoPublish, republish: () => { pubRun = null; return autoPublish(); }, notifyCheck, unreadDms, unreadDmFrom, markDmRead, follow, unfollow, deny, createBase, updateBase, join, leave, joinKey, say, newMessages, dm, newDms, showcaseOf, threads, newThread, comment, vote, pollVote, editThread, deleteThread, editComment, deleteComment, setRole, removeMember, ban, unban, bans };
 })();

@@ -379,3 +379,33 @@ $$;
 revoke all on function public.redeem_code(text) from public, anon; grant execute on function public.redeem_code(text) to authenticated;
 revoke all on function public.my_plan() from public, anon; grant execute on function public.my_plan() to authenticated;
 notify pgrst, 'reload schema';
+
+-- 13. Report and delete account (owner, 11 Dec 2026: Apple needs both before review)
+create table if not exists public.reports (
+  id bigint generated always as identity primary key,
+  by_id uuid default auth.uid() references auth.users on delete set null,
+  kind text not null check (kind in ('thread','comment','person')),
+  target text not null,
+  about_code text,
+  reason text not null,
+  excerpt text,
+  at timestamptz not null default now(),
+  done boolean not null default false
+);
+alter table public.reports enable row level security;
+drop policy if exists "anyone signed in can report" on public.reports;
+create policy "anyone signed in can report" on public.reports for insert to authenticated with check (by_id = auth.uid());
+-- nobody reads reports through the app; the owner reads them in the Supabase dashboard (Table editor › reports)
+
+create or replace function public.delete_my_account() returns void
+language plpgsql security definer set search_path = public, auth, storage as $$
+declare u uuid := auth.uid();
+begin
+  if u is null then raise exception 'signed out'; end if;
+  begin   -- photos: newer Supabase may refuse deleting files from SQL; then they're cleared by hand from the dashboard within 30 days
+    delete from storage.objects where bucket_id in ('gallery', 'slabs') and (storage.foldername(name))[1] = u::text;
+  exception when others then null; end;
+  delete from auth.users where id = u;   -- every table above is "on delete cascade", so their rows go too
+end $$;
+revoke all on function public.delete_my_account() from public, anon;
+grant execute on function public.delete_my_account() to authenticated;

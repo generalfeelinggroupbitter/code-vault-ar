@@ -122,6 +122,12 @@ class FakeSupabase:
         if t == "rpc/my_plan":
             red = [r for r in self.db.setdefault("code_redemptions", []) if r["user_id"] == me]
             return route.fulfill(status=200, body=json.dumps({"plan": red[-1]["plan"], "until": red[-1]["until"]} if red else None))
+        if t == "rpc/delete_my_account":   # mirrors supabase section 13: the person and every row of theirs go
+            self.db.setdefault("deleted_accounts", []).append(me)
+            for tb, rows_ in self.db.items():
+                if tb in ("deleted_accounts", "reports"): continue
+                rows_[:] = [r for r in rows_ if not (isinstance(r, dict) and me in (r.get("user_id"), r.get("id"), r.get("created_by"), r.get("follower"), r.get("followee"), r.get("from_id"), r.get("to_id")))]
+            return route.fulfill(status=200, body="null")
         if t.startswith("rpc/"): return route.fulfill(status=200, body="null")
         rows = self.db.setdefault(t, [])
         if t in ("profiles", "slabs", "posts"):

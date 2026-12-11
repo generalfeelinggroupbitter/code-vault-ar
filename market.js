@@ -316,13 +316,13 @@
 
   // 11 Dec 13:54 (owner): an "i" by the price opens the market rule, written for users
   const RULE = [
-    ["Sold prices only", "We only use what slabs actually sold for: auctions, buy-it-now and accepted offers. Asking prices don't count."],
+    ["Sold prices only", "We only use what slabs actually sold for: auctions, buy-it-now and accepted offers."],
     ["The last month matters most", "The Pokémon market moves fast, so the price comes from the last 5 sales of this exact grade in the last month, with the newest counting most."],
     ["Just one recent sale", "If only one sold this month, that sale is the price."],
     ["Matching grades", "A PSA 9, a BGS 9.5 and a CGC 10 sell for about the same, so a recent sale of one helps price the others."],
-    ["No sale this month", "We estimate from the grades just above and below that did sell, using how far apart those grades usually sell (from our database)."],
     ["Nothing recent nearby", "We use the latest sale of this grade or the grade beside it. These show as an Estimate, not Market."],
     ["Where sales come from", "eBay, Fanatics, Goldin, Heritage and more, collected over the last 12 months."],
+    ["Not financial advice", "Prices are estimates from past sales, for information only. They aren't financial advice or an offer to buy or sell, and a slab can sell for more or less. Always do your own research."],
   ];
   function ruleSheet() {
     document.getElementById("cvRule")?.remove();
