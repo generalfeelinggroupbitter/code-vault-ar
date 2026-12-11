@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 254477 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 254780 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -49739,17 +49739,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 4 sales, newest 2026-10-27 at $760
 
 ## 2021 Pokémon Fusion Strike Mew VMAX #269/264 Alternate Art
-`mew-vmax-fusion-strike-alt-art-269` · checked 2026-12-06 · eBay (3-year), Alt, Fanatics Collect, Goldin, Heritage
+`mew-vmax-fusion-strike-alt-art-269` · checked 2026-12-11 · eBay (3-year), Alt, Fanatics Collect, Goldin, Heritage, https://alt.xyz/itm/f2e68e59-9b41-48c9-9b84-188061e9a992/sold
 
-- **PSA 10**: 51 sales, newest 2026-11-30 at $348
-- **PSA 9**: 50 sales, newest 2026-10-24 at $178
-- **PSA 8**: 1 sale, newest 2026-11-25 at $165
-- **CGC 10**: 2 sales, newest 2026-11-09 at $234
-- **CGC 9.5**: 2 sales, newest 2026-10-21 at $444
-- **CGC 9**: 2 sales, newest 2026-11-07 at $177
-- **CGC 8.5**: 1 sale, newest 2026-11-23 at $138
-- **BGS 9**: 1 sale, newest 2023-02-10 at $67
-- **CGC Pristine 10**: 1 sale, newest 2026-10-21 at $460
+- **PSA 10**: 45 sales, newest 2026-12-09 at $370
+- **PSA 9**: 42 sales, newest 2026-12-08 at $167
+- **PSA 8**: 15 sales, newest 2026-11-25 at $165
+- **PSA 7**: 2 sales, newest 2026-08-20 at $97
+- **PSA 6**: 3 sales, newest 2026-06-21 at $132
+- **PSA 5**: 1 sale, newest 2026-03-27 at $110
+- **PSA 4**: 3 sales, newest 2026-05-17 at $200
+- **PSA 3**: 2 sales, newest 2026-11-15 at $56
+- **CGC 10**: 16 sales, newest 2026-12-06 at $144
+- **CGC 9.5**: 8 sales, newest 2026-12-06 at $162
+- **CGC 9**: 16 sales, newest 2026-11-06 at $177
+- **CGC 8.5**: 6 sales, newest 2026-11-22 at $138
+- **CGC 8**: 1 sale, newest 2026-07-19 at $115
+- **BGS 10**: 4 sales, newest 2026-05-31 at $568
+- **BGS 9.5**: 9 sales, newest 2026-12-06 at $290
+- **BGS 9**: 5 sales, newest 2026-12-09 at $144
+- **BGS 8.5**: 1 sale, newest 2026-09-17 at $187
+- **CGC 6**: 2 sales, newest 2026-09-22 at $116
+- **CGC Authentic**: 3 sales, newest 2026-11-29 at $103
+- **CGC Pristine 10**: 14 sales, newest 2026-12-06 at $405
 
 ## 2021 Pokémon Japanese Blue Sky Stream Dragonite V #074/067 Alt Art
 `dragonite-v-japanese-blue-sky-stream-alt-art-074` · checked 2026-12-11 · https://alt.xyz/itm/0bcd5d74-3a20-4c97-bff8-89b9b7af5796/sold
@@ -51666,10 +51677,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2026-04-27 at $182
 
 ## 2023 Pokémon Japanese Pokémon Card 151 Mewtwo #183/165 AR
-`mewtwo-ar-japanese-151-183` · checked 2026-12-07 · -
+`mewtwo-ar-japanese-151-183` · checked 2026-12-11 · https://alt.xyz/itm/b2a5a160-b877-4af9-a638-eb1095dc9e4f/sold
 
-- **CGC 10**: 1 sale, newest 2026-12-04 at $52
-- **CGC Pristine 10**: 1 sale, newest 2026-12-04 at $75
+- **PSA 10**: 10 sales, newest 2026-12-10 at $58
+- **PSA 9**: 16 sales, newest 2026-12-06 at $30
+- **PSA 8**: 15 sales, newest 2026-11-02 at $15
+- **PSA 7**: 5 sales, newest 2026-11-07 at $18
+- **PSA 6**: 6 sales, newest 2026-11-09 at $25
+- **CGC 10**: 15 sales, newest 2026-12-08 at $40
+- **CGC 9.5**: 16 sales, newest 2026-10-28 at $30
+- **CGC 9**: 16 sales, newest 2026-12-03 at $26
+- **CGC 8.5**: 15 sales, newest 2026-12-07 at $9
+- **CGC 8**: 16 sales, newest 2026-11-21 at $12
+- **CGC 7**: 5 sales, newest 2026-10-25 at $12
+- **BGS 10**: 15 sales, newest 2026-12-07 at $143
+- **BGS 9.5**: 15 sales, newest 2026-11-29 at $37
+- **BGS 9**: 3 sales, newest 2026-09-01 at $26
+- **BGS Black Label 10**: 5 sales, newest 2026-11-08 at $2,850
+- **CGC 5.5**: 1 sale, newest 2026-10-29 at $15
+- **CGC 6.5**: 1 sale, newest 2026-03-29 at $13
+- **CGC 7.5**: 10 sales, newest 2026-11-13 at $22
+- **CGC Authentic**: 7 sales, newest 2026-10-18 at $14
+- **CGC Pristine 10**: 16 sales, newest 2026-12-10 at $90
+- **SGC 10**: 7 sales, newest 2026-08-26 at $30
+- **SGC 9.5**: 3 sales, newest 2026-06-01 at $21
 
 ## 2023 Pokémon Japanese Pokémon Card 151 Omanyte #180/165 AR
 `omanyte-ar-japanese-151-180` · checked 2026-12-07 · -
