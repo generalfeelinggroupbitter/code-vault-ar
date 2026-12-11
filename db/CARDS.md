@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 232898 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 233055 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -16413,17 +16413,39 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 6**: 1 sale, newest 2026-08-23 at $19
 
 ## 2000 Pokémon Japanese Neo 2 (Crossing the Ruins) Tyranitar #248 Holo
-`tyranitar-japanese-neo-discovery-holo-248` · checked 2026-12-05 · -
+`tyranitar-japanese-neo-discovery-holo-248` · checked 2026-12-11 · https://alt.xyz/itm/cc995036-a78f-491a-8e66-f032fb7f6fe0/sold
 > ⚠️ PSA 9 sale of $519 on 2026-02-09 is far from the usual $84 (left out of the price)
 
-- **PSA 10**: 11 sales, newest 2026-11-30 at $1,320
-- **PSA 9**: 17 sales, newest 2026-11-19 at $199
-- **PSA 8**: 8 sales, newest 2026-11-15 at $112
-- **PSA 7**: 1 sale, newest 2026-08-22 at $57
-- **CGC 10**: 2 sales, newest 2026-04-27 at $324
-- **CGC 9**: 8 sales, newest 2026-11-30 at $106
-- **CGC 8.5**: 2 sales, newest 2026-11-30 at $64
-- **CGC 8**: 2 sales, newest 2026-11-09 at $55
+- **PSA 10**: 16 sales, newest 2026-12-07 at $1,235
+- **PSA 9**: 17 sales, newest 2026-12-06 at $309
+- **PSA 8**: 17 sales, newest 2026-11-29 at $103
+- **PSA 7**: 15 sales, newest 2026-11-29 at $79
+- **PSA 6**: 9 sales, newest 2026-11-07 at $70
+- **PSA 5**: 4 sales, newest 2026-10-09 at $70
+- **PSA 4**: 3 sales, newest 2026-08-07 at $100
+- **PSA 3**: 1 sale, newest 2026-05-08 at $55
+- **PSA 2**: 1 sale, newest 2026-05-07 at $41
+- **PSA 1**: 2 sales, newest 2026-07-09 at $103
+- **CGC 10**: 11 sales, newest 2026-12-08 at $355
+- **CGC 9.5**: 4 sales, newest 2026-11-06 at $261
+- **CGC 9**: 16 sales, newest 2026-11-30 at $106
+- **CGC 8.5**: 10 sales, newest 2026-11-30 at $64
+- **CGC 8**: 7 sales, newest 2026-12-06 at $85
+- **CGC 7**: 3 sales, newest 2026-11-29 at $40
+- **BGS 9.5**: 3 sales, newest 2026-03-17 at $550
+- **BGS 9**: 9 sales, newest 2026-07-16 at $325
+- **BGS 8.5**: 5 sales, newest 2026-11-29 at $72
+- **BGS 8**: 4 sales, newest 2026-10-05 at $150
+- **BGS 5.5**: 1 sale, newest 2026-05-21 at $60
+- **BGS 7**: 1 sale, newest 2026-05-01 at $36
+- **BGS 7.5**: 1 sale, newest 2026-03-29 at $42
+- **CGC 3**: 1 sale, newest 2026-09-27 at $25
+- **CGC 4**: 1 sale, newest 2026-10-24 at $60
+- **CGC 5**: 1 sale, newest 2026-11-19 at $68
+- **CGC 5.5**: 1 sale, newest 2026-03-29 at $50
+- **CGC 6.5**: 2 sales, newest 2026-11-29 at $50
+- **CGC 7.5**: 6 sales, newest 2026-09-27 at $70
+- **CGC Pristine 10**: 3 sales, newest 2026-10-28 at $1,024
 
 ## 2000 Pokémon Japanese Neo 2 (Crossing the Ruins) Umbreon #197 Holo
 `umbreon-japanese-neo-discovery-holo-197` · checked 2026-12-05 · -
@@ -26024,9 +26046,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2026-10-02 at $1,000
 
 ## 2002 Pokémon Japanese Wind from the Sea Tyranitar #070 1st Edition
-`tyranitar-japanese-wind-from-the-sea-1st-edition-70` · checked 2026-12-04 · eBay (3-year)
+`tyranitar-japanese-wind-from-the-sea-1st-edition-70` · checked 2026-12-11 · eBay (3-year), https://alt.xyz/itm/0cd9e768-6fe8-48f6-85ad-f68fcc0b5240/sold
 
-- **PSA 10**: 3 sales, newest 2026-09-27 at $1,220
+- **PSA 10**: 16 sales, newest 2026-09-29 at $1,400
+- **PSA 9**: 11 sales, newest 2026-11-22 at $223
+- **PSA 8**: 2 sales, newest 2026-10-10 at $280
+- **PSA 6**: 2 sales, newest 2026-09-22 at $86
+- **CGC 9.5**: 2 sales, newest 2026-02-18 at $135
+- **CGC 9**: 1 sale, newest 2026-04-12 at $123
+- **CGC 8.5**: 1 sale, newest 2026-09-27 at $82
+- **BGS 9.5**: 1 sale, newest 2026-02-21 at $250
 
 ## 2002 Pokémon Japanese Wind from the Sea Tyranitar #071 Holo (Unlimited)
 `tyranitar-japanese-wind-from-the-sea-holo-71` · checked 2026-12-04 · Goldin, eBay (3-year)

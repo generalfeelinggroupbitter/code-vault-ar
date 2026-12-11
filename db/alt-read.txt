@@ -5214,3 +5214,5 @@ tyranitar-ex-obsidian-flames-ultra-rare-211 | ONEREAD-DONE | 2026-12-11 | replac
 tyranitar-expedition-holo-29 | ONEREAD-DONE | 2026-12-11 | replaced 6 sales of the last 12 months with 206 from Alt; pop 44 grades
 tyranitar-japanese-diamond-pearl-secret-of-the-lakes-1st-edition-holo | ONEREAD-DONE | 2026-12-11 | replaced 24 sales of the last 12 months with 24 from Alt; pop 11 grades
 tyranitar-japanese-diamond-pearl-secret-of-the-lakes-holo | ONEREAD-DONE | 2026-12-11 | replaced 46 sales of the last 12 months with 38 from Alt; pop 8 grades
+tyranitar-japanese-neo-discovery-holo-248 | ONEREAD-DONE | 2026-12-11 | replaced 46 sales of the last 12 months with 169 from Alt; pop 46 grades
+tyranitar-japanese-wind-from-the-sea-1st-edition-70 | ONEREAD-DONE | 2026-12-11 | replaced 3 sales of the last 12 months with 36 from Alt; pop 18 grades
