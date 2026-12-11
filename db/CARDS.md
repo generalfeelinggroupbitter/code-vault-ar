@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 246924 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 247280 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19408,11 +19408,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-11-23 at $312
 
 ## 2001 Pokémon Japanese Base Expansion Pack (PSA: Expedition) Charizard #103 Holo 1st Edition
-`charizard-japanese-base-expansion-pack-1st-edition-holo-103` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
+`charizard-japanese-base-expansion-pack-1st-edition-holo-103` · checked 2026-12-11 · Fanatics Collect, eBay (3-year), https://alt.xyz/itm/6dde45fd-15d9-4ca0-87e7-e0ac56980201/sold
 
-- **PSA 10**: 33 sales, newest 2026-11-25 at $6,000
-- **PSA 9**: 4 sales, newest 2026-12-03 at $1,500
-- **PSA 8**: 1 sale, newest 2026-11-30 at $750
+- **PSA 10**: 16 sales, newest 2026-11-29 at $4,392
+- **PSA 9**: 16 sales, newest 2026-12-09 at $1,280
+- **PSA 8**: 15 sales, newest 2026-12-06 at $782
+- **PSA 7**: 8 sales, newest 2026-11-30 at $700
+- **PSA 6**: 8 sales, newest 2026-11-25 at $535
+- **PSA 5**: 3 sales, newest 2026-11-16 at $460
+- **PSA 4**: 3 sales, newest 2026-10-08 at $550
+- **PSA 3**: 2 sales, newest 2026-12-07 at $251
+- **PSA 1**: 4 sales, newest 2026-10-02 at $720
+- **CGC 10**: 1 sale, newest 2026-07-07 at $3,085
+- **CGC 9.5**: 1 sale, newest 2026-12-10 at $1,299
+- **CGC 9**: 8 sales, newest 2026-10-29 at $1,500
+- **CGC 8.5**: 2 sales, newest 2026-11-01 at $1,004
+- **CGC 7**: 1 sale, newest 2026-02-05 at $194
+- **BGS 10**: 1 sale, newest 2026-09-23 at $8,300
+- **BGS 9.5**: 7 sales, newest 2026-12-05 at $1,624
+- **CGC 6**: 1 sale, newest 2026-03-23 at $300
 
 ## 2001 Pokémon Japanese Base Expansion Pack (PSA: Expedition) Clefable #125 Holo 1st Edition
 `clefable-japanese-base-expansion-pack-1st-edition-holo-125` · checked 2026-12-04 · Fanatics Collect
@@ -51290,11 +51304,42 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 2 sales, newest 2026-06-08 at $150
 
 ## 2023 Pokémon Scarlet & Violet 151 Charizard ex #199/165 Special Illustration Rare
-`charizard-ex-scarlet-violet-151-special-illustration-rare-199` · checked 2026-12-06 · Fanatics sales history, eBay sold research, Goldin sold
+`charizard-ex-scarlet-violet-151-special-illustration-rare-199` · checked 2026-12-11 · Fanatics sales history, eBay sold research, Goldin sold, https://alt.xyz/itm/0e3e2c06-d217-49ae-b77a-a2e64ab36223/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-05 at $1,200
-- **PSA 9**: 10 sales, newest 2026-12-06 at $299
-- **PSA 7**: 1 sale, newest 2026-11-11 at $216
+- **PSA 10**: 13 sales, newest 2026-12-09 at $1,025
+- **PSA 9**: 21 sales, newest 2026-12-10 at $320
+- **PSA 8**: 16 sales, newest 2026-12-09 at $255
+- **PSA 7**: 16 sales, newest 2026-12-04 at $282
+- **PSA 6**: 16 sales, newest 2026-11-20 at $203
+- **PSA 5**: 1 sale, newest 2026-06-24 at $250
+- **PSA 4**: 3 sales, newest 2026-03-25 at $300
+- **PSA 3**: 1 sale, newest 2026-06-03 at $237
+- **PSA 1**: 6 sales, newest 2026-10-17 at $245
+- **CGC 10**: 15 sales, newest 2026-12-07 at $425
+- **CGC 9.5**: 16 sales, newest 2026-11-19 at $274
+- **CGC 9**: 15 sales, newest 2026-12-06 at $240
+- **CGC 8.5**: 16 sales, newest 2026-12-06 at $255
+- **CGC 8**: 16 sales, newest 2026-12-08 at $255
+- **CGC 7**: 1 sale, newest 2026-09-27 at $276
+- **BGS 10**: 7 sales, newest 2026-10-23 at $7,500
+- **BGS 9.5**: 15 sales, newest 2026-12-09 at $500
+- **BGS 9**: 16 sales, newest 2026-12-10 at $320
+- **BGS 8.5**: 14 sales, newest 2026-11-29 at $210
+- **BGS 8**: 3 sales, newest 2026-11-24 at $249
+- **BGS Black Label 10**: 1 sale, newest 2026-04-12 at $72,000
+- **CGC 5**: 1 sale, newest 2026-08-02 at $372
+- **CGC 6**: 1 sale, newest 2026-08-16 at $275
+- **CGC 6.5**: 2 sales, newest 2026-12-06 at $216
+- **CGC 7.5**: 7 sales, newest 2026-11-08 at $210
+- **CGC Authentic**: 16 sales, newest 2026-11-22 at $222
+- **CGC Pristine 10**: 15 sales, newest 2026-12-10 at $1,450
+- **PSA 8.5**: 15 sales, newest 2026-11-25 at $275
+- **PSA Authentic**: 3 sales, newest 2026-12-09 at $985
+- **SGC 10**: 9 sales, newest 2026-10-19 at $370
+- **SGC 8**: 1 sale, newest 2026-03-05 at $300
+- **SGC 8.5**: 1 sale, newest 2026-03-12 at $340
+- **SGC 9**: 6 sales, newest 2026-10-18 at $260
+- **SGC 9.5**: 8 sales, newest 2026-10-18 at $276
 
 ## 2023 Pokémon Scarlet & Violet 151 Erika's Invitation #203/165 Special Illustration Rare
 `erikas-invitation-scarlet-violet-151-special-illustration-rare-203` · checked 2026-12-06 · eBay sold

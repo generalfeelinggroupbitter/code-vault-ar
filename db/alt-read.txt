@@ -5471,3 +5471,5 @@ bulbasaur-ar-japanese-mega-brave-64 | ONEREAD-DONE | 2026-12-11 | replaced 2 sal
 charizard-celebrations-classic-collection-holo-4 | ONEREAD-DONE | 2026-12-11 | replaced 120 sales of the last 12 months with 228 from Alt; pop 46 grades
 charizard-dragon-frontiers-gold-star-100 | ONEREAD-DONE | 2026-12-11 | replaced 65 sales of the last 12 months with 332 from Alt; pop 57 grades
 charizard-ex-paldean-fates-special-illustration-rare-234 | ONEREAD-DONE | 2026-12-11 | replaced 111 sales of the last 12 months with 207 from Alt; pop 38 grades
+charizard-ex-scarlet-violet-151-special-illustration-rare-199 | ONEREAD-DONE | 2026-12-11 | replaced 9 sales of the last 12 months with 306 from Alt; pop 41 grades
+charizard-japanese-base-expansion-pack-1st-edition-holo-103 | ONEREAD-DONE | 2026-12-11 | replaced 36 sales of the last 12 months with 95 from Alt; pop 39 grades
