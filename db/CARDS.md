@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 234117 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 234108 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -43705,11 +43705,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2025-12-16 at $69
 
 ## 2007 Pokémon Japanese Diamond & Pearl Moonlit Pursuit 1st Edition Umbreon #164 Holo
-`umbreon-japanese-diamond-pearl-moonlit-pursuit-1st-edition-holo-164` · checked 2026-12-08 · -
+`umbreon-japanese-diamond-pearl-moonlit-pursuit-1st-edition-holo-164` · checked 2026-12-11 · https://alt.xyz/itm/e208056a-c010-4b78-9ddb-52a62fbc080e/sold
 
-- **PSA 10**: 29 sales, newest 2026-11-27 at $777
+- **PSA 10**: 16 sales, newest 2026-12-09 at $1,075
 - **PSA 9**: 6 sales, newest 2026-09-27 at $195
 - **PSA 8**: 6 sales, newest 2026-10-03 at $76
+- **PSA 6**: 1 sale, newest 2026-09-28 at $62
+- **PSA 5**: 3 sales, newest 2026-10-23 at $65
 
 ## 2007 Pokémon Japanese Diamond & Pearl Moonlit Pursuit 1st Edition Vaporeon #160 Holo
 `vaporeon-japanese-diamond-pearl-moonlit-pursuit-1st-edition-holo-160` · checked 2026-12-08 · -
