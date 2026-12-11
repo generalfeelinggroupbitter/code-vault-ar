@@ -6096,3 +6096,5 @@ crystal-nidoking-aquapolis-holo-150 | ONEREAD-DONE | 2026-12-12 | replaced 3 sal
 dark-dragonite-legendary-collection-holo-5 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 142 from Alt; pop 41 grades
 dark-electrode-japanese-rocket-101 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 27 from Alt; pop 17 grades
 dark-gengar-japanese-neo-destiny-holo-94 | ONEREAD-DONE | 2026-12-12 | replaced 69 sales of the last 12 months with 139 from Alt; pop 28 grades
+dark-hypno-japanese-rocket-97-holo | ONEREAD-DONE | 2026-12-12 | replaced 13 sales of the last 12 months with 188 from Alt; pop 40 grades
+dark-muk-japanese-rocket-89 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 75 from Alt; pop 28 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 265849 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 266098 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -5735,22 +5735,40 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 5**: 1 sale, newest 2026-07-23 at $30
 
 ## 1997 Pokémon Japanese Rocket Gang Dark Hypno #97 Holo
-`dark-hypno-japanese-rocket-97-holo` · checked 2026-12-04 · eBay (3-year), Goldin, Fanatics Collect, Alt
+`dark-hypno-japanese-rocket-97-holo` · checked 2026-12-12 · eBay (3-year), Goldin, Fanatics Collect, Alt, https://alt.xyz/itm/99594206-8299-476f-bf8e-1fa1ca57a497/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-23 at $300
-- **PSA 9**: 5 sales, newest 2026-11-30 at $103
-- **PSA 8**: 2 sales, newest 2026-12-02 at $41
-- **PSA 7**: 2 sales, newest 2026-11-05 at $45
-- **PSA 6**: 1 sale, newest 2026-12-02 at $29
-- PSA 5: *none found*
-- PSA 4: *none found*
-- PSA 3: *none found*
+- **PSA 10**: 17 sales, newest 2026-12-06 at $505
+- **PSA 9**: 16 sales, newest 2026-12-04 at $90
+- **PSA 8**: 16 sales, newest 2026-12-06 at $102
+- **PSA 7**: 10 sales, newest 2026-12-04 at $40
+- **PSA 6**: 16 sales, newest 2026-12-02 at $29
+- **PSA 5**: 12 sales, newest 2026-09-07 at $12
+- **PSA 4**: 4 sales, newest 2026-11-01 at $15
+- **PSA 3**: 1 sale, newest 2026-10-14 at $27
 - PSA 2: *none found*
-- PSA 1: *none found*
-- **CGC 10**: 1 sale, newest 2023-08-25 at $30
-- **CGC 9**: 1 sale, newest 2026-11-29 at $48
+- **PSA 1**: 1 sale, newest 2026-05-13 at $50
+- **CGC 10**: 15 sales, newest 2026-12-08 at $155
+- **CGC 9.5**: 1 sale, newest 2026-11-15 at $110
+- **CGC 9**: 16 sales, newest 2026-11-29 at $48
+- **CGC 8.5**: 15 sales, newest 2026-11-04 at $40
+- **CGC 8**: 11 sales, newest 2026-12-06 at $24
+- **CGC 7**: 6 sales, newest 2026-11-22 at $25
+- **BGS 9.5**: 2 sales, newest 2026-09-14 at $304
+- **BGS 9**: 1 sale, newest 2026-06-16 at $80
+- **BGS 8.5**: 1 sale, newest 2026-07-21 at $36
 - Raw: *none found*
-- **CGC 6**: 1 sale, newest 2026-11-29 at $17
+- **BGS 6**: 1 sale, newest 2026-05-10 at $12
+- **BGS 7**: 1 sale, newest 2026-04-27 at $47
+- **CGC 3**: 2 sales, newest 2026-11-03 at $22
+- **CGC 3.5**: 1 sale, newest 2026-12-06 at $17
+- **CGC 5**: 1 sale, newest 2026-07-15 at $23
+- **CGC 5.5**: 2 sales, newest 2026-10-25 at $17
+- **CGC 6**: 3 sales, newest 2026-11-29 at $17
+- **CGC 6.5**: 1 sale, newest 2026-11-08 at $18
+- **CGC 7.5**: 11 sales, newest 2026-11-08 at $24
+- **CGC Authentic**: 3 sales, newest 2026-08-23 at $12
+- **CGC Pristine 10**: 3 sales, newest 2026-11-20 at $334
+- **SGC 8.5**: 1 sale, newest 2026-07-29 at $28
 
 ## 1997 Pokémon Japanese Rocket Gang Dark Jolteon #135
 `dark-jolteon-japanese-rocket-135` · checked 2026-12-10 · Goldin, Fanatics Collect, https://alt.xyz/itm/6065d06c-fd8c-4803-a9b5-2d83f565b01d/sold
@@ -5891,9 +5909,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 8.5**: 8 sales, newest 2026-09-17 at $26
 
 ## 1997 Pokémon Japanese Rocket Gang Dark Muk #89
-`dark-muk-japanese-rocket-89` · checked 2026-12-04 · Fanatics Collect
+`dark-muk-japanese-rocket-89` · checked 2026-12-12 · Fanatics Collect, https://alt.xyz/itm/e7c97f50-79d2-4432-8a91-26a9a249fcd7/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-12 at $276
+- **PSA 10**: 9 sales, newest 2026-11-04 at $400
+- **PSA 9**: 16 sales, newest 2026-12-05 at $13
+- **PSA 8**: 5 sales, newest 2026-11-10 at $27
+- **PSA 7**: 2 sales, newest 2026-10-04 at $23
+- **PSA 6**: 1 sale, newest 2026-03-06 at $8
+- **CGC 10**: 12 sales, newest 2026-11-15 at $30
+- **CGC 9**: 10 sales, newest 2026-10-01 at $18
+- **CGC 8.5**: 6 sales, newest 2026-06-07 at $11
+- **CGC 8**: 3 sales, newest 2026-08-11 at $3
+- **CGC 6.5**: 2 sales, newest 2026-09-26 at $12
+- **CGC Authentic**: 7 sales, newest 2026-10-29 at $15
+- **CGC Pristine 10**: 2 sales, newest 2026-06-28 at $122
 
 ## 1997 Pokémon Japanese Rocket Gang Dark Persian #53
 `dark-persian-japanese-rocket-53` · checked 2026-12-10 · Fanatics Collect, https://alt.xyz/itm/422636aa-0ebc-4c0c-b6be-3833db93c4fb/sold
