@@ -5241,3 +5241,5 @@ umbreon-japanese-split-earth-1st-edition-71 | ONEREAD-DONE | 2026-12-11 | replac
 umbreon-japanese-split-earth-1st-edition-holo-72 | ONEREAD-DONE | 2026-12-11 | replaced 64 sales of the last 12 months with 88 from Alt; pop 35 grades
 umbreon-japanese-split-earth-holo-72 | ONEREAD-DONE | 2026-12-11 | replaced 28 sales of the last 12 months with 55 from Alt; pop 30 grades
 umbreon-japanese-the-town-on-no-map-1st-edition-67 | ONEREAD-DONE | 2026-12-11 | replaced 13 sales of the last 12 months with 50 from Alt; pop 28 grades
+umbreon-japanese-the-town-on-no-map-1st-edition-holo-68 | ONEREAD-DONE | 2026-12-11 | replaced 60 sales of the last 12 months with 85 from Alt; pop 39 grades
+umbreon-japanese-the-town-on-no-map-holo-68 | ONEREAD-DONE | 2026-12-11 | replaced 8 sales of the last 12 months with 37 from Alt; pop 33 grades

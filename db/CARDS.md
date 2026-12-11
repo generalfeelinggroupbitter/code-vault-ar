@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 234492 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 234546 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20343,23 +20343,44 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 5**: 1 sale, newest 2026-10-18 at $110
 
 ## 2001 Pokémon Japanese The Town on No Map Umbreon #068 Holo (Unlimited)
-`umbreon-japanese-the-town-on-no-map-holo-68` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
+`umbreon-japanese-the-town-on-no-map-holo-68` · checked 2026-12-11 · Fanatics Collect, eBay (3-year), https://alt.xyz/itm/24e4e2b8-13e5-47a5-9867-0a8483692722/sold
 
-- **PSA 10**: 7 sales, newest 2026-11-23 at $8,700
-- **PSA 9**: 1 sale, newest 2026-09-03 at $3,250
-- **PSA 8**: 1 sale, newest 2026-08-08 at $1,800
+- **PSA 10**: 13 sales, newest 2026-11-22 at $8,700
+- **PSA 9**: 4 sales, newest 2026-11-18 at $3,850
+- **PSA 8**: 4 sales, newest 2026-11-27 at $1,311
+- **PSA 7**: 5 sales, newest 2026-10-15 at $1,320
+- **PSA 6**: 4 sales, newest 2026-09-13 at $900
+- **PSA 2**: 1 sale, newest 2026-03-14 at $299
+- **PSA 1**: 2 sales, newest 2026-08-20 at $650
+- **CGC 8.5**: 1 sale, newest 2026-08-22 at $1,750
+- **BGS 10**: 1 sale, newest 2026-01-18 at $5,100
+- **BGS 9.5**: 3 sales, newest 2026-10-27 at $3,000
 - **BGS 9**: 1 sale, newest 2026-03-08 at $1,526
 
 ## 2001 Pokémon Japanese The Town on No Map Umbreon #068 Holo 1st Edition
-`umbreon-japanese-the-town-on-no-map-1st-edition-holo-68` · checked 2026-12-04 · Fanatics Collect, eBay (3-year), Heritage
+`umbreon-japanese-the-town-on-no-map-1st-edition-holo-68` · checked 2026-12-11 · Fanatics Collect, eBay (3-year), Heritage, https://alt.xyz/itm/a283cc52-c535-4233-a439-4e093fbc6750/sold
 
-- **PSA 10**: 52 sales, newest 2026-11-28 at $7,999
-- **PSA 9**: 16 sales, newest 2026-11-27 at $3,500
-- **PSA 8**: 5 sales, newest 2026-10-17 at $1,736
-- **PSA 7**: 2 sales, newest 2026-11-04 at $1,525
+- **PSA 10**: 32 sales, newest 2026-12-09 at $7,200
+- **PSA 9**: 13 sales, newest 2026-11-27 at $3,500
+- **PSA 8**: 15 sales, newest 2026-12-08 at $1,225
+- **PSA 7**: 8 sales, newest 2026-10-29 at $1,127
+- **PSA 6**: 5 sales, newest 2026-10-24 at $1,000
+- **PSA 5**: 4 sales, newest 2026-11-06 at $900
+- **PSA 3**: 3 sales, newest 2026-07-26 at $369
+- **PSA 1**: 7 sales, newest 2026-11-22 at $370
 - **CGC 10**: 1 sale, newest 2025-07-05 at $2,750
 - **CGC 9.5**: 1 sale, newest 2022-06-22 at $408
-- **CGC 7**: 1 sale, newest 2026-11-16 at $690
+- **CGC 9**: 1 sale, newest 2026-08-23 at $1,410
+- **CGC 7**: 1 sale, newest 2026-11-15 at $690
+- **BGS 9.5**: 1 sale, newest 2026-06-03 at $4,000
+- **BGS 8.5**: 1 sale, newest 2026-09-21 at $1,323
+- **BGS 8**: 3 sales, newest 2026-09-29 at $1,000
+- **BGS 3**: 1 sale, newest 2026-10-07 at $405
+- **CGC 5.5**: 1 sale, newest 2026-11-04 at $580
+- **CGC 6.5**: 1 sale, newest 2026-02-22 at $450
+- **CGC Authentic**: 1 sale, newest 2026-02-13 at $375
+- **CGC Pristine 10**: 2 sales, newest 2026-09-20 at $8,500
+- **PSA Authentic**: 1 sale, newest 2025-12-21 at $2,075
 
 ## 2001 Pokémon Japanese The Town on No Map Wooper #027 1st Edition
 `wooper-japanese-the-town-on-no-map-1st-edition-27` · checked 2026-12-04 · Fanatics Collect
