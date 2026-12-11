@@ -25,16 +25,41 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-10-05",
+   "g": "PSA 7",
+   "usd": 134,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-10-02",
    "g": "PSA 10",
-   "usd": 999.95,
-   "v": "eBay (buy now)"
+   "usd": 1000,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-02",
+   "g": "PSA 9",
+   "usd": 400,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-05-30",
+   "g": "PSA 8",
+   "usd": 103,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-05-22",
+   "g": "PSA 9",
+   "usd": 138,
+   "v": "Alt-reported eBay (auction)"
   }
  ],
  "noSales": [],
  "note": "Japanese Wind from the Sea (e-Card), card 070/087. The 1st Edition copy is a different card with its own file. Sales from eBay sold research (3 years), Goldin and Fanatics Collect: titles that did not make the edition clear were left out, and a PSA-label title without '1ST EDITION' was read as Unlimited. Aquapolis/Skyridge (English) copies are different cards.",
  "sources": [
-  "eBay (3-year)"
+  "eBay (3-year)",
+  "https://alt.xyz/itm/d4ea7b0e-ca0e-444d-8732-c7232b8e857d/sold"
  ],
  "searched": [
   "eBay",
@@ -42,7 +67,7 @@
   "Fanatics",
   "Heritage"
  ],
- "asOf": "2026-12-04",
+ "asOf": "2026-12-11",
  "why": "set",
  "story": [
   [
@@ -56,28 +81,32 @@
  ],
  "pop": [
   [
-   "PSA 5",
-   1
-  ],
-  [
-   "PSA 6",
-   2
-  ],
-  [
-   "PSA 7",
-   4
-  ],
-  [
-   "PSA 8",
-   6
+   "PSA 10",
+   18
   ],
   [
    "PSA 9",
    17
   ],
   [
-   "PSA 10",
-   18
+   "PSA 8",
+   6
+  ],
+  [
+   "PSA 7",
+   4
+  ],
+  [
+   "PSA 6",
+   2
+  ],
+  [
+   "PSA 5",
+   1
+  ],
+  [
+   "BGS 8.5",
+   1
   ]
  ]
 }

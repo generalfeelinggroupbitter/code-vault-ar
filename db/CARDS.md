@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 233055 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 233153 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -26041,9 +26041,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 7.5**: 1 sale, newest 2026-11-15 at $84
 
 ## 2002 Pokémon Japanese Wind from the Sea Tyranitar #070 (Unlimited)
-`tyranitar-japanese-wind-from-the-sea-70` · checked 2026-12-04 · eBay (3-year)
+`tyranitar-japanese-wind-from-the-sea-70` · checked 2026-12-11 · eBay (3-year), https://alt.xyz/itm/d4ea7b0e-ca0e-444d-8732-c7232b8e857d/sold
 
 - **PSA 10**: 1 sale, newest 2026-10-02 at $1,000
+- **PSA 9**: 2 sales, newest 2026-10-02 at $400
+- **PSA 8**: 1 sale, newest 2026-05-30 at $103
+- **PSA 7**: 1 sale, newest 2026-10-05 at $134
 
 ## 2002 Pokémon Japanese Wind from the Sea Tyranitar #070 1st Edition
 `tyranitar-japanese-wind-from-the-sea-1st-edition-70` · checked 2026-12-11 · eBay (3-year), https://alt.xyz/itm/0cd9e768-6fe8-48f6-85ad-f68fcc0b5240/sold
@@ -26058,23 +26061,40 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 1 sale, newest 2026-02-21 at $250
 
 ## 2002 Pokémon Japanese Wind from the Sea Tyranitar #071 Holo (Unlimited)
-`tyranitar-japanese-wind-from-the-sea-holo-71` · checked 2026-12-04 · Goldin, eBay (3-year)
+`tyranitar-japanese-wind-from-the-sea-holo-71` · checked 2026-12-11 · Goldin, eBay (3-year), https://alt.xyz/itm/fd0ce40a-c58d-4583-9482-3cba88e1e153/sold
 
-- **PSA 10**: 11 sales, newest 2026-09-29 at $5,500
-- **PSA 9**: 3 sales, newest 2026-08-25 at $1,710
+- **PSA 10**: 17 sales, newest 2026-12-01 at $7,500
+- **PSA 9**: 10 sales, newest 2026-11-01 at $1,927
+- **PSA 8**: 8 sales, newest 2026-10-11 at $1,100
+- **PSA 7**: 2 sales, newest 2025-12-29 at $235
+- **PSA 5**: 1 sale, newest 2026-10-06 at $480
+- **PSA 4**: 2 sales, newest 2026-12-06 at $370
+- **PSA 2**: 1 sale, newest 2026-09-10 at $210
+- **PSA 1**: 1 sale, newest 2026-07-15 at $275
+- **CGC 8**: 1 sale, newest 2026-10-01 at $650
 - **BGS 10**: 1 sale, newest 2025-04-27 at $1,079
+- **CGC 6**: 1 sale, newest 2026-01-09 at $230
 
 ## 2002 Pokémon Japanese Wind from the Sea Tyranitar #071 Holo 1st Edition
-`tyranitar-japanese-wind-from-the-sea-1st-edition-holo-71` · checked 2026-12-04 · Fanatics Collect, Goldin, eBay (3-year)
+`tyranitar-japanese-wind-from-the-sea-1st-edition-holo-71` · checked 2026-12-11 · Fanatics Collect, Goldin, eBay (3-year), https://alt.xyz/itm/44485e78-3add-4911-8ea2-1550a0c8da56/sold
 
-- **PSA 10**: 44 sales, newest 2026-11-30 at $3,325
-- **PSA 9**: 12 sales, newest 2026-11-27 at $1,325
-- **PSA 8**: 3 sales, newest 2026-12-03 at $675
-- **PSA 7**: 1 sale, newest 2023-12-08 at $57
-- **BGS 10**: 1 sale, newest 2025-06-19 at $1,413
-- **BGS 9.5**: 1 sale, newest 2026-04-12 at $1,114
+- **PSA 10**: 32 sales, newest 2026-11-29 at $3,325
+- **PSA 9**: 16 sales, newest 2026-12-06 at $1,111
+- **PSA 8**: 9 sales, newest 2026-12-02 at $675
+- **PSA 7**: 5 sales, newest 2026-10-20 at $712
+- **PSA 6**: 4 sales, newest 2026-10-11 at $456
+- **PSA 5**: 3 sales, newest 2026-07-10 at $420
+- **PSA 1**: 1 sale, newest 2026-02-11 at $281
+- **CGC 9**: 1 sale, newest 2026-10-25 at $900
+- **CGC 8.5**: 1 sale, newest 2025-12-18 at $420
+- **CGC 8**: 4 sales, newest 2026-10-04 at $700
+- **BGS 10**: 2 sales, newest 2026-08-09 at $3,960
+- **BGS 9.5**: 2 sales, newest 2026-08-04 at $1,625
+- **BGS 9**: 4 sales, newest 2026-12-03 at $876
 - **BGS 8.5**: 1 sale, newest 2026-06-21 at $930
-- **CGC 5.5**: 1 sale, newest 2026-11-23 at $348
+- **CGC 5.5**: 1 sale, newest 2026-11-22 at $348
+- **CGC 7.5**: 1 sale, newest 2026-10-30 at $690
+- **CGC Pristine 10**: 2 sales, newest 2026-11-03 at $4,424
 
 ## 2002 Pokémon Japanese Wind from the Sea Victreebel #011 Holo (Unlimited)
 `victreebel-japanese-wind-from-the-sea-holo-11` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
@@ -37228,10 +37248,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 3 sales, newest 2026-11-29 at $2,318
 
 ## 2005 Pokémon EX Unseen Forces Tyrogue #33 Reverse Holo
-`tyrogue-ex-unseen-forces-reverse-holo-33` · checked 2026-12-06 · Fanatics, Goldin, Heritage, eBay
+`tyrogue-ex-unseen-forces-reverse-holo-33` · checked 2026-12-11 · Fanatics, Goldin, Heritage, eBay, https://alt.xyz/itm/26e1cb04-c469-42d9-8297-a8063cac33ba/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-08 at $2,225
-- **CGC 9**: 1 sale, newest 2026-11-16 at $86
+- **PSA 10**: 5 sales, newest 2026-11-08 at $2,225
+- **PSA 9**: 10 sales, newest 2026-11-08 at $416
+- **PSA 8**: 6 sales, newest 2026-10-08 at $300
+- **PSA 7**: 2 sales, newest 2026-08-23 at $46
+- **PSA 6**: 3 sales, newest 2026-10-07 at $92
+- **CGC 10**: 7 sales, newest 2026-10-13 at $499
+- **CGC 9**: 3 sales, newest 2026-11-15 at $86
+- **CGC 8.5**: 1 sale, newest 2026-06-02 at $130
+- **CGC 7**: 2 sales, newest 2026-07-18 at $30
+- **CGC Pristine 10**: 2 sales, newest 2026-08-02 at $1,000
 
 ## 2005 Pokémon EX Unseen Forces Umbreon ex #112 Holo
 `umbreon-ex-ex-unseen-forces-holo-112` · checked 2026-12-06 · Fanatics, Goldin, Heritage, eBay
