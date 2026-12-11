@@ -5311,3 +5311,11 @@ walrein-ex-hidden-legends-holo-15 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales
 wartortle-ex-crystal-guardians-reverse-holo-43 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 60 from Alt; pop 26 grades
 wartortle-japanese-southern-islands-8 | ONEREAD-DONE | 2026-12-11 | replaced 18 sales of the last 12 months with 97 from Alt; pop 30 grades
 water-energy-ex-power-keepers-holo-105 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 25 from Alt; pop 26 grades
+umbreon-japanese-split-earth-71 | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: nothing
+umbreon-japanese-the-town-on-no-map-67 | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: 2002 Pokemon Town On No Map Japanese 1st Edition Umbreon #67 (only 1st Edition listings)
+umbreon-vmax-japanese-eevee-heroes-alt-art-095 | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: nothing
+uxie-lv-x-japanese-diamond-pearl-cry-from-the-mysterious-holo | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: nothing
+venusaur-ex-ex-firered-leafgreen-holo-112 | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: 2004 Pokemon Ex Fire Red and Leaf Green Holo Venusaur Ex #112
+venusaur-japanese-diamond-pearl-shining-darkness-holo-003 | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: nothing
+vigoroth-ex-power-keepers-reverse-holo-41 | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: nothing
+wartortle-ex-firered-leafgreen-reverse-holo-50 | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: nothing
