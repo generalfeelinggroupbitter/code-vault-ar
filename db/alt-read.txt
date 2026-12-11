@@ -5321,3 +5321,5 @@ vigoroth-ex-power-keepers-reverse-holo-41 | MACHINE-FAIL | 2026-12-11 | no exact
 wartortle-ex-firered-leafgreen-reverse-holo-50 | MACHINE-FAIL | 2026-12-11 | no exact match in Alt search; Alt showed: nothing
 weedle-japanese-vending-series-1-13 | ONEREAD-DONE | 2026-12-11 | replaced 14 sales of the last 12 months with 64 from Alt; pop 25 grades
 weepinbell-ex-legend-maker-reverse-holo-47 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 20 from Alt; pop 18 grades
+weepinbell-japanese-topsun-green-back-70 | ONEREAD-DONE | 2026-12-11 | replaced 0 sales of the last 12 months with 7 from Alt; pop 22 grades
+weepinbell-japanese-vending-series-3-70 | ONEREAD-DONE | 2026-12-11 | replaced 8 sales of the last 12 months with 69 from Alt; pop 25 grades

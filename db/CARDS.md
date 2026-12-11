@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 239325 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 239393 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -916,9 +916,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 2 sales, newest 2026-10-15 at $60
 
 ## 1995 Pokémon Japanese Topsun Green Back Weepinbell #70
-`weepinbell-japanese-topsun-green-back-70` · checked 2026-12-05 · -
+`weepinbell-japanese-topsun-green-back-70` · checked 2026-12-11 · https://alt.xyz/itm/900a8dd4-69da-4509-9fad-a1b24abe78af/sold
 
 - **PSA 10**: 1 sale, newest 2024-05-29 at $250
+- **PSA 9**: 1 sale, newest 2026-10-18 at $150
+- **PSA 8**: 1 sale, newest 2026-09-08 at $41
+- **PSA 7**: 1 sale, newest 2026-08-16 at $14
+- **PSA 4**: 2 sales, newest 2026-11-20 at $19
+- **CGC 8**: 2 sales, newest 2026-11-15 at $18
 
 ## 1995 Pokémon Japanese Topsun Green Back Wigglytuff #40
 `wigglytuff-japanese-topsun-green-back-40` · checked 2026-12-05 · -
@@ -8239,13 +8244,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 1 sale, newest 2026-07-08 at $150
 
 ## 1998 Pokémon Japanese Vending Series 3 Weepinbell #070
-`weepinbell-japanese-vending-series-3-70` · checked 2026-12-04 · Fanatics, Goldin, eBay
+`weepinbell-japanese-vending-series-3-70` · checked 2026-12-11 · Fanatics, Goldin, eBay, https://alt.xyz/itm/d20bb872-19fb-40e2-987f-6184ef8f1d90/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-16 at $750
-- **PSA 9**: 1 sale, newest 2023-02-24 at $18
-- **CGC 10**: 1 sale, newest 2026-02-15 at $50
-- **CGC 8**: 1 sale, newest 2026-11-02 at $34
-- **CGC 6**: 1 sale, newest 2026-10-13 at $14
+- **PSA 10**: 15 sales, newest 2026-12-01 at $330
+- **PSA 9**: 17 sales, newest 2026-11-22 at $179
+- **PSA 8**: 8 sales, newest 2026-10-22 at $53
+- **PSA 7**: 3 sales, newest 2026-10-17 at $50
+- **PSA 6**: 1 sale, newest 2026-09-20 at $14
+- **CGC 10**: 8 sales, newest 2026-11-22 at $100
+- **CGC 9.5**: 1 sale, newest 2026-03-06 at $30
+- **CGC 9**: 7 sales, newest 2026-08-16 at $32
+- **CGC 8.5**: 2 sales, newest 2026-08-23 at $30
+- **CGC 8**: 4 sales, newest 2026-11-01 at $34
+- **CGC 6**: 1 sale, newest 2026-10-12 at $14
+- **CGC 6.5**: 1 sale, newest 2026-08-23 at $12
 - **CGC 7.5**: 2 sales, newest 2026-11-24 at $28
 
 ## 1998 Pokémon Japanese Vending Series 3 Weezing #110
