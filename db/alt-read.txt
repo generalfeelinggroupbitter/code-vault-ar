@@ -5658,3 +5658,5 @@ surfing-pikachu-corocoro-comics-promo-glossy-025 | ONEREAD-DONE | 2026-12-11 | r
 sylveon-v-brilliant-stars-tg14 | ONEREAD-DONE | 2026-12-11 | replaced 22 sales of the last 12 months with 114 from Alt; pop 37 grades
 sylveon-v-evolving-skies-alt-art-184 | ONEREAD-DONE | 2026-12-11 | replaced 25 sales of the last 12 months with 130 from Alt; pop 35 grades
 sylveon-vmax-brilliant-stars-tg15 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 73 from Alt; pop 25 grades
+sylveon-vmax-evolving-skies-alt-art-212 | ONEREAD-DONE | 2026-12-11 | replaced 33 sales of the last 12 months with 145 from Alt; pop 35 grades
+tohoku-pikachu-special-box-promo-center-260 | ONEREAD-DONE | 2026-12-11 | replaced 5 sales of the last 12 months with 211 from Alt; pop 33 grades

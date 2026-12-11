@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 258633 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 258951 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -49980,10 +49980,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2025-12-23 at $145
 
 ## 2021 Pokémon Evolving Skies Sylveon VMAX #212/203 Alternate Art
-`sylveon-vmax-evolving-skies-alt-art-212` · checked 2026-12-06 · Fanatics Collect, Goldin, Heritage (archive), eBay (3-year)
+`sylveon-vmax-evolving-skies-alt-art-212` · checked 2026-12-11 · Fanatics Collect, Goldin, Heritage (archive), eBay (3-year), https://alt.xyz/itm/bb9aa6e4-b40d-4548-95a6-5a787c4ce5a1/sold
 
-- **PSA 10**: 23 sales, newest 2026-10-21 at $525
-- **PSA 9**: 41 sales, newest 2026-11-30 at $261
+- **PSA 10**: 26 sales, newest 2026-12-10 at $516
+- **PSA 9**: 37 sales, newest 2026-12-06 at $264
+- **PSA 8**: 14 sales, newest 2026-10-25 at $270
+- **PSA 7**: 1 sale, newest 2026-11-04 at $285
+- **PSA 6**: 1 sale, newest 2026-07-12 at $300
+- **PSA 5**: 2 sales, newest 2026-10-12 at $175
+- **PSA 4**: 2 sales, newest 2026-10-20 at $203
+- **CGC 10**: 15 sales, newest 2026-12-05 at $290
+- **CGC 9.5**: 4 sales, newest 2026-11-16 at $294
+- **CGC 9**: 10 sales, newest 2026-12-09 at $234
+- **CGC 8.5**: 4 sales, newest 2026-10-25 at $252
+- **CGC 8**: 1 sale, newest 2026-01-11 at $208
+- **CGC 7**: 1 sale, newest 2026-09-27 at $324
+- **BGS 10**: 14 sales, newest 2026-11-05 at $798
+- **BGS 9.5**: 16 sales, newest 2026-11-22 at $264
+- **BGS 9**: 6 sales, newest 2026-10-28 at $320
+- **BGS 8.5**: 2 sales, newest 2026-05-06 at $349
+- **CGC 4.5**: 1 sale, newest 2026-04-12 at $192
+- **CGC 7.5**: 1 sale, newest 2026-10-25 at $600
+- **CGC Pristine 10**: 16 sales, newest 2026-11-23 at $470
+- **SGC 10**: 2 sales, newest 2026-08-03 at $456
 
 ## 2021 Pokémon Evolving Skies Umbreon V #189/203 Alternate Art
 `umbreon-v-evolving-skies-alt-art-189` · checked 2026-12-06 · Fanatics Collect, Goldin, Heritage (archive), eBay (3-year)
@@ -54431,12 +54450,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **Factory Sealed**: 8 sales, newest 2026-12-06 at $81
 
 ## 2025 Pokémon Japanese SV Promo Center Special Box Tohoku's Pikachu #260
-`tohoku-pikachu-special-box-promo-center-260` · checked 2026-12-07 · -
+`tohoku-pikachu-special-box-promo-center-260` · checked 2026-12-11 · https://alt.xyz/itm/d807cd41-cea7-45bb-80fb-a251d0c9905d/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-30 at $156
-- **PSA 9**: 2 sales, newest 2026-12-04 at $59
-- **PSA 8**: 1 sale, newest 2026-12-03 at $61
-- **CGC 10**: 1 sale, newest 2026-11-30 at $58
+- **PSA 10**: 14 sales, newest 2026-12-10 at $181
+- **PSA 9**: 16 sales, newest 2026-12-11 at $84
+- **PSA 8**: 14 sales, newest 2026-12-11 at $65
+- **PSA 7**: 16 sales, newest 2026-12-08 at $46
+- **PSA 6**: 13 sales, newest 2026-10-18 at $74
+- **PSA 5**: 7 sales, newest 2026-10-21 at $70
+- **PSA 4**: 4 sales, newest 2026-11-26 at $29
+- **PSA 1**: 1 sale, newest 2026-10-16 at $81
+- **CGC 10**: 16 sales, newest 2026-12-06 at $79
+- **CGC 9.5**: 7 sales, newest 2026-11-08 at $31
+- **CGC 9**: 15 sales, newest 2026-11-29 at $37
+- **CGC 8.5**: 10 sales, newest 2026-11-15 at $43
+- **CGC 8**: 9 sales, newest 2026-11-29 at $51
+- **CGC 7**: 1 sale, newest 2026-03-30 at $81
+- **BGS 10**: 12 sales, newest 2026-12-01 at $300
+- **BGS 9.5**: 16 sales, newest 2026-12-02 at $115
+- **BGS 9**: 6 sales, newest 2026-05-25 at $120
+- **BGS 8.5**: 1 sale, newest 2026-09-16 at $27
+- **BGS 8**: 1 sale, newest 2026-11-26 at $52
+- **BGS Black Label 10**: 3 sales, newest 2026-08-26 at $6,400
+- **CGC 7.5**: 1 sale, newest 2026-09-27 at $53
+- **CGC Pristine 10**: 16 sales, newest 2026-11-22 at $150
+- **Factory Sealed**: 11 sales, newest 2026-12-06 at $44
+- **PSA Authentic**: 1 sale, newest 2026-11-20 at $200
 
 ## 2025 Pokémon Japanese White Flare Druddigon #150 AR
 `druddigon-ar-japanese-white-flare-150` · checked 2026-12-07 · -
