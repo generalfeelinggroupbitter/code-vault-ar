@@ -5537,3 +5537,5 @@ gengar-ex-phantom-forces-34 | ONEREAD-DONE | 2026-12-11 | replaced 108 sales of 
 gengar-vmax-fusion-strike-alt-art-271 | ONEREAD-DONE | 2026-12-11 | replaced 90 sales of the last 12 months with 222 from Alt; pop 43 grades
 gentlemanly-pikachu-sm-promo-center-210 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 55 from Alt; pop 33 grades
 geodude-poke-ball-reverse-japanese-151-074 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 13 from Alt; pop 12 grades
+giovannis-charisma-scarlet-violet-151-special-illustration-rare-204 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 151 from Alt; pop 27 grades
+giratina-lv-x-dp38-black-star-promo | ONEREAD-DONE | 2026-12-11 | replaced 106 sales of the last 12 months with 107 from Alt; pop 29 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 251714 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 251866 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -47353,24 +47353,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7.5**: 2 sales, newest 2026-10-21 at $480
 
 ## 2009 Pokémon Diamond & Pearl Black Star Promo Giratina LV.X #DP38 Holo
-`giratina-lv-x-dp38-black-star-promo` · checked 2026-12-07 · Alt (31-day), eBay (90-day)
+`giratina-lv-x-dp38-black-star-promo` · checked 2026-12-11 · Alt (31-day), eBay (90-day), https://alt.xyz/itm/3680b5e9-e906-4df0-91ce-45423113173c/sold
 > ⚠️ PSA 9 has two price groups ($250 to $35,000): probably two different cards or versions mixed; check and split
 > ⚠️ PSA 7 sale of $163 on 2026-11-29 is far from the usual $939 (left out of the price)
 
-- **PSA 9**: 13 sales, newest 2026-12-06 at $5,000
-- **PSA 8**: 19 sales, newest 2026-12-03 at $870
-- **PSA 7**: 31 sales, newest 2026-12-05 at $380
-- **PSA 6**: 13 sales, newest 2026-11-25 at $291
-- **PSA 5**: 8 sales, newest 2026-12-02 at $110
-- **PSA 4**: 5 sales, newest 2026-11-01 at $350
-- **PSA 3**: 2 sales, newest 2026-10-20 at $60
+- **PSA 10**: 1 sale, newest 2026-10-15 at $146,400
+- **PSA 9**: 10 sales, newest 2026-12-06 at $3,800
+- **PSA 8**: 15 sales, newest 2026-12-03 at $870
+- **PSA 7**: 16 sales, newest 2026-12-10 at $457
+- **PSA 6**: 12 sales, newest 2026-11-25 at $291
+- **PSA 5**: 7 sales, newest 2026-12-02 at $110
+- **PSA 4**: 4 sales, newest 2026-11-01 at $290
 - **PSA 2**: 3 sales, newest 2026-11-03 at $76
-- **PSA 1**: 3 sales, newest 2026-11-28 at $250
-- **CGC 9**: 1 sale, newest 2026-06-14 at $675
-- **CGC 8**: 1 sale, newest 2026-11-22 at $210
-- **BGS 8.5**: 2 sales, newest 2026-09-24 at $845
+- **PSA 1**: 2 sales, newest 2026-11-28 at $175
+- **CGC 9**: 6 sales, newest 2026-10-25 at $1,050
+- **CGC 8.5**: 3 sales, newest 2026-09-14 at $450
+- **CGC 8**: 4 sales, newest 2026-11-22 at $210
+- **CGC 7**: 2 sales, newest 2026-12-06 at $162
+- **BGS 7.5**: 1 sale, newest 2026-05-10 at $150
+- **CGC 4.5**: 3 sales, newest 2026-12-07 at $82
+- **CGC 5**: 1 sale, newest 2026-11-22 at $49
+- **CGC 6**: 2 sales, newest 2026-09-02 at $50
 - **CGC 6.5**: 3 sales, newest 2026-08-15 at $85
-- **CGC 7.5**: 1 sale, newest 2026-05-05 at $115
+- **CGC 7.5**: 6 sales, newest 2026-11-08 at $222
+- **CGC Authentic**: 6 sales, newest 2026-11-29 at $86
 
 ## 2009 Pokémon Japanese Advent of Arceus 1st Edition Gengar Lv.X #43 Holo
 `gengar-lv-x-japanese-advent-of-arceus-1st-edition-holo-43` · checked 2026-12-08 · -
@@ -51869,9 +51875,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 1 sale, newest 2026-09-05 at $14
 
 ## 2023 Pokémon Scarlet & Violet 151 Giovanni's Charisma #204/165 Special Illustration Rare
-`giovannis-charisma-scarlet-violet-151-special-illustration-rare-204` · checked 2026-12-06 · Fanatics sales history
+`giovannis-charisma-scarlet-violet-151-special-illustration-rare-204` · checked 2026-12-11 · Fanatics sales history, https://alt.xyz/itm/3706ca49-9457-4d56-a8cb-193b1f112f1b/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-01 at $110
+- **PSA 10**: 16 sales, newest 2026-12-06 at $121
+- **PSA 9**: 16 sales, newest 2026-12-06 at $18
+- **PSA 8**: 14 sales, newest 2026-11-30 at $11
+- **PSA 7**: 9 sales, newest 2026-11-13 at $20
+- **PSA 5**: 1 sale, newest 2026-11-25 at $3
+- **CGC 10**: 15 sales, newest 2026-12-06 at $26
+- **CGC 9.5**: 10 sales, newest 2026-10-11 at $14
+- **CGC 9**: 16 sales, newest 2026-12-06 at $13
+- **CGC 8.5**: 11 sales, newest 2026-11-15 at $10
+- **CGC 8**: 3 sales, newest 2026-11-08 at $17
+- **CGC 7**: 1 sale, newest 2025-12-17 at $14
+- **BGS 9.5**: 5 sales, newest 2026-12-06 at $39
+- **BGS 9**: 7 sales, newest 2026-12-06 at $17
+- **BGS 7.5**: 1 sale, newest 2026-01-25 at $11
+- **CGC 7.5**: 2 sales, newest 2026-11-23 at $7
+- **CGC Authentic**: 4 sales, newest 2026-10-25 at $12
+- **CGC Pristine 10**: 16 sales, newest 2026-08-30 at $103
+- **PSA 8.5**: 1 sale, newest 2026-11-28 at $150
+- **PSA Authentic**: 3 sales, newest 2026-11-13 at $49
 
 ## 2023 Pokémon Scarlet & Violet 151 Venusaur ex #198/165 Special Illustration Rare
 `venusaur-ex-scarlet-violet-151-special-illustration-rare-198` · checked 2026-12-06 · Fanatics sales history, eBay sold
