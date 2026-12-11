@@ -1,0 +1,72 @@
+name: Make the iPhone project (for Xcode Cloud)
+
+# Xcode Cloud (Apple's build Macs) needs the iPhone project saved in the repo.
+# This makes it on a normal Linux machine (no Mac queue), applies our app settings,
+# adds Xcode Cloud's helper scripts, and commits native/ios back to main.
+# Run by hand (Actions › this workflow › Run workflow) or by changing this file.
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [".github/workflows/ios-project.yml", "native/ci_scripts/**"]
+
+permissions:
+  contents: write
+
+jobs:
+  make:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: native
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Make the Capacitor iPhone project
+        run: |
+          npm install --no-audit --no-fund
+          rm -rf ios
+          npx cap add ios || true
+          npx cap copy ios || true
+          test -d ios/App/App.xcodeproj
+      - name: App settings (name, version, permissions, icon)
+        run: |
+          python3 - <<'PY'
+          import plistlib, glob, shutil
+          p = "ios/App/App/Info.plist"
+          d = plistlib.load(open(p, "rb"))
+          d.update({
+            "CFBundleDisplayName": "code",
+            "CFBundleShortVersionString": "1.0.0",
+            "NSCameraUsageDescription": "Code Vault uses the camera to scan your slab labels and to show your slabs in AR.",
+            "NSPhotoLibraryUsageDescription": "Code Vault lets you pick photos of your slabs and add photos to your posts.",
+            "NSPhotoLibraryAddUsageDescription": "Code Vault can save pictures of your slabs to your photos.",
+            "NSFaceIDUsageDescription": "Code Vault uses Face ID so you can log in quickly and securely.",
+            "ITSAppUsesNonExemptEncryption": False,
+          })
+          plistlib.dump(d, open(p, "wb"))
+          icons = glob.glob("ios/App/App/Assets.xcassets/AppIcon.appiconset/*.png")
+          shutil.copy("icon-1024.png", icons[0])
+          pb = "ios/App/App.xcodeproj/project.pbxproj"
+          s = open(pb).read()
+          s = s.replace("PRODUCT_BUNDLE_IDENTIFIER = io.ionic.starter;", "PRODUCT_BUNDLE_IDENTIFIER = com.generalfeeling.codevault;")
+          s = s.replace("PRODUCT_BUNDLE_IDENTIFIER = com.generalfeeling.codevault;", "PRODUCT_BUNDLE_IDENTIFIER = com.generalfeeling.codevault; DEVELOPMENT_TEAM = 9ZWJR97CYZ;") if "DEVELOPMENT_TEAM" not in s else s
+          open(pb, "w").write(s)
+          PY
+          grep -c "com.generalfeeling.codevault" ios/App/App.xcodeproj/project.pbxproj
+      - name: Xcode Cloud helper scripts
+        run: |
+          mkdir -p ios/App/ci_scripts
+          cp ci_scripts/*.sh ios/App/ci_scripts/
+          chmod +x ios/App/ci_scripts/*.sh
+      - name: Save the project to the repo
+        working-directory: .
+        run: |
+          git config user.name "Code Vault build"
+          git config user.email "support@crackthehiddencode.com"
+          git add -f native/ios
+          git commit -m "iPhone project for Xcode Cloud (made by ios-project.yml)" || echo "nothing changed"
+          for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done

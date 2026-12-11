@@ -14,7 +14,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["native/**", ".github/workflows/ios-testflight.yml"]
+    paths: ["native/**", "!native/ios/**", "!native/ci_scripts/**", ".github/workflows/ios-testflight.yml"]
 
 concurrency:
   group: ios-testflight
