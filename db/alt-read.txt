@@ -5261,3 +5261,5 @@ vaporeon-ex-sar-japanese-terastal-festival-205 | ONEREAD-DONE | 2026-12-11 | rep
 vaporeon-ex-unseen-forces-holo-19 | ONEREAD-DONE | 2026-12-11 | replaced 4 sales of the last 12 months with 86 from Alt; pop 33 grades
 vaporeon-ex-unseen-forces-reverse-holo-19 | ONEREAD-DONE | 2026-12-11 | replaced 3 sales of the last 12 months with 65 from Alt; pop 29 grades
 vaporeon-gold-star-ex-power-keepers-holo-102 | ONEREAD-DONE | 2026-12-11 | replaced 24 sales of the last 12 months with 207 from Alt; pop 52 grades
+vaporeon-japanese-diamond-pearl-moonlit-pursuit-1st-edition-holo-160 | ONEREAD-DONE | 2026-12-11 | replaced 8 sales of the last 12 months with 9 from Alt; pop 7 grades
+vaporeon-japanese-diamond-pearl-moonlit-pursuit-holo-160 | ONEREAD-DONE | 2026-12-11 | replaced 6 sales of the last 12 months with 7 from Alt; pop 5 grades

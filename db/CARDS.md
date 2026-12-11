@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 236317 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 236319 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -44011,11 +44011,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 5**: 3 sales, newest 2026-10-23 at $65
 
 ## 2007 Pokémon Japanese Diamond & Pearl Moonlit Pursuit 1st Edition Vaporeon #160 Holo
-`vaporeon-japanese-diamond-pearl-moonlit-pursuit-1st-edition-holo-160` · checked 2026-12-08 · -
+`vaporeon-japanese-diamond-pearl-moonlit-pursuit-1st-edition-holo-160` · checked 2026-12-11 · https://alt.xyz/itm/b199af9b-aed2-46e9-8f6b-42f091677354/sold
 
 - **PSA 10**: 4 sales, newest 2026-11-23 at $170
 - **PSA 9**: 3 sales, newest 2026-11-03 at $51
 - **PSA 8**: 1 sale, newest 2026-06-09 at $40
+- **PSA 7**: 1 sale, newest 2026-01-17 at $12
 
 ## 2007 Pokémon Japanese Diamond & Pearl Moonlit Pursuit Blaziken #307 1st Edition Holo
 `blaziken-japanese-diamond-pearl-moonlit-pursuit-1st-edition-holo-307` · checked 2026-12-09 · https://alt.xyz/itm/4598e29e-da40-434f-8770-77abe4b6f202/sold
@@ -44138,11 +44139,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-09-17 at $100
 
 ## 2007 Pokémon Japanese Diamond & Pearl Moonlit Pursuit Vaporeon #160 Holo
-`vaporeon-japanese-diamond-pearl-moonlit-pursuit-holo-160` · checked 2026-12-08 · -
+`vaporeon-japanese-diamond-pearl-moonlit-pursuit-holo-160` · checked 2026-12-11 · https://alt.xyz/itm/b8dfe76f-1918-4bae-8dd4-f95c12e6e9cf/sold
 
 - **PSA 10**: 4 sales, newest 2026-10-12 at $995
 - **PSA 9**: 1 sale, newest 2026-02-10 at $26
 - **PSA 8**: 1 sale, newest 2026-10-15 at $30
+- **PSA 5**: 1 sale, newest 2026-08-23 at $19
 
 ## 2007 Pokémon Japanese Diamond & Pearl Promo Winter Challenge Infernape Lv.X #71 Holo
 `infernape-lv-x-japanese-diamond-pearl-winter-challenge-promo-71` · checked 2026-12-07 · -
