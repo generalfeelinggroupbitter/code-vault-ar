@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 232906 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 232898 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -43872,11 +43872,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 1 sale, newest 2026-04-15 at $50
 
 ## 2007 Pokémon Japanese Diamond & Pearl Secret of the Lakes Tyranitar Holo
-`tyranitar-japanese-diamond-pearl-secret-of-the-lakes-holo` · checked 2026-12-08 · -
+`tyranitar-japanese-diamond-pearl-secret-of-the-lakes-holo` · checked 2026-12-11 · https://alt.xyz/itm/2430686e-7c63-4388-9ecd-acc7dabaef84/sold
 
-- **PSA 10**: 22 sales, newest 2026-11-08 at $1,603
-- **PSA 9**: 20 sales, newest 2026-11-24 at $168
+- **PSA 10**: 16 sales, newest 2026-11-08 at $1,500
+- **PSA 9**: 16 sales, newest 2026-11-24 at $168
 - **PSA 8**: 3 sales, newest 2026-09-27 at $85
+- **PSA 7**: 2 sales, newest 2026-04-26 at $25
 - **BGS 9.5**: 1 sale, newest 2025-12-11 at $53
 
 ## 2007 Pokémon Japanese Diamond & Pearl Secret of the Lakes Uxie #519 1st Edition Holo
@@ -50777,11 +50778,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 1 sale, newest 2026-09-04 at $46
 
 ## Pokémon Japanese Diamond & Pearl Secret Of The Lakes Tyranitar 1st Edition Holo
-`tyranitar-japanese-diamond-pearl-secret-of-the-lakes-1st-edition-holo` · checked 2026-12-08 · -
+`tyranitar-japanese-diamond-pearl-secret-of-the-lakes-1st-edition-holo` · checked 2026-12-11 · https://alt.xyz/itm/3ebadace-8524-4c13-b3e1-c15356ea50ca/sold
 
-- **PSA 10**: 18 sales, newest 2026-11-29 at $1,405
-- **PSA 9**: 4 sales, newest 2026-11-15 at $209
+- **PSA 10**: 16 sales, newest 2026-11-29 at $1,405
+- **PSA 9**: 5 sales, newest 2026-12-09 at $113
 - **PSA 8**: 2 sales, newest 2026-05-27 at $75
+- **PSA 1**: 1 sale, newest 2026-08-21 at $109
 
 ## Pokémon Japanese Diamond & Pearl Shining Darkness Ampharos Holo #209
 `ampharos-japanese-diamond-pearl-shining-darkness-holo-209` · checked 2026-12-09 · https://alt.xyz/itm/50d9878e-18d1-462e-a21f-1f40601ea28a/sold

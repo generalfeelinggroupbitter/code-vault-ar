@@ -5212,3 +5212,5 @@ tyranitar-ex-delta-species-reverse-holo-16 | ONEREAD-DONE | 2026-12-11 | replace
 tyranitar-ex-ex-unseen-forces-holo-111 | ONEREAD-DONE | 2026-12-11 | replaced 15 sales of the last 12 months with 130 from Alt; pop 40 grades
 tyranitar-ex-obsidian-flames-ultra-rare-211 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 126 from Alt; pop 28 grades
 tyranitar-expedition-holo-29 | ONEREAD-DONE | 2026-12-11 | replaced 6 sales of the last 12 months with 206 from Alt; pop 44 grades
+tyranitar-japanese-diamond-pearl-secret-of-the-lakes-1st-edition-holo | ONEREAD-DONE | 2026-12-11 | replaced 24 sales of the last 12 months with 24 from Alt; pop 11 grades
+tyranitar-japanese-diamond-pearl-secret-of-the-lakes-holo | ONEREAD-DONE | 2026-12-11 | replaced 46 sales of the last 12 months with 38 from Alt; pop 8 grades
