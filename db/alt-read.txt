@@ -5435,3 +5435,5 @@ mudkip-team-rocket-returns-gold-star-107 | ONEREAD-DONE | 2026-12-11 | replaced 
 regice-ex-legend-maker-gold-star-holo-90 | ONEREAD-DONE | 2026-12-11 | replaced 21 sales of the last 12 months with 176 from Alt; pop 49 grades
 10th-anniversary-tokyo-pikachu-promo-center-98 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 35 from Alt; pop 28 grades
 15th-anniversary-full-art-pikachu-bw-promo-center-229 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 77 from Alt; pop 41 grades
+20th-anniversary-full-art-reds-pikachu-promo-center-270 | ONEREAD-DONE | 2026-12-11 | replaced 8 sales of the last 12 months with 159 from Alt; pop 38 grades
+20th-anniversary-pikachu-sm-promo-center-224 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 81 from Alt; pop 33 grades
