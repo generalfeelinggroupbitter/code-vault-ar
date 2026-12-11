@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 258262 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 258456 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -3528,21 +3528,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-12-01 at $290
 
 ## 1997 Pokémon Japanese CoroCoro Comics Promo Surfing Pikachu #025 Glossy
-`surfing-pikachu-corocoro-comics-promo-glossy-025` · checked 2026-12-07 · -
+`surfing-pikachu-corocoro-comics-promo-glossy-025` · checked 2026-12-11 · https://alt.xyz/itm/34ac31c4-dd43-4b4b-8972-a3df05384d60/sold
 > ⚠️ PSA 1 sells above PSA 2 ($108 vs $67): check those sales are this card and grade
 
-- **PSA 10**: 1 sale, newest 2026-11-23 at $144,000
-- **PSA 9**: 1 sale, newest 2025-12-13 at $562
-- **PSA 8**: 2 sales, newest 2026-11-02 at $1,050
-- **PSA 7**: 3 sales, newest 2026-09-08 at $1,150
-- **PSA 6**: 2 sales, newest 2026-04-29 at $500
-- **PSA 5**: 20 sales, newest 2026-10-19 at $225
-- **PSA 3**: 1 sale, newest 2023-07-07 at $50
-- **PSA 2**: 3 sales, newest 2026-10-26 at $67
-- **PSA 1**: 7 sales, newest 2026-10-26 at $74
-- **CGC 8**: 1 sale, newest 2026-07-22 at $875
-- **CGC 6**: 1 sale, newest 2026-10-29 at $605
-- **CGC 7.5**: 2 sales, newest 2026-11-27 at $240
+- **PSA 10**: 4 sales, newest 2026-11-22 at $144,000
+- **PSA 9**: 11 sales, newest 2026-11-19 at $2,030
+- **PSA 8**: 16 sales, newest 2026-10-14 at $1,030
+- **PSA 7**: 13 sales, newest 2026-10-14 at $759
+- **PSA 6**: 17 sales, newest 2026-12-07 at $159
+- **PSA 5**: 22 sales, newest 2026-12-07 at $158
+- **PSA 4**: 15 sales, newest 2026-11-26 at $131
+- **PSA 3**: 15 sales, newest 2026-10-14 at $87
+- **PSA 2**: 16 sales, newest 2026-12-07 at $56
+- **PSA 1**: 17 sales, newest 2026-12-03 at $108
 
 ## 1997 Pokémon Japanese Fossil Aerodactyl #142 Holo
 `aerodactyl-japanese-fossil-142-holo` · checked 2026-12-09 · eBay (3-year), Goldin, Fanatics Collect, Alt, https://alt.xyz/itm/0e1a2295-bdc1-40f6-a256-35c2447d4d2e/sold
@@ -50736,12 +50734,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-09-17 at $40
 
 ## 2022 Pokémon Brilliant Stars Trainer Gallery Sylveon V #TG14
-`sylveon-v-brilliant-stars-tg14` · checked 2026-12-06 · Fanatics Collect, Alt, Goldin, Heritage, eBay
+`sylveon-v-brilliant-stars-tg14` · checked 2026-12-11 · Fanatics Collect, Alt, Goldin, Heritage, eBay, https://alt.xyz/itm/2edcc36f-1ed7-4455-83f1-ac43d4e0237c/sold
 
-- **PSA 10**: 39 sales, newest 2026-10-09 at $165
-- **PSA 9**: 1 sale, newest 2026-12-05 at $75
-- **CGC 9**: 1 sale, newest 2026-11-11 at $69
-- **CGC Pristine 10**: 1 sale, newest 2026-11-03 at $220
+- **PSA 10**: 36 sales, newest 2026-12-09 at $185
+- **PSA 9**: 13 sales, newest 2026-12-10 at $59
+- **PSA 8**: 11 sales, newest 2026-12-10 at $44
+- **PSA 7**: 5 sales, newest 2026-11-03 at $45
+- **PSA 6**: 1 sale, newest 2026-08-22 at $66
+- **PSA 5**: 1 sale, newest 2026-03-21 at $27
+- **CGC 10**: 16 sales, newest 2026-12-08 at $108
+- **CGC 9.5**: 10 sales, newest 2026-09-06 at $55
+- **CGC 9**: 16 sales, newest 2026-11-29 at $43
+- **CGC 8.5**: 3 sales, newest 2026-11-11 at $55
+- **CGC 8**: 3 sales, newest 2026-10-04 at $60
+- **BGS 9**: 2 sales, newest 2026-03-05 at $55
+- **BGS 8.5**: 1 sale, newest 2026-05-13 at $50
+- **CGC 7.5**: 1 sale, newest 2026-04-12 at $43
+- **CGC Authentic**: 1 sale, newest 2026-03-30 at $360
+- **CGC Pristine 10**: 12 sales, newest 2026-11-25 at $172
+- **SGC 10**: 2 sales, newest 2026-06-12 at $105
 
 ## 2022 Pokémon Brilliant Stars Trainer Gallery Sylveon VMAX #TG15
 `sylveon-vmax-brilliant-stars-tg15` · checked 2026-12-06 · Heritage, eBay
