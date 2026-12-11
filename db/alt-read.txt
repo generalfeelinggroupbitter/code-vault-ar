@@ -5186,3 +5186,5 @@ togekiss-japanese-diamond-pearl-dawn-dash-1st-edition-holo | ONEREAD-DONE | 2026
 togekiss-japanese-diamond-pearl-dawn-dash-holo-204 | ONEREAD-DONE | 2026-12-11 | replaced 13 sales of the last 12 months with 13 from Alt; pop 5 grades
 togepi-japanese-southern-islands-175 | ONEREAD-DONE | 2026-12-11 | replaced 17 sales of the last 12 months with 116 from Alt; pop 39 grades
 togetic-aquapolis-reverse-holo-39 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 22 from Alt; pop 26 grades
+togetic-japanese-the-town-on-no-map-1st-edition-holo-62 | ONEREAD-DONE | 2026-12-11 | replaced 17 sales of the last 12 months with 46 from Alt; pop 27 grades
+togetic-japanese-the-town-on-no-map-holo-62 | ONEREAD-DONE | 2026-12-11 | replaced 5 sales of the last 12 months with 17 from Alt; pop 24 grades

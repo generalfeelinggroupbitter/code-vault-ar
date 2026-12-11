@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 230702 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 230743 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20242,15 +20242,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-10-18 at $2,900
 
 ## 2001 Pokémon Japanese The Town on No Map Togetic #062 Holo (Unlimited)
-`togetic-japanese-the-town-on-no-map-holo-62` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
+`togetic-japanese-the-town-on-no-map-holo-62` · checked 2026-12-11 · Fanatics Collect, eBay (3-year), https://alt.xyz/itm/f8248fd5-5791-4a65-b730-1ef528553517/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-16 at $2,070
+- **PSA 10**: 8 sales, newest 2026-11-15 at $2,070
+- **PSA 9**: 2 sales, newest 2026-10-11 at $590
+- **PSA 8**: 4 sales, newest 2026-11-03 at $280
+- **PSA 7**: 1 sale, newest 2026-11-19 at $162
+- **CGC 10**: 1 sale, newest 2026-10-04 at $830
+- **CGC Authentic**: 1 sale, newest 2026-04-07 at $58
 
 ## 2001 Pokémon Japanese The Town on No Map Togetic #062 Holo 1st Edition
-`togetic-japanese-the-town-on-no-map-1st-edition-holo-62` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
+`togetic-japanese-the-town-on-no-map-1st-edition-holo-62` · checked 2026-12-11 · Fanatics Collect, eBay (3-year), https://alt.xyz/itm/24cb2255-cdd3-4281-91c5-3275bdf1796f/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-01 at $1,850
-- **PSA 6**: 1 sale, newest 2026-11-16 at $110
+- **PSA 10**: 15 sales, newest 2026-12-01 at $1,850
+- **PSA 9**: 15 sales, newest 2026-12-03 at $375
+- **PSA 8**: 4 sales, newest 2026-12-08 at $350
+- **PSA 7**: 2 sales, newest 2026-11-25 at $160
+- **PSA 6**: 3 sales, newest 2026-11-16 at $175
+- **PSA 3**: 1 sale, newest 2026-12-04 at $46
+- **CGC 10**: 1 sale, newest 2026-03-28 at $405
+- **CGC 9.5**: 1 sale, newest 2026-03-22 at $285
+- **CGC 9**: 2 sales, newest 2026-03-22 at $138
+- **BGS 9**: 1 sale, newest 2026-10-15 at $300
+- **CGC 7.5**: 1 sale, newest 2026-03-08 at $108
 
 ## 2001 Pokémon Japanese The Town on No Map Umbreon #067 (Unlimited)
 `umbreon-japanese-the-town-on-no-map-67` · checked 2026-12-04 · eBay (3-year)
