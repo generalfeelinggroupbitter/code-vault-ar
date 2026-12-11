@@ -5678,3 +5678,5 @@ articuno-fossil-unlimited-holo-2 | ONEREAD-DONE | 2026-12-12 | replaced 51 sales
 golem-japanese-fossil-76 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 30 from Alt; pop 17 grades
 mysterious-fossil-ex-holon-phantoms-reverse-holo-92 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 4 from Alt; pop 6 grades
 aerodactyl-vstar-japanese-lost-abyss-hyper-rare-118 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 46 from Alt; pop 20 grades
+alakazam-ex-crystal-guardians-gold-star-99 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 208 from Alt; pop 52 grades
+alakazam-japanese-miracle-crystal-gold-star-1st-edition-033 | ONEREAD-DONE | 2026-12-12 | replaced 9 sales of the last 12 months with 52 from Alt; pop 34 grades

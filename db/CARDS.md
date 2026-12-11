@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 260686 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 260936 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -39067,12 +39067,45 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 2 sales, newest 2026-09-27 at $4,287
 
 ## 2006 Pokémon EX Crystal Guardians Alakazam Gold Star #99
-`alakazam-ex-crystal-guardians-gold-star-99` · checked 2026-12-06 · Heritage
+`alakazam-ex-crystal-guardians-gold-star-99` · checked 2026-12-12 · Heritage, https://alt.xyz/itm/420a0b2a-135d-451d-8a45-90d386893fc5/sold
 
-- **PSA 9**: 1 sale, newest 2025-12-13 at $5,375
-- **PSA 5**: 1 sale, newest 2024-06-26 at $275
-- **CGC 8.5**: 1 sale, newest 2022-06-11 at $630
-- **CGC 8**: 2 sales, newest 2022-10-19 at $396
+- **PSA 10**: 9 sales, newest 2026-11-29 at $106,003
+- **PSA 9**: 15 sales, newest 2026-11-22 at $8,400
+- **PSA 8**: 9 sales, newest 2026-12-10 at $4,350
+- **PSA 7**: 9 sales, newest 2026-12-10 at $3,500
+- **PSA 6**: 15 sales, newest 2026-12-09 at $2,974
+- **PSA 5**: 17 sales, newest 2026-12-10 at $2,000
+- **PSA 4**: 13 sales, newest 2026-11-26 at $1,625
+- **PSA 3**: 15 sales, newest 2026-09-26 at $2,500
+- **PSA 2**: 12 sales, newest 2026-11-10 at $1,248
+- **PSA 1**: 13 sales, newest 2026-12-10 at $1,725
+- **CGC 10**: 2 sales, newest 2026-11-16 at $10,550
+- **CGC 9**: 3 sales, newest 2026-11-11 at $5,600
+- **CGC 8.5**: 4 sales, newest 2026-08-16 at $3,609
+- **CGC 8**: 4 sales, newest 2026-12-06 at $3,000
+- **CGC 7**: 2 sales, newest 2026-08-22 at $2,150
+- **BGS 9.5**: 4 sales, newest 2026-11-08 at $10,800
+- **BGS 9**: 6 sales, newest 2026-11-19 at $5,600
+- **BGS 8.5**: 11 sales, newest 2026-10-25 at $5,600
+- **BGS 8**: 3 sales, newest 2026-08-30 at $3,120
+- **BGS 5**: 2 sales, newest 2026-09-07 at $1,601
+- **BGS 7**: 2 sales, newest 2026-06-23 at $1,299
+- **BGS 7.5**: 4 sales, newest 2026-08-20 at $2,160
+- **CGC 2.5**: 2 sales, newest 2026-11-23 at $927
+- **CGC 3**: 2 sales, newest 2026-11-01 at $1,770
+- **CGC 3.5**: 1 sale, newest 2026-09-29 at $1,400
+- **CGC 4**: 2 sales, newest 2026-10-04 at $1,775
+- **CGC 4.5**: 5 sales, newest 2026-12-03 at $1,440
+- **CGC 5**: 3 sales, newest 2026-09-06 at $1,614
+- **CGC 5.5**: 4 sales, newest 2026-10-30 at $2,125
+- **CGC 6**: 1 sale, newest 2026-09-16 at $1,652
+- **CGC 6.5**: 1 sale, newest 2026-08-15 at $1,615
+- **CGC 7.5**: 4 sales, newest 2026-10-26 at $4,000
+- **CGC Authentic**: 2 sales, newest 2026-05-09 at $900
+- **CGC Pristine 10**: 1 sale, newest 2026-06-07 at $25,800
+- **PSA 1.5**: 3 sales, newest 2026-12-07 at $1,425
+- **PSA 8.5**: 5 sales, newest 2026-11-08 at $7,901
+- **PSA Authentic**: 2 sales, newest 2026-09-27 at $4,287
 
 ## 2006 Pokémon EX Crystal Guardians Banette #1 Holo
 `banette-ex-crystal-guardians-holo-1` · checked 2026-12-09 · eBay, https://alt.xyz/itm/927a1120-3d64-4223-aec0-2101d469b657/sold
@@ -43466,14 +43499,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 4**: 1 sale, newest 2026-06-18 at $1,525
 
 ## 2006 Pokémon Japanese Miracle Crystal Gold Star Alakazam #033 Holo 1st Edition
-`alakazam-japanese-miracle-crystal-gold-star-1st-edition-033` · checked 2026-12-05 · -
+`alakazam-japanese-miracle-crystal-gold-star-1st-edition-033` · checked 2026-12-12 · https://alt.xyz/itm/a2c4f055-5d13-401c-8fb4-a8c65e91fcbf/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-30 at $22,200
-- **PSA 9**: 4 sales, newest 2026-09-24 at $4,000
-- **PSA 8**: 1 sale, newest 2026-10-23 at $5,500
-- **PSA 6**: 1 sale, newest 2026-11-22 at $1,450
-- **PSA 5**: 1 sale, newest 2026-06-09 at $985
+- **PSA 10**: 16 sales, newest 2026-11-29 at $22,200
+- **PSA 9**: 16 sales, newest 2026-11-15 at $5,418
+- **PSA 8**: 4 sales, newest 2026-10-26 at $4,051
+- **PSA 7**: 3 sales, newest 2026-10-15 at $2,972
+- **PSA 6**: 2 sales, newest 2026-11-22 at $1,450
+- **PSA 5**: 4 sales, newest 2026-12-01 at $1,300
 - **PSA 3**: 1 sale, newest 2023-09-22 at $146
+- **PSA 1**: 3 sales, newest 2026-10-01 at $1,190
+- **CGC 8**: 1 sale, newest 2026-11-11 at $1,875
+- **BGS 9.5**: 1 sale, newest 2026-03-29 at $3,150
+- **BGS 9**: 1 sale, newest 2026-05-31 at $2,125
+- **BGS 8.5**: 1 sale, newest 2026-09-13 at $1,825
 
 ## 2006 Pokémon Japanese Miracle Crystal Gold Star Alakazam #033 Holo Unlimited
 `alakazam-japanese-miracle-crystal-gold-star-033` · checked 2026-12-11 · https://alt.xyz/itm/7dd9ddde-9522-4930-9b5f-54f1e3aad9ff/sold
