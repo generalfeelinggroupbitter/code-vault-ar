@@ -20,27 +20,171 @@
   "Fanatics",
   "eBay"
  ],
- "asOf": "2026-12-05",
+ "asOf": "2026-12-12",
  "why": "set",
  "note": "Topsun (1995-97) Blue Back printing; the other back colour and 'TOP' error cards are separate.",
  "sales": [
   {
-   "d": "2026-11-23",
+   "d": "2026-12-06",
+   "g": "PSA 10",
+   "usd": 13420,
+   "v": "Alt-reported Goldin (auction)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "PSA 10",
+   "usd": 19527,
+   "v": "Alt-reported Goldin (auction)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "PSA 10",
+   "usd": 5656,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-22",
    "g": "PSA 8",
-   "usd": 91.2,
-   "v": "Fanatics (auction, incl. buyer's premium)"
+   "usd": 91,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-15",
+   "g": "PSA 9",
+   "usd": 689,
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-11-10",
    "g": "PSA 10",
-   "usd": 4600.0,
-   "v": "eBay (auction)"
+   "usd": 4600,
+   "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-03-09",
-   "g": "CGC 7.5",
-   "usd": 86.4,
-   "v": "Fanatics (auction, incl. buyer's premium)"
+   "d": "2026-11-08",
+   "g": "PSA 8",
+   "usd": 141,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-30",
+   "g": "PSA 9",
+   "usd": 1000,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-27",
+   "g": "PSA 7",
+   "usd": 234,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-08",
+   "g": "PSA 7",
+   "usd": 270,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-08",
+   "g": "PSA 5",
+   "usd": 299,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-06",
+   "g": "PSA 9",
+   "usd": 1850,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-09-29",
+   "g": "PSA 6",
+   "usd": 100,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-08-15",
+   "g": "PSA 8",
+   "usd": 171,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-08-14",
+   "g": "PSA 9",
+   "usd": 400,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-08-09",
+   "g": "PSA 10",
+   "usd": 2776,
+   "v": "Alt-reported Goldin (auction)"
+  },
+  {
+   "d": "2026-07-27",
+   "g": "PSA 9",
+   "usd": 620,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-07-12",
+   "g": "PSA 9",
+   "usd": 1450,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-06-21",
+   "g": "PSA 8",
+   "usd": 180,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-04-26",
+   "g": "PSA 8",
+   "usd": 129,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-04-07",
+   "g": "PSA 5",
+   "usd": 200,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-04-06",
+   "g": "PSA 8",
+   "usd": 175,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-03-30",
+   "g": "PSA 8",
+   "usd": 320,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-03-26",
+   "g": "PSA 8",
+   "usd": 178,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-02-06",
+   "g": "PSA 8",
+   "usd": 150,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-01-16",
+   "g": "PSA 3",
+   "usd": 39,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-01-10",
+   "g": "PSA 8",
+   "usd": 280,
+   "v": "Alt-reported eBay (best offer)"
   },
   {
    "d": "2025-10-20",
@@ -79,6 +223,67 @@
   [
    "Set",
    "Topsun is not Topps. It is a separate Osaka candy firm, and its logo shrank to just 'Top' in 1998."
+  ]
+ ],
+ "sources": [
+  "https://alt.xyz/itm/f91f991e-f2ac-4575-bd8b-e8fc592f80e9/sold"
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   36
+  ],
+  [
+   "PSA 9",
+   62
+  ],
+  [
+   "PSA 8",
+   68
+  ],
+  [
+   "PSA 7",
+   32
+  ],
+  [
+   "PSA 6",
+   41
+  ],
+  [
+   "PSA 5",
+   29
+  ],
+  [
+   "PSA 4",
+   15
+  ],
+  [
+   "PSA 3",
+   13
+  ],
+  [
+   "PSA 2",
+   2
+  ],
+  [
+   "PSA 1",
+   1
+  ],
+  [
+   "PSA Authentic",
+   1
+  ],
+  [
+   "BGS 9.5",
+   1
+  ],
+  [
+   "BGS 9",
+   1
+  ],
+  [
+   "BGS 8.5",
+   1
   ]
  ]
 }

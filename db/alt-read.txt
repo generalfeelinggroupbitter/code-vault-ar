@@ -6139,3 +6139,5 @@ gengar-ex-legend-maker-reverse-holo-5 | ONEREAD-DONE | 2026-12-12 | replaced 16 
 gengar-japanese-mysterious-mountains-1st-edition-holo-44 | ONEREAD-DONE | 2026-12-12 | replaced 109 sales of the last 12 months with 87 from Alt; pop 39 grades
 geodude-ex-legend-maker-reverse-holo-53 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 70 from Alt; pop 26 grades
 gulpin-ex-crystal-guardians-reverse-holo-33 | ONEREAD-DONE | 2026-12-12 | replaced 0 sales of the last 12 months with 32 from Alt; pop 21 grades
+gyarados-ex-ex-firered-leafgreen-holo-109 | ONEREAD-DONE | 2026-12-12 | replaced 4 sales of the last 12 months with 182 from Alt; pop 43 grades
+gyarados-japanese-topsun-blue-back-130 | ONEREAD-DONE | 2026-12-12 | replaced 3 sales of the last 12 months with 27 from Alt; pop 14 grades
