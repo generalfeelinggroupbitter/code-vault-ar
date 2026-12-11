@@ -806,6 +806,8 @@ input, textarea, select { font-size: 16px !important; }
 .scsheet label { display: flex; align-items: center; justify-content: space-between; padding: 11px 2px; border-bottom: 1px solid #f0f0f2; font: 600 15px Poppins, sans-serif; }
 .scsheet label small { color: #8a8d93; font-weight: 500; } .scsheet input { width: 20px; height: 20px; accent-color: #e80012; }
 .scsheet .done { width: 100%; margin-top: 14px; border: 0; border-radius: 99px; padding: 13px; background: #e80012; color: #fff; font: 800 15px Poppins, sans-serif; }
+.wheel-tip { white-space: normal !important; width: max-content; max-width: calc(100vw - 32px) !important; text-align: center; overflow-wrap: anywhere; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; padding: 8px 14px !important; }   /* 11 Dec: long card names wrap inside the white box */
+.wheel-tip[hidden] { display: none !important; }
 </style>
 
 <script>
@@ -2814,7 +2816,7 @@ function renderWheel() {
   const cell = 74, perRow = Math.max(1, items.length), nRows = 1, rowH = 112;   // 11 Dec 13:53 (owner): one condensed row, never a second row; slide a finger along to pick
   const avail = Math.max(120, sr.width - 40), step = Math.min(cell, perRow > 1 ? (avail - 62) / (perRow - 1) : cell), stacked = step < cell - 2;
   $("wheel").classList.toggle("stacked", stacked);
-  const t = $("wheelTip"); t.style.bottom = (96 + (nRows - 1) * rowH + 110) + "px"; t.style.left = "calc(50% + " + dx + "px)";
+  const t = $("wheelTip"); t.style.bottom = (96 + (nRows - 1) * rowH + 110) + "px"; t.style.left = "50%";   // 11 Dec (owner): centred over the case, so a long name never runs off the screen
   const geo = [];
   items.forEach((s, k) => {
     const row = Math.floor(k / perRow), inRow = k % perRow, inThis = Math.min(perRow, items.length - row * perRow);
