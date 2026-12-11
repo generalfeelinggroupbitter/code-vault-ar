@@ -570,6 +570,15 @@ body.visiting .addtop { display: none; }
 .cvd.v2 .v2livebox .v2lastsold, .info.v2 .v2livebox .v2lastsold { color: #ff4d5a; font-weight: 700; }
 .cvd.v2 .v2links, .info.v2 .v2links { display: grid; grid-template-columns: 1.3fr 1fr 1fr; gap: 6px; } .cvd.v2 .v2links .v2btn, .info.v2 .v2links .v2btn { margin-top: 8px; background: rgba(255,255,255,.12) !important; position: static !important; padding: 11px 4px; font-size: 12.5px; } .cvd.v2 .v2links .v2btn.red, .info.v2 .v2links .v2btn.red { background: #e80012 !important; }
 .cvd.v2 { background: rgba(17,17,17,.8); -webkit-backdrop-filter: blur(16px) saturate(1.2); backdrop-filter: blur(16px) saturate(1.2); color: #fff; border-radius: 22px; padding: 16px 16px 12px; box-shadow: 0 16px 44px rgba(0,0,0,.35); max-height: 56%; }
+/* 12 Dec 2026 (owner: "why is the box so small, I can't see anything"; "the format is wrong"): on phones the market box uses most of the
+   screen and scrolls inside, the tabs fit on one line (swipe for more), and the grade tiles scroll sideways instead of being cut off */
+@media (max-width: 720px) {
+  .cvd.v2 { max-height: calc(100% - 24px) !important; top: 8px; bottom: 8px; }
+  .cvd.v2 .bd { overflow-y: auto; -webkit-overflow-scrolling: touch; }
+  .cvd.v2 .v2tabs { overflow-x: auto; flex-wrap: nowrap; scrollbar-width: none; gap: 6px !important; } .cvd.v2 .v2tabs::-webkit-scrollbar { display: none; }
+  .cvd.v2 .v2tabs button { flex: none !important; font-size: 13px !important; padding: 8px 12px !important; }
+  .cvd.v2 .cvpop, .cvd.v2 .popbar, .cvd.v2 [class*="pop"] > div:last-child { overflow-x: auto; }
+}
 :root[data-scene="black"] .cvd.v2 { background: rgba(40,41,45,.72); box-shadow: 0 0 0 1px rgba(255,255,255,.08), 0 16px 44px rgba(0,0,0,.6); }
 .v2hd { display: flex; justify-content: space-between; align-items: flex-start; }
 .v2top { display: flex; align-items: center; gap: 8px; }
