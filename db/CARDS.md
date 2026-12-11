@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 259904 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 260179 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19832,11 +19832,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-11-30 at $408
 
 ## 2001 Pokémon Japanese Base Expansion Pack (PSA: Expedition) Venusaur #097 Holo 1st Edition
-`venusaur-japanese-base-expansion-pack-1st-edition-holo-97` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
+`venusaur-japanese-base-expansion-pack-1st-edition-holo-97` · checked 2026-12-12 · Fanatics Collect, eBay (3-year), https://alt.xyz/itm/a450ae92-9f1c-4de3-a9e5-81e38e27b3b1/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-07 at $3,700
-- **PSA 8**: 1 sale, newest 2026-11-30 at $192
-- **CGC 9**: 1 sale, newest 2026-11-23 at $150
+- **PSA 10**: 13 sales, newest 2026-12-03 at $833
+- **PSA 9**: 15 sales, newest 2026-12-01 at $240
+- **PSA 8**: 16 sales, newest 2026-12-03 at $300
+- **PSA 7**: 5 sales, newest 2026-11-19 at $190
+- **PSA 6**: 3 sales, newest 2026-10-11 at $86
+- **PSA 4**: 1 sale, newest 2026-07-01 at $106
+- **CGC 10**: 4 sales, newest 2026-12-06 at $323
+- **CGC 9**: 3 sales, newest 2026-11-22 at $150
+- **CGC 8**: 1 sale, newest 2026-11-15 at $192
+- **BGS 10**: 3 sales, newest 2026-11-01 at $3,120
+- **BGS 8.5**: 1 sale, newest 2026-02-14 at $96
+- **PSA 8.5**: 1 sale, newest 2026-06-16 at $202
 
 ## 2001 Pokémon Japanese Base Expansion Pack (PSA: Expedition) Vileplume #100 Holo 1st Edition
 `vileplume-japanese-base-expansion-pack-1st-edition-holo-100` · checked 2026-12-04 · Fanatics Collect
@@ -52419,9 +52428,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-12-06 at $125
 
 ## 2023 Pokémon Japanese Pokémon Card 151 Wartortle #171/165 AR
-`wartortle-ar-japanese-151-171` · checked 2026-12-07 · -
+`wartortle-ar-japanese-151-171` · checked 2026-12-12 · https://alt.xyz/itm/ea1b4dec-249c-4af1-9840-fe358d038d48/sold
 
-- **CGC Pristine 10**: 1 sale, newest 2026-12-05 at $55
+- **PSA 10**: 15 sales, newest 2026-12-10 at $63
+- **PSA 9**: 15 sales, newest 2026-12-08 at $35
+- **PSA 8**: 15 sales, newest 2026-11-21 at $21
+- **PSA 7**: 9 sales, newest 2026-11-25 at $21
+- **PSA 6**: 2 sales, newest 2026-07-16 at $5
+- **CGC 10**: 15 sales, newest 2026-12-10 at $25
+- **CGC 9.5**: 16 sales, newest 2026-12-02 at $13
+- **CGC 9**: 16 sales, newest 2026-12-10 at $6
+- **CGC 8.5**: 16 sales, newest 2026-11-25 at $22
+- **CGC 8**: 15 sales, newest 2026-12-06 at $10
+- **CGC 7**: 3 sales, newest 2026-11-21 at $6
+- **BGS 10**: 7 sales, newest 2026-05-24 at $65
+- **BGS 9.5**: 16 sales, newest 2026-12-02 at $44
+- **BGS 9**: 6 sales, newest 2026-07-21 at $26
+- **BGS 8.5**: 1 sale, newest 2026-06-04 at $24
+- **BGS Authentic**: 1 sale, newest 2026-10-20 at $10
+- **BGS Black Label 10**: 5 sales, newest 2026-12-01 at $1,200
+- **CGC 5**: 1 sale, newest 2026-08-16 at $12
+- **CGC 6.5**: 4 sales, newest 2026-10-18 at $22
+- **CGC 7.5**: 12 sales, newest 2026-11-29 at $15
+- **CGC Authentic**: 5 sales, newest 2026-10-25 at $12
+- **CGC Pristine 10**: 16 sales, newest 2026-12-09 at $79
+- **PSA Authentic**: 1 sale, newest 2025-12-14 at $264
+- **SGC 8.5**: 1 sale, newest 2026-04-12 at $12
 
 ## 2023 Pokémon Japanese Pokémon Card 151 Zapdos ex #204/165 SAR
 `zapdos-ex-sar-japanese-151-204` · checked 2026-12-07 · -
