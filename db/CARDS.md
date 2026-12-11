@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 233153 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 233465 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -22913,17 +22913,42 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 4 sales, newest 2026-11-05 at $40,222
 
 ## 2002 Pokémon Aquapolis Holo Umbreon #H29/165
-`umbreon-aquapolis-holo-h29` · checked 2026-12-07 · Fanatics, Heritage, Goldin
+`umbreon-aquapolis-holo-h29` · checked 2026-12-11 · Fanatics, Heritage, Goldin, https://alt.xyz/itm/0dd2d057-1931-4863-91d7-1479d36448e4/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-30 at $96,000
-- **PSA 9**: 4 sales, newest 2026-11-23 at $6,000
-- **PSA 8**: 3 sales, newest 2026-11-30 at $2,001
-- **PSA 7**: 1 sale, newest 2023-08-11 at $270
-- **PSA 6**: 24 sales, newest 2026-12-04 at $1,300
-- **PSA 5**: 2 sales, newest 2023-12-22 at $161
-- **CGC 10**: 1 sale, newest 2026-11-30 at $9,760
-- **CGC 9**: 2 sales, newest 2024-10-04 at $671
-- **BGS 7.5**: 1 sale, newest 2026-11-23 at $1,650
+- **PSA 10**: 16 sales, newest 2026-11-29 at $96,000
+- **PSA 9**: 16 sales, newest 2026-12-03 at $4,800
+- **PSA 8**: 15 sales, newest 2026-11-29 at $3,000
+- **PSA 7**: 17 sales, newest 2026-12-06 at $1,810
+- **PSA 6**: 22 sales, newest 2026-12-09 at $1,129
+- **PSA 5**: 16 sales, newest 2026-12-01 at $1,150
+- **PSA 4**: 5 sales, newest 2026-09-26 at $1,200
+- **PSA 3**: 6 sales, newest 2026-11-29 at $879
+- **PSA 2**: 4 sales, newest 2026-10-09 at $1,200
+- **PSA 1**: 13 sales, newest 2026-11-19 at $556
+- **CGC 10**: 2 sales, newest 2026-11-29 at $9,760
+- **CGC 9**: 3 sales, newest 2026-11-29 at $2,200
+- **CGC 8.5**: 1 sale, newest 2026-05-17 at $2,370
+- **CGC 8**: 4 sales, newest 2026-11-29 at $1,851
+- **CGC 7**: 1 sale, newest 2026-08-18 at $1,500
+- **BGS 9.5**: 2 sales, newest 2026-08-13 at $6,900
+- **BGS 9**: 16 sales, newest 2026-11-17 at $3,450
+- **BGS 8.5**: 11 sales, newest 2026-11-22 at $1,750
+- **BGS 8**: 3 sales, newest 2026-12-03 at $1,591
+- **BGS 6**: 2 sales, newest 2026-10-14 at $1,400
+- **BGS 6.5**: 2 sales, newest 2026-10-25 at $1,140
+- **BGS 7**: 1 sale, newest 2026-11-07 at $1,500
+- **BGS 7.5**: 4 sales, newest 2026-11-22 at $1,650
+- **CGC 2.5**: 1 sale, newest 2026-11-15 at $396
+- **CGC 3.5**: 3 sales, newest 2026-10-25 at $780
+- **CGC 4**: 2 sales, newest 2026-11-18 at $999
+- **CGC 4.5**: 2 sales, newest 2026-11-03 at $900
+- **CGC 5.5**: 1 sale, newest 2026-10-15 at $1,499
+- **CGC 6**: 4 sales, newest 2026-11-29 at $1,200
+- **CGC Authentic**: 1 sale, newest 2026-09-20 at $2,100
+- **CGC Pristine 10**: 1 sale, newest 2026-07-05 at $30,000
+- **PSA 1.5**: 1 sale, newest 2026-05-03 at $850
+- **PSA 8.5**: 1 sale, newest 2026-11-05 at $4,920
+- **PSA Authentic**: 2 sales, newest 2026-08-24 at $4,093
 
 ## 2002 Pokémon Aquapolis Holo Vileplume #H31/165
 `vileplume-aquapolis-holo-h31` · checked 2026-12-04 · Fanatics, Goldin
@@ -35188,12 +35213,35 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 2 sales, newest 2026-09-27 at $900
 
 ## 2005 Pokémon EX Delta Species Umbreon #17 Holo
-`umbreon-ex-delta-species-holo-17` · checked 2026-12-06 · eBay
+`umbreon-ex-delta-species-holo-17` · checked 2026-12-11 · eBay, https://alt.xyz/itm/ff6df649-19e6-408e-b6c0-d57ee4652a0f/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-16 at $8,700
-- **PSA 9**: 5 sales, newest 2026-02-23 at $450
-- **PSA 8**: 2 sales, newest 2026-07-06 at $510
-- **PSA 7**: 6 sales, newest 2026-10-27 at $600
+- **PSA 10**: 16 sales, newest 2026-11-28 at $6,766
+- **PSA 9**: 17 sales, newest 2026-12-09 at $890
+- **PSA 8**: 15 sales, newest 2026-11-25 at $660
+- **PSA 7**: 18 sales, newest 2026-12-02 at $525
+- **PSA 6**: 15 sales, newest 2026-11-21 at $450
+- **PSA 5**: 10 sales, newest 2026-12-06 at $264
+- **PSA 4**: 4 sales, newest 2026-11-29 at $195
+- **PSA 3**: 5 sales, newest 2026-11-21 at $237
+- **PSA 2**: 4 sales, newest 2026-10-22 at $157
+- **PSA 1**: 11 sales, newest 2026-12-10 at $280
+- **CGC 10**: 8 sales, newest 2026-11-08 at $1,725
+- **CGC 9**: 11 sales, newest 2026-11-05 at $500
+- **CGC 8.5**: 4 sales, newest 2026-10-03 at $550
+- **CGC 8**: 5 sales, newest 2026-11-22 at $355
+- **CGC 7**: 1 sale, newest 2026-02-12 at $158
+- **BGS 9.5**: 1 sale, newest 2026-04-05 at $2,000
+- **BGS 9**: 3 sales, newest 2026-06-29 at $481
+- **BGS 8.5**: 4 sales, newest 2026-11-08 at $840
+- **BGS 8**: 3 sales, newest 2026-05-13 at $449
+- **BGS Authentic**: 1 sale, newest 2026-12-09 at $845
+- **CGC 3**: 1 sale, newest 2026-02-14 at $100
+- **CGC 4.5**: 1 sale, newest 2026-10-18 at $168
+- **CGC 5.5**: 3 sales, newest 2026-12-06 at $198
+- **CGC 6**: 2 sales, newest 2026-08-14 at $215
+- **CGC 6.5**: 1 sale, newest 2025-12-27 at $50
+- **CGC Authentic**: 1 sale, newest 2026-06-28 at $186
+- **CGC Pristine 10**: 2 sales, newest 2026-09-20 at $11,700
 
 ## 2005 Pokémon EX Delta Species Umbreon #17 Reverse Holo
 `umbreon-ex-delta-species-reverse-holo-17` · checked 2026-12-06 · eBay
