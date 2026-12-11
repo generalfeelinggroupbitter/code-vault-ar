@@ -54,7 +54,7 @@
  "068_threads_light_red_panel.py": "Merged into 090_code_base_threads (owner, chat 9 Dec 2026 21:27: 'reduce and concise everything ... delete repetitive ones'). Still run, as part of 090.",
  "026_own_grade_chip.py": "Merged into 091_sales_tab (owner, chat 9 Dec 2026 21:27: 'reduce and concise everything ... delete repetitive ones'). Still run, as part of 091.",
  "030_sales_source_label.py": "Merged into 091_sales_tab (owner, chat 9 Dec 2026 21:27: 'reduce and concise everything ... delete repetitive ones'). Still run, as part of 091.",
- "008_free_scans.py": "Merged into 092_free_scans_and_plans (owner, chat 9 Dec 2026 21:27: 'reduce and concise everything ... delete repetitive ones'). Still run, as part of 092.",
+ "008_free_scans.py": "Tested the owner mode removed on 11 Dec. Owner OK'd retiring it with 092, 12 Dec 2026 04:22. Replaced by 120 (Creator).",
  "074_free_scans_popup_to_plans.py": "Merged into 092_free_scans_and_plans (owner, chat 9 Dec 2026 21:27: 'reduce and concise everything ... delete repetitive ones'). Still run, as part of 092.",
  "077_subscription_plans_colours_badges.py": "Merged into 092_free_scans_and_plans (owner, chat 9 Dec 2026 21:27: 'reduce and concise everything ... delete repetitive ones'). Still run, as part of 092.",
  "078_plans_vault_and_ar_wording.py": "Merged into 092_free_scans_and_plans (owner, chat 9 Dec 2026 21:27: 'reduce and concise everything ... delete repetitive ones'). Still run, as part of 092.",
@@ -65,5 +65,7 @@
  "099_case_top_hold_then_two.py": "Required red Hold on top with settings and add under it. Owner, chat 10 Dec 2026 14:40: replace with a shortcuts row people choose, Settings first; approved retiring 099 (AskUserQuestion). Replaced by 100.",
  "101_unlimited_three_day_trial.py": "Required the in-app 'Try 3 days free'. Owner, chat 10 Dec 2026 17:06: Apple and Google run the free trial and creator codes at launch, so the in-app trial button and Redeem a code area were removed; approved retiring (AskUserQuestion).",
  "102_redeem_code.py": "Required the in-app Redeem a code area. Owner, chat 10 Dec 2026 17:06: Apple and Google run the free trial and creator codes at launch, so the in-app trial button and Redeem a code area were removed; approved retiring (AskUserQuestion).",
- "100_shortcuts_bar.py": "Required the shortcuts row to always show. Owner, chat 11 Dec 2026 01:49: 'I want it to open only when I expand'; approved retiring 100 (AskUserQuestion). Replaced by 104."
+ "100_shortcuts_bar.py": "Required the shortcuts row to always show. Owner, chat 11 Dec 2026 01:49: 'I want it to open only when I expand'; approved retiring 100 (AskUserQuestion). Replaced by 104.",
+ "103_face_id_login.py": "Tapped the old Settings button that now sits behind the shortcuts. Owner OK'd retiring it in chat 12 Dec 2026 04:22. Replaced by 122 (same assertions).",
+ "092_free_scans_and_plans.py": "Its 008 part tested the owner mode removed on 11 Dec (replaced by Creator). Owner OK'd retiring it in chat 12 Dec 2026 04:22. Replaced by 121 (same parts, with 120 testing Creator)."
 }
