@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 248029 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 248210 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19226,26 +19226,38 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-11-16 at $150
 
 ## 2000 Pokémon Wizards Black Star Promo #15 Cool Porygon Holo (Stadium N64)
-`cool-porygon-wizards-black-star-promo-15-holo` · checked 2026-12-07 · Alt, Fanatics Collect, Goldin, eBay (3-year)
+`cool-porygon-wizards-black-star-promo-15-holo` · checked 2026-12-11 · Alt, Fanatics Collect, Goldin, eBay (3-year), https://alt.xyz/itm/80061693-03ea-44f7-8f79-b0dbde370074/sold
 
-- **PSA 10**: 5 sales, newest 2026-10-26 at $4,440
-- **PSA 9**: 7 sales, newest 2026-11-09 at $312
-- **PSA 8**: 3 sales, newest 2026-11-02 at $120
-- PSA 7: *none found*
-- **PSA 6**: 1 sale, newest 2023-12-15 at $17
-- PSA 5: *none found*
-- PSA 4: *none found*
-- PSA 3: *none found*
-- PSA 2: *none found*
-- PSA 1: *none found*
-- **CGC 10**: 3 sales, newest 2026-11-30 at $383
-- **CGC 9.5**: 4 sales, newest 2026-11-09 at $144
-- **CGC 9**: 3 sales, newest 2026-11-16 at $110
-- **CGC 8.5**: 3 sales, newest 2026-12-01 at $85
-- **CGC 8**: 2 sales, newest 2026-11-09 at $65
-- **Raw**: 11 sales, newest 2026-12-01 at $52
-- **CGC 7.5**: 1 sale, newest 2026-09-28 at $99
-- **CGC Pristine 10**: 1 sale, newest 2026-09-21 at $3,240
+- **PSA 10**: 16 sales, newest 2026-12-09 at $4,050
+- **PSA 9**: 14 sales, newest 2026-12-06 at $270
+- **PSA 8**: 14 sales, newest 2026-12-08 at $135
+- **PSA 7**: 12 sales, newest 2026-12-02 at $110
+- **PSA 6**: 17 sales, newest 2026-12-03 at $80
+- **PSA 5**: 15 sales, newest 2026-11-08 at $80
+- **PSA 4**: 12 sales, newest 2026-11-03 at $75
+- **PSA 3**: 5 sales, newest 2026-08-27 at $80
+- **PSA 2**: 3 sales, newest 2026-10-30 at $125
+- **PSA 1**: 3 sales, newest 2026-10-24 at $140
+- **CGC 10**: 16 sales, newest 2026-12-07 at $291
+- **CGC 9.5**: 10 sales, newest 2026-11-08 at $144
+- **CGC 9**: 16 sales, newest 2026-11-25 at $131
+- **CGC 8.5**: 17 sales, newest 2026-12-01 at $85
+- **CGC 8**: 12 sales, newest 2026-11-10 at $74
+- **CGC 7**: 4 sales, newest 2026-11-28 at $70
+- **BGS 9**: 1 sale, newest 2026-02-17 at $105
+- **BGS 8.5**: 2 sales, newest 2026-11-18 at $28
+- **Raw**: 4 sales, newest 2025-11-24 at $59
+- **BGS 4.5**: 1 sale, newest 2026-02-20 at $40
+- **BGS 7.5**: 1 sale, newest 2026-04-09 at $75
+- **CGC 5**: 2 sales, newest 2026-05-03 at $60
+- **CGC 5.5**: 1 sale, newest 2026-12-04 at $40
+- **CGC 6**: 2 sales, newest 2026-06-23 at $15
+- **CGC 6.5**: 1 sale, newest 2026-12-09 at $44
+- **CGC 7.5**: 4 sales, newest 2026-09-27 at $99
+- **CGC Authentic**: 2 sales, newest 2026-10-29 at $105
+- **CGC Pristine 10**: 2 sales, newest 2026-09-20 at $3,240
+- **Factory Sealed**: 13 sales, newest 2026-12-09 at $160
+- **PSA 8.5**: 3 sales, newest 2026-05-12 at $175
 
 ## 2000 Pokémon Wizards Black Star Promo #17 Dark Persian Holo (Nintendo Power, 60 HP)
 `dark-persian-wizards-black-star-promo-17-holo-60-hp` · checked 2026-12-07 · Alt, Fanatics Collect, eBay (3-year)
@@ -19478,15 +19490,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-10-21 at $248
 
 ## 2001 Pokémon Japanese Base Expansion Pack (PSA: Expedition) Cloyster #110 Holo 1st Edition
-`cloyster-japanese-base-expansion-pack-1st-edition-holo-110` · checked 2026-12-04 · Fanatics Collect
+`cloyster-japanese-base-expansion-pack-1st-edition-holo-110` · checked 2026-12-11 · Fanatics Collect, https://alt.xyz/itm/0c09ba3c-0842-4507-968e-952384d56477/sold
 
-- **CGC 9**: 1 sale, newest 2026-11-16 at $82
+- **CGC 10**: 6 sales, newest 2026-10-25 at $276
+- **CGC 9.5**: 1 sale, newest 2026-10-27 at $275
+- **CGC 9**: 3 sales, newest 2026-11-15 at $82
+- **CGC 8.5**: 1 sale, newest 2026-04-06 at $61
+- **CGC 7**: 2 sales, newest 2026-11-01 at $65
+- **CGC 5.5**: 1 sale, newest 2026-01-18 at $30
+- **CGC Pristine 10**: 3 sales, newest 2026-10-05 at $850
 
 ## 2001 Pokémon Japanese Base Expansion Pack (PSA: Expedition) Cubone #023 1st Edition
-`cubone-japanese-base-expansion-pack-1st-edition-23` · checked 2026-12-04 · Fanatics Collect
+`cubone-japanese-base-expansion-pack-1st-edition-23` · checked 2026-12-11 · Fanatics Collect, https://alt.xyz/itm/64d9ff49-201e-466d-9e40-5437f998ad53/sold
 
-- **CGC 10**: 1 sale, newest 2026-11-11 at $140
-- **CGC 9**: 1 sale, newest 2026-11-21 at $139
+- **CGC 10**: 8 sales, newest 2026-11-10 at $140
+- **CGC 9.5**: 2 sales, newest 2026-03-22 at $28
+- **CGC 9**: 4 sales, newest 2026-12-06 at $44
+- **CGC 8.5**: 4 sales, newest 2026-09-17 at $44
+- **CGC 7.5**: 1 sale, newest 2026-12-06 at $36
+- **CGC Authentic**: 1 sale, newest 2026-03-01 at $30
+- **CGC Pristine 10**: 6 sales, newest 2026-09-19 at $450
 
 ## 2001 Pokémon Japanese Base Expansion Pack (PSA: Expedition) Dragonite #126 Holo 1st Edition
 `dragonite-japanese-base-expansion-pack-1st-edition-holo-126` · checked 2026-12-04 · Fanatics Collect, eBay (3-year), Heritage
@@ -47326,11 +47349,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-09-26 at $334
 
 ## 2009 Pokémon Japanese HeartGold & SoulSilver Release Campaign Promo Cyndaquil #6/L-P Holo
-`cyndaquil-japanese-hgss-campaign-promo-holo-6` · checked 2026-12-08 · -
+`cyndaquil-japanese-hgss-campaign-promo-holo-6` · checked 2026-12-11 · https://alt.xyz/itm/6df4f574-ec8b-4821-8f27-de4f497f4bc8/sold
 
-- **PSA 10**: 34 sales, newest 2026-12-04 at $590
-- **PSA 9**: 22 sales, newest 2026-11-20 at $150
-- **PSA 8**: 5 sales, newest 2026-12-01 at $100
+- **CGC 10**: 5 sales, newest 2026-09-13 at $157
+- **CGC 9.5**: 1 sale, newest 2026-10-04 at $63
+- **CGC 9**: 3 sales, newest 2026-11-17 at $66
+- **CGC 8**: 1 sale, newest 2025-12-27 at $20
+- **CGC 7.5**: 1 sale, newest 2026-08-23 at $41
+- **CGC Pristine 10**: 10 sales, newest 2026-10-11 at $410
 
 ## 2009 Pokémon Japanese HeartGold & SoulSilver Release Campaign Promo Mareep #8/L-P Holo
 `mareep-japanese-hgss-campaign-promo-holo-8` · checked 2026-12-05 · -
