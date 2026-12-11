@@ -5198,3 +5198,5 @@ tornadus-sv-black-star-promo-210-holo | ONEREAD-DONE | 2026-12-11 | replaced 1 s
 tornadus-v-chilling-reign-alt-art-185 | ONEREAD-DONE | 2026-12-11 | replaced 4 sales of the last 12 months with 72 from Alt; pop 31 grades
 torterra-lv-x-diamond-pearl-black-star-promo-dp09-holo | ONEREAD-DONE | 2026-12-11 | replaced 65 sales of the last 12 months with 136 from Alt; pop 39 grades
 totodile-ex-unseen-forces-reverse-holo-78 | ONEREAD-DONE | 2026-12-11 | replaced 4 sales of the last 12 months with 89 from Alt; pop 28 grades
+treecko-ex-crystal-guardians-reverse-holo-67 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 93 from Alt; pop 32 grades
+treecko-ex-crystal-guardians-reverse-holo-68 | ONEREAD-DONE | 2026-12-11 | replaced 3 sales of the last 12 months with 115 from Alt; pop 29 grades
