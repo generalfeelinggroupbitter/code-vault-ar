@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 237072 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 237322 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -28111,13 +28111,44 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2026-10-28 at $250
 
 ## 2002 Pokémon Legendary Collection Reverse Holo Venusaur #18/110
-`venusaur-legendary-collection-reverse-holo-18` · checked 2026-12-04 · Fanatics, Heritage, Goldin
+`venusaur-legendary-collection-reverse-holo-18` · checked 2026-12-11 · Fanatics, Heritage, Goldin, https://alt.xyz/itm/2129fc3b-a556-4475-aaa8-957b7a4deb60/sold
 
-- **PSA 10**: 1 sale, newest 2026-05-14 at $16,875
-- **PSA 9**: 2 sales, newest 2026-11-30 at $2,640
-- **PSA 8**: 3 sales, newest 2026-03-23 at $999
-- **CGC 10**: 1 sale, newest 2026-09-28 at $13,420
-- **BGS 9**: 1 sale, newest 2022-11-30 at $408
+- **PSA 10**: 16 sales, newest 2026-11-29 at $40,800
+- **PSA 9**: 15 sales, newest 2026-12-06 at $2,520
+- **PSA 8**: 17 sales, newest 2026-12-07 at $1,276
+- **PSA 7**: 15 sales, newest 2026-11-29 at $1,025
+- **PSA 6**: 15 sales, newest 2026-12-04 at $889
+- **PSA 5**: 14 sales, newest 2026-12-09 at $525
+- **PSA 4**: 13 sales, newest 2026-10-25 at $1,200
+- **PSA 3**: 9 sales, newest 2026-11-03 at $650
+- **PSA 2**: 7 sales, newest 2026-10-14 at $413
+- **PSA 1**: 15 sales, newest 2026-11-14 at $400
+- **CGC 10**: 7 sales, newest 2026-10-18 at $9,900
+- **CGC 9.5**: 1 sale, newest 2026-09-20 at $2,640
+- **CGC 9**: 6 sales, newest 2026-11-08 at $1,950
+- **CGC 8.5**: 14 sales, newest 2026-12-02 at $1,188
+- **CGC 8**: 2 sales, newest 2026-11-08 at $1,170
+- **CGC 7**: 1 sale, newest 2026-11-30 at $666
+- **BGS 9.5**: 7 sales, newest 2026-11-03 at $6,300
+- **BGS 9**: 9 sales, newest 2026-12-02 at $1,475
+- **BGS 8.5**: 7 sales, newest 2026-11-18 at $1,699
+- **BGS 8**: 12 sales, newest 2026-11-29 at $750
+- **BGS 2**: 1 sale, newest 2026-08-31 at $224
+- **BGS 4.5**: 1 sale, newest 2026-04-02 at $200
+- **BGS 7**: 3 sales, newest 2026-11-02 at $930
+- **BGS 7.5**: 2 sales, newest 2026-10-03 at $1,750
+- **CGC 3**: 1 sale, newest 2026-01-14 at $189
+- **CGC 4.5**: 1 sale, newest 2026-11-24 at $707
+- **CGC 5**: 2 sales, newest 2026-08-26 at $523
+- **CGC 5.5**: 2 sales, newest 2026-10-25 at $700
+- **CGC 6**: 5 sales, newest 2026-12-02 at $700
+- **CGC 6.5**: 3 sales, newest 2026-11-15 at $630
+- **CGC 7.5**: 1 sale, newest 2025-12-28 at $455
+- **CGC Authentic**: 5 sales, newest 2026-10-18 at $312
+- **CGC Pristine 10**: 2 sales, newest 2026-09-10 at $22,500
+- **PSA 1.5**: 1 sale, newest 2026-08-08 at $315
+- **PSA 8.5**: 2 sales, newest 2026-08-17 at $2,169
+- **SGC 9**: 3 sales, newest 2026-11-01 at $1,350
 
 ## 2002 Pokémon Neo Destiny 1st Edition Dark Ampharos #1/105 Holo
 `dark-ampharos-neo-destiny-1st-edition-holo-1` · checked 2026-12-09 · Fanatics, Heritage, Goldin, https://alt.xyz/itm/cb617b03-8d09-4c53-bfd0-0a84a57b92bc/sold
@@ -30769,9 +30800,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-05-15 at $55
 
 ## 2003 Pokémon EX Dragon Vibrava #46 Reverse Foil
-`vibrava-ex-dragon-reverse-holo-46` · checked 2026-12-05 · -
+`vibrava-ex-dragon-reverse-holo-46` · checked 2026-12-11 · https://alt.xyz/itm/c74e928b-db46-469c-bf7a-630435d98d1a/sold
 
-- **PSA 10**: 1 sale, newest 2026-07-18 at $560
+- **PSA 10**: 3 sales, newest 2026-09-20 at $660
+- **PSA 9**: 3 sales, newest 2026-06-20 at $65
+- **PSA 8**: 2 sales, newest 2026-09-01 at $43
+- **PSA 6**: 1 sale, newest 2026-11-05 at $35
+- **PSA 5**: 1 sale, newest 2026-03-21 at $11
+- **CGC 10**: 4 sales, newest 2026-11-29 at $200
+- **CGC 9.5**: 1 sale, newest 2026-02-20 at $42
+- **CGC 9**: 3 sales, newest 2026-06-20 at $45
+- **CGC 8**: 2 sales, newest 2026-12-06 at $17
+- **CGC 7.5**: 1 sale, newest 2026-08-19 at $15
+- **CGC Authentic**: 1 sale, newest 2026-08-06 at $5
 
 ## 2003 Pokémon EX Ruby & Sapphire Aggron #1 Holo
 `aggron-ex-ruby-sapphire-holo-1` · checked 2026-12-09 · https://alt.xyz/itm/bf4c194a-9a64-4bb6-82d5-8dd6fd773a5d/sold
