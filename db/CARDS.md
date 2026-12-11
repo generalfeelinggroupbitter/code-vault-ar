@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 250805 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 251094 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -47237,22 +47237,31 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-08-16 at $265
 
 ## 2009 Pokémon Diamond & Pearl Black Star Promo #DP46 Garchomp C Lv.X Fall Collector's Tins Holo
-`garchomp-c-lv-x-diamond-pearl-black-star-promo-dp46-fall-tins-holo` · checked 2026-12-07 · -
+`garchomp-c-lv-x-diamond-pearl-black-star-promo-dp46-fall-tins-holo` · checked 2026-12-11 · https://alt.xyz/itm/1fe20d98-b755-49f7-ab29-2d2d76c53bcc/sold
 > ⚠️ PSA 1 sells above PSA 2 ($100 vs $57): check those sales are this card and grade
 > ⚠️ PSA 1 sells above PSA 4 ($100 vs $62): check those sales are this card and grade
 
-- **PSA 8**: 9 sales, newest 2026-11-19 at $456
-- **PSA 7**: 13 sales, newest 2026-12-03 at $500
-- **PSA 6**: 2 sales, newest 2026-10-18 at $162
-- **PSA 5**: 2 sales, newest 2026-11-17 at $105
-- **PSA 4**: 2 sales, newest 2026-09-25 at $60
-- **PSA 3**: 1 sale, newest 2026-10-17 at $50
+- **PSA 9**: 3 sales, newest 2026-08-09 at $3,000
+- **PSA 8**: 16 sales, newest 2026-11-19 at $456
+- **PSA 7**: 15 sales, newest 2026-12-03 at $300
+- **PSA 6**: 11 sales, newest 2026-10-18 at $162
+- **PSA 5**: 11 sales, newest 2026-10-30 at $90
+- **PSA 4**: 2 sales, newest 2026-09-23 at $56
+- **PSA 3**: 5 sales, newest 2026-10-17 at $50
 - **PSA 2**: 2 sales, newest 2026-09-28 at $55
-- **PSA 1**: 6 sales, newest 2026-10-23 at $112
-- **CGC 9**: 2 sales, newest 2026-11-19 at $372
-- **CGC 8.5**: 1 sale, newest 2026-11-29 at $202
-- **CGC 8**: 2 sales, newest 2026-12-02 at $250
-- **BGS 8.5**: 1 sale, newest 2026-11-12 at $780
+- **PSA 1**: 8 sales, newest 2026-10-23 at $112
+- **CGC 9**: 4 sales, newest 2026-11-19 at $372
+- **CGC 8.5**: 3 sales, newest 2026-11-29 at $202
+- **CGC 8**: 10 sales, newest 2026-12-02 at $250
+- **CGC 7**: 1 sale, newest 2026-02-10 at $31
+- **BGS 8.5**: 2 sales, newest 2026-11-12 at $780
+- **CGC 5**: 2 sales, newest 2026-10-12 at $60
+- **CGC 5.5**: 2 sales, newest 2026-11-29 at $41
+- **CGC 6**: 3 sales, newest 2026-11-22 at $84
+- **CGC 6.5**: 2 sales, newest 2026-10-06 at $150
+- **CGC 7.5**: 4 sales, newest 2026-09-24 at $169
+- **CGC Authentic**: 3 sales, newest 2026-11-29 at $19
+- **PSA 1.5**: 1 sale, newest 2026-07-24 at $82
 
 ## 2009 Pokémon Diamond & Pearl Black Star Promo #DP47 Rayquaza C Lv.X Holo
 `rayquaza-c-lv-x-diamond-pearl-black-star-promo-dp47-holo` · checked 2026-12-11 · https://alt.xyz/itm/79277eb4-1734-4a8c-94a5-f70b577cd421/sold
@@ -53298,11 +53307,31 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-12-03 at $50
 
 ## 2025 Pokémon Japanese SV Promo Center Special Box Fukuoka's Pikachu #289
-`fukuoka-pikachu-special-box-promo-center-289` · checked 2026-12-07 · -
+`fukuoka-pikachu-special-box-promo-center-289` · checked 2026-12-11 · https://alt.xyz/itm/c690009e-1658-4024-80b8-ba17debc32be/sold
 
-- **PSA 9**: 1 sale, newest 2026-11-29 at $61
-- **CGC 10**: 3 sales, newest 2026-11-30 at $86
-- **CGC Pristine 10**: 1 sale, newest 2026-11-29 at $149
+- **PSA 10**: 16 sales, newest 2026-12-10 at $130
+- **PSA 9**: 15 sales, newest 2026-12-09 at $61
+- **PSA 8**: 16 sales, newest 2026-12-06 at $46
+- **PSA 7**: 16 sales, newest 2026-12-05 at $51
+- **PSA 6**: 16 sales, newest 2026-12-01 at $50
+- **PSA 5**: 6 sales, newest 2026-11-02 at $31
+- **PSA 3**: 1 sale, newest 2026-10-01 at $41
+- **PSA 1**: 2 sales, newest 2026-10-22 at $90
+- **CGC 10**: 16 sales, newest 2026-12-06 at $70
+- **CGC 9.5**: 13 sales, newest 2026-11-15 at $51
+- **CGC 9**: 15 sales, newest 2026-12-06 at $60
+- **CGC 8.5**: 9 sales, newest 2026-10-18 at $56
+- **CGC 8**: 1 sale, newest 2026-09-01 at $66
+- **BGS 10**: 16 sales, newest 2026-12-05 at $194
+- **BGS 9.5**: 15 sales, newest 2026-12-08 at $71
+- **BGS 9**: 16 sales, newest 2026-12-05 at $72
+- **BGS 8.5**: 1 sale, newest 2026-11-25 at $49
+- **BGS 8**: 1 sale, newest 2026-06-19 at $127
+- **BGS Black Label 10**: 15 sales, newest 2026-12-06 at $1,814
+- **CGC 7.5**: 1 sale, newest 2026-11-08 at $48
+- **CGC Pristine 10**: 16 sales, newest 2026-12-06 at $115
+- **Factory Sealed**: 2 sales, newest 2026-12-06 at $82
+- **PSA 8.5**: 2 sales, newest 2026-09-26 at $116
 
 ## 2025 Pokémon Japanese SV Promo Center Special Box Hiroshima's Pikachu #261
 `hiroshima-pikachu-special-box-promo-center-261` · checked 2026-12-07 · -
