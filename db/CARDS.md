@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 245462 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 245646 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -47281,10 +47281,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-12-03 at $206
 
 ## 2009 Pokémon Japanese Lightning Psychic Deck Arceus Lv.X
-`arceus-lv-x-japanese-lightning-psychic-deck` · checked 2026-12-08 · -
+`arceus-lv-x-japanese-lightning-psychic-deck` · checked 2026-12-11 · https://alt.xyz/itm/9a6166dc-259e-44bd-9fdc-698b1260cb1c/sold
 
 - **PSA 10**: 12 sales, newest 2026-11-29 at $1,530
 - **PSA 9**: 2 sales, newest 2026-10-30 at $455
+- **PSA 7**: 1 sale, newest 2026-08-27 at $51
+- **PSA 6**: 1 sale, newest 2026-01-25 at $23
+- **PSA 5**: 1 sale, newest 2026-02-06 at $37
 
 ## 2009 Pokémon Japanese LV.X Collection Pack Regigigas Lv.X #11 Holo
 `regigigas-lv-x-japanese-collection-pack-holo-11` · checked 2026-12-08 · -
@@ -50405,10 +50408,31 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-09-24 at $500
 
 ## 2023 Pokémon Crown Zenith Arceus VSTAR #GG70 Galarian Gallery
-`arceus-vstar-crown-zenith-gg70` · checked 2026-12-06 · Goldin, Heritage
+`arceus-vstar-crown-zenith-gg70` · checked 2026-12-11 · Goldin, Heritage, https://alt.xyz/itm/21db064d-5207-44c9-950b-a033b4d39dd2/sold
 
-- **PSA 10**: 1 sale, newest 2026-09-02 at $338
-- **CGC Pristine 10**: 1 sale, newest 2026-01-14 at $262
+- **PSA 10**: 15 sales, newest 2026-12-09 at $315
+- **PSA 9**: 14 sales, newest 2026-12-07 at $155
+- **PSA 8**: 16 sales, newest 2026-11-24 at $118
+- **PSA 7**: 7 sales, newest 2026-11-08 at $103
+- **PSA 6**: 2 sales, newest 2026-10-06 at $130
+- **PSA 4**: 2 sales, newest 2026-12-02 at $140
+- **PSA 1**: 1 sale, newest 2026-11-10 at $160
+- **CGC 10**: 15 sales, newest 2026-12-07 at $173
+- **CGC 9.5**: 16 sales, newest 2026-12-03 at $120
+- **CGC 9**: 15 sales, newest 2026-12-05 at $138
+- **CGC 8.5**: 10 sales, newest 2026-08-23 at $139
+- **CGC 8**: 8 sales, newest 2026-09-27 at $150
+- **BGS 10**: 9 sales, newest 2026-09-17 at $499
+- **BGS 9.5**: 16 sales, newest 2026-12-06 at $175
+- **BGS 9**: 6 sales, newest 2026-12-08 at $150
+- **BGS 8.5**: 1 sale, newest 2026-05-14 at $146
+- **BGS Black Label 10**: 3 sales, newest 2026-10-04 at $5,040
+- **CGC 7.5**: 1 sale, newest 2026-02-22 at $82
+- **CGC Authentic**: 3 sales, newest 2026-10-11 at $138
+- **CGC Pristine 10**: 14 sales, newest 2026-12-06 at $375
+- **SGC 10**: 3 sales, newest 2026-07-16 at $191
+- **SGC 8.5**: 1 sale, newest 2026-06-02 at $199
+- **SGC 9.5**: 5 sales, newest 2026-09-22 at $150
 
 ## 2023 Pokémon Crown Zenith Darkrai VSTAR #GG50 Galarian Gallery
 `darkrai-vstar-crown-zenith-gg50` · checked 2026-12-06 · Fanatics Collect, Goldin, Heritage

@@ -18,14 +18,8 @@
  "searched": [
   "eBay"
  ],
- "asOf": "2026-12-08",
+ "asOf": "2026-12-11",
  "sales": [
-  {
-   "d": "2024-10-16",
-   "g": "PSA 10",
-   "usd": 120.0,
-   "v": "eBay (buy now)"
-  },
   {
    "d": "2026-11-29",
    "g": "PSA 10",
@@ -42,6 +36,12 @@
    "d": "2026-11-17",
    "g": "PSA 10",
    "usd": 3300,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-30",
+   "g": "PSA 9",
+   "usd": 455,
    "v": "Alt-reported eBay (auction)"
   },
   {
@@ -69,6 +69,12 @@
    "v": "Alt-reported eBay (auction)"
   },
   {
+   "d": "2026-08-27",
+   "g": "PSA 7",
+   "usd": 51,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-08-23",
    "g": "PSA 10",
    "usd": 1025,
@@ -81,28 +87,40 @@
    "v": "Alt-reported eBay (auction)"
   },
   {
+   "d": "2026-08-07",
+   "g": "PSA 9",
+   "usd": 93,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-03-27",
    "g": "PSA 10",
    "usd": 549,
    "v": "Alt-reported eBay (best offer)"
   },
   {
+   "d": "2026-02-06",
+   "g": "PSA 5",
+   "usd": 37,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-01-25",
+   "g": "PSA 6",
+   "usd": 23,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-01-11",
    "g": "PSA 10",
    "usd": 300,
-   "v": "Alt-reported eBay (buy now)"
+   "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-10-30",
-   "g": "PSA 9",
-   "usd": 455,
-   "v": "Alt-reported Alt (auction)"
-  },
-  {
-   "d": "2026-08-07",
-   "g": "PSA 9",
-   "usd": 93,
-   "v": "Alt-reported Alt (auction)"
+   "d": "2024-10-16",
+   "g": "PSA 10",
+   "usd": 120.0,
+   "v": "eBay (buy now)"
   }
  ],
  "story": [
@@ -113,6 +131,39 @@
   [
    "Desirability",
    "The artwork is by Ryo Ueda. It is a Rare Holo LV.X, and its Multitype Poké-Body is named after an Ability that Arceus can have in the games."
+  ]
+ ],
+ "sources": [
+  "https://alt.xyz/itm/9a6166dc-259e-44bd-9fdc-698b1260cb1c/sold"
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   40
+  ],
+  [
+   "PSA 9",
+   18
+  ],
+  [
+   "PSA 8",
+   6
+  ],
+  [
+   "PSA 7",
+   6
+  ],
+  [
+   "PSA 6",
+   8
+  ],
+  [
+   "PSA 5",
+   2
+  ],
+  [
+   "PSA 4",
+   1
   ]
  ]
 }
