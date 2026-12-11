@@ -5299,3 +5299,5 @@ voltorb-japanese-topsun-blue-back-100 | ONEREAD-DONE | 2026-12-11 | replaced 0 s
 voltorb-japanese-vending-series-2-100 | ONEREAD-DONE | 2026-12-11 | replaced 33 sales of the last 12 months with 84 from Alt; pop 26 grades
 vulpix-aquapolis-reverse-holo-116 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 36 from Alt; pop 23 grades
 vulpix-ex-hidden-legends-reverse-holo-81 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 24 from Alt; pop 16 grades
+vulpix-japanese-vending-series-3-37 | ONEREAD-DONE | 2026-12-11 | replaced 3 sales of the last 12 months with 36 from Alt; pop 11 grades
+wailmer-ex-legend-maker-reverse-holo-69 | ONEREAD-DONE | 2026-12-11 | replaced 5 sales of the last 12 months with 81 from Alt; pop 29 grades

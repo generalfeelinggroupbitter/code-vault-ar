@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 238509 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 238618 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -8218,11 +8218,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 5 sales, newest 2026-08-08 at $42
 
 ## 1998 Pokémon Japanese Vending Series 3 Vulpix #37
-`vulpix-japanese-vending-series-3-37` · checked 2026-12-05 · eBay
+`vulpix-japanese-vending-series-3-37` · checked 2026-12-11 · eBay, https://alt.xyz/itm/df8f021a-1c4a-466e-826b-f58196901638/sold
 
-- **PSA 10**: 2 sales, newest 2026-01-08 at $111
-- **CGC 10**: 1 sale, newest 2026-09-08 at $140
-- **CGC 9**: 1 sale, newest 2026-05-17 at $89
+- **PSA 10**: 16 sales, newest 2026-11-30 at $475
+- **PSA 9**: 15 sales, newest 2026-11-27 at $110
+- **PSA 8**: 2 sales, newest 2026-09-29 at $68
+- **PSA 7**: 2 sales, newest 2026-09-18 at $26
+- **PSA 6**: 1 sale, newest 2026-09-20 at $32
+- **BGS 9.5**: 1 sale, newest 2026-07-08 at $150
 
 ## 1998 Pokémon Japanese Vending Series 3 Weepinbell #070
 `weepinbell-japanese-vending-series-3-70` · checked 2026-12-04 · Fanatics, Goldin, eBay
@@ -42178,12 +42181,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-05-17 at $18
 
 ## 2006 Pokémon EX Legend Maker Wailmer #69 Reverse Holo
-`wailmer-ex-legend-maker-reverse-holo-69` · checked 2026-12-06 · eBay, Heritage
+`wailmer-ex-legend-maker-reverse-holo-69` · checked 2026-12-11 · eBay, Heritage, https://alt.xyz/itm/96193035-d100-42a2-835a-7faac84d370c/sold
 
-- **PSA 10**: 1 sale, newest 2024-04-13 at $155
-- **PSA 7**: 3 sales, newest 2026-10-13 at $338
-- **PSA 6**: 1 sale, newest 2026-09-28 at $100
-- **CGC 10**: 1 sale, newest 2026-05-14 at $228
+- **PSA 10**: 7 sales, newest 2026-12-03 at $23,185
+- **PSA 9**: 11 sales, newest 2026-12-06 at $1,200
+- **PSA 8**: 9 sales, newest 2026-12-05 at $320
+- **PSA 7**: 10 sales, newest 2026-10-13 at $338
+- **PSA 6**: 7 sales, newest 2026-11-11 at $213
+- **PSA 5**: 1 sale, newest 2026-04-26 at $17
+- **PSA 4**: 3 sales, newest 2026-05-03 at $40
+- **PSA 1**: 1 sale, newest 2026-10-12 at $114
+- **CGC 10**: 13 sales, newest 2026-11-29 at $1,170
+- **CGC 9.5**: 3 sales, newest 2026-11-10 at $305
+- **CGC 9**: 7 sales, newest 2026-09-29 at $230
+- **CGC 8.5**: 4 sales, newest 2026-11-15 at $114
+- **CGC 8**: 2 sales, newest 2026-10-16 at $285
+- **BGS 9**: 1 sale, newest 2026-11-04 at $579
+- **CGC Pristine 10**: 1 sale, newest 2026-07-03 at $1,269
+- **PSA 8.5**: 2 sales, newest 2026-10-03 at $540
 
 ## 2006 Pokémon EX Legend Maker Wailord #14 Holo
 `wailord-ex-legend-maker-holo-14` · checked 2026-12-06 · eBay
