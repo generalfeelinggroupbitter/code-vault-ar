@@ -3713,6 +3713,14 @@ async function finishOAuth() {   // back from Google: the session arrives in the
     $("gate").hidden = false; $("gateBody").innerHTML = "<h2>Opening your vault…</h2><p>Bringing your account to this phone.</p>";
     let got = { profile: null, added: 0 }; try { got = await window.CVSync.pullAll(); } catch (e) {}
     if (got.profile) store.set(ME, { ...store.get(ME, {}), ...ident });
+    // 11 Dec 2026 (owner: "I have to choose my user name again"): if the account's saved settings didn't bring the Code Name back,
+    // take it from the account itself (profiles, then the public people row), so an existing member never has to pick it again.
+    { const me = store.get(ME, {}); if (!me.code && u) {
+        let code = (got.profile && got.profile.code) || "", row = null;
+        try { const r = await fetch(SB.url + "/rest/v1/people?select=code,bio,ig,dm,visibility,pic&user_id=eq." + u.id, { headers: { apikey: SB.key, Authorization: "Bearer " + sess.access_token } }); if (r.ok) row = (await r.json())[0] || null; } catch (e) {}
+        if (row && row.code) code = row.code;
+        if (code) store.set(ME, { ...store.get(ME, {}), ...(row ? { bio: row.bio || "", ig: row.ig || "", dm: row.dm || "everyone", visibility: row.visibility || "public", pic: row.pic || "" } : {}), code, onboarded: true, ...ident });
+    } }
     if (got.added) { const me = store.get(ME, {}); if (me.code && me.onboarded) { unlock(); location.reload(); return true; } }
   }
   done(); return true;

@@ -2980,7 +2980,8 @@ function snapSheet(blob) {   // after a snap: post it to your gallery (with wher
   };
   const file = new File([blob], "code-vault-ar.jpg", { type: "image/jpeg" });
   box.querySelector(".ssshare").onclick = async () => { if (navigator.canShare && navigator.canShare({ files: [file] })) { try { await navigator.share({ files: [file] }); } catch (e) {} } else toast("Sharing isn't available here"); };
-  box.querySelector(".sssave").onclick = () => { const a = document.createElement("a"); a.href = url; a.download = "code-vault-ar.jpg"; document.body.append(a); a.click(); a.remove(); toast("Photo saved"); };
+  box.querySelector(".sssave").onclick = async () => { if (window.Capacitor && Capacitor.isNativePlatform && Capacitor.isNativePlatform() && navigator.canShare && navigator.canShare({ files: [file] })) { toast("Tap Save Image to keep it in Photos"); try { await navigator.share({ files: [file] }); } catch (e) {} return; }   // 11 Dec 2026: in the iPhone app a download link does nothing, so Save opens the share sheet (Save Image)
+    const a = document.createElement("a"); a.href = url; a.download = "code-vault-ar.jpg"; document.body.append(a); a.click(); a.remove(); toast("Photo saved"); };
   setTimeout(() => box.querySelector("input").focus({ preventScroll: true }), 300);
 }
 }
