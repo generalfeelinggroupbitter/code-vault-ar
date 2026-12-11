@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 230479 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 230581 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -6481,23 +6481,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 8**: 1 sale, newest 2026-04-15 at $38
 
 ## 1998 Pokémon Japanese Leaders' Stadium (Gym 1) The Rocket's Trap Holo
-`the-rocket-s-trap-japanese-leaders-stadium-holo` · checked 2026-12-04 · Alt, Fanatics, eBay
+`the-rocket-s-trap-japanese-leaders-stadium-holo` · checked 2026-12-11 · Alt, Fanatics, eBay, https://alt.xyz/itm/0acaf125-803b-4939-bbbd-959f3b4a489c/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-10 at $719
-- **PSA 9**: 16 sales, newest 2026-12-02 at $33
-- **PSA 8**: 1 sale, newest 2026-11-08 at $54
-- **PSA 7**: 4 sales, newest 2026-10-20 at $35
-- **PSA 6**: 3 sales, newest 2026-10-25 at $35
+- **PSA 10**: 16 sales, newest 2026-11-10 at $719
+- **PSA 9**: 17 sales, newest 2026-12-07 at $80
+- **PSA 8**: 16 sales, newest 2026-11-08 at $54
+- **PSA 7**: 10 sales, newest 2026-10-20 at $35
+- **PSA 6**: 10 sales, newest 2026-10-25 at $35
 - **PSA 5**: 1 sale, newest 2026-10-21 at $14
-- **CGC 10**: 2 sales, newest 2026-11-14 at $109
-- **CGC 9**: 2 sales, newest 2026-11-15 at $31
-- **CGC 8.5**: 1 sale, newest 2026-10-25 at $30
-- **CGC 7**: 4 sales, newest 2026-11-30 at $13
+- **PSA 4**: 1 sale, newest 2026-02-22 at $29
+- **PSA 3**: 2 sales, newest 2026-08-04 at $7
+- **CGC 10**: 8 sales, newest 2026-11-14 at $109
+- **CGC 9.5**: 1 sale, newest 2026-12-04 at $55
+- **CGC 9**: 9 sales, newest 2026-11-15 at $31
+- **CGC 8.5**: 6 sales, newest 2026-10-25 at $30
+- **CGC 8**: 2 sales, newest 2026-05-31 at $12
+- **CGC 7**: 6 sales, newest 2026-11-30 at $13
 - **BGS 9**: 1 sale, newest 2026-10-29 at $50
+- **BGS 8.5**: 1 sale, newest 2026-08-09 at $46
 - **BGS 8**: 1 sale, newest 2026-09-21 at $60
 - **CGC 4**: 1 sale, newest 2026-10-24 at $20
-- **CGC 7.5**: 5 sales, newest 2026-11-30 at $21
-- **CGC Pristine 10**: 1 sale, newest 2026-10-18 at $630
+- **CGC 4.5**: 1 sale, newest 2026-05-27 at $15
+- **CGC 6**: 1 sale, newest 2026-04-30 at $8
+- **CGC 6.5**: 1 sale, newest 2026-04-26 at $11
+- **CGC 7.5**: 10 sales, newest 2026-11-30 at $21
+- **CGC Authentic**: 2 sales, newest 2026-08-02 at $7
+- **CGC Pristine 10**: 2 sales, newest 2026-10-18 at $630
 
 ## 1998 Pokémon Japanese Tamamushi City Gym Deck Erika's Vileplume #45 Holo
 `erika-s-vileplume-japanese-tamamushi-city-gym-deck-45-holo` · checked 2026-12-04 · Alt, eBay
@@ -25877,10 +25886,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-11-02 at $72
 
 ## 2002 Pokémon Japanese Wind from the Sea Tentacruel #030 Holo (Unlimited)
-`tentacruel-japanese-wind-from-the-sea-holo-30` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
+`tentacruel-japanese-wind-from-the-sea-holo-30` · checked 2026-12-11 · Fanatics Collect, eBay (3-year), https://alt.xyz/itm/ac48b4ac-feac-4e82-af80-ac551450bcc4/sold
 
-- **PSA 10**: 7 sales, newest 2026-09-26 at $1,075
-- **CGC 6**: 1 sale, newest 2026-11-09 at $30
+- **PSA 10**: 9 sales, newest 2026-09-26 at $1,075
+- **PSA 9**: 4 sales, newest 2026-10-13 at $340
+- **PSA 8**: 3 sales, newest 2026-10-25 at $153
+- **PSA 7**: 2 sales, newest 2026-08-05 at $94
+- **CGC 10**: 1 sale, newest 2026-04-16 at $300
+- **CGC 9**: 3 sales, newest 2026-05-04 at $150
+- **CGC 8.5**: 4 sales, newest 2026-06-04 at $75
+- **CGC 8**: 1 sale, newest 2026-01-25 at $37
+- **CGC 6**: 1 sale, newest 2026-11-08 at $29
+- **CGC 6.5**: 1 sale, newest 2026-11-01 at $42
+- **CGC Pristine 10**: 2 sales, newest 2026-10-08 at $1,800
 
 ## 2002 Pokémon Japanese Wind from the Sea Tentacruel #030 Holo 1st Edition
 `tentacruel-japanese-wind-from-the-sea-1st-edition-holo-30` · checked 2026-12-11 · Fanatics Collect, eBay (3-year), https://alt.xyz/itm/2efdc8da-bdb5-488a-8684-1137d77dc7fa/sold

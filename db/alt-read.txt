@@ -5180,3 +5180,5 @@ tentacruel-aquapolis-holo-h26 | ONEREAD-DONE | 2026-12-11 | replaced 5 sales of 
 tentacruel-japanese-southern-islands-73 | ONEREAD-DONE | 2026-12-11 | replaced 12 sales of the last 12 months with 87 from Alt; pop 30 grades
 tentacruel-japanese-topsun-green-back-73 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 10 from Alt; pop 9 grades
 tentacruel-japanese-wind-from-the-sea-1st-edition-holo-30 | ONEREAD-DONE | 2026-12-11 | replaced 9 sales of the last 12 months with 40 from Alt; pop 13 grades
+tentacruel-japanese-wind-from-the-sea-holo-30 | ONEREAD-DONE | 2026-12-11 | replaced 8 sales of the last 12 months with 31 from Alt; pop 20 grades
+the-rocket-s-trap-japanese-leaders-stadium-holo | ONEREAD-DONE | 2026-12-11 | replaced 43 sales of the last 12 months with 122 from Alt; pop 41 grades
