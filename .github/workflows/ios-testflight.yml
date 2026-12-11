@@ -1,0 +1,114 @@
+name: iPhone app → TestFlight
+
+# Builds the Code Vault iPhone app (native/ — a Capacitor wrapper around the live web app)
+# on a cloud Mac and uploads it to App Store Connect / TestFlight.
+# Runs only when something in native/ changes, or by hand (Actions › this workflow › Run workflow).
+# The Miners' pushes don't touch native/, so they never start a build.
+#
+# Needs these repository secrets (Settings › Secrets and variables › Actions), added by the owner:
+#   ASC_KEY_ID      App Store Connect API key ID
+#   ASC_ISSUER_ID   App Store Connect issuer ID
+#   ASC_KEY_P8      the full text of the downloaded AuthKey_XXXX.p8 file
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["native/**", ".github/workflows/ios-testflight.yml"]
+
+concurrency:
+  group: ios-testflight
+  cancel-in-progress: true
+
+env:
+  TEAM_ID: 9ZWJR97CYZ
+  BUNDLE_ID: com.generalfeeling.codevault
+
+jobs:
+  build:
+    runs-on: macos-15
+    timeout-minutes: 60
+    defaults:
+      run:
+        working-directory: native
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check the App Store Connect key is set up
+        id: key
+        env:
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+          ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+        run: |
+          if [ -z "$ASC_KEY_ID" ] || [ -z "$ASC_ISSUER_ID" ] || [ -z "$ASC_KEY_P8" ]; then
+            echo "::notice::No App Store Connect key yet (ASC_KEY_ID, ASC_ISSUER_ID, ASC_KEY_P8). Skipping the build."; echo "ok=false" >> "$GITHUB_OUTPUT"; exit 0; fi
+          echo "ok=true" >> "$GITHUB_OUTPUT"
+          mkdir -p "$RUNNER_TEMP/keys"
+          printf '%s\n' "$ASC_KEY_P8" > "$RUNNER_TEMP/keys/AuthKey_$ASC_KEY_ID.p8"
+
+      - uses: actions/setup-node@v4
+        if: steps.key.outputs.ok == 'true'
+        with:
+          node-version: 22
+
+      - name: Pick the newest Xcode
+        if: steps.key.outputs.ok == 'true'
+        run: sudo xcode-select -s "$(ls -d /Applications/Xcode_*.app | sort -V | tail -1)" && xcodebuild -version
+
+      - name: Make the iPhone project
+        if: steps.key.outputs.ok == 'true'
+        run: |
+          npm install --no-audit --no-fund
+          npx cap add ios
+          npx cap sync ios
+
+      - name: App settings (name, version, permissions, icon)
+        if: steps.key.outputs.ok == 'true'
+        run: |
+          P=ios/App/App/Info.plist
+          B=/usr/libexec/PlistBuddy
+          set_key() { $B -c "Delete :$1" "$P" 2>/dev/null || true; $B -c "Add :$1 $2 $3" "$P"; }
+          set_key CFBundleDisplayName string "Code Vault"
+          set_key CFBundleShortVersionString string "1.0.0"
+          set_key CFBundleVersion string "${{ github.run_number }}"
+          set_key NSCameraUsageDescription string "Code Vault uses the camera to scan your slab labels and to show your slabs in AR."
+          set_key NSPhotoLibraryUsageDescription string "Code Vault lets you pick photos of your slabs and add photos to your posts."
+          set_key NSPhotoLibraryAddUsageDescription string "Code Vault can save pictures of your slabs to your photos."
+          set_key NSFaceIDUsageDescription string "Code Vault uses Face ID so you can log in quickly and securely."
+          set_key ITSAppUsesNonExemptEncryption bool false
+          ICONSET=ios/App/App/Assets.xcassets/AppIcon.appiconset
+          ICON=$(ls "$ICONSET"/*.png | head -1)
+          cp icon-1024.png "$ICON"
+          cat "$ICONSET/Contents.json"
+
+      - name: Build and sign
+        if: steps.key.outputs.ok == 'true'
+        run: |
+          if [ -d ios/App/App.xcworkspace ]; then PROJ="-workspace ios/App/App.xcworkspace"; else PROJ="-project ios/App/App.xcodeproj"; fi
+          xcodebuild $PROJ -scheme App -configuration Release \
+            -destination 'generic/platform=iOS' -archivePath "$RUNNER_TEMP/App.xcarchive" \
+            DEVELOPMENT_TEAM=$TEAM_ID PRODUCT_BUNDLE_IDENTIFIER=$BUNDLE_ID CODE_SIGN_STYLE=Automatic \
+            -allowProvisioningUpdates \
+            -authenticationKeyPath "$RUNNER_TEMP/keys/AuthKey_${{ secrets.ASC_KEY_ID }}.p8" \
+            -authenticationKeyID "${{ secrets.ASC_KEY_ID }}" \
+            -authenticationKeyIssuerID "${{ secrets.ASC_ISSUER_ID }}" \
+            archive | tail -40
+
+      - name: Upload to App Store Connect (TestFlight)
+        if: steps.key.outputs.ok == 'true'
+        run: |
+          E="$RUNNER_TEMP/export.plist"; B=/usr/libexec/PlistBuddy
+          $B -c "Add :method string app-store-connect" "$E"
+          $B -c "Add :destination string upload" "$E"
+          $B -c "Add :teamID string $TEAM_ID" "$E"
+          $B -c "Add :signingStyle string automatic" "$E"
+          $B -c "Add :uploadSymbols bool true" "$E"
+          cat "$E"
+          xcodebuild -exportArchive -archivePath "$RUNNER_TEMP/App.xcarchive" \
+            -exportOptionsPlist "$RUNNER_TEMP/export.plist" -exportPath "$RUNNER_TEMP/export" \
+            -allowProvisioningUpdates \
+            -authenticationKeyPath "$RUNNER_TEMP/keys/AuthKey_${{ secrets.ASC_KEY_ID }}.p8" \
+            -authenticationKeyID "${{ secrets.ASC_KEY_ID }}" \
+            -authenticationKeyIssuerID "${{ secrets.ASC_ISSUER_ID }}" | tail -40
+          echo "Uploaded build ${{ github.run_number }}. It shows in TestFlight after Apple finishes processing (usually 5–30 minutes)."

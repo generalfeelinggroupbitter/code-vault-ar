@@ -1,0 +1,11 @@
+{
+  "name": "code-vault-native",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Code Vault iPhone app: a Capacitor wrapper around the live Code Vault web app",
+  "dependencies": {
+    "@capacitor/cli": "^7.0.0",
+    "@capacitor/core": "^7.0.0",
+    "@capacitor/ios": "^7.0.0"
+  }
+}
