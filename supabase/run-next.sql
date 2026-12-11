@@ -535,3 +535,9 @@ $$;
 revoke all on function public.my_plan() from public, anon; grant execute on function public.my_plan() to authenticated;
 -- the owner's own Creator code was added by hand in the SQL editor (codes never go in this public file)
 notify pgrst, 'reload schema';
+
+-- ===== 16. (11 Dec 2026) "Who can message you" defaults to everyone; Creator for the owner's Code Name =====
+alter table public.people alter column dm set default 'everyone';
+-- Grant Creator by Code Name (owner runs this; swap the code name for each creator):
+-- insert into public.code_redemptions (code, user_id, plan, until)
+--   select '<CODE>', user_id, 'creator', now() + interval '3650 days' from public.people where code = '<codename>' on conflict do nothing;
