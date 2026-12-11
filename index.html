@@ -2503,9 +2503,13 @@ let addFront = null, addBack = null, addRead = null, addTok = 0;
 const showPrev = (img, f) => { const im = $(img); if (im.src && im.src.startsWith("blob:")) URL.revokeObjectURL(im.src); if (f) { im.src = URL.createObjectURL(f); im.hidden = false; } else { im.hidden = true; im.removeAttribute("src"); } };
 // 9 Dec 22:18 (owner): "the add slab thing will be grey until the thing has been read": Add slab stays grey while the label is read and the comps are looked up
 let addPhase = "", addComps = null;
+// 11 Dec 13:49 (owner): "once you add a slab in, you cannot add the same slab in": a slab is the same when its cert number matches one already in the vault
+async function dupSlab(cert) { cert = String(cert || "").replace(/\D/g, ""); if (cert.length < 6) return null;
+  let mine = []; try { mine = await store.all(); } catch (e) {} return [...slabs, ...mine].find((x) => String(x.cert || (x.info && x.info.cert) || "").replace(/\D/g, "") === cert) || null; }
+async function addDupCheck() { const d = await dupSlab($("aCert").value); if (d) { addPhase = "dup"; addBtn(); toast("That slab is already in your vault"); return true; } if (addPhase === "dup") { addPhase = addRead ? "ready" : "none"; addBtn(); } return false; }
 function addBtn() { const b = $("addSave"); if (!b || b.textContent === "Saving…") return; const manual = addPhase === "none" && $("aName").value.trim() && $("aName").value.trim() !== "My slab";
-  b.disabled = !addFront || addPhase === "reading" || addPhase === "comps" || (addPhase === "none" && !manual) || !addPhase;
-  b.textContent = addPhase === "reading" ? "Reading label…" : addPhase === "comps" ? "Finding comps…" : addPhase === "none" && !manual ? "Type the card name" : "Add slab"; }
+  b.disabled = !addFront || addPhase === "reading" || addPhase === "comps" || addPhase === "dup" || (addPhase === "none" && !manual) || !addPhase;
+  b.textContent = addPhase === "dup" ? "Already in your vault" : addPhase === "reading" ? "Reading label…" : addPhase === "comps" ? "Finding comps…" : addPhase === "none" && !manual ? "Type the card name" : "Add slab"; }
 function addSync() { showPrev("aFrontPrev", addFront); showPrev("aBackPrev", addBack); $("aPicks").hidden = !addFront; $("aSwap").hidden = !(addFront && addBack); $("aBothBtn").classList.toggle("small", !!addFront); addBtn(); $("aCrops").hidden = !addFront; $("aCropB").hidden = !addBack; }
 async function readScan(file) {   // Claude reads one photo's label through the scan service
   const img = await new Promise((res, rej) => { const i = new Image(); i.onload = () => res(i); i.onerror = rej; i.src = URL.createObjectURL(file); });
@@ -2542,9 +2546,10 @@ async function addDetect0() {
   addPhase = "comps"; addBtn();
   try { const r = await Promise.race([dbFind(L), new Promise((ok) => setTimeout(() => ok(null), 12000))]); if (tok !== addTok) return; addComps = r;
     const d = $("aDetect"), m = document.createElement("small"); m.className = "dcomps"; m.textContent = r && r.sales && r.sales.length ? "Comps found · " + r.sales.length + " sales" : "New card · its comps are checked tonight"; const tx = d.querySelector("div"); if (tx) tx.append(document.createElement("br"), m); } catch (e) {}
-  if (tok === addTok) { addPhase = "ready"; addBtn(); }
+  if (tok === addTok) { addPhase = "ready"; addBtn(); await addDupCheck(); }
 }
 $("aName").addEventListener("input", addBtn);
+$("aCert").addEventListener("change", () => { addDupCheck(); });
 $("aBoth").addEventListener("change", () => { const fs = [...$("aBoth").files]; if (!fs.length) return; addFront = fs[0]; addBack = fs[1] || null; addSync(); addDetect(); $("aBoth").value = ""; });
 $("aFront").addEventListener("change", () => { const f = $("aFront").files[0]; if (!f) return; addFront = f; addSync(); addDetect(); });
 $("aBack").addEventListener("change", () => { const f = $("aBack").files[0]; if (!f) return; addBack = f; addSync(); if (!addRead) addDetect(); });
@@ -2617,6 +2622,7 @@ $("addSave").addEventListener("click", async () => {
   if (!addFront) return; const btn = $("addSave"); btn.disabled = true; btn.textContent = "Saving…";
   try {
     if (addDetecting) await Promise.race([addDetecting, new Promise((ok) => setTimeout(ok, 20000))]);   // 9 Dec 21:19: wait for the label read, so the slab is saved with its real name
+    if (await addDupCheck()) return;   // never the same slab twice
     const name = $("aName").value.trim() || "My slab", cert = $("aCert").value.replace(/\D/g, ""), grader = $("aGrader").value.trim().toUpperCase(), grade = $("aGrade").value.trim();
     let back = addBack ? await shrink(addBack, 1100) : null, auto = false;
     if (!back) { try { back = await autoBack(addFront, name, cert); auto = !!back; } catch (e) { back = null; } }
