@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 267245 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 267352 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -32925,9 +32925,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2026-06-09 at $180
 
 ## 2004 Pokémon EX FireRed & LeafGreen Doduo #62 Reverse Holo
-`doduo-ex-firered-leafgreen-reverse-holo-62` · checked 2026-12-08 · eBay, Alt, Goldin, Heritage, Fanatics
+`doduo-ex-firered-leafgreen-reverse-holo-62` · checked 2026-12-12 · eBay, Alt, Goldin, Heritage, Fanatics, https://alt.xyz/itm/03b097e6-f171-4198-af71-b51973d44b79/sold
 
-- **PSA 10**: 1 sale, newest 2025-07-19 at $146
+- **PSA 10**: 4 sales, newest 2026-11-19 at $2,100
+- **PSA 9**: 6 sales, newest 2026-09-30 at $220
+- **PSA 8**: 3 sales, newest 2026-10-24 at $99
+- **CGC 10**: 5 sales, newest 2026-12-06 at $198
+- **CGC 9.5**: 6 sales, newest 2026-10-17 at $119
+- **CGC 9**: 4 sales, newest 2026-08-09 at $38
+- **CGC 8**: 2 sales, newest 2026-12-06 at $35
+- **CGC 7.5**: 1 sale, newest 2026-10-11 at $38
 
 ## 2004 Pokémon EX FireRed & LeafGreen Electrode ex #107 Holo
 `electrode-ex-ex-firered-leafgreen-holo-107` · checked 2026-12-08 · Fanatics, eBay, Alt, Goldin, Heritage
@@ -35579,11 +35586,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 2 sales, newest 2026-11-04 at $950
 
 ## 2005 Pokémon EX Delta Species Ditto Squirtle #64 Reverse Holo
-`ditto-squirtle-ex-delta-species-reverse-holo-64` · checked 2026-12-06 · eBay
+`ditto-squirtle-ex-delta-species-reverse-holo-64` · checked 2026-12-12 · eBay, https://alt.xyz/itm/e05661ec-24a6-4738-ab8c-1b876dd273db/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-30 at $6,600
-- **PSA 9**: 1 sale, newest 2025-10-29 at $295
-- **PSA 8**: 1 sale, newest 2026-09-16 at $800
+- **PSA 10**: 10 sales, newest 2026-11-29 at $6,600
+- **PSA 9**: 15 sales, newest 2026-11-15 at $1,609
+- **PSA 8**: 11 sales, newest 2026-11-19 at $690
+- **PSA 7**: 7 sales, newest 2026-11-08 at $455
+- **PSA 6**: 1 sale, newest 2026-12-05 at $191
+- **PSA 5**: 1 sale, newest 2026-10-11 at $315
+- **PSA 1**: 7 sales, newest 2026-11-22 at $350
+- **CGC 10**: 2 sales, newest 2026-11-19 at $1,826
+- **CGC 9.5**: 1 sale, newest 2026-02-05 at $225
+- **CGC 9**: 10 sales, newest 2026-10-18 at $766
+- **CGC 8.5**: 3 sales, newest 2026-07-25 at $352
+- **CGC 8**: 4 sales, newest 2026-11-10 at $550
+- **CGC 7**: 1 sale, newest 2026-12-11 at $280
+- **BGS 9**: 4 sales, newest 2026-12-10 at $514
+- **CGC 5.5**: 1 sale, newest 2026-07-08 at $335
+- **CGC 6**: 1 sale, newest 2026-07-19 at $126
+- **CGC 7.5**: 1 sale, newest 2026-11-08 at $355
+- **PSA Authentic**: 1 sale, newest 2026-11-01 at $449
 
 ## 2005 Pokémon EX Delta Species Dragonair #41 Reverse Holo
 `dragonair-ex-delta-species-reverse-holo-41` · checked 2026-12-10 · eBay, https://alt.xyz/itm/c7b352eb-3467-4e7d-9ac6-43995c4593a6/sold
