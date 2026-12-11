@@ -6076,3 +6076,5 @@ charizard-ex-obsidian-flames-gold-hyper-rare-228 | ONEREAD-DONE | 2026-12-12 | r
 charizard-ex-sv-black-star-promo-074-holo | ONEREAD-DONE | 2026-12-12 | replaced 3 sales of the last 12 months with 186 from Alt; pop 32 grades
 charizard-japanese-diamond-pearl-shining-darkness-holo | ONEREAD-DONE | 2026-12-12 | replaced 99 sales of the last 12 months with 94 from Alt; pop 35 grades
 charizard-japanese-dp-shining-darkness-1st-edition-holo-6 | ONEREAD-DONE | 2026-12-12 | replaced 73 sales of the last 12 months with 72 from Alt; pop 36 grades
+charmander-ex-firered-leafgreen-secret-rare-holo-113 | ONEREAD-DONE | 2026-12-12 | replaced 2 sales of the last 12 months with 120 from Alt; pop 34 grades
+clair-s-blastoise-japanese-vs-series-1st-edition-holo-46 | ONEREAD-DONE | 2026-12-12 | replaced 17 sales of the last 12 months with 68 from Alt; pop 34 grades
