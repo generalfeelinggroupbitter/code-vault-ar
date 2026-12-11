@@ -5479,3 +5479,5 @@ charmander-ar-japanese-151-168 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of
 cherry-blossom-afro-pikachu-sm-promo-center-211 | ONEREAD-DONE | 2026-12-11 | replaced 1 sales of the last 12 months with 75 from Alt; pop 34 grades
 charizard-japanese-base-expansion-pack-1st-edition-71 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 70 from Alt; pop 28 grades
 charmeleon-stormfront-secret-rare-holo | ONEREAD-DONE | 2026-12-11 | replaced 104 sales of the last 12 months with 109 from Alt; pop 32 grades
+chikorita-japanese-hgss-campaign-promo-holo-5 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 7 from Alt; pop 10 grades
+clefable-japanese-base-expansion-pack-1st-edition-holo-125 | ONEREAD-DONE | 2026-12-11 | replaced 2 sales of the last 12 months with 77 from Alt; pop 23 grades

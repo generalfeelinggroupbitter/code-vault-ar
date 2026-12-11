@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 247949 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 248029 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19459,10 +19459,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6**: 1 sale, newest 2026-03-23 at $300
 
 ## 2001 Pokémon Japanese Base Expansion Pack (PSA: Expedition) Clefable #125 Holo 1st Edition
-`clefable-japanese-base-expansion-pack-1st-edition-holo-125` · checked 2026-12-04 · Fanatics Collect
+`clefable-japanese-base-expansion-pack-1st-edition-holo-125` · checked 2026-12-11 · Fanatics Collect, https://alt.xyz/itm/747deffa-0113-412c-b29b-8d4f439c4f42/sold
 
-- **PSA 9**: 1 sale, newest 2026-11-23 at $228
-- **CGC 8.5**: 1 sale, newest 2026-11-09 at $91
+- **PSA 10**: 16 sales, newest 2026-12-08 at $1,300
+- **PSA 9**: 15 sales, newest 2026-11-22 at $228
+- **PSA 8**: 14 sales, newest 2026-11-24 at $160
+- **PSA 7**: 7 sales, newest 2026-10-20 at $176
+- **PSA 6**: 1 sale, newest 2026-08-13 at $83
+- **CGC 10**: 7 sales, newest 2026-11-26 at $252
+- **CGC 9.5**: 1 sale, newest 2026-08-12 at $153
+- **CGC 9**: 3 sales, newest 2026-04-01 at $97
+- **CGC 8.5**: 6 sales, newest 2026-11-08 at $91
+- **CGC 7**: 1 sale, newest 2026-11-01 at $77
+- **BGS 9.5**: 1 sale, newest 2026-06-04 at $378
+- **CGC 6.5**: 2 sales, newest 2026-11-01 at $58
+- **CGC 7.5**: 1 sale, newest 2026-05-10 at $74
+- **CGC Authentic**: 1 sale, newest 2026-07-08 at $58
+- **PSA 8.5**: 1 sale, newest 2026-10-21 at $248
 
 ## 2001 Pokémon Japanese Base Expansion Pack (PSA: Expedition) Cloyster #110 Holo 1st Edition
 `cloyster-japanese-base-expansion-pack-1st-edition-holo-110` · checked 2026-12-04 · Fanatics Collect
@@ -47306,10 +47319,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8.5**: 1 sale, newest 2026-02-14 at $16
 
 ## 2009 Pokémon Japanese HeartGold & SoulSilver Release Campaign Promo Chikorita #5/L-P Holo
-`chikorita-japanese-hgss-campaign-promo-holo-5` · checked 2026-12-05 · -
+`chikorita-japanese-hgss-campaign-promo-holo-5` · checked 2026-12-11 · https://alt.xyz/itm/cb7c1739-7879-45a6-86b7-ae1bbcc54425/sold
 
-- **PSA 10**: 1 sale, newest 2026-04-02 at $194
-- **PSA 9**: 1 sale, newest 2026-10-11 at $175
+- **CGC 10**: 3 sales, newest 2026-07-12 at $228
+- **CGC 9**: 1 sale, newest 2026-01-04 at $35
+- **CGC Pristine 10**: 3 sales, newest 2026-09-26 at $334
 
 ## 2009 Pokémon Japanese HeartGold & SoulSilver Release Campaign Promo Cyndaquil #6/L-P Holo
 `cyndaquil-japanese-hgss-campaign-promo-holo-6` · checked 2026-12-08 · -
