@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 253778 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 253808 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -31274,10 +31274,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 1 sale, newest 2026-10-11 at $350
 
 ## 2003 Pokémon EX Dragon Mareep #64 Reverse Holo
-`mareep-ex-dragon-reverse-holo-64` · checked 2026-12-05 · eBay, Fanatics
+`mareep-ex-dragon-reverse-holo-64` · checked 2026-12-11 · eBay, Fanatics, https://alt.xyz/itm/b718309e-58c4-4a84-8367-5cc7f7290716/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-02 at $5,000
-- **PSA 8**: 1 sale, newest 2026-10-19 at $96
+- **PSA 10**: 7 sales, newest 2026-12-02 at $5,000
+- **PSA 9**: 2 sales, newest 2026-05-03 at $80
+- **PSA 8**: 4 sales, newest 2026-10-18 at $96
+- **PSA 7**: 3 sales, newest 2026-10-18 at $46
+- **PSA 6**: 5 sales, newest 2026-04-30 at $18
+- **CGC 10**: 4 sales, newest 2026-10-11 at $299
+- **CGC 9**: 7 sales, newest 2026-12-06 at $62
+- **CGC 8.5**: 1 sale, newest 2026-03-15 at $11
+- **CGC 8**: 1 sale, newest 2026-04-20 at $40
+- **CGC 7**: 1 sale, newest 2026-09-20 at $33
+- **CGC 7.5**: 1 sale, newest 2026-05-10 at $18
 
 ## 2003 Pokémon EX Dragon Muk ex #96 Holo
 `muk-ex-ex-dragon-holo-96` · checked 2026-12-10 · https://alt.xyz/itm/e121e357-a5f5-47df-908a-8457fc27794f/sold
