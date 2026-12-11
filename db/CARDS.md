@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 235073 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 235239 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -16491,14 +16491,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2026-03-01 at $810
 
 ## 2000 Pokémon Japanese Neo 2 (Crossing the Ruins) Unown A #201 Holo
-`unown-a-japanese-neo-discovery-holo-201` · checked 2026-12-05 · -
+`unown-a-japanese-neo-discovery-holo-201` · checked 2026-12-11 · https://alt.xyz/itm/759958c3-19c8-4912-90a8-4dc9c0cf8f76/sold
 
-- **PSA 10**: 7 sales, newest 2026-07-30 at $271
-- **PSA 9**: 3 sales, newest 2026-11-15 at $41
-- **CGC 10**: 3 sales, newest 2026-09-15 at $400
-- **CGC 9.5**: 1 sale, newest 2026-11-18 at $100
-- **CGC 9**: 1 sale, newest 2026-10-30 at $60
-- **CGC 8.5**: 2 sales, newest 2026-11-24 at $53
+- **PSA 10**: 22 sales, newest 2026-12-06 at $325
+- **PSA 9**: 17 sales, newest 2026-11-24 at $75
+- **PSA 8**: 3 sales, newest 2026-10-13 at $69
+- **PSA 7**: 3 sales, newest 2026-07-05 at $7
+- **PSA 6**: 1 sale, newest 2026-04-30 at $17
+- **PSA 5**: 2 sales, newest 2026-04-07 at $14
+- **PSA 4**: 1 sale, newest 2026-12-07 at $35
+- **CGC 10**: 1 sale, newest 2025-06-02 at $52
 
 ## 2000 Pokémon Japanese Neo 2 (Crossing the Ruins) Ursaring #217 Holo
 `ursaring-japanese-neo-discovery-holo-217` · checked 2026-12-05 · -
@@ -47842,10 +47844,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG**: 1 sale, newest 2026-05-21 at $492
 
 ## 2021 Pokémon Japanese Eevee Heroes Umbreon VMAX #048/069 RRR
-`umbreon-vmax-japanese-eevee-heroes-holo-048` · checked 2026-12-07 · -
+`umbreon-vmax-japanese-eevee-heroes-holo-048` · checked 2026-12-11 · https://alt.xyz/itm/be651fdd-a1de-45fe-b965-903dca3aec1f/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-03 at $104
-- **CGC 10 Pristine**: 1 sale, newest 2026-10-17 at $60
+- **PSA 10**: 15 sales, newest 2026-12-09 at $38
+- **PSA 9**: 15 sales, newest 2026-12-07 at $50
+- **PSA 8**: 4 sales, newest 2026-12-06 at $14
+- **PSA 7**: 5 sales, newest 2026-10-15 at $11
+- **PSA 5**: 1 sale, newest 2026-01-26 at $10
+- **CGC 10**: 14 sales, newest 2026-12-07 at $15
+- **CGC 9.5**: 14 sales, newest 2026-10-11 at $16
+- **CGC 9**: 15 sales, newest 2026-11-29 at $12
+- **CGC 8.5**: 16 sales, newest 2026-11-22 at $25
+- **CGC 8**: 4 sales, newest 2026-09-25 at $15
+- **BGS 10**: 2 sales, newest 2026-04-17 at $106
+- **BGS 9.5**: 2 sales, newest 2026-06-03 at $25
+- **BGS Black Label 10**: 3 sales, newest 2026-09-28 at $760
+- **CGC 6.5**: 1 sale, newest 2026-04-19 at $10
+- **CGC 7.5**: 2 sales, newest 2026-09-09 at $21
+- **CGC Authentic**: 12 sales, newest 2026-11-03 at $34
+- **CGC Pristine 10**: 15 sales, newest 2026-12-06 at $21
+- **SGC 10**: 2 sales, newest 2026-08-30 at $14
 
 ## 2021 Pokémon Japanese Eevee Heroes Umbreon VMAX #095/069 Alt Art
 `umbreon-vmax-japanese-eevee-heroes-alt-art-095` · checked 2026-12-07 · -
