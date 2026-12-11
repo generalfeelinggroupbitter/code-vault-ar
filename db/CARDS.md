@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 241740 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 241903 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -51175,9 +51175,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-03-13 at $134
 
 ## 2024 Pokémon Stellar Crown Briar #171 Special Illustration Rare
-`briar-stellar-crown-special-illustration-rare-171` · checked 2026-12-07 · -
+`briar-stellar-crown-special-illustration-rare-171` · checked 2026-12-11 · https://alt.xyz/itm/a464a392-e9c4-4305-ab9d-9623073a47ee/sold
 
-- **PSA 10**: 1 sale, newest 2025-05-24 at $51
+- **PSA 10**: 15 sales, newest 2026-11-22 at $48
+- **PSA 9**: 13 sales, newest 2026-12-09 at $20
+- **PSA 8**: 9 sales, newest 2026-10-01 at $16
+- **CGC 10**: 12 sales, newest 2026-08-30 at $22
+- **CGC 9.5**: 2 sales, newest 2026-11-05 at $12
+- **CGC 9**: 2 sales, newest 2026-08-16 at $14
+- **CGC 8.5**: 1 sale, newest 2025-12-28 at $11
+- **BGS 8.5**: 1 sale, newest 2026-08-23 at $12
 
 ## 2024 Pokémon Stellar Crown Dachsbun ex #169 Special Illustration Rare
 `dachsbun-ex-stellar-crown-special-illustration-rare-169` · checked 2026-12-07 · -
@@ -51211,9 +51218,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 8 sales, newest 2026-07-01 at $75
 
 ## 2024 Pokémon Surging Sparks Alolan Exeggutor ex #242 Special Illustration Rare
-`alolan-exeggutor-ex-surging-sparks-special-illustration-rare-242` · checked 2026-12-07 · -
+`alolan-exeggutor-ex-surging-sparks-special-illustration-rare-242` · checked 2026-12-11 · https://alt.xyz/itm/c34a41e0-985f-42b6-b9db-fc2b8cdf241d/sold
 
-- **PSA 10**: 2 sales, newest 2025-01-25 at $200
+- **PSA 10**: 15 sales, newest 2026-12-09 at $95
+- **PSA 9**: 16 sales, newest 2026-12-05 at $40
+- **PSA 8**: 15 sales, newest 2026-11-19 at $35
+- **PSA 7**: 3 sales, newest 2026-07-01 at $21
+- **PSA 4**: 1 sale, newest 2026-10-11 at $15
+- **PSA 3**: 1 sale, newest 2026-05-28 at $45
+- **CGC 10**: 15 sales, newest 2026-12-07 at $45
+- **CGC 9.5**: 7 sales, newest 2026-11-12 at $28
+- **CGC 9**: 12 sales, newest 2026-11-30 at $30
+- **CGC 8.5**: 3 sales, newest 2026-08-09 at $25
+- **BGS 9.5**: 2 sales, newest 2026-01-14 at $55
+- **BGS 9**: 1 sale, newest 2026-02-16 at $21
+- **BGS 8.5**: 2 sales, newest 2026-06-14 at $28
+- **CGC Pristine 10**: 16 sales, newest 2026-11-19 at $103
+- **SGC 10**: 1 sale, newest 2026-08-03 at $125
+- **SGC 9.5**: 1 sale, newest 2026-07-26 at $10
 
 ## 2024 Pokémon Surging Sparks Hydreigon ex #240 Special Illustration Rare
 `hydreigon-ex-surging-sparks-special-illustration-rare-240` · checked 2026-12-07 · -
