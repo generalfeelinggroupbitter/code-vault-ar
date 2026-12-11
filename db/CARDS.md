@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 233824 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 234117 verified sales. Updated 2026-12-11. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -47105,15 +47105,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 1 sale, newest 2026-05-14 at $26
 
 ## 2019 Pokémon Hidden Fates Umbreon GX #SV69/SV94 Shiny Vault Holo
-`umbreon-gx-hidden-fates-shiny-vault-sv69` · checked 2026-12-06 · eBay (3-year), Fanatics sales history
+`umbreon-gx-hidden-fates-shiny-vault-sv69` · checked 2026-12-11 · eBay (3-year), Fanatics sales history, https://alt.xyz/itm/5be762dd-1082-40ae-a702-4cba34df2948/sold
 
-- **PSA 10**: 13 sales, newest 2026-11-28 at $600
-- **PSA 9**: 1 sale, newest 2025-07-15 at $180
-- **PSA 8**: 1 sale, newest 2026-09-03 at $250
-- **CGC 10**: 2 sales, newest 2026-11-02 at $222
-- **CGC 9**: 3 sales, newest 2026-11-23 at $210
-- **CGC 8**: 1 sale, newest 2026-11-05 at $220
-- **CGC Pristine 10**: 3 sales, newest 2026-12-02 at $599
+- **PSA 10**: 23 sales, newest 2026-12-09 at $511
+- **PSA 9**: 17 sales, newest 2026-12-09 at $259
+- **PSA 8**: 16 sales, newest 2026-11-22 at $215
+- **PSA 7**: 1 sale, newest 2026-09-04 at $135
+- **PSA 1**: 2 sales, newest 2026-09-06 at $163
+- **CGC 10**: 14 sales, newest 2026-12-09 at $265
+- **CGC 9.5**: 6 sales, newest 2026-07-07 at $305
+- **CGC 9**: 16 sales, newest 2026-11-22 at $210
+- **CGC 8.5**: 1 sale, newest 2026-06-28 at $210
+- **CGC 8**: 1 sale, newest 2026-11-04 at $220
+- **BGS 10**: 14 sales, newest 2026-11-08 at $2,533
+- **BGS 9.5**: 15 sales, newest 2026-12-10 at $307
+- **BGS 9**: 5 sales, newest 2026-09-26 at $225
+- **BGS 8.5**: 1 sale, newest 2026-07-09 at $255
+- **BGS Black Label 10**: 5 sales, newest 2026-10-05 at $15,000
+- **CGC 3.5**: 1 sale, newest 2026-11-15 at $55
+- **CGC Pristine 10**: 15 sales, newest 2026-12-01 at $599
+- **SGC 10**: 1 sale, newest 2026-01-11 at $550
+- **SGC 9.5**: 1 sale, newest 2026-01-21 at $200
+- **TAG**: 1 sale, newest 2026-05-21 at $750
 
 ## 2019 Pokémon Hidden Fates Zygarde GX #SV65/SV94 Shiny Vault Holo
 `zygarde-gx-hidden-fates-shiny-vault-sv65` · checked 2026-12-06 · eBay (3-year), Fanatics sales history
@@ -49821,10 +49834,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 10**: 1 sale, newest 2025-05-16 at $153
 
 ## 2024 Pokémon Japanese Terastal Festival ex Umbreon ex #217 SAR
-`umbreon-ex-sar-japanese-terastal-festival-217` · checked 2026-12-07 · -
+`umbreon-ex-sar-japanese-terastal-festival-217` · checked 2026-12-11 · https://alt.xyz/itm/f6d9bda4-4ab4-48d5-b419-ee0a9ec061d0/sold
 
-- **PSA 10**: 17 sales, newest 2026-12-05 at $429
-- **BGS 9.5**: 1 sale, newest 2025-04-25 at $366
+- **PSA 10**: 18 sales, newest 2026-12-10 at $430
+- **PSA 9**: 15 sales, newest 2026-12-09 at $230
+- **PSA 8**: 15 sales, newest 2026-11-29 at $215
+- **PSA 7**: 4 sales, newest 2026-10-08 at $282
+- **PSA 6**: 3 sales, newest 2026-10-03 at $255
+- **PSA 4**: 3 sales, newest 2026-11-04 at $218
+- **CGC 10**: 16 sales, newest 2026-12-04 at $335
+- **CGC 9.5**: 8 sales, newest 2026-11-05 at $228
+- **CGC 9**: 16 sales, newest 2026-11-02 at $188
+- **CGC 8.5**: 3 sales, newest 2026-10-25 at $285
+- **BGS 10**: 11 sales, newest 2026-11-22 at $760
+- **BGS 9.5**: 16 sales, newest 2026-12-07 at $240
+- **BGS 9**: 16 sales, newest 2026-10-30 at $210
+- **BGS Authentic**: 1 sale, newest 2026-02-15 at $441
+- **BGS Black Label 10**: 13 sales, newest 2026-12-09 at $7,200
+- **CGC 6**: 1 sale, newest 2026-03-08 at $234
+- **CGC Authentic**: 3 sales, newest 2026-09-06 at $264
+- **CGC Pristine 10**: 16 sales, newest 2026-12-07 at $420
+- **SGC 9**: 1 sale, newest 2026-03-30 at $310
 
 ## 2024 Pokémon Japanese Terastal Festival ex Vaporeon ex #205 SAR
 `vaporeon-ex-sar-japanese-terastal-festival-205` · checked 2026-12-07 · -
