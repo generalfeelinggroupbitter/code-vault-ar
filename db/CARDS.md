@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 264139 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 264213 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -7104,12 +7104,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2026-01-04 at $150
 
 ## 1998 Pokémon Japanese Vending Series 1 Clefairy #035
-`clefairy-japanese-vending-series-1-35` · checked 2026-12-04 · Fanatics Collect, Goldin, eBay, eBay (3-year)
+`clefairy-japanese-vending-series-1-35` · checked 2026-12-12 · Fanatics Collect, Goldin, eBay, eBay (3-year), https://alt.xyz/itm/fccc750e-3430-4eaa-832f-aba8e8750a87/sold
 
-- **PSA 10**: 10 sales, newest 2026-11-08 at $1,675
-- **PSA 9**: 6 sales, newest 2026-11-11 at $500
+- **PSA 10**: 15 sales, newest 2026-12-04 at $1,320
+- **PSA 9**: 16 sales, newest 2026-11-29 at $199
+- **PSA 8**: 5 sales, newest 2026-07-24 at $50
+- **PSA 7**: 1 sale, newest 2026-05-08 at $33
+- **PSA 5**: 2 sales, newest 2026-07-12 at $20
 - **PSA 2**: 1 sale, newest 2023-09-08 at $6
-- **CGC 10**: 2 sales, newest 2026-09-05 at $750
+- **CGC 10**: 7 sales, newest 2026-11-17 at $339
+- **CGC 9.5**: 2 sales, newest 2026-11-02 at $92
+- **CGC 9**: 2 sales, newest 2026-08-05 at $93
+- **CGC 8.5**: 2 sales, newest 2026-12-06 at $61
+- **CGC 7.5**: 1 sale, newest 2026-07-05 at $29
 
 ## 1998 Pokémon Japanese Vending Series 1 Eevee #133
 `eevee-japanese-vending-series-1-133` · checked 2026-12-10 · Fanatics, Goldin, eBay, eBay (3-year), https://alt.xyz/itm/e63165f1-615b-4a99-9508-ac8a4ef61d4e/sold
@@ -32482,9 +32489,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 2 sales, newest 2026-08-21 at $245
 
 ## 2004 Pokémon EX FireRed & LeafGreen Cloyster #20 Reverse Holo
-`cloyster-ex-firered-leafgreen-reverse-holo-20` · checked 2026-12-08 · eBay, Alt, Goldin, Heritage, Fanatics
+`cloyster-ex-firered-leafgreen-reverse-holo-20` · checked 2026-12-12 · eBay, Alt, Goldin, Heritage, Fanatics, https://alt.xyz/itm/415b11f9-7526-43a0-9d0a-1cc5dd9a5297/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-08 at $3,785
+- **PSA 10**: 4 sales, newest 2026-11-08 at $3,785
+- **PSA 9**: 12 sales, newest 2026-12-10 at $344
+- **PSA 8**: 9 sales, newest 2026-11-01 at $164
+- **PSA 6**: 1 sale, newest 2026-04-08 at $18
+- **PSA 1**: 1 sale, newest 2026-05-26 at $45
+- **CGC 10**: 3 sales, newest 2026-10-27 at $305
+- **CGC 9.5**: 1 sale, newest 2026-10-04 at $230
+- **CGC 9**: 3 sales, newest 2026-10-13 at $190
+- **CGC 8**: 2 sales, newest 2026-11-30 at $200
+- **CGC 3.5**: 1 sale, newest 2026-08-30 at $18
+- **CGC 5.5**: 1 sale, newest 2026-07-12 at $16
+- **CGC 7.5**: 1 sale, newest 2026-11-29 at $25
+- **CGC Authentic**: 2 sales, newest 2026-03-01 at $13
 
 ## 2004 Pokémon EX FireRed & LeafGreen Dewgong #3 Holo
 `dewgong-ex-firered-leafgreen-holo-3` · checked 2026-12-08 · eBay, Alt, Goldin, Heritage, Fanatics
