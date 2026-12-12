@@ -1,4 +1,4 @@
-TITLE = "Referrals: a share link remembers who invited you, and the plans page shows your own invite code and link (one free month of the same plan)"
+TITLE = "Referrals: a share link remembers who invited you, and the plans page shows your own invite code and link (a free month of your own plan)"
 # Owner, 12 Dec 2026 14:00-14:03: "everyone will get their own personalized referral code ... recognize that it is them
 # ... when the friends sign up for unlimited or pro plan, they get the equivalent of that tier one month free" (given when the
 # friend's first paid month starts, after the trial).

@@ -2229,7 +2229,7 @@ function renderPlans(main) {
 function inviteBox() {
   const me = myProfile() || {}, box = el("div", "invite");
   box.append(el("small", "", "Invite friends"), el("b", "", "Get a month free"),
-    el("p", "", "Share your link. When a friend joins and starts paying for Plus or Unlimited, you get one month of the same plan free."));
+    el("p", "", "Share your link. When a friend joins and subscribes, you get a free month of your own plan."));
   if (!me.code) { box.append(el("p", "hint", "Pick a Code Name first: it's your invite code.")); return box; }
   const link = window.CVStore ? CVStore.inviteLink(me.code) : "";
   const code = el("div", "invcode"); code.append(el("span", "", "Your code"), el("b", "", me.code)); box.append(code);

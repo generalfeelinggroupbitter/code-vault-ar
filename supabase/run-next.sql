@@ -547,7 +547,7 @@ alter table public.people alter column dm set default 'everyone';
 
 -- ===== 18. (12 Dec 2026) iPhone subscriptions and referrals =====
 -- Owner, 12 Dec 14:00: everyone gets a personal referral code (their Code Name). When a friend who joined with it
--- starts their first PAID month (after the free trial), the referrer gets one month free of the same tier,
+-- starts their first PAID month (after the free trial), the referrer gets one month free of their OWN plan (owner 14:09),
 -- as a one-time Apple offer code (the owner makes these in App Store Connect and pastes them in below).
 -- Purchases are written only by the store worker (worker/store.js) after it asks Apple itself.
 
@@ -607,12 +607,15 @@ revoke all on function public.store_sub_upsert(json) from public, anon, authenti
 
 -- the reward: once per friend, only for a real (not sandbox) first paid month, never to yourself
 create or replace function public.give_referral_reward() returns trigger language plpgsql security definer set search_path = public as $$
-declare ref_uid uuid; c text;
+declare ref_uid uuid; c text; want text;
 begin
   if new.first_paid_at is null or new.sandbox or (tg_op = 'UPDATE' and old.first_paid_at is not null) then return new; end if;
   select p.user_id into ref_uid from referrals r join people p on lower(p.code) = lower(r.referrer_code) where r.friend_id = new.user_id;
   if ref_uid is null or ref_uid = new.user_id or exists (select 1 from offer_codes where for_friend = new.user_id) then return new; end if;
-  select code into c from offer_codes where tier = new.tier and given_to is null limit 1 for update skip locked;
+  -- owner, 12 Dec 14:09 (the generous rule): a free month of the INVITER'S OWN plan; an inviter on Free gets a month of what the friend bought
+  select tier into want from store_subs where user_id = ref_uid and expires_at > now();
+  want := coalesce(want, new.tier);
+  select code into c from offer_codes where tier = want and given_to is null limit 1 for update skip locked;
   if c is null then return new; end if;   -- out of codes: nothing is given; keep the pool topped up (see the bottom of this section)
   update offer_codes set given_to = ref_uid, for_friend = new.user_id, given_at = now() where code = c;
   return new;
