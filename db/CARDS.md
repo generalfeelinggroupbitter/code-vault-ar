@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 285749 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 285974 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -43467,17 +43467,48 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 3 sales, newest 2026-11-08 at $2,747
 
 ## 2006 Pokémon EX Holon Phantoms Mewtwo #103 Gold Star
-`mewtwo-ex-holon-phantoms-gold-star-103` · checked 2026-12-07 · Fanatics, eBay
+`mewtwo-ex-holon-phantoms-gold-star-103` · checked 2026-12-12 · Fanatics, eBay, https://alt.xyz/itm/bdb9eacd-7899-4d18-bcbc-f79673728262/sold
 
-- **PSA 10**: 6 sales, newest 2026-09-19 at $262,500
-- **PSA 9**: 3 sales, newest 2026-06-27 at $15,000
-- **PSA 8**: 18 sales, newest 2026-11-08 at $15,100
-- **PSA 7**: 3 sales, newest 2026-11-30 at $7,200
-- **PSA 6**: 1 sale, newest 2026-11-30 at $6,900
-- **PSA 5**: 1 sale, newest 2024-06-19 at $400
-- **CGC 10**: 2 sales, newest 2026-11-23 at $30,600
-- **CGC 8.5**: 1 sale, newest 2022-06-11 at $870
-- **PSA 4.5**: 1 sale, newest 2026-11-30 at $3,360
+- **PSA 10**: 19 sales, newest 2026-11-29 at $152,500
+- **PSA 9**: 17 sales, newest 2026-11-15 at $17,400
+- **PSA 8**: 25 sales, newest 2026-12-03 at $13,800
+- **PSA 7**: 13 sales, newest 2026-11-30 at $7,600
+- **PSA 6**: 16 sales, newest 2026-11-29 at $6,900
+- **PSA 5**: 13 sales, newest 2026-11-26 at $4,928
+- **PSA 4**: 16 sales, newest 2026-12-06 at $3,000
+- **PSA 3**: 15 sales, newest 2026-11-22 at $2,408
+- **PSA 2**: 11 sales, newest 2026-11-29 at $1,875
+- **PSA 1**: 14 sales, newest 2026-12-09 at $2,025
+- **CGC 10**: 9 sales, newest 2026-11-22 at $30,600
+- **CGC 8.5**: 5 sales, newest 2026-08-09 at $5,185
+- **CGC 8**: 2 sales, newest 2026-09-13 at $7,200
+- **CGC 7**: 1 sale, newest 2026-04-27 at $3,289
+- **BGS 9.5**: 3 sales, newest 2026-06-28 at $18,200
+- **BGS 9**: 11 sales, newest 2026-12-06 at $9,125
+- **BGS 8.5**: 16 sales, newest 2026-12-03 at $7,200
+- **BGS 8**: 8 sales, newest 2026-12-10 at $6,600
+- **BGS 6**: 2 sales, newest 2026-11-12 at $4,535
+- **BGS 6.5**: 1 sale, newest 2026-10-06 at $8,000
+- **BGS 7**: 2 sales, newest 2026-12-06 at $4,560
+- **BGS 7.5**: 8 sales, newest 2026-11-26 at $5,150
+- **BGS Authentic**: 1 sale, newest 2026-03-23 at $5,863
+- **CGC 1**: 1 sale, newest 2026-11-15 at $1,290
+- **CGC 1.5**: 1 sale, newest 2026-06-14 at $1,650
+- **CGC 2.5**: 1 sale, newest 2026-03-18 at $1,448
+- **CGC 3**: 2 sales, newest 2026-11-15 at $2,151
+- **CGC 3.5**: 3 sales, newest 2026-09-17 at $1,800
+- **CGC 4**: 7 sales, newest 2026-11-16 at $3,250
+- **CGC 4.5**: 1 sale, newest 2026-07-19 at $2,300
+- **CGC 5**: 1 sale, newest 2026-10-12 at $6,999
+- **CGC 5.5**: 3 sales, newest 2026-12-10 at $3,046
+- **CGC 6.5**: 3 sales, newest 2026-11-28 at $3,791
+- **CGC Authentic**: 3 sales, newest 2026-02-15 at $810
+- **CGC Pristine 10**: 1 sale, newest 2026-11-19 at $99,000
+- **PSA 1.5**: 2 sales, newest 2026-07-08 at $2,400
+- **PSA 4.5**: 1 sale, newest 2026-11-29 at $3,360
+- **PSA 8.5**: 1 sale, newest 2026-10-02 at $22,441
+- **PSA Authentic**: 1 sale, newest 2026-10-14 at $5,300
+- **TAG 3.5**: 1 sale, newest 2026-10-15 at $4,823
 
 ## 2006 Pokémon EX Holon Phantoms Mightyena ex #101 Holo
 `mightyena-ex-ex-holon-phantoms-holo-101` · checked 2026-12-10 · Fanatics, eBay, https://alt.xyz/itm/108bd9f8-7dd9-40f8-94ed-9a3629c5b881/sold

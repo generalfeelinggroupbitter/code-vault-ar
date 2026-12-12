@@ -6542,3 +6542,4 @@ mew-vmax-japanese-fusion-arts-hyper-118 | ONEREAD-DONE | 2026-12-12 | replaced 1
 mew-vmax-japanese-fusion-arts-hyper-rare-119 | ONEREAD-DONE | 2026-12-12 | replaced 20 sales of the last 12 months with 24 from Alt; pop 20 grades
 mew-wizards-black-star-promo-9-holo | ONEREAD-DONE | 2026-12-12 | replaced 52 sales of the last 12 months with 297 from Alt; pop 51 grades
 mewtwo-bandai-carddass-vending-1996-prism-150 | ONEREAD-DONE | 2026-12-12 | replaced 3 sales of the last 12 months with 119 from Alt; pop 37 grades
+mewtwo-ex-holon-phantoms-gold-star-103 | ONEREAD-DONE | 2026-12-12 | replaced 20 sales of the last 12 months with 245 from Alt; pop 51 grades
