@@ -1222,12 +1222,16 @@
  "why": "set",
  "story": [
   [
-   "Game Boy",
-   "The Pokédex says Kabutops has a sleek shape for swimming and slashes prey with its scythes, draining their body fluids. It is a speedy ocean predator."
+   "Artwork",
+   "Ken Sugimori drew this Kabutops against a backdrop lifted from a stock image CD, Datacraft's Sozaijiten Vol.7. Prehistoric predator, clip-art scenery."
   ],
   [
-   "Japan",
-   "The Japanese Fossil set came out in 1997. Its card number #141 follows the Pokédex, rather than the English set's own order."
+   "Release",
+   "The Japanese set offered Kabutops only as a holo. English Fossil split it into holo 9/62 and non-holo 24/62, and the non-holo version resurfaced in Legendary Collection."
+  ],
+  [
+   "Quirk",
+   "Kabuto is printed at level 30 on its card, yet this evolution needs level 40 in the games. Meanwhile Absorb lets Kabutops heal off half the damage it deals."
   ]
  ],
  "pop": [
