@@ -6659,3 +6659,5 @@ shiftry-diamond-pearl-holo-14 | ONEREAD-DONE | 2026-12-12 | replaced 27 sales of
 shining-mew-corocoro-comics-promo-151 | ONEREAD-DONE | 2026-12-12 | replaced 0 sales of the last 12 months with 348 from Alt; pop 54 grades
 sinistcha-ex-japanese-crimson-haze-9 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 11 from Alt; pop 14 grades
 skuntank-japanese-diamond-pearl-space-time-creation-holo | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 4 from Alt; pop 5 grades
+slowking-undaunted-85-holo | ONEREAD-DONE | 2026-12-12 | replaced 14 sales of the last 12 months with 129 from Alt; pop 30 grades
+snom-temporal-forces-illustration-rare-168 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 64 from Alt; pop 21 grades

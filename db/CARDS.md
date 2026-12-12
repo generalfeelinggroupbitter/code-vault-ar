@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 291951 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 292129 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -51836,13 +51836,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 8**: 3 sales, newest 2026-09-26 at $247
 
 ## 2010 Pokémon HeartGold & SoulSilver Undaunted #85 Slowking Holo
-`slowking-undaunted-85-holo` · checked 2026-12-07 · -
+`slowking-undaunted-85-holo` · checked 2026-12-12 · https://alt.xyz/itm/214f083f-b1df-4627-933b-1b76d5ffb26f/sold
 
-- **PSA 9**: 7 sales, newest 2026-11-25 at $1,600
-- **PSA 8**: 3 sales, newest 2026-11-23 at $422
-- **CGC 9**: 1 sale, newest 2026-11-29 at $396
-- **CGC 8.5**: 2 sales, newest 2026-11-16 at $225
-- **CGC 8**: 1 sale, newest 2026-11-16 at $285
+- **PSA 10**: 11 sales, newest 2026-10-18 at $15,600
+- **PSA 9**: 16 sales, newest 2026-12-11 at $894
+- **PSA 8**: 16 sales, newest 2026-11-23 at $422
+- **PSA 7**: 16 sales, newest 2026-12-02 at $327
+- **PSA 6**: 10 sales, newest 2026-11-22 at $209
+- **PSA 5**: 7 sales, newest 2026-11-25 at $150
+- **PSA 4**: 2 sales, newest 2026-10-07 at $150
+- **PSA 2**: 1 sale, newest 2026-09-13 at $72
+- **PSA 1**: 7 sales, newest 2026-11-21 at $242
+- **CGC 9**: 10 sales, newest 2026-11-29 at $396
+- **CGC 8.5**: 13 sales, newest 2026-11-16 at $225
+- **CGC 8**: 4 sales, newest 2026-11-16 at $285
+- **CGC 7**: 1 sale, newest 2026-08-16 at $103
+- **BGS 8.5**: 2 sales, newest 2026-04-29 at $200
+- **CGC 6**: 1 sale, newest 2026-11-15 at $94
+- **CGC 7.5**: 5 sales, newest 2026-08-30 at $163
+- **CGC Authentic**: 1 sale, newest 2026-09-27 at $156
+- **PSA Authentic**: 4 sales, newest 2026-05-19 at $500
+- **SGC 9**: 2 sales, newest 2026-10-16 at $350
 
 ## 2010 Pokémon Heartgold & Soulsilver Undaunted German #10 Umbreon Holo
 `umbreon-undaunted-german-holo-10` · checked 2026-12-12 · https://alt.xyz/itm/ab3301d8-d424-4082-8176-ee621317ad5b/sold
@@ -58644,9 +58658,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2026-12-04 at $50
 
 ## 2024 Pokémon Temporal Forces Snom #168 Illustration Rare
-`snom-temporal-forces-illustration-rare-168` · checked 2026-12-07 · -
+`snom-temporal-forces-illustration-rare-168` · checked 2026-12-12 · https://alt.xyz/itm/cc67f409-261e-403a-8ca1-0a950ab8f2af/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-03 at $249
+- **PSA 10**: 16 sales, newest 2026-12-06 at $150
+- **PSA 9**: 15 sales, newest 2026-12-02 at $49
+- **PSA 8**: 9 sales, newest 2026-12-02 at $20
+- **CGC 10**: 12 sales, newest 2026-09-27 at $19
+- **CGC 9.5**: 1 sale, newest 2026-12-05 at $35
+- **CGC 9**: 4 sales, newest 2026-10-27 at $24
+- **CGC 8.5**: 1 sale, newest 2026-06-16 at $25
+- **CGC 7**: 1 sale, newest 2026-05-31 at $10
+- **BGS 9**: 2 sales, newest 2026-08-05 at $15
+- **CGC Pristine 10**: 2 sales, newest 2026-11-15 at $76
+- **SGC 10**: 1 sale, newest 2026-11-24 at $75
 
 ## 2024 Pokémon Temporal Forces Torterra ex #185 Full Art
 `torterra-ex-temporal-forces-full-art-185` · checked 2026-12-07 · -
