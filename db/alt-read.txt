@@ -6405,3 +6405,5 @@ entei-suicune-legend-heartgold-soulsilver-unleashed-95-bottom-half-holo | MACHIN
 feraligatr-japanese-heartgold-collection-1st-edition-reverse-holo-25 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
 gallade-pop-series-7-holo-2 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 3 from Alt; pop 11 grades
 galvantula-ex-stellar-crown-special-illustration-rare-168 | ONEREAD-DONE | 2026-12-12 | replaced 0 sales of the last 12 months with 68 from Alt; pop 21 grades
+garchomp-c-lv-x-platinum-supreme-victors-145-holo | ONEREAD-DONE | 2026-12-12 | replaced 144 sales of the last 12 months with 120 from Alt; pop 37 grades
+garchomp-mysterious-treasures-reverse-holo-9 | ONEREAD-DONE | 2026-12-12 | replaced 2 sales of the last 12 months with 6 from Alt; pop 18 grades
