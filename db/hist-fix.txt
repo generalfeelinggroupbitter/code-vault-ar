@@ -472,7 +472,7 @@ DONE	lance-s-charizard-japanese-vs-series-1st-edition-holo-97
 DONE	dodrio-japanese-vending-series-1-85
 DONE	haunter-fossil-1st-edition-holo-6
 DONE	dark-alakazam-team-rocket-unlimited-holo-1
-alakazam-japanese-topsun-blue-back-65	copied
+DONE	alakazam-japanese-topsun-blue-back-65
 DONE	crobat-ex-delta-species-reverse-holo-2
 DONE	dragonair-ex-delta-species-reverse-holo-42
 DONE	erika-s-vileplume-gym-heroes-1st-edition-holo-5
@@ -608,7 +608,7 @@ DONE	slakoth-ex-power-keepers-reverse-holo-63
 DONE	crobat-skyridge-reverse-holo-6
 DONE	crawdaunt-ex-dragon-holo-3
 DONE	sentret-aquapolis-reverse-holo-107
-hypno-japanese-topsun-blue-back-97	copied
+DONE	hypno-japanese-topsun-blue-back-97
 DONE	giovanni-s-machamp-gym-challenge-1st-edition-holo-6
 DONE	gengar-japanese-arceus-lightning-psychic-1st-edition-holo-6
 DONE	aerodactyl-fossil-unlimited-holo-1
@@ -687,7 +687,7 @@ DONE	larvitar-ex-unseen-forces-reverse-holo-61
 DONE	manectric-ex-crystal-guardians-holo-8
 DONE	weezing-ex-delta-species-reverse-holo-33
 DONE	altaria-ex-power-keepers-reverse-holo-2
-arcanine-japanese-topsun-green-back-59	copied
+DONE	arcanine-japanese-topsun-green-back-59
 DONE	ditto-japanese-fossil-132-holo
 DONE	feraligatr-japanese-base-expansion-pack-1st-edition-holo-112
 DONE	igglybuff-ex-crystal-guardians-reverse-holo-21
@@ -889,7 +889,7 @@ DONE	lairon-ex-crystal-guardians-reverse-holo-36
 DONE	giovanni-s-persian-japanese-challenge-from-the-darkness-53-holo
 DONE	blaziken-ex-holon-phantoms-reverse-holo-20
 DONE	bellossom-japanese-wind-from-the-sea-holo-20
-beedrill-japanese-topsun-green-back-15	copied
+DONE	beedrill-japanese-topsun-green-back-15
 DONE	erika-s-dragonair-japanese-leaders-stadium-148-holo
 DONE	furret-ex-legend-maker-reverse-holo-33
 DONE	jigglypuff-japanese-southern-islands-39
@@ -904,7 +904,7 @@ DONE	tauros-japanese-jungle-128
 DONE	dark-alakazam-japanese-rocket-65-holo
 DONE	tauros-expedition-reverse-holo-133
 DONE	lanturn-japanese-wind-from-the-sea-1st-edition-holo-45
-arbok-japanese-topsun-green-back-24	copied
+DONE	arbok-japanese-topsun-green-back-24
 DONE	wobbuffet-japanese-neo-discovery-holo-202
 DONE	magnemite-japanese-neo-discovery-holo-81
 DONE	golbat-japanese-vending-series-1-42
@@ -1103,7 +1103,7 @@ DONE	aerodactyl-vstar-japanese-lost-abyss-hyper-rare-118
 cresselia-japanese-skyscraping-perfection-full-art-087	names-source
 leafeon-lv-x-japanese-collection-pack-holo-2	names-source
 happiny-pop-series-8-holo-14	price
-abra-japanese-topsun-green-back-63	price
+DONE	abra-japanese-topsun-green-back-63
 DONE	glalie-ex-hidden-legends-reverse-holo-34
 DONE	poke-ball-ex-unseen-forces-reverse-holo-87
 DONE	mega-latias-ex-sar-japanese-mega-symphonia-88
