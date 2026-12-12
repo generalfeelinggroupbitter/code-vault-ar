@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 281703 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 281900 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -37314,18 +37314,40 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-11-30 at $96
 
 ## 2005 Pokémon EX Delta Species Kyogre Gold Star #112 Holo
-`kyogre-ex-delta-species-gold-star-112` · checked 2026-12-07 · Heritage, eBay
+`kyogre-ex-delta-species-gold-star-112` · checked 2026-12-12 · Heritage, eBay, https://alt.xyz/itm/777ed613-6238-426b-92ad-6d083e0b6e7d/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-09 at $78,000
-- **PSA 9**: 4 sales, newest 2026-11-15 at $17,000
-- **PSA 8**: 1 sale, newest 2026-11-16 at $5,520
-- **PSA 7**: 2 sales, newest 2026-06-08 at $2,225
-- **PSA 6**: 3 sales, newest 2026-11-30 at $2,760
-- **PSA 5**: 1 sale, newest 2026-11-30 at $1,830
-- **PSA 4**: 1 sale, newest 2026-11-30 at $1,830
-- **PSA 3**: 1 sale, newest 2026-11-30 at $1,470
-- **PSA 2**: 10 sales, newest 2026-10-28 at $1,800
-- **PSA 1**: 1 sale, newest 2026-11-16 at $1,410
+- **PSA 10**: 15 sales, newest 2026-11-29 at $79,300
+- **PSA 9**: 17 sales, newest 2026-12-10 at $9,800
+- **PSA 8**: 13 sales, newest 2026-12-08 at $6,800
+- **PSA 7**: 16 sales, newest 2026-12-06 at $5,100
+- **PSA 6**: 14 sales, newest 2026-12-09 at $3,500
+- **PSA 5**: 16 sales, newest 2026-12-09 at $2,125
+- **PSA 4**: 15 sales, newest 2026-12-02 at $1,575
+- **PSA 3**: 15 sales, newest 2026-12-02 at $1,650
+- **PSA 2**: 12 sales, newest 2026-11-23 at $2,100
+- **PSA 1**: 15 sales, newest 2026-12-10 at $1,327
+- **CGC 10**: 4 sales, newest 2026-12-08 at $11,000
+- **CGC 9.5**: 1 sale, newest 2025-12-14 at $3,800
+- **CGC 9**: 9 sales, newest 2026-09-05 at $4,055
+- **CGC 8.5**: 3 sales, newest 2026-10-25 at $4,920
+- **CGC 7**: 1 sale, newest 2026-09-11 at $2,750
+- **BGS 9.5**: 9 sales, newest 2026-11-04 at $12,600
+- **BGS 9**: 7 sales, newest 2026-11-19 at $6,100
+- **BGS 8.5**: 2 sales, newest 2026-08-11 at $4,450
+- **BGS 8**: 1 sale, newest 2026-10-25 at $3,720
+- **BGS 7.5**: 3 sales, newest 2026-09-13 at $2,520
+- **CGC 1.5**: 1 sale, newest 2026-11-14 at $1,475
+- **CGC 3.5**: 2 sales, newest 2026-03-05 at $949
+- **CGC 4**: 2 sales, newest 2026-10-14 at $2,850
+- **CGC 5**: 2 sales, newest 2026-05-24 at $1,111
+- **CGC 5.5**: 2 sales, newest 2026-12-02 at $2,050
+- **CGC 6**: 1 sale, newest 2026-05-30 at $1,850
+- **CGC 7.5**: 3 sales, newest 2026-09-04 at $2,700
+- **CGC Authentic**: 1 sale, newest 2026-01-20 at $2,500
+- **CGC Pristine 10**: 1 sale, newest 2026-09-27 at $78,000
+- **PSA 1.5**: 1 sale, newest 2026-04-09 at $1,525
+- **PSA 3.5**: 1 sale, newest 2026-06-28 at $1,500
+- **PSA 8.5**: 2 sales, newest 2026-07-26 at $4,750
 
 ## 2005 Pokémon EX Delta Species Larvitar #73 Reverse Holo
 `larvitar-ex-delta-species-reverse-holo-73` · checked 2026-12-10 · eBay, https://alt.xyz/itm/079e8c52-4318-4d82-984a-a29305bb0add/sold
@@ -40744,10 +40766,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 2**: 1 sale, newest 2025-12-10 at $525
 
 ## 2005 Pokémon Japanese Holon Research Tower Gold Star Kyogre #028 Holo Unlimited
-`kyogre-japanese-holon-research-tower-gold-star-028` · checked 2026-12-05 · -
+`kyogre-japanese-holon-research-tower-gold-star-028` · checked 2026-12-12 · https://alt.xyz/itm/5393faf6-51dd-4e3c-a29a-d6199f28d8f9/sold
 
-- **PSA 9**: 1 sale, newest 2025-08-03 at $1,769
-- **PSA 6**: 1 sale, newest 2026-11-09 at $1,770
+- **PSA 10**: 4 sales, newest 2026-10-29 at $38,927
+- **PSA 9**: 5 sales, newest 2026-11-25 at $5,700
+- **PSA 7**: 1 sale, newest 2026-05-03 at $1,560
+- **PSA 6**: 1 sale, newest 2026-11-08 at $1,770
+- **PSA 5**: 1 sale, newest 2026-11-09 at $2,125
+- **PSA 4**: 1 sale, newest 2026-06-13 at $1,800
+- **PSA 3**: 1 sale, newest 2026-09-13 at $1,225
+- **PSA 1**: 2 sales, newest 2026-08-16 at $1,055
+- **BGS 7.5**: 1 sale, newest 2026-09-25 at $2,845
 
 ## 2005 Pokémon Japanese Holon Research Tower Gold Star Metagross #075 Holo 1st Edition
 `metagross-japanese-holon-research-tower-gold-star-1st-edition-075` · checked 2026-12-05 · -

@@ -6481,3 +6481,5 @@ jumpluff-secret-wonders-holo-11 | ONEREAD-DONE | 2026-12-12 | replaced 26 sales 
 jumpluff-secret-wonders-reverse-holo-11 | ONEREAD-DONE | 2026-12-12 | replaced 4 sales of the last 12 months with 9 from Alt; pop 15 grades
 kingdra-ex-holo-japanese-night-wanderer-12 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 80 from Alt; pop 21 grades
 kirlia-pop-series-7-holo-8 | ONEREAD-DONE | 2026-12-12 | replaced 0 sales of the last 12 months with 11 from Alt; pop 17 grades
+kyogre-ex-delta-species-gold-star-112 | ONEREAD-DONE | 2026-12-12 | replaced 18 sales of the last 12 months with 200 from Alt; pop 52 grades
+kyogre-japanese-holon-research-tower-gold-star-028 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 16 from Alt; pop 18 grades
