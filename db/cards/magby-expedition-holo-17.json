@@ -680,20 +680,20 @@
  ],
  "story": [
   [
-   "Artist",
-   "Mitsuhiro Arita painted this Magby. The holo is 17/165, and the same art also turns up as a plain Rare at 52/165."
+   "Artwork",
+   "Mitsuhiro Arita painted this Magby, and the holo carries 17/165 in Expedition. Japan saw it first as 107/128, and the plain Japanese print of the same painting is 075/128."
   ],
   [
-   "Card",
-   "Its Energy Catch attack flips a coin to pull a basic Energy back from the discard pile, and as a Baby it makes the opponent flip before attacking."
+   "Variant",
+   "Expedition's plain Rare Magby at 52/165 shares this exact art. That leaves the holo at 17 as the sparkly one, a 30 HP toddler looking far grander than its stats."
   ],
   [
    "e-Reader",
-   "The long dot-code strip on the non-holo version holds a Magby and Magmar animation, which only plays if you also scan Magmar (Expedition 86)."
+   "Magby's long dot-code strip stores a Magby and Magmar animation. It only plays once you also scan Magmar from Expedition (86), turning two cards into one small fireworks show."
   ],
   [
-   "Set",
-   "Expedition (2002) holo, from the first e-Card set."
+   "Print",
+   "On the e-Reader the holo registers as card ID B-75, while the non-holo twin reads B-75-#. Handy for proving which of Arita's two Magbys you just swiped."
   ]
  ],
  "foil": {
