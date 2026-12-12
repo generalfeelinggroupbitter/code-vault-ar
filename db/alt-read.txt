@@ -6493,3 +6493,5 @@ latias-pop-series-7-holo-3 | ONEREAD-DONE | 2026-12-12 | replaced 4 sales of the
 latios-japanese-clash-of-the-blue-sky-gold-star-066 | ONEREAD-DONE | 2026-12-12 | replaced 11 sales of the last 12 months with 39 from Alt; pop 39 grades
 latios-japanese-clash-of-the-blue-sky-gold-star-1st-edition-066 | ONEREAD-DONE | 2026-12-12 | replaced 3 sales of the last 12 months with 38 from Alt; pop 32 grades
 latios-pop-series-7-holo-4 | ONEREAD-DONE | 2026-12-12 | replaced 8 sales of the last 12 months with 6 from Alt; pop 8 grades
+leafeon-ex-prismatic-evolutions-special-illustration-rare-144 | ONEREAD-DONE | 2026-12-12 | replaced 67 sales of the last 12 months with 155 from Alt; pop 28 grades
+leafeon-majestic-dawn-reverse-holo-24 | ONEREAD-DONE | 2026-12-12 | replaced 9 sales of the last 12 months with 10 from Alt; pop 25 grades

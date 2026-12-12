@@ -15,21 +15,15 @@
  "certs": {},
  "sales": [
   {
-   "d": "2026-10-26",
-   "g": "PSA 9",
-   "usd": 500.0,
-   "v": "eBay"
-  },
-  {
-   "d": "2026-08-30",
-   "g": "PSA 10",
-   "usd": 5045,
-   "v": "Alt-reported eBay (auction)"
-  },
-  {
    "d": "2026-10-13",
    "g": "PSA 9",
    "usd": 500,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-11",
+   "g": "PSA 8",
+   "usd": 200,
    "v": "Alt-reported eBay (best offer)"
   },
   {
@@ -39,22 +33,22 @@
    "v": "Alt-reported eBay (best offer)"
   },
   {
-   "d": "2026-04-05",
-   "g": "PSA 9",
-   "usd": 132,
-   "v": "Alt-reported eBay (auction)"
-  },
-  {
-   "d": "2026-10-11",
-   "g": "PSA 8",
-   "usd": 200,
-   "v": "Alt-reported eBay (best offer)"
-  },
-  {
    "d": "2026-09-01",
    "g": "CGC 9",
    "usd": 96,
-   "v": "Alt-reported eBay (buy now)"
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-08-30",
+   "g": "PSA 10",
+   "usd": 5045,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-08-20",
+   "g": "CGC 7",
+   "usd": 40,
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-05-26",
@@ -67,13 +61,27 @@
    "g": "CGC 9",
    "usd": 65,
    "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-04-05",
+   "g": "PSA 9",
+   "usd": 132,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-03-16",
+   "g": "PSA 7",
+   "usd": 35,
+   "v": "Alt-reported eBay (best offer)"
   }
  ],
  "searched": [
   "eBay"
  ],
- "sources": [],
- "asOf": "2026-12-08",
+ "sources": [
+  "https://alt.xyz/itm/211e0242-e2f5-48d6-a795-23361ce0873a/sold"
+ ],
+ "asOf": "2026-12-12",
  "story": [
   [
    "Origin",
@@ -86,6 +94,108 @@
   [
    "Reception",
    "May 2008 reviewers were lukewarm in Modified, mostly preferring the holo Leafeon LV.42 as LV.X fodder. They were kinder in Limited, where its attacks could two-shot many opponents."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   3
+  ],
+  [
+   "PSA 9",
+   20
+  ],
+  [
+   "PSA 8.5",
+   1
+  ],
+  [
+   "PSA 8",
+   22
+  ],
+  [
+   "PSA 7",
+   13
+  ],
+  [
+   "PSA 6",
+   3
+  ],
+  [
+   "PSA 5",
+   3
+  ],
+  [
+   "PSA 4",
+   1
+  ],
+  [
+   "PSA 2",
+   1
+  ],
+  [
+   "BGS 9",
+   2
+  ],
+  [
+   "BGS 8.5",
+   1
+  ],
+  [
+   "BGS 7.5",
+   1
+  ],
+  [
+   "BGS 6.5",
+   1
+  ],
+  [
+   "BGS 6",
+   1
+  ],
+  [
+   "CGC 10",
+   1
+  ],
+  [
+   "CGC 9.5",
+   2
+  ],
+  [
+   "CGC 9",
+   12
+  ],
+  [
+   "CGC 8.5",
+   7
+  ],
+  [
+   "CGC 8",
+   5
+  ],
+  [
+   "CGC 7.5",
+   3
+  ],
+  [
+   "CGC 7",
+   1
+  ],
+  [
+   "CGC 6.5",
+   2
+  ],
+  [
+   "CGC 6",
+   2
+  ],
+  [
+   "CGC 5",
+   1
+  ],
+  [
+   "SGC 8",
+   1
   ]
  ]
 }

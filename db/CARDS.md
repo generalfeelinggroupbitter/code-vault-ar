@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 282450 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 282539 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -49100,12 +49100,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 3 sales, newest 2026-10-29 at $1,348
 
 ## 2008 Pokémon Diamond & Pearl Majestic Dawn Leafeon #24 Reverse Holo
-`leafeon-majestic-dawn-reverse-holo-24` · checked 2026-12-08 · -
+`leafeon-majestic-dawn-reverse-holo-24` · checked 2026-12-12 · https://alt.xyz/itm/211e0242-e2f5-48d6-a795-23361ce0873a/sold
 
 - **PSA 10**: 1 sale, newest 2026-08-30 at $5,045
-- **PSA 9**: 4 sales, newest 2026-10-26 at $500
+- **PSA 9**: 3 sales, newest 2026-10-13 at $500
 - **PSA 8**: 1 sale, newest 2026-10-11 at $200
+- **PSA 7**: 1 sale, newest 2026-03-16 at $35
 - **CGC 9**: 3 sales, newest 2026-09-01 at $96
+- **CGC 7**: 1 sale, newest 2026-08-20 at $40
 
 ## 2008 Pokémon Diamond & Pearl Majestic Dawn Leafeon LV.X #99 Holo
 `leafeon-lv-x-majestic-dawn-99` · checked 2026-12-11 · Alt (31-day), eBay (90-day), https://alt.xyz/itm/f2052092-af70-446a-addc-3bc27a0dac9e/sold
@@ -58509,10 +58511,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 10**: 1 sale, newest 2026-02-02 at $250
 
 ## 2025 Pokémon Prismatic Evolutions Leafeon ex #144 Special Illustration Rare
-`leafeon-ex-prismatic-evolutions-special-illustration-rare-144` · checked 2026-12-07 · -
+`leafeon-ex-prismatic-evolutions-special-illustration-rare-144` · checked 2026-12-12 · https://alt.xyz/itm/bc0b8669-2bc7-43cd-8559-2f1f1ad82135/sold
 
-- **PSA 10**: 33 sales, newest 2026-11-10 at $250
-- **PSA 9**: 67 sales, newest 2026-12-01 at $203
+- **PSA 10**: 29 sales, newest 2026-12-10 at $640
+- **PSA 9**: 35 sales, newest 2026-12-11 at $210
+- **PSA 8**: 16 sales, newest 2026-12-09 at $162
+- **PSA 7**: 13 sales, newest 2026-10-27 at $270
+- **PSA 6**: 1 sale, newest 2026-02-19 at $173
+- **CGC 10**: 16 sales, newest 2026-12-11 at $251
+- **CGC 9.5**: 10 sales, newest 2026-09-24 at $250
+- **CGC 9**: 16 sales, newest 2026-12-04 at $225
+- **CGC 8.5**: 4 sales, newest 2026-10-08 at $234
+- **BGS 10**: 3 sales, newest 2026-06-25 at $3,500
+- **BGS 9.5**: 14 sales, newest 2026-12-06 at $300
+- **BGS 9**: 6 sales, newest 2026-11-28 at $200
+- **BGS 8.5**: 4 sales, newest 2026-08-27 at $222
+- **CGC Authentic**: 2 sales, newest 2026-03-01 at $156
+- **CGC Pristine 10**: 16 sales, newest 2026-11-23 at $514
+- **PSA 8.5**: 3 sales, newest 2026-11-25 at $185
 
 ## 2025 Pokémon Prismatic Evolutions Sylveon ex #156 Special Illustration Rare
 `sylveon-ex-prismatic-evolutions-special-illustration-rare-156` · checked 2026-12-07 · -
