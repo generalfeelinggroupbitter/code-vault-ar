@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 276784 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 276786 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -40805,15 +40805,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-03-04 at $50
 
 ## 2005 Pokémon POP Series 2 Entei #1 Holo
-`entei-pop-series-2-holo-1` · checked 2026-12-07 · -
+`entei-pop-series-2-holo-1` · checked 2026-12-12 · https://alt.xyz/itm/4c655a9d-03f4-42b9-8ee6-430f3caee850/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-16 at $120,000
-- **PSA 9**: 4 sales, newest 2026-11-23 at $720
-- **PSA 8**: 2 sales, newest 2026-10-19 at $630
-- **PSA 7**: 1 sale, newest 2026-11-09 at $94
-- **PSA 6**: 2 sales, newest 2026-07-28 at $84
-- **PSA 5**: 3 sales, newest 2026-10-07 at $140
-- **PSA 1**: 1 sale, newest 2026-04-05 at $100
+- **PSA 10**: 1 sale, newest 2022-05-23 at $420
+- **PSA 5**: 2 sales, newest 2025-06-25 at $12
+- **CGC 9**: 3 sales, newest 2026-08-09 at $190
+- **CGC 8.5**: 5 sales, newest 2026-10-26 at $600
+- **CGC 7**: 1 sale, newest 2026-11-29 at $65
+- **CGC 6**: 2 sales, newest 2026-09-27 at $25
+- **CGC 7.5**: 1 sale, newest 2026-06-12 at $44
+- **CGC Authentic**: 2 sales, newest 2026-11-08 at $6
 
 ## 2005 Pokémon POP Series 2 Pidgeot #2 Holo
 `pidgeot-pop-series-2-holo-2` · checked 2026-12-05 · -
@@ -46081,15 +46082,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG 7**: 1 sale, newest 2026-04-23 at $115
 
 ## 2007 Pokémon Diamond & Pearl Secret Wonders Entei #4 Cracked Ice Holo
-`entei-secret-wonders-cracked-ice-holo-4` · checked 2026-12-07 · -
+`entei-secret-wonders-cracked-ice-holo-4` · checked 2026-12-12 · https://alt.xyz/itm/d2e9c0f9-209a-4e28-aade-7a97248ff5dd/sold
 
-- **PSA 10**: 9 sales, newest 2026-11-04 at $6,006
-- **PSA 9**: 21 sales, newest 2026-11-30 at $710
-- **PSA 8**: 22 sales, newest 2026-11-23 at $333
-- **CGC 10**: 5 sales, newest 2026-10-01 at $699
-- **CGC 9**: 6 sales, newest 2026-12-06 at $399
-- **CGC 8.5**: 8 sales, newest 2026-11-15 at $250
-- **CGC 8**: 2 sales, newest 2026-04-08 at $36
+- **PSA 10**: 3 sales, newest 2026-10-25 at $21,000
+- **PSA 9**: 10 sales, newest 2026-12-03 at $782
+- **PSA 8**: 16 sales, newest 2026-12-06 at $320
+- **PSA 7**: 8 sales, newest 2026-10-25 at $215
+- **PSA 6**: 4 sales, newest 2026-10-05 at $200
+- **PSA 5**: 1 sale, newest 2026-11-20 at $65
+- **PSA 4**: 1 sale, newest 2026-09-02 at $45
+- **PSA 3**: 1 sale, newest 2026-05-02 at $20
+- **PSA 1**: 1 sale, newest 2026-09-02 at $140
+- **CGC 10**: 1 sale, newest 2026-04-03 at $500
+- **CGC 9**: 6 sales, newest 2026-10-11 at $500
+- **CGC 8.5**: 11 sales, newest 2026-11-01 at $148
+- **CGC 8**: 3 sales, newest 2026-11-28 at $126
+- **CGC 7**: 1 sale, newest 2026-09-26 at $69
+- **BGS 8.5**: 1 sale, newest 2026-10-05 at $197
+- **BGS 8**: 1 sale, newest 2026-08-11 at $77
+- **CGC 6**: 1 sale, newest 2026-09-26 at $49
+- **CGC 6.5**: 2 sales, newest 2026-05-07 at $24
+- **CGC 7.5**: 1 sale, newest 2026-11-08 at $103
+- **CGC Authentic**: 1 sale, newest 2026-09-27 at $24
+- **PSA 8.5**: 1 sale, newest 2026-11-15 at $414
 
 ## 2007 Pokémon Diamond & Pearl Secret Wonders Ho-Oh #10 Holo
 `ho-oh-secret-wonders-holo-10` · checked 2026-12-07 · -

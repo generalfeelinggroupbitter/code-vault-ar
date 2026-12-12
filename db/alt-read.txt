@@ -6373,3 +6373,5 @@ eevee-wizards-black-star-promo-11-holo | ONEREAD-DONE | 2026-12-12 | replaced 41
 electrode-heartgold-soulsilver-triumphant-93-holo | ONEREAD-DONE | 2026-12-12 | replaced 18 sales of the last 12 months with 102 from Alt; pop 29 grades
 empoleon-lv-x-diamond-pearl-holo-120 | ONEREAD-DONE | 2026-12-12 | replaced 100 sales of the last 12 months with 105 from Alt; pop 34 grades
 empoleon-lv-x-japanese-diamond-pearl-space-time-creation-holo | ONEREAD-DONE | 2026-12-12 | replaced 21 sales of the last 12 months with 26 from Alt; pop 11 grades
+entei-pop-series-2-holo-1 | ONEREAD-DONE | 2026-12-12 | replaced 14 sales of the last 12 months with 14 from Alt; pop 16 grades
+entei-secret-wonders-cracked-ice-holo-4 | ONEREAD-DONE | 2026-12-12 | replaced 72 sales of the last 12 months with 74 from Alt; pop 33 grades

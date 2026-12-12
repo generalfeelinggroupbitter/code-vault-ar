@@ -21,88 +21,88 @@
  "certs": {},
  "sales": [
   {
-   "d": "2026-11-23",
-   "g": "PSA 9",
-   "usd": 720.0,
-   "v": "Fanatics (auction)"
+   "d": "2026-11-29",
+   "g": "CGC 7",
+   "usd": 65,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
   },
   {
-   "d": "2026-11-16",
-   "g": "PSA 10",
-   "usd": 120000,
-   "v": "Fanatics (auction)"
+   "d": "2026-11-08",
+   "g": "CGC Authentic",
+   "usd": 6,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
   },
   {
-   "d": "2026-11-16",
-   "g": "PSA 9",
-   "usd": 492.0,
-   "v": "Fanatics (auction)"
+   "d": "2026-10-26",
+   "g": "CGC 8.5",
+   "usd": 600,
+   "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-11-09",
-   "g": "PSA 10",
-   "usd": 900,
-   "v": "Fanatics (auction)"
+   "d": "2026-10-13",
+   "g": "CGC Authentic",
+   "usd": 160,
+   "v": "Alt-reported eBay (best offer)"
   },
   {
-   "d": "2026-11-09",
-   "g": "PSA 7",
-   "usd": 93.6,
-   "v": "Fanatics (auction)"
+   "d": "2026-09-27",
+   "g": "CGC 6",
+   "usd": 25,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
   },
   {
-   "d": "2026-11-02",
-   "g": "PSA 10",
-   "usd": 660,
-   "v": "Fanatics (auction)"
+   "d": "2026-08-09",
+   "g": "CGC 9",
+   "usd": 190,
+   "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-10-19",
-   "g": "PSA 8",
-   "usd": 630.0,
-   "v": "Fanatics (auction)"
+   "d": "2026-08-05",
+   "g": "CGC 9",
+   "usd": 86,
+   "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-10-07",
-   "g": "PSA 5",
-   "usd": 139.99,
-   "v": "eBay (fixed price)"
+   "d": "2026-06-17",
+   "g": "CGC 6",
+   "usd": 28,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
   },
   {
-   "d": "2026-09-21",
-   "g": "PSA 8",
-   "usd": 288.0,
-   "v": "Fanatics (auction)"
+   "d": "2026-06-12",
+   "g": "CGC 7.5",
+   "usd": 44,
+   "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-09-16",
-   "g": "PSA 9",
-   "usd": 375.0,
-   "v": "Fanatics (buy now)"
+   "d": "2026-06-08",
+   "g": "CGC 8.5",
+   "usd": 98,
+   "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-08-10",
-   "g": "PSA 9",
-   "usd": 312.0,
-   "v": "Fanatics (auction)"
-  },
-  {
-   "d": "2026-07-28",
-   "g": "PSA 6",
-   "usd": 84.0,
-   "v": "eBay (auction)"
+   "d": "2026-04-12",
+   "g": "CGC 8.5",
+   "usd": 35,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
   },
   {
    "d": "2026-04-05",
-   "g": "PSA 1",
-   "usd": 100.0,
-   "v": "eBay (buy now)"
+   "g": "CGC 9",
+   "usd": 42,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
   },
   {
-   "d": "2026-04-04",
-   "g": "PSA 6",
-   "usd": 53.99,
-   "v": "eBay (fixed price)"
+   "d": "2026-03-31",
+   "g": "CGC 8.5",
+   "usd": 60,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-03-18",
+   "g": "CGC 8.5",
+   "usd": 60,
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2025-06-25",
@@ -130,7 +130,7 @@
   "Heritage",
   "eBay"
  ],
- "asOf": "2026-12-07",
+ "asOf": "2026-12-12",
  "note": "High-price note: PSA 10 $120,000 (2026-11-16, Fanatics, pop 1 of 13) is far more than 2x the next-lower PSA 10 sale ($900 on 2026-11-09, $420 in 2022); kept as a real sale read from the Fanatics sales list, lot page not checked.",
  "story": [
   [
@@ -144,6 +144,75 @@
   [
    "Collector note",
    "Don't mix it up with the later Cosmo Holo Entei promo from the Legendary Beasts Blisters (October 2006), a different print."
+  ]
+ ],
+ "sources": [
+  "https://alt.xyz/itm/4c655a9d-03f4-42b9-8ee6-430f3caee850/sold"
+ ],
+ "pop": [
+  [
+   "CGC 10",
+   4
+  ],
+  [
+   "CGC 9.5",
+   4
+  ],
+  [
+   "CGC 9",
+   26
+  ],
+  [
+   "CGC 8.5",
+   22
+  ],
+  [
+   "CGC 8",
+   32
+  ],
+  [
+   "CGC 7.5",
+   26
+  ],
+  [
+   "CGC 7",
+   20
+  ],
+  [
+   "CGC 6.5",
+   21
+  ],
+  [
+   "CGC 6",
+   15
+  ],
+  [
+   "CGC 5.5",
+   12
+  ],
+  [
+   "CGC 5",
+   6
+  ],
+  [
+   "CGC 4.5",
+   1
+  ],
+  [
+   "CGC 4",
+   3
+  ],
+  [
+   "CGC 3.5",
+   1
+  ],
+  [
+   "CGC 2.5",
+   1
+  ],
+  [
+   "CGC Authentic",
+   3
   ]
  ]
 }
