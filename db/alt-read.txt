@@ -6204,3 +6204,5 @@ mr-mime-japanese-vending-series-1-122 | ONEREAD-DONE | 2026-12-12 | replaced 22 
 mudkip-ex-crystal-guardians-reverse-holo-57 | ONEREAD-DONE | 2026-12-12 | replaced 2 sales of the last 12 months with 116 from Alt; pop 34 grades
 nidoking-ex-firered-leafgreen-holo-8 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 87 from Alt; pop 32 grades
 nidoking-ex-firered-leafgreen-reverse-holo-8 | ONEREAD-DONE | 2026-12-12 | replaced 2 sales of the last 12 months with 52 from Alt; pop 14 grades
+nidoran-ex-firered-leafgreen-reverse-holo-71 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 55 from Alt; pop 22 grades
+nidorino-ex-firered-leafgreen-reverse-holo-41 | ONEREAD-DONE | 2026-12-12 | replaced 2 sales of the last 12 months with 36 from Alt; pop 20 grades

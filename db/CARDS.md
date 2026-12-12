@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 270624 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 270712 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -33505,14 +33505,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 1 sale, newest 2026-10-10 at $105
 
 ## 2004 Pokémon EX FireRed & LeafGreen Nidoran #71 Reverse Holo
-`nidoran-ex-firered-leafgreen-reverse-holo-71` · checked 2026-12-08 · eBay, Alt, Goldin, Heritage, Fanatics
+`nidoran-ex-firered-leafgreen-reverse-holo-71` · checked 2026-12-12 · eBay, Alt, Goldin, Heritage, Fanatics, https://alt.xyz/itm/f5f35a10-a467-4565-994f-fe4bba56cbc8/sold
 
-- **PSA 10**: 1 sale, newest 2026-06-07 at $667
+- **PSA 10**: 14 sales, newest 2026-12-09 at $5,000
+- **PSA 9**: 11 sales, newest 2026-10-22 at $208
+- **PSA 8**: 10 sales, newest 2026-11-22 at $59
+- **PSA 7**: 4 sales, newest 2026-10-14 at $50
+- **CGC 10**: 6 sales, newest 2026-08-23 at $89
+- **CGC 9**: 6 sales, newest 2026-12-06 at $49
+- **CGC 7.5**: 2 sales, newest 2026-10-11 at $67
+- **CGC Authentic**: 1 sale, newest 2026-10-25 at $6
+- **CGC Pristine 10**: 1 sale, newest 2026-01-11 at $204
 
 ## 2004 Pokémon EX FireRed & LeafGreen Nidorino #41 Reverse Holo
-`nidorino-ex-firered-leafgreen-reverse-holo-41` · checked 2026-12-08 · eBay, Alt, Goldin, Heritage, Fanatics
+`nidorino-ex-firered-leafgreen-reverse-holo-41` · checked 2026-12-12 · eBay, Alt, Goldin, Heritage, Fanatics, https://alt.xyz/itm/a91cb9d8-8dfc-40b3-ba06-f9942ec634e1/sold
 
-- **PSA 10**: 2 sales, newest 2026-05-24 at $1,026
+- **PSA 10**: 4 sales, newest 2026-10-29 at $1,980
+- **PSA 9**: 3 sales, newest 2026-09-28 at $130
+- **PSA 8**: 3 sales, newest 2026-05-11 at $42
+- **PSA 7**: 7 sales, newest 2026-11-01 at $105
+- **PSA 6**: 1 sale, newest 2026-09-26 at $35
+- **CGC 10**: 6 sales, newest 2026-12-06 at $186
+- **CGC 9**: 5 sales, newest 2026-10-03 at $60
+- **CGC 8.5**: 2 sales, newest 2026-10-12 at $52
+- **CGC 8**: 1 sale, newest 2026-11-22 at $31
+- **CGC 7.5**: 1 sale, newest 2025-12-28 at $25
+- **CGC Pristine 10**: 3 sales, newest 2026-10-04 at $1,500
 
 ## 2004 Pokémon EX FireRed & LeafGreen Persian #44 Reverse Holo
 `persian-ex-firered-leafgreen-reverse-holo-44` · checked 2026-12-08 · eBay, Alt, Goldin, Heritage, Fanatics
