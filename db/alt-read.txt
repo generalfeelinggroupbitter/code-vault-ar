@@ -6543,3 +6543,5 @@ mew-vmax-japanese-fusion-arts-hyper-rare-119 | ONEREAD-DONE | 2026-12-12 | repla
 mew-wizards-black-star-promo-9-holo | ONEREAD-DONE | 2026-12-12 | replaced 52 sales of the last 12 months with 297 from Alt; pop 51 grades
 mewtwo-bandai-carddass-vending-1996-prism-150 | ONEREAD-DONE | 2026-12-12 | replaced 3 sales of the last 12 months with 119 from Alt; pop 37 grades
 mewtwo-ex-holon-phantoms-gold-star-103 | ONEREAD-DONE | 2026-12-12 | replaced 20 sales of the last 12 months with 245 from Alt; pop 51 grades
+mewtwo-lv-x-japanese-collection-pack-holo-6 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 109 from Alt; pop 33 grades
+mewtwo-lv-x-japanese-diamond-pearl-regigigas-half-deck-1st-edition-holo | ONEREAD-DONE | 2026-12-12 | replaced 96 sales of the last 12 months with 76 from Alt; pop 26 grades
