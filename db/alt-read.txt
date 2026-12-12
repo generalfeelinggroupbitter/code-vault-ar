@@ -6581,3 +6581,7 @@ palkia-g-lv-x-platinum-125-holo | ONEREAD-DONE | 2026-12-12 | replaced 58 sales 
 palkia-japanese-diamond-pearl-space-time-creation-1st-edition-holo-523 | ONEREAD-DONE | 2026-12-12 | replaced 8 sales of the last 12 months with 8 from Alt; pop 5 grades
 palkia-lv-x-japanese-dp-constructed-standard-deck-523-1st-edition-holo | ONEREAD-DONE | 2026-12-12 | replaced 58 sales of the last 12 months with 16 from Alt; pop 6 grades
 parasol-lady-sar-japanese-raging-surf-89 | ONEREAD-DONE | 2026-12-12 | replaced 2 sales of the last 12 months with 60 from Alt; pop 24 grades
+pecharunt-ex-shrouded-fable-special-illustration-rare-093 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 37 from Alt; pop 18 grades
+perrin-twilight-masquerade-special-illustration-rare-220 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 88 from Alt; pop 28 grades
+persian-ar-japanese-night-wanderer-75 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 139 from Alt; pop 25 grades
+pichu-wizards-black-star-promo-35-reverse-holo | ONEREAD-DONE | 2026-12-12 | replaced 36 sales of the last 12 months with 188 from Alt; pop 35 grades

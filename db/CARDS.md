@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 287437 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 287850 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -23724,26 +23724,34 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 3 sales, newest 2026-11-16 at $200
 
 ## 2001 Pokémon Wizards Black Star Promo #35 Pichu Reverse Holo (Pokémon League)
-`pichu-wizards-black-star-promo-35-reverse-holo` · checked 2026-12-03 · Alt, Fanatics Collect, Goldin, eBay (3-year), Heritage
+`pichu-wizards-black-star-promo-35-reverse-holo` · checked 2026-12-12 · Alt, Fanatics Collect, Goldin, eBay (3-year), Heritage, https://alt.xyz/itm/6ab6cd28-8fd8-46d0-a72e-65f2ac9c7d33/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-02 at $24,000
-- **PSA 9**: 5 sales, newest 2026-10-05 at $1,500
-- **PSA 8**: 9 sales, newest 2026-11-23 at $162
-- **PSA 7**: 4 sales, newest 2026-10-09 at $110
-- **PSA 6**: 1 sale, newest 2023-05-05 at $17
-- PSA 5: *none found*
+- **PSA 10**: 9 sales, newest 2026-11-22 at $20,002
+- **PSA 9**: 16 sales, newest 2026-12-11 at $339
+- **PSA 8**: 17 sales, newest 2026-12-10 at $275
+- **PSA 7**: 18 sales, newest 2026-12-07 at $159
+- **PSA 6**: 17 sales, newest 2026-11-22 at $91
+- **PSA 5**: 15 sales, newest 2026-11-26 at $85
 - **PSA 4**: 1 sale, newest 2026-12-01 at $61
 - PSA 3: *none found*
-- PSA 2: *none found*
-- PSA 1: *none found*
-- **CGC 10**: 1 sale, newest 2026-09-14 at $770
-- **CGC 9**: 2 sales, newest 2026-11-09 at $312
-- **CGC 8.5**: 3 sales, newest 2026-11-30 at $126
-- **CGC 8**: 3 sales, newest 2026-11-29 at $150
-- **Raw**: 17 sales, newest 2026-12-01 at $85
-- **CGC 6.5**: 1 sale, newest 2026-09-18 at $96
-- **CGC 7.5**: 1 sale, newest 2023-12-17 at $17
-- **CGC Authentic**: 1 sale, newest 2026-09-28 at $42
+- **PSA 2**: 2 sales, newest 2026-10-20 at $96
+- **PSA 1**: 4 sales, newest 2026-07-14 at $200
+- **CGC 10**: 15 sales, newest 2026-11-26 at $1,100
+- **CGC 9.5**: 2 sales, newest 2026-12-04 at $440
+- **CGC 9**: 16 sales, newest 2026-11-30 at $158
+- **CGC 8.5**: 16 sales, newest 2026-12-10 at $137
+- **CGC 8**: 16 sales, newest 2026-12-05 at $155
+- **CGC 7**: 4 sales, newest 2026-07-08 at $90
+- **BGS 9**: 1 sale, newest 2026-11-13 at $1,240
+- **BGS 8.5**: 4 sales, newest 2026-11-22 at $130
+- **Raw**: 5 sales, newest 2025-11-24 at $28
+- **CGC 5**: 1 sale, newest 2026-04-19 at $41
+- **CGC 5.5**: 3 sales, newest 2026-03-01 at $43
+- **CGC 6**: 1 sale, newest 2026-04-19 at $36
+- **CGC 6.5**: 2 sales, newest 2026-09-17 at $96
+- **CGC 7.5**: 11 sales, newest 2026-12-04 at $84
+- **CGC Authentic**: 6 sales, newest 2026-09-27 at $42
+- **SGC 9.5**: 1 sale, newest 2026-09-10 at $195
 
 ## 2002 Pokémon Aquapolis Holo Ampharos #H1/H32
 `ampharos-aquapolis-holo-h1` · checked 2026-12-09 · Alt, Fanatics, eBay (3-year), Heritage, Goldin, https://alt.xyz/itm/40d8476e-dd93-4b76-9ae3-caab9f005421/sold
@@ -57054,9 +57062,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 16 sales, newest 2026-12-09 at $30
 
 ## 2024 Pokémon Japanese Night Wanderer Persian #75 AR
-`persian-ar-japanese-night-wanderer-75` · checked 2026-12-07 · -
+`persian-ar-japanese-night-wanderer-75` · checked 2026-12-12 · https://alt.xyz/itm/e39ce4e9-5cf9-4e38-ba0d-3e8bf3dbc4c7/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-24 at $70
+- **PSA 10**: 15 sales, newest 2026-12-08 at $55
+- **PSA 9**: 16 sales, newest 2026-11-29 at $19
+- **PSA 8**: 10 sales, newest 2026-08-14 at $19
+- **PSA 7**: 1 sale, newest 2026-04-27 at $16
+- **PSA 5**: 1 sale, newest 2025-12-20 at $6
+- **CGC 10**: 16 sales, newest 2026-12-07 at $30
+- **CGC 9.5**: 12 sales, newest 2026-10-08 at $70
+- **CGC 9**: 15 sales, newest 2026-12-02 at $15
+- **CGC 8.5**: 16 sales, newest 2026-11-15 at $10
+- **CGC 8**: 6 sales, newest 2026-10-31 at $12
+- **CGC 7**: 1 sale, newest 2026-09-20 at $19
+- **BGS 10**: 4 sales, newest 2026-09-16 at $86
+- **BGS 9.5**: 3 sales, newest 2026-06-21 at $29
+- **CGC 5.5**: 1 sale, newest 2026-09-09 at $12
+- **CGC 7.5**: 1 sale, newest 2026-04-12 at $7
+- **CGC Authentic**: 7 sales, newest 2026-10-03 at $20
+- **CGC Pristine 10**: 14 sales, newest 2026-12-10 at $31
 
 ## 2024 Pokémon Japanese Paradise Dragona Alolan Exeggutor ex #89 SAR
 `alolan-exeggutor-ex-sar-japanese-paradise-dragona-89` · checked 2026-12-11 · https://alt.xyz/itm/81be3639-6776-4bd5-b69e-337159a90b71/sold
@@ -57735,9 +57759,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-08-23 at $70
 
 ## 2024 Pokémon Shrouded Fable Pecharunt ex #93 Special Illustration Rare
-`pecharunt-ex-shrouded-fable-special-illustration-rare-093` · checked 2026-12-07 · -
+`pecharunt-ex-shrouded-fable-special-illustration-rare-093` · checked 2026-12-12 · https://alt.xyz/itm/e4b92610-689e-4799-91d1-36cdafea6c76/sold
 
-- **PSA 10**: 3 sales, newest 2026-03-13 at $134
+- **PSA 10**: 17 sales, newest 2026-11-30 at $71
+- **PSA 9**: 15 sales, newest 2026-12-09 at $26
+- **PSA 8**: 1 sale, newest 2026-05-21 at $14
+- **CGC 10**: 4 sales, newest 2026-09-27 at $26
+- **CGC 9**: 1 sale, newest 2026-05-08 at $18
+- **CGC Authentic**: 1 sale, newest 2026-10-25 at $17
 
 ## 2024 Pokémon Stellar Crown Briar #171 Special Illustration Rare
 `briar-stellar-crown-special-illustration-rare-171` · checked 2026-12-11 · https://alt.xyz/itm/a464a392-e9c4-4305-ab9d-9623073a47ee/sold
@@ -58147,9 +58176,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 14 sales, newest 2026-11-26 at $119
 
 ## 2024 Pokémon Twilight Masquerade Perrin #220 Special Illustration Rare
-`perrin-twilight-masquerade-special-illustration-rare-220` · checked 2026-12-07 · -
+`perrin-twilight-masquerade-special-illustration-rare-220` · checked 2026-12-12 · https://alt.xyz/itm/f5d895a4-0ed9-4ff4-825b-83520880f1b9/sold
 
-- **CGC 9**: 1 sale, newest 2026-12-04 at $100
+- **PSA 10**: 14 sales, newest 2026-12-08 at $255
+- **PSA 9**: 12 sales, newest 2026-12-09 at $165
+- **PSA 8**: 16 sales, newest 2026-11-30 at $125
+- **CGC 10**: 16 sales, newest 2026-11-20 at $186
+- **CGC 9.5**: 3 sales, newest 2026-06-07 at $150
+- **CGC 9**: 8 sales, newest 2026-12-04 at $100
+- **CGC 8.5**: 1 sale, newest 2026-03-12 at $85
+- **CGC 7**: 1 sale, newest 2026-02-01 at $65
+- **BGS 9.5**: 2 sales, newest 2026-04-29 at $450
+- **BGS 9**: 1 sale, newest 2026-01-04 at $85
+- **BGS 8.5**: 3 sales, newest 2026-10-21 at $284
+- **BGS 8**: 1 sale, newest 2026-02-24 at $90
+- **CGC Pristine 10**: 9 sales, newest 2026-10-29 at $425
+- **SGC 9**: 1 sale, newest 2026-04-06 at $150
 
 ## 2025 Pokémon Destined Rivals Arven's Mabosstiff ex #235 Special Illustration Rare
 `arvens-mabosstiff-ex-destined-rivals-special-illustration-rare-235` · checked 2026-12-11 · https://alt.xyz/itm/8c30c5f4-fa88-47d2-9611-4d04f623f992/sold
