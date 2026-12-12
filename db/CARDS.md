@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 276155 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 276303 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -49515,14 +49515,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 6 sales, newest 2026-12-03 at $1,500
 
 ## 2008 Pokémon Japanese Intense Fight in the Destroyed Sky Charmeleon #91 1st Edition Holo
-`charmeleon-japanese-intense-fight-in-the-destroyed-sky-1st-edition-holo-91` · checked 2026-12-08 · -
+`charmeleon-japanese-intense-fight-in-the-destroyed-sky-1st-edition-holo-91` · checked 2026-12-12 · https://alt.xyz/itm/eb936b34-8ea5-4348-9a81-c808c8f3ac0e/sold
 
 - **PSA 10**: 6 sales, newest 2026-11-27 at $1,000
-- **PSA 9**: 10 sales, newest 2026-10-20 at $180
+- **PSA 9**: 11 sales, newest 2026-11-22 at $180
 - **PSA 8**: 4 sales, newest 2026-09-19 at $71
+- **PSA 6**: 1 sale, newest 2026-06-09 at $24
+- **PSA 5**: 2 sales, newest 2026-11-15 at $60
 - **CGC 9**: 2 sales, newest 2026-04-01 at $80
-- **CGC 8.5**: 1 sale, newest 2026-11-03 at $125
-- **CGC 8**: 2 sales, newest 2026-11-03 at $51
+- **CGC 8.5**: 2 sales, newest 2026-11-03 at $125
+- **CGC 8**: 3 sales, newest 2026-11-03 at $51
 - **BGS 9**: 1 sale, newest 2026-04-19 at $52
 
 ## 2008 Pokémon Japanese Intense Fight in the Destroyed Sky Sceptile #5 1st Edition Holo
@@ -55113,9 +55115,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2026-03-26 at $14
 
 ## 2023 Pokémon Japanese Ruler of the Black Flame Cleffa #113 AR
-`cleffa-ar-japanese-ruler-of-the-black-flame-113` · checked 2026-12-07 · -
+`cleffa-ar-japanese-ruler-of-the-black-flame-113` · checked 2026-12-12 · https://alt.xyz/itm/c6968cd8-1f50-4dd3-8b13-9c4bdd906038/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-05 at $63
+- **PSA 10**: 15 sales, newest 2026-12-05 at $63
+- **PSA 9**: 15 sales, newest 2026-12-09 at $15
+- **PSA 8**: 2 sales, newest 2026-12-01 at $3
+- **PSA 7**: 1 sale, newest 2026-06-28 at $23
+- **PSA 6**: 4 sales, newest 2026-04-21 at $33
+- **PSA 5**: 1 sale, newest 2026-07-30 at $10
+- **PSA 3**: 1 sale, newest 2025-12-28 at $11
+- **CGC 10**: 16 sales, newest 2026-11-25 at $30
+- **CGC 9.5**: 13 sales, newest 2026-09-19 at $27
+- **CGC 9**: 16 sales, newest 2026-11-27 at $34
+- **CGC 8.5**: 16 sales, newest 2026-12-08 at $19
+- **CGC 8**: 6 sales, newest 2026-10-11 at $20
+- **CGC 7**: 1 sale, newest 2026-05-09 at $6
+- **BGS 10**: 1 sale, newest 2026-05-11 at $143
+- **BGS 9.5**: 7 sales, newest 2026-06-10 at $30
+- **BGS 9**: 2 sales, newest 2026-05-18 at $23
+- **CGC 7.5**: 2 sales, newest 2026-11-07 at $25
+- **CGC Authentic**: 8 sales, newest 2026-10-30 at $17
+- **CGC Pristine 10**: 16 sales, newest 2026-12-02 at $45
+- **SGC 10**: 1 sale, newest 2026-07-16 at $56
+- **SGC 9**: 1 sale, newest 2026-01-20 at $19
 
 ## 2023 Pokémon Japanese Ruler of the Black Flame Gloom #109 AR
 `gloom-ar-japanese-ruler-of-the-black-flame-109` · checked 2026-12-07 · -

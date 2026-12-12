@@ -6357,3 +6357,5 @@ charizard-ex-sar-japanese-shiny-treasure-349 | ONEREAD-DONE | 2026-12-12 | repla
 charizard-japanese-dragon-frontiers-gold-star-1st-edition-052 | ONEREAD-DONE | 2026-12-12 | replaced 4 sales of the last 12 months with 78 from Alt; pop 43 grades
 charizard-vmax-japanese-shiny-star-v-ssr-308 | ONEREAD-DONE | 2026-12-12 | replaced 21 sales of the last 12 months with 112 from Alt; pop 27 grades
 charmander-shiny-japanese-shiny-treasure-210 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 85 from Alt; pop 22 grades
+charmeleon-japanese-intense-fight-in-the-destroyed-sky-1st-edition-holo-91 | ONEREAD-DONE | 2026-12-12 | replaced 26 sales of the last 12 months with 32 from Alt; pop 20 grades
+cleffa-ar-japanese-ruler-of-the-black-flame-113 | ONEREAD-DONE | 2026-12-12 | replaced 3 sales of the last 12 months with 145 from Alt; pop 31 grades
