@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 287035 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 287213 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -57678,9 +57678,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-05-12 at $100
 
 ## 2024 Pokémon Shrouded Fable Okidogi ex #90 Special Illustration Rare
-`okidogi-ex-shrouded-fable-special-illustration-rare-090` · checked 2026-12-07 · -
+`okidogi-ex-shrouded-fable-special-illustration-rare-090` · checked 2026-12-12 · https://alt.xyz/itm/03e57afd-db63-4541-9f0b-cdacdd2ef365/sold
 
-- **PSA 10**: 10 sales, newest 2026-12-05 at $93
+- **PSA 10**: 17 sales, newest 2026-12-05 at $93
+- **PSA 9**: 16 sales, newest 2026-12-10 at $60
+- **PSA 8**: 5 sales, newest 2026-10-09 at $15
+- **CGC 10**: 10 sales, newest 2026-11-01 at $22
+- **CGC 9.5**: 1 sale, newest 2026-01-03 at $9
+- **CGC 9**: 3 sales, newest 2026-09-06 at $16
+- **BGS 8.5**: 1 sale, newest 2026-09-07 at $15
+- **CGC Authentic**: 1 sale, newest 2026-10-25 at $22
+- **CGC Pristine 10**: 2 sales, newest 2026-08-23 at $70
 
 ## 2024 Pokémon Shrouded Fable Pecharunt ex #93 Special Illustration Rare
 `pecharunt-ex-shrouded-fable-special-illustration-rare-093` · checked 2026-12-07 · -
@@ -59145,12 +59153,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 4 sales, newest 2026-03-16 at $106
 
 ## 2025 Pokémon Journey Together N's Zoroark ex #185 Special Illustration Rare
-`ns-zoroark-ex-journey-together-special-illustration-rare-185` · checked 2026-12-07 · -
+`ns-zoroark-ex-journey-together-special-illustration-rare-185` · checked 2026-12-12 · https://alt.xyz/itm/614f46d6-5618-4483-aa8a-f7708a114a6c/sold
 
-- **PSA 10**: 25 sales, newest 2026-12-04 at $143
-- **PSA 9**: 10 sales, newest 2026-07-01 at $79
-- **CGC 10**: 2 sales, newest 2026-02-19 at $105
-- **CGC 9**: 1 sale, newest 2025-04-21 at $82
+- **PSA 10**: 34 sales, newest 2026-12-09 at $105
+- **PSA 9**: 24 sales, newest 2026-12-06 at $31
+- **PSA 8**: 13 sales, newest 2026-12-07 at $31
+- **PSA 7**: 3 sales, newest 2026-11-19 at $15
+- **PSA 4**: 1 sale, newest 2026-10-20 at $23
+- **CGC 10**: 17 sales, newest 2026-12-06 at $30
+- **CGC 9.5**: 14 sales, newest 2026-12-04 at $35
+- **CGC 9**: 17 sales, newest 2026-12-02 at $26
+- **CGC 8.5**: 10 sales, newest 2026-12-06 at $25
+- **CGC 8**: 6 sales, newest 2026-11-11 at $20
+- **BGS 9.5**: 3 sales, newest 2026-10-25 at $50
+- **BGS 9**: 3 sales, newest 2026-11-01 at $46
+- **BGS 8.5**: 2 sales, newest 2026-11-30 at $22
+- **CGC 7.5**: 2 sales, newest 2026-11-11 at $24
+- **CGC Authentic**: 3 sales, newest 2026-10-11 at $30
+- **CGC Pristine 10**: 16 sales, newest 2026-10-07 at $160
+- **PSA 8.5**: 1 sale, newest 2026-04-20 at $48
+- **TAG 10**: 1 sale, newest 2026-07-23 at $92
 
 ## 2025 Pokémon Journey Together Salamence ex #187 Special Illustration Rare
 `salamence-ex-journey-together-special-illustration-rare-187` · checked 2026-12-07 · -

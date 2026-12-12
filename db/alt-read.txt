@@ -6573,3 +6573,5 @@ misty-s-tentacruel-japanese-hanada-city-gym-deck-73-holo | MACHINE-FAIL | 2026-1
 moltres-bandai-carddass-vending-1996-red-prism | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
 ninetales-ar-japanese-ruler-of-the-black-flame-110 | ONEREAD-DONE | 2026-12-12 | replaced 5 sales of the last 12 months with 134 from Alt; pop 28 grades
 noivern-v-japanese-skyscraping-perfection-full-art-074 | ONEREAD-DONE | 2026-12-12 | replaced 6 sales of the last 12 months with 36 from Alt; pop 19 grades
+ns-zoroark-ex-journey-together-special-illustration-rare-185 | ONEREAD-DONE | 2026-12-12 | replaced 8 sales of the last 12 months with 140 from Alt; pop 28 grades
+okidogi-ex-shrouded-fable-special-illustration-rare-090 | ONEREAD-DONE | 2026-12-12 | replaced 5 sales of the last 12 months with 51 from Alt; pop 20 grades
