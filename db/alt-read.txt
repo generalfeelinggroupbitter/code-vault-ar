@@ -6431,3 +6431,5 @@ greninja-ex-twilight-masquerade-special-illustration-rare-214 | ONEREAD-DONE | 2
 groudon-ar-japanese-raging-surf-69 | ONEREAD-DONE | 2026-12-12 | replaced 2 sales of the last 12 months with 133 from Alt; pop 25 grades
 groudon-japanese-holon-research-tower-gold-star-1st-edition-056 | ONEREAD-DONE | 2026-12-12 | replaced 6 sales of the last 12 months with 46 from Alt; pop 30 grades
 gyarados-japanese-holon-phantoms-gold-star-008 | ONEREAD-DONE | 2026-12-12 | replaced 3 sales of the last 12 months with 44 from Alt; pop 34 grades
+gyarados-japanese-holon-phantoms-gold-star-1st-edition-008 | ONEREAD-DONE | 2026-12-12 | replaced 26 sales of the last 12 months with 107 from Alt; pop 44 grades
+gyarados-vmax-japanese-blue-sky-stream-hyper-rare-081 | ONEREAD-DONE | 2026-12-12 | replaced 8 sales of the last 12 months with 25 from Alt; pop 16 grades

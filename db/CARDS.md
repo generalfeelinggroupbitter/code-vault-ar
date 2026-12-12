@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 279574 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 279672 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -45512,18 +45512,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1**: 1 sale, newest 2026-09-18 at $3,650
 
 ## 2006 Pokémon Japanese Holon Phantoms Gold Star Gyarados #008 Holo 1st Edition
-`gyarados-japanese-holon-phantoms-gold-star-1st-edition-008` · checked 2026-12-07 · -
+`gyarados-japanese-holon-phantoms-gold-star-1st-edition-008` · checked 2026-12-12 · https://alt.xyz/itm/275cc50f-e65b-4332-998b-4139c715171e/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-16 at $40,800
-- **PSA 9**: 14 sales, newest 2026-11-23 at $5,760
-- **PSA 8**: 5 sales, newest 2026-10-09 at $5,701
+- **PSA 10**: 17 sales, newest 2026-12-06 at $52,000
+- **PSA 9**: 22 sales, newest 2026-12-06 at $6,000
+- **PSA 8**: 15 sales, newest 2026-12-06 at $4,550
 - **PSA 7**: 12 sales, newest 2026-11-22 at $3,150
-- **PSA 6**: 4 sales, newest 2025-12-09 at $1,440
-- **PSA 5**: 4 sales, newest 2026-11-25 at $2,500
-- **PSA 4**: 1 sale, newest 2025-03-20 at $549
-- **PSA 3**: 2 sales, newest 2026-11-16 at $1,710
-- **PSA 2**: 3 sales, newest 2026-10-29 at $2,200
-- **PSA 1**: 1 sale, newest 2025-08-10 at $1,000
+- **PSA 6**: 16 sales, newest 2026-11-11 at $3,100
+- **PSA 5**: 12 sales, newest 2026-12-11 at $2,400
+- **PSA 4**: 8 sales, newest 2026-12-08 at $2,000
+- **PSA 3**: 5 sales, newest 2026-11-15 at $1,710
+- **PSA 2**: 6 sales, newest 2026-11-21 at $1,435
+- **PSA 1**: 5 sales, newest 2026-11-04 at $3,500
+- **CGC 9.5**: 1 sale, newest 2026-03-29 at $3,101
+- **BGS 10**: 1 sale, newest 2026-02-15 at $20,336
+- **BGS 9.5**: 1 sale, newest 2026-02-15 at $4,774
+- **BGS 9**: 3 sales, newest 2026-06-27 at $4,250
+- **BGS 8.5**: 2 sales, newest 2026-10-01 at $4,200
+- **BGS 8**: 2 sales, newest 2026-08-27 at $3,242
+- **BGS Authentic**: 1 sale, newest 2026-08-30 at $1,225
+- **CGC 2.5**: 1 sale, newest 2026-11-15 at $1,237
+- **CGC 7.5**: 1 sale, newest 2026-10-16 at $4,300
 
 ## 2006 Pokémon Japanese Holon Phantoms Gold Star Gyarados #008 Holo Unlimited
 `gyarados-japanese-holon-phantoms-gold-star-008` · checked 2026-12-12 · https://alt.xyz/itm/8da83bf2-22ce-470f-8c1d-51b4b50dddd3/sold
@@ -52754,9 +52763,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 8 sales, newest 2026-11-28 at $372
 
 ## 2021 Pokémon Japanese Blue Sky Stream Gyarados VMAX #081/067 Hyper Rare
-`gyarados-vmax-japanese-blue-sky-stream-hyper-rare-081` · checked 2026-12-07 · -
+`gyarados-vmax-japanese-blue-sky-stream-hyper-rare-081` · checked 2026-12-12 · https://alt.xyz/itm/ee7ff0b5-4c56-424a-af2d-d724f9c1414b/sold
 
-- **PSA 10**: 11 sales, newest 2026-11-06 at $75
+- **PSA 10**: 19 sales, newest 2026-11-30 at $105
+- **PSA 9**: 1 sale, newest 2026-04-10 at $45
+- **CGC 10**: 3 sales, newest 2026-06-14 at $46
+- **CGC Pristine 10**: 5 sales, newest 2026-07-05 at $82
 
 ## 2021 Pokémon Japanese Blue Sky Stream Rayquaza V #075/067 Full Art
 `rayquaza-v-japanese-blue-sky-stream-full-art-075` · checked 2026-12-11 · https://alt.xyz/itm/0c5a0b99-f02c-4ffb-823b-b3b0ab9c752e/sold
