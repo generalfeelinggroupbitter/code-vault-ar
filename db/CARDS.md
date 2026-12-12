@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 284654 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 284737 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -46138,15 +46138,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-11-07 at $150
 
 ## 2007 Pokémon Diamond & Pearl Mysterious Treasures Mesprit Holo #14
-`mesprit-mysterious-treasures-14-holo` · checked 2026-12-07 · -
+`mesprit-mysterious-treasures-14-holo` · checked 2026-12-12 · https://alt.xyz/itm/a431b248-6f89-4849-bb19-b0cde502e197/sold
 > ⚠️ PSA 9 sale of $250 on 2026-09-09 is far from the usual $1,032 (left out of the price)
 
-- **PSA 10**: 3 sales, newest 2026-10-16 at $18,000
-- **PSA 9**: 24 sales, newest 2026-11-05 at $660
-- **PSA 8**: 18 sales, newest 2026-11-05 at $218
+- **PSA 10**: 2 sales, newest 2026-08-23 at $4,200
+- **PSA 9**: 16 sales, newest 2026-11-05 at $660
+- **PSA 8**: 16 sales, newest 2026-11-05 at $218
+- **PSA 7**: 3 sales, newest 2026-11-22 at $46
+- **PSA 6**: 4 sales, newest 2026-10-21 at $61
+- **PSA 1**: 1 sale, newest 2026-10-19 at $41
 - **CGC 10**: 2 sales, newest 2026-06-21 at $115
 - **CGC 9**: 5 sales, newest 2026-11-12 at $143
-- **CGC 8.5**: 5 sales, newest 2026-09-24 at $40
+- **CGC 8.5**: 6 sales, newest 2026-09-24 at $40
+- **BGS 7.5**: 1 sale, newest 2026-08-26 at $13
+- **CGC 6**: 2 sales, newest 2026-10-24 at $26
+- **CGC 6.5**: 1 sale, newest 2026-04-29 at $10
+- **CGC 7.5**: 1 sale, newest 2026-11-22 at $20
+- **CGC Authentic**: 1 sale, newest 2026-06-02 at $18
 
 ## 2007 Pokémon Diamond & Pearl Mysterious Treasures Raichu #15 Holo
 `raichu-mysterious-treasures-holo-15` · checked 2026-12-08 · -
@@ -56215,9 +56223,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 2 sales, newest 2026-07-20 at $500
 
 ## 2023 Pokémon Paldea Evolved Meowscarada ex #256 Special Illustration Rare
-`meowscarada-ex-paldea-evolved-special-illustration-rare-256` · checked 2026-12-07 · -
+`meowscarada-ex-paldea-evolved-special-illustration-rare-256` · checked 2026-12-12 · https://alt.xyz/itm/5b8652c0-404e-433f-a3dc-75939f312f66/sold
 
-- **PSA 10**: 40 sales, newest 2026-11-15 at $110
+- **PSA 10**: 42 sales, newest 2026-12-08 at $75
+- **PSA 9**: 16 sales, newest 2026-12-09 at $33
+- **PSA 8**: 6 sales, newest 2026-12-03 at $29
+- **PSA 6**: 1 sale, newest 2026-09-02 at $24
+- **CGC 10**: 16 sales, newest 2026-11-30 at $32
+- **CGC 9.5**: 3 sales, newest 2026-11-24 at $35
+- **CGC 9**: 15 sales, newest 2026-11-11 at $23
+- **CGC 8.5**: 4 sales, newest 2026-09-13 at $25
+- **CGC 8**: 2 sales, newest 2026-11-19 at $24
+- **BGS 9**: 2 sales, newest 2026-11-26 at $22
+- **CGC Pristine 10**: 11 sales, newest 2026-11-08 at $77
+- **PSA 8.5**: 1 sale, newest 2026-08-11 at $50
 
 ## 2023 Pokémon Paldea Evolved Wo-Chien ex #257 Special Illustration Rare
 `wo-chien-ex-paldea-evolved-special-illustration-rare-257` · checked 2026-12-07 · -

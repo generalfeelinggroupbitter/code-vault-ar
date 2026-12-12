@@ -6525,3 +6525,5 @@ mega-gardevoir-ex-ur-japanese-mega-symphonia-92 | ONEREAD-DONE | 2026-12-12 | re
 mega-latias-ex-sar-japanese-mega-symphonia-88 | ONEREAD-DONE | 2026-12-12 | replaced 3 sales of the last 12 months with 131 from Alt; pop 26 grades
 mega-venusaur-ex-sar-japanese-mega-brave-87 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 120 from Alt; pop 26 grades
 meganium-mysterious-treasures-holo-13 | ONEREAD-DONE | 2026-12-12 | replaced 66 sales of the last 12 months with 55 from Alt; pop 32 grades
+meowscarada-ex-paldea-evolved-special-illustration-rare-256 | ONEREAD-DONE | 2026-12-12 | replaced 13 sales of the last 12 months with 92 from Alt; pop 28 grades
+mesprit-mysterious-treasures-14-holo | ONEREAD-DONE | 2026-12-12 | replaced 58 sales of the last 12 months with 61 from Alt; pop 27 grades
