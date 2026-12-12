@@ -6386,3 +6386,20 @@ flareon-ex-prismatic-evolutions-special-illustration-rare-146 | ONEREAD-DONE | 2
 flareon-pop-series-3-holo-2 | ONEREAD-DONE | 2026-12-12 | replaced 14 sales of the last 12 months with 140 from Alt; pop 42 grades
 flygon-pop-series-4-holo-3 | ONEREAD-DONE | 2026-12-12 | replaced 6 sales of the last 12 months with 72 from Alt; pop 28 grades
 froslass-legends-awakened-holo-3 | ONEREAD-DONE | 2026-12-12 | replaced 12 sales of the last 12 months with 17 from Alt; pop 21 grades
+palkia-lv-x-japanese-dp-1st-edition-holo-promo | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
+pikachu-japanese-base-expansion-pack-16 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: 2001 Base Expansion Pack 1st Edition Japanese Pikachu #016 / 2001 Pokemon Expedition Japanese 1st Edition Pikachu #016 / 2001 Pokemon Expedition Japanese 1st Edition Pikachu #016
+raichu-japanese-base-expansion-pack-1st-edition-holo-113 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
+raikou-suicune-legend-japanese-reviving-legends-1st-edition-holo-67 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
+ramos-select-la-liga-2023-white-sparkle-183 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
+rapidash-japanese-base-expansion-pack-1st-edition-holo-105 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
+suicune-hgss-promo-hgss21-holo | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
+torterra-lv-x-japanese-space-time-creation-1st-edition-promo | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
+tyranitar-japanese-base-expansion-pack-1st-edition-95 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
+black-kyurem-ex-fa-japanese-paradise-dragona-77 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
+charizard-ex-ur-gold-japanese-ruler-of-the-black-flame-139 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
+charizard-japanese-base-expansion-pack-71 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: 2022 Pokemon Go Japanese Holo Charizard #010 / 2001 Pokemon Expedition Japanese 1st Edition Charizard #71 / 2001 Pokemon Expedition Japanese 1st Edition Charizard #71
+chimchar-pop-series-8-reverse-holo-12 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: 2008 Pokemon Pop Series 8 Cracked Ice Chimchar #12 / 2008 Pokemon Pop Series 8 Cracked Ice Chimchar #12 / 2008 Pokemon Pop Series 8 Cracked Ice Chimchar #12
+cresselia-japanese-skyscraping-perfection-full-art-087 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
+double-pikachu-bandai-carddass-vending-1998-prism-3 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
+entei-suicune-legend-heartgold-soulsilver-unleashed-95-bottom-half-holo | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
+feraligatr-japanese-heartgold-collection-1st-edition-reverse-holo-25 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
