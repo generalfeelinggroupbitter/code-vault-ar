@@ -643,7 +643,9 @@ async function applySocial(publish) {   // pull the shared side from Supabase in
   const S = await CVSocial.load(); SOC = CVSocial.on(); if (!SOC) return false;
   INDEX = CVSocial.index(); BASES = CVSocial.bases();
   store.set("crew", CVSocial.crew()); store.set("requests", CVSocial.requests()); store.set("sent", CVSocial.sent()); store.set("following", CVSocial.crew()); store.set("bases", CVSocial.myBaseIds());
-  BASES.forEach((b) => { store.set("bpic." + b.id, b.pic || ""); if (b.theme) store.set("bgym." + b.id, b.theme); });
+  BASES.forEach((b) => { const p = PIC_PENDING[b.id];
+    if (p && (b.pic || "") !== p.url && Date.now() - p.at < 120000) b.pic = p.url; else delete PIC_PENDING[b.id];   // a picture you just chose wins until the server has it
+    store.set("bpic." + b.id, b.pic || ""); if (b.theme) store.set("bgym." + b.id, b.theme); });
   if (publish) CVSocial.autoPublish();   // your card and shared vault (private vaults are still shared with your crew; the page decides who sees them)
   CVSocial.notifyCheck();
   return true;
@@ -828,8 +830,16 @@ function squarePic(f, done) {   // position the photo: drag to move, pinch or sl
   };
   img.src = URL.createObjectURL(f);
 }
-function choosePic(done) { const inp = el("input"); inp.type = "file"; inp.accept = "image/*"; inp.addEventListener("change", () => { const f = inp.files && inp.files[0]; if (f) squarePic(f, done); }); inp.click(); }
-function pickBasePic(b) { choosePic((url) => { store.set("bpic." + b.id, url); if (live()) CVSocial.updateBase(b.id, { pic: url }).catch(liveErr); toast("Base picture updated"); render(); }); }
+// 13 Dec 2026 04:31 (owner: "when I try to change the base photo it doesn't until second try"): two causes.
+// 1) iPhone can drop the 'change' of a file picker that isn't on the page, so the first pick did nothing: the picker now sits on
+//    the page (hidden) until it's used. 2) The page re-reads bases from the server right after, and the server still had the old
+//    picture, so the new one was swapped back: a picture you just chose now wins until the server has it too.
+const PIC_PENDING = {};
+function choosePic(done) { const inp = el("input"); inp.type = "file"; inp.accept = "image/*"; inp.style.cssText = "position:fixed;left:-9999px;opacity:0";
+  document.body.append(inp); const end = () => setTimeout(() => inp.remove(), 1000);
+  inp.addEventListener("change", () => { const f = inp.files && inp.files[0]; if (f) squarePic(f, done); end(); }); inp.addEventListener("cancel", end); inp.click(); }
+function pickBasePic(b) { choosePic((url) => { PIC_PENDING[b.id] = { url, at: Date.now() }; store.set("bpic." + b.id, url); const lb = BASES.find((x) => x.id === b.id); if (lb) lb.pic = url;
+  if (live()) CVSocial.updateBase(b.id, { pic: url }).catch((e) => { delete PIC_PENDING[b.id]; liveErr(e); }); toast("Base picture updated"); render(); }); }
 function baseRow(b, extra) {
   const r = el("button", "row"); r.type = "button";
   const tx = el("div", "tx"); const n = (b.members || []).length + (isMember(b) && !(b.members || []).includes(myProfile().code) ? 1 : 0);
