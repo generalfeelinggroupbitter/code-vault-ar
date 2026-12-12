@@ -6552,3 +6552,4 @@ milotic-ex-surging-sparks-special-illustration-rare-237 | ONEREAD-DONE | 2026-12
 minun-ar-japanese-raging-surf-66 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 94 from Alt; pop 26 grades
 mismagius-japanese-diamond-pearl-space-time-creation-holo | ONEREAD-DONE | 2026-12-12 | replaced 2 sales of the last 12 months with 8 from Alt; pop 15 grades
 misty-s-lapras-ar-japanese-heat-wave-arena-72 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 146 from Alt; pop 27 grades
+misty-s-psyduck-ar-japanese-heat-wave-arena-71 | ONEREAD-DONE | 2026-12-12 | replaced 3 sales of the last 12 months with 168 from Alt; pop 26 grades

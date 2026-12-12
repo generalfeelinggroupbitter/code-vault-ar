@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 286489 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 286654 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -58723,11 +58723,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 14 sales, newest 2026-12-04 at $38
 
 ## 2025 Pokémon Japanese Heat Wave Arena Misty's Psyduck #71 AR
-`misty-s-psyduck-ar-japanese-heat-wave-arena-71` · checked 2026-12-07 · -
+`misty-s-psyduck-ar-japanese-heat-wave-arena-71` · checked 2026-12-12 · https://alt.xyz/itm/609e82fb-16cd-465d-babf-ecc669e53905/sold
 
-- **PSA 10**: 1 sale, newest 2026-03-23 at $71
-- **CGC 10**: 1 sale, newest 2026-12-03 at $50
-- **CGC Pristine 10**: 1 sale, newest 2026-11-21 at $85
+- **PSA 10**: 15 sales, newest 2026-12-08 at $90
+- **PSA 9**: 14 sales, newest 2026-12-08 at $25
+- **PSA 8**: 12 sales, newest 2026-06-21 at $35
+- **PSA 7**: 1 sale, newest 2026-04-08 at $22
+- **PSA 6**: 2 sales, newest 2026-08-12 at $50
+- **CGC 10**: 16 sales, newest 2026-12-09 at $28
+- **CGC 9.5**: 16 sales, newest 2026-09-01 at $47
+- **CGC 9**: 15 sales, newest 2026-11-20 at $29
+- **CGC 8.5**: 15 sales, newest 2026-09-20 at $19
+- **CGC 8**: 3 sales, newest 2026-10-23 at $25
+- **BGS 10**: 16 sales, newest 2026-11-15 at $108
+- **BGS 9.5**: 14 sales, newest 2026-12-09 at $40
+- **BGS 8.5**: 1 sale, newest 2026-11-06 at $18
+- **BGS Black Label 10**: 5 sales, newest 2026-11-26 at $995
+- **CGC 6.5**: 1 sale, newest 2026-08-23 at $17
+- **CGC 7.5**: 5 sales, newest 2026-09-14 at $20
+- **CGC Authentic**: 4 sales, newest 2026-06-26 at $41
+- **CGC Pristine 10**: 13 sales, newest 2026-11-30 at $70
 
 ## 2025 Pokémon Japanese Mega Brave Bulbasaur #064 AR
 `bulbasaur-ar-japanese-mega-brave-64` · checked 2026-12-11 · https://alt.xyz/itm/2aee0165-d7fc-4d53-9559-b4ac04d12ebd/sold
