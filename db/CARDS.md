@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 290978 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 291136 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -46603,9 +46603,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 2 sales, newest 2026-09-29 at $472
 
 ## 2007 Pokémon Diamond & Pearl Roserade #13 Reverse Holo
-`roserade-diamond-pearl-reverse-holo-13` · checked 2026-12-07 · -
+`roserade-diamond-pearl-reverse-holo-13` · checked 2026-12-12 · https://alt.xyz/itm/6dc8c683-9147-4313-bc97-17d95c5aeab0/sold
 
 - **PSA 9**: 1 sale, newest 2026-12-02 at $294
+- **PSA 8**: 3 sales, newest 2026-07-05 at $34
+- **CGC 9**: 1 sale, newest 2026-11-28 at $30
+- **CGC 8**: 1 sale, newest 2026-01-15 at $20
+- **CGC 6.5**: 1 sale, newest 2026-02-22 at $10
 
 ## 2007 Pokémon Diamond & Pearl Secret Wonders Charizard Holo #3
 `charizard-secret-wonders-3-holo` · checked 2026-12-11 · https://alt.xyz/itm/4e21cbb4-a201-41e3-bf4f-18d436758c83/sold
@@ -59746,13 +59750,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG 10**: 1 sale, newest 2026-07-23 at $92
 
 ## 2025 Pokémon Journey Together Salamence ex #187 Special Illustration Rare
-`salamence-ex-journey-together-special-illustration-rare-187` · checked 2026-12-07 · -
+`salamence-ex-journey-together-special-illustration-rare-187` · checked 2026-12-12 · https://alt.xyz/itm/22be9899-fb3e-4612-8cf4-a9d8e49ec568/sold
 
-- **PSA 10**: 34 sales, newest 2026-12-04 at $200
-- **PSA 9**: 18 sales, newest 2026-12-05 at $50
-- **CGC 10**: 4 sales, newest 2026-01-27 at $110
-- **CGC 9.5**: 1 sale, newest 2025-06-07 at $108
-- **BGS 9.5**: 1 sale, newest 2026-12-04 at $84
+- **PSA 10**: 38 sales, newest 2026-12-11 at $200
+- **PSA 9**: 30 sales, newest 2026-12-11 at $48
+- **PSA 8**: 15 sales, newest 2026-12-06 at $25
+- **PSA 7**: 5 sales, newest 2026-06-22 at $52
+- **PSA 6**: 3 sales, newest 2026-09-05 at $38
+- **PSA 5**: 1 sale, newest 2026-08-05 at $32
+- **CGC 10**: 18 sales, newest 2026-12-07 at $80
+- **CGC 9.5**: 16 sales, newest 2026-11-01 at $34
+- **CGC 9**: 16 sales, newest 2026-11-11 at $41
+- **CGC 8.5**: 11 sales, newest 2026-11-29 at $25
+- **CGC 8**: 5 sales, newest 2026-09-06 at $42
+- **CGC 7**: 1 sale, newest 2026-10-28 at $28
+- **BGS 9.5**: 14 sales, newest 2026-12-04 at $84
+- **BGS 9**: 7 sales, newest 2026-11-30 at $34
+- **BGS 8.5**: 4 sales, newest 2026-11-01 at $30
+- **CGC 5.5**: 1 sale, newest 2026-01-04 at $36
+- **CGC 7.5**: 2 sales, newest 2026-11-15 at $28
+- **CGC Authentic**: 2 sales, newest 2026-02-01 at $47
+- **CGC Pristine 10**: 15 sales, newest 2026-11-29 at $210
+- **PSA 8.5**: 2 sales, newest 2026-05-25 at $50
+- **SGC 10**: 2 sales, newest 2026-10-08 at $150
+- **SGC 9.5**: 2 sales, newest 2026-06-29 at $52
 
 ## 2025 Pokémon Journey Together Volcanion ex #182 Special Illustration Rare
 `volcanion-ex-journey-together-special-illustration-rare-182` · checked 2026-12-07 · -

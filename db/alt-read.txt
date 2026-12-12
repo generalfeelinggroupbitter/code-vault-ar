@@ -6645,3 +6645,5 @@ rayquaza-call-of-legends-sl10-holo | MACHINE-FAIL | 2026-12-12 | no exact match 
 rayquaza-vmax-japanese-vmax-climax-csr-252 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
 registeel-japanese-mirage-forest-gold-star-1st-edition-076 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: 2005 Pokemon Mirage Forest Japanese Holo Registeel Gold Star #076
 roserade-diamond-pearl-holo-13 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
+roserade-diamond-pearl-reverse-holo-13 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 7 from Alt; pop 18 grades
+salamence-ex-journey-together-special-illustration-rare-187 | ONEREAD-DONE | 2026-12-12 | replaced 18 sales of the last 12 months with 170 from Alt; pop 34 grades
