@@ -6521,3 +6521,5 @@ manaphy-pop-series-9-holo-2 | ONEREAD-DONE | 2026-12-12 | replaced 3 sales of th
 mankey-shiny-japanese-shiny-treasure-276 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 18 from Alt; pop 16 grades
 marnie-japanese-shiny-star-v-full-art-198 | ONEREAD-DONE | 2026-12-12 | replaced 2 sales of the last 12 months with 67 from Alt; pop 27 grades
 mega-gardevoir-ex-sar-japanese-mega-symphonia-87 | ONEREAD-DONE | 2026-12-12 | replaced 16 sales of the last 12 months with 111 from Alt; pop 31 grades
+mega-gardevoir-ex-ur-japanese-mega-symphonia-92 | ONEREAD-DONE | 2026-12-12 | replaced 2 sales of the last 12 months with 79 from Alt; pop 27 grades
+mega-latias-ex-sar-japanese-mega-symphonia-88 | ONEREAD-DONE | 2026-12-12 | replaced 3 sales of the last 12 months with 131 from Alt; pop 26 grades
