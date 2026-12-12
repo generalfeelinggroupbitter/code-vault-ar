@@ -112,17 +112,23 @@
   const bakOp = async (mode, fn) => { const db = await bak(); return new Promise((res) => { const t = db.transaction("acct", mode), st = t.objectStore("acct"), q = fn(st); t.oncomplete = () => res(q && q.result); t.onerror = () => res(null); }); };
   const idbClear = async () => { const db = await idb(); return new Promise((res) => { const t = db.transaction("slabs", "readwrite"); t.objectStore("slabs").clear(); t.oncomplete = res; t.onerror = res; }); };
   const MINE = (k) => SYNC_KEYS(k) || k.startsWith("cv.vlist") || k === "cv.plan" || k === "cv.planUntil" || k === "cv.planCheck" || k === "cv.ref";
+  // 12 Dec 19:29 (owner: "there is already an uploaded slab"): the AR photo gallery on this phone belongs to an account too
+  const gdb = () => new Promise((res, rej) => { const r = indexedDB.open("codevault-gallery", 1); r.onupgradeneeded = () => r.result.createObjectStore("posts", { keyPath: "id" }); r.onsuccess = () => res(r.result); r.onerror = () => rej(r.error); });
+  const gAll = async () => { const d = await gdb(); return new Promise((res) => { const q = d.transaction("posts", "readonly").objectStore("posts").getAll(); q.onsuccess = () => res(q.result || []); q.onerror = () => res([]); }); };
+  const gClear = async () => { const d = await gdb(); return new Promise((res) => { const t = d.transaction("posts", "readwrite"); t.objectStore("posts").clear(); t.oncomplete = res; t.onerror = res; }); };
+  const gPut = async (v) => { const d = await gdb(); return new Promise((res) => { const t = d.transaction("posts", "readwrite"); t.objectStore("posts").put(v); t.oncomplete = res; t.onerror = res; }); };
   async function switchAccount(oldUid) {
     const ls = {}; for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (k && MINE(k)) ls[k] = localStorage.getItem(k); }
-    let slabs = []; try { slabs = await idbAll(); } catch (e) {}
-    if (oldUid) { try { await bakOp("readwrite", (st) => st.put({ uid: oldUid, ls, slabs, at: Date.now() })); } catch (e) {} }
+    let slabs = [], photos = []; try { slabs = await idbAll(); } catch (e) {} try { photos = await gAll(); } catch (e) {}
+    if (oldUid) { try { await bakOp("readwrite", (st) => st.put({ uid: oldUid, ls, slabs, photos, at: Date.now() })); } catch (e) {} }
     Object.keys(ls).forEach((k) => { if (k !== "cv.ref") try { localStorage.removeItem(k); } catch (e) {} });
-    try { await idbClear(); } catch (e) {} reset();
+    try { await idbClear(); } catch (e) {} try { await gClear(); } catch (e) {} reset();
   }
   async function restoreAccount(uid) {
     let b = null; try { b = await bakOp("readonly", (st) => st.get(uid)); } catch (e) {} if (!b) return 0;
     Object.keys(b.ls || {}).forEach((k) => { if (localStorage.getItem(k) == null) try { localStorage.setItem(k, b.ls[k]); } catch (e) {} });
     let n = 0; try { const have = new Set((await idbAll()).map((x) => x.id)); for (const v of b.slabs || []) if (!have.has(v.id)) { await idbPut(v); n++; } } catch (e) {}
+    try { const gh = new Set((await gAll()).map((x) => x.id)); for (const v of b.photos || []) if (!gh.has(v.id)) await gPut(v); } catch (e) {}
     try { await bakOp("readwrite", (st) => st.delete(uid)); } catch (e) {} return n;
   }
 
