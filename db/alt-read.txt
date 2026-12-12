@@ -6689,3 +6689,5 @@ treecko-team-rocket-returns-gold-star-109 | ONEREAD-DONE | 2026-12-13 | replaced
 tyranitar-ex-pop-series-1-holo-17 | ONEREAD-DONE | 2026-12-13 | replaced 36 sales of the last 12 months with 57 from Alt; pop 35 grades
 tyranitar-japanese-reviving-legends-unlimited-super-rare-44 | ONEREAD-DONE | 2026-12-13 | replaced 8 sales of the last 12 months with 11 from Alt; pop 11 grades
 umbreon-ex-prismatic-evolutions-special-illustration-rare-161 | ONEREAD-DONE | 2026-12-13 | replaced 120 sales of the last 12 months with 237 from Alt; pop 41 grades
+umbreon-gold-star-celebrations-classic-collection-holo-17 | ONEREAD-DONE | 2026-12-13 | replaced 120 sales of the last 12 months with 196 from Alt; pop 40 grades
+umbreon-japanese-ruler-of-the-black-flame-70 | ONEREAD-DONE | 2026-12-13 | replaced 1 sales of the last 12 months with 76 from Alt; pop 19 grades

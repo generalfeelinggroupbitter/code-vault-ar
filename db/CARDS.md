@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 293818 verified sales. Updated 2026-12-13. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 293969 verified sales. Updated 2026-12-13. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -53300,15 +53300,31 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 4 sales, newest 2026-10-06 at $250
 
 ## 2021 Pokémon Celebrations Classic Collection Umbreon Gold Star #17/17 Holo
-`umbreon-gold-star-celebrations-classic-collection-holo-17` · checked 2026-12-06 · eBay (3-year)
+`umbreon-gold-star-celebrations-classic-collection-holo-17` · checked 2026-12-13 · eBay (3-year), https://alt.xyz/itm/c24dd81b-7cdc-4d81-9181-c42e81eba419/sold
 
-- **PSA 10**: 83 sales, newest 2026-11-30 at $324
-- **PSA 9**: 27 sales, newest 2026-11-26 at $82
-- **CGC 10**: 2 sales, newest 2026-11-30 at $98
-- **CGC 9.5**: 1 sale, newest 2026-11-16 at $62
-- **CGC 9**: 2 sales, newest 2026-12-02 at $70
-- **BGS 9.5**: 1 sale, newest 2026-11-30 at $91
-- **CGC Pristine 10**: 4 sales, newest 2026-12-01 at $325
+- **PSA 10**: 14 sales, newest 2026-12-11 at $280
+- **PSA 9**: 16 sales, newest 2026-12-11 at $100
+- **PSA 8**: 16 sales, newest 2026-12-08 at $66
+- **PSA 7**: 5 sales, newest 2026-09-20 at $66
+- **PSA 1**: 7 sales, newest 2026-11-10 at $115
+- **CGC 10**: 14 sales, newest 2026-12-05 at $118
+- **CGC 9.5**: 16 sales, newest 2026-12-06 at $70
+- **CGC 9**: 16 sales, newest 2026-12-10 at $33
+- **CGC 8.5**: 14 sales, newest 2026-12-06 at $59
+- **CGC 8**: 5 sales, newest 2026-11-29 at $49
+- **CGC 7**: 1 sale, newest 2026-03-11 at $68
+- **BGS 10**: 8 sales, newest 2026-10-29 at $799
+- **BGS 9.5**: 11 sales, newest 2026-10-26 at $125
+- **BGS 9**: 1 sale, newest 2026-08-18 at $110
+- **BGS 8.5**: 3 sales, newest 2026-10-10 at $100
+- **BGS Black Label 10**: 2 sales, newest 2026-08-09 at $5,160
+- **CGC 6**: 1 sale, newest 2025-12-19 at $60
+- **CGC 7.5**: 1 sale, newest 2026-12-06 at $59
+- **CGC Authentic**: 6 sales, newest 2026-11-29 at $38
+- **CGC Pristine 10**: 16 sales, newest 2026-12-11 at $300
+- **SGC 10**: 14 sales, newest 2026-09-16 at $140
+- **SGC 9**: 4 sales, newest 2026-05-02 at $80
+- **SGC 9.5**: 5 sales, newest 2026-08-15 at $105
 
 ## 2021 Pokémon Chilling Reign Blaziken VMAX #201/198 Alternate Art
 `blaziken-vmax-chilling-reign-alt-art-201` · checked 2026-12-09 · https://alt.xyz/itm/96282d0e-0bf0-4445-9e5b-fcf56a4daec7/sold
@@ -56791,9 +56807,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-07-20 at $39
 
 ## 2023 Pokémon Japanese Ruler of the Black Flame Umbreon #70 Holo
-`umbreon-japanese-ruler-of-the-black-flame-70` · checked 2026-12-07 · -
+`umbreon-japanese-ruler-of-the-black-flame-70` · checked 2026-12-13 · https://alt.xyz/itm/09ebf339-3feb-4add-82bb-5a15c2c87a41/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-23 at $64
+- **PSA 10**: 16 sales, newest 2026-11-23 at $64
+- **PSA 9**: 2 sales, newest 2026-07-30 at $23
+- **PSA 8**: 1 sale, newest 2026-04-04 at $17
+- **CGC 10**: 15 sales, newest 2026-11-15 at $9
+- **CGC 9.5**: 6 sales, newest 2026-10-25 at $7
+- **CGC 9**: 11 sales, newest 2026-09-06 at $11
+- **CGC 8.5**: 5 sales, newest 2026-09-23 at $9
+- **CGC 8**: 3 sales, newest 2026-09-13 at $8
+- **BGS 10**: 1 sale, newest 2026-01-26 at $58
+- **CGC Pristine 10**: 16 sales, newest 2026-11-30 at $18
 
 ## 2023 Pokémon Japanese Shiny Treasure ex Charizard ex #115 Holo
 `charizard-ex-holo-japanese-shiny-treasure-115` · checked 2026-12-12 · https://alt.xyz/itm/eee8d692-5672-4632-9e96-b0867589b232/sold
