@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 274905 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 275022 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -50840,10 +50840,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-11-19 at $525
 
 ## 2012 Pokémon Japanese Black & White Promo Rayquaza EX #145 Holo (Super Rare Card Set Get!)
-`rayquaza-ex-bw-promo-145-jp` · checked 2026-12-03 · Alt, Card Ladder, Fanatics, Heritage, PokeInvest, eBay (3-year)
+`rayquaza-ex-bw-promo-145-jp` · checked 2026-12-12 · Alt, Card Ladder, Fanatics, Heritage, PokeInvest, eBay (3-year), https://alt.xyz/itm/38595218-bd4a-4e3e-9a9e-824f2b490e3c/sold
 
-- **PSA 10**: 11 sales, newest 2026-10-29 at $159,049
-- **PSA 9**: 8 sales, newest 2026-09-26 at $39,999
+- **PSA 10**: 12 sales, newest 2026-12-09 at $151,100
+- **PSA 9**: 10 sales, newest 2026-09-26 at $39,999
 - PSA 8: *none found*
 - **PSA 7**: 4 sales, newest 2026-08-30 at $11,400
 - **PSA 6**: 1 sale, newest 2024-07 at $900
@@ -50853,9 +50853,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 2**: 1 sale, newest 2026-02-28 at $3,000
 - PSA 1: *none found*
 - **CGC 9**: 1 sale, newest 2024-07 at $2,650
+- **BGS 9**: 1 sale, newest 2026-08-20 at $17,400
 - **BGS 5**: 1 sale, newest 2026-11-22 at $6,300
 - **CGC 2.5**: 2 sales, newest 2025-02-03 at $720
-- **PSA 8.5**: 1 sale, newest 2026-06-17 at $15,010
+- **PSA 8.5**: 1 sale, newest 2026-06-16 at $15,010
 
 ## 2014 Pokémon Japanese XY Promo Center Battle Charizard EX #75
 `battle-charizard-ex-xy-promo-center-75` · checked 2026-12-11 · https://alt.xyz/itm/a61fdea2-0ee2-4a87-a1d6-724f672e1a62/sold
@@ -54434,9 +54435,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 2 sales, newest 2026-08-28 at $40
 
 ## 2023 Pokémon Crown Zenith Riolu #GG26 Galarian Gallery
-`riolu-crown-zenith-gg26` · checked 2026-12-06 · Fanatics Collect, Goldin, Heritage
+`riolu-crown-zenith-gg26` · checked 2026-12-12 · Fanatics Collect, Goldin, Heritage, https://alt.xyz/itm/faf94c8d-574b-4508-b97a-c05120da1c71/sold
 
-- **CGC Pristine 10**: 1 sale, newest 2026-11-20 at $290
+- **PSA 10**: 16 sales, newest 2026-12-02 at $289
+- **PSA 9**: 12 sales, newest 2026-12-06 at $30
+- **PSA 8**: 16 sales, newest 2026-11-13 at $22
+- **PSA 7**: 7 sales, newest 2026-11-07 at $15
+- **PSA 6**: 2 sales, newest 2026-01-13 at $15
+- **CGC 10**: 16 sales, newest 2026-11-14 at $22
+- **CGC 9.5**: 10 sales, newest 2026-10-20 at $23
+- **CGC 9**: 16 sales, newest 2026-12-06 at $10
+- **CGC 8.5**: 6 sales, newest 2026-11-26 at $14
+- **CGC 8**: 6 sales, newest 2026-11-29 at $23
+- **CGC 7.5**: 2 sales, newest 2026-10-30 at $20
+- **CGC Pristine 10**: 5 sales, newest 2026-09-02 at $225
 
 ## 2023 Pokémon Crown Zenith Suicune V #GG38 Galarian Gallery
 `suicune-v-crown-zenith-gg38` · checked 2026-12-11 · Alt (90-day), Fanatics Collect, Goldin, Heritage, https://alt.xyz/itm/2ee5c63b-c33f-450a-bd04-3560f9551c3d/sold
