@@ -6685,3 +6685,5 @@ torterra-japanese-intense-fight-in-the-destroyed-sky-unlimited-holo-59 | ONEREAD
 torterra-lv-x-diamond-pearl-holo-122 | ONEREAD-DONE | 2026-12-13 | replaced 147 sales of the last 12 months with 128 from Alt; pop 46 grades
 treecko-japanese-rocket-gang-strikes-back-gold-star-011 | ONEREAD-DONE | 2026-12-13 | replaced 3 sales of the last 12 months with 10 from Alt; pop 17 grades
 treecko-japanese-rocket-gang-strikes-back-gold-star-1st-edition-011 | ONEREAD-DONE | 2026-12-13 | replaced 4 sales of the last 12 months with 22 from Alt; pop 28 grades
+treecko-team-rocket-returns-gold-star-109 | ONEREAD-DONE | 2026-12-13 | replaced 23 sales of the last 12 months with 178 from Alt; pop 49 grades
+tyranitar-ex-pop-series-1-holo-17 | ONEREAD-DONE | 2026-12-13 | replaced 36 sales of the last 12 months with 57 from Alt; pop 35 grades

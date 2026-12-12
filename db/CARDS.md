@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 293522 verified sales. Updated 2026-12-13. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 293698 verified sales. Updated 2026-12-13. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -35823,18 +35823,39 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC Authentic**: 1 sale, newest 2026-09-06 at $3,480
 
 ## 2004 Pokémon EX Team Rocket Returns Gold Star Treecko #109 Holo
-`treecko-team-rocket-returns-gold-star-109` · checked 2026-12-07 · eBay (3-year)
+`treecko-team-rocket-returns-gold-star-109` · checked 2026-12-13 · eBay (3-year), https://alt.xyz/itm/57120644-a814-49f3-8016-2e5a9eb21e5d/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-20 at $174,000
-- **PSA 9**: 4 sales, newest 2026-12-02 at $12,600
-- **PSA 8**: 2 sales, newest 2026-12-03 at $8,400
-- **PSA 7**: 2 sales, newest 2026-11-30 at $8,600
-- **PSA 6**: 2 sales, newest 2026-12-02 at $5,650
-- **PSA 5**: 1 sale, newest 2026-11-30 at $4,560
-- **PSA 4**: 2 sales, newest 2026-12-03 at $4,300
-- **PSA 3**: 4 sales, newest 2026-09-26 at $3,500
-- **PSA 2**: 6 sales, newest 2026-11-11 at $3,450
-- **PSA 1**: 1 sale, newest 2026-06-01 at $3,400
+- **PSA 10**: 10 sales, newest 2026-11-19 at $194,286
+- **PSA 9**: 16 sales, newest 2026-12-03 at $13,802
+- **PSA 8**: 16 sales, newest 2026-12-06 at $7,800
+- **PSA 7**: 13 sales, newest 2026-12-06 at $7,500
+- **PSA 6**: 13 sales, newest 2026-12-02 at $5,650
+- **PSA 5**: 14 sales, newest 2026-12-06 at $3,900
+- **PSA 4**: 16 sales, newest 2026-12-10 at $3,726
+- **PSA 3**: 14 sales, newest 2026-11-04 at $4,500
+- **PSA 2**: 9 sales, newest 2026-11-11 at $3,450
+- **PSA 1**: 11 sales, newest 2026-12-03 at $3,120
+- **CGC 9.5**: 1 sale, newest 2026-04-05 at $5,520
+- **CGC 9**: 5 sales, newest 2026-11-01 at $8,999
+- **CGC 8.5**: 2 sales, newest 2026-08-31 at $5,747
+- **CGC 8**: 3 sales, newest 2026-11-29 at $5,710
+- **BGS 9**: 6 sales, newest 2026-11-15 at $8,200
+- **BGS 8.5**: 3 sales, newest 2026-11-19 at $6,903
+- **BGS 8**: 5 sales, newest 2026-09-20 at $9,000
+- **BGS 4.5**: 1 sale, newest 2026-07-12 at $3,000
+- **BGS 6.5**: 1 sale, newest 2026-08-02 at $3,767
+- **BGS 7**: 2 sales, newest 2026-07-15 at $3,550
+- **BGS 7.5**: 4 sales, newest 2026-09-01 at $4,000
+- **CGC 2**: 1 sale, newest 2026-11-04 at $3,550
+- **CGC 2.5**: 1 sale, newest 2026-12-06 at $2,070
+- **CGC 5**: 1 sale, newest 2026-09-20 at $4,749
+- **CGC 5.5**: 1 sale, newest 2026-10-15 at $6,300
+- **CGC 6**: 1 sale, newest 2026-05-03 at $2,615
+- **CGC 6.5**: 1 sale, newest 2026-03-15 at $2,500
+- **CGC 7.5**: 2 sales, newest 2026-09-12 at $5,999
+- **CGC Pristine 10**: 1 sale, newest 2026-10-25 at $128,100
+- **PSA 1.5**: 1 sale, newest 2026-10-18 at $4,080
+- **PSA 8.5**: 6 sales, newest 2026-10-18 at $17,400
 
 ## 2004 Pokémon EX Team Rocket Returns Jumpluff #11 Holo
 `jumpluff-ex-team-rocket-returns-holo-11` · checked 2026-12-10 · https://alt.xyz/itm/2370b95d-bff3-4e86-b812-d218abfbe75c/sold
@@ -36565,17 +36586,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-11-29 at $20
 
 ## 2004 Pokémon POP Series 1 Tyranitar ex #17 Holo
-`tyranitar-ex-pop-series-1-holo-17` · checked 2026-12-05 · -
+`tyranitar-ex-pop-series-1-holo-17` · checked 2026-12-13 · https://alt.xyz/itm/dcb4f825-caf9-4dc5-9d97-36ffcb336ff7/sold
 
-- **PSA 9**: 4 sales, newest 2026-11-30 at $516
-- **PSA 8**: 9 sales, newest 2026-06-18 at $775
-- **PSA 7**: 10 sales, newest 2026-12-02 at $586
-- **PSA 6**: 10 sales, newest 2026-12-03 at $318
-- **PSA 5**: 6 sales, newest 2026-11-29 at $182
-- **PSA 4**: 2 sales, newest 2026-02-05 at $102
-- **PSA 3**: 1 sale, newest 2026-10-16 at $178
-- **PSA 2**: 1 sale, newest 2026-08-30 at $108
-- **PSA 1**: 7 sales, newest 2026-10-19 at $240
+- **PSA 10**: 13 sales, newest 2026-10-25 at $3,480
+- **PSA 9**: 13 sales, newest 2026-11-29 at $516
+- **PSA 8**: 13 sales, newest 2026-10-21 at $499
+- **PSA 7**: 3 sales, newest 2025-09-27 at $152
+- **PSA 6**: 6 sales, newest 2026-07-28 at $150
+- **PSA 5**: 4 sales, newest 2026-11-09 at $235
+- **PSA 4**: 2 sales, newest 2026-01-19 at $103
+- **CGC 10**: 1 sale, newest 2026-11-10 at $1,600
+- **CGC 9**: 7 sales, newest 2026-11-08 at $198
+- **CGC 8.5**: 2 sales, newest 2026-11-16 at $197
+- **BGS 10**: 1 sale, newest 2026-06-07 at $1,155
+- **BGS 9**: 5 sales, newest 2026-06-19 at $1,200
+- **CGC 6.5**: 1 sale, newest 2026-09-13 at $18
 
 ## 2005 Pokémon EX Delta Species Azumarill #19 Reverse Holo
 `azumarill-ex-delta-species-reverse-holo-19` · checked 2026-12-09 · eBay, https://alt.xyz/itm/f4acbb36-7160-4556-acc6-b515a788f27c/sold
