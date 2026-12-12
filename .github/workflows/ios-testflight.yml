@@ -10,11 +10,9 @@ name: iPhone app → TestFlight
 #   ASC_ISSUER_ID   App Store Connect issuer ID
 #   ASC_KEY_P8      the full text of the downloaded AuthKey_XXXX.p8 file
 
+# 12 Dec 2026: iPhone builds now run on Codemagic, so this old one only runs by hand (it was emailing failures on every native/ change).
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths: ["native/**", "!native/ios/**", "!native/ci_scripts/**", ".github/workflows/ios-testflight.yml"]
 
 concurrency:
   group: ios-testflight

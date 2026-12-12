@@ -676,6 +676,15 @@ body:has(.stage.wheel-open) .cvbar, body:has(.setsheet:not([hidden])) .cvbar, bo
 .acct { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 14px; border-radius: 14px; background: rgba(127,127,127,.1); font: 500 14px Poppins, sans-serif; }
 .acctdel { display: block; margin: 12px auto 4px; border: 0; background: none; color: #9a9da3; font: 700 13px Poppins, sans-serif; text-decoration: underline; cursor: pointer; }
 .gin h2 { text-wrap: balance; }
+.ghero { position: relative; height: 168px; margin: 16px auto 8px; width: 240px; }
+.ghero .glow { position: absolute; inset: 10px 0 -10px; background: radial-gradient(closest-side, rgba(232,0,18,.28), rgba(232,0,18,0)); filter: blur(6px); }
+.ghero img { position: absolute; top: 0; left: 50%; width: 86px; border-radius: 7px; box-shadow: 0 10px 24px rgba(0,0,0,.28), 0 0 0 1px rgba(0,0,0,.06); transform-origin: 50% 90%; animation: gfloat 5s ease-in-out infinite; }
+.ghero img:nth-of-type(1) { transform: translateX(-118%) rotate(-12deg); top: 12px; animation-delay: -1.6s; }
+.ghero img:nth-of-type(2) { transform: translateX(18%) rotate(12deg); top: 12px; animation-delay: -3.2s; }
+.ghero img:nth-of-type(3) { transform: translateX(-50%); z-index: 2; width: 92px; }
+@keyframes gfloat { 50% { translate: 0 -5px; } }
+@media (prefers-reduced-motion: reduce) { .ghero img { animation: none; } }
+@media (max-height: 700px) { .ghero { height: 110px; } .ghero img { width: 64px; } .ghero img:nth-of-type(3) { width: 70px; } }
 .gperks { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 14px 0 22px; }
 .gperks span { display: grid; gap: 4px; justify-items: center; padding: 12px 4px; border-radius: 16px; background: #f5f5f6; font: 700 12.5px Poppins, sans-serif; color: #55595f; }
 .gperks b { font: 900 20px/1 Poppins, sans-serif; color: #e80012; letter-spacing: -.02em; }
@@ -3742,7 +3751,7 @@ async function finishOAuth() {   // back from Google: the session arrives in the
   // 11 Dec 2026 (owner saw another account's crew): a different Google account on this phone also starts with its own crew, requests,
   // bases and chats. That list is only this phone's copy; the real one is kept online per account and comes back when you log in again.
   if (!same) { try { Object.keys(localStorage).filter((k) => k.indexOf("cv.social.") === 0).forEach((k) => localStorage.removeItem(k)); } catch (e) {} }
-  const ident = { provider: "google", uid: u ? u.id : base.uid, email: u ? u.email : base.email, gname: md.full_name || md.name || base.gname || "", gpic: md.avatar_url || md.picture || base.gpic || "" };
+  const ident = { provider: (u && u.app_metadata && u.app_metadata.provider) || base.provider || "google", uid: u ? u.id : base.uid, email: u ? u.email : base.email, gname: md.full_name || md.name || base.gname || "", gpic: md.avatar_url || md.picture || base.gpic || "" };
   if (u) sess.uid = u.id, store.set(AUTH, sess);
   store.set(ME, { visibility: "public", color: "#e80012", bio: "", ...base, ...ident });
   if (window.CVSync) {   // your account's Code Name, settings and vault come down to this phone
@@ -3807,29 +3816,33 @@ function confirmFresh(back) {
   $("gFresh").addEventListener("click", () => { $("gFresh").disabled = true; $("gFresh").textContent = "Clearing…"; wipePhone(); });
   $("gKeep").addEventListener("click", back);
 }
+const HERO = '<div class="ghero" aria-hidden="true"><span class="glow"></span><img src="icons/hero/c.jpg" alt=""><img src="icons/hero/a.jpg" alt=""><img src="icons/hero/b.jpg" alt=""></div>';   // 12 Dec (owner: "make the sign in page nicer")
 let gateMode = null;
 function showGate(mode) {
   const me = store.get(ME, {}), body = $("gateBody"); err(""); body.textContent = ""; $("gate").hidden = false; $("gate").classList.remove("ob");
   gateMode = mode || (me.code ? "login" : "signup");
   const tabs = '<div class="gtabs"><button type="button" id="gtLogin" aria-pressed="' + (gateMode === "login") + '">Log in</button><button type="button" id="gtSign" aria-pressed="' + (gateMode === "signup") + '">Sign up</button></div>';
   const verb = gateMode === "login" ? "Log in" : "Sign up";
-  const providers = '<button class="gbtn alt" id="gGoogle" type="button">' + GOOGLE + verb + " with Google</button>";
+  // 12 Dec 2026: Apple needs "Sign in with Apple" next to Google in the iPhone app (guideline 4.8). It uses the same Supabase
+  // sign-in page as Google, so it needs no new app build; it shows once Apple is switched on in Supabase (CV_APPLE_ON in config.js).
+  const providers = (window.CV_APPLE_ON ? '<button class="gbtn apple" id="gApple" type="button">' + APPLE + verb + " with Apple</button>" : "") +
+    '<button class="gbtn alt" id="gGoogle" type="button">' + GOOGLE + verb + " with Google</button>";
   if (gateMode === "login") {
     const face = canFace && store.get(KEY, "");   // 10 Dec 17:00 (owner): Face ID always on the log-in page; set up once after logging in with Google
-    body.innerHTML = tabs + "<h2>The vault's locked.</h2><p>You're the code.</p>" + (canFace ? '<button class="gbtn" id="gFace" type="button">' + FACE + "Log in with Face ID</button>" + '<div class="gor">or</div>' : "") + providers +
+    body.innerHTML = tabs + HERO + "<h2>The vault's locked.</h2><p>You're the code.</p>" + (canFace ? '<button class="gbtn red" id="gFace" type="button">' + FACE + "Log in with Face ID</button>" + '<div class="gor">or</div>' : "") + providers +
       '<label class="gremember"><input type="checkbox" id="gRemember"' + (localStorage.getItem("cv.remember") === "0" ? "" : " checked") + '> Remember me on this phone</label>';
     $("gRemember").addEventListener("change", (e) => { try { localStorage.setItem("cv.remember", e.target.checked ? "1" : "0"); } catch (er) {} });   // 11 Dec (owner): "add a remember me"
     if (canFace) $("gFace").addEventListener("click", async () => { err("");
       if (!face) { err("Face ID isn't set up on this phone yet. Log in with Google once, then turn it on in Settings › Face ID log-in."); return; }
       try { await faceLogIn(); } catch (e) { err(faceError(e)); } });
   } else {
-    body.innerHTML = tabs + "<h2>Your grails<br>deserve a vault.</h2>" +
+    body.innerHTML = tabs + HERO + "<h2>Your grails<br>deserve a vault.</h2>" +
       '<div class="gperks"><span><b>3D</b>Display</span><span><b>AR</b>Hold</span><span><b>$</b>Real comps</span></div>' + providers +
       '<p class="gnote">Next, pick your Code Name.<br>Your vault stays on this phone for now.</p>';
   }
   $("gtLogin").addEventListener("click", () => showGate("login")); $("gtSign").addEventListener("click", () => showGate("signup"));
   const pick = (who) => (gateMode === "signup" && me.code && me.onboarded ? confirmFresh(() => showGate("signup")) : viaProvider(who));
-  $("gGoogle").addEventListener("click", () => pick("google"));
+  $("gGoogle").addEventListener("click", () => pick("google")); if ($("gApple")) $("gApple").addEventListener("click", () => pick("apple"));
 }
 
 /* ---------- Welcome: Code Name, what you collect, Face ID, bases for you ---------- */
