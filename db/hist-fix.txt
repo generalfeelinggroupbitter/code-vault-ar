@@ -1244,7 +1244,7 @@ DONE	azelf-lv-x-japanese-diamond-pearl-temple-of-anger-holo
 DONE	doduo-ex-emerald-reverse-holo-45
 DONE	lickilicky-japanese-diamond-pearl-shining-darkness-holo
 DONE	heatran-japanese-diamond-pearl-heatran-half-deck-holo
-charizard-ex-obsidian-flames-special-illustration-rare-223	thin
+DONE	charizard-ex-obsidian-flames-special-illustration-rare-223
 DONE	gloria-japanese-vmax-climax-full-art-276
 DONE	gengar-ex-holo-japanese-wild-force-47
 DONE	entei-japanese-diamond-pearl-shining-darkness-holo-294
@@ -1365,7 +1365,7 @@ DONE	goldeen-master-ball-reverse-japanese-151-118
 DONE	charizard-ex-ur-gold-japanese-ruler-of-the-black-flame-139
 DONE	gengar-ex-fa-japanese-wild-force-88
 DONE	ho-oh-v-japanese-incandescent-arcana-055
-lycanroc-gx-hidden-fates-shiny-vault-sv67	thin
+DONE	lycanroc-gx-hidden-fates-shiny-vault-sv67
 DONE	jasmine-s-gaze-surging-sparks-special-illustration-rare-245
 DONE	garchomp-hidden-fates-shiny-vault-sv40
 DONE	alolan-dugtrio-ar-japanese-super-electric-breaker-116
