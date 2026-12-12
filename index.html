@@ -1381,7 +1381,7 @@ function renderList() {
   if (!g) { const ad = el("button", "vt add"); ad.type = "button"; ad.append(el("span", "", "+"), el("div", "", "Add a slab")); ad.addEventListener("click", () => openAdd()); grid.append(ad); }
 }
 $("vtMine").addEventListener("click", () => { vaultTab = "mine"; try { localStorage.setItem("cvar.vtab", vaultTab); } catch (e) {} renderList(); });
-$("vtList").addEventListener("click", () => { location.href = "list.html"; });   // 12 Dec (owner): the vault opens your vendor list too
+$("vtList").addEventListener("click", () => { location.href = (window.cvFresh ? cvFresh("list.html") : "list.html"); });   // 12 Dec (owner): the vault opens your vendor list too
 $("vtScans").addEventListener("click", () => { vaultTab = "scans"; try { localStorage.setItem("cvar.vtab", vaultTab); } catch (e) {} renderList(); });
 function renderScans(grid, hist) {
   $("vStatK").textContent = "Scan history"; $("vStatV").textContent = hist.length ? String(hist.length) : "—";
@@ -1399,7 +1399,7 @@ function renderScans(grid, hist) {
     t.append(rm);
     if (window.CVList) {   // 12 Dec (owner): a scan goes on the vendor list with its photo and comps
       const lid = e.cert ? "cert-" + e.cert : "hist-" + e.key, la = el("button", "rm vlbtn", CVList.has(lid) ? "✓ Listed" : "＋ List"); la.type = "button";
-      la.addEventListener("click", (x) => { x.stopPropagation(); if (CVList.has(lid)) { location.href = "list.html"; return; }
+      la.addEventListener("click", (x) => { x.stopPropagation(); if (CVList.has(lid)) { location.href = (window.cvFresh ? cvFresh("list.html") : "list.html"); return; }
         const d = e.info || {}, r = CVList.add({ id: lid, name: e.name || "Scanned slab", grader: e.grader || d.grader, grade: e.grade || d.grade, cert: e.cert, photo: e.thumb || "", sales: d.sales, pop: d.pop });
         la.textContent = "✓ Listed"; toast(r === "full" ? "Phone storage is full" : "Added to your vendor list"); renderList(); });
       const ac = el("div", "vacts"); rm.remove(); ac.append(la, rm); t.append(ac); }
@@ -1444,9 +1444,9 @@ const scanCv = document.createElement("canvas");
 const GUIDE = /hold your slab|point the camera|bring the label|fill the frame/i;   // alignment tips stay hidden
 function listSlab() { return realId ? (infoSlab && infoSlab.id === realId ? infoSlab : slabs.find((q) => q.id === realId)) : null; }
 function syncListBtn() { const b = $("realList"); if (!b || !window.CVList) return; b.hidden = !realId || /^cert-/.test(realId); b.disabled = false; b.textContent = realId && window.CVList.has(realId) ? "✓ Added" : "Add"; }
-$("realUp").addEventListener("click", () => { location.href = "list.html?upload=1"; });
+$("realUp").addEventListener("click", () => { location.href = (window.cvFresh ? cvFresh("list.html?upload=1") : "list.html?upload=1"); });
 $("realList").addEventListener("click", async () => {
-  const s = listSlab(), b = $("realList"); if (!window.CVList) return; if (!s) { toast("Scan a slab first, then tap Add"); return; } if (window.CVList.has(s.id)) { location.href = "list.html"; return; }
+  const s = listSlab(), b = $("realList"); if (!window.CVList) return; if (!s) { toast("Scan a slab first, then tap Add"); return; } if (window.CVList.has(s.id)) { location.href = (window.cvFresh ? cvFresh("list.html") : "list.html"); return; }
   b.disabled = true; b.textContent = "Adding…"; for (let i = 0; i < 8 && s.info && s.info.pending; i++) await new Promise((r) => setTimeout(r, 400));   // let the comps arrive first
   const d = s.info || {}; let photo = await window.CVList.thumb(s.builtin && !s.front ? "" : urlOf(s, "front"));
   if (!photo) { const c = String(d.cert || s.cert || "").replace(/\D/g, ""), h = histAll().find((x) => (c && x.cert === c) || x.name === s.name); if (h && h.thumb) photo = h.thumb; }   // 12 Dec (owner): the scan's own photo

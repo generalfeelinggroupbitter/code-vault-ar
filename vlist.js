@@ -34,7 +34,7 @@
     button: (box, get) => {
       const it = get(); if (!it || !it.id) return; const b = document.createElement("button"); b.type = "button"; b.className = "vladd";
       const draw = () => { const on = api.has(it.id); b.textContent = on ? "✓ On your vendor list · open" : "＋ Add to vendor list"; b.setAttribute("aria-pressed", String(on)); };
-      b.addEventListener("click", async (e) => { e.stopPropagation(); if (api.has(it.id)) { location.href = "list.html"; return; } b.disabled = true; b.textContent = "Adding…";
+      b.addEventListener("click", async (e) => { e.stopPropagation(); if (api.has(it.id)) { location.href = (window.cvFresh ? cvFresh("list.html") : "list.html"); return; } b.disabled = true; b.textContent = "Adding…";
         const photo = await thumb(it.src); const r = api.add({ id: it.id, name: it.name, grader: it.grader, grade: it.grade, cert: it.cert, photo, sales: it.sales, pop: it.pop }); b.disabled = false; draw();
         if (r === "full") b.textContent = "Phone storage is full"; });
       draw(); box.append(b);

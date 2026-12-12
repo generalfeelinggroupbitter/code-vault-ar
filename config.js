@@ -58,3 +58,13 @@ window.CV_SUPABASE = {
     }
   } catch (e) {}
 })();
+
+// 12 Dec 2026 (owner: the History tab didn't show in the iPhone app): GitHub lets phones keep a page for 10 minutes, and the
+// iPhone app has no service worker to refresh it, so a release could stay invisible. Opening another page of the app now
+// always asks for the newest copy (?t=<now>; offline, the service worker still serves the saved copy).
+window.cvFresh = function (page) { const u = String(page), i = u.indexOf("#"), b = i < 0 ? u : u.slice(0, i), h = i < 0 ? "" : u.slice(i); return b + (b.indexOf("?") < 0 ? "?" : "&") + "t=" + Date.now() + h; };
+document.addEventListener("click", function (e) {
+  const a = e.target && e.target.closest ? e.target.closest("a[href]") : null; if (!a || a.target === "_blank" || e.defaultPrevented) return;
+  const href = a.getAttribute("href") || ""; if (!/^[\w-]+\.html([?#].*)?$/.test(href) || /[?&]t=\d/.test(href)) return;
+  e.preventDefault(); location.href = window.cvFresh(href);
+}, true);
