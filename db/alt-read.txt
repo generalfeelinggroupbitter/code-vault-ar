@@ -6355,3 +6355,5 @@ yokohama-reopening-pikachu-promo-center-283 | ONEREAD-DONE | 2026-12-12 | replac
 charizard-bandai-carddass-vending-1996-red-prism-6 | ONEREAD-DONE | 2026-12-12 | replaced 0 sales of the last 12 months with 72 from Alt; pop 29 grades
 charizard-ex-sar-japanese-shiny-treasure-349 | ONEREAD-DONE | 2026-12-12 | replaced 5 sales of the last 12 months with 124 from Alt; pop 28 grades
 charizard-japanese-dragon-frontiers-gold-star-1st-edition-052 | ONEREAD-DONE | 2026-12-12 | replaced 4 sales of the last 12 months with 78 from Alt; pop 43 grades
+charizard-vmax-japanese-shiny-star-v-ssr-308 | ONEREAD-DONE | 2026-12-12 | replaced 21 sales of the last 12 months with 112 from Alt; pop 27 grades
+charmander-shiny-japanese-shiny-treasure-210 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 85 from Alt; pop 22 grades

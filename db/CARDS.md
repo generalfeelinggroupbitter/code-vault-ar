@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 275980 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 276155 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -51874,10 +51874,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 16 sales, newest 2026-12-06 at $186
 
 ## 2020 Pokémon Japanese Shiny Star V Charizard VMAX #308/190 SSR
-`charizard-vmax-japanese-shiny-star-v-ssr-308` · checked 2026-12-07 · -
+`charizard-vmax-japanese-shiny-star-v-ssr-308` · checked 2026-12-12 · https://alt.xyz/itm/95e0c018-c12e-43eb-9c48-4ba965b2ced9/sold
 
-- **PSA 10**: 15 sales, newest 2026-10-29 at $189
-- **PSA 9**: 37 sales, newest 2026-11-15 at $78
+- **PSA 10**: 22 sales, newest 2026-12-08 at $135
+- **PSA 9**: 38 sales, newest 2026-12-09 at $82
+- **PSA 8**: 3 sales, newest 2026-12-09 at $90
+- **PSA 6**: 2 sales, newest 2026-03-22 at $73
+- **CGC 10**: 14 sales, newest 2026-12-04 at $160
+- **CGC 9**: 1 sale, newest 2026-07-15 at $107
+- **BGS 10**: 15 sales, newest 2026-11-29 at $241
+- **BGS 9.5**: 16 sales, newest 2026-11-15 at $168
+- **BGS 9**: 2 sales, newest 2026-07-19 at $146
+- **BGS Black Label 10**: 12 sales, newest 2026-11-14 at $1,580
+- **CGC Pristine 10**: 16 sales, newest 2026-12-10 at $305
+- **PSA 8.5**: 1 sale, newest 2026-07-11 at $118
+- **SGC 10**: 1 sale, newest 2026-05-17 at $125
 
 ## 2020 Pokémon Japanese Shiny Star V Eternatus V #327 Shiny Super Rare
 `eternatus-v-japanese-shiny-star-v-327` · checked 2026-12-07 · -
@@ -55185,9 +55196,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 15 sales, newest 2026-12-10 at $492
 
 ## 2023 Pokémon Japanese Shiny Treasure ex Charmander #210 Shiny Rare
-`charmander-shiny-japanese-shiny-treasure-210` · checked 2026-12-07 · -
+`charmander-shiny-japanese-shiny-treasure-210` · checked 2026-12-12 · https://alt.xyz/itm/d060d545-c87c-43de-ba63-0b67b0999aa1/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-04 at $75
+- **PSA 10**: 16 sales, newest 2026-12-11 at $60
+- **PSA 9**: 6 sales, newest 2026-09-01 at $26
+- **PSA 8**: 2 sales, newest 2026-03-26 at $19
+- **PSA 7**: 1 sale, newest 2026-01-14 at $12
+- **CGC 10**: 16 sales, newest 2026-11-19 at $25
+- **CGC 9.5**: 3 sales, newest 2026-09-27 at $13
+- **CGC 9**: 15 sales, newest 2026-11-09 at $21
+- **CGC 8.5**: 6 sales, newest 2026-09-27 at $8
+- **CGC 8**: 1 sale, newest 2026-09-27 at $7
+- **BGS 10**: 1 sale, newest 2026-01-22 at $45
+- **BGS 9.5**: 1 sale, newest 2026-08-16 at $68
+- **CGC 7.5**: 2 sales, newest 2026-09-20 at $8
+- **CGC Pristine 10**: 15 sales, newest 2026-10-28 at $35
 
 ## 2023 Pokémon Japanese Shiny Treasure ex Gardevoir ex #348/190 SAR
 `gardevoir-ex-sar-japanese-shiny-treasure-348` · checked 2026-12-07 · -
