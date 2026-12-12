@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 273875 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 273968 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -8029,11 +8029,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 12 sales, newest 2026-10-08 at $289
 
 ## 1998 Pokémon Japanese Vending Series 3 Bill's PC
-`bills-pc-japanese-vending-series-3` · checked 2026-12-05 · Heritage, eBay
+`bills-pc-japanese-vending-series-3` · checked 2026-12-12 · Heritage, eBay, https://alt.xyz/itm/24de9331-cd78-410f-aca4-f01979d326d9/sold
 
-- **PSA 10**: 2 sales, newest 2026-09-03 at $1,500
+- **PSA 10**: 14 sales, newest 2026-10-26 at $1,700
+- **PSA 9**: 16 sales, newest 2026-11-02 at $475
+- **PSA 8**: 12 sales, newest 2026-12-08 at $235
+- **PSA 7**: 7 sales, newest 2026-12-06 at $72
+- **PSA 6**: 3 sales, newest 2026-11-15 at $26
+- **PSA 5**: 3 sales, newest 2026-12-07 at $99
+- **PSA 4**: 1 sale, newest 2026-10-18 at $20
 - **CGC 9**: 1 sale, newest 2025-05-27 at $77
-- **CGC 8.5**: 1 sale, newest 2026-11-06 at $60
+- **BGS 9.5**: 1 sale, newest 2026-10-29 at $410
+- **BGS 8.5**: 2 sales, newest 2026-03-04 at $50
 
 ## 1998 Pokémon Japanese Vending Series 3 Cubone #104
 `cubone-japanese-vending-series-3-104` · checked 2026-12-09 · Alt, Fanatics, Goldin, eBay, eBay (3-year), https://alt.xyz/itm/c318d7ad-1017-4386-9e34-1c7bbceb41d3/sold
@@ -48055,9 +48062,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 7 sales, newest 2026-11-26 at $200
 
 ## 2007 Pokémon Japanese World Champions Pack Gold Star Flareon #011 Holo 1st Edition
-`flareon-japanese-world-champions-pack-gold-star-1st-edition-011` · checked 2026-12-05 · -
+`flareon-japanese-world-champions-pack-gold-star-1st-edition-011` · checked 2026-12-12 · https://alt.xyz/itm/13fbde44-1f5b-4ef8-a639-6c341c4a1d75/sold
 
-- **PSA 9**: 1 sale, newest 2026-11-09 at $5,760
+- **PSA 10**: 9 sales, newest 2026-10-29 at $25,800
+- **PSA 9**: 10 sales, newest 2026-11-08 at $5,760
+- **PSA 8**: 5 sales, newest 2026-11-28 at $2,701
+- **PSA 7**: 1 sale, newest 2026-02-09 at $1,077
+- **PSA 5**: 1 sale, newest 2026-07-20 at $1,152
+- **PSA 4**: 1 sale, newest 2026-12-06 at $2,046
+- **PSA 3**: 2 sales, newest 2026-06-16 at $1,600
+- **PSA 1**: 1 sale, newest 2026-06-02 at $1,500
+- **CGC 8.5**: 1 sale, newest 2026-08-23 at $1,703
+- **BGS 9**: 4 sales, newest 2026-10-10 at $3,600
+- **BGS 8**: 2 sales, newest 2026-01-23 at $1,600
+- **BGS 6**: 1 sale, newest 2026-12-06 at $2,000
 
 ## 2007 Pokémon Japanese World Champions Pack Gold Star Jolteon #027 Holo 1st Edition
 `jolteon-japanese-world-champions-pack-gold-star-1st-edition-027` · checked 2026-12-05 · -
