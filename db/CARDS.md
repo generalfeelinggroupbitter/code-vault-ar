@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 291388 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 291545 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -51145,15 +51145,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-11-01 at $38
 
 ## 2009 Pokémon Platinum Shaymin Lv.X Holo #126
-`shaymin-lv-x-platinum-126-holo` · checked 2026-12-07 · -
+`shaymin-lv-x-platinum-126-holo` · checked 2026-12-12 · https://alt.xyz/itm/112daff4-593b-460d-a28a-8781b351af46/sold
 
-- **PSA 10**: 1 sale, newest 2026-06-30 at $35,000
-- **PSA 9**: 9 sales, newest 2026-11-19 at $1,037
-- **PSA 8**: 10 sales, newest 2026-11-15 at $400
-- **PSA 7**: 1 sale, newest 2026-09-24 at $160
-- **CGC 9**: 4 sales, newest 2026-11-29 at $119
-- **CGC 8.5**: 8 sales, newest 2026-10-26 at $153
-- **CGC 5**: 1 sale, newest 2026-06-02 at $57
+- **PSA 10**: 2 sales, newest 2026-06-30 at $35,000
+- **PSA 9**: 12 sales, newest 2026-11-19 at $1,037
+- **PSA 8**: 13 sales, newest 2026-12-07 at $243
+- **PSA 7**: 11 sales, newest 2026-11-22 at $156
+- **PSA 6**: 6 sales, newest 2026-10-16 at $281
+- **PSA 4**: 2 sales, newest 2026-10-10 at $120
+- **PSA 2**: 2 sales, newest 2026-10-10 at $100
+- **PSA 1**: 1 sale, newest 2026-04-09 at $180
+- **CGC 9**: 5 sales, newest 2026-11-29 at $119
+- **CGC 8.5**: 12 sales, newest 2026-10-26 at $153
+- **CGC 8**: 6 sales, newest 2026-09-28 at $120
+- **CGC 7**: 6 sales, newest 2026-10-05 at $129
+- **BGS 8.5**: 1 sale, newest 2026-04-30 at $83
+- **CGC 5.5**: 1 sale, newest 2026-06-02 at $57
+- **CGC 7.5**: 1 sale, newest 2026-05-31 at $69
 
 ## 2009 Pokémon Platinum Supreme Victors Charizard G Lv.X Holo #143
 `charizard-g-lv-x-platinum-supreme-victors-143-holo` · checked 2026-12-11 · https://alt.xyz/itm/b1cbc840-3082-4b39-b0e6-616695a25b7c/sold
@@ -57425,9 +57433,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 16 sales, newest 2026-11-30 at $59
 
 ## 2024 Pokémon Japanese Cyber Judge Shiftry #72 AR
-`shiftry-ar-japanese-cyber-judge-72` · checked 2026-12-07 · -
+`shiftry-ar-japanese-cyber-judge-72` · checked 2026-12-12 · https://alt.xyz/itm/6af6bb06-b19a-4173-b530-c87a3338dd9e/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-03 at $60
+- **PSA 10**: 16 sales, newest 2026-12-03 at $60
+- **PSA 9**: 13 sales, newest 2026-10-23 at $13
+- **PSA 8**: 4 sales, newest 2026-09-22 at $20
+- **PSA 5**: 1 sale, newest 2026-05-24 at $11
+- **CGC 10**: 16 sales, newest 2026-12-06 at $15
+- **CGC 9.5**: 6 sales, newest 2026-12-09 at $4
+- **CGC 9**: 16 sales, newest 2026-10-27 at $4
+- **CGC 8.5**: 3 sales, newest 2026-04-21 at $12
+- **CGC 8**: 1 sale, newest 2026-08-03 at $8
+- **CGC 7**: 2 sales, newest 2026-07-16 at $2
+- **BGS 10**: 3 sales, newest 2026-09-21 at $16
+- **BGS 9.5**: 10 sales, newest 2026-12-02 at $22
+- **BGS 8.5**: 1 sale, newest 2026-03-01 at $8
+- **BGS Black Label 10**: 1 sale, newest 2026-09-04 at $480
+- **CGC 7.5**: 1 sale, newest 2026-09-21 at $6
+- **CGC Pristine 10**: 16 sales, newest 2026-12-06 at $16
+- **SGC 10**: 1 sale, newest 2026-08-27 at $30
 
 ## 2024 Pokémon Japanese Mask of Change Tatsugiri #112 AR
 `tatsugiri-ar-japanese-mask-of-change-112` · checked 2026-12-12 · https://alt.xyz/itm/2b2910bf-01df-465b-b968-b962f0981413/sold
