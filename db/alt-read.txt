@@ -6349,3 +6349,5 @@ tohoku-poke-center-grand-opening-pikachu-120 | ONEREAD-DONE | 2026-12-12 | repla
 totodile-japanese-hgss-campaign-promo-holo-7 | ONEREAD-DONE | 2026-12-12 | replaced 3 sales of the last 12 months with 52 from Alt; pop 24 grades
 typhlosion-japanese-base-expansion-pack-1st-edition-holo-106 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 62 from Alt; pop 26 grades
 tyranitar-japanese-base-expansion-pack-1st-edition-holo-127 | ONEREAD-DONE | 2026-12-12 | replaced 31 sales of the last 12 months with 68 from Alt; pop 20 grades
+umbreon-undaunted-nightfall-theme-deck-holo-10 | ONEREAD-DONE | 2026-12-12 | replaced 28 sales of the last 12 months with 49 from Alt; pop 26 grades
+vileplume-japanese-base-expansion-pack-1st-edition-holo-100 | ONEREAD-DONE | 2026-12-12 | replaced 2 sales of the last 12 months with 73 from Alt; pop 25 grades

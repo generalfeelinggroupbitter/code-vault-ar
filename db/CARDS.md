@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 275542 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 275634 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20293,10 +20293,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-06-16 at $202
 
 ## 2001 Pokémon Japanese Base Expansion Pack (PSA: Expedition) Vileplume #100 Holo 1st Edition
-`vileplume-japanese-base-expansion-pack-1st-edition-holo-100` · checked 2026-12-04 · Fanatics Collect
+`vileplume-japanese-base-expansion-pack-1st-edition-holo-100` · checked 2026-12-12 · Fanatics Collect, https://alt.xyz/itm/5cf8970e-2eaa-48b0-b84b-d2e2eb3bf0ce/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-16 at $552
-- **PSA 8**: 1 sale, newest 2026-11-30 at $72
+- **PSA 10**: 14 sales, newest 2026-11-15 at $552
+- **PSA 9**: 16 sales, newest 2026-12-06 at $136
+- **PSA 8**: 7 sales, newest 2026-11-29 at $72
+- **PSA 7**: 3 sales, newest 2026-11-21 at $80
+- **PSA 6**: 3 sales, newest 2026-08-06 at $44
+- **PSA 5**: 2 sales, newest 2026-11-15 at $31
+- **CGC 10**: 4 sales, newest 2026-09-06 at $230
+- **CGC 9.5**: 1 sale, newest 2026-04-08 at $100
+- **CGC 8.5**: 1 sale, newest 2026-01-11 at $50
+- **CGC 8**: 7 sales, newest 2026-11-15 at $56
+- **CGC 7**: 2 sales, newest 2026-11-01 at $44
+- **BGS 9**: 1 sale, newest 2025-12-23 at $50
+- **CGC 6**: 2 sales, newest 2026-11-08 at $31
+- **CGC 6.5**: 3 sales, newest 2026-09-20 at $34
+- **CGC 7.5**: 1 sale, newest 2026-11-01 at $46
+- **CGC Authentic**: 1 sale, newest 2026-10-04 at $29
+- **CGC Pristine 10**: 5 sales, newest 2026-11-04 at $700
 
 ## 2001 Pokémon Japanese CoroCoro Comics Promo Shining Mew #151 Holo
 `shining-mew-corocoro-comics-promo-151` · checked 2026-12-05 · -
@@ -50594,15 +50609,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-06-20 at $700
 
 ## 2010 Pokémon Heartgold & Soulsilver Undaunted #10 Umbreon Nightfall Theme Deck
-`umbreon-undaunted-nightfall-theme-deck-holo-10` · checked 2026-12-08 · -
+`umbreon-undaunted-nightfall-theme-deck-holo-10` · checked 2026-12-12 · https://alt.xyz/itm/9878ce94-b870-4c75-9140-77158efc577d/sold
 
 - **PSA 10**: 1 sale, newest 2026-04-26 at $3,240
 - **PSA 9**: 10 sales, newest 2026-10-13 at $535
-- **PSA 8**: 8 sales, newest 2026-11-15 at $245
+- **PSA 8**: 9 sales, newest 2026-11-15 at $245
+- **PSA 7**: 12 sales, newest 2026-12-03 at $151
+- **PSA 6**: 4 sales, newest 2026-10-07 at $52
+- **PSA 4**: 1 sale, newest 2026-05-18 at $30
 - **CGC 10**: 2 sales, newest 2026-09-25 at $499
 - **CGC 9**: 2 sales, newest 2026-09-26 at $82
-- **CGC 8.5**: 3 sales, newest 2026-10-20 at $250
+- **CGC 8.5**: 2 sales, newest 2026-09-28 at $40
 - **CGC 8**: 2 sales, newest 2026-10-01 at $70
+- **CGC 7**: 1 sale, newest 2026-09-30 at $24
+- **CGC 4.5**: 1 sale, newest 2026-11-29 at $12
+- **CGC 6.5**: 1 sale, newest 2026-10-01 at $20
+- **CGC Authentic**: 1 sale, newest 2026-02-20 at $30
 
 ## 2010 Pokémon Heartgold & Soulsilver Undaunted #10 Umbreon Reverse Holo
 `umbreon-undaunted-reverse-holo-10` · checked 2026-12-08 · -
