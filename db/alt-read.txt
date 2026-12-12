@@ -6665,3 +6665,5 @@ snover-mysterious-treasures-reverse-holo-101 | ONEREAD-DONE | 2026-12-12 | repla
 spheal-ar-japanese-super-electric-breaker-111 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 117 from Alt; pop 28 grades
 squirtle-stellar-crown-special-illustration-rare-148 | ONEREAD-DONE | 2026-12-12 | replaced 0 sales of the last 12 months with 179 from Alt; pop 35 grades
 staraptor-japanese-diamond-pearl-space-time-creation-holo | ONEREAD-DONE | 2026-12-12 | replaced 8 sales of the last 12 months with 7 from Alt; pop 12 grades
+starmie-v-astral-radiance-trainer-gallery-tg13 | ONEREAD-DONE | 2026-12-12 | replaced 4 sales of the last 12 months with 178 from Alt; pop 38 grades
+steelix-ar-japanese-future-flash-74 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 107 from Alt; pop 27 grades

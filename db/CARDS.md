@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 292422 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 292702 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -54374,11 +54374,34 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 1 sale, newest 2026-03-15 at $55
 
 ## 2022 Pokémon Astral Radiance Starmie V #TG13/TG30 Trainer Gallery
-`starmie-v-astral-radiance-trainer-gallery-tg13` · checked 2026-12-06 · eBay (3-year), Alt (90 days, set search), Fanatics Collect (set search), Heritage archive (set search), Goldin (set search, no results)
+`starmie-v-astral-radiance-trainer-gallery-tg13` · checked 2026-12-12 · eBay (3-year), Alt (90 days, set search), Fanatics Collect (set search), Heritage archive (set search), Goldin (set search, no results), https://alt.xyz/itm/3b147376-19e5-4048-93b3-5f8326441e06/sold
 
-- **PSA 10**: 14 sales, newest 2026-10-28 at $250
-- **PSA 9**: 10 sales, newest 2026-10-09 at $125
-- **PSA 8**: 4 sales, newest 2025-02-17 at $89
+- **PSA 10**: 27 sales, newest 2026-12-11 at $325
+- **PSA 9**: 24 sales, newest 2026-12-12 at $95
+- **PSA 8**: 18 sales, newest 2026-12-10 at $77
+- **PSA 7**: 7 sales, newest 2026-10-25 at $84
+- **PSA 6**: 4 sales, newest 2026-11-21 at $115
+- **PSA 5**: 1 sale, newest 2026-11-01 at $76
+- **PSA 4**: 1 sale, newest 2026-04-30 at $82
+- **PSA 1**: 2 sales, newest 2026-08-06 at $90
+- **CGC 10**: 14 sales, newest 2026-11-30 at $149
+- **CGC 9.5**: 14 sales, newest 2026-11-24 at $82
+- **CGC 9**: 16 sales, newest 2026-11-23 at $120
+- **CGC 8.5**: 14 sales, newest 2026-10-18 at $94
+- **CGC 8**: 5 sales, newest 2026-07-19 at $91
+- **CGC 7**: 2 sales, newest 2026-11-15 at $84
+- **BGS 10**: 1 sale, newest 2026-02-23 at $626
+- **BGS 9.5**: 8 sales, newest 2026-06-23 at $247
+- **BGS 9**: 6 sales, newest 2026-12-09 at $81
+- **BGS 8**: 1 sale, newest 2026-03-09 at $85
+- **CGC 5.5**: 1 sale, newest 2026-10-25 at $72
+- **CGC 6**: 1 sale, newest 2026-08-23 at $82
+- **CGC 7.5**: 2 sales, newest 2026-09-22 at $145
+- **CGC Authentic**: 9 sales, newest 2026-12-06 at $250
+- **CGC Pristine 10**: 16 sales, newest 2026-11-30 at $320
+- **SGC 10**: 2 sales, newest 2026-11-07 at $130
+- **SGC 8.5**: 3 sales, newest 2026-10-02 at $80
+- **SGC 9.5**: 3 sales, newest 2026-05-09 at $125
 
 ## 2022 Pokémon Brilliant Stars Charizard V #154 Alternate Art
 `charizard-v-brilliant-stars-154` · checked 2026-12-11 · Fanatics Collect, Goldin, Heritage, eBay, https://alt.xyz/itm/5c6f32ee-7bc2-46ac-9d4e-ea0208134ef4/sold
@@ -56053,9 +56076,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 9 sales, newest 2026-12-10 at $40
 
 ## 2023 Pokémon Japanese Future Flash Steelix #74 AR
-`steelix-ar-japanese-future-flash-74` · checked 2026-12-07 · -
+`steelix-ar-japanese-future-flash-74` · checked 2026-12-12 · https://alt.xyz/itm/f2eb7b4a-93d9-4ef3-bae3-c4e041f0e553/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-26 at $55
+- **PSA 10**: 16 sales, newest 2026-12-11 at $39
+- **PSA 9**: 11 sales, newest 2026-11-02 at $11
+- **PSA 8**: 1 sale, newest 2026-03-08 at $10
+- **PSA 4**: 1 sale, newest 2026-02-02 at $18
+- **CGC 10**: 16 sales, newest 2026-12-06 at $11
+- **CGC 9.5**: 11 sales, newest 2026-09-20 at $11
+- **CGC 9**: 16 sales, newest 2026-10-15 at $12
+- **CGC 8.5**: 10 sales, newest 2026-11-29 at $8
+- **CGC 8**: 1 sale, newest 2026-03-14 at $12
+- **CGC 7**: 1 sale, newest 2026-04-07 at $6
+- **BGS 9.5**: 2 sales, newest 2026-10-18 at $12
+- **CGC 5**: 3 sales, newest 2026-08-22 at $8
+- **CGC Authentic**: 1 sale, newest 2026-01-29 at $9
+- **CGC Pristine 10**: 16 sales, newest 2026-12-06 at $24
+- **PSA Authentic**: 1 sale, newest 2026-04-24 at $299
 
 ## 2023 Pokémon Japanese Pokémon Card 151 Blastoise ex #202/165 SAR
 `blastoise-ex-sar-japanese-151-202` · checked 2026-12-11 · https://alt.xyz/itm/fdfda6cb-6dbc-4897-9f16-8dd2e43bf17b/sold
