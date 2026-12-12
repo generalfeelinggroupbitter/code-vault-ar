@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 295140 verified sales. Updated 2026-12-13. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 295230 verified sales. Updated 2026-12-13. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -50689,11 +50689,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6**: 1 sale, newest 2026-09-16 at $23
 
 ## 2008 Pokémon POP Series 8 Yanmega #5 Holo
-`yanmega-pop-series-8-holo-5` · checked 2026-12-05 · -
+`yanmega-pop-series-8-holo-5` · checked 2026-12-13 · https://alt.xyz/itm/ef211cc4-d51f-4410-b4a6-a745f7de4dc7/sold
 
 - **PSA 10**: 1 sale, newest 2026-03-08 at $3,000
-- **PSA 9**: 1 sale, newest 2024-08-16 at $100
-- **PSA 8**: 1 sale, newest 2025-06-09 at $50
+- **PSA 9**: 2 sales, newest 2026-10-06 at $1,000
+- **PSA 8**: 6 sales, newest 2026-11-01 at $100
+- **CGC 9**: 1 sale, newest 2026-04-13 at $40
 
 ## 2009 Pokémon Diamond & Pearl Black Star Promo #DP37 Dialga Lv.X Holo
 `dialga-lv-x-diamond-pearl-black-star-promo-dp37-holo` · checked 2026-12-10 · https://alt.xyz/itm/8be17dbb-31d1-4f49-8e35-1a667bc76dbf/sold
@@ -57384,9 +57385,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-08-11 at $50
 
 ## 2023 Pokémon Paldea Evolved Wo-Chien ex #257 Special Illustration Rare
-`wo-chien-ex-paldea-evolved-special-illustration-rare-257` · checked 2026-12-07 · -
+`wo-chien-ex-paldea-evolved-special-illustration-rare-257` · checked 2026-12-13 · https://alt.xyz/itm/5929338b-802e-419c-abc9-c0c32db41a34/sold
 
-- **CGC 10**: 1 sale, newest 2025-04-09 at $134
+- **PSA 10**: 16 sales, newest 2026-12-07 at $80
+- **PSA 9**: 15 sales, newest 2026-11-23 at $35
+- **PSA 8**: 7 sales, newest 2026-08-23 at $14
+- **PSA 7**: 2 sales, newest 2026-08-08 at $15
+- **CGC 10**: 17 sales, newest 2026-11-17 at $25
+- **CGC 9.5**: 3 sales, newest 2026-09-13 at $14
+- **CGC 9**: 12 sales, newest 2026-11-23 at $6
+- **CGC 8.5**: 1 sale, newest 2026-08-23 at $18
+- **BGS 9.5**: 2 sales, newest 2026-11-26 at $19
+- **BGS 9**: 1 sale, newest 2026-04-08 at $15
+- **CGC Pristine 10**: 6 sales, newest 2026-06-23 at $110
+- **SGC 10**: 1 sale, newest 2026-10-09 at $24
+- **SGC 9.5**: 1 sale, newest 2026-11-29 at $14
 
 ## 2023 Pokémon Paradox Rift Aipom #211 Illustration Rare
 `aipom-paradox-rift-illustration-rare-211` · checked 2026-12-11 · https://alt.xyz/itm/78d3c427-f4a8-40cc-9a9f-cd00f7f6bce6/sold
