@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 290307 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 290450 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -45312,20 +45312,42 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG 4.5**: 1 sale, newest 2026-10-15 at $1,560
 
 ## 2006 Pokémon EX Legend Maker Regirock #91 Gold Star Holo
-`regirock-ex-legend-maker-gold-star-holo-91` · checked 2026-12-07 · eBay, Fanatics, Heritage, Goldin
+`regirock-ex-legend-maker-gold-star-holo-91` · checked 2026-12-12 · eBay, Fanatics, Heritage, Goldin, https://alt.xyz/itm/e8636e1a-72dd-4d44-b6fb-f91b58b42ab8/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-16 at $50,000
-- **PSA 9**: 4 sales, newest 2026-10-02 at $5,999
-- **PSA 8**: 5 sales, newest 2026-10-26 at $3,450
-- **PSA 7**: 4 sales, newest 2026-10-18 at $2,850
-- **PSA 6**: 5 sales, newest 2026-11-01 at $2,025
-- **PSA 5**: 2 sales, newest 2026-11-03 at $1,500
-- **PSA 4**: 3 sales, newest 2026-10-01 at $1,075
-- **PSA 3**: 3 sales, newest 2026-08-09 at $1,000
-- **PSA 2**: 3 sales, newest 2026-08-12 at $830
-- **PSA 1**: 6 sales, newest 2026-09-08 at $1,020
-- **BGS 9.5**: 1 sale, newest 2026-11-08 at $5,000
+- **PSA 10**: 14 sales, newest 2026-11-19 at $32,035
+- **PSA 9**: 19 sales, newest 2026-11-26 at $4,000
+- **PSA 8**: 17 sales, newest 2026-12-03 at $2,700
+- **PSA 7**: 18 sales, newest 2026-12-10 at $1,700
+- **PSA 6**: 15 sales, newest 2026-12-01 at $1,450
+- **PSA 5**: 15 sales, newest 2026-11-29 at $1,440
+- **PSA 4**: 13 sales, newest 2026-12-07 at $1,000
+- **PSA 3**: 17 sales, newest 2026-12-06 at $1,142
+- **PSA 2**: 10 sales, newest 2026-11-01 at $870
+- **PSA 1**: 18 sales, newest 2026-11-25 at $870
+- **CGC 10**: 13 sales, newest 2026-10-19 at $7,069
+- **CGC 9.5**: 5 sales, newest 2026-11-22 at $2,275
+- **CGC 9**: 4 sales, newest 2026-10-09 at $3,799
+- **CGC 8.5**: 3 sales, newest 2026-12-06 at $1,620
+- **CGC 8**: 3 sales, newest 2026-08-01 at $1,500
+- **BGS 9.5**: 1 sale, newest 2026-07-15 at $8,350
+- **BGS 9**: 5 sales, newest 2026-10-18 at $3,600
+- **BGS 8.5**: 7 sales, newest 2026-09-20 at $2,025
+- **BGS 8**: 3 sales, newest 2026-09-06 at $1,812
+- **BGS 4.5**: 1 sale, newest 2026-10-29 at $800
+- **BGS 6**: 2 sales, newest 2026-12-05 at $1,380
+- **BGS 7**: 1 sale, newest 2026-10-03 at $1,450
+- **BGS 7.5**: 2 sales, newest 2026-07-05 at $948
 - **BGS Pristine 10**: 1 sale, newest 2022-02-24 at $2,640
+- **CGC 4**: 2 sales, newest 2026-11-15 at $1,080
+- **CGC 5**: 1 sale, newest 2026-05-21 at $760
+- **CGC 5.5**: 1 sale, newest 2026-11-15 at $950
+- **CGC 6**: 4 sales, newest 2026-11-19 at $1,650
+- **CGC 6.5**: 1 sale, newest 2026-04-12 at $780
+- **CGC 7.5**: 5 sales, newest 2026-12-07 at $1,034
+- **CGC Pristine 10**: 1 sale, newest 2026-09-27 at $38,400
+- **PSA 1.5**: 1 sale, newest 2026-08-02 at $1,399
+- **PSA 5.5**: 1 sale, newest 2026-07-05 at $1,050
+- **PSA 8.5**: 4 sales, newest 2026-11-16 at $5,850
 
 ## 2006 Pokémon EX Legend Maker Registeel #92 Gold Star Holo
 `registeel-ex-legend-maker-gold-star-holo-92` · checked 2026-12-06 · eBay, Fanatics, Heritage
@@ -50726,14 +50748,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 5**: 1 sale, newest 2026-02-06 at $37
 
 ## 2009 Pokémon Japanese LV.X Collection Pack Regigigas Lv.X #11 Holo
-`regigigas-lv-x-japanese-collection-pack-holo-11` · checked 2026-12-08 · -
+`regigigas-lv-x-japanese-collection-pack-holo-11` · checked 2026-12-12 · https://alt.xyz/itm/280025b5-085c-4970-bdf7-7be2cbf7fdb4/sold
 
-- **PSA 10**: 77 sales, newest 2026-12-03 at $510
-- **PSA 9**: 32 sales, newest 2026-11-19 at $179
+- **PSA 10**: 15 sales, newest 2026-12-09 at $485
+- **PSA 9**: 14 sales, newest 2026-11-19 at $179
 - **PSA 8**: 11 sales, newest 2026-11-25 at $86
-- **CGC 10**: 5 sales, newest 2026-10-25 at $126
-- **CGC 9**: 2 sales, newest 2026-07-08 at $36
+- **PSA 7**: 2 sales, newest 2026-10-27 at $46
+- **PSA 6**: 8 sales, newest 2026-01-13 at $19
+- **PSA 5**: 2 sales, newest 2026-08-28 at $22
+- **PSA 4**: 2 sales, newest 2026-06-09 at $35
+- **PSA 1**: 2 sales, newest 2026-11-03 at $30
+- **CGC 10**: 6 sales, newest 2026-10-25 at $126
+- **CGC 9**: 3 sales, newest 2026-07-08 at $36
+- **CGC 8.5**: 1 sale, newest 2026-11-26 at $84
+- **CGC 7**: 1 sale, newest 2026-10-07 at $33
 - **BGS 9**: 1 sale, newest 2026-02-14 at $35
+- **BGS 7**: 1 sale, newest 2026-10-01 at $45
+- **CGC 2.5**: 1 sale, newest 2026-08-02 at $6
+- **CGC 3.5**: 3 sales, newest 2026-08-16 at $10
+- **CGC 4.5**: 1 sale, newest 2026-08-09 at $19
+- **CGC 5.5**: 1 sale, newest 2026-08-09 at $19
+- **CGC Authentic**: 2 sales, newest 2026-10-01 at $25
+- **CGC Pristine 10**: 5 sales, newest 2026-05-05 at $370
 
 ## 2009 Pokémon Japanese Platinum Collection Pack Dusknoir #7 Holo
 `dusknoir-japanese-collection-pack-holo-7` · checked 2026-12-11 · https://alt.xyz/itm/03e5eea1-9d86-4c0d-b402-dcc3702c25f5/sold
