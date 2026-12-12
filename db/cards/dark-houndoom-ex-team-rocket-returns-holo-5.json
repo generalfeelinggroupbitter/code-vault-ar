@@ -634,16 +634,16 @@
  "why": "auction",
  "story": [
   [
+   "Artwork",
+   "Mitsuhiro Arita drew this Dark Houndoom, the Rare Holo at 5/109. It is a Fire and Darkness dual type with 70 HP, evolving from plain Houndour."
+  ],
+  [
    "Origin",
-   "Bulbapedia lists this as a Rare Holo in EX Team Rocket Returns (5/109), with a Japanese twin as わるいヘルガー, 'Bad Houndoom', at 021/084. Art is by Mitsuhiro Arita, the artist behind the very first Charizard."
+   "Japanese players met it first as わるいヘルガー, roughly 'Bad Houndoom', card 021/084 in Rocket Gang Strikes Back. It was a Rare Holo there too, so the shine survived the trip west."
   ],
   [
-   "Set",
-   "EX Team Rocket Returns was released 8 November 2004 in English, a few weeks after the Japanese version, Rocket Gang Strikes Back (15 October 2004). Its story is the return of Team Rocket from the Gold, Silver and Crystal games."
-  ],
-  [
-   "Collector note",
-   "'Dark' Pokémon are ones corrupted by Team Rocket, and they appear in only two sets, the 2000 Team Rocket and this 2004 return (Pokemon.com). Its Shakedown attack makes you pick a card from the opponent's hand, unseen, and discard it."
+   "Gameplay",
+   "Shakedown is pure villainy: you pluck a card from your opponent's hand without looking and throw it away. Dark Fire can then dump a Fire or Darkness Energy for twenty bonus damage."
   ]
  ],
  "pop": [

@@ -58,12 +58,16 @@
  "why": "set",
  "story": [
   [
-   "Pokédex",
-   "Cubone's Pokédex entries say it wears its late mother's skull and cries so that the sound echoes hollowly inside. Gentle, sad and a bit spooky."
+   "Artwork",
+   "Midori Harada painted this little Fighting-type Basic. The same picture later crossed over to English Aquapolis as common 72/147, so the Japanese card is where the artwork first appeared."
   ],
   [
-   "Set",
-   "The Town on No Map is an e-Card set, so the bottom edge has a scannable e-Reader dot code. This is the Unlimited printing, without the 1st Edition mark."
+   "e-Reader",
+   "Swipe this card through an e-Reader and it does more than show a Pokedex page. Its long dot strip holds melody data for Construction: Melody Box, so players could build tunes from card codes. Its card ID is C-24-#."
+  ],
+  [
+   "Collector note",
+   "This Unlimited copy is number 050 of 92 and marked Common. Its Teary Eyes attack has Cubone weep to soften the next turn's hits by 20 damage, a gentle trick for a 40 HP Basic."
   ]
  ],
  "pop": [
