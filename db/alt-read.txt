@@ -6629,3 +6629,19 @@ rika-sar-japanese-raging-surf-88 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales 
 riolu-pop-series-8-reverse-holo-16 | ONEREAD-DONE | 2026-12-12 | replaced 2 sales of the last 12 months with 10 from Alt; pop 13 grades
 roaring-moon-ex-paradox-rift-special-illustration-rare-251 | ONEREAD-DONE | 2026-12-12 | replaced 2 sales of the last 12 months with 136 from Alt; pop 32 grades
 roaring-moon-ex-sar-japanese-ancient-roar-90 | ONEREAD-DONE | 2026-12-12 | replaced 4 sales of the last 12 months with 56 from Alt; pop 26 grades
+origin-forme-dialga-v-astral-radiance-alt-art-177 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
+palkia-japanese-diamond-pearl-space-time-creation-holo-523 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
+perrin-fa-japanese-crimson-haze-87 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
+pidgeot-pop-series-2-holo-2 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
+pikachu-bandai-carddass-vending-1997-prism-25 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
+pikachu-ex-ur-japanese-super-electric-breaker-136 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
+pikachu-pop-series-4-holo-13 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
+pikachu-v-japanese-vmax-climax-csr-222 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: 2021 Pokemon Sword and Shield Vmax Climax Japanese Character Super Rare Pikachu V #222
+pikachu-vmax-japanese-vmax-climax-csr-223 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
+piplup-pop-series-6-holo-15 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
+raging-bolt-ex-temporal-forces-gold-rare-218 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: 2024 Pokemon Temporal Forces Hyper Rare Raging Bolt Ex #218
+raichu-mysterious-treasures-holo-15 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
+rayquaza-call-of-legends-sl10-holo | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
+rayquaza-vmax-japanese-vmax-climax-csr-252 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
+registeel-japanese-mirage-forest-gold-star-1st-edition-076 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: 2005 Pokemon Mirage Forest Japanese Holo Registeel Gold Star #076
+roserade-diamond-pearl-holo-13 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
