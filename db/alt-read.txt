@@ -6307,3 +6307,5 @@ kyoto-tea-party-pikachu-promo-center-325 | ONEREAD-DONE | 2026-12-12 | replaced 
 latias-crown-zenith-gg20 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 143 from Alt; pop 28 grades
 lugia-v-sp-324-get-challenge-jp | ONEREAD-DONE | 2026-12-12 | replaced 115 sales of the last 12 months with 108 from Alt; pop 26 grades
 mareep-japanese-hgss-campaign-promo-holo-8 | ONEREAD-DONE | 2026-12-12 | replaced 2 sales of the last 12 months with 55 from Alt; pop 21 grades
+marill-japanese-base-expansion-pack-1st-edition-13 | ONEREAD-DONE | 2026-12-12 | replaced 2 sales of the last 12 months with 58 from Alt; pop 18 grades
+mew-japanese-base-expansion-pack-1st-edition-holo-119 | ONEREAD-DONE | 2026-12-12 | replaced 15 sales of the last 12 months with 74 from Alt; pop 34 grades

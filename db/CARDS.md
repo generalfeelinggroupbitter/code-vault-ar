@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 274717 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 274832 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20045,10 +20045,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 8 sales, newest 2026-12-02 at $374
 
 ## 2001 Pokémon Japanese Base Expansion Pack (PSA: Expedition) Marill #013 1st Edition
-`marill-japanese-base-expansion-pack-1st-edition-13` · checked 2026-12-04 · Fanatics Collect
+`marill-japanese-base-expansion-pack-1st-edition-13` · checked 2026-12-12 · Fanatics Collect, https://alt.xyz/itm/0cc6a67c-ed34-4896-b041-01922f0fb8aa/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-16 at $228
-- **CGC 10**: 1 sale, newest 2026-11-30 at $126
+- **PSA 10**: 15 sales, newest 2026-11-29 at $183
+- **PSA 9**: 16 sales, newest 2026-11-22 at $63
+- **PSA 8**: 4 sales, newest 2026-09-17 at $23
+- **PSA 6**: 1 sale, newest 2026-05-24 at $16
+- **PSA 5**: 1 sale, newest 2026-07-19 at $9
+- **CGC 10**: 6 sales, newest 2026-11-10 at $32
+- **CGC 9.5**: 1 sale, newest 2026-04-26 at $12
+- **CGC 9**: 3 sales, newest 2026-09-13 at $15
+- **CGC 8.5**: 2 sales, newest 2026-08-02 at $7
+- **CGC 7.5**: 1 sale, newest 2026-03-01 at $10
+- **CGC Authentic**: 2 sales, newest 2026-10-14 at $26
+- **CGC Pristine 10**: 6 sales, newest 2026-11-29 at $126
 
 ## 2001 Pokémon Japanese Base Expansion Pack (PSA: Expedition) Meganium #102 Holo 1st Edition
 `meganium-japanese-base-expansion-pack-1st-edition-holo-102` · checked 2026-12-11 · Fanatics Collect, https://alt.xyz/itm/c2c6f414-a5c6-4791-97f0-9ebdfcc0254f/sold
@@ -20102,12 +20112,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7**: 1 sale, newest 2026-11-30 at $91
 
 ## 2001 Pokémon Japanese Base Expansion Pack (PSA: Expedition) Mew #119 Holo 1st Edition
-`mew-japanese-base-expansion-pack-1st-edition-holo-119` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
+`mew-japanese-base-expansion-pack-1st-edition-holo-119` · checked 2026-12-12 · Fanatics Collect, eBay (3-year), https://alt.xyz/itm/2d9e0d42-54d1-4313-aa0a-b3463697075b/sold
 
-- **PSA 10**: 6 sales, newest 2026-11-22 at $6,675
-- **PSA 9**: 7 sales, newest 2026-11-29 at $2,026
-- **PSA 8**: 1 sale, newest 2026-12-04 at $1,050
-- **CGC 8.5**: 1 sale, newest 2026-11-23 at $750
+- **PSA 10**: 10 sales, newest 2026-12-06 at $7,600
+- **PSA 9**: 16 sales, newest 2026-12-08 at $2,100
+- **PSA 8**: 15 sales, newest 2026-11-25 at $1,100
+- **PSA 7**: 11 sales, newest 2026-11-03 at $885
+- **PSA 6**: 2 sales, newest 2026-05-07 at $720
+- **PSA 5**: 2 sales, newest 2026-10-09 at $850
+- **PSA 4**: 2 sales, newest 2026-08-06 at $380
+- **PSA 3**: 3 sales, newest 2026-04-01 at $280
+- **PSA 1**: 1 sale, newest 2026-07-09 at $710
+- **CGC 10**: 4 sales, newest 2026-03-03 at $2,550
+- **CGC 9.5**: 1 sale, newest 2025-12-21 at $750
+- **CGC 8.5**: 3 sales, newest 2026-11-22 at $750
+- **CGC 8**: 2 sales, newest 2026-10-23 at $1,250
+- **CGC 4.5**: 1 sale, newest 2026-10-04 at $492
+- **CGC 7.5**: 1 sale, newest 2026-02-25 at $220
 
 ## 2001 Pokémon Japanese Base Expansion Pack (PSA: Expedition) Mewtwo #086 1st Edition
 `mewtwo-japanese-base-expansion-pack-1st-edition-86` · checked 2026-12-04 · eBay (3-year), Heritage
