@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 283082 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 283264 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -50312,10 +50312,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-02-09 at $85
 
 ## 2009 Pokémon Japanese SoulSilver Collection 1st Edition Lugia LEGEND #30 Holo
-`lugia-legend-japanese-soulsilver-collection-1st-edition-holo-30` · checked 2026-12-05 · -
+`lugia-legend-japanese-soulsilver-collection-1st-edition-holo-30` · checked 2026-12-12 · https://alt.xyz/itm/8ddfe863-b9a8-4f16-b6ee-2397d3e9e269/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-30 at $1,620
-- **PSA 9**: 3 sales, newest 2026-12-04 at $500
+- **PSA 10**: 18 sales, newest 2026-12-10 at $1,525
+- **PSA 9**: 18 sales, newest 2026-12-04 at $500
+- **PSA 8**: 9 sales, newest 2026-12-06 at $234
+- **PSA 7**: 4 sales, newest 2026-11-08 at $186
+- **PSA 6**: 4 sales, newest 2026-11-15 at $168
+- **PSA 5**: 2 sales, newest 2026-09-29 at $201
+- **PSA 3**: 1 sale, newest 2026-05-03 at $61
+- **PSA 2**: 1 sale, newest 2026-06-07 at $77
+- **PSA 1**: 1 sale, newest 2026-06-07 at $170
+- **CGC 8.5**: 1 sale, newest 2026-03-29 at $133
+- **CGC 8**: 1 sale, newest 2026-03-25 at $253
+- **CGC 7**: 1 sale, newest 2026-12-10 at $132
+- **BGS 10**: 2 sales, newest 2026-07-08 at $2,207
+- **CGC 4**: 1 sale, newest 2026-08-02 at $67
+- **CGC 4.5**: 2 sales, newest 2026-10-23 at $92
+- **CGC 5**: 2 sales, newest 2026-12-02 at $70
+- **CGC 5.5**: 1 sale, newest 2025-12-28 at $56
+- **CGC 6.5**: 2 sales, newest 2026-11-13 at $185
+- **CGC 7.5**: 1 sale, newest 2026-06-18 at $209
+- **CGC Pristine 10**: 2 sales, newest 2026-10-01 at $2,500
 
 ## 2009 Pokémon Japanese SoulSilver Collection 1st Edition Pichu #31 Holo
 `pichu-japanese-soulsilver-collection-1st-edition-holo-31` · checked 2026-12-11 · https://alt.xyz/itm/f272f8df-e9a1-497c-ba8a-752a00def48a/sold
@@ -50783,14 +50801,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7.5**: 1 sale, newest 2026-06-16 at $400
 
 ## 2010 Pokémon HeartGold & SoulSilver #114 Lugia LEGEND (bottom half) Holo
-`lugia-legend-heartgold-soulsilver-114-bottom-half-holo` · checked 2026-12-07 · -
+`lugia-legend-heartgold-soulsilver-114-bottom-half-holo` · checked 2026-12-12 · https://alt.xyz/itm/ba617c2f-2278-4652-b545-a40112949235/sold
 
-- **PSA 9**: 3 sales, newest 2026-12-06 at $3,550
-- **PSA 8**: 3 sales, newest 2026-12-03 at $600
-- **PSA 6**: 1 sale, newest 2026-11-22 at $400
-- **CGC 9**: 1 sale, newest 2026-11-02 at $860
-- **CGC 8.5**: 1 sale, newest 2026-12-05 at $720
-- **CGC 8**: 2 sales, newest 2026-11-30 at $425
+- **PSA 9**: 15 sales, newest 2026-12-06 at $3,550
+- **PSA 8**: 16 sales, newest 2026-12-03 at $600
+- **PSA 7**: 13 sales, newest 2026-12-07 at $1,001
+- **PSA 6**: 15 sales, newest 2026-11-22 at $400
+- **PSA 5**: 8 sales, newest 2026-10-15 at $225
+- **PSA 4**: 5 sales, newest 2026-11-18 at $300
+- **PSA 3**: 3 sales, newest 2026-11-22 at $91
+- **PSA 2**: 2 sales, newest 2026-04-11 at $136
+- **PSA 1**: 7 sales, newest 2026-12-11 at $208
+- **CGC 9**: 9 sales, newest 2026-11-02 at $860
+- **CGC 8.5**: 5 sales, newest 2026-12-05 at $720
+- **CGC 8**: 8 sales, newest 2026-11-30 at $425
+- **CGC 7**: 4 sales, newest 2026-12-10 at $252
+- **BGS 6.5**: 1 sale, newest 2026-03-14 at $110
+- **BGS 7.5**: 2 sales, newest 2026-10-18 at $300
+- **CGC 5**: 1 sale, newest 2026-11-29 at $144
+- **CGC 6.5**: 1 sale, newest 2026-05-13 at $215
+- **CGC 7.5**: 6 sales, newest 2026-11-16 at $315
+- **CGC Authentic**: 2 sales, newest 2026-05-31 at $168
+- **PSA 7.5**: 1 sale, newest 2026-06-21 at $630
+- **PSA 8.5**: 1 sale, newest 2026-10-08 at $1,895
 
 ## 2010 Pokémon HeartGold & SoulSilver Promo Suicune #HGSS21 Holo
 `suicune-hgss-promo-hgss21-holo` · checked 2026-12-07 · -

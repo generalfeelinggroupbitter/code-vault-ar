@@ -6503,3 +6503,5 @@ lucario-japanese-diamond-pearl-space-time-creation-1st-edition-holo-506 | ONEREA
 lucario-japanese-diamond-pearl-space-time-creation-holo | ONEREAD-DONE | 2026-12-12 | replaced 27 sales of the last 12 months with 30 from Alt; pop 9 grades
 lucario-pop-series-8-holo-2 | ONEREAD-DONE | 2026-12-12 | replaced 0 sales of the last 12 months with 27 from Alt; pop 24 grades
 lugia-legend-heartgold-soulsilver-113-holo | ONEREAD-DONE | 2026-12-12 | replaced 10 sales of the last 12 months with 120 from Alt; pop 39 grades
+lugia-legend-heartgold-soulsilver-114-bottom-half-holo | ONEREAD-DONE | 2026-12-12 | replaced 11 sales of the last 12 months with 125 from Alt; pop 41 grades
+lugia-legend-japanese-soulsilver-collection-1st-edition-holo-30 | ONEREAD-DONE | 2026-12-12 | replaced 2 sales of the last 12 months with 70 from Alt; pop 31 grades
