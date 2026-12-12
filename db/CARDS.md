@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 291300 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 291397 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -36452,11 +36452,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 6 sales, newest 2026-10-09 at $155
 
 ## 2004 Pokémon POP Series 1 Sceptile #4 Holo
-`sceptile-pop-series-1-holo-4` · checked 2026-12-05 · -
+`sceptile-pop-series-1-holo-4` · checked 2026-12-12 · https://alt.xyz/itm/1dbd6d44-5832-4331-a481-69fc355f57b8/sold
 
-- **PSA 9**: 1 sale, newest 2026-09-18 at $1,250
-- **PSA 8**: 4 sales, newest 2026-10-17 at $385
-- **PSA 5**: 1 sale, newest 2026-10-01 at $60
+- **PSA 10**: 5 sales, newest 2026-11-26 at $27,000
+- **PSA 9**: 15 sales, newest 2026-12-03 at $599
+- **PSA 8**: 15 sales, newest 2026-11-07 at $725
+- **PSA 7**: 16 sales, newest 2026-11-05 at $118
+- **PSA 6**: 9 sales, newest 2026-10-18 at $113
+- **PSA 5**: 3 sales, newest 2026-10-01 at $60
+- **PSA 4**: 5 sales, newest 2026-10-04 at $53
+- **PSA 1**: 1 sale, newest 2026-10-06 at $90
+- **CGC 10**: 1 sale, newest 2026-11-07 at $1,376
+- **CGC 9**: 3 sales, newest 2026-11-15 at $249
+- **CGC 8.5**: 4 sales, newest 2026-10-04 at $80
+- **CGC 8**: 4 sales, newest 2026-11-23 at $31
+- **CGC 7**: 3 sales, newest 2026-11-11 at $26
+- **BGS 9**: 1 sale, newest 2025-12-27 at $86
+- **CGC 4**: 1 sale, newest 2026-11-05 at $20
+- **CGC 4.5**: 1 sale, newest 2026-09-06 at $17
+- **CGC 5.5**: 2 sales, newest 2026-11-22 at $31
+- **CGC 6.5**: 1 sale, newest 2026-03-03 at $36
+- **CGC Authentic**: 3 sales, newest 2026-10-25 at $11
+- **CGC Pristine 10**: 1 sale, newest 2026-09-27 at $12,600
 
 ## 2004 Pokémon POP Series 1 Swampert #5 Holo
 `swampert-pop-series-1-holo-5` · checked 2026-12-05 · -
@@ -50254,13 +50271,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 1 sale, newest 2026-04-19 at $52
 
 ## 2008 Pokémon Japanese Intense Fight in the Destroyed Sky Sceptile #5 1st Edition Holo
-`sceptile-japanese-intense-fight-in-the-destroyed-sky-1st-edition-holo-5` · checked 2026-12-07 · -
+`sceptile-japanese-intense-fight-in-the-destroyed-sky-1st-edition-holo-5` · checked 2026-12-12 · https://alt.xyz/itm/d18be92e-8fe3-48c1-b1c9-da1b12f5daa2/sold
 
-- **PSA 10**: 21 sales, newest 2026-11-24 at $650
+- **PSA 10**: 16 sales, newest 2026-12-08 at $680
 - **PSA 9**: 10 sales, newest 2026-09-30 at $86
 - **PSA 8**: 3 sales, newest 2026-09-02 at $71
+- **PSA 7**: 3 sales, newest 2026-04-14 at $50
 - **CGC 10**: 3 sales, newest 2026-11-01 at $104
 - **CGC 8.5**: 1 sale, newest 2026-10-04 at $35
+- **CGC 8**: 1 sale, newest 2026-06-09 at $44
+- **CGC 7**: 3 sales, newest 2026-10-26 at $19
+- **CGC 5**: 3 sales, newest 2026-08-17 at $10
+- **CGC 7.5**: 2 sales, newest 2026-09-27 at $17
+- **CGC Pristine 10**: 2 sales, newest 2026-10-05 at $380
 
 ## 2008 Pokémon Japanese Intense Fight in the Destroyed Sky Shaymin #11 1st Edition Holo
 `shaymin-japanese-intense-fight-in-the-destroyed-sky-1st-edition-holo-11` · checked 2026-12-07 · -
