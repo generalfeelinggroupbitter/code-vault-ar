@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 279776 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 279908 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -45678,16 +45678,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-08-09 at $255
 
 ## 2006 Pokémon POP Series 3 Ho-Oh ex #17 Holo
-`ho-oh-ex-pop-series-3-holo-17` · checked 2026-12-05 · -
+`ho-oh-ex-pop-series-3-holo-17` · checked 2026-12-12 · https://alt.xyz/itm/827b89dd-6533-4659-ac30-498599315ac3/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-02 at $2,160
-- **PSA 9**: 9 sales, newest 2026-11-02 at $1,410
-- **PSA 8**: 1 sale, newest 2026-06-22 at $660
-- **PSA 7**: 5 sales, newest 2026-12-02 at $810
-- **PSA 6**: 1 sale, newest 2020-12-22 at $85
-- **PSA 5**: 1 sale, newest 2026-09-01 at $189
-- **PSA 3**: 1 sale, newest 2026-09-30 at $150
-- **PSA 1**: 3 sales, newest 2026-11-16 at $126
+- **PSA 10**: 8 sales, newest 2026-11-01 at $2,160
+- **PSA 9**: 12 sales, newest 2026-11-12 at $1,138
+- **PSA 8**: 6 sales, newest 2026-08-09 at $150
+- **PSA 7**: 3 sales, newest 2026-10-03 at $399
+- **PSA 6**: 3 sales, newest 2026-06-29 at $65
+- **CGC 9**: 3 sales, newest 2026-11-12 at $401
+- **CGC 8.5**: 1 sale, newest 2026-10-18 at $63
+- **CGC 8**: 1 sale, newest 2026-11-17 at $115
+- **BGS 8.5**: 2 sales, newest 2026-10-18 at $1,075
+- **BGS 8**: 1 sale, newest 2026-04-07 at $800
+- **BGS 5**: 1 sale, newest 2026-10-02 at $111
+- **BGS 7**: 1 sale, newest 2026-10-11 at $510
+- **CGC 5**: 1 sale, newest 2026-11-22 at $19
+- **CGC 7.5**: 2 sales, newest 2026-05-21 at $60
 
 ## 2006 Pokémon POP Series 3 Jolteon #3 Holo
 `jolteon-pop-series-3-holo-3` · checked 2026-12-05 · -
@@ -57069,9 +57075,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG 10**: 1 sale, newest 2026-12-03 at $372
 
 ## 2024 Pokémon Twilight Masquerade Hisuian Growlithe #181 Illustration Rare
-`hisuian-growlithe-twilight-masquerade-illustration-rare-181` · checked 2026-12-07 · -
+`hisuian-growlithe-twilight-masquerade-illustration-rare-181` · checked 2026-12-12 · https://alt.xyz/itm/a9ca3557-3284-46d7-9844-dffc770a6c21/sold
 
-- **CGC 10**: 1 sale, newest 2026-12-05 at $50
+- **PSA 10**: 16 sales, newest 2026-12-11 at $110
+- **PSA 9**: 15 sales, newest 2026-12-10 at $25
+- **PSA 8**: 14 sales, newest 2026-12-10 at $23
+- **PSA 7**: 2 sales, newest 2026-04-29 at $30
+- **CGC 10**: 16 sales, newest 2026-12-04 at $50
+- **CGC 9.5**: 10 sales, newest 2026-11-15 at $19
+- **CGC 9**: 16 sales, newest 2026-11-17 at $26
+- **CGC 8.5**: 3 sales, newest 2026-11-21 at $23
+- **BGS 9.5**: 3 sales, newest 2026-07-19 at $100
+- **BGS 9**: 2 sales, newest 2026-11-23 at $20
+- **BGS 8.5**: 1 sale, newest 2026-06-28 at $11
+- **CGC 6**: 1 sale, newest 2025-12-28 at $17
+- **CGC Pristine 10**: 14 sales, newest 2026-11-26 at $119
 
 ## 2024 Pokémon Twilight Masquerade Perrin #220 Special Illustration Rare
 `perrin-twilight-masquerade-special-illustration-rare-220` · checked 2026-12-07 · -
