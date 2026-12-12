@@ -1114,7 +1114,7 @@ DONE	kingler-japanese-base-expansion-pack-1st-edition-holo-111
 # Added by Historian A, 12 Dec 2026 rule scan (search budget ran out): stories in A's share still breaking the rules.
 DONE	blastoise-disco-holo-test-print-2
 DONE	lugia-pop-series-5-holo-2
-dark-charizard-team-rocket-test-print-4-16-spectratech	thin
+DONE	dark-charizard-team-rocket-test-print-4-16-spectratech
 DONE	lugia-neo-genesis-1st-edition-holo-9
 DONE	espeon-pop-series-5-gold-star-16
 DONE	charizard-dragon-frontiers-gold-star-100
@@ -1221,7 +1221,7 @@ DONE	dragonite-japanese-diamond-pearl-cry-from-the-mysterious-1st-edition-holo-1
 DONE	bruno-s-steelix-japanese-vs-series-1st-edition-holo-84
 DONE	giratina-japanese-diamond-pearl-cry-from-the-mysterious-holo
 DONE	groudon-ar-japanese-raging-surf-69
-deoxys-japanese-diamond-pearl-temple-of-anger-1st-edition-holo	thin
+DONE	deoxys-japanese-diamond-pearl-temple-of-anger-1st-edition-holo
 DONE	alolan-ninetales-gx-hidden-fates-shiny-vault-sv53
 DONE	eevee-ar-japanese-crimson-haze-78
 DONE	cynthia-s-garchomp-ex-sar-japanese-heat-wave-arena-87
@@ -1260,7 +1260,7 @@ DONE	gardevoir-japanese-diamond-pearl-dawn-dash-1st-edition-holo-332
 DONE	ampharos-japanese-diamond-pearl-shining-darkness-1st-edition-holo-209
 DONE	ho-oh-japanese-diamond-pearl-shining-darkness-holo-300
 DONE	deoxys-vstar-sar-japanese-vstar-universe-223
-azelf-japanese-diamond-pearl-temple-of-anger-1st-edition-holo	thin
+DONE	azelf-japanese-diamond-pearl-temple-of-anger-1st-edition-holo
 DONE	gardevoir-japanese-diamond-pearl-dawn-dash-holo-332
 DONE	latias-ex-surging-sparks-special-illustration-rare-239
 DONE	leafeon-japanese-diamond-pearl-dawn-dash-holo-158
@@ -1276,10 +1276,10 @@ DONE	imakunis-pc-japanese-vending-series-3
 DONE	electivire-japanese-diamond-pearl-space-time-creation-holo
 DONE	karen-s-tyranitar-japanese-vs-series-holo-90
 DONE	golurk-v-japanese-skyscraping-perfection-full-art-070
-blissey-japanese-diamond-pearl-secret-of-the-lakes-1st-edition-holo-128	thin
+DONE	blissey-japanese-diamond-pearl-secret-of-the-lakes-1st-edition-holo-128
 DONE	charizard-vstar-japanese-star-birth-holo-015
 DONE	feraligatr-japanese-diamond-pearl-secret-of-the-lakes-1st-edition-holo-191
-greninja-ex-sar-japanese-crimson-haze-90	thin
+DONE	greninja-ex-sar-japanese-crimson-haze-90
 DONE	lillie-s-clefairy-ex-sar-japanese-battle-partners-126
 DONE	eternatus-v-japanese-shiny-star-v-327
 DONE	dark-persian-wizards-black-star-promo-17-holo-no-hp-error
@@ -1309,14 +1309,14 @@ DONE	luvdisc-ex-emerald-reverse-holo-53
 DONE	charizard-ex-sv-black-star-promo-161-holo
 DONE	espeon-v-japanese-eevee-heroes-alt-art-081
 DONE	hisuian-growlithe-twilight-masquerade-illustration-rare-181
-kakuna-japanese-topsun-green-back-14	copied
+DONE	kakuna-japanese-topsun-green-back-14
 DONE	giovannis-charisma-scarlet-violet-151-special-illustration-rare-204
 DONE	iono-paldea-evolved-special-illustration-rare-269
 DONE	jolteon-japanese-diamond-pearl-dawn-dash-1st-edition-holo-162
 DONE	lycanroc-v-japanese-skyscraping-perfection-full-art-071
 DONE	holon-energy-gl-ex-delta-species-reverse-holo-105
-exeggcute-japanese-topsun-green-back-102	copied
-golduck-japanese-topsun-green-back-55	copied
+DONE	exeggcute-japanese-topsun-green-back-102
+DONE	golduck-japanese-topsun-green-back-55
 DONE	bastiodon-japanese-diamond-pearl-secret-of-the-lakes-1st-edition-holo
 DONE	lechonk-obsidian-flames-illustration-rare-209
 DONE	eevee-hidden-fates-shiny-vault-sv41
@@ -1337,7 +1337,7 @@ DONE	dedenne-shining-fates-shiny-vault-sv051
 DONE	flareon-japanese-diamond-pearl-dawn-dash-holo-159
 DONE	ditto-v-shining-fates-shiny-vault-sv118
 DONE	hops-zacian-ex-journey-together-special-illustration-rare-186
-caterpie-japanese-topsun-green-back-10	copied
+DONE	caterpie-japanese-topsun-green-back-10
 DONE	charizard-vstar-japanese-star-birth-hyper-rare-118
 DONE	flareon-japanese-diamond-pearl-dawn-dash-1st-edition-holo-159
 DONE	ionos-bellibolt-ex-journey-together-special-illustration-rare-183
@@ -1377,7 +1377,7 @@ DONE	duraludon-v-japanese-skyscraping-perfection-full-art-076
 DONE	ceruledge-ex-sar-japanese-terastal-festival-203
 DONE	fezandipiti-ex-shrouded-fable-special-illustration-rare-092
 DONE	exeggutor-master-ball-reverse-japanese-151-103
-kangaskhan-japanese-topsun-green-back-115	copied
+DONE	kangaskhan-japanese-topsun-green-back-115
 DONE	entei-japanese-diamond-pearl-shining-darkness-1st-edition-holo-294
 DONE	gengar-japanese-vstar-universe-holo-048
 DONE	kingdra-ex-holo-japanese-night-wanderer-12
@@ -1391,7 +1391,7 @@ DONE	grimmsnarl-v-shining-fates-shiny-vault-sv116
 DONE	ho-oh-pop-series-5-holo-1
 DONE	lacey-stellar-crown-special-illustration-rare-172
 DONE	arctozolt-shining-fates-shiny-vault-sv046
-ducklett-master-ball-japanese-white-flare-22	thin
+DONE	ducklett-master-ball-japanese-white-flare-22
 DONE	jasmine-s-steelix-japanese-vs-series-holo-32
 DONE	garchomp-ex-ur-gold-japanese-raging-surf-90
 DONE	briar-stellar-crown-special-illustration-rare-171
