@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 297072 verified sales. Updated 2026-12-13. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 297104 verified sales. Updated 2026-12-13. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -45796,10 +45796,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-10-04 at $23
 
 ## 2006 Pokémon EX Legend Maker Sealeo #43 Reverse Holo
-`sealeo-ex-legend-maker-reverse-holo-43` · checked 2026-12-06 · Fanatics, Heritage, eBay
+`sealeo-ex-legend-maker-reverse-holo-43` · checked 2026-12-13 · Fanatics, Heritage, eBay, https://alt.xyz/itm/df28ba05-775e-4890-af5d-98145351ad40/sold
 
-- **PSA 9**: 1 sale, newest 2026-08-27 at $162
-- **PSA 8**: 1 sale, newest 2026-11-30 at $127
+- **PSA 10**: 1 sale, newest 2026-05-03 at $515
+- **PSA 9**: 10 sales, newest 2026-11-08 at $178
+- **PSA 8**: 5 sales, newest 2026-11-29 at $127
+- **CGC 10**: 4 sales, newest 2026-10-25 at $264
+- **CGC 9.5**: 2 sales, newest 2026-10-24 at $199
+- **CGC 9**: 5 sales, newest 2026-11-25 at $63
+- **CGC 8.5**: 1 sale, newest 2026-03-28 at $35
+- **CGC 8**: 1 sale, newest 2026-08-09 at $17
+- **BGS 8.5**: 1 sale, newest 2026-12-10 at $81
+- **CGC 5.5**: 2 sales, newest 2026-12-06 at $25
+- **CGC Pristine 10**: 2 sales, newest 2026-10-29 at $3,116
 
 ## 2006 Pokémon EX Legend Maker Seedot #61 Reverse Holo
 `seedot-ex-legend-maker-reverse-holo-61` · checked 2026-12-11 · eBay, Fanatics, Heritage, https://alt.xyz/itm/70387688-86ad-4ec2-8826-0b517f79c4b1/sold
