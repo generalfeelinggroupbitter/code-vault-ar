@@ -6206,3 +6206,5 @@ nidoking-ex-firered-leafgreen-holo-8 | ONEREAD-DONE | 2026-12-12 | replaced 1 sa
 nidoking-ex-firered-leafgreen-reverse-holo-8 | ONEREAD-DONE | 2026-12-12 | replaced 2 sales of the last 12 months with 52 from Alt; pop 14 grades
 nidoran-ex-firered-leafgreen-reverse-holo-71 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 55 from Alt; pop 22 grades
 nidorino-ex-firered-leafgreen-reverse-holo-41 | ONEREAD-DONE | 2026-12-12 | replaced 2 sales of the last 12 months with 36 from Alt; pop 20 grades
+ninetales-ex-ex-hidden-legends-holo-96 | ONEREAD-DONE | 2026-12-12 | replaced 5 sales of the last 12 months with 128 from Alt; pop 39 grades
+onix-japanese-topsun-blue-back-95 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 7 from Alt; pop 9 grades
