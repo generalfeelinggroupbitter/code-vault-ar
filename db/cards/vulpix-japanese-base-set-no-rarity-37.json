@@ -1062,16 +1062,20 @@
  "why": "set",
  "story": [
   [
-   "Set",
-   "First Japanese Base Set run, 1996. Numbered 037 in Pokédex order."
-  ],
-  [
-   "Artist",
-   "Ken Sugimori drew it; in English it is Base Set 68/102. The backdrop is a stock image from the Sozajiten Vol.7 CD library."
+   "Artwork",
+   "Ken Sugimori painted this little fire fox, but the scenery behind it was never hand-drawn. The backdrop is a borrowed stock picture out of the Sozajiten Vol.7 CD image library."
   ],
   [
    "Print",
-   "A December 1996 CoroCoro poster promoted the set as 102 cards plus two CoroCoro promos. This one belongs to the earlier run without rarity symbols."
+   "Look at the bare bottom corner: no rarity mark. Japan's Expansion Pack was printed both with and without those symbols, and the blank version is believed to be the earlier run."
+  ],
+  [
+   "Collector note",
+   "That 037 at the bottom right is not a set number. Japanese Base Set cards carry only a Pokédex number, so Vulpix simply wears its national dex slot like a jersey."
+  ],
+  [
+   "Release",
+   "The same Sugimori art reached English players as Base Set 68/102, then returned as a Common in Base Set 2 (99/130) and Legendary Collection (98/110)."
   ]
  ],
  "foil": {
