@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 283844 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 284014 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -56148,15 +56148,38 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2026-09-24 at $43
 
 ## 2023 Pokémon Paldea Evolved Magikarp #203 Illustration Rare
-`magikarp-paldea-evolved-illustration-rare-203` · checked 2026-12-07 · -
+`magikarp-paldea-evolved-illustration-rare-203` · checked 2026-12-12 · https://alt.xyz/itm/ca7802e4-8838-4588-9fdd-cb31dd4717fd/sold
 > ⚠️ PSA 10 sale of $338 on 2026-11-30 is far from the usual $3,540 (left out of the price)
 > ⚠️ PSA 10 sale of $499 on 2026-11-26 is far from the usual $3,540 (left out of the price)
 > ⚠️ PSA 10 sale of $365 on 2026-09-09 is far from the usual $3,700 (left out of the price)
 
-- **PSA 10**: 111 sales, newest 2026-11-30 at $2,775
-- **PSA 9**: 3 sales, newest 2026-10-13 at $500
-- **PSA 8**: 1 sale, newest 2026-07-16 at $399
-- **CGC 10**: 1 sale, newest 2026-08-17 at $4,250
+- **PSA 10**: 81 sales, newest 2026-12-10 at $2,610
+- **PSA 9**: 17 sales, newest 2026-12-09 at $413
+- **PSA 8**: 16 sales, newest 2026-12-10 at $240
+- **PSA 7**: 15 sales, newest 2026-12-07 at $250
+- **PSA 6**: 11 sales, newest 2026-11-29 at $203
+- **PSA 5**: 1 sale, newest 2026-10-16 at $315
+- **PSA 4**: 2 sales, newest 2026-09-05 at $280
+- **PSA 1**: 9 sales, newest 2026-09-24 at $400
+- **CGC 10**: 16 sales, newest 2026-12-06 at $720
+- **CGC 9.5**: 16 sales, newest 2026-12-03 at $234
+- **CGC 9**: 16 sales, newest 2026-12-02 at $289
+- **CGC 8.5**: 16 sales, newest 2026-11-17 at $158
+- **CGC 8**: 9 sales, newest 2026-12-06 at $199
+- **CGC 7**: 1 sale, newest 2026-04-12 at $264
+- **BGS 9.5**: 12 sales, newest 2026-11-29 at $721
+- **BGS 9**: 14 sales, newest 2026-12-07 at $490
+- **BGS 8.5**: 5 sales, newest 2026-08-12 at $400
+- **BGS 8**: 1 sale, newest 2026-07-02 at $425
+- **CGC 6**: 1 sale, newest 2026-02-08 at $186
+- **CGC 7.5**: 3 sales, newest 2026-05-18 at $375
+- **CGC Authentic**: 4 sales, newest 2026-11-15 at $204
+- **CGC Pristine 10**: 5 sales, newest 2026-12-06 at $4,006
+- **PSA 7.5**: 1 sale, newest 2026-06-05 at $366
+- **PSA 8.5**: 10 sales, newest 2026-10-17 at $314
+- **SGC 10**: 1 sale, newest 2026-01-17 at $1,160
+- **SGC 8**: 1 sale, newest 2026-05-31 at $315
+- **SGC 9.5**: 2 sales, newest 2026-07-20 at $500
 
 ## 2023 Pokémon Paldea Evolved Meowscarada ex #256 Special Illustration Rare
 `meowscarada-ex-paldea-evolved-special-illustration-rare-256` · checked 2026-12-07 · -
