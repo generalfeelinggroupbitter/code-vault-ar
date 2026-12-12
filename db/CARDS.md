@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 285633 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 285749 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -1152,11 +1152,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2024-04-21 at $126
 
 ## 1996 Pokémon Japanese Bandai Carddass Vending Prism Mewtwo #150
-`mewtwo-bandai-carddass-vending-1996-prism-150` · checked 2026-12-05 · -
+`mewtwo-bandai-carddass-vending-1996-prism-150` · checked 2026-12-12 · https://alt.xyz/itm/b9a53994-b4e8-4cbb-b140-bb37e94318d3/sold
 
-- **PSA 9**: 1 sale, newest 2026-12-03 at $2,076
-- **PSA 8**: 1 sale, newest 2026-12-02 at $800
-- **BGS 9**: 1 sale, newest 2026-12-03 at $1,075
+- **PSA 10**: 16 sales, newest 2026-11-15 at $9,900
+- **PSA 9**: 15 sales, newest 2026-12-03 at $2,168
+- **PSA 8**: 16 sales, newest 2026-12-11 at $405
+- **PSA 7**: 14 sales, newest 2026-12-10 at $321
+- **PSA 6**: 13 sales, newest 2026-11-25 at $264
+- **PSA 5**: 4 sales, newest 2026-11-01 at $301
+- **PSA 4**: 1 sale, newest 2026-10-22 at $300
+- **PSA 2**: 1 sale, newest 2026-08-02 at $91
+- **CGC 10**: 3 sales, newest 2026-10-11 at $8,700
+- **CGC 9**: 6 sales, newest 2026-11-18 at $1,200
+- **CGC 8.5**: 2 sales, newest 2026-03-22 at $200
+- **CGC 8**: 5 sales, newest 2026-11-07 at $400
+- **CGC 7**: 1 sale, newest 2026-10-14 at $459
+- **BGS 9.5**: 3 sales, newest 2026-12-06 at $2,040
+- **BGS 9**: 4 sales, newest 2026-12-03 at $1,075
+- **CGC 3.5**: 1 sale, newest 2026-01-31 at $20
+- **CGC 5**: 2 sales, newest 2026-10-19 at $203
+- **CGC 5.5**: 1 sale, newest 2026-11-13 at $112
+- **CGC 6**: 1 sale, newest 2026-03-09 at $65
+- **CGC 6.5**: 4 sales, newest 2026-11-30 at $225
+- **CGC 7.5**: 3 sales, newest 2026-10-04 at $174
+- **PSA Authentic**: 3 sales, newest 2026-10-04 at $504
 
 ## 1996 Pokémon Japanese Bandai Carddass Vending Red Prism Blastoise #9
 `blastoise-bandai-carddass-vending-1996-red-prism-9` · checked 2026-12-11 · https://alt.xyz/itm/896bd581-cdb3-481a-a4d6-498be2cc39e7/sold
