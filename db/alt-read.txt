@@ -6675,3 +6675,5 @@ sylveon-ex-prismatic-evolutions-special-illustration-rare-156 | ONEREAD-DONE | 2
 tapu-koko-ex-sar-japanese-raging-surf-86 | ONEREAD-DONE | 2026-12-12 | replaced 0 sales of the last 12 months with 54 from Alt; pop 19 grades
 tauros-pop-series-2-holo-5 | ONEREAD-DONE | 2026-12-12 | replaced 2 sales of the last 12 months with 13 from Alt; pop 15 grades
 terapagos-ex-stellar-crown-special-illustration-rare-170 | ONEREAD-DONE | 2026-12-12 | replaced 5 sales of the last 12 months with 124 from Alt; pop 29 grades
+torchic-japanese-rocket-gang-strikes-back-gold-star-020 | ONEREAD-DONE | 2026-12-12 | replaced 3 sales of the last 12 months with 20 from Alt; pop 27 grades
+torchic-japanese-rocket-gang-strikes-back-gold-star-1st-edition-020 | ONEREAD-DONE | 2026-12-12 | replaced 4 sales of the last 12 months with 45 from Alt; pop 20 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 293429 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 293487 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -36387,21 +36387,31 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8**: 2 sales, newest 2026-07-26 at $5,500
 
 ## 2004 Pokémon Japanese Rocket Gang Strikes Back Gold Star Torchic #020 Holo 1st Edition
-`torchic-japanese-rocket-gang-strikes-back-gold-star-1st-edition-020` · checked 2026-12-07 · -
+`torchic-japanese-rocket-gang-strikes-back-gold-star-1st-edition-020` · checked 2026-12-12 · https://alt.xyz/itm/ffd096f7-3c13-453c-afb6-b489694630a8/sold
 
-- **PSA 10**: 2 sales, newest 2026-06-27 at $52,500
-- **PSA 9**: 1 sale, newest 2026-03-17 at $11,000
+- **PSA 10**: 16 sales, newest 2026-11-08 at $102,000
+- **PSA 9**: 15 sales, newest 2026-11-26 at $16,866
 - PSA 8: *none found*
-- **PSA 7**: 1 sale, newest 2025-08-31 at $2,975
+- **PSA 7**: 2 sales, newest 2026-07-05 at $7,200
 - **PSA 6**: 1 sale, newest 2025-08-17 at $2,801
-- **PSA 5**: 3 sales, newest 2026-12-05 at $8,300
+- **PSA 5**: 7 sales, newest 2026-12-05 at $8,300
+- **PSA 4**: 2 sales, newest 2026-10-08 at $8,000
+- **PSA 1**: 1 sale, newest 2026-10-18 at $5,160
+- **BGS 8.5**: 3 sales, newest 2026-11-15 at $6,900
+- **BGS Authentic**: 1 sale, newest 2026-10-10 at $7,400
+- **PSA 1.5**: 1 sale, newest 2026-02-01 at $2,070
 
 ## 2004 Pokémon Japanese Rocket Gang Strikes Back Gold Star Torchic #020 Holo Unlimited
-`torchic-japanese-rocket-gang-strikes-back-gold-star-020` · checked 2026-12-05 · -
+`torchic-japanese-rocket-gang-strikes-back-gold-star-020` · checked 2026-12-12 · https://alt.xyz/itm/9d7a10c7-39d4-4c2a-b627-5584e09680d1/sold
 
-- **PSA 9**: 1 sale, newest 2026-11-09 at $15,600
-- **PSA 8**: 1 sale, newest 2026-11-23 at $11,100
-- **PSA 7**: 1 sale, newest 2026-10-06 at $15,000
+- **PSA 10**: 5 sales, newest 2026-10-22 at $312,000
+- **PSA 9**: 4 sales, newest 2026-11-08 at $15,600
+- **PSA 8**: 4 sales, newest 2026-11-22 at $11,100
+- **PSA 7**: 2 sales, newest 2026-10-06 at $15,000
+- **PSA 6**: 1 sale, newest 2026-10-27 at $10,100
+- **PSA 5**: 2 sales, newest 2026-11-25 at $6,509
+- **BGS 6.5**: 1 sale, newest 2026-01-25 at $2,650
+- **CGC 3**: 1 sale, newest 2026-01-11 at $1,625
 
 ## 2004 Pokémon Japanese Rocket Gang Strikes Back Gold Star Treecko #011 Holo 1st Edition
 `treecko-japanese-rocket-gang-strikes-back-gold-star-1st-edition-011` · checked 2026-12-07 · -
