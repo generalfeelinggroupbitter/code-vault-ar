@@ -6601,3 +6601,5 @@ radiant-jirachi-japanese-incandescent-arcana-045 | ONEREAD-DONE | 2026-12-12 | r
 raging-bolt-ex-sar-japanese-wild-force-95 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 67 from Alt; pop 21 grades
 raging-bolt-ex-temporal-forces-special-illustration-rare-208 | ONEREAD-DONE | 2026-12-12 | replaced 4 sales of the last 12 months with 114 from Alt; pop 27 grades
 raichu-heartgold-soulsilver-holo-10 | ONEREAD-DONE | 2026-12-12 | replaced 32 sales of the last 12 months with 39 from Alt; pop 26 grades
+raichu-heartgold-soulsilver-reverse-holo-10 | ONEREAD-DONE | 2026-12-12 | replaced 7 sales of the last 12 months with 9 from Alt; pop 17 grades
+raichu-heartgold-soulsilver-undaunted-83-holo | ONEREAD-DONE | 2026-12-12 | replaced 127 sales of the last 12 months with 122 from Alt; pop 36 grades

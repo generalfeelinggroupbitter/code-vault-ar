@@ -13,55 +13,69 @@
  "nonHolo": false,
  "why": "other-grades",
  "certs": {},
- "asOf": "2026-12-08",
+ "asOf": "2026-12-12",
  "sales": [
   {
    "d": "2026-11-28",
    "g": "BGS 8.5",
    "usd": 76,
-   "v": "Alt-reported Alt (auction)"
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-11-16",
    "g": "CGC 8",
    "usd": 51,
-   "v": "Alt-reported Alt (auction)"
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-11-16",
    "g": "CGC 8",
    "usd": 42,
-   "v": "Alt-reported Alt (auction)"
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-08",
+   "g": "PSA 6",
+   "usd": 58,
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-06-21",
    "g": "PSA 9",
    "usd": 228,
-   "v": "Alt-reported Alt (auction)"
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-05-28",
+   "g": "CGC 7.5",
+   "usd": 40,
+   "v": "Alt-reported eBay (best offer)"
   },
   {
    "d": "2026-04-28",
    "g": "CGC 8.5",
    "usd": 40,
-   "v": "Alt-reported Alt (buy now)"
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-04-24",
    "g": "PSA 9",
    "usd": 450,
-   "v": "Alt-reported Alt (best offer)"
+   "v": "Alt-reported eBay (best offer)"
   },
   {
    "d": "2026-03-22",
    "g": "CGC 9.5",
    "usd": 62,
-   "v": "Alt-reported Alt (best offer)"
+   "v": "Alt-reported eBay (best offer)"
   }
  ],
  "searched": [
   "Alt"
  ],
- "sources": [],
+ "sources": [
+  "https://alt.xyz/itm/301ea633-ff69-4277-97bc-5b696b60502d/sold"
+ ],
  "story": [
   [
    "Artwork",
@@ -74,6 +88,76 @@
   [
    "Reprint",
    "The HS Trainer Kit's Raichu Half Deck reprinted the card twice, as holofoil 19/30 and non-holo 30/30. Both swap in fresh match artwork that was only ever used in English."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   2
+  ],
+  [
+   "PSA 9",
+   13
+  ],
+  [
+   "PSA 8",
+   13
+  ],
+  [
+   "PSA 7",
+   7
+  ],
+  [
+   "PSA 6",
+   5
+  ],
+  [
+   "PSA 5",
+   1
+  ],
+  [
+   "BGS 9",
+   1
+  ],
+  [
+   "BGS 8.5",
+   3
+  ],
+  [
+   "BGS 8",
+   1
+  ],
+  [
+   "CGC 9.5",
+   1
+  ],
+  [
+   "CGC 9",
+   8
+  ],
+  [
+   "CGC 8.5",
+   11
+  ],
+  [
+   "CGC 8",
+   7
+  ],
+  [
+   "CGC 7.5",
+   7
+  ],
+  [
+   "CGC 6.5",
+   1
+  ],
+  [
+   "CGC 5.5",
+   1
+  ],
+  [
+   "CGC 4",
+   1
   ]
  ]
 }
