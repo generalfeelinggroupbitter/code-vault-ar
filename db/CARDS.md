@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 274064 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 274282 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -52347,11 +52347,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 4 sales, newest 2026-06-10 at $3,000
 
 ## 2021 Pokémon Japanese Eevee Heroes Eeveelution Set Promo Espeon VMAX #189/S-P
-`espeon-vmax-japanese-eevee-heroes-set-promo-189-s-p` · checked 2026-12-07 · -
+`espeon-vmax-japanese-eevee-heroes-set-promo-189-s-p` · checked 2026-12-12 · https://alt.xyz/itm/d156a118-63a5-479f-8460-8eeea435d999/sold
 
-- **PSA 10**: 34 sales, newest 2026-12-05 at $350
-- **CGC 10**: 1 sale, newest 2026-11-20 at $234
+- **PSA 10**: 39 sales, newest 2026-12-11 at $339
+- **PSA 9**: 15 sales, newest 2026-11-09 at $218
+- **CGC 10**: 9 sales, newest 2026-11-29 at $153
 - **CGC 9.5**: 1 sale, newest 2025-11-26 at $179
+- **CGC 9**: 1 sale, newest 2026-02-15 at $210
+- **BGS 10**: 16 sales, newest 2026-12-09 at $300
+- **BGS 9.5**: 13 sales, newest 2026-11-19 at $224
+- **BGS 9**: 1 sale, newest 2026-06-26 at $261
+- **BGS Black Label 10**: 7 sales, newest 2026-11-01 at $2,550
+- **CGC Pristine 10**: 14 sales, newest 2026-10-28 at $650
 
 ## 2021 Pokémon Japanese Eevee Heroes Espeon V #081/069 Alt Art
 `espeon-v-japanese-eevee-heroes-alt-art-081` · checked 2026-12-09 · https://alt.xyz/itm/b2468b79-0437-4bc5-93ec-86c4850c941e/sold
@@ -54017,9 +54024,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG 10**: 1 sale, newest 2025-12-11 at $49
 
 ## 2023 Pokémon Crown Zenith Ditto #GG22 Galarian Gallery
-`ditto-crown-zenith-gg22` · checked 2026-12-06 · Fanatics Collect, Goldin, Heritage
+`ditto-crown-zenith-gg22` · checked 2026-12-12 · Fanatics Collect, Goldin, Heritage, https://alt.xyz/itm/f555f5d8-94da-445f-8b3b-ade5a40b1f52/sold
 
-- **CGC 10**: 1 sale, newest 2026-11-21 at $85
+- **PSA 10**: 15 sales, newest 2026-12-10 at $404
+- **PSA 9**: 16 sales, newest 2026-12-11 at $35
+- **PSA 8**: 15 sales, newest 2026-12-02 at $23
+- **PSA 7**: 8 sales, newest 2026-06-29 at $13
+- **PSA 6**: 2 sales, newest 2026-10-20 at $32
+- **PSA 5**: 1 sale, newest 2026-11-12 at $14
+- **CGC 10**: 15 sales, newest 2026-11-21 at $85
+- **CGC 9.5**: 13 sales, newest 2026-11-27 at $42
+- **CGC 9**: 16 sales, newest 2026-11-25 at $21
+- **CGC 8.5**: 15 sales, newest 2026-12-06 at $10
+- **CGC 8**: 1 sale, newest 2026-11-17 at $25
+- **BGS 9**: 3 sales, newest 2026-10-29 at $20
+- **CGC 7.5**: 1 sale, newest 2026-10-25 at $12
+- **CGC Pristine 10**: 15 sales, newest 2026-11-29 at $360
+- **SGC 10**: 2 sales, newest 2026-07-28 at $75
+- **SGC 9.5**: 1 sale, newest 2026-07-08 at $39
 
 ## 2023 Pokémon Crown Zenith Entei V #GG36 Galarian Gallery
 `entei-v-crown-zenith-gg36` · checked 2026-12-11 · Fanatics Collect, Goldin, Heritage, https://alt.xyz/itm/a65dc5e1-a6f4-4467-bac1-2feb4d59213c/sold

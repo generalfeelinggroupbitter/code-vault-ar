@@ -6297,3 +6297,5 @@ flareon-japanese-world-champions-pack-gold-star-1st-edition-011 | ONEREAD-DONE |
 bills-pc-japanese-vending-series-3 | ONEREAD-DONE | 2026-12-12 | replaced 2 sales of the last 12 months with 58 from Alt; pop 18 grades
 blastoise-japanese-base-expansion-pack-1st-edition-76 | ONEREAD-DONE | 2026-12-12 | replaced 3 sales of the last 12 months with 42 from Alt; pop 25 grades
 butterfree-japanese-base-expansion-pack-1st-edition-holo-98 | ONEREAD-DONE | 2026-12-12 | replaced 4 sales of the last 12 months with 61 from Alt; pop 25 grades
+ditto-crown-zenith-gg22 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 139 from Alt; pop 28 grades
+espeon-vmax-japanese-eevee-heroes-set-promo-189-s-p | ONEREAD-DONE | 2026-12-12 | replaced 11 sales of the last 12 months with 91 from Alt; pop 24 grades
