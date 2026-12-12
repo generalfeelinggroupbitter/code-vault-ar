@@ -6421,3 +6421,5 @@ giratina-lv-x-platinum-124-holo | ONEREAD-DONE | 2026-12-12 | replaced 126 sales
 giratina-v-japanese-lost-abyss-alt-art-111 | ONEREAD-DONE | 2026-12-12 | replaced 33 sales of the last 12 months with 88 from Alt; pop 27 grades
 giratina-vstar-japanese-lost-abyss-hyper-rare-120 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 46 from Alt; pop 20 grades
 glaceon-ex-prismatic-evolutions-special-illustration-rare-150 | ONEREAD-DONE | 2026-12-12 | replaced 37 sales of the last 12 months with 152 from Alt; pop 27 grades
+glaceon-lv-x-majestic-dawn-98-holo | ONEREAD-DONE | 2026-12-12 | replaced 151 sales of the last 12 months with 118 from Alt; pop 41 grades
+gloom-ar-japanese-ruler-of-the-black-flame-109 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 145 from Alt; pop 32 grades

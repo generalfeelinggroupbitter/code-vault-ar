@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 278877 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 278990 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -48934,25 +48934,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG 7.5**: 1 sale, newest 2026-10-10 at $650
 
 ## 2008 Pokémon Diamond & Pearl Majestic Dawn Glaceon Lv.X Holo #98
-`glaceon-lv-x-majestic-dawn-98-holo` · checked 2026-12-08 · -
+`glaceon-lv-x-majestic-dawn-98-holo` · checked 2026-12-12 · https://alt.xyz/itm/2f44cb6b-907a-4ee3-b599-f6e3302c57b0/sold
 > ⚠️ PSA 8 sale of $1,010 on 2026-09-03 is far from the usual $4,065 (left out of the price)
 > ⚠️ PSA 6 sale of $3,500 on 2026-10-03 is far from the usual $708 (left out of the price)
 
 - **PSA 10**: 2 sales, newest 2026-11-26 at $451,412
-- **PSA 9**: 19 sales, newest 2026-11-15 at $8,700
-- **PSA 8**: 49 sales, newest 2026-12-03 at $1,831
-- **PSA 7**: 28 sales, newest 2026-12-05 at $1,500
-- **PSA 6**: 23 sales, newest 2026-11-22 at $787
-- **PSA 5**: 5 sales, newest 2026-10-27 at $1,175
-- **PSA 4**: 2 sales, newest 2026-11-15 at $365
-- **PSA 1**: 3 sales, newest 2026-12-04 at $455
+- **PSA 9**: 14 sales, newest 2026-11-15 at $8,700
+- **PSA 8**: 16 sales, newest 2026-12-03 at $1,831
+- **PSA 7**: 16 sales, newest 2026-12-09 at $810
+- **PSA 6**: 13 sales, newest 2026-11-22 at $787
+- **PSA 5**: 12 sales, newest 2026-10-27 at $1,175
+- **PSA 4**: 8 sales, newest 2026-11-15 at $365
+- **PSA 3**: 2 sales, newest 2026-08-07 at $350
+- **PSA 2**: 3 sales, newest 2026-12-10 at $241
+- **PSA 1**: 10 sales, newest 2026-12-04 at $455
 - **CGC 10**: 2 sales, newest 2026-12-06 at $22,200
-- **CGC 9**: 5 sales, newest 2026-11-01 at $2,225
+- **CGC 9**: 4 sales, newest 2026-11-01 at $2,225
 - **CGC 8.5**: 4 sales, newest 2026-09-05 at $899
 - **CGC 8**: 3 sales, newest 2026-11-08 at $1,025
 - **CGC 7**: 2 sales, newest 2026-12-02 at $687
 - **BGS 9**: 1 sale, newest 2026-05-24 at $890
 - **BGS 8.5**: 2 sales, newest 2026-12-06 at $925
+- **CGC 3.5**: 1 sale, newest 2026-02-06 at $105
+- **CGC 4.5**: 1 sale, newest 2026-01-16 at $556
+- **CGC 7.5**: 3 sales, newest 2026-10-29 at $1,348
 
 ## 2008 Pokémon Diamond & Pearl Majestic Dawn Leafeon #24 Reverse Holo
 `leafeon-majestic-dawn-reverse-holo-24` · checked 2026-12-08 · -
@@ -55332,9 +55337,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 1 sale, newest 2026-01-20 at $19
 
 ## 2023 Pokémon Japanese Ruler of the Black Flame Gloom #109 AR
-`gloom-ar-japanese-ruler-of-the-black-flame-109` · checked 2026-12-07 · -
+`gloom-ar-japanese-ruler-of-the-black-flame-109` · checked 2026-12-12 · https://alt.xyz/itm/c2984e7c-713b-4c86-8275-38c455f0c4cd/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-05 at $65
+- **PSA 10**: 16 sales, newest 2026-12-11 at $35
+- **PSA 9**: 16 sales, newest 2026-12-09 at $62
+- **PSA 8**: 7 sales, newest 2026-11-28 at $12
+- **PSA 6**: 1 sale, newest 2026-09-20 at $9
+- **PSA 5**: 1 sale, newest 2026-09-19 at $10
+- **PSA 4**: 1 sale, newest 2026-09-20 at $8
+- **CGC 10**: 16 sales, newest 2026-12-09 at $8
+- **CGC 9.5**: 15 sales, newest 2026-11-01 at $10
+- **CGC 9**: 15 sales, newest 2026-11-29 at $7
+- **CGC 8.5**: 16 sales, newest 2026-11-29 at $6
+- **CGC 8**: 10 sales, newest 2026-11-02 at $11
+- **CGC 7**: 2 sales, newest 2026-07-16 at $9
+- **BGS 9.5**: 4 sales, newest 2026-07-06 at $16
+- **BGS 9**: 2 sales, newest 2026-03-28 at $15
+- **CGC 6.5**: 1 sale, newest 2026-05-24 at $7
+- **CGC 7.5**: 4 sales, newest 2026-10-25 at $8
+- **CGC Authentic**: 1 sale, newest 2026-09-06 at $44
+- **CGC Pristine 10**: 16 sales, newest 2026-12-06 at $25
+- **PSA 8.5**: 1 sale, newest 2026-03-14 at $25
 
 ## 2023 Pokémon Japanese Ruler of the Black Flame Ninetales #110 AR
 `ninetales-ar-japanese-ruler-of-the-black-flame-110` · checked 2026-12-07 · -
