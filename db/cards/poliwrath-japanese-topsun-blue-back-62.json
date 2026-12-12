@@ -151,16 +151,20 @@
  ],
  "story": [
   [
-   "Card",
-   "Poliwrath #62, blue back. That marks it as the original print run, before Topsun switched to green."
+   "Error",
+   "Poliwrath exists as a blue back with no Pokédex number at all. Numberless copies have been graded by PSA anywhere from a battered 1 to a crisp 9."
   ],
   [
-   "Origin",
-   "Sold as a Topsun gum pack, two cards per wrapper."
+   "Pop report",
+   "PSA slabs do not separate numberless Poliwraths from numbered ones, so a no-number slab looks like any other blue back until you check the corner."
+  ],
+  [
+   "Print run",
+   "Blue back means first print. When Topsun later reprinted Poliwrath with a green back, the number was firmly in place."
   ],
   [
    "Collector note",
-   "Collector rarity ladder: no-number blue back first, then blue back like this one, then green back."
+   "Sellers sometimes stress that a Poliwrath is 'glossy', and for good reason: a real Topsun non-holo card has a strong shine."
   ]
  ]
 }

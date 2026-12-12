@@ -522,12 +522,20 @@
  ],
  "story": [
   [
-   "Set",
-   "Aquapolis holos get an H number, and this is H31. As an e-Card set, Aquapolis cards carry an e-Reader dot code."
+   "Origin",
+   "Kyoko Umemoto's Vileplume first bloomed as holo 004/087 in Japan's Wind from the Sea, then joined English Aquapolis in January 2003 as H31 in the set's separate holo numbering."
   ],
   [
-   "Card",
-   "Kyoko Umemoto drew this 100 HP holo, Wind from the Sea 004/087 in Japan. On heads, Addictive Pollen stops your opponent playing Supporters next turn."
+   "Variant",
+   "There are two English Vileplumes here: this holo H31 and a plain Rare at 43/147. Only the holo's e-Reader strip carries the species, height and weight data."
+  ],
+  [
+   "Error",
+   "Every Aquapolis Rare Holo has a quirk: the bottom cut-out on the left edge was printed without foil, and nobody knows why. Check your H31 and you will find the same dull patch."
+  ],
+  [
+   "Collector note",
+   "Its Addictive Pollen attack can lock your opponent out of Supporters on heads, a cheeky bit of pollen-based crowd control on a 100 HP card."
   ]
  ],
  "foil": {
