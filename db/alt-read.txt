@@ -6505,3 +6505,5 @@ lucario-pop-series-8-holo-2 | ONEREAD-DONE | 2026-12-12 | replaced 0 sales of th
 lugia-legend-heartgold-soulsilver-113-holo | ONEREAD-DONE | 2026-12-12 | replaced 10 sales of the last 12 months with 120 from Alt; pop 39 grades
 lugia-legend-heartgold-soulsilver-114-bottom-half-holo | ONEREAD-DONE | 2026-12-12 | replaced 11 sales of the last 12 months with 125 from Alt; pop 41 grades
 lugia-legend-japanese-soulsilver-collection-1st-edition-holo-30 | ONEREAD-DONE | 2026-12-12 | replaced 2 sales of the last 12 months with 70 from Alt; pop 31 grades
+lugia-pop-series-5-holo-2 | ONEREAD-DONE | 2026-12-12 | replaced 45 sales of the last 12 months with 168 from Alt; pop 42 grades
+lugia-v-japanese-paradigm-trigger-holo-079 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 141 from Alt; pop 28 grades

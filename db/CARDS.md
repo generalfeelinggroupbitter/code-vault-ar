@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 283264 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 283528 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -48507,14 +48507,42 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 2 sales, newest 2026-04-12 at $6
 
 ## 2007 Pokémon POP Series 5 Lugia #2 Holo
-`lugia-pop-series-5-holo-2` · checked 2026-12-02 · Alt, eBay (3-year), Fanatics, Goldin, Heritage
+`lugia-pop-series-5-holo-2` · checked 2026-12-12 · Alt, eBay (3-year), Fanatics, Goldin, Heritage, https://alt.xyz/itm/64dda059-285b-44eb-9310-c57dca9593b4/sold
 > ⚠️ PSA 8 sale of $840 on 2026-08-23 is far from the usual $4,000 (left out of the price)
 
-- **PSA 10**: 1 sale, newest 2026-09-22 at $5,000
-- **PSA 9**: 10 sales, newest 2026-10-18 at $17,500
-- **PSA 8**: 57 sales, newest 2026-11-01 at $2,880
-- **PSA 7**: 15 sales, newest 2026-11-29 at $710
-- **PSA 6**: 3 sales, newest 2024-04-05 at $32
+- PSA 10: *none found*
+- **PSA 9**: 14 sales, newest 2026-12-06 at $8,700
+- **PSA 8**: 50 sales, newest 2026-12-07 at $3,799
+- **PSA 7**: 16 sales, newest 2026-12-06 at $750
+- **PSA 6**: 17 sales, newest 2026-12-10 at $355
+- **PSA 5**: 15 sales, newest 2026-12-10 at $168
+- **PSA 4**: 13 sales, newest 2026-11-08 at $230
+- **PSA 3**: 2 sales, newest 2026-12-07 at $133
+- **PSA 2**: 4 sales, newest 2026-07-08 at $27
+- **PSA 1**: 8 sales, newest 2026-10-26 at $250
+- **CGC 8.5**: 9 sales, newest 2026-12-09 at $999
+- **CGC 8**: 10 sales, newest 2026-11-26 at $750
+- **CGC 7**: 3 sales, newest 2026-12-06 at $375
+- **BGS 9**: 1 sale, newest 2026-11-19 at $3,966
+- **BGS 8.5**: 5 sales, newest 2026-10-19 at $2,850
+- **BGS 8**: 6 sales, newest 2026-11-25 at $690
+- **BGS 4**: 1 sale, newest 2026-11-19 at $86
+- **BGS 4.5**: 1 sale, newest 2026-11-19 at $108
+- **BGS 5**: 2 sales, newest 2026-12-10 at $76
+- **BGS 6**: 2 sales, newest 2026-11-26 at $320
+- **BGS 6.5**: 1 sale, newest 2026-12-10 at $143
+- **BGS Authentic**: 1 sale, newest 2026-11-12 at $250
+- **CGC 3**: 1 sale, newest 2026-12-01 at $160
+- **CGC 4**: 1 sale, newest 2026-08-09 at $53
+- **CGC 5**: 3 sales, newest 2026-09-13 at $59
+- **CGC 5.5**: 1 sale, newest 2026-04-15 at $70
+- **CGC 6**: 5 sales, newest 2026-11-17 at $310
+- **CGC 6.5**: 3 sales, newest 2026-11-01 at $310
+- **CGC 7.5**: 7 sales, newest 2026-12-10 at $460
+- **CGC Authentic**: 1 sale, newest 2026-05-31 at $54
+- **PSA 1.5**: 1 sale, newest 2026-05-20 at $90
+- **PSA Authentic**: 5 sales, newest 2026-09-24 at $813
+- **SGC 3**: 1 sale, newest 2026-04-13 at $28
 
 ## 2007 Pokémon POP Series 5 Umbreon Gold Star #17
 `umbreon-pop-series-5-gold-star-17` · checked 2026-12-05 · eBay (3-year), Heritage
@@ -53995,9 +54023,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-12-03 at $50
 
 ## 2022 Pokémon Japanese Paradigm Trigger Lugia V #079/098 Holo
-`lugia-v-japanese-paradigm-trigger-holo-079` · checked 2026-12-07 · -
+`lugia-v-japanese-paradigm-trigger-holo-079` · checked 2026-12-12 · https://alt.xyz/itm/5add1d00-23b8-41ee-ad16-775d57d22de6/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-08 at $84
+- **PSA 10**: 16 sales, newest 2026-12-11 at $41
+- **PSA 9**: 15 sales, newest 2026-12-06 at $23
+- **PSA 8**: 15 sales, newest 2026-10-31 at $22
+- **PSA 7**: 4 sales, newest 2026-05-03 at $9
+- **PSA 6**: 1 sale, newest 2026-11-11 at $50
+- **PSA 5**: 2 sales, newest 2026-09-19 at $15
+- **PSA 4**: 1 sale, newest 2026-09-02 at $20
+- **CGC 10**: 15 sales, newest 2026-12-06 at $20
+- **CGC 9.5**: 14 sales, newest 2026-11-08 at $12
+- **CGC 9**: 15 sales, newest 2026-12-09 at $13
+- **CGC 8.5**: 11 sales, newest 2026-11-15 at $7
+- **CGC 8**: 10 sales, newest 2026-11-17 at $14
+- **BGS 10**: 1 sale, newest 2026-08-16 at $114
+- **BGS 9.5**: 4 sales, newest 2026-08-26 at $26
+- **CGC 7.5**: 1 sale, newest 2026-11-20 at $10
+- **CGC Authentic**: 1 sale, newest 2026-05-25 at $18
+- **CGC Pristine 10**: 14 sales, newest 2026-12-11 at $51
+- **PSA Authentic**: 1 sale, newest 2026-07-05 at $248
 
 ## 2022 Pokémon Japanese Paradigm Trigger Lugia V #110/098 Alternate Art
 `lugia-v-alt-art-japanese-paradigm-trigger-110` · checked 2026-12-11 · https://alt.xyz/itm/c16645c8-b90b-4304-ac59-56e8e9907d8d/sold
