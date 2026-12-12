@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 290299 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 290307 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -49431,14 +49431,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 2 sales, newest 2026-11-15 at $16
 
 ## 2008 Pokémon Diamond & Pearl Legends Awakened Regigigas #15 Holo
-`regigigas-legends-awakened-15-holo` · checked 2026-12-08 · -
+`regigigas-legends-awakened-15-holo` · checked 2026-12-12 · https://alt.xyz/itm/b64a0360-355b-4e9d-aaa3-5fa9f3e2ec95/sold
 
 - **PSA 9**: 3 sales, newest 2026-10-28 at $1,580
 - **PSA 8**: 5 sales, newest 2026-10-09 at $350
 - **PSA 7**: 2 sales, newest 2026-05-31 at $19
-- **CGC 10**: 3 sales, newest 2026-10-28 at $493
+- **PSA 6**: 1 sale, newest 2026-05-07 at $23
+- **CGC 10**: 4 sales, newest 2026-12-08 at $900
 - **CGC 9**: 3 sales, newest 2026-10-03 at $90
 - **CGC 8.5**: 2 sales, newest 2026-04-25 at $3
+- **CGC 8**: 2 sales, newest 2026-12-02 at $26
+- **CGC 7.5**: 2 sales, newest 2026-10-10 at $25
 
 ## 2008 Pokémon Diamond & Pearl Majestic Dawn Darkrai #3 Holo
 `darkrai-majestic-dawn-holo-3` · checked 2026-12-11 · https://alt.xyz/itm/b1c69881-c629-451d-8990-7fbd3f2a6676/sold
@@ -50011,10 +50014,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 4 sales, newest 2026-12-06 at $1,380
 
 ## 2008 Pokémon Japanese Diamond & Pearl Regigigas Half Deck Regigigas Holo
-`regigigas-japanese-diamond-pearl-regigigas-half-deck-holo` · checked 2026-12-08 · -
+`regigigas-japanese-diamond-pearl-regigigas-half-deck-holo` · checked 2026-12-12 · https://alt.xyz/itm/c18f80a2-180a-4358-b701-587db9ce2af2/sold
 
-- **PSA 10**: 8 sales, newest 2026-11-12 at $300
-- **PSA 9**: 1 sale, newest 2026-06-02 at $50
+- **PSA 10**: 7 sales, newest 2026-11-01 at $210
+- **PSA 9**: 2 sales, newest 2026-12-09 at $99
+- **PSA 6**: 2 sales, newest 2026-11-23 at $27
 
 ## 2008 Pokémon Japanese Diamond & Pearl Temple of Anger Azelf 1st Edition Holo
 `azelf-japanese-diamond-pearl-temple-of-anger-1st-edition-holo` · checked 2026-12-09 · https://alt.xyz/itm/4436c33b-eeaf-452d-b634-24ce54008f88/sold

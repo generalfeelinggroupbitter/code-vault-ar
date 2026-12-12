@@ -14,28 +14,34 @@
  "certs": {},
  "sales": [
   {
-   "d": "2026-11-12",
-   "g": "PSA 10",
-   "usd": 300.0,
-   "v": "eBay"
+   "d": "2026-12-09",
+   "g": "PSA 9",
+   "usd": 99,
+   "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-10-14",
-   "g": "PSA 10",
-   "usd": 217.23,
-   "v": "eBay"
-  },
-  {
-   "d": "2026-10-09",
-   "g": "PSA 10",
-   "usd": 299.99,
-   "v": "eBay"
+   "d": "2026-11-23",
+   "g": "PSA 6",
+   "usd": 27,
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-11-01",
    "g": "PSA 10",
    "usd": 210,
    "v": "Alt-reported Goldin (auction)"
+  },
+  {
+   "d": "2026-10-14",
+   "g": "PSA 10",
+   "usd": 217,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-09",
+   "g": "PSA 10",
+   "usd": 300,
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-10-04",
@@ -47,7 +53,7 @@
    "d": "2026-09-24",
    "g": "PSA 10",
    "usd": 235,
-   "v": "Alt-reported eBay (buy now)"
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-09-22",
@@ -56,23 +62,31 @@
    "v": "Alt-reported eBay (auction)"
   },
   {
+   "d": "2026-06-02",
+   "g": "PSA 9",
+   "usd": 50,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
    "d": "2026-05-27",
    "g": "PSA 10",
    "usd": 125,
    "v": "Alt-reported eBay (best offer)"
   },
   {
-   "d": "2026-06-02",
-   "g": "PSA 9",
-   "usd": 50,
-   "v": "Alt-reported eBay (best offer)"
+   "d": "2026-04-09",
+   "g": "PSA 6",
+   "usd": 11,
+   "v": "Alt-reported eBay (auction)"
   }
  ],
  "searched": [
   "eBay"
  ],
- "sources": [],
- "asOf": "2026-12-08",
+ "sources": [
+  "https://alt.xyz/itm/c18f80a2-180a-4358-b701-587db9ce2af2/sold"
+ ],
+ "asOf": "2026-12-12",
  "story": [
   [
    "Origin",
@@ -85,6 +99,32 @@
   [
    "Partner",
    "Its half deck also contained Mewtwo LV.X, later Legends Awakened 144/146 in English."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   34
+  ],
+  [
+   "PSA 9",
+   16
+  ],
+  [
+   "PSA 8",
+   3
+  ],
+  [
+   "PSA 7",
+   2
+  ],
+  [
+   "PSA 6",
+   1
+  ],
+  [
+   "PSA 4",
+   1
   ]
  ]
 }

@@ -14,33 +14,21 @@
  "certs": {},
  "sales": [
   {
-   "d": "2026-10-09",
-   "g": "PSA 8",
-   "usd": 350,
+   "d": "2026-12-08",
+   "g": "CGC 10",
+   "usd": 900,
    "v": "Alt-reported eBay (best offer)"
   },
   {
-   "d": "2026-10-08",
-   "g": "PSA 8",
-   "usd": 188,
-   "v": "Alt-reported eBay (buy now)"
-  },
-  {
-   "d": "2026-09-29",
-   "g": "PSA 8",
-   "usd": 275,
-   "v": "Alt-reported eBay (buy now)"
-  },
-  {
-   "d": "2026-07-13",
-   "g": "PSA 8",
+   "d": "2026-12-02",
+   "g": "CGC 8",
    "usd": 26,
-   "v": "Alt-reported eBay (buy now)"
+   "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-06-05",
-   "g": "PSA 8",
-   "usd": 26,
+   "d": "2026-10-28",
+   "g": "CGC 10",
+   "usd": 493,
    "v": "Alt-reported eBay (auction)"
   },
   {
@@ -50,63 +38,21 @@
    "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-07-11",
-   "g": "PSA 9",
-   "usd": 300,
-   "v": "Alt-reported eBay (best offer)"
-  },
-  {
-   "d": "2025-12-11",
-   "g": "PSA 9",
-   "usd": 194,
-   "v": "Alt-reported eBay (buy now)"
-  },
-  {
-   "d": "2026-05-31",
-   "g": "PSA 7",
-   "usd": 19,
-   "v": "Alt-reported eBay (best offer)"
-  },
-  {
-   "d": "2026-01-07",
-   "g": "PSA 7",
-   "usd": 18,
-   "v": "Alt-reported eBay (buy now)"
-  },
-  {
-   "d": "2026-10-03",
-   "g": "CGC 9",
-   "usd": 90,
-   "v": "Alt-reported eBay (best offer)"
-  },
-  {
-   "d": "2026-09-11",
-   "g": "CGC 9",
-   "usd": 80,
-   "v": "Alt-reported eBay (buy now)"
-  },
-  {
-   "d": "2026-04-21",
-   "g": "CGC 9",
-   "usd": 50,
-   "v": "Alt-reported eBay (best offer)"
-  },
-  {
-   "d": "2026-04-25",
-   "g": "CGC 8.5",
-   "usd": 3,
+   "d": "2026-10-10",
+   "g": "CGC 7.5",
+   "usd": 25,
    "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-01-21",
-   "g": "CGC 8.5",
-   "usd": 40,
-   "v": "Alt-reported eBay (buy now)"
+   "d": "2026-10-09",
+   "g": "PSA 8",
+   "usd": 350,
+   "v": "Alt-reported eBay (best offer)"
   },
   {
-   "d": "2026-10-28",
-   "g": "CGC 10",
-   "usd": 493,
+   "d": "2026-10-08",
+   "g": "PSA 8",
+   "usd": 188,
    "v": "Alt-reported eBay (auction)"
   },
   {
@@ -116,17 +62,109 @@
    "v": "Alt-reported eBay (best offer)"
   },
   {
+   "d": "2026-10-03",
+   "g": "CGC 9",
+   "usd": 90,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-09-29",
+   "g": "PSA 8",
+   "usd": 275,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-09-23",
    "g": "CGC 10",
    "usd": 699,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-20",
+   "g": "CGC 8",
+   "usd": 19,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-09-11",
+   "g": "CGC 9",
+   "usd": 80,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-07-13",
+   "g": "PSA 8",
+   "usd": 26,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-07-11",
+   "g": "PSA 9",
+   "usd": 300,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-06-05",
+   "g": "PSA 8",
+   "usd": 26,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-05-31",
+   "g": "PSA 7",
+   "usd": 19,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-05-26",
+   "g": "CGC 7.5",
+   "usd": 12,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-05-07",
+   "g": "PSA 6",
+   "usd": 23,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-04-25",
+   "g": "CGC 8.5",
+   "usd": 3,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-04-21",
+   "g": "CGC 9",
+   "usd": 50,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-01-21",
+   "g": "CGC 8.5",
+   "usd": 40,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-01-07",
+   "g": "PSA 7",
+   "usd": 18,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2025-12-11",
+   "g": "PSA 9",
+   "usd": 194,
    "v": "Alt-reported eBay (buy now)"
   }
  ],
  "searched": [
   "Alt"
  ],
- "sources": [],
- "asOf": "2026-12-08",
+ "sources": [
+  "https://alt.xyz/itm/b64a0360-355b-4e9d-aaa3-5fa9f3e2ec95/sold"
+ ],
+ "asOf": "2026-12-12",
  "story": [
   [
    "Origin",
@@ -139,6 +177,112 @@
   [
    "Collector note",
    "Reverse holos were a Western-only perk for this block: Legends Awakened offered them in English, German, French and Italian, while the Japanese printings came only as 1st Edition and Unlimited."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   5
+  ],
+  [
+   "PSA 9",
+   30
+  ],
+  [
+   "PSA 8.5",
+   1
+  ],
+  [
+   "PSA 8",
+   44
+  ],
+  [
+   "PSA 7",
+   14
+  ],
+  [
+   "PSA 6",
+   10
+  ],
+  [
+   "PSA 5",
+   1
+  ],
+  [
+   "PSA 4",
+   2
+  ],
+  [
+   "PSA 2",
+   1
+  ],
+  [
+   "PSA 1.5",
+   1
+  ],
+  [
+   "PSA 1",
+   1
+  ],
+  [
+   "BGS 9.5",
+   2
+  ],
+  [
+   "BGS 9",
+   1
+  ],
+  [
+   "BGS 6.5",
+   1
+  ],
+  [
+   "CGC 10",
+   4
+  ],
+  [
+   "CGC 9.5",
+   1
+  ],
+  [
+   "CGC 9",
+   28
+  ],
+  [
+   "CGC 8.5",
+   28
+  ],
+  [
+   "CGC 8",
+   9
+  ],
+  [
+   "CGC 7.5",
+   10
+  ],
+  [
+   "CGC 7",
+   7
+  ],
+  [
+   "CGC 6.5",
+   1
+  ],
+  [
+   "CGC 6",
+   3
+  ],
+  [
+   "CGC 5.5",
+   2
+  ],
+  [
+   "CGC 4",
+   2
+  ],
+  [
+   "CGC Authentic",
+   1
   ]
  ]
 }
