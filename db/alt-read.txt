@@ -6455,3 +6455,5 @@ iono-sar-japanese-shiny-treasure-350 | ONEREAD-DONE | 2026-12-12 | replaced 2 sa
 ionos-bellibolt-ex-journey-together-special-illustration-rare-183 | ONEREAD-DONE | 2026-12-12 | replaced 3 sales of the last 12 months with 121 from Alt; pop 32 grades
 iron-boulder-ex-sr-japanese-cyber-judge-87 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 25 from Alt; pop 21 grades
 iron-bundle-ar-japanese-future-flash-71 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 76 from Alt; pop 27 grades
+iron-crown-ex-temporal-forces-special-illustration-rare-206 | ONEREAD-DONE | 2026-12-12 | replaced 13 sales of the last 12 months with 98 from Alt; pop 25 grades
+iron-hands-ex-sar-japanese-future-flash-88 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 31 from Alt; pop 16 grades
