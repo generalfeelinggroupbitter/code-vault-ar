@@ -6529,3 +6529,5 @@ meowscarada-ex-paldea-evolved-special-illustration-rare-256 | ONEREAD-DONE | 202
 mesprit-mysterious-treasures-14-holo | ONEREAD-DONE | 2026-12-12 | replaced 58 sales of the last 12 months with 61 from Alt; pop 27 grades
 metagross-ex-delta-species-gold-star-113 | ONEREAD-DONE | 2026-12-12 | replaced 19 sales of the last 12 months with 179 from Alt; pop 48 grades
 metagross-japanese-holon-research-tower-gold-star-075 | ONEREAD-DONE | 2026-12-12 | replaced 0 sales of the last 12 months with 20 from Alt; pop 32 grades
+metagross-japanese-holon-research-tower-gold-star-1st-edition-075 | ONEREAD-DONE | 2026-12-12 | replaced 4 sales of the last 12 months with 37 from Alt; pop 33 grades
+mew-bandai-carddass-vending-1996-red-prism-151 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 35 from Alt; pop 23 grades

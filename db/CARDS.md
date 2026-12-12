@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 284917 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 284984 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -1204,10 +1204,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 1 sale, newest 2026-12-03 at $1,275
 
 ## 1996 Pokémon Japanese Bandai Carddass Vending Red Prism Mew #151
-`mew-bandai-carddass-vending-1996-red-prism-151` · checked 2026-12-05 · -
+`mew-bandai-carddass-vending-1996-red-prism-151` · checked 2026-12-12 · https://alt.xyz/itm/cf374f4d-915e-42b8-931a-94746d8e3803/sold
 
-- **PSA 10**: 1 sale, newest 2026-03-31 at $3,500
 - **PSA 9**: 1 sale, newest 2024-08-07 at $125
+- **CGC 10**: 5 sales, newest 2026-11-29 at $2,520
+- **CGC 9**: 6 sales, newest 2026-12-10 at $481
+- **CGC 8.5**: 4 sales, newest 2026-12-07 at $385
+- **CGC 8**: 7 sales, newest 2026-12-06 at $336
+- **CGC 7**: 1 sale, newest 2026-12-11 at $237
+- **BGS 8.5**: 3 sales, newest 2026-10-25 at $1,035
+- **BGS 8**: 2 sales, newest 2026-11-29 at $389
+- **CGC 4.5**: 1 sale, newest 2026-07-05 at $65
+- **CGC 5**: 1 sale, newest 2026-07-08 at $105
+- **CGC 5.5**: 1 sale, newest 2026-10-01 at $250
+- **CGC 6**: 1 sale, newest 2026-11-16 at $286
+- **CGC 6.5**: 3 sales, newest 2026-11-30 at $225
 
 ## 1996 Pokémon Japanese Bandai Carddass Vending Red Prism Moltres
 `moltres-bandai-carddass-vending-1996-red-prism` · checked 2026-12-05 · -
@@ -40833,12 +40844,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 7.5**: 1 sale, newest 2026-09-25 at $2,845
 
 ## 2005 Pokémon Japanese Holon Research Tower Gold Star Metagross #075 Holo 1st Edition
-`metagross-japanese-holon-research-tower-gold-star-1st-edition-075` · checked 2026-12-05 · -
+`metagross-japanese-holon-research-tower-gold-star-1st-edition-075` · checked 2026-12-12 · https://alt.xyz/itm/8120a88a-1c4d-4a25-92e8-d7bb40b35381/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-23 at $12,600
-- **PSA 8**: 3 sales, newest 2026-12-03 at $3,300
+- **PSA 10**: 10 sales, newest 2026-11-22 at $12,600
+- **PSA 9**: 7 sales, newest 2026-09-24 at $3,966
+- **PSA 8**: 4 sales, newest 2026-12-03 at $3,300
+- **PSA 7**: 3 sales, newest 2026-09-21 at $3,000
+- **PSA 6**: 2 sales, newest 2026-05-07 at $2,200
+- **PSA 5**: 2 sales, newest 2026-09-20 at $1,650
+- **PSA 3**: 1 sale, newest 2026-09-19 at $920
 - **PSA 2**: 2 sales, newest 2024-01-27 at $225
-- **PSA 1**: 1 sale, newest 2025-04-14 at $192
+- **PSA 1**: 4 sales, newest 2026-09-10 at $1,300
+- **BGS 9**: 2 sales, newest 2026-09-13 at $3,240
+- **BGS 8.5**: 1 sale, newest 2025-12-24 at $1,095
+- **BGS 8**: 2 sales, newest 2026-08-19 at $2,000
+- **CGC 5.5**: 1 sale, newest 2026-07-15 at $1,895
 
 ## 2005 Pokémon Japanese Holon Research Tower Gold Star Metagross #075 Holo Unlimited
 `metagross-japanese-holon-research-tower-gold-star-075` · checked 2026-12-12 · https://alt.xyz/itm/cd0ce9c7-2d03-47c4-8696-397119e2dbd4/sold
