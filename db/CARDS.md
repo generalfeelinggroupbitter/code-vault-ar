@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 283528 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 283542 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -49423,9 +49423,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2024-08-28 at $155
 
 ## 2008 Pokémon Japanese Bonds to the End of Time Luxray GL Lv.X #30 Holo
-`luxray-gl-lv-x-japanese-bonds-end-of-time-holo-30` · checked 2026-12-05 · -
+`luxray-gl-lv-x-japanese-bonds-end-of-time-holo-30` · checked 2026-12-12 · https://alt.xyz/itm/1bd2d294-1b91-4b30-8864-0f2a6c0fc0aa/sold
 
-- **PSA 10**: 1 sale, newest 2024-08-29 at $245
+- **PSA 10**: 3 sales, newest 2026-08-01 at $2,937
+- **PSA 9**: 5 sales, newest 2026-10-03 at $255
+- **CGC 9**: 1 sale, newest 2026-04-26 at $40
 
 ## 2008 Pokémon Japanese Cry from the Mysterious Rhyperior Lv.X Holo
 `rhyperior-lv-x-japanese-cry-from-the-mysterious-holo` · checked 2026-12-11 · https://alt.xyz/itm/88da3fd8-d758-483f-bca6-981f0dadd730/sold
@@ -53279,9 +53281,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2026-03-08 at $700
 
 ## 2021 Pokémon Japanese Skyscraping Perfection Lycanroc V #071/067 Full Art
-`lycanroc-v-japanese-skyscraping-perfection-full-art-071` · checked 2026-12-07 · -
+`lycanroc-v-japanese-skyscraping-perfection-full-art-071` · checked 2026-12-12 · https://alt.xyz/itm/d72e630b-2919-400d-ab12-965eb558ea73/sold
 
 - **PSA 10**: 1 sale, newest 2024-08-22 at $68
+- **BGS 9.5**: 2 sales, newest 2026-10-18 at $17
+- **CGC Pristine 10**: 4 sales, newest 2026-10-18 at $14
 
 ## 2021 Pokémon Japanese Skyscraping Perfection Noivern V #074/067 Full Art
 `noivern-v-japanese-skyscraping-perfection-full-art-074` · checked 2026-12-07 · -
