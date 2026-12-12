@@ -6173,3 +6173,5 @@ magnemite-ex-firered-leafgreen-reverse-holo-68 | ONEREAD-DONE | 2026-12-12 | rep
 magnemite-japanese-topsun-blue-back-81 | ONEREAD-DONE | 2026-12-12 | replaced 0 sales of the last 12 months with 19 from Alt; pop 20 grades
 marowak-ex-firered-leafgreen-holo-7 | ONEREAD-DONE | 2026-12-12 | replaced 2 sales of the last 12 months with 76 from Alt; pop 26 grades
 marowak-ex-firered-leafgreen-reverse-holo-7 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 63 from Alt; pop 24 grades
+meganium-ex-unseen-forces-holo-9 | ONEREAD-DONE | 2026-12-12 | replaced 2 sales of the last 12 months with 77 from Alt; pop 24 grades
+meowth-ex-firered-leafgreen-reverse-holo-69 | ONEREAD-DONE | 2026-12-12 | replaced 0 sales of the last 12 months with 51 from Alt; pop 20 grades

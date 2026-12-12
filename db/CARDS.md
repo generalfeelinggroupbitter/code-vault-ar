@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 269697 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 269823 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -33335,9 +33335,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-09-23 at $2,000
 
 ## 2004 Pokémon EX FireRed & LeafGreen Meowth #69 Reverse Holo
-`meowth-ex-firered-leafgreen-reverse-holo-69` · checked 2026-12-08 · eBay, Alt, Goldin, Heritage, Fanatics
+`meowth-ex-firered-leafgreen-reverse-holo-69` · checked 2026-12-12 · eBay, Alt, Goldin, Heritage, Fanatics, https://alt.xyz/itm/14ce39af-3e44-42c7-b3e4-80621bd9131d/sold
 
-- **PSA 10**: 1 sale, newest 2025-11-03 at $995
+- **PSA 10**: 6 sales, newest 2026-10-29 at $7,260
+- **PSA 9**: 8 sales, newest 2026-12-07 at $1,031
+- **PSA 8**: 11 sales, newest 2026-11-23 at $350
+- **PSA 7**: 2 sales, newest 2026-03-01 at $30
+- **PSA 5**: 1 sale, newest 2026-02-22 at $29
+- **CGC 10**: 4 sales, newest 2026-10-09 at $500
+- **CGC 9.5**: 1 sale, newest 2026-03-19 at $70
+- **CGC 9**: 7 sales, newest 2026-10-18 at $300
+- **CGC 8.5**: 5 sales, newest 2026-11-11 at $89
+- **CGC 8**: 2 sales, newest 2026-03-20 at $30
+- **CGC 7**: 2 sales, newest 2026-03-25 at $30
+- **CGC 5**: 1 sale, newest 2026-12-06 at $18
+- **CGC 5.5**: 1 sale, newest 2026-07-05 at $34
+- **CGC Authentic**: 1 sale, newest 2026-11-08 at $48
 
 ## 2004 Pokémon EX FireRed & LeafGreen Moltres ex #115 Holo
 `moltres-ex-ex-firered-leafgreen-holo-115` · checked 2026-12-08 · eBay, Alt, Goldin, Heritage, Fanatics
@@ -39129,10 +39142,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-11-16 at $252
 
 ## 2005 Pokémon EX Unseen Forces Meganium #9 Holo
-`meganium-ex-unseen-forces-holo-9` · checked 2026-12-06 · Fanatics, Goldin, Heritage, eBay
+`meganium-ex-unseen-forces-holo-9` · checked 2026-12-12 · Fanatics, Goldin, Heritage, eBay, https://alt.xyz/itm/bb987a8d-8501-4c25-a454-6013232e0ef2/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-24 at $1,750
-- **CGC 9**: 1 sale, newest 2026-11-12 at $65
+- **PSA 10**: 19 sales, newest 2026-11-23 at $1,750
+- **PSA 9**: 14 sales, newest 2026-11-10 at $246
+- **PSA 8**: 10 sales, newest 2026-11-29 at $135
+- **PSA 7**: 3 sales, newest 2026-09-27 at $60
+- **PSA 6**: 2 sales, newest 2026-10-20 at $36
+- **PSA 5**: 1 sale, newest 2026-06-03 at $25
+- **PSA 4**: 1 sale, newest 2026-11-14 at $35
+- **CGC 10**: 7 sales, newest 2026-06-28 at $186
+- **CGC 9**: 9 sales, newest 2026-11-13 at $182
+- **CGC 8.5**: 8 sales, newest 2026-09-06 at $28
+- **CGC 8**: 2 sales, newest 2026-08-21 at $28
+- **CGC 5**: 2 sales, newest 2026-09-22 at $16
+- **CGC Pristine 10**: 2 sales, newest 2026-05-24 at $492
 
 ## 2005 Pokémon EX Unseen Forces Meganium #9 Reverse Holo
 `meganium-ex-unseen-forces-reverse-holo-9` · checked 2026-12-10 · eBay, Goldin, Heritage, https://alt.xyz/itm/863ed7a4-dc01-40ec-a625-61a5a9aa36c0/sold
