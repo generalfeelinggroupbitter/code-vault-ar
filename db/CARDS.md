@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 284984 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 285129 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -55974,9 +55974,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 5 sales, newest 2026-12-03 at $50
 
 ## 2023 Pokémon Japanese Shiny Treasure ex Mew ex #327 Shiny
-`mew-ex-japanese-shiny-treasure-327` · checked 2026-12-07 · -
+`mew-ex-japanese-shiny-treasure-327` · checked 2026-12-12 · https://alt.xyz/itm/cd5b99a6-8b76-4f90-9597-d4d0d7f2e06c/sold
 
-- **CGC Pristine 10**: 1 sale, newest 2026-12-04 at $71
+- **PSA 10**: 16 sales, newest 2026-12-08 at $80
+- **PSA 9**: 16 sales, newest 2026-12-11 at $27
+- **PSA 8**: 5 sales, newest 2026-10-29 at $25
+- **PSA 7**: 1 sale, newest 2026-03-10 at $21
+- **PSA 6**: 2 sales, newest 2026-10-02 at $30
+- **CGC 10**: 15 sales, newest 2026-12-08 at $59
+- **CGC 9.5**: 12 sales, newest 2026-10-23 at $30
+- **CGC 9**: 16 sales, newest 2026-12-05 at $25
+- **CGC 8.5**: 14 sales, newest 2026-12-04 at $15
+- **CGC 8**: 5 sales, newest 2026-09-27 at $16
+- **CGC 7**: 1 sale, newest 2026-06-14 at $16
+- **BGS 10**: 1 sale, newest 2026-02-23 at $67
+- **BGS 9.5**: 16 sales, newest 2026-11-24 at $34
+- **BGS Black Label 10**: 2 sales, newest 2026-11-22 at $1,050
+- **CGC 5.5**: 1 sale, newest 2026-01-18 at $10
+- **CGC Authentic**: 2 sales, newest 2026-05-29 at $32
+- **CGC Pristine 10**: 16 sales, newest 2026-12-10 at $55
+- **SGC 10**: 5 sales, newest 2026-08-15 at $25
 
 ## 2023 Pokémon Japanese Shiny Treasure ex Mew ex #347/190 SAR
 `mew-ex-sar-japanese-shiny-treasure-347` · checked 2026-12-07 · -
