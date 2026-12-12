@@ -2994,6 +2994,9 @@ $("camBtn").addEventListener("click", async () => {
 $("snapBtn").addEventListener("click", async () => {
   if (realMode) { snapLive(); return; }
   const fl = $("flash"); fl.classList.add("on"); requestAnimationFrame(() => requestAnimationFrame(() => fl.classList.remove("on")));
+  // 13 Dec 2026 04:32 (owner: "why the ar photo saved is reduced in size"): the live view draws at 1.5x to stay smooth, so photos came
+  // out small (about 590 px wide). For the photo only, the scene is drawn once at the phone's full sharpness (up to 3x), then put back.
+  const prPrev = renderer.getPixelRatio(), prSnap = Math.min(devicePixelRatio || 1, 3); if (prSnap > prPrev) renderer.setPixelRatio(prSnap), renderer.setSize(W, H, false);
   const cw = canvas.width, ch = canvas.height, kk = cw / W, out = document.createElement("canvas"); out.width = cw; out.height = ch;
   const g = out.getContext("2d"), vw = video.videoWidth, vh = video.videoHeight, s = Math.max(W / vw, H / vh) * kk;
   if (mode === "tilt") {
@@ -3005,7 +3008,8 @@ $("snapBtn").addEventListener("click", async () => {
   }
   renderer.render(scene, cam3); g.drawImage(canvas, 0, 0);
   g.font = 14 * kk + "px Poppins, sans-serif"; g.fillStyle = "rgba(255,255,255,.85)"; g.textAlign = "right"; g.fillText("CODE VAULT", cw - 18 * kk, 30 * kk);
-  const blob = await new Promise((r) => out.toBlob(r, "image/jpeg", 0.85)); if (!blob) return;   // 11 Dec: a smaller photo shares faster in the iPhone app
+  if (renderer.getPixelRatio() !== prPrev) { renderer.setPixelRatio(prPrev); renderer.setSize(W, H, false); }
+  const blob = await new Promise((r) => out.toBlob(r, "image/jpeg", 0.88)); if (!blob) return;   // 11 Dec: a smaller photo shares faster in the iPhone app
   snapSheet(blob);
 });
 function snapSheet(blob) {   // after a snap: post it to your gallery (with where you are), share it, or save it

@@ -10,7 +10,7 @@
   const me = () => { try { return JSON.parse(localStorage.getItem("cv.social.me") || "{}"); } catch (e) { return {}; } };
   const uidOf = (a) => a.uid || (() => { try { return JSON.parse(atob(a.access_token.split(".")[1].replace(/-/g, "+").replace(/_/g, "/"))).sub; } catch (e) { return null; } })();
 
-  async function shrink(blob, max) {   // photos go up at 1280px on the long side
+  async function shrink(blob, max) {   // photos go up at 2048px on the long side (13 Dec; was 1280)
     const img = await new Promise((ok, no) => { const i = new Image(); i.onload = () => ok(i); i.onerror = no; i.src = URL.createObjectURL(blob); });
     const k = Math.min(1, max / Math.max(img.naturalWidth, img.naturalHeight)), c = document.createElement("canvas"); c.width = Math.round(img.naturalWidth * k); c.height = Math.round(img.naturalHeight * k);
     c.getContext("2d").drawImage(img, 0, 0, c.width, c.height); URL.revokeObjectURL(img.src);
@@ -27,7 +27,7 @@
     } catch (e) { return false; }
   }
   async function add(blob, place, slab) {
-    const small = await shrink(blob, 1280).catch(() => blob);
+    const small = await shrink(blob, 2048).catch(() => blob);   // 13 Dec: 2048 px (was 1280) so AR photos stay sharp full screen
     const post = { id: (crypto.randomUUID ? crypto.randomUUID() : String(Date.now())), blob: small, place: String(place || "").trim().slice(0, 60), slab: slab || "", at: Date.now(), up: false };
     await put(post); post.up = await upload(post); if (post.up) await put(post);
     return post;
