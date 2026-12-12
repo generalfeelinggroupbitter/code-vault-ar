@@ -58,16 +58,16 @@
  "why": "set",
  "story": [
   [
-   "Set",
-   "This is the Unlimited printing of Wind from the Sea's Sudowoodo, without the 1st Edition stamp."
-  ],
-  [
-   "Artist",
-   "Kagemaru Himeno drew Sudowoodo, Rare Holo 058/087, with a non-holo twin at 057/087. English: Aquapolis H24/H32."
+   "Artwork",
+   "Kagemaru Himeno drew this Sudowoodo, the Rare Holo 058/087. Its non-holo sibling takes the neighbouring slot at 057/087, and English players met the holo as Aquapolis H24/H32."
   ],
   [
    "e-Reader",
-   "The holo's long strip holds part of the Sneak and Snatch mini-game, which needs four other cards. Its Copy attack borrows the Defender's attack."
+   "The holo's dot code, card ID D-68, holds species, height and weight. The Sudowoodo pair also hides the Sneak and Snatch mini-game on its long strip, playable only with four other Aquapolis cards."
+  ],
+  [
+   "Print",
+   "This is the Unlimited holo, missing the 1st Edition stamp. Its Copy attack borrows one of the Defending Pokémon's attacks, fitting for a card built on mimicry."
   ]
  ],
  "pop": [
