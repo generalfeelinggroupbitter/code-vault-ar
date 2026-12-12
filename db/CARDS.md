@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 291397 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 291388 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -50286,13 +50286,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-10-05 at $380
 
 ## 2008 Pokémon Japanese Intense Fight in the Destroyed Sky Shaymin #11 1st Edition Holo
-`shaymin-japanese-intense-fight-in-the-destroyed-sky-1st-edition-holo-11` · checked 2026-12-07 · -
+`shaymin-japanese-intense-fight-in-the-destroyed-sky-1st-edition-holo-11` · checked 2026-12-12 · https://alt.xyz/itm/b20dc2cc-f3e5-4e47-ad82-a7744d64e73b/sold
 
 - **PSA 10**: 5 sales, newest 2026-09-27 at $1,400
 - **PSA 9**: 8 sales, newest 2026-11-09 at $61
+- **PSA 5**: 1 sale, newest 2026-09-14 at $11
 - **CGC 10**: 2 sales, newest 2026-12-03 at $190
+- **CGC 9.5**: 1 sale, newest 2026-03-26 at $25
+- **CGC 9**: 1 sale, newest 2026-07-28 at $34
 - **CGC 8**: 1 sale, newest 2026-05-27 at $50
 - **BGS 9.5**: 1 sale, newest 2026-05-15 at $58
+- **CGC 7.5**: 2 sales, newest 2026-08-24 at $27
 
 ## 2008 Pokémon Japanese Intense Fight in the Destroyed Sky Torterra #59 Unlimited Holo
 `torterra-japanese-intense-fight-in-the-destroyed-sky-unlimited-holo-59` · checked 2026-12-07 · -
@@ -50680,15 +50684,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 4 sales, newest 2026-10-18 at $1,994
 
 ## 2009 Pokémon Japanese Collection Pack Shaymin Lv.X (Time Space Distortion) #12 Holo
-`shaymin-lv-x-japanese-collection-pack-time-space-distortion-holo-12` · checked 2026-12-08 · -
+`shaymin-lv-x-japanese-collection-pack-time-space-distortion-holo-12` · checked 2026-12-12 · https://alt.xyz/itm/3922a9bc-89db-4104-be2e-3083a1a683e6/sold
 
-- **PSA 10**: 34 sales, newest 2026-12-01 at $260
-- **PSA 9**: 19 sales, newest 2026-11-15 at $72
+- **PSA 10**: 16 sales, newest 2026-12-03 at $340
+- **PSA 9**: 16 sales, newest 2026-11-15 at $72
 - **PSA 8**: 1 sale, newest 2026-09-23 at $50
-- **CGC 10**: 2 sales, newest 2026-04-08 at $90
+- **PSA 7**: 3 sales, newest 2026-06-09 at $40
+- **CGC 10**: 3 sales, newest 2026-12-11 at $78
 - **CGC 9**: 1 sale, newest 2026-10-23 at $70
 - **BGS 9.5**: 2 sales, newest 2026-08-23 at $61
 - **BGS 8.5**: 1 sale, newest 2026-02-14 at $16
+- **CGC Pristine 10**: 3 sales, newest 2026-09-27 at $336
 
 ## 2009 Pokémon Japanese HeartGold & SoulSilver Release Campaign Promo Chikorita #5/L-P Holo
 `chikorita-japanese-hgss-campaign-promo-holo-5` · checked 2026-12-11 · https://alt.xyz/itm/cb7c1739-7879-45a6-86b7-ae1bbcc54425/sold

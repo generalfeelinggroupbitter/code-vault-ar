@@ -15,34 +15,10 @@
  "certs": {},
  "sales": [
   {
-   "d": "2026-09-27",
-   "g": "PSA 10",
-   "usd": 1400,
-   "v": "Alt-reported eBay (buy now)"
-  },
-  {
-   "d": "2026-05-03",
-   "g": "PSA 10",
-   "usd": 252,
-   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
-  },
-  {
-   "d": "2026-04-16",
-   "g": "PSA 10",
-   "usd": 203,
-   "v": "Alt-reported eBay (auction)"
-  },
-  {
-   "d": "2026-03-20",
-   "g": "PSA 10",
-   "usd": 163,
-   "v": "Alt-reported eBay (auction)"
-  },
-  {
-   "d": "2026-02-01",
-   "g": "PSA 10",
-   "usd": 89,
-   "v": "Alt-reported eBay (buy now)"
+   "d": "2026-12-03",
+   "g": "CGC 10",
+   "usd": 190,
+   "v": "Alt-reported eBay (best offer)"
   },
   {
    "d": "2026-11-09",
@@ -57,10 +33,22 @@
    "v": "Alt-reported eBay (best offer)"
   },
   {
+   "d": "2026-09-27",
+   "g": "PSA 10",
+   "usd": 1400,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-14",
+   "g": "PSA 5",
+   "usd": 11,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-09-01",
    "g": "PSA 9",
    "usd": 55,
-   "v": "Alt-reported eBay (buy now)"
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-08-28",
@@ -69,16 +57,34 @@
    "v": "Alt-reported eBay (best offer)"
   },
   {
+   "d": "2026-08-24",
+   "g": "CGC 7.5",
+   "usd": 27,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
    "d": "2026-07-31",
    "g": "PSA 9",
    "usd": 45,
-   "v": "Alt-reported eBay (buy now)"
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-07-28",
+   "g": "CGC 9",
+   "usd": 34,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-07-19",
+   "g": "CGC 7.5",
+   "usd": 13,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
   },
   {
    "d": "2026-07-18",
    "g": "PSA 9",
    "usd": 54,
-   "v": "Alt-reported eBay (buy now)"
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-07-02",
@@ -87,10 +93,10 @@
    "v": "Alt-reported eBay (best offer)"
   },
   {
-   "d": "2026-04-26",
-   "g": "PSA 9",
+   "d": "2026-05-27",
+   "g": "CGC 8",
    "usd": 50,
-   "v": "Alt-reported eBay (auction)"
+   "v": "Alt-reported eBay (best offer)"
   },
   {
    "d": "2026-05-15",
@@ -99,10 +105,34 @@
    "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-12-03",
-   "g": "CGC 10",
-   "usd": 190,
-   "v": "Alt-reported eBay (best offer)"
+   "d": "2026-05-03",
+   "g": "PSA 10",
+   "usd": 252,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-04-26",
+   "g": "PSA 9",
+   "usd": 50,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-04-16",
+   "g": "PSA 10",
+   "usd": 203,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-03-26",
+   "g": "CGC 9.5",
+   "usd": 25,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-03-20",
+   "g": "PSA 10",
+   "usd": 163,
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-02-08",
@@ -111,15 +141,17 @@
    "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-05-27",
-   "g": "CGC 8",
-   "usd": 50,
-   "v": "Alt-reported eBay (best offer)"
+   "d": "2026-02-01",
+   "g": "PSA 10",
+   "usd": 89,
+   "v": "Alt-reported eBay (auction)"
   }
  ],
  "searched": [],
- "sources": [],
- "asOf": "2026-12-07",
+ "sources": [
+  "https://alt.xyz/itm/b20dc2cc-f3e5-4e47-ad82-a7744d64e73b/sold"
+ ],
+ "asOf": "2026-12-12",
  "story": [
   [
    "Artwork",
@@ -132,6 +164,92 @@
   [
    "Quirk",
    "It holds an odd numbering record. No other card first released after Legends Awakened carries a DPBP number, yet this Shaymin was assigned DPBP#531."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   96
+  ],
+  [
+   "PSA 9",
+   59
+  ],
+  [
+   "PSA 8",
+   17
+  ],
+  [
+   "PSA 7",
+   1
+  ],
+  [
+   "PSA 6",
+   4
+  ],
+  [
+   "PSA 5",
+   2
+  ],
+  [
+   "PSA 4",
+   1
+  ],
+  [
+   "BGS 9.5",
+   2
+  ],
+  [
+   "CGC 10",
+   16
+  ],
+  [
+   "CGC 9.5",
+   4
+  ],
+  [
+   "CGC 9",
+   10
+  ],
+  [
+   "CGC 8.5",
+   11
+  ],
+  [
+   "CGC 8",
+   8
+  ],
+  [
+   "CGC 7.5",
+   4
+  ],
+  [
+   "CGC 7",
+   2
+  ],
+  [
+   "CGC 6.5",
+   1
+  ],
+  [
+   "CGC 6",
+   1
+  ],
+  [
+   "CGC 5.5",
+   2
+  ],
+  [
+   "CGC 4.5",
+   1
+  ],
+  [
+   "CGC 4",
+   1
+  ],
+  [
+   "CGC Pristine 10",
+   4
   ]
  ]
 }

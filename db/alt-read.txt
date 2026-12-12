@@ -6651,3 +6651,5 @@ samurott-ar-japanese-white-flare-104 | ONEREAD-DONE | 2026-12-12 | replaced 1 sa
 sawsbuck-ar-japanese-cyber-judge-74 | ONEREAD-DONE | 2026-12-12 | replaced 4 sales of the last 12 months with 92 from Alt; pop 23 grades
 sceptile-japanese-intense-fight-in-the-destroyed-sky-1st-edition-holo-5 | ONEREAD-DONE | 2026-12-12 | replaced 38 sales of the last 12 months with 47 from Alt; pop 22 grades
 sceptile-pop-series-1-holo-4 | ONEREAD-DONE | 2026-12-12 | replaced 6 sales of the last 12 months with 94 from Alt; pop 31 grades
+shaymin-japanese-intense-fight-in-the-destroyed-sky-1st-edition-holo-11 | ONEREAD-DONE | 2026-12-12 | replaced 17 sales of the last 12 months with 22 from Alt; pop 21 grades
+shaymin-lv-x-japanese-collection-pack-time-space-distortion-holo-12 | ONEREAD-DONE | 2026-12-12 | replaced 60 sales of the last 12 months with 46 from Alt; pop 24 grades
