@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 289823 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 289939 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -51063,22 +51063,36 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-06-28 at $357
 
 ## 2009 Pokémon Platinum Supreme Victors Rayquaza C Lv.X Holo #146
-`rayquaza-c-lv-x-platinum-supreme-victors-146-holo` · checked 2026-12-07 · -
+`rayquaza-c-lv-x-platinum-supreme-victors-146-holo` · checked 2026-12-12 · https://alt.xyz/itm/2846ccc9-52a4-4042-a4bc-a8b99738db01/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-22 at $48,000
-- **PSA 9**: 18 sales, newest 2026-12-03 at $2,400
-- **PSA 8**: 14 sales, newest 2026-12-02 at $1,000
-- **PSA 7**: 17 sales, newest 2026-11-29 at $509
-- **PSA 6**: 5 sales, newest 2026-10-29 at $1,000
-- **PSA 5**: 2 sales, newest 2026-10-05 at $700
-- **PSA 4**: 2 sales, newest 2026-10-23 at $370
-- **PSA 3**: 1 sale, newest 2026-09-27 at $220
-- **PSA 2**: 1 sale, newest 2026-10-08 at $200
-- **PSA 1**: 2 sales, newest 2026-10-11 at $350
-- **CGC 8.5**: 2 sales, newest 2026-12-05 at $511
-- **CGC 8**: 6 sales, newest 2026-11-29 at $650
-- **BGS 9**: 1 sale, newest 2026-11-29 at $1,220
-- **BGS 8.5**: 3 sales, newest 2026-12-02 at $625
+- **PSA 10**: 13 sales, newest 2026-11-22 at $48,000
+- **PSA 9**: 13 sales, newest 2026-12-03 at $2,400
+- **PSA 8**: 15 sales, newest 2026-12-06 at $1,150
+- **PSA 7**: 15 sales, newest 2026-12-10 at $599
+- **PSA 6**: 14 sales, newest 2026-12-07 at $499
+- **PSA 5**: 11 sales, newest 2026-12-05 at $305
+- **PSA 4**: 5 sales, newest 2026-10-23 at $370
+- **PSA 3**: 3 sales, newest 2026-09-27 at $220
+- **PSA 2**: 2 sales, newest 2026-10-08 at $200
+- **PSA 1**: 15 sales, newest 2026-11-29 at $157
+- **CGC 10**: 1 sale, newest 2026-06-21 at $5,000
+- **CGC 9**: 7 sales, newest 2026-09-21 at $2,100
+- **CGC 8.5**: 10 sales, newest 2026-12-05 at $511
+- **CGC 8**: 14 sales, newest 2026-11-29 at $650
+- **CGC 7**: 3 sales, newest 2026-09-11 at $569
+- **BGS 9.5**: 1 sale, newest 2026-11-05 at $3,724
+- **BGS 9**: 12 sales, newest 2026-11-29 at $1,220
+- **BGS 8.5**: 8 sales, newest 2026-12-02 at $625
+- **BGS 5**: 1 sale, newest 2026-09-27 at $235
+- **BGS 7.5**: 2 sales, newest 2026-08-20 at $560
+- **CGC 2.5**: 2 sales, newest 2026-09-09 at $150
+- **CGC 3**: 1 sale, newest 2026-05-12 at $80
+- **CGC 4**: 1 sale, newest 2026-05-08 at $327
+- **CGC 4.5**: 1 sale, newest 2026-08-09 at $150
+- **CGC 6**: 1 sale, newest 2026-07-19 at $126
+- **CGC 6.5**: 5 sales, newest 2026-10-21 at $455
+- **CGC 7.5**: 5 sales, newest 2026-10-11 at $700
+- **CGC Authentic**: 1 sale, newest 2026-07-31 at $350
 
 ## 2009 Pokémon POP Series 9 Lopunny #9 Holo
 `lopunny-pop-series-9-holo-9` · checked 2026-12-11 · eBay, https://alt.xyz/itm/c6ca7776-b3b8-4685-9658-a3a1981122c4/sold
@@ -51490,11 +51504,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 6**: 1 sale, newest 2026-08-14 at $420
 
 ## 2010 Pokémon HeartGold & SoulSilver Triumphant Rapidash #8 Holo
-`rapidash-heartgold-soulsilver-triumphant-8-holo` · checked 2026-12-08 · -
+`rapidash-heartgold-soulsilver-triumphant-8-holo` · checked 2026-12-12 · https://alt.xyz/itm/4e5d1443-f40b-428f-b030-baf2f5c47e34/sold
 
 - **PSA 10**: 7 sales, newest 2026-11-18 at $3,550
-- **PSA 9**: 20 sales, newest 2026-11-01 at $255
-- **PSA 8**: 9 sales, newest 2026-10-08 at $100
+- **PSA 9**: 16 sales, newest 2026-11-01 at $255
+- **PSA 8**: 10 sales, newest 2026-10-08 at $100
+- **PSA 7**: 5 sales, newest 2026-10-05 at $35
+- **PSA 6**: 2 sales, newest 2026-12-03 at $26
+- **PSA 5**: 3 sales, newest 2026-11-13 at $31
+- **PSA 1**: 1 sale, newest 2026-10-04 at $140
 - **CGC 10**: 3 sales, newest 2026-10-15 at $650
 - **CGC 9.5**: 3 sales, newest 2026-09-30 at $119
 - **CGC 9**: 7 sales, newest 2026-10-18 at $92
@@ -51502,6 +51520,8 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 2 sales, newest 2026-10-13 at $50
 - **BGS 9.5**: 2 sales, newest 2026-11-15 at $360
 - **BGS 9**: 1 sale, newest 2026-05-12 at $50
+- **CGC 6.5**: 1 sale, newest 2026-11-15 at $17
+- **CGC Pristine 10**: 1 sale, newest 2026-02-19 at $850
 
 ## 2010 Pokémon Heartgold & Soulsilver Undaunted #10 Umbreon Cracked Ice Holo
 `umbreon-undaunted-cracked-ice-holo-10` · checked 2026-12-08 · -
