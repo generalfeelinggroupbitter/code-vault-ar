@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 294201 verified sales. Updated 2026-12-13. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 294231 verified sales. Updated 2026-12-13. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -46738,9 +46738,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 2 sales, newest 2026-10-21 at $150
 
 ## 2007 Pokémon Diamond & Pearl Mysterious Treasures Ursaring #38 Reverse Holo
-`ursaring-mysterious-treasures-reverse-holo-38` · checked 2026-12-07 · -
+`ursaring-mysterious-treasures-reverse-holo-38` · checked 2026-12-13 · https://alt.xyz/itm/01461b89-5b8f-4610-8d8c-98665986d231/sold
 
-- **PSA 9**: 1 sale, newest 2026-12-06 at $450
+- **PSA 9**: 2 sales, newest 2026-12-06 at $450
+- **CGC 10**: 1 sale, newest 2026-10-09 at $175
+- **CGC 9**: 1 sale, newest 2026-07-08 at $50
+- **CGC 7.5**: 2 sales, newest 2026-12-06 at $16
+- **CGC Authentic**: 1 sale, newest 2026-11-29 at $600
 
 ## 2007 Pokémon Diamond & Pearl Palkia #11 Holo
 `palkia-diamond-pearl-holo-11` · checked 2026-12-12 · https://alt.xyz/itm/6ae14c2d-0842-4370-b022-62920851c0b6/sold
@@ -51905,12 +51909,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-02-20 at $30
 
 ## 2010 Pokémon Heartgold & Soulsilver Undaunted #10 Umbreon Reverse Holo
-`umbreon-undaunted-reverse-holo-10` · checked 2026-12-08 · -
+`umbreon-undaunted-reverse-holo-10` · checked 2026-12-13 · https://alt.xyz/itm/2a235f4c-d9aa-4637-8233-8623753909ab/sold
 
 - **PSA 10**: 2 sales, newest 2026-02-15 at $8,400
 - **PSA 9**: 16 sales, newest 2026-11-17 at $560
 - **PSA 8**: 7 sales, newest 2026-07-26 at $129
+- **PSA 7**: 16 sales, newest 2026-12-04 at $150
+- **PSA 6**: 4 sales, newest 2026-10-19 at $165
+- **PSA 4**: 1 sale, newest 2026-07-29 at $56
+- **PSA 1**: 1 sale, newest 2026-08-02 at $132
 - **CGC 9**: 2 sales, newest 2026-06-20 at $223
+- **CGC 7**: 1 sale, newest 2026-08-16 at $101
+- **CGC 5.5**: 1 sale, newest 2026-04-06 at $50
 
 ## 2010 Pokémon HeartGold & SoulSilver Undaunted #81 Espeon Holo
 `espeon-heartgold-soulsilver-undaunted-81-holo` · checked 2026-12-12 · https://alt.xyz/itm/afac3693-0d83-49bf-95f3-04fdf094ef95/sold
