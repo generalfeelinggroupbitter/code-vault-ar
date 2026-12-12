@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 287850 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 288248 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -43602,17 +43602,52 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-02-28 at $35
 
 ## 2006 Pokémon EX Holon Phantoms Pikachu #104 Gold Star
-`pikachu-ex-holon-phantoms-gold-star-104` · checked 2026-12-06 · Fanatics, Goldin, eBay
+`pikachu-ex-holon-phantoms-gold-star-104` · checked 2026-12-12 · Fanatics, Goldin, eBay, https://alt.xyz/itm/c16bfb5a-186a-40d1-acc7-0899cc444c75/sold
 
-- **PSA 10**: 2 sales, newest 2024-12-07 at $7,500
-- **PSA 9**: 4 sales, newest 2026-11-23 at $25,800
-- **PSA 8**: 2 sales, newest 2026-02-12 at $6,800
-- **PSA 7**: 1 sale, newest 2026-04-23 at $7,000
-- **PSA 6**: 2 sales, newest 2026-11-30 at $8,400
-- **PSA 5**: 41 sales, newest 2026-11-08 at $10,100
-- **PSA 1**: 1 sale, newest 2026-11-30 at $3,360
-- **CGC 9**: 3 sales, newest 2025-12-13 at $8,438
+- **PSA 10**: 15 sales, newest 2026-11-29 at $247,660
+- **PSA 9**: 17 sales, newest 2026-11-29 at $20,468
+- **PSA 8**: 16 sales, newest 2026-11-29 at $17,690
+- **PSA 7**: 14 sales, newest 2026-12-06 at $10,800
+- **PSA 6**: 14 sales, newest 2026-12-07 at $8,227
+- **PSA 5**: 32 sales, newest 2026-12-03 at $7,558
+- **PSA 4**: 12 sales, newest 2026-11-29 at $4,872
+- **PSA 3**: 11 sales, newest 2026-12-03 at $4,080
+- **PSA 2**: 11 sales, newest 2026-11-14 at $4,052
+- **PSA 1**: 13 sales, newest 2026-12-02 at $3,800
+- **CGC 10**: 8 sales, newest 2026-12-03 at $19,984
+- **CGC 9.5**: 2 sales, newest 2026-10-07 at $18,200
+- **CGC 9**: 4 sales, newest 2026-06-15 at $14,200
+- **CGC 7**: 4 sales, newest 2026-09-20 at $9,300
+- **BGS 10**: 1 sale, newest 2026-11-19 at $372,000
+- **BGS 9.5**: 9 sales, newest 2026-11-01 at $43,200
+- **BGS 9**: 11 sales, newest 2026-12-09 at $15,100
+- **BGS 8.5**: 9 sales, newest 2026-12-04 at $15,000
+- **BGS 8**: 14 sales, newest 2026-12-03 at $13,475
+- **BGS 3**: 1 sale, newest 2026-05-07 at $2,751
+- **BGS 5.5**: 2 sales, newest 2026-11-08 at $4,920
+- **BGS 6**: 2 sales, newest 2026-10-21 at $10,200
+- **BGS 6.5**: 5 sales, newest 2026-11-19 at $6,900
+- **BGS 7**: 2 sales, newest 2026-05-07 at $4,976
+- **BGS 7.5**: 11 sales, newest 2026-11-29 at $8,202
+- **BGS Authentic**: 1 sale, newest 2026-05-10 at $2,794
 - **BGS Pristine 10**: 1 sale, newest 2022-02-24 at $16,920
+- **CGC 1**: 3 sales, newest 2026-11-05 at $3,600
+- **CGC 2.5**: 1 sale, newest 2026-03-24 at $2,050
+- **CGC 3**: 1 sale, newest 2026-03-11 at $1,935
+- **CGC 3.5**: 1 sale, newest 2026-09-11 at $4,179
+- **CGC 4**: 2 sales, newest 2026-08-30 at $4,400
+- **CGC 4.5**: 1 sale, newest 2026-10-08 at $5,499
+- **CGC 5**: 2 sales, newest 2026-11-07 at $5,031
+- **CGC 5.5**: 6 sales, newest 2026-10-04 at $6,700
+- **CGC 6**: 3 sales, newest 2026-11-22 at $9,999
+- **CGC 6.5**: 1 sale, newest 2026-09-28 at $9,350
+- **CGC 7.5**: 2 sales, newest 2026-12-10 at $7,200
+- **CGC Authentic**: 2 sales, newest 2026-11-03 at $4,200
+- **PSA 1.5**: 5 sales, newest 2026-11-24 at $5,000
+- **PSA 8.5**: 3 sales, newest 2026-09-14 at $20,500
+- **PSA Authentic**: 3 sales, newest 2026-11-11 at $8,600
+- **TAG 1.5**: 1 sale, newest 2026-10-15 at $6,000
+- **TAG 10**: 2 sales, newest 2026-11-19 at $151,666
 
 ## 2006 Pokémon EX Holon Phantoms Pikachu #78 Reverse Holo
 `pikachu-ex-holon-phantoms-reverse-holo-78` · checked 2026-12-10 · Fanatics, eBay, https://alt.xyz/itm/79b388ae-add0-431f-84a6-87e032b9021e/sold
@@ -54273,10 +54308,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 16 sales, newest 2026-12-06 at $46
 
 ## 2022 Pokémon Japanese Dark Phantasma Pikachu #073/071 Character Rare Full Art
-`pikachu-chr-japanese-dark-phantasma-full-art-073` · checked 2026-12-07 · -
+`pikachu-chr-japanese-dark-phantasma-full-art-073` · checked 2026-12-12 · https://alt.xyz/itm/2f0cc677-98d5-4422-8962-257162008af1/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-05 at $180
-- **CGC Pristine 10**: 1 sale, newest 2026-12-05 at $100
+- **PSA 10**: 16 sales, newest 2026-12-11 at $110
+- **PSA 9**: 16 sales, newest 2026-12-11 at $37
+- **PSA 8**: 14 sales, newest 2026-11-20 at $21
+- **PSA 7**: 5 sales, newest 2026-08-14 at $23
+- **PSA 6**: 2 sales, newest 2026-10-17 at $36
+- **PSA 5**: 2 sales, newest 2026-07-19 at $33
+- **PSA 3**: 3 sales, newest 2026-06-30 at $27
+- **CGC 10**: 14 sales, newest 2026-12-03 at $109
+- **CGC 9.5**: 9 sales, newest 2026-04-05 at $48
+- **CGC 9**: 16 sales, newest 2026-10-25 at $22
+- **CGC 8.5**: 16 sales, newest 2026-11-16 at $25
+- **CGC 8**: 6 sales, newest 2026-09-11 at $45
+- **BGS 10**: 15 sales, newest 2026-11-22 at $101
+- **BGS 9.5**: 16 sales, newest 2026-11-29 at $44
+- **BGS 9**: 3 sales, newest 2026-12-10 at $19
+- **BGS Black Label 10**: 1 sale, newest 2026-07-31 at $1,867
+- **CGC 5.5**: 1 sale, newest 2026-08-23 at $11
+- **CGC 7.5**: 3 sales, newest 2026-10-25 at $14
+- **CGC Authentic**: 4 sales, newest 2026-11-22 at $13
+- **CGC Pristine 10**: 16 sales, newest 2026-12-08 at $125
 
 ## 2022 Pokémon Japanese Incandescent Arcana Braixen #069/068 Character Rare
 `braixen-chr-japanese-incandescent-arcana-069` · checked 2026-12-11 · https://alt.xyz/itm/5f4ddc87-6992-49fd-9387-3e886fd902e6/sold
