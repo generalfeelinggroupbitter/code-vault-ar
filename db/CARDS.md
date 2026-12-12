@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 294995 verified sales. Updated 2026-12-13. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 295140 verified sales. Updated 2026-12-13. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -59035,10 +59035,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 10**: 1 sale, newest 2026-04-21 at $71
 
 ## 2024 Pokémon Temporal Forces Walking Wake ex #205 Special Illustration Rare
-`walking-wake-ex-temporal-forces-special-illustration-rare-205` · checked 2026-12-07 · -
+`walking-wake-ex-temporal-forces-special-illustration-rare-205` · checked 2026-12-13 · https://alt.xyz/itm/7b2824f1-c9cc-4856-92af-bb7bec762b72/sold
 
-- **PSA 10**: 39 sales, newest 2026-10-21 at $150
-- **PSA 9**: 1 sale, newest 2026-06-11 at $80
+- **PSA 10**: 47 sales, newest 2026-12-08 at $120
+- **PSA 9**: 15 sales, newest 2026-11-27 at $44
+- **PSA 8**: 15 sales, newest 2026-11-15 at $31
+- **PSA 7**: 1 sale, newest 2026-04-12 at $33
+- **PSA 6**: 1 sale, newest 2026-04-19 at $23
+- **CGC 10**: 16 sales, newest 2026-11-07 at $58
+- **CGC 9.5**: 5 sales, newest 2026-09-02 at $70
+- **CGC 9**: 5 sales, newest 2026-12-02 at $40
+- **CGC 8.5**: 1 sale, newest 2026-05-16 at $40
+- **CGC 8**: 2 sales, newest 2026-11-10 at $17
+- **BGS 9**: 1 sale, newest 2026-03-17 at $35
+- **CGC Authentic**: 1 sale, newest 2026-10-11 at $35
+- **CGC Pristine 10**: 9 sales, newest 2026-12-03 at $98
+- **SGC 8.5**: 1 sale, newest 2026-04-09 at $31
 
 ## 2024 Pokémon Twilight Masquerade Carmine #217 Special Illustration Rare
 `carmine-twilight-masquerade-special-illustration-rare-217` · checked 2026-12-11 · https://alt.xyz/itm/af296d0b-a3db-407d-8692-cad63cf1293f/sold
@@ -60021,9 +60033,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 16 sales, newest 2026-12-06 at $44
 
 ## 2025 Pokémon Japanese Mega Symphonia Wally's Compassion #091 SAR
-`wallys-compassion-sar-japanese-mega-symphonia-91` · checked 2026-12-07 · -
+`wallys-compassion-sar-japanese-mega-symphonia-91` · checked 2026-12-13 · https://alt.xyz/itm/19484e19-d041-4779-9f92-64d74c159e31/sold
 
-- **CGC Pristine 10**: 1 sale, newest 2026-12-03 at $50
+- **PSA 10**: 16 sales, newest 2026-11-29 at $27
+- **PSA 9**: 14 sales, newest 2026-12-06 at $13
+- **PSA 8**: 4 sales, newest 2026-04-08 at $9
+- **PSA 6**: 1 sale, newest 2026-03-08 at $14
+- **CGC 10**: 12 sales, newest 2026-09-26 at $24
+- **CGC 9**: 5 sales, newest 2026-08-30 at $7
+- **CGC 8.5**: 2 sales, newest 2026-09-17 at $20
+- **BGS 10**: 1 sale, newest 2026-06-09 at $26
+- **BGS 9.5**: 2 sales, newest 2026-08-26 at $14
+- **CGC Pristine 10**: 9 sales, newest 2026-12-03 at $51
 
 ## 2025 Pokémon Japanese SV Promo Center Special Box Fukuoka's Pikachu #289
 `fukuoka-pikachu-special-box-promo-center-289` · checked 2026-12-11 · https://alt.xyz/itm/c690009e-1658-4024-80b8-ba17debc32be/sold
