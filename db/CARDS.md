@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 284153 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 284181 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -50675,10 +50675,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 3 sales, newest 2026-07-30 at $39
 
 ## 2009 Pokémon POP Series 9 Manaphy #2 Holo
-`manaphy-pop-series-9-holo-2` · checked 2026-12-05 · -
+`manaphy-pop-series-9-holo-2` · checked 2026-12-12 · https://alt.xyz/itm/46ff3b3d-4c3a-4236-8803-089301343645/sold
 
-- **PSA 9**: 2 sales, newest 2026-09-21 at $1,500
-- **PSA 8**: 2 sales, newest 2026-10-04 at $400
+- **PSA 9**: 4 sales, newest 2026-09-21 at $1,500
+- **PSA 8**: 3 sales, newest 2026-10-04 at $400
+- **PSA 7**: 5 sales, newest 2026-09-16 at $40
+- **PSA 6**: 1 sale, newest 2026-09-15 at $39
+- **CGC 10**: 1 sale, newest 2026-05-06 at $500
+- **CGC 9**: 1 sale, newest 2026-01-16 at $50
 
 ## 2009 Pokémon POP Series 9 Raichu #3 Cracked Ice Reverse Holo
 `raichu-pop-series-9-cracked-ice-reverse-holo-3` · checked 2026-12-05 · -
@@ -55885,9 +55889,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 11 sales, newest 2026-11-05 at $130
 
 ## 2023 Pokémon Japanese Shiny Treasure ex Mankey #276 Shiny Rare
-`mankey-shiny-japanese-shiny-treasure-276` · checked 2026-12-07 · -
+`mankey-shiny-japanese-shiny-treasure-276` · checked 2026-12-12 · https://alt.xyz/itm/a7d002fc-145b-4645-adcf-dce0b6981128/sold
 
-- **CGC Pristine 10**: 1 sale, newest 2026-12-03 at $50
+- **PSA 10**: 5 sales, newest 2026-11-11 at $26
+- **CGC 10**: 4 sales, newest 2026-11-20 at $18
+- **CGC 9.5**: 2 sales, newest 2026-09-01 at $7
+- **CGC 9**: 1 sale, newest 2026-02-01 at $7
+- **CGC 8**: 1 sale, newest 2026-09-14 at $10
+- **CGC Pristine 10**: 5 sales, newest 2026-12-03 at $50
 
 ## 2023 Pokémon Japanese Shiny Treasure ex Mew ex #327 Shiny
 `mew-ex-japanese-shiny-treasure-327` · checked 2026-12-07 · -

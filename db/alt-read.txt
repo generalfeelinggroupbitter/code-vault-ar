@@ -6517,3 +6517,5 @@ magikarp-paldea-evolved-illustration-rare-203 | ONEREAD-DONE | 2026-12-12 | repl
 magneton-ar-japanese-super-electric-breaker-112 | ONEREAD-DONE | 2026-12-12 | replaced 6 sales of the last 12 months with 155 from Alt; pop 31 grades
 magnezone-heartgold-soulsilver-triumphant-96-holo | ONEREAD-DONE | 2026-12-12 | replaced 97 sales of the last 12 months with 86 from Alt; pop 31 grades
 manaphy-japanese-diamond-pearl-space-time-creation-holo | ONEREAD-DONE | 2026-12-12 | replaced 11 sales of the last 12 months with 12 from Alt; pop 10 grades
+manaphy-pop-series-9-holo-2 | ONEREAD-DONE | 2026-12-12 | replaced 3 sales of the last 12 months with 14 from Alt; pop 18 grades
+mankey-shiny-japanese-shiny-treasure-276 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 18 from Alt; pop 16 grades
