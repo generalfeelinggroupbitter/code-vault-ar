@@ -238,16 +238,16 @@
  "why": "set",
  "story": [
   [
-   "Set",
-   "The Unlimited holo Slowking #053, without the 1st Edition mark."
-  ],
-  [
-   "Artist",
-   "Aya Kusube's holo is 053/087, matching Aquapolis H22/H32; the non-holo is 052/087."
+   "Artwork",
+   "Aya Kusube illustrated this holo, card 053/087. A non-holo Rare Slowking sits right before it at 052/087, so the number and the shine tell the two apart."
   ],
   [
    "e-Reader",
-   "Only the holo's dot code includes Slowking's species, height and weight; the non-holo strip carries just Pokédex text and a short summary of the card, with no mini-game."
+   "The holo's dot code, card ID D-67, stores Slowking's species, height and weight. The non-holo strip, D-67-#, holds just Pokédex notes plus a quick summary and stops there, lacking any long strip."
+  ],
+  [
+   "Edition",
+   "No 1st Edition mark here, just the Unlimited version of a Japanese set dated 24 May 2002. In English the holo resurfaced as Aquapolis H22/H32."
   ]
  ],
  "pop": [

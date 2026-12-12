@@ -357,16 +357,16 @@
  "why": "set",
  "story": [
   [
-   "Set",
-   "The Town on No Map, the second Pokémon Card e set in Japan. 1st Edition."
-  ],
-  [
-   "Artist",
-   "Keiko Fukuyama drew this Common, 020/092. The set went to English players as part of Aquapolis, where Psyduck is 104/147."
+   "Artwork",
+   "Keiko Fukuyama illustrated this Common Psyduck, 020/092. This one wears the 1st Edition mark from The Town on No Map, the second expansion of Japan's e-Card era, released 8 March 2002."
   ],
   [
    "e-Reader",
-   "Its long dot-code strip carries pattern data for 'Construction: Melody Box'."
+   "Psyduck carries two dot strips under ID C-11-#. The short one holds Pokédex info and a card summary, and the long one feeds patterns to the Construction: Melody Box e-Reader program."
+  ],
+  [
+   "Release",
+   "English players met this duck as Aquapolis 104/147 on 15 January 2003, once Wizards merged the two Japanese e-Card expansions that followed Base Expansion into one English set."
   ]
  ],
  "pop": [

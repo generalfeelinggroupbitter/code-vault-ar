@@ -436,16 +436,20 @@
  "why": "set",
  "story": [
   [
-   "Card",
-   "A 'Crystal type' card from the e-Card era."
+   "Print",
+   "Numbered 088/087, this Nidoking sits past the printed set total as one of three SuperRare Holo secret cards in Wind from the Sea, alongside Kingdra and Lugia. All three wear the Colorless type."
   ],
   [
-   "Set",
-   "Wind from the Sea, Japanese Pokémon Card e set, with the 1st Edition mark."
+   "Artwork",
+   "Hironobu Yoshida illustrated it. The Crystal Type Poké-Body swaps Nidoking's type to match an attached basic Grass, Lightning or Fighting Energy until the turn ends, which explains the Colorless frame."
   ],
   [
-   "Number",
-   "It is numbered 088/087, a SuperRare Holo past the end of the set, listed as Colorless. Crystal cards change type to match the attached Energy for the turn."
+   "Edition",
+   "Look for the 1st Edition logo on this one. Wind from the Sea reached Japanese shelves on 24 May 2002, printed with and without that logo, and never saw an English release under its own name."
+  ],
+  [
+   "Error",
+   "When Nidoking came west as Aquapolis 150/147, its Poké-Body wrongly listed Fire instead of Fighting. Errata put Fighting back, matching the attack cost and this Japanese original."
   ]
  ],
  "pop": [
