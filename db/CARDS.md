@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 284181 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 284341 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -52373,12 +52373,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 8 sales, newest 2026-10-21 at $73
 
 ## 2020 Pokémon Japanese Shiny Star V Marnie #198/190 Full Art
-`marnie-japanese-shiny-star-v-full-art-198` · checked 2026-12-07 · -
+`marnie-japanese-shiny-star-v-full-art-198` · checked 2026-12-12 · https://alt.xyz/itm/c4ab852b-abcc-441a-a12e-409be6db3784/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-05 at $136
-- **PSA 9**: 1 sale, newest 2026-08-19 at $64
-- **CGC 10**: 1 sale, newest 2023-11-30 at $134
-- **CGC 9.5**: 1 sale, newest 2022-08-31 at $139
+- **PSA 10**: 16 sales, newest 2026-12-07 at $130
+- **PSA 9**: 16 sales, newest 2026-12-08 at $41
+- **PSA 8**: 1 sale, newest 2026-03-22 at $50
+- **CGC 10**: 8 sales, newest 2026-09-13 at $40
+- **CGC 9.5**: 2 sales, newest 2026-03-22 at $43
+- **CGC 9**: 3 sales, newest 2026-11-30 at $56
+- **BGS 10**: 3 sales, newest 2026-07-15 at $183
+- **BGS 9.5**: 9 sales, newest 2026-11-23 at $21
+- **BGS 9**: 2 sales, newest 2026-07-12 at $59
+- **CGC Pristine 10**: 8 sales, newest 2026-11-29 at $84
+- **SGC 10**: 1 sale, newest 2026-07-20 at $43
 
 ## 2020 Pokémon Japanese Shiny Star V Skyla #195/190 Full Art
 `skyla-japanese-shiny-star-v-full-art-195` · checked 2026-12-07 · -
@@ -58414,11 +58421,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 15 sales, newest 2026-11-16 at $100
 
 ## 2025 Pokémon Japanese Mega Symphonia Mega Gardevoir ex #087 SAR
-`mega-gardevoir-ex-sar-japanese-mega-symphonia-87` · checked 2026-12-07 · -
+`mega-gardevoir-ex-sar-japanese-mega-symphonia-87` · checked 2026-12-12 · https://alt.xyz/itm/8c727a66-10fd-4d2d-b4fd-06b10dcc96da/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-03 at $113
-- **PSA 9**: 15 sales, newest 2026-11-07 at $94
-- **CGC Pristine 10**: 1 sale, newest 2026-12-04 at $85
+- **PSA 10**: 15 sales, newest 2026-12-11 at $120
+- **PSA 9**: 19 sales, newest 2026-12-11 at $51
+- **PSA 8**: 5 sales, newest 2026-08-20 at $73
+- **PSA 7**: 8 sales, newest 2026-12-03 at $66
+- **PSA 6**: 2 sales, newest 2026-07-11 at $76
+- **PSA 5**: 1 sale, newest 2026-08-06 at $86
+- **CGC 10**: 15 sales, newest 2026-12-08 at $76
+- **CGC 9.5**: 2 sales, newest 2026-06-04 at $96
+- **CGC 9**: 5 sales, newest 2026-11-08 at $36
+- **CGC 8.5**: 1 sale, newest 2026-01-17 at $92
+- **CGC 8**: 2 sales, newest 2026-03-05 at $87
+- **CGC 7**: 1 sale, newest 2026-04-10 at $75
+- **BGS 10**: 11 sales, newest 2026-09-15 at $175
+- **BGS 9.5**: 7 sales, newest 2026-11-08 at $52
+- **BGS 8.5**: 1 sale, newest 2026-09-02 at $103
+- **BGS Black Label 10**: 1 sale, newest 2026-07-21 at $5,100
+- **CGC 7.5**: 1 sale, newest 2026-09-04 at $79
+- **CGC Authentic**: 1 sale, newest 2026-11-15 at $54
+- **CGC Pristine 10**: 16 sales, newest 2026-12-04 at $125
 
 ## 2025 Pokémon Japanese Mega Symphonia Mega Gardevoir ex #092 UR
 `mega-gardevoir-ex-ur-japanese-mega-symphonia-92` · checked 2026-12-07 · -
