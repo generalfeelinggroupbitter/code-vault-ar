@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 273621 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 273631 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -45482,9 +45482,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 1 sale, newest 2026-12-03 at $73
 
 ## 2006 Pokémon POP Series 4 Combusken #6 Holo
-`combusken-pop-series-4-holo-6` · checked 2026-12-05 · -
+`combusken-pop-series-4-holo-6` · checked 2026-12-12 · https://alt.xyz/itm/883e3199-2409-4c24-ae46-051ab76248c9/sold
 
-- **PSA 8**: 2 sales, newest 2026-11-29 at $268
+- **PSA 9**: 1 sale, newest 2026-01-10 at $325
+- **PSA 8**: 5 sales, newest 2026-11-29 at $268
+- **PSA 7**: 3 sales, newest 2026-05-17 at $84
+- **PSA 5**: 1 sale, newest 2026-11-20 at $35
 
 ## 2006 Pokémon POP Series 4 Deoxys #2 Holo
 `deoxys-pop-series-4-holo-2` · checked 2026-12-05 · -
@@ -57277,11 +57280,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 10**: 1 sale, newest 2026-03-20 at $400
 
 ## Pokémon Japanese Diamond & Pearl Space Time Creation Dialga Holo
-`dialga-japanese-diamond-pearl-space-time-creation-holo` · checked 2026-12-08 · -
+`dialga-japanese-diamond-pearl-space-time-creation-holo` · checked 2026-12-12 · https://alt.xyz/itm/613a6137-ca4e-4955-85dd-628076cb59f5/sold
 
 - **PSA 10**: 12 sales, newest 2026-11-18 at $1,949
-- **PSA 9**: 5 sales, newest 2026-11-09 at $100
+- **PSA 9**: 6 sales, newest 2026-11-09 at $100
 - **PSA 8**: 1 sale, newest 2026-09-23 at $55
+- **PSA 7**: 1 sale, newest 2026-11-21 at $24
 
 ## Pokémon Japanese Diamond & Pearl Space Time Creation Empoleon Lv.X Holo
 `empoleon-lv-x-japanese-diamond-pearl-space-time-creation-holo` · checked 2026-12-08 · -

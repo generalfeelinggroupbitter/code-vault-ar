@@ -6271,3 +6271,5 @@ zapdos-ex-ex-firered-leafgreen-holo-116 | ONEREAD-DONE | 2026-12-12 | replaced 1
 zapdos-japanese-topsun-green-back-145 | ONEREAD-DONE | 2026-12-12 | replaced 3 sales of the last 12 months with 14 from Alt; pop 8 grades
 garchomp-ex-sar-japanese-raging-surf-85 | ONEREAD-DONE | 2026-12-12 | replaced 3 sales of the last 12 months with 47 from Alt; pop 21 grades
 blastoise-pop-series-3-holo-1 | ONEREAD-DONE | 2026-12-12 | replaced 6 sales of the last 12 months with 73 from Alt; pop 35 grades
+combusken-pop-series-4-holo-6 | ONEREAD-DONE | 2026-12-12 | replaced 2 sales of the last 12 months with 10 from Alt; pop 7 grades
+dialga-japanese-diamond-pearl-space-time-creation-holo | ONEREAD-DONE | 2026-12-12 | replaced 18 sales of the last 12 months with 20 from Alt; pop 6 grades
