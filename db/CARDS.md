@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 273631 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 273811 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -45185,14 +45185,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 5 sales, newest 2026-11-04 at $185
 
 ## 2006 Pokémon Japanese Diamond & Pearl Space-Time Creation Electivire Holo
-`electivire-japanese-diamond-pearl-space-time-creation-holo` · checked 2026-12-08 · -
+`electivire-japanese-diamond-pearl-space-time-creation-holo` · checked 2026-12-12 · https://alt.xyz/itm/30e5a91c-22ad-4caf-9a47-a2e2c1d6ed2f/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-06 at $520
-- **PSA 9**: 11 sales, newest 2026-12-03 at $80
+- **PSA 10**: 7 sales, newest 2026-12-06 at $520
+- **PSA 9**: 12 sales, newest 2026-12-03 at $80
 - **PSA 8**: 2 sales, newest 2026-10-28 at $40
+- **PSA 6**: 1 sale, newest 2026-06-17 at $21
 - **CGC 10**: 1 sale, newest 2026-10-29 at $120
 - **CGC 9**: 1 sale, newest 2026-05-17 at $30
 - **BGS 9**: 3 sales, newest 2026-10-29 at $50
+- **CGC Authentic**: 1 sale, newest 2026-03-29 at $6
 
 ## 2006 Pokémon Japanese Diamond & Pearl Space-Time Creation Infernape Lv.X 1st Edition Holo
 `infernape-lv-x-japanese-diamond-pearl-space-time-creation-1st-edition-holo` · checked 2026-12-08 · -
@@ -55332,11 +55334,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **Raw**: 3 sales, newest 2026-04-26 at $22
 
 ## 2024 Pokémon Japanese Crimson Haze Eevee #78 AR
-`eevee-ar-japanese-crimson-haze-78` · checked 2026-12-07 · -
+`eevee-ar-japanese-crimson-haze-78` · checked 2026-12-12 · https://alt.xyz/itm/86d37c54-5d5e-4200-a79c-f7f13b5e6452/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-06 at $70
-- **CGC 10**: 2 sales, newest 2026-12-02 at $55
-- **CGC Pristine 10**: 1 sale, newest 2026-12-04 at $81
+- **PSA 10**: 15 sales, newest 2026-12-11 at $80
+- **PSA 9**: 14 sales, newest 2026-12-09 at $95
+- **PSA 8**: 15 sales, newest 2026-11-20 at $39
+- **PSA 7**: 9 sales, newest 2026-10-04 at $40
+- **PSA 6**: 8 sales, newest 2026-08-12 at $23
+- **PSA 5**: 4 sales, newest 2026-08-12 at $25
+- **PSA 4**: 2 sales, newest 2026-07-22 at $51
+- **CGC 10**: 11 sales, newest 2026-12-09 at $59
+- **CGC 9.5**: 4 sales, newest 2026-01-16 at $28
+- **CGC 9**: 15 sales, newest 2026-12-06 at $20
+- **CGC 8.5**: 5 sales, newest 2026-09-11 at $30
+- **CGC 8**: 4 sales, newest 2026-10-04 at $14
+- **CGC 7**: 1 sale, newest 2026-01-16 at $15
+- **BGS 10**: 16 sales, newest 2026-11-22 at $178
+- **BGS 9.5**: 15 sales, newest 2026-11-30 at $51
+- **BGS 9**: 10 sales, newest 2026-03-24 at $22
+- **BGS 8.5**: 2 sales, newest 2026-03-24 at $30
+- **BGS 7.5**: 1 sale, newest 2026-03-10 at $16
+- **BGS Black Label 10**: 6 sales, newest 2026-09-17 at $2,125
+- **CGC 6**: 1 sale, newest 2026-10-25 at $12
+- **CGC 7.5**: 1 sale, newest 2026-11-15 at $27
+- **CGC Authentic**: 9 sales, newest 2026-12-06 at $18
+- **CGC Pristine 10**: 15 sales, newest 2026-12-04 at $81
+- **SGC 10**: 1 sale, newest 2026-11-22 at $11
 
 ## 2024 Pokémon Japanese Crimson Haze Greninja ex #90 SAR
 `greninja-ex-sar-japanese-crimson-haze-90` · checked 2026-12-07 · -

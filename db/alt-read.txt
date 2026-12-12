@@ -6273,3 +6273,5 @@ garchomp-ex-sar-japanese-raging-surf-85 | ONEREAD-DONE | 2026-12-12 | replaced 3
 blastoise-pop-series-3-holo-1 | ONEREAD-DONE | 2026-12-12 | replaced 6 sales of the last 12 months with 73 from Alt; pop 35 grades
 combusken-pop-series-4-holo-6 | ONEREAD-DONE | 2026-12-12 | replaced 2 sales of the last 12 months with 10 from Alt; pop 7 grades
 dialga-japanese-diamond-pearl-space-time-creation-holo | ONEREAD-DONE | 2026-12-12 | replaced 18 sales of the last 12 months with 20 from Alt; pop 6 grades
+eevee-ar-japanese-crimson-haze-78 | ONEREAD-DONE | 2026-12-12 | replaced 8 sales of the last 12 months with 184 from Alt; pop 33 grades
+electivire-japanese-diamond-pearl-space-time-creation-holo | ONEREAD-DONE | 2026-12-12 | replaced 24 sales of the last 12 months with 28 from Alt; pop 23 grades
