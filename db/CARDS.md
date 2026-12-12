@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 292702 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 292995 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -40567,18 +40567,35 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 3**: 1 sale, newest 2026-08-02 at $18
 
 ## 2005 Pokémon EX Unseen Forces Suicune #115 Gold Star Holo
-`suicune-ex-unseen-forces-gold-star-holo-115` · checked 2026-12-06 · Fanatics, Goldin, Heritage, eBay
+`suicune-ex-unseen-forces-gold-star-holo-115` · checked 2026-12-12 · Fanatics, Goldin, Heritage, eBay, https://alt.xyz/itm/41a83492-cbcf-418d-9c13-814b6cf67362/sold
 
-- **PSA 10**: 2 sales, newest 2024-03-07 at $1,241
-- **PSA 9**: 14 sales, newest 2026-11-30 at $3,360
-- **PSA 8**: 7 sales, newest 2026-11-30 at $2,310
-- **PSA 7**: 1 sale, newest 2026-11-23 at $2,010
-- **PSA 4**: 1 sale, newest 2026-11-23 at $1,170
-- **PSA 3**: 1 sale, newest 2026-11-25 at $1,210
-- **CGC 10**: 1 sale, newest 2026-11-16 at $3,720
-- **CGC 9**: 1 sale, newest 2025-07-19 at $898
-- **BGS 9.5**: 1 sale, newest 2026-11-16 at $3,960
-- **CGC Pristine 10**: 1 sale, newest 2022-07-15 at $972
+- **PSA 10**: 17 sales, newest 2026-12-07 at $23,000
+- **PSA 9**: 20 sales, newest 2026-12-10 at $2,881
+- **PSA 8**: 18 sales, newest 2026-12-10 at $2,410
+- **PSA 7**: 16 sales, newest 2026-12-05 at $2,299
+- **PSA 6**: 14 sales, newest 2026-12-07 at $1,700
+- **PSA 5**: 11 sales, newest 2026-11-07 at $2,150
+- **PSA 4**: 6 sales, newest 2026-11-22 at $1,170
+- **PSA 3**: 14 sales, newest 2026-12-02 at $920
+- **PSA 2**: 6 sales, newest 2026-11-30 at $1,175
+- **PSA 1**: 15 sales, newest 2026-12-02 at $980
+- **CGC 10**: 14 sales, newest 2026-11-15 at $4,250
+- **CGC 9.5**: 7 sales, newest 2026-11-29 at $2,700
+- **CGC 9**: 16 sales, newest 2026-11-29 at $2,700
+- **CGC 8.5**: 6 sales, newest 2026-08-17 at $1,431
+- **CGC 8**: 6 sales, newest 2026-09-18 at $2,090
+- **CGC 7**: 1 sale, newest 2026-09-19 at $1,650
+- **BGS 9.5**: 15 sales, newest 2026-11-15 at $3,960
+- **BGS 9**: 15 sales, newest 2026-11-21 at $3,000
+- **BGS 8.5**: 7 sales, newest 2026-11-30 at $1,950
+- **CGC 1.5**: 1 sale, newest 2026-03-23 at $586
+- **CGC 5.5**: 1 sale, newest 2026-10-05 at $1,650
+- **CGC 6**: 1 sale, newest 2026-05-06 at $1,500
+- **CGC 6.5**: 2 sales, newest 2026-09-02 at $1,425
+- **CGC Pristine 10**: 5 sales, newest 2026-11-08 at $26,400
+- **PSA 1.5**: 1 sale, newest 2026-04-15 at $800
+- **PSA 8.5**: 2 sales, newest 2026-03-25 at $2,000
+- **TAG 9**: 1 sale, newest 2026-10-22 at $5,220
 
 ## 2005 Pokémon EX Unseen Forces Sunflora #16 Reverse Holo
 `sunflora-ex-unseen-forces-reverse-holo-16` · checked 2026-12-11 · Fanatics, https://alt.xyz/itm/31c2900e-7ac5-449e-926a-18fe82166a12/sold
@@ -51899,11 +51916,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 6**: 1 sale, newest 2026-01-29 at $15
 
 ## 2010 Pokémon HeartGold & SoulSilver Unleashed #87 Steelix Holo
-`steelix-heartgold-soulsilver-unleashed-87-holo` · checked 2026-12-07 · -
+`steelix-heartgold-soulsilver-unleashed-87-holo` · checked 2026-12-12 · https://alt.xyz/itm/3b8629cc-04c5-4242-b064-6e4250851b6c/sold
 
-- **PSA 9**: 2 sales, newest 2026-11-18 at $747
-- **PSA 8**: 2 sales, newest 2026-11-08 at $360
-- **CGC 8**: 1 sale, newest 2026-11-29 at $150
+- **PSA 10**: 1 sale, newest 2026-10-22 at $63,000
+- **PSA 9**: 9 sales, newest 2026-12-07 at $770
+- **PSA 8**: 16 sales, newest 2026-11-08 at $360
+- **PSA 7**: 15 sales, newest 2026-11-25 at $250
+- **PSA 6**: 15 sales, newest 2026-10-08 at $325
+- **PSA 5**: 4 sales, newest 2026-06-13 at $70
+- **PSA 4**: 3 sales, newest 2026-10-05 at $128
+- **PSA 2**: 3 sales, newest 2026-10-03 at $99
+- **PSA 1**: 2 sales, newest 2026-10-01 at $300
+- **CGC 10**: 2 sales, newest 2026-06-19 at $513
+- **CGC 9**: 6 sales, newest 2026-10-30 at $499
+- **CGC 8.5**: 5 sales, newest 2026-10-10 at $310
+- **CGC 8**: 4 sales, newest 2026-11-29 at $150
+- **CGC 7**: 1 sale, newest 2026-09-25 at $160
+- **BGS 9**: 1 sale, newest 2026-10-08 at $999
+- **BGS 8**: 1 sale, newest 2026-06-24 at $200
+- **CGC 7.5**: 1 sale, newest 2026-09-01 at $90
+- **CGC Authentic**: 1 sale, newest 2026-05-31 at $40
 
 ## 2010 Pokémon HeartGold & SoulSilver Unleashed #94 Entei & Suicune LEGEND (top half) Holo
 `entei-suicune-legend-heartgold-soulsilver-unleashed-94-holo` · checked 2026-12-11 · https://alt.xyz/itm/3bdb8bd8-26fb-48a7-9c18-41656c1df3b2/sold
