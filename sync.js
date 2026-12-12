@@ -104,13 +104,35 @@
   function forget(id) { const g = jget(GONE, []); if (!g.includes(id)) { g.push(id); jset(GONE, g); } setTimeout(push, 500); }
   function reset() { try { localStorage.removeItem(SENT); localStorage.removeItem(GONE); } catch (e) {} }
 
+  // 12 Dec 2026 (owner: a new account still showed the last account's slab and asked for a Code Name again): when a DIFFERENT
+  // account signs in on this phone, the last account's copy (vault, settings, vendor list) is put aside under its own id and the
+  // phone starts clean, so nothing of one account is shown in, or uploaded to, another. If that account signs in here again,
+  // anything it had that hadn't reached the server yet comes back.
+  const bak = () => new Promise((res, rej) => { const r = indexedDB.open("codevault-bak", 1); r.onupgradeneeded = () => r.result.createObjectStore("acct", { keyPath: "uid" }); r.onsuccess = () => res(r.result); r.onerror = () => rej(r.error); });
+  const bakOp = async (mode, fn) => { const db = await bak(); return new Promise((res) => { const t = db.transaction("acct", mode), st = t.objectStore("acct"), q = fn(st); t.oncomplete = () => res(q && q.result); t.onerror = () => res(null); }); };
+  const idbClear = async () => { const db = await idb(); return new Promise((res) => { const t = db.transaction("slabs", "readwrite"); t.objectStore("slabs").clear(); t.oncomplete = res; t.onerror = res; }); };
+  const MINE = (k) => SYNC_KEYS(k) || k.startsWith("cv.vlist") || k === "cv.plan" || k === "cv.planUntil" || k === "cv.planCheck" || k === "cv.ref";
+  async function switchAccount(oldUid) {
+    const ls = {}; for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (k && MINE(k)) ls[k] = localStorage.getItem(k); }
+    let slabs = []; try { slabs = await idbAll(); } catch (e) {}
+    if (oldUid) { try { await bakOp("readwrite", (st) => st.put({ uid: oldUid, ls, slabs, at: Date.now() })); } catch (e) {} }
+    Object.keys(ls).forEach((k) => { if (k !== "cv.ref") try { localStorage.removeItem(k); } catch (e) {} });
+    try { await idbClear(); } catch (e) {} reset();
+  }
+  async function restoreAccount(uid) {
+    let b = null; try { b = await bakOp("readonly", (st) => st.get(uid)); } catch (e) {} if (!b) return 0;
+    Object.keys(b.ls || {}).forEach((k) => { if (localStorage.getItem(k) == null) try { localStorage.setItem(k, b.ls[k]); } catch (e) {} });
+    let n = 0; try { const have = new Set((await idbAll()).map((x) => x.id)); for (const v of b.slabs || []) if (!have.has(v.id)) { await idbPut(v); n++; } } catch (e) {}
+    try { await bakOp("readwrite", (st) => st.delete(uid)); } catch (e) {} return n;
+  }
+
   // 12 Dec 2026 (owner: the slab showed "Add a card photo" in the iPhone app): when the phone's own copy of a photo can't be opened,
   // fetch the copy saved online for your account (same photo, uploaded when the slab synced).
   async function photo(id, side) { const a = await session(); if (!a) return null; try { return await downPhoto(a, photoPath(uidOf(a), id, side)); } catch (e) { return null; } }
-  window.CVSync = { push, pullAll, forget, reset, photo, signedIn: () => !!jget(AUTH, null) };
+  window.CVSync = { push, pullAll, forget, reset, photo, switchAccount, restoreAccount, signedIn: () => !!jget(AUTH, null) };
   // keep the account up to date: shortly after opening, every minute while open, and when you leave the app
-  if (jget(AUTH, null)) {
-    setTimeout(push, 4000); setInterval(() => { if (document.visibilityState === "visible") push(); }, 60000);
-    document.addEventListener("visibilitychange", () => { if (document.visibilityState === "hidden") push(); });
-  }
+  // 12 Dec 2026: this also runs when you've only just signed in on this page (it used to start only if you were already signed in,
+  // so a new member's Code Name didn't reach the server until the app was reopened, and another phone asked for it again)
+  setTimeout(() => { if (jget(AUTH, null)) push(); }, 4000); setInterval(() => { if (document.visibilityState === "visible" && jget(AUTH, null)) push(); }, 60000);
+  document.addEventListener("visibilitychange", () => { if (document.visibilityState === "hidden" && jget(AUTH, null)) push(); });
 })();
