@@ -1650,12 +1650,16 @@
  ],
  "story": [
   [
-   "Game Boy",
-   "In Red and Blue's Lavender Town, Pokémon Tower is full of ghosts, and you cannot see the spooky ones without the Silph Scope."
+   "Error",
+   "Look at the lower right of the artwork: Fossil holo Haunter is known for a stain printed there. It is one of the set's most talked-about flaws, so inspect any Unlimited copy closely."
   ],
   [
-   "Set",
-   "Unlimited Fossil holo, number 6 of 62, the same card without the 1st Edition stamp. A Haunter for people who like their ghosts widely available."
+   "Reprint",
+   "Only the non-holo Haunter, originally 21/62, was reprinted, landing in Legendary Collection as an Uncommon at 46/110. This holo version stayed unique to Fossil."
+  ],
+  [
+   "Quirk",
+   "Haunter is printed at level 17, though Gastly only evolves into it at level 25. The card also skips Weakness entirely and needs no Energy to retreat."
   ]
  ],
  "foil": {
