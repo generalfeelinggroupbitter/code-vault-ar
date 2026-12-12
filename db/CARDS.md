@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 296076 verified sales. Updated 2026-12-13. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 296156 verified sales. Updated 2026-12-13. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -41680,9 +41680,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-05-10 at $350
 
 ## 2006 Pokémon EX Crystal Guardians Camerupt #3 Holo
-`camerupt-ex-crystal-guardians-holo-3` · checked 2026-12-08 · eBay
+`camerupt-ex-crystal-guardians-holo-3` · checked 2026-12-13 · eBay, https://alt.xyz/itm/dbd9b547-30a7-499c-9075-05a0c1d05ad5/sold
 
-- **PSA 10**: 1 sale, newest 2024-11-19 at $79
+- **PSA 10**: 11 sales, newest 2026-11-22 at $1,050
+- **PSA 9**: 14 sales, newest 2026-11-15 at $114
+- **PSA 8**: 16 sales, newest 2026-11-05 at $47
+- **PSA 7**: 9 sales, newest 2026-10-29 at $49
+- **PSA 6**: 1 sale, newest 2026-10-09 at $20
+- **CGC 10**: 5 sales, newest 2026-11-08 at $137
+- **CGC 9.5**: 3 sales, newest 2026-11-08 at $75
+- **CGC 9**: 8 sales, newest 2026-11-01 at $37
+- **CGC 8.5**: 2 sales, newest 2026-11-22 at $22
+- **CGC 8**: 5 sales, newest 2026-10-25 at $20
+- **BGS 9**: 1 sale, newest 2026-09-03 at $21
+- **CGC Pristine 10**: 1 sale, newest 2026-05-24 at $432
 
 ## 2006 Pokémon EX Crystal Guardians Camerupt #3 Reverse Holo
 `camerupt-ex-crystal-guardians-reverse-holo-3` · checked 2026-12-09 · eBay, https://alt.xyz/itm/16b0c06f-6b0c-433a-b74b-8fc684eeca8d/sold
@@ -49138,11 +49149,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 5.5**: 1 sale, newest 2026-01-11 at $26
 
 ## 2007 Pokémon Japanese Shining Darkness Dialga Lv.X 1st Edition Holo
-`dialga-lv-x-japanese-dp-shining-darkness-1st-edition-holo` · checked 2026-12-08 · -
+`dialga-lv-x-japanese-dp-shining-darkness-1st-edition-holo` · checked 2026-12-13 · https://alt.xyz/itm/7e255f15-ab53-4899-86c6-c563cf582a68/sold
 
-- **PSA 10**: 11 sales, newest 2026-10-29 at $2,460
-- **PSA 9**: 9 sales, newest 2026-12-06 at $394
+- **PSA 10**: 12 sales, newest 2026-10-29 at $2,460
+- **PSA 9**: 10 sales, newest 2026-12-06 at $394
 - **PSA 8**: 7 sales, newest 2026-11-26 at $200
+- **PSA 7**: 1 sale, newest 2026-12-09 at $54
+- **PSA 6**: 1 sale, newest 2026-06-30 at $51
+- **PSA 5**: 1 sale, newest 2026-07-08 at $69
 
 ## 2007 Pokémon Japanese World Champions Pack Gold Star Flareon #011 Holo 1st Edition
 `flareon-japanese-world-champions-pack-gold-star-1st-edition-011` · checked 2026-12-12 · https://alt.xyz/itm/13fbde44-1f5b-4ef8-a639-6c341c4a1d75/sold

@@ -6858,3 +6858,5 @@ turtwig-pop-series-6-holo-17 | MACHINE-RETRY | 2026-12-13 | manager: Alt was bla
 vanillish-paradox-rift-illustration-rare-190 | MACHINE-RETRY | 2026-12-13 | manager: Alt was blank when searched (e.g. umbreon-undaunted-86 is found now with 'Umbreon Undaunted 86'); search again
 baltoy-ex-power-keepers-reverse-holo-44 | ONEREAD-DONE | 2026-12-13 | replaced 0 sales of the last 12 months with 27 from Alt; pop 21 grades
 blastoise-japanese-diamond-pearl-shining-darkness-holo | ONEREAD-DONE | 2026-12-13 | replaced 38 sales of the last 12 months with 40 from Alt; pop 13 grades
+camerupt-ex-crystal-guardians-holo-3 | ONEREAD-DONE | 2026-12-13 | replaced 0 sales of the last 12 months with 75 from Alt; pop 25 grades
+dialga-lv-x-japanese-dp-shining-darkness-1st-edition-holo | ONEREAD-DONE | 2026-12-13 | replaced 27 sales of the last 12 months with 32 from Alt; pop 15 grades
