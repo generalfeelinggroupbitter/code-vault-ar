@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 290025 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 290248 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -36424,12 +36424,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 4 sales, newest 2026-07-05 at $16
 
 ## 2004 Pokémon POP Series 1 Rayquaza #3 Holo
-`rayquaza-pop-series-1-holo-3` · checked 2026-12-05 · -
+`rayquaza-pop-series-1-holo-3` · checked 2026-12-12 · https://alt.xyz/itm/1548862c-be5b-47cf-bdca-9d310a719843/sold
 
-- **PSA 10**: 19 sales, newest 2026-11-04 at $8,108
-- **PSA 7**: 2 sales, newest 2026-12-02 at $450
-- **PSA 5**: 2 sales, newest 2026-12-03 at $250
-- **PSA 1**: 2 sales, newest 2026-12-01 at $126
+- **PSA 10**: 23 sales, newest 2026-12-03 at $45,000
+- **PSA 9**: 14 sales, newest 2026-12-04 at $2,222
+- **PSA 8**: 14 sales, newest 2026-11-28 at $560
+- **PSA 7**: 16 sales, newest 2026-12-11 at $335
+- **PSA 6**: 15 sales, newest 2026-12-10 at $208
+- **PSA 5**: 15 sales, newest 2026-12-10 at $155
+- **PSA 4**: 7 sales, newest 2026-11-11 at $200
+- **PSA 3**: 4 sales, newest 2026-09-27 at $81
+- **PSA 2**: 6 sales, newest 2026-11-05 at $94
+- **PSA 1**: 15 sales, newest 2026-12-01 at $126
+- **CGC 10**: 5 sales, newest 2026-11-19 at $5,988
+- **CGC 9.5**: 1 sale, newest 2026-12-06 at $510
+- **CGC 9**: 13 sales, newest 2026-11-30 at $850
+- **CGC 8.5**: 15 sales, newest 2026-12-06 at $372
+- **CGC 8**: 6 sales, newest 2026-12-07 at $520
+- **CGC 7**: 7 sales, newest 2026-11-14 at $325
+- **CGC 4**: 2 sales, newest 2026-08-23 at $53
+- **CGC 4.5**: 2 sales, newest 2026-09-20 at $84
+- **CGC 5**: 3 sales, newest 2026-08-11 at $60
+- **CGC 5.5**: 6 sales, newest 2026-12-06 at $162
+- **CGC 6**: 3 sales, newest 2026-11-30 at $150
+- **CGC 6.5**: 2 sales, newest 2026-11-29 at $160
+- **CGC 7.5**: 5 sales, newest 2026-10-31 at $455
+- **CGC Authentic**: 6 sales, newest 2026-10-09 at $155
 
 ## 2004 Pokémon POP Series 1 Sceptile #4 Holo
 `sceptile-pop-series-1-holo-4` · checked 2026-12-05 · -
@@ -53579,12 +53599,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-09-21 at $90
 
 ## 2021 Pokémon Japanese Blue Sky Stream Rayquaza V #076/067 Alt Art
-`rayquaza-v-japanese-blue-sky-stream-alt-art-076` · checked 2026-12-07 · -
+`rayquaza-v-japanese-blue-sky-stream-alt-art-076` · checked 2026-12-12 · https://alt.xyz/itm/60b730dc-0c6c-4199-abb4-1e97d0dd67f4/sold
 
-- **PSA 10**: 13 sales, newest 2026-11-30 at $1,150
-- **PSA 9**: 4 sales, newest 2026-02-13 at $450
-- **PSA 8**: 1 sale, newest 2026-05-04 at $345
-- **CGC 10**: 1 sale, newest 2026-12-05 at $386
+- **PSA 10**: 24 sales, newest 2026-12-10 at $900
+- **PSA 9**: 19 sales, newest 2026-12-04 at $394
+- **PSA 8**: 2 sales, newest 2026-12-03 at $350
+- **CGC 10**: 2 sales, newest 2026-12-05 at $386
+- **CGC 9**: 1 sale, newest 2026-09-21 at $415
+- **CGC 8**: 1 sale, newest 2026-08-29 at $405
+- **BGS 10**: 8 sales, newest 2026-11-15 at $900
+- **BGS 9**: 1 sale, newest 2026-05-31 at $730
+- **CGC Pristine 10**: 4 sales, newest 2026-11-19 at $950
 
 ## 2021 Pokémon Japanese Blue Sky Stream Rayquaza VMAX #083/067 Alt Art
 `rayquaza-vmax-japanese-blue-sky-stream-alt-art-083` · checked 2026-12-07 · -

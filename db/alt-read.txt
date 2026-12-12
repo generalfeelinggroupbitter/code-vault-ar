@@ -6613,3 +6613,5 @@ rapidash-heartgold-soulsilver-triumphant-8-holo | ONEREAD-DONE | 2026-12-12 | re
 rayquaza-c-lv-x-platinum-supreme-victors-146-holo | ONEREAD-DONE | 2026-12-12 | replaced 76 sales of the last 12 months with 182 from Alt; pop 48 grades
 rayquaza-japanese-clash-of-the-blue-sky-gold-star-067 | ONEREAD-DONE | 2026-12-12 | replaced 17 sales of the last 12 months with 58 from Alt; pop 47 grades
 rayquaza-japanese-clash-of-the-blue-sky-gold-star-1st-edition-067 | ONEREAD-DONE | 2026-12-12 | replaced 2 sales of the last 12 months with 47 from Alt; pop 45 grades
+rayquaza-pop-series-1-holo-3 | ONEREAD-DONE | 2026-12-12 | replaced 14 sales of the last 12 months with 194 from Alt; pop 31 grades
+rayquaza-v-japanese-blue-sky-stream-alt-art-076 | ONEREAD-DONE | 2026-12-12 | replaced 8 sales of the last 12 months with 51 from Alt; pop 26 grades
