@@ -6535,3 +6535,5 @@ mew-ex-japanese-shiny-treasure-327 | ONEREAD-DONE | 2026-12-12 | replaced 1 sale
 mew-ex-paldean-fates-special-illustration-rare-232 | ONEREAD-DONE | 2026-12-12 | replaced 120 sales of the last 12 months with 228 from Alt; pop 39 grades
 mew-ex-sar-japanese-shiny-treasure-347 | ONEREAD-DONE | 2026-12-12 | replaced 6 sales of the last 12 months with 156 from Alt; pop 29 grades
 mew-japanese-dragon-frontiers-gold-star-015 | ONEREAD-DONE | 2026-12-12 | replaced 5 sales of the last 12 months with 41 from Alt; pop 21 grades
+mew-japanese-dragon-frontiers-gold-star-1st-edition-015 | ONEREAD-DONE | 2026-12-12 | replaced 9 sales of the last 12 months with 66 from Alt; pop 25 grades
+mew-pop-series-4-holo-4 | ONEREAD-DONE | 2026-12-12 | replaced 20 sales of the last 12 months with 28 from Alt; pop 15 grades

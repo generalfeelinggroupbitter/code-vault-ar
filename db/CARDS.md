@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 285423 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 285488 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -45629,13 +45629,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 4**: 1 sale, newest 2026-10-22 at $6,000
 
 ## 2006 Pokémon Japanese Dragon Frontiers Gold Star Mew #015 Holo 1st Edition
-`mew-japanese-dragon-frontiers-gold-star-1st-edition-015` · checked 2026-12-05 · -
+`mew-japanese-dragon-frontiers-gold-star-1st-edition-015` · checked 2026-12-12 · https://alt.xyz/itm/13c09847-6161-49c1-91b9-02a4a722fbfd/sold
 
-- **PSA 9**: 5 sales, newest 2026-11-16 at $13,800
-- **PSA 8**: 3 sales, newest 2026-08-11 at $5,527
-- **PSA 7**: 1 sale, newest 2026-11-16 at $3,120
-- **PSA 6**: 1 sale, newest 2026-08-14 at $3,300
-- **PSA 1**: 2 sales, newest 2026-09-30 at $3,700
+- **PSA 10**: 1 sale, newest 2026-12-06 at $732,000
+- **PSA 9**: 16 sales, newest 2026-11-29 at $8,833
+- **PSA 8**: 16 sales, newest 2026-12-10 at $4,380
+- **PSA 7**: 7 sales, newest 2026-11-15 at $3,120
+- **PSA 6**: 4 sales, newest 2026-09-02 at $3,500
+- **PSA 5**: 3 sales, newest 2026-09-22 at $3,000
+- **PSA 4**: 5 sales, newest 2026-12-01 at $2,800
+- **PSA 3**: 2 sales, newest 2026-11-17 at $3,889
+- **PSA 2**: 2 sales, newest 2026-12-06 at $1,725
+- **PSA 1**: 5 sales, newest 2026-12-06 at $1,975
+- **BGS 9.5**: 2 sales, newest 2026-11-29 at $97,600
+- **BGS 8.5**: 1 sale, newest 2026-11-15 at $4,080
+- **BGS 8**: 3 sales, newest 2026-11-16 at $4,750
+- **BGS 7**: 1 sale, newest 2026-12-06 at $2,675
+- **CGC 5.5**: 1 sale, newest 2026-10-15 at $4,718
 
 ## 2006 Pokémon Japanese Dragon Frontiers Gold Star Mew #015 Holo Unlimited
 `mew-japanese-dragon-frontiers-gold-star-015` · checked 2026-12-12 · https://alt.xyz/itm/c877a114-e575-4bf9-a407-d23a7181bda9/sold
@@ -45899,16 +45909,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 2 sales, newest 2026-11-16 at $47
 
 ## 2006 Pokémon POP Series 4 Mew #4 Holo
-`mew-pop-series-4-holo-4` · checked 2026-12-05 · -
+`mew-pop-series-4-holo-4` · checked 2026-12-12 · https://alt.xyz/itm/c1c1901a-decb-47c6-9589-83cbeda937fd/sold
 
-- **PSA 9**: 3 sales, newest 2026-11-11 at $5,495
-- **PSA 8**: 7 sales, newest 2026-11-23 at $1,020
-- **PSA 7**: 1 sale, newest 2026-08-31 at $399
-- **PSA 6**: 4 sales, newest 2026-12-02 at $300
-- **PSA 5**: 2 sales, newest 2026-11-30 at $210
-- **PSA 4**: 2 sales, newest 2026-11-19 at $144
-- **PSA 2**: 1 sale, newest 2026-09-24 at $190
-- **PSA 1**: 1 sale, newest 2026-02-03 at $60
+- **PSA 6**: 1 sale, newest 2025-09-07 at $76
+- **CGC 9**: 2 sales, newest 2026-11-18 at $865
+- **CGC 8.5**: 7 sales, newest 2026-12-02 at $800
+- **CGC 8**: 3 sales, newest 2026-09-23 at $499
+- **CGC 7**: 4 sales, newest 2026-08-08 at $225
+- **CGC 2.5**: 1 sale, newest 2026-04-12 at $30
+- **CGC 4.5**: 1 sale, newest 2026-11-15 at $49
+- **CGC 5.5**: 2 sales, newest 2026-09-08 at $138
+- **CGC 6**: 3 sales, newest 2026-11-28 at $300
+- **CGC 6.5**: 3 sales, newest 2026-10-10 at $299
+- **CGC 7.5**: 1 sale, newest 2026-04-12 at $168
+- **CGC Authentic**: 1 sale, newest 2026-06-28 at $89
 
 ## 2006 Pokémon POP Series 4 Mudkip #11 Holo
 `mudkip-pop-series-4-holo-11` · checked 2026-12-05 · -
