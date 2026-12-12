@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 277080 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 277330 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -56769,9 +56769,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG**: 1 sale, newest 2026-04-09 at $180
 
 ## 2025 Pokémon Destined Rivals Ethan's Adventure #236 Special Illustration Rare
-`ethans-adventure-destined-rivals-special-illustration-rare-236` · checked 2026-12-07 · -
+`ethans-adventure-destined-rivals-special-illustration-rare-236` · checked 2026-12-12 · https://alt.xyz/itm/6d8fc0c2-5ba4-4999-9a87-c2d52e23cbf0/sold
 
-- **PSA 10**: 10 sales, newest 2026-11-15 at $110
+- **PSA 10**: 16 sales, newest 2026-12-11 at $107
+- **PSA 9**: 13 sales, newest 2026-12-09 at $23
+- **PSA 8**: 16 sales, newest 2026-11-08 at $26
+- **PSA 7**: 5 sales, newest 2026-11-19 at $31
+- **PSA 6**: 1 sale, newest 2026-10-03 at $31
+- **CGC 10**: 16 sales, newest 2026-12-06 at $27
+- **CGC 9.5**: 6 sales, newest 2026-11-19 at $24
+- **CGC 9**: 15 sales, newest 2026-11-18 at $20
+- **CGC 8.5**: 7 sales, newest 2026-09-16 at $28
+- **CGC 8**: 2 sales, newest 2026-11-08 at $24
+- **BGS 10**: 1 sale, newest 2026-02-05 at $250
+- **BGS 9.5**: 9 sales, newest 2026-11-12 at $52
+- **BGS 9**: 2 sales, newest 2026-10-04 at $35
+- **BGS 8.5**: 1 sale, newest 2026-01-29 at $25
+- **CGC 7.5**: 1 sale, newest 2026-09-06 at $21
+- **CGC Authentic**: 3 sales, newest 2026-03-01 at $36
+- **CGC Pristine 10**: 14 sales, newest 2026-10-07 at $103
+- **PSA 8.5**: 1 sale, newest 2026-03-24 at $45
+- **PSA Authentic**: 1 sale, newest 2026-11-13 at $110
 
 ## 2025 Pokémon Destined Rivals Ethan's Ho-Oh ex #230 Special Illustration Rare
 `ethans-ho-oh-ex-destined-rivals-special-illustration-rare-230` · checked 2026-12-11 · https://alt.xyz/itm/4d95e311-0388-44a2-b8dd-e73ad5dc96ee/sold
@@ -57347,9 +57365,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 16 sales, newest 2026-12-05 at $115
 
 ## 2025 Pokémon Japanese Heat Wave Arena Ethan's Typhlosion #70 AR
-`ethan-s-typhlosion-ar-japanese-heat-wave-arena-70` · checked 2026-12-07 · -
+`ethan-s-typhlosion-ar-japanese-heat-wave-arena-70` · checked 2026-12-12 · https://alt.xyz/itm/e7ec2023-dfa6-4c44-bf40-e66d1b2c7427/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-04 at $85
+- **PSA 10**: 15 sales, newest 2026-12-11 at $43
+- **PSA 9**: 15 sales, newest 2026-12-07 at $33
+- **PSA 8**: 2 sales, newest 2026-06-17 at $50
+- **PSA 6**: 2 sales, newest 2026-09-27 at $20
+- **CGC 10**: 16 sales, newest 2026-11-24 at $38
+- **CGC 9.5**: 11 sales, newest 2026-11-02 at $15
+- **CGC 9**: 16 sales, newest 2026-11-19 at $15
+- **CGC 8.5**: 7 sales, newest 2026-12-06 at $8
+- **CGC 8**: 7 sales, newest 2026-12-03 at $45
+- **BGS 10**: 5 sales, newest 2026-09-02 at $205
+- **BGS 9.5**: 13 sales, newest 2026-07-10 at $40
+- **BGS 8.5**: 1 sale, newest 2025-12-21 at $30
+- **BGS Black Label 10**: 4 sales, newest 2026-08-25 at $1,136
+- **CGC 5.5**: 1 sale, newest 2026-06-28 at $10
+- **CGC Authentic**: 1 sale, newest 2026-10-04 at $10
+- **CGC Pristine 10**: 16 sales, newest 2026-12-11 at $49
 
 ## 2025 Pokémon Japanese Heat Wave Arena Misty's Lapras #72 AR
 `misty-s-lapras-ar-japanese-heat-wave-arena-72` · checked 2026-12-07 · -

@@ -6379,3 +6379,5 @@ espeon-ex-prismatic-evolutions-special-illustration-rare-155 | ONEREAD-DONE | 20
 eternatus-v-japanese-shiny-star-v-327 | ONEREAD-DONE | 2026-12-12 | replaced 0 sales of the last 12 months with 39 from Alt; pop 18 grades
 ethan-s-adventure-sar-japanese-heat-wave-arena-89 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 65 from Alt; pop 19 grades
 ethan-s-ho-oh-ex-sar-japanese-heat-wave-arena-86 | ONEREAD-DONE | 2026-12-12 | replaced 7 sales of the last 12 months with 81 from Alt; pop 25 grades
+ethan-s-typhlosion-ar-japanese-heat-wave-arena-70 | ONEREAD-DONE | 2026-12-12 | replaced 2 sales of the last 12 months with 132 from Alt; pop 27 grades
+ethans-adventure-destined-rivals-special-illustration-rare-236 | ONEREAD-DONE | 2026-12-12 | replaced 10 sales of the last 12 months with 130 from Alt; pop 26 grades
