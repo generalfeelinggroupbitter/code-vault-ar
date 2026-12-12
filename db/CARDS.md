@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 272375 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 272503 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -33811,9 +33811,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2026-04-06 at $355
 
 ## 2004 Pokémon EX FireRed & LeafGreen Spearow #81 Reverse Holo
-`spearow-ex-firered-leafgreen-reverse-holo-81` · checked 2026-12-08 · eBay, Alt, Goldin, Heritage, Fanatics
+`spearow-ex-firered-leafgreen-reverse-holo-81` · checked 2026-12-12 · eBay, Alt, Goldin, Heritage, Fanatics, https://alt.xyz/itm/bb4373dc-b9e6-42d6-951b-3ecff8b8d8e2/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-19 at $3,500
+- **PSA 10**: 6 sales, newest 2026-11-25 at $6,000
+- **PSA 9**: 9 sales, newest 2026-10-18 at $207
+- **PSA 8**: 6 sales, newest 2026-11-15 at $37
+- **PSA 7**: 4 sales, newest 2026-10-01 at $30
+- **CGC 10**: 5 sales, newest 2026-10-04 at $175
+- **CGC 9.5**: 1 sale, newest 2026-07-12 at $35
+- **CGC 9**: 3 sales, newest 2026-11-22 at $55
+- **CGC 8.5**: 1 sale, newest 2026-08-24 at $36
+- **CGC Authentic**: 1 sale, newest 2026-08-23 at $11
+- **CGC Pristine 10**: 1 sale, newest 2026-10-06 at $1,000
+- **PSA 8.5**: 1 sale, newest 2026-03-22 at $26
 
 ## 2004 Pokémon EX FireRed & LeafGreen Squirtle #82 Reverse Holo
 `squirtle-ex-firered-leafgreen-reverse-holo-82` · checked 2026-12-11 · Fanatics, eBay, Alt, Goldin, Heritage, https://alt.xyz/itm/4dc10b66-c73e-407b-a190-597822c30670/sold
@@ -33821,10 +33831,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8.5**: 1 sale, newest 2026-11-24 at $338
 
 ## 2004 Pokémon EX FireRed & LeafGreen Squirtle #83 Reverse Holo
-`squirtle-ex-firered-leafgreen-reverse-holo-83` · checked 2026-12-08 · eBay, Fanatics, Alt, Goldin, Heritage
+`squirtle-ex-firered-leafgreen-reverse-holo-83` · checked 2026-12-12 · eBay, Fanatics, Alt, Goldin, Heritage, https://alt.xyz/itm/6b4b99f7-f22f-4555-9e4c-5da175d978de/sold
 
-- **PSA 10**: 1 sale, newest 2025-11-29 at $1,500
-- **PSA 8**: 2 sales, newest 2026-10-26 at $1,440
+- **PSA 10**: 9 sales, newest 2026-10-29 at $20,148
+- **PSA 9**: 13 sales, newest 2026-12-06 at $2,034
+- **PSA 8**: 17 sales, newest 2026-12-10 at $1,000
+- **PSA 7**: 6 sales, newest 2026-09-30 at $1,000
+- **PSA 6**: 10 sales, newest 2026-11-22 at $511
+- **PSA 5**: 1 sale, newest 2026-08-01 at $225
+- **PSA 3**: 1 sale, newest 2026-03-28 at $153
+- **CGC 10**: 8 sales, newest 2026-09-15 at $2,100
+- **CGC 9.5**: 1 sale, newest 2026-11-16 at $1,100
+- **CGC 9**: 5 sales, newest 2026-10-07 at $990
+- **CGC 8.5**: 6 sales, newest 2026-09-24 at $1,000
+- **CGC 8**: 2 sales, newest 2026-08-11 at $449
+- **CGC 7**: 4 sales, newest 2026-11-17 at $450
+- **BGS 9.5**: 1 sale, newest 2026-11-01 at $3,840
+- **BGS 9**: 1 sale, newest 2026-06-14 at $671
+- **CGC 5.5**: 1 sale, newest 2026-11-17 at $360
+- **CGC 6.5**: 4 sales, newest 2026-11-17 at $400
+- **CGC 7.5**: 1 sale, newest 2026-06-29 at $120
+- **CGC Authentic**: 1 sale, newest 2026-03-02 at $199
+- **CGC Pristine 10**: 2 sales, newest 2026-09-17 at $18,862
+- **PSA 8.5**: 1 sale, newest 2026-10-25 at $1,926
 
 ## 2004 Pokémon EX FireRed & LeafGreen Tauros #16 Holo
 `tauros-ex-firered-leafgreen-holo-16` · checked 2026-12-08 · eBay, Alt, Goldin, Heritage, Fanatics

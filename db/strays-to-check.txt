@@ -408,3 +408,5 @@ snorlax-ex-firered-leafgreen-reverse-holo-15 | PSA 8 | $125 | 2026-02-28 | Alt-r
 snorlax-ex-firered-leafgreen-reverse-holo-15 | PSA 8 | $110 | 2026-02-24 | Alt-reported eBay (auction) | grade median $570 | OPEN
 snorlax-ex-firered-leafgreen-reverse-holo-15 | PSA 8 | $100 | 2026-02-22 | Alt-reported eBay (auction) | grade median $570 | OPEN
 snorlax-ex-firered-leafgreen-reverse-holo-15 | PSA 8 | $124 | 2026-02-15 | Alt-reported eBay (auction) | grade median $570 | OPEN
+squirtle-ex-firered-leafgreen-reverse-holo-83 | PSA 6 | $40 | 2026-03-02 | Alt-reported eBay (best offer) | grade median $422 | OPEN
+squirtle-ex-firered-leafgreen-reverse-holo-83 | PSA 7 | $125 | 2026-01-14 | Alt-reported eBay (best offer) | grade median $613 | OPEN
