@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 282539 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 282805 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -57279,9 +57279,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 10**: 3 sales, newest 2026-09-08 at $65
 
 ## 2024 Pokémon Temporal Forces Lickitung #180 Illustration Rare
-`lickitung-temporal-forces-illustration-rare-180` · checked 2026-12-07 · -
+`lickitung-temporal-forces-illustration-rare-180` · checked 2026-12-12 · https://alt.xyz/itm/ed405aeb-30a8-4b5d-9458-cc91292b1f12/sold
 
-- **CGC 10 Pristine**: 1 sale, newest 2026-12-06 at $109
+- **PSA 10**: 15 sales, newest 2026-12-06 at $150
+- **PSA 9**: 16 sales, newest 2026-12-03 at $25
+- **PSA 8**: 9 sales, newest 2026-06-17 at $28
+- **CGC 10**: 15 sales, newest 2026-12-01 at $36
+- **CGC 9.5**: 2 sales, newest 2026-04-24 at $34
+- **CGC 9**: 8 sales, newest 2026-11-11 at $22
+- **CGC 8.5**: 2 sales, newest 2026-11-10 at $16
+- **CGC 8**: 1 sale, newest 2026-05-14 at $14
+- **BGS 9.5**: 1 sale, newest 2026-02-22 at $16
+- **BGS 9**: 2 sales, newest 2026-05-04 at $35
+- **CGC Pristine 10**: 10 sales, newest 2026-12-05 at $109
+- **SGC 9.5**: 1 sale, newest 2026-10-04 at $21
 
 ## 2024 Pokémon Temporal Forces Raging Bolt ex #208 Special Illustration Rare
 `raging-bolt-ex-temporal-forces-special-illustration-rare-208` · checked 2026-12-07 · -
@@ -58362,15 +58373,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 11 sales, newest 2026-11-06 at $141
 
 ## 2025 Pokémon Journey Together Lillie's Clefairy ex #184 Special Illustration Rare
-`lillies-clefairy-ex-journey-together-special-illustration-rare-184` · checked 2026-12-07 · -
+`lillies-clefairy-ex-journey-together-special-illustration-rare-184` · checked 2026-12-12 · https://alt.xyz/itm/4a6c1795-1ce5-4ed3-9c12-aaeb174cde4a/sold
 
-- **PSA 10**: 29 sales, newest 2026-12-02 at $270
-- **PSA 9**: 27 sales, newest 2026-12-05 at $76
-- **CGC 10**: 6 sales, newest 2026-06-16 at $195
-- **CGC 9.5**: 1 sale, newest 2025-12-11 at $150
-- **CGC 9**: 1 sale, newest 2026-01-08 at $120
-- **BGS 10 Black Label**: 1 sale, newest 2026-10-26 at $9,760
-- **CGC Pristine 10**: 1 sale, newest 2025-12-13 at $305
+- **PSA 10**: 36 sales, newest 2026-12-11 at $250
+- **PSA 9**: 39 sales, newest 2026-12-11 at $85
+- **PSA 8**: 15 sales, newest 2026-12-08 at $56
+- **PSA 7**: 11 sales, newest 2026-11-15 at $44
+- **PSA 6**: 2 sales, newest 2026-11-21 at $50
+- **CGC 10**: 19 sales, newest 2026-12-09 at $198
+- **CGC 9.5**: 17 sales, newest 2026-11-15 at $53
+- **CGC 9**: 16 sales, newest 2026-12-08 at $67
+- **CGC 8.5**: 15 sales, newest 2026-12-05 at $75
+- **CGC 8**: 12 sales, newest 2026-08-30 at $86
+- **CGC 7**: 3 sales, newest 2026-05-17 at $106
+- **BGS 10**: 6 sales, newest 2026-12-04 at $480
+- **BGS 9.5**: 16 sales, newest 2026-12-07 at $136
+- **BGS 9**: 9 sales, newest 2026-07-23 at $107
+- **BGS 8.5**: 2 sales, newest 2026-09-30 at $77
+- **BGS 8**: 1 sale, newest 2026-04-05 at $120
+- **BGS Black Label 10**: 2 sales, newest 2026-10-25 at $9,760
+- **CGC 4.5**: 1 sale, newest 2026-09-18 at $79
+- **CGC 5.5**: 1 sale, newest 2026-04-12 at $79
+- **CGC 6**: 1 sale, newest 2026-03-01 at $101
+- **CGC 7.5**: 3 sales, newest 2026-08-30 at $89
+- **CGC Authentic**: 4 sales, newest 2026-12-06 at $60
+- **CGC Pristine 10**: 16 sales, newest 2026-11-05 at $299
+- **PSA 8.5**: 4 sales, newest 2026-03-16 at $106
 
 ## 2025 Pokémon Journey Together N's Zoroark ex #185 Special Illustration Rare
 `ns-zoroark-ex-journey-together-special-illustration-rare-185` · checked 2026-12-07 · -
