@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 293497 verified sales. Updated 2026-12-13. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 293522 verified sales. Updated 2026-12-13. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -36428,22 +36428,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 3**: 1 sale, newest 2026-01-11 at $1,625
 
 ## 2004 Pokémon Japanese Rocket Gang Strikes Back Gold Star Treecko #011 Holo 1st Edition
-`treecko-japanese-rocket-gang-strikes-back-gold-star-1st-edition-011` · checked 2026-12-07 · -
+`treecko-japanese-rocket-gang-strikes-back-gold-star-1st-edition-011` · checked 2026-12-13 · https://alt.xyz/itm/179f2f10-c2f3-4b26-a6fb-c6515f4e0ecd/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-09 at $48,000
-- **PSA 9**: 3 sales, newest 2026-05-10 at $4,800
-- **PSA 8**: 1 sale, newest 2026-11-09 at $4,680
-- PSA 7: *none found*
+- **PSA 10**: 10 sales, newest 2026-11-08 at $48,000
+- **PSA 9**: 4 sales, newest 2026-12-03 at $4,920
+- **PSA 8**: 4 sales, newest 2026-11-08 at $4,680
+- **PSA 7**: 1 sale, newest 2026-09-10 at $3,750
 - PSA 6: *none found*
 - PSA 5: *none found*
+- **PSA 4**: 1 sale, newest 2026-03-15 at $2,010
+- **PSA 1**: 1 sale, newest 2026-02-03 at $1,691
+- **BGS 9**: 3 sales, newest 2026-09-10 at $4,360
+- **CGC 6**: 1 sale, newest 2026-07-15 at $3,350
 
 ## 2004 Pokémon Japanese Rocket Gang Strikes Back Gold Star Treecko #011 Holo Unlimited
-`treecko-japanese-rocket-gang-strikes-back-gold-star-011` · checked 2026-12-05 · -
+`treecko-japanese-rocket-gang-strikes-back-gold-star-011` · checked 2026-12-13 · https://alt.xyz/itm/dada7d26-3d59-4516-8121-811ae8084e8c/sold
 
-- **PSA 9**: 1 sale, newest 2026-02-01 at $4,500
-- **PSA 8**: 1 sale, newest 2026-10-07 at $8,100
-- **PSA 7**: 1 sale, newest 2026-08-12 at $4,200
+- **PSA 9**: 3 sales, newest 2026-05-10 at $6,300
+- **PSA 8**: 3 sales, newest 2026-10-07 at $8,100
 - **PSA 2**: 1 sale, newest 2025-09-27 at $1,175
+- **BGS 9**: 2 sales, newest 2026-09-03 at $3,800
+- **BGS 7.5**: 2 sales, newest 2026-09-26 at $4,205
 
 ## 2004 Pokémon POP Series 1 Armaldo ex #16 Holo
 `armaldo-ex-pop-series-1-holo-16` · checked 2026-12-11 · https://alt.xyz/itm/a7bcb486-d586-444f-a763-35ba1e408d90/sold

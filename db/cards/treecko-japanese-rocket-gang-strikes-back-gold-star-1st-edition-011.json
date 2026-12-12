@@ -24,31 +24,139 @@
   "Heritage",
   "eBay"
  ],
- "asOf": "2026-12-07",
+ "asOf": "2026-12-13",
  "sales": [
   {
-   "d": "2026-11-09",
-   "g": "PSA 8",
-   "usd": 4680,
-   "v": "Fanatics (auction, with buyer's premium)"
+   "d": "2026-12-03",
+   "g": "PSA 9",
+   "usd": 4920,
+   "v": "Alt-reported Alt (auction)"
   },
   {
-   "d": "2026-11-09",
+   "d": "2026-11-08",
+   "g": "PSA 8",
+   "usd": 4680,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-08",
    "g": "PSA 10",
    "usd": 48000,
-   "v": "Fanatics (auction, with buyer's premium)"
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-08",
+   "g": "PSA 10",
+   "usd": 45600,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-15",
+   "g": "PSA 10",
+   "usd": 84600,
+   "v": "Alt-reported Alt (auction)"
   },
   {
    "d": "2026-09-19",
    "g": "PSA 10",
    "usd": 51250,
-   "v": "Heritage (auction, final price)"
+   "v": "Alt-reported Heritage (auction)"
+  },
+  {
+   "d": "2026-09-10",
+   "g": "BGS 9",
+   "usd": 4360,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-09-10",
+   "g": "PSA 7",
+   "usd": 3750,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-08-30",
+   "g": "BGS 9",
+   "usd": 4161,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-08-09",
+   "g": "PSA 10",
+   "usd": 21352,
+   "v": "Alt-reported Goldin (auction)"
+  },
+  {
+   "d": "2026-08-09",
+   "g": "PSA 10",
+   "usd": 18000,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-07-24",
+   "g": "PSA 8",
+   "usd": 4700,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-07-15",
+   "g": "CGC 6",
+   "usd": 3350,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-06-01",
+   "g": "PSA 9",
+   "usd": 6200,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-05-29",
+   "g": "PSA 8",
+   "usd": 4494,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-05-14",
+   "g": "PSA 10",
+   "usd": 19500,
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-05-10",
-   "g": "PSA 9",
-   "usd": 4800,
-   "v": "eBay (auction, 22 bids)"
+   "g": "BGS 9",
+   "usd": 4850,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-04-12",
+   "g": "PSA 10",
+   "usd": 16200,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-03-15",
+   "g": "PSA 4",
+   "usd": 2010,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-02-03",
+   "g": "PSA 1",
+   "usd": 1691,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2025-12-27",
+   "g": "PSA 8",
+   "usd": 3600,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2025-12-21",
+   "g": "PSA 10",
+   "usd": 8800,
+   "v": "Alt-reported eBay (best offer)"
   },
   {
    "d": "2025-11-11",
@@ -87,6 +195,123 @@
   [
    "Desirability",
    "Official insert rates were never released by The Pokémon Company. Collectors often quote roughly one Gold Star per two booster boxes. In English, 27 of them came out across ten releases from 2004 to 2007, then the type was retired."
+  ]
+ ],
+ "sources": [
+  "https://alt.xyz/itm/179f2f10-c2f3-4b26-a6fb-c6515f4e0ecd/sold"
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   105
+  ],
+  [
+   "PSA 9",
+   70
+  ],
+  [
+   "PSA 8.5",
+   1
+  ],
+  [
+   "PSA 8",
+   34
+  ],
+  [
+   "PSA 7",
+   20
+  ],
+  [
+   "PSA 6",
+   19
+  ],
+  [
+   "PSA 5",
+   17
+  ],
+  [
+   "PSA 4",
+   12
+  ],
+  [
+   "PSA 3",
+   9
+  ],
+  [
+   "PSA 2",
+   4
+  ],
+  [
+   "PSA 1",
+   8
+  ],
+  [
+   "PSA Authentic",
+   3
+  ],
+  [
+   "BGS 9.5",
+   3
+  ],
+  [
+   "BGS 9",
+   6
+  ],
+  [
+   "BGS 8.5",
+   4
+  ],
+  [
+   "BGS 8",
+   1
+  ],
+  [
+   "BGS 7.5",
+   1
+  ],
+  [
+   "BGS 7",
+   1
+  ],
+  [
+   "BGS 6.5",
+   1
+  ],
+  [
+   "BGS 5",
+   1
+  ],
+  [
+   "BGS 4",
+   2
+  ],
+  [
+   "CGC 10",
+   1
+  ],
+  [
+   "CGC 9",
+   1
+  ],
+  [
+   "CGC 8",
+   1
+  ],
+  [
+   "CGC 6.5",
+   1
+  ],
+  [
+   "CGC 6",
+   2
+  ],
+  [
+   "CGC 5.5",
+   1
+  ],
+  [
+   "CGC 5",
+   1
   ]
  ]
 }
