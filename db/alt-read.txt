@@ -6878,3 +6878,5 @@ omanyte-japanese-topsun-green-back-138 | ONEREAD-DONE | 2026-12-13 | replaced 0 
 palkia-lv-x-japanese-diamond-pearl-shining-darkness-1st-edition-holo | ONEREAD-DONE | 2026-12-13 | replaced 28 sales of the last 12 months with 35 from Alt; pop 9 grades
 pikachu-japanese-split-earth-1st-edition-33 | ONEREAD-DONE | 2026-12-13 | replaced 19 sales of the last 12 months with 52 from Alt; pop 21 grades
 porygon-z-lv-x-japanese-diamond-pearl-temple-of-anger-holo | ONEREAD-DONE | 2026-12-13 | replaced 3 sales of the last 12 months with 9 from Alt; pop 6 grades
+puzzle-of-pokemon-tower-japanese-vending-series-3 | ONEREAD-DONE | 2026-12-13 | replaced 4 sales of the last 12 months with 44 from Alt; pop 25 grades
+rocket-s-suicune-japanese-vs-series-holo-96 | ONEREAD-DONE | 2026-12-13 | replaced 0 sales of the last 12 months with 96 from Alt; pop 34 grades

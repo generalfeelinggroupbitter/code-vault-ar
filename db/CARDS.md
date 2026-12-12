@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 296936 verified sales. Updated 2026-12-13. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 297072 verified sales. Updated 2026-12-13. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -8803,10 +8803,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-04-10 at $210
 
 ## 1998 Pokémon Japanese Vending Series 3 The Puzzle of Pokémon Tower #1
-`puzzle-of-pokemon-tower-japanese-vending-series-3` · checked 2026-12-05 · eBay
+`puzzle-of-pokemon-tower-japanese-vending-series-3` · checked 2026-12-13 · eBay, https://alt.xyz/itm/a4c383e2-0052-4a71-a775-33a77ea9c1d3/sold
 
-- **PSA 10**: 5 sales, newest 2026-04-06 at $120
-- **CGC Pristine 10**: 1 sale, newest 2025-08-25 at $72
+- **PSA 10**: 17 sales, newest 2026-12-10 at $124
+- **PSA 9**: 9 sales, newest 2026-10-03 at $53
+- **PSA 8**: 3 sales, newest 2026-06-15 at $65
+- **CGC 10**: 5 sales, newest 2026-07-17 at $100
+- **CGC 9**: 2 sales, newest 2026-07-05 at $23
+- **CGC 8.5**: 1 sale, newest 2026-02-01 at $19
+- **CGC 8**: 1 sale, newest 2026-11-25 at $14
+- **CGC 7**: 1 sale, newest 2026-11-24 at $57
+- **CGC 7.5**: 3 sales, newest 2026-12-01 at $45
+- **CGC Authentic**: 1 sale, newest 2026-04-27 at $203
+- **CGC Pristine 10**: 3 sales, newest 2026-11-28 at $76
 
 ## 1998 Pokémon Japanese Vending Series 3 Violence Safari Zone! #3
 `violence-safari-zone-japanese-vending-series-3` · checked 2026-12-11 · eBay, https://alt.xyz/itm/661f62aa-1a3b-4320-aa32-43be23d4a4f6/sold
@@ -22172,9 +22181,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-04-26 at $1,466
 
 ## 2001 Pokémon Japanese VS Series Rocket's Suicune #96 Holo
-`rocket-s-suicune-japanese-vs-series-holo-96` · checked 2026-12-05 · -
+`rocket-s-suicune-japanese-vs-series-holo-96` · checked 2026-12-13 · https://alt.xyz/itm/1a77cdff-9bab-48b5-96ab-10adaec1fdbd/sold
 
-- **PSA 9**: 1 sale, newest 2024-06-03 at $140
+- **PSA 10**: 15 sales, newest 2026-12-03 at $1,715
+- **PSA 9**: 17 sales, newest 2026-11-29 at $620
+- **PSA 8**: 16 sales, newest 2026-11-29 at $312
+- **PSA 7**: 8 sales, newest 2026-11-29 at $336
+- **PSA 6**: 5 sales, newest 2026-11-10 at $300
+- **PSA 5**: 4 sales, newest 2026-10-25 at $206
+- **PSA 4**: 3 sales, newest 2026-10-12 at $86
+- **PSA 3**: 1 sale, newest 2026-05-10 at $108
+- **PSA 2**: 1 sale, newest 2026-11-27 at $124
+- **CGC 10**: 3 sales, newest 2026-11-01 at $890
+- **CGC 9.5**: 2 sales, newest 2026-09-15 at $450
+- **CGC 9**: 6 sales, newest 2026-11-04 at $575
+- **CGC 8.5**: 1 sale, newest 2026-03-07 at $200
+- **CGC 8**: 4 sales, newest 2026-09-12 at $269
+- **CGC 7**: 1 sale, newest 2026-04-01 at $188
+- **BGS 9.5**: 3 sales, newest 2026-10-04 at $650
+- **BGS 9**: 2 sales, newest 2026-10-11 at $349
+- **BGS 8**: 2 sales, newest 2026-11-17 at $228
+- **CGC 6**: 1 sale, newest 2026-05-22 at $88
+- **CGC 6.5**: 1 sale, newest 2026-06-25 at $175
+- **CGC Pristine 10**: 1 sale, newest 2026-02-22 at $700
 
 ## 2001 Pokémon Japanese VS Series Rocket's Tyranitar #142 Holo
 `rocket-s-tyranitar-japanese-vs-series-holo-142` · checked 2026-12-12 · https://alt.xyz/itm/a7b379d1-e205-41ce-8614-9c293cd42e59/sold
