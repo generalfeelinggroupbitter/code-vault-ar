@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 289939 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 290025 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -36277,21 +36277,50 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-04-05 at $2,025
 
 ## 2004 Pokémon Japanese Clash Of The Blue Sky Gold Star Rayquaza #067 Holo 1st Edition
-`rayquaza-japanese-clash-of-the-blue-sky-gold-star-1st-edition-067` · checked 2026-12-05 · -
+`rayquaza-japanese-clash-of-the-blue-sky-gold-star-1st-edition-067` · checked 2026-12-12 · https://alt.xyz/itm/b1691f82-ae1b-4760-909c-42c5974459ef/sold
 
-- **PSA 7**: 1 sale, newest 2026-03-07 at $9,500
+- **PSA 10**: 4 sales, newest 2026-12-03 at $198,511
+- **PSA 9**: 1 sale, newest 2026-07-22 at $50,000
+- **PSA 8**: 14 sales, newest 2026-12-06 at $24,000
+- **PSA 7**: 2 sales, newest 2026-08-12 at $20,100
+- **PSA 6**: 4 sales, newest 2026-11-01 at $16,200
+- **PSA 5**: 3 sales, newest 2026-11-26 at $12,660
+- **PSA 4**: 1 sale, newest 2026-11-01 at $13,800
+- **PSA 3**: 2 sales, newest 2026-10-08 at $11,352
+- **PSA 2**: 2 sales, newest 2026-10-29 at $10,026
 - **PSA 1**: 1 sale, newest 2026-01-22 at $4,150
+- **BGS 9**: 5 sales, newest 2026-11-07 at $33,100
+- **BGS 8.5**: 3 sales, newest 2026-08-23 at $35,400
+- **BGS 8**: 1 sale, newest 2026-09-12 at $21,579
+- **CGC 5.5**: 1 sale, newest 2026-11-03 at $13,000
+- **CGC 7.5**: 1 sale, newest 2026-03-09 at $10,100
+- **PSA 1.5**: 1 sale, newest 2026-05-18 at $5,164
+- **PSA Authentic**: 1 sale, newest 2026-06-27 at $23,600
 
 ## 2004 Pokémon Japanese Clash Of The Blue Sky Gold Star Rayquaza #067 Holo Unlimited
-`rayquaza-japanese-clash-of-the-blue-sky-gold-star-067` · checked 2026-12-07 · -
+`rayquaza-japanese-clash-of-the-blue-sky-gold-star-067` · checked 2026-12-12 · https://alt.xyz/itm/edc7c3ae-cb54-4623-8346-8f708dc2630d/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-16 at $168,000
-- **PSA 9**: 4 sales, newest 2026-11-19 at $66,000
+- **PSA 10**: 8 sales, newest 2026-11-15 at $168,000
+- **PSA 9**: 5 sales, newest 2026-11-19 at $66,000
 - **PSA 8**: 16 sales, newest 2026-04-03 at $20,000
-- **PSA 7**: 5 sales, newest 2026-07-01 at $17,000
-- **PSA 6**: 3 sales, newest 2026-05-05 at $12,500
-- **PSA 5**: 1 sale, newest 2026-01-22 at $4,551
-- **PSA 1**: 3 sales, newest 2026-09-13 at $8,500
+- **PSA 7**: 6 sales, newest 2026-07-01 at $17,000
+- **PSA 6**: 6 sales, newest 2026-11-08 at $15,616
+- **PSA 5**: 6 sales, newest 2026-05-02 at $9,199
+- **PSA 4**: 1 sale, newest 2025-12-28 at $3,240
+- **PSA 3**: 3 sales, newest 2026-06-07 at $6,300
+- **PSA 2**: 1 sale, newest 2025-12-28 at $2,760
+- **PSA 1**: 8 sales, newest 2026-09-13 at $8,500
+- **CGC 8**: 1 sale, newest 2026-08-04 at $19,500
+- **BGS 10**: 2 sales, newest 2026-10-04 at $384,000
+- **BGS 9.5**: 2 sales, newest 2026-10-18 at $66,000
+- **BGS 9**: 1 sale, newest 2026-02-08 at $14,601
+- **BGS 8.5**: 1 sale, newest 2026-07-09 at $20,588
+- **BGS 8**: 1 sale, newest 2026-05-17 at $15,000
+- **BGS 7**: 1 sale, newest 2026-01-13 at $6,732
+- **BGS 7.5**: 2 sales, newest 2026-11-19 at $15,082
+- **CGC 3**: 1 sale, newest 2026-05-25 at $4,640
+- **CGC 4.5**: 1 sale, newest 2026-09-02 at $9,499
+- **SGC 9.5**: 1 sale, newest 2026-07-29 at $25,200
 
 ## 2004 Pokémon Japanese Rocket Gang Strikes Back Gold Star Mudkip #033 Holo 1st Edition
 `mudkip-japanese-rocket-gang-strikes-back-gold-star-1st-edition-033` · checked 2026-12-12 · https://alt.xyz/itm/aef0a843-c6f4-429c-950e-009039f73d56/sold

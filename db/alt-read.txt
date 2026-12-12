@@ -6611,3 +6611,5 @@ raikou-japanese-golden-sky-silvery-ocean-gold-star-1st-edition-039 | ONEREAD-DON
 raikou-pop-series-2-holo-3 | ONEREAD-DONE | 2026-12-12 | replaced 4 sales of the last 12 months with 90 from Alt; pop 34 grades
 rapidash-heartgold-soulsilver-triumphant-8-holo | ONEREAD-DONE | 2026-12-12 | replaced 55 sales of the last 12 months with 65 from Alt; pop 22 grades
 rayquaza-c-lv-x-platinum-supreme-victors-146-holo | ONEREAD-DONE | 2026-12-12 | replaced 76 sales of the last 12 months with 182 from Alt; pop 48 grades
+rayquaza-japanese-clash-of-the-blue-sky-gold-star-067 | ONEREAD-DONE | 2026-12-12 | replaced 17 sales of the last 12 months with 58 from Alt; pop 47 grades
+rayquaza-japanese-clash-of-the-blue-sky-gold-star-1st-edition-067 | ONEREAD-DONE | 2026-12-12 | replaced 2 sales of the last 12 months with 47 from Alt; pop 45 grades
