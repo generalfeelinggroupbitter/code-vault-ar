@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 296047 verified sales. Updated 2026-12-13. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 296076 verified sales. Updated 2026-12-13. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -47151,9 +47151,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-07-26 at $204
 
 ## 2007 Pokémon EX Power Keepers Baltoy #44 Reverse Holo
-`baltoy-ex-power-keepers-reverse-holo-44` · checked 2026-12-08 · eBay
+`baltoy-ex-power-keepers-reverse-holo-44` · checked 2026-12-13 · eBay, https://alt.xyz/itm/be62bd89-16f7-4487-9a5d-b0ba9543b7a7/sold
 
 - **PSA 10**: 1 sale, newest 2025-07-16 at $120
+- **PSA 9**: 5 sales, newest 2026-06-14 at $59
+- **PSA 8**: 7 sales, newest 2026-10-26 at $122
+- **PSA 7**: 1 sale, newest 2026-09-13 at $10
+- **PSA 6**: 1 sale, newest 2026-04-28 at $11
+- **CGC 10**: 3 sales, newest 2026-09-28 at $110
+- **CGC 9**: 2 sales, newest 2026-10-08 at $34
+- **CGC 8.5**: 2 sales, newest 2026-07-19 at $31
+- **CGC 8**: 3 sales, newest 2026-11-16 at $27
+- **CGC 4.5**: 1 sale, newest 2026-12-06 at $14
+- **CGC Authentic**: 1 sale, newest 2026-06-14 at $8
+- **CGC Pristine 10**: 1 sale, newest 2026-07-12 at $252
 
 ## 2007 Pokémon EX Power Keepers Banette #4 Holo
 `banette-ex-power-keepers-holo-4` · checked 2026-12-09 · Alt, https://alt.xyz/itm/d37de94d-dd5d-4ec2-b191-1b5441b6676c/sold
@@ -48861,11 +48872,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 1 sale, newest 2026-03-21 at $30
 
 ## 2007 Pokémon Japanese Diamond & Pearl Shining Darkness Blastoise Holo
-`blastoise-japanese-diamond-pearl-shining-darkness-holo` · checked 2026-12-08 · -
+`blastoise-japanese-diamond-pearl-shining-darkness-holo` · checked 2026-12-13 · https://alt.xyz/itm/408263aa-5f80-408d-a467-85463460579c/sold
 
-- **PSA 10**: 21 sales, newest 2026-10-13 at $3,050
-- **PSA 9**: 13 sales, newest 2026-12-06 at $188
-- **PSA 8**: 4 sales, newest 2026-12-01 at $111
+- **PSA 10**: 16 sales, newest 2026-12-09 at $1,025
+- **PSA 9**: 14 sales, newest 2026-12-06 at $188
+- **PSA 8**: 5 sales, newest 2026-12-08 at $75
+- **PSA 7**: 1 sale, newest 2026-08-03 at $25
+- **PSA 6**: 1 sale, newest 2026-09-08 at $43
+- **PSA 5**: 2 sales, newest 2026-05-18 at $30
+- **PSA 1**: 1 sale, newest 2026-08-13 at $60
 
 ## 2007 Pokémon Japanese Diamond & Pearl Shining Darkness Charizard Holo
 `charizard-japanese-diamond-pearl-shining-darkness-holo` · checked 2026-12-12 · https://alt.xyz/itm/775ea996-b971-4dba-942b-69b8a2711703/sold
