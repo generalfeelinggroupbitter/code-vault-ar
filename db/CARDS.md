@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 293481 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 293516 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -45987,14 +45987,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 3 sales, newest 2026-11-25 at $40
 
 ## 2006 Pokémon Japanese Diamond & Pearl Space-Time Creation Torterra 1st Edition Holo
-`torterra-japanese-diamond-pearl-space-time-creation-1st-edition-holo` · checked 2026-12-08 · -
+`torterra-japanese-diamond-pearl-space-time-creation-1st-edition-holo` · checked 2026-12-12 · https://alt.xyz/itm/0670d5b6-2179-44a7-9de1-8e71082a2f4b/sold
 
-- **BGS 10**: 1 sale, newest 2026-04-05 at $305
+- **PSA 10**: 3 sales, newest 2026-11-19 at $1,103
+- **PSA 9**: 5 sales, newest 2026-12-06 at $283
+- **PSA 8**: 4 sales, newest 2026-10-30 at $200
 
 ## 2006 Pokémon Japanese Diamond & Pearl Space-Time Creation Torterra Holo
-`torterra-japanese-diamond-pearl-space-time-creation-holo` · checked 2026-12-07 · -
+`torterra-japanese-diamond-pearl-space-time-creation-holo` · checked 2026-12-12 · https://alt.xyz/itm/3b85abb8-e57e-40b6-a493-92eae10edbaa/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-21 at $600
+- **PSA 10**: 16 sales, newest 2026-12-03 at $1,740
+- **PSA 9**: 5 sales, newest 2026-10-31 at $233
+- **PSA 8**: 1 sale, newest 2026-02-20 at $45
+- **PSA 7**: 1 sale, newest 2026-10-18 at $109
+- **PSA 6**: 2 sales, newest 2026-08-20 at $35
 
 ## 2006 Pokémon Japanese Diamond & Pearl Space-Time Creation Torterra Lv.X Holo
 `torterra-lv-x-japanese-diamond-pearl-space-time-creation-holo` · checked 2026-12-08 · -
