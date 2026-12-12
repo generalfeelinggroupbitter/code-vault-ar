@@ -341,16 +341,20 @@
  ],
  "story": [
   [
-   "Set",
-   "The reverse holo version of the same Expedition card, #32, with foil everywhere except the art."
-  ],
-  [
-   "Artist",
-   "On Hajime Kusajima's Weezing, Foul Gas Poisons on heads and Confuses on tails, and Misfire does 60 but puts six counters on Weezing on tails. The non-holo rare is 70/165."
+   "Artwork",
+   "Hajime Kusajima illustrated Weezing as a Rare Holo at 32/165, with a non-holo Rare twin at 70/165. Japan's Base Expansion Pack had them as 101/128 and 069/128."
   ],
   [
    "e-Reader",
-   "Its card ID is B-70, and in Japan it was 101/128 in the Base Expansion Pack."
+   "The holo scans as card ID B-70 and carries species, height and weight data. The non-holo B-70-# has no long strip."
+  ],
+  [
+   "Card",
+   "Misfire hits for 60, but on tails Weezing puts six damage counters on itself. A very on-brand risk for a cloud of toxic gas."
+  ],
+  [
+   "Variant",
+   "This is the reverse holo, foiled in Expedition's plain refractor style. Boxes also came with oversized reverse holo toppers of Alakazam, Feraligatr, Tyranitar and Venusaur."
   ]
  ],
  "foil": {

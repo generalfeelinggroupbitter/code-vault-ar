@@ -488,16 +488,20 @@
  "why": "set",
  "story": [
   [
-   "Set",
-   "Japanese Base Expansion Pack (2001) 1st Edition holo Mew, the holo version of the Mew in the set."
+   "Artwork",
+   "Hajime Kusajima painted this holo Mew, card 119/128 in Japan's Base Expansion Pack. A non-holo Rare twin sits at 087/128, and in English the holo became Expedition 19/165."
   ],
   [
-   "Artist",
-   "Hajime Kusajima's holo is card 119/128, matching the English Expedition 19/165. Its non-holo partner sits at 087/128."
+   "e-Reader",
+   "The holo's dot code stores species, height and weight, while the non-holo carries Pokédex text and a card summary. Its hidden e-Reader attack, Strange Wave, dishes out a random status effect."
   ],
   [
    "Event",
-   "Kusajima painted Mew again with fresh art for a Japanese McDonald's promotion that ran from May 25 to June 16, 2002, numbered 033/P."
+   "Kusajima returned to Mew with brand-new art for a Japanese McDonald's promotion that ran from 25 May to 16 June 2002. That card kept this one's e-Reader ID family, B-85, with a hash mark."
+  ],
+  [
+   "Release",
+   "Base Expansion Pack opened Japan's e-Card era on 1 December 2001, launching the same day as the Card e Reader. Its widened left and bottom borders made room for the dot codes."
   ]
  ],
  "pop": [

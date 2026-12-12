@@ -306,16 +306,20 @@
  ],
  "story": [
   [
-   "Set",
-   "This is the Expedition reverse holo of Meganium. Expedition cards were the first English cards with e-Reader dot codes, and the reverse holo foils the frame but not the art."
-  ],
-  [
-   "Artist",
-   "Kagemaru Himeno illustrated this 100 HP Meganium, which fights with Sleep Powder and Solarbeam."
+   "Artwork",
+   "Kagemaru Himeno illustrated this Meganium, a Rare at 53/165. Its e-Reader card ID is A-08-#, while the holo print answers to A-08."
   ],
   [
    "Origin",
-   "In Japan it was never a booster card: it debuted as 008/029 in the Pokémon-e Starter Deck half deck, and a Cosmos holo reprint, 015/P, was a lottery prize in the Starter Triple Get Campaign."
+   "In Japan this Meganium first appeared in the Pokémon-e Starter Deck half deck as card 008/029, a starter product rather than a big expansion."
+  ],
+  [
+   "Event",
+   "Japan also gave it a Cosmos Holofoil promo, 015/P, as a lottery prize in the Starter Triple Get Campaign. Fans mailed three seals, and the Gold Silver Course set paired it with Feraligatr and Typhlosion."
+  ],
+  [
+   "Variant",
+   "This is the reverse holo version. Expedition gave a reverse holo to every card except the six basic Energy, using a plain refractor-style foil."
   ]
  ],
  "foil": {
