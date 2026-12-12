@@ -6724,3 +6724,5 @@ wo-chien-ex-paldea-evolved-special-illustration-rare-257 | ONEREAD-DONE | 2026-1
 yanmega-pop-series-8-holo-5 | ONEREAD-DONE | 2026-12-13 | replaced 1 sales of the last 12 months with 8 from Alt; pop 15 grades
 yveltal-ar-japanese-raging-surf-71 | ONEREAD-DONE | 2026-12-13 | replaced 1 sales of the last 12 months with 97 from Alt; pop 23 grades
 zapdos-bandai-carddass-vending-1996-green-prism-145 | ONEREAD-DONE | 2026-12-13 | replaced 0 sales of the last 12 months with 29 from Alt; pop 21 grades
+zapdos-g-platinum-arceus-12-holo | ONEREAD-DONE | 2026-12-13 | replaced 62 sales of the last 12 months with 82 from Alt; pop 29 grades
+zekrom-chr-japanese-vmax-climax-195 | ONEREAD-DONE | 2026-12-13 | replaced 2 sales of the last 12 months with 101 from Alt; pop 30 grades

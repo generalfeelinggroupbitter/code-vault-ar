@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 295355 verified sales. Updated 2026-12-13. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 295474 verified sales. Updated 2026-12-13. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -51213,16 +51213,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 2 sales, newest 2026-11-01 at $126
 
 ## 2009 Pokémon Platinum Arceus #12 Zapdos G Holo
-`zapdos-g-platinum-arceus-12-holo` · checked 2026-12-08 · -
+`zapdos-g-platinum-arceus-12-holo` · checked 2026-12-13 · https://alt.xyz/itm/fe34f246-f9cc-4a9b-87ec-ec206cd7e56a/sold
 
-- **PSA 10**: 6 sales, newest 2026-11-29 at $5,369
-- **PSA 9**: 17 sales, newest 2026-11-26 at $391
-- **PSA 8**: 18 sales, newest 2026-11-02 at $104
-- **CGC 10**: 6 sales, newest 2026-10-12 at $500
+- **PSA 10**: 7 sales, newest 2026-12-03 at $9,787
+- **PSA 9**: 16 sales, newest 2026-11-26 at $391
+- **PSA 8**: 15 sales, newest 2026-11-02 at $104
+- **PSA 7**: 12 sales, newest 2026-11-18 at $85
+- **PSA 6**: 2 sales, newest 2026-10-12 at $46
+- **PSA 2**: 1 sale, newest 2026-06-06 at $18
+- **CGC 10**: 7 sales, newest 2026-10-12 at $500
 - **CGC 9**: 7 sales, newest 2026-11-27 at $129
 - **CGC 8.5**: 4 sales, newest 2026-10-10 at $60
 - **CGC 8**: 3 sales, newest 2026-11-29 at $23
-- **BGS 8**: 1 sale, newest 2026-10-15 at $100
+- **CGC 5.5**: 1 sale, newest 2026-04-27 at $19
+- **CGC 6.5**: 1 sale, newest 2026-09-27 at $19
+- **CGC 7.5**: 2 sales, newest 2026-10-25 at $26
+- **CGC Authentic**: 3 sales, newest 2026-12-07 at $17
+- **CGC Pristine 10**: 1 sale, newest 2026-08-09 at $1,228
 
 ## 2009 Pokémon Platinum Arceus #98 Salamence Lv.X Holo
 `salamence-lv-x-platinum-arceus-98-holo` · checked 2026-12-11 · https://alt.xyz/itm/76cf169c-20c2-4b2f-bf1d-ddfd169cb5d8/sold
@@ -54377,9 +54384,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 11 sales, newest 2026-11-19 at $175
 
 ## 2021 Pokémon Japanese VMAX Climax Zekrom CHR #195/184
-`zekrom-chr-japanese-vmax-climax-195` · checked 2026-12-07 · -
+`zekrom-chr-japanese-vmax-climax-195` · checked 2026-12-13 · https://alt.xyz/itm/880e74c5-fcdb-4e86-bf46-61a0ec91e7b8/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-03 at $84
+- **PSA 10**: 16 sales, newest 2026-12-10 at $55
+- **PSA 9**: 16 sales, newest 2026-11-30 at $17
+- **PSA 8**: 8 sales, newest 2026-10-07 at $18
+- **PSA 7**: 2 sales, newest 2026-04-03 at $8
+- **CGC 10**: 16 sales, newest 2026-12-07 at $27
+- **CGC 9**: 5 sales, newest 2026-10-06 at $55
+- **CGC 8.5**: 2 sales, newest 2026-07-12 at $14
+- **BGS 10**: 2 sales, newest 2026-07-14 at $46
+- **BGS 9.5**: 5 sales, newest 2026-09-23 at $30
+- **BGS 9**: 2 sales, newest 2026-11-09 at $20
+- **BGS 8.5**: 1 sale, newest 2026-04-24 at $22
+- **BGS Black Label 10**: 2 sales, newest 2026-10-18 at $1,276
+- **CGC 5.5**: 2 sales, newest 2026-09-13 at $10
+- **CGC 6**: 1 sale, newest 2026-07-16 at $6
+- **CGC Authentic**: 4 sales, newest 2026-10-11 at $8
+- **CGC Pristine 10**: 16 sales, newest 2026-11-24 at $43
+- **PSA 8.5**: 1 sale, newest 2026-03-24 at $37
 
 ## 2021 Pokémon Shining Fates Arctozolt #SV046/SV122 Shiny Vault Holo
 `arctozolt-shining-fates-shiny-vault-sv046` · checked 2026-12-09 · eBay (3-year), https://alt.xyz/itm/3fc85bbd-75ca-4dab-b7cb-5bfe6755d12c/sold
