@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 277504 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 277696 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -45633,14 +45633,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 2 sales, newest 2026-11-22 at $77
 
 ## 2006 Pokémon POP Series 3 Flareon #2 Holo
-`flareon-pop-series-3-holo-2` · checked 2026-12-05 · -
+`flareon-pop-series-3-holo-2` · checked 2026-12-12 · https://alt.xyz/itm/7803b4a1-8de2-420b-9db5-23b626ffeaab/sold
 
-- **PSA 10**: 8 sales, newest 2026-11-16 at $3,480
-- **PSA 9**: 3 sales, newest 2026-11-02 at $1,350
-- **PSA 8**: 2 sales, newest 2026-10-26 at $312
-- **PSA 7**: 1 sale, newest 2026-09-10 at $87
-- **PSA 6**: 5 sales, newest 2026-11-01 at $120
-- **PSA 5**: 1 sale, newest 2026-09-30 at $65
+- **PSA 10**: 9 sales, newest 2026-11-26 at $27,600
+- **PSA 9**: 17 sales, newest 2026-11-22 at $955
+- **PSA 8**: 15 sales, newest 2026-11-21 at $325
+- **PSA 7**: 16 sales, newest 2026-11-15 at $158
+- **PSA 6**: 18 sales, newest 2026-11-01 at $120
+- **PSA 5**: 16 sales, newest 2026-10-20 at $100
+- **PSA 4**: 4 sales, newest 2026-06-25 at $45
+- **PSA 1**: 4 sales, newest 2026-11-20 at $62
+- **CGC 10**: 4 sales, newest 2026-11-04 at $1,183
+- **CGC 9.5**: 2 sales, newest 2026-10-25 at $300
+- **CGC 9**: 5 sales, newest 2026-09-21 at $233
+- **CGC 8.5**: 6 sales, newest 2026-11-16 at $175
+- **CGC 8**: 10 sales, newest 2026-11-19 at $112
+- **CGC 7**: 6 sales, newest 2026-11-16 at $51
+- **BGS 9**: 3 sales, newest 2026-08-28 at $400
+- **CGC 5**: 1 sale, newest 2026-02-01 at $20
+- **CGC 5.5**: 1 sale, newest 2026-09-06 at $31
+- **CGC 7.5**: 3 sales, newest 2026-11-08 at $62
+- **CGC Authentic**: 5 sales, newest 2026-11-15 at $13
+- **PSA 8.5**: 1 sale, newest 2026-08-09 at $255
 
 ## 2006 Pokémon POP Series 3 Ho-Oh ex #17 Holo
 `ho-oh-ex-pop-series-3-holo-17` · checked 2026-12-05 · -
@@ -45694,11 +45708,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG**: 1 sale, newest 2026-03-26 at $88
 
 ## 2006 Pokémon POP Series 4 Flygon #3 Holo
-`flygon-pop-series-4-holo-3` · checked 2026-12-05 · -
+`flygon-pop-series-4-holo-3` · checked 2026-12-12 · https://alt.xyz/itm/5a6cbe9d-9eb2-40ee-8c0f-6817df6b829a/sold
 
-- **PSA 9**: 6 sales, newest 2026-03-25 at $120
-- **PSA 8**: 4 sales, newest 2026-11-08 at $500
-- **PSA 7**: 1 sale, newest 2026-11-08 at $200
+- **PSA 9**: 17 sales, newest 2026-11-01 at $372
+- **PSA 8**: 16 sales, newest 2026-11-08 at $500
+- **PSA 7**: 16 sales, newest 2026-12-08 at $128
+- **PSA 6**: 7 sales, newest 2026-10-13 at $110
+- **PSA 5**: 5 sales, newest 2026-10-12 at $100
+- **PSA 4**: 2 sales, newest 2026-12-02 at $29
+- **PSA 2**: 1 sale, newest 2026-04-01 at $35
+- **PSA 1**: 2 sales, newest 2026-09-26 at $53
+- **CGC 8.5**: 4 sales, newest 2026-10-04 at $222
+- **CGC 8**: 2 sales, newest 2026-09-30 at $80
+- **CGC 7**: 1 sale, newest 2026-11-08 at $43
+- **CGC 4**: 1 sale, newest 2026-10-19 at $29
+- **CGC 6.5**: 1 sale, newest 2026-04-26 at $2
+- **CGC 7.5**: 2 sales, newest 2026-11-16 at $47
 
 ## 2006 Pokémon POP Series 4 Mew #4 Holo
 `mew-pop-series-4-holo-4` · checked 2026-12-05 · -
