@@ -6731,3 +6731,4 @@ zeraora-ar-japanese-stellar-miracle-109 | ONEREAD-DONE | 2026-12-13 | replaced 1
 venusaur-pop-series-2-holo-6 | ONEREAD-DONE | 2026-12-13 | replaced 15 sales of the last 12 months with 136 from Alt; pop 36 grades
 walking-wake-ex-ur-japanese-wild-force-99 | ONEREAD-DONE | 2026-12-13 | replaced 1 sales of the last 12 months with 27 from Alt; pop 17 grades
 zapdos-ex-sar-japanese-151-204 | ONEREAD-DONE | 2026-12-13 | replaced 3 sales of the last 12 months with 118 from Alt; pop 27 grades
+zapdos-bandai-carddass-vending-1997-prism-145 | ONEREAD-DONE | 2026-12-13 | replaced 2 sales of the last 12 months with 105 from Alt; pop 33 grades

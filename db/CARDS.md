@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 295944 verified sales. Updated 2026-12-13. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 296047 verified sales. Updated 2026-12-13. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -3721,10 +3721,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2025-08-29 at $260
 
 ## 1997 Pokémon Japanese Bandai Carddass Vending Prism Zapdos #145
-`zapdos-bandai-carddass-vending-1997-prism-145` · checked 2026-12-05 · -
+`zapdos-bandai-carddass-vending-1997-prism-145` · checked 2026-12-13 · https://alt.xyz/itm/cca19b3a-554f-4a37-ae9c-1297dfda4a8f/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-03 at $4,720
-- **PSA 9**: 1 sale, newest 2026-12-01 at $290
+- **PSA 10**: 11 sales, newest 2026-11-22 at $6,300
+- **PSA 9**: 12 sales, newest 2026-12-05 at $462
+- **PSA 8**: 16 sales, newest 2026-12-11 at $244
+- **PSA 7**: 16 sales, newest 2026-12-06 at $200
+- **PSA 6**: 12 sales, newest 2026-12-11 at $78
+- **PSA 5**: 4 sales, newest 2026-11-22 at $94
+- **PSA 4**: 3 sales, newest 2026-10-07 at $80
+- **PSA 3**: 1 sale, newest 2026-12-04 at $36
+- **CGC 10**: 6 sales, newest 2026-10-21 at $1,436
+- **CGC 9.5**: 1 sale, newest 2026-10-10 at $536
+- **CGC 9**: 6 sales, newest 2026-11-01 at $800
+- **CGC 8.5**: 4 sales, newest 2026-11-30 at $188
+- **CGC 8**: 3 sales, newest 2026-11-16 at $173
+- **CGC 7**: 2 sales, newest 2026-12-11 at $76
+- **BGS 9.5**: 1 sale, newest 2026-07-24 at $540
+- **CGC 6.5**: 1 sale, newest 2026-11-16 at $163
+- **CGC 7.5**: 3 sales, newest 2026-11-30 at $154
+- **CGC Pristine 10**: 3 sales, newest 2026-06-04 at $1,400
 
 ## 1997 Pokémon Japanese CoroCoro Comics Promo Surfing Pikachu #025 Glossy
 `surfing-pikachu-corocoro-comics-promo-glossy-025` · checked 2026-12-11 · https://alt.xyz/itm/34ac31c4-dd43-4b4b-8972-a3df05384d60/sold
