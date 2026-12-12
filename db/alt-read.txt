@@ -6419,3 +6419,5 @@ gengar-lv-x-platinum-arceus-97-holo | ONEREAD-DONE | 2026-12-12 | replaced 167 s
 gholdengo-ex-sar-japanese-raging-surf-87 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 54 from Alt; pop 20 grades
 giratina-lv-x-platinum-124-holo | ONEREAD-DONE | 2026-12-12 | replaced 126 sales of the last 12 months with 108 from Alt; pop 36 grades
 giratina-v-japanese-lost-abyss-alt-art-111 | ONEREAD-DONE | 2026-12-12 | replaced 33 sales of the last 12 months with 88 from Alt; pop 27 grades
+giratina-vstar-japanese-lost-abyss-hyper-rare-120 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 46 from Alt; pop 20 grades
+glaceon-ex-prismatic-evolutions-special-illustration-rare-150 | ONEREAD-DONE | 2026-12-12 | replaced 37 sales of the last 12 months with 152 from Alt; pop 27 grades

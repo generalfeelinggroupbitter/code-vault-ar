@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 278717 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 278877 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -53710,9 +53710,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 12 sales, newest 2026-08-15 at $3,224
 
 ## 2022 Pokémon Japanese Lost Abyss Giratina VSTAR #120/100 Hyper Rare
-`giratina-vstar-japanese-lost-abyss-hyper-rare-120` · checked 2026-12-07 · -
+`giratina-vstar-japanese-lost-abyss-hyper-rare-120` · checked 2026-12-12 · https://alt.xyz/itm/c508d5af-0d80-4eb1-90ab-30bd91370ccb/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-16 at $86
+- **PSA 10**: 16 sales, newest 2026-12-11 at $109
+- **CGC 10**: 7 sales, newest 2026-10-10 at $48
+- **CGC 9.5**: 1 sale, newest 2026-07-12 at $31
+- **CGC 9**: 4 sales, newest 2026-04-18 at $38
+- **CGC 8**: 1 sale, newest 2026-07-12 at $14
+- **BGS 10**: 2 sales, newest 2026-08-29 at $70
+- **CGC Pristine 10**: 15 sales, newest 2026-11-13 at $100
 
 ## 2022 Pokémon Japanese Lost Abyss Giratina VSTAR #125/100 Gold UR
 `giratina-vstar-japanese-lost-abyss-gold-ur-125` · checked 2026-12-07 · -
@@ -57929,11 +57935,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 4 sales, newest 2026-09-26 at $250
 
 ## 2025 Pokémon Prismatic Evolutions Glaceon ex #150 Special Illustration Rare
-`glaceon-ex-prismatic-evolutions-special-illustration-rare-150` · checked 2026-12-07 · -
+`glaceon-ex-prismatic-evolutions-special-illustration-rare-150` · checked 2026-12-12 · https://alt.xyz/itm/6ebff660-2be2-4b58-8fe0-bb1fbeed402f/sold
 
-- **PSA 10**: 26 sales, newest 2026-07-01 at $900
-- **PSA 9**: 31 sales, newest 2026-11-12 at $172
-- **CGC 10**: 1 sale, newest 2025-02-25 at $660
+- **PSA 10**: 21 sales, newest 2026-12-07 at $605
+- **PSA 9**: 25 sales, newest 2026-12-07 at $193
+- **PSA 8**: 15 sales, newest 2026-12-11 at $163
+- **PSA 7**: 11 sales, newest 2026-11-14 at $124
+- **PSA 6**: 1 sale, newest 2026-01-04 at $128
+- **PSA 5**: 1 sale, newest 2026-01-29 at $128
+- **CGC 10**: 15 sales, newest 2026-12-10 at $166
+- **CGC 9.5**: 12 sales, newest 2026-11-16 at $146
+- **CGC 9**: 16 sales, newest 2026-12-09 at $150
+- **CGC 8.5**: 6 sales, newest 2026-11-25 at $170
+- **CGC 8**: 2 sales, newest 2026-06-26 at $155
+- **BGS 10**: 2 sales, newest 2026-05-27 at $3,318
+- **BGS 9.5**: 16 sales, newest 2026-12-11 at $223
+- **BGS 9**: 10 sales, newest 2026-11-18 at $188
+- **BGS 8.5**: 2 sales, newest 2026-09-16 at $223
+- **CGC Authentic**: 2 sales, newest 2026-11-15 at $144
+- **CGC Pristine 10**: 16 sales, newest 2026-12-10 at $680
 
 ## 2025 Pokémon Prismatic Evolutions Jolteon ex #153 Special Illustration Rare
 `jolteon-ex-prismatic-evolutions-special-illustration-rare-153` · checked 2026-12-07 · -
