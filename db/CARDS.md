@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 269968 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 270156 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -26326,9 +26326,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 6 sales, newest 2026-11-29 at $312
 
 ## 2002 Pokémon Japanese Mysterious Mountains Moltres #019 Holo 1st Edition
-`moltres-japanese-mysterious-mountains-1st-edition-holo-19` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
+`moltres-japanese-mysterious-mountains-1st-edition-holo-19` · checked 2026-12-12 · Fanatics Collect, eBay (3-year), https://alt.xyz/itm/067e567d-5284-4604-9714-bd10be5f408a/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-09 at $1,350
+- **PSA 10**: 16 sales, newest 2026-11-20 at $2,400
+- **PSA 9**: 15 sales, newest 2026-10-20 at $800
+- **PSA 8**: 3 sales, newest 2026-12-09 at $550
+- **PSA 7**: 3 sales, newest 2026-10-17 at $420
+- **PSA 6**: 2 sales, newest 2026-09-08 at $170
+- **PSA 5**: 1 sale, newest 2026-07-31 at $104
+- **PSA 1**: 1 sale, newest 2026-12-04 at $183
+- **CGC 10**: 3 sales, newest 2026-03-16 at $500
+- **CGC 4.5**: 1 sale, newest 2026-06-18 at $60
 
 ## 2002 Pokémon Japanese Mysterious Mountains Nidoqueen #010 Holo (Unlimited)
 `nidoqueen-japanese-mysterious-mountains-holo-10` · checked 2026-12-10 · Fanatics Collect, eBay (3-year), https://alt.xyz/itm/3442076d-d843-46fb-9c94-a653b67ceecb/sold
@@ -33381,10 +33389,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-11-08 at $48
 
 ## 2004 Pokémon EX FireRed & LeafGreen Moltres ex #115 Holo
-`moltres-ex-ex-firered-leafgreen-holo-115` · checked 2026-12-08 · eBay, Alt, Goldin, Heritage, Fanatics
+`moltres-ex-ex-firered-leafgreen-holo-115` · checked 2026-12-12 · eBay, Alt, Goldin, Heritage, Fanatics, https://alt.xyz/itm/95208838-78d9-4ace-8a99-3dd5b6a7a4a1/sold
 
-- **PSA 10**: 4 sales, newest 2026-09-05 at $7,777
-- **PSA 9**: 3 sales, newest 2026-12-03 at $970
+- **PSA 10**: 17 sales, newest 2026-11-29 at $6,746
+- **PSA 9**: 15 sales, newest 2026-12-09 at $1,000
+- **PSA 8**: 16 sales, newest 2026-12-04 at $899
+- **PSA 7**: 13 sales, newest 2026-11-04 at $361
+- **PSA 6**: 11 sales, newest 2026-11-29 at $250
+- **PSA 5**: 12 sales, newest 2026-10-07 at $300
+- **PSA 4**: 4 sales, newest 2026-10-23 at $153
+- **PSA 2**: 1 sale, newest 2026-01-25 at $50
+- **PSA 1**: 8 sales, newest 2026-11-11 at $275
+- **CGC 10**: 8 sales, newest 2026-11-24 at $1,100
+- **CGC 9.5**: 8 sales, newest 2026-11-08 at $750
+- **CGC 9**: 13 sales, newest 2026-11-05 at $500
+- **CGC 8.5**: 4 sales, newest 2026-10-11 at $499
+- **CGC 8**: 2 sales, newest 2026-05-31 at $252
+- **BGS 9.5**: 2 sales, newest 2026-05-14 at $691
+- **BGS 9**: 5 sales, newest 2026-09-29 at $725
+- **BGS 8.5**: 1 sale, newest 2026-06-14 at $316
+- **BGS 6**: 1 sale, newest 2026-07-09 at $110
+- **BGS 7.5**: 2 sales, newest 2026-10-09 at $415
+- **CGC 4.5**: 1 sale, newest 2026-02-13 at $36
+- **CGC 5.5**: 2 sales, newest 2026-11-09 at $136
+- **CGC 7.5**: 1 sale, newest 2026-01-28 at $175
+- **CGC Pristine 10**: 3 sales, newest 2026-11-19 at $3,270
+- **TAG 9**: 1 sale, newest 2026-11-05 at $1,112
 
 ## 2004 Pokémon EX FireRed & LeafGreen Mr. Mime ex #111 Holo
 `mr-mime-ex-ex-firered-leafgreen-holo-111` · checked 2026-12-05 · eBay, Fanatics, Alt, Goldin, Heritage
