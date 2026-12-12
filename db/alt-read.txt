@@ -6647,3 +6647,5 @@ registeel-japanese-mirage-forest-gold-star-1st-edition-076 | MACHINE-FAIL | 2026
 roserade-diamond-pearl-holo-13 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
 roserade-diamond-pearl-reverse-holo-13 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 7 from Alt; pop 18 grades
 salamence-ex-journey-together-special-illustration-rare-187 | ONEREAD-DONE | 2026-12-12 | replaced 18 sales of the last 12 months with 170 from Alt; pop 34 grades
+samurott-ar-japanese-white-flare-104 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 77 from Alt; pop 21 grades
+sawsbuck-ar-japanese-cyber-judge-74 | ONEREAD-DONE | 2026-12-12 | replaced 4 sales of the last 12 months with 92 from Alt; pop 23 grades

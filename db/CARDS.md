@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 291136 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 291300 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -57378,9 +57378,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 8 sales, newest 2026-10-26 at $25
 
 ## 2024 Pokémon Japanese Cyber Judge Sawsbuck #74 AR
-`sawsbuck-ar-japanese-cyber-judge-74` · checked 2026-12-07 · -
+`sawsbuck-ar-japanese-cyber-judge-74` · checked 2026-12-12 · https://alt.xyz/itm/8c7f17c1-a024-4a96-88a7-ff0233cd4fe0/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-13 at $60
+- **PSA 10**: 16 sales, newest 2026-12-08 at $51
+- **PSA 9**: 14 sales, newest 2026-10-17 at $18
+- **PSA 8**: 2 sales, newest 2026-07-05 at $26
+- **PSA 7**: 1 sale, newest 2026-06-23 at $14
+- **PSA 5**: 1 sale, newest 2026-04-13 at $14
+- **CGC 10**: 15 sales, newest 2026-11-29 at $29
+- **CGC 9.5**: 1 sale, newest 2026-12-06 at $7
+- **CGC 9**: 15 sales, newest 2026-11-27 at $13
+- **CGC 8.5**: 4 sales, newest 2026-10-19 at $33
+- **CGC 8**: 2 sales, newest 2026-09-21 at $10
+- **BGS 9.5**: 1 sale, newest 2026-01-04 at $17
+- **CGC 7.5**: 3 sales, newest 2026-10-28 at $9
+- **CGC Authentic**: 1 sale, newest 2026-07-26 at $6
+- **CGC Pristine 10**: 16 sales, newest 2026-11-30 at $59
 
 ## 2024 Pokémon Japanese Cyber Judge Shiftry #72 AR
 `shiftry-ar-japanese-cyber-judge-72` · checked 2026-12-07 · -
@@ -59647,9 +59660,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 14 sales, newest 2026-12-07 at $114
 
 ## 2025 Pokémon Japanese White Flare Samurott #104 AR
-`samurott-ar-japanese-white-flare-104` · checked 2026-12-07 · -
+`samurott-ar-japanese-white-flare-104` · checked 2026-12-12 · https://alt.xyz/itm/85a0c156-2bed-4e6d-b172-adb12583d21a/sold
 
-- **CGC Pristine 10**: 1 sale, newest 2026-11-25 at $64
+- **PSA 10**: 16 sales, newest 2026-11-01 at $98
+- **PSA 9**: 14 sales, newest 2026-09-10 at $25
+- **PSA 8**: 3 sales, newest 2026-07-09 at $20
+- **CGC 10**: 16 sales, newest 2026-12-07 at $34
+- **CGC 9.5**: 2 sales, newest 2026-07-07 at $26
+- **CGC 9**: 3 sales, newest 2026-10-18 at $11
+- **CGC 8**: 1 sale, newest 2026-03-16 at $11
+- **BGS 10**: 3 sales, newest 2026-12-06 at $80
+- **BGS 9.5**: 2 sales, newest 2026-06-07 at $18
+- **BGS Black Label 10**: 1 sale, newest 2025-12-29 at $357
+- **CGC Pristine 10**: 16 sales, newest 2026-11-30 at $25
 
 ## 2025 Pokémon Japanese White Flare Tornadus #78 Master Ball Reverse Holo
 `tornadus-master-ball-japanese-white-flare-78` · checked 2026-12-07 · -
