@@ -6343,3 +6343,5 @@ rayquaza-ex-bw-promo-145-jp | ONEREAD-DONE | 2026-12-12 | replaced 15 sales of t
 riolu-crown-zenith-gg26 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 114 from Alt; pop 25 grades
 skarmory-japanese-base-expansion-pack-1st-edition-holo-128 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 69 from Alt; pop 28 grades
 snorlax-lv-x-japanese-dominos-pizza-promo-holo-127 | ONEREAD-DONE | 2026-12-12 | replaced 2 sales of the last 12 months with 104 from Alt; pop 40 grades
+surfing-pikachu-mt-fuji-stamp-rally-promo-025 | ONEREAD-DONE | 2026-12-12 | replaced 10 sales of the last 12 months with 64 from Alt; pop 12 grades
+tatsugiri-ar-japanese-mask-of-change-112 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 120 from Alt; pop 26 grades

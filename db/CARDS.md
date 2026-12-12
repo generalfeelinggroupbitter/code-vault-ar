@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 275192 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 275365 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -5373,14 +5373,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 8.5**: 1 sale, newest 2026-07-11 at $28
 
 ## 1997 Pokémon Japanese Promo Mt. Fuji Stamp Rally Surfing Pikachu #025
-`surfing-pikachu-mt-fuji-stamp-rally-promo-025` · checked 2026-12-07 · -
+`surfing-pikachu-mt-fuji-stamp-rally-promo-025` · checked 2026-12-12 · https://alt.xyz/itm/07fddaf6-093c-4b50-94f1-ab457f8825e0/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-26 at $60,000
-- **PSA 9**: 5 sales, newest 2026-03-09 at $3,000
-- **PSA 8**: 3 sales, newest 2026-04-07 at $767
-- **PSA 7**: 1 sale, newest 2026-01-18 at $335
-- **PSA 6**: 2 sales, newest 2025-10-14 at $280
-- **PSA 5**: 4 sales, newest 2026-07-13 at $1,200
+- **PSA 10**: 1 sale, newest 2026-10-25 at $60,000
+- **PSA 9**: 19 sales, newest 2026-10-31 at $5,000
+- **PSA 8**: 15 sales, newest 2026-11-05 at $1,680
+- **PSA 7**: 8 sales, newest 2026-09-13 at $2,110
+- **PSA 6**: 3 sales, newest 2026-11-07 at $1,110
+- **PSA 5**: 6 sales, newest 2026-11-18 at $750
+- **PSA 4**: 3 sales, newest 2026-09-19 at $1,009
+- **PSA 3**: 4 sales, newest 2026-12-06 at $488
+- **PSA 2**: 4 sales, newest 2026-12-06 at $360
+- **PSA 1**: 7 sales, newest 2026-11-05 at $750
 
 ## 1997 Pokémon Japanese Rocket Gang Dark Alakazam #65 Holo
 `dark-alakazam-japanese-rocket-65-holo` · checked 2026-12-09 · eBay (3-year), Goldin, Heritage, Fanatics Collect, Alt, https://alt.xyz/itm/4c079775-ab16-4a85-b67f-b570c4cd1485/sold
@@ -55663,9 +55667,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2026-12-03 at $60
 
 ## 2024 Pokémon Japanese Mask of Change Tatsugiri #112 AR
-`tatsugiri-ar-japanese-mask-of-change-112` · checked 2026-12-07 · -
+`tatsugiri-ar-japanese-mask-of-change-112` · checked 2026-12-12 · https://alt.xyz/itm/2b2910bf-01df-465b-b968-b962f0981413/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-24 at $50
+- **PSA 10**: 15 sales, newest 2026-12-08 at $43
+- **PSA 9**: 15 sales, newest 2026-12-06 at $15
+- **PSA 8**: 7 sales, newest 2026-11-26 at $10
+- **PSA 7**: 1 sale, newest 2026-09-01 at $25
+- **PSA 6**: 2 sales, newest 2026-06-21 at $9
+- **PSA 5**: 1 sale, newest 2026-09-19 at $8
+- **PSA 3**: 1 sale, newest 2026-04-17 at $15
+- **CGC 10**: 16 sales, newest 2026-12-10 at $522
+- **CGC 9.5**: 7 sales, newest 2026-12-05 at $17
+- **CGC 9**: 16 sales, newest 2026-12-06 at $10
+- **CGC 8.5**: 13 sales, newest 2026-09-17 at $20
+- **CGC 8**: 1 sale, newest 2025-12-20 at $11
+- **CGC 7**: 1 sale, newest 2026-02-08 at $6
+- **BGS 10**: 2 sales, newest 2026-05-11 at $84
+- **BGS 9.5**: 3 sales, newest 2026-10-05 at $30
+- **CGC 7.5**: 1 sale, newest 2026-04-27 at $15
+- **CGC Authentic**: 2 sales, newest 2026-04-26 at $10
+- **CGC Pristine 10**: 15 sales, newest 2026-11-22 at $20
+- **PSA 8.5**: 1 sale, newest 2026-08-22 at $21
 
 ## 2024 Pokémon Japanese Night Wanderer Cresselia #71 AR
 `cresselia-ar-japanese-night-wanderer-71` · checked 2026-12-11 · https://alt.xyz/itm/8bc4461f-719c-4424-b35c-728c5a51d3de/sold
