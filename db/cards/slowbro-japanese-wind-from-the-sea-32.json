@@ -76,16 +76,16 @@
  "why": "set",
  "story": [
   [
-   "Set",
-   "The Unlimited print of the Wind from the Sea Slowbro, without the 1st Edition logo but with the e-Reader dot code."
-  ],
-  [
-   "Artist",
-   "Aya Kusube drew Slowbro, and a Magikarp sneaks into the art. Its Dense Body cuts 20 off attacks from Basic Pokémon."
+   "Artwork",
+   "Aya Kusube drew this Slowbro, and look closely: a Magikarp sneaks into the scene. Nobody invited it, but it stayed for the whole print run."
   ],
   [
    "Rarity",
-   "It is an Uncommon in Japan but became a Rare, #33, in English Aquapolis."
+   "Japan printed it as an Uncommon, number 032 in Wind from the Sea. When it crossed into English Aquapolis it was promoted to Rare, 33/147. Same card, fancier badge."
+  ],
+  [
+   "Card quirk",
+   "No 1st Edition mark here; this is the Unlimited run. Its Dense Body Poké-Body trims 20 off damage from Basic Pokémon attacks, though Baby Pokémon still hit at full strength."
   ]
  ],
  "pop": [

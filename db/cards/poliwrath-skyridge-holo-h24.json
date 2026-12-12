@@ -636,16 +636,20 @@
  ],
  "story": [
   [
-   "Set",
-   "Skyridge was Wizards' final set, and the H in H24 marks a holo rare."
+   "Origin",
+   "Poliwrath comes from Japan's Split Earth, holo 052/088 with a non-holo partner at 051/088. Skyridge split them the same way: this holo is H24, the plain Rare is 26/144."
+  ],
+  [
+   "Artwork",
+   "Naoyo Kimura drew this 110 HP brawler. Spiral Punch keeps flipping coins until tails, adding 20 per heads to a base 40, so a lucky streak has no ceiling."
   ],
   [
    "Card",
-   "Skyridge is an e-Card set, with a dot code along the bottom edge."
+   "Strange Spiral, its Poké-Power, trades a basic Energy from the Active Poliwrath for a Confused opponent. The catch: it shuts off whenever Poliwrath itself has a Special Condition."
   ],
   [
-   "Artist",
-   "Naoyo Kimura drew this 110 HP Poliwrath, Split Earth 052/088 in Japan. Spiral Punch keeps flipping coins until tails, adding 20 damage per heads."
+   "e-Reader",
+   "Its e-Reader ID is E-68. The non-holo's dot code skips the long strip entirely, while species, height and weight data show up only on this holo."
   ]
  ],
  "foil": {

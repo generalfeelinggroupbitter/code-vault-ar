@@ -57,16 +57,20 @@
  "why": "set",
  "story": [
   [
-   "Artist",
-   "Hisao Nakamura illustrated this Scizor, Rare Holo 075/087, with a non-holo twin at 074/087."
+   "Artwork",
+   "Hisao Nakamura drew this Scizor, holo 075 in Wind from the Sea, with a non-holo twin at 074. English fans got the pair as Aquapolis H21/H32 and 32/147."
   ],
   [
-   "Quirk",
-   "When it reached English as Aquapolis H21/H32, the e-Reader Pokédex data mistakenly used Scyther's entry."
+   "Error",
+   "Its English Aquapolis version has an e-Reader slip: the entry stored in the dot code is Scyther's, not Scizor's. The Japanese strip carries Scizor's own data, so this one got it right."
   ],
   [
-   "Set",
-   "Wind from the Sea (24 May 2002, 90 cards) came in 1st and unlimited editions; this copy wears the 1st Edition mark."
+   "Promo",
+   "Nakamura's Scizor art got a second outing as P promo 037/P in a McDonald's promotion in Japan, 25 May to 16 June 2002. English boxes later added a jumbo reverse-holo topper too."
+  ],
+  [
+   "Release",
+   "This one wears the 1st Edition stamp. Wind from the Sea itself opened on 24 May 2002, just one day before that burger-chain promo kicked off."
   ]
  ],
  "pop": [
