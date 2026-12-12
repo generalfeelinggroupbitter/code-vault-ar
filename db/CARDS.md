@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 290753 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 290792 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -50424,9 +50424,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 2 sales, newest 2026-08-10 at $40
 
 ## 2008 Pokémon POP Series 8 Riolu #16 Reverse Holo (Cracked Ice)
-`riolu-pop-series-8-reverse-holo-16` · checked 2026-12-05 · -
+`riolu-pop-series-8-reverse-holo-16` · checked 2026-12-12 · https://alt.xyz/itm/e08d3ba9-c48a-4223-90b6-3bfba23595aa/sold
 
-- **PSA 6**: 2 sales, newest 2026-12-03 at $150
+- **PSA 8**: 3 sales, newest 2026-10-06 at $500
+- **PSA 7**: 3 sales, newest 2026-08-12 at $100
+- **PSA 6**: 3 sales, newest 2026-12-03 at $150
+- **CGC 6**: 1 sale, newest 2026-09-16 at $23
 
 ## 2008 Pokémon POP Series 8 Yanmega #5 Holo
 `yanmega-pop-series-8-holo-5` · checked 2026-12-05 · -
@@ -56329,9 +56332,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-06-26 at $74
 
 ## 2023 Pokémon Japanese Raging Surf Rika #88 SAR
-`rika-sar-japanese-raging-surf-88` · checked 2026-12-07 · -
+`rika-sar-japanese-raging-surf-88` · checked 2026-12-12 · https://alt.xyz/itm/d918869f-b01b-4ede-b323-ad87ddd6dc9c/sold
 
-- **PSA 10**: 1 sale, newest 2026-02-03 at $55
+- **PSA 10**: 14 sales, newest 2026-11-20 at $45
+- **PSA 9**: 5 sales, newest 2026-12-01 at $20
+- **PSA 8**: 2 sales, newest 2026-06-25 at $17
+- **CGC 10**: 4 sales, newest 2026-08-27 at $27
+- **BGS 10**: 1 sale, newest 2026-03-06 at $50
+- **BGS 9.5**: 1 sale, newest 2026-08-20 at $29
+- **CGC Pristine 10**: 5 sales, newest 2026-06-30 at $60
 
 ## 2023 Pokémon Japanese Raging Surf Tapu Koko ex #86 SAR
 `tapu-koko-ex-sar-japanese-raging-surf-86` · checked 2026-12-07 · -
