@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 293698 verified sales. Updated 2026-12-13. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 293818 verified sales. Updated 2026-12-13. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -52151,11 +52151,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2026-12-03 at $580
 
 ## 2010 Pokémon Japanese Reviving Legends Unlimited Tyranitar #44 Super Rare
-`tyranitar-japanese-reviving-legends-unlimited-super-rare-44` · checked 2026-12-08 · -
+`tyranitar-japanese-reviving-legends-unlimited-super-rare-44` · checked 2026-12-13 · https://alt.xyz/itm/683ccac9-03fe-40d5-b5f3-0a54cbfc14ab/sold
 
 - **PSA 10**: 2 sales, newest 2026-09-16 at $3,563
 - **PSA 9**: 3 sales, newest 2026-07-15 at $525
-- **PSA 8**: 3 sales, newest 2026-09-12 at $300
+- **PSA 8**: 4 sales, newest 2026-12-11 at $242
+- **PSA 1**: 1 sale, newest 2026-06-05 at $230
+- **CGC 5.5**: 1 sale, newest 2026-11-08 at $192
 
 ## 2011 Pokémon HeartGold & SoulSilver Call of Legends Raikou #SL9 Holo
 `raikou-call-of-legends-sl9-holo` · checked 2026-12-11 · https://alt.xyz/itm/25c5cee6-ec48-4c90-9c6b-f16d4b0eea59/sold
@@ -60337,11 +60339,34 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 5 sales, newest 2026-10-21 at $255
 
 ## 2025 Pokémon Prismatic Evolutions Umbreon ex #161 Special Illustration Rare
-`umbreon-ex-prismatic-evolutions-special-illustration-rare-161` · checked 2026-12-07 · -
+`umbreon-ex-prismatic-evolutions-special-illustration-rare-161` · checked 2026-12-13 · https://alt.xyz/itm/9775526d-6747-4658-bf2d-46c4ff43e96a/sold
 
-- **PSA 10**: 83 sales, newest 2026-12-05 at $3,800
-- **PSA 9**: 36 sales, newest 2026-12-01 at $1,067
-- **BGS 9**: 1 sale, newest 2026-10-28 at $875
+- **PSA 10**: 13 sales, newest 2026-12-11 at $4,000
+- **PSA 9**: 15 sales, newest 2026-12-11 at $1,200
+- **PSA 8**: 14 sales, newest 2026-12-09 at $810
+- **PSA 7**: 16 sales, newest 2026-11-28 at $900
+- **PSA 6**: 3 sales, newest 2026-12-02 at $700
+- **PSA 5**: 3 sales, newest 2026-07-30 at $1,150
+- **PSA 1**: 1 sale, newest 2026-06-24 at $2,500
+- **CGC 10**: 14 sales, newest 2026-12-07 at $1,800
+- **CGC 9.5**: 16 sales, newest 2026-11-24 at $977
+- **CGC 9**: 15 sales, newest 2026-12-06 at $750
+- **CGC 8.5**: 16 sales, newest 2026-11-29 at $840
+- **CGC 8**: 3 sales, newest 2026-04-12 at $1,110
+- **BGS 10**: 15 sales, newest 2026-11-23 at $7,700
+- **BGS 9.5**: 14 sales, newest 2026-12-10 at $1,400
+- **BGS 9**: 16 sales, newest 2026-12-09 at $960
+- **BGS 8.5**: 12 sales, newest 2026-12-03 at $760
+- **BGS 8**: 5 sales, newest 2026-10-05 at $870
+- **BGS 3**: 1 sale, newest 2026-09-17 at $975
+- **BGS Black Label 10**: 4 sales, newest 2026-11-22 at $50,000
+- **CGC 5.5**: 1 sale, newest 2026-10-04 at $816
+- **CGC 6**: 1 sale, newest 2026-08-09 at $1,050
+- **CGC 7.5**: 1 sale, newest 2026-06-21 at $1,200
+- **CGC Authentic**: 6 sales, newest 2026-10-11 at $960
+- **CGC Pristine 10**: 16 sales, newest 2026-12-07 at $3,700
+- **PSA 8.5**: 15 sales, newest 2026-12-09 at $1,000
+- **TAG 10**: 1 sale, newest 2026-10-08 at $3,905
 
 ## 2025 Pokémon Prismatic Evolutions Vaporeon ex #149 Special Illustration Rare
 `vaporeon-ex-prismatic-evolutions-special-illustration-rare-149` · checked 2026-12-07 · -

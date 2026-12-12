@@ -16,9 +16,27 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-11",
+   "g": "PSA 8",
+   "usd": 242,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-08",
+   "g": "CGC 5.5",
+   "usd": 192,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
    "d": "2026-09-16",
    "g": "PSA 10",
    "usd": 3563,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-12",
+   "g": "PSA 8",
+   "usd": 300,
    "v": "Alt-reported eBay (auction)"
   },
   {
@@ -34,6 +52,12 @@
    "v": "Alt-reported Heritage (auction)"
   },
   {
+   "d": "2026-06-05",
+   "g": "PSA 1",
+   "usd": 230,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-05-17",
    "g": "PSA 9",
    "usd": 420,
@@ -43,12 +67,6 @@
    "d": "2026-02-04",
    "g": "PSA 9",
    "usd": 230,
-   "v": "Alt-reported eBay (buy now)"
-  },
-  {
-   "d": "2026-09-12",
-   "g": "PSA 8",
-   "usd": 300,
    "v": "Alt-reported eBay (auction)"
   },
   {
@@ -67,8 +85,10 @@
  "searched": [
   "Alt"
  ],
- "sources": [],
- "asOf": "2026-12-08",
+ "sources": [
+  "https://alt.xyz/itm/683ccac9-03fe-40d5-b5f3-0a54cbfc14ab/sold"
+ ],
+ "asOf": "2026-12-13",
  "story": [
   [
    "Origin",
@@ -81,6 +101,52 @@
   [
    "Collector note",
    "Reviving Legends also contains the three Legendary Beast LEGEND cards (Entei & Raikou, Suicune & Entei, Raikou & Suicune), each illustrated by Shinji Higuchi."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   28
+  ],
+  [
+   "PSA 9",
+   35
+  ],
+  [
+   "PSA 8",
+   21
+  ],
+  [
+   "PSA 7",
+   4
+  ],
+  [
+   "PSA 6",
+   2
+  ],
+  [
+   "PSA 5",
+   1
+  ],
+  [
+   "PSA 1",
+   1
+  ],
+  [
+   "BGS 8",
+   1
+  ],
+  [
+   "CGC 9",
+   2
+  ],
+  [
+   "CGC 8",
+   1
+  ],
+  [
+   "CGC 5.5",
+   1
   ]
  ]
 }
