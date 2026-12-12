@@ -6597,3 +6597,5 @@ plusle-pop-series-3-holo-5 | ONEREAD-DONE | 2026-12-12 | replaced 2 sales of the
 poppy-sar-japanese-ruler-of-the-black-flame-138 | ONEREAD-DONE | 2026-12-12 | replaced 0 sales of the last 12 months with 34 from Alt; pop 21 grades
 porygon-z-lv-x-majestic-dawn-100-holo | ONEREAD-DONE | 2026-12-12 | replaced 44 sales of the last 12 months with 64 from Alt; pop 31 grades
 professor-sada-vitality-sar-japanese-ancient-roar-91 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 27 from Alt; pop 16 grades
+radiant-jirachi-japanese-incandescent-arcana-045 | ONEREAD-DONE | 2026-12-12 | replaced 2 sales of the last 12 months with 67 from Alt; pop 21 grades
+raging-bolt-ex-sar-japanese-wild-force-95 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 67 from Alt; pop 21 grades

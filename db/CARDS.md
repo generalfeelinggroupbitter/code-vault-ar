@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 289136 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 289267 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -54423,9 +54423,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 16 sales, newest 2026-12-08 at $19
 
 ## 2022 Pokémon Japanese Incandescent Arcana Radiant Jirachi #045/068 Holo
-`radiant-jirachi-japanese-incandescent-arcana-045` · checked 2026-12-07 · -
+`radiant-jirachi-japanese-incandescent-arcana-045` · checked 2026-12-12 · https://alt.xyz/itm/6991fd53-fa83-49f0-bd3e-ff170f2604f9/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-06 at $53
+- **PSA 10**: 16 sales, newest 2026-12-05 at $53
+- **PSA 9**: 1 sale, newest 2026-07-15 at $35
+- **CGC 10**: 16 sales, newest 2026-12-02 at $12
+- **CGC 9.5**: 3 sales, newest 2026-08-26 at $29
+- **CGC 9**: 9 sales, newest 2026-10-25 at $9
+- **CGC 8.5**: 2 sales, newest 2026-09-20 at $8
+- **CGC 8**: 2 sales, newest 2026-07-03 at $12
+- **BGS 9.5**: 1 sale, newest 2026-01-12 at $18
+- **CGC 7.5**: 1 sale, newest 2026-08-09 at $13
+- **CGC Pristine 10**: 16 sales, newest 2026-12-06 at $22
 
 ## 2022 Pokémon Japanese Incandescent Arcana Serena #081/068 Full Art
 `serena-fa-japanese-incandescent-arcana-full-art-081` · checked 2026-12-07 · -
@@ -57778,9 +57787,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 13 sales, newest 2026-10-08 at $79
 
 ## 2024 Pokémon Japanese Wild Force Raging Bolt ex #95 SAR
-`raging-bolt-ex-sar-japanese-wild-force-95` · checked 2026-12-07 · -
+`raging-bolt-ex-sar-japanese-wild-force-95` · checked 2026-12-12 · https://alt.xyz/itm/f10a731b-4711-4da2-b617-5d17572fcba1/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-19 at $80
+- **PSA 10**: 16 sales, newest 2026-12-07 at $53
+- **PSA 9**: 14 sales, newest 2026-11-04 at $39
+- **PSA 8**: 1 sale, newest 2026-11-21 at $19
+- **PSA 7**: 2 sales, newest 2026-04-13 at $15
+- **PSA 6**: 2 sales, newest 2026-01-18 at $18
+- **CGC 10**: 15 sales, newest 2026-11-06 at $50
+- **CGC 9.5**: 1 sale, newest 2026-07-13 at $21
+- **CGC 9**: 2 sales, newest 2026-05-08 at $22
+- **CGC 8.5**: 1 sale, newest 2026-06-09 at $40
+- **BGS 9.5**: 1 sale, newest 2026-01-05 at $35
+- **CGC Pristine 10**: 12 sales, newest 2026-12-05 at $78
 
 ## 2024 Pokémon Japanese Wild Force Walking Wake ex #99 UR
 `walking-wake-ex-ur-japanese-wild-force-99` · checked 2026-12-07 · -
