@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 296377 verified sales. Updated 2026-12-13. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 296401 verified sales. Updated 2026-12-13. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -174,17 +174,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-01-25 at $1,110
 
 ## 1995 Pokémon Japanese Topsun Blue Back Gengar #94
-`gengar-japanese-topsun-blue-back-94` · checked 2026-12-05 · -
+`gengar-japanese-topsun-blue-back-94` · checked 2026-12-13 · https://alt.xyz/itm/2e2ffa47-cacf-4155-b9e5-2382c6099fa2/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-16 at $18,600
-- **PSA 9**: 1 sale, newest 2026-10-19 at $2,760
-- **PSA 8**: 2 sales, newest 2026-05-03 at $520
-- **PSA 7**: 7 sales, newest 2026-09-26 at $530
-- **PSA 6**: 7 sales, newest 2026-09-03 at $250
-- **PSA 5**: 7 sales, newest 2026-11-02 at $450
+- **PSA 10**: 8 sales, newest 2026-11-15 at $18,600
+- **PSA 9**: 6 sales, newest 2026-10-18 at $2,760
+- **PSA 8**: 9 sales, newest 2026-10-21 at $1,650
+- **PSA 7**: 7 sales, newest 2026-11-15 at $562
+- **PSA 6**: 5 sales, newest 2026-09-03 at $250
+- **PSA 5**: 7 sales, newest 2026-10-25 at $212
+- **PSA 4**: 1 sale, newest 2026-10-08 at $500
+- **PSA 2**: 1 sale, newest 2026-11-13 at $212
+- **PSA 1**: 2 sales, newest 2026-04-05 at $163
 - **CGC 9.5**: 1 sale, newest 2025-09-29 at $650
 - **CGC 8**: 1 sale, newest 2025-06-02 at $96
-- **CGC 6.5**: 1 sale, newest 2026-11-09 at $138
 
 ## 1995 Pokémon Japanese Topsun Blue Back Goldeen #118
 `goldeen-japanese-topsun-blue-back-118` · checked 2026-12-10 · https://alt.xyz/itm/0ef6a1eb-198e-40dd-9313-75836f8a11d4/sold
@@ -39061,9 +39063,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-10-10 at $350
 
 ## 2005 Pokémon EX Emerald Glalie #13 Reverse Holo
-`glalie-ex-emerald-reverse-holo-13` · checked 2026-12-08 · eBay
+`glalie-ex-emerald-reverse-holo-13` · checked 2026-12-13 · eBay, https://alt.xyz/itm/b470f774-8b39-4389-8c92-943ebf5c555a/sold
 
+- **PSA 10**: 2 sales, newest 2026-12-06 at $115
 - **PSA 9**: 1 sale, newest 2024-02-11 at $52
+- **PSA 8**: 2 sales, newest 2026-11-17 at $23
+- **CGC 10**: 2 sales, newest 2026-08-12 at $40
 
 ## 2005 Pokémon EX Emerald Groudon #14 Reverse Holo
 `groudon-ex-emerald-reverse-holo-14` · checked 2026-12-10 · eBay, https://alt.xyz/itm/d162c0a1-6aed-439f-ae08-bad61d362621/sold
