@@ -485,12 +485,16 @@
  "why": "set",
  "story": [
   [
-   "Game Boy",
-   "In Gold and Silver, Tyrogue evolves into Hitmonchan if its Defense is higher than its Attack, Hitmonlee if Attack is higher, and Hitmontop if they tie."
+   "Artwork",
+   "Ken Sugimori painted this Hitmonchan holo. Japan liked the art enough to bring it back in Galactic's Conquest as a super-rare holo numbered 096/096."
   ],
   [
-   "Card",
-   "The earliest printing of the Japanese Base Set from October 1996 had no rarity symbol, which later prints added. This holo is from that first run."
+   "Error",
+   "Its English Best of Game reprint, given out at BattleZone events in February 2003, lists 60 HP instead of 70, an error probably made on purpose as Wizards' printing licence ran out."
+  ],
+  [
+   "Collector note",
+   "At slot 58, Hitmonchan is printed with 107 in the corner and, on this copy, nothing beside it. That empty space is the badge of the no-rarity run."
   ]
  ],
  "foil": {

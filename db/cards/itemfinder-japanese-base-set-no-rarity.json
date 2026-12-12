@@ -110,12 +110,16 @@
  "why": "set",
  "story": [
   [
-   "Game Boy",
-   "In Red and Blue the Itemfinder is a real key item that beeps when a hidden item is nearby. An aide at the Route 11 gate hands it over once you've caught 30 Pokémon."
+   "Origin",
+   "The Japanese card is called ダウジングマシーン, with a long-vowel dash the game item's name lacks. English renamed it Item Finder, two words, unlike the one-word in-game Itemfinder."
   ],
   [
-   "Set",
-   "A Trainer card from the 1996 first print of the Japanese Base Set, the 'No Rarity Symbol' run. It lets you retrieve a Trainer card from your discard pile."
+   "Artwork",
+   "Keiji Kinebuchi illustrated this rare Trainer. Its recycling effect proved durable: Plasma Storm later printed a Dowsing Machine card with the same effect, finally under the in-game name."
+  ],
+  [
+   "Collector note",
+   "Trainer cards carried no Pokédex number, so the bottom corner of this card is nearly bare. On the first run even the rarity mark is missing, leaving it emptier still."
   ]
  ],
  "foil": {

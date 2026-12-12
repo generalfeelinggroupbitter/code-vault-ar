@@ -296,12 +296,16 @@
  "why": "set",
  "story": [
   [
-   "Game Boy",
-   "Defender lets you shave 20 damage off the next attack aimed at your Pokémon, then it falls off at the end of your opponent's turn. It is like the X Defend item in the original games."
+   "Artwork",
+   "Keiji Kinebuchi drew Defender, and the word 'Defender' is actually written on the object in the picture. In the Japanese Expansion Pack it was an Uncommon, classed in Japan as an Item."
   ],
   [
-   "Set",
-   "Trainer cards in the Japanese Base Set have no Pokédex number to use as a card number, and the first print has no rarity symbol at all."
+   "Prototype",
+   "Before English Base Set launched, prototype Pokémon League groups received Defender in Trainer Deck A, printed with a red border and the deck's name on the back."
+  ],
+  [
+   "Distribution",
+   "Japan kept recycling it: Defender was packed into the Hanada, Kuchiba, Tamamushi and Yamabuki City Gym theme decks, and later the Totodile half deck of Intro Pack Neo."
   ]
  ],
  "foil": {

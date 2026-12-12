@@ -371,12 +371,16 @@
  "why": "set",
  "story": [
   [
-   "Pokédex",
-   "Early Pokédex text says people have admired Arcanine's beauty for ages, and that it runs so smoothly it looks like it has wings."
+   "Error",
+   "The Japanese print misspells the name as ウィンディ, with a small ィ where a full-size イ belongs. The same slip turned up in the Japanese versions of both Game Boy card games."
   ],
   [
-   "Japan",
-   "From Japan's very first Pokémon card print, October 1996. Early Base Set cards like this one have no rarity symbol in the bottom corner."
+   "Artwork",
+   "Ken Sugimori drew Arcanine, but the backdrop behind it is a stock image taken from the Datacraft Sozaijiten Vol.6 CD library, a neat bit of 1996 production shortcutting."
+  ],
+  [
+   "Collector note",
+   "Arcanine follows Growlithe at slot 19, printed with 059. Without the diamond that later uncommons wore, this copy shows it came from the earliest batch."
   ]
  ],
  "foil": {

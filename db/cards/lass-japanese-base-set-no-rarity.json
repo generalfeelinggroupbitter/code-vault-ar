@@ -236,12 +236,16 @@
  "why": "set",
  "story": [
   [
-   "Card",
-   "Lass is the card that makes both players show their hands and shuffle every Trainer card back into their decks. Trainer-heavy decks despise it."
+   "Artwork",
+   "Ken Sugimori painted this Trainer, drawing the Lass just as she looked in the original Red and Blue games. In Japan the card goes by Miniskirt, and it came out of packs as a Rare."
   ],
   [
-   "Game Boy",
-   "The Lass is a common trainer class in Red and Blue, the 'Mini Skirt' class in Japan. Trainers in the early games came in classes like this and not by name."
+   "Rules",
+   "Japan later issued errata so every print of Lass, this 1996 one included, is played as a Supporter. Old card, new label: it now uses up your Supporter play for the turn."
+  ],
+  [
+   "Distribution",
+   "Lass returned in Base Set 2 as card 104, and she even showed up digitally in both Game Boy trading card games. This symbol-less Japanese copy came before all of them."
   ]
  ],
  "foil": {
