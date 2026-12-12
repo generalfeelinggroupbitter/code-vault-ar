@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 282805 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 282952 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -56486,10 +56486,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-11-24 at $70
 
 ## 2024 Pokémon Japanese Paradise Dragona Lisia's Appeal #91 SAR
-`lisias-appeal-sar-japanese-paradise-dragona-91` · checked 2026-12-07 · -
+`lisias-appeal-sar-japanese-paradise-dragona-91` · checked 2026-12-12 · https://alt.xyz/itm/dba8a4c4-268e-4551-a275-ea521653c7eb/sold
 
-- **PSA 10**: 2 sales, newest 2025-01-07 at $297
-- **CGC Pristine 10**: 1 sale, newest 2024-11-27 at $267
+- **PSA 10**: 12 sales, newest 2026-12-09 at $140
+- **PSA 9**: 16 sales, newest 2026-11-15 at $60
+- **PSA 8**: 1 sale, newest 2026-03-08 at $70
+- **PSA 7**: 2 sales, newest 2026-05-17 at $71
+- **CGC 10**: 11 sales, newest 2026-11-22 at $41
+- **CGC 9.5**: 1 sale, newest 2026-09-13 at $58
+- **CGC 9**: 1 sale, newest 2026-05-30 at $56
+- **BGS 10**: 3 sales, newest 2026-08-30 at $184
+- **BGS 9.5**: 3 sales, newest 2026-09-05 at $62
+- **BGS Black Label 10**: 2 sales, newest 2026-09-02 at $4,000
+- **CGC Pristine 10**: 10 sales, newest 2026-10-25 at $126
 
 ## 2024 Pokémon Japanese Stellar Miracle Lapras ex #117 Full Art
 `lapras-ex-fa-japanese-stellar-miracle-117` · checked 2026-12-07 · -
@@ -57229,9 +57238,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 7.5**: 1 sale, newest 2026-07-17 at $135
 
 ## 2024 Pokémon Surging Sparks Lisia's Appeal #246 Special Illustration Rare
-`lisia-s-appeal-surging-sparks-special-illustration-rare-246` · checked 2026-12-07 · -
+`lisia-s-appeal-surging-sparks-special-illustration-rare-246` · checked 2026-12-12 · https://alt.xyz/itm/1d50fad2-ce69-4aea-93d8-55aa3247aecb/sold
 
-- **PSA 10**: 2 sales, newest 2025-02-23 at $178
+- **PSA 10**: 18 sales, newest 2026-12-07 at $87
+- **PSA 9**: 16 sales, newest 2026-12-09 at $18
+- **PSA 8**: 15 sales, newest 2026-12-09 at $12
+- **PSA 7**: 1 sale, newest 2026-03-29 at $22
+- **CGC 10**: 14 sales, newest 2026-11-16 at $21
+- **CGC 9.5**: 3 sales, newest 2026-07-26 at $20
+- **CGC 9**: 10 sales, newest 2026-10-04 at $17
+- **CGC 8**: 1 sale, newest 2026-07-02 at $20
+- **BGS 9**: 2 sales, newest 2026-08-30 at $26
+- **BGS 8.5**: 1 sale, newest 2026-10-18 at $15
+- **CGC 7.5**: 1 sale, newest 2026-09-02 at $19
+- **CGC Authentic**: 1 sale, newest 2026-05-24 at $23
+- **CGC Pristine 10**: 7 sales, newest 2026-11-01 at $82
 
 ## 2024 Pokémon Surging Sparks Milotic ex #237 Special Illustration Rare
 `milotic-ex-surging-sparks-special-illustration-rare-237` · checked 2026-12-07 · -
