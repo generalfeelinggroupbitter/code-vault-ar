@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 285488 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 285361 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -51122,22 +51122,37 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 10**: 1 sale, newest 2026-04-12 at $235
 
 ## 2010 Pokémon HeartGold & SoulSilver Triumphant Mew #97 Holo
-`mew-triumphant-97-holo` · checked 2026-12-07 · -
+`mew-triumphant-97-holo` · checked 2026-12-12 · https://alt.xyz/itm/7fa5f919-a682-4757-9a41-72111bd7a6ac/sold
 
-- **PSA 10**: 33 sales, newest 2026-11-19 at $19,668
-- **PSA 9**: 89 sales, newest 2026-11-29 at $1,485
-- **PSA 8**: 114 sales, newest 2026-12-05 at $807
+- **PSA 10**: 15 sales, newest 2026-11-19 at $27,300
+- **PSA 9**: 15 sales, newest 2026-12-10 at $1,460
+- **PSA 8**: 17 sales, newest 2026-12-08 at $1,424
+- **PSA 7**: 14 sales, newest 2026-12-02 at $800
+- **PSA 6**: 12 sales, newest 2026-12-10 at $500
+- **PSA 5**: 10 sales, newest 2026-11-29 at $275
+- **PSA 4**: 7 sales, newest 2026-12-10 at $256
+- **PSA 3**: 3 sales, newest 2026-11-29 at $230
+- **PSA 2**: 1 sale, newest 2026-05-14 at $170
+- **PSA 1**: 7 sales, newest 2026-11-26 at $520
 - **CGC 10**: 15 sales, newest 2026-11-21 at $3,150
-- **CGC 9.5**: 6 sales, newest 2026-11-25 at $1,169
-- **CGC 9**: 27 sales, newest 2026-11-15 at $820
-- **CGC 8.5**: 17 sales, newest 2026-11-05 at $550
-- **CGC 8**: 5 sales, newest 2026-11-26 at $656
+- **CGC 9.5**: 7 sales, newest 2026-11-25 at $1,169
+- **CGC 9**: 16 sales, newest 2026-11-15 at $820
+- **CGC 8.5**: 15 sales, newest 2026-11-05 at $550
+- **CGC 8**: 6 sales, newest 2026-11-26 at $656
+- **CGC 7**: 3 sales, newest 2026-11-15 at $343
 - **BGS 10**: 1 sale, newest 2026-01-08 at $7,000
 - **BGS 9.5**: 11 sales, newest 2026-11-01 at $7,212
 - **BGS 9**: 11 sales, newest 2026-11-29 at $1,210
 - **BGS 8.5**: 7 sales, newest 2026-11-30 at $715
 - **BGS 8**: 1 sale, newest 2026-10-06 at $875
+- **BGS 7.5**: 2 sales, newest 2026-08-14 at $316
+- **CGC 5.5**: 1 sale, newest 2026-10-18 at $384
+- **CGC 6**: 1 sale, newest 2026-11-15 at $198
+- **CGC 6.5**: 1 sale, newest 2026-09-01 at $400
+- **CGC 7.5**: 9 sales, newest 2026-11-15 at $400
+- **CGC Authentic**: 1 sale, newest 2026-05-24 at $210
 - **PSA 8.5**: 2 sales, newest 2026-11-29 at $1,050
+- **SGC 6**: 1 sale, newest 2026-08-14 at $420
 
 ## 2010 Pokémon HeartGold & SoulSilver Triumphant Rapidash #8 Holo
 `rapidash-heartgold-soulsilver-triumphant-8-holo` · checked 2026-12-08 · -
