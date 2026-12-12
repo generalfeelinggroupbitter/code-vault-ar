@@ -6263,3 +6263,5 @@ thundurus-sv-black-star-promo-209-holo | ONEREAD-DONE | 2026-12-12 | replaced 3 
 umbreon-japanese-split-earth-71 | ONEREAD-DONE | 2026-12-12 | replaced 2 sales of the last 12 months with 16 from Alt; pop 10 grades
 umbreon-vmax-japanese-eevee-heroes-alt-art-095 | ONEREAD-DONE | 2026-12-12 | replaced 17 sales of the last 12 months with 55 from Alt; pop 25 grades
 uxie-lv-x-japanese-diamond-pearl-cry-from-the-mysterious-holo | ONEREAD-DONE | 2026-12-12 | replaced 16 sales of the last 12 months with 16 from Alt; pop 10 grades
+venusaur-ex-ex-firered-leafgreen-holo-112 | ONEREAD-DONE | 2026-12-12 | replaced 6 sales of the last 12 months with 170 from Alt; pop 45 grades
+venusaur-japanese-diamond-pearl-shining-darkness-holo-003 | ONEREAD-DONE | 2026-12-12 | replaced 34 sales of the last 12 months with 38 from Alt; pop 13 grades

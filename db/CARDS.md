@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 273043 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 273211 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -33914,11 +33914,34 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-07-12 at $420
 
 ## 2004 Pokémon EX FireRed & LeafGreen Venusaur ex #112 Holo
-`venusaur-ex-ex-firered-leafgreen-holo-112` · checked 2026-12-08 · eBay, Alt, Goldin, Heritage, Fanatics
+`venusaur-ex-ex-firered-leafgreen-holo-112` · checked 2026-12-12 · eBay, Alt, Goldin, Heritage, Fanatics, https://alt.xyz/itm/e4de205a-4218-4322-993d-c6adf5196df6/sold
 
-- **PSA 10**: 4 sales, newest 2026-09-19 at $9,750
-- **PSA 9**: 2 sales, newest 2025-06-24 at $575
-- **PSA 8**: 3 sales, newest 2026-03-10 at $500
+- **PSA 10**: 15 sales, newest 2026-11-29 at $6,100
+- **PSA 9**: 17 sales, newest 2026-11-29 at $1,380
+- **PSA 8**: 17 sales, newest 2026-12-05 at $791
+- **PSA 7**: 15 sales, newest 2026-12-07 at $660
+- **PSA 6**: 16 sales, newest 2026-12-06 at $475
+- **PSA 5**: 11 sales, newest 2026-10-15 at $585
+- **PSA 4**: 4 sales, newest 2026-10-13 at $255
+- **PSA 3**: 5 sales, newest 2026-09-25 at $149
+- **PSA 2**: 4 sales, newest 2026-10-16 at $220
+- **PSA 1**: 16 sales, newest 2026-12-05 at $150
+- **CGC 10**: 15 sales, newest 2026-11-24 at $2,500
+- **CGC 9.5**: 1 sale, newest 2026-04-30 at $800
+- **CGC 9**: 4 sales, newest 2026-07-22 at $530
+- **CGC 8.5**: 7 sales, newest 2026-10-26 at $1,039
+- **CGC 8**: 6 sales, newest 2026-12-02 at $560
+- **CGC 7**: 1 sale, newest 2026-10-05 at $430
+- **BGS 9.5**: 1 sale, newest 2026-01-11 at $710
+- **BGS 9**: 1 sale, newest 2026-07-02 at $720
+- **BGS 8.5**: 5 sales, newest 2026-11-15 at $687
+- **BGS 8**: 1 sale, newest 2026-11-28 at $605
+- **BGS 7.5**: 2 sales, newest 2026-10-05 at $529
+- **CGC 5.5**: 2 sales, newest 2026-04-21 at $230
+- **CGC 6**: 1 sale, newest 2026-11-24 at $746
+- **CGC 7.5**: 3 sales, newest 2026-09-13 at $360
+- **CGC Pristine 10**: 1 sale, newest 2026-11-19 at $5,100
+- **PSA 1.5**: 2 sales, newest 2026-11-01 at $250
 
 ## 2004 Pokémon EX FireRed & LeafGreen Wartortle #50 Reverse Holo
 `wartortle-ex-firered-leafgreen-reverse-holo-50` · checked 2026-12-08 · eBay, Alt, Goldin, Heritage, Fanatics
@@ -57167,12 +57190,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1**: 2 sales, newest 2026-12-07 at $100
 
 ## Pokémon Japanese Diamond & Pearl Shining Darkness Venusaur Holo #003
-`venusaur-japanese-diamond-pearl-shining-darkness-holo-003` · checked 2026-12-08 · -
+`venusaur-japanese-diamond-pearl-shining-darkness-holo-003` · checked 2026-12-12 · https://alt.xyz/itm/6c209e57-81db-4bde-a008-a455e897d1de/sold
 
-- **PSA 10**: 25 sales, newest 2026-12-06 at $520
-- **PSA 9**: 6 sales, newest 2026-11-20 at $250
-- **PSA 8**: 1 sale, newest 2026-09-16 at $65
-- **PSA 8.5**: 2 sales, newest 2026-07-13 at $270
+- **PSA 10**: 15 sales, newest 2026-11-26 at $510
+- **PSA 9**: 15 sales, newest 2026-11-28 at $110
+- **PSA 8**: 2 sales, newest 2026-10-21 at $60
+- **PSA 7**: 3 sales, newest 2026-12-08 at $31
+- **PSA 5**: 1 sale, newest 2026-07-13 at $14
+- **PSA 3**: 1 sale, newest 2026-10-05 at $75
+- **BGS 10**: 1 sale, newest 2026-03-20 at $400
 
 ## Pokémon Japanese Diamond & Pearl Space Time Creation Dialga Holo
 `dialga-japanese-diamond-pearl-space-time-creation-holo` · checked 2026-12-08 · -
