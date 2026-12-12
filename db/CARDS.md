@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 283542 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 283707 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -50979,13 +50979,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 2 sales, newest 2026-06-08 at $1,931
 
 ## 2010 Pokémon HeartGold & SoulSilver Triumphant #95 Machamp Holo
-`machamp-heartgold-soulsilver-triumphant-95-holo` · checked 2026-12-07 · -
+`machamp-heartgold-soulsilver-triumphant-95-holo` · checked 2026-12-12 · https://alt.xyz/itm/09c1162b-39f2-4888-8177-ef5c962ca06d/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-15 at $3,360
-- **PSA 9**: 11 sales, newest 2026-12-06 at $476
-- **PSA 8**: 4 sales, newest 2026-12-04 at $300
-- **CGC 9**: 3 sales, newest 2026-12-06 at $168
-- **CGC 8.5**: 1 sale, newest 2026-11-16 at $355
+- **PSA 10**: 15 sales, newest 2026-12-10 at $3,398
+- **PSA 9**: 15 sales, newest 2026-12-09 at $450
+- **PSA 8**: 14 sales, newest 2026-12-04 at $300
+- **PSA 7**: 15 sales, newest 2026-11-26 at $186
+- **PSA 6**: 7 sales, newest 2026-11-14 at $112
+- **PSA 5**: 4 sales, newest 2026-12-10 at $150
+- **PSA 4**: 2 sales, newest 2026-04-19 at $32
+- **PSA 1**: 2 sales, newest 2026-10-10 at $350
+- **CGC 10**: 6 sales, newest 2026-10-04 at $1,000
+- **CGC 9.5**: 3 sales, newest 2026-11-09 at $355
+- **CGC 9**: 15 sales, newest 2026-12-06 at $168
+- **CGC 8.5**: 7 sales, newest 2026-12-07 at $138
+- **CGC 8**: 3 sales, newest 2026-08-16 at $118
+- **BGS 9.5**: 4 sales, newest 2026-07-26 at $468
+- **BGS 8**: 2 sales, newest 2026-08-15 at $125
+- **CGC 4**: 1 sale, newest 2026-05-24 at $31
+- **CGC Authentic**: 1 sale, newest 2026-02-01 at $13
+- **CGC Pristine 10**: 2 sales, newest 2026-10-04 at $4,080
+- **PSA 8.5**: 1 sale, newest 2026-07-06 at $294
 
 ## 2010 Pokémon HeartGold & SoulSilver Triumphant Magnezone #96 Holo
 `magnezone-heartgold-soulsilver-triumphant-96-holo` · checked 2026-12-08 · -
@@ -51394,9 +51408,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 5.5**: 2 sales, newest 2026-05-07 at $50
 
 ## 2014 Pokémon Japanese XY Promo Center M Gengar EX #79
-`m-gengar-ex-xy-promo-center-79` · checked 2026-12-07 · -
+`m-gengar-ex-xy-promo-center-79` · checked 2026-12-12 · https://alt.xyz/itm/a450b139-0c1d-4d47-a484-fffa1939c86d/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-30 at $810
+- **PSA 10**: 16 sales, newest 2026-12-06 at $807
+- **PSA 9**: 16 sales, newest 2026-11-27 at $203
+- **PSA 8**: 10 sales, newest 2026-09-28 at $250
+- **PSA 7**: 6 sales, newest 2026-11-11 at $110
+- **PSA 6**: 2 sales, newest 2026-12-06 at $178
+- **PSA 5**: 1 sale, newest 2026-05-03 at $107
+- **PSA 4**: 3 sales, newest 2026-11-30 at $80
+- **PSA 3**: 3 sales, newest 2026-04-21 at $139
+- **PSA 1**: 1 sale, newest 2026-04-02 at $161
+- **CGC 10**: 1 sale, newest 2025-12-14 at $341
+- **CGC 9**: 2 sales, newest 2026-04-05 at $186
+- **CGC 8.5**: 1 sale, newest 2026-04-13 at $220
+- **BGS 9.5**: 1 sale, newest 2026-10-15 at $492
+- **CGC 7.5**: 1 sale, newest 2026-11-10 at $125
+- **CGC Pristine 10**: 4 sales, newest 2026-12-06 at $680
+- **PSA 1.5**: 1 sale, newest 2026-01-17 at $195
 
 ## 2014 Pokémon Japanese XY Promo Center Mega Tokyo's Pikachu #98
 `mega-tokyo-pikachu-xy-promo-center-98` · checked 2026-12-11 · https://alt.xyz/itm/5cbf0995-dcd7-44ca-b675-b510479b82ca/sold
