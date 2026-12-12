@@ -6175,3 +6175,20 @@ marowak-ex-firered-leafgreen-holo-7 | ONEREAD-DONE | 2026-12-12 | replaced 2 sal
 marowak-ex-firered-leafgreen-reverse-holo-7 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 63 from Alt; pop 24 grades
 meganium-ex-unseen-forces-holo-9 | ONEREAD-DONE | 2026-12-12 | replaced 2 sales of the last 12 months with 77 from Alt; pop 24 grades
 meowth-ex-firered-leafgreen-reverse-holo-69 | ONEREAD-DONE | 2026-12-12 | replaced 0 sales of the last 12 months with 51 from Alt; pop 20 grades
+espeon-ex-sv-black-star-promo-175-holo | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: 2025 Pokemon Mega Evolution Ultra Rare Lillie's Determination #169 / 2025 Pokemon Scarlet and Violet Prismatic Evolutions Premium Figure Collection Espeon Ex #175 / 2025 Pokemon Italian Svp It-Sv Black Star Promo Prismatic Evolutions Premium Figure Collection Umbreon Ex #176
+flareon-gold-star-ex-power-keepers-holo-100 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
+gengar-japanese-topsun-blue-back-94 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
+glalie-ex-emerald-reverse-holo-13 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
+glalie-ex-hidden-legends-reverse-holo-34 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: 2004 Pokemon Ex Hidden Legends Glalie #34 (x3)
+gyarados-japanese-topsun-green-back-130 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
+honchkrow-lv-x-japanese-diamond-pearl-moonlit-pursuit-holo | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
+indeedee-sv-black-star-promo-154-holo | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
+jasmine-s-steelix-japanese-vs-series-holo-32 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
+kabuto-japanese-topsun-blue-back-140 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
+karen-s-tyranitar-japanese-vs-series-holo-90 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
+koffing-ex-delta-species-reverse-holo-72 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
+ledyba-japanese-southern-islands-165 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
+magcargo-ex-unseen-forces-reverse-holo-41 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
+magneton-japanese-vending-series-2-82 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
+marshtomp-ex-crystal-guardians-reverse-holo-24 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
+metagross-ex-hidden-legends-reverse-holo-11 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: 2004 Pokemon Ex Hidden Legends Metagross #11 (x3)
