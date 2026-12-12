@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 279908 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 280030 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -46163,19 +46163,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-11-15 at $414
 
 ## 2007 Pokémon Diamond & Pearl Secret Wonders Ho-Oh #10 Holo
-`ho-oh-secret-wonders-holo-10` · checked 2026-12-07 · -
+`ho-oh-secret-wonders-holo-10` · checked 2026-12-12 · https://alt.xyz/itm/b5808d93-f373-4943-b90b-372857642478/sold
 
-- **PSA 10**: 4 sales, newest 2026-10-29 at $59,611
-- **PSA 9**: 26 sales, newest 2026-12-03 at $1,110
-- **PSA 8**: 26 sales, newest 2026-12-04 at $425
-- **PSA 1**: 1 sale, newest 2026-10-10 at $150
+- **PSA 10**: 5 sales, newest 2026-12-03 at $68,400
+- **PSA 9**: 14 sales, newest 2026-12-03 at $1,110
+- **PSA 8**: 15 sales, newest 2026-12-04 at $425
+- **PSA 7**: 15 sales, newest 2026-12-02 at $320
+- **PSA 6**: 4 sales, newest 2026-12-07 at $200
+- **PSA 5**: 6 sales, newest 2026-12-03 at $89
+- **PSA 4**: 2 sales, newest 2026-11-11 at $45
+- **PSA 3**: 1 sale, newest 2026-12-05 at $36
+- **PSA 2**: 2 sales, newest 2026-06-16 at $30
+- **PSA 1**: 3 sales, newest 2026-10-10 at $150
 - **CGC 10**: 3 sales, newest 2026-09-20 at $3,840
 - **CGC 9.5**: 1 sale, newest 2026-05-13 at $295
-- **CGC 9**: 6 sales, newest 2026-11-01 at $750
+- **CGC 9**: 7 sales, newest 2026-11-01 at $750
 - **CGC 8.5**: 10 sales, newest 2026-11-01 at $234
 - **CGC 8**: 3 sales, newest 2026-08-07 at $100
+- **CGC 7**: 2 sales, newest 2026-02-14 at $25
 - **BGS 9**: 1 sale, newest 2026-03-01 at $160
 - **BGS 8**: 1 sale, newest 2026-07-14 at $81
+- **CGC 4.5**: 2 sales, newest 2026-09-20 at $25
+- **CGC 6.5**: 3 sales, newest 2026-10-07 at $40
+- **CGC 7.5**: 8 sales, newest 2026-12-06 at $92
 - **CGC Pristine 10**: 1 sale, newest 2026-05-03 at $4,020
 
 ## 2007 Pokémon Diamond & Pearl Secret Wonders Ho-Oh #10 Reverse Holo
@@ -50598,13 +50608,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 3 sales, newest 2026-11-08 at $113
 
 ## 2010 Pokémon HeartGold & SoulSilver #112 Ho-Oh LEGEND (bottom half) Holo
-`ho-oh-legend-heartgold-soulsilver-112-bottom-half-holo` · checked 2026-12-07 · -
+`ho-oh-legend-heartgold-soulsilver-112-bottom-half-holo` · checked 2026-12-12 · https://alt.xyz/itm/c84702f8-83f2-4956-92e4-9623d7a31113/sold
 
-- **PSA 9**: 3 sales, newest 2026-11-15 at $766
-- **PSA 8**: 1 sale, newest 2026-11-15 at $200
-- **CGC 9**: 1 sale, newest 2026-12-05 at $306
-- **CGC 8.5**: 1 sale, newest 2026-11-18 at $295
-- **CGC 8**: 4 sales, newest 2026-11-16 at $210
+- **PSA 10**: 1 sale, newest 2026-03-03 at $2,850
+- **PSA 9**: 16 sales, newest 2026-11-15 at $766
+- **PSA 8**: 15 sales, newest 2026-11-15 at $200
+- **PSA 7**: 16 sales, newest 2026-11-04 at $325
+- **PSA 6**: 11 sales, newest 2026-10-06 at $165
+- **PSA 5**: 6 sales, newest 2026-10-28 at $104
+- **PSA 4**: 5 sales, newest 2026-09-17 at $95
+- **PSA 3**: 3 sales, newest 2026-10-02 at $80
+- **PSA 1**: 3 sales, newest 2026-04-13 at $130
+- **CGC 9**: 4 sales, newest 2026-12-05 at $306
+- **CGC 8.5**: 7 sales, newest 2026-11-18 at $295
+- **CGC 8**: 7 sales, newest 2026-11-16 at $210
+- **CGC 7**: 3 sales, newest 2026-10-25 at $100
+- **BGS 8.5**: 1 sale, newest 2026-04-29 at $200
+- **CGC 6**: 2 sales, newest 2026-11-08 at $86
+- **CGC 7.5**: 2 sales, newest 2026-10-23 at $199
+- **CGC Authentic**: 1 sale, newest 2026-05-10 at $52
+- **PSA 6.5**: 1 sale, newest 2026-07-09 at $96
+- **PSA 7.5**: 1 sale, newest 2026-06-21 at $293
+- **SGC 8.5**: 1 sale, newest 2026-10-24 at $125
 
 ## 2010 Pokémon HeartGold & SoulSilver #113 Lugia LEGEND (top half) Holo
 `lugia-legend-heartgold-soulsilver-113-holo` · checked 2026-12-07 · -

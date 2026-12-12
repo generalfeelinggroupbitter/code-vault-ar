@@ -6437,3 +6437,5 @@ heatran-japanese-diamond-pearl-heatran-half-deck-holo | ONEREAD-DONE | 2026-12-1
 hisuian-growlithe-ar-japanese-crimson-haze-75 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 107 from Alt; pop 27 grades
 hisuian-growlithe-twilight-masquerade-illustration-rare-181 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 113 from Alt; pop 29 grades
 ho-oh-ex-pop-series-3-holo-17 | ONEREAD-DONE | 2026-12-12 | replaced 16 sales of the last 12 months with 36 from Alt; pop 30 grades
+ho-oh-legend-heartgold-soulsilver-112-bottom-half-holo | ONEREAD-DONE | 2026-12-12 | replaced 10 sales of the last 12 months with 106 from Alt; pop 38 grades
+ho-oh-secret-wonders-holo-10 | ONEREAD-DONE | 2026-12-12 | replaced 82 sales of the last 12 months with 108 from Alt; pop 34 grades
