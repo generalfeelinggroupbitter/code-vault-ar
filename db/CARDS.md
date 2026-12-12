@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 286822 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 286876 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -46253,9 +46253,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-11-01 at $26
 
 ## 2007 Pokémon Diamond & Pearl Munchlax #33 Reverse Holo
-`munchlax-diamond-pearl-reverse-holo-33` · checked 2026-12-07 · -
+`munchlax-diamond-pearl-reverse-holo-33` · checked 2026-12-12 · https://alt.xyz/itm/105ed972-727e-4518-b7ac-d2d78f2b346d/sold
 
-- **PSA 9**: 1 sale, newest 2026-12-02 at $787
+- **CGC 8.5**: 3 sales, newest 2026-11-25 at $66
+- **CGC 6**: 1 sale, newest 2026-08-26 at $23
+- **CGC 7.5**: 2 sales, newest 2026-10-28 at $79
+- **CGC Authentic**: 2 sales, newest 2026-07-05 at $12
 
 ## 2007 Pokémon Diamond & Pearl Mysterious Treasures Garchomp #9 Reverse Holo
 `garchomp-mysterious-treasures-reverse-holo-9` · checked 2026-12-12 · https://alt.xyz/itm/0aadba7a-7650-4942-a987-339f9b29a8e4/sold
@@ -57642,9 +57645,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-11-22 at $26
 
 ## 2024 Pokémon Shrouded Fable Munkidori ex #91 Special Illustration Rare
-`munkidori-ex-shrouded-fable-special-illustration-rare-091` · checked 2026-12-07 · -
+`munkidori-ex-shrouded-fable-special-illustration-rare-091` · checked 2026-12-12 · https://alt.xyz/itm/41b6d377-e34c-4164-8c2d-0a7e35096429/sold
 
-- **PSA 10**: 3 sales, newest 2025-03-23 at $87
+- **PSA 10**: 18 sales, newest 2026-11-28 at $115
+- **PSA 9**: 16 sales, newest 2026-12-05 at $30
+- **PSA 8**: 5 sales, newest 2026-10-27 at $15
+- **CGC 10**: 4 sales, newest 2026-09-28 at $35
+- **CGC 9.5**: 2 sales, newest 2026-11-03 at $12
+- **CGC 9**: 4 sales, newest 2026-11-15 at $20
+- **CGC Pristine 10**: 1 sale, newest 2026-05-12 at $100
 
 ## 2024 Pokémon Shrouded Fable Okidogi ex #90 Special Illustration Rare
 `okidogi-ex-shrouded-fable-special-illustration-rare-090` · checked 2026-12-07 · -
