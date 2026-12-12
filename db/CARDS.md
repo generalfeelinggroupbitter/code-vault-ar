@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 272839 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 273005 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -26968,10 +26968,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-09-14 at $1,700
 
 ## 2002 Pokémon Japanese Split Earth Umbreon #071 (Unlimited)
-`umbreon-japanese-split-earth-71` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
+`umbreon-japanese-split-earth-71` · checked 2026-12-12 · Fanatics Collect, eBay (3-year), https://alt.xyz/itm/9cda8a68-55f6-4942-9ea0-6c459a68de02/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-30 at $1,560
-- **PSA 9**: 1 sale, newest 2026-11-23 at $468
+- **PSA 10**: 5 sales, newest 2026-12-11 at $1,700
+- **PSA 9**: 9 sales, newest 2026-11-22 at $468
+- **PSA 1**: 1 sale, newest 2026-05-17 at $350
+- **BGS 9.5**: 1 sale, newest 2026-01-08 at $343
 
 ## 2002 Pokémon Japanese Split Earth Umbreon #071 1st Edition
 `umbreon-japanese-split-earth-1st-edition-71` · checked 2026-12-11 · eBay (3-year), https://alt.xyz/itm/bba9fb7b-2871-4e33-8a9f-ee2bc5f6f5d6/sold
@@ -57988,9 +57990,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 6 sales, newest 2026-07-10 at $27
 
 ## Pokémon SV Black Star Promo #209 Thundurus
-`thundurus-sv-black-star-promo-209-holo` · checked 2026-12-07 · -
+`thundurus-sv-black-star-promo-209-holo` · checked 2026-12-12 · https://alt.xyz/itm/3b2bf910-d0ab-413e-8b4f-a06abf76e4ad/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-03 at $80
+- **PSA 10**: 14 sales, newest 2026-12-09 at $70
+- **PSA 9**: 16 sales, newest 2026-12-09 at $37
+- **PSA 8**: 15 sales, newest 2026-12-09 at $15
+- **PSA 7**: 4 sales, newest 2026-11-24 at $11
+- **PSA 6**: 2 sales, newest 2026-09-02 at $6
+- **PSA 5**: 2 sales, newest 2026-05-15 at $8
+- **PSA 3**: 1 sale, newest 2026-11-03 at $9
+- **CGC 10**: 14 sales, newest 2026-12-06 at $14
+- **CGC 9.5**: 16 sales, newest 2026-11-30 at $11
+- **CGC 9**: 16 sales, newest 2026-10-26 at $15
+- **CGC 8.5**: 13 sales, newest 2026-10-12 at $12
+- **CGC 8**: 5 sales, newest 2026-09-16 at $11
+- **CGC 7**: 1 sale, newest 2026-11-15 at $7
+- **BGS 9.5**: 2 sales, newest 2026-08-12 at $14
+- **BGS 9**: 4 sales, newest 2026-10-18 at $20
+- **BGS 8.5**: 2 sales, newest 2026-08-29 at $3
+- **CGC 7.5**: 2 sales, newest 2026-11-01 at $12
+- **CGC Authentic**: 6 sales, newest 2026-11-09 at $10
+- **CGC Pristine 10**: 16 sales, newest 2026-12-07 at $35
+- **PSA 8.5**: 2 sales, newest 2026-03-07 at $23
+- **SGC 9.5**: 2 sales, newest 2026-09-03 at $15
 
 ## Pokémon SV Black Star Promo #210 Tornadus
 `tornadus-sv-black-star-promo-210-holo` · checked 2026-12-11 · https://alt.xyz/itm/69a6896b-ecec-4ca7-b9b5-8585ebe988a8/sold

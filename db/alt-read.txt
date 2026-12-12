@@ -6259,3 +6259,5 @@ sudowoodo-japanese-wind-from-the-sea-holo-58 | ONEREAD-DONE | 2026-12-12 | repla
 suicune-shining-fates-shiny-vault-sv022 | ONEREAD-DONE | 2026-12-12 | replaced 5 sales of the last 12 months with 82 from Alt; pop 22 grades
 tauros-ex-firered-leafgreen-reverse-holo-16 | ONEREAD-DONE | 2026-12-12 | replaced 0 sales of the last 12 months with 48 from Alt; pop 22 grades
 the-last-cave-cerulean-japanese-vending-series-3 | ONEREAD-DONE | 2026-12-12 | replaced 0 sales of the last 12 months with 47 from Alt; pop 24 grades
+thundurus-sv-black-star-promo-209-holo | ONEREAD-DONE | 2026-12-12 | replaced 3 sales of the last 12 months with 155 from Alt; pop 26 grades
+umbreon-japanese-split-earth-71 | ONEREAD-DONE | 2026-12-12 | replaced 2 sales of the last 12 months with 16 from Alt; pop 10 grades
