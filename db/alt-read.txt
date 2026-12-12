@@ -6874,3 +6874,5 @@ magneton-japanese-vending-series-2-82 | ONEREAD-DONE | 2026-12-13 | replaced 10 
 marshtomp-ex-crystal-guardians-reverse-holo-24 | ONEREAD-DONE | 2026-12-13 | replaced 3 sales of the last 12 months with 61 from Alt; pop 26 grades
 mightyena-ex-ruby-sapphire-holo-10 | ONEREAD-DONE | 2026-12-13 | replaced 4 sales of the last 12 months with 90 from Alt; pop 34 grades
 morty-s-gengar-japanese-vs-series-1st-edition-holo-21 | ONEREAD-DONE | 2026-12-13 | replaced 33 sales of the last 12 months with 112 from Alt; pop 36 grades
+omanyte-japanese-topsun-green-back-138 | ONEREAD-DONE | 2026-12-13 | replaced 0 sales of the last 12 months with 13 from Alt; pop 8 grades
+palkia-lv-x-japanese-diamond-pearl-shining-darkness-1st-edition-holo | ONEREAD-DONE | 2026-12-13 | replaced 28 sales of the last 12 months with 35 from Alt; pop 9 grades

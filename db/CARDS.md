@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 296877 verified sales. Updated 2026-12-13. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 296897 verified sales. Updated 2026-12-13. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -872,9 +872,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 4**: 1 sale, newest 2026-11-20 at $14
 
 ## 1995 Pokémon Japanese Topsun Green Back Omanyte #138
-`omanyte-japanese-topsun-green-back-138` · checked 2026-12-05 · -
+`omanyte-japanese-topsun-green-back-138` · checked 2026-12-13 · https://alt.xyz/itm/923b9413-a813-40ff-b8a3-e769020310d2/sold
 
-- **PSA 10**: 1 sale, newest 2024-02-26 at $200
+- **PSA 10**: 4 sales, newest 2026-10-18 at $1,999
+- **PSA 9**: 4 sales, newest 2026-11-08 at $62
+- **PSA 8**: 1 sale, newest 2026-09-08 at $36
+- **PSA 7**: 5 sales, newest 2026-11-26 at $33
 
 ## 1995 Pokémon Japanese Topsun Green Back Omastar #139
 `omastar-japanese-topsun-green-back-139` · checked 2026-12-05 · -
@@ -49155,11 +49158,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 7.5**: 1 sale, newest 2026-04-02 at $68
 
 ## 2007 Pokémon Japanese Diamond & Pearl Shining Darkness Palkia Lv.X 1st Edition Holo
-`palkia-lv-x-japanese-diamond-pearl-shining-darkness-1st-edition-holo` · checked 2026-12-08 · -
+`palkia-lv-x-japanese-diamond-pearl-shining-darkness-1st-edition-holo` · checked 2026-12-13 · https://alt.xyz/itm/d2ef7044-9005-4819-a00c-b474ea558782/sold
 
 - **PSA 10**: 13 sales, newest 2026-12-06 at $2,006
-- **PSA 9**: 9 sales, newest 2026-11-15 at $358
+- **PSA 9**: 10 sales, newest 2026-11-15 at $358
 - **PSA 8**: 6 sales, newest 2026-11-05 at $84
+- **PSA 7**: 3 sales, newest 2026-05-24 at $51
+- **PSA 6**: 1 sale, newest 2026-07-21 at $82
+- **PSA 5**: 1 sale, newest 2026-01-31 at $32
+- **PSA 4**: 1 sale, newest 2026-06-30 at $26
 
 ## 2007 Pokémon Japanese Diamond & Pearl Shining Darkness Palkia Lv.X Holo (unlimited)
 `palkia-lv-x-japanese-diamond-pearl-shining-darkness-holo` · checked 2026-12-10 · https://alt.xyz/itm/2e9792b3-7bfa-41e8-964b-960b1823940c/sold
