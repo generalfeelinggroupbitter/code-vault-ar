@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 287343 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 287421 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -45626,7 +45626,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 1 sale, newest 2026-01-04 at $14
 
 ## 2006 Pokémon Japanese Diamond & Pearl Space-Time Creation Palkia #523 1st Edition Holo
-`palkia-japanese-diamond-pearl-space-time-creation-1st-edition-holo-523` · checked 2026-12-08 · -
+`palkia-japanese-diamond-pearl-space-time-creation-1st-edition-holo-523` · checked 2026-12-12 · https://alt.xyz/itm/e7d7c636-0e13-4cad-abf8-ea3766089495/sold
 
 - **PSA 10**: 4 sales, newest 2026-11-06 at $1,975
 - **PSA 9**: 4 sales, newest 2026-11-06 at $359
@@ -50801,16 +50801,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 2 sales, newest 2026-06-24 at $600
 
 ## 2009 Pokémon Platinum Palkia G Lv.X Holo #125
-`palkia-g-lv-x-platinum-125-holo` · checked 2026-12-07 · -
+`palkia-g-lv-x-platinum-125-holo` · checked 2026-12-12 · https://alt.xyz/itm/7b22cc95-a15d-4ed7-afab-34e4d0f5e7dc/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-25 at $10,000
-- **PSA 9**: 10 sales, newest 2026-11-22 at $900
-- **PSA 8**: 13 sales, newest 2026-11-29 at $360
-- **PSA 7**: 10 sales, newest 2026-11-19 at $232
-- **PSA 6**: 14 sales, newest 2026-12-05 at $77
-- **PSA 5**: 3 sales, newest 2026-10-22 at $119
-- **PSA 1**: 2 sales, newest 2026-10-04 at $118
-- **CGC 8**: 2 sales, newest 2026-11-29 at $105
+- **PSA 10**: 12 sales, newest 2026-11-25 at $10,000
+- **PSA 9**: 15 sales, newest 2026-11-22 at $900
+- **PSA 8**: 15 sales, newest 2026-11-29 at $360
+- **PSA 7**: 15 sales, newest 2026-12-09 at $234
+- **PSA 6**: 16 sales, newest 2026-12-05 at $77
+- **PSA 5**: 8 sales, newest 2026-12-09 at $61
+- **PSA 4**: 1 sale, newest 2026-01-31 at $45
+- **PSA 3**: 2 sales, newest 2026-05-02 at $26
+- **PSA 1**: 6 sales, newest 2026-10-18 at $132
+- **CGC 9**: 2 sales, newest 2026-07-02 at $333
+- **CGC 8.5**: 14 sales, newest 2026-10-19 at $499
+- **CGC 8**: 10 sales, newest 2026-11-29 at $105
+- **BGS 9**: 2 sales, newest 2026-09-24 at $836
+- **BGS 8.5**: 2 sales, newest 2026-08-09 at $326
+- **BGS 8**: 1 sale, newest 2026-04-18 at $100
+- **CGC 5**: 2 sales, newest 2026-11-17 at $85
+- **CGC 5.5**: 1 sale, newest 2026-11-14 at $125
+- **CGC 6**: 3 sales, newest 2026-10-09 at $130
+- **CGC 6.5**: 3 sales, newest 2026-11-29 at $79
+- **CGC 7.5**: 3 sales, newest 2026-11-28 at $150
+- **CGC Authentic**: 3 sales, newest 2026-12-02 at $18
 
 ## 2009 Pokémon Platinum Rising Rivals Luxray GL Lv.X Holo #109
 `luxray-gl-lv-x-platinum-rising-rivals-109-holo` · checked 2026-12-11 · https://alt.xyz/itm/88a2adb5-92a8-4800-bdeb-efd2345ade91/sold

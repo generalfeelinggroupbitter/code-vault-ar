@@ -21,33 +21,27 @@
    "v": "Alt-reported eBay (best offer)"
   },
   {
-   "d": "2026-08-10",
-   "g": "PSA 10",
-   "usd": 900,
-   "v": "Alt-reported eBay (buy now)"
-  },
-  {
-   "d": "2026-05-21",
-   "g": "PSA 10",
-   "usd": 541,
-   "v": "Alt-reported eBay (auction)"
-  },
-  {
-   "d": "2026-01-12",
-   "g": "PSA 10",
-   "usd": 300,
-   "v": "Alt-reported eBay (best offer)"
-  },
-  {
    "d": "2026-11-06",
    "g": "PSA 9",
    "usd": 359,
-   "v": "Alt-reported eBay (buy now)"
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-10-11",
    "g": "PSA 9",
    "usd": 201,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-08-10",
+   "g": "PSA 10",
+   "usd": 900,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-05-21",
+   "g": "PSA 10",
+   "usd": 541,
    "v": "Alt-reported eBay (auction)"
   },
   {
@@ -60,14 +54,22 @@
    "d": "2026-02-11",
    "g": "PSA 9",
    "usd": 45,
-   "v": "Alt-reported eBay (buy now)"
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-01-12",
+   "g": "PSA 10",
+   "usd": 300,
+   "v": "Alt-reported eBay (best offer)"
   }
  ],
  "searched": [
   "Alt"
  ],
- "sources": [],
- "asOf": "2026-12-08",
+ "sources": [
+  "https://alt.xyz/itm/e7d7c636-0e13-4cad-abf8-ea3766089495/sold"
+ ],
+ "asOf": "2026-12-12",
  "story": [
   [
    "Label",
@@ -80,6 +82,28 @@
   [
    "Version",
    "As a first print it bears Japan's 'Edition 1' symbol, used on 1st Edition cards from 2001 onward."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   33
+  ],
+  [
+   "PSA 9",
+   29
+  ],
+  [
+   "PSA 8",
+   9
+  ],
+  [
+   "PSA 7",
+   3
+  ],
+  [
+   "PSA 6",
+   3
   ]
  ]
 }
