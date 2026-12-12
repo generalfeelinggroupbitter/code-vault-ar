@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 270326 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 270488 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -7293,11 +7293,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 2 sales, newest 2026-11-30 at $203
 
 ## 1998 Pokémon Japanese Vending Series 1 Mr. Mime #122
-`mr-mime-japanese-vending-series-1-122` · checked 2026-12-04 · eBay, eBay (3-year)
+`mr-mime-japanese-vending-series-1-122` · checked 2026-12-12 · eBay, eBay (3-year), https://alt.xyz/itm/5a70bac7-2221-40d4-b6c4-cb747bd81e63/sold
 
-- **PSA 10**: 13 sales, newest 2026-12-02 at $1,500
-- **PSA 9**: 8 sales, newest 2026-09-28 at $325
-- **PSA 8**: 2 sales, newest 2026-07-14 at $130
+- **PSA 10**: 17 sales, newest 2026-12-10 at $1,750
+- **PSA 9**: 15 sales, newest 2026-11-25 at $182
+- **PSA 8**: 9 sales, newest 2026-09-17 at $83
+- **PSA 6**: 3 sales, newest 2026-11-18 at $172
+- **PSA 3**: 1 sale, newest 2026-12-02 at $33
+- **PSA 1**: 1 sale, newest 2026-10-12 at $135
+- **CGC 10**: 3 sales, newest 2026-10-20 at $1,000
+- **CGC 9**: 12 sales, newest 2026-11-12 at $103
+- **CGC 8.5**: 2 sales, newest 2026-08-24 at $45
+- **CGC 8**: 3 sales, newest 2026-09-28 at $51
+- **BGS 8**: 2 sales, newest 2026-10-11 at $72
+- **CGC Authentic**: 1 sale, newest 2026-07-12 at $23
+- **CGC Pristine 10**: 2 sales, newest 2026-11-12 at $2,340
 
 ## 1998 Pokémon Japanese Vending Series 1 Pikachu #025
 `pikachu-japanese-vending-series-1-25` · checked 2026-12-10 · Alt, Fanatics, Goldin, eBay, eBay (3-year), https://alt.xyz/itm/06c34236-1717-4a74-a521-2e97d714cb3f/sold
@@ -41231,10 +41241,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-06-24 at $565
 
 ## 2006 Pokémon EX Crystal Guardians Mudkip #57 Reverse Holo
-`mudkip-ex-crystal-guardians-reverse-holo-57` · checked 2026-12-08 · Alt, eBay
+`mudkip-ex-crystal-guardians-reverse-holo-57` · checked 2026-12-12 · Alt, eBay, https://alt.xyz/itm/ed3e2ed7-1bc1-4e51-8484-e2ee8fbd31f0/sold
 
-- **PSA 9**: 1 sale, newest 2026-12-04 at $994
-- **PSA 8**: 1 sale, newest 2026-05-24 at $203
+- **PSA 10**: 12 sales, newest 2026-12-06 at $15,000
+- **PSA 9**: 15 sales, newest 2026-12-04 at $994
+- **PSA 8**: 14 sales, newest 2026-12-09 at $580
+- **PSA 7**: 8 sales, newest 2026-11-19 at $405
+- **PSA 6**: 8 sales, newest 2026-12-08 at $200
+- **PSA 5**: 8 sales, newest 2026-10-19 at $243
+- **PSA 1**: 9 sales, newest 2026-12-02 at $100
+- **CGC 10**: 14 sales, newest 2026-11-22 at $2,100
+- **CGC 9.5**: 2 sales, newest 2026-10-01 at $700
+- **CGC 9**: 8 sales, newest 2026-11-08 at $680
+- **CGC 8.5**: 6 sales, newest 2026-11-19 at $450
+- **CGC 8**: 2 sales, newest 2026-11-19 at $205
+- **BGS 7.5**: 1 sale, newest 2026-11-19 at $164
+- **CGC 6**: 1 sale, newest 2026-11-22 at $42
+- **CGC Authentic**: 6 sales, newest 2026-11-15 at $84
+- **CGC Pristine 10**: 2 sales, newest 2026-06-09 at $4,000
 
 ## 2006 Pokémon EX Crystal Guardians Mudkip #58 Reverse Holo
 `mudkip-ex-crystal-guardians-reverse-holo-58` · checked 2026-12-10 · eBay, https://alt.xyz/itm/5f112a9a-e877-4d30-a2e2-a34454912f85/sold

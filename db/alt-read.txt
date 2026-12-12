@@ -6200,3 +6200,5 @@ moltres-ex-ex-firered-leafgreen-holo-115 | ONEREAD-DONE | 2026-12-12 | replaced 
 moltres-japanese-mysterious-mountains-1st-edition-holo-19 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 45 from Alt; pop 28 grades
 morty-s-murkrow-japanese-vs-series-holo-25 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 73 from Alt; pop 34 grades
 mr-mime-ex-ex-firered-leafgreen-holo-111 | ONEREAD-DONE | 2026-12-12 | replaced 3 sales of the last 12 months with 101 from Alt; pop 35 grades
+mr-mime-japanese-vending-series-1-122 | ONEREAD-DONE | 2026-12-12 | replaced 22 sales of the last 12 months with 70 from Alt; pop 29 grades
+mudkip-ex-crystal-guardians-reverse-holo-57 | ONEREAD-DONE | 2026-12-12 | replaced 2 sales of the last 12 months with 116 from Alt; pop 34 grades

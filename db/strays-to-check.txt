@@ -393,3 +393,8 @@ ivysaur-ex-firered-leafgreen-reverse-holo-35 | PSA 8 | $26 | 2026-02-05 | Alt-re
 kabutops-ex-holon-phantoms-reverse-holo-9 | CGC 8.5 | $50 | 2025-12-27 | Alt-reported eBay (auction) | grade median $293 | OPEN
 kadabra-japanese-topsun-blue-back-64 | PSA 9 | $42 | 2026-01-18 | Alt-reported eBay (auction) | grade median $185 | OPEN
 krabby-ex-firered-leafgreen-reverse-holo-66 | PSA 9 | $15 | 2026-07-03 | Alt-reported eBay (auction) | grade median $128 | OPEN
+mudkip-ex-crystal-guardians-reverse-holo-57 | CGC 8.5 | $76 | 2026-04-19 | Alt-reported eBay (auction) | grade median $480 | OPEN
+mudkip-ex-crystal-guardians-reverse-holo-57 | PSA 5 | $40 | 2026-03-10 | Alt-reported eBay (auction) | grade median $175 | OPEN
+mudkip-ex-crystal-guardians-reverse-holo-57 | CGC 8.5 | $67 | 2026-03-03 | Alt-reported eBay (auction) | grade median $480 | OPEN
+mudkip-ex-crystal-guardians-reverse-holo-57 | PSA 9 | $150 | 2026-02-12 | Alt-reported eBay (auction) | grade median $620 | OPEN
+mudkip-ex-crystal-guardians-reverse-holo-57 | PSA 9 | $61 | 2026-02-08 | Alt-reported Goldin (auction) | grade median $620 | OPEN
