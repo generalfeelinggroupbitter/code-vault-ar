@@ -6409,3 +6409,5 @@ garchomp-c-lv-x-platinum-supreme-victors-145-holo | ONEREAD-DONE | 2026-12-12 | 
 garchomp-mysterious-treasures-reverse-holo-9 | ONEREAD-DONE | 2026-12-12 | replaced 2 sales of the last 12 months with 6 from Alt; pop 18 grades
 gardevoir-chr-japanese-incandescent-arcana-072 | ONEREAD-DONE | 2026-12-12 | replaced 2 sales of the last 12 months with 110 from Alt; pop 28 grades
 gardevoir-ex-sar-japanese-shiny-treasure-348 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 91 from Alt; pop 30 grades
+gastly-ar-japanese-wild-force-80 | ONEREAD-DONE | 2026-12-12 | replaced 2 sales of the last 12 months with 174 from Alt; pop 31 grades
+gengar-ex-holo-japanese-wild-force-47 | ONEREAD-DONE | 2026-12-12 | replaced 3 sales of the last 12 months with 178 from Alt; pop 31 grades
