@@ -6579,3 +6579,5 @@ origin-forme-palkia-v-astral-radiance-alt-art-167 | ONEREAD-DONE | 2026-12-12 | 
 palkia-diamond-pearl-holo-11 | ONEREAD-DONE | 2026-12-12 | replaced 50 sales of the last 12 months with 59 from Alt; pop 32 grades
 palkia-g-lv-x-platinum-125-holo | ONEREAD-DONE | 2026-12-12 | replaced 58 sales of the last 12 months with 136 from Alt; pop 34 grades
 palkia-japanese-diamond-pearl-space-time-creation-1st-edition-holo-523 | ONEREAD-DONE | 2026-12-12 | replaced 8 sales of the last 12 months with 8 from Alt; pop 5 grades
+palkia-lv-x-japanese-dp-constructed-standard-deck-523-1st-edition-holo | ONEREAD-DONE | 2026-12-12 | replaced 58 sales of the last 12 months with 16 from Alt; pop 6 grades
+parasol-lady-sar-japanese-raging-surf-89 | ONEREAD-DONE | 2026-12-12 | replaced 2 sales of the last 12 months with 60 from Alt; pop 24 grades

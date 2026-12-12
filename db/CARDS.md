@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 287421 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 287437 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -47752,14 +47752,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 3 sales, newest 2026-12-05 at $103
 
 ## 2007 Pokémon Japanese Diamond & Pearl Constructed Standard Deck Palkia Lv.X #523 1st Edition Holo
-`palkia-lv-x-japanese-dp-constructed-standard-deck-523-1st-edition-holo` · checked 2026-12-08 · -
+`palkia-lv-x-japanese-dp-constructed-standard-deck-523-1st-edition-holo` · checked 2026-12-12 · https://alt.xyz/itm/f820ee9b-8ec6-4389-a39b-747377e4ecc2/sold
 
-- **PSA 10**: 34 sales, newest 2026-12-04 at $1,000
-- **PSA 9**: 14 sales, newest 2026-12-06 at $121
-- **PSA 8**: 3 sales, newest 2026-12-06 at $109
-- **CGC 10**: 4 sales, newest 2026-09-29 at $300
-- **CGC 9**: 2 sales, newest 2026-10-25 at $63
-- **CGC 8**: 1 sale, newest 2026-10-05 at $150
+- **PSA 10**: 9 sales, newest 2026-12-04 at $1,000
+- **PSA 9**: 4 sales, newest 2026-12-06 at $121
+- **PSA 8**: 1 sale, newest 2026-09-27 at $72
+- **PSA 6**: 1 sale, newest 2026-10-18 at $56
+- **PSA 5**: 1 sale, newest 2026-08-25 at $19
 
 ## 2007 Pokémon Japanese Diamond & Pearl Dawn Dash 1st Edition Espeon #163 Holo
 `espeon-japanese-diamond-pearl-dawn-dash-1st-edition-holo-163` · checked 2026-12-10 · https://alt.xyz/itm/416e5cc4-672f-46f0-b7c6-2601d42b24eb/sold
@@ -55956,10 +55955,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 10**: 3 sales, newest 2026-09-25 at $30
 
 ## 2023 Pokémon Japanese Raging Surf Parasol Lady #89 SAR
-`parasol-lady-sar-japanese-raging-surf-89` · checked 2026-12-07 · -
+`parasol-lady-sar-japanese-raging-surf-89` · checked 2026-12-12 · https://alt.xyz/itm/465fc700-24a4-4230-b8cf-7176b01a5999/sold
 
-- **PSA 10**: 10 sales, newest 2025-12-18 at $100
-- **PSA 9**: 1 sale, newest 2023-11-25 at $70
+- **PSA 10**: 24 sales, newest 2026-12-03 at $130
+- **PSA 9**: 15 sales, newest 2026-11-13 at $14
+- **PSA 8**: 7 sales, newest 2026-11-17 at $15
+- **CGC 10**: 5 sales, newest 2026-08-04 at $35
+- **CGC 9.5**: 3 sales, newest 2026-06-14 at $28
+- **CGC 9**: 2 sales, newest 2026-10-04 at $8
+- **CGC 8.5**: 1 sale, newest 2026-02-05 at $15
+- **BGS 9.5**: 4 sales, newest 2026-10-14 at $66
+- **BGS 9**: 2 sales, newest 2026-10-01 at $105
+- **CGC Authentic**: 4 sales, newest 2026-10-11 at $18
+- **CGC Pristine 10**: 2 sales, newest 2026-06-26 at $74
 
 ## 2023 Pokémon Japanese Raging Surf Rika #88 SAR
 `rika-sar-japanese-raging-surf-88` · checked 2026-12-07 · -
