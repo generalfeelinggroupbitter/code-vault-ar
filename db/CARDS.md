@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 295829 verified sales. Updated 2026-12-13. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 295944 verified sales. Updated 2026-12-13. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -56688,10 +56688,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 8.5**: 1 sale, newest 2026-04-12 at $12
 
 ## 2023 Pokémon Japanese Pokémon Card 151 Zapdos ex #204/165 SAR
-`zapdos-ex-sar-japanese-151-204` · checked 2026-12-07 · -
+`zapdos-ex-sar-japanese-151-204` · checked 2026-12-13 · https://alt.xyz/itm/ecedbb63-629d-4496-8de1-801b8310b4c6/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-05 at $132
-- **CGC Pristine 10**: 1 sale, newest 2026-12-05 at $90
+- **PSA 10**: 16 sales, newest 2026-12-11 at $120
+- **PSA 9**: 15 sales, newest 2026-12-11 at $70
+- **PSA 8**: 5 sales, newest 2026-05-31 at $91
+- **PSA 7**: 2 sales, newest 2026-03-21 at $70
+- **PSA 6**: 3 sales, newest 2026-05-25 at $58
+- **PSA 4**: 1 sale, newest 2026-12-06 at $38
+- **PSA 3**: 1 sale, newest 2026-04-28 at $85
+- **CGC 10**: 16 sales, newest 2026-11-25 at $100
+- **CGC 9.5**: 2 sales, newest 2026-06-23 at $140
+- **CGC 9**: 11 sales, newest 2026-11-27 at $42
+- **CGC 8.5**: 1 sale, newest 2026-09-08 at $84
+- **CGC 8**: 2 sales, newest 2026-08-16 at $87
+- **BGS 10**: 6 sales, newest 2026-12-02 at $215
+- **BGS 9.5**: 14 sales, newest 2026-11-15 at $111
+- **BGS 9**: 2 sales, newest 2026-06-02 at $151
+- **BGS 8.5**: 1 sale, newest 2026-03-20 at $102
+- **CGC Authentic**: 2 sales, newest 2026-04-04 at $85
+- **CGC Pristine 10**: 16 sales, newest 2026-12-04 at $90
+- **SGC 10**: 2 sales, newest 2026-03-07 at $73
 
 ## 2023 Pokémon Japanese Raging Surf Garchomp ex #85 SAR
 `garchomp-ex-sar-japanese-raging-surf-85` · checked 2026-12-12 · https://alt.xyz/itm/c1fca698-3cfe-436f-8e84-9d962abfd9b3/sold
