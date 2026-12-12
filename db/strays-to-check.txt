@@ -399,3 +399,5 @@ mudkip-ex-crystal-guardians-reverse-holo-57 | CGC 8.5 | $67 | 2026-03-03 | Alt-r
 mudkip-ex-crystal-guardians-reverse-holo-57 | PSA 9 | $150 | 2026-02-12 | Alt-reported eBay (auction) | grade median $620 | OPEN
 mudkip-ex-crystal-guardians-reverse-holo-57 | PSA 9 | $61 | 2026-02-08 | Alt-reported Goldin (auction) | grade median $620 | OPEN
 nidoran-ex-firered-leafgreen-reverse-holo-71 | PSA 9 | $26 | 2026-01-09 | Alt-reported eBay (auction) | grade median $160 | OPEN
+pikachu-ex-firered-leafgreen-reverse-holo-74 | PSA 8 | $52 | 2026-02-13 | Alt-reported eBay (auction) | grade median $285 | OPEN
+pikachu-ex-firered-leafgreen-reverse-holo-74 | PSA 7 | $25 | 2025-12-24 | Alt-reported eBay (auction) | grade median $156 | OPEN

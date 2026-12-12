@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 270898 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 271024 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -33560,14 +33560,40 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 2 sales, newest 2026-11-08 at $110
 
 ## 2004 Pokémon EX FireRed & LeafGreen Pidgeot #10 Reverse Holo
-`pidgeot-ex-firered-leafgreen-reverse-holo-10` · checked 2026-12-08 · eBay, Alt, Goldin, Heritage, Fanatics
+`pidgeot-ex-firered-leafgreen-reverse-holo-10` · checked 2026-12-12 · eBay, Alt, Goldin, Heritage, Fanatics, https://alt.xyz/itm/985522a4-6908-46af-96d3-3fa6aa3f2a88/sold
 
-- **PSA 10**: 1 sale, newest 2026-09-26 at $5,000
+- **PSA 10**: 7 sales, newest 2026-10-29 at $7,560
+- **PSA 9**: 16 sales, newest 2026-11-15 at $416
+- **PSA 8**: 2 sales, newest 2026-11-15 at $86
+- **PSA 7**: 3 sales, newest 2026-09-04 at $49
+- **PSA 6**: 2 sales, newest 2026-11-07 at $80
+- **PSA 5**: 1 sale, newest 2026-09-13 at $23
+- **PSA 1**: 1 sale, newest 2026-11-09 at $107
+- **CGC 10**: 7 sales, newest 2026-10-10 at $475
+- **CGC 9**: 4 sales, newest 2026-07-15 at $77
+- **CGC 8.5**: 3 sales, newest 2026-10-28 at $75
+- **CGC 8**: 3 sales, newest 2026-11-22 at $55
+- **BGS 9**: 1 sale, newest 2026-08-03 at $103
+- **CGC 5**: 2 sales, newest 2026-11-06 at $30
+- **CGC 7.5**: 1 sale, newest 2025-12-28 at $25
+- **CGC Pristine 10**: 1 sale, newest 2026-07-12 at $780
+- **PSA 8.5**: 1 sale, newest 2026-11-26 at $204
 
 ## 2004 Pokémon EX FireRed & LeafGreen Pikachu #74 Reverse Holo
-`pikachu-ex-firered-leafgreen-reverse-holo-74` · checked 2026-12-08 · Fanatics, eBay, Alt, Goldin, Heritage
+`pikachu-ex-firered-leafgreen-reverse-holo-74` · checked 2026-12-12 · Fanatics, eBay, Alt, Goldin, Heritage, https://alt.xyz/itm/aeb5e670-1d1e-4034-bbb9-9fc6baf53d41/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-26 at $1,950
+- **PSA 10**: 12 sales, newest 2026-11-15 at $9,300
+- **PSA 9**: 14 sales, newest 2026-11-29 at $2,600
+- **PSA 8**: 15 sales, newest 2026-12-04 at $650
+- **PSA 7**: 13 sales, newest 2026-10-13 at $500
+- **PSA 6**: 2 sales, newest 2026-11-15 at $330
+- **CGC 10**: 6 sales, newest 2026-11-29 at $1,580
+- **CGC 9**: 3 sales, newest 2026-09-25 at $399
+- **CGC 8.5**: 2 sales, newest 2026-08-23 at $180
+- **CGC 8**: 2 sales, newest 2026-06-03 at $225
+- **BGS 9.5**: 2 sales, newest 2026-09-22 at $1,300
+- **CGC 6.5**: 1 sale, newest 2026-10-08 at $159
+- **PSA Authentic**: 1 sale, newest 2026-06-15 at $1,499
 
 ## 2004 Pokémon EX FireRed & LeafGreen Poliwrath #11 Holo
 `poliwrath-ex-firered-leafgreen-holo-11` · checked 2026-12-08 · Alt, eBay, Goldin, Heritage, Fanatics
