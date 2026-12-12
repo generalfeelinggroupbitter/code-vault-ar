@@ -6866,3 +6866,5 @@ gengar-japanese-topsun-blue-back-94 | ONEREAD-DONE | 2026-12-13 | replaced 14 sa
 glalie-ex-emerald-reverse-holo-13 | ONEREAD-DONE | 2026-12-13 | replaced 0 sales of the last 12 months with 6 from Alt; pop 16 grades
 gyarados-japanese-topsun-green-back-130 | ONEREAD-DONE | 2026-12-13 | replaced 3 sales of the last 12 months with 32 from Alt; pop 26 grades
 honchkrow-lv-x-japanese-diamond-pearl-moonlit-pursuit-holo | ONEREAD-DONE | 2026-12-13 | replaced 24 sales of the last 12 months with 28 from Alt; pop 11 grades
+kabuto-japanese-topsun-blue-back-140 | ONEREAD-DONE | 2026-12-13 | replaced 2 sales of the last 12 months with 22 from Alt; pop 22 grades
+karen-s-tyranitar-japanese-vs-series-holo-90 | ONEREAD-DONE | 2026-12-13 | replaced 1 sales of the last 12 months with 97 from Alt; pop 37 grades

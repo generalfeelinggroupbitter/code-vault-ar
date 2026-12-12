@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 296434 verified sales. Updated 2026-12-13. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 296550 verified sales. Updated 2026-12-13. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -243,10 +243,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 3**: 1 sale, newest 2026-11-09 at $39
 
 ## 1995 Pokémon Japanese Topsun Blue Back Kabuto #140
-`kabuto-japanese-topsun-blue-back-140` · checked 2026-12-05 · -
+`kabuto-japanese-topsun-blue-back-140` · checked 2026-12-13 · https://alt.xyz/itm/0cb91eaf-db71-4f08-bb0c-2d5547784042/sold
 
-- **PSA 10**: 3 sales, newest 2026-08-03 at $720
-- **PSA 9**: 1 sale, newest 2026-04-06 at $70
+- **PSA 10**: 2 sales, newest 2025-10-01 at $3,000
+- **PSA 9**: 7 sales, newest 2026-11-17 at $250
+- **PSA 8**: 4 sales, newest 2026-11-03 at $70
+- **PSA 7**: 2 sales, newest 2026-08-12 at $36
+- **PSA 6**: 3 sales, newest 2026-10-05 at $35
+- **PSA 5**: 2 sales, newest 2026-11-08 at $23
+- **PSA 4**: 1 sale, newest 2026-08-16 at $14
+- **CGC 9**: 1 sale, newest 2026-02-01 at $35
+- **CGC 8**: 1 sale, newest 2026-09-13 at $37
+- **CGC 6**: 1 sale, newest 2026-11-15 at $20
 - **CGC Pristine 10**: 1 sale, newest 2025-09-13 at $375
 
 ## 1995 Pokémon Japanese Topsun Blue Back Kadabra #64
@@ -22076,9 +22084,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2024-08-03 at $93
 
 ## 2001 Pokémon Japanese VS Series Karen's Tyranitar #90 Holo
-`karen-s-tyranitar-japanese-vs-series-holo-90` · checked 2026-12-05 · -
+`karen-s-tyranitar-japanese-vs-series-holo-90` · checked 2026-12-13 · https://alt.xyz/itm/84ac59ce-fab2-4287-a6fa-e0dba8878a29/sold
 
-- **PSA 10**: 2 sales, newest 2025-12-21 at $707
+- **PSA 10**: 14 sales, newest 2026-12-08 at $2,000
+- **PSA 9**: 16 sales, newest 2026-12-01 at $650
+- **PSA 8**: 15 sales, newest 2026-11-24 at $399
+- **PSA 7**: 13 sales, newest 2026-11-12 at $380
+- **PSA 6**: 3 sales, newest 2026-07-22 at $200
+- **PSA 5**: 5 sales, newest 2026-11-11 at $233
+- **PSA 3**: 1 sale, newest 2026-12-11 at $211
+- **PSA 2**: 2 sales, newest 2026-10-09 at $450
+- **CGC 10**: 2 sales, newest 2026-11-01 at $1,170
+- **CGC 9**: 3 sales, newest 2026-08-02 at $590
+- **CGC 8.5**: 2 sales, newest 2026-11-11 at $405
+- **CGC 8**: 2 sales, newest 2026-11-01 at $500
+- **CGC 7**: 3 sales, newest 2026-11-18 at $300
+- **BGS 10**: 2 sales, newest 2026-08-23 at $3,840
+- **BGS 9.5**: 6 sales, newest 2026-10-30 at $910
+- **BGS 9**: 1 sale, newest 2026-05-02 at $450
+- **BGS 8.5**: 2 sales, newest 2026-09-22 at $350
+- **BGS 6.5**: 1 sale, newest 2026-11-15 at $194
+- **CGC 4.5**: 1 sale, newest 2026-05-01 at $150
+- **CGC Pristine 10**: 4 sales, newest 2026-10-25 at $2,760
 
 ## 2001 Pokémon Japanese VS Series Morty's Murkrow #25 Holo
 `morty-s-murkrow-japanese-vs-series-holo-25` · checked 2026-12-12 · https://alt.xyz/itm/9669d3cc-ee1a-4e3f-b75d-6d47fa01b912/sold
