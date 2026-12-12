@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 290631 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 290753 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -41065,10 +41065,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-05-24 at $1,293
 
 ## 2005 Pokémon Japanese Mirage Forest Gold Star Registeel #076 Holo Unlimited
-`registeel-japanese-mirage-forest-gold-star-076` · checked 2026-12-05 · -
+`registeel-japanese-mirage-forest-gold-star-076` · checked 2026-12-12 · https://alt.xyz/itm/b84afe5a-1539-4638-9d78-d787cac946e8/sold
 
-- **PSA 5**: 1 sale, newest 2026-05-09 at $900
-- **PSA 1**: 1 sale, newest 2026-11-06 at $1,675
+- **PSA 10**: 16 sales, newest 2026-12-01 at $15,300
+- **PSA 9**: 8 sales, newest 2026-11-12 at $2,520
+- **PSA 8**: 2 sales, newest 2026-12-06 at $2,392
+- **PSA 7**: 1 sale, newest 2026-01-13 at $699
+- **PSA 6**: 1 sale, newest 2025-12-25 at $431
+- **BGS 8.5**: 1 sale, newest 2026-04-29 at $1,200
+- **PSA 8.5**: 1 sale, newest 2026-04-25 at $2,030
+- **TAG 2**: 1 sale, newest 2026-10-15 at $750
 
 ## 2005 Pokémon POP Series 2 Celebi ex #17 Holo
 `celebi-ex-pop-series-2-holo-17` · checked 2026-12-11 · https://alt.xyz/itm/a30429ff-d40c-4b70-8466-efbd34e7b1c1/sold
@@ -59593,10 +59599,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 15 sales, newest 2026-11-21 at $85
 
 ## 2025 Pokémon Japanese White Flare Reshiram ex #168 SAR
-`reshiram-ex-sar-japanese-white-flare-168` · checked 2026-12-07 · -
+`reshiram-ex-sar-japanese-white-flare-168` · checked 2026-12-12 · https://alt.xyz/itm/f521f850-070c-4c15-854a-6215df96972f/sold
 
-- **CGC 10**: 1 sale, newest 2026-12-02 at $95
-- **CGC Pristine 10**: 1 sale, newest 2026-11-30 at $192
+- **PSA 10**: 15 sales, newest 2026-12-08 at $155
+- **PSA 9**: 15 sales, newest 2026-11-25 at $110
+- **PSA 8**: 2 sales, newest 2026-09-13 at $120
+- **PSA 1**: 2 sales, newest 2026-11-24 at $100
+- **CGC 10**: 15 sales, newest 2026-12-01 at $95
+- **CGC 9.5**: 1 sale, newest 2026-05-17 at $101
+- **CGC 9**: 4 sales, newest 2026-11-18 at $125
+- **CGC 8**: 2 sales, newest 2026-01-12 at $90
+- **BGS 10**: 10 sales, newest 2026-08-16 at $209
+- **BGS 9.5**: 11 sales, newest 2026-11-23 at $135
+- **BGS 9**: 1 sale, newest 2026-07-04 at $90
+- **BGS Black Label 10**: 3 sales, newest 2026-06-07 at $6,100
+- **CGC Pristine 10**: 14 sales, newest 2026-12-07 at $114
 
 ## 2025 Pokémon Japanese White Flare Samurott #104 AR
 `samurott-ar-japanese-white-flare-104` · checked 2026-12-07 · -
