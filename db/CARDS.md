@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 278990 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 279068 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -53006,10 +53006,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS Black Label 10**: 1 sale, newest 2026-12-03 at $604
 
 ## 2021 Pokémon Japanese Skyscraping Perfection Golurk V #070/067 Full Art
-`golurk-v-japanese-skyscraping-perfection-full-art-070` · checked 2026-12-07 · -
+`golurk-v-japanese-skyscraping-perfection-full-art-070` · checked 2026-12-12 · https://alt.xyz/itm/cbf5c471-db25-4123-b016-4df750182ccf/sold
 
-- **PSA 10**: 1 sale, newest 2025-11-28 at $65
-- **BGS 10**: 1 sale, newest 2026-11-15 at $50
+- **PSA 10**: 17 sales, newest 2026-12-02 at $59
+- **PSA 9**: 3 sales, newest 2026-07-05 at $31
+- **PSA 8**: 1 sale, newest 2026-06-14 at $25
+- **CGC 10**: 2 sales, newest 2026-09-29 at $39
+- **BGS 10**: 3 sales, newest 2026-11-15 at $50
+- **BGS 9.5**: 2 sales, newest 2026-03-26 at $31
+- **CGC Pristine 10**: 5 sales, newest 2026-09-11 at $85
+- **PSA Authentic**: 1 sale, newest 2026-03-08 at $700
 
 ## 2021 Pokémon Japanese Skyscraping Perfection Lycanroc V #071/067 Full Art
 `lycanroc-v-japanese-skyscraping-perfection-full-art-071` · checked 2026-12-07 · -
@@ -53058,9 +53064,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 10**: 2 sales, newest 2026-06-27 at $31
 
 ## 2021 Pokémon Japanese VMAX Climax Gloria #276/184 Full Art
-`gloria-japanese-vmax-climax-full-art-276` · checked 2026-12-07 · -
+`gloria-japanese-vmax-climax-full-art-276` · checked 2026-12-12 · https://alt.xyz/itm/31057f70-6c3b-41b6-bd4e-c805d30037cc/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-03 at $58
+- **PSA 10**: 15 sales, newest 2026-12-08 at $49
+- **PSA 9**: 15 sales, newest 2026-12-11 at $18
+- **PSA 8**: 1 sale, newest 2026-05-30 at $47
+- **CGC 10**: 7 sales, newest 2026-11-29 at $25
+- **BGS 9.5**: 2 sales, newest 2026-04-26 at $27
+- **BGS Authentic**: 1 sale, newest 2026-04-02 at $50
+- **BGS Black Label 10**: 1 sale, newest 2026-11-28 at $1,393
+- **CGC Pristine 10**: 6 sales, newest 2026-10-04 at $62
 
 ## 2021 Pokémon Japanese VMAX Climax Pikachu V #222/184 CSR
 `pikachu-v-japanese-vmax-climax-csr-222` · checked 2026-12-07 · -
