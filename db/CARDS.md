@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 292995 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 293156 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -36513,10 +36513,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-09-27 at $12,600
 
 ## 2004 Pokémon POP Series 1 Swampert #5 Holo
-`swampert-pop-series-1-holo-5` · checked 2026-12-05 · -
+`swampert-pop-series-1-holo-5` · checked 2026-12-12 · https://alt.xyz/itm/e7bf2a10-5882-4447-9ad5-91a6305e93de/sold
 
-- **PSA 8**: 1 sale, newest 2026-10-12 at $569
-- **PSA 6**: 1 sale, newest 2026-10-04 at $55
+- **PSA 10**: 3 sales, newest 2026-12-06 at $21,099
+- **PSA 9**: 15 sales, newest 2026-11-05 at $910
+- **PSA 8**: 16 sales, newest 2026-11-16 at $211
+- **PSA 7**: 15 sales, newest 2026-11-29 at $100
+- **PSA 6**: 8 sales, newest 2026-10-04 at $55
+- **PSA 5**: 7 sales, newest 2026-08-26 at $28
+- **PSA 4**: 1 sale, newest 2026-01-30 at $17
+- **PSA 3**: 1 sale, newest 2026-06-14 at $23
+- **PSA 1**: 5 sales, newest 2026-10-11 at $100
+- **CGC 10**: 3 sales, newest 2026-11-06 at $981
+- **CGC 9**: 4 sales, newest 2026-11-22 at $174
+- **CGC 8.5**: 3 sales, newest 2026-06-14 at $113
+- **CGC 7**: 1 sale, newest 2026-09-30 at $60
+- **CGC 3**: 1 sale, newest 2026-11-22 at $20
+- **CGC 5**: 1 sale, newest 2026-10-19 at $35
+- **CGC 5.5**: 1 sale, newest 2026-08-09 at $6
+- **CGC 6.5**: 5 sales, newest 2026-09-06 at $19
+- **CGC 7.5**: 1 sale, newest 2026-05-16 at $35
+- **CGC Authentic**: 1 sale, newest 2026-11-29 at $20
 
 ## 2004 Pokémon POP Series 1 Tyranitar ex #17 Holo
 `tyranitar-ex-pop-series-1-holo-17` · checked 2026-12-05 · -
@@ -41210,15 +41227,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 2 sales, newest 2026-09-12 at $323
 
 ## 2005 Pokémon POP Series 2 Suicune #4 Holo
-`suicune-pop-series-2-holo-4` · checked 2026-12-07 · -
+`suicune-pop-series-2-holo-4` · checked 2026-12-12 · https://alt.xyz/itm/44139ca5-f459-4d51-b880-5c471103a525/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-19 at $78,000
-- **PSA 9**: 2 sales, newest 2026-11-02 at $1,920
-- **PSA 8**: 2 sales, newest 2026-11-16 at $252
-- **PSA 7**: 1 sale, newest 2026-12-02 at $300
-- **PSA 6**: 9 sales, newest 2026-09-28 at $90
+- **PSA 10**: 1 sale, newest 2026-10-18 at $78,000
+- **PSA 9**: 9 sales, newest 2026-11-01 at $1,920
+- **PSA 8**: 16 sales, newest 2026-11-15 at $420
+- **PSA 7**: 10 sales, newest 2026-12-02 at $300
+- **PSA 6**: 15 sales, newest 2026-11-29 at $87
 - **PSA 5**: 4 sales, newest 2026-11-27 at $45
+- **PSA 4**: 3 sales, newest 2026-09-25 at $50
 - **PSA 3**: 1 sale, newest 2026-10-13 at $54
+- **PSA 1**: 1 sale, newest 2026-08-24 at $55
+- **CGC 9**: 8 sales, newest 2026-10-17 at $570
+- **CGC 8.5**: 4 sales, newest 2026-11-12 at $155
+- **CGC 8**: 3 sales, newest 2026-10-07 at $145
+- **CGC 7**: 1 sale, newest 2026-05-14 at $20
+- **BGS 9**: 1 sale, newest 2026-11-16 at $828
+- **BGS 8**: 1 sale, newest 2025-12-18 at $20
+- **BGS 5.5**: 1 sale, newest 2026-11-19 at $30
+- **CGC 4**: 1 sale, newest 2026-08-02 at $22
+- **CGC 4.5**: 1 sale, newest 2026-11-01 at $76
+- **CGC 6**: 2 sales, newest 2026-05-25 at $18
+- **CGC 6.5**: 2 sales, newest 2026-11-29 at $31
+- **CGC 7.5**: 1 sale, newest 2026-07-21 at $27
+- **CGC Authentic**: 5 sales, newest 2026-10-09 at $39
 
 ## 2005 Pokémon POP Series 2 Tauros #5 Holo
 `tauros-pop-series-2-holo-5` · checked 2026-12-05 · -

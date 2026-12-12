@@ -6669,3 +6669,5 @@ starmie-v-astral-radiance-trainer-gallery-tg13 | ONEREAD-DONE | 2026-12-12 | rep
 steelix-ar-japanese-future-flash-74 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 107 from Alt; pop 27 grades
 steelix-heartgold-soulsilver-unleashed-87-holo | ONEREAD-DONE | 2026-12-12 | replaced 5 sales of the last 12 months with 90 from Alt; pop 32 grades
 suicune-ex-unseen-forces-gold-star-holo-115 | ONEREAD-DONE | 2026-12-12 | replaced 20 sales of the last 12 months with 228 from Alt; pop 54 grades
+suicune-pop-series-2-holo-4 | ONEREAD-DONE | 2026-12-12 | replaced 15 sales of the last 12 months with 86 from Alt; pop 33 grades
+swampert-pop-series-1-holo-5 | ONEREAD-DONE | 2026-12-12 | replaced 2 sales of the last 12 months with 92 from Alt; pop 32 grades
