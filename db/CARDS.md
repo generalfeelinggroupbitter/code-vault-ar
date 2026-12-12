@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 269458 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 269471 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -254,9 +254,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1**: 1 sale, newest 2026-04-08 at $46
 
 ## 1995 Pokémon Japanese Topsun Blue Back Machop #66
-`machop-japanese-topsun-blue-back-66` · checked 2026-12-05 · -
+`machop-japanese-topsun-blue-back-66` · checked 2026-12-12 · https://alt.xyz/itm/dab8c2ec-1aee-4045-a822-f3f2244bfc83/sold
 
-- **PSA 10**: 1 sale, newest 2026-01-23 at $322
+- **CGC 9.5**: 1 sale, newest 2026-02-01 at $43
+- **CGC 9**: 4 sales, newest 2026-11-05 at $48
+- **CGC 8**: 1 sale, newest 2026-11-22 at $18
 
 ## 1995 Pokémon Japanese Topsun Blue Back Magikarp #129
 `magikarp-japanese-topsun-blue-back-129` · checked 2026-12-05 · -
@@ -26252,9 +26254,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-04-03 at $49
 
 ## 2002 Pokémon Japanese Mysterious Mountains Magcargo #056 Holo (Unlimited)
-`magcargo-japanese-mysterious-mountains-holo-56` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
+`magcargo-japanese-mysterious-mountains-holo-56` · checked 2026-12-12 · Fanatics Collect, eBay (3-year), https://alt.xyz/itm/ea4e3bc1-9c6d-4c58-970e-759daeabeb92/sold
 
-- **CGC 8**: 1 sale, newest 2026-11-09 at $89
+- **PSA 10**: 5 sales, newest 2026-09-06 at $528
+- **PSA 9**: 3 sales, newest 2026-11-10 at $150
+- **CGC 8**: 1 sale, newest 2026-11-08 at $89
 
 ## 2002 Pokémon Japanese Mysterious Mountains Magcargo #056 Holo 1st Edition
 `magcargo-japanese-mysterious-mountains-1st-edition-holo-56` · checked 2026-12-10 · Fanatics Collect, eBay (3-year), https://alt.xyz/itm/526f2c77-dc91-48b4-b68b-767743e6d949/sold
