@@ -6305,3 +6305,5 @@ giveaway-shopping-pikachu-legend-promo-center-79 | ONEREAD-DONE | 2026-12-12 | r
 haunter-japanese-base-expansion-pack-1st-edition-41 | ONEREAD-DONE | 2026-12-12 | replaced 4 sales of the last 12 months with 47 from Alt; pop 20 grades
 kyoto-tea-party-pikachu-promo-center-325 | ONEREAD-DONE | 2026-12-12 | replaced 2 sales of the last 12 months with 81 from Alt; pop 19 grades
 latias-crown-zenith-gg20 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 143 from Alt; pop 28 grades
+lugia-v-sp-324-get-challenge-jp | ONEREAD-DONE | 2026-12-12 | replaced 115 sales of the last 12 months with 108 from Alt; pop 26 grades
+mareep-japanese-hgss-campaign-promo-holo-8 | ONEREAD-DONE | 2026-12-12 | replaced 2 sales of the last 12 months with 55 from Alt; pop 21 grades

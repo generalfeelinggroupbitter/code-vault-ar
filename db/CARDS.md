@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 274671 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 274717 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -49765,10 +49765,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 10 sales, newest 2026-10-11 at $410
 
 ## 2009 Pokémon Japanese HeartGold & SoulSilver Release Campaign Promo Mareep #8/L-P Holo
-`mareep-japanese-hgss-campaign-promo-holo-8` · checked 2026-12-05 · -
+`mareep-japanese-hgss-campaign-promo-holo-8` · checked 2026-12-12 · https://alt.xyz/itm/cdef8828-d34c-4f7e-adff-7d1ade57643a/sold
 
-- **PSA 10**: 1 sale, newest 2026-02-01 at $80
-- **PSA 9**: 1 sale, newest 2026-06-04 at $90
+- **PSA 10**: 16 sales, newest 2026-12-08 at $305
+- **PSA 9**: 13 sales, newest 2026-11-01 at $33
+- **PSA 8**: 1 sale, newest 2026-10-17 at $74
+- **PSA 7**: 2 sales, newest 2026-10-12 at $40
+- **CGC 10**: 8 sales, newest 2026-12-04 at $105
+- **CGC 9.5**: 1 sale, newest 2026-04-12 at $40
+- **CGC 9**: 4 sales, newest 2026-06-14 at $30
+- **CGC 8**: 2 sales, newest 2026-07-26 at $21
+- **CGC Authentic**: 1 sale, newest 2026-01-04 at $18
+- **CGC Pristine 10**: 7 sales, newest 2026-12-05 at $225
 
 ## 2009 Pokémon Japanese HeartGold & SoulSilver Release Campaign Promo Phanpy #9/L-P Holo
 `phanpy-japanese-hgss-campaign-promo-holo-9` · checked 2026-12-08 · -
@@ -53529,19 +53537,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 16 sales, newest 2026-11-13 at $22
 
 ## 2022 Pokémon Japanese Sword & Shield S-P Promo Lugia V #324 (Booster Box Bonus Pack)
-`lugia-v-sp-324-get-challenge-jp` · checked 2026-12-03 · Alt, eBay (3-year), Goldin, Fanatics
+`lugia-v-sp-324-get-challenge-jp` · checked 2026-12-12 · Alt, eBay (3-year), Goldin, Fanatics, https://alt.xyz/itm/baa42eac-90a1-41ae-b1c6-e1fa84f7bdeb/sold
 
-- **PSA 10**: 64 sales, newest 2026-12-02 at $129
-- **PSA 9**: 22 sales, newest 2026-12-01 at $45
-- **PSA 8**: 6 sales, newest 2026-11-15 at $20
-- **PSA 7**: 2 sales, newest 2026-08-01 at $38
+- **PSA 10**: 13 sales, newest 2026-12-06 at $128
+- **PSA 9**: 15 sales, newest 2026-12-09 at $38
+- **PSA 8**: 6 sales, newest 2026-11-15 at $21
+- **PSA 7**: 2 sales, newest 2026-08-01 at $31
 - **PSA 6**: 2 sales, newest 2025-09-07 at $20
-- **PSA 5**: 1 sale, newest 2026-02-20 at $10
-- **CGC 10**: 8 sales, newest 2026-11-07 at $75
-- **CGC 9.5**: 1 sale, newest 2025-12-15 at $20
-- **CGC 9**: 4 sales, newest 2026-12-02 at $24
-- **CGC 8**: 2 sales, newest 2026-10-12 at $20
-- **CGC Pristine 10**: 8 sales, newest 2026-11-10 at $61
+- **PSA 5**: 3 sales, newest 2026-07-16 at $23
+- **CGC 10**: 15 sales, newest 2026-12-07 at $52
+- **CGC 9.5**: 7 sales, newest 2026-11-01 at $18
+- **CGC 9**: 16 sales, newest 2026-12-02 at $24
+- **CGC 8.5**: 8 sales, newest 2026-11-01 at $17
+- **CGC 8**: 7 sales, newest 2026-11-01 at $14
+- **CGC Authentic**: 3 sales, newest 2026-05-21 at $30
+- **CGC Pristine 10**: 16 sales, newest 2026-11-10 at $61
 
 ## 2022 Pokémon Japanese VSTAR Universe Charizard V #013 Holo
 `charizard-v-japanese-vstar-universe-holo-013` · checked 2026-12-09 · https://alt.xyz/itm/b213faac-2a73-4209-bf85-9ec3ab1e82f7/sold
