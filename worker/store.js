@@ -3,9 +3,11 @@
 // POST /apple   Apple's App Store Server Notifications V2 (renewals, cancels, refunds). Set this URL in App Store Connect.
 // We never trust what the phone or the notification says: we ask Apple's own App Store Server API for the transaction,
 // then write the plan into Supabase's store_subs (my_plan reads it; its trigger gives referral rewards).
-// Needs secrets: SUPABASE_SERVICE_KEY, APPLE_ISSUER_ID, APPLE_KEY_ID, APPLE_PRIVATE_KEY (the In-App Purchase .p8 key text).
+// Needs 2 secrets: SUPABASE_SERVICE_KEY and APPLE_PRIVATE_KEY (the text of SubscriptionKey_TS573N3S6W.p8).
 const SUPA = "https://wtazmuoonyggaetezkqs.supabase.co", SUPA_KEY = "sb_publishable_lxwDW-ktr8mq2HKGNM7YvQ_5kNm3UPP";
 const BUNDLE = "com.generalfeeling.codevault";
+// not secret: which In-App Purchase key and which App Store Connect account (12 Dec 2026). The key itself is the APPLE_PRIVATE_KEY secret.
+const ISSUER = "be29b480-cf5a-4be4-a2e7-5d5a483e3ba2", KEY_ID = "TS573N3S6W";
 const TIER = { "codevault.plus.monthly": "plus", "codevault.unlimited.monthly": "unlimited" };
 const ORIGINS = ["https://generalfeelinggroupbitter.github.io", "capacitor://localhost", "https://localhost"];
 
@@ -17,8 +19,8 @@ async function appleToken(env) {   // a 20-minute App Store Server API token, si
   const pem = env.APPLE_PRIVATE_KEY.replace(/-----[^-]+-----/g, "").replace(/\s+/g, "");
   const key = await crypto.subtle.importKey("pkcs8", Uint8Array.from(atob(pem), (c) => c.charCodeAt(0)), { name: "ECDSA", namedCurve: "P-256" }, false, ["sign"]);
   const now = Math.floor(Date.now() / 1000);
-  const head = b64uStr(JSON.stringify({ alg: "ES256", kid: env.APPLE_KEY_ID, typ: "JWT" }));
-  const body = b64uStr(JSON.stringify({ iss: env.APPLE_ISSUER_ID, iat: now, exp: now + 1200, aud: "appstoreconnect-v1", bid: BUNDLE }));
+  const head = b64uStr(JSON.stringify({ alg: "ES256", kid: env.APPLE_KEY_ID || KEY_ID, typ: "JWT" }));
+  const body = b64uStr(JSON.stringify({ iss: env.APPLE_ISSUER_ID || ISSUER, iat: now, exp: now + 1200, aud: "appstoreconnect-v1", bid: BUNDLE }));
   const sig = await crypto.subtle.sign({ name: "ECDSA", hash: "SHA-256" }, key, new TextEncoder().encode(head + "." + body));
   return head + "." + body + "." + b64u(sig);
 }
