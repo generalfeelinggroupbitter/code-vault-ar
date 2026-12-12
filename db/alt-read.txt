@@ -6485,3 +6485,5 @@ kyogre-ex-delta-species-gold-star-112 | ONEREAD-DONE | 2026-12-12 | replaced 18 
 kyogre-japanese-holon-research-tower-gold-star-028 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 16 from Alt; pop 18 grades
 kyogre-japanese-holon-research-tower-gold-star-1st-edition-028 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 59 from Alt; pop 36 grades
 kyurem-ex-sar-japanese-black-bolt-168 | ONEREAD-DONE | 2026-12-12 | replaced 2 sales of the last 12 months with 76 from Alt; pop 18 grades
+lacey-stellar-crown-special-illustration-rare-172 | ONEREAD-DONE | 2026-12-12 | replaced 0 sales of the last 12 months with 58 from Alt; pop 24 grades
+latias-ex-japanese-paradise-dragona-87 | ONEREAD-DONE | 2026-12-12 | replaced 4 sales of the last 12 months with 85 from Alt; pop 23 grades

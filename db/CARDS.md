@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 282032 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 282171 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -56448,11 +56448,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-12-04 at $52
 
 ## 2024 Pokémon Japanese Paradise Dragona Latias ex #87
-`latias-ex-japanese-paradise-dragona-87` · checked 2026-12-07 · -
+`latias-ex-japanese-paradise-dragona-87` · checked 2026-12-12 · https://alt.xyz/itm/a8f34767-66f0-4800-837f-c9e2e8329545/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-04 at $183
-- **CGC 10**: 1 sale, newest 2024-12-09 at $114
-- **CGC Pristine 10**: 1 sale, newest 2024-11-12 at $152
+- **PSA 10**: 19 sales, newest 2026-12-08 at $148
+- **PSA 9**: 16 sales, newest 2026-11-22 at $46
+- **PSA 8**: 2 sales, newest 2026-10-31 at $160
+- **CGC 10**: 17 sales, newest 2026-11-29 at $79
+- **CGC 9.5**: 1 sale, newest 2025-12-26 at $95
+- **CGC 9**: 1 sale, newest 2026-03-15 at $129
+- **BGS 10**: 6 sales, newest 2026-10-10 at $360
+- **BGS 9.5**: 12 sales, newest 2026-07-27 at $180
+- **CGC Pristine 10**: 17 sales, newest 2026-09-28 at $240
 
 ## 2024 Pokémon Japanese Paradise Dragona Latios #70 AR
 `latios-ar-japanese-paradise-dragona-70` · checked 2026-12-07 · -
@@ -57095,9 +57101,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 10**: 1 sale, newest 2026-11-26 at $17
 
 ## 2024 Pokémon Stellar Crown Lacey #172 Special Illustration Rare
-`lacey-stellar-crown-special-illustration-rare-172` · checked 2026-12-07 · -
+`lacey-stellar-crown-special-illustration-rare-172` · checked 2026-12-12 · https://alt.xyz/itm/677ab129-5ffe-4336-8ff3-2c7526ebe7ed/sold
 
-- **PSA 10**: 3 sales, newest 2025-06-01 at $63
+- **PSA 10**: 17 sales, newest 2026-11-24 at $89
+- **PSA 9**: 14 sales, newest 2026-12-08 at $20
+- **PSA 8**: 6 sales, newest 2026-09-25 at $30
+- **CGC 10**: 12 sales, newest 2026-11-10 at $28
+- **CGC 9**: 5 sales, newest 2026-11-25 at $20
+- **CGC 7**: 1 sale, newest 2026-06-30 at $12
+- **BGS 9.5**: 1 sale, newest 2026-07-19 at $20
+- **BGS 9**: 1 sale, newest 2026-07-01 at $15
+- **CGC Authentic**: 1 sale, newest 2026-02-01 at $14
+- **CGC Pristine 10**: 3 sales, newest 2026-07-28 at $41
 
 ## 2024 Pokémon Stellar Crown Squirtle #148 Special Illustration Rare
 `squirtle-stellar-crown-special-illustration-rare-148` · checked 2026-12-07 · -
