@@ -6559,3 +6559,15 @@ mudkip-japanese-rocket-gang-strikes-back-gold-star-1st-edition-033 | ONEREAD-DON
 mudkip-pop-series-4-holo-11 | ONEREAD-DONE | 2026-12-12 | replaced 2 sales of the last 12 months with 37 from Alt; pop 21 grades
 munchlax-diamond-pearl-reverse-holo-33 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 8 from Alt; pop 15 grades
 munkidori-ex-shrouded-fable-special-illustration-rare-091 | ONEREAD-DONE | 2026-12-12 | replaced 0 sales of the last 12 months with 47 from Alt; pop 20 grades
+jolteon-pop-series-3-holo-3 | MACHINE-FAIL | 2026-12-12 | no sales on https://alt.xyz/itm/4e414b2e-0c43-4c3d-bc73-c19932ac96d5/sold
+kyogre-ex-corocoro-promo-001-adv-p | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: 2003 Pokemon Advanced Promo Japanese Corocoro Comic Kyogre Ex #001ADVP (x3)
+kyogre-japanese-shiny-star-v-amazing-rare-036 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
+latios-ar-japanese-paradise-dragona-70 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: 2019 Pokemon Sun and Moon Dream League Japanese Vileplume Gx #003 / 2016 Pokemon XY Evolutions M Blastoise Ex #22 / 2026 Pokemon 30c En-30th Celebration Pikachu Rare Pikachu #51
+luxray-japanese-diamond-pearl-space-time-creation-holo | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
+machamp-bandai-carddass-vending-1996-green-prism | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: 1996 Pokemon Bandai Carddass Japanese Prism Machamp #068
+meowth-japanese-base-expansion-pack-29 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: 2001 Pokemon Base Expansion Pack Japanese 1st Edition Meowth #029 (x3)
+mew-vmax-japanese-fusion-arts-holo-040 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
+minun-pop-series-3-holo-4 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
+mismagius-diamond-pearl-reverse-holo-10 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: 2025 Pokemon Scarlet and Violet Gem Pack Volume 3 Simplified Chinese Mismagius #0907 / 2008 Pokemon Diamond and Pearl Stormfront Reverse Holo Mismagius #7
+misty-s-tentacruel-japanese-hanada-city-gym-deck-73-holo | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: 1998 Gym Booster 1: Leaders' Stadium Japanese Holo (No Rarity) Hanada City Gym Deck Misty's Tentacruel / 1998 Pokemon Gym 1 Leader's Stadium Japanese Holo Misty's Tentacruel #073
+moltres-bandai-carddass-vending-1996-red-prism | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
