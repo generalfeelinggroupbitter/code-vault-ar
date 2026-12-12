@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 294497 verified sales. Updated 2026-12-13. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 294801 verified sales. Updated 2026-12-13. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19696,29 +19696,45 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 5 sales, newest 2026-10-07 at $247
 
 ## 2000 Pokémon Wizards Black Star Promo #13 Venusaur Holo (TCG Strategy Guide)
-`venusaur-wizards-black-star-promo-13-holo` · checked 2026-12-07 · Alt, Fanatics Collect, Goldin, eBay (3-year), Heritage
+`venusaur-wizards-black-star-promo-13-holo` · checked 2026-12-13 · Alt, Fanatics Collect, Goldin, eBay (3-year), Heritage, https://alt.xyz/itm/8fec7820-f4b7-4b86-b3fe-8e354688150d/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-30 at $246,440
-- **PSA 9**: 2 sales, newest 2026-10-01 at $4,500
-- **PSA 8**: 4 sales, newest 2026-11-29 at $600
-- **PSA 7**: 5 sales, newest 2026-12-01 at $290
-- **PSA 6**: 1 sale, newest 2026-11-30 at $200
-- **PSA 5**: 1 sale, newest 2026-11-02 at $174
-- **PSA 4**: 1 sale, newest 2026-08-10 at $89
-- **PSA 3**: 1 sale, newest 2026-10-19 at $110
-- PSA 2: *none found*
-- **PSA 1**: 1 sale, newest 2026-11-19 at $155
-- **CGC 9.5**: 1 sale, newest 2025-04-09 at $1,000
-- **CGC 9**: 8 sales, newest 2026-06-07 at $444
-- **CGC 8.5**: 5 sales, newest 2025-05-21 at $209
-- **CGC 8**: 4 sales, newest 2026-10-26 at $324
-- **CGC 7**: 1 sale, newest 2026-10-19 at $222
-- **BGS 9**: 1 sale, newest 2026-10-19 at $1,620
-- **Raw**: 6 sales, newest 2026-03-02 at $140
-- **CGC 4**: 1 sale, newest 2026-09-24 at $189
-- **CGC 6**: 1 sale, newest 2026-11-02 at $162
-- **CGC 7.5**: 4 sales, newest 2026-11-23 at $228
-- **CGC Authentic**: 1 sale, newest 2026-11-16 at $150
+- **PSA 10**: 2 sales, newest 2026-10-25 at $427,000
+- **PSA 9**: 14 sales, newest 2026-11-27 at $5,800
+- **PSA 8**: 14 sales, newest 2026-12-04 at $550
+- **PSA 7**: 17 sales, newest 2026-12-06 at $350
+- **PSA 6**: 12 sales, newest 2026-12-06 at $200
+- **PSA 5**: 15 sales, newest 2026-12-10 at $158
+- **PSA 4**: 15 sales, newest 2026-11-04 at $123
+- **PSA 3**: 13 sales, newest 2026-12-07 at $86
+- **PSA 2**: 6 sales, newest 2026-11-13 at $90
+- **PSA 1**: 10 sales, newest 2026-11-19 at $155
+- **CGC 10**: 1 sale, newest 2026-11-19 at $8,105
+- **CGC 9.5**: 4 sales, newest 2026-12-03 at $1,800
+- **CGC 9**: 23 sales, newest 2026-12-11 at $750
+- **CGC 8.5**: 21 sales, newest 2026-11-16 at $272
+- **CGC 8**: 15 sales, newest 2026-12-10 at $203
+- **CGC 7**: 4 sales, newest 2026-10-18 at $222
+- **BGS 9**: 6 sales, newest 2026-11-23 at $898
+- **BGS 8.5**: 1 sale, newest 2026-10-27 at $595
+- **BGS 8**: 1 sale, newest 2026-12-06 at $367
+- **Raw**: 5 sales, newest 2025-02-10 at $122
+- **BGS 6.5**: 1 sale, newest 2026-01-29 at $83
+- **BGS 7**: 1 sale, newest 2026-04-05 at $156
+- **CGC 2**: 1 sale, newest 2026-10-05 at $100
+- **CGC 3**: 1 sale, newest 2026-05-17 at $90
+- **CGC 3.5**: 1 sale, newest 2026-10-05 at $125
+- **CGC 4**: 1 sale, newest 2026-09-23 at $189
+- **CGC 4.5**: 5 sales, newest 2026-08-31 at $82
+- **CGC 5**: 2 sales, newest 2026-03-02 at $120
+- **CGC 5.5**: 4 sales, newest 2026-11-29 at $118
+- **CGC 6**: 5 sales, newest 2026-12-03 at $180
+- **CGC 6.5**: 5 sales, newest 2026-08-27 at $195
+- **CGC 7.5**: 16 sales, newest 2026-11-22 at $228
+- **CGC Authentic**: 2 sales, newest 2026-11-15 at $150
+- **PSA 1.5**: 1 sale, newest 2026-05-04 at $35
+- **PSA 7.5**: 2 sales, newest 2026-09-29 at $350
+- **PSA 8.5**: 2 sales, newest 2026-10-26 at $750
+- **SGC 8**: 1 sale, newest 2026-03-22 at $247
 
 ## 2000 Pokémon Wizards Black Star Promo #15 Cool Porygon Holo (Stadium N64)
 `cool-porygon-wizards-black-star-promo-15-holo` · checked 2026-12-11 · Alt, Fanatics Collect, Goldin, eBay (3-year), https://alt.xyz/itm/80061693-03ea-44f7-8f79-b0dbde370074/sold
@@ -56571,10 +56587,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2026-03-26 at $59
 
 ## 2023 Pokémon Japanese Pokémon Card 151 Venusaur ex #200/165 SAR
-`venusaur-ex-sar-japanese-151-200` · checked 2026-12-07 · -
+`venusaur-ex-sar-japanese-151-200` · checked 2026-12-13 · https://alt.xyz/itm/5c7b4529-9044-4747-a635-98ab5062d7ba/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-05 at $150
-- **CGC Pristine 10**: 1 sale, newest 2026-12-06 at $125
+- **PSA 10**: 14 sales, newest 2026-12-11 at $165
+- **PSA 9**: 13 sales, newest 2026-12-07 at $90
+- **PSA 8**: 8 sales, newest 2026-09-03 at $95
+- **PSA 7**: 1 sale, newest 2026-04-19 at $125
+- **PSA 5**: 1 sale, newest 2026-03-01 at $53
+- **CGC 10**: 16 sales, newest 2026-12-05 at $125
+- **CGC 9.5**: 3 sales, newest 2026-06-10 at $95
+- **CGC 9**: 11 sales, newest 2026-12-11 at $70
+- **CGC 8.5**: 1 sale, newest 2026-06-14 at $113
+- **CGC 8**: 4 sales, newest 2026-11-15 at $29
+- **BGS 10**: 5 sales, newest 2026-09-23 at $294
+- **BGS 9.5**: 13 sales, newest 2026-11-04 at $91
+- **CGC Authentic**: 1 sale, newest 2026-04-01 at $99
+- **CGC Pristine 10**: 16 sales, newest 2026-12-01 at $244
+- **SGC 10**: 1 sale, newest 2026-04-14 at $133
 
 ## 2023 Pokémon Japanese Pokémon Card 151 Wartortle #171/165 AR
 `wartortle-ar-japanese-151-171` · checked 2026-12-12 · https://alt.xyz/itm/ea1b4dec-249c-4af1-9840-fe358d038d48/sold

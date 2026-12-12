@@ -6714,3 +6714,5 @@ vaporeon-ex-prismatic-evolutions-special-illustration-rare-149 | ONEREAD-DONE | 
 vaporeon-japanese-world-champions-pack-gold-star-015 | ONEREAD-DONE | 2026-12-13 | replaced 1 sales of the last 12 months with 5 from Alt; pop 8 grades
 vaporeon-pop-series-3-holo-6 | ONEREAD-DONE | 2026-12-13 | replaced 11 sales of the last 12 months with 90 from Alt; pop 32 grades
 venusaur-bandai-carddass-vending-1996-green-prism-3 | ONEREAD-DONE | 2026-12-13 | replaced 0 sales of the last 12 months with 57 from Alt; pop 25 grades
+venusaur-ex-sar-japanese-151-200 | ONEREAD-DONE | 2026-12-13 | replaced 2 sales of the last 12 months with 108 from Alt; pop 25 grades
+venusaur-wizards-black-star-promo-13-holo | ONEREAD-DONE | 2026-12-13 | replaced 29 sales of the last 12 months with 227 from Alt; pop 48 grades
