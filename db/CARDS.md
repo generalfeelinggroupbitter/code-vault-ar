@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 286344 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 286489 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -58705,9 +58705,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 16 sales, newest 2026-12-11 at $49
 
 ## 2025 Pokémon Japanese Heat Wave Arena Misty's Lapras #72 AR
-`misty-s-lapras-ar-japanese-heat-wave-arena-72` · checked 2026-12-07 · -
+`misty-s-lapras-ar-japanese-heat-wave-arena-72` · checked 2026-12-12 · https://alt.xyz/itm/50e736d9-fd5e-472c-83a3-b591d0fae5cf/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-06 at $60
+- **PSA 10**: 16 sales, newest 2026-12-11 at $80
+- **PSA 9**: 15 sales, newest 2026-12-06 at $18
+- **PSA 8**: 11 sales, newest 2026-11-29 at $17
+- **PSA 7**: 1 sale, newest 2026-02-15 at $23
+- **PSA 6**: 2 sales, newest 2026-05-28 at $17
+- **CGC 10**: 14 sales, newest 2026-12-03 at $31
+- **CGC 9.5**: 16 sales, newest 2026-10-16 at $25
+- **CGC 9**: 16 sales, newest 2026-12-06 at $8
+- **CGC 8.5**: 16 sales, newest 2026-11-08 at $10
+- **CGC 8**: 6 sales, newest 2026-11-18 at $12
+- **BGS 10**: 4 sales, newest 2026-10-07 at $63
+- **BGS 9.5**: 10 sales, newest 2026-10-14 at $25
+- **CGC Authentic**: 5 sales, newest 2026-09-26 at $20
+- **CGC Pristine 10**: 14 sales, newest 2026-12-04 at $38
 
 ## 2025 Pokémon Japanese Heat Wave Arena Misty's Psyduck #71 AR
 `misty-s-psyduck-ar-japanese-heat-wave-arena-71` · checked 2026-12-07 · -
