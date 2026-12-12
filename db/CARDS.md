@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 276303 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 276459 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -56446,9 +56446,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8.5**: 1 sale, newest 2026-08-23 at $12
 
 ## 2024 Pokémon Stellar Crown Dachsbun ex #169 Special Illustration Rare
-`dachsbun-ex-stellar-crown-special-illustration-rare-169` · checked 2026-12-07 · -
+`dachsbun-ex-stellar-crown-special-illustration-rare-169` · checked 2026-12-12 · https://alt.xyz/itm/2fa2da6b-351f-45c3-ba83-af05020273ef/sold
 
-- **PSA 10**: 9 sales, newest 2025-04-02 at $100
+- **PSA 10**: 23 sales, newest 2026-12-08 at $160
+- **PSA 9**: 15 sales, newest 2026-12-07 at $75
+- **PSA 8**: 13 sales, newest 2026-11-18 at $60
+- **PSA 7**: 1 sale, newest 2026-03-06 at $35
+- **CGC 10**: 16 sales, newest 2026-11-29 at $55
+- **CGC 9.5**: 9 sales, newest 2026-12-06 at $43
+- **CGC 9**: 16 sales, newest 2026-11-25 at $55
+- **BGS 9.5**: 4 sales, newest 2026-05-13 at $89
+- **BGS 9**: 3 sales, newest 2026-10-06 at $50
+- **CGC Authentic**: 1 sale, newest 2026-09-13 at $42
+- **CGC Pristine 10**: 1 sale, newest 2026-04-04 at $150
+- **PSA 8.5**: 1 sale, newest 2026-04-17 at $60
 
 ## 2024 Pokémon Stellar Crown Galvantula ex #168 Special Illustration Rare
 `galvantula-ex-stellar-crown-special-illustration-rare-168` · checked 2026-12-07 · -
@@ -57210,9 +57221,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2026-01-23 at $31
 
 ## 2025 Pokémon Japanese Heat Wave Arena Cynthia's Garchomp ex #80 SR
-`cynthia-s-garchomp-ex-sr-japanese-heat-wave-arena-80` · checked 2026-12-07 · -
+`cynthia-s-garchomp-ex-sr-japanese-heat-wave-arena-80` · checked 2026-12-12 · https://alt.xyz/itm/b7dd976e-b30c-44b1-9e66-e8483b35caa4/sold
 
-- **CGC Pristine 10**: 1 sale, newest 2026-12-03 at $55
+- **PSA 10**: 16 sales, newest 2026-12-08 at $32
+- **PSA 9**: 7 sales, newest 2026-10-02 at $45
+- **PSA 8**: 1 sale, newest 2026-02-05 at $14
+- **PSA 5**: 1 sale, newest 2026-11-12 at $56
+- **CGC 10**: 16 sales, newest 2026-11-07 at $28
+- **CGC 9.5**: 2 sales, newest 2026-05-07 at $12
+- **CGC 9**: 3 sales, newest 2026-08-31 at $10
+- **CGC 8**: 3 sales, newest 2026-04-09 at $8
+- **CGC Pristine 10**: 14 sales, newest 2026-12-03 at $55
 
 ## 2025 Pokémon Japanese Heat Wave Arena Cynthia's Garchomp ex #87 SAR
 `cynthia-s-garchomp-ex-sar-japanese-heat-wave-arena-87` · checked 2026-12-11 · https://alt.xyz/itm/9d769741-1afd-4a18-b82e-cd3b4f38c7b8/sold
