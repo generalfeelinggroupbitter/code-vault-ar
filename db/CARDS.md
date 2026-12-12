@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 289267 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 289384 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -51060,14 +51060,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **Raw**: 5 sales, newest 2026-10-25 at $1,525
 
 ## 2010 Pokémon HeartGold & SoulSilver #10 Raichu Holo
-`raichu-heartgold-soulsilver-holo-10` · checked 2026-12-08 · -
+`raichu-heartgold-soulsilver-holo-10` · checked 2026-12-12 · https://alt.xyz/itm/57ec0516-a7da-432e-93e4-1f27a96a0a57/sold
 
-- **PSA 10**: 2 sales, newest 2026-04-03 at $2,287
-- **PSA 9**: 8 sales, newest 2026-11-15 at $420
+- **PSA 10**: 3 sales, newest 2026-12-03 at $22,763
+- **PSA 9**: 7 sales, newest 2026-11-15 at $420
 - **PSA 8**: 8 sales, newest 2026-09-07 at $139
+- **PSA 7**: 4 sales, newest 2026-12-07 at $70
+- **PSA 6**: 1 sale, newest 2026-04-21 at $34
+- **PSA 1**: 1 sale, newest 2026-10-12 at $130
 - **CGC 9**: 5 sales, newest 2026-11-16 at $158
 - **CGC 8.5**: 3 sales, newest 2026-11-16 at $128
 - **CGC 8**: 5 sales, newest 2026-11-16 at $78
+- **CGC 7**: 1 sale, newest 2026-10-22 at $49
 - **BGS 8.5**: 1 sale, newest 2026-11-29 at $103
 
 ## 2010 Pokémon HeartGold & SoulSilver #10 Raichu Reverse Holo
@@ -58219,9 +58223,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2026-10-04 at $21
 
 ## 2024 Pokémon Temporal Forces Raging Bolt ex #208 Special Illustration Rare
-`raging-bolt-ex-temporal-forces-special-illustration-rare-208` · checked 2026-12-07 · -
+`raging-bolt-ex-temporal-forces-special-illustration-rare-208` · checked 2026-12-12 · https://alt.xyz/itm/ba3e2db5-a9fb-4218-9b02-9a674e4e777f/sold
 
-- **PSA 10**: 36 sales, newest 2026-05-18 at $295
+- **PSA 10**: 46 sales, newest 2026-12-08 at $185
+- **PSA 9**: 15 sales, newest 2026-12-06 at $50
+- **PSA 8**: 15 sales, newest 2026-11-18 at $36
+- **PSA 7**: 3 sales, newest 2026-03-28 at $60
+- **CGC 10**: 16 sales, newest 2026-12-03 at $105
+- **CGC 9.5**: 9 sales, newest 2026-08-15 at $100
+- **CGC 9**: 16 sales, newest 2026-10-04 at $36
+- **CGC 8.5**: 6 sales, newest 2026-10-06 at $55
+- **CGC 8**: 4 sales, newest 2026-07-05 at $62
+- **CGC 7**: 1 sale, newest 2026-06-03 at $55
+- **BGS 9.5**: 5 sales, newest 2026-08-12 at $66
+- **BGS 9**: 2 sales, newest 2026-07-28 at $29
+- **CGC Pristine 10**: 7 sales, newest 2026-11-05 at $400
+- **PSA 8.5**: 1 sale, newest 2026-03-01 at $55
 
 ## 2024 Pokémon Temporal Forces Raging Bolt ex #218 Gold Rare
 `raging-bolt-ex-temporal-forces-gold-rare-218` · checked 2026-12-07 · -

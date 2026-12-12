@@ -442,3 +442,6 @@ moltres-majestic-dawn-holo-10 | PSA 10 | $200 | 2026-01-11 | Alt-reported eBay (
 ninetales-ar-japanese-ruler-of-the-black-flame-110 | CGC 7.5 | $2 | 2026-11-02 | Alt-reported eBay (auction) | grade median $9 | OPEN
 pikachu-ex-rr-japanese-super-electric-breaker-033 | CGC 10 | $4 | 2026-12-08 | Alt-reported eBay (auction) | grade median $17 | OPEN
 porygon-z-lv-x-majestic-dawn-100-holo | PSA 8 | $103 | 2026-01-18 | Alt-reported eBay (auction) | grade median $542 | OPEN
+raichu-heartgold-soulsilver-holo-10 | CGC 8.5 | $25 | 2026-01-07 | Alt-reported PWCC/Fanatics Collect (best offer) | grade median $128 | OPEN
+raichu-heartgold-soulsilver-holo-10 | PSA 7 | $11 | 2025-12-19 | Alt-reported eBay (auction) | grade median $52 | OPEN
+raichu-heartgold-soulsilver-holo-10 | CGC 8 | $16 | 2025-12-14 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $78 | OPEN

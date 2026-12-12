@@ -6599,3 +6599,5 @@ porygon-z-lv-x-majestic-dawn-100-holo | ONEREAD-DONE | 2026-12-12 | replaced 44 
 professor-sada-vitality-sar-japanese-ancient-roar-91 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 27 from Alt; pop 16 grades
 radiant-jirachi-japanese-incandescent-arcana-045 | ONEREAD-DONE | 2026-12-12 | replaced 2 sales of the last 12 months with 67 from Alt; pop 21 grades
 raging-bolt-ex-sar-japanese-wild-force-95 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 67 from Alt; pop 21 grades
+raging-bolt-ex-temporal-forces-special-illustration-rare-208 | ONEREAD-DONE | 2026-12-12 | replaced 4 sales of the last 12 months with 114 from Alt; pop 27 grades
+raichu-heartgold-soulsilver-holo-10 | ONEREAD-DONE | 2026-12-12 | replaced 32 sales of the last 12 months with 39 from Alt; pop 26 grades
