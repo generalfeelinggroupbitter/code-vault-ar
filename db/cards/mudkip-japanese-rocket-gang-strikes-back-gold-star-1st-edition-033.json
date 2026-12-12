@@ -24,37 +24,193 @@
   "Heritage",
   "eBay"
  ],
- "asOf": "2026-12-05",
+ "asOf": "2026-12-12",
  "sales": [
   {
-   "d": "2026-11-25",
-   "g": "PSA 7",
-   "usd": 7588.0,
-   "v": "eBay (auction)"
-  },
-  {
-   "d": "2026-11-09",
+   "d": "2026-11-08",
    "g": "PSA 8",
    "usd": 10500,
-   "v": "Fanatics (auction, with buyer's premium)"
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-01",
+   "g": "PSA 9",
+   "usd": 17400,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-18",
+   "g": "PSA 8",
+   "usd": 15600,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-18",
+   "g": "PSA 9",
+   "usd": 18600,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-15",
+   "g": "PSA 10",
+   "usd": 106001,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-10-09",
+   "g": "PSA 9",
+   "usd": 26300,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-27",
+   "g": "PSA 4",
+   "usd": 7200,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-25",
+   "g": "PSA 2",
+   "usd": 4500,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-09-05",
+   "g": "PSA 2",
+   "usd": 2850,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-08-26",
+   "g": "PSA 6",
+   "usd": 4299,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-08-21",
+   "g": "PSA 10",
+   "usd": 48000,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-08-15",
+   "g": "PSA 2",
+   "usd": 2205,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-08-13",
+   "g": "PSA 9",
+   "usd": 13000,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-08-10",
+   "g": "PSA 6",
+   "usd": 5488,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-08-09",
+   "g": "PSA 10",
+   "usd": 43920,
+   "v": "Alt-reported Goldin (auction)"
+  },
+  {
+   "d": "2026-07-29",
+   "g": "PSA 9",
+   "usd": 14900,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-07-15",
+   "g": "PSA 6",
+   "usd": 5500,
+   "v": "Alt-reported eBay (best offer)"
   },
   {
    "d": "2026-06-27",
    "g": "PSA 10",
    "usd": 35000,
-   "v": "Heritage (auction, final price)"
+   "v": "Alt-reported Heritage (auction)"
+  },
+  {
+   "d": "2026-06-21",
+   "g": "PSA 5",
+   "usd": 3400,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-06-19",
+   "g": "PSA 6",
+   "usd": 5500,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-06-15",
+   "g": "PSA 10",
+   "usd": 40500,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-05-31",
+   "g": "PSA 9",
+   "usd": 11400,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-05-06",
+   "g": "PSA 8",
+   "usd": 10100,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-04-26",
+   "g": "PSA 9",
+   "usd": 9300,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-03-22",
+   "g": "PSA 10",
+   "usd": 25800,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-03-15",
+   "g": "PSA 5",
+   "usd": 2640,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
   },
   {
    "d": "2026-03-11",
    "g": "PSA 9",
-   "usd": 10500.0,
-   "v": "eBay (fixed price)"
+   "usd": 10500,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-03-01",
+   "g": "PSA Authentic",
+   "usd": 2640,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-02-19",
+   "g": "PSA 6",
+   "usd": 2800,
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-01-25",
    "g": "PSA 6",
-   "usd": 2247.2,
-   "v": "eBay (auction)"
+   "usd": 2247,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-01-07",
+   "g": "PSA 6",
+   "usd": 2430,
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2025-11-19",
@@ -88,6 +244,83 @@
   [
    "Set",
    "Mudkip rounds out the shiny Hoenn starters at 033, after Treecko at 011 and Torchic at 020. Among the three, Torchic is rated the top pick."
+  ]
+ ],
+ "sources": [
+  "https://alt.xyz/itm/aef0a843-c6f4-429c-950e-009039f73d56/sold"
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   105
+  ],
+  [
+   "PSA 9",
+   73
+  ],
+  [
+   "PSA 8.5",
+   2
+  ],
+  [
+   "PSA 8",
+   30
+  ],
+  [
+   "PSA 7",
+   26
+  ],
+  [
+   "PSA 6",
+   18
+  ],
+  [
+   "PSA 5",
+   21
+  ],
+  [
+   "PSA 4",
+   7
+  ],
+  [
+   "PSA 3",
+   7
+  ],
+  [
+   "PSA 2",
+   7
+  ],
+  [
+   "PSA 1.5",
+   2
+  ],
+  [
+   "PSA 1",
+   11
+  ],
+  [
+   "PSA Authentic",
+   7
+  ],
+  [
+   "BGS 9",
+   2
+  ],
+  [
+   "BGS 8.5",
+   3
+  ],
+  [
+   "BGS 8",
+   1
+  ],
+  [
+   "BGS 7.5",
+   1
+  ],
+  [
+   "BGS 4",
+   1
   ]
  ]
 }

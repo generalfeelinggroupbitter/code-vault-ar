@@ -6555,3 +6555,5 @@ misty-s-lapras-ar-japanese-heat-wave-arena-72 | ONEREAD-DONE | 2026-12-12 | repl
 misty-s-psyduck-ar-japanese-heat-wave-arena-71 | ONEREAD-DONE | 2026-12-12 | replaced 3 sales of the last 12 months with 168 from Alt; pop 26 grades
 moltres-majestic-dawn-holo-10 | ONEREAD-DONE | 2026-12-12 | replaced 59 sales of the last 12 months with 74 from Alt; pop 32 grades
 morpeko-paradox-rift-illustration-rare-206 | ONEREAD-DONE | 2026-12-12 | replaced 0 sales of the last 12 months with 92 from Alt; pop 26 grades
+mudkip-japanese-rocket-gang-strikes-back-gold-star-1st-edition-033 | ONEREAD-DONE | 2026-12-12 | replaced 5 sales of the last 12 months with 31 from Alt; pop 18 grades
+mudkip-pop-series-4-holo-11 | ONEREAD-DONE | 2026-12-12 | replaced 2 sales of the last 12 months with 37 from Alt; pop 21 grades

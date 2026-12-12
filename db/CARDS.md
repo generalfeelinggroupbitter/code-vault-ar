@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 286761 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 286822 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -36286,15 +36286,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1**: 3 sales, newest 2026-09-13 at $8,500
 
 ## 2004 Pokémon Japanese Rocket Gang Strikes Back Gold Star Mudkip #033 Holo 1st Edition
-`mudkip-japanese-rocket-gang-strikes-back-gold-star-1st-edition-033` · checked 2026-12-05 · -
+`mudkip-japanese-rocket-gang-strikes-back-gold-star-1st-edition-033` · checked 2026-12-12 · https://alt.xyz/itm/aef0a843-c6f4-429c-950e-009039f73d56/sold
 
-- **PSA 10**: 1 sale, newest 2026-06-27 at $35,000
-- **PSA 9**: 2 sales, newest 2026-03-11 at $10,500
-- **PSA 8**: 1 sale, newest 2026-11-09 at $10,500
-- **PSA 7**: 1 sale, newest 2026-11-25 at $7,588
-- **PSA 6**: 1 sale, newest 2026-01-25 at $2,247
-- **PSA 5**: 1 sale, newest 2025-05-04 at $1,281
+- **PSA 10**: 6 sales, newest 2026-10-15 at $106,001
+- **PSA 9**: 9 sales, newest 2026-11-01 at $17,400
+- **PSA 8**: 3 sales, newest 2026-11-08 at $10,500
+- **PSA 6**: 7 sales, newest 2026-08-26 at $4,299
+- **PSA 5**: 3 sales, newest 2026-06-21 at $3,400
+- **PSA 4**: 1 sale, newest 2026-09-27 at $7,200
+- **PSA 2**: 3 sales, newest 2026-09-25 at $4,500
 - **PSA 1**: 1 sale, newest 2025-11-19 at $1,233
+- **PSA Authentic**: 1 sale, newest 2026-03-01 at $2,640
 
 ## 2004 Pokémon Japanese Rocket Gang Strikes Back Gold Star Mudkip #033 Holo Unlimited
 `mudkip-japanese-rocket-gang-strikes-back-gold-star-033` · checked 2026-12-11 · https://alt.xyz/itm/8f256858-a3e9-43de-8226-cd451994b44a/sold
@@ -46001,10 +46003,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-06-28 at $89
 
 ## 2006 Pokémon POP Series 4 Mudkip #11 Holo
-`mudkip-pop-series-4-holo-11` · checked 2026-12-05 · -
+`mudkip-pop-series-4-holo-11` · checked 2026-12-12 · https://alt.xyz/itm/1d154ace-8860-4dbb-b969-eed889ef814e/sold
 
-- **PSA 9**: 1 sale, newest 2026-11-16 at $480
-- **PSA 7**: 1 sale, newest 2026-10-01 at $3,000
+- **PSA 8**: 2 sales, newest 2026-07-28 at $629
+- **PSA 7**: 9 sales, newest 2026-10-12 at $3,070
+- **PSA 6**: 1 sale, newest 2026-06-06 at $300
+- **PSA 5**: 4 sales, newest 2026-06-22 at $112
+- **PSA 3**: 1 sale, newest 2026-08-23 at $71
+- **PSA 2**: 1 sale, newest 2026-12-06 at $132
+- **PSA 1**: 2 sales, newest 2026-09-03 at $150
+- **CGC 8**: 4 sales, newest 2026-09-16 at $650
+- **CGC 7**: 1 sale, newest 2026-09-14 at $450
+- **CGC 5**: 2 sales, newest 2026-11-21 at $200
+- **CGC 5.5**: 2 sales, newest 2026-12-05 at $200
+- **CGC 6**: 3 sales, newest 2026-12-06 at $250
+- **CGC 6.5**: 2 sales, newest 2026-11-22 at $390
+- **CGC 7.5**: 3 sales, newest 2026-12-07 at $550
 
 ## 2006 Pokémon POP Series 4 Pikachu #13 Holo
 `pikachu-pop-series-4-holo-13` · checked 2026-12-05 · -
