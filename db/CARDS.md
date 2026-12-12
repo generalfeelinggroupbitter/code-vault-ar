@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 284737 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 284917 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -37625,18 +37625,41 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 2 sales, newest 2026-05-15 at $218
 
 ## 2005 Pokémon EX Delta Species Metagross Gold Star #113 Holo
-`metagross-ex-delta-species-gold-star-113` · checked 2026-12-07 · Heritage, eBay
+`metagross-ex-delta-species-gold-star-113` · checked 2026-12-12 · Heritage, eBay, https://alt.xyz/itm/99c1c910-3280-46db-9cba-b1cedf0f2693/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-20 at $81,000
-- **PSA 9**: 4 sales, newest 2026-11-23 at $8,400
-- **PSA 8**: 1 sale, newest 2025-03-26 at $1,375
-- **PSA 7**: 2 sales, newest 2026-06-27 at $3,200
-- **PSA 6**: 4 sales, newest 2026-02-14 at $1,700
-- **PSA 5**: 6 sales, newest 2026-11-30 at $2,370
-- **PSA 4**: 5 sales, newest 2026-11-02 at $2,520
-- **PSA 3**: 2 sales, newest 2026-07-30 at $1,569
-- **PSA 2**: 2 sales, newest 2025-12-09 at $1,000
-- **PSA 1**: 2 sales, newest 2026-10-05 at $2,250
+- **PSA 10**: 10 sales, newest 2026-11-29 at $80,249
+- **PSA 9**: 17 sales, newest 2026-11-22 at $8,400
+- **PSA 8**: 15 sales, newest 2026-11-05 at $8,400
+- **PSA 7**: 17 sales, newest 2026-12-03 at $3,850
+- **PSA 6**: 17 sales, newest 2026-12-09 at $2,755
+- **PSA 5**: 12 sales, newest 2026-11-29 at $2,370
+- **PSA 4**: 15 sales, newest 2026-11-29 at $2,100
+- **PSA 3**: 5 sales, newest 2026-12-10 at $1,625
+- **PSA 2**: 12 sales, newest 2026-12-10 at $2,100
+- **PSA 1**: 16 sales, newest 2026-12-03 at $1,571
+- **CGC 10**: 4 sales, newest 2026-09-27 at $15,000
+- **CGC 9**: 4 sales, newest 2026-11-26 at $4,680
+- **CGC 8.5**: 3 sales, newest 2026-12-02 at $3,876
+- **CGC 8**: 3 sales, newest 2026-09-19 at $4,999
+- **CGC 7**: 1 sale, newest 2026-02-28 at $1,899
+- **BGS 9.5**: 1 sale, newest 2026-09-21 at $15,000
+- **BGS 9**: 7 sales, newest 2026-11-26 at $5,946
+- **BGS 8.5**: 7 sales, newest 2026-11-02 at $5,150
+- **BGS 8**: 1 sale, newest 2026-06-21 at $3,300
+- **BGS 2**: 1 sale, newest 2026-02-20 at $838
+- **BGS 4.5**: 1 sale, newest 2026-11-22 at $1,440
+- **BGS 6.5**: 1 sale, newest 2026-06-04 at $2,200
+- **CGC 4.5**: 1 sale, newest 2026-04-25 at $1,500
+- **CGC 5**: 2 sales, newest 2026-10-14 at $3,999
+- **CGC 5.5**: 1 sale, newest 2026-10-04 at $2,921
+- **CGC 6**: 3 sales, newest 2026-09-06 at $1,920
+- **CGC 6.5**: 1 sale, newest 2026-11-18 at $4,550
+- **CGC 7.5**: 2 sales, newest 2026-07-26 at $3,120
+- **CGC Authentic**: 1 sale, newest 2026-01-18 at $1,410
+- **CGC Pristine 10**: 3 sales, newest 2026-10-18 at $78,000
+- **PSA 1.5**: 1 sale, newest 2026-09-11 at $2,650
+- **PSA 8.5**: 5 sales, newest 2026-11-13 at $8,000
+- **TAG 3.5**: 1 sale, newest 2026-10-15 at $2,414
 
 ## 2005 Pokémon EX Delta Species Metang #49 Reverse Holo
 `metang-ex-delta-species-reverse-holo-49` · checked 2026-12-12 · eBay, https://alt.xyz/itm/e387b779-7d52-49fa-a95a-d2e29fa35e4e/sold
@@ -40818,10 +40841,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1**: 1 sale, newest 2025-04-14 at $192
 
 ## 2005 Pokémon Japanese Holon Research Tower Gold Star Metagross #075 Holo Unlimited
-`metagross-japanese-holon-research-tower-gold-star-075` · checked 2026-12-05 · -
+`metagross-japanese-holon-research-tower-gold-star-075` · checked 2026-12-12 · https://alt.xyz/itm/cd0ce9c7-2d03-47c4-8696-397119e2dbd4/sold
 
-- **PSA 10**: 1 sale, newest 2025-06-25 at $4,000
-- **PSA 6**: 1 sale, newest 2025-09-20 at $1,275
+- **PSA 10**: 4 sales, newest 2026-12-06 at $13,800
+- **PSA 9**: 2 sales, newest 2026-06-21 at $4,080
+- **PSA 8**: 1 sale, newest 2026-07-18 at $2,657
+- **PSA 7**: 1 sale, newest 2026-09-27 at $2,571
+- **PSA 6**: 5 sales, newest 2026-10-01 at $2,200
+- **PSA 5**: 2 sales, newest 2026-08-27 at $2,150
+- **PSA 2**: 1 sale, newest 2026-06-07 at $630
+- **PSA 1**: 2 sales, newest 2026-11-05 at $2,220
+- **CGC 8.5**: 1 sale, newest 2026-01-25 at $1,608
+- **BGS 8**: 1 sale, newest 2026-09-09 at $2,325
+- **CGC 4**: 1 sale, newest 2026-05-25 at $1,100
+- **TAG 5**: 1 sale, newest 2026-10-15 at $2,064
 
 ## 2005 Pokémon Japanese Mirage Forest Gold Star Regice #033 Holo 1st Edition
 `regice-japanese-mirage-forest-gold-star-1st-edition-033` · checked 2026-12-05 · -

@@ -6527,3 +6527,5 @@ mega-venusaur-ex-sar-japanese-mega-brave-87 | ONEREAD-DONE | 2026-12-12 | replac
 meganium-mysterious-treasures-holo-13 | ONEREAD-DONE | 2026-12-12 | replaced 66 sales of the last 12 months with 55 from Alt; pop 32 grades
 meowscarada-ex-paldea-evolved-special-illustration-rare-256 | ONEREAD-DONE | 2026-12-12 | replaced 13 sales of the last 12 months with 92 from Alt; pop 28 grades
 mesprit-mysterious-treasures-14-holo | ONEREAD-DONE | 2026-12-12 | replaced 58 sales of the last 12 months with 61 from Alt; pop 27 grades
+metagross-ex-delta-species-gold-star-113 | ONEREAD-DONE | 2026-12-12 | replaced 19 sales of the last 12 months with 179 from Alt; pop 48 grades
+metagross-japanese-holon-research-tower-gold-star-075 | ONEREAD-DONE | 2026-12-12 | replaced 0 sales of the last 12 months with 20 from Alt; pop 32 grades
