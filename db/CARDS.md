@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 280290 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 280497 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -56960,9 +56960,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2026-07-26 at $10
 
 ## 2024 Pokémon Surging Sparks Hydreigon ex #240 Special Illustration Rare
-`hydreigon-ex-surging-sparks-special-illustration-rare-240` · checked 2026-12-07 · -
+`hydreigon-ex-surging-sparks-special-illustration-rare-240` · checked 2026-12-12 · https://alt.xyz/itm/262866ed-8520-4fc8-8ce0-5667f6e0b009/sold
 
-- **PSA 10**: 2 sales, newest 2025-02-10 at $200
+- **PSA 10**: 18 sales, newest 2026-12-09 at $85
+- **PSA 9**: 16 sales, newest 2026-12-11 at $16
+- **PSA 8**: 15 sales, newest 2026-11-20 at $25
+- **PSA 7**: 4 sales, newest 2026-11-22 at $22
+- **PSA 6**: 2 sales, newest 2026-01-01 at $25
+- **CGC 10**: 16 sales, newest 2026-12-07 at $35
+- **CGC 9.5**: 10 sales, newest 2026-12-03 at $26
+- **CGC 9**: 16 sales, newest 2026-12-06 at $19
+- **CGC 8.5**: 2 sales, newest 2026-11-16 at $21
+- **CGC 8**: 1 sale, newest 2026-03-01 at $23
+- **BGS 10**: 1 sale, newest 2026-10-05 at $203
+- **BGS 9.5**: 6 sales, newest 2026-08-27 at $75
+- **BGS 9**: 2 sales, newest 2026-10-02 at $41
+- **CGC Pristine 10**: 15 sales, newest 2026-12-10 at $90
+- **SGC 10**: 2 sales, newest 2026-12-09 at $26
 
 ## 2024 Pokémon Surging Sparks Jasmine's Gaze #245 Special Illustration Rare
 `jasmine-s-gaze-surging-sparks-special-illustration-rare-245` · checked 2026-12-07 · -
@@ -58009,9 +58023,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2026-11-30 at $95
 
 ## 2025 Pokémon Japanese White Flare Hydreigon ex #171 SAR
-`hydreigon-ex-sar-japanese-white-flare-171` · checked 2026-12-07 · -
+`hydreigon-ex-sar-japanese-white-flare-171` · checked 2026-12-12 · https://alt.xyz/itm/ec43dda1-3166-4798-b81b-700aa77d7d42/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-04 at $87
+- **PSA 10**: 14 sales, newest 2026-12-03 at $95
+- **PSA 9**: 15 sales, newest 2026-10-13 at $53
+- **PSA 8**: 3 sales, newest 2026-06-14 at $46
+- **CGC 10**: 15 sales, newest 2026-10-21 at $74
+- **CGC 9.5**: 1 sale, newest 2026-02-11 at $20
+- **CGC 9**: 6 sales, newest 2026-03-27 at $36
+- **CGC 8**: 1 sale, newest 2026-06-26 at $19
+- **CGC 7**: 1 sale, newest 2026-10-26 at $23
+- **BGS 10**: 7 sales, newest 2026-08-25 at $66
+- **BGS 9.5**: 6 sales, newest 2026-11-01 at $43
+- **BGS 9**: 1 sale, newest 2026-09-21 at $40
+- **CGC 6.5**: 1 sale, newest 2026-10-31 at $20
+- **CGC 7.5**: 1 sale, newest 2026-11-04 at $25
+- **CGC Pristine 10**: 15 sales, newest 2026-11-21 at $85
 
 ## 2025 Pokémon Japanese White Flare Reshiram ex #168 SAR
 `reshiram-ex-sar-japanese-white-flare-168` · checked 2026-12-07 · -

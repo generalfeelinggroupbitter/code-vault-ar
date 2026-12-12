@@ -6443,3 +6443,5 @@ ho-oh-secret-wonders-reverse-holo-10 | ONEREAD-DONE | 2026-12-12 | replaced 37 s
 ho-oh-v-japanese-incandescent-arcana-055 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 105 from Alt; pop 25 grades
 hydrapple-ex-stellar-crown-special-illustration-rare-167 | ONEREAD-DONE | 2026-12-12 | replaced 0 sales of the last 12 months with 81 from Alt; pop 24 grades
 hydreigon-ex-sar-japanese-super-electric-breaker-133 | ONEREAD-DONE | 2026-12-12 | replaced 0 sales of the last 12 months with 67 from Alt; pop 24 grades
+hydreigon-ex-sar-japanese-white-flare-171 | ONEREAD-DONE | 2026-12-12 | replaced 4 sales of the last 12 months with 87 from Alt; pop 26 grades
+hydreigon-ex-surging-sparks-special-illustration-rare-240 | ONEREAD-DONE | 2026-12-12 | replaced 0 sales of the last 12 months with 124 from Alt; pop 26 grades
