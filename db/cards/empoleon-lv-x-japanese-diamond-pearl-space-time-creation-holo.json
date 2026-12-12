@@ -15,15 +15,15 @@
  "certs": {},
  "sales": [
   {
-   "d": "2026-10-01",
-   "g": "PSA 10",
-   "usd": 1900.0,
-   "v": "eBay"
-  },
-  {
    "d": "2026-11-08",
    "g": "PSA 10",
    "usd": 2425,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-27",
+   "g": "PSA 6",
+   "usd": 76,
    "v": "Alt-reported eBay (auction)"
   },
   {
@@ -31,6 +31,24 @@
    "g": "PSA 10",
    "usd": 2522,
    "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-10-13",
+   "g": "PSA 8",
+   "usd": 204,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-09",
+   "g": "PSA 9",
+   "usd": 330,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-05",
+   "g": "PSA 9",
+   "usd": 209,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
   },
   {
    "d": "2026-09-29",
@@ -48,6 +66,30 @@
    "d": "2026-09-26",
    "g": "PSA 10",
    "usd": 1175,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-13",
+   "g": "PSA 9",
+   "usd": 140,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-04",
+   "g": "PSA 8",
+   "usd": 100,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-04",
+   "g": "PSA 9",
+   "usd": 140,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-08-22",
+   "g": "PSA 9",
+   "usd": 116,
    "v": "Alt-reported eBay (auction)"
   },
   {
@@ -69,21 +111,9 @@
    "v": "Alt-reported eBay (best offer)"
   },
   {
-   "d": "2026-10-09",
-   "g": "PSA 9",
-   "usd": 330,
-   "v": "Alt-reported eBay (auction)"
-  },
-  {
-   "d": "2026-09-13",
-   "g": "PSA 9",
-   "usd": 140,
-   "v": "Alt-reported eBay (auction)"
-  },
-  {
-   "d": "2026-08-22",
-   "g": "PSA 9",
-   "usd": 116,
+   "d": "2026-08-02",
+   "g": "PSA 6",
+   "usd": 31,
    "v": "Alt-reported eBay (auction)"
   },
   {
@@ -99,6 +129,12 @@
    "v": "Alt-reported eBay (best offer)"
   },
   {
+   "d": "2026-06-27",
+   "g": "PSA 9",
+   "usd": 175,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
    "d": "2026-06-25",
    "g": "PSA 9",
    "usd": 105,
@@ -109,6 +145,12 @@
    "g": "PSA 9",
    "usd": 160,
    "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-03-28",
+   "g": "PSA 9",
+   "usd": 95,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
   },
   {
    "d": "2026-03-15",
@@ -127,25 +169,15 @@
    "g": "PSA 9",
    "usd": 62,
    "v": "Alt-reported PWCC/Fanatics Collect (auction)"
-  },
-  {
-   "d": "2026-10-13",
-   "g": "PSA 8",
-   "usd": 204,
-   "v": "Alt-reported eBay (auction)"
-  },
-  {
-   "d": "2026-09-04",
-   "g": "PSA 8",
-   "usd": 100,
-   "v": "Alt-reported eBay (buy now)"
   }
  ],
  "searched": [
   "eBay"
  ],
- "sources": [],
- "asOf": "2026-12-08",
+ "sources": [
+  "https://alt.xyz/itm/b737cd19-4053-4f6e-9944-21dbff89f0ee/sold"
+ ],
+ "asOf": "2026-12-12",
  "story": [
   [
    "Card",
@@ -158,6 +190,52 @@
   [
    "Collector note",
    "The English card was reprinted as DP Black Star Promo DP11, so the Lv.X got more than one life."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   82
+  ],
+  [
+   "PSA 9",
+   93
+  ],
+  [
+   "PSA 8",
+   30
+  ],
+  [
+   "PSA 7",
+   8
+  ],
+  [
+   "PSA 6",
+   8
+  ],
+  [
+   "PSA 5",
+   4
+  ],
+  [
+   "PSA 4",
+   5
+  ],
+  [
+   "PSA 2",
+   2
+  ],
+  [
+   "PSA 1",
+   1
+  ],
+  [
+   "BGS 9",
+   3
+  ],
+  [
+   "BGS 7",
+   2
   ]
  ]
 }

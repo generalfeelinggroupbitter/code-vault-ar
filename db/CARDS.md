@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 276519 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 276784 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19597,26 +19597,39 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 2 sales, newest 2026-11-09 at $20
 
 ## 2000 Pokémon Wizards Black Star Promo #11 Eevee Holo (Pokémon League)
-`eevee-wizards-black-star-promo-11-holo` · checked 2026-12-07 · Alt, Fanatics Collect, Goldin, eBay (3-year), Heritage
+`eevee-wizards-black-star-promo-11-holo` · checked 2026-12-12 · Alt, Fanatics Collect, Goldin, eBay (3-year), Heritage, https://alt.xyz/itm/8c89d0ad-e251-42aa-95ad-e22c8596abdc/sold
 
-- **PSA 10**: 4 sales, newest 2026-10-26 at $146,400
-- **PSA 9**: 5 sales, newest 2026-11-30 at $600
-- **PSA 8**: 8 sales, newest 2026-10-25 at $260
-- **PSA 7**: 4 sales, newest 2026-11-02 at $126
-- PSA 6: *none found*
-- PSA 5: *none found*
-- PSA 4: *none found*
-- PSA 3: *none found*
+- **PSA 10**: 7 sales, newest 2026-10-25 at $146,400
+- **PSA 9**: 14 sales, newest 2026-12-04 at $475
+- **PSA 8**: 19 sales, newest 2026-12-11 at $146
+- **PSA 7**: 17 sales, newest 2026-11-28 at $79
+- **PSA 6**: 11 sales, newest 2026-11-13 at $80
+- **PSA 5**: 16 sales, newest 2026-11-17 at $50
+- **PSA 4**: 8 sales, newest 2026-09-22 at $35
+- **PSA 3**: 2 sales, newest 2026-09-24 at $35
 - PSA 2: *none found*
-- PSA 1: *none found*
-- **CGC 9.5**: 1 sale, newest 2026-11-02 at $1,050
-- **CGC 9**: 2 sales, newest 2026-11-30 at $144
-- **CGC 8.5**: 3 sales, newest 2026-11-06 at $125
-- **CGC 8**: 3 sales, newest 2026-11-30 at $70
-- **CGC 7**: 2 sales, newest 2026-12-01 at $46
-- **Raw**: 15 sales, newest 2026-12-01 at $53
-- **CGC 4**: 1 sale, newest 2026-11-30 at $20
-- **CGC 7.5**: 2 sales, newest 2026-11-09 at $44
+- **PSA 1**: 5 sales, newest 2026-07-20 at $190
+- **CGC 10**: 3 sales, newest 2026-07-28 at $3,750
+- **CGC 9.5**: 1 sale, newest 2026-11-01 at $1,050
+- **CGC 9**: 14 sales, newest 2026-12-10 at $153
+- **CGC 8.5**: 14 sales, newest 2026-12-07 at $89
+- **CGC 8**: 14 sales, newest 2026-11-30 at $70
+- **CGC 7**: 15 sales, newest 2026-12-06 at $65
+- **BGS 9**: 2 sales, newest 2026-12-05 at $350
+- **BGS 8.5**: 1 sale, newest 2026-04-14 at $90
+- **BGS 8**: 3 sales, newest 2026-10-08 at $230
+- **Raw**: 2 sales, newest 2025-12-01 at $23
+- **BGS 6**: 1 sale, newest 2026-02-22 at $28
+- **CGC 4**: 1 sale, newest 2026-11-29 at $20
+- **CGC 4.5**: 2 sales, newest 2026-07-16 at $21
+- **CGC 5.5**: 2 sales, newest 2026-10-12 at $33
+- **CGC 6**: 6 sales, newest 2026-11-07 at $50
+- **CGC 6.5**: 10 sales, newest 2026-11-08 at $40
+- **CGC 7.5**: 15 sales, newest 2026-12-07 at $38
+- **CGC Authentic**: 8 sales, newest 2026-10-13 at $45
+- **PSA 7.5**: 1 sale, newest 2026-02-14 at $45
+- **PSA 8.5**: 2 sales, newest 2026-04-26 at $94
+- **PSA Authentic**: 5 sales, newest 2026-10-07 at $247
 
 ## 2000 Pokémon Wizards Black Star Promo #13 Venusaur Holo (TCG Strategy Guide)
 `venusaur-wizards-black-star-promo-13-holo` · checked 2026-12-07 · Alt, Fanatics Collect, Goldin, eBay (3-year), Heritage
@@ -45855,22 +45868,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6**: 1 sale, newest 2026-09-22 at $18
 
 ## 2007 Pokémon Diamond & Pearl Empoleon Lv.X #120 Holo
-`empoleon-lv-x-diamond-pearl-holo-120` · checked 2026-12-07 · -
+`empoleon-lv-x-diamond-pearl-holo-120` · checked 2026-12-12 · https://alt.xyz/itm/9bd13181-0f96-495a-bd0d-e79db41788d5/sold
 
 - **PSA 10**: 7 sales, newest 2026-10-11 at $28,200
-- **PSA 9**: 22 sales, newest 2026-11-15 at $1,230
-- **PSA 8**: 34 sales, newest 2026-11-26 at $530
-- **PSA 7**: 18 sales, newest 2026-11-18 at $190
-- **PSA 6**: 1 sale, newest 2026-08-30 at $70
-- **PSA 5**: 1 sale, newest 2025-12-10 at $50
-- **PSA 4**: 1 sale, newest 2026-10-04 at $100
-- **PSA 2**: 1 sale, newest 2026-10-10 at $149
-- **CGC 9**: 4 sales, newest 2026-11-14 at $575
-- **CGC 8.5**: 5 sales, newest 2026-09-23 at $250
-- **CGC 8**: 3 sales, newest 2026-11-06 at $399
+- **PSA 9**: 16 sales, newest 2026-11-15 at $1,230
+- **PSA 8**: 14 sales, newest 2026-11-26 at $530
+- **PSA 7**: 15 sales, newest 2026-11-18 at $190
+- **PSA 6**: 15 sales, newest 2026-12-04 at $215
+- **PSA 5**: 5 sales, newest 2026-12-02 at $83
+- **PSA 4**: 2 sales, newest 2026-10-10 at $90
+- **PSA 3**: 2 sales, newest 2026-07-04 at $45
+- **PSA 2**: 2 sales, newest 2026-10-10 at $149
+- **PSA 1**: 1 sale, newest 2026-10-21 at $140
+- **CGC 9**: 5 sales, newest 2026-11-14 at $575
+- **CGC 8.5**: 6 sales, newest 2026-09-23 at $250
+- **CGC 8**: 2 sales, newest 2026-11-06 at $399
 - **BGS 9**: 2 sales, newest 2026-08-13 at $652
 - **BGS 8.5**: 1 sale, newest 2026-05-04 at $169
+- **BGS 6**: 1 sale, newest 2026-11-28 at $82
+- **CGC 4.5**: 2 sales, newest 2026-11-08 at $37
+- **CGC 7.5**: 2 sales, newest 2026-09-28 at $257
+- **CGC Authentic**: 4 sales, newest 2026-10-25 at $35
 - **PSA 8.5**: 2 sales, newest 2026-07-31 at $599
+- **SGC 2**: 1 sale, newest 2025-12-27 at $16
 
 ## 2007 Pokémon Diamond & Pearl Infernape Lv.X #121 Holo
 `infernape-lv-x-diamond-pearl-holo-121` · checked 2026-12-07 · -
@@ -50551,14 +50571,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 1 sale, newest 2026-01-06 at $115
 
 ## 2010 Pokémon HeartGold & SoulSilver Triumphant #93 Electrode Holo
-`electrode-heartgold-soulsilver-triumphant-93-holo` · checked 2026-12-07 · -
+`electrode-heartgold-soulsilver-triumphant-93-holo` · checked 2026-12-12 · https://alt.xyz/itm/8655b24e-6a89-4a5c-9035-c60bb1914f4d/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-03 at $1,861
-- **PSA 9**: 7 sales, newest 2026-11-29 at $340
-- **PSA 8**: 4 sales, newest 2026-12-04 at $275
-- **CGC 10**: 1 sale, newest 2026-11-19 at $325
-- **CGC 9**: 1 sale, newest 2026-11-16 at $200
-- **CGC 8.5**: 1 sale, newest 2026-11-29 at $113
+- **PSA 10**: 15 sales, newest 2026-12-03 at $1,861
+- **PSA 9**: 15 sales, newest 2026-12-09 at $260
+- **PSA 8**: 14 sales, newest 2026-12-04 at $275
+- **PSA 7**: 15 sales, newest 2026-10-16 at $201
+- **PSA 6**: 7 sales, newest 2026-10-13 at $94
+- **PSA 5**: 2 sales, newest 2026-11-17 at $81
+- **PSA 1**: 1 sale, newest 2026-12-03 at $125
+- **CGC 10**: 4 sales, newest 2026-11-19 at $325
+- **CGC 9.5**: 1 sale, newest 2026-08-26 at $238
+- **CGC 9**: 11 sales, newest 2026-11-16 at $200
+- **CGC 8.5**: 10 sales, newest 2026-11-29 at $113
+- **CGC 8**: 1 sale, newest 2026-06-11 at $38
+- **CGC 7**: 1 sale, newest 2026-08-14 at $41
+- **BGS 9**: 1 sale, newest 2025-12-14 at $32
+- **CGC 7.5**: 3 sales, newest 2026-04-24 at $35
+- **PSA 8.5**: 1 sale, newest 2026-04-11 at $80
 
 ## 2010 Pokémon HeartGold & SoulSilver Triumphant #94 Gengar Holo
 `gengar-heartgold-soulsilver-triumphant-94-holo` · checked 2026-12-07 · -
@@ -57812,11 +57842,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 1 sale, newest 2026-11-21 at $24
 
 ## Pokémon Japanese Diamond & Pearl Space Time Creation Empoleon Lv.X Holo
-`empoleon-lv-x-japanese-diamond-pearl-space-time-creation-holo` · checked 2026-12-08 · -
+`empoleon-lv-x-japanese-diamond-pearl-space-time-creation-holo` · checked 2026-12-12 · https://alt.xyz/itm/b737cd19-4053-4f6e-9944-21dbff89f0ee/sold
 
-- **PSA 10**: 9 sales, newest 2026-11-08 at $2,425
-- **PSA 9**: 10 sales, newest 2026-10-09 at $330
+- **PSA 10**: 8 sales, newest 2026-11-08 at $2,425
+- **PSA 9**: 14 sales, newest 2026-10-09 at $330
 - **PSA 8**: 2 sales, newest 2026-10-13 at $204
+- **PSA 6**: 2 sales, newest 2026-10-27 at $76
 
 ## Pokémon Japanese Diamond & Pearl Space Time Creation Mismagius Holo
 `mismagius-japanese-diamond-pearl-space-time-creation-holo` · checked 2026-12-08 · -
