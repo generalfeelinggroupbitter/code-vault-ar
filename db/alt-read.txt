@@ -6313,3 +6313,25 @@ mewtwo-japanese-base-expansion-pack-1st-edition-86 | ONEREAD-DONE | 2026-12-12 |
 mewtwo-mew-gx-tag-all-stars-222-jp | ONEREAD-DONE | 2026-12-12 | replaced 46 sales of the last 12 months with 41 from Alt; pop 26 grades
 mismagius-diamond-pearl-holo-10 | ONEREAD-DONE | 2026-12-12 | replaced 34 sales of the last 12 months with 47 from Alt; pop 23 grades
 n-s-zoroark-ex-ur-texture-error-japanese-battle-partners-131 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 24 from Alt; pop 13 grades
+leafeon-lv-x-japanese-collection-pack-holo-2 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
+lucario-diamond-pearl-reverse-holo-6 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
+lapras-ex-fa-japanese-stellar-miracle-117 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
+alakazam-lv-x-japanese-bonds-end-of-time-holo-42 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
+arceus-japanese-platinum-promo-theatrical-release-41 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
+charizard-e-card-promo-014-p-jp | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
+cinccino-master-ball-japanese-black-bolt-78 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
+dark-charizard-dark-gyarados-team-rocket-test-print-holo | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
+dark-persian-wizards-black-star-promo-17-holo-60-hp | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: 2000 Pokemon Wizards of the Coast Black Star Promo Nintendo Magazine Dark Persian #17 / 2000 Pokemon Wizards of the Coast Black Star Promo Nintendo Power No Hp Dark Persian #17 / 2000 Pokemon Wizards of the Coast Black Star Promo Nintendo Power No Hp Dark Persian #17
+ducklett-master-ball-japanese-white-flare-22 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: 2025 Pokemon Card Game Scarlet & Violet White Flare Japanese Ducklett Master Ball Reverse #022
+electabuzz-japanese-legend-promo-holo-69 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
+gengar-japanese-base-expansion-pack-1st-edition-85 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
+gliscor-lv-x-legends-awakened-141-holo | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
+grey-star-ivy-pikachu-corocoro-comics-promo-glossy-025 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
+infernape-lv-x-japanese-winter-challenge-promo-holo-71 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: 2006 Pokemon Diamond and Pearl Japanese Promos Infernape Lvx #071DPP (x3)
+kangaskhan-family-event-trophy-1998-jp | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
+lt-surge-s-magneton-japanese-kuchiba-city-gym-deck-82-holo | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
+lucario-japanese-diamond-pearl-heatran-half-deck-1st-edition-holo | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
+lucario-lv-x-japanese-black-star-promo-4 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
+meowth-wizards-black-star-promo-10-game-boy-holo | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
+naruto-ccg-promo-pr061-gen-con-indy | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
+no-3-trainer-secret-super-battle-1999-jp | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
