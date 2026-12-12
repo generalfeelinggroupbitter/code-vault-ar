@@ -230,20 +230,20 @@
  "asOf": "2026-12-07",
  "story": [
   [
+   "Artwork",
+   "Shizurow illustrated this Rare Holo LV.X, number 126/127, showing Shaymin in Land Forme. Its Thankfulness Poké-Body gives your other Grass Pokémon an extra 40 HP."
+  ],
+  [
    "Origin",
-   "Rare Holo Lv.X numbered 126/127, drawn by Shizurow and showing Shaymin's Land Forme. Japan's card is 012/092 in Intense Fight in the Destroyed Sky."
+   "Odd family tree: this Land Forme card comes from Japan's Intense Fight in the Destroyed Sky (012/092), while the Sky Forme LV.X beside it came from Galactic's Conquest (015/096)."
   ],
   [
-   "Set",
-   "Japan's Galactic's Conquest arrived in October 2008, and English Platinum followed on 11 February 2009. The set debuted Pokémon SP, led by Team Galactic's Pokémon G cards, as well as the Lost Zone."
+   "Release",
+   "Shaymin's English cards appear to have been held back because of the film Giratina and the Sky Warrior. Film tie-ins can be fussy like that."
   ],
   [
-   "Collector note",
-   "Bulbapedia says Shaymin's English release was delayed, apparently because of its role in the film Giratina and the Sky Warrior. An erratum also changed Seed Flare to add damage per Grass Energy attached."
-  ],
-  [
-   "Desirability",
-   "Part of the set's legendary Lv.X lineup alongside Giratina and Palkia G."
+   "Erratum",
+   "Seed Flare received an erratum, so its bonus damage counts Grass Energy cards attached rather than Energy provided. Check the rules before you build around it."
   ]
  ]
 }

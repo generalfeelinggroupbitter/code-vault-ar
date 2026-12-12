@@ -275,16 +275,20 @@
  ],
  "story": [
   [
-   "Set",
-   "A Skyridge reverse holo, with foil on everything except the picture. It is #80 of the set."
-  ],
-  [
-   "Artist",
-   "Miki Tanaka drew Natu. Its Foresight power lets you peek at the top 3 cards of either deck and rearrange them, and its Removal Beam attack was borrowed from Sabrina's Venonat in Gym Heroes."
+   "Artwork",
+   "Miki Tanaka illustrated this little Natu, a common numbered 80 in Skyridge. In reverse holo, a humble common gets dressed up for a night out, since the set gave foil versions to every non-H card."
   ],
   [
    "Japan",
-   "In Japan it is common #045 of Mysterious Mountains, one of the two sets Wizards merged into Skyridge."
+   "It started life as common 045/088 in Mysterious Mountains, the fifth Japanese e-Card expansion, released in October 2002, months before the English Skyridge arrived in May 2003."
+  ],
+  [
+   "e-Reader",
+   "Its edge carries card ID F-24-# and only a short dot strip holding a card summary. No long strip means no bonus game data is hiding on this tiny bird."
+  ],
+  [
+   "Card",
+   "Removal Beam, which can knock off an Energy card on heads, was recycled from Sabrina's Venonat in Gym Heroes. Natu inherited a Gym-era party trick."
   ]
  ],
  "foil": {

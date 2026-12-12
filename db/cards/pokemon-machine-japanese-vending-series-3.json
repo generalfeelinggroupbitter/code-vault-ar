@@ -591,20 +591,20 @@
  "why": "set",
  "story": [
   [
-   "Origin",
-   "A 1998 Japanese Vending Series 3 card from the coin-operated vending machines that sold early Pokémon cards in Japan."
-  ],
-  [
-   "Collector note",
-   "Vending cards were printed on sheets, so cutting and centering vary from card to card."
-  ],
-  [
    "Gag card",
-   "Not a Pokémon or Trainer at all: Kouichi Ooyama hand-drew this spoof card advertising the game itself, calling the scene a secret Pokémon card factory. Its 'attack' is Do Nothing."
+   "Neither Pokémon nor Trainer, this is a spoof card promoting the card game itself. Its speech bubble brags about the secret Pokémon Card factory, and Ooyama drew the whole thing by hand."
   ],
   [
-   "Art",
-   "The illustration is based on Keiji Kinebuchi's advertisement for the original Japanese Base Set."
+   "Artwork",
+   "The factory scene is adapted from Keiji Kinebuchi's advertisement for the original Japanese Expansion Pack. In other words, an old ad got recycled as a joke card."
+  ],
+  [
+   "Attack",
+   "Its lone move, Do Nothing, flips a coin each turn: heads, you do nothing; tails, your opponent does nothing next turn. Nobody wins, but everyone gets a laugh."
+  ],
+  [
+   "Release",
+   "It arrived with the Green vending sheets in November 1998 as one of the bonus cards with a non-standard back, and it has never been printed in English."
   ]
  ],
  "pop": [
