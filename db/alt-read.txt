@@ -6295,3 +6295,5 @@ bianca-devotion-sar-japanese-cyber-judge-97 | MACHINE-FAIL | 2026-12-12 | no exa
 charizard-japanese-dragon-frontiers-gold-star-052 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: 2006 Pokemon Ex Dragon Frontiers Japanese 1st Edition Gold Star Holo Charizard #052 / 2006 Pokemon Offense and Defense of the Furthest Ends Japanese Holo Charizard Gold Star #052
 flareon-japanese-world-champions-pack-gold-star-1st-edition-011 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 38 from Alt; pop 30 grades
 bills-pc-japanese-vending-series-3 | ONEREAD-DONE | 2026-12-12 | replaced 2 sales of the last 12 months with 58 from Alt; pop 18 grades
+blastoise-japanese-base-expansion-pack-1st-edition-76 | ONEREAD-DONE | 2026-12-12 | replaced 3 sales of the last 12 months with 42 from Alt; pop 25 grades
+butterfree-japanese-base-expansion-pack-1st-edition-holo-98 | ONEREAD-DONE | 2026-12-12 | replaced 4 sales of the last 12 months with 61 from Alt; pop 25 grades

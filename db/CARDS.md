@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 273968 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 274064 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19804,10 +19804,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-07-01 at $1,700
 
 ## 2001 Pokémon Japanese Base Expansion Pack (PSA: Expedition) Blastoise #076 1st Edition
-`blastoise-japanese-base-expansion-pack-1st-edition-76` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
+`blastoise-japanese-base-expansion-pack-1st-edition-76` · checked 2026-12-12 · Fanatics Collect, eBay (3-year), https://alt.xyz/itm/d87347ca-b8df-41ef-ae86-53139797b5a5/sold
 
-- **PSA 10**: 1 sale, newest 2026-06-27 at $2,000
-- **CGC 8.5**: 2 sales, newest 2026-11-30 at $103
+- **PSA 10**: 15 sales, newest 2026-12-03 at $1,301
+- **PSA 9**: 10 sales, newest 2026-09-14 at $549
+- **PSA 8**: 5 sales, newest 2026-10-10 at $203
+- **PSA 7**: 1 sale, newest 2026-06-01 at $150
+- **PSA 6**: 3 sales, newest 2026-11-19 at $136
+- **PSA 1**: 1 sale, newest 2026-02-19 at $112
+- **CGC 10**: 2 sales, newest 2026-04-08 at $135
+- **CGC 8.5**: 3 sales, newest 2026-11-29 at $103
+- **CGC 5.5**: 1 sale, newest 2026-05-08 at $40
+- **CGC 7.5**: 1 sale, newest 2026-11-01 at $40
 
 ## 2001 Pokémon Japanese Base Expansion Pack (PSA: Expedition) Blastoise #108 Holo 1st Edition
 `blastoise-japanese-base-expansion-pack-1st-edition-holo-108` · checked 2026-12-11 · Fanatics Collect, eBay (3-year), Heritage, https://alt.xyz/itm/a240bb8c-2a0b-452b-8f76-68129261d3d8/sold
@@ -19818,10 +19826,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 6.5**: 2 sales, newest 2026-07-30 at $234
 
 ## 2001 Pokémon Japanese Base Expansion Pack (PSA: Expedition) Butterfree #098 Holo 1st Edition
-`butterfree-japanese-base-expansion-pack-1st-edition-holo-98` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
+`butterfree-japanese-base-expansion-pack-1st-edition-holo-98` · checked 2026-12-12 · Fanatics Collect, eBay (3-year), https://alt.xyz/itm/3913e0be-65f1-47dc-ab21-0e41217523d1/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-30 at $1,680
-- **CGC 10**: 1 sale, newest 2026-11-23 at $276
+- **PSA 10**: 16 sales, newest 2026-12-10 at $1,866
+- **PSA 9**: 16 sales, newest 2026-11-19 at $305
+- **PSA 8**: 7 sales, newest 2026-10-06 at $197
+- **PSA 7**: 5 sales, newest 2026-11-15 at $238
+- **PSA 6**: 2 sales, newest 2026-12-08 at $100
+- **PSA 4**: 1 sale, newest 2026-05-31 at $143
+- **CGC 10**: 7 sales, newest 2026-12-06 at $565
+- **CGC 9.5**: 2 sales, newest 2026-08-01 at $183
+- **CGC 9**: 1 sale, newest 2026-07-01 at $159
+- **CGC 8.5**: 1 sale, newest 2026-10-10 at $199
+- **CGC 8**: 1 sale, newest 2026-10-05 at $160
+- **BGS 7**: 1 sale, newest 2026-02-28 at $75
+- **CGC 6.5**: 1 sale, newest 2026-11-15 at $65
 
 ## 2001 Pokémon Japanese Base Expansion Pack (PSA: Expedition) Charizard #071 (Unlimited)
 `charizard-japanese-base-expansion-pack-71` · checked 2026-12-04 · eBay (3-year), Heritage
