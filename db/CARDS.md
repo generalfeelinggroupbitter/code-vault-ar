@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 279227 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 279493 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -55225,10 +55225,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 15 sales, newest 2026-11-02 at $46
 
 ## 2023 Pokémon Japanese Raging Surf Groudon #69 AR
-`groudon-ar-japanese-raging-surf-69` · checked 2026-12-07 · -
+`groudon-ar-japanese-raging-surf-69` · checked 2026-12-12 · https://alt.xyz/itm/07a0935c-c00f-4ef0-9e6f-83e6dd37548c/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-29 at $66
-- **CGC Pristine 10**: 1 sale, newest 2026-11-29 at $55
+- **PSA 10**: 14 sales, newest 2026-12-10 at $80
+- **PSA 9**: 16 sales, newest 2026-12-08 at $35
+- **PSA 8**: 8 sales, newest 2026-05-22 at $38
+- **PSA 7**: 8 sales, newest 2026-09-17 at $35
+- **PSA 6**: 2 sales, newest 2026-04-26 at $14
+- **PSA 5**: 3 sales, newest 2026-09-02 at $21
+- **PSA 1**: 1 sale, newest 2026-07-09 at $43
+- **CGC 10**: 16 sales, newest 2026-12-09 at $30
+- **CGC 9.5**: 6 sales, newest 2026-09-06 at $22
+- **CGC 9**: 14 sales, newest 2026-10-29 at $20
+- **CGC 8.5**: 6 sales, newest 2026-11-15 at $10
+- **CGC 8**: 1 sale, newest 2026-09-05 at $30
+- **BGS 10**: 3 sales, newest 2026-11-04 at $100
+- **BGS 9.5**: 10 sales, newest 2026-09-19 at $65
+- **BGS 9**: 2 sales, newest 2026-04-12 at $16
+- **BGS Black Label 10**: 4 sales, newest 2026-12-09 at $1,275
+- **CGC 7.5**: 2 sales, newest 2026-09-03 at $13
+- **CGC Authentic**: 3 sales, newest 2026-10-18 at $16
+- **CGC Pristine 10**: 14 sales, newest 2026-12-06 at $75
 
 ## 2023 Pokémon Japanese Raging Surf Minun #66 AR
 `minun-ar-japanese-raging-surf-66` · checked 2026-12-07 · -
@@ -56981,9 +56998,34 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 2 sales, newest 2026-04-21 at $85
 
 ## 2024 Pokémon Twilight Masquerade Greninja ex #214 Special Illustration Rare
-`greninja-ex-twilight-masquerade-special-illustration-rare-214` · checked 2026-12-07 · -
+`greninja-ex-twilight-masquerade-special-illustration-rare-214` · checked 2026-12-12 · https://alt.xyz/itm/2195a781-6d2e-4476-9b09-53b3a23fc3a8/sold
 
-- **PSA 10**: 101 sales, newest 2026-11-15 at $595
+- **PSA 10**: 83 sales, newest 2026-12-11 at $575
+- **PSA 9**: 16 sales, newest 2026-12-11 at $222
+- **PSA 8**: 14 sales, newest 2026-12-09 at $250
+- **PSA 7**: 7 sales, newest 2026-11-30 at $190
+- **PSA 6**: 2 sales, newest 2026-05-21 at $260
+- **PSA 5**: 1 sale, newest 2026-09-27 at $119
+- **PSA 2**: 1 sale, newest 2026-11-15 at $55
+- **PSA 1**: 1 sale, newest 2026-12-01 at $203
+- **CGC 10**: 15 sales, newest 2026-12-06 at $252
+- **CGC 9.5**: 10 sales, newest 2026-12-04 at $201
+- **CGC 9**: 16 sales, newest 2026-11-24 at $209
+- **CGC 8.5**: 4 sales, newest 2026-11-11 at $154
+- **CGC 8**: 1 sale, newest 2026-06-21 at $312
+- **BGS 10**: 6 sales, newest 2026-11-24 at $1,500
+- **BGS 9.5**: 15 sales, newest 2026-11-24 at $475
+- **BGS 9**: 14 sales, newest 2026-11-25 at $197
+- **BGS 8.5**: 1 sale, newest 2026-09-08 at $256
+- **BGS Black Label 10**: 1 sale, newest 2026-08-27 at $28,102
+- **CGC 7.5**: 1 sale, newest 2026-06-28 at $300
+- **CGC Authentic**: 3 sales, newest 2026-10-11 at $300
+- **CGC Pristine 10**: 15 sales, newest 2026-12-06 at $510
+- **PSA 8.5**: 1 sale, newest 2026-05-24 at $360
+- **PSA Authentic**: 1 sale, newest 2026-10-15 at $524
+- **SGC 10**: 4 sales, newest 2026-08-26 at $425
+- **SGC 9.5**: 2 sales, newest 2026-06-01 at $350
+- **TAG 10**: 1 sale, newest 2026-12-03 at $372
 
 ## 2024 Pokémon Twilight Masquerade Hisuian Growlithe #181 Illustration Rare
 `hisuian-growlithe-twilight-masquerade-illustration-rare-181` · checked 2026-12-07 · -
