@@ -6415,3 +6415,5 @@ gengar-heartgold-soulsilver-triumphant-94-holo | ONEREAD-DONE | 2026-12-12 | rep
 gengar-japanese-arceus-lightning-psychic-1st-edition-holo-6 | ONEREAD-DONE | 2026-12-12 | replaced 24 sales of the last 12 months with 28 from Alt; pop 9 grades
 gengar-japanese-shiny-star-v-holo-071 | ONEREAD-DONE | 2026-12-12 | replaced 30 sales of the last 12 months with 138 from Alt; pop 26 grades
 gengar-lv-x-japanese-advent-of-arceus-1st-edition-holo-43 | ONEREAD-DONE | 2026-12-12 | replaced 162 sales of the last 12 months with 106 from Alt; pop 36 grades
+gengar-lv-x-platinum-arceus-97-holo | ONEREAD-DONE | 2026-12-12 | replaced 167 sales of the last 12 months with 231 from Alt; pop 48 grades
+gholdengo-ex-sar-japanese-raging-surf-87 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 54 from Alt; pop 20 grades

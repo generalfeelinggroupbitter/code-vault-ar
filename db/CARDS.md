@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 278563 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 278680 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -50261,23 +50261,40 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 8.5**: 1 sale, newest 2026-07-07 at $125
 
 ## 2009 Pokémon Platinum Arceus Gengar Lv.X Holo #97
-`gengar-lv-x-platinum-arceus-97-holo` · checked 2026-12-07 · -
+`gengar-lv-x-platinum-arceus-97-holo` · checked 2026-12-12 · https://alt.xyz/itm/8f604e09-e550-42ad-a826-03dd770573cc/sold
 
-- **PSA 10**: 2 sales, newest 2026-03-22 at $41,109
-- **PSA 9**: 39 sales, newest 2026-12-02 at $3,550
-- **PSA 8**: 53 sales, newest 2026-12-03 at $1,395
-- **CGC 10**: 1 sale, newest 2026-12-06 at $10,500
+- **PSA 10**: 11 sales, newest 2026-10-25 at $96,000
+- **PSA 9**: 14 sales, newest 2026-12-11 at $2,850
+- **PSA 8**: 14 sales, newest 2026-12-03 at $1,395
+- **PSA 7**: 16 sales, newest 2026-12-04 at $825
+- **PSA 6**: 12 sales, newest 2026-11-29 at $540
+- **PSA 5**: 16 sales, newest 2026-11-18 at $430
+- **PSA 4**: 14 sales, newest 2026-11-14 at $525
+- **PSA 3**: 8 sales, newest 2026-09-23 at $300
+- **PSA 2**: 7 sales, newest 2026-12-08 at $330
+- **PSA 1**: 14 sales, newest 2026-12-02 at $231
+- **CGC 10**: 2 sales, newest 2026-12-06 at $10,500
 - **CGC 9.5**: 1 sale, newest 2026-01-27 at $900
-- **CGC 9**: 13 sales, newest 2026-12-04 at $1,300
-- **CGC 8.5**: 15 sales, newest 2026-11-18 at $1,100
+- **CGC 9**: 16 sales, newest 2026-12-11 at $1,225
+- **CGC 8.5**: 14 sales, newest 2026-11-18 at $1,100
 - **CGC 8**: 15 sales, newest 2026-12-01 at $641
-- **CGC 7**: 2 sales, newest 2026-09-24 at $799
+- **CGC 7**: 3 sales, newest 2026-11-27 at $719
 - **BGS 9**: 7 sales, newest 2026-11-23 at $2,025
-- **BGS 8.5**: 9 sales, newest 2026-11-18 at $1,025
-- **BGS 8**: 3 sales, newest 2026-06-07 at $520
-- **CGC 4**: 2 sales, newest 2026-09-24 at $299
-- **CGC 6**: 2 sales, newest 2026-09-22 at $499
-- **CGC 7.5**: 3 sales, newest 2026-10-03 at $1,000
+- **BGS 8.5**: 11 sales, newest 2026-12-09 at $760
+- **BGS 8**: 4 sales, newest 2026-08-06 at $981
+- **CGC 1**: 3 sales, newest 2026-09-20 at $41
+- **CGC 3**: 1 sale, newest 2026-12-08 at $260
+- **CGC 3.5**: 3 sales, newest 2026-11-24 at $298
+- **CGC 4**: 3 sales, newest 2026-12-06 at $270
+- **CGC 4.5**: 1 sale, newest 2026-09-24 at $299
+- **CGC 5**: 1 sale, newest 2026-08-29 at $305
+- **CGC 5.5**: 2 sales, newest 2026-11-22 at $252
+- **CGC 6**: 5 sales, newest 2026-11-14 at $569
+- **CGC 6.5**: 5 sales, newest 2026-12-06 at $460
+- **CGC 7.5**: 5 sales, newest 2026-10-03 at $1,000
+- **PSA 1.5**: 1 sale, newest 2026-07-05 at $500
+- **PSA 7.5**: 1 sale, newest 2026-11-14 at $1,150
+- **SGC 8**: 1 sale, newest 2026-08-21 at $570
 
 ## 2009 Pokémon Platinum Dialga G Lv.X Holo #122
 `dialga-g-lv-x-platinum-122-holo` · checked 2026-12-12 · https://alt.xyz/itm/2e5ff9be-6c0a-4aed-be7b-9db81552b3a2/sold
@@ -55161,9 +55178,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2023-11-25 at $92
 
 ## 2023 Pokémon Japanese Raging Surf Gholdengo ex #87 SAR
-`gholdengo-ex-sar-japanese-raging-surf-87` · checked 2026-12-07 · -
+`gholdengo-ex-sar-japanese-raging-surf-87` · checked 2026-12-12 · https://alt.xyz/itm/7cfba199-9952-42e0-a640-729b686ee1a3/sold
 
-- **PSA 10**: 2 sales, newest 2026-04-19 at $110
+- **PSA 10**: 17 sales, newest 2026-11-15 at $103
+- **PSA 9**: 1 sale, newest 2026-04-10 at $40
+- **PSA 8**: 1 sale, newest 2026-05-18 at $35
+- **CGC 10**: 16 sales, newest 2026-11-27 at $25
+- **BGS 10**: 1 sale, newest 2026-04-04 at $130
+- **BGS 9.5**: 4 sales, newest 2026-04-30 at $48
+- **CGC Pristine 10**: 15 sales, newest 2026-11-02 at $46
 
 ## 2023 Pokémon Japanese Raging Surf Groudon #69 AR
 `groudon-ar-japanese-raging-surf-69` · checked 2026-12-07 · -
