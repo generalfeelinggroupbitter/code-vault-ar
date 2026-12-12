@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 287213 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 287343 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -46354,15 +46354,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-12-06 at $450
 
 ## 2007 Pokémon Diamond & Pearl Palkia #11 Holo
-`palkia-diamond-pearl-holo-11` · checked 2026-12-08 · -
+`palkia-diamond-pearl-holo-11` · checked 2026-12-12 · https://alt.xyz/itm/6ae14c2d-0842-4370-b022-62920851c0b6/sold
 
 - **PSA 10**: 1 sale, newest 2026-07-05 at $7,500
 - **PSA 9**: 8 sales, newest 2026-10-22 at $1,525
-- **PSA 8**: 29 sales, newest 2026-12-06 at $191
+- **PSA 8**: 15 sales, newest 2026-12-06 at $191
+- **PSA 7**: 12 sales, newest 2026-11-27 at $175
+- **PSA 6**: 3 sales, newest 2026-08-07 at $25
+- **PSA 4**: 2 sales, newest 2026-10-04 at $36
 - **CGC 9.5**: 2 sales, newest 2026-07-05 at $174
 - **CGC 9**: 3 sales, newest 2026-09-23 at $250
-- **CGC 8.5**: 6 sales, newest 2026-12-05 at $161
+- **CGC 8.5**: 6 sales, newest 2026-12-04 at $161
 - **CGC 8**: 2 sales, newest 2026-05-08 at $18
+- **CGC 5**: 1 sale, newest 2026-10-11 at $17
+- **CGC 6**: 2 sales, newest 2026-11-08 at $46
+- **CGC 7.5**: 1 sale, newest 2026-03-30 at $35
+- **CGC Authentic**: 2 sales, newest 2026-11-08 at $36
 
 ## 2007 Pokémon Diamond & Pearl Raikou #16 Cracked Ice Holo
 `raikou-diamond-pearl-cracked-ice-holo-16` · checked 2026-12-07 · -
@@ -53895,12 +53902,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2025-02-26 at $55
 
 ## 2022 Pokémon Astral Radiance Origin Forme Palkia V #167/189 Alternate Art
-`origin-forme-palkia-v-astral-radiance-alt-art-167` · checked 2026-12-06 · eBay (3-year), Alt (90 days, set search), Fanatics Collect (set search), Heritage archive (set search), Goldin (set search, no results)
+`origin-forme-palkia-v-astral-radiance-alt-art-167` · checked 2026-12-12 · eBay (3-year), Alt (90 days, set search), Fanatics Collect (set search), Heritage archive (set search), Goldin (set search, no results), https://alt.xyz/itm/133c9ac4-5b2c-4bdb-952c-8766bc7afd0e/sold
 
-- **PSA 10**: 20 sales, newest 2026-12-01 at $287
-- **PSA 9**: 14 sales, newest 2026-12-02 at $80
-- **PSA 8**: 7 sales, newest 2026-04-07 at $70
-- **CGC 10**: 1 sale, newest 2026-12-02 at $80
+- **PSA 10**: 31 sales, newest 2026-12-07 at $265
+- **PSA 9**: 26 sales, newest 2026-12-10 at $68
+- **PSA 8**: 20 sales, newest 2026-12-02 at $69
+- **PSA 7**: 3 sales, newest 2026-07-26 at $57
+- **PSA 6**: 2 sales, newest 2026-06-29 at $72
+- **PSA 2**: 1 sale, newest 2026-05-07 at $40
+- **CGC 10**: 15 sales, newest 2026-12-01 at $80
+- **CGC 9.5**: 7 sales, newest 2026-12-01 at $125
+- **CGC 9**: 16 sales, newest 2026-12-01 at $90
+- **CGC 8.5**: 6 sales, newest 2026-12-01 at $65
+- **CGC 8**: 2 sales, newest 2026-10-26 at $91
+- **CGC 7**: 1 sale, newest 2026-11-11 at $62
+- **BGS 10**: 7 sales, newest 2026-10-07 at $900
+- **BGS 9.5**: 5 sales, newest 2026-12-05 at $118
+- **BGS 9**: 5 sales, newest 2026-09-23 at $90
+- **BGS 8.5**: 1 sale, newest 2026-11-07 at $51
+- **CGC Authentic**: 2 sales, newest 2026-11-15 at $62
+- **CGC Pristine 10**: 11 sales, newest 2026-10-11 at $310
+- **SGC 10**: 1 sale, newest 2026-01-04 at $225
+- **SGC 9**: 1 sale, newest 2026-03-15 at $55
 
 ## 2022 Pokémon Astral Radiance Starmie V #TG13/TG30 Trainer Gallery
 `starmie-v-astral-radiance-trainer-gallery-tg13` · checked 2026-12-06 · eBay (3-year), Alt (90 days, set search), Fanatics Collect (set search), Heritage archive (set search), Goldin (set search, no results)
