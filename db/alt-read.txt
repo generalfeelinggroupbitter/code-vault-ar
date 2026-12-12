@@ -6337,3 +6337,5 @@ naruto-ccg-promo-pr061-gen-con-indy | MACHINE-FAIL | 2026-12-12 | no exact match
 no-3-trainer-secret-super-battle-1999-jp | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
 palkia-great-encounters-burger-king-reverse-holo-26 | ONEREAD-DONE | 2026-12-12 | replaced 18 sales of the last 12 months with 22 from Alt; pop 10 grades
 phanpy-japanese-hgss-campaign-promo-holo-9 | ONEREAD-DONE | 2026-12-12 | replaced 33 sales of the last 12 months with 23 from Alt; pop 8 grades
+pidgeot-japanese-base-expansion-pack-1st-edition-holo-123 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 17 from Alt; pop 14 grades
+rayquaza-dragon-selection-1st-edition-011-jp | ONEREAD-DONE | 2026-12-12 | replaced 70 sales of the last 12 months with 60 from Alt; pop 27 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 274899 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 274905 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20184,9 +20184,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-08-23 at $168
 
 ## 2001 Pokémon Japanese Base Expansion Pack (PSA: Expedition) Pidgeot #123 Holo 1st Edition
-`pidgeot-japanese-base-expansion-pack-1st-edition-holo-123` · checked 2026-12-04 · Fanatics Collect
+`pidgeot-japanese-base-expansion-pack-1st-edition-holo-123` · checked 2026-12-12 · Fanatics Collect, https://alt.xyz/itm/a2bc02c1-edc7-4a89-bcee-8db141d9822c/sold
 
-- **CGC 10**: 1 sale, newest 2026-11-23 at $222
+- **PSA 10**: 8 sales, newest 2026-11-15 at $850
+- **PSA 9**: 6 sales, newest 2026-12-08 at $280
+- **PSA 8**: 1 sale, newest 2026-07-22 at $154
+- **PSA 6**: 1 sale, newest 2026-11-20 at $71
+- **PSA 2**: 1 sale, newest 2026-11-29 at $48
 
 ## 2001 Pokémon Japanese Base Expansion Pack (PSA: Expedition) Pikachu #016 (Unlimited)
 `pikachu-japanese-base-expansion-pack-16` · checked 2026-12-04 · eBay (3-year)
@@ -50816,23 +50820,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 4.5**: 1 sale, newest 2026-11-30 at $72
 
 ## 2012 Pokémon Japanese Black & White Dragon Selection 1st Edition Rayquaza #011 Holo
-`rayquaza-dragon-selection-1st-edition-011-jp` · checked 2026-12-03 · Alt, eBay (3-year), Fanatics, Heritage
+`rayquaza-dragon-selection-1st-edition-011-jp` · checked 2026-12-12 · Alt, eBay (3-year), Fanatics, Heritage, https://alt.xyz/itm/6baea3f3-d091-4ce6-bd96-ab297a2f572a/sold
 
-- **PSA 10**: 57 sales, newest 2026-11-25 at $810
-- **PSA 9**: 30 sales, newest 2026-11-05 at $250
+- **PSA 10**: 47 sales, newest 2026-11-25 at $961
+- **PSA 9**: 28 sales, newest 2026-11-05 at $250
 - **PSA 8**: 5 sales, newest 2026-10-23 at $180
+- **PSA 7**: 1 sale, newest 2026-08-27 at $154
 - **PSA 6**: 1 sale, newest 2024-08-23 at $14
 - **PSA 5**: 2 sales, newest 2026-05-01 at $14
-- **PSA 1**: 8 sales, newest 2026-10-26 at $54
-- **CGC 10**: 2 sales, newest 2026-06-24 at $400
-- **CGC 9**: 2 sales, newest 2026-09-22 at $73
-- **CGC 8**: 1 sale, newest 2026-11-25 at $31
-- **CGC 7**: 2 sales, newest 2026-11-16 at $46
+- **PSA 1**: 10 sales, newest 2026-12-05 at $100
+- **CGC 10**: 3 sales, newest 2026-06-24 at $400
+- **CGC 9**: 3 sales, newest 2026-09-22 at $73
+- **CGC 8**: 2 sales, newest 2026-12-06 at $36
+- **CGC 7**: 2 sales, newest 2026-11-15 at $46
 - **BGS 9**: 1 sale, newest 2024-06-10 at $12
-- **Raw**: 5 sales, newest 2026-11-19 at $57
 - **CGC 4**: 1 sale, newest 2026-11-23 at $15
 - **CGC 5**: 1 sale, newest 2026-11-11 at $10
-- **CGC Authentic**: 1 sale, newest 2026-09-21 at $25
+- **CGC Authentic**: 2 sales, newest 2026-10-31 at $21
 - **CGC Pristine 10**: 1 sale, newest 2026-11-19 at $525
 
 ## 2012 Pokémon Japanese Black & White Promo Rayquaza EX #145 Holo (Super Rare Card Set Get!)
