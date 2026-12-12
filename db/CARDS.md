@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 293487 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 293481 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -36214,34 +36214,48 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 3 sales, newest 2026-09-09 at $1,190
 
 ## 2004 Pokémon EX Team Rocket Returns Torchic Gold Star #108
-`torchic-team-rocket-returns-gold-star-108` · checked 2026-12-07 · eBay (3-year)
+`torchic-team-rocket-returns-gold-star-108` · checked 2026-12-12 · eBay (3-year), https://alt.xyz/itm/8741ca8c-6b4d-477f-84b1-0655147a0616/sold
 > ⚠️ PSA 5 sells above PSA 6 ($14,000 vs $9,300): check those sales are this card and grade
 > ⚠️ PSA 4 sells above PSA 6 ($15,300 vs $9,300): check those sales are this card and grade
 > ⚠️ PSA 2 sells above PSA 3 ($12,500 vs $7,750): check those sales are this card and grade
 
 - **PSA 10**: 3 sales, newest 2026-09-10 at $2,700,000
-- **PSA 9**: 84 sales, newest 2026-12-02 at $50,100
-- **PSA 8**: 90 sales, newest 2026-11-30 at $23,400
-- **PSA 7**: 77 sales, newest 2026-11-29 at $12,606
-- **PSA 6**: 62 sales, newest 2026-12-06 at $8,222
-- **PSA 5**: 60 sales, newest 2026-11-30 at $8,400
-- **PSA 4**: 32 sales, newest 2026-11-29 at $6,855
-- **PSA 3**: 19 sales, newest 2026-11-30 at $4,920
+- **PSA 9**: 77 sales, newest 2026-12-03 at $82,908
+- **PSA 8**: 71 sales, newest 2026-12-09 at $19,200
+- **PSA 7**: 62 sales, newest 2026-11-29 at $12,606
+- **PSA 6**: 41 sales, newest 2026-12-06 at $8,222
+- **PSA 5**: 38 sales, newest 2026-12-03 at $8,520
+- **PSA 4**: 32 sales, newest 2026-12-10 at $5,200
+- **PSA 3**: 19 sales, newest 2026-11-29 at $4,920
 - **PSA 2**: 17 sales, newest 2026-11-28 at $3,200
-- **PSA 1**: 31 sales, newest 2026-11-30 at $9,200
+- **PSA 1**: 17 sales, newest 2026-11-30 at $9,200
 - **CGC 10**: 9 sales, newest 2026-10-01 at $210,000
 - **CGC 9.5**: 6 sales, newest 2026-10-18 at $36,000
-- **CGC 9**: 10 sales, newest 2026-06-07 at $9,100
+- **CGC 9**: 11 sales, newest 2026-06-07 at $9,100
 - **CGC 8.5**: 18 sales, newest 2026-11-22 at $18,313
-- **CGC 8**: 6 sales, newest 2026-10-22 at $14,610
+- **CGC 8**: 7 sales, newest 2026-10-22 at $14,610
+- **CGC 7**: 1 sale, newest 2026-11-28 at $7,100
 - **BGS 9.5**: 4 sales, newest 2026-09-17 at $271,500
 - **BGS 9**: 18 sales, newest 2026-11-19 at $23,788
 - **BGS 8.5**: 24 sales, newest 2026-11-01 at $15,600
 - **BGS 8**: 16 sales, newest 2026-09-15 at $28,000
-- **CGC 3**: 1 sale, newest 2022-09-14 at $480
-- **CGC 5.5**: 1 sale, newest 2026-12-03 at $5,100
+- **BGS 5.5**: 3 sales, newest 2026-11-29 at $5,999
+- **BGS 6**: 3 sales, newest 2026-10-25 at $6,300
+- **BGS 6.5**: 2 sales, newest 2026-08-31 at $13,000
+- **BGS 7**: 6 sales, newest 2026-10-29 at $9,389
+- **BGS 7.5**: 6 sales, newest 2026-11-12 at $10,850
+- **CGC 1.5**: 1 sale, newest 2026-03-06 at $2,500
+- **CGC 3**: 3 sales, newest 2026-10-30 at $6,900
+- **CGC 4.5**: 1 sale, newest 2026-10-08 at $11,266
+- **CGC 5.5**: 2 sales, newest 2026-12-03 at $5,100
+- **CGC 6**: 2 sales, newest 2026-11-09 at $9,000
+- **CGC 6.5**: 1 sale, newest 2026-02-19 at $4,000
+- **CGC 7.5**: 2 sales, newest 2026-11-20 at $11,500
 - **CGC Pristine 10**: 1 sale, newest 2024-12-07 at $21,875
-- **PSA 8.5**: 1 sale, newest 2026-11-23 at $23,322
+- **PSA 1.5**: 2 sales, newest 2026-06-14 at $4,560
+- **PSA 3.5**: 1 sale, newest 2026-07-03 at $5,472
+- **PSA 8.5**: 2 sales, newest 2026-11-23 at $23,322
+- **TAG 2.5**: 1 sale, newest 2026-10-15 at $9,300
 
 ## 2004 Pokémon Japanese Clash Of The Blue Sky Gold Star Latias #065 Holo 1st Edition
 `latias-japanese-clash-of-the-blue-sky-gold-star-1st-edition-065` · checked 2026-12-12 · https://alt.xyz/itm/50b60801-30b7-4e68-80f3-9143e713f6e7/sold
@@ -58846,9 +58860,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 10**: 1 sale, newest 2026-11-24 at $75
 
 ## 2024 Pokémon Temporal Forces Torterra ex #185 Full Art
-`torterra-ex-temporal-forces-full-art-185` · checked 2026-12-07 · -
+`torterra-ex-temporal-forces-full-art-185` · checked 2026-12-12 · https://alt.xyz/itm/4a35b91b-ab0e-465d-97e9-15678383e3b0/sold
 
-- **CGC 10**: 1 sale, newest 2026-12-03 at $108
+- **PSA 10**: 16 sales, newest 2026-12-07 at $230
+- **PSA 9**: 16 sales, newest 2026-12-07 at $149
+- **PSA 8**: 3 sales, newest 2026-06-03 at $24
+- **CGC 10**: 10 sales, newest 2026-12-03 at $108
+- **CGC 9**: 2 sales, newest 2026-04-25 at $12
+- **CGC 8.5**: 3 sales, newest 2026-10-10 at $5
+- **CGC 8**: 1 sale, newest 2026-09-13 at $8
+- **BGS 9.5**: 1 sale, newest 2026-11-16 at $30
+- **BGS 9**: 1 sale, newest 2026-06-16 at $16
+- **CGC Pristine 10**: 1 sale, newest 2026-12-05 at $120
+- **SGC 10**: 1 sale, newest 2026-04-21 at $71
 
 ## 2024 Pokémon Temporal Forces Walking Wake ex #205 Special Illustration Rare
 `walking-wake-ex-temporal-forces-special-illustration-rare-205` · checked 2026-12-07 · -

@@ -6677,3 +6677,5 @@ tauros-pop-series-2-holo-5 | ONEREAD-DONE | 2026-12-12 | replaced 2 sales of the
 terapagos-ex-stellar-crown-special-illustration-rare-170 | ONEREAD-DONE | 2026-12-12 | replaced 5 sales of the last 12 months with 124 from Alt; pop 29 grades
 torchic-japanese-rocket-gang-strikes-back-gold-star-020 | ONEREAD-DONE | 2026-12-12 | replaced 3 sales of the last 12 months with 20 from Alt; pop 27 grades
 torchic-japanese-rocket-gang-strikes-back-gold-star-1st-edition-020 | ONEREAD-DONE | 2026-12-12 | replaced 4 sales of the last 12 months with 45 from Alt; pop 20 grades
+torchic-team-rocket-returns-gold-star-108 | ONEREAD-DONE | 2026-12-12 | replaced 278 sales of the last 12 months with 218 from Alt; pop 52 grades
+torterra-ex-temporal-forces-full-art-185 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 55 from Alt; pop 23 grades
