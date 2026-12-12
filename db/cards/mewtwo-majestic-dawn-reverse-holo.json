@@ -16,105 +16,167 @@
   {
    "d": "2026-11-29",
    "g": "PSA 7",
-   "usd": 300.0,
-   "v": "eBay"
+   "usd": 300,
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-11-15",
    "g": "PSA 10",
    "usd": 16852,
-   "v": "Alt-reported Alt (auction)"
+   "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-07-27",
-   "g": "PSA 9",
-   "usd": 710,
-   "v": "Alt-reported Alt (best offer)"
+   "d": "2026-09-24",
+   "g": "PSA 7",
+   "usd": 450,
+   "v": "Alt-reported eBay (best offer)"
   },
   {
-   "d": "2026-02-22",
-   "g": "PSA 9",
-   "usd": 175,
-   "v": "Alt-reported Alt (auction)"
-  },
-  {
-   "d": "2026-08-26",
-   "g": "PSA 8",
-   "usd": 225,
-   "v": "Alt-reported Alt (buy now)"
-  },
-  {
-   "d": "2026-07-06",
-   "g": "PSA 8",
-   "usd": 126,
-   "v": "Alt-reported Alt (auction)"
-  },
-  {
-   "d": "2026-05-08",
-   "g": "PSA 8",
-   "usd": 140,
-   "v": "Alt-reported Alt (buy now)"
-  },
-  {
-   "d": "2026-04-24",
-   "g": "PSA 8",
-   "usd": 120,
-   "v": "Alt-reported Alt (best offer)"
-  },
-  {
-   "d": "2026-04-20",
-   "g": "PSA 8",
-   "usd": 125,
-   "v": "Alt-reported Alt (buy now)"
+   "d": "2026-09-22",
+   "g": "PSA 7",
+   "usd": 178,
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-09-21",
    "g": "CGC 9",
    "usd": 275,
-   "v": "Alt-reported Alt (buy now)"
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-13",
+   "g": "PSA 7",
+   "usd": 150,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-12",
+   "g": "CGC Authentic",
+   "usd": 102,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
   },
   {
    "d": "2026-08-29",
    "g": "CGC 9",
    "usd": 238,
-   "v": "Alt-reported Alt (buy now)"
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-08-26",
+   "g": "PSA 8",
+   "usd": 225,
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-08-21",
    "g": "CGC 9",
    "usd": 200,
-   "v": "Alt-reported Alt (best offer)"
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-07-30",
+   "g": "PSA 7",
+   "usd": 73,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-07-27",
+   "g": "PSA 9",
+   "usd": 710,
+   "v": "Alt-reported eBay (best offer)"
   },
   {
    "d": "2026-07-21",
    "g": "CGC 9",
    "usd": 179,
-   "v": "Alt-reported Alt (buy now)"
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-07-06",
+   "g": "PSA 8",
+   "usd": 126,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-05-16",
+   "g": "CGC 6",
+   "usd": 41,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-05-14",
+   "g": "PSA 7",
+   "usd": 65,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-05-08",
+   "g": "PSA 8",
+   "usd": 140,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-04-26",
+   "g": "CGC 4.5",
+   "usd": 6,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-04-24",
+   "g": "PSA 8",
+   "usd": 120,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-04-20",
+   "g": "PSA 8",
+   "usd": 125,
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-04-14",
    "g": "CGC 9",
    "usd": 150,
-   "v": "Alt-reported Alt (best offer)"
+   "v": "Alt-reported eBay (best offer)"
   },
   {
    "d": "2026-04-02",
    "g": "CGC 9",
    "usd": 140,
-   "v": "Alt-reported Alt (best offer)"
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-03-25",
+   "g": "PSA 4",
+   "usd": 28,
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-03-13",
    "g": "CGC 8.5",
    "usd": 95,
-   "v": "Alt-reported Alt (buy now)"
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-02-24",
+   "g": "CGC 6",
+   "usd": 20,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-02-22",
+   "g": "PSA 9",
+   "usd": 175,
+   "v": "Alt-reported eBay (auction)"
   }
  ],
  "searched": [
   "eBay"
  ],
- "sources": [],
- "asOf": "2026-12-08",
+ "sources": [
+  "https://alt.xyz/itm/aba1754d-5a0a-4235-b1f8-e0530c08a1c9/sold"
+ ],
+ "asOf": "2026-12-12",
  "story": [
   [
    "Origin",
@@ -123,6 +185,104 @@
   [
    "Desirability",
    "It is the Basic Mewtwo that evolves into Mewtwo LV.X, and its first attack, Energy Absorption, costs no Energy at all."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   3
+  ],
+  [
+   "PSA 9",
+   25
+  ],
+  [
+   "PSA 8",
+   36
+  ],
+  [
+   "PSA 7",
+   27
+  ],
+  [
+   "PSA 6",
+   13
+  ],
+  [
+   "PSA 5",
+   8
+  ],
+  [
+   "PSA 4",
+   3
+  ],
+  [
+   "PSA 3",
+   1
+  ],
+  [
+   "PSA 1",
+   1
+  ],
+  [
+   "PSA Authentic",
+   1
+  ],
+  [
+   "BGS 8.5",
+   1
+  ],
+  [
+   "BGS 7.5",
+   1
+  ],
+  [
+   "CGC 10",
+   1
+  ],
+  [
+   "CGC 9",
+   13
+  ],
+  [
+   "CGC 8.5",
+   13
+  ],
+  [
+   "CGC 8",
+   7
+  ],
+  [
+   "CGC 7.5",
+   6
+  ],
+  [
+   "CGC 7",
+   3
+  ],
+  [
+   "CGC 6.5",
+   3
+  ],
+  [
+   "CGC 6",
+   3
+  ],
+  [
+   "CGC 5.5",
+   4
+  ],
+  [
+   "CGC 5",
+   1
+  ],
+  [
+   "CGC 4.5",
+   3
+  ],
+  [
+   "CGC Authentic",
+   3
   ]
  ]
 }

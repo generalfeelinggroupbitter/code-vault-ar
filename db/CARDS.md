@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 286096 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 286245 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -49354,14 +49354,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2025-12-14 at $276
 
 ## 2008 Pokémon Diamond & Pearl Majestic Dawn Mewtwo Reverse Holo
-`mewtwo-majestic-dawn-reverse-holo` · checked 2026-12-08 · -
+`mewtwo-majestic-dawn-reverse-holo` · checked 2026-12-12 · https://alt.xyz/itm/aba1754d-5a0a-4235-b1f8-e0530c08a1c9/sold
 
 - **PSA 10**: 1 sale, newest 2026-11-15 at $16,852
 - **PSA 9**: 2 sales, newest 2026-07-27 at $710
 - **PSA 8**: 5 sales, newest 2026-08-26 at $225
-- **PSA 7**: 1 sale, newest 2026-11-29 at $300
+- **PSA 7**: 6 sales, newest 2026-11-29 at $300
+- **PSA 4**: 1 sale, newest 2026-03-25 at $28
 - **CGC 9**: 6 sales, newest 2026-09-21 at $275
 - **CGC 8.5**: 1 sale, newest 2026-03-13 at $95
+- **CGC 4.5**: 1 sale, newest 2026-04-26 at $6
+- **CGC 6**: 2 sales, newest 2026-05-16 at $41
+- **CGC Authentic**: 1 sale, newest 2026-09-12 at $102
 
 ## 2008 Pokémon Diamond & Pearl Majestic Dawn Moltres #10 Holo
 `moltres-majestic-dawn-holo-10` · checked 2026-12-08 · -
@@ -57793,9 +57797,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 7 sales, newest 2026-11-01 at $82
 
 ## 2024 Pokémon Surging Sparks Milotic ex #237 Special Illustration Rare
-`milotic-ex-surging-sparks-special-illustration-rare-237` · checked 2026-12-07 · -
+`milotic-ex-surging-sparks-special-illustration-rare-237` · checked 2026-12-12 · https://alt.xyz/itm/ddb4b122-8613-43d1-a57f-75a6c8cfa2a8/sold
 
-- **PSA 10**: 10 sales, newest 2025-02-23 at $376
+- **PSA 10**: 25 sales, newest 2026-12-10 at $214
+- **PSA 9**: 15 sales, newest 2026-12-10 at $90
+- **PSA 8**: 15 sales, newest 2026-12-10 at $80
+- **PSA 7**: 5 sales, newest 2026-09-12 at $96
+- **PSA 6**: 1 sale, newest 2026-11-19 at $70
+- **CGC 10**: 15 sales, newest 2026-12-11 at $81
+- **CGC 9.5**: 8 sales, newest 2026-11-13 at $86
+- **CGC 9**: 16 sales, newest 2026-11-11 at $84
+- **CGC 8.5**: 3 sales, newest 2026-09-22 at $133
+- **CGC 8**: 3 sales, newest 2026-12-04 at $75
+- **BGS 10**: 3 sales, newest 2026-10-04 at $405
+- **BGS 9.5**: 8 sales, newest 2026-11-09 at $175
+- **BGS 9**: 6 sales, newest 2026-11-12 at $75
+- **BGS 8.5**: 1 sale, newest 2026-04-12 at $84
+- **CGC Authentic**: 2 sales, newest 2026-08-09 at $65
+- **CGC Pristine 10**: 16 sales, newest 2026-11-26 at $220
+- **PSA 8.5**: 4 sales, newest 2026-11-22 at $76
+- **SGC 10**: 1 sale, newest 2026-09-06 at $138
+- **SGC 9.5**: 2 sales, newest 2026-06-11 at $128
 
 ## 2024 Pokémon Surging Sparks Pikachu ex #238 Special Illustration Rare
 `pikachu-ex-surging-sparks-special-illustration-rare-238` · checked 2026-12-07 · -
