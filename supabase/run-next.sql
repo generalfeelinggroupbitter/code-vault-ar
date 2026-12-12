@@ -544,3 +544,91 @@ alter table public.people alter column dm set default 'everyone';
 -- 17. (12 Dec 2026) Give Creator by the person's Google EMAIL, not their Code Name (a Code Name can belong to an older account id):
 -- insert into public.code_redemptions (code, user_id, plan, until)
 --   select '<CODE>', id, 'creator', now() + interval '3650 days' from auth.users where email = '<their google email>' on conflict do nothing;
+
+-- ===== 18. (12 Dec 2026) iPhone subscriptions and referrals =====
+-- Owner, 12 Dec 14:00: everyone gets a personal referral code (their Code Name). When a friend who joined with it
+-- starts their first PAID month (after the free trial), the referrer gets one month free of the same tier,
+-- as a one-time Apple offer code (the owner makes these in App Store Connect and pastes them in below).
+-- Purchases are written only by the store worker (worker/store.js) after it asks Apple itself.
+
+create table if not exists public.store_subs (
+  user_id uuid primary key references auth.users(id) on delete cascade,
+  tier text not null check (tier in ('plus','unlimited')),
+  expires_at timestamptz not null,
+  first_paid_at timestamptz,
+  original_tx text unique,
+  sandbox boolean not null default false,
+  updated_at timestamptz not null default now()
+);
+alter table public.store_subs enable row level security;
+drop policy if exists "see my store plan" on public.store_subs;
+create policy "see my store plan" on public.store_subs for select using (user_id = auth.uid());
+
+create table if not exists public.referrals (
+  friend_id uuid primary key default auth.uid() references auth.users(id) on delete cascade,
+  referrer_code text not null,
+  at timestamptz not null default now()
+);
+alter table public.referrals enable row level security;
+drop policy if exists "add my own referral once" on public.referrals;
+create policy "add my own referral once" on public.referrals for insert to authenticated
+  with check (friend_id = auth.uid() and lower(referrer_code) <> lower(coalesce((select code from public.people where user_id = auth.uid()), '')));
+drop policy if exists "see my referral" on public.referrals;
+create policy "see my referral" on public.referrals for select using (friend_id = auth.uid());
+
+create table if not exists public.offer_codes (
+  code text primary key,
+  tier text not null check (tier in ('plus','unlimited')),
+  given_to uuid references auth.users(id) on delete set null,
+  for_friend uuid unique,
+  given_at timestamptz
+);
+alter table public.offer_codes enable row level security;
+drop policy if exists "see my reward codes" on public.offer_codes;
+create policy "see my reward codes" on public.offer_codes for select using (given_to = auth.uid());
+
+-- how many friends you've brought in, and how many have subscribed (for the Invite page)
+create or replace function public.my_referrals() returns json language sql stable security definer set search_path = public as $$
+  select json_build_object(
+    'joined', (select count(*) from referrals r join people p on lower(p.code) = lower(r.referrer_code) where p.user_id = auth.uid()),
+    'rewards', coalesce((select json_agg(json_build_object('code', code, 'tier', tier, 'at', given_at) order by given_at desc) from offer_codes where given_to = auth.uid()), '[]'::json));
+$$;
+revoke all on function public.my_referrals() from public, anon; grant execute on function public.my_referrals() to authenticated;
+
+-- the store worker saves a purchase; the first paid month is kept, never moved later
+create or replace function public.store_sub_upsert(r json) returns void language plpgsql security definer set search_path = public as $$
+begin
+  insert into store_subs (user_id, tier, expires_at, first_paid_at, original_tx, sandbox, updated_at)
+  values ((r->>'user_id')::uuid, r->>'tier', (r->>'expires_at')::timestamptz, (r->>'first_paid_at')::timestamptz, r->>'original_tx', coalesce((r->>'sandbox')::boolean, false), now())
+  on conflict (user_id) do update set tier = excluded.tier, expires_at = excluded.expires_at, original_tx = excluded.original_tx,
+    sandbox = excluded.sandbox, updated_at = now(), first_paid_at = coalesce(store_subs.first_paid_at, excluded.first_paid_at);
+end $$;
+revoke all on function public.store_sub_upsert(json) from public, anon, authenticated;   -- only the worker's service key
+
+-- the reward: once per friend, only for a real (not sandbox) first paid month, never to yourself
+create or replace function public.give_referral_reward() returns trigger language plpgsql security definer set search_path = public as $$
+declare ref_uid uuid; c text;
+begin
+  if new.first_paid_at is null or new.sandbox or (tg_op = 'UPDATE' and old.first_paid_at is not null) then return new; end if;
+  select p.user_id into ref_uid from referrals r join people p on lower(p.code) = lower(r.referrer_code) where r.friend_id = new.user_id;
+  if ref_uid is null or ref_uid = new.user_id or exists (select 1 from offer_codes where for_friend = new.user_id) then return new; end if;
+  select code into c from offer_codes where tier = new.tier and given_to is null limit 1 for update skip locked;
+  if c is null then return new; end if;   -- out of codes: nothing is given; keep the pool topped up (see the bottom of this section)
+  update offer_codes set given_to = ref_uid, for_friend = new.user_id, given_at = now() where code = c;
+  return new;
+end $$;
+drop trigger if exists store_subs_reward on public.store_subs;
+create trigger store_subs_reward after insert or update of first_paid_at on public.store_subs for each row execute function public.give_referral_reward();
+
+-- my_plan: Creator / promo codes as before, plus an active App Store subscription
+create or replace function public.my_plan() returns json language sql stable security definer set search_path = public as $$
+  select json_build_object('plan', plan, 'until', until) from (
+    select plan, until from public.code_redemptions where user_id = auth.uid() and until > now()
+    union all
+    select tier, expires_at from public.store_subs where user_id = auth.uid() and expires_at > now()
+  ) x order by (plan = 'creator') desc, (plan = 'unlimited') desc, until desc limit 1;
+$$;
+revoke all on function public.my_plan() from public, anon; grant execute on function public.my_plan() to authenticated;
+notify pgrst, 'reload schema';
+-- Load Apple offer codes (owner: download each batch's CSV from App Store Connect, then one line per code; never put codes in this public file):
+-- insert into public.offer_codes (code, tier) values ('<CODE>', 'unlimited'), ('<CODE>', 'plus') on conflict do nothing;

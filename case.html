@@ -989,7 +989,7 @@ window.__fitBrand = function () { const h = document.querySelector(".brand h1");
     <p class="glegal">By continuing, you agree to our <a href="https://crackthehiddencode.com/terms" target="_blank" rel="noopener">Terms of use</a> and <a href="https://crackthehiddencode.com/privacy" target="_blank" rel="noopener">Privacy policy</a>.</p>
   </div>
 </div>
-<script src="config.js"></script><script src="modfilter.js"></script><script src="sync.js"></script><script src="social.js"></script><script src="foil.js"></script><script src="market.js"></script><script src="vlist.js"></script>
+<script src="config.js"></script><script src="modfilter.js"></script><script src="sync.js"></script><script src="social.js"></script><script src="store.js"></script><script src="foil.js"></script><script src="market.js"></script><script src="vlist.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/three@0.149.0/build/three.min.js"></script>
 <script>
 (() => {
@@ -3883,7 +3883,7 @@ function onboard(step) {
         if (a && SB) { const r = await fetch(SB.url + "/rest/v1/people?select=user_id&code=eq." + encodeURIComponent(code.value), { headers: { apikey: SB.key, Authorization: "Bearer " + a.access_token } });
           const rows = r.ok ? await r.json() : []; const mine = a.uid || (() => { try { return JSON.parse(atob(a.access_token.split(".")[1].replace(/-/g, "+").replace(/_/g, "/"))).sub; } catch (e) { return ""; } })();
           if (rows.length && rows[0].user_id !== mine) { taken.push(code.value); check(); next.textContent = was; return; } } } catch (e) {}
-      next.textContent = was; next.disabled = false; save({ code: code.value }); go(nextOf()); });
+      next.textContent = was; next.disabled = false; save({ code: code.value }); setTimeout(() => { try { window.CVStore && CVStore.saveReferral().catch(() => {}); } catch (e) {} }, 4000); go(nextOf()); });
   } else if (step === "likes") {
     h.textContent = "What do you collect?"; p.textContent = "Pick as many as you like. We'll use it to find your people.";
     const likes = [...(me.likes || [])], favs = [...(me.favs || [])], gr = [...(me.graders || [])];

@@ -598,9 +598,12 @@ input, textarea, select { font-size: 16px !important; }
 .thcmod .reportbtn { background: none; border: 0; font-size: 12px; padding: 2px 0; }
 .legal { text-align: center; font-size: 12px; color: #9aa0ab; margin: 6px 0 24px; } .legal a { color: #8a8f99; }
 .yourplan { display: grid; gap: 2px; margin: 6px 0 14px; padding: 14px 16px; border-radius: 18px; background: #f3f4f6; } .yourplan small { font: 700 11px Poppins, sans-serif; letter-spacing: .08em; text-transform: uppercase; color: #6d7178; } .yourplan b { font: 800 24px Poppins, sans-serif; } .yourplan span { color: #6d7178; font-size: 14px; }
+.invite { display: grid; gap: 6px; margin: 18px 0 8px; padding: 16px; border-radius: 18px; background: #fff1f2; } .invite small { font: 700 11px Poppins, sans-serif; letter-spacing: .08em; text-transform: uppercase; color: #e80012; } .invite > b { font: 800 18px Poppins, sans-serif; } .invite p { margin: 0; font-size: 13px; }
+.invcode { display: flex; justify-content: space-between; align-items: center; padding: 10px 12px; border-radius: 12px; background: #fff; } .invcode span { font-size: 12px; opacity: .6; } .invcode b { font: 800 16px Poppins, sans-serif; letter-spacing: .04em; }
+.invreward { display: flex; gap: 8px; align-items: center; padding: 8px 10px; border-radius: 12px; background: #fff; font-size: 12.5px; } .invreward span { flex: 1; font-weight: 700; } .invreward code { font-size: 11px; }
 .yourplan.p-creator, .yourplan.p-unlimited { background: #141414; color: #fff; } .yourplan.p-creator b { color: #ff3b47; } .hint.planchk.small { font-size: 11px; opacity: .55; font-weight: 500; }
 </style>
-<script src="config.js"></script><script src="modfilter.js"></script><script src="sync.js"></script><script src="gallery.js"></script><script src="market.js"></script><script src="plans.js"></script><script>window.CV_SOCIAL_MANUAL = true;</script><script src="social.js"></script>
+<script src="config.js"></script><script src="modfilter.js"></script><script src="sync.js"></script><script src="gallery.js"></script><script src="market.js"></script><script src="plans.js"></script><script src="store.js"></script><script>window.CV_SOCIAL_MANUAL = true;</script><script src="social.js"></script>
 </head>
 <body>
 <header class="top">
@@ -2200,13 +2203,51 @@ function renderPlans(main) {
     if (more.length) { ul.append(el("li", "pkey", below ? "Extra with " + p.name : "")); more.forEach((x) => ul.append(el("li", "hl", x))); }
     c.append(ul);
     const b = el("button", "big", p.id === cur.id ? "Your plan" : p.id === "free" ? "Free" : p.id === "creator" ? "By invitation" : p.id === "unlimited" ? "Go Unlimited" : "Choose Plus"); b.type = "button";
-    if (p.id === cur.id || p.id === "free" || p.id === "creator") b.disabled = true; else b.addEventListener("click", () => toast("Subscriptions open when Code Vault launches on the App Store and Google Play"));
+    if (p.id === cur.id || p.id === "free" || p.id === "creator") b.disabled = true;
+    else b.addEventListener("click", async () => {   // 12 Dec 2026: Apple's own payment sheet in the iPhone app
+      if (!(window.CVStore && CVStore.native())) { toast("Subscriptions open when Code Vault launches on the App Store and Google Play"); return; }
+      const was = b.textContent; b.disabled = true; b.textContent = "Opening Apple…";
+      try { await CVStore.buy(p.id); toast("Welcome to " + p.name + "! 🎉"); render(); }
+      catch (e) { if (!/cancel/i.test(String(e && e.message))) toast(String(e && e.message || e)); b.disabled = false; b.textContent = was; }
+    });
     c.append(b); box.append(c);
   });
   main.append(box, el("div", "plannote", CVPlans.LAUNCH_NOTE));
+  if (window.CVStore && CVStore.native()) {   // Apple needs Restore; Redeem opens Apple's own code sheet (referral rewards, creator codes)
+    const row = el("div", "sbtns");
+    const rb = btn("mini ghost", "Restore purchases", async () => { try { await CVStore.restore(); toast("Restored"); render(); } catch (e) { toast(String(e && e.message || e)); } });
+    const cb = btn("mini ghost", "Redeem a code", () => CVStore.redeem().catch(() => {}));
+    row.append(rb, cb); main.append(row);
+  }
+  main.append(inviteBox());
   // Apple 3.1.2: auto-renew terms and links next to the plans (11 Dec 2026)
   main.append(el("div", "plannote", "Plus and Unlimited are monthly subscriptions that renew automatically until you cancel. Payment is charged to your Apple ID or Google Play account. Cancel any time, at least 24 hours before renewal, in your account settings."));
   const pl = el("p", "legal"); pl.innerHTML = '<a href="https://crackthehiddencode.com/terms" target="_blank" rel="noopener">Terms of use</a> · <a href="https://crackthehiddencode.com/privacy" target="_blank" rel="noopener">Privacy policy</a>'; main.append(pl);   // 10 Dec 17:06 (owner): the free trial and creator codes come from Apple and Google at launch, not the app
+}
+
+/* ---------- invite friends (owner, 12 Dec 2026): your Code Name is your referral code ---------- */
+function inviteBox() {
+  const me = myProfile() || {}, box = el("div", "invite");
+  box.append(el("small", "", "Invite friends"), el("b", "", "Get a month free"),
+    el("p", "", "Share your link. When a friend joins and starts paying for Plus or Unlimited, you get one month of the same plan free."));
+  if (!me.code) { box.append(el("p", "hint", "Pick a Code Name first: it's your invite code.")); return box; }
+  const link = window.CVStore ? CVStore.inviteLink(me.code) : "";
+  const code = el("div", "invcode"); code.append(el("span", "", "Your code"), el("b", "", me.code)); box.append(code);
+  box.append(btn("big", "Share my invite link", async () => {
+    const text = "Join me on Code Vault, the app for graded slabs. Use my code " + me.code + ": " + link;
+    try { if (navigator.share) await navigator.share({ title: "Code Vault", text, url: link }); else { await navigator.clipboard.writeText(link); toast("Link copied"); } } catch (e) {}
+  }));
+  const stats = el("div", "invstats"); box.append(stats);
+  if (window.CVStore) CVStore.mine().then((m) => {
+    if (!m) return; stats.textContent = "";
+    stats.append(el("p", "", m.joined + (m.joined === 1 ? " friend has" : " friends have") + " joined with your code"));
+    (m.rewards || []).forEach((r) => {
+      const d = el("div", "invreward"); d.append(el("span", "", "1 month " + (r.tier === "unlimited" ? "Unlimited" : "Plus") + " free"), el("code", "", r.code));
+      if (CVStore.native()) d.append(btn("mini", "Redeem", () => CVStore.redeem().catch(() => {})));
+      stats.append(d);
+    });
+  }).catch(() => {});
+  return box;
 }
 
 /* ---------- routing ---------- */

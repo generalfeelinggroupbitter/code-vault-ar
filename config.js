@@ -44,3 +44,15 @@ window.CV_SUPABASE = {
     return busy;
   };
 })();
+
+// 12 Dec 2026 (owner: personal referral codes): remember who invited this person, from a share link like …/?ref=DISSCO.
+// The first invite wins and is kept for 30 days; it's saved to Supabase once they've signed in and picked a Code Name (store.js).
+(function () {
+  try {
+    const r = new URLSearchParams(location.search).get("ref");
+    if (r && /^[A-Za-z0-9_.]{2,24}$/.test(r)) {
+      const old = JSON.parse(localStorage.getItem("cv.ref") || "null");
+      if (!old || Date.now() - old.at > 30 * 864e5) localStorage.setItem("cv.ref", JSON.stringify({ code: r, at: Date.now() }));
+    }
+  } catch (e) {}
+})();
