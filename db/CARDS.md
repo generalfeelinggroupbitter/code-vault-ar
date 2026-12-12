@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 280030 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 280142 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -46189,18 +46189,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-05-03 at $4,020
 
 ## 2007 Pokémon Diamond & Pearl Secret Wonders Ho-Oh #10 Reverse Holo
-`ho-oh-secret-wonders-reverse-holo-10` · checked 2026-12-08 · -
+`ho-oh-secret-wonders-reverse-holo-10` · checked 2026-12-12 · https://alt.xyz/itm/aaf1af2f-ba06-4728-a095-4fc90ddf64b1/sold
 
 - **PSA 10**: 1 sale, newest 2026-04-09 at $7,500
-- **PSA 9**: 11 sales, newest 2026-11-22 at $660
+- **PSA 9**: 9 sales, newest 2026-11-22 at $660
 - **PSA 8**: 13 sales, newest 2026-11-08 at $309
-- **PSA 7**: 1 sale, newest 2026-11-19 at $90
+- **PSA 7**: 7 sales, newest 2026-12-08 at $178
+- **PSA 6**: 1 sale, newest 2026-09-25 at $39
+- **PSA 4**: 1 sale, newest 2026-09-09 at $12
 - **PSA 1**: 1 sale, newest 2026-10-09 at $175
 - **CGC 10**: 1 sale, newest 2026-07-05 at $566
 - **CGC 9.5**: 1 sale, newest 2026-03-02 at $62
 - **CGC 9**: 4 sales, newest 2026-10-04 at $130
 - **CGC 8.5**: 2 sales, newest 2026-11-09 at $198
 - **CGC 8**: 2 sales, newest 2026-10-18 at $91
+- **CGC 7**: 1 sale, newest 2026-07-12 at $18
+- **CGC Authentic**: 1 sale, newest 2026-06-12 at $300
 
 ## 2007 Pokémon Diamond & Pearl Secret Wonders Jumpluff #11 Holo
 `jumpluff-secret-wonders-holo-11` · checked 2026-12-08 · -
@@ -53727,9 +53731,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 16 sales, newest 2026-12-07 at $25
 
 ## 2022 Pokémon Japanese Incandescent Arcana Ho-Oh V #055/068 Holo
-`ho-oh-v-japanese-incandescent-arcana-055` · checked 2026-12-07 · -
+`ho-oh-v-japanese-incandescent-arcana-055` · checked 2026-12-12 · https://alt.xyz/itm/727d5f04-564c-4329-a2ae-53a6cf01f55e/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-02 at $58
+- **PSA 10**: 14 sales, newest 2026-12-02 at $58
+- **PSA 9**: 13 sales, newest 2026-10-14 at $35
+- **PSA 8**: 6 sales, newest 2026-09-20 at $17
+- **PSA 7**: 3 sales, newest 2026-03-29 at $11
+- **PSA 5**: 2 sales, newest 2026-05-17 at $9
+- **CGC 10**: 14 sales, newest 2026-11-24 at $15
+- **CGC 9.5**: 3 sales, newest 2026-10-06 at $10
+- **CGC 9**: 16 sales, newest 2026-10-15 at $13
+- **CGC 8.5**: 11 sales, newest 2026-10-02 at $11
+- **CGC 8**: 4 sales, newest 2026-04-12 at $7
+- **BGS 10**: 1 sale, newest 2026-07-08 at $126
+- **BGS 9**: 1 sale, newest 2026-07-19 at $9
+- **CGC 5.5**: 1 sale, newest 2026-11-25 at $7
+- **CGC Pristine 10**: 16 sales, newest 2026-12-08 at $19
 
 ## 2022 Pokémon Japanese Incandescent Arcana Radiant Jirachi #045/068 Holo
 `radiant-jirachi-japanese-incandescent-arcana-045` · checked 2026-12-07 · -
