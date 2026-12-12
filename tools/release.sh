@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # The only way an update goes out: syntax checks, then every permanent check, then commit and push.
 # Usage: tools/release.sh "What changed"            (full Final Checklist, ~10 min)
-#        CHECKS="039 040" tools/release.sh "What changed"   (quick: only those checks + 010 pages load, ~2 min; owner, 8 Dec 2026)
+#        CHECKS="039 040" tools/release.sh "What changed"   (quick: only those areas + 201 sign-in and pages load, ~2 min; owner, 8 Dec 2026)
 # The full Final Checklist also runs every night (scheduled task) and the owner is told about any failure.
 set -euo pipefail
 cd "$(dirname "$0")/.."
@@ -34,9 +34,9 @@ echo "2/4  cache name bumped?"
 git diff --quiet HEAD -- sw.js && { echo "STOP: bump const V in sw.js so phones get the new files"; exit 1; } || true
 
 if [ -n "${CHECKS:-}" ]; then
-  echo "3/4  quick checks: 010 $CHECKS (full checklist runs tonight)"
+  echo "3/4  quick checks: 201 $CHECKS (full checklist runs tonight)"
   git fetch -q origin main || true
-  python3 tests/run.py --lock 010 $CHECKS
+  python3 tests/run.py --lock 201 $CHECKS
 else
   echo "3/4  Final Checklist"
   git fetch -q origin main || true

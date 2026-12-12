@@ -352,7 +352,7 @@ body.softpg .pickgrp .row:not(:has(+ .row)) { margin-bottom: 0; }
 .gplace { position: absolute; left: 6px; right: 6px; bottom: 6px; padding: 4px 8px; border-radius: 99px; background: rgba(0,0,0,.55); color: #fff; font: 700 11px Poppins, sans-serif; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; text-align: left; }
 .gnone { padding: 18px 16px; font: 600 13px/1.45 Poppins, sans-serif; color: var(--muted); text-align: center; }
 .ggrid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; } .gcell { position: relative; border: 0; padding: 0; border-radius: 14px; overflow: hidden; aspect-ratio: .8; background: #111; }
-.gbig { width: 100%; max-height: 60svh; object-fit: contain; border-radius: 16px; background: #111; } .gcap { margin-top: 8px; font: 700 13px Poppins, sans-serif; color: var(--ink); text-align: center; }
+.gbig { display: block; width: auto; max-width: 100%; height: auto; max-height: 68svh; margin: 0 auto; object-fit: contain; border-radius: 16px; background: none; }   /* 13 Dec: the photo fills its own shape, no black bars at the sides */ .gcap { margin-top: 8px; font: 700 13px Poppins, sans-serif; color: var(--ink); text-align: center; }
 .ravatar.sleep .av { transform: rotate(-80deg) scale(.85); transition: transform .4s; filter: saturate(.7); }
 .zzz { position: absolute; left: 70%; top: -10px; pointer-events: none; } .zzz span { position: absolute; font: 900 14px Poppins, sans-serif; color: #2f6bff; opacity: 0; animation: zz 1.8s ease-out infinite; } .zzz span:nth-child(2) { animation-delay: .6s; font-size: 17px; } .zzz span:nth-child(3) { animation-delay: 1.2s; font-size: 20px; }
 @keyframes zz { 0% { opacity: 0; transform: translate(0, 0); } 20% { opacity: 1; } 100% { opacity: 0; transform: translate(18px, -34px); } }
@@ -643,7 +643,9 @@ async function applySocial(publish) {   // pull the shared side from Supabase in
   const S = await CVSocial.load(); SOC = CVSocial.on(); if (!SOC) return false;
   INDEX = CVSocial.index(); BASES = CVSocial.bases();
   store.set("crew", CVSocial.crew()); store.set("requests", CVSocial.requests()); store.set("sent", CVSocial.sent()); store.set("following", CVSocial.crew()); store.set("bases", CVSocial.myBaseIds());
-  BASES.forEach((b) => { store.set("bpic." + b.id, b.pic || ""); if (b.theme) store.set("bgym." + b.id, b.theme); });
+  BASES.forEach((b) => { const p = PIC_PENDING[b.id];
+    if (p && (b.pic || "") !== p.url && Date.now() - p.at < 120000) b.pic = p.url; else delete PIC_PENDING[b.id];   // a picture you just chose wins until the server has it
+    store.set("bpic." + b.id, b.pic || ""); if (b.theme) store.set("bgym." + b.id, b.theme); });
   if (publish) CVSocial.autoPublish();   // your card and shared vault (private vaults are still shared with your crew; the page decides who sees them)
   CVSocial.notifyCheck();
   return true;
@@ -828,8 +830,16 @@ function squarePic(f, done) {   // position the photo: drag to move, pinch or sl
   };
   img.src = URL.createObjectURL(f);
 }
-function choosePic(done) { const inp = el("input"); inp.type = "file"; inp.accept = "image/*"; inp.addEventListener("change", () => { const f = inp.files && inp.files[0]; if (f) squarePic(f, done); }); inp.click(); }
-function pickBasePic(b) { choosePic((url) => { store.set("bpic." + b.id, url); if (live()) CVSocial.updateBase(b.id, { pic: url }).catch(liveErr); toast("Base picture updated"); render(); }); }
+// 13 Dec 2026 04:31 (owner: "when I try to change the base photo it doesn't until second try"): two causes.
+// 1) iPhone can drop the 'change' of a file picker that isn't on the page, so the first pick did nothing: the picker now sits on
+//    the page (hidden) until it's used. 2) The page re-reads bases from the server right after, and the server still had the old
+//    picture, so the new one was swapped back: a picture you just chose now wins until the server has it too.
+const PIC_PENDING = {};
+function choosePic(done) { const inp = el("input"); inp.type = "file"; inp.accept = "image/*"; inp.style.cssText = "position:fixed;left:-9999px;opacity:0";
+  document.body.append(inp); const end = () => setTimeout(() => inp.remove(), 1000);
+  inp.addEventListener("change", () => { const f = inp.files && inp.files[0]; if (f) squarePic(f, done); end(); }); inp.addEventListener("cancel", end); inp.click(); }
+function pickBasePic(b) { choosePic((url) => { PIC_PENDING[b.id] = { url, at: Date.now() }; store.set("bpic." + b.id, url); const lb = BASES.find((x) => x.id === b.id); if (lb) lb.pic = url;
+  if (live()) CVSocial.updateBase(b.id, { pic: url }).catch((e) => { delete PIC_PENDING[b.id]; liveErr(e); }); toast("Base picture updated"); render(); }); }
 function baseRow(b, extra) {
   const r = el("button", "row"); r.type = "button";
   const tx = el("div", "tx"); const n = (b.members || []).length + (isMember(b) && !(b.members || []).includes(myProfile().code) ? 1 : 0);

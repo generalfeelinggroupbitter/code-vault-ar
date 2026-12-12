@@ -247,10 +247,11 @@ class Phone:
         self.page = ctx.new_page(); self.errors = []
         self.page.on("pageerror", lambda e: self.errors.append(str(e)[:200]))
         self.page.goto(bench.base + "hub.html#none"); self.page.wait_for_timeout(300)
-        self.page.evaluate("""([t,c,dm,owner,signed])=>{ localStorage.clear();
+        self.page.evaluate("""([t,c,dm,owner,signed,u])=>{ localStorage.clear();
             if (signed) localStorage.setItem('cv.auth', JSON.stringify({access_token:t, refresh_token:'r', expires_at:Math.floor(Date.now()/1000)+3600, user:{id:'x'}}));
             localStorage.setItem('cv.social.me', JSON.stringify({code:c, onboarded:true, visibility:'public', dm:dm, bio:'hi from '+c}));
-            if (owner) localStorage.setItem('cv.owner','1'); }""", [token(uid), code, dm, owner, signed_in])
+            if (owner) localStorage.setItem('cv.owner','1');
+            if (signed && u) localStorage.setItem('cv.data.owner', u); }""", [token(uid), code, dm, owner, signed_in, uid])
         self.page.goto("about:blank")
 
     def go(self, path, wait=2500):

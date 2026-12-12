@@ -1966,6 +1966,16 @@ function resumeCam(force) {   // coming back to the app (or from the phone's cam
 let hiddenAt = 0;
 document.addEventListener("visibilitychange", () => { if (document.hidden) { hiddenAt = Date.now(); return; } if (stream) resumeCam(Date.now() - hiddenAt > 1500); });
 window.addEventListener("pageshow", (e) => { if (stream && e.persisted) resumeCam(true); });
+// 12 Dec 2026 21:07 (owner: a black screen after adding slabs): on iPhone, taking a photo with the phone's own camera (or a photo
+// picker) can quietly stop this page's camera without the page ever being hidden, so nothing restarted it. Now a stalled picture
+// is noticed (the video stops moving for 2.5 s while the page is open) and the camera is started again by itself.
+let camT = -1, camStill = 0;
+setInterval(() => {
+  if (!stream || document.hidden || fitting) { camStill = 0; return; }
+  const t = video.currentTime; if (t === camT || video.readyState < 2) camStill++; else camStill = 0; camT = t;
+  if (camStill >= 5) { camStill = 0; resumeCam(true); }
+}, 500);
+window.addEventListener("focus", () => { if (stream) resumeCam(false); });
 function vaultMatch(L) {   // a slab you already have. With a cert, only the cert decides (one misread digit allowed);
   // without one, grader, grade and every distinctive word of the card name must agree, so "Rayquaza Selection" is never your "Rayquaza EX"
   const c = String(L.cert || "").replace(/\D/g, "");
@@ -2663,7 +2673,9 @@ $("addSave").addEventListener("click", async () => {
     if (addComps) { try { applyResearch(s, addComps); } catch (e) {} }   // the comps found while adding go in at once
     try { await store.put(s); } catch (e) { toast("Added for now (this browser can't save it)"); }
     if (GO === "add") { toast("Added to your vault"); const r = autoResearch(s).catch(() => {}); await Promise.race([r, new Promise((ok) => setTimeout(ok, 5000))]); location.replace("case.html"); return; }   // back to the case, where it now shows
-    slabs.push(s); closeSheets(); selectSlab(s.id); toast("Added. Scanning for sales and history…"); autoResearch(s).then((ok) => toast(ok ? "Found it. Market data loaded" : "Added. No public sales found yet"));
+    // 12 Dec 2026 21:08 (owner: "why does adding slab using slab upload go to AR"): added from the Vault, you go back to the Vault
+    // with the new slab in it. Only when the camera is already running (adding while holding slabs in AR) do you stay in AR.
+    slabs.push(s); closeSheets(); selectSlab(s.id); if (!stream) openVault(false); toast("Added. Scanning for sales and history…"); autoResearch(s).then((ok) => toast(ok ? "Found it. Market data loaded" : "Added. No public sales found yet"));
   } finally { btn.textContent = "Add slab"; addBtn(); }
 });
 
@@ -2982,6 +2994,9 @@ $("camBtn").addEventListener("click", async () => {
 $("snapBtn").addEventListener("click", async () => {
   if (realMode) { snapLive(); return; }
   const fl = $("flash"); fl.classList.add("on"); requestAnimationFrame(() => requestAnimationFrame(() => fl.classList.remove("on")));
+  // 13 Dec 2026 04:32 (owner: "why the ar photo saved is reduced in size"): the live view draws at 1.5x to stay smooth, so photos came
+  // out small (about 590 px wide). For the photo only, the scene is drawn once at the phone's full sharpness (up to 3x), then put back.
+  const prPrev = renderer.getPixelRatio(), prSnap = Math.min(devicePixelRatio || 1, 3); if (prSnap > prPrev) renderer.setPixelRatio(prSnap), renderer.setSize(W, H, false);
   const cw = canvas.width, ch = canvas.height, kk = cw / W, out = document.createElement("canvas"); out.width = cw; out.height = ch;
   const g = out.getContext("2d"), vw = video.videoWidth, vh = video.videoHeight, s = Math.max(W / vw, H / vh) * kk;
   if (mode === "tilt") {
@@ -2993,7 +3008,8 @@ $("snapBtn").addEventListener("click", async () => {
   }
   renderer.render(scene, cam3); g.drawImage(canvas, 0, 0);
   g.font = 14 * kk + "px Poppins, sans-serif"; g.fillStyle = "rgba(255,255,255,.85)"; g.textAlign = "right"; g.fillText("CODE VAULT", cw - 18 * kk, 30 * kk);
-  const blob = await new Promise((r) => out.toBlob(r, "image/jpeg", 0.85)); if (!blob) return;   // 11 Dec: a smaller photo shares faster in the iPhone app
+  if (renderer.getPixelRatio() !== prPrev) { renderer.setPixelRatio(prPrev); renderer.setSize(W, H, false); }
+  const blob = await new Promise((r) => out.toBlob(r, "image/jpeg", 0.88)); if (!blob) return;   // 11 Dec: a smaller photo shares faster in the iPhone app
   snapSheet(blob);
 });
 function snapSheet(blob) {   // after a snap: post it to your gallery (with where you are), share it, or save it

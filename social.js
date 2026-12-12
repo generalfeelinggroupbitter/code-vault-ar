@@ -35,7 +35,13 @@
     await Promise.race([myPlan(), new Promise((r) => setTimeout(r, 4000))]);   // 11 Dec 2026: the plan always comes from the server; 12 Dec (owner couldn't see Creator): waited for, so the page shows it the first time
     try {
       const [people, follows, bases, members, keys, dms] = await Promise.all([
-        rest("people?select=user_id,code,pic,bio,ig,dm,allows,visibility,slabs,thumbs,updated_at&limit=2000"),
+        // 12 Dec 2026 (privacy check): the slab pictures of a private vault only reach its owner's crew. The server hands
+        // them out through vault_thumbs(); until that is set up (Supabase section 19), the old column read still works.
+        rest("rpc/vault_thumbs", { method: "POST", body: "{}" }).then((t) => ({ thumbs: t }), () => null).then(async (x) => x
+          ? { rows: await rest("people?select=user_id,code,pic,bio,ig,dm,allows,visibility,slabs,updated_at&limit=2000"), thumbs: x.thumbs }
+          : { rows: await rest("people?select=user_id,code,pic,bio,ig,dm,allows,visibility,slabs,thumbs,updated_at&limit=2000"), thumbs: null }).then((r) => {
+            if (r.thumbs) { const m = {}; (r.thumbs || []).forEach((t) => (m[t.user_id] = t.thumbs || [])); (r.rows || []).forEach((p) => (p.thumbs = m[p.user_id] || [])); }
+            return r.rows; }),
         rest("follows?select=follower,followee"),
         rest("bases?select=*&order=created_at.desc&limit=500"),
         rest("base_members?select=*&limit=5000"),
@@ -162,7 +168,9 @@
   }
   async function showcaseOf(code) {   // someone's shared slabs (front and back pictures live in the public gallery folder)
     const p = S.byCode[code]; if (!p) return null;
-    const rows = await rest("people?select=showcase&user_id=eq." + p.user_id); return ((rows && rows[0] && rows[0].showcase) || []).map((x) => ({ ...x, back: x.back || x.front }));   // a slab shared without a back photo shows its front on both sides
+    let list = null; try { list = await rest("rpc/vault_of", { method: "POST", body: JSON.stringify({ p: p.user_id }) }); } catch (e) {}   // 12 Dec: only if you may see it (section 19)
+    if (list == null) { const rows = await rest("people?select=showcase&user_id=eq." + p.user_id); list = rows && rows[0] && rows[0].showcase; }
+    return (list || []).map((x) => ({ ...x, back: x.back || x.front }));   // a slab shared without a back photo shows its front on both sides
   }
   async function publishShowcase(list) {   // [{id, name, sub, grader, grade, cert, front: Blob|url, back: Blob|url}]
     if (!S.on || !list) return;
