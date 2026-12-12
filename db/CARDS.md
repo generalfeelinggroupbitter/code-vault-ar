@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 271598 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 271827 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -6201,22 +6201,38 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 3 sales, newest 2026-07-17 at $25
 
 ## 1997 Pokémon Japanese Rocket Gang Rainbow Energy Holo
-`rainbow-energy-japanese-rocket-holo` · checked 2026-12-04 · Alt
+`rainbow-energy-japanese-rocket-holo` · checked 2026-12-12 · Alt, https://alt.xyz/itm/af0b0154-e213-42f2-b2f9-d77c412c3176/sold
 
-- PSA 10: *none found*
-- PSA 9: *none found*
-- PSA 8: *none found*
-- PSA 7: *none found*
-- PSA 6: *none found*
-- PSA 5: *none found*
-- PSA 4: *none found*
-- PSA 3: *none found*
-- PSA 2: *none found*
-- PSA 1: *none found*
-- **CGC 7**: 1 sale, newest 2026-11-30 at $13
+- **PSA 10**: 14 sales, newest 2026-11-30 at $355
+- **PSA 9**: 16 sales, newest 2026-12-09 at $75
+- **PSA 8**: 14 sales, newest 2026-11-16 at $27
+- **PSA 7**: 7 sales, newest 2026-10-14 at $25
+- **PSA 6**: 5 sales, newest 2026-10-01 at $16
+- **PSA 5**: 4 sales, newest 2026-11-02 at $11
+- **PSA 4**: 1 sale, newest 2026-10-20 at $14
+- **PSA 3**: 1 sale, newest 2026-01-31 at $13
+- **PSA 2**: 2 sales, newest 2026-12-05 at $15
+- **PSA 1**: 1 sale, newest 2026-04-08 at $40
+- **CGC 10**: 7 sales, newest 2026-12-10 at $100
+- **CGC 9.5**: 1 sale, newest 2026-09-27 at $22
+- **CGC 9**: 7 sales, newest 2026-11-26 at $29
+- **CGC 8.5**: 6 sales, newest 2026-12-05 at $25
+- **CGC 8**: 8 sales, newest 2026-11-22 at $19
+- **CGC 7**: 6 sales, newest 2026-12-07 at $16
+- **BGS 9.5**: 1 sale, newest 2025-12-14 at $47
+- **BGS 9**: 1 sale, newest 2026-05-11 at $160
+- **BGS 8.5**: 1 sale, newest 2026-10-18 at $23
 - Raw: *none found*
-- **CGC 5.5**: 1 sale, newest 2026-11-29 at $10
-- **CGC 7.5**: 1 sale, newest 2026-11-29 at $57
+- **CGC 3**: 1 sale, newest 2026-06-04 at $10
+- **CGC 3.5**: 2 sales, newest 2026-11-22 at $7
+- **CGC 4**: 2 sales, newest 2026-08-09 at $8
+- **CGC 4.5**: 2 sales, newest 2026-09-04 at $8
+- **CGC 5**: 1 sale, newest 2026-10-25 at $13
+- **CGC 5.5**: 2 sales, newest 2026-12-06 at $19
+- **CGC 7.5**: 8 sales, newest 2026-11-29 at $57
+- **CGC Authentic**: 1 sale, newest 2026-01-18 at $12
+- **CGC Pristine 10**: 2 sales, newest 2026-11-19 at $154
+- **PSA Authentic**: 15 sales, newest 2026-11-25 at $1,000
 
 ## 1997 Pokémon Japanese Rocket Gang Rocket's Sneak Attack Holo
 `rockets-sneak-attack-japanese-rocket-holo` · checked 2026-12-11 · Alt, https://alt.xyz/itm/ed31aa3f-f629-4b00-9ece-9d40a2b96e99/sold
@@ -34282,9 +34298,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 2 sales, newest 2026-01-31 at $200
 
 ## 2004 Pokémon EX Hidden Legends Regirock ex ex #98 Cracked Ice Holo
-`regirock-ex-ex-hidden-legends-cracked-ice-holo-98` · checked 2026-12-05 · eBay
+`regirock-ex-ex-hidden-legends-cracked-ice-holo-98` · checked 2026-12-12 · eBay, https://alt.xyz/itm/162cf774-891e-4c58-b9aa-fa198cf2889e/sold
 
-- **PSA 10**: 1 sale, newest 2026-06-21 at $2,336
+- **PSA 10**: 14 sales, newest 2026-12-04 at $2,125
+- **PSA 9**: 14 sales, newest 2026-11-29 at $475
+- **PSA 8**: 16 sales, newest 2026-12-03 at $277
+- **PSA 7**: 11 sales, newest 2026-12-09 at $201
+- **PSA 6**: 5 sales, newest 2026-10-16 at $184
+- **PSA 5**: 2 sales, newest 2026-03-17 at $50
+- **PSA 3**: 1 sale, newest 2026-02-18 at $75
+- **PSA 1**: 2 sales, newest 2026-07-25 at $195
+- **CGC 10**: 8 sales, newest 2026-11-01 at $810
+- **CGC 9**: 6 sales, newest 2026-11-01 at $276
+- **CGC 8.5**: 2 sales, newest 2026-05-02 at $169
+- **CGC 8**: 1 sale, newest 2026-12-02 at $114
+- **BGS 9.5**: 2 sales, newest 2026-12-06 at $968
+- **CGC 2**: 1 sale, newest 2026-01-30 at $80
+- **CGC 5.5**: 1 sale, newest 2026-11-22 at $55
+- **CGC 6**: 1 sale, newest 2026-01-07 at $100
+- **CGC Authentic**: 1 sale, newest 2026-06-21 at $79
+- **CGC Pristine 10**: 1 sale, newest 2026-07-26 at $1,825
+- **PSA 8.5**: 1 sale, newest 2026-10-19 at $786
+- **SGC 6**: 1 sale, newest 2026-02-12 at $110
+- **SGC 9.5**: 3 sales, newest 2026-12-05 at $153
 
 ## 2004 Pokémon EX Hidden Legends Regirock ex ex #98 Holo
 `regirock-ex-ex-hidden-legends-holo-98` · checked 2026-12-11 · Alt, Fanatics, eBay, https://alt.xyz/itm/397b0737-a096-4cc5-b521-6484545d2c2b/sold

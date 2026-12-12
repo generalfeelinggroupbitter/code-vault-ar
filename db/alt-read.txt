@@ -6222,3 +6222,5 @@ psyduck-japanese-topsun-blue-back-54 | ONEREAD-DONE | 2026-12-12 | replaced 1 sa
 raichu-ex-firered-leafgreen-holo-12 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 81 from Alt; pop 33 grades
 raichu-ex-firered-leafgreen-reverse-holo-12 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 70 from Alt; pop 26 grades
 raichu-ex-holon-phantoms-reverse-holo-15 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 74 from Alt; pop 30 grades
+rainbow-energy-japanese-rocket-holo | ONEREAD-DONE | 2026-12-12 | replaced 3 sales of the last 12 months with 139 from Alt; pop 42 grades
+regirock-ex-ex-hidden-legends-cracked-ice-holo-98 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 94 from Alt; pop 35 grades
