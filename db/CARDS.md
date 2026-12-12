@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 276307 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 276341 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -48750,12 +48750,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 2 sales, newest 2026-10-14 at $80
 
 ## 2008 Pokémon Diamond & Pearl Legends Awakened Dragonite #2 Reverse Holo
-`dragonite-legends-awakened-reverse-holo-2` · checked 2026-12-08 · -
+`dragonite-legends-awakened-reverse-holo-2` · checked 2026-12-12 · https://alt.xyz/itm/d1753e2e-ed47-4597-9f38-6671482e1d7c/sold
 
+- **PSA 10**: 1 sale, newest 2026-10-25 at $66,000
 - **PSA 9**: 2 sales, newest 2026-09-20 at $3,383
-- **PSA 8**: 12 sales, newest 2026-12-06 at $408
+- **PSA 8**: 13 sales, newest 2026-12-07 at $340
+- **PSA 7**: 3 sales, newest 2026-08-22 at $103
+- **PSA 6**: 4 sales, newest 2026-11-28 at $193
+- **PSA 5**: 4 sales, newest 2026-11-08 at $118
+- **PSA 1**: 1 sale, newest 2026-10-08 at $300
 - **CGC 9**: 1 sale, newest 2026-05-26 at $393
-- **CGC 8**: 1 sale, newest 2026-12-01 at $175
+- **CGC 8**: 1 sale, newest 2026-11-30 at $175
+- **CGC 5.5**: 1 sale, newest 2026-10-06 at $89
 
 ## 2008 Pokémon Diamond & Pearl Legends Awakened Froslass #3 Holo
 `froslass-legends-awakened-holo-3` · checked 2026-12-08 · -
@@ -52815,9 +52821,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-07-26 at $60
 
 ## 2021 Pokémon Japanese Skyscraping Perfection Duraludon V #076/067 Full Art
-`duraludon-v-japanese-skyscraping-perfection-full-art-076` · checked 2026-12-07 · -
+`duraludon-v-japanese-skyscraping-perfection-full-art-076` · checked 2026-12-12 · https://alt.xyz/itm/53016496-84e9-4a8d-96de-23ad4da7a01f/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-17 at $118
+- **PSA 10**: 16 sales, newest 2026-12-09 at $36
+- **PSA 9**: 2 sales, newest 2026-03-19 at $20
+- **CGC 10**: 1 sale, newest 2026-10-12 at $13
+- **BGS 9.5**: 1 sale, newest 2026-06-20 at $30
 
 ## 2021 Pokémon Japanese Skyscraping Perfection Duraludon VMAX #083/067 Alt Art
 `duraludon-vmax-japanese-skyscraping-perfection-alt-art-083` · checked 2026-12-07 · -
