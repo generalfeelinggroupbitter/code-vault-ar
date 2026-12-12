@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 279068 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 279227 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -56030,10 +56030,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 10**: 1 sale, newest 2026-11-22 at $11
 
 ## 2024 Pokémon Japanese Crimson Haze Greninja ex #90 SAR
-`greninja-ex-sar-japanese-crimson-haze-90` · checked 2026-12-07 · -
+`greninja-ex-sar-japanese-crimson-haze-90` · checked 2026-12-12 · https://alt.xyz/itm/82cdc2f1-d6b2-4fe1-b9c0-708e1f819347/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-04 at $255
-- **CGC 10**: 1 sale, newest 2026-12-05 at $159
+- **PSA 10**: 15 sales, newest 2026-12-10 at $208
+- **PSA 9**: 15 sales, newest 2026-10-03 at $240
+- **PSA 8**: 9 sales, newest 2026-12-08 at $129
+- **PSA 7**: 1 sale, newest 2026-07-18 at $153
+- **PSA 6**: 3 sales, newest 2026-06-28 at $130
+- **PSA 4**: 1 sale, newest 2026-10-30 at $82
+- **PSA 3**: 1 sale, newest 2026-01-31 at $123
+- **CGC 10**: 15 sales, newest 2026-12-06 at $150
+- **CGC 9.5**: 2 sales, newest 2026-01-21 at $280
+- **CGC 9**: 2 sales, newest 2026-07-19 at $138
+- **CGC 7**: 1 sale, newest 2026-03-15 at $200
+- **BGS 10**: 8 sales, newest 2026-11-02 at $369
+- **BGS 9.5**: 8 sales, newest 2026-11-16 at $113
+- **CGC Authentic**: 1 sale, newest 2026-10-04 at $106
+- **CGC Pristine 10**: 13 sales, newest 2026-11-08 at $295
 
 ## 2024 Pokémon Japanese Crimson Haze Hisuian Growlithe #75 AR
 `hisuian-growlithe-ar-japanese-crimson-haze-75` · checked 2026-12-07 · -
@@ -56626,9 +56639,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-12-05 at $66
 
 ## 2024 Pokémon Japanese Wild Force Gouging Fire ex #93 SAR
-`gouging-fire-ex-sar-japanese-wild-force-93` · checked 2026-12-07 · -
+`gouging-fire-ex-sar-japanese-wild-force-93` · checked 2026-12-12 · https://alt.xyz/itm/cc1d2c51-3469-4ded-b001-776e2f3feadc/sold
 
-- **CGC 10**: 1 sale, newest 2026-12-03 at $50
+- **PSA 10**: 16 sales, newest 2026-11-30 at $45
+- **PSA 9**: 11 sales, newest 2026-11-15 at $24
+- **PSA 8**: 2 sales, newest 2026-12-06 at $28
+- **PSA 6**: 1 sale, newest 2026-02-01 at $23
+- **CGC 10**: 16 sales, newest 2026-12-03 at $50
+- **CGC 9**: 4 sales, newest 2026-10-25 at $8
+- **BGS 10**: 1 sale, newest 2026-05-30 at $70
+- **BGS 9.5**: 4 sales, newest 2026-10-24 at $32
+- **CGC Authentic**: 3 sales, newest 2026-10-04 at $14
+- **CGC Pristine 10**: 13 sales, newest 2026-10-08 at $79
 
 ## 2024 Pokémon Japanese Wild Force Raging Bolt ex #95 SAR
 `raging-bolt-ex-sar-japanese-wild-force-95` · checked 2026-12-07 · -
