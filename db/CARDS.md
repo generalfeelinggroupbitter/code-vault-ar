@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 271251 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 271369 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -8490,9 +8490,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-09-30 at $300
 
 ## 1998 Pokémon Japanese Vending Series 3 Prize Battle (Extra Rule)
-`prize-battle-extra-rule-japanese-vending-series-3` · checked 2026-12-05 · eBay
+`prize-battle-extra-rule-japanese-vending-series-3` · checked 2026-12-12 · eBay, https://alt.xyz/itm/1634ca5e-b435-4a9e-bb83-a765883326b5/sold
 
-- **PSA 9**: 1 sale, newest 2026-04-23 at $51
+- **PSA 10**: 16 sales, newest 2026-12-08 at $246
+- **PSA 9**: 16 sales, newest 2026-12-10 at $40
+- **PSA 8**: 8 sales, newest 2026-12-05 at $48
+- **PSA 7**: 4 sales, newest 2026-11-15 at $34
+- **PSA 6**: 2 sales, newest 2026-07-19 at $17
+- **PSA 5**: 2 sales, newest 2026-11-21 at $34
+- **PSA 3**: 1 sale, newest 2026-11-21 at $26
+- **CGC 10**: 3 sales, newest 2026-10-08 at $113
+- **CGC 9.5**: 2 sales, newest 2026-06-21 at $13
+- **CGC 9**: 5 sales, newest 2026-11-15 at $40
+- **CGC 8.5**: 1 sale, newest 2026-08-14 at $15
+- **CGC 5.5**: 1 sale, newest 2025-12-24 at $6
+- **CGC 6**: 2 sales, newest 2026-10-11 at $36
 
 ## 1998 Pokémon Japanese Vending Series 3 Rhydon #112
 `rhydon-japanese-vending-series-3-112` · checked 2026-12-11 · Fanatics, Goldin, eBay, eBay (3-year), https://alt.xyz/itm/461c7467-75b4-45e3-8da9-023c4474c038/sold
@@ -21498,12 +21510,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-11-19 at $372
 
 ## 2001 Pokémon Japanese VS Series 1st Edition Pryce's Sneasel #43 Holo
-`pryce-s-sneasel-japanese-vs-series-1st-edition-holo-43` · checked 2026-12-05 · -
+`pryce-s-sneasel-japanese-vs-series-1st-edition-holo-43` · checked 2026-12-12 · https://alt.xyz/itm/b437bbf4-88fa-4a24-80dc-ca1aa98e8675/sold
 
-- **PSA 10**: 19 sales, newest 2026-11-28 at $1,150
-- **PSA 9**: 4 sales, newest 2026-11-27 at $300
-- **PSA 8**: 4 sales, newest 2026-11-30 at $162
-- **PSA 7**: 1 sale, newest 2026-12-01 at $220
+- **PSA 10**: 26 sales, newest 2026-11-28 at $1,150
+- **PSA 9**: 16 sales, newest 2026-11-27 at $300
+- **PSA 8**: 14 sales, newest 2026-11-29 at $162
+- **PSA 7**: 5 sales, newest 2026-11-30 at $220
+- **PSA 6**: 1 sale, newest 2026-05-24 at $75
+- **PSA 4**: 1 sale, newest 2026-06-24 at $52
+- **CGC 9.5**: 1 sale, newest 2026-10-13 at $299
+- **CGC 9**: 4 sales, newest 2026-09-09 at $199
+- **CGC 8.5**: 4 sales, newest 2026-10-21 at $146
+- **CGC 8**: 2 sales, newest 2026-09-06 at $107
+- **CGC 7**: 2 sales, newest 2026-07-15 at $69
+- **BGS 8.5**: 1 sale, newest 2026-11-17 at $118
+- **BGS 7.5**: 2 sales, newest 2026-11-10 at $73
+- **CGC 5**: 2 sales, newest 2026-12-07 at $56
+- **CGC 6.5**: 1 sale, newest 2026-01-25 at $36
+- **CGC 7.5**: 1 sale, newest 2026-02-11 at $55
+- **CGC Authentic**: 1 sale, newest 2026-05-03 at $44
 
 ## 2001 Pokémon Japanese VS Series 1st Edition Rocket's Entei #95 Holo
 `rocket-s-entei-japanese-vs-series-1st-edition-holo-95` · checked 2026-12-11 · https://alt.xyz/itm/c1d5062b-0847-49fb-98de-8b32284065cc/sold

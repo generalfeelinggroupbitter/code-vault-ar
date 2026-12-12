@@ -6216,3 +6216,5 @@ pikachu-japanese-topsun-green-back-25 | ONEREAD-DONE | 2026-12-12 | replaced 3 s
 poliwrath-ex-firered-leafgreen-holo-11 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 90 from Alt; pop 25 grades
 poliwrath-japanese-neo-discovery-holo-62 | ONEREAD-DONE | 2026-12-12 | replaced 29 sales of the last 12 months with 80 from Alt; pop 35 grades
 poochyena-ex-delta-species-reverse-holo-79 | ONEREAD-DONE | 2026-12-12 | replaced 2 sales of the last 12 months with 32 from Alt; pop 20 grades
+prize-battle-extra-rule-japanese-vending-series-3 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 63 from Alt; pop 22 grades
+pryce-s-sneasel-japanese-vs-series-1st-edition-holo-43 | ONEREAD-DONE | 2026-12-12 | replaced 14 sales of the last 12 months with 70 from Alt; pop 35 grades
