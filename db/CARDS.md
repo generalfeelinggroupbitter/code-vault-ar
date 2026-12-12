@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 281613 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 281703 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -49797,9 +49797,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 1 sale, newest 2026-04-26 at $36
 
 ## 2008 Pokémon POP Series 7 Kirlia #8 Holo
-`kirlia-pop-series-7-holo-8` · checked 2026-12-05 · -
+`kirlia-pop-series-7-holo-8` · checked 2026-12-12 · https://alt.xyz/itm/c7bba914-9fd0-405b-a072-b5ec09dfaea2/sold
 
 - **PSA 10**: 3 sales, newest 2025-05-13 at $700
+- **PSA 9**: 3 sales, newest 2026-10-29 at $790
+- **PSA 8**: 2 sales, newest 2026-07-08 at $49
+- **PSA 6**: 2 sales, newest 2026-06-23 at $26
+- **PSA 5**: 1 sale, newest 2026-02-12 at $10
+- **PSA 4**: 2 sales, newest 2026-06-08 at $24
+- **CGC 8.5**: 1 sale, newest 2026-12-05 at $30
 
 ## 2008 Pokémon POP Series 7 Latias #3 Holo
 `latias-pop-series-7-holo-3` · checked 2026-12-05 · -
@@ -56354,9 +56360,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-25 at $73
 
 ## 2024 Pokémon Japanese Night Wanderer Kingdra ex #12 Holo
-`kingdra-ex-holo-japanese-night-wanderer-12` · checked 2026-12-07 · -
+`kingdra-ex-holo-japanese-night-wanderer-12` · checked 2026-12-12 · https://alt.xyz/itm/edde760c-c7ef-4236-a7d5-7356d794029f/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-03 at $93
+- **PSA 10**: 2 sales, newest 2026-12-03 at $93
+- **PSA 9**: 6 sales, newest 2026-11-08 at $20
+- **PSA 8**: 1 sale, newest 2026-02-10 at $10
+- **PSA 7**: 2 sales, newest 2026-10-24 at $20
+- **PSA 6**: 1 sale, newest 2026-07-24 at $1
+- **CGC 10**: 15 sales, newest 2026-11-12 at $8
+- **CGC 9.5**: 4 sales, newest 2026-07-23 at $10
+- **CGC 9**: 15 sales, newest 2026-11-26 at $8
+- **CGC 8.5**: 3 sales, newest 2026-07-19 at $16
+- **CGC 8**: 1 sale, newest 2026-02-17 at $9
+- **CGC 7**: 2 sales, newest 2026-03-01 at $103
+- **CGC Authentic**: 12 sales, newest 2026-11-23 at $38
+- **CGC Pristine 10**: 16 sales, newest 2026-12-09 at $30
 
 ## 2024 Pokémon Japanese Night Wanderer Persian #75 AR
 `persian-ar-japanese-night-wanderer-75` · checked 2026-12-07 · -
