@@ -235,16 +235,20 @@
  ],
  "story": [
   [
-   "Card",
-   "Reverse holo version, number 24 of 165, from an e-Card era set. The art stays flat and the foil covers the rest."
+   "Variant",
+   "This is the reverse holo printing of Skyridge 24/144. Same 90 HP, same Metal Weakness, same retreat cost of three, just with extra sparkle for anyone who likes their swine shiny."
   ],
   [
-   "Artist",
-   "Yuka Morii drew this 90 HP Piloswine, Mysterious Mountains 033/088 in Japan, with a holo version at Skyridge H22."
+   "Origin",
+   "Yuka Morii drew it. In Japan this was Mysterious Mountains 033/088, a plain Rare, while the same art went holo at 034/088 and became Skyridge H22 in English."
   ],
   [
    "Card",
-   "Both attacks are borrowed: Freezing Breath first appeared on Neo Destiny's Light Dewgong and Trample on Neo Discovery's Tyranitar."
+   "Neither attack is new. Freezing Breath debuted on Neo Destiny's Light Dewgong, and Trample came from Neo Discovery's Tyranitar. Trample tosses a coin per Benched Pokémon on both sides, so a crowded Bench cuts both ways."
+  ],
+  [
+   "e-Reader",
+   "The long dot strip holds map data for Construction: Action, while the short strip carries Pokédex details and a card summary. Card ID F-64-# marks this numbered version; the H22 holo is plain F-64."
   ]
  ],
  "foil": {
