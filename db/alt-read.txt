@@ -6589,3 +6589,5 @@ pikachu-chr-japanese-dark-phantasma-full-art-073 | ONEREAD-DONE | 2026-12-12 | r
 pikachu-ex-holon-phantoms-gold-star-104 | ONEREAD-DONE | 2026-12-12 | replaced 31 sales of the last 12 months with 255 from Alt; pop 57 grades
 pikachu-ex-rr-japanese-super-electric-breaker-033 | ONEREAD-DONE | 2026-12-12 | replaced 3 sales of the last 12 months with 140 from Alt; pop 31 grades
 pikachu-ex-sar-japanese-super-electric-breaker-132 | ONEREAD-DONE | 2026-12-12 | replaced 2 sales of the last 12 months with 109 from Alt; pop 27 grades
+pikachu-ex-sr-japanese-super-electric-breaker-122 | ONEREAD-DONE | 2026-12-12 | replaced 3 sales of the last 12 months with 104 from Alt; pop 29 grades
+pikachu-ex-surging-sparks-special-illustration-rare-238 | ONEREAD-DONE | 2026-12-12 | replaced 7 sales of the last 12 months with 206 from Alt; pop 37 grades

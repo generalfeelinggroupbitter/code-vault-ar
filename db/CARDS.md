@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 288492 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 288792 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -57295,9 +57295,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 16 sales, newest 2026-12-10 at $17
 
 ## 2024 Pokémon Japanese Super Electric Breaker Pikachu ex #122 SR
-`pikachu-ex-sr-japanese-super-electric-breaker-122` · checked 2026-12-07 · -
+`pikachu-ex-sr-japanese-super-electric-breaker-122` · checked 2026-12-12 · https://alt.xyz/itm/fdacb712-dc19-469a-a9c5-eae070dd1f68/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-04 at $112
+- **PSA 10**: 17 sales, newest 2026-12-09 at $72
+- **PSA 9**: 15 sales, newest 2026-11-22 at $55
+- **PSA 8**: 3 sales, newest 2026-04-09 at $19
+- **PSA 7**: 2 sales, newest 2026-11-13 at $78
+- **CGC 10**: 15 sales, newest 2026-11-24 at $34
+- **CGC 9.5**: 7 sales, newest 2026-09-13 at $18
+- **CGC 9**: 8 sales, newest 2026-11-10 at $23
+- **CGC 8.5**: 5 sales, newest 2026-09-06 at $22
+- **BGS 10**: 3 sales, newest 2026-12-07 at $108
+- **BGS 9.5**: 10 sales, newest 2026-08-15 at $60
+- **BGS 9**: 1 sale, newest 2026-09-06 at $25
+- **BGS 8**: 1 sale, newest 2025-12-20 at $15
+- **BGS Black Label 10**: 1 sale, newest 2026-07-05 at $1,725
+- **CGC Authentic**: 1 sale, newest 2026-10-11 at $19
+- **CGC Pristine 10**: 16 sales, newest 2026-11-28 at $100
+- **PSA 8.5**: 1 sale, newest 2026-12-05 at $26
 
 ## 2024 Pokémon Japanese Super Electric Breaker Pikachu ex #132 SAR
 `pikachu-ex-sar-japanese-super-electric-breaker-132` · checked 2026-12-12 · https://alt.xyz/itm/06cea29f-f1ab-4307-8726-ed57c478ac1c/sold
@@ -58062,11 +58077,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 2 sales, newest 2026-06-11 at $128
 
 ## 2024 Pokémon Surging Sparks Pikachu ex #238 Special Illustration Rare
-`pikachu-ex-surging-sparks-special-illustration-rare-238` · checked 2026-12-07 · -
+`pikachu-ex-surging-sparks-special-illustration-rare-238` · checked 2026-12-12 · https://alt.xyz/itm/af4afdd5-3030-467d-b036-e6bb689f0d81/sold
 
-- **PSA 10**: 23 sales, newest 2026-06-21 at $1,150
-- **PSA 9**: 1 sale, newest 2025-05-22 at $275
-- **BGS 9.5**: 1 sale, newest 2025-01-27 at $850
+- **PSA 10**: 30 sales, newest 2026-12-10 at $615
+- **PSA 9**: 15 sales, newest 2026-12-11 at $200
+- **PSA 8**: 16 sales, newest 2026-12-10 at $180
+- **PSA 7**: 14 sales, newest 2026-11-18 at $164
+- **PSA 5**: 1 sale, newest 2026-05-17 at $256
+- **PSA 4**: 1 sale, newest 2026-02-08 at $190
+- **CGC 10**: 16 sales, newest 2026-12-11 at $248
+- **CGC 9.5**: 16 sales, newest 2026-10-11 at $250
+- **CGC 9**: 15 sales, newest 2026-12-02 at $180
+- **CGC 8.5**: 10 sales, newest 2026-12-06 at $162
+- **CGC 8**: 10 sales, newest 2026-10-01 at $350
+- **CGC 7**: 1 sale, newest 2026-04-26 at $222
+- **BGS 10**: 15 sales, newest 2026-12-10 at $1,539
+- **BGS 9.5**: 17 sales, newest 2026-12-07 at $280
+- **BGS 9**: 16 sales, newest 2026-11-29 at $156
+- **BGS 8.5**: 4 sales, newest 2026-08-04 at $214
+- **BGS 7.5**: 1 sale, newest 2026-11-22 at $150
+- **BGS Black Label 10**: 2 sales, newest 2026-11-26 at $41,617
+- **CGC 6**: 1 sale, newest 2026-04-12 at $240
+- **CGC Authentic**: 2 sales, newest 2026-10-11 at $234
+- **CGC Pristine 10**: 15 sales, newest 2026-11-13 at $939
+- **PSA 8.5**: 4 sales, newest 2026-03-05 at $260
+- **PSA Authentic**: 1 sale, newest 2026-06-23 at $910
+- **SGC 9**: 1 sale, newest 2026-11-02 at $213
 
 ## 2024 Pokémon Temporal Forces Gouging Fire ex #204 Special Illustration Rare
 `gouging-fire-ex-temporal-forces-special-illustration-rare-204` · checked 2026-12-11 · https://alt.xyz/itm/c94390bf-8e10-4f8f-b24f-39d37f0de328/sold
