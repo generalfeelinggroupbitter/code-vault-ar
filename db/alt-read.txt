@@ -6403,3 +6403,5 @@ cresselia-japanese-skyscraping-perfection-full-art-087 | MACHINE-FAIL | 2026-12-
 double-pikachu-bandai-carddass-vending-1998-prism-3 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
 entei-suicune-legend-heartgold-soulsilver-unleashed-95-bottom-half-holo | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
 feraligatr-japanese-heartgold-collection-1st-edition-reverse-holo-25 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
+gallade-pop-series-7-holo-2 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 3 from Alt; pop 11 grades
+galvantula-ex-stellar-crown-special-illustration-rare-168 | ONEREAD-DONE | 2026-12-12 | replaced 0 sales of the last 12 months with 68 from Alt; pop 21 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 277701 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 277771 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -49698,9 +49698,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-04-05 at $14
 
 ## 2008 Pokémon POP Series 7 Gallade #2 Holo
-`gallade-pop-series-7-holo-2` · checked 2026-12-05 · -
+`gallade-pop-series-7-holo-2` · checked 2026-12-12 · https://alt.xyz/itm/f445dd01-13c6-40fb-b364-9a5fc971d3d9/sold
 
 - **PSA 9**: 1 sale, newest 2026-11-22 at $2,025
+- **PSA 8**: 1 sale, newest 2026-10-18 at $350
+- **PSA 7**: 1 sale, newest 2026-04-26 at $36
 
 ## 2008 Pokémon POP Series 7 Kirlia #8 Holo
 `kirlia-pop-series-7-holo-8` · checked 2026-12-05 · -
@@ -56548,9 +56550,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-04-17 at $60
 
 ## 2024 Pokémon Stellar Crown Galvantula ex #168 Special Illustration Rare
-`galvantula-ex-stellar-crown-special-illustration-rare-168` · checked 2026-12-07 · -
+`galvantula-ex-stellar-crown-special-illustration-rare-168` · checked 2026-12-12 · https://alt.xyz/itm/2308595a-ba4a-49b8-b06c-e4ded0e02682/sold
 
-- **PSA 10**: 3 sales, newest 2025-02-09 at $65
+- **PSA 10**: 19 sales, newest 2026-12-11 at $55
+- **PSA 9**: 16 sales, newest 2026-12-07 at $20
+- **PSA 8**: 7 sales, newest 2026-10-31 at $15
+- **CGC 10**: 13 sales, newest 2026-12-03 at $29
+- **CGC 9.5**: 2 sales, newest 2026-07-26 at $16
+- **CGC 9**: 9 sales, newest 2026-11-29 at $27
+- **CGC 8.5**: 2 sales, newest 2026-06-14 at $19
+- **BGS 9.5**: 1 sale, newest 2026-05-01 at $26
+- **BGS 9**: 1 sale, newest 2026-08-20 at $11
+- **CGC Pristine 10**: 1 sale, newest 2026-05-04 at $100
 
 ## 2024 Pokémon Stellar Crown Hydrapple ex #167 Special Illustration Rare
 `hydrapple-ex-stellar-crown-special-illustration-rare-167` · checked 2026-12-07 · -
