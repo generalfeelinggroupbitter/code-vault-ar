@@ -6363,3 +6363,5 @@ cynthia-s-garchomp-ex-sr-japanese-heat-wave-arena-80 | ONEREAD-DONE | 2026-12-12
 dachsbun-ex-stellar-crown-special-illustration-rare-169 | ONEREAD-DONE | 2026-12-12 | replaced 0 sales of the last 12 months with 94 from Alt; pop 23 grades
 darkrai-majestic-dawn-reverse-holo-3 | ONEREAD-DONE | 2026-12-12 | replaced 21 sales of the last 12 months with 24 from Alt; pop 19 grades
 deoxys-pop-series-4-holo-2 | ONEREAD-DONE | 2026-12-12 | replaced 12 sales of the last 12 months with 1 from Alt; pop 1 grades
+dialga-g-lv-x-platinum-122-holo | ONEREAD-DONE | 2026-12-12 | replaced 121 sales of the last 12 months with 2 from Alt; pop 10 grades
+dialga-lv-x-japanese-dp-constructed-standard-deck-holo | ONEREAD-DONE | 2026-12-12 | replaced 35 sales of the last 12 months with 10 from Alt; pop 7 grades

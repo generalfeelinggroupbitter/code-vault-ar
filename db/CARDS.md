@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 276451 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 276307 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -47351,11 +47351,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 5 sales, newest 2026-10-03 at $63
 
 ## 2007 Pokémon Japanese Diamond & Pearl Constructed Standard Deck Dialga Lv.X Holo
-`dialga-lv-x-japanese-dp-constructed-standard-deck-holo` · checked 2026-12-08 · -
+`dialga-lv-x-japanese-dp-constructed-standard-deck-holo` · checked 2026-12-12 · https://alt.xyz/itm/2e1ffab7-a85e-4744-8fe7-5b3c3d599133/sold
 
-- **PSA 10**: 23 sales, newest 2026-10-25 at $1,080
-- **PSA 9**: 9 sales, newest 2026-11-22 at $255
-- **PSA 8**: 3 sales, newest 2026-09-15 at $140
+- **PSA 10**: 7 sales, newest 2026-10-16 at $999
+- **PSA 9**: 3 sales, newest 2026-12-05 at $103
 
 ## 2007 Pokémon Japanese Diamond & Pearl Constructed Standard Deck Palkia Lv.X #523 1st Edition Holo
 `palkia-lv-x-japanese-dp-constructed-standard-deck-523-1st-edition-holo` · checked 2026-12-08 · -
@@ -50196,21 +50195,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 3 sales, newest 2026-10-03 at $1,000
 
 ## 2009 Pokémon Platinum Dialga G Lv.X Holo #122
-`dialga-g-lv-x-platinum-122-holo` · checked 2026-12-08 · -
+`dialga-g-lv-x-platinum-122-holo` · checked 2026-12-12 · https://alt.xyz/itm/2e5ff9be-6c0a-4aed-be7b-9db81552b3a2/sold
 
-- **PSA 10**: 10 sales, newest 2026-11-08 at $11,211
-- **PSA 9**: 29 sales, newest 2026-11-22 at $900
-- **PSA 8**: 32 sales, newest 2026-11-21 at $415
-- **PSA 7**: 7 sales, newest 2026-11-01 at $400
-- **PSA 6**: 5 sales, newest 2026-11-02 at $220
-- **PSA 5**: 2 sales, newest 2026-10-08 at $108
-- **PSA 1**: 5 sales, newest 2026-10-15 at $300
-- **CGC 9.5**: 4 sales, newest 2026-09-22 at $850
-- **CGC 9**: 6 sales, newest 2026-11-15 at $256
-- **CGC 8.5**: 12 sales, newest 2026-11-29 at $210
-- **CGC 8**: 6 sales, newest 2026-11-18 at $207
-- **BGS 9**: 2 sales, newest 2026-04-05 at $350
-- **BGS 8.5**: 1 sale, newest 2026-03-15 at $91
+- **CGC 6**: 1 sale, newest 2026-04-22 at $250
+- **CGC Authentic**: 1 sale, newest 2026-06-28 at $168
 
 ## 2009 Pokémon Platinum Giratina Lv.X Holo #124
 `giratina-lv-x-platinum-124-holo` · checked 2026-12-08 · -
