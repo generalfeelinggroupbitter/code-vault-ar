@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 289704 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 289823 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -40842,10 +40842,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 2 sales, newest 2026-10-04 at $12,200
 
 ## 2005 Pokémon Japanese Golden Sky, Silvery Ocean Gold Star Raikou #039 Holo 1st Edition
-`raikou-japanese-golden-sky-silvery-ocean-gold-star-1st-edition-039` · checked 2026-12-05 · -
+`raikou-japanese-golden-sky-silvery-ocean-gold-star-1st-edition-039` · checked 2026-12-12 · https://alt.xyz/itm/6db4aed4-e567-42db-bf5a-4dcc7ab1d904/sold
 
-- **PSA 10**: 1 sale, newest 2025-08-06 at $4,000
+- **PSA 10**: 9 sales, newest 2026-12-06 at $19,200
+- **PSA 9**: 9 sales, newest 2026-10-12 at $3,800
+- **PSA 8**: 5 sales, newest 2026-08-22 at $1,800
+- **PSA 7**: 2 sales, newest 2026-09-19 at $1,800
+- **PSA 6**: 1 sale, newest 2026-07-12 at $890
+- **PSA 4**: 2 sales, newest 2026-09-16 at $1,150
 - **PSA 2**: 1 sale, newest 2026-03-06 at $500
+- **PSA 1**: 2 sales, newest 2026-11-20 at $850
+- **BGS 5**: 1 sale, newest 2026-11-01 at $900
+- **BGS 6.5**: 1 sale, newest 2026-08-12 at $1,538
+- **BGS 7**: 1 sale, newest 2025-12-21 at $610
+- **CGC 3.5**: 1 sale, newest 2025-12-19 at $655
 
 ## 2005 Pokémon Japanese Golden Sky, Silvery Ocean Gold Star Raikou #039 Holo Unlimited
 `raikou-japanese-golden-sky-silvery-ocean-gold-star-039` · checked 2026-12-11 · https://alt.xyz/itm/3617289c-a5e8-4f26-b6b3-8a3cdc89c795/sold
@@ -41043,10 +41053,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-11-02 at $210
 
 ## 2005 Pokémon POP Series 2 Raikou #3 Holo
-`raikou-pop-series-2-holo-3` · checked 2026-12-05 · -
+`raikou-pop-series-2-holo-3` · checked 2026-12-12 · https://alt.xyz/itm/508bce51-9a19-4184-aca6-5232c0113f4b/sold
 
-- **PSA 9**: 1 sale, newest 2026-11-02 at $2,880
-- **PSA 8**: 3 sales, newest 2026-09-25 at $250
+- **PSA 9**: 6 sales, newest 2026-11-01 at $4,100
+- **PSA 8**: 16 sales, newest 2026-11-07 at $800
+- **PSA 7**: 12 sales, newest 2026-10-01 at $299
+- **PSA 6**: 14 sales, newest 2026-11-25 at $100
+- **PSA 5**: 10 sales, newest 2026-12-07 at $190
+- **PSA 4**: 1 sale, newest 2026-07-01 at $16
+- **PSA 1**: 2 sales, newest 2026-10-03 at $202
+- **CGC 10**: 1 sale, newest 2026-11-26 at $3,960
+- **CGC 9**: 4 sales, newest 2026-10-17 at $560
+- **CGC 8.5**: 4 sales, newest 2026-11-30 at $175
+- **CGC 8**: 6 sales, newest 2026-12-02 at $133
+- **CGC 7**: 2 sales, newest 2026-09-27 at $65
+- **BGS 8.5**: 1 sale, newest 2026-04-05 at $84
+- **BGS 7**: 2 sales, newest 2026-04-30 at $28
+- **CGC 6**: 1 sale, newest 2026-04-26 at $17
+- **CGC 6.5**: 1 sale, newest 2026-10-18 at $59
+- **CGC 7.5**: 2 sales, newest 2026-11-29 at $74
+- **CGC Authentic**: 3 sales, newest 2026-09-26 at $150
+- **PSA 8.5**: 2 sales, newest 2026-09-12 at $323
 
 ## 2005 Pokémon POP Series 2 Suicune #4 Holo
 `suicune-pop-series-2-holo-4` · checked 2026-12-07 · -
