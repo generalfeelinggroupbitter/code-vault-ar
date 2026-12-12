@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 281900 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 282032 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -40758,12 +40758,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 4**: 1 sale, newest 2026-10-24 at $1,000
 
 ## 2005 Pokémon Japanese Holon Research Tower Gold Star Kyogre #028 Holo 1st Edition
-`kyogre-japanese-holon-research-tower-gold-star-1st-edition-028` · checked 2026-12-05 · -
+`kyogre-japanese-holon-research-tower-gold-star-1st-edition-028` · checked 2026-12-12 · https://alt.xyz/itm/5b2066ef-a4b6-4673-bb20-befa346aa384/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-16 at $16,800
-- **PSA 8**: 1 sale, newest 2024-07-05 at $550
-- **PSA 5**: 2 sales, newest 2025-07-27 at $725
-- **PSA 2**: 1 sale, newest 2025-12-10 at $525
+- **PSA 10**: 17 sales, newest 2026-11-19 at $19,392
+- **PSA 9**: 9 sales, newest 2026-11-25 at $4,100
+- **PSA 8**: 6 sales, newest 2026-10-13 at $3,500
+- **PSA 7**: 5 sales, newest 2026-10-16 at $2,701
+- **PSA 6**: 6 sales, newest 2026-11-02 at $2,000
+- **PSA 5**: 5 sales, newest 2026-11-15 at $1,326
+- **PSA 4**: 1 sale, newest 2026-08-03 at $1,725
+- **PSA 3**: 4 sales, newest 2026-12-01 at $1,230
+- **PSA 2**: 3 sales, newest 2026-06-10 at $910
+- **PSA 1**: 3 sales, newest 2026-11-20 at $2,550
+- **BGS 9**: 2 sales, newest 2026-08-08 at $4,850
+- **BGS 6**: 1 sale, newest 2026-09-10 at $1,257
+- **CGC 4.5**: 1 sale, newest 2025-12-21 at $510
+- **CGC 5**: 1 sale, newest 2026-07-15 at $1,525
+- **CGC 5.5**: 1 sale, newest 2026-09-25 at $1,499
 
 ## 2005 Pokémon Japanese Holon Research Tower Gold Star Kyogre #028 Holo Unlimited
 `kyogre-japanese-holon-research-tower-gold-star-028` · checked 2026-12-12 · https://alt.xyz/itm/5393faf6-51dd-4e3c-a29a-d6199f28d8f9/sold
@@ -57769,9 +57780,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 15 sales, newest 2026-12-06 at $45
 
 ## 2025 Pokémon Japanese Black Bolt Kyurem ex #168 SAR
-`kyurem-ex-sar-japanese-black-bolt-168` · checked 2026-12-07 · -
+`kyurem-ex-sar-japanese-black-bolt-168` · checked 2026-12-12 · https://alt.xyz/itm/19329261-4276-432c-a9e1-478226203c3f/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-30 at $62
+- **PSA 10**: 16 sales, newest 2026-12-11 at $46
+- **PSA 9**: 7 sales, newest 2026-09-09 at $34
+- **PSA 8**: 1 sale, newest 2026-07-18 at $25
+- **PSA 6**: 1 sale, newest 2026-04-17 at $25
+- **CGC 10**: 16 sales, newest 2026-11-08 at $35
+- **CGC 9.5**: 2 sales, newest 2026-08-26 at $35
+- **CGC 9**: 6 sales, newest 2026-05-29 at $25
+- **CGC 8.5**: 2 sales, newest 2026-09-02 at $46
+- **BGS 10**: 4 sales, newest 2026-12-06 at $103
+- **BGS 9.5**: 7 sales, newest 2026-08-11 at $45
+- **CGC Authentic**: 2 sales, newest 2026-10-16 at $33
+- **CGC Pristine 10**: 12 sales, newest 2026-11-05 at $45
 
 ## 2025 Pokémon Japanese Black Bolt Victini #97 AR
 `victini-ar-japanese-black-bolt-97` · checked 2026-12-07 · -
