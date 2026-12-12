@@ -6265,3 +6265,5 @@ umbreon-vmax-japanese-eevee-heroes-alt-art-095 | ONEREAD-DONE | 2026-12-12 | rep
 uxie-lv-x-japanese-diamond-pearl-cry-from-the-mysterious-holo | ONEREAD-DONE | 2026-12-12 | replaced 16 sales of the last 12 months with 16 from Alt; pop 10 grades
 venusaur-ex-ex-firered-leafgreen-holo-112 | ONEREAD-DONE | 2026-12-12 | replaced 6 sales of the last 12 months with 170 from Alt; pop 45 grades
 venusaur-japanese-diamond-pearl-shining-darkness-holo-003 | ONEREAD-DONE | 2026-12-12 | replaced 34 sales of the last 12 months with 38 from Alt; pop 13 grades
+weepinbell-ex-firered-leafgreen-reverse-holo-51 | ONEREAD-DONE | 2026-12-12 | replaced 0 sales of the last 12 months with 42 from Alt; pop 19 grades
+wigglytuff-ex-ex-hidden-legends-holo-101 | ONEREAD-DONE | 2026-12-12 | replaced 3 sales of the last 12 months with 109 from Alt; pop 36 grades
