@@ -6695,3 +6695,18 @@ umbreon-pop-series-5-gold-star-17 | ONEREAD-DONE | 2026-12-13 | replaced 25 sale
 umbreon-undaunted-cracked-ice-holo-10 | ONEREAD-DONE | 2026-12-13 | replaced 59 sales of the last 12 months with 120 from Alt; pop 28 grades
 umbreon-undaunted-reverse-holo-10 | ONEREAD-DONE | 2026-12-13 | replaced 27 sales of the last 12 months with 51 from Alt; pop 23 grades
 ursaring-mysterious-treasures-reverse-holo-38 | ONEREAD-DONE | 2026-12-13 | replaced 1 sales of the last 12 months with 7 from Alt; pop 14 grades
+rotom-pop-series-9-cracked-ice-reverse-holo-5 | MACHINE-FAIL | 2026-12-13 | no exact match in Alt search; Alt showed: nothing
+rotom-v-japanese-lost-abyss-full-art-104 | MACHINE-FAIL | 2026-12-13 | no exact match in Alt search; Alt showed: nothing
+scovillain-ex-fa-japanese-super-electric-breaker-120 | MACHINE-FAIL | 2026-12-13 | no exact match in Alt search; Alt showed: nothing
+serena-fa-japanese-incandescent-arcana-full-art-081 | MACHINE-FAIL | 2026-12-13 | no exact match in Alt search; Alt showed: nothing
+skyla-japanese-shiny-star-v-full-art-195 | MACHINE-FAIL | 2026-12-13 | no exact match in Alt search; Alt showed: nothing
+squirtle-pop-series-4-holo-14 | MACHINE-FAIL | 2026-12-13 | no exact match in Alt search; Alt showed: 2006 Pokemon Organized Play Series 4 Squirtle #14 (x3)
+suicune-japanese-golden-sky-silvery-ocean-gold-star-032 | MACHINE-FAIL | 2026-12-13 | no exact match in Alt search; Alt showed: nothing
+suicune-japanese-golden-sky-silvery-ocean-gold-star-1st-edition-032 | MACHINE-FAIL | 2026-12-13 | no exact match in Alt search; Alt showed: 2005 Pokemon Japanese Golden Sky, Silvery Ocean Gold Star Holo Suicune #032 (x2, no 1st Edition)
+terapagos-ex-ur-gold-japanese-stellar-miracle-133 | MACHINE-FAIL | 2026-12-13 | no exact match in Alt search; Alt showed: nothing
+tornadus-master-ball-japanese-white-flare-78 | MACHINE-FAIL | 2026-12-13 | no exact match in Alt search; Alt showed: nothing
+torterra-diamond-pearl-holo-17 | MACHINE-FAIL | 2026-12-13 | no exact match in Alt search; Alt showed: nothing
+torterra-lv-x-japanese-diamond-pearl-space-time-creation-holo | MACHINE-FAIL | 2026-12-13 | no exact match in Alt search; Alt showed: nothing
+turtwig-pop-series-6-holo-17 | MACHINE-FAIL | 2026-12-13 | no exact match in Alt search; Alt showed: nothing
+umbreon-undaunted-86-holo | MACHINE-FAIL | 2026-12-13 | no exact match in Alt search; Alt showed: nothing
+vanillish-paradox-rift-illustration-rare-190 | MACHINE-FAIL | 2026-12-13 | no exact match in Alt search; Alt showed: nothing
