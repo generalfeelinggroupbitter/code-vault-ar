@@ -545,12 +545,16 @@
  ],
  "story": [
   [
-   "Fun fact",
-   "Energy Retrieval lets you trade a card from your hand for up to two basic Energy from your discard pile. It was the original 'pay one, get two' deal."
+   "Origin",
+   "Keiji Kinebuchi's Energy Retrieval is a reissue of Base Set 81, kept at Uncommon as 107/110. The Trainer shows up as a reverse foil here, a treatment it never had in Base Set."
   ],
   [
-   "Card",
-   "This is a reverse holo from Legendary Collection (2002), the first English set to include reverse holos."
+   "Text",
+   "This print still asks you to trade one other card from your hand for up to two basic Energy. A later erratum, visible from Sword and Shield onward, dropped that trade cost entirely."
+  ],
+  [
+   "Error",
+   "The first Japanese Expansion Pack version could fetch any Energy, not just basic ones. An erratum fixed that before English release, so this card carries the corrected basic-only wording."
   ]
  ],
  "foil": {

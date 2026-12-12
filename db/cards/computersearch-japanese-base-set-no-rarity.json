@@ -122,12 +122,16 @@
  "why": "set",
  "story": [
   [
-   "Fun fact",
-   "Computer Search is the Base Set's tutor: throw away two other cards from your hand and you may pull any card from your deck. Collectors joked it was how you always found Charizard."
+   "Artwork",
+   "Keiji Kinebuchi drew this Trainer, which ranked as a Rare in the 1996 Japanese set. Its old-school art returned decades later on the holofoil Pokémon Trading Card Game Classic reprint."
   ],
   [
-   "Set",
-   "This is the first Japanese Base Set print from 1996. It has no rarity symbol at all, which is how first-run Japanese cards are told apart from later printings."
+   "Legacy",
+   "Computer Search was revived as an ACE SPEC in Boundaries Crossed, with fresh art by Ryo Ueda. The old card cannot stand in for that version at sanctioned events, since the label counts as a major text change."
+  ],
+  [
+   "Print",
+   "Trainers carry no Pokédex number, so the empty rarity slot at the bottom is the main sign of this early 1996 batch. Later runs added a star there."
   ]
  ],
  "foil": {
