@@ -6341,3 +6341,5 @@ pidgeot-japanese-base-expansion-pack-1st-edition-holo-123 | ONEREAD-DONE | 2026-
 rayquaza-dragon-selection-1st-edition-011-jp | ONEREAD-DONE | 2026-12-12 | replaced 70 sales of the last 12 months with 60 from Alt; pop 27 grades
 rayquaza-ex-bw-promo-145-jp | ONEREAD-DONE | 2026-12-12 | replaced 15 sales of the last 12 months with 19 from Alt; pop 32 grades
 riolu-crown-zenith-gg26 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 114 from Alt; pop 25 grades
+skarmory-japanese-base-expansion-pack-1st-edition-holo-128 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 69 from Alt; pop 28 grades
+snorlax-lv-x-japanese-dominos-pizza-promo-holo-127 | ONEREAD-DONE | 2026-12-12 | replaced 2 sales of the last 12 months with 104 from Alt; pop 40 grades

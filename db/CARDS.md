@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 275022 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 275192 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20216,9 +20216,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-11-16 at $222
 
 ## 2001 Pokémon Japanese Base Expansion Pack (PSA: Expedition) Skarmory #128 Holo 1st Edition
-`skarmory-japanese-base-expansion-pack-1st-edition-holo-128` · checked 2026-12-04 · Fanatics Collect
+`skarmory-japanese-base-expansion-pack-1st-edition-holo-128` · checked 2026-12-12 · Fanatics Collect, https://alt.xyz/itm/32296b0e-6d27-4e09-9e62-370df2574c8f/sold
 
-- **PSA 9**: 1 sale, newest 2026-11-16 at $222
+- **PSA 10**: 15 sales, newest 2026-11-19 at $1,051
+- **PSA 9**: 16 sales, newest 2026-12-09 at $198
+- **PSA 8**: 9 sales, newest 2026-11-26 at $128
+- **PSA 6**: 5 sales, newest 2026-10-16 at $84
+- **CGC 10**: 5 sales, newest 2026-07-08 at $260
+- **CGC 9.5**: 2 sales, newest 2026-08-12 at $125
+- **CGC 9**: 5 sales, newest 2026-08-21 at $103
+- **CGC 8.5**: 3 sales, newest 2026-08-12 at $97
+- **CGC 8**: 2 sales, newest 2026-11-08 at $49
+- **CGC 7**: 1 sale, newest 2026-11-01 at $53
+- **CGC 5.5**: 1 sale, newest 2026-11-24 at $41
+- **CGC 6.5**: 2 sales, newest 2026-11-08 at $44
+- **CGC 7.5**: 1 sale, newest 2026-10-16 at $110
+- **CGC Authentic**: 1 sale, newest 2026-04-26 at $28
+- **CGC Pristine 10**: 1 sale, newest 2026-02-23 at $499
 
 ## 2001 Pokémon Japanese Base Expansion Pack (PSA: Expedition) Typhlosion #106 Holo 1st Edition
 `typhlosion-japanese-base-expansion-pack-1st-edition-holo-106` · checked 2026-12-04 · Fanatics Collect
@@ -49466,9 +49480,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-11-15 at $9
 
 ## 2008 Pokémon Japanese Promo Domino's Pizza Snorlax Lv.X #127 Holo
-`snorlax-lv-x-japanese-dominos-pizza-promo-holo-127` · checked 2026-12-05 · -
+`snorlax-lv-x-japanese-dominos-pizza-promo-holo-127` · checked 2026-12-12 · https://alt.xyz/itm/a58eb035-086c-43ff-9a3a-d8709aea788d/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-03 at $3,995
+- **PSA 10**: 16 sales, newest 2026-12-06 at $4,150
+- **PSA 9**: 16 sales, newest 2026-11-14 at $1,875
+- **PSA 8**: 15 sales, newest 2026-11-20 at $1,100
+- **PSA 7**: 8 sales, newest 2026-11-01 at $1,140
+- **PSA 6**: 7 sales, newest 2026-11-14 at $635
+- **PSA 5**: 4 sales, newest 2026-06-23 at $420
+- **PSA 4**: 2 sales, newest 2026-08-06 at $462
+- **PSA 3**: 1 sale, newest 2026-02-03 at $225
+- **PSA 1**: 16 sales, newest 2026-12-01 at $375
+- **CGC 10**: 3 sales, newest 2026-10-05 at $2,700
+- **CGC 9**: 1 sale, newest 2026-08-20 at $722
+- **BGS 10**: 2 sales, newest 2026-09-26 at $9,500
+- **BGS 9.5**: 1 sale, newest 2026-10-09 at $5,000
+- **BGS 7.5**: 1 sale, newest 2026-10-15 at $700
+- **BGS Black Label 10**: 1 sale, newest 2026-03-22 at $18,600
+- **CGC 3.5**: 1 sale, newest 2026-05-28 at $299
+- **CGC 6.5**: 1 sale, newest 2026-05-12 at $512
+- **CGC Authentic**: 1 sale, newest 2026-10-25 at $420
+- **CGC Pristine 10**: 7 sales, newest 2026-07-09 at $5,000
 
 ## 2008 Pokémon Japanese Promo Pokemon Center 10th Anniversary Tokyo Pikachu #98
 `10th-anniversary-tokyo-pikachu-promo-center-98` · checked 2026-12-11 · https://alt.xyz/itm/019d2df2-466b-492f-a9c4-30d83f974269/sold
