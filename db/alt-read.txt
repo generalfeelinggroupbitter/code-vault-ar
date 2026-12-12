@@ -6212,3 +6212,5 @@ pachirisu-japanese-diamond-pearl-dawn-dash-1st-edition-holo | ONEREAD-DONE | 202
 persian-ex-firered-leafgreen-reverse-holo-44 | ONEREAD-DONE | 2026-12-12 | replaced 0 sales of the last 12 months with 53 from Alt; pop 24 grades
 pidgeot-ex-firered-leafgreen-reverse-holo-10 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 55 from Alt; pop 25 grades
 pikachu-ex-firered-leafgreen-reverse-holo-74 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 73 from Alt; pop 28 grades
+pikachu-japanese-topsun-green-back-25 | ONEREAD-DONE | 2026-12-12 | replaced 3 sales of the last 12 months with 60 from Alt; pop 33 grades
+poliwrath-ex-firered-leafgreen-holo-11 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 90 from Alt; pop 25 grades

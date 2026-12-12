@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 271024 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 271170 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -870,10 +870,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 2 sales, newest 2026-12-09 at $5
 
 ## 1995 Pokémon Japanese Topsun Green Back Pikachu #25
-`pikachu-japanese-topsun-green-back-25` · checked 2026-12-05 · -
+`pikachu-japanese-topsun-green-back-25` · checked 2026-12-12 · https://alt.xyz/itm/3a5fb5a9-1e3b-47be-b9b5-7f9e66f15e46/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-26 at $8,400
-- **PSA 9**: 1 sale, newest 2026-10-14 at $2,400
+- **PSA 10**: 4 sales, newest 2026-10-25 at $8,400
+- **PSA 9**: 14 sales, newest 2026-10-14 at $2,400
+- **PSA 8**: 7 sales, newest 2026-11-19 at $610
+- **PSA 7**: 4 sales, newest 2026-11-28 at $259
+- **PSA 6**: 9 sales, newest 2026-10-08 at $299
+- **PSA 5**: 4 sales, newest 2026-11-28 at $153
+- **PSA 4**: 4 sales, newest 2026-06-08 at $300
+- **PSA 2**: 1 sale, newest 2026-06-11 at $128
+- **PSA 1**: 1 sale, newest 2026-01-11 at $80
+- **CGC 10**: 1 sale, newest 2026-04-30 at $2,410
+- **CGC 9**: 2 sales, newest 2026-09-20 at $427
+- **CGC 8.5**: 1 sale, newest 2026-02-25 at $219
+- **BGS 8.5**: 1 sale, newest 2026-06-21 at $168
+- **BGS 8**: 2 sales, newest 2026-07-07 at $203
+- **CGC 3**: 1 sale, newest 2026-10-06 at $169
+- **CGC 4**: 1 sale, newest 2026-12-02 at $137
+- **CGC 5.5**: 2 sales, newest 2026-11-29 at $78
+- **CGC Authentic**: 1 sale, newest 2026-02-15 at $98
 
 ## 1995 Pokémon Japanese Topsun Green Back Pinsir #127
 `pinsir-japanese-topsun-green-back-127` · checked 2026-12-10 · https://alt.xyz/itm/e0c12163-bc8c-41aa-b785-029583729101/sold
@@ -33596,9 +33612,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2026-06-15 at $1,499
 
 ## 2004 Pokémon EX FireRed & LeafGreen Poliwrath #11 Holo
-`poliwrath-ex-firered-leafgreen-holo-11` · checked 2026-12-08 · Alt, eBay, Goldin, Heritage, Fanatics
+`poliwrath-ex-firered-leafgreen-holo-11` · checked 2026-12-12 · Alt, eBay, Goldin, Heritage, Fanatics, https://alt.xyz/itm/2e286887-170f-402c-a0c9-3ce27c820b02/sold
 
-- **PSA 9**: 1 sale, newest 2026-12-04 at $153
+- **PSA 10**: 16 sales, newest 2026-11-15 at $1,830
+- **PSA 9**: 14 sales, newest 2026-12-04 at $153
+- **PSA 8**: 16 sales, newest 2026-11-08 at $112
+- **PSA 7**: 5 sales, newest 2026-10-17 at $100
+- **PSA 6**: 5 sales, newest 2026-10-11 at $60
+- **CGC 10**: 8 sales, newest 2026-12-05 at $450
+- **CGC 9.5**: 3 sales, newest 2026-09-26 at $95
+- **CGC 9**: 11 sales, newest 2026-11-30 at $65
+- **CGC 8.5**: 5 sales, newest 2026-10-03 at $45
+- **CGC 8**: 2 sales, newest 2026-06-21 at $29
+- **CGC 6**: 1 sale, newest 2026-11-15 at $34
+- **CGC Pristine 10**: 4 sales, newest 2026-09-30 at $2,000
 
 ## 2004 Pokémon EX FireRed & LeafGreen Raichu #12 Holo
 `raichu-ex-firered-leafgreen-holo-12` · checked 2026-12-08 · eBay, Alt, Goldin, Heritage, Fanatics
