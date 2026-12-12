@@ -6303,3 +6303,5 @@ feraligatr-japanese-base-expansion-pack-1st-edition-holo-112 | ONEREAD-DONE | 20
 gengar-japanese-base-expansion-pack-1st-edition-holo-117 | ONEREAD-DONE | 2026-12-12 | replaced 48 sales of the last 12 months with 78 from Alt; pop 34 grades
 giveaway-shopping-pikachu-legend-promo-center-79 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 41 from Alt; pop 30 grades
 haunter-japanese-base-expansion-pack-1st-edition-41 | ONEREAD-DONE | 2026-12-12 | replaced 4 sales of the last 12 months with 47 from Alt; pop 20 grades
+kyoto-tea-party-pikachu-promo-center-325 | ONEREAD-DONE | 2026-12-12 | replaced 2 sales of the last 12 months with 81 from Alt; pop 19 grades
+latias-crown-zenith-gg20 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 143 from Alt; pop 28 grades

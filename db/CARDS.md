@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 274450 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 274671 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -51638,9 +51638,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 4 sales, newest 2026-10-03 at $120
 
 ## 2019 Pokémon Japanese Sun & Moon Promo Center Kyoto Tea Party Pikachu #325
-`kyoto-tea-party-pikachu-promo-center-325` · checked 2026-12-07 · -
+`kyoto-tea-party-pikachu-promo-center-325` · checked 2026-12-12 · https://alt.xyz/itm/fa1b5835-ff12-4520-b556-2f1c9e354e0a/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-02 at $1,177
+- **PSA 10**: 16 sales, newest 2026-12-10 at $1,100
+- **PSA 9**: 16 sales, newest 2026-12-09 at $280
+- **PSA 8**: 16 sales, newest 2026-12-06 at $215
+- **PSA 7**: 7 sales, newest 2026-12-09 at $200
+- **PSA 6**: 5 sales, newest 2026-09-18 at $196
+- **PSA 5**: 6 sales, newest 2026-11-21 at $170
+- **PSA 4**: 3 sales, newest 2026-07-30 at $134
+- **PSA 3**: 2 sales, newest 2026-11-19 at $150
+- **PSA 1**: 3 sales, newest 2026-07-01 at $189
+- **BGS 9.5**: 3 sales, newest 2026-09-30 at $457
+- **BGS 9**: 2 sales, newest 2026-11-02 at $255
+- **BGS Black Label 10**: 1 sale, newest 2025-12-14 at $5,000
+- **PSA 8.5**: 1 sale, newest 2026-09-20 at $183
 
 ## 2019 Pokémon Japanese Tag All Stars Mewtwo & Mew GX #222/173 Special Art
 `mewtwo-mew-gx-tag-all-stars-222-jp` · checked 2026-12-03 · eBay (3-year)
@@ -54185,9 +54197,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 1 sale, newest 2026-01-18 at $23
 
 ## 2023 Pokémon Crown Zenith Latias #GG20 Galarian Gallery
-`latias-crown-zenith-gg20` · checked 2026-12-06 · Fanatics Collect, Goldin, Heritage
+`latias-crown-zenith-gg20` · checked 2026-12-12 · Fanatics Collect, Goldin, Heritage, https://alt.xyz/itm/320577e1-e484-4a67-9252-1cc19ec304f2/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-02 at $399
+- **PSA 10**: 15 sales, newest 2026-12-09 at $297
+- **PSA 9**: 16 sales, newest 2026-12-02 at $50
+- **PSA 8**: 11 sales, newest 2026-12-02 at $20
+- **PSA 7**: 10 sales, newest 2026-11-04 at $15
+- **PSA 6**: 3 sales, newest 2026-11-23 at $25
+- **CGC 10**: 16 sales, newest 2026-11-22 at $41
+- **CGC 9.5**: 15 sales, newest 2026-12-09 at $40
+- **CGC 9**: 16 sales, newest 2026-11-10 at $21
+- **CGC 8.5**: 7 sales, newest 2026-12-06 at $13
+- **CGC 8**: 6 sales, newest 2026-11-05 at $14
+- **CGC 7**: 1 sale, newest 2026-12-06 at $11
+- **BGS 9.5**: 3 sales, newest 2026-11-17 at $105
+- **BGS 9**: 2 sales, newest 2026-06-21 at $34
+- **CGC 6**: 2 sales, newest 2026-09-26 at $20
+- **CGC Pristine 10**: 15 sales, newest 2026-11-01 at $260
+- **PSA 8.5**: 3 sales, newest 2026-11-30 at $36
+- **SGC 10**: 2 sales, newest 2026-08-05 at $100
 
 ## 2023 Pokémon Crown Zenith Leafeon VSTAR #GG35 Galarian Gallery
 `leafeon-vstar-crown-zenith-gg35` · checked 2026-12-11 · Fanatics Collect, Goldin, Heritage, https://alt.xyz/itm/d6bd46c4-23fa-40e4-a180-3cc63d6a3611/sold
