@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 285388 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 285633 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19786,30 +19786,51 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 4 sales, newest 2026-06-21 at $60
 
 ## 2000 Pokémon Wizards Black Star Promo #9 Mew Holo (Pokémon League)
-`mew-wizards-black-star-promo-9-holo` · checked 2026-12-07 · Alt, Fanatics Collect, Goldin, eBay (3-year), Heritage
+`mew-wizards-black-star-promo-9-holo` · checked 2026-12-12 · Alt, Fanatics Collect, Goldin, eBay (3-year), Heritage, https://alt.xyz/itm/9a2232a9-abc3-4b2e-8d9b-67bd629da0d2/sold
 
-- **PSA 10**: 6 sales, newest 2026-11-16 at $6,900
-- **PSA 9**: 11 sales, newest 2026-11-30 at $432
-- **PSA 8**: 12 sales, newest 2026-12-02 at $249
-- **PSA 7**: 10 sales, newest 2026-12-01 at $120
-- **PSA 6**: 2 sales, newest 2026-12-01 at $106
-- PSA 5: *none found*
-- **PSA 4**: 1 sale, newest 2026-11-16 at $85
-- PSA 3: *none found*
-- PSA 2: *none found*
-- PSA 1: *none found*
-- **CGC 10**: 4 sales, newest 2026-12-02 at $510
-- **CGC 9**: 2 sales, newest 2026-11-09 at $204
-- **CGC 8.5**: 2 sales, newest 2026-11-30 at $115
-- **CGC 8**: 1 sale, newest 2026-11-23 at $110
-- **BGS 9**: 1 sale, newest 2026-11-23 at $408
-- **BGS 8.5**: 1 sale, newest 2021-02-01 at $228
-- **Raw**: 16 sales, newest 2026-12-02 at $102
-- **CGC 1.5**: 1 sale, newest 2026-11-16 at $40
-- **CGC 2.5**: 1 sale, newest 2026-11-23 at $36
-- **CGC 5.5**: 1 sale, newest 2026-11-09 at $50
-- **CGC 6**: 1 sale, newest 2026-11-23 at $46
-- **CGC Pristine 10**: 1 sale, newest 2026-11-16 at $4,680
+- **PSA 10**: 18 sales, newest 2026-11-26 at $7,240
+- **PSA 9**: 20 sales, newest 2026-12-11 at $455
+- **PSA 8**: 20 sales, newest 2026-12-11 at $325
+- **PSA 7**: 17 sales, newest 2026-12-10 at $158
+- **PSA 6**: 15 sales, newest 2026-12-11 at $125
+- **PSA 5**: 15 sales, newest 2026-12-10 at $80
+- **PSA 4**: 14 sales, newest 2026-11-15 at $85
+- **PSA 3**: 4 sales, newest 2026-09-11 at $35
+- **PSA 2**: 5 sales, newest 2026-11-24 at $51
+- **PSA 1**: 9 sales, newest 2026-11-13 at $163
+- **CGC 10**: 15 sales, newest 2026-12-06 at $817
+- **CGC 9.5**: 15 sales, newest 2026-11-30 at $305
+- **CGC 9**: 12 sales, newest 2026-12-09 at $168
+- **CGC 8.5**: 15 sales, newest 2026-12-06 at $175
+- **CGC 8**: 16 sales, newest 2026-12-06 at $120
+- **CGC 7**: 13 sales, newest 2026-10-16 at $86
+- **BGS 9**: 3 sales, newest 2026-10-05 at $390
+- **BGS 8.5**: 3 sales, newest 2026-09-20 at $200
+- **BGS 8**: 3 sales, newest 2026-11-14 at $200
+- **Raw**: 9 sales, newest 2025-11-02 at $55
+- **BGS 5.5**: 1 sale, newest 2026-05-18 at $29
+- **BGS 7**: 1 sale, newest 2026-01-11 at $50
+- **BGS 7.5**: 1 sale, newest 2026-03-11 at $62
+- **CGC 1.5**: 1 sale, newest 2026-11-15 at $40
+- **CGC 2.5**: 1 sale, newest 2026-11-22 at $36
+- **CGC 4**: 2 sales, newest 2026-12-11 at $53
+- **CGC 4.5**: 1 sale, newest 2026-08-09 at $72
+- **CGC 5**: 1 sale, newest 2026-06-28 at $52
+- **CGC 5.5**: 3 sales, newest 2026-11-08 at $50
+- **CGC 6**: 6 sales, newest 2026-11-22 at $46
+- **CGC 6.5**: 8 sales, newest 2026-11-23 at $68
+- **CGC 7.5**: 16 sales, newest 2026-10-16 at $105
+- **CGC Authentic**: 4 sales, newest 2026-10-23 at $40
+- **CGC Pristine 10**: 15 sales, newest 2026-12-11 at $3,615
+- **PSA 6.5**: 1 sale, newest 2026-07-06 at $108
+- **PSA 8.5**: 5 sales, newest 2026-10-14 at $395
+- **PSA Authentic**: 2 sales, newest 2026-09-04 at $101
+- **SGC 3**: 1 sale, newest 2026-04-11 at $50
+- **SGC 6**: 1 sale, newest 2026-05-23 at $85
+- **SGC 7**: 2 sales, newest 2026-07-02 at $50
+- **SGC 8**: 2 sales, newest 2026-04-21 at $100
+- **SGC 8.5**: 2 sales, newest 2026-11-03 at $150
+- **SGC 9**: 1 sale, newest 2026-03-08 at $101
 
 ## 2001 Pokémon Japanese Base Expansion Pack (PSA: Expedition) Alakazam #116 Holo 1st Edition
 `alakazam-japanese-base-expansion-pack-1st-edition-holo-116` · checked 2026-12-11 · Fanatics Collect, eBay (3-year), Heritage, https://alt.xyz/itm/b9b8dcb4-9d9d-40c6-aac1-dab2a05ac868/sold
