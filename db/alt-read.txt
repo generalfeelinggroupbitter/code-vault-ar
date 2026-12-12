@@ -6453,3 +6453,5 @@ infernape-lv-x-japanese-diamond-pearl-space-time-creation-holo | ONEREAD-DONE | 
 iono-paldea-evolved-special-illustration-rare-269 | ONEREAD-DONE | 2026-12-12 | replaced 0 sales of the last 12 months with 129 from Alt; pop 34 grades
 iono-sar-japanese-shiny-treasure-350 | ONEREAD-DONE | 2026-12-12 | replaced 2 sales of the last 12 months with 57 from Alt; pop 24 grades
 ionos-bellibolt-ex-journey-together-special-illustration-rare-183 | ONEREAD-DONE | 2026-12-12 | replaced 3 sales of the last 12 months with 121 from Alt; pop 32 grades
+iron-boulder-ex-sr-japanese-cyber-judge-87 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 25 from Alt; pop 21 grades
+iron-bundle-ar-japanese-future-flash-71 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 76 from Alt; pop 27 grades

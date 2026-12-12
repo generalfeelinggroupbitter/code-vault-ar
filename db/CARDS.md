@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 281020 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 281119 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -54976,9 +54976,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 5 sales, newest 2026-09-19 at $140
 
 ## 2023 Pokémon Japanese Future Flash Iron Bundle #71 AR
-`iron-bundle-ar-japanese-future-flash-71` · checked 2026-12-07 · -
+`iron-bundle-ar-japanese-future-flash-71` · checked 2026-12-12 · https://alt.xyz/itm/e52385f8-7798-4b89-96db-272e7b7fd56c/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-13 at $199
+- **PSA 10**: 14 sales, newest 2026-12-02 at $65
+- **PSA 9**: 5 sales, newest 2026-10-21 at $21
+- **PSA 7**: 1 sale, newest 2026-08-23 at $8
+- **CGC 10**: 14 sales, newest 2026-11-29 at $10
+- **CGC 9.5**: 2 sales, newest 2026-11-29 at $8
+- **CGC 9**: 13 sales, newest 2026-12-07 at $14
+- **CGC 8.5**: 4 sales, newest 2026-08-26 at $4
+- **CGC 8**: 1 sale, newest 2026-07-16 at $5
+- **CGC 6.5**: 1 sale, newest 2026-08-26 at $8
+- **CGC Authentic**: 5 sales, newest 2026-12-06 at $3
+- **CGC Pristine 10**: 16 sales, newest 2026-12-06 at $14
 
 ## 2023 Pokémon Japanese Future Flash Iron Hands ex #88 SAR
 `iron-hands-ex-sar-japanese-future-flash-88` · checked 2026-12-07 · -
@@ -56243,9 +56253,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-12-01 at $50
 
 ## 2024 Pokémon Japanese Cyber Judge Iron Boulder ex #87 SR
-`iron-boulder-ex-sr-japanese-cyber-judge-87` · checked 2026-12-07 · -
+`iron-boulder-ex-sr-japanese-cyber-judge-87` · checked 2026-12-12 · https://alt.xyz/itm/3adea61f-5938-40c6-b3f5-285756c8b62a/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-24 at $102
+- **PSA 10**: 7 sales, newest 2026-11-24 at $102
+- **PSA 9**: 1 sale, newest 2026-11-17 at $42
+- **CGC 10**: 8 sales, newest 2026-12-01 at $9
+- **CGC 9**: 1 sale, newest 2026-08-22 at $7
+- **CGC Pristine 10**: 8 sales, newest 2026-10-26 at $25
 
 ## 2024 Pokémon Japanese Cyber Judge Sawsbuck #74 AR
 `sawsbuck-ar-japanese-cyber-judge-74` · checked 2026-12-07 · -
