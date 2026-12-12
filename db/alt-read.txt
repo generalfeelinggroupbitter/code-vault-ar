@@ -6587,3 +6587,5 @@ persian-ar-japanese-night-wanderer-75 | ONEREAD-DONE | 2026-12-12 | replaced 1 s
 pichu-wizards-black-star-promo-35-reverse-holo | ONEREAD-DONE | 2026-12-12 | replaced 36 sales of the last 12 months with 188 from Alt; pop 35 grades
 pikachu-chr-japanese-dark-phantasma-full-art-073 | ONEREAD-DONE | 2026-12-12 | replaced 4 sales of the last 12 months with 178 from Alt; pop 34 grades
 pikachu-ex-holon-phantoms-gold-star-104 | ONEREAD-DONE | 2026-12-12 | replaced 31 sales of the last 12 months with 255 from Alt; pop 57 grades
+pikachu-ex-rr-japanese-super-electric-breaker-033 | ONEREAD-DONE | 2026-12-12 | replaced 3 sales of the last 12 months with 140 from Alt; pop 31 grades
+pikachu-ex-sar-japanese-super-electric-breaker-132 | ONEREAD-DONE | 2026-12-12 | replaced 2 sales of the last 12 months with 109 from Alt; pop 27 grades

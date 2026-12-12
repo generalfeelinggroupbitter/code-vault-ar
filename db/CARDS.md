@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 288248 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 288492 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -57273,9 +57273,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2025-12-27 at $10
 
 ## 2024 Pokémon Japanese Super Electric Breaker Pikachu ex #033 RR
-`pikachu-ex-rr-japanese-super-electric-breaker-033` · checked 2026-12-07 · -
+`pikachu-ex-rr-japanese-super-electric-breaker-033` · checked 2026-12-12 · https://alt.xyz/itm/5fb7b3e3-2d5c-4df4-b8c6-f7e7a06441d5/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-06 at $68
+- **PSA 10**: 16 sales, newest 2026-12-10 at $39
+- **PSA 9**: 15 sales, newest 2026-11-30 at $18
+- **PSA 8**: 8 sales, newest 2026-10-06 at $18
+- **PSA 7**: 1 sale, newest 2026-01-24 at $20
+- **PSA 6**: 1 sale, newest 2026-01-16 at $13
+- **PSA 5**: 2 sales, newest 2026-11-21 at $11
+- **CGC 10**: 15 sales, newest 2026-12-08 at $4
+- **CGC 9.5**: 13 sales, newest 2026-09-27 at $13
+- **CGC 9**: 16 sales, newest 2026-12-09 at $18
+- **CGC 8.5**: 16 sales, newest 2026-11-08 at $7
+- **CGC 8**: 7 sales, newest 2026-11-08 at $8
+- **CGC 7**: 2 sales, newest 2026-10-07 at $8
+- **BGS 10**: 2 sales, newest 2026-10-03 at $32
+- **BGS 9.5**: 7 sales, newest 2026-07-27 at $26
+- **BGS 9**: 1 sale, newest 2026-08-16 at $30
+- **CGC 7.5**: 1 sale, newest 2026-10-04 at $6
+- **CGC Authentic**: 1 sale, newest 2026-06-21 at $11
+- **CGC Pristine 10**: 16 sales, newest 2026-12-10 at $17
 
 ## 2024 Pokémon Japanese Super Electric Breaker Pikachu ex #122 SR
 `pikachu-ex-sr-japanese-super-electric-breaker-122` · checked 2026-12-07 · -
@@ -57283,10 +57300,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 5 sales, newest 2026-12-04 at $112
 
 ## 2024 Pokémon Japanese Super Electric Breaker Pikachu ex #132 SAR
-`pikachu-ex-sar-japanese-super-electric-breaker-132` · checked 2026-12-07 · -
+`pikachu-ex-sar-japanese-super-electric-breaker-132` · checked 2026-12-12 · https://alt.xyz/itm/06cea29f-f1ab-4307-8726-ed57c478ac1c/sold
 
-- **PSA 10**: 10 sales, newest 2026-03-23 at $482
-- **CGC 10**: 1 sale, newest 2026-12-04 at $273
+- **PSA 10**: 25 sales, newest 2026-12-11 at $278
+- **PSA 9**: 16 sales, newest 2026-11-26 at $200
+- **PSA 8**: 6 sales, newest 2026-10-31 at $177
+- **PSA 6**: 2 sales, newest 2026-08-05 at $200
+- **CGC 10**: 11 sales, newest 2026-12-04 at $273
+- **CGC 9**: 1 sale, newest 2026-04-14 at $445
+- **CGC 8**: 1 sale, newest 2026-07-09 at $156
+- **BGS 10**: 14 sales, newest 2026-10-29 at $426
+- **BGS 9.5**: 15 sales, newest 2026-12-10 at $249
+- **BGS 9**: 3 sales, newest 2026-08-12 at $176
+- **BGS Authentic**: 1 sale, newest 2026-11-08 at $115
+- **BGS Black Label 10**: 5 sales, newest 2026-11-12 at $7,756
+- **CGC 7.5**: 1 sale, newest 2026-04-08 at $231
+- **CGC Pristine 10**: 16 sales, newest 2026-12-09 at $345
+- **SGC 9.5**: 1 sale, newest 2026-04-27 at $255
 
 ## 2024 Pokémon Japanese Super Electric Breaker Pikachu ex #136 Gold Rare
 `pikachu-ex-ur-japanese-super-electric-breaker-136` · checked 2026-12-07 · -
