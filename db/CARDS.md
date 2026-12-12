@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 295474 verified sales. Updated 2026-12-13. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 295682 verified sales. Updated 2026-12-13. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -58030,9 +58030,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2026-11-20 at $55
 
 ## 2024 Pokémon Japanese Stellar Miracle Zeraora #109 AR
-`zeraora-ar-japanese-stellar-miracle-109` · checked 2026-12-07 · -
+`zeraora-ar-japanese-stellar-miracle-109` · checked 2026-12-13 · https://alt.xyz/itm/ad918c59-13ce-451d-a030-672f7ba8eca1/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-24 at $70
+- **PSA 10**: 16 sales, newest 2026-11-25 at $35
+- **PSA 9**: 15 sales, newest 2026-09-22 at $23
+- **PSA 8**: 2 sales, newest 2026-05-31 at $19
+- **PSA 7**: 1 sale, newest 2026-07-24 at $6
+- **PSA 6**: 1 sale, newest 2026-11-08 at $9
+- **CGC 10**: 16 sales, newest 2026-12-06 at $12
+- **CGC 9.5**: 7 sales, newest 2026-11-05 at $9
+- **CGC 9**: 16 sales, newest 2026-11-29 at $7
+- **CGC 8.5**: 5 sales, newest 2026-09-16 at $21
+- **CGC 8**: 2 sales, newest 2026-01-15 at $14
+- **CGC 7**: 1 sale, newest 2026-06-06 at $6
+- **BGS 10**: 2 sales, newest 2026-02-14 at $56
+- **BGS 9.5**: 1 sale, newest 2025-12-26 at $13
+- **BGS 9**: 1 sale, newest 2026-02-22 at $10
+- **CGC 6**: 1 sale, newest 2026-06-28 at $8
+- **CGC 7.5**: 2 sales, newest 2026-10-26 at $19
+- **CGC Authentic**: 3 sales, newest 2026-09-05 at $11
+- **CGC Pristine 10**: 16 sales, newest 2026-11-30 at $55
 
 ## 2024 Pokémon Japanese Super Electric Breaker Alolan Dugtrio #116 AR
 `alolan-dugtrio-ar-japanese-super-electric-breaker-116` · checked 2026-12-11 · https://alt.xyz/itm/c8fc3b83-3669-4e93-a533-d3fa264f1276/sold
@@ -59687,10 +59704,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 15 sales, newest 2026-09-24 at $73
 
 ## 2025 Pokémon Japanese Black Bolt Zekrom ex #169 SAR
-`zekrom-ex-sar-japanese-black-bolt-169` · checked 2026-12-07 · -
+`zekrom-ex-sar-japanese-black-bolt-169` · checked 2026-12-13 · https://alt.xyz/itm/eae0902c-6587-490e-b445-a17b2125453c/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-30 at $198
-- **CGC Pristine 10**: 1 sale, newest 2026-11-30 at $156
+- **PSA 10**: 16 sales, newest 2026-12-10 at $182
+- **PSA 9**: 15 sales, newest 2026-11-13 at $101
+- **PSA 8**: 5 sales, newest 2026-08-02 at $128
+- **PSA 7**: 1 sale, newest 2026-06-15 at $113
+- **PSA 1**: 1 sale, newest 2026-11-25 at $115
+- **CGC 10**: 16 sales, newest 2026-12-06 at $94
+- **CGC 9**: 3 sales, newest 2026-04-09 at $205
+- **CGC 8.5**: 2 sales, newest 2026-11-16 at $160
+- **CGC 8**: 2 sales, newest 2026-06-23 at $175
+- **BGS 10**: 12 sales, newest 2026-11-18 at $145
+- **BGS 9.5**: 8 sales, newest 2026-11-29 at $138
+- **BGS 9**: 1 sale, newest 2026-09-02 at $105
+- **BGS Black Label 10**: 3 sales, newest 2026-07-12 at $4,007
+- **CGC 7.5**: 1 sale, newest 2026-02-22 at $85
+- **CGC Authentic**: 1 sale, newest 2026-07-12 at $110
+- **CGC Pristine 10**: 16 sales, newest 2026-12-07 at $109
 
 ## 2025 Pokémon Japanese Black Bolt Zekrom ex #174 BWR
 `zekrom-ex-bwr-japanese-black-bolt-174` · checked 2026-12-07 · -
