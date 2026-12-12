@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 278511 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 278563 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -49917,11 +49917,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 6 sales, newest 2026-11-29 at $86
 
 ## 2009 Pokémon Japanese Advent of Arceus 1st Edition Gengar Lv.X #43 Holo
-`gengar-lv-x-japanese-advent-of-arceus-1st-edition-holo-43` · checked 2026-12-08 · -
+`gengar-lv-x-japanese-advent-of-arceus-1st-edition-holo-43` · checked 2026-12-12 · https://alt.xyz/itm/06459fe6-d973-4d3b-b031-07c3e802c1a7/sold
 
-- **PSA 10**: 69 sales, newest 2026-12-06 at $6,300
-- **PSA 9**: 52 sales, newest 2026-12-01 at $1,000
-- **PSA 8**: 18 sales, newest 2026-11-22 at $540
+- **PSA 10**: 12 sales, newest 2026-12-06 at $6,300
+- **PSA 9**: 16 sales, newest 2026-12-01 at $1,000
+- **PSA 8**: 15 sales, newest 2026-11-22 at $540
+- **PSA 7**: 13 sales, newest 2026-11-24 at $500
+- **PSA 6**: 11 sales, newest 2026-11-23 at $384
+- **PSA 5**: 7 sales, newest 2026-12-05 at $230
+- **PSA 4**: 2 sales, newest 2026-05-17 at $138
+- **PSA 3**: 2 sales, newest 2026-05-07 at $110
+- **PSA 2**: 1 sale, newest 2025-12-13 at $106
 - **PSA 1**: 8 sales, newest 2026-11-13 at $260
 - **CGC 10**: 3 sales, newest 2026-09-25 at $3,799
 - **CGC 9**: 3 sales, newest 2026-11-19 at $933
@@ -49930,6 +49936,8 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 2 sales, newest 2026-11-19 at $2,313
 - **BGS 9**: 2 sales, newest 2026-11-12 at $1,100
 - **BGS 8.5**: 3 sales, newest 2026-10-11 at $662
+- **CGC 5.5**: 3 sales, newest 2026-12-02 at $152
+- **CGC 6**: 1 sale, newest 2026-10-25 at $406
 
 ## 2009 Pokémon Japanese Arceus Lv.X Lightning & Psychic Deck 1st Edition Gengar #6 Holo
 `gengar-japanese-arceus-lightning-psychic-1st-edition-holo-6` · checked 2026-12-12 · https://alt.xyz/itm/31d00370-9e9a-4f5e-a16d-81a9863dc7a3/sold
@@ -52009,10 +52017,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 9 sales, newest 2026-12-09 at $31
 
 ## 2020 Pokémon Japanese Shiny Star V Gengar #071/190 Holo
-`gengar-japanese-shiny-star-v-holo-071` · checked 2026-12-07 · -
+`gengar-japanese-shiny-star-v-holo-071` · checked 2026-12-12 · https://alt.xyz/itm/913a0463-727a-402d-b4e4-ded5eef16d26/sold
 
-- **PSA 10**: 39 sales, newest 2026-12-06 at $93
-- **CGC 10 Pristine**: 1 sale, newest 2026-12-04 at $64
+- **PSA 10**: 21 sales, newest 2026-12-11 at $80
+- **PSA 9**: 12 sales, newest 2026-12-08 at $46
+- **PSA 8**: 13 sales, newest 2026-11-20 at $26
+- **PSA 7**: 2 sales, newest 2026-11-08 at $31
+- **PSA 6**: 1 sale, newest 2026-05-16 at $9
+- **CGC 10**: 13 sales, newest 2026-12-06 at $26
+- **CGC 9.5**: 16 sales, newest 2026-11-02 at $35
+- **CGC 9**: 16 sales, newest 2026-12-06 at $7
+- **CGC 8.5**: 16 sales, newest 2026-10-10 at $30
+- **CGC 8**: 5 sales, newest 2026-07-23 at $12
+- **BGS 10**: 1 sale, newest 2026-07-26 at $87
+- **BGS 9.5**: 9 sales, newest 2026-11-26 at $43
+- **BGS Black Label 10**: 1 sale, newest 2026-10-13 at $2,025
+- **CGC 6.5**: 1 sale, newest 2026-04-25 at $7
+- **CGC 7.5**: 3 sales, newest 2026-05-10 at $10
+- **CGC Authentic**: 3 sales, newest 2026-11-22 at $8
+- **CGC Pristine 10**: 15 sales, newest 2026-12-11 at $55
 
 ## 2020 Pokémon Japanese Shiny Star V Kyogre #036/190 Amazing Rare
 `kyogre-japanese-shiny-star-v-amazing-rare-036` · checked 2026-12-07 · -

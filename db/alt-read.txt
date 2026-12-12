@@ -6413,3 +6413,5 @@ gastly-ar-japanese-wild-force-80 | ONEREAD-DONE | 2026-12-12 | replaced 2 sales 
 gengar-ex-holo-japanese-wild-force-47 | ONEREAD-DONE | 2026-12-12 | replaced 3 sales of the last 12 months with 178 from Alt; pop 31 grades
 gengar-heartgold-soulsilver-triumphant-94-holo | ONEREAD-DONE | 2026-12-12 | replaced 32 sales of the last 12 months with 243 from Alt; pop 44 grades
 gengar-japanese-arceus-lightning-psychic-1st-edition-holo-6 | ONEREAD-DONE | 2026-12-12 | replaced 24 sales of the last 12 months with 28 from Alt; pop 9 grades
+gengar-japanese-shiny-star-v-holo-071 | ONEREAD-DONE | 2026-12-12 | replaced 30 sales of the last 12 months with 138 from Alt; pop 26 grades
+gengar-lv-x-japanese-advent-of-arceus-1st-edition-holo-43 | ONEREAD-DONE | 2026-12-12 | replaced 162 sales of the last 12 months with 106 from Alt; pop 36 grades
