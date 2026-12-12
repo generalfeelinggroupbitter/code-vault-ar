@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 293516 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 293497 verified sales. Updated 2026-12-13. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -46888,21 +46888,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 2 sales, newest 2026-10-02 at $27
 
 ## 2007 Pokémon Diamond & Pearl Torterra Lv.X #122 Holo
-`torterra-lv-x-diamond-pearl-holo-122` · checked 2026-12-07 · -
+`torterra-lv-x-diamond-pearl-holo-122` · checked 2026-12-13 · https://alt.xyz/itm/5b9f5e4a-0559-421b-a24d-afe82bae2905/sold
 
-- **PSA 10**: 19 sales, newest 2026-12-06 at $7,500
-- **PSA 9**: 17 sales, newest 2026-11-08 at $1,525
-- **PSA 8**: 38 sales, newest 2026-11-29 at $248
-- **PSA 7**: 46 sales, newest 2026-11-15 at $174
-- **PSA 5**: 3 sales, newest 2026-11-28 at $61
-- **PSA 4**: 1 sale, newest 2026-12-06 at $86
-- **PSA 1**: 4 sales, newest 2026-12-02 at $100
+- **PSA 10**: 15 sales, newest 2026-12-06 at $7,500
+- **PSA 9**: 16 sales, newest 2026-11-08 at $1,525
+- **PSA 8**: 12 sales, newest 2026-11-29 at $248
+- **PSA 7**: 15 sales, newest 2026-11-15 at $174
+- **PSA 6**: 13 sales, newest 2026-11-21 at $150
+- **PSA 5**: 9 sales, newest 2026-12-02 at $61
+- **PSA 4**: 4 sales, newest 2026-12-06 at $86
+- **PSA 1**: 15 sales, newest 2026-12-02 at $100
 - **CGC 10**: 1 sale, newest 2026-10-23 at $2,500
-- **CGC 9**: 4 sales, newest 2026-10-23 at $571
-- **CGC 8.5**: 5 sales, newest 2026-11-22 at $144
+- **CGC 9**: 4 sales, newest 2026-10-23 at $562
+- **CGC 8.5**: 6 sales, newest 2026-11-22 at $144
 - **CGC 8**: 1 sale, newest 2026-04-14 at $125
+- **CGC 7**: 2 sales, newest 2026-11-22 at $103
 - **BGS 9**: 5 sales, newest 2026-08-31 at $365
 - **BGS 8**: 2 sales, newest 2026-11-14 at $160
+- **CGC 5.5**: 2 sales, newest 2026-08-15 at $30
+- **CGC 6**: 3 sales, newest 2026-12-06 at $56
+- **CGC Authentic**: 1 sale, newest 2026-05-31 at $38
+- **CGC Pristine 10**: 1 sale, newest 2026-08-30 at $8,400
 - **PSA 8.5**: 1 sale, newest 2026-08-03 at $338
 
 ## 2007 Pokémon EX Power Keepers Absol ex #92 Holo
@@ -50431,7 +50437,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 2 sales, newest 2026-08-24 at $27
 
 ## 2008 Pokémon Japanese Intense Fight in the Destroyed Sky Torterra #59 Unlimited Holo
-`torterra-japanese-intense-fight-in-the-destroyed-sky-unlimited-holo-59` · checked 2026-12-07 · -
+`torterra-japanese-intense-fight-in-the-destroyed-sky-unlimited-holo-59` · checked 2026-12-13 · https://alt.xyz/itm/4aa91550-bb47-4194-871d-581f952c5910/sold
 
 - **PSA 10**: 3 sales, newest 2026-09-27 at $338
 - **PSA 9**: 1 sale, newest 2026-04-01 at $50

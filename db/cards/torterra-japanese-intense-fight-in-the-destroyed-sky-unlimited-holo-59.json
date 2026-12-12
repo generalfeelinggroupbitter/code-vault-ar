@@ -16,28 +16,16 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-11-15",
+   "g": "CGC 9",
+   "usd": 9,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-09-27",
    "g": "PSA 10",
    "usd": 338,
    "v": "Alt-reported eBay (auction)"
-  },
-  {
-   "d": "2026-06-01",
-   "g": "PSA 10",
-   "usd": 500,
-   "v": "Alt-reported eBay (best offer)"
-  },
-  {
-   "d": "2026-02-01",
-   "g": "PSA 10",
-   "usd": 140,
-   "v": "Alt-reported eBay (buy now)"
-  },
-  {
-   "d": "2026-04-01",
-   "g": "PSA 9",
-   "usd": 50,
-   "v": "Alt-reported eBay (best offer)"
   },
   {
    "d": "2026-09-11",
@@ -49,18 +37,32 @@
    "d": "2026-07-31",
    "g": "PSA 8",
    "usd": 104,
-   "v": "Alt-reported eBay (buy now)"
+   "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-11-15",
-   "g": "CGC 9",
-   "usd": 9,
+   "d": "2026-06-01",
+   "g": "PSA 10",
+   "usd": 500,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-04-01",
+   "g": "PSA 9",
+   "usd": 50,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-02-01",
+   "g": "PSA 10",
+   "usd": 140,
    "v": "Alt-reported eBay (auction)"
   }
  ],
  "searched": [],
- "sources": [],
- "asOf": "2026-12-07",
+ "sources": [
+  "https://alt.xyz/itm/4aa91550-bb47-4194-871d-581f952c5910/sold"
+ ],
+ "asOf": "2026-12-13",
  "story": [
   [
    "Artwork",
@@ -73,6 +75,96 @@
   [
    "English",
    "The card crossed over to English as Stormfront 11/100, keeping its Rare Holo rarity and the same Fukuda artwork for Western players."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   28
+  ],
+  [
+   "PSA 9",
+   34
+  ],
+  [
+   "PSA 8",
+   7
+  ],
+  [
+   "PSA 7",
+   2
+  ],
+  [
+   "PSA 6",
+   1
+  ],
+  [
+   "PSA 5",
+   3
+  ],
+  [
+   "BGS 10",
+   2
+  ],
+  [
+   "BGS 9.5",
+   2
+  ],
+  [
+   "BGS 9",
+   2
+  ],
+  [
+   "CGC 10",
+   7
+  ],
+  [
+   "CGC 9.5",
+   2
+  ],
+  [
+   "CGC 9",
+   12
+  ],
+  [
+   "CGC 8.5",
+   2
+  ],
+  [
+   "CGC 8",
+   3
+  ],
+  [
+   "CGC 7.5",
+   3
+  ],
+  [
+   "CGC 7",
+   4
+  ],
+  [
+   "CGC 6.5",
+   2
+  ],
+  [
+   "CGC 6",
+   1
+  ],
+  [
+   "CGC 5.5",
+   2
+  ],
+  [
+   "CGC 4.5",
+   2
+  ],
+  [
+   "CGC Authentic",
+   2
+  ],
+  [
+   "CGC Pristine 10",
+   4
   ]
  ]
 }
