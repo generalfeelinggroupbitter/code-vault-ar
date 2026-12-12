@@ -15,60 +15,6 @@
  "certs": {},
  "sales": [
   {
-   "d": "2026-11-21",
-   "g": "PSA 10",
-   "usd": 511.0,
-   "v": "eBay"
-  },
-  {
-   "d": "2026-10-10",
-   "g": "PSA 10",
-   "usd": 1299.95,
-   "v": "eBay"
-  },
-  {
-   "d": "2026-11-01",
-   "g": "PSA 10",
-   "usd": 660,
-   "v": "Alt-reported eBay (auction)"
-  },
-  {
-   "d": "2026-09-27",
-   "g": "PSA 10",
-   "usd": 870,
-   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
-  },
-  {
-   "d": "2026-09-22",
-   "g": "PSA 10",
-   "usd": 650,
-   "v": "Alt-reported eBay (buy now)"
-  },
-  {
-   "d": "2026-06-19",
-   "g": "PSA 10",
-   "usd": 600,
-   "v": "Alt-reported eBay (best offer)"
-  },
-  {
-   "d": "2026-04-10",
-   "g": "PSA 10",
-   "usd": 217,
-   "v": "Alt-reported eBay (auction)"
-  },
-  {
-   "d": "2026-01-25",
-   "g": "PSA 10",
-   "usd": 150,
-   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
-  },
-  {
-   "d": "2026-01-18",
-   "g": "PSA 10",
-   "usd": 150,
-   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
-  },
-  {
    "d": "2026-12-06",
    "g": "PSA 9",
    "usd": 105,
@@ -81,16 +27,46 @@
    "v": "Alt-reported eBay (auction)"
   },
   {
+   "d": "2026-11-21",
+   "g": "PSA 10",
+   "usd": 511,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-11-12",
    "g": "PSA 9",
    "usd": 162,
    "v": "Alt-reported Alt (auction)"
   },
   {
+   "d": "2026-11-01",
+   "g": "PSA 10",
+   "usd": 660,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-10-27",
    "g": "PSA 9",
    "usd": 200,
-   "v": "Alt-reported eBay (buy now)"
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-12",
+   "g": "PSA 7",
+   "usd": 85,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-11",
+   "g": "PSA 8",
+   "usd": 70,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-10-10",
+   "g": "PSA 7",
+   "usd": 60,
+   "v": "Alt-reported eBay (best offer)"
   },
   {
    "d": "2026-10-02",
@@ -99,10 +75,22 @@
    "v": "Alt-reported eBay (best offer)"
   },
   {
+   "d": "2026-09-27",
+   "g": "PSA 10",
+   "usd": 870,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-09-22",
+   "g": "PSA 10",
+   "usd": 650,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-09-21",
    "g": "PSA 9",
    "usd": 90,
-   "v": "Alt-reported eBay (buy now)"
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-09-04",
@@ -114,7 +102,19 @@
    "d": "2026-08-09",
    "g": "PSA 9",
    "usd": 101,
-   "v": "Alt-reported eBay (buy now)"
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-07-23",
+   "g": "PSA 10",
+   "usd": 550,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-06-19",
+   "g": "PSA 10",
+   "usd": 600,
+   "v": "Alt-reported eBay (best offer)"
   },
   {
    "d": "2026-06-07",
@@ -135,16 +135,16 @@
    "v": "Alt-reported eBay (auction)"
   },
   {
+   "d": "2026-06-03",
+   "g": "BGS 9",
+   "usd": 75,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-05-07",
    "g": "PSA 9",
    "usd": 60,
-   "v": "Alt-reported eBay (buy now)"
-  },
-  {
-   "d": "2026-04-11",
-   "g": "PSA 9",
-   "usd": 55,
-   "v": "Alt-reported eBay (best offer)"
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-05-04",
@@ -153,17 +153,43 @@
    "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-06-03",
-   "g": "BGS 9",
-   "usd": 75,
-   "v": "Alt-reported eBay (buy now)"
+   "d": "2026-04-11",
+   "g": "PSA 9",
+   "usd": 55,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-04-10",
+   "g": "PSA 10",
+   "usd": 217,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-03-19",
+   "g": "PSA 7",
+   "usd": 25,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-01-25",
+   "g": "PSA 10",
+   "usd": 150,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-01-18",
+   "g": "PSA 10",
+   "usd": 150,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
   }
  ],
  "searched": [
   "eBay"
  ],
- "sources": [],
- "asOf": "2026-12-08",
+ "sources": [
+  "https://alt.xyz/itm/5cc25b83-2cf1-496b-9db0-3d42b6949be9/sold"
+ ],
+ "asOf": "2026-12-13",
  "story": [
   [
    "Set",
@@ -176,6 +202,52 @@
   [
    "Print",
    "Listed as a Rare Holo LV.X, Honchkrow is one of Moonlit Pursuit's highlight cards, sharing the list with Cresselia Lv.X and Garchomp Lv.X."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   65
+  ],
+  [
+   "PSA 9",
+   77
+  ],
+  [
+   "PSA 8",
+   19
+  ],
+  [
+   "PSA 7",
+   8
+  ],
+  [
+   "PSA 6",
+   3
+  ],
+  [
+   "PSA 5",
+   1
+  ],
+  [
+   "PSA 4",
+   1
+  ],
+  [
+   "BGS 9.5",
+   1
+  ],
+  [
+   "BGS 9",
+   3
+  ],
+  [
+   "BGS 8.5",
+   1
+  ],
+  [
+   "BGS 5.5",
+   1
   ]
  ]
 }

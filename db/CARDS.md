@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 296401 verified sales. Updated 2026-12-13. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 296434 verified sales. Updated 2026-12-13. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -707,11 +707,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-11-15 at $25
 
 ## 1995 Pokémon Japanese Topsun Green Back Gyarados #130
-`gyarados-japanese-topsun-green-back-130` · checked 2026-12-05 · -
+`gyarados-japanese-topsun-green-back-130` · checked 2026-12-13 · https://alt.xyz/itm/58948b3c-d364-4ebf-906c-aab6f533cac9/sold
 
-- **PSA 10**: 3 sales, newest 2026-06-01 at $1,650
-- **PSA 9**: 1 sale, newest 2026-04-01 at $230
-- **CGC 10**: 1 sale, newest 2025-07-07 at $150
+- **PSA 10**: 6 sales, newest 2026-10-18 at $2,800
+- **PSA 9**: 7 sales, newest 2026-10-05 at $395
+- **PSA 8**: 6 sales, newest 2026-11-07 at $120
+- **PSA 6**: 1 sale, newest 2026-02-07 at $31
+- **PSA 4**: 1 sale, newest 2026-05-10 at $70
+- **CGC 10**: 6 sales, newest 2026-12-02 at $350
+- **CGC 9**: 1 sale, newest 2026-08-26 at $199
+- **CGC 8.5**: 1 sale, newest 2026-04-11 at $90
+- **CGC 8**: 2 sales, newest 2026-11-24 at $150
+- **CGC 7**: 2 sales, newest 2026-12-03 at $49
+- **CGC Pristine 10**: 1 sale, newest 2026-03-08 at $1,260
 
 ## 1995 Pokémon Japanese Topsun Green Back Haunter #93
 `haunter-japanese-topsun-green-back-93` · checked 2026-12-12 · https://alt.xyz/itm/1636d1c1-368b-43e0-8e27-cc664b3f1764/sold
@@ -48629,11 +48637,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-11-22 at $1,230
 
 ## 2007 Pokémon Japanese Diamond & Pearl Moonlit Pursuit Honchkrow Lv.X Holo
-`honchkrow-lv-x-japanese-diamond-pearl-moonlit-pursuit-holo` · checked 2026-12-08 · -
+`honchkrow-lv-x-japanese-diamond-pearl-moonlit-pursuit-holo` · checked 2026-12-13 · https://alt.xyz/itm/5cc25b83-2cf1-496b-9db0-3d42b6949be9/sold
 
 - **PSA 10**: 9 sales, newest 2026-11-21 at $511
 - **PSA 9**: 13 sales, newest 2026-12-06 at $105
-- **PSA 8**: 1 sale, newest 2026-05-04 at $27
+- **PSA 8**: 2 sales, newest 2026-10-11 at $70
+- **PSA 7**: 3 sales, newest 2026-10-12 at $85
 - **BGS 9**: 1 sale, newest 2026-06-03 at $75
 
 ## 2007 Pokémon Japanese Diamond & Pearl Moonlit Pursuit Mewtwo #181 Holo
