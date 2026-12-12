@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 292244 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 292422 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -45904,9 +45904,8 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-08-16 at $22
 
 ## 2006 Pokémon Japanese Diamond & Pearl Space-Time Creation Staraptor Holo
-`staraptor-japanese-diamond-pearl-space-time-creation-holo` · checked 2026-12-08 · -
+`staraptor-japanese-diamond-pearl-space-time-creation-holo` · checked 2026-12-12 · https://alt.xyz/itm/af0568f2-3ca6-424c-8060-9583be850180/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-14 at $265
 - **CGC 10**: 4 sales, newest 2026-11-08 at $67
 - **CGC 9**: 3 sales, newest 2026-11-25 at $40
 
@@ -58436,9 +58435,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-07-28 at $41
 
 ## 2024 Pokémon Stellar Crown Squirtle #148 Special Illustration Rare
-`squirtle-stellar-crown-special-illustration-rare-148` · checked 2026-12-07 · -
+`squirtle-stellar-crown-special-illustration-rare-148` · checked 2026-12-12 · https://alt.xyz/itm/abdbf85b-8ae9-4005-9186-60990f1eb35f/sold
 
-- **PSA 10**: 2 sales, newest 2024-12-05 at $195
+- **PSA 10**: 18 sales, newest 2026-12-11 at $265
+- **PSA 9**: 12 sales, newest 2026-12-10 at $98
+- **PSA 8**: 15 sales, newest 2026-12-07 at $71
+- **PSA 7**: 9 sales, newest 2026-09-20 at $98
+- **PSA 5**: 1 sale, newest 2026-07-30 at $53
+- **PSA 4**: 1 sale, newest 2026-04-09 at $75
+- **PSA 1**: 1 sale, newest 2026-07-05 at $72
+- **CGC 10**: 16 sales, newest 2026-12-06 at $145
+- **CGC 9.5**: 14 sales, newest 2026-12-04 at $71
+- **CGC 9**: 16 sales, newest 2026-12-06 at $104
+- **CGC 8.5**: 9 sales, newest 2026-11-16 at $66
+- **CGC 8**: 1 sale, newest 2026-06-28 at $106
+- **BGS 9.5**: 13 sales, newest 2026-12-02 at $161
+- **BGS 9**: 16 sales, newest 2026-11-01 at $84
+- **BGS 8.5**: 3 sales, newest 2026-09-15 at $80
+- **BGS 8**: 1 sale, newest 2026-02-11 at $55
+- **CGC 7.5**: 1 sale, newest 2026-08-23 at $94
+- **CGC Authentic**: 4 sales, newest 2026-09-27 at $65
+- **CGC Pristine 10**: 15 sales, newest 2026-11-24 at $350
+- **PSA 8.5**: 4 sales, newest 2026-11-22 at $80
+- **SGC 10**: 4 sales, newest 2026-07-14 at $179
+- **SGC 8.5**: 2 sales, newest 2026-04-13 at $75
+- **SGC 9**: 4 sales, newest 2026-09-26 at $70
+- **SGC 9.5**: 1 sale, newest 2026-01-24 at $80
 
 ## 2024 Pokémon Stellar Crown Terapagos ex #170 Special Illustration Rare
 `terapagos-ex-stellar-crown-special-illustration-rare-170` · checked 2026-12-07 · -

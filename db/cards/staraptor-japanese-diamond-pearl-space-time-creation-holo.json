@@ -14,10 +14,16 @@
  "certs": {},
  "sales": [
   {
-   "d": "2026-10-14",
-   "g": "PSA 10",
-   "usd": 265.0,
-   "v": "eBay"
+   "d": "2026-11-25",
+   "g": "CGC 9",
+   "usd": 40,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-11-14",
+   "g": "CGC 9",
+   "usd": 16,
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-11-08",
@@ -29,7 +35,7 @@
    "d": "2026-10-23",
    "g": "CGC 10",
    "usd": 100,
-   "v": "Alt-reported eBay (buy now)"
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-09-25",
@@ -44,18 +50,6 @@
    "v": "Alt-reported PWCC/Fanatics Collect (auction)"
   },
   {
-   "d": "2026-11-25",
-   "g": "CGC 9",
-   "usd": 40,
-   "v": "Alt-reported eBay (best offer)"
-  },
-  {
-   "d": "2026-11-14",
-   "g": "CGC 9",
-   "usd": 16,
-   "v": "Alt-reported eBay (auction)"
-  },
-  {
    "d": "2026-03-14",
    "g": "CGC 9",
    "usd": 11,
@@ -65,8 +59,10 @@
  "searched": [
   "eBay"
  ],
- "sources": [],
- "asOf": "2026-12-08",
+ "sources": [
+  "https://alt.xyz/itm/af0568f2-3ca6-424c-8060-9583be850180/sold"
+ ],
+ "asOf": "2026-12-12",
  "story": [
   [
    "Artwork",
@@ -79,6 +75,56 @@
   [
    "Release",
    "Staraptor flew in with the very first wave of Generation IV cards. Its Japanese set hit shelves on 30 November 2006 as the opening act of the card game's DP era."
+  ]
+ ],
+ "pop": [
+  [
+   "CGC 10",
+   16
+  ],
+  [
+   "CGC 9.5",
+   3
+  ],
+  [
+   "CGC 9",
+   10
+  ],
+  [
+   "CGC 8.5",
+   8
+  ],
+  [
+   "CGC 8",
+   8
+  ],
+  [
+   "CGC 7.5",
+   6
+  ],
+  [
+   "CGC 7",
+   3
+  ],
+  [
+   "CGC 6",
+   1
+  ],
+  [
+   "CGC 5.5",
+   2
+  ],
+  [
+   "CGC 5",
+   1
+  ],
+  [
+   "CGC 4.5",
+   1
+  ],
+  [
+   "CGC Pristine 10",
+   3
   ]
  ]
 }
