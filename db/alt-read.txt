@@ -6247,3 +6247,5 @@ rhydon-ex-hidden-legends-reverse-holo-46 | MACHINE-FAIL | 2026-12-12 | no exact 
 rocket-s-suicune-japanese-vs-series-holo-96 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
 sealeo-ex-legend-maker-reverse-holo-43 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
 sharpedo-ex-ruby-sapphire-reverse-holo-22 | MACHINE-FAIL | 2026-12-12 | no sales on https://alt.xyz/itm/6c2a6749-2401-40f3-9fd2-a42808083592/sold
+snorlax-ex-firered-leafgreen-holo-15 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 94 from Alt; pop 33 grades
+snorlax-ex-firered-leafgreen-reverse-holo-15 | ONEREAD-DONE | 2026-12-12 | replaced 3 sales of the last 12 months with 92 from Alt; pop 33 grades

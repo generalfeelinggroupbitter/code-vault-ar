@@ -404,3 +404,7 @@ pikachu-ex-firered-leafgreen-reverse-holo-74 | PSA 7 | $25 | 2025-12-24 | Alt-re
 raichu-ex-firered-leafgreen-reverse-holo-12 | PSA 8 | $49 | 2026-03-15 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $270 | OPEN
 raichu-ex-holon-phantoms-reverse-holo-15 | PSA 8 | $51 | 2026-01-24 | Alt-reported eBay (auction) | grade median $339 | OPEN
 roaring-moon-ex-sar-japanese-terastal-festival-218 | PSA 8 | $7 | 2026-06-28 | Alt-reported CardHobby (auction) | grade median $30 | OPEN
+snorlax-ex-firered-leafgreen-reverse-holo-15 | PSA 8 | $125 | 2026-02-28 | Alt-reported eBay (auction) | grade median $570 | OPEN
+snorlax-ex-firered-leafgreen-reverse-holo-15 | PSA 8 | $110 | 2026-02-24 | Alt-reported eBay (auction) | grade median $570 | OPEN
+snorlax-ex-firered-leafgreen-reverse-holo-15 | PSA 8 | $100 | 2026-02-22 | Alt-reported eBay (auction) | grade median $570 | OPEN
+snorlax-ex-firered-leafgreen-reverse-holo-15 | PSA 8 | $124 | 2026-02-15 | Alt-reported eBay (auction) | grade median $570 | OPEN

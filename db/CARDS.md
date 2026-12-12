@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 272193 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 272375 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -33761,18 +33761,54 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-11-26 at $449
 
 ## 2004 Pokémon EX FireRed & LeafGreen Snorlax #15 Holo
-`snorlax-ex-firered-leafgreen-holo-15` · checked 2026-12-08 · eBay, Alt, Goldin, Heritage, Fanatics
+`snorlax-ex-firered-leafgreen-holo-15` · checked 2026-12-12 · eBay, Alt, Goldin, Heritage, Fanatics, https://alt.xyz/itm/c6d11d08-033e-4712-8859-d82083b00bd0/sold
 
-- **PSA 10**: 1 sale, newest 2025-04-09 at $400
-- **PSA 8**: 2 sales, newest 2026-02-12 at $85
+- **PSA 10**: 12 sales, newest 2026-11-29 at $4,872
+- **PSA 9**: 14 sales, newest 2026-12-06 at $560
+- **PSA 8**: 16 sales, newest 2026-11-19 at $430
+- **PSA 7**: 7 sales, newest 2026-12-03 at $164
+- **PSA 6**: 5 sales, newest 2026-11-19 at $128
+- **PSA 5**: 1 sale, newest 2026-10-09 at $123
+- **PSA 3**: 2 sales, newest 2026-08-22 at $57
+- **PSA 1**: 3 sales, newest 2026-10-05 at $153
+- **CGC 10**: 11 sales, newest 2026-09-26 at $610
+- **CGC 9.5**: 1 sale, newest 2026-08-30 at $350
+- **CGC 9**: 7 sales, newest 2026-09-27 at $399
+- **CGC 8.5**: 1 sale, newest 2026-11-22 at $432
+- **CGC 8**: 1 sale, newest 2026-07-23 at $140
+- **CGC 7**: 1 sale, newest 2026-12-02 at $109
+- **BGS 9.5**: 2 sales, newest 2026-06-29 at $650
+- **BGS 9**: 2 sales, newest 2026-01-26 at $86
+- **BGS 8**: 1 sale, newest 2026-11-15 at $248
+- **CGC 3**: 1 sale, newest 2026-11-01 at $65
+- **CGC 4.5**: 2 sales, newest 2026-11-19 at $66
+- **CGC 6**: 1 sale, newest 2026-08-29 at $99
+- **CGC 6.5**: 2 sales, newest 2026-10-15 at $95
+- **CGC Authentic**: 3 sales, newest 2026-08-14 at $250
 
 ## 2004 Pokémon EX FireRed & LeafGreen Snorlax #15 Reverse Holo
-`snorlax-ex-firered-leafgreen-reverse-holo-15` · checked 2026-12-08 · eBay, Heritage, Alt, Goldin, Fanatics
+`snorlax-ex-firered-leafgreen-reverse-holo-15` · checked 2026-12-12 · eBay, Heritage, Alt, Goldin, Fanatics, https://alt.xyz/itm/acd7a4e3-0cf4-49c9-83b0-54b38ecf5ac1/sold
 
-- **PSA 10**: 1 sale, newest 2026-01-14 at $1,062
-- **PSA 9**: 1 sale, newest 2025-09-13 at $199
-- **PSA 8**: 1 sale, newest 2025-12-17 at $100
-- **CGC 8.5**: 1 sale, newest 2026-11-25 at $262
+- **PSA 10**: 15 sales, newest 2026-12-02 at $7,999
+- **PSA 9**: 17 sales, newest 2026-12-06 at $2,551
+- **PSA 8**: 15 sales, newest 2026-11-29 at $640
+- **PSA 7**: 5 sales, newest 2026-11-26 at $450
+- **PSA 6**: 9 sales, newest 2026-12-08 at $248
+- **PSA 5**: 1 sale, newest 2026-07-24 at $118
+- **PSA 1**: 1 sale, newest 2026-05-16 at $199
+- **CGC 10**: 5 sales, newest 2026-10-19 at $3,200
+- **CGC 9.5**: 2 sales, newest 2025-12-22 at $150
+- **CGC 9**: 6 sales, newest 2026-12-05 at $516
+- **CGC 8.5**: 5 sales, newest 2026-11-25 at $263
+- **CGC 8**: 1 sale, newest 2026-03-01 at $81
+- **CGC 7**: 1 sale, newest 2026-07-12 at $120
+- **BGS 9.5**: 1 sale, newest 2026-12-09 at $1,029
+- **BGS 9**: 1 sale, newest 2026-12-10 at $660
+- **CGC 3**: 1 sale, newest 2026-12-02 at $45
+- **CGC Pristine 10**: 2 sales, newest 2026-05-31 at $3,700
+- **PSA 8.5**: 3 sales, newest 2026-10-29 at $1,399
+- **PSA Authentic**: 1 sale, newest 2026-01-03 at $180
+- **SGC 9.5**: 1 sale, newest 2026-04-06 at $355
 
 ## 2004 Pokémon EX FireRed & LeafGreen Spearow #81 Reverse Holo
 `spearow-ex-firered-leafgreen-reverse-holo-81` · checked 2026-12-08 · eBay, Alt, Goldin, Heritage, Fanatics
