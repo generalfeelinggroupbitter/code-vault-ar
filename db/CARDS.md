@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 281365 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 281578 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -57079,9 +57079,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 10**: 2 sales, newest 2026-12-09 at $26
 
 ## 2024 Pokémon Surging Sparks Jasmine's Gaze #245 Special Illustration Rare
-`jasmine-s-gaze-surging-sparks-special-illustration-rare-245` · checked 2026-12-07 · -
+`jasmine-s-gaze-surging-sparks-special-illustration-rare-245` · checked 2026-12-12 · https://alt.xyz/itm/85324868-f026-4a30-9a1e-7a8b323ab126/sold
 
-- **PSA 10**: 1 sale, newest 2025-02-23 at $142
+- **PSA 10**: 17 sales, newest 2026-12-11 at $62
+- **PSA 9**: 15 sales, newest 2026-12-05 at $10
+- **PSA 8**: 12 sales, newest 2026-09-05 at $21
+- **PSA 7**: 2 sales, newest 2026-10-08 at $25
+- **PSA 6**: 2 sales, newest 2026-10-13 at $27
+- **CGC 10**: 15 sales, newest 2026-11-29 at $18
+- **CGC 9.5**: 1 sale, newest 2026-11-18 at $25
+- **CGC 9**: 5 sales, newest 2026-11-04 at $12
+- **CGC 8.5**: 1 sale, newest 2026-08-16 at $12
+- **BGS 9**: 1 sale, newest 2026-10-04 at $20
+- **CGC Authentic**: 2 sales, newest 2026-11-25 at $115
+- **CGC Pristine 10**: 7 sales, newest 2026-12-08 at $31
+- **PSA 8.5**: 1 sale, newest 2026-04-02 at $21
+- **PSA Authentic**: 1 sale, newest 2026-11-25 at $120
 
 ## 2024 Pokémon Surging Sparks Latias ex #239 Special Illustration Rare
 `latias-ex-surging-sparks-special-illustration-rare-239` · checked 2026-12-07 · -
@@ -58336,10 +58349,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 16 sales, newest 2026-12-10 at $680
 
 ## 2025 Pokémon Prismatic Evolutions Jolteon ex #153 Special Illustration Rare
-`jolteon-ex-prismatic-evolutions-special-illustration-rare-153` · checked 2026-12-07 · -
+`jolteon-ex-prismatic-evolutions-special-illustration-rare-153` · checked 2026-12-12 · https://alt.xyz/itm/309326d5-3154-4e3c-8c8b-5d0b8fbf2854/sold
 
-- **PSA 10**: 3 sales, newest 2025-10-21 at $598
-- **PSA 9**: 62 sales, newest 2026-11-16 at $154
+- **PSA 10**: 19 sales, newest 2026-12-10 at $445
+- **PSA 9**: 44 sales, newest 2026-12-10 at $172
+- **PSA 8**: 16 sales, newest 2026-12-02 at $128
+- **PSA 7**: 8 sales, newest 2026-11-08 at $108
+- **PSA 6**: 2 sales, newest 2026-11-21 at $88
+- **CGC 10**: 15 sales, newest 2026-12-10 at $216
+- **CGC 9.5**: 16 sales, newest 2026-12-06 at $98
+- **CGC 9**: 16 sales, newest 2026-12-01 at $66
+- **CGC 8.5**: 8 sales, newest 2026-08-05 at $175
+- **CGC 8**: 3 sales, newest 2026-06-21 at $175
+- **BGS 10**: 1 sale, newest 2026-06-08 at $3,500
+- **BGS 9.5**: 15 sales, newest 2026-11-29 at $118
+- **BGS 9**: 11 sales, newest 2026-11-18 at $105
+- **BGS 8.5**: 1 sale, newest 2025-12-21 at $92
+- **CGC 4.5**: 1 sale, newest 2026-11-01 at $100
+- **CGC 7.5**: 1 sale, newest 2026-04-12 at $120
+- **CGC Authentic**: 1 sale, newest 2026-09-13 at $168
+- **CGC Pristine 10**: 16 sales, newest 2026-11-10 at $650
+- **PSA 8.5**: 2 sales, newest 2026-01-23 at $150
+- **SGC 10**: 1 sale, newest 2026-02-02 at $250
 
 ## 2025 Pokémon Prismatic Evolutions Leafeon ex #144 Special Illustration Rare
 `leafeon-ex-prismatic-evolutions-special-illustration-rare-144` · checked 2026-12-07 · -
