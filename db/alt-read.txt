@@ -6449,3 +6449,5 @@ imakunis-pc-japanese-vending-series-3 | ONEREAD-DONE | 2026-12-12 | replaced 13 
 infernape-ar-japanese-crimson-haze-70 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 102 from Alt; pop 28 grades
 infernape-japanese-diamond-pearl-space-time-creation-1st-edition-holo-453 | ONEREAD-DONE | 2026-12-12 | replaced 6 sales of the last 12 months with 6 from Alt; pop 6 grades
 infernape-lv-x-diamond-pearl-holo-121 | ONEREAD-DONE | 2026-12-12 | replaced 129 sales of the last 12 months with 134 from Alt; pop 36 grades
+infernape-lv-x-japanese-diamond-pearl-space-time-creation-holo | ONEREAD-DONE | 2026-12-12 | replaced 19 sales of the last 12 months with 24 from Alt; pop 11 grades
+iono-paldea-evolved-special-illustration-rare-269 | ONEREAD-DONE | 2026-12-12 | replaced 0 sales of the last 12 months with 129 from Alt; pop 34 grades

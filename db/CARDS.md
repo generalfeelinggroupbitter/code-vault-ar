@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 280713 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 280847 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -45397,11 +45397,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 3 sales, newest 2026-10-10 at $300
 
 ## 2006 Pokémon Japanese Diamond & Pearl Space-Time Creation Infernape Lv.X Holo
-`infernape-lv-x-japanese-diamond-pearl-space-time-creation-holo` · checked 2026-12-08 · -
+`infernape-lv-x-japanese-diamond-pearl-space-time-creation-holo` · checked 2026-12-12 · https://alt.xyz/itm/8781e028-99bf-4aad-ba1f-a6669e523197/sold
 
 - **PSA 10**: 9 sales, newest 2026-10-20 at $3,000
-- **PSA 9**: 9 sales, newest 2026-11-08 at $320
-- **PSA 7**: 1 sale, newest 2026-10-06 at $125
+- **PSA 9**: 10 sales, newest 2026-12-09 at $241
+- **PSA 7**: 3 sales, newest 2026-11-29 at $82
+- **PSA 6**: 1 sale, newest 2026-12-11 at $51
+- **PSA 5**: 1 sale, newest 2026-12-04 at $40
 
 ## 2006 Pokémon Japanese Diamond & Pearl Space-Time Creation Lucario Holo
 `lucario-japanese-diamond-pearl-space-time-creation-holo` · checked 2026-12-08 · -
@@ -55853,11 +55855,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 6 sales, newest 2026-11-08 at $118
 
 ## 2023 Pokémon Paldea Evolved Iono #269 Special Illustration Rare
-`iono-paldea-evolved-special-illustration-rare-269` · checked 2026-12-07 · -
+`iono-paldea-evolved-special-illustration-rare-269` · checked 2026-12-12 · https://alt.xyz/itm/c01f267d-dfb0-4618-b685-34ec3b2ae0cf/sold
 
-- **PSA 10**: 15 sales, newest 2025-03-31 at $166
-- **PSA 9**: 14 sales, newest 2025-03-03 at $63
-- **PSA 8**: 5 sales, newest 2024-07-23 at $61
+- **PSA 10**: 30 sales, newest 2026-12-10 at $118
+- **PSA 9**: 30 sales, newest 2026-12-11 at $22
+- **PSA 8**: 21 sales, newest 2026-11-11 at $45
+- **PSA 7**: 5 sales, newest 2026-10-15 at $42
+- **PSA 5**: 1 sale, newest 2026-06-23 at $44
+- **PSA 4**: 1 sale, newest 2026-04-10 at $41
+- **CGC 10**: 16 sales, newest 2026-10-31 at $53
+- **CGC 9.5**: 11 sales, newest 2026-11-28 at $160
+- **CGC 9**: 15 sales, newest 2026-11-08 at $28
+- **CGC 8.5**: 5 sales, newest 2026-11-08 at $20
+- **BGS 9.5**: 9 sales, newest 2026-11-28 at $37
+- **BGS 9**: 5 sales, newest 2026-08-20 at $42
+- **BGS 8.5**: 1 sale, newest 2026-02-12 at $31
+- **CGC 7.5**: 1 sale, newest 2026-09-13 at $40
+- **CGC Authentic**: 1 sale, newest 2026-03-01 at $43
+- **CGC Pristine 10**: 8 sales, newest 2026-10-25 at $168
+- **PSA Authentic**: 1 sale, newest 2026-05-01 at $55
+- **SGC 10**: 1 sale, newest 2026-04-17 at $78
+- **SGC 9.5**: 1 sale, newest 2026-09-24 at $43
 
 ## 2023 Pokémon Paldea Evolved Magikarp #203 Illustration Rare
 `magikarp-paldea-evolved-illustration-rare-203` · checked 2026-12-07 · -
