@@ -2664,6 +2664,14 @@ function cvDetail() {   // the details card: dark, visual. Price bars by grade (
     (d.story || []).forEach(([y, t]) => { const r = el("div", "v2story"); r.append(el("span", "", y), el("p", "", t)); bd.append(r); });
   }
 }
+// phone: the open details box always ends above the price pill and the bottom tabs (owner 12 Dec: "it overlaps the bottom tab")
+function cvFit() {
+  if (cvDrawer.hidden || viewW > 600) { if (cvDrawer.style.bottom) cvDrawer.style.removeProperty("bottom"); return; }
+  const tb = $("tabbar"); let lim = tb ? tb.getBoundingClientRect().top : innerHeight;
+  if (cvBar.style.display !== "none") lim = Math.min(lim, cvBar.getBoundingClientRect().top);
+  const want = Math.max(8, Math.round(stage.getBoundingClientRect().bottom - lim + 10)) + "px";
+  if (cvDrawer.style.bottom !== want) cvDrawer.style.setProperty("bottom", want, "important");
+}
 function cvPlace() {
   if (current && current.id !== cvFor) cvBuild();
   const show = cvOn && current && slabGroup.visible && entryT > 0.9 && !stage.classList.contains("wheel-open") && cvChips.length;
@@ -2757,7 +2765,7 @@ function frame() {
   renderer.autoClear = false; renderer.clear();
   if (bgMat.uniforms.kind.value > 0) { bgMat.uniforms.t.value = time; bgMat.uniforms.res.value.set(viewW, viewH); renderer.render(bgScene, bgCam); }
   renderer.render(scene, camera);
-  try { cvPlace(); } catch (e) {}
+  try { cvPlace(); } catch (e) {} try { cvFit(); } catch (e) {}
   if (typeof relicReady !== "undefined") drawRelic(time);
   requestAnimationFrame(frame);
 }
