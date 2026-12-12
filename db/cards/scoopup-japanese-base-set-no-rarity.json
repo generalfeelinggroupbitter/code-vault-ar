@@ -200,16 +200,16 @@
  "why": "set",
  "story": [
   [
-   "Artist",
-   "Keiji Kinebuchi illustrated Scoop Up. In Japanese it is called ポケモン回収, 'Pokémon Recovery'."
+   "Artwork",
+   "Keiji Kinebuchi drew Scoop Up. Its Japanese title, ポケモン回収, translates as 'Pokémon Recovery', which sums up the job: lift a Basic Pokémon back to your hand and discard everything attached to it."
   ],
   [
-   "Card",
-   "It returns only the Basic Pokémon card to your hand. Every other card attached, evolutions included, goes to the discard pile, so the rescue has a cost."
+   "Rarity",
+   "Unusually for a Trainer, Scoop Up was a Rare in both Japan's Expansion Pack and English Base Set, where it took slot 78/102. Base Set 2 and Legendary Collection reprinted it later."
   ],
   [
-   "Set",
-   "From the first print of the Japanese Base Set in 1996, with no rarity symbol."
+   "Release",
+   "It arrived on 20 October 1996 in Media Factory's 102-card launch, sold as Starter Pack decks and Expansion Pack boosters. Later prints added a star to mark Rares; this one leaves that spot empty."
   ]
  ],
  "foil": {

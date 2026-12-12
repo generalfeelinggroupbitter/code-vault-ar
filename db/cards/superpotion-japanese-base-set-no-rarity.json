@@ -356,16 +356,16 @@
  "why": "set",
  "story": [
   [
-   "Card",
-   "The Super Potion card asks you to discard an Energy from a Pokémon to remove four damage counters from it. A tough trade."
-  ],
-  [
-   "Artist",
-   "Keiji Kinebuchi drew this Uncommon Trainer, reprinted in Base Set 2 and Japan's Kuchiba City Gym deck."
+   "Artwork",
+   "Keiji Kinebuchi drew Super Potion, an Uncommon Trainer first released in Japan's Expansion Pack and later English Base Set 90/102. Its trade is steep: discard an Energy to clear up to four damage counters."
   ],
   [
    "Quirk",
-   "The Japanese card writes its name fully in hiragana, いいきずぐすり, while the games put part of it in katakana."
+   "The card spells its Japanese name, いいきずぐすり, entirely in hiragana. The games write the same item with a katakana chunk, いいキズぐすり, though both read exactly the same aloud."
+  ],
+  [
+   "Reprint",
+   "Pre-launch prototype Leagues received a red-bordered Super Potion inside Trainer Deck A. Kinebuchi's bottle got a comeback tour too, reprinted retro-style for the 20th Anniversary Expansion Pack and English Evolutions."
   ]
  ],
  "foil": {

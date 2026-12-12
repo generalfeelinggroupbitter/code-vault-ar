@@ -90,16 +90,16 @@
  ],
  "story": [
   [
-   "Artist",
-   "Kagemaru Himeno painted this Moonlit Pursuit Vaporeon, which became English Majestic Dawn 34/100."
-  ],
-  [
-   "Label",
-   "#160 is its DPBP#, and the Battle Pokédex sorts Eevee's evolutions by card type."
+   "Artwork",
+   "Kagemaru Himeno painted this Vaporeon for Moonlit Pursuit. Its Cleanse Away attack mops two damage counters off each of your Benched Pokémon, a kind touch from a fighter."
   ],
   [
    "English",
-   "Majestic Dawn arrived on May 21, 2008, built mostly from Dawn Dash cards, yet this Moonlit Pursuit Vaporeon ended up there too, where the English list files it as a Rare."
+   "Born in Moonlit Pursuit, this Vaporeon still ended up in Majestic Dawn as 34/100. That English set arrived on 21 May 2008 and was built mostly from Dawn Dash cards."
+  ],
+  [
+   "Label",
+   "That #160 is Vaporeon's DPBP number from the Diamond & Pearl Battle Pokédex, a reordered list that keeps whole evolution families in neighbouring slots rather than following the national order."
   ]
  ]
 }

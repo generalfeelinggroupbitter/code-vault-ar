@@ -104,16 +104,20 @@
  "why": "set",
  "story": [
   [
-   "Set",
-   "From Mysterious Mountains, a Japanese e-Card set from 2002. This 1st Edition print is #062, with the 1st Edition mark."
-  ],
-  [
-   "Artist",
-   "Naoyo Kimura drew this Common; in English it became Skyridge 100/144. Lolling About heals a counter but sends Snorlax to sleep."
+   "Artwork",
+   "Naoyo Kimura illustrated this sleepy Common, numbered 062/088 in Mysterious Mountains. When the art crossed over to English, it landed as Skyridge 100/144, still a Common."
   ],
   [
    "e-Reader",
-   "Its long dot-code strip holds tune data for the Construction: Melody Box application."
+   "Snorlax may sleep, but its dot code makes music: the long strip feeds pattern data to the Construction: Melody Box application, so e-Reader owners could compose tunes with it."
+  ],
+  [
+   "Card",
+   "Its Lolling About power removes one damage counter and then puts Snorlax straight to sleep. A nap as a healing plan feels about right for this card."
+  ],
+  [
+   "Print",
+   "This is the 1st Edition printing from Mysterious Mountains, a Japan-only e-Card set that hit shelves on October 4, 2002, alongside an Unlimited run."
   ]
  ],
  "pop": [

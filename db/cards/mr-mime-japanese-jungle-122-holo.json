@@ -716,16 +716,20 @@
  "why": "set",
  "story": [
   [
-   "Set",
-   "Japan's 1997 Jungle, two years before English. #122 is its Pokédex number."
-  ],
-  [
-   "Card",
-   "Ken Sugimori's 40 HP Mr. Mime carries Invisible Wall, a Power that prevents any attack doing 30 or more damage to it, your own included."
-  ],
-  [
    "Print",
-   "Japan's Jungle offered this card only as a holo. English Jungle added a non-holo version, and that one was later reprinted in Base Set 2."
+   "In Japan this Mr. Mime came only as a holofoil. When the set went to English, Wizards split it into a holo (6/64) and a non-holo (22/64), and the non-holo later came back in Base Set 2."
+  ],
+  [
+   "Artwork",
+   "Ken Sugimori illustrated this 40 HP card. Its Invisible Wall Power stops any attack doing 30 or more damage to it, making a mime literally hard to hit."
+  ],
+  [
+   "Error",
+   "Its English twin has a famous slip: early Unlimited holo prints left out the Jungle set symbol entirely. The fix arrived later in the print run, so both versions exist."
+  ],
+  [
+   "Set",
+   "Japan's Jungle arrived on 5 March 1997 as the second expansion, with 48 cards. The number 122 on this card is simply Mr. Mime's Pokédex entry, not a set number."
   ]
  ],
  "pop": [

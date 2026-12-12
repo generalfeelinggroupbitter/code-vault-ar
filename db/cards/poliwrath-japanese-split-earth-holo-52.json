@@ -160,16 +160,20 @@
  "why": "set",
  "story": [
   [
-   "Set",
-   "This is the Unlimited print of Split Earth's holo Poliwrath, with no 1st Edition stamp but the same e-Card dot code."
-  ],
-  [
-   "Card",
-   "Naoyo Kimura drew this 110 HP Fighting-type holo. Strange Spiral, a Poké-Power, discards a basic Energy to Confuse the Defender, and Spiral Punch adds 20 for every heads until you flip tails."
+   "Variant",
+   "This is the Unlimited holo, with no 1st Edition stamp. Split Earth printed its holo rares in both runs, so the same foil Poliwrath exists with and without the mark."
   ],
   [
    "Origin",
-   "In English it became Skyridge H24/H32. Its non-holo twin is Split Earth 051/088."
+   "Naoyo Kimura illustrated Poliwrath, and Split Earth carried it twice: a holo at 052/088 and a plain rare at 051/088. Skyridge repeated the double act in English as H24/H32 and 26/144."
+  ],
+  [
+   "e-Reader",
+   "Only the holo print stores the species, height and weight in its dot code. The non-holo version settles for a short strip with a card summary and no long strip at all."
+  ],
+  [
+   "Set",
+   "Split Earth reached Japan on 23 August 2002 with 91 cards, only 16 of them holo rares. Poliwrath 052 made that shiny shortlist, alongside headliners like Raikou and Umbreon."
   ]
  ],
  "pop": [
