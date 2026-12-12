@@ -15,6 +15,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-09",
+   "g": "PSA 9",
+   "usd": 52,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-12-06",
    "g": "PSA 10",
    "usd": 456,
@@ -25,18 +31,6 @@
    "g": "PSA 10",
    "usd": 827,
    "v": "Alt-reported eBay (auction)"
-  },
-  {
-   "d": "2026-09-26",
-   "g": "PSA 10",
-   "usd": 970,
-   "v": "Alt-reported eBay (auction)"
-  },
-  {
-   "d": "2026-07-04",
-   "g": "PSA 10",
-   "usd": 730,
-   "v": "Alt-reported eBay (buy now)"
   },
   {
    "d": "2026-10-10",
@@ -57,9 +51,45 @@
    "v": "Alt-reported eBay (auction)"
   },
   {
+   "d": "2026-09-26",
+   "g": "PSA 10",
+   "usd": 970,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-23",
+   "g": "PSA 10",
+   "usd": 899,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-08-28",
+   "g": "PSA 8",
+   "usd": 31,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-07-19",
    "g": "PSA 9",
    "usd": 37,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-07-19",
+   "g": "PSA 9",
+   "usd": 37,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-07-12",
+   "g": "PSA 8",
+   "usd": 22,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-07-04",
+   "g": "PSA 10",
+   "usd": 730,
    "v": "Alt-reported eBay (auction)"
   },
   {
@@ -81,29 +111,25 @@
    "v": "Alt-reported eBay (auction)"
   },
   {
+   "d": "2026-01-03",
+   "g": "PSA 10",
+   "usd": 180,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
    "d": "2025-12-28",
    "g": "PSA 9",
    "usd": 31,
-   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
-  },
-  {
-   "d": "2026-08-28",
-   "g": "PSA 8",
-   "usd": 31,
-   "v": "Alt-reported eBay (auction)"
-  },
-  {
-   "d": "2026-07-12",
-   "g": "PSA 8",
-   "usd": 22,
    "v": "Alt-reported PWCC/Fanatics Collect (auction)"
   }
  ],
  "searched": [
   "Alt"
  ],
- "sources": [],
- "asOf": "2026-12-08",
+ "sources": [
+  "https://alt.xyz/itm/564dd01f-570e-4ca3-b542-4013e75be67f/sold"
+ ],
+ "asOf": "2026-12-12",
  "story": [
   [
    "Artist",
@@ -116,6 +142,40 @@
   [
    "Version",
    "1st Edition copies show the 'Edition 1' symbol used on Japanese first prints since 2001."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   70
+  ],
+  [
+   "PSA 9",
+   96
+  ],
+  [
+   "PSA 8",
+   32
+  ],
+  [
+   "PSA 7",
+   6
+  ],
+  [
+   "PSA 6",
+   1
+  ],
+  [
+   "PSA 5",
+   1
+  ],
+  [
+   "BGS 9.5",
+   1
+  ],
+  [
+   "BGS 9",
+   1
   ]
  ]
 }

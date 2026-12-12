@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 270841 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 270898 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -33536,9 +33536,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-10-04 at $1,500
 
 ## 2004 Pokémon EX FireRed & LeafGreen Persian #44 Reverse Holo
-`persian-ex-firered-leafgreen-reverse-holo-44` · checked 2026-12-08 · eBay, Alt, Goldin, Heritage, Fanatics
+`persian-ex-firered-leafgreen-reverse-holo-44` · checked 2026-12-12 · eBay, Alt, Goldin, Heritage, Fanatics, https://alt.xyz/itm/f8578ce3-e08c-4279-87bb-22fb0d8e0883/sold
 
-- **PSA 10**: 1 sale, newest 2025-07-19 at $449
+- **PSA 10**: 3 sales, newest 2026-05-14 at $1,395
+- **PSA 9**: 16 sales, newest 2026-10-22 at $1,000
+- **PSA 8**: 8 sales, newest 2026-11-26 at $176
+- **PSA 7**: 1 sale, newest 2026-09-23 at $100
+- **PSA 6**: 1 sale, newest 2026-03-01 at $4
+- **PSA 4**: 1 sale, newest 2026-06-01 at $70
+- **CGC 10**: 13 sales, newest 2026-11-24 at $327
+- **CGC 9**: 5 sales, newest 2026-10-22 at $220
+- **CGC 8.5**: 1 sale, newest 2026-11-29 at $42
+- **CGC 8**: 1 sale, newest 2026-02-15 at $37
+- **BGS 9**: 1 sale, newest 2026-09-27 at $204
+- **CGC Authentic**: 1 sale, newest 2026-03-29 at $125
+- **CGC Pristine 10**: 1 sale, newest 2026-06-09 at $578
+- **PSA Authentic**: 1 sale, newest 2026-03-23 at $200
 
 ## 2004 Pokémon EX FireRed & LeafGreen Pidgeot #10 Holo
 `pidgeot-ex-firered-leafgreen-holo-10` · checked 2026-12-08 · eBay, Alt, Goldin, Heritage, Fanatics
@@ -46918,10 +46931,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-10-11 at $3,720
 
 ## 2007 Pokémon Japanese Diamond & Pearl Dawn Dash Pachirisu 1st Edition Holo
-`pachirisu-japanese-diamond-pearl-dawn-dash-1st-edition-holo` · checked 2026-12-08 · -
+`pachirisu-japanese-diamond-pearl-dawn-dash-1st-edition-holo` · checked 2026-12-12 · https://alt.xyz/itm/564dd01f-570e-4ca3-b542-4013e75be67f/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-06 at $456
-- **PSA 9**: 8 sales, newest 2026-10-10 at $65
+- **PSA 10**: 6 sales, newest 2026-12-06 at $456
+- **PSA 9**: 10 sales, newest 2026-12-09 at $52
 - **PSA 8**: 2 sales, newest 2026-08-28 at $31
 
 ## 2007 Pokémon Japanese Diamond & Pearl Dawn Dash Pachirisu Holo
