@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 273750 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 273875 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -55983,10 +55983,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10 Pristine**: 1 sale, newest 2026-11-16 at $1,800
 
 ## 2024 Pokémon Shrouded Fable Cassiopeia #94 Special Illustration Rare
-`cassiopeia-shrouded-fable-special-illustration-rare-094` · checked 2026-12-07 · -
+`cassiopeia-shrouded-fable-special-illustration-rare-094` · checked 2026-12-12 · https://alt.xyz/itm/499e4aee-5c77-4088-91dc-c8ab9679ddd7/sold
 
-- **PSA 10**: 14 sales, newest 2026-05-03 at $84
-- **PSA 9**: 4 sales, newest 2025-02-20 at $70
+- **PSA 10**: 24 sales, newest 2026-12-09 at $103
+- **PSA 9**: 18 sales, newest 2026-12-07 at $40
+- **PSA 8**: 4 sales, newest 2026-04-13 at $35
+- **CGC 10**: 15 sales, newest 2026-12-10 at $47
+- **CGC 9.5**: 3 sales, newest 2026-10-11 at $44
+- **CGC 8.5**: 2 sales, newest 2026-11-10 at $19
+- **BGS 9.5**: 1 sale, newest 2026-02-01 at $70
+- **CGC 7.5**: 1 sale, newest 2026-09-28 at $209
+- **CGC Pristine 10**: 3 sales, newest 2026-05-21 at $76
 
 ## 2024 Pokémon Shrouded Fable Fezandipiti ex #92 Special Illustration Rare
 `fezandipiti-ex-shrouded-fable-special-illustration-rare-092` · checked 2026-12-07 · -
@@ -56982,9 +56989,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2026-11-20 at $200
 
 ## 2025 Pokémon Japanese White Flare Druddigon #150 AR
-`druddigon-ar-japanese-white-flare-150` · checked 2026-12-07 · -
+`druddigon-ar-japanese-white-flare-150` · checked 2026-12-12 · https://alt.xyz/itm/6f17a428-1ff5-4d01-8cf9-ab97821d101c/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-26 at $50
+- **PSA 10**: 16 sales, newest 2026-11-29 at $45
+- **PSA 9**: 7 sales, newest 2026-07-19 at $16
+- **PSA 8**: 1 sale, newest 2026-04-11 at $10
+- **CGC 10**: 16 sales, newest 2026-12-06 at $12
+- **CGC 9.5**: 1 sale, newest 2026-05-03 at $11
+- **CGC 9**: 10 sales, newest 2026-12-07 at $6
+- **CGC 8.5**: 3 sales, newest 2026-05-14 at $9
+- **CGC 8**: 1 sale, newest 2026-07-31 at $22
+- **CGC 7**: 1 sale, newest 2026-09-13 at $6
+- **BGS 9.5**: 1 sale, newest 2026-03-15 at $16
+- **CGC Pristine 10**: 16 sales, newest 2026-12-06 at $16
 
 ## 2025 Pokémon Japanese White Flare Ducklett #22 Master Ball Reverse Holo
 `ducklett-master-ball-japanese-white-flare-22` · checked 2026-12-07 · -

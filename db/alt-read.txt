@@ -6277,3 +6277,5 @@ eevee-ar-japanese-crimson-haze-78 | ONEREAD-DONE | 2026-12-12 | replaced 8 sales
 electivire-japanese-diamond-pearl-space-time-creation-holo | ONEREAD-DONE | 2026-12-12 | replaced 24 sales of the last 12 months with 28 from Alt; pop 23 grades
 espeon-heartgold-soulsilver-undaunted-81-holo | ONEREAD-DONE | 2026-12-12 | replaced 314 sales of the last 12 months with 220 from Alt; pop 39 grades
 ampharos-pop-series-7-holo-1 | ONEREAD-DONE | 2026-12-12 | replaced 2 sales of the last 12 months with 35 from Alt; pop 26 grades
+cassiopeia-shrouded-fable-special-illustration-rare-094 | ONEREAD-DONE | 2026-12-12 | replaced 5 sales of the last 12 months with 58 from Alt; pop 21 grades
+druddigon-ar-japanese-white-flare-150 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 73 from Alt; pop 16 grades
