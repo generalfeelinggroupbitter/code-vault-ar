@@ -1,4 +1,4 @@
-TITLE = "Vendor list: 'Save deal to History' keeps the invoice under a History tab (date, slabs, prices, total) and starts a fresh list"
+TITLE = "Vendor list: Buy/Sell deals; Save keeps the invoice under a History tab (date, slabs, prices, total) and starts a fresh list"
 # Owner, 12 Dec 2026 17:35: "Can I have a history tab also at a vendor list whereby people can see what they have bought after they have pressed save?"
 
 
@@ -12,7 +12,7 @@ def run(w):
     pg.click("#saveDeal"); pg.wait_for_timeout(1200)
     assert pg.is_visible("#histView") and not pg.is_visible("#listView"), "after saving, the History tab isn't showing"
     h = pg.inner_text("#histView")
-    assert "$750" in h and "2 slabs" in h, "the saved deal doesn't show its total and slab count: " + h[:300]
+    assert "$750" in h and "2 slabs" in h and "Bought" in h, "the saved deal doesn't show its total and slab count: " + h[:300]
     pg.click("#histView .deal"); pg.wait_for_timeout(300)
     h = pg.inner_text("#histView")
     assert "Lugia Neo Genesis" in h and "$500" in h and "Cert 222" in h, "opening the deal doesn't list its slabs and prices: " + h[:400]
@@ -22,3 +22,14 @@ def run(w):
     assert pg.is_visible("#histView") and "Lugia" in pg.content(), "the saved deal is gone after reopening the page"
     pg.click("#tabList"); pg.wait_for_timeout(300)
     assert pg.is_visible("#listView"), "the List tab doesn't switch back"
+    # 12 Dec 17:54 (owner: "add a tab to show buy or sell"): a sale is saved as Sold, and History filters Bought / Sold
+    pg.evaluate("localStorage.setItem('cv.vlist', JSON.stringify([{id:'t3', name:'Mewtwo Promo', grader:'PSA', grade:'10', price:300, sales:[]}]))")
+    pg = w.bob.go("list.html", 2500)
+    pg.click('#dealKind button[data-kind="sell"]'); pg.wait_for_timeout(200)
+    assert "Save sale" in pg.inner_text("#saveDeal"), "picking I'm selling doesn't change the save button"
+    pg.click("#saveDeal"); pg.wait_for_timeout(1200)
+    f = pg.inner_text("#histFilter")
+    assert "All (2)" in f and "Bought (1)" in f and "Sold (1)" in f, "History doesn't count bought and sold deals: " + f
+    pg.click('#histFilter button[data-f="sell"]'); pg.wait_for_timeout(200)
+    h = pg.inner_text("#histView")
+    assert "$300" in h and "$750" not in h, "the Sold filter doesn't show only the sale: " + h[:300]
