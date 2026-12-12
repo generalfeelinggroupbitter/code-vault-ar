@@ -6218,3 +6218,5 @@ poliwrath-japanese-neo-discovery-holo-62 | ONEREAD-DONE | 2026-12-12 | replaced 
 poochyena-ex-delta-species-reverse-holo-79 | ONEREAD-DONE | 2026-12-12 | replaced 2 sales of the last 12 months with 32 from Alt; pop 20 grades
 prize-battle-extra-rule-japanese-vending-series-3 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 63 from Alt; pop 22 grades
 pryce-s-sneasel-japanese-vs-series-1st-edition-holo-43 | ONEREAD-DONE | 2026-12-12 | replaced 14 sales of the last 12 months with 70 from Alt; pop 35 grades
+psyduck-japanese-topsun-blue-back-54 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 8 from Alt; pop 9 grades
+raichu-ex-firered-leafgreen-holo-12 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 81 from Alt; pop 33 grades

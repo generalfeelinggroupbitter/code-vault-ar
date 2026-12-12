@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 271369 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 271456 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -389,9 +389,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 5**: 2 sales, newest 2026-11-29 at $26
 
 ## 1995 Pokémon Japanese Topsun Blue Back Psyduck #54
-`psyduck-japanese-topsun-blue-back-54` · checked 2026-12-05 · -
+`psyduck-japanese-topsun-blue-back-54` · checked 2026-12-12 · https://alt.xyz/itm/49ce2c48-1b3b-4785-a204-5df3ac3d2ee4/sold
 
-- **PSA 9**: 1 sale, newest 2025-12-18 at $134
+- **PSA 9**: 2 sales, newest 2026-11-01 at $500
+- **PSA 7**: 2 sales, newest 2026-11-01 at $168
+- **PSA 6**: 1 sale, newest 2026-11-02 at $51
+- **PSA 5**: 1 sale, newest 2026-08-15 at $30
+- **PSA 4**: 1 sale, newest 2026-11-10 at $60
+- **PSA 3**: 1 sale, newest 2026-09-20 at $60
 
 ## 1995 Pokémon Japanese Topsun Blue Back Rhydon #112
 `rhydon-japanese-topsun-blue-back-112` · checked 2026-12-11 · https://alt.xyz/itm/476de934-543b-4144-b58a-0efe52c546e3/sold
@@ -33663,9 +33668,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 4 sales, newest 2026-09-30 at $2,000
 
 ## 2004 Pokémon EX FireRed & LeafGreen Raichu #12 Holo
-`raichu-ex-firered-leafgreen-holo-12` · checked 2026-12-08 · eBay, Alt, Goldin, Heritage, Fanatics
+`raichu-ex-firered-leafgreen-holo-12` · checked 2026-12-12 · eBay, Alt, Goldin, Heritage, Fanatics, https://alt.xyz/itm/63ab592f-2287-426a-bc3e-b6f92184d2af/sold
 
-- **PSA 10**: 1 sale, newest 2026-03-10 at $1,500
+- **PSA 10**: 13 sales, newest 2026-11-01 at $3,240
+- **PSA 9**: 15 sales, newest 2026-11-26 at $253
+- **PSA 8**: 10 sales, newest 2026-11-26 at $136
+- **PSA 7**: 2 sales, newest 2026-06-12 at $37
+- **PSA 6**: 3 sales, newest 2026-12-05 at $105
+- **PSA 5**: 1 sale, newest 2026-11-15 at $100
+- **PSA 1**: 1 sale, newest 2026-08-10 at $120
+- **CGC 10**: 11 sales, newest 2026-12-07 at $221
+- **CGC 9.5**: 2 sales, newest 2026-06-08 at $130
+- **CGC 9**: 12 sales, newest 2026-11-28 at $128
+- **CGC 8.5**: 3 sales, newest 2026-08-30 at $60
+- **CGC 7**: 1 sale, newest 2026-07-05 at $44
+- **BGS 9.5**: 2 sales, newest 2026-09-27 at $570
+- **BGS 8**: 1 sale, newest 2026-03-23 at $50
+- **CGC 5.5**: 1 sale, newest 2026-05-19 at $25
+- **CGC Authentic**: 1 sale, newest 2026-09-27 at $18
+- **CGC Pristine 10**: 2 sales, newest 2026-05-24 at $705
 
 ## 2004 Pokémon EX FireRed & LeafGreen Raichu #12 Reverse Holo
 `raichu-ex-firered-leafgreen-reverse-holo-12` · checked 2026-12-08 · Fanatics, eBay, Alt, Goldin, Heritage
