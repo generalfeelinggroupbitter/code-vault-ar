@@ -21,10 +21,352 @@
  "searched": [
   "eBay"
  ],
- "asOf": "2026-12-05",
+ "asOf": "2026-12-13",
  "why": "set",
  "note": "1996 Bandai Carddass prism card, Green Prism variant; the other colour and later-year prism printings are separate cards.",
  "sales": [
+  {
+   "d": "2026-12-10",
+   "g": "CGC 8.5",
+   "usd": 235,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-11-22",
+   "g": "CGC 5.5",
+   "usd": 140,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-18",
+   "g": "CGC 5",
+   "usd": 108,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-18",
+   "g": "CGC 6",
+   "usd": 100,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-16",
+   "g": "CGC 8.5",
+   "usd": 401,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-16",
+   "g": "CGC 6",
+   "usd": 152,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-16",
+   "g": "CGC 6.5",
+   "usd": 163,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-15",
+   "g": "CGC 6.5",
+   "usd": 72,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-12",
+   "g": "PSA 9",
+   "usd": 1260,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-11-09",
+   "g": "CGC 8.5",
+   "usd": 400,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-11-08",
+   "g": "CGC 6",
+   "usd": 69,
+   "v": "Alt-reported Goldin (auction)"
+  },
+  {
+   "d": "2026-11-04",
+   "g": "CGC 7.5",
+   "usd": 339,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-11-01",
+   "g": "CGC 9",
+   "usd": 384,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-29",
+   "g": "CGC 9",
+   "usd": 900,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-25",
+   "g": "BGS 9",
+   "usd": 1025,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-21",
+   "g": "CGC 9",
+   "usd": 309,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-19",
+   "g": "CGC 9",
+   "usd": 1000,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-17",
+   "g": "CGC 7.5",
+   "usd": 150,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-11",
+   "g": "CGC 10",
+   "usd": 1999,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-10",
+   "g": "CGC 8",
+   "usd": 328,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-08",
+   "g": "CGC 6",
+   "usd": 170,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-08",
+   "g": "BGS 8.5",
+   "usd": 875,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-05",
+   "g": "CGC 10",
+   "usd": 2000,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-02",
+   "g": "CGC 8.5",
+   "usd": 200,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-26",
+   "g": "CGC 9",
+   "usd": 305,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-16",
+   "g": "BGS 8.5",
+   "usd": 171,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-10",
+   "g": "CGC Authentic",
+   "usd": 56,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-09-02",
+   "g": "CGC 9",
+   "usd": 405,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-08-30",
+   "g": "CGC 10",
+   "usd": 1228,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-08-23",
+   "g": "CGC 9",
+   "usd": 360,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-08-20",
+   "g": "CGC 5.5",
+   "usd": 50,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-08-09",
+   "g": "CGC 6.5",
+   "usd": 52,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-08-09",
+   "g": "CGC Authentic",
+   "usd": 55,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-07-28",
+   "g": "CGC 5",
+   "usd": 70,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-07-27",
+   "g": "CGC 5.5",
+   "usd": 90,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-07-22",
+   "g": "CGC 10",
+   "usd": 1000,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-07-20",
+   "g": "CGC 10",
+   "usd": 978,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-07-16",
+   "g": "CGC 7.5",
+   "usd": 200,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-06-28",
+   "g": "BGS 8.5",
+   "usd": 115,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-06-23",
+   "g": "CGC 9",
+   "usd": 399,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-06-21",
+   "g": "BGS 8",
+   "usd": 173,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-05-21",
+   "g": "CGC 10",
+   "usd": 600,
+   "v": "Alt-reported Alt (best offer)"
+  },
+  {
+   "d": "2026-05-19",
+   "g": "CGC 5.5",
+   "usd": 44,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-05-11",
+   "g": "CGC 9",
+   "usd": 188,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-05-10",
+   "g": "CGC 10",
+   "usd": 580,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-04-05",
+   "g": "CGC 9",
+   "usd": 204,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-03-22",
+   "g": "CGC 8",
+   "usd": 203,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-03-05",
+   "g": "CGC 9.5",
+   "usd": 350,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-03-01",
+   "g": "CGC Pristine 10",
+   "usd": 4000,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-02-27",
+   "g": "CGC 8.5",
+   "usd": 125,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-02-20",
+   "g": "CGC 5.5",
+   "usd": 45,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-02-19",
+   "g": "CGC 7.5",
+   "usd": 85,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-02-19",
+   "g": "CGC 10",
+   "usd": 670,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-02-17",
+   "g": "CGC 6.5",
+   "usd": 50,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-02-05",
+   "g": "CGC 9",
+   "usd": 85,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-01-18",
+   "g": "CGC 8",
+   "usd": 74,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2025-12-26",
+   "g": "BGS 8.5",
+   "usd": 90,
+   "v": "Alt-reported eBay (best offer)"
+  },
   {
    "d": "2024-08-07",
    "g": "PSA 9",
@@ -48,6 +390,111 @@
   [
    "Collector note",
    "Venusaur, Charizard and Blastoise are the Part 1 headliners, and each returns as a prism again in the later Part 3 and 4 sets, so check the year and card number."
+  ]
+ ],
+ "sources": [
+  "https://alt.xyz/itm/32b244ee-162f-4933-aca0-b45505178f84/sold"
+ ],
+ "pop": [
+  [
+   "PSA 9",
+   322
+  ],
+  [
+   "PSA 8",
+   164
+  ],
+  [
+   "PSA 7",
+   142
+  ],
+  [
+   "PSA 5",
+   41
+  ],
+  [
+   "BGS 9",
+   12
+  ],
+  [
+   "BGS 8.5",
+   6
+  ],
+  [
+   "BGS 8",
+   2
+  ],
+  [
+   "BGS 7",
+   2
+  ],
+  [
+   "CGC 10",
+   25
+  ],
+  [
+   "CGC 9.5",
+   7
+  ],
+  [
+   "CGC 9",
+   56
+  ],
+  [
+   "CGC 8.5",
+   52
+  ],
+  [
+   "CGC 8",
+   51
+  ],
+  [
+   "CGC 7.5",
+   45
+  ],
+  [
+   "CGC 7",
+   26
+  ],
+  [
+   "CGC 6.5",
+   33
+  ],
+  [
+   "CGC 6",
+   28
+  ],
+  [
+   "CGC 5.5",
+   31
+  ],
+  [
+   "CGC 5",
+   14
+  ],
+  [
+   "CGC 4.5",
+   7
+  ],
+  [
+   "CGC 4",
+   6
+  ],
+  [
+   "CGC 3.5",
+   2
+  ],
+  [
+   "CGC 3",
+   1
+  ],
+  [
+   "CGC Pristine 10",
+   3
+  ],
+  [
+   "CGC Authentic",
+   2
   ]
  ]
 }

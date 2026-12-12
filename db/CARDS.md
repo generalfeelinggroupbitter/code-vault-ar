@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 294361 verified sales. Updated 2026-12-13. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 294497 verified sales. Updated 2026-12-13. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -1142,9 +1142,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2024-09-16 at $100
 
 ## 1996 Pokémon Japanese Bandai Carddass Vending Green Prism Venusaur #3
-`venusaur-bandai-carddass-vending-1996-green-prism-3` · checked 2026-12-05 · -
+`venusaur-bandai-carddass-vending-1996-green-prism-3` · checked 2026-12-13 · https://alt.xyz/itm/32b244ee-162f-4933-aca0-b45505178f84/sold
 
-- **PSA 9**: 1 sale, newest 2024-08-07 at $155
+- **PSA 9**: 2 sales, newest 2026-11-12 at $1,260
+- **CGC 10**: 8 sales, newest 2026-10-11 at $1,999
+- **CGC 9.5**: 1 sale, newest 2026-03-05 at $350
+- **CGC 9**: 11 sales, newest 2026-11-01 at $384
+- **CGC 8.5**: 5 sales, newest 2026-12-10 at $235
+- **CGC 8**: 3 sales, newest 2026-10-10 at $328
+- **BGS 9**: 1 sale, newest 2026-10-25 at $1,025
+- **BGS 8.5**: 4 sales, newest 2026-10-08 at $875
+- **BGS 8**: 1 sale, newest 2026-06-21 at $173
+- **CGC 5**: 2 sales, newest 2026-11-18 at $108
+- **CGC 5.5**: 5 sales, newest 2026-11-22 at $140
+- **CGC 6**: 4 sales, newest 2026-11-18 at $100
+- **CGC 6.5**: 4 sales, newest 2026-11-16 at $163
+- **CGC 7.5**: 4 sales, newest 2026-11-04 at $339
+- **CGC Authentic**: 2 sales, newest 2026-09-10 at $56
+- **CGC Pristine 10**: 1 sale, newest 2026-03-01 at $4,000
 
 ## 1996 Pokémon Japanese Bandai Carddass Vending Green Prism Zapdos #145
 `zapdos-bandai-carddass-vending-1996-green-prism-145` · checked 2026-12-05 · -
@@ -46323,13 +46338,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1**: 1 sale, newest 2026-11-07 at $115
 
 ## 2006 Pokémon POP Series 3 Vaporeon #6 Holo
-`vaporeon-pop-series-3-holo-6` · checked 2026-12-05 · -
+`vaporeon-pop-series-3-holo-6` · checked 2026-12-13 · https://alt.xyz/itm/42ad6c82-3da6-43e7-b449-6e46c054667e/sold
 
-- **PSA 10**: 1 sale, newest 2025-05-19 at $2,190
-- **PSA 9**: 6 sales, newest 2026-06-06 at $900
-- **PSA 8**: 8 sales, newest 2026-11-09 at $228
-- **PSA 7**: 1 sale, newest 2026-09-28 at $195
-- **PSA 6**: 1 sale, newest 2026-12-03 at $73
+- **PSA 10**: 2 sales, newest 2026-04-26 at $12,222
+- **PSA 9**: 19 sales, newest 2026-12-09 at $669
+- **PSA 8**: 16 sales, newest 2026-12-03 at $187
+- **PSA 7**: 16 sales, newest 2026-12-09 at $170
+- **PSA 6**: 16 sales, newest 2026-12-03 at $73
+- **PSA 5**: 10 sales, newest 2026-10-08 at $60
+- **PSA 4**: 3 sales, newest 2026-08-13 at $15
+- **PSA 3**: 3 sales, newest 2026-06-14 at $45
+- **PSA 2**: 2 sales, newest 2026-09-20 at $30
+- **PSA 1**: 2 sales, newest 2026-12-03 at $80
+- **CGC 9**: 1 sale, newest 2026-10-13 at $350
+- **BGS 9**: 2 sales, newest 2026-10-11 at $1,200
+- **BGS 7**: 1 sale, newest 2026-09-01 at $41
+- **PSA Authentic**: 2 sales, newest 2026-09-25 at $108
+- **SGC 6**: 1 sale, newest 2026-04-21 at $14
 
 ## 2006 Pokémon POP Series 4 Combusken #6 Holo
 `combusken-pop-series-4-holo-6` · checked 2026-12-12 · https://alt.xyz/itm/883e3199-2409-4c24-ae46-051ab76248c9/sold
