@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 274832 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 274869 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20131,9 +20131,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-02-25 at $220
 
 ## 2001 Pokémon Japanese Base Expansion Pack (PSA: Expedition) Mewtwo #086 1st Edition
-`mewtwo-japanese-base-expansion-pack-1st-edition-86` · checked 2026-12-04 · eBay (3-year), Heritage
+`mewtwo-japanese-base-expansion-pack-1st-edition-86` · checked 2026-12-12 · eBay (3-year), Heritage, https://alt.xyz/itm/c2d15320-eecf-4f42-80e7-4860e11ba5cb/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-19 at $3,750
+- **PSA 10**: 12 sales, newest 2026-12-10 at $1,170
+- **PSA 9**: 14 sales, newest 2026-10-21 at $400
+- **PSA 8**: 5 sales, newest 2026-12-08 at $195
+- **PSA 7**: 2 sales, newest 2026-10-22 at $186
+- **PSA 6**: 3 sales, newest 2026-12-07 at $178
+- **PSA 5**: 3 sales, newest 2026-11-06 at $250
+- **CGC 9**: 3 sales, newest 2026-06-18 at $211
+- **CGC 8**: 3 sales, newest 2026-11-01 at $96
+- **BGS 8**: 1 sale, newest 2026-01-18 at $44
+- **CGC Pristine 10**: 1 sale, newest 2025-12-14 at $336
 
 ## 2001 Pokémon Japanese Base Expansion Pack (PSA: Expedition) Mewtwo #118 Holo 1st Edition
 `mewtwo-japanese-base-expansion-pack-1st-edition-holo-118` · checked 2026-12-11 · Fanatics Collect, eBay (3-year), Heritage, https://alt.xyz/itm/2263093d-060c-4dc7-8932-b0498bb5f5b1/sold
@@ -51684,11 +51693,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-09-20 at $183
 
 ## 2019 Pokémon Japanese Tag All Stars Mewtwo & Mew GX #222/173 Special Art
-`mewtwo-mew-gx-tag-all-stars-222-jp` · checked 2026-12-03 · eBay (3-year)
+`mewtwo-mew-gx-tag-all-stars-222-jp` · checked 2026-12-12 · eBay (3-year), https://alt.xyz/itm/7104702f-76f1-45aa-afc1-1a5795adc22b/sold
 
-- **PSA 10**: 39 sales, newest 2026-11-29 at $1,625
-- **PSA 9**: 6 sales, newest 2026-11-30 at $475
-- **PSA 8**: 1 sale, newest 2026-11-03 at $240
+- **PSA 10**: 11 sales, newest 2026-12-07 at $1,625
+- **PSA 9**: 16 sales, newest 2026-12-04 at $246
+- **PSA 8**: 2 sales, newest 2026-11-03 at $240
+- **CGC 10**: 3 sales, newest 2026-04-06 at $350
+- **CGC 8**: 1 sale, newest 2026-11-22 at $153
+- **BGS 10**: 1 sale, newest 2026-07-08 at $1,764
+- **BGS 9.5**: 2 sales, newest 2026-12-05 at $671
+- **BGS Black Label 10**: 2 sales, newest 2026-12-06 at $5,002
+- **CGC Pristine 10**: 3 sales, newest 2026-09-28 at $1,100
 
 ## 2020 Pokémon Japanese Shiny Star V Charizard V #307/190 SSR
 `charizard-v-japanese-shiny-star-v-ssr-307` · checked 2026-12-11 · https://alt.xyz/itm/30106b50-07cd-4c0c-8cf8-8aef11a8e88e/sold
