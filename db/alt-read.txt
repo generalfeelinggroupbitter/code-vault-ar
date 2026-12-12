@@ -6407,3 +6407,5 @@ gallade-pop-series-7-holo-2 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of th
 galvantula-ex-stellar-crown-special-illustration-rare-168 | ONEREAD-DONE | 2026-12-12 | replaced 0 sales of the last 12 months with 68 from Alt; pop 21 grades
 garchomp-c-lv-x-platinum-supreme-victors-145-holo | ONEREAD-DONE | 2026-12-12 | replaced 144 sales of the last 12 months with 120 from Alt; pop 37 grades
 garchomp-mysterious-treasures-reverse-holo-9 | ONEREAD-DONE | 2026-12-12 | replaced 2 sales of the last 12 months with 6 from Alt; pop 18 grades
+gardevoir-chr-japanese-incandescent-arcana-072 | ONEREAD-DONE | 2026-12-12 | replaced 2 sales of the last 12 months with 110 from Alt; pop 28 grades
+gardevoir-ex-sar-japanese-shiny-treasure-348 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 91 from Alt; pop 30 grades

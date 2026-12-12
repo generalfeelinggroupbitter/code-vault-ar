@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 277751 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 277949 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -53563,9 +53563,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2026-01-04 at $204
 
 ## 2022 Pokémon Japanese Incandescent Arcana Gardevoir #072/068 Character Rare
-`gardevoir-chr-japanese-incandescent-arcana-072` · checked 2026-12-07 · -
+`gardevoir-chr-japanese-incandescent-arcana-072` · checked 2026-12-12 · https://alt.xyz/itm/f1c1ff7b-d32e-404e-9606-d48f350b9c22/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-26 at $51
+- **PSA 10**: 15 sales, newest 2026-12-06 at $47
+- **PSA 9**: 13 sales, newest 2026-11-06 at $11
+- **PSA 8**: 4 sales, newest 2026-09-14 at $19
+- **PSA 7**: 1 sale, newest 2026-10-11 at $24
+- **CGC 10**: 15 sales, newest 2026-12-05 at $28
+- **CGC 9.5**: 6 sales, newest 2026-07-04 at $17
+- **CGC 9**: 13 sales, newest 2026-12-06 at $8
+- **CGC 8.5**: 3 sales, newest 2026-07-01 at $17
+- **CGC 8**: 2 sales, newest 2026-04-20 at $27
+- **BGS 10**: 3 sales, newest 2026-06-19 at $100
+- **BGS Black Label 10**: 2 sales, newest 2026-04-23 at $440
+- **CGC 7.5**: 1 sale, newest 2026-01-24 at $9
+- **CGC Authentic**: 16 sales, newest 2026-06-19 at $10
+- **CGC Pristine 10**: 16 sales, newest 2026-12-07 at $25
 
 ## 2022 Pokémon Japanese Incandescent Arcana Ho-Oh V #055/068 Holo
 `ho-oh-v-japanese-incandescent-arcana-055` · checked 2026-12-07 · -
@@ -55325,9 +55338,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 15 sales, newest 2026-10-28 at $35
 
 ## 2023 Pokémon Japanese Shiny Treasure ex Gardevoir ex #348/190 SAR
-`gardevoir-ex-sar-japanese-shiny-treasure-348` · checked 2026-12-07 · -
+`gardevoir-ex-sar-japanese-shiny-treasure-348` · checked 2026-12-12 · https://alt.xyz/itm/c4b2e429-3e55-4ff5-adc8-abf22d3dd626/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-04 at $136
+- **PSA 10**: 16 sales, newest 2026-12-04 at $136
+- **PSA 9**: 15 sales, newest 2026-12-03 at $145
+- **PSA 8**: 4 sales, newest 2026-11-08 at $67
+- **PSA 7**: 1 sale, newest 2026-08-23 at $105
+- **CGC 10**: 16 sales, newest 2026-12-04 at $120
+- **CGC 9.5**: 3 sales, newest 2026-09-13 at $108
+- **CGC 9**: 3 sales, newest 2026-09-20 at $133
+- **CGC 8.5**: 1 sale, newest 2026-05-13 at $81
+- **BGS 10**: 5 sales, newest 2026-08-06 at $199
+- **BGS 9.5**: 6 sales, newest 2026-11-09 at $61
+- **BGS 9**: 1 sale, newest 2026-11-05 at $200
+- **BGS Black Label 10**: 3 sales, newest 2026-08-23 at $1,954
+- **CGC Authentic**: 1 sale, newest 2026-10-04 at $89
+- **CGC Pristine 10**: 16 sales, newest 2026-12-10 at $200
 
 ## 2023 Pokémon Japanese Shiny Treasure ex Iono #350/190 SAR
 `iono-sar-japanese-shiny-treasure-350` · checked 2026-12-07 · -
