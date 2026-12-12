@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 272503 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 272553 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -26943,10 +26943,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-12-03 at $1,740
 
 ## 2002 Pokémon Japanese Split Earth Starmie #045 Holo (Unlimited)
-`starmie-japanese-split-earth-holo-45` · checked 2026-12-04 · eBay (3-year), Heritage
+`starmie-japanese-split-earth-holo-45` · checked 2026-12-12 · eBay (3-year), Heritage, https://alt.xyz/itm/f2a8278c-8917-42a0-8b7d-470230b2c1c0/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-20 at $2,500
+- **PSA 10**: 9 sales, newest 2026-11-17 at $1,425
+- **PSA 9**: 9 sales, newest 2026-10-26 at $450
+- **PSA 8**: 3 sales, newest 2026-07-27 at $154
+- **PSA 7**: 1 sale, newest 2026-05-08 at $122
+- **PSA 6**: 1 sale, newest 2026-06-09 at $380
+- **PSA 5**: 1 sale, newest 2026-12-03 at $126
+- **PSA 1**: 1 sale, newest 2026-04-25 at $60
 - **CGC 10**: 1 sale, newest 2023-09-24 at $159
+- **CGC 8**: 1 sale, newest 2026-10-12 at $140
+- **CGC Pristine 10**: 1 sale, newest 2026-09-14 at $1,700
 
 ## 2002 Pokémon Japanese Split Earth Umbreon #071 (Unlimited)
 `umbreon-japanese-split-earth-71` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
@@ -27411,9 +27419,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-10-17 at $900
 
 ## 2002 Pokémon Japanese Wind from the Sea Steelix #073 Holo (Unlimited)
-`steelix-japanese-wind-from-the-sea-holo-73` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
+`steelix-japanese-wind-from-the-sea-holo-73` · checked 2026-12-12 · Fanatics Collect, eBay (3-year), https://alt.xyz/itm/bfe4769a-43db-4cf2-a70b-266a9ff63c8b/sold
 
-- **PSA 10**: 11 sales, newest 2026-11-17 at $1,500
+- **PSA 10**: 14 sales, newest 2026-11-17 at $1,500
+- **PSA 9**: 9 sales, newest 2026-11-06 at $444
+- **PSA 8**: 5 sales, newest 2026-09-01 at $270
+- **PSA 6**: 2 sales, newest 2026-09-27 at $128
+- **CGC 10**: 3 sales, newest 2026-08-23 at $314
+- **CGC 9**: 2 sales, newest 2026-09-01 at $260
+- **CGC 7**: 1 sale, newest 2026-07-01 at $136
+- **CGC 7.5**: 1 sale, newest 2026-04-18 at $325
 
 ## 2002 Pokémon Japanese Wind from the Sea Steelix #073 Holo 1st Edition
 `steelix-japanese-wind-from-the-sea-1st-edition-holo-73` · checked 2026-12-11 · eBay (3-year), Heritage, https://alt.xyz/itm/c71c3b1d-dc83-4a9e-9e4e-aef92a83392b/sold

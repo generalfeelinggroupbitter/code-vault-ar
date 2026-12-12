@@ -6251,3 +6251,5 @@ snorlax-ex-firered-leafgreen-holo-15 | ONEREAD-DONE | 2026-12-12 | replaced 1 sa
 snorlax-ex-firered-leafgreen-reverse-holo-15 | ONEREAD-DONE | 2026-12-12 | replaced 3 sales of the last 12 months with 92 from Alt; pop 33 grades
 spearow-ex-firered-leafgreen-reverse-holo-81 | ONEREAD-DONE | 2026-12-12 | replaced 2 sales of the last 12 months with 38 from Alt; pop 20 grades
 squirtle-ex-firered-leafgreen-reverse-holo-83 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 93 from Alt; pop 32 grades
+starmie-japanese-split-earth-holo-45 | ONEREAD-DONE | 2026-12-12 | replaced 2 sales of the last 12 months with 26 from Alt; pop 15 grades
+steelix-japanese-wind-from-the-sea-holo-73 | ONEREAD-DONE | 2026-12-12 | replaced 11 sales of the last 12 months with 37 from Alt; pop 22 grades
