@@ -83,20 +83,16 @@
  "note": "PSA 8 $2,200 on 2026-11-09 is more than 2x the next PSA 8 sale ($870), lot page not checked.",
  "story": [
   [
-   "Artist",
-   "Kouki Saitou drew this Pikachu, a common at 13/17."
-  ],
-  [
-   "Holo",
-   "One of the rare commons given a holo version: Cosmos Holo in EX Dragon Frontiers blisters, April 2007."
-  ],
-  [
-   "Set",
-   "The POP 4 booster wrapper shows Deoxys, not Pikachu."
-  ],
-  [
    "Origin",
-   "It began in Japan as promo 084/PCG-P from a July 2005 McDonald's campaign. It looks like Jungle Pikachu but isn't a reprint: this attack costs Lightning plus Colorless instead of two Lightning."
+   "This Pikachu began life as Japanese promo 084/PCG-P, a July 2005 McDonald's giveaway. In English it became card 13 of 17 in POP Series 4, drawn by Kouki Saitou."
+  ],
+  [
+   "Variant",
+   "The holo version was never in POP packs. A Cosmos Holofoil copy came inside an EX Dragon Frontiers themed Two Pack Blister released in April 2007."
+  ],
+  [
+   "Collector note",
+   "It looks a lot like the Jungle Pikachu, but it is not a reprint. Check the attack cost: this one asks for Lightning plus Colorless, while Jungle demands two Lightning."
   ]
  ]
 }
