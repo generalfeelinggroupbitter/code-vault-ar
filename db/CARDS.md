@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 296550 verified sales. Updated 2026-12-13. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 296615 verified sales. Updated 2026-12-13. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -37664,10 +37664,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2026-03-28 at $750
 
 ## 2005 Pokémon EX Delta Species Koffing #72 Reverse Holo
-`koffing-ex-delta-species-reverse-holo-72` · checked 2026-12-06 · eBay
+`koffing-ex-delta-species-reverse-holo-72` · checked 2026-12-13 · eBay, https://alt.xyz/itm/9fb329a5-56b5-4bcd-8d9e-53ccf4d7e400/sold
 
-- **PSA 10**: 1 sale, newest 2024-05-07 at $120
-- **CGC 9**: 1 sale, newest 2026-11-30 at $96
+- **PSA 10**: 10 sales, newest 2026-10-25 at $5,400
+- **PSA 9**: 8 sales, newest 2026-11-29 at $168
+- **PSA 8**: 3 sales, newest 2026-06-27 at $100
+- **PSA 7**: 2 sales, newest 2026-04-15 at $15
+- **CGC 10**: 6 sales, newest 2026-10-16 at $399
+- **CGC 9.5**: 2 sales, newest 2026-12-06 at $120
+- **CGC 9**: 3 sales, newest 2026-11-29 at $96
+- **CGC 8.5**: 1 sale, newest 2026-12-06 at $78
+- **CGC Authentic**: 2 sales, newest 2026-11-30 at $15
+- **CGC Pristine 10**: 1 sale, newest 2026-07-08 at $500
 
 ## 2005 Pokémon EX Delta Species Kyogre Gold Star #112 Holo
 `kyogre-ex-delta-species-gold-star-112` · checked 2026-12-12 · Heritage, eBay, https://alt.xyz/itm/777ed613-6238-426b-92ad-6d083e0b6e7d/sold
@@ -40309,9 +40317,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2026-01-04 at $427
 
 ## 2005 Pokémon EX Unseen Forces Magcargo #41 Reverse Holo
-`magcargo-ex-unseen-forces-reverse-holo-41` · checked 2026-12-06 · Fanatics
+`magcargo-ex-unseen-forces-reverse-holo-41` · checked 2026-12-13 · Fanatics, https://alt.xyz/itm/b5feb9ba-c7f8-473c-a3fc-3829f131c219/sold
 
-- **CGC 10**: 1 sale, newest 2026-11-16 at $252
+- **PSA 10**: 8 sales, newest 2026-11-12 at $2,300
+- **PSA 9**: 11 sales, newest 2026-11-08 at $218
+- **PSA 8**: 2 sales, newest 2026-11-08 at $126
+- **PSA 7**: 2 sales, newest 2026-10-18 at $100
+- **CGC 9**: 4 sales, newest 2026-11-29 at $82
+- **CGC 8.5**: 2 sales, newest 2026-05-03 at $34
+- **BGS 9**: 1 sale, newest 2026-07-03 at $37
 
 ## 2005 Pokémon EX Unseen Forces Meganium #9 Holo
 `meganium-ex-unseen-forces-holo-9` · checked 2026-12-12 · Fanatics, Goldin, Heritage, eBay, https://alt.xyz/itm/bb987a8d-8501-4c25-a454-6013232e0ef2/sold
