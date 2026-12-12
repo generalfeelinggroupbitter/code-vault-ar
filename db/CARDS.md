@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 282945 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 283082 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -49907,9 +49907,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2026-08-30 at $50
 
 ## 2008 Pokémon POP Series 8 Lucario #2 Holo
-`lucario-pop-series-8-holo-2` · checked 2026-12-05 · -
+`lucario-pop-series-8-holo-2` · checked 2026-12-12 · https://alt.xyz/itm/76eba556-240a-48a9-8039-fb9dbd8faa51/sold
 
-- **PSA 9**: 3 sales, newest 2025-09-11 at $85
+- **PSA 9**: 4 sales, newest 2026-07-20 at $500
+- **PSA 8**: 6 sales, newest 2026-11-19 at $325
+- **PSA 7**: 2 sales, newest 2026-10-01 at $85
+- **PSA 6**: 1 sale, newest 2026-06-14 at $25
+- **PSA 5**: 1 sale, newest 2026-02-13 at $12
+- **PSA 4**: 1 sale, newest 2026-04-24 at $17
+- **PSA 2**: 1 sale, newest 2026-07-26 at $20
+- **CGC 9**: 2 sales, newest 2026-05-06 at $71
+- **CGC 8.5**: 3 sales, newest 2026-10-12 at $168
+- **CGC 8**: 2 sales, newest 2026-11-10 at $100
+- **CGC 7**: 3 sales, newest 2026-10-15 at $36
+- **CGC 6**: 1 sale, newest 2026-09-20 at $23
+- **CGC 6.5**: 1 sale, newest 2026-07-29 at $25
+- **CGC 7.5**: 2 sales, newest 2026-08-10 at $40
 
 ## 2008 Pokémon POP Series 8 Riolu #16 Reverse Holo (Cracked Ice)
 `riolu-pop-series-8-reverse-holo-16` · checked 2026-12-05 · -
@@ -50744,13 +50757,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 8.5**: 1 sale, newest 2026-10-24 at $125
 
 ## 2010 Pokémon HeartGold & SoulSilver #113 Lugia LEGEND (top half) Holo
-`lugia-legend-heartgold-soulsilver-113-holo` · checked 2026-12-07 · -
+`lugia-legend-heartgold-soulsilver-113-holo` · checked 2026-12-12 · https://alt.xyz/itm/9c3aea0f-58d0-4861-a58f-4bac2d31713a/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-08 at $7,200
-- **PSA 9**: 4 sales, newest 2026-12-06 at $1,400
-- **PSA 8**: 2 sales, newest 2026-11-15 at $580
-- **CGC 8.5**: 1 sale, newest 2026-12-05 at $704
-- **CGC 8**: 1 sale, newest 2026-11-16 at $265
+- **PSA 10**: 11 sales, newest 2026-11-08 at $7,200
+- **PSA 9**: 13 sales, newest 2026-12-06 at $1,400
+- **PSA 8**: 15 sales, newest 2026-11-15 at $580
+- **PSA 7**: 15 sales, newest 2026-12-10 at $396
+- **PSA 6**: 15 sales, newest 2026-11-22 at $325
+- **PSA 5**: 11 sales, newest 2026-11-01 at $195
+- **PSA 4**: 4 sales, newest 2026-12-06 at $96
+- **PSA 3**: 2 sales, newest 2026-12-10 at $100
+- **PSA 2**: 1 sale, newest 2026-04-11 at $119
+- **PSA 1**: 7 sales, newest 2026-12-11 at $180
+- **CGC 10**: 1 sale, newest 2026-02-26 at $938
+- **CGC 9**: 1 sale, newest 2026-06-09 at $510
+- **CGC 8.5**: 3 sales, newest 2026-12-05 at $704
+- **CGC 8**: 6 sales, newest 2026-12-10 at $252
+- **CGC 7**: 2 sales, newest 2026-09-13 at $156
+- **BGS 8.5**: 1 sale, newest 2026-10-18 at $480
+- **CGC 4**: 1 sale, newest 2026-11-01 at $96
+- **CGC 6**: 2 sales, newest 2026-11-29 at $200
+- **CGC 6.5**: 4 sales, newest 2026-11-15 at $123
+- **CGC 7.5**: 3 sales, newest 2026-12-02 at $138
+- **CGC Authentic**: 1 sale, newest 2026-04-26 at $106
+- **PSA 7.5**: 1 sale, newest 2026-06-16 at $400
 
 ## 2010 Pokémon HeartGold & SoulSilver #114 Lugia LEGEND (bottom half) Holo
 `lugia-legend-heartgold-soulsilver-114-bottom-half-holo` · checked 2026-12-07 · -

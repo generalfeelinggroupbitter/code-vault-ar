@@ -6501,3 +6501,5 @@ lisia-s-appeal-surging-sparks-special-illustration-rare-246 | ONEREAD-DONE | 202
 lisias-appeal-sar-japanese-paradise-dragona-91 | ONEREAD-DONE | 2026-12-12 | replaced 0 sales of the last 12 months with 59 from Alt; pop 23 grades
 lucario-japanese-diamond-pearl-space-time-creation-1st-edition-holo-506 | ONEREAD-DONE | 2026-12-12 | replaced 17 sales of the last 12 months with 7 from Alt; pop 10 grades
 lucario-japanese-diamond-pearl-space-time-creation-holo | ONEREAD-DONE | 2026-12-12 | replaced 27 sales of the last 12 months with 30 from Alt; pop 9 grades
+lucario-pop-series-8-holo-2 | ONEREAD-DONE | 2026-12-12 | replaced 0 sales of the last 12 months with 27 from Alt; pop 24 grades
+lugia-legend-heartgold-soulsilver-113-holo | ONEREAD-DONE | 2026-12-12 | replaced 10 sales of the last 12 months with 120 from Alt; pop 39 grades
