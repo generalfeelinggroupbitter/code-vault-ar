@@ -57,12 +57,16 @@
  "why": "set",
  "story": [
   [
-   "Game Boy",
-   "The Red and Blue Pokédex says Golduck is often mistaken for the Kappa, a creature from Japanese folklore."
+   "Variant",
+   "The English release split this Golduck into 50a and 50b, identical in art and text. Only the dot code differs: one carries Construction: Action map data, the other a secret attack."
   ],
   [
-   "Set",
-   "A holo from The Town on No Map, an e-series Japanese set from 2001 with e-Reader dot codes. This is the Unlimited print."
+   "Hidden attack",
+   "That secret move, Spiral Damage, existed only when scanned from the 50b strip, with an e-Reader roll deciding damage between 0 and 80. Golduck was one of four Aquapolis cards given twin a/b versions."
+  ],
+  [
+   "Artwork",
+   "Sumiyoshi Kizuki illustrated the card. In Japan both dot-code versions share the single number 021/092 rather than taking separate slots, so collectors must check the strip to tell them apart."
   ]
  ],
  "pop": [

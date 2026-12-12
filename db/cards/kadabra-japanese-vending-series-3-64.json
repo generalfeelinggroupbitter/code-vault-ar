@@ -302,12 +302,16 @@
  "why": "set",
  "story": [
   [
-   "Game Boy",
-   "In the first games, Psychic types were the stars. Ghost moves were bugged to not affect them, and the Psychic type got few real weaknesses, which helped Kadabra and Alakazam dominate Kanto. Abra was a Celadon Game Corner prize."
+   "Variant",
+   "There are two Series 3 Kadabras to track down: an uncommon on sheet 16 and a common shared by sheets 13 and 14. Same Pokémon, different cards."
   ],
   [
-   "Set",
-   "A Japanese Vending Series 3 card from 1998. It was sold in vending machines and uses the same Pokedex number, 064, as the other Japanese Kadabra cards."
+   "Event",
+   "Kadabra was also eligible for the mail-in evolution offer tied to the Green series, which swapped the vending card for a shiny holo of its evolved form."
+  ],
+  [
+   "Attack",
+   "The sheet 16 version opens with Psycho Panic, whose 30 damage doubles against a certain type, and can flip to shrug off all damage during the opponent's next turn."
   ]
  ],
  "pop": [

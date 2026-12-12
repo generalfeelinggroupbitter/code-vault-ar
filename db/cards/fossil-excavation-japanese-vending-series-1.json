@@ -260,12 +260,16 @@
  "why": "set",
  "story": [
   [
-   "Game Boy",
-   "In Red and Blue's Mt. Moon, you can only take one of the Helix or Dome fossils. The other stays behind forever."
+   "Card",
+   "This Trainer lets you grab a Mysterious Fossil from your deck or your discard pile and put it in hand. Its Japanese title translates roughly as 'Excavation of Fossils'."
   ],
   [
-   "Set",
-   "A Japanese Vending Series 1 (Blue) card from 1998, sold through vending machines rather than in packs."
+   "Sheet",
+   "It came on Sheet 8 of the blue Series 1 vending sheets, themed around Mt. Moon, sharing the peel-apart sheet with a Geodude and a Paras."
+  ],
+  [
+   "Artwork",
+   "Sumiyoshi Kizuki drew the art. The card never got an official English print, so Western players mostly met it inside the second Game Boy TCG game, in its Psychic Battle set."
   ]
  ],
  "pop": [

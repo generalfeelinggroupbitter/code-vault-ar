@@ -626,12 +626,16 @@
  "why": "set",
  "story": [
   [
-   "Game Boy",
-   "Red and Blue's Pokédex says Charizard's fire can melt boulders and may start forest fires without meaning to. It is hard to be subtle when you are made of flame."
+   "Artwork",
+   "Hiromichi Sugiyama painted this fiery holo. Japan's 128-card list puts the foil Charizard at 103 and its plain twin all the way back at 071."
   ],
   [
-   "Japan",
-   "This is the holo number 103 in the Japanese Base Expansion Pack, with the 1st Edition mark. The e-Card layout includes a dot code you can scan with the e-Reader."
+   "e-Reader",
+   "Run it through an e-Reader and it logs card ID B-72. Only the holo stores species, height and weight data; the non-holo partner gets a shorter summary strip."
+  ],
+  [
+   "Power",
+   "Burning Energy turns every basic Energy you own into Fire for the turn, fuelling Scorching Whirlwind for 120. Flip two tails, though, and this dragon torches its entire Energy pile."
   ]
  ],
  "pop": [

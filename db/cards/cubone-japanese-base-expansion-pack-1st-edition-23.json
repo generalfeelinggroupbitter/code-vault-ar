@@ -200,12 +200,16 @@
  "why": "set",
  "story": [
   [
-   "Game Boy",
-   "In Red and Blue, Lavender Town's Pokémon Tower hides the ghost of a Marowak, Cubone's evolved form, who is protecting her little one. You need the Silph Scope just to see her."
+   "Music strip",
+   "Cubone's long dot strip holds sound data for Construction: Melody Box, an e-Reader music program. Scan it and this little bone-wielder becomes a musical instrument."
   ],
   [
-   "Set",
-   "Base Expansion Pack was Japan's first e-Card set. Every card carries an e-Reader dot code strip along the bottom, and this one wears the 1st Edition mark."
+   "e-Reader",
+   "Its card ID reads B-23-#, and the short strip carries the Pokédex entry plus a card summary, so every scan doubles as a tiny encyclopedia page."
+  ],
+  [
+   "Attacks",
+   "Beat taps for 10, while Bone Smash swings for 30 on heads and whiffs on tails. Simple, swingy, and very much a Common from the first e-Card set."
   ]
  ],
  "pop": [
