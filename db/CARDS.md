@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 280142 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 280290 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -56333,9 +56333,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 15 sales, newest 2026-12-02 at $17
 
 ## 2024 Pokémon Japanese Super Electric Breaker Hydreigon ex #133 SAR
-`hydreigon-ex-sar-japanese-super-electric-breaker-133` · checked 2026-12-07 · -
+`hydreigon-ex-sar-japanese-super-electric-breaker-133` · checked 2026-12-12 · https://alt.xyz/itm/1adb9f4b-20e2-4ff7-b7b2-8ccc8b44d22a/sold
 
-- **PSA 10**: 2 sales, newest 2025-06-02 at $97
+- **PSA 10**: 18 sales, newest 2026-12-08 at $90
+- **PSA 9**: 9 sales, newest 2026-10-20 at $15
+- **PSA 8**: 1 sale, newest 2026-04-09 at $19
+- **CGC 10**: 13 sales, newest 2026-11-19 at $27
+- **CGC 9**: 1 sale, newest 2026-11-10 at $12
+- **CGC 8.5**: 1 sale, newest 2026-11-12 at $20
+- **CGC 8**: 1 sale, newest 2026-08-21 at $42
+- **BGS 10**: 3 sales, newest 2026-09-27 at $80
+- **BGS 9.5**: 4 sales, newest 2026-11-15 at $17
+- **BGS Black Label 10**: 1 sale, newest 2026-05-03 at $1,750
+- **CGC 7.5**: 1 sale, newest 2026-04-03 at $16
+- **CGC Pristine 10**: 16 sales, newest 2026-12-05 at $48
 - **SGC 10**: 1 sale, newest 2025-05-16 at $74
 
 ## 2024 Pokémon Japanese Super Electric Breaker Magneton #112 AR
@@ -56893,9 +56904,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-05-04 at $100
 
 ## 2024 Pokémon Stellar Crown Hydrapple ex #167 Special Illustration Rare
-`hydrapple-ex-stellar-crown-special-illustration-rare-167` · checked 2026-12-07 · -
+`hydrapple-ex-stellar-crown-special-illustration-rare-167` · checked 2026-12-12 · https://alt.xyz/itm/cd3d139d-e00c-4a24-a27c-e0d8af893a81/sold
 
-- **PSA 10**: 2 sales, newest 2025-05-28 at $60
+- **PSA 10**: 17 sales, newest 2026-12-07 at $107
+- **PSA 9**: 16 sales, newest 2026-12-11 at $45
+- **PSA 8**: 8 sales, newest 2026-09-25 at $27
+- **PSA 7**: 1 sale, newest 2026-01-23 at $16
+- **PSA 6**: 1 sale, newest 2026-11-29 at $14
+- **CGC 10**: 16 sales, newest 2026-11-29 at $29
+- **CGC 9.5**: 2 sales, newest 2026-08-04 at $30
+- **CGC 9**: 7 sales, newest 2026-11-24 at $25
+- **CGC 8.5**: 1 sale, newest 2026-09-13 at $26
+- **CGC 8**: 1 sale, newest 2026-09-13 at $24
+- **BGS 9.5**: 4 sales, newest 2026-10-18 at $31
+- **BGS 9**: 2 sales, newest 2026-06-25 at $30
+- **CGC 7.5**: 1 sale, newest 2025-12-16 at $17
+- **CGC Authentic**: 3 sales, newest 2026-10-25 at $26
+- **CGC Pristine 10**: 2 sales, newest 2026-11-15 at $112
+- **SGC 10**: 1 sale, newest 2026-11-26 at $17
 
 ## 2024 Pokémon Stellar Crown Lacey #172 Special Illustration Rare
 `lacey-stellar-crown-special-illustration-rare-172` · checked 2026-12-07 · -

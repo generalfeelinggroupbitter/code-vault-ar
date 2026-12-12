@@ -6441,3 +6441,5 @@ ho-oh-legend-heartgold-soulsilver-112-bottom-half-holo | ONEREAD-DONE | 2026-12-
 ho-oh-secret-wonders-holo-10 | ONEREAD-DONE | 2026-12-12 | replaced 82 sales of the last 12 months with 108 from Alt; pop 34 grades
 ho-oh-secret-wonders-reverse-holo-10 | ONEREAD-DONE | 2026-12-12 | replaced 37 sales of the last 12 months with 45 from Alt; pop 28 grades
 ho-oh-v-japanese-incandescent-arcana-055 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 105 from Alt; pop 25 grades
+hydrapple-ex-stellar-crown-special-illustration-rare-167 | ONEREAD-DONE | 2026-12-12 | replaced 0 sales of the last 12 months with 81 from Alt; pop 24 grades
+hydreigon-ex-sar-japanese-super-electric-breaker-133 | ONEREAD-DONE | 2026-12-12 | replaced 0 sales of the last 12 months with 67 from Alt; pop 24 grades
