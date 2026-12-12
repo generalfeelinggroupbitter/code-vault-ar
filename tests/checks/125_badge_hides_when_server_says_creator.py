@@ -11,3 +11,13 @@ def run(w):
     assert pg.evaluate("localStorage.getItem('cv.plan')") == "creator", "the display didn't fetch the plan from the server: " + str(pg.evaluate("localStorage.getItem('cv.plan')"))
     b = pg.query_selector("#scanLeft")
     assert not (b and b.is_visible()), "a Creator still sees the scans-left badge: " + (b.inner_text() if b else "")
+    # coming back to the page (the phone shows it from memory, without reloading) after the plan became Creator
+    ph2 = w.bench.phone("badge2")
+    pg = ph2.go("tests/blank.html", 300)
+    pg.evaluate("localStorage.setItem('cv.plan', 'free'); localStorage.setItem('cv.scansUsed', '2')")
+    ph2.ctx.route("**/rest/v1/rpc/my_plan", lambda route, req: route.fulfill(status=500, body="{}"))
+    pg = ph2.go("case.html", 5000)
+    b = pg.query_selector("#scanLeft")
+    assert b and b.is_visible(), "a Free phone should see its scans-left badge"
+    pg.evaluate("localStorage.setItem('cv.plan', 'creator'); window.dispatchEvent(new PageTransitionEvent('pageshow', {persisted: true}))"); pg.wait_for_timeout(300)
+    assert not b.is_visible(), "coming back to the display after becoming a Creator still shows the scans-left badge"

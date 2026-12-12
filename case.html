@@ -4003,9 +4003,15 @@ if (!VISIT) (async () => {
   var d = document.createElement("div"); d.textContent = m; d.style.cssText = "position:fixed;left:16px;right:16px;bottom:calc(env(safe-area-inset-bottom) + 96px);z-index:99;background:rgba(17,17,17,.9);color:#fff;font:600 13.5px/1.4 Poppins,sans-serif;padding:12px 14px;border-radius:14px;text-align:center";
   var show = function () { document.body.append(d); setTimeout(function () { d.remove(); }, 4200); }; if (document.body) show(); else document.addEventListener("DOMContentLoaded", show); })();</script>
 <script>(function () {   // beta: free scans left, as a little badge on the Scan tab (the owner's phone has no limit)
-  try { if ((() => { try { const t = localStorage.getItem("cv.plan"), u = localStorage.getItem("cv.planUntil"); return (t === "unlimited" || t === "creator") && !(u && Date.parse(u) < Date.now()); } catch (e) { return false; } })()) return; var b = document.getElementById("scanLeft"); if (!b) return;
+  // 12 Dec 2026 (owner: Creator still saw "1"): the badge is worked out again whenever this page is shown, including when you come
+  // back to it (the phone shows the old page from memory then) and as soon as the server confirms your plan.
+  function badge() {
+  try { var b0 = document.getElementById("scanLeft"); if (b0) b0.hidden = true; if ((() => { try { const t = localStorage.getItem("cv.plan"), u = localStorage.getItem("cv.planUntil"); return (t === "unlimited" || t === "creator") && !(u && Date.parse(u) < Date.now()); } catch (e) { return false; } })()) return; var b = document.getElementById("scanLeft"); if (!b) return;
     var left = Math.max(0, 3 - (parseInt(localStorage.getItem("cv.scansUsed") || "0") || 0)); b.textContent = left; b.hidden = false; b.classList.toggle("out", !left);
     b.parentNode.setAttribute("aria-label", "Scan, " + left + " free scan" + (left === 1 ? "" : "s") + " left"); } catch (e) {}
+  }
+  badge(); window.addEventListener("pageshow", badge); window.addEventListener("cv-plan", badge);
+  document.addEventListener("visibilitychange", function () { if (!document.hidden) badge(); });
 })();</script>
 <div class="scsheet" id="scSheet" hidden><div class="box"><h3>Your shortcuts</h3><p>Pick what shows at the top. Settings is always first.</p><div id="scList"></div><button class="done" id="scDone" type="button">Done</button></div></div>
 <script>
