@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 282171 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 282361 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -36143,17 +36143,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-11-23 at $23,322
 
 ## 2004 Pokémon Japanese Clash Of The Blue Sky Gold Star Latias #065 Holo 1st Edition
-`latias-japanese-clash-of-the-blue-sky-gold-star-1st-edition-065` · checked 2026-12-07 · -
+`latias-japanese-clash-of-the-blue-sky-gold-star-1st-edition-065` · checked 2026-12-12 · https://alt.xyz/itm/50b60801-30b7-4e68-80f3-9143e713f6e7/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-30 at $45,600
-- **PSA 9**: 3 sales, newest 2026-03-22 at $5,250
-- **PSA 8**: 4 sales, newest 2026-01-25 at $3,107
-- **PSA 7**: 2 sales, newest 2026-10-18 at $4,550
-- **PSA 6**: 3 sales, newest 2026-05-24 at $2,800
-- PSA 5: *none found*
-- **PSA 4**: 2 sales, newest 2026-03-16 at $1,500
-- **PSA 3**: 1 sale, newest 2026-09-19 at $1,625
+- **PSA 10**: 6 sales, newest 2026-11-29 at $45,600
+- **PSA 9**: 5 sales, newest 2026-09-11 at $7,000
+- **PSA 8**: 8 sales, newest 2026-09-21 at $5,300
+- **PSA 7**: 4 sales, newest 2026-10-18 at $4,550
+- **PSA 6**: 5 sales, newest 2026-08-23 at $2,750
+- **PSA 5**: 1 sale, newest 2026-06-22 at $1,950
+- **PSA 4**: 4 sales, newest 2026-11-03 at $2,750
+- **PSA 3**: 4 sales, newest 2026-09-17 at $1,500
 - **PSA 1**: 1 sale, newest 2024-03-10 at $280
+- **BGS 9**: 2 sales, newest 2026-03-10 at $4,520
+- **CGC 2.5**: 1 sale, newest 2026-11-11 at $930
+- **CGC 6.5**: 2 sales, newest 2026-11-03 at $2,889
 
 ## 2004 Pokémon Japanese Clash Of The Blue Sky Gold Star Latias #065 Holo Unlimited
 `latias-japanese-clash-of-the-blue-sky-gold-star-065` · checked 2026-12-11 · https://alt.xyz/itm/3bbc18c9-0dcb-4ba4-b8d5-b61679358ba8/sold
@@ -57183,9 +57186,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2026-11-25 at $120
 
 ## 2024 Pokémon Surging Sparks Latias ex #239 Special Illustration Rare
-`latias-ex-surging-sparks-special-illustration-rare-239` · checked 2026-12-07 · -
+`latias-ex-surging-sparks-special-illustration-rare-239` · checked 2026-12-12 · https://alt.xyz/itm/f12bad11-1614-4425-aee1-dcba3d096d2f/sold
 
-- **PSA 10**: 3 sales, newest 2025-02-08 at $600
+- **PSA 10**: 18 sales, newest 2026-12-10 at $350
+- **PSA 9**: 15 sales, newest 2026-12-10 at $135
+- **PSA 8**: 14 sales, newest 2026-11-19 at $133
+- **PSA 7**: 2 sales, newest 2026-05-02 at $145
+- **PSA 6**: 1 sale, newest 2026-05-19 at $120
+- **PSA 5**: 1 sale, newest 2026-09-05 at $100
+- **PSA 4**: 1 sale, newest 2026-05-22 at $143
+- **CGC 10**: 16 sales, newest 2026-12-05 at $240
+- **CGC 9.5**: 15 sales, newest 2026-11-28 at $150
+- **CGC 9**: 16 sales, newest 2026-11-15 at $134
+- **CGC 8.5**: 6 sales, newest 2026-11-01 at $103
+- **CGC 8**: 2 sales, newest 2026-11-04 at $123
+- **CGC 7**: 1 sale, newest 2026-04-12 at $138
+- **BGS 10**: 8 sales, newest 2026-10-28 at $710
+- **BGS 9.5**: 16 sales, newest 2026-10-27 at $180
+- **BGS 9**: 8 sales, newest 2026-12-08 at $135
+- **BGS 8.5**: 1 sale, newest 2026-05-06 at $159
+- **CGC 7.5**: 1 sale, newest 2026-05-24 at $156
+- **CGC Authentic**: 4 sales, newest 2026-11-08 at $126
+- **CGC Pristine 10**: 16 sales, newest 2026-12-08 at $400
+- **PSA 8.5**: 4 sales, newest 2026-10-03 at $143
+- **SGC 7.5**: 1 sale, newest 2026-07-17 at $135
 
 ## 2024 Pokémon Surging Sparks Lisia's Appeal #246 Special Illustration Rare
 `lisia-s-appeal-surging-sparks-special-illustration-rare-246` · checked 2026-12-07 · -
