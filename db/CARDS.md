@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 280708 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 280713 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -45365,7 +45365,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2024-07-31 at $300
 
 ## 2006 Pokémon Japanese Diamond & Pearl Space-Time Creation 1st Edition Infernape #453 Holo
-`infernape-japanese-diamond-pearl-space-time-creation-1st-edition-holo-453` · checked 2026-12-08 · -
+`infernape-japanese-diamond-pearl-space-time-creation-1st-edition-holo-453` · checked 2026-12-12 · https://alt.xyz/itm/9783d74b-9247-4149-819b-cac98647a797/sold
 
 - **PSA 10**: 2 sales, newest 2026-10-03 at $540
 - **PSA 9**: 4 sales, newest 2026-09-25 at $90
@@ -45960,21 +45960,31 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 2**: 1 sale, newest 2025-12-27 at $16
 
 ## 2007 Pokémon Diamond & Pearl Infernape Lv.X #121 Holo
-`infernape-lv-x-diamond-pearl-holo-121` · checked 2026-12-07 · -
+`infernape-lv-x-diamond-pearl-holo-121` · checked 2026-12-12 · https://alt.xyz/itm/7438441a-dc4e-47f2-a7c6-c5f4b05d1be0/sold
 
-- **PSA 10**: 27 sales, newest 2026-11-29 at $8,235
-- **PSA 9**: 28 sales, newest 2026-11-29 at $672
-- **PSA 8**: 50 sales, newest 2026-11-29 at $552
-- **PSA 7**: 2 sales, newest 2026-07-19 at $125
-- **PSA 6**: 1 sale, newest 2026-04-19 at $90
-- **PSA 5**: 1 sale, newest 2026-03-11 at $40
-- **PSA 1**: 2 sales, newest 2026-11-11 at $73
+- **PSA 10**: 16 sales, newest 2026-11-29 at $8,235
+- **PSA 9**: 16 sales, newest 2026-11-29 at $672
+- **PSA 8**: 13 sales, newest 2026-12-08 at $360
+- **PSA 7**: 15 sales, newest 2026-11-15 at $810
+- **PSA 6**: 15 sales, newest 2026-12-11 at $226
+- **PSA 5**: 5 sales, newest 2026-11-03 at $160
+- **PSA 4**: 1 sale, newest 2026-04-26 at $30
+- **PSA 3**: 2 sales, newest 2026-10-24 at $138
+- **PSA 2**: 2 sales, newest 2026-07-23 at $100
+- **PSA 1**: 13 sales, newest 2026-11-11 at $73
 - **CGC 10**: 1 sale, newest 2026-02-28 at $900
-- **CGC 9**: 2 sales, newest 2026-11-08 at $345
+- **CGC 9**: 3 sales, newest 2026-11-08 at $345
 - **CGC 8.5**: 4 sales, newest 2026-11-22 at $192
-- **CGC 8**: 3 sales, newest 2026-09-14 at $158
+- **CGC 8**: 4 sales, newest 2026-09-27 at $385
+- **CGC 7**: 1 sale, newest 2026-07-05 at $91
 - **BGS 9**: 1 sale, newest 2026-08-13 at $650
 - **BGS 8.5**: 7 sales, newest 2026-12-06 at $223
+- **BGS 7.5**: 2 sales, newest 2026-09-26 at $190
+- **CGC 2.5**: 1 sale, newest 2026-11-29 at $19
+- **CGC 6**: 2 sales, newest 2026-12-05 at $130
+- **CGC 6.5**: 3 sales, newest 2026-08-17 at $88
+- **CGC 7.5**: 3 sales, newest 2026-12-07 at $138
+- **CGC Authentic**: 4 sales, newest 2026-11-08 at $19
 
 ## 2007 Pokémon Diamond & Pearl Mismagius #10 Holo
 `mismagius-diamond-pearl-holo-10` · checked 2026-12-12 · Alt, eBay (90-day), https://alt.xyz/itm/37ee157e-4970-4eec-a6ea-472cf5375e84/sold
