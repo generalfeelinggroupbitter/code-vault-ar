@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 274905 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 274899 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -48515,19 +48515,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-12-01 at $40
 
 ## 2008 Pokémon Diamond & Pearl Great Encounters Palkia #26 Reverse Holo (Burger King Collection 2009)
-`palkia-great-encounters-burger-king-reverse-holo-26` · checked 2026-12-07 · -
+`palkia-great-encounters-burger-king-reverse-holo-26` · checked 2026-12-12 · https://alt.xyz/itm/b23f623c-8540-4378-a307-a8db8457cbab/sold
 
 - **PSA 9**: 2 sales, newest 2026-09-07 at $800
-- **PSA 8**: 4 sales, newest 2026-12-05 at $527
-- **PSA 7**: 1 sale, newest 2026-10-17 at $315
-- **PSA 6**: 2 sales, newest 2026-10-19 at $170
-- **PSA 5**: 2 sales, newest 2026-04-06 at $49
+- **PSA 8**: 5 sales, newest 2026-12-05 at $527
+- **PSA 7**: 2 sales, newest 2026-10-17 at $315
+- **PSA 6**: 6 sales, newest 2026-10-19 at $170
+- **PSA 5**: 2 sales, newest 2026-12-10 at $70
 - **PSA 4**: 1 sale, newest 2026-04-05 at $39
-- **PSA 3**: 1 sale, newest 2026-05-10 at $50
+- **PSA 3**: 3 sales, newest 2026-08-18 at $25
 - **PSA 2**: 1 sale, newest 2026-05-16 at $21
-- **CGC 9**: 2 sales, newest 2026-10-16 at $450
-- **CGC 8**: 1 sale, newest 2026-11-12 at $77
-- **CGC 7.5**: 1 sale, newest 2026-08-29 at $55
 
 ## 2008 Pokémon Diamond & Pearl Great Encounters Palkia Lv.X Holo #106
 `palkia-lv-x-great-encounters-106-holo` · checked 2026-12-10 · https://alt.xyz/itm/9b4a30a0-a49f-4b17-8af6-7919deb3ea83/sold
@@ -49813,11 +49810,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 7 sales, newest 2026-12-05 at $225
 
 ## 2009 Pokémon Japanese HeartGold & SoulSilver Release Campaign Promo Phanpy #9/L-P Holo
-`phanpy-japanese-hgss-campaign-promo-holo-9` · checked 2026-12-08 · -
+`phanpy-japanese-hgss-campaign-promo-holo-9` · checked 2026-12-12 · https://alt.xyz/itm/e20a65d9-57c3-422d-99b6-7ec5c44ddff8/sold
 
-- **PSA 10**: 26 sales, newest 2026-12-04 at $380
+- **PSA 10**: 15 sales, newest 2026-12-04 at $380
 - **PSA 9**: 5 sales, newest 2026-10-04 at $82
 - **PSA 8**: 2 sales, newest 2026-10-31 at $76
+- **PSA 6**: 1 sale, newest 2026-12-06 at $31
 
 ## 2009 Pokémon Japanese HeartGold & SoulSilver Release Campaign Promo Totodile #7/L-P Holo
 `totodile-japanese-hgss-campaign-promo-holo-7` · checked 2026-12-05 · -
