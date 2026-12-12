@@ -6595,3 +6595,5 @@ pikachu-japanese-gift-box-mew-gold-star-001 | ONEREAD-DONE | 2026-12-12 | replac
 pikachu-pop-series-6-holo-9 | ONEREAD-DONE | 2026-12-12 | replaced 6 sales of the last 12 months with 67 from Alt; pop 23 grades
 plusle-pop-series-3-holo-5 | ONEREAD-DONE | 2026-12-12 | replaced 2 sales of the last 12 months with 48 from Alt; pop 14 grades
 poppy-sar-japanese-ruler-of-the-black-flame-138 | ONEREAD-DONE | 2026-12-12 | replaced 0 sales of the last 12 months with 34 from Alt; pop 21 grades
+porygon-z-lv-x-majestic-dawn-100-holo | ONEREAD-DONE | 2026-12-12 | replaced 44 sales of the last 12 months with 64 from Alt; pop 31 grades
+professor-sada-vitality-sar-japanese-ancient-roar-91 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 27 from Alt; pop 16 grades
