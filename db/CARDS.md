@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 269508 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 269561 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -275,9 +275,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 2 sales, newest 2026-11-06 at $25
 
 ## 1995 Pokémon Japanese Topsun Blue Back Magnemite #81
-`magnemite-japanese-topsun-blue-back-81` · checked 2026-12-05 · -
+`magnemite-japanese-topsun-blue-back-81` · checked 2026-12-12 · https://alt.xyz/itm/533b7bf6-71cd-4ebf-95fc-7e5a47c60ab7/sold
 
-- **PSA 10**: 1 sale, newest 2024-02-26 at $240
+- **PSA 10**: 5 sales, newest 2026-10-09 at $1,350
+- **PSA 9**: 2 sales, newest 2026-11-15 at $126
+- **PSA 8**: 7 sales, newest 2026-10-24 at $51
+- **PSA 7**: 2 sales, newest 2026-10-13 at $60
+- **PSA 6**: 2 sales, newest 2026-01-13 at $19
+- **PSA 2**: 1 sale, newest 2026-11-15 at $17
+- **CGC 6**: 1 sale, newest 2026-09-06 at $14
 
 ## 1995 Pokémon Japanese Topsun Blue Back Meowth #52
 `meowth-japanese-topsun-blue-back-52` · checked 2026-12-10 · https://alt.xyz/itm/7db840b9-f1dd-452b-be9a-814b14febb56/sold
@@ -33278,9 +33284,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-01-25 at $85
 
 ## 2004 Pokémon EX FireRed & LeafGreen Magnemite #68 Reverse Holo
-`magnemite-ex-firered-leafgreen-reverse-holo-68` · checked 2026-12-08 · eBay, Alt, Goldin, Heritage, Fanatics
+`magnemite-ex-firered-leafgreen-reverse-holo-68` · checked 2026-12-12 · eBay, Alt, Goldin, Heritage, Fanatics, https://alt.xyz/itm/7b20fb85-603a-465d-a528-f65aff9de30d/sold
 
-- **PSA 10**: 1 sale, newest 2026-09-27 at $3,000
+- **PSA 10**: 10 sales, newest 2026-12-09 at $6,000
+- **PSA 9**: 9 sales, newest 2026-10-17 at $245
+- **PSA 8**: 2 sales, newest 2026-07-10 at $54
+- **PSA 7**: 2 sales, newest 2026-10-09 at $43
+- **PSA 6**: 1 sale, newest 2025-12-28 at $18
+- **CGC 10**: 5 sales, newest 2026-10-07 at $277
+- **CGC 9.5**: 1 sale, newest 2026-12-06 at $77
+- **CGC 8.5**: 1 sale, newest 2026-11-22 at $20
+- **CGC 4**: 1 sale, newest 2026-09-13 at $11
+- **CGC Authentic**: 1 sale, newest 2026-04-19 at $6
+- **CGC Pristine 10**: 2 sales, newest 2026-02-25 at $130
 
 ## 2004 Pokémon EX FireRed & LeafGreen Marowak #7 Holo
 `marowak-ex-firered-leafgreen-holo-7` · checked 2026-12-08 · eBay, Heritage, Alt, Goldin, Fanatics
