@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 294231 verified sales. Updated 2026-12-13. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 294361 verified sales. Updated 2026-12-13. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -49072,9 +49072,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 4.5**: 1 sale, newest 2026-11-22 at $780
 
 ## 2007 Pokémon Japanese World Champions Pack Gold Star Vaporeon #015 Holo Unlimited
-`vaporeon-japanese-world-champions-pack-gold-star-015` · checked 2026-12-05 · -
+`vaporeon-japanese-world-champions-pack-gold-star-015` · checked 2026-12-13 · https://alt.xyz/itm/d7ad25f8-9acb-464a-8aba-92b3f2b94082/sold
 
-- **CGC 5**: 1 sale, newest 2026-11-23 at $1,080
+- **PSA 10**: 1 sale, newest 2026-08-09 at $34,160
+- **PSA 9**: 1 sale, newest 2026-07-13 at $6,000
+- **PSA 8**: 1 sale, newest 2026-01-18 at $1,320
+- **PSA 3**: 1 sale, newest 2026-07-11 at $1,792
+- **TAG 2**: 1 sale, newest 2026-10-15 at $1,020
 
 ## 2007 Pokémon POP Series 5 Espeon Gold Star #16
 `espeon-pop-series-5-gold-star-16` · checked 2026-12-11 · eBay (3-year), https://alt.xyz/itm/1163d478-4d5b-402d-b572-968b3dccce70/sold
@@ -60427,12 +60431,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG 10**: 1 sale, newest 2026-10-08 at $3,905
 
 ## 2025 Pokémon Prismatic Evolutions Vaporeon ex #149 Special Illustration Rare
-`vaporeon-ex-prismatic-evolutions-special-illustration-rare-149` · checked 2026-12-07 · -
+`vaporeon-ex-prismatic-evolutions-special-illustration-rare-149` · checked 2026-12-13 · https://alt.xyz/itm/ba54b702-a435-40dd-819d-ed960b154c70/sold
 
-- **PSA 10**: 10 sales, newest 2026-01-06 at $1,050
-- **PSA 9**: 57 sales, newest 2026-12-01 at $249
-- **CGC 10**: 1 sale, newest 2026-05-09 at $375
-- **CGC Pristine 10**: 1 sale, newest 2026-06-10 at $1,200
+- **PSA 10**: 25 sales, newest 2026-12-11 at $698
+- **PSA 9**: 33 sales, newest 2026-12-11 at $209
+- **PSA 8**: 15 sales, newest 2026-12-07 at $195
+- **PSA 7**: 12 sales, newest 2026-12-02 at $140
+- **PSA 6**: 1 sale, newest 2026-05-09 at $193
+- **PSA 5**: 1 sale, newest 2026-08-30 at $186
+- **CGC 10**: 15 sales, newest 2026-11-26 at $234
+- **CGC 9.5**: 16 sales, newest 2026-09-10 at $230
+- **CGC 9**: 16 sales, newest 2026-11-12 at $160
+- **CGC 8.5**: 3 sales, newest 2026-06-16 at $160
+- **CGC 8**: 1 sale, newest 2025-12-25 at $150
+- **CGC 7**: 1 sale, newest 2026-04-19 at $168
+- **BGS 10**: 8 sales, newest 2026-11-22 at $917
+- **BGS 9.5**: 10 sales, newest 2026-07-08 at $330
+- **BGS 9**: 9 sales, newest 2026-10-25 at $229
+- **BGS 8.5**: 10 sales, newest 2026-12-02 at $160
+- **BGS 7.5**: 1 sale, newest 2026-08-23 at $180
+- **CGC Authentic**: 1 sale, newest 2026-03-22 at $162
+- **CGC Pristine 10**: 15 sales, newest 2026-11-15 at $1,200
+- **PSA 8.5**: 2 sales, newest 2026-08-06 at $256
 
 ## Blastoise 2/102 "Disco" Holo Test Print, Shadowless Base Set (1999)
 `blastoise-disco-holo-test-print-2` · checked 2026-12-08 · Fanatics, Fanatics Collect, Goldin, Heritage, eBay (3-year), https://alt.xyz/itm/b0c4fa69-8e18-4cb3-875f-cc1184acbc99/external

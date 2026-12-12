@@ -26,13 +26,37 @@
  ],
  "sales": [
   {
-   "d": "2026-11-23",
-   "g": "CGC 5",
-   "usd": 1080,
-   "v": "Fanatics (auction, with buyer's premium)"
+   "d": "2026-10-15",
+   "g": "TAG 2",
+   "usd": 1020,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-08-09",
+   "g": "PSA 10",
+   "usd": 34160,
+   "v": "Alt-reported Goldin (auction)"
+  },
+  {
+   "d": "2026-07-13",
+   "g": "PSA 9",
+   "usd": 6000,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-07-11",
+   "g": "PSA 3",
+   "usd": 1792,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-01-18",
+   "g": "PSA 8",
+   "usd": 1320,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
   }
  ],
- "asOf": "2026-12-05",
+ "asOf": "2026-12-13",
  "story": [
   [
    "Variant",
@@ -45,6 +69,43 @@
   [
    "Desirability",
    "Japanese Eeveelution stars began life as tiered prizes for Players Club members, yet this World Champions Pack reprint ended up out-shining those promos in popularity, thanks to the set's unusual route to market."
+  ]
+ ],
+ "sources": [
+  "https://alt.xyz/itm/d7ad25f8-9acb-464a-8aba-92b3f2b94082/sold"
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   8
+  ],
+  [
+   "PSA 9",
+   29
+  ],
+  [
+   "PSA 8",
+   10
+  ],
+  [
+   "PSA 7",
+   5
+  ],
+  [
+   "PSA 6",
+   8
+  ],
+  [
+   "PSA 5",
+   2
+  ],
+  [
+   "PSA 3",
+   2
+  ],
+  [
+   "TAG 2",
+   1
   ]
  ]
 }

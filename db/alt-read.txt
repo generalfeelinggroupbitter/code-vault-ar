@@ -6710,3 +6710,5 @@ torterra-lv-x-japanese-diamond-pearl-space-time-creation-holo | MACHINE-FAIL | 2
 turtwig-pop-series-6-holo-17 | MACHINE-FAIL | 2026-12-13 | no exact match in Alt search; Alt showed: nothing
 umbreon-undaunted-86-holo | MACHINE-FAIL | 2026-12-13 | no exact match in Alt search; Alt showed: nothing
 vanillish-paradox-rift-illustration-rare-190 | MACHINE-FAIL | 2026-12-13 | no exact match in Alt search; Alt showed: nothing
+vaporeon-ex-prismatic-evolutions-special-illustration-rare-149 | ONEREAD-DONE | 2026-12-13 | replaced 42 sales of the last 12 months with 168 from Alt; pop 30 grades
+vaporeon-japanese-world-champions-pack-gold-star-015 | ONEREAD-DONE | 2026-12-13 | replaced 1 sales of the last 12 months with 5 from Alt; pop 8 grades
