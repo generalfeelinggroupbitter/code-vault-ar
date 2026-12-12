@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 281234 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 281365 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -55000,9 +55000,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 7 sales, newest 2026-10-26 at $59
 
 ## 2023 Pokémon Japanese Future Flash Iron Valiant ex #89 SAR
-`iron-valiant-ex-sar-japanese-future-flash-89` · checked 2026-12-07 · -
+`iron-valiant-ex-sar-japanese-future-flash-89` · checked 2026-12-12 · https://alt.xyz/itm/ad84fe87-c0a8-44e8-b4bb-e3de1eba1e3d/sold
 
-- **PSA 10**: 6 sales, newest 2026-07-05 at $65
+- **PSA 10**: 21 sales, newest 2026-12-02 at $38
+- **PSA 9**: 2 sales, newest 2026-08-24 at $17
+- **PSA 6**: 1 sale, newest 2026-04-02 at $16
+- **CGC 10**: 9 sales, newest 2026-11-16 at $12
+- **CGC 9**: 2 sales, newest 2026-06-26 at $20
+- **BGS 9.5**: 2 sales, newest 2026-07-06 at $27
+- **CGC Authentic**: 1 sale, newest 2026-10-04 at $14
+- **CGC Pristine 10**: 9 sales, newest 2026-12-10 at $40
 
 ## 2023 Pokémon Japanese Future Flash Steelix #74 AR
 `steelix-ar-japanese-future-flash-74` · checked 2026-12-07 · -
@@ -55934,9 +55941,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 5 sales, newest 2026-09-23 at $240
 
 ## 2023 Pokémon Paradox Rift Iron Valiant ex #249 Special Illustration Rare
-`iron-valiant-ex-paradox-rift-special-illustration-rare-249` · checked 2026-12-07 · -
+`iron-valiant-ex-paradox-rift-special-illustration-rare-249` · checked 2026-12-12 · https://alt.xyz/itm/13b4fa64-c51f-4e35-8c77-da6fe127c001/sold
 
-- **PSA 10**: 34 sales, newest 2026-10-28 at $140
+- **PSA 10**: 38 sales, newest 2026-11-30 at $96
+- **PSA 9**: 15 sales, newest 2026-12-03 at $26
+- **PSA 8**: 16 sales, newest 2026-11-25 at $25
+- **PSA 7**: 3 sales, newest 2026-10-31 at $41
+- **CGC 10**: 16 sales, newest 2026-12-04 at $50
+- **CGC 9.5**: 6 sales, newest 2026-09-06 at $26
+- **CGC 9**: 16 sales, newest 2026-12-03 at $20
+- **CGC 8.5**: 2 sales, newest 2026-09-22 at $257
+- **CGC 8**: 1 sale, newest 2026-09-13 at $16
+- **BGS 9.5**: 4 sales, newest 2026-06-06 at $80
+- **BGS 9**: 2 sales, newest 2026-04-19 at $33
+- **CGC Pristine 10**: 3 sales, newest 2026-11-08 at $96
+- **PSA 8.5**: 2 sales, newest 2026-07-10 at $40
 
 ## 2023 Pokémon Paradox Rift Morpeko #206 Illustration Rare
 `morpeko-paradox-rift-illustration-rare-206` · checked 2026-12-07 · -

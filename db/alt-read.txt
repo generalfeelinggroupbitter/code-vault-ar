@@ -6457,3 +6457,5 @@ iron-boulder-ex-sr-japanese-cyber-judge-87 | ONEREAD-DONE | 2026-12-12 | replace
 iron-bundle-ar-japanese-future-flash-71 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 76 from Alt; pop 27 grades
 iron-crown-ex-temporal-forces-special-illustration-rare-206 | ONEREAD-DONE | 2026-12-12 | replaced 13 sales of the last 12 months with 98 from Alt; pop 25 grades
 iron-hands-ex-sar-japanese-future-flash-88 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 31 from Alt; pop 16 grades
+iron-valiant-ex-paradox-rift-special-illustration-rare-249 | ONEREAD-DONE | 2026-12-12 | replaced 10 sales of the last 12 months with 100 from Alt; pop 28 grades
+iron-valiant-ex-sar-japanese-future-flash-89 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 42 from Alt; pop 21 grades
