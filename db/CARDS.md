@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 296897 verified sales. Updated 2026-12-13. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 296936 verified sales. Updated 2026-12-13. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -27260,10 +27260,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-10-18 at $77
 
 ## 2002 Pokémon Japanese Split Earth Pikachu #033 1st Edition
-`pikachu-japanese-split-earth-1st-edition-33` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
+`pikachu-japanese-split-earth-1st-edition-33` · checked 2026-12-13 · Fanatics Collect, eBay (3-year), https://alt.xyz/itm/d67e4867-4c3a-4e57-a057-6de9ff0646f8/sold
 
-- **PSA 10**: 18 sales, newest 2026-11-14 at $2,247
-- **CGC 9**: 1 sale, newest 2026-10-26 at $113
+- **PSA 10**: 16 sales, newest 2026-12-03 at $3,550
+- **PSA 9**: 16 sales, newest 2026-11-27 at $306
+- **PSA 8**: 8 sales, newest 2026-12-09 at $200
+- **PSA 7**: 3 sales, newest 2026-12-10 at $123
+- **PSA 6**: 1 sale, newest 2026-03-19 at $134
+- **PSA 4**: 1 sale, newest 2026-09-21 at $110
+- **CGC 9**: 2 sales, newest 2026-10-25 at $113
+- **CGC 8.5**: 2 sales, newest 2026-10-04 at $200
+- **CGC 8**: 1 sale, newest 2026-12-05 at $300
+- **CGC 7**: 1 sale, newest 2026-03-16 at $75
+- **BGS 7**: 1 sale, newest 2026-03-17 at $105
 
 ## 2002 Pokémon Japanese Split Earth Poliwrath #052 Holo (Unlimited)
 `poliwrath-japanese-split-earth-holo-52` · checked 2026-12-10 · Fanatics Collect, eBay (3-year), https://alt.xyz/itm/8b9c92ea-eafd-4023-96a7-25a28bd7cb18/sold
@@ -50620,9 +50629,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-03-09 at $295
 
 ## 2008 Pokémon Japanese Diamond & Pearl Temple of Anger Porygon-Z Lv.X Holo
-`porygon-z-lv-x-japanese-diamond-pearl-temple-of-anger-holo` · checked 2026-12-07 · -
+`porygon-z-lv-x-japanese-diamond-pearl-temple-of-anger-holo` · checked 2026-12-13 · https://alt.xyz/itm/1d0fa68c-418f-4d9a-8247-016358da5a0b/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-15 at $1,375
+- **PSA 10**: 7 sales, newest 2026-12-03 at $1,260
+- **PSA 8**: 1 sale, newest 2026-03-29 at $38
+- **PSA 7**: 1 sale, newest 2026-03-27 at $24
 
 ## 2008 Pokémon Japanese Diamond & Pearl Temple of Anger Probopass #350 Holo
 `probopass-japanese-diamond-pearl-temple-of-anger-holo-350` · checked 2026-12-10 · https://alt.xyz/itm/1153aba0-0e02-47a5-b8e3-bba3ea1f9a5a/sold

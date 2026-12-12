@@ -15,29 +15,67 @@
  "certs": {},
  "sales": [
   {
-   "d": "2026-10-15",
+   "d": "2026-12-03",
    "g": "PSA 10",
-   "usd": 1375.0,
-   "v": "eBay"
+   "usd": 1260,
+   "v": "Alt-reported Alt (auction)"
   },
   {
-   "d": "2026-10-07",
+   "d": "2026-10-18",
    "g": "PSA 10",
-   "usd": 810.0,
-   "v": "eBay"
+   "usd": 2125,
+   "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-10-01",
+   "d": "2026-10-11",
    "g": "PSA 10",
-   "usd": 710.0,
-   "v": "eBay"
+   "usd": 1825,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-04-05",
+   "g": "PSA 10",
+   "usd": 660,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-04-05",
+   "g": "PSA 10",
+   "usd": 455,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-03-29",
+   "g": "PSA 8",
+   "usd": 38,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-03-27",
+   "g": "PSA 7",
+   "usd": 24,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-02-15",
+   "g": "PSA 10",
+   "usd": 231,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-01-13",
+   "g": "PSA 10",
+   "usd": 160,
+   "v": "Alt-reported eBay (best offer)"
   }
  ],
  "searched": [
   "eBay"
  ],
- "sources": [],
- "asOf": "2026-12-07",
+ "sources": [
+  "https://alt.xyz/itm/1d0fa68c-418f-4d9a-8247-016358da5a0b/sold"
+ ],
+ "asOf": "2026-12-13",
  "story": [
   [
    "Artwork",
@@ -54,6 +92,32 @@
   [
    "Release",
    "This is the Unlimited print. Temple of Anger and Cry from the Mysterious shared a March 14, 2008 launch as twin 65-card halves, and English merged them into Legends Awakened that August."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   51
+  ],
+  [
+   "PSA 9",
+   42
+  ],
+  [
+   "PSA 8",
+   18
+  ],
+  [
+   "PSA 7",
+   4
+  ],
+  [
+   "PSA 6",
+   2
+  ],
+  [
+   "PSA 5",
+   1
   ]
  ]
 }
