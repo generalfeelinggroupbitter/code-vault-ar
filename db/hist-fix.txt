@@ -532,7 +532,7 @@ DONE	dark-blastoise-japanese-web-holo-44
 DONE	torkoal-ex-legend-maker-reverse-holo-27
 DONE	10th-anniversary-tokyo-pikachu-promo-center-98
 DONE	arcanine-aquapolis-reverse-holo-2
-articuno-japanese-vending-series-2-144	trivia
+DONE	articuno-japanese-vending-series-2-144
 DONE	butterfree-expedition-reverse-holo-5
 DONE	espeon-japanese-the-town-on-no-map-1st-edition-holo-46
 DONE	flareon-ex-unseen-forces-holo-5
@@ -553,7 +553,7 @@ DONE	flareon-japanese-split-earth-holo-17
 DONE	aerodactyl-skyridge-reverse-holo-1
 DONE	alakazam-base-set-unlimited-holo-1
 DONE	dark-houndoom-ex-team-rocket-returns-holo-5
-dialga-lv-x-japanese-diamond-pearl-shining-darkness-holo	names-source
+DONE	dialga-lv-x-japanese-diamond-pearl-shining-darkness-holo
 DONE	chansey-japanese-vending-series-1-113
 DONE	metagross-ex-delta-species-holo-11
 DONE	nidoking-ex-firered-leafgreen-reverse-holo-8
@@ -592,7 +592,7 @@ DONE	metang-ex-delta-species-reverse-holo-49
 DONE	dark-golbat-team-rocket-1st-edition-holo-7
 DONE	pidgey-ex-holon-phantoms-reverse-holo-77
 DONE	heracross-ex-hidden-legends-holo-7
-ho-oh-japanese-neo-revelation-holo-250	names-source
+DONE	ho-oh-japanese-neo-revelation-holo-250
 DONE	illumise-ex-delta-species-reverse-holo-45
 DONE	lt-surge-s-magneton-gym-heroes-unlimited-holo-8
 DONE	lt-surge-s-electabuzz-gym-heroes-1st-edition-holo-6
@@ -630,7 +630,7 @@ DONE	azumarill-ex-team-rocket-returns-holo-1
 DONE	dusclops-ex-crystal-guardians-reverse-holo-17
 DONE	crobat-ex-delta-species-holo-2
 DONE	dark-dragonite-ex-team-rocket-returns-holo-15
-infernape-lv-x-japanese-diamond-pearl-space-time-creation-1st-edition-holo	names-source
+DONE	infernape-lv-x-japanese-diamond-pearl-space-time-creation-1st-edition-holo
 DONE	delcatty-ex-ruby-sapphire-holo-5
 DONE	dark-blastoise-japanese-rocket-9-holo
 DONE	whismur-ex-crystal-guardians-reverse-holo-69
@@ -650,7 +650,7 @@ DONE	aron-ex-legend-maker-reverse-holo-48
 DONE	dark-crobat-neo-destiny-unlimited-holo-2
 DONE	dark-dugtrio-team-rocket-unlimited-holo-6
 DONE	dialga-g-lv-x-japanese-galactics-conquest-holo-66
-exeggutor-japanese-wind-from-the-sea-holo-14	trivia
+DONE	exeggutor-japanese-wind-from-the-sea-holo-14
 DONE	hitmonchan-japanese-base-set-107-holo
 DONE	ho-oh-neo-revelation-unlimited-holo-7
 DONE	impostorprofessoroak-japanese-base-set-no-rarity
@@ -670,7 +670,7 @@ DONE	lt-surge-s-raichu-gym-challenge-unlimited-holo-11
 DONE	charizard-japanese-dp-shining-darkness-1st-edition-holo-6
 DONE	cacturne-ex-ex-emerald-holo-91
 DONE	wurmple-ex-legend-maker-reverse-holo-70
-eevee-japanese-vending-series-1-133	trivia
+DONE	eevee-japanese-vending-series-1-133
 flareon-japanese-jungle-136-holo	trivia
 DONE	kabutops-japanese-neo-discovery-holo-141
 DONE	pikachu-japanese-base-expansion-pack-16
@@ -714,7 +714,7 @@ DONE	articuno-japanese-web-1st-edition-holo-45
 electivire-lv-x-japanese-diamond-pearl-secret-of-the-lakes-holo	names-source
 DONE	ampharos-japanese-base-expansion-pack-1st-edition-holo-115
 DONE	dunsparce-ex-legend-maker-reverse-holo-31
-entei-japanese-wind-from-the-sea-1st-edition-holo-27	trivia
+DONE	entei-japanese-wind-from-the-sea-1st-edition-holo-27
 DONE	articuno-japanese-web-holo-45
 DONE	alakazam-japanese-base-expansion-pack-1st-edition-holo-116
 DONE	bellossom-aquapolis-reverse-holo-5
@@ -737,7 +737,7 @@ DONE	oracle-skyridge-reverse-holo-138
 DONE	mawile-ex-crystal-guardians-holo-9
 DONE	cacturne-ex-power-keepers-reverse-holo-27
 DONE	electrode-ex-hidden-legends-holo-5
-cubone-japanese-vending-series-3-104	trivia
+DONE	cubone-japanese-vending-series-3-104
 DONE	charmeleon-japanese-intense-fight-in-the-destroyed-sky-1st-edition-holo-91
 DONE	clefairy-japanese-base-set-35-holo
 DONE	alakazam-japanese-split-earth-1st-edition-42
@@ -754,7 +754,7 @@ DONE	mew-vmax-japanese-fusion-arts-hyper-rare-119
 DONE	blaine-s-moltres-japanese-challenge-from-the-darkness-146-holo
 DONE	combusken-ex-power-keepers-reverse-holo-29
 DONE	dewgong-japanese-base-set-no-rarity-87
-dialga-japanese-diamond-pearl-space-time-creation-holo	names-source
+DONE	dialga-japanese-diamond-pearl-space-time-creation-holo
 hypno-japanese-the-town-on-no-map-holo-42	trivia
 DONE	jynx-japanese-base-set-no-rarity-124
 DONE	light-dragonite-japanese-neo-destiny-holo-149
@@ -800,7 +800,7 @@ DONE	super-scoop-up-ex-delta-species-reverse-holo-100
 DONE	claydol-great-encounters-reverse-holo-15
 electivire-lv-x-japanese-diamond-pearl-secret-of-the-lakes-1st-edition-holo	names-source
 DONE	electrode-japanese-base-set-no-rarity-101
-infernape-japanese-diamond-pearl-space-time-creation-holo	names-source
+DONE	infernape-japanese-diamond-pearl-space-time-creation-holo
 DONE	defender-japanese-base-set-no-rarity
 DONE	cubone-japanese-the-town-on-no-map-50
 DONE	dark-dragonair-japanese-rocket-148
@@ -813,16 +813,16 @@ DONE	growlithe-aquapolis-reverse-holo-80
 DONE	koffing-japanese-base-set-no-rarity-109
 DONE	koga-gym-challenge-1st-edition-holo-19
 leafeon-vstar-sar-japanese-vstar-universe-210	short
-lugia-legend-japanese-soulsilver-collection-1st-edition-holo-29	names-source
+DONE	lugia-legend-japanese-soulsilver-collection-1st-edition-holo-29
 DONE	politoed-japanese-neo-discovery-holo-186
-battle-charizard-ex-xy-promo-center-75	names-source
+DONE	battle-charizard-ex-xy-promo-center-75
 DONE	blaine-gym-challenge-1st-edition-holo-17
 DONE	exeggutor-aquapolis-reverse-holo-12
 DONE	hypno-japanese-vending-series-3-97
 DONE	light-togetic-japanese-neo-destiny-holo-176
 DONE	lapras-japanese-vending-series-2-131
 DONE	clefable-japanese-base-expansion-pack-1st-edition-holo-125
-kingdra-japanese-wind-from-the-sea-holo-42	trivia
+DONE	kingdra-japanese-wind-from-the-sea-holo-42
 DONE	blaine-s-arcanine-japanese-challenge-from-the-darkness-59-holo
 DONE	koffing-japanese-vending-series-2-109
 DONE	clefable-ex-unseen-forces-reverse-holo-36
@@ -836,7 +836,7 @@ clefable-japanese-jungle-36-holo	trivia
 DONE	dark-feraligatr-japanese-neo-destiny-holo-160
 DONE	dewgong-japanese-mysterious-mountains-1st-edition-holo-25
 DONE	palkia-diamond-pearl-black-star-promo-dp27-holo
-exeggutor-japanese-wind-from-the-sea-1st-edition-holo-14	short
+DONE	exeggutor-japanese-wind-from-the-sea-1st-edition-holo-14
 DONE	pidgeot-japanese-jungle-18-holo
 DONE	forretress-japanese-split-earth-1st-edition-holo-75
 DONE	makuhita-ex-delta-species-reverse-holo-75
@@ -844,7 +844,7 @@ blissey-japanese-heartgold-collection-1st-edition-holo-54	names-source
 DONE	grimer-japanese-vending-series-2-88
 DONE	houndoom-japanese-neo-discovery-holo-229
 DONE	koga-s-ditto-japanese-challenge-from-the-darkness-132-holo
-lanturn-japanese-wind-from-the-sea-holo-45	trivia
+DONE	lanturn-japanese-wind-from-the-sea-holo-45
 DONE	latios-pop-series-7-holo-4
 DONE	dark-ampharos-japanese-neo-destiny-holo-181
 DONE	rayquaza-v-japanese-blue-sky-stream-alt-art-076
@@ -864,7 +864,7 @@ DONE	beedrill-japanese-neo-discovery-holo-15
 DONE	crobat-japanese-split-earth-1st-edition-holo-9
 DONE	darkrai-vstar-crown-zenith-gg50
 DONE	farfetchd-japanese-base-set-no-rarity-83
-bellossom-japanese-wind-from-the-sea-1st-edition-holo-20	trivia
+DONE	bellossom-japanese-wind-from-the-sea-1st-edition-holo-20
 alakazam-japanese-diamond-pearl-secret-of-the-lakes-1st-edition-holo	names-source
 DONE	mew-crown-zenith-gg10
 DONE	growlithe-japanese-topsun-green-back-58
@@ -888,7 +888,7 @@ azumarill-japanese-the-town-on-no-map-1st-edition-holo-26	trivia
 DONE	lairon-ex-crystal-guardians-reverse-holo-36
 DONE	giovanni-s-persian-japanese-challenge-from-the-darkness-53-holo
 DONE	blaziken-ex-holon-phantoms-reverse-holo-20
-bellossom-japanese-wind-from-the-sea-holo-20	trivia
+DONE	bellossom-japanese-wind-from-the-sea-holo-20
 beedrill-japanese-topsun-green-back-15	copied
 erika-s-dragonair-japanese-leaders-stadium-148-holo	copied
 DONE	furret-ex-legend-maker-reverse-holo-33
@@ -903,7 +903,7 @@ DONE	spinda-ex-legend-maker-reverse-holo-26
 DONE	tauros-japanese-jungle-128
 DONE	dark-alakazam-japanese-rocket-65-holo
 DONE	tauros-expedition-reverse-holo-133
-lanturn-japanese-wind-from-the-sea-1st-edition-holo-45	trivia
+DONE	lanturn-japanese-wind-from-the-sea-1st-edition-holo-45
 arbok-japanese-topsun-green-back-24	copied
 DONE	wobbuffet-japanese-neo-discovery-holo-202
 DONE	magnemite-japanese-neo-discovery-holo-81
@@ -911,7 +911,7 @@ DONE	golbat-japanese-vending-series-1-42
 DONE	cloyster-japanese-base-expansion-pack-1st-edition-holo-110
 DONE	sceptile-stormfront-holo-10
 DONE	beldum-ex-power-keepers-reverse-holo-45
-jolteon-pop-series-3-holo-3	price
+DONE	jolteon-pop-series-3-holo-3
 DONE	dark-vileplume-japanese-rocket-45-holo
 DONE	drowzee-japanese-base-set-no-rarity-96
 brock-s-ninetales-japanese-leaders-stadium-38-holo	copied
@@ -947,13 +947,13 @@ DONE	dark-charmeleon-japanese-rocket-5
 DONE	dark-jolteon-japanese-rocket-135
 DONE	dark-machamp-japanese-rocket-68-holo
 DONE	aggron-ex-power-keepers-reverse-holo-1
-arbok-japanese-vending-series-3-24	trivia
+DONE	arbok-japanese-vending-series-3-24
 DONE	azumarill-japanese-neo-genesis-holo-184
 DONE	beedrill-japanese-mysterious-mountains-1st-edition-holo-5
 DONE	blastoise-base-set-2-holo-2
 erika-s-vileplume-japanese-leaders-stadium-45-holo	copied
 DONE	graveler-japanese-vending-series-3-75
-delibird-japanese-neo-revelation-holo-225	names-source
+DONE	delibird-japanese-neo-revelation-holo-225
 DONE	dark-golbat-japanese-rocket-42-holo
 lt-surge-s-fearow-japanese-leaders-stadium-22-holo	copied
 DONE	deck-exchange-extra-rule-japanese-vending-series-3
@@ -989,7 +989,7 @@ DONE	breloom-ex-emerald-reverse-holo-22
 DONE	caterpie-japanese-vending-series-1-10
 DONE	dark-crobat-japanese-neo-destiny-holo-169
 DONE	dark-kadabra-japanese-rocket-64
-jumpluff-japanese-the-town-on-no-map-1st-edition-holo-13	short,trivia,copied
+DONE	jumpluff-japanese-the-town-on-no-map-1st-edition-holo-13
 DONE	prize-battle-extra-rule-japanese-vending-series-3
 DONE	claydol-great-encounters-holo-15
 DONE	deck-battle-extra-rule-japanese-vending-series-3
@@ -1025,11 +1025,11 @@ arceus-vstar-japanese-star-birth-hyper-rare-120	names-source
 butterfree-japanese-southern-islands-12	trivia
 fearow-japanese-jungle-22	trivia
 DONE	sharpedo-ex-power-keepers-reverse-holo-38
-bugsy-s-beedrill-japanese-vs-series-1st-edition-holo-9	copied
+DONE	bugsy-s-beedrill-japanese-vs-series-1st-edition-holo-9
 DONE	dark-rapidash-japanese-rocket-78
 DONE	gastly-japanese-fossil-92
 jigglypuff-japanese-jungle-39	trivia
-jumpluff-japanese-neo-revelation-holo-189	names-source
+DONE	jumpluff-japanese-neo-revelation-holo-189
 DONE	bellossom-ex-hidden-legends-reverse-holo-16
 DONE	voltorb-japanese-base-set-no-rarity-100
 DONE	dugtrio-expedition-reverse-holo-10
@@ -1043,7 +1043,7 @@ dusknoir-japanese-collection-pack-holo-7	thin,names-source
 DONE	graveler-japanese-fossil-75
 galarian-zapdos-v-chilling-reign-alt-art-174	copied
 combusken-pop-series-4-holo-6	price
-ampharos-japanese-wind-from-the-sea-holo-49	trivia
+DONE	ampharos-japanese-wind-from-the-sea-holo-49
 DONE	gustofwind-japanese-base-set-no-rarity
 aipom-paradox-rift-illustration-rare-211	thin,short
 DONE	growlithe-japanese-the-town-on-no-map-1st-edition-14
