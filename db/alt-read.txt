@@ -6627,3 +6627,5 @@ registeel-japanese-mirage-forest-gold-star-076 | ONEREAD-DONE | 2026-12-12 | rep
 reshiram-ex-sar-japanese-white-flare-168 | ONEREAD-DONE | 2026-12-12 | replaced 2 sales of the last 12 months with 95 from Alt; pop 24 grades
 rika-sar-japanese-raging-surf-88 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 32 from Alt; pop 16 grades
 riolu-pop-series-8-reverse-holo-16 | ONEREAD-DONE | 2026-12-12 | replaced 2 sales of the last 12 months with 10 from Alt; pop 13 grades
+roaring-moon-ex-paradox-rift-special-illustration-rare-251 | ONEREAD-DONE | 2026-12-12 | replaced 2 sales of the last 12 months with 136 from Alt; pop 32 grades
+roaring-moon-ex-sar-japanese-ancient-roar-90 | ONEREAD-DONE | 2026-12-12 | replaced 4 sales of the last 12 months with 56 from Alt; pop 26 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 290792 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 290978 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -55885,11 +55885,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 4 sales, newest 2026-11-21 at $88
 
 ## 2023 Pokémon Japanese Ancient Roar Roaring Moon ex #90 SAR
-`roaring-moon-ex-sar-japanese-ancient-roar-90` · checked 2026-12-07 · -
+`roaring-moon-ex-sar-japanese-ancient-roar-90` · checked 2026-12-12 · https://alt.xyz/itm/00032ec0-3516-4ef8-bf30-f6dabc6544e7/sold
 
-- **PSA 10**: 12 sales, newest 2026-09-29 at $65
-- **CGC 10**: 1 sale, newest 2025-03-22 at $65
-- **CGC Pristine 10**: 1 sale, newest 2025-04-02 at $94
+- **PSA 10**: 23 sales, newest 2026-12-03 at $71
+- **PSA 9**: 6 sales, newest 2026-11-11 at $30
+- **PSA 8**: 1 sale, newest 2026-06-02 at $20
+- **CGC 10**: 12 sales, newest 2026-11-12 at $31
+- **CGC 9**: 4 sales, newest 2026-11-22 at $104
+- **CGC 8.5**: 1 sale, newest 2026-02-01 at $18
+- **BGS 10**: 2 sales, newest 2026-05-07 at $70
+- **BGS 9.5**: 1 sale, newest 2026-01-04 at $30
+- **CGC Authentic**: 1 sale, newest 2026-10-04 at $16
+- **CGC Pristine 10**: 15 sales, newest 2026-08-28 at $77
 
 ## 2023 Pokémon Japanese Future Flash Altaria ex #90 SAR
 `altaria-ex-sar-japanese-future-flash-90` · checked 2026-12-11 · https://alt.xyz/itm/b06eee64-ecfe-4044-a140-bf70b311badc/sold
@@ -57034,10 +57041,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 4 sales, newest 2026-10-01 at $365
 
 ## 2023 Pokémon Paradox Rift Roaring Moon ex #251 Special Illustration Rare
-`roaring-moon-ex-paradox-rift-special-illustration-rare-251` · checked 2026-12-07 · -
+`roaring-moon-ex-paradox-rift-special-illustration-rare-251` · checked 2026-12-12 · https://alt.xyz/itm/e32bb9d1-f491-4879-b6ce-27277625977d/sold
 
-- **PSA 10**: 26 sales, newest 2025-12-13 at $176
-- **PSA 9**: 1 sale, newest 2025-04-04 at $60
+- **PSA 10**: 40 sales, newest 2026-12-10 at $143
+- **PSA 9**: 16 sales, newest 2026-12-07 at $50
+- **PSA 8**: 16 sales, newest 2026-11-15 at $35
+- **PSA 7**: 4 sales, newest 2026-04-01 at $43
+- **CGC 10**: 16 sales, newest 2026-11-06 at $88
+- **CGC 9.5**: 16 sales, newest 2026-11-22 at $31
+- **CGC 9**: 16 sales, newest 2026-11-25 at $36
+- **CGC 8.5**: 10 sales, newest 2026-11-29 at $28
+- **BGS 9.5**: 5 sales, newest 2026-09-24 at $75
+- **BGS 9**: 10 sales, newest 2026-12-05 at $34
+- **CGC Authentic**: 2 sales, newest 2026-10-25 at $19
+- **CGC Pristine 10**: 8 sales, newest 2026-10-24 at $204
+- **PSA 8.5**: 2 sales, newest 2026-03-07 at $33
 
 ## 2023 Pokémon Paradox Rift Vanillish #190 Illustration Rare
 `vanillish-paradox-rift-illustration-rare-190` · checked 2026-12-07 · -
