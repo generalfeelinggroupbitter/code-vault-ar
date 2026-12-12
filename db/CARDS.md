@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 280497 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 280708 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -8275,13 +8275,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 1 sale, newest 2026-02-08 at $26
 
 ## 1998 Pokémon Japanese Vending Series 3 Imakuni?'s PC
-`imakunis-pc-japanese-vending-series-3` · checked 2026-12-05 · Alt, eBay
+`imakunis-pc-japanese-vending-series-3` · checked 2026-12-12 · Alt, eBay, https://alt.xyz/itm/0c4a6d5b-297e-41c1-a4bc-9d517e1706e3/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-03 at $481
-- **PSA 9**: 3 sales, newest 2026-04-14 at $100
-- **PSA 8**: 2 sales, newest 2026-05-18 at $85
-- **CGC 10**: 2 sales, newest 2026-05-17 at $149
-- **CGC Pristine 10**: 1 sale, newest 2026-11-08 at $500
+- **PSA 10**: 17 sales, newest 2026-12-07 at $483
+- **PSA 9**: 16 sales, newest 2026-12-10 at $72
+- **PSA 8**: 16 sales, newest 2026-11-29 at $119
+- **PSA 7**: 8 sales, newest 2026-09-05 at $77
+- **PSA 6**: 6 sales, newest 2026-09-16 at $71
+- **PSA 5**: 3 sales, newest 2026-09-12 at $56
+- **PSA 4**: 3 sales, newest 2026-08-25 at $53
+- **CGC 10**: 11 sales, newest 2026-09-13 at $309
+- **CGC 9**: 10 sales, newest 2026-11-12 at $62
+- **CGC 8.5**: 9 sales, newest 2026-09-11 at $100
+- **CGC 8**: 2 sales, newest 2026-11-13 at $90
+- **CGC 7**: 4 sales, newest 2026-11-11 at $71
+- **BGS 9**: 2 sales, newest 2026-04-20 at $76
+- **CGC 3.5**: 1 sale, newest 2026-08-02 at $31
+- **CGC 4.5**: 1 sale, newest 2026-08-02 at $19
+- **CGC 6.5**: 2 sales, newest 2026-08-11 at $80
+- **CGC 7.5**: 2 sales, newest 2026-05-10 at $37
+- **CGC Authentic**: 1 sale, newest 2026-06-14 at $50
+- **CGC Pristine 10**: 10 sales, newest 2026-11-08 at $500
 
 ## 1998 Pokémon Japanese Vending Series 3 Kadabra #064
 `kadabra-japanese-vending-series-3-64` · checked 2026-12-10 · Alt, Fanatics, Goldin, eBay, https://alt.xyz/itm/21a1a4cf-5b53-4c59-8c6c-ac0cb9a1105c/sold
@@ -56160,9 +56174,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 14 sales, newest 2026-12-02 at $24
 
 ## 2024 Pokémon Japanese Crimson Haze Infernape #70 AR
-`infernape-ar-japanese-crimson-haze-70` · checked 2026-12-07 · -
+`infernape-ar-japanese-crimson-haze-70` · checked 2026-12-12 · https://alt.xyz/itm/cdd2ed44-e4fa-476b-bd1b-a5bb89ea2d64/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-05 at $50
+- **PSA 10**: 16 sales, newest 2026-12-11 at $60
+- **PSA 9**: 14 sales, newest 2026-12-06 at $95
+- **PSA 8**: 4 sales, newest 2026-10-17 at $15
+- **CGC 10**: 15 sales, newest 2026-12-06 at $11
+- **CGC 9.5**: 1 sale, newest 2026-05-02 at $15
+- **CGC 9**: 16 sales, newest 2026-12-06 at $7
+- **CGC 8.5**: 6 sales, newest 2026-12-07 at $20
+- **CGC 8**: 3 sales, newest 2026-09-04 at $8
+- **BGS 10**: 1 sale, newest 2026-09-11 at $47
+- **BGS 9.5**: 3 sales, newest 2026-10-02 at $20
+- **BGS Black Label 10**: 2 sales, newest 2026-10-04 at $538
+- **CGC 5**: 1 sale, newest 2026-08-20 at $5
+- **CGC 6.5**: 1 sale, newest 2026-11-22 at $5
+- **CGC 7.5**: 1 sale, newest 2026-04-02 at $8
+- **CGC Pristine 10**: 16 sales, newest 2026-12-06 at $19
+- **SGC 10**: 2 sales, newest 2026-09-28 at $18
 
 ## 2024 Pokémon Japanese Crimson Haze Perrin #87 Full Art
 `perrin-fa-japanese-crimson-haze-87` · checked 2026-12-07 · -
