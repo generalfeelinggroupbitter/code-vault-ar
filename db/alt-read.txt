@@ -6279,3 +6279,17 @@ espeon-heartgold-soulsilver-undaunted-81-holo | ONEREAD-DONE | 2026-12-12 | repl
 ampharos-pop-series-7-holo-1 | ONEREAD-DONE | 2026-12-12 | replaced 2 sales of the last 12 months with 35 from Alt; pop 26 grades
 cassiopeia-shrouded-fable-special-illustration-rare-094 | ONEREAD-DONE | 2026-12-12 | replaced 5 sales of the last 12 months with 58 from Alt; pop 21 grades
 druddigon-ar-japanese-white-flare-150 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 73 from Alt; pop 16 grades
+sprigatito-sv-black-star-promo-191-holo | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: 2024 Pokemon Black Star Promo Pokemon Horizons Sprigatito #191 / 2024 Pokemon German Svp De-Sv Black Star Promo Pokemon Horizons Sprigatito #191
+swalot-ex-crystal-guardians-holo-11 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
+team-magmas-claydol-ex-team-magma-vs-team-aqua-reverse-holo-33 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: 2004 Pokemon Ex Team Magma Vs Team Aqua Team Magma's Claydol #33
+tentacruel-ex-legend-maker-reverse-holo-45 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
+vigoroth-ex-power-keepers-reverse-holo-41 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
+wartortle-ex-firered-leafgreen-reverse-holo-50 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
+weezing-ex-delta-species-reverse-holo-33 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
+wooper-ex-unseen-forces-reverse-holo-79 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
+wooper-japanese-the-town-on-no-map-1st-edition-27 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
+charizard-ex-fa-shiny-japanese-shiny-treasure-331 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
+gallade-4-lv-x-japanese-half-deck-holo | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: 2008 Infernape Vs Gallade SP Deck Kit - Pt (Red) Japanese Infernape Half Deck 1st Edition Infernape 4 Lv X #4 / 2008 Pokemon Diamond and Pearl Competitive Half Deck Japanese 1st Edition Holo Gallade 4 Lv X #009
+regice-japanese-mirage-forest-gold-star-033 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: 2005 Pokemon Mirage Forest Gold Star Japanese 1st Edition Holo Regice #33
+bianca-devotion-sar-japanese-cyber-judge-97 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
+charizard-japanese-dragon-frontiers-gold-star-052 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: 2006 Pokemon Ex Dragon Frontiers Japanese 1st Edition Gold Star Holo Charizard #052 / 2006 Pokemon Offense and Defense of the Furthest Ends Japanese Holo Charizard Gold Star #052
