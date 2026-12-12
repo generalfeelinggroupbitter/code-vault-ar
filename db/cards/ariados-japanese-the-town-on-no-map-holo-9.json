@@ -130,12 +130,16 @@
  "why": "set",
  "story": [
   [
-   "Art",
-   "Ariados is a Bug and Poison type with a spidery red-and-black look, and this holo shows it dangling from a thread. Its name echoes Ariadne, the Greek myth heroine famous for a thread that led out of a maze."
+   "Artwork",
+   "Shin-ichi Yoshida illustrated this Ariados. Japanese numbering splits it in two, with the holo at 009/092 and a non-holo Rare parked next door at 008/092."
   ],
   [
-   "Japan",
-   "This is the later Unlimited print of the Japanese Town on No Map holo, so it has no 1st Edition logo. Same dot code, same holo art, just from the main print run."
+   "Variant",
+   "This is the Unlimited holo, minus the 1st Edition logo. Its art reached English players in Aquapolis as H3/H32, where the holo slipped up by printing 'defending Pokémon' in lowercase."
+  ],
+  [
+   "e-Reader",
+   "Feed the strip to an e-Reader and it reports card ID C-62. The non-holo version carries C-62-# instead, so even the machine knows which spider it is holding."
   ]
  ],
  "pop": [
