@@ -14,106 +14,334 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-08",
+   "g": "PSA 10",
+   "usd": 4000,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "PSA 10",
+   "usd": 3660,
+   "v": "Alt-reported Goldin (auction)"
+  },
+  {
+   "d": "2026-11-28",
+   "g": "BGS 10",
+   "usd": 3857,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-11-24",
    "g": "PSA 9",
-   "usd": 1275.0,
-   "v": "eBay"
+   "usd": 1275,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-23",
+   "g": "PSA 10",
+   "usd": 3800,
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-11-19",
    "g": "PSA 10",
-   "usd": 3950.0,
-   "v": "eBay"
+   "usd": 3950,
+   "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-10-26",
+   "d": "2026-11-17",
    "g": "PSA 10",
-   "usd": 3965.0,
-   "v": "Goldin"
+   "usd": 4250,
+   "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-09-21",
+   "d": "2026-11-16",
    "g": "PSA 10",
-   "usd": 5000.0,
-   "v": "eBay"
+   "usd": 3700,
+   "v": "Alt-reported eBay (best offer)"
   },
   {
-   "d": "2026-09-03",
+   "d": "2026-11-16",
+   "g": "CGC Pristine 10",
+   "usd": 3350,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-14",
    "g": "PSA 10",
-   "usd": 4950.0,
-   "v": "eBay"
+   "usd": 4050,
+   "v": "Alt-reported eBay (best offer)"
   },
   {
-   "d": "2026-08-10",
-   "g": "BGS 10 Black Label",
-   "usd": 25094.0,
-   "v": "Goldin"
-  },
-  {
-   "d": "2026-08-08",
+   "d": "2026-11-12",
    "g": "PSA 10",
-   "usd": 5200.0,
-   "v": "eBay"
+   "usd": 4200,
+   "v": "Alt-reported Alt (auction)"
   },
   {
-   "d": "2026-07-31",
+   "d": "2026-11-12",
    "g": "PSA 10",
-   "usd": 5000.0,
-   "v": "eBay"
+   "usd": 4000,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
   },
   {
-   "d": "2026-06-30",
-   "g": "PSA 10",
-   "usd": 5450.0,
-   "v": "eBay"
+   "d": "2026-11-12",
+   "g": "BGS Black Label 10",
+   "usd": 33095,
+   "v": "Alt-reported Alt (auction)"
   },
   {
-   "d": "2026-06-16",
+   "d": "2026-11-08",
    "g": "PSA 10",
-   "usd": 5100.0,
-   "v": "eBay"
+   "usd": 4663,
+   "v": "Alt-reported CardHobby (auction)"
   },
   {
-   "d": "2026-05-22",
+   "d": "2026-11-08",
    "g": "PSA 10",
-   "usd": 5200.0,
-   "v": "eBay"
+   "usd": 3750,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-11-04",
+   "g": "PSA 10",
+   "usd": 4774,
+   "v": "Alt-reported CardHobby (auction)"
+  },
+  {
+   "d": "2026-11-01",
+   "g": "PSA 10",
+   "usd": 4486,
+   "v": "Alt-reported CardHobby (auction)"
+  },
+  {
+   "d": "2026-11-01",
+   "g": "PSA 10",
+   "usd": 4442,
+   "v": "Alt-reported CardHobby (auction)"
+  },
+  {
+   "d": "2026-11-01",
+   "g": "PSA 10",
+   "usd": 3850,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-14",
+   "g": "BGS 9.5",
+   "usd": 1020,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-08-16",
+   "g": "BGS 10",
+   "usd": 5000,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-08-09",
+   "g": "BGS 10",
+   "usd": 5110,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-08-09",
+   "g": "BGS Black Label 10",
+   "usd": 25094,
+   "v": "Alt-reported Goldin (auction)"
+  },
+  {
+   "d": "2026-07-19",
+   "g": "BGS Black Label 10",
+   "usd": 21000,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-07-18",
+   "g": "CGC 9",
+   "usd": 1825,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-06-28",
+   "g": "BGS 10",
+   "usd": 4560,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-06-28",
+   "g": "BGS 10",
+   "usd": 4550,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-06-21",
+   "g": "CGC 10",
+   "usd": 3454,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-06-15",
+   "g": "PSA 9",
+   "usd": 2900,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-06-07",
+   "g": "BGS 10",
+   "usd": 8100,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-05-24",
+   "g": "BGS 10",
+   "usd": 5649,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-05-17",
+   "g": "PSA 9",
+   "usd": 2983,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-05-14",
+   "g": "BGS 10",
+   "usd": 5200,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-05-10",
+   "g": "BGS 9.5",
+   "usd": 3000,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-05-03",
+   "g": "PSA 8",
+   "usd": 2311,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-04-30",
+   "g": "CGC Pristine 10",
+   "usd": 5555,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-04-27",
+   "g": "BGS 10",
+   "usd": 5100,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-04-26",
+   "g": "BGS Black Label 10",
+   "usd": 25622,
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-04-25",
    "g": "PSA 9",
-   "usd": 2600.0,
-   "v": "eBay"
+   "usd": 2600,
+   "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-04-23",
-   "g": "PSA 10",
-   "usd": 5000.0,
-   "v": "eBay"
+   "d": "2026-04-25",
+   "g": "PSA 9",
+   "usd": 2399,
+   "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-04-09",
-   "g": "PSA 10",
-   "usd": 4600.0,
-   "v": "eBay"
+   "d": "2026-04-20",
+   "g": "CGC Pristine 10",
+   "usd": 15000,
+   "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-03-02",
-   "g": "PSA 10",
-   "usd": 4000.0,
-   "v": "eBay"
+   "d": "2026-04-16",
+   "g": "BGS 10",
+   "usd": 5500,
+   "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-03-02",
-   "g": "BGS 10 Pristine",
-   "usd": 4002.0,
-   "v": "Goldin"
+   "d": "2026-04-14",
+   "g": "BGS 10",
+   "usd": 4680,
+   "v": "Alt-reported eBay (best offer)"
   },
   {
-   "d": "2025-12-13",
-   "g": "PSA 10",
-   "usd": 3150.0,
-   "v": "eBay"
+   "d": "2026-04-12",
+   "g": "PSA 9",
+   "usd": 1830,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-04-03",
+   "g": "BGS 10",
+   "usd": 3250,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-03-29",
+   "g": "PSA 9",
+   "usd": 2510,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-03-22",
+   "g": "BGS 10",
+   "usd": 4800,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-03-11",
+   "g": "PSA 9",
+   "usd": 2500,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-03-03",
+   "g": "BGS 10",
+   "usd": 3600,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-03-01",
+   "g": "BGS 10",
+   "usd": 5520,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-03-01",
+   "g": "BGS 9.5",
+   "usd": 2400,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-02-08",
+   "g": "PSA 9",
+   "usd": 2000,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-01-05",
+   "g": "CGC Pristine 10",
+   "usd": 3500,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2025-12-24",
+   "g": "CGC Pristine 10",
+   "usd": 3060,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2025-12-14",
+   "g": "CGC Pristine 10",
+   "usd": 10500,
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2025-10-10",
@@ -171,9 +399,11 @@
   "Goldin",
   "Heritage"
  ],
- "sources": [],
+ "sources": [
+  "https://alt.xyz/itm/742b2ac1-69df-432a-9ae4-9959e316bbb6/sold"
+ ],
  "note": "BGS 10 Black Label $25,094 on 2026-08-10 (Goldin, price incl. premium) is more than 2x the next sale (BGS 10 Pristine $4,002), lot page not checked; Black Label is a rarer slab, so likely real. Korean, French and English Evolving Skies eBay rows left out. Set swept 2026-12-07: eBay per card (PSA search, all grades, offset 0, count==1 rows >= $50); Alt, Fanatics, Goldin, Heritage at set level plus Goldin/Heritage for Umbreon VMAX.",
- "asOf": "2026-12-07",
+ "asOf": "2026-12-12",
  "story": [
   [
    "Artist",
@@ -186,6 +416,108 @@
   [
    "English",
    "Its English twin is Evolving Skies 215/203, same Keiichiro Ito art."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   7869
+  ],
+  [
+   "PSA 9",
+   1091
+  ],
+  [
+   "PSA 8.5",
+   2
+  ],
+  [
+   "PSA 8",
+   170
+  ],
+  [
+   "PSA 7",
+   50
+  ],
+  [
+   "PSA 6",
+   54
+  ],
+  [
+   "PSA 5",
+   24
+  ],
+  [
+   "PSA 4",
+   5
+  ],
+  [
+   "PSA 3",
+   4
+  ],
+  [
+   "PSA 1",
+   1
+  ],
+  [
+   "PSA Authentic",
+   2
+  ],
+  [
+   "BGS 10",
+   247
+  ],
+  [
+   "BGS 9.5",
+   275
+  ],
+  [
+   "BGS 9",
+   31
+  ],
+  [
+   "BGS Black Label 10",
+   28
+  ],
+  [
+   "CGC 10",
+   97
+  ],
+  [
+   "CGC 9.5",
+   5
+  ],
+  [
+   "CGC 9",
+   46
+  ],
+  [
+   "CGC 8.5",
+   5
+  ],
+  [
+   "CGC 8",
+   5
+  ],
+  [
+   "CGC 7",
+   4
+  ],
+  [
+   "CGC 6",
+   1
+  ],
+  [
+   "CGC 5.5",
+   1
+  ],
+  [
+   "CGC 5",
+   1
+  ],
+  [
+   "CGC Pristine 10",
+   79
   ]
  ]
 }

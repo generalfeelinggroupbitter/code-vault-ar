@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 273005 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 273043 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -52330,13 +52330,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 10**: 2 sales, newest 2026-08-30 at $14
 
 ## 2021 Pokémon Japanese Eevee Heroes Umbreon VMAX #095/069 Alt Art
-`umbreon-vmax-japanese-eevee-heroes-alt-art-095` · checked 2026-12-07 · -
+`umbreon-vmax-japanese-eevee-heroes-alt-art-095` · checked 2026-12-12 · https://alt.xyz/itm/742b2ac1-69df-432a-9ae4-9959e316bbb6/sold
 
-- **PSA 10**: 19 sales, newest 2026-11-19 at $3,950
-- **PSA 9**: 3 sales, newest 2026-11-24 at $1,275
-- **PSA 8**: 1 sale, newest 2024-03-11 at $280
-- **BGS 10 Black Label**: 1 sale, newest 2026-08-10 at $25,094
-- **BGS 10 Pristine**: 1 sale, newest 2026-03-02 at $4,002
+- **PSA 10**: 21 sales, newest 2026-12-08 at $4,000
+- **PSA 9**: 10 sales, newest 2026-11-24 at $1,275
+- **PSA 8**: 2 sales, newest 2026-05-03 at $2,311
+- **CGC 10**: 1 sale, newest 2026-06-21 at $3,454
+- **CGC 9**: 1 sale, newest 2026-07-18 at $1,825
+- **BGS 10**: 15 sales, newest 2026-11-28 at $3,857
+- **BGS 9.5**: 3 sales, newest 2026-10-14 at $1,020
+- **BGS Black Label 10**: 4 sales, newest 2026-11-12 at $33,095
+- **CGC Pristine 10**: 6 sales, newest 2026-11-16 at $3,350
 
 ## 2021 Pokémon Japanese Eevee Heroes Vaporeon V #075/069 Alt Art
 `vaporeon-v-japanese-eevee-heroes-alt-art-075` · checked 2026-12-11 · https://alt.xyz/itm/91bebaaa-a839-48ee-942d-1c23e84f3cd7/sold
@@ -57076,11 +57080,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 1 sale, newest 2026-10-04 at $61
 
 ## Pokémon Japanese Diamond & Pearl Cry From The Mysterious Uxie Lv.X Holo
-`uxie-lv-x-japanese-diamond-pearl-cry-from-the-mysterious-holo` · checked 2026-12-08 · -
+`uxie-lv-x-japanese-diamond-pearl-cry-from-the-mysterious-holo` · checked 2026-12-12 · https://alt.xyz/itm/df80e93b-cb5d-4c1c-8117-a062e1861d83/sold
 
-- **PSA 10**: 9 sales, newest 2026-11-19 at $900
+- **PSA 10**: 7 sales, newest 2026-11-19 at $900
 - **PSA 9**: 5 sales, newest 2026-10-09 at $194
 - **PSA 8**: 2 sales, newest 2026-10-08 at $166
+- **PSA 6**: 2 sales, newest 2026-05-25 at $26
 
 ## Pokémon Japanese Diamond & Pearl Dawn Dash Leafeon Holo #158
 `leafeon-japanese-diamond-pearl-dawn-dash-holo-158` · checked 2026-12-10 · https://alt.xyz/itm/11a2c348-88f4-4dd5-bf7d-4d3dbd897b49/sold
