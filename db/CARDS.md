@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 290450 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 290631 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -41046,13 +41046,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1**: 1 sale, newest 2026-11-20 at $760
 
 ## 2005 Pokémon Japanese Mirage Forest Gold Star Regirock #059 Holo 1st Edition
-`regirock-japanese-mirage-forest-gold-star-1st-edition-059` · checked 2026-12-05 · -
+`regirock-japanese-mirage-forest-gold-star-1st-edition-059` · checked 2026-12-12 · https://alt.xyz/itm/34319253-1134-4f52-a594-ea6eeec3b12c/sold
 
-- **PSA 10**: 1 sale, newest 2025-11-25 at $3,000
-- **PSA 9**: 1 sale, newest 2026-09-10 at $2,051
-- **PSA 8**: 1 sale, newest 2026-10-21 at $2,099
-- **PSA 4**: 1 sale, newest 2025-12-20 at $471
-- **PSA 3**: 1 sale, newest 2026-11-16 at $750
+- **PSA 10**: 5 sales, newest 2026-10-15 at $57,156
+- **PSA 9**: 9 sales, newest 2026-09-30 at $2,500
+- **PSA 8**: 4 sales, newest 2026-11-17 at $2,500
+- **PSA 7**: 4 sales, newest 2026-11-29 at $1,675
+- **PSA 5**: 1 sale, newest 2026-11-03 at $1,500
+- **PSA 4**: 3 sales, newest 2026-04-15 at $1,370
+- **PSA 3**: 2 sales, newest 2026-11-15 at $750
+- **PSA 1**: 1 sale, newest 2026-08-10 at $980
 
 ## 2005 Pokémon Japanese Mirage Forest Gold Star Registeel #076 Holo 1st Edition
 `registeel-japanese-mirage-forest-gold-star-1st-edition-076` · checked 2026-12-05 · -
@@ -45350,21 +45353,36 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 4 sales, newest 2026-11-16 at $5,850
 
 ## 2006 Pokémon EX Legend Maker Registeel #92 Gold Star Holo
-`registeel-ex-legend-maker-gold-star-holo-92` · checked 2026-12-06 · eBay, Fanatics, Heritage
+`registeel-ex-legend-maker-gold-star-holo-92` · checked 2026-12-12 · eBay, Fanatics, Heritage, https://alt.xyz/itm/b8aec6d2-4a4e-4d24-8edc-f90b7687df19/sold
 
-- **PSA 10**: 1 sale, newest 2026-03-10 at $19,200
-- **PSA 9**: 3 sales, newest 2026-04-13 at $2,300
-- **PSA 8**: 1 sale, newest 2025-09-23 at $1,260
-- **PSA 7**: 8 sales, newest 2026-10-20 at $3,050
-- **PSA 6**: 5 sales, newest 2026-11-24 at $2,200
-- **PSA 5**: 2 sales, newest 2026-11-07 at $1,800
-- **PSA 4**: 1 sale, newest 2026-02-10 at $651
-- **PSA 3**: 1 sale, newest 2025-08-06 at $400
-- **CGC 10**: 3 sales, newest 2026-01-24 at $2,350
-- **CGC 9**: 2 sales, newest 2026-02-08 at $902
-- **CGC 8.5**: 1 sale, newest 2025-09-30 at $1,000
-- **BGS 9.5**: 1 sale, newest 2026-11-08 at $5,000
-- **CGC 1.5**: 1 sale, newest 2023-12-12 at $198
+- **PSA 10**: 13 sales, newest 2026-11-26 at $37,692
+- **PSA 9**: 17 sales, newest 2026-12-06 at $10,000
+- **PSA 8**: 10 sales, newest 2026-12-06 at $2,240
+- **PSA 7**: 17 sales, newest 2026-12-07 at $1,850
+- **PSA 6**: 17 sales, newest 2026-11-29 at $1,708
+- **PSA 5**: 16 sales, newest 2026-11-30 at $1,284
+- **PSA 4**: 15 sales, newest 2026-12-06 at $985
+- **PSA 3**: 11 sales, newest 2026-12-05 at $1,375
+- **PSA 2**: 10 sales, newest 2026-10-05 at $1,550
+- **PSA 1**: 8 sales, newest 2026-09-29 at $1,150
+- **CGC 10**: 18 sales, newest 2026-12-03 at $4,573
+- **CGC 9.5**: 3 sales, newest 2026-08-02 at $2,250
+- **CGC 9**: 7 sales, newest 2026-11-12 at $3,380
+- **CGC 8.5**: 2 sales, newest 2026-04-28 at $1,350
+- **CGC 8**: 1 sale, newest 2026-08-01 at $1,800
+- **CGC 7**: 1 sale, newest 2026-05-31 at $1,125
+- **BGS 9.5**: 2 sales, newest 2026-11-01 at $7,500
+- **BGS 9**: 2 sales, newest 2026-11-08 at $3,600
+- **BGS 8.5**: 1 sale, newest 2026-04-12 at $1,170
+- **BGS 8**: 1 sale, newest 2026-09-06 at $1,812
+- **BGS 7.5**: 1 sale, newest 2026-06-07 at $1,110
+- **CGC 1**: 2 sales, newest 2026-12-08 at $650
+- **CGC 1.5**: 2 sales, newest 2026-10-04 at $810
+- **CGC 3.5**: 2 sales, newest 2026-10-04 at $1,020
+- **CGC 5**: 2 sales, newest 2026-05-17 at $1,050
+- **CGC Pristine 10**: 2 sales, newest 2026-09-27 at $90,000
+- **PSA 8.5**: 3 sales, newest 2026-12-01 at $3,101
+- **TAG 5**: 1 sale, newest 2026-10-15 at $1,711
 
 ## 2006 Pokémon EX Legend Maker Roselia #42 Reverse Holo
 `roselia-ex-legend-maker-reverse-holo-42` · checked 2026-12-11 · eBay, Heritage, https://alt.xyz/itm/3a9b52d6-c7ad-4044-a453-b36de4521f23/sold

@@ -6621,3 +6621,5 @@ regigigas-japanese-diamond-pearl-regigigas-half-deck-holo | ONEREAD-DONE | 2026-
 regigigas-legends-awakened-15-holo | ONEREAD-DONE | 2026-12-12 | replaced 17 sales of the last 12 months with 23 from Alt; pop 26 grades
 regigigas-lv-x-japanese-collection-pack-holo-11 | ONEREAD-DONE | 2026-12-12 | replaced 127 sales of the last 12 months with 81 from Alt; pop 29 grades
 regirock-ex-legend-maker-gold-star-holo-91 | ONEREAD-DONE | 2026-12-12 | replaced 24 sales of the last 12 months with 213 from Alt; pop 48 grades
+regirock-japanese-mirage-forest-gold-star-1st-edition-059 | ONEREAD-DONE | 2026-12-12 | replaced 4 sales of the last 12 months with 28 from Alt; pop 19 grades
+registeel-ex-legend-maker-gold-star-holo-92 | ONEREAD-DONE | 2026-12-12 | replaced 18 sales of the last 12 months with 175 from Alt; pop 52 grades
