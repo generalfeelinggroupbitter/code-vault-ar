@@ -6255,3 +6255,5 @@ starmie-japanese-split-earth-holo-45 | ONEREAD-DONE | 2026-12-12 | replaced 2 sa
 steelix-japanese-wind-from-the-sea-holo-73 | ONEREAD-DONE | 2026-12-12 | replaced 11 sales of the last 12 months with 37 from Alt; pop 22 grades
 steves-beldum-sv-black-star-promo-207-holo | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 69 from Alt; pop 16 grades
 sudowoodo-japanese-wind-from-the-sea-1st-edition-holo-58 | ONEREAD-DONE | 2026-12-12 | replaced 5 sales of the last 12 months with 49 from Alt; pop 23 grades
+sudowoodo-japanese-wind-from-the-sea-holo-58 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 3 from Alt; pop 13 grades
+suicune-shining-fates-shiny-vault-sv022 | ONEREAD-DONE | 2026-12-12 | replaced 5 sales of the last 12 months with 82 from Alt; pop 22 grades

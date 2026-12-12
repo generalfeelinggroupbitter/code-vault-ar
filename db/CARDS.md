@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 272665 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 272744 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -27444,9 +27444,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8.5**: 2 sales, newest 2026-10-18 at $266
 
 ## 2002 Pokémon Japanese Wind from the Sea Sudowoodo #058 Holo (Unlimited)
-`sudowoodo-japanese-wind-from-the-sea-holo-58` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
+`sudowoodo-japanese-wind-from-the-sea-holo-58` · checked 2026-12-12 · Fanatics Collect, eBay (3-year), https://alt.xyz/itm/ac459a6a-a630-49ab-987c-6c2abf00df29/sold
 
-- **CGC 7.5**: 1 sale, newest 2026-11-02 at $55
+- **CGC 8**: 2 sales, newest 2026-12-06 at $103
+- **CGC 7.5**: 1 sale, newest 2026-11-01 at $55
 
 ## 2002 Pokémon Japanese Wind from the Sea Sudowoodo #058 Holo 1st Edition
 `sudowoodo-japanese-wind-from-the-sea-1st-edition-holo-58` · checked 2026-12-12 · Fanatics Collect, eBay (3-year), https://alt.xyz/itm/6d38f62b-fafa-4a97-9c97-635022716a86/sold
@@ -52600,9 +52601,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2026-10-25 at $14
 
 ## 2021 Pokémon Shining Fates Suicune #SV022/SV122 Shiny Vault Holo
-`suicune-shining-fates-shiny-vault-sv022` · checked 2026-12-06 · eBay (3-year)
+`suicune-shining-fates-shiny-vault-sv022` · checked 2026-12-12 · eBay (3-year), https://alt.xyz/itm/c04ba81d-b975-4cc2-a992-f66945b32a25/sold
 
-- **PSA 10**: 6 sales, newest 2026-10-29 at $255
+- **PSA 10**: 14 sales, newest 2026-11-29 at $220
+- **PSA 9**: 14 sales, newest 2026-11-16 at $39
+- **PSA 8**: 9 sales, newest 2026-11-29 at $18
+- **PSA 7**: 2 sales, newest 2026-12-07 at $12
+- **PSA 6**: 3 sales, newest 2026-09-28 at $11
+- **CGC 10**: 14 sales, newest 2026-11-30 at $50
+- **CGC 9.5**: 3 sales, newest 2026-06-01 at $16
+- **CGC 9**: 16 sales, newest 2026-11-28 at $24
+- **CGC 8.5**: 1 sale, newest 2025-12-28 at $16
+- **CGC 8**: 4 sales, newest 2026-11-29 at $12
+- **CGC Authentic**: 1 sale, newest 2026-08-02 at $11
+- **SGC 10**: 1 sale, newest 2026-02-05 at $90
+- **SGC 9**: 1 sale, newest 2026-10-25 at $30
 
 ## 2022 Pokémon Astral Radiance Beedrill V #161/189 Alternate Art
 `beedrill-v-astral-radiance-alt-art-161` · checked 2026-12-11 · eBay (3-year), Alt (90 days, set search), Fanatics Collect (set search), Heritage archive (set search), Goldin (set search, no results), https://alt.xyz/itm/40f94a52-4cca-44ad-bdc8-5df06bbb3e35/sold
