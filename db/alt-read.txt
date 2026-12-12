@@ -6860,3 +6860,5 @@ baltoy-ex-power-keepers-reverse-holo-44 | ONEREAD-DONE | 2026-12-13 | replaced 0
 blastoise-japanese-diamond-pearl-shining-darkness-holo | ONEREAD-DONE | 2026-12-13 | replaced 38 sales of the last 12 months with 40 from Alt; pop 13 grades
 camerupt-ex-crystal-guardians-holo-3 | ONEREAD-DONE | 2026-12-13 | replaced 0 sales of the last 12 months with 75 from Alt; pop 25 grades
 dialga-lv-x-japanese-dp-shining-darkness-1st-edition-holo | ONEREAD-DONE | 2026-12-13 | replaced 27 sales of the last 12 months with 32 from Alt; pop 15 grades
+dragapult-shining-fates-shiny-vault-sv062 | ONEREAD-DONE | 2026-12-13 | replaced 1 sales of the last 12 months with 46 from Alt; pop 18 grades
+flareon-gold-star-ex-power-keepers-holo-100 | ONEREAD-DONE | 2026-12-13 | replaced 33 sales of the last 12 months with 209 from Alt; pop 53 grades

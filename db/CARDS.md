@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 296156 verified sales. Updated 2026-12-13. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 296377 verified sales. Updated 2026-12-13. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -47531,19 +47531,42 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-09-13 at $10
 
 ## 2007 Pokémon EX Power Keepers Flareon Gold Star #100 Holo
-`flareon-gold-star-ex-power-keepers-holo-100` · checked 2026-12-06 · Heritage, eBay, Fanatics
+`flareon-gold-star-ex-power-keepers-holo-100` · checked 2026-12-13 · Heritage, eBay, Fanatics, https://alt.xyz/itm/54c0ae62-9a4e-4e82-82d0-c0cc89df547e/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-23 at $55,200
-- **PSA 9**: 10 sales, newest 2026-11-29 at $5,100
-- **PSA 8**: 3 sales, newest 2026-11-29 at $3,750
-- **PSA 7**: 5 sales, newest 2026-10-01 at $3,600
-- **PSA 6**: 4 sales, newest 2026-11-30 at $2,190
-- **PSA 5**: 11 sales, newest 2026-12-04 at $1,900
-- **PSA 4**: 8 sales, newest 2026-11-30 at $1,440
-- **PSA 2**: 1 sale, newest 2026-11-29 at $1,175
-- **CGC 9**: 2 sales, newest 2025-02-28 at $835
-- **CGC 8**: 1 sale, newest 2024-06-05 at $475
-- **BGS 8.5**: 1 sale, newest 2026-11-30 at $2,520
+- **PSA 10**: 12 sales, newest 2026-11-26 at $67,741
+- **PSA 9**: 19 sales, newest 2026-11-29 at $5,100
+- **PSA 8**: 16 sales, newest 2026-12-06 at $3,750
+- **PSA 7**: 18 sales, newest 2026-11-08 at $3,360
+- **PSA 6**: 14 sales, newest 2026-12-10 at $1,768
+- **PSA 5**: 19 sales, newest 2026-12-09 at $1,950
+- **PSA 4**: 16 sales, newest 2026-12-10 at $1,200
+- **PSA 3**: 15 sales, newest 2026-12-06 at $1,131
+- **PSA 2**: 15 sales, newest 2026-10-26 at $1,700
+- **PSA 1**: 16 sales, newest 2026-11-15 at $3,000
+- **CGC 10**: 6 sales, newest 2026-11-22 at $12,000
+- **CGC 9**: 4 sales, newest 2026-11-29 at $3,417
+- **CGC 8.5**: 4 sales, newest 2026-11-20 at $3,499
+- **CGC 8**: 4 sales, newest 2026-11-01 at $3,030
+- **BGS 9.5**: 1 sale, newest 2026-04-05 at $4,450
+- **BGS 9**: 7 sales, newest 2026-11-19 at $3,000
+- **BGS 8.5**: 7 sales, newest 2026-11-29 at $2,520
+- **BGS 8**: 3 sales, newest 2026-06-11 at $2,220
+- **BGS 5.5**: 1 sale, newest 2026-06-10 at $950
+- **BGS 6.5**: 2 sales, newest 2026-10-18 at $1,951
+- **BGS 7**: 1 sale, newest 2026-12-02 at $2,994
+- **BGS 7.5**: 4 sales, newest 2026-12-11 at $2,275
+- **CGC 1**: 1 sale, newest 2026-12-08 at $726
+- **CGC 3**: 1 sale, newest 2026-04-20 at $620
+- **CGC 3.5**: 1 sale, newest 2026-03-09 at $675
+- **CGC 5**: 4 sales, newest 2026-11-16 at $1,600
+- **CGC 5.5**: 2 sales, newest 2026-08-23 at $1,424
+- **CGC 6**: 1 sale, newest 2026-09-04 at $1,600
+- **CGC 6.5**: 1 sale, newest 2026-05-13 at $1,500
+- **CGC 7.5**: 1 sale, newest 2026-12-06 at $1,446
+- **PSA 1.5**: 1 sale, newest 2026-06-09 at $1,395
+- **PSA 8.5**: 4 sales, newest 2026-07-06 at $4,500
+- **PSA Authentic**: 1 sale, newest 2026-12-05 at $596
+- **TAG 4**: 1 sale, newest 2026-09-24 at $1,260
 
 ## 2007 Pokémon EX Power Keepers Flygon ex #94 Holo
 `flygon-ex-ex-power-keepers-holo-94` · checked 2026-12-10 · Heritage, eBay, Fanatics, https://alt.xyz/itm/048fa35d-98a6-482c-ba54-b53093bc945f/sold
@@ -54537,9 +54560,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 16 sales, newest 2026-10-29 at $83
 
 ## 2021 Pokémon Shining Fates Dragapult #SV062/SV122 Shiny Vault Holo
-`dragapult-shining-fates-shiny-vault-sv062` · checked 2026-12-06 · eBay (3-year)
+`dragapult-shining-fates-shiny-vault-sv062` · checked 2026-12-13 · eBay (3-year), https://alt.xyz/itm/33877f72-8afd-4596-8854-405dc989f486/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-24 at $162
+- **PSA 10**: 9 sales, newest 2026-10-24 at $162
+- **PSA 9**: 10 sales, newest 2026-10-30 at $28
+- **PSA 6**: 1 sale, newest 2026-03-29 at $15
+- **CGC 10**: 5 sales, newest 2026-10-30 at $30
+- **CGC 9.5**: 3 sales, newest 2026-05-23 at $46
+- **CGC 9**: 10 sales, newest 2026-10-30 at $18
+- **CGC 8.5**: 1 sale, newest 2026-10-25 at $7
+- **CGC 8**: 3 sales, newest 2026-11-03 at $16
+- **CGC Authentic**: 4 sales, newest 2026-01-28 at $26
 
 ## 2021 Pokémon Shining Fates Eternatus V #SV121/SV122 Shiny Vault Holo
 `eternatus-v-shining-fates-shiny-vault-sv121` · checked 2026-12-10 · eBay (3-year), https://alt.xyz/itm/535145c6-9e33-4824-a91f-38036d770fea/sold
