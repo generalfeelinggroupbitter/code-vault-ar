@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 286654 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 286761 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -49368,20 +49368,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-09-12 at $102
 
 ## 2008 Pokémon Diamond & Pearl Majestic Dawn Moltres #10 Holo
-`moltres-majestic-dawn-holo-10` · checked 2026-12-08 · -
+`moltres-majestic-dawn-holo-10` · checked 2026-12-12 · https://alt.xyz/itm/b152081b-9c51-46fd-ac00-2ae25e0913c8/sold
 
 - **PSA 10**: 9 sales, newest 2026-10-22 at $35,052
-- **PSA 9**: 20 sales, newest 2026-12-06 at $824
-- **PSA 8**: 20 sales, newest 2026-12-02 at $262
-- **PSA 7**: 2 sales, newest 2025-10-26 at $40
-- **PSA 6**: 3 sales, newest 2026-11-14 at $170
+- **PSA 9**: 19 sales, newest 2026-12-06 at $824
+- **PSA 8**: 18 sales, newest 2026-11-24 at $310
+- **PSA 7**: 5 sales, newest 2026-08-27 at $45
+- **PSA 6**: 7 sales, newest 2026-11-14 at $170
 - PSA 5: *none found*
-- **PSA 1**: 1 sale, newest 2026-02-15 at $52
+- **PSA 2**: 1 sale, newest 2026-06-30 at $25
+- **PSA 1**: 3 sales, newest 2026-11-23 at $60
 - **CGC 9.5**: 1 sale, newest 2026-04-04 at $185
 - **CGC 9**: 3 sales, newest 2026-11-21 at $300
 - **CGC 8.5**: 6 sales, newest 2026-11-26 at $80
 - **CGC 8**: 4 sales, newest 2026-11-25 at $78
+- **CGC 7**: 1 sale, newest 2026-01-10 at $29
 - **BGS 8**: 1 sale, newest 2026-10-03 at $150
+- **CGC 5.5**: 1 sale, newest 2026-08-02 at $17
+- **CGC 6**: 1 sale, newest 2025-12-21 at $24
+- **CGC 6.5**: 2 sales, newest 2026-06-27 at $26
+- **CGC 7.5**: 1 sale, newest 2026-11-25 at $53
+- **CGC Authentic**: 2 sales, newest 2026-05-28 at $25
 
 ## 2008 Pokémon Diamond & Pearl Majestic Dawn Porygon-Z Lv.X Holo #100
 `porygon-z-lv-x-majestic-dawn-100-holo` · checked 2026-12-08 · -
@@ -56550,9 +56557,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 2 sales, newest 2026-07-10 at $40
 
 ## 2023 Pokémon Paradox Rift Morpeko #206 Illustration Rare
-`morpeko-paradox-rift-illustration-rare-206` · checked 2026-12-07 · -
+`morpeko-paradox-rift-illustration-rare-206` · checked 2026-12-12 · https://alt.xyz/itm/04905c82-0c53-458e-b4ff-56ff86da62a1/sold
 
-- **PSA 10**: 1 sale, newest 2025-05-28 at $119
+- **PSA 10**: 17 sales, newest 2026-12-09 at $210
+- **PSA 9**: 16 sales, newest 2026-12-11 at $60
+- **PSA 8**: 14 sales, newest 2026-11-21 at $38
+- **PSA 7**: 2 sales, newest 2026-07-20 at $49
+- **PSA 5**: 1 sale, newest 2026-07-01 at $40
+- **CGC 10**: 16 sales, newest 2026-12-07 at $81
+- **CGC 9.5**: 3 sales, newest 2026-09-06 at $46
+- **CGC 9**: 11 sales, newest 2026-11-15 at $37
+- **CGC 8.5**: 2 sales, newest 2026-09-25 at $36
+- **CGC 8**: 1 sale, newest 2026-03-13 at $23
+- **CGC 7**: 1 sale, newest 2026-06-01 at $29
+- **BGS 9.5**: 3 sales, newest 2026-12-07 at $66
+- **BGS 9**: 1 sale, newest 2026-03-04 at $27
+- **CGC 6.5**: 1 sale, newest 2026-10-05 at $24
+- **CGC Pristine 10**: 4 sales, newest 2026-10-01 at $365
 
 ## 2023 Pokémon Paradox Rift Roaring Moon ex #251 Special Illustration Rare
 `roaring-moon-ex-paradox-rift-special-illustration-rare-251` · checked 2026-12-07 · -
