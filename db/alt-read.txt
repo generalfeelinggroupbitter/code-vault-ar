@@ -6462,3 +6462,18 @@ iron-valiant-ex-sar-japanese-future-flash-89 | ONEREAD-DONE | 2026-12-12 | repla
 jasmine-s-gaze-surging-sparks-special-illustration-rare-245 | ONEREAD-DONE | 2026-12-12 | replaced 0 sales of the last 12 months with 81 from Alt; pop 26 grades
 jolteon-ex-prismatic-evolutions-special-illustration-rare-153 | ONEREAD-DONE | 2026-12-12 | replaced 34 sales of the last 12 months with 166 from Alt; pop 31 grades
 jolteon-japanese-world-champions-pack-gold-star-1st-edition-027 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 26 from Alt; pop 30 grades
+garchomp-ex-ur-gold-japanese-raging-surf-90 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: 2023 Pokemon Scarlet and Violet Raging Surf Japanese Ultra Rare Garchomp Ex #90 (x2)
+garchomp-lv-x-japanese-moonlit-pursuit-holo | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
+gengar-bandai-carddass-vending-1996-green-prism | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
+gengar-bandai-carddass-vending-1996-red-prism | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: 1996 Pokemon Bandai Carddass Vending Japanese Green Prism Gengar #94 (x3)
+gengar-ex-fa-japanese-wild-force-88 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
+giratina-vstar-japanese-lost-abyss-gold-ur-125 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
+gliscor-lv-x-japanese-diamond-pearl-heatran-half-deck-holo | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
+golem-bandai-carddass-vending-1996-green-prism-76 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: 1996 Pokemon Bandai Carddass Vending Japanese Prism Golem #76 (x3, no colour)
+grey-star-jigglypuff-corocoro-comics-promo-glossy-039 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: 1999 Pokemon Promo Japanese English Grey Star Hyper Corocoro Spring Issue Glossy Jigglypuff #39
+happiny-pop-series-8-holo-14 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: 2008 Pokemon Organized Play Series 8 Happiny #14 (x2) / 2008 Pokemon Pop Series 8 Happiny #14
+houndoom-ar-japanese-night-wanderer-66 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
+infernape-4-lv-x-japanese-half-deck-1st-edition-holo-4 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
+infernape-lv-x-japanese-diamond-pearl-space-time-creation-1st-edition-holo | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
+jet-energy-gold-japanese-paradise-dragona-94 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
+jigglypuff-corocoro-comics-promo-glossy-039 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
