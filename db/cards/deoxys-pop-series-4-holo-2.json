@@ -24,76 +24,10 @@
  "certs": {},
  "sales": [
   {
-   "d": "2026-11-29",
-   "g": "PSA 9",
-   "usd": 3050.0,
-   "v": "Alt (auction)"
-  },
-  {
-   "d": "2026-10-16",
-   "g": "PSA 3",
-   "usd": 112.5,
-   "v": "eBay (auction)"
-  },
-  {
-   "d": "2026-10-06",
-   "g": "PSA 9",
-   "usd": 4999.99,
-   "v": "eBay (buy now)"
-  },
-  {
-   "d": "2026-10-06",
-   "g": "PSA 9",
-   "usd": 6000.0,
-   "v": "eBay (buy now)"
-  },
-  {
-   "d": "2026-09-01",
-   "g": "PSA 9",
-   "usd": 2000.0,
-   "v": "eBay (buy now)"
-  },
-  {
-   "d": "2026-08-19",
-   "g": "PSA 1",
-   "usd": 90.0,
-   "v": "eBay (auction)"
-  },
-  {
-   "d": "2026-08-07",
-   "g": "PSA 5",
-   "usd": 75.0,
-   "v": "eBay (auction)"
-  },
-  {
-   "d": "2026-08-05",
-   "g": "PSA 1",
-   "usd": 110.67,
-   "v": "eBay (buy now)"
-  },
-  {
-   "d": "2026-06-18",
-   "g": "PSA 9",
-   "usd": 1464.0,
-   "v": "Goldin (auction)"
-  },
-  {
-   "d": "2026-06-15",
-   "g": "PSA 8",
-   "usd": 398.0,
-   "v": "Goldin (auction)"
-  },
-  {
-   "d": "2026-05-24",
-   "g": "PSA 7",
-   "usd": 325.0,
-   "v": "eBay (auction)"
-  },
-  {
-   "d": "2026-04-28",
-   "g": "PSA 1",
-   "usd": 120.0,
-   "v": "eBay (buy now)"
+   "d": "2026-03-26",
+   "g": "TAG",
+   "usd": 88,
+   "v": "Alt-reported Alt (auction)"
   },
   {
    "d": "2025-03-20",
@@ -109,7 +43,7 @@
   "Heritage",
   "eBay"
  ],
- "asOf": "2026-12-05",
+ "asOf": "2026-12-12",
  "story": [
   [
    "Print",
@@ -122,6 +56,15 @@
   [
    "Set",
    "Booster artwork features Deoxys, set ran August 2006 to March 2007 with 17 cards."
+  ]
+ ],
+ "sources": [
+  "https://alt.xyz/itm/e223404a-c271-466e-824d-44289880e0e1/sold"
+ ],
+ "pop": [
+  [
+   "TAG 6",
+   1
   ]
  ]
 }
