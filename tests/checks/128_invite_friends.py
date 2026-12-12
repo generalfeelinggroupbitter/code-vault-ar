@@ -5,6 +5,10 @@ TITLE = "Referrals: a share link remembers who invited you, and the plans page s
 
 
 def run(w):
+    # start from a plain Free bob (earlier checks may have left bob on Creator/Unlimited or without his Code Name)
+    sb = w.bench.sb; sb.db["code_redemptions"] = [r for r in sb.db.setdefault("code_redemptions", []) if r.get("user_id") != w.bob.uid]
+    pg0 = w.bob.go("tests/blank.html", 300)
+    pg0.evaluate("['cv.plan','cv.planUntil','cv.planCheck','cv.ref'].forEach((k) => localStorage.removeItem(k)); const me = JSON.parse(localStorage.getItem('cv.social.me') || '{}'); me.code = 'bob'; me.onboarded = true; localStorage.setItem('cv.social.me', JSON.stringify(me));")
     pg = w.bob.go("index.html?ref=alice", 2500)
     r = pg.evaluate("JSON.parse(localStorage.getItem('cv.ref') || 'null')")
     assert r and r.get("code") == "alice", "the invite link didn't remember who invited bob: " + str(r)

@@ -6,6 +6,10 @@ A = "aaaaaaaa-0000-0000-0000-00000000000a"; B = "bbbbbbbb-0000-0000-0000-0000000
 
 
 def run(w):
+    # start from a plain Free bob (earlier checks may have left bob on Creator/Unlimited or without his Code Name)
+    sb = w.bench.sb; sb.db["code_redemptions"] = [r for r in sb.db.setdefault("code_redemptions", []) if r.get("user_id") != w.bob.uid]
+    pg0 = w.bob.go("tests/blank.html", 300)
+    pg0.evaluate("['cv.plan','cv.planUntil','cv.planCheck','cv.ref'].forEach((k) => localStorage.removeItem(k)); const me = JSON.parse(localStorage.getItem('cv.social.me') || '{}'); me.code = 'bob'; me.onboarded = true; localStorage.setItem('cv.social.me', JSON.stringify(me));")
     pg = w.bob.go("hub.html#me", 3500)
     row = pg.query_selector(".setrow.planrow")
     assert row and "Subscription plans" in row.inner_text(), "the Code Name row isn't called 'Subscription plans'"

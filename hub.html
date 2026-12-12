@@ -751,14 +751,12 @@ function renderCodebase(main) {
   }
   const crew = myCrew().map((c) => INDEX.find((p) => p.code === c)).filter(Boolean);
   const h = el("div", "sec"); h.append(el("span", "", "Your crew · " + crew.length)); main.append(h);
-  if (!crew.length) main.append(el("div", "empty", "Your crew is empty. Add someone below, or search a Code Name."));
+  if (!crew.length) main.append(el("div", "empty", "Your crew is empty. Search a Code Name above to add a friend."));
   crew.forEach((p) => main.append(rowFor(p)));
   const sent = mySent().map((c) => INDEX.find((p) => p.code === c)).filter(Boolean);
   if (sent.length) { main.append(el("div", "sec", "Requests you sent")); sent.forEach((p) => main.append(rowFor(p, btn("mini ghost", "Cancel", () => { unfollowLive(p.code); store.set("sent", mySent().filter((c) => c !== p.code)); toast("Request cancelled"); })))); }
-  main.append(el("div", "sec", "Public vaults"));
-  const pub = INDEX.filter((p) => p.kind === "collector" && p.visibility === "public" && !inCrew(p.code));
-  if (!pub.length) main.append(el("div", "empty", "You follow every public vault. Check Code Red for creators."));
-  pub.forEach((p) => main.append(rowFor(p, btn("mini", "+ Add to crew", () => follow(p.code)))));
+  // 12 Dec 2026 (owner: "They shouldn't be able to see crews that they're not friends with ... everything should be empty from the start"):
+  // no list of other people's vaults here any more; you find someone by searching their Code Name.
 }
 
 /* ---------- friends (your Crew): add, accept or deny, cancel, remove ---------- */
@@ -894,11 +892,7 @@ function renderMyBases(main) {
 function basesBody(main) {   // your bases (or picks for you), then Create / Enter a key
   const mine = allBases().filter(isMember);
   if (!mine.length) {
-    const pk = pickedBases().slice(0, 3);
-    if (pk.length) {   // first visit: introduce public bases that fit what you collect
-      const w = el("div", "welcome"); w.append(el("b", "", "Welcome to Code Base 👋"), el("p", "", "Clubs for what you collect. Tap + to join."));
-      const g = el("div", "pickgrp"); g.append(el("div", "pickhd", "✨ Picked for you")); pk.forEach((b) => g.append(joinRow(b, render))); main.append(w, g);
-    } else main.append(el("div", "empty", "No bases yet. Try Discover."));
+    main.append(el("div", "empty", "No bases yet. Create one, enter a key, or search in Discover."));   // 12 Dec (owner): starts empty
   }
   mine.forEach((b) => main.append(baseRow(b)));
   const two = el("div", "two"), mk = el("button", "big", "+ Create"), ky = el("button", "big ghost", "Enter a key"); mk.type = ky.type = "button";
@@ -914,10 +908,10 @@ function renderDiscover(main) {
   const draw = () => {
     list.textContent = ""; const t = q.value.trim().toLowerCase(), hit = keyMatch(q.value);
     if (hit) { list.append(el("div", "sec", "Private base found")); const j = el("button", "mini", isMember(hit) ? "Open" : "Join with key"); j.type = "button"; j.addEventListener("click", (e) => { e.stopPropagation(); if (!isMember(hit)) joinBase(hit); go("b/" + hit.id); }); list.append(baseRow(hit, j)); }
-    const pk = t ? [] : pickedBases().slice(0, 3), seen = new Set(pk.map((b) => b.id));
-    if (pk.length) { const g = el("div", "pickgrp"); g.append(el("div", "pickhd", "✨ Picked for you")); pk.forEach((b) => g.append(joinRow(b, draw))); list.append(g); }
-    const pub = allBases().filter((b) => b.visibility === "public" && !seen.has(b.id) && (!t || b.name.toLowerCase().includes(t) || (b.about || "").toLowerCase().includes(t)));
-    list.append(el("div", "sec", pk.length ? "More public bases" : "Public bases"));
+    // 12 Dec 2026 (owner: "everything should be empty from the start"): nothing is listed until you search
+    if (!t) { if (!hit) list.append(el("div", "empty", "Search for a public base by name, or paste a key to join a private one.")); return; }
+    const pub = allBases().filter((b) => b.visibility === "public" && (b.name.toLowerCase().includes(t) || (b.about || "").toLowerCase().includes(t)));
+    list.append(el("div", "sec", "Public bases"));
     if (!pub.length) list.append(el("div", "empty", "No public base like that yet. Create one!"));
     pub.forEach((b) => {
       let extra;
@@ -1696,7 +1690,7 @@ function renderMessages(main) {
     r.append(avatar(p), tx, nu ? el("span", "badge", String(nu)) : el("span", "tag", new Date(last.at).toLocaleDateString("en-GB", { day: "numeric", month: "short" })));
     r.addEventListener("click", () => go("dm/" + code)); main.append(r);
   });
-  const can = INDEX.filter((p) => canMessage(p) && !th.some((t) => t.code === p.code));
+  const can = INDEX.filter((p) => inCrew(p.code) && canMessage(p) && !th.some((t) => t.code === p.code));   // 12 Dec (owner): only your crew, never strangers
   if (can.length) {
     main.append(el("div", "sec", "Start a chat"));
     can.forEach((p) => { const r = rowFor(p, el("span", "plus", "✉︎")); r.addEventListener("click", (e) => { e.stopImmediatePropagation(); go("dm/" + p.code); }, true); main.append(r); });
