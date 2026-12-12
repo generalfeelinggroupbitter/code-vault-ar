@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 286062 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 286096 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -49192,15 +49192,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 2 sales, newest 2026-02-09 at $175
 
 ## 2008 Pokémon Diamond & Pearl Legends Awakened Mewtwo Lv.X #144 Holo
-`mewtwo-lv-x-legends-awakened-144-holo` · checked 2026-12-08 · -
+`mewtwo-lv-x-legends-awakened-144-holo` · checked 2026-12-12 · https://alt.xyz/itm/38e8a160-ebbf-41da-8c34-0a80cb6ec6b9/sold
 
 - **PSA 10**: 5 sales, newest 2026-10-25 at $78,000
-- **PSA 9**: 24 sales, newest 2026-12-06 at $2,880
-- **PSA 8**: 34 sales, newest 2026-11-22 at $780
+- **PSA 9**: 16 sales, newest 2026-12-06 at $2,880
+- **PSA 8**: 16 sales, newest 2026-11-22 at $780
+- **PSA 7**: 15 sales, newest 2026-12-07 at $480
+- **PSA 6**: 13 sales, newest 2026-11-21 at $366
+- **PSA 5**: 3 sales, newest 2026-10-13 at $415
+- **PSA 4**: 1 sale, newest 2026-05-17 at $115
+- **PSA 3**: 1 sale, newest 2026-11-22 at $105
+- **PSA 2**: 1 sale, newest 2026-05-01 at $99
+- **PSA 1**: 14 sales, newest 2026-11-14 at $203
 - **CGC 9**: 1 sale, newest 2026-07-04 at $949
 - **CGC 8.5**: 3 sales, newest 2026-11-24 at $700
-- **CGC 8**: 5 sales, newest 2026-11-22 at $307
+- **CGC 8**: 6 sales, newest 2026-11-22 at $307
+- **CGC 7**: 2 sales, newest 2026-11-08 at $325
+- **BGS 9.5**: 2 sales, newest 2026-12-07 at $6,000
 - **BGS 9**: 5 sales, newest 2026-10-29 at $1,771
+- **BGS 8.5**: 2 sales, newest 2026-11-29 at $649
+- **BGS 7**: 1 sale, newest 2026-07-27 at $200
+- **CGC 3**: 2 sales, newest 2026-10-16 at $159
+- **CGC 4.5**: 1 sale, newest 2026-08-30 at $62
 
 ## 2008 Pokémon Diamond & Pearl Legends Awakened Prerelease Staff #130 Buck's Training
 `buck-s-training-legends-awakened-prerelease-staff-130` · checked 2026-12-11 · https://alt.xyz/itm/c77d4dc6-8bba-420f-baac-234bd1f69c3c/sold
@@ -49769,9 +49782,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 5 sales, newest 2026-10-11 at $1,530
 
 ## 2008 Pokémon Japanese Diamond & Pearl Regigigas Half Deck Mewtwo Lv.X Holo
-`mewtwo-lv-x-japanese-diamond-pearl-regigigas-half-deck-holo` · checked 2026-12-07 · -
+`mewtwo-lv-x-japanese-diamond-pearl-regigigas-half-deck-holo` · checked 2026-12-12 · https://alt.xyz/itm/48b0dee4-ed13-4936-b0a3-349ca24e66e9/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-04 at $1,670
+- **CGC 8**: 1 sale, newest 2026-07-19 at $70
+- **CGC 4.5**: 1 sale, newest 2026-07-26 at $32
+- **CGC 6**: 1 sale, newest 2026-07-26 at $41
+- **CGC Pristine 10**: 4 sales, newest 2026-12-06 at $1,380
 
 ## 2008 Pokémon Japanese Diamond & Pearl Regigigas Half Deck Regigigas Holo
 `regigigas-japanese-diamond-pearl-regigigas-half-deck-holo` · checked 2026-12-08 · -

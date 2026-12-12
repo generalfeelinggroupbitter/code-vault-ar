@@ -6545,3 +6545,5 @@ mewtwo-bandai-carddass-vending-1996-prism-150 | ONEREAD-DONE | 2026-12-12 | repl
 mewtwo-ex-holon-phantoms-gold-star-103 | ONEREAD-DONE | 2026-12-12 | replaced 20 sales of the last 12 months with 245 from Alt; pop 51 grades
 mewtwo-lv-x-japanese-collection-pack-holo-6 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 109 from Alt; pop 33 grades
 mewtwo-lv-x-japanese-diamond-pearl-regigigas-half-deck-1st-edition-holo | ONEREAD-DONE | 2026-12-12 | replaced 96 sales of the last 12 months with 76 from Alt; pop 26 grades
+mewtwo-lv-x-japanese-diamond-pearl-regigigas-half-deck-holo | ONEREAD-DONE | 2026-12-12 | replaced 6 sales of the last 12 months with 7 from Alt; pop 13 grades
+mewtwo-lv-x-legends-awakened-144-holo | ONEREAD-DONE | 2026-12-12 | replaced 77 sales of the last 12 months with 110 from Alt; pop 40 grades

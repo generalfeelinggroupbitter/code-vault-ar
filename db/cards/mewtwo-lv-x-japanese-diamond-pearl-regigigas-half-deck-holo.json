@@ -14,47 +14,55 @@
  "certs": {},
  "sales": [
   {
-   "d": "2026-12-04",
-   "g": "PSA 10",
-   "usd": 1670.0,
-   "v": "eBay"
+   "d": "2026-12-06",
+   "g": "CGC Pristine 10",
+   "usd": 1380,
+   "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-11-29",
-   "g": "PSA 10",
-   "usd": 2000.0,
-   "v": "eBay"
+   "d": "2026-07-26",
+   "g": "CGC 6",
+   "usd": 41,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
   },
   {
-   "d": "2026-11-28",
-   "g": "PSA 10",
-   "usd": 1205.0,
-   "v": "eBay"
+   "d": "2026-07-26",
+   "g": "CGC 4.5",
+   "usd": 32,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
   },
   {
-   "d": "2026-11-08",
-   "g": "PSA 10",
-   "usd": 2500.0,
-   "v": "eBay"
+   "d": "2026-07-19",
+   "g": "CGC 8",
+   "usd": 70,
+   "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-11-05",
-   "g": "PSA 10",
-   "usd": 2799.99,
-   "v": "eBay"
+   "d": "2026-06-11",
+   "g": "CGC Pristine 10",
+   "usd": 1499,
+   "v": "Alt-reported eBay (best offer)"
   },
   {
-   "d": "2026-10-21",
-   "g": "PSA 10",
-   "usd": 2950.0,
-   "v": "eBay"
+   "d": "2026-05-03",
+   "g": "CGC Pristine 10",
+   "usd": 1036,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-03-02",
+   "g": "CGC Pristine 10",
+   "usd": 490,
+   "v": "Alt-reported eBay (auction)"
   }
  ],
  "searched": [
   "eBay"
  ],
- "sources": [],
- "asOf": "2026-12-07",
+ "sources": [
+  "https://alt.xyz/itm/48b0dee4-ed13-4936-b0a3-349ca24e66e9/sold"
+ ],
+ "asOf": "2026-12-12",
  "story": [
   [
    "Release",
@@ -71,6 +79,60 @@
   [
    "Variant",
    "Shizurow also drew a different Mewtwo LV.X for the 2008 Fall Collector's Tins. That promo stayed English-only until Japan's Mewtwo LV.X Collection Pack in April 2009."
+  ]
+ ],
+ "pop": [
+  [
+   "CGC 10",
+   7
+  ],
+  [
+   "CGC 9.5",
+   2
+  ],
+  [
+   "CGC 9",
+   8
+  ],
+  [
+   "CGC 8.5",
+   4
+  ],
+  [
+   "CGC 8",
+   6
+  ],
+  [
+   "CGC 7.5",
+   5
+  ],
+  [
+   "CGC 7",
+   1
+  ],
+  [
+   "CGC 6.5",
+   5
+  ],
+  [
+   "CGC 6",
+   6
+  ],
+  [
+   "CGC 5",
+   2
+  ],
+  [
+   "CGC 4.5",
+   2
+  ],
+  [
+   "CGC 3.5",
+   1
+  ],
+  [
+   "CGC Pristine 10",
+   2
   ]
  ]
 }
