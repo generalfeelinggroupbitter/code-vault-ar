@@ -95,9 +95,10 @@
   }
 
   let busy = null;
-  async function push() { if (busy) return busy; busy = (async () => { const a = await session(); if (!a) return; try { await pushProfile(a); await pushSlabs(a); } catch (e) {} })().finally(() => (busy = null)); return busy; }
+  async function push() { if (busy) return busy; busy = (async () => { await claimed; const a = await session(); if (!a) return; if (owner() !== uidOf(a)) return;   /* never upload a copy that isn't this account's */ try { await pushProfile(a); await pushSlabs(a); } catch (e) {} })().finally(() => (busy = null)); return busy; }
   async function pullAll() {   // right after signing in: your account's profile and vault come to this phone
     const a = await session(); if (!a) return { profile: null, added: 0 };
+    try { localStorage.setItem(OWN, uidOf(a)); } catch (e) {}   // this phone's copy now belongs to this account
     let profile = null, added = 0; try { profile = await pullProfile(a); } catch (e) {} try { added = await pullSlabs(a); } catch (e) {}
     return { profile, added };
   }
@@ -111,7 +112,8 @@
   const bak = () => new Promise((res, rej) => { const r = indexedDB.open("codevault-bak", 1); r.onupgradeneeded = () => r.result.createObjectStore("acct", { keyPath: "uid" }); r.onsuccess = () => res(r.result); r.onerror = () => rej(r.error); });
   const bakOp = async (mode, fn) => { const db = await bak(); return new Promise((res) => { const t = db.transaction("acct", mode), st = t.objectStore("acct"), q = fn(st); t.oncomplete = () => res(q && q.result); t.onerror = () => res(null); }); };
   const idbClear = async () => { const db = await idb(); return new Promise((res) => { const t = db.transaction("slabs", "readwrite"); t.objectStore("slabs").clear(); t.oncomplete = res; t.onerror = res; }); };
-  const MINE = (k) => SYNC_KEYS(k) || k.startsWith("cv.vlist") || k === "cv.plan" || k === "cv.planUntil" || k === "cv.planCheck" || k === "cv.ref";
+  const MINE = (k) => SYNC_KEYS(k) || k.startsWith("cv.vlist") || k === "cv.plan" || k === "cv.planUntil" || k === "cv.planCheck" || k === "cv.ref" ||
+    k === "cvar.lastScan" || k === "cvar.current" || k === "cv.passkey" || k === "cv.faceAsked" || k === "cv.vendor" || k === "cv.case.seenNewest";   // 12 Dec privacy sweep: last scan, Face ID link, vendor %
   // 12 Dec 19:29 (owner: "there is already an uploaded slab"): the AR photo gallery on this phone belongs to an account too
   const gdb = () => new Promise((res, rej) => { const r = indexedDB.open("codevault-gallery", 1); r.onupgradeneeded = () => r.result.createObjectStore("posts", { keyPath: "id" }); r.onsuccess = () => res(r.result); r.onerror = () => rej(r.error); });
   const gAll = async () => { const d = await gdb(); return new Promise((res) => { const q = d.transaction("posts", "readonly").objectStore("posts").getAll(); q.onsuccess = () => res(q.result || []); q.onerror = () => res([]); }); };
@@ -135,6 +137,20 @@
   // 12 Dec 2026 (owner: the slab showed "Add a card photo" in the iPhone app): when the phone's own copy of a photo can't be opened,
   // fetch the copy saved online for your account (same photo, uploaded when the slab synced).
   async function photo(id, side) { const a = await session(); if (!a) return null; try { return await downPhoto(a, photoPath(uidOf(a), id, side)); } catch (e) { return null; } }
+  // 12 Dec 2026 19:45 (owner still saw the old Mawile, gallery photo and vendor deals in @applereview): those reached the phone
+  // BEFORE the switch fix, so the phone thought they were this account's. Now every phone's copy is stamped with the account it
+  // belongs to (cv.data.owner). On opening, a copy stamped for another account, or not stamped at all (from before today), is put
+  // aside, and the signed-in account's own vault, profile and settings come back from the server. Nothing is deleted: a set-aside
+  // copy returns if its account signs in here again.
+  const OWN = "cv.data.owner", owner = () => { try { return localStorage.getItem(OWN); } catch (e) { return null; } };
+  async function claim() {
+    if (/[#?&](access_token|code)=/.test(location.href)) return;   // coming back from sign-in: the sign-in page does the switch itself
+    const a = await session(); if (!a) return; const uid = uidOf(a), was = owner(); if (was === uid) return;
+    try { if (sessionStorage.getItem("cv.claimed") === uid) return; sessionStorage.setItem("cv.claimed", uid); } catch (e) {}
+    await switchAccount(was || "unclaimed"); await pullAll(); if (was) await restoreAccount(uid);
+    try { if (owner() === uid) location.reload(); } catch (e) {}
+  }
+  const claimed = claim().catch(() => {});
   window.CVSync = { push, pullAll, forget, reset, photo, switchAccount, restoreAccount, signedIn: () => !!jget(AUTH, null) };
   // keep the account up to date: shortly after opening, every minute while open, and when you leave the app
   // 12 Dec 2026: this also runs when you've only just signed in on this page (it used to start only if you were already signed in,

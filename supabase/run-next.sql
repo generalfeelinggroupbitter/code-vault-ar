@@ -635,3 +635,28 @@ revoke all on function public.my_plan() from public, anon; grant execute on func
 notify pgrst, 'reload schema';
 -- Load Apple offer codes (owner: download each batch's CSV from App Store Connect, then one line per code; never put codes in this public file):
 -- insert into public.offer_codes (code, tier) values ('<CODE>', 'unlimited'), ('<CODE>', 'plus') on conflict do nothing;
+
+-- ===== 19. (12 Dec 2026) Privacy sweep: a private vault's slabs and photos only reach its owner and their crew =====
+-- Owner, 12 Dec 19:40: "can we make sure that no errors left?". Before this, any signed-in member could read every person's
+-- slab pictures (people.thumbs / people.showcase) and every gallery photo, even from private vaults, straight from the server.
+create or replace function public.can_see_vault(p uuid) returns boolean language sql stable security definer set search_path = public as $$
+  select p = auth.uid()
+    or exists (select 1 from people where user_id = p and visibility = 'public')
+    or (exists (select 1 from follows where follower = auth.uid() and followee = p)
+        and exists (select 1 from follows where follower = p and followee = auth.uid()));   -- your crew: you follow each other
+$$;
+revoke select on public.people from anon, authenticated;
+grant select (user_id, code, pic, bio, ig, dm, allows, visibility, slabs, updated_at) on public.people to authenticated;
+create or replace function public.vault_thumbs() returns table (user_id uuid, thumbs text[]) language sql stable security definer set search_path = public as $$
+  select user_id, thumbs from people where public.can_see_vault(user_id);
+$$;
+create or replace function public.vault_of(p uuid) returns jsonb language sql stable security definer set search_path = public as $$
+  select case when public.can_see_vault(p) then showcase else '[]'::jsonb end from people where user_id = p;
+$$;
+revoke all on function public.can_see_vault(uuid) from public; grant execute on function public.can_see_vault(uuid) to anon, authenticated;   -- signed-out visitors: public vaults only
+revoke all on function public.vault_thumbs() from public, anon; grant execute on function public.vault_thumbs() to authenticated;
+revoke all on function public.vault_of(uuid) from public, anon; grant execute on function public.vault_of(uuid) to authenticated;
+drop policy if exists "posts are public" on public.posts;
+drop policy if exists "posts you may see" on public.posts;
+create policy "posts you may see" on public.posts for select using (public.can_see_vault(user_id));
+notify pgrst, 'reload schema';

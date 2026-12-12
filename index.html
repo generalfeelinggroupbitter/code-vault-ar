@@ -1966,6 +1966,16 @@ function resumeCam(force) {   // coming back to the app (or from the phone's cam
 let hiddenAt = 0;
 document.addEventListener("visibilitychange", () => { if (document.hidden) { hiddenAt = Date.now(); return; } if (stream) resumeCam(Date.now() - hiddenAt > 1500); });
 window.addEventListener("pageshow", (e) => { if (stream && e.persisted) resumeCam(true); });
+// 12 Dec 2026 21:07 (owner: a black screen after adding slabs): on iPhone, taking a photo with the phone's own camera (or a photo
+// picker) can quietly stop this page's camera without the page ever being hidden, so nothing restarted it. Now a stalled picture
+// is noticed (the video stops moving for 2.5 s while the page is open) and the camera is started again by itself.
+let camT = -1, camStill = 0;
+setInterval(() => {
+  if (!stream || document.hidden || fitting) { camStill = 0; return; }
+  const t = video.currentTime; if (t === camT || video.readyState < 2) camStill++; else camStill = 0; camT = t;
+  if (camStill >= 5) { camStill = 0; resumeCam(true); }
+}, 500);
+window.addEventListener("focus", () => { if (stream) resumeCam(false); });
 function vaultMatch(L) {   // a slab you already have. With a cert, only the cert decides (one misread digit allowed);
   // without one, grader, grade and every distinctive word of the card name must agree, so "Rayquaza Selection" is never your "Rayquaza EX"
   const c = String(L.cert || "").replace(/\D/g, "");
@@ -2663,7 +2673,9 @@ $("addSave").addEventListener("click", async () => {
     if (addComps) { try { applyResearch(s, addComps); } catch (e) {} }   // the comps found while adding go in at once
     try { await store.put(s); } catch (e) { toast("Added for now (this browser can't save it)"); }
     if (GO === "add") { toast("Added to your vault"); const r = autoResearch(s).catch(() => {}); await Promise.race([r, new Promise((ok) => setTimeout(ok, 5000))]); location.replace("case.html"); return; }   // back to the case, where it now shows
-    slabs.push(s); closeSheets(); selectSlab(s.id); toast("Added. Scanning for sales and history…"); autoResearch(s).then((ok) => toast(ok ? "Found it. Market data loaded" : "Added. No public sales found yet"));
+    // 12 Dec 2026 21:08 (owner: "why does adding slab using slab upload go to AR"): added from the Vault, you go back to the Vault
+    // with the new slab in it. Only when the camera is already running (adding while holding slabs in AR) do you stay in AR.
+    slabs.push(s); closeSheets(); selectSlab(s.id); if (!stream) openVault(false); toast("Added. Scanning for sales and history…"); autoResearch(s).then((ok) => toast(ok ? "Found it. Market data loaded" : "Added. No public sales found yet"));
   } finally { btn.textContent = "Add slab"; addBtn(); }
 });
 
