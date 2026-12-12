@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 278296 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 278511 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -49932,11 +49932,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8.5**: 3 sales, newest 2026-10-11 at $662
 
 ## 2009 Pokémon Japanese Arceus Lv.X Lightning & Psychic Deck 1st Edition Gengar #6 Holo
-`gengar-japanese-arceus-lightning-psychic-1st-edition-holo-6` · checked 2026-12-08 · -
+`gengar-japanese-arceus-lightning-psychic-1st-edition-holo-6` · checked 2026-12-12 · https://alt.xyz/itm/31d00370-9e9a-4f5e-a16d-81a9863dc7a3/sold
 
-- **PSA 10**: 12 sales, newest 2026-11-30 at $2,370
+- **PSA 10**: 13 sales, newest 2026-12-11 at $3,200
 - **PSA 9**: 8 sales, newest 2026-11-22 at $253
 - **PSA 8**: 4 sales, newest 2026-10-08 at $248
+- **PSA 7**: 1 sale, newest 2026-10-19 at $94
+- **PSA 1**: 2 sales, newest 2026-12-07 at $250
 
 ## 2009 Pokémon Japanese Collection Pack Leafeon Lv.X #2 Holo
 `leafeon-lv-x-japanese-collection-pack-holo-2` · checked 2026-12-05 · -
@@ -50647,16 +50649,39 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-04-11 at $80
 
 ## 2010 Pokémon HeartGold & SoulSilver Triumphant #94 Gengar Holo
-`gengar-heartgold-soulsilver-triumphant-94-holo` · checked 2026-12-07 · -
+`gengar-heartgold-soulsilver-triumphant-94-holo` · checked 2026-12-12 · https://alt.xyz/itm/5b7300f2-9bad-4dfd-9b96-04a3934be78d/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-29 at $20,949
-- **PSA 9**: 16 sales, newest 2026-11-29 at $3,450
-- **CGC 10**: 3 sales, newest 2026-11-23 at $4,300
-- **CGC 9**: 4 sales, newest 2026-12-06 at $1,230
-- **CGC 8.5**: 2 sales, newest 2026-11-08 at $1,360
-- **CGC 8**: 1 sale, newest 2026-11-15 at $890
-- **BGS 9.5**: 1 sale, newest 2026-11-29 at $4,200
-- **BGS 8.5**: 3 sales, newest 2026-11-19 at $1,275
+- **PSA 10**: 16 sales, newest 2026-11-29 at $20,949
+- **PSA 9**: 12 sales, newest 2026-12-10 at $3,400
+- **PSA 8**: 14 sales, newest 2026-12-11 at $1,435
+- **PSA 7**: 13 sales, newest 2026-12-10 at $913
+- **PSA 6**: 12 sales, newest 2026-11-25 at $820
+- **PSA 5**: 16 sales, newest 2026-12-11 at $650
+- **PSA 4**: 16 sales, newest 2026-12-08 at $660
+- **PSA 3**: 3 sales, newest 2026-10-27 at $465
+- **PSA 2**: 4 sales, newest 2026-10-07 at $500
+- **PSA 1**: 15 sales, newest 2026-12-11 at $586
+- **CGC 10**: 14 sales, newest 2026-11-23 at $4,300
+- **CGC 9.5**: 6 sales, newest 2026-09-26 at $3,500
+- **CGC 9**: 15 sales, newest 2026-12-06 at $1,230
+- **CGC 8.5**: 10 sales, newest 2026-11-08 at $1,360
+- **CGC 8**: 7 sales, newest 2026-11-15 at $890
+- **CGC 7**: 2 sales, newest 2026-11-22 at $712
+- **BGS 9.5**: 13 sales, newest 2026-11-29 at $4,200
+- **BGS 9**: 14 sales, newest 2026-10-11 at $3,850
+- **BGS 8.5**: 13 sales, newest 2026-11-19 at $1,275
+- **BGS 8**: 2 sales, newest 2026-06-13 at $1,600
+- **BGS 7**: 1 sale, newest 2026-11-04 at $1,185
+- **CGC 4.5**: 1 sale, newest 2026-08-09 at $470
+- **CGC 5.5**: 3 sales, newest 2026-10-25 at $660
+- **CGC 6**: 3 sales, newest 2026-11-25 at $554
+- **CGC 6.5**: 2 sales, newest 2026-12-02 at $1,700
+- **CGC 7.5**: 7 sales, newest 2026-11-21 at $900
+- **CGC Authentic**: 1 sale, newest 2026-09-20 at $1,110
+- **PSA 8.5**: 4 sales, newest 2026-10-18 at $3,840
+- **PSA Authentic**: 1 sale, newest 2026-07-05 at $580
+- **SGC 8**: 1 sale, newest 2026-03-19 at $500
+- **SGC 9.5**: 2 sales, newest 2026-06-08 at $1,931
 
 ## 2010 Pokémon HeartGold & SoulSilver Triumphant #95 Machamp Holo
 `machamp-heartgold-soulsilver-triumphant-95-holo` · checked 2026-12-07 · -

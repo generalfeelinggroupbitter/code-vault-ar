@@ -6411,3 +6411,5 @@ gardevoir-chr-japanese-incandescent-arcana-072 | ONEREAD-DONE | 2026-12-12 | rep
 gardevoir-ex-sar-japanese-shiny-treasure-348 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 91 from Alt; pop 30 grades
 gastly-ar-japanese-wild-force-80 | ONEREAD-DONE | 2026-12-12 | replaced 2 sales of the last 12 months with 174 from Alt; pop 31 grades
 gengar-ex-holo-japanese-wild-force-47 | ONEREAD-DONE | 2026-12-12 | replaced 3 sales of the last 12 months with 178 from Alt; pop 31 grades
+gengar-heartgold-soulsilver-triumphant-94-holo | ONEREAD-DONE | 2026-12-12 | replaced 32 sales of the last 12 months with 243 from Alt; pop 44 grades
+gengar-japanese-arceus-lightning-psychic-1st-edition-holo-6 | ONEREAD-DONE | 2026-12-12 | replaced 24 sales of the last 12 months with 28 from Alt; pop 9 grades

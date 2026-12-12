@@ -19,13 +19,31 @@
  "searched": [
   "Fanatics"
  ],
- "asOf": "2026-12-08",
+ "asOf": "2026-12-12",
  "sales": [
   {
-   "d": "2026-11-30",
+   "d": "2026-12-11",
    "g": "PSA 10",
-   "usd": 2370.0,
-   "v": "Fanatics (auction, with premium)"
+   "usd": 3200,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-12-07",
+   "g": "PSA 1",
+   "usd": 250,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "PSA 10",
+   "usd": 2370,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-22",
+   "g": "PSA 9",
+   "usd": 253,
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-11-18",
@@ -37,7 +55,25 @@
    "d": "2026-10-27",
    "g": "PSA 10",
    "usd": 3750,
-   "v": "Alt-reported eBay (buy now)"
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-26",
+   "g": "PSA 9",
+   "usd": 305,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-25",
+   "g": "PSA 9",
+   "usd": 365,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-19",
+   "g": "PSA 7",
+   "usd": 94,
+   "v": "Alt-reported eBay (best offer)"
   },
   {
    "d": "2026-10-18",
@@ -58,6 +94,12 @@
    "v": "Alt-reported eBay (auction)"
   },
   {
+   "d": "2026-10-08",
+   "g": "PSA 8",
+   "usd": 248,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-10-02",
    "g": "PSA 10",
    "usd": 3600,
@@ -67,48 +109,6 @@
    "d": "2026-10-02",
    "g": "PSA 10",
    "usd": 3500,
-   "v": "Alt-reported eBay (buy now)"
-  },
-  {
-   "d": "2026-09-19",
-   "g": "PSA 10",
-   "usd": 3000,
-   "v": "Alt-reported eBay (best offer)"
-  },
-  {
-   "d": "2026-05-31",
-   "g": "PSA 10",
-   "usd": 3499,
-   "v": "Alt-reported eBay (buy now)"
-  },
-  {
-   "d": "2026-03-29",
-   "g": "PSA 10",
-   "usd": 2001,
-   "v": "Alt-reported eBay (auction)"
-  },
-  {
-   "d": "2026-01-01",
-   "g": "PSA 10",
-   "usd": 68,
-   "v": "Alt-reported Goldin (auction)"
-  },
-  {
-   "d": "2026-11-22",
-   "g": "PSA 9",
-   "usd": 253,
-   "v": "Alt-reported eBay (auction)"
-  },
-  {
-   "d": "2026-10-26",
-   "g": "PSA 9",
-   "usd": 305,
-   "v": "Alt-reported eBay (auction)"
-  },
-  {
-   "d": "2026-10-25",
-   "g": "PSA 9",
-   "usd": 365,
    "v": "Alt-reported eBay (auction)"
   },
   {
@@ -118,39 +118,27 @@
    "v": "Alt-reported eBay (auction)"
   },
   {
+   "d": "2026-09-22",
+   "g": "PSA 8",
+   "usd": 204,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-19",
+   "g": "PSA 10",
+   "usd": 3000,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
    "d": "2026-08-26",
    "g": "PSA 9",
    "usd": 757,
-   "v": "Alt-reported eBay (buy now)"
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-07-03",
    "g": "PSA 9",
    "usd": 480,
-   "v": "Alt-reported eBay (buy now)"
-  },
-  {
-   "d": "2026-05-10",
-   "g": "PSA 9",
-   "usd": 276,
-   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
-  },
-  {
-   "d": "2026-01-15",
-   "g": "PSA 9",
-   "usd": 150,
-   "v": "Alt-reported eBay (buy now)"
-  },
-  {
-   "d": "2026-10-08",
-   "g": "PSA 8",
-   "usd": 248,
-   "v": "Alt-reported eBay (auction)"
-  },
-  {
-   "d": "2026-09-22",
-   "g": "PSA 8",
-   "usd": 204,
    "v": "Alt-reported eBay (auction)"
   },
   {
@@ -160,10 +148,46 @@
    "v": "Alt-reported eBay (best offer)"
   },
   {
+   "d": "2026-05-31",
+   "g": "PSA 10",
+   "usd": 3499,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-05-10",
+   "g": "PSA 9",
+   "usd": 276,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-03-29",
+   "g": "PSA 10",
+   "usd": 2001,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-03-27",
+   "g": "PSA 1",
+   "usd": 100,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
    "d": "2026-01-18",
    "g": "PSA 8",
    "usd": 100,
-   "v": "Alt-reported eBay (buy now)"
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-01-15",
+   "g": "PSA 9",
+   "usd": 150,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-01-01",
+   "g": "PSA 10",
+   "usd": 68,
+   "v": "Alt-reported Goldin (auction)"
   }
  ],
  "story": [
@@ -178,6 +202,47 @@
   [
    "Deck",
    "The deck's Pokémon include Gastly, Haunter, Gengar, Electrike and Manectric, plus Arceus and Arceus Lv.X. A ghost family tree in a box."
+  ]
+ ],
+ "sources": [
+  "https://alt.xyz/itm/31d00370-9e9a-4f5e-a16d-81a9863dc7a3/sold"
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   68
+  ],
+  [
+   "PSA 9",
+   138
+  ],
+  [
+   "PSA 8",
+   29
+  ],
+  [
+   "PSA 7",
+   7
+  ],
+  [
+   "PSA 6",
+   4
+  ],
+  [
+   "PSA 5",
+   3
+  ],
+  [
+   "PSA 3",
+   2
+  ],
+  [
+   "PSA 1",
+   6
+  ],
+  [
+   "PSA Authentic",
+   2
   ]
  ]
 }
