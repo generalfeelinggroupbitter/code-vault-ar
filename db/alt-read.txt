@@ -6269,3 +6269,5 @@ weepinbell-ex-firered-leafgreen-reverse-holo-51 | ONEREAD-DONE | 2026-12-12 | re
 wigglytuff-ex-ex-hidden-legends-holo-101 | ONEREAD-DONE | 2026-12-12 | replaced 3 sales of the last 12 months with 109 from Alt; pop 36 grades
 zapdos-ex-ex-firered-leafgreen-holo-116 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 141 from Alt; pop 41 grades
 zapdos-japanese-topsun-green-back-145 | ONEREAD-DONE | 2026-12-12 | replaced 3 sales of the last 12 months with 14 from Alt; pop 8 grades
+garchomp-ex-sar-japanese-raging-surf-85 | ONEREAD-DONE | 2026-12-12 | replaced 3 sales of the last 12 months with 47 from Alt; pop 21 grades
+blastoise-pop-series-3-holo-1 | ONEREAD-DONE | 2026-12-12 | replaced 6 sales of the last 12 months with 73 from Alt; pop 35 grades
