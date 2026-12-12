@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 289010 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 289090 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -46001,10 +46001,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-02-03 at $152
 
 ## 2006 Pokémon POP Series 3 Plusle #5 Holo
-`plusle-pop-series-3-holo-5` · checked 2026-12-05 · -
+`plusle-pop-series-3-holo-5` · checked 2026-12-12 · https://alt.xyz/itm/980d79be-7dbe-4ccb-a6e1-559a58f513ff/sold
 
-- **PSA 9**: 1 sale, newest 2026-11-02 at $630
-- **PSA 8**: 1 sale, newest 2026-11-02 at $264
+- **PSA 10**: 14 sales, newest 2026-11-29 at $17,080
+- **PSA 9**: 16 sales, newest 2026-11-30 at $500
+- **PSA 8**: 9 sales, newest 2026-11-05 at $280
+- **PSA 7**: 3 sales, newest 2026-09-24 at $75
+- **PSA 5**: 4 sales, newest 2026-10-22 at $46
+- **PSA 4**: 1 sale, newest 2026-08-13 at $21
+- **PSA 1**: 1 sale, newest 2026-11-07 at $115
 
 ## 2006 Pokémon POP Series 3 Vaporeon #6 Holo
 `vaporeon-pop-series-3-holo-6` · checked 2026-12-05 · -
@@ -56208,9 +56213,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 14 sales, newest 2026-12-07 at $40
 
 ## 2023 Pokémon Japanese Ruler of the Black Flame Poppy #138 SAR
-`poppy-sar-japanese-ruler-of-the-black-flame-138` · checked 2026-12-07 · -
+`poppy-sar-japanese-ruler-of-the-black-flame-138` · checked 2026-12-12 · https://alt.xyz/itm/644f3150-f489-44f9-bfc5-8768e65d9d30/sold
 
-- **PSA 10**: 1 sale, newest 2023-09-22 at $62
+- **PSA 10**: 13 sales, newest 2026-11-05 at $48
+- **PSA 9**: 13 sales, newest 2026-09-03 at $15
+- **PSA 8**: 1 sale, newest 2026-05-29 at $18
+- **CGC 10**: 3 sales, newest 2026-09-11 at $19
+- **CGC 9**: 1 sale, newest 2026-01-04 at $12
+- **BGS 9.5**: 1 sale, newest 2026-10-14 at $22
+- **CGC 7.5**: 2 sales, newest 2026-07-06 at $10
+- **CGC Pristine 10**: 1 sale, newest 2026-07-20 at $39
 
 ## 2023 Pokémon Japanese Ruler of the Black Flame Umbreon #70 Holo
 `umbreon-japanese-ruler-of-the-black-flame-70` · checked 2026-12-07 · -

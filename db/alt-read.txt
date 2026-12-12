@@ -6593,3 +6593,5 @@ pikachu-ex-sr-japanese-super-electric-breaker-122 | ONEREAD-DONE | 2026-12-12 | 
 pikachu-ex-surging-sparks-special-illustration-rare-238 | ONEREAD-DONE | 2026-12-12 | replaced 7 sales of the last 12 months with 206 from Alt; pop 37 grades
 pikachu-japanese-gift-box-mew-gold-star-001 | ONEREAD-DONE | 2026-12-12 | replaced 25 sales of the last 12 months with 182 from Alt; pop 47 grades
 pikachu-pop-series-6-holo-9 | ONEREAD-DONE | 2026-12-12 | replaced 6 sales of the last 12 months with 67 from Alt; pop 23 grades
+plusle-pop-series-3-holo-5 | ONEREAD-DONE | 2026-12-12 | replaced 2 sales of the last 12 months with 48 from Alt; pop 14 grades
+poppy-sar-japanese-ruler-of-the-black-flame-138 | ONEREAD-DONE | 2026-12-12 | replaced 0 sales of the last 12 months with 34 from Alt; pop 21 grades
