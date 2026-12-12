@@ -17,39 +17,35 @@
   {
    "d": "2026-12-02",
    "g": "PSA 9",
-   "usd": 150.0,
-   "v": "eBay"
+   "usd": 150,
+   "v": "Alt-reported eBay (best offer)"
   },
   {
    "d": "2026-10-25",
    "g": "PSA 9",
    "usd": 128,
-   "v": "Alt-reported Alt (auction)"
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-10-21",
    "g": "CGC 10",
    "usd": 150,
-   "v": "Alt-reported Alt (buy now)"
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-05-14",
    "g": "CGC 10",
    "usd": 31,
-   "v": "Alt-reported Alt (auction)"
-  },
-  {
-   "d": "2026-10-26",
-   "g": "CGC 8",
-   "usd": 11,
-   "v": "Alt-reported Alt (best offer)"
+   "v": "Alt-reported eBay (auction)"
   }
  ],
  "searched": [
   "eBay"
  ],
- "sources": [],
- "asOf": "2026-12-08",
+ "sources": [
+  "https://alt.xyz/itm/b9a0bfaa-0e00-499b-83e9-a47b09b14edb/sold"
+ ],
+ "asOf": "2026-12-12",
  "story": [
   [
    "Artwork",
@@ -62,6 +58,84 @@
   [
    "Reverse holo",
    "For a humble Common, the reverse holo is the shiny upgrade. This set's reverse holos came in English and four other languages, while the Spanish and Portuguese editions went without."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 9",
+   3
+  ],
+  [
+   "PSA 8",
+   2
+  ],
+  [
+   "PSA 7",
+   3
+  ],
+  [
+   "PSA 5",
+   1
+  ],
+  [
+   "BGS 9",
+   1
+  ],
+  [
+   "BGS 8",
+   1
+  ],
+  [
+   "CGC 10",
+   3
+  ],
+  [
+   "CGC 9.5",
+   1
+  ],
+  [
+   "CGC 9",
+   8
+  ],
+  [
+   "CGC 8.5",
+   10
+  ],
+  [
+   "CGC 8",
+   5
+  ],
+  [
+   "CGC 7.5",
+   2
+  ],
+  [
+   "CGC 7",
+   4
+  ],
+  [
+   "CGC 6.5",
+   2
+  ],
+  [
+   "CGC 6",
+   5
+  ],
+  [
+   "CGC 5.5",
+   2
+  ],
+  [
+   "CGC 5",
+   2
+  ],
+  [
+   "CGC 3.5",
+   1
+  ],
+  [
+   "CGC Authentic",
+   2
   ]
  ]
 }

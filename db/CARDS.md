@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 292129 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 292244 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -46620,11 +46620,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 1 sale, newest 2026-03-31 at $63
 
 ## 2007 Pokémon Diamond & Pearl Mysterious Treasures Snover #101 Reverse Holo
-`snover-mysterious-treasures-reverse-holo-101` · checked 2026-12-08 · -
+`snover-mysterious-treasures-reverse-holo-101` · checked 2026-12-12 · https://alt.xyz/itm/b9a0bfaa-0e00-499b-83e9-a47b09b14edb/sold
 
 - **PSA 9**: 2 sales, newest 2026-12-02 at $150
 - **CGC 10**: 2 sales, newest 2026-10-21 at $150
-- **CGC 8**: 1 sale, newest 2026-10-26 at $11
 
 ## 2007 Pokémon Diamond & Pearl Mysterious Treasures Ursaring #38 Reverse Holo
 `ursaring-mysterious-treasures-reverse-holo-38` · checked 2026-12-07 · -
@@ -57816,9 +57815,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-12-03 at $50
 
 ## 2024 Pokémon Japanese Super Electric Breaker Spheal #111 AR
-`spheal-ar-japanese-super-electric-breaker-111` · checked 2026-12-07 · -
+`spheal-ar-japanese-super-electric-breaker-111` · checked 2026-12-12 · https://alt.xyz/itm/bd6ab719-1b5f-494b-93bd-813630f44839/sold
 
-- **PSA 10**: 1 sale, newest 2026-05-26 at $54
+- **PSA 10**: 15 sales, newest 2026-12-06 at $60
+- **PSA 9**: 14 sales, newest 2026-12-03 at $9
+- **PSA 8**: 5 sales, newest 2026-09-12 at $20
+- **PSA 5**: 2 sales, newest 2026-05-05 at $17
+- **CGC 10**: 16 sales, newest 2026-12-11 at $20
+- **CGC 9.5**: 8 sales, newest 2026-11-03 at $7
+- **CGC 9**: 14 sales, newest 2026-11-08 at $8
+- **CGC 8.5**: 14 sales, newest 2026-12-04 at $6
+- **CGC 8**: 3 sales, newest 2026-08-11 at $4
+- **BGS 9.5**: 3 sales, newest 2026-08-13 at $40
+- **CGC 6**: 1 sale, newest 2026-09-02 at $4
+- **CGC 7.5**: 4 sales, newest 2026-11-29 at $11
+- **CGC Authentic**: 2 sales, newest 2026-10-25 at $6
+- **CGC Pristine 10**: 16 sales, newest 2026-12-09 at $20
 
 ## 2024 Pokémon Japanese Terastal Festival ex Ceruledge ex #203 SAR
 `ceruledge-ex-sar-japanese-terastal-festival-203` · checked 2026-12-09 · https://alt.xyz/itm/1b8e0fc8-7911-4452-b5a1-0bf42048bb08/sold
