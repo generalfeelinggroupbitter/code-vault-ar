@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 269417 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 269458 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -21769,10 +21769,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 4**: 1 sale, newest 2026-07-29 at $3,650
 
 ## 2001 Pokémon Japanese Web Series Machamp #48 Holo
-`machamp-japanese-web-holo-48` · checked 2026-12-05 · -
+`machamp-japanese-web-holo-48` · checked 2026-12-12 · https://alt.xyz/itm/9c6eb8e3-e135-4b4f-8271-9273365a67a1/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-03 at $2,085
-- **PSA 9**: 2 sales, newest 2026-08-07 at $846
+- **PSA 10**: 17 sales, newest 2026-12-10 at $1,316
+- **PSA 9**: 15 sales, newest 2026-10-16 at $999
+- **PSA 8**: 5 sales, newest 2026-11-15 at $565
+- **PSA 7**: 1 sale, newest 2026-01-16 at $157
+- **CGC 6**: 1 sale, newest 2026-12-02 at $425
 
 ## 2001 Pokémon Japanese Web Series Moltres #43 Holo
 `moltres-japanese-web-holo-43` · checked 2026-12-10 · https://alt.xyz/itm/d23715a7-a4c9-4761-81cf-751dfd3921b5/sold
@@ -46977,13 +46980,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 1 sale, newest 2026-10-31 at $37
 
 ## 2007 Pokémon Japanese Diamond & Pearl Secret of the Lakes Lucario Lv.X Holo
-`lucario-lv-x-japanese-diamond-pearl-secret-of-the-lakes-holo` · checked 2026-12-08 · -
+`lucario-lv-x-japanese-diamond-pearl-secret-of-the-lakes-holo` · checked 2026-12-12 · https://alt.xyz/itm/35c65e71-7996-4017-802d-5539747b750f/sold
 
-- **PSA 10**: 11 sales, newest 2026-11-23 at $2,100
+- **PSA 10**: 14 sales, newest 2026-12-07 at $2,533
 - **PSA 9**: 8 sales, newest 2026-11-27 at $444
 - **PSA 8**: 4 sales, newest 2026-11-17 at $500
+- **PSA 7**: 3 sales, newest 2026-09-29 at $104
+- **PSA 5**: 2 sales, newest 2026-07-01 at $44
+- **PSA 3**: 1 sale, newest 2026-11-21 at $54
+- **PSA 1**: 1 sale, newest 2026-08-16 at $50
 - **CGC 10**: 1 sale, newest 2026-04-11 at $158
 - **CGC 8.5**: 2 sales, newest 2026-01-10 at $51
+- **CGC Pristine 10**: 1 sale, newest 2026-09-21 at $2,200
 
 ## 2007 Pokémon Japanese Diamond & Pearl Secret of the Lakes Lumineon #515 1st Edition Holo
 `lumineon-japanese-diamond-pearl-secret-of-the-lakes-1st-edition-holo-515` · checked 2026-12-10 · https://alt.xyz/itm/fdb3deaf-65c1-4cc1-84ca-daa1a4429ed0/sold

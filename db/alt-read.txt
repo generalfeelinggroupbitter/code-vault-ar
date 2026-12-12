@@ -6163,3 +6163,5 @@ krabby-ex-firered-leafgreen-reverse-holo-66 | ONEREAD-DONE | 2026-12-12 | replac
 leafeon-japanese-diamond-pearl-dawn-dash-1st-edition-holo | ONEREAD-DONE | 2026-12-12 | replaced 51 sales of the last 12 months with 58 from Alt; pop 18 grades
 lose-japanese-vending-series-3 | ONEREAD-DONE | 2026-12-12 | replaced 4 sales of the last 12 months with 78 from Alt; pop 30 grades
 lucario-gx-hidden-fates-shiny-vault-sv64 | ONEREAD-DONE | 2026-12-12 | replaced 5 sales of the last 12 months with 100 from Alt; pop 27 grades
+lucario-lv-x-japanese-diamond-pearl-secret-of-the-lakes-holo | ONEREAD-DONE | 2026-12-12 | replaced 26 sales of the last 12 months with 37 from Alt; pop 22 grades
+machamp-japanese-web-holo-48 | ONEREAD-DONE | 2026-12-12 | replaced 6 sales of the last 12 months with 36 from Alt; pop 18 grades
