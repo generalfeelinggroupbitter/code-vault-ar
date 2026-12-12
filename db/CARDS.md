@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 293299 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 293429 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -41253,9 +41253,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 5 sales, newest 2026-10-09 at $39
 
 ## 2005 Pokémon POP Series 2 Tauros #5 Holo
-`tauros-pop-series-2-holo-5` · checked 2026-12-05 · -
+`tauros-pop-series-2-holo-5` · checked 2026-12-12 · https://alt.xyz/itm/57f48c1a-5372-43ca-bc59-23c5b1407d02/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-16 at $2,130
+- **CGC 10**: 3 sales, newest 2026-11-18 at $375
+- **CGC 8.5**: 2 sales, newest 2026-10-15 at $45
+- **CGC 4.5**: 1 sale, newest 2026-11-15 at $13
+- **CGC 7.5**: 1 sale, newest 2026-08-02 at $8
+- **CGC Authentic**: 6 sales, newest 2026-11-15 at $7
 
 ## 2005 Pokémon POP Series 2 Venusaur #6 Holo
 `venusaur-pop-series-2-holo-6` · checked 2026-12-05 · -
@@ -58570,10 +58574,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2026-01-24 at $80
 
 ## 2024 Pokémon Stellar Crown Terapagos ex #170 Special Illustration Rare
-`terapagos-ex-stellar-crown-special-illustration-rare-170` · checked 2026-12-07 · -
+`terapagos-ex-stellar-crown-special-illustration-rare-170` · checked 2026-12-12 · https://alt.xyz/itm/e25b8552-9931-46e4-b776-79aa35028890/sold
 
-- **PSA 10**: 41 sales, newest 2026-07-08 at $650
-- **PSA 9**: 8 sales, newest 2026-07-01 at $75
+- **PSA 10**: 51 sales, newest 2026-12-10 at $133
+- **PSA 9**: 22 sales, newest 2026-12-10 at $38
+- **PSA 8**: 16 sales, newest 2026-12-02 at $45
+- **PSA 7**: 6 sales, newest 2026-04-08 at $31
+- **PSA 6**: 2 sales, newest 2026-10-13 at $283
+- **PSA 5**: 1 sale, newest 2026-05-30 at $30
+- **CGC 10**: 14 sales, newest 2026-12-02 at $53
+- **CGC 9.5**: 9 sales, newest 2026-10-29 at $25
+- **CGC 9**: 16 sales, newest 2026-12-02 at $14
+- **CGC 8.5**: 3 sales, newest 2026-05-23 at $38
+- **CGC 8**: 1 sale, newest 2026-05-06 at $38
+- **BGS 9.5**: 4 sales, newest 2026-09-11 at $61
+- **BGS 9**: 4 sales, newest 2026-02-12 at $24
+- **CGC 6**: 1 sale, newest 2026-05-10 at $35
+- **CGC Authentic**: 1 sale, newest 2026-02-15 at $24
+- **CGC Pristine 10**: 12 sales, newest 2026-11-01 at $144
+- **PSA 8.5**: 1 sale, newest 2026-07-23 at $36
+- **SGC 10**: 2 sales, newest 2026-09-01 at $25
+- **SGC 9**: 1 sale, newest 2026-05-03 at $50
+- **SGC 9.5**: 1 sale, newest 2026-12-09 at $12
 
 ## 2024 Pokémon Surging Sparks Alolan Exeggutor ex #242 Special Illustration Rare
 `alolan-exeggutor-ex-surging-sparks-special-illustration-rare-242` · checked 2026-12-11 · https://alt.xyz/itm/c34a41e0-985f-42b6-b9db-fc2b8cdf241d/sold
