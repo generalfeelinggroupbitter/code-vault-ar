@@ -6301,3 +6301,5 @@ ditto-crown-zenith-gg22 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the la
 espeon-vmax-japanese-eevee-heroes-set-promo-189-s-p | ONEREAD-DONE | 2026-12-12 | replaced 11 sales of the last 12 months with 91 from Alt; pop 24 grades
 feraligatr-japanese-base-expansion-pack-1st-edition-holo-112 | ONEREAD-DONE | 2026-12-12 | replaced 8 sales of the last 12 months with 63 from Alt; pop 32 grades
 gengar-japanese-base-expansion-pack-1st-edition-holo-117 | ONEREAD-DONE | 2026-12-12 | replaced 48 sales of the last 12 months with 78 from Alt; pop 34 grades
+giveaway-shopping-pikachu-legend-promo-center-79 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 41 from Alt; pop 30 grades
+haunter-japanese-base-expansion-pack-1st-edition-41 | ONEREAD-DONE | 2026-12-12 | replaced 4 sales of the last 12 months with 47 from Alt; pop 20 grades

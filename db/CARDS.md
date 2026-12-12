@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 274367 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 274450 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20000,10 +20000,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-12-01 at $6,750
 
 ## 2001 Pokémon Japanese Base Expansion Pack (PSA: Expedition) Haunter #041 1st Edition
-`haunter-japanese-base-expansion-pack-1st-edition-41` · checked 2026-12-04 · eBay (3-year), Heritage
+`haunter-japanese-base-expansion-pack-1st-edition-41` · checked 2026-12-12 · eBay (3-year), Heritage, https://alt.xyz/itm/c8cecfe8-7f70-4e62-9403-1ed92c2ebeb7/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-07 at $575
-- **PSA 9**: 1 sale, newest 2026-10-08 at $1,999
+- **PSA 10**: 16 sales, newest 2026-10-07 at $575
+- **PSA 9**: 9 sales, newest 2026-12-09 at $191
+- **PSA 8**: 9 sales, newest 2026-12-09 at $111
+- **PSA 6**: 1 sale, newest 2026-06-07 at $41
+- **CGC 10**: 3 sales, newest 2026-10-08 at $303
+- **CGC 9.5**: 1 sale, newest 2026-03-22 at $28
+- **CGC 9**: 2 sales, newest 2026-12-06 at $100
+- **CGC 8.5**: 3 sales, newest 2026-08-08 at $43
+- **CGC 7**: 1 sale, newest 2026-07-17 at $30
+- **CGC Pristine 10**: 2 sales, newest 2026-05-28 at $587
 
 ## 2001 Pokémon Japanese Base Expansion Pack (PSA: Expedition) Kingler #111 Holo 1st Edition
 `kingler-japanese-base-expansion-pack-1st-edition-holo-111` · checked 2026-12-11 · Fanatics Collect, https://alt.xyz/itm/cc4ce0f8-9c04-4505-b526-432b9618104a/sold
@@ -50682,10 +50690,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 4**: 1 sale, newest 2026-12-06 at $51
 
 ## 2010 Pokémon Japanese LEGEND Promo Center Giveaway Shopping Pikachu #79
-`giveaway-shopping-pikachu-legend-promo-center-79` · checked 2026-12-07 · -
+`giveaway-shopping-pikachu-legend-promo-center-79` · checked 2026-12-12 · https://alt.xyz/itm/ca218869-b96b-46b9-a2ff-08d8e62c8738/sold
 
-- **PSA 9**: 1 sale, newest 2023-09-01 at $133
-- **CGC 4.5**: 1 sale, newest 2026-11-30 at $70
+- **PSA 10**: 8 sales, newest 2026-06-21 at $4,080
+- **PSA 9**: 17 sales, newest 2026-11-29 at $720
+- **PSA 8**: 6 sales, newest 2026-11-01 at $390
+- **PSA 7**: 2 sales, newest 2026-09-08 at $311
+- **PSA 5**: 1 sale, newest 2026-07-24 at $153
+- **PSA 3**: 1 sale, newest 2026-01-08 at $55
+- **PSA 2**: 1 sale, newest 2026-10-11 at $111
+- **PSA 1**: 3 sales, newest 2026-05-03 at $275
+- **CGC 10**: 1 sale, newest 2026-05-14 at $1,873
+- **CGC 4**: 1 sale, newest 2026-11-15 at $77
+- **CGC 4.5**: 1 sale, newest 2026-11-29 at $70
 
 ## 2010 Pokémon Japanese Reviving Legends 1st Edition Espeon #24 Holo
 `espeon-japanese-reviving-legends-1st-edition-holo-24` · checked 2026-12-11 · https://alt.xyz/itm/55bff4c9-e0a5-451e-986a-2022c569e57e/sold
