@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 275787 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 275980 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -45439,12 +45439,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-02-20 at $45
 
 ## 2006 Pokémon Japanese Dragon Frontiers Gold Star Charizard #052 Holo 1st Edition
-`charizard-japanese-dragon-frontiers-gold-star-1st-edition-052` · checked 2026-12-05 · -
+`charizard-japanese-dragon-frontiers-gold-star-1st-edition-052` · checked 2026-12-12 · https://alt.xyz/itm/af52acaf-5dc2-4cfd-88aa-4ee43478eafe/sold
 
-- **PSA 9**: 2 sales, newest 2026-03-07 at $10,000
-- **PSA 8**: 1 sale, newest 2026-12-03 at $8,971
-- **PSA 6**: 1 sale, newest 2026-11-23 at $5,160
-- **PSA 1**: 1 sale, newest 2025-12-18 at $1,400
+- **PSA 10**: 3 sales, newest 2026-11-29 at $268,400
+- **PSA 9**: 17 sales, newest 2026-11-29 at $12,655
+- **PSA 8**: 5 sales, newest 2026-12-03 at $8,971
+- **PSA 7**: 8 sales, newest 2026-11-22 at $9,700
+- **PSA 6**: 7 sales, newest 2026-11-27 at $6,613
+- **PSA 5**: 3 sales, newest 2026-10-21 at $8,028
+- **PSA 4**: 4 sales, newest 2026-07-21 at $4,600
+- **PSA 3**: 5 sales, newest 2026-09-13 at $3,800
+- **PSA 2**: 4 sales, newest 2026-07-23 at $3,999
+- **PSA 1**: 5 sales, newest 2026-11-01 at $3,360
+- **CGC 10**: 1 sale, newest 2026-02-19 at $21,038
+- **CGC 9**: 1 sale, newest 2026-01-12 at $4,500
+- **BGS 9.5**: 1 sale, newest 2025-12-14 at $8,700
+- **BGS 8.5**: 2 sales, newest 2026-07-19 at $8,400
+- **BGS 8**: 1 sale, newest 2026-02-15 at $4,680
+- **BGS 6.5**: 2 sales, newest 2026-10-21 at $9,200
+- **BGS 7**: 1 sale, newest 2026-09-28 at $7,050
+- **CGC 3**: 1 sale, newest 2026-11-29 at $2,472
+- **CGC 4**: 1 sale, newest 2026-07-08 at $3,500
+- **CGC 4.5**: 1 sale, newest 2026-09-16 at $3,950
+- **CGC 5**: 1 sale, newest 2026-07-02 at $3,800
+- **CGC 6.5**: 2 sales, newest 2026-08-27 at $3,841
+- **CGC Authentic**: 1 sale, newest 2026-04-17 at $2,400
+- **PSA Authentic**: 2 sales, newest 2026-08-31 at $6,200
 
 ## 2006 Pokémon Japanese Dragon Frontiers Gold Star Charizard #052 Holo Unlimited
 `charizard-japanese-dragon-frontiers-gold-star-052` · checked 2026-12-05 · -
@@ -55143,11 +55163,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-12-07 at $52
 
 ## 2023 Pokémon Japanese Shiny Treasure ex Charizard ex #349/190 SAR
-`charizard-ex-sar-japanese-shiny-treasure-349` · checked 2026-12-07 · -
+`charizard-ex-sar-japanese-shiny-treasure-349` · checked 2026-12-12 · https://alt.xyz/itm/7e65340c-a12c-465d-9f25-58c0f2c97070/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-04 at $317
-- **CGC 10**: 2 sales, newest 2026-12-04 at $191
-- **BGS 9.5**: 1 sale, newest 2025-04-11 at $134
+- **PSA 10**: 14 sales, newest 2026-12-10 at $350
+- **PSA 9**: 15 sales, newest 2026-11-25 at $260
+- **PSA 8**: 4 sales, newest 2026-05-03 at $210
+- **PSA 7**: 1 sale, newest 2026-04-21 at $164
+- **PSA 6**: 3 sales, newest 2026-11-08 at $83
+- **PSA 4**: 1 sale, newest 2026-06-10 at $150
+- **PSA 1**: 2 sales, newest 2026-06-24 at $188
+- **CGC 10**: 16 sales, newest 2026-12-09 at $153
+- **CGC 9.5**: 3 sales, newest 2026-09-22 at $190
+- **CGC 9**: 4 sales, newest 2026-12-02 at $189
+- **CGC 8.5**: 1 sale, newest 2026-05-15 at $337
+- **BGS 10**: 16 sales, newest 2026-11-01 at $372
+- **BGS 9.5**: 15 sales, newest 2026-11-23 at $70
+- **BGS 9**: 2 sales, newest 2026-11-25 at $134
+- **BGS Authentic**: 1 sale, newest 2026-10-11 at $325
+- **BGS Black Label 10**: 11 sales, newest 2026-11-12 at $4,207
+- **CGC 6.5**: 1 sale, newest 2026-11-29 at $74
+- **CGC Pristine 10**: 15 sales, newest 2026-12-10 at $492
 
 ## 2023 Pokémon Japanese Shiny Treasure ex Charmander #210 Shiny Rare
 `charmander-shiny-japanese-shiny-treasure-210` · checked 2026-12-07 · -
