@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 286245 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 286344 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -55872,9 +55872,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 14 sales, newest 2026-12-06 at $75
 
 ## 2023 Pokémon Japanese Raging Surf Minun #66 AR
-`minun-ar-japanese-raging-surf-66` · checked 2026-12-07 · -
+`minun-ar-japanese-raging-surf-66` · checked 2026-12-12 · https://alt.xyz/itm/12b7b965-35a4-4080-b79f-4642cc4c83b7/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-19 at $95
+- **PSA 10**: 16 sales, newest 2026-12-10 at $55
+- **PSA 9**: 12 sales, newest 2026-11-29 at $19
+- **PSA 8**: 1 sale, newest 2026-03-11 at $18
+- **CGC 10**: 15 sales, newest 2026-11-09 at $30
+- **CGC 9.5**: 8 sales, newest 2026-04-27 at $14
+- **CGC 9**: 8 sales, newest 2026-12-08 at $15
+- **CGC 8.5**: 8 sales, newest 2026-11-18 at $14
+- **CGC 8**: 4 sales, newest 2026-11-13 at $13
+- **BGS 9.5**: 2 sales, newest 2026-09-05 at $26
+- **CGC 4.5**: 1 sale, newest 2026-08-12 at $7
+- **CGC Authentic**: 1 sale, newest 2026-07-19 at $11
+- **CGC Pristine 10**: 15 sales, newest 2026-11-17 at $13
+- **SGC 10**: 3 sales, newest 2026-09-25 at $30
 
 ## 2023 Pokémon Japanese Raging Surf Parasol Lady #89 SAR
 `parasol-lady-sar-japanese-raging-surf-89` · checked 2026-12-07 · -
@@ -59414,9 +59426,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 2 sales, newest 2026-10-27 at $76
 
 ## Pokémon Japanese Diamond & Pearl Space Time Creation Mismagius Holo
-`mismagius-japanese-diamond-pearl-space-time-creation-holo` · checked 2026-12-08 · -
+`mismagius-japanese-diamond-pearl-space-time-creation-holo` · checked 2026-12-12 · https://alt.xyz/itm/dfda82b9-892d-4d6e-b506-d18709547c52/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-05 at $400
+- **PSA 10**: 2 sales, newest 2026-09-27 at $455
+- **PSA 9**: 1 sale, newest 2026-08-26 at $68
+- **PSA 8**: 1 sale, newest 2026-01-14 at $32
+- **CGC 8.5**: 1 sale, newest 2026-03-22 at $12
+- **CGC 7.5**: 1 sale, newest 2026-03-22 at $11
+- **CGC Pristine 10**: 2 sales, newest 2026-10-08 at $335
 
 ## Pokémon Japanese Diamond & Pearl Space-Time Creation Infernape Holo
 `infernape-japanese-diamond-pearl-space-time-creation-holo` · checked 2026-12-11 · https://alt.xyz/itm/a4dcce73-b72e-446d-81b1-7d558a24f005/sold
