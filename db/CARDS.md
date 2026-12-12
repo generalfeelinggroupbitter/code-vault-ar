@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 278680 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 278717 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -50303,24 +50303,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-06-28 at $168
 
 ## 2009 Pokémon Platinum Giratina Lv.X Holo #124
-`giratina-lv-x-platinum-124-holo` · checked 2026-12-08 · -
+`giratina-lv-x-platinum-124-holo` · checked 2026-12-12 · https://alt.xyz/itm/c6b1fee5-d3e8-40a2-bb78-27def95b6f4f/sold
 
 - **PSA 10**: 3 sales, newest 2026-10-29 at $90,425
-- **PSA 9**: 31 sales, newest 2026-12-06 at $1,236
-- **PSA 8**: 33 sales, newest 2026-12-06 at $720
-- **PSA 7**: 25 sales, newest 2026-12-06 at $324
-- **PSA 6**: 5 sales, newest 2026-11-08 at $255
+- **PSA 9**: 15 sales, newest 2026-12-06 at $1,236
+- **PSA 8**: 16 sales, newest 2026-12-06 at $720
+- **PSA 7**: 17 sales, newest 2026-12-06 at $324
+- **PSA 6**: 11 sales, newest 2026-11-08 at $255
+- **PSA 4**: 3 sales, newest 2026-10-22 at $204
 - **PSA 3**: 1 sale, newest 2026-11-15 at $300
-- **PSA 1**: 2 sales, newest 2026-10-14 at $191
+- **PSA 2**: 1 sale, newest 2026-09-08 at $129
+- **PSA 1**: 10 sales, newest 2026-10-14 at $191
+- **CGC 10**: 1 sale, newest 2026-12-03 at $7,560
 - **CGC 9**: 3 sales, newest 2026-10-25 at $1,050
 - **CGC 8.5**: 7 sales, newest 2026-09-01 at $300
-- **CGC 8**: 5 sales, newest 2026-10-19 at $598
-- **BGS 9**: 3 sales, newest 2026-10-22 at $2,500
+- **CGC 8**: 4 sales, newest 2026-09-04 at $335
+- **CGC 7**: 3 sales, newest 2026-08-30 at $108
+- **BGS 9**: 2 sales, newest 2026-07-05 at $2,035
 - **BGS 8.5**: 1 sale, newest 2026-02-01 at $126
 - **BGS 8**: 3 sales, newest 2026-09-03 at $246
-- **CGC 3.5**: 1 sale, newest 2026-10-20 at $140
-- **CGC 6.5**: 1 sale, newest 2026-11-08 at $160
-- **CGC 7.5**: 2 sales, newest 2026-11-26 at $299
+- **CGC 3.5**: 1 sale, newest 2026-10-20 at $90
+- **CGC 5.5**: 1 sale, newest 2026-11-15 at $56
+- **CGC 6.5**: 2 sales, newest 2026-11-08 at $160
+- **CGC 7.5**: 3 sales, newest 2026-11-26 at $299
 - **PSA 8.5**: 2 sales, newest 2026-06-24 at $600
 
 ## 2009 Pokémon Platinum Palkia G Lv.X Holo #125
@@ -53689,13 +53694,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 9 sales, newest 2026-11-15 at $30
 
 ## 2022 Pokémon Japanese Lost Abyss Giratina V #111/100 Alt Art
-`giratina-v-japanese-lost-abyss-alt-art-111` · checked 2026-12-07 · -
+`giratina-v-japanese-lost-abyss-alt-art-111` · checked 2026-12-12 · https://alt.xyz/itm/9cc16226-19c5-4234-bd69-0945729e9814/sold
 
-- **PSA 10**: 64 sales, newest 2026-12-06 at $1,645
-- **PSA 9**: 6 sales, newest 2026-08-26 at $1,025
+- **PSA 10**: 52 sales, newest 2026-12-08 at $1,513
+- **PSA 9**: 16 sales, newest 2026-11-29 at $860
+- **PSA 8**: 2 sales, newest 2026-12-08 at $584
 - **PSA 7**: 1 sale, newest 2026-10-20 at $690
-- **BGS 10**: 1 sale, newest 2025-04-08 at $1,200
-- **BGS 9.5**: 1 sale, newest 2023-06-08 at $540
+- **PSA 5**: 2 sales, newest 2026-06-23 at $690
+- **CGC 10**: 4 sales, newest 2026-09-08 at $1,450
+- **CGC 9.5**: 1 sale, newest 2026-02-15 at $1,185
+- **BGS 10**: 13 sales, newest 2026-10-21 at $1,925
+- **BGS 9.5**: 13 sales, newest 2026-09-29 at $1,100
+- **BGS Black Label 10**: 11 sales, newest 2026-08-12 at $18,100
+- **CGC Authentic**: 1 sale, newest 2026-07-26 at $750
+- **CGC Pristine 10**: 12 sales, newest 2026-08-15 at $3,224
 
 ## 2022 Pokémon Japanese Lost Abyss Giratina VSTAR #120/100 Hyper Rare
 `giratina-vstar-japanese-lost-abyss-hyper-rare-120` · checked 2026-12-07 · -
