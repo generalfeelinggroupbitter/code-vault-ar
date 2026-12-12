@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 273811 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 273750 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -49400,12 +49400,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 6 sales, newest 2026-11-30 at $58
 
 ## 2008 Pokémon POP Series 7 Ampharos #1 Holo
-`ampharos-pop-series-7-holo-1` · checked 2026-12-05 · -
+`ampharos-pop-series-7-holo-1` · checked 2026-12-12 · https://alt.xyz/itm/6f63f17b-86f1-4450-9059-d7f6c53ddbd6/sold
 
-- **PSA 10**: 2 sales, newest 2025-11-23 at $1,955
-- **PSA 9**: 1 sale, newest 2025-02-04 at $52
-- **PSA 7**: 1 sale, newest 2026-04-03 at $50
-- **BGS 9**: 1 sale, newest 2026-11-29 at $164
+- **PSA 10**: 3 sales, newest 2026-10-29 at $71,400
+- **PSA 9**: 5 sales, newest 2026-11-15 at $2,150
+- **PSA 8**: 8 sales, newest 2026-11-08 at $103
+- **PSA 7**: 5 sales, newest 2026-12-10 at $200
+- **PSA 6**: 1 sale, newest 2026-02-05 at $22
+- **PSA 5**: 3 sales, newest 2026-10-18 at $1,920
+- **PSA 4**: 1 sale, newest 2026-06-06 at $20
+- **PSA 1**: 1 sale, newest 2026-12-11 at $140
+- **CGC 8.5**: 2 sales, newest 2026-11-10 at $199
+- **CGC 8**: 2 sales, newest 2026-09-26 at $49
+- **CGC 7**: 3 sales, newest 2026-11-17 at $150
+- **BGS 9**: 2 sales, newest 2026-11-29 at $164
+- **CGC 7.5**: 1 sale, newest 2026-01-30 at $34
+- **CGC Authentic**: 1 sale, newest 2026-04-05 at $14
 
 ## 2008 Pokémon POP Series 7 Gallade #2 Holo
 `gallade-pop-series-7-holo-2` · checked 2026-12-05 · -
@@ -50422,21 +50432,38 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 2 sales, newest 2026-06-20 at $223
 
 ## 2010 Pokémon HeartGold & SoulSilver Undaunted #81 Espeon Holo
-`espeon-heartgold-soulsilver-undaunted-81-holo` · checked 2026-12-08 · -
+`espeon-heartgold-soulsilver-undaunted-81-holo` · checked 2026-12-12 · https://alt.xyz/itm/afac3693-0d83-49bf-95f3-04fdf094ef95/sold
 
-- **PSA 10**: 15 sales, newest 2026-11-29 at $43,310
-- **PSA 9**: 87 sales, newest 2026-12-02 at $2,651
-- **PSA 8**: 134 sales, newest 2026-12-06 at $900
+- **PSA 10**: 15 sales, newest 2026-12-03 at $50,945
+- **PSA 9**: 12 sales, newest 2026-12-02 at $2,651
+- **PSA 8**: 15 sales, newest 2026-12-09 at $2,355
+- **PSA 7**: 14 sales, newest 2026-11-29 at $730
+- **PSA 6**: 15 sales, newest 2026-12-02 at $300
+- **PSA 5**: 15 sales, newest 2026-12-10 at $270
+- **PSA 4**: 11 sales, newest 2026-11-29 at $165
+- **PSA 3**: 7 sales, newest 2026-10-29 at $263
+- **PSA 2**: 2 sales, newest 2026-08-07 at $174
+- **PSA 1**: 12 sales, newest 2026-12-10 at $192
 - **CGC 10**: 5 sales, newest 2026-10-04 at $6,300
 - **CGC 9.5**: 1 sale, newest 2026-06-28 at $1,200
 - **CGC 9**: 11 sales, newest 2026-11-29 at $1,000
-- **CGC 8.5**: 26 sales, newest 2026-12-06 at $360
+- **CGC 8.5**: 15 sales, newest 2026-12-06 at $360
 - **CGC 8**: 16 sales, newest 2026-11-18 at $455
+- **CGC 7**: 7 sales, newest 2026-12-06 at $234
 - **BGS 9.5**: 2 sales, newest 2026-08-10 at $4,210
 - **BGS 9**: 4 sales, newest 2026-09-30 at $1,949
 - **BGS 8.5**: 9 sales, newest 2026-11-30 at $807
 - **BGS 8**: 4 sales, newest 2026-10-05 at $675
-- **PSA 8.5**: 1 sale, newest 2026-03-01 at $341
+- **BGS 7**: 3 sales, newest 2026-08-15 at $250
+- **BGS 7.5**: 1 sale, newest 2026-10-06 at $400
+- **CGC 4.5**: 3 sales, newest 2026-11-29 at $186
+- **CGC 5.5**: 2 sales, newest 2026-12-06 at $348
+- **CGC 6**: 1 sale, newest 2026-03-22 at $55
+- **CGC 6.5**: 5 sales, newest 2026-11-08 at $359
+- **CGC 7.5**: 9 sales, newest 2026-11-22 at $276
+- **CGC Authentic**: 2 sales, newest 2026-10-18 at $468
+- **PSA 8.5**: 2 sales, newest 2026-12-08 at $850
+- **SGC 8**: 1 sale, newest 2026-04-20 at $228
 
 ## 2010 Pokémon HeartGold & SoulSilver Undaunted #83 Raichu Holo
 `raichu-heartgold-soulsilver-undaunted-83-holo` · checked 2026-12-08 · -
