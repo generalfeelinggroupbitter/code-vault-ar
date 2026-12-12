@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 272744 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 272839 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -8639,9 +8639,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 7 sales, newest 2026-10-17 at $570
 
 ## 1998 Pokémon Japanese Vending Series 3 The Last Cave Cerulean! #5
-`the-last-cave-cerulean-japanese-vending-series-3` · checked 2026-12-05 · eBay
+`the-last-cave-cerulean-japanese-vending-series-3` · checked 2026-12-12 · eBay, https://alt.xyz/itm/f8e5089f-61c8-4a98-a3ec-7759ab66a8bd/sold
 
-- **PSA 10**: 1 sale, newest 2024-10-24 at $51
+- **PSA 10**: 16 sales, newest 2026-10-21 at $225
+- **PSA 9**: 16 sales, newest 2026-12-03 at $49
+- **PSA 8**: 3 sales, newest 2026-09-16 at $42
+- **PSA 7**: 1 sale, newest 2026-07-12 at $14
+- **PSA 6**: 1 sale, newest 2026-04-22 at $25
+- **CGC 10**: 3 sales, newest 2026-07-24 at $42
+- **CGC 9**: 3 sales, newest 2026-10-21 at $100
+- **CGC 8.5**: 1 sale, newest 2026-05-30 at $34
+- **CGC 8**: 1 sale, newest 2026-07-24 at $31
+- **BGS 9.5**: 1 sale, newest 2025-12-28 at $31
+- **CGC 7.5**: 1 sale, newest 2026-01-04 at $15
+- **CGC Pristine 10**: 1 sale, newest 2026-04-10 at $210
 
 ## 1998 Pokémon Japanese Vending Series 3 The Puzzle of Pokémon Tower #1
 `puzzle-of-pokemon-tower-japanese-vending-series-3` · checked 2026-12-05 · eBay
@@ -33886,9 +33897,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2026-09-18 at $1,025
 
 ## 2004 Pokémon EX FireRed & LeafGreen Tauros #16 Reverse Holo
-`tauros-ex-firered-leafgreen-reverse-holo-16` · checked 2026-12-08 · eBay, Alt, Goldin, Heritage, Fanatics
+`tauros-ex-firered-leafgreen-reverse-holo-16` · checked 2026-12-12 · eBay, Alt, Goldin, Heritage, Fanatics, https://alt.xyz/itm/6b3879d2-6b82-4a35-be4b-acf9fd47ac0f/sold
 
-- **PSA 10**: 1 sale, newest 2025-09-03 at $206
+- **PSA 10**: 16 sales, newest 2026-10-30 at $3,151
+- **PSA 9**: 9 sales, newest 2026-10-18 at $302
+- **PSA 8**: 6 sales, newest 2026-10-07 at $150
+- **PSA 7**: 4 sales, newest 2026-10-10 at $57
+- **PSA 6**: 3 sales, newest 2026-10-28 at $120
+- **PSA 5**: 1 sale, newest 2026-05-07 at $18
+- **CGC 10**: 5 sales, newest 2026-09-30 at $301
+- **CGC 9**: 1 sale, newest 2026-03-29 at $30
+- **CGC 8.5**: 1 sale, newest 2026-02-15 at $22
+- **CGC 8**: 2 sales, newest 2026-11-22 at $30
+- **CGC Pristine 10**: 1 sale, newest 2026-07-12 at $420
 
 ## 2004 Pokémon EX FireRed & LeafGreen Venusaur ex #112 Holo
 `venusaur-ex-ex-firered-leafgreen-holo-112` · checked 2026-12-08 · eBay, Alt, Goldin, Heritage, Fanatics

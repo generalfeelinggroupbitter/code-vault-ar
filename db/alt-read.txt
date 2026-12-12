@@ -6257,3 +6257,5 @@ steves-beldum-sv-black-star-promo-207-holo | ONEREAD-DONE | 2026-12-12 | replace
 sudowoodo-japanese-wind-from-the-sea-1st-edition-holo-58 | ONEREAD-DONE | 2026-12-12 | replaced 5 sales of the last 12 months with 49 from Alt; pop 23 grades
 sudowoodo-japanese-wind-from-the-sea-holo-58 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 3 from Alt; pop 13 grades
 suicune-shining-fates-shiny-vault-sv022 | ONEREAD-DONE | 2026-12-12 | replaced 5 sales of the last 12 months with 82 from Alt; pop 22 grades
+tauros-ex-firered-leafgreen-reverse-holo-16 | ONEREAD-DONE | 2026-12-12 | replaced 0 sales of the last 12 months with 48 from Alt; pop 22 grades
+the-last-cave-cerulean-japanese-vending-series-3 | ONEREAD-DONE | 2026-12-12 | replaced 0 sales of the last 12 months with 47 from Alt; pop 24 grades
