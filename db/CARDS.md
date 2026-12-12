@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 270156 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 270326 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -21627,10 +21627,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2025-12-21 at $707
 
 ## 2001 Pokémon Japanese VS Series Morty's Murkrow #25 Holo
-`morty-s-murkrow-japanese-vs-series-holo-25` · checked 2026-12-05 · -
+`morty-s-murkrow-japanese-vs-series-holo-25` · checked 2026-12-12 · https://alt.xyz/itm/9669d3cc-ee1a-4e3f-b75d-6d47fa01b912/sold
 
-- **PSA 10**: 4 sales, newest 2026-07-09 at $900
-- **PSA 6**: 1 sale, newest 2025-10-14 at $50
+- **PSA 10**: 19 sales, newest 2026-11-29 at $960
+- **PSA 9**: 16 sales, newest 2026-11-16 at $325
+- **PSA 8**: 11 sales, newest 2026-11-28 at $158
+- **PSA 7**: 5 sales, newest 2026-10-25 at $236
+- **PSA 6**: 4 sales, newest 2026-10-09 at $91
+- **PSA 1**: 1 sale, newest 2026-10-28 at $250
+- **CGC 10**: 5 sales, newest 2026-11-24 at $450
+- **CGC 9.5**: 2 sales, newest 2026-10-19 at $325
+- **CGC 9**: 2 sales, newest 2026-11-22 at $216
+- **CGC 8.5**: 2 sales, newest 2026-09-09 at $225
+- **CGC 8**: 1 sale, newest 2026-01-04 at $52
+- **CGC 7**: 2 sales, newest 2026-11-08 at $82
+- **BGS 9.5**: 1 sale, newest 2026-05-08 at $600
+- **BGS 9**: 1 sale, newest 2026-09-26 at $298
+- **CGC 2.5**: 1 sale, newest 2026-11-15 at $41
+- **CGC 6**: 1 sale, newest 2026-09-08 at $103
+- **CGC 6.5**: 1 sale, newest 2026-06-06 at $70
+- **CGC 7.5**: 2 sales, newest 2026-10-19 at $128
 
 ## 2001 Pokémon Japanese VS Series Rocket's Entei #95 Holo
 `rocket-s-entei-japanese-vs-series-holo-95` · checked 2026-12-05 · -
@@ -33417,11 +33433,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG 9**: 1 sale, newest 2026-11-05 at $1,112
 
 ## 2004 Pokémon EX FireRed & LeafGreen Mr. Mime ex #111 Holo
-`mr-mime-ex-ex-firered-leafgreen-holo-111` · checked 2026-12-05 · eBay, Fanatics, Alt, Goldin, Heritage
+`mr-mime-ex-ex-firered-leafgreen-holo-111` · checked 2026-12-12 · eBay, Fanatics, Alt, Goldin, Heritage, https://alt.xyz/itm/bbe66084-cd59-4fdf-80db-dd4d78b3ec05/sold
 
-- **PSA 10**: 3 sales, newest 2026-08-30 at $2,500
-- **PSA 9**: 1 sale, newest 2025-09-20 at $199
-- **PSA 6**: 1 sale, newest 2026-11-24 at $157
+- **PSA 10**: 17 sales, newest 2026-12-06 at $2,400
+- **PSA 9**: 16 sales, newest 2026-12-02 at $338
+- **PSA 8**: 14 sales, newest 2026-12-06 at $500
+- **PSA 7**: 8 sales, newest 2026-11-14 at $230
+- **PSA 6**: 5 sales, newest 2026-11-25 at $115
+- **PSA 5**: 1 sale, newest 2026-02-15 at $32
+- **PSA 4**: 3 sales, newest 2026-09-18 at $70
+- **PSA 1**: 3 sales, newest 2026-11-29 at $115
+- **CGC 10**: 12 sales, newest 2026-11-28 at $600
+- **CGC 9.5**: 1 sale, newest 2026-09-13 at $192
+- **CGC 9**: 6 sales, newest 2026-10-23 at $550
+- **CGC 8.5**: 3 sales, newest 2026-10-18 at $132
+- **CGC 8**: 2 sales, newest 2026-08-23 at $135
+- **CGC 7**: 2 sales, newest 2026-11-01 at $86
+- **BGS 9.5**: 4 sales, newest 2026-11-22 at $495
+- **CGC 6**: 1 sale, newest 2026-01-31 at $42
+- **CGC 7.5**: 2 sales, newest 2026-11-08 at $87
+- **CGC Pristine 10**: 1 sale, newest 2025-12-19 at $441
+- **PSA 6.5**: 1 sale, newest 2026-10-20 at $169
+- **SGC 7**: 1 sale, newest 2026-08-22 at $62
 
 ## 2004 Pokémon EX FireRed & LeafGreen Nidoking #8 Holo
 `nidoking-ex-firered-leafgreen-holo-8` · checked 2026-12-08 · eBay, Heritage, Alt, Goldin, Fanatics

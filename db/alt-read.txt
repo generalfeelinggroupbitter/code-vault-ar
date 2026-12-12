@@ -6198,3 +6198,5 @@ mewtwo-expedition-reverse-holo-56 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales
 mewtwo-japanese-topsun-green-back-150 | ONEREAD-DONE | 2026-12-12 | replaced 0 sales of the last 12 months with 47 from Alt; pop 28 grades
 moltres-ex-ex-firered-leafgreen-holo-115 | ONEREAD-DONE | 2026-12-12 | replaced 3 sales of the last 12 months with 147 from Alt; pop 41 grades
 moltres-japanese-mysterious-mountains-1st-edition-holo-19 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 45 from Alt; pop 28 grades
+morty-s-murkrow-japanese-vs-series-holo-25 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 73 from Alt; pop 34 grades
+mr-mime-ex-ex-firered-leafgreen-holo-111 | ONEREAD-DONE | 2026-12-12 | replaced 3 sales of the last 12 months with 101 from Alt; pop 35 grades
