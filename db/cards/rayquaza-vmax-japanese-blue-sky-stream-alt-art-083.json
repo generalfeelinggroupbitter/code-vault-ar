@@ -15,58 +15,220 @@
  "certs": {},
  "sales": [
   {
-   "d": "2026-11-23",
+   "d": "2026-12-06",
    "g": "PSA 10",
-   "usd": 4440.0,
-   "v": "Fanatics"
+   "usd": 4900,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "PSA 10",
+   "usd": 5401,
+   "v": "Alt-reported CardHobby (auction)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "BGS Black Label 10",
+   "usd": 17690,
+   "v": "Alt-reported Goldin (auction)"
+  },
+  {
+   "d": "2026-11-22",
+   "g": "PSA 10",
+   "usd": 4440,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-21",
+   "g": "PSA 10",
+   "usd": 5433,
+   "v": "Alt-reported CardHobby (auction)"
+  },
+  {
+   "d": "2026-11-15",
+   "g": "BGS 10",
+   "usd": 4080,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-11",
+   "g": "PSA 10",
+   "usd": 5201,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-08",
+   "g": "PSA 10",
+   "usd": 5087,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-08",
+   "g": "PSA 10",
+   "usd": 5000,
+   "v": "Alt-reported eBay (best offer)"
   },
   {
    "d": "2026-11-04",
    "g": "PSA 10",
-   "usd": 4950.0,
-   "v": "eBay"
+   "usd": 5310,
+   "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-07-06",
+   "d": "2026-11-04",
    "g": "PSA 10",
-   "usd": 1888.0,
-   "v": "eBay"
+   "usd": 4950,
+   "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-06-20",
+   "d": "2026-10-22",
    "g": "PSA 10",
-   "usd": 8500.0,
-   "v": "eBay"
+   "usd": 5300,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-18",
+   "g": "PSA 10",
+   "usd": 5510,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-15",
+   "g": "PSA 10",
+   "usd": 5132,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-10-14",
+   "g": "PSA 10",
+   "usd": 5700,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-04",
+   "g": "BGS Black Label 10",
+   "usd": 30600,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-09-30",
+   "g": "BGS 10",
+   "usd": 4900,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-09-20",
+   "g": "BGS 10",
+   "usd": 5343,
+   "v": "Alt-reported CardHobby (auction)"
+  },
+  {
+   "d": "2026-09-20",
+   "g": "BGS 10",
+   "usd": 5160,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-08-30",
+   "g": "BGS 9.5",
+   "usd": 2650,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-08-12",
+   "g": "PSA 9",
+   "usd": 2650,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-08-02",
+   "g": "BGS Black Label 10",
+   "usd": 45600,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-07-03",
+   "g": "CGC 7.5",
+   "usd": 1500,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-06-29",
+   "g": "PSA 9",
+   "usd": 3050,
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-06-10",
    "g": "PSA 9",
-   "usd": 3000.0,
-   "v": "eBay"
+   "usd": 3000,
+   "v": "Alt-reported eBay (best offer)"
   },
   {
-   "d": "2026-05-10",
-   "g": "PSA 10",
-   "usd": 6800.0,
-   "v": "eBay"
+   "d": "2026-05-11",
+   "g": "CGC 10",
+   "usd": 3105,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-03-13",
+   "g": "PSA 3",
+   "usd": 1200,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-03-09",
+   "g": "PSA 9",
+   "usd": 1862,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-03-03",
+   "g": "PSA 3",
+   "usd": 945,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-03-01",
+   "g": "BGS 10",
+   "usd": 5400,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
   },
   {
    "d": "2026-02-08",
    "g": "PSA 9",
-   "usd": 2800.0,
-   "v": "eBay"
+   "usd": 2800,
+   "v": "Alt-reported eBay (best offer)"
   },
   {
-   "d": "2026-01-31",
-   "g": "PSA 10",
-   "usd": 520.0,
-   "v": "eBay"
+   "d": "2026-02-01",
+   "g": "BGS 10",
+   "usd": 4950,
+   "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-01-26",
-   "g": "PSA 10",
-   "usd": 5000.0,
-   "v": "eBay"
+   "d": "2026-02-01",
+   "g": "BGS 10",
+   "usd": 4103,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-01-25",
+   "g": "PSA 9",
+   "usd": 1254,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-01-11",
+   "g": "PSA 4",
+   "usd": 1080,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2025-12-28",
+   "g": "BGS 10",
+   "usd": 4000,
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2025-08-09",
@@ -172,9 +334,11 @@
   "Goldin",
   "Heritage"
  ],
- "sources": [],
+ "sources": [
+  "https://alt.xyz/itm/493d7666-db03-46f6-887c-735385979b12/sold"
+ ],
  "note": "eBay per card, offset 0 (2 searches). PSA 10 ranges $520 (2026-01-31) to $8,500 (2026-06-20); wide spread, all kept, lot pages not checked. Row with grade 'PSA 083' (2026-03-13 $1,200) and ungraded row left out.",
- "asOf": "2026-12-07",
+ "asOf": "2026-12-12",
  "story": [
   [
    "Artwork",
@@ -187,6 +351,96 @@
   [
    "Release",
    "Blue Sky Stream hit Japanese shops on July 9, 2021, sharing launch day with Skyscraping Perfection. Its packs held just five cards, and no Psychic, Darkness or Metal Pokémon were invited to the party."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   2586
+  ],
+  [
+   "PSA 9",
+   357
+  ],
+  [
+   "PSA 8",
+   67
+  ],
+  [
+   "PSA 7",
+   35
+  ],
+  [
+   "PSA 6",
+   13
+  ],
+  [
+   "PSA 5",
+   6
+  ],
+  [
+   "PSA 4",
+   3
+  ],
+  [
+   "PSA 3",
+   2
+  ],
+  [
+   "BGS 10",
+   69
+  ],
+  [
+   "BGS 9.5",
+   84
+  ],
+  [
+   "BGS 9",
+   13
+  ],
+  [
+   "BGS 8.5",
+   1
+  ],
+  [
+   "BGS 7.5",
+   1
+  ],
+  [
+   "BGS Black Label 10",
+   29
+  ],
+  [
+   "CGC 10",
+   17
+  ],
+  [
+   "CGC 9.5",
+   1
+  ],
+  [
+   "CGC 9",
+   10
+  ],
+  [
+   "CGC 8.5",
+   5
+  ],
+  [
+   "CGC 8",
+   2
+  ],
+  [
+   "CGC 7.5",
+   1
+  ],
+  [
+   "CGC 7",
+   1
+  ],
+  [
+   "CGC Pristine 10",
+   5
   ]
  ]
 }

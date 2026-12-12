@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 290248 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 290299 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -41026,12 +41026,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG 5**: 1 sale, newest 2026-10-15 at $2,064
 
 ## 2005 Pokémon Japanese Mirage Forest Gold Star Regice #033 Holo 1st Edition
-`regice-japanese-mirage-forest-gold-star-1st-edition-033` · checked 2026-12-05 · -
+`regice-japanese-mirage-forest-gold-star-1st-edition-033` · checked 2026-12-12 · https://alt.xyz/itm/5c349d62-fef7-42bf-bf94-87f17cbc4772/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-23 at $15,600
-- **PSA 9**: 1 sale, newest 2026-03-15 at $2,100
-- **PSA 8**: 1 sale, newest 2026-11-09 at $2,600
-- **PSA 4**: 1 sale, newest 2026-08-10 at $1,195
+- **PSA 10**: 8 sales, newest 2026-11-22 at $15,600
+- **PSA 9**: 7 sales, newest 2026-10-25 at $2,190
+- **PSA 8**: 3 sales, newest 2026-11-09 at $2,600
+- **PSA 5**: 1 sale, newest 2026-07-17 at $992
+- **PSA 4**: 2 sales, newest 2026-08-10 at $1,195
+- **PSA 3**: 4 sales, newest 2026-11-26 at $513
+- **PSA 1**: 1 sale, newest 2026-09-30 at $1,300
+- **BGS 5**: 1 sale, newest 2026-11-11 at $1,235
+- **CGC 7.5**: 1 sale, newest 2026-07-15 at $960
 
 ## 2005 Pokémon Japanese Mirage Forest Gold Star Regice #033 Holo Unlimited
 `regice-japanese-mirage-forest-gold-star-033` · checked 2026-12-05 · -
@@ -53612,10 +53617,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 4 sales, newest 2026-11-19 at $950
 
 ## 2021 Pokémon Japanese Blue Sky Stream Rayquaza VMAX #083/067 Alt Art
-`rayquaza-vmax-japanese-blue-sky-stream-alt-art-083` · checked 2026-12-07 · -
+`rayquaza-vmax-japanese-blue-sky-stream-alt-art-083` · checked 2026-12-12 · https://alt.xyz/itm/493d7666-db03-46f6-887c-735385979b12/sold
 
-- **PSA 10**: 21 sales, newest 2026-11-23 at $4,440
-- **PSA 9**: 4 sales, newest 2026-06-10 at $3,000
+- **PSA 10**: 27 sales, newest 2026-12-06 at $4,900
+- **PSA 9**: 8 sales, newest 2026-08-12 at $2,650
+- **PSA 4**: 1 sale, newest 2026-01-11 at $1,080
+- **PSA 3**: 2 sales, newest 2026-03-13 at $1,200
+- **CGC 10**: 1 sale, newest 2026-05-11 at $3,105
+- **BGS 10**: 8 sales, newest 2026-11-15 at $4,080
+- **BGS 9.5**: 1 sale, newest 2026-08-30 at $2,650
+- **BGS Black Label 10**: 3 sales, newest 2026-11-29 at $17,690
+- **CGC 7.5**: 1 sale, newest 2026-07-03 at $1,500
 
 ## 2021 Pokémon Japanese Eevee Heroes Eeveelution Set Promo Espeon VMAX #189/S-P
 `espeon-vmax-japanese-eevee-heroes-set-promo-189-s-p` · checked 2026-12-12 · https://alt.xyz/itm/d156a118-63a5-479f-8460-8eeea435d999/sold
