@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 296712 verified sales. Updated 2026-12-13. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 296877 verified sales. Updated 2026-12-13. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -21864,19 +21864,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 4 sales, newest 2026-09-11 at $375
 
 ## 2001 Pokémon Japanese VS Series 1st Edition Morty's Gengar #21 Holo
-`morty-s-gengar-japanese-vs-series-1st-edition-holo-21` · checked 2026-12-05 · -
+`morty-s-gengar-japanese-vs-series-1st-edition-holo-21` · checked 2026-12-13 · https://alt.xyz/itm/2cc06074-b5ba-4a83-b378-1fabcf1b9673/sold
 
-- **PSA 10**: 20 sales, newest 2026-10-13 at $6,000
-- **PSA 9**: 21 sales, newest 2026-10-13 at $1,425
-- **PSA 8**: 9 sales, newest 2026-10-25 at $936
-- **PSA 7**: 2 sales, newest 2026-10-19 at $745
-- **PSA 6**: 1 sale, newest 2026-10-27 at $650
-- **PSA 5**: 2 sales, newest 2026-11-16 at $455
-- **CGC 10**: 1 sale, newest 2024-11-09 at $172
+- **PSA 10**: 28 sales, newest 2026-11-30 at $6,777
+- **PSA 9**: 24 sales, newest 2026-12-10 at $1,625
+- **PSA 8**: 18 sales, newest 2026-11-28 at $900
+- **PSA 7**: 14 sales, newest 2026-12-06 at $752
+- **PSA 6**: 10 sales, newest 2026-11-30 at $625
+- **PSA 5**: 4 sales, newest 2026-11-16 at $455
+- **PSA 3**: 1 sale, newest 2026-10-07 at $375
+- **PSA 1**: 5 sales, newest 2026-11-11 at $355
+- **CGC 10**: 6 sales, newest 2026-08-27 at $1,680
 - **CGC 9.5**: 1 sale, newest 2026-08-30 at $1,199
-- **CGC 9**: 1 sale, newest 2025-09-01 at $192
-- **CGC 8**: 2 sales, newest 2026-08-31 at $348
-- **CGC 7**: 1 sale, newest 2026-03-23 at $222
+- **CGC 9**: 9 sales, newest 2026-10-31 at $1,075
+- **CGC 8.5**: 4 sales, newest 2026-10-15 at $588
+- **CGC 8**: 2 sales, newest 2026-08-30 at $348
+- **CGC 7**: 5 sales, newest 2026-10-21 at $605
+- **BGS 8.5**: 1 sale, newest 2026-05-15 at $1,109
+- **BGS 7**: 1 sale, newest 2026-12-02 at $451
+- **CGC 4**: 1 sale, newest 2026-09-28 at $400
+- **CGC 5**: 1 sale, newest 2026-11-25 at $346
+- **CGC 6**: 1 sale, newest 2026-10-15 at $499
+- **CGC 6.5**: 1 sale, newest 2026-12-11 at $485
+- **CGC 7.5**: 2 sales, newest 2026-09-09 at $580
+- **TAG 10**: 1 sale, newest 2026-01-22 at $1,350
 
 ## 2001 Pokémon Japanese VS Series 1st Edition Morty's Murkrow #25 Holo
 `morty-s-murkrow-japanese-vs-series-1st-edition-holo-25` · checked 2026-12-10 · https://alt.xyz/itm/9669d3cc-ee1a-4e3f-b75d-6d47fa01b912/sold
@@ -33140,12 +33151,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 6**: 1 sale, newest 2026-06-19 at $332
 
 ## 2003 Pokémon EX Ruby & Sapphire Mightyena #10 Holo
-`mightyena-ex-ruby-sapphire-holo-10` · checked 2026-12-05 · -
+`mightyena-ex-ruby-sapphire-holo-10` · checked 2026-12-13 · https://alt.xyz/itm/76bbf171-0138-48ba-a06c-9359e5fbde3e/sold
 
-- **PSA 10**: 2 sales, newest 2026-09-02 at $1,153
-- **PSA 9**: 2 sales, newest 2025-12-11 at $70
-- **PSA 8**: 1 sale, newest 2026-12-04 at $77
-- **PSA 7**: 1 sale, newest 2026-09-14 at $55
+- **PSA 10**: 10 sales, newest 2026-10-29 at $3,481
+- **PSA 9**: 18 sales, newest 2026-12-06 at $270
+- **PSA 8**: 8 sales, newest 2026-12-04 at $80
+- **PSA 7**: 7 sales, newest 2026-11-26 at $46
+- **PSA 6**: 4 sales, newest 2026-10-11 at $99
+- **PSA 5**: 1 sale, newest 2026-10-18 at $32
+- **PSA 1**: 1 sale, newest 2026-03-11 at $30
+- **CGC 10**: 5 sales, newest 2026-06-12 at $150
+- **CGC 9.5**: 5 sales, newest 2026-11-10 at $153
+- **CGC 9**: 15 sales, newest 2026-11-02 at $150
+- **CGC 8.5**: 8 sales, newest 2026-11-16 at $75
+- **CGC 8**: 1 sale, newest 2026-10-25 at $35
+- **CGC 7**: 1 sale, newest 2026-11-08 at $16
+- **BGS 7**: 1 sale, newest 2026-01-13 at $9
+- **CGC 2.5**: 1 sale, newest 2026-09-27 at $14
+- **CGC 4.5**: 1 sale, newest 2026-08-16 at $19
+- **CGC 7.5**: 4 sales, newest 2026-09-27 at $31
+- **CGC Authentic**: 1 sale, newest 2026-11-01 at $13
 
 ## 2003 Pokémon EX Ruby & Sapphire Numel #61 Reverse Holo
 `numel-ex-ruby-sapphire-reverse-holo-61` · checked 2026-12-10 · https://alt.xyz/itm/e3edd6f3-4b79-4531-84c2-e2a59a0371d4/sold
