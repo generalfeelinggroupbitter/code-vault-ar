@@ -6605,3 +6605,5 @@ raichu-heartgold-soulsilver-reverse-holo-10 | ONEREAD-DONE | 2026-12-12 | replac
 raichu-heartgold-soulsilver-undaunted-83-holo | ONEREAD-DONE | 2026-12-12 | replaced 127 sales of the last 12 months with 122 from Alt; pop 36 grades
 raichu-japanese-soulsilver-collection-1st-edition-holo-33 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 54 from Alt; pop 27 grades
 raichu-pop-series-9-cracked-ice-reverse-holo-3 | ONEREAD-DONE | 2026-12-12 | replaced 4 sales of the last 12 months with 42 from Alt; pop 23 grades
+raikou-diamond-pearl-cracked-ice-holo-16 | ONEREAD-DONE | 2026-12-12 | replaced 55 sales of the last 12 months with 65 from Alt; pop 34 grades
+raikou-ex-unseen-forces-gold-star-holo-114 | ONEREAD-DONE | 2026-12-12 | replaced 24 sales of the last 12 months with 246 from Alt; pop 47 grades

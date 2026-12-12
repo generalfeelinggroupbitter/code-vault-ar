@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 289472 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 289704 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -40250,19 +40250,36 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-11-01 at $32
 
 ## 2005 Pokémon EX Unseen Forces Raikou #114 Gold Star Holo
-`raikou-ex-unseen-forces-gold-star-holo-114` · checked 2026-12-06 · Fanatics, Goldin, Heritage, eBay
+`raikou-ex-unseen-forces-gold-star-holo-114` · checked 2026-12-12 · Fanatics, Goldin, Heritage, eBay, https://alt.xyz/itm/8ce3a498-0d94-4c51-90f5-438479012a2c/sold
 
-- **PSA 10**: 10 sales, newest 2026-11-30 at $14,400
-- **PSA 9**: 9 sales, newest 2026-11-09 at $3,960
-- **PSA 8**: 6 sales, newest 2026-11-30 at $1,800
-- **PSA 7**: 2 sales, newest 2026-11-23 at $2,100
-- **PSA 6**: 1 sale, newest 2026-11-30 at $1,500
-- **PSA 1**: 1 sale, newest 2025-09-11 at $699
-- **CGC 10**: 1 sale, newest 2026-03-16 at $2,000
-- **CGC 9.5**: 1 sale, newest 2022-11-18 at $433
-- **CGC 9**: 2 sales, newest 2026-03-18 at $1,499
-- **CGC Pristine 10**: 1 sale, newest 2022-07-15 at $732
-- **PSA 8.5**: 1 sale, newest 2026-11-09 at $3,120
+- **PSA 10**: 18 sales, newest 2026-12-06 at $24,600
+- **PSA 9**: 18 sales, newest 2026-12-10 at $3,034
+- **PSA 8**: 14 sales, newest 2026-12-10 at $2,400
+- **PSA 7**: 15 sales, newest 2026-12-05 at $1,500
+- **PSA 6**: 14 sales, newest 2026-12-04 at $1,625
+- **PSA 5**: 13 sales, newest 2026-12-10 at $2,150
+- **PSA 4**: 5 sales, newest 2026-10-17 at $1,653
+- **PSA 3**: 12 sales, newest 2026-11-11 at $1,600
+- **PSA 2**: 6 sales, newest 2026-12-09 at $1,007
+- **PSA 1**: 14 sales, newest 2026-11-24 at $1,400
+- **CGC 10**: 15 sales, newest 2026-12-10 at $3,120
+- **CGC 9.5**: 8 sales, newest 2026-09-06 at $2,102
+- **CGC 9**: 16 sales, newest 2026-12-06 at $2,190
+- **CGC 8.5**: 14 sales, newest 2026-12-06 at $1,800
+- **CGC 8**: 6 sales, newest 2026-12-03 at $1,620
+- **CGC 7**: 1 sale, newest 2026-11-11 at $1,850
+- **BGS 9.5**: 14 sales, newest 2026-11-22 at $2,806
+- **BGS 9**: 16 sales, newest 2026-11-08 at $2,755
+- **BGS 8.5**: 10 sales, newest 2026-10-11 at $2,733
+- **BGS 8**: 2 sales, newest 2026-07-09 at $1,150
+- **BGS 3**: 1 sale, newest 2026-10-11 at $1,312
+- **CGC 5**: 1 sale, newest 2026-10-08 at $1,599
+- **CGC 5.5**: 2 sales, newest 2026-11-19 at $1,450
+- **CGC 6.5**: 1 sale, newest 2026-07-01 at $800
+- **CGC 7.5**: 2 sales, newest 2026-09-13 at $1,525
+- **CGC Pristine 10**: 15 sales, newest 2026-11-17 at $8,500
+- **PSA 1.5**: 2 sales, newest 2026-11-15 at $1,220
+- **PSA 8.5**: 2 sales, newest 2026-11-08 at $3,120
 
 ## 2005 Pokémon EX Unseen Forces Rocket's Persian ex #116 Holo
 `rockets-persian-ex-ex-unseen-forces-holo-116` · checked 2026-12-11 · Fanatics, Goldin, Heritage, eBay, https://alt.xyz/itm/0996e5c1-942e-40a9-9e1b-1a53744156f7/sold
@@ -46438,15 +46455,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 2 sales, newest 2026-11-08 at $36
 
 ## 2007 Pokémon Diamond & Pearl Raikou #16 Cracked Ice Holo
-`raikou-diamond-pearl-cracked-ice-holo-16` · checked 2026-12-07 · -
+`raikou-diamond-pearl-cracked-ice-holo-16` · checked 2026-12-12 · https://alt.xyz/itm/2a96a50f-9e2b-4bd7-9eb5-ce77ab89124e/sold
 
-- **PSA 10**: 1 sale, newest 2026-06-22 at $3,200
-- **PSA 9**: 15 sales, newest 2026-11-30 at $950
-- **PSA 8**: 25 sales, newest 2026-12-06 at $321
-- **CGC 10**: 1 sale, newest 2026-04-16 at $400
-- **CGC 9**: 6 sales, newest 2026-11-29 at $315
-- **CGC 8.5**: 5 sales, newest 2026-12-06 at $199
-- **CGC 8**: 3 sales, newest 2026-11-12 at $143
+- **PSA 10**: 2 sales, newest 2026-10-25 at $36,000
+- **PSA 9**: 8 sales, newest 2026-12-03 at $889
+- **PSA 8**: 16 sales, newest 2026-12-06 at $190
+- **PSA 7**: 8 sales, newest 2026-09-30 at $70
+- **PSA 6**: 2 sales, newest 2026-09-24 at $185
+- **PSA 5**: 2 sales, newest 2026-09-06 at $28
+- **PSA 1**: 1 sale, newest 2026-07-26 at $31
+- **CGC 10**: 2 sales, newest 2026-09-16 at $699
+- **CGC 9**: 7 sales, newest 2026-12-06 at $132
+- **CGC 8.5**: 6 sales, newest 2026-12-06 at $60
+- **CGC 8**: 2 sales, newest 2026-08-17 at $90
+- **BGS 9**: 2 sales, newest 2026-07-31 at $170
+- **BGS 8**: 1 sale, newest 2026-11-08 at $113
+- **BGS 7**: 1 sale, newest 2025-12-17 at $25
+- **CGC 7.5**: 2 sales, newest 2026-10-25 at $55
+- **CGC Authentic**: 2 sales, newest 2026-10-03 at $140
+- **PSA 8.5**: 2 sales, newest 2026-09-29 at $472
 
 ## 2007 Pokémon Diamond & Pearl Roserade #13 Reverse Holo
 `roserade-diamond-pearl-reverse-holo-13` · checked 2026-12-07 · -
