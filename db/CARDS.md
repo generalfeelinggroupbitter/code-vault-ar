@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 269823 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 269829 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -36843,10 +36843,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1**: 2 sales, newest 2026-10-05 at $2,250
 
 ## 2005 Pokémon EX Delta Species Metang #49 Reverse Holo
-`metang-ex-delta-species-reverse-holo-49` · checked 2026-12-06 · eBay
+`metang-ex-delta-species-reverse-holo-49` · checked 2026-12-12 · eBay, https://alt.xyz/itm/e387b779-7d52-49fa-a95a-d2e29fa35e4e/sold
 
-- **PSA 9**: 1 sale, newest 2026-03-07 at $105
-- **CGC 10**: 1 sale, newest 2026-11-09 at $360
+- **PSA 10**: 4 sales, newest 2026-10-25 at $4,050
+- **PSA 9**: 6 sales, newest 2026-11-22 at $280
+- **PSA 8**: 8 sales, newest 2026-11-04 at $113
+- **CGC 10**: 6 sales, newest 2026-11-08 at $360
+- **CGC 9.5**: 3 sales, newest 2026-10-29 at $325
+- **CGC 9**: 5 sales, newest 2026-10-22 at $199
+- **CGC 8**: 1 sale, newest 2026-06-25 at $50
+- **CGC 6**: 1 sale, newest 2026-06-26 at $40
 
 ## 2005 Pokémon EX Delta Species Mewtwo #12 Holo
 `mewtwo-ex-delta-species-holo-12` · checked 2026-12-10 · eBay, https://alt.xyz/itm/434dd2a7-fff4-47ce-87e1-51611b916836/sold
@@ -47289,12 +47295,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 1 sale, newest 2026-03-02 at $850
 
 ## 2007 Pokémon Japanese Diamond & Pearl Shining Darkness Mew #182 Holo
-`mew-japanese-diamond-pearl-shining-darkness-holo-182` · checked 2026-12-08 · -
+`mew-japanese-diamond-pearl-shining-darkness-holo-182` · checked 2026-12-12 · https://alt.xyz/itm/47957d48-e2fd-46d5-8281-cd3bed42c8d4/sold
 
-- **PSA 10**: 44 sales, newest 2026-11-30 at $2,141
-- **PSA 9**: 26 sales, newest 2026-11-25 at $459
+- **PSA 10**: 14 sales, newest 2026-11-30 at $2,141
+- **PSA 9**: 16 sales, newest 2026-12-08 at $355
 - **PSA 8**: 6 sales, newest 2026-11-21 at $220
+- **PSA 7**: 3 sales, newest 2026-10-29 at $215
+- **PSA 6**: 4 sales, newest 2026-11-23 at $91
+- **PSA 5**: 1 sale, newest 2026-06-14 at $86
+- **PSA 4**: 1 sale, newest 2026-01-31 at $25
+- **PSA 1**: 4 sales, newest 2026-11-15 at $300
 - **BGS 9.5**: 2 sales, newest 2026-08-23 at $720
+- **BGS 7.5**: 1 sale, newest 2026-04-02 at $68
 
 ## 2007 Pokémon Japanese Diamond & Pearl Shining Darkness Palkia Lv.X 1st Edition Holo
 `palkia-lv-x-japanese-diamond-pearl-shining-darkness-1st-edition-holo` · checked 2026-12-08 · -

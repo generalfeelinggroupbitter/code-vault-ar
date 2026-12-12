@@ -6192,3 +6192,5 @@ magcargo-ex-unseen-forces-reverse-holo-41 | MACHINE-FAIL | 2026-12-12 | no exact
 magneton-japanese-vending-series-2-82 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
 marshtomp-ex-crystal-guardians-reverse-holo-24 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
 metagross-ex-hidden-legends-reverse-holo-11 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: 2004 Pokemon Ex Hidden Legends Metagross #11 (x3)
+metang-ex-delta-species-reverse-holo-49 | ONEREAD-DONE | 2026-12-12 | replaced 2 sales of the last 12 months with 34 from Alt; pop 23 grades
+mew-japanese-diamond-pearl-shining-darkness-holo-182 | ONEREAD-DONE | 2026-12-12 | replaced 78 sales of the last 12 months with 52 from Alt; pop 17 grades
