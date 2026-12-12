@@ -20,52 +20,40 @@
  "certs": {},
  "sales": [
   {
-   "d": "2026-11-30",
-   "g": "CGC 7",
-   "usd": 96,
-   "v": "Fanatics (auction)"
+   "d": "2026-10-14",
+   "g": "CGC 9",
+   "usd": 100,
+   "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-11-24",
-   "g": "CGC 6",
-   "usd": 69,
-   "v": "Fanatics (buy now)"
+   "d": "2026-10-14",
+   "g": "CGC 9",
+   "usd": 100,
+   "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-10-04",
-   "g": "PSA 2",
+   "d": "2026-10-11",
+   "g": "CGC 9",
+   "usd": 100,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-24",
+   "g": "CGC 9",
    "usd": 50,
-   "v": "eBay (buy now)"
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
   },
   {
-   "d": "2026-09-30",
-   "g": "PSA 7",
-   "usd": 299,
-   "v": "eBay (buy now)"
+   "d": "2026-09-19",
+   "g": "CGC 9",
+   "usd": 45,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
   },
   {
-   "d": "2026-09-20",
-   "g": "PSA 8",
-   "usd": 325,
-   "v": "eBay (buy now)"
-  },
-  {
-   "d": "2026-08-28",
-   "g": "PSA 6",
-   "usd": 50,
-   "v": "eBay (auction)"
-  },
-  {
-   "d": "2026-04-19",
-   "g": "PSA 9",
-   "usd": 1200,
-   "v": "eBay (auction)"
-  },
-  {
-   "d": "2026-03-23",
-   "g": "PSA 9",
-   "usd": 675,
-   "v": "eBay (buy now)"
+   "d": "2026-06-14",
+   "g": "CGC Authentic",
+   "usd": 19,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
   }
  ],
  "searched": [
@@ -75,7 +63,7 @@
   "Goldin",
   "Heritage"
  ],
- "asOf": "2026-12-05",
+ "asOf": "2026-12-12",
  "story": [
   [
    "Artwork",
@@ -88,6 +76,43 @@
   [
    "Set",
    "POP 7 ran from March to September 2008 in English, German and Spanish. Its Gallade-themed packs also hid an oddity: Wormadam Sandy Cloak, banned from the 2008 North American Professor Cup."
+  ]
+ ],
+ "sources": [
+  "https://alt.xyz/itm/1607744b-99de-4877-ab29-8145bc2fd6c2/sold"
+ ],
+ "pop": [
+  [
+   "CGC 9",
+   7
+  ],
+  [
+   "CGC 8.5",
+   3
+  ],
+  [
+   "CGC 8",
+   7
+  ],
+  [
+   "CGC 7.5",
+   10
+  ],
+  [
+   "CGC 7",
+   2
+  ],
+  [
+   "CGC 6.5",
+   1
+  ],
+  [
+   "CGC 5.5",
+   1
+  ],
+  [
+   "CGC Authentic",
+   1
   ]
  ]
 }

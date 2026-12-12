@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 282361 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 282450 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -36177,23 +36177,40 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 4**: 1 sale, newest 2026-11-08 at $1,700
 
 ## 2004 Pokémon Japanese Clash Of The Blue Sky Gold Star Latios #066 Holo 1st Edition
-`latios-japanese-clash-of-the-blue-sky-gold-star-1st-edition-066` · checked 2026-12-05 · -
+`latios-japanese-clash-of-the-blue-sky-gold-star-1st-edition-066` · checked 2026-12-12 · https://alt.xyz/itm/affeac02-b099-4fad-a25e-c8b2956a7dbb/sold
 
-- **PSA 9**: 1 sale, newest 2026-11-23 at $7,200
+- **PSA 10**: 10 sales, newest 2026-11-01 at $30,600
+- **PSA 9**: 5 sales, newest 2026-11-22 at $7,200
+- **PSA 8**: 5 sales, newest 2026-11-01 at $5,040
+- **PSA 7**: 5 sales, newest 2026-11-22 at $3,550
+- **PSA 6**: 3 sales, newest 2026-11-29 at $2,505
+- **PSA 5**: 3 sales, newest 2026-09-01 at $2,700
 - **PSA 4**: 1 sale, newest 2026-02-18 at $1,100
-- **PSA 3**: 1 sale, newest 2026-11-23 at $1,290
+- **PSA 3**: 3 sales, newest 2026-11-22 at $1,290
+- **BGS 8**: 1 sale, newest 2026-09-20 at $3,400
+- **BGS 7**: 1 sale, newest 2026-06-21 at $2,300
+- **CGC 6**: 1 sale, newest 2026-07-19 at $1,702
 
 ## 2004 Pokémon Japanese Clash Of The Blue Sky Gold Star Latios #066 Holo Unlimited
-`latios-japanese-clash-of-the-blue-sky-gold-star-066` · checked 2026-12-05 · -
+`latios-japanese-clash-of-the-blue-sky-gold-star-066` · checked 2026-12-12 · https://alt.xyz/itm/07c0bbe6-e3fe-45a5-9177-8c3011b8bf7f/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-23 at $34,200
-- **PSA 9**: 6 sales, newest 2026-07-27 at $6,600
+- **PSA 10**: 11 sales, newest 2026-11-22 at $34,200
+- **PSA 9**: 8 sales, newest 2026-10-25 at $7,800
 - **PSA 8**: 4 sales, newest 2026-09-20 at $5,499
 - **PSA 7**: 4 sales, newest 2026-05-24 at $2,300
-- **PSA 6**: 1 sale, newest 2024-01-25 at $350
-- **PSA 5**: 2 sales, newest 2026-08-01 at $1,980
-- **PSA 4**: 1 sale, newest 2026-07-22 at $1,644
+- **PSA 6**: 2 sales, newest 2026-10-04 at $2,640
+- **PSA 5**: 5 sales, newest 2026-08-01 at $1,980
+- **PSA 4**: 2 sales, newest 2026-12-08 at $1,684
+- **PSA 3**: 1 sale, newest 2026-10-04 at $1,750
+- **PSA 2**: 1 sale, newest 2026-11-01 at $1,320
+- **PSA 1**: 1 sale, newest 2026-07-12 at $1,258
+- **CGC 10**: 1 sale, newest 2026-06-29 at $6,700
+- **CGC 9**: 1 sale, newest 2026-08-10 at $4,900
+- **BGS 10**: 2 sales, newest 2026-05-31 at $22,800
 - **BGS 9**: 1 sale, newest 2026-07-22 at $5,000
+- **BGS 8.5**: 2 sales, newest 2026-11-01 at $4,320
+- **CGC 5.5**: 1 sale, newest 2026-11-08 at $2,136
+- **CGC 7.5**: 1 sale, newest 2026-04-05 at $2,025
 
 ## 2004 Pokémon Japanese Clash Of The Blue Sky Gold Star Rayquaza #067 Holo 1st Edition
 `rayquaza-japanese-clash-of-the-blue-sky-gold-star-1st-edition-067` · checked 2026-12-05 · -
@@ -49851,23 +49868,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-12-05 at $30
 
 ## 2008 Pokémon POP Series 7 Latias #3 Holo
-`latias-pop-series-7-holo-3` · checked 2026-12-05 · -
+`latias-pop-series-7-holo-3` · checked 2026-12-12 · https://alt.xyz/itm/7c6dbf7b-08be-4552-8fa8-5e2ce9784714/sold
 
-- **PSA 8**: 1 sale, newest 2025-12-18 at $90
-- **PSA 7**: 1 sale, newest 2026-07-01 at $122
-- **PSA 6**: 1 sale, newest 2026-09-04 at $80
-- **CGC 9**: 1 sale, newest 2026-11-14 at $235
+- **PSA 9**: 3 sales, newest 2026-11-26 at $4,098
+- **PSA 8**: 9 sales, newest 2026-11-15 at $900
+- **PSA 7**: 9 sales, newest 2026-11-15 at $197
+- **PSA 6**: 7 sales, newest 2026-10-01 at $130
+- **PSA 5**: 1 sale, newest 2026-10-14 at $238
+- **PSA 2**: 2 sales, newest 2026-10-04 at $65
+- **PSA 1**: 1 sale, newest 2026-10-11 at $128
 
 ## 2008 Pokémon POP Series 7 Latios #4 Holo
-`latios-pop-series-7-holo-4` · checked 2026-12-05 · -
+`latios-pop-series-7-holo-4` · checked 2026-12-12 · https://alt.xyz/itm/1607744b-99de-4877-ab29-8145bc2fd6c2/sold
 
-- **PSA 9**: 2 sales, newest 2026-04-19 at $1,200
-- **PSA 8**: 1 sale, newest 2026-09-20 at $325
-- **PSA 7**: 1 sale, newest 2026-09-30 at $299
-- **PSA 6**: 1 sale, newest 2026-08-28 at $50
-- **PSA 2**: 1 sale, newest 2026-10-04 at $50
-- **CGC 7**: 1 sale, newest 2026-11-30 at $96
-- **CGC 6**: 1 sale, newest 2026-11-24 at $69
+- **CGC 9**: 5 sales, newest 2026-10-14 at $100
+- **CGC Authentic**: 1 sale, newest 2026-06-14 at $19
 
 ## 2008 Pokémon POP Series 8 Carnivine #7 Reverse Holo (Cracked Ice)
 `carnivine-pop-series-8-reverse-holo-7` · checked 2026-12-05 · -
