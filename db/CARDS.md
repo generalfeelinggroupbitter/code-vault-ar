@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 286876 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 287035 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -53600,10 +53600,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 4 sales, newest 2026-10-18 at $14
 
 ## 2021 Pokémon Japanese Skyscraping Perfection Noivern V #074/067 Full Art
-`noivern-v-japanese-skyscraping-perfection-full-art-074` · checked 2026-12-07 · -
+`noivern-v-japanese-skyscraping-perfection-full-art-074` · checked 2026-12-12 · https://alt.xyz/itm/f9a26b68-9f0c-41f0-8e3b-877da20e4898/sold
 
-- **PSA 10**: 9 sales, newest 2026-11-23 at $78
-- **CGC Pristine 10**: 1 sale, newest 2026-11-09 at $55
+- **PSA 10**: 20 sales, newest 2026-11-23 at $78
+- **PSA 9**: 4 sales, newest 2026-10-25 at $40
+- **PSA 5**: 1 sale, newest 2026-06-19 at $26
+- **CGC 10**: 2 sales, newest 2026-11-01 at $17
+- **CGC 9**: 1 sale, newest 2026-09-11 at $63
+- **BGS 10**: 1 sale, newest 2025-12-30 at $200
+- **BGS Black Label 10**: 1 sale, newest 2026-07-30 at $1,750
+- **CGC Authentic**: 1 sale, newest 2026-10-25 at $46
+- **CGC Pristine 10**: 9 sales, newest 2026-11-08 at $55
 
 ## 2021 Pokémon Japanese VMAX Climax Acerola's Premonition #255/184 Full Art
 `acerolas-premonition-japanese-vmax-climax-full-art-255` · checked 2026-12-11 · https://alt.xyz/itm/50c6478e-ab21-4041-9f65-3b0173511b5c/sold
@@ -56050,9 +56057,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-03-14 at $25
 
 ## 2023 Pokémon Japanese Ruler of the Black Flame Ninetales #110 AR
-`ninetales-ar-japanese-ruler-of-the-black-flame-110` · checked 2026-12-07 · -
+`ninetales-ar-japanese-ruler-of-the-black-flame-110` · checked 2026-12-12 · https://alt.xyz/itm/f57fefe5-8b0b-4aa4-9792-37a566bf3200/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-05 at $81
+- **PSA 10**: 15 sales, newest 2026-12-10 at $80
+- **PSA 9**: 16 sales, newest 2026-12-11 at $40
+- **PSA 8**: 5 sales, newest 2026-10-10 at $15
+- **PSA 7**: 4 sales, newest 2026-09-11 at $22
+- **PSA 6**: 1 sale, newest 2026-02-01 at $9
+- **CGC 10**: 15 sales, newest 2026-12-09 at $39
+- **CGC 9.5**: 16 sales, newest 2026-11-01 at $37
+- **CGC 9**: 16 sales, newest 2026-12-11 at $16
+- **CGC 8.5**: 14 sales, newest 2026-12-10 at $25
+- **CGC 8**: 6 sales, newest 2026-11-29 at $12
+- **BGS 9.5**: 4 sales, newest 2026-11-03 at $51
+- **BGS 9**: 1 sale, newest 2026-09-25 at $11
+- **CGC 6**: 1 sale, newest 2026-08-23 at $6
+- **CGC 7.5**: 4 sales, newest 2026-11-18 at $15
+- **CGC Authentic**: 2 sales, newest 2026-05-28 at $16
+- **CGC Pristine 10**: 14 sales, newest 2026-12-07 at $40
 
 ## 2023 Pokémon Japanese Ruler of the Black Flame Poppy #138 SAR
 `poppy-sar-japanese-ruler-of-the-black-flame-138` · checked 2026-12-07 · -

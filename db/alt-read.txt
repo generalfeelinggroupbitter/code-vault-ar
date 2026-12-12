@@ -6571,3 +6571,5 @@ minun-pop-series-3-holo-4 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt se
 mismagius-diamond-pearl-reverse-holo-10 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: 2025 Pokemon Scarlet and Violet Gem Pack Volume 3 Simplified Chinese Mismagius #0907 / 2008 Pokemon Diamond and Pearl Stormfront Reverse Holo Mismagius #7
 misty-s-tentacruel-japanese-hanada-city-gym-deck-73-holo | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: 1998 Gym Booster 1: Leaders' Stadium Japanese Holo (No Rarity) Hanada City Gym Deck Misty's Tentacruel / 1998 Pokemon Gym 1 Leader's Stadium Japanese Holo Misty's Tentacruel #073
 moltres-bandai-carddass-vending-1996-red-prism | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
+ninetales-ar-japanese-ruler-of-the-black-flame-110 | ONEREAD-DONE | 2026-12-12 | replaced 5 sales of the last 12 months with 134 from Alt; pop 28 grades
+noivern-v-japanese-skyscraping-perfection-full-art-074 | ONEREAD-DONE | 2026-12-12 | replaced 6 sales of the last 12 months with 36 from Alt; pop 19 grades
