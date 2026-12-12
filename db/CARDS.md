@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 276341 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 276519 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -52829,11 +52829,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 1 sale, newest 2026-06-20 at $30
 
 ## 2021 Pokémon Japanese Skyscraping Perfection Duraludon VMAX #083/067 Alt Art
-`duraludon-vmax-japanese-skyscraping-perfection-alt-art-083` · checked 2026-12-07 · -
+`duraludon-vmax-japanese-skyscraping-perfection-alt-art-083` · checked 2026-12-12 · https://alt.xyz/itm/c40b6804-5008-4f01-9cbd-d414658bfed7/sold
 
-- **PSA 10**: 27 sales, newest 2026-11-28 at $159
-- **PSA 9**: 3 sales, newest 2026-03-07 at $91
+- **PSA 10**: 32 sales, newest 2026-11-28 at $159
+- **PSA 9**: 5 sales, newest 2026-05-28 at $120
 - **BGS 10**: 1 sale, newest 2026-01-11 at $180
+- **BGS Black Label 10**: 1 sale, newest 2026-12-03 at $604
 
 ## 2021 Pokémon Japanese Skyscraping Perfection Golurk V #070/067 Full Art
 `golurk-v-japanese-skyscraping-perfection-full-art-070` · checked 2026-12-07 · -
@@ -56631,10 +56632,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 16 sales, newest 2026-12-05 at $162
 
 ## 2024 Pokémon Twilight Masquerade Eevee #188 Illustration Rare
-`eevee-twilight-masquerade-illustration-rare-188` · checked 2026-12-07 · -
+`eevee-twilight-masquerade-illustration-rare-188` · checked 2026-12-12 · https://alt.xyz/itm/d3288ac2-74cd-49f1-b098-137b6ac9ab13/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-04 at $265
-- **CGC 9**: 1 sale, newest 2026-12-05 at $75
+- **PSA 10**: 16 sales, newest 2026-12-11 at $241
+- **PSA 9**: 11 sales, newest 2026-12-11 at $80
+- **PSA 8**: 14 sales, newest 2026-12-01 at $66
+- **PSA 7**: 9 sales, newest 2026-11-23 at $57
+- **PSA 6**: 2 sales, newest 2026-02-09 at $41
+- **PSA 5**: 3 sales, newest 2026-08-20 at $85
+- **PSA 4**: 1 sale, newest 2026-06-21 at $83
+- **PSA 3**: 1 sale, newest 2026-03-09 at $37
+- **CGC 10**: 15 sales, newest 2026-12-09 at $140
+- **CGC 9.5**: 16 sales, newest 2026-11-17 at $55
+- **CGC 9**: 16 sales, newest 2026-12-09 at $60
+- **CGC 8.5**: 7 sales, newest 2026-11-11 at $63
+- **CGC 8**: 7 sales, newest 2026-09-13 at $68
+- **BGS 9.5**: 15 sales, newest 2026-11-24 at $144
+- **BGS 9**: 15 sales, newest 2026-11-29 at $90
+- **BGS 8.5**: 1 sale, newest 2026-11-07 at $51
+- **BGS 7.5**: 1 sale, newest 2026-08-02 at $80
+- **CGC 7.5**: 2 sales, newest 2026-04-07 at $65
+- **CGC Authentic**: 2 sales, newest 2026-09-13 at $79
+- **CGC Pristine 10**: 16 sales, newest 2026-10-25 at $328
+- **PSA 8.5**: 2 sales, newest 2026-04-21 at $85
 
 ## 2024 Pokémon Twilight Masquerade Greninja ex #214 Special Illustration Rare
 `greninja-ex-twilight-masquerade-special-illustration-rare-214` · checked 2026-12-07 · -

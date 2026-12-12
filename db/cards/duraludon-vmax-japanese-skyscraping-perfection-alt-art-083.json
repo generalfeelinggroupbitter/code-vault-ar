@@ -15,58 +15,106 @@
  "certs": {},
  "sales": [
   {
-   "d": "2026-11-28",
-   "g": "PSA 10",
-   "usd": 159.0,
-   "v": "eBay"
+   "d": "2026-12-03",
+   "g": "BGS Black Label 10",
+   "usd": 604,
+   "v": "Alt-reported Alt (auction)"
   },
   {
-   "d": "2026-10-17",
+   "d": "2026-11-28",
    "g": "PSA 10",
-   "usd": 120.0,
-   "v": "eBay"
+   "usd": 159,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-04",
+   "g": "PSA 10",
+   "usd": 118,
+   "v": "Alt-reported CardHobby (auction)"
   },
   {
    "d": "2026-07-19",
    "g": "PSA 10",
-   "usd": 92.79,
-   "v": "eBay"
+   "usd": 93,
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-07-13",
    "g": "PSA 10",
-   "usd": 134.5,
-   "v": "eBay"
+   "usd": 135,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-05-28",
+   "g": "PSA 9",
+   "usd": 120,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-05-14",
+   "g": "PSA 10",
+   "usd": 126,
+   "v": "Alt-reported Alt (auction)"
   },
   {
    "d": "2026-05-12",
    "g": "PSA 10",
-   "usd": 119.25,
-   "v": "eBay"
+   "usd": 119,
+   "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-04-09",
+   "d": "2026-05-03",
    "g": "PSA 10",
-   "usd": 150.0,
-   "v": "eBay"
+   "usd": 224,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-05-02",
+   "g": "PSA 10",
+   "usd": 162,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-04-18",
+   "g": "PSA 10",
+   "usd": 210,
+   "v": "Alt-reported Alt (auction)"
   },
   {
    "d": "2026-03-20",
    "g": "PSA 10",
-   "usd": 180.0,
-   "v": "eBay"
+   "usd": 180,
+   "v": "Alt-reported eBay (best offer)"
   },
   {
    "d": "2026-03-07",
    "g": "PSA 9",
-   "usd": 91.0,
-   "v": "eBay"
+   "usd": 91,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-01-11",
+   "g": "PSA 9",
+   "usd": 40,
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-01-11",
    "g": "BGS 10",
-   "usd": 180.0,
-   "v": "eBay"
+   "usd": 180,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-01-01",
+   "g": "PSA 10",
+   "usd": 42,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2025-12-28",
+   "g": "PSA 10",
+   "usd": 101,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
   },
   {
    "d": "2025-12-11",
@@ -208,8 +256,10 @@
   "Heritage",
   "eBay"
  ],
- "sources": [],
- "asOf": "2026-12-07",
+ "sources": [
+  "https://alt.xyz/itm/c40b6804-5008-4f01-9cbd-d414658bfed7/sold"
+ ],
+ "asOf": "2026-12-12",
  "note": "Set sweep: all five sites at set level (Heritage, Goldin, Fanatics found almost nothing >= $50); eBay per card PSA search offset 0 for Duraludon VMAX, set-level PSA 10 for the rest. eBay rows with no card number/name in title left out.",
  "story": [
   [
@@ -223,6 +273,64 @@
   [
    "Desirability",
    "It shares its stats with the standard 330 HP VMAX but wears alternate art, and its English counterpart is the Evolving Skies Alternate Art Secret Duraludon VMAX."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   1011
+  ],
+  [
+   "PSA 9",
+   160
+  ],
+  [
+   "PSA 8",
+   17
+  ],
+  [
+   "PSA 7",
+   5
+  ],
+  [
+   "PSA 6",
+   5
+  ],
+  [
+   "PSA 5",
+   3
+  ],
+  [
+   "BGS 10",
+   8
+  ],
+  [
+   "BGS 9.5",
+   10
+  ],
+  [
+   "BGS Black Label 10",
+   2
+  ],
+  [
+   "CGC 10",
+   9
+  ],
+  [
+   "CGC 9.5",
+   1
+  ],
+  [
+   "CGC 7",
+   1
+  ],
+  [
+   "CGC 6.5",
+   1
+  ],
+  [
+   "CGC Pristine 10",
+   9
   ]
  ]
 }
