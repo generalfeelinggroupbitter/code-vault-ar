@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 281603 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 281613 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -46233,22 +46233,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-06-12 at $300
 
 ## 2007 Pokémon Diamond & Pearl Secret Wonders Jumpluff #11 Holo
-`jumpluff-secret-wonders-holo-11` · checked 2026-12-08 · -
+`jumpluff-secret-wonders-holo-11` · checked 2026-12-12 · https://alt.xyz/itm/eca5c97c-a058-4d2b-977d-016c0afedb99/sold
 
 - **PSA 10**: 4 sales, newest 2026-11-15 at $9,900
 - **PSA 9**: 6 sales, newest 2026-09-29 at $350
 - **PSA 8**: 9 sales, newest 2026-11-28 at $45
 - **PSA 7**: 1 sale, newest 2026-01-21 at $9
+- **PSA 5**: 3 sales, newest 2026-11-10 at $8
 - **CGC 9**: 4 sales, newest 2026-12-06 at $186
 - **CGC 8.5**: 1 sale, newest 2026-08-20 at $7
 - **CGC 8**: 1 sale, newest 2026-01-16 at $20
+- **CGC 7**: 1 sale, newest 2026-11-22 at $28
+- **CGC Authentic**: 1 sale, newest 2026-10-25 at $7
 
 ## 2007 Pokémon Diamond & Pearl Secret Wonders Jumpluff #11 Reverse Holo
-`jumpluff-secret-wonders-reverse-holo-11` · checked 2026-12-08 · -
+`jumpluff-secret-wonders-reverse-holo-11` · checked 2026-12-12 · https://alt.xyz/itm/9dca83f3-3973-4309-ba94-13135c50caab/sold
 
-- **PSA 9**: 1 sale, newest 2026-11-22 at $276
+- **PSA 9**: 2 sales, newest 2026-11-22 at $276
+- **PSA 7**: 2 sales, newest 2026-09-30 at $25
+- **PSA 5**: 1 sale, newest 2026-06-08 at $28
 - **CGC 9**: 2 sales, newest 2026-11-26 at $35
-- **CGC 8.5**: 1 sale, newest 2026-02-01 at $10
+- **CGC 8.5**: 2 sales, newest 2026-10-02 at $27
 
 ## 2007 Pokémon Diamond & Pearl Torterra Lv.X #122 Holo
 `torterra-lv-x-diamond-pearl-holo-122` · checked 2026-12-07 · -

@@ -6477,3 +6477,5 @@ infernape-4-lv-x-japanese-half-deck-1st-edition-holo-4 | MACHINE-FAIL | 2026-12-
 infernape-lv-x-japanese-diamond-pearl-space-time-creation-1st-edition-holo | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
 jet-energy-gold-japanese-paradise-dragona-94 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
 jigglypuff-corocoro-comics-promo-glossy-039 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: nothing
+jumpluff-secret-wonders-holo-11 | ONEREAD-DONE | 2026-12-12 | replaced 26 sales of the last 12 months with 31 from Alt; pop 22 grades
+jumpluff-secret-wonders-reverse-holo-11 | ONEREAD-DONE | 2026-12-12 | replaced 4 sales of the last 12 months with 9 from Alt; pop 15 grades
