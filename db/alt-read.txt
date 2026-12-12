@@ -6881,3 +6881,17 @@ porygon-z-lv-x-japanese-diamond-pearl-temple-of-anger-holo | ONEREAD-DONE | 2026
 puzzle-of-pokemon-tower-japanese-vending-series-3 | ONEREAD-DONE | 2026-12-13 | replaced 4 sales of the last 12 months with 44 from Alt; pop 25 grades
 rocket-s-suicune-japanese-vs-series-holo-96 | ONEREAD-DONE | 2026-12-13 | replaced 0 sales of the last 12 months with 96 from Alt; pop 34 grades
 sealeo-ex-legend-maker-reverse-holo-43 | ONEREAD-DONE | 2026-12-13 | replaced 2 sales of the last 12 months with 34 from Alt; pop 23 grades
+carvanha-ex-ruby-sapphire-reverse-holo-51 | MACHINE-FAIL | 2026-12-13 | no exact match in Alt search; Alt showed: nothing
+charizard-skyridge-crystal-reverse-holo-146 | MACHINE-FAIL | 2026-12-13 | no exact match in Alt search; Alt showed: 2003 Pokemon Skyridge Reverse Foil Charizard #146 / 2003 Pokemon Skyridge Reverse Foil Charizard #146 / 2003 Pokemon Skyridge Reverse Holo Charizard #146
+combusken-ex-emerald-reverse-holo-25 | MACHINE-FAIL | 2026-12-13 | no exact match in Alt search; Alt showed: nothing
+dugtrio-3v3-team-battle-extra-rule-japanese-vending-series-3 | MACHINE-FAIL | 2026-12-13 | no exact match in Alt search; Alt showed: nothing
+indeedee-sv-black-star-promo-154-holo | MACHINE-FAIL | 2026-12-13 | no exact match in Alt search; Alt showed: nothing
+jasmine-s-steelix-japanese-vs-series-holo-32 | MACHINE-FAIL | 2026-12-13 | no exact match in Alt search; Alt showed: nothing
+ledyba-japanese-southern-islands-165 | MACHINE-FAIL | 2026-12-13 | no exact match in Alt search; Alt showed: nothing
+pidgeot-ex-firered-leafgreen-holo-10 | MACHINE-FAIL | 2026-12-13 | no exact match in Alt search; Alt showed: nothing
+pidgeotto-ex-holon-phantoms-reverse-holo-49 | MACHINE-FAIL | 2026-12-13 | no exact match in Alt search; Alt showed: 2006 Pokemon Ex Holon Phantoms Holo Pidgeotto #49 (x3)
+pokemon-retransfer-trainer-japanese-vending-series-3 | MACHINE-FAIL | 2026-12-13 | no exact match in Alt search; Alt showed: nothing
+raichu-japanese-diamond-pearl-secret-of-the-lakes-1st-edition-holo-27 | MACHINE-FAIL | 2026-12-13 | no exact match in Alt search; Alt showed: nothing
+raichu-japanese-neo-genesis-holo-26 | MACHINE-FAIL | 2026-12-13 | no exact match in Alt search; Alt showed: 2026 Bowman Chrome Under the Radar Kevin Mcgonigle #UR1 / 1991 Topps Desert Shield James Eisenreich #707 / 2020 Topps Chrome Gavin Lux #148 (unrelated baseball cards)
+ralts-ex-ruby-sapphire-reverse-holo-68 | MACHINE-FAIL | 2026-12-13 | no exact match in Alt search; Alt showed: nothing
+rhydon-ex-hidden-legends-reverse-holo-46 | MACHINE-FAIL | 2026-12-13 | no exact match in Alt search; Alt showed: nothing
