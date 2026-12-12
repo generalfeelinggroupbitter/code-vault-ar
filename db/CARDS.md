@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 288792 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 289010 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -40793,18 +40793,36 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2026-10-18 at $2,666
 
 ## 2005 Pokémon Japanese Gift Box Mew Gold Star Pikachu #001 Holo Unlimited
-`pikachu-japanese-gift-box-mew-gold-star-001` · checked 2026-12-05 · -
+`pikachu-japanese-gift-box-mew-gold-star-001` · checked 2026-12-12 · https://alt.xyz/itm/a95e4206-0e1f-452b-91a7-caecfc1f908e/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-03 at $46,950
-- **PSA 9**: 5 sales, newest 2026-11-16 at $7,500
-- **PSA 8**: 4 sales, newest 2026-12-02 at $7,000
-- **PSA 7**: 2 sales, newest 2026-02-02 at $1,800
-- **PSA 6**: 3 sales, newest 2026-12-03 at $3,650
-- **PSA 5**: 1 sale, newest 2026-01-07 at $1,275
-- **PSA 4**: 2 sales, newest 2026-05-18 at $1,800
-- **PSA 3**: 6 sales, newest 2026-11-16 at $1,860
-- **PSA 2**: 2 sales, newest 2026-01-29 at $700
-- **PSA 1**: 4 sales, newest 2026-04-07 at $1,300
+- **PSA 10**: 16 sales, newest 2026-12-03 at $46,950
+- **PSA 9**: 15 sales, newest 2026-11-25 at $6,988
+- **PSA 8**: 14 sales, newest 2026-12-02 at $7,000
+- **PSA 7**: 17 sales, newest 2026-11-27 at $4,200
+- **PSA 6**: 13 sales, newest 2026-12-07 at $3,950
+- **PSA 5**: 16 sales, newest 2026-12-06 at $2,398
+- **PSA 4**: 16 sales, newest 2026-11-24 at $1,975
+- **PSA 3**: 17 sales, newest 2026-12-06 at $1,800
+- **PSA 2**: 17 sales, newest 2026-12-10 at $1,775
+- **PSA 1**: 18 sales, newest 2026-12-06 at $1,718
+- **BGS 9**: 2 sales, newest 2026-11-24 at $6,400
+- **BGS 8.5**: 4 sales, newest 2026-10-29 at $5,306
+- **BGS 8**: 4 sales, newest 2026-11-22 at $4,550
+- **BGS 4**: 2 sales, newest 2026-10-11 at $2,699
+- **BGS 5.5**: 1 sale, newest 2026-12-06 at $1,875
+- **BGS 6**: 1 sale, newest 2026-01-10 at $1,150
+- **BGS 7**: 2 sales, newest 2026-02-08 at $1,836
+- **BGS Authentic**: 2 sales, newest 2026-12-02 at $1,550
+- **CGC 4.5**: 1 sale, newest 2026-09-27 at $2,062
+- **CGC 5**: 3 sales, newest 2026-12-05 at $2,215
+- **CGC 5.5**: 1 sale, newest 2026-04-28 at $2,025
+- **CGC 6.5**: 1 sale, newest 2026-03-31 at $2,400
+- **CGC 7.5**: 1 sale, newest 2026-05-03 at $3,480
+- **CGC Authentic**: 1 sale, newest 2026-10-04 at $1,320
+- **MBA 10**: 1 sale, newest 2026-10-29 at $42,000
+- **PSA 1.5**: 1 sale, newest 2026-06-28 at $1,106
+- **PSA 8.5**: 1 sale, newest 2026-09-27 at $9,500
+- **PSA Authentic**: 2 sales, newest 2026-10-04 at $12,200
 
 ## 2005 Pokémon Japanese Golden Sky, Silvery Ocean Gold Star Raikou #039 Holo 1st Edition
 `raikou-japanese-golden-sky-silvery-ocean-gold-star-1st-edition-039` · checked 2026-12-05 · -
@@ -48806,12 +48824,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-11-18 at $55
 
 ## 2007 Pokémon POP Series 6 Pikachu #9 Holo
-`pikachu-pop-series-6-holo-9` · checked 2026-12-05 · -
+`pikachu-pop-series-6-holo-9` · checked 2026-12-12 · https://alt.xyz/itm/ff920afd-8e8d-400f-b218-829a44e7b5c3/sold
 
-- **PSA 9**: 1 sale, newest 2026-11-23 at $4,080
-- **PSA 7**: 1 sale, newest 2026-11-03 at $830
-- **PSA 6**: 3 sales, newest 2026-10-03 at $350
-- **CGC 8.5**: 1 sale, newest 2026-12-01 at $455
+- **PSA 9**: 4 sales, newest 2026-11-22 at $4,080
+- **PSA 8**: 15 sales, newest 2026-10-18 at $2,250
+- **PSA 7**: 15 sales, newest 2026-11-07 at $760
+- **PSA 6**: 16 sales, newest 2026-11-02 at $475
+- **PSA 5**: 2 sales, newest 2026-11-01 at $250
+- **PSA 4**: 3 sales, newest 2026-08-11 at $91
+- **PSA 3**: 1 sale, newest 2026-07-23 at $36
+- **PSA 1**: 4 sales, newest 2026-09-07 at $125
+- **CGC 8.5**: 3 sales, newest 2026-12-01 at $455
+- **CGC 8**: 2 sales, newest 2026-08-12 at $200
+- **BGS 8.5**: 1 sale, newest 2026-09-07 at $850
+- **CGC 7.5**: 1 sale, newest 2026-03-27 at $61
 
 ## 2007 Pokémon POP Series 6 Piplup #15 Holo
 `piplup-pop-series-6-holo-15` · checked 2026-12-07 · -
