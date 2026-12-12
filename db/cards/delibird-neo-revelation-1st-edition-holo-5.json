@@ -371,12 +371,16 @@
  ],
  "story": [
   [
-   "Game Boy",
-   "Delibird's move Present is a gamble: it can hurt the foe for a random amount or heal them instead. Its Japanese name is Delivird (デリバード), a mix of 'delivery' and 'bird'."
+   "Artwork",
+   "Tomokazu Komiya is the artist behind this festive holo. Japanese players met it first, in the Awakening Legends set, nearly a year before the English release."
   ],
   [
-   "Set",
-   "A 1st Edition holo from Neo Revelation, the third Neo set, in 2001. Delibird is #5 of 64 with the black 1st Edition stamp."
+   "Error",
+   "Look closely at the attack line. The Energy cost symbols for Present sit off-center on the card, and the same misalignment shows up on the Italian printing too."
+  ],
+  [
+   "Gameplay",
+   "Present is a three-coin lottery. One heads deals 40, three heads deal 60, but two heads heal the opponent by 3 counters, and three tails heal them fully. Generous to a fault."
   ]
  ],
  "foil": {
