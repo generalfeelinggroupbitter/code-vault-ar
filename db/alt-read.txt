@@ -6167,3 +6167,5 @@ lucario-lv-x-japanese-diamond-pearl-secret-of-the-lakes-holo | ONEREAD-DONE | 20
 machamp-japanese-web-holo-48 | ONEREAD-DONE | 2026-12-12 | replaced 6 sales of the last 12 months with 36 from Alt; pop 18 grades
 machop-japanese-topsun-blue-back-66 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 6 from Alt; pop 12 grades
 magcargo-japanese-mysterious-mountains-holo-56 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 9 from Alt; pop 14 grades
+magikarp-japanese-topsun-blue-back-129 | ONEREAD-DONE | 2026-12-12 | replaced 0 sales of the last 12 months with 18 from Alt; pop 22 grades
+magmar-japanese-vending-series-3-126 | ONEREAD-DONE | 2026-12-12 | replaced 9 sales of the last 12 months with 28 from Alt; pop 16 grades

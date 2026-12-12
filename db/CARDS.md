@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 269471 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 269508 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -261,9 +261,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2026-11-22 at $18
 
 ## 1995 Pokémon Japanese Topsun Blue Back Magikarp #129
-`magikarp-japanese-topsun-blue-back-129` · checked 2026-12-05 · -
+`magikarp-japanese-topsun-blue-back-129` · checked 2026-12-12 · https://alt.xyz/itm/e786451e-a3cb-480f-9120-350d9b6d8615/sold
 
 - **PSA 10**: 1 sale, newest 2025-06-18 at $1,000
+- **PSA 9**: 3 sales, newest 2026-11-29 at $153
+- **PSA 8**: 6 sales, newest 2026-10-12 at $416
+- **PSA 7**: 2 sales, newest 2026-12-10 at $195
+- **PSA 6**: 1 sale, newest 2026-07-30 at $55
+- **PSA 5**: 1 sale, newest 2026-01-07 at $35
+- **PSA 4**: 1 sale, newest 2026-09-27 at $69
+- **PSA 1**: 1 sale, newest 2025-12-24 at $55
+- **CGC 9**: 1 sale, newest 2026-09-11 at $220
+- **CGC 8**: 2 sales, newest 2026-11-06 at $25
 
 ## 1995 Pokémon Japanese Topsun Blue Back Magnemite #81
 `magnemite-japanese-topsun-blue-back-81` · checked 2026-12-05 · -
@@ -8233,14 +8242,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-09-13 at $600
 
 ## 1998 Pokémon Japanese Vending Series 3 Magmar #126
-`magmar-japanese-vending-series-3-126` · checked 2026-12-04 · Fanatics, Goldin, eBay, eBay (3-year)
+`magmar-japanese-vending-series-3-126` · checked 2026-12-12 · Fanatics, Goldin, eBay, eBay (3-year), https://alt.xyz/itm/ad14edc4-cd8f-4f18-9ca8-56600305dfc3/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-16 at $600
-- **PSA 8**: 1 sale, newest 2026-11-08 at $75
-- **CGC 10**: 2 sales, newest 2026-11-09 at $74
-- **CGC 9**: 1 sale, newest 2026-10-26 at $26
-- **CGC 5.5**: 1 sale, newest 2026-11-26 at $16
-- **CGC 7.5**: 1 sale, newest 2026-11-02 at $23
+- **CGC 10**: 8 sales, newest 2026-11-08 at $74
+- **CGC 9**: 4 sales, newest 2026-10-25 at $26
+- **CGC 8.5**: 1 sale, newest 2026-04-12 at $19
+- **CGC 8**: 5 sales, newest 2026-09-11 at $29
+- **CGC 7**: 1 sale, newest 2026-09-05 at $22
+- **BGS 8.5**: 1 sale, newest 2026-05-17 at $40
+- **CGC 5**: 2 sales, newest 2026-12-01 at $31
+- **CGC 5.5**: 3 sales, newest 2026-11-25 at $16
+- **CGC 7.5**: 1 sale, newest 2026-11-01 at $23
+- **CGC Pristine 10**: 2 sales, newest 2026-10-17 at $300
 
 ## 1998 Pokémon Japanese Vending Series 3 Mewtwo #150
 `mewtwo-japanese-vending-series-3-150` · checked 2026-12-11 · Fanatics, Goldin, eBay, eBay (3-year), https://alt.xyz/itm/2e6e983e-68e6-4b15-8353-856b2ffa0888/sold
