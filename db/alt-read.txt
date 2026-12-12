@@ -6657,3 +6657,5 @@ shaymin-lv-x-platinum-126-holo | ONEREAD-DONE | 2026-12-12 | replaced 34 sales o
 shiftry-ar-japanese-cyber-judge-72 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 111 from Alt; pop 29 grades
 shiftry-diamond-pearl-holo-14 | ONEREAD-DONE | 2026-12-12 | replaced 27 sales of the last 12 months with 72 from Alt; pop 26 grades
 shining-mew-corocoro-comics-promo-151 | ONEREAD-DONE | 2026-12-12 | replaced 0 sales of the last 12 months with 348 from Alt; pop 54 grades
+sinistcha-ex-japanese-crimson-haze-9 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 11 from Alt; pop 14 grades
+skuntank-japanese-diamond-pearl-space-time-creation-holo | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 4 from Alt; pop 5 grades

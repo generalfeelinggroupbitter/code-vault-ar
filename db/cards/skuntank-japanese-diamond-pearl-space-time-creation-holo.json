@@ -16,15 +16,35 @@
   {
    "d": "2026-12-03",
    "g": "PSA 10",
-   "usd": 200.0,
-   "v": "eBay"
+   "usd": 200,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-08",
+   "g": "PSA 10",
+   "usd": 201,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-08-16",
+   "g": "PSA 9",
+   "usd": 22,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-05-09",
+   "g": "PSA 9",
+   "usd": 15,
+   "v": "Alt-reported eBay (auction)"
   }
  ],
  "searched": [
   "eBay"
  ],
- "sources": [],
- "asOf": "2026-12-07",
+ "sources": [
+  "https://alt.xyz/itm/7f99205d-beab-40b1-bb38-cc0329d7f5fa/sold"
+ ],
+ "asOf": "2026-12-12",
  "story": [
   [
    "Artwork",
@@ -37,6 +57,28 @@
   [
    "Release",
    "Its Japanese debut came on 30 November 2006, when the set went on sale split into Diamond Collection and Pearl Collection. English fans held their noses until 23 May 2007."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   13
+  ],
+  [
+   "PSA 9",
+   14
+  ],
+  [
+   "PSA 8",
+   3
+  ],
+  [
+   "PSA 7",
+   2
+  ],
+  [
+   "PSA 6",
+   2
   ]
  ]
 }

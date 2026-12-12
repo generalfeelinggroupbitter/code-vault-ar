@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 291938 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 291951 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -45898,9 +45898,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-03-24 at $35
 
 ## 2006 Pokémon Japanese Diamond & Pearl Space-Time Creation Skuntank Holo
-`skuntank-japanese-diamond-pearl-space-time-creation-holo` · checked 2026-12-07 · -
+`skuntank-japanese-diamond-pearl-space-time-creation-holo` · checked 2026-12-12 · https://alt.xyz/itm/7f99205d-beab-40b1-bb38-cc0329d7f5fa/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-03 at $200
+- **PSA 10**: 2 sales, newest 2026-12-03 at $200
+- **PSA 9**: 2 sales, newest 2026-08-16 at $22
 
 ## 2006 Pokémon Japanese Diamond & Pearl Space-Time Creation Staraptor Holo
 `staraptor-japanese-diamond-pearl-space-time-creation-holo` · checked 2026-12-08 · -
@@ -57446,9 +57447,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-04 at $95
 
 ## 2024 Pokémon Japanese Crimson Haze Sinistcha ex #9 Holo
-`sinistcha-ex-japanese-crimson-haze-9` · checked 2026-12-07 · -
+`sinistcha-ex-japanese-crimson-haze-9` · checked 2026-12-12 · https://alt.xyz/itm/87276571-4ca8-40e2-b74d-ee2486d8ee13/sold
 
 - **PSA 10**: 1 sale, newest 2026-11-24 at $100
+- **CGC 10**: 3 sales, newest 2026-10-27 at $27
+- **CGC 8.5**: 1 sale, newest 2026-02-13 at $9
+- **CGC 8**: 1 sale, newest 2026-06-20 at $6
+- **CGC Pristine 10**: 5 sales, newest 2026-11-27 at $22
 
 ## 2024 Pokémon Japanese Cyber Judge Bianca's Devotion #97 SAR
 `bianca-devotion-sar-japanese-cyber-judge-97` · checked 2026-12-07 · -
