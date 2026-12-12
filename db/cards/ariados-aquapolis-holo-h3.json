@@ -552,12 +552,16 @@
  ],
  "story": [
   [
-   "Game Boy",
-   "Ariados has tiny hooked claws on its feet, so it can scuttle along ceilings and walls. It is a Johto Pokemon, first seen in Gold and Silver."
+   "Error",
+   "Typo hunters, take note. The holofoil print says \"defending Pokémon\" with a lowercase d inside its Spider Force text, while the non-holo version prints the capital correctly."
   ],
   [
-   "Set",
-   "Aquapolis holos get an H number instead of a regular set number, and this is H3. Like every e-Card set, Aquapolis cards have a dot code strip along the bottom for the e-Reader."
+   "Artwork",
+   "Shin-ichi Yoshida drew this eight-legged holo. Japan first used the art in The Town on No Map as holo 009/092, with a non-foil at 008, before Aquapolis renumbered them H3 and 3."
+  ],
+  [
+   "e-Reader",
+   "The foil scans as C-62 and alone carries the species, height and weight data. Its non-holo twin, C-62-#, sticks to a short strip with a Pokédex entry and a card summary, and has no long strip."
   ]
  ],
  "foil": {

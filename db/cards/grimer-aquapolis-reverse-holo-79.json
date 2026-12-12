@@ -160,12 +160,16 @@
  ],
  "story": [
   [
-   "Game Boy",
-   "In Red and Blue, Grimer lurks in Cinnabar Island's Pokémon Mansion, a burned-out ruin full of secret switches. Koffing shares the place."
+   "Artwork",
+   "Keiji Kinebuchi drew this pile of sludge for Aquapolis. Its lone attack, Poison Sludge, costs a single Colorless Energy and needs a lucky heads to Poison the opponent."
   ],
   [
-   "Set",
-   "Aquapolis is an e-Card set, so the bottom has an e-Reader dot code. This is the reverse holo: the picture is flat and the rest of the card shimmers."
+   "Origin",
+   "Grimer started out in Japan as card 003/092 of The Town on No Map. Swipe it through an e-Reader and it reads as C-03-#, with sound data for Construction: Melody Box packed into the long strip."
+  ],
+  [
+   "Reverse holo",
+   "Aquapolis was the first set to number its holo cards in their own separate run. That change let reverse holo copies like this Grimer share regular numbers without clashing with the true holofoils."
   ]
  ],
  "foil": {

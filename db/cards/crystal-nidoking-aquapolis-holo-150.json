@@ -1234,12 +1234,16 @@
  ],
  "story": [
   [
-   "Game Boy",
-   "The Pokédex says Nidoking smashes and constricts prey with its powerful tail, then breaks its bones."
+   "Error",
+   "The English print trips over its own rules text. Its Crystal Type Poké-Body names Fire, which no attack uses, while Rolling Thunder wants Fighting Energy the Body ignores. Official errata swapped Fire for Fighting, restoring the Japanese wording."
+  ],
+  [
+   "Origin",
+   "Japan met this card first in Wind from the Sea, numbered 088 out of a printed 087 and graded SuperRare Holo. Hironobu Yoshida supplied the artwork, and the English release slotted it in at 150."
   ],
   [
    "Set",
-   "Aquapolis Crystal Nidoking, a Crystal-type secret rare."
+   "Crystal Pokémon made their debut in Aquapolis, and only three of them hide past the regular numbering: Crystal Kingdra, Crystal Lugia and this horned brute. Each one shifts colour to match whatever Energy you attach."
   ]
  ],
  "foil": {
