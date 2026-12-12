@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 271827 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 272072 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -21734,10 +21734,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 2 sales, newest 2026-10-19 at $128
 
 ## 2001 Pokémon Japanese VS Series Rocket's Entei #95 Holo
-`rocket-s-entei-japanese-vs-series-holo-95` · checked 2026-12-05 · -
+`rocket-s-entei-japanese-vs-series-holo-95` · checked 2026-12-12 · https://alt.xyz/itm/c1d5062b-0847-49fb-98de-8b32284065cc/sold
 
-- **PSA 10**: 1 sale, newest 2024-07-24 at $225
-- **PSA 9**: 1 sale, newest 2024-08-16 at $150
+- **PSA 10**: 15 sales, newest 2026-12-03 at $1,900
+- **PSA 9**: 16 sales, newest 2026-11-30 at $595
+- **PSA 8**: 14 sales, newest 2026-11-24 at $424
+- **PSA 7**: 7 sales, newest 2026-11-29 at $336
+- **PSA 6**: 3 sales, newest 2026-10-04 at $163
+- **PSA 5**: 3 sales, newest 2026-10-08 at $218
+- **PSA 2**: 1 sale, newest 2026-09-28 at $160
+- **PSA 1**: 2 sales, newest 2026-11-09 at $175
+- **CGC 10**: 1 sale, newest 2026-03-26 at $571
+- **CGC 9**: 8 sales, newest 2026-11-28 at $470
+- **CGC 8**: 2 sales, newest 2026-09-20 at $353
+- **CGC 7**: 1 sale, newest 2026-11-15 at $288
+- **BGS 9**: 3 sales, newest 2026-10-11 at $426
+- **BGS 8.5**: 1 sale, newest 2026-04-05 at $224
+- **CGC 6.5**: 1 sale, newest 2026-02-01 at $126
+- **CGC Pristine 10**: 2 sales, newest 2026-04-26 at $1,466
 
 ## 2001 Pokémon Japanese VS Series Rocket's Suicune #96 Holo
 `rocket-s-suicune-japanese-vs-series-holo-96` · checked 2026-12-05 · -
@@ -55488,9 +55502,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 14 sales, newest 2026-12-06 at $42
 
 ## 2024 Pokémon Japanese Terastal Festival ex Roaring Moon ex #218 SAR
-`roaring-moon-ex-sar-japanese-terastal-festival-218` · checked 2026-12-07 · -
+`roaring-moon-ex-sar-japanese-terastal-festival-218` · checked 2026-12-12 · https://alt.xyz/itm/cf3e3fcf-a7de-417b-a0ed-1e12fe7c1f5a/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-30 at $85
+- **PSA 10**: 13 sales, newest 2026-12-09 at $66
+- **PSA 9**: 15 sales, newest 2026-12-08 at $42
+- **PSA 8**: 13 sales, newest 2026-11-29 at $38
+- **PSA 7**: 2 sales, newest 2026-05-31 at $31
+- **PSA 5**: 1 sale, newest 2026-04-25 at $20
+- **PSA 3**: 1 sale, newest 2026-10-17 at $19
+- **CGC 10**: 16 sales, newest 2026-12-10 at $35
+- **CGC 9.5**: 15 sales, newest 2026-12-04 at $21
+- **CGC 9**: 16 sales, newest 2026-12-06 at $20
+- **CGC 8.5**: 11 sales, newest 2026-11-28 at $19
+- **CGC 8**: 13 sales, newest 2026-10-04 at $16
+- **BGS 10**: 10 sales, newest 2026-11-26 at $105
+- **BGS 9.5**: 15 sales, newest 2026-12-06 at $24
+- **BGS 9**: 7 sales, newest 2026-10-25 at $34
+- **CGC 5**: 1 sale, newest 2026-08-23 at $11
+- **CGC 7.5**: 1 sale, newest 2026-08-23 at $11
+- **CGC Authentic**: 6 sales, newest 2026-08-09 at $23
+- **CGC Pristine 10**: 14 sales, newest 2026-12-01 at $49
 
 ## 2024 Pokémon Japanese Terastal Festival ex Sylveon ex #212 SAR
 `sylveon-ex-sar-japanese-terastal-festival-212` · checked 2026-12-11 · https://alt.xyz/itm/99d1fde2-ddd5-4e71-a63a-77b8264e1dd6/sold

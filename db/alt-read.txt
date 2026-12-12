@@ -6224,3 +6224,5 @@ raichu-ex-firered-leafgreen-reverse-holo-12 | ONEREAD-DONE | 2026-12-12 | replac
 raichu-ex-holon-phantoms-reverse-holo-15 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 74 from Alt; pop 30 grades
 rainbow-energy-japanese-rocket-holo | ONEREAD-DONE | 2026-12-12 | replaced 3 sales of the last 12 months with 139 from Alt; pop 42 grades
 regirock-ex-ex-hidden-legends-cracked-ice-holo-98 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 94 from Alt; pop 35 grades
+roaring-moon-ex-sar-japanese-terastal-festival-218 | ONEREAD-DONE | 2026-12-12 | replaced 2 sales of the last 12 months with 169 from Alt; pop 26 grades
+rocket-s-entei-japanese-vs-series-holo-95 | ONEREAD-DONE | 2026-12-12 | replaced 0 sales of the last 12 months with 78 from Alt; pop 36 grades
