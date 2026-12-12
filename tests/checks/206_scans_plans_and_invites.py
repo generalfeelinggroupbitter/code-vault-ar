@@ -4,7 +4,7 @@ import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
 from group import run_parts
 
-PARTS = "120_free_scans_and_creator 121_free_scans_plans_group 123_plans_colours_yourplan 124_plans_wording_creator 125_badge_hides_when_server_says_creator 128_invite_friends".split()
+PARTS = "120_free_scans_and_creator 074_free_scans_popup_to_plans 123_plans_colours_yourplan 124_plans_wording_creator 125_badge_hides_when_server_says_creator 128_invite_friends".split()   # 21:16 repeats sweep: 121 only re-ran 120, 123 and 124, so its one extra part (074) is listed here instead
 
 
 def run(w):
