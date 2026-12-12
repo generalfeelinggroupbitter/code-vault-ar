@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 276786 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 276942 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -51930,9 +51930,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 10**: 1 sale, newest 2026-05-17 at $125
 
 ## 2020 Pokémon Japanese Shiny Star V Eternatus V #327 Shiny Super Rare
-`eternatus-v-japanese-shiny-star-v-327` · checked 2026-12-07 · -
+`eternatus-v-japanese-shiny-star-v-327` · checked 2026-12-12 · https://alt.xyz/itm/54a3b458-110b-45b5-8be1-7c4bd481df1b/sold
 
+- **PSA 10**: 16 sales, newest 2026-11-22 at $27
+- **PSA 9**: 2 sales, newest 2026-09-26 at $21
+- **CGC 10**: 6 sales, newest 2026-12-04 at $21
+- **CGC 9**: 1 sale, newest 2026-05-14 at $10
+- **BGS 10**: 1 sale, newest 2026-03-26 at $60
+- **BGS 9.5**: 3 sales, newest 2026-05-31 at $36
+- **BGS 9**: 1 sale, newest 2026-02-22 at $17
 - **BGS 10 Black Label**: 1 sale, newest 2025-08-08 at $575
+- **CGC Pristine 10**: 9 sales, newest 2026-12-09 at $31
 
 ## 2020 Pokémon Japanese Shiny Star V Gengar #071/190 Holo
 `gengar-japanese-shiny-star-v-holo-071` · checked 2026-12-07 · -
@@ -57617,10 +57625,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 2 sales, newest 2026-11-24 at $78
 
 ## 2025 Pokémon Prismatic Evolutions Espeon ex #155 Special Illustration Rare
-`espeon-ex-prismatic-evolutions-special-illustration-rare-155` · checked 2026-12-07 · -
+`espeon-ex-prismatic-evolutions-special-illustration-rare-155` · checked 2026-12-12 · https://alt.xyz/itm/0068ae0c-dddf-48ca-89dc-5f4c7eaa358f/sold
 
-- **PSA 10**: 28 sales, newest 2026-10-01 at $1,075
-- **PSA 9**: 67 sales, newest 2026-11-16 at $196
+- **PSA 10**: 27 sales, newest 2026-12-09 at $750
+- **PSA 9**: 44 sales, newest 2026-12-11 at $293
+- **PSA 8**: 16 sales, newest 2026-12-02 at $200
+- **PSA 7**: 7 sales, newest 2026-11-30 at $181
+- **PSA 6**: 1 sale, newest 2026-07-19 at $266
+- **PSA 5**: 1 sale, newest 2026-06-22 at $150
+- **PSA 1**: 2 sales, newest 2026-08-09 at $300
+- **CGC 10**: 15 sales, newest 2026-11-29 at $312
+- **CGC 9.5**: 16 sales, newest 2026-11-15 at $156
+- **CGC 9**: 16 sales, newest 2026-11-15 at $188
+- **CGC 8.5**: 7 sales, newest 2026-11-29 at $168
+- **CGC 8**: 2 sales, newest 2026-07-19 at $250
+- **BGS 10**: 1 sale, newest 2026-11-07 at $2,703
+- **BGS 9.5**: 15 sales, newest 2026-11-15 at $219
+- **BGS 9**: 14 sales, newest 2026-11-21 at $198
+- **BGS 8.5**: 2 sales, newest 2026-04-23 at $222
+- **CGC 7.5**: 1 sale, newest 2026-02-01 at $144
+- **CGC Authentic**: 2 sales, newest 2026-08-09 at $210
+- **CGC Pristine 10**: 16 sales, newest 2026-11-10 at $1,100
+- **PSA 7.5**: 1 sale, newest 2025-12-19 at $134
+- **PSA 8.5**: 6 sales, newest 2026-09-18 at $280
 
 ## 2025 Pokémon Prismatic Evolutions Flareon ex #146 Special Illustration Rare
 `flareon-ex-prismatic-evolutions-special-illustration-rare-146` · checked 2026-12-07 · -

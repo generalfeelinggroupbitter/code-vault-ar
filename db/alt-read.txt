@@ -6375,3 +6375,5 @@ empoleon-lv-x-diamond-pearl-holo-120 | ONEREAD-DONE | 2026-12-12 | replaced 100 
 empoleon-lv-x-japanese-diamond-pearl-space-time-creation-holo | ONEREAD-DONE | 2026-12-12 | replaced 21 sales of the last 12 months with 26 from Alt; pop 11 grades
 entei-pop-series-2-holo-1 | ONEREAD-DONE | 2026-12-12 | replaced 14 sales of the last 12 months with 14 from Alt; pop 16 grades
 entei-secret-wonders-cracked-ice-holo-4 | ONEREAD-DONE | 2026-12-12 | replaced 72 sales of the last 12 months with 74 from Alt; pop 33 grades
+espeon-ex-prismatic-evolutions-special-illustration-rare-155 | ONEREAD-DONE | 2026-12-12 | replaced 56 sales of the last 12 months with 173 from Alt; pop 31 grades
+eternatus-v-japanese-shiny-star-v-327 | ONEREAD-DONE | 2026-12-12 | replaced 0 sales of the last 12 months with 39 from Alt; pop 18 grades
