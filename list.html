@@ -36,6 +36,12 @@ table { width: 100%; border-collapse: collapse; font-size: 12.5px; } th { text-a
 td { padding: 8px 4px; border-bottom: 1px solid var(--line); vertical-align: top; } td small { display: block; color: var(--muted); font-size: 11px; }
 .tot { display: flex; justify-content: space-between; align-items: baseline; margin-top: 12px; padding-top: 10px; border-top: 2px solid var(--ink); } .tot span { font: 800 13px Poppins, sans-serif; letter-spacing: .08em; text-transform: uppercase; } .tot b { font: 900 30px Poppins, sans-serif; }
 .note { margin: 8px 0 0; color: var(--muted); font-size: 11px; } .empty { padding: 22px 10px; text-align: center; color: var(--muted); }
+.vtabs { display: flex; gap: 6px; margin: 4px 0 14px; padding: 4px; border-radius: 99px; background: #fff; box-shadow: 0 1px 3px rgba(0,0,0,.08); } .vtabs button { flex: 1; padding: 9px 0; border: 0; border-radius: 99px; background: none; font: 800 14px Poppins, sans-serif; color: var(--muted); } .vtabs button[aria-pressed=true] { background: var(--ink); color: #fff; }
+.save { width: 100%; margin-top: 14px; padding: 14px; border: 0; border-radius: 14px; background: var(--red); color: #fff; font: 800 15px Poppins, sans-serif; } .save:disabled { opacity: .5; }
+.deal { cursor: pointer; } .deal .dh { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; } .deal .dh b { font: 800 18px Poppins, sans-serif; color: var(--red); } .deal .dt { font: 800 14px Poppins, sans-serif; }
+.deal .di { display: grid; grid-template-columns: 40px 1fr auto; gap: 10px; align-items: center; padding: 8px 0; border-top: 1px solid var(--line); font-size: 12.5px; } .deal .di img, .deal .di .ph { width: 40px; height: 56px; object-fit: contain; border-radius: 6px; background: var(--soft); font-size: 9px; }
+.deal .di b { font: 800 13px Poppins, sans-serif; } .deal .dx { margin-top: 8px; padding: 6px 12px; border: 1.5px solid rgba(232,0,18,.35); border-radius: 99px; background: #fff; color: var(--red); font: 800 12px Poppins, sans-serif; } .deal .dx.armed { background: var(--red); color: #fff; }
+.hsum { display: flex; justify-content: space-between; align-items: baseline; } .hsum b { font: 900 24px Poppins, sans-serif; }
 .sheet { position: fixed; inset: 0; z-index: 20; background: rgba(0,0,0,.45); display: flex; align-items: flex-end; } .sheet[hidden] { display: none; }
 .sin { width: 100%; max-width: 560px; margin: 0 auto; max-height: 86vh; overflow: auto; background: #fff; border-radius: 24px 24px 0 0; padding: 16px 16px calc(env(safe-area-inset-bottom) + 20px); }
 .sin h3 { margin: 0 0 10px; font: 800 18px Poppins, sans-serif; } .sin .f { display: grid; gap: 8px; } .sin input[type=text], .sin input:not([type]) { width: 100%; padding: 11px 12px; border: 1.5px solid var(--line); border-radius: 12px; font: 600 14px Poppins, sans-serif; }
@@ -49,10 +55,14 @@ td { padding: 8px 4px; border-bottom: 1px solid var(--line); vertical-align: top
   <a class="back" href="case.html">‹ Back</a>
   <h1>Vendor list</h1>
   <p class="sub">Add slabs, set your vendor percentage, and see the invoice total.</p>
+  <div class="vtabs" role="tablist"><button type="button" id="tabList" aria-pressed="true">List</button><button type="button" id="tabHist" aria-pressed="false">History</button></div>
+  <div id="histView" hidden></div>
+  <div id="listView">
   <div class="card"><h2>Vendor price for every card</h2><div class="pcts" id="defPcts"></div><div class="mut" style="margin-top:6px">Each card uses this % of market unless you pick another % on that card.</div><button class="link" id="resetAll" type="button">Use this % on every card</button></div>
   <div class="adds"><button id="fromVault" type="button">From my vault</button><button class="alt" id="upload" type="button">Upload a slab</button><button class="alt" id="scanGo" type="button">Scan a slab</button></div>
   <div id="rows"></div>
   <div class="card inv" id="inv"></div>
+  </div>
 </div>
 <div class="sheet" id="sheet" hidden><div class="sin" id="sin"></div></div>
 <script src="config.js"></script><script src="market.js"></script><script src="vlist.js"></script>
@@ -101,8 +111,37 @@ function drawInv() {
   box.append(t); const tot = el("div", "tot"); tot.append(el("span", "", "Total · " + items.length + (items.length === 1 ? " slab" : " slabs")), el("b", "", usd(total))); box.append(tot);
   if (missing) box.append(el("p", "note", missing + (missing === 1 ? " slab has" : " slabs have") + " no price yet and " + (missing === 1 ? "is" : "are") + " not in the total."));
   box.append(el("p", "note", "Prices come from sold comps in the Code Vault database. Your own price replaces the vendor % on that slab."));
+  // 12 Dec 2026 (owner): Save the deal: it goes to History and the list starts fresh for the next one
+  const sv = el("button", "save", "Save deal to History"); sv.type = "button"; sv.id = "saveDeal";
+  sv.onclick = async () => {
+    sv.disabled = true; sv.textContent = "Saving…"; let seller = "", bill = ""; try { seller = localStorage.getItem("cv.vlist.seller") || ""; bill = localStorage.getItem("cv.vlist.bill") || ""; } catch (e) {}
+    const its = items.map((it) => { const c = calc(it); return { name: it.name || "Slab", grade: gradeTxt(it), cert: it.cert || "", market: c.mv || null, pct: it.price > 0 ? null : c.pct, price: c.fin || null, photo: it.photo || "" }; });
+    const d = await L.saveDeal({ no, seller, bill, items: its, total });
+    if (!d) { sv.disabled = false; sv.textContent = "Phone storage is full"; return; }
+    L.clear(); show("hist"); draw();
+  };
+  box.append(sv);
 }
-function draw() { drawDef(); drawRows(); drawInv(); }
+function drawHist() {   // every saved deal, newest first; tap one to see its slabs
+  const box = $("histView"); box.textContent = ""; const h = L.history();
+  $("tabHist").textContent = "History" + (h.length ? " (" + h.length + ")" : "");
+  if (!h.length) { box.append(el("div", "card empty", "No saved deals yet. Build a list, then tap “Save deal to History” under the invoice.")); return; }
+  const sum = el("div", "card hsum"), tot = h.reduce((a, d) => a + (d.total || 0), 0), n = h.reduce((a, d) => a + d.items.length, 0);
+  sum.append(el("span", "mut", h.length + (h.length === 1 ? " deal · " : " deals · ") + n + (n === 1 ? " slab" : " slabs")), el("b", "", usd(tot))); box.append(sum);
+  h.forEach((d) => {
+    const c = el("div", "card deal"), hd = el("div", "dh"), when = new Date(d.at), who = d.bill || d.seller;
+    const t = el("div"); t.append(el("div", "dt", when.toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" }) + " · " + when.toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit" })), el("div", "mut", (d.no || "") + (who ? " · " + who : "") + " · " + d.items.length + (d.items.length === 1 ? " slab" : " slabs")));
+    hd.append(t, el("b", "", usd(d.total || 0))); c.append(hd);
+    const body = el("div"); body.hidden = true;
+    d.items.forEach((x) => { const r = el("div", "di"); let ph; if (x.photo) { ph = el("img"); ph.src = x.photo; ph.alt = ""; } else ph = el("div", "ph", ""); const tx = el("div"); tx.append(el("div", "", x.name), el("div", "mut", [x.grade, x.cert ? "Cert " + x.cert : ""].filter(Boolean).join(" · "))); r.append(ph, tx, el("b", "", x.price ? usd(x.price) : "—")); body.append(r); });
+    const del = el("button", "dx", "Delete deal"); del.type = "button";
+    del.onclick = (e) => { e.stopPropagation(); if (!del.classList.contains("armed")) { del.classList.add("armed"); del.textContent = "Tap again to delete"; setTimeout(() => { del.classList.remove("armed"); del.textContent = "Delete deal"; }, 3000); return; } L.removeDeal(d.id); drawHist(); };
+    body.append(del); c.append(body); c.onclick = () => { body.hidden = !body.hidden; }; box.append(c);
+  });
+}
+function show(which) { const h = which === "hist"; $("histView").hidden = !h; $("listView").hidden = h; $("tabList").setAttribute("aria-pressed", String(!h)); $("tabHist").setAttribute("aria-pressed", String(h)); if (h) drawHist(); try { history.replaceState(null, "", h ? "#history" : location.pathname + location.search); } catch (e) {} }
+$("tabList").onclick = () => show("list"); $("tabHist").onclick = () => show("hist");
+function draw() { drawDef(); drawRows(); drawInv(); drawHist(); }
 /* ---- adding slabs ---- */
 const sheet = $("sheet"), sin = $("sin"); sheet.onclick = (e) => { if (e.target === sheet) sheet.hidden = true; };
 const open = (kids) => { sin.textContent = ""; kids.forEach((k) => sin.append(k)); sheet.hidden = false; };
@@ -172,7 +211,7 @@ $("upload").onclick = () => {
   f.append(file, prev, nm, gd, gr, ct); const cancel = el("button", "big alt", "Close"); cancel.type = "button"; cancel.onclick = () => (sheet.hidden = true); open([h, f, msg, go, cancel]);
 };
 if (/[?&]upload=1/.test(location.search)) $("upload").click();
-draw();
+draw(); if (location.hash === "#history") show("hist");
 })();
 </script>
 <script>if ("serviceWorker" in navigator && location.protocol === "https:") { navigator.serviceWorker.register("sw.js", { updateViaCache: "none" }).then(function (r) { r.update(); document.addEventListener("visibilitychange", function () { if (!document.hidden) r.update().catch(function () {}); }); }).catch(function () {}); var had = !!navigator.serviceWorker.controller, done = false; navigator.serviceWorker.addEventListener("controllerchange", function () { if (had && !done) { done = true; location.reload(); } had = true; }); }</script>
