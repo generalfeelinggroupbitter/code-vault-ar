@@ -6515,3 +6515,4 @@ machamp-japanese-diamond-pearl-space-time-creation-1st-edition-holo-74 | ONEREAD
 machamp-v-astral-radiance-alt-art-172 | ONEREAD-DONE | 2026-12-12 | replaced 8 sales of the last 12 months with 144 from Alt; pop 35 grades
 magikarp-paldea-evolved-illustration-rare-203 | ONEREAD-DONE | 2026-12-12 | replaced 52 sales of the last 12 months with 219 from Alt; pop 40 grades
 magneton-ar-japanese-super-electric-breaker-112 | ONEREAD-DONE | 2026-12-12 | replaced 6 sales of the last 12 months with 155 from Alt; pop 31 grades
+magnezone-heartgold-soulsilver-triumphant-96-holo | ONEREAD-DONE | 2026-12-12 | replaced 97 sales of the last 12 months with 86 from Alt; pop 31 grades
