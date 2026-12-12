@@ -6538,3 +6538,5 @@ mew-japanese-dragon-frontiers-gold-star-015 | ONEREAD-DONE | 2026-12-12 | replac
 mew-japanese-dragon-frontiers-gold-star-1st-edition-015 | ONEREAD-DONE | 2026-12-12 | replaced 9 sales of the last 12 months with 66 from Alt; pop 25 grades
 mew-pop-series-4-holo-4 | ONEREAD-DONE | 2026-12-12 | replaced 20 sales of the last 12 months with 28 from Alt; pop 15 grades
 mew-triumphant-97-holo | ONEREAD-DONE | 2026-12-12 | replaced 335 sales of the last 12 months with 208 from Alt; pop 44 grades
+mew-vmax-japanese-fusion-arts-hyper-118 | ONEREAD-DONE | 2026-12-12 | replaced 12 sales of the last 12 months with 34 from Alt; pop 19 grades
+mew-vmax-japanese-fusion-arts-hyper-rare-119 | ONEREAD-DONE | 2026-12-12 | replaced 20 sales of the last 12 months with 24 from Alt; pop 20 grades

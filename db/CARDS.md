@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 285361 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 285388 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -28,10 +28,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 10**: 7 sales, newest 2026-11-29 at $10
 
 ## -
-`mew-vmax-japanese-fusion-arts-hyper-118` · checked 2026-12-07 · -
+`mew-vmax-japanese-fusion-arts-hyper-118` · checked 2026-12-12 · https://alt.xyz/itm/7e0d9647-585b-49c1-ad6a-749260a2aa06/sold
 
-- **PSA 10**: 41 sales, newest 2026-12-03 at $175
-- **PSA 9**: 1 sale, newest 2026-04-19 at $75
+- **PSA 10**: 45 sales, newest 2026-12-03 at $175
+- **PSA 9**: 3 sales, newest 2026-08-06 at $48
+- **PSA 8**: 1 sale, newest 2026-09-19 at $40
+- **CGC 10**: 1 sale, newest 2026-02-03 at $95
+- **CGC 9.5**: 2 sales, newest 2026-10-30 at $70
+- **BGS 10**: 1 sale, newest 2026-02-27 at $160
+- **CGC Pristine 10**: 11 sales, newest 2026-08-02 at $264
 
 ## 1995 Pokémon Japanese Topsun Blue Back Abra (no number)
 `abra-japanese-topsun-blue-back` · checked 2026-12-09 · https://alt.xyz/itm/29ff5cb1-9601-4820-ba20-57aa8be188b0/sold
@@ -53388,13 +53393,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10 Pristine**: 1 sale, newest 2026-10-25 at $99
 
 ## 2021 Pokémon Japanese Fusion Arts Mew VMAX #119/100 HR
-`mew-vmax-japanese-fusion-arts-hyper-rare-119` · checked 2026-12-07 · -
+`mew-vmax-japanese-fusion-arts-hyper-rare-119` · checked 2026-12-12 · https://alt.xyz/itm/daefe7bb-1175-408a-b38a-010dadbeca8f/sold
 > ⚠️ PSA 10 sale of $80 on 2026-08-02 is far from the usual $1,260 (left out of the price)
 
-- **PSA 10**: 40 sales, newest 2026-11-19 at $750
+- **PSA 10**: 40 sales, newest 2026-12-10 at $866
 - **PSA 9**: 4 sales, newest 2026-07-12 at $616
 - **PSA 8**: 1 sale, newest 2026-05-10 at $600
-- **BGS 9.5**: 1 sale, newest 2026-04-15 at $700
+- **BGS 10**: 3 sales, newest 2026-10-02 at $1,139
+- **BGS 9.5**: 2 sales, newest 2026-10-11 at $791
+- **BGS Authentic**: 1 sale, newest 2026-10-09 at $125
 
 ## 2021 Pokémon Japanese Skyscraping Perfection Copycat #079/067 Full Art
 `copycat-japanese-skyscraping-perfection-full-art-079` · checked 2026-12-11 · https://alt.xyz/itm/84e2a8e4-76cd-43e0-990e-00e748dd0471/sold
