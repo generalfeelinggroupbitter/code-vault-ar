@@ -6716,3 +6716,5 @@ vaporeon-pop-series-3-holo-6 | ONEREAD-DONE | 2026-12-13 | replaced 11 sales of 
 venusaur-bandai-carddass-vending-1996-green-prism-3 | ONEREAD-DONE | 2026-12-13 | replaced 0 sales of the last 12 months with 57 from Alt; pop 25 grades
 venusaur-ex-sar-japanese-151-200 | ONEREAD-DONE | 2026-12-13 | replaced 2 sales of the last 12 months with 108 from Alt; pop 25 grades
 venusaur-wizards-black-star-promo-13-holo | ONEREAD-DONE | 2026-12-13 | replaced 29 sales of the last 12 months with 227 from Alt; pop 48 grades
+victini-ar-japanese-black-bolt-97 | ONEREAD-DONE | 2026-12-13 | replaced 2 sales of the last 12 months with 81 from Alt; pop 25 grades
+volcanion-ex-journey-together-special-illustration-rare-182 | ONEREAD-DONE | 2026-12-13 | replaced 3 sales of the last 12 months with 118 from Alt; pop 26 grades

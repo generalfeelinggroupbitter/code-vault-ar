@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 294801 verified sales. Updated 2026-12-13. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 294995 verified sales. Updated 2026-12-13. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -59596,9 +59596,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 12 sales, newest 2026-11-05 at $45
 
 ## 2025 Pokémon Japanese Black Bolt Victini #97 AR
-`victini-ar-japanese-black-bolt-97` · checked 2026-12-07 · -
+`victini-ar-japanese-black-bolt-97` · checked 2026-12-13 · https://alt.xyz/itm/0e2cb613-c78c-48f6-be3b-62d927833d22/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-02 at $57
+- **PSA 10**: 15 sales, newest 2026-12-07 at $47
+- **PSA 9**: 14 sales, newest 2026-12-07 at $17
+- **PSA 8**: 4 sales, newest 2026-10-21 at $11
+- **PSA 4**: 1 sale, newest 2026-02-15 at $14
+- **CGC 10**: 16 sales, newest 2026-11-30 at $30
+- **CGC 9.5**: 1 sale, newest 2026-01-11 at $16
+- **CGC 9**: 7 sales, newest 2026-05-10 at $7
+- **CGC 8.5**: 1 sale, newest 2026-09-23 at $6
+- **BGS 10**: 1 sale, newest 2026-03-29 at $200
+- **BGS 9.5**: 3 sales, newest 2026-11-02 at $42
+- **BGS Black Label 10**: 1 sale, newest 2026-07-11 at $1,000
+- **CGC 7.5**: 1 sale, newest 2026-01-28 at $17
+- **CGC Authentic**: 1 sale, newest 2025-12-14 at $7
+- **CGC Pristine 10**: 15 sales, newest 2026-09-24 at $73
 
 ## 2025 Pokémon Japanese Black Bolt Zekrom ex #169 SAR
 `zekrom-ex-sar-japanese-black-bolt-169` · checked 2026-12-07 · -
@@ -60288,11 +60301,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 2 sales, newest 2026-06-29 at $52
 
 ## 2025 Pokémon Journey Together Volcanion ex #182 Special Illustration Rare
-`volcanion-ex-journey-together-special-illustration-rare-182` · checked 2026-12-07 · -
+`volcanion-ex-journey-together-special-illustration-rare-182` · checked 2026-12-13 · https://alt.xyz/itm/546ead54-0043-46c2-a7eb-4ddbe0332ccc/sold
 
-- **PSA 10**: 10 sales, newest 2026-08-26 at $90
-- **CGC 10**: 1 sale, newest 2025-06-09 at $71
-- **CGC Pristine 10**: 1 sale, newest 2026-09-27 at $55
+- **PSA 10**: 23 sales, newest 2026-12-06 at $60
+- **PSA 9**: 16 sales, newest 2026-12-09 at $25
+- **PSA 8**: 15 sales, newest 2026-12-07 at $8
+- **PSA 7**: 4 sales, newest 2026-08-02 at $15
+- **PSA 6**: 1 sale, newest 2026-06-07 at $6
+- **CGC 10**: 17 sales, newest 2026-11-20 at $35
+- **CGC 9.5**: 7 sales, newest 2026-12-06 at $17
+- **CGC 9**: 14 sales, newest 2026-12-06 at $17
+- **CGC 8.5**: 9 sales, newest 2026-10-28 at $15
+- **CGC 8**: 3 sales, newest 2026-09-20 at $13
+- **CGC 7**: 2 sales, newest 2026-09-20 at $11
+- **BGS 9.5**: 4 sales, newest 2026-06-23 at $13
+- **BGS 9**: 4 sales, newest 2026-07-07 at $21
+- **CGC Pristine 10**: 7 sales, newest 2026-10-11 at $56
+- **PSA 8.5**: 1 sale, newest 2026-05-25 at $13
 
 ## 2025 Pokémon Prismatic Evolutions Eevee ex #167 Special Illustration Rare
 `eevee-ex-prismatic-evolutions-special-illustration-rare-167` · checked 2026-12-11 · https://alt.xyz/itm/6769898b-b1b7-4e0b-a1c3-2803d7d4bece/sold
