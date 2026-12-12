@@ -6214,3 +6214,5 @@ pidgeot-ex-firered-leafgreen-reverse-holo-10 | ONEREAD-DONE | 2026-12-12 | repla
 pikachu-ex-firered-leafgreen-reverse-holo-74 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 73 from Alt; pop 28 grades
 pikachu-japanese-topsun-green-back-25 | ONEREAD-DONE | 2026-12-12 | replaced 3 sales of the last 12 months with 60 from Alt; pop 33 grades
 poliwrath-ex-firered-leafgreen-holo-11 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 90 from Alt; pop 25 grades
+poliwrath-japanese-neo-discovery-holo-62 | ONEREAD-DONE | 2026-12-12 | replaced 29 sales of the last 12 months with 80 from Alt; pop 35 grades
+poochyena-ex-delta-species-reverse-holo-79 | ONEREAD-DONE | 2026-12-12 | replaced 2 sales of the last 12 months with 32 from Alt; pop 20 grades
