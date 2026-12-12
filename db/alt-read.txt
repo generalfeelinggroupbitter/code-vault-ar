@@ -6253,3 +6253,5 @@ spearow-ex-firered-leafgreen-reverse-holo-81 | ONEREAD-DONE | 2026-12-12 | repla
 squirtle-ex-firered-leafgreen-reverse-holo-83 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 93 from Alt; pop 32 grades
 starmie-japanese-split-earth-holo-45 | ONEREAD-DONE | 2026-12-12 | replaced 2 sales of the last 12 months with 26 from Alt; pop 15 grades
 steelix-japanese-wind-from-the-sea-holo-73 | ONEREAD-DONE | 2026-12-12 | replaced 11 sales of the last 12 months with 37 from Alt; pop 22 grades
+steves-beldum-sv-black-star-promo-207-holo | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 69 from Alt; pop 16 grades
+sudowoodo-japanese-wind-from-the-sea-1st-edition-holo-58 | ONEREAD-DONE | 2026-12-12 | replaced 5 sales of the last 12 months with 49 from Alt; pop 23 grades

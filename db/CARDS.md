@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 272553 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 272665 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -27449,10 +27449,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-11-02 at $55
 
 ## 2002 Pokémon Japanese Wind from the Sea Sudowoodo #058 Holo 1st Edition
-`sudowoodo-japanese-wind-from-the-sea-1st-edition-holo-58` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
+`sudowoodo-japanese-wind-from-the-sea-1st-edition-holo-58` · checked 2026-12-12 · Fanatics Collect, eBay (3-year), https://alt.xyz/itm/6d38f62b-fafa-4a97-9c97-635022716a86/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-05 at $1,125
-- **CGC 7.5**: 1 sale, newest 2026-11-02 at $72
+- **PSA 10**: 16 sales, newest 2026-12-02 at $950
+- **PSA 9**: 16 sales, newest 2026-11-14 at $415
+- **PSA 8**: 3 sales, newest 2026-11-15 at $139
+- **PSA 7**: 5 sales, newest 2026-11-01 at $94
+- **PSA 5**: 1 sale, newest 2026-12-08 at $71
+- **CGC 10**: 1 sale, newest 2026-03-18 at $325
+- **CGC 9**: 1 sale, newest 2026-11-17 at $250
+- **CGC 7**: 1 sale, newest 2026-08-20 at $90
+- **CGC 5**: 1 sale, newest 2026-11-01 at $55
+- **CGC 6.5**: 1 sale, newest 2026-11-01 at $52
+- **CGC 7.5**: 3 sales, newest 2026-11-19 at $115
 
 ## 2002 Pokémon Japanese Wind from the Sea Tentacruel #030 Holo (Unlimited)
 `tentacruel-japanese-wind-from-the-sea-holo-30` · checked 2026-12-11 · Fanatics Collect, eBay (3-year), https://alt.xyz/itm/ac48b4ac-feac-4e82-af80-ac551450bcc4/sold
@@ -57907,9 +57916,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 15 sales, newest 2026-10-19 at $68
 
 ## Pokémon SV Black Star Promo #207 Steven's Beldum
-`steves-beldum-sv-black-star-promo-207-holo` · checked 2026-12-07 · -
+`steves-beldum-sv-black-star-promo-207-holo` · checked 2026-12-12 · https://alt.xyz/itm/157c9f6c-d018-4da9-bdc1-2421430784e3/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-01 at $180
+- **PSA 10**: 16 sales, newest 2026-12-05 at $195
+- **PSA 9**: 15 sales, newest 2026-11-29 at $30
+- **PSA 8**: 5 sales, newest 2026-11-02 at $28
+- **PSA 7**: 2 sales, newest 2026-10-22 at $22
+- **CGC 10**: 15 sales, newest 2026-11-29 at $26
+- **CGC 9.5**: 4 sales, newest 2026-11-22 at $11
+- **CGC 9**: 9 sales, newest 2026-11-15 at $19
+- **CGC 8.5**: 2 sales, newest 2026-10-25 at $11
+- **CGC Pristine 10**: 1 sale, newest 2026-11-15 at $74
 
 ## Pokémon SV Black Star Promo #208 Victini
 `victini-sv-black-star-promo-208-holo` · checked 2026-12-11 · https://alt.xyz/itm/a98f51d2-c6e1-46ff-9764-e8d554b9c12f/sold
