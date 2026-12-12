@@ -1051,7 +1051,7 @@ DONE	aipom-aquapolis-reverse-holo-67
 DONE	galarian-articuno-v-chilling-reign-alt-art-170
 DONE	gouging-fire-ex-temporal-forces-special-illustration-rare-204
 DONE	loudred-ex-hidden-legends-reverse-holo-39
-iron-crown-ex-temporal-forces-special-illustration-rare-206	thin,short
+DONE	iron-crown-ex-temporal-forces-special-illustration-rare-206
 DONE	delcatty-ex-ruby-sapphire-reverse-holo-5
 DONE	bill-japanese-base-set-no-rarity
 DONE	entei-v-crown-zenith-gg36
@@ -1077,7 +1077,7 @@ DONE	charizard-ex-sv-black-star-promo-196-holo
 DONE	arceus-v-japanese-star-birth-alt-art-112
 DONE	hitmonlee-ex-unseen-forces-reverse-holo-25
 DONE	moltres-bandai-carddass-vending-1996-red-prism
-alakazam-lv-x-japanese-bonds-end-of-time-holo-42	thin,short
+DONE	alakazam-lv-x-japanese-bonds-end-of-time-holo-42
 DONE	lt-surge-s-magneton-japanese-kuchiba-city-gym-deck-82-holo
 DONE	mewtwo-ex-ur-japanese-glory-of-team-rocket-130
 DONE	ledyba-japanese-southern-islands-165
