@@ -6194,3 +6194,5 @@ marshtomp-ex-crystal-guardians-reverse-holo-24 | MACHINE-FAIL | 2026-12-12 | no 
 metagross-ex-hidden-legends-reverse-holo-11 | MACHINE-FAIL | 2026-12-12 | no exact match in Alt search; Alt showed: 2004 Pokemon Ex Hidden Legends Metagross #11 (x3)
 metang-ex-delta-species-reverse-holo-49 | ONEREAD-DONE | 2026-12-12 | replaced 2 sales of the last 12 months with 34 from Alt; pop 23 grades
 mew-japanese-diamond-pearl-shining-darkness-holo-182 | ONEREAD-DONE | 2026-12-12 | replaced 78 sales of the last 12 months with 52 from Alt; pop 17 grades
+mewtwo-expedition-reverse-holo-56 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 93 from Alt; pop 38 grades
+mewtwo-japanese-topsun-green-back-150 | ONEREAD-DONE | 2026-12-12 | replaced 0 sales of the last 12 months with 47 from Alt; pop 28 grades

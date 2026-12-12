@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 269829 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 269968 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -799,9 +799,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 5**: 1 sale, newest 2026-11-22 at $7
 
 ## 1995 Pokémon Japanese Topsun Green Back Mewtwo #150
-`mewtwo-japanese-topsun-green-back-150` · checked 2026-12-05 · -
+`mewtwo-japanese-topsun-green-back-150` · checked 2026-12-12 · https://alt.xyz/itm/56be1efb-1b32-4d7d-8dcf-24d483ef781c/sold
 
-- **PSA 9**: 1 sale, newest 2025-08-16 at $79
+- **PSA 10**: 2 sales, newest 2026-11-30 at $2,620
+- **PSA 9**: 17 sales, newest 2026-10-31 at $1,500
+- **PSA 8**: 6 sales, newest 2026-10-13 at $230
+- **PSA 7**: 4 sales, newest 2026-11-08 at $250
+- **PSA 6**: 5 sales, newest 2026-11-28 at $100
+- **PSA 5**: 4 sales, newest 2026-10-25 at $200
+- **PSA 4**: 1 sale, newest 2026-10-08 at $99
+- **PSA 3**: 2 sales, newest 2026-10-14 at $99
+- **PSA 1**: 1 sale, newest 2026-08-23 at $57
+- **CGC 7**: 1 sale, newest 2025-12-28 at $47
+- **BGS 8**: 1 sale, newest 2026-04-26 at $81
+- **CGC 6**: 1 sale, newest 2026-02-23 at $39
+- **CGC 6.5**: 3 sales, newest 2026-09-28 at $39
 
 ## 1995 Pokémon Japanese Topsun Green Back Moltres #146
 `moltres-japanese-topsun-green-back-146` · checked 2026-12-10 · https://alt.xyz/itm/351784e9-5744-49da-927f-66f71bd9299c/sold
@@ -25755,11 +25767,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-06-07 at $108
 
 ## 2002 Pokémon Expedition Reverse Holo Mewtwo #56/165
-`mewtwo-expedition-reverse-holo-56` · checked 2026-12-04 · Fanatics, Goldin
+`mewtwo-expedition-reverse-holo-56` · checked 2026-12-12 · Fanatics, Goldin, https://alt.xyz/itm/0d3d2c82-f4e7-4c74-96be-231b96427ab7/sold
 
-- **PSA 7**: 1 sale, newest 2024-08-30 at $53
+- **PSA 10**: 8 sales, newest 2026-11-14 at $10,293
+- **PSA 9**: 15 sales, newest 2026-11-27 at $1,778
+- **PSA 8**: 13 sales, newest 2026-11-08 at $1,075
+- **PSA 7**: 12 sales, newest 2026-12-05 at $535
+- **PSA 6**: 7 sales, newest 2026-10-01 at $500
+- **PSA 5**: 3 sales, newest 2026-03-28 at $107
 - **PSA 3**: 1 sale, newest 2024-05-17 at $20
-- **CGC 9**: 1 sale, newest 2026-11-30 at $660
+- **PSA 1**: 1 sale, newest 2026-07-05 at $172
+- **CGC 10**: 10 sales, newest 2026-11-15 at $1,560
+- **CGC 9.5**: 2 sales, newest 2026-07-20 at $900
+- **CGC 9**: 5 sales, newest 2026-12-02 at $600
+- **CGC 8.5**: 6 sales, newest 2026-11-07 at $899
+- **CGC 8**: 2 sales, newest 2026-11-30 at $660
+- **BGS 9**: 3 sales, newest 2026-09-23 at $797
+- **CGC 4.5**: 1 sale, newest 2026-05-15 at $150
+- **CGC 5.5**: 1 sale, newest 2026-10-11 at $252
+- **CGC 6**: 2 sales, newest 2026-07-29 at $200
+- **CGC 7.5**: 1 sale, newest 2026-09-13 at $336
+- **CGC Pristine 10**: 2 sales, newest 2026-05-29 at $7,600
 
 ## 2002 Pokémon Expedition Reverse Holo Ninetales #21/165
 `ninetales-expedition-reverse-holo-21` · checked 2026-12-10 · Fanatics, Goldin, https://alt.xyz/itm/a554c7ab-182f-470c-a68d-f430c9490857/sold
