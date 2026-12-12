@@ -6732,3 +6732,5 @@ venusaur-pop-series-2-holo-6 | ONEREAD-DONE | 2026-12-13 | replaced 15 sales of 
 walking-wake-ex-ur-japanese-wild-force-99 | ONEREAD-DONE | 2026-12-13 | replaced 1 sales of the last 12 months with 27 from Alt; pop 17 grades
 zapdos-ex-sar-japanese-151-204 | ONEREAD-DONE | 2026-12-13 | replaced 3 sales of the last 12 months with 118 from Alt; pop 27 grades
 zapdos-bandai-carddass-vending-1997-prism-145 | ONEREAD-DONE | 2026-12-13 | replaced 2 sales of the last 12 months with 105 from Alt; pop 33 grades
+zapdos-ex-scarlet-violet-151-special-illustration-rare-202 | MACHINE-FAIL | 2026-12-13 | no exact match in Alt search; Alt showed: 2023 Pokemon Mew 151 Special Illustration Rare Zapdos Ex #202 (3 times; matcher wants 'scarlet violet', Alt calls the set 'Mew 151')
+zekrom-ex-bwr-japanese-black-bolt-174 | MACHINE-FAIL | 2026-12-13 | no exact match in Alt search; Alt showed: 2025 Pokemon Scarlet and Violet Black Bolt Japanese Black White Rare Zekrom Ex #174 (3 times; Alt writes 'Black White Rare', not 'BWR')
