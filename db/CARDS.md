@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 281578 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 281603 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -48383,9 +48383,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 6**: 1 sale, newest 2026-12-06 at $2,000
 
 ## 2007 Pokémon Japanese World Champions Pack Gold Star Jolteon #027 Holo 1st Edition
-`jolteon-japanese-world-champions-pack-gold-star-1st-edition-027` · checked 2026-12-05 · -
+`jolteon-japanese-world-champions-pack-gold-star-1st-edition-027` · checked 2026-12-12 · https://alt.xyz/itm/d85aa1d2-9f60-4fa2-9bc0-3871d616ea2f/sold
 
-- **CGC 4.5**: 1 sale, newest 2026-11-23 at $780
+- **PSA 10**: 10 sales, newest 2026-11-05 at $22,200
+- **PSA 9**: 4 sales, newest 2026-11-02 at $6,800
+- **PSA 8**: 2 sales, newest 2026-10-25 at $2,965
+- **PSA 7**: 2 sales, newest 2026-05-14 at $1,860
+- **PSA 6**: 2 sales, newest 2026-11-14 at $1,800
+- **PSA 5**: 3 sales, newest 2026-12-06 at $2,304
+- **PSA 1**: 1 sale, newest 2026-12-09 at $1,450
+- **BGS 9**: 1 sale, newest 2026-08-06 at $3,500
+- **CGC 4.5**: 1 sale, newest 2026-11-22 at $780
 
 ## 2007 Pokémon Japanese World Champions Pack Gold Star Vaporeon #015 Holo Unlimited
 `vaporeon-japanese-world-champions-pack-gold-star-015` · checked 2026-12-05 · -
