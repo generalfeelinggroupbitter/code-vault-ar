@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 274282 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 274367 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19952,10 +19952,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 4.5**: 1 sale, newest 2026-01-29 at $159
 
 ## 2001 Pokémon Japanese Base Expansion Pack (PSA: Expedition) Feraligatr #112 Holo 1st Edition
-`feraligatr-japanese-base-expansion-pack-1st-edition-holo-112` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
+`feraligatr-japanese-base-expansion-pack-1st-edition-holo-112` · checked 2026-12-12 · Fanatics Collect, eBay (3-year), https://alt.xyz/itm/c29ea446-7c25-4406-b039-d0f0d2d9c7e5/sold
 
-- **PSA 10**: 7 sales, newest 2026-11-19 at $1,438
-- **PSA 6**: 1 sale, newest 2026-11-30 at $252
+- **PSA 10**: 15 sales, newest 2026-12-01 at $1,425
+- **PSA 9**: 15 sales, newest 2026-12-08 at $625
+- **PSA 8**: 11 sales, newest 2026-11-01 at $2,298
+- **PSA 7**: 2 sales, newest 2026-11-01 at $209
+- **PSA 6**: 1 sale, newest 2026-11-29 at $252
+- **PSA 5**: 1 sale, newest 2026-05-18 at $225
+- **PSA 4**: 4 sales, newest 2026-11-01 at $148
+- **PSA 1**: 2 sales, newest 2026-10-16 at $365
+- **CGC 10**: 3 sales, newest 2026-10-01 at $500
+- **CGC 9.5**: 1 sale, newest 2026-08-31 at $610
+- **CGC 9**: 1 sale, newest 2026-08-30 at $252
+- **CGC 8.5**: 2 sales, newest 2026-10-29 at $316
+- **CGC 7**: 2 sales, newest 2026-02-01 at $62
+- **BGS 5**: 1 sale, newest 2026-04-17 at $145
+- **CGC 7.5**: 1 sale, newest 2026-05-04 at $222
+- **CGC Pristine 10**: 1 sale, newest 2026-05-14 at $1,063
 
 ## 2001 Pokémon Japanese Base Expansion Pack (PSA: Expedition) Gengar #085 1st Edition
 `gengar-japanese-base-expansion-pack-1st-edition-85` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
@@ -19965,11 +19979,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7**: 1 sale, newest 2026-11-30 at $180
 
 ## 2001 Pokémon Japanese Base Expansion Pack (PSA: Expedition) Gengar #117 Holo 1st Edition
-`gengar-japanese-base-expansion-pack-1st-edition-holo-117` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
+`gengar-japanese-base-expansion-pack-1st-edition-holo-117` · checked 2026-12-12 · Fanatics Collect, eBay (3-year), https://alt.xyz/itm/a63e7e49-b9b9-43c9-9912-64001f051d69/sold
 
-- **PSA 10**: 44 sales, newest 2026-12-04 at $5,500
-- **PSA 9**: 7 sales, newest 2026-11-08 at $2,465
-- **CGC 8**: 1 sale, newest 2026-11-23 at $720
+- **PSA 10**: 20 sales, newest 2026-12-10 at $5,520
+- **PSA 9**: 15 sales, newest 2026-12-09 at $1,780
+- **PSA 8**: 13 sales, newest 2026-12-09 at $1,375
+- **PSA 7**: 7 sales, newest 2026-12-10 at $1,500
+- **PSA 6**: 6 sales, newest 2026-10-07 at $740
+- **PSA 5**: 4 sales, newest 2026-10-10 at $700
+- **PSA 4**: 1 sale, newest 2026-11-01 at $530
+- **PSA 2**: 1 sale, newest 2026-03-10 at $308
+- **CGC 10**: 3 sales, newest 2026-10-03 at $3,250
+- **CGC 9**: 1 sale, newest 2026-04-20 at $750
+- **CGC 8.5**: 2 sales, newest 2026-05-15 at $850
+- **CGC 8**: 1 sale, newest 2026-11-22 at $720
+- **BGS 10**: 3 sales, newest 2026-09-13 at $8,400
+- **BGS 9**: 2 sales, newest 2026-08-26 at $1,152
+- **CGC 4.5**: 1 sale, newest 2026-09-23 at $406
+- **CGC 7.5**: 1 sale, newest 2026-10-11 at $1,020
+- **CGC Pristine 10**: 1 sale, newest 2026-12-01 at $6,750
 
 ## 2001 Pokémon Japanese Base Expansion Pack (PSA: Expedition) Haunter #041 1st Edition
 `haunter-japanese-base-expansion-pack-1st-edition-41` · checked 2026-12-04 · eBay (3-year), Heritage
