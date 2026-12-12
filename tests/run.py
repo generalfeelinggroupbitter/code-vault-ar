@@ -54,24 +54,37 @@ def main():
     if only: files = [f for f in files if any(o in f for o in only)]
     from playwright.sync_api import sync_playwright
     from harness import World
+    from group import limited, PART_LIMIT
     results = []; t0 = time.time()
     with sync_playwright() as p:
-        world = World(p)
+        world = None
         try:
             for f in files:
+                # 13 Dec 2026: each area starts from a fresh world (alice, bob, their slabs and crew). The ~130 older checks were
+                # written to run in number order on one shared world; grouped into areas they ran in a new order, and one check's
+                # leftovers (e.g. 133 renames alice to @applereview) broke later areas. A fresh world per area keeps them apart.
+                if world:
+                    try: limited(60, world.close)
+                    except Exception: pass
+                try: world = limited(180, World, p)
+                except Exception as e:
+                    world = None; results.append((f, False, f, "the test world didn't start: " + str(e)[:200])); print("  FAIL  " + f[:3], flush=True); continue
                 spec = importlib.util.spec_from_file_location(f[:-3], os.path.join(HERE, "checks", f)); m = importlib.util.module_from_spec(spec)
                 spec.loader.exec_module(m)
                 for ph in world.bench.phones: ph.errors.clear()
                 try:
-                    notes = m.run(world) or ""
+                    parts = len(getattr(m, "PARTS", [])) or 1
+                    notes = limited(PART_LIMIT * parts, m.run, world) or ""
                     errs = [e for ph in world.bench.phones for e in ph.errors]
                     if errs and not getattr(m, "ALLOW_PAGE_ERRORS", False): raise AssertionError("page errors: " + "; ".join(errs[:3]))
-                    results.append((f, True, m.TITLE, notes))
+                    results.append((f, True, m.TITLE, notes)); print("  PASS  " + f[:3] + "  (%.0fs so far)" % (time.time() - t0), flush=True)
                 except Exception as e:
                     msg = str(e) if isinstance(e, AssertionError) else traceback.format_exc(limit=2)
-                    results.append((f, False, m.TITLE, msg.strip()[:400]))
+                    results.append((f, False, m.TITLE, msg.strip()[:400])); print("  FAIL  " + f[:3] + "  (%.0fs so far)" % (time.time() - t0), flush=True)
         finally:
-            world.close()
+            if world:
+                try: limited(60, world.close)
+                except Exception: pass
     ok = all(r[1] for r in results)
     print("\nFINAL CHECKLIST  (%d checks, %.0fs)" % (len(results), time.time() - t0))
     for f, passed, title, note in results:

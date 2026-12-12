@@ -225,9 +225,9 @@ class Bench:
         try: self.browser.close()
         finally: self.server.close()
 
-    def phone(self, code="owner", uid=None, owner=False, signed_in=True, dm="everyone"):
+    def phone(self, code="owner", uid=None, owner=False, signed_in=True, dm="everyone", dpr=1):
         """A fresh phone (own storage). Returns a Phone."""
-        ctx = self.browser.new_context(viewport={"width": 393, "height": 852}, device_scale_factor=1, is_mobile=True, has_touch=True,
+        ctx = self.browser.new_context(viewport={"width": 393, "height": 852}, device_scale_factor=dpr, is_mobile=True, has_touch=True,
                                        permissions=["camera"], service_workers="block")
         um = open(os.path.join(STUB, "three.module.js")).read(); uu = open(os.path.join(STUB, "three.umd.js")).read()
         def three(route, req):
