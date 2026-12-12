@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 276942 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 277080 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -57318,16 +57318,33 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 15 sales, newest 2026-12-04 at $218
 
 ## 2025 Pokémon Japanese Heat Wave Arena Ethan's Adventure #89 SAR
-`ethan-s-adventure-sar-japanese-heat-wave-arena-89` · checked 2026-12-07 · -
+`ethan-s-adventure-sar-japanese-heat-wave-arena-89` · checked 2026-12-12 · https://alt.xyz/itm/4eab0f69-7354-45f7-bcc5-fcffcf2a0797/sold
 
-- **PSA 10**: 2 sales, newest 2026-01-14 at $119
+- **PSA 10**: 14 sales, newest 2026-12-03 at $58
+- **PSA 9**: 15 sales, newest 2026-12-10 at $32
+- **PSA 8**: 1 sale, newest 2026-06-23 at $45
+- **CGC 10**: 14 sales, newest 2026-11-22 at $22
+- **CGC 9**: 1 sale, newest 2026-03-01 at $20
+- **CGC 8.5**: 2 sales, newest 2026-07-02 at $25
+- **BGS 10**: 1 sale, newest 2026-06-11 at $220
+- **BGS 9.5**: 1 sale, newest 2026-04-26 at $50
+- **BGS 9**: 2 sales, newest 2026-09-10 at $35
+- **CGC Pristine 10**: 15 sales, newest 2026-09-03 at $68
 
 ## 2025 Pokémon Japanese Heat Wave Arena Ethan's Ho-Oh ex #86 SAR
-`ethan-s-ho-oh-ex-sar-japanese-heat-wave-arena-86` · checked 2026-12-07 · -
+`ethan-s-ho-oh-ex-sar-japanese-heat-wave-arena-86` · checked 2026-12-12 · https://alt.xyz/itm/2cd02bfa-16af-484e-825c-023db54ba070/sold
 
-- **PSA 10**: 20 sales, newest 2026-12-04 at $211
-- **CGC 10**: 2 sales, newest 2026-01-31 at $181
-- **CGC Pristine 10**: 2 sales, newest 2026-12-06 at $115
+- **PSA 10**: 32 sales, newest 2026-12-07 at $158
+- **PSA 9**: 16 sales, newest 2026-10-09 at $128
+- **PSA 8**: 1 sale, newest 2026-11-16 at $400
+- **CGC 10**: 17 sales, newest 2026-12-05 at $71
+- **CGC 9.5**: 1 sale, newest 2026-11-21 at $50
+- **BGS 10**: 8 sales, newest 2026-07-19 at $361
+- **BGS 9.5**: 3 sales, newest 2026-11-18 at $80
+- **BGS Black Label 10**: 2 sales, newest 2026-07-13 at $4,295
+- **CGC 6**: 1 sale, newest 2026-02-22 at $64
+- **CGC Authentic**: 1 sale, newest 2026-05-10 at $94
+- **CGC Pristine 10**: 16 sales, newest 2026-12-05 at $115
 
 ## 2025 Pokémon Japanese Heat Wave Arena Ethan's Typhlosion #70 AR
 `ethan-s-typhlosion-ar-japanese-heat-wave-arena-70` · checked 2026-12-07 · -
