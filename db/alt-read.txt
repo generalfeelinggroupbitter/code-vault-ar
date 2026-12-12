@@ -6171,3 +6171,5 @@ magikarp-japanese-topsun-blue-back-129 | ONEREAD-DONE | 2026-12-12 | replaced 0 
 magmar-japanese-vending-series-3-126 | ONEREAD-DONE | 2026-12-12 | replaced 9 sales of the last 12 months with 28 from Alt; pop 16 grades
 magnemite-ex-firered-leafgreen-reverse-holo-68 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 35 from Alt; pop 18 grades
 magnemite-japanese-topsun-blue-back-81 | ONEREAD-DONE | 2026-12-12 | replaced 0 sales of the last 12 months with 19 from Alt; pop 20 grades
+marowak-ex-firered-leafgreen-holo-7 | ONEREAD-DONE | 2026-12-12 | replaced 2 sales of the last 12 months with 76 from Alt; pop 26 grades
+marowak-ex-firered-leafgreen-reverse-holo-7 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 63 from Alt; pop 24 grades
