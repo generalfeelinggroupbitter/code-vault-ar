@@ -1101,7 +1101,7 @@ DONE	vigoroth-ex-power-keepers-reverse-holo-41
 DONE	zekrom-chr-japanese-vmax-climax-195
 DONE	aerodactyl-vstar-japanese-lost-abyss-hyper-rare-118
 DONE	cresselia-japanese-skyscraping-perfection-full-art-087
-leafeon-lv-x-japanese-collection-pack-holo-2	names-source
+DONE	leafeon-lv-x-japanese-collection-pack-holo-2
 DONE	happiny-pop-series-8-holo-14
 DONE	abra-japanese-topsun-green-back-63
 DONE	glalie-ex-hidden-legends-reverse-holo-34
