@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 271456 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 271598 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -33689,9 +33689,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-05-24 at $705
 
 ## 2004 Pokémon EX FireRed & LeafGreen Raichu #12 Reverse Holo
-`raichu-ex-firered-leafgreen-reverse-holo-12` · checked 2026-12-08 · Fanatics, eBay, Alt, Goldin, Heritage
+`raichu-ex-firered-leafgreen-reverse-holo-12` · checked 2026-12-12 · Fanatics, eBay, Alt, Goldin, Heritage, https://alt.xyz/itm/3515b777-d052-46f0-92a8-b7e4ce31f48f/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-30 at $4,999
+- **PSA 10**: 15 sales, newest 2026-12-03 at $3,360
+- **PSA 9**: 15 sales, newest 2026-11-05 at $386
+- **PSA 8**: 14 sales, newest 2026-11-08 at $360
+- **PSA 7**: 5 sales, newest 2026-10-07 at $175
+- **PSA 6**: 1 sale, newest 2026-10-10 at $90
+- **PSA 5**: 1 sale, newest 2026-04-26 at $25
+- **PSA 2**: 1 sale, newest 2026-10-28 at $120
+- **CGC 10**: 3 sales, newest 2026-10-04 at $820
+- **CGC 9**: 5 sales, newest 2026-10-23 at $193
+- **CGC 8.5**: 3 sales, newest 2026-11-29 at $137
+- **CGC 8**: 2 sales, newest 2026-05-08 at $135
+- **CGC 6**: 1 sale, newest 2026-09-04 at $30
+- **CGC 7.5**: 1 sale, newest 2026-05-08 at $35
+- **CGC Pristine 10**: 2 sales, newest 2026-07-12 at $2,100
+- **PSA 8.5**: 1 sale, newest 2026-11-26 at $449
 
 ## 2004 Pokémon EX FireRed & LeafGreen Snorlax #15 Holo
 `snorlax-ex-firered-leafgreen-holo-15` · checked 2026-12-08 · eBay, Alt, Goldin, Heritage, Fanatics
@@ -43017,9 +43031,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2026-01-03 at $150
 
 ## 2006 Pokémon EX Holon Phantoms Raichu #15 Reverse Holo
-`raichu-ex-holon-phantoms-reverse-holo-15` · checked 2026-12-07 · eBay
+`raichu-ex-holon-phantoms-reverse-holo-15` · checked 2026-12-12 · eBay, https://alt.xyz/itm/2d114d73-853e-4bdb-8004-330339c25a3a/sold
 
-- **PSA 9**: 1 sale, newest 2026-03-01 at $599
+- **PSA 10**: 1 sale, newest 2026-09-21 at $5,500
+- **PSA 9**: 15 sales, newest 2026-11-30 at $1,525
+- **PSA 8**: 15 sales, newest 2026-12-08 at $666
+- **PSA 7**: 11 sales, newest 2026-11-11 at $284
+- **PSA 6**: 7 sales, newest 2026-12-07 at $270
+- **PSA 5**: 1 sale, newest 2026-11-20 at $115
+- **PSA 1**: 3 sales, newest 2026-11-10 at $345
+- **CGC 10**: 4 sales, newest 2026-08-22 at $1,275
+- **CGC 9.5**: 1 sale, newest 2026-06-29 at $394
+- **CGC 9**: 3 sales, newest 2026-10-14 at $787
+- **CGC 8.5**: 4 sales, newest 2026-12-04 at $214
+- **BGS 9**: 1 sale, newest 2026-09-13 at $315
+- **BGS 8.5**: 1 sale, newest 2026-10-02 at $480
+- **BGS 7**: 1 sale, newest 2026-10-08 at $380
+- **CGC 6.5**: 2 sales, newest 2026-11-01 at $300
+- **CGC 7.5**: 1 sale, newest 2026-01-08 at $45
+- **CGC Pristine 10**: 3 sales, newest 2026-09-27 at $18,000
 
 ## 2006 Pokémon EX Holon Phantoms Raichu #51 Reverse Holo
 `raichu-ex-holon-phantoms-reverse-holo-51` · checked 2026-12-11 · eBay, Fanatics, https://alt.xyz/itm/27034116-59e3-45ae-a1be-82b690c70780/sold

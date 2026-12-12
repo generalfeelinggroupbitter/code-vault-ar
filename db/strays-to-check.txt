@@ -401,3 +401,5 @@ mudkip-ex-crystal-guardians-reverse-holo-57 | PSA 9 | $61 | 2026-02-08 | Alt-rep
 nidoran-ex-firered-leafgreen-reverse-holo-71 | PSA 9 | $26 | 2026-01-09 | Alt-reported eBay (auction) | grade median $160 | OPEN
 pikachu-ex-firered-leafgreen-reverse-holo-74 | PSA 8 | $52 | 2026-02-13 | Alt-reported eBay (auction) | grade median $285 | OPEN
 pikachu-ex-firered-leafgreen-reverse-holo-74 | PSA 7 | $25 | 2025-12-24 | Alt-reported eBay (auction) | grade median $156 | OPEN
+raichu-ex-firered-leafgreen-reverse-holo-12 | PSA 8 | $49 | 2026-03-15 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $270 | OPEN
+raichu-ex-holon-phantoms-reverse-holo-15 | PSA 8 | $51 | 2026-01-24 | Alt-reported eBay (auction) | grade median $339 | OPEN
