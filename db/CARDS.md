@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 285237 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 285423 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -45638,12 +45638,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1**: 2 sales, newest 2026-09-30 at $3,700
 
 ## 2006 Pokémon Japanese Dragon Frontiers Gold Star Mew #015 Holo Unlimited
-`mew-japanese-dragon-frontiers-gold-star-015` · checked 2026-12-05 · -
+`mew-japanese-dragon-frontiers-gold-star-015` · checked 2026-12-12 · https://alt.xyz/itm/c877a114-e575-4bf9-a407-d23a7181bda9/sold
 
-- **PSA 7**: 1 sale, newest 2026-01-10 at $1,800
-- **PSA 6**: 2 sales, newest 2026-03-07 at $1,650
-- **PSA 3**: 1 sale, newest 2026-10-16 at $2,600
-- **PSA 1**: 1 sale, newest 2026-09-18 at $3,650
+- **PSA 9**: 4 sales, newest 2026-11-29 at $8,600
+- **PSA 8**: 5 sales, newest 2026-11-10 at $9,100
+- **PSA 7**: 7 sales, newest 2026-10-09 at $7,699
+- **PSA 6**: 8 sales, newest 2026-12-03 at $4,800
+- **PSA 5**: 4 sales, newest 2026-12-04 at $3,570
+- **PSA 4**: 1 sale, newest 2026-11-01 at $2,551
+- **PSA 3**: 2 sales, newest 2026-10-16 at $2,600
+- **PSA 2**: 1 sale, newest 2026-06-21 at $1,725
+- **PSA 1**: 2 sales, newest 2026-09-18 at $3,650
+- **BGS 9.5**: 1 sale, newest 2026-11-12 at $38,833
+- **BGS 9**: 1 sale, newest 2026-07-01 at $6,980
+- **BGS 8.5**: 1 sale, newest 2026-03-29 at $3,100
+- **BGS 8**: 1 sale, newest 2026-08-02 at $5,187
+- **BGS 7**: 1 sale, newest 2026-10-19 at $5,400
+- **BGS 7.5**: 1 sale, newest 2026-05-17 at $2,751
+- **PSA Authentic**: 1 sale, newest 2026-09-26 at $6,900
 
 ## 2006 Pokémon Japanese Holon Phantoms Gold Star Gyarados #008 Holo 1st Edition
 `gyarados-japanese-holon-phantoms-gold-star-1st-edition-008` · checked 2026-12-12 · https://alt.xyz/itm/275cc50f-e65b-4332-998b-4139c715171e/sold
@@ -55996,9 +56008,31 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 10**: 5 sales, newest 2026-08-15 at $25
 
 ## 2023 Pokémon Japanese Shiny Treasure ex Mew ex #347/190 SAR
-`mew-ex-sar-japanese-shiny-treasure-347` · checked 2026-12-07 · -
+`mew-ex-sar-japanese-shiny-treasure-347` · checked 2026-12-12 · https://alt.xyz/itm/b336dc00-763e-46bd-a61f-abcdcb1e355a/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-06 at $664
+- **PSA 10**: 13 sales, newest 2026-12-12 at $766
+- **PSA 9**: 15 sales, newest 2026-12-07 at $419
+- **PSA 8**: 14 sales, newest 2026-12-06 at $305
+- **PSA 6**: 3 sales, newest 2026-11-02 at $250
+- **PSA 5**: 2 sales, newest 2026-02-18 at $255
+- **CGC 10**: 16 sales, newest 2026-12-12 at $399
+- **CGC 9.5**: 8 sales, newest 2026-08-12 at $550
+- **CGC 9**: 16 sales, newest 2026-11-01 at $264
+- **CGC 8.5**: 6 sales, newest 2026-11-02 at $400
+- **CGC 8**: 4 sales, newest 2026-11-04 at $390
+- **CGC 7**: 1 sale, newest 2026-04-26 at $336
+- **BGS 10**: 7 sales, newest 2026-10-07 at $1,624
+- **BGS 9.5**: 16 sales, newest 2026-11-20 at $425
+- **BGS 9**: 10 sales, newest 2026-10-04 at $452
+- **BGS 8.5**: 1 sale, newest 2026-06-24 at $458
+- **BGS Black Label 10**: 1 sale, newest 2026-11-12 at $87,263
+- **CGC 3.5**: 1 sale, newest 2026-01-04 at $115
+- **CGC 6**: 2 sales, newest 2026-03-15 at $250
+- **CGC 6.5**: 1 sale, newest 2026-03-15 at $312
+- **CGC 7.5**: 2 sales, newest 2026-04-27 at $300
+- **CGC Pristine 10**: 15 sales, newest 2026-12-03 at $650
+- **SGC 9.5**: 1 sale, newest 2026-05-22 at $422
+- **TAG 10.5**: 1 sale, newest 2026-11-05 at $1,858
 
 ## 2023 Pokémon Obsidian Flames Absol ex #214 Full Art Ultra Rare
 `absol-ex-obsidian-flames-full-art-ultra-rare-214` · checked 2026-12-09 · Fanatics, https://alt.xyz/itm/4ae50d2d-7e98-4bbb-9f82-15d96d1269ec/sold
