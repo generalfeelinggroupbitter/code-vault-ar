@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 275634 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 275787 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -1179,10 +1179,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-03-28 at $5,250
 
 ## 1996 Pokémon Japanese Bandai Carddass Vending Red Prism Charizard #6
-`charizard-bandai-carddass-vending-1996-red-prism-6` · checked 2026-12-05 · -
+`charizard-bandai-carddass-vending-1996-red-prism-6` · checked 2026-12-12 · https://alt.xyz/itm/d09b0ec2-1f5c-4243-825c-ff20bc00d890/sold
 
 - **PSA 10**: 1 sale, newest 2025-07-23 at $8,999
 - **PSA 8**: 1 sale, newest 2024-10-10 at $420
+- **CGC 10**: 6 sales, newest 2026-11-29 at $29,465
+- **CGC 9**: 7 sales, newest 2026-12-06 at $3,120
+- **CGC 8.5**: 12 sales, newest 2026-11-23 at $2,502
+- **CGC 8**: 10 sales, newest 2026-11-02 at $3,050
+- **CGC 7**: 4 sales, newest 2026-12-08 at $1,530
+- **BGS 9**: 9 sales, newest 2026-11-22 at $4,920
+- **BGS 8.5**: 5 sales, newest 2026-11-01 at $4,200
+- **BGS 8**: 4 sales, newest 2026-11-15 at $2,800
+- **BGS 7.5**: 2 sales, newest 2026-11-12 at $2,010
+- **CGC 5**: 3 sales, newest 2026-10-31 at $2,000
+- **CGC 6**: 3 sales, newest 2026-10-19 at $1,575
+- **CGC 7.5**: 6 sales, newest 2026-09-06 at $1,010
+- **CGC Pristine 10**: 1 sale, newest 2026-02-05 at $9,900
 
 ## 1996 Pokémon Japanese Bandai Carddass Vending Red Prism Gengar
 `gengar-bandai-carddass-vending-1996-red-prism` · checked 2026-12-05 · -
@@ -51221,9 +51234,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **Factory Sealed**: 1 sale, newest 2026-05-04 at $363
 
 ## 2018 Pokémon Japanese Sun & Moon Promo Center Reopening Yokohama's Pikachu #283
-`yokohama-reopening-pikachu-promo-center-283` · checked 2026-12-07 · -
+`yokohama-reopening-pikachu-promo-center-283` · checked 2026-12-12 · https://alt.xyz/itm/da26150b-5830-4976-a35d-dcec5587c6e0/sold
 
-- **CGC 7**: 1 sale, newest 2026-11-30 at $174
+- **PSA 10**: 14 sales, newest 2026-11-29 at $893
+- **PSA 9**: 16 sales, newest 2026-12-09 at $320
+- **PSA 8**: 13 sales, newest 2026-11-29 at $144
+- **PSA 7**: 3 sales, newest 2026-09-12 at $340
+- **PSA 6**: 2 sales, newest 2026-01-22 at $175
+- **PSA 5**: 2 sales, newest 2026-08-07 at $130
+- **PSA 3**: 2 sales, newest 2026-08-30 at $123
+- **PSA 2**: 1 sale, newest 2026-10-08 at $108
+- **PSA 1**: 5 sales, newest 2026-10-18 at $225
+- **CGC 10**: 12 sales, newest 2026-12-05 at $296
+- **CGC 9.5**: 1 sale, newest 2025-12-14 at $237
+- **CGC 9**: 3 sales, newest 2026-10-25 at $234
+- **CGC 8**: 1 sale, newest 2026-05-03 at $252
+- **CGC 7**: 1 sale, newest 2026-11-29 at $174
+- **BGS 10**: 2 sales, newest 2026-11-08 at $1,026
+- **BGS 9.5**: 2 sales, newest 2026-09-27 at $444
+- **CGC Pristine 10**: 2 sales, newest 2026-06-28 at $891
 
 ## 2018 Pokémon Japanese Sun & Moon Promo Center Yokohama's Pikachu #281
 `yokohama-pikachu-sm-promo-center-281` · checked 2026-12-12 · https://alt.xyz/itm/4166e4b9-ee87-48f4-9e13-918976a585d6/sold
