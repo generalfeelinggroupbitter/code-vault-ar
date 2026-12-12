@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 273359 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 273510 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -1043,9 +1043,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2026-02-23 at $16
 
 ## 1995 Pokémon Japanese Topsun Green Back Zapdos #145
-`zapdos-japanese-topsun-green-back-145` · checked 2026-12-05 · -
+`zapdos-japanese-topsun-green-back-145` · checked 2026-12-12 · https://alt.xyz/itm/01bb774b-3e27-4bf5-a76d-c5e24900c6dc/sold
 
-- **PSA 10**: 3 sales, newest 2026-06-29 at $552
+- **PSA 10**: 8 sales, newest 2026-12-06 at $785
+- **PSA 9**: 4 sales, newest 2026-10-06 at $306
+- **PSA 8**: 1 sale, newest 2026-10-07 at $76
+- **PSA 5**: 1 sale, newest 2026-12-06 at $56
 
 ## 1996 Pokémon Japanese Bandai Carddass Vending Green Prism Alakazam #065
 `alakazam-bandai-carddass-vending-1996-green-prism-65` · checked 2026-12-11 · https://alt.xyz/itm/725330e1-dabb-43d3-af0c-98d4d89b9449/sold
@@ -33963,10 +33966,33 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-09-06 at $25
 
 ## 2004 Pokémon EX FireRed & LeafGreen Zapdos ex #116 Holo
-`zapdos-ex-ex-firered-leafgreen-holo-116` · checked 2026-12-08 · eBay, Alt, Goldin, Heritage, Fanatics
+`zapdos-ex-ex-firered-leafgreen-holo-116` · checked 2026-12-12 · eBay, Alt, Goldin, Heritage, Fanatics, https://alt.xyz/itm/da6ae32b-dfd7-491c-bda6-da36665d884b/sold
 
-- **PSA 10**: 2 sales, newest 2025-12-23 at $1,600
-- **PSA 9**: 1 sale, newest 2024-12-09 at $189
+- **PSA 10**: 17 sales, newest 2026-11-29 at $4,350
+- **PSA 9**: 13 sales, newest 2026-12-03 at $683
+- **PSA 8**: 16 sales, newest 2026-12-01 at $500
+- **PSA 7**: 14 sales, newest 2026-11-12 at $407
+- **PSA 6**: 11 sales, newest 2026-11-09 at $202
+- **PSA 5**: 5 sales, newest 2026-12-05 at $174
+- **PSA 4**: 7 sales, newest 2026-11-25 at $300
+- **PSA 3**: 6 sales, newest 2026-11-15 at $200
+- **PSA 2**: 1 sale, newest 2026-04-24 at $120
+- **PSA 1**: 10 sales, newest 2026-06-22 at $136
+- **CGC 10**: 11 sales, newest 2026-11-01 at $1,890
+- **CGC 9.5**: 2 sales, newest 2026-09-24 at $1,222
+- **CGC 9**: 9 sales, newest 2026-11-15 at $468
+- **CGC 8.5**: 4 sales, newest 2026-10-11 at $499
+- **CGC 8**: 3 sales, newest 2026-10-05 at $325
+- **CGC 7**: 1 sale, newest 2026-03-31 at $225
+- **BGS 9.5**: 1 sale, newest 2026-07-19 at $760
+- **BGS 9**: 2 sales, newest 2026-09-06 at $446
+- **BGS 8**: 1 sale, newest 2026-07-01 at $270
+- **BGS 5**: 1 sale, newest 2026-11-08 at $195
+- **BGS 7.5**: 2 sales, newest 2026-07-13 at $314
+- **CGC 1.5**: 1 sale, newest 2026-10-04 at $64
+- **CGC 5**: 1 sale, newest 2026-11-23 at $91
+- **CGC Pristine 10**: 2 sales, newest 2026-08-09 at $2,745
+- **PSA 8.5**: 2 sales, newest 2026-09-16 at $497
 
 ## 2004 Pokémon EX Hidden Legends Bellossom #16 Reverse Holo
 `bellossom-ex-hidden-legends-reverse-holo-16` · checked 2026-12-09 · eBay, https://alt.xyz/itm/83eec10c-c34a-4502-9550-f1c0cb73a5b9/sold
