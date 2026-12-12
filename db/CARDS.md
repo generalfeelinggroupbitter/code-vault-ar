@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 284546 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 284654 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -46119,15 +46119,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 2 sales, newest 2026-10-02 at $39
 
 ## 2007 Pokémon Diamond & Pearl Mysterious Treasures Meganium #13 Holo
-`meganium-mysterious-treasures-holo-13` · checked 2026-12-08 · -
+`meganium-mysterious-treasures-holo-13` · checked 2026-12-12 · https://alt.xyz/itm/edb8c4a1-3df5-42cb-8267-4497b8f93d10/sold
 
-- **PSA 9**: 38 sales, newest 2026-11-19 at $523
+- **PSA 9**: 15 sales, newest 2026-11-18 at $293
 - **PSA 8**: 15 sales, newest 2026-11-05 at $100
+- **PSA 7**: 3 sales, newest 2026-10-06 at $40
+- **PSA 6**: 3 sales, newest 2026-10-09 at $35
+- **PSA 5**: 1 sale, newest 2026-10-06 at $41
+- **PSA 1**: 1 sale, newest 2026-11-03 at $50
 - **CGC 10**: 3 sales, newest 2026-10-03 at $1,300
 - **CGC 9.5**: 2 sales, newest 2026-04-28 at $65
-- **CGC 9**: 4 sales, newest 2026-12-04 at $60
+- **CGC 9**: 3 sales, newest 2026-10-05 at $175
 - **CGC 8.5**: 1 sale, newest 2026-09-01 at $40
 - **CGC 8**: 2 sales, newest 2026-11-01 at $34
+- **CGC 4.5**: 1 sale, newest 2026-08-02 at $7
+- **CGC 6**: 3 sales, newest 2026-11-22 at $12
+- **CGC 6.5**: 1 sale, newest 2026-09-13 at $17
 - **PSA 8.5**: 1 sale, newest 2026-11-07 at $150
 
 ## 2007 Pokémon Diamond & Pearl Mysterious Treasures Mesprit Holo #14
@@ -58399,9 +58406,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 10**: 1 sale, newest 2026-09-16 at $50
 
 ## 2025 Pokémon Japanese Mega Brave Mega Venusaur ex #087 SAR
-`mega-venusaur-ex-sar-japanese-mega-brave-87` · checked 2026-12-07 · -
+`mega-venusaur-ex-sar-japanese-mega-brave-87` · checked 2026-12-12 · https://alt.xyz/itm/b67ec8b7-badc-4039-9877-955eaff88d07/sold
 
-- **CGC 10**: 1 sale, newest 2026-12-06 at $75
+- **PSA 10**: 13 sales, newest 2026-12-10 at $65
+- **PSA 9**: 15 sales, newest 2026-12-08 at $41
+- **PSA 8**: 8 sales, newest 2026-11-16 at $80
+- **PSA 7**: 2 sales, newest 2026-11-14 at $14
+- **PSA 6**: 3 sales, newest 2026-10-05 at $40
+- **PSA 1**: 1 sale, newest 2026-05-18 at $100
+- **CGC 10**: 15 sales, newest 2026-12-06 at $32
+- **CGC 9.5**: 9 sales, newest 2026-06-19 at $65
+- **CGC 9**: 16 sales, newest 2026-12-06 at $20
+- **CGC 8.5**: 5 sales, newest 2026-11-17 at $32
+- **BGS 10**: 2 sales, newest 2026-06-22 at $199
+- **BGS 9.5**: 12 sales, newest 2026-10-18 at $25
+- **CGC Authentic**: 3 sales, newest 2025-12-14 at $31
+- **CGC Pristine 10**: 16 sales, newest 2026-12-08 at $89
 
 ## 2025 Pokémon Japanese Mega Symphonia Acerola's Mischief #090 SAR
 `acerolas-mischief-sar-japanese-mega-symphonia-90` · checked 2026-12-11 · https://alt.xyz/itm/55d9ccfd-5324-48bf-a696-a7f09885cb1e/sold

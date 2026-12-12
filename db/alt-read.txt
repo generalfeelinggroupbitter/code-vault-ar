@@ -6523,3 +6523,5 @@ marnie-japanese-shiny-star-v-full-art-198 | ONEREAD-DONE | 2026-12-12 | replaced
 mega-gardevoir-ex-sar-japanese-mega-symphonia-87 | ONEREAD-DONE | 2026-12-12 | replaced 16 sales of the last 12 months with 111 from Alt; pop 31 grades
 mega-gardevoir-ex-ur-japanese-mega-symphonia-92 | ONEREAD-DONE | 2026-12-12 | replaced 2 sales of the last 12 months with 79 from Alt; pop 27 grades
 mega-latias-ex-sar-japanese-mega-symphonia-88 | ONEREAD-DONE | 2026-12-12 | replaced 3 sales of the last 12 months with 131 from Alt; pop 26 grades
+mega-venusaur-ex-sar-japanese-mega-brave-87 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 120 from Alt; pop 26 grades
+meganium-mysterious-treasures-holo-13 | ONEREAD-DONE | 2026-12-12 | replaced 66 sales of the last 12 months with 55 from Alt; pop 32 grades
