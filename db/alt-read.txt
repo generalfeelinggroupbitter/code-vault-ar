@@ -6728,3 +6728,5 @@ zapdos-g-platinum-arceus-12-holo | ONEREAD-DONE | 2026-12-13 | replaced 62 sales
 zekrom-chr-japanese-vmax-climax-195 | ONEREAD-DONE | 2026-12-13 | replaced 2 sales of the last 12 months with 101 from Alt; pop 30 grades
 zekrom-ex-sar-japanese-black-bolt-169 | ONEREAD-DONE | 2026-12-13 | replaced 2 sales of the last 12 months with 103 from Alt; pop 29 grades
 zeraora-ar-japanese-stellar-miracle-109 | ONEREAD-DONE | 2026-12-13 | replaced 1 sales of the last 12 months with 108 from Alt; pop 28 grades
+venusaur-pop-series-2-holo-6 | ONEREAD-DONE | 2026-12-13 | replaced 15 sales of the last 12 months with 136 from Alt; pop 36 grades
+walking-wake-ex-ur-japanese-wild-force-99 | ONEREAD-DONE | 2026-12-13 | replaced 1 sales of the last 12 months with 27 from Alt; pop 17 grades

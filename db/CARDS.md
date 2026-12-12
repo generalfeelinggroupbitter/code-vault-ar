@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 295682 verified sales. Updated 2026-12-13. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 295829 verified sales. Updated 2026-12-13. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -41359,13 +41359,31 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 6 sales, newest 2026-11-15 at $7
 
 ## 2005 Pokémon POP Series 2 Venusaur #6 Holo
-`venusaur-pop-series-2-holo-6` · checked 2026-12-05 · -
+`venusaur-pop-series-2-holo-6` · checked 2026-12-13 · https://alt.xyz/itm/79f6e662-9a6a-431a-91c0-8332df0de083/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-02 at $9,500
-- **PSA 9**: 7 sales, newest 2026-11-23 at $468
-- **PSA 8**: 6 sales, newest 2026-10-21 at $399
-- **PSA 7**: 1 sale, newest 2026-09-25 at $75
-- **PSA 1**: 2 sales, newest 2026-11-27 at $92
+- **PSA 10**: 16 sales, newest 2026-11-08 at $1,320
+- **PSA 9**: 19 sales, newest 2026-12-08 at $375
+- **PSA 8**: 15 sales, newest 2026-12-06 at $227
+- **PSA 7**: 15 sales, newest 2026-10-07 at $110
+- **PSA 6**: 10 sales, newest 2026-11-25 at $75
+- **PSA 5**: 11 sales, newest 2026-12-01 at $50
+- **PSA 4**: 2 sales, newest 2026-07-16 at $35
+- **PSA 3**: 2 sales, newest 2026-04-06 at $60
+- **PSA 2**: 1 sale, newest 2026-12-06 at $27
+- **PSA 1**: 12 sales, newest 2026-12-11 at $110
+- **CGC 10**: 5 sales, newest 2026-09-24 at $799
+- **CGC 9**: 11 sales, newest 2026-12-06 at $300
+- **CGC 8.5**: 8 sales, newest 2026-12-07 at $81
+- **CGC 8**: 2 sales, newest 2026-10-18 at $89
+- **CGC 7**: 2 sales, newest 2026-11-22 at $56
+- **BGS 9**: 1 sale, newest 2026-11-18 at $158
+- **CGC 5.5**: 4 sales, newest 2026-12-10 at $41
+- **CGC 6**: 2 sales, newest 2026-11-03 at $40
+- **CGC 6.5**: 1 sale, newest 2026-11-22 at $25
+- **CGC 7.5**: 3 sales, newest 2026-09-12 at $50
+- **CGC Authentic**: 1 sale, newest 2026-07-26 at $43
+- **SGC 6**: 1 sale, newest 2026-06-18 at $15
+- **SGC 9.5**: 1 sale, newest 2026-09-23 at $126
 
 ## 2006 Pokémon Diamond & Pearl Japanese Promo Official Visual Book Lucario Lv.X #004DPP Holo
 `lucario-lv-x-japanese-diamond-pearl-promo-official-visual-book-004dpp-holo` · checked 2026-12-11 · https://alt.xyz/itm/92477165-b0ef-445f-9944-07dc1ca6a055/sold
@@ -58602,9 +58620,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 12 sales, newest 2026-12-05 at $78
 
 ## 2024 Pokémon Japanese Wild Force Walking Wake ex #99 UR
-`walking-wake-ex-ur-japanese-wild-force-99` · checked 2026-12-07 · -
+`walking-wake-ex-ur-japanese-wild-force-99` · checked 2026-12-13 · https://alt.xyz/itm/d6e0393b-db07-4c4c-ae76-532c311377a2/sold
 
-- **CGC Pristine 10**: 1 sale, newest 2026-07-06 at $53
+- **PSA 10**: 6 sales, newest 2026-10-14 at $26
+- **PSA 8**: 1 sale, newest 2026-03-05 at $13
+- **PSA 7**: 1 sale, newest 2026-01-01 at $11
+- **CGC 10**: 11 sales, newest 2026-11-30 at $12
+- **CGC 8**: 1 sale, newest 2026-04-21 at $13
+- **CGC Pristine 10**: 7 sales, newest 2026-11-15 at $24
 
 ## 2024 Pokémon Paldean Fates Charizard ex #234 Special Illustration Rare
 `charizard-ex-paldean-fates-special-illustration-rare-234` · checked 2026-12-11 · eBay (3-year), https://alt.xyz/itm/331eda2d-727d-43b0-9956-16020b8c6dab/sold
