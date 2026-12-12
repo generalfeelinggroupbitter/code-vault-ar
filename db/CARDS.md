@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 296615 verified sales. Updated 2026-12-13. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 296712 verified sales. Updated 2026-12-13. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -7694,12 +7694,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-11-22 at $17
 
 ## 1998 Pokémon Japanese Vending Series 2 (Red) Magneton #82
-`magneton-japanese-vending-series-2-82` · checked 2026-12-04 · Fanatics Collect, eBay, eBay (3-year)
+`magneton-japanese-vending-series-2-82` · checked 2026-12-13 · Fanatics Collect, eBay, eBay (3-year), https://alt.xyz/itm/1821788e-3d03-49f6-befd-a7cc18fa412a/sold
 
-- **PSA 10**: 5 sales, newest 2026-08-18 at $1,000
-- **PSA 9**: 3 sales, newest 2026-11-10 at $230
-- **PSA 8**: 1 sale, newest 2026-11-26 at $75
-- **CGC 8.5**: 2 sales, newest 2026-11-24 at $33
+- **PSA 10**: 8 sales, newest 2026-10-03 at $1,886
+- **PSA 9**: 15 sales, newest 2026-11-10 at $230
+- **PSA 8**: 6 sales, newest 2026-11-26 at $75
+- **PSA 7**: 1 sale, newest 2026-05-01 at $17
+- **PSA 5**: 1 sale, newest 2026-08-03 at $18
+- **CGC 10**: 2 sales, newest 2026-06-28 at $120
+- **CGC 9.5**: 3 sales, newest 2026-09-27 at $36
+- **CGC 9**: 4 sales, newest 2026-10-21 at $100
+- **CGC 8.5**: 3 sales, newest 2026-11-24 at $33
+- **CGC 4.5**: 1 sale, newest 2026-08-02 at $8
+- **CGC 5**: 4 sales, newest 2026-12-07 at $13
+- **CGC Authentic**: 2 sales, newest 2026-08-02 at $19
 
 ## 1998 Pokémon Japanese Vending Series 2 (Red) Raichu #26
 `raichu-japanese-vending-series-2-26` · checked 2026-12-11 · Fanatics Collect, eBay, eBay (3-year), https://alt.xyz/itm/3ff1a03d-8721-4c00-8251-07dd5b871bce/sold
@@ -42409,11 +42417,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-01-09 at $400
 
 ## 2006 Pokémon EX Crystal Guardians Marshtomp #24 Reverse Holo
-`marshtomp-ex-crystal-guardians-reverse-holo-24` · checked 2026-12-08 · eBay
+`marshtomp-ex-crystal-guardians-reverse-holo-24` · checked 2026-12-13 · eBay, https://alt.xyz/itm/4db724e9-37f8-456f-9e1f-1dc792efda06/sold
 
-- **PSA 9**: 1 sale, newest 2025-12-24 at $200
-- **PSA 8**: 1 sale, newest 2026-03-15 at $115
-- **PSA 5**: 1 sale, newest 2026-09-25 at $74
+- **PSA 10**: 5 sales, newest 2026-10-25 at $9,000
+- **PSA 9**: 14 sales, newest 2026-11-20 at $555
+- **PSA 8**: 11 sales, newest 2026-11-01 at $301
+- **PSA 7**: 2 sales, newest 2026-10-16 at $150
+- **PSA 6**: 3 sales, newest 2026-09-28 at $167
+- **PSA 5**: 3 sales, newest 2026-10-19 at $99
+- **PSA 3**: 1 sale, newest 2026-04-06 at $17
+- **PSA 1**: 3 sales, newest 2026-08-07 at $120
+- **CGC 10**: 4 sales, newest 2026-03-29 at $375
+- **CGC 9.5**: 3 sales, newest 2026-10-23 at $300
+- **CGC 9**: 6 sales, newest 2026-11-16 at $111
+- **CGC 8**: 2 sales, newest 2026-12-06 at $60
+- **CGC 7**: 2 sales, newest 2026-10-07 at $65
+- **BGS 8.5**: 1 sale, newest 2026-11-04 at $193
+- **PSA 8.5**: 1 sale, newest 2026-03-19 at $90
 
 ## 2006 Pokémon EX Crystal Guardians Marshtomp #38 Reverse Holo
 `marshtomp-ex-crystal-guardians-reverse-holo-38` · checked 2026-12-10 · Fanatics, https://alt.xyz/itm/38e2aea8-ecb7-436c-aa45-0f4d40fdc472/sold
