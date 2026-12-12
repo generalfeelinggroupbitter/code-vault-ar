@@ -17,15 +17,23 @@
   {
    "d": "2026-10-31",
    "g": "PSA 10",
-   "usd": 315.0,
-   "v": "eBay"
+   "usd": 315,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-06-30",
+   "g": "PSA 10",
+   "usd": 141,
+   "v": "Alt-reported eBay (auction)"
   }
  ],
  "searched": [
   "eBay"
  ],
- "sources": [],
- "asOf": "2026-12-07",
+ "sources": [
+  "https://alt.xyz/itm/d1b2e078-f553-4b29-a6b7-046cf74c9fbf/sold"
+ ],
+ "asOf": "2026-12-12",
  "story": [
   [
    "Artist",
@@ -38,6 +46,16 @@
   [
    "Version",
    "As a 1st Edition copy it carries Japan's 'Edition 1' symbol."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   2
+  ],
+  [
+   "PSA 9",
+   2
   ]
  ]
 }

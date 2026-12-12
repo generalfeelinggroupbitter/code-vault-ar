@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 283707 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 283844 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -45482,9 +45482,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-09-20 at $66
 
 ## 2006 Pokémon Japanese Diamond & Pearl Space-Time Creation Machamp #074 1st Edition Holo
-`machamp-japanese-diamond-pearl-space-time-creation-1st-edition-holo-74` · checked 2026-12-07 · -
+`machamp-japanese-diamond-pearl-space-time-creation-1st-edition-holo-74` · checked 2026-12-12 · https://alt.xyz/itm/d1b2e078-f553-4b29-a6b7-046cf74c9fbf/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-31 at $315
+- **PSA 10**: 2 sales, newest 2026-10-31 at $315
 
 ## 2006 Pokémon Japanese Diamond & Pearl Space-Time Creation Manaphy Holo
 `manaphy-japanese-diamond-pearl-space-time-creation-holo` · checked 2026-12-08 · -
@@ -53571,11 +53571,31 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 10**: 2 sales, newest 2026-05-23 at $71
 
 ## 2022 Pokémon Astral Radiance Machamp V #172/189 Alternate Art
-`machamp-v-astral-radiance-alt-art-172` · checked 2026-12-06 · eBay (3-year), Alt (90 days, set search), Fanatics Collect (set search), Heritage archive (set search), Goldin (set search, no results)
+`machamp-v-astral-radiance-alt-art-172` · checked 2026-12-12 · eBay (3-year), Alt (90 days, set search), Fanatics Collect (set search), Heritage archive (set search), Goldin (set search, no results), https://alt.xyz/itm/2730b21a-4930-4110-9ae2-0d87d590780a/sold
 
-- **PSA 10**: 23 sales, newest 2026-10-20 at $430
-- **PSA 9**: 15 sales, newest 2026-02-06 at $160
-- **PSA 8**: 7 sales, newest 2026-01-01 at $115
+- **PSA 10**: 33 sales, newest 2026-12-11 at $320
+- **PSA 9**: 27 sales, newest 2026-12-11 at $145
+- **PSA 8**: 21 sales, newest 2026-10-05 at $165
+- **PSA 7**: 6 sales, newest 2026-07-16 at $161
+- **PSA 6**: 2 sales, newest 2026-05-02 at $120
+- **PSA 5**: 2 sales, newest 2026-12-11 at $109
+- **PSA 1**: 1 sale, newest 2026-07-12 at $175
+- **CGC 10**: 16 sales, newest 2026-12-09 at $185
+- **CGC 9.5**: 9 sales, newest 2026-11-29 at $110
+- **CGC 9**: 15 sales, newest 2026-11-17 at $149
+- **CGC 8.5**: 4 sales, newest 2026-10-16 at $111
+- **CGC 8**: 4 sales, newest 2026-09-20 at $180
+- **CGC 7**: 1 sale, newest 2026-03-05 at $128
+- **BGS 10**: 2 sales, newest 2026-07-31 at $720
+- **BGS 9.5**: 10 sales, newest 2026-11-08 at $209
+- **BGS 9**: 1 sale, newest 2025-12-16 at $114
+- **CGC 3.5**: 2 sales, newest 2026-11-06 at $75
+- **CGC 6.5**: 1 sale, newest 2026-03-22 at $91
+- **CGC Authentic**: 2 sales, newest 2026-11-15 at $156
+- **CGC Pristine 10**: 16 sales, newest 2026-11-23 at $255
+- **SGC 10**: 3 sales, newest 2026-09-25 at $150
+- **SGC 9**: 2 sales, newest 2026-10-31 at $138
+- **SGC 9.5**: 1 sale, newest 2026-04-05 at $113
 
 ## 2022 Pokémon Astral Radiance Origin Forme Dialga V #177/189 Alternate Art
 `origin-forme-dialga-v-astral-radiance-alt-art-177` · checked 2026-12-06 · eBay (3-year), Alt (90 days, set search), Fanatics Collect (set search), Heritage archive (set search), Goldin (set search, no results)

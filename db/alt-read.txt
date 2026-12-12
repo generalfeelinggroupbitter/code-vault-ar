@@ -6511,3 +6511,5 @@ luxray-gl-lv-x-japanese-bonds-end-of-time-holo-30 | ONEREAD-DONE | 2026-12-12 | 
 lycanroc-v-japanese-skyscraping-perfection-full-art-071 | ONEREAD-DONE | 2026-12-12 | replaced 0 sales of the last 12 months with 6 from Alt; pop 12 grades
 m-gengar-ex-xy-promo-center-79 | ONEREAD-DONE | 2026-12-12 | replaced 2 sales of the last 12 months with 69 from Alt; pop 29 grades
 machamp-heartgold-soulsilver-triumphant-95-holo | ONEREAD-DONE | 2026-12-12 | replaced 21 sales of the last 12 months with 119 from Alt; pop 30 grades
+machamp-japanese-diamond-pearl-space-time-creation-1st-edition-holo-74 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 2 from Alt; pop 2 grades
+machamp-v-astral-radiance-alt-art-172 | ONEREAD-DONE | 2026-12-12 | replaced 8 sales of the last 12 months with 144 from Alt; pop 35 grades
