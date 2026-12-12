@@ -6499,3 +6499,5 @@ lickitung-temporal-forces-illustration-rare-180 | ONEREAD-DONE | 2026-12-12 | re
 lillies-clefairy-ex-journey-together-special-illustration-rare-184 | ONEREAD-DONE | 2026-12-12 | replaced 18 sales of the last 12 months with 203 from Alt; pop 35 grades
 lisia-s-appeal-surging-sparks-special-illustration-rare-246 | ONEREAD-DONE | 2026-12-12 | replaced 0 sales of the last 12 months with 88 from Alt; pop 26 grades
 lisias-appeal-sar-japanese-paradise-dragona-91 | ONEREAD-DONE | 2026-12-12 | replaced 0 sales of the last 12 months with 59 from Alt; pop 23 grades
+lucario-japanese-diamond-pearl-space-time-creation-1st-edition-holo-506 | ONEREAD-DONE | 2026-12-12 | replaced 17 sales of the last 12 months with 7 from Alt; pop 10 grades
+lucario-japanese-diamond-pearl-space-time-creation-holo | ONEREAD-DONE | 2026-12-12 | replaced 27 sales of the last 12 months with 30 from Alt; pop 9 grades

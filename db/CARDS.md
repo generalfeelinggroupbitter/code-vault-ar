@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 282952 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 282945 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -45431,11 +45431,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 4 sales, newest 2026-09-25 at $90
 
 ## 2006 Pokémon Japanese Diamond & Pearl Space-Time Creation 1st Edition Lucario #506 Holo
-`lucario-japanese-diamond-pearl-space-time-creation-1st-edition-holo-506` · checked 2026-12-08 · -
+`lucario-japanese-diamond-pearl-space-time-creation-1st-edition-holo-506` · checked 2026-12-12 · https://alt.xyz/itm/5a5172d5-3c4d-4ce8-ac23-88ab7ce8763e/sold
 
-- **PSA 10**: 4 sales, newest 2026-05-06 at $740
-- **PSA 9**: 8 sales, newest 2026-10-12 at $250
-- **PSA 8**: 5 sales, newest 2026-11-04 at $185
+- **CGC 10**: 2 sales, newest 2026-10-18 at $210
+- **CGC 9**: 1 sale, newest 2026-04-08 at $75
+- **CGC 8.5**: 2 sales, newest 2026-05-27 at $60
+- **CGC 6**: 2 sales, newest 2026-11-13 at $21
 
 ## 2006 Pokémon Japanese Diamond & Pearl Space-Time Creation Electivire Holo
 `electivire-japanese-diamond-pearl-space-time-creation-holo` · checked 2026-12-12 · https://alt.xyz/itm/30e5a91c-22ad-4caf-9a47-a2e2c1d6ed2f/sold
@@ -45466,11 +45467,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 5**: 1 sale, newest 2026-12-04 at $40
 
 ## 2006 Pokémon Japanese Diamond & Pearl Space-Time Creation Lucario Holo
-`lucario-japanese-diamond-pearl-space-time-creation-holo` · checked 2026-12-08 · -
+`lucario-japanese-diamond-pearl-space-time-creation-holo` · checked 2026-12-12 · https://alt.xyz/itm/0144304d-9288-480b-b118-6f71431f5b5a/sold
 
 - **PSA 10**: 14 sales, newest 2026-11-29 at $1,126
 - **PSA 9**: 12 sales, newest 2026-10-17 at $295
 - **PSA 8**: 1 sale, newest 2026-11-21 at $101
+- **PSA 7**: 2 sales, newest 2026-09-13 at $51
+- **PSA 6**: 1 sale, newest 2026-10-08 at $60
 
 ## 2006 Pokémon Japanese Diamond & Pearl Space-Time Creation Luxray Holo
 `luxray-japanese-diamond-pearl-space-time-creation-holo` · checked 2026-12-08 · -
