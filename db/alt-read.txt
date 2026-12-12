@@ -6532,3 +6532,4 @@ metagross-japanese-holon-research-tower-gold-star-075 | ONEREAD-DONE | 2026-12-1
 metagross-japanese-holon-research-tower-gold-star-1st-edition-075 | ONEREAD-DONE | 2026-12-12 | replaced 4 sales of the last 12 months with 37 from Alt; pop 33 grades
 mew-bandai-carddass-vending-1996-red-prism-151 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 35 from Alt; pop 23 grades
 mew-ex-japanese-shiny-treasure-327 | ONEREAD-DONE | 2026-12-12 | replaced 1 sales of the last 12 months with 146 from Alt; pop 24 grades
+mew-ex-paldean-fates-special-illustration-rare-232 | ONEREAD-DONE | 2026-12-12 | replaced 120 sales of the last 12 months with 228 from Alt; pop 39 grades

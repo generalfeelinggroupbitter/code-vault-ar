@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 285129 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 285237 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -57343,13 +57343,37 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG**: 1 sale, newest 2026-04-09 at $252
 
 ## 2024 Pokémon Paldean Fates Mew ex #232 Special Illustration Rare
-`mew-ex-paldean-fates-special-illustration-rare-232` · checked 2026-12-06 · eBay (3-year)
+`mew-ex-paldean-fates-special-illustration-rare-232` · checked 2026-12-12 · eBay (3-year), https://alt.xyz/itm/6bb5082d-2453-4bf4-b504-083e8de6b4ff/sold
 
-- **PSA 10**: 62 sales, newest 2026-12-06 at $1,950
-- **PSA 9**: 51 sales, newest 2026-11-28 at $650
-- **CGC 10**: 5 sales, newest 2026-11-30 at $870
-- **BGS 9.5**: 1 sale, newest 2026-07-10 at $1,406
-- **CGC 10 Pristine**: 1 sale, newest 2026-11-16 at $1,800
+- **PSA 10**: 12 sales, newest 2026-12-11 at $2,200
+- **PSA 9**: 14 sales, newest 2026-12-11 at $749
+- **PSA 8**: 16 sales, newest 2026-12-07 at $515
+- **PSA 7**: 15 sales, newest 2026-12-07 at $543
+- **PSA 6**: 4 sales, newest 2026-06-30 at $600
+- **PSA 5**: 1 sale, newest 2026-06-09 at $480
+- **PSA 4**: 7 sales, newest 2026-11-19 at $450
+- **PSA 2**: 4 sales, newest 2026-12-04 at $555
+- **PSA 1**: 8 sales, newest 2026-12-06 at $775
+- **CGC 10**: 14 sales, newest 2026-12-10 at $870
+- **CGC 9.5**: 15 sales, newest 2026-11-29 at $490
+- **CGC 9**: 16 sales, newest 2026-11-18 at $400
+- **CGC 8.5**: 11 sales, newest 2026-11-08 at $627
+- **CGC 8**: 4 sales, newest 2026-12-11 at $550
+- **BGS 10**: 5 sales, newest 2026-10-28 at $5,100
+- **BGS 9.5**: 14 sales, newest 2026-12-06 at $1,305
+- **BGS 9**: 15 sales, newest 2026-12-06 at $758
+- **BGS 8.5**: 3 sales, newest 2026-10-12 at $862
+- **BGS 8**: 1 sale, newest 2026-11-18 at $700
+- **BGS Black Label 10**: 1 sale, newest 2026-05-17 at $236,543
+- **CGC 3.5**: 1 sale, newest 2026-07-12 at $395
+- **CGC 7.5**: 1 sale, newest 2026-05-17 at $780
+- **CGC Authentic**: 5 sales, newest 2026-08-09 at $840
+- **CGC Pristine 10**: 16 sales, newest 2026-12-09 at $2,125
+- **PSA 8.5**: 14 sales, newest 2026-10-18 at $703
+- **SGC 10**: 4 sales, newest 2026-05-29 at $1,400
+- **SGC 8**: 1 sale, newest 2026-04-15 at $620
+- **SGC 9.5**: 5 sales, newest 2026-10-04 at $19
+- **TAG 10**: 1 sale, newest 2026-11-12 at $1,697
 
 ## 2024 Pokémon Shrouded Fable Cassiopeia #94 Special Illustration Rare
 `cassiopeia-shrouded-fable-special-illustration-rare-094` · checked 2026-12-12 · https://alt.xyz/itm/499e4aee-5c77-4088-91dc-c8ab9679ddd7/sold
