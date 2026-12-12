@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 270488 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 270624 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -33467,16 +33467,37 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 7**: 1 sale, newest 2026-08-22 at $62
 
 ## 2004 Pokémon EX FireRed & LeafGreen Nidoking #8 Holo
-`nidoking-ex-firered-leafgreen-holo-8` · checked 2026-12-08 · eBay, Heritage, Alt, Goldin, Fanatics
+`nidoking-ex-firered-leafgreen-holo-8` · checked 2026-12-12 · eBay, Heritage, Alt, Goldin, Fanatics, https://alt.xyz/itm/e0c980fb-8775-4f9a-ad0b-5840885b67aa/sold
 
-- **PSA 10**: 1 sale, newest 2024-01-23 at $172
-- **PSA 8**: 1 sale, newest 2026-01-26 at $76
-- **CGC 9**: 1 sale, newest 2023-02-01 at $61
+- **PSA 10**: 10 sales, newest 2026-11-08 at $2,100
+- **PSA 9**: 14 sales, newest 2026-11-26 at $284
+- **PSA 8**: 16 sales, newest 2026-12-06 at $185
+- **PSA 7**: 6 sales, newest 2026-11-15 at $190
+- **PSA 6**: 2 sales, newest 2026-11-08 at $40
+- **PSA 5**: 1 sale, newest 2026-07-10 at $32
+- **PSA 4**: 1 sale, newest 2026-09-06 at $26
+- **PSA 3**: 1 sale, newest 2026-05-27 at $20
+- **CGC 10**: 9 sales, newest 2026-12-06 at $431
+- **CGC 9.5**: 7 sales, newest 2026-12-02 at $119
+- **CGC 9**: 9 sales, newest 2026-12-03 at $150
+- **CGC 8.5**: 3 sales, newest 2026-10-25 at $150
+- **CGC 7**: 1 sale, newest 2026-11-05 at $48
+- **BGS 9**: 2 sales, newest 2026-07-20 at $220
+- **CGC 5**: 1 sale, newest 2026-08-31 at $43
+- **CGC 6.5**: 2 sales, newest 2026-11-30 at $25
+- **CGC Pristine 10**: 4 sales, newest 2026-11-19 at $1,225
 
 ## 2004 Pokémon EX FireRed & LeafGreen Nidoking #8 Reverse Holo
-`nidoking-ex-firered-leafgreen-reverse-holo-8` · checked 2026-12-08 · eBay, Alt, Goldin, Heritage, Fanatics
+`nidoking-ex-firered-leafgreen-reverse-holo-8` · checked 2026-12-12 · eBay, Alt, Goldin, Heritage, Fanatics, https://alt.xyz/itm/f69f8fc1-dbb5-432f-8d18-905d2579cec4/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-25 at $4,000
+- **PSA 10**: 16 sales, newest 2026-10-30 at $4,400
+- **PSA 9**: 13 sales, newest 2026-11-15 at $457
+- **PSA 8**: 15 sales, newest 2026-11-29 at $223
+- **PSA 7**: 1 sale, newest 2026-01-31 at $47
+- **PSA 6**: 3 sales, newest 2026-05-03 at $42
+- **PSA 4**: 1 sale, newest 2026-10-13 at $60
+- **PSA 2**: 2 sales, newest 2026-09-15 at $50
+- **PSA 8.5**: 1 sale, newest 2026-09-24 at $254
 
 ## 2004 Pokémon EX FireRed & LeafGreen Nidoran #70 Reverse Holo
 `nidoran-ex-firered-leafgreen-reverse-holo-70` · checked 2026-12-10 · eBay, Alt, Goldin, Heritage, Fanatics, https://alt.xyz/itm/d044f7df-9cfa-4fe3-8303-116038d71db5/sold
