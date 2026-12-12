@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 280847 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 281020 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -55599,10 +55599,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 16 sales, newest 2026-12-10 at $200
 
 ## 2023 Pokémon Japanese Shiny Treasure ex Iono #350/190 SAR
-`iono-sar-japanese-shiny-treasure-350` · checked 2026-12-07 · -
+`iono-sar-japanese-shiny-treasure-350` · checked 2026-12-12 · https://alt.xyz/itm/2a07d84a-f72e-4bee-9d9f-44710220a3bc/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-04 at $87
-- **PSA 9**: 1 sale, newest 2026-12-05 at $59
+- **PSA 10**: 17 sales, newest 2026-12-09 at $95
+- **PSA 9**: 13 sales, newest 2026-12-05 at $59
+- **PSA 8**: 1 sale, newest 2026-04-10 at $39
+- **CGC 10**: 6 sales, newest 2026-11-29 at $45
+- **CGC 9**: 6 sales, newest 2026-05-22 at $23
+- **BGS 9.5**: 3 sales, newest 2026-04-05 at $110
+- **BGS Black Label 10**: 1 sale, newest 2026-08-24 at $4,600
+- **CGC Pristine 10**: 11 sales, newest 2026-11-05 at $130
 
 ## 2023 Pokémon Japanese Shiny Treasure ex Mankey #276 Shiny Rare
 `mankey-shiny-japanese-shiny-treasure-276` · checked 2026-12-07 · -
@@ -58135,11 +58141,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG 10**: 1 sale, newest 2026-07-23 at $116
 
 ## 2025 Pokémon Journey Together Iono's Bellibolt ex #183 Special Illustration Rare
-`ionos-bellibolt-ex-journey-together-special-illustration-rare-183` · checked 2026-12-07 · -
+`ionos-bellibolt-ex-journey-together-special-illustration-rare-183` · checked 2026-12-12 · https://alt.xyz/itm/ec7495df-0d84-4613-b699-08f2bf532456/sold
 
-- **PSA 10**: 16 sales, newest 2026-01-05 at $160
-- **PSA 9**: 11 sales, newest 2025-08-23 at $50
-- **CGC 10**: 3 sales, newest 2026-02-24 at $60
+- **PSA 10**: 31 sales, newest 2026-12-11 at $84
+- **PSA 9**: 26 sales, newest 2026-12-11 at $25
+- **PSA 8**: 16 sales, newest 2026-12-05 at $26
+- **PSA 7**: 2 sales, newest 2026-10-25 at $100
+- **PSA 6**: 2 sales, newest 2026-09-15 at $17
+- **CGC 10**: 17 sales, newest 2026-11-08 at $30
+- **CGC 9.5**: 8 sales, newest 2026-08-16 at $29
+- **CGC 9**: 16 sales, newest 2026-11-15 at $24
+- **CGC 8.5**: 4 sales, newest 2026-10-01 at $30
+- **CGC 8**: 2 sales, newest 2026-11-16 at $17
+- **BGS 9.5**: 1 sale, newest 2026-11-21 at $36
+- **BGS 9**: 7 sales, newest 2026-09-26 at $26
+- **BGS 8**: 1 sale, newest 2026-11-23 at $16
+- **CGC 5.5**: 1 sale, newest 2026-04-12 at $25
+- **CGC 6.5**: 1 sale, newest 2026-08-07 at $30
+- **CGC 7.5**: 1 sale, newest 2026-10-04 at $29
+- **CGC Authentic**: 1 sale, newest 2026-01-18 at $37
+- **CGC Pristine 10**: 11 sales, newest 2026-11-06 at $141
 
 ## 2025 Pokémon Journey Together Lillie's Clefairy ex #184 Special Illustration Rare
 `lillies-clefairy-ex-journey-together-special-illustration-rare-184` · checked 2026-12-07 · -
