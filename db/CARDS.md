@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 289381 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 289472 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -50715,9 +50715,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 6 sales, newest 2026-10-22 at $540
 
 ## 2009 Pokémon Japanese SoulSilver Collection 1st Edition Raichu #33 Holo
-`raichu-japanese-soulsilver-collection-1st-edition-holo-33` · checked 2026-12-05 · -
+`raichu-japanese-soulsilver-collection-1st-edition-holo-33` · checked 2026-12-12 · https://alt.xyz/itm/e423bc48-1f31-4a55-af52-c0ac76de3e26/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-04 at $303
+- **PSA 10**: 15 sales, newest 2026-12-04 at $303
+- **PSA 9**: 14 sales, newest 2026-11-14 at $140
+- **PSA 8**: 7 sales, newest 2026-11-06 at $129
+- **PSA 7**: 3 sales, newest 2026-09-03 at $100
+- **PSA 6**: 1 sale, newest 2026-10-12 at $45
+- **PSA 5**: 2 sales, newest 2026-08-30 at $31
+- **PSA 1**: 1 sale, newest 2026-03-28 at $100
+- **CGC 10**: 1 sale, newest 2026-11-15 at $84
+- **CGC 9.5**: 1 sale, newest 2026-11-11 at $119
+- **CGC 9**: 1 sale, newest 2026-12-06 at $38
+- **CGC 8.5**: 2 sales, newest 2026-10-15 at $40
+- **CGC 8**: 2 sales, newest 2026-06-06 at $29
+- **BGS 9.5**: 1 sale, newest 2026-05-01 at $58
+- **CGC 5**: 1 sale, newest 2026-08-02 at $12
+- **CGC 6.5**: 1 sale, newest 2026-10-05 at $33
+- **CGC Pristine 10**: 1 sale, newest 2026-08-29 at $355
 
 ## 2009 Pokémon Platinum Arceus #1 Charizard Cracked Ice Holo
 `charizard-platinum-arceus-cracked-ice-holo-1` · checked 2026-12-11 · https://alt.xyz/itm/b5ac9ec5-f754-4248-a3d0-a1e8b4026a31/sold
@@ -51028,10 +51043,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-01-16 at $50
 
 ## 2009 Pokémon POP Series 9 Raichu #3 Cracked Ice Reverse Holo
-`raichu-pop-series-9-cracked-ice-reverse-holo-3` · checked 2026-12-05 · -
+`raichu-pop-series-9-cracked-ice-reverse-holo-3` · checked 2026-12-12 · https://alt.xyz/itm/857b3b88-e9a2-47ed-9926-ba66ec340249/sold
 
-- **PSA 8**: 1 sale, newest 2026-08-27 at $63
-- **PSA 6**: 3 sales, newest 2026-11-02 at $65
+- **PSA 9**: 1 sale, newest 2026-04-04 at $368
+- **PSA 8**: 3 sales, newest 2026-08-27 at $63
+- **PSA 7**: 5 sales, newest 2026-09-13 at $76
+- **PSA 6**: 6 sales, newest 2026-11-02 at $65
+- **PSA 5**: 2 sales, newest 2026-10-21 at $104
+- **PSA 4**: 2 sales, newest 2026-10-27 at $103
+- **PSA 2**: 1 sale, newest 2026-05-15 at $24
+- **CGC 9**: 3 sales, newest 2026-10-03 at $250
+- **CGC 8**: 4 sales, newest 2026-04-13 at $38
+- **CGC 5**: 1 sale, newest 2026-05-17 at $14
+- **CGC 5.5**: 2 sales, newest 2026-09-22 at $24
+- **CGC 6**: 1 sale, newest 2026-11-04 at $40
+- **CGC Authentic**: 11 sales, newest 2026-11-29 at $25
 
 ## 2009 Pokémon POP Series 9 Rotom #5 Cracked Ice Reverse Holo
 `rotom-pop-series-9-cracked-ice-reverse-holo-5` · checked 2026-12-05 · -
