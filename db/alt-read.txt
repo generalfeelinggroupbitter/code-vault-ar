@@ -6381,3 +6381,5 @@ ethan-s-adventure-sar-japanese-heat-wave-arena-89 | ONEREAD-DONE | 2026-12-12 | 
 ethan-s-ho-oh-ex-sar-japanese-heat-wave-arena-86 | ONEREAD-DONE | 2026-12-12 | replaced 7 sales of the last 12 months with 81 from Alt; pop 25 grades
 ethan-s-typhlosion-ar-japanese-heat-wave-arena-70 | ONEREAD-DONE | 2026-12-12 | replaced 2 sales of the last 12 months with 132 from Alt; pop 27 grades
 ethans-adventure-destined-rivals-special-illustration-rare-236 | ONEREAD-DONE | 2026-12-12 | replaced 10 sales of the last 12 months with 130 from Alt; pop 26 grades
+fezandipiti-ex-shrouded-fable-special-illustration-rare-092 | ONEREAD-DONE | 2026-12-12 | replaced 0 sales of the last 12 months with 55 from Alt; pop 20 grades
+flareon-ex-prismatic-evolutions-special-illustration-rare-146 | ONEREAD-DONE | 2026-12-12 | replaced 41 sales of the last 12 months with 160 from Alt; pop 30 grades

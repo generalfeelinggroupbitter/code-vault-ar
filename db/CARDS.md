@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 277330 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 277504 verified sales. Updated 2026-12-12. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -56463,9 +56463,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-05-21 at $76
 
 ## 2024 Pokémon Shrouded Fable Fezandipiti ex #92 Special Illustration Rare
-`fezandipiti-ex-shrouded-fable-special-illustration-rare-092` · checked 2026-12-07 · -
+`fezandipiti-ex-shrouded-fable-special-illustration-rare-092` · checked 2026-12-12 · https://alt.xyz/itm/773504c8-dca9-42a8-93bc-6a0e93732bd6/sold
 
-- **PSA 10**: 3 sales, newest 2025-08-11 at $98
+- **PSA 10**: 18 sales, newest 2026-11-28 at $110
+- **PSA 9**: 16 sales, newest 2026-12-05 at $40
+- **PSA 8**: 1 sale, newest 2026-05-02 at $30
+- **CGC 10**: 10 sales, newest 2026-11-08 at $35
+- **CGC 9.5**: 3 sales, newest 2026-11-05 at $21
+- **CGC 9**: 2 sales, newest 2026-08-19 at $49
+- **BGS 9.5**: 2 sales, newest 2026-05-01 at $31
+- **BGS 9**: 2 sales, newest 2026-08-20 at $26
+- **CGC Authentic**: 2 sales, newest 2026-10-11 at $35
+- **CGC Pristine 10**: 2 sales, newest 2026-11-22 at $26
 
 ## 2024 Pokémon Shrouded Fable Munkidori ex #91 Special Illustration Rare
 `munkidori-ex-shrouded-fable-special-illustration-rare-091` · checked 2026-12-07 · -
@@ -57700,10 +57709,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 6 sales, newest 2026-09-18 at $280
 
 ## 2025 Pokémon Prismatic Evolutions Flareon ex #146 Special Illustration Rare
-`flareon-ex-prismatic-evolutions-special-illustration-rare-146` · checked 2026-12-07 · -
+`flareon-ex-prismatic-evolutions-special-illustration-rare-146` · checked 2026-12-12 · https://alt.xyz/itm/4d9f36bb-b936-4f14-ad11-b0ed2925be0f/sold
 
-- **PSA 10**: 14 sales, newest 2025-11-16 at $650
-- **PSA 9**: 67 sales, newest 2026-12-02 at $150
+- **PSA 10**: 27 sales, newest 2026-12-08 at $529
+- **PSA 9**: 41 sales, newest 2026-12-10 at $165
+- **PSA 8**: 16 sales, newest 2026-12-02 at $135
+- **PSA 7**: 5 sales, newest 2026-11-08 at $124
+- **CGC 10**: 15 sales, newest 2026-12-06 at $162
+- **CGC 9.5**: 15 sales, newest 2026-06-21 at $168
+- **CGC 9**: 16 sales, newest 2026-11-22 at $99
+- **CGC 8.5**: 12 sales, newest 2026-09-27 at $150
+- **CGC 8**: 2 sales, newest 2026-03-22 at $115
+- **CGC 7**: 1 sale, newest 2026-04-12 at $138
+- **BGS 10**: 4 sales, newest 2026-11-25 at $800
+- **BGS 9.5**: 8 sales, newest 2026-11-18 at $179
+- **BGS 9**: 10 sales, newest 2026-12-06 at $126
+- **BGS 8.5**: 1 sale, newest 2026-10-29 at $152
+- **BGS Black Label 10**: 1 sale, newest 2026-06-28 at $14,032
+- **CGC Authentic**: 6 sales, newest 2026-10-25 at $126
+- **CGC Pristine 10**: 16 sales, newest 2026-11-10 at $570
+- **PSA 8.5**: 4 sales, newest 2026-09-26 at $250
 
 ## 2025 Pokémon Prismatic Evolutions Glaceon ex #150 Special Illustration Rare
 `glaceon-ex-prismatic-evolutions-special-illustration-rare-150` · checked 2026-12-07 · -
