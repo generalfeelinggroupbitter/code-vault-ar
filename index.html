@@ -2130,7 +2130,7 @@ async function autoScan(now) {
   autoT = now; autoBusy = true;
   try {
     const b = videoBox(), lb = labelBox(b, video.videoWidth, video.videoHeight);
-    const sh = sharpness(video, lb.x, lb.y, lb.w, lb.h), dark = sharpness.mean < 70;
+    const sh = sharpness(video, lb.x, lb.y, lb.w, lb.h), dark = sharpness.mean < 55;
     if (dark && !torchOn) { if (await setTorch(true, true)) { setRealText("Too dark · light on", false); return; } }
     if (torchOn && torchAuto && sharpness.glare > 0.12) { await setTorch(false); setRealText("Glare from the light · light off, tilt the slab a little", false); return; }
     if (sh < 5) { setRealText(dark && !torchTrack() ? "Too dark to read · find more light" : "Hold your slab in the frame · label at the top", false); return; }
@@ -2154,7 +2154,8 @@ async function autoScan(now) {
       setRealText("Found · " + (known ? known.name : titleCase(L.name)) + " · checking…", true);
       await goMarket(known ? { name: known.name, grader: known.info.grader, grade: known.info.grade, cert: certOf(known) || L.cert, read: readOf(L) } : { name: titleCase(L.full || (L.name + (L.set && !L.name.includes(String(L.set).toUpperCase()) ? " " + L.set : ""))), grader: L.grader, grade: L.grade, cert: L.cert, year: L.year, num: L.num, read: readOf(L) }, { src: r.frame, box: r.box });
     } else {
-      if (++unread >= 2 && !torchOn && (await setTorch(true, true))) { unread = 0; setRealText("Couldn't read it · light on, trying again", false); return; }   // can't read the words: try with the light
+      // 13 Dec 2026 13:15 (owner: "can we on the flash only in dark conditions"): a label that won't read no longer switches the
+      // light on by itself; the light only comes on when it's actually dark (it made glare on slabs in a bright room).
       if (++autoTries % 3 === 0) setRealText("Bring the label closer, or tap ◯ to read it", false);
     }
   } catch (e) {} finally { autoBusy = false; }
@@ -2166,7 +2167,7 @@ async function snapLive() {
   const sv = $("snapV"); sv.hidden = false; $("snapRes").hidden = true; $("snapStat").hidden = false; $("snapStat").textContent = "Reading the label…";
   try {
     while (autoBusy) await new Promise((r) => setTimeout(r, 60));
-    if (!torchOn) { const b = videoBox(); sharpness(video, b.x, b.y, b.w, b.h * 0.3); if (sharpness.mean < 80 && (await setTorch(true, true))) await new Promise((r) => setTimeout(r, 450)); }   // dark: light on before the photo
+    if (!torchOn) { const b = videoBox(); sharpness(video, b.x, b.y, b.w, b.h * 0.3); if (sharpness.mean < 55 && (await setTorch(true, true))) await new Promise((r) => setTimeout(r, 450)); }   // dark: light on before the photo
     const r = await readFrameLabel(true, (i) => { $("snapStat").textContent = "Reading it on your phone… " + i + "/3"; });
     if (facing === "user") r.frame.classList.add("mirror"); sv.prepend(r.frame); snapShot = r.frame; snapBox = r.box;
     if (!snapping) return; lastRead = readOf(r.L); showReading(r.L, r.label);
