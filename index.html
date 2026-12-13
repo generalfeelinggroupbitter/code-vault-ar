@@ -2844,7 +2844,10 @@ $("go").addEventListener("click", async (ev) => {
     $("start").hidden = true; $("homeBtn").hidden = false; $("bottom").hidden = false; $("pill").hidden = false; $("camBtn").hidden = false; $("fitBtn").hidden = false; $("infoBtn").hidden = false; $("hint").hidden = false;
     setPill("Loading hand tracking…", false);
     requestAnimationFrame(loop); if (wantScan) setReal(true);
-    window.cvStartModel = () => { if (window.cvModelStarted) return; window.cvModelStarted = true; loadModel().then(() => setPill("Hold your hand up like you're holding a slab", false)).catch(() => setPill("Hand tracking couldn't load. Reload to try again.", false)); };
+    window.cvStartModel = () => { if (window.cvModelStarted) return; window.cvModelStarted = true;
+      // 16:03 (owner: stuck on "Loading hand tracking…" at a fair): after 30 s say why, and let a tap start the download again
+      setTimeout(() => { if (landmarker || realMode) return; setPill("Still downloading on a slow network · tap here to retry", false); $("pill").style.pointerEvents = "auto"; $("pill").onclick = () => { if (landmarker) return; $("pill").onclick = null; $("pill").style.pointerEvents = ""; window.cvModelStarted = false; setPill("Loading hand tracking…", false); cvStartModel(); }; }, 30000);
+      loadModel().then(() => setPill("Hold your hand up like you're holding a slab", false)).catch(() => setPill("Hand tracking couldn't load. Reload to try again.", false)); };
     if (!wantScan) cvStartModel();   // 15:43: in Scans the hand tracker waits until you switch to AR, so the camera opens faster
   } catch (e) {
     if (document.documentElement.classList.contains("direct")) {   // opened from a button in the app: go back there instead of showing the start page
