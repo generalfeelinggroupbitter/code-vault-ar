@@ -698,9 +698,7 @@
     }
    ],
    "liveAsOf": "2026-12-01T08:00:00Z"
-  },
-  "grail": true,
-  "test": true
+  }
  },
  {
   "id": "disco-charizard",
@@ -844,9 +842,7 @@
    ],
    "liveAsOf": "2026-12-01T08:00:00Z",
    "popAsOf": "2026-12-01"
-  },
-  "grail": true,
-  "test": true
+  }
  },
  {
   "id": "ecard-charizard",
@@ -1050,9 +1046,7 @@
     }
    ],
    "liveAsOf": "2026-12-01T08:00:00Z"
-  },
-  "grail": true,
-  "test": true
+  }
  },
  {
   "id": "typhlosion",
@@ -1209,9 +1203,7 @@
     }
    ],
    "liveAsOf": "2026-12-01T08:00:00Z"
-  },
-  "grail": true,
-  "test": true
+  }
  },
  {
   "id": "rayquaza-ex",
@@ -1419,9 +1411,7 @@
     }
    ],
    "liveAsOf": "2026-12-01T08:00:00Z"
-  },
-  "grail": true,
-  "test": true
+  }
  },
  {
   "id": "disco-blastoise",
@@ -1561,9 +1551,7 @@
    "source": "Heritage · Goldin · Fanatics · Alt · eBay",
    "asOf": "2026-12-01",
    "live": []
-  },
-  "grail": true,
-  "test": true
+  }
  },
  {
   "id": "venusaur-8bit",
@@ -1657,8 +1645,6 @@
    "source": "Heritage · Goldin · Alt · eBay",
    "asOf": "2026-12-01",
    "live": []
-  },
-  "grail": true,
-  "test": true
+  }
  }
 ]
