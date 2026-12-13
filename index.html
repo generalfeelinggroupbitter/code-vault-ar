@@ -2821,7 +2821,7 @@ async function loadModel() {
   const files = await FilesetResolver.forVisionTasks(MP + "/wasm");
   const opts = (delegate) => ({ baseOptions: { modelAssetPath: MODEL, delegate }, runningMode: "VIDEO", numHands: 1,
     minHandDetectionConfidence: 0.5, minHandPresenceConfidence: 0.5, minTrackingConfidence: 0.5 });
-  if (IOS) landmarker = await HandLandmarker.createFromOptions(files, opts("CPU"));   // steadier on iPhone Safari
+  if (IOS) { try { landmarker = await HandLandmarker.createFromOptions(files, opts("CPU")); } catch (e) { landmarker = await HandLandmarker.createFromOptions(files, opts("GPU")); } }   // CPU is steadier on iPhone; GPU if CPU fails (16:05)
   else { try { landmarker = await HandLandmarker.createFromOptions(files, opts("GPU")); } catch (e) { landmarker = await HandLandmarker.createFromOptions(files, opts("CPU")); } }
 }
 let wantScan = false;
@@ -2847,7 +2847,12 @@ $("go").addEventListener("click", async (ev) => {
     window.cvStartModel = () => { if (window.cvModelStarted) return; window.cvModelStarted = true;
       // 16:03 (owner: stuck on "Loading hand tracking…" at a fair): after 30 s say why, and let a tap start the download again
       setTimeout(() => { if (landmarker || realMode) return; setPill("Still downloading on a slow network · tap here to retry", false); $("pill").style.pointerEvents = "auto"; $("pill").onclick = () => { if (landmarker) return; $("pill").onclick = null; $("pill").style.pointerEvents = ""; window.cvModelStarted = false; setPill("Loading hand tracking…", false); cvStartModel(); }; }, 30000);
-      loadModel().then(() => setPill("Hold your hand up like you're holding a slab", false)).catch(() => setPill("Hand tracking couldn't load. Reload to try again.", false)); };
+      loadModel().then(() => setPill("Hold your hand up like you're holding a slab", false)).catch((e) => {   // 16:05 (owner: "Hand tracking couldn't load"): try again by itself twice, then a tap retries, and the reason is shown
+        window.cvModelTries = (window.cvModelTries || 0) + 1; window.cvModelStarted = false;
+        if (window.cvModelTries < 3) { setPill("Loading hand tracking… (try " + (window.cvModelTries + 1) + " of 3)", false); setTimeout(cvStartModel, 1500); return; }
+        window.cvModelTries = 0; setPill("Hand tracking couldn't load (" + String(e && e.message || e || "network").slice(0, 40) + ") · tap to retry", false);
+        $("pill").style.pointerEvents = "auto"; $("pill").onclick = () => { $("pill").onclick = null; $("pill").style.pointerEvents = ""; setPill("Loading hand tracking…", false); cvStartModel(); };
+      }); };
     if (!wantScan) cvStartModel();   // 15:43: in Scans the hand tracker waits until you switch to AR, so the camera opens faster
   } catch (e) {
     if (document.documentElement.classList.contains("direct")) {   // opened from a button in the app: go back there instead of showing the start page
