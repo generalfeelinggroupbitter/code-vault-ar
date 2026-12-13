@@ -1125,7 +1125,7 @@ document.addEventListener("error", (e) => {
 function applyFoil(mat, f, key) {
   const u = mat.uniforms;
   if (!f) { u.holo.value = 0; u.useMask.value = 0; u.mask.value = whiteTex; u.hmode.value = 1; return; }
-  u.holo.value = (f.strength != null ? f.strength : 1) * 0.5;   // 13 Dec 16:24 (owner: "the whole thing is just rainbow, it should be slight rainbowing"): half as strong u.pattern.value = f.patternIndex != null ? f.patternIndex : PAT[f.pattern] != null ? PAT[f.pattern] : 3;
+  u.holo.value = (f.strength != null ? f.strength : 1) * 0.5;   /* 13 Dec 16:24 (owner: the whole card was rainbow, should be a slight rainbow): half as strong */ u.pattern.value = f.patternIndex != null ? f.patternIndex : PAT[f.pattern] != null ? PAT[f.pattern] : 3;
   u.hmode.value = f.mode === 2 || f.mode === 3 ? f.mode : 1; const cr = f.card || [0, 0, 1, 1]; u.cardR.value.set(cr[0], cr[1], cr[2], cr[3]);
   const r = f.mask ? f.mask.rect : f.rect; u.art.value.set(r[0], r[1], r[2], r[3]);
   if (f.mask) { if (!masks.has(key)) masks.set(key, maskTexture(f.mask)); u.mask.value = masks.get(key); u.useMask.value = 1; }
