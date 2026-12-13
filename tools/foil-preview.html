@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>Foil preview</title>
+<style>body{margin:0;background:#222;color:#fff;font:14px system-ui}#g{display:flex;flex-wrap:wrap;gap:8px;padding:8px}figure{margin:0;text-align:center}canvas{width:240px;height:400px;display:block;border-radius:8px}</style></head>
+<body><div id="g"></div>
+<script type="module">
+// Before/after of the AR foil: the same shader as the app (read from index.html), old foil vs foil that follows the scan's real texture.
+const THREE = await import("https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js");
+const src = await (await fetch("next-index.html?t=" + Date.now())).text();
+const VERT = src.match(/const VERT = `([\s\S]*?)`;/)[1], FRAG = src.match(/const FRAG = `([\s\S]*?)`;/)[1];
+const PAT = { cosmos: 1, galaxy: 4, etched: 8, disco: 13, spectratech: 14, confetti: 15 };
+const slabs = await (await fetch("../slabs.json?t=" + Date.now())).json();
+const list = (Array.isArray(slabs) ? slabs : slabs.slabs).filter((s) => s.foil && s.foil.front);
+const pick = new URLSearchParams(location.search).get("ids");
+const show = pick ? list.filter((s) => pick.split(",").includes(s.id)) : list.slice(0, 4);
+const W = 480, H = 800, white = new THREE.DataTexture(new Uint8Array([255, 255, 255, 255]), 1, 1); white.needsUpdate = true;
+async function shot(s, realF, tilt) {
+  const r = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true }); r.setSize(W, H, false);
+  const sc = new THREE.Scene(), cam = new THREE.PerspectiveCamera(30, W / H, 0.1, 10); cam.position.z = 3.1;
+  const tex = await new THREE.TextureLoader().loadAsync("../" + s.front); tex.colorSpace = THREE.SRGBColorSpace;
+  const f = s.foil.front, rr = (f.mask && f.mask.rect) || f.rect || [0, 0, 1, 1];
+  const mat = new THREE.ShaderMaterial({ vertexShader: VERT, fragmentShader: FRAG, uniforms: { realF: { value: realF }, hmode: { value: f.mode === 2 || f.mode === 3 ? f.mode : 1 }, cardR: { value: new THREE.Vector4(0, 0, 1, 1) }, map: { value: tex }, mask: { value: white }, art: { value: new THREE.Vector4(rr[0], rr[1], rr[2], rr[3]) }, holo: { value: (f.strength != null ? f.strength : 1) * 0.5 }, useMask: { value: 0 }, time: { value: 1.3 }, pattern: { value: PAT[f.pattern] != null ? PAT[f.pattern] : 3 }, flipU: { value: 0 }, tiltOff: { value: new THREE.Vector2(tilt, -tilt * 0.6) } } });
+  const asp = tex.image.width / tex.image.height, m = new THREE.Mesh(new THREE.PlaneGeometry(1.6 * asp, 1.6), mat); m.rotation.y = tilt * 0.5; m.rotation.x = -tilt * 0.3; sc.add(m);
+  r.render(sc, cam); const c = r.domElement; return c;
+}
+for (const s of show) for (const [lab, rf] of [["before", 0], ["after", 1]]) {
+  const fig = document.createElement("figure"); fig.append(await shot(s, rf, 0.35)); const cap = document.createElement("figcaption"); cap.textContent = s.id + " · " + lab; fig.append(cap); document.getElementById("g").append(fig);
+}
+document.title = "done";
+</script></body></html>
