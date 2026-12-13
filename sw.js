@@ -1,11 +1,11 @@
 // Code Vault app: pages and data open at once from the phone's copy and refresh in the background; live data asked fresh comes from the network; slab photos are kept.
-const V = "cv-app-403", SHELL = ["./", "./index.html", "./case.html", "./hub.html", "./list.html", "./vlist.js", "./config.js", "./modfilter.js", "./sync.js", "./gallery.js", "./social.js", "./foil.js", "./market.js", "./plans.js", "./store.js", "./slabs.json", "./db/index.json", "./manifest.webmanifest", "./icons/code3-icon-192.png", "./icons/code3-apple-touch-icon.png"];
+const V = "cv-app-404", SHELL = ["./", "./index.html", "./case.html", "./hub.html", "./list.html", "./vlist.js", "./config.js", "./modfilter.js", "./sync.js", "./gallery.js", "./social.js", "./foil.js", "./market.js", "./plans.js", "./store.js", "./slabs.json", "./db/index.json", "./manifest.webmanifest", "./icons/code3-icon-192.png", "./icons/code3-apple-touch-icon.png"];
 self.addEventListener("install", (e) => { e.waitUntil(caches.open(V).then((c) => c.addAll(SHELL.map((u) => new Request(u, { cache: "reload" })))).then(() => self.skipWaiting())); });   // 9 Dec 21:26 (owner: "I want it immediate"): the new version stores fresh files, never the browser's 10-minute-old copies
 // 9 Dec 09:10 (owner: "laggy again"): a new version used to throw away the phone's whole copy (every slab photo and data file),
 // so each release made every page download again. Now the new version carries the old copies over (they still refresh in the background).
 async function carry() {
   const nc = await caches.open(V);
-  for (const k of await caches.keys()) { if (k === V) continue;
+  for (const k of await caches.keys()) { if (k === V || k === LIBS) continue;
     try { const oc = await caches.open(k); for (const req of await oc.keys()) { if (!(await nc.match(req))) { const r = await oc.match(req); if (r) await nc.put(req, r); } } } catch (e) {}
     await caches.delete(k); }
 }
@@ -16,8 +16,13 @@ async function trim(c) {   // keep the newest 160 files; older ones are dropped 
   try { const ks = await c.keys(); for (let i = 0; i < ks.length - 160; i++) { const p = new URL(ks[i].url).pathname; if (!/\/(index|case|hub)\.html$|\/$|slabs\.json$|manifest/.test(p)) await c.delete(ks[i]); } } catch (e) {}
   trimming = false;
 }
+// 13 Dec 2026 15:01 (owner: "the hand tracker doesn't load well"): the hand tracker (about 17 MB of fixed-version library and
+// model files) is kept on the phone after the first time, so AR opens without downloading it again. Its cache survives app updates.
+const LIBS = "cv-libs-1";
 self.addEventListener("fetch", (e) => {
-  const u = new URL(e.request.url); if (e.request.method !== "GET" || u.origin !== location.origin) return;   // the comps service and libraries go straight to the network
+  const u = new URL(e.request.url);
+  if (e.request.method === "GET" && (/^https:\/\/cdn\.jsdelivr\.net\/npm\/@mediapipe\/tasks-vision@\d/.test(u.href) || /^https:\/\/storage\.googleapis\.com\/mediapipe-models\//.test(u.href))) {
+    e.respondWith(caches.open(LIBS).then(async (c) => { const hit = await c.match(e.request.url); if (hit) return hit; const r = await fetch(e.request); if (r.ok) c.put(e.request.url, r.clone()); return r; })); return; } if (e.request.method !== "GET" || u.origin !== location.origin) return;   // the comps service and libraries go straight to the network
   const img = /\.(jpe?g|png|webp)$/i.test(u.pathname);
   const key = u.origin + u.pathname;   // one stored copy per file, whatever the ?query
   if (img) { e.respondWith(caches.open(V).then(async (c) => { const hit = await c.match(key); const net = fetch(e.request).then((r) => { if (r.ok) { c.put(key, r.clone()).then(() => trim(c)); } return r; }).catch(() => hit); return hit || net; })); return; }

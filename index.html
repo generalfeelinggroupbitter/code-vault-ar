@@ -2775,6 +2775,9 @@ async function startCamera() {
   try { const tr = stream.getVideoTracks()[0], cp = tr.getCapabilities ? tr.getCapabilities() : {}; if (cp.focusMode && cp.focusMode.includes("continuous")) await tr.applyConstraints({ advanced: [{ focusMode: "continuous" }] }); } catch (e) {}
   video.classList.toggle("mirror", facing === "user"); dots.classList.toggle("mirror", facing === "user");
 }
+// 13 Dec 2026 15:01 (owner: hand tracker doesn't load well): fetch its files quietly a few seconds after the app opens, so they're
+// already on the phone (kept by the service worker) when AR starts
+setTimeout(() => { if (landmarker) return; [MP + "/vision_bundle.mjs", MP + "/wasm/vision_wasm_internal.js", MP + "/wasm/vision_wasm_internal.wasm", MODEL].forEach((u) => fetch(u).catch(() => {})); }, 3000);
 async function loadModel() {
   const { FilesetResolver, HandLandmarker } = await import(MP + "/vision_bundle.mjs");
   const files = await FilesetResolver.forVisionTasks(MP + "/wasm");
