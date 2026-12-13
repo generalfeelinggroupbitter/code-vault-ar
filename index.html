@@ -2999,7 +2999,9 @@ $("camBtn").addEventListener("click", async () => {
   try { await startCamera(); } catch (e) { facing = facing === "environment" ? "user" : "environment"; await startCamera().catch(() => {}); toast("Couldn't switch camera"); }
 });
 $("snapBtn").addEventListener("click", async () => {
-  if (realMode) { snapLive(); return; }
+  // 13 Dec 2026 13:12 (owner: "first click of the button to show market info, second click to add to vendor list"): once a slab's
+  // comps are showing, pressing the shutter again adds that slab to the vendor list (the same as the Add button). Clear scans a new one.
+  if (realMode) { const lb = $("realList"); if (realId && lb && !lb.hidden && window.CVList && !window.CVList.has(realId)) { lb.click(); return; } snapLive(); return; }
   const fl = $("flash"); fl.classList.add("on"); requestAnimationFrame(() => requestAnimationFrame(() => fl.classList.remove("on")));
   // 13 Dec 2026 04:32 (owner: "why the ar photo saved is reduced in size"): the live view draws at 1.5x to stay smooth, so photos came
   // out small (about 590 px wide). For the photo only, the scene is drawn once at the phone's full sharpness (up to 3x), then put back.
