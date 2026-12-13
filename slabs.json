@@ -2,7 +2,7 @@
  {
   "id": "no3-trainer",
   "name": "No. 3 Trainer",
-  "sub": "PSA NM-MT 8 · 1999 Secret Super Battle",
+  "sub": "PSA GEM MT 10 · 1999 Secret Super Battle",
   "grail": true,
   "front": "slabs/no3-trainer-front.jpg",
   "back": "slabs/no3-trainer-back.jpg",
@@ -102,13 +102,6 @@
     ]
    ],
    "source": "Goldin · Heritage · Alt · eBay",
-   "market": {
-    "label": "Est. value",
-    "text": "$201K+",
-    "v": 201300,
-    "sub": "No.3 PSA 9 sold $201K (Mar)",
-    "basis": "The last No. 3 Trainer sale found is a PSA 9 at $201,300 in March 2026. Since then, trophy cards from this event have surged: the No. 2 Trainer PSA 10 went from $466,698 (Jun) to $1,586,000 (29 Nov, per Alt sold data). A PSA 8 No. 3 today is likely well above the March numbers. Treat $201K as a floor, not a ceiling."
-   },
    "asOf": "2026-12-01",
    "live": [],
    "liveAsOf": "2026-12-01T08:00:00Z",
@@ -118,7 +111,7 @@
  {
   "id": "pikachu-illustrator",
   "name": "Pikachu Illustrator",
-  "sub": "PSA NM 7 · 1998 CoroCoro promo",
+  "sub": "PSA GEM MT 10 · 1998 CoroCoro promo",
   "grail": true,
   "front": "slabs/pikachu-illustrator-front.jpg",
   "back": "slabs/pikachu-illustrator-back.jpg",
@@ -337,13 +330,6 @@
      "That PSA 10 sells at Goldin for $16.49M, the most ever paid for a trading card."
     ]
    ],
-   "market": {
-    "label": "Est. value",
-    "text": "$720K+",
-    "v": 720000,
-    "sub": "last PSA 7: $720K (Goldin)",
-    "basis": "Your grade (PSA 7) last sold publicly for $720,000 at Goldin on 24 Feb 2022, including buyer's premium ($600,000 winning bid, 35 bids). Since then the card has run up: a PSA Authentic copy sold for $585,600 (Goldin, Aug 2026), a PSA 8.5 for $843,750 (Heritage, Jun 2026), a BGS 8.5 for $1,006,500 (Aug 2026) and a TAG 8 for $1,830,012 (Goldin, 30 Nov 2026). A PSA 7 today very likely sits above its 2022 price."
-   },
    "live": [
     {
      "type": "Auction",
@@ -361,7 +347,7 @@
  {
   "id": "kangaskhan-trophy",
   "name": "Kangaskhan Trophy",
-  "sub": "PSA NM-MT 8 · 1998 Family Event",
+  "sub": "PSA GEM MT 10 · 1998 Family Event",
   "grail": true,
   "front": "slabs/kangaskhan-trophy-front.jpg",
   "back": "slabs/kangaskhan-trophy-back.jpg",
@@ -571,13 +557,6 @@
    ],
    "popHigher": 43,
    "popAsOf": "2026-11",
-   "market": {
-    "label": "Est. value",
-    "text": "$167K+",
-    "v": 166928,
-    "sub": "PSA 7 sold $166.9K (Oct)",
-    "basis": "Prices for this card roughly tripled in autumn 2026. On Alt, a PSA 7 sold for $166,928 (8 Oct) and PSA 9s sold for $264,000 (4 Sep) and $288,872 (22 Oct). The last PSA 8 sales ($64,480, Feb 2026) were before this run-up. A PSA 8 should sit at or above the PSA 7 price, so between about $167K and $289K."
-   },
    "live": [
     {
      "type": "Buy now",
