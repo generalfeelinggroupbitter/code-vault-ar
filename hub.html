@@ -352,6 +352,7 @@ body.softpg .pickgrp .row:not(:has(+ .row)) { margin-bottom: 0; }
 .gplace { position: absolute; left: 6px; right: 6px; bottom: 6px; padding: 4px 8px; border-radius: 99px; background: rgba(0,0,0,.55); color: #fff; font: 700 11px Poppins, sans-serif; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; text-align: left; }
 .gnone { padding: 18px 16px; font: 600 13px/1.45 Poppins, sans-serif; color: var(--muted); text-align: center; }
 .ggrid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; } .gcell { position: relative; border: 0; padding: 0; border-radius: 14px; overflow: hidden; aspect-ratio: .8; background: #111; }
+.renamebox { display: grid; gap: 8px; width: 100%; max-width: 420px; margin: 10px auto; } .renamebox input, .renamebox textarea { font: 600 16px Poppins, sans-serif; padding: 10px 12px; border: 1.5px solid #ddd; border-radius: 12px; width: 100%; box-sizing: border-box; }
 .gbig { display: block; width: auto; max-width: 100%; height: auto; max-height: 68svh; margin: 0 auto; object-fit: contain; border-radius: 16px; background: none; }   /* 13 Dec: the photo fills its own shape, no black bars at the sides */ .gcap { margin-top: 8px; font: 700 13px Poppins, sans-serif; color: var(--ink); text-align: center; }
 .ravatar.sleep .av { transform: rotate(-80deg) scale(.85); transition: transform .4s; filter: saturate(.7); }
 .zzz { position: absolute; left: 70%; top: -10px; pointer-events: none; } .zzz span { position: absolute; font: 900 14px Poppins, sans-serif; color: #2f6bff; opacity: 0; animation: zz 1.8s ease-out infinite; } .zzz span:nth-child(2) { animation-delay: .6s; font-size: 17px; } .zzz span:nth-child(3) { animation-delay: 1.2s; font-size: 20px; }
@@ -941,7 +942,23 @@ async function renderBase(main, id) {
     if (basePic(b.id)) { const rm = el("button", "piclink", "· Remove"); rm.type = "button"; rm.addEventListener("click", () => { store.set("bpic." + b.id, ""); if (live()) CVSocial.updateBase(b.id, { pic: "" }).catch(liveErr); render(); }); top.append(rm); } }
   else top.append(big);
   const cl = el("div", "chips center"); cl.append(el("span", b.visibility === "private" ? "chip dark" : "chip", b.visibility === "private" ? "Private" : "Public"));
-  top.append(el("h2", "", b.name), cl, el("p", "", b.about || "")); later.push(top);
+  const nameH = el("h2", "", b.name); top.append(nameH);
+  // 13 Dec 2026 12:35 (owner: "I can't change base name"): the base's owner can rename it (and edit the line about it) here.
+  if (canEditBase(b)) { const ed = el("button", "piclink", "✏️ Edit name"); ed.type = "button"; top.append(ed);
+    ed.addEventListener("click", () => {
+      const box = el("div", "renamebox"), nm = el("input"), ab = el("textarea"), sv = el("button", "mini", "Save"), cx = el("button", "mini ghost", "Cancel");
+      nm.value = b.name || ""; nm.maxLength = 40; nm.placeholder = "Base name"; ab.value = b.about || ""; ab.maxLength = 160; ab.placeholder = "What's this base about?"; ab.rows = 2;
+      sv.type = cx.type = "button"; box.append(nm, ab, sv, cx); nameH.replaceWith(box); ed.remove(); nm.focus();
+      cx.addEventListener("click", () => render());
+      sv.addEventListener("click", async () => { const name = nm.value.trim(), about = ab.value.trim();
+        if (name.length < 2) { toast("Give the base a name (at least 2 letters)"); return; }
+        sv.disabled = true;
+        try { if (live()) await CVSocial.updateBase(b.id, { name, about });
+          b.name = name; b.about = about; const lb = BASES.find((x) => x.id === b.id); if (lb) { lb.name = name; lb.about = about; }
+          store.set("made", madeBases().map((m) => (m.id === b.id ? { ...m, name, about } : m))); toast("Base updated"); render(); }
+        catch (e) { sv.disabled = false; liveErr(e); } });
+    }); }
+  top.append(cl, el("p", "", b.about || "")); later.push(top);
   const member = isMember(b), acts = el("div", "acts");
   if (member) {
     acts.append(el("span", "tag ink", "✓ You're in"));
