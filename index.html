@@ -3033,10 +3033,10 @@ function loop(now) {
   if (onHand) {
     // stabiliser: barely moves for tiny shakes, catches up quickly when you really move
     const speed = cur.pos.distanceTo(handT.pos) / Math.max(60, cur.size);
-    const k = Math.min(0.55, 0.05 + speed * speed * 2.5);
+    const k = Math.min(0.7, 0.16 + speed * speed * 4);   // 13 Dec 15:00 (owner: "hand tracker is slow"): follows sooner
     cur.pos.lerp(handT.pos, k);
-    cur.size += (handT.size - cur.size) * Math.min(0.4, 0.04 + Math.abs(handT.size - cur.size) / cur.size * 0.8);
-    cur.q.slerp(handT.q, 0.3);   // follows your hand's turns closely, smoothing only the jitter
+    cur.size += (handT.size - cur.size) * Math.min(0.5, 0.12 + Math.abs(handT.size - cur.size) / cur.size * 0.8);
+    cur.q.slerp(handT.q, 0.45);   // follows your hand's turns closely, smoothing only the jitter
   }
   flipQ.setFromAxisAngle(Y, flip + dragYaw);
   slab.quaternion.copy(cur.q).multiply(flipQ);
