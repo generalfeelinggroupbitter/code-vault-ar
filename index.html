@@ -1890,7 +1890,14 @@ function histSave(s, thumb) {
   h = [e, ...h.filter((x) => x.key !== key)].slice(0, 60);
   for (let n = h.length; n > 0; n = Math.floor(n * 0.7)) { try { localStorage.setItem(HIST, JSON.stringify(h.slice(0, n))); break; } catch (x) {} }   // drop the oldest if the phone's storage is full
   if (!$("vault").hidden && vaultTab === "scans") renderList();
+  // 13 Dec 2026 13:08 (owner: "when I took a photo it didn't go into vendor list"): scanning from the vendor list puts each
+  // scanned slab straight onto the list, once its sales are in (it used to land only in Scans, with a "+ List" button there).
+  try { if (sessionStorage.getItem("cv.toList") && window.CVList && e.name && ((e.info.sales || []).length || e.info.market)) {
+    const lid = e.cert ? "cert-" + e.cert : "hist-" + e.key;
+    if (!CVList.has(lid)) { const r = CVList.add({ id: lid, name: e.name, grader: e.grader, grade: e.grade, cert: e.cert, photo: e.thumb || "", sales: e.info.sales, pop: e.info.pop });
+      toast(r === "full" ? "Phone storage is full" : "Added to your vendor list"); } } } catch (x) {}
 }
+try { if (/[?&]to=list\b/.test(location.search)) sessionStorage.setItem("cv.toList", "1"); else sessionStorage.removeItem("cv.toList"); } catch (x) {}
 function thumbOf(src, b) { try { const c = document.createElement("canvas"); c.width = 260; c.height = Math.round(260 * b.h / b.w); c.getContext("2d").drawImage(src, b.x, b.y, b.w, b.h, 0, 0, c.width, c.height); return c.toDataURL("image/jpeg", 0.72); } catch (e) { return ""; } }
 const SCAN_INBOX = "https://codevault-scans.generalfeelinggroup.workers.dev";   // the Cloudflare scan inbox (worker/scan-inbox.js)
 async function watchScan(s, L) {

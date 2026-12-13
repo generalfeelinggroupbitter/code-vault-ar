@@ -199,7 +199,7 @@ async function addRead(o, blob, over) {   // find the comps for a read label and
   if (over) { grader = over.grader || grader; grade = over.grade || grade; }
   return L.add({ id: "up" + Date.now() + Math.floor(Math.random() * 1000), name: (found && found.name) || (over && over.name) || title(o.name) || "Uploaded slab", grader, grade, cert, photo, sales: found ? found.sales : [], pop: found ? found.pop : null });
 }
-$("scanGo").onclick = () => { location.href = "index.html?go=scan"; };
+$("scanGo").onclick = () => { location.href = "index.html?go=scan&to=list"; };   // 13 Dec: slabs scanned from here go straight onto this list
 $("upload").onclick = () => {
   const h = el("h3", "", "Upload slab photos"), f = el("div", "f"), file = el("input"); file.type = "file"; file.accept = "image/*"; file.multiple = true; const prev = el("img", "fprev"); prev.hidden = true;
   const mk = (ph, mode) => { const i = el("input"); i.type = "text"; i.placeholder = ph; if (mode) i.inputMode = mode; return i; };
