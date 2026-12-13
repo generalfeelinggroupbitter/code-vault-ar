@@ -1529,8 +1529,9 @@ function lookMatch() {
   const tries = []; for (const k of [0.88, 1, 1.14]) for (const dx of [-0.07, 0, 0.07]) for (const dy of [-0.05, 0, 0.05]) { const w = b.w * k, h = b.h * k; tries.push(sigOf(video, b.x + b.w / 2 - w / 2 + dx * b.w, b.y + b.h / 2 - h / 2 + dy * b.h, w, h, facing === "user")); }
   const scores = cands.map(([s, g]) => [s, Math.max(...tries.map((t) => ncc(t, g)))]).sort((p, q) => q[1] - p[1]);
   const [top, sc] = scores[0], second = scores[1] ? scores[1][1] : 0;
-  if (sc > 0.58 && sc - second > 0.07) { lookRun = lookBest === top.id ? lookRun + 1 : 1; lookBest = top.id; } else { lookRun = 0; lookBest = null; }
-  if (lookRun >= 2) { selectSlab(top.id); const vb = videoBox(); foundReal(top, "look", { cx: vb.x + vb.w / 2, cy: vb.y + vb.h / 2, h: vb.h }); }
+  if (sc > 0.55 && sc - second > 0.06) { lookRun = lookBest === top.id ? lookRun + 1 : 1; lookBest = top.id; } else { lookRun = 0; lookBest = null; }
+  // 15:07 (owner at a fair): a clear match shows at once
+  if (lookRun >= 2 || (lookRun === 1 && sc > 0.72 && sc - second > 0.12)) { selectSlab(top.id); const vb = videoBox(); foundReal(top, "look", { cx: vb.x + vb.w / 2, cy: vb.y + vb.h / 2, h: vb.h }); }
   else if (lookRun === 1) setRealText("Looks like " + top.name + "… hold still", false);
 }
 async function scanTick(now) {
@@ -2017,12 +2018,14 @@ async function goMarket(f, look) {   // f: {name, grader, grade, cert}; look: {s
   Object.assign(L, { name: name.toUpperCase(), grader: (f.grader || "PSA").trim().toUpperCase(), grade: String(f.grade || "").trim(), cert: String(f.cert || "").replace(/\D/g, ""), text: (name + " " + L.text).toUpperCase() });
   if (f.year) L.year = f.year; if (f.num) L.num = f.num;
   const known = vaultMatch(L);
-  const data = await marketFor(L);
+  // 13 Dec 15:07 (owner at a fair: "the card is in my vault but it's still slow"): a vault slab shows at once; the live links come after
+  const data = known ? { links: (known.info && known.info.links) || [] } : await marketFor(L);
+  if (known) marketFor(L).then((d) => { if (known.info) known.info.links = d.links; }).catch(() => {});
   let s;
   if (known) { s = known; scanShownId = known.id; selectSlab(known.id); chkDone("Checks done · comps from your vault"); }   // the very same slab is already researched: keep that and add the live data's links
   else { s = { id: "scan-" + (L.cert || Date.now()), name: titleCase(name) || "Scanned slab", builtin: true, info: data }; scanShownId = s.id; data.pending = !(data.sales && data.sales.length);
     data.ask = "Check comps: " + (titleCase(name) || "slab") + " · " + (L.grader + " " + L.grade).trim() + (L.cert ? " · cert " + L.cert : "") + (L.year ? " · " + L.year : ""); renderInfo(s); watchScan(s, L); scanResearch(L).then((r) => { if (!r) claudeCheck(s, L); else { applyResearch(s, r); chkDone(r.verified ? "Verified comps · checked " + niceDate(r.verified) : "Checks done · " + ((r.sales || []).length) + " sales on file"); } }); }   // comps already checked on Alt load at once; only new cards go to the web check
-  if (known && known.info) known.info.links = data.links;
+  if (known && known.info && data.links.length) known.info.links = data.links;
   snapClose(); if (!known) { infoTab = null; drawDetail(); }
   if (f.read && (f.read.lines.length || f.read.barcode)) s.info.labelRead = f.read;
   histSave(s, look ? thumbOf(look.src, look.box) : (known && known.front) || "");
@@ -2053,7 +2056,7 @@ function sharpness(src, x, y, w, h) {   // how crisp the label area is (average 
 }
 function labelBox(b, vw, vh) { const x = Math.max(0, b.x - b.w * 0.05), y = Math.max(0, b.y - b.h * 0.04); return { x, y, w: Math.min(vw - x, b.w * 1.1), h: Math.min(vh - y, b.h * 0.3) }; }
 // Claude reads the label from the photo (via the scan service): far more reliable than on-phone text reading
-let visionN = 0, visionWait = 0;   // at most 30 label reads a session, and a pause after a photo with no label
+let visionN = 0, visionWait = 0, visionFull = false;   // at most 30 label reads a session, and a pause after a photo with no label
 /* Free plan: each person gets 3 free scans (Plus and Unlimited come with the store apps; see plans.js) (a scan reads labels with the owner's API). AR is unlimited. The owner's phone has no limit */
 const FREE_SCANS = 3, scansUsed = () => { try { return parseInt(localStorage.getItem("cv.scansUsed") || "0") || 0; } catch (e) { return 0; } };
 let scanCounted = false;
@@ -2067,14 +2070,18 @@ function countScan() {
   try { localStorage.setItem("cv.scansUsed", String(scansUsed() + 1)); } catch (e) {}
   showFreeLeft(); const n = FREE_SCANS - scansUsed(); toast(n > 0 ? n + " free scan" + (n === 1 ? "" : "s") + " left" : "That was your last free scan");
 }
-async function visionRead(frame, b, vw, vh) {
+async function visionRead(frame, b, vw, vh, force) {
   if (!OWNER && !scanCounted && scansUsed() >= FREE_SCANS) { scanLimitSheet(); return null; }
-  if (visionN >= (OWNER ? 30 : 12) || performance.now() < visionWait) return null; visionN++;
-  // the whole picture, so the label is read even when the slab isn't lined up with the frame
-  const k = Math.min(1, 1568 / Math.max(vw, vh)), c = cropOf(frame, 0, 0, vw, vh, Math.round(vw * k), false), ctl = new AbortController(), t = setTimeout(() => ctl.abort(), 15000);
+  if (visionN >= (OWNER ? 30 : 20) || (!force && performance.now() < visionWait)) return null; visionN++;   // a tap on ◯ always reads (13 Dec 15:11)
+  // 13 Dec 2026 15:02 (owner: "scans too slow, I need it instant"): the slab's frame and a margin around it go first (a far smaller
+  // picture, so it uploads and reads faster); after a miss, the whole picture, so a slab that isn't lined up is still read
+  let c; if (!visionFull) { const x0 = Math.max(0, b.x - b.w * 0.2), y0 = Math.max(0, b.y - b.h * 0.12), x1 = Math.min(vw, b.x + b.w * 1.2), y1 = Math.min(vh, b.y + b.h * 0.5); c = cropOf(frame, x0, y0, x1 - x0, y1 - y0, Math.min(900, Math.round(x1 - x0)), false); }   // 15:06 at a busy fair: the label part only, a small upload
+  else { const k = Math.min(1, 1400 / Math.max(vw, vh)); c = cropOf(frame, 0, 0, vw, vh, Math.round(vw * k), false); }
+  const wasFull = visionFull; visionFull = !visionFull;
+  const ctl = new AbortController(), t = setTimeout(() => ctl.abort(), 15000);
   try {
-    const r = await fetch(SCAN_INBOX + "/read", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ img: c.toDataURL("image/jpeg", 0.86) }), signal: ctl.signal });
-    if (!r.ok) { visionWait = performance.now() + 20000; return null; } const o = await r.json(); if (o && o.none) visionWait = performance.now() + 2500;
+    const r = await fetch(SCAN_INBOX + "/read", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ img: c.toDataURL("image/jpeg", wasFull ? 0.8 : 0.72) }), signal: ctl.signal });
+    if (!r.ok) { visionWait = performance.now() + 20000; return null; } const o = await r.json(); if (o && o.none && wasFull) visionWait = performance.now() + 2500; if (o && !o.none && (o.name || o.cert)) visionFull = wasFull;   // keep what worked
     if (o && !o.error && !o.none && (o.name || o.cert)) countScan();   // a free scan is used only when a slab is actually read, not when the camera opens
     return o && !o.error ? o : null;
   } catch (e) { return null; } finally { clearTimeout(t); }
@@ -2101,10 +2108,15 @@ async function readFrameLabel(full, status) {
   }
   const b = videoBox(), lb = labelBox(b, vw, vh);
   const label = cropOf(frame, lb.x, lb.y, lb.w, lb.h, 1600, false);
-  const [code, v] = await Promise.all([(async () => { loadScanner(); try { await scanLoading; } catch (e) {} return (await readCode(label)) || (await readCode(cropOf(frame, b.x, b.y, b.w, b.h * 0.4, Math.min(1400, b.w * 1.5), false))); })(), visionRead(frame, b, vw, vh)]);
+  // 13 Dec 2026 14:58 (owner: "it's taking too long to read the label" in Scans): the barcode is only a cross-check, so once
+  // Claude has read the label with its cert, the barcode gets one more second instead of holding everything up
+  const codeP = (async () => { loadScanner(); try { await scanLoading; } catch (e) {} return (await readCode(label)) || (await readCode(cropOf(frame, b.x, b.y, b.w, b.h * 0.4, Math.min(1400, b.w * 1.5), false))); })().catch(() => null);
+  const v = await visionRead(frame, b, vw, vh, full);
+  const code = v && !v.none && v.cert && v.name ? await Promise.race([codeP, new Promise((ok) => setTimeout(() => ok(null), 1000))]) : await codeP;
   let L;
   if (v && !v.none && (v.name || v.cert)) L = visionL(v);
   else if (v && v.none && !full) L = parseLabel("");   // Claude saw no label: no need to try again on the phone
+  else if (!full) L = parseLabel("");   // 13 Dec 15:29: the automatic scan never falls back to reading on the phone (heavy, it made the whole phone lag when the reader was refusing); a tap on ◯ still can
   else {   // the scan service can't be reached: read it on the phone instead
     status && status(1);
     const ink = cropOf(frame, lb.x, lb.y, lb.w, lb.h, 1800, true), crops = [[ink, full ? [6, 3] : [6]]]; if (full) crops.push([cropOf(frame, b.x, b.y, b.w, b.h, 1800, true), [6]]);
@@ -2146,9 +2158,9 @@ async function autoScan(now) {
     if (!realMode || realId || snapping) return;
     const L = r.L; let known = vaultMatch(L);
     if (!known && L.vision && !L.barcodeRead && L.cert && L.grade && L.name) {
-      setRealText("Reading the label again to be sure…", false);
+      
       const seen = [L.cert], names = [L.full || L.name];
-      for (let i = 0; i < 2 && realMode && !realId && !snapping; i++) {
+      for (let i = 0; i < 0 && realMode && !realId && !snapping; i++) {   // 13 Dec 15:02 (owner: "I need it instant"): no extra looks, the market shows at once
         const x = (await readFrameLabel(false)).L; if (x.barcodeRead && x.cert) { L.cert = x.cert; L.barcodeRead = x.barcodeRead; seen.length = 0; break; }
         if (x.cert) seen.push(x.cert); if (x.full || x.name) names.push(x.full || x.name);
         if (seen.length >= 2 && seen.filter((c) => c === seen[seen.length - 1]).length >= 2) break;   // two looks agree
@@ -2173,12 +2185,12 @@ async function snapLive() {
   const fl = $("flash"); fl.classList.add("on"); requestAnimationFrame(() => requestAnimationFrame(() => fl.classList.remove("on")));
   const sv = $("snapV"); sv.hidden = false; $("snapRes").hidden = true; $("snapStat").hidden = false; $("snapStat").textContent = "Reading the label…";
   try {
-    while (autoBusy) await new Promise((r) => setTimeout(r, 60));
+    // 13 Dec 15:11 (owner: "when I tap to scan it takes too long"): no waiting for a background read to finish first
     if (!torchOn) { const b = videoBox(); sharpness(video, b.x, b.y, b.w, b.h * 0.3); if (sharpness.mean < 55 && (await setTorch(true, true))) await new Promise((r) => setTimeout(r, 450)); }   // dark: light on before the photo
     const r = await readFrameLabel(true, (i) => { $("snapStat").textContent = "Reading it on your phone… " + i + "/3"; });
     if (facing === "user") r.frame.classList.add("mirror"); sv.prepend(r.frame); snapShot = r.frame; snapBox = r.box;
     if (!snapping) return; lastRead = readOf(r.L); showReading(r.L, r.label);
-    if (r.L.vision && r.L.grade && (r.L.cert || vaultMatch(r.L)) && (r.L.full || r.L.name)) setTimeout(() => { if (snapping && !$("snapRes").hidden) $("srGo").click(); }, 700);   // a clear read goes straight on
+    if (r.L.vision && r.L.grade && (r.L.cert || vaultMatch(r.L)) && (r.L.full || r.L.name)) setTimeout(() => { if (snapping && !$("snapRes").hidden) $("srGo").click(); }, 150);   // a clear read goes straight on
   } catch (e) { snapClose(); toast("Couldn't read that. Try again"); }
 }
 $("srRetake").addEventListener("click", snapClose);
@@ -2569,12 +2581,16 @@ function addBtn() { const b = $("addSave"); if (!b || b.textContent === "Saving�
   b.textContent = addPhase === "dup" ? "Already in your vault" : addPhase === "reading" ? "Reading label…" : addPhase === "comps" ? "Finding comps…" : addPhase === "none" && !manual ? "Type the card name" : "Add slab"; }
 function addSync() { showPrev("aFrontPrev", addFront); showPrev("aBackPrev", addBack); $("aPicks").hidden = !addFront; $("aSwap").hidden = !(addFront && addBack); $("aBothBtn").classList.toggle("small", !!addFront); addBtn(); $("aCrops").hidden = !addFront; $("aCropB").hidden = !addBack; }
 async function readScan(file) {   // Claude reads one photo's label through the scan service
+  // 13 Dec 2026 14:58 (owner: "it's taking too long to read the label"): a slab scan is tall with the label across the top,
+  // so the top strip goes first (a much smaller picture, so it uploads and reads faster); the whole photo only if that fails
   const img = await new Promise((res, rej) => { const i = new Image(); i.onload = () => res(i); i.onerror = rej; i.src = URL.createObjectURL(file); });
-  const k = Math.min(1, 1568 / Math.max(img.naturalWidth, img.naturalHeight)), c = document.createElement("canvas"); c.width = Math.round(img.naturalWidth * k); c.height = Math.round(img.naturalHeight * k);
-  c.getContext("2d").drawImage(img, 0, 0, c.width, c.height); URL.revokeObjectURL(img.src);
-  const ctl = new AbortController(), t = setTimeout(() => ctl.abort(), 20000);
-  try { const r = await fetch(SCAN_INBOX + "/read", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ img: c.toDataURL("image/jpeg", 0.86) }), signal: ctl.signal });
-    if (!r.ok) return null; const o = await r.json(); return o && !o.error ? o : null; } catch (e) { return null; } finally { clearTimeout(t); }
+  const W = img.naturalWidth, H = img.naturalHeight; URL.revokeObjectURL(img.src);
+  const shot = (sh, max, q) => { const k = Math.min(1, max / Math.max(W, sh)), c = document.createElement("canvas"); c.width = Math.round(W * k); c.height = Math.round(sh * k); c.getContext("2d").drawImage(img, 0, 0, W, sh, 0, 0, c.width, c.height); return c.toDataURL("image/jpeg", q); };
+  const ask = async (data, ms) => { const ctl = new AbortController(), t = setTimeout(() => ctl.abort(), ms);
+    try { const r = await fetch(SCAN_INBOX + "/read", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ img: data }), signal: ctl.signal });
+      if (!r.ok) return null; const o = await r.json(); return o && !o.error ? o : null; } catch (e) { return null; } finally { clearTimeout(t); } };
+  if (H > W * 1.3) { const o = await ask(shot(Math.round(H * 0.34), 1200, 0.85), 12000); if (o && !o.none && (o.name || o.cert) && o.grade) return o; }
+  return ask(shot(H, 1400, 0.82), 20000);
 }
 function detectShow(state, L) {
   const d = $("aDetect"); d.hidden = false; d.textContent = "";
@@ -2601,7 +2617,7 @@ async function addDetect0() {
   $("aGrader").value = L.grader || ""; $("aGrade").value = L.grade || ""; $("aCert").value = L.cert || "";
   detectShow("ok", L);
   addPhase = "comps"; addBtn();
-  try { const r = await Promise.race([dbFind(L), new Promise((ok) => setTimeout(() => ok(null), 12000))]); if (tok !== addTok) return; addComps = r;
+  try { const r = await Promise.race([dbFind(L), new Promise((ok) => setTimeout(() => ok(null), 6000))]); if (tok !== addTok) return; addComps = r;
     const d = $("aDetect"), m = document.createElement("small"); m.className = "dcomps"; m.textContent = r && r.sales && r.sales.length ? "Comps found · " + r.sales.length + " sales" : "New card · its comps are checked tonight"; const tx = d.querySelector("div"); if (tx) tx.append(document.createElement("br"), m); } catch (e) {}
   if (tok === addTok) { addPhase = "ready"; addBtn(); await addDupCheck(); }
 }
@@ -2767,6 +2783,9 @@ async function startCamera() {
   try { const tr = stream.getVideoTracks()[0], cp = tr.getCapabilities ? tr.getCapabilities() : {}; if (cp.focusMode && cp.focusMode.includes("continuous")) await tr.applyConstraints({ advanced: [{ focusMode: "continuous" }] }); } catch (e) {}
   video.classList.toggle("mirror", facing === "user"); dots.classList.toggle("mirror", facing === "user");
 }
+// 13 Dec 2026 15:01 (owner: hand tracker doesn't load well): fetch its files quietly a few seconds after the app opens, so they're
+// already on the phone (kept by the service worker) when AR starts. 15:16: off again (owner: phone laggy), the cache alone stays
+if (false) setTimeout(() => { if (landmarker) return; [MP + "/vision_bundle.mjs", MP + "/wasm/vision_wasm_internal.js", MP + "/wasm/vision_wasm_internal.wasm", MODEL].forEach((u) => fetch(u).catch(() => {})); }, 3000);
 async function loadModel() {
   const { FilesetResolver, HandLandmarker } = await import(MP + "/vision_bundle.mjs");
   const files = await FilesetResolver.forVisionTasks(MP + "/wasm");
@@ -3025,10 +3044,10 @@ function loop(now) {
   if (onHand) {
     // stabiliser: barely moves for tiny shakes, catches up quickly when you really move
     const speed = cur.pos.distanceTo(handT.pos) / Math.max(60, cur.size);
-    const k = Math.min(0.55, 0.05 + speed * speed * 2.5);
+    const k = Math.min(0.7, 0.16 + speed * speed * 4);   // 13 Dec 15:00 (owner: "hand tracker is slow"): follows sooner
     cur.pos.lerp(handT.pos, k);
-    cur.size += (handT.size - cur.size) * Math.min(0.4, 0.04 + Math.abs(handT.size - cur.size) / cur.size * 0.8);
-    cur.q.slerp(handT.q, 0.3);   // follows your hand's turns closely, smoothing only the jitter
+    cur.size += (handT.size - cur.size) * Math.min(0.5, 0.12 + Math.abs(handT.size - cur.size) / cur.size * 0.8);
+    cur.q.slerp(handT.q, 0.45);   // follows your hand's turns closely, smoothing only the jitter
   }
   flipQ.setFromAxisAngle(Y, flip + dragYaw);
   slab.quaternion.copy(cur.q).multiply(flipQ);
