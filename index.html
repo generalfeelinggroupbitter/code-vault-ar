@@ -460,7 +460,7 @@ html.direct.dlight:has(#directLoad) #cam, html.direct.dlight:has(#directLoad) #d
 html.direct.dlight .directload { color: #6d7178; }
 
 /* the vault: My Vault and Scans only (the grail slabs are still there to hold when your vault is empty) */
-#vtGrail { display: none !important; }
+/* 13 Dec 2026 13:21 (owner): the 3 grails sit in the Vault under their own "Test slabs" tab, not counted in the vault value */
 .vtabs { display: flex !important; gap: 2px; } .vtabs button { flex: 1 1 0; min-width: 0; white-space: nowrap; font-size: 12px !important; padding: 10px 4px !important; } .vtabs button[hidden] { display: none; }   /* 12 Dec (owner): all tabs on one line */
 
 /* details card v2 (matches the display case) */
@@ -1335,16 +1335,16 @@ function renderList() {
   const grid = $("vGrid"); if (!grid) return; grid.textContent = "";
   const mine = slabs.filter((s) => !s.grail), grails = slabs.filter((s) => s.grail), g = vaultTab === "grail";
   $("vtMine").setAttribute("aria-selected", String(vaultTab === "mine")); $("vtGrail").setAttribute("aria-selected", String(g)); $("vtScans").setAttribute("aria-selected", String(vaultTab === "scans"));
-  const hist = histAll(); $("vtScans").textContent = "Scans · " + hist.length; $("vtMine").textContent = "My Vault · " + mine.length; $("vtGrail").textContent = "Grails · " + grails.length; $("vtList").textContent = "Vendor list" + (window.CVList && CVList.count() ? " · " + CVList.count() : "");
+  const hist = histAll(); $("vtScans").textContent = "Scans · " + hist.length; $("vtMine").textContent = "My Vault · " + mine.length; $("vtGrail").textContent = "Test slabs"; $("vtList").textContent = "Vendor list" + (window.CVList && CVList.count() ? " · " + CVList.count() : "");
   grid.classList.toggle("compact", vaultTab === "scans" && !vaultPick);
   if (vaultTab === "scans" && !vaultPick) { renderScans(grid, hist); return; }
   $("vEyebrow").textContent = vaultPick ? "Scan & Check" : "Code Vault"; $("vTitle").textContent = vaultPick ? "Which slab are you holding?" : "Vault";
   if (VISITOR && !vaultPick) { $("vEyebrow").textContent = VISITOR.kind === "creator" ? "Code Red" : "Vault"; $("vTitle").textContent = "@" + VISITOR.code; }
   document.querySelector(".vtabs").hidden = !!VISITOR;
   const group = byOrder(g ? grails : mine, g ? "grail" : "mine"), vals = group.map(valueOf), tot = vals.reduce((a, v) => a + (v ? v.v : 0), 0), plus = vals.some((v) => v && /\+$/.test(v.t));
-  $("vStatK").textContent = g ? "Grail trials · combined" : "Vault value"; $("vStatV").textContent = tot ? money(tot) + (plus ? "+" : "") : "—";
-  $("vStatS").textContent = group.length + (g ? " grails" : " slab" + (group.length === 1 ? "" : "s")) + (tot ? " · latest comps" : "");
-  if (g) grid.append(el("div", "vnote", "Hold some of the rarest slabs ever graded. Pick one, then hold out your hand."));
+  $("vStatK").textContent = g ? "Test slabs" : "Vault value"; $("vStatV").textContent = g ? "Try AR" : tot ? money(tot) + (plus ? "+" : "") : "—";
+  $("vStatS").textContent = g ? group.length + " test slabs · not counted in your vault" : group.length + " slab" + (group.length === 1 ? "" : "s") + (tot ? " · latest comps" : "");
+  if (g) grid.append(el("div", "vnote", "Test slabs to try AR with: three of the rarest slabs ever graded. They aren't yours, so they're not in your vault value. Pick one, then hold out your hand."));
   document.querySelectorAll(".valert").forEach((n) => n.remove());
   if (!g && !vaultPick && !VISITOR) valueTracker(group, vals); else $("vStat").querySelectorAll(".vt2").forEach((n) => n.remove());
   group.forEach((s, i) => {
