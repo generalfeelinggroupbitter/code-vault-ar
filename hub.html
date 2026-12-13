@@ -2234,6 +2234,8 @@ function renderPlans(main) {
     c.append(b); box.append(c);
   });
   main.append(box, el("div", "plannote", CVPlans.LAUNCH_NOTE));
+  // 13 Dec 2026 14:17 (owner): "Start free trial" on the Try Unlimited pop-up opens Apple's sheet for Unlimited straight away
+  try { if (sessionStorage.getItem("cv.goTrial")) { sessionStorage.removeItem("cv.goTrial"); const ub = box.querySelector('[data-plan="unlimited"] button'); if (ub && !ub.disabled) setTimeout(() => ub.click(), 400); } } catch (e) {}
   if (window.CVStore && CVStore.native()) {   // Apple needs Restore; Redeem opens Apple's own code sheet (referral rewards, creator codes)
     const row = el("div", "sbtns");
     const rb = btn("mini ghost", "Restore purchases", async () => { try { await CVStore.restore(); toast("Restored"); render(); } catch (e) { toast(String(e && e.message || e)); } });
