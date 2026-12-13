@@ -1484,6 +1484,7 @@ function setReal(on) {
   $("realBar").hidden = !on; $("flipBtn").hidden = on; showFrame(false); infoTab = null;
   lookBest = null; lookRun = 0; follow = null; if (!on) snapClose();
   if (stream && camHi !== on) startCamera().then(torchUI).catch(() => {}); else torchUI();
+  if (!on && window.cvStartModel) cvStartModel();   // 15:43: the hand tracker loads when you switch to AR
   unread = 0;
   if (on) { infoFor = null; infoData = null; buildCallouts(); drawDetail(); setRealText("Hold your slab in the frame · label at the top", false); autoTries = 0; loadScanner(); }
   else { const s = slabs.find((x) => x.id === currentId); if (s) renderInfo(s); }
@@ -2776,15 +2777,21 @@ async function playOrTap() {   // iPhone in Low Power Mode won't start the camer
 }
 async function startCamera() {
   if (stream) stream.getTracks().forEach((t) => t.stop());
-  const hi = realMode;   // Scan & Check needs a sharper picture to read the label
+  const hi = realMode || (wantScan && !stream);   // Scan & Check needs a sharper picture to read the label (13 Dec 15:43: opening straight into Scans starts sharp, no second camera start)
   const size = { width: { ideal: hi ? 1920 : 960 }, height: { ideal: hi ? 1080 : 720 } };
+  // 15:43 (owner: "why is opening the camera so slow"): the close-focus camera found last time is opened directly, in one go
+  let nearId = ""; try { nearId = hi && facing === "environment" ? localStorage.getItem("cv.nearCam") || "" : ""; } catch (e) {}
+  if (nearId) { try { stream = await navigator.mediaDevices.getUserMedia({ video: { deviceId: { exact: nearId }, ...size }, audio: false }); video.srcObject = stream; await playOrTap(); camHi = hi; return afterCam(); } catch (e) { try { localStorage.removeItem("cv.nearCam"); } catch (e2) {} } }
   stream = await navigator.mediaDevices.getUserMedia({ video: { facingMode: facing, ...size }, audio: false });
   if (hi && facing === "environment") try {   // iPhone: the plain back camera can't focus close up; the combined one switches lens by itself for close-ups
     const cams = (await navigator.mediaDevices.enumerateDevices()).filter((d) => d.kind === "videoinput"), now = stream.getVideoTracks()[0].getSettings().deviceId;
     const near = cams.find((d) => /back/i.test(d.label) && /triple/i.test(d.label)) || cams.find((d) => /back/i.test(d.label) && /dual wide/i.test(d.label));
-    if (near && near.deviceId && near.deviceId !== now) { const s2 = await navigator.mediaDevices.getUserMedia({ video: { deviceId: { exact: near.deviceId }, ...size }, audio: false }); stream.getTracks().forEach((t) => t.stop()); stream = s2; }
+    if (near && near.deviceId) { try { localStorage.setItem("cv.nearCam", near.deviceId); } catch (e) {} } if (near && near.deviceId && near.deviceId !== now) { const s2 = await navigator.mediaDevices.getUserMedia({ video: { deviceId: { exact: near.deviceId }, ...size }, audio: false }); stream.getTracks().forEach((t) => t.stop()); stream = s2; }
   } catch (e) {}
   video.srcObject = stream; await playOrTap(); camHi = hi;
+  await afterCam();
+}
+async function afterCam() {
   torchOn = torchAuto = false; $("torchBtn").setAttribute("aria-pressed", "false"); setTimeout(torchUI, 300);   // a new camera stream starts with the light off
   try { const tr = stream.getVideoTracks()[0], cp = tr.getCapabilities ? tr.getCapabilities() : {}; if (cp.focusMode && cp.focusMode.includes("continuous")) await tr.applyConstraints({ advanced: [{ focusMode: "continuous" }] }); } catch (e) {}
   video.classList.toggle("mirror", facing === "user"); dots.classList.toggle("mirror", facing === "user");
@@ -2820,7 +2827,8 @@ $("go").addEventListener("click", async (ev) => {
     $("start").hidden = true; $("homeBtn").hidden = false; $("bottom").hidden = false; $("pill").hidden = false; $("camBtn").hidden = false; $("fitBtn").hidden = false; $("infoBtn").hidden = false; $("hint").hidden = false;
     setPill("Loading hand tracking…", false);
     requestAnimationFrame(loop); if (wantScan) setReal(true);
-    loadModel().then(() => setPill("Hold your hand up like you're holding a slab", false)).catch(() => setPill("Hand tracking couldn't load. Reload to try again.", false));
+    window.cvStartModel = () => { if (window.cvModelStarted) return; window.cvModelStarted = true; loadModel().then(() => setPill("Hold your hand up like you're holding a slab", false)).catch(() => setPill("Hand tracking couldn't load. Reload to try again.", false)); };
+    if (!wantScan) cvStartModel();   // 15:43: in Scans the hand tracker waits until you switch to AR, so the camera opens faster
   } catch (e) {
     if (document.documentElement.classList.contains("direct")) {   // opened from a button in the app: go back there instead of showing the start page
       try { sessionStorage.setItem("cv.camMsg", e.name === "NotAllowedError" ? "Camera access is off. Allow the camera for this site in Settings to use it." : "The camera couldn't start."); } catch (x) {}
