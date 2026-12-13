@@ -115,7 +115,7 @@ a.fn { text-decoration: none; }
 .listhead span { display: block; margin-top: 3px; font: 500 12px Poppins, sans-serif; letter-spacing: 0; text-transform: none; color: var(--muted); }
 .item .tag { font: 700 10px Poppins, sans-serif; letter-spacing: .1em; color: #111; background: linear-gradient(135deg, #e80012, #e80012); padding: 4px 7px; border-radius: 999px; }
 .item .del { border: 0; background: none; color: var(--muted); font: 700 13px Poppins, sans-serif; padding: 10px; cursor: pointer; }
-.addpick { display: grid; gap: 4px; justify-items: center; text-align: center; padding: 26px 16px; border-radius: 18px; background: #fff1f2; box-shadow: inset 0 0 0 2px #e80012; color: #111; cursor: pointer; margin: 6px 0 12px; }
+.addpick.many { margin-top: 10px; border-style: dashed; } .addpick { display: grid; gap: 4px; justify-items: center; text-align: center; padding: 26px 16px; border-radius: 18px; background: #fff1f2; box-shadow: inset 0 0 0 2px #e80012; color: #111; cursor: pointer; margin: 6px 0 12px; }
 .addpick b { font: 800 16px Poppins, sans-serif; color: #e80012; } .addpick small { font: 500 12.5px/1.4 Poppins, sans-serif; color: #6d7178; }
 .addpick.small { padding: 10px 14px; grid-auto-flow: column; justify-content: center; } .addpick.small small { display: none; } .addpick.small b { font-size: 13.5px; }
 .addpick.small b::after { content: " again"; }
@@ -680,6 +680,8 @@ input, textarea, select { font-size: 16px !important; }
     <small>* No scans? (older PSA certs, BGS) Take a straight photo on a plain, dark background, then tap <b>✂ Crop</b> to trim it to the slab. We even out the colours for you.</small></div>
   <label class="addpick" for="aBoth" id="aBothBtn"><b>＋ Choose your scans</b><small>Front and back together. We'll read the label for you.</small></label>
   <input type="file" id="aBoth" accept="image/*" multiple hidden>
+  <label class="addpick many" for="aMany" id="aManyBtn"><b>＋ Add many slabs at once</b><small>Pick all your front scans. Each label is read and every slab goes in your vault.</small></label>
+  <input type="file" id="aMany" accept="image/*" multiple hidden>
   <div class="picks" id="aPicks" hidden>
     <label class="pick" for="aFront"><img id="aFrontPrev" alt="" hidden><span>Front<small>tap to change</small></span></label>
     <label class="pick" for="aBack"><img id="aBackPrev" alt="" hidden><span>Back<small id="aBackHint">auto if skipped</small></span></label>
@@ -2668,6 +2670,33 @@ async function shrink(file, maxH) {
   try { evenScan(c); } catch (e) {}   // same colour and contrast as every other slab in the app
   return new Promise((res) => c.toBlob(res, "image/jpeg", 0.88));
 }
+// 13 Dec 2026 14:12 (owner: "upload their slab scans and all the slabs will be uploaded and on display, in bulk"): pick many
+// front scans at once; each label is read, matched to its card, and the slab goes in the vault (and the display case) with its comps.
+// Photos it can't read (backs, blurry shots) and slabs already in the vault are skipped and counted.
+async function addOneNow() {
+  const name = $("aName").value.trim() || "My slab", cert = $("aCert").value.replace(/\D/g, ""), grader = $("aGrader").value.trim().toUpperCase(), grade = $("aGrade").value.trim();
+  let back = null, auto = false; try { back = await autoBack(addFront, name, cert); auto = !!back; } catch (e) { back = null; }
+  const s = { id: "s" + Date.now() + Math.floor(Math.random() * 1000), name, cert, autoBack: auto, front: await shrink(addFront, 1100), back, created: Date.now(),
+    info: { grader, grade, cert, lines: addRead ? addRead.lines : [], pending: true } };
+  if (addComps) { try { applyResearch(s, addComps); } catch (e) {} }
+  await store.put(s); slabs.push(s); autoResearch(s).catch(() => {}); return s;
+}
+$("aMany").addEventListener("change", async () => {
+  const fs = [...$("aMany").files]; $("aMany").value = ""; if (!fs.length) return;
+  let added = 0, dup = 0, unread = 0;
+  for (let i = 0; i < fs.length; i++) {
+    $("aManyBtn").querySelector("b").textContent = "Adding " + (i + 1) + " of " + fs.length + "…";
+    addFront = fs[i]; addBack = null; addRead = null; addComps = null; addSync();
+    try { await addDetect(); } catch (e) {}
+    if (addPhase === "dup") { dup++; continue; }
+    if (addPhase !== "ready" || !addRead) { unread++; continue; }
+    try { await addOneNow(); added++; } catch (e) { unread++; }
+  }
+  $("aManyBtn").querySelector("b").textContent = "＋ Add many slabs at once";
+  const msg = added + " slab" + (added === 1 ? "" : "s") + " added" + (dup ? " · " + dup + " already in your vault" : "") + (unread ? " · " + unread + " couldn't be read (backs or blurry)" : "");
+  if (GO === "add") { toast(msg); setTimeout(() => location.replace("case.html"), 1800); return; }
+  closeSheets(); openVault(false); toast(msg);
+});
 $("addSave").addEventListener("click", async () => {
   if (!addFront) return; const btn = $("addSave"); btn.disabled = true; btn.textContent = "Saving…";
   try {
