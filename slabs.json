@@ -4,8 +4,8 @@
   "name": "No. 3 Trainer",
   "sub": "PSA GEM MT 10 · 1999 Secret Super Battle",
   "grail": true,
-  "front": "slabs/no3-trainer-front.jpg",
-  "back": "slabs/no3-trainer-back.jpg",
+  "front": "slabs/no3-trainer-front.jpg?v=396",
+  "back": "slabs/no3-trainer-back.jpg?v=396",
   "foil": {
    "front": {
     "mode": 1,
@@ -113,8 +113,8 @@
   "name": "Pikachu Illustrator",
   "sub": "PSA GEM MT 10 · 1998 CoroCoro promo",
   "grail": true,
-  "front": "slabs/pikachu-illustrator-front.jpg",
-  "back": "slabs/pikachu-illustrator-back.jpg",
+  "front": "slabs/pikachu-illustrator-front.jpg?v=396",
+  "back": "slabs/pikachu-illustrator-back.jpg?v=396",
   "foil": {
    "front": {
     "mode": 1,
@@ -349,8 +349,8 @@
   "name": "Kangaskhan Trophy",
   "sub": "PSA GEM MT 10 · 1998 Family Event",
   "grail": true,
-  "front": "slabs/kangaskhan-trophy-front.jpg",
-  "back": "slabs/kangaskhan-trophy-back.jpg",
+  "front": "slabs/kangaskhan-trophy-front.jpg?v=396",
+  "back": "slabs/kangaskhan-trophy-back.jpg?v=396",
   "foil": {
    "front": {
     "mode": 1,
