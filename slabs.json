@@ -27,7 +27,6 @@
   "info": {
    "grader": "PSA",
    "grade": "8",
-   "cert": "16189382",
    "pop": [],
    "sales": [
     {
@@ -112,7 +111,8 @@
    },
    "asOf": "2026-12-01",
    "live": [],
-   "liveAsOf": "2026-12-01T08:00:00Z"
+   "liveAsOf": "2026-12-01T08:00:00Z",
+   "dbCert": "16189382"
   }
  },
  {
@@ -143,7 +143,6 @@
   "info": {
    "grader": "PSA",
    "grade": "7",
-   "cert": "123773306",
    "cv": "pokemon--promo--pikachu-illustrator",
    "pop": [
     [
@@ -355,7 +354,8 @@
      "url": "https://goldin.co/item/1998-pokemon-japanese-promo-holo-illustrator-pikachufz2rc"
     }
    ],
-   "liveAsOf": "2026-12-01T08:00:00Z"
+   "liveAsOf": "2026-12-01T08:00:00Z",
+   "dbCert": "123773306"
   }
  },
  {
@@ -386,7 +386,6 @@
   "info": {
    "grader": "PSA",
    "grade": "8",
-   "cert": "139429210",
    "cv": "pokemon--japanese-trophy-promo--kangaskhan-family-event-trophy-japanese",
    "pop": [
     [
@@ -588,7 +587,8 @@
      "url": "https://www.ebay.com/itm/840034281338"
     }
    ],
-   "liveAsOf": "2026-12-01T08:00:00Z"
+   "liveAsOf": "2026-12-01T08:00:00Z",
+   "dbCert": "139429210"
   }
  },
  {
