@@ -1,5 +1,5 @@
 // Code Vault app: pages and data open at once from the phone's copy and refresh in the background; live data asked fresh comes from the network; slab photos are kept.
-const V = "cv-app-406", SHELL = ["./", "./index.html", "./case.html", "./hub.html", "./list.html", "./vlist.js", "./config.js", "./modfilter.js", "./sync.js", "./gallery.js", "./social.js", "./foil.js", "./market.js", "./plans.js", "./store.js", "./slabs.json", "./db/index.json", "./manifest.webmanifest", "./icons/code3-icon-192.png", "./icons/code3-apple-touch-icon.png"];
+const V = "cv-app-407", SHELL = ["./", "./index.html", "./case.html", "./hub.html", "./list.html", "./vlist.js", "./config.js", "./modfilter.js", "./sync.js", "./gallery.js", "./social.js", "./foil.js", "./market.js", "./plans.js", "./store.js", "./slabs.json", "./db/index.json", "./manifest.webmanifest", "./icons/code3-icon-192.png", "./icons/code3-apple-touch-icon.png"];
 self.addEventListener("install", (e) => { e.waitUntil(caches.open(V).then((c) => c.addAll(SHELL.map((u) => new Request(u, { cache: "reload" })))).then(() => self.skipWaiting())); });   // 9 Dec 21:26 (owner: "I want it immediate"): the new version stores fresh files, never the browser's 10-minute-old copies
 // 9 Dec 09:10 (owner: "laggy again"): a new version used to throw away the phone's whole copy (every slab photo and data file),
 // so each release made every page download again. Now the new version carries the old copies over (they still refresh in the background).
@@ -21,7 +21,7 @@ async function trim(c) {   // keep the newest 160 files; older ones are dropped 
 const LIBS = "cv-libs-1";
 self.addEventListener("fetch", (e) => {
   const u = new URL(e.request.url);
-  if (e.request.method === "GET" && (/^https:\/\/cdn\.jsdelivr\.net\/npm\/@mediapipe\/tasks-vision@\d/.test(u.href) || /^https:\/\/storage\.googleapis\.com\/mediapipe-models\//.test(u.href))) {
+  if (e.request.method === "GET" && (/^https:\/\/cdn\.jsdelivr\.net\/npm\/@(mediapipe\/tasks-vision|zxing\/library)@\d/.test(u.href) || /^https:\/\/storage\.googleapis\.com\/mediapipe-models\//.test(u.href))) {
     e.respondWith(caches.open(LIBS).then(async (c) => { const hit = await c.match(e.request.url); if (hit) return hit; const r = await fetch(e.request); if (r.ok) c.put(e.request.url, r.clone()); return r; })); return; } if (e.request.method !== "GET" || u.origin !== location.origin) return;   // the comps service and libraries go straight to the network
   const img = /\.(jpe?g|png|webp)$/i.test(u.pathname);
   const key = u.origin + u.pathname;   // one stored copy per file, whatever the ?query

@@ -1529,12 +1529,13 @@ function lookMatch() {
   const tries = []; for (const k of [0.88, 1, 1.14]) for (const dx of [-0.07, 0, 0.07]) for (const dy of [-0.05, 0, 0.05]) { const w = b.w * k, h = b.h * k; tries.push(sigOf(video, b.x + b.w / 2 - w / 2 + dx * b.w, b.y + b.h / 2 - h / 2 + dy * b.h, w, h, facing === "user")); }
   const scores = cands.map(([s, g]) => [s, Math.max(...tries.map((t) => ncc(t, g)))]).sort((p, q) => q[1] - p[1]);
   const [top, sc] = scores[0], second = scores[1] ? scores[1][1] : 0;
-  if (sc > 0.58 && sc - second > 0.07) { lookRun = lookBest === top.id ? lookRun + 1 : 1; lookBest = top.id; } else { lookRun = 0; lookBest = null; }
-  if (lookRun >= 2) { selectSlab(top.id); const vb = videoBox(); foundReal(top, "look", { cx: vb.x + vb.w / 2, cy: vb.y + vb.h / 2, h: vb.h }); }
+  if (sc > 0.55 && sc - second > 0.06) { lookRun = lookBest === top.id ? lookRun + 1 : 1; lookBest = top.id; } else { lookRun = 0; lookBest = null; }
+  // 15:07 (owner at a fair): a clear match shows at once
+  if (lookRun >= 2 || (lookRun === 1 && sc > 0.72 && sc - second > 0.12)) { selectSlab(top.id); const vb = videoBox(); foundReal(top, "look", { cx: vb.x + vb.w / 2, cy: vb.y + vb.h / 2, h: vb.h }); }
   else if (lookRun === 1) setRealText("Looks like " + top.name + "… hold still", false);
 }
 async function scanTick(now) {
-  if (!realMode || realId || scanBusy || now - scanT < 450 || video.readyState < 2 || !video.videoWidth) return;
+  if (!realMode || realId || scanBusy || now - scanT < 300 || video.readyState < 2 || !video.videoWidth) return;
   scanT = now; scanBusy = true;
   try {
     try { lookMatch(); } catch (e) { /* camera frame not readable yet */ }
@@ -2017,12 +2018,14 @@ async function goMarket(f, look) {   // f: {name, grader, grade, cert}; look: {s
   Object.assign(L, { name: name.toUpperCase(), grader: (f.grader || "PSA").trim().toUpperCase(), grade: String(f.grade || "").trim(), cert: String(f.cert || "").replace(/\D/g, ""), text: (name + " " + L.text).toUpperCase() });
   if (f.year) L.year = f.year; if (f.num) L.num = f.num;
   const known = vaultMatch(L);
-  const data = await marketFor(L);
+  // 13 Dec 15:07 (owner at a fair: "the card is in my vault but it's still slow"): a vault slab shows at once; the live links come after
+  const data = known ? { links: (known.info && known.info.links) || [] } : await marketFor(L);
+  if (known) marketFor(L).then((d) => { if (known.info) known.info.links = d.links; }).catch(() => {});
   let s;
   if (known) { s = known; scanShownId = known.id; selectSlab(known.id); chkDone("Checks done · comps from your vault"); }   // the very same slab is already researched: keep that and add the live data's links
   else { s = { id: "scan-" + (L.cert || Date.now()), name: titleCase(name) || "Scanned slab", builtin: true, info: data }; scanShownId = s.id; data.pending = !(data.sales && data.sales.length);
     data.ask = "Check comps: " + (titleCase(name) || "slab") + " · " + (L.grader + " " + L.grade).trim() + (L.cert ? " · cert " + L.cert : "") + (L.year ? " · " + L.year : ""); renderInfo(s); watchScan(s, L); scanResearch(L).then((r) => { if (!r) claudeCheck(s, L); else { applyResearch(s, r); chkDone(r.verified ? "Verified comps · checked " + niceDate(r.verified) : "Checks done · " + ((r.sales || []).length) + " sales on file"); } }); }   // comps already checked on Alt load at once; only new cards go to the web check
-  if (known && known.info) known.info.links = data.links;
+  if (known && known.info && data.links.length) known.info.links = data.links;
   snapClose(); if (!known) { infoTab = null; drawDetail(); }
   if (f.read && (f.read.lines.length || f.read.barcode)) s.info.labelRead = f.read;
   histSave(s, look ? thumbOf(look.src, look.box) : (known && known.front) || "");
