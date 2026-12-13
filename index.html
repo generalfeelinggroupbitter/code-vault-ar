@@ -1535,7 +1535,7 @@ function lookMatch() {
   else if (lookRun === 1) setRealText("Looks like " + top.name + "… hold still", false);
 }
 async function scanTick(now) {
-  if (!realMode || realId || scanBusy || now - scanT < 300 || video.readyState < 2 || !video.videoWidth) return;
+  if (!realMode || realId || scanBusy || now - scanT < 450 || video.readyState < 2 || !video.videoWidth) return;
   scanT = now; scanBusy = true;
   try {
     try { lookMatch(); } catch (e) { /* camera frame not readable yet */ }
@@ -2144,7 +2144,7 @@ function voteCert(a) {   // the number most looks agree on; failing that, digit 
 }
 function voteText(a) { const n = {}; a.forEach((t) => { const k = String(t).toUpperCase().replace(/\s+/g, " ").trim(); n[k] = (n[k] || 0) + 1; }); const top = Object.keys(n).sort((p, q) => n[q] - n[p] || q.length - p.length)[0]; return a.find((t) => String(t).toUpperCase().replace(/\s+/g, " ").trim() === top) || a[0]; }
 async function autoScan(now) {
-  if (!realMode || realId || snapping || autoBusy || now - autoT < 600 || !video.videoWidth || video.readyState < 2) return;
+  if (!realMode || realId || snapping || autoBusy || now - autoT < 1200 || !video.videoWidth || video.readyState < 2) return;
   autoT = now; autoBusy = true;
   try {
     const b = videoBox(), lb = labelBox(b, video.videoWidth, video.videoHeight);
@@ -2783,8 +2783,8 @@ async function startCamera() {
   video.classList.toggle("mirror", facing === "user"); dots.classList.toggle("mirror", facing === "user");
 }
 // 13 Dec 2026 15:01 (owner: hand tracker doesn't load well): fetch its files quietly a few seconds after the app opens, so they're
-// already on the phone (kept by the service worker) when AR starts
-setTimeout(() => { if (landmarker) return; [MP + "/vision_bundle.mjs", MP + "/wasm/vision_wasm_internal.js", MP + "/wasm/vision_wasm_internal.wasm", MODEL].forEach((u) => fetch(u).catch(() => {})); }, 3000);
+// already on the phone (kept by the service worker) when AR starts. 15:16: off again (owner: phone laggy), the cache alone stays
+if (false) setTimeout(() => { if (landmarker) return; [MP + "/vision_bundle.mjs", MP + "/wasm/vision_wasm_internal.js", MP + "/wasm/vision_wasm_internal.wasm", MODEL].forEach((u) => fetch(u).catch(() => {})); }, 3000);
 async function loadModel() {
   const { FilesetResolver, HandLandmarker } = await import(MP + "/vision_bundle.mjs");
   const files = await FilesetResolver.forVisionTasks(MP + "/wasm");
