@@ -1560,6 +1560,23 @@ function onCode(txt) {
   const nums = (String(txt).match(/\d{6,}/g) || []).sort((a, b) => b.length - a.length); if (!nums.length) return;
   const hit = slabs.find((s) => { const c = certOf(s); return c.length >= 6 && nums.some((n) => n.includes(c) || (n.length >= 7 && c.includes(n))); });
   if (hit) { selectSlab(hit.id); foundReal(hit, "scan"); return; }
+  // 13 Dec 2026 15:45 (owner: "do the build", faster scans): a barcode on a slab that isn't in the vault is looked up in the
+  // service's memory of every cert read before; a hit shows the market in about a second, with no photo upload. A miss lets
+  // the label read carry on as usual (it no longer stops at a bare "cert … not in your vault" card).
+  const n = nums[0]; if (certTried.has(n)) return; certTried.add(n); certLookup(n); return;
+}
+const certTried = new Set();
+async function certLookup(n) {
+  try {
+    const ctl = new AbortController(), t = setTimeout(() => ctl.abort(), 3000);
+    const o = await fetch(SCAN_INBOX + "/cert?c=" + n, { signal: ctl.signal }).then((r) => (r.ok ? r.json() : null)).catch(() => null); clearTimeout(t);
+    if (!o || !(o.name) || !realMode || realId || snapping) return;
+    const L = visionL(o); L.cert = n; countScan();
+    setRealText("Found · " + titleCase(L.name) + " · checking…", true);
+    await goMarket({ name: titleCase(L.full || (L.name + (L.set && !L.name.includes(String(L.set).toUpperCase()) ? " " + L.set : ""))), grader: L.grader, grade: L.grade, cert: n, year: L.year, num: L.num, read: readOf(L) });
+  } catch (e) {}
+}
+function certCardOld(nums) {
   const n = nums[0], tmp = { id: "cert-" + n, name: "Slab · cert " + n, builtin: true, info: { grader: "", grade: "", cert: n, pop: [], sales: [], source: "label scan",
     note: "This slab isn't in your vault yet. Check the cert, then add it with photos to get its value, sales and history.",
     links: [["Verify on PSA", "https://www.psacard.com/cert/" + n], ["Verify on CGC", "https://www.cgccards.com/certlookup/" + n + "/"]], addCert: n } };
