@@ -2053,7 +2053,7 @@ function sharpness(src, x, y, w, h) {   // how crisp the label area is (average 
 }
 function labelBox(b, vw, vh) { const x = Math.max(0, b.x - b.w * 0.05), y = Math.max(0, b.y - b.h * 0.04); return { x, y, w: Math.min(vw - x, b.w * 1.1), h: Math.min(vh - y, b.h * 0.3) }; }
 // Claude reads the label from the photo (via the scan service): far more reliable than on-phone text reading
-let visionN = 0, visionWait = 0;   // at most 30 label reads a session, and a pause after a photo with no label
+let visionN = 0, visionWait = 0, visionFull = false;   // at most 30 label reads a session, and a pause after a photo with no label
 /* Free plan: each person gets 3 free scans (Plus and Unlimited come with the store apps; see plans.js) (a scan reads labels with the owner's API). AR is unlimited. The owner's phone has no limit */
 const FREE_SCANS = 3, scansUsed = () => { try { return parseInt(localStorage.getItem("cv.scansUsed") || "0") || 0; } catch (e) { return 0; } };
 let scanCounted = false;
@@ -2069,12 +2069,16 @@ function countScan() {
 }
 async function visionRead(frame, b, vw, vh) {
   if (!OWNER && !scanCounted && scansUsed() >= FREE_SCANS) { scanLimitSheet(); return null; }
-  if (visionN >= (OWNER ? 30 : 12) || performance.now() < visionWait) return null; visionN++;
-  // the whole picture, so the label is read even when the slab isn't lined up with the frame
-  const k = Math.min(1, 1568 / Math.max(vw, vh)), c = cropOf(frame, 0, 0, vw, vh, Math.round(vw * k), false), ctl = new AbortController(), t = setTimeout(() => ctl.abort(), 15000);
+  if (visionN >= (OWNER ? 30 : 20) || performance.now() < visionWait) return null; visionN++;
+  // 13 Dec 2026 15:02 (owner: "scans too slow, I need it instant"): the slab's frame and a margin around it go first (a far smaller
+  // picture, so it uploads and reads faster); after a miss, the whole picture, so a slab that isn't lined up is still read
+  let c; if (!visionFull) { const x0 = Math.max(0, b.x - b.w * 0.2), y0 = Math.max(0, b.y - b.h * 0.12), x1 = Math.min(vw, b.x + b.w * 1.2), y1 = Math.min(vh, b.y + b.h * 0.7); c = cropOf(frame, x0, y0, x1 - x0, y1 - y0, Math.min(1100, Math.round(x1 - x0)), false); }
+  else { const k = Math.min(1, 1400 / Math.max(vw, vh)); c = cropOf(frame, 0, 0, vw, vh, Math.round(vw * k), false); }
+  const wasFull = visionFull; visionFull = !visionFull;
+  const ctl = new AbortController(), t = setTimeout(() => ctl.abort(), 15000);
   try {
     const r = await fetch(SCAN_INBOX + "/read", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ img: c.toDataURL("image/jpeg", 0.8) }), signal: ctl.signal });
-    if (!r.ok) { visionWait = performance.now() + 20000; return null; } const o = await r.json(); if (o && o.none) visionWait = performance.now() + 2500;
+    if (!r.ok) { visionWait = performance.now() + 20000; return null; } const o = await r.json(); if (o && o.none && wasFull) visionWait = performance.now() + 2500; if (o && !o.none && (o.name || o.cert)) visionFull = wasFull;   // keep what worked
     if (o && !o.error && !o.none && (o.name || o.cert)) countScan();   // a free scan is used only when a slab is actually read, not when the camera opens
     return o && !o.error ? o : null;
   } catch (e) { return null; } finally { clearTimeout(t); }
@@ -2137,7 +2141,7 @@ function voteCert(a) {   // the number most looks agree on; failing that, digit 
 }
 function voteText(a) { const n = {}; a.forEach((t) => { const k = String(t).toUpperCase().replace(/\s+/g, " ").trim(); n[k] = (n[k] || 0) + 1; }); const top = Object.keys(n).sort((p, q) => n[q] - n[p] || q.length - p.length)[0]; return a.find((t) => String(t).toUpperCase().replace(/\s+/g, " ").trim() === top) || a[0]; }
 async function autoScan(now) {
-  if (!realMode || realId || snapping || autoBusy || now - autoT < 1200 || !video.videoWidth || video.readyState < 2) return;
+  if (!realMode || realId || snapping || autoBusy || now - autoT < 600 || !video.videoWidth || video.readyState < 2) return;
   autoT = now; autoBusy = true;
   try {
     const b = videoBox(), lb = labelBox(b, video.videoWidth, video.videoHeight);
@@ -2150,9 +2154,9 @@ async function autoScan(now) {
     if (!realMode || realId || snapping) return;
     const L = r.L; let known = vaultMatch(L);
     if (!known && L.vision && !L.barcodeRead && L.cert && L.grade && L.name) {
-      setRealText("Reading the label again to be sure…", false);
+      
       const seen = [L.cert], names = [L.full || L.name];
-      for (let i = 0; i < 1 && realMode && !realId && !snapping; i++) {   // 13 Dec 14:58 (owner: too slow): one more look, not two
+      for (let i = 0; i < 0 && realMode && !realId && !snapping; i++) {   // 13 Dec 15:02 (owner: "I need it instant"): no extra looks, the market shows at once
         const x = (await readFrameLabel(false)).L; if (x.barcodeRead && x.cert) { L.cert = x.cert; L.barcodeRead = x.barcodeRead; seen.length = 0; break; }
         if (x.cert) seen.push(x.cert); if (x.full || x.name) names.push(x.full || x.name);
         if (seen.length >= 2 && seen.filter((c) => c === seen[seen.length - 1]).length >= 2) break;   // two looks agree
