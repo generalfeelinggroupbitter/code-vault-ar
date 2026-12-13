@@ -2355,6 +2355,11 @@ function drawDetail() {   // the details card: dark glass, the number first, pri
   const shortG = (g) => String(g || "").replace(/GEM\s*M(IN)?T|MINT\+?|NM-MT|NM\/MINT|EX\/NM|EX\+?|NM\+?|VG[ -]?EX|EXCELLENT\+?/gi, "").replace(/AUTHENTIC/i, "AU").replace(/\s+/g, " ").trim();
   const sd = (t) => { t = String(t); const m = /^\d{4}-\d{2}$/.test(t), x = new Date((m ? t + "-01" : t) + "T00:00:00"); return isNaN(x) ? t : x.toLocaleDateString("en-GB", m ? { month: "short", year: "2-digit" } : { day: "numeric", month: "short", year: "2-digit" }); };
   const site = (v) => String(v || "").replace(/\s*\(.*\)/, "").replace(/ sold data| Collect/g, "").trim();
+  // 13 Dec 2026 19:19, step 4 of the owner's plan (claude/sales-links-plan.md, 9 Dec): the seller's name opens the page where the sale
+  // happened (with a small ↗). A sale without its own link opens the card's Alt sales page; a private / verified sale stays plain text.
+  const saleUrl = (q) => { if (q.url) return q.url; if (/private|verified|owner/i.test(String(q.v || ""))) return "";
+    const src = String((infoData && infoData.data && infoData.data.source) || (infoSlab && infoSlab.info && infoSlab.info.source) || ""), m = src.match(/https:\/\/alt\.xyz\/\S+/);
+    return m ? m[0].replace(/[·,;)]+$/, "") : ""; };
   const myG = shortG(data.grader + " " + data.grade) || "Slab";
   const sales = (data.sales || []).filter((x) => x.usd > 0 && !x.x).sort((p, q) => (p.d < q.d ? 1 : -1));
   const isMe = (x) => closeness(x.g, data) === 0 && !String(x.g).includes("·"), isSis = (x) => String(x.g).includes("·");
@@ -2379,8 +2384,8 @@ function drawDetail() {   // the details card: dark glass, the number first, pri
   info.append(tabs);
   const body = el("div", "bd"); info.append(body);
   const bars = (list, lab) => { const max = Math.max(...list.map((q) => q.usd), 1);
-    list.forEach((q) => { const l5b = lastFive(data), counts = !l5b || l5b.sales.includes(q), r = el(q.url ? "a" : "div", "v2row" + (isMe(q) && counts && !(mk && /between|since/.test(mk.sub || "")) ? " me" : isMe(q) ? " stale" : "") + (lab ? " wide" : "")); if (q.url) { r.href = q.url; r.target = "_blank"; r.rel = "noopener"; }
-      const mid = el("div", "v2mid"), tr = el("div", "v2track"), fill = el("i"); fill.style.width = Math.max(6, Math.round(q.usd / max * 100)) + "%"; tr.append(fill); mid.append(tr, el("small", "", sd(q.d) + " · " + site(q.v)));
+    list.forEach((q) => { const l5b = lastFive(data), counts = !l5b || l5b.sales.includes(q), r = el(saleUrl(q) ? "a" : "div", "v2row" + (isMe(q) && counts && !(mk && /between|since/.test(mk.sub || "")) ? " me" : isMe(q) ? " stale" : "") + (lab ? " wide" : "")); if (saleUrl(q)) { r.href = saleUrl(q); r.target = "_blank"; r.rel = "noopener"; }
+      const mid = el("div", "v2mid"), tr = el("div", "v2track"), fill = el("i"); fill.style.width = Math.max(6, Math.round(q.usd / max * 100)) + "%"; tr.append(fill); mid.append(tr, el("small", "", sd(q.d) + " · " + site(q.v) + (saleUrl(q) ? " ↗" : "")));
       r.append(el("span", "v2g", lab ? lab(q) : shortG(q.g)), mid, el("b", "", money(q.usd))); body.append(r); }); };
   if (view === "market") {
     const tiles = el("div", "v2tiles"), tile = (k, v) => { const t = el("div", "v2tile"); t.append(el("b", "", v), el("small", "", k)); tiles.append(t); };
@@ -2418,8 +2423,8 @@ function cvLiveView(box, d, name, el, money, myG) {
   const left = (t) => { const ms = new Date(t).getTime() - now; if (!(ms > 0)) return ""; const h = Math.floor(ms / 36e5), m = Math.floor(ms % 36e5 / 6e4); return h >= 48 ? Math.floor(h / 24) + "d left" : h ? h + "h " + m + "m left" : m + "m left"; };
   if (list.length) {
     box.append(el("div", "v2sh", "Live now" + (d.liveAsOf ? " · seen " + new Date(d.liveAsOf).toLocaleString("en-GB", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" }) : "")));
-    list.slice(0, 8).forEach((q) => { const r = el(q.url ? "a" : "div", "v2row live" + (String(q.g || "").toLowerCase() === String(myG || "").toLowerCase() ? " me" : "")); if (q.url) { r.href = q.url; r.target = "_blank"; r.rel = "noopener"; }
-      const mid = el("div", "v2mid"); mid.append(el("small", "", [q.site || q.v || "", q.bids != null ? q.bids + " bids" : "", q.ends ? left(q.ends) : ""].filter(Boolean).join(" · ")));
+    list.slice(0, 8).forEach((q) => { const r = el(saleUrl(q) ? "a" : "div", "v2row live" + (String(q.g || "").toLowerCase() === String(myG || "").toLowerCase() ? " me" : "")); if (saleUrl(q)) { r.href = saleUrl(q); r.target = "_blank"; r.rel = "noopener"; }
+      const mid = el("div", "v2mid"); mid.append(el("small", "", [(q.site || q.v || "") + (saleUrl(q) ? " ↗" : ""), q.bids != null ? q.bids + " bids" : "", q.ends ? left(q.ends) : ""].filter(Boolean).join(" · ")));
       r.append(el("span", "v2g", q.g || ""), mid, el("b", "", q.bid ? money(q.bid) : q.usd ? money(q.usd) : "Bid")); box.append(r); });
   } else {
     const me = (String(d.grader || "") + " " + String(d.grade || "")).trim().toLowerCase(), last = (d.sales || []).filter((x) => x && x.usd > 0 && !x.x && String(x.g).trim().toLowerCase() === me).sort((p, q) => String(q.d).localeCompare(String(p.d)))[0];

@@ -2613,6 +2613,10 @@ function cvDetail() {   // the details card: dark, visual. Price bars by grade (
   const sd = (t) => { t = String(t); const m = /^\d{4}-\d{2}$/.test(t), x = new Date((m ? t + "-01" : t) + "T00:00:00"); return isNaN(x) ? t : x.toLocaleDateString("en-GB", m ? { month: "short", year: "2-digit" } : { day: "numeric", month: "short", year: "2-digit" }); };
   const site = (v) => String(v || "").replace(/\s*\(.*\)/, "").replace(/ sold data| Collect/g, "").trim();
   const myG = shortG(d.grader + " " + d.grade), me = (d.grader + " " + d.grade).toLowerCase(), my = cvNum(d.grade);
+  // 13 Dec 2026 19:19, step 4 of the owner's plan (claude/sales-links-plan.md): the seller's name opens the sale's page (↗); a sale
+  // without its own link opens the card's Alt sales page; a private / verified sale stays plain text
+  const saleUrl = (q) => { if (q.url) return q.url; if (/private|verified|owner/i.test(String(q.v || ""))) return "";
+    const m = String([].concat(d.sources || [], d.source || [], d.info && d.info.source || []).join(" ")).match(/https:\/\/alt\.xyz\/\S+/); return m ? m[0].replace(/[·,;)]+$/, "") : ""; };
   const sales = (d.sales || []).filter((x) => x.usd > 0 && x.x !== "outlier").sort((p, q) => (p.d < q.d ? 1 : -1));
   const isMe = (x) => String(x.g).toLowerCase() === me, isSis = (x) => String(x.g).includes("·");
   const mineS = sales.filter(isMe), sis = sales.filter(isSis);
@@ -2643,9 +2647,9 @@ function cvDetail() {   // the details card: dark, visual. Price bars by grade (
     const max = Math.max(...list.map((q) => q.usd), 1);
     list.forEach((q) => {
       const tms = (v) => new Date(String(v).length === 7 ? v + "-15" : v).getTime(), stale = isMe(q) && mineS.length && (!!(est && est.br) || tms(mineS[0].d) - tms(q.d) > 365 * 864e5 || mineS.filter((z) => !(tms(mineS[0].d) - tms(z.d) > 365 * 864e5)).indexOf(q) >= 5);
-      const r = el(q.url ? "a" : "div", "v2row" + (isMe(q) && !stale ? " me" : "") + (stale ? " stale" : "") + (lab ? " wide" : "")); if (q.url) { r.href = q.url; r.target = "_blank"; r.rel = "noopener"; }
+      const r = el(saleUrl(q) ? "a" : "div", "v2row" + (isMe(q) && !stale ? " me" : "") + (stale ? " stale" : "") + (lab ? " wide" : "")); if (saleUrl(q)) { r.href = saleUrl(q); r.target = "_blank"; r.rel = "noopener"; }
       const mid = el("div", "v2mid"), tr = el("div", "v2track"), fill = el("i"); fill.style.width = Math.max(6, Math.round(q.usd / max * 100)) + "%"; tr.append(fill);
-      mid.append(tr, el("small", "", sd(q.d) + " · " + site(q.v)));
+      mid.append(tr, el("small", "", sd(q.d) + " · " + site(q.v) + (saleUrl(q) ? " ↗" : "")));
       r.append(el("span", "v2g", lab ? lab(q) : shortG(q.g)), mid, el("b", "", cvMoney(q.usd))); bd.append(r);
     });
   };
