@@ -778,7 +778,7 @@ const VERT = `varying vec2 vUv; varying vec3 vN;
 void main(){ vUv = uv; vN = normalize(normalMatrix * normal); gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }`;
 // The vault's foils, ported from Code Vault: Spectratech, cosmos, galaxy, etched full art, disco, Neo confetti.
 // Each only where the foil map says (the background), so the Pokémon stays clean.
-const FRAG = `uniform sampler2D map; uniform sampler2D mask; uniform vec4 art; uniform float holo; uniform float useMask; uniform float time; uniform int pattern; uniform float flipU; uniform vec2 tiltOff; uniform int hmode; uniform vec4 cardR;
+const FRAG = `uniform float realF; uniform sampler2D map; uniform sampler2D mask; uniform vec4 art; uniform float holo; uniform float useMask; uniform float time; uniform int pattern; uniform float flipU; uniform vec2 tiltOff; uniform int hmode; uniform vec4 cardR;
 varying vec2 vUv; varying vec3 vN;
 float hash(vec2 p){ return fract(sin(dot(p, vec2(127.1, 311.7))) * 43758.5453); }
 float noise(vec2 p){ vec2 i = floor(p), f = fract(p); f = f*f*(3.0-2.0*f);
@@ -829,6 +829,17 @@ void main(){
   if (holo > 0.0 && inA > 0.0) {
     vec2 q = (p - art.xy) / (art.zw - art.xy);
     float m = (useMask > 0.5 && hmode < 2) ? texture2D(mask, q).r : 1.0;
+    // 13 Dec 2026 16:26 (owner: "follow the exact holo pattern of the card"): the rainbow follows the card's REAL foil, read from its
+    // own scan. Foil texture (starlight specks, cosmos dots, swirls, etched lines) shows up as fine detail in the photo; flat print
+    // doesn't. Where the scan has that fine detail the shine is full, where it's flat it's faint, so each card shimmers in its own pattern.
+    if (realF > 0.5) {
+      const vec3 W = vec3(0.299, 0.587, 0.114); vec2 o = vec2(1.6 / 1100.0, 1.6 / 1800.0);
+      float l0 = dot(base, W);
+      float l1 = 0.25 * (dot(texture2D(map, uvx + vec2(o.x, 0.0)).rgb, W) + dot(texture2D(map, uvx - vec2(o.x, 0.0)).rgb, W) + dot(texture2D(map, uvx + vec2(0.0, o.y)).rgb, W) + dot(texture2D(map, uvx - vec2(0.0, o.y)).rgb, W));
+      float l2 = 0.25 * (dot(texture2D(map, uvx + o * 2.5).rgb, W) + dot(texture2D(map, uvx - o * 2.5).rgb, W) + dot(texture2D(map, uvx + vec2(o.x, -o.y) * 2.5).rgb, W) + dot(texture2D(map, uvx + vec2(-o.x, o.y) * 2.5).rgb, W));
+      float det = abs(l0 - l1) + 0.6 * abs(l0 - l2);
+      m *= mix(0.2, 1.2, smoothstep(0.015, 0.085, det));
+    }
     float phase = p.x*1.1 + p.y*1.8 + tv.x*2.4 - tv.y*1.7;
     if (pattern == 14) {          // UV Spectratech: hammered grain under one broad rainbow
       float g = noise(p * vec2(150.0, 250.0)), g2 = noise(p * vec2(430.0, 700.0) + 3.1);
@@ -924,7 +935,7 @@ void main(){
 const loader = new THREE.TextureLoader();
 const whiteTex = new THREE.DataTexture(new Uint8Array([255, 255, 255, 255]), 1, 1); whiteTex.needsUpdate = true;
 const faceMat = () => new THREE.ShaderMaterial({ vertexShader: VERT, fragmentShader: FRAG, side: THREE.DoubleSide,
-  uniforms: { hmode: { value: 1 }, cardR: { value: new THREE.Vector4(0, 0, 1, 1) }, map: { value: null }, mask: { value: whiteTex }, art: { value: new THREE.Vector4(0, 0, 0, 0) }, holo: { value: 0 }, useMask: { value: 0 }, time: { value: 0 }, pattern: { value: 0 }, flipU: { value: 0 }, tiltOff: { value: new THREE.Vector2() } } });
+  uniforms: { realF: { value: 1 }, hmode: { value: 1 }, cardR: { value: new THREE.Vector4(0, 0, 1, 1) }, map: { value: null }, mask: { value: whiteTex }, art: { value: new THREE.Vector4(0, 0, 0, 0) }, holo: { value: 0 }, useMask: { value: 0 }, time: { value: 0 }, pattern: { value: 0 }, flipU: { value: 0 }, tiltOff: { value: new THREE.Vector2() } } });
 const frontMat = faceMat(), backMat = faceMat();
 const edgeMat = new THREE.MeshBasicMaterial({ color: 0xdfe8ff, transparent: true, opacity: 0.45 });
 const slab = new THREE.Group(); slab.visible = false; scene.add(slab);
