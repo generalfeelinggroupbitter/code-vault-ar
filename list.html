@@ -196,7 +196,7 @@ async function readPhoto(blob) {   // the label read from a slab photo: { name, 
   if (o) { if (!OWNER) { try { localStorage.setItem("cv.scansUsed", String(scansUsed() + 1)); } catch (e) {} } return o; } return null;
 }
 const cleanGrade = (g) => { const m = String(g || "").match(/(pristine\s*)?\d+(\.5)?\s*$/i); return m ? m[0].trim() : String(g || "").trim(); };
-const textOf = (o) => [o.year, o.set, o.name, o.num, ...(o.lines || [])].filter(Boolean).join(" ");
+const textOf = (o) => [o.year, o.set, o.name, o.num, o.desc, ...(o.lines || [])].filter(Boolean).join(" ");
 async function addRead(o, blob, over) {   // find the comps for a read label and put the slab on the list
   const cert = String(o.cert || o.barcode || "").replace(/\D/g, ""), found = await dbFind(textOf(o), cert), photo = blob ? await L.thumb(URL.createObjectURL(blob)) : "";
   let grader = String(o.grader || "").toUpperCase().trim(), grade = cleanGrade(o.grade); if (found && found.certGrade) { const m = String(found.certGrade).match(/^(\S+)\s+(.+)$/); if (m) { grader = m[1]; grade = m[2]; } }

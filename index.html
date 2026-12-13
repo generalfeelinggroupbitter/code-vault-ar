@@ -2126,7 +2126,7 @@ function visionL(o) {
   Object.assign(L, { grader: String(o.grader || "").toUpperCase().trim(), grade: /auth|^au$/i.test(g) ? "AU" : g.replace(/^[A-Z\/\- ]*?(?=(pristine\s*)?\d)/i, "").trim(), cert: String(o.cert || "").replace(/\D/g, ""),
     name: String(o.name || "").toUpperCase().trim(), year: String(o.year || "").replace(/\D/g, "").slice(0, 4), num: String(o.num || "").replace(/^#/, "").trim(), set: String(o.set || "").trim(),
     text: [o.year, o.set, o.name, o.num].filter(Boolean).join(" ").toUpperCase(), vision: true,
-    lines: Array.isArray(o.lines) ? o.lines.map((x) => String(x).trim()).filter(Boolean).slice(0, 12) : [], barcode: String(o.barcode || "").replace(/\D/g, "") });
+    lines: Array.isArray(o.lines) ? o.lines.map((x) => String(x).trim()).filter(Boolean).slice(0, 12) : o.desc ? [String(o.desc).trim()] : [], barcode: String(o.barcode || "").replace(/\D/g, "") });
   // the card's full description: every line on the label except the grader, grade words and numbers, and the cert
   const skip = /^(PSA|CGC|BGS|SGC|TAG|ACE|BECKETT|CERTIFIED GUARANTY COMPANY|PROFESSIONAL SPORTS AUTHENTICATOR|(GEM\s*M(IN)?T|MINT|NM-MT|NM|EX-MT|EX\/NM|EX|VG-EX|VG|GOOD|FAIR|POOR|PRISTINE|PERFECT|AUTHENTIC|AU)\s*\+?\s*(10|\d(\.5)?)?|\d+(\.5)?|\d{7,12})$/i;
   const desc = L.lines.filter((t) => !skip.test(t.trim())).join(" ").replace(/\s+/g, " ").trim();
