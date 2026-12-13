@@ -3039,6 +3039,7 @@ let lastVT = -1, wasHand = false, lastHandAt = 0; const t0 = performance.now();
 function loop(now) {
   requestAnimationFrame(loop);
   const t = (now - t0) / 1000;
+  if (!realMode && !landmarker && !window.cvModelStarted && window.cvStartModel) cvStartModel();   // 15:56 fix: AR always loads the hand tracker (it never started when you came from Scans)
   if (fitting) handT.at = now;   // frozen on your hand while you fit it
   else if (!realMode && landmarker && video.readyState >= 2 && video.currentTime !== lastVT && now - lastHandAt > 30) {   // no hand finding while scanning a real slab; at most ~30 a second
     lastHandAt = now;
