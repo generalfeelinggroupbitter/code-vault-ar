@@ -139,7 +139,12 @@ function setFoil(f, key, area, how) {
   return changed;
 }
 window.CVResolveFoil = async function (foil, opts) {
-  const f = foil && foil.front; if (!f || !f.auto || f.resolved === "db") return false;
+  const f = foil && foil.front; if (!f || !f.auto) return false;
+  // 13 Dec 2026 16:35 (owner: his "UV Coated Spectratech Foil" test print showed cosmos holo): when the label itself names the foil,
+  // the label wins over the database and the internet, and a slab that was given another foil before is put right.
+  const named = foilFromLabel((opts && opts.label) || "");
+  if (named && PATTERN_KEYS[named.pattern]) { const key = PATTERN_KEYS[named.pattern], ch = key !== f.pattern || (named.mode || 1) !== f.mode; f.pattern = key; f.patternIndex = named.pattern; f.mode = named.mode || 1; f.resolved = "label"; if (f.card) f.rect = artWindow(f.card, f.layout); return ch; }
+  if (f.resolved === "db") return false;
   const o = opts || {}, once = (window.__cvFoilAsked = window.__cvFoilAsked || new Set()), k = o.key || o.label;
   if (once.has(k)) return false; once.add(k);
   if (f.resolved) {   // 9 Dec 17:30 (owner's Dark Gyarados): a slab whose foil came from the web or the era rule takes the database's foil once the database has one

@@ -838,7 +838,7 @@ void main(){
       float l1 = 0.25 * (dot(texture2D(map, uvx + vec2(o.x, 0.0)).rgb, W) + dot(texture2D(map, uvx - vec2(o.x, 0.0)).rgb, W) + dot(texture2D(map, uvx + vec2(0.0, o.y)).rgb, W) + dot(texture2D(map, uvx - vec2(0.0, o.y)).rgb, W));
       float l2 = 0.25 * (dot(texture2D(map, uvx + o * 2.5).rgb, W) + dot(texture2D(map, uvx - o * 2.5).rgb, W) + dot(texture2D(map, uvx + vec2(o.x, -o.y) * 2.5).rgb, W) + dot(texture2D(map, uvx + vec2(-o.x, o.y) * 2.5).rgb, W));
       float det = abs(l0 - l1) + 0.6 * abs(l0 - l2);
-      m *= mix(0.2, 1.2, smoothstep(0.015, 0.085, det));
+      m *= mix(0.6, 1.15, smoothstep(0.012, 0.07, det));   // 16:35 (owner: too little shine): flat foil areas keep most of their shine
     }
     float phase = p.x*1.1 + p.y*1.8 + tv.x*2.4 - tv.y*1.7;
     if (pattern == 14) {          // UV Spectratech: hammered grain under one broad rainbow
