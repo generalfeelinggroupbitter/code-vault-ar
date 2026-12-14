@@ -22,21 +22,22 @@ async function whoIs(req, env) {
   await env.SCANS.put("tok:" + d, uid || "-", { expirationTtl: 600 });
   return uid;
 }
-async function overLimit(env, uid, kind) {
+async function overLimit(env, uid, kind, ctx) {
   const k = "u:" + uid + ":" + kind + ":" + new Date().toISOString().slice(0, 10), n = parseInt((await env.SCANS.get(k)) || "0");
   if (n >= PER_USER[kind]) return true;
-  await env.SCANS.put(k, String(n + 1), { expirationTtl: 172800 }); return false;
+  // 14 Dec 2026 (owner: "faster scanner"): the count is saved after the answer goes back, not before (a save to the store took ~0.1-0.3 s each)
+  const save = env.SCANS.put(k, String(n + 1), { expirationTtl: 172800 }); if (ctx) ctx.waitUntil(save); else await save; return false;
 }
 const FIELDS = ["key", "name", "grader", "grade", "cert", "year", "num"];
 const MODEL = "claude-haiku-5-5";
 const FOIL_MODEL = "claude-sonnet-5-5";   // naming a foil from its texture needs a sharper eye than reading a label
 
 export default {
-  async fetch(req, env) {
+  async fetch(req, env, ctx) {
     const url = new URL(req.url);
     const cors = { "Access-Control-Allow-Origin": ORIGIN, "Access-Control-Allow-Methods": "GET, POST, OPTIONS", "Access-Control-Allow-Headers": "content-type, authorization" };
     const json = (o, status) => new Response(JSON.stringify(o), { status: status || 200, headers: { ...cors, "content-type": "application/json", "Cache-Control": "no-store" } });
-    if (req.method === "OPTIONS") return new Response(null, { headers: cors });
+    if (req.method === "OPTIONS") return new Response(null, { headers: { ...cors, "Access-Control-Max-Age": "86400" } });   // 14 Dec 2026: the phone asks "may I send this?" once a day instead of before every label read
 
     if (url.pathname === "/queue") return json({ error: "gone" }, 404);
     let uid = null;
@@ -44,7 +45,7 @@ export default {
       uid = await whoIs(req, env);
       if (!uid && Date.now() > REQUIRE_AFTER) return json({ error: "sign in first" }, 401);
       const kind = url.pathname.slice(1);
-      if (uid && (await overLimit(env, uid, kind))) return json({ error: "daily limit" }, 429);
+      if (uid && (await overLimit(env, uid, kind, ctx))) return json({ error: "daily limit" }, 429);
     }
 
     if (url.pathname === "/scan" && req.method === "POST") {
@@ -60,7 +61,7 @@ export default {
     }
 
 
-    if ((url.pathname === "/read" || url.pathname === "/check" || url.pathname === "/foil") && req.headers.get("Origin") !== ORIGIN) return json({ error: "not allowed" }, 403); if (url.pathname === "/cert") { const c = (url.searchParams.get("c") || "").replace(/\D/g, ""); const v = c.length >= 6 ? await env.SCANS.get("cert:" + c) : null; return json(v ? JSON.parse(v) : {}); } if (url.pathname === "/usage") { const d = new Date().toISOString().slice(0, 10); return json({ day: d, reads: parseInt((await env.SCANS.get("readn:" + d)) || "0"), checks: parseInt((await env.SCANS.get("checkn:" + d)) || "0") }); } if (url.pathname === "/read" && req.method === "POST") { const t = await req.text(); if (t.length > 1500000) return json({ error: "too big" }, 413); let b; try { b = JSON.parse(t); } catch (e) { return json({ error: "bad json" }, 400); } const img = String(b.img || "").replace(/^data:image\/\w+;base64,/, ""); if (!img || !env.ANTHROPIC_API_KEY) return json({ error: "no image" }, 400); const day = "readn:" + new Date().toISOString().slice(0, 10), n = parseInt((await env.SCANS.get(day)) || "0"); if (n >= 50000) return json({ error: "daily limit" }, 429); await env.SCANS.put(day, String(n + 1), { expirationTtl: 172800 }); const r = await fetch("https://api.anthropic.com/v1/messages", { method: "POST", headers: { "x-api-key": env.ANTHROPIC_API_KEY, "anthropic-version": "2023-06-01", "content-type": "application/json" }, body: JSON.stringify({ model: MODEL, max_tokens: 300, messages: [{ role: "user", content: [{ type: "image", source: { type: "base64", media_type: "image/jpeg", data: img } }, { type: "text", text: 'This photo should show the label of a graded trading card slab (PSA, CGC, BGS, SGC, TAG or similar). Read the label exactly. Reply with ONLY a JSON object: {"grader":"PSA","grade":"10","cert":"digits only","name":"card name as printed","year":"","set":"","num":"card number","lang":"","desc":"the card description printed on the label, as one line"}. For grade give the number only (for example 9.5 or Pristine 10); an Authentic grade is AU. Use "" for anything you cannot read clearly. If no slab label is visible, reply {"none":true}.' }] }] }) }); const j = await r.json(); if (!r.ok) return json({ error: (j.error && j.error.message) || "API error" }, 502); const out = ((j.content || []).find((c) => c.type === "text") || {}).text || ""; const m = out.match(/\{[\s\S]*\}/); let o = {}; try { o = m ? JSON.parse(m[0]) : {}; } catch (e) {} const cc = String(o.cert || "").replace(/\D/g, ""); if (!o.none && o.name && cc.length >= 6) await env.SCANS.put("cert:" + cc, JSON.stringify(o), { expirationTtl: 31536000 }); return json(o); }
+    if ((url.pathname === "/read" || url.pathname === "/check" || url.pathname === "/foil") && req.headers.get("Origin") !== ORIGIN) return json({ error: "not allowed" }, 403); if (url.pathname === "/cert") { const c = (url.searchParams.get("c") || "").replace(/\D/g, ""); const v = c.length >= 6 ? await env.SCANS.get("cert:" + c) : null; return json(v ? JSON.parse(v) : {}); } if (url.pathname === "/usage") { const d = new Date().toISOString().slice(0, 10); return json({ day: d, reads: parseInt((await env.SCANS.get("readn:" + d)) || "0"), checks: parseInt((await env.SCANS.get("checkn:" + d)) || "0") }); } if (url.pathname === "/read" && req.method === "POST") { const t = await req.text(); if (t.length > 1500000) return json({ error: "too big" }, 413); let b; try { b = JSON.parse(t); } catch (e) { return json({ error: "bad json" }, 400); } const img = String(b.img || "").replace(/^data:image\/\w+;base64,/, ""); if (!img || !env.ANTHROPIC_API_KEY) return json({ error: "no image" }, 400); const day = "readn:" + new Date().toISOString().slice(0, 10), n = parseInt((await env.SCANS.get(day)) || "0"); if (n >= 50000) return json({ error: "daily limit" }, 429); ctx.waitUntil(env.SCANS.put(day, String(n + 1), { expirationTtl: 172800 })); const r = await fetch("https://api.anthropic.com/v1/messages", { method: "POST", headers: { "x-api-key": env.ANTHROPIC_API_KEY, "anthropic-version": "2023-06-01", "content-type": "application/json" }, body: JSON.stringify({ model: MODEL, max_tokens: 300, messages: [{ role: "user", content: [{ type: "image", source: { type: "base64", media_type: "image/jpeg", data: img } }, { type: "text", text: 'This photo should show the label of a graded trading card slab (PSA, CGC, BGS, SGC, TAG or similar). Read the label exactly. Reply with ONLY a JSON object: {"grader":"PSA","grade":"10","cert":"digits only","name":"card name as printed","year":"","set":"","num":"card number","lang":"","desc":"the card description printed on the label, as one line"}. For grade give the number only (for example 9.5 or Pristine 10); an Authentic grade is AU. Use "" for anything you cannot read clearly. If no slab label is visible, reply {"none":true}.' }] }] }) }); const j = await r.json(); if (!r.ok) return json({ error: (j.error && j.error.message) || "API error" }, 502); const out = ((j.content || []).find((c) => c.type === "text") || {}).text || ""; const m = out.match(/\{[\s\S]*\}/); let o = {}; try { o = m ? JSON.parse(m[0]) : {}; } catch (e) {} const cc = String(o.cert || "").replace(/\D/g, ""); if (!o.none && o.name && cc.length >= 6) ctx.waitUntil(env.SCANS.put("cert:" + cc, JSON.stringify(o), { expirationTtl: 31536000 })); return json(o); }
 
     if (url.pathname === "/check" && req.method === "GET") {
       const p = {}; for (const k of FIELDS) p[k] = (url.searchParams.get(k) || "").slice(0, 120);

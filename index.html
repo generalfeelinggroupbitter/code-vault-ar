@@ -16,6 +16,7 @@
 if (!location.search) location.replace("case.html");   // the display case is the app's home screen
 if (/[?&]go=(hold|scan|vault|add)/.test(location.search)) document.documentElement.classList.add("direct");   // from the case's buttons: skip the old start page</script>
 <title>code</title>
+<link rel="preconnect" href="https://codevault-scans.generalfeelinggroup.workers.dev" crossorigin>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800;900&display=swap" rel="stylesheet">
@@ -1454,7 +1455,7 @@ $("vsFlip").addEventListener("click", () => { const sc = showcase; if (!sc) retu
 $("vsHold").addEventListener("click", () => { const s = showcase && showcase.s; closeShowcase(false); if (realMode) setReal(false); selectSlab(s.id); closeSheets(); toast("Hold out your hand · " + s.name); if (!$("start").hidden && !$("go").disabled) $("go").click(); });
 
 /* ---------- Real slab mode: hold your own slab, the camera reads its label and the pointers appear around it ---------- */
-let realMode = false, realId = null, scanT = 0, scanBusy = false, bd = null, zx = null, scanLoading = null, frameOn = false;
+let realMode = false, realId = null, scanT = 0, scanBusy = false, bd = null, zx = null, bw = null, scanLoading = null, frameOn = false;
 const scanCv = document.createElement("canvas");
 const GUIDE = /hold your slab|point the camera|bring the label|fill the frame/i;   // alignment tips stay hidden
 function listSlab() { return realId ? (infoSlab && infoSlab.id === realId ? infoSlab : slabs.find((q) => q.id === realId)) : null; }
@@ -1489,7 +1490,7 @@ function placeFrame() {   // no hand in view (or still scanning): pointers ancho
 }
 function setReal(on) {
   if (on && !OWNER && scansUsed() >= FREE_SCANS) { scanLimitSheet(); if (realMode) on = false; else return; }   // out of free scans: stay in AR
-  if (on) { scanCounted = false; visionN = 0; }   // each new scan counts once, on its first label read
+  if (on) { scanCounted = false; visionN = 0; setTimeout(() => { warmAt = 0; warmReader(); }, 0); }   // each new scan counts once, on its first label read; open the line to the label reader now
   realMode = on; realId = null; document.body.classList.toggle("real", on); if ($("slabsTxt")) $("slabsTxt").textContent = on ? "Scans" : "Vault"; $("realClear").hidden = true; syncListBtn(); $("realPick").hidden = false;
   $("mAr").setAttribute("aria-pressed", String(!on)); $("mReal").setAttribute("aria-pressed", String(on));
   $("realBar").hidden = !on; $("flipBtn").hidden = on; showFrame(false); infoTab = null;
@@ -1508,7 +1509,13 @@ function loadScanner() {
   if (scanLoading) return scanLoading;
   return (scanLoading = (async () => {
     if ("BarcodeDetector" in window) { try { const f = await BarcodeDetector.getSupportedFormats(); if (f.includes("code_128")) { bd = new BarcodeDetector({ formats: ["code_128", "code_39", "qr_code", "data_matrix"].filter((x) => f.includes(x)) }); return; } } catch (e) {} }
-    await new Promise((res, rej) => { const sc = document.createElement("script"); sc.src = "https://cdn.jsdelivr.net/npm/@zxing/library@0.21.3/umd/index.min.js"; sc.onload = res; sc.onerror = rej; document.head.append(sc); }).catch(() => {});
+    // 14 Dec 2026 (owner: "a faster scanner"): on iPhone the barcode is read beside the page (barcode-worker.js), so the camera never stutters
+    if (window.Worker) { try { const w = new Worker("barcode-worker.js"); const ok = await new Promise((res) => { const t = setTimeout(() => res(false), 6000); w.onmessage = (e) => { if (e.data && e.data.ready) { clearTimeout(t); res(true); } }; w.onerror = () => { clearTimeout(t); res(false); }; });
+      if (ok) { const wait = new Map(); let n = 0; w.onmessage = (e) => { const f = wait.get(e.data.id); if (f) { wait.delete(e.data.id); f(e.data.text || null); } };
+        bw = (cv) => new Promise((res) => { const id = ++n; let im; try { im = cv.getContext("2d", { willReadFrequently: true }).getImageData(0, 0, cv.width, cv.height); } catch (e) { return res(null); }
+          wait.set(id, res); setTimeout(() => { if (wait.delete(id)) res(null); }, 4000); w.postMessage({ id, w: cv.width, h: cv.height, buf: im.data.buffer }, [im.data.buffer]); });
+        return; } w.terminate(); } catch (e) {} }
+    await new Promise((res, rej) => { const sc = document.createElement("script"); sc.src = "lib/zxing-0.21.3.min.js"; /* our own copy: works offline */ sc.onload = res; sc.onerror = rej; document.head.append(sc); }).catch(() => {});
     const Z = window.ZXing; if (!Z) return;   // the photo match still works without it
     const hints = new Map(); hints.set(Z.DecodeHintType.POSSIBLE_FORMATS, [Z.BarcodeFormat.CODE_128, Z.BarcodeFormat.CODE_39, Z.BarcodeFormat.QR_CODE]); hints.set(Z.DecodeHintType.TRY_HARDER, true);
     const r = new Z.MultiFormatReader(); r.setHints(hints); zx = { Z, r };
@@ -1553,7 +1560,7 @@ async function scanTick(now) {
   scanT = now; scanBusy = true;
   try {
     try { lookMatch(); } catch (e) { /* camera frame not readable yet */ }
-    if (realId || (!bd && !zx)) return;
+    if (realId || (!bd && !zx && !bw)) return;
     // the barcode is on the label at the top of the slab: crop there at full camera resolution and enlarge it, or try the whole slab
     const b = videoBox(), label = (scanFlip ^= 1) === 1, rx = Math.max(0, b.x - b.w * 0.08), rw = Math.min(video.videoWidth - rx, b.w * 1.16);
     const ry = Math.max(0, label ? b.y - b.h * 0.06 : b.y - b.h * 0.05), rh = Math.min(video.videoHeight - ry, label ? b.h * 0.36 : b.h * 1.1);
@@ -1561,8 +1568,7 @@ async function scanTick(now) {
     regionCv.width = Math.max(1, rw * k | 0); regionCv.height = Math.max(1, rh * k | 0);
     const g = regionCv.getContext("2d", { willReadFrequently: true }); g.imageSmoothingQuality = "high"; g.drawImage(video, rx, ry, rw, rh, 0, 0, regionCv.width, regionCv.height);
     let txt = null;
-    if (bd) { const r = await bd.detect(regionCv); if (r.length) txt = r.map((x) => x.rawValue).join(" "); }
-    else { try { txt = zx.r.decode(new zx.Z.BinaryBitmap(new zx.Z.HybridBinarizer(new zx.Z.HTMLCanvasElementLuminanceSource(regionCv)))).getText(); } catch (e) { /* no code in this frame */ } }
+    txt = await readCode(regionCv);
     if (txt && realMode && !realId) onCode(txt);
   } catch (e) {} finally { scanBusy = false; }
 }
@@ -1764,6 +1770,7 @@ async function acquire(s, photo) {
 const loadJS = (src) => new Promise((res, rej) => { const sc = document.createElement("script"); sc.src = src; sc.onload = res; sc.onerror = rej; document.head.append(sc); });
 async function readCode(cv) {
   if (bd) { try { const r = await bd.detect(cv); return r.length ? r.map((x) => x.rawValue).join(" ") : null; } catch (e) { return null; } }
+  if (bw) return bw(cv);
   if (!zx) return null; try { return zx.r.decode(new zx.Z.BinaryBitmap(new zx.Z.HybridBinarizer(new zx.Z.HTMLCanvasElementLuminanceSource(cv)))).getText(); } catch (e) { return null; }
 }
 async function readText(cv, psm) {
@@ -1939,6 +1946,11 @@ function histSave(s, thumb) {
 try { if (/[?&]to=list\b/.test(location.search)) sessionStorage.setItem("cv.toList", "1"); else sessionStorage.removeItem("cv.toList"); } catch (x) {}
 function thumbOf(src, b) { try { const c = document.createElement("canvas"); c.width = 260; c.height = Math.round(260 * b.h / b.w); c.getContext("2d").drawImage(src, b.x, b.y, b.w, b.h, 0, 0, c.width, c.height); return c.toDataURL("image/jpeg", 0.72); } catch (e) { return ""; } }
 const SCAN_INBOX = "https://codevault-scans.generalfeelinggroup.workers.dev";   // the Cloudflare scan inbox (worker/scan-inbox.js)
+// 14 Dec 2026 (owner: "faster scanner"): keep the line to the label reader open while Scans is on screen. A phone drops an idle
+// connection after a little while, and opening a new one on 4G (and the browser's "may I send this?" check) cost up to a second per read.
+let warmAt = 0;
+function warmReader() { if (!realMode || document.hidden || !navigator.onLine || performance.now() - warmAt < 20000) return; warmAt = performance.now(); fetch(SCAN_INBOX + "/cert?c=0", { cache: "no-store" }).catch(() => {}); }
+setInterval(warmReader, 5000);
 async function watchScan(s, L) {
   const note = { key: scanKey(L), name: s.name, grader: L.grader, grade: L.grade, cert: L.cert, year: L.year, num: L.num };
   try { localStorage.setItem("cvar.lastScan", JSON.stringify({ ...note, at: new Date().toISOString() })); } catch (e) {}
@@ -2114,8 +2126,11 @@ async function visionRead(frame, b, vw, vh, force) {
     .then((r) => { if (!r.ok) { refused = true; return null; } return r.json(); }).then((o) => (o && !o.error ? o : null)).catch(() => null);
   const good = (o) => o && !o.none && (o.name || o.cert);
   try {
+    // 14 Dec 2026 (owner: "faster scanner"): a tap sends the whole picture at the same time as the label picture, not after it
+    // failed, so a label outside the guide frame no longer costs a second wait
+    const wholeP = force ? ask(cropOf(frame, 0, 0, vw, vh, Math.round(vw * Math.min(1, 1100 / Math.max(vw, vh))), false).toDataURL("image/jpeg", 0.7)) : null;
     let o = await ask(small);
-    if (!good(o) && !refused && force) { const k = Math.min(1, 1100 / Math.max(vw, vh)); o = await ask(cropOf(frame, 0, 0, vw, vh, Math.round(vw * k), false).toDataURL("image/jpeg", 0.7)); }   // a tap: also try the whole picture
+    if (!good(o) && !refused && wholeP) { const w = await wholeP; if (good(w) || !o) o = w; }
     if (good(o)) { countScan(); return o; }   // a free scan is used only when a slab is actually read
     if (refused) visionWait = performance.now() + 20000; else if (o && o.none) visionWait = performance.now() + 800;
     return o;
@@ -2136,10 +2151,13 @@ function visionL(o) {
 }
 async function readFrameLabel(full, status) {
   const vw = video.videoWidth, vh = video.videoHeight; let frame = null, best = -1;
-  for (let i = 0; i < 4; i++) {   // hands shake: take four looks 90 ms apart and keep the crispest
+  // hands shake: keep the crispest of a few looks. 14 Dec 2026 (owner: "faster scanner"): two looks 60 ms apart (three on a tap),
+  // was four 90 ms apart; the automatic scan has already checked the label is sharp before it gets here
+  const looks = full ? 3 : 2;
+  for (let i = 0; i < looks; i++) {
     const c = document.createElement("canvas"); c.width = vw; c.height = vh; c.getContext("2d").drawImage(video, 0, 0);
     const sc = sharpness(c, vw * 0.2, vh * 0.15, vw * 0.6, vh * 0.5); if (sc > best) { best = sc; frame = c; }
-    if (i < 3) await new Promise((r) => setTimeout(r, 90));
+    if (i < looks - 1) await new Promise((r) => setTimeout(r, 60));
   }
   const b = videoBox(), lb = labelBox(b, vw, vh);
   const label = cropOf(frame, lb.x, lb.y, lb.w, lb.h, 1600, false);
@@ -2147,7 +2165,7 @@ async function readFrameLabel(full, status) {
   // Claude has read the label with its cert, the barcode gets one more second instead of holding everything up
   const codeP = (async () => { loadScanner(); try { await scanLoading; } catch (e) {} return (await readCode(label)) || (await readCode(cropOf(frame, b.x, b.y, b.w, b.h * 0.4, Math.min(1400, b.w * 1.5), false))); })().catch(() => null);
   const v = await visionRead(frame, b, vw, vh, full);
-  const code = v && !v.none && v.cert && v.name ? await Promise.race([codeP, new Promise((ok) => setTimeout(() => ok(null), 1000))]) : await codeP;
+  const code = v && !v.none && v.cert && v.name ? await Promise.race([codeP, new Promise((ok) => setTimeout(() => ok(null), 300))]) : await codeP;   // 14 Dec: 1 s → 0.3 s (the barcode is read beside the page now, so it's usually done already)
   let L;
   if (v && !v.none && (v.name || v.cert)) L = visionL(v);
   else if (v && v.none && !full) L = parseLabel("");   // Claude saw no label: no need to try again on the phone
