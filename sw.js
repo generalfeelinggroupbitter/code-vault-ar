@@ -1,11 +1,11 @@
 // Code Vault app: pages and data open at once from the phone's copy and refresh in the background; live data asked fresh comes from the network; slab photos are kept.
-const V = "cv-app-432", SHELL = ["./", "./index.html", "./case.html", "./hub.html", "./list.html", "./vlist.js", "./config.js", "./modfilter.js", "./sync.js", "./gallery.js", "./social.js", "./foil.js", "./market.js", "./plans.js", "./store.js", "./slabs.json", "./db/index.json", "./manifest.webmanifest", "./icons/code3-icon-192.png", "./icons/code3-apple-touch-icon.png"];
+const V = "cv-app-433", SHELL = ["./", "./index.html", "./case.html", "./hub.html", "./list.html", "./vlist.js", "./config.js", "./modfilter.js", "./sync.js", "./gallery.js", "./social.js", "./foil.js", "./market.js", "./plans.js", "./store.js", "./handkit.js", "./slabs.json", "./db/index.json", "./manifest.webmanifest", "./icons/code3-icon-192.png", "./icons/code3-apple-touch-icon.png"];
 self.addEventListener("install", (e) => { e.waitUntil(caches.open(V).then((c) => c.addAll(SHELL.map((u) => new Request(u, { cache: "reload" })))).then(() => self.skipWaiting())); });   // 9 Dec 21:26 (owner: "I want it immediate"): the new version stores fresh files, never the browser's 10-minute-old copies
 // 9 Dec 09:10 (owner: "laggy again"): a new version used to throw away the phone's whole copy (every slab photo and data file),
 // so each release made every page download again. Now the new version carries the old copies over (they still refresh in the background).
 async function carry() {
   const nc = await caches.open(V);
-  for (const k of await caches.keys()) { if (k === V || k.startsWith("cv-mp-")) continue;
+  for (const k of await caches.keys()) { if (k === V || k.startsWith("cv-mp-")) continue;   // the old hand tracker store: handkit.js moves it over, then removes it
     try { const oc = await caches.open(k); for (const req of await oc.keys()) { if (!(await nc.match(req))) { const r = await oc.match(req); if (r) await nc.put(req, r); } } } catch (e) {}
     await caches.delete(k); }
 }
@@ -18,8 +18,8 @@ async function trim(c) {   // keep the newest 160 files; older ones are dropped 
 }
 self.addEventListener("fetch", (e) => {
   const u = new URL(e.request.url); if (e.request.method !== "GET" || u.origin !== location.origin) return;   // the comps service and libraries go straight to the network
-  // 13 Dec 16:08: the hand tracker's files (fixed version, ~17 MB, served from our own site) are kept after the first download and never fetched again
-  if (/\/vendor\/mp\//.test(u.pathname)) { e.respondWith(caches.open("cv-mp-0.10.14").then(async (c) => { const hit = await c.match(u.pathname); if (hit) return hit; const r = await fetch(e.request); if (r.ok && r.status === 200) c.put(u.pathname, r.clone()); return r; })); return; }
+  // 14 Dec: the hand tracker's files (~17 MB) are kept by the page itself (handkit.js, IndexedDB), so they pass straight through here
+  if (/\/vendor\/mp\//.test(u.pathname)) return;
   const img = /\.(jpe?g|png|webp)$/i.test(u.pathname);
   const key = u.origin + u.pathname;   // one stored copy per file, whatever the ?query
   if (img) { e.respondWith(caches.open(V).then(async (c) => { const hit = await c.match(key); const net = fetch(e.request).then((r) => { if (r.ok) { c.put(key, r.clone()).then(() => trim(c)); } return r; }).catch(() => hit); return hit || net; })); return; }
