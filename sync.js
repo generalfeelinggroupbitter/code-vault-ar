@@ -173,3 +173,28 @@
     else location.href = u.href;   // the app hands other sites to Safari
   }, true);
 })();
+
+// 15 Dec 2026 01:08 (owner OK): notifications. In the iPhone app, once you're signed in, the app asks iOS once for permission and
+// saves this phone's notification address (token) to your account, so Code Vault can tell you about messages, price alerts and giveaways.
+(function () {
+  const C = window.Capacitor; if (!(C && C.isNativePlatform && C.isNativePlatform())) return;
+  const P = C.Plugins && C.Plugins.PushNotifications; if (!P) return;   // needs app version 1.0.2 or later
+  const SB = window.CV_SUPABASE; if (!SB) return;
+  let saved = false;
+  P.addListener("registration", async (t) => {
+    try {
+      const a = window.cvSession ? await window.cvSession() : null; if (!a || !t || !t.value || saved) return;
+      const uid = a.uid || JSON.parse(atob(a.access_token.split(".")[1].replace(/-/g, "+").replace(/_/g, "/"))).sub;
+      await fetch(SB.url + "/rest/v1/push_tokens?on_conflict=token", { method: "POST", headers: { apikey: SB.key, Authorization: "Bearer " + a.access_token, "content-type": "application/json", Prefer: "resolution=merge-duplicates" },
+        body: JSON.stringify({ token: t.value, user_id: uid, platform: "ios", updated_at: new Date().toISOString() }) });
+      saved = true;
+    } catch (e) {}
+  });
+  setTimeout(async () => {
+    try {
+      const a = window.cvSession ? await window.cvSession() : null; if (!a) return;   // only for signed-in people
+      let st = await P.checkPermissions(); if (st.receive === "prompt") st = await P.requestPermissions();
+      if (st.receive === "granted") await P.register();
+    } catch (e) {}
+  }, 4000);
+})();

@@ -660,3 +660,18 @@ drop policy if exists "posts are public" on public.posts;
 drop policy if exists "posts you may see" on public.posts;
 create policy "posts you may see" on public.posts for select using (public.can_see_vault(user_id));
 notify pgrst, 'reload schema';
+
+-- ===== 20. (15 Dec 2026) Notifications: each phone's notification address (owner OK 01:08) =====
+-- The app saves it after the person says yes to notifications. Only the person can add or see their own; the sender
+-- (a Cloudflare worker with the service key) reads them to send.
+create table if not exists public.push_tokens (
+  token text primary key,
+  user_id uuid not null references auth.users(id) on delete cascade,
+  platform text not null default 'ios' check (platform in ('ios', 'android')),
+  updated_at timestamptz not null default now()
+);
+alter table public.push_tokens enable row level security;
+drop policy if exists "own push tokens" on public.push_tokens;
+create policy "own push tokens" on public.push_tokens for all to authenticated using (user_id = auth.uid()) with check (user_id = auth.uid());
+grant select, insert, update, delete on public.push_tokens to authenticated;
+notify pgrst, 'reload schema';
