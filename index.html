@@ -562,7 +562,7 @@ input, textarea, select { font-size: 16px !important; }
 .listhint { position: fixed; left: 50%; transform: translateX(-50%); bottom: calc(196px + env(safe-area-inset-bottom)); z-index: 40; padding: 8px 14px; border-radius: 999px; background: #ffd34d; color: #111; font: 700 14px/1.2 system-ui, sans-serif; box-shadow: 0 4px 14px rgba(0,0,0,.35); pointer-events: none; white-space: nowrap; } .listhint.done { background: #2ecc71; color: #fff; pointer-events: auto; cursor: pointer; } .listhint[hidden] { display: none; } #realList { display: none !important; }   /* 13 Dec 14:14 owner: remove the Add tab at the top; the shutter does it */
 .trialpop { position: fixed; inset: 0; z-index: 200; background: rgba(0,0,0,.6); display: flex; align-items: center; justify-content: center; padding: 20px; } .trialpop .tp { background: #15161c; color: #fff; border-radius: 22px; padding: 24px 22px 16px; max-width: 340px; width: 100%; text-align: center; font-family: system-ui, sans-serif; box-shadow: 0 10px 40px rgba(0,0,0,.5); border: 1px solid #ffd34d55; } .trialpop .tpe { font-size: 34px; } .trialpop h3 { margin: 6px 0 12px; font-size: 21px; } .trialpop ul { text-align: left; margin: 0 0 12px; padding-left: 20px; line-height: 1.6; font-size: 15px; } .trialpop p { font-size: 13px; opacity: .75; margin: 0 0 16px; } .trialpop button { display: block; width: 100%; border: 0; border-radius: 14px; padding: 13px; font: 700 16px system-ui, sans-serif; } .trialpop .tpgo { background: #ffd34d; color: #111; } .trialpop .tpno { background: none; color: #aaa; margin-top: 6px; font-weight: 500; }
 </style>
-<script src="config.js"></script><script src="modfilter.js"></script><script src="sync.js"></script><script src="social.js"></script><script src="foil.js"></script><script src="market.js"></script><script src="vlist.js"></script><script src="gallery.js"></script>
+<script src="handkit.js"></script><script src="config.js"></script><script src="modfilter.js"></script><script src="sync.js"></script><script src="social.js"></script><script src="foil.js"></script><script src="market.js"></script><script src="vlist.js"></script><script src="gallery.js"></script>
 <style>
 /* Add a slab: a full page of its own, nothing from the camera behind it (owner, 8 Dec 2026) */
 #addSheet { top: 0; bottom: 0; max-width: none; max-height: none; height: 100svh; border-radius: 0; z-index: 40; align-content: start; background: #fff; padding: calc(env(safe-area-inset-top, 0px) + 14px) max(18px, calc((100vw - 520px) / 2)) calc(env(safe-area-inset-bottom, 0px) + 18px); }
@@ -2851,12 +2851,12 @@ async function afterCam() {
 // already on the phone (kept by the service worker) when AR starts. 15:16: off again (owner: phone laggy), the cache alone stays
 if (false) setTimeout(() => { if (landmarker) return; [MP + "/vision_bundle.mjs", MP + "/wasm/vision_wasm_internal.js", MP + "/wasm/vision_wasm_internal.wasm", MODEL].forEach((u) => fetch(u).catch(() => {})); }, 3000);
 async function loadModel() {
-  // 13 Dec 2026 16:08: the hand tracker comes from our own site first (kept on the phone after the first time), the outside sites only if that fails
-  const LOCAL = new URL("vendor/mp", location.href).href; let base = LOCAL, model = LOCAL + "/hand_landmarker.task", mod;
-  try { mod = await import(LOCAL + "/vision_bundle.mjs"); } catch (e) { base = MP; model = MODEL; mod = await import(MP + "/vision_bundle.mjs"); }
-  const { FilesetResolver, HandLandmarker } = mod;
-  const files = await FilesetResolver.forVisionTasks(base + "/wasm");
-  const opts = (delegate) => ({ baseOptions: { modelAssetPath: model, delegate }, runningMode: "VIDEO", numHands: 1,
+  // 14 Dec 2026 (owner: hand loader doesn't work with no internet): the files come from the phone's own storage (handkit.js), downloaded once
+  let mod, files, model;
+  if (window.cvHand) ({ mod, files, model } = await window.cvHand.load());
+  else { mod = await import(new URL("vendor/mp", location.href).href + "/vision_bundle.mjs"); files = await mod.FilesetResolver.forVisionTasks(new URL("vendor/mp", location.href).href + "/wasm"); model = null; }
+  const { HandLandmarker } = mod;
+  const opts = (delegate) => ({ baseOptions: { ...(model ? { modelAssetBuffer: model } : { modelAssetPath: new URL("vendor/mp", location.href).href + "/hand_landmarker.task" }), delegate }, runningMode: "VIDEO", numHands: 1,
     minHandDetectionConfidence: 0.5, minHandPresenceConfidence: 0.5, minTrackingConfidence: 0.5 });
   if (IOS) { try { landmarker = await HandLandmarker.createFromOptions(files, opts("CPU")); } catch (e) { landmarker = await HandLandmarker.createFromOptions(files, opts("GPU")); } }   // CPU is steadier on iPhone; GPU if CPU fails (16:05)
   else { try { landmarker = await HandLandmarker.createFromOptions(files, opts("GPU")); } catch (e) { landmarker = await HandLandmarker.createFromOptions(files, opts("CPU")); } }
