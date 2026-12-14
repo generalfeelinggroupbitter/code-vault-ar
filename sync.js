@@ -158,3 +158,18 @@
   setTimeout(() => { if (jget(AUTH, null)) push(); }, 4000); setInterval(() => { if (document.visibilityState === "visible" && jget(AUTH, null)) push(); }, 60000);
   document.addEventListener("visibilitychange", () => { if (document.visibilityState === "hidden" && jget(AUTH, null)) push(); });
 })();
+
+// 15 Dec 2026 01:06 (owner: "sales are still not tappable"): in the iPhone app a link that opens a new tab did nothing, because the
+// app has no tabs. Any link to another site (sales, sources, listings) now opens in the in-app browser sheet; on the web it opens a tab as before.
+(function () {
+  document.addEventListener("click", (e) => {
+    const a = e.target && e.target.closest && e.target.closest("a[href]"); if (!a) return;
+    let u; try { u = new URL(a.href, location.href); } catch (err) { return; }
+    if (u.origin === location.origin || !/^https?:$/.test(u.protocol)) return;
+    const C = window.Capacitor, B = C && C.isNativePlatform && C.isNativePlatform() && C.Plugins && C.Plugins.Browser;
+    const native = C && C.isNativePlatform && C.isNativePlatform(); if (!native) return;
+    e.preventDefault();
+    if (B && B.open) B.open({ url: u.href, presentationStyle: "popover" }).catch(() => { location.href = u.href; });
+    else location.href = u.href;   // the app hands other sites to Safari
+  }, true);
+})();
