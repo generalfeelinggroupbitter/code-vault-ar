@@ -29,6 +29,12 @@
  ],
  "sales": [
   {
+   "d": "2026-12-13",
+   "g": "CGC 7",
+   "usd": 19,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
    "d": "2026-12-08",
    "g": "PSA 8",
    "usd": 57,
@@ -371,7 +377,7 @@
    "v": "eBay (auction)"
   }
  ],
- "asOf": "2026-12-10",
+ "asOf": "2026-12-16",
  "pop": [
   [
    "PSA 10",

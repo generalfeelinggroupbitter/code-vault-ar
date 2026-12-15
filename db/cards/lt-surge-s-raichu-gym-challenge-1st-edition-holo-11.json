@@ -26,6 +26,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-13",
+   "g": "PSA 10",
+   "usd": 2400,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
    "d": "2026-12-07",
    "g": "CGC 8.5",
    "usd": 180,
@@ -848,7 +854,7 @@
   "Fanatics",
   "https://alt.xyz/itm/41f72c69-8d72-4dda-827c-dac78053d7ce/sold"
  ],
- "asOf": "2026-12-09",
+ "asOf": "2026-12-16",
  "why": "set",
  "lang": "en",
  "searched": [

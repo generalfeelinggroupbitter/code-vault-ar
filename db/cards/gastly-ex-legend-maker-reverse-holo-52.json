@@ -18,6 +18,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-13",
+   "g": "PSA 6",
+   "usd": 89,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
    "d": "2026-12-08",
    "g": "PSA 10",
    "usd": 12000,
@@ -690,7 +696,7 @@
   "Fanatics",
   "Heritage"
  ],
- "asOf": "2026-12-10",
+ "asOf": "2026-12-16",
  "note": "High-price notes: PSA 9 $580 on 2026-09-26 is more than 2x the next-lower sale ($255), lot page not checked.",
  "pop": [
   [

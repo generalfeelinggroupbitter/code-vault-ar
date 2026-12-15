@@ -30,6 +30,12 @@
  ],
  "sales": [
   {
+   "d": "2026-12-13",
+   "g": "CGC 10",
+   "usd": 1110,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
    "d": "2026-12-07",
    "g": "PSA Authentic",
    "usd": 130,
@@ -840,7 +846,7 @@
    "v": "eBay (auction)"
   }
  ],
- "asOf": "2026-12-11",
+ "asOf": "2026-12-16",
  "note": "PSA 9 $930 on 2026-11-23 is more than 2x the next sale, lot page not checked",
  "pop": [
   [

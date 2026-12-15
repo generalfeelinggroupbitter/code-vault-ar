@@ -117,6 +117,18 @@
    "v": "Alt-reported PWCC/Fanatics Collect (auction)"
   },
   {
+   "d": "2026-12-13",
+   "g": "BGS 9.5",
+   "usd": 264,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-12-13",
+   "g": "PSA 10",
+   "usd": 432,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
    "d": "2026-12-10",
    "g": "PSA 10",
    "usd": 430,
@@ -139,12 +151,6 @@
    "g": "PSA 10",
    "usd": 415,
    "v": "Alt-reported eBay (best offer)"
-  },
-  {
-   "d": "2026-12-09",
-   "g": "PSA 10",
-   "usd": 410,
-   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-12-09",
@@ -565,12 +571,6 @@
    "g": "BGS Black Label 10",
    "usd": 5880,
    "v": "Alt-reported Alt (auction)"
-  },
-  {
-   "d": "2026-11-11",
-   "g": "BGS 9.5",
-   "usd": 360,
-   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-11-11",

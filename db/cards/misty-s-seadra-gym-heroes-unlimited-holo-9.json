@@ -26,6 +26,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-13",
+   "g": "CGC 7.5",
+   "usd": 25,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
    "d": "2026-12-06",
    "g": "CGC 7.5",
    "usd": 30,
@@ -848,7 +854,7 @@
   "Fanatics",
   "https://alt.xyz/itm/86c5ca07-9aa9-494a-ad3c-2f4ea7bd2f01/sold"
  ],
- "asOf": "2026-12-09",
+ "asOf": "2026-12-16",
  "why": "set",
  "lang": "en",
  "searched": [

@@ -24,8 +24,14 @@
   "Heritage",
   "eBay"
  ],
- "asOf": "2026-12-09",
+ "asOf": "2026-12-16",
  "sales": [
+  {
+   "d": "2026-12-13",
+   "g": "CGC 7",
+   "usd": 11,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
   {
    "d": "2026-12-07",
    "g": "CGC 7",

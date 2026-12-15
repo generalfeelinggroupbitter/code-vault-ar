@@ -21,6 +21,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-13",
+   "g": "CGC 6",
+   "usd": 192,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
    "d": "2026-10-29",
    "g": "BGS 8",
    "usd": 1000,
@@ -406,7 +412,7 @@
   "Heritage",
   "eBay"
  ],
- "asOf": "2026-12-11",
+ "asOf": "2026-12-16",
  "flags": [
   "PSA 8 sale of $2,905 on 2026-12-03 is far from the usual $718 (left out of the price)",
   "PSA 8 sale of $3,050 on 2026-11-12 is far from the usual $718 (left out of the price)"

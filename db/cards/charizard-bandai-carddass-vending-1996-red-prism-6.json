@@ -21,10 +21,16 @@
  "searched": [
   "eBay"
  ],
- "asOf": "2026-12-12",
+ "asOf": "2026-12-16",
  "why": "set",
  "note": "1996 Bandai Carddass prism card, Red Prism variant; the other colour and later-year prism printings are separate cards.",
  "sales": [
+  {
+   "d": "2026-12-13",
+   "g": "BGS 8",
+   "usd": 1710,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
   {
    "d": "2026-12-08",
    "g": "CGC 7",
