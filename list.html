@@ -130,7 +130,7 @@ function drawInv() {
   const em = el("input", "mail"); em.type = "email"; em.inputMode = "email"; em.autocomplete = "email"; em.placeholder = "Their email (optional)"; try { em.value = localStorage.getItem("cv.vlist.email") || ""; } catch (e) {} em.oninput = () => { try { localStorage.setItem("cv.vlist.email", em.value.trim()); } catch (e) {} };
   const mb = el("button", "mailbtn", "✉  Email invoice"); mb.type = "button"; mb.id = "mailInv"; mb.onclick = () => emailInvoice(items, no, total, mb); box.append(em, mb);
   // 12 Dec 2026 (owner): Save the deal: it goes to History and the list starts fresh for the next one. 16 Dec 2026 (owner): "We have a deal"
-  const sv = el("button", "save", "We have a deal"); sv.type = "button"; sv.id = "saveDeal";
+  const sv = el("button", "save", "Save this deal to records"); sv.type = "button"; sv.id = "saveDeal";   // 16 Dec 01:56 (owner): "We have a deal" was confusing
   sv.onclick = async () => {
     sv.disabled = true; sv.textContent = "Saving…"; let seller = "", bill = ""; try { seller = localStorage.getItem("cv.vlist.seller") || ""; bill = localStorage.getItem("cv.vlist.bill") || ""; } catch (e) {}
     const its = items.map((it) => { const c = calc(it); return { name: it.name || "Slab", grade: gradeTxt(it), cert: it.cert || "", market: c.mv || null, pct: it.price > 0 ? null : c.pct, price: c.fin || null, photo: it.photo || "" }; });
@@ -138,7 +138,7 @@ function drawInv() {
     if (!d) { sv.disabled = false; sv.textContent = "Phone storage is full"; return; }
     L.clear(); show("hist"); draw();
   };
-  box.append(sv, el("p", "savenote", "Saves this " + (mode() === "sell" ? "sale" : "purchase") + " to History and starts a fresh list for your next deal."));
+  box.append(sv);   // 16 Dec 01:56 (owner): "Remove bottom words"
 }
 const INV_ACK = "This invoice records the deal agreed between the seller and the buyer named above. It acknowledges the slabs and prices both parties agreed to. It is not a tax invoice or a receipt of payment.";
 // 16 Dec 2026 (owner: "Add one tab which we can email the invoice ... Make it emailable"): the invoice as a picture, shared to Mail

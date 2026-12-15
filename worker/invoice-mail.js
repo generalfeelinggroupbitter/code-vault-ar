@@ -2,6 +2,7 @@
 // 16 Dec 2026 (owner: "Can it email directly since it's already linked to their Gmail"): the vendor list's "Email invoice" sends the
 // invoice straight from invoices@crackthehiddencode.com, marked as from the signed-in member, with reply-to their own email and a copy to them.
 // POST /send  { to, no, kind, name, text, png }   (png = base64 PNG of the invoice, made on the phone)
+// LIVE: codevault-mail version 0345874e (16 Dec 2026 01:58).
 // Bindings: send_email "EMAIL" (Email Service, sender domain crackthehiddencode.com onboarded), KV "SCANS" (the scan inbox's store, for limits).
 const ORIGIN = "https://generalfeelinggroupbitter.github.io";
 const SUPA = "https://wtazmuoonyggaetezkqs.supabase.co", SUPA_KEY = "sb_publishable_lxwDW-ktr8mq2HKGNM7YvQ_5kNm3UPP";
@@ -40,7 +41,8 @@ export default {
     const html = `<div style="font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif;max-width:620px;color:#111"><p style="font-size:16px">${esc(intro)}</p>${png ? '<p><img src="cid:invoice" alt="Invoice ' + esc(no) + '" style="width:100%;max-width:620px;border:1px solid #eee;border-radius:8px"></p>' : ""}<pre style="white-space:pre-wrap;font:14px/1.5 -apple-system,Helvetica,Arial,sans-serif;background:#f6f6f7;padding:14px;border-radius:8px">${esc(text)}</pre><p style="color:#888;font-size:12px">Reply to this email to reach ${esc(name)} directly.</p></div>`;
     const msg = { from: { name: name + " via Code Vault", email: FROM }, to, subject: "Invoice " + no + " from " + name, text: intro + "\n\n" + text, html };
     if (mine) { msg.replyTo = mine; if (mine.toLowerCase() !== to.toLowerCase()) msg.bcc = mine; }   // a copy for the sender's own records
-    if (png) msg.attachments = [{ content: png, filename: no + ".png", type: "image/png", disposition: "inline", contentId: "invoice" }, { content: png, filename: no + ".png", type: "image/png", disposition: "attachment" }];
+    const bin = png ? Uint8Array.from(atob(png), (c) => c.charCodeAt(0)) : null;   // 16 Dec 01:58: bytes, not a base64 string (the picture arrived as "unsupported file type")
+    if (png) msg.attachments = [{ content: bin, filename: no + ".png", type: "image/png", disposition: "inline", contentId: "invoice" }, { content: bin, filename: no + ".png", type: "image/png", disposition: "attachment" }];
     try {
       const r = await env.EMAIL.send(msg);
       ctx.waitUntil(env.SCANS.put(k, String(n + 1), { expirationTtl: 172800 }));

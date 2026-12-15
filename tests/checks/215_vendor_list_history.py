@@ -26,7 +26,7 @@ def run(w):
     pg.evaluate("localStorage.setItem('cv.vlist', JSON.stringify([{id:'t3', name:'Mewtwo Promo', grader:'PSA', grade:'10', price:300, sales:[]}]))")
     pg = w.bob.go("list.html", 2500)
     pg.click('#dealKind button[data-kind="sell"]'); pg.wait_for_timeout(200)
-    assert "sale" in pg.inner_text(".savenote"), "picking I'm selling doesn't change the line under We have a deal"   # 16 Dec 2026: the button says "We have a deal" (owner)
+    assert pg.inner_text("#saveDeal").strip() == "Save this deal to records", "the save button wording changed"   # 16 Dec 2026: the button says "We have a deal" (owner)
     pg.click("#saveDeal"); pg.wait_for_timeout(1200)
     f = pg.inner_text("#histFilter")
     assert "All (2)" in f and "Bought (1)" in f and "Sold (1)" in f, "History doesn't count bought and sold deals: " + f
