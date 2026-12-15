@@ -6961,3 +6961,14 @@ mew-vmax-japanese-fusion-arts-holo-040 | ONEREAD-DONE | 2026-12-16 | replaced 12
 minun-pop-series-3-holo-4 | ONEREAD-DONE | 2026-12-16 | replaced 1 sales of the last 12 months with 71 from Alt; pop 21 grades
 origin-forme-dialga-v-astral-radiance-alt-art-177 | ONEREAD-DONE | 2026-12-16 | replaced 15 sales of the last 12 months with 131 from Alt; pop 31 grades
 palkia-japanese-diamond-pearl-space-time-creation-holo-523 | ONEREAD-DONE | 2026-12-16 | replaced 10 sales of the last 12 months with 11 from Alt; pop 8 grades
+gengar-ex-fa-japanese-wild-force-88 | MACHINE-FAIL | 2026-12-16 | no exact match in Alt search; Alt showed: nothing
+giratina-vstar-japanese-lost-abyss-gold-ur-125 | MACHINE-FAIL | 2026-12-16 | no exact match in Alt search; Alt showed: nothing
+gliscor-lv-x-japanese-diamond-pearl-heatran-half-deck-holo | MACHINE-FAIL | 2026-12-16 | no exact match in Alt search; Alt showed: 2008 Pokemon Heatran Half Deck Japanese Holo 1st Edition Gliscor Lv X / 2008 Pokemon Heatran Vs Regigigas Competition Deck Kit Japanese Holo Gliscor Lv X (x2)
+jet-energy-gold-japanese-paradise-dragona-94 | MACHINE-FAIL | 2026-12-16 | no exact match in Alt search; Alt showed: nothing
+jigglypuff-corocoro-comics-promo-glossy-039 | MACHINE-FAIL | 2026-12-16 | no exact match in Alt search; Alt showed: 1996 Pokemon Corocoro Comic 223 Promo Japanese Jigglypuff #39 (x3)
+kyogre-japanese-shiny-star-v-amazing-rare-036 | MACHINE-FAIL | 2026-12-16 | no exact match in Alt search; Alt showed: nothing
+moltres-bandai-carddass-vending-1996-red-prism | MACHINE-FAIL | 2026-12-16 | no exact match in Alt search; Alt showed: nothing
+perrin-fa-japanese-crimson-haze-87 | MACHINE-FAIL | 2026-12-16 | no exact match in Alt search; Alt showed: nothing
+pidgeot-pop-series-2-holo-2 | MACHINE-FAIL | 2026-12-16 | no exact match in Alt search; Alt showed: nothing
+pikachu-bandai-carddass-vending-1997-prism-25 | MACHINE-FAIL | 2026-12-16 | no exact match in Alt search; Alt showed: 1997 Pokemon Pocket Monsters Carddass Japanese Prism Pikachu #25 (x3)
+pikachu-ex-ur-japanese-super-electric-breaker-136 | MACHINE-FAIL | 2026-12-16 | no exact match in Alt search; Alt showed: 2024 Pokemon Scarlet and Violet Super Electric Breaker Ultra Rare Pikachu Ex #136 (x3)
