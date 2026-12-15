@@ -13,142 +13,136 @@
  ],
  "sales": [
   {
-   "d": "2026-11-17",
-   "g": "Raw",
-   "usd": 1500,
-   "v": "Alt sold data (best offer)"
+   "d": "2026-12-13",
+   "g": "PSA 10",
+   "usd": 16000,
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-10-29",
    "g": "PSA 10",
    "usd": 17400,
-   "v": "Alt sold data"
-  },
-  {
-   "d": "2026-10-25",
-   "g": "BGS 9.5",
-   "usd": 8700,
-   "v": "Fanatics"
+   "v": "Alt-reported Alt (auction)"
   },
   {
    "d": "2026-10-17",
    "g": "PSA 9",
    "usd": 10350,
-   "v": "Alt sold data"
+   "v": "Alt-reported eBay (best offer)"
   },
   {
    "d": "2026-10-03",
    "g": "PSA 10",
    "usd": 18000,
-   "v": "Alt sold data"
+   "v": "Alt-reported eBay (best offer)"
   },
   {
    "d": "2026-09-25",
    "g": "PSA 10",
    "usd": 18000,
-   "v": "Alt sold data (best offer)"
+   "v": "Alt-reported eBay (best offer)"
   },
   {
    "d": "2026-09-22",
    "g": "PSA 10",
    "usd": 17802,
-   "v": "eBay"
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-09-09",
    "g": "PSA 9",
    "usd": 9550,
-   "v": "eBay"
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-09-03",
    "g": "PSA 10",
-   "usd": 17850.0,
-   "v": "eBay (fixed price)"
+   "usd": 17850,
+   "v": "Alt-reported eBay (best offer)"
   },
   {
    "d": "2026-08-23",
    "g": "PSA 10",
    "usd": 17400,
-   "v": "Fanatics"
-  },
-  {
-   "d": "2026-08-16",
-   "g": "CGC 10",
-   "usd": 10200,
-   "v": "Fanatics"
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
   },
   {
    "d": "2026-07-26",
    "g": "PSA 10",
    "usd": 17400,
-   "v": "Fanatics"
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
   },
   {
-   "d": "2026-07-20",
+   "d": "2026-07-23",
    "g": "PSA 10",
-   "usd": 18000.0,
-   "v": "Fanatics Collect (auction)"
+   "usd": 19793,
+   "v": "Alt-reported Alt (auction)"
   },
   {
-   "d": "2026-07-14",
+   "d": "2026-07-19",
+   "g": "PSA 10",
+   "usd": 18000,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-07-19",
+   "g": "PSA 10",
+   "usd": 14600,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-07-13",
    "g": "PSA 10",
    "usd": 22500,
-   "v": "Fanatics"
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-07-09",
+   "g": "PSA 10",
+   "usd": 16200,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-06-21",
+   "g": "PSA 10",
+   "usd": 15200,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-06-21",
+   "g": "PSA 10",
+   "usd": 15000,
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-06-16",
    "g": "PSA 9",
    "usd": 8000,
-   "v": "eBay"
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-06-14",
    "g": "PSA 10",
    "usd": 22200,
-   "v": "Fanatics"
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
   },
   {
-   "d": "2026-05-14",
-   "g": "PSA 10",
-   "usd": 14375,
-   "v": "Heritage"
-  },
-  {
-   "d": "2026-05-13",
-   "g": "PSA 10",
-   "usd": 13750,
-   "v": "Heritage"
-  },
-  {
-   "d": "2026-05-03",
-   "g": "PSA 10",
-   "usd": 16500.0,
-   "v": "eBay (fixed price)"
-  },
-  {
-   "d": "2026-03-12",
-   "g": "PSA 10",
-   "usd": 19900.0,
-   "v": "Fanatics Collect (buy now)"
-  },
-  {
-   "d": "2026-03-08",
-   "g": "PSA 8",
-   "usd": 3758.84,
-   "v": "eBay"
+   "d": "2026-03-27",
+   "g": "PSA 9",
+   "usd": 6500,
+   "v": "Alt-reported eBay (best offer)"
   },
   {
    "d": "2026-02-22",
    "g": "PSA 9",
-   "usd": 8250.0,
-   "v": "eBay (fixed price)"
+   "usd": 8250,
+   "v": "Alt-reported eBay (best offer)"
   },
   {
-   "d": "2026-01-10",
-   "g": "PSA 10",
-   "usd": 7500.0,
-   "v": "eBay (fixed price)"
+   "d": "2026-02-11",
+   "g": "PSA 9",
+   "usd": 6150,
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2025-12-13",
@@ -407,9 +401,10 @@
   "Alt",
   "Fanatics",
   "Heritage",
-  "eBay"
+  "eBay",
+  "https://alt.xyz/itm/bdb029c2-9b64-4e7e-a3c2-04399db738a2/sold"
  ],
- "asOf": "2026-12-03",
+ "asOf": "2026-12-15",
  "why": "vault",
  "certs": {
   "169963462": "PSA 8"
@@ -417,7 +412,87 @@
  "pop": [
   [
    "PSA 10",
-   358
+   418
+  ],
+  [
+   "PSA 9",
+   208
+  ],
+  [
+   "PSA 8.5",
+   4
+  ],
+  [
+   "PSA 8",
+   54
+  ],
+  [
+   "PSA 7",
+   37
+  ],
+  [
+   "PSA 6",
+   37
+  ],
+  [
+   "PSA 5",
+   17
+  ],
+  [
+   "PSA 4",
+   6
+  ],
+  [
+   "PSA 3",
+   5
+  ],
+  [
+   "PSA 2",
+   2
+  ],
+  [
+   "PSA 1",
+   1
+  ],
+  [
+   "PSA Authentic",
+   1
+  ],
+  [
+   "BGS 10",
+   4
+  ],
+  [
+   "BGS 9.5",
+   12
+  ],
+  [
+   "BGS 9",
+   9
+  ],
+  [
+   "BGS 8.5",
+   6
+  ],
+  [
+   "BGS 8",
+   3
+  ],
+  [
+   "BGS 7.5",
+   2
+  ],
+  [
+   "BGS 7",
+   2
+  ],
+  [
+   "BGS 6.5",
+   1
+  ],
+  [
+   "BGS 5",
+   1
   ]
  ],
  "story": [

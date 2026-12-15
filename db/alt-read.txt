@@ -6895,3 +6895,5 @@ raichu-japanese-diamond-pearl-secret-of-the-lakes-1st-edition-holo-27 | MACHINE-
 raichu-japanese-neo-genesis-holo-26 | MACHINE-FAIL | 2026-12-13 | no exact match in Alt search; Alt showed: 2026 Bowman Chrome Under the Radar Kevin Mcgonigle #UR1 / 1991 Topps Desert Shield James Eisenreich #707 / 2020 Topps Chrome Gavin Lux #148 (unrelated baseball cards)
 ralts-ex-ruby-sapphire-reverse-holo-68 | MACHINE-FAIL | 2026-12-13 | no exact match in Alt search; Alt showed: nothing
 rhydon-ex-hidden-legends-reverse-holo-46 | MACHINE-FAIL | 2026-12-13 | no exact match in Alt search; Alt showed: nothing
+charizard-e-card-promo-014-p-jp | ONEREAD-DONE | 2026-12-15 | replaced 23 sales of the last 12 months with 22 from Alt; pop 21 grades
+electabuzz-japanese-legend-promo-holo-69 | ONEREAD-DONE | 2026-12-15 | replaced 2 sales of the last 12 months with 33 from Alt; pop 20 grades
