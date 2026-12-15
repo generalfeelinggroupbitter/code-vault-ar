@@ -6953,3 +6953,5 @@ double-pikachu-bandai-carddass-vending-1998-prism-3 | MACHINE-FAIL | 2026-12-16 
 entei-suicune-legend-heartgold-soulsilver-unleashed-95-bottom-half-holo | MACHINE-FAIL | 2026-12-16 | no exact match in Alt search; Alt showed: nothing
 feraligatr-japanese-heartgold-collection-1st-edition-reverse-holo-25 | MACHINE-FAIL | 2026-12-16 | no exact match in Alt search; Alt showed: 2009 Pokemon Heartgold Collection Japanese 1st Edition Holo Feraligatr #025 (x3)
 gengar-bandai-carddass-vending-1996-green-prism | MACHINE-FAIL | 2026-12-16 | no exact match in Alt search; Alt showed: nothing
+houndoom-ar-japanese-night-wanderer-66 | ONEREAD-DONE | 2026-12-16 | replaced 4 sales of the last 12 months with 132 from Alt; pop 25 grades
+infernape-4-lv-x-japanese-half-deck-1st-edition-holo-4 | ONEREAD-DONE | 2026-12-16 | replaced 37 sales of the last 12 months with 38 from Alt; pop 12 grades

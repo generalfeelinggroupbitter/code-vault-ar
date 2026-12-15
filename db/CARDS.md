@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 298844 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 298973 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -51011,12 +51011,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2024-10-16 at $70
 
 ## 2008 Pokémon Japanese Infernape Half Deck Infernape 4 Lv.X #4 Holo 1st Edition
-`infernape-4-lv-x-japanese-half-deck-1st-edition-holo-4` · checked 2026-12-16 · -
+`infernape-4-lv-x-japanese-half-deck-1st-edition-holo-4` · checked 2026-12-16 · https://alt.xyz/itm/38164fbd-7a4d-4206-9e45-33ca43820c4a/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-06 at $1,025
-- **PSA 9**: 15 sales, newest 2026-12-14 at $204
+- **PSA 10**: 15 sales, newest 2026-12-06 at $1,025
+- **PSA 9**: 14 sales, newest 2026-12-14 at $204
 - **PSA 8**: 5 sales, newest 2026-12-04 at $203
-- **PSA 7**: 1 sale, newest 2026-12-13 at $96
+- **PSA 7**: 2 sales, newest 2026-12-13 at $96
+- **PSA 5**: 1 sale, newest 2026-09-30 at $44
+- **PSA 1**: 1 sale, newest 2026-11-25 at $105
 
 ## 2008 Pokémon Japanese Intense Fight in the Destroyed Sky Charizard #92 Holo
 `charizard-japanese-intense-fight-in-the-destroyed-sky-92-holo` · checked 2026-12-16 · https://alt.xyz/itm/ec8df5fd-e5e9-4efa-a741-a19e3ad856d6/sold
@@ -58546,11 +58548,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 16 sales, newest 2026-11-26 at $29
 
 ## 2024 Pokémon Japanese Night Wanderer Houndoom #66 AR
-`houndoom-ar-japanese-night-wanderer-66` · checked 2026-12-16 · -
+`houndoom-ar-japanese-night-wanderer-66` · checked 2026-12-16 · https://alt.xyz/itm/29c2c655-c1f9-4082-83af-736f783a5a32/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-25 at $73
-- **CGC 10**: 1 sale, newest 2026-12-13 at $32
-- **CGC 8**: 1 sale, newest 2026-12-13 at $7
+- **PSA 10**: 14 sales, newest 2026-12-11 at $40
+- **PSA 9**: 16 sales, newest 2026-10-30 at $49
+- **PSA 8**: 3 sales, newest 2026-11-04 at $30
+- **PSA 7**: 2 sales, newest 2026-04-16 at $26
+- **PSA 6**: 1 sale, newest 2026-10-14 at $82
+- **PSA 4**: 1 sale, newest 2026-10-31 at $7
+- **CGC 10**: 14 sales, newest 2026-12-13 at $32
+- **CGC 9.5**: 3 sales, newest 2026-10-11 at $11
+- **CGC 9**: 16 sales, newest 2026-12-06 at $7
+- **CGC 8.5**: 12 sales, newest 2026-11-29 at $8
+- **CGC 8**: 11 sales, newest 2026-11-08 at $8
+- **CGC 7**: 4 sales, newest 2026-08-12 at $8
+- **BGS 10**: 3 sales, newest 2026-08-01 at $80
+- **BGS 9.5**: 2 sales, newest 2026-08-20 at $37
+- **CGC 7.5**: 4 sales, newest 2026-11-18 at $13
+- **CGC Authentic**: 12 sales, newest 2026-11-15 at $7
+- **CGC Pristine 10**: 14 sales, newest 2026-12-04 at $40
 
 ## 2024 Pokémon Japanese Night Wanderer Kingdra ex #12 Holo
 `kingdra-ex-holo-japanese-night-wanderer-12` · checked 2026-12-12 · https://alt.xyz/itm/edde760c-c7ef-4236-a7d5-7356d794029f/sold

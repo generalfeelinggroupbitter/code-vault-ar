@@ -35,7 +35,7 @@
   {
    "d": "2026-12-06",
    "g": "PSA 10",
-   "usd": 1025.0,
+   "usd": 1025,
    "v": "Alt-reported eBay (auction)"
   },
   {
@@ -57,6 +57,12 @@
    "v": "Alt-reported eBay (best offer)"
   },
   {
+   "d": "2026-11-25",
+   "g": "PSA 1",
+   "usd": 105,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-11-22",
    "g": "PSA 10",
    "usd": 1125,
@@ -71,7 +77,7 @@
   {
    "d": "2026-10-30",
    "g": "PSA 9",
-   "usd": 459,
+   "usd": 432,
    "v": "Alt-reported eBay (best offer)"
   },
   {
@@ -87,22 +93,16 @@
    "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
   },
   {
-   "d": "2026-10-22",
-   "g": "PSA 10",
-   "usd": 2000,
-   "v": "Alt-reported eBay (best offer)"
-  },
-  {
-   "d": "2026-10-21",
-   "g": "PSA 9",
-   "usd": 440,
-   "v": "Alt-reported eBay (best offer)"
-  },
-  {
    "d": "2026-10-18",
    "g": "PSA 9",
    "usd": 500,
    "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-12",
+   "g": "PSA 7",
+   "usd": 213,
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-10-12",
@@ -114,7 +114,13 @@
    "d": "2026-10-12",
    "g": "PSA 8",
    "usd": 250,
-   "v": "Alt-reported eBay (buy now)"
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-10",
+   "g": "PSA 9",
+   "usd": 375,
+   "v": "Alt-reported eBay (best offer)"
   },
   {
    "d": "2026-10-10",
@@ -129,12 +135,6 @@
    "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-10-10",
-   "g": "PSA 9",
-   "usd": 375,
-   "v": "Alt-reported eBay (best offer)"
-  },
-  {
    "d": "2026-10-06",
    "g": "PSA 10",
    "usd": 1800,
@@ -145,6 +145,12 @@
    "g": "PSA 10",
    "usd": 1549,
    "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-09-30",
+   "g": "PSA 5",
+   "usd": 44,
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-09-29",
@@ -174,7 +180,7 @@
    "d": "2026-09-04",
    "g": "PSA 9",
    "usd": 203,
-   "v": "Alt-reported eBay (buy now)"
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-09-03",
@@ -192,7 +198,7 @@
    "d": "2026-08-07",
    "g": "PSA 10",
    "usd": 1790,
-   "v": "Alt-reported eBay (buy now)"
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-07-30",
@@ -216,7 +222,7 @@
    "d": "2026-06-06",
    "g": "PSA 9",
    "usd": 200,
-   "v": "Alt-reported eBay (buy now)"
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-05-03",
@@ -255,6 +261,59 @@
   [
    "Theme",
    "Each deck in the box mirrors a Sinnoh Elite Four team from Platinum, so this one carries Supporters named for Flint and Bertha. The box also packed a rulebook, damage counters and a custom coin."
+  ]
+ ],
+ "sources": [
+  "https://alt.xyz/itm/38164fbd-7a4d-4206-9e45-33ca43820c4a/sold"
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   226
+  ],
+  [
+   "PSA 9",
+   191
+  ],
+  [
+   "PSA 8.5",
+   1
+  ],
+  [
+   "PSA 8",
+   53
+  ],
+  [
+   "PSA 7",
+   21
+  ],
+  [
+   "PSA 6",
+   18
+  ],
+  [
+   "PSA 5",
+   8
+  ],
+  [
+   "PSA 4",
+   2
+  ],
+  [
+   "PSA 3",
+   1
+  ],
+  [
+   "PSA 2",
+   1
+  ],
+  [
+   "PSA 1",
+   3
+  ],
+  [
+   "BGS 9.5",
+   2
   ]
  ]
 }
