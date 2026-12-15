@@ -1,4 +1,4 @@
-TITLE = "Scanner speed: the label reader gets a small black-and-white label strip (not the card art), the crop is fast, and every scan is timed"
+TITLE = "Scanner speed: the label reader gets a small colour label strip (not the card art), the crop is fast, and every scan is timed"
 # Owner, 15 Dec 2026 23:22: "okay i want to build the best scanner now" -> "Faster"; "slow, cant read the label fast enough and get info on it";
 # used at card shows / fairs and vendor tables.
 
@@ -28,8 +28,7 @@ def run(w):
     im = Image.open(io.BytesIO(base64.b64decode(img.split(",", 1)[1]))).convert("RGB")
     assert im.width <= 720, "the label picture is wider than 720 px: %d" % im.width
     assert im.height < im.width * 0.8, "the picture isn't just the label strip (it includes the card art): %dx%d" % (im.width, im.height)
-    px = list(im.getdata())[::97]
-    assert all(abs(r - g) < 12 and abs(g - b) < 12 for r, g, b in px), "the label picture isn't black and white"
+    # 16 Dec 2026 01:09: the black-and-white strip was refused by the reader on the owner's clear CGC label, so it is colour again
     assert out["cropMs"] < 120, "the label crop is slow: %.0f ms" % out["cropMs"]
     t = out["times"]
     assert t and t[0]["how"] == "test" and t[0]["s"] >= 0 and t[0]["kb"] > 0 and t[0]["ai"] == 900, "the scan wasn't timed and kept: " + str(t[:1])
