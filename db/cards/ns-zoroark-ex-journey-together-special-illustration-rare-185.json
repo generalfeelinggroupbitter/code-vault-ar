@@ -50,6 +50,12 @@
    "v": "Alt-reported eBay (best offer)"
   },
   {
+   "d": "2026-12-13",
+   "g": "PSA 10",
+   "usd": 120,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
    "d": "2026-12-09",
    "g": "PSA 10",
    "usd": 105,
@@ -198,12 +204,6 @@
    "g": "PSA 10",
    "usd": 106,
    "v": "Alt-reported Goldin (auction)"
-  },
-  {
-   "d": "2026-11-22",
-   "g": "PSA 10",
-   "usd": 98,
-   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
   },
   {
    "d": "2026-11-22",

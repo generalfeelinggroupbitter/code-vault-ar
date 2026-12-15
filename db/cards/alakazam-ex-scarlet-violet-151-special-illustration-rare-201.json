@@ -102,6 +102,18 @@
    "v": "Alt-reported eBay (auction)"
   },
   {
+   "d": "2026-12-13",
+   "g": "PSA 8",
+   "usd": 41,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-12-13",
+   "g": "PSA 10",
+   "usd": 260,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-12-10",
    "g": "PSA 10",
    "usd": 380,
@@ -262,12 +274,6 @@
    "g": "CGC 9",
    "usd": 41,
    "v": "Alt-reported eBay (auction)"
-  },
-  {
-   "d": "2026-12-05",
-   "g": "PSA 10",
-   "usd": 295,
-   "v": "Alt-reported eBay (best offer)"
   },
   {
    "d": "2026-12-05",
@@ -544,12 +550,6 @@
    "g": "PSA 8",
    "usd": 39,
    "v": "Alt-reported eBay (auction)"
-  },
-  {
-   "d": "2026-11-08",
-   "g": "PSA 8",
-   "usd": 69,
-   "v": "Alt-reported eBay (best offer)"
   },
   {
    "d": "2026-11-07",

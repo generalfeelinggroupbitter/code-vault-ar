@@ -84,6 +84,24 @@
    "v": "Alt-reported eBay (best offer)"
   },
   {
+   "d": "2026-12-13",
+   "g": "CGC 9",
+   "usd": 15,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-12-13",
+   "g": "CGC 10",
+   "usd": 23,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-12-13",
+   "g": "PSA 10",
+   "usd": 119,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
    "d": "2026-12-10",
    "g": "PSA 10",
    "usd": 63,
@@ -211,12 +229,6 @@
   },
   {
    "d": "2026-12-06",
-   "g": "PSA 10",
-   "usd": 45,
-   "v": "Alt-reported CardHobby (auction)"
-  },
-  {
-   "d": "2026-12-06",
    "g": "CGC Pristine 10",
    "usd": 31,
    "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
@@ -340,12 +352,6 @@
    "g": "CGC 10",
    "usd": 39,
    "v": "Alt-reported eBay (auction)"
-  },
-  {
-   "d": "2026-12-02",
-   "g": "CGC 10",
-   "usd": 22,
-   "v": "Alt-reported eBay (best offer)"
   },
   {
    "d": "2026-11-29",
@@ -484,12 +490,6 @@
    "g": "CGC 9",
    "usd": 20,
    "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
-  },
-  {
-   "d": "2026-10-24",
-   "g": "CGC 9",
-   "usd": 5,
-   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-10-22",

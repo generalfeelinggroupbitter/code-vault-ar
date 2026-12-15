@@ -6934,3 +6934,4 @@ raichu-japanese-base-expansion-pack-1st-edition-holo-113 | ONEREAD-DONE | 2026-1
 SOLD-READER | 2026-12-16 | 351 sales taken, 0 new saved on 0 cards, 0 strays
 SOLD-READER | 2026-12-16 | 564 sales taken, 501 new saved on 400 cards, 0 strays
 SOLD-READER | 2026-12-16 | 1227 sales taken, 1211 new saved on 743 cards, 3 strays
+SOLD-READER | 2026-12-16 | 700 sales taken, 673 new saved on 452 cards, 2 strays

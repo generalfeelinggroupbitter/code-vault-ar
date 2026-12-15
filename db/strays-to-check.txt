@@ -495,3 +495,5 @@ team-magmas-groudon-ex-team-magma-vs-team-aqua-holo-9 | CGC 10 | $14 | 2026-12-1
 gengar-ex-phantom-forces-34 | PSA 3 | $21 | 2026-12-13 | Alt-reported eBay (auction) | grade median $85 | OPEN
 charizard-ex-dragon-holo-100 | PSA 7 | $1,434 | 2026-12-13 | Alt-reported eBay (auction) | grade median $14,200 | OPEN
 umbreon-undaunted-cracked-ice-holo-10 | PSA 7 | $105 | 2026-12-13 | Alt-reported eBay (auction) | grade median $560 | OPEN
+magneton-base-set-unlimited-holo-9 | PSA 1 | $8 | 2026-12-13 | Alt-reported eBay (auction) | grade median $46 | OPEN
+charizard-ex-dragon-holo-100 | PSA 7 | $1,126 | 2026-12-13 | Alt-reported eBay (auction) | grade median $13,916 | OPEN
