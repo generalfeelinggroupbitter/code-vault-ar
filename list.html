@@ -144,7 +144,7 @@ function drawInv() {
 const INV_ACK = "This invoice records the deal agreed between the seller and the buyer named above. It acknowledges the slabs and prices both parties agreed to. It is not a tax invoice or a receipt of payment.";
 // 16 Dec 2026 (owner: "Add one tab which we can email the invoice ... Make it emailable"): the invoice as a picture, shared to Mail
 // (or any app) where the phone allows it, otherwise a plain-text email
-function invLines(items) { return items.map((it) => { const c = calc(it); return { name: it.name || "Slab", grade: gradeTxt(it), cert: it.cert || "", mv: c.mv || 0, pct: it.price > 0 ? "set" : c.mv ? c.pct + "%" : "", fin: c.fin || 0 }; }); }
+function invLines(items) { return items.map((it) => { const c = calc(it); return { name: it.name || "Slab", grade: gradeTxt(it), cert: it.cert || "", mv: c.mv || 0, pct: it.price > 0 ? "set" : c.mv ? c.pct + "%" : "", fin: c.fin || 0, photo: it.photo || "" }; }); }
 // 16 Dec 2026 (owner: "Allow me also to email again when save in history"): an invoice is made from a deal object,
 // either the open list (curDeal) or a saved deal in History (histDeal)
 // 16 Dec 2026 (owner: "Can it be personalised to user?"): invoice number = your Code Name, the date and that day's deal count,
@@ -156,7 +156,7 @@ function invNo(now) {
   return { no: pre + "-" + day + "-" + String(n).padStart(2, "0"), take: () => { try { localStorage.setItem("cv.vlist.seq", JSON.stringify({ d: day, n })); } catch (e) {} } };
 }
 function curDeal(items, no, total) { const { seller, bill } = invParties(); return { lines: invLines(items), no, total, kind: mode(), seller, bill, date: Date.now() }; }
-function histDeal(d) { return { lines: (d.items || []).map((x) => ({ name: x.name || "Slab", grade: x.grade || "", cert: x.cert || "", mv: x.market || 0, pct: x.pct ? x.pct + "%" : x.market ? "set" : "", fin: x.price || 0 })), no: d.no || "Invoice", total: d.total || 0, kind: d.kind === "sell" ? "sell" : "buy", seller: d.seller || "", bill: d.bill || "", date: d.at || Date.now(), email: d.email || "" }; }
+function histDeal(d) { return { lines: (d.items || []).map((x) => ({ name: x.name || "Slab", grade: x.grade || "", cert: x.cert || "", mv: x.market || 0, pct: x.pct ? x.pct + "%" : x.market ? "set" : "", fin: x.price || 0, photo: x.photo || "" })), no: d.no || "Invoice", total: d.total || 0, kind: d.kind === "sell" ? "sell" : "buy", seller: d.seller || "", bill: d.bill || "", date: d.at || Date.now(), email: d.email || "" }; }
 const invDate = (D) => new Date(D.date).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" });
 function invParties() { let seller = "", bill = ""; try { seller = localStorage.getItem("cv.vlist.seller") || ""; bill = localStorage.getItem("cv.vlist.bill") || ""; } catch (e) {} return { seller, bill }; }
 function invText(D) {
@@ -165,23 +165,28 @@ function invText(D) {
   D.lines.forEach((x, i) => out.push((i + 1) + ". " + x.name + (x.grade ? " · " + x.grade : "") + (x.cert ? " · cert " + x.cert : "") + "\n   " + (x.fin ? usd(x.fin) : "no price") + (x.mv ? " (market " + usd(x.mv) + (x.pct && x.pct !== "set" ? ", " + x.pct : "") + ")" : "")));
   out.push("", "TOTAL · " + n + (n === 1 ? " slab" : " slabs") + ": " + usd(total), "", INV_ACK, "", "Made with Code Vault · crackthehiddencode.com"); return out.join("\n");
 }
-async function invImage(D) {
+async function invImage(D, noPics) {
   try { await document.fonts.ready; } catch (e) {}
+  // 16 Dec 2026 (owner: "Can we include the photos of the purchase as well"): each slab's photo beside its row
+  const pics = noPics ? [] : await Promise.all(D.lines.map((x) => !x.photo ? null : new Promise((ok) => { const im = new Image(); if (/^https?:/.test(x.photo)) im.crossOrigin = "anonymous"; const t = setTimeout(() => ok(null), 4000); im.onload = () => { clearTimeout(t); ok(im); }; im.onerror = () => { clearTimeout(t); ok(null); }; im.src = x.photo; })));
+  const hasPics = pics.some(Boolean), NX = hasPics ? 160 : 0, NW = hasPics ? 420 : 560;
   const { no, total, seller, bill } = D, items = D.lines, W = 1240, P = 80, lines = D.lines, c = document.createElement("canvas"), g = c.getContext("2d");
   const wrap = (t, w, f) => { g.font = f; const out = []; let cur = ""; String(t).split(" ").forEach((w2) => { const tt = cur ? cur + " " + w2 : w2; if (g.measureText(tt).width > w && cur) { out.push(cur); cur = w2; } else cur = tt; }); if (cur) out.push(cur); return out; };
-  const rowH = lines.map((x) => wrap(x.name, 560, "600 30px Poppins").length * 40 + 84);
+  const rowH = lines.map((x) => Math.max(wrap(x.name, NW, "600 30px Poppins").length * 40 + 84, hasPics ? 190 : 0));
   const H = 640 + rowH.reduce((a, b) => a + b, 0) + 420; c.width = W; c.height = H; g.fillStyle = "#fff"; g.fillRect(0, 0, W, H); g.textBaseline = "alphabetic";
   g.fillStyle = "#e80012"; g.font = "900 56px Poppins"; g.fillText("code", P, 130); g.fillStyle = "#111"; g.font = "800 44px Poppins"; g.textAlign = "right"; g.fillText("INVOICE", W - P, 126);
   g.font = "500 26px Poppins"; g.fillStyle = "#666"; g.fillText(no + "  ·  " + (D.kind === "sell" ? "Sale" : "Purchase"), W - P, 170); g.fillText(invDate(D), W - P, 206); g.textAlign = "left";
   g.fillStyle = "#888"; g.font = "700 22px Poppins"; g.fillText("SELLER", P, 290); g.fillText("BUYER", W / 2, 290); g.fillStyle = "#111"; g.font = "600 32px Poppins"; g.fillText(seller || "-", P, 334); g.fillText(bill || "-", W / 2, 334);
   let y = 430; g.fillStyle = "#888"; g.font = "700 22px Poppins"; g.fillText("ITEM", P, y); g.textAlign = "right"; g.fillText("MARKET", 880, y); g.fillText("%", 990, y); g.fillText("PRICE", W - P, y); g.textAlign = "left"; y += 20; g.fillStyle = "#111"; g.fillRect(P, y, W - 2 * P, 4); y += 20;
-  lines.forEach((x, i) => { const nl = wrap(x.name, 560, "600 30px Poppins"); let yy = y + 40; g.fillStyle = "#111"; g.font = "600 30px Poppins"; nl.forEach((t) => { g.fillText(t, P, yy); yy += 40; }); g.fillStyle = "#777"; g.font = "500 24px Poppins"; g.fillText([x.grade, x.cert ? "cert " + x.cert : ""].filter(Boolean).join("  ·  "), P, yy + 2);
+  lines.forEach((x, i) => { const im = pics[i]; if (im) { const bh = 160, bw = Math.min(130, bh * im.naturalWidth / im.naturalHeight); g.save(); g.beginPath(); g.roundRect ? g.roundRect(P, y + 10, bw, bh, 10) : g.rect(P, y + 10, bw, bh); g.clip(); g.drawImage(im, P, y + 10, bw, bh); g.restore(); } else if (hasPics) { g.fillStyle = "#f1f1f3"; g.fillRect(P, y + 10, 120, 160); }
+    const nl = wrap(x.name, NW, "600 30px Poppins"); let yy = y + 40; g.fillStyle = "#111"; g.font = "600 30px Poppins"; nl.forEach((t) => { g.fillText(t, P + NX, yy); yy += 40; }); g.fillStyle = "#777"; g.font = "500 24px Poppins"; g.fillText([x.grade, x.cert ? "cert " + x.cert : ""].filter(Boolean).join("  ·  "), P + NX, yy + 2);
     g.textAlign = "right"; g.fillStyle = "#111"; g.font = "500 30px Poppins"; g.fillText(x.mv ? usd(x.mv) : "-", 880, y + 40); g.fillText(x.pct || "-", 990, y + 40); g.font = "700 30px Poppins"; g.fillText(x.fin ? usd(x.fin) : "-", W - P, y + 40); g.textAlign = "left";
     y += rowH[i]; g.fillStyle = "#e5e5e5"; g.fillRect(P, y - 6, W - 2 * P, 2); });
   y += 20; g.fillStyle = "#111"; g.fillRect(P, y, W - 2 * P, 4); y += 80; g.font = "800 30px Poppins"; g.fillText("TOTAL · " + items.length + (items.length === 1 ? " SLAB" : " SLABS"), P, y); g.textAlign = "right"; g.font = "900 64px Poppins"; g.fillText(usd(total), W - P, y + 6); g.textAlign = "left";
   y += 90; g.fillStyle = "#555"; wrap(INV_ACK, W - 2 * P, "500 24px Poppins").forEach((t) => { g.fillText(t, P, y); y += 36; });
   y += 30; g.fillStyle = "#999"; g.font = "500 22px Poppins"; g.fillText("Made with Code Vault · crackthehiddencode.com", P, y);
   const out = document.createElement("canvas"); out.width = W; out.height = Math.min(H, y + 70); out.getContext("2d").drawImage(c, 0, 0);   // no empty space under the footer
+  try { out.getContext("2d").getImageData(0, 0, 1, 1); } catch (e) { return noPics ? null : invImage(D, true); }   // a photo from another site the picture can't carry: make it without photos
   return await new Promise((res) => out.toBlob(res, "image/png"));
 }
 if (location.hostname === "localhost") window.__cvInv = { img: (n, t) => invImage(curDeal(L.all(), n, t)), text: (n, t) => invText(curDeal(L.all(), n, t)), hist: (i) => invText(histDeal(L.history()[i || 0])) };   // local testing only
