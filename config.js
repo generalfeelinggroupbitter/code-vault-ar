@@ -4,7 +4,7 @@
 window.CV_APPLE_ON = true;
 // 16 Dec 2026 (owner: email the invoice directly): switch to true once Cloudflare Email Sending is on for crackthehiddencode.com and the
 // codevault-mail worker (worker/invoice-mail.js) is deployed. Until then "Email invoice" opens the phone's share sheet.
-window.CV_MAIL_ON = false;   // 12 Dec 2026 17:10: Apple switched on in Supabase (Services ID com.generalfeeling.codevault.signin, key GZCCAT4WU6; secret expires ~12 Jun 2027)
+window.CV_MAIL_ON = true;   // ON 16 Dec 2026 01:53: codevault-mail live (version 4a163cbe), Email Sending enabled for crackthehiddencode.com   // 12 Dec 2026 17:10: Apple switched on in Supabase (Services ID com.generalfeeling.codevault.signin, key GZCCAT4WU6; secret expires ~12 Jun 2027)
 window.CV_SUPABASE = {
   url: "https://wtazmuoonyggaetezkqs.supabase.co",
   key: "sb_publishable_lxwDW-ktr8mq2HKGNM7YvQ_5kNm3UPP",
