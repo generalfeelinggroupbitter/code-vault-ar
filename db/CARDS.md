@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 297620 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 297679 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -12901,12 +12901,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-06-25 at $46
 
 ## 1999 Pokémon Japanese Secret Super Battle Promo No. 3 Trainer
-`no-3-trainer-secret-super-battle-1999-jp` · checked 2026-12-03 · Alt, Goldin, Goldin / Fanatics, Heritage, eBay, Fanatics
+`no-3-trainer-secret-super-battle-1999-jp` · checked 2026-12-16 · Alt, Goldin, Goldin / Fanatics, Heritage, eBay, Fanatics, https://alt.xyz/itm/7f1b98f3-0042-4ffe-a33c-9a655d2ea4f4/sold
 
 - PSA 10: *none found*
-- **PSA 9**: 2 sales, newest 2026-03-09 at $201,300
+- **PSA 9**: 2 sales, newest 2026-03-08 at $201,300
 - PSA 8: *none found*
-- **CGC 8**: 1 sale, newest 2025-12-19 at $23,400
 - **BGS 9**: 1 sale, newest 2025-02-21 at $45,600
 
 ## 1999 Pokémon Japanese Southern Islands (Rainbow Island) Butterfree #12
@@ -20492,10 +20491,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS Authentic**: 2 sales, newest 2026-10-29 at $213
 
 ## 2001 Pokémon Japanese Base Expansion Pack (PSA: Expedition) Raichu #113 Holo 1st Edition
-`raichu-japanese-base-expansion-pack-1st-edition-holo-113` · checked 2026-12-16 · Fanatics Collect, eBay (3-year)
+`raichu-japanese-base-expansion-pack-1st-edition-holo-113` · checked 2026-12-16 · Fanatics Collect, eBay (3-year), https://alt.xyz/itm/d637b277-4a7d-4e95-b851-5cd724b87746/sold
 
-- **PSA 10**: 10 sales, newest 2026-12-14 at $1,399
-- **CGC 10**: 1 sale, newest 2026-11-23 at $630
+- **PSA 10**: 16 sales, newest 2026-12-14 at $1,399
+- **PSA 9**: 16 sales, newest 2026-11-21 at $700
+- **PSA 8**: 16 sales, newest 2026-10-31 at $440
+- **PSA 7**: 3 sales, newest 2026-11-01 at $192
+- **PSA 6**: 1 sale, newest 2026-10-05 at $190
+- **PSA 5**: 1 sale, newest 2026-11-01 at $150
+- **CGC 10**: 4 sales, newest 2026-11-22 at $630
+- **CGC 9.5**: 1 sale, newest 2026-11-08 at $409
+- **CGC 8**: 4 sales, newest 2026-11-01 at $180
+- **BGS 10**: 2 sales, newest 2026-10-25 at $4,080
+- **BGS 8.5**: 3 sales, newest 2026-10-19 at $325
+- **CGC Pristine 10**: 4 sales, newest 2026-12-10 at $1,620
 
 ## 2001 Pokémon Japanese Base Expansion Pack (PSA: Expedition) Rapidash #105 Holo 1st Edition
 `rapidash-japanese-base-expansion-pack-1st-edition-holo-105` · checked 2026-12-16 · Fanatics Collect
