@@ -242,7 +242,11 @@
     try { if (navigator.setAppBadge) n ? navigator.setAppBadge(n) : navigator.clearAppBadge(); } catch (e) {}
     const seen = jget("cv.soc.seen", { dm: 0, base: "" }), h = location.hash;
     const newDm = dms.filter((m) => m.id > seen.dm).pop();
+    // someone new added you to their crew: a banner once (the first time this phone looks, everyone already there counts as seen)
+    const fans = S.follows.filter((f) => f.followee === S.uid && f.follower !== S.uid).map((f) => f.follower), seenF = jget("cv.soc.seenFans", null);
+    const newFan = seenF ? fans.find((u) => !seenF.includes(u) && codeOf(u)) : null; if (!seenF) jset("cv.soc.seenFans", fans);
     if (newDm && h !== "#dm/" + codeOf(newDm.from_id)) banner("💬 @" + codeOf(newDm.from_id) + ": " + newDm.text.slice(0, 80), "hub.html#dm/" + codeOf(newDm.from_id));
+    else if (newFan) { banner("👋 @" + codeOf(newFan) + " added you to their crew · tap to see their vault", "hub.html#@" + codeOf(newFan)); jset("cv.soc.seenFans", [...seenF, newFan]); }   // 16 Dec 2026 (owner: "Notify them whenever someone adds them as a crew")
     else if (bs.last && bs.last.at > seen.base && h !== "#b/" + bs.last.base) { const b = S.bases.find((x) => x.id === bs.last.base); banner("💬 " + (b ? b.name : "Your base") + " · @" + bs.last.code + ": " + bs.last.text.slice(0, 70), "hub.html#b/" + bs.last.base); }
     jset("cv.soc.seen", { dm: Math.max(seen.dm, ...dms.map((m) => m.id), 0), base: bs.last && bs.last.at > seen.base ? bs.last.at : seen.base });
     return n;
