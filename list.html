@@ -113,7 +113,7 @@ const mode = () => { try { return localStorage.getItem("cv.vlist.mode") === "sel
 const setMode = (m) => { try { localStorage.setItem("cv.vlist.mode", m); } catch (e) {} };
 let histFilter = "all";
 function drawInv() {
-  const box = $("inv"); box.textContent = ""; const items = L.all(), now = new Date(), no = "INV-" + String(now.getFullYear()).slice(2) + String(now.getMonth() + 1).padStart(2, "0") + String(now.getDate()).padStart(2, "0");
+  const box = $("inv"); box.textContent = ""; const items = L.all(), now = new Date(), no = invNo(now).no;
   box.append(el("h2", "", "INVOICE"));
   const bs = el("div", "bs"); bs.id = "dealKind"; [["buy", "b", "I'm buying"], ["sell", "s", "I'm selling"]].forEach(([k, c, t]) => { const b = el("button", c, t); b.type = "button"; b.dataset.kind = k; b.setAttribute("aria-pressed", String(mode() === k)); b.onclick = () => { setMode(k); drawInv(); }; bs.append(b); }); box.append(bs);
   const meta = el("div", "meta"); meta.append(el("span", "", now.toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" })), el("span", "", no)); box.append(meta);
@@ -137,7 +137,7 @@ function drawInv() {
     let email = ""; try { email = localStorage.getItem("cv.vlist.email") || ""; } catch (e) {}
     const d = await L.saveDeal({ kind: mode(), no, seller, bill, email, items: its, total });
     if (!d) { sv.disabled = false; sv.textContent = "Phone storage is full"; return; }
-    L.clear(); show("hist"); draw();
+    invNo(now).take(); L.clear(); show("hist"); draw();
   };
   box.append(sv);   // 16 Dec 01:56 (owner): "Remove bottom words"
 }
@@ -147,6 +147,14 @@ const INV_ACK = "This invoice records the deal agreed between the seller and the
 function invLines(items) { return items.map((it) => { const c = calc(it); return { name: it.name || "Slab", grade: gradeTxt(it), cert: it.cert || "", mv: c.mv || 0, pct: it.price > 0 ? "set" : c.mv ? c.pct + "%" : "", fin: c.fin || 0 }; }); }
 // 16 Dec 2026 (owner: "Allow me also to email again when save in history"): an invoice is made from a deal object,
 // either the open list (curDeal) or a saved deal in History (histDeal)
+// 16 Dec 2026 (owner: "Can it be personalised to user?"): invoice number = your Code Name, the date and that day's deal count,
+// e.g. EBENEZER-261216-01. The count goes up each time a deal is saved; it lives on this phone. No Code Name yet: INV-261216-01
+function invNo(now) {
+  let code = ""; try { code = (JSON.parse(localStorage.getItem("cv.social.me") || "{}").code || ""); } catch (e) {}
+  const pre = String(code).toUpperCase().replace(/[^A-Z0-9]/g, "").slice(0, 12) || "INV", day = String(now.getFullYear()).slice(2) + String(now.getMonth() + 1).padStart(2, "0") + String(now.getDate()).padStart(2, "0");
+  let seq = {}; try { seq = JSON.parse(localStorage.getItem("cv.vlist.seq") || "{}"); } catch (e) {} const n = (seq.d === day ? seq.n || 0 : 0) + 1;
+  return { no: pre + "-" + day + "-" + String(n).padStart(2, "0"), take: () => { try { localStorage.setItem("cv.vlist.seq", JSON.stringify({ d: day, n })); } catch (e) {} } };
+}
 function curDeal(items, no, total) { const { seller, bill } = invParties(); return { lines: invLines(items), no, total, kind: mode(), seller, bill, date: Date.now() }; }
 function histDeal(d) { return { lines: (d.items || []).map((x) => ({ name: x.name || "Slab", grade: x.grade || "", cert: x.cert || "", mv: x.market || 0, pct: x.pct ? x.pct + "%" : x.market ? "set" : "", fin: x.price || 0 })), no: d.no || "Invoice", total: d.total || 0, kind: d.kind === "sell" ? "sell" : "buy", seller: d.seller || "", bill: d.bill || "", date: d.at || Date.now(), email: d.email || "" }; }
 const invDate = (D) => new Date(D.date).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" });

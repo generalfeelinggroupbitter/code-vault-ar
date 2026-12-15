@@ -26,3 +26,16 @@ def run(w):
     assert h["email"] == "friend@example.com", "the saved deal didn't keep their email: " + str(h["email"])
     ht = pg.evaluate("window.__cvInv.hist(0)")
     assert "Typhlosion" in ht and "TOTAL" in ht and "acknowledges" in ht, "the saved deal's invoice text is incomplete"
+
+    # Owner, 16 Dec 2026 02:03: "Can it be personalised to user?" -> CODENAME-YYMMDD-NN, counting up with each saved deal that day
+    pg.evaluate("localStorage.setItem('cv.social.me', JSON.stringify({ code: 'alice' }))")
+    pg.evaluate("""() => CVList.add({ id: 'cert-77002', name: 'Test Slab', grader: 'PSA', grade: '9', cert: '77002', price: 50, sales: [] })""")
+    pg = a.go("list.html", 2500)
+    import re as _re
+    n1 = _re.search(r"[A-Z0-9]+-\d{6}-\d{2}", pg.inner_text("#inv"))
+    assert n1 and n1.group(0).startswith("ALICE-"), "the invoice number isn't the member's Code Name + date + count: " + str(n1 and n1.group(0))
+    pg.click("#saveDeal"); pg.wait_for_timeout(1000)
+    pg.evaluate("""() => CVList.add({ id: 'cert-77003', name: 'Test Slab 2', grader: 'PSA', grade: '9', cert: '77003', price: 50, sales: [] })""")
+    pg = a.go("list.html", 2500)
+    n2 = _re.search(r"[A-Z0-9]+-\d{6}-\d{2}", pg.inner_text("#inv")).group(0)
+    assert n2 != n1.group(0) and int(n2[-2:]) == int(n1.group(0)[-2:]) + 1, "the next deal that day didn't get the next number: " + n1.group(0) + " then " + n2
