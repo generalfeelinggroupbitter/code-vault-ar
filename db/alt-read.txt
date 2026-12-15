@@ -6935,3 +6935,5 @@ SOLD-READER | 2026-12-16 | 351 sales taken, 0 new saved on 0 cards, 0 strays
 SOLD-READER | 2026-12-16 | 564 sales taken, 501 new saved on 400 cards, 0 strays
 SOLD-READER | 2026-12-16 | 1227 sales taken, 1211 new saved on 743 cards, 3 strays
 SOLD-READER | 2026-12-16 | 700 sales taken, 673 new saved on 452 cards, 2 strays
+cresselia-japanese-skyscraping-perfection-full-art-087 | ONEREAD-DONE | 2026-12-16 | replaced 1 sales of the last 12 months with 9 from Alt; pop 11 grades
+garchomp-lv-x-japanese-moonlit-pursuit-holo | ONEREAD-DONE | 2026-12-16 | replaced 62 sales of the last 12 months with 50 from Alt; pop 25 grades

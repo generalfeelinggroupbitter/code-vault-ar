@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 298848 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 298844 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -49547,16 +49547,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-10-18 at $4,920
 
 ## 2007 Pokémon Japanese Moonlit Pursuit Garchomp Lv.X Holo
-`garchomp-lv-x-japanese-moonlit-pursuit-holo` · checked 2026-12-08 · -
+`garchomp-lv-x-japanese-moonlit-pursuit-holo` · checked 2026-12-16 · https://alt.xyz/itm/d1d92058-c867-4507-a7d0-00818b2ccb3d/sold
 
-- **PSA 10**: 35 sales, newest 2026-11-30 at $2,130
-- **PSA 9**: 14 sales, newest 2026-12-01 at $475
+- **PSA 10**: 15 sales, newest 2026-11-29 at $2,130
+- **PSA 9**: 12 sales, newest 2026-12-01 at $475
 - **PSA 8**: 7 sales, newest 2026-10-07 at $600
+- **PSA 7**: 3 sales, newest 2026-10-25 at $203
+- **PSA 6**: 1 sale, newest 2026-10-15 at $105
+- **PSA 2**: 2 sales, newest 2026-12-09 at $75
 - **CGC 10**: 2 sales, newest 2026-05-14 at $323
 - **CGC 8.5**: 1 sale, newest 2026-04-09 at $75
 - **BGS 10**: 1 sale, newest 2026-03-29 at $1,580
 - **BGS 9.5**: 1 sale, newest 2026-09-23 at $900
 - **BGS 9**: 1 sale, newest 2026-04-29 at $100
+- **CGC 5**: 1 sale, newest 2026-10-09 at $59
+- **CGC 6**: 1 sale, newest 2026-11-22 at $52
+- **CGC Authentic**: 1 sale, newest 2026-06-28 at $32
+- **CGC Pristine 10**: 1 sale, newest 2026-11-22 at $1,230
 
 ## 2007 Pokémon Japanese Official Book Promo Garchomp Lv.X #58 Holo
 `garchomp-lv-x-japanese-official-book-promo-58` · checked 2026-12-16 · https://alt.xyz/itm/b658ea3c-0ec4-432c-a471-fad522d285db/sold
@@ -54848,9 +54855,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 7 sales, newest 2026-07-05 at $35
 
 ## 2021 Pokémon Japanese Skyscraping Perfection Cresselia #087/067 Full Art
-`cresselia-japanese-skyscraping-perfection-full-art-087` · checked 2026-12-07 · -
+`cresselia-japanese-skyscraping-perfection-full-art-087` · checked 2026-12-16 · https://alt.xyz/itm/a04aeb22-478f-403d-818f-4ae6ff1329e2/sold
 
-- **PSA 10**: 2 sales, newest 2026-07-26 at $60
+- **PSA 10**: 4 sales, newest 2026-07-26 at $60
+- **PSA 9**: 2 sales, newest 2026-07-26 at $22
+- **CGC 10**: 1 sale, newest 2026-09-11 at $60
+- **CGC 9**: 2 sales, newest 2026-09-17 at $25
+- **CGC Pristine 10**: 1 sale, newest 2026-08-02 at $52
 
 ## 2021 Pokémon Japanese Skyscraping Perfection Duraludon V #076/067 Full Art
 `duraludon-v-japanese-skyscraping-perfection-full-art-076` · checked 2026-12-16 · https://alt.xyz/itm/53016496-84e9-4a8d-96de-23ad4da7a01f/sold
