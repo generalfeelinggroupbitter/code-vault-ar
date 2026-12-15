@@ -1,5 +1,13 @@
 [
  {
+  "n": 2,
+  "date": "2026-12-15",
+  "file": "issue-002.json",
+  "cover": "https://alt-images.b-cdn.net/external/ebay/ccg/20261130T000057/287748143585.jpg",
+  "scanned": 3053,
+  "picks": 12
+ },
+ {
   "n": 1,
   "date": "2026-12-09",
   "file": "issue-001.json",
