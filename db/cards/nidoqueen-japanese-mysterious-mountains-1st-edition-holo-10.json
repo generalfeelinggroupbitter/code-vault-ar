@@ -22,6 +22,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-13",
+   "g": "CGC 10",
+   "usd": 264,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
    "d": "2026-11-29",
    "g": "PSA 8",
    "usd": 155,
@@ -275,7 +281,7 @@
   "Fanatics",
   "Heritage"
  ],
- "asOf": "2026-12-10",
+ "asOf": "2026-12-16",
  "why": "set",
  "story": [
   [

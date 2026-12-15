@@ -39,6 +39,12 @@
    "v": "Alt-reported eBay (auction)"
   },
   {
+   "d": "2026-12-13",
+   "g": "CGC 10",
+   "usd": 28,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
    "d": "2026-12-07",
    "g": "PSA 10",
    "usd": 40,
@@ -463,12 +469,6 @@
    "g": "CGC 9",
    "usd": 9,
    "v": "Alt-reported eBay (auction)"
-  },
-  {
-   "d": "2026-10-12",
-   "g": "CGC 10",
-   "usd": 29,
-   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
   },
   {
    "d": "2026-10-10",

@@ -22,8 +22,14 @@
  "searched": [
   "eBay"
  ],
- "asOf": "2026-12-09",
+ "asOf": "2026-12-16",
  "sales": [
+  {
+   "d": "2026-12-13",
+   "g": "PSA 10",
+   "usd": 20400,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
   {
    "d": "2026-12-06",
    "g": "CGC 8",

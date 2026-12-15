@@ -13,6 +13,12 @@
  ],
  "sales": [
   {
+   "d": "2026-12-13",
+   "g": "CGC 9",
+   "usd": 1770,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
    "d": "2026-12-04",
    "g": "CGC 8",
    "usd": 1800,
@@ -230,7 +236,7 @@
   "eBay",
   "https://alt.xyz/itm/64305f3d-0a23-4c45-a132-27f85d80ef60/sold"
  ],
- "asOf": "2026-12-09",
+ "asOf": "2026-12-16",
  "why": "vault",
  "certs": {
   "6174565005": "CGC 10"

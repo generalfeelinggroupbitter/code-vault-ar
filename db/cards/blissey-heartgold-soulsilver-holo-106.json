@@ -12,8 +12,14 @@
  "nonHolo": false,
  "why": "other-grades",
  "certs": {},
- "asOf": "2026-12-11",
+ "asOf": "2026-12-16",
  "sales": [
+  {
+   "d": "2026-12-13",
+   "g": "CGC 7.5",
+   "usd": 62,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
   {
    "d": "2026-12-02",
    "g": "CGC 9.5",

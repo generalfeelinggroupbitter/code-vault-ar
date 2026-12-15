@@ -16,6 +16,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-13",
+   "g": "PSA 9",
+   "usd": 630,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
    "d": "2026-12-06",
    "g": "PSA 7",
    "usd": 193,
@@ -693,7 +699,7 @@
   "eBay",
   "https://alt.xyz/itm/b2c00612-9b46-4f24-bd8d-7bfba9ff626f/sold"
  ],
- "asOf": "2026-12-09",
+ "asOf": "2026-12-16",
  "lang": "en",
  "nonHolo": false,
  "searched": [

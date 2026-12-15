@@ -15,6 +15,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-13",
+   "g": "CGC 10",
+   "usd": 86,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
    "d": "2026-12-10",
    "g": "CGC Pristine 10",
    "usd": 200,
@@ -483,12 +489,6 @@
    "v": "Alt-reported PWCC/Fanatics Collect (auction)"
   },
   {
-   "d": "2026-04-11",
-   "g": "CGC 10",
-   "usd": 140,
-   "v": "Alt-reported eBay (best offer)"
-  },
-  {
    "d": "2026-03-21",
    "g": "BGS 9.5",
    "usd": 91,
@@ -569,7 +569,7 @@
  "sources": [
   "https://alt.xyz/itm/c4b2e429-3e55-4ff5-adc8-abf22d3dd626/sold"
  ],
- "asOf": "2026-12-12",
+ "asOf": "2026-12-16",
  "story": [
   [
    "Print",

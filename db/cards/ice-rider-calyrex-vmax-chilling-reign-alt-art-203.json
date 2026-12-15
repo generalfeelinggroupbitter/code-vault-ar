@@ -18,6 +18,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-13",
+   "g": "PSA 10",
+   "usd": 65,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
    "d": "2026-12-04",
    "g": "PSA 10",
    "usd": 80,
@@ -154,12 +160,6 @@
    "g": "CGC Pristine 10",
    "usd": 76,
    "v": "Alt-reported eBay (auction)"
-  },
-  {
-   "d": "2026-10-30",
-   "g": "PSA 10",
-   "usd": 115,
-   "v": "Alt-reported eBay (best offer)"
   },
   {
    "d": "2026-10-29",
@@ -476,7 +476,7 @@
   "goldin"
  ],
  "note": "",
- "asOf": "2026-12-10",
+ "asOf": "2026-12-16",
  "sources": [
   "https://alt.xyz/itm/4dd3807a-f0a9-41e6-afb2-db64ff626c8a/sold"
  ],
