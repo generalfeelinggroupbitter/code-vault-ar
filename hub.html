@@ -65,6 +65,7 @@ h2 { font: 900 30px/1.05 Poppins, sans-serif; letter-spacing: -.03em; margin: 6p
 .acts { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; }
 .locked { text-align: center; padding: 36px 20px; background: var(--soft); border-radius: 22px; margin-top: 18px; }
 .locked svg { width: 34px; height: 34px; fill: none; stroke: var(--ink); stroke-width: 2; }
+.chip.plan { background: #111; color: #fff; } .chip.plan.creator { background: #e80012; } .chip.plan.unlimited { background: #111; } .chip.plan.plus { background: #ffd3d3; color: #7a0010; }
 .back { border: 0; background: var(--soft); border-radius: 99px; padding: 9px 14px; font: 800 13px Poppins, sans-serif; margin-bottom: 8px; }
 .sheet { position: fixed; inset: 0; z-index: 20; background: rgba(0,0,0,.45); display: flex; align-items: flex-end; }
 .sheet[hidden] { display: none; }
@@ -1644,7 +1645,7 @@ function fitRoom(main) {   // your room fills what's left of the screen, so the 
 }
 function renderHomeRoom(main, host) {   // Code Base home: your room (friends come over), then your bases
   if (!store.get("featReset1", false)) { store.set("featReset1", true); const m0 = myProfile(); if (m0.featureId || m0.featureImg) store.set("me", { ...m0, featureId: "", featureImg: "" }); }   // launch: every frame starts empty
-  const me = myProfile(); if (host && host !== me.code) { go("@" + host); return; }   // rooms are private: other people see your vault, never your room
+  const me = myProfile(); if (host && host !== me.code) { location.replace("#@" + encodeURIComponent(host)); return; }   /* 16 Dec 2026 (owner: "back button keeps routing back to the same page"): replace, not add, so Back doesn't land here and bounce forward again */   // rooms are private: other people see your vault, never your room
   const visiting = null;
   if (visiting) {
     const back = el("button", "back", "← Your room"); back.type = "button"; back.addEventListener("click", () => go("base")); main.append(back);
@@ -2194,8 +2195,10 @@ function miniGame(done) {
 async function renderProfile(main, code) {
   if (code && code === myProfile().code) { go("me"); return; }   // your own profile: no follow or message buttons, just your page
   const p0 = INDEX.find((p) => p.code === code); if (!p0) { main.append(el("div", "empty", "No one with that Code Name.")); return; }
-  const back = el("button", "back", "← Back"); back.type = "button"; back.addEventListener("click", () => history.length > 1 ? history.back() : go(p0.kind === "creator" ? "red" : "base/crew")); main.append(back);
+  // 16 Dec 2026 (owner: "Back button here is wonky"): no second Back pill on a profile; the ← at the top already goes back
   const top = el("div", "pf"), kc = el("div", "chips center"); kc.append(el("span", p0.kind === "creator" ? "chip" : "chip plain", p0.kind === "creator" ? "Creator" : "Collector")); top.append(avatar(p0, 92), el("h2", "", nameOf(p0)), kc, el("p", "", p0.bio)); main.append(top);
+  // 16 Dec 2026 (owner: "I can't see ... the plan they're in"): their plan as a badge, from the server (section 21)
+  if (window.CVSocial && CVSocial.plansOf) CVSocial.plansOf([code]).then((m) => { const pl = m[code]; if (!pl) return; const lab = { creator: "Creator", unlimited: "Unlimited", plus: "Plus" }[pl]; if (!lab) return; const ch = el("span", "chip plan " + pl, "★ " + lab); kc.append(ch); }).catch(() => {});
   const st = el("div", "stats"); const add = (v, k) => { const d = el("div"); d.append(el("b", "", v), el("small", "", k)); st.append(d); };
   add(String(p0.slabs), "Slabs"); if (p0.kind === "creator") add((p0.followers / 1000).toFixed(1) + "K", "Following"); main.append(st);   // values stay private to their owner
   const acts = el("div", "acts");

@@ -675,3 +675,15 @@ drop policy if exists "own push tokens" on public.push_tokens;
 create policy "own push tokens" on public.push_tokens for all to authenticated using (user_id = auth.uid()) with check (user_id = auth.uid());
 grant select, insert, update, delete on public.push_tokens to authenticated;
 notify pgrst, 'reload schema';
+
+-- ===== 21. (16 Dec 2026) Show each member's plan on their profile (owner 02:10: "I can't see my friends vault or the plan they're in") =====
+-- Only the plan's name (creator, unlimited, plus) is shared, never codes, dates or payments. Free shows nothing.
+create or replace function public.plans_of(codes text[]) returns table (code text, plan text) language sql stable security definer set search_path = public as $$
+  select p.code, (select x.plan from (
+      select r.plan from public.code_redemptions r where r.user_id = p.user_id and r.until > now()
+      union all select s.tier from public.store_subs s where s.user_id = p.user_id and s.expires_at > now()
+    ) x order by (x.plan = 'creator') desc, (x.plan = 'unlimited') desc limit 1) as plan
+  from public.people p where p.code = any(codes[1:200]);
+$$;
+revoke all on function public.plans_of(text[]) from public, anon; grant execute on function public.plans_of(text[]) to authenticated;
+notify pgrst, 'reload schema';
