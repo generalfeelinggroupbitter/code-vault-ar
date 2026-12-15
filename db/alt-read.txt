@@ -6937,3 +6937,19 @@ SOLD-READER | 2026-12-16 | 1227 sales taken, 1211 new saved on 743 cards, 3 stra
 SOLD-READER | 2026-12-16 | 700 sales taken, 673 new saved on 452 cards, 2 strays
 cresselia-japanese-skyscraping-perfection-full-art-087 | ONEREAD-DONE | 2026-12-16 | replaced 1 sales of the last 12 months with 9 from Alt; pop 11 grades
 garchomp-lv-x-japanese-moonlit-pursuit-holo | ONEREAD-DONE | 2026-12-16 | replaced 62 sales of the last 12 months with 50 from Alt; pop 25 grades
+lt-surge-s-magneton-japanese-kuchiba-city-gym-deck-82-holo | MACHINE-FAIL | 2026-12-16 | no exact match in Alt search; Alt showed: nothing
+lucario-lv-x-japanese-black-star-promo-4 | MACHINE-FAIL | 2026-12-16 | no exact match in Alt search; Alt showed: nothing
+naruto-ccg-promo-pr061-gen-con-indy | MACHINE-FAIL | 2026-12-16 | no exact match in Alt search; Alt showed: nothing
+palkia-lv-x-japanese-dp-1st-edition-holo-promo | MACHINE-FAIL | 2026-12-16 | no exact match in Alt search; Alt showed: nothing
+raikou-suicune-legend-japanese-reviving-legends-1st-edition-holo-67 | MACHINE-FAIL | 2026-12-16 | no exact match in Alt search; Alt showed: nothing
+ramos-select-la-liga-2023-white-sparkle-183 | MACHINE-FAIL | 2026-12-16 | no exact match in Alt search; Alt showed: nothing
+rapidash-japanese-base-expansion-pack-1st-edition-holo-105 | MACHINE-FAIL | 2026-12-16 | no exact match in Alt search; Alt showed: nothing
+suicune-hgss-promo-hgss21-holo | MACHINE-FAIL | 2026-12-16 | no exact match in Alt search; Alt showed: 2010 Pokemon Heartgold and Soulsilver Promo Holo Suicune #HGSS21 (x3)
+torterra-lv-x-japanese-space-time-creation-1st-edition-promo | MACHINE-FAIL | 2026-12-16 | no exact match in Alt search; Alt showed: nothing
+tyranitar-japanese-base-expansion-pack-1st-edition-95 | MACHINE-FAIL | 2026-12-16 | no exact match in Alt search; Alt showed: 2001 Pokemon Expedition Japanese Holo Tyranitar #95 / 2000 Pokemon Neo 2 Crossing the Ruins Japanese Holo Tyranitar #248 / 2001 Pokemon Expedition Japanese Holo Tyranitar #95
+black-kyurem-ex-fa-japanese-paradise-dragona-77 | MACHINE-FAIL | 2026-12-16 | no exact match in Alt search; Alt showed: nothing
+charizard-ex-ur-gold-japanese-ruler-of-the-black-flame-139 | MACHINE-FAIL | 2026-12-16 | no exact match in Alt search; Alt showed: nothing
+double-pikachu-bandai-carddass-vending-1998-prism-3 | MACHINE-FAIL | 2026-12-16 | no exact match in Alt search; Alt showed: 1998 Bandai Carddass Pokemon Anime Series Prism Pikachu #3 (x3)
+entei-suicune-legend-heartgold-soulsilver-unleashed-95-bottom-half-holo | MACHINE-FAIL | 2026-12-16 | no exact match in Alt search; Alt showed: nothing
+feraligatr-japanese-heartgold-collection-1st-edition-reverse-holo-25 | MACHINE-FAIL | 2026-12-16 | no exact match in Alt search; Alt showed: 2009 Pokemon Heartgold Collection Japanese 1st Edition Holo Feraligatr #025 (x3)
+gengar-bandai-carddass-vending-1996-green-prism | MACHINE-FAIL | 2026-12-16 | no exact match in Alt search; Alt showed: nothing
