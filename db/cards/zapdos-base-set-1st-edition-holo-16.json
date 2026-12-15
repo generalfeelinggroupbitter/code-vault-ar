@@ -31,6 +31,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-14",
+   "g": "CGC 6",
+   "usd": 283,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-12-07",
    "g": "PSA 5",
    "usd": 290,
@@ -1307,7 +1313,7 @@
   "Heritage",
   "https://alt.xyz/itm/e1eeb2e0-6e87-49df-a5b2-7e950f1c07da/external"
  ],
- "asOf": "2026-12-08",
+ "asOf": "2026-12-16",
  "why": "set",
  "lang": "en",
  "searched": [

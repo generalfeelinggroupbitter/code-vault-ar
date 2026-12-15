@@ -28,6 +28,12 @@
  ],
  "sales": [
   {
+   "d": "2026-12-14",
+   "g": "CGC 3.5",
+   "usd": 46,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-12-09",
    "g": "BGS 8.5",
    "usd": 233,
@@ -1168,7 +1174,7 @@
    "v": "eBay (auction)"
   }
  ],
- "asOf": "2026-12-10",
+ "asOf": "2026-12-16",
  "sources": [
   "https://alt.xyz/itm/b7aa28e3-441b-47dd-9630-e4e46cc03e63/sold"
  ],

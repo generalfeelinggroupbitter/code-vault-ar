@@ -32,6 +32,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-14",
+   "g": "BGS 8.5",
+   "usd": 32,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-12-08",
    "g": "PSA 6",
    "usd": 47,
@@ -2422,7 +2428,7 @@
   "Fanatics",
   "https://alt.xyz/itm/231c1ef6-5564-4859-9ab7-935ea9445b6d/sold"
  ],
- "asOf": "2026-12-08",
+ "asOf": "2026-12-16",
  "why": "set",
  "lang": "en",
  "searched": [

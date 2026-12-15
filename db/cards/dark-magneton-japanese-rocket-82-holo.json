@@ -32,6 +32,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-15",
+   "g": "PSA 10",
+   "usd": 490,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
    "d": "2026-12-07",
    "g": "CGC 7.5",
    "usd": 33,
@@ -420,12 +426,6 @@
    "g": "PSA 10",
    "usd": 500,
    "v": "Alt-reported eBay (best offer)"
-  },
-  {
-   "d": "2026-10-05",
-   "g": "PSA 10",
-   "usd": 473,
-   "v": "Alt-reported CardHobby (auction)"
   },
   {
    "d": "2026-10-05",
@@ -1149,7 +1149,7 @@
   "Heritage",
   "Fanatics"
  ],
- "asOf": "2026-12-10",
+ "asOf": "2026-12-16",
  "why": "set",
  "story": [
   [

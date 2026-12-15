@@ -17,6 +17,12 @@
  ],
  "sales": [
   {
+   "d": "2026-12-14",
+   "g": "CGC 9",
+   "usd": 1275,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-12-09",
    "g": "PSA 7",
    "usd": 950,
@@ -943,7 +949,7 @@
   "eBay",
   "https://alt.xyz/itm/dbc556b5-eb77-4fac-9f77-aaeb3395834b/sold"
  ],
- "asOf": "2026-12-11",
+ "asOf": "2026-12-16",
  "certs": {},
  "note": "PSA 8 $1,100 on 2026-06-20 is more than 2x the next-lower PSA 8 sale ($399), lot page not checked. Full check 2026-12-07 (eBay 3 yr): PSA 9 $6,500 (5 Oct 2026, eBay) is more than 2x the next-lower PSA 9 sale ($980), lot page not checked. Rows titled plain \"Holo\" (no reverse), Ditto/Holon Phantoms #16 rows left out.",
  "pop": [

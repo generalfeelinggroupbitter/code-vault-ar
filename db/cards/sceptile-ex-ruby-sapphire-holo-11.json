@@ -23,6 +23,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-14",
+   "g": "PSA 8",
+   "usd": 293,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-12-06",
    "g": "PSA 8",
    "usd": 359,
@@ -357,12 +363,6 @@
    "g": "CGC Authentic",
    "usd": 10,
    "v": "Alt-reported PWCC/Fanatics Collect (auction)"
-  },
-  {
-   "d": "2026-07-18",
-   "g": "PSA 8",
-   "usd": 280,
-   "v": "Alt-reported eBay (best offer)"
   },
   {
    "d": "2026-07-15",
@@ -828,7 +828,7 @@
   "Heritage",
   "Fanatics"
  ],
- "asOf": "2026-12-11",
+ "asOf": "2026-12-16",
  "sources": [
   "https://alt.xyz/itm/e3d4d7e3-b5cb-4cff-bd52-16d06103b99a/sold"
  ],

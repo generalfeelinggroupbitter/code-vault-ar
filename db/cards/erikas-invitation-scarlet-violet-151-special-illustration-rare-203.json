@@ -18,6 +18,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-14",
+   "g": "PSA 10",
+   "usd": 80,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
    "d": "2026-12-10",
    "g": "PSA 10",
    "usd": 85,
@@ -249,12 +255,6 @@
    "d": "2026-11-21",
    "g": "PSA 8",
    "usd": 16,
-   "v": "Alt-reported eBay (auction)"
-  },
-  {
-   "d": "2026-11-19",
-   "g": "PSA 10",
-   "usd": 81,
    "v": "Alt-reported eBay (auction)"
   },
   {
@@ -1021,7 +1021,7 @@
  "searched": [
   "eBay"
  ],
- "asOf": "2026-12-11",
+ "asOf": "2026-12-16",
  "why": "set-sweep",
  "note": "eBay research 'pokemon 151 special illustration rare erikas invitation 203 psa 10' offset 0, single rows only. PSA 10 $800 on 2026-05-01 is more than 2x the next sale ($149.99), eBay research row only, lot page not checked. One row (Dec 8 2023, $155, grade not visible) left out.",
  "flags": [

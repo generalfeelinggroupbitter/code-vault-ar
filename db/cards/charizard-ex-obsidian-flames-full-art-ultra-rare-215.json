@@ -22,10 +22,16 @@
   "eBay (3-year)",
   "https://alt.xyz/itm/fc0001f7-35cc-43b3-80bf-925a7ced26b7/sold"
  ],
- "asOf": "2026-12-09",
+ "asOf": "2026-12-16",
  "why": "other-grades",
  "certs": {},
  "sales": [
+  {
+   "d": "2026-12-14",
+   "g": "PSA 9",
+   "usd": 44,
+   "v": "Alt-reported eBay (auction)"
+  },
   {
    "d": "2026-12-08",
    "g": "PSA 10",

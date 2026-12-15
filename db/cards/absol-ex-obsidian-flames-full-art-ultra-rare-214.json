@@ -20,10 +20,16 @@
   "Fanatics",
   "https://alt.xyz/itm/4ae50d2d-7e98-4bbb-9f82-15d96d1269ec/sold"
  ],
- "asOf": "2026-12-09",
+ "asOf": "2026-12-16",
  "why": "other-grades",
  "certs": {},
  "sales": [
+  {
+   "d": "2026-12-14",
+   "g": "PSA 9",
+   "usd": 40,
+   "v": "Alt-reported eBay (auction)"
+  },
   {
    "d": "2026-12-06",
    "g": "PSA 8",

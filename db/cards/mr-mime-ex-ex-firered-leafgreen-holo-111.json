@@ -9,6 +9,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-14",
+   "g": "PSA 9",
+   "usd": 510,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-12-06",
    "g": "PSA 10",
    "usd": 2400,
@@ -652,7 +658,7 @@
   "Heritage",
   "https://alt.xyz/itm/bbe66084-cd59-4fdf-80db-dd4d78b3ec05/sold"
  ],
- "asOf": "2026-12-12",
+ "asOf": "2026-12-16",
  "noSales": [],
  "note": "PSA 10 $1,200 on 2026-03-01 is more than 2x the next-lower sale, lot page not checked. PSA 10 $2,500 on 2026-08-30 is more than 2x the next-lower sale, lot page not checked.",
  "story": [

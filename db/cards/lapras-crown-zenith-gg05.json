@@ -16,6 +16,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-14",
+   "g": "CGC 10",
+   "usd": 37,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-12-09",
    "g": "PSA 10",
    "usd": 350,
@@ -817,7 +823,7 @@
   "Goldin",
   "Heritage"
  ],
- "asOf": "2026-12-11",
+ "asOf": "2026-12-16",
  "story": [
   [
    "Artwork",

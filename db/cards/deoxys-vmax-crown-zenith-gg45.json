@@ -16,6 +16,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-14",
+   "g": "PSA 10",
+   "usd": 113,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-12-07",
    "g": "BGS Black Label 10",
    "usd": 4300,
@@ -185,7 +191,7 @@
   "Goldin",
   "Heritage"
  ],
- "asOf": "2026-12-11",
+ "asOf": "2026-12-16",
  "story": [
   [
    "Artwork",

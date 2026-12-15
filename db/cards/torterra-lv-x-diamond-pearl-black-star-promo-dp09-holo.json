@@ -15,6 +15,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-14",
+   "g": "CGC 8.5",
+   "usd": 138,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-12-05",
    "g": "BGS 8",
    "usd": 500,
@@ -845,7 +851,7 @@
   "https://alt.xyz/itm/299478e3-f12f-4e47-8c48-8cee844a5b40/sold"
  ],
  "note": "Single sale at this grade, lot page not checked.",
- "asOf": "2026-12-11",
+ "asOf": "2026-12-16",
  "story": [
   [
    "Origin",

@@ -14,6 +14,24 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-15",
+   "g": "PSA 10",
+   "usd": 140,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-12-14",
+   "g": "PSA 10",
+   "usd": 130,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-12-14",
+   "g": "PSA 10",
+   "usd": 138,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
    "d": "2026-12-10",
    "g": "PSA 10",
    "usd": 143,
@@ -201,18 +219,6 @@
   },
   {
    "d": "2026-11-10",
-   "g": "PSA 10",
-   "usd": 158,
-   "v": "Alt-reported eBay (auction)"
-  },
-  {
-   "d": "2026-11-10",
-   "g": "PSA 10",
-   "usd": 145,
-   "v": "Alt-reported eBay (auction)"
-  },
-  {
-   "d": "2026-11-10",
    "g": "CGC 9",
    "usd": 26,
    "v": "Alt-reported eBay (auction)"
@@ -222,12 +228,6 @@
    "g": "CGC 9.5",
    "usd": 32,
    "v": "Alt-reported eBay (auction)"
-  },
-  {
-   "d": "2026-11-09",
-   "g": "PSA 10",
-   "usd": 150,
-   "v": "Alt-reported eBay (best offer)"
   },
   {
    "d": "2026-11-09",
@@ -989,7 +989,7 @@
  "sources": [
   "https://alt.xyz/itm/e32bb9d1-f491-4879-b6ce-27277625977d/sold"
  ],
- "asOf": "2026-12-12",
+ "asOf": "2026-12-16",
  "story": [
   [
    "Artwork",

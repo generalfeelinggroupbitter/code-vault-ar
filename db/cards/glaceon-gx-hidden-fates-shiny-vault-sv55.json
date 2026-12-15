@@ -15,6 +15,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-15",
+   "g": "PSA 10",
+   "usd": 138,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
    "d": "2026-12-08",
    "g": "PSA 10",
    "usd": 150,
@@ -163,12 +169,6 @@
    "g": "PSA 10",
    "usd": 90,
    "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
-  },
-  {
-   "d": "2026-11-16",
-   "g": "PSA 10",
-   "usd": 140,
-   "v": "Alt-reported eBay (best offer)"
   },
   {
    "d": "2026-11-15",
@@ -792,7 +792,7 @@
   "eBay",
   "Fanatics"
  ],
- "asOf": "2026-12-10",
+ "asOf": "2026-12-16",
  "why": "other-grades",
  "note": "eBay PSA 10/9 single sales 2024-25 (set search); newest 2026 sales not yet read.",
  "pop": [

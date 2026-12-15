@@ -15,6 +15,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-14",
+   "g": "PSA 10",
+   "usd": 212,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-12-08",
    "g": "PSA 10",
    "usd": 140,
@@ -109,12 +115,6 @@
    "g": "PSA 10",
    "usd": 175,
    "v": "Alt-reported CardHobby (auction)"
-  },
-  {
-   "d": "2026-11-29",
-   "g": "PSA 10",
-   "usd": 155,
-   "v": "Alt-reported eBay (best offer)"
   },
   {
    "d": "2026-11-29",
@@ -655,7 +655,7 @@
  "sources": [
   "https://alt.xyz/itm/6b779d51-52c8-46e9-a72b-bfb7439ccda9/sold"
  ],
- "asOf": "2026-12-10",
+ "asOf": "2026-12-16",
  "pop": [
   [
    "PSA 10",

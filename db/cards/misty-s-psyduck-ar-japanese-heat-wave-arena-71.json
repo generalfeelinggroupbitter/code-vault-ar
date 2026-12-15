@@ -15,6 +15,30 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-14",
+   "g": "CGC 9",
+   "usd": 16,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-12-14",
+   "g": "CGC 9",
+   "usd": 16,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-12-14",
+   "g": "CGC 9",
+   "usd": 18,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-12-14",
+   "g": "CGC 10",
+   "usd": 40,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
    "d": "2026-12-09",
    "g": "BGS 9.5",
    "usd": 40,
@@ -442,12 +466,6 @@
   },
   {
    "d": "2026-10-25",
-   "g": "CGC 10",
-   "usd": 43,
-   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
-  },
-  {
-   "d": "2026-10-25",
    "g": "CGC Pristine 10",
    "usd": 60,
    "v": "Alt-reported eBay (auction)"
@@ -538,12 +556,6 @@
   },
   {
    "d": "2026-08-23",
-   "g": "CGC 9",
-   "usd": 19,
-   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
-  },
-  {
-   "d": "2026-08-23",
    "g": "CGC 8",
    "usd": 19,
    "v": "Alt-reported PWCC/Fanatics Collect (auction)"
@@ -582,12 +594,6 @@
    "d": "2026-08-23",
    "g": "CGC 6.5",
    "usd": 17,
-   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
-  },
-  {
-   "d": "2026-08-16",
-   "g": "CGC 9",
-   "usd": 29,
    "v": "Alt-reported PWCC/Fanatics Collect (auction)"
   },
   {
@@ -1033,7 +1039,7 @@
  "sources": [
   "https://alt.xyz/itm/609e82fb-16cd-465d-babf-ecc669e53905/sold"
  ],
- "asOf": "2026-12-12",
+ "asOf": "2026-12-16",
  "story": [
   [
    "Artwork",

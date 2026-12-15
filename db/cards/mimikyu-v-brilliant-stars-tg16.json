@@ -16,6 +16,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-14",
+   "g": "PSA 10",
+   "usd": 355,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-12-10",
    "g": "PSA 10",
    "usd": 425,
@@ -146,12 +152,6 @@
    "g": "PSA 10",
    "usd": 380,
    "v": "Alt-reported eBay (auction)"
-  },
-  {
-   "d": "2026-12-04",
-   "g": "PSA 10",
-   "usd": 380,
-   "v": "Alt-reported eBay (best offer)"
   },
   {
    "d": "2026-12-04",
@@ -1034,7 +1034,7 @@
   "eBay",
   "https://alt.xyz/itm/1faac90e-e620-4427-98d7-22d73a5053b7/sold"
  ],
- "asOf": "2026-12-11",
+ "asOf": "2026-12-16",
  "lang": "en",
  "nonHolo": false,
  "searched": [

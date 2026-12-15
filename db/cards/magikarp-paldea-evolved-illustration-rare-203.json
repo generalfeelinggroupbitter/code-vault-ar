@@ -14,6 +14,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-15",
+   "g": "PSA 10",
+   "usd": 2900,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
    "d": "2026-12-10",
    "g": "PSA 10",
    "usd": 2610,
@@ -348,12 +354,6 @@
    "g": "PSA 10",
    "usd": 3100,
    "v": "Alt-reported eBay (auction)"
-  },
-  {
-   "d": "2026-11-22",
-   "g": "PSA 10",
-   "usd": 2880,
-   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
   },
   {
    "d": "2026-11-22",
@@ -1741,7 +1741,7 @@
   "https://alt.xyz/itm/ca7802e4-8838-4588-9fdd-cb31dd4717fd/sold"
  ],
  "note": "eBay per-card PSA 10 search 'paldea evolved magikarp 203 psa 10' offset 0 only (3-year, single-sale rows only; grouped rows, a $360 'PSA 10 Contender' row and blanket/Japanese rows left out). PSA 10 $4,900 on 2026-01-12 and 2026-05-09 are more than 2x neighbours (about $2,000-$2,800), eBay research rows, lot pages not checked; kept. Offset 100 page read. PSA 10 $338 (2026-11-30) and $499 (2026-11-26) are far below the $2,775-$4,400 sales of the same weeks (research rows, lot pages not checked; kept). Offset 50 page also read; PSA 10 $4,900 2026-05-12, $5,000 2026-06-12, $4,650 2026-06-28 are more than 2x the 2025 sales but match the 2026 run-up; PSA 10 $365 (2026-09-09) and $158.50 (2024-09-10) far below others (research rows, lot pages not checked; kept). Set-level Fanatics (?title=paldea evolved, page 1 only, Dec 2026 rows), Goldin, Heritage and Alt searches done 2026-12-07; per-card Fanatics/Alt/Goldin not done. PSA 9/8 per-card eBay not done. NOT SAVED because of the 120-sale cap in dbtool.py (this card already holds 119): Alt 2026-12-05 PSA 9 $346 (auction), PSA 7 $216 and $223 (auctions); Fanatics 2026-12-06 PSA 9 $335 and $369; eBay PSA 9/8/CGC per-card search. Owner: raise the cap or make it per grade.",
- "asOf": "2026-12-12",
+ "asOf": "2026-12-16",
  "flags": [
   "PSA 10 sale of $338 on 2026-11-30 is far from the usual $3,540 (left out of the price)",
   "PSA 10 sale of $499 on 2026-11-26 is far from the usual $3,540 (left out of the price)",

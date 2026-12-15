@@ -33,6 +33,12 @@
  ],
  "sales": [
   {
+   "d": "2026-12-14",
+   "g": "PSA 2",
+   "usd": 197,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-12-08",
    "g": "PSA 3",
    "usd": 330,
@@ -1887,7 +1893,7 @@
    "v": "Heritage (auction)"
   }
  ],
- "asOf": "2026-12-09",
+ "asOf": "2026-12-16",
  "note": "High-price notes: PSA 8 $515 on 2025-07-10 is more than 2x the next-lower PSA 8 sale ($179), lot page not checked | PSA 10 $21,000 on 2026-11-27 is more than 2x the next-lower PSA 10 sale ($3,480), lot page not checked | CGC 8 $600 on 2026-11-23 is more than 2x the next-lower CGC 8 sale ($240), lot page not checked | PSA 9 $2,800 on 2026-01-19 is more than 2x the next-lower PSA 9 sale ($1,200), lot page not checked | PSA 8 $2,000 on 2026-07-12 is more than 2x the next-lower PSA 8 sale ($569), lot page not checked PSA 10 $21,000 on 2026-11-27 is more than 2x the next sale, lot page not checked PSA 8 $515 on 2025-07-10 is more than 2x the next sale, lot page not checked PSA 8 $2,000 on 2026-07-12 is more than 2x the next sale, lot page not checked PSA 9 $2,800 on 2026-01-19 is more than 2x the next sale, lot page not checked",
  "pop": [
   [

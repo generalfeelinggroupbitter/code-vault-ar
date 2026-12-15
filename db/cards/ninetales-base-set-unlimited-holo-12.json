@@ -32,6 +32,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-14",
+   "g": "BGS 6",
+   "usd": 20,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-12-07",
    "g": "PSA 10",
    "usd": 1655,
@@ -2535,7 +2541,7 @@
   "eBay (3-year)",
   "https://alt.xyz/itm/710cddbb-ecad-42ef-b606-916a2aa2a162/sold"
  ],
- "asOf": "2026-12-08",
+ "asOf": "2026-12-16",
  "why": "set",
  "lang": "en",
  "searched": [

@@ -18,6 +18,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-14",
+   "g": "PSA 8",
+   "usd": 2051,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-12-09",
    "g": "PSA 8",
    "usd": 2650,
@@ -702,12 +708,6 @@
    "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-09-16",
-   "g": "PSA 8",
-   "usd": 2300,
-   "v": "Alt-reported eBay (best offer)"
-  },
-  {
    "d": "2026-09-14",
    "g": "PSA 3",
    "usd": 350,
@@ -1349,7 +1349,7 @@
   "Heritage",
   "eBay"
  ],
- "asOf": "2026-12-10",
+ "asOf": "2026-12-16",
  "note": "High-price notes: PSA 9 $4,680 on 2026-11-23 is more than 2x the next-lower PSA 9 sale ($800), lot page not checked. | CGC 9 $875 Heritage on 2026-05-13 is more than 2x the next sale ($264), lot page not checked",
  "story": [
   [

@@ -15,6 +15,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-14",
+   "g": "PSA 10",
+   "usd": 50,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
    "d": "2026-12-06",
    "g": "CGC Pristine 10",
    "usd": 22,
@@ -279,12 +285,6 @@
    "v": "Alt-reported PWCC/Fanatics Collect (auction)"
   },
   {
-   "d": "2026-09-19",
-   "g": "PSA 10",
-   "usd": 61,
-   "v": "Alt-reported eBay (auction)"
-  },
-  {
    "d": "2026-09-13",
    "g": "CGC 10",
    "usd": 20,
@@ -428,7 +428,7 @@
   "https://alt.xyz/itm/6991fd53-fa83-49f0-bd3e-ff170f2604f9/sold"
  ],
  "note": "Set-level pass only (Alt, Fanatics, eBay grouped rows); Goldin/Heritage set searches had no single-card sales.",
- "asOf": "2026-12-12",
+ "asOf": "2026-12-16",
  "story": [
   [
    "Artwork",

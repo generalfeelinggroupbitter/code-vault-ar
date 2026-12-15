@@ -14,6 +14,18 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-15",
+   "g": "CGC 2",
+   "usd": 25,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-12-14",
+   "g": "PSA 8",
+   "usd": 236,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
    "d": "2026-12-06",
    "g": "PSA 9",
    "usd": 824,
@@ -530,7 +542,7 @@
  "sources": [
   "https://alt.xyz/itm/b152081b-9c51-46fd-ac00-2ae25e0913c8/sold"
  ],
- "asOf": "2026-12-12",
+ "asOf": "2026-12-16",
  "note": "PSA 10 $40,000 on 2026-10-04 (eBay fixed price) is far above any other PSA 10 on file; lot page not checked. Kept per owner rule, lot pages not checked: PSA 10 $4,100 (15 Feb 2026, 17 bids; earlier $405-$600), PSA 9 $825 (22 Sep 2026; others $39-$265), PSA 6 $172.50 (17 Oct 2026; other $20). Reverse-holo and swirl copies left out.",
  "noSales": [
   "PSA 5"

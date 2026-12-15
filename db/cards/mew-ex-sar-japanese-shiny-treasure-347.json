@@ -15,6 +15,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-14",
+   "g": "PSA 10",
+   "usd": 630,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-12-12",
    "g": "CGC 10",
    "usd": 399,
@@ -961,7 +967,7 @@
   "https://alt.xyz/itm/b336dc00-763e-46bd-a61f-abcdcb1e355a/sold"
  ],
  "note": "PSA 10 $664 Fanatics 2026-12-06 is the only sale on file for this grade so far; lot page not checked. Heritage PSA 10 $1,812.50 (2026-05-14) and $1,625 (2026-09-03) are more than 2x the $660 Alt/Fanatics PSA 10 sales of Dec 2026; lot pages not checked.",
- "asOf": "2026-12-12",
+ "asOf": "2026-12-16",
  "story": [
   [
    "Artwork",

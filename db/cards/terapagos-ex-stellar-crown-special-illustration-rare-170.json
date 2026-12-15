@@ -14,6 +14,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-14",
+   "g": "PSA 9",
+   "usd": 22,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
    "d": "2026-12-10",
    "g": "PSA 10",
    "usd": 133,
@@ -1028,7 +1034,7 @@
  "sources": [
   "https://alt.xyz/itm/e25b8552-9931-46e4-b776-79aa35028890/sold"
  ],
- "asOf": "2026-12-12",
+ "asOf": "2026-12-16",
  "note": "High price (>2x next-lower PSA 10 sale of $330, 2026-04-23): PSA 10 $630 on 2026-06-20, $599.99 on 2026-06-24, $650 on 2026-07-08 (eBay); lot pages not checked, may mean demand went up.",
  "story": [
   [

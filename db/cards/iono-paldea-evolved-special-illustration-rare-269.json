@@ -14,6 +14,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-14",
+   "g": "PSA 10",
+   "usd": 155,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-12-11",
    "g": "PSA 9",
    "usd": 22,
@@ -1003,7 +1009,7 @@
   "https://alt.xyz/itm/c01f267d-dfb0-4618-b685-34ec3b2ae0cf/sold"
  ],
  "note": "eBay per-card 'paldea evolved iono 269 psa' offset 0 (3-year, single-sale rows only, $50+). PSA 9/8 rows of $50+ from the same search; the search page ends at Mar 2025 (no later single rows shown). Goldin set search 'paldea evolved' (sold, page 1): two PSA 9 sales, price shown includes premium. Heritage set search 'paldea evolved': PSA 10 $179 (2024-07-03). Set-level Fanatics (?title=paldea evolved, page 1 only, Dec 2026 rows), Goldin, Heritage and Alt searches done 2026-12-07; per-card Fanatics/Alt/Goldin not done. PSA 9/8 per-card eBay not done.",
- "asOf": "2026-12-12",
+ "asOf": "2026-12-16",
  "story": [
   [
    "Origin",

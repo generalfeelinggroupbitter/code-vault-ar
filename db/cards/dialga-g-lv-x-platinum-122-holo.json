@@ -18,6 +18,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-15",
+   "g": "PSA 5",
+   "usd": 92,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-06-28",
    "g": "CGC Authentic",
    "usd": 168,
@@ -36,7 +42,7 @@
  "sources": [
   "https://alt.xyz/itm/2e5ff9be-6c0a-4aed-be7b-9db81552b3a2/sold"
  ],
- "asOf": "2026-12-12",
+ "asOf": "2026-12-16",
  "story": [
   [
    "Error",

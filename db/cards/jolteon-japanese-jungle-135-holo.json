@@ -25,6 +25,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-15",
+   "g": "CGC 7.5",
+   "usd": 35,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
    "d": "2026-12-07",
    "g": "CGC 9",
    "usd": 185,
@@ -1353,7 +1359,7 @@
   "Heritage",
   "Fanatics"
  ],
- "asOf": "2026-12-08",
+ "asOf": "2026-12-16",
  "why": "set",
  "flags": [
   "PSA 1 sells above PSA 6 ($70 vs $44): check those sales are this card and grade"

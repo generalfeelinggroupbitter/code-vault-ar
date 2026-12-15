@@ -32,6 +32,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-14",
+   "g": "PSA 4",
+   "usd": 56,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-12-07",
    "g": "CGC 3.5",
    "usd": 70,
@@ -1064,12 +1070,6 @@
    "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-08-08",
-   "g": "PSA 4",
-   "usd": 109,
-   "v": "Alt-reported eBay (auction)"
-  },
-  {
    "d": "2026-08-06",
    "g": "PSA 3",
    "usd": 69,
@@ -1956,7 +1956,7 @@
   "Heritage",
   "https://alt.xyz/itm/d398085a-bd3c-41ed-a505-3694abd514f4/external"
  ],
- "asOf": "2026-12-08",
+ "asOf": "2026-12-16",
  "why": "set",
  "lang": "en",
  "searched": [

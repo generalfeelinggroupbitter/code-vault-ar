@@ -18,6 +18,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-15",
+   "g": "PSA 10",
+   "usd": 203,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
    "d": "2026-12-04",
    "g": "PSA 10",
    "usd": 189,
@@ -542,7 +548,7 @@
   "goldin"
  ],
  "note": "Alt Dec 3 2026 PSA 10 $200 was a best-offer sale, left out.",
- "asOf": "2026-12-10",
+ "asOf": "2026-12-16",
  "sources": [
   "https://alt.xyz/itm/59f1b657-dfd7-4a5f-96af-f86826833d37/sold"
  ],

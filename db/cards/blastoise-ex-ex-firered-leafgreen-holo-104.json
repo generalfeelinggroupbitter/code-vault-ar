@@ -9,6 +9,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-14",
+   "g": "PSA 9",
+   "usd": 2050,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-12-10",
    "g": "PSA 7",
    "usd": 690,
@@ -229,12 +235,6 @@
    "g": "PSA 9",
    "usd": 2800,
    "v": "Alt-reported eBay (best offer)"
-  },
-  {
-   "d": "2026-11-08",
-   "g": "PSA 9",
-   "usd": 2760,
-   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
   },
   {
    "d": "2026-11-08",
@@ -1204,7 +1204,7 @@
   "Heritage",
   "https://alt.xyz/itm/682d9651-9b00-4036-9221-04f7ef84e005/sold"
  ],
- "asOf": "2026-12-12",
+ "asOf": "2026-12-16",
  "noSales": [],
  "note": "PSA 10 $15,000 on 2026-06-17 is more than 2x the next-lower sale, lot page not checked.",
  "story": [

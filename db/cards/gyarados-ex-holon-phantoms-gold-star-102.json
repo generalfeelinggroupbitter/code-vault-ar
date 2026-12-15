@@ -19,6 +19,18 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-14",
+   "g": "BGS 8",
+   "usd": 6100,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-12-14",
+   "g": "BGS 6.5",
+   "usd": 3126,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-12-09",
    "g": "PSA 3",
    "usd": 2975,
@@ -1380,7 +1392,7 @@
   "Heritage",
   "eBay"
  ],
- "asOf": "2026-12-11",
+ "asOf": "2026-12-16",
  "note": "High-price notes: PSA 8 $11,100 on 2026-11-23 is more than 2x the next-lower PSA 8 sale ($3,555), lot page not checked",
  "story": [
   [

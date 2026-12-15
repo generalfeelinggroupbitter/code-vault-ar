@@ -15,6 +15,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-14",
+   "g": "PSA 9",
+   "usd": 223,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-12-10",
    "g": "BGS 9.5",
    "usd": 307,
@@ -235,12 +241,6 @@
    "g": "CGC 9",
    "usd": 210,
    "v": "Alt-reported PWCC/Fanatics Collect (auction)"
-  },
-  {
-   "d": "2026-11-21",
-   "g": "PSA 9",
-   "usd": 185,
-   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-11-19",
@@ -960,7 +960,7 @@
   "eBay",
   "Fanatics"
  ],
- "asOf": "2026-12-11",
+ "asOf": "2026-12-16",
  "why": "other-grades",
  "note": "PSA 10 $400 (2025-05-10) and $410 (2025-05-05) are more than 2x the $189 PSA 10 sale of 2024-09-28 (not graded in title); lot page not checked.",
  "pop": [

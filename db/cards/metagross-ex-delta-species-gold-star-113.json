@@ -17,6 +17,18 @@
  ],
  "sales": [
   {
+   "d": "2026-12-15",
+   "g": "PSA 2",
+   "usd": 1690,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-12-14",
+   "g": "PSA 1",
+   "usd": 1325,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-12-10",
    "g": "PSA 3",
    "usd": 1625,
@@ -900,12 +912,6 @@
   },
   {
    "d": "2026-06-03",
-   "g": "PSA 1",
-   "usd": 1407,
-   "v": "Alt-reported eBay (auction)"
-  },
-  {
-   "d": "2026-06-03",
    "g": "BGS 9",
    "usd": 4600,
    "v": "Alt-reported eBay (auction)"
@@ -1174,7 +1180,7 @@
   "eBay",
   "https://alt.xyz/itm/99c1c910-3280-46db-9cba-b1cedf0f2693/sold"
  ],
- "asOf": "2026-12-12",
+ "asOf": "2026-12-16",
  "note": "PSA 10 $3,240 on 2022-12-02 is more than 2x the next-lower sale (PSA 9 $960 / PSA 8 $1,375 are other grades), lot page not checked. PSA 9 $8,400 on 2026-11-23 is more than 2x the next-lower PSA 9 sale ($960), lot page not checked; PSA 10 $81,000 on 2026-11-20 is more than 2x the next-lower PSA 10 sale ($3,240), lot page not checked. | eBay rows with truncated dates left out",
  "certs": {},
  "pop": [

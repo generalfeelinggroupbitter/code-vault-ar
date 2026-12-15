@@ -20,6 +20,24 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-15",
+   "g": "PSA 9",
+   "usd": 75,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-12-14",
+   "g": "CGC 9",
+   "usd": 51,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-12-14",
+   "g": "PSA 9",
+   "usd": 90,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-12-11",
    "g": "CGC Pristine 10",
    "usd": 300,
@@ -222,18 +240,6 @@
    "g": "PSA 9",
    "usd": 74,
    "v": "Alt-reported PWCC/Fanatics Collect (auction)"
-  },
-  {
-   "d": "2026-12-06",
-   "g": "PSA 9",
-   "usd": 73,
-   "v": "Alt-reported eBay (auction)"
-  },
-  {
-   "d": "2026-12-06",
-   "g": "PSA 9",
-   "usd": 65,
-   "v": "Alt-reported eBay (best offer)"
   },
   {
    "d": "2026-12-06",
@@ -581,12 +587,6 @@
    "d": "2026-11-01",
    "g": "CGC 8",
    "usd": 92,
-   "v": "Alt-reported eBay (auction)"
-  },
-  {
-   "d": "2026-10-31",
-   "g": "CGC 9",
-   "usd": 70,
    "v": "Alt-reported eBay (auction)"
   },
   {
@@ -1206,7 +1206,7 @@
   "Heritage",
   "eBay"
  ],
- "asOf": "2026-12-13",
+ "asOf": "2026-12-16",
  "why": "other-grades",
  "note": "eBay PSA 10 (Feb-Nov 2026) and PSA 9 (Mar-Jul 2026) single sales; Fanatics Nov-Dec 2026 all grades; Heritage PSA 10 $362.50 Sep 2026. PSA 10 $262-$530, no sale above 2x its neighbours. Goldin only 2022-23 rows (older than the 120-sale cap).",
  "story": [

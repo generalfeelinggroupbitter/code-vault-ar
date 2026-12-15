@@ -10,6 +10,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-14",
+   "g": "PSA 10",
+   "usd": 4200,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-11-29",
    "g": "PSA 8",
    "usd": 223,
@@ -304,12 +310,6 @@
    "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-03-12",
-   "g": "PSA 10",
-   "usd": 1790,
-   "v": "Alt-reported eBay (auction)"
-  },
-  {
    "d": "2026-02-11",
    "g": "PSA 8",
    "usd": 72,
@@ -346,7 +346,7 @@
   "Fanatics",
   "https://alt.xyz/itm/f69f8fc1-dbb5-432f-8d18-905d2579cec4/sold"
  ],
- "asOf": "2026-12-12",
+ "asOf": "2026-12-16",
  "noSales": [],
  "note": "PSA 10 $4,000 on 2026-10-25 is more than 2x the next-lower sale, lot page not checked.",
  "pop": [

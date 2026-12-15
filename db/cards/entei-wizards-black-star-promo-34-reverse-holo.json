@@ -26,6 +26,18 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-15",
+   "g": "PSA 9",
+   "usd": 125,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-12-15",
+   "g": "PSA 9",
+   "usd": 80,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
    "d": "2026-12-10",
    "g": "CGC 10",
    "usd": 75,
@@ -555,12 +567,6 @@
   },
   {
    "d": "2026-11-24",
-   "g": "PSA 9",
-   "usd": 101,
-   "v": "Alt-reported eBay (auction)"
-  },
-  {
-   "d": "2026-11-24",
    "g": "PSA 4",
    "usd": 27,
    "v": "Alt-reported eBay (auction)"
@@ -587,12 +593,6 @@
    "d": "2026-11-22",
    "g": "PSA 6",
    "usd": 45,
-   "v": "Alt-reported eBay (best offer)"
-  },
-  {
-   "d": "2026-11-22",
-   "g": "PSA 9",
-   "usd": 105,
    "v": "Alt-reported eBay (best offer)"
   },
   {
@@ -1209,12 +1209,6 @@
   },
   {
    "d": "2026-10-23",
-   "g": "Sealed · PSA 10",
-   "usd": 315,
-   "v": "eBay (fixed price, sealed in cello pack)"
-  },
-  {
-   "d": "2026-10-23",
    "g": "PSA 5",
    "usd": 39,
    "v": "Alt-reported eBay (auction)"
@@ -1242,6 +1236,12 @@
    "g": "CGC Pristine 10",
    "usd": 760,
    "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-23",
+   "g": "Sealed · PSA 10",
+   "usd": 315,
+   "v": "eBay (fixed price, sealed in cello pack)"
   },
   {
    "d": "2026-10-22",
@@ -1365,12 +1365,6 @@
   },
   {
    "d": "2026-10-13",
-   "g": "Sealed · PSA 9",
-   "usd": 91.43,
-   "v": "eBay (fixed price, sealed in cello pack)"
-  },
-  {
-   "d": "2026-10-13",
    "g": "PSA 3",
    "usd": 33,
    "v": "Alt-reported eBay (auction)"
@@ -1380,6 +1374,12 @@
    "g": "CGC 8",
    "usd": 50,
    "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-13",
+   "g": "Sealed · PSA 9",
+   "usd": 91.43,
+   "v": "eBay (fixed price, sealed in cello pack)"
   },
   {
    "d": "2026-10-12",
@@ -2531,7 +2531,7 @@
   "Fanatics",
   "Heritage"
  ],
- "asOf": "2026-12-11",
+ "asOf": "2026-12-16",
  "why": "set",
  "story": [
   [
