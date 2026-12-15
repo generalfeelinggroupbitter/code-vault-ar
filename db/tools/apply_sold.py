@@ -12,7 +12,7 @@ try: pack = json.loads(gzip.decompress(base64.b64decode("".join(text.split()))))
 except Exception as e: sys.exit(f"SOLD TEXT DAMAGED ({e}): run cvSold.retake() in the Alt tab, then take() again")
 today = dt.date.today(); cut = (today - dt.timedelta(days=365)).isoformat()
 by = collections.defaultdict(list)
-for cid, d, g, usd, house, typ, sid in pack["sales"]:
+for cid, d, g, usd, house, typ, sid, *_ in pack["sales"]:
     if d >= cut: by[cid].append({"d": d, "g": g, "usd": int(usd), "v": f"Alt-reported {house} ({typ})"})
 added = cards = 0; strays = []
 for cid, new in by.items():

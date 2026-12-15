@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Card list for THE SOLD READER (db/tools/alt_sold.js). Owner, 16 Dec 2026 03:45.
    python3 db/tools/sold_index.py   -> db/sold-index.json
-   Each card: [id, official name, number key]. The reader only tests a sale against cards with the same number,
+   Each card: [id, official name, number key, year, words that must NOT be in the sale name]. The reader only tests a sale against cards with the same number,
    so 50 sales are matched in a few milliseconds. 'assets' keeps Alt asset ids already matched (from earlier runs)."""
 import json, os, re
 cards = []
@@ -15,7 +15,8 @@ for f in sorted(os.listdir("db/cards")):
     if not key:   # fall back to the last number in the id
         nums = [x for x in f[:-5].split("-") if re.fullmatch(r"[a-z]*\d+[a-z]*", x)]
         key = nums[-1].lstrip("0") if nums else ""
-    cards.append([f[:-5], nm, key])
+    yr = (re.match(r"(19|20)\d\d", nm) or [""])[0]
+    cards.append([f[:-5], nm, key, yr, [w.upper() for w in (c.get("not") or [])]])
 old = {}
 if os.path.exists("db/sold-index.json"):
     try: old = json.load(open("db/sold-index.json")).get("assets", {})

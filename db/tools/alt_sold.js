@@ -22,7 +22,7 @@
   S.found = S.found || []; S.amb = S.amb || []; S.seen = S.seen || new Set(); S.asset = S.asset || {}; S.newAssets = S.newAssets || {};
   S.pages = S.pages || 0; S.rows = S.rows || 0; S.skipped = S.skipped || 0; S.gap = S.gap || 2500;
   S.load = async () => { const j = await (await fetch(RAW + "db/sold-index.json", { cache: "no-store" })).json();
-    S.byNum = {}; S.names = {}; for (const [id, n, k] of j.cards) { (S.byNum[k] = S.byNum[k] || []).push(id); S.names[id] = n; }
+    S.byNum = {}; S.names = {}; S.year = {}; S.not = {}; for (const [id, n, k, y, no] of j.cards) { (S.byNum[k] = S.byNum[k] || []).push(id); S.names[id] = n; S.year[id] = y || ""; S.not[id] = no || []; }
     Object.assign(S.asset, j.assets || {}); return j.cards.length; };
   // the 50 sales of the page on screen, from the page's own memory
   const docs = () => { const root = document.getElementById("root"), rk = root && Object.keys(root).find((k) => k.startsWith("__reactContainer")); let st = rk && root[rk]; st = st && st.stateNode && st.stateNode.current || st;
@@ -43,12 +43,15 @@
     if (!co || isNaN(n) || !(usd > 0) || d.skippedReason || !d.soldDate) { S.skipped++; return; }
     let id = d.assetId && S.asset[d.assetId];
     if (!id) { const key = String(d.cardNumber || "").toLowerCase().replace(/^0+/, ""), cands = S.byNum[key] || [];
-      const hit = cands.filter((cid) => M()(d.name, cid, S.names[cid]));
+      const up = String(d.name || "").toUpperCase(), yr = (String(d.name || "").match(/^(19|20)\d\d/) || [""])[0];
+      // 16 Dec 04:00: two safety checks so a sale of a DIFFERENT printing is never saved on our card (Base Set 2, Celebrations, Evolutions
+      // reprints carry the same number and Pokemon): the year must be the card's year, and none of the card's NOT words may be in the name
+      const hit = cands.filter((cid) => M()(d.name, cid, S.names[cid]) && !S.not[cid].some((w) => up.includes(w)) && (!yr || !S.year[cid] || yr === S.year[cid] || (S.yearOff = (S.yearOff || 0) + 1, S.yearLog = (S.yearLog || []).concat(S.yearLog && S.yearLog.length >= 60 ? [] : [d.name + " =/= " + cid]), false)));
       if (hit.length > 1) { if (S.amb.length < 300) S.amb.push(d.name + " => " + hit.join(" / ")); return; }
       if (!hit.length) return; id = hit[0]; if (d.assetId) { S.asset[d.assetId] = id; S.newAssets[d.assetId] = id; } }
-    S.found.push([id, d.soldDate, gname(co, n), usd, house(d.auctionHouse), TYPE[d.auctionType] || "auction", d.id]); };
+    S.found.push([id, d.soldDate, gname(co, n), usd, house(d.auctionHouse), TYPE[d.auctionType] || "auction", d.id, String(d.name).slice(0, 90)]); };
   S.status = () => (S.running ? "RUNNING" : "STOPPED") + " | page " + S.page + " | pages read " + S.pages + " | sales read " + S.rows + " | ours " + S.found.length +
-    " (waiting to be taken) | two-card sales skipped " + S.amb.length + " | oldest date " + (S.oldest || "-") + (S.note ? " | " + S.note : "");
+    " (waiting to be taken) | two-card sales skipped " + S.amb.length + " | year mismatches refused " + (S.yearOff || 0) + " | oldest date " + (S.oldest || "-") + (S.note ? " | " + S.note : "");
   S.stop = () => { S.gen = (S.gen || 0) + 1; S.running = false; return S.status(); };
   S.run = (until) => { if (S.running) return S.status(); if (!S.byNum) return "run await cvSold.load() first"; if (!M()) return "load alt_machine.js first (its matcher is used)";
     S.running = true; S.note = ""; const gen = S.gen = (S.gen || 0) + 1;
