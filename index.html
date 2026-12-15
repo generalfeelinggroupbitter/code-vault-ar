@@ -299,6 +299,8 @@ body.real #pill, body.real #fitBtn, body.real #hint { display: none !important; 
 .realbar .torch { padding: 6px 8px; background: rgba(255,255,255,.14); color: #fff; } .realbar .torch svg { width: 16px; height: 16px; display: block; fill: currentColor; }
 .realbar .torch[aria-pressed="true"] { background: #ffd54a; color: #000; }
 .realbar #realText { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
+/* 15 Dec 2026 (owner: "I can't even see what card it recognised"): a found card's name wraps onto two lines instead of "Typhl…" */
+.realbar.ok { border-radius: 22px; width: calc(100% - 24px); } .realbar.ok #realText { flex: 1 1 auto; white-space: normal; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-height: 1.25; font-size: 12px; overflow-wrap: anywhere; }
 .realbar button { flex: none; border: 0; border-radius: 999px; padding: 8px 12px; background: var(--fg); color: #000; font: 800 12px Poppins, sans-serif; cursor: pointer; }
 .snapv { position: fixed; inset: 0; z-index: 6; background: #000; }
 .snapv[hidden] { display: none; }
@@ -1474,7 +1476,9 @@ $("realList").addEventListener("click", async () => {
   const r = window.CVList.add({ id: s.id, name: s.name, grader: d.grader, grade: d.grade, cert: d.cert || s.cert, photo, sales: d.sales, pop: d.pop });
   syncListBtn(); toast(r === "full" ? "Phone storage is full" : "Added to your vendor list"); try { if (navigator.vibrate) navigator.vibrate(15); } catch (e) {}
 });
-function setRealText(t, ok) { syncListBtn(); $("realText").textContent = t; $("realBar").classList.toggle("ok", !!ok); $("realBar").classList.toggle("guide", !ok && GUIDE.test(t)); $("rFrame").classList.toggle("ok", !!ok); $("rFrameText").textContent = ""; }
+function setRealText(t, ok) { syncListBtn();
+  if (ok) t = String(t).replace(/^(Recognised|Label read|Comps in|Found) · /, "✓ ").replace(/\b(19|20)\d{2}\s+Pok[eé]mon\s+/i, "").replace(/\bPok[eé]mon\s+(\(\d{4}\)\s*)?/i, "").replace(/ - /g, " · ");   // 15 Dec: the card itself first, no "Pokémon 2000" filler
+  $("realText").textContent = t; $("realBar").classList.toggle("ok", !!ok); $("realBar").classList.toggle("guide", !ok && GUIDE.test(t)); $("rFrame").classList.toggle("ok", !!ok); $("rFrameText").textContent = ""; }
 function showFrame(on) { if (on !== frameOn) { frameOn = on; $("rFrame").hidden = !on; } }
 function frameBox() {   // the guide frame: bigger while scanning so the slab fills more of the camera picture
   const big = !realId, fw = big ? Math.min(W * 0.64, H * 0.52 * 0.62) : Math.min(W * 0.44, H * 0.42 * 0.62), fh = fw / 0.62, cx = W / 2, cy = H * (big ? 0.46 : 0.44);
@@ -1580,16 +1584,16 @@ function onCode(txt) {
   // 13 Dec 2026 15:45 (owner: "do the build", faster scans): a barcode on a slab that isn't in the vault is looked up in the
   // service's memory of every cert read before; a hit shows the market in about a second, with no photo upload. A miss lets
   // the label read carry on as usual (it no longer stops at a bare "cert … not in your vault" card).
-  const n = nums[0]; if (certTried.has(n)) return; certTried.add(n); certLookup(n); return;
+  const n = nums[0]; if (certTried.has(n)) return; certTried.add(n); scanClock.start(); certLookup(n); return;
 }
 const certTried = new Set();
 async function certLookup(n) {
   try {
-    const ctl = new AbortController(), t = setTimeout(() => ctl.abort(), 3000);
+    const ctl = new AbortController(), t = setTimeout(() => ctl.abort(), 4000);   // 15 Dec: room for PSA's own lookup of a new cert (≤2.5 s)
     const o = await fetch(SCAN_INBOX + "/cert?c=" + n, { signal: ctl.signal }).then((r) => (r.ok ? r.json() : null)).catch(() => null); clearTimeout(t);
     if (!o || !(o.name) || !realMode || realId || snapping) return;
     const L = visionL(o); L.cert = n; countScan();
-    setRealText("Found · " + titleCase(L.name) + " · checking…", true);
+    setRealText("Found · " + titleCase(L.name) + " · " + scanClock.done("barcode") + " · checking…", true);
     await goMarket({ name: titleCase(L.full || (L.name + (L.set && !L.name.includes(String(L.set).toUpperCase()) ? " " + L.set : ""))), grader: L.grader, grade: L.grade, cert: n, year: L.year, num: L.num, read: readOf(L) });
   } catch (e) {}
 }
@@ -1793,7 +1797,9 @@ function cropOf(src, x, y, w, h, outW, ink) {   // a crop, enlarged; ink: greysc
   const g = c.getContext("2d", { willReadFrequently: true }); g.imageSmoothingQuality = "high"; g.drawImage(src, x, y, w, h, 0, 0, c.width, c.height);
   if (ink) { const im = g.getImageData(0, 0, c.width, c.height), d = im.data; let lo = 255, hi = 0; const L = new Uint8ClampedArray(d.length / 4);
     for (let i = 0; i < L.length; i++) { const v = 0.3 * d[i * 4] + 0.59 * d[i * 4 + 1] + 0.11 * d[i * 4 + 2]; L[i] = v; }
-    const sorted = Array.from(L).sort((p, q) => p - q); lo = sorted[(sorted.length * 0.03) | 0]; hi = sorted[(sorted.length * 0.97) | 0]; const sc = 255 / Math.max(20, hi - lo);
+    const hist = new Uint32Array(256); for (let i = 0; i < L.length; i++) hist[L[i]]++;   // 15 Dec 2026 (owner: "the best scanner", faster): a histogram, not a sort of every pixel
+    { let acc = 0, a = L.length * 0.03, b = L.length * 0.97; lo = -1; for (let v = 0; v < 256; v++) { acc += hist[v]; if (lo < 0 && acc >= a) lo = v; if (acc >= b) { hi = v; break; } } }
+    const sc = 255 / Math.max(20, hi - lo);
     for (let i = 0; i < L.length; i++) { const v = Math.max(0, Math.min(255, (L[i] - lo) * sc)); d[i * 4] = d[i * 4 + 1] = d[i * 4 + 2] = v; } g.putImageData(im, 0, 0); }
   return c;
 }
@@ -1882,7 +1888,9 @@ async function dbIndex() {
   try { const j = await (await fetch("db/index.json?t=" + Math.floor(Date.now() / 300000))).json(); if (j && j.cards) { dbIdx = j; dbAt = Date.now(); } } catch (e) {}
   return dbIdx;
 }
-const dbNorm = (t) => " " + String(t || "").toUpperCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^A-Z0-9#/.]+/g, " ").replace(/\s+/g, " ").trim() + " ";
+// 15 Dec 2026 (owner's CGC 10 Neo Genesis Typhlosion went to the web search though it's in the database): CGC labels shorten
+// "1st Edition" to "1st Ed.", so it is spelled out before matching against the database's words
+const dbNorm = (t) => " " + String(t || "").toUpperCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/\b1ST\s*ED(ITION\b|\b\.?)/g, "1ST EDITION ").replace(/[^A-Z0-9#/.]+/g, " ").replace(/\s+/g, " ").trim() + " ";
 const dbHas = (t, w) => { const q = dbNorm(w).trim(); if (!q) return false; if (t.includes(" " + q + " ")) return true; const pw = q.split(" ").filter((x) => x !== "OF" && x !== "THE" && x !== "AND"); if (pw.length < 2) return false; const tw = t.replace(/\//g, " ").trim().split(" "); return pw.every((x) => tw.indexOf(x) >= 0); };
 async function dbFind(L) {
   const idx = await dbIndex(); if (!idx) return null;
@@ -1946,6 +1954,12 @@ function histSave(s, thumb) {
 try { if (/[?&]to=list\b/.test(location.search)) sessionStorage.setItem("cv.toList", "1"); else sessionStorage.removeItem("cv.toList"); } catch (x) {}
 function thumbOf(src, b) { try { const c = document.createElement("canvas"); c.width = 260; c.height = Math.round(260 * b.h / b.w); c.getContext("2d").drawImage(src, b.x, b.y, b.w, b.h, 0, 0, c.width, c.height); return c.toDataURL("image/jpeg", 0.72); } catch (e) { return ""; } }
 const SCAN_INBOX = "https://codevault-scans.generalfeelinggroup.workers.dev";   // the Cloudflare scan inbox (worker/scan-inbox.js)
+// 15 Dec 2026 (owner: "build the best scanner"): a stopwatch on every scan, from the moment the label is sharp to "Found",
+// shown on screen ("1.4s") and kept for the last 40 scans (cv.scanTimes) so the speed at a fair can be checked afterwards
+const scanClock = { t0: 0, bytes: 0, start() { this.t0 = performance.now(); this.bytes = 0; this.ai = 0; },
+  done(how) { if (!this.t0) return ""; const s = (performance.now() - this.t0) / 1000; this.t0 = 0;
+    try { const a = JSON.parse(localStorage.getItem("cv.scanTimes") || "[]"); a.unshift({ at: Date.now(), s: Math.round(s * 100) / 100, how, ai: this.ai || 0, kb: Math.round(this.bytes * 0.75 / 1024), net: (navigator.connection && navigator.connection.effectiveType) || "" }); localStorage.setItem("cv.scanTimes", JSON.stringify(a.slice(0, 40))); } catch (e) {}
+    return s.toFixed(1) + "s"; } };
 // 14 Dec 2026 (owner: "faster scanner"): keep the line to the label reader open while Scans is on screen. A phone drops an idle
 // connection after a little while, and opening a new one on 4G (and the browser's "may I send this?" check) cost up to a second per read.
 let warmAt = 0;
@@ -2119,8 +2133,11 @@ async function visionRead(frame, b, vw, vh, force) {
   // 13 Dec 2026 15:41 (owner at a fair, ~10 s): the service logs showed the read itself takes ~2.8 s and the phone's upload over
   // the busy 4G the rest. So: one small label picture (no second whole picture alongside), sent as plain text so the phone skips
   // the extra "may I send this?" round trip; the whole picture only if the label picture shows nothing.
-  const x0 = Math.max(0, b.x - b.w * 0.15), y0 = Math.max(0, b.y - b.h * 0.1), x1 = Math.min(vw, b.x + b.w * 1.15), y1 = Math.min(vh, b.y + b.h * 0.45);
-  const small = cropOf(frame, x0, y0, x1 - x0, y1 - y0, Math.min(800, Math.round(x1 - x0)), false).toDataURL("image/jpeg", 0.65);
+  // 15 Dec 2026 (owner: "build the best scanner", faster at fairs): only the label strip (not the top of the card art), in sharp
+  // black and white, about a third of the old picture's size: a quicker upload on 4G, a quicker read, and bigger text for the reader
+  const x0 = Math.max(0, b.x - b.w * 0.12), y0 = Math.max(0, b.y - b.h * 0.08), x1 = Math.min(vw, b.x + b.w * 1.12), y1 = Math.min(vh, b.y + b.h * 0.33);
+  const small = cropOf(frame, x0, y0, x1 - x0, y1 - y0, Math.min(720, Math.max(480, Math.round(x1 - x0))), true).toDataURL("image/jpeg", 0.6);
+  scanClock.bytes = small.length;
   const ctl = new AbortController(), t = setTimeout(() => ctl.abort(), 12000); let refused = false;
   const ask = (img) => fetch(SCAN_INBOX + "/read", { method: "POST", headers: { "content-type": "text/plain" }, body: JSON.stringify({ img }), signal: ctl.signal })
     .then((r) => { if (!r.ok) { refused = true; return null; } return r.json(); }).then((o) => (o && !o.error ? o : null)).catch(() => null);
@@ -2131,7 +2148,7 @@ async function visionRead(frame, b, vw, vh, force) {
     const wholeP = force ? ask(cropOf(frame, 0, 0, vw, vh, Math.round(vw * Math.min(1, 1100 / Math.max(vw, vh))), false).toDataURL("image/jpeg", 0.7)) : null;
     let o = await ask(small);
     if (!good(o) && !refused && wholeP) { const w = await wholeP; if (good(w) || !o) o = w; }
-    if (good(o)) { countScan(); return o; }   // a free scan is used only when a slab is actually read
+    if (good(o)) { countScan(); scanClock.ai = o.ms || 0; return o; }   // a free scan is used only when a slab is actually read
     if (refused) visionWait = performance.now() + 20000; else if (o && o.none) visionWait = performance.now() + 800;
     return o;
   } finally { clearTimeout(t); }
@@ -2153,7 +2170,7 @@ async function readFrameLabel(full, status) {
   const vw = video.videoWidth, vh = video.videoHeight; let frame = null, best = -1;
   // hands shake: keep the crispest of a few looks. 14 Dec 2026 (owner: "faster scanner"): two looks 60 ms apart (three on a tap),
   // was four 90 ms apart; the automatic scan has already checked the label is sharp before it gets here
-  const looks = full ? 3 : 2;
+  const looks = full ? 3 : 1;   // 15 Dec: the automatic read already checked the label is sharp, so one look (was two, 60 ms apart)
   for (let i = 0; i < looks; i++) {
     const c = document.createElement("canvas"); c.width = vw; c.height = vh; c.getContext("2d").drawImage(video, 0, 0);
     const sc = sharpness(c, vw * 0.2, vh * 0.15, vw * 0.6, vh * 0.5); if (sc > best) { best = sc; frame = c; }
@@ -2198,7 +2215,7 @@ function voteCert(a) {   // the number most looks agree on; failing that, digit 
 }
 function voteText(a) { const n = {}; a.forEach((t) => { const k = String(t).toUpperCase().replace(/\s+/g, " ").trim(); n[k] = (n[k] || 0) + 1; }); const top = Object.keys(n).sort((p, q) => n[q] - n[p] || q.length - p.length)[0]; return a.find((t) => String(t).toUpperCase().replace(/\s+/g, " ").trim() === top) || a[0]; }
 async function autoScan(now) {
-  if (!realMode || realId || snapping || autoBusy || now - autoT < 700 || !video.videoWidth || video.readyState < 2) return;
+  if (!realMode || realId || snapping || autoBusy || now - autoT < 400 || !video.videoWidth || video.readyState < 2) return;   // 15 Dec: looks every 0.4 s (was 0.7 s)
   autoT = now; autoBusy = true;
   try {
     const b = videoBox(), lb = labelBox(b, video.videoWidth, video.videoHeight);
@@ -2206,7 +2223,7 @@ async function autoScan(now) {
     if (dark && !torchOn) { if (await setTorch(true, true)) { setRealText("Too dark · light on", false); return; } }
     if (torchOn && torchAuto && sharpness.glare > 0.12) { await setTorch(false); setRealText("Glare from the light · light off, tilt the slab a little", false); return; }
     if (sh < 5) { setRealText(dark && !torchTrack() ? "Too dark to read · find more light" : "Hold your slab in the frame · label at the top", false); return; }
-    setRealText("Reading the label…", false);
+    setRealText("Reading the label…", false); scanClock.start();
     const r = await readFrameLabel(false);
     if (!realMode || realId || snapping) return;
     const L = r.L; let known = vaultMatch(L);
@@ -2223,7 +2240,7 @@ async function autoScan(now) {
       if (!realMode || realId || snapping) return; known = vaultMatch(L);
     }
     if (known || (L.grade && L.name && L.name.replace(/[^A-Z]/g, "").length >= 3 && (L.cert || L.vision))) {
-      setRealText("Found · " + (known ? known.name : titleCase(L.name)) + " · checking…", true);
+      setRealText("Found · " + (known ? known.name : titleCase(L.name)) + " · " + scanClock.done(known ? "vault" : L.barcodeRead ? "label+barcode" : "label") + " · checking…", true);
       await goMarket(known ? { name: known.name, grader: known.info.grader, grade: known.info.grade, cert: certOf(known) || L.cert, read: readOf(L) } : { name: titleCase(L.full || (L.name + (L.set && !L.name.includes(String(L.set).toUpperCase()) ? " " + L.set : ""))), grader: L.grader, grade: L.grade, cert: L.cert, year: L.year, num: L.num, read: readOf(L) }, { src: r.frame, box: r.box });
     } else {
       // 13 Dec 2026 13:15 (owner: "can we on the flash only in dark conditions"): a label that won't read no longer switches the
@@ -2240,7 +2257,7 @@ async function snapLive() {
   try {
     // 13 Dec 15:11 (owner: "when I tap to scan it takes too long"): no waiting for a background read to finish first
     if (!torchOn) { const b = videoBox(); sharpness(video, b.x, b.y, b.w, b.h * 0.3); if (sharpness.mean < 55 && (await setTorch(true, true))) await new Promise((r) => setTimeout(r, 450)); }   // dark: light on before the photo
-    const r = await readFrameLabel(true, (i) => { $("snapStat").textContent = "Reading it on your phone… " + i + "/3"; });
+    scanClock.start(); const r = await readFrameLabel(true, (i) => { $("snapStat").textContent = "Reading it on your phone… " + i + "/3"; }); scanClock.done("tap");
     if (facing === "user") r.frame.classList.add("mirror"); sv.prepend(r.frame); snapShot = r.frame; snapBox = r.box;
     if (!snapping) return; lastRead = readOf(r.L); showReading(r.L, r.label);
     if (r.L.vision && r.L.grade && (r.L.cert || vaultMatch(r.L)) && (r.L.full || r.L.name)) setTimeout(() => { if (snapping && !$("snapRes").hidden) $("srGo").click(); }, 150);   // a clear read goes straight on
@@ -2248,7 +2265,7 @@ async function snapLive() {
 }
 $("srRetake").addEventListener("click", snapClose);
 
-if (location.hostname === "localhost" || /[?&]debug=1/.test(location.search)) { window.__cvScan = onCode; window.__cvOpen = (tab) => { infoTab = tab; drawDetail(); return info.innerText; }; window.__cvSlab = (id) => { const x = slabs.find((q) => q.id === (id || currentId)); return x ? JSON.parse(JSON.stringify({ id: x.id, name: x.name, builtin: !!x.builtin, info: x.info || null, foil: x.foil || null })) : null; }; window.__cvIds = () => slabs.map((q) => q.id); window.__cvGo = (f) => goMarket(f, null); window.__cvVote = voteCert; window.__cvMatch = (L) => { const m = vaultMatch(L); return m ? m.id : null; }; window.__cvSnap = snapCheck; window.__cvParse = parseLabel; window.__cvAutoMask = async (id) => { const x = slabs.find((q) => q.id === id); await autoMask(x, "front"); return x.foil.front.mask || null; }; window.__cvShow = showReading; window.__cvMarket = marketFor; window.__cvFollow = () => follow && { ok: follow.ok, cx: Math.round(follow.cx), cy: Math.round(follow.cy), h: Math.round(follow.h), ang: follow.ang || 0, pts: follow.klt ? follow.klt.pts.length : 0, miss: follow.miss, t: video.currentTime.toFixed(1) }; }   // local testing only
+if (location.hostname === "localhost" || /[?&]debug=1/.test(location.search)) { window.__cvScan = onCode; window.__cvOpen = (tab) => { infoTab = tab; drawDetail(); return info.innerText; }; window.__cvSlab = (id) => { const x = slabs.find((q) => q.id === (id || currentId)); return x ? JSON.parse(JSON.stringify({ id: x.id, name: x.name, builtin: !!x.builtin, info: x.info || null, foil: x.foil || null })) : null; }; window.__cvIds = () => slabs.map((q) => q.id); window.__cvGo = (f) => goMarket(f, null); window.__cvVision = (cv, force) => visionRead(cv, { x: cv.width * 0.2, y: cv.height * 0.12, w: cv.width * 0.6, h: cv.height * 0.76 }, cv.width, cv.height, force); window.__cvClock = scanClock; window.__cvBar = setRealText; window.__cvCrop = cropOf; window.__cvVote = voteCert; window.__cvMatch = (L) => { const m = vaultMatch(L); return m ? m.id : null; }; window.__cvSnap = snapCheck; window.__cvParse = parseLabel; window.__cvAutoMask = async (id) => { const x = slabs.find((q) => q.id === id); await autoMask(x, "front"); return x.foil.front.mask || null; }; window.__cvShow = showReading; window.__cvMarket = marketFor; window.__cvFollow = () => follow && { ok: follow.ok, cx: Math.round(follow.cx), cy: Math.round(follow.cy), h: Math.round(follow.h), ang: follow.ang || 0, pts: follow.klt ? follow.klt.pts.length : 0, miss: follow.miss, t: video.currentTime.toFixed(1) }; }   // local testing only
 function foundReal(s, how, at, tpl) {
   realId = s.id; $("realClear").hidden = false; $("realPick").hidden = true; const d = s.info || {}; startTrack(s, at && at.h ? at : null, tpl);
   const gr = d.grader ? (d.grader + " " + d.grade).trim() : ""; setRealText((how === "scan" ? "Label read · " : how === "look" || how === "snap" ? "Recognised · " : "") + s.name + (gr && !s.name.toUpperCase().includes(gr.toUpperCase()) ? " · " + gr : ""), true);
