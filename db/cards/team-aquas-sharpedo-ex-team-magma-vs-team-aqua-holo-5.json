@@ -17,6 +17,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-13",
+   "g": "CGC 9",
+   "usd": 104,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-11-25",
    "g": "CGC 7.5",
    "usd": 25,
@@ -184,7 +190,7 @@
   "eBay",
   "https://alt.xyz/itm/a3dab718-3117-4103-9917-7b308719ee96/sold"
  ],
- "asOf": "2026-12-11",
+ "asOf": "2026-12-16",
  "lang": "en",
  "nonHolo": false,
  "searched": [

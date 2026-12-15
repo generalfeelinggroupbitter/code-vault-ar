@@ -44,6 +44,12 @@
    "v": "Alt-reported eBay (best offer)"
   },
   {
+   "d": "2026-12-13",
+   "g": "CGC 8.5",
+   "usd": 137,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-12-07",
    "g": "CGC 8.5",
    "usd": 189,
@@ -1176,12 +1182,6 @@
    "g": "CGC 8.5",
    "usd": 275,
    "v": "Alt-reported eBay (auction)"
-  },
-  {
-   "d": "2026-07-21",
-   "g": "CGC 8.5",
-   "usd": 214,
-   "v": "Alt-reported eBay (best offer)"
   },
   {
    "d": "2026-07-19",

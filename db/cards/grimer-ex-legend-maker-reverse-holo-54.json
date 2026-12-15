@@ -18,6 +18,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-13",
+   "g": "CGC 10",
+   "usd": 270,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-12-02",
    "g": "PSA 1",
    "usd": 170,
@@ -382,7 +388,7 @@
   "eBay",
   "Heritage"
  ],
- "asOf": "2026-12-10",
+ "asOf": "2026-12-16",
  "note": "High-price notes: PSA 9 $400 on 2026-10-09 is more than 2x the next-lower sale ($145), lot page not checked.",
  "pop": [
   [

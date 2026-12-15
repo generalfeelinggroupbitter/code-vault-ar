@@ -18,6 +18,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-13",
+   "g": "PSA 1",
+   "usd": 90,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-12-06",
    "g": "PSA 8",
    "usd": 1104,
@@ -712,7 +718,7 @@
   "Fanatics",
   "eBay"
  ],
- "asOf": "2026-12-10",
+ "asOf": "2026-12-16",
  "story": [
   [
    "Origin",

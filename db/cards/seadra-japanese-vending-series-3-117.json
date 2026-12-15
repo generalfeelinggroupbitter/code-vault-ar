@@ -24,6 +24,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-13",
+   "g": "PSA 9",
+   "usd": 96,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-12-05",
    "g": "PSA 10",
    "usd": 699,
@@ -348,12 +354,6 @@
    "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-05-27",
-   "g": "PSA 9",
-   "usd": 174,
-   "v": "Alt-reported eBay (best offer)"
-  },
-  {
    "d": "2026-05-24",
    "g": "CGC 10",
    "usd": 70,
@@ -423,7 +423,7 @@
   "Heritage",
   "eBay"
  ],
- "asOf": "2026-12-11",
+ "asOf": "2026-12-16",
  "why": "set",
  "story": [
   [

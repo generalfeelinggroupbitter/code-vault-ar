@@ -16,6 +16,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-13",
+   "g": "PSA 5",
+   "usd": 47,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
    "d": "2026-11-15",
    "g": "CGC 9",
    "usd": 9,
@@ -62,7 +68,7 @@
  "sources": [
   "https://alt.xyz/itm/4aa91550-bb47-4194-871d-581f952c5910/sold"
  ],
- "asOf": "2026-12-13",
+ "asOf": "2026-12-16",
  "story": [
   [
    "Artwork",

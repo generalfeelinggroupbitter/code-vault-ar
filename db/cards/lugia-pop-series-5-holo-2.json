@@ -16,6 +16,12 @@
  },
  "sales": [
   {
+   "d": "2026-12-13",
+   "g": "PSA 8",
+   "usd": 1775,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-12-10",
    "g": "CGC 7.5",
    "usd": 460,
@@ -575,12 +581,6 @@
   },
   {
    "d": "2026-09-25",
-   "g": "Non-holo · PSA 9",
-   "usd": 484,
-   "v": "Alt sold data"
-  },
-  {
-   "d": "2026-09-25",
    "g": "CGC 8.5",
    "usd": 899,
    "v": "Alt-reported eBay (auction)"
@@ -598,16 +598,22 @@
    "v": "Alt-reported eBay (best offer)"
   },
   {
-   "d": "2026-09-24",
-   "g": "Signed · PSA Authentic",
-   "usd": 812.5,
-   "v": "Heritage (auction, signed by Mitsuhiro Arita)"
+   "d": "2026-09-25",
+   "g": "Non-holo · PSA 9",
+   "usd": 484,
+   "v": "Alt sold data"
   },
   {
    "d": "2026-09-24",
    "g": "PSA Authentic",
    "usd": 813,
    "v": "Alt-reported Heritage (auction)"
+  },
+  {
+   "d": "2026-09-24",
+   "g": "Signed · PSA Authentic",
+   "usd": 812.5,
+   "v": "Heritage (auction, signed by Mitsuhiro Arita)"
   },
   {
    "d": "2026-09-23",
@@ -623,15 +629,15 @@
   },
   {
    "d": "2026-09-21",
-   "g": "Non-holo · PSA 9",
-   "usd": 425,
-   "v": "eBay"
-  },
-  {
-   "d": "2026-09-21",
    "g": "CGC 7",
    "usd": 350,
    "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-09-21",
+   "g": "Non-holo · PSA 9",
+   "usd": 425,
+   "v": "eBay"
   },
   {
    "d": "2026-09-19",
@@ -929,15 +935,15 @@
   },
   {
    "d": "2026-03-28",
-   "g": "Signed · PSA Authentic",
-   "usd": 875,
-   "v": "Heritage (auction, signed by Mitsuhiro Arita)"
-  },
-  {
-   "d": "2026-03-28",
    "g": "PSA Authentic",
    "usd": 875,
    "v": "Alt-reported Heritage (auction)"
+  },
+  {
+   "d": "2026-03-28",
+   "g": "Signed · PSA Authentic",
+   "usd": 875,
+   "v": "Heritage (auction, signed by Mitsuhiro Arita)"
   },
   {
    "d": "2026-03-23",
@@ -1493,7 +1499,7 @@
   "Heritage",
   "https://alt.xyz/itm/64dda059-285b-44eb-9310-c57dca9593b4/sold"
  ],
- "asOf": "2026-12-12",
+ "asOf": "2026-12-16",
  "why": "scan",
  "searched": [
   "Alt",

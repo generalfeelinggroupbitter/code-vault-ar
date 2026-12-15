@@ -29,6 +29,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-13",
+   "g": "CGC 9.5",
+   "usd": 42,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-12-09",
    "g": "CGC 9",
    "usd": 99,
@@ -1022,7 +1028,7 @@
   "Heritage",
   "Fanatics"
  ],
- "asOf": "2026-12-11",
+ "asOf": "2026-12-16",
  "why": "set",
  "story": [
   [

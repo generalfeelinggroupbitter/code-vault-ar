@@ -30,6 +30,12 @@
  ],
  "sales": [
   {
+   "d": "2026-12-13",
+   "g": "PSA 7",
+   "usd": 310,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-12-06",
    "g": "PSA 9",
    "usd": 1230,
@@ -679,7 +685,7 @@
   }
  ],
  "note": "High-price notes: PSA 10 $28,500 on 2026-09-18 is more than 2x the next-lower PSA 10 sale ($350), lot page not checked | Torchic reverse PSA 10 $28,500 (2026-09-18) was titled #66 by the seller; two other titles say #65, so it is filed here; number not verified",
- "asOf": "2026-12-11",
+ "asOf": "2026-12-16",
  "pop": [
   [
    "PSA 10",

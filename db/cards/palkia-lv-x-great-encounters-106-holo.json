@@ -18,6 +18,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-13",
+   "g": "PSA 7",
+   "usd": 375,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
    "d": "2026-12-02",
    "g": "PSA 7",
    "usd": 550,
@@ -457,7 +463,7 @@
  "sources": [
   "https://alt.xyz/itm/9b4a30a0-a49f-4b17-8af6-7919deb3ea83/sold"
  ],
- "asOf": "2026-12-10",
+ "asOf": "2026-12-16",
  "flags": [
   "PSA 7 sells above PSA 8 ($900 vs $534): check those sales are this card and grade"
  ],

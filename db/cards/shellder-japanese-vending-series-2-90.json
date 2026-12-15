@@ -24,6 +24,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-13",
+   "g": "PSA 10",
+   "usd": 910,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-12-07",
    "g": "PSA 9",
    "usd": 149,
@@ -388,12 +394,6 @@
    "g": "PSA 10",
    "usd": 700,
    "v": "Alt-reported eBay (best offer)"
-  },
-  {
-   "d": "2026-03-07",
-   "g": "PSA 10",
-   "usd": 600,
-   "v": "Alt-reported eBay (auction)"
   }
  ],
  "note": "Japanese Vending Series 2 (Red) (1998) sticker-sheet card, regular (non-glossy) finish. Glossy copies and the 1996 Bandai Carddass vending cards are different cards and are not counted here. Sales from eBay sold research (3 years); rows with an unclear grade, glossy finish or lots were left out. PSA 1 rows were left out pending a check.",
@@ -407,7 +407,7 @@
   "Heritage",
   "eBay"
  ],
- "asOf": "2026-12-11",
+ "asOf": "2026-12-16",
  "why": "set",
  "story": [
   [

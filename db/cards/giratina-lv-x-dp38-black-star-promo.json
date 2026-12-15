@@ -13,6 +13,18 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-13",
+   "g": "PSA 8",
+   "usd": 635,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-12-13",
+   "g": "PSA 8",
+   "usd": 635,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-12-10",
    "g": "PSA 7",
    "usd": 457,
@@ -421,12 +433,6 @@
    "v": "Alt-reported Alt (auction)"
   },
   {
-   "d": "2026-09-29",
-   "g": "PSA 8",
-   "usd": 2099,
-   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
-  },
-  {
    "d": "2026-09-28",
    "g": "PSA 5",
    "usd": 225,
@@ -665,7 +671,7 @@
   "eBay (90-day)",
   "https://alt.xyz/itm/3680b5e9-e906-4df0-91ce-45423113173c/sold"
  ],
- "asOf": "2026-12-11",
+ "asOf": "2026-12-16",
  "note": "eBay sold shows 90 days; Alt chips not yet read.",
  "flags": [
   "PSA 9 has two price groups ($250 to $35,000): probably two different cards or versions mixed; check and split",

@@ -18,6 +18,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-13",
+   "g": "BGS 8.5",
+   "usd": 116,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-12-03",
    "g": "PSA 10",
    "usd": 2340,
@@ -747,7 +753,7 @@
   "Fanatics",
   "eBay"
  ],
- "asOf": "2026-12-11",
+ "asOf": "2026-12-16",
  "note": "High-price notes: PSA 9 $372 on 2026-11-23 is more than 2x the next-lower PSA 9 sale ($134), lot page not checked. PSA 10 $2,250 on 2026-07-19 is more than 2x the next-lower PSA 10 sale ($996), lot page not checked.",
  "pop": [
   [

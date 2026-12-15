@@ -16,6 +16,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-13",
+   "g": "PSA 10",
+   "usd": 117,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-12-06",
    "g": "CGC Pristine 10",
    "usd": 99,
@@ -591,7 +597,7 @@
   "https://alt.xyz/itm/93b2da3b-562e-493e-a82f-7e79571691d4/sold"
  ],
  "note": "eBay per card, offset 0. PSA 10 $1,000 on 2026-03-16 is more than 2x the next PSA 10 sale ($203.50), lot page not checked; kept per owner rule. Set sweep: Alt/Fanatics/Goldin/Heritage at set level, eBay per card (offset 0).",
- "asOf": "2026-12-09",
+ "asOf": "2026-12-16",
  "flags": [
   "PSA 10 sale of $1,000 on 2026-03-16 is far from the usual $115 (left out of the price)"
  ],

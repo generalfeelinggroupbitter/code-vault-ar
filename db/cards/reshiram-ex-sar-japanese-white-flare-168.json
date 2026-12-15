@@ -21,6 +21,12 @@
    "v": "Alt-reported eBay (best offer)"
   },
   {
+   "d": "2026-12-13",
+   "g": "PSA 10",
+   "usd": 165,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-12-08",
    "g": "PSA 10",
    "usd": 155,
@@ -121,12 +127,6 @@
    "g": "CGC Pristine 10",
    "usd": 192,
    "v": "Alt-reported PWCC/Fanatics Collect (auction)"
-  },
-  {
-   "d": "2026-11-28",
-   "g": "PSA 10",
-   "usd": 221,
-   "v": "Alt-reported CardHobby (auction)"
   },
   {
    "d": "2026-11-25",

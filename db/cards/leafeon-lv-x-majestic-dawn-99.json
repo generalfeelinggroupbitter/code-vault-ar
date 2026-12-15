@@ -14,6 +14,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-13",
+   "g": "PSA 8",
+   "usd": 1200,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-12-10",
    "g": "PSA 7",
    "usd": 800,
@@ -270,12 +276,6 @@
    "g": "PSA 8",
    "usd": 3150,
    "v": "Alt-reported eBay (auction)"
-  },
-  {
-   "d": "2026-11-01",
-   "g": "PSA 8",
-   "usd": 2100,
-   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
   },
   {
    "d": "2026-11-01",
@@ -840,7 +840,7 @@
   "eBay (90-day)",
   "https://alt.xyz/itm/f2052092-af70-446a-addc-3bc27a0dac9e/sold"
  ],
- "asOf": "2026-12-11",
+ "asOf": "2026-12-16",
  "note": "eBay sold shows 90 days; Alt chips not yet read.",
  "story": [
   [

@@ -15,6 +15,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-13",
+   "g": "PSA 9",
+   "usd": 49,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-12-08",
    "g": "CGC Pristine 10",
    "usd": 90,
@@ -928,7 +934,7 @@
  "sources": [
   "https://alt.xyz/itm/028efcfe-3ad0-45d7-b12d-69289183f39d/sold"
  ],
- "asOf": "2026-12-09",
+ "asOf": "2026-12-16",
  "pop": [
   [
    "PSA 10",

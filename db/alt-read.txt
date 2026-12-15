@@ -6922,3 +6922,4 @@ SOLD-READER | 2026-12-16 | 143 sales taken, 143 new saved on 127 cards, 1 strays
 SOLD-READER | 2026-12-16 | 486 sales taken, 485 new saved on 351 cards, 0 strays
 SOLD-READER | 2026-12-16 | 913 sales taken, 909 new saved on 563 cards, 1 strays
 SOLD-READER | 2026-12-16 | 688 sales taken, 674 new saved on 402 cards, 1 strays
+SOLD-READER | 2026-12-16 | 870 sales taken, 867 new saved on 575 cards, 3 strays

@@ -19,6 +19,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-13",
+   "g": "CGC 7.5",
+   "usd": 13,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
    "d": "2026-12-06",
    "g": "PSA 10",
    "usd": 138,
@@ -937,7 +943,7 @@
   "eBay"
  ],
  "note": "eBay Seller Hub 3-yr, single-sale rows only; Premium File and unclear-title rows left out.",
- "asOf": "2026-12-09",
+ "asOf": "2026-12-16",
  "story": [
   [
    "Artist",

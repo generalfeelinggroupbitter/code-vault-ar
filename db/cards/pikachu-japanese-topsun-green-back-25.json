@@ -19,10 +19,16 @@
  "searched": [
   "Fanatics"
  ],
- "asOf": "2026-12-12",
+ "asOf": "2026-12-16",
  "why": "set",
  "note": "Topsun (1995-97) Green Back printing; the other back colour and 'TOP' error cards are separate. eBay only so far.",
  "sales": [
+  {
+   "d": "2026-12-13",
+   "g": "PSA 7",
+   "usd": 153,
+   "v": "Alt-reported eBay (auction)"
+  },
   {
    "d": "2026-12-02",
    "g": "CGC 4",

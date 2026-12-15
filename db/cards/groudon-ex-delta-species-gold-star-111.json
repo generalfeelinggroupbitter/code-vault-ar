@@ -19,6 +19,18 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-13",
+   "g": "CGC 7.5",
+   "usd": 2700,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-12-13",
+   "g": "PSA 8",
+   "usd": 4870,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-12-10",
    "g": "PSA 1",
    "usd": 1376,
@@ -1265,7 +1277,7 @@
   "Heritage",
   "eBay"
  ],
- "asOf": "2026-12-11",
+ "asOf": "2026-12-16",
  "note": "High-price notes: PSA 9 $1,966 on 2025-06-02 is more than 2x the next-lower PSA 9 sale ($960), lot page not checked; PSA 9 $7,500 on 2026-11-23 is more than 2x the next-lower PSA 9 sale ($2,750), lot page not checked. | Left out: \"Mystery Grab\" PSA 5 $42.50, PSA 4.5 row, rows with truncated dates",
  "pop": [
   [

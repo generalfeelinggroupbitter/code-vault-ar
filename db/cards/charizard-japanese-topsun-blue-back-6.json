@@ -22,10 +22,16 @@
   "Heritage",
   "eBay"
  ],
- "asOf": "2026-12-09",
+ "asOf": "2026-12-16",
  "why": "set",
  "note": "Topsun (1995-97) Blue Back printing; the other back colour and 'TOP' error cards are separate. eBay only so far. | eBay PSA 6 $2,650 (30 Jun 2026, title without #6, possibly No Number) and unnumbered PSA 7 rows left out as unclear",
  "sales": [
+  {
+   "d": "2026-12-13",
+   "g": "PSA 8",
+   "usd": 1625,
+   "v": "Alt-reported eBay (auction)"
+  },
   {
    "d": "2026-12-07",
    "g": "PSA 8",
@@ -516,12 +522,6 @@
    "d": "2026-03-05",
    "g": "PSA 1",
    "usd": 380,
-   "v": "Alt-reported eBay (auction)"
-  },
-  {
-   "d": "2026-03-01",
-   "g": "PSA 8",
-   "usd": 1200,
    "v": "Alt-reported eBay (auction)"
   },
   {
