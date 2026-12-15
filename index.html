@@ -2146,9 +2146,10 @@ async function visionRead(frame, b, vw, vh, force) {
   try {
     // 14 Dec 2026 (owner: "faster scanner"): a tap sends the whole picture at the same time as the label picture, not after it
     // failed, so a label outside the guide frame no longer costs a second wait
-    const wholeP = force ? ask(cropOf(frame, 0, 0, vw, vh, Math.round(vw * Math.min(1, 1100 / Math.max(vw, vh))), false).toDataURL("image/jpeg", 0.7)) : null;
+    // 16 Dec 2026 (owner: "I want both to be as fast"): a tap sends the same small label strip as the automatic read; the whole
+    // picture goes only if the strip shows no label (it was sent alongside, and on 4G the two uploads slowed each other down)
     let o = await ask(small);
-    if (!good(o) && !refused && wholeP) { const w = await wholeP; if (good(w) || !o) o = w; }
+    if (force && !good(o) && !refused) { const w = await ask(cropOf(frame, 0, 0, vw, vh, Math.round(vw * Math.min(1, 900 / Math.max(vw, vh))), true).toDataURL("image/jpeg", 0.6)); if (good(w) || !o) o = w; }
     if (good(o)) { countScan(); scanClock.ai = o.ms || 0; return o; }   // a free scan is used only when a slab is actually read
     if (refused) visionWait = performance.now() + 20000; else if (o && o.none) visionWait = performance.now() + 800;
     return o;
@@ -2171,7 +2172,7 @@ async function readFrameLabel(full, status) {
   const vw = video.videoWidth, vh = video.videoHeight; let frame = null, best = -1;
   // hands shake: keep the crispest of a few looks. 14 Dec 2026 (owner: "faster scanner"): two looks 60 ms apart (three on a tap),
   // was four 90 ms apart; the automatic scan has already checked the label is sharp before it gets here
-  const looks = full ? 3 : 1;   // 15 Dec: the automatic read already checked the label is sharp, so one look (was two, 60 ms apart)
+  const looks = 1;   // 16 Dec 2026 (owner: "I want both to be as fast"): a tap takes one look too (was three)   // 15 Dec: the automatic read already checked the label is sharp, so one look (was two, 60 ms apart)
   for (let i = 0; i < looks; i++) {
     const c = document.createElement("canvas"); c.width = vw; c.height = vh; c.getContext("2d").drawImage(video, 0, 0);
     const sc = sharpness(c, vw * 0.2, vh * 0.15, vw * 0.6, vh * 0.5); if (sc > best) { best = sc; frame = c; }
@@ -2188,11 +2189,7 @@ async function readFrameLabel(full, status) {
   if (v && !v.none && (v.name || v.cert)) L = visionL(v);
   else if (v && v.none && !full) L = parseLabel("");   // Claude saw no label: no need to try again on the phone
   else if (!full) L = parseLabel("");   // 13 Dec 15:29: the automatic scan never falls back to reading on the phone (heavy, it made the whole phone lag when the reader was refusing); a tap on ◯ still can
-  else {   // the scan service can't be reached: read it on the phone instead
-    status && status(1);
-    const ink = cropOf(frame, lb.x, lb.y, lb.w, lb.h, 1800, true), crops = [[ink, full ? [6, 3] : [6]]]; if (full) crops.push([cropOf(frame, b.x, b.y, b.w, b.h, 1800, true), [6]]);
-    L = await bestReading(crops, status);
-  }
+  else L = parseLabel("");   // 16 Dec 2026 (owner: "Reading it on your phone… 3/3", "too slow"): a tap never falls back to the slow reading on the phone; it says so at once and you retake or type it
   const nums = code ? (String(code).match(/\d{7,10}/g) || []) : []; if (nums.length) L.cert = nums.sort((p, q) => q.length - p.length)[0];   // the barcode is exact
   if (code) L.barcodeRead = String(code);
   return { L, label, frame, box: b };
@@ -2258,7 +2255,8 @@ async function snapLive() {
   try {
     // 13 Dec 15:11 (owner: "when I tap to scan it takes too long"): no waiting for a background read to finish first
     if (!torchOn) { const b = videoBox(); sharpness(video, b.x, b.y, b.w, b.h * 0.3); if (sharpness.mean < 55 && (await setTorch(true, true))) await new Promise((r) => setTimeout(r, 450)); }   // dark: light on before the photo
-    scanClock.start(); const r = await readFrameLabel(true, (i) => { $("snapStat").textContent = "Reading it on your phone… " + i + "/3"; }); scanClock.done("tap");
+    const pre = document.createElement("canvas"); pre.width = video.videoWidth; pre.height = video.videoHeight; try { pre.getContext("2d").drawImage(video, 0, 0); if (facing === "user") pre.classList.add("mirror"); sv.prepend(pre); } catch (e) {}   /* the picture you took stays on screen while it reads, not a black screen (16 Dec 2026) */
+    scanClock.start(); const r = await readFrameLabel(true); scanClock.done("tap"); pre.remove();
     if (facing === "user") r.frame.classList.add("mirror"); sv.prepend(r.frame); snapShot = r.frame; snapBox = r.box;
     if (!snapping) return; lastRead = readOf(r.L); showReading(r.L, r.label);
     if (r.L.vision && r.L.grade && (r.L.cert || vaultMatch(r.L)) && (r.L.full || r.L.name)) setTimeout(() => { if (snapping && !$("snapRes").hidden) $("srGo").click(); }, 150);   // a clear read goes straight on

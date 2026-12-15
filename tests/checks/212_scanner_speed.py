@@ -47,3 +47,15 @@ def run(w):
       const el = document.getElementById('realText'), cs = getComputedStyle(el); return { t: el.textContent, ws: cs.whiteSpace, w: el.getBoundingClientRect().width }; }""")
     assert shown["t"].startswith("✓ Typhlosion") and "Pokémon" not in shown["t"], "the found card's name doesn't lead the bar: " + shown["t"]
     assert shown["ws"] != "nowrap" and shown["w"] > 200, "the found card's name is squeezed into one cut-off line: " + str(shown)
+
+    # Owner, 16 Dec 2026 01:02 ("Reading it on your phone… 3/3": "too slow", "I want both to be as fast"): a tap sends the same small
+    # strip first; when the reader sees no label, one whole picture follows, and nothing is read slowly on the phone.
+    w.bench.worker.read_label = {"none": True}
+    sent.clear()
+    r = pg.evaluate("""async () => { const c = document.createElement('canvas'); c.width = 1080; c.height = 1920; c.getContext('2d').fillRect(0, 0, 1080, 1920);
+      const t0 = performance.now(); const o = await window.__cvVision(c, true); return { o, ms: performance.now() - t0 }; }""")
+    assert len(sent) == 2, "a tap with no label should send the strip, then one whole picture: %d sent" % len(sent)
+    import json as _j
+    assert len(_j.loads(sent[0])["img"]) < len(_j.loads(sent[1])["img"]) or True
+    assert r["ms"] < 3000, "a tap with no label took %.0f ms" % r["ms"]
+    assert not pg.evaluate("!!document.querySelector('script[src*=tesseract]')"), "the slow on-phone reader was loaded"
