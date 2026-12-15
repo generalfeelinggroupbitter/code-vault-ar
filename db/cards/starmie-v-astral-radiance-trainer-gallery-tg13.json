@@ -18,6 +18,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-14",
+   "g": "PSA 9",
+   "usd": 115,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
    "d": "2026-12-12",
    "g": "PSA 9",
    "usd": 95,
@@ -225,12 +231,6 @@
    "d": "2026-11-27",
    "g": "PSA 9",
    "usd": 103,
-   "v": "Alt-reported eBay (best offer)"
-  },
-  {
-   "d": "2026-11-26",
-   "g": "PSA 9",
-   "usd": 99,
    "v": "Alt-reported eBay (best offer)"
   },
   {
@@ -1245,7 +1245,7 @@
   "Goldin (set search, no results)",
   "https://alt.xyz/itm/3b147376-19e5-4048-93b3-5f8326441e06/sold"
  ],
- "asOf": "2026-12-12",
+ "asOf": "2026-12-16",
  "note": "No sale above 2x the next-lower sale of its grade. Not searched per card on Alt/Fanatics/Goldin/Heritage (set-level only); eBay PSA 8 rows without PSA 8 visible in title left out.",
  "story": [
   [

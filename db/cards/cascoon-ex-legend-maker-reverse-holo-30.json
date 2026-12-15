@@ -18,6 +18,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-14",
+   "g": "CGC 8.5",
+   "usd": 49,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
    "d": "2026-11-29",
    "g": "PSA 10",
    "usd": 1150,
@@ -244,7 +250,7 @@
   "eBay",
   "Heritage"
  ],
- "asOf": "2026-12-09",
+ "asOf": "2026-12-16",
  "pop": [
   [
    "PSA 10",

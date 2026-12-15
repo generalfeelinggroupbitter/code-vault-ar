@@ -14,6 +14,24 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-14",
+   "g": "CGC 9",
+   "usd": 191,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-12-14",
+   "g": "PSA 10",
+   "usd": 600,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-12-13",
+   "g": "PSA 10",
+   "usd": 600,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-12-11",
    "g": "CGC 10",
    "usd": 251,
@@ -191,12 +209,6 @@
    "d": "2026-12-02",
    "g": "PSA 10",
    "usd": 577,
-   "v": "Alt-reported eBay (auction)"
-  },
-  {
-   "d": "2026-12-02",
-   "g": "PSA 10",
-   "usd": 575,
    "v": "Alt-reported eBay (auction)"
   },
   {
@@ -747,12 +759,6 @@
   },
   {
    "d": "2026-05-24",
-   "g": "CGC 9",
-   "usd": 288,
-   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
-  },
-  {
-   "d": "2026-05-24",
    "g": "CGC 9.5",
    "usd": 240,
    "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
@@ -1152,7 +1158,7 @@
  "sources": [
   "https://alt.xyz/itm/bc0b8669-2bc7-43cd-8559-2f1f1ad82135/sold"
  ],
- "asOf": "2026-12-12",
+ "asOf": "2026-12-16",
  "story": [
   [
    "Origin",

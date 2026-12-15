@@ -33,6 +33,24 @@
    "v": "Alt-reported eBay (best offer)"
   },
   {
+   "d": "2026-12-14",
+   "g": "PSA 8",
+   "usd": 290,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-12-14",
+   "g": "BGS 9.5",
+   "usd": 355,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-12-14",
+   "g": "PSA 10",
+   "usd": 700,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
    "d": "2026-12-07",
    "g": "PSA 10",
    "usd": 745,
@@ -139,12 +157,6 @@
    "g": "PSA 10",
    "usd": 705,
    "v": "Alt-reported eBay (auction)"
-  },
-  {
-   "d": "2026-12-06",
-   "g": "PSA 10",
-   "usd": 700,
-   "v": "Alt-reported eBay (best offer)"
   },
   {
    "d": "2026-12-06",
@@ -531,12 +543,6 @@
    "v": "Alt-reported eBay (best offer)"
   },
   {
-   "d": "2026-11-03",
-   "g": "BGS 9.5",
-   "usd": 420,
-   "v": "Alt-reported eBay (auction)"
-  },
-  {
    "d": "2026-11-02",
    "g": "CGC Pristine 10",
    "usd": 830,
@@ -775,12 +781,6 @@
    "g": "BGS 9",
    "usd": 425,
    "v": "Alt-reported eBay (best offer)"
-  },
-  {
-   "d": "2026-09-16",
-   "g": "PSA 8",
-   "usd": 360,
-   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
   },
   {
    "d": "2026-09-16",

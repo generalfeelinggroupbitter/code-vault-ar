@@ -28,8 +28,14 @@
   "Heritage",
   "Fanatics"
  ],
- "asOf": "2026-12-11",
+ "asOf": "2026-12-16",
  "sales": [
+  {
+   "d": "2026-12-14",
+   "g": "PSA 8",
+   "usd": 432,
+   "v": "Alt-reported eBay (best offer)"
+  },
   {
    "d": "2026-12-09",
    "g": "PSA 1.5",
@@ -335,12 +341,6 @@
    "g": "PSA 8",
    "usd": 550,
    "v": "Alt-reported eBay (auction)"
-  },
-  {
-   "d": "2026-10-30",
-   "g": "PSA 8",
-   "usd": 500,
-   "v": "Alt-reported eBay (best offer)"
   },
   {
    "d": "2026-10-29",

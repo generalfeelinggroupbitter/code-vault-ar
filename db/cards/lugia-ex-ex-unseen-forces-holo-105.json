@@ -16,6 +16,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-13",
+   "g": "PSA 4",
+   "usd": 1175,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-12-08",
    "g": "PSA 8",
    "usd": 4350,
@@ -1266,7 +1272,7 @@
   "eBay",
   "https://alt.xyz/itm/541bb190-20e3-4a0b-81b9-ca91b5c4c02f/sold"
  ],
- "asOf": "2026-12-10",
+ "asOf": "2026-12-16",
  "lang": "en",
  "nonHolo": false,
  "searched": [

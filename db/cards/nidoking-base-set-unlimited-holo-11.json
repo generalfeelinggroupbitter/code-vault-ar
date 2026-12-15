@@ -62,6 +62,12 @@
    "v": "Alt-reported eBay (best offer)"
   },
   {
+   "d": "2026-12-13",
+   "g": "PSA 8",
+   "usd": 90,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
    "d": "2026-12-07",
    "g": "PSA 8",
    "usd": 90,
@@ -594,12 +600,6 @@
    "g": "PSA 8",
    "usd": 99,
    "v": "Alt-reported Goldin (auction)"
-  },
-  {
-   "d": "2026-11-15",
-   "g": "PSA 8",
-   "usd": 103,
-   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-11-15",

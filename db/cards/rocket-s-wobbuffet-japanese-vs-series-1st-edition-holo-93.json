@@ -25,8 +25,14 @@
   "Goldin",
   "Heritage"
  ],
- "asOf": "2026-12-11",
+ "asOf": "2026-12-16",
  "sales": [
+  {
+   "d": "2026-12-13",
+   "g": "CGC 5.5",
+   "usd": 125,
+   "v": "Alt-reported eBay (best offer)"
+  },
   {
    "d": "2026-12-06",
    "g": "PSA 9",

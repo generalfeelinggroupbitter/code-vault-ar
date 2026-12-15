@@ -15,6 +15,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-13",
+   "g": "PSA 10",
+   "usd": 48,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-11-26",
    "g": "PSA 10",
    "usd": 59.0,
@@ -54,7 +60,7 @@
  ],
  "sources": [],
  "note": "Set sweep 2026-12-07: eBay per card for the chase cards, Fanatics/Heritage/Goldin at set level; Alt not productive. Gengar VMAX alt art 020/019 is a High Class Deck card, not Fusion Arts.",
- "asOf": "2026-12-07",
+ "asOf": "2026-12-16",
  "story": [
   [
    "Artwork",

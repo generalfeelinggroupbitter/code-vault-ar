@@ -33,6 +33,18 @@
    "v": "Alt-reported eBay (auction)"
   },
   {
+   "d": "2026-12-13",
+   "g": "PSA 10",
+   "usd": 142,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-12-13",
+   "g": "PSA 10",
+   "usd": 183,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-12-10",
    "g": "PSA 10",
    "usd": 138,
@@ -118,21 +130,9 @@
   },
   {
    "d": "2026-12-06",
-   "g": "PSA 10",
-   "usd": 118,
-   "v": "Alt-reported eBay (auction)"
-  },
-  {
-   "d": "2026-12-06",
    "g": "BGS 9.5",
    "usd": 115,
    "v": "Alt-reported eBay (best offer)"
-  },
-  {
-   "d": "2026-12-05",
-   "g": "PSA 10",
-   "usd": 126,
-   "v": "Alt-reported CardHobby (auction)"
   },
   {
    "d": "2026-12-05",

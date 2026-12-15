@@ -28,8 +28,14 @@
   "Heritage",
   "Fanatics"
  ],
- "asOf": "2026-12-13",
+ "asOf": "2026-12-16",
  "sales": [
+  {
+   "d": "2026-12-13",
+   "g": "CGC 7",
+   "usd": 25,
+   "v": "Alt-reported eBay (best offer)"
+  },
   {
    "d": "2026-12-06",
    "g": "PSA 9",

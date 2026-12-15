@@ -16,6 +16,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-14",
+   "g": "CGC 8",
+   "usd": 499,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
    "d": "2026-12-09",
    "g": "PSA 3",
    "usd": 170,
@@ -846,7 +852,7 @@
   "eBay",
   "https://alt.xyz/itm/617e5423-70be-460b-9c8d-20a4c7e3bc0b/sold"
  ],
- "asOf": "2026-12-10",
+ "asOf": "2026-12-16",
  "lang": "en",
  "nonHolo": false,
  "searched": [

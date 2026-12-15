@@ -27,6 +27,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-14",
+   "g": "PSA 5",
+   "usd": 75,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
    "d": "2026-12-05",
    "g": "CGC 8",
    "usd": 250,
@@ -987,7 +993,7 @@
   "Fanatics",
   "https://alt.xyz/itm/b78e9256-32c4-4a76-ad06-ebe59e59fb8c/sold"
  ],
- "asOf": "2026-12-09",
+ "asOf": "2026-12-16",
  "why": "set",
  "lang": "en",
  "searched": [

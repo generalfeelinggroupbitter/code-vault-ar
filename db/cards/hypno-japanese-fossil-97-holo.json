@@ -25,6 +25,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-14",
+   "g": "PSA 7",
+   "usd": 119,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-12-07",
    "g": "PSA 8",
    "usd": 43,
@@ -1057,12 +1063,6 @@
    "v": "Alt-reported eBay (best offer)"
   },
   {
-   "d": "2026-02-18",
-   "g": "PSA 7",
-   "usd": 26,
-   "v": "Alt-reported eBay (auction)"
-  },
-  {
    "d": "2026-02-09",
    "g": "PSA 6",
    "usd": 18,
@@ -1190,7 +1190,7 @@
   "Heritage",
   "Fanatics"
  ],
- "asOf": "2026-12-09",
+ "asOf": "2026-12-16",
  "why": "set",
  "story": [
   [

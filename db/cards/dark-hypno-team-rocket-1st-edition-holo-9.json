@@ -26,6 +26,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-14",
+   "g": "CGC 8.5",
+   "usd": 140,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
    "d": "2026-12-08",
    "g": "PSA 8",
    "usd": 145,
@@ -951,12 +957,6 @@
   },
   {
    "d": "2026-06-04",
-   "g": "CGC 8.5",
-   "usd": 115,
-   "v": "Alt-reported eBay (auction)"
-  },
-  {
-   "d": "2026-06-04",
    "g": "CGC 7",
    "usd": 65,
    "v": "Alt-reported eBay (best offer)"
@@ -1227,7 +1227,7 @@
   "Fanatics",
   "https://alt.xyz/itm/0c30bb4d-8c14-4bf8-9396-3ee0738e5f09/sold"
  ],
- "asOf": "2026-12-09",
+ "asOf": "2026-12-16",
  "why": "set",
  "lang": "en",
  "searched": [
