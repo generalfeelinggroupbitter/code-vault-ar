@@ -1,6 +1,6 @@
 {
  "v": 1,
- "note": "Photos of a PSA 10 slab of the SAME card, taken from a sold listing shown on Alt (sellers' own photos). A card with no entry shows no photo until one is verified: title must name the card number and PSA 10, and the edition must match.",
+ "note": "Photos of a PSA 10 slab of the SAME card, taken from a sold listing shown on Alt (sellers' own photos). A card with no entry shows no photo until one is verified: title must name the card number and PSA 10, and the edition must match. Owner, 15 Dec 2026: picks show the CARD itself in a clean stock-image style (official/database scans), not slab photos.",
  "photos": {
   "lanturn-japanese-wind-from-the-sea-holo-45": {
    "url": "https://alt-images.b-cdn.net/external/ebay/ccg/20261126T021526/900097928180.jpg",
@@ -18,9 +18,10 @@
    "source": "Sold listing via Alt"
   },
   "umbreon-japanese-split-earth-holo-72": {
-   "url": "https://alt-images.b-cdn.net/external/ebay/ccg/20261130T000057/287748143585.jpg",
+   "url": "https://generalfeelinggroupbitter.github.io/code-vault-ar/db/slab-photos/umbreon-japanese-split-earth-holo-72-card.webp",
    "title": "2002 Pokemon Split Earth Japanese Umbreon #72 PSA 10",
-   "source": "Sold listing via Alt"
+   "source": "card cut out of a PSA 10 listing photo, straightened (15 Dec 2026)",
+   "kind": "card"
   },
   "crystal-lugia-aquapolis-holo-149": {
    "url": "https://alt-images.b-cdn.net/external/pwcc_weekly/2026-11-15/6808786/0.jpg",
@@ -48,59 +49,70 @@
    "source": "Owner's own slab photo; label serial number hidden"
   },
   "rayquaza-v-japanese-vstar-universe-holo-107": {
-   "url": "https://i.ebayimg.com/images/g/zUIAAeSwPfdrIKti/s-l1600.jpg",
-   "title": "2022 Pokemon Japanese VSTAR Universe Rayquaza V #107 PSA 10",
-   "source": "eBay listing (found 15 Dec 2026)"
+   "url": "https://den-cards.pokellector.com/357/Rayquaza-V.S12A.107.45903.png",
+   "title": "Rayquaza V 107/172 VSTAR Universe (Japanese)",
+   "source": "Pokellector card image (15 Dec 2026)",
+   "kind": "card"
   },
   "lucario-gx-hidden-fates-shiny-vault-sv64": {
-   "url": "https://i.ebayimg.com/images/g/Ng4AAeSwwuVq9ndj/s-l1600.jpg",
-   "title": "2019 Pokemon Hidden Fates Lucario GX #SV64 PSA 10",
-   "source": "eBay listing (found 15 Dec 2026)"
+   "url": "https://images.pokemontcg.io/sma/SV64_hires.png",
+   "title": "Lucario GX SV64 Hidden Fates",
+   "source": "pokemontcg.io card image (15 Dec 2026)",
+   "kind": "card"
   },
   "rayquaza-v-japanese-blue-sky-stream-alt-art-076": {
-   "url": "https://i.ebayimg.com/images/g/Fg4AAeSwjdVq0pSA/s-l1600.jpg",
-   "title": "2021 Pokemon Japanese Blue Sky Stream Rayquaza V #076 PSA 10",
-   "source": "eBay listing (found 15 Dec 2026)"
+   "url": "https://den-cards.pokellector.com/319/Rayquaza-V.S7R.76.39561.png",
+   "title": "Rayquaza V 076/067 Blue Sky Stream (Japanese)",
+   "source": "Pokellector card image (15 Dec 2026)",
+   "kind": "card"
   },
   "pikachu-japanese-split-earth-33": {
-   "url": "https://i.ebayimg.com/images/g/YOwAAeSwQXxq-GY8/s-l1600.jpg",
+   "url": "https://generalfeelinggroupbitter.github.io/code-vault-ar/db/slab-photos/pikachu-japanese-split-earth-33-card.webp",
    "title": "2002 Pokemon Japanese Split Earth Pikachu #033 PSA 10",
-   "source": "eBay listing (found 15 Dec 2026)"
+   "source": "card cut out of a PSA 10 listing photo, straightened (15 Dec 2026)",
+   "kind": "card"
   },
   "pikachu-with-grey-felt-hat-sv-black-star-promo-085-holo": {
-   "url": "https://i.ebayimg.com/images/g/skoAAeSwGsZrEiWb/s-l1600.jpg",
-   "title": "2023 Pokemon SVP Pikachu with Grey Felt Hat #085 PSA 10",
-   "source": "eBay listing (found 15 Dec 2026)"
+   "url": "https://images.pokemontcg.io/svp/85_hires.png",
+   "title": "Pikachu with Grey Felt Hat SVP 085",
+   "source": "pokemontcg.io card image (15 Dec 2026)",
+   "kind": "card"
   },
   "rayquaza-vmax-japanese-blue-sky-stream-alt-art-083": {
-   "url": "https://i.ebayimg.com/images/g/fwsAAeSw64lrGrur/s-l1600.jpg",
-   "title": "2021 Pokemon Japanese Blue Sky Stream Rayquaza VMAX #083 PSA 10",
-   "source": "eBay listing (found 15 Dec 2026)"
+   "url": "https://den-cards.pokellector.com/319/Rayquaza-VMAX.S7R.83.39568.png",
+   "title": "Rayquaza VMAX 083/067 Blue Sky Stream (Japanese)",
+   "source": "Pokellector card image (15 Dec 2026)",
+   "kind": "card"
   },
   "dark-charizard-japanese-web-1st-edition-holo-42": {
-   "url": "https://i.ebayimg.com/images/g/BUgAAeSwbNlq8u3l/s-l1600.jpg",
+   "url": "https://generalfeelinggroupbitter.github.io/code-vault-ar/db/slab-photos/dark-charizard-japanese-web-1st-edition-holo-42-card.webp",
    "title": "2001 Pokemon Japanese Web 1st Edition Dark Charizard #042 PSA 10",
-   "source": "eBay listing (found 15 Dec 2026)"
+   "source": "card cut out of a PSA 10 listing photo, straightened (15 Dec 2026)",
+   "kind": "card"
   },
   "umbreon-japanese-the-town-on-no-map-1st-edition-holo-68": {
-   "url": "https://i.ebayimg.com/images/g/A8EAAeSw8-hrDHfv/s-l1600.jpg",
-   "title": "2002 Pokemon Japanese Town on No Map Umbreon #068 1st Ed PSA 10",
-   "source": "eBay listing (found 15 Dec 2026)"
+   "url": "https://den-cards.pokellector.com/390/Umbreon.EC1.68.51954.png",
+   "title": "Umbreon 068 The Town on No Map (Japanese)",
+   "source": "Pokellector card image (15 Dec 2026)",
+   "kind": "card"
   },
   "pikachu-japanese-gift-box-mew-gold-star-001": {
-   "url": "https://i.ebayimg.com/images/g/e-8AAeSwpsxrG4m8/s-l1600.jpg",
+   "url": "https://generalfeelinggroupbitter.github.io/code-vault-ar/db/slab-photos/pikachu-japanese-gift-box-mew-gold-star-001-card.webp",
    "title": "2006 Pokemon Japanese Gold Star Pikachu #001 Gift Box Mew PSA 10",
-   "source": "eBay listing (found 15 Dec 2026)"
+   "source": "card cut out of a PSA 10 listing photo, straightened (15 Dec 2026)",
+   "kind": "card"
   },
   "karen-s-umbreon-japanese-vs-series-1st-edition-holo-91": {
-   "url": "https://i.ebayimg.com/images/g/JcIAAeSwI2Jq-VV8/s-l1600.jpg",
-   "title": "2001 Pokemon Japanese VS 1st Edition Karen's Umbreon #091 PSA 10",
-   "source": "eBay listing (found 15 Dec 2026)"
+   "url": "https://den-cards.pokellector.com/276/Karens-Umbreon.VS.91.27788.png",
+   "title": "Karen's Umbreon 091 VS (Japanese)",
+   "source": "Pokellector card image (15 Dec 2026)",
+   "kind": "card"
   },
   "pikachu-ex-surging-sparks-special-illustration-rare-238": {
-   "url": "https://i.ebayimg.com/images/g/TjkAAeSwbc1rB7MD/s-l1600.jpg",
-   "title": "2024 Pokemon Surging Sparks Pikachu ex #238 SIR PSA 10",
-   "source": "eBay listing (found 15 Dec 2026)"
+   "url": "https://images.pokemontcg.io/sv8/238_hires.png",
+   "title": "Pikachu ex 238 Surging Sparks",
+   "source": "pokemontcg.io card image (15 Dec 2026)",
+   "kind": "card"
   }
  }
 }
