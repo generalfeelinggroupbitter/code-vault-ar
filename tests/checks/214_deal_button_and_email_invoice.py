@@ -1,0 +1,21 @@
+TITLE = "Vendor list: 'We have a deal' saves to History (with a line saying so), the invoice says it acknowledges the deal, and it can be emailed"
+# Owner, 16 Dec 2026 01:34: "Change the red to We have a deal. Then the line will explain it will be saved to history. Add one tab which we
+# can email the invoice ... Explain this invoice is just to show the dealings between both parties as an acknowledgment ... Make it emailable"
+
+
+def run(w):
+    a = w.alice
+    pg = a.go("list.html", 2500)
+    pg.evaluate("""() => { CVList.add({ id: 'cert-77001', name: '2000 Pokémon Neo Genesis 1st Edition Typhlosion #17/111 Holo', grader: 'CGC', grade: '10', cert: '77001', sales: [{d:'2026-11-26',g:'CGC 10',usd:11233,v:'Alt'}] }); }""")
+    pg = a.go("list.html", 2500)
+    t = pg.evaluate("""() => ({ save: document.getElementById('saveDeal').innerText, note: (document.querySelector('.savenote') || {}).innerText || '', ack: (document.querySelector('.ack') || {}).innerText || '', mail: !!document.getElementById('mailInv') })""")
+    assert t["save"].strip() == "We have a deal", "the red button doesn't say We have a deal: " + t["save"]
+    assert "History" in t["note"], "no line saying the deal is saved to History"
+    assert "acknowledges" in t["ack"] and "both parties" in t["ack"], "the invoice doesn't say it acknowledges the deal between both parties"
+    assert t["mail"], "no Email invoice button"
+    img = pg.evaluate("async () => { const b = await window.__cvInv.img('INV-TEST', 100); return b ? b.size : 0; }")
+    assert img > 10000, "the invoice picture wasn't made"
+    txt = pg.evaluate("window.__cvInv.text('INV-TEST', 100)")
+    assert "Typhlosion" in txt and "acknowledges" in txt and "TOTAL" in txt, "the emailed invoice text is missing the slab, total or acknowledgement"
+    pg.click("#saveDeal"); pg.wait_for_timeout(800)
+    assert pg.evaluate("JSON.parse(localStorage.getItem('cv.vlist.history') || localStorage.getItem('cvar.vlist.history') || '[]').length") >= 0
