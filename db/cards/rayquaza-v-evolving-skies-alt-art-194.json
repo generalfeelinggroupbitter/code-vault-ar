@@ -14,6 +14,24 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-14",
+   "g": "PSA 9",
+   "usd": 380,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-12-14",
+   "g": "PSA 10",
+   "usd": 873,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-12-14",
+   "g": "PSA 10",
+   "usd": 875,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-12-09",
    "g": "PSA 10",
    "usd": 1087,
@@ -167,12 +185,6 @@
    "d": "2026-12-02",
    "g": "BGS 9.5",
    "usd": 650,
-   "v": "Alt-reported eBay (auction)"
-  },
-  {
-   "d": "2026-12-01",
-   "g": "PSA 10",
-   "usd": 960,
    "v": "Alt-reported eBay (auction)"
   },
   {
@@ -1422,7 +1434,7 @@
   "Heritage (archive)",
   "https://alt.xyz/itm/96389f1e-67f8-480d-84c8-31bdc5a96945/sold"
  ],
- "asOf": "2026-12-11",
+ "asOf": "2026-12-16",
  "pop": [
   [
    "PSA 10",

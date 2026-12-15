@@ -17,6 +17,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-14",
+   "g": "PSA 4",
+   "usd": 8600,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-12-08",
    "g": "PSA 3",
    "usd": 7608,
@@ -743,7 +749,7 @@
   "eBay (3-year)",
   "https://alt.xyz/itm/1163d478-4d5b-402d-b572-968b3dccce70/sold"
  ],
- "asOf": "2026-12-11",
+ "asOf": "2026-12-16",
  "why": "grail",
  "lang": "en",
  "flags": [

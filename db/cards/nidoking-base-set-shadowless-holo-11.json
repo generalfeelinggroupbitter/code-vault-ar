@@ -32,6 +32,18 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-14",
+   "g": "PSA 5",
+   "usd": 70,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-12-14",
+   "g": "PSA 9",
+   "usd": 481,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
    "d": "2026-12-07",
    "g": "CGC 5",
    "usd": 45,
@@ -1368,7 +1380,7 @@
   "Heritage",
   "https://alt.xyz/itm/8608b045-771c-4789-b7c1-7b714f10dcd0/external"
  ],
- "asOf": "2026-12-08",
+ "asOf": "2026-12-16",
  "why": "set",
  "lang": "en",
  "searched": [

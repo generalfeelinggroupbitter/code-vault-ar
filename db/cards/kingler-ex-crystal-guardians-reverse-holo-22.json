@@ -30,6 +30,12 @@
  ],
  "sales": [
   {
+   "d": "2026-12-14",
+   "g": "PSA 9",
+   "usd": 480,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
    "d": "2026-12-08",
    "g": "PSA 7",
    "usd": 92,
@@ -396,7 +402,7 @@
    "v": "Alt-reported eBay (best offer)"
   }
  ],
- "asOf": "2026-12-10",
+ "asOf": "2026-12-16",
  "pop": [
   [
    "PSA 10",

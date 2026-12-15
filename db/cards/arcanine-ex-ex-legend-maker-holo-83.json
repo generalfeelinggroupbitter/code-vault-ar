@@ -19,6 +19,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-14",
+   "g": "PSA 5",
+   "usd": 355,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-12-06",
    "g": "PSA 8",
    "usd": 880,
@@ -833,7 +839,7 @@
   "eBay",
   "Heritage"
  ],
- "asOf": "2026-12-09",
+ "asOf": "2026-12-16",
  "note": "High-price notes: CGC 9 $1,375 on 2026-10-28 is more than 2x the next-lower sale ($189), lot page not checked.",
  "pop": [
   [

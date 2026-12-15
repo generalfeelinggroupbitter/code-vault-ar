@@ -26,6 +26,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-14",
+   "g": "CGC 8",
+   "usd": 147,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-11-29",
    "g": "PSA 9",
    "usd": 750,
@@ -753,7 +759,7 @@
   "Goldin",
   "https://alt.xyz/itm/8aa3e087-aad5-4509-8085-e82acf57186a/sold"
  ],
- "asOf": "2026-12-11",
+ "asOf": "2026-12-16",
  "why": "set",
  "lang": "en",
  "searched": [

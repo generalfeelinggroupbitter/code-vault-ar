@@ -12,8 +12,14 @@
  "nonHolo": false,
  "why": "other-grades",
  "certs": {},
- "asOf": "2026-12-12",
+ "asOf": "2026-12-16",
  "sales": [
+  {
+   "d": "2026-12-14",
+   "g": "PSA 7",
+   "usd": 720,
+   "v": "Alt-reported eBay (best offer)"
+  },
   {
    "d": "2026-12-10",
    "g": "PSA 5",

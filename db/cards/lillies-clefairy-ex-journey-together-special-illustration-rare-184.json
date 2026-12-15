@@ -14,6 +14,18 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-14",
+   "g": "PSA 10",
+   "usd": 304,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-12-14",
+   "g": "PSA 10",
+   "usd": 263,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
    "d": "2026-12-11",
    "g": "PSA 10",
    "usd": 250,
@@ -249,21 +261,9 @@
   },
   {
    "d": "2026-11-30",
-   "g": "PSA 10",
-   "usd": 265,
-   "v": "Alt-reported eBay (auction)"
-  },
-  {
-   "d": "2026-11-30",
    "g": "CGC 10",
    "usd": 125,
    "v": "Alt-reported eBay (auction)"
-  },
-  {
-   "d": "2026-11-29",
-   "g": "PSA 10",
-   "usd": 260,
-   "v": "Alt-reported eBay (best offer)"
   },
   {
    "d": "2026-11-29",
@@ -1531,7 +1531,7 @@
   "https://alt.xyz/itm/4a6c1795-1ce5-4ed3-9c12-aaeb174cde4a/sold"
  ],
  "note": "PSA 10 $799.99 on 2025-10-06 (eBay fixed price) is more than 2x the earlier PSA 10 sales ($350-$375, Jul 2025); lot page not checked. BGS 10 Black Label $9,760 on 2026-10-26 (Goldin auction, Pop 1) is far more than 2x the PSA 10 sales (~$270-$375); single sale in that grade, lot page not checked.",
- "asOf": "2026-12-12",
+ "asOf": "2026-12-16",
  "story": [
   [
    "Artwork",

@@ -26,8 +26,14 @@
   "Heritage",
   "Goldin"
  ],
- "asOf": "2026-12-11",
+ "asOf": "2026-12-16",
  "sales": [
+  {
+   "d": "2026-12-14",
+   "g": "CGC 10",
+   "usd": 330,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
   {
    "d": "2026-11-22",
    "g": "CGC 6",

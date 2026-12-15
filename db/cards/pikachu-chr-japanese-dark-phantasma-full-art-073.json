@@ -15,6 +15,18 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-14",
+   "g": "PSA 10",
+   "usd": 104,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-12-14",
+   "g": "PSA 9",
+   "usd": 39,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-12-11",
    "g": "PSA 10",
    "usd": 110,
@@ -138,12 +150,6 @@
    "d": "2026-12-06",
    "g": "PSA 10",
    "usd": 163,
-   "v": "Alt-reported eBay (auction)"
-  },
-  {
-   "d": "2026-12-06",
-   "g": "PSA 10",
-   "usd": 155,
    "v": "Alt-reported eBay (auction)"
   },
   {
@@ -481,12 +487,6 @@
    "g": "CGC 8.5",
    "usd": 39,
    "v": "Alt-reported eBay (auction)"
-  },
-  {
-   "d": "2026-10-26",
-   "g": "PSA 9",
-   "usd": 40,
-   "v": "Alt-reported CardHobby (auction)"
   },
   {
    "d": "2026-10-25",
@@ -1096,7 +1096,7 @@
   "https://alt.xyz/itm/2f0cc677-98d5-4422-8962-257162008af1/sold"
  ],
  "note": "Alt, Fanatics, Goldin, Heritage searched; eBay shows only grouped averages (not saved); no extra single sales >= $50 found.",
- "asOf": "2026-12-12",
+ "asOf": "2026-12-16",
  "story": [
   [
    "Artwork",

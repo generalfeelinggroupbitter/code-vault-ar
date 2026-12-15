@@ -18,6 +18,24 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-14",
+   "g": "PSA 10",
+   "usd": 165,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-12-14",
+   "g": "PSA 10",
+   "usd": 210,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-12-14",
+   "g": "PSA 9",
+   "usd": 58,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
    "d": "2026-12-04",
    "g": "PSA 10",
    "usd": 185,
@@ -151,21 +169,9 @@
   },
   {
    "d": "2026-11-09",
-   "g": "PSA 10",
-   "usd": 200,
-   "v": "Alt-reported eBay (best offer)"
-  },
-  {
-   "d": "2026-11-09",
    "g": "PSA 9",
    "usd": 60,
    "v": "Alt-reported eBay (auction)"
-  },
-  {
-   "d": "2026-11-08",
-   "g": "PSA 10",
-   "usd": 200,
-   "v": "Alt-reported eBay (best offer)"
   },
   {
    "d": "2026-11-08",
@@ -692,7 +698,7 @@
   "goldin"
  ],
  "note": "",
- "asOf": "2026-12-10",
+ "asOf": "2026-12-16",
  "sources": [
   "https://alt.xyz/itm/f2c8a14e-012a-454e-9491-a3f83d4fcc54/sold"
  ],

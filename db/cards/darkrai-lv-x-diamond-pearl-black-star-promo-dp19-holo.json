@@ -14,6 +14,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-14",
+   "g": "CGC 6",
+   "usd": 150,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
    "d": "2026-12-10",
    "g": "PSA 6",
    "usd": 223,
@@ -837,7 +843,7 @@
   "https://alt.xyz/itm/03475ca0-e594-4362-bd47-be2a5e310eef/sold"
  ],
  "note": "PSA 10 $39,100 on 2026-11-04 is a single eBay sale (seller title says pop 18), lot page not checked. Kept per owner rule, lot pages not checked: PSA 8 $749.99/$600/$530 (Jun-Nov 2026) and PSA 7 $580/$310 (Aug-Oct 2026) and PSA 6 $375 (9 Nov 2026) are more than 2x older sales of the same grade. Swirl copies and CGC left out.",
- "asOf": "2026-12-12",
+ "asOf": "2026-12-16",
  "story": [
   [
    "Distribution",

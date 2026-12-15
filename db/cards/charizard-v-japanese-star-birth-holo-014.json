@@ -15,6 +15,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-14",
+   "g": "CGC 9",
+   "usd": 20,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
    "d": "2026-12-07",
    "g": "PSA 9",
    "usd": 35,
@@ -1063,7 +1069,7 @@
  "sources": [
   "https://alt.xyz/itm/c1d8bd02-3f24-42e4-83f0-554eaf3c7391/sold"
  ],
- "asOf": "2026-12-09",
+ "asOf": "2026-12-16",
  "note": "CGC Pristine 10 $521 (Goldin, 2025-10-31) is about 10x the other CGC Pristine 10 sale on file ($51 Fanatics, 2026-11-25); lot page not checked, kept per owner rule. Set sweep: Alt/Fanatics/Goldin/Heritage at set level, eBay per card (offset 0).",
  "pop": [
   [

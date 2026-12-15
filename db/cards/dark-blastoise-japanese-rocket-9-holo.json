@@ -32,6 +32,18 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-14",
+   "g": "BGS 8",
+   "usd": 103,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-12-14",
+   "g": "PSA 5",
+   "usd": 80,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
    "d": "2026-12-08",
    "g": "PSA 8",
    "usd": 165,
@@ -1949,7 +1961,7 @@
   "Heritage",
   "Fanatics"
  ],
- "asOf": "2026-12-09",
+ "asOf": "2026-12-16",
  "why": "set",
  "story": [
   [

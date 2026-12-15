@@ -32,6 +32,12 @@
    "v": "Alt-reported eBay (best offer)"
   },
   {
+   "d": "2026-12-14",
+   "g": "PSA 9",
+   "usd": 1245,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-12-09",
    "g": "BGS 9.5",
    "usd": 3310,
@@ -378,12 +384,6 @@
    "g": "PSA 9",
    "usd": 1290,
    "v": "Alt-reported PWCC/Fanatics Collect (auction)"
-  },
-  {
-   "d": "2026-11-29",
-   "g": "PSA 9",
-   "usd": 1171,
-   "v": "Alt-reported Goldin (auction)"
   },
   {
    "d": "2026-11-29",

@@ -22,11 +22,29 @@
   "eBay (3-year)",
   "https://alt.xyz/itm/a9ff5e96-32e9-42ab-b070-abb559b1d0c5/sold"
  ],
- "asOf": "2026-12-12",
+ "asOf": "2026-12-16",
  "why": "other-grades",
  "certs": {},
  "note": "eBay per-card PSA 10 search, offset 0 only, single-sale rows of $50 or more. Jumbo Europe Exclusive and #215 rows left out (other cards). No sale more than 2x its neighbours. Not yet searched: other grades, offset 50+, Alt, Goldin, Fanatics, Heritage. Fanatics Collect set page (?title=obsidian flames, See more x4, back to 24 Nov 2026), rows of $50 or more added; Fanatics older rows not read. Set-level Heritage, Goldin and Alt searches done 2026-12-06 (Heritage: only Ninetales PSA 10 single; Goldin: Charizard 228 PSA 9 only non-223 single of $50+; Alt best offers skipped).",
  "sales": [
+  {
+   "d": "2026-12-14",
+   "g": "CGC 10",
+   "usd": 40,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-12-14",
+   "g": "PSA 9",
+   "usd": 29,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-12-14",
+   "g": "PSA 9",
+   "usd": 29,
+   "v": "Alt-reported eBay (best offer)"
+  },
   {
    "d": "2026-12-10",
    "g": "PSA 9",
@@ -253,18 +271,6 @@
    "d": "2026-08-21",
    "g": "PSA 10",
    "usd": 259,
-   "v": "Alt-reported eBay (auction)"
-  },
-  {
-   "d": "2026-08-17",
-   "g": "PSA 9",
-   "usd": 42,
-   "v": "Alt-reported eBay (auction)"
-  },
-  {
-   "d": "2026-08-17",
-   "g": "PSA 9",
-   "usd": 33,
    "v": "Alt-reported eBay (auction)"
   },
   {

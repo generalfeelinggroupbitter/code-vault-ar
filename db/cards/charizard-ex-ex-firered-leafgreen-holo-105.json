@@ -9,6 +9,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-14",
+   "g": "PSA 7",
+   "usd": 2800,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-12-09",
    "g": "PSA 9",
    "usd": 7900,
@@ -1696,7 +1702,7 @@
   "Fanatics",
   "https://alt.xyz/itm/76da80cb-371d-44d4-b3e2-2cceac43087e/sold"
  ],
- "asOf": "2026-12-12",
+ "asOf": "2026-12-16",
  "noSales": [],
  "note": "PSA 10 $45,655 on 2026-08-22 is more than 2x the next sale ($22,000, 2026-03-23), eBay research row, lot page not checked.",
  "story": [

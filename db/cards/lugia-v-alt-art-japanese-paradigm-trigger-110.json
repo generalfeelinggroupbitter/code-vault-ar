@@ -15,6 +15,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-14",
+   "g": "PSA 10",
+   "usd": 880,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-12-08",
    "g": "BGS Black Label 10",
    "usd": 9877,
@@ -688,7 +694,7 @@
   "https://alt.xyz/itm/c16645c8-b90b-4304-ac59-56e8e9907d8d/sold"
  ],
  "note": "eBay: count==1 rows only (grouped averages not saved), page 1 of PSA search. Fanatics set page. PSA 10 prices $840-950 (Nov 2026) vs eBay 2025 $300-880: rising market, all kept as seen. Heritage not searched per card.",
- "asOf": "2026-12-11",
+ "asOf": "2026-12-16",
  "pop": [
   [
    "PSA 10",

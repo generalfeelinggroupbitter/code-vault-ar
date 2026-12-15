@@ -32,6 +32,18 @@
  ],
  "sales": [
   {
+   "d": "2026-12-14",
+   "g": "PSA 1",
+   "usd": 100,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-12-14",
+   "g": "CGC 9",
+   "usd": 399,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
    "d": "2026-12-06",
    "g": "PSA 10",
    "usd": 6766,
@@ -675,7 +687,7 @@
   }
  ],
  "note": "High-price notes: PSA 10 $4,900 on 2026-09-11 is more than 2x the next-lower PSA 10 sale ($470), lot page not checked | PSA 10 $40,000 on 2026-10-02 is more than 2x the next-lower PSA 10 sale ($4,900), lot page not checked PSA 9 $516 on 2026-11-30 is more than 2x the next sale, lot page not checked PSA 10 $4,900 on 2026-09-11 is more than 2x the next sale, lot page not checked PSA 10 $40,000 on 2026-10-02 is more than 2x the next sale, lot page not checked PSA 8 rose from $20-$30 (2023-25) to $96-$265 (Apr-Sep 2026); all kept per owner rule, lot pages not checked.",
- "asOf": "2026-12-09",
+ "asOf": "2026-12-16",
  "pop": [
   [
    "PSA 10",

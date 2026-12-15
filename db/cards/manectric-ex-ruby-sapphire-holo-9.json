@@ -28,8 +28,14 @@
   "Heritage",
   "Fanatics"
  ],
- "asOf": "2026-12-10",
+ "asOf": "2026-12-16",
  "sales": [
+  {
+   "d": "2026-12-14",
+   "g": "CGC 9",
+   "usd": 50,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
   {
    "d": "2026-12-03",
    "g": "CGC Pristine 10",
@@ -497,12 +503,6 @@
    "g": "CGC 9",
    "usd": 39,
    "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
-  },
-  {
-   "d": "2026-03-24",
-   "g": "CGC 9",
-   "usd": 50,
-   "v": "Alt-reported eBay (best offer)"
   },
   {
    "d": "2026-03-24",

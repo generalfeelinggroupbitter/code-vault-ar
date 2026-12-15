@@ -23,8 +23,20 @@
   "eBay",
   "Heritage"
  ],
- "asOf": "2026-12-11",
+ "asOf": "2026-12-16",
  "sales": [
+  {
+   "d": "2026-12-14",
+   "g": "PSA 5",
+   "usd": 425,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-12-14",
+   "g": "CGC 8.5",
+   "usd": 999,
+   "v": "Alt-reported eBay (best offer)"
+  },
   {
    "d": "2026-12-06",
    "g": "PSA 8",

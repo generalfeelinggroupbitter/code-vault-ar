@@ -29,6 +29,12 @@
  ],
  "sales": [
   {
+   "d": "2026-12-14",
+   "g": "CGC 9.5",
+   "usd": 405,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-12-08",
    "g": "PSA 6",
    "usd": 134,
@@ -491,7 +497,7 @@
    "v": "Alt-reported eBay (auction)"
   }
  ],
- "asOf": "2026-12-11",
+ "asOf": "2026-12-16",
  "note": "High-price notes: PSA 9 $1,358 on 2026-11-28 is more than 2x the next-lower PSA 9 sale ($332), lot page not checked",
  "pop": [
   [

@@ -25,6 +25,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-14",
+   "g": "PSA 3",
+   "usd": 630,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
    "d": "2026-12-10",
    "g": "PSA 8",
    "usd": 2971,
@@ -1041,7 +1047,7 @@
   "Goldin",
   "https://alt.xyz/itm/6e21f35f-3b2d-4659-82e2-1b6589279937/sold"
  ],
- "asOf": "2026-12-11",
+ "asOf": "2026-12-16",
  "why": "set",
  "lang": "en",
  "searched": [

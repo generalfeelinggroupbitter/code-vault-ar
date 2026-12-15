@@ -26,6 +26,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-14",
+   "g": "PSA 9",
+   "usd": 291,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-12-06",
    "g": "CGC Pristine 10",
    "usd": 2156,
@@ -1293,7 +1299,7 @@
   "Goldin",
   "https://alt.xyz/itm/b7663c64-f366-4ea5-8e27-1a52e7381f2a/sold"
  ],
- "asOf": "2026-12-10",
+ "asOf": "2026-12-16",
  "why": "set",
  "lang": "en",
  "searched": [

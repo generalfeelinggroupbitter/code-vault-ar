@@ -16,6 +16,24 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-14",
+   "g": "PSA 3",
+   "usd": 131,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-12-14",
+   "g": "CGC 9",
+   "usd": 700,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-12-14",
+   "g": "CGC 9",
+   "usd": 378,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
    "d": "2026-12-09",
    "g": "PSA 7",
    "usd": 280,
@@ -1367,7 +1385,7 @@
   "Goldin",
   "Heritage"
  ],
- "asOf": "2026-12-10",
+ "asOf": "2026-12-16",
  "why": "set",
  "note": "Japanese Southern Islands promo, Rainbow Island collection; PSA labels it 'JAPANESE PROMO SOUTHERN ISLANDS SOUTHERN ISLAND-R.I. MEW-HOLO'. Sellers often call its foil 'reverse holo': it is the same card. The English Southern Islands Mew is a different card. PSA 10 went from about $600–1,100 (2024) to $9,000–20,000 (late 2026). A signed 'PSA 5 Auto 10' and ARS-graded copies were left out. Heritage not searched (prices hidden).",
  "story": [
