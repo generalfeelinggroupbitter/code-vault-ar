@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 297104 verified sales. Updated 2026-12-13. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 297134 verified sales. Updated 2026-12-15. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -26550,19 +26550,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-09-09 at $1,025
 
 ## 2002 Pokémon Japanese e-Card Promo Charizard #014/P Holo
-`charizard-e-card-promo-014-p-jp` · checked 2026-12-03 · Alt, Fanatics, Heritage, eBay
+`charizard-e-card-promo-014-p-jp` · checked 2026-12-15 · Alt, Fanatics, Heritage, eBay, https://alt.xyz/itm/bdb029c2-9b64-4e7e-a3c2-04399db738a2/sold
 
-- **PSA 10**: 31 sales, newest 2026-10-29 at $17,400
-- **PSA 9**: 15 sales, newest 2026-10-17 at $10,350
-- **PSA 8**: 4 sales, newest 2026-03-08 at $3,759
+- **PSA 10**: 32 sales, newest 2026-12-13 at $16,000
+- **PSA 9**: 17 sales, newest 2026-10-17 at $10,350
+- **PSA 8**: 3 sales, newest 2025-11-26 at $2,300
 - **PSA 7**: 2 sales, newest 2025-11-10 at $1,770
 - **PSA 5**: 1 sale, newest 2025-08-07 at $1,300
 - **PSA 3**: 1 sale, newest 2024-12-09 at $694
 - **PSA 2**: 1 sale, newest 2024-11-21 at $1,000
-- **CGC 10**: 1 sale, newest 2026-08-16 at $10,200
 - **CGC 8.5**: 1 sale, newest 2024-02-14 at $2,600
-- **BGS 9.5**: 3 sales, newest 2026-10-25 at $8,700
-- **Raw**: 5 sales, newest 2026-11-17 at $1,500
+- **BGS 9.5**: 2 sales, newest 2025-06-18 at $3,700
+- **Raw**: 4 sales, newest 2025-11-20 at $1,650
 
 ## 2002 Pokémon Japanese Mysterious Mountains Arcanine #017 Holo (Unlimited)
 `arcanine-japanese-mysterious-mountains-holo-17` · checked 2026-12-09 · eBay (3-year), https://alt.xyz/itm/bee27be1-7068-43a1-bbc3-5d8737a0c5a0/sold
@@ -51274,10 +51273,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-09-13 at $750
 
 ## 2009 Pokémon Japanese Legend Promo Electabuzz #069/L-P Holo
-`electabuzz-japanese-legend-promo-holo-69` · checked 2026-12-05 · -
+`electabuzz-japanese-legend-promo-holo-69` · checked 2026-12-15 · https://alt.xyz/itm/aea6f5b4-a67a-49e0-b5c1-128e1e843ca0/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-03 at $910
-- **PSA 9**: 1 sale, newest 2026-12-03 at $206
+- **PSA 10**: 12 sales, newest 2026-12-03 at $910
+- **PSA 9**: 12 sales, newest 2026-12-03 at $206
+- **PSA 8**: 1 sale, newest 2026-02-11 at $79
+- **PSA 7**: 1 sale, newest 2026-06-21 at $110
+- **CGC 10**: 3 sales, newest 2026-09-13 at $350
+- **CGC 8**: 1 sale, newest 2026-10-16 at $180
+- **BGS 9**: 1 sale, newest 2026-07-29 at $203
+- **CGC 6**: 1 sale, newest 2026-03-13 at $69
+- **CGC 7.5**: 1 sale, newest 2026-06-14 at $65
 
 ## 2009 Pokémon Japanese Lightning Psychic Deck Arceus Lv.X
 `arceus-lv-x-japanese-lightning-psychic-deck` · checked 2026-12-11 · https://alt.xyz/itm/9a6166dc-259e-44bd-9fdc-698b1260cb1c/sold
