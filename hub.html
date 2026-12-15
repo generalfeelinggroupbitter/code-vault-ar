@@ -8,7 +8,7 @@
 <meta name="apple-mobile-web-app-title" content="code"><link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" sizes="180x180" href="icons/code3-apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800;900&family=Press+Start+2P&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800;900&family=Press+Start+2P&family=Cardo:ital@0;1&family=Crimson+Text:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
 <style>
 :root { --red: #e80012; --ink: #111; --muted: #6d7178; --line: rgba(0,0,0,.1); --soft: #f3f3f4; }
 * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
@@ -607,6 +607,35 @@ input, textarea, select { font-size: 16px !important; }
 .invcode { display: flex; justify-content: space-between; align-items: center; padding: 10px 12px; border-radius: 12px; background: #fff; } .invcode span { font-size: 12px; opacity: .6; } .invcode b { font: 800 16px Poppins, sans-serif; letter-spacing: .04em; }
 .invreward { display: flex; gap: 8px; align-items: center; padding: 8px 10px; border-radius: 12px; background: #fff; font-size: 12.5px; } .invreward span { flex: 1; font-weight: 700; } .invreward code { font-size: 11px; }
 .yourplan.p-creator, .yourplan.p-unlimited { background: #141414; color: #fff; } .yourplan.p-creator b { color: #ff3b47; } .hint.planchk.small { font-size: 11px; opacity: .55; font-weight: 500; }
+
+/* Collector of the week, Kinfolk-style magazine page (owner, 15 Dec 2026) */
+html.kflock, html.kflock body { background: #f6f3ee; }
+.kfv .cwback { background: #ece7df; }
+.kf { --ink: #211b2b; --grey: #78727f; --rule: #d6d0c8; --pu: #5b21b6; max-width: 640px; margin: 0 auto; padding: 6px 4px 40px; color: var(--ink); font-family: "Crimson Text", Georgia, serif; }
+.kfmast { display: flex; justify-content: space-between; padding: 6px 0 12px; border-bottom: 1px solid var(--rule); font: 500 10px Poppins, sans-serif; letter-spacing: .22em; }
+.kfttl { margin: 26px 0 0; text-align: center; font: 400 76px/0.95 Cardo, Georgia, serif; letter-spacing: -.01em; } .kfttl span { display: block; } .kfttl em { display: block; margin-top: 6px; color: var(--pu); font-size: 34px; }
+.kfport { margin: 26px 0 0; } .kffr { position: relative; aspect-ratio: 4 / 4.4; border-radius: 2px; background: linear-gradient(160deg, #8b5cf6, #5b21b6 60%, #1e0b4b); overflow: hidden; }
+.kfport:not(.cut) .kffr img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 25%; display: block; }
+.kfport.cut .kffr { overflow: visible; margin-top: 40px; clip-path: inset(-60px 0 0 0); } .kfport.cut .kffr img { position: absolute; left: 50%; top: -34px; height: calc(100% + 120px); transform: translateX(-50%); }
+.kfport figcaption { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; margin-top: 10px; color: var(--grey); font-size: 16px; } .kfig { color: var(--ink); text-decoration: none; font: 500 10px Poppins, sans-serif; letter-spacing: .22em; white-space: nowrap; }
+.kfrule { border: 0; border-top: 1px solid var(--rule); margin: 26px 0 18px; }
+.kfkick { display: block; color: var(--pu); font: 600 10px Poppins, sans-serif; letter-spacing: .24em; }
+.kfhead, .cw .kf h2.kfhead { margin: 10px 0 0; font: 400 48px/1.02 Cardo, Georgia, serif; } .kfhead span, .kfhead em { display: block; }
+.kfdek { margin: 16px 0 0; color: var(--grey); font: italic 21px/1.35 "Crimson Text", Georgia, serif; }
+.kfintro { margin: 14px 0 0; font-size: 19px; line-height: 1.5; }
+.kfbody { font-size: 19px; line-height: 1.55; }
+.kfqa h4 { margin: 28px 0 8px; font: 600 14.5px/1.45 Poppins, sans-serif; color: var(--ink); }
+.kfqa p { margin: 0 0 12px; } .kfqa ul { margin: 0 0 12px; padding-left: 20px; } .kfqa li { margin: 4px 0; }
+.kfdc::first-letter { float: left; margin: 6px 10px 0 0; color: var(--pu); font: 400 66px/0.8 Cardo, Georgia, serif; }
+.kfpull { margin: 30px 6px; padding: 20px 0 16px; border-top: 2px solid var(--pu); border-bottom: 2px solid var(--pu); text-align: center; } .kfpull p { margin: 0; color: var(--pu); font: italic 28px/1.25 Cardo, Georgia, serif; } .kfpull small { display: block; margin-top: 12px; color: var(--grey); font: 500 9.5px Poppins, sans-serif; letter-spacing: .22em; }
+.kfcol { margin: 36px 0 8px; padding-top: 22px; border-top: 1px solid var(--rule); } .kfsec { margin: 8px 0 18px; font: 400 40px/1.05 Cardo, Georgia, serif; }
+.kfslabs { display: grid; grid-template-columns: 1fr 1fr; gap: 18px 14px; align-items: start; }
+.kfslab { margin: 0; } .kfslab img { display: block; width: 100%; aspect-ratio: 440 / 683; object-fit: contain; }
+.kfslab figcaption { padding: 2px 4px 0; } .kfsn { display: flex; gap: 10px; align-items: baseline; } .kfsn em { color: var(--pu); font: italic 20px Cardo, Georgia, serif; } .kfsn small { color: var(--grey); font: 500 9.5px Poppins, sans-serif; letter-spacing: .18em; }
+.kfslab b { display: block; margin: 2px 0 2px; font: 400 19px/1.2 Cardo, Georgia, serif; } .kfslab span { display: block; color: var(--grey); font-size: 15px; line-height: 1.35; }
+.kfend { margin: 34px 0 0; padding-top: 20px; border-top: 1px solid var(--rule); text-align: center; } .kfend em { display: block; font: italic 26px Cardo, Georgia, serif; color: var(--pu); } .kfend span { display: block; margin-top: 6px; color: var(--grey); font-size: 17px; }
+.cwpt.crpeek { position: relative; overflow: hidden; } .cwpt.crpeek .crpk { position: absolute; left: 0; right: 0; bottom: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 20%; pointer-events: none; } .cwpt.crpeek .crpk.cut { height: 86%; object-fit: contain; object-position: 50% 100%; } .cwpt.crpeek::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(30,11,75,0) 45%, rgba(30,11,75,.7)); pointer-events: none; } .cwpt.crpeek > *:not(.crpk) { position: relative; z-index: 1; } .cwpt.crpeek .cwico { display: none; } .cwpics .cwpt.crpeek { justify-content: flex-end !important; padding-bottom: 10px !important; }
+.cwslide.col.cut { position: relative; overflow: hidden; } .cwslide.col.cut .cwslcut { position: absolute; right: -6%; bottom: 0; height: 88%; width: auto; max-width: none; pointer-events: none; } .cwslide.col.cut::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(30,11,75,0) 35%, rgba(30,11,75,.88)); pointer-events: none; } .cwslide.col.cut > *:not(.cwslcut) { position: relative; z-index: 1; }
 </style>
 <script src="config.js"></script><script src="modfilter.js"></script><script src="sync.js"></script><script src="gallery.js"></script><script src="market.js"></script><script src="plans.js"></script><script src="store.js"></script><script>window.CV_SOCIAL_MANUAL = true;</script><script src="social.js"></script>
 </head>
@@ -1888,17 +1917,32 @@ function renderRed(main) {   // Code Red: a weekly magazine. Cover with three pi
   const loadCols = () => cols ? Promise.resolve() : fetch("db/collectors.json?t=" + Math.floor(Date.now() / 300000), { cache: "no-cache" })   /* always the newest post, never the phone's old copy (owner, 15 Dec 2026) */.then((r) => r.ok ? r.json() : { posts: [] }).then((j) => { const today = new Date().toISOString().slice(0, 10); cols = (j.posts || []).filter((p) => p.date <= today).sort((a, b) => (a.date < b.date ? 1 : -1)); }).catch(() => { cols = []; });
   const colSrc = (u) => !u ? "" : /^https:/.test(u) ? u : "db/collectors/" + u;
   const colAv = (p, size) => { const a = el("span", "cwcav"); a.style.width = a.style.height = size + "px"; const u = colSrc(p.photo); if (u) { const im = el("img"); im.src = u; im.alt = p.name; im.decoding = "async"; im.addEventListener("error", () => im.remove()); a.append(im); } a.prepend(el("b", "", (p.name || "?").slice(0, 1).toUpperCase())); return a; };
-  const colPost = (p, backFn) => {   // one collector's interview page
-    w.textContent = ""; w.classList.remove("dykv"); document.documentElement.classList.remove("dyklock"); const back = el("button", "cwback", "‹ Back"); back.type = "button"; back.addEventListener("click", () => { (backFn || (() => home("cr")))(); scrollTo(0, 0); });
-    const hd = el("div", "cwcolhd"); if (!colSrc(p.photo)) hd.append(colAv(p, 84)); const who = el("div", "cwcolwho"); who.append(el("small", "", "COLLECTOR OF THE WEEK  ·  " + fdate(p.date).toUpperCase()), el("h2", "cwh1", p.name + ", " + p.shop));
-    if (p.instagram) { const ig = el("a", "cwcolig", "@" + p.handle + " on Instagram"); ig.href = p.instagram; ig.target = "_blank"; ig.rel = "noopener"; who.append(ig); } hd.append(who);
-    w.append(back); const mg = (p.magazine || []).map(colSrc).filter(Boolean); if (mg.length) { const box = el("div", "cwmag"), sc = el("div", "cwmagsc"), dots = el("div", "cwdots"); mg.forEach((u, i) => { const im = el("img"); im.src = u; im.alt = p.name + ", Collector of the week, page " + (i + 1); im.decoding = "async"; if (i) im.loading = "lazy"; sc.append(im); dots.append(el("i")); }); const mark = () => { const i = Math.round(sc.scrollLeft / Math.max(1, sc.clientWidth)); [...dots.children].forEach((e, k) => e.classList.toggle("on", k === i)); }; sc.addEventListener("scroll", mark, { passive: true }); setTimeout(mark, 0); box.append(sc, dots); w.append(box); }   // the issue as magazine pages (owner, 15 Dec 2026)
-    const hu = mg.length ? "" : colSrc(p.photo); if (hu) { const f = el("figure", "cwcolph"), im = el("img"); im.src = hu; im.alt = p.name + " at a card show"; im.decoding = "async"; im.addEventListener("error", () => f.remove()); f.append(im); w.append(f); }
-    w.append(hd, el("p", "cwsub", p.intro));
-    if (p.slabs && p.slabs.length) { const g = el("div", "cwcolslabs"); p.slabs.forEach((x) => { const c = el("div", "cwcolslab"), u = colSrc(x.photo); if (u) { const im = el("img"); im.src = u; im.alt = x.name; im.loading = "lazy"; im.addEventListener("error", () => im.remove()); c.append(im); c.classList.add("ph"); } c.append(el("small", "", x.grade), el("b", "", x.name), el("span", "", x.note)); g.append(c); }); w.append(sec("From the collection", [g])); }
-    (p.qa || []).forEach((x, i) => { const kids = x.a.map((t) => el("p", "cwp2", t)); if (x.list) kids.splice(1, 0, bullets(x.list)); const s2 = sec((i + 1) + ". " + x.q, kids); s2.classList.add("cwqa"); w.append(s2);
-      if (p.quote && i === 4) { const q = el("blockquote", "cwcolq"); q.append(el("p", "", "“" + p.quote + "”"), el("small", "", "— " + p.name + ", " + p.shop)); w.append(q); } });
-    const th = el("div", "cwsoon"); th.append(el("b", "", "Thank you, " + p.name + "!"), "Show some love and follow " + (p.handle ? "@" + p.handle : p.name) + " to see more from the collection."); w.append(th); scrollTo(0, 0); };
+  const colPost = (p, backFn) => {   // one collector's interview, laid out like a Kinfolk magazine feature (owner, 15 Dec 2026)
+    w.textContent = ""; w.classList.remove("dykv"); document.documentElement.classList.remove("dyklock"); document.documentElement.classList.add("kflock"); w.classList.add("kfv");
+    const back = el("button", "cwback", "‹ Back"); back.type = "button"; back.addEventListener("click", () => { document.documentElement.classList.remove("kflock"); w.classList.remove("kfv"); (backFn || (() => home("cr")))(); scrollTo(0, 0); });
+    const pg = el("article", "kf"), no = String(p.issue || 1).padStart(2, "0");
+    const mast = el("div", "kfmast"); mast.append(el("span", "", "CODE VAULT"), el("span", "", "COLLECTOR OF THE WEEK"), el("span", "", "NO. " + no)); pg.append(mast);
+    const ttl = el("h1", "kfttl"); ttl.append(el("span", "", "Collector"), el("em", "", "of the Week")); pg.append(ttl);
+    const cu = colSrc(p.cutout), hu = colSrc(p.photo);
+    if (cu || hu) { const f = el("figure", "kfport" + (cu ? " cut" : "")), fr = el("div", "kffr"), im = el("img"); im.src = cu || hu; im.alt = p.name + " at a card show"; im.decoding = "async"; im.addEventListener("error", () => f.remove()); fr.append(im); f.append(fr);
+      const cap = el("figcaption"); cap.append(el("em", "", p.caption || (p.name + ", of " + p.shop + "."))); if (p.instagram) { const ig = el("a", "kfig", "@" + (p.handle || "").toUpperCase()); ig.href = p.instagram; ig.target = "_blank"; ig.rel = "noopener"; cap.append(ig); } f.append(cap); pg.append(f); }
+    pg.append(el("hr", "kfrule"), el("small", "kfkick", "THE INTERVIEW  ·  " + fdate(p.date).toUpperCase()));
+    const t = p.title || [p.headline || p.name]; const h = el("h2", "kfhead"); h.append(el("span", "", t[0])); if (t[1]) h.append(el("em", "", t[1])); pg.append(h);
+    pg.append(el("p", "kfdek", p.dek || ""), el("p", "kfintro", p.intro || ""), el("hr", "kfrule"));
+    const pull = (txt, who) => { const q = el("blockquote", "kfpull"); q.append(el("p", "", "“" + txt + "”")); if (who) q.append(el("small", "", who)); return q; };
+    const slabs = () => { if (!(p.slabs && p.slabs.length)) return null; const s = el("section", "kfcol"); s.append(el("small", "kfkick", "THE COLLECTION"), el("h3", "kfsec", "Kept, and let go")); const g = el("div", "kfslabs");
+      p.slabs.forEach((x, i) => { const c = el("figure", "kfslab"), u = colSrc(x.photo); if (u) { const im = el("img"); im.src = u; im.alt = x.name + ", " + x.grade; im.loading = "lazy"; im.addEventListener("error", () => im.remove()); c.append(im); }
+        const cap = el("figcaption"), top = el("div", "kfsn"); top.append(el("em", "", String(i + 1).padStart(2, "0")), el("small", "", (x.grade || "").toUpperCase())); cap.append(top, el("b", "", x.name), el("span", "", x.note || "")); c.append(cap); g.append(c); });
+      s.append(g); return s; };
+    const body = el("div", "kfbody"); let first = true;
+    (p.qa || []).forEach((x, i) => { const qa = el("section", "kfqa"); qa.append(el("h4", "", x.q)); x.a.forEach((tx, k) => { const pp = el("p", first ? "kfdc" : "", tx); first = false; qa.append(pp); if (k === 0 && x.list) { const ul = el("ul"); x.list.forEach((li) => ul.append(el("li", "", li))); qa.append(ul); } }); body.append(qa);
+      (p.pulls || []).filter((q) => q.after === i).forEach((q) => body.append(pull(q.text)));
+      if (p.quote && i === (p.quote_after != null ? p.quote_after : 4)) body.append(pull(p.quote, p.name.toUpperCase() + ", " + (p.shop || "").toUpperCase()));
+      if (i === 3) { const s = slabs(); if (s) body.append(s); } });
+    if ((p.qa || []).length <= 3) { const s = slabs(); if (s) body.append(s); }
+    pg.append(body);
+    const end = el("div", "kfend"); end.append(el("em", "", "Thank you, " + p.name + "."), el("span", "", "Follow " + (p.handle ? "@" + p.handle : p.name) + " to see more from the collection.")); pg.append(end);
+    w.append(back, pg); scrollTo(0, 0); };
   const dykTint = (bg) => { const m = String(bg || "").match(/^#?([0-9a-f]{6})$/i); if (!m) return ""; const n = parseInt(m[1], 16), mix = (v) => Math.round(v * 0.16 + 255 * 0.84); return "rgb(" + mix(n >> 16) + "," + mix((n >> 8) & 255) + "," + mix(n & 255) + ")"; };   // the light shade of a fact picture's colour: used behind EVERY Did you know? picture (owner, 8 Dec 2026 18:15)
   const dykSrc = (p) => !p.photo ? "" : /^https:/.test(p.photo) ? p.photo : "db/dyk/" + p.photo;
   const dykCard = (p, big) => { const c = el("article", "cwdyk" + (big ? " big" : "")), ph = el("div", "cwdykph"); const u = dykSrc(p);
@@ -1926,7 +1970,7 @@ function renderRed(main) {   // Code Red: a weekly magazine. Cover with three pi
   const hero = (d, all) => { const box = el("div"), sc = el("div", "cwhero"), dots = el("div", "cwdots");
     const big = (n) => { const s = ico(n); s.classList.add("cwbigic"); return s; };
     const cp = cols && cols[0], col = el("button", "cwslide col"); col.type = "button";
-    if (cp) { const u = colSrc(cp.photo); if (u) { col.classList.add("ph"); col.style.backgroundImage = "linear-gradient(180deg,rgba(30,11,75,.15) 30%,rgba(30,11,75,.9)),url(" + JSON.stringify(u) + ")"; } else col.append(big("people"));
+    if (cp) { const cu = colSrc(cp.cutout), u = cu ? "" : colSrc(cp.photo); if (cu) { col.classList.add("cut"); const im = el("img", "cwslcut"); im.src = cu; im.alt = ""; im.decoding = "async"; im.addEventListener("error", () => im.remove()); col.append(im); }   /* this week's collector cut out on the purple (owner, 15 Dec 2026) */ if (u) { col.classList.add("ph"); col.style.backgroundImage = "linear-gradient(180deg,rgba(30,11,75,.15) 30%,rgba(30,11,75,.9)),url(" + JSON.stringify(u) + ")"; } else if (!cu) col.append(big("people"));
       col.append(el("small", "", "COLLECTOR OF THE WEEK  ·  @" + cp.handle.toUpperCase()), el("h3", "", cp.name + ": " + cp.headline), el("p", "", "Ten questions with " + cp.shop + ": the slab he'd never sell, the one that got away, and the view from behind the table.")); col.addEventListener("click", () => colPost(cp, () => home("cw"))); }
     else { col.append(big("people"), el("small", "", "COLLECTOR OF THE WEEK"), el("h3", "", "Coming soon"), el("p", "", "The collectors behind the hottest graded collections, their slabs and the stories behind them.")); col.addEventListener("click", () => home("cr")); }
     const lp = dyk && dyk[0], dk = el("button", "cwslide dyk"); dk.type = "button";
@@ -1937,6 +1981,9 @@ function renderRed(main) {   // Code Red: a weekly magazine. Cover with three pi
     const mark = () => { const i = Math.round(sc.scrollLeft / Math.max(1, sc.clientWidth)); [...dots.children].forEach((e, k) => e.classList.toggle("on", k === i)); };
     sc.addEventListener("scroll", mark, { passive: true }); setTimeout(mark, 0); box.append(sc, dots); return box; };
   const picRow = () => { const row = el("div", "cwpics"); [["cards", "Picks", "layers", "#e11d2e,#ff6a4d"], ["cr", "Collectors", "people", "#6d3df0,#b06bff"], ["facts", "Did you know?", "bulb", "#f59e0b,#ffcf4a"]].forEach(([k, l, ic, g]) => { const b = el("button", "cwpic"); b.type = "button"; b.dataset.k = k; b.setAttribute("aria-pressed", String(k === view)); const t = el("span", "cwpt"); t.style.background = "linear-gradient(135deg," + g.split(",")[0] + "," + g.split(",")[1] + ")"; const u = tilePics && tilePics[k]; if (u) { t.style.backgroundImage = "linear-gradient(180deg,rgba(0,0,0,0) 40%,rgba(0,0,0,.55)),url(" + JSON.stringify(u) + ")"; t.classList.add("ph"); } t.append(ico(ic), el("small", "", l)); b.append(t); b.addEventListener("click", () => home(k)); row.append(b);
+      if (k === "cr" && !u) loadCols().then(() => {   // the Collectors tile shows this week's collector, cut out on the purple (owner, 15 Dec 2026)
+        const cp = cols && cols[0]; const cu = cp && (colSrc(cp.cutout) || colSrc(cp.photo)); if (!cu) return;
+        t.classList.add("crpeek"); const old = t.querySelector(".crpk"); if (old) old.remove(); const im = el("img", "crpk" + (cp.cutout ? " cut" : "")); im.src = cu; im.alt = ""; im.decoding = "async"; im.addEventListener("error", () => im.remove()); t.prepend(im); }).catch(() => {});
       if (k === "facts" && !u) loadDyk().then(() => {   // a peek inside: a different fact's picture every time the page shows (owner, 8 Dec 2026)
         const ps = (dyk || []).filter((x) => dykSrc(x)); if (!ps.length) return; const x = ps[Math.floor(Math.random() * ps.length)];
         t.style.background = dykTint(x.bg) || "#fff4e6"; t.dataset.tint = "1";   // light shade of the picture's colour, like the fact page (owner, 8 Dec 2026 18:15)
@@ -1946,7 +1993,7 @@ function renderRed(main) {   // Code Red: a weekly magazine. Cover with three pi
     }); return row; };
   const fdateLong = () => new Date().toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "long" }).toUpperCase();
   const home = (v) => {
-    view = v; w.textContent = ""; w.classList.toggle("dykv", v === "facts"); document.documentElement.classList.toggle("dyklock", v === "facts"); const act = v === "cr" ? "cr" : v === "more" ? "more" : "cw";
+    view = v; w.textContent = ""; w.classList.remove("kfv"); document.documentElement.classList.remove("kflock"); w.classList.toggle("dykv", v === "facts"); document.documentElement.classList.toggle("dyklock", v === "facts"); const act = v === "cr" ? "cr" : v === "more" ? "more" : "cw";
     if (v !== "cw") { const bk = el("button", "cwback", "‹ Back"); bk.type = "button"; bk.addEventListener("click", () => { home("cw"); scrollTo(0, 0); }); w.append(bk); }
     const hd = el("div", "cwmast"); hd.append(el("small", "", fdateLong()), el("h2", "", v === "cards" ? "Picks" : v === "facts" ? "Did you know?" : v === "eds" ? "Editions" : v === "cr" ? "Collectors" : v === "more" ? "More" : "Code Red")); w.append(hd);
     if (v === "cw") w.append(picRow());   // tiles only on the Code Red front page, not inside Did you know? (owner, 8 Dec 2026)

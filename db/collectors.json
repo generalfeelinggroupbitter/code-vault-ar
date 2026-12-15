@@ -1,5 +1,5 @@
 {
- "note": "Collector of the week (owner, 15 Dec 2026). Newest date first is shown; posts with a future date wait. Photos: a file name in db/collectors/ or an https link. \"magazine\": the issue's slides (file names in db/collectors/), shown as a swipe at the top of the post.",
+ "note": "Collector of the week (owner, 15 Dec 2026). Newest date first is shown; posts with a future date wait. Photos: a file name in db/collectors/ or an https link. The post page is laid out like a Kinfolk magazine feature: title (two lines, second in italics), dek, cutout (the collector cut out of his photo, shown in a purple frame) and caption, the interview with pull quotes (\"pulls\": after which question), then the slabs. Slab pictures are all made the same way: the card and label straightened from his photo and set in one standard case, 440 x 683.",
  "posts": [
   {
    "id": "bmc-collects",
@@ -17,7 +17,7 @@
      "name": "Aquapolis Slowking",
      "grade": "PSA 8",
      "note": "Never for sale. Bought raw at his first show",
-     "photo": "bmc-slowking-art.jpg"
+     "photo": "bmc-slowking.webp"
     },
     {
      "name": "Ishihara GX",
@@ -35,7 +35,7 @@
      "name": "Ash-Greninja EX, TV lottery",
      "grade": "Pop 1",
      "note": "The other centrepiece",
-     "photo": ""
+     "photo": "bmc-ash-greninja.webp"
     },
     {
      "name": "Design Contest Arceus",
@@ -111,13 +111,25 @@
      ]
     }
    ],
-   "magazine": [
-    "bmc-issue01-1.jpg",
-    "bmc-issue01-2.jpg",
-    "bmc-issue01-3.jpg",
-    "bmc-issue01-4.jpg",
-    "bmc-issue01-5.jpg"
-   ]
+   "issue": 1,
+   "title": [
+    "The best seat",
+    "in the house"
+   ],
+   "dek": "Brian sells Pokémon cards for a living, but only the ones he would keep. We talked about the slabs that never reach his table, and the ones he still misses.",
+   "cutout": "bmc-cutout.webp",
+   "caption": "Brian, of Black Market Collectibles, at a card show.",
+   "pulls": [
+    {
+     "after": 1,
+     "text": "I've always believed in selling what I would buy."
+    },
+    {
+     "after": 7,
+     "text": "It's the best seat in the house."
+    }
+   ],
+   "quote_after": 4
   }
  ]
 }
