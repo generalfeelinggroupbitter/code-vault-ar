@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 297076 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 297326 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -19749,29 +19749,45 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG 9**: 1 sale, newest 2026-11-05 at $41
 
 ## 2000 Pokémon Wizards Black Star Promo #10 Meowth Holo (Game Boy)
-`meowth-wizards-black-star-promo-10-game-boy-holo` · checked 2026-12-16 · Alt, Fanatics Collect, Goldin, eBay (3-year), Heritage
+`meowth-wizards-black-star-promo-10-game-boy-holo` · checked 2026-12-16 · Alt, Fanatics Collect, Goldin, eBay (3-year), Heritage, https://alt.xyz/itm/2ddb90f5-fe37-4735-b1d3-11e7173580cf/sold
 > ⚠️ PSA 1 sells above PSA 5 ($130 vs $58): check those sales are this card and grade
 
-- PSA 10: *none found*
-- **PSA 9**: 15 sales, newest 2026-12-13 at $705
-- **PSA 8**: 14 sales, newest 2026-11-19 at $180
-- **PSA 7**: 9 sales, newest 2026-12-13 at $95
-- **PSA 6**: 5 sales, newest 2026-10-26 at $67
-- **PSA 5**: 5 sales, newest 2026-12-01 at $55
-- **PSA 4**: 5 sales, newest 2026-11-30 at $49
-- **PSA 3**: 2 sales, newest 2026-11-30 at $43
-- **PSA 2**: 1 sale, newest 2026-11-30 at $56
-- **PSA 1**: 7 sales, newest 2026-12-01 at $120
-- **CGC 10**: 1 sale, newest 2023-09-24 at $325
-- **CGC 9**: 2 sales, newest 2026-11-04 at $325
-- **CGC 8.5**: 4 sales, newest 2026-12-01 at $155
-- **CGC 8**: 1 sale, newest 2026-11-30 at $103
+- **PSA 10**: 4 sales, newest 2026-09-02 at $13,000
+- **PSA 9**: 22 sales, newest 2026-12-13 at $705
+- **PSA 8**: 26 sales, newest 2026-11-29 at $244
+- **PSA 7**: 23 sales, newest 2026-12-13 at $95
+- **PSA 6**: 18 sales, newest 2026-12-08 at $111
+- **PSA 5**: 17 sales, newest 2026-12-04 at $67
+- **PSA 4**: 19 sales, newest 2026-12-12 at $66
+- **PSA 3**: 17 sales, newest 2026-11-29 at $43
+- **PSA 2**: 8 sales, newest 2026-11-30 at $56
+- **PSA 1**: 15 sales, newest 2026-12-01 at $130
+- **CGC 10**: 11 sales, newest 2026-10-05 at $975
+- **CGC 9.5**: 7 sales, newest 2026-11-29 at $575
+- **CGC 9**: 16 sales, newest 2026-12-10 at $203
+- **CGC 8.5**: 17 sales, newest 2026-12-07 at $110
+- **CGC 8**: 14 sales, newest 2026-12-12 at $110
+- **CGC 7**: 4 sales, newest 2026-11-29 at $56
+- **BGS 9.5**: 1 sale, newest 2026-07-02 at $577
+- **BGS 9**: 3 sales, newest 2026-09-21 at $280
+- **BGS 8.5**: 1 sale, newest 2026-12-03 at $104
+- **BGS 8**: 3 sales, newest 2026-10-08 at $166
 - **Raw**: 4 sales, newest 2025-10-07 at $13
-- **CGC 5.5**: 1 sale, newest 2024-12-22 at $11
-- **CGC 6**: 1 sale, newest 2025-11-07 at $24
-- **CGC 6.5**: 1 sale, newest 2026-11-02 at $30
-- **CGC 7.5**: 3 sales, newest 2026-11-13 at $75
-- **CGC Authentic**: 2 sales, newest 2026-11-09 at $20
+- **CGC 3.5**: 1 sale, newest 2026-10-02 at $46
+- **CGC 4**: 1 sale, newest 2026-05-03 at $30
+- **CGC 4.5**: 1 sale, newest 2026-06-05 at $30
+- **CGC 5**: 15 sales, newest 2026-11-29 at $41
+- **CGC 5.5**: 14 sales, newest 2026-12-12 at $40
+- **CGC 6**: 6 sales, newest 2026-11-21 at $70
+- **CGC 6.5**: 7 sales, newest 2026-11-03 at $25
+- **CGC 7.5**: 12 sales, newest 2026-11-27 at $80
+- **CGC Authentic**: 6 sales, newest 2026-11-08 at $20
+- **CGC Pristine 10**: 3 sales, newest 2026-10-29 at $25,486
+- **Factory Sealed**: 12 sales, newest 2026-12-14 at $100
+- **PSA 8.5**: 2 sales, newest 2026-05-22 at $188
+- **SGC 4.5**: 1 sale, newest 2026-07-12 at $41
+- **SGC 8.5**: 1 sale, newest 2026-03-28 at $84
+- **SGC 9**: 1 sale, newest 2026-09-30 at $185
 
 ## 2000 Pokémon Wizards Black Star Promo #11 Eevee Holo (Pokémon League)
 `eevee-wizards-black-star-promo-11-holo` · checked 2026-12-16 · Alt, Fanatics Collect, Goldin, eBay (3-year), Heritage, https://alt.xyz/itm/8c89d0ad-e251-42aa-95ad-e22c8596abdc/sold
@@ -50607,7 +50623,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-08-19 at $38
 
 ## 2008 Pokémon Japanese Diamond & Pearl Heatran Half Deck 1st Edition Lucario Holo
-`lucario-japanese-diamond-pearl-heatran-half-deck-1st-edition-holo` · checked 2026-12-08 · -
+`lucario-japanese-diamond-pearl-heatran-half-deck-1st-edition-holo` · checked 2026-12-16 · https://alt.xyz/itm/68fde81a-88ae-4af6-9522-334a49df659b/sold
 
 - **PSA 10**: 9 sales, newest 2026-12-06 at $128
 - **PSA 9**: 2 sales, newest 2026-11-14 at $16
