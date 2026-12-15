@@ -6955,3 +6955,5 @@ feraligatr-japanese-heartgold-collection-1st-edition-reverse-holo-25 | MACHINE-F
 gengar-bandai-carddass-vending-1996-green-prism | MACHINE-FAIL | 2026-12-16 | no exact match in Alt search; Alt showed: nothing
 houndoom-ar-japanese-night-wanderer-66 | ONEREAD-DONE | 2026-12-16 | replaced 4 sales of the last 12 months with 132 from Alt; pop 25 grades
 infernape-4-lv-x-japanese-half-deck-1st-edition-holo-4 | ONEREAD-DONE | 2026-12-16 | replaced 37 sales of the last 12 months with 38 from Alt; pop 12 grades
+infernape-lv-x-japanese-diamond-pearl-space-time-creation-1st-edition-holo | ONEREAD-DONE | 2026-12-16 | replaced 16 sales of the last 12 months with 6 from Alt; pop 9 grades
+luxray-japanese-diamond-pearl-space-time-creation-holo | ONEREAD-DONE | 2026-12-16 | replaced 6 sales of the last 12 months with 8 from Alt; pop 6 grades

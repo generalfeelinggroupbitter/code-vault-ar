@@ -16,100 +16,40 @@
  "certs": {},
  "sales": [
   {
-   "d": "2026-11-16",
-   "g": "PSA 9",
-   "usd": 330,
-   "v": "Alt-reported eBay (auction)"
-  },
-  {
-   "d": "2026-11-14",
-   "g": "PSA 9",
-   "usd": 365,
-   "v": "Alt-reported eBay (auction)"
-  },
-  {
    "d": "2026-11-08",
-   "g": "PSA 10",
-   "usd": 3000,
-   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+   "g": "CGC 6",
+   "usd": 11,
+   "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-10-11",
-   "g": "PSA 10",
-   "usd": 2880,
-   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+   "d": "2026-10-31",
+   "g": "CGC 9",
+   "usd": 280,
+   "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-10-10",
-   "g": "PSA 8",
-   "usd": 300,
+   "d": "2026-09-29",
+   "g": "CGC 8",
+   "usd": 99,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-27",
+   "g": "CGC 9",
+   "usd": 136,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-08-26",
+   "g": "CGC 10",
+   "usd": 490,
    "v": "Alt-reported eBay (best offer)"
   },
   {
-   "d": "2026-10-05",
-   "g": "PSA 9",
-   "usd": 300,
-   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
-  },
-  {
-   "d": "2026-10-02",
-   "g": "PSA 8",
-   "usd": 200,
-   "v": "Alt-reported eBay (buy now)"
-  },
-  {
-   "d": "2026-09-30",
-   "g": "PSA 9",
-   "usd": 300,
-   "v": "Alt-reported eBay (best offer)"
-  },
-  {
-   "d": "2026-09-17",
-   "g": "PSA 9",
-   "usd": 200,
-   "v": "Alt-reported eBay (best offer)"
-  },
-  {
-   "d": "2026-09-09",
-   "g": "PSA 10",
-   "usd": 2500,
-   "v": "Alt-reported eBay (best offer)"
-  },
-  {
-   "d": "2026-08-13",
-   "g": "PSA 10",
-   "usd": 3350,
+   "d": "2026-05-18",
+   "g": "CGC 8.5",
+   "usd": 38,
    "v": "Alt-reported eBay (auction)"
-  },
-  {
-   "d": "2026-07-07",
-   "g": "PSA 9",
-   "usd": 158,
-   "v": "Alt-reported eBay (auction)"
-  },
-  {
-   "d": "2026-05-31",
-   "g": "PSA 10",
-   "usd": 2600,
-   "v": "Alt-reported eBay (auction)"
-  },
-  {
-   "d": "2026-05-17",
-   "g": "PSA 8",
-   "usd": 120,
-   "v": "Alt-reported eBay (auction)"
-  },
-  {
-   "d": "2026-04-30",
-   "g": "PSA 10",
-   "usd": 2302,
-   "v": "Alt-reported eBay (auction)"
-  },
-  {
-   "d": "2026-02-25",
-   "g": "PSA 10",
-   "usd": 535,
-   "v": "Alt-reported eBay (buy now)"
   },
   {
    "d": "2025-12-10",
@@ -121,8 +61,10 @@
  "searched": [
   "Alt"
  ],
- "sources": [],
- "asOf": "2026-12-08",
+ "sources": [
+  "https://alt.xyz/itm/e67a3406-51eb-41e9-b7ec-d57caa1b0189/sold"
+ ],
+ "asOf": "2026-12-16",
  "story": [
   [
    "Artwork",
@@ -131,6 +73,44 @@
   [
    "Promo",
    "A second Shizurow painting followed as DP10 in English Collector's Tins in September 2007. Japan only got that art later, as promo 071/DP-P handed out at Winter Challenge events into January 2008."
+  ]
+ ],
+ "pop": [
+  [
+   "CGC 10",
+   4
+  ],
+  [
+   "CGC 9",
+   7
+  ],
+  [
+   "CGC 8.5",
+   7
+  ],
+  [
+   "CGC 8",
+   6
+  ],
+  [
+   "CGC 7",
+   1
+  ],
+  [
+   "CGC 6",
+   2
+  ],
+  [
+   "CGC 5.5",
+   2
+  ],
+  [
+   "CGC 5",
+   1
+  ],
+  [
+   "CGC 4",
+   1
   ]
  ]
 }

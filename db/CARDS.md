@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 298973 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 298965 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -46460,11 +46460,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-03-29 at $6
 
 ## 2006 Pokémon Japanese Diamond & Pearl Space-Time Creation Infernape Lv.X 1st Edition Holo
-`infernape-lv-x-japanese-diamond-pearl-space-time-creation-1st-edition-holo` · checked 2026-12-08 · -
+`infernape-lv-x-japanese-diamond-pearl-space-time-creation-1st-edition-holo` · checked 2026-12-16 · https://alt.xyz/itm/e67a3406-51eb-41e9-b7ec-d57caa1b0189/sold
 
-- **PSA 10**: 7 sales, newest 2026-11-08 at $3,000
-- **PSA 9**: 7 sales, newest 2026-11-16 at $330
-- **PSA 8**: 3 sales, newest 2026-10-10 at $300
+- **PSA 9**: 1 sale, newest 2025-12-10 at $61
+- **CGC 10**: 1 sale, newest 2026-08-26 at $490
+- **CGC 9**: 2 sales, newest 2026-10-31 at $280
+- **CGC 8.5**: 1 sale, newest 2026-05-18 at $38
+- **CGC 8**: 1 sale, newest 2026-09-29 at $99
+- **CGC 6**: 1 sale, newest 2026-11-08 at $11
 
 ## 2006 Pokémon Japanese Diamond & Pearl Space-Time Creation Infernape Lv.X Holo
 `infernape-lv-x-japanese-diamond-pearl-space-time-creation-holo` · checked 2026-12-12 · https://alt.xyz/itm/8781e028-99bf-4aad-ba1f-a6669e523197/sold
@@ -46485,10 +46488,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 1 sale, newest 2026-10-08 at $60
 
 ## 2006 Pokémon Japanese Diamond & Pearl Space-Time Creation Luxray Holo
-`luxray-japanese-diamond-pearl-space-time-creation-holo` · checked 2026-12-08 · -
+`luxray-japanese-diamond-pearl-space-time-creation-holo` · checked 2026-12-16 · https://alt.xyz/itm/cf86cccf-8458-4113-af30-877155f00686/sold
 
-- **PSA 10**: 4 sales, newest 2026-10-24 at $521
-- **PSA 9**: 2 sales, newest 2026-09-20 at $66
+- **PSA 10**: 3 sales, newest 2026-09-24 at $550
+- **PSA 9**: 4 sales, newest 2026-12-12 at $77
+- **PSA 7**: 1 sale, newest 2026-01-23 at $11
 
 ## 2006 Pokémon Japanese Diamond & Pearl Space-Time Creation Machamp #074 1st Edition Holo
 `machamp-japanese-diamond-pearl-space-time-creation-1st-edition-holo-74` · checked 2026-12-12 · https://alt.xyz/itm/d1b2e078-f553-4b29-a6b7-046cf74c9fbf/sold

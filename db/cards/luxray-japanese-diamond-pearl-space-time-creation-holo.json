@@ -14,28 +14,22 @@
  "certs": {},
  "sales": [
   {
-   "d": "2026-10-24",
-   "g": "PSA 10",
-   "usd": 521.0,
-   "v": "eBay"
+   "d": "2026-12-12",
+   "g": "PSA 9",
+   "usd": 77,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-14",
+   "g": "PSA 9",
+   "usd": 70,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
   },
   {
    "d": "2026-09-24",
    "g": "PSA 10",
    "usd": 550,
-   "v": "Alt-reported eBay (buy now)"
-  },
-  {
-   "d": "2026-03-01",
-   "g": "PSA 10",
-   "usd": 103,
    "v": "Alt-reported eBay (auction)"
-  },
-  {
-   "d": "2026-01-01",
-   "g": "PSA 10",
-   "usd": 97,
-   "v": "Alt-reported eBay (best offer)"
   },
   {
    "d": "2026-09-20",
@@ -48,13 +42,33 @@
    "g": "PSA 9",
    "usd": 51,
    "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-03-01",
+   "g": "PSA 10",
+   "usd": 103,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-01-23",
+   "g": "PSA 7",
+   "usd": 11,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-01-01",
+   "g": "PSA 10",
+   "usd": 97,
+   "v": "Alt-reported eBay (best offer)"
   }
  ],
  "searched": [
   "eBay"
  ],
- "sources": [],
- "asOf": "2026-12-08",
+ "sources": [
+  "https://alt.xyz/itm/cf86cccf-8458-4113-af30-877155f00686/sold"
+ ],
+ "asOf": "2026-12-16",
  "story": [
   [
    "Artwork",
@@ -67,6 +81,32 @@
   [
    "Release",
    "Japan had these cards on November 30, 2006. English fans waited until May 23, 2007, almost six months, for the Diamond & Pearl set to arrive."
+  ]
+ ],
+ "pop": [
+  [
+   "PSA 10",
+   54
+  ],
+  [
+   "PSA 9",
+   51
+  ],
+  [
+   "PSA 8",
+   6
+  ],
+  [
+   "PSA 7",
+   7
+  ],
+  [
+   "PSA 6",
+   3
+  ],
+  [
+   "PSA 5",
+   1
   ]
  ]
 }
