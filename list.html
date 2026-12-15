@@ -168,11 +168,21 @@ async function invImage(items, no, total) {
   return await new Promise((res) => out.toBlob(res, "image/png"));
 }
 if (location.hostname === "localhost") window.__cvInv = { img: (n, t) => invImage(L.all(), n, t), text: (n, t) => invText(L.all(), n, t) };   // local testing only
+function toastL(t) { let d = document.getElementById("lToast"); if (!d) { d = document.createElement("div"); d.id = "lToast"; d.style.cssText = "position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom));transform:translateX(-50%);z-index:99;max-width:86vw;padding:10px 16px;border-radius:14px;background:#111;color:#fff;font:600 13px/1.4 Poppins,sans-serif;text-align:center;box-shadow:0 6px 20px rgba(0,0,0,.3)"; document.body.append(d); } d.textContent = t; d.hidden = false; clearTimeout(toastL.t); toastL.t = setTimeout(() => { d.hidden = true; }, 3500); }
 async function emailInvoice(items, no, total, btn) {
   const to = (() => { try { return localStorage.getItem("cv.vlist.email") || ""; } catch (e) { return ""; } })(), subject = "Invoice " + no + " · Code Vault", body = invText(items, no, total);
   const old = btn.textContent; btn.disabled = true; btn.textContent = "Preparing…";
   try {
     const blob = await invImage(items, no, total), file = blob && new File([blob], no + ".png", { type: "image/png" });
+    // 16 Dec 2026 (owner: "Can it email directly"): with their email typed in, Code Vault sends it straight away from
+    // invoices@crackthehiddencode.com, marked as from you, replies to your email, with a copy to you. Otherwise the share sheet.
+    if (window.CV_MAIL_ON && to && blob) {
+      btn.textContent = "Sending…"; const pr = invParties(), name = mode() === "sell" ? pr.seller : pr.bill;   // you are the seller when selling, the one billed when buying
+      const png = await new Promise((ok) => { const r = new FileReader(); r.onload = () => ok(String(r.result)); r.onerror = () => ok(""); r.readAsDataURL(blob); });
+      let res = null; try { res = await (await fetch("https://codevault-mail.generalfeelinggroup.workers.dev/send", { method: "POST", headers: { "content-type": "text/plain" }, body: JSON.stringify({ to, no, kind: mode(), name, text: body, png }) })).json(); } catch (e) {}
+      if (res && res.ok) { toastL("Invoice sent to " + to + (res.copy ? " · a copy went to your email" : "")); return; }
+      toastL(res && res.error === "daily limit" ? "Today's email limit is reached. Use the share sheet instead." : res && res.error === "check the email address" ? "Check the email address" : "Couldn't send it directly. Opening the share sheet…"); if (res && res.error === "check the email address") return;
+    }
     if (file && navigator.canShare && navigator.canShare({ files: [file] })) { try { await navigator.share({ files: [file], title: subject, text: body }); return; } catch (e) { if (e && e.name === "AbortError") return; } }
     location.href = "mailto:" + encodeURIComponent(to) + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
   } finally { btn.disabled = false; btn.textContent = old; }

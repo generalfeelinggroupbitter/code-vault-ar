@@ -1,7 +1,10 @@
 // Code accounts (Supabase). Both values are public by design: they sit in the app, and the database's security rules decide what anyone can do.
 // Never put the secret (service_role) key or the database password here.
 // Sign in with Apple: switch to true once Apple is turned on in Supabase (Authentication › Providers › Apple)
-window.CV_APPLE_ON = true;   // 12 Dec 2026 17:10: Apple switched on in Supabase (Services ID com.generalfeeling.codevault.signin, key GZCCAT4WU6; secret expires ~12 Jun 2027)
+window.CV_APPLE_ON = true;
+// 16 Dec 2026 (owner: email the invoice directly): switch to true once Cloudflare Email Sending is on for crackthehiddencode.com and the
+// codevault-mail worker (worker/invoice-mail.js) is deployed. Until then "Email invoice" opens the phone's share sheet.
+window.CV_MAIL_ON = false;   // 12 Dec 2026 17:10: Apple switched on in Supabase (Services ID com.generalfeeling.codevault.signin, key GZCCAT4WU6; secret expires ~12 Jun 2027)
 window.CV_SUPABASE = {
   url: "https://wtazmuoonyggaetezkqs.supabase.co",
   key: "sb_publishable_lxwDW-ktr8mq2HKGNM7YvQ_5kNm3UPP",
@@ -10,10 +13,10 @@ window.CV_SUPABASE = {
 // 11 Dec 2026 (security check): the scan service only serves signed-in members, each with their own daily limit,
 // so every call to it carries this phone's sign-in. Nothing else about the request changes.
 (function () {
-  const W = "https://codevault-scans.generalfeelinggroup.workers.dev", f = window.fetch;
+  const W = ["https://codevault-scans.generalfeelinggroup.workers.dev", "https://codevault-mail.generalfeelinggroup.workers.dev"], f = window.fetch;   // 16 Dec 2026: the invoice mailer too
   window.fetch = function (u, o) {
     try {
-      if (String((u && u.url) || u).startsWith(W)) {
+      const us = String((u && u.url) || u); if (W.some((w) => us.startsWith(w))) {
         const a = JSON.parse(localStorage.getItem("cv.auth") || "null");
         if (a && a.access_token) { o = { ...(o || {}) }; o.headers = { ...(o.headers || {}), Authorization: "Bearer " + a.access_token }; }
       }
