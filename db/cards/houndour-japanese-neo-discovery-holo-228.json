@@ -26,6 +26,24 @@
  ],
  "sales": [
   {
+   "d": "2026-12-13",
+   "g": "CGC 9",
+   "usd": 46,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-12-13",
+   "g": "CGC 8",
+   "usd": 6,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-12-13",
+   "g": "CGC 8.5",
+   "usd": 6,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
    "d": "2026-11-27",
    "g": "PSA 9",
    "usd": 175,
@@ -399,7 +417,7 @@
   }
  ],
  "note": "Japanese Neo 2 (Crossing the Ruins / Neo Discovery JP). eBay Seller Hub 3-yr, single-sale rows; swirl, signed and unclear-title rows left out.",
- "asOf": "2026-12-10",
+ "asOf": "2026-12-16",
  "story": [
   [
    "Artist",

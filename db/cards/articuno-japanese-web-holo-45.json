@@ -23,8 +23,14 @@
   "Goldin",
   "Heritage"
  ],
- "asOf": "2026-12-09",
+ "asOf": "2026-12-16",
  "sales": [
+  {
+   "d": "2026-12-13",
+   "g": "CGC 9",
+   "usd": 552,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
   {
    "d": "2026-11-24",
    "g": "PSA 9",

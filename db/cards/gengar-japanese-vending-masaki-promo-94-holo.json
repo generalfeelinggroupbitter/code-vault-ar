@@ -19,6 +19,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-13",
+   "g": "PSA 6",
+   "usd": 8700,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
    "d": "2026-12-06",
    "g": "PSA 8",
    "usd": 13700,
@@ -1200,7 +1206,7 @@
   "Heritage",
   "eBay"
  ],
- "asOf": "2026-12-10",
+ "asOf": "2026-12-16",
  "why": "set",
  "note": "Alt sold only (90 days, auctions only; best offers and pending skipped). eBay, Goldin, Heritage, Fanatics not yet searched; version vs the 'Vending Series' Masaki sheet to be confirmed. | PSA 6 eBay rows: SWIRL copies left out",
  "story": [

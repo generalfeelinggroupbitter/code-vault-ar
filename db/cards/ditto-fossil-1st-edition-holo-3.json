@@ -38,6 +38,12 @@
    "v": "Alt-reported eBay (auction)"
   },
   {
+   "d": "2026-12-13",
+   "g": "PSA 8",
+   "usd": 199,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-12-08",
    "g": "PSA 8",
    "usd": 197,
@@ -426,12 +432,6 @@
    "g": "PSA 5",
    "usd": 90,
    "v": "Alt-reported eBay (best offer)"
-  },
-  {
-   "d": "2026-10-26",
-   "g": "PSA 8",
-   "usd": 280,
-   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
   },
   {
    "d": "2026-10-26",

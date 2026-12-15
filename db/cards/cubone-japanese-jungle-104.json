@@ -25,6 +25,18 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-13",
+   "g": "PSA 10",
+   "usd": 285,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-12-13",
+   "g": "PSA 9",
+   "usd": 54,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-12-03",
    "g": "PSA 9",
    "usd": 75,
@@ -355,12 +367,6 @@
    "v": "Alt-reported eBay (best offer)"
   },
   {
-   "d": "2026-07-02",
-   "g": "PSA 9",
-   "usd": 104,
-   "v": "Alt-reported eBay (best offer)"
-  },
-  {
    "d": "2026-06-28",
    "g": "PSA 10",
    "usd": 346,
@@ -595,12 +601,6 @@
    "v": "Alt-reported eBay (best offer)"
   },
   {
-   "d": "2026-01-31",
-   "g": "PSA 10",
-   "usd": 325,
-   "v": "Alt-reported eBay (best offer)"
-  },
-  {
    "d": "2026-01-29",
    "g": "CGC 10",
    "usd": 158,
@@ -639,7 +639,7 @@
   "Heritage",
   "Fanatics"
  ],
- "asOf": "2026-12-08",
+ "asOf": "2026-12-16",
  "why": "set",
  "story": [
   [

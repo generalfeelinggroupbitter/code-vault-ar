@@ -65,6 +65,12 @@
    "v": "Alt-reported eBay (best offer)"
   },
   {
+   "d": "2026-12-13",
+   "g": "PSA 6",
+   "usd": 619,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-12-09",
    "g": "PSA 8",
    "usd": 1475,
@@ -717,12 +723,6 @@
    "g": "CGC 3.5",
    "usd": 256,
    "v": "Alt-reported eBay (auction)"
-  },
-  {
-   "d": "2026-10-29",
-   "g": "PSA 6",
-   "usd": 870,
-   "v": "Alt-reported Alt (auction)"
   },
   {
    "d": "2026-10-29",

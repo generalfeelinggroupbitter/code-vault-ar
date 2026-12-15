@@ -27,6 +27,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-13",
+   "g": "PSA 8",
+   "usd": 155,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
    "d": "2026-12-06",
    "g": "PSA 8",
    "usd": 152,
@@ -471,12 +477,6 @@
    "v": "Alt-reported Goldin (auction)"
   },
   {
-   "d": "2026-04-15",
-   "g": "PSA 8",
-   "usd": 155,
-   "v": "Alt-reported eBay (auction)"
-  },
-  {
    "d": "2026-04-05",
    "g": "CGC 9",
    "usd": 98,
@@ -603,7 +603,7 @@
   "Fanatics",
   "https://alt.xyz/itm/44797f87-2f88-4a37-880f-34bece9471c4/sold"
  ],
- "asOf": "2026-12-09",
+ "asOf": "2026-12-16",
  "why": "set",
  "lang": "en",
  "searched": [

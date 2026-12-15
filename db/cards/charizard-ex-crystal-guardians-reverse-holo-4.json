@@ -31,6 +31,12 @@
  ],
  "sales": [
   {
+   "d": "2026-12-13",
+   "g": "PSA 9",
+   "usd": 5280,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
    "d": "2026-12-08",
    "g": "PSA 5",
    "usd": 729,
@@ -1549,7 +1555,7 @@
    "v": "Heritage (auction)"
   }
  ],
- "asOf": "2026-12-09",
+ "asOf": "2026-12-16",
  "note": "PSA 9 $1,690 on 2025-07-16 is more than 2x the next-lower PSA 9 sale ($640), lot page not checked | PSA 7 $600 on 2025-12-29 is more than 2x the next-lower PSA 7 sale ($244), lot page not checked | CGC 8.5 $2,000 on 2026-10-01 is more than 2x the next-lower CGC 8.5 sale ($312), lot page not checked PSA 7 $600 on 2025-12-29 is more than 2x the next sale, lot page not checked PSA 9 $1,690 on 2025-07-16 is more than 2x the next sale, lot page not checked",
  "pop": [
   [

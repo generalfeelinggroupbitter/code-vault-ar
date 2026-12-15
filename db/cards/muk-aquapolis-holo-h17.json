@@ -26,6 +26,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-13",
+   "g": "PSA 8",
+   "usd": 360,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
    "d": "2026-12-02",
    "g": "PSA 10",
    "usd": 4950,
@@ -428,12 +434,6 @@
    "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-05-22",
-   "g": "PSA 8",
-   "usd": 200,
-   "v": "Alt-reported eBay (best offer)"
-  },
-  {
    "d": "2026-05-10",
    "g": "BGS 9.5",
    "usd": 519,
@@ -489,7 +489,7 @@
   "Goldin",
   "https://alt.xyz/itm/43801542-67c1-4126-8d17-d8fdfcdbf74f/sold"
  ],
- "asOf": "2026-12-10",
+ "asOf": "2026-12-16",
  "why": "set",
  "lang": "en",
  "searched": [

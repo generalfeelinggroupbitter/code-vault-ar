@@ -17,6 +17,18 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-13",
+   "g": "PSA 9",
+   "usd": 270,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-12-13",
+   "g": "CGC 8",
+   "usd": 17,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
    "d": "2026-11-22",
    "g": "PSA 7",
    "usd": 46,
@@ -269,12 +281,6 @@
    "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-07-16",
-   "g": "PSA 9",
-   "usd": 149,
-   "v": "Alt-reported eBay (auction)"
-  },
-  {
    "d": "2026-07-05",
    "g": "PSA 6",
    "usd": 20,
@@ -390,7 +396,7 @@
  "sources": [
   "https://alt.xyz/itm/a431b248-6f89-4849-bb19-b0cde502e197/sold"
  ],
- "asOf": "2026-12-12",
+ "asOf": "2026-12-16",
  "flags": [
   "PSA 9 sale of $250 on 2026-09-09 is far from the usual $1,032 (left out of the price)"
  ],

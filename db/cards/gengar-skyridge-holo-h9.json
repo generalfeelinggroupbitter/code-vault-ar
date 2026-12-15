@@ -47,6 +47,18 @@
    "v": "Alt-reported eBay (auction)"
   },
   {
+   "d": "2026-12-13",
+   "g": "PSA 1",
+   "usd": 1825,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-12-13",
+   "g": "PSA 2",
+   "usd": 1946,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-12-06",
    "g": "PSA 8",
    "usd": 12500,
@@ -1161,12 +1173,6 @@
    "g": "BGS 7.5",
    "usd": 4691,
    "v": "Alt-reported eBay (best offer)"
-  },
-  {
-   "d": "2026-06-07",
-   "g": "PSA 1",
-   "usd": 1925,
-   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-06-07",

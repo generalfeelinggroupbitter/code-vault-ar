@@ -14,6 +14,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-13",
+   "g": "PSA 9",
+   "usd": 566,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-12-09",
    "g": "PSA 9",
    "usd": 545,
@@ -514,7 +520,7 @@
   "https://alt.xyz/itm/1aaff1a2-2848-4351-a6e0-72a14d84c80f/sold"
  ],
  "note": "Alt latest 31 days read 2026-12-07 for every PSA/BGS/CGC chip. Months 2-12 from eBay/Goldin/Heritage/Fanatics NOT yet read (eBay returned 403 this shift).",
- "asOf": "2026-12-10",
+ "asOf": "2026-12-16",
  "pop": [
   [
    "PSA 10",

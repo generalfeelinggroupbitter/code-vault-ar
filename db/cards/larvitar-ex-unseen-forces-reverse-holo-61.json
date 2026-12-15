@@ -15,6 +15,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-13",
+   "g": "BGS 6",
+   "usd": 37,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
    "d": "2026-11-01",
    "g": "CGC 8.5",
    "usd": 60,
@@ -143,7 +149,7 @@
   "eBay",
   "https://alt.xyz/itm/250e5366-2299-48db-9770-0050c3e9efd6/sold"
  ],
- "asOf": "2026-12-10",
+ "asOf": "2026-12-16",
  "lang": "en",
  "nonHolo": false,
  "searched": [

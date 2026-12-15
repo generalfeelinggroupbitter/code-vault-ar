@@ -22,9 +22,15 @@
  "searched": [
   "eBay"
  ],
- "asOf": "2026-12-09",
+ "asOf": "2026-12-16",
  "note": "PSA 10 $8,500 (fixed price) and $7,100 (auction), both 2026-09-06, are more than 2x the earlier $425-700 sales; eBay research rows seen, lot pages not checked. City Championships promo #98 rows (swirl/trophy) left out as a different card",
  "sales": [
+  {
+   "d": "2026-12-13",
+   "g": "PSA 1",
+   "usd": 148,
+   "v": "Alt-reported eBay (auction)"
+  },
   {
    "d": "2026-12-06",
    "g": "PSA 10",

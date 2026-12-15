@@ -17,6 +17,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-13",
+   "g": "PSA 9",
+   "usd": 296,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-12-07",
    "g": "PSA 10",
    "usd": 1625,
@@ -245,12 +251,6 @@
    "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-01-19",
-   "g": "PSA 9",
-   "usd": 163,
-   "v": "Alt-reported eBay (auction)"
-  },
-  {
    "d": "2025-12-28",
    "g": "CGC 10",
    "usd": 270,
@@ -269,7 +269,7 @@
   "eBay (3-year)",
   "https://alt.xyz/itm/7104702f-76f1-45aa-afc1-1a5795adc22b/sold"
  ],
- "asOf": "2026-12-12",
+ "asOf": "2026-12-16",
  "why": "grail",
  "lang": "jp",
  "searched": [

@@ -15,6 +15,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-13",
+   "g": "PSA 10",
+   "usd": 65,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
    "d": "2026-12-07",
    "g": "CGC Pristine 10",
    "usd": 75,
@@ -705,7 +711,7 @@
  "sources": [
   "https://alt.xyz/itm/2efc45a4-33f3-40e0-a691-368654ef9236/sold"
  ],
- "asOf": "2026-12-10",
+ "asOf": "2026-12-16",
  "pop": [
   [
    "PSA 10",

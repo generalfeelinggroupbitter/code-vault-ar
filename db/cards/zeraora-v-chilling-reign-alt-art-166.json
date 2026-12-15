@@ -18,6 +18,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-13",
+   "g": "PSA 10",
+   "usd": 142,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-12-07",
    "g": "PSA 10",
    "usd": 277,
@@ -680,7 +686,7 @@
   "goldin"
  ],
  "note": "",
- "asOf": "2026-12-11",
+ "asOf": "2026-12-16",
  "story": [
   [
    "Origin",
