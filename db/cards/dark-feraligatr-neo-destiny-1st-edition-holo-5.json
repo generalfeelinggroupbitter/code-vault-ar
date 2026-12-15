@@ -26,6 +26,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-13",
+   "g": "PSA 8.5",
+   "usd": 504,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
    "d": "2026-12-07",
    "g": "PSA 7",
    "usd": 400,
@@ -531,7 +537,7 @@
   "Goldin",
   "https://alt.xyz/itm/51792332-7d03-428a-8ab0-d9538491e77e/sold"
  ],
- "asOf": "2026-12-09",
+ "asOf": "2026-12-16",
  "why": "set",
  "lang": "en",
  "searched": [

@@ -15,6 +15,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-13",
+   "g": "CGC 6.5",
+   "usd": 115,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
    "d": "2026-11-29",
    "g": "PSA 9",
    "usd": 880,
@@ -514,7 +520,7 @@
   "Heritage",
   "https://alt.xyz/itm/67e127c5-f129-463a-803c-d1a0b18e0b7b/sold"
  ],
- "asOf": "2026-12-11",
+ "asOf": "2026-12-16",
  "lang": "en",
  "nonHolo": false,
  "searched": [

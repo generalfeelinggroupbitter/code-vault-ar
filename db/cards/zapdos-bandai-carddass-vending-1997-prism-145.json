@@ -23,10 +23,22 @@
   "Alt",
   "Fanatics"
  ],
- "asOf": "2026-12-13",
+ "asOf": "2026-12-16",
  "why": "set",
  "note": "1997 Bandai Carddass prism printing; the 1996 Green Prism Zapdos is a separate card.",
  "sales": [
+  {
+   "d": "2026-12-13",
+   "g": "CGC 8.5",
+   "usd": 86,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-12-13",
+   "g": "CGC 8",
+   "usd": 74,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
   {
    "d": "2026-12-11",
    "g": "PSA 8",
