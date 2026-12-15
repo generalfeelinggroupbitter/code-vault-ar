@@ -66,6 +66,8 @@ h2 { font: 900 30px/1.05 Poppins, sans-serif; letter-spacing: -.03em; margin: 6p
 .locked { text-align: center; padding: 36px 20px; background: var(--soft); border-radius: 22px; margin-top: 18px; }
 .locked svg { width: 34px; height: 34px; fill: none; stroke: var(--ink); stroke-width: 2; }
 .chip.plan { background: #111; color: #fff; } .chip.plan.creator { background: #e80012; } .chip.plan.unlimited { background: #111; } .chip.plan.plus { background: #ffd3d3; color: #7a0010; }
+.welcomerow .cvlogo, .chhead .cvlogo { flex: none; display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; background: #e80012; color: #fff; font: 900 12px Poppins, sans-serif; letter-spacing: -.02em; } .chhead .cvlogo { width: 34px; height: 34px; font-size: 10px; }
+.welcome { margin: 12px 0 0; padding: 18px; border-radius: 20px; background: #fff; box-shadow: 0 2px 12px rgba(0,0,0,.06); } .welcome p { margin: 0 0 12px; font: 500 15px/1.55 Poppins, sans-serif; color: #222; } .welcome p:first-child { font-weight: 800; font-size: 17px; } .welcome .wsig { color: #888; font-size: 13px; } .wbtns { display: grid; gap: 10px; margin-top: 6px; } .wbtns .big { text-align: center; text-decoration: none; }
 .back { border: 0; background: var(--soft); border-radius: 99px; padding: 9px 14px; font: 800 13px Poppins, sans-serif; margin-bottom: 8px; }
 .sheet { position: fixed; inset: 0; z-index: 20; background: rgba(0,0,0,.45); display: flex; align-items: flex-end; }
 .sheet[hidden] { display: none; }
@@ -1770,11 +1772,27 @@ function dmThreads() {
   for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (k && k.startsWith("cv.social.dm.")) { const code = k.slice(13), m = store.get("dm." + code, []); if (m.length) out.push({ code, last: m[m.length - 1] }); } }
   return out.sort((a, b) => (a.last.at < b.last.at ? 1 : -1));
 }
+// 16 Dec 2026 (owner: "For every new user can you message them. To welcome them to the space and thank them. Show them to upload a scan
+// as AR mode will be better. Join our base to talk to me and more"; "Can it be from the app"; everyone, the first 19 too)
+function renderWelcome(main) {
+  store.set("welcomeRead", true); try { localStorage.setItem("cv.welcome.seen", "1"); } catch (e) {}
+  const head = el("div", "chhead"); head.append(el("span", "cvlogo", "code"), el("b", "", "Code Vault")); main.append(head);   // the ← at the top goes back
+  const me = myProfile().code, card = el("div", "welcome");
+  card.append(el("p", "", "Hey" + (me ? " @" + me : "") + ", welcome to Code Vault! 🎉"), el("p", "", "Thank you for joining. We built this for collectors like you, and we're so glad you're here."),
+    el("p", "", "📸 Add your slabs with a photo or scan of the front and back. Your real photos make AR mode look so much better than a stock picture: hold your slab up and watch the holo shine."),
+    el("p", "", "💬 Come and join Code admin, our base, to talk to us, share what you've pulled and meet other collectors."), el("p", "wsig", "— The Code Vault team"));
+  const add = el("a", "big", "📸 Add a slab with photos"); add.href = "index.html?go=add";
+  const cb = allBases().find((b) => /^code\s*admin$/i.test(String(b.name || "").trim()));
+  const join = el("button", "big ghost", cb && isMember(cb) ? "Open Code admin" : "💬 Join Code admin"); join.type = "button";
+  join.addEventListener("click", () => { if (!cb) { go("base/discover"); toast("Search for Code admin"); return; } if (!isMember(cb)) joinBase(cb); go("b/" + cb.id); });
+  const two = el("div", "wbtns"); two.append(add, join); card.append(two); main.append(card);
+}
 function renderMessages(main) {
   
   subTabs(main, "base/messages");
   const th = dmThreads();
-  if (!th.length) main.append(el("div", "empty", "No messages yet."));
+  { const w = el("button", "row welcomerow"); w.type = "button"; const tx = el("div", "tx"), lg = el("span", "cvlogo", "code");   // 16 Dec 2026 (owner): a welcome from the app, pinned for everyone
+    tx.append(el("b", "", "Code Vault"), el("small", "", "Welcome to Code Vault, and thank you for joining!")); w.append(lg, tx, store.get("welcomeRead", false) ? el("span", "tag", "Pinned") : el("span", "badge", "1")); w.addEventListener("click", () => go("welcome")); main.append(w); }
   th.forEach(({ code, last }) => {
     const p = INDEX.find((x) => x.code === code) || { code, color: "#111" };
     const r = el("button", "row"); r.type = "button"; const tx = el("div", "tx");
@@ -2434,6 +2452,7 @@ function render() {
   document.body.classList.toggle("softpg", /^base\/(bases|discover|crew|messages)$/.test(h));
   $("tCodebase").classList.toggle("has", totalUnread() > 0 || !!(live() && CVSocial.unreadDms().length));
   if (h.startsWith("@")) renderProfile(main, h.slice(1)); else if (h.startsWith("dm/")) renderDM(main, h.slice(3)); else if (/^b\/.+\/chat$/.test(h)) renderChat(main, h.slice(2, -5)); else if (/^b\/.+\/room$/.test(h)) renderRoom(main, h.slice(2, -5)); else if (/^b\/.+\/members$/.test(h)) renderMembers(main, h.slice(2, -8)); else if (/^b\/.+\/t\/\d+\/edit$/.test(h)) { const m_ = h.match(/^b\/(.+)\/t\/(\d+)\/edit$/); renderNewThread(main, m_[1], false, +m_[2]); } else if (/^b\/.+\/t\/\d+$/.test(h)) { const m_ = h.match(/^b\/(.+)\/t\/(\d+)$/); renderThread(main, m_[1], +m_[2]); } else if (/^b\/.+\/(new|poll)$/.test(h)) { const m_ = h.match(/^b\/(.+)\/(new|poll)$/); renderNewThread(main, m_[1], m_[2] === "poll"); } else if (h.startsWith("b/")) renderBase(main, h.slice(2)); else if (h === "red") renderRed(main); else if (h === "me") renderMe(main); else if (h === "me/plans") renderPlans(main);
+  else if (h === "welcome") renderWelcome(main);
   else if (h === "base/discover") renderDiscover(main); else if (h === "base/crew") renderCodebase(main); else if (h === "base/messages") renderMessages(main); else if (h === "base/bases") renderMyBases(main); else if (h.startsWith("room/")) renderHomeRoom(main, h.slice(5)); else renderHomeRoom(main);
 }
 $("tCodebase").addEventListener("click", () => go("base")); $("tMe").addEventListener("click", () => go("me"));
