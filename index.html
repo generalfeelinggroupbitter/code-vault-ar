@@ -2031,7 +2031,7 @@ function showReading(L, preview) {
   $("srName").value = known ? known.name : titleCase(L.full || L.name); $("srGrader").value = known && known.info ? known.info.grader : L.grader;
   $("srGrade").value = known && known.info ? known.info.grade : L.grade; $("srCert").value = (known && certOf(known)) || L.cert || "";
   const ok = L.name || L.cert; $("srTitle").textContent = ok ? "Read from the label" : "Couldn't read the label";
-  $("srSub").textContent = ok ? "Fix anything it misread, then check the market." : "Retake closer to the label, or type the card and grade below.";
+  $("srSub").textContent = ok ? "Fix anything it misread, then check the market." : "Retake closer to the label, or type the card and grade below." + (visionRead.last ? "  [reader: " + visionRead.last + "]" : "");
   $("snapRes").hidden = false; snapping = "ready";
 }
 function resumeCam(force) {   // coming back to the app (or from the phone's camera): after a real break the picture can be frozen and shrunk, so start a fresh camera stream
@@ -2142,7 +2142,7 @@ async function visionRead(frame, b, vw, vh, force) {
   scanClock.bytes = small.length;
   const ctl = new AbortController(), t = setTimeout(() => ctl.abort(), 12000); let refused = false;
   const ask = (img) => fetch(SCAN_INBOX + "/read", { method: "POST", headers: { "content-type": "text/plain" }, body: JSON.stringify({ img }), signal: ctl.signal })
-    .then((r) => { if (!r.ok) { refused = true; return null; } return r.json(); }).then((o) => (o && !o.error ? o : null)).catch(() => null);
+    .then((r) => { visionRead.last = "HTTP " + r.status; if (!r.ok) { refused = true; return r.text().then((t) => { visionRead.last += " " + t.slice(0, 80); return null; }); } return r.json(); }).then((o) => { if (o) visionRead.last += " " + JSON.stringify(o).slice(0, 160); return o && !o.error ? o : null; }).catch((e) => { visionRead.last = "no answer: " + String(e && e.name || e).slice(0, 40); return null; });   // 16 Dec 2026: what the reader said, shown on "Couldn't read the label" until this is fixed
   const good = (o) => o && !o.none && (o.name || o.cert);
   try {
     // 14 Dec 2026 (owner: "faster scanner"): a tap sends the whole picture at the same time as the label picture, not after it
