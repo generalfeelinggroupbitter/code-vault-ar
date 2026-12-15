@@ -231,9 +231,10 @@
   }
   function banner(text, href) {
     if (!document.body) return; let b = document.getElementById("cvBanner");
-    if (!b) { b = document.createElement("a"); b.id = "cvBanner"; b.style.cssText = "position:fixed;left:12px;right:12px;top:calc(env(safe-area-inset-top,0px) + 10px);z-index:9999;display:block;padding:12px 16px;border-radius:16px;background:#111;color:#fff;font:600 14px/1.35 Poppins,sans-serif;text-decoration:none;box-shadow:0 10px 30px rgba(0,0,0,.3);transform:translateY(-140%);transition:transform .3s"; document.body.append(b); }
-    b.textContent = text; b.href = href; requestAnimationFrame(() => (b.style.transform = "none"));
-    clearTimeout(banner.t); banner.t = setTimeout(() => (b.style.transform = "translateY(-140%)"), 4500);
+    if (!b) { b = document.createElement("a"); b.id = "cvBanner"; b.style.cssText = "position:fixed;left:12px;right:12px;top:calc(env(safe-area-inset-top,0px) + 10px);z-index:9999;display:block;padding:12px 16px;border-radius:16px;background:#111;color:#fff;font:600 14px/1.35 Poppins,sans-serif;text-decoration:none;box-shadow:0 10px 30px rgba(0,0,0,.3);transform:translateY(calc(-100% - 40px - env(safe-area-inset-top,0px)));opacity:0;visibility:hidden;transition:transform .3s,opacity .3s,visibility 0s .3s"; document.body.append(b); }
+    b.textContent = text; b.href = href; requestAnimationFrame(() => { b.style.transition = "transform .3s,opacity .3s"; b.style.visibility = "visible"; b.style.opacity = "1"; b.style.transform = "none"; });
+    // 16 Dec 2026 (owner: "The message doesn't disappear fully"): slides fully past the notch and the status bar, fades out and is hidden
+    clearTimeout(banner.t); banner.t = setTimeout(() => { b.style.transition = "transform .3s,opacity .3s,visibility 0s .3s"; b.style.transform = "translateY(calc(-100% - 40px - env(safe-area-inset-top,0px)))"; b.style.opacity = "0"; b.style.visibility = "hidden"; }, 4500);
   }
   function notifyCheck() {
     if (!S.on) return 0;
