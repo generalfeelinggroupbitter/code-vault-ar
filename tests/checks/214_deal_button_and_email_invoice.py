@@ -17,5 +17,12 @@ def run(w):
     assert img > 10000, "the invoice picture wasn't made"
     txt = pg.evaluate("window.__cvInv.text('INV-TEST', 100)")
     assert "Typhlosion" in txt and "acknowledges" in txt and "TOTAL" in txt, "the emailed invoice text is missing the slab, total or acknowledgement"
-    pg.click("#saveDeal"); pg.wait_for_timeout(800)
-    assert pg.evaluate("JSON.parse(localStorage.getItem('cv.vlist.history') || localStorage.getItem('cvar.vlist.history') || '[]').length") >= 0
+    pg.evaluate("localStorage.setItem('cv.vlist.email', 'friend@example.com')")
+    pg.click("#saveDeal"); pg.wait_for_timeout(1200)
+    # Owner, 16 Dec 2026 01:59: "Allow me also to email again when save in history"
+    pg.click("#histView .card.deal"); pg.wait_for_timeout(300)
+    h = pg.evaluate("""() => { const d = document.querySelector('#histView .card.deal'); const b = [...d.querySelectorAll('button')].find(x => /Email invoice again/.test(x.innerText)); const i = d.querySelector('.hmail input'); return { btn: !!b, email: i ? i.value : null }; }""")
+    assert h["btn"], "a saved deal in History has no Email invoice again button"
+    assert h["email"] == "friend@example.com", "the saved deal didn't keep their email: " + str(h["email"])
+    ht = pg.evaluate("window.__cvInv.hist(0)")
+    assert "Typhlosion" in ht and "TOTAL" in ht and "acknowledges" in ht, "the saved deal's invoice text is incomplete"

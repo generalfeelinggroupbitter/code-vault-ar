@@ -41,7 +41,7 @@ td { padding: 8px 4px; border-bottom: 1px solid var(--line); vertical-align: top
 .vtabs { display: flex; gap: 6px; margin: 4px 0 14px; padding: 4px; border-radius: 99px; background: #fff; box-shadow: 0 1px 3px rgba(0,0,0,.08); } .vtabs button { flex: 1; padding: 9px 0; border: 0; border-radius: 99px; background: none; font: 800 14px Poppins, sans-serif; color: var(--muted); } .vtabs button[aria-pressed=true] { background: var(--ink); color: #fff; }
 .save { width: 100%; margin-top: 14px; padding: 14px; border: 0; border-radius: 14px; background: var(--red); color: #fff; font: 800 15px Poppins, sans-serif; } .save:disabled { opacity: .5; }
 .savenote { margin: 6px 2px 0; color: var(--muted); font-size: 12px; text-align: center; } .ack { margin: 10px 0 0; padding: 10px 12px; border-radius: 12px; background: #f6f6f7; color: #444; font: 500 12px/1.5 Poppins, sans-serif; }
-.inv .mail { width: 100%; box-sizing: border-box; margin-top: 14px; padding: 12px 12px; border: 1.5px solid var(--line); border-radius: 12px; font: 600 14px Poppins, sans-serif; } .mailbtn { width: 100%; margin-top: 8px; padding: 13px; border: 2px solid #111; border-radius: 14px; background: #fff; color: #111; font: 800 15px Poppins, sans-serif; cursor: pointer; } .mailbtn:disabled { opacity: .5; }
+.inv .mail { width: 100%; box-sizing: border-box; margin-top: 14px; padding: 12px 12px; border: 1.5px solid var(--line); border-radius: 12px; font: 600 14px Poppins, sans-serif; } .mailbtn { width: 100%; margin-top: 8px; padding: 13px; border: 2px solid #111; border-radius: 14px; background: #fff; color: #111; font: 800 15px Poppins, sans-serif; cursor: pointer; } .mailbtn:disabled { opacity: .5; } .hmail { margin: 12px 0 4px; } .hmail input { width: 100%; box-sizing: border-box; padding: 11px 12px; border: 1.5px solid var(--line); border-radius: 12px; font: 600 14px Poppins, sans-serif; }
 .deal { cursor: pointer; } .deal .dh { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; } .deal .dh b { font: 800 18px Poppins, sans-serif; color: var(--red); } .deal .dt { font: 800 14px Poppins, sans-serif; }
 .deal .di { display: grid; grid-template-columns: 40px 1fr auto; gap: 10px; align-items: center; padding: 8px 0; border-top: 1px solid var(--line); font-size: 12.5px; } .deal .di img, .deal .di .ph { width: 40px; height: 56px; object-fit: contain; border-radius: 6px; background: var(--soft); font-size: 9px; }
 .deal .di b { font: 800 13px Poppins, sans-serif; } .deal .dx { margin-top: 8px; padding: 6px 12px; border: 1.5px solid rgba(232,0,18,.35); border-radius: 99px; background: #fff; color: var(--red); font: 800 12px Poppins, sans-serif; } .deal .dx.armed { background: var(--red); color: #fff; }
@@ -128,13 +128,14 @@ function drawInv() {
   box.append(el("p", "ack", INV_ACK));   // 16 Dec 2026 (owner): the invoice is an acknowledgement of the deal between both parties
   // 16 Dec 2026 (owner): email the invoice to the other party
   const em = el("input", "mail"); em.type = "email"; em.inputMode = "email"; em.autocomplete = "email"; em.placeholder = "Their email (optional)"; try { em.value = localStorage.getItem("cv.vlist.email") || ""; } catch (e) {} em.oninput = () => { try { localStorage.setItem("cv.vlist.email", em.value.trim()); } catch (e) {} };
-  const mb = el("button", "mailbtn", "✉  Email invoice"); mb.type = "button"; mb.id = "mailInv"; mb.onclick = () => emailInvoice(items, no, total, mb); box.append(em, mb);
+  const mb = el("button", "mailbtn", "✉  Email invoice"); mb.type = "button"; mb.id = "mailInv"; mb.onclick = () => emailInvoice(curDeal(items, no, total), mb, em.value.trim()); box.append(em, mb);
   // 12 Dec 2026 (owner): Save the deal: it goes to History and the list starts fresh for the next one. 16 Dec 2026 (owner): "We have a deal"
   const sv = el("button", "save", "Save this deal to records"); sv.type = "button"; sv.id = "saveDeal";   // 16 Dec 01:56 (owner): "We have a deal" was confusing
   sv.onclick = async () => {
     sv.disabled = true; sv.textContent = "Saving…"; let seller = "", bill = ""; try { seller = localStorage.getItem("cv.vlist.seller") || ""; bill = localStorage.getItem("cv.vlist.bill") || ""; } catch (e) {}
     const its = items.map((it) => { const c = calc(it); return { name: it.name || "Slab", grade: gradeTxt(it), cert: it.cert || "", market: c.mv || null, pct: it.price > 0 ? null : c.pct, price: c.fin || null, photo: it.photo || "" }; });
-    const d = await L.saveDeal({ kind: mode(), no, seller, bill, items: its, total });
+    let email = ""; try { email = localStorage.getItem("cv.vlist.email") || ""; } catch (e) {}
+    const d = await L.saveDeal({ kind: mode(), no, seller, bill, email, items: its, total });
     if (!d) { sv.disabled = false; sv.textContent = "Phone storage is full"; return; }
     L.clear(); show("hist"); draw();
   };
@@ -144,21 +145,26 @@ const INV_ACK = "This invoice records the deal agreed between the seller and the
 // 16 Dec 2026 (owner: "Add one tab which we can email the invoice ... Make it emailable"): the invoice as a picture, shared to Mail
 // (or any app) where the phone allows it, otherwise a plain-text email
 function invLines(items) { return items.map((it) => { const c = calc(it); return { name: it.name || "Slab", grade: gradeTxt(it), cert: it.cert || "", mv: c.mv || 0, pct: it.price > 0 ? "set" : c.mv ? c.pct + "%" : "", fin: c.fin || 0 }; }); }
+// 16 Dec 2026 (owner: "Allow me also to email again when save in history"): an invoice is made from a deal object,
+// either the open list (curDeal) or a saved deal in History (histDeal)
+function curDeal(items, no, total) { const { seller, bill } = invParties(); return { lines: invLines(items), no, total, kind: mode(), seller, bill, date: Date.now() }; }
+function histDeal(d) { return { lines: (d.items || []).map((x) => ({ name: x.name || "Slab", grade: x.grade || "", cert: x.cert || "", mv: x.market || 0, pct: x.pct ? x.pct + "%" : x.market ? "set" : "", fin: x.price || 0 })), no: d.no || "Invoice", total: d.total || 0, kind: d.kind === "sell" ? "sell" : "buy", seller: d.seller || "", bill: d.bill || "", date: d.at || Date.now(), email: d.email || "" }; }
+const invDate = (D) => new Date(D.date).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" });
 function invParties() { let seller = "", bill = ""; try { seller = localStorage.getItem("cv.vlist.seller") || ""; bill = localStorage.getItem("cv.vlist.bill") || ""; } catch (e) {} return { seller, bill }; }
-function invText(items, no, total) {
-  const { seller, bill } = invParties(), d = new Date().toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" });
-  const out = ["INVOICE " + no + " · " + (mode() === "sell" ? "Sale" : "Purchase"), d, "", "Seller: " + (seller || "-"), "Buyer: " + (bill || "-"), ""];
-  invLines(items).forEach((x, i) => out.push((i + 1) + ". " + x.name + (x.grade ? " · " + x.grade : "") + (x.cert ? " · cert " + x.cert : "") + "\n   " + (x.fin ? usd(x.fin) : "no price") + (x.mv ? " (market " + usd(x.mv) + (x.pct && x.pct !== "set" ? ", " + x.pct : "") + ")" : "")));
-  out.push("", "TOTAL · " + items.length + (items.length === 1 ? " slab" : " slabs") + ": " + usd(total), "", INV_ACK, "", "Made with Code Vault · crackthehiddencode.com"); return out.join("\n");
+function invText(D) {
+  const { seller, bill, no, total } = D, n = D.lines.length;
+  const out = ["INVOICE " + no + " · " + (D.kind === "sell" ? "Sale" : "Purchase"), invDate(D), "", "Seller: " + (seller || "-"), "Buyer: " + (bill || "-"), ""];
+  D.lines.forEach((x, i) => out.push((i + 1) + ". " + x.name + (x.grade ? " · " + x.grade : "") + (x.cert ? " · cert " + x.cert : "") + "\n   " + (x.fin ? usd(x.fin) : "no price") + (x.mv ? " (market " + usd(x.mv) + (x.pct && x.pct !== "set" ? ", " + x.pct : "") + ")" : "")));
+  out.push("", "TOTAL · " + n + (n === 1 ? " slab" : " slabs") + ": " + usd(total), "", INV_ACK, "", "Made with Code Vault · crackthehiddencode.com"); return out.join("\n");
 }
-async function invImage(items, no, total) {
+async function invImage(D) {
   try { await document.fonts.ready; } catch (e) {}
-  const W = 1240, P = 80, lines = invLines(items), { seller, bill } = invParties(), c = document.createElement("canvas"), g = c.getContext("2d");
+  const { no, total, seller, bill } = D, items = D.lines, W = 1240, P = 80, lines = D.lines, c = document.createElement("canvas"), g = c.getContext("2d");
   const wrap = (t, w, f) => { g.font = f; const out = []; let cur = ""; String(t).split(" ").forEach((w2) => { const tt = cur ? cur + " " + w2 : w2; if (g.measureText(tt).width > w && cur) { out.push(cur); cur = w2; } else cur = tt; }); if (cur) out.push(cur); return out; };
   const rowH = lines.map((x) => wrap(x.name, 560, "600 30px Poppins").length * 40 + 84);
   const H = 640 + rowH.reduce((a, b) => a + b, 0) + 420; c.width = W; c.height = H; g.fillStyle = "#fff"; g.fillRect(0, 0, W, H); g.textBaseline = "alphabetic";
   g.fillStyle = "#e80012"; g.font = "900 56px Poppins"; g.fillText("code", P, 130); g.fillStyle = "#111"; g.font = "800 44px Poppins"; g.textAlign = "right"; g.fillText("INVOICE", W - P, 126);
-  g.font = "500 26px Poppins"; g.fillStyle = "#666"; g.fillText(no + "  ·  " + (mode() === "sell" ? "Sale" : "Purchase"), W - P, 170); g.fillText(new Date().toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" }), W - P, 206); g.textAlign = "left";
+  g.font = "500 26px Poppins"; g.fillStyle = "#666"; g.fillText(no + "  ·  " + (D.kind === "sell" ? "Sale" : "Purchase"), W - P, 170); g.fillText(invDate(D), W - P, 206); g.textAlign = "left";
   g.fillStyle = "#888"; g.font = "700 22px Poppins"; g.fillText("SELLER", P, 290); g.fillText("BUYER", W / 2, 290); g.fillStyle = "#111"; g.font = "600 32px Poppins"; g.fillText(seller || "-", P, 334); g.fillText(bill || "-", W / 2, 334);
   let y = 430; g.fillStyle = "#888"; g.font = "700 22px Poppins"; g.fillText("ITEM", P, y); g.textAlign = "right"; g.fillText("MARKET", 880, y); g.fillText("%", 990, y); g.fillText("PRICE", W - P, y); g.textAlign = "left"; y += 20; g.fillStyle = "#111"; g.fillRect(P, y, W - 2 * P, 4); y += 20;
   lines.forEach((x, i) => { const nl = wrap(x.name, 560, "600 30px Poppins"); let yy = y + 40; g.fillStyle = "#111"; g.font = "600 30px Poppins"; nl.forEach((t) => { g.fillText(t, P, yy); yy += 40; }); g.fillStyle = "#777"; g.font = "500 24px Poppins"; g.fillText([x.grade, x.cert ? "cert " + x.cert : ""].filter(Boolean).join("  ·  "), P, yy + 2);
@@ -170,19 +176,19 @@ async function invImage(items, no, total) {
   const out = document.createElement("canvas"); out.width = W; out.height = Math.min(H, y + 70); out.getContext("2d").drawImage(c, 0, 0);   // no empty space under the footer
   return await new Promise((res) => out.toBlob(res, "image/png"));
 }
-if (location.hostname === "localhost") window.__cvInv = { img: (n, t) => invImage(L.all(), n, t), text: (n, t) => invText(L.all(), n, t) };   // local testing only
+if (location.hostname === "localhost") window.__cvInv = { img: (n, t) => invImage(curDeal(L.all(), n, t)), text: (n, t) => invText(curDeal(L.all(), n, t)), hist: (i) => invText(histDeal(L.history()[i || 0])) };   // local testing only
 function toastL(t) { let d = document.getElementById("lToast"); if (!d) { d = document.createElement("div"); d.id = "lToast"; d.style.cssText = "position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom));transform:translateX(-50%);z-index:99;max-width:86vw;padding:10px 16px;border-radius:14px;background:#111;color:#fff;font:600 13px/1.4 Poppins,sans-serif;text-align:center;box-shadow:0 6px 20px rgba(0,0,0,.3)"; document.body.append(d); } d.textContent = t; d.hidden = false; clearTimeout(toastL.t); toastL.t = setTimeout(() => { d.hidden = true; }, 3500); }
-async function emailInvoice(items, no, total, btn) {
-  const to = (() => { try { return localStorage.getItem("cv.vlist.email") || ""; } catch (e) { return ""; } })(), subject = "Invoice " + no + " · Code Vault", body = invText(items, no, total);
+async function emailInvoice(D, btn, to) {
+  const no = D.no, subject = "Invoice " + no + " · Code Vault", body = invText(D);
   const old = btn.textContent; btn.disabled = true; btn.textContent = "Preparing…";
   try {
-    const blob = await invImage(items, no, total), file = blob && new File([blob], no + ".png", { type: "image/png" });
+    const blob = await invImage(D), file = blob && new File([blob], no + ".png", { type: "image/png" });
     // 16 Dec 2026 (owner: "Can it email directly"): with their email typed in, Code Vault sends it straight away from
     // invoices@crackthehiddencode.com, marked as from you, replies to your email, with a copy to you. Otherwise the share sheet.
     if (window.CV_MAIL_ON && to && blob) {
-      btn.textContent = "Sending…"; const pr = invParties(), name = mode() === "sell" ? pr.seller : pr.bill;   // you are the seller when selling, the one billed when buying
+      btn.textContent = "Sending…"; const name = D.kind === "sell" ? D.seller : D.bill;   // you are the seller when selling, the one billed when buying
       const png = await new Promise((ok) => { const r = new FileReader(); r.onload = () => ok(String(r.result)); r.onerror = () => ok(""); r.readAsDataURL(blob); });
-      let res = null; try { res = await (await fetch("https://codevault-mail.generalfeelinggroup.workers.dev/send", { method: "POST", headers: { "content-type": "text/plain" }, body: JSON.stringify({ to, no, kind: mode(), name, text: body, png }) })).json(); } catch (e) {}
+      let res = null; try { res = await (await fetch("https://codevault-mail.generalfeelinggroup.workers.dev/send", { method: "POST", headers: { "content-type": "text/plain" }, body: JSON.stringify({ to, no, kind: D.kind, name, text: body, png }) })).json(); } catch (e) {}
       if (res && res.ok) { toastL("Invoice sent to " + to + (res.copy ? " · a copy went to your email" : "")); return; }
       toastL(res && res.error === "daily limit" ? "Today's email limit is reached. Use the share sheet instead." : res && res.error === "check the email address" ? "Check the email address" : "Couldn't send it directly. Opening the share sheet…"); if (res && res.error === "check the email address") return;
     }
@@ -207,6 +213,8 @@ function drawHist() {   // every saved deal, newest first; tap one to see its sl
     hd.append(t, el("b", "", usd(d.total || 0))); c.append(hd);
     const body = el("div"); body.hidden = true;
     d.items.forEach((x) => { const r = el("div", "di"); let ph; if (x.photo) { ph = el("img"); ph.src = x.photo; ph.alt = ""; } else ph = el("div", "ph", ""); const tx = el("div"); tx.append(el("div", "", x.name), el("div", "mut", [x.grade, x.cert ? "Cert " + x.cert : ""].filter(Boolean).join(" · "))); r.append(ph, tx, el("b", "", x.price ? usd(x.price) : "—")); body.append(r); });
+    const er = el("div", "hmail"), hi = el("input"); hi.type = "email"; hi.inputMode = "email"; hi.placeholder = "Their email"; hi.value = d.email || ""; hi.onclick = (e) => e.stopPropagation();
+    const hb = el("button", "mailbtn", "✉  Email invoice again"); hb.type = "button"; hb.onclick = (e) => { e.stopPropagation(); emailInvoice(histDeal(d), hb, hi.value.trim()); }; er.append(hi, hb); body.append(er);   // 16 Dec 2026 (owner)
     const del = el("button", "dx", "Delete deal"); del.type = "button";
     del.onclick = (e) => { e.stopPropagation(); if (!del.classList.contains("armed")) { del.classList.add("armed"); del.textContent = "Tap again to delete"; setTimeout(() => { del.classList.remove("armed"); del.textContent = "Delete deal"; }, 3000); return; } L.removeDeal(d.id); drawHist(); };
     body.append(del); c.append(body); c.onclick = () => { body.hidden = !body.hidden; }; box.append(c);
