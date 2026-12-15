@@ -15,6 +15,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-15",
+   "g": "PSA 10",
+   "usd": 514,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-12-11",
    "g": "PSA 10",
    "usd": 470,
@@ -868,7 +874,7 @@
  "sources": [
   "https://alt.xyz/itm/45d3d5ca-8a52-4457-88dc-b2ed0b4fbace/sold"
  ],
- "asOf": "2026-12-12",
+ "asOf": "2026-12-16",
  "note": "High price check: PSA 10 $573 (Alt 2026-12-04) vs CGC 8.5 $228 Fanatics; lot page not checked. eBay 2024-26 PSA 10 rows are grouped averages $115-870.",
  "pop": [
   [

@@ -15,6 +15,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-15",
+   "g": "CGC 9",
+   "usd": 109,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
    "d": "2026-12-07",
    "g": "PSA 1",
    "usd": 120,
@@ -305,7 +311,7 @@
   "eBay",
   "https://alt.xyz/itm/b5ed18ce-cd47-4ae5-b820-76610307148f/sold"
  ],
- "asOf": "2026-12-09",
+ "asOf": "2026-12-16",
  "lang": "en",
  "nonHolo": false,
  "searched": [

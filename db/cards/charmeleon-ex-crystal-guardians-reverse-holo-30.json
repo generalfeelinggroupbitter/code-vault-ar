@@ -32,6 +32,12 @@
  ],
  "sales": [
   {
+   "d": "2026-12-15",
+   "g": "PSA 8",
+   "usd": 325,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
    "d": "2026-12-08",
    "g": "PSA 4",
    "usd": 56,
@@ -512,7 +518,7 @@
    "v": "eBay (fixed price)"
   }
  ],
- "asOf": "2026-12-09",
+ "asOf": "2026-12-16",
  "note": "High-price notes: PSA 9 $690 on 2026-11-23 is more than 2x the next-lower PSA 9 sale ($68), lot page not checked | PSA 9 $225 on 2025-09-26 is more than 2x the next-lower PSA 9 sale ($68), lot page not checked",
  "pop": [
   [

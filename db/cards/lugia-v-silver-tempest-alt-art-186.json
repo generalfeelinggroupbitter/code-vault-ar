@@ -18,6 +18,18 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-15",
+   "g": "PSA 10",
+   "usd": 1000,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-12-15",
+   "g": "PSA 9",
+   "usd": 415,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-12-09",
    "g": "PSA 10",
    "usd": 1325,
@@ -1275,7 +1287,7 @@
   "Goldin (page 1)",
   "https://alt.xyz/itm/1051cfd3-6e44-492c-8cc1-3dcbe038979e/sold"
  ],
- "asOf": "2026-12-11",
+ "asOf": "2026-12-16",
  "note": "BGS 10 Black Label $3,250 (Heritage, 2023-04-27) is more than 2x any PSA 10 sale; kept per owner rule, lot page not checked (Black Label is a different, rarer grade). Card is at the 120-sale cap: the tool keeps the newest sales, so older Heritage/Goldin rows may be dropped. Goldin page 1 (2023 only): PSA 10 $372/$510/$458, PSA 9 $168/$122, PSA 8 $125.",
  "pop": [
   [

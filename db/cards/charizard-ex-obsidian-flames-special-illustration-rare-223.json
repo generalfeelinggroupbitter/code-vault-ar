@@ -22,11 +22,23 @@
   "eBay (3-year)",
   "https://alt.xyz/itm/9bec3a8b-432a-4e0d-abae-63dd75b072c5/sold"
  ],
- "asOf": "2026-12-09",
+ "asOf": "2026-12-16",
  "why": "other-grades",
  "note": "eBay per-card PSA 10 search 'obsidian flames charizard ex 223 psa 10' offsets 0-150, single-sale rows only (3-year; signed, TAG 10 and raw rows left out). PSA 10 rose from about $200 (2024) to $700-$870 (2026). PSA 10 $835 on 2025-08-30 is more than 2x its neighbours (about $415 before, $720 after), eBay research row, lot page not checked; kept. PSA 10 $780 on 2026-04-08 is near trend. Not yet searched: other grades (PSA 9/8, CGC), Alt, Goldin, Fanatics, Heritage. Fanatics Collect set page (?title=obsidian flames, See more x4, back to 24 Nov 2026), rows of $50 or more added; Fanatics older rows not read. Set-level Heritage, Goldin and Alt searches done 2026-12-06 (Heritage: only Ninetales PSA 10 single; Goldin: Charizard 228 PSA 9 only non-223 single of $50+; Alt best offers skipped).",
  "certs": {},
  "sales": [
+  {
+   "d": "2026-12-15",
+   "g": "PSA 7",
+   "usd": 95,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-12-15",
+   "g": "PSA 7",
+   "usd": 63,
+   "v": "Alt-reported eBay (auction)"
+  },
   {
    "d": "2026-12-08",
    "g": "PSA 10",
@@ -869,12 +881,6 @@
   },
   {
    "d": "2026-09-13",
-   "g": "PSA 7",
-   "usd": 75,
-   "v": "Alt-reported eBay (auction)"
-  },
-  {
-   "d": "2026-09-13",
    "g": "PSA 8.5",
    "usd": 120,
    "v": "Alt-reported eBay (best offer)"
@@ -907,12 +913,6 @@
    "d": "2026-09-07",
    "g": "PSA 1",
    "usd": 160,
-   "v": "Alt-reported eBay (best offer)"
-  },
-  {
-   "d": "2026-09-06",
-   "g": "PSA 7",
-   "usd": 95,
    "v": "Alt-reported eBay (best offer)"
   },
   {

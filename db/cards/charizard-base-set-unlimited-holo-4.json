@@ -32,6 +32,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-15",
+   "g": "CGC 3.5",
+   "usd": 269,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
    "d": "2026-12-07",
    "g": "CGC 4.5",
    "usd": 305,
@@ -4353,7 +4359,7 @@
   "Fanatics",
   "https://alt.xyz/itm/5600b03f-0581-4e57-972c-83e8ad77a870/external"
  ],
- "asOf": "2026-12-08",
+ "asOf": "2026-12-16",
  "why": "set",
  "lang": "en",
  "searched": [

@@ -14,6 +14,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-15",
+   "g": "PSA 9",
+   "usd": 330,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-12-07",
    "g": "Factory Sealed",
    "usd": 140,
@@ -861,7 +867,7 @@
   "https://alt.xyz/itm/2ddd44e6-301b-4338-8451-96f98258619c/sold"
  ],
  "note": "PSA 10 $4,550 on 2026-12-04 (eBay research row, Pokemon Center ETB promo title) is more than 2x the next sale ($405 on 2026-12-05), lot page not checked.",
- "asOf": "2026-12-09",
+ "asOf": "2026-12-16",
  "flags": [
   "PSA 10 has two price groups ($405 to $4,550): probably two different cards or versions mixed; check and split"
  ],

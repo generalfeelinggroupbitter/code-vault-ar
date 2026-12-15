@@ -15,6 +15,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-15",
+   "g": "PSA 9",
+   "usd": 57,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
    "d": "2026-12-07",
    "g": "PSA 10",
    "usd": 220,
@@ -1269,7 +1275,7 @@
  "sources": [
   "https://alt.xyz/itm/a2fbfcc1-127a-4da1-9fff-20afaa302e99/sold"
  ],
- "asOf": "2026-12-09",
+ "asOf": "2026-12-16",
  "pop": [
   [
    "PSA 10",

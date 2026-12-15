@@ -14,6 +14,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-15",
+   "g": "PSA 10",
+   "usd": 225,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-11-29",
    "g": "BGS 9",
    "usd": 77,
@@ -163,7 +169,7 @@
   "https://alt.xyz/itm/41276015-9a58-41a0-892f-c8794574d990/sold"
  ],
  "note": "Set swept 2026-12-07: eBay per card (PSA search, all grades, offset 0, count==1 rows >= $50); Alt, Fanatics, Goldin, Heritage at set level plus Goldin/Heritage for Umbreon VMAX.",
- "asOf": "2026-12-10",
+ "asOf": "2026-12-16",
  "pop": [
   [
    "BGS 10",

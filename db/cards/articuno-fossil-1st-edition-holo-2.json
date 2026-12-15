@@ -32,6 +32,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-15",
+   "g": "CGC 8.5",
+   "usd": 230,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
    "d": "2026-12-07",
    "g": "CGC 8.5",
    "usd": 189,
@@ -1191,12 +1197,6 @@
   },
   {
    "d": "2026-07-14",
-   "g": "CGC 8.5",
-   "usd": 212,
-   "v": "Alt-reported eBay (best offer)"
-  },
-  {
-   "d": "2026-07-14",
    "g": "BGS 9",
    "usd": 400,
    "v": "Alt-reported eBay (best offer)"
@@ -1798,7 +1798,7 @@
   "eBay (3-year)",
   "https://alt.xyz/itm/78183e7d-3f59-47ae-92a0-bb3dc906f731/sold"
  ],
- "asOf": "2026-12-09",
+ "asOf": "2026-12-16",
  "why": "set",
  "lang": "en",
  "searched": [

@@ -32,6 +32,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-15",
+   "g": "PSA 1",
+   "usd": 81,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-12-06",
    "g": "CGC 8.5",
    "usd": 50,
@@ -1664,12 +1670,6 @@
    "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
   },
   {
-   "d": "2026-08-19",
-   "g": "PSA 1",
-   "usd": 81,
-   "v": "Alt-reported eBay (auction)"
-  },
-  {
    "d": "2026-08-16",
    "g": "CGC 7.5",
    "usd": 33,
@@ -2540,7 +2540,7 @@
   "Alt",
   "https://alt.xyz/itm/5a3d35dc-8bf0-437a-8734-4d9de2020758/external"
  ],
- "asOf": "2026-12-08",
+ "asOf": "2026-12-16",
  "why": "set",
  "lang": "en",
  "searched": [

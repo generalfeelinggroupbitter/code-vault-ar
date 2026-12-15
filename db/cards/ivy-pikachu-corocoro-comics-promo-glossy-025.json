@@ -20,6 +20,12 @@
  ],
  "sales": [
   {
+   "d": "2026-12-15",
+   "g": "PSA 5",
+   "usd": 1850,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
    "d": "2026-12-09",
    "g": "PSA 7",
    "usd": 4257,
@@ -1316,7 +1322,7 @@
    "v": "Fanatics (auction)"
   }
  ],
- "asOf": "2026-12-11",
+ "asOf": "2026-12-16",
  "note": "PSA 10 $60,000 eBay fixed price 2026-04-03: single PSA 10 sale found, may be a best-offer price, lot page not checked",
  "story": [
   [

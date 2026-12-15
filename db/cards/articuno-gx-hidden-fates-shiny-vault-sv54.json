@@ -15,6 +15,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-15",
+   "g": "PSA 10",
+   "usd": 140,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-12-08",
    "g": "PSA 10",
    "usd": 100,
@@ -648,7 +654,7 @@
   "eBay",
   "Fanatics"
  ],
- "asOf": "2026-12-09",
+ "asOf": "2026-12-16",
  "why": "other-grades",
  "note": "eBay PSA 10 single sales 2024-25 (set search offsets 200-350); newest 2026 sales not yet read.",
  "pop": [

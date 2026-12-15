@@ -23,6 +23,7 @@
   S.pages = S.pages || 0; S.rows = S.rows || 0; S.skipped = S.skipped || 0; S.gap = S.gap || 2500;
   S.load = async (ref = "main") => { const j = await (await fetch(RAW.replace("/main/", "/" + ref + "/") + "db/sold-index.json", { cache: "no-store" })).json();   // ref: a commit, so a just-pushed list is used at once
     if (!j.cards.length || j.cards[0].length < 5) throw new Error("old card list (no years): load again with the newest commit");
+    S.ref = ref; S.idx = {}; j.cards.forEach((c, i) => (S.idx[c[0]] = i));
     S.byNum = {}; S.names = {}; S.year = {}; S.not = {}; for (const [id, n, k, y, no] of j.cards) { (S.byNum[k] = S.byNum[k] || []).push(id); S.names[id] = n; S.year[id] = y || ""; S.not[id] = no || []; }
     Object.assign(S.asset, j.assets || {}); return j.cards.length; };
   // the 50 sales of the page on screen, from the page's own memory
@@ -84,8 +85,10 @@
       if (S.gen === gen) S.running = false; })();
     return S.status(); };
   S.retake = () => { S.found.unshift(...(S.last || [])); S.last = []; return S.status(); };
-  S.take = async (n = 800) => { const part = S.found.splice(0, n); S.last = part;
-    const json = JSON.stringify({ sales: part, assets: S.newAssets }); S.newAssets = {};
+  // 16 Dec 04:40: compact text, about 8 characters a sale: card = its line in the card list of commit S.ref, short codes for house and type
+  const HC = { "eBay": "E", "PWCC/Fanatics Collect": "P", "Goldin": "G", "Heritage": "H", "CardHobby": "C", "Alt": "A" }, TC = { "auction": "a", "best offer": "b", "buy now": "n", "fixed price": "f" };
+  S.take = async (n = 3000) => { const part = S.found.splice(0, n); S.last = part;
+    const json = JSON.stringify({ r: S.ref, s: part.map((f) => [S.idx[f[0]], f[1].slice(2).replace(/-/g, ""), f[2], f[3], HC[f[4]] || f[4], TC[f[5]] || f[5]].join("|")).join("\n") });
     const gz = await new Response(new Blob([json]).stream().pipeThrough(new CompressionStream("gzip"))).arrayBuffer();
     let b = ""; const u = new Uint8Array(gz); for (let i = 0; i < u.length; i += 0x8000) b += String.fromCharCode.apply(null, u.subarray(i, i + 0x8000));
     return { sales: part.length, left: S.found.length, text: btoa(b) }; };

@@ -15,6 +15,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-15",
+   "g": "PSA 10",
+   "usd": 763,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
    "d": "2026-12-07",
    "g": "PSA 10",
    "usd": 745,
@@ -127,12 +133,6 @@
    "g": "PSA 10",
    "usd": 700,
    "v": "Alt-reported eBay (best offer)"
-  },
-  {
-   "d": "2026-12-06",
-   "g": "PSA 10",
-   "usd": 687,
-   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-12-06",
@@ -1731,7 +1731,7 @@
  "sources": [
   "https://alt.xyz/itm/d9c8e6d8-cd64-403a-95d6-42a314195749/sold"
  ],
- "asOf": "2026-12-09",
+ "asOf": "2026-12-16",
  "note": "PSA 10 $2,500 on 2026-11-13 (eBay fixed price) is more than 2x the next sale (~$750-810), lot page not checked. PSA 10 $2,500 on 2026-11-13 (eBay fixed price) is more than 2x the next sale (~$750-810), lot page not checked.",
  "pop": [
   [

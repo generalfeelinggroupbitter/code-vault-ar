@@ -18,6 +18,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-15",
+   "g": "PSA 9",
+   "usd": 115,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
    "d": "2026-12-10",
    "g": "PSA 9",
    "usd": 159,
@@ -220,12 +226,6 @@
    "g": "PSA 9",
    "usd": 115,
    "v": "Alt-reported eBay (auction)"
-  },
-  {
-   "d": "2026-12-06",
-   "g": "PSA 9",
-   "usd": 106,
-   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
   },
   {
    "d": "2026-12-06",
@@ -1563,7 +1563,7 @@
   "Alt",
   "eBay"
  ],
- "asOf": "2026-12-11",
+ "asOf": "2026-12-16",
  "why": "other-grades",
  "note": "eBay set-level 'pokemon 151 special illustration rare blastoise psa 10' offset 0, single (count==1) rows >= $50; grouped rows skipped. Fanatics/Alt/Goldin/Heritage not searched.",
  "pop": [

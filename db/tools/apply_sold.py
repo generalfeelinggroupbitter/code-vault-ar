@@ -11,6 +11,14 @@ text = open(arg[1:]).read() if arg.startswith("@") else arg
 try: pack = json.loads(gzip.decompress(base64.b64decode("".join(text.split()))))
 except Exception as e: sys.exit(f"SOLD TEXT DAMAGED ({e}): run cvSold.retake() in the Alt tab, then take() again")
 today = dt.date.today(); cut = (today - dt.timedelta(days=365)).isoformat()
+if "r" in pack:   # compact form (16 Dec 04:40): card = line number in that commit's card list
+    cl = json.loads(subprocess.run(["git", "show", pack["r"] + ":db/sold-index.json"], capture_output=True, text=True, check=True).stdout)["cards"]
+    HN = {"E": "eBay", "P": "PWCC/Fanatics Collect", "G": "Goldin", "H": "Heritage", "C": "CardHobby", "A": "Alt"}; TN = {"a": "auction", "b": "best offer", "n": "buy now", "f": "fixed price"}
+    rows = []
+    for ln in pack["s"].splitlines():
+        i, d, g, usd, h, t = ln.split("|")
+        rows.append([cl[int(i)][0], "20" + d[:2] + "-" + d[2:4] + "-" + d[4:], g, int(usd), HN.get(h, h), TN.get(t, t), ""])
+    pack = {"sales": rows}
 by = collections.defaultdict(list)
 for cid, d, g, usd, house, typ, sid, *_ in pack["sales"]:
     if d >= cut: by[cid].append({"d": d, "g": g, "usd": int(usd), "v": f"Alt-reported {house} ({typ})"})

@@ -16,6 +16,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-15",
+   "g": "PSA 10",
+   "usd": 235,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
    "d": "2026-12-09",
    "g": "PSA 10",
    "usd": 245,
@@ -1302,7 +1308,7 @@
   "eBay",
   "Fanatics"
  ],
- "asOf": "2026-12-09",
+ "asOf": "2026-12-16",
  "why": "other-grades",
  "note": "eBay PSA 10 (Mar-Dec 2026, $210-$350) and PSA 9 single sales; Fanatics Nov-Dec 2026 all grades. HIGH PRICE: BGS 10 Black Label $6,900 on 2026-11-16 (Fanatics auction, with premium) is far above PSA 10 (~$250) - a different, ultra-rare grade, lot page not checked. Older eBay rows past the 120-sale cap not saved.",
  "pop": [

@@ -18,11 +18,17 @@
   "eBay (3-year)",
   "https://alt.xyz/itm/6bb5082d-2453-4bf4-b504-083e8de6b4ff/sold"
  ],
- "asOf": "2026-12-12",
+ "asOf": "2026-12-16",
  "why": "other-grades",
  "note": "eBay PSA 10 search (single-sale rows, 3-year research). Kept the newest 120 sales (cap); PSA 10 older than the cut left out. Price rose from about $250 (2024) to $2,000-$4,000 (2026), so many sales are far above older ones; all kept. PSA 10 $3,499 on 2026-01-11 is more than 2x its neighbours (about $1,700), eBay research row, lot page not checked. Alt PSA 10 $2,000 on 2026-12-06 was a best offer, left out. eBay PSA 9 added (single-sale rows, 3 years; newest 60 kept). The tool caps a card at 120 sales, so PSA 10 was cut to its newest 59 sales (back to 2026-05-19); the owner may want a bigger cap or one cap per grade. PSA 9 prices rose steadily from about $100 (2024) to $700-$1,150 (2026), nothing more than 2x its neighbours. Not yet searched: PSA 8, CGC, BGS, Alt, Fanatics, Goldin, Heritage. Fanatics page 1 (20 rows to 9 Nov 2026) added; 3 more identical PSA 10 $2,130 rows on 9 Nov 2026 were left out as likely duplicates. CGC 10 Pristine $1,800 (16 Nov) is kept as its own grade. Fanatics older pages not read.",
  "certs": {},
  "sales": [
+  {
+   "d": "2026-12-15",
+   "g": "PSA 9",
+   "usd": 747,
+   "v": "Alt-reported eBay (auction)"
+  },
   {
    "d": "2026-12-11",
    "g": "PSA 10",

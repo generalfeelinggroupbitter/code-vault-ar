@@ -15,6 +15,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-15",
+   "g": "PSA 10",
+   "usd": 37,
+   "v": "Alt-reported CardHobby (auction)"
+  },
+  {
    "d": "2026-12-10",
    "g": "CGC Pristine 10",
    "usd": 23,
@@ -270,12 +276,6 @@
    "d": "2026-11-29",
    "g": "PSA 10",
    "usd": 24,
-   "v": "Alt-reported CardHobby (auction)"
-  },
-  {
-   "d": "2026-11-29",
-   "g": "PSA 10",
-   "usd": 23,
    "v": "Alt-reported CardHobby (auction)"
   },
   {
@@ -1093,7 +1093,7 @@
  "sources": [
   "https://alt.xyz/itm/3cfb3c45-322f-4a0e-902e-3398523b191d/sold"
  ],
- "asOf": "2026-12-12",
+ "asOf": "2026-12-16",
  "story": [
   [
    "Origin",

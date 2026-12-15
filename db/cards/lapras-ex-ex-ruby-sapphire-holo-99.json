@@ -28,6 +28,12 @@
  ],
  "sales": [
   {
+   "d": "2026-12-15",
+   "g": "CGC 7.5",
+   "usd": 250,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-12-09",
    "g": "CGC 7",
    "usd": 250,
@@ -1246,7 +1252,7 @@
    "v": "eBay (auction)"
   }
  ],
- "asOf": "2026-12-10",
+ "asOf": "2026-12-16",
  "note": "PSA 10 $8,125 on 2026-05-14 is more than 2x the next sale ($510 eBay 2024); Heritage, lot page not checked",
  "sources": [
   "https://alt.xyz/itm/c2b66fbb-9389-4da6-8f83-bc44cb16d224/sold"

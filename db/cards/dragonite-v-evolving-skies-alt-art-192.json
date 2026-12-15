@@ -14,6 +14,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-15",
+   "g": "CGC 9",
+   "usd": 360,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
    "d": "2026-12-10",
    "g": "CGC 9",
    "usd": 375,
@@ -764,12 +770,6 @@
    "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
   },
   {
-   "d": "2026-06-08",
-   "g": "CGC 9",
-   "usd": 500,
-   "v": "Alt-reported eBay (best offer)"
-  },
-  {
    "d": "2026-06-07",
    "g": "BGS 9.5",
    "usd": 1000,
@@ -1302,7 +1302,7 @@
   "Heritage (archive)",
   "https://alt.xyz/itm/e8993852-51e1-45d8-af24-555d890b2fa3/sold"
  ],
- "asOf": "2026-12-11",
+ "asOf": "2026-12-16",
  "pop": [
   [
    "PSA 10",

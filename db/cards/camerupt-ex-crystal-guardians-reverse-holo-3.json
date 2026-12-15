@@ -29,6 +29,12 @@
  ],
  "sales": [
   {
+   "d": "2026-12-15",
+   "g": "CGC 10",
+   "usd": 250,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
    "d": "2026-11-22",
    "g": "CGC 7.5",
    "usd": 26,
@@ -293,7 +299,7 @@
    "v": "eBay (fixed price)"
   }
  ],
- "asOf": "2026-12-09",
+ "asOf": "2026-12-16",
  "pop": [
   [
    "PSA 10",
