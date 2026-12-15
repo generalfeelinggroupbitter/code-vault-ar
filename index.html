@@ -1465,7 +1465,8 @@ function syncListBtn() { const b = $("realList"); if (!b || !window.CVList) retu
   // 13 Dec 2026 14:14 (owner: the second press must clearly say it adds to the vendor list): a pill over the shutter says so
   let h = $("listHint"); if (!h) { h = document.createElement("div"); h.className = "listhint"; h.id = "listHint"; document.body.append(h); }
   // 13 Dec 2026 15:37 (owner: "still not clear, put a line below"): Scans says step by step what the shutter does
-  const th = $("tapHint"); if (th) { const want = !realMode ? "Tap your card to see its details.<br>Tap again to hide them." : !realId || b.hidden ? "Tap ◯ to scan,<br>or hold still and it reads by itself." : inL ? "Added to your vendor list.<br>Tap the green button to view it." : "Tap ◯ again to add this slab<br>to your vendor list."; if (th.innerHTML !== want) th.innerHTML = want; }
+  const th = $("tapHint"); if (th) { const want = !realMode ? "Tap your card to see its details.<br>Tap again to hide them." : !realId || b.hidden ? "Tap ◯ to scan,<br>or hold still and it reads by itself." : "";   /* 16 Dec 2026 (owner: "the yellow line and the line below is saying the same thing"): the yellow / green vendor-list button says it, so no second line under it */
+    if (th.innerHTML !== want) th.innerHTML = want; th.hidden = !want; }
   h.hidden = !realMode || b.hidden; h.textContent = inL ? "✓ In your vendor list · View ›" : "📸 Press again to add to vendor list"; if (!h.onclick) h.onclick = () => { if (h.classList.contains("done")) location.href = (window.cvFresh ? cvFresh("list.html") : "list.html"); };   /* 15:36 owner: open the vendor list from Scans */ h.classList.toggle("done", inL); }
 $("realUp").addEventListener("click", () => { location.href = (window.cvFresh ? cvFresh("list.html?upload=1") : "list.html?upload=1"); });
 $("realList").addEventListener("click", async () => {
