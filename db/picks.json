@@ -2,14 +2,14 @@
  "v": 2,
  "updated": "2026-12-15",
  "issue": 2,
- "scanned": 3053,
+ "scanned": 3052,
  "thin": 818,
  "unchecked": 19,
  "unscarce": 0,
  "quiet": 0,
- "enough": 2235,
- "checked": 2216,
- "eligible": 1451,
+ "enough": 2234,
+ "checked": 2215,
+ "eligible": 1450,
  "norms": {
   "vintage": {
    "ten_nine": 6.9,
@@ -81,7 +81,11 @@
        "note": "Modern (2017 on)"
       }
      },
-     "photo": null,
+     "photo": {
+      "url": "https://i.ebayimg.com/images/g/zUIAAeSwPfdrIKti/s-l1600.jpg",
+      "title": "2022 Pokemon Japanese VSTAR Universe Rayquaza V #107 PSA 10",
+      "source": "eBay listing (found 15 Dec 2026)"
+     },
      "why": [
       "The latest PSA 10 sales are holding around $43, in line with its 6-month average ($41).",
       "A PSA 10 costs about 3.1 times a PSA 9 ($14) here. The typical gap in our database is about 2.7 times, so the step up to a 10 is about usual.",
@@ -341,291 +345,6 @@
      "fivestar": false
     },
     {
-     "id": "birthday-pikachu-wizards-black-star-promo-24-holo",
-     "name": "2000 Pokémon Wizards Black Star Promo #24 _____'s Birthday Pikachu Holo",
-     "lang": "en",
-     "lead": false,
-     "overall": {
-      "stars": 4,
-      "score": 4.25,
-      "value": 5,
-      "note": "20% Pokémon popularity, 20% price gap against the step table, 15% population, 15% set tier, 10% new sets coming up, 10% sales per week, 10% steady prices"
-     },
-     "price": 156,
-     "avg6": 156,
-     "psa9": 56,
-     "ratio": 2.8,
-     "discount": 0.0,
-     "ratings": {
-      "popularity": {
-       "stars": 5,
-       "note": "Pikachu: #19 in the Pokémon of the Year poll; its cards sell more than 99% of Pokémon in our database"
-      },
-      "priceGap": {
-       "stars": 5,
-       "note": "Step table expects a PSA 10 near $286 from its PSA 9; it sells for $156 (cheaper than the table)"
-      },
-      "newSets": {
-       "stars": 5,
-       "note": "Featured in: Pokémon Day 2027 Collection (stamped Pikachu promo) (2027-01-29)"
-      },
-      "population": {
-       "stars": 1,
-       "note": "PSA 10 population 29319, scarcer than 0% of vintage-era cards"
-      },
-      "salesPerWeek": {
-       "stars": 5,
-       "note": "0.51 PSA 10 sales a week over the last 6 months (we keep the 16 newest sales per grade)"
-      },
-      "risk": {
-       "stars": 5,
-       "note": "Price swings: PSA 10 sales vary about 12% around their average over 12 months (fewer stars = bumpier)"
-      },
-      "setTier": {
-       "stars": 4,
-       "note": "Vintage (to 2003)"
-      }
-     },
-     "photo": null,
-     "why": [
-      "The latest PSA 10 sales are holding around $156, in line with its 6-month average ($156).",
-      "A PSA 10 costs about 2.8 times a PSA 9 ($56) here. The typical gap in our database is about 6.9 times, so the step up to a 10 is smaller than usual for vintage cards.",
-      "It sells about 0.5 times a week at PSA 10 (13 sales in 6 months).",
-      "PSA 10 population on file: 29319."
-     ],
-     "article": {
-      "trend": {
-       "direction": "steady",
-       "m3": 150,
-       "m36": null,
-       "m612": null,
-       "low": 135,
-       "high": 200,
-       "pos": 0.32,
-       "change3": null,
-       "change6": null,
-       "recentSales": 13,
-       "prevSales": 0,
-       "points": [
-        {
-         "d": "2026-12-06",
-         "v": 186
-        },
-        {
-         "d": "2026-12-06",
-         "v": 200
-        },
-        {
-         "d": "2026-12-07",
-         "v": 135
-        },
-        {
-         "d": "2026-12-07",
-         "v": 144
-        },
-        {
-         "d": "2026-12-07",
-         "v": 150
-        },
-        {
-         "d": "2026-12-07",
-         "v": 155
-        },
-        {
-         "d": "2026-12-07",
-         "v": 160
-        },
-        {
-         "d": "2026-12-08",
-         "v": 135
-        },
-        {
-         "d": "2026-12-08",
-         "v": 140
-        },
-        {
-         "d": "2026-12-08",
-         "v": 149
-        },
-        {
-         "d": "2026-12-09",
-         "v": 150
-        },
-        {
-         "d": "2026-12-09",
-         "v": 160
-        },
-        {
-         "d": "2026-12-09",
-         "v": 160
-        }
-       ],
-       "text": [
-        "Over the last 3 months the PSA 10 has been steady.",
-        "Its 12-month range is $135 to $200; today's price ($156) sits 32% of the way up that range.",
-        "Sales pace: 13 PSA 10 sales in the last 3 months against 0 in the 3 months before."
-       ]
-      },
-      "buy": {
-       "verdict": "Buying opportunity",
-       "signals": [
-        {
-         "label": "Below its 6-month average",
-         "ok": false
-        },
-        {
-         "label": "Cheaper than the step table expects",
-         "ok": true
-        },
-        {
-         "label": "In the lower third of its 12-month range",
-         "ok": true
-        },
-        {
-         "label": "Demand steady or rising",
-         "ok": true
-        },
-        {
-         "label": "Price not falling",
-         "ok": true
-        },
-        {
-         "label": "Scarce PSA 10",
-         "ok": false
-        }
-       ],
-       "score": 4,
-       "fair": {
-        "lo": 156,
-        "hi": 286
-       },
-       "price": 156,
-       "text": [
-        "4 of 6 buying signals are on.",
-        "A fair PSA 10 price on our data is about $156 to $286 (the step table from its PSA 9, and its 6-month average). Today it is $156.",
-        "A read of past sales, not a forecast and not financial advice."
-       ]
-      },
-      "headline": "2000 Wizards Black Star Promo #24 _____'s Birthday Pikachu Holo: a PSA 10 holding steady",
-      "deck": "Why this card tops the list this week, with the numbers behind it.",
-      "thesis": [
-       "2000 Wizards Black Star Promo #24 _____'s Birthday Pikachu Holo has been steady. Its last three PSA 10 sales sit around $156, in line with the $156 average across 13 sales in the past six months.",
-       "The step from a PSA 9 ($56) to a PSA 10 is 2.8 times here, narrower than the 6.9 times we see among vintage cards in our database. A small step means the buyer pays less of a premium for the top grade.",
-       "Activity: about 0.5 PSA 10 sales a week, with the latest 6 days ago. That is a steady but not a fast market, so read single sales with care."
-      ],
-      "gap": [
-       "Our database shows a PSA 10 selling for $156, a PSA 9 for $56 and a PSA 8 for $40.",
-       "Among vintage cards in our database (1129 with enough sales in every grade), a PSA 10 usually costs about 6.9 times a PSA 9 and about 13.4 times a PSA 8. This card's PSA 10 costs 2.8 times its PSA 9 and 3.9 times its PSA 8.",
-       "Vintage and modern cards price the grades very differently, so we only compare a card with its own era. Vintage (2007 and earlier) shows 6.9x from PSA 9 to PSA 10 and 1.9x from PSA 8 to PSA 9. Modern cards show 2.7x and 1.2x.",
-       "So the extra cost of the top grade is smaller than usual. That is the core of the case: you pay less premium for the best condition than the norm for its era."
-      ],
-      "traits": [
-       "The era: cards from 2000 account for 11.0% of our twelve-month sales, with a typical PSA 10 around $3,492.",
-       "The type: among 1530 English holo cards with PSA 10 sales, this card's PSA 10 price sits higher than 7% of them."
-      ],
-      "series": [
-       {
-        "m": "Dec 26",
-        "v": 150,
-        "n": 13
-       }
-      ],
-      "recent": [
-       {
-        "d": "2026-12-09",
-        "usd": 160,
-        "venue": "Alt-reported eBay (auction)"
-       },
-       {
-        "d": "2026-12-09",
-        "usd": 160,
-        "venue": "Alt-reported eBay (auction)"
-       },
-       {
-        "d": "2026-12-09",
-        "usd": 150,
-        "venue": "Alt-reported eBay (best offer)"
-       },
-       {
-        "d": "2026-12-08",
-        "usd": 149,
-        "venue": "Alt-reported eBay (auction)"
-       },
-       {
-        "d": "2026-12-08",
-        "usd": 140,
-        "venue": "Alt-reported eBay (best offer)"
-       },
-       {
-        "d": "2026-12-08",
-        "usd": 135,
-        "venue": "Alt-reported eBay (best offer)"
-       },
-       {
-        "d": "2026-12-07",
-        "usd": 160,
-        "venue": "Alt-reported eBay (best offer)"
-       },
-       {
-        "d": "2026-12-07",
-        "usd": 155,
-        "venue": "Alt-reported eBay (auction)"
-       }
-      ],
-      "ladder": [
-       {
-        "grade": "PSA 10",
-        "usd": 156,
-        "n": 13
-       },
-       {
-        "grade": "PSA 9",
-        "usd": 56,
-        "n": 15,
-        "multiple": 2.8,
-        "typical": 6.9,
-        "label": "PSA 10 versus PSA 9"
-       },
-       {
-        "grade": "PSA 8",
-        "usd": 40,
-        "n": 15,
-        "multiple": 3.9,
-        "typical": 13.4,
-        "label": "PSA 10 versus PSA 8"
-       }
-      ],
-      "liquidity": [
-       "Over the past six months we logged 13 PSA 10 sales, about 0.5 a week, and 232 sales across all grades in the past twelve months. Cards that sell regularly give a more trustworthy price than ones that trade once a quarter.",
-       "12 of the 13 PSA 10 sales came from Alt-reported eBay, so the price is mostly one venue's view."
-      ],
-      "scarcity": [
-       "PSA has graded 29319 copies at PSA 10, against 16501 at PSA 9 and 1641 at PSA 8.",
-       "That is 61.1% of the 47,990 PSA-graded copies on file, so about 1 in 2 graded copies reached a 10. The lower that share, the harder the card is to grade perfectly.",
-       "There are 0.6 PSA 9s for every PSA 10. PSA 10s outnumber PSA 9s, so the top grade is not the scarce one on this card.",
-       "Among vintage cards in our database with a PSA 10 population on file, 0% have a bigger PSA 10 population than this one. Its PSA 10 supply is larger than most of its era, so scarcity is not the main case.",
-       "We logged 13 PSA 10 sales in the past twelve months. If each was a different copy, that is about 0% of the PSA 10 population changing hands in a year. Some copies sell more than once, so treat this as an upper limit."
-      ],
-      "background": [
-       {
-        "label": "Event",
-        "text": "North American kids earned this holo through the Pokémon League Create-a-Card activity, early 2001. They drew on a blank template, mailed it to Wizards of the Coast and got the card posted back."
-       }
-      ],
-      "risks": [
-       "Most sales come from one venue, so the price reflects one audience.",
-       "Collectibles prices can fall as well as rise, and our figures come from public sold listings, which can miss private sales."
-      ],
-      "watch": [
-       "Whether the next PSA 10 sales close above or below $156.",
-       "Any change in the PSA 10 population. New gem-rate copies increase supply.",
-       "Whether the PSA 9 price ($56) moves, since it sets the size of the gap."
-      ],
-      "takeaway": "On our data, 2000 Wizards Black Star Promo #24 _____'s Birthday Pikachu Holo scores 4 out of 5 for sales per week, 1 out of 5 for population and 5 out of 5 for popularity. This is a read of past sales, not a forecast."
-     },
-     "fivestar": false
-    },
-    {
      "id": "lucario-gx-hidden-fates-shiny-vault-sv64",
      "name": "2019 Pokémon Hidden Fates Lucario GX #SV64/SV94 Shiny Vault Holo",
      "lang": "en",
@@ -671,7 +390,11 @@
        "note": "Modern (2017 on)"
       }
      },
-     "photo": null,
+     "photo": {
+      "url": "https://i.ebayimg.com/images/g/Ng4AAeSwwuVq9ndj/s-l1600.jpg",
+      "title": "2019 Pokemon Hidden Fates Lucario GX #SV64 PSA 10",
+      "source": "eBay listing (found 15 Dec 2026)"
+     },
      "why": [
       "The latest PSA 10 sales are holding around $204, in line with its 6-month average ($204).",
       "A PSA 10 costs about 3.1 times a PSA 9 ($66) here. The typical gap in our database is about 2.7 times, so the step up to a 10 is about usual.",
@@ -817,9 +540,9 @@
        "So the top grade carries a bigger premium than usual. That is a cost to weigh against the benefit of owning the best copy."
       ],
       "traits": [
-       "The Pokémon: Lucario cards made up 0.1% of all sales we logged in the past twelve months (386 sales across 11 cards in our database). That ranks 167th of 895 names by sales volume.",
+       "The Pokémon: Lucario cards made up 0.1% of all sales we logged in the past twelve months (386 sales across 11 cards in our database). That ranks 167th of 894 names by sales volume.",
        "The era: cards from 2019 account for 1.1% of our twelve-month sales, with a typical PSA 10 around $149.",
-       "The type: among 1530 English holo cards with PSA 10 sales, this card's PSA 10 price sits higher than 8% of them."
+       "The type: among 1529 English holo cards with PSA 10 sales, this card's PSA 10 price sits higher than 8% of them."
       ],
       "series": [
        {
@@ -928,6 +651,297 @@
       "takeaway": "On our data, 2019 Hidden Fates Lucario GX #SV64/SV94 Shiny Vault Holo scores 4 out of 5 for sales per week, 1 out of 5 for population and 4 out of 5 for popularity. This is a read of past sales, not a forecast."
      },
      "fivestar": false
+    },
+    {
+     "id": "pikachu-ex-surging-sparks-special-illustration-rare-238",
+     "name": "2024 Pokémon Surging Sparks Pikachu ex #238 Special Illustration Rare",
+     "lang": "en",
+     "lead": false,
+     "overall": {
+      "stars": 4,
+      "score": 4.1,
+      "value": 5,
+      "note": "20% Pokémon popularity, 20% price gap against the step table, 15% population, 15% set tier, 10% new sets coming up, 10% sales per week, 10% steady prices"
+     },
+     "price": 633,
+     "avg6": 633,
+     "psa9": 200,
+     "ratio": 3.2,
+     "discount": 0.0,
+     "ratings": {
+      "popularity": {
+       "stars": 5,
+       "note": "Pikachu: #19 in the Pokémon of the Year poll; its cards sell more than 99% of Pokémon in our database"
+      },
+      "priceGap": {
+       "stars": 5,
+       "note": "Step table expects a PSA 10 near $880 from its PSA 9; it sells for $633 (cheaper than the table)"
+      },
+      "newSets": {
+       "stars": 5,
+       "note": "Featured in: Pokémon Day 2027 Collection (stamped Pikachu promo) (2027-01-29)"
+      },
+      "population": {
+       "stars": 2,
+       "note": "PSA 10 population 11650, scarcer than 24% of modern-era cards"
+      },
+      "salesPerWeek": {
+       "stars": 5,
+       "note": "0.54 PSA 10 sales a week over the last 6 months (we keep the 16 newest sales per grade)"
+      },
+      "risk": {
+       "stars": 5,
+       "note": "Price swings: PSA 10 sales vary about 6% around their average over 12 months (fewer stars = bumpier)"
+      },
+      "setTier": {
+       "stars": 2,
+       "note": "Modern (2017 on)"
+      }
+     },
+     "photo": {
+      "url": "https://i.ebayimg.com/images/g/TjkAAeSwbc1rB7MD/s-l1600.jpg",
+      "title": "2024 Pokemon Surging Sparks Pikachu ex #238 SIR PSA 10",
+      "source": "eBay listing (found 15 Dec 2026)"
+     },
+     "why": [
+      "The latest PSA 10 sales are holding around $633, in line with its 6-month average ($633).",
+      "A PSA 10 costs about 3.2 times a PSA 9 ($200) here. The typical gap in our database is about 2.7 times, so the step up to a 10 is about usual.",
+      "It sells about 0.5 times a week at PSA 10 (14 sales in 6 months).",
+      "PSA 10 population on file: 11650."
+     ],
+     "article": {
+      "trend": {
+       "direction": "steady",
+       "m3": 640,
+       "m36": null,
+       "m612": null,
+       "low": 523,
+       "high": 695,
+       "pos": 0.64,
+       "change3": null,
+       "change6": null,
+       "recentSales": 14,
+       "prevSales": 0,
+       "points": [
+        {
+         "d": "2026-12-05",
+         "v": 523
+        },
+        {
+         "d": "2026-12-05",
+         "v": 615
+        },
+        {
+         "d": "2026-12-06",
+         "v": 620
+        },
+        {
+         "d": "2026-12-06",
+         "v": 630
+        },
+        {
+         "d": "2026-12-06",
+         "v": 645
+        },
+        {
+         "d": "2026-12-06",
+         "v": 645
+        },
+        {
+         "d": "2026-12-07",
+         "v": 640
+        },
+        {
+         "d": "2026-12-07",
+         "v": 650
+        },
+        {
+         "d": "2026-12-07",
+         "v": 695
+        },
+        {
+         "d": "2026-12-09",
+         "v": 630
+        },
+        {
+         "d": "2026-12-09",
+         "v": 640
+        },
+        {
+         "d": "2026-12-09",
+         "v": 649
+        },
+        {
+         "d": "2026-12-09",
+         "v": 669
+        },
+        {
+         "d": "2026-12-10",
+         "v": 615
+        }
+       ],
+       "text": [
+        "Over the last 3 months the PSA 10 has been steady.",
+        "Its 12-month range is $523 to $695; today's price ($633) sits 64% of the way up that range.",
+        "Sales pace: 14 PSA 10 sales in the last 3 months against 0 in the 3 months before."
+       ]
+      },
+      "buy": {
+       "verdict": "Fair price",
+       "signals": [
+        {
+         "label": "Below its 6-month average",
+         "ok": false
+        },
+        {
+         "label": "Cheaper than the step table expects",
+         "ok": true
+        },
+        {
+         "label": "In the lower third of its 12-month range",
+         "ok": false
+        },
+        {
+         "label": "Demand steady or rising",
+         "ok": true
+        },
+        {
+         "label": "Price not falling",
+         "ok": true
+        },
+        {
+         "label": "Scarce PSA 10",
+         "ok": false
+        }
+       ],
+       "score": 3,
+       "fair": {
+        "lo": 633,
+        "hi": 880
+       },
+       "price": 633,
+       "text": [
+        "3 of 6 buying signals are on.",
+        "A fair PSA 10 price on our data is about $633 to $880 (the step table from its PSA 9, and its 6-month average). Today it is $633.",
+        "A read of past sales, not a forecast and not financial advice."
+       ]
+      },
+      "headline": "2024 Surging Sparks Pikachu ex #238 Special Illustration Rare: a PSA 10 holding steady",
+      "deck": "Why this card tops the list this week, with the numbers behind it.",
+      "thesis": [
+       "2024 Surging Sparks Pikachu ex #238 Special Illustration Rare has been steady. Its last three PSA 10 sales sit around $633, in line with the $633 average across 14 sales in the past six months.",
+       "The step from a PSA 9 ($200) to a PSA 10 is 3.2 times here, wider than the 2.7 times we see among modern cards in our database. A small step means the buyer pays less of a premium for the top grade.",
+       "Activity: about 0.5 PSA 10 sales a week, with the latest 5 days ago. That is a steady but not a fast market, so read single sales with care."
+      ],
+      "gap": [
+       "Our database shows a PSA 10 selling for $633, a PSA 9 for $200 and a PSA 8 for $173.",
+       "Among modern cards in our database (362 with enough sales in every grade), a PSA 10 usually costs about 2.7 times a PSA 9 and about 3.4 times a PSA 8. This card's PSA 10 costs 3.2 times its PSA 9 and 3.7 times its PSA 8.",
+       "Vintage and modern cards price the grades very differently, so we only compare a card with its own era. Vintage (2007 and earlier) shows 6.9x from PSA 9 to PSA 10 and 1.9x from PSA 8 to PSA 9. Modern cards show 2.7x and 1.2x.",
+       "So the top grade carries a bigger premium than usual. That is a cost to weigh against the benefit of owning the best copy.",
+       "Note: the PSA 8 price is close to the PSA 9 price, which suggests few PSA 8 sales or a mixed sample. Treat the PSA 8 line as the weakest figure."
+      ],
+      "traits": [
+       "The Pokémon: Pikachu cards made up 1.5% of all sales we logged in the past twelve months (4224 sales across 38 cards in our database). That ranks 4th of 894 names by sales volume.",
+       "The era: cards from 2024 account for 3.0% of our twelve-month sales, with a typical PSA 10 around $84.",
+       "The type: among 1529 English holo cards with PSA 10 sales, this card's PSA 10 price sits higher than 17% of them."
+      ],
+      "series": [
+       {
+        "m": "Dec 26",
+        "v": 640,
+        "n": 14
+       }
+      ],
+      "recent": [
+       {
+        "d": "2026-12-10",
+        "usd": 615,
+        "venue": "Alt-reported eBay (auction)"
+       },
+       {
+        "d": "2026-12-09",
+        "usd": 669,
+        "venue": "Alt-reported eBay (auction)"
+       },
+       {
+        "d": "2026-12-09",
+        "usd": 649,
+        "venue": "Alt-reported eBay (auction)"
+       },
+       {
+        "d": "2026-12-09",
+        "usd": 640,
+        "venue": "Alt-reported eBay (auction)"
+       },
+       {
+        "d": "2026-12-09",
+        "usd": 630,
+        "venue": "Alt-reported eBay (best offer)"
+       },
+       {
+        "d": "2026-12-07",
+        "usd": 695,
+        "venue": "Alt-reported PWCC/Fanatics Collect (best offer)"
+       },
+       {
+        "d": "2026-12-07",
+        "usd": 650,
+        "venue": "Alt-reported eBay (best offer)"
+       },
+       {
+        "d": "2026-12-07",
+        "usd": 640,
+        "venue": "Alt-reported eBay (auction)"
+       }
+      ],
+      "ladder": [
+       {
+        "grade": "PSA 10",
+        "usd": 633,
+        "n": 14
+       },
+       {
+        "grade": "PSA 9",
+        "usd": 200,
+        "n": 14,
+        "multiple": 3.2,
+        "typical": 2.7,
+        "label": "PSA 10 versus PSA 9"
+       },
+       {
+        "grade": "PSA 8",
+        "usd": 173,
+        "n": 16,
+        "multiple": 3.7,
+        "typical": 3.4,
+        "label": "PSA 10 versus PSA 8"
+       }
+      ],
+      "liquidity": [
+       "Over the past six months we logged 14 PSA 10 sales, about 0.5 a week, and 205 sales across all grades in the past twelve months. Cards that sell regularly give a more trustworthy price than ones that trade once a quarter.",
+       "12 of the 14 PSA 10 sales came from Alt-reported eBay, so the price is mostly one venue's view."
+      ],
+      "scarcity": [
+       "PSA has graded 11650 copies at PSA 10, against 16624 at PSA 9 and 3739 at PSA 8.",
+       "That is 35.4% of the 32,864 PSA-graded copies on file, so about 1 in 3 graded copies reached a 10. The lower that share, the harder the card is to grade perfectly.",
+       "There are 1.4 PSA 9s for every PSA 10. A PSA 10 is the rarer slab here, which fits its higher price.",
+       "Among modern cards in our database with a PSA 10 population on file, 24% have a bigger PSA 10 population than this one. Its PSA 10 supply is larger than most of its era, so scarcity is not the main case.",
+       "We logged 14 PSA 10 sales in the past twelve months. If each was a different copy, that is about 0% of the PSA 10 population changing hands in a year. Some copies sell more than once, so treat this as an upper limit."
+      ],
+      "background": [],
+      "risks": [
+       "Most sales come from one venue, so the price reflects one audience.",
+       "The premium of a PSA 10 over a PSA 9 is wider than usual, so buyers are paying up for the top grade.",
+       "Collectibles prices can fall as well as rise, and our figures come from public sold listings, which can miss private sales."
+      ],
+      "watch": [
+       "Whether the next PSA 10 sales close above or below $633.",
+       "Any change in the PSA 10 population. New gem-rate copies increase supply.",
+       "Whether the PSA 9 price ($200) moves, since it sets the size of the gap."
+      ],
+      "takeaway": "On our data, 2024 Surging Sparks Pikachu ex #238 Special Illustration Rare scores 4 out of 5 for sales per week, 1 out of 5 for population and 5 out of 5 for popularity. This is a read of past sales, not a forecast."
+     },
+     "fivestar": false
     }
    ]
   },
@@ -980,7 +994,11 @@
        "note": "Modern (2017 on)"
       }
      },
-     "photo": null,
+     "photo": {
+      "url": "https://i.ebayimg.com/images/g/Fg4AAeSwjdVq0pSA/s-l1600.jpg",
+      "title": "2021 Pokemon Japanese Blue Sky Stream Rayquaza V #076 PSA 10",
+      "source": "eBay listing (found 15 Dec 2026)"
+     },
      "why": [
       "The latest PSA 10 sales (about $1,096) are 3% under its 6-month average over the past 6 months ($1,136).",
       "A PSA 10 costs about 2.1 times a PSA 9 ($510) here. The typical gap in our database is about 2.7 times, so the step up to a 10 is smaller than usual for modern cards.",
@@ -1127,7 +1145,7 @@
        "Caution: the PSA 8 price rests on fewer than 3 sales in the past year, so the gap is a rough guide."
       ],
       "traits": [
-       "The Pokémon: Rayquaza cards made up 0.7% of all sales we logged in the past twelve months (2072 sales across 19 cards in our database). That ranks 19th of 895 names by sales volume.",
+       "The Pokémon: Rayquaza cards made up 0.7% of all sales we logged in the past twelve months (2072 sales across 19 cards in our database). That ranks 19th of 894 names by sales volume.",
        "The era: cards from 2021 account for 2.1% of our twelve-month sales, with a typical PSA 10 around $204.",
        "The type: among 929 Japanese holo cards with PSA 10 sales, this card's PSA 10 price sits higher than 61% of them."
       ],
@@ -1284,7 +1302,11 @@
        "note": "Vintage (to 2003)"
       }
      },
-     "photo": null,
+     "photo": {
+      "url": "https://i.ebayimg.com/images/g/YOwAAeSwQXxq-GY8/s-l1600.jpg",
+      "title": "2002 Pokemon Japanese Split Earth Pikachu #033 PSA 10",
+      "source": "eBay listing (found 15 Dec 2026)"
+     },
      "why": [
       "The latest PSA 10 sales are holding around $3,300, in line with its 6-month average ($2,716).",
       "A PSA 10 costs about 6.6 times a PSA 9 ($499) here. The typical gap in our database is about 6.9 times, so the step up to a 10 is smaller than usual for vintage cards.",
@@ -1430,7 +1452,7 @@
        "So the extra cost of the top grade is smaller than usual. That is the core of the case: you pay less premium for the best condition than the norm for its era."
       ],
       "traits": [
-       "The Pokémon: Pikachu cards made up 1.5% of all sales we logged in the past twelve months (4224 sales across 38 cards in our database). That ranks 4th of 895 names by sales volume.",
+       "The Pokémon: Pikachu cards made up 1.5% of all sales we logged in the past twelve months (4224 sales across 38 cards in our database). That ranks 4th of 894 names by sales volume.",
        "The era: cards from 2002 account for 11.7% of our twelve-month sales, with a typical PSA 10 around $5,400.",
        "The type: among 256 Japanese non-holo cards with PSA 10 sales, this card's PSA 10 price sits higher than 90% of them."
       ],
@@ -1598,7 +1620,11 @@
        "note": "Modern (2017 on)"
       }
      },
-     "photo": null,
+     "photo": {
+      "url": "https://i.ebayimg.com/images/g/skoAAeSwGsZrEiWb/s-l1600.jpg",
+      "title": "2023 Pokemon SVP Pikachu with Grey Felt Hat #085 PSA 10",
+      "source": "eBay listing (found 15 Dec 2026)"
+     },
      "why": [
       "The latest PSA 10 sales are holding around $2,104, in line with its 6-month average ($2,104).",
       "A PSA 10 costs about 2.6 times a PSA 9 ($795) here. The typical gap in our database is about 2.7 times, so the step up to a 10 is smaller than usual for modern cards.",
@@ -1745,9 +1771,9 @@
        "Note: the PSA 8 price is close to the PSA 9 price, which suggests few PSA 8 sales or a mixed sample. Treat the PSA 8 line as the weakest figure."
       ],
       "traits": [
-       "The Pokémon: Pikachu cards made up 1.5% of all sales we logged in the past twelve months (4224 sales across 38 cards in our database). That ranks 4th of 895 names by sales volume.",
+       "The Pokémon: Pikachu cards made up 1.5% of all sales we logged in the past twelve months (4224 sales across 38 cards in our database). That ranks 4th of 894 names by sales volume.",
        "The era: cards from Pokémon account for 2.1% of our twelve-month sales, with a typical PSA 10 around $260.",
-       "The type: among 1530 English holo cards with PSA 10 sales, this card's PSA 10 price sits higher than 35% of them."
+       "The type: among 1529 English holo cards with PSA 10 sales, this card's PSA 10 price sits higher than 34% of them."
       ],
       "series": [
        {
@@ -1910,7 +1936,11 @@
        "note": "Modern (2017 on)"
       }
      },
-     "photo": null,
+     "photo": {
+      "url": "https://i.ebayimg.com/images/g/fwsAAeSw64lrGrur/s-l1600.jpg",
+      "title": "2021 Pokemon Japanese Blue Sky Stream Rayquaza VMAX #083 PSA 10",
+      "source": "eBay listing (found 15 Dec 2026)"
+     },
      "why": [
       "The latest PSA 10 sales (about $5,044) are 3% under its 6-month average over the past 6 months ($5,182).",
       "A PSA 10 costs about 1.8 times a PSA 9 ($2,800) here. The typical gap in our database is about 2.7 times, so the step up to a 10 is smaller than usual for modern cards.",
@@ -2044,7 +2074,7 @@
        "So the extra cost of the top grade is smaller than usual. That is the core of the case: you pay less premium for the best condition than the norm for its era."
       ],
       "traits": [
-       "The Pokémon: Rayquaza cards made up 0.7% of all sales we logged in the past twelve months (2072 sales across 19 cards in our database). That ranks 19th of 895 names by sales volume.",
+       "The Pokémon: Rayquaza cards made up 0.7% of all sales we logged in the past twelve months (2072 sales across 19 cards in our database). That ranks 19th of 894 names by sales volume.",
        "The era: cards from 2021 account for 2.1% of our twelve-month sales, with a typical PSA 10 around $204.",
        "The type: among 929 Japanese holo cards with PSA 10 sales, this card's PSA 10 price sits higher than 87% of them."
       ],
@@ -2192,7 +2222,11 @@
        "note": "Vintage (to 2003)"
       }
      },
-     "photo": null,
+     "photo": {
+      "url": "https://i.ebayimg.com/images/g/BUgAAeSwbNlq8u3l/s-l1600.jpg",
+      "title": "2001 Pokemon Japanese Web 1st Edition Dark Charizard #042 PSA 10",
+      "source": "eBay listing (found 15 Dec 2026)"
+     },
      "why": [
       "The latest PSA 10 sales (about $6,485) are 23% under its 6-month average over the past 6 months ($8,431).",
       "A PSA 10 costs about 2.1 times a PSA 9 ($3,050) here. The typical gap in our database is about 6.9 times, so the step up to a 10 is smaller than usual for vintage cards.",
@@ -2334,7 +2368,7 @@
        "So the extra cost of the top grade is smaller than usual. That is the core of the case: you pay less premium for the best condition than the norm for its era."
       ],
       "traits": [
-       "The Pokémon: Dark Charizard cards made up 0.4% of all sales we logged in the past twelve months (1190 sales across 7 cards in our database). That ranks 50th of 895 names by sales volume.",
+       "The Pokémon: Dark Charizard cards made up 0.4% of all sales we logged in the past twelve months (1190 sales across 7 cards in our database). That ranks 50th of 894 names by sales volume.",
        "The era: cards from 2001 account for 5.8% of our twelve-month sales, with a typical PSA 10 around $2,119.",
        "The type: among 929 Japanese holo cards with PSA 10 sales, this card's PSA 10 price sits higher than 89% of them."
       ],
@@ -2502,7 +2536,11 @@
        "note": "Vintage (to 2003)"
       }
      },
-     "photo": null,
+     "photo": {
+      "url": "https://i.ebayimg.com/images/g/A8EAAeSw8-hrDHfv/s-l1600.jpg",
+      "title": "2002 Pokemon Japanese Town on No Map Umbreon #068 1st Ed PSA 10",
+      "source": "eBay listing (found 15 Dec 2026)"
+     },
      "why": [
       "The latest PSA 10 sales (about $7,600) are 6% under its 6-month average over the past 6 months ($8,068).",
       "A PSA 10 costs about 3.2 times a PSA 9 ($2,400) here. The typical gap in our database is about 6.9 times, so the step up to a 10 is smaller than usual for vintage cards.",
@@ -2648,7 +2686,7 @@
        "So the extra cost of the top grade is smaller than usual. That is the core of the case: you pay less premium for the best condition than the norm for its era."
       ],
       "traits": [
-       "The Pokémon: Umbreon cards made up 1.2% of all sales we logged in the past twelve months (3456 sales across 29 cards in our database). That ranks 6th of 895 names by sales volume.",
+       "The Pokémon: Umbreon cards made up 1.2% of all sales we logged in the past twelve months (3456 sales across 29 cards in our database). That ranks 6th of 894 names by sales volume.",
        "The era: cards from 2001 account for 5.8% of our twelve-month sales, with a typical PSA 10 around $2,119.",
        "The type: among 929 Japanese holo cards with PSA 10 sales, this card's PSA 10 price sits higher than 90% of them."
       ],
@@ -2958,7 +2996,7 @@
        "So the extra cost of the top grade is smaller than usual. That is the core of the case: you pay less premium for the best condition than the norm for its era."
       ],
       "traits": [
-       "The Pokémon: Umbreon cards made up 1.2% of all sales we logged in the past twelve months (3456 sales across 29 cards in our database). That ranks 6th of 895 names by sales volume.",
+       "The Pokémon: Umbreon cards made up 1.2% of all sales we logged in the past twelve months (3456 sales across 29 cards in our database). That ranks 6th of 894 names by sales volume.",
        "The era: cards from 2002 account for 11.7% of our twelve-month sales, with a typical PSA 10 around $5,400.",
        "The type: among 929 Japanese holo cards with PSA 10 sales, this card's PSA 10 price sits higher than 92% of them."
       ],
@@ -3146,7 +3184,11 @@
        "note": "Gold Star"
       }
      },
-     "photo": null,
+     "photo": {
+      "url": "https://i.ebayimg.com/images/g/e-8AAeSwpsxrG4m8/s-l1600.jpg",
+      "title": "2006 Pokemon Japanese Gold Star Pikachu #001 Gift Box Mew PSA 10",
+      "source": "eBay listing (found 15 Dec 2026)"
+     },
      "why": [
       "The latest PSA 10 sales (about $45,984) are 2% under its 6-month average over the past 6 months ($46,762).",
       "A PSA 10 costs about 6.1 times a PSA 9 ($7,500) here. The typical gap in our database is about 8.5 times, so the step up to a 10 is smaller than usual for mid cards.",
@@ -3288,7 +3330,7 @@
        "So the extra cost of the top grade is smaller than usual. That is the core of the case: you pay less premium for the best condition than the norm for its era."
       ],
       "traits": [
-       "The Pokémon: Pikachu cards made up 1.5% of all sales we logged in the past twelve months (4224 sales across 38 cards in our database). That ranks 4th of 895 names by sales volume.",
+       "The Pokémon: Pikachu cards made up 1.5% of all sales we logged in the past twelve months (4224 sales across 38 cards in our database). That ranks 4th of 894 names by sales volume.",
        "The era: cards from 2005 account for 6.3% of our twelve-month sales, with a typical PSA 10 around $4,272.",
        "The type: among 929 Japanese holo cards with PSA 10 sales, this card's PSA 10 price sits higher than 97% of them."
       ],
@@ -3455,7 +3497,11 @@
        "note": "Vintage (to 2003)"
       }
      },
-     "photo": null,
+     "photo": {
+      "url": "https://i.ebayimg.com/images/g/JcIAAeSwI2Jq-VV8/s-l1600.jpg",
+      "title": "2001 Pokemon Japanese VS 1st Edition Karen's Umbreon #091 PSA 10",
+      "source": "eBay listing (found 15 Dec 2026)"
+     },
      "why": [
       "The latest PSA 10 sales (about $12,929) are 7% under its 6-month average over the past 6 months ($13,938).",
       "A PSA 10 costs about 2.7 times a PSA 9 ($4,800) here. The typical gap in our database is about 6.9 times, so the step up to a 10 is smaller than usual for vintage cards.",

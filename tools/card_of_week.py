@@ -50,6 +50,9 @@ try:
     PHOTOS = json.load(open(os.path.join(ROOT, "db", "slab-photos.json"))).get("photos", {})
 except Exception:
     pass
+# Cards whose sales are mixed up with a reprint, never picked until the miners fix them (15 Dec 2026):
+# the 2000 Wizards Birthday Pikachu #24 file holds the 2021 Celebrations reprint's ~$150 PSA 10 sales.
+SKIP = {"birthday-pikachu-wizards-black-star-promo-24-holo"}
 VINTAGE_UNTIL = 2007          # owner: vintage and modern are two different spectrums
 
 
@@ -273,6 +276,7 @@ def build():
     scanned = thin = unchecked = unscarce = quiet = 0
     NORMS.update(prepass())
     for f in glob.glob(os.path.join(ROOT, "db", "cards", "*.json")):
+        if os.path.basename(f)[:-5] in SKIP: continue
         try:
             d = json.load(open(f))
         except Exception:
