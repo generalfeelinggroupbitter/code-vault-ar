@@ -1,0 +1,110 @@
+{
+ "note": "Collector of the week (owner, 15 Dec 2026). Newest date first is shown; posts with a future date wait. Photos: a file name in db/collectors/ or an https link.",
+ "posts": [
+  {
+   "id": "bmc-collects",
+   "date": "2026-12-15",
+   "name": "Brian",
+   "shop": "Black Market Collectibles",
+   "handle": "bmc.collects",
+   "instagram": "https://www.instagram.com/bmc.collects/",
+   "headline": "The best seat in the house",
+   "intro": "Brian runs Black Market Collectibles and sets up at card shows, where thousands of cards cross his table. He only sells what he would buy himself, so we asked him ten questions about the slabs he keeps, the ones that got away, and where collecting is heading.",
+   "quote": "Pokémon isn't like sports, where a new star completely replaces those of the past. Instead the past becomes more desirable each year.",
+   "photo": "bmc-collects.jpg",
+   "slabs": [
+    {
+     "name": "Aquapolis Slowking",
+     "grade": "PSA 8",
+     "note": "Never for sale. Bought raw at his first show",
+     "photo": ""
+    },
+    {
+     "name": "Ishihara GX",
+     "grade": "Fire drill pick",
+     "note": "\"Big Ishi\" leads the team",
+     "photo": ""
+    },
+    {
+     "name": "No. 3 Trainer, 2007 Worlds",
+     "grade": "Pop 1",
+     "note": "Pop 1 across all grading companies",
+     "photo": ""
+    },
+    {
+     "name": "Ash-Greninja EX, TV lottery",
+     "grade": "Pop 1",
+     "note": "The other centrepiece",
+     "photo": ""
+    }
+   ],
+   "qa": [
+    {
+     "q": "As a vendor, cards pass through your hands every day. Which ones never make it to the table and go straight into your personal collection?",
+     "a": [
+      "My thing is that I've never been a fan of selling cards I wouldn't keep myself, so it's difficult lol. I've always believed in selling what I would buy, so that:"
+     ],
+     "list": [
+      "I'm selling items I believe are the best value, either as collection or investment pieces",
+      "I'm dealing with a collector base of people who share interests beyond cards"
+     ]
+    },
+    {
+     "q": "Which card would you never sell, at any price?",
+     "a": [
+      "My PSA 8 Aquapolis Slowking. I bought it raw at the very first show I went to, and it means a lot to me. That card is also my Instagram pfp 😎"
+     ]
+    },
+    {
+     "q": "Your rival challenges you to a battle, and you can only bring six Pokémon from your own collection. Who makes your team, and which slab leads the charge?",
+     "a": [
+      "I'll just throw big Ishi down and he'll take care of business."
+     ]
+    },
+    {
+     "q": "What's the centrepiece of your personal collection, and how did you get it?",
+     "a": [
+      "Right now it's probably the No. 3 trainer prize from 2007 Worlds, pop 1 across all grading companies, or my pop 1 Ash-Greninja EX from the TV lottery event. I didn't get them through any fancy means sadly, just auction lol."
+     ]
+    },
+    {
+     "q": "Tell us about a card you sold as a vendor that you wish you'd kept.",
+     "a": [
+      "Undaunted Espeon PSA 10. That copy had 2 swirls and it was so cute. Second place goes to the design contest Arceus I had. I wasn't expecting it to sell so fast :-("
+     ]
+    },
+    {
+     "q": "What's the strangest thing a customer has ever offered you in a trade?",
+     "a": [
+      "Nothing too insanely weird beyond the usual cars and watches, although the worst car was a rebuilt Challenger Hellcat lol."
+     ]
+    },
+    {
+     "q": "Fire drill: you can grab one slab and run. Which one?",
+     "a": [
+      "Ishihara GX all day."
+     ]
+    },
+    {
+     "q": "From behind the table, what trend are you seeing that collectors haven't noticed yet?",
+     "a": [
+      "I get a pretty good idea of which cards to avoid based on how many people try to sell me them or similar cards. That's really the only reason I set up at shows anymore lol, it's the best seat in the house."
+     ]
+    },
+    {
+     "q": "If you could turn into any Pokémon for one day at a card show, which one would you be, and why?",
+     "a": [
+      "Giratina. It would be the funniest thing ever and send so many people into a frenzy, meanwhile I'm chillin the whole time lol."
+     ]
+    },
+    {
+     "q": "Where do you want your own collection to be in 10 years, and what will collecting look like for the next generation?",
+     "a": [
+      "I have no idea what my collection will look like besides the sentimental things lol, I'm cooked. If I don't have a '98 trophy set by then I'd be pissed though, that's for sure hahaha.",
+      "For the next generation? If my fears are correct, this will all become a digitized hellscape and nobody will have physical holdings outside of museums. Nightmare. In a better world, though, the next generation probably won't be so different from us. Pokémon isn't like sports, where a new star completely replaces those of the past. Instead the past becomes more desirable each year until we're all gone. Better than comic books but worse than coins, if that makes sense lol."
+     ]
+    }
+   ]
+  }
+ ]
+}
