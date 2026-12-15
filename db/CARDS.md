@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 298965 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3053 cards, 299132 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -46825,9 +46825,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-11-02 at $840
 
 ## 2006 Pokémon POP Series 3 Minun #4 Holo
-`minun-pop-series-3-holo-4` · checked 2026-12-05 · -
+`minun-pop-series-3-holo-4` · checked 2026-12-16 · https://alt.xyz/itm/6c137831-1f31-4fe5-a1db-3040c75cc708/sold
 
-- **PSA 9**: 1 sale, newest 2026-02-03 at $152
+- **PSA 10**: 15 sales, newest 2026-11-29 at $14,640
+- **PSA 9**: 16 sales, newest 2026-11-05 at $530
+- **PSA 8**: 6 sales, newest 2026-10-22 at $272
+- **PSA 7**: 4 sales, newest 2026-10-23 at $143
+- **PSA 6**: 2 sales, newest 2026-10-22 at $104
+- **PSA 5**: 4 sales, newest 2026-10-18 at $36
+- **PSA 1**: 2 sales, newest 2026-12-09 at $61
+- **CGC 10**: 5 sales, newest 2026-11-28 at $578
+- **CGC 9**: 6 sales, newest 2026-11-09 at $103
+- **CGC 8.5**: 10 sales, newest 2026-11-08 at $29
+- **CGC 7.5**: 1 sale, newest 2026-06-10 at $25
 
 ## 2006 Pokémon POP Series 3 Plusle #5 Holo
 `plusle-pop-series-3-holo-5` · checked 2026-12-12 · https://alt.xyz/itm/980d79be-7dbe-4ccb-a6e1-559a58f513ff/sold
@@ -54831,13 +54841,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 11 sales, newest 2026-12-08 at $150
 
 ## 2021 Pokémon Japanese Fusion Arts Mew VMAX #040/100 RRR
-`mew-vmax-japanese-fusion-arts-holo-040` · checked 2026-12-16 · -
+`mew-vmax-japanese-fusion-arts-holo-040` · checked 2026-12-16 · https://alt.xyz/itm/40171cb4-88a3-40f8-bad3-a89dcd731f2a/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-13 at $48
-- **CGC 10**: 2 sales, newest 2026-12-13 at $12
-- **CGC 9**: 1 sale, newest 2026-12-13 at $5
-- **CGC 8.5**: 1 sale, newest 2026-12-13 at $4
-- **CGC 10 Pristine**: 1 sale, newest 2026-10-25 at $99
+- **PSA 10**: 15 sales, newest 2026-12-13 at $48
+- **PSA 9**: 15 sales, newest 2026-11-24 at $31
+- **PSA 8**: 4 sales, newest 2026-10-04 at $35
+- **PSA 7**: 2 sales, newest 2026-11-13 at $17
+- **PSA 5**: 1 sale, newest 2026-11-14 at $13
+- **CGC 10**: 13 sales, newest 2026-12-06 at $18
+- **CGC 9.5**: 5 sales, newest 2026-11-28 at $18
+- **CGC 9**: 15 sales, newest 2026-11-29 at $10
+- **CGC 8.5**: 8 sales, newest 2026-10-27 at $17
+- **CGC 8**: 1 sale, newest 2026-02-08 at $6
+- **CGC 7**: 1 sale, newest 2026-09-30 at $23
+- **BGS 10**: 1 sale, newest 2026-02-08 at $37
+- **BGS 9.5**: 5 sales, newest 2026-10-20 at $33
+- **BGS 9**: 2 sales, newest 2026-09-10 at $37
+- **CGC 3.5**: 2 sales, newest 2026-10-18 at $7
+- **CGC 7.5**: 2 sales, newest 2026-10-25 at $8
+- **CGC Authentic**: 1 sale, newest 2026-10-28 at $40
+- **CGC Pristine 10**: 16 sales, newest 2026-12-06 at $25
 
 ## 2021 Pokémon Japanese Fusion Arts Mew VMAX #119/100 HR
 `mew-vmax-japanese-fusion-arts-hyper-rare-119` · checked 2026-12-12 · https://alt.xyz/itm/daefe7bb-1175-408a-b38a-010dadbeca8f/sold
