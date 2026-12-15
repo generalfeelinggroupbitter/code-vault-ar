@@ -68,6 +68,7 @@ h2 { font: 900 30px/1.05 Poppins, sans-serif; letter-spacing: -.03em; margin: 6p
 .chip.plan { background: #111; color: #fff; } .chip.plan.creator { background: #e80012; } .chip.plan.unlimited { background: #111; } .chip.plan.plus { background: #ffd3d3; color: #7a0010; }
 .welcomerow .cvlogo, .chhead .cvlogo { flex: none; display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; background: #e80012; color: #fff; font: 900 12px Poppins, sans-serif; letter-spacing: -.02em; } .chhead .cvlogo { width: 34px; height: 34px; font-size: 10px; }
 .welcome { margin: 12px 0 0; padding: 18px; border-radius: 20px; background: #fff; box-shadow: 0 2px 12px rgba(0,0,0,.06); } .welcome p { margin: 0 0 12px; font: 500 15px/1.55 Poppins, sans-serif; color: #222; } .welcome p:first-child { font-weight: 800; font-size: 17px; } .welcome .wsig { color: #888; font-size: 13px; } .wbtns { display: grid; gap: 10px; margin-top: 6px; } .wbtns .big { text-align: center; text-decoration: none; }
+.setrow.notirow.on b { color: #19a34a; }
 .back { border: 0; background: var(--soft); border-radius: 99px; padding: 9px 14px; font: 800 13px Poppins, sans-serif; margin-bottom: 8px; }
 .sheet { position: fixed; inset: 0; z-index: 20; background: rgba(0,0,0,.45); display: flex; align-items: flex-end; }
 .sheet[hidden] { display: none; }
@@ -2289,6 +2290,15 @@ function renderMe(main) {
   main.append(el("h2", "", me.code ? "@" + me.code : "Pick your Code Name"));
   { const pr = el("button", "setrow planrow"); pr.type = "button"; pr.append(el("span", "", "Subscription plans"), el("b", "", CVPlans.plan().name), el("i", "", "›"));   // owner, 9 Dec 17:31: make it clear Code Name is where you subscribe
     pr.addEventListener("click", () => go("me/plans")); main.append(pr); }
+  { // 16 Dec 2026 (owner: "Add a enable notification button so I can receive message outside the app")
+    const nr = el("button", "setrow notirow"), st = el("b", "", "…"); nr.type = "button"; nr.append(el("span", "", "🔔 Notifications"), st, el("i", "", "›")); main.append(nr);
+    const P = window.cvPush, show = (v) => { st.textContent = v === "granted" ? "On" : v === "denied" ? "Off" : P ? "Turn on" : "Needs the app update"; nr.classList.toggle("on", v === "granted"); };
+    if (P) P.status().then(show); else show(null);
+    nr.addEventListener("click", async () => {
+      if (!P) { toast("Notifications come with the next Code Vault app update (version 1.0.2) from the App Store. Messages still show here in the app."); return; }
+      const v = await P.enable().catch(() => "unknown"); show(v);
+      toast(v === "granted" ? "Notifications are on. You'll hear about new messages even when Code Vault is closed." : v === "denied" ? "Notifications are off for Code Vault. Turn them on in iPhone Settings › Code › Notifications." : "Couldn't turn on notifications. Try again.");
+    }); }
   const f1 = el("label", "field"), w = el("div", "cnwrap"), cn = el("input"), hint = el("div", "hint");
   cn.value = me.code; cn.placeholder = "yourname"; cn.autocapitalize = "off"; cn.spellcheck = false; cn.maxLength = 20;
   w.append(el("i", "", "@"), cn); f1.append(el("span", "", "Code Name"), w, hint);

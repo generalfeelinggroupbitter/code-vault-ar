@@ -197,4 +197,7 @@
       if (st.receive === "granted") await P.register();
     } catch (e) {}
   }, 4000);
+  // 16 Dec 2026 (owner: "Add a enable notification button so I can receive message outside the app"): the Code Name page's switch
+  window.cvPush = { status: async () => { try { return (await P.checkPermissions()).receive; } catch (e) { return "unknown"; } },
+    enable: async () => { let st = await P.checkPermissions(); if (st.receive === "prompt" || st.receive === "prompt-with-rationale") st = await P.requestPermissions(); if (st.receive === "granted") { saved = false; await P.register(); } return st.receive; } };
 })();
