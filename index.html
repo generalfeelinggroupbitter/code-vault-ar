@@ -150,7 +150,7 @@ body.fitting .bottom, body.fitting #pill { display: none; }
 /* Callouts: HUD tags that point at the slab */
 .co { --c: #e80012; position: fixed; z-index: 3; left: 0; top: 0; min-width: 92px; max-width: 132px; padding: 6px 9px 6px; border-radius: 3px; color: #111111; text-align: left; cursor: pointer;
   background: linear-gradient(160deg, rgba(6,20,28,.78), rgba(3,9,14,.82)); border: 1px solid rgba(232,0,18,.45); box-shadow: 0 0 14px rgba(232,0,18,.22);
-  -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); font: 500 10px/1.25 Poppins, ui-monospace, monospace; opacity: 0; pointer-events: none; transition: opacity .35s; will-change: transform; }
+  font: 500 10px/1.25 Poppins, ui-monospace, monospace; opacity: 0; pointer-events: none; transition: opacity .35s; will-change: transform; }
 .co.on { opacity: 1; pointer-events: auto; }
 .co::before { content: ""; position: absolute; inset: -1px; pointer-events: none; background: linear-gradient(var(--c),var(--c)) 0 0/8px 2px, linear-gradient(var(--c),var(--c)) 0 0/2px 8px, linear-gradient(var(--c),var(--c)) 100% 100%/8px 2px, linear-gradient(var(--c),var(--c)) 100% 100%/2px 8px; background-repeat: no-repeat; }
 .co i { display: block; font: 700 7.5px Poppins, sans-serif; font-style: normal; letter-spacing: .16em; text-transform: uppercase; color: var(--c); }
@@ -172,7 +172,7 @@ body.fitting .bottom, body.fitting #pill { display: none; }
 /* Detail drawer: opens when you tap a pointer */
 .info { --c: #e80012; --g: #e80012; position: fixed; z-index: 5; left: 12px; right: 12px; bottom: calc(env(safe-area-inset-bottom, 0px) + 112px); max-width: 460px; margin: 0 auto; max-height: 46svh; display: grid; grid-template-rows: auto auto 1fr auto; padding: 12px 12px 9px; border-radius: 4px; color: #111111;
   background: linear-gradient(160deg, rgba(8,22,30,.9), rgba(4,10,16,.92)); border: 1px solid rgba(232,0,18,.4); box-shadow: 0 0 24px rgba(232,0,18,.2), 0 10px 40px rgba(0,0,0,.5);
-  -webkit-backdrop-filter: blur(12px) saturate(140%); backdrop-filter: blur(12px) saturate(140%); font: 500 11px/1.35 Poppins, ui-monospace, Menlo, monospace; overflow: hidden; animation: hudIn .4s ease-out; }
+  font: 500 11px/1.35 Poppins, ui-monospace, Menlo, monospace; overflow: hidden; animation: hudIn .4s ease-out; }
 @keyframes hudIn { from { clip-path: inset(100% 0 0 0); } to { clip-path: inset(0 0 0 0); } }
 .info::before { content: ""; position: absolute; inset: 0; pointer-events: none; background: repeating-linear-gradient(0deg, rgba(232,0,18,.05) 0 1px, transparent 1px 3px); }
 .info .hd { display: grid; grid-template-columns: 1fr auto; gap: 2px 8px; padding-bottom: 7px; border-bottom: 1px dashed rgba(232,0,18,.25); }
@@ -306,9 +306,9 @@ body.real #pill, body.real #fitBtn, body.real #hint { display: none !important; 
 .snapv[hidden] { display: none; }
 .snapv canvas { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .snapv canvas.mirror { transform: scaleX(-1); }
-.snapv .scanline { position: absolute; left: 0; right: 0; top: 0; height: 3px; z-index: 1; background: #e80012; box-shadow: 0 0 18px 4px rgba(232,0,18,.6); animation: snapsweep 1.4s ease-in-out infinite alternate; }
+.snapv .scanline { position: absolute; left: 0; right: 0; top: 8%; height: 100%; z-index: 1; border-top: 3px solid #e80012; filter: drop-shadow(0 0 10px rgba(232,0,18,.8)); pointer-events: none; will-change: transform; animation: snapsweep 1.4s ease-in-out infinite alternate; }
 .snapv.done .scanline { display: none; }
-@keyframes snapsweep { from { top: 8%; } to { top: 88%; } }
+@keyframes snapsweep { from { transform: none; } to { transform: translateY(80%); } }
 .snapv .hit { position: absolute; z-index: 1; border: 2px solid #63e29b; border-radius: 10px; box-shadow: 0 0 0 9999px rgba(0,0,0,.45), 0 0 20px rgba(99,226,155,.6); }
 .snapstat { position: absolute; z-index: 2; left: 50%; top: calc(env(safe-area-inset-top, 0px) + 64px); transform: translateX(-50%); padding: 10px 16px; border-radius: 999px; font: 700 13.5px Poppins, sans-serif; white-space: nowrap; }
 .snapres { position: absolute; z-index: 2; left: 12px; right: 12px; bottom: calc(env(safe-area-inset-bottom, 0px) + 14px); max-width: 520px; margin: 0 auto; padding: 16px; border-radius: 20px; display: grid; gap: 10px; }
@@ -321,7 +321,7 @@ body.real #pill, body.real #fitBtn, body.real #hint { display: none !important; 
 .srf input { font: 600 15px Poppins, sans-serif; color: var(--fg); background: rgba(0,0,0,.45); border: 1px solid var(--line); border-radius: 10px; padding: 9px 10px; min-width: 0; }
 .srrow { display: grid; grid-template-columns: 1fr 1.2fr 1.6fr; gap: 8px; }
 .rframe .lz { position: absolute; left: 3%; right: 3%; top: 2%; height: 21%; border: 1.5px dashed rgba(232,0,18,.75); border-radius: 6px; display: grid; place-items: center; font: 700 9px Poppins, sans-serif; font-style: normal; letter-spacing: .3em; color: rgba(232,0,18,.85); }
-.rframe.ok .lz { display: none; } .rframe.lbl .lz { display: none; } .rframe.lbl::after { animation: lblsweep 1.6s ease-in-out infinite alternate; } @keyframes lblsweep { from { top: 10%; } to { top: 88%; } }
+.rframe.ok .lz { display: none; } .rframe.lbl .lz { display: none; } .rframe.lbl::after { top: 10%; animation: lblsweep 1.6s ease-in-out infinite alternate; } @keyframes lblsweep { from { transform: none; } to { transform: translateY(78%); } }
 .srlist { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
 .srlist button { display: grid; gap: 3px; padding: 6px; border-radius: 12px; border: 1px solid rgba(255,255,255,.12); background: rgba(255,255,255,.05); color: var(--fg); font: 700 11px/1.25 Poppins, sans-serif; text-align: left; cursor: pointer; }
 .srlist button:first-child { border-color: #63e29b; }
@@ -333,9 +333,11 @@ body.real #pill, body.real #fitBtn, body.real #hint { display: none !important; 
   linear-gradient(var(--c),var(--c)) 0 100%/22px 2px, linear-gradient(var(--c),var(--c)) 0 100%/2px 22px, linear-gradient(var(--c),var(--c)) 100% 100%/22px 2px, linear-gradient(var(--c),var(--c)) 100% 100%/2px 22px; background-repeat: no-repeat; }
 .rframe[hidden] { display: none; }
 .rframe.ok { --c: rgba(99,226,155,.9); }
-.rframe::after { content: ""; position: absolute; left: 8%; right: 8%; top: 4%; height: 2px; background: #e80012; box-shadow: 0 0 12px #e80012; animation: sweep 2.2s ease-in-out infinite; }
+/* 16 Dec 2026 (owner: "check the app for laggy components"): the scan line now MOVES (transform) instead of changing its top, so the phone
+   no longer re-lays-out the page 60 times a second over the live camera. The box is the frame's height; its top border is the line. */
+.rframe::after { content: ""; position: absolute; left: 8%; right: 8%; top: 4%; height: 100%; border-top: 2px solid #e80012; filter: drop-shadow(0 0 6px #e80012); pointer-events: none; will-change: transform; animation: rsweep 2.2s ease-in-out infinite; }
 .rframe.ok::after { display: none; }
-@keyframes sweep { 50% { top: 20%; } }
+@keyframes rsweep { 50% { transform: translateY(16%); } }
 .rframe span { position: absolute; left: 0; right: 0; bottom: -26px; text-align: center; font: 700 9px Poppins, sans-serif; letter-spacing: .16em; color: rgba(17,17,17,.8); text-transform: uppercase; }
 .info a.lk { display: flex; justify-content: space-between; padding: 8px 9px; border: 1px solid rgba(232,0,18,.3); border-radius: 3px; color: #111111; text-decoration: none; background: rgba(232,0,18,.05); font-size: 11px; }
 .info button.lk { all: unset; cursor: pointer; text-align: center; padding: 9px; border-radius: 3px; background: var(--c); color: #ffffff; font: 700 9px Poppins, sans-serif; letter-spacing: .12em; }
@@ -344,7 +346,7 @@ body.real #pill, body.real #fitBtn, body.real #hint { display: none !important; 
 :root { --red: #e80012; --ink: #111111; --gold: #e80012; }
 html, body { font-family: Poppins, system-ui, sans-serif; }
 .start, .vault, .vshow, .sheet, .info, .snapres, .fitbar, .glass { --fg: #111111; --muted: #6d7178; --line: rgba(0,0,0,.14); color: #111111; }
-.glass { background: rgba(255,255,255,.94); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); box-shadow: 0 6px 24px rgba(0,0,0,.22); }
+.glass { background: rgba(255,255,255,.95); -webkit-backdrop-filter: none; backdrop-filter: none; box-shadow: 0 6px 24px rgba(0,0,0,.22); }
 .brand { font: 900 20px/1 Poppins, sans-serif; letter-spacing: -.02em; text-transform: lowercase; color: #fff; text-shadow: 0 1px 8px rgba(0,0,0,.5); }
 .brand span { color: var(--red); text-shadow: none; }
 .btn { background: var(--red); color: #fff; font: 800 15px Poppins, sans-serif; }
@@ -729,7 +731,7 @@ if (!VISIT) BUILTIN = BUILTIN.filter((x) => x.grail);
 let dbBusy = 0;   // while the comps database is being checked, a slab without comps says "Checking…"
 const syncBuiltin = (async () => {   // the comps database is the source of truth: built-in slabs pick up the newest verified sales the Miner has added
   dbBusy++;
-  try { const idx = await (await fetch("db/index.json?t=" + Math.floor(Date.now() / 300000))).json(), by = {};
+  try { const idx = await (window.__cvIdxP = window.__cvIdxP || fetch("db/index.json?t=" + Math.floor(Date.now() / 300000)).then((r) => r.json())), by = {};   /* 16 Dec: one download and one read of the 1.4 MB card list, shared */
     (idx.cards || []).forEach((c) => Object.keys(c.c || {}).forEach((k) => (by[String(k).replace(/\D/g, "")] = c)));
     const nrm = (t) => " " + String(t || "").toUpperCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^A-Z0-9#/.]+/g, " ").replace(/\s+/g, " ").trim() + " ", hasW = (t, w) => { const q = nrm(w).trim(); if (!q) return false; if (t.includes(" " + q + " ")) return true; const pw = q.split(" ").filter((x) => x !== "OF" && x !== "THE" && x !== "AND"); if (pw.length < 2) return false; const tw = t.replace(/\//g, " ").trim().split(" "); return pw.every((x) => tw.indexOf(x) >= 0); };
     const byName = (name) => { const t = nrm(name); let hit = null, sc = -1; for (const c of idx.cards || []) if (c.m && c.m.length && c.m.every((w) => hasW(t, w)) && !(c.x || []).some((w) => hasW(t, w))) { const v = c.m.join("").length; if (v > sc) { sc = v; hit = c; } } return hit; };
@@ -1887,6 +1889,7 @@ const scanKey = (L) => L.cert ? "cert:" + L.cert : "card:" + toks(L.name).join("
 let dbIdx = null, dbAt = 0;
 async function dbIndex() {
   if (dbIdx && Date.now() - dbAt < 300000) return dbIdx;
+  if (!dbIdx && window.__cvIdxP) { try { const j = await window.__cvIdxP; if (j && j.cards) { dbIdx = j; dbAt = Date.now(); return dbIdx; } } catch (e) {} }   // 16 Dec: reuse the copy the page already read at start
   try { const j = await (await fetch("db/index.json?t=" + Math.floor(Date.now() / 300000))).json(); if (j && j.cards) { dbIdx = j; dbAt = Date.now(); } } catch (e) {}
   return dbIdx;
 }
@@ -3153,7 +3156,9 @@ function loop(now) {
   glow.material.opacity = 0.55 * cur.vis;
   if (mode === "hand") { slab.visible = false; drawPinned(onHand); if (realMode) { trackTick(now); autoScan(now); } } else quad.visible = false;
   frontMat.uniforms.time.value = backMat.uniforms.time.value = t;
-  renderer.render(scene, cam3);
+  // 16 Dec 2026 (owner: laggy): while nothing 3D is on screen (scanning a real slab, or no hand), the empty picture is drawn once, not 60 times a second
+  const drawn = slab.visible || quad.visible || glow.material.opacity > 0.004;
+  if (drawn || !loop.blank) { renderer.render(scene, cam3); loop.blank = !drawn; }
 }
 
 /* ---------- Camera switch + snap ---------- */

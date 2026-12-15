@@ -329,7 +329,7 @@ details summary { cursor: pointer; color: var(--spot); font-weight: 600; font-si
 /* ---------- Pointers: HUD tags from the slab (value, sales, pop, history, live). Tap the slab to hide them ---------- */
 .cvp { --c: #e80012; position: absolute; left: 0; top: 0; z-index: 4; min-width: 96px; max-width: 150px; padding: 6px 9px; border-radius: 3px; color: #e6fbff; text-align: left; cursor: pointer;
   background: linear-gradient(160deg, rgba(6,20,28,.8), rgba(3,9,14,.85)); border: 1px solid rgba(232,0,18,.45); box-shadow: 0 0 14px rgba(232,0,18,.2);
-  -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); font: 500 10px/1.25 ui-monospace, Menlo, monospace; opacity: 0; pointer-events: none; transition: opacity .35s; }
+  font: 500 10px/1.25 ui-monospace, Menlo, monospace; opacity: 0; pointer-events: none; transition: opacity .35s; }
 .cvp.on { opacity: 1; pointer-events: auto; }
 .cvp i { display: block; font: 700 8px/1.2 var(--f-body, sans-serif); font-style: normal; letter-spacing: .16em; text-transform: uppercase; color: var(--c); }
 .cvp b { display: block; margin-top: 2px; font: 700 15px/1.1 ui-monospace, Menlo, monospace; color: #fff; white-space: nowrap; }
@@ -3514,7 +3514,7 @@ function appHolo(f, grader) {
 /* the comps database is the source of truth: every slab with a cert picks up the newest verified sales the Miner has added */
 async function dbSync() {
   try {
-    const idx = await (await fetch("db/index.json?t=" + Math.floor(Date.now() / 300000))).json(), by = {};
+    const idx = await (window.__cvIdxP = window.__cvIdxP || fetch("db/index.json?t=" + Math.floor(Date.now() / 300000)).then((r) => r.json())), by = {};   /* 16 Dec: one read of the card list, shared */
     (idx.cards || []).forEach((c) => Object.keys(c.c || {}).forEach((k) => (by[String(k).replace(/\D/g, "")] = c)));
     const norm = (t) => " " + String(t || "").toUpperCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^A-Z0-9#/.]+/g, " ").replace(/\s+/g, " ").trim() + " ";
     const has = (t, w) => { const q = norm(w).trim(); if (!q) return false; if (t.includes(" " + q + " ")) return true; const pw = q.split(" ").filter((x) => x !== "OF" && x !== "THE" && x !== "AND"); if (pw.length < 2) return false; const tw = t.replace(/\//g, " ").trim().split(" "); return pw.every((x) => tw.indexOf(x) >= 0); };

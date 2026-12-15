@@ -124,7 +124,7 @@ let dbIdx = null;
 const norm = (t) => " " + String(t || "").toUpperCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^A-Z0-9#/.]+/g, " ").replace(/\s+/g, " ").trim() + " ";
 const hasW = (t, w) => { const q = norm(w).trim(); if (!q) return false; if (t.includes(" " + q + " ")) return true; const pw = q.split(" ").filter((x) => x !== "OF" && x !== "THE" && x !== "AND"); if (pw.length < 2) return false; const tw = t.replace(/\//g, " ").trim().split(" "); return pw.every((x) => tw.indexOf(x) >= 0); };
 async function dbCard(label, cert) {
-  if (!dbIdx) dbIdx = fetch("db/index.json?t=" + Math.floor(Date.now() / 300000)).then((r) => r.json()).catch(() => ({ cards: [] }));
+  if (!dbIdx) dbIdx = (window.__cvIdxP = window.__cvIdxP || fetch("db/index.json?t=" + Math.floor(Date.now() / 300000)).then((r) => r.json())).catch(() => ({ cards: [] }));   /* 16 Dec: shares the page's one read of the card list */
   const idx = await dbIdx, c0 = String(cert || "").replace(/\D/g, "");
   if (c0) { const byCert = (idx.cards || []).find((c) => Object.keys(c.c || {}).some((k) => String(k).replace(/\D/g, "") === c0)); if (byCert) return byCert; }
   const t = norm(label); let hit = null, sc = -1;
