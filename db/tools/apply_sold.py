@@ -27,11 +27,13 @@ for cid, new in by.items():
     f = f"db/cards/{cid}.json"
     if not os.path.exists(f): continue
     c = json.load(open(f)); old = c.get("sales") or []
-    have = {(str(s.get("d", ""))[:10], s.get("g"), int(s.get("usd") or 0)) for s in old}
+    # 16 Dec 05:20: COUNTED, not a set. A card can sell twice the same day at the same grade and price: both are kept, and saving
+    # the same batch again adds nothing (a set let the second of two identical sales in again)
+    have = collections.Counter((str(s.get("d", ""))[:10], s.get("g"), int(s.get("usd") or 0)) for s in old)
     fresh = []
-    for s in new:   # the same card can sell twice the same day at the same price: count them, don't merge them
+    for s in new:
         k = (s["d"], s["g"], s["usd"])
-        if k in have: have.discard(k); continue
+        if have[k] > 0: have[k] -= 1; continue
         fresh.append(s)
     if not fresh: continue
     allr = sorted(old + fresh, key=lambda s: str(s.get("d", "")), reverse=True)
