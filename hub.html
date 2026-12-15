@@ -640,6 +640,8 @@ html.kflock, html.kflock body { background: #f6f3ee; }
 .cwslide.col .cwslname { margin: 4px 0 0 !important; font: 800 40px/1 Poppins, sans-serif !important; } .cwslide.col .cwslhandle { display: block; margin: 4px 0 10px; font: 600 13px Poppins, sans-serif; opacity: .9; } .cwslide.col .cwslhead { margin: 0 0 6px; font: 700 18px/1.2 Poppins, sans-serif; }
 .kfname { position: absolute; left: 18px; bottom: 14px; z-index: 2; color: #fff; text-shadow: 0 2px 14px rgba(30,11,75,.55); } .kfname span { display: block; font: 900 46px/1 Poppins, sans-serif; letter-spacing: -.03em; } .kfname small { display: block; margin-top: 4px; font: 500 10px Poppins, sans-serif; letter-spacing: .22em; text-transform: uppercase; }
 .kfport.cut .kffr::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 38%; z-index: 1; background: linear-gradient(180deg, rgba(30,11,75,0), rgba(30,11,75,.6)); pointer-events: none; }
+.kfinl { display: flex; justify-content: center; gap: 30px; margin: 34px 0 38px; } .kfinl .kfslab { width: 62%; } .kfinl.two .kfslab { width: calc(50% - 15px); } .kfinl .kfslab figcaption { text-align: left; }
+.kfslab.plain img { aspect-ratio: auto; height: auto; }
 </style>
 <script src="config.js"></script><script src="modfilter.js"></script><script src="sync.js"></script><script src="gallery.js"></script><script src="market.js"></script><script src="plans.js"></script><script src="store.js"></script><script>window.CV_SOCIAL_MANUAL = true;</script><script src="social.js"></script>
 </head>
@@ -1934,16 +1936,17 @@ function renderRed(main) {   // Code Red: a weekly magazine. Cover with three pi
     const t = p.title || [p.headline || p.name]; const h = el("h2", "kfhead"); h.append(el("span", "", t[0])); if (t[1]) h.append(el("em", "", t[1])); pg.append(h);
     pg.append(el("p", "kfdek", p.dek || ""), el("p", "kfintro", p.intro || ""), el("hr", "kfrule"));
     const pull = (txt, who) => { const q = el("blockquote", "kfpull"); q.append(el("p", "", "“" + txt + "”")); if (who) q.append(el("small", "", who)); return q; };
-    const slabs = () => { if (!(p.slabs && p.slabs.length)) return null; const s = el("section", "kfcol"); s.append(el("small", "kfkick", "THE COLLECTION"), el("h3", "kfsec", "Kept, and let go")); const g = el("div", "kfslabs");
-      p.slabs.forEach((x, i) => { const c = el("figure", "kfslab"), u = colSrc(x.photo); if (u) { const im = el("img"); im.src = u; im.alt = x.name + ", " + x.grade; im.loading = "lazy"; im.addEventListener("error", () => im.remove()); c.append(im); }
-        const cap = el("figcaption"), top = el("div", "kfsn"); top.append(el("em", "", String(i + 1).padStart(2, "0")), el("small", "", (x.grade || "").toUpperCase())); cap.append(top, el("b", "", x.name), el("span", "", x.note || "")); c.append(cap); g.append(c); });
-      s.append(g); return s; };
+    const slabFig = (x, n) => { const c = el("figure", "kfslab" + (x.plain ? " plain" : "")), u = colSrc(x.photo); if (u) { const im = el("img"); im.src = u; im.alt = x.name + ", " + x.grade; im.loading = "lazy"; im.addEventListener("error", () => im.remove()); c.append(im); }
+      const cap = el("figcaption"), top = el("div", "kfsn"); top.append(el("em", "", String(n).padStart(2, "0")), el("small", "", (x.grade || "").toUpperCase())); cap.append(top, el("b", "", x.name), el("span", "", x.note || "")); c.append(cap); return c; };
+    const sl = (p.slabs || []).map((x, i) => ({ x, n: i + 1 }));
+    const inline = (i) => { const here = sl.filter((s) => s.x.after === i); if (!here.length) return null; const g = el("div", "kfinl" + (here.length > 1 ? " two" : "")); here.forEach((s) => g.append(slabFig(s.x, s.n))); return g; };   // each slab sits where the interview mentions it (owner, 15 Dec 2026)
+    const slabs = () => { const rest = sl.filter((s) => s.x.after == null); if (!rest.length) return null; const s = el("section", "kfcol"); s.append(el("small", "kfkick", "THE COLLECTION"), el("h3", "kfsec", "Kept, and let go")); const g = el("div", "kfslabs"); rest.forEach((r) => g.append(slabFig(r.x, r.n))); s.append(g); return s; };
     const body = el("div", "kfbody"); let first = true;
-    (p.qa || []).forEach((x, i) => { const qa = el("section", "kfqa"); qa.append(el("h4", "", x.q)); x.a.forEach((tx, k) => { const pp = el("p", first ? "kfdc" : "", tx); first = false; qa.append(pp); if (k === 0 && x.list) { const ul = el("ul"); x.list.forEach((li) => ul.append(el("li", "", li))); qa.append(ul); } }); body.append(qa);
+    (p.qa || []).forEach((x, i) => { const qa = el("section", "kfqa"); qa.append(el("h4", "", x.q)); x.a.forEach((tx, k) => { const pp = el("p", first ? "kfdc" : "", tx); first = false; qa.append(pp); if (k === 0 && x.list) { const ul = el("ul"); x.list.forEach((li) => ul.append(el("li", "", li))); qa.append(ul); } }); body.append(qa); { const fg0 = inline(i); if (fg0) body.append(fg0); }
       (p.pulls || []).filter((q) => q.after === i).forEach((q) => body.append(pull(q.text)));
       if (p.quote && i === (p.quote_after != null ? p.quote_after : 4)) body.append(pull(p.quote, p.name.toUpperCase() + ", " + (p.shop || "").toUpperCase()));
-      if (i === 3) { const s = slabs(); if (s) body.append(s); } });
-    if ((p.qa || []).length <= 3) { const s = slabs(); if (s) body.append(s); }
+      });
+    { const s = slabs(); if (s) body.append(s); }
     pg.append(body);
     const end = el("div", "kfend"); end.append(el("em", "", "Thank you, " + p.name + "."), el("span", "", "Follow " + (p.handle ? "@" + p.handle : p.name) + " to see more from the collection.")); pg.append(end);
     w.append(back, pg); scrollTo(0, 0); };

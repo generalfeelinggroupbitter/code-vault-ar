@@ -1,5 +1,5 @@
 {
- "note": "Collector of the week (owner, 15 Dec 2026). Newest date first is shown; posts with a future date wait. Photos: a file name in db/collectors/ or an https link. The post page is laid out like a Kinfolk magazine feature: title (two lines, second in italics), dek, cutout (the collector cut out of his photo, shown in a purple frame) and caption, the interview with pull quotes (\"pulls\": after which question), then the slabs. Slab pictures are all made the same way: the slab's card and grading label straightened from a photo, the cert number and barcode blanked out, set in one standard case, 440 x 683.",
+ "note": "Collector of the week (owner, 15 Dec 2026). Newest date first is shown; posts with a future date wait. Photos: a file name in db/collectors/ or an https link. The post page is laid out like a Kinfolk magazine feature: title (two lines, second in italics), dek, cutout (the collector cut out of his photo, shown in a purple frame) and caption, the interview with pull quotes (\"pulls\": after which question), then the slabs. Slab pictures are all made the same way: the slab's card and grading label straightened from a photo, the cert number and barcode blanked out, set in one standard case, 440 x 683. Each slab has \"after\": the question it is shown under, so the picture sits where the text mentions it (two slabs under the same question show side by side); slabs without \"after\" go at the end. \"plain\": true shows the picture as it is (square photo), not in the slab frame.",
  "posts": [
   {
    "id": "bmc-collects",
@@ -16,32 +16,38 @@
     {
      "name": "Aquapolis Slowking",
      "grade": "PSA 8",
-     "note": "Never for sale. Bought raw at his first show",
-     "photo": "bmc-slowking-v3.webp"
+     "note": "Never for sale. Bought raw at his first show, and it's his Instagram profile picture",
+     "photo": "bmc-slowking-pfp.webp",
+     "after": 1,
+     "plain": true
     },
     {
      "name": "Ishihara GX",
      "grade": "CGC 7.5",
      "note": "\"Big Ishi\" leads the team, and it's his fire drill grab",
-     "photo": "bmc-ishihara-gx-v4.webp"
+     "photo": "bmc-ishihara-gx-v4.webp",
+     "after": 2
     },
     {
      "name": "No. 3 Trainer, 2007 Worlds",
      "grade": "CGC 8 · Pop 1",
      "note": "Pop 1 across all grading companies",
-     "photo": "bmc-no3-trainer-2007-v4.webp"
+     "photo": "bmc-no3-trainer-2007-v4.webp",
+     "after": 3
     },
     {
      "name": "Ash-Greninja EX, TV lottery",
-     "grade": "CGC 10",
+     "grade": "Pop 1",
      "note": "The other centrepiece",
-     "photo": "bmc-ash-greninja-v3.webp"
+     "photo": "bmc-ash-greninja-card.webp",
+     "after": 3
     },
     {
      "name": "Design Contest Arceus",
      "grade": "PSA 10",
      "note": "Sold, and still missed. \"I wasn't expecting it to sell so fast\"",
-     "photo": "bmc-arceus-design-contest-v3.webp"
+     "photo": "bmc-arceus-design-contest-v3.webp",
+     "after": 4
     }
    ],
    "qa": [
