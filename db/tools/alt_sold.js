@@ -38,6 +38,12 @@
   const house = (h) => /fanatics|pwcc/i.test(h) ? "PWCC/Fanatics Collect" : /^ebay/i.test(h) ? "eBay" : /goldin/i.test(h) ? "Goldin" : /heritage/i.test(h) ? "Heritage" : /cardhobby/i.test(h) ? "CardHobby" : /^alt/i.test(h) ? "Alt" : (h || "Alt");
   const TYPE = { AUCTION: "auction", BEST_OFFER: "best offer", BUY_NOW: "buy now", FIXED_PRICE: "fixed price" };
   const M = () => window.cvMachine && window.cvMachine._match;
+  // 16 Dec 04:25: our year and Alt's year differ for some real matches (Skyridge 2002/2003, Japanese Gym 1998/2000). Then the sale is kept
+  // only if EVERY word of our card id is in its name (numbers without leading zeros): Skyridge Starmie H28 passes, a Base Set 2 Charizard
+  // (no "set", no "unlimited") does not pass for our Base Set Unlimited Charizard.
+  const z = (w) => /^[a-z]*\d+[a-z]*$/.test(w) ? w.replace(/^([a-z]*)0+(?=\d)/, "$1") : w;
+  const full = (name, cid) => { const W = " " + String(name).toLowerCase().replace(/[^a-z0-9]+/g, " ").split(" ").map(z).join(" ") + " ";
+    return cid.split("-").filter((w) => w.length > 1).every((w) => W.includes(" " + z(w) + " ")); };
   const one = (d) => {
     if (!d || !d.id || S.seen.has(d.id)) return; S.seen.add(d.id); S.rows++;
     const co = d.gradingCompany, n = parseFloat(d.grade), usd = Math.round(+d.price);
@@ -47,7 +53,7 @@
       const up = String(d.name || "").toUpperCase(), yr = (String(d.name || "").match(/^(19|20)\d\d/) || [""])[0];
       // 16 Dec 04:00: two safety checks so a sale of a DIFFERENT printing is never saved on our card (Base Set 2, Celebrations, Evolutions
       // reprints carry the same number and Pokemon): the year must be the card's year, and none of the card's NOT words may be in the name
-      const hit = cands.filter((cid) => M()(d.name, cid, S.names[cid]) && !S.not[cid].some((w) => up.includes(w)) && (!yr || !S.year[cid] || yr === S.year[cid] || (S.yearOff = (S.yearOff || 0) + 1, S.yearLog = (S.yearLog || []).concat(S.yearLog && S.yearLog.length >= 60 ? [] : [d.name + " =/= " + cid]), false)));
+      const hit = cands.filter((cid) => M()(d.name, cid, S.names[cid]) && !S.not[cid].some((w) => up.includes(w)) && (!yr || !S.year[cid] || yr === S.year[cid] || full(d.name, cid) || (S.yearOff = (S.yearOff || 0) + 1, S.yearLog = (S.yearLog || []).concat(S.yearLog && S.yearLog.length >= 60 ? [] : [d.name + " =/= " + cid]), false)));
       if (hit.length > 1) {   // two of our cards fit: the one whose id words are MOST present in the sale name wins (Base Set 2 over Base Set,
         // 1st Edition over unlimited, Celebrations over the original); a true tie is not saved
         const W = " " + String(d.name).toLowerCase().replace(/[^a-z0-9]+/g, " ") + " ";
