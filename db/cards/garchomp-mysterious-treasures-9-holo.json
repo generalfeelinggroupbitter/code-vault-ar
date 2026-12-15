@@ -17,6 +17,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-13",
+   "g": "CGC 8.5",
+   "usd": 90,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-12-08",
    "g": "PSA 8",
    "usd": 400,
@@ -468,7 +474,7 @@
  "sources": [
   "https://alt.xyz/itm/c9fe9cc9-e1a1-415f-ba19-ad38481ad56c/sold"
  ],
- "asOf": "2026-12-11",
+ "asOf": "2026-12-16",
  "flags": [
   "PSA 8 sale of $54 on 2026-09-20 is far from the usual $304 (left out of the price)",
   "PSA 8 sale of $54 on 2026-09-20 is far from the usual $304 (left out of the price)"

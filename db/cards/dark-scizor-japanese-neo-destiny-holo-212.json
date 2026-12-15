@@ -23,8 +23,14 @@
   "Heritage",
   "eBay"
  ],
- "asOf": "2026-12-10",
+ "asOf": "2026-12-16",
  "sales": [
+  {
+   "d": "2026-12-13",
+   "g": "PSA 8",
+   "usd": 99,
+   "v": "Alt-reported Goldin (auction)"
+  },
   {
    "d": "2026-12-06",
    "g": "PSA 8",
@@ -450,12 +456,6 @@
    "g": "PSA 8",
    "usd": 46,
    "v": "Alt-reported eBay (auction)"
-  },
-  {
-   "d": "2026-07-15",
-   "g": "PSA 8",
-   "usd": 75,
-   "v": "Alt-reported eBay (best offer)"
   },
   {
    "d": "2026-07-15",

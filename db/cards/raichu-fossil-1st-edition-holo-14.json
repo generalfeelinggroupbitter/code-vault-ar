@@ -38,6 +38,24 @@
    "v": "Alt-reported eBay (auction)"
   },
   {
+   "d": "2026-12-13",
+   "g": "PSA 5",
+   "usd": 89,
+   "v": "Alt-reported Goldin (auction)"
+  },
+  {
+   "d": "2026-12-13",
+   "g": "PSA 8",
+   "usd": 221,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-12-13",
+   "g": "PSA 9",
+   "usd": 370,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-12-03",
    "g": "PSA 9",
    "usd": 405,
@@ -467,12 +485,6 @@
    "d": "2026-10-22",
    "g": "PSA 10",
    "usd": 10800,
-   "v": "Alt-reported Alt (auction)"
-  },
-  {
-   "d": "2026-10-22",
-   "g": "PSA 8",
-   "usd": 253,
    "v": "Alt-reported Alt (auction)"
   },
   {

@@ -23,6 +23,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-13",
+   "g": "PSA 9",
+   "usd": 1464,
+   "v": "Alt-reported Goldin (auction)"
+  },
+  {
    "d": "2026-12-03",
    "g": "PSA 5",
    "usd": 991,
@@ -108,7 +114,7 @@
   "Heritage",
   "eBay"
  ],
- "asOf": "2026-12-09",
+ "asOf": "2026-12-16",
  "why": "set",
  "story": [
   [

@@ -29,6 +29,12 @@
  ],
  "sales": [
   {
+   "d": "2026-12-13",
+   "g": "PSA 8",
+   "usd": 204,
+   "v": "Alt-reported Goldin (auction)"
+  },
+  {
    "d": "2026-12-10",
    "g": "PSA 6",
    "usd": 74,
@@ -401,7 +407,7 @@
    "v": "Alt-reported eBay (best offer)"
   }
  ],
- "asOf": "2026-12-12",
+ "asOf": "2026-12-16",
  "pop": [
   [
    "PSA 10",

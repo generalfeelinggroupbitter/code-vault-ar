@@ -10,6 +10,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-13",
+   "g": "PSA 8",
+   "usd": 530,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-11-24",
    "g": "BGS 8.5",
    "usd": 338,
@@ -40,7 +46,7 @@
   "Heritage",
   "https://alt.xyz/itm/4dc10b66-c73e-407b-a190-597822c30670/sold"
  ],
- "asOf": "2026-12-11",
+ "asOf": "2026-12-16",
  "noSales": [],
  "pop": [
   [

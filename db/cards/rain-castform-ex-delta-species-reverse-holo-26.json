@@ -17,6 +17,18 @@
  ],
  "sales": [
   {
+   "d": "2026-12-13",
+   "g": "PSA 9",
+   "usd": 218,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-12-13",
+   "g": "PSA 8",
+   "usd": 92,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-11-23",
    "g": "CGC 8",
    "usd": 50,
@@ -258,7 +270,7 @@
   "eBay",
   "https://alt.xyz/itm/6147821f-9dcb-4d23-bce4-6142c4c4e973/sold"
  ],
- "asOf": "2026-12-11",
+ "asOf": "2026-12-16",
  "certs": {},
  "pop": [
   [

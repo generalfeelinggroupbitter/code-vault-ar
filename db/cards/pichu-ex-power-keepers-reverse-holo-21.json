@@ -30,8 +30,14 @@
   "eBay",
   "Fanatics"
  ],
- "asOf": "2026-12-10",
+ "asOf": "2026-12-16",
  "sales": [
+  {
+   "d": "2026-12-13",
+   "g": "PSA 4",
+   "usd": 115,
+   "v": "Alt-reported eBay (best offer)"
+  },
   {
    "d": "2026-12-06",
    "g": "PSA 7",

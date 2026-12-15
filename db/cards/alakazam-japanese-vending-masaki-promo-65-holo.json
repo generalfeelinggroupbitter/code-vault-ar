@@ -29,6 +29,12 @@
    "v": "Alt-reported eBay (best offer)"
   },
   {
+   "d": "2026-12-13",
+   "g": "PSA 6",
+   "usd": 1858,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-12-06",
    "g": "PSA 6",
    "usd": 1400,
@@ -609,12 +615,6 @@
    "g": "PSA 4",
    "usd": 744,
    "v": "Alt-reported eBay (best offer)"
-  },
-  {
-   "d": "2026-05-14",
-   "g": "PSA 6",
-   "usd": 1026,
-   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-05-11",

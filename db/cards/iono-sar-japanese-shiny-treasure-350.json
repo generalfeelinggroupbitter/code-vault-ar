@@ -15,6 +15,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-13",
+   "g": "CGC 9",
+   "usd": 24,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-12-09",
    "g": "PSA 10",
    "usd": 95,
@@ -372,7 +378,7 @@
  "sources": [
   "https://alt.xyz/itm/2a07d84a-f72e-4bee-9d9f-44710220a3bc/sold"
  ],
- "asOf": "2026-12-12",
+ "asOf": "2026-12-16",
  "note": "PSA 10 $451 Goldin 2024-04-14 is more than 2x the Dec 2026 Fanatics PSA 10 $87 (older auction, lot page not checked).",
  "story": [
   [

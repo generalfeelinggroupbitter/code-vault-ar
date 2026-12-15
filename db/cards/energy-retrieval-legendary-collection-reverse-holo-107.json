@@ -25,6 +25,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-13",
+   "g": "PSA 8",
+   "usd": 163,
+   "v": "Alt-reported Goldin (auction)"
+  },
+  {
    "d": "2026-11-29",
    "g": "CGC 8",
    "usd": 89,
@@ -536,7 +542,7 @@
   "Goldin",
   "https://alt.xyz/itm/79ea811f-fda6-42a5-8402-6138e53f74a7/sold"
  ],
- "asOf": "2026-12-10",
+ "asOf": "2026-12-16",
  "why": "set",
  "lang": "en",
  "searched": [

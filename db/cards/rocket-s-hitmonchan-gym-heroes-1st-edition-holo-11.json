@@ -26,6 +26,30 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-13",
+   "g": "PSA 8",
+   "usd": 305,
+   "v": "Alt-reported Goldin (auction)"
+  },
+  {
+   "d": "2026-12-13",
+   "g": "PSA 9",
+   "usd": 281,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-12-13",
+   "g": "PSA 9",
+   "usd": 315,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-12-13",
+   "g": "PSA 7",
+   "usd": 105,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-12-08",
    "g": "PSA 7",
    "usd": 125,
@@ -356,18 +380,6 @@
    "v": "Alt-reported eBay (best offer)"
   },
   {
-   "d": "2026-10-13",
-   "g": "PSA 9",
-   "usd": 549,
-   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
-  },
-  {
-   "d": "2026-10-12",
-   "g": "PSA 9",
-   "usd": 725,
-   "v": "Alt-reported eBay (auction)"
-  },
-  {
    "d": "2026-10-11",
    "g": "BGS 9.5",
    "usd": 1008,
@@ -455,12 +467,6 @@
    "d": "2026-09-27",
    "g": "PSA 8",
    "usd": 222,
-   "v": "Alt-reported eBay (auction)"
-  },
-  {
-   "d": "2026-09-27",
-   "g": "PSA 8",
-   "usd": 180,
    "v": "Alt-reported eBay (auction)"
   },
   {
@@ -908,7 +914,7 @@
   "Fanatics",
   "https://alt.xyz/itm/4316868a-181b-4b19-a415-ae830888b4b3/sold"
  ],
- "asOf": "2026-12-09",
+ "asOf": "2026-12-16",
  "why": "set",
  "lang": "en",
  "searched": [

@@ -16,6 +16,18 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-13",
+   "g": "PSA 8",
+   "usd": 2563,
+   "v": "Alt-reported Goldin (auction)"
+  },
+  {
+   "d": "2026-12-13",
+   "g": "PSA 3",
+   "usd": 860,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-12-06",
    "g": "PSA 8",
    "usd": 3150,
@@ -1174,7 +1186,7 @@
   "Heritage",
   "eBay"
  ],
- "asOf": "2026-12-11",
+ "asOf": "2026-12-16",
  "note": "High-price notes: PSA 10 $65,000 on 2026-10-17 is more than 2x the next-lower sale ($3,000), lot page not checked. PSA 9 $4,000 on 2026-05-10 is more than 2x the next-lower sale ($750), lot page not checked. PSA 2: the $1,050 (3 Jul 2026, 46-bid auction) is more than 2x the $180 (Oct 2024); kept, lot page not checked.",
  "pop": [
   [

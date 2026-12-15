@@ -25,6 +25,18 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-13",
+   "g": "PSA 8",
+   "usd": 2100,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-12-13",
+   "g": "PSA 9",
+   "usd": 2718,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-12-05",
    "g": "CGC 10",
    "usd": 5000,
@@ -487,12 +499,6 @@
    "v": "Alt-reported eBay (best offer)"
   },
   {
-   "d": "2026-06-15",
-   "g": "PSA 8",
-   "usd": 1409,
-   "v": "Alt-reported eBay (auction)"
-  },
-  {
    "d": "2026-06-14",
    "g": "PSA 6",
    "usd": 1099,
@@ -704,7 +710,7 @@
   "Goldin",
   "https://alt.xyz/itm/8d0fea63-da83-476e-8c44-0ace6da32dd0/sold"
  ],
- "asOf": "2026-12-09",
+ "asOf": "2026-12-16",
  "why": "set",
  "lang": "en",
  "searched": [
