@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 311303 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 311332 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -53625,10 +53625,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-12-13 at $67
 
 ## 2008 Pokémon Diamond and Pearl Stormfront Reverse Holo Infernape #3
-`infernape-stormfront-reverse-holo-3` · checked 2026-12-16 · -
+`infernape-stormfront-reverse-holo-3` · checked 2026-12-16 · https://alt.xyz/itm/52173d51-0080-4a89-a931-1a39b16c15b4/sold
 
-- **PSA 10**: 1 sale, newest 2026-09-20 at $9,300
-- **CGC 9**: 1 sale, newest 2026-11-02 at $135
+- **PSA 10**: 3 sales, newest 2026-09-20 at $9,300
+- **PSA 9**: 3 sales, newest 2023-11-25 at $16
+- **PSA 8**: 4 sales, newest 2025-07-14 at $35
+- **PSA 7**: 1 sale, newest 2026-11-22 at $38
+- **PSA 6**: 1 sale, newest 2026-10-11 at $30
+- **CGC 9**: 5 sales, newest 2026-11-02 at $135
+- **CGC 6.5**: 2 sales, newest 2026-09-03 at $18
 
 ## 2008 Pokémon Diamond and Pearl Stormfront Reverse Holo Larvitar #63
 `larvitar-stormfront-reverse-holo-63` · checked 2026-12-16 · -
@@ -55550,11 +55555,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-11-11 at $191
 
 ## 2008 Pokémon TCG Diamond & Pearl Mysterious Treasures Promo Burger King Collection Happiny #52
-`happiny-mysterious-treasures-promo-52` · checked 2026-12-16 · -
+`happiny-mysterious-treasures-promo-52` · checked 2026-12-16 · https://alt.xyz/itm/d086e9c7-e76e-4c80-8c6d-5d0e42f19075/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-08 at $9,900
+- **PSA 10**: 3 sales, newest 2026-11-08 at $9,900
+- **PSA 9**: 2 sales, newest 2026-06-29 at $185
+- **PSA 8**: 3 sales, newest 2026-07-13 at $100
+- **PSA 6**: 2 sales, newest 2026-09-17 at $51
 - **PSA 5**: 1 sale, newest 2026-10-08 at $100
+- **PSA 2**: 1 sale, newest 2025-08-26 at $18
 - **CGC 8**: 2 sales, newest 2026-12-12 at $110
+- **CGC 3**: 1 sale, newest 2026-11-06 at $10
+- **CGC 6**: 1 sale, newest 2025-02-16 at $7
 
 ## 2008 Pokémon TCG Diamond and Pearl Temple of Anger Unlimited Japanese Mamoswine #278
 `mamoswine-japanese-temple-of-anger-278` · checked 2026-12-16 · -
