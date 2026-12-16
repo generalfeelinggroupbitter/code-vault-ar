@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 320855 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 320921 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -53898,10 +53898,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 2 sales, newest 2026-09-12 at $102
 
 ## 2008 Pokémon Diamond and Pearl Majestic Dawn Reverse Holo Moltres #10
-`moltres-majestic-dawn-reverse-holo-10` · checked 2026-12-16 · -
+`moltres-majestic-dawn-reverse-holo-10` · checked 2026-12-16 · https://alt.xyz/itm/5684784c-b914-4adc-9f53-f47968891c62/sold
 
-- **PSA 9**: 1 sale, newest 2026-11-29 at $490
-- **BGS 8**: 1 sale, newest 2026-11-19 at $70
+- **PSA 10**: 1 sale, newest 2023-08-09 at $195
+- **PSA 9**: 12 sales, newest 2026-11-29 at $490
+- **PSA 8**: 3 sales, newest 2026-03-29 at $26
+- **PSA 7**: 3 sales, newest 2026-03-07 at $40
+- **PSA 6**: 2 sales, newest 2026-06-26 at $29
+- **BGS 8**: 2 sales, newest 2026-11-19 at $70
 
 ## 2008 Pokémon Diamond and Pearl Majestic Dawn Reverse Holo Monferno #41
 `monferno-majestic-dawn-reverse-holo-41` · checked 2026-12-16 · https://alt.xyz/itm/0cba9460-36f8-4e3f-bd68-415b73850e56/sold
@@ -54798,10 +54802,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-10-13 at $75
 
 ## 2008 Pokémon Galactic's Conquest Japanese 1st Edition Weavile G #61
-`weavile-g-japanese-galactics-conquest-1st-edition-61` · checked 2026-12-16 · -
+`weavile-g-japanese-galactics-conquest-1st-edition-61` · checked 2026-12-16 · https://alt.xyz/itm/b65e3b05-5108-4efa-a8e2-f33bf942f561/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-02 at $480
-- **PSA 9**: 3 sales, newest 2026-11-10 at $55
+- **PSA 10**: 16 sales, newest 2026-12-15 at $225
+- **PSA 9**: 13 sales, newest 2026-11-10 at $55
+- **PSA 8**: 1 sale, newest 2024-01-26 at $13
+- **PSA 7**: 1 sale, newest 2024-06-28 at $14
+- **PSA 5**: 1 sale, newest 2024-07-08 at $23
+- **PSA 1**: 1 sale, newest 2026-12-06 at $31
+- **CGC 10**: 3 sales, newest 2026-12-14 at $10
+- **CGC 9.5**: 1 sale, newest 2026-11-05 at $24
+- **CGC 9**: 5 sales, newest 2026-09-16 at $16
+- **BGS 9.5**: 1 sale, newest 2025-02-19 at $51
+- **BGS 9**: 1 sale, newest 2025-08-16 at $12
+- **BGS 8.5**: 1 sale, newest 2023-10-10 at $9
+- **CGC 3.5**: 1 sale, newest 2026-08-02 at $6
+- **CGC 4.5**: 2 sales, newest 2026-10-02 at $10
+- **CGC 6**: 1 sale, newest 2026-08-02 at $7
+- **CGC 7.5**: 1 sale, newest 2026-09-06 at $12
+- **CGC Pristine 10**: 1 sale, newest 2025-09-04 at $65
 
 ## 2008 Pokémon Galactic's Conquest Japanese Holo Palkia G #32
 `palkia-g-japanese-galactics-conquest-holo-32` · checked 2026-12-16 · -
