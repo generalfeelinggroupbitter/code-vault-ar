@@ -588,3 +588,7 @@ duskull-stormfront-reverse-holo-sh2 | PSA 9 | $87 | 2023-12-23 | Alt-reported eB
 duskull-stormfront-reverse-holo-sh2 | PSA 6 | $10 | 2023-11-12 | Alt-reported eBay (auction) | grade median $46 | OPEN
 duskull-stormfront-reverse-holo-sh2 | PSA 7 | $20 | 2023-10-21 | Alt-reported eBay (best offer) | grade median $106 | OPEN
 duskull-stormfront-reverse-holo-sh2 | PSA 7 | $21 | 2023-10-01 | Alt-reported eBay (auction) | grade median $106 | OPEN
+giratina-legends-awakened-holo-4 | CGC 9 | $34 | 2024-09-30 | Alt-reported eBay (auction) | grade median $164 | OPEN
+giratina-legends-awakened-holo-4 | PSA 9 | $20 | 2023-12-03 | Alt-reported eBay (auction) | grade median $80 | OPEN
+lapras-great-encounters-reverse-holo-21 | CGC Pristine 10 | $435 | 2026-05-28 | Alt-reported eBay (best offer) | grade median $2,300 | OPEN
+lapras-great-encounters-reverse-holo-21 | PSA 10 | $96 | 2023-06-08 | Alt-reported Goldin (auction) | grade median $500 | OPEN

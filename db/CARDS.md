@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 312754 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 312854 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -52116,11 +52116,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-18 at $1,331
 
 ## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Lapras #21
-`lapras-great-encounters-reverse-holo-21` · checked 2026-12-16 · -
+`lapras-great-encounters-reverse-holo-21` · checked 2026-12-16 · https://alt.xyz/itm/76329d33-48fb-4ba8-91d0-e5d2c74159d6/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-22 at $4,560
+- **PSA 10**: 5 sales, newest 2026-11-22 at $4,560
+- **PSA 9**: 1 sale, newest 2023-02-26 at $43
+- **PSA 7**: 2 sales, newest 2025-05-30 at $22
+- **PSA 5**: 1 sale, newest 2025-05-31 at $16
+- **CGC 10**: 1 sale, newest 2024-06-23 at $62
+- **CGC 9.5**: 2 sales, newest 2026-03-26 at $50
+- **CGC 9**: 2 sales, newest 2025-07-24 at $68
 - **CGC 8.5**: 1 sale, newest 2026-12-06 at $98
 - **CGC 8**: 2 sales, newest 2026-11-25 at $56
+- **CGC Pristine 10**: 4 sales, newest 2026-11-15 at $3,600
 
 ## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Latias #22
 `latias-great-encounters-reverse-holo-22` · checked 2026-12-16 · https://alt.xyz/itm/39a23ed3-51f6-4097-a71b-b7caf93f759b/sold
@@ -52488,17 +52495,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2024-05-12 at $19
 
 ## 2008 Pokémon Diamond and Pearl Legends Awakened Holo Giratina #4
-`giratina-legends-awakened-holo-4` · checked 2026-12-16 · -
+`giratina-legends-awakened-holo-4` · checked 2026-12-16 · https://alt.xyz/itm/f36f7e19-5bf4-4b32-9c97-fd21ebd5c8e1/sold
 
-- **PSA 9**: 4 sales, newest 2026-11-04 at $3,300
-- **PSA 8**: 10 sales, newest 2026-12-03 at $277
-- **PSA 7**: 2 sales, newest 2026-11-25 at $136
-- **PSA 6**: 1 sale, newest 2026-12-11 at $150
-- **CGC 9**: 4 sales, newest 2026-11-19 at $374
-- **CGC 8.5**: 3 sales, newest 2026-10-14 at $243
-- **BGS 9**: 1 sale, newest 2026-09-20 at $795
-- **CGC 6.5**: 1 sale, newest 2026-11-13 at $97
+- **PSA 10**: 4 sales, newest 2026-06-01 at $11,400
+- **PSA 9**: 16 sales, newest 2026-11-04 at $3,300
+- **PSA 8**: 16 sales, newest 2026-12-03 at $289
+- **PSA 7**: 16 sales, newest 2026-11-25 at $136
+- **PSA 6**: 9 sales, newest 2026-12-11 at $150
+- **PSA 5**: 5 sales, newest 2026-08-28 at $29
+- **PSA 1**: 1 sale, newest 2024-08-17 at $21
+- **CGC 10**: 4 sales, newest 2026-07-05 at $1,075
+- **CGC 9.5**: 1 sale, newest 2025-09-07 at $66
+- **CGC 9**: 14 sales, newest 2026-11-19 at $374
+- **CGC 8.5**: 10 sales, newest 2026-10-14 at $243
+- **CGC 8**: 6 sales, newest 2026-05-08 at $67
+- **BGS 9**: 2 sales, newest 2026-09-20 at $795
+- **BGS 8.5**: 1 sale, newest 2026-01-22 at $51
+- **CGC 6.5**: 2 sales, newest 2026-11-13 at $97
+- **CGC Authentic**: 1 sale, newest 2026-06-28 at $31
+- **PSA 8.5**: 1 sale, newest 2021-07-20 at $119
 - **SGC 8.5**: 1 sale, newest 2026-11-03 at $86
+- **SGC 9.5**: 1 sale, newest 2022-01-16 at $37
 
 ## 2008 Pokémon Diamond and Pearl Legends Awakened Holo Gliscor #5
 `gliscor-legends-awakened-holo-5` · checked 2026-12-16 · -
