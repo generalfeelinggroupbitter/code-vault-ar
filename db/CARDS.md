@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 329823 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 330027 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -61732,23 +61732,37 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2025-08-04 at $14
 
 ## 2009 Pokémon Platinum Supreme Victors Holo Articuno #148
-`articuno-platinum-supreme-victors-holo-148` · checked 2026-12-16 · -
+`articuno-platinum-supreme-victors-holo-148` · checked 2026-12-17 · https://alt.xyz/itm/f00af922-b567-4d18-851b-7aea4e321047/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-15 at $22,800
-- **PSA 9**: 6 sales, newest 2026-11-19 at $1,469
-- **PSA 8**: 11 sales, newest 2026-12-13 at $617
-- **PSA 7**: 10 sales, newest 2026-11-19 at $501
-- **PSA 6**: 8 sales, newest 2026-12-08 at $410
-- **PSA 5**: 1 sale, newest 2026-10-07 at $204
-- **CGC 10**: 1 sale, newest 2026-10-18 at $5,760
-- **CGC 8.5**: 5 sales, newest 2026-10-05 at $699
-- **CGC 8**: 2 sales, newest 2026-10-18 at $552
-- **CGC 7**: 1 sale, newest 2026-10-15 at $390
-- **BGS 9**: 2 sales, newest 2026-11-16 at $979
+- **PSA 10**: 15 sales, newest 2026-11-15 at $22,800
+- **PSA 9**: 16 sales, newest 2026-11-19 at $1,469
+- **PSA 8**: 16 sales, newest 2026-12-13 at $617
+- **PSA 7**: 15 sales, newest 2026-11-19 at $501
+- **PSA 6**: 16 sales, newest 2026-12-08 at $410
+- **PSA 5**: 15 sales, newest 2026-10-07 at $204
+- **PSA 4**: 7 sales, newest 2026-11-20 at $180
+- **PSA 2**: 2 sales, newest 2026-03-03 at $83
+- **PSA 1**: 2 sales, newest 2026-03-05 at $83
+- **CGC 10**: 2 sales, newest 2026-10-18 at $5,760
+- **CGC 9.5**: 1 sale, newest 2025-06-09 at $460
+- **CGC 9**: 12 sales, newest 2026-04-12 at $623
+- **CGC 8.5**: 15 sales, newest 2026-10-05 at $699
+- **CGC 8**: 12 sales, newest 2026-10-18 at $552
+- **CGC 7**: 3 sales, newest 2026-10-15 at $390
+- **BGS 9**: 9 sales, newest 2026-11-16 at $979
+- **BGS 8.5**: 4 sales, newest 2025-07-24 at $215
+- **BGS 8**: 4 sales, newest 2025-10-12 at $210
 - **BGS 7.5**: 1 sale, newest 2026-11-08 at $348
-- **CGC 6**: 1 sale, newest 2026-11-03 at $282
-- **CGC 7.5**: 1 sale, newest 2026-12-06 at $400
-- **PSA 8.5**: 1 sale, newest 2026-09-30 at $1,300
+- **CGC 4**: 1 sale, newest 2026-10-21 at $135
+- **CGC 4.5**: 1 sale, newest 2026-11-06 at $140
+- **CGC 5**: 2 sales, newest 2026-12-08 at $160
+- **CGC 5.5**: 1 sale, newest 2024-05-20 at $34
+- **CGC 6**: 5 sales, newest 2026-11-03 at $282
+- **CGC 6.5**: 1 sale, newest 2026-06-28 at $186
+- **CGC 7.5**: 8 sales, newest 2026-12-06 at $400
+- **PSA 8.5**: 3 sales, newest 2026-09-30 at $1,300
+- **PSA Authentic**: 1 sale, newest 2023-09-24 at $323
+- **SGC 9**: 1 sale, newest 2024-08-14 at $120
 
 ## 2009 Pokémon Platinum Supreme Victors Holo Blaziken Fb #2
 `blaziken-fb-platinum-supreme-victors-holo-2` · checked 2026-12-16 · -
@@ -62412,19 +62426,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 7**: 1 sale, newest 2026-11-07 at $305
 
 ## 2009 Pokémon Rumble Starmie #5
-`starmie-rumble-5` · checked 2026-12-16 · -
+`starmie-rumble-5` · checked 2026-12-17 · https://alt.xyz/itm/fcc2b505-9b1f-482d-b57b-42c26af80726/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-08 at $15,600
-- **PSA 9**: 5 sales, newest 2026-11-29 at $492
-- **PSA 8**: 9 sales, newest 2026-11-25 at $228
-- **PSA 7**: 5 sales, newest 2026-11-22 at $203
-- **PSA 6**: 2 sales, newest 2026-11-04 at $300
+- **PSA 10**: 11 sales, newest 2026-11-08 at $15,600
+- **PSA 9**: 13 sales, newest 2026-11-29 at $582
+- **PSA 8**: 16 sales, newest 2026-12-06 at $179
+- **PSA 7**: 16 sales, newest 2026-12-13 at $133
+- **PSA 6**: 10 sales, newest 2026-11-04 at $300
+- **PSA 1**: 2 sales, newest 2026-08-30 at $205
 - **CGC 10**: 1 sale, newest 2026-11-22 at $1,140
-- **CGC 8.5**: 3 sales, newest 2026-11-16 at $243
-- **CGC 8**: 1 sale, newest 2026-10-14 at $201
-- **BGS 8.5**: 1 sale, newest 2026-10-21 at $440
+- **CGC 9**: 3 sales, newest 2026-07-31 at $299
+- **CGC 8.5**: 8 sales, newest 2026-12-06 at $134
+- **CGC 8**: 2 sales, newest 2026-11-22 at $103
+- **BGS 8.5**: 2 sales, newest 2026-10-21 at $440
 - **BGS 8**: 1 sale, newest 2026-10-05 at $300
-- **CGC 7.5**: 1 sale, newest 2026-10-08 at $295
+- **CGC 7.5**: 3 sales, newest 2026-10-08 at $295
+- **CGC Authentic**: 8 sales, newest 2026-08-09 at $72
+- **SGC 8**: 2 sales, newest 2026-11-07 at $180
+- **SGC 9.5**: 1 sale, newest 2025-01-04 at $55
+- **TAG 8.5**: 1 sale, newest 2025-12-11 at $65
 
 ## 2009 Pokémon Series Promo Galactic's Conquest Bonds To the End of Time Special Pack Japanese Mismagius Gl Lv X #011
 `mismagius-gl-lv-x-japanese-special-pack-promo-11` · checked 2026-12-16 · -
