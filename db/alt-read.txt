@@ -7185,3 +7185,5 @@ glaceon-majestic-dawn-holo-5 | ONEREAD-DONE | 2026-12-16 | replaced 28 sales (la
 azelf-lv-x-japanese-temple-of-anger-1st-edition | ONEREAD-DONE | 2026-12-16 | replaced 16 sales (last 12 months + Alt's span per grade) with 69 from Alt; pop 21 grades
 azelf-japanese-temple-of-anger-1st-edition | ONEREAD-DONE | 2026-12-16 | replaced 3 sales (last 12 months + Alt's span per grade) with 69 from Alt; pop 21 grades
 bagon-stormfront-reverse-holo-53 | ONEREAD-DONE | 2026-12-16 | replaced 2 sales (last 12 months + Alt's span per grade) with 24 from Alt; pop 13 grades
+magikarp-japanese-intense-fight-in-destroyed-sky-16 | ONEREAD-DONE | 2026-12-16 | replaced 5 sales (last 12 months + Alt's span per grade) with 34 from Alt; pop 12 grades
+munchlax-japanese-bonds-to-end-of-time-1st-edition-69 | ONEREAD-DONE | 2026-12-16 | replaced 11 sales (last 12 months + Alt's span per grade) with 53 from Alt; pop 17 grades
