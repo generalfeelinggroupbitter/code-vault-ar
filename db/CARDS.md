@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 309006 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 309014 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -52799,10 +52799,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6**: 1 sale, newest 2026-10-21 at $79
 
 ## 2008 Pokémon Diamond and Pearl Majestic Dawn Reverse Holo Aerodactyl #15
-`aerodactyl-majestic-dawn-reverse-holo-15` · checked 2026-12-16 · -
+`aerodactyl-majestic-dawn-reverse-holo-15` · checked 2026-12-16 · https://alt.xyz/itm/1ca43872-e26c-4a30-9f31-6fb9df8437eb/sold
 
-- **CGC 9**: 1 sale, newest 2026-09-24 at $75
-- **CGC 8.5**: 1 sale, newest 2026-09-27 at $50
+- **PSA 9**: 1 sale, newest 2026-01-09 at $91
+- **CGC 9**: 2 sales, newest 2026-09-24 at $75
+- **CGC 8.5**: 2 sales, newest 2026-09-27 at $50
 - **BGS 8**: 1 sale, newest 2026-10-07 at $60
 
 ## 2008 Pokémon Diamond and Pearl Majestic Dawn Reverse Holo Articuno #1
@@ -54780,11 +54781,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1**: 1 sale, newest 2026-12-09 at $210
 
 ## 2008 Pokémon Japanese Promo Bonds To End of Time Gym Challenge Alakazam 4 #12
-`alakazam-4-japanese-promo-12` · checked 2026-12-16 · -
+`alakazam-4-japanese-promo-12` · checked 2026-12-16 · https://alt.xyz/itm/0c7fab0a-574b-4ea4-9fcb-ce0da4d26621/sold
 
-- **PSA 10**: 6 sales, newest 2026-11-19 at $1,150
-- **PSA 9**: 4 sales, newest 2026-12-06 at $520
-- **PSA 8**: 1 sale, newest 2026-11-14 at $190
+- **PSA 10**: 9 sales, newest 2026-11-15 at $1,200
+- **PSA 9**: 7 sales, newest 2026-11-14 at $285
 
 ## 2008 Pokémon Japanese Promo Domino's Pizza Snorlax Lv.X #127 Holo
 `snorlax-lv-x-japanese-dominos-pizza-promo-holo-127` · checked 2026-12-16 · https://alt.xyz/itm/a58eb035-086c-43ff-9a3a-d8709aea788d/sold
