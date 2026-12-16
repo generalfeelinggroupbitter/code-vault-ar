@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 313759 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 313857 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -50987,11 +50987,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8.5**: 2 sales, newest 2026-11-01 at $150
 
 ## 2008 Pokémon Diamond & Pearl Legends Awakened Deoxys-Reverse #26
-`deoxys-reverse-legends-awakened-reverse-holo-26` · checked 2026-12-16 · -
+`deoxys-reverse-legends-awakened-reverse-holo-26` · checked 2026-12-16 · https://alt.xyz/itm/5ede94b7-e43f-4c48-9d94-ebbb8e7dcbe9/sold
 
-- **PSA 9**: 2 sales, newest 2026-11-29 at $1,410
-- **CGC 10**: 2 sales, newest 2026-12-02 at $1,225
-- **CGC 9**: 5 sales, newest 2026-11-15 at $135
+- **PSA 9**: 7 sales, newest 2026-11-29 at $1,410
+- **PSA 8**: 4 sales, newest 2026-08-03 at $150
+- **PSA 6**: 1 sale, newest 2026-03-13 at $18
+- **CGC 10**: 3 sales, newest 2026-12-02 at $1,225
+- **CGC 9**: 9 sales, newest 2026-11-15 at $135
+- **CGC 8.5**: 3 sales, newest 2026-09-27 at $43
+- **CGC 8**: 1 sale, newest 2026-02-15 at $20
+- **CGC 7.5**: 1 sale, newest 2026-04-26 at $25
 
 ## 2008 Pokémon Diamond & Pearl Legends Awakened Dragonite #2 Holo
 `dragonite-legends-awakened-2-holo` · checked 2026-12-16 · https://alt.xyz/itm/559e9ac6-4e9a-4017-b5de-6f7adca9e06a/sold
@@ -53237,17 +53242,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-10-11 at $65
 
 ## 2008 Pokémon Diamond and Pearl Majestic Dawn Reverse Foil Umbreon #32
-`umbreon-majestic-dawn-reverse-holo-32` · checked 2026-12-16 · -
+`umbreon-majestic-dawn-reverse-holo-32` · checked 2026-12-16 · https://alt.xyz/itm/3abeed0b-023d-4c89-8f3c-9700f398c529/sold
 
-- **PSA 9**: 9 sales, newest 2026-12-08 at $1,000
-- **PSA 8**: 3 sales, newest 2026-10-29 at $810
-- **PSA 7**: 6 sales, newest 2026-12-08 at $161
-- **PSA 6**: 3 sales, newest 2026-12-12 at $71
-- **CGC 10**: 1 sale, newest 2026-09-19 at $2,999
-- **CGC 9**: 4 sales, newest 2026-12-07 at $494
-- **CGC 8**: 2 sales, newest 2026-10-18 at $219
+- **PSA 10**: 10 sales, newest 2026-01-25 at $4,651
+- **PSA 9**: 16 sales, newest 2026-12-08 at $1,000
+- **PSA 8**: 15 sales, newest 2026-10-29 at $810
+- **PSA 7**: 15 sales, newest 2026-12-08 at $161
+- **PSA 6**: 8 sales, newest 2026-12-12 at $71
+- **PSA 5**: 1 sale, newest 2025-10-24 at $40
+- **PSA 4**: 1 sale, newest 2026-05-31 at $52
+- **PSA 1**: 2 sales, newest 2026-09-07 at $61
+- **CGC 10**: 5 sales, newest 2026-09-19 at $2,999
+- **CGC 9.5**: 4 sales, newest 2026-02-08 at $284
+- **CGC 9**: 11 sales, newest 2026-12-07 at $494
+- **CGC 8.5**: 5 sales, newest 2025-09-07 at $65
+- **CGC 8**: 5 sales, newest 2026-10-18 at $219
+- **CGC 7**: 1 sale, newest 2024-09-07 at $22
+- **CGC 4.5**: 1 sale, newest 2024-12-14 at $10
 - **CGC 5**: 1 sale, newest 2026-10-27 at $50
+- **CGC 5.5**: 3 sales, newest 2026-08-15 at $60
 - **CGC 6**: 1 sale, newest 2026-10-21 at $79
+- **CGC Authentic**: 2 sales, newest 2026-04-26 at $65
+- **SGC 7**: 1 sale, newest 2022-04-28 at $30
 
 ## 2008 Pokémon Diamond and Pearl Majestic Dawn Reverse Holo Aerodactyl #15
 `aerodactyl-majestic-dawn-reverse-holo-15` · checked 2026-12-16 · https://alt.xyz/itm/1ca43872-e26c-4a30-9f31-6fb9df8437eb/sold
