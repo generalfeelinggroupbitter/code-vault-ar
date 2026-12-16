@@ -7553,3 +7553,5 @@ absol-g-platinum-rising-rivals-holo-1 | ONEREAD-DONE | 2026-12-17 | replaced 8 s
 ponyta-platinum-arceus-reverse-holo-sh11 | ONEREAD-DONE | 2026-12-17 | replaced 37 sales (last 12 months + Alt's span per grade) with 126 from Alt; pop 33 grades
 starmie-rumble-5 | ONEREAD-DONE | 2026-12-17 | replaced 32 sales (last 12 months + Alt's span per grade) with 100 from Alt; pop 28 grades
 articuno-platinum-supreme-victors-holo-148 | ONEREAD-DONE | 2026-12-17 | replaced 55 sales (last 12 months + Alt's span per grade) with 191 from Alt; pop 40 grades
+swampert-platinum-supreme-victors-holo-12 | ONEREAD-DONE | 2026-12-17 | replaced 4 sales (last 12 months + Alt's span per grade) with 84 from Alt; pop 29 grades
+arceus-platinum-holo-ar2 | ONEREAD-DONE | 2026-12-17 | replaced 20 sales (last 12 months + Alt's span per grade) with 161 from Alt; pop 36 grades
