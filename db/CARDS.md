@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 318483 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 318533 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -54980,12 +54980,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-10-12 at $54
 
 ## 2008 Pokémon Half Deck Japanese 1st Edition Holo Palkia #5
-`palkia-japanese-half-deck-1st-edition-holo-5` · checked 2026-12-16 · -
+`palkia-japanese-half-deck-1st-edition-holo-5` · checked 2026-12-16 · https://alt.xyz/itm/a72265cb-a0df-415d-a5fd-975d44f9f713/sold
 
-- **PSA 10**: 7 sales, newest 2026-11-29 at $610
-- **PSA 9**: 5 sales, newest 2026-11-14 at $75
-- **PSA 8**: 3 sales, newest 2026-12-03 at $55
-- **CGC 10**: 1 sale, newest 2026-11-03 at $170
+- **PSA 10**: 16 sales, newest 2026-11-29 at $610
+- **PSA 9**: 15 sales, newest 2026-11-14 at $75
+- **PSA 8**: 5 sales, newest 2026-12-03 at $55
+- **PSA 7**: 2 sales, newest 2026-06-22 at $25
+- **CGC 10**: 2 sales, newest 2026-11-03 at $170
+- **CGC 9**: 1 sale, newest 2026-11-15 at $28
+- **CGC 8.5**: 1 sale, newest 2026-01-18 at $12
+- **CGC 8**: 1 sale, newest 2026-11-03 at $47
+- **CGC 7**: 1 sale, newest 2025-06-08 at $18
+- **CGC Pristine 10**: 2 sales, newest 2025-10-17 at $80
 
 ## 2008 Pokémon Heatran Half Deck Japanese Holo 1st Edition Gliscor Lv X
 `gliscor-lv-x-japanese-heatran-half-deck-1st-edition-holo` · checked 2026-12-16 · -
@@ -56105,11 +56111,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-10-18 at $125
 
 ## 2008 Pokémon Japanese Promo Galactic's Conquest Gym Challenge Cyrus's Conspiracy #7
-`cyruss-conspiracy-japanese-promo-7` · checked 2026-12-16 · -
+`cyruss-conspiracy-japanese-promo-7` · checked 2026-12-16 · https://alt.xyz/itm/e422a5e7-0dae-4f08-b6ee-59777d562ec1/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-08 at $660
-- **PSA 9**: 1 sale, newest 2026-10-02 at $120
-- **PSA 8**: 1 sale, newest 2026-12-15 at $105
+- **PSA 10**: 16 sales, newest 2026-11-05 at $650
+- **PSA 9**: 5 sales, newest 2026-10-02 at $120
+- **PSA 7**: 3 sales, newest 2024-04-07 at $58
+- **PSA 6**: 1 sale, newest 2026-06-08 at $45
 
 ## 2008 Pokémon Japanese Promo Meiji Chocolate Phione #85
 `phione-japanese-promo-85` · checked 2026-12-16 · -
