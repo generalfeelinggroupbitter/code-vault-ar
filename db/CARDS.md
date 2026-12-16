@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 321492 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 321570 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -50430,9 +50430,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-12-02 at $320
 
 ## 2008 Pokémon Bonds To the End of Time 1st Edition Japanese Steelix #62
-`steelix-japanese-bonds-to-end-of-time-1st-edition-62` · checked 2026-12-16 · -
+`steelix-japanese-bonds-to-end-of-time-1st-edition-62` · checked 2026-12-16 · https://alt.xyz/itm/1024c7ca-1743-4667-a12a-d93895be55c1/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-27 at $400
+- **PSA 10**: 8 sales, newest 2026-10-27 at $400
+- **PSA 9**: 7 sales, newest 2026-11-08 at $27
+- **CGC 10**: 3 sales, newest 2026-03-31 at $25
+- **CGC 9**: 3 sales, newest 2025-08-11 at $12
 
 ## 2008 Pokémon Bonds To the End of Time 1st Edition Japanese Surfing Pikachu #89
 `surfing-pikachu-japanese-bonds-to-end-of-time-1st-edition-89` · checked 2026-12-16 · https://alt.xyz/itm/608d31d0-125f-4af5-86ed-38230c9bf42b/sold
@@ -54355,11 +54358,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 2 sales, newest 2026-10-29 at $86
 
 ## 2008 Pokémon Diamond and Pearl Stormfront Holo Magnezone #5
-`magnezone-stormfront-holo-5` · checked 2026-12-16 · -
+`magnezone-stormfront-holo-5` · checked 2026-12-16 · https://alt.xyz/itm/b695df8b-454d-4258-948c-368237a2cb71/sold
 
-- **PSA 9**: 2 sales, newest 2026-10-30 at $399
-- **PSA 8**: 3 sales, newest 2026-10-25 at $91
-- **CGC 9.5**: 1 sale, newest 2026-11-26 at $55
+- **PSA 10**: 1 sale, newest 2023-02-14 at $432
+- **PSA 9**: 14 sales, newest 2026-10-30 at $399
+- **PSA 8**: 16 sales, newest 2026-11-22 at $46
+- **PSA 7**: 3 sales, newest 2026-09-24 at $22
+- **PSA 6**: 1 sale, newest 2024-06-05 at $10
+- **CGC 10**: 4 sales, newest 2026-08-15 at $150
+- **CGC 9.5**: 3 sales, newest 2026-11-26 at $55
+- **CGC 9**: 7 sales, newest 2026-10-12 at $50
+- **CGC 8.5**: 7 sales, newest 2026-10-14 at $42
+- **CGC 8**: 1 sale, newest 2025-05-04 at $16
+- **CGC 7**: 1 sale, newest 2026-10-04 at $20
+- **BGS 9**: 1 sale, newest 2021-09-28 at $38
+- **CGC 5.5**: 1 sale, newest 2024-06-09 at $6
+- **CGC 6.5**: 1 sale, newest 2025-11-02 at $5
+- **CGC Authentic**: 3 sales, newest 2026-11-03 at $15
+- **PSA 8.5**: 1 sale, newest 2025-07-11 at $33
 
 ## 2008 Pokémon Diamond and Pearl Stormfront Holo Mismagius #7
 `mismagius-stormfront-holo-7` · checked 2026-12-16 · https://alt.xyz/itm/4e4fbccf-6946-4e30-b0a1-8b7b5adc82c1/sold
