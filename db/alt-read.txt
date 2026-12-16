@@ -7543,3 +7543,5 @@ gyarados-rumble-promo-6 | ONEREAD-DONE | 2026-12-17 | replaced 48 sales (last 12
 shaymin-lv-x-platinum-holo-127 | ONEREAD-DONE | 2026-12-17 | replaced 17 sales (last 12 months + Alt's span per grade) with 128 from Alt; pop 33 grades
 arceus-lv-x-platinum-holo-94 | ONEREAD-DONE | 2026-12-17 | replaced 50 sales (last 12 months + Alt's span per grade) with 155 from Alt; pop 36 grades
 arcanine-g-platinum-supreme-victors-reverse-holo-15 | ONEREAD-DONE | 2026-12-17 | replaced 3 sales (last 12 months + Alt's span per grade) with 32 from Alt; pop 22 grades
+moltres-platinum-supreme-victors-holo-149 | ONEREAD-DONE | 2026-12-17 | replaced 68 sales (last 12 months + Alt's span per grade) with 213 from Alt; pop 38 grades
+arceus-platinum-holo-ar9 | ONEREAD-DONE | 2026-12-17 | replaced 27 sales (last 12 months + Alt's span per grade) with 152 from Alt; pop 33 grades

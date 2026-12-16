@@ -896,3 +896,9 @@ shaymin-lv-x-platinum-holo-127 | PSA 10 | $220 | 2023-04-29 | Alt-reported eBay 
 shaymin-lv-x-platinum-holo-127 | PSA 5 | $8 | 2023-04-20 | Alt-reported Goldin (auction) | grade median $38 | OPEN
 arceus-lv-x-platinum-holo-94 | PSA 10 | $794 | 2023-10-07 | Alt-reported eBay (auction) | grade median $14,700 | OPEN
 arcanine-g-platinum-supreme-victors-reverse-holo-15 | PSA 8 | $12 | 2022-07-31 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $58 | OPEN
+moltres-platinum-supreme-victors-holo-149 | PSA 3 | $10 | 2023-07-31 | Alt-reported eBay (auction) | grade median $118 | OPEN
+moltres-platinum-supreme-victors-holo-149 | PSA 4 | $24 | 2022-09-06 | Alt-reported eBay (auction) | grade median $100 | OPEN
+arceus-platinum-holo-ar9 | PSA 10 | $170 | 2025-04-16 | Alt-reported eBay (auction) | grade median $1,230 | OPEN
+arceus-platinum-holo-ar9 | PSA 10 | $275 | 2024-08-31 | Alt-reported eBay (auction) | grade median $1,230 | OPEN
+arceus-platinum-holo-ar9 | PSA 10 | $200 | 2024-04-28 | Alt-reported eBay (best offer) | grade median $1,230 | OPEN
+arceus-platinum-holo-ar9 | PSA 10 | $190 | 2024-04-28 | Alt-reported eBay (best offer) | grade median $1,230 | OPEN

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 329144 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 329414 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -60509,13 +60509,36 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-11-08 at $222
 
 ## 2009 Pokémon Platinum Arceus Holo Arceus #AR9
-`arceus-platinum-holo-ar9` · checked 2026-12-16 · -
+`arceus-platinum-holo-ar9` · checked 2026-12-17 · https://alt.xyz/itm/42006aeb-d3ac-4e4d-9e3c-cf313afc4d51/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-25 at $6,000
-- **PSA 9**: 10 sales, newest 2026-12-07 at $975
-- **PSA 8**: 8 sales, newest 2026-11-15 at $450
-- **CGC 9**: 5 sales, newest 2026-11-30 at $275
-- **CGC 8.5**: 1 sale, newest 2026-10-14 at $220
+- **PSA 10**: 15 sales, newest 2026-10-25 at $6,000
+- **PSA 9**: 14 sales, newest 2026-12-07 at $975
+- **PSA 8**: 16 sales, newest 2026-11-15 at $450
+- **PSA 7**: 16 sales, newest 2026-11-08 at $138
+- **PSA 6**: 11 sales, newest 2026-11-17 at $33
+- **PSA 5**: 7 sales, newest 2026-09-03 at $39
+- **PSA 4**: 3 sales, newest 2026-11-25 at $45
+- **PSA 2**: 2 sales, newest 2025-09-11 at $12
+- **PSA 1**: 5 sales, newest 2026-11-28 at $170
+- **CGC 10**: 2 sales, newest 2026-05-22 at $350
+- **CGC 9.5**: 4 sales, newest 2026-09-15 at $299
+- **CGC 9**: 16 sales, newest 2026-12-06 at $168
+- **CGC 8.5**: 14 sales, newest 2026-10-14 at $220
+- **CGC 8**: 4 sales, newest 2026-11-12 at $61
+- **CGC 7**: 2 sales, newest 2025-07-06 at $14
+- **BGS 9.5**: 4 sales, newest 2025-01-20 at $37
+- **BGS 9**: 1 sale, newest 2023-04-20 at $52
+- **BGS 8.5**: 2 sales, newest 2024-07-13 at $11
+- **BGS 8**: 1 sale, newest 2023-07-01 at $11
+- **CGC 3.5**: 1 sale, newest 2026-08-02 at $6
+- **CGC 6**: 1 sale, newest 2026-11-01 at $25
+- **CGC 6.5**: 1 sale, newest 2026-11-15 at $31
+- **CGC 7.5**: 1 sale, newest 2025-05-20 at $15
+- **CGC Authentic**: 2 sales, newest 2026-08-02 at $23
+- **PSA 8.5**: 2 sales, newest 2026-07-05 at $133
+- **PSA Authentic**: 3 sales, newest 2024-01-14 at $288
+- **SGC 5**: 1 sale, newest 2024-04-14 at $12
+- **SGC 8**: 1 sale, newest 2023-12-01 at $6
 
 ## 2009 Pokémon Platinum Arceus Holo Arceus Lv X #94
 `arceus-lv-x-platinum-holo-94` · checked 2026-12-17 · https://alt.xyz/itm/4b1a2bf0-3c10-4ced-9e4f-2b10d07a8c3a/sold
@@ -61747,23 +61770,42 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-11-05 at $300
 
 ## 2009 Pokémon Platinum Supreme Victors Holo Moltres #149
-`moltres-platinum-supreme-victors-holo-149` · checked 2026-12-16 · -
+`moltres-platinum-supreme-victors-holo-149` · checked 2026-12-17 · https://alt.xyz/itm/c9c2b96e-9599-4c18-b181-39c8ebe4d38a/sold
 
-- **PSA 10**: 1 sale, newest 2026-09-20 at $37,100
-- **PSA 9**: 9 sales, newest 2026-12-10 at $1,060
-- **PSA 8**: 16 sales, newest 2026-12-13 at $627
-- **PSA 7**: 14 sales, newest 2026-11-22 at $431
-- **PSA 6**: 11 sales, newest 2026-12-05 at $340
-- **PSA 5**: 1 sale, newest 2026-10-09 at $325
-- **PSA 1**: 1 sale, newest 2026-10-20 at $224
-- **CGC 8.5**: 5 sales, newest 2026-11-03 at $700
-- **CGC 8**: 3 sales, newest 2026-11-27 at $465
-- **BGS 9.5**: 1 sale, newest 2026-10-08 at $8,700
-- **BGS 9**: 1 sale, newest 2026-10-02 at $1,021
-- **BGS 8.5**: 2 sales, newest 2026-11-29 at $405
-- **CGC 6**: 1 sale, newest 2026-10-28 at $675
-- **CGC 6.5**: 1 sale, newest 2026-11-17 at $237
-- **CGC 7.5**: 1 sale, newest 2026-12-06 at $400
+- **PSA 10**: 16 sales, newest 2026-09-20 at $37,100
+- **PSA 9**: 16 sales, newest 2026-12-10 at $1,200
+- **PSA 8**: 15 sales, newest 2026-12-13 at $627
+- **PSA 7**: 16 sales, newest 2026-12-15 at $473
+- **PSA 6**: 16 sales, newest 2026-12-05 at $340
+- **PSA 5**: 16 sales, newest 2026-10-09 at $325
+- **PSA 4**: 11 sales, newest 2026-12-07 at $154
+- **PSA 3**: 5 sales, newest 2026-12-15 at $118
+- **PSA 2**: 1 sale, newest 2022-10-23 at $25
+- **PSA 1**: 10 sales, newest 2026-12-04 at $177
+- **CGC 10**: 3 sales, newest 2026-04-29 at $1,700
+- **CGC 9.5**: 1 sale, newest 2024-12-23 at $220
+- **CGC 9**: 12 sales, newest 2026-06-15 at $675
+- **CGC 8.5**: 16 sales, newest 2026-11-03 at $700
+- **CGC 8**: 11 sales, newest 2026-11-27 at $465
+- **CGC 7**: 2 sales, newest 2025-06-02 at $125
+- **BGS 9.5**: 4 sales, newest 2026-10-08 at $8,700
+- **BGS 9**: 4 sales, newest 2026-10-02 at $1,021
+- **BGS 8.5**: 8 sales, newest 2026-12-15 at $564
+- **BGS 8**: 1 sale, newest 2026-05-28 at $300
+- **BGS 7.5**: 1 sale, newest 2026-01-12 at $285
+- **CGC 3.5**: 1 sale, newest 2025-10-23 at $47
+- **CGC 4**: 2 sales, newest 2026-07-08 at $125
+- **CGC 4.5**: 1 sale, newest 2024-11-12 at $25
+- **CGC 6**: 4 sales, newest 2026-12-06 at $174
+- **CGC 6.5**: 4 sales, newest 2026-11-17 at $237
+- **CGC 7.5**: 5 sales, newest 2026-12-06 at $400
+- **CGC Authentic**: 1 sale, newest 2025-09-07 at $250
+- **CGC Pristine 10**: 4 sales, newest 2026-08-09 at $12,200
+- **PSA 1.5**: 2 sales, newest 2026-09-04 at $205
+- **SGC 6**: 1 sale, newest 2024-03-24 at $48
+- **SGC 7**: 1 sale, newest 2024-08-14 at $66
+- **SGC 8.5**: 1 sale, newest 2022-09-07 at $130
+- **SGC 9.5**: 1 sale, newest 2022-02-17 at $175
 
 ## 2009 Pokémon Platinum Supreme Victors Holo Rayquaza C #8
 `rayquaza-c-platinum-supreme-victors-holo-8` · checked 2026-12-17 · https://alt.xyz/itm/f627383d-30bf-47d6-be6b-d354701cd91d/sold
