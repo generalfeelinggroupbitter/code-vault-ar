@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 322538 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 322669 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -54313,10 +54313,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 5 sales, newest 2026-12-04 at $114
 
 ## 2008 Pokémon Diamond and Pearl Regigigas Half Deck Japanese 1st Edition Regigigas
-`regigigas-japanese-half-deck-1st-edition` · checked 2026-12-16 · -
+`regigigas-japanese-half-deck-1st-edition` · checked 2026-12-17 · https://alt.xyz/itm/17d8573f-bde1-4d90-965d-2a40e1e05c48/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-12 at $300
-- **PSA 9**: 1 sale, newest 2026-11-29 at $60
+- **PSA 10**: 15 sales, newest 2026-12-13 at $989
+- **PSA 9**: 16 sales, newest 2026-11-08 at $312
+- **PSA 8**: 15 sales, newest 2026-10-08 at $342
+- **PSA 7**: 11 sales, newest 2026-10-04 at $208
+- **PSA 6**: 6 sales, newest 2026-09-11 at $65
+- **PSA 4**: 3 sales, newest 2026-09-06 at $38
+- **PSA 3**: 3 sales, newest 2026-10-21 at $110
+- **PSA 1**: 2 sales, newest 2026-12-11 at $46
+- **CGC 10**: 10 sales, newest 2026-12-13 at $296
+- **CGC 9**: 3 sales, newest 2026-10-25 at $300
+- **CGC 8.5**: 3 sales, newest 2026-11-06 at $210
+- **CGC 8**: 4 sales, newest 2026-11-13 at $200
+- **CGC 7**: 1 sale, newest 2025-10-21 at $27
+- **CGC 2**: 1 sale, newest 2026-12-06 at $38
+- **CGC 3.5**: 1 sale, newest 2026-08-02 at $26
+- **CGC 5**: 1 sale, newest 2026-10-11 at $50
+- **CGC 5.5**: 1 sale, newest 2024-07-18 at $5
+- **CGC 6.5**: 4 sales, newest 2026-12-07 at $85
+- **CGC Authentic**: 2 sales, newest 2026-04-26 at $20
+- **CGC Pristine 10**: 6 sales, newest 2026-10-11 at $1,530
 
 ## 2008 Pokémon Diamond and Pearl Secret Wonders Shellos East Sea #106
 `shellos-east-sea-secret-wonders-106` · checked 2026-12-16 · -
@@ -55644,11 +55662,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2025-07-13 at $49
 
 ## 2008 Pokémon Intense Fight In the Destroyed Sky 1st Edition Japanese Pichu #23
-`pichu-japanese-intense-fight-in-destroyed-sky-1st-edition-23` · checked 2026-12-16 · -
+`pichu-japanese-intense-fight-in-destroyed-sky-1st-edition-23` · checked 2026-12-17 · https://alt.xyz/itm/c7611104-73a0-43c8-97da-a582a15f6cc8/sold
 
-- **PSA 10**: 1 sale, newest 2026-09-30 at $305
-- **PSA 9**: 1 sale, newest 2026-10-09 at $75
-- **CGC 10**: 1 sale, newest 2026-11-23 at $65
+- **PSA 10**: 8 sales, newest 2026-09-30 at $305
+- **PSA 9**: 8 sales, newest 2026-12-10 at $41
+- **PSA 8**: 3 sales, newest 2026-05-30 at $36
+- **PSA 7**: 3 sales, newest 2026-12-06 at $14
+- **CGC 10**: 6 sales, newest 2026-12-13 at $43
+- **CGC 9**: 1 sale, newest 2025-11-23 at $12
+- **CGC Authentic**: 1 sale, newest 2026-10-11 at $14
 
 ## 2008 Pokémon Intense Fight In the Destroyed Sky 1st Edition Japanese Salamence #74
 `salamence-japanese-intense-fight-in-destroyed-sky-1st-edition-74` · checked 2026-12-17 · https://alt.xyz/itm/77f00e26-5634-4dd0-a7a9-ddd477171604/sold
