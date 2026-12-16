@@ -7106,3 +7106,5 @@ primeape-great-encounters-reverse-holo-27 | ONEREAD-DONE | 2026-12-16 | replaced
 clamperl-great-encounters-reverse-holo-64 | ONEREAD-DONE | 2026-12-16 | replaced 3 sales (last 12 months + Alt's span per grade) with 32 from Alt; pop 12 grades
 pikachu-japanese-promo-holo-95 | ONEREAD-DONE | 2026-12-16 | replaced 42 sales (last 12 months + Alt's span per grade) with 97 from Alt; pop 30 grades
 exploud-great-encounters-reverse-holo-17 | ONEREAD-DONE | 2026-12-16 | replaced 4 sales (last 12 months + Alt's span per grade) with 37 from Alt; pop 13 grades
+magnezone-lv-x-japanese-temple-of-anger-1st-edition-holo | ONEREAD-DONE | 2026-12-16 | replaced 14 sales (last 12 months + Alt's span per grade) with 35 from Alt; pop 7 grades
+charmander-japanese-stormfront-1st-edition-holo-90 | ONEREAD-DONE | 2026-12-16 | replaced 8 sales (last 12 months + Alt's span per grade) with 68 from Alt; pop 17 grades

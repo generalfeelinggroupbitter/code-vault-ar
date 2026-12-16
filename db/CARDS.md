@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 315087 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 315168 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -55701,12 +55701,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1**: 1 sale, newest 2026-09-28 at $50
 
 ## 2008 Pokémon Japanese Stormfront 1st Edition Holo Charmander #90
-`charmander-japanese-stormfront-1st-edition-holo-90` · checked 2026-12-16 · -
+`charmander-japanese-stormfront-1st-edition-holo-90` · checked 2026-12-16 · https://alt.xyz/itm/f4cd8737-1c8d-4267-b153-6e9b7d49d531/sold
 
-- **PSA 10**: 1 sale, newest 2026-09-28 at $1,975
-- **PSA 9**: 1 sale, newest 2026-12-01 at $219
-- **PSA 8**: 5 sales, newest 2026-11-24 at $70
-- **PSA 6**: 1 sale, newest 2026-11-05 at $100
+- **PSA 10**: 14 sales, newest 2026-09-28 at $1,975
+- **PSA 9**: 16 sales, newest 2026-12-01 at $219
+- **PSA 8**: 16 sales, newest 2026-11-24 at $70
+- **PSA 7**: 10 sales, newest 2026-12-13 at $30
+- **PSA 6**: 2 sales, newest 2026-11-05 at $100
+- **PSA 5**: 2 sales, newest 2025-12-09 at $4
+- **CGC 9**: 1 sale, newest 2026-06-18 at $125
+- **CGC 8.5**: 5 sales, newest 2026-08-22 at $79
+- **CGC 8**: 1 sale, newest 2026-05-19 at $75
+- **CGC 7**: 1 sale, newest 2025-10-09 at $38
 
 ## 2008 Pokémon Japanese Stormfront 1st Edition Holo Shaymin Lv X #012
 `shaymin-lv-x-japanese-stormfront-1st-edition-holo-12` · checked 2026-12-16 · -
@@ -56141,15 +56147,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 3 sales, newest 2026-03-19 at $223
 
 ## 2008 Pokémon Temple of Anger Japanese Holo 1st Edition Magnezone Lv X
-`magnezone-lv-x-japanese-temple-of-anger-1st-edition-holo` · checked 2026-12-16 · -
+`magnezone-lv-x-japanese-temple-of-anger-1st-edition-holo` · checked 2026-12-16 · https://alt.xyz/itm/d160b8c4-fcd0-4976-93fa-8c01501de461/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-15 at $1,125
-- **PSA 9**: 6 sales, newest 2026-12-06 at $203
-- **PSA 7**: 1 sale, newest 2026-10-30 at $90
-- **CGC 10**: 1 sale, newest 2026-10-04 at $150
-- **CGC 9.5**: 1 sale, newest 2026-10-07 at $179
-- **CGC 9**: 1 sale, newest 2026-10-18 at $53
-- **CGC 8**: 1 sale, newest 2026-11-25 at $70
+- **PSA 10**: 16 sales, newest 2026-12-07 at $448
+- **PSA 9**: 15 sales, newest 2026-12-06 at $120
+- **PSA 8**: 4 sales, newest 2026-06-21 at $34
 
 ## 2008 Pokémon World Championships Decks Psychic Lock Gardevoir Lv X #131
 `gardevoir-lv-x-world-championships-decks-psychic-lock-131` · checked 2026-12-16 · -
