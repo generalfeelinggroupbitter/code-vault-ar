@@ -329,7 +329,22 @@ def build():
         VOL[x[0]] = VOL.get(x[0], 0) + x[1]
     res = {}
     for key, label, lo, hi in TIERS:
-        rows = sorted([c for c in cands if lo <= c["last"] < hi], key=lambda c: (c["era"] != "vintage", -overall_of(c)[1], -c["score"]))[:3]   # owner 16 Dec 17:06: "vintage first", then mid era
+        # owner 16 Dec 2026 17:11-17:12: ONE pick per price range (4 in all), and it must be a good investment "based on the graph or
+        # based on the new sets coming out": the price chart has to say buy (4+ of the 6 buying signals: below its 6-month average,
+        # cheaper than the step table, lower third of its 12-month range, demand steady or rising, price not falling, scarce PSA 10),
+        # the Pokémon must be in demand (popularity 3+ stars), and a Pokémon featured in a set coming out soon counts extra.
+        # Vintage first, then mid era (owner 16 Dec 17:06). If no card passes, the bar drops to 3+ signals, never lower.
+        def _inv(c):
+            r_, ov_, g_, e_ = criteria(c); b_ = buy_of(c, trend_of(c), g_, e_)
+            return dict(buy=b_["score"], pop=r_["popularity"]["stars"], new=r_["newSets"]["stars"] >= 5, ov=ov_)
+        band = [c for c in cands if lo <= c["last"] < hi]
+        for c in band: c["_inv"] = _inv(c)
+        rows = []
+        for need in (4, 3):
+            ok = [c for c in band if c["_inv"]["buy"] >= need and c["_inv"]["pop"] >= 3]
+            if ok:
+                rows = sorted(ok, key=lambda c: (c["era"] != "vintage", -(c["_inv"]["buy"] + (1 if c["_inv"]["new"] else 0)), -c["_inv"]["ov"]))[:1]
+                break
         res[key] = dict(label=label, picks=[pick(c, i == 0) for i, c in enumerate(rows)])
     for t_ in res.values():
         for q in t_["picks"]:
