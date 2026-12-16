@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 325488 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 325583 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -51542,10 +51542,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-09-27 at $10
 
 ## 2008 Pokémon Diamond & Pearl Legends Awakened Mamoswine #9
-`mamoswine-legends-awakened-9` · checked 2026-12-16 · -
+`mamoswine-legends-awakened-9` · checked 2026-12-17 · https://alt.xyz/itm/56701183-4e2d-4861-ad30-de834d6f5557/sold
 
-- **PSA 8**: 3 sales, newest 2026-10-17 at $150
-- **CGC 9**: 1 sale, newest 2026-12-01 at $58
+- **PSA 10**: 4 sales, newest 2025-12-23 at $1,000
+- **PSA 9**: 13 sales, newest 2026-01-18 at $35
+- **PSA 8**: 13 sales, newest 2026-10-17 at $150
+- **PSA 7**: 9 sales, newest 2026-01-25 at $18
+- **PSA 6**: 2 sales, newest 2024-06-25 at $18
+- **PSA 5**: 1 sale, newest 2024-10-04 at $11
+- **CGC 10**: 3 sales, newest 2024-12-15 at $51
+- **CGC 9.5**: 2 sales, newest 2024-09-17 at $10
+- **CGC 9**: 6 sales, newest 2026-12-01 at $58
+- **CGC 8.5**: 1 sale, newest 2026-08-29 at $23
+- **CGC 8**: 2 sales, newest 2026-09-21 at $22
+- **BGS 9.5**: 1 sale, newest 2025-02-21 at $60
+- **BGS 9**: 2 sales, newest 2025-07-13 at $50
+- **CGC 6.5**: 1 sale, newest 2025-01-18 at $7
+- **CGC Authentic**: 1 sale, newest 2025-06-15 at $6
 
 ## 2008 Pokémon Diamond & Pearl Legends Awakened Mewtwo Lv.X #144 Holo
 `mewtwo-lv-x-legends-awakened-144-holo` · checked 2026-12-16 · https://alt.xyz/itm/38e8a160-ebbf-41da-8c34-0a80cb6ec6b9/sold
@@ -55083,10 +55096,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG 10**: 1 sale, newest 2026-11-12 at $120,000
 
 ## 2008 Pokémon Diamond and Pearl Stormfront Reverse Holo Grovyle #39
-`grovyle-stormfront-reverse-holo-39` · checked 2026-12-16 · -
+`grovyle-stormfront-reverse-holo-39` · checked 2026-12-17 · https://alt.xyz/itm/0c614b6b-e61c-4e90-b999-f8d8810eb76b/sold
 
-- **PSA 8**: 2 sales, newest 2026-10-28 at $150
-- **CGC 9.5**: 1 sale, newest 2026-11-26 at $81
+- **PSA 8**: 5 sales, newest 2026-10-28 at $150
+- **PSA 7**: 2 sales, newest 2026-11-22 at $38
+- **CGC 10**: 3 sales, newest 2025-02-11 at $38
+- **CGC 9.5**: 6 sales, newest 2026-11-26 at $81
+- **CGC 9**: 11 sales, newest 2026-11-19 at $30
+- **CGC 8.5**: 7 sales, newest 2026-10-10 at $30
+- **CGC 8**: 5 sales, newest 2025-02-02 at $6
+- **CGC Authentic**: 2 sales, newest 2026-11-02 at $14
 
 ## 2008 Pokémon Diamond and Pearl Stormfront Reverse Holo Haunter #40
 `haunter-stormfront-reverse-holo-40` · checked 2026-12-16 · https://alt.xyz/itm/62acef4e-759b-4370-ab67-f12bb823cb1c/sold

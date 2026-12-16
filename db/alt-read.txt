@@ -7456,3 +7456,5 @@ froslass-japanese-temple-of-anger-1st-edition-420 | ONEREAD-DONE | 2026-12-17 | 
 lunatone-great-encounters-reverse-holo-76 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 53 from Alt; pop 16 grades
 riolu-japanese-heatran-half-deck-1st-edition | ONEREAD-DONE | 2026-12-17 | replaced 3 sales (last 12 months + Alt's span per grade) with 9 from Alt; pop 2 grades
 drowzee-great-encounters-reverse-holo-65 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 33 from Alt; pop 14 grades
+grovyle-stormfront-reverse-holo-39 | ONEREAD-DONE | 2026-12-17 | replaced 3 sales (last 12 months + Alt's span per grade) with 41 from Alt; pop 11 grades
+mamoswine-legends-awakened-9 | ONEREAD-DONE | 2026-12-17 | replaced 4 sales (last 12 months + Alt's span per grade) with 61 from Alt; pop 22 grades
