@@ -7098,3 +7098,5 @@ leafeon-majestic-dawn-holo-24 | ONEREAD-DONE | 2026-12-16 | replaced 12 sales (l
 turtwig-japanese-half-deck-1 | ONEREAD-DONE | 2026-12-16 | replaced 6 sales (last 12 months + Alt's span per grade) with 32 from Alt; pop 7 grades
 pelipper-great-encounters-reverse-holo-48 | ONEREAD-DONE | 2026-12-16 | replaced 3 sales (last 12 months + Alt's span per grade) with 58 from Alt; pop 15 grades
 chimchar-japanese-half-deck-3 | ONEREAD-DONE | 2026-12-16 | replaced 2 sales (last 12 months + Alt's span per grade) with 29 from Alt; pop 7 grades
+pikachu-japanese-stormfront-24 | ONEREAD-DONE | 2026-12-16 | replaced 6 sales (last 12 months + Alt's span per grade) with 34 from Alt; pop 8 grades
+moonlight-stadium-great-encounters-reverse-holo-100 | ONEREAD-DONE | 2026-12-16 | replaced 3 sales (last 12 months + Alt's span per grade) with 12 from Alt; pop 13 grades

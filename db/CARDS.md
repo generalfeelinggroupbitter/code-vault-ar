@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 314827 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 314864 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -52286,10 +52286,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2025-11-02 at $6
 
 ## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Moonlight Stadium #100
-`moonlight-stadium-great-encounters-reverse-holo-100` · checked 2026-12-16 · -
+`moonlight-stadium-great-encounters-reverse-holo-100` · checked 2026-12-16 · https://alt.xyz/itm/9f22be10-5899-4060-a2d0-9a979f25a41f/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-25 at $2,010
-- **CGC 10**: 2 sales, newest 2026-12-06 at $210
+- **PSA 10**: 2 sales, newest 2026-10-25 at $2,010
+- **PSA 8**: 1 sale, newest 2026-07-05 at $16
+- **PSA 6**: 1 sale, newest 2022-05-26 at $9
+- **CGC 10**: 4 sales, newest 2026-12-06 at $210
+- **CGC 9.5**: 1 sale, newest 2025-08-04 at $12
+- **CGC 8.5**: 2 sales, newest 2026-05-21 at $40
+- **PSA 8.5**: 1 sale, newest 2025-11-02 at $8
 
 ## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Mudkip #80
 `mudkip-great-encounters-reverse-holo-80` · checked 2026-12-16 · https://alt.xyz/itm/92d244e0-9c65-4823-86ee-1116509e648d/sold
@@ -55725,10 +55730,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-10-09 at $65
 
 ## 2008 Pokémon Japanese Stormfront Pikachu #024
-`pikachu-japanese-stormfront-24` · checked 2026-12-16 · -
+`pikachu-japanese-stormfront-24` · checked 2026-12-16 · https://alt.xyz/itm/7d2f062d-4cc9-4271-8b3a-55df90f86104/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-28 at $1,100
-- **PSA 9**: 2 sales, newest 2026-11-14 at $118
+- **PSA 10**: 14 sales, newest 2026-11-28 at $1,100
+- **PSA 9**: 10 sales, newest 2026-11-14 at $118
+- **PSA 8**: 5 sales, newest 2026-08-28 at $65
+- **PSA 7**: 1 sale, newest 2026-10-29 at $44
+- **PSA 6**: 3 sales, newest 2026-10-02 at $40
+- **PSA 5**: 1 sale, newest 2026-12-08 at $22
 
 ## 2008 Pokémon Japanese Stormfront Shaymin #11
 `shaymin-japanese-stormfront-11` · checked 2026-12-16 · -
