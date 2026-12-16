@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 319977 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 320023 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -54747,11 +54747,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 2 sales, newest 2026-12-09 at $125
 
 ## 2008 Pokémon Galactics Conquest 1st Edition Japanese Scyther #94
-`scyther-japanese-galactics-conquest-1st-edition-94` · checked 2026-12-16 · -
+`scyther-japanese-galactics-conquest-1st-edition-94` · checked 2026-12-16 · https://alt.xyz/itm/2475c57f-9671-481c-b6d5-3014cc86cca9/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-02 at $579
-- **PSA 9**: 6 sales, newest 2026-10-25 at $101
-- **PSA 8**: 1 sale, newest 2026-10-22 at $60
+- **PSA 10**: 16 sales, newest 2026-12-02 at $579
+- **PSA 9**: 15 sales, newest 2026-10-25 at $101
+- **PSA 8**: 6 sales, newest 2026-10-22 at $60
+- **PSA 7**: 3 sales, newest 2025-11-21 at $37
+- **PSA 6**: 1 sale, newest 2025-12-25 at $19
+- **PSA 2**: 1 sale, newest 2026-09-27 at $40
+- **PSA 1**: 1 sale, newest 2026-02-20 at $42
+- **CGC 10**: 2 sales, newest 2024-11-17 at $41
+- **CGC 9.5**: 1 sale, newest 2024-07-14 at $49
+- **CGC 8**: 1 sale, newest 2026-04-01 at $13
+- **CGC 4.5**: 1 sale, newest 2025-03-25 at $18
+- **CGC 6.5**: 1 sale, newest 2025-10-19 at $11
+- **CGC 7.5**: 1 sale, newest 2026-02-21 at $50
 
 ## 2008 Pokémon Galactics Conquest 1st Edition Japanese Shaymin #14
 `shaymin-japanese-galactics-conquest-1st-edition-14` · checked 2026-12-16 · -
@@ -55610,9 +55620,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-11-29 at $73
 
 ## 2008 Pokémon Japanese Bonds To the End of Time Surfing Pikachu #89
-`surfing-pikachu-japanese-bonds-to-end-of-time-89` · checked 2026-12-16 · -
+`surfing-pikachu-japanese-bonds-to-end-of-time-89` · checked 2026-12-16 · https://alt.xyz/itm/2be637d0-326a-4359-9b5b-1ab2380da229/sold
 
-- **PSA 8**: 1 sale, newest 2026-10-23 at $575
+- **PSA 9**: 2 sales, newest 2025-12-07 at $136
+- **PSA 8**: 3 sales, newest 2026-10-23 at $575
+- **PSA 6**: 1 sale, newest 2021-08-29 at $40
 - **PSA 1**: 1 sale, newest 2026-09-27 at $100
 
 ## 2008 Pokémon Japanese Chimchar Half Deck Chimchar #3
