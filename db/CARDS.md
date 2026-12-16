@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 325173 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 325219 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -50946,10 +50946,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6**: 2 sales, newest 2026-07-12 at $150
 
 ## 2008 Pokémon Dialga Half Deck Japanese 1st Edition Infernape #4
-`infernape-japanese-dialga-half-deck-1st-edition-4` · checked 2026-12-16 · -
+`infernape-japanese-dialga-half-deck-1st-edition-4` · checked 2026-12-17 · https://alt.xyz/itm/6825ac94-d021-488e-9202-e60106f0844e/sold
 
-- **PSA 9**: 3 sales, newest 2026-11-01 at $103
-- **CGC 10**: 1 sale, newest 2026-11-15 at $162
+- **PSA 10**: 15 sales, newest 2026-09-05 at $1,000
+- **PSA 9**: 13 sales, newest 2026-11-01 at $103
+- **PSA 8**: 1 sale, newest 2026-03-03 at $30
+- **PSA 7**: 1 sale, newest 2024-11-18 at $10
+- **PSA 4**: 2 sales, newest 2026-09-11 at $14
+- **CGC 10**: 2 sales, newest 2026-11-15 at $162
+- **CGC 8.5**: 1 sale, newest 2026-03-29 at $24
+- **CGC Pristine 10**: 1 sale, newest 2026-01-15 at $89
 
 ## 2008 Pokémon Diamond & Pearl Black Star Promo #DP19 Darkrai Lv.X Holo
 `darkrai-lv-x-diamond-pearl-black-star-promo-dp19-holo` · checked 2026-12-16 · https://alt.xyz/itm/03475ca0-e594-4362-bd47-be2a5e310eef/sold
@@ -51401,11 +51407,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-09-28 at $100
 
 ## 2008 Pokémon Diamond & Pearl Legends Awakened Crosshatch-2010 Pokemon League Azelf #19
-`azelf-legends-awakened-holo-19` · checked 2026-12-16 · -
+`azelf-legends-awakened-holo-19` · checked 2026-12-17 · https://alt.xyz/itm/a01a1dfc-ce62-4646-928d-e2c1d65a8fa0/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-25 at $1,804
-- **PSA 9**: 3 sales, newest 2026-10-19 at $136
-- **CGC 10**: 3 sales, newest 2026-11-22 at $70
+- **CGC 10**: 11 sales, newest 2026-12-13 at $41
+- **CGC 9.5**: 2 sales, newest 2026-05-29 at $45
+- **CGC 9**: 5 sales, newest 2026-11-22 at $22
+- **CGC 8.5**: 2 sales, newest 2025-07-20 at $8
+- **CGC 7**: 1 sale, newest 2024-08-23 at $12
 
 ## 2008 Pokémon Diamond & Pearl Legends Awakened Deoxys #24
 `deoxys-legends-awakened-24` · checked 2026-12-16 · https://alt.xyz/itm/77f3c4a3-be82-4052-ac1f-19fb77e04700/sold
