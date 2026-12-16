@@ -7527,3 +7527,5 @@ arceus-japanese-design-contest-promo | ONEREAD-DONE | 2026-12-17 | replaced 3 sa
 garchomp-platinum-supreme-victors-holo-5 | ONEREAD-DONE | 2026-12-17 | replaced 13 sales (last 12 months + Alt's span per grade) with 92 from Alt; pop 27 grades
 rayquaza-c-platinum-supreme-victors-holo-8 | ONEREAD-DONE | 2026-12-17 | replaced 55 sales (last 12 months + Alt's span per grade) with 145 from Alt; pop 34 grades
 mewtwo-rumble-promo-9 | ONEREAD-DONE | 2026-12-17 | replaced 54 sales (last 12 months + Alt's span per grade) with 157 from Alt; pop 44 grades
+raichu-japanese-legend-promo-holo-44 | ONEREAD-DONE | 2026-12-17 | replaced 6 sales (last 12 months + Alt's span per grade) with 34 from Alt; pop 12 grades
+absol-g-lv-x-platinum-supreme-victors-holo-141 | ONEREAD-DONE | 2026-12-17 | replaced 27 sales (last 12 months + Alt's span per grade) with 137 from Alt; pop 35 grades

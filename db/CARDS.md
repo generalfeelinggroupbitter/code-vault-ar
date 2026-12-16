@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 327839 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 327977 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -59982,11 +59982,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9.5**: 1 sale, newest 2026-09-21 at $251
 
 ## 2009 Pokémon Legend Promo Japanese Daisuki Club 5200 Points Holo Raichu #044LP
-`raichu-japanese-legend-promo-holo-44` · checked 2026-12-16 · -
+`raichu-japanese-legend-promo-holo-44` · checked 2026-12-17 · https://alt.xyz/itm/3fcb3638-71d0-494b-8311-1bd6e349d499/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-03 at $72,000
-- **PSA 9**: 1 sale, newest 2026-11-01 at $21,600
+- **PSA 10**: 14 sales, newest 2026-12-03 at $72,000
+- **PSA 9**: 11 sales, newest 2026-11-01 at $21,600
+- **PSA 8**: 6 sales, newest 2026-08-16 at $6,500
 - **PSA 7**: 1 sale, newest 2026-12-01 at $5,261
+- **PSA 5**: 1 sale, newest 2025-01-12 at $630
+- **PSA 1**: 1 sale, newest 2026-04-14 at $3,500
 
 ## 2009 Pokémon Legend Promo Japanese Daisuki Club Gold Rank Holo Pikachu #019LP
 `pikachu-japanese-legend-promo-holo-19` · checked 2026-12-16 · -
@@ -61494,16 +61497,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-06-28 at $357
 
 ## 2009 Pokémon Platinum Supreme Victors Holo Absol G Lv X #141
-`absol-g-lv-x-platinum-supreme-victors-holo-141` · checked 2026-12-16 · -
+`absol-g-lv-x-platinum-supreme-victors-holo-141` · checked 2026-12-17 · https://alt.xyz/itm/cfb78dec-2b36-4324-beeb-2e6f2dc09b0f/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-11 at $78,000
-- **PSA 9**: 7 sales, newest 2026-11-29 at $760
-- **PSA 8**: 7 sales, newest 2026-12-14 at $400
-- **PSA 7**: 7 sales, newest 2026-11-21 at $216
-- **PSA 6**: 2 sales, newest 2026-10-15 at $250
-- **BGS 9**: 1 sale, newest 2026-11-29 at $275
-- **BGS 8.5**: 1 sale, newest 2026-10-04 at $349
-- **CGC 7.5**: 1 sale, newest 2026-10-19 at $229
+- **PSA 10**: 15 sales, newest 2026-10-11 at $78,000
+- **PSA 9**: 13 sales, newest 2026-11-29 at $760
+- **PSA 8**: 14 sales, newest 2026-12-14 at $400
+- **PSA 7**: 15 sales, newest 2026-12-09 at $189
+- **PSA 6**: 16 sales, newest 2026-10-15 at $250
+- **PSA 5**: 7 sales, newest 2026-04-17 at $50
+- **PSA 3**: 1 sale, newest 2025-08-17 at $35
+- **PSA 2**: 1 sale, newest 2023-09-07 at $6
+- **PSA 1**: 5 sales, newest 2026-05-17 at $80
+- **CGC 10**: 3 sales, newest 2026-04-10 at $719
+- **CGC 9.5**: 3 sales, newest 2026-09-13 at $1,555
+- **CGC 9**: 8 sales, newest 2026-09-15 at $400
+- **CGC 8.5**: 11 sales, newest 2026-08-04 at $187
+- **CGC 8**: 5 sales, newest 2026-09-13 at $150
+- **CGC 7**: 2 sales, newest 2026-02-22 at $50
+- **BGS 9**: 3 sales, newest 2026-11-29 at $275
+- **BGS 8.5**: 5 sales, newest 2026-10-04 at $349
+- **BGS 8**: 2 sales, newest 2026-07-18 at $145
+- **CGC 3.5**: 1 sale, newest 2025-02-03 at $24
+- **CGC 5.5**: 2 sales, newest 2025-08-17 at $25
+- **CGC 6**: 1 sale, newest 2026-06-28 at $44
+- **CGC 6.5**: 1 sale, newest 2025-12-04 at $51
+- **CGC 7.5**: 2 sales, newest 2026-10-19 at $229
+- **CGC Authentic**: 1 sale, newest 2025-08-04 at $14
 
 ## 2009 Pokémon Platinum Supreme Victors Holo Articuno #148
 `articuno-platinum-supreme-victors-holo-148` · checked 2026-12-16 · -
