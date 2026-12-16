@@ -17,6 +17,12 @@
  "certs": {},
  "sales": [
   {
+   "d": "2026-12-07",
+   "g": "SGC 10",
+   "usd": 47,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
    "d": "2026-10-12",
    "g": "PSA 10",
    "usd": 158,
@@ -27,12 +33,76 @@
    "g": "PSA 10",
    "usd": 52,
    "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-05-25",
+   "g": "CGC 10",
+   "usd": 20,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-02-22",
+   "g": "SGC 10",
+   "usd": 12,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2025-10-19",
+   "g": "CGC 10",
+   "usd": 16,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2024-07-05",
+   "g": "CGC 10",
+   "usd": 15,
+   "v": "Alt-reported eBay (best offer)"
   }
  ],
  "searched": [
   "Alt"
  ],
- "sources": [],
+ "sources": [
+  "https://alt.xyz/itm/56157960-b1eb-4996-8ee6-e6cdb1cf42af/sold"
+ ],
  "note": "Era sweep 16 Dec 2026 from Alt sold listings (90 days, sales of $50+).",
- "asOf": "2026-12-16"
+ "asOf": "2026-12-17",
+ "pop": [
+  [
+   "PSA 10",
+   5
+  ],
+  [
+   "PSA 9",
+   1
+  ],
+  [
+   "PSA 6",
+   1
+  ],
+  [
+   "CGC 10",
+   20
+  ],
+  [
+   "CGC 9.5",
+   1
+  ],
+  [
+   "CGC 8.5",
+   3
+  ],
+  [
+   "CGC 8",
+   1
+  ],
+  [
+   "CGC Pristine 10",
+   2
+  ],
+  [
+   "CGC Authentic",
+   1
+  ]
+ ]
 }

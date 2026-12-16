@@ -7446,3 +7446,5 @@ rampardos-gl-japanese-bonds-to-end-of-time-1st-edition-holo-51 | MACHINE-FAIL | 
 espeon-4-japanese-gallade-half-deck-6 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
 vespiquen-4-japanese-gallade-half-deck-3 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
 houndoom-japanese-sp-1st-edition-10 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
+bastiodon-japanese-galactics-conquest-1st-edition-63 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 3 from Alt; pop 1 grades
+kecleon-japanese-bonds-to-end-of-time-1st-edition-74 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 7 from Alt; pop 9 grades

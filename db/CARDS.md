@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 325282 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 325288 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -50503,9 +50503,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 4 sales, newest 2026-12-06 at $29
 
 ## 2008 Pokémon Bonds To the End of Time 1st Edition Japanese Kecleon #74
-`kecleon-japanese-bonds-to-end-of-time-1st-edition-74` · checked 2026-12-16 · -
+`kecleon-japanese-bonds-to-end-of-time-1st-edition-74` · checked 2026-12-17 · https://alt.xyz/itm/56157960-b1eb-4996-8ee6-e6cdb1cf42af/sold
 
 - **PSA 10**: 2 sales, newest 2026-10-12 at $158
+- **CGC 10**: 3 sales, newest 2026-05-25 at $20
+- **SGC 10**: 2 sales, newest 2026-12-07 at $47
 
 ## 2008 Pokémon Bonds To the End of Time 1st Edition Japanese Leafeon #8
 `leafeon-japanese-bonds-to-end-of-time-1st-edition-8` · checked 2026-12-17 · https://alt.xyz/itm/f93117bc-446f-43ed-9195-21b35953a742/sold
@@ -56972,9 +56974,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 5**: 1 sale, newest 2026-11-18 at $28
 
 ## 2008 Pokémon Japanese Galactic's Conquest 1st Edition Bastiodon #63
-`bastiodon-japanese-galactics-conquest-1st-edition-63` · checked 2026-12-16 · -
+`bastiodon-japanese-galactics-conquest-1st-edition-63` · checked 2026-12-17 · https://alt.xyz/itm/de5e7cde-3702-45a1-8e19-fd55cca39370/sold
 
-- **PSA 10**: 2 sales, newest 2026-09-29 at $120
+- **PSA 10**: 3 sales, newest 2026-09-29 at $120
 
 ## 2008 Pokémon Japanese Galactic's Conquest 1st Edition Slaking #74
 `slaking-japanese-galactics-conquest-1st-edition-74` · checked 2026-12-17 · https://alt.xyz/itm/e03ece87-045c-4ccd-b15b-8799400caee5/sold
