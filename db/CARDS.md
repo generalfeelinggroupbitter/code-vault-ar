@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 323185 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 323314 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -51973,14 +51973,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6**: 1 sale, newest 2026-12-10 at $89
 
 ## 2008 Pokémon Diamond and Pearl Black Star Promo Holo Heatran Lv X #DP31
-`heatran-lv-x-star-promo-holo-dp31` · checked 2026-12-16 · -
+`heatran-lv-x-star-promo-holo-dp31` · checked 2026-12-17 · https://alt.xyz/itm/0bacb160-08c1-4c98-8a23-a1e4c75d31d7/sold
 
-- **PSA 7**: 3 sales, newest 2026-11-24 at $250
-- **PSA 6**: 3 sales, newest 2026-11-15 at $65
-- **PSA 5**: 2 sales, newest 2026-11-23 at $80
-- **PSA 1**: 3 sales, newest 2026-10-25 at $100
-- **CGC 8.5**: 1 sale, newest 2026-11-23 at $113
-- **CGC 8**: 2 sales, newest 2026-10-22 at $250
+- **PSA 9**: 8 sales, newest 2025-05-25 at $300
+- **PSA 8**: 15 sales, newest 2026-09-02 at $400
+- **PSA 7**: 16 sales, newest 2026-11-24 at $250
+- **PSA 6**: 16 sales, newest 2026-11-15 at $65
+- **PSA 5**: 9 sales, newest 2026-11-23 at $80
+- **PSA 4**: 3 sales, newest 2026-11-13 at $35
+- **PSA 3**: 3 sales, newest 2026-04-19 at $18
+- **PSA 2**: 5 sales, newest 2026-11-05 at $44
+- **PSA 1**: 9 sales, newest 2026-12-15 at $55
+- **CGC 9**: 1 sale, newest 2025-10-28 at $250
+- **CGC 8.5**: 4 sales, newest 2026-11-23 at $113
+- **CGC 8**: 4 sales, newest 2026-10-22 at $250
+- **CGC 7**: 1 sale, newest 2026-04-26 at $37
+- **CGC 5.5**: 2 sales, newest 2024-12-18 at $4
+- **CGC 6**: 2 sales, newest 2026-09-26 at $45
+- **CGC 6.5**: 2 sales, newest 2026-05-05 at $11
+- **CGC 7.5**: 2 sales, newest 2025-08-17 at $24
+- **CGC Authentic**: 1 sale, newest 2025-08-04 at $17
 
 ## 2008 Pokémon Diamond and Pearl Black Star Promo Holo Palkia Lv X #DP18
 `palkia-lv-x-star-promo-holo-dp18` · checked 2026-12-16 · -
@@ -56955,9 +56967,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-06-27 at $13
 
 ## 2008 Pokémon Japanese Promo Moonlit Pursuit/Dawn Dash Special Pack Porygon Z #106
-`porygon-z-japanese-promo-106` · checked 2026-12-16 · -
+`porygon-z-japanese-promo-106` · checked 2026-12-17 · https://alt.xyz/itm/225e4c1a-3928-489e-a941-b61871b46c1b/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-14 at $231
+- **PSA 10**: 16 sales, newest 2026-12-14 at $231
+- **PSA 9**: 11 sales, newest 2026-08-25 at $28
+- **PSA 8**: 1 sale, newest 2025-01-19 at $10
+- **CGC 10**: 5 sales, newest 2026-09-20 at $35
+- **CGC 9**: 2 sales, newest 2026-01-06 at $28
+- **CGC 8.5**: 1 sale, newest 2026-01-28 at $24
+- **CGC 8**: 2 sales, newest 2026-05-08 at $25
+- **CGC 7**: 1 sale, newest 2025-01-12 at $10
+- **CGC 4**: 2 sales, newest 2025-04-02 at $13
+- **CGC 7.5**: 2 sales, newest 2025-11-06 at $3
+- **CGC Pristine 10**: 1 sale, newest 2026-04-15 at $175
 
 ## 2008 Pokémon Japanese Promo Pc Birthday Gift-Jumbo Pikachu S
 `pikachu-s-japanese-promo` · checked 2026-12-16 · https://alt.xyz/itm/b4dd4204-c272-4c4f-8f17-2a4f80f0a332/sold

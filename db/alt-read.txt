@@ -7374,3 +7374,5 @@ raichu-star-promo-dp21 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt searc
 kingdra-legends-awakened-reverse-holo-7 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
 ditto-legends-awakened-reverse-holo-27 | ONEREAD-DONE | 2026-12-17 | replaced 4 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 16 grades
 probopass-legends-awakened-13 | ONEREAD-DONE | 2026-12-17 | replaced 6 sales (last 12 months + Alt's span per grade) with 49 from Alt; pop 18 grades
+porygon-z-japanese-promo-106 | ONEREAD-DONE | 2026-12-17 | replaced 4 sales (last 12 months + Alt's span per grade) with 44 from Alt; pop 19 grades
+heatran-lv-x-star-promo-holo-dp31 | ONEREAD-DONE | 2026-12-17 | replaced 14 sales (last 12 months + Alt's span per grade) with 103 from Alt; pop 23 grades
