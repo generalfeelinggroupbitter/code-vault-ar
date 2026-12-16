@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 311484 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 311732 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -54229,25 +54229,39 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-11-24 at $51
 
 ## 2008 Pokémon Intense Fight In the Destroyed Sky Japanese 1st Edition Holo Charizard #092
-`charizard-japanese-intense-fight-in-destroyed-sky-1st-edition-holo-92` · checked 2026-12-16 · -
+`charizard-japanese-intense-fight-in-destroyed-sky-1st-edition-holo-92` · checked 2026-12-16 · https://alt.xyz/itm/4fd5731b-3750-4524-b7b7-037d54fa7b4d/sold
 
-- **PSA 10**: 14 sales, newest 2026-12-02 at $6,300
-- **PSA 9**: 9 sales, newest 2026-12-09 at $1,045
-- **PSA 8**: 4 sales, newest 2026-12-13 at $621
-- **PSA 7**: 2 sales, newest 2026-11-20 at $365
-- **PSA 6**: 3 sales, newest 2026-12-04 at $400
-- **PSA 5**: 1 sale, newest 2026-11-02 at $360
-- **PSA 2**: 1 sale, newest 2026-11-18 at $220
-- **PSA 1**: 2 sales, newest 2026-10-24 at $350
-- **CGC 10**: 1 sale, newest 2026-11-19 at $1,500
+- **PSA 10**: 16 sales, newest 2026-12-02 at $6,300
+- **PSA 9**: 14 sales, newest 2026-12-09 at $1,045
+- **PSA 8**: 15 sales, newest 2026-12-13 at $621
+- **PSA 7**: 14 sales, newest 2026-11-20 at $365
+- **PSA 6**: 16 sales, newest 2026-12-04 at $400
+- **PSA 5**: 15 sales, newest 2026-11-02 at $360
+- **PSA 4**: 10 sales, newest 2025-10-19 at $97
+- **PSA 3**: 9 sales, newest 2026-06-07 at $192
+- **PSA 2**: 6 sales, newest 2026-11-18 at $220
+- **PSA 1**: 14 sales, newest 2026-10-24 at $350
+- **CGC 10**: 7 sales, newest 2026-11-19 at $1,500
+- **CGC 9.5**: 2 sales, newest 2025-03-02 at $228
+- **CGC 9**: 9 sales, newest 2026-05-03 at $1,913
+- **CGC 8.5**: 3 sales, newest 2026-03-06 at $350
 - **CGC 8**: 2 sales, newest 2026-11-01 at $468
-- **CGC 7**: 1 sale, newest 2026-12-08 at $500
-- **BGS 9.5**: 1 sale, newest 2026-10-12 at $1,413
-- **BGS 7.5**: 1 sale, newest 2026-11-15 at $356
+- **CGC 7**: 3 sales, newest 2026-12-08 at $500
+- **BGS 9.5**: 5 sales, newest 2026-10-12 at $1,413
+- **BGS 9**: 7 sales, newest 2026-07-08 at $899
+- **BGS 8.5**: 5 sales, newest 2025-01-13 at $210
+- **BGS 8**: 1 sale, newest 2025-10-19 at $125
+- **BGS 7.5**: 4 sales, newest 2026-11-15 at $356
+- **CGC 3.5**: 1 sale, newest 2026-07-21 at $113
 - **CGC 4**: 1 sale, newest 2026-12-07 at $131
-- **CGC 5**: 2 sales, newest 2026-11-20 at $270
+- **CGC 4.5**: 1 sale, newest 2026-04-13 at $110
+- **CGC 5**: 3 sales, newest 2026-11-20 at $270
+- **CGC 5.5**: 2 sales, newest 2025-12-08 at $76
 - **CGC 6**: 1 sale, newest 2026-10-16 at $300
-- **CGC 6.5**: 1 sale, newest 2026-12-02 at $156
+- **CGC 6.5**: 6 sales, newest 2026-12-02 at $156
+- **CGC 7.5**: 4 sales, newest 2026-08-10 at $500
+- **CGC Authentic**: 4 sales, newest 2026-06-07 at $1,870
+- **PSA Authentic**: 2 sales, newest 2025-07-24 at $1,400
 
 ## 2008 Pokémon Intense Fight In the Destroyed Sky Japanese 1st Edition Holo Drifloon #44
 `drifloon-japanese-intense-fight-in-destroyed-sky-1st-edition-holo-44` · checked 2026-12-16 · -
@@ -55472,21 +55486,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-09-27 at $195
 
 ## 2008 Pokémon Promo World Championship Psychic Lock Jason Klaczynski Jolteon Gold Star #101
-`jolteon-world-championship-psychic-lock-promo-101` · checked 2026-12-16 · -
+`jolteon-world-championship-psychic-lock-promo-101` · checked 2026-12-16 · https://alt.xyz/itm/652a96e8-edc5-40ab-830a-8860c8169651/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-17 at $7,250
-- **PSA 9**: 2 sales, newest 2026-09-30 at $740
-- **PSA 8**: 6 sales, newest 2026-12-06 at $300
-- **PSA 7**: 4 sales, newest 2026-11-13 at $450
-- **PSA 5**: 1 sale, newest 2026-11-22 at $206
-- **PSA 1**: 4 sales, newest 2026-10-20 at $300
-- **CGC 10**: 1 sale, newest 2026-10-04 at $995
+- **PSA 10**: 13 sales, newest 2026-11-17 at $7,250
+- **PSA 9**: 11 sales, newest 2026-09-30 at $740
+- **PSA 8**: 15 sales, newest 2026-12-06 at $300
+- **PSA 7**: 11 sales, newest 2026-11-13 at $450
+- **PSA 6**: 14 sales, newest 2026-07-30 at $91
+- **PSA 5**: 11 sales, newest 2026-11-22 at $206
+- **PSA 4**: 5 sales, newest 2026-09-08 at $200
+- **PSA 3**: 3 sales, newest 2025-10-12 at $149
+- **PSA 2**: 4 sales, newest 2026-07-29 at $103
+- **PSA 1**: 13 sales, newest 2026-10-20 at $300
+- **CGC 10**: 3 sales, newest 2026-10-04 at $995
 - **CGC 9.5**: 1 sale, newest 2026-10-18 at $390
-- **CGC 8.5**: 1 sale, newest 2026-09-26 at $750
-- **CGC 8**: 1 sale, newest 2026-12-13 at $132
+- **CGC 8.5**: 4 sales, newest 2026-09-26 at $750
+- **CGC 8**: 2 sales, newest 2025-01-21 at $162
 - **CGC 7**: 1 sale, newest 2026-11-29 at $234
-- **CGC 5**: 1 sale, newest 2026-11-01 at $250
-- **CGC 6**: 1 sale, newest 2026-10-19 at $300
+- **BGS 9**: 1 sale, newest 2024-07-27 at $213
+- **CGC 2**: 1 sale, newest 2023-12-10 at $32
+- **CGC 5**: 2 sales, newest 2026-11-01 at $250
+- **CGC 6**: 2 sales, newest 2026-10-19 at $300
+- **CGC 6.5**: 1 sale, newest 2026-03-15 at $84
+- **CGC Pristine 10**: 1 sale, newest 2026-09-02 at $3,500
 
 ## 2008 Pokémon Stormfront Japanese 1st Edition Gengar #32
 `gengar-japanese-stormfront-1st-edition-32` · checked 2026-12-16 · -
