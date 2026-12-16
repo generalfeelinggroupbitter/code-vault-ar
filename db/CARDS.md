@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 310911 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 311088 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -51853,13 +51853,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7**: 1 sale, newest 2026-11-02 at $71
 
 ## 2008 Pokémon Diamond and Pearl Great Encounters Holo Togekiss #11
-`togekiss-great-encounters-holo-11` · checked 2026-12-16 · -
+`togekiss-great-encounters-holo-11` · checked 2026-12-16 · https://alt.xyz/itm/2618c58a-4128-4715-b436-1facbead835a/sold
 
-- **PSA 10**: 7 sales, newest 2026-11-22 at $4,080
-- **PSA 9**: 5 sales, newest 2026-10-25 at $432
-- **PSA 8**: 1 sale, newest 2026-11-06 at $81
-- **PSA 7**: 2 sales, newest 2026-10-09 at $79
-- **CGC 8.5**: 1 sale, newest 2026-12-11 at $70
+- **PSA 10**: 16 sales, newest 2026-11-22 at $4,080
+- **PSA 9**: 16 sales, newest 2026-10-25 at $432
+- **PSA 8**: 16 sales, newest 2026-11-06 at $81
+- **PSA 7**: 15 sales, newest 2026-10-09 at $79
+- **PSA 6**: 3 sales, newest 2026-05-22 at $25
+- **PSA 5**: 1 sale, newest 2024-11-19 at $15
+- **PSA 4**: 1 sale, newest 2026-04-05 at $14
+- **PSA 3**: 2 sales, newest 2025-12-31 at $8
+- **CGC 10**: 7 sales, newest 2026-03-16 at $103
+- **CGC 9.5**: 1 sale, newest 2024-09-17 at $33
+- **CGC 9**: 7 sales, newest 2026-04-15 at $43
+- **CGC 8.5**: 4 sales, newest 2026-12-11 at $70
+- **CGC 8**: 2 sales, newest 2026-05-18 at $28
+- **BGS 9**: 2 sales, newest 2026-05-02 at $68
+- **CGC 1**: 1 sale, newest 2026-10-19 at $29
+- **CGC 5**: 1 sale, newest 2024-07-28 at $12
+- **CGC 6.5**: 1 sale, newest 2026-04-03 at $18
+- **CGC 7.5**: 3 sales, newest 2026-07-08 at $31
+- **CGC Authentic**: 3 sales, newest 2026-07-19 at $6
+- **CGC Pristine 10**: 1 sale, newest 2025-01-24 at $230
 
 ## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Foil Combusken #35
 `combusken-great-encounters-reverse-holo-35` · checked 2026-12-16 · -
@@ -52431,18 +52446,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 2 sales, newest 2021-10-04 at $91
 
 ## 2008 Pokémon Diamond and Pearl Legends Awakened Holo Magnezone Lv X #142
-`magnezone-lv-x-legends-awakened-holo-142` · checked 2026-12-16 · -
+`magnezone-lv-x-legends-awakened-holo-142` · checked 2026-12-16 · https://alt.xyz/itm/211b11d5-1209-4aa6-b889-5dd0aeff25a4/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-15 at $7,500
-- **PSA 9**: 3 sales, newest 2026-11-15 at $1,187
-- **PSA 8**: 3 sales, newest 2026-11-24 at $248
-- **PSA 7**: 4 sales, newest 2026-10-06 at $914
-- **PSA 1**: 1 sale, newest 2026-10-21 at $77
-- **CGC 9**: 1 sale, newest 2026-09-27 at $425
+- **PSA 10**: 16 sales, newest 2026-12-15 at $7,500
+- **PSA 9**: 11 sales, newest 2026-11-15 at $1,187
+- **PSA 8**: 16 sales, newest 2026-11-24 at $248
+- **PSA 7**: 15 sales, newest 2026-10-06 at $914
+- **PSA 6**: 16 sales, newest 2026-09-01 at $100
+- **PSA 5**: 2 sales, newest 2026-01-07 at $32
+- **PSA 4**: 2 sales, newest 2023-05-25 at $6
+- **PSA 1**: 2 sales, newest 2026-10-21 at $77
+- **CGC 10**: 2 sales, newest 2026-08-30 at $900
+- **CGC 9.5**: 2 sales, newest 2026-01-11 at $175
+- **CGC 9**: 5 sales, newest 2026-09-27 at $425
+- **CGC 8.5**: 4 sales, newest 2026-06-01 at $84
+- **CGC 8**: 2 sales, newest 2025-05-25 at $27
 - **CGC 7**: 1 sale, newest 2026-09-26 at $150
-- **BGS 9**: 2 sales, newest 2026-12-03 at $312
-- **BGS 8**: 1 sale, newest 2026-09-24 at $156
-- **CGC 6.5**: 1 sale, newest 2026-11-15 at $77
+- **BGS 9**: 5 sales, newest 2026-12-03 at $312
+- **BGS 8**: 3 sales, newest 2026-09-24 at $156
+- **CGC 6.5**: 2 sales, newest 2026-11-15 at $77
+- **CGC 7.5**: 5 sales, newest 2026-07-09 at $75
 
 ## 2008 Pokémon Diamond and Pearl Legends Awakened Holo Mesprit Lv X #143
 `mesprit-lv-x-legends-awakened-holo-143` · checked 2026-12-16 · https://alt.xyz/itm/7e5fe7b5-5c8d-4e99-981f-49a942fb3bd2/sold
