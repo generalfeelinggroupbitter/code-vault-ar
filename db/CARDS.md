@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 320766 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 320855 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -52669,10 +52669,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-11-08 at $300
 
 ## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Slowbro #54
-`slowbro-great-encounters-reverse-holo-54` · checked 2026-12-16 · -
+`slowbro-great-encounters-reverse-holo-54` · checked 2026-12-16 · https://alt.xyz/itm/c28dd4de-8a21-4cca-809a-da5616f1f0e5/sold
 
+- **PSA 10**: 1 sale, newest 2024-04-25 at $178
 - **PSA 9**: 1 sale, newest 2026-09-21 at $495
-- **CGC 10**: 1 sale, newest 2026-12-13 at $400
+- **PSA 8**: 3 sales, newest 2026-09-03 at $104
+- **CGC 10**: 9 sales, newest 2026-12-13 at $400
+- **CGC 9.5**: 2 sales, newest 2025-08-21 at $30
+- **CGC 9**: 4 sales, newest 2025-11-02 at $42
+- **CGC 8**: 1 sale, newest 2025-12-14 at $13
+- **CGC 3**: 1 sale, newest 2026-04-20 at $5
+- **CGC 4.5**: 1 sale, newest 2024-02-11 at $1
+- **CGC Pristine 10**: 2 sales, newest 2026-04-25 at $450
 
 ## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Slowpoke #82
 `slowpoke-great-encounters-reverse-holo-82` · checked 2026-12-16 · https://alt.xyz/itm/6ba746f7-c1f4-4b10-a345-1ac7ec63abb8/sold
@@ -52872,11 +52880,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2025-12-31 at $95
 
 ## 2008 Pokémon Diamond and Pearl Legends Awakened City Championships Dratini #91
-`dratini-legends-awakened-91` · checked 2026-12-16 · -
+`dratini-legends-awakened-91` · checked 2026-12-16 · https://alt.xyz/itm/8f030a7d-09b5-4f1a-bca0-c0261777c597/sold
 
-- **PSA 10**: 1 sale, newest 2026-09-20 at $492
-- **PSA 9**: 3 sales, newest 2026-11-10 at $130
-- **PSA 7**: 1 sale, newest 2026-09-21 at $70
+- **PSA 10**: 16 sales, newest 2026-09-20 at $492
+- **PSA 9**: 16 sales, newest 2026-11-10 at $130
+- **PSA 8**: 6 sales, newest 2026-08-03 at $60
+- **PSA 7**: 6 sales, newest 2026-09-21 at $70
+- **PSA 6**: 1 sale, newest 2024-06-19 at $7
+- **CGC 10**: 2 sales, newest 2026-04-03 at $60
+- **CGC 9.5**: 1 sale, newest 2025-12-17 at $46
+- **CGC 9**: 6 sales, newest 2026-11-02 at $48
+- **CGC 8.5**: 2 sales, newest 2026-11-12 at $44
+- **CGC 8**: 3 sales, newest 2026-05-05 at $20
+- **CGC 7**: 1 sale, newest 2024-12-23 at $12
+- **CGC 5.5**: 2 sales, newest 2026-04-28 at $14
+- **CGC 6**: 1 sale, newest 2026-11-11 at $31
+- **CGC 6.5**: 4 sales, newest 2025-02-02 at $5
+- **CGC 7.5**: 2 sales, newest 2024-11-24 at $11
+- **CGC Authentic**: 2 sales, newest 2026-02-13 at $12
 
 ## 2008 Pokémon Diamond and Pearl Legends Awakened Deoxys Speed Form #26
 `deoxys-speed-form-legends-awakened-26` · checked 2026-12-16 · https://alt.xyz/itm/92a51a95-4a12-46f6-a40a-c34da937c175/sold
