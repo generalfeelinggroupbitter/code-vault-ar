@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 323314 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 323364 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -55166,10 +55166,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 5.5**: 1 sale, newest 2024-10-11 at $3
 
 ## 2008 Pokémon Galactics Conquest 1st Edition Japanese Houndoom #19
-`houndoom-japanese-galactics-conquest-1st-edition-19` · checked 2026-12-16 · -
+`houndoom-japanese-galactics-conquest-1st-edition-19` · checked 2026-12-17 · https://alt.xyz/itm/4ffd2e23-a609-4718-a0bd-6e49485cc00f/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-20 at $105
-- **PSA 9**: 2 sales, newest 2026-12-06 at $51
+- **PSA 10**: 5 sales, newest 2026-11-20 at $105
+- **PSA 9**: 7 sales, newest 2026-12-06 at $51
+- **PSA 8**: 2 sales, newest 2026-12-12 at $32
+- **CGC 8**: 1 sale, newest 2025-03-18 at $11
+- **CGC Authentic**: 1 sale, newest 2026-10-31 at $150
 
 ## 2008 Pokémon Galactics Conquest 1st Edition Japanese Psyduck #26
 `psyduck-japanese-galactics-conquest-1st-edition-26` · checked 2026-12-16 · https://alt.xyz/itm/3417830c-4c8b-48d1-8cf8-dfd44402f31d/sold
@@ -55634,10 +55637,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 2 sales, newest 2026-05-27 at $300
 
 ## 2008 Pokémon Great Encounters Reverse Holo Weezing #31
-`weezing-great-encounters-reverse-holo-31` · checked 2026-12-16 · -
+`weezing-great-encounters-reverse-holo-31` · checked 2026-12-17 · https://alt.xyz/itm/2ade254a-79d1-4292-811c-01857b37ffa0/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-13 at $285
-- **CGC 9**: 1 sale, newest 2026-10-12 at $54
+- **PSA 10**: 3 sales, newest 2025-07-01 at $165
+- **PSA 9**: 5 sales, newest 2026-10-13 at $285
+- **CGC 10**: 11 sales, newest 2025-09-05 at $55
+- **CGC 9.5**: 4 sales, newest 2025-10-16 at $14
+- **CGC 9**: 15 sales, newest 2026-12-04 at $31
+- **CGC 8.5**: 2 sales, newest 2026-01-07 at $12
 
 ## 2008 Pokémon Half Deck Japanese 1st Edition Holo Palkia #5
 `palkia-japanese-half-deck-1st-edition-holo-5` · checked 2026-12-16 · https://alt.xyz/itm/a72265cb-a0df-415d-a5fd-975d44f9f713/sold
