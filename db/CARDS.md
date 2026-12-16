@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 313857 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 313893 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -52108,12 +52108,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 3 sales, newest 2026-11-15 at $204
 
 ## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Floatzel #37
-`floatzel-great-encounters-reverse-holo-37` · checked 2026-12-16 · -
+`floatzel-great-encounters-reverse-holo-37` · checked 2026-12-16 · https://alt.xyz/itm/e516f415-a8f8-43b5-b534-5cd84c46dff3/sold
 
-- **PSA 10**: 1 sale, newest 2026-09-20 at $2,880
-- **PSA 8**: 1 sale, newest 2026-11-15 at $60
-- **CGC 10**: 2 sales, newest 2026-12-09 at $300
-- **CGC 9**: 1 sale, newest 2026-11-07 at $90
+- **PSA 10**: 4 sales, newest 2026-09-20 at $2,880
+- **PSA 9**: 3 sales, newest 2024-09-05 at $9
+- **PSA 8**: 2 sales, newest 2026-11-15 at $60
+- **CGC 10**: 9 sales, newest 2026-12-09 at $300
+- **CGC 9.5**: 14 sales, newest 2026-09-28 at $50
+- **CGC 9**: 16 sales, newest 2026-11-07 at $90
+- **CGC Pristine 10**: 1 sale, newest 2024-12-07 at $63
 
 ## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Grovyle #40
 `grovyle-great-encounters-reverse-holo-40` · checked 2026-12-16 · -
@@ -55416,13 +55419,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2025-07-13 at $77
 
 ## 2008 Pokémon Japanese Promo 10th Anniversary Squirtle #9
-`squirtle-japanese-promo-9` · checked 2026-12-16 · -
+`squirtle-japanese-promo-9` · checked 2026-12-16 · https://alt.xyz/itm/5a5f7847-be7e-4f91-9bda-c9ea87611a3f/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-14 at $1,726
-- **PSA 9**: 2 sales, newest 2026-11-29 at $472
-- **PSA 8**: 3 sales, newest 2026-12-01 at $391
-- **PSA 7**: 1 sale, newest 2026-10-10 at $306
-- **PSA 1**: 1 sale, newest 2026-12-09 at $210
+- **PSA 10**: 3 sales, newest 2026-12-14 at $1,726
+- **PSA 9**: 2 sales, newest 2026-12-15 at $515
+- **PSA 8**: 1 sale, newest 2026-11-18 at $305
 
 ## 2008 Pokémon Japanese Promo Bonds To End of Time Gym Challenge Alakazam 4 #12
 `alakazam-4-japanese-promo-12` · checked 2026-12-16 · https://alt.xyz/itm/0c7fab0a-574b-4ea4-9fcb-ce0da4d26621/sold
