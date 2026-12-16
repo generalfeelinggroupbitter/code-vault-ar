@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 323130 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 323185 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -53382,11 +53382,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-08-02 at $32
 
 ## 2008 Pokémon Diamond and Pearl Legends Awakened Probopass #13
-`probopass-legends-awakened-13` · checked 2026-12-16 · -
+`probopass-legends-awakened-13` · checked 2026-12-17 · https://alt.xyz/itm/8795f6c4-54c1-4252-9b1c-90eceb735b9e/sold
 
-- **PSA 8**: 1 sale, newest 2026-09-22 at $53
-- **CGC 10**: 4 sales, newest 2026-11-05 at $192
+- **PSA 10**: 5 sales, newest 2025-11-23 at $355
+- **PSA 9**: 13 sales, newest 2025-01-25 at $25
+- **PSA 8**: 8 sales, newest 2026-09-24 at $46
+- **PSA 7**: 1 sale, newest 2026-06-06 at $11
+- **PSA 6**: 5 sales, newest 2026-09-07 at $11
+- **CGC 10**: 9 sales, newest 2026-11-05 at $192
 - **CGC 9.5**: 1 sale, newest 2026-10-11 at $60
+- **CGC 9**: 4 sales, newest 2026-11-30 at $16
+- **CGC 7**: 2 sales, newest 2026-09-16 at $6
+- **BGS 9**: 1 sale, newest 2026-02-01 at $15
 
 ## 2008 Pokémon Diamond and Pearl Legends Awakened Reverse Foil Mewtwo #11
 `mewtwo-legends-awakened-reverse-holo-11` · checked 2026-12-17 · https://alt.xyz/itm/d1bfe7ac-3e62-4d6c-b551-4ffc115592de/sold
@@ -53440,10 +53447,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2024-02-17 at $6
 
 ## 2008 Pokémon Diamond and Pearl Legends Awakened Reverse Holo Ditto #27
-`ditto-legends-awakened-reverse-holo-27` · checked 2026-12-16 · -
+`ditto-legends-awakened-reverse-holo-27` · checked 2026-12-17 · https://alt.xyz/itm/4645bcfa-1117-4d48-a86c-f6c4471ae9f5/sold
 
-- **PSA 8**: 3 sales, newest 2026-10-29 at $200
-- **CGC 8.5**: 1 sale, newest 2026-10-29 at $269
+- **PSA 9**: 1 sale, newest 2024-02-17 at $79
+- **PSA 8**: 9 sales, newest 2026-10-29 at $200
+- **PSA 7**: 2 sales, newest 2026-08-22 at $218
+- **PSA 4**: 1 sale, newest 2024-11-17 at $17
+- **CGC 8.5**: 2 sales, newest 2026-10-29 at $269
+- **CGC 8**: 1 sale, newest 2026-05-15 at $30
 
 ## 2008 Pokémon Diamond and Pearl Legends Awakened Reverse Holo Dragonair #52
 `dragonair-legends-awakened-reverse-holo-52` · checked 2026-12-16 · -

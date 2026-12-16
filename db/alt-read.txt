@@ -7372,3 +7372,5 @@ heracross-4-japanese-gallade-half-deck-2 | MACHINE-FAIL | 2026-12-17 | no exact 
 gallade-4-lv-x-japanese-infernape-vs-sp-deck-kit-purple-9 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
 raichu-star-promo-dp21 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
 kingdra-legends-awakened-reverse-holo-7 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
+ditto-legends-awakened-reverse-holo-27 | ONEREAD-DONE | 2026-12-17 | replaced 4 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 16 grades
+probopass-legends-awakened-13 | ONEREAD-DONE | 2026-12-17 | replaced 6 sales (last 12 months + Alt's span per grade) with 49 from Alt; pop 18 grades
