@@ -7439,3 +7439,10 @@ roserade-gl-japanese-bonds-to-end-of-time-1st-edition-7 | ONEREAD-DONE | 2026-12
 azelf-legends-awakened-holo-19 | ONEREAD-DONE | 2026-12-17 | replaced 7 sales (last 12 months + Alt's span per grade) with 21 from Alt; pop 11 grades
 infernape-japanese-dialga-half-deck-1st-edition-4 | ONEREAD-DONE | 2026-12-17 | replaced 4 sales (last 12 months + Alt's span per grade) with 36 from Alt; pop 19 grades
 torterra-japanese-intense-fight-in-destroyed-sky-1st-edition-59 | ONEREAD-DONE | 2026-12-17 | replaced 4 sales (last 12 months + Alt's span per grade) with 67 from Alt; pop 21 grades
+wigglytuff-great-encounters-reverse-holo-32 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: 1999 Pokemon Vending Series Masaki Promo Japanese Holo Alakazam #065 / 2025 Pokemon Scarlet and Violet Destined Rivals Illustration Rare Crustle #186 / 2021 Pokemon Celebrations Classic Collection Base Set Holo Blastoise #2
+vespiquen-4-japanese-gallade-half-deck-1st-edition-3 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
+rampardos-gl-japanese-bonds-to-end-of-time-51 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
+rampardos-gl-japanese-bonds-to-end-of-time-1st-edition-holo-51 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
+espeon-4-japanese-gallade-half-deck-6 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
+vespiquen-4-japanese-gallade-half-deck-3 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
+houndoom-japanese-sp-1st-edition-10 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
