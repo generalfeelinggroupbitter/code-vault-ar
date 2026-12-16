@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 329553 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 329675 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -60967,14 +60967,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 2 sales, newest 2026-07-19 at $203
 
 ## 2009 Pokémon Platinum Holo Swablu #SH5
-`swablu-platinum-holo-sh5` · checked 2026-12-16 · -
+`swablu-platinum-holo-sh5` · checked 2026-12-17 · https://alt.xyz/itm/acfb0326-9c45-4870-9cfa-7955305704ed/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-25 at $30,000
-- **PSA 9**: 5 sales, newest 2026-12-03 at $2,580
-- **PSA 8**: 10 sales, newest 2026-12-15 at $350
-- **PSA 7**: 2 sales, newest 2026-11-16 at $275
-- **PSA 6**: 1 sale, newest 2026-09-30 at $270
-- **CGC 8.5**: 2 sales, newest 2026-10-03 at $250
+- **PSA 10**: 2 sales, newest 2026-10-25 at $30,000
+- **PSA 9**: 16 sales, newest 2026-12-03 at $2,580
+- **PSA 8**: 16 sales, newest 2026-12-15 at $350
+- **PSA 7**: 16 sales, newest 2026-11-16 at $275
+- **PSA 6**: 16 sales, newest 2026-09-30 at $270
+- **PSA 5**: 2 sales, newest 2025-11-15 at $16
+- **PSA 4**: 4 sales, newest 2024-11-18 at $16
+- **PSA 3**: 1 sale, newest 2025-07-15 at $67
+- **CGC 9**: 4 sales, newest 2026-04-07 at $199
+- **CGC 8.5**: 15 sales, newest 2026-11-01 at $168
+- **CGC 8**: 6 sales, newest 2026-12-06 at $162
+- **BGS 8**: 1 sale, newest 2026-08-02 at $119
+- **CGC 6.5**: 2 sales, newest 2026-07-01 at $70
+- **CGC Authentic**: 1 sale, newest 2026-09-27 at $132
+- **SGC 5**: 1 sale, newest 2023-07-18 at $16
+- **SGC 9**: 1 sale, newest 2022-03-06 at $62
 
 ## 2009 Pokémon Platinum Holo Weavile G #17
 `weavile-g-platinum-holo-17` · checked 2026-12-16 · -
@@ -61061,12 +61071,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-10-09 at $200
 
 ## 2009 Pokémon Platinum Reverse Holo Giratina #28
-`giratina-platinum-reverse-holo-28` · checked 2026-12-16 · -
+`giratina-platinum-reverse-holo-28` · checked 2026-12-17 · https://alt.xyz/itm/59df0203-50d6-4700-a224-9a5ae2641dc4/sold
 
-- **PSA 10**: 2 sales, newest 2026-09-27 at $30,600
-- **PSA 9**: 3 sales, newest 2026-10-25 at $12,000
+- **PSA 10**: 8 sales, newest 2026-09-27 at $30,600
+- **PSA 9**: 7 sales, newest 2026-10-25 at $12,000
+- **PSA 8**: 6 sales, newest 2026-12-08 at $196
+- **PSA 7**: 5 sales, newest 2026-09-11 at $85
+- **PSA 6**: 5 sales, newest 2026-09-13 at $17
+- **PSA 4**: 2 sales, newest 2023-10-30 at $6
+- **PSA 1**: 1 sale, newest 2026-06-16 at $80
 - **CGC 10**: 1 sale, newest 2026-10-31 at $2,279
-- **CGC 9**: 2 sales, newest 2026-10-27 at $350
+- **CGC 9**: 4 sales, newest 2026-12-13 at $161
+- **CGC 8.5**: 4 sales, newest 2026-11-01 at $138
+- **CGC 8**: 3 sales, newest 2025-08-10 at $26
+- **CGC Authentic**: 1 sale, newest 2026-09-06 at $16
 
 ## 2009 Pokémon Platinum Reverse Holo Honchkrow G #77
 `honchkrow-g-platinum-reverse-holo-77` · checked 2026-12-16 · -

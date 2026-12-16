@@ -7547,3 +7547,5 @@ moltres-platinum-supreme-victors-holo-149 | ONEREAD-DONE | 2026-12-17 | replaced
 arceus-platinum-holo-ar9 | ONEREAD-DONE | 2026-12-17 | replaced 27 sales (last 12 months + Alt's span per grade) with 152 from Alt; pop 33 grades
 flygon-lv-x-platinum-rising-rivals-holo-105 | ONEREAD-DONE | 2026-12-17 | replaced 28 sales (last 12 months + Alt's span per grade) with 96 from Alt; pop 29 grades
 lucario-platinum-rising-rivals-holo-8 | ONEREAD-DONE | 2026-12-17 | replaced 5 sales (last 12 months + Alt's span per grade) with 76 from Alt; pop 25 grades
+giratina-platinum-reverse-holo-28 | ONEREAD-DONE | 2026-12-17 | replaced 8 sales (last 12 months + Alt's span per grade) with 47 from Alt; pop 20 grades
+swablu-platinum-holo-sh5 | ONEREAD-DONE | 2026-12-17 | replaced 21 sales (last 12 months + Alt's span per grade) with 104 from Alt; pop 26 grades
