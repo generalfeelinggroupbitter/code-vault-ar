@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 315727 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 316090 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -51701,13 +51701,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 5.5**: 2 sales, newest 2026-12-01 at $63
 
 ## 2008 Pokémon Diamond and Pearl Black Star Promo Holo Premium Box Dialga #DP26
-`dialga-star-promo-holo-dp26` · checked 2026-12-16 · -
+`dialga-star-promo-holo-dp26` · checked 2026-12-16 · https://alt.xyz/itm/8344b74b-e2bf-4cde-b948-4922336a0601/sold
 
-- **PSA 9**: 6 sales, newest 2026-12-08 at $1,100
-- **PSA 8**: 3 sales, newest 2026-10-05 at $680
-- **PSA 6**: 1 sale, newest 2026-09-21 at $100
-- **PSA 5**: 2 sales, newest 2026-10-12 at $63
-- **CGC 6.5**: 1 sale, newest 2026-10-12 at $65
+- **PSA 10**: 2 sales, newest 2025-01-12 at $3,000
+- **PSA 9**: 15 sales, newest 2026-12-08 at $1,100
+- **PSA 8**: 16 sales, newest 2026-10-05 at $680
+- **PSA 7**: 16 sales, newest 2026-12-10 at $31
+- **PSA 6**: 16 sales, newest 2026-12-13 at $31
+- **PSA 5**: 7 sales, newest 2026-12-02 at $36
+- **PSA 4**: 1 sale, newest 2026-06-01 at $18
+- **PSA 3**: 2 sales, newest 2025-10-17 at $13
+- **CGC 10**: 3 sales, newest 2026-02-16 at $530
+- **CGC 8.5**: 3 sales, newest 2026-04-26 at $85
+- **CGC 8**: 3 sales, newest 2026-03-17 at $35
+- **CGC 7**: 5 sales, newest 2026-11-25 at $36
+- **BGS 8**: 1 sale, newest 2023-08-10 at $11
+- **CGC 1**: 1 sale, newest 2026-08-30 at $31
+- **CGC 5**: 2 sales, newest 2026-05-12 at $15
+- **CGC 5.5**: 9 sales, newest 2026-09-27 at $18
+- **CGC 6**: 8 sales, newest 2026-08-30 at $11
+- **CGC 6.5**: 4 sales, newest 2026-10-12 at $65
+- **CGC 7.5**: 3 sales, newest 2026-07-19 at $12
 
 ## 2008 Pokémon Diamond and Pearl Black Star Promo Holo Regigigas Lv X #DP30
 `regigigas-lv-x-star-promo-holo-dp30` · checked 2026-12-16 · https://alt.xyz/itm/4d1fab8c-bf76-43ff-8649-56f8e22b95f5/sold
@@ -54222,12 +54236,41 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8.5**: 2 sales, newest 2026-11-19 at $145
 
 ## 2008 Pokémon Dp Promos Mewtwo #DP28
-`mewtwo-promo-dp28` · checked 2026-12-16 · -
+`mewtwo-promo-dp28` · checked 2026-12-16 · https://alt.xyz/itm/d5783841-1251-439a-8eb5-083c2e9c5ebb/sold
 
-- **PSA 8**: 2 sales, newest 2026-12-11 at $1,398
-- **PSA 7**: 5 sales, newest 2026-12-13 at $433
-- **PSA 6**: 3 sales, newest 2026-12-13 at $455
-- **PSA 5**: 1 sale, newest 2026-12-10 at $103
+- **PSA 10**: 4 sales, newest 2026-10-18 at $204,000
+- **PSA 9**: 15 sales, newest 2026-09-13 at $6,900
+- **PSA 8**: 13 sales, newest 2026-12-08 at $2,000
+- **PSA 7**: 16 sales, newest 2026-12-15 at $530
+- **PSA 6**: 11 sales, newest 2026-12-12 at $300
+- **PSA 5**: 15 sales, newest 2026-11-15 at $183
+- **PSA 4**: 16 sales, newest 2026-10-28 at $143
+- **PSA 3**: 13 sales, newest 2026-12-03 at $51
+- **PSA 2**: 5 sales, newest 2026-10-03 at $200
+- **PSA 1**: 15 sales, newest 2026-12-06 at $123
+- **CGC 10**: 5 sales, newest 2026-11-12 at $31,200
+- **CGC 9**: 2 sales, newest 2026-09-26 at $3,457
+- **CGC 8.5**: 14 sales, newest 2026-09-11 at $599
+- **CGC 8**: 10 sales, newest 2026-12-12 at $600
+- **CGC 7**: 9 sales, newest 2026-12-11 at $499
+- **BGS 9**: 1 sale, newest 2026-05-13 at $383
+- **BGS 8**: 5 sales, newest 2026-09-21 at $321
+- **BGS 3**: 1 sale, newest 2025-03-17 at $25
+- **BGS 7**: 1 sale, newest 2026-08-10 at $75
+- **BGS 7.5**: 1 sale, newest 2026-11-11 at $244
+- **CGC 1**: 1 sale, newest 2026-06-08 at $85
+- **CGC 3**: 1 sale, newest 2026-05-27 at $45
+- **CGC 3.5**: 2 sales, newest 2025-04-12 at $30
+- **CGC 4**: 4 sales, newest 2026-09-28 at $100
+- **CGC 4.5**: 4 sales, newest 2026-06-21 at $75
+- **CGC 5**: 2 sales, newest 2026-10-01 at $99
+- **CGC 5.5**: 4 sales, newest 2026-11-08 at $250
+- **CGC 6**: 2 sales, newest 2026-11-12 at $405
+- **CGC 6.5**: 4 sales, newest 2026-02-22 at $69
+- **CGC 7.5**: 13 sales, newest 2026-11-15 at $255
+- **CGC Authentic**: 4 sales, newest 2026-12-02 at $90
+- **PSA 6.5**: 1 sale, newest 2026-10-15 at $751
+- **PSA 8.5**: 2 sales, newest 2025-02-13 at $100
 
 ## 2008 Pokémon Dp Promos Regigigas #DP40
 `regigigas-promo-dp40` · checked 2026-12-16 · -
@@ -54572,12 +54615,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 2 sales, newest 2026-10-27 at $20
 
 ## 2008 Pokémon Galactics Conquest Unlimited Japanese Scyther #94
-`scyther-japanese-galactics-conquest-94` · checked 2026-12-16 · -
+`scyther-japanese-galactics-conquest-94` · checked 2026-12-16 · https://alt.xyz/itm/0d01e626-ceae-4d95-8ef3-4b6b9c7f5a2c/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-18 at $1,500
-- **PSA 9**: 3 sales, newest 2026-10-26 at $100
+- **PSA 10**: 16 sales, newest 2026-11-18 at $1,500
+- **PSA 9**: 16 sales, newest 2026-10-26 at $100
+- **PSA 8**: 2 sales, newest 2024-10-17 at $15
+- **PSA 7**: 5 sales, newest 2026-08-27 at $40
+- **PSA 6**: 1 sale, newest 2026-07-08 at $34
 - **PSA 2**: 1 sale, newest 2026-09-27 at $50
-- **CGC 9.5**: 1 sale, newest 2026-10-08 at $95
+- **CGC 9.5**: 3 sales, newest 2026-10-08 at $95
+- **CGC 9**: 1 sale, newest 2025-10-26 at $26
+- **BGS 9.5**: 1 sale, newest 2022-07-09 at $46
+- **CGC 7.5**: 1 sale, newest 2026-04-26 at $17
 
 ## 2008 Pokémon Galactics Conquest Unlimited Japanese Shaymin #14
 `shaymin-japanese-galactics-conquest-14` · checked 2026-12-16 · -
@@ -55271,9 +55320,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 4 sales, newest 2026-11-04 at $163
 
 ## 2008 Pokémon Japanese Diamond & Pearl Temple of Anger 1st Edition Deoxys #447
-`deoxys-japanese-temple-of-anger-1st-edition-447` · checked 2026-12-16 · -
+`deoxys-japanese-temple-of-anger-1st-edition-447` · checked 2026-12-16 · https://alt.xyz/itm/a40701b2-aac1-49dd-93b8-1018b7d5b9e3/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-22 at $840
+- **PSA 10**: 8 sales, newest 2026-11-22 at $840
+- **PSA 9**: 4 sales, newest 2026-04-19 at $125
+- **PSA 8**: 4 sales, newest 2026-08-26 at $40
 
 ## 2008 Pokémon Japanese Diamond & Pearl Temple of Anger 1st Edition Ditto #156
 `ditto-japanese-temple-of-anger-1st-edition-156` · checked 2026-12-16 · -
