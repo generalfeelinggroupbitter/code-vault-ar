@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 326642 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 326833 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -61077,16 +61077,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 2 sales, newest 2026-11-11 at $302
 
 ## 2009 Pokémon Platinum Rising Rivals Holo Infernape 4 Lv X #108
-`infernape-4-lv-x-platinum-rising-rivals-holo-108` · checked 2026-12-16 · -
+`infernape-4-lv-x-platinum-rising-rivals-holo-108` · checked 2026-12-17 · https://alt.xyz/itm/972d1412-8b54-4f04-91fb-6d2e3e82692b/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-18 at $34,800
-- **PSA 9**: 4 sales, newest 2026-11-15 at $1,290
-- **PSA 8**: 6 sales, newest 2026-12-13 at $710
-- **PSA 7**: 7 sales, newest 2026-12-13 at $355
-- **PSA 6**: 1 sale, newest 2026-09-24 at $444
-- **PSA 5**: 1 sale, newest 2026-12-13 at $200
-- **CGC 9**: 3 sales, newest 2026-11-14 at $900
-- **BGS 8.5**: 1 sale, newest 2026-10-14 at $1,025
+- **PSA 10**: 8 sales, newest 2026-10-18 at $34,800
+- **PSA 9**: 15 sales, newest 2026-11-15 at $1,290
+- **PSA 8**: 14 sales, newest 2026-12-13 at $710
+- **PSA 7**: 16 sales, newest 2026-12-13 at $355
+- **PSA 6**: 9 sales, newest 2026-09-24 at $444
+- **PSA 5**: 7 sales, newest 2026-12-13 at $200
+- **PSA 4**: 1 sale, newest 2026-03-22 at $49
+- **PSA 3**: 1 sale, newest 2026-02-04 at $40
+- **PSA 1**: 2 sales, newest 2026-08-15 at $230
+- **CGC 9.5**: 1 sale, newest 2024-02-02 at $90
+- **CGC 9**: 8 sales, newest 2026-11-14 at $900
+- **CGC 8.5**: 2 sales, newest 2026-03-23 at $238
+- **CGC 8**: 4 sales, newest 2024-12-04 at $52
+- **BGS 9**: 1 sale, newest 2024-05-22 at $140
+- **BGS 8.5**: 3 sales, newest 2026-10-14 at $1,025
+- **CGC 5.5**: 2 sales, newest 2026-12-15 at $160
+- **CGC 6.5**: 1 sale, newest 2026-06-01 at $250
+- **CGC 7.5**: 1 sale, newest 2024-06-19 at $36
+- **CGC Authentic**: 1 sale, newest 2026-06-07 at $38
 
 ## 2009 Pokémon Platinum Rising Rivals Holo Jirachi #7
 `jirachi-platinum-rising-rivals-holo-7` · checked 2026-12-16 · -
@@ -61124,19 +61135,36 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 4 sales, newest 2026-11-16 at $229
 
 ## 2009 Pokémon Platinum Rising Rivals Holo Pikachu #112
-`pikachu-platinum-rising-rivals-holo-112` · checked 2026-12-16 · -
+`pikachu-platinum-rising-rivals-holo-112` · checked 2026-12-17 · https://alt.xyz/itm/0fc2c60f-4e0e-4c3d-9bce-3f2da53a683f/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-03 at $210,000
-- **PSA 9**: 8 sales, newest 2026-12-13 at $3,120
-- **PSA 8**: 7 sales, newest 2026-12-09 at $690
-- **PSA 7**: 7 sales, newest 2026-11-15 at $840
-- **PSA 6**: 4 sales, newest 2026-12-05 at $300
-- **PSA 5**: 2 sales, newest 2026-11-22 at $300
-- **CGC 9**: 1 sale, newest 2026-12-05 at $610
-- **CGC 8.5**: 4 sales, newest 2026-11-20 at $563
-- **BGS 8.5**: 1 sale, newest 2026-10-18 at $1,809
-- **CGC 7.5**: 1 sale, newest 2026-11-18 at $405
-- **SGC 8**: 2 sales, newest 2026-11-29 at $218
+- **PSA 10**: 8 sales, newest 2026-12-03 at $210,000
+- **PSA 9**: 16 sales, newest 2026-11-26 at $3,998
+- **PSA 8**: 15 sales, newest 2026-12-09 at $690
+- **PSA 7**: 16 sales, newest 2026-11-15 at $840
+- **PSA 6**: 14 sales, newest 2026-12-05 at $300
+- **PSA 5**: 12 sales, newest 2026-11-22 at $300
+- **PSA 4**: 3 sales, newest 2026-08-30 at $100
+- **PSA 3**: 3 sales, newest 2026-08-28 at $150
+- **PSA 2**: 1 sale, newest 2026-04-26 at $172
+- **PSA 1**: 4 sales, newest 2026-08-20 at $136
+- **CGC 10**: 1 sale, newest 2025-06-21 at $1,350
+- **CGC 9**: 5 sales, newest 2026-12-05 at $610
+- **CGC 8.5**: 15 sales, newest 2026-11-20 at $563
+- **CGC 8**: 11 sales, newest 2026-09-03 at $499
+- **CGC 7**: 4 sales, newest 2026-08-19 at $250
+- **BGS 9**: 8 sales, newest 2026-06-12 at $600
+- **BGS 8.5**: 2 sales, newest 2026-10-18 at $1,809
+- **BGS 8**: 1 sale, newest 2021-11-06 at $71
+- **CGC 4**: 1 sale, newest 2026-12-06 at $89
+- **CGC 5.5**: 1 sale, newest 2024-11-22 at $19
+- **CGC 6**: 3 sales, newest 2026-08-06 at $185
+- **CGC 6.5**: 1 sale, newest 2025-08-17 at $32
+- **CGC 7.5**: 5 sales, newest 2026-11-18 at $405
+- **PSA 2.5**: 1 sale, newest 2025-10-02 at $31
+- **PSA 8.5**: 1 sale, newest 2021-11-28 at $163
+- **PSA Authentic**: 3 sales, newest 2026-06-29 at $911
+- **SGC 8**: 3 sales, newest 2026-11-29 at $218
+- **SGC 9.5**: 1 sale, newest 2024-08-06 at $145
 
 ## 2009 Pokémon Platinum Rising Rivals Holo Roserade Gl #12
 `roserade-gl-platinum-rising-rivals-holo-12` · checked 2026-12-16 · -

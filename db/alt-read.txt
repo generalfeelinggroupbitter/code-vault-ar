@@ -7515,3 +7515,5 @@ gyarados-g-japanese-galactics-conquest-1st-edition-28 | MACHINE-FAIL | 2026-12-1
 rapidash-4-japanese-infernape-half-deck-1st-edition-1 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
 magnezone-japanese-giratina-vs-dialga-1st-edition-3 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
 cherubi-stormfront-reverse-holo-56 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
+infernape-4-lv-x-platinum-rising-rivals-holo-108 | ONEREAD-DONE | 2026-12-17 | replaced 25 sales (last 12 months + Alt's span per grade) with 97 from Alt; pop 32 grades
+pikachu-platinum-rising-rivals-holo-112 | ONEREAD-DONE | 2026-12-17 | replaced 40 sales (last 12 months + Alt's span per grade) with 159 from Alt; pop 37 grades
