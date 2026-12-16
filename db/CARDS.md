@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 325288 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 325348 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -49921,11 +49921,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **Factory Sealed**: 1 sale, newest 2026-12-07 at $900
 
 ## 2008 Diamond & Pearl Promos Japanese Battle Road Spring 2008 Visitors Prize Magnezone #93
-`magnezone-japanese-promo-93` · checked 2026-12-16 · -
+`magnezone-japanese-promo-93` · checked 2026-12-17 · https://alt.xyz/itm/a6a244c3-373f-47dc-9c70-1b1dde8a4c7b/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-07 at $158
-- **PSA 9**: 1 sale, newest 2026-10-07 at $65
-- **PSA 8**: 1 sale, newest 2026-11-17 at $72
+- **PSA 10**: 9 sales, newest 2026-10-07 at $158
+- **PSA 9**: 4 sales, newest 2026-10-07 at $65
+- **PSA 8**: 6 sales, newest 2026-11-17 at $72
+- **PSA 5**: 2 sales, newest 2026-08-30 at $16
+- **CGC 10**: 2 sales, newest 2025-07-30 at $20
+- **CGC 9**: 3 sales, newest 2026-06-14 at $14
+- **CGC 8**: 1 sale, newest 2025-10-19 at $10
 
 ## 2008 Diamond & Pearl Promos Japanese Collection Challenge: Giratina and the Sky's Bouquet: Shaymi Croagunk #122
 `croagunk-japanese-promo-122` · checked 2026-12-16 · -
@@ -53076,10 +53080,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-10-07 at $1,000
 
 ## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Solrock #85
-`solrock-great-encounters-reverse-holo-85` · checked 2026-12-16 · -
+`solrock-great-encounters-reverse-holo-85` · checked 2026-12-17 · https://alt.xyz/itm/88f0177d-d4ce-4144-8740-bf4dc73e8710/sold
 
-- **PSA 9**: 1 sale, newest 2026-11-15 at $156
-- **CGC 10**: 1 sale, newest 2026-09-29 at $140
+- **PSA 10**: 2 sales, newest 2026-08-20 at $800
+- **PSA 9**: 4 sales, newest 2026-11-15 at $156
+- **CGC 10**: 4 sales, newest 2026-09-29 at $140
+- **CGC 9.5**: 3 sales, newest 2026-07-05 at $40
+- **CGC 9**: 11 sales, newest 2025-03-16 at $12
+- **CGC 8.5**: 11 sales, newest 2025-10-23 at $15
+- **CGC 8**: 3 sales, newest 2025-03-24 at $6
+- **CGC 7**: 1 sale, newest 2024-08-24 at $10
 
 ## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Swablu #86
 `swablu-great-encounters-reverse-holo-86` · checked 2026-12-17 · https://alt.xyz/itm/97e81adf-db82-4560-91c3-72476430329c/sold
