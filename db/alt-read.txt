@@ -7392,3 +7392,5 @@ leafeon-japanese-bonds-to-end-of-time-1st-edition-8 | ONEREAD-DONE | 2026-12-17 
 gastly-stormfront-reverse-holo-62 | ONEREAD-DONE | 2026-12-17 | replaced 4 sales (last 12 months + Alt's span per grade) with 17 from Alt; pop 15 grades
 lotad-japanese-galactics-conquest-6 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 24 from Alt; pop 6 grades
 dusknoir-stormfront-reverse-holo-17 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 23 from Alt; pop 11 grades
+gliscor-legends-awakened-holo-5 | ONEREAD-DONE | 2026-12-17 | replaced 4 sales (last 12 months + Alt's span per grade) with 52 from Alt; pop 21 grades
+glaceon-majestic-dawn-reverse-holo-20 | ONEREAD-DONE | 2026-12-17 | replaced 6 sales (last 12 months + Alt's span per grade) with 42 from Alt; pop 20 grades
