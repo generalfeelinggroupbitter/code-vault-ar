@@ -7237,3 +7237,5 @@ arcanine-japanese-bonds-to-end-of-time-1st-edition-10 | ONEREAD-DONE | 2026-12-1
 lucario-gl-japanese-bonds-to-end-of-time-1st-edition-53 | ONEREAD-DONE | 2026-12-16 | replaced 8 sales (last 12 months + Alt's span per grade) with 66 from Alt; pop 21 grades
 magikarp-japanese-intense-fight-in-destroyed-sky-1st-edition-16 | ONEREAD-DONE | 2026-12-16 | replaced 10 sales (last 12 months + Alt's span per grade) with 43 from Alt; pop 16 grades
 blaziken-japanese-galactics-conquest-1st-edition-holo-22 | ONEREAD-DONE | 2026-12-16 | replaced 9 sales (last 12 months + Alt's span per grade) with 53 from Alt; pop 23 grades
+hitmonchan-japanese-galactics-conquest-1st-edition-96 | ONEREAD-DONE | 2026-12-16 | replaced 11 sales (last 12 months + Alt's span per grade) with 44 from Alt; pop 23 grades
+hippowdon-lv-x-japanese-bonds-to-end-of-time-1st-edition-56 | ONEREAD-DONE | 2026-12-16 | replaced 11 sales (last 12 months + Alt's span per grade) with 56 from Alt; pop 18 grades

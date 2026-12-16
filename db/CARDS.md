@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 319491 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 319569 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -54701,10 +54701,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-10-26 at $80
 
 ## 2008 Pokémon Galactics Conquest 1st Edition Japanese Hitmonchan #96
-`hitmonchan-japanese-galactics-conquest-1st-edition-96` · checked 2026-12-16 · -
+`hitmonchan-japanese-galactics-conquest-1st-edition-96` · checked 2026-12-16 · https://alt.xyz/itm/b5bcb265-30ef-4493-b3d8-2924a4bc2899/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-11 at $518
-- **PSA 9**: 4 sales, newest 2026-10-16 at $75
+- **PSA 10**: 16 sales, newest 2026-12-11 at $518
+- **PSA 9**: 15 sales, newest 2026-10-16 at $75
+- **PSA 8**: 2 sales, newest 2025-10-08 at $20
+- **PSA 7**: 2 sales, newest 2025-04-14 at $8
+- **CGC 10**: 2 sales, newest 2025-02-27 at $23
+- **CGC 9.5**: 1 sale, newest 2025-10-19 at $19
+- **CGC 9**: 2 sales, newest 2026-11-22 at $46
+- **CGC 8.5**: 2 sales, newest 2025-04-10 at $19
+- **CGC 8**: 1 sale, newest 2025-07-20 at $13
+- **CGC 5.5**: 1 sale, newest 2024-10-11 at $3
 
 ## 2008 Pokémon Galactics Conquest 1st Edition Japanese Houndoom #19
 `houndoom-japanese-galactics-conquest-1st-edition-19` · checked 2026-12-16 · -
@@ -55497,13 +55505,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-10-10 at $100
 
 ## 2008 Pokémon Japanese Bonds To the End of Time 1st Edition Hippowdon Lv X #56
-`hippowdon-lv-x-japanese-bonds-to-end-of-time-1st-edition-56` · checked 2026-12-16 · -
+`hippowdon-lv-x-japanese-bonds-to-end-of-time-1st-edition-56` · checked 2026-12-16 · https://alt.xyz/itm/dc88c2b0-80fc-4923-b5be-fb4c29c59bc9/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-13 at $610
-- **PSA 9**: 3 sales, newest 2026-11-15 at $110
-- **PSA 8**: 1 sale, newest 2026-10-24 at $72
-- **CGC 10**: 1 sale, newest 2026-10-07 at $237
+- **PSA 10**: 16 sales, newest 2026-12-13 at $610
+- **PSA 9**: 14 sales, newest 2026-11-15 at $110
+- **PSA 8**: 4 sales, newest 2026-10-24 at $72
+- **PSA 7**: 5 sales, newest 2026-05-05 at $58
+- **PSA 3**: 2 sales, newest 2026-08-18 at $37
+- **CGC 10**: 7 sales, newest 2026-10-07 at $237
+- **CGC 9.5**: 1 sale, newest 2025-09-06 at $30
 - **CGC 9**: 2 sales, newest 2026-12-05 at $51
+- **CGC 8.5**: 1 sale, newest 2026-06-27 at $45
+- **BGS 9**: 1 sale, newest 2024-07-01 at $16
+- **CGC Authentic**: 2 sales, newest 2026-08-19 at $20
+- **CGC Pristine 10**: 1 sale, newest 2026-09-12 at $389
 
 ## 2008 Pokémon Japanese Bonds To the End of Time 1st Edition Lucario Gl #53
 `lucario-gl-japanese-bonds-to-end-of-time-1st-edition-53` · checked 2026-12-16 · https://alt.xyz/itm/385f6d0c-a074-4bcf-b96a-4615e62d204f/sold
