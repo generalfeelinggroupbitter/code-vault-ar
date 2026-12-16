@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 323519 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 323597 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -50150,12 +50150,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 3 sales, newest 2026-10-31 at $110
 
 ## 2008 Legends Awakened English Crosshatch Holo (Cross. Holo) Pokémon League Uxie #43
-`uxie-legends-awakened-holo-43` · checked 2026-12-16 · -
+`uxie-legends-awakened-holo-43` · checked 2026-12-17 · https://alt.xyz/itm/d83e3c5b-f533-43b2-b052-22351c146eca/sold
 
-- **PSA 9**: 3 sales, newest 2026-11-08 at $178
-- **PSA 6**: 1 sale, newest 2026-12-03 at $55
-- **CGC 10**: 2 sales, newest 2026-10-15 at $90
-- **CGC 8**: 1 sale, newest 2026-10-21 at $85
+- **PSA 10**: 7 sales, newest 2026-07-05 at $309
+- **PSA 9**: 13 sales, newest 2026-11-08 at $178
+- **PSA 8**: 3 sales, newest 2026-10-07 at $40
+- **PSA 7**: 4 sales, newest 2026-09-01 at $10
+- **PSA 6**: 3 sales, newest 2026-12-03 at $55
+- **CGC 10**: 13 sales, newest 2026-10-15 at $90
+- **CGC 9.5**: 1 sale, newest 2025-12-06 at $25
+- **CGC 9**: 3 sales, newest 2026-09-21 at $35
+- **CGC 8.5**: 3 sales, newest 2026-02-08 at $11
+- **CGC 8**: 2 sales, newest 2026-10-21 at $85
+- **CGC 7**: 1 sale, newest 2026-10-11 at $22
+- **CGC 6**: 1 sale, newest 2026-11-21 at $17
+- **CGC 6.5**: 1 sale, newest 2026-10-04 at $13
+- **CGC 7.5**: 1 sale, newest 2026-10-04 at $18
+- **CGC Authentic**: 7 sales, newest 2026-03-29 at $7
 
 ## 2008 Legends Awakened English Reverse Holo Chinchou #87
 `chinchou-legends-awakened-reverse-holo-87` · checked 2026-12-16 · -
@@ -56397,9 +56408,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 2 sales, newest 2026-12-09 at $36
 
 ## 2008 Pokémon Japanese Diamond & Pearl Cry From the Mysterious Yanmega #222
-`yanmega-japanese-cry-from-mysterious-222` · checked 2026-12-16 · -
+`yanmega-japanese-cry-from-mysterious-222` · checked 2026-12-17 · https://alt.xyz/itm/b6e37fc4-427a-4f49-8b51-66946012a744/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-23 at $235
+- **PSA 10**: 16 sales, newest 2026-11-23 at $235
+- **PSA 9**: 6 sales, newest 2026-08-19 at $38
+- **PSA 8**: 2 sales, newest 2022-12-25 at $17
 
 ## 2008 Pokémon Japanese Diamond & Pearl Cry from the Mysterious Yanmega Holo
 `yanmega-japanese-diamond-pearl-cry-from-the-mysterious-holo` · checked 2026-12-11 · https://alt.xyz/itm/b6e37fc4-427a-4f49-8b51-66946012a744/sold
