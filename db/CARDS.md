@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 323776 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 323858 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -50203,13 +50203,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 15 sales, newest 2026-11-15 at $299
 
 ## 2008 Pokémon 11th Movie Commemoration Promo Japanese Holo Icy Sky's Shaymin #1
-`icy-skys-shaymin-japanese-11th-movie-commemoration-promo-holo-1` · checked 2026-12-16 · -
+`icy-skys-shaymin-japanese-11th-movie-commemoration-promo-holo-1` · checked 2026-12-17 · https://alt.xyz/itm/4f6d02c9-cc59-478e-9450-448712dd0f30/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-10 at $151
-- **PSA 9**: 8 sales, newest 2026-12-13 at $75
-- **PSA 8**: 1 sale, newest 2026-10-09 at $91
-- **CGC 10**: 1 sale, newest 2026-11-08 at $81
-- **BGS 9.5**: 1 sale, newest 2026-11-01 at $51
+- **PSA 10**: 14 sales, newest 2026-12-10 at $151
+- **PSA 9**: 16 sales, newest 2026-12-13 at $100
+- **PSA 8**: 8 sales, newest 2026-12-08 at $40
+- **PSA 7**: 9 sales, newest 2026-08-30 at $13
+- **PSA 6**: 3 sales, newest 2026-11-25 at $21
+- **PSA 5**: 1 sale, newest 2026-07-23 at $28
+- **PSA 4**: 1 sale, newest 2026-04-26 at $22
+- **PSA 1**: 1 sale, newest 2026-06-19 at $43
+- **CGC 10**: 12 sales, newest 2026-11-08 at $81
+- **CGC 9.5**: 2 sales, newest 2026-12-08 at $33
+- **CGC 9**: 9 sales, newest 2026-10-30 at $45
+- **CGC 8.5**: 2 sales, newest 2025-08-11 at $14
+- **CGC 8**: 5 sales, newest 2026-11-22 at $24
+- **BGS 10**: 4 sales, newest 2026-01-01 at $70
+- **BGS 9.5**: 8 sales, newest 2026-11-01 at $51
+- **BGS 9**: 1 sale, newest 2026-09-24 at $30
+- **CGC 3**: 1 sale, newest 2026-08-02 at $7
+- **CGC 4**: 3 sales, newest 2024-06-05 at $8
+- **CGC 5.5**: 2 sales, newest 2026-02-15 at $12
+- **CGC 7.5**: 1 sale, newest 2026-02-26 at $11
+- **CGC Authentic**: 1 sale, newest 2025-03-09 at $13
+- **CGC Pristine 10**: 5 sales, newest 2026-10-18 at $118
 
 ## 2008 Pokémon 11th Movie Commemoration Promo Japanese Holo Magnezone #4
 `magnezone-japanese-11th-movie-commemoration-promo-holo-4` · checked 2026-12-16 · -
