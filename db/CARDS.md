@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 326833 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 327120 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -59184,27 +59184,53 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 3 sales, newest 2026-11-04 at $850
 
 ## 2009 Pokémon Diamond and Pearl Black Star Promo Holo Charizard G Lv X #DP45
-`charizard-g-lv-x-star-promo-holo-dp45` · checked 2026-12-16 · -
+`charizard-g-lv-x-star-promo-holo-dp45` · checked 2026-12-17 · https://alt.xyz/itm/83c8cd48-df17-4424-8159-4bb0c125e710/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-15 at $108,000
-- **PSA 9**: 12 sales, newest 2026-11-22 at $2,220
-- **PSA 8**: 16 sales, newest 2026-12-13 at $700
+- **PSA 10**: 9 sales, newest 2026-11-15 at $108,000
+- **PSA 9**: 13 sales, newest 2026-11-22 at $2,220
+- **PSA 8**: 15 sales, newest 2026-12-13 at $700
 - **PSA 7**: 16 sales, newest 2026-12-09 at $489
-- **PSA 6**: 16 sales, newest 2026-12-06 at $261
-- **PSA 5**: 16 sales, newest 2026-12-14 at $255
-- **PSA 4**: 6 sales, newest 2026-12-06 at $210
-- **PSA 1**: 1 sale, newest 2026-11-25 at $200
-- **CGC 9**: 3 sales, newest 2026-12-13 at $1,800
-- **CGC 8.5**: 4 sales, newest 2026-11-23 at $679
-- **CGC 8**: 2 sales, newest 2026-12-13 at $700
-- **BGS 8.5**: 1 sale, newest 2026-09-27 at $1,900
-- **BGS 8**: 1 sale, newest 2026-09-26 at $1,000
-- **BGS 7.5**: 1 sale, newest 2026-09-26 at $700
-- **CGC 4.5**: 1 sale, newest 2026-11-10 at $200
-- **CGC 6**: 5 sales, newest 2026-11-18 at $250
-- **CGC 6.5**: 7 sales, newest 2026-12-04 at $288
+- **PSA 6**: 16 sales, newest 2026-12-09 at $199
+- **PSA 5**: 15 sales, newest 2026-12-14 at $255
+- **PSA 4**: 14 sales, newest 2026-12-09 at $195
+- **PSA 3**: 13 sales, newest 2026-12-09 at $108
+- **PSA 2**: 16 sales, newest 2026-12-14 at $100
+- **PSA 1**: 15 sales, newest 2026-11-26 at $184
+- **CGC 9**: 5 sales, newest 2026-12-12 at $1,300
+- **CGC 8.5**: 16 sales, newest 2026-11-23 at $679
+- **CGC 8**: 14 sales, newest 2026-12-13 at $700
+- **CGC 7**: 6 sales, newest 2026-08-16 at $228
+- **BGS 9**: 1 sale, newest 2025-01-14 at $520
+- **BGS 8.5**: 4 sales, newest 2026-09-27 at $1,900
+- **BGS 8**: 12 sales, newest 2026-09-26 at $1,000
+- **BGS 5**: 2 sales, newest 2026-09-08 at $200
+- **BGS 5.5**: 1 sale, newest 2026-06-26 at $150
+- **BGS 6.5**: 1 sale, newest 2023-01-15 at $51
+- **BGS 7**: 2 sales, newest 2026-01-14 at $105
+- **BGS 7.5**: 2 sales, newest 2026-09-26 at $700
+- **CGC 2.5**: 3 sales, newest 2026-11-15 at $125
+- **CGC 3**: 3 sales, newest 2026-06-14 at $65
+- **CGC 4**: 1 sale, newest 2026-02-10 at $41
+- **CGC 4.5**: 2 sales, newest 2026-11-10 at $200
+- **CGC 5**: 1 sale, newest 2026-10-16 at $199
+- **CGC 5.5**: 8 sales, newest 2026-09-07 at $175
+- **CGC 6**: 11 sales, newest 2026-11-18 at $250
+- **CGC 6.5**: 16 sales, newest 2026-12-06 at $156
+- **CGC 7.5**: 11 sales, newest 2026-07-05 at $228
+- **CGC Authentic**: 7 sales, newest 2026-12-11 at $60
+- **PSA 1.5**: 1 sale, newest 2026-04-11 at $578
+- **PSA 4.5**: 1 sale, newest 2026-04-12 at $275
 - **PSA 6.5**: 1 sale, newest 2026-10-23 at $700
-- **PSA 8.5**: 2 sales, newest 2026-11-08 at $2,037
+- **PSA 8.5**: 3 sales, newest 2026-11-08 at $2,037
+- **PSA Authentic**: 1 sale, newest 2025-12-28 at $36
+- **SGC 3**: 2 sales, newest 2024-02-19 at $28
+- **SGC 4**: 2 sales, newest 2026-10-09 at $120
+- **SGC 6**: 3 sales, newest 2026-05-13 at $182
+- **SGC 7**: 3 sales, newest 2026-07-12 at $204
+- **SGC 8**: 3 sales, newest 2024-02-04 at $95
+- **SGC 8.5**: 1 sale, newest 2022-11-10 at $116
+- **SGC 9**: 3 sales, newest 2025-07-27 at $275
+- **SGC 9.5**: 1 sale, newest 2022-02-27 at $840
 
 ## 2009 Pokémon Diamond and Pearl Black Star Promo Holo Darkrai #DP52
 `darkrai-star-promo-holo-dp52` · checked 2026-12-16 · -
@@ -61179,27 +61205,39 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-18 at $6,000
 
 ## 2009 Pokémon Platinum Rising Rivals Holo Snorlax Lv X #111
-`snorlax-lv-x-platinum-rising-rivals-holo-111` · checked 2026-12-16 · -
+`snorlax-lv-x-platinum-rising-rivals-holo-111` · checked 2026-12-17 · https://alt.xyz/itm/4f5da6a2-fad4-4611-b8c9-9859e3cdda81/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-25 at $103,700
-- **PSA 9**: 11 sales, newest 2026-11-29 at $3,550
-- **PSA 8**: 6 sales, newest 2026-11-15 at $1,560
-- **PSA 7**: 10 sales, newest 2026-12-05 at $1,400
-- **PSA 6**: 8 sales, newest 2026-12-05 at $790
-- **PSA 5**: 6 sales, newest 2026-11-14 at $710
-- **PSA 4**: 3 sales, newest 2026-12-13 at $630
-- **PSA 3**: 5 sales, newest 2026-11-29 at $355
-- **PSA 2**: 1 sale, newest 2026-11-25 at $500
-- **PSA 1**: 6 sales, newest 2026-12-13 at $510
+- **PSA 10**: 9 sales, newest 2026-10-25 at $103,700
+- **PSA 9**: 16 sales, newest 2026-11-29 at $3,550
+- **PSA 8**: 15 sales, newest 2026-11-15 at $1,560
+- **PSA 7**: 16 sales, newest 2026-12-05 at $1,400
+- **PSA 6**: 14 sales, newest 2026-12-05 at $790
+- **PSA 5**: 15 sales, newest 2026-11-14 at $710
+- **PSA 4**: 8 sales, newest 2026-12-13 at $630
+- **PSA 3**: 8 sales, newest 2026-11-29 at $355
+- **PSA 2**: 3 sales, newest 2026-11-25 at $500
+- **PSA 1**: 14 sales, newest 2026-12-13 at $510
 - **CGC 9.5**: 1 sale, newest 2026-11-19 at $2,799
 - **CGC 9**: 1 sale, newest 2026-10-14 at $4,288
-- **CGC 8.5**: 6 sales, newest 2026-11-30 at $2,000
-- **BGS 9**: 1 sale, newest 2026-10-29 at $4,479
-- **BGS 8.5**: 1 sale, newest 2026-11-12 at $1,621
-- **BGS 8**: 1 sale, newest 2026-11-07 at $923
+- **CGC 8.5**: 16 sales, newest 2026-11-30 at $2,000
+- **CGC 8**: 9 sales, newest 2026-07-01 at $960
+- **BGS 9.5**: 3 sales, newest 2025-11-30 at $2,846
+- **BGS 9**: 3 sales, newest 2026-10-29 at $4,479
+- **BGS 8.5**: 3 sales, newest 2026-11-12 at $1,621
+- **BGS 8**: 3 sales, newest 2026-11-07 at $923
+- **BGS 6.5**: 1 sale, newest 2024-05-09 at $124
+- **BGS 7**: 1 sale, newest 2024-04-12 at $104
+- **BGS 7.5**: 1 sale, newest 2026-09-09 at $975
 - **CGC 3.5**: 1 sale, newest 2026-10-03 at $699
-- **CGC 4.5**: 1 sale, newest 2026-11-08 at $680
+- **CGC 4**: 1 sale, newest 2026-02-05 at $250
+- **CGC 4.5**: 3 sales, newest 2026-11-08 at $680
 - **CGC 5**: 2 sales, newest 2026-11-04 at $700
+- **CGC 5.5**: 1 sale, newest 2024-02-12 at $56
+- **CGC 6**: 1 sale, newest 2025-07-27 at $144
+- **CGC 6.5**: 1 sale, newest 2026-04-05 at $649
+- **CGC 7.5**: 3 sales, newest 2026-05-24 at $552
+- **CGC Authentic**: 1 sale, newest 2026-08-02 at $324
+- **PSA 8.5**: 3 sales, newest 2025-05-18 at $600
 
 ## 2009 Pokémon Platinum Rising Rivals Holo Surfing Pikachu #114
 `surfing-pikachu-platinum-rising-rivals-holo-114` · checked 2026-12-16 · -

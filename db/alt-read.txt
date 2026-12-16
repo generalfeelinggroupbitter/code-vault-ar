@@ -7517,3 +7517,5 @@ magnezone-japanese-giratina-vs-dialga-1st-edition-3 | MACHINE-FAIL | 2026-12-17 
 cherubi-stormfront-reverse-holo-56 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
 infernape-4-lv-x-platinum-rising-rivals-holo-108 | ONEREAD-DONE | 2026-12-17 | replaced 25 sales (last 12 months + Alt's span per grade) with 97 from Alt; pop 32 grades
 pikachu-platinum-rising-rivals-holo-112 | ONEREAD-DONE | 2026-12-17 | replaced 40 sales (last 12 months + Alt's span per grade) with 159 from Alt; pop 37 grades
+charizard-g-lv-x-star-promo-holo-dp45 | ONEREAD-DONE | 2026-12-17 | replaced 113 sales (last 12 months + Alt's span per grade) with 296 from Alt; pop 53 grades
+snorlax-lv-x-platinum-rising-rivals-holo-111 | ONEREAD-DONE | 2026-12-17 | replaced 73 sales (last 12 months + Alt's span per grade) with 177 from Alt; pop 41 grades
