@@ -313,7 +313,7 @@ body.real #pill, body.real #fitBtn, body.real #hint { display: none !important; 
 .snapstat { position: absolute; z-index: 2; left: 50%; top: calc(env(safe-area-inset-top, 0px) + 64px); transform: translateX(-50%); padding: 10px 16px; border-radius: 999px; font: 700 13.5px Poppins, sans-serif; white-space: nowrap; }
 .snapres { position: absolute; z-index: 2; left: 12px; right: 12px; bottom: calc(env(safe-area-inset-bottom, 0px) + 14px); max-width: 520px; margin: 0 auto; padding: 16px; border-radius: 20px; display: grid; gap: 10px; }
 .snapres[hidden] { display: none; }
-.snapres b { font-size: 16px; } .snapres small { color: var(--muted); font-size: 12.5px; margin-top: -6px; }
+.snapres b { font-size: 16px; } .snapres small { color: var(--muted); font-size: 12.5px; margin-top: -6px; overflow-wrap: anywhere; min-width: 0; } .snapres > * { min-width: 0; }   /* 17 Dec: a long reader line no longer pushes the sheet off the screen */
 .snapres .srtip { margin-top: -4px; font-size: 11.5px; } .snapres .srtip b { font-size: 11.5px; }
 .snapv canvas.photo { object-fit: contain; }
 .srlabel { width: 100%; max-height: 90px; object-fit: contain; border-radius: 8px; background: #000; }
@@ -2133,6 +2133,14 @@ function countScan() {
   try { localStorage.setItem("cv.scansUsed", String(scansUsed() + 1)); } catch (e) {}
   showFreeLeft(); const n = FREE_SCANS - scansUsed(); toast(n > 0 ? n + " free scan" + (n === 1 ? "" : "s") + " left" : "That was your last free scan");
 }
+// 17 Dec 2026 (owner: a clear CGC Typhlosion label "Couldn't read the label"): the reader's answer was cut off before its end
+// (it ran out of room after the set name), so the whole answer failed to parse although grader, grade, cert and name were all in it.
+// Take every "key":"value" pair that did arrive.
+function salvageRead(raw) {
+  const o = {}, t = String(raw).slice(String(raw).indexOf("{"));
+  for (const m of t.matchAll(/"(grader|grade|cert|name|year|set|num|lang|desc)"\s*:\s*"((?:[^"\\]|\\.)*)"/g)) { try { o[m[1]] = JSON.parse('"' + m[2] + '"'); } catch (e) { o[m[1]] = m[2]; } }
+  return o;
+}
 async function visionRead(frame, b, vw, vh, force) {
   if (!OWNER && !scanCounted && scansUsed() >= FREE_SCANS) { scanLimitSheet(); return null; }
   if (visionN >= 200 || (!force && performance.now() < visionWait)) return null; visionN++;   // 15:33: the old cap of 30 a session left Scans stuck on "Reading the label…"
@@ -2146,7 +2154,7 @@ async function visionRead(frame, b, vw, vh, force) {
   scanClock.bytes = small.length;
   const ctl = new AbortController(), t = setTimeout(() => ctl.abort(), 12000); let refused = false;
   const ask = (img) => fetch(SCAN_INBOX + "/read", { method: "POST", headers: { "content-type": "text/plain" }, body: JSON.stringify({ img }), signal: ctl.signal })
-    .then((r) => { visionRead.last = "HTTP " + r.status; if (!r.ok) { refused = true; return r.text().then((t) => { visionRead.last += " " + t.slice(0, 80); return null; }); } return r.json(); }).then((o) => { if (o) visionRead.last += " " + JSON.stringify(o).slice(0, 160); return o && !o.error ? o : null; }).catch((e) => { visionRead.last = "no answer: " + String(e && e.name || e).slice(0, 40); return null; });   // 16 Dec 2026: what the reader said, shown on "Couldn't read the label" until this is fixed
+    .then((r) => { visionRead.last = "HTTP " + r.status; if (!r.ok) { refused = true; return r.text().then((t) => { visionRead.last += " " + t.slice(0, 80); return null; }); } return r.json(); }).then((o) => { if (o) visionRead.last += " " + JSON.stringify(o).slice(0, 160); if (o && !o.error && !o.none && !o.name && !o.cert && o.raw) Object.assign(o, salvageRead(o.raw)); return o && !o.error ? o : null; }).catch((e) => { visionRead.last = "no answer: " + String(e && e.name || e).slice(0, 40); return null; });   // 16 Dec 2026: what the reader said, shown on "Couldn't read the label" until this is fixed
   const good = (o) => o && !o.none && (o.name || o.cert);
   try {
     // 14 Dec 2026 (owner: "faster scanner"): a tap sends the whole picture at the same time as the label picture, not after it
