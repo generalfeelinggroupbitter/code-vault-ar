@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 316821 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 316901 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -51891,11 +51891,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-17 at $477
 
 ## 2008 Pokémon Diamond and Pearl Cry From the Mysterious Japanese Holo Mesprit Lv X
-`mesprit-lv-x-japanese-cry-from-mysterious-holo` · checked 2026-12-16 · -
+`mesprit-lv-x-japanese-cry-from-mysterious-holo` · checked 2026-12-16 · https://alt.xyz/itm/f99d1ea4-a663-4bf1-82d4-ed14dc19659d/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-19 at $937
-- **PSA 9**: 1 sale, newest 2026-09-20 at $71
-- **PSA 8**: 1 sale, newest 2026-12-13 at $152
+- **PSA 10**: 15 sales, newest 2026-11-19 at $937
+- **PSA 9**: 16 sales, newest 2026-09-20 at $71
+- **PSA 8**: 5 sales, newest 2026-12-13 at $152
+- **PSA 7**: 1 sale, newest 2026-04-07 at $65
+- **PSA 5**: 1 sale, newest 2023-06-03 at $20
+- **CGC 8.5**: 3 sales, newest 2026-06-01 at $50
+- **CGC 5.5**: 1 sale, newest 2026-08-02 at $14
+- **CGC Pristine 10**: 1 sale, newest 2024-12-15 at $65
 
 ## 2008 Pokémon Diamond and Pearl Cry From the Mysterious Japanese Holo Politoed #NoNum
 `politoed-japanese-cry-from-mysterious-holo` · checked 2026-12-16 · -
@@ -55035,12 +55040,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-11-27 at $52
 
 ## 2008 Pokémon Intense Fight In the Destroyed Sky Unlimited Japanese Gengar #32
-`gengar-japanese-intense-fight-in-destroyed-sky-32` · checked 2026-12-16 · -
+`gengar-japanese-intense-fight-in-destroyed-sky-32` · checked 2026-12-16 · https://alt.xyz/itm/b53baf83-0516-4f51-b7dc-ad70af5b4cea/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-09 at $1,176
-- **PSA 9**: 7 sales, newest 2026-11-22 at $168
-- **PSA 8**: 4 sales, newest 2026-11-22 at $71
-- **PSA 1**: 1 sale, newest 2026-12-12 at $82
+- **PSA 10**: 14 sales, newest 2026-12-09 at $1,176
+- **PSA 9**: 12 sales, newest 2026-11-22 at $168
+- **PSA 8**: 14 sales, newest 2026-11-22 at $71
+- **PSA 7**: 2 sales, newest 2025-12-07 at $32
+- **PSA 1**: 3 sales, newest 2026-12-12 at $82
+- **CGC 10**: 2 sales, newest 2025-11-23 at $98
+- **CGC 9**: 1 sale, newest 2025-09-28 at $25
+- **CGC 8.5**: 1 sale, newest 2026-11-08 at $41
+- **CGC 8**: 1 sale, newest 2025-09-07 at $31
+- **CGC 7**: 2 sales, newest 2026-08-26 at $45
+- **CGC 7.5**: 2 sales, newest 2026-05-31 at $40
 
 ## 2008 Pokémon Intense Fight In the Destroyed Sky Unlimited Japanese Giratina #48
 `giratina-japanese-intense-fight-in-destroyed-sky-48` · checked 2026-12-16 · -
