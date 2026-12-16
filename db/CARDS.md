@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 323382 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 324259 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -50114,10 +50114,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 2 sales, newest 2026-12-14 at $169
 
 ## 2008 Intense Fight In the Destroyed Sky - Japanese Holo Drifloon #044
-`drifloon-japanese-intense-fight-in-destroyed-sky-holo-44` · checked 2026-12-16 · -
+`drifloon-japanese-intense-fight-in-destroyed-sky-holo-44` · checked 2026-12-17 · https://alt.xyz/itm/04084bd0-0c7f-4372-906a-c38ebc26c6e0/sold
 
-- **PSA 8**: 2 sales, newest 2026-10-18 at $113
+- **PSA 10**: 2 sales, newest 2025-06-30 at $400
+- **PSA 9**: 3 sales, newest 2026-03-24 at $185
+- **PSA 8**: 10 sales, newest 2026-10-18 at $235
+- **PSA 7**: 3 sales, newest 2025-01-02 at $20
+- **PSA 6**: 1 sale, newest 2023-06-13 at $40
 - **CGC 9**: 1 sale, newest 2026-10-14 at $203
+- **CGC 6**: 1 sale, newest 2025-10-19 at $11
+- **CGC 6.5**: 1 sale, newest 2026-11-15 at $18
 
 ## 2008 Intense Fight In the Destroyed Sky Japanese Holo 1st Edition Regigigas Lv X #80
 `regigigas-lv-x-japanese-intense-fight-in-destroyed-sky-1st-edition-holo-80` · checked 2026-12-16 · https://alt.xyz/itm/d71b8413-81da-48de-88ac-47684adb68fb/sold
@@ -50150,12 +50156,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 3 sales, newest 2026-10-31 at $110
 
 ## 2008 Legends Awakened English Crosshatch Holo (Cross. Holo) Pokémon League Uxie #43
-`uxie-legends-awakened-holo-43` · checked 2026-12-16 · -
+`uxie-legends-awakened-holo-43` · checked 2026-12-17 · https://alt.xyz/itm/d83e3c5b-f533-43b2-b052-22351c146eca/sold
 
-- **PSA 9**: 3 sales, newest 2026-11-08 at $178
-- **PSA 6**: 1 sale, newest 2026-12-03 at $55
-- **CGC 10**: 2 sales, newest 2026-10-15 at $90
-- **CGC 8**: 1 sale, newest 2026-10-21 at $85
+- **PSA 10**: 7 sales, newest 2026-07-05 at $309
+- **PSA 9**: 13 sales, newest 2026-11-08 at $178
+- **PSA 8**: 3 sales, newest 2026-10-07 at $40
+- **PSA 7**: 4 sales, newest 2026-09-01 at $10
+- **PSA 6**: 3 sales, newest 2026-12-03 at $55
+- **CGC 10**: 13 sales, newest 2026-10-15 at $90
+- **CGC 9.5**: 1 sale, newest 2025-12-06 at $25
+- **CGC 9**: 3 sales, newest 2026-09-21 at $35
+- **CGC 8.5**: 3 sales, newest 2026-02-08 at $11
+- **CGC 8**: 2 sales, newest 2026-10-21 at $85
+- **CGC 7**: 1 sale, newest 2026-10-11 at $22
+- **CGC 6**: 1 sale, newest 2026-11-21 at $17
+- **CGC 6.5**: 1 sale, newest 2026-10-04 at $13
+- **CGC 7.5**: 1 sale, newest 2026-10-04 at $18
+- **CGC Authentic**: 7 sales, newest 2026-03-29 at $7
 
 ## 2008 Legends Awakened English Reverse Holo Chinchou #87
 `chinchou-legends-awakened-reverse-holo-87` · checked 2026-12-16 · -
@@ -50192,13 +50209,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 15 sales, newest 2026-11-15 at $299
 
 ## 2008 Pokémon 11th Movie Commemoration Promo Japanese Holo Icy Sky's Shaymin #1
-`icy-skys-shaymin-japanese-11th-movie-commemoration-promo-holo-1` · checked 2026-12-16 · -
+`icy-skys-shaymin-japanese-11th-movie-commemoration-promo-holo-1` · checked 2026-12-17 · https://alt.xyz/itm/4f6d02c9-cc59-478e-9450-448712dd0f30/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-10 at $151
-- **PSA 9**: 8 sales, newest 2026-12-13 at $75
-- **PSA 8**: 1 sale, newest 2026-10-09 at $91
-- **CGC 10**: 1 sale, newest 2026-11-08 at $81
-- **BGS 9.5**: 1 sale, newest 2026-11-01 at $51
+- **PSA 10**: 14 sales, newest 2026-12-10 at $151
+- **PSA 9**: 16 sales, newest 2026-12-13 at $100
+- **PSA 8**: 8 sales, newest 2026-12-08 at $40
+- **PSA 7**: 9 sales, newest 2026-08-30 at $13
+- **PSA 6**: 3 sales, newest 2026-11-25 at $21
+- **PSA 5**: 1 sale, newest 2026-07-23 at $28
+- **PSA 4**: 1 sale, newest 2026-04-26 at $22
+- **PSA 1**: 1 sale, newest 2026-06-19 at $43
+- **CGC 10**: 12 sales, newest 2026-11-08 at $81
+- **CGC 9.5**: 2 sales, newest 2026-12-08 at $33
+- **CGC 9**: 9 sales, newest 2026-10-30 at $45
+- **CGC 8.5**: 2 sales, newest 2025-08-11 at $14
+- **CGC 8**: 5 sales, newest 2026-11-22 at $24
+- **BGS 10**: 4 sales, newest 2026-01-01 at $70
+- **BGS 9.5**: 8 sales, newest 2026-11-01 at $51
+- **BGS 9**: 1 sale, newest 2026-09-24 at $30
+- **CGC 3**: 1 sale, newest 2026-08-02 at $7
+- **CGC 4**: 3 sales, newest 2024-06-05 at $8
+- **CGC 5.5**: 2 sales, newest 2026-02-15 at $12
+- **CGC 7.5**: 1 sale, newest 2026-02-26 at $11
+- **CGC Authentic**: 1 sale, newest 2025-03-09 at $13
+- **CGC Pristine 10**: 5 sales, newest 2026-10-18 at $118
 
 ## 2008 Pokémon 11th Movie Commemoration Promo Japanese Holo Magnezone #4
 `magnezone-japanese-11th-movie-commemoration-promo-holo-4` · checked 2026-12-16 · -
@@ -50248,12 +50282,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 12 sales, newest 2026-09-30 at $200
 
 ## 2008 Pokémon 11th Movie Commemoration Promo Japanese Holo Regigigas #9
-`regigigas-japanese-11th-movie-commemoration-promo-holo-9` · checked 2026-12-16 · -
+`regigigas-japanese-11th-movie-commemoration-promo-holo-9` · checked 2026-12-17 · https://alt.xyz/itm/3cc9e468-53f8-47a3-96df-375f4bba975f/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-10 at $163
-- **PSA 9**: 4 sales, newest 2026-11-20 at $50
-- **CGC 10**: 2 sales, newest 2026-11-14 at $100
-- **BGS 9.5**: 1 sale, newest 2026-11-01 at $56
+- **PSA 10**: 15 sales, newest 2026-12-10 at $163
+- **PSA 9**: 14 sales, newest 2026-12-13 at $41
+- **PSA 8**: 12 sales, newest 2026-08-02 at $34
+- **PSA 7**: 6 sales, newest 2026-01-04 at $7
+- **PSA 6**: 4 sales, newest 2026-04-26 at $14
+- **PSA 5**: 3 sales, newest 2025-03-01 at $11
+- **PSA 4**: 1 sale, newest 2026-04-26 at $31
+- **PSA 1**: 1 sale, newest 2025-03-09 at $35
+- **CGC 10**: 14 sales, newest 2026-11-22 at $43
+- **CGC 9**: 6 sales, newest 2026-11-15 at $14
+- **CGC 8.5**: 2 sales, newest 2025-10-09 at $7
+- **CGC 8**: 3 sales, newest 2026-03-19 at $15
+- **CGC 7**: 1 sale, newest 2026-02-26 at $8
+- **BGS 10**: 4 sales, newest 2025-06-08 at $90
+- **BGS 9.5**: 5 sales, newest 2026-11-01 at $56
+- **CGC 4**: 1 sale, newest 2026-08-02 at $7
+- **CGC 4.5**: 1 sale, newest 2026-08-02 at $8
+- **CGC 5.5**: 3 sales, newest 2026-10-17 at $15
+- **CGC 6**: 4 sales, newest 2026-08-13 at $12
+- **CGC 7.5**: 4 sales, newest 2026-08-19 at $18
+- **CGC Pristine 10**: 3 sales, newest 2026-12-08 at $80
 
 ## 2008 Pokémon 11th Movie Commemoration Promo Japanese Holo Reverse World's Giratina #5
 `reverse-worlds-giratina-japanese-11th-movie-commemoration-promo-reverse-holo-5` · checked 2026-12-16 · https://alt.xyz/itm/4c60a1a0-5606-40cb-b0f5-2e2665bde0d6/sold
@@ -50293,9 +50344,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 5**: 1 sale, newest 2026-11-12 at $1,061
 
 ## 2008 Pokémon Bonds To the End of Time 1st Edition Japanese 1st Edition Holo Mismagius Gl #46
-`mismagius-gl-japanese-bonds-to-end-of-time-1st-edition-holo-46` · checked 2026-12-16 · -
+`mismagius-gl-japanese-bonds-to-end-of-time-1st-edition-holo-46` · checked 2026-12-17 · https://alt.xyz/itm/e39a6a50-8eb8-4fe0-b439-0ea3c4c2cd14/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-02 at $230
+- **PSA 10**: 15 sales, newest 2026-11-02 at $230
+- **PSA 9**: 16 sales, newest 2026-12-08 at $28
+- **PSA 8**: 3 sales, newest 2026-09-09 at $35
+- **PSA 7**: 1 sale, newest 2026-10-01 at $23
+- **PSA 5**: 2 sales, newest 2026-05-30 at $13
+- **CGC 10**: 1 sale, newest 2026-10-18 at $37
+- **CGC 9.5**: 3 sales, newest 2026-11-12 at $30
+- **CGC 9**: 6 sales, newest 2026-10-18 at $14
+- **CGC 8.5**: 1 sale, newest 2026-09-06 at $8
+- **CGC 8**: 1 sale, newest 2026-10-11 at $12
+- **CGC 6**: 2 sales, newest 2026-09-27 at $16
+- **CGC 6.5**: 1 sale, newest 2026-04-15 at $6
+- **CGC 7.5**: 1 sale, newest 2026-10-11 at $16
+- **CGC Authentic**: 1 sale, newest 2026-10-04 at $12
+- **CGC Pristine 10**: 6 sales, newest 2026-10-18 at $91
 
 ## 2008 Pokémon Bonds To the End of Time 1st Edition Japanese Arcanine #10
 `arcanine-japanese-bonds-to-end-of-time-1st-edition-10` · checked 2026-12-16 · https://alt.xyz/itm/16155612-a47e-4a8c-bcfd-6abadd5ffe1a/sold
@@ -50372,16 +50437,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-05-31 at $62
 
 ## 2008 Pokémon Bonds To the End of Time 1st Edition Japanese Glaceon #24
-`glaceon-japanese-bonds-to-end-of-time-1st-edition-24` · checked 2026-12-16 · -
+`glaceon-japanese-bonds-to-end-of-time-1st-edition-24` · checked 2026-12-17 · https://alt.xyz/itm/c5a8d128-82d9-4de9-b718-6e90e5e4fb1f/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-07 at $233
-- **PSA 9**: 2 sales, newest 2026-11-08 at $87
+- **PSA 10**: 14 sales, newest 2026-11-07 at $233
+- **PSA 9**: 14 sales, newest 2026-12-06 at $41
+- **PSA 7**: 1 sale, newest 2026-11-17 at $35
+- **PSA 6**: 1 sale, newest 2022-11-05 at $11
 
 ## 2008 Pokémon Bonds To the End of Time 1st Edition Japanese Growlithe #9
-`growlithe-japanese-bonds-to-end-of-time-1st-edition-9` · checked 2026-12-16 · -
+`growlithe-japanese-bonds-to-end-of-time-1st-edition-9` · checked 2026-12-17 · https://alt.xyz/itm/9d6730ed-cef9-49ce-85ee-7a8480ad6eb9/sold
 
-- **PSA 10**: 1 sale, newest 2026-09-29 at $250
-- **CGC 10**: 1 sale, newest 2026-10-14 at $50
+- **CGC 10**: 5 sales, newest 2026-12-06 at $19
+- **CGC 9.5**: 2 sales, newest 2026-07-18 at $17
+- **CGC 8**: 1 sale, newest 2023-12-10 at $5
+- **CGC Pristine 10**: 2 sales, newest 2026-06-04 at $62
 
 ## 2008 Pokémon Bonds To the End of Time 1st Edition Japanese Holo R Luxray Gl #29
 `luxray-gl-japanese-bonds-to-end-of-time-1st-edition-holo-29` · checked 2026-12-16 · https://alt.xyz/itm/674e146f-a023-499a-9164-8d92dd69b0c8/sold
@@ -50413,9 +50482,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-12 at $158
 
 ## 2008 Pokémon Bonds To the End of Time 1st Edition Japanese Leafeon #8
-`leafeon-japanese-bonds-to-end-of-time-1st-edition-8` · checked 2026-12-16 · -
+`leafeon-japanese-bonds-to-end-of-time-1st-edition-8` · checked 2026-12-17 · https://alt.xyz/itm/f93117bc-446f-43ed-9195-21b35953a742/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-21 at $101
+- **PSA 10**: 14 sales, newest 2026-11-21 at $101
+- **PSA 9**: 9 sales, newest 2026-09-19 at $40
+- **PSA 8**: 2 sales, newest 2025-05-13 at $19
+- **PSA 7**: 2 sales, newest 2026-12-12 at $21
+- **PSA 5**: 2 sales, newest 2022-07-10 at $15
+- **CGC 10**: 3 sales, newest 2026-07-16 at $35
+- **CGC 9.5**: 2 sales, newest 2026-11-23 at $11
+- **CGC 9**: 1 sale, newest 2026-12-09 at $35
+- **CGC 8**: 1 sale, newest 2025-03-16 at $18
+- **CGC Authentic**: 3 sales, newest 2026-09-22 at $10
+- **CGC Pristine 10**: 4 sales, newest 2026-11-29 at $288
 
 ## 2008 Pokémon Bonds To the End of Time 1st Edition Japanese Munchlax #69
 `munchlax-japanese-bonds-to-end-of-time-1st-edition-69` · checked 2026-12-16 · https://alt.xyz/itm/140a0c24-fa5b-42f2-92d1-63dcb466e141/sold
@@ -50438,9 +50517,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 2 sales, newest 2026-10-23 at $54
 
 ## 2008 Pokémon Bonds To the End of Time 1st Edition Japanese Sharpedo #60
-`sharpedo-japanese-bonds-to-end-of-time-1st-edition-60` · checked 2026-12-16 · -
+`sharpedo-japanese-bonds-to-end-of-time-1st-edition-60` · checked 2026-12-17 · https://alt.xyz/itm/26ad9814-badd-4bff-a74d-b3ec947537c2/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-24 at $204
+- **PSA 10**: 4 sales, newest 2026-11-24 at $204
+- **PSA 9**: 3 sales, newest 2026-12-14 at $38
+- **CGC 10**: 1 sale, newest 2025-11-25 at $18
+- **CGC 8.5**: 1 sale, newest 2024-10-05 at $5
 
 ## 2008 Pokémon Bonds To the End of Time 1st Edition Japanese Shellos East Sea #22
 `shellos-east-sea-japanese-bonds-to-end-of-time-1st-edition-22` · checked 2026-12-17 · https://alt.xyz/itm/1448883f-5a20-4cfd-a8d0-7a6c6a8e1d9d/sold
@@ -52833,10 +52915,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 10 sales, newest 2026-05-16 at $220
 
 ## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Seviper #52
-`seviper-great-encounters-reverse-holo-52` · checked 2026-12-16 · -
+`seviper-great-encounters-reverse-holo-52` · checked 2026-12-17 · https://alt.xyz/itm/21451b54-7004-4e31-973c-024073de3d6d/sold
 
-- **PSA 9**: 1 sale, newest 2026-11-15 at $223
-- **CGC 10**: 1 sale, newest 2026-10-01 at $105
+- **PSA 10**: 5 sales, newest 2026-07-09 at $3,000
+- **PSA 9**: 3 sales, newest 2026-11-15 at $223
+- **PSA 8**: 1 sale, newest 2025-09-21 at $7
+- **CGC 10**: 15 sales, newest 2026-10-01 at $105
+- **CGC 9.5**: 2 sales, newest 2025-03-13 at $7
+- **CGC 9**: 6 sales, newest 2026-04-23 at $16
+- **CGC 8.5**: 1 sale, newest 2026-12-06 at $13
+- **BGS 9.5**: 1 sale, newest 2026-08-14 at $40
+- **CGC Pristine 10**: 9 sales, newest 2026-11-08 at $480
 
 ## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Skarmory #53
 `skarmory-great-encounters-reverse-holo-53` · checked 2026-12-17 · https://alt.xyz/itm/0f2a355c-2b11-4f2e-8586-cc3628b2fafa/sold
@@ -52987,9 +53076,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-12-06 at $55
 
 ## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Wailmer #58
-`wailmer-great-encounters-reverse-holo-58` · checked 2026-12-16 · -
+`wailmer-great-encounters-reverse-holo-58` · checked 2026-12-17 · https://alt.xyz/itm/280a605b-982b-4e85-9e08-84fb0c5959b4/sold
 
-- **CGC 10**: 2 sales, newest 2026-12-11 at $250
+- **PSA 10**: 1 sale, newest 2024-04-25 at $178
+- **PSA 9**: 4 sales, newest 2026-04-17 at $93
+- **CGC 10**: 16 sales, newest 2026-12-11 at $250
+- **CGC 9.5**: 4 sales, newest 2025-08-17 at $13
+- **CGC 9**: 2 sales, newest 2025-03-16 at $14
+- **CGC 8.5**: 3 sales, newest 2025-03-19 at $9
+- **BGS 9.5**: 4 sales, newest 2025-10-26 at $100
 
 ## 2008 Pokémon Diamond and Pearl Heatran Vs Regigigas Competition Deck Kit Japanese Holo Mewtwo Lv X
 `mewtwo-lv-x-japanese-heatran-vs-regigigas-competition-deck-kit-holo` · checked 2026-12-16 · -
@@ -53027,10 +53122,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 6 sales, newest 2026-10-11 at $1,530
 
 ## 2008 Pokémon Diamond and Pearl Japanese Promo Holo Battle Road Spring Qualifier Dusknoir #094DPP
-`dusknoir-japanese-promo-holo-94` · checked 2026-12-16 · -
+`dusknoir-japanese-promo-holo-94` · checked 2026-12-17 · https://alt.xyz/itm/47e4a169-00aa-48ed-9aeb-f024aee05094/sold
 
-- **PSA 10**: 10 sales, newest 2026-11-19 at $205
-- **PSA 9**: 1 sale, newest 2026-10-07 at $57
+- **PSA 10**: 16 sales, newest 2026-11-19 at $205
+- **PSA 9**: 13 sales, newest 2026-10-07 at $57
+- **PSA 8**: 5 sales, newest 2024-02-09 at $10
+- **PSA 7**: 1 sale, newest 2023-01-29 at $10
+- **PSA 5**: 1 sale, newest 2025-06-24 at $8
+- **CGC 10**: 6 sales, newest 2026-11-09 at $45
+- **CGC 9.5**: 2 sales, newest 2026-10-25 at $36
+- **CGC 9**: 3 sales, newest 2026-11-01 at $37
+- **CGC 8.5**: 1 sale, newest 2024-10-21 at $15
+- **CGC Pristine 10**: 2 sales, newest 2025-10-19 at $31
 
 ## 2008 Pokémon Diamond and Pearl Japanese Promos 10th Anniversary Commemorative Card Nagoya Pikachu #101DPP
 `pikachu-japanese-promo-101` · checked 2026-12-16 · https://alt.xyz/itm/5005656a-95e3-4959-aa42-11a8ed9e7bd5/sold
@@ -53175,12 +53278,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2022-01-16 at $37
 
 ## 2008 Pokémon Diamond and Pearl Legends Awakened Holo Gliscor #5
-`gliscor-legends-awakened-holo-5` · checked 2026-12-16 · -
+`gliscor-legends-awakened-holo-5` · checked 2026-12-17 · https://alt.xyz/itm/a0990cd3-a531-47b3-bb60-153b7fe501cb/sold
 
-- **PSA 8**: 1 sale, newest 2026-09-24 at $51
-- **PSA 7**: 1 sale, newest 2026-11-18 at $80
-- **CGC 9.5**: 1 sale, newest 2026-10-31 at $156
-- **CGC 9**: 1 sale, newest 2026-10-08 at $250
+- **PSA 9**: 8 sales, newest 2026-04-13 at $141
+- **PSA 8**: 13 sales, newest 2026-09-24 at $51
+- **PSA 7**: 10 sales, newest 2026-11-18 at $80
+- **PSA 6**: 3 sales, newest 2026-06-06 at $27
+- **CGC 10**: 3 sales, newest 2025-12-14 at $100
+- **CGC 9.5**: 2 sales, newest 2026-10-31 at $156
+- **CGC 9**: 4 sales, newest 2026-10-08 at $250
+- **CGC 8**: 2 sales, newest 2024-05-06 at $9
+- **BGS 9.5**: 2 sales, newest 2026-06-22 at $275
+- **CGC 7.5**: 1 sale, newest 2026-10-31 at $50
+- **CGC Authentic**: 2 sales, newest 2026-10-14 at $17
+- **PSA 8.5**: 2 sales, newest 2025-05-11 at $30
 
 ## 2008 Pokémon Diamond and Pearl Legends Awakened Holo Heatran #6
 `heatran-legends-awakened-holo-6` · checked 2026-12-16 · https://alt.xyz/itm/3e548e87-7585-4293-97c2-c5225dbf8157/sold
@@ -53427,10 +53538,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2025-01-16 at $21
 
 ## 2008 Pokémon Diamond and Pearl Legends Awakened Reverse Holo Cradily #21
-`cradily-legends-awakened-reverse-holo-21` · checked 2026-12-16 · -
+`cradily-legends-awakened-reverse-holo-21` · checked 2026-12-17 · https://alt.xyz/itm/b80495a8-1ea2-46f1-ae92-fd5ed0a7572c/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-28 at $266
-- **CGC 9.5**: 1 sale, newest 2026-11-26 at $53
+- **PSA 9**: 3 sales, newest 2026-10-28 at $266
+- **PSA 8**: 1 sale, newest 2026-03-29 at $36
+- **PSA 7**: 1 sale, newest 2026-08-22 at $10
+- **CGC 10**: 6 sales, newest 2026-07-15 at $63
+- **CGC 9.5**: 9 sales, newest 2026-11-26 at $53
+- **CGC 9**: 8 sales, newest 2026-02-19 at $22
+- **CGC 7**: 1 sale, newest 2025-01-29 at $7
+- **BGS 8.5**: 1 sale, newest 2026-11-01 at $19
 
 ## 2008 Pokémon Diamond and Pearl Legends Awakened Reverse Holo Deoxys Attack #24
 `deoxys-attack-legends-awakened-reverse-holo-24` · checked 2026-12-17 · https://alt.xyz/itm/c92a8948-8ff6-442b-9e22-c78cd524b7c4/sold
@@ -53469,12 +53586,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2026-05-15 at $30
 
 ## 2008 Pokémon Diamond and Pearl Legends Awakened Reverse Holo Dragonair #52
-`dragonair-legends-awakened-reverse-holo-52` · checked 2026-12-16 · -
+`dragonair-legends-awakened-reverse-holo-52` · checked 2026-12-17 · https://alt.xyz/itm/8dd6c99b-f695-461f-b596-27c94620f02e/sold
 
-- **PSA 7**: 1 sale, newest 2026-10-28 at $266
-- **CGC 9**: 1 sale, newest 2026-09-24 at $250
-- **CGC 8.5**: 2 sales, newest 2026-11-26 at $140
-- **CGC 8**: 1 sale, newest 2026-10-22 at $150
+- **PSA 8**: 5 sales, newest 2026-03-11 at $115
+- **PSA 7**: 4 sales, newest 2026-10-28 at $266
+- **PSA 6**: 3 sales, newest 2026-08-24 at $60
+- **PSA 5**: 1 sale, newest 2025-11-28 at $60
+- **CGC 9**: 2 sales, newest 2026-09-24 at $250
+- **CGC 8.5**: 3 sales, newest 2026-11-26 at $140
+- **CGC 8**: 2 sales, newest 2026-10-22 at $150
+- **CGC 7**: 1 sale, newest 2026-02-01 at $8
+- **CGC 6**: 1 sale, newest 2026-03-02 at $46
 
 ## 2008 Pokémon Diamond and Pearl Legends Awakened Reverse Holo Groudon #29
 `groudon-legends-awakened-reverse-holo-29` · checked 2026-12-16 · https://alt.xyz/itm/3b1ffe24-b705-4a08-af90-561e238c16ba/sold
@@ -53584,10 +53706,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 4**: 3 sales, newest 2026-08-16 at $10
 
 ## 2008 Pokémon Diamond and Pearl Legends Awakened Reverse Holo Registeel #39
-`registeel-legends-awakened-reverse-holo-39` · checked 2026-12-16 · -
+`registeel-legends-awakened-reverse-holo-39` · checked 2026-12-17 · https://alt.xyz/itm/9b6e1e46-5c9f-472f-b169-798615d02cac/sold
 
+- **PSA 9**: 5 sales, newest 2026-03-30 at $250
 - **PSA 8**: 1 sale, newest 2026-11-04 at $241
-- **PSA 7**: 1 sale, newest 2026-12-13 at $59
+- **PSA 7**: 3 sales, newest 2026-12-13 at $59
+- **CGC 9.5**: 3 sales, newest 2025-09-12 at $25
+- **CGC 9**: 2 sales, newest 2026-05-27 at $50
+- **CGC 8.5**: 1 sale, newest 2025-03-02 at $12
+- **BGS 9**: 1 sale, newest 2026-02-01 at $17
 
 ## 2008 Pokémon Diamond and Pearl Legends Awakened Reverse Holo Swalot #72
 `swalot-legends-awakened-reverse-holo-72` · checked 2026-12-16 · -
@@ -53595,16 +53722,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9.5**: 2 sales, newest 2026-11-27 at $90
 
 ## 2008 Pokémon Diamond and Pearl Legends Awakened Reverse Holo Swinub #123
-`swinub-legends-awakened-reverse-holo-123` · checked 2026-12-16 · -
+`swinub-legends-awakened-reverse-holo-123` · checked 2026-12-17 · https://alt.xyz/itm/9c47af50-438b-4c04-aa3e-b0e610e0292f/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-28 at $266
-- **CGC 9.5**: 1 sale, newest 2026-12-03 at $65
+- **PSA 9**: 2 sales, newest 2026-10-28 at $266
+- **PSA 6**: 1 sale, newest 2026-09-26 at $25
+- **CGC 10**: 6 sales, newest 2026-03-19 at $90
+- **CGC 9.5**: 3 sales, newest 2026-12-03 at $65
+- **CGC 9**: 2 sales, newest 2024-12-28 at $10
+- **CGC 8.5**: 2 sales, newest 2025-03-07 at $8
+- **CGC 8**: 2 sales, newest 2025-03-07 at $9
+- **BGS 9**: 1 sale, newest 2026-02-14 at $15
 
 ## 2008 Pokémon Diamond and Pearl Legends Awakened Reverse Holo Tauros #74
-`tauros-legends-awakened-reverse-holo-74` · checked 2026-12-16 · -
+`tauros-legends-awakened-reverse-holo-74` · checked 2026-12-17 · https://alt.xyz/itm/7abb5ad8-eb00-4496-86db-35f0ae072c00/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-28 at $239
-- **CGC 9.5**: 1 sale, newest 2026-11-07 at $72
+- **PSA 9**: 2 sales, newest 2026-10-28 at $239
+- **CGC 10**: 3 sales, newest 2025-01-18 at $42
+- **CGC 9.5**: 3 sales, newest 2026-11-07 at $72
+- **CGC 9**: 10 sales, newest 2026-01-16 at $45
+- **CGC 8.5**: 7 sales, newest 2026-12-09 at $22
 
 ## 2008 Pokémon Diamond and Pearl Legends Awakened Reverse Holo Uxie #43
 `uxie-legends-awakened-reverse-holo-43` · checked 2026-12-16 · https://alt.xyz/itm/63676eda-4a5c-42a5-acbb-c3258e0b42b7/sold
@@ -54050,9 +54186,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-08-30 at $4,560
 
 ## 2008 Pokémon Diamond and Pearl Majestic Dawn Reverse Holo Glaceon #20
-`glaceon-majestic-dawn-reverse-holo-20` · checked 2026-12-16 · -
+`glaceon-majestic-dawn-reverse-holo-20` · checked 2026-12-17 · https://alt.xyz/itm/65bfbdf9-68dc-42c5-84b3-e7abc09155b1/sold
 
-- **PSA 8**: 6 sales, newest 2026-11-29 at $139
+- **PSA 9**: 6 sales, newest 2026-09-05 at $600
+- **PSA 8**: 15 sales, newest 2026-11-29 at $139
+- **PSA 7**: 6 sales, newest 2026-08-22 at $29
+- **CGC 9**: 6 sales, newest 2026-07-19 at $140
+- **CGC 8.5**: 5 sales, newest 2026-08-02 at $60
+- **CGC 6**: 1 sale, newest 2025-09-11 at $25
+- **CGC 6.5**: 1 sale, newest 2024-11-10 at $9
+- **PSA 8.5**: 2 sales, newest 2025-09-08 at $40
 
 ## 2008 Pokémon Diamond and Pearl Majestic Dawn Reverse Holo Glaceon #5
 `glaceon-majestic-dawn-reverse-holo-5` · checked 2026-12-16 · https://alt.xyz/itm/e0db3222-b542-454f-b7e7-75d050c8f9b9/sold
@@ -54339,10 +54482,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-07-01 at $1,050
 
 ## 2008 Pokémon Diamond and Pearl Promo Japanese Meiji Chocolate March Probopass #090DPP
-`probopass-japanese-promo-90` · checked 2026-12-16 · -
+`probopass-japanese-promo-90` · checked 2026-12-17 · https://alt.xyz/itm/8b570d1d-394f-4fc3-a488-892d66886b82/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-03 at $264
-- **PSA 9**: 2 sales, newest 2026-10-01 at $58
+- **PSA 10**: 7 sales, newest 2026-12-03 at $264
+- **PSA 9**: 4 sales, newest 2026-10-01 at $58
+- **PSA 8**: 2 sales, newest 2026-09-03 at $17
+- **PSA 4**: 1 sale, newest 2026-07-07 at $8
+- **CGC 7.5**: 1 sale, newest 2026-11-15 at $11
+- **CGC Authentic**: 9 sales, newest 2026-04-19 at $25
 
 ## 2008 Pokémon Diamond and Pearl Promo Japanese Spring Battle Road Holo Pikachu #095
 `pikachu-japanese-promo-holo-95` · checked 2026-12-16 · https://alt.xyz/itm/25ca7618-556c-406e-a28f-939374dd3b9d/sold
@@ -54719,10 +54866,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9.5**: 2 sales, newest 2026-12-03 at $98
 
 ## 2008 Pokémon Diamond and Pearl Stormfront Reverse Holo Dusknoir #17
-`dusknoir-stormfront-reverse-holo-17` · checked 2026-12-16 · -
+`dusknoir-stormfront-reverse-holo-17` · checked 2026-12-17 · https://alt.xyz/itm/6f687579-d508-4552-987a-9f9a3599e02a/sold
 
-- **PSA 8**: 1 sale, newest 2026-11-26 at $250
-- **CGC 9.5**: 1 sale, newest 2026-11-26 at $55
+- **PSA 8**: 2 sales, newest 2026-11-26 at $250
+- **PSA 7**: 2 sales, newest 2026-11-22 at $39
+- **CGC 10**: 1 sale, newest 2025-01-02 at $43
+- **CGC 9.5**: 6 sales, newest 2026-11-26 at $55
+- **CGC 9**: 6 sales, newest 2026-05-24 at $35
+- **CGC 8.5**: 3 sales, newest 2025-04-23 at $17
+- **CGC 8**: 3 sales, newest 2025-03-27 at $8
 
 ## 2008 Pokémon Diamond and Pearl Stormfront Reverse Holo Duskull #SH2
 `duskull-stormfront-reverse-holo-sh2` · checked 2026-12-16 · https://alt.xyz/itm/eb79e40c-89b7-4d39-8cdf-acb5862b1cdf/sold
@@ -54755,11 +54907,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 5**: 1 sale, newest 2026-08-23 at $11
 
 ## 2008 Pokémon Diamond and Pearl Stormfront Reverse Holo Gastly #62
-`gastly-stormfront-reverse-holo-62` · checked 2026-12-16 · -
+`gastly-stormfront-reverse-holo-62` · checked 2026-12-17 · https://alt.xyz/itm/eee463cd-4df2-4657-8994-d5ee96888fb7/sold
 
-- **PSA 8**: 1 sale, newest 2026-12-02 at $169
-- **PSA 7**: 2 sales, newest 2026-11-22 at $106
-- **CGC 9**: 1 sale, newest 2026-10-11 at $252
+- **PSA 10**: 1 sale, newest 2021-08-04 at $300
+- **PSA 9**: 5 sales, newest 2026-07-09 at $306
+- **PSA 8**: 2 sales, newest 2026-12-02 at $169
+- **PSA 7**: 3 sales, newest 2026-11-22 at $106
+- **CGC 9**: 2 sales, newest 2026-10-11 at $252
+- **CGC 8**: 2 sales, newest 2025-06-23 at $21
+- **CGC Authentic**: 2 sales, newest 2026-04-12 at $10
 
 ## 2008 Pokémon Diamond and Pearl Stormfront Reverse Holo Gengar #18
 `gengar-stormfront-reverse-holo-18` · checked 2026-12-16 · https://alt.xyz/itm/a88c79c5-ff65-41e6-82db-43241f3eaf00/sold
@@ -56140,11 +56296,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2025-11-23 at $29
 
 ## 2008 Pokémon Japanese Bonds To the End of Time 1st Edition Floatzel Gl #19
-`floatzel-gl-japanese-bonds-to-end-of-time-1st-edition-19` · checked 2026-12-16 · -
+`floatzel-gl-japanese-bonds-to-end-of-time-1st-edition-19` · checked 2026-12-17 · https://alt.xyz/itm/adb47f10-903b-46ee-8969-077d1fb9702e/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-05 at $113
-- **PSA 9**: 2 sales, newest 2026-10-08 at $116
-- **CGC 10**: 1 sale, newest 2026-10-10 at $100
+- **PSA 10**: 16 sales, newest 2026-12-05 at $113
+- **PSA 9**: 16 sales, newest 2026-11-23 at $30
+- **PSA 8**: 1 sale, newest 2026-01-24 at $15
+- **PSA 6**: 2 sales, newest 2022-10-06 at $6
+- **CGC 10**: 7 sales, newest 2026-10-18 at $35
+- **CGC 9.5**: 1 sale, newest 2026-04-12 at $13
+- **CGC 9**: 7 sales, newest 2026-10-27 at $26
+- **CGC 6.5**: 2 sales, newest 2026-09-16 at $15
+- **CGC Pristine 10**: 4 sales, newest 2026-10-25 at $158
 
 ## 2008 Pokémon Japanese Bonds To the End of Time 1st Edition Hippowdon Lv X #56
 `hippowdon-lv-x-japanese-bonds-to-end-of-time-1st-edition-56` · checked 2026-12-16 · https://alt.xyz/itm/dc88c2b0-80fc-4923-b5be-fb4c29c59bc9/sold
@@ -56368,9 +56530,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 2 sales, newest 2026-12-09 at $36
 
 ## 2008 Pokémon Japanese Diamond & Pearl Cry From the Mysterious Yanmega #222
-`yanmega-japanese-cry-from-mysterious-222` · checked 2026-12-16 · -
+`yanmega-japanese-cry-from-mysterious-222` · checked 2026-12-17 · https://alt.xyz/itm/b6e37fc4-427a-4f49-8b51-66946012a744/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-23 at $235
+- **PSA 10**: 16 sales, newest 2026-11-23 at $235
+- **PSA 9**: 6 sales, newest 2026-08-19 at $38
+- **PSA 8**: 2 sales, newest 2022-12-25 at $17
 
 ## 2008 Pokémon Japanese Diamond & Pearl Cry from the Mysterious Yanmega Holo
 `yanmega-japanese-diamond-pearl-cry-from-the-mysterious-holo` · checked 2026-12-11 · https://alt.xyz/itm/b6e37fc4-427a-4f49-8b51-66946012a744/sold
@@ -56689,9 +56853,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2025-11-30 at $20
 
 ## 2008 Pokémon Japanese Galactic's Conquest Lotad #6
-`lotad-japanese-galactics-conquest-6` · checked 2026-12-16 · -
+`lotad-japanese-galactics-conquest-6` · checked 2026-12-17 · https://alt.xyz/itm/9236fa4e-86e6-4d5e-b43a-4b21723d9088/sold
 
-- **PSA 8**: 2 sales, newest 2026-10-11 at $251
+- **PSA 10**: 8 sales, newest 2025-10-12 at $468
+- **PSA 9**: 7 sales, newest 2025-04-12 at $100
+- **PSA 8**: 5 sales, newest 2026-10-11 at $251
+- **PSA 7**: 3 sales, newest 2026-07-28 at $53
+- **PSA 6**: 1 sale, newest 2023-05-22 at $21
 
 ## 2008 Pokémon Japanese Galactic's Conquest Vulpix #17
 `vulpix-japanese-galactics-conquest-17` · checked 2026-12-16 · https://alt.xyz/itm/383b4912-aa07-4662-a079-7b5790d2c851/sold
@@ -56762,9 +56930,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1**: 1 sale, newest 2026-08-22 at $70
 
 ## 2008 Pokémon Japanese Heatran Half Deck 1st Edition Lucario
-`lucario-japanese-heatran-half-deck-1st-edition` · checked 2026-12-16 · -
+`lucario-japanese-heatran-half-deck-1st-edition` · checked 2026-12-17 · https://alt.xyz/itm/ab9e0a6b-65b9-4cdf-87bc-dda3fd83f415/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-06 at $128
+- **PSA 10**: 16 sales, newest 2026-12-06 at $128
+- **PSA 9**: 3 sales, newest 2026-11-14 at $16
+- **PSA 8**: 1 sale, newest 2026-09-22 at $31
 
 ## 2008 Pokémon Japanese Infernape Half Deck 1st Edition Holo Rhyperior #8
 `rhyperior-japanese-infernape-half-deck-1st-edition-holo-8` · checked 2026-12-17 · https://alt.xyz/itm/86db2db3-88e3-495b-b8d2-a1e8c99f6b55/sold
@@ -57041,9 +57211,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 7 sales, newest 2026-04-25 at $100
 
 ## 2008 Pokémon Japanese Promo Shining Darkness Mothim-Holo #79
-`mothim-holo-japanese-promo-holo-79` · checked 2026-12-16 · -
+`mothim-holo-japanese-promo-holo-79` · checked 2026-12-17 · https://alt.xyz/itm/79190896-3539-451e-863f-fdeb95767df7/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-09 at $128
+- **PSA 10**: 16 sales, newest 2026-12-09 at $128
+- **PSA 9**: 7 sales, newest 2026-05-10 at $51
+- **PSA 7**: 2 sales, newest 2023-04-02 at $12
+- **PSA 6**: 2 sales, newest 2024-03-05 at $10
 
 ## 2008 Pokémon Japanese Promo Shohen Sunday Magazine Spiky-Eared Pichu #042DPtP
 `spiky-eared-pichu-japanese-promo-42` · checked 2026-12-16 · https://alt.xyz/itm/cd5b8e05-c64e-4258-8684-955529445dfd/sold
@@ -57707,10 +57880,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-06-07 at $17
 
 ## 2008 Stormfront English Reverse Holo Misdreavus #68
-`misdreavus-stormfront-reverse-holo-68` · checked 2026-12-16 · -
+`misdreavus-stormfront-reverse-holo-68` · checked 2026-12-17 · https://alt.xyz/itm/0ad516b1-dabd-4356-a3ec-cf2e8949ad3e/sold
 
-- **CGC 10**: 1 sale, newest 2026-10-08 at $249
-- **CGC 9.5**: 1 sale, newest 2026-10-09 at $65
+- **CGC 10**: 2 sales, newest 2026-10-08 at $249
+- **CGC 9.5**: 7 sales, newest 2026-10-09 at $65
+- **CGC 9**: 10 sales, newest 2026-12-10 at $50
+- **CGC 8.5**: 2 sales, newest 2024-11-25 at $7
+- **CGC 8**: 1 sale, newest 2025-01-23 at $4
 
 ## 2008 Temple of Anger - Dp5 Japanese Holo 1st Edition Deoxys Normal Forme
 `deoxys-normal-forme-japanese-temple-of-anger-1st-edition-holo` · checked 2026-12-16 · -
