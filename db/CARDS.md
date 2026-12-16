@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 328517 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 328690 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -60596,16 +60596,35 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-10-25 at $240
 
 ## 2009 Pokémon Platinum Arceus Reverse Holo Charizard #1
-`charizard-platinum-arceus-reverse-holo-1` · checked 2026-12-16 · -
+`charizard-platinum-arceus-reverse-holo-1` · checked 2026-12-17 · https://alt.xyz/itm/88e60c2c-9288-4f35-8161-af23c2b60ae2/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-22 at $49,200
-- **PSA 9**: 3 sales, newest 2026-11-06 at $1,500
-- **PSA 8**: 5 sales, newest 2026-12-14 at $500
-- **PSA 7**: 1 sale, newest 2026-10-14 at $425
-- **PSA 5**: 1 sale, newest 2026-10-15 at $224
-- **CGC 9**: 1 sale, newest 2026-11-08 at $310
-- **CGC 8.5**: 2 sales, newest 2026-11-30 at $235
-- **CGC 8**: 2 sales, newest 2026-11-29 at $380
+- **PSA 10**: 3 sales, newest 2026-10-22 at $49,200
+- **PSA 9**: 15 sales, newest 2026-11-06 at $1,500
+- **PSA 8**: 16 sales, newest 2026-12-14 at $500
+- **PSA 7**: 16 sales, newest 2026-10-14 at $425
+- **PSA 6**: 15 sales, newest 2026-11-05 at $157
+- **PSA 5**: 7 sales, newest 2026-10-15 at $224
+- **PSA 4**: 1 sale, newest 2026-05-31 at $37
+- **PSA 3**: 2 sales, newest 2026-05-09 at $50
+- **PSA 1**: 2 sales, newest 2026-10-20 at $56
+- **CGC 9.5**: 2 sales, newest 2026-09-13 at $1,000
+- **CGC 9**: 6 sales, newest 2026-11-08 at $310
+- **CGC 8.5**: 10 sales, newest 2026-11-30 at $235
+- **CGC 8**: 7 sales, newest 2026-11-29 at $380
+- **CGC 7**: 1 sale, newest 2025-05-12 at $40
+- **BGS 9.5**: 3 sales, newest 2026-04-05 at $836
+- **BGS 9**: 1 sale, newest 2026-04-07 at $198
+- **BGS 8.5**: 2 sales, newest 2026-01-29 at $67
+- **CGC 5**: 2 sales, newest 2025-09-07 at $23
+- **CGC 5.5**: 1 sale, newest 2025-08-31 at $20
+- **CGC 6**: 1 sale, newest 2026-05-01 at $40
+- **CGC 6.5**: 1 sale, newest 2026-08-06 at $50
+- **CGC 7.5**: 3 sales, newest 2025-11-16 at $32
+- **CGC Authentic**: 1 sale, newest 2026-05-17 at $48
+- **PSA 8.5**: 1 sale, newest 2021-11-23 at $55
+- **PSA Authentic**: 1 sale, newest 2023-10-02 at $1,950
+- **SGC 7**: 1 sale, newest 2024-01-17 at $42
+- **SGC 8**: 2 sales, newest 2026-06-15 at $90
 
 ## 2009 Pokémon Platinum Arceus Reverse Holo Charmander #59
 `charmander-platinum-arceus-reverse-holo-59` · checked 2026-12-16 · -
@@ -60756,12 +60775,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-12-03 at $250
 
 ## 2009 Pokémon Platinum Holo Blaziken #3
-`blaziken-platinum-holo-3` · checked 2026-12-16 · -
+`blaziken-platinum-holo-3` · checked 2026-12-17 · https://alt.xyz/itm/c4c6c28b-cd08-40fa-9d94-91809c1cdf82/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-12 at $49,676
-- **PSA 9**: 7 sales, newest 2026-11-15 at $516
-- **PSA 8**: 1 sale, newest 2026-09-30 at $200
-- **CGC 9**: 1 sale, newest 2026-10-24 at $200
+- **PSA 10**: 7 sales, newest 2026-11-12 at $49,676
+- **PSA 9**: 16 sales, newest 2026-11-15 at $730
+- **PSA 8**: 15 sales, newest 2026-09-30 at $200
+- **PSA 7**: 9 sales, newest 2026-07-28 at $23
+- **PSA 6**: 3 sales, newest 2026-10-18 at $27
+- **PSA 5**: 1 sale, newest 2026-10-06 at $40
+- **PSA 4**: 1 sale, newest 2025-02-21 at $25
+- **PSA 3**: 1 sale, newest 2026-05-10 at $30
+- **CGC 10**: 3 sales, newest 2025-03-31 at $105
+- **CGC 9**: 7 sales, newest 2026-10-24 at $200
+- **CGC 8.5**: 7 sales, newest 2026-10-06 at $90
+- **CGC 8**: 3 sales, newest 2026-10-06 at $70
+- **CGC 7**: 1 sale, newest 2026-10-25 at $34
+- **CGC Authentic**: 1 sale, newest 2026-08-09 at $22
+- **CGC Pristine 10**: 1 sale, newest 2026-11-01 at $3,120
 
 ## 2009 Pokémon Platinum Holo Dialga #5
 `dialga-platinum-holo-5` · checked 2026-12-16 · -
