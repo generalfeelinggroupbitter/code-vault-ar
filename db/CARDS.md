@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 320136 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 320194 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -50034,11 +50034,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 2 sales, newest 2026-11-09 at $230
 
 ## 2008 Galactic's Conquest - Pt1 Japanese Holo 1st Edition Palkia G #32
-`palkia-g-japanese-galactics-conquest-1st-edition-holo-32` · checked 2026-12-16 · -
+`palkia-g-japanese-galactics-conquest-1st-edition-holo-32` · checked 2026-12-16 · https://alt.xyz/itm/45c91e65-ddfd-457c-8c9a-8305143de9cd/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-09 at $305
-- **PSA 9**: 5 sales, newest 2026-12-05 at $60
-- **PSA 8**: 1 sale, newest 2026-10-11 at $58
+- **PSA 10**: 16 sales, newest 2026-12-09 at $305
+- **PSA 9**: 15 sales, newest 2026-12-05 at $60
+- **PSA 8**: 5 sales, newest 2026-10-11 at $58
+- **PSA 7**: 2 sales, newest 2026-08-09 at $46
+- **PSA 6**: 2 sales, newest 2026-12-06 at $31
+- **PSA 3**: 1 sale, newest 2022-11-15 at $14
+- **CGC 10**: 4 sales, newest 2026-05-29 at $110
+- **CGC 9.5**: 1 sale, newest 2024-09-23 at $15
+- **CGC 9**: 2 sales, newest 2026-09-11 at $34
+- **BGS 9.5**: 2 sales, newest 2026-06-03 at $65
+- **CGC 4**: 1 sale, newest 2025-09-29 at $6
+- **CGC Pristine 10**: 1 sale, newest 2026-10-20 at $500
 
 ## 2008 Galactic's Conquest - Pt1 Japanese Holo Electabuzz #95
 `electabuzz-japanese-galactics-conquest-holo-95` · checked 2026-12-16 · -
@@ -54443,12 +54452,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 2 sales, newest 2026-12-12 at $63
 
 ## 2008 Pokémon Diamond and Pearl Stormfront Reverse Holo Magikarp #65
-`magikarp-stormfront-reverse-holo-65` · checked 2026-12-16 · -
+`magikarp-stormfront-reverse-holo-65` · checked 2026-12-16 · https://alt.xyz/itm/6bdb6146-03c8-4e58-af02-f7e8f6070f83/sold
 
-- **PSA 7**: 1 sale, newest 2026-09-22 at $133
-- **PSA 6**: 3 sales, newest 2026-12-13 at $114
-- **CGC 9.5**: 3 sales, newest 2026-12-09 at $515
+- **PSA 9**: 1 sale, newest 2023-05-30 at $100
+- **PSA 8**: 3 sales, newest 2026-08-22 at $183
+- **PSA 7**: 2 sales, newest 2026-09-22 at $133
+- **PSA 6**: 5 sales, newest 2026-12-13 at $114
+- **CGC 10**: 1 sale, newest 2024-10-21 at $203
+- **CGC 9.5**: 5 sales, newest 2026-12-09 at $515
+- **CGC 9**: 3 sales, newest 2025-08-12 at $65
+- **CGC 8.5**: 1 sale, newest 2026-03-08 at $52
 - **CGC 8**: 2 sales, newest 2026-10-19 at $111
+- **CGC Authentic**: 3 sales, newest 2025-11-30 at $13
 
 ## 2008 Pokémon Diamond and Pearl Stormfront Reverse Holo Mamoswine #21
 `mamoswine-stormfront-reverse-holo-21` · checked 2026-12-16 · -
