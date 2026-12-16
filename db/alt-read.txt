@@ -7143,3 +7143,5 @@ shaymin-lv-x-japanese-galactics-conquest-15 | ONEREAD-DONE | 2026-12-16 | replac
 sceptile-japanese-intense-fight-in-destroyed-sky-5 | ONEREAD-DONE | 2026-12-16 | replaced 10 sales (last 12 months + Alt's span per grade) with 52 from Alt; pop 27 grades
 regigigas-stormfront-holo-9 | ONEREAD-DONE | 2026-12-16 | replaced 12 sales (last 12 months + Alt's span per grade) with 69 from Alt; pop 20 grades
 deoxys-japanese-temple-of-anger-1st-edition-446 | ONEREAD-DONE | 2026-12-16 | replaced 6 sales (last 12 months + Alt's span per grade) with 22 from Alt; pop 6 grades
+vulpix-japanese-galactics-conquest-17 | ONEREAD-DONE | 2026-12-16 | replaced 4 sales (last 12 months + Alt's span per grade) with 42 from Alt; pop 16 grades
+snorlax-japanese-bonds-to-end-of-time-1st-edition-70 | ONEREAD-DONE | 2026-12-16 | replaced 18 sales (last 12 months + Alt's span per grade) with 60 from Alt; pop 19 grades

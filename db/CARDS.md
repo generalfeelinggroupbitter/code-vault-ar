@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 316380 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 316460 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -50465,13 +50465,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 5 sales, newest 2026-11-05 at $197
 
 ## 2008 Pokémon Bonds To the End of Time Japanese 1st Edition Snorlax #70
-`snorlax-japanese-bonds-to-end-of-time-1st-edition-70` · checked 2026-12-16 · -
+`snorlax-japanese-bonds-to-end-of-time-1st-edition-70` · checked 2026-12-16 · https://alt.xyz/itm/ab95de10-c769-406b-af45-eeda97baa3a3/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-13 at $585
-- **PSA 9**: 7 sales, newest 2026-12-10 at $90
-- **PSA 8**: 1 sale, newest 2026-11-14 at $54
+- **PSA 10**: 15 sales, newest 2026-12-13 at $585
+- **PSA 9**: 15 sales, newest 2026-12-10 at $90
+- **PSA 8**: 4 sales, newest 2026-11-14 at $54
 - **PSA 7**: 1 sale, newest 2026-10-21 at $91
-- **CGC 10**: 2 sales, newest 2026-12-06 at $101
+- **CGC 10**: 15 sales, newest 2026-12-06 at $101
+- **CGC 9.5**: 1 sale, newest 2025-04-06 at $23
+- **CGC 9**: 1 sale, newest 2025-11-23 at $18
+- **CGC 8.5**: 2 sales, newest 2025-02-09 at $10
+- **CGC Authentic**: 2 sales, newest 2026-02-13 at $12
+- **CGC Pristine 10**: 4 sales, newest 2026-08-12 at $320
 
 ## 2008 Pokémon Bonds To the End of Time Japanese 1st Edition Trapinch #50
 `trapinch-japanese-bonds-to-end-of-time-1st-edition-50` · checked 2026-12-16 · -
@@ -55568,12 +55573,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 2 sales, newest 2026-10-11 at $251
 
 ## 2008 Pokémon Japanese Galactic's Conquest Vulpix #17
-`vulpix-japanese-galactics-conquest-17` · checked 2026-12-16 · -
+`vulpix-japanese-galactics-conquest-17` · checked 2026-12-16 · https://alt.xyz/itm/383b4912-aa07-4662-a079-7b5790d2c851/sold
 
-- **PSA 9**: 1 sale, newest 2026-11-27 at $1,225
-- **PSA 8**: 1 sale, newest 2026-10-07 at $204
-- **PSA 7**: 1 sale, newest 2026-11-29 at $123
-- **PSA 6**: 1 sale, newest 2026-11-15 at $113
+- **PSA 10**: 14 sales, newest 2026-03-21 at $1,000
+- **PSA 9**: 14 sales, newest 2026-11-27 at $1,225
+- **PSA 8**: 7 sales, newest 2026-10-07 at $204
+- **PSA 7**: 2 sales, newest 2026-11-29 at $123
+- **PSA 6**: 2 sales, newest 2026-11-15 at $113
+- **PSA 1**: 1 sale, newest 2026-03-10 at $80
+- **CGC Authentic**: 2 sales, newest 2026-10-04 at $41
 
 ## 2008 Pokémon Japanese Galactic's Conquest Weavile G #61
 `weavile-g-japanese-galactics-conquest-61` · checked 2026-12-16 · -
