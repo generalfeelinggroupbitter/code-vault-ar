@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 313284 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 313355 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -50682,10 +50682,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-03-08 at $99
 
 ## 2008 Pokémon Diamond & Pearl Great Encounters Cosmos Palkia #26
-`palkia-great-encounters-cosmos-26` · checked 2026-12-16 · -
+`palkia-great-encounters-cosmos-26` · checked 2026-12-16 · https://alt.xyz/itm/709d56fd-9a88-416e-840a-969c4291ea20/sold
 
-- **PSA 9**: 1 sale, newest 2026-09-29 at $3,500
-- **PSA 8**: 1 sale, newest 2026-12-13 at $1,500
+- **PSA 10**: 1 sale, newest 2025-09-14 at $2,024
+- **PSA 9**: 3 sales, newest 2026-09-29 at $3,500
+- **PSA 8**: 4 sales, newest 2026-12-13 at $1,500
+- **PSA 7**: 5 sales, newest 2026-05-19 at $31
+- **PSA 6**: 3 sales, newest 2026-05-21 at $22
+- **PSA 3**: 1 sale, newest 2026-03-21 at $15
 
 ## 2008 Pokémon Diamond & Pearl Great Encounters Darkrai #3 Holo
 `darkrai-great-encounters-holo-3` · checked 2026-12-16 · https://alt.xyz/itm/f94f3677-9903-4bcb-9411-89d6e5efa7d4/sold
@@ -55945,14 +55949,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-12 at $100
 
 ## 2008 Stormfront English Cosmos Holo (Cos. Holo) Dark Rampage Theme Deck Tyranitar #30
-`tyranitar-stormfront-cosmos-holo-30` · checked 2026-12-16 · -
+`tyranitar-stormfront-cosmos-holo-30` · checked 2026-12-16 · https://alt.xyz/itm/c08642fa-7f57-4b12-9c43-6e5e4b32e5be/sold
 
-- **PSA 9**: 2 sales, newest 2026-11-01 at $1,230
-- **PSA 6**: 2 sales, newest 2026-11-21 at $70
+- **PSA 9**: 16 sales, newest 2026-11-01 at $1,230
+- **PSA 8**: 15 sales, newest 2026-08-06 at $190
+- **PSA 7**: 6 sales, newest 2026-08-22 at $50
+- **PSA 6**: 10 sales, newest 2026-11-21 at $70
+- **PSA 5**: 3 sales, newest 2026-10-11 at $45
+- **PSA 4**: 2 sales, newest 2026-07-12 at $20
+- **PSA 3**: 1 sale, newest 2026-07-23 at $17
 - **PSA 1**: 1 sale, newest 2026-10-25 at $98
-- **CGC 10**: 2 sales, newest 2026-12-06 at $1,230
+- **CGC 10**: 4 sales, newest 2026-12-06 at $1,230
+- **CGC 9**: 2 sales, newest 2026-05-10 at $100
+- **CGC 8.5**: 1 sale, newest 2026-09-27 at $13
 - **CGC 6**: 1 sale, newest 2026-11-27 at $75
-- **CGC 6.5**: 1 sale, newest 2026-09-23 at $79
+- **CGC 6.5**: 2 sales, newest 2026-09-23 at $79
+- **CGC Authentic**: 1 sale, newest 2026-06-07 at $17
 
 ## 2008 Stormfront English Reverse Holo Misdreavus #68
 `misdreavus-stormfront-reverse-holo-68` · checked 2026-12-16 · -
