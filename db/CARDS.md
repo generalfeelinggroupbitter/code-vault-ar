@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 320194 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 320218 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -50777,9 +50777,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6.5**: 1 sale, newest 2026-10-15 at $751
 
 ## 2008 Pokémon Diamond & Pearl Black Star Promo Magnezone #DP32
-`magnezone-star-promo-dp32` · checked 2026-12-16 · -
+`magnezone-star-promo-dp32` · checked 2026-12-16 · https://alt.xyz/itm/d0e471ea-5302-46de-82dc-eb16378bd619/sold
 
-- **PSA 8**: 2 sales, newest 2026-10-12 at $550
+- **PSA 8**: 6 sales, newest 2026-10-12 at $550
+- **PSA 7**: 1 sale, newest 2022-06-13 at $25
+- **PSA 6**: 2 sales, newest 2025-06-16 at $5
+- **CGC 9**: 1 sale, newest 2026-06-02 at $45
+- **CGC 7**: 1 sale, newest 2025-09-28 at $12
 
 ## 2008 Pokémon Diamond & Pearl Black Star Promo Mime Jr. #DP22
 `mime-jr-star-promo-dp22` · checked 2026-12-16 · -
@@ -56705,10 +56709,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2024-06-28 at $60
 
 ## 2008 Pokémon Pop Series 8 Cracked Ice Chimchar #12
-`chimchar-pop-series-8-cracked-ice-12` · checked 2026-12-16 · -
+`chimchar-pop-series-8-cracked-ice-12` · checked 2026-12-16 · https://alt.xyz/itm/9f93f606-1c18-4935-a390-4c1221563c3e/sold
 
-- **PSA 8**: 1 sale, newest 2026-10-14 at $550
-- **PSA 7**: 1 sale, newest 2026-10-27 at $350
+- **PSA 9**: 5 sales, newest 2025-06-13 at $175
+- **PSA 8**: 6 sales, newest 2026-10-14 at $550
+- **PSA 7**: 5 sales, newest 2026-10-27 at $350
+- **PSA 5**: 1 sale, newest 2021-09-27 at $10
 
 ## 2008 Pokémon POP Series 8 Happiny #14 Holo
 `happiny-pop-series-8-holo-14` · checked 2026-12-05 · -
