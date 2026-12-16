@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 324349 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 324410 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -56247,9 +56247,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2025-09-17 at $75
 
 ## 2008 Pokémon Intense Fight In the Destroyed Sky Unlimited Japanese Haunter #31
-`haunter-japanese-intense-fight-in-destroyed-sky-31` · checked 2026-12-16 · -
+`haunter-japanese-intense-fight-in-destroyed-sky-31` · checked 2026-12-17 · https://alt.xyz/itm/7f9b9249-e271-45bd-9da5-84f8f968e1b8/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-08 at $208
+- **PSA 10**: 9 sales, newest 2026-11-08 at $208
+- **PSA 9**: 3 sales, newest 2026-10-01 at $45
+- **PSA 8**: 1 sale, newest 2026-10-01 at $36
+- **PSA 7**: 2 sales, newest 2026-08-18 at $15
+- **CGC 9.5**: 2 sales, newest 2025-07-27 at $8
+- **CGC 9**: 2 sales, newest 2026-07-15 at $30
+- **CGC Pristine 10**: 4 sales, newest 2026-08-08 at $150
 
 ## 2008 Pokémon Intense Fight In the Destroyed Sky Unlimited Japanese Infernape #60
 `infernape-japanese-intense-fight-in-destroyed-sky-60` · checked 2026-12-16 · https://alt.xyz/itm/d0bb021b-b333-407b-9bfc-18dfa19c2209/sold
@@ -57876,9 +57882,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG 10**: 1 sale, newest 2026-11-12 at $11,508
 
 ## 2008 SP Dp Infernape Vs Gallade Competitive Deck Kit Infernape Half Deck 1st Edition Japanese Flareon #002
-`flareon-japanese-sp-1st-edition-2` · checked 2026-12-16 · -
+`flareon-japanese-sp-1st-edition-2` · checked 2026-12-17 · https://alt.xyz/itm/6cb4d82a-4d87-4f3b-a5f3-f43fb474759a/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-06 at $127
+- **PSA 10**: 16 sales, newest 2026-12-06 at $154
+- **PSA 9**: 15 sales, newest 2026-10-21 at $35
+- **PSA 8**: 1 sale, newest 2026-11-07 at $31
+- **CGC 10**: 3 sales, newest 2026-12-06 at $48
+- **CGC 9**: 2 sales, newest 2026-12-06 at $18
+- **CGC 8.5**: 1 sale, newest 2026-07-05 at $10
+- **CGC 8**: 1 sale, newest 2026-10-25 at $16
+- **CGC 5**: 1 sale, newest 2026-02-15 at $8
+- **CGC 6.5**: 2 sales, newest 2026-11-13 at $16
+- **CGC Pristine 10**: 2 sales, newest 2026-08-16 at $132
 
 ## 2008 SP Dp Infernape Vs Gallade Competitive Deck Kit Infernape Half Deck 1st Edition Japanese Houndoom #010
 `houndoom-japanese-sp-1st-edition-10` · checked 2026-12-16 · -

@@ -7412,3 +7412,5 @@ mamoswine-stormfront-reverse-holo-21 | ONEREAD-DONE | 2026-12-17 | replaced 2 sa
 pachirisu-burger-king-collection-reverse-holo-35 | ONEREAD-DONE | 2026-12-17 | replaced 3 sales (last 12 months + Alt's span per grade) with 21 from Alt; pop 26 grades
 haunter-japanese-intense-fight-in-destroyed-sky-1st-edition-31 | ONEREAD-DONE | 2026-12-17 | replaced 6 sales (last 12 months + Alt's span per grade) with 27 from Alt; pop 11 grades
 munchlax-majestic-dawn-reverse-holo-68 | ONEREAD-DONE | 2026-12-17 | replaced 4 sales (last 12 months + Alt's span per grade) with 34 from Alt; pop 21 grades
+flareon-japanese-sp-1st-edition-2 | ONEREAD-DONE | 2026-12-17 | replaced 4 sales (last 12 months + Alt's span per grade) with 44 from Alt; pop 15 grades
+haunter-japanese-intense-fight-in-destroyed-sky-31 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 23 from Alt; pop 9 grades
