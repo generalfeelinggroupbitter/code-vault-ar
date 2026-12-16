@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 325390 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 325451 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -52839,10 +52839,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 2 sales, newest 2026-04-20 at $25
 
 ## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Lunatone #76
-`lunatone-great-encounters-reverse-holo-76` · checked 2026-12-16 · -
+`lunatone-great-encounters-reverse-holo-76` · checked 2026-12-17 · https://alt.xyz/itm/f921d2ef-11bd-4a44-8776-774bd64be39f/sold
 
+- **PSA 10**: 2 sales, newest 2026-02-26 at $300
+- **PSA 9**: 1 sale, newest 2026-08-08 at $67
 - **PSA 8**: 1 sale, newest 2026-10-29 at $153
-- **CGC 10**: 1 sale, newest 2026-11-08 at $100
+- **CGC 10**: 16 sales, newest 2026-11-08 at $100
+- **CGC 9.5**: 7 sales, newest 2026-07-09 at $25
+- **CGC 9**: 11 sales, newest 2026-09-27 at $21
+- **CGC 8.5**: 5 sales, newest 2025-04-22 at $8
+- **CGC 8**: 1 sale, newest 2025-03-30 at $9
+- **CGC 7.5**: 1 sale, newest 2024-07-28 at $8
+- **CGC Authentic**: 5 sales, newest 2026-03-13 at $5
+- **CGC Pristine 10**: 3 sales, newest 2026-03-09 at $90
 
 ## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Magcargo #45
 `magcargo-great-encounters-reverse-holo-45` · checked 2026-12-17 · https://alt.xyz/itm/610e16ca-5a4e-41dc-a212-092746ef0ffe/sold
@@ -57959,10 +57968,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 2 sales, newest 2026-12-06 at $31
 
 ## 2008 Pokémon Temple of Anger Japanese 1st Edition Froslass #420
-`froslass-japanese-temple-of-anger-1st-edition-420` · checked 2026-12-16 · -
+`froslass-japanese-temple-of-anger-1st-edition-420` · checked 2026-12-17 · https://alt.xyz/itm/3c0133b1-fbb0-4085-8057-c6de62f9453a/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-09 at $153
-- **PSA 9**: 1 sale, newest 2026-09-30 at $51
+- **CGC 10**: 5 sales, newest 2026-10-05 at $70
+- **CGC 9**: 3 sales, newest 2026-12-05 at $22
+- **CGC 8.5**: 3 sales, newest 2026-09-28 at $24
+- **CGC 7.5**: 1 sale, newest 2026-08-16 at $11
 
 ## 2008 Pokémon Temple of Anger Japanese 1st Edition Metagross
 `metagross-japanese-temple-of-anger-1st-edition` · checked 2026-12-17 · https://alt.xyz/itm/7768aeeb-6cd9-4b55-80e4-38743ec97b39/sold

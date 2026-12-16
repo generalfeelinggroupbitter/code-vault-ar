@@ -7452,3 +7452,5 @@ magnezone-japanese-promo-93 | ONEREAD-DONE | 2026-12-17 | replaced 4 sales (last
 solrock-great-encounters-reverse-holo-85 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 39 from Alt; pop 11 grades
 salamence-japanese-intense-fight-in-destroyed-sky-74 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 15 from Alt; pop 11 grades
 eevee-japanese-bonds-to-end-of-time-1st-edition-68 | ONEREAD-DONE | 2026-12-17 | replaced 6 sales (last 12 months + Alt's span per grade) with 35 from Alt; pop 18 grades
+froslass-japanese-temple-of-anger-1st-edition-420 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 12 from Alt; pop 9 grades
+lunatone-great-encounters-reverse-holo-76 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 53 from Alt; pop 16 grades
