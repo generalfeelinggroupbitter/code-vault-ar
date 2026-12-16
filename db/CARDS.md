@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 310359 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 310464 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -52168,13 +52168,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 4 sales, newest 2026-11-30 at $92
 
 ## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Swampert #9
-`swampert-great-encounters-reverse-holo-9` · checked 2026-12-16 · -
+`swampert-great-encounters-reverse-holo-9` · checked 2026-12-16 · https://alt.xyz/itm/587e5591-f9c2-4434-b908-532a6b06717f/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-18 at $24,000
-- **PSA 8**: 3 sales, newest 2026-10-29 at $360
-- **PSA 7**: 1 sale, newest 2026-09-24 at $60
-- **PSA 6**: 1 sale, newest 2026-10-05 at $50
+- **PSA 10**: 11 sales, newest 2026-10-18 at $24,000
+- **PSA 9**: 9 sales, newest 2025-08-26 at $75
+- **PSA 8**: 8 sales, newest 2026-10-29 at $360
+- **PSA 7**: 2 sales, newest 2026-09-24 at $60
+- **PSA 6**: 2 sales, newest 2026-10-05 at $50
+- **PSA 4**: 1 sale, newest 2025-12-08 at $9
+- **CGC 10**: 2 sales, newest 2025-10-24 at $148
 - **CGC 9**: 1 sale, newest 2026-09-24 at $143
+- **CGC 8.5**: 2 sales, newest 2026-03-25 at $40
+- **CGC Pristine 10**: 5 sales, newest 2026-12-06 at $5,520
 
 ## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Togekiss #11
 `togekiss-great-encounters-reverse-holo-11` · checked 2026-12-16 · -
@@ -52468,27 +52473,33 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 6**: 2 sales, newest 2026-05-05 at $25
 
 ## 2008 Pokémon Diamond and Pearl Legends Awakened Holo Rayquaza #14
-`rayquaza-legends-awakened-holo-14` · checked 2026-12-16 · -
+`rayquaza-legends-awakened-holo-14` · checked 2026-12-16 · https://alt.xyz/itm/15563d8c-bdc9-4b25-8e8a-0508c1172656/sold
 
-- **PSA 9**: 12 sales, newest 2026-12-13 at $2,280
+- **PSA 10**: 2 sales, newest 2024-03-03 at $1,740
+- **PSA 9**: 15 sales, newest 2026-12-05 at $2,565
 - **PSA 8**: 14 sales, newest 2026-12-13 at $800
-- **PSA 7**: 14 sales, newest 2026-12-09 at $209
-- **PSA 6**: 7 sales, newest 2026-11-28 at $214
-- **PSA 5**: 6 sales, newest 2026-12-01 at $145
-- **PSA 1**: 4 sales, newest 2026-11-11 at $255
-- **CGC 9.5**: 1 sale, newest 2026-11-23 at $785
-- **CGC 9**: 2 sales, newest 2026-10-25 at $1,440
-- **CGC 8.5**: 6 sales, newest 2026-12-11 at $500
-- **CGC 8**: 3 sales, newest 2026-11-22 at $495
-- **CGC 7**: 1 sale, newest 2026-09-26 at $200
-- **BGS 9.5**: 1 sale, newest 2026-09-24 at $24,600
-- **BGS 9**: 1 sale, newest 2026-10-01 at $11,700
-- **BGS 8.5**: 1 sale, newest 2026-11-11 at $631
-- **BGS 6.5**: 1 sale, newest 2026-10-18 at $260
+- **PSA 7**: 12 sales, newest 2026-12-06 at $504
+- **PSA 6**: 15 sales, newest 2026-11-28 at $214
+- **PSA 5**: 16 sales, newest 2026-11-26 at $190
+- **PSA 4**: 3 sales, newest 2026-06-28 at $35
+- **PSA 3**: 1 sale, newest 2024-07-29 at $50
+- **PSA 2**: 3 sales, newest 2026-07-28 at $50
+- **PSA 1**: 8 sales, newest 2026-11-11 at $255
+- **CGC 10**: 4 sales, newest 2026-08-13 at $3,400
+- **CGC 9.5**: 6 sales, newest 2026-08-20 at $956
+- **CGC 9**: 8 sales, newest 2026-10-25 at $1,440
+- **CGC 8.5**: 16 sales, newest 2026-11-22 at $535
+- **CGC 8**: 6 sales, newest 2026-11-22 at $495
+- **CGC 7**: 1 sale, newest 2026-02-18 at $45
+- **BGS 9.5**: 3 sales, newest 2026-09-24 at $24,600
+- **BGS 9**: 4 sales, newest 2026-10-01 at $11,700
+- **BGS 8.5**: 3 sales, newest 2026-11-11 at $631
 - **CGC 3.5**: 2 sales, newest 2026-12-05 at $115
-- **CGC 4.5**: 2 sales, newest 2026-12-06 at $96
+- **CGC 4.5**: 3 sales, newest 2026-12-06 at $96
 - **CGC 5.5**: 3 sales, newest 2026-12-12 at $175
-- **CGC 7.5**: 3 sales, newest 2026-10-03 at $550
+- **CGC 7.5**: 2 sales, newest 2026-10-03 at $550
+- **CGC Authentic**: 3 sales, newest 2026-07-30 at $85
+- **PSA Authentic**: 1 sale, newest 2025-05-17 at $130
 
 ## 2008 Pokémon Diamond and Pearl Legends Awakened Holo Rhyperior Lv X #145
 `rhyperior-lv-x-legends-awakened-holo-145` · checked 2026-12-16 · -

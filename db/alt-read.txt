@@ -6993,3 +6993,5 @@ articuno-majestic-dawn-holo-1 | ONEREAD-DONE | 2026-12-16 | replaced 19 sales (l
 mew-gold-star-world-championships-promo-101 | ONEREAD-DONE | 2026-12-16 | replaced 48 sales (last 12 months + Alt's span per grade) with 150 from Alt; pop 31 grades
 flying-pikachu-japanese-bonds-to-end-of-time-1st-edition-90 | ONEREAD-DONE | 2026-12-16 | replaced 19 sales (last 12 months + Alt's span per grade) with 70 from Alt; pop 19 grades
 phione-majestic-dawn-holo-12 | ONEREAD-DONE | 2026-12-16 | replaced 11 sales (last 12 months + Alt's span per grade) with 60 from Alt; pop 20 grades
+rayquaza-legends-awakened-holo-14 | ONEREAD-DONE | 2026-12-16 | replaced 84 sales (last 12 months + Alt's span per grade) with 154 from Alt; pop 33 grades
+swampert-great-encounters-reverse-holo-9 | ONEREAD-DONE | 2026-12-16 | replaced 8 sales (last 12 months + Alt's span per grade) with 43 from Alt; pop 18 grades
