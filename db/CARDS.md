@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 320717 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 320766 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -54467,14 +54467,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9.5**: 1 sale, newest 2026-11-26 at $81
 
 ## 2008 Pokémon Diamond and Pearl Stormfront Reverse Holo Haunter #40
-`haunter-stormfront-reverse-holo-40` · checked 2026-12-16 · -
+`haunter-stormfront-reverse-holo-40` · checked 2026-12-16 · https://alt.xyz/itm/62acef4e-759b-4370-ab67-f12bb823cb1c/sold
 
-- **PSA 8**: 2 sales, newest 2026-11-12 at $350
+- **PSA 10**: 1 sale, newest 2021-08-03 at $400
+- **PSA 9**: 8 sales, newest 2026-06-10 at $300
+- **PSA 8**: 4 sales, newest 2026-11-12 at $350
 - **PSA 7**: 2 sales, newest 2026-11-19 at $78
-- **PSA 6**: 1 sale, newest 2026-11-11 at $51
-- **CGC 9.5**: 1 sale, newest 2026-10-12 at $499
-- **CGC 9**: 3 sales, newest 2026-10-25 at $300
-- **CGC 8.5**: 1 sale, newest 2026-12-13 at $67
+- **PSA 6**: 2 sales, newest 2026-11-11 at $51
+- **PSA 5**: 1 sale, newest 2026-05-31 at $15
+- **CGC 9.5**: 2 sales, newest 2026-10-12 at $499
+- **CGC 9**: 8 sales, newest 2026-10-25 at $300
+- **CGC 8.5**: 3 sales, newest 2026-05-07 at $70
+- **CGC 5.5**: 1 sale, newest 2026-07-26 at $8
+- **CGC 7.5**: 1 sale, newest 2026-05-09 at $13
+- **CGC Authentic**: 1 sale, newest 2025-11-16 at $10
 
 ## 2008 Pokémon Diamond and Pearl Stormfront Reverse Holo Infernape #3
 `infernape-stormfront-reverse-holo-3` · checked 2026-12-16 · https://alt.xyz/itm/52173d51-0080-4a89-a931-1a39b16c15b4/sold
@@ -55356,10 +55362,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-12-06 at $108
 
 ## 2008 Pokémon Intense Fight In the Destroyed Sky 1st Edition Japanese Tyranitar #61
-`tyranitar-japanese-intense-fight-in-destroyed-sky-1st-edition-61` · checked 2026-12-16 · -
+`tyranitar-japanese-intense-fight-in-destroyed-sky-1st-edition-61` · checked 2026-12-16 · https://alt.xyz/itm/4cb7a176-9744-4ab1-ac3f-c53aeba935fa/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-06 at $249
-- **PSA 9**: 2 sales, newest 2026-12-05 at $178
+- **PSA 10**: 16 sales, newest 2026-12-06 at $249
+- **PSA 9**: 9 sales, newest 2026-12-05 at $178
+- **PSA 8**: 2 sales, newest 2025-09-18 at $28
+- **CGC 10**: 1 sale, newest 2026-07-10 at $41
+- **CGC 9**: 2 sales, newest 2026-11-23 at $20
+- **CGC Authentic**: 3 sales, newest 2026-11-15 at $13
 
 ## 2008 Pokémon Intense Fight In the Destroyed Sky Japanese 1st Edition Empoleon #70
 `empoleon-japanese-intense-fight-in-destroyed-sky-1st-edition-70` · checked 2026-12-16 · https://alt.xyz/itm/39e53d27-41ea-4c69-a6e2-70b4f6d13013/sold
