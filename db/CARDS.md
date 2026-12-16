@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 324837 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 324905 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -50375,9 +50375,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8.5**: 1 sale, newest 2024-03-17 at $20
 
 ## 2008 Pokémon Bonds To the End of Time 1st Edition Japanese Bastiodon Gl #67
-`bastiodon-gl-japanese-bonds-to-end-of-time-1st-edition-67` · checked 2026-12-16 · -
+`bastiodon-gl-japanese-bonds-to-end-of-time-1st-edition-67` · checked 2026-12-17 · https://alt.xyz/itm/f074bd1e-000b-47d7-83e0-88280fac6a27/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-06 at $126
+- **PSA 10**: 16 sales, newest 2026-12-06 at $126
+- **PSA 9**: 16 sales, newest 2026-12-15 at $20
+- **PSA 8**: 2 sales, newest 2023-12-08 at $16
+- **CGC 10**: 9 sales, newest 2026-10-18 at $26
+- **CGC 9.5**: 3 sales, newest 2026-11-02 at $26
+- **CGC 9**: 7 sales, newest 2026-11-29 at $22
+- **CGC 8.5**: 3 sales, newest 2026-06-11 at $11
+- **CGC 8**: 1 sale, newest 2026-12-06 at $10
+- **CGC 5**: 1 sale, newest 2026-06-28 at $13
+- **CGC 6.5**: 1 sale, newest 2026-08-16 at $11
+- **CGC Authentic**: 1 sale, newest 2026-10-04 at $10
+- **CGC Pristine 10**: 1 sale, newest 2025-10-19 at $22
 
 ## 2008 Pokémon Bonds To the End of Time 1st Edition Japanese Eevee #68
 `eevee-japanese-bonds-to-end-of-time-1st-edition-68` · checked 2026-12-16 · -
@@ -56767,10 +56778,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 5 sales, newest 2026-12-06 at $120
 
 ## 2008 Pokémon Japanese Diamond & Pearl Temple of Anger 1st Edition Probopass #350
-`probopass-japanese-temple-of-anger-1st-edition-350` · checked 2026-12-16 · -
+`probopass-japanese-temple-of-anger-1st-edition-350` · checked 2026-12-17 · https://alt.xyz/itm/8b650c78-2f2d-4880-9fac-9b58be3aca65/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-31 at $83
-- **PSA 9**: 1 sale, newest 2026-11-19 at $51
+- **CGC 10**: 3 sales, newest 2026-04-10 at $30
+- **CGC 9**: 2 sales, newest 2026-06-07 at $23
+- **CGC 8.5**: 1 sale, newest 2025-12-26 at $10
+- **CGC 3**: 2 sales, newest 2026-10-07 at $10
+- **CGC 5**: 2 sales, newest 2026-11-14 at $12
+- **CGC 5.5**: 1 sale, newest 2026-08-02 at $6
+- **CGC Pristine 10**: 4 sales, newest 2026-06-02 at $90
 
 ## 2008 Pokémon Japanese Diamond & Pearl Temple of Anger Azelf 1st Edition Holo
 `azelf-japanese-diamond-pearl-temple-of-anger-1st-edition-holo` · checked 2026-12-09 · https://alt.xyz/itm/4436c33b-eeaf-452d-b634-24ce54008f88/sold
