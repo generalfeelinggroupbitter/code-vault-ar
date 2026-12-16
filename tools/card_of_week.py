@@ -3,7 +3,7 @@
 Three lists by PSA 10 price: budget (under $5,000), mid ($5,000 to $10,000), top ($10,000 and more).
 Run:  python3 tools/card_of_week.py          (writes db/picks.json)
 Data, not financial advice."""
-import math, json, glob, os, statistics as st, datetime, sys
+import math, re, json, glob, os, statistics as st, datetime, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TODAY = datetime.date.today()
@@ -576,6 +576,22 @@ def article(c):
                 thesis=th, gap=gap, traits=trait_stats(c), series=series, recent=recent, ladder=ladder, liquidity=liq, scarcity=sc, background=bg, risks=rk, watch=watch, takeaway=take)
 
 
+def shop_links(d):
+    """Where to buy it (owner, 16 Dec 2026 17:46: "enable the eBay links to all these cards or wherever it's selling"): an eBay search
+    for PSA 10 copies, cheapest first, and the card's own Alt page (listings for sale). EPN affiliate tag to add once eBay approves us."""
+    import urllib.parse as up
+    nm = re.sub(r"^\d{4} Pok[eé]mon ", "", d.get("name") or "")
+    nm = re.sub(r"\((PSA: )?[^)]*\)", "", nm)
+    unl = "Unlimited" in nm
+    nm = re.sub(r"/\d+", "", nm).replace("#", "")
+    nm = re.sub(r"\b(Holo|Unlimited|Series)\b", "", nm)
+    q = " ".join(nm.split()) + " PSA 10" + (" -1st" if unl else "")   # people rarely write "Unlimited": exclude 1st Edition instead
+    out = [dict(label="Find it on eBay", url="https://www.ebay.com/sch/i.html?" + up.urlencode({"_nkw": q, "_sop": "15", "LH_BIN": "1"}))]
+    alt = next((x for x in (d.get("sources") or []) if isinstance(x, str) and "alt.xyz/itm/" in x), None)
+    if alt: out.append(dict(label="See it on Alt", url=alt.replace("/sold", "")))
+    return out
+
+
 def overall_of(c):
     r, ov, g, exp10 = criteria(c)
     return r["priceGap"]["stars"], ov, int(ov + 0.5)
@@ -601,7 +617,7 @@ def pick(c, lead):
     return dict(id=d["id"], name=d["name"], lang=d.get("lang"), lead=lead, overall=dict(stars=overall_stars, score=round(overall, 2), value=vs, note="20% Pokémon popularity, 20% price gap against the step table, 15% population, 15% set tier, 10% new sets coming up, 10% sales per week, 10% steady prices"),
                 price=round(c["last"]), avg6=round(c["avg"]), psa9=round(c["p9"]), ratio=round(c["ratio"], 1), discount=round(c["disc"], 3),
                 ratings=r_,
-                photo=PHOTOS.get(d["id"]), why=why, article=article(c))
+                photo=PHOTOS.get(d["id"]), why=why, article=article(c), shop=shop_links(d))
 
 
 if __name__ == "__main__":

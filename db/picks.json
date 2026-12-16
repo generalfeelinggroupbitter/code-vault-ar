@@ -3,13 +3,13 @@
  "updated": "2026-12-16",
  "issue": 2,
  "scanned": 4007,
- "thin": 1572,
- "unchecked": 152,
+ "thin": 1571,
+ "unchecked": 148,
  "unscarce": 0,
  "quiet": 0,
- "enough": 2435,
- "checked": 2283,
- "eligible": 1073,
+ "enough": 2436,
+ "checked": 2288,
+ "eligible": 1077,
  "norms": {
   "vintage": {
    "ten_nine": 6.9,
@@ -19,9 +19,9 @@
   },
   "mid": {
    "ten_nine": 8.5,
-   "ten_eight": 19.7,
+   "ten_eight": 19.6,
    "nine_eight": 2.1,
-   "n": 929
+   "n": 932
   },
   "modern": {
    "ten_nine": 2.7,
@@ -95,8 +95,8 @@
      ],
      "article": {
       "market": {
-       "change": -0.136,
-       "n": 836,
+       "change": -0.137,
+       "n": 840,
        "down": 0.75
       },
       "lastSale": "2026-12-06",
@@ -347,7 +347,7 @@
        "So the extra cost of the top grade is smaller than usual. That is the core of the case: you pay less premium for the best condition than the norm for its era."
       ],
       "traits": [
-       "The Pokémon: Crobat cards made up 0.2% of all sales we logged in the past twelve months (704 sales across 13 cards in our database). That ranks 98th of 965 names by sales volume.",
+       "The Pokémon: Crobat cards made up 0.2% of all sales we logged in the past twelve months (704 sales across 13 cards in our database). That ranks 99th of 965 names by sales volume.",
        "The era: cards from 2002 account for 11.2% of our twelve-month sales, with a typical PSA 10 around $5,452.",
        "The type: among 922 Japanese holo cards with PSA 10 sales, this card's PSA 10 price sits higher than 52% of them."
       ],
@@ -472,6 +472,16 @@
       ],
       "takeaway": "On our data, 2002 Japanese Split Earth Crobat #009 Holo 1st Edition scores 4 out of 5 for sales per week, 2 out of 5 for population and 3 out of 5 for popularity. This is a read of past sales, not a forecast."
      },
+     "shop": [
+      {
+       "label": "Find it on eBay",
+       "url": "https://www.ebay.com/sch/i.html?_nkw=Japanese+Split+Earth+Crobat+009+1st+Edition+PSA+10&_sop=15&LH_BIN=1"
+      },
+      {
+       "label": "See it on Alt",
+       "url": "https://alt.xyz/itm/687f6183-8955-42a8-96f1-975a6bcfc9d8"
+      }
+     ],
      "fivestar": false
     }
    ]
@@ -539,8 +549,8 @@
      ],
      "article": {
       "market": {
-       "change": -0.136,
-       "n": 836,
+       "change": -0.137,
+       "n": 840,
        "down": 0.75
       },
       "lastSale": "2026-12-03",
@@ -905,6 +915,16 @@
       ],
       "takeaway": "On our data, 2002 Japanese Mysterious Mountains Arcanine #017 Holo 1st Edition scores 4 out of 5 for sales per week, 1 out of 5 for population and 3 out of 5 for popularity. This is a read of past sales, not a forecast."
      },
+     "shop": [
+      {
+       "label": "Find it on eBay",
+       "url": "https://www.ebay.com/sch/i.html?_nkw=Japanese+Mysterious+Mountains+Arcanine+017+1st+Edition+PSA+10&_sop=15&LH_BIN=1"
+      },
+      {
+       "label": "See it on Alt",
+       "url": "https://alt.xyz/itm/9dab7825-ce3b-4069-85bf-c420ee4b4326"
+      }
+     ],
      "fivestar": false
     }
    ]
@@ -972,8 +992,8 @@
      ],
      "article": {
       "market": {
-       "change": -0.136,
-       "n": 836,
+       "change": -0.137,
+       "n": 840,
        "down": 0.75
       },
       "lastSale": "2026-12-13",
@@ -1351,6 +1371,16 @@
       ],
       "takeaway": "On our data, 2001 Japanese Web Series 1st Edition Dark Charizard #42 Holo scores 4 out of 5 for sales per week, 1 out of 5 for population and 3 out of 5 for popularity. This is a read of past sales, not a forecast."
      },
+     "shop": [
+      {
+       "label": "Find it on eBay",
+       "url": "https://www.ebay.com/sch/i.html?_nkw=Japanese+Web+1st+Edition+Dark+Charizard+42+PSA+10&_sop=15&LH_BIN=1"
+      },
+      {
+       "label": "See it on Alt",
+       "url": "https://alt.xyz/itm/210953f0-38a7-4f0f-adcd-af2922abcc65"
+      }
+     ],
      "fivestar": false
     }
    ]
@@ -1418,8 +1448,8 @@
      ],
      "article": {
       "market": {
-       "change": -0.136,
-       "n": 836,
+       "change": -0.137,
+       "n": 840,
        "down": 0.75
       },
       "lastSale": "2026-12-13",
@@ -1797,6 +1827,16 @@
       ],
       "takeaway": "On our data, 2002 Neo Destiny Unlimited Shining Mewtwo #109/105 Holo scores 4 out of 5 for sales per week, 1 out of 5 for population and 5 out of 5 for popularity. This is a read of past sales, not a forecast."
      },
+     "shop": [
+      {
+       "label": "Find it on eBay",
+       "url": "https://www.ebay.com/sch/i.html?_nkw=Neo+Destiny+Shining+Mewtwo+109+PSA+10+-1st&_sop=15&LH_BIN=1"
+      },
+      {
+       "label": "See it on Alt",
+       "url": "https://alt.xyz/itm/4dcab9cc-b3e9-4ba3-865a-b0035d0cfc3c"
+      }
+     ],
      "fivestar": false
     }
    ]
