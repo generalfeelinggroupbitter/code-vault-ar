@@ -6997,3 +6997,5 @@ rayquaza-legends-awakened-holo-14 | ONEREAD-DONE | 2026-12-16 | replaced 84 sale
 swampert-great-encounters-reverse-holo-9 | ONEREAD-DONE | 2026-12-16 | replaced 8 sales (last 12 months + Alt's span per grade) with 43 from Alt; pop 18 grades
 heatran-legends-awakened-holo-6 | ONEREAD-DONE | 2026-12-16 | replaced 8 sales (last 12 months + Alt's span per grade) with 63 from Alt; pop 22 grades
 mewtwo-majestic-dawn-reverse-holo-9 | ONEREAD-DONE | 2026-12-16 | replaced 6 sales (last 12 months + Alt's span per grade) with 65 from Alt; pop 24 grades
+kabutops-majestic-dawn-holo-6 | ONEREAD-DONE | 2026-12-16 | replaced 13 sales (last 12 months + Alt's span per grade) with 89 from Alt; pop 26 grades
+rotom-majestic-dawn-holo-13 | ONEREAD-DONE | 2026-12-16 | replaced 4 sales (last 12 months + Alt's span per grade) with 70 from Alt; pop 21 grades

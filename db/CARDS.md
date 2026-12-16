@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 310578 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 310720 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -52832,14 +52832,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 2 sales, newest 2026-11-18 at $200
 
 ## 2008 Pokémon Diamond and Pearl Majestic Dawn Holo Kabutops #6
-`kabutops-majestic-dawn-holo-6` · checked 2026-12-16 · -
+`kabutops-majestic-dawn-holo-6` · checked 2026-12-16 · https://alt.xyz/itm/db1f32e0-926b-4363-a0a2-dd37441ae48e/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-08 at $16,800
-- **PSA 9**: 3 sales, newest 2026-11-08 at $246
-- **PSA 8**: 5 sales, newest 2026-10-15 at $199
-- **PSA 7**: 1 sale, newest 2026-10-06 at $60
-- **CGC 9.5**: 1 sale, newest 2026-09-27 at $115
-- **CGC 8.5**: 1 sale, newest 2026-10-01 at $53
+- **PSA 10**: 14 sales, newest 2026-11-08 at $16,800
+- **PSA 9**: 16 sales, newest 2026-11-08 at $246
+- **PSA 8**: 16 sales, newest 2026-10-15 at $199
+- **PSA 7**: 6 sales, newest 2026-10-06 at $60
+- **PSA 6**: 4 sales, newest 2026-10-16 at $31
+- **CGC 10**: 5 sales, newest 2026-07-03 at $600
+- **CGC 9.5**: 3 sales, newest 2026-09-27 at $115
+- **CGC 9**: 11 sales, newest 2026-08-25 at $90
+- **CGC 8.5**: 5 sales, newest 2026-10-01 at $53
+- **CGC 8**: 4 sales, newest 2026-03-30 at $23
+- **BGS 9.5**: 1 sale, newest 2026-07-24 at $260
+- **BGS 6.5**: 1 sale, newest 2026-11-19 at $25
+- **CGC 6**: 1 sale, newest 2025-06-22 at $8
+- **CGC 7.5**: 1 sale, newest 2024-08-08 at $7
+- **CGC Authentic**: 1 sale, newest 2026-07-05 at $22
 
 ## 2008 Pokémon Diamond and Pearl Majestic Dawn Holo Leafeon #24
 `leafeon-majestic-dawn-holo-24` · checked 2026-12-16 · -
@@ -52926,12 +52935,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 2 sales, newest 2026-09-30 at $20
 
 ## 2008 Pokémon Diamond and Pearl Majestic Dawn Holo Rotom #13
-`rotom-majestic-dawn-holo-13` · checked 2026-12-16 · -
+`rotom-majestic-dawn-holo-13` · checked 2026-12-16 · https://alt.xyz/itm/f2420adb-c054-4c75-9006-f5936777a6a6/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-01 at $18,000
-- **PSA 9**: 1 sale, newest 2026-10-18 at $408
-- **CGC 9.5**: 1 sale, newest 2026-09-29 at $70
-- **CGC 8.5**: 1 sale, newest 2026-11-20 at $125
+- **PSA 10**: 9 sales, newest 2026-11-01 at $18,000
+- **PSA 9**: 14 sales, newest 2026-10-18 at $408
+- **PSA 8**: 16 sales, newest 2026-07-13 at $33
+- **PSA 7**: 1 sale, newest 2026-05-09 at $19
+- **PSA 6**: 1 sale, newest 2026-05-09 at $16
+- **PSA 4**: 1 sale, newest 2026-10-16 at $30
+- **CGC 10**: 2 sales, newest 2026-09-17 at $200
+- **CGC 9.5**: 3 sales, newest 2026-12-12 at $49
+- **CGC 9**: 8 sales, newest 2026-09-23 at $29
+- **CGC 8.5**: 12 sales, newest 2026-11-20 at $125
+- **CGC 8**: 1 sale, newest 2026-02-12 at $15
+- **BGS 9**: 1 sale, newest 2026-04-26 at $47
+- **BGS 8.5**: 1 sale, newest 2024-05-07 at $11
 
 ## 2008 Pokémon Diamond and Pearl Majestic Dawn Holo Zapdos #14
 `zapdos-majestic-dawn-holo-14` · checked 2026-12-16 · https://alt.xyz/itm/b2543c03-46fe-4c1c-9b96-0b04809cd86a/sold
