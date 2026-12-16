@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 323649 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 323692 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -54769,10 +54769,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9.5**: 2 sales, newest 2026-12-03 at $98
 
 ## 2008 Pokémon Diamond and Pearl Stormfront Reverse Holo Dusknoir #17
-`dusknoir-stormfront-reverse-holo-17` · checked 2026-12-16 · -
+`dusknoir-stormfront-reverse-holo-17` · checked 2026-12-17 · https://alt.xyz/itm/6f687579-d508-4552-987a-9f9a3599e02a/sold
 
-- **PSA 8**: 1 sale, newest 2026-11-26 at $250
-- **CGC 9.5**: 1 sale, newest 2026-11-26 at $55
+- **PSA 8**: 2 sales, newest 2026-11-26 at $250
+- **PSA 7**: 2 sales, newest 2026-11-22 at $39
+- **CGC 10**: 1 sale, newest 2025-01-02 at $43
+- **CGC 9.5**: 6 sales, newest 2026-11-26 at $55
+- **CGC 9**: 6 sales, newest 2026-05-24 at $35
+- **CGC 8.5**: 3 sales, newest 2025-04-23 at $17
+- **CGC 8**: 3 sales, newest 2025-03-27 at $8
 
 ## 2008 Pokémon Diamond and Pearl Stormfront Reverse Holo Duskull #SH2
 `duskull-stormfront-reverse-holo-sh2` · checked 2026-12-16 · https://alt.xyz/itm/eb79e40c-89b7-4d39-8cdf-acb5862b1cdf/sold
@@ -56745,9 +56750,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2025-11-30 at $20
 
 ## 2008 Pokémon Japanese Galactic's Conquest Lotad #6
-`lotad-japanese-galactics-conquest-6` · checked 2026-12-16 · -
+`lotad-japanese-galactics-conquest-6` · checked 2026-12-17 · https://alt.xyz/itm/9236fa4e-86e6-4d5e-b43a-4b21723d9088/sold
 
-- **PSA 8**: 2 sales, newest 2026-10-11 at $251
+- **PSA 10**: 8 sales, newest 2025-10-12 at $468
+- **PSA 9**: 7 sales, newest 2025-04-12 at $100
+- **PSA 8**: 5 sales, newest 2026-10-11 at $251
+- **PSA 7**: 3 sales, newest 2026-07-28 at $53
+- **PSA 6**: 1 sale, newest 2023-05-22 at $21
 
 ## 2008 Pokémon Japanese Galactic's Conquest Vulpix #17
 `vulpix-japanese-galactics-conquest-17` · checked 2026-12-16 · https://alt.xyz/itm/383b4912-aa07-4662-a079-7b5790d2c851/sold
