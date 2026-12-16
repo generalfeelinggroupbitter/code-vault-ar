@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 326534 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 326559 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -53443,15 +53443,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 3 sales, newest 2026-11-09 at $17
 
 ## 2008 Pokémon Diamond and Pearl Legends Awakened Ditto #27
-`ditto-legends-awakened-27` · checked 2026-12-16 · -
+`ditto-legends-awakened-27` · checked 2026-12-17 · https://alt.xyz/itm/25c921e0-b6e2-40cc-b99c-8a286c0dddf4/sold
 
-- **CGC 9**: 1 sale, newest 2026-10-28 at $75
+- **PSA 10**: 1 sale, newest 2025-09-02 at $170
+- **PSA 9**: 4 sales, newest 2024-03-04 at $70
+- **PSA 8**: 2 sales, newest 2025-10-18 at $15
+- **PSA 7**: 1 sale, newest 2026-07-28 at $30
+- **CGC 10**: 1 sale, newest 2026-07-04 at $45
+- **CGC 9.5**: 1 sale, newest 2026-02-28 at $23
+- **CGC 9**: 3 sales, newest 2026-10-28 at $75
+- **CGC 8.5**: 2 sales, newest 2026-11-23 at $8
 
 ## 2008 Pokémon Diamond and Pearl Legends Awakened Dragonair #52
-`dragonair-legends-awakened-52` · checked 2026-12-16 · -
+`dragonair-legends-awakened-52` · checked 2026-12-17 · https://alt.xyz/itm/ac0dc9c5-b9d7-4e22-84cf-651e366ea5d4/sold
 
-- **PSA 9**: 1 sale, newest 2026-11-08 at $68
-- **CGC 5.5**: 1 sale, newest 2026-10-15 at $66
+- **PSA 9**: 4 sales, newest 2026-11-08 at $68
+- **PSA 8**: 1 sale, newest 2024-09-15 at $10
+- **PSA 6**: 1 sale, newest 2025-12-25 at $20
+- **PSA 4**: 1 sale, newest 2026-08-15 at $82
+- **CGC 7**: 2 sales, newest 2025-11-02 at $7
+- **CGC 5.5**: 1 sale, newest 2026-08-30 at $10
+- **CGC 6.5**: 1 sale, newest 2026-11-30 at $10
+- **CGC Authentic**: 2 sales, newest 2026-09-05 at $22
 
 ## 2008 Pokémon Diamond and Pearl Legends Awakened Holo Azelf Lv X #140
 `azelf-lv-x-legends-awakened-holo-140` · checked 2026-12-16 · -

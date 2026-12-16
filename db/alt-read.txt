@@ -7500,3 +7500,5 @@ mamoswine-legends-awakened-reverse-holo-9 | ONEREAD-DONE | 2026-12-17 | replaced
 mewtwo-japanese-heatran-vs-regigigas-deck-kit-1st-edition | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 26 from Alt; pop 7 grades
 chimchar-majestic-dawn-reverse-holo-57 | ONEREAD-DONE | 2026-12-17 | replaced 4 sales (last 12 months + Alt's span per grade) with 11 from Alt; pop 13 grades
 mr-mime-4-japanese-gallade-half-deck-1st-edition-5 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 11 from Alt; pop 2 grades
+ditto-legends-awakened-27 | ONEREAD-DONE | 2026-12-17 | replaced 1 sales (last 12 months + Alt's span per grade) with 15 from Alt; pop 15 grades
+dragonair-legends-awakened-52 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 13 from Alt; pop 18 grades
