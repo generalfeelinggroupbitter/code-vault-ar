@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 327346 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 327565 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -60509,17 +60509,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-11-29 at $699
 
 ## 2009 Pokémon Platinum Arceus Holo Arceus Lv X #95
-`arceus-lv-x-platinum-holo-95` · checked 2026-12-16 · -
+`arceus-lv-x-platinum-holo-95` · checked 2026-12-17 · https://alt.xyz/itm/c7697074-e1ce-4144-9b23-355f52ad98c7/sold
 
-- **PSA 10**: 6 sales, newest 2026-11-12 at $31,325
-- **PSA 9**: 12 sales, newest 2026-12-03 at $1,572
-- **PSA 8**: 8 sales, newest 2026-12-13 at $504
-- **PSA 7**: 8 sales, newest 2026-12-10 at $380
-- **PSA 6**: 3 sales, newest 2026-10-11 at $297
-- **CGC 9**: 5 sales, newest 2026-12-08 at $436
-- **CGC 8**: 2 sales, newest 2026-11-11 at $225
-- **BGS 9**: 2 sales, newest 2026-11-15 at $750
-- **BGS 8.5**: 5 sales, newest 2026-12-02 at $332
+- **PSA 10**: 16 sales, newest 2026-11-12 at $31,325
+- **PSA 9**: 15 sales, newest 2026-12-03 at $1,572
+- **PSA 8**: 14 sales, newest 2026-12-13 at $504
+- **PSA 7**: 15 sales, newest 2026-12-10 at $380
+- **PSA 6**: 16 sales, newest 2026-12-06 at $199
+- **PSA 5**: 12 sales, newest 2026-12-14 at $180
+- **PSA 4**: 7 sales, newest 2026-07-24 at $60
+- **PSA 2**: 1 sale, newest 2021-07-18 at $33
+- **PSA 1**: 4 sales, newest 2026-10-21 at $153
+- **CGC 9.5**: 4 sales, newest 2026-02-16 at $210
+- **CGC 9**: 16 sales, newest 2026-12-08 at $436
+- **CGC 8.5**: 6 sales, newest 2026-04-26 at $113
+- **CGC 8**: 8 sales, newest 2026-11-22 at $186
+- **CGC 7**: 3 sales, newest 2025-12-18 at $36
+- **BGS 9**: 4 sales, newest 2026-11-15 at $750
+- **BGS 8.5**: 7 sales, newest 2026-12-02 at $332
+- **BGS 8**: 3 sales, newest 2026-08-13 at $125
+- **CGC 5**: 3 sales, newest 2026-09-14 at $100
+- **CGC 5.5**: 1 sale, newest 2026-10-18 at $77
+- **CGC 6**: 1 sale, newest 2026-09-20 at $89
+- **CGC 6.5**: 2 sales, newest 2026-11-08 at $173
+- **CGC 7.5**: 6 sales, newest 2026-09-15 at $325
+- **CGC Authentic**: 3 sales, newest 2026-12-03 at $45
+- **PSA 8.5**: 1 sale, newest 2021-05-17 at $180
 
 ## 2009 Pokémon Platinum Arceus Holo Kabutops #4
 `kabutops-platinum-arceus-holo-4` · checked 2026-12-16 · -
@@ -62028,25 +62043,36 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 7**: 1 sale, newest 2026-11-07 at $867
 
 ## 2009 Pokémon Rumble Promo Pikachu #7
-`pikachu-rumble-promo-7` · checked 2026-12-16 · -
+`pikachu-rumble-promo-7` · checked 2026-12-17 · https://alt.xyz/itm/66cc2ac0-506c-4e98-a137-562dd1b3e790/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-19 at $132,000
-- **PSA 9**: 8 sales, newest 2026-11-29 at $10,100
-- **PSA 8**: 10 sales, newest 2026-12-13 at $2,520
-- **PSA 7**: 12 sales, newest 2026-12-14 at $1,300
-- **PSA 6**: 12 sales, newest 2026-11-08 at $1,700
-- **PSA 5**: 6 sales, newest 2026-12-11 at $815
-- **PSA 4**: 4 sales, newest 2026-12-13 at $720
-- **PSA 3**: 2 sales, newest 2026-11-06 at $1,090
-- **PSA 2**: 2 sales, newest 2026-10-16 at $982
-- **PSA 1**: 4 sales, newest 2026-12-01 at $711
-- **CGC 10**: 3 sales, newest 2026-11-22 at $11,100
-- **CGC 8.5**: 1 sale, newest 2026-11-15 at $1,830
-- **CGC 8**: 1 sale, newest 2026-10-08 at $2,368
-- **BGS 8.5**: 1 sale, newest 2026-11-15 at $2,190
-- **BGS 8**: 1 sale, newest 2026-11-30 at $1,244
+- **PSA 10**: 12 sales, newest 2026-11-19 at $132,000
+- **PSA 9**: 16 sales, newest 2026-11-29 at $10,100
+- **PSA 8**: 12 sales, newest 2026-12-07 at $2,922
+- **PSA 7**: 16 sales, newest 2026-12-14 at $1,300
+- **PSA 6**: 16 sales, newest 2026-11-08 at $1,700
+- **PSA 5**: 14 sales, newest 2026-12-11 at $815
+- **PSA 4**: 9 sales, newest 2026-12-13 at $777
+- **PSA 3**: 4 sales, newest 2026-11-06 at $1,090
+- **PSA 2**: 5 sales, newest 2026-10-16 at $982
+- **PSA 1**: 9 sales, newest 2026-12-01 at $711
+- **CGC 10**: 4 sales, newest 2026-11-22 at $11,100
+- **CGC 9.5**: 1 sale, newest 2024-07-22 at $264
+- **CGC 9**: 7 sales, newest 2026-09-02 at $6,500
+- **CGC 8.5**: 5 sales, newest 2026-11-15 at $1,830
+- **CGC 8**: 7 sales, newest 2026-10-08 at $2,368
+- **CGC 7**: 4 sales, newest 2026-09-08 at $1,399
+- **BGS 9**: 1 sale, newest 2023-01-23 at $200
+- **BGS 8.5**: 6 sales, newest 2026-11-15 at $2,190
+- **BGS 8**: 3 sales, newest 2026-11-30 at $1,244
+- **CGC 5**: 1 sale, newest 2025-12-30 at $341
+- **CGC 5.5**: 1 sale, newest 2026-07-02 at $589
+- **CGC 6**: 2 sales, newest 2026-02-18 at $485
 - **CGC 6.5**: 1 sale, newest 2026-11-18 at $1,299
-- **CGC 7.5**: 1 sale, newest 2026-09-29 at $1,500
+- **CGC 7.5**: 3 sales, newest 2026-09-29 at $1,500
+- **CGC Authentic**: 11 sales, newest 2026-10-18 at $780
+- **PSA Authentic**: 1 sale, newest 2026-11-06 at $701
+- **SGC 10**: 1 sale, newest 2022-02-24 at $450
+- **SGC 5**: 1 sale, newest 2023-06-07 at $39
 
 ## 2009 Pokémon Rumble Promo Venusaur #1
 `venusaur-rumble-promo-1` · checked 2026-12-16 · -
