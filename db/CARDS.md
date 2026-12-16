@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 321708 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 321784 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -52756,11 +52756,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-11-21 at $120
 
 ## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Snubbull #84
-`snubbull-great-encounters-reverse-holo-84` · checked 2026-12-16 · -
+`snubbull-great-encounters-reverse-holo-84` · checked 2026-12-16 · https://alt.xyz/itm/74a1f33d-3094-4ae2-b0b7-95edb6b0629b/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-29 at $370
-- **CGC 10**: 2 sales, newest 2026-11-05 at $119
-- **CGC 9**: 1 sale, newest 2026-12-10 at $50
+- **PSA 10**: 2 sales, newest 2026-07-21 at $900
+- **PSA 9**: 2 sales, newest 2026-10-29 at $370
+- **PSA 8**: 1 sale, newest 2026-07-05 at $18
+- **PSA 6**: 1 sale, newest 2024-01-14 at $4
+- **CGC 10**: 5 sales, newest 2026-11-05 at $119
+- **CGC 9.5**: 10 sales, newest 2025-03-04 at $13
+- **CGC 9**: 12 sales, newest 2026-12-10 at $50
+- **CGC 8.5**: 2 sales, newest 2025-03-12 at $8
+- **CGC Pristine 10**: 2 sales, newest 2026-10-07 at $1,000
 
 ## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Solrock #85
 `solrock-great-encounters-reverse-holo-85` · checked 2026-12-16 · -
@@ -55005,11 +55011,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-02-21 at $50
 
 ## 2008 Pokémon Galactics Conquest 1st Edition Japanese Shaymin #14
-`shaymin-japanese-galactics-conquest-1st-edition-14` · checked 2026-12-16 · -
+`shaymin-japanese-galactics-conquest-1st-edition-14` · checked 2026-12-16 · https://alt.xyz/itm/70055c63-07ab-4db1-8af2-433ea797a5af/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-17 at $255
-- **PSA 9**: 2 sales, newest 2026-10-11 at $100
-- **CGC 10**: 1 sale, newest 2026-10-31 at $80
+- **PSA 10**: 15 sales, newest 2026-11-17 at $255
+- **PSA 9**: 15 sales, newest 2026-10-11 at $100
+- **PSA 8**: 3 sales, newest 2026-11-29 at $21
+- **PSA 7**: 1 sale, newest 2024-11-23 at $10
+- **PSA 6**: 2 sales, newest 2024-03-07 at $10
+- **CGC 10**: 3 sales, newest 2026-10-31 at $80
+- **CGC 9**: 2 sales, newest 2026-08-09 at $28
+- **CGC 8.5**: 1 sale, newest 2026-02-15 at $12
+- **CGC 6**: 1 sale, newest 2025-06-01 at $10
+- **CGC 6.5**: 1 sale, newest 2024-09-17 at $2
+- **CGC 7.5**: 1 sale, newest 2024-07-14 at $12
+- **CGC Pristine 10**: 4 sales, newest 2026-10-25 at $156
 
 ## 2008 Pokémon Galactics Conquest 1st Edition Japanese Shaymin Lv X #15
 `shaymin-lv-x-japanese-galactics-conquest-1st-edition-15` · checked 2026-12-16 · https://alt.xyz/itm/793310f7-15f6-4d56-86ac-6b72ab2fe843/sold

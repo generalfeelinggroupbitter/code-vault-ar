@@ -7327,3 +7327,5 @@ regigigas-japanese-intense-fight-in-destroyed-sky-79 | ONEREAD-DONE | 2026-12-16
 porygon2-great-encounters-reverse-holo-49 | ONEREAD-DONE | 2026-12-16 | replaced 5 sales (last 12 months + Alt's span per grade) with 17 from Alt; pop 13 grades
 rampardos-japanese-galactics-conquest-1st-edition-56 | ONEREAD-DONE | 2026-12-16 | replaced 3 sales (last 12 months + Alt's span per grade) with 48 from Alt; pop 22 grades
 leafeon-majestic-dawn-reverse-holo-7 | ONEREAD-DONE | 2026-12-16 | replaced 7 sales (last 12 months + Alt's span per grade) with 62 from Alt; pop 22 grades
+snubbull-great-encounters-reverse-holo-84 | ONEREAD-DONE | 2026-12-16 | replaced 4 sales (last 12 months + Alt's span per grade) with 37 from Alt; pop 11 grades
+shaymin-japanese-galactics-conquest-1st-edition-14 | ONEREAD-DONE | 2026-12-16 | replaced 6 sales (last 12 months + Alt's span per grade) with 49 from Alt; pop 18 grades
