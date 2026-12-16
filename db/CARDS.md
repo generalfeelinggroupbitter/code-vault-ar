@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 313144 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 313206 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -49965,13 +49965,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-11-14 at $54
 
 ## 2008 Galactic's Conquest - Pt1 Japanese 1st Edition Swablu #78
-`swablu-japanese-galactics-conquest-1st-edition-78` · checked 2026-12-16 · -
+`swablu-japanese-galactics-conquest-1st-edition-78` · checked 2026-12-16 · https://alt.xyz/itm/fd108e6f-7a0b-4b9a-9706-81fcac477d95/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-15 at $3,960
-- **PSA 9**: 4 sales, newest 2026-10-19 at $300
-- **PSA 8**: 2 sales, newest 2026-12-06 at $126
-- **PSA 7**: 1 sale, newest 2026-10-10 at $116
+- **PSA 10**: 9 sales, newest 2026-11-15 at $3,960
+- **PSA 9**: 16 sales, newest 2026-10-19 at $300
+- **PSA 8**: 15 sales, newest 2026-12-06 at $126
+- **PSA 7**: 3 sales, newest 2026-10-10 at $116
 - **CGC 8.5**: 1 sale, newest 2026-10-07 at $150
+- **CGC 8**: 2 sales, newest 2026-03-22 at $49
+- **CGC 5.5**: 1 sale, newest 2025-12-18 at $6
+- **CGC 6.5**: 1 sale, newest 2026-08-30 at $38
 
 ## 2008 Galactic's Conquest - Pt1 Japanese Holo 1st Edition Ampharos #36
 `ampharos-japanese-galactics-conquest-1st-edition-holo-36` · checked 2026-12-16 · -
@@ -51710,12 +51713,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2026-10-02 at $80
 
 ## 2008 Pokémon Diamond and Pearl Burger King Collection Reverse Holo Piplup #93
-`piplup-burger-king-collection-reverse-holo-93` · checked 2026-12-16 · -
+`piplup-burger-king-collection-reverse-holo-93` · checked 2026-12-16 · https://alt.xyz/itm/e82f5548-0d3f-46e9-bdf6-67d133dd3e7c/sold
 
+- **PSA 10**: 1 sale, newest 2024-03-03 at $500
 - **PSA 9**: 2 sales, newest 2026-12-10 at $3,960
-- **PSA 8**: 1 sale, newest 2026-09-21 at $210
+- **PSA 8**: 4 sales, newest 2026-09-21 at $210
+- **PSA 6**: 1 sale, newest 2022-10-31 at $8
 - **PSA 5**: 1 sale, newest 2026-09-30 at $100
-- **CGC 9**: 2 sales, newest 2026-11-26 at $292
+- **PSA 4**: 2 sales, newest 2024-01-07 at $6
+- **CGC 10**: 1 sale, newest 2025-05-03 at $255
+- **CGC 9**: 5 sales, newest 2026-11-26 at $292
+- **CGC 8**: 2 sales, newest 2026-05-03 at $17
+- **CGC 7**: 3 sales, newest 2026-09-02 at $39
+- **CGC 5**: 2 sales, newest 2025-06-29 at $7
+- **CGC 6.5**: 1 sale, newest 2025-06-29 at $7
+- **CGC 7.5**: 1 sale, newest 2025-12-11 at $20
+- **PSA Authentic**: 3 sales, newest 2026-11-03 at $165
 
 ## 2008 Pokémon Diamond and Pearl Competitive Half Deck Japanese 1st Edition Holo Gallade 4 Lv X #009
 `gallade-4-lv-x-japanese-competitive-half-deck-1st-edition-holo-9` · checked 2026-12-16 · -
