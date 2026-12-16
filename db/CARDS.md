@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 324657 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 324727 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -54884,10 +54884,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2022-03-06 at $84
 
 ## 2008 Pokémon Diamond and Pearl Stormfront Reverse Holo Dusclops #34
-`dusclops-stormfront-reverse-holo-34` · checked 2026-12-16 · -
+`dusclops-stormfront-reverse-holo-34` · checked 2026-12-17 · https://alt.xyz/itm/687beec1-7d5e-47f4-b723-d7864493bcf8/sold
 
-- **CGC 10**: 1 sale, newest 2026-10-26 at $190
-- **CGC 9**: 1 sale, newest 2026-10-27 at $60
+- **PSA 9**: 1 sale, newest 2022-05-11 at $55
+- **PSA 8**: 1 sale, newest 2026-02-19 at $55
+- **CGC 10**: 7 sales, newest 2026-10-26 at $190
+- **CGC 9.5**: 15 sales, newest 2026-10-03 at $40
+- **CGC 9**: 11 sales, newest 2026-10-27 at $60
+- **CGC 8.5**: 3 sales, newest 2026-11-08 at $34
+- **CGC Authentic**: 2 sales, newest 2026-05-17 at $6
 
 ## 2008 Pokémon Diamond and Pearl Stormfront Reverse Holo Dusclops #35
 `dusclops-stormfront-reverse-holo-35` · checked 2026-12-16 · -
@@ -56091,11 +56096,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-11-15 at $126
 
 ## 2008 Pokémon Intense Fight In the Destroyed Sky Japanese 1st Edition Lumineon #20
-`lumineon-japanese-intense-fight-in-destroyed-sky-1st-edition-20` · checked 2026-12-16 · -
+`lumineon-japanese-intense-fight-in-destroyed-sky-1st-edition-20` · checked 2026-12-17 · https://alt.xyz/itm/2652efb8-b2ec-4a8f-af3a-16e6ac6092d9/sold
 
-- **PSA 10**: 1 sale, newest 2026-09-20 at $192
-- **PSA 9**: 1 sale, newest 2026-10-13 at $89
+- **PSA 10**: 13 sales, newest 2026-09-20 at $192
+- **PSA 9**: 7 sales, newest 2026-10-13 at $89
+- **PSA 8**: 2 sales, newest 2025-09-19 at $14
+- **CGC 10**: 5 sales, newest 2026-05-21 at $21
+- **CGC 9.5**: 1 sale, newest 2026-10-12 at $26
+- **CGC 9**: 1 sale, newest 2025-11-20 at $7
 - **BGS 9**: 1 sale, newest 2026-10-01 at $66
+- **CGC 4**: 1 sale, newest 2026-08-02 at $6
+- **CGC Authentic**: 1 sale, newest 2026-04-19 at $6
+- **CGC Pristine 10**: 3 sales, newest 2026-05-21 at $56
 
 ## 2008 Pokémon Intense Fight In the Destroyed Sky Japanese 1st Edition Mismagius #034
 `mismagius-japanese-intense-fight-in-destroyed-sky-1st-edition-34` · checked 2026-12-17 · https://alt.xyz/itm/7af8ef8e-be99-4b7f-b002-f43ca5e994ad/sold
