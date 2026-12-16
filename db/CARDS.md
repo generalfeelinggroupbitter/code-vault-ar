@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 318943 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 318974 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -53269,9 +53269,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9.5**: 1 sale, newest 2026-11-07 at $72
 
 ## 2008 Pokémon Diamond and Pearl Legends Awakened Reverse Holo Uxie #43
-`uxie-legends-awakened-reverse-holo-43` · checked 2026-12-16 · -
+`uxie-legends-awakened-reverse-holo-43` · checked 2026-12-16 · https://alt.xyz/itm/63676eda-4a5c-42a5-acbb-c3258e0b42b7/sold
 
-- **PSA 9**: 3 sales, newest 2026-11-15 at $324
+- **PSA 10**: 2 sales, newest 2024-07-01 at $50
+- **PSA 9**: 5 sales, newest 2026-11-15 at $324
+- **PSA 8**: 1 sale, newest 2023-10-08 at $12
+- **PSA 7**: 2 sales, newest 2026-09-09 at $75
+- **PSA 6**: 1 sale, newest 2022-05-26 at $9
+- **CGC 8.5**: 1 sale, newest 2025-11-09 at $11
+- **CGC 8**: 1 sale, newest 2026-07-28 at $14
+- **CGC 6**: 2 sales, newest 2026-09-13 at $13
+- **CGC 7.5**: 1 sale, newest 2025-07-24 at $14
 
 ## 2008 Pokémon Diamond and Pearl Majestic Dawn Holo Articuno #1
 `articuno-majestic-dawn-holo-1` · checked 2026-12-16 · https://alt.xyz/itm/40e84f7b-0457-44d9-ab36-be2bb2249ebb/sold
@@ -56222,9 +56230,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2026-10-01 at $846
 
 ## 2008 Pokémon Japanese Promo Shaymin Gym Challenge Magnemite #110
-`magnemite-japanese-promo-110` · checked 2026-12-16 · -
+`magnemite-japanese-promo-110` · checked 2026-12-16 · https://alt.xyz/itm/5df896d4-11ff-4e56-803b-2aaa06e81a5e/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-05 at $750
+- **PSA 10**: 13 sales, newest 2026-11-05 at $750
+- **PSA 9**: 7 sales, newest 2026-04-25 at $100
 
 ## 2008 Pokémon Japanese Promo Shining Darkness Mothim-Holo #79
 `mothim-holo-japanese-promo-holo-79` · checked 2026-12-16 · -
