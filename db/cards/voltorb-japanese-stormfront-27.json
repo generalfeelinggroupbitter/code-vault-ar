@@ -33,7 +33,19 @@
  "searched": [
   "Alt"
  ],
- "sources": [],
+ "sources": [
+  "https://alt.xyz/itm/6f33985d-324d-46cb-8e43-14e804d9a13c/sold"
+ ],
  "note": "Era sweep 16 Dec 2026 from Alt sold listings (90 days, sales of $50+).",
- "asOf": "2026-12-16"
+ "asOf": "2026-12-17",
+ "pop": [
+  [
+   "PSA 10",
+   2
+  ],
+  [
+   "PSA 3",
+   1
+  ]
+ ]
 }

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 324456 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 324502 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -50839,10 +50839,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 1 sale, newest 2026-10-04 at $61
 
 ## 2008 Pokémon Cry From the Mysterious Japanese 1st Edition Gliscor #264
-`gliscor-japanese-cry-from-mysterious-1st-edition-264` · checked 2026-12-16 · -
+`gliscor-japanese-cry-from-mysterious-1st-edition-264` · checked 2026-12-17 · https://alt.xyz/itm/530e193a-8bec-40e6-b398-bb449b79cc0b/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-03 at $200
-- **PSA 9**: 2 sales, newest 2026-10-15 at $120
+- **PSA 10**: 13 sales, newest 2026-10-03 at $200
+- **PSA 9**: 9 sales, newest 2026-10-15 at $120
+- **PSA 8**: 3 sales, newest 2026-05-10 at $17
+- **PSA 7**: 1 sale, newest 2023-06-11 at $12
+- **CGC 10**: 11 sales, newest 2026-08-26 at $160
+- **CGC 9**: 6 sales, newest 2026-11-12 at $28
+- **CGC 8**: 1 sale, newest 2026-01-05 at $11
+- **CGC 7.5**: 1 sale, newest 2026-11-22 at $22
+- **CGC Authentic**: 1 sale, newest 2025-06-15 at $6
+- **CGC Pristine 10**: 3 sales, newest 2026-09-06 at $106
 
 ## 2008 Pokémon Cry From the Mysterious Japanese 1st Edition Uxie Lv X #NoNum
 `uxie-lv-x-japanese-cry-from-mysterious-1st-edition` · checked 2026-12-16 · https://alt.xyz/itm/fd7f48a7-d962-46ca-b5bf-91d58af4bb98/sold
@@ -57400,7 +57408,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-09-27 at $54
 
 ## 2008 Pokémon Japanese Stormfront Voltorb #27
-`voltorb-japanese-stormfront-27` · checked 2026-12-16 · -
+`voltorb-japanese-stormfront-27` · checked 2026-12-17 · https://alt.xyz/itm/6f33985d-324d-46cb-8e43-14e804d9a13c/sold
 
 - **PSA 10**: 2 sales, newest 2026-11-30 at $200
 
