@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 324259 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 324298 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -52207,11 +52207,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2026-11-28 at $560
 
 ## 2008 Pokémon Diamond and Pearl Burger King Collection Reverse Holo Pachirisu #35
-`pachirisu-burger-king-collection-reverse-holo-35` · checked 2026-12-16 · -
+`pachirisu-burger-king-collection-reverse-holo-35` · checked 2026-12-17 · https://alt.xyz/itm/82861204-46bb-4e42-bfda-9bce9fb3be67/sold
 
-- **PSA 8**: 1 sale, newest 2026-12-12 at $217
+- **PSA 10**: 2 sales, newest 2024-06-18 at $374
+- **PSA 9**: 4 sales, newest 2026-09-15 at $350
+- **PSA 8**: 5 sales, newest 2026-12-12 at $217
+- **PSA 7**: 1 sale, newest 2023-12-14 at $12
+- **PSA 6**: 1 sale, newest 2023-04-25 at $5
+- **PSA 4**: 2 sales, newest 2021-11-12 at $30
 - **PSA 1**: 1 sale, newest 2026-12-06 at $77
-- **CGC 8**: 1 sale, newest 2026-10-02 at $80
+- **CGC 9.5**: 1 sale, newest 2026-03-31 at $125
+- **CGC 8.5**: 1 sale, newest 2026-04-09 at $16
+- **CGC 8**: 2 sales, newest 2026-10-02 at $80
+- **CGC 5.5**: 1 sale, newest 2025-01-09 at $9
 
 ## 2008 Pokémon Diamond and Pearl Burger King Collection Reverse Holo Piplup #93
 `piplup-burger-king-collection-reverse-holo-93` · checked 2026-12-16 · https://alt.xyz/itm/e82f5548-0d3f-46e9-bdf6-67d133dd3e7c/sold
@@ -54997,10 +55005,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 3 sales, newest 2025-11-30 at $13
 
 ## 2008 Pokémon Diamond and Pearl Stormfront Reverse Holo Mamoswine #21
-`mamoswine-stormfront-reverse-holo-21` · checked 2026-12-16 · -
+`mamoswine-stormfront-reverse-holo-21` · checked 2026-12-17 · https://alt.xyz/itm/bc265fa8-2e70-478e-9ba0-ffc24da21c42/sold
 
-- **CGC 10**: 1 sale, newest 2026-12-09 at $220
-- **CGC 9.5**: 1 sale, newest 2026-12-01 at $65
+- **PSA 9**: 1 sale, newest 2024-06-22 at $30
+- **PSA 7**: 1 sale, newest 2023-02-21 at $12
+- **CGC 10**: 5 sales, newest 2026-12-09 at $220
+- **CGC 9.5**: 4 sales, newest 2026-12-01 at $65
+- **CGC 9**: 7 sales, newest 2026-07-08 at $48
+- **CGC 8.5**: 1 sale, newest 2025-07-20 at $9
+- **CGC 8**: 2 sales, newest 2025-08-06 at $46
+- **CGC 5.5**: 1 sale, newest 2025-09-28 at $10
+- **CGC Authentic**: 1 sale, newest 2026-02-08 at $7
 
 ## 2008 Pokémon Diamond and Pearl Stormfront Reverse Holo Pichu #45
 `pichu-stormfront-reverse-holo-45` · checked 2026-12-16 · -
