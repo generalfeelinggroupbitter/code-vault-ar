@@ -7197,3 +7197,5 @@ giratina-japanese-intense-fight-in-destroyed-sky-48 | ONEREAD-DONE | 2026-12-16 
 giratina-japanese-cry-from-mysterious-1st-edition-526 | ONEREAD-DONE | 2026-12-16 | replaced 12 sales (last 12 months + Alt's span per grade) with 22 from Alt; pop 13 grades
 shaymin-lv-x-japanese-galactics-conquest-1st-edition-15 | ONEREAD-DONE | 2026-12-16 | replaced 13 sales (last 12 months + Alt's span per grade) with 61 from Alt; pop 20 grades
 floatzel-gl-lv-x-japanese-bonds-to-end-of-time-1st-edition-holo-20 | ONEREAD-DONE | 2026-12-16 | replaced 17 sales (last 12 months + Alt's span per grade) with 62 from Alt; pop 24 grades
+piplup-japanese-palkia-half-deck-1st-edition-2 | ONEREAD-DONE | 2026-12-16 | replaced 5 sales (last 12 months + Alt's span per grade) with 22 from Alt; pop 5 grades
+dialga-great-encounters-16 | ONEREAD-DONE | 2026-12-16 | replaced 12 sales (last 12 months + Alt's span per grade) with 34 from Alt; pop 10 grades

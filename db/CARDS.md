@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 318063 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 318102 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -50774,14 +50774,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-04-04 at $30
 
 ## 2008 Pokémon Diamond & Pearl Great Encounters Burger King Collection 2009 Dialga #16
-`dialga-great-encounters-16` · checked 2026-12-16 · -
+`dialga-great-encounters-16` · checked 2026-12-16 · https://alt.xyz/itm/52b51dd3-f103-48e6-910a-b9138b6da14d/sold
 
-- **PSA 8**: 4 sales, newest 2026-10-20 at $800
-- **PSA 7**: 3 sales, newest 2026-12-07 at $180
-- **PSA 5**: 2 sales, newest 2026-10-10 at $80
-- **PSA 1**: 1 sale, newest 2026-09-27 at $81
-- **CGC 10**: 1 sale, newest 2026-09-23 at $900
-- **CGC 8**: 1 sale, newest 2026-09-21 at $90
+- **PSA 9**: 3 sales, newest 2024-06-28 at $6
+- **PSA 8**: 11 sales, newest 2026-10-20 at $800
+- **PSA 7**: 6 sales, newest 2026-12-07 at $180
+- **PSA 6**: 3 sales, newest 2026-09-15 at $75
+- **PSA 5**: 5 sales, newest 2026-10-10 at $80
+- **PSA 4**: 2 sales, newest 2026-01-01 at $16
+- **PSA 3**: 1 sale, newest 2026-08-28 at $41
+- **PSA 2**: 1 sale, newest 2026-09-16 at $35
+- **PSA 1**: 2 sales, newest 2026-09-27 at $81
 
 ## 2008 Pokémon Diamond & Pearl Great Encounters Claydol #15 Holo
 `claydol-great-encounters-holo-15` · checked 2026-12-09 · https://alt.xyz/itm/ef9d7166-66e9-4c50-bd3b-0994faff0641/sold
@@ -55991,9 +55994,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 5**: 1 sale, newest 2026-09-14 at $13
 
 ## 2008 Pokémon Japanese Palkia Half Deck 1st Edition Piplup #2
-`piplup-japanese-palkia-half-deck-1st-edition-2` · checked 2026-12-16 · -
+`piplup-japanese-palkia-half-deck-1st-edition-2` · checked 2026-12-16 · https://alt.xyz/itm/bf2378c8-6dd7-46f1-bdf5-cc3309bf71c6/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-15 at $400
+- **PSA 10**: 12 sales, newest 2026-12-15 at $325
+- **PSA 9**: 9 sales, newest 2026-09-29 at $46
+- **PSA 8**: 1 sale, newest 2024-08-16 at $9
 
 ## 2008 Pokémon Japanese Pikachu Half Deck Raichu #5
 `raichu-japanese-pikachu-half-deck-5` · checked 2026-12-16 · -
