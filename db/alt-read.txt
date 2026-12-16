@@ -7464,3 +7464,5 @@ pachirisu-majestic-dawn-reverse-holo-43 | ONEREAD-DONE | 2026-12-17 | replaced 2
 shieldon-japanese-11th-movie-commemoration-promo-holo-7 | ONEREAD-DONE | 2026-12-17 | replaced 15 sales (last 12 months + Alt's span per grade) with 95 from Alt; pop 30 grades
 bronzong-g-japanese-promo-6 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 1 from Alt; pop 4 grades
 electabuzz-japanese-galactics-conquest-1st-edition-95 | ONEREAD-DONE | 2026-12-17 | replaced 3 sales (last 12 months + Alt's span per grade) with 33 from Alt; pop 13 grades
+cacnea-great-encounters-reverse-holo-62 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 50 from Alt; pop 16 grades
+grovyle-great-encounters-reverse-holo-40 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 37 from Alt; pop 14 grades
