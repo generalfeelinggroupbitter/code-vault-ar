@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 326236 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 326306 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -51471,10 +51471,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8.5**: 1 sale, newest 2026-10-18 at $143
 
 ## 2008 Pokémon Diamond & Pearl Legends Awakened Castform (Rain Form)-Reverse Foil #49
-`castform-rain-form-reverse-foil-legends-awakened-reverse-holo-49` · checked 2026-12-16 · -
+`castform-rain-form-reverse-foil-legends-awakened-reverse-holo-49` · checked 2026-12-17 · https://alt.xyz/itm/b42e1b8e-f006-4f48-9f8f-188d076616c8/sold
 
 - **PSA 8**: 1 sale, newest 2026-10-02 at $100
-- **CGC 9**: 1 sale, newest 2026-09-28 at $100
+- **CGC 9**: 14 sales, newest 2026-11-04 at $34
+- **CGC 8.5**: 4 sales, newest 2026-03-31 at $25
 
 ## 2008 Pokémon Diamond & Pearl Legends Awakened Crosshatch-2010 Pokemon League Azelf #19
 `azelf-legends-awakened-holo-19` · checked 2026-12-17 · https://alt.xyz/itm/a01a1dfc-ce62-4646-928d-e2c1d65a8fa0/sold
@@ -53088,10 +53089,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-05-31 at $408
 
 ## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Porygon Z #6
-`porygon-z-great-encounters-reverse-holo-6` · checked 2026-12-16 · -
+`porygon-z-great-encounters-reverse-holo-6` · checked 2026-12-17 · https://alt.xyz/itm/54dc493a-f908-4441-b7ff-26fe9d4ea6b5/sold
 
-- **PSA 8**: 1 sale, newest 2026-10-05 at $100
-- **CGC 9.5**: 1 sale, newest 2026-10-14 at $60
+- **PSA 10**: 4 sales, newest 2026-03-03 at $350
+- **PSA 9**: 7 sales, newest 2026-08-02 at $103
+- **PSA 8**: 2 sales, newest 2026-10-05 at $100
+- **PSA 5**: 1 sale, newest 2026-03-29 at $9
+- **CGC 10**: 16 sales, newest 2026-05-25 at $36
+- **CGC 9.5**: 11 sales, newest 2026-10-14 at $60
+- **CGC 9**: 5 sales, newest 2025-08-04 at $13
+- **CGC 8.5**: 1 sale, newest 2025-01-29 at $7
+- **CGC 8**: 1 sale, newest 2026-12-06 at $24
+- **CGC 3.5**: 1 sale, newest 2025-05-05 at $2
+- **CGC Pristine 10**: 6 sales, newest 2026-05-31 at $305
 
 ## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Porygon2 #49
 `porygon2-great-encounters-reverse-holo-49` · checked 2026-12-16 · https://alt.xyz/itm/c72bc0ad-89ba-46bc-ad9f-5552913f8dc7/sold
