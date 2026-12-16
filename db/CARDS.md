@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 317970 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 318063 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -50392,13 +50392,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 3 sales, newest 2026-03-22 at $23
 
 ## 2008 Pokémon Bonds To the End of Time Japanese 1st Edition Holo Floatzel Gl Lv X #20
-`floatzel-gl-lv-x-japanese-bonds-to-end-of-time-1st-edition-holo-20` · checked 2026-12-16 · -
+`floatzel-gl-lv-x-japanese-bonds-to-end-of-time-1st-edition-holo-20` · checked 2026-12-16 · https://alt.xyz/itm/d12764f6-2464-4b6c-8adb-77d6c3eaeeb6/sold
 
-- **PSA 10**: 10 sales, newest 2026-12-03 at $448
-- **PSA 9**: 2 sales, newest 2026-10-30 at $285
-- **PSA 8**: 1 sale, newest 2026-12-06 at $69
-- **CGC 10**: 3 sales, newest 2026-12-01 at $238
-- **CGC 9**: 1 sale, newest 2026-11-08 at $65
+- **PSA 10**: 16 sales, newest 2026-12-03 at $448
+- **PSA 9**: 16 sales, newest 2026-10-30 at $285
+- **PSA 8**: 5 sales, newest 2026-12-06 at $69
+- **PSA 7**: 2 sales, newest 2025-12-07 at $19
+- **PSA 6**: 1 sale, newest 2024-11-08 at $15
+- **PSA 5**: 1 sale, newest 2021-09-29 at $18
+- **CGC 10**: 8 sales, newest 2026-12-01 at $238
+- **CGC 9.5**: 1 sale, newest 2026-07-01 at $130
+- **CGC 9**: 3 sales, newest 2026-11-08 at $65
+- **CGC 8**: 2 sales, newest 2026-09-07 at $90
+- **BGS 9.5**: 1 sale, newest 2025-09-18 at $31
+- **BGS Black Label 10**: 1 sale, newest 2024-08-14 at $310
+- **CGC 5**: 1 sale, newest 2025-02-13 at $14
+- **CGC Authentic**: 2 sales, newest 2026-05-24 at $7
+- **CGC Pristine 10**: 2 sales, newest 2026-08-09 at $336
 
 ## 2008 Pokémon Bonds To the End of Time Japanese 1st Edition Holo Flygon Lv X #73
 `flygon-lv-x-japanese-bonds-to-end-of-time-1st-edition-holo-73` · checked 2026-12-16 · https://alt.xyz/itm/ce4bd60e-5af2-481f-81a7-4d87b343ca5d/sold
@@ -54589,15 +54599,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-10-31 at $80
 
 ## 2008 Pokémon Galactics Conquest 1st Edition Japanese Shaymin Lv X #15
-`shaymin-lv-x-japanese-galactics-conquest-1st-edition-15` · checked 2026-12-16 · -
+`shaymin-lv-x-japanese-galactics-conquest-1st-edition-15` · checked 2026-12-16 · https://alt.xyz/itm/793310f7-15f6-4d56-86ac-6b72ab2fe843/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-04 at $900
-- **PSA 9**: 3 sales, newest 2026-12-11 at $91
-- **PSA 8**: 2 sales, newest 2026-10-08 at $95
+- **PSA 10**: 16 sales, newest 2026-11-04 at $900
+- **PSA 9**: 16 sales, newest 2026-12-11 at $91
+- **PSA 8**: 7 sales, newest 2026-10-08 at $95
+- **PSA 7**: 1 sale, newest 2023-10-22 at $18
+- **PSA 6**: 3 sales, newest 2026-06-29 at $27
 - **PSA 1**: 1 sale, newest 2026-09-28 at $50
-- **CGC 10**: 1 sale, newest 2026-11-16 at $153
-- **CGC 9**: 1 sale, newest 2026-10-03 at $88
-- **CGC 8**: 1 sale, newest 2026-11-03 at $67
+- **CGC 10**: 4 sales, newest 2026-11-16 at $153
+- **CGC 9**: 3 sales, newest 2026-10-03 at $88
+- **CGC 8**: 5 sales, newest 2026-11-03 at $67
+- **CGC 6**: 2 sales, newest 2026-08-17 at $26
+- **CGC Pristine 10**: 3 sales, newest 2026-01-11 at $87
 
 ## 2008 Pokémon Galactics Conquest 1st Edition Japanese Vulpix #17
 `vulpix-japanese-galactics-conquest-1st-edition-17` · checked 2026-12-16 · -

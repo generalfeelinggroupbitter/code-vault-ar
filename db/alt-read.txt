@@ -7195,3 +7195,5 @@ uxie-lv-x-japanese-cry-from-mysterious-1st-edition | ONEREAD-DONE | 2026-12-16 |
 dialga-g-japanese-galactics-conquest-holo-65 | ONEREAD-DONE | 2026-12-16 | replaced 4 sales (last 12 months + Alt's span per grade) with 32 from Alt; pop 18 grades
 giratina-japanese-intense-fight-in-destroyed-sky-48 | ONEREAD-DONE | 2026-12-16 | replaced 15 sales (last 12 months + Alt's span per grade) with 55 from Alt; pop 24 grades
 giratina-japanese-cry-from-mysterious-1st-edition-526 | ONEREAD-DONE | 2026-12-16 | replaced 12 sales (last 12 months + Alt's span per grade) with 22 from Alt; pop 13 grades
+shaymin-lv-x-japanese-galactics-conquest-1st-edition-15 | ONEREAD-DONE | 2026-12-16 | replaced 13 sales (last 12 months + Alt's span per grade) with 61 from Alt; pop 20 grades
+floatzel-gl-lv-x-japanese-bonds-to-end-of-time-1st-edition-holo-20 | ONEREAD-DONE | 2026-12-16 | replaced 17 sales (last 12 months + Alt's span per grade) with 62 from Alt; pop 24 grades
