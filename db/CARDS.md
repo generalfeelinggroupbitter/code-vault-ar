@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 313355 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 313425 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -53386,16 +53386,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-11-15 at $153
 
 ## 2008 Pokémon Diamond and Pearl Majestic Dawn Reverse Holo Pikachu #70
-`pikachu-majestic-dawn-reverse-holo-70` · checked 2026-12-16 · -
+`pikachu-majestic-dawn-reverse-holo-70` · checked 2026-12-16 · https://alt.xyz/itm/6ef1aa80-1630-450c-bdf6-a8e86a663363/sold
 
-- **PSA 9**: 2 sales, newest 2026-11-29 at $1,602
-- **PSA 8**: 1 sale, newest 2026-12-04 at $500
-- **PSA 7**: 2 sales, newest 2026-11-09 at $77
-- **PSA 6**: 3 sales, newest 2026-12-07 at $86
-- **CGC 9**: 2 sales, newest 2026-11-13 at $680
-- **CGC 8.5**: 1 sale, newest 2026-10-06 at $400
+- **PSA 10**: 1 sale, newest 2022-04-22 at $700
+- **PSA 9**: 4 sales, newest 2026-10-11 at $3,360
+- **PSA 8**: 12 sales, newest 2026-09-13 at $187
+- **PSA 7**: 8 sales, newest 2026-11-09 at $77
+- **PSA 6**: 3 sales, newest 2026-10-16 at $133
+- **PSA 5**: 1 sale, newest 2021-04-11 at $26
+- **CGC 9**: 6 sales, newest 2026-10-14 at $499
+- **CGC 8.5**: 4 sales, newest 2026-08-31 at $199
+- **CGC 8**: 1 sale, newest 2026-04-20 at $67
 - **CGC 7**: 1 sale, newest 2026-11-07 at $100
-- **CGC 7.5**: 1 sale, newest 2026-10-17 at $200
+- **BGS 7.5**: 1 sale, newest 2026-02-20 at $100
+- **CGC Authentic**: 4 sales, newest 2026-09-27 at $72
 
 ## 2008 Pokémon Diamond and Pearl Majestic Dawn Reverse Holo Piplup #72
 `piplup-majestic-dawn-reverse-holo-72` · checked 2026-12-16 · -
@@ -54279,12 +54283,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-10-08 at $65
 
 ## 2008 Pokémon Galactics Conquest Unlimited Japanese Palkia G Lv X #33
-`palkia-g-lv-x-japanese-galactics-conquest-33` · checked 2026-12-16 · -
+`palkia-g-lv-x-japanese-galactics-conquest-33` · checked 2026-12-16 · https://alt.xyz/itm/abfb63e2-7fa4-4f31-bd4a-76914d0c26cc/sold
 
-- **PSA 10**: 8 sales, newest 2026-11-22 at $1,225
-- **PSA 9**: 4 sales, newest 2026-12-06 at $353
-- **PSA 8**: 3 sales, newest 2026-10-13 at $201
+- **PSA 10**: 15 sales, newest 2026-11-22 at $1,440
+- **PSA 9**: 16 sales, newest 2026-12-06 at $353
+- **PSA 8**: 14 sales, newest 2026-10-13 at $201
 - **PSA 6**: 1 sale, newest 2026-09-18 at $69
+- **PSA 4**: 1 sale, newest 2026-09-29 at $50
+- **CGC 10**: 1 sale, newest 2025-10-26 at $132
+- **CGC 8.5**: 2 sales, newest 2026-04-05 at $55
+- **CGC 7.5**: 1 sale, newest 2023-12-17 at $14
+- **CGC Authentic**: 2 sales, newest 2026-10-27 at $20
 
 ## 2008 Pokémon Galactics Conquest Unlimited Japanese Scyther #94
 `scyther-japanese-galactics-conquest-94` · checked 2026-12-16 · -
