@@ -7565,3 +7565,8 @@ darkrai-g-platinum-rising-rivals-reverse-holo-3 | ONEREAD-DONE | 2026-12-17 | re
 burned-tower-legend-promo-52 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 29 from Alt; pop 16 grades
 luxray-gl-platinum-rising-rivals-holo-9 | ONEREAD-DONE | 2026-12-17 | replaced 3 sales (last 12 months + Alt's span per grade) with 57 from Alt; pop 26 grades
 dialga-g-platinum-holo-7 | ONEREAD-DONE | 2026-12-17 | replaced 26 sales (last 12 months + Alt's span per grade) with 75 from Alt; pop 22 grades
+flying-pikachu-platinum-rising-rivals-holo-113 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
+milotic-supreme-victors-staff-prerelease-70 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
+dialga-platinum-holo-6 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
+venusaur-rumble-promo-1 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
+darkrai-star-promo-holo-dp52 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
