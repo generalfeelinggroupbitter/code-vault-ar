@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 317372 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 317511 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -53288,17 +53288,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG**: 1 sale, newest 2026-04-09 at $18
 
 ## 2008 Pokémon Diamond and Pearl Majestic Dawn Holo Glaceon #5
-`glaceon-majestic-dawn-holo-5` · checked 2026-12-16 · -
+`glaceon-majestic-dawn-holo-5` · checked 2026-12-16 · https://alt.xyz/itm/c97eef3b-ab9d-46d7-9325-c5faa2720d38/sold
 
-- **PSA 8**: 6 sales, newest 2026-11-22 at $720
-- **PSA 7**: 9 sales, newest 2026-12-05 at $356
-- **PSA 6**: 4 sales, newest 2026-10-22 at $192
-- **PSA 5**: 1 sale, newest 2026-11-26 at $125
-- **PSA 1**: 1 sale, newest 2026-12-14 at $130
+- **PSA 10**: 1 sale, newest 2025-11-30 at $11,100
+- **PSA 9**: 15 sales, newest 2026-08-20 at $380
+- **PSA 8**: 16 sales, newest 2026-11-22 at $720
+- **PSA 7**: 14 sales, newest 2026-12-05 at $356
+- **PSA 6**: 16 sales, newest 2026-10-22 at $192
+- **PSA 5**: 8 sales, newest 2026-11-26 at $125
+- **PSA 4**: 1 sale, newest 2024-02-28 at $15
+- **PSA 1**: 2 sales, newest 2026-12-14 at $130
+- **CGC 10**: 2 sales, newest 2026-04-18 at $1,350
 - **CGC 9.5**: 1 sale, newest 2026-11-05 at $600
-- **CGC 9**: 2 sales, newest 2026-09-24 at $299
-- **CGC 8.5**: 2 sales, newest 2026-11-16 at $250
-- **CGC 8**: 2 sales, newest 2026-11-18 at $200
+- **CGC 9**: 11 sales, newest 2026-09-24 at $299
+- **CGC 8.5**: 7 sales, newest 2026-11-16 at $250
+- **CGC 8**: 8 sales, newest 2026-11-18 at $200
+- **CGC 7**: 1 sale, newest 2025-06-03 at $50
+- **BGS 9**: 4 sales, newest 2025-03-23 at $134
+- **BGS 8.5**: 1 sale, newest 2022-07-24 at $40
+- **CGC 6.5**: 1 sale, newest 2026-11-01 at $36
+- **CGC 7.5**: 1 sale, newest 2025-04-13 at $35
+- **PSA 8.5**: 3 sales, newest 2026-05-26 at $198
+- **SGC 6**: 1 sale, newest 2025-06-04 at $40
 
 ## 2008 Pokémon Diamond and Pearl Majestic Dawn Holo Kabutops #6
 `kabutops-majestic-dawn-holo-6` · checked 2026-12-16 · https://alt.xyz/itm/db1f32e0-926b-4363-a0a2-dd37441ae48e/sold
@@ -56474,12 +56485,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-11-01 at $78
 
 ## 2008 Pokémon Temple of Anger Japanese 1st Edition Azelf Lv X
-`azelf-lv-x-japanese-temple-of-anger-1st-edition` · checked 2026-12-16 · -
+`azelf-lv-x-japanese-temple-of-anger-1st-edition` · checked 2026-12-16 · https://alt.xyz/itm/5ab1d970-7961-43f6-9007-c7276265744e/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-13 at $906
-- **PSA 9**: 6 sales, newest 2026-12-06 at $119
-- **PSA 8**: 3 sales, newest 2026-11-09 at $78
-- **CGC 10**: 1 sale, newest 2026-09-29 at $250
+- **PSA 10**: 16 sales, newest 2026-12-13 at $906
+- **PSA 9**: 15 sales, newest 2026-12-06 at $119
+- **PSA 8**: 13 sales, newest 2026-11-09 at $78
+- **PSA 7**: 3 sales, newest 2026-04-26 at $29
+- **PSA 6**: 4 sales, newest 2026-05-18 at $30
+- **PSA 5**: 2 sales, newest 2026-08-05 at $60
+- **CGC 10**: 5 sales, newest 2026-09-29 at $250
+- **CGC 9.5**: 1 sale, newest 2026-07-13 at $60
+- **CGC 9**: 2 sales, newest 2026-01-20 at $55
+- **CGC 8.5**: 2 sales, newest 2026-09-21 at $43
+- **CGC 8**: 2 sales, newest 2026-03-24 at $35
+- **CGC 4**: 2 sales, newest 2026-09-15 at $31
+- **CGC 6.5**: 2 sales, newest 2026-12-06 at $31
 
 ## 2008 Pokémon Temple of Anger Japanese 1st Edition Froslass #420
 `froslass-japanese-temple-of-anger-1st-edition-420` · checked 2026-12-16 · -
