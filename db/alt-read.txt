@@ -7121,3 +7121,5 @@ giratina-japanese-cry-from-mysterious-holo | MACHINE-FAIL | 2026-12-16 | no exac
 raichu-lv-x-japanese-stormfront-holo-26 | MACHINE-FAIL | 2026-12-16 | no exact match in Alt search; Alt showed: 2008 Pokemon Japanese Stormfront 1st Edition Raichu Lv X #26 / 2008 Intense Fight In the Destroyed Sky Japanese Holo Raichu Lv X #26 / 2008 Pokemon Japanese Stormfront 1st Edition Raichu Lv X #26
 kagemaru-himeno-japanese-11th-movie-commemoration-promo-holo-5 | MACHINE-FAIL | 2026-12-16 | no exact match in Alt search; Alt showed: 2008 Pokemon 11th Movie Commemoration Promo Japanese Holo Reverse World's Giratina #5
 turtwig-japanese-promo-72 | MACHINE-FAIL | 2026-12-16 | no exact match in Alt search; Alt showed: nothing
+gardevoir-lv-x-world-championships-decks-psychic-lock-131 | ONEREAD-DONE | 2026-12-16 | replaced 3 sales (last 12 months + Alt's span per grade) with 18 from Alt; pop 16 grades
+dialga-lv-x-japanese-promo-107 | ONEREAD-DONE | 2026-12-16 | replaced 38 sales (last 12 months + Alt's span per grade) with 83 from Alt; pop 26 grades
