@@ -7088,3 +7088,5 @@ pichu-stormfront-09-burger-king-collection-reverse-holo-9 | ONEREAD-DONE | 2026-
 torchic-great-encounters-reverse-holo-89 | ONEREAD-DONE | 2026-12-16 | replaced 6 sales (last 12 months + Alt's span per grade) with 28 from Alt; pop 18 grades
 machamp-lv-x-japanese-intense-fight-in-destroyed-sky-holo-52 | ONEREAD-DONE | 2026-12-16 | replaced 12 sales (last 12 months + Alt's span per grade) with 48 from Alt; pop 18 grades
 pikachu-japanese-bonds-to-end-of-time-1st-edition-88 | ONEREAD-DONE | 2026-12-16 | replaced 26 sales (last 12 months + Alt's span per grade) with 93 from Alt; pop 23 grades
+raichu-lv-x-japanese-stormfront-1st-edition-26 | ONEREAD-DONE | 2026-12-16 | replaced 12 sales (last 12 months + Alt's span per grade) with 50 from Alt; pop 8 grades
+cacturne-great-encounters-reverse-holo-34 | ONEREAD-DONE | 2026-12-16 | replaced 5 sales (last 12 months + Alt's span per grade) with 35 from Alt; pop 12 grades

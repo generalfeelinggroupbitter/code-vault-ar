@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 314440 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 314508 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -52072,11 +52072,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-11-05 at $1,694
 
 ## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Cacturne #34
-`cacturne-great-encounters-reverse-holo-34` · checked 2026-12-16 · -
+`cacturne-great-encounters-reverse-holo-34` · checked 2026-12-16 · https://alt.xyz/itm/8216e92c-da58-452b-9b0c-c0fc76f7f148/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-22 at $1,740
-- **PSA 9**: 1 sale, newest 2026-10-29 at $255
-- **CGC 10**: 2 sales, newest 2026-10-30 at $95
+- **PSA 10**: 8 sales, newest 2026-11-22 at $1,740
+- **PSA 9**: 2 sales, newest 2026-10-29 at $255
+- **PSA 6**: 1 sale, newest 2026-04-18 at $8
+- **CGC 10**: 16 sales, newest 2026-10-30 at $95
+- **CGC 9.5**: 1 sale, newest 2025-05-17 at $15
+- **CGC 9**: 4 sales, newest 2026-03-24 at $20
+- **CGC Authentic**: 3 sales, newest 2026-05-09 at $5
 
 ## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Clamperl #64
 `clamperl-great-encounters-reverse-holo-64` · checked 2026-12-16 · -
@@ -55633,10 +55637,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-09-30 at $70
 
 ## 2008 Pokémon Japanese Stormfront 1st Edition Raichu Lv X #26
-`raichu-lv-x-japanese-stormfront-1st-edition-26` · checked 2026-12-16 · -
+`raichu-lv-x-japanese-stormfront-1st-edition-26` · checked 2026-12-16 · https://alt.xyz/itm/36f91223-8fab-4d79-9ae2-21f6cb121359/sold
 
-- **PSA 10**: 9 sales, newest 2026-11-18 at $2,025
-- **PSA 9**: 3 sales, newest 2026-12-14 at $223
+- **PSA 10**: 15 sales, newest 2026-11-18 at $2,025
+- **PSA 9**: 16 sales, newest 2026-12-14 at $223
+- **PSA 8**: 8 sales, newest 2026-07-05 at $160
+- **PSA 7**: 3 sales, newest 2025-06-07 at $32
+- **PSA 6**: 4 sales, newest 2026-08-11 at $100
+- **PSA 5**: 1 sale, newest 2023-07-09 at $24
+- **PSA 4**: 2 sales, newest 2026-03-12 at $60
+- **PSA 1**: 1 sale, newest 2026-07-10 at $100
 
 ## 2008 Pokémon Japanese Stormfront Giratina #48 1st Edition Holo
 `giratina-japanese-stormfront-1st-edition-holo-48` · checked 2026-12-16 · https://alt.xyz/itm/7038a96c-6ae5-4a59-bd89-90c002ba4566/sold
