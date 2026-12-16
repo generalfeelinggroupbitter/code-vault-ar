@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 314508 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 314561 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -54792,13 +54792,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-12 at $174
 
 ## 2008 Pokémon Intense Fight In the Destroyed Sky Unlimited Japanese Voltorb #28
-`voltorb-japanese-intense-fight-in-destroyed-sky-28` · checked 2026-12-16 · -
+`voltorb-japanese-intense-fight-in-destroyed-sky-28` · checked 2026-12-16 · https://alt.xyz/itm/6825ddc6-ac05-4278-8019-36d670c5c6a0/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-21 at $2,202
-- **PSA 9**: 4 sales, newest 2026-10-24 at $475
-- **PSA 8**: 1 sale, newest 2026-11-15 at $56
-- **PSA 6**: 1 sale, newest 2026-10-09 at $83
-- **CGC 9**: 1 sale, newest 2026-10-16 at $250
+- **PSA 10**: 16 sales, newest 2026-11-21 at $2,202
+- **PSA 9**: 15 sales, newest 2026-10-24 at $475
+- **PSA 8**: 7 sales, newest 2026-11-15 at $56
+- **PSA 6**: 2 sales, newest 2026-10-09 at $83
+- **CGC 9**: 2 sales, newest 2026-10-16 at $250
+- **CGC 7**: 2 sales, newest 2026-11-29 at $38
+- **CGC 7.5**: 1 sale, newest 2025-11-23 at $29
 
 ## 2008 Pokémon Japanese Bonds To the End of Time 1st Edition Floatzel Gl #19
 `floatzel-gl-japanese-bonds-to-end-of-time-1st-edition-19` · checked 2026-12-16 · -
@@ -56043,12 +56045,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-11-25 at $55
 
 ## 2008 Pokémon Temple of Anger Japanese Holo 1st Edition Deoxys #444
-`deoxys-japanese-temple-of-anger-1st-edition-holo-444` · checked 2026-12-16 · -
+`deoxys-japanese-temple-of-anger-1st-edition-holo-444` · checked 2026-12-16 · https://alt.xyz/itm/1779d503-74fb-4a75-8a82-4c40750f0171/sold
 
-- **PSA 10**: 15 sales, newest 2026-12-08 at $920
+- **PSA 10**: 15 sales, newest 2026-12-08 at $1,009
 - **PSA 9**: 15 sales, newest 2026-12-08 at $190
-- **PSA 8**: 3 sales, newest 2026-11-08 at $86
-- **PSA 7**: 1 sale, newest 2026-11-05 at $100
+- **PSA 8**: 12 sales, newest 2026-11-08 at $86
+- **PSA 7**: 4 sales, newest 2026-11-05 at $100
+- **PSA 6**: 1 sale, newest 2026-12-03 at $41
+- **BGS 9.5**: 3 sales, newest 2026-03-19 at $223
 
 ## 2008 Pokémon Temple of Anger Japanese Holo 1st Edition Magnezone Lv X
 `magnezone-lv-x-japanese-temple-of-anger-1st-edition-holo` · checked 2026-12-16 · -

@@ -7090,3 +7090,5 @@ machamp-lv-x-japanese-intense-fight-in-destroyed-sky-holo-52 | ONEREAD-DONE | 20
 pikachu-japanese-bonds-to-end-of-time-1st-edition-88 | ONEREAD-DONE | 2026-12-16 | replaced 26 sales (last 12 months + Alt's span per grade) with 93 from Alt; pop 23 grades
 raichu-lv-x-japanese-stormfront-1st-edition-26 | ONEREAD-DONE | 2026-12-16 | replaced 12 sales (last 12 months + Alt's span per grade) with 50 from Alt; pop 8 grades
 cacturne-great-encounters-reverse-holo-34 | ONEREAD-DONE | 2026-12-16 | replaced 5 sales (last 12 months + Alt's span per grade) with 35 from Alt; pop 12 grades
+deoxys-japanese-temple-of-anger-1st-edition-holo-444 | ONEREAD-DONE | 2026-12-16 | replaced 34 sales (last 12 months + Alt's span per grade) with 50 from Alt; pop 12 grades
+voltorb-japanese-intense-fight-in-destroyed-sky-28 | ONEREAD-DONE | 2026-12-16 | replaced 8 sales (last 12 months + Alt's span per grade) with 45 from Alt; pop 15 grades
