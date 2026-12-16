@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 313206 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 313284 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -53712,13 +53712,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9.5**: 3 sales, newest 2026-12-03 at $63
 
 ## 2008 Pokémon Diamond and Pearl Stormfront Reverse Holo Drifloon #SH1
-`drifloon-stormfront-reverse-holo-sh1` · checked 2026-12-16 · -
+`drifloon-stormfront-reverse-holo-sh1` · checked 2026-12-16 · https://alt.xyz/itm/42996853-02ad-4e8a-85b2-662d25d047a7/sold
 
-- **PSA 9**: 4 sales, newest 2026-12-03 at $1,440
-- **PSA 8**: 1 sale, newest 2026-12-13 at $372
-- **PSA 7**: 1 sale, newest 2026-09-29 at $300
-- **PSA 5**: 2 sales, newest 2026-11-01 at $130
-- **CGC 8.5**: 2 sales, newest 2026-12-13 at $336
+- **PSA 10**: 5 sales, newest 2026-05-17 at $8,540
+- **PSA 9**: 15 sales, newest 2026-12-03 at $1,440
+- **PSA 8**: 15 sales, newest 2026-10-13 at $1,000
+- **PSA 7**: 15 sales, newest 2026-09-29 at $300
+- **PSA 6**: 4 sales, newest 2026-04-29 at $90
+- **PSA 5**: 3 sales, newest 2026-11-01 at $130
+- **PSA 4**: 1 sale, newest 2023-05-11 at $16
+- **CGC 10**: 3 sales, newest 2026-05-23 at $760
+- **CGC 9.5**: 1 sale, newest 2024-09-21 at $125
+- **CGC 9**: 8 sales, newest 2026-06-21 at $248
+- **CGC 8.5**: 5 sales, newest 2026-11-16 at $145
+- **CGC 8**: 2 sales, newest 2024-12-30 at $41
+- **BGS 8.5**: 1 sale, newest 2024-06-09 at $32
+- **BGS 8**: 1 sale, newest 2023-03-17 at $41
+- **CGC 2.5**: 1 sale, newest 2026-03-22 at $26
+- **CGC 5**: 1 sale, newest 2024-10-31 at $30
+- **CGC 7.5**: 1 sale, newest 2026-08-16 at $110
+- **PSA 7.5**: 1 sale, newest 2021-04-26 at $90
+- **SGC 6**: 1 sale, newest 2024-01-02 at $22
+- **SGC 8.5**: 3 sales, newest 2025-09-17 at $100
+- **SGC 9.5**: 1 sale, newest 2022-03-06 at $84
 
 ## 2008 Pokémon Diamond and Pearl Stormfront Reverse Holo Dusclops #34
 `dusclops-stormfront-reverse-holo-34` · checked 2026-12-16 · -
@@ -55326,11 +55342,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-10-20 at $214
 
 ## 2008 Pokémon Japanese Piplup Half Deck Piplup #5
-`piplup-japanese-half-deck-5` · checked 2026-12-16 · -
+`piplup-japanese-half-deck-5` · checked 2026-12-16 · https://alt.xyz/itm/3010cfa8-24e6-4557-a3e8-4b227b9c119e/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-03 at $3,600
-- **PSA 9**: 1 sale, newest 2026-09-27 at $183
-- **PSA 8**: 1 sale, newest 2026-10-02 at $114
+- **CGC 10**: 1 sale, newest 2026-04-04 at $219
+- **CGC 8.5**: 2 sales, newest 2026-09-06 at $55
+- **CGC 8**: 2 sales, newest 2026-10-18 at $25
+- **CGC Authentic**: 1 sale, newest 2026-07-19 at $12
+- **CGC Pristine 10**: 1 sale, newest 2025-07-13 at $77
 
 ## 2008 Pokémon Japanese Promo 10th Anniversary Squirtle #9
 `squirtle-japanese-promo-9` · checked 2026-12-16 · -
