@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 320921 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 321065 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -50207,12 +50207,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 1 sale, newest 2026-10-28 at $650
 
 ## 2008 Pokémon 11th Movie Commemoration Promo Japanese Holo Piplup #2
-`piplup-japanese-11th-movie-commemoration-promo-holo-2` · checked 2026-12-16 · -
+`piplup-japanese-11th-movie-commemoration-promo-holo-2` · checked 2026-12-16 · https://alt.xyz/itm/07ea6d53-a70f-4c25-9483-bcfa4e366d18/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-13 at $255
-- **PSA 9**: 8 sales, newest 2026-12-14 at $80
-- **PSA 8**: 2 sales, newest 2026-12-08 at $69
-- **CGC 10**: 3 sales, newest 2026-11-19 at $93
+- **PSA 10**: 15 sales, newest 2026-12-15 at $375
+- **PSA 9**: 13 sales, newest 2026-12-14 at $80
+- **PSA 8**: 15 sales, newest 2026-12-08 at $69
+- **PSA 7**: 6 sales, newest 2026-03-10 at $60
+- **PSA 6**: 8 sales, newest 2026-11-22 at $37
+- **PSA 5**: 1 sale, newest 2023-03-12 at $15
+- **PSA 4**: 2 sales, newest 2026-03-02 at $7
+- **CGC 10**: 15 sales, newest 2026-11-19 at $93
+- **CGC 9**: 9 sales, newest 2026-06-04 at $39
+- **CGC 8.5**: 8 sales, newest 2026-09-23 at $38
+- **CGC 8**: 3 sales, newest 2026-12-08 at $49
+- **BGS 10**: 6 sales, newest 2025-03-16 at $66
+- **BGS 9.5**: 6 sales, newest 2025-12-16 at $50
+- **BGS Black Label 10**: 1 sale, newest 2024-07-30 at $257
+- **CGC 3.5**: 3 sales, newest 2026-11-01 at $22
+- **CGC 5.5**: 1 sale, newest 2025-10-18 at $22
+- **CGC 6**: 3 sales, newest 2026-11-05 at $47
+- **CGC 6.5**: 1 sale, newest 2026-08-23 at $41
+- **CGC Pristine 10**: 12 sales, newest 2026-09-30 at $200
 
 ## 2008 Pokémon 11th Movie Commemoration Promo Japanese Holo Regigigas #9
 `regigigas-japanese-11th-movie-commemoration-promo-holo-9` · checked 2026-12-16 · -
@@ -52060,9 +52075,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 4 sales, newest 2026-10-18 at $396
 
 ## 2008 Pokémon Diamond and Pearl Cry From the Mysterious Japanese 1st Edition Holo Spiritomb #501
-`spiritomb-japanese-cry-from-mysterious-1st-edition-holo-501` · checked 2026-12-16 · -
+`spiritomb-japanese-cry-from-mysterious-1st-edition-holo-501` · checked 2026-12-16 · https://alt.xyz/itm/2253b972-9b5d-4e61-92ec-b120b78bd79f/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-17 at $477
+- **PSA 10**: 16 sales, newest 2026-10-17 at $477
+- **PSA 9**: 7 sales, newest 2026-12-04 at $32
+- **PSA 8**: 1 sale, newest 2023-04-26 at $16
+- **PSA 7**: 5 sales, newest 2026-08-04 at $20
+- **CGC 10**: 4 sales, newest 2026-08-05 at $90
+- **CGC 9.5**: 2 sales, newest 2026-03-22 at $16
+- **CGC 9**: 7 sales, newest 2026-08-13 at $18
+- **CGC 8.5**: 1 sale, newest 2023-10-16 at $7
+- **CGC 7**: 2 sales, newest 2026-11-05 at $11
+- **CGC Pristine 10**: 2 sales, newest 2026-04-28 at $124
 
 ## 2008 Pokémon Diamond and Pearl Cry From the Mysterious Japanese Holo Mesprit Lv X
 `mesprit-lv-x-japanese-cry-from-mysterious-holo` · checked 2026-12-16 · https://alt.xyz/itm/f99d1ea4-a663-4bf1-82d4-ed14dc19659d/sold
