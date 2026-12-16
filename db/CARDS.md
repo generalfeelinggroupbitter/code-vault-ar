@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 310068 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 310259 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -52694,18 +52694,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 3 sales, newest 2026-11-15 at $324
 
 ## 2008 Pokémon Diamond and Pearl Majestic Dawn Holo Articuno #1
-`articuno-majestic-dawn-holo-1` · checked 2026-12-16 · -
+`articuno-majestic-dawn-holo-1` · checked 2026-12-16 · https://alt.xyz/itm/40e84f7b-0457-44d9-ab36-be2bb2249ebb/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-25 at $34,200
-- **PSA 9**: 4 sales, newest 2026-11-28 at $1,200
-- **PSA 8**: 5 sales, newest 2026-12-02 at $150
-- **PSA 7**: 2 sales, newest 2026-10-27 at $596
-- **CGC 10**: 1 sale, newest 2026-12-03 at $1,206
-- **CGC 9**: 1 sale, newest 2026-09-27 at $216
-- **BGS 8**: 1 sale, newest 2026-11-19 at $126
+- **PSA 10**: 11 sales, newest 2026-10-25 at $34,200
+- **PSA 9**: 14 sales, newest 2026-11-28 at $1,200
+- **PSA 8**: 14 sales, newest 2026-12-02 at $150
+- **PSA 7**: 16 sales, newest 2026-10-27 at $596
+- **PSA 6**: 7 sales, newest 2026-08-30 at $56
+- **PSA 5**: 2 sales, newest 2025-03-23 at $18
+- **PSA 4**: 1 sale, newest 2026-08-22 at $14
+- **CGC 10**: 2 sales, newest 2026-12-03 at $1,206
+- **CGC 9.5**: 2 sales, newest 2025-05-01 at $140
+- **CGC 9**: 10 sales, newest 2026-09-27 at $216
+- **CGC 8.5**: 8 sales, newest 2026-07-26 at $59
+- **CGC 8**: 4 sales, newest 2026-07-11 at $51
+- **CGC 7**: 1 sale, newest 2024-10-25 at $43
+- **BGS 9**: 3 sales, newest 2026-06-25 at $300
+- **BGS 8.5**: 1 sale, newest 2021-12-12 at $70
+- **BGS 8**: 2 sales, newest 2026-11-19 at $126
+- **CGC 1**: 1 sale, newest 2024-07-06 at $32
 - **CGC 6**: 1 sale, newest 2026-10-05 at $115
-- **CGC 7.5**: 2 sales, newest 2026-11-25 at $60
+- **CGC 7.5**: 5 sales, newest 2026-11-25 at $60
 - **PSA 7.5**: 1 sale, newest 2026-09-22 at $85
+- **PSA Authentic**: 1 sale, newest 2025-12-07 at $450
+- **SGC 10**: 1 sale, newest 2023-07-30 at $66
 
 ## 2008 Pokémon Diamond and Pearl Majestic Dawn Holo Dialga #4
 `dialga-majestic-dawn-holo-4` · checked 2026-12-16 · -
@@ -55462,20 +55474,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-11-01 at $99
 
 ## 2008 Pokémon World Championships Promo Gold Star Empotech Mew #101
-`mew-gold-star-world-championships-promo-101` · checked 2026-12-16 · -
+`mew-gold-star-world-championships-promo-101` · checked 2026-12-16 · https://alt.xyz/itm/3fcb180e-e786-43b4-8deb-c7d1337c9443/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-12 at $16,250
-- **PSA 9**: 10 sales, newest 2026-12-13 at $1,890
-- **PSA 8**: 8 sales, newest 2026-12-05 at $1,021
-- **PSA 7**: 3 sales, newest 2026-12-09 at $1,400
-- **PSA 6**: 1 sale, newest 2026-10-12 at $1,200
-- **PSA 5**: 5 sales, newest 2026-12-12 at $818
-- **PSA 4**: 3 sales, newest 2026-11-07 at $500
-- **PSA 2**: 1 sale, newest 2026-09-18 at $350
-- **PSA 1**: 6 sales, newest 2026-11-16 at $787
-- **CGC 8.5**: 1 sale, newest 2026-12-13 at $443
-- **CGC 8**: 1 sale, newest 2026-10-11 at $552
+- **PSA 10**: 13 sales, newest 2026-11-29 at $15,000
+- **PSA 9**: 14 sales, newest 2026-12-02 at $2,550
+- **PSA 8**: 16 sales, newest 2026-12-05 at $1,021
+- **PSA 7**: 10 sales, newest 2026-12-09 at $1,400
+- **PSA 6**: 13 sales, newest 2026-10-12 at $1,200
+- **PSA 5**: 13 sales, newest 2026-12-12 at $818
+- **PSA 4**: 13 sales, newest 2026-11-07 at $500
+- **PSA 3**: 15 sales, newest 2026-09-09 at $536
+- **PSA 2**: 11 sales, newest 2026-09-18 at $350
+- **PSA 1**: 12 sales, newest 2026-11-16 at $787
+- **CGC 10**: 2 sales, newest 2026-04-26 at $1,550
+- **CGC 9**: 1 sale, newest 2025-10-25 at $510
+- **CGC 8.5**: 3 sales, newest 2026-12-13 at $443
+- **CGC 8**: 4 sales, newest 2026-10-11 at $552
+- **BGS 8**: 1 sale, newest 2022-06-19 at $100
+- **CGC 2.5**: 1 sale, newest 2024-06-14 at $130
+- **CGC 4**: 1 sale, newest 2024-09-18 at $71
 - **CGC 5.5**: 1 sale, newest 2026-10-04 at $599
+- **CGC 6.5**: 2 sales, newest 2026-06-22 at $344
+- **CGC 7.5**: 2 sales, newest 2026-03-29 at $450
+- **PSA Authentic**: 1 sale, newest 2026-10-11 at $750
+- **TAG 10**: 1 sale, newest 2026-11-12 at $11,508
 
 ## 2008 SP Dp Infernape Vs Gallade Competitive Deck Kit Infernape Half Deck 1st Edition Japanese Flareon #002
 `flareon-japanese-sp-1st-edition-2` · checked 2026-12-16 · -
