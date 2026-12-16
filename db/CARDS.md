@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 331408 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 331537 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -61246,9 +61246,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-09-06 at $16
 
 ## 2009 Pokémon Platinum Reverse Holo Honchkrow G #77
-`honchkrow-g-platinum-reverse-holo-77` · checked 2026-12-16 · -
+`honchkrow-g-platinum-reverse-holo-77` · checked 2026-12-17 · https://alt.xyz/itm/10ac1ccc-2a05-4710-a058-e876c563b24a/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-13 at $6,000
+- **PSA 10**: 3 sales, newest 2026-11-15 at $5,400
+- **PSA 8**: 4 sales, newest 2025-10-22 at $15
+- **CGC 10**: 1 sale, newest 2023-09-27 at $115
+- **CGC 9**: 3 sales, newest 2026-12-06 at $56
 
 ## 2009 Pokémon Platinum Reverse Holo Infernape #31
 `infernape-platinum-reverse-holo-31` · checked 2026-12-16 · -
@@ -61993,14 +61996,31 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2026-07-16 at $18
 
 ## 2009 Pokémon Platinum Supreme Victors Holo Electivire Fb Lv X #144
-`electivire-fb-lv-x-platinum-supreme-victors-holo-144` · checked 2026-12-16 · -
+`electivire-fb-lv-x-platinum-supreme-victors-holo-144` · checked 2026-12-17 · https://alt.xyz/itm/7a3f0051-3fbc-472e-864f-baca01ddae48/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-02 at $14,000
-- **PSA 9**: 5 sales, newest 2026-12-03 at $534
-- **PSA 8**: 7 sales, newest 2026-11-27 at $370
-- **PSA 7**: 3 sales, newest 2026-11-26 at $202
-- **CGC 9**: 2 sales, newest 2026-09-24 at $225
-- **CGC 8.5**: 2 sales, newest 2026-11-11 at $240
+- **PSA 10**: 15 sales, newest 2026-12-02 at $14,000
+- **PSA 9**: 15 sales, newest 2026-12-03 at $534
+- **PSA 8**: 16 sales, newest 2026-11-27 at $370
+- **PSA 7**: 16 sales, newest 2026-11-26 at $202
+- **PSA 6**: 14 sales, newest 2026-12-05 at $71
+- **PSA 5**: 5 sales, newest 2025-02-23 at $17
+- **PSA 4**: 4 sales, newest 2026-10-02 at $65
+- **PSA 1**: 6 sales, newest 2026-10-03 at $80
+- **CGC 10**: 3 sales, newest 2026-02-15 at $450
+- **CGC 9.5**: 1 sale, newest 2026-03-22 at $285
+- **CGC 9**: 7 sales, newest 2026-09-24 at $225
+- **CGC 8.5**: 16 sales, newest 2026-12-01 at $125
+- **CGC 7**: 5 sales, newest 2026-01-04 at $25
+- **BGS 9.5**: 1 sale, newest 2026-04-02 at $1,300
+- **BGS 9**: 1 sale, newest 2023-05-07 at $63
+- **BGS 8.5**: 2 sales, newest 2026-04-29 at $88
+- **CGC 4**: 1 sale, newest 2024-11-11 at $11
+- **CGC 5.5**: 1 sale, newest 2025-08-17 at $20
+- **CGC 6**: 3 sales, newest 2026-11-29 at $47
+- **CGC 6.5**: 1 sale, newest 2024-12-28 at $17
+- **CGC 7.5**: 6 sales, newest 2026-11-13 at $89
+- **CGC Authentic**: 2 sales, newest 2026-09-27 at $29
+- **PSA 8.5**: 1 sale, newest 2021-05-23 at $91
 
 ## 2009 Pokémon Platinum Supreme Victors Holo Garchomp #5
 `garchomp-platinum-supreme-victors-holo-5` · checked 2026-12-17 · https://alt.xyz/itm/a6bedeff-5b98-4eb6-bc6c-b4bcb360838f/sold
