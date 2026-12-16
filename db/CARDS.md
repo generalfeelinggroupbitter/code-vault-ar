@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 326621 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 326642 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -59919,10 +59919,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-12-10 at $510
 
 ## 2009 Pokémon Legend Promo Daisuki Club 7200 Points Holo Espeon #053LP
-`espeon-legend-promo-holo-53` · checked 2026-12-16 · -
+`espeon-legend-promo-holo-53` · checked 2026-12-17 · https://alt.xyz/itm/df9d720d-f836-42d4-bf80-eef78f43730b/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-26 at $232,048
-- **PSA 9**: 2 sales, newest 2026-10-22 at $43,500
+- **PSA 10**: 12 sales, newest 2026-11-26 at $232,048
+- **PSA 9**: 12 sales, newest 2026-10-22 at $43,500
+- **PSA 8**: 1 sale, newest 2023-11-05 at $6,600
+- **BGS 8.5**: 1 sale, newest 2024-11-09 at $4,049
 
 ## 2009 Pokémon Legend Promo Domino's Pizza Exciting Pack Japanese Holo Slowking #030LP
 `slowking-japanese-legend-dominos-pizza-exciting-pack-promo-holo-30` · checked 2026-12-16 · -

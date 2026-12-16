@@ -7506,3 +7506,4 @@ lumineon-stormfront-reverse-holo-4 | ONEREAD-DONE | 2026-12-17 | replaced 2 sale
 sceptile-stormfront-reverse-holo-10 | ONEREAD-DONE | 2026-12-17 | replaced 3 sales (last 12 months + Alt's span per grade) with 25 from Alt; pop 16 grades
 jirachi-japanese-temple-of-anger-1st-edition-443 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 17 from Alt; pop 15 grades
 groudon-japanese-cry-from-mysterious-1st-edition | ONEREAD-DONE | 2026-12-17 | replaced 1 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 4 grades
+espeon-legend-promo-holo-53 | ONEREAD-DONE | 2026-12-17 | replaced 5 sales (last 12 months + Alt's span per grade) with 26 from Alt; pop 15 grades
