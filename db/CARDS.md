@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 315168 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 315245 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -53651,12 +53651,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-11-01 at $52
 
 ## 2008 Pokémon Diamond and Pearl Promo Japanese Holo Empoleon Lv X #078DPP
-`empoleon-lv-x-japanese-promo-holo-78` · checked 2026-12-16 · -
+`empoleon-lv-x-japanese-promo-holo-78` · checked 2026-12-16 · https://alt.xyz/itm/e8726401-a6d3-4e92-8412-18290a7c0a74/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-09 at $910
-- **PSA 9**: 4 sales, newest 2026-12-06 at $188
-- **PSA 8**: 1 sale, newest 2026-12-05 at $94
+- **PSA 9**: 16 sales, newest 2026-12-06 at $188
+- **PSA 8**: 9 sales, newest 2026-12-05 at $94
+- **PSA 7**: 4 sales, newest 2026-08-09 at $67
+- **PSA 6**: 1 sale, newest 2021-11-18 at $26
+- **CGC 10**: 2 sales, newest 2026-02-19 at $57
+- **CGC 9**: 3 sales, newest 2026-06-15 at $59
 - **CGC 8.5**: 1 sale, newest 2026-11-25 at $105
+- **BGS 9.5**: 1 sale, newest 2026-06-26 at $215
+- **CGC 3.5**: 2 sales, newest 2026-08-16 at $26
+- **CGC 7.5**: 2 sales, newest 2025-11-21 at $35
+- **CGC Authentic**: 4 sales, newest 2026-11-01 at $19
+- **CGC Pristine 10**: 2 sales, newest 2026-07-01 at $1,050
 
 ## 2008 Pokémon Diamond and Pearl Promo Japanese Meiji Chocolate March Probopass #090DPP
 `probopass-japanese-promo-90` · checked 2026-12-16 · -
@@ -56026,11 +56035,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2025-07-31 at $14
 
 ## 2008 Pokémon Stormfront Japanese 1st Edition Pikachu #024
-`pikachu-japanese-stormfront-1st-edition-24` · checked 2026-12-16 · -
+`pikachu-japanese-stormfront-1st-edition-24` · checked 2026-12-16 · https://alt.xyz/itm/46fe3faf-6442-4372-a8d0-49481fc7d41a/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-11 at $1,111
-- **PSA 9**: 2 sales, newest 2026-10-13 at $150
+- **PSA 10**: 16 sales, newest 2026-12-11 at $1,111
+- **PSA 9**: 15 sales, newest 2026-10-13 at $150
+- **PSA 8**: 2 sales, newest 2026-09-19 at $27
+- **PSA 7**: 1 sale, newest 2024-11-03 at $20
 - **PSA 5**: 1 sale, newest 2026-09-25 at $50
+- **PSA 1**: 1 sale, newest 2026-07-10 at $100
+- **CGC 10**: 5 sales, newest 2026-07-16 at $259
+- **CGC 9**: 3 sales, newest 2026-09-21 at $49
+- **CGC 7.5**: 1 sale, newest 2026-05-27 at $30
 
 ## 2008 Pokémon Stormfront Japanese Dusknoir Lv X #42
 `dusknoir-lv-x-japanese-stormfront-42` · checked 2026-12-16 · -

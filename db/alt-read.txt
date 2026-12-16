@@ -7108,3 +7108,5 @@ pikachu-japanese-promo-holo-95 | ONEREAD-DONE | 2026-12-16 | replaced 42 sales (
 exploud-great-encounters-reverse-holo-17 | ONEREAD-DONE | 2026-12-16 | replaced 4 sales (last 12 months + Alt's span per grade) with 37 from Alt; pop 13 grades
 magnezone-lv-x-japanese-temple-of-anger-1st-edition-holo | ONEREAD-DONE | 2026-12-16 | replaced 14 sales (last 12 months + Alt's span per grade) with 35 from Alt; pop 7 grades
 charmander-japanese-stormfront-1st-edition-holo-90 | ONEREAD-DONE | 2026-12-16 | replaced 8 sales (last 12 months + Alt's span per grade) with 68 from Alt; pop 17 grades
+pikachu-japanese-stormfront-1st-edition-24 | ONEREAD-DONE | 2026-12-16 | replaced 9 sales (last 12 months + Alt's span per grade) with 45 from Alt; pop 18 grades
+empoleon-lv-x-japanese-promo-holo-78 | ONEREAD-DONE | 2026-12-16 | replaced 22 sales (last 12 months + Alt's span per grade) with 63 from Alt; pop 26 grades
