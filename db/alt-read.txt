@@ -7023,3 +7023,5 @@ giratina-lv-x-japanese-galactics-conquest-1st-edition-holo-52 | ONEREAD-DONE | 2
 rotom-great-encounters-holo-7 | ONEREAD-DONE | 2026-12-16 | replaced 22 sales (last 12 months + Alt's span per grade) with 83 from Alt; pop 27 grades
 sceptile-great-encounters-holo-8 | ONEREAD-DONE | 2026-12-16 | replaced 27 sales (last 12 months + Alt's span per grade) with 95 from Alt; pop 27 grades
 gengar-stormfront-reverse-holo-18 | ONEREAD-DONE | 2026-12-16 | replaced 26 sales (last 12 months + Alt's span per grade) with 88 from Alt; pop 30 grades
+combusken-great-encounters-reverse-holo-35 | ONEREAD-DONE | 2026-12-16 | replaced 4 sales (last 12 months + Alt's span per grade) with 66 from Alt; pop 18 grades
+magnezone-stormfront-6 | ONEREAD-DONE | 2026-12-16 | replaced 4 sales (last 12 months + Alt's span per grade) with 61 from Alt; pop 20 grades

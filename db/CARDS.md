@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 312068 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 312187 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -51430,12 +51430,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-06-15 at $305
 
 ## 2008 Pokémon Diamond & Pearl Stormfront Magnezone #6
-`magnezone-stormfront-6` · checked 2026-12-16 · -
+`magnezone-stormfront-6` · checked 2026-12-16 · https://alt.xyz/itm/6899402a-8010-4222-87b8-330f241f0b01/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-26 at $5,350
-- **PSA 9**: 1 sale, newest 2026-11-01 at $223
-- **PSA 8**: 1 sale, newest 2026-12-11 at $50
-- **CGC 9**: 1 sale, newest 2026-11-14 at $60
+- **PSA 10**: 8 sales, newest 2026-10-26 at $5,350
+- **PSA 9**: 13 sales, newest 2026-11-01 at $223
+- **PSA 8**: 14 sales, newest 2026-12-11 at $50
+- **PSA 7**: 6 sales, newest 2026-12-13 at $25
+- **PSA 6**: 3 sales, newest 2023-07-23 at $8
+- **CGC 10**: 3 sales, newest 2026-08-15 at $140
+- **CGC 9.5**: 1 sale, newest 2026-11-19 at $33
+- **CGC 9**: 7 sales, newest 2026-12-02 at $12
+- **CGC 8.5**: 2 sales, newest 2025-06-02 at $12
+- **CGC 8**: 1 sale, newest 2026-11-19 at $10
+- **CGC 7.5**: 3 sales, newest 2026-11-14 at $24
 
 ## 2008 Pokémon Diamond & Pearl Stormfront Prerelease-Staff Piloswine #46
 `piloswine-stormfront-staff-prerelease-46` · checked 2026-12-16 · -
@@ -51915,10 +51922,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2025-01-24 at $230
 
 ## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Foil Combusken #35
-`combusken-great-encounters-reverse-holo-35` · checked 2026-12-16 · -
+`combusken-great-encounters-reverse-holo-35` · checked 2026-12-16 · https://alt.xyz/itm/4e5b241e-c9f8-4da4-9e6f-f491d6f5845a/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-29 at $5,360
-- **CGC 10**: 2 sales, newest 2026-12-03 at $163
+- **PSA 10**: 11 sales, newest 2026-10-29 at $5,360
+- **PSA 9**: 8 sales, newest 2026-08-12 at $90
+- **PSA 8**: 6 sales, newest 2026-09-20 at $25
+- **CGC 10**: 16 sales, newest 2026-12-03 at $163
+- **CGC 9.5**: 8 sales, newest 2025-03-24 at $10
+- **CGC 9**: 7 sales, newest 2026-09-27 at $50
+- **CGC 8.5**: 3 sales, newest 2025-01-30 at $10
+- **CGC 7**: 1 sale, newest 2024-05-08 at $6
+- **CGC Pristine 10**: 6 sales, newest 2026-10-28 at $1,025
 
 ## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Altaria #12
 `altaria-great-encounters-reverse-holo-12` · checked 2026-12-16 · -
