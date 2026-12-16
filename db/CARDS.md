@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 314561 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 314662 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -52189,9 +52189,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 2 sales, newest 2026-10-13 at $60
 
 ## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Kingler #20
-`kingler-great-encounters-reverse-holo-20` · checked 2026-12-16 · -
+`kingler-great-encounters-reverse-holo-20` · checked 2026-12-16 · https://alt.xyz/itm/024800d4-add6-4ce6-8f4b-325c9004ab74/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-18 at $1,331
+- **PSA 10**: 7 sales, newest 2026-10-18 at $1,331
+- **PSA 9**: 3 sales, newest 2026-06-01 at $70
+- **PSA 8**: 2 sales, newest 2026-05-31 at $17
+- **PSA 7**: 2 sales, newest 2026-10-13 at $35
+- **CGC 10**: 4 sales, newest 2025-08-04 at $40
+- **CGC 9.5**: 6 sales, newest 2025-08-02 at $17
+- **CGC 9**: 16 sales, newest 2026-12-06 at $44
+- **CGC 8.5**: 9 sales, newest 2026-08-12 at $15
+- **CGC 8**: 2 sales, newest 2026-08-23 at $16
+- **CGC Pristine 10**: 2 sales, newest 2026-02-19 at $125
 
 ## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Lapras #21
 `lapras-great-encounters-reverse-holo-21` · checked 2026-12-16 · https://alt.xyz/itm/76329d33-48fb-4ba8-91d0-e5d2c74159d6/sold
@@ -54248,15 +54257,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-10-24 at $96
 
 ## 2008 Pokémon Galactics Conquest Japanese 1st Edition Holo Dialga G Lv X #66
-`dialga-g-lv-x-japanese-galactics-conquest-1st-edition-holo-66` · checked 2026-12-16 · -
+`dialga-g-lv-x-japanese-galactics-conquest-1st-edition-holo-66` · checked 2026-12-16 · https://alt.xyz/itm/eb5626e1-be6a-49e3-8f47-043446853c54/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-07 at $1,500
-- **PSA 8**: 1 sale, newest 2026-10-07 at $180
-- **PSA 7**: 1 sale, newest 2026-12-06 at $103
-- **PSA 5**: 1 sale, newest 2026-11-29 at $57
-- **CGC 10**: 1 sale, newest 2026-10-06 at $400
-- **CGC 9.5**: 1 sale, newest 2026-09-24 at $189
-- **CGC 8**: 1 sale, newest 2026-10-10 at $150
+- **PSA 10**: 13 sales, newest 2026-11-07 at $1,500
+- **PSA 9**: 14 sales, newest 2026-06-06 at $149
+- **PSA 8**: 13 sales, newest 2026-10-07 at $180
+- **PSA 7**: 3 sales, newest 2026-12-06 at $103
+- **PSA 6**: 1 sale, newest 2021-09-29 at $23
+- **PSA 5**: 2 sales, newest 2026-11-29 at $57
+- **CGC 10**: 2 sales, newest 2026-10-06 at $400
+- **CGC 9.5**: 2 sales, newest 2026-09-24 at $189
+- **CGC 9**: 2 sales, newest 2025-10-26 at $35
+- **CGC 8.5**: 2 sales, newest 2025-11-30 at $48
+- **CGC 8**: 3 sales, newest 2026-10-10 at $150
+- **CGC 7.5**: 2 sales, newest 2026-09-13 at $30
+- **PSA Authentic**: 2 sales, newest 2024-06-17 at $550
 
 ## 2008 Pokémon Galactics Conquest Japanese 1st Edition Holo Drapion Lv X #60
 `drapion-lv-x-japanese-galactics-conquest-1st-edition-holo-60` · checked 2026-12-16 · -
