@@ -7523,3 +7523,5 @@ surfing-pikachu-platinum-rising-rivals-holo-114 | ONEREAD-DONE | 2026-12-17 | re
 arceus-lv-x-star-collectors-tin-promo-holo-dp53 | ONEREAD-DONE | 2026-12-17 | replaced 26 sales (last 12 months + Alt's span per grade) with 150 from Alt; pop 32 grades
 pikachu-rumble-promo-7 | ONEREAD-DONE | 2026-12-17 | replaced 71 sales (last 12 months + Alt's span per grade) with 173 from Alt; pop 37 grades
 arceus-lv-x-platinum-holo-95 | ONEREAD-DONE | 2026-12-17 | replaced 51 sales (last 12 months + Alt's span per grade) with 168 from Alt; pop 34 grades
+arceus-japanese-design-contest-promo | ONEREAD-DONE | 2026-12-17 | replaced 3 sales (last 12 months + Alt's span per grade) with 5 from Alt; pop 3 grades
+garchomp-platinum-supreme-victors-holo-5 | ONEREAD-DONE | 2026-12-17 | replaced 13 sales (last 12 months + Alt's span per grade) with 92 from Alt; pop 27 grades

@@ -841,3 +841,6 @@ arceus-lv-x-platinum-holo-95 | PSA 10 | $650 | 2024-11-11 | Alt-reported eBay (a
 arceus-lv-x-platinum-holo-95 | BGS 8.5 | $39 | 2024-02-12 | Alt-reported eBay (best offer) | grade median $290 | OPEN
 arceus-lv-x-platinum-holo-95 | BGS 9 | $54 | 2023-06-06 | Alt-reported eBay (auction) | grade median $470 | OPEN
 arceus-lv-x-platinum-holo-95 | PSA 10 | $725 | 2022-05-30 | Alt-reported eBay (best offer) | grade median $2,970 | OPEN
+garchomp-platinum-supreme-victors-holo-5 | CGC 8 | $11 | 2025-02-11 | Alt-reported eBay (auction) | grade median $50 | OPEN
+garchomp-platinum-supreme-victors-holo-5 | CGC 9 | $11 | 2023-09-30 | Alt-reported eBay (auction) | grade median $135 | OPEN
+garchomp-platinum-supreme-victors-holo-5 | PSA 6 | $4 | 2023-06-21 | Alt-reported eBay (auction) | grade median $18 | OPEN

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 327565 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 327646 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -59495,11 +59495,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-09-27 at $336
 
 ## 2009 Pokémon Japanese Design Contest Promo 5th Grade Winner Arceus
-`arceus-japanese-design-contest-promo` · checked 2026-12-16 · -
+`arceus-japanese-design-contest-promo` · checked 2026-12-17 · https://alt.xyz/itm/9249fcde-7ef7-4ca0-9fd2-a6c7845d4f4a/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-29 at $100,040
-- **PSA 5**: 1 sale, newest 2026-10-11 at $57,600
-- **PSA 8.5**: 1 sale, newest 2026-12-14 at $150,000
+- **PSA 10**: 1 sale, newest 2023-06-04 at $23,400
+- **PSA 9**: 1 sale, newest 2021-05-02 at $6,100
+- **BGS 9**: 1 sale, newest 2024-07-18 at $11,806
+- **PSA 8.5**: 2 sales, newest 2026-12-14 at $150,000
 
 ## 2009 Pokémon Japanese Dpt-P Promo Battle Tour Mewtwo #49
 `mewtwo-japanese-dpt-p-promo-49` · checked 2026-12-16 · -
@@ -61557,12 +61558,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 2 sales, newest 2026-11-11 at $240
 
 ## 2009 Pokémon Platinum Supreme Victors Holo Garchomp #5
-`garchomp-platinum-supreme-victors-holo-5` · checked 2026-12-16 · -
+`garchomp-platinum-supreme-victors-holo-5` · checked 2026-12-17 · https://alt.xyz/itm/a6bedeff-5b98-4eb6-bc6c-b4bcb360838f/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-08 at $5,280
-- **PSA 9**: 5 sales, newest 2026-12-13 at $1,551
-- **PSA 8**: 2 sales, newest 2026-11-30 at $500
-- **CGC 10**: 2 sales, newest 2026-10-18 at $365
+- **PSA 10**: 1 sale, newest 2026-09-27 at $132,000
+- **PSA 9**: 15 sales, newest 2026-12-13 at $1,551
+- **PSA 8**: 14 sales, newest 2026-11-30 at $500
+- **PSA 7**: 11 sales, newest 2026-12-06 at $152
+- **PSA 6**: 7 sales, newest 2026-09-21 at $50
+- **PSA 5**: 3 sales, newest 2026-10-30 at $63
+- **PSA 1**: 1 sale, newest 2026-07-24 at $109
+- **CGC 10**: 1 sale, newest 2025-11-16 at $51
+- **CGC 9**: 11 sales, newest 2026-09-30 at $199
+- **CGC 8.5**: 13 sales, newest 2026-09-22 at $90
+- **CGC 8**: 3 sales, newest 2026-09-24 at $119
+- **CGC 7**: 1 sale, newest 2023-12-08 at $10
+- **BGS 9.5**: 4 sales, newest 2026-06-09 at $400
+- **BGS 8.5**: 1 sale, newest 2024-01-19 at $25
+- **CGC 6.5**: 1 sale, newest 2024-10-20 at $6
+- **CGC 7.5**: 2 sales, newest 2026-11-07 at $67
+- **CGC Authentic**: 1 sale, newest 2026-07-19 at $8
+- **PSA 8.5**: 2 sales, newest 2026-04-26 at $134
 
 ## 2009 Pokémon Platinum Supreme Victors Holo Metagross #7
 `metagross-platinum-supreme-victors-holo-7` · checked 2026-12-16 · -
