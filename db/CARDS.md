@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 322015 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 322105 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -50079,10 +50079,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-10-29 at $128
 
 ## 2008 Great Encounters English Reverse Holo Pachirisu #5
-`pachirisu-great-encounters-reverse-holo-5` · checked 2026-12-16 · -
+`pachirisu-great-encounters-reverse-holo-5` · checked 2026-12-17 · https://alt.xyz/itm/3fb364a1-567a-446d-bde3-4fbac3b7d660/sold
 
-- **CGC 10**: 1 sale, newest 2026-10-18 at $400
-- **CGC 9**: 1 sale, newest 2026-12-06 at $74
+- **CGC 10**: 14 sales, newest 2026-10-18 at $400
+- **CGC 9.5**: 5 sales, newest 2025-03-23 at $12
+- **CGC 9**: 15 sales, newest 2026-12-06 at $74
+- **CGC 8.5**: 3 sales, newest 2025-03-24 at $7
+- **CGC 8**: 1 sale, newest 2025-03-23 at $10
+- **CGC 7**: 1 sale, newest 2024-04-28 at $17
+- **CGC 6.5**: 1 sale, newest 2026-03-24 at $4
+- **CGC 7.5**: 1 sale, newest 2026-10-06 at $19
 
 ## 2008 Great Encounters English Reverse Holo Wigglytuff #32
 `wigglytuff-great-encounters-reverse-holo-32` · checked 2026-12-16 · -
@@ -57343,11 +57349,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-09-30 at $51
 
 ## 2008 Pokémon Temple of Anger Japanese 1st Edition Metagross
-`metagross-japanese-temple-of-anger-1st-edition` · checked 2026-12-16 · -
+`metagross-japanese-temple-of-anger-1st-edition` · checked 2026-12-17 · https://alt.xyz/itm/7768aeeb-6cd9-4b55-80e4-38743ec97b39/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-09 at $355
-- **PSA 9**: 1 sale, newest 2026-10-05 at $75
-- **CGC 10**: 1 sale, newest 2026-10-29 at $141
+- **PSA 10**: 16 sales, newest 2026-12-09 at $355
+- **PSA 9**: 15 sales, newest 2026-10-05 at $75
+- **PSA 8**: 5 sales, newest 2026-11-22 at $42
+- **PSA 6**: 2 sales, newest 2026-12-06 at $25
+- **PSA 3**: 1 sale, newest 2024-11-05 at $6
+- **CGC 10**: 5 sales, newest 2026-10-29 at $141
+- **CGC 9**: 2 sales, newest 2025-12-17 at $18
+- **CGC 8.5**: 1 sale, newest 2026-06-27 at $50
+- **CGC 8**: 1 sale, newest 2026-09-13 at $10
+- **CGC 3.5**: 2 sales, newest 2026-09-14 at $10
+- **CGC 4**: 2 sales, newest 2026-04-04 at $15
+- **CGC Pristine 10**: 3 sales, newest 2026-12-15 at $350
 
 ## 2008 Pokémon Temple of Anger Japanese 1st Edition Porygon Z Lv X
 `porygon-z-lv-x-japanese-temple-of-anger-1st-edition` · checked 2026-12-16 · -

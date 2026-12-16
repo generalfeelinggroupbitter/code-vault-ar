@@ -7337,3 +7337,5 @@ mime-jr-star-promo-dp22 | ONEREAD-DONE | 2026-12-17 | replaced 3 sales (last 12 
 deoxys-attack-legends-awakened-reverse-holo-24 | ONEREAD-DONE | 2026-12-17 | replaced 3 sales (last 12 months + Alt's span per grade) with 23 from Alt; pop 19 grades
 lopunny-japanese-promo-116 | ONEREAD-DONE | 2026-12-17 | replaced 11 sales (last 12 months + Alt's span per grade) with 53 from Alt; pop 15 grades
 tyranitar-holo-portuguese-mysterious-treasures-holo-17 | ONEREAD-DONE | 2026-12-17 | replaced 3 sales (last 12 months + Alt's span per grade) with 9 from Alt; pop 3 grades
+metagross-japanese-temple-of-anger-1st-edition | ONEREAD-DONE | 2026-12-17 | replaced 4 sales (last 12 months + Alt's span per grade) with 55 from Alt; pop 23 grades
+pachirisu-great-encounters-reverse-holo-5 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 41 from Alt; pop 12 grades
