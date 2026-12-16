@@ -7261,3 +7261,5 @@ scyther-japanese-galactics-conquest-1st-edition-94 | ONEREAD-DONE | 2026-12-16 |
 surfing-pikachu-japanese-bonds-to-end-of-time-89 | ONEREAD-DONE | 2026-12-16 | replaced 2 sales (last 12 months + Alt's span per grade) with 7 from Alt; pop 7 grades
 piplup-majestic-dawn-reverse-holo-72 | ONEREAD-DONE | 2026-12-16 | replaced 4 sales (last 12 months + Alt's span per grade) with 17 from Alt; pop 13 grades
 glaceon-majestic-dawn-reverse-holo-5 | ONEREAD-DONE | 2026-12-16 | replaced 6 sales (last 12 months + Alt's span per grade) with 43 from Alt; pop 19 grades
+deoxys-legends-awakened-24 | ONEREAD-DONE | 2026-12-16 | replaced 3 sales (last 12 months + Alt's span per grade) with 12 from Alt; pop 19 grades
+luxray-gl-japanese-bonds-to-end-of-time-1st-edition-holo-29 | ONEREAD-DONE | 2026-12-16 | replaced 6 sales (last 12 months + Alt's span per grade) with 60 from Alt; pop 23 grades

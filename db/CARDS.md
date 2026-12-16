@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 320073 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 320136 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -50314,11 +50314,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-10-14 at $50
 
 ## 2008 Pokémon Bonds To the End of Time 1st Edition Japanese Holo R Luxray Gl #29
-`luxray-gl-japanese-bonds-to-end-of-time-1st-edition-holo-29` · checked 2026-12-16 · -
+`luxray-gl-japanese-bonds-to-end-of-time-1st-edition-holo-29` · checked 2026-12-16 · https://alt.xyz/itm/674e146f-a023-499a-9164-8d92dd69b0c8/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-18 at $500
-- **PSA 9**: 2 sales, newest 2026-12-14 at $66
-- **CGC 10**: 1 sale, newest 2026-10-11 at $80
+- **PSA 10**: 15 sales, newest 2026-10-18 at $560
+- **PSA 9**: 16 sales, newest 2026-12-14 at $66
+- **PSA 8**: 5 sales, newest 2026-03-30 at $21
+- **PSA 7**: 2 sales, newest 2026-07-28 at $23
+- **PSA 6**: 1 sale, newest 2023-08-08 at $8
+- **PSA 1**: 1 sale, newest 2026-06-20 at $41
+- **CGC 10**: 7 sales, newest 2026-11-22 at $40
+- **CGC 9.5**: 1 sale, newest 2026-11-04 at $21
+- **CGC 9**: 5 sales, newest 2026-10-18 at $16
+- **CGC 8.5**: 3 sales, newest 2026-08-28 at $25
+- **CGC 7.5**: 1 sale, newest 2025-08-10 at $12
+- **CGC Authentic**: 1 sale, newest 2026-10-04 at $10
+- **CGC Pristine 10**: 1 sale, newest 2026-10-18 at $103
+- **SGC 8**: 1 sale, newest 2024-08-15 at $8
 
 ## 2008 Pokémon Bonds To the End of Time 1st Edition Japanese Jolteon #28
 `jolteon-japanese-bonds-to-end-of-time-1st-edition-28` · checked 2026-12-16 · -
@@ -51130,10 +51141,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 3 sales, newest 2026-11-22 at $70
 
 ## 2008 Pokémon Diamond & Pearl Legends Awakened Deoxys #24
-`deoxys-legends-awakened-24` · checked 2026-12-16 · -
+`deoxys-legends-awakened-24` · checked 2026-12-16 · https://alt.xyz/itm/77f3c4a3-be82-4052-ac1f-19fb77e04700/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-07 at $560
-- **CGC 9**: 2 sales, newest 2026-11-15 at $55
+- **PSA 10**: 2 sales, newest 2026-12-07 at $560
+- **PSA 9**: 2 sales, newest 2024-02-21 at $11
+- **PSA 8**: 4 sales, newest 2026-12-06 at $33
+- **CGC 9**: 3 sales, newest 2026-11-15 at $55
+- **CGC Authentic**: 1 sale, newest 2026-05-14 at $11
 
 ## 2008 Pokémon Diamond & Pearl Legends Awakened Deoxys-Reverse #1
 `deoxys-reverse-legends-awakened-reverse-holo-1` · checked 2026-12-16 · -
