@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 323858 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 323866 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -50406,10 +50406,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-11-08 at $87
 
 ## 2008 Pokémon Bonds To the End of Time 1st Edition Japanese Growlithe #9
-`growlithe-japanese-bonds-to-end-of-time-1st-edition-9` · checked 2026-12-16 · -
+`growlithe-japanese-bonds-to-end-of-time-1st-edition-9` · checked 2026-12-17 · https://alt.xyz/itm/9d6730ed-cef9-49ce-85ee-7a8480ad6eb9/sold
 
-- **PSA 10**: 1 sale, newest 2026-09-29 at $250
-- **CGC 10**: 1 sale, newest 2026-10-14 at $50
+- **CGC 10**: 5 sales, newest 2026-12-06 at $19
+- **CGC 9.5**: 2 sales, newest 2026-07-18 at $17
+- **CGC 8**: 1 sale, newest 2023-12-10 at $5
+- **CGC Pristine 10**: 2 sales, newest 2026-06-04 at $62
 
 ## 2008 Pokémon Bonds To the End of Time 1st Edition Japanese Holo R Luxray Gl #29
 `luxray-gl-japanese-bonds-to-end-of-time-1st-edition-holo-29` · checked 2026-12-16 · https://alt.xyz/itm/674e146f-a023-499a-9164-8d92dd69b0c8/sold
