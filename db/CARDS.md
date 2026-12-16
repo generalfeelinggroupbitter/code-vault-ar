@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 323955 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 323998 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -50114,10 +50114,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 2 sales, newest 2026-12-14 at $169
 
 ## 2008 Intense Fight In the Destroyed Sky - Japanese Holo Drifloon #044
-`drifloon-japanese-intense-fight-in-destroyed-sky-holo-44` · checked 2026-12-16 · -
+`drifloon-japanese-intense-fight-in-destroyed-sky-holo-44` · checked 2026-12-17 · https://alt.xyz/itm/04084bd0-0c7f-4372-906a-c38ebc26c6e0/sold
 
-- **PSA 8**: 2 sales, newest 2026-10-18 at $113
+- **PSA 10**: 2 sales, newest 2025-06-30 at $400
+- **PSA 9**: 3 sales, newest 2026-03-24 at $185
+- **PSA 8**: 10 sales, newest 2026-10-18 at $235
+- **PSA 7**: 3 sales, newest 2025-01-02 at $20
+- **PSA 6**: 1 sale, newest 2023-06-13 at $40
 - **CGC 9**: 1 sale, newest 2026-10-14 at $203
+- **CGC 6**: 1 sale, newest 2025-10-19 at $11
+- **CGC 6.5**: 1 sale, newest 2026-11-15 at $18
 
 ## 2008 Intense Fight In the Destroyed Sky Japanese Holo 1st Edition Regigigas Lv X #80
 `regigigas-lv-x-japanese-intense-fight-in-destroyed-sky-1st-edition-holo-80` · checked 2026-12-16 · https://alt.xyz/itm/d71b8413-81da-48de-88ac-47684adb68fb/sold
@@ -57156,9 +57162,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 7 sales, newest 2026-04-25 at $100
 
 ## 2008 Pokémon Japanese Promo Shining Darkness Mothim-Holo #79
-`mothim-holo-japanese-promo-holo-79` · checked 2026-12-16 · -
+`mothim-holo-japanese-promo-holo-79` · checked 2026-12-17 · https://alt.xyz/itm/79190896-3539-451e-863f-fdeb95767df7/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-09 at $128
+- **PSA 10**: 16 sales, newest 2026-12-09 at $128
+- **PSA 9**: 7 sales, newest 2026-05-10 at $51
+- **PSA 7**: 2 sales, newest 2023-04-02 at $12
+- **PSA 6**: 2 sales, newest 2024-03-05 at $10
 
 ## 2008 Pokémon Japanese Promo Shohen Sunday Magazine Spiky-Eared Pichu #042DPtP
 `spiky-eared-pichu-japanese-promo-42` · checked 2026-12-16 · https://alt.xyz/itm/cd5b8e05-c64e-4258-8684-955529445dfd/sold

@@ -7400,3 +7400,5 @@ wailmer-great-encounters-reverse-holo-58 | ONEREAD-DONE | 2026-12-17 | replaced 
 misdreavus-stormfront-reverse-holo-68 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 22 from Alt; pop 6 grades
 registeel-legends-awakened-reverse-holo-39 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 16 grades
 tauros-legends-awakened-reverse-holo-74 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 25 from Alt; pop 9 grades
+drifloon-japanese-intense-fight-in-destroyed-sky-holo-44 | ONEREAD-DONE | 2026-12-17 | replaced 3 sales (last 12 months + Alt's span per grade) with 22 from Alt; pop 15 grades
+mothim-holo-japanese-promo-holo-79 | ONEREAD-DONE | 2026-12-17 | replaced 3 sales (last 12 months + Alt's span per grade) with 27 from Alt; pop 7 grades
