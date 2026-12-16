@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 322469 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 322538 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -55427,9 +55427,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-04-26 at $17
 
 ## 2008 Pokémon Galactics Conquest Unlimited Japanese Shaymin #14
-`shaymin-japanese-galactics-conquest-14` · checked 2026-12-16 · -
+`shaymin-japanese-galactics-conquest-14` · checked 2026-12-17 · https://alt.xyz/itm/eb21bc93-069d-4078-a01f-e889aeedfe92/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-21 at $305
+- **PSA 10**: 16 sales, newest 2026-11-21 at $305
+- **PSA 9**: 6 sales, newest 2026-04-25 at $45
+- **PSA 8**: 4 sales, newest 2024-04-27 at $9
+- **PSA 7**: 1 sale, newest 2026-08-09 at $18
+- **CGC 10**: 1 sale, newest 2024-06-20 at $17
+- **CGC 9**: 1 sale, newest 2025-04-06 at $13
+- **CGC Pristine 10**: 1 sale, newest 2024-07-14 at $42
 
 ## 2008 Pokémon Galactics Conquest Unlimited Japanese Shaymin Lv X #15
 `shaymin-lv-x-japanese-galactics-conquest-15` · checked 2026-12-16 · https://alt.xyz/itm/70ee7277-8f13-4b58-a80f-726e261f972f/sold
@@ -55766,11 +55772,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 1 sale, newest 2026-10-01 at $66
 
 ## 2008 Pokémon Intense Fight In the Destroyed Sky Japanese 1st Edition Mismagius #034
-`mismagius-japanese-intense-fight-in-destroyed-sky-1st-edition-34` · checked 2026-12-16 · -
+`mismagius-japanese-intense-fight-in-destroyed-sky-1st-edition-34` · checked 2026-12-17 · https://alt.xyz/itm/7af8ef8e-be99-4b7f-b002-f43ca5e994ad/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-10 at $305
-- **PSA 9**: 2 sales, newest 2026-10-12 at $66
-- **CGC 10**: 2 sales, newest 2026-11-06 at $76
+- **PSA 10**: 14 sales, newest 2026-12-10 at $305
+- **PSA 9**: 16 sales, newest 2026-11-29 at $39
+- **PSA 8**: 1 sale, newest 2025-10-13 at $19
+- **PSA 6**: 1 sale, newest 2025-05-13 at $17
+- **CGC 10**: 7 sales, newest 2026-11-06 at $76
+- **CGC 9**: 2 sales, newest 2026-05-11 at $41
+- **CGC 8**: 1 sale, newest 2026-10-14 at $18
+- **CGC 6.5**: 1 sale, newest 2026-11-11 at $12
+- **CGC 7.5**: 1 sale, newest 2024-05-07 at $1
+- **CGC Pristine 10**: 7 sales, newest 2026-11-19 at $104
 
 ## 2008 Pokémon Intense Fight In the Destroyed Sky Japanese 1st Edition Torterra #59
 `torterra-japanese-intense-fight-in-destroyed-sky-1st-edition-59` · checked 2026-12-16 · -
