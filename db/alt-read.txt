@@ -7183,3 +7183,5 @@ magnezone-lv-x-japanese-temple-of-anger-1st-edition | MACHINE-FAIL | 2026-12-16 
 ampharos-japanese-galactics-conquest-1st-edition-holo-36 | MACHINE-FAIL | 2026-12-16 | no exact match in Alt search; Alt showed: nothing
 glaceon-majestic-dawn-holo-5 | ONEREAD-DONE | 2026-12-16 | replaced 28 sales (last 12 months + Alt's span per grade) with 114 from Alt; pop 30 grades
 azelf-lv-x-japanese-temple-of-anger-1st-edition | ONEREAD-DONE | 2026-12-16 | replaced 16 sales (last 12 months + Alt's span per grade) with 69 from Alt; pop 21 grades
+azelf-japanese-temple-of-anger-1st-edition | ONEREAD-DONE | 2026-12-16 | replaced 3 sales (last 12 months + Alt's span per grade) with 69 from Alt; pop 21 grades
+bagon-stormfront-reverse-holo-53 | ONEREAD-DONE | 2026-12-16 | replaced 2 sales (last 12 months + Alt's span per grade) with 24 from Alt; pop 13 grades

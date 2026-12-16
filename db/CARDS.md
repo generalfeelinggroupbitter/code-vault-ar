@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 317511 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 317599 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -54103,10 +54103,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-13 at $900
 
 ## 2008 Pokémon Diamond and Pearl Stormfront Reverse Holo Bagon #53
-`bagon-stormfront-reverse-holo-53` · checked 2026-12-16 · -
+`bagon-stormfront-reverse-holo-53` · checked 2026-12-16 · https://alt.xyz/itm/de16572f-25e7-4804-ab6e-50d5c036f30a/sold
 
 - **PSA 9**: 1 sale, newest 2026-09-19 at $1,000
+- **PSA 8**: 2 sales, newest 2026-06-05 at $60
 - **PSA 7**: 1 sale, newest 2026-11-29 at $81
+- **CGC 10**: 6 sales, newest 2026-01-25 at $37
+- **CGC 9.5**: 3 sales, newest 2025-02-03 at $8
+- **CGC 9**: 4 sales, newest 2025-01-29 at $5
+- **CGC 8.5**: 6 sales, newest 2026-11-15 at $37
+- **CGC Authentic**: 1 sale, newest 2026-04-26 at $7
 
 ## 2008 Pokémon Diamond and Pearl Stormfront Reverse Holo Cherubi #56
 `cherubi-stormfront-reverse-holo-56` · checked 2026-12-16 · -
@@ -55488,10 +55494,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 2 sales, newest 2026-11-23 at $27
 
 ## 2008 Pokémon Japanese Diamond & Pearl Temple of Anger 1st Edition Azelf
-`azelf-japanese-temple-of-anger-1st-edition` · checked 2026-12-16 · -
+`azelf-japanese-temple-of-anger-1st-edition` · checked 2026-12-16 · https://alt.xyz/itm/5ab1d970-7961-43f6-9007-c7276265744e/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-14 at $316
-- **PSA 9**: 2 sales, newest 2026-10-09 at $321
+- **PSA 10**: 16 sales, newest 2026-12-13 at $906
+- **PSA 9**: 15 sales, newest 2026-12-06 at $119
+- **PSA 8**: 13 sales, newest 2026-11-09 at $78
+- **PSA 7**: 3 sales, newest 2026-04-26 at $29
+- **PSA 6**: 4 sales, newest 2026-05-18 at $30
+- **PSA 5**: 2 sales, newest 2026-08-05 at $60
+- **CGC 10**: 5 sales, newest 2026-09-29 at $250
+- **CGC 9.5**: 1 sale, newest 2026-07-13 at $60
+- **CGC 9**: 2 sales, newest 2026-01-20 at $55
+- **CGC 8.5**: 2 sales, newest 2026-09-21 at $43
+- **CGC 8**: 2 sales, newest 2026-03-24 at $35
+- **CGC 4**: 2 sales, newest 2026-09-15 at $31
+- **CGC 6.5**: 2 sales, newest 2026-12-06 at $31
 
 ## 2008 Pokémon Japanese Diamond & Pearl Temple of Anger 1st Edition Deoxys #445
 `deoxys-japanese-temple-of-anger-1st-edition-445` · checked 2026-12-16 · https://alt.xyz/itm/991de419-c11f-449f-8439-b49230b60f47/sold
