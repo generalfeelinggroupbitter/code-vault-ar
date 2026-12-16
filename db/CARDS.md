@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 321967 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 322015 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -49949,13 +49949,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **Factory Sealed**: 1 sale, newest 2026-11-28 at $173
 
 ## 2008 Diamond & Pearl Promos Japanese Collection Challenge: Trade Please Dp Event Lopunny #116
-`lopunny-japanese-promo-116` · checked 2026-12-16 · -
+`lopunny-japanese-promo-116` · checked 2026-12-17 · https://alt.xyz/itm/7ea12ec1-d430-4de3-a9ca-08d2f0f4f1bf/sold
 
-- **PSA 10**: 7 sales, newest 2026-10-25 at $335
-- **PSA 9**: 1 sale, newest 2026-11-01 at $120
-- **PSA 8**: 1 sale, newest 2026-09-29 at $57
-- **PSA 7**: 1 sale, newest 2026-11-11 at $60
+- **PSA 10**: 15 sales, newest 2026-10-25 at $335
+- **PSA 9**: 15 sales, newest 2026-11-01 at $120
+- **PSA 8**: 4 sales, newest 2026-09-29 at $57
+- **PSA 7**: 5 sales, newest 2026-11-11 at $60
+- **PSA 5**: 1 sale, newest 2025-05-05 at $6
+- **CGC 10**: 2 sales, newest 2026-04-12 at $67
 - **CGC 9.5**: 1 sale, newest 2026-11-08 at $81
+- **CGC 8.5**: 3 sales, newest 2026-10-11 at $26
+- **CGC 7.5**: 2 sales, newest 2026-05-31 at $23
+- **CGC Pristine 10**: 5 sales, newest 2026-11-01 at $168
 
 ## 2008 Diamond & Pearl Promos Japanese Cry From the Mysterious Temple of Anger Special Pack Gliscor #108
 `gliscor-japanese-promo-108` · checked 2026-12-16 · -
@@ -57093,9 +57098,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-04-13 at $40
 
 ## 2008 Pokémon Portuguese Diamond & Pearl Mysterious Treasures Tyranitar-Holo #17
-`tyranitar-holo-portuguese-mysterious-treasures-holo-17` · checked 2026-12-16 · -
+`tyranitar-holo-portuguese-mysterious-treasures-holo-17` · checked 2026-12-17 · https://alt.xyz/itm/74b8dc6e-c629-474b-a6a0-ac93e328fa15/sold
 
-- **PSA 9**: 3 sales, newest 2026-10-06 at $350
+- **PSA 9**: 6 sales, newest 2026-10-06 at $350
+- **PSA 8**: 2 sales, newest 2026-04-15 at $50
+- **PSA 7**: 1 sale, newest 2025-03-16 at $23
 
 ## 2008 Pokémon Promo 11th Movie Commemoration Set Japanese Holo Mamoswine #006
 `mamoswine-japanese-11th-movie-commemoration-set-promo-holo-6` · checked 2026-12-16 · -
