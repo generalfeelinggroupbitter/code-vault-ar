@@ -7582,3 +7582,5 @@ electivire-fb-lv-x-platinum-supreme-victors-holo-144 | ONEREAD-DONE | 2026-12-17
 honchkrow-g-platinum-reverse-holo-77 | ONEREAD-DONE | 2026-12-17 | replaced 3 sales (last 12 months + Alt's span per grade) with 11 from Alt; pop 11 grades
 staraptor-fb-platinum-supreme-victors-holo-11 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 55 from Alt; pop 19 grades
 rayquaza-c-lv-x-japanese-beat-of-frontier-holo-79 | ONEREAD-DONE | 2026-12-17 | replaced 5 sales (last 12 months + Alt's span per grade) with 30 from Alt; pop 18 grades
+slowking-japanese-legend-collection-1st-edition-holo-39 | ONEREAD-DONE | 2026-12-17 | replaced 27 sales (last 12 months + Alt's span per grade) with 82 from Alt; pop 27 grades
+blaziken-fb-platinum-supreme-victors-holo-2 | ONEREAD-DONE | 2026-12-17 | replaced 9 sales (last 12 months + Alt's span per grade) with 100 from Alt; pop 27 grades

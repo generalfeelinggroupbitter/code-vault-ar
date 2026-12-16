@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 331615 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 331761 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -59957,14 +59957,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-10-30 at $223
 
 ## 2009 Pokémon Legend Heartgold Collection Japanese 1st Edition Holo Slowking #39
-`slowking-japanese-legend-collection-1st-edition-holo-39` · checked 2026-12-16 · -
+`slowking-japanese-legend-collection-1st-edition-holo-39` · checked 2026-12-17 · https://alt.xyz/itm/a0fbe6dc-529f-4c00-a458-4ecb65a8cbcd/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-13 at $910
-- **PSA 9**: 7 sales, newest 2026-11-27 at $200
-- **CGC 10**: 1 sale, newest 2026-10-24 at $216
+- **PSA 9**: 16 sales, newest 2026-12-07 at $185
+- **PSA 8**: 13 sales, newest 2026-10-01 at $103
+- **PSA 7**: 9 sales, newest 2026-09-28 at $74
+- **PSA 6**: 1 sale, newest 2023-08-07 at $13
+- **PSA 1**: 1 sale, newest 2026-09-29 at $85
+- **CGC 10**: 5 sales, newest 2026-11-26 at $183
+- **CGC 9**: 4 sales, newest 2026-10-23 at $164
+- **CGC 8.5**: 1 sale, newest 2025-06-08 at $13
+- **CGC 8**: 2 sales, newest 2025-10-05 at $22
+- **CGC 7**: 1 sale, newest 2026-02-22 at $14
 - **BGS 10**: 1 sale, newest 2026-11-12 at $1,213
-- **BGS 9.5**: 1 sale, newest 2026-10-27 at $335
-- **BBlack Label 10**: 1 sale, newest 2026-12-09 at $11,700
+- **BGS 9.5**: 5 sales, newest 2026-10-27 at $335
+- **BGS Black Label 10**: 1 sale, newest 2026-12-09 at $11,700
+- **CGC 7.5**: 1 sale, newest 2025-05-18 at $10
+- **CGC Authentic**: 1 sale, newest 2026-11-01 at $60
+- **CGC Pristine 10**: 4 sales, newest 2026-12-11 at $455
 
 ## 2009 Pokémon Legend Heartgold Collection Japanese 1st Edition Reverse Holo Donphan #046
 `donphan-japanese-legend-collection-1st-edition-reverse-holo-46` · checked 2026-12-16 · -
@@ -61963,14 +61974,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 1 sale, newest 2024-08-14 at $120
 
 ## 2009 Pokémon Platinum Supreme Victors Holo Blaziken Fb #2
-`blaziken-fb-platinum-supreme-victors-holo-2` · checked 2026-12-16 · -
+`blaziken-fb-platinum-supreme-victors-holo-2` · checked 2026-12-17 · https://alt.xyz/itm/4bdd31d7-bfc9-446e-8fcc-fb90cfe496dd/sold
 
-- **PSA 10**: 1 sale, newest 2026-09-20 at $11,000
-- **PSA 9**: 4 sales, newest 2026-12-10 at $456
-- **PSA 8**: 1 sale, newest 2026-12-11 at $230
-- **PSA 7**: 1 sale, newest 2026-10-21 at $200
-- **CGC 9**: 1 sale, newest 2026-12-01 at $200
-- **CGC 8.5**: 1 sale, newest 2026-10-15 at $278
+- **PSA 10**: 13 sales, newest 2026-09-20 at $11,000
+- **PSA 9**: 15 sales, newest 2026-12-10 at $456
+- **PSA 8**: 16 sales, newest 2026-12-11 at $230
+- **PSA 7**: 15 sales, newest 2026-10-21 at $200
+- **PSA 6**: 8 sales, newest 2026-10-03 at $50
+- **PSA 5**: 4 sales, newest 2026-10-05 at $40
+- **PSA 1**: 1 sale, newest 2025-07-24 at $19
+- **CGC 9.5**: 2 sales, newest 2026-09-10 at $250
+- **CGC 9**: 11 sales, newest 2026-12-01 at $200
+- **CGC 8.5**: 3 sales, newest 2026-11-08 at $120
+- **CGC 8**: 5 sales, newest 2026-07-26 at $12
+- **BGS 8**: 1 sale, newest 2026-04-05 at $45
+- **CGC 6**: 2 sales, newest 2025-11-23 at $4
+- **CGC 7.5**: 2 sales, newest 2026-10-16 at $50
+- **PSA 8.5**: 1 sale, newest 2023-09-24 at $25
+- **SGC 7**: 1 sale, newest 2025-09-11 at $30
 
 ## 2009 Pokémon Platinum Supreme Victors Holo Blaziken Fb Lv X #142
 `blaziken-fb-lv-x-platinum-supreme-victors-holo-142` · checked 2026-12-17 · https://alt.xyz/itm/c9351a9e-17c3-404b-ab23-a743f97e5ba6/sold
