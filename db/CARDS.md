@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 314066 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 314127 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -52912,13 +52912,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-09-27 at $55
 
 ## 2008 Pokémon Diamond and Pearl Legends Awakened Reverse Holo Kyogre #32
-`kyogre-legends-awakened-reverse-holo-32` · checked 2026-12-16 · -
+`kyogre-legends-awakened-reverse-holo-32` · checked 2026-12-16 · https://alt.xyz/itm/18b5ee80-072a-404e-bf0f-34be13eac796/sold
 
-- **PSA 9**: 2 sales, newest 2026-11-01 at $1,470
-- **PSA 8**: 2 sales, newest 2026-11-03 at $400
+- **PSA 9**: 9 sales, newest 2026-11-01 at $1,470
+- **PSA 8**: 9 sales, newest 2026-11-03 at $400
+- **PSA 7**: 3 sales, newest 2025-09-28 at $20
+- **PSA 5**: 1 sale, newest 2024-01-05 at $15
+- **PSA 4**: 1 sale, newest 2022-09-25 at $13
+- **CGC 10**: 1 sale, newest 2025-07-29 at $212
 - **CGC 9**: 1 sale, newest 2026-12-06 at $169
 - **CGC 8.5**: 1 sale, newest 2026-09-27 at $162
 - **BGS 9**: 1 sale, newest 2026-10-18 at $430
+- **CGC 6**: 1 sale, newest 2024-02-28 at $12
+- **CGC 7.5**: 1 sale, newest 2026-02-07 at $30
+- **PSA 6.5**: 2 sales, newest 2026-07-14 at $31
 
 ## 2008 Pokémon Diamond and Pearl Legends Awakened Reverse Holo Mamoswine #9
 `mamoswine-legends-awakened-reverse-holo-9` · checked 2026-12-16 · -
@@ -53539,11 +53546,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2025-03-12 at $215
 
 ## 2008 Pokémon Diamond and Pearl Promo Japanese Card Exchange Holo Raichu #114DPP
-`raichu-japanese-promo-holo-114` · checked 2026-12-16 · -
+`raichu-japanese-promo-holo-114` · checked 2026-12-16 · https://alt.xyz/itm/3d43c04c-8181-429a-8a6c-618c971db60d/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-02 at $1,250
-- **PSA 9**: 7 sales, newest 2026-11-19 at $214
-- **PSA 8**: 4 sales, newest 2026-12-09 at $183
+- **PSA 10**: 15 sales, newest 2026-12-02 at $1,250
+- **PSA 9**: 16 sales, newest 2026-11-19 at $214
+- **PSA 8**: 8 sales, newest 2026-12-09 at $183
+- **CGC 10**: 5 sales, newest 2026-02-17 at $250
+- **CGC 9.5**: 2 sales, newest 2024-03-22 at $29
+- **CGC 9**: 4 sales, newest 2026-08-30 at $156
+- **BGS 9**: 1 sale, newest 2023-12-16 at $31
+- **CGC 7.5**: 1 sale, newest 2026-01-28 at $21
+- **PSA Authentic**: 2 sales, newest 2026-07-29 at $515
 
 ## 2008 Pokémon Diamond and Pearl Promo Japanese Cry From Mysterious/Temple of Anger Official Visual Book Heatran Lv.X #092DPP
 `heatran-lv-x-japanese-promo-92` · checked 2026-12-16 · -
