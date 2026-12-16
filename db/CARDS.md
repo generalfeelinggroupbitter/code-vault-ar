@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 321447 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 321492 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -50669,9 +50669,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-10-27 at $50
 
 ## 2008 Pokémon Bonds To the End of Time Unlimited Japanese Roserade Gl #7
-`roserade-gl-japanese-bonds-to-end-of-time-7` · checked 2026-12-16 · -
+`roserade-gl-japanese-bonds-to-end-of-time-7` · checked 2026-12-16 · https://alt.xyz/itm/218aac35-e825-47f0-ad5b-539d48417456/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-13 at $118
+- **PSA 10**: 10 sales, newest 2026-12-13 at $118
+- **PSA 9**: 2 sales, newest 2026-08-15 at $45
+- **CGC 9**: 1 sale, newest 2026-11-28 at $35
+- **CGC Pristine 10**: 1 sale, newest 2026-02-08 at $40
 
 ## 2008 Pokémon Bonds To the End of Time Unlimited Japanese Snorlax #70
 `snorlax-japanese-bonds-to-end-of-time-70` · checked 2026-12-16 · https://alt.xyz/itm/091798b5-308c-4052-804e-b1eb39500f66/sold
@@ -56368,10 +56371,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 2 sales, newest 2026-10-04 at $41
 
 ## 2008 Pokémon Japanese Galactic's Conquest Weavile G #61
-`weavile-g-japanese-galactics-conquest-61` · checked 2026-12-16 · -
+`weavile-g-japanese-galactics-conquest-61` · checked 2026-12-16 · https://alt.xyz/itm/309e2a03-023b-4564-bbc5-9cb40c6db0e6/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-18 at $400
-- **PSA 7**: 1 sale, newest 2026-12-05 at $55
+- **PSA 10**: 14 sales, newest 2026-11-18 at $400
+- **PSA 9**: 8 sales, newest 2026-04-05 at $37
+- **PSA 8**: 1 sale, newest 2024-06-22 at $10
+- **PSA 7**: 2 sales, newest 2026-12-05 at $55
+- **CGC 10**: 2 sales, newest 2026-09-06 at $58
+- **CGC 9.5**: 1 sale, newest 2025-05-04 at $16
+- **CGC 3.5**: 2 sales, newest 2026-10-12 at $10
+- **CGC 4**: 2 sales, newest 2026-10-12 at $10
+- **CGC 5.5**: 2 sales, newest 2026-10-17 at $12
+- **CGC 6**: 1 sale, newest 2026-08-02 at $7
+- **CGC 7.5**: 1 sale, newest 2026-08-02 at $11
 
 ## 2008 Pokémon Japanese Gallade Half Deck 1st Edition Mr. Mime 4 #5
 `mr-mime-4-japanese-gallade-half-deck-1st-edition-5` · checked 2026-12-16 · -
