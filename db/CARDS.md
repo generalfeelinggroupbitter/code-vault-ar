@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 319320 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 319414 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -50243,12 +50243,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-11-02 at $230
 
 ## 2008 Pokémon Bonds To the End of Time 1st Edition Japanese Arcanine #10
-`arcanine-japanese-bonds-to-end-of-time-1st-edition-10` · checked 2026-12-16 · -
+`arcanine-japanese-bonds-to-end-of-time-1st-edition-10` · checked 2026-12-16 · https://alt.xyz/itm/16155612-a47e-4a8c-bcfd-6abadd5ffe1a/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-05 at $488
-- **PSA 9**: 8 sales, newest 2026-12-14 at $71
-- **PSA 8**: 2 sales, newest 2026-09-27 at $62
-- **BGS 9**: 1 sale, newest 2026-10-25 at $113
+- **PSA 10**: 14 sales, newest 2026-12-05 at $488
+- **PSA 9**: 16 sales, newest 2026-12-14 at $71
+- **PSA 8**: 12 sales, newest 2026-09-27 at $62
+- **PSA 7**: 4 sales, newest 2026-09-14 at $41
+- **PSA 1**: 1 sale, newest 2026-04-21 at $105
+- **BGS 9.5**: 5 sales, newest 2026-07-26 at $125
+- **BGS 9**: 2 sales, newest 2026-10-25 at $113
+- **BGS 8.5**: 1 sale, newest 2024-03-17 at $20
 
 ## 2008 Pokémon Bonds To the End of Time 1st Edition Japanese Bastiodon Gl #67
 `bastiodon-gl-japanese-bonds-to-end-of-time-1st-edition-67` · checked 2026-12-16 · -
@@ -55491,10 +55495,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 2 sales, newest 2026-12-05 at $51
 
 ## 2008 Pokémon Japanese Bonds To the End of Time 1st Edition Lucario Gl #53
-`lucario-gl-japanese-bonds-to-end-of-time-1st-edition-53` · checked 2026-12-16 · -
+`lucario-gl-japanese-bonds-to-end-of-time-1st-edition-53` · checked 2026-12-16 · https://alt.xyz/itm/385f6d0c-a074-4bcf-b96a-4615e62d204f/sold
 
-- **PSA 10**: 6 sales, newest 2026-11-22 at $251
-- **PSA 9**: 2 sales, newest 2026-12-10 at $59
+- **PSA 10**: 15 sales, newest 2026-11-22 at $251
+- **PSA 9**: 16 sales, newest 2026-12-10 at $59
+- **PSA 8**: 13 sales, newest 2026-07-31 at $22
+- **PSA 7**: 3 sales, newest 2026-07-01 at $35
+- **PSA 5**: 1 sale, newest 2026-10-28 at $29
+- **CGC 10**: 4 sales, newest 2026-02-23 at $79
+- **CGC 9**: 6 sales, newest 2026-11-17 at $30
+- **CGC 8.5**: 1 sale, newest 2026-04-13 at $18
+- **CGC 8**: 3 sales, newest 2026-03-22 at $10
+- **BGS 10**: 1 sale, newest 2025-07-24 at $80
+- **BGS 9**: 2 sales, newest 2026-04-05 at $19
+- **CGC 6.5**: 1 sale, newest 2026-04-12 at $7
 
 ## 2008 Pokémon Japanese Bonds to the End of Time Alakazam Lv.X #42 Holo
 `alakazam-lv-x-japanese-bonds-end-of-time-holo-42` · checked 2026-12-05 · -
