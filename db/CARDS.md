@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 322757 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 322786 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -50443,9 +50443,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-24 at $204
 
 ## 2008 Pokémon Bonds To the End of Time 1st Edition Japanese Shellos East Sea #22
-`shellos-east-sea-japanese-bonds-to-end-of-time-1st-edition-22` · checked 2026-12-16 · -
+`shellos-east-sea-japanese-bonds-to-end-of-time-1st-edition-22` · checked 2026-12-17 · https://alt.xyz/itm/1448883f-5a20-4cfd-a8d0-7a6c6a8e1d9d/sold
 
 - **PSA 10**: 2 sales, newest 2026-11-06 at $300
+- **PSA 9**: 4 sales, newest 2026-10-18 at $36
+- **CGC 10**: 1 sale, newest 2026-03-22 at $11
+- **CGC 9**: 3 sales, newest 2026-03-13 at $15
 
 ## 2008 Pokémon Bonds To the End of Time 1st Edition Japanese Shiftry #58
 `shiftry-japanese-bonds-to-end-of-time-1st-edition-58` · checked 2026-12-17 · https://alt.xyz/itm/1d545870-562a-4e36-8c48-811ebb75119c/sold
@@ -53992,9 +53995,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2025-08-24 at $10
 
 ## 2008 Pokémon Diamond and Pearl Majestic Dawn Reverse Holo Hippowdon #21
-`hippowdon-majestic-dawn-reverse-holo-21` · checked 2026-12-16 · -
+`hippowdon-majestic-dawn-reverse-holo-21` · checked 2026-12-17 · https://alt.xyz/itm/ac758edd-f0d9-48c9-8639-c42d5e348f11/sold
 
-- **CGC 10**: 2 sales, newest 2026-12-09 at $300
+- **CGC 10**: 12 sales, newest 2026-12-09 at $300
+- **CGC 9.5**: 8 sales, newest 2026-07-08 at $30
+- **CGC 9**: 1 sale, newest 2026-07-18 at $25
+- **CGC 8.5**: 2 sales, newest 2025-02-13 at $7
 
 ## 2008 Pokémon Diamond and Pearl Majestic Dawn Reverse Holo Jolteon #23
 `jolteon-majestic-dawn-reverse-holo-23` · checked 2026-12-16 · https://alt.xyz/itm/f2cadc14-b2f5-4dce-9382-f4b899846b27/sold
