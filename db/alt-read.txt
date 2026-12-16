@@ -7253,3 +7253,5 @@ shaymin-lv-x-japanese-stormfront-1st-edition-holo-12 | MACHINE-FAIL | 2026-12-16
 gliscor-lv-x-japanese-heatran-vs-regigigas-deck-kit-1st-edition-holo | MACHINE-FAIL | 2026-12-16 | no exact match in Alt search; Alt showed: nothing
 gliscor-lv-x-heatran-vs-regigigas-deck-kit | MACHINE-FAIL | 2026-12-16 | no exact match in Alt search; Alt showed: 2008 Heatran Vs Regigigas Deck Kit - Dp5 Japanese 1st Edition - Holo Heatran Half Deck Gliscor Lv X / 2008 Pokemon Heatran Vs Regigigas Competition Deck Kit Japanese Holo Gliscor Lv X (listed twice)
 gardevoir-japanese-galactics-conquest-holo-45 | MACHINE-FAIL | 2026-12-16 | no exact match in Alt search; Alt showed: nothing
+gyarados-japanese-intense-fight-in-destroyed-sky-1st-edition-17 | ONEREAD-DONE | 2026-12-16 | replaced 7 sales (last 12 months + Alt's span per grade) with 50 from Alt; pop 21 grades
+giratina-japanese-vs-dialga-deck-kit-half-deck-1st-edition-holo-7 | ONEREAD-DONE | 2026-12-16 | replaced 10 sales (last 12 months + Alt's span per grade) with 58 from Alt; pop 23 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 319828 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 319919 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -55095,12 +55095,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 4 sales, newest 2026-10-25 at $138
 
 ## 2008 Pokémon Giratina Vs Dialga Deck Kit Giratina Half Deck Japanese 1st Edition Holo Giratina #007
-`giratina-japanese-vs-dialga-deck-kit-half-deck-1st-edition-holo-7` · checked 2026-12-16 · -
+`giratina-japanese-vs-dialga-deck-kit-half-deck-1st-edition-holo-7` · checked 2026-12-16 · https://alt.xyz/itm/cdda884c-bd71-473d-bf70-fdf39ace15fd/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-03 at $425
-- **PSA 9**: 1 sale, newest 2026-11-13 at $272
-- **PSA 8**: 2 sales, newest 2026-10-30 at $142
-- **CGC 9**: 1 sale, newest 2026-09-28 at $57
+- **PSA 10**: 16 sales, newest 2026-11-28 at $700
+- **PSA 9**: 15 sales, newest 2026-11-13 at $56
+- **PSA 8**: 10 sales, newest 2026-11-16 at $55
+- **PSA 7**: 4 sales, newest 2026-04-07 at $30
+- **PSA 6**: 5 sales, newest 2026-04-07 at $25
+- **PSA 5**: 1 sale, newest 2024-07-27 at $15
+- **PSA 2**: 1 sale, newest 2026-09-24 at $46
+- **CGC 10**: 3 sales, newest 2026-11-22 at $72
+- **CGC 8.5**: 2 sales, newest 2026-03-24 at $17
+- **CGC 8**: 1 sale, newest 2025-07-13 at $14
 
 ## 2008 Pokémon Giratina Vs Dialga Japanese Dialga Half Deck 1st Edition Magnezone #003
 `magnezone-japanese-giratina-vs-dialga-1st-edition-3` · checked 2026-12-16 · -
@@ -55180,11 +55186,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 7 sales, newest 2026-11-09 at $255
 
 ## 2008 Pokémon Intense Fight In the Destroyed Sky 1st Edition Japanese Gyarados #17
-`gyarados-japanese-intense-fight-in-destroyed-sky-1st-edition-17` · checked 2026-12-16 · -
+`gyarados-japanese-intense-fight-in-destroyed-sky-1st-edition-17` · checked 2026-12-16 · https://alt.xyz/itm/49edcbc4-e5f0-4940-8ce0-5516c57cd09f/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-22 at $331
-- **PSA 9**: 2 sales, newest 2026-10-11 at $74
+- **PSA 10**: 15 sales, newest 2026-11-22 at $331
+- **PSA 9**: 16 sales, newest 2026-10-11 at $74
+- **PSA 8**: 1 sale, newest 2026-12-12 at $45
+- **PSA 7**: 1 sale, newest 2025-11-28 at $24
 - **CGC 10**: 1 sale, newest 2026-11-23 at $161
+- **CGC 9**: 2 sales, newest 2025-01-19 at $26
+- **CGC 8.5**: 3 sales, newest 2026-06-07 at $42
+- **BGS 9.5**: 1 sale, newest 2023-12-12 at $24
+- **BGS 9**: 1 sale, newest 2024-12-01 at $30
+- **BGS 8.5**: 4 sales, newest 2025-04-13 at $23
+- **CGC Authentic**: 3 sales, newest 2026-05-03 at $10
+- **CGC Pristine 10**: 2 sales, newest 2026-09-22 at $300
 
 ## 2008 Pokémon Intense Fight In the Destroyed Sky 1st Edition Japanese Haunter #31
 `haunter-japanese-intense-fight-in-destroyed-sky-1st-edition-31` · checked 2026-12-16 · -
