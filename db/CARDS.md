@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 318324 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 318401 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -51661,15 +51661,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 2 sales, newest 2026-11-01 at $86
 
 ## 2008 Pokémon Diamond & Pearl Stormfront Reverse Foil Gyarados #19
-`gyarados-stormfront-reverse-holo-19` · checked 2026-12-16 · -
+`gyarados-stormfront-reverse-holo-19` · checked 2026-12-16 · https://alt.xyz/itm/b9b2d3bd-b59c-44cd-a370-4aaac4ba33c6/sold
 
-- **PSA 8**: 3 sales, newest 2026-12-04 at $305
-- **PSA 7**: 1 sale, newest 2026-10-07 at $254
-- **PSA 6**: 3 sales, newest 2026-12-07 at $91
+- **PSA 10**: 1 sale, newest 2021-05-30 at $650
+- **PSA 9**: 11 sales, newest 2026-08-17 at $700
+- **PSA 8**: 14 sales, newest 2026-12-04 at $305
+- **PSA 7**: 3 sales, newest 2026-10-07 at $254
+- **PSA 6**: 5 sales, newest 2026-12-07 at $91
 - **PSA 5**: 1 sale, newest 2026-10-13 at $140
-- **CGC 9.5**: 1 sale, newest 2026-10-14 at $650
-- **CGC 8.5**: 1 sale, newest 2026-10-25 at $399
+- **PSA 4**: 1 sale, newest 2026-04-27 at $40
+- **CGC 10**: 1 sale, newest 2025-05-01 at $225
+- **CGC 9.5**: 2 sales, newest 2026-10-14 at $650
+- **CGC 9**: 3 sales, newest 2026-04-27 at $150
+- **CGC 8.5**: 4 sales, newest 2026-10-25 at $399
+- **CGC 8**: 1 sale, newest 2026-05-24 at $42
 - **BGS 6.5**: 1 sale, newest 2026-12-04 at $56
+- **CGC 5**: 1 sale, newest 2026-11-15 at $37
+- **CGC Authentic**: 1 sale, newest 2025-11-16 at $16
+- **PSA Authentic**: 3 sales, newest 2024-09-08 at $222
 
 ## 2008 Pokémon Diamond & Pearl Stormfront Reverse Scyther #49
 `scyther-stormfront-reverse-holo-49` · checked 2026-12-16 · -
@@ -56515,10 +56524,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 2 sales, newest 2026-10-30 at $170
 
 ## 2008 Pokémon Stormfront Japanese 1st Edition Holo Raichu #25
-`raichu-japanese-stormfront-1st-edition-holo-25` · checked 2026-12-16 · -
+`raichu-japanese-stormfront-1st-edition-holo-25` · checked 2026-12-16 · https://alt.xyz/itm/64d0cea0-0473-4091-a716-60e76f559004/sold
 
-- **PSA 10**: 12 sales, newest 2026-12-09 at $400
-- **PSA 9**: 10 sales, newest 2026-12-09 at $134
+- **PSA 10**: 14 sales, newest 2026-12-09 at $400
+- **PSA 9**: 16 sales, newest 2026-12-09 at $134
+- **PSA 8**: 3 sales, newest 2026-07-12 at $43
+- **PSA 7**: 7 sales, newest 2026-11-15 at $29
+- **PSA 6**: 1 sale, newest 2024-09-15 at $10
+- **CGC 10**: 7 sales, newest 2026-09-12 at $101
+- **CGC 9.5**: 1 sale, newest 2026-03-04 at $49
+- **CGC 9**: 1 sale, newest 2024-12-10 at $20
+- **CGC 8.5**: 1 sale, newest 2026-11-08 at $23
+- **CGC 8**: 1 sale, newest 2026-04-05 at $22
+- **BGS 9.5**: 1 sale, newest 2025-10-06 at $36
+- **BGS 9**: 1 sale, newest 2025-07-23 at $35
+- **CGC 5**: 1 sale, newest 2026-05-03 at $4
+- **CGC 6.5**: 1 sale, newest 2026-10-05 at $33
+- **CGC 7.5**: 1 sale, newest 2026-09-27 at $20
 
 ## 2008 Pokémon Stormfront Japanese 1st Edition Holo Voltorb #028
 `voltorb-japanese-stormfront-1st-edition-holo-28` · checked 2026-12-16 · https://alt.xyz/itm/ccc20bee-ac56-4ede-a661-87ef57c080a9/sold

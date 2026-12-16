@@ -7205,3 +7205,5 @@ vulpix-japanese-galactics-conquest-1st-edition-17 | ONEREAD-DONE | 2026-12-16 | 
 manaphy-japanese-players-club-promo-holo-4 | ONEREAD-DONE | 2026-12-16 | replaced 28 sales (last 12 months + Alt's span per grade) with 113 from Alt; pop 22 grades
 regirock-legends-awakened-reverse-holo-38 | ONEREAD-DONE | 2026-12-16 | replaced 3 sales (last 12 months + Alt's span per grade) with 18 from Alt; pop 17 grades
 empoleon-stormfront-reverse-holo-2 | ONEREAD-DONE | 2026-12-16 | replaced 2 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 16 grades
+raichu-japanese-stormfront-1st-edition-holo-25 | ONEREAD-DONE | 2026-12-16 | replaced 22 sales (last 12 months + Alt's span per grade) with 57 from Alt; pop 21 grades
+gyarados-stormfront-reverse-holo-19 | ONEREAD-DONE | 2026-12-16 | replaced 11 sales (last 12 months + Alt's span per grade) with 53 from Alt; pop 26 grades
