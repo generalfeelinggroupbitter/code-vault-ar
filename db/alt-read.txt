@@ -7255,3 +7255,5 @@ gliscor-lv-x-heatran-vs-regigigas-deck-kit | MACHINE-FAIL | 2026-12-16 | no exac
 gardevoir-japanese-galactics-conquest-holo-45 | MACHINE-FAIL | 2026-12-16 | no exact match in Alt search; Alt showed: nothing
 gyarados-japanese-intense-fight-in-destroyed-sky-1st-edition-17 | ONEREAD-DONE | 2026-12-16 | replaced 7 sales (last 12 months + Alt's span per grade) with 50 from Alt; pop 21 grades
 giratina-japanese-vs-dialga-deck-kit-half-deck-1st-edition-holo-7 | ONEREAD-DONE | 2026-12-16 | replaced 10 sales (last 12 months + Alt's span per grade) with 58 from Alt; pop 23 grades
+monferno-majestic-dawn-reverse-holo-41 | ONEREAD-DONE | 2026-12-16 | replaced 3 sales (last 12 months + Alt's span per grade) with 11 from Alt; pop 14 grades
+empoleon-japanese-intense-fight-in-destroyed-sky-1st-edition-70 | ONEREAD-DONE | 2026-12-16 | replaced 8 sales (last 12 months + Alt's span per grade) with 58 from Alt; pop 25 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 319919 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 319977 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -53811,10 +53811,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8**: 1 sale, newest 2026-11-19 at $70
 
 ## 2008 Pokémon Diamond and Pearl Majestic Dawn Reverse Holo Monferno #41
-`monferno-majestic-dawn-reverse-holo-41` · checked 2026-12-16 · -
+`monferno-majestic-dawn-reverse-holo-41` · checked 2026-12-16 · https://alt.xyz/itm/0cba9460-36f8-4e3f-bd68-415b73850e56/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-11 at $600
-- **CGC 10**: 2 sales, newest 2026-11-09 at $293
+- **PSA 9**: 3 sales, newest 2026-10-11 at $600
+- **PSA 8**: 3 sales, newest 2026-08-31 at $30
+- **CGC 10**: 3 sales, newest 2026-11-09 at $293
+- **CGC 9**: 1 sale, newest 2026-04-12 at $2
+- **CGC 8**: 1 sale, newest 2026-09-27 at $18
 
 ## 2008 Pokémon Diamond and Pearl Majestic Dawn Reverse Holo Munchlax #68
 `munchlax-majestic-dawn-reverse-holo-68` · checked 2026-12-16 · -
@@ -55243,10 +55246,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-12-05 at $178
 
 ## 2008 Pokémon Intense Fight In the Destroyed Sky Japanese 1st Edition Empoleon #70
-`empoleon-japanese-intense-fight-in-destroyed-sky-1st-edition-70` · checked 2026-12-16 · -
+`empoleon-japanese-intense-fight-in-destroyed-sky-1st-edition-70` · checked 2026-12-16 · https://alt.xyz/itm/39e53d27-41ea-4c69-a6e2-70b4f6d13013/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-09 at $252
-- **PSA 9**: 1 sale, newest 2026-11-24 at $51
+- **PSA 10**: 16 sales, newest 2026-12-09 at $252
+- **PSA 9**: 16 sales, newest 2026-11-29 at $47
+- **PSA 8**: 2 sales, newest 2026-04-21 at $22
+- **PSA 6**: 1 sale, newest 2026-08-08 at $13
+- **CGC 10**: 2 sales, newest 2025-09-15 at $70
+- **CGC 9**: 3 sales, newest 2026-10-06 at $18
+- **CGC 8**: 1 sale, newest 2026-01-20 at $21
+- **BGS 9.5**: 1 sale, newest 2025-03-30 at $15
+- **CGC 3**: 2 sales, newest 2026-10-05 at $10
+- **CGC 4.5**: 2 sales, newest 2026-09-27 at $10
+- **CGC 5**: 2 sales, newest 2026-10-02 at $10
+- **CGC 5.5**: 2 sales, newest 2026-09-25 at $10
+- **CGC 7.5**: 2 sales, newest 2026-09-28 at $16
+- **CGC Pristine 10**: 6 sales, newest 2026-12-04 at $106
 
 ## 2008 Pokémon Intense Fight In the Destroyed Sky Japanese 1st Edition Holo Charizard #092
 `charizard-japanese-intense-fight-in-destroyed-sky-1st-edition-holo-92` · checked 2026-12-16 · https://alt.xyz/itm/4fd5731b-3750-4524-b7b7-037d54fa7b4d/sold
