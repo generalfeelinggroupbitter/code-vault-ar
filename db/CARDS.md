@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 323866 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 323918 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -53027,9 +53027,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-12-06 at $55
 
 ## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Wailmer #58
-`wailmer-great-encounters-reverse-holo-58` · checked 2026-12-16 · -
+`wailmer-great-encounters-reverse-holo-58` · checked 2026-12-17 · https://alt.xyz/itm/280a605b-982b-4e85-9e08-84fb0c5959b4/sold
 
-- **CGC 10**: 2 sales, newest 2026-12-11 at $250
+- **PSA 10**: 1 sale, newest 2024-04-25 at $178
+- **PSA 9**: 4 sales, newest 2026-04-17 at $93
+- **CGC 10**: 16 sales, newest 2026-12-11 at $250
+- **CGC 9.5**: 4 sales, newest 2025-08-17 at $13
+- **CGC 9**: 2 sales, newest 2025-03-16 at $14
+- **CGC 8.5**: 3 sales, newest 2025-03-19 at $9
+- **BGS 9.5**: 4 sales, newest 2025-10-26 at $100
 
 ## 2008 Pokémon Diamond and Pearl Heatran Vs Regigigas Competition Deck Kit Japanese Holo Mewtwo Lv X
 `mewtwo-lv-x-japanese-heatran-vs-regigigas-competition-deck-kit-holo` · checked 2026-12-16 · -
@@ -57808,10 +57814,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-06-07 at $17
 
 ## 2008 Stormfront English Reverse Holo Misdreavus #68
-`misdreavus-stormfront-reverse-holo-68` · checked 2026-12-16 · -
+`misdreavus-stormfront-reverse-holo-68` · checked 2026-12-17 · https://alt.xyz/itm/0ad516b1-dabd-4356-a3ec-cf2e8949ad3e/sold
 
-- **CGC 10**: 1 sale, newest 2026-10-08 at $249
-- **CGC 9.5**: 1 sale, newest 2026-10-09 at $65
+- **CGC 10**: 2 sales, newest 2026-10-08 at $249
+- **CGC 9.5**: 7 sales, newest 2026-10-09 at $65
+- **CGC 9**: 10 sales, newest 2026-12-10 at $50
+- **CGC 8.5**: 2 sales, newest 2024-11-25 at $7
+- **CGC 8**: 1 sale, newest 2025-01-23 at $4
 
 ## 2008 Temple of Anger - Dp5 Japanese Holo 1st Edition Deoxys Normal Forme
 `deoxys-normal-forme-japanese-temple-of-anger-1st-edition-holo` · checked 2026-12-16 · -

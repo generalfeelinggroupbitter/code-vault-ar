@@ -7396,3 +7396,5 @@ gliscor-legends-awakened-holo-5 | ONEREAD-DONE | 2026-12-17 | replaced 4 sales (
 glaceon-majestic-dawn-reverse-holo-20 | ONEREAD-DONE | 2026-12-17 | replaced 6 sales (last 12 months + Alt's span per grade) with 42 from Alt; pop 20 grades
 icy-skys-shaymin-japanese-11th-movie-commemoration-promo-holo-1 | ONEREAD-DONE | 2026-12-17 | replaced 27 sales (last 12 months + Alt's span per grade) with 109 from Alt; pop 32 grades
 growlithe-japanese-bonds-to-end-of-time-1st-edition-9 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 10 from Alt; pop 7 grades
+wailmer-great-encounters-reverse-holo-58 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 34 from Alt; pop 12 grades
+misdreavus-stormfront-reverse-holo-68 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 22 from Alt; pop 6 grades
