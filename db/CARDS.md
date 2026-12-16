@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 321101 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 321121 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -49830,9 +49830,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-11-23 at $3,960
 
 ## 2008 Attack Pokémon Kids 8 (2008) - Japanese Pikachu Volt Tackle #006
-`pikachu-volt-tackle-japanese-attack-kids-8-2008-6` · checked 2026-12-16 · -
+`pikachu-volt-tackle-japanese-attack-kids-8-2008-6` · checked 2026-12-16 · https://alt.xyz/itm/ed7102b3-3ba9-46c4-815f-9a6ce346d431/sold
 
-- **CGC 10**: 2 sales, newest 2026-11-29 at $456
+- **CGC 10**: 4 sales, newest 2026-11-29 at $456
+- **CGC 9**: 1 sale, newest 2026-08-02 at $132
+- **CGC 8.5**: 1 sale, newest 2026-06-14 at $84
+- **CGC 8**: 1 sale, newest 2025-11-02 at $8
+- **CGC 5.5**: 1 sale, newest 2026-08-02 at $39
+- **CGC 6**: 1 sale, newest 2026-05-24 at $13
+- **CGC 7.5**: 2 sales, newest 2026-07-19 at $16
 
 ## 2008 Bandai Kids Cards (2008 Copyright) Japanese Umbroen #207
 `umbroen-japanese-bandai-kids-cards-2008-copyright-207` · checked 2026-12-16 · -
@@ -56479,10 +56485,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2024-08-16 at $9
 
 ## 2008 Pokémon Japanese Pikachu Half Deck Raichu #5
-`raichu-japanese-pikachu-half-deck-5` · checked 2026-12-16 · -
+`raichu-japanese-pikachu-half-deck-5` · checked 2026-12-16 · https://alt.xyz/itm/eb610f59-5ae0-4338-8ea0-d33cfb522d74/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-18 at $456
-- **PSA 9**: 1 sale, newest 2026-10-20 at $214
+- **PSA 10**: 10 sales, newest 2026-10-18 at $456
+- **PSA 9**: 4 sales, newest 2026-10-20 at $214
 
 ## 2008 Pokémon Japanese Piplup Half Deck Piplup #5
 `piplup-japanese-half-deck-5` · checked 2026-12-16 · https://alt.xyz/itm/3010cfa8-24e6-4557-a3e8-4b227b9c119e/sold

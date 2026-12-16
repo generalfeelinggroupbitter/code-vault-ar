@@ -7293,3 +7293,5 @@ piplup-japanese-11th-movie-commemoration-promo-holo-2 | ONEREAD-DONE | 2026-12-1
 spiritomb-japanese-cry-from-mysterious-1st-edition-holo-501 | ONEREAD-DONE | 2026-12-16 | replaced 2 sales (last 12 months + Alt's span per grade) with 47 from Alt; pop 18 grades
 torchic-japanese-galactics-conquest-1st-edition-20 | ONEREAD-DONE | 2026-12-16 | replaced 5 sales (last 12 months + Alt's span per grade) with 27 from Alt; pop 12 grades
 kyogre-japanese-cry-from-mysterious-1st-edition-440 | ONEREAD-DONE | 2026-12-16 | replaced 3 sales (last 12 months + Alt's span per grade) with 17 from Alt; pop 6 grades
+pikachu-volt-tackle-japanese-attack-kids-8-2008-6 | ONEREAD-DONE | 2026-12-16 | replaced 2 sales (last 12 months + Alt's span per grade) with 11 from Alt; pop 9 grades
+raichu-japanese-pikachu-half-deck-5 | ONEREAD-DONE | 2026-12-16 | replaced 3 sales (last 12 months + Alt's span per grade) with 14 from Alt; pop 5 grades
