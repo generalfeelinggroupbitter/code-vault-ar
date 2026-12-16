@@ -6995,3 +6995,5 @@ flying-pikachu-japanese-bonds-to-end-of-time-1st-edition-90 | ONEREAD-DONE | 202
 phione-majestic-dawn-holo-12 | ONEREAD-DONE | 2026-12-16 | replaced 11 sales (last 12 months + Alt's span per grade) with 60 from Alt; pop 20 grades
 rayquaza-legends-awakened-holo-14 | ONEREAD-DONE | 2026-12-16 | replaced 84 sales (last 12 months + Alt's span per grade) with 154 from Alt; pop 33 grades
 swampert-great-encounters-reverse-holo-9 | ONEREAD-DONE | 2026-12-16 | replaced 8 sales (last 12 months + Alt's span per grade) with 43 from Alt; pop 18 grades
+heatran-legends-awakened-holo-6 | ONEREAD-DONE | 2026-12-16 | replaced 8 sales (last 12 months + Alt's span per grade) with 63 from Alt; pop 22 grades
+mewtwo-majestic-dawn-reverse-holo-9 | ONEREAD-DONE | 2026-12-16 | replaced 6 sales (last 12 months + Alt's span per grade) with 65 from Alt; pop 24 grades

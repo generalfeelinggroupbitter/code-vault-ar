@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 310464 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 310578 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -52365,14 +52365,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-10-08 at $250
 
 ## 2008 Pokémon Diamond and Pearl Legends Awakened Holo Heatran #6
-`heatran-legends-awakened-holo-6` · checked 2026-12-16 · -
+`heatran-legends-awakened-holo-6` · checked 2026-12-16 · https://alt.xyz/itm/3e548e87-7585-4293-97c2-c5225dbf8157/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-01 at $20,400
-- **PSA 9**: 2 sales, newest 2026-10-25 at $840
-- **PSA 8**: 1 sale, newest 2026-10-20 at $395
-- **CGC 9**: 1 sale, newest 2026-11-19 at $66
-- **BGS 9.5**: 2 sales, newest 2026-11-25 at $610
-- **PSA 8.5**: 1 sale, newest 2026-10-01 at $499
+- **PSA 10**: 3 sales, newest 2026-11-01 at $20,400
+- **PSA 9**: 15 sales, newest 2026-10-25 at $840
+- **PSA 8**: 14 sales, newest 2026-10-20 at $395
+- **PSA 7**: 4 sales, newest 2026-09-07 at $17
+- **PSA 6**: 3 sales, newest 2026-04-26 at $16
+- **PSA 5**: 2 sales, newest 2026-04-02 at $14
+- **PSA 4**: 1 sale, newest 2022-07-03 at $12
+- **CGC 9.5**: 1 sale, newest 2024-09-17 at $10
+- **CGC 9**: 6 sales, newest 2026-11-19 at $66
+- **CGC 8.5**: 4 sales, newest 2026-10-07 at $30
+- **CGC 8**: 1 sale, newest 2025-04-23 at $11
+- **CGC 7**: 1 sale, newest 2024-08-14 at $6
+- **BGS 9.5**: 3 sales, newest 2026-11-25 at $610
+- **CGC 6**: 1 sale, newest 2026-10-25 at $18
+- **CGC 7.5**: 1 sale, newest 2026-08-03 at $17
+- **PSA 8.5**: 3 sales, newest 2026-10-01 at $499
 
 ## 2008 Pokémon Diamond and Pearl Legends Awakened Holo Kingdra #7
 `kingdra-legends-awakened-holo-7` · checked 2026-12-16 · -
@@ -53073,11 +53083,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 1 sale, newest 2026-10-31 at $100
 
 ## 2008 Pokémon Diamond and Pearl Majestic Dawn Reverse Holo Mewtwo #9
-`mewtwo-majestic-dawn-reverse-holo-9` · checked 2026-12-16 · -
+`mewtwo-majestic-dawn-reverse-holo-9` · checked 2026-12-16 · https://alt.xyz/itm/3da2e280-28bf-4eda-9a0b-6d16dd8e8af5/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-13 at $19,800
-- **PSA 7**: 3 sales, newest 2026-11-29 at $300
-- **CGC 9**: 1 sale, newest 2026-09-21 at $275
+- **PSA 10**: 2 sales, newest 2026-11-15 at $16,852
+- **PSA 9**: 13 sales, newest 2026-07-27 at $710
+- **PSA 8**: 15 sales, newest 2026-08-26 at $225
+- **PSA 7**: 11 sales, newest 2026-11-29 at $300
+- **PSA 6**: 4 sales, newest 2024-01-09 at $30
+- **PSA 5**: 2 sales, newest 2025-07-19 at $30
+- **PSA 4**: 1 sale, newest 2026-03-25 at $28
+- **PSA 3**: 1 sale, newest 2025-01-16 at $8
+- **CGC 9**: 8 sales, newest 2026-09-21 at $275
+- **CGC 8.5**: 2 sales, newest 2026-03-13 at $95
+- **CGC 8**: 1 sale, newest 2024-10-21 at $21
+- **CGC 4.5**: 1 sale, newest 2026-04-26 at $6
+- **CGC 6**: 2 sales, newest 2026-05-16 at $41
+- **CGC Authentic**: 2 sales, newest 2026-09-12 at $102
 
 ## 2008 Pokémon Diamond and Pearl Majestic Dawn Reverse Holo Moltres #10
 `moltres-majestic-dawn-reverse-holo-10` · checked 2026-12-16 · -
