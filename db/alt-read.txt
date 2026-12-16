@@ -7279,3 +7279,5 @@ politoed-japanese-cry-from-mysterious-holo | ONEREAD-DONE | 2026-12-16 | replace
 moltres-japanese-chimchar-half-deck-2 | ONEREAD-DONE | 2026-12-16 | replaced 3 sales (last 12 months + Alt's span per grade) with 14 from Alt; pop 3 grades
 shellos-japanese-promo-84 | ONEREAD-DONE | 2026-12-16 | replaced 3 sales (last 12 months + Alt's span per grade) with 12 from Alt; pop 10 grades
 infernape-japanese-intense-fight-in-destroyed-sky-60 | ONEREAD-DONE | 2026-12-16 | replaced 4 sales (last 12 months + Alt's span per grade) with 38 from Alt; pop 24 grades
+combee-japanese-meiji-chocolate-promo-81 | ONEREAD-DONE | 2026-12-16 | replaced 2 sales (last 12 months + Alt's span per grade) with 12 from Alt; pop 13 grades
+politoed-japanese-cry-from-mysterious-1st-edition-holo-68 | ONEREAD-DONE | 2026-12-16 | replaced 8 sales (last 12 months + Alt's span per grade) with 36 from Alt; pop 6 grades

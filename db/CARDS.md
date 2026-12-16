@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 320625 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 320663 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -50674,10 +50674,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-10-14 at $1,200
 
 ## 2008 Pokémon Cry From the Mysterious Japanese Holo 1st Edition Politoed #068
-`politoed-japanese-cry-from-mysterious-1st-edition-holo-68` · checked 2026-12-16 · -
+`politoed-japanese-cry-from-mysterious-1st-edition-holo-68` · checked 2026-12-16 · https://alt.xyz/itm/445fde8b-af7e-4031-87b1-e9f1729807e8/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-19 at $432
-- **PSA 9**: 5 sales, newest 2026-12-12 at $120
+- **PSA 10**: 16 sales, newest 2026-11-19 at $432
+- **PSA 9**: 16 sales, newest 2026-12-12 at $120
+- **PSA 8**: 3 sales, newest 2026-08-23 at $16
+- **PSA 7**: 1 sale, newest 2025-12-10 at $23
 
 ## 2008 Pokémon Cry From the Mysterious Japanese Holo Dragonite #180
 `dragonite-japanese-cry-from-mysterious-holo-180` · checked 2026-12-16 · https://alt.xyz/itm/4b3022f7-2131-4232-b353-823eb3b49958/sold
@@ -54087,9 +54089,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2025-09-22 at $910
 
 ## 2008 Pokémon Diamond and Pearl Promo Meiji Chocolate Japanese Combee #081DPP
-`combee-japanese-meiji-chocolate-promo-81` · checked 2026-12-16 · -
+`combee-japanese-meiji-chocolate-promo-81` · checked 2026-12-16 · https://alt.xyz/itm/2641c923-0380-4c0a-95a8-800d94adda3d/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-05 at $182
+- **PSA 10**: 3 sales, newest 2026-12-05 at $182
+- **PSA 9**: 4 sales, newest 2026-11-26 at $26
+- **PSA 8**: 3 sales, newest 2026-01-29 at $5
+- **PSA 4**: 1 sale, newest 2026-07-07 at $14
+- **CGC 7.5**: 1 sale, newest 2026-11-15 at $11
 
 ## 2008 Pokémon Diamond and Pearl Promo Premium Box Darkrai #DP24
 `darkrai-promo-dp24` · checked 2026-12-16 · -
