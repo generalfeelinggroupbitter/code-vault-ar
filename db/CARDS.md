@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 318157 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 318295 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -54625,11 +54625,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-01-11 at $87
 
 ## 2008 Pokémon Galactics Conquest 1st Edition Japanese Vulpix #17
-`vulpix-japanese-galactics-conquest-1st-edition-17` · checked 2026-12-16 · -
+`vulpix-japanese-galactics-conquest-1st-edition-17` · checked 2026-12-16 · https://alt.xyz/itm/90a2019b-0273-44c3-9d95-69d60003a5e3/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-18 at $889
-- **PSA 8**: 1 sale, newest 2026-10-07 at $255
-- **PSA 7**: 1 sale, newest 2026-11-01 at $140
+- **PSA 10**: 14 sales, newest 2026-07-29 at $1,850
+- **PSA 9**: 15 sales, newest 2026-10-18 at $889
+- **PSA 8**: 14 sales, newest 2026-10-07 at $255
+- **PSA 7**: 5 sales, newest 2026-11-01 at $140
+- **CGC 10**: 1 sale, newest 2025-11-30 at $204
+- **CGC 9**: 1 sale, newest 2025-09-07 at $49
+- **CGC 8.5**: 1 sale, newest 2026-04-10 at $55
+- **CGC 8**: 1 sale, newest 2024-10-13 at $32
+- **CGC 7**: 2 sales, newest 2026-10-04 at $37
+- **BGS 7.5**: 1 sale, newest 2024-09-16 at $15
+- **CGC 6**: 1 sale, newest 2025-07-31 at $14
 
 ## 2008 Pokémon Galactics Conquest Japanese 1st Edition Holo Blastoise #25
 `blastoise-japanese-galactics-conquest-1st-edition-holo-25` · checked 2026-12-16 · https://alt.xyz/itm/5eadf733-6ba2-4f10-b1b6-59b6014f0d18/sold
@@ -56281,13 +56289,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 1 sale, newest 2026-09-22 at $54
 
 ## 2008 Pokémon Players Club Promos Japanese Fan Club 3000 Points Holo Manaphy #004
-`manaphy-japanese-players-club-promo-holo-4` · checked 2026-12-16 · -
+`manaphy-japanese-players-club-promo-holo-4` · checked 2026-12-16 · https://alt.xyz/itm/81076782-cd1a-45d3-8f59-e1d2cb5f4e3f/sold
 
-- **PSA 10**: 15 sales, newest 2026-12-12 at $383
-- **PSA 9**: 7 sales, newest 2026-12-06 at $81
-- **PSA 8**: 2 sales, newest 2026-11-27 at $125
-- **CGC 10**: 1 sale, newest 2026-10-04 at $175
-- **CGC 9**: 3 sales, newest 2026-12-10 at $56
+- **PSA 10**: 16 sales, newest 2026-12-12 at $383
+- **PSA 9**: 16 sales, newest 2026-12-15 at $99
+- **PSA 8**: 13 sales, newest 2026-11-27 at $125
+- **PSA 7**: 14 sales, newest 2026-08-06 at $46
+- **PSA 6**: 7 sales, newest 2026-10-16 at $40
+- **PSA 5**: 4 sales, newest 2026-08-09 at $31
+- **PSA 4**: 1 sale, newest 2022-08-24 at $16
+- **CGC 10**: 15 sales, newest 2026-10-04 at $175
+- **CGC 9.5**: 3 sales, newest 2026-07-05 at $169
+- **CGC 9**: 9 sales, newest 2026-12-10 at $56
+- **CGC 8.5**: 1 sale, newest 2024-04-18 at $11
+- **BGS 10**: 1 sale, newest 2023-08-14 at $41
+- **BGS 8.5**: 1 sale, newest 2026-03-22 at $42
+- **CGC 6**: 1 sale, newest 2026-05-28 at $39
+- **CGC 6.5**: 1 sale, newest 2025-08-28 at $8
+- **CGC 7.5**: 2 sales, newest 2026-03-15 at $31
+- **CGC Pristine 10**: 4 sales, newest 2026-10-15 at $871
+- **Factory Sealed**: 4 sales, newest 2026-12-07 at $160
 
 ## 2008 Pokémon POP Series 7 Ampharos #1 Holo
 `ampharos-pop-series-7-holo-1` · checked 2026-12-12 · https://alt.xyz/itm/6f63f17b-86f1-4450-9059-d7f6c53ddbd6/sold

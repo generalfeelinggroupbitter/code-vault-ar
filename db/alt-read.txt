@@ -7201,3 +7201,5 @@ piplup-japanese-palkia-half-deck-1st-edition-2 | ONEREAD-DONE | 2026-12-16 | rep
 dialga-great-encounters-16 | ONEREAD-DONE | 2026-12-16 | replaced 12 sales (last 12 months + Alt's span per grade) with 34 from Alt; pop 10 grades
 turtwig-gl-japanese-bonds-to-end-of-time-1st-edition-6 | ONEREAD-DONE | 2026-12-16 | replaced 4 sales (last 12 months + Alt's span per grade) with 30 from Alt; pop 12 grades
 shaymin-lv-x-japanese-stormfront-holo-12 | ONEREAD-DONE | 2026-12-16 | replaced 2 sales (last 12 months + Alt's span per grade) with 31 from Alt; pop 8 grades
+vulpix-japanese-galactics-conquest-1st-edition-17 | ONEREAD-DONE | 2026-12-16 | replaced 3 sales (last 12 months + Alt's span per grade) with 56 from Alt; pop 18 grades
+manaphy-japanese-players-club-promo-holo-4 | ONEREAD-DONE | 2026-12-16 | replaced 28 sales (last 12 months + Alt's span per grade) with 113 from Alt; pop 22 grades
