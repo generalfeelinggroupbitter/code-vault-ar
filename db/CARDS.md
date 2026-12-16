@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 311732 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 311836 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -52393,18 +52393,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 2 sales, newest 2026-12-06 at $132
 
 ## 2008 Pokémon Diamond and Pearl Legends Awakened Holo Deoxys Normal Forme #1
-`deoxys-normal-forme-legends-awakened-holo-1` · checked 2026-12-16 · -
+`deoxys-normal-forme-legends-awakened-holo-1` · checked 2026-12-16 · https://alt.xyz/itm/6590774f-dfe4-44c5-a81e-56d3502a91d0/sold
 
-- **PSA 9**: 5 sales, newest 2026-12-07 at $2,475
-- **PSA 8**: 5 sales, newest 2026-11-08 at $900
-- **PSA 7**: 1 sale, newest 2026-12-03 at $219
-- **PSA 6**: 1 sale, newest 2026-11-10 at $250
+- **PSA 10**: 1 sale, newest 2022-04-22 at $1,650
+- **PSA 9**: 16 sales, newest 2026-12-07 at $2,475
+- **PSA 8**: 16 sales, newest 2026-11-08 at $900
+- **PSA 7**: 11 sales, newest 2026-12-03 at $219
+- **PSA 6**: 5 sales, newest 2026-11-10 at $250
+- **PSA 5**: 3 sales, newest 2026-02-01 at $4
+- **PSA 4**: 1 sale, newest 2026-06-30 at $35
 - **PSA 1**: 1 sale, newest 2026-10-08 at $145
-- **CGC 9.5**: 1 sale, newest 2026-09-24 at $700
-- **CGC 9**: 2 sales, newest 2026-10-25 at $408
-- **CGC 8.5**: 5 sales, newest 2026-12-13 at $98
-- **BGS 8.5**: 2 sales, newest 2026-10-25 at $432
+- **CGC 10**: 1 sale, newest 2025-05-08 at $399
+- **CGC 9.5**: 4 sales, newest 2026-09-24 at $700
+- **CGC 9**: 7 sales, newest 2026-10-25 at $408
+- **CGC 8.5**: 11 sales, newest 2026-11-04 at $305
+- **CGC 8**: 3 sales, newest 2026-06-08 at $95
+- **BGS 8.5**: 3 sales, newest 2026-10-25 at $432
+- **BGS 8**: 1 sale, newest 2024-09-08 at $14
+- **CGC 4**: 1 sale, newest 2026-04-12 at $11
 - **CGC 6**: 1 sale, newest 2026-10-09 at $69
+- **CGC 6.5**: 1 sale, newest 2025-07-21 at $8
+- **CGC 7.5**: 1 sale, newest 2024-05-12 at $19
 
 ## 2008 Pokémon Diamond and Pearl Legends Awakened Holo Giratina #4
 `giratina-legends-awakened-holo-4` · checked 2026-12-16 · -
@@ -54010,13 +54019,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-11-05 at $100
 
 ## 2008 Pokémon Galactics Conquest Japanese Holo Giratina Lv X #52
-`giratina-lv-x-japanese-galactics-conquest-holo-52` · checked 2026-12-16 · -
+`giratina-lv-x-japanese-galactics-conquest-holo-52` · checked 2026-12-16 · https://alt.xyz/itm/0e2be986-3d9c-4896-85ee-5808bf13539f/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-08 at $2,638
-- **PSA 9**: 1 sale, newest 2026-12-01 at $550
-- **PSA 8**: 3 sales, newest 2026-12-05 at $320
+- **PSA 10**: 16 sales, newest 2026-12-08 at $2,638
+- **PSA 9**: 15 sales, newest 2026-12-01 at $550
+- **PSA 8**: 7 sales, newest 2026-12-05 at $320
+- **PSA 7**: 4 sales, newest 2025-09-15 at $70
 - **PSA 1**: 2 sales, newest 2026-11-11 at $120
+- **CGC 9.5**: 1 sale, newest 2025-08-13 at $275
 - **CGC 9**: 1 sale, newest 2026-10-05 at $350
+- **CGC 8.5**: 2 sales, newest 2026-06-13 at $95
+- **BGS 9.5**: 1 sale, newest 2023-03-25 at $250
+- **BGS 6**: 2 sales, newest 2026-08-12 at $31
+- **CGC 3.5**: 2 sales, newest 2026-08-02 at $24
+- **PSA 8.5**: 1 sale, newest 2026-06-15 at $435
 
 ## 2008 Pokémon Galactics Conquest Unlimited Japanese Ampharos #36
 `ampharos-japanese-galactics-conquest-36` · checked 2026-12-16 · -

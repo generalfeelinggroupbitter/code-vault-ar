@@ -7017,3 +7017,5 @@ tropical-wind-star-promo-staff-dp25 | ONEREAD-DONE | 2026-12-16 | replaced 14 sa
 milotic-great-encounters-reverse-holo-25 | ONEREAD-DONE | 2026-12-16 | replaced 13 sales (last 12 months + Alt's span per grade) with 41 from Alt; pop 17 grades
 jolteon-world-championship-psychic-lock-promo-101 | ONEREAD-DONE | 2026-12-16 | replaced 26 sales (last 12 months + Alt's span per grade) with 119 from Alt; pop 30 grades
 charizard-japanese-intense-fight-in-destroyed-sky-1st-edition-holo-92 | ONEREAD-DONE | 2026-12-16 | replaced 47 sales (last 12 months + Alt's span per grade) with 202 from Alt; pop 41 grades
+deoxys-normal-forme-legends-awakened-holo-1 | ONEREAD-DONE | 2026-12-16 | replaced 24 sales (last 12 months + Alt's span per grade) with 88 from Alt; pop 28 grades
+giratina-lv-x-japanese-galactics-conquest-holo-52 | ONEREAD-DONE | 2026-12-16 | replaced 14 sales (last 12 months + Alt's span per grade) with 54 from Alt; pop 24 grades
