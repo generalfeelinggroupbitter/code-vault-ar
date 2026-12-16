@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 312231 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 312326 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -49887,11 +49887,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 5**: 1 sale, newest 2026-11-11 at $60
 
 ## 2008 Diamond & Pearl Promos Japanese 10th Anniversary - Yokohama Pikachu #99
-`pikachu-japanese-promo-99` · checked 2026-12-16 · -
+`pikachu-japanese-promo-99` · checked 2026-12-16 · https://alt.xyz/itm/a398622a-097a-4e78-ba8c-bbcaf4734aa0/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-01 at $3,720
-- **PSA 9**: 1 sale, newest 2026-11-23 at $801
-- **PSA 8**: 1 sale, newest 2026-11-15 at $548
+- **PSA 10**: 16 sales, newest 2026-12-12 at $1,530
+- **PSA 9**: 16 sales, newest 2026-08-29 at $630
+- **PSA 8**: 16 sales, newest 2026-10-23 at $787
+- **PSA 7**: 12 sales, newest 2026-06-25 at $515
+- **PSA 6**: 16 sales, newest 2026-12-11 at $503
+- **PSA 5**: 3 sales, newest 2026-10-03 at $465
+- **CGC 10**: 3 sales, newest 2026-09-19 at $1,816
+- **CGC 9**: 1 sale, newest 2025-06-09 at $300
+- **CGC 8.5**: 1 sale, newest 2025-05-12 at $200
+- **BGS 10**: 3 sales, newest 2026-04-26 at $3,000
+- **BGS 8.5**: 1 sale, newest 2025-04-26 at $338
+- **BGS Black Label 10**: 2 sales, newest 2026-10-29 at $18,744
+- **CGC Authentic**: 2 sales, newest 2026-04-05 at $810
+- **CGC Pristine 10**: 1 sale, newest 2026-01-21 at $1,475
+- **Factory Sealed**: 1 sale, newest 2026-12-07 at $900
 
 ## 2008 Diamond & Pearl Promos Japanese Battle Road Spring 2008 Visitors Prize Magnezone #93
 `magnezone-japanese-promo-93` · checked 2026-12-16 · -
@@ -55300,10 +55312,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 4**: 1 sale, newest 2026-10-07 at $210
 
 ## 2008 Pokémon Japanese Promo Yokohama Pokemon Center Jumbo Captain Pikachu
-`captain-pikachu-japanese-promo` · checked 2026-12-16 · -
+`captain-pikachu-japanese-promo` · checked 2026-12-16 · https://alt.xyz/itm/a450ea97-28c1-4bb3-b8a7-48f1c82011c1/sold
 
-- **PSA 7**: 1 sale, newest 2026-11-05 at $5,000
-- **PSA 5**: 1 sale, newest 2026-12-04 at $931
+- **PSA 9**: 1 sale, newest 2023-01-15 at $336
+- **PSA 7**: 3 sales, newest 2026-11-05 at $5,000
+- **PSA 5**: 2 sales, newest 2026-12-04 at $931
+- **PSA Authentic**: 1 sale, newest 2025-11-02 at $4,080
 
 ## 2008 Pokémon Japanese Promos Galactic's Conquest Release Campaign Darkrai G #005DPtP
 `darkrai-g-japanese-promo-5` · checked 2026-12-16 · -
