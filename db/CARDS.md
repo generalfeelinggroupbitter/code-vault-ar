@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 321929 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 321967 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -50842,10 +50842,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7**: 1 sale, newest 2025-09-28 at $12
 
 ## 2008 Pokémon Diamond & Pearl Black Star Promo Mime Jr. #DP22
-`mime-jr-star-promo-dp22` · checked 2026-12-16 · -
+`mime-jr-star-promo-dp22` · checked 2026-12-17 · https://alt.xyz/itm/1ac5c7a3-a406-4ed8-9996-eb2657d24559/sold
 
-- **PSA 8**: 1 sale, newest 2026-11-12 at $350
-- **PSA 7**: 2 sales, newest 2026-11-12 at $79
+- **PSA 9**: 1 sale, newest 2026-01-08 at $139
+- **PSA 8**: 3 sales, newest 2026-11-12 at $350
+- **PSA 7**: 6 sales, newest 2026-11-12 at $79
+- **PSA 6**: 3 sales, newest 2026-05-11 at $10
+- **PSA 5**: 1 sale, newest 2025-10-05 at $4
+- **CGC 9**: 1 sale, newest 2025-02-25 at $25
+- **CGC 8.5**: 3 sales, newest 2026-06-28 at $49
+- **CGC 5.5**: 1 sale, newest 2026-12-02 at $7
+- **CGC 6**: 1 sale, newest 2026-06-14 at $9
+- **CGC 7.5**: 1 sale, newest 2026-10-29 at $22
 
 ## 2008 Pokémon Diamond & Pearl Burger King Collection Reverse Holo Chimchar #76
 `chimchar-reverse-holo-76` · checked 2026-12-16 · https://alt.xyz/itm/fbb85ed5-1b34-496f-9291-8ebd45abdcac/sold
@@ -53304,11 +53312,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9.5**: 1 sale, newest 2026-11-26 at $53
 
 ## 2008 Pokémon Diamond and Pearl Legends Awakened Reverse Holo Deoxys Attack #24
-`deoxys-attack-legends-awakened-reverse-holo-24` · checked 2026-12-16 · -
+`deoxys-attack-legends-awakened-reverse-holo-24` · checked 2026-12-17 · https://alt.xyz/itm/c92a8948-8ff6-442b-9e22-c78cd524b7c4/sold
 
-- **PSA 8**: 1 sale, newest 2026-11-21 at $350
-- **CGC 8.5**: 1 sale, newest 2026-09-23 at $150
-- **CGC 8**: 1 sale, newest 2026-12-13 at $65
+- **PSA 9**: 7 sales, newest 2026-06-13 at $335
+- **PSA 8**: 7 sales, newest 2026-11-21 at $350
+- **PSA 7**: 1 sale, newest 2023-10-17 at $22
+- **CGC 9**: 1 sale, newest 2025-12-07 at $23
+- **CGC 8.5**: 5 sales, newest 2026-09-23 at $150
+- **CGC 6.5**: 1 sale, newest 2024-02-17 at $7
+- **CGC 7.5**: 1 sale, newest 2026-05-08 at $30
 
 ## 2008 Pokémon Diamond and Pearl Legends Awakened Reverse Holo Deoxys Defense Form #25
 `deoxys-defense-form-legends-awakened-reverse-holo-25` · checked 2026-12-16 · https://alt.xyz/itm/86f0d3a1-924a-44f9-9404-703dc8e3d5d4/sold
