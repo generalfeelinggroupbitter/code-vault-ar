@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 326472 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 326518 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -50111,9 +50111,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9.5**: 1 sale, newest 2026-10-07 at $63
 
 ## 2008 Heatran Vs Regigigas Deck Kit - Dp5 - Japanese 1st Edition Regigigas Half Deck Mewtwo
-`mewtwo-japanese-heatran-vs-regigigas-deck-kit-1st-edition` · checked 2026-12-16 · -
+`mewtwo-japanese-heatran-vs-regigigas-deck-kit-1st-edition` · checked 2026-12-17 · https://alt.xyz/itm/bbd94f94-132a-49a5-89fa-5caa15632fe5/sold
 
-- **CGC 9**: 2 sales, newest 2026-11-22 at $86
+- **PSA 10**: 16 sales, newest 2026-11-13 at $817
+- **PSA 9**: 4 sales, newest 2026-09-20 at $96
+- **PSA 8**: 3 sales, newest 2026-12-10 at $46
+- **PSA 7**: 2 sales, newest 2025-09-20 at $55
+- **BGS 9.5**: 1 sale, newest 2026-11-03 at $600
 
 ## 2008 Heatran Vs Regigigas Deck Kit - Dp5 Japanese 1st Edition - Holo Heatran Half Deck Gliscor Lv X
 `gliscor-lv-x-japanese-heatran-vs-regigigas-deck-kit-1st-edition-holo` · checked 2026-12-16 · -
@@ -53906,9 +53910,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6.5**: 2 sales, newest 2026-07-14 at $31
 
 ## 2008 Pokémon Diamond and Pearl Legends Awakened Reverse Holo Mamoswine #9
-`mamoswine-legends-awakened-reverse-holo-9` · checked 2026-12-16 · -
+`mamoswine-legends-awakened-reverse-holo-9` · checked 2026-12-17 · https://alt.xyz/itm/af92c864-1aac-4436-93a7-f226597d2004/sold
 
-- **CGC 10**: 2 sales, newest 2026-10-22 at $56
+- **PSA 9**: 1 sale, newest 2021-09-23 at $30
+- **PSA 8**: 3 sales, newest 2026-08-22 at $34
+- **CGC 10**: 4 sales, newest 2026-10-22 at $56
+- **CGC 9.5**: 2 sales, newest 2026-05-24 at $19
+- **CGC 9**: 9 sales, newest 2025-04-07 at $8
+- **CGC 8.5**: 4 sales, newest 2025-03-13 at $4
+- **CGC 5.5**: 1 sale, newest 2026-09-27 at $11
 
 ## 2008 Pokémon Diamond and Pearl Legends Awakened Reverse Holo Meowth #106
 `meowth-legends-awakened-reverse-holo-106` · checked 2026-12-17 · https://alt.xyz/itm/e2ac1304-b889-4ad7-84cf-b75b17311bfc/sold
