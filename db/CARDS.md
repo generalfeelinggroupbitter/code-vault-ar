@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 323597 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 323649 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -50424,9 +50424,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-12 at $158
 
 ## 2008 Pokémon Bonds To the End of Time 1st Edition Japanese Leafeon #8
-`leafeon-japanese-bonds-to-end-of-time-1st-edition-8` · checked 2026-12-16 · -
+`leafeon-japanese-bonds-to-end-of-time-1st-edition-8` · checked 2026-12-17 · https://alt.xyz/itm/f93117bc-446f-43ed-9195-21b35953a742/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-21 at $101
+- **PSA 10**: 14 sales, newest 2026-11-21 at $101
+- **PSA 9**: 9 sales, newest 2026-09-19 at $40
+- **PSA 8**: 2 sales, newest 2025-05-13 at $19
+- **PSA 7**: 2 sales, newest 2026-12-12 at $21
+- **PSA 5**: 2 sales, newest 2022-07-10 at $15
+- **CGC 10**: 3 sales, newest 2026-07-16 at $35
+- **CGC 9.5**: 2 sales, newest 2026-11-23 at $11
+- **CGC 9**: 1 sale, newest 2026-12-09 at $35
+- **CGC 8**: 1 sale, newest 2025-03-16 at $18
+- **CGC Authentic**: 3 sales, newest 2026-09-22 at $10
+- **CGC Pristine 10**: 4 sales, newest 2026-11-29 at $288
 
 ## 2008 Pokémon Bonds To the End of Time 1st Edition Japanese Munchlax #69
 `munchlax-japanese-bonds-to-end-of-time-1st-edition-69` · checked 2026-12-16 · https://alt.xyz/itm/140a0c24-fa5b-42f2-92d1-63dcb466e141/sold
@@ -54795,11 +54805,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 5**: 1 sale, newest 2026-08-23 at $11
 
 ## 2008 Pokémon Diamond and Pearl Stormfront Reverse Holo Gastly #62
-`gastly-stormfront-reverse-holo-62` · checked 2026-12-16 · -
+`gastly-stormfront-reverse-holo-62` · checked 2026-12-17 · https://alt.xyz/itm/eee463cd-4df2-4657-8994-d5ee96888fb7/sold
 
-- **PSA 8**: 1 sale, newest 2026-12-02 at $169
-- **PSA 7**: 2 sales, newest 2026-11-22 at $106
-- **CGC 9**: 1 sale, newest 2026-10-11 at $252
+- **PSA 10**: 1 sale, newest 2021-08-04 at $300
+- **PSA 9**: 5 sales, newest 2026-07-09 at $306
+- **PSA 8**: 2 sales, newest 2026-12-02 at $169
+- **PSA 7**: 3 sales, newest 2026-11-22 at $106
+- **CGC 9**: 2 sales, newest 2026-10-11 at $252
+- **CGC 8**: 2 sales, newest 2025-06-23 at $21
+- **CGC Authentic**: 2 sales, newest 2026-04-12 at $10
 
 ## 2008 Pokémon Diamond and Pearl Stormfront Reverse Holo Gengar #18
 `gengar-stormfront-reverse-holo-18` · checked 2026-12-16 · https://alt.xyz/itm/a88c79c5-ff65-41e6-82db-43241f3eaf00/sold

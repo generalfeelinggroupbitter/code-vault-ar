@@ -7388,3 +7388,5 @@ dusknoir-japanese-promo-holo-94 | ONEREAD-DONE | 2026-12-17 | replaced 11 sales 
 probopass-japanese-promo-90 | ONEREAD-DONE | 2026-12-17 | replaced 3 sales (last 12 months + Alt's span per grade) with 24 from Alt; pop 12 grades
 uxie-legends-awakened-holo-43 | ONEREAD-DONE | 2026-12-17 | replaced 7 sales (last 12 months + Alt's span per grade) with 63 from Alt; pop 23 grades
 yanmega-japanese-cry-from-mysterious-222 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 24 from Alt; pop 5 grades
+leafeon-japanese-bonds-to-end-of-time-1st-edition-8 | ONEREAD-DONE | 2026-12-17 | replaced 4 sales (last 12 months + Alt's span per grade) with 43 from Alt; pop 15 grades
+gastly-stormfront-reverse-holo-62 | ONEREAD-DONE | 2026-12-17 | replaced 4 sales (last 12 months + Alt's span per grade) with 17 from Alt; pop 15 grades
