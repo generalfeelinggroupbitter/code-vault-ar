@@ -7313,3 +7313,5 @@ delcatty-japanese-galactics-conquest-76 | ONEREAD-DONE | 2026-12-16 | replaced 5
 chimchar-majestic-dawn-reverse-holo-56 | ONEREAD-DONE | 2026-12-16 | replaced 2 sales (last 12 months + Alt's span per grade) with 14 from Alt; pop 16 grades
 hippowdon-4-japanese-infernape-half-deck-7 | ONEREAD-DONE | 2026-12-16 | replaced 2 sales (last 12 months + Alt's span per grade) with 6 from Alt; pop 5 grades
 torterra-japanese-entry-pack-dpt-giratina-half-deck-1st-edition-3 | ONEREAD-DONE | 2026-12-16 | replaced 2 sales (last 12 months + Alt's span per grade) with 35 from Alt; pop 20 grades
+mismagius-stormfront-holo-7 | ONEREAD-DONE | 2026-12-16 | replaced 8 sales (last 12 months + Alt's span per grade) with 62 from Alt; pop 22 grades
+gliscor-japanese-cry-from-mysterious-264 | ONEREAD-DONE | 2026-12-16 | replaced 2 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 4 grades

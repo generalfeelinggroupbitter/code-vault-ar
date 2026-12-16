@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 321273 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 321341 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -54343,10 +54343,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9.5**: 1 sale, newest 2026-11-26 at $55
 
 ## 2008 Pokémon Diamond and Pearl Stormfront Holo Mismagius #7
-`mismagius-stormfront-holo-7` · checked 2026-12-16 · -
+`mismagius-stormfront-holo-7` · checked 2026-12-16 · https://alt.xyz/itm/4e4fbccf-6946-4e30-b0a1-8b7b5adc82c1/sold
 
-- **PSA 9**: 5 sales, newest 2026-11-15 at $170
-- **PSA 8**: 3 sales, newest 2026-10-22 at $158
+- **PSA 10**: 1 sale, newest 2022-03-27 at $350
+- **PSA 9**: 16 sales, newest 2026-11-15 at $170
+- **PSA 8**: 16 sales, newest 2026-11-18 at $25
+- **PSA 7**: 4 sales, newest 2026-10-09 at $38
+- **PSA 6**: 3 sales, newest 2026-11-20 at $15
+- **PSA 5**: 1 sale, newest 2026-12-12 at $16
+- **CGC 10**: 2 sales, newest 2026-08-02 at $120
+- **CGC 9.5**: 2 sales, newest 2024-10-29 at $19
+- **CGC 9**: 6 sales, newest 2026-09-24 at $40
+- **CGC 8.5**: 8 sales, newest 2026-10-14 at $26
+- **CGC 8**: 1 sale, newest 2026-07-28 at $14
+- **CGC 5.5**: 1 sale, newest 2026-11-15 at $14
+- **CGC Authentic**: 1 sale, newest 2025-09-21 at $7
 
 ## 2008 Pokémon Diamond and Pearl Stormfront Holo Raichu #8
 `raichu-stormfront-holo-8` · checked 2026-12-16 · -
@@ -55935,9 +55946,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1**: 1 sale, newest 2026-10-14 at $200
 
 ## 2008 Pokémon Japanese Diamond & Pearl Cry From the Mysterious Gliscor #264
-`gliscor-japanese-cry-from-mysterious-264` · checked 2026-12-16 · -
+`gliscor-japanese-cry-from-mysterious-264` · checked 2026-12-16 · https://alt.xyz/itm/d3d146b0-ea0d-497f-a16d-f980d265944c/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-08 at $250
+- **PSA 10**: 14 sales, newest 2026-10-08 at $250
+- **PSA 9**: 2 sales, newest 2026-08-20 at $75
 
 ## 2008 Pokémon Japanese Diamond & Pearl Cry from the Mysterious Rayquaza #442 1st Edition Holo
 `rayquaza-japanese-diamond-pearl-cry-from-the-mysterious-1st-edition-holo-442` · checked 2026-12-16 · https://alt.xyz/itm/e12d208a-77ee-4d1d-af10-4880c8c80151/sold
