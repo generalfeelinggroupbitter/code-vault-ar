@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 320446 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 320545 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -50397,14 +50397,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-27 at $400
 
 ## 2008 Pokémon Bonds To the End of Time 1st Edition Japanese Surfing Pikachu #89
-`surfing-pikachu-japanese-bonds-to-end-of-time-1st-edition-89` · checked 2026-12-16 · -
+`surfing-pikachu-japanese-bonds-to-end-of-time-1st-edition-89` · checked 2026-12-16 · https://alt.xyz/itm/608d31d0-125f-4af5-86ed-38230c9bf42b/sold
 
-- **PSA 9**: 2 sales, newest 2026-11-29 at $432
-- **PSA 8**: 3 sales, newest 2026-11-18 at $350
-- **PSA 7**: 3 sales, newest 2026-11-29 at $141
-- **CGC 8.5**: 1 sale, newest 2026-11-09 at $121
-- **CGC 8**: 1 sale, newest 2026-10-11 at $155
+- **PSA 10**: 9 sales, newest 2026-03-29 at $13,800
+- **PSA 9**: 16 sales, newest 2026-11-29 at $432
+- **PSA 8**: 15 sales, newest 2026-11-18 at $350
+- **PSA 7**: 9 sales, newest 2026-11-29 at $141
+- **PSA 6**: 4 sales, newest 2026-07-18 at $180
+- **PSA 5**: 3 sales, newest 2026-05-13 at $140
+- **PSA 2**: 1 sale, newest 2025-08-29 at $22
+- **PSA 1**: 1 sale, newest 2025-09-21 at $86
+- **CGC 9**: 2 sales, newest 2026-08-20 at $300
+- **CGC 8.5**: 2 sales, newest 2026-11-09 at $121
+- **CGC 8**: 8 sales, newest 2026-10-11 at $155
 - **CGC 7**: 1 sale, newest 2026-10-25 at $82
+- **BGS 7.5**: 1 sale, newest 2026-04-23 at $140
+- **CGC 7.5**: 5 sales, newest 2026-09-11 at $115
+- **CGC Authentic**: 1 sale, newest 2026-05-17 at $38
 
 ## 2008 Pokémon Bonds To the End of Time 1st Edition Japanese Turtwig Gl #6
 `turtwig-gl-japanese-bonds-to-end-of-time-1st-edition-6` · checked 2026-12-16 · https://alt.xyz/itm/3710ca34-f23a-46ee-9363-ccdee40bb625/sold
@@ -52516,11 +52525,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-10-12 at $80
 
 ## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Marshtomp #46
-`marshtomp-great-encounters-reverse-holo-46` · checked 2026-12-16 · -
+`marshtomp-great-encounters-reverse-holo-46` · checked 2026-12-16 · https://alt.xyz/itm/fa599084-2a89-49aa-92d0-476592becee7/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-29 at $510
-- **PSA 8**: 1 sale, newest 2026-10-18 at $174
-- **CGC 10**: 2 sales, newest 2026-10-20 at $424
+- **PSA 10**: 3 sales, newest 2026-03-04 at $400
+- **PSA 9**: 3 sales, newest 2026-10-29 at $510
+- **PSA 8**: 4 sales, newest 2026-10-18 at $174
+- **CGC 10**: 14 sales, newest 2026-10-20 at $424
+- **CGC 9.5**: 6 sales, newest 2026-09-02 at $67
+- **CGC 9**: 4 sales, newest 2025-09-06 at $19
+- **CGC Pristine 10**: 2 sales, newest 2025-05-14 at $76
 
 ## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Mawile #24
 `mawile-great-encounters-reverse-holo-24` · checked 2026-12-16 · https://alt.xyz/itm/971e6b8c-cc04-4716-8e45-94e0d1cb31d5/sold

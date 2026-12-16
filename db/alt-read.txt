@@ -7273,3 +7273,5 @@ gyarados-g-japanese-galactics-conquest-28 | ONEREAD-DONE | 2026-12-16 | replaced
 jolteon-majestic-dawn-reverse-holo-23 | ONEREAD-DONE | 2026-12-16 | replaced 2 sales (last 12 months + Alt's span per grade) with 32 from Alt; pop 15 grades
 deoxys-reverse-legends-awakened-reverse-holo-1 | ONEREAD-DONE | 2026-12-16 | replaced 10 sales (last 12 months + Alt's span per grade) with 30 from Alt; pop 18 grades
 treecko-great-encounters-reverse-holo-90 | ONEREAD-DONE | 2026-12-16 | replaced 4 sales (last 12 months + Alt's span per grade) with 26 from Alt; pop 16 grades
+surfing-pikachu-japanese-bonds-to-end-of-time-1st-edition-89 | ONEREAD-DONE | 2026-12-16 | replaced 11 sales (last 12 months + Alt's span per grade) with 78 from Alt; pop 23 grades
+marshtomp-great-encounters-reverse-holo-46 | ONEREAD-DONE | 2026-12-16 | replaced 4 sales (last 12 months + Alt's span per grade) with 36 from Alt; pop 10 grades
