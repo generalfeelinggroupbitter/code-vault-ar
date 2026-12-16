@@ -6,7 +6,7 @@
 // Collect: await cvMachine.take(n) -> one packed text for the next n finished cards (gzip + base64), already removed from the machine
 // For each card it searches Alt (unless the card's Alt url is given), picks the result whose name matches the card exactly
 // (number, Pokemon, 1st Edition / Shadowless / Unlimited, No Rarity, Japanese, holo), opens that card's /external page in a hidden
-// frame, and reads every sale of the last 12 months (16 newest per grade) and the PSA / BGS / CGC population. Read only, polite pace.
+// frame, and reads the 16 newest sales PER GRADE, any date (owner 16 Dec 13:14: "Last 16 sales"; was: last 12 months) and the PSA / BGS / CGC population. Read only, polite pace.
 (() => {
   // 8 Dec 22:52: Chrome slows timers in a hidden tab to once a minute after ~5 minutes ("intensive throttling"),
   // which made shifts take ~2 min a card while short tests took 30 s. Timers inside a Web Worker are not throttled that way.
@@ -115,7 +115,7 @@
     const g = (t) => { const a = t.attributes || {}; return name(a.gradingCompany || "Raw", parseFloat(a.gradeNumber)); };
     const H = { "eBay": "E", "Goldin Auctions": "G", "Heritage Auctions": "H", "Alt": "A", "CardHobby": "C" }, T = { AUCTION: "a", BEST_OFFER: "b", BUY_NOW: "n", FIXED_PRICE: "f" };
     const per = {}, grp = {};
-    [...out.values()].filter((t) => t.date >= cut && !t.consolidatedSkippedReason && !t.subjectToChange && !/^Raw/.test(g(t)) && +t.price > 0)
+    [...out.values()].filter((t) => !t.consolidatedSkippedReason && !t.subjectToChange && !/^Raw/.test(g(t)) && +t.price > 0)
       .sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : 0)).filter((t) => (per[g(t)] = (per[g(t)] || 0) + 1) <= 16)
       .forEach((t) => (grp[g(t)] = grp[g(t)] || []).push(t.date.slice(2).replace(/-/g, "") + ":" + Math.round(+t.price) + (H[t.auctionHouse] || (/PWCC|Fanatics/i.test(t.auctionHouse) ? "P" : "A")) + (T[t.auctionType] || "a")));
     const pp = [...pop].filter(([k, n]) => n > 0).map(([k, n]) => { const [co, gn] = k.split("|"); return name(co, parseFloat(gn)) + ":" + n; });

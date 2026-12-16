@@ -36,7 +36,6 @@ for r in filter(None, data.split(",")):
         _, g, n = r.split("|"); pop.append([g, int(n)]); continue
     g, d, u, vt = r.split("|")
     day = dt.datetime.strptime(d, "%y%m%d").date()
-    if day.isoformat() < cut: continue
     new.append({"d": day.isoformat(), "g": g, "usd": int(u), "v": f"Alt-reported {V.get(vt[0], 'Alt')} ({T.get(vt[1], 'auction')})"})
 # owner's cap (8 Dec 2026 18:33): at most the 16 newest sales PER GRADE, so every grade (PSA 10 included) keeps its sales
 new.sort(key=lambda s: s["d"], reverse=True); cnt = {}; capped = []
@@ -69,7 +68,20 @@ if strays:
             sf.write(f"{cid} | {s['g']} | ${s['usd']:,} | {s['d']} | {s['v']} | grade median ${_med[s['g']]:,.0f} | OPEN\n")
     print(f"STRAYS TO CHECK WITH THE OWNER ({len(strays)}): " + "; ".join(f"{s['g']} ${s['usd']:,} {s['d']}" for s in strays) + "  (saved; listed in db/strays-to-check.txt; name them in your shift summary)")
 old = c.get("sales") or []
-keep = [s for s in old if str(s.get("d", ""))[:10] < cut or "·" in str(s.get("g", ""))]
+# 16 Dec 2026 13:14 (owner: "Last 16 sales"): the reader now sends each grade's 16 newest sales from ANY date, not only the last 12 months.
+# Alt replaces: every old sale of the last 12 months (as before, cleans wrong-card sales) and, for each grade Alt sent, every old sale
+# from that grade's oldest Alt sale onward. Older sales stay. Same sale twice (date, grade, price) is kept once. Nothing else is removed.
+_oldest = {}
+for s in new: _oldest[s["g"]] = min(_oldest.get(s["g"], s["d"]), s["d"])
+keep = [s for s in old if "·" in str(s.get("g", "")) or (str(s.get("d", ""))[:10] < cut and str(s.get("d", ""))[:10] < _oldest.get(s.get("g"), "9999"))]
+import collections
+_have = collections.Counter((s["d"], s["g"], s["usd"]) for s in new)
+_k2 = []
+for s in keep:
+    k = (str(s.get("d", ""))[:10], s.get("g"), int(s.get("usd") or 0))
+    if _have[k] > 0: _have[k] -= 1; continue
+    _k2.append(s)
+keep = _k2
 removed = len(old) - len(keep)
 c["sales"] = sorted(keep + new, key=lambda s: s["d"], reverse=True)
 src = c.get("sources") or []
@@ -86,5 +98,5 @@ if pop:   # Alt's counts replace the same grades; grades Alt does not list (e.g.
     c["pop"] = sorted(pop, key=key) + keep_pop
 c["asOf"] = today.isoformat()
 open(f, "w").write(json.dumps(c, indent=1, ensure_ascii=False) + "\n")
-with open("db/alt-read.txt", "a") as log: log.write(f"{cid} | ONEREAD-DONE | {today.isoformat()} | replaced {removed} sales of the last 12 months with {len(new)} from Alt" + (f"; pop {len(pop)} grades" if pop else "") + "\n")
-print(cid, f"replaced {removed} sales of the last 12 months with {len(new)} from Alt" + (f"; pop {len(pop)} grades" if pop else ""))
+with open("db/alt-read.txt", "a") as log: log.write(f"{cid} | ONEREAD-DONE | {today.isoformat()} | replaced {removed} sales (last 12 months + Alt's span per grade) with {len(new)} from Alt" + (f"; pop {len(pop)} grades" if pop else "") + "\n")
+print(cid, f"replaced {removed} sales (last 12 months + Alt's span per grade) with {len(new)} from Alt" + (f"; pop {len(pop)} grades" if pop else ""))
