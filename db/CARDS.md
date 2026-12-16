@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 316227 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 316307 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -54658,10 +54658,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-21 at $305
 
 ## 2008 Pokémon Galactics Conquest Unlimited Japanese Shaymin Lv X #15
-`shaymin-lv-x-japanese-galactics-conquest-15` · checked 2026-12-16 · -
+`shaymin-lv-x-japanese-galactics-conquest-15` · checked 2026-12-16 · https://alt.xyz/itm/70ee7277-8f13-4b58-a80f-726e261f972f/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-21 at $810
-- **PSA 9**: 1 sale, newest 2026-11-15 at $103
+- **PSA 10**: 16 sales, newest 2026-11-21 at $810
+- **PSA 9**: 11 sales, newest 2026-11-15 at $103
+- **PSA 8**: 5 sales, newest 2026-08-31 at $51
+- **PSA 7**: 2 sales, newest 2026-11-08 at $26
+- **PSA 4**: 1 sale, newest 2024-07-07 at $8
+- **CGC 10**: 2 sales, newest 2026-02-15 at $51
+- **CGC 9**: 1 sale, newest 2026-09-07 at $27
+- **CGC 7**: 1 sale, newest 2026-07-12 at $14
+- **BGS 9.5**: 1 sale, newest 2023-05-14 at $52
+- **CGC 4**: 1 sale, newest 2026-08-02 at $11
 
 ## 2008 Pokémon Galactics Conquest Unlimited Japanese Squirtle #23
 `squirtle-japanese-galactics-conquest-23` · checked 2026-12-16 · -
@@ -55007,11 +55015,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-06 at $106
 
 ## 2008 Pokémon Intense Fight In the Destroyed Sky Unlimited Japanese Sceptile #5
-`sceptile-japanese-intense-fight-in-destroyed-sky-5` · checked 2026-12-16 · -
+`sceptile-japanese-intense-fight-in-destroyed-sky-5` · checked 2026-12-16 · https://alt.xyz/itm/ee542bc8-9d3b-457c-9b3c-50267a561a47/sold
 
-- **PSA 10**: 6 sales, newest 2026-11-20 at $760
-- **PSA 9**: 2 sales, newest 2026-10-28 at $212
-- **PSA 8**: 2 sales, newest 2026-12-14 at $88
+- **PSA 10**: 13 sales, newest 2026-11-20 at $760
+- **PSA 9**: 13 sales, newest 2026-10-28 at $212
+- **PSA 8**: 9 sales, newest 2026-12-14 at $88
+- **PSA 7**: 2 sales, newest 2024-03-10 at $11
+- **PSA 6**: 1 sale, newest 2025-03-19 at $19
+- **CGC 10**: 6 sales, newest 2026-01-17 at $65
+- **CGC 9**: 1 sale, newest 2026-08-24 at $72
+- **CGC 8.5**: 2 sales, newest 2024-07-14 at $11
+- **CGC 3.5**: 2 sales, newest 2026-08-26 at $10
+- **CGC 7.5**: 2 sales, newest 2026-11-08 at $17
+- **CGC Pristine 10**: 1 sale, newest 2025-05-11 at $186
 
 ## 2008 Pokémon Intense Fight In the Destroyed Sky Unlimited Japanese Scyther #3
 `scyther-japanese-intense-fight-in-destroyed-sky-3` · checked 2026-12-16 · -

@@ -7139,3 +7139,5 @@ togepi-great-encounters-reverse-holo-88 | ONEREAD-DONE | 2026-12-16 | replaced 4
 heatran-legends-awakened-cosmos-holo-30 | ONEREAD-DONE | 2026-12-16 | replaced 2 sales (last 12 months + Alt's span per grade) with 9 from Alt; pop 17 grades
 dialga-japanese-stormfront-holo-71 | ONEREAD-DONE | 2026-12-16 | replaced 14 sales (last 12 months + Alt's span per grade) with 52 from Alt; pop 23 grades
 gengar-gl-japanese-bonds-to-end-of-time-1st-edition-43 | ONEREAD-DONE | 2026-12-16 | replaced 30 sales (last 12 months + Alt's span per grade) with 98 from Alt; pop 29 grades
+shaymin-lv-x-japanese-galactics-conquest-15 | ONEREAD-DONE | 2026-12-16 | replaced 3 sales (last 12 months + Alt's span per grade) with 41 from Alt; pop 21 grades
+sceptile-japanese-intense-fight-in-destroyed-sky-5 | ONEREAD-DONE | 2026-12-16 | replaced 10 sales (last 12 months + Alt's span per grade) with 52 from Alt; pop 27 grades
