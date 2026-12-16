@@ -7241,3 +7241,5 @@ hitmonchan-japanese-galactics-conquest-1st-edition-96 | ONEREAD-DONE | 2026-12-1
 hippowdon-lv-x-japanese-bonds-to-end-of-time-1st-edition-56 | ONEREAD-DONE | 2026-12-16 | replaced 11 sales (last 12 months + Alt's span per grade) with 56 from Alt; pop 18 grades
 luxray-japanese-temple-of-anger-1st-edition | ONEREAD-DONE | 2026-12-16 | replaced 5 sales (last 12 months + Alt's span per grade) with 18 from Alt; pop 13 grades
 kakuna-great-encounters-reverse-holo-73 | ONEREAD-DONE | 2026-12-16 | replaced 5 sales (last 12 months + Alt's span per grade) with 35 from Alt; pop 9 grades
+hitmonchan-japanese-galactics-conquest-96 | ONEREAD-DONE | 2026-12-16 | replaced 2 sales (last 12 months + Alt's span per grade) with 32 from Alt; pop 15 grades
+pikachu-s-japanese-promo | ONEREAD-DONE | 2026-12-16 | replaced 2 sales (last 12 months + Alt's span per grade) with 188 from Alt; pop 28 grades

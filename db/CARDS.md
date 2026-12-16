@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 319612 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 319828 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -54998,10 +54998,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-10-03 at $75
 
 ## 2008 Pokémon Galactics Conquest Unlimited Japanese Hitmonchan #96
-`hitmonchan-japanese-galactics-conquest-96` · checked 2026-12-16 · -
+`hitmonchan-japanese-galactics-conquest-96` · checked 2026-12-16 · https://alt.xyz/itm/9aed39d8-dcf4-4fd5-82b1-c27a7b42f1b2/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-22 at $630
-- **PSA 9**: 1 sale, newest 2026-10-30 at $99
+- **PSA 10**: 13 sales, newest 2026-11-22 at $630
+- **PSA 9**: 13 sales, newest 2026-10-30 at $99
+- **PSA 7**: 2 sales, newest 2024-07-16 at $10
+- **PSA 6**: 1 sale, newest 2026-06-27 at $13
+- **CGC 9**: 1 sale, newest 2026-05-17 at $11
+- **CGC 8.5**: 1 sale, newest 2023-09-15 at $19
+- **CGC 7.5**: 1 sale, newest 2026-02-26 at $20
 
 ## 2008 Pokémon Galactics Conquest Unlimited Japanese Ninetales #18
 `ninetales-japanese-galactics-conquest-18` · checked 2026-12-16 · -
@@ -56321,9 +56326,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-12-14 at $231
 
 ## 2008 Pokémon Japanese Promo Pc Birthday Gift-Jumbo Pikachu S
-`pikachu-s-japanese-promo` · checked 2026-12-16 · -
+`pikachu-s-japanese-promo` · checked 2026-12-16 · https://alt.xyz/itm/b4dd4204-c272-4c4f-8f17-2a4f80f0a332/sold
 
-- **PSA 8**: 2 sales, newest 2026-11-29 at $578
+- **PSA 10**: 16 sales, newest 2026-12-15 at $115
+- **PSA 9**: 16 sales, newest 2026-12-06 at $46
+- **PSA 8**: 16 sales, newest 2026-12-06 at $39
+- **PSA 7**: 9 sales, newest 2026-12-06 at $32
+- **PSA 6**: 10 sales, newest 2026-07-22 at $51
+- **PSA 5**: 3 sales, newest 2026-09-02 at $21
+- **CGC 10**: 16 sales, newest 2026-12-12 at $41
+- **CGC 9.5**: 15 sales, newest 2026-08-08 at $116
+- **CGC 9**: 15 sales, newest 2026-11-22 at $30
+- **CGC 8.5**: 8 sales, newest 2026-07-21 at $60
+- **CGC 8**: 4 sales, newest 2025-12-27 at $12
+- **BGS 10**: 16 sales, newest 2026-08-02 at $222
+- **BGS 9.5**: 15 sales, newest 2026-11-27 at $61
+- **BGS 9**: 2 sales, newest 2025-09-10 at $35
+- **BGS 8.5**: 1 sale, newest 2024-03-15 at $10
+- **BGS Black Label 10**: 5 sales, newest 2026-07-12 at $6,300
+- **CGC 7.5**: 2 sales, newest 2025-02-17 at $17
+- **CGC Authentic**: 2 sales, newest 2026-04-20 at $32
+- **CGC Pristine 10**: 15 sales, newest 2026-12-13 at $113
+- **SGC 10**: 1 sale, newest 2025-06-22 at $32
+- **SGC 9.5**: 1 sale, newest 2026-04-25 at $78
 
 ## 2008 Pokémon Japanese Promo Pokemon Center 10th Anniversary Tokyo Pikachu #98
 `10th-anniversary-tokyo-pikachu-promo-center-98` · checked 2026-12-16 · https://alt.xyz/itm/019d2df2-466b-492f-a9c4-30d83f974269/sold
