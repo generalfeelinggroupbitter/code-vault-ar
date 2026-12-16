@@ -7054,3 +7054,5 @@ voltorb-stormfront-reverse-holo-sh3 | MACHINE-FAIL | 2026-12-16 | no exact match
 pikachu-star-promo-holo-dp16 | MACHINE-FAIL | 2026-12-16 | no exact match in Alt search; Alt showed: nothing
 darkrai-great-encounters-reverse-holo-3 | ONEREAD-DONE | 2026-12-16 | replaced 9 sales (last 12 months + Alt's span per grade) with 48 from Alt; pop 17 grades
 pachirisu-great-encounters-holo-5 | ONEREAD-DONE | 2026-12-16 | replaced 15 sales (last 12 months + Alt's span per grade) with 74 from Alt; pop 20 grades
+pichu-japanese-promo-holo-112 | ONEREAD-DONE | 2026-12-16 | replaced 36 sales (last 12 months + Alt's span per grade) with 89 from Alt; pop 32 grades
+mudkip-great-encounters-reverse-holo-80 | ONEREAD-DONE | 2026-12-16 | replaced 8 sales (last 12 months + Alt's span per grade) with 32 from Alt; pop 19 grades

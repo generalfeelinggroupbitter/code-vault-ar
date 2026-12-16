@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 313067 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 313144 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -52213,14 +52213,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 2 sales, newest 2026-12-06 at $210
 
 ## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Mudkip #80
-`mudkip-great-encounters-reverse-holo-80` · checked 2026-12-16 · -
+`mudkip-great-encounters-reverse-holo-80` · checked 2026-12-16 · https://alt.xyz/itm/92d244e0-9c65-4823-86ee-1116509e648d/sold
 
-- **PSA 8**: 2 sales, newest 2026-10-15 at $1,002
-- **PSA 7**: 1 sale, newest 2026-11-20 at $525
-- **CGC 10**: 2 sales, newest 2026-12-11 at $4,000
-- **CGC 8.5**: 1 sale, newest 2026-10-04 at $348
+- **PSA 10**: 2 sales, newest 2026-08-17 at $8,100
+- **PSA 9**: 6 sales, newest 2026-08-29 at $1,455
+- **PSA 8**: 6 sales, newest 2026-10-15 at $1,002
+- **PSA 7**: 3 sales, newest 2026-11-20 at $525
+- **PSA 6**: 2 sales, newest 2026-07-24 at $100
+- **PSA 5**: 1 sale, newest 2025-03-25 at $8
+- **CGC 10**: 4 sales, newest 2026-12-11 at $4,000
+- **CGC 9**: 2 sales, newest 2025-09-27 at $50
+- **CGC 8.5**: 3 sales, newest 2026-10-04 at $348
 - **BGS 8.5**: 1 sale, newest 2026-12-13 at $275
 - **CGC 7.5**: 1 sale, newest 2026-09-20 at $81
+- **PSA Authentic**: 1 sale, newest 2025-07-03 at $95
 
 ## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Palkia #26
 `palkia-great-encounters-reverse-holo-26` · checked 2026-12-16 · https://alt.xyz/itm/de9a6197-5621-48f9-9f33-f6cefda4f512/sold
@@ -53416,19 +53422,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-11-15 at $150
 
 ## 2008 Pokémon Diamond and Pearl Promo Japanese Card Exchange Holo Pichu #112DPP
-`pichu-japanese-promo-holo-112` · checked 2026-12-16 · -
+`pichu-japanese-promo-holo-112` · checked 2026-12-16 · https://alt.xyz/itm/9295a873-2d4d-42bc-bc34-8d9b9227844f/sold
 
-- **PSA 10**: 12 sales, newest 2026-11-22 at $1,988
-- **PSA 9**: 10 sales, newest 2026-12-13 at $347
-- **PSA 8**: 4 sales, newest 2026-12-10 at $201
-- **PSA 7**: 3 sales, newest 2026-12-10 at $150
+- **PSA 10**: 16 sales, newest 2026-11-22 at $1,988
+- **PSA 9**: 16 sales, newest 2026-12-13 at $347
+- **PSA 8**: 14 sales, newest 2026-12-10 at $201
+- **PSA 7**: 7 sales, newest 2026-12-10 at $150
+- **PSA 6**: 3 sales, newest 2026-07-16 at $800
 - **PSA 5**: 1 sale, newest 2026-10-03 at $192
-- **CGC 9.5**: 1 sale, newest 2026-12-06 at $550
-- **CGC 7**: 1 sale, newest 2026-12-13 at $91
-- **BGS 10**: 1 sale, newest 2026-10-18 at $4,080
-- **BGS 9.5**: 1 sale, newest 2026-09-24 at $618
+- **PSA 4**: 1 sale, newest 2025-03-20 at $20
+- **CGC 10**: 6 sales, newest 2026-02-25 at $390
+- **CGC 9.5**: 3 sales, newest 2026-12-06 at $550
+- **CGC 9**: 7 sales, newest 2025-12-14 at $49
+- **CGC 8.5**: 2 sales, newest 2026-01-11 at $42
+- **CGC 8**: 1 sale, newest 2025-07-17 at $36
+- **CGC 7**: 2 sales, newest 2026-12-13 at $91
+- **BGS 10**: 4 sales, newest 2026-10-18 at $4,080
+- **BGS 9.5**: 2 sales, newest 2026-09-24 at $618
 - **CGC 5**: 1 sale, newest 2026-10-08 at $115
 - **CGC 5.5**: 1 sale, newest 2026-11-06 at $269
+- **CGC Pristine 10**: 2 sales, newest 2025-03-12 at $215
 
 ## 2008 Pokémon Diamond and Pearl Promo Japanese Card Exchange Holo Raichu #114DPP
 `raichu-japanese-promo-holo-114` · checked 2026-12-16 · -
