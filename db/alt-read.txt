@@ -7380,3 +7380,5 @@ weezing-great-encounters-reverse-holo-31 | ONEREAD-DONE | 2026-12-17 | replaced 
 houndoom-japanese-galactics-conquest-1st-edition-19 | ONEREAD-DONE | 2026-12-17 | replaced 4 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 12 grades
 rhyperior-japanese-infernape-half-deck-1st-edition-holo-8 | ONEREAD-DONE | 2026-12-17 | replaced 4 sales (last 12 months + Alt's span per grade) with 8 from Alt; pop 12 grades
 jirachi-legends-awakened-reverse-holo-31 | ONEREAD-DONE | 2026-12-17 | replaced 3 sales (last 12 months + Alt's span per grade) with 17 from Alt; pop 20 grades
+lucario-japanese-heatran-half-deck-1st-edition | ONEREAD-DONE | 2026-12-17 | replaced 5 sales (last 12 months + Alt's span per grade) with 20 from Alt; pop 4 grades
+dragonair-legends-awakened-reverse-holo-52 | ONEREAD-DONE | 2026-12-17 | replaced 5 sales (last 12 months + Alt's span per grade) with 22 from Alt; pop 20 grades

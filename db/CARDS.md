@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 323382 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 323414 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -53469,12 +53469,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2026-05-15 at $30
 
 ## 2008 Pokémon Diamond and Pearl Legends Awakened Reverse Holo Dragonair #52
-`dragonair-legends-awakened-reverse-holo-52` · checked 2026-12-16 · -
+`dragonair-legends-awakened-reverse-holo-52` · checked 2026-12-17 · https://alt.xyz/itm/8dd6c99b-f695-461f-b596-27c94620f02e/sold
 
-- **PSA 7**: 1 sale, newest 2026-10-28 at $266
-- **CGC 9**: 1 sale, newest 2026-09-24 at $250
-- **CGC 8.5**: 2 sales, newest 2026-11-26 at $140
-- **CGC 8**: 1 sale, newest 2026-10-22 at $150
+- **PSA 8**: 5 sales, newest 2026-03-11 at $115
+- **PSA 7**: 4 sales, newest 2026-10-28 at $266
+- **PSA 6**: 3 sales, newest 2026-08-24 at $60
+- **PSA 5**: 1 sale, newest 2025-11-28 at $60
+- **CGC 9**: 2 sales, newest 2026-09-24 at $250
+- **CGC 8.5**: 3 sales, newest 2026-11-26 at $140
+- **CGC 8**: 2 sales, newest 2026-10-22 at $150
+- **CGC 7**: 1 sale, newest 2026-02-01 at $8
+- **CGC 6**: 1 sale, newest 2026-03-02 at $46
 
 ## 2008 Pokémon Diamond and Pearl Legends Awakened Reverse Holo Groudon #29
 `groudon-legends-awakened-reverse-holo-29` · checked 2026-12-16 · https://alt.xyz/itm/3b1ffe24-b705-4a08-af90-561e238c16ba/sold
@@ -56762,9 +56767,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1**: 1 sale, newest 2026-08-22 at $70
 
 ## 2008 Pokémon Japanese Heatran Half Deck 1st Edition Lucario
-`lucario-japanese-heatran-half-deck-1st-edition` · checked 2026-12-16 · -
+`lucario-japanese-heatran-half-deck-1st-edition` · checked 2026-12-17 · https://alt.xyz/itm/ab9e0a6b-65b9-4cdf-87bc-dda3fd83f415/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-06 at $128
+- **PSA 10**: 16 sales, newest 2026-12-06 at $128
+- **PSA 9**: 3 sales, newest 2026-11-14 at $16
+- **PSA 8**: 1 sale, newest 2026-09-22 at $31
 
 ## 2008 Pokémon Japanese Infernape Half Deck 1st Edition Holo Rhyperior #8
 `rhyperior-japanese-infernape-half-deck-1st-edition-holo-8` · checked 2026-12-17 · https://alt.xyz/itm/86db2db3-88e3-495b-b8d2-a1e8c99f6b55/sold
