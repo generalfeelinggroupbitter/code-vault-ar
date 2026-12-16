@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 322786 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 322863 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -50637,9 +50637,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 7 sales, newest 2026-11-01 at $812
 
 ## 2008 Pokémon Bonds To the End of Time Japanese 1st Edition Raichu #27
-`raichu-japanese-bonds-to-end-of-time-1st-edition-27` · checked 2026-12-16 · -
+`raichu-japanese-bonds-to-end-of-time-1st-edition-27` · checked 2026-12-17 · https://alt.xyz/itm/18a31c6e-2788-431c-a62d-ed2b84cccf8c/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-05 at $197
+- **PSA 10**: 16 sales, newest 2026-11-05 at $197
+- **PSA 9**: 9 sales, newest 2026-12-06 at $36
+- **PSA 8**: 1 sale, newest 2023-10-07 at $11
+- **PSA 7**: 1 sale, newest 2023-01-15 at $13
+- **PSA 3**: 1 sale, newest 2023-11-19 at $7
+- **CGC 10**: 1 sale, newest 2026-11-23 at $22
+- **CGC 9.5**: 2 sales, newest 2025-10-19 at $16
+- **CGC 9**: 2 sales, newest 2024-11-03 at $17
+- **CGC 8.5**: 2 sales, newest 2026-08-23 at $25
+- **CGC Authentic**: 1 sale, newest 2026-09-10 at $28
+- **CGC Pristine 10**: 1 sale, newest 2026-07-03 at $275
+- **PSA Authentic**: 1 sale, newest 2025-04-17 at $513
 
 ## 2008 Pokémon Bonds To the End of Time Japanese 1st Edition Snorlax #70
 `snorlax-japanese-bonds-to-end-of-time-1st-edition-70` · checked 2026-12-16 · https://alt.xyz/itm/ab95de10-c769-406b-af45-eeda97baa3a3/sold
@@ -50661,10 +50672,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-03 at $100
 
 ## 2008 Pokémon Bonds To the End of Time Japanese 1st Edition Vaporeon #14
-`vaporeon-japanese-bonds-to-end-of-time-1st-edition-14` · checked 2026-12-16 · -
+`vaporeon-japanese-bonds-to-end-of-time-1st-edition-14` · checked 2026-12-17 · https://alt.xyz/itm/84680515-3516-49f6-b81e-a6c7e8269954/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-29 at $254
-- **PSA 9**: 3 sales, newest 2026-12-06 at $78
+- **PSA 10**: 16 sales, newest 2026-11-29 at $254
+- **PSA 9**: 11 sales, newest 2026-12-06 at $78
+- **PSA 8**: 1 sale, newest 2026-07-25 at $27
+- **PSA 7**: 2 sales, newest 2026-10-13 at $35
+- **CGC 10**: 4 sales, newest 2026-07-24 at $57
+- **CGC 9.5**: 2 sales, newest 2026-11-23 at $19
+- **CGC 9**: 5 sales, newest 2026-11-10 at $35
+- **CGC 8.5**: 2 sales, newest 2026-07-09 at $14
+- **CGC 8**: 1 sale, newest 2026-10-18 at $18
+- **BGS Authentic**: 1 sale, newest 2026-01-04 at $324
+- **CGC 5.5**: 3 sales, newest 2026-10-11 at $17
+- **CGC 6.5**: 1 sale, newest 2026-11-15 at $10
+- **CGC Authentic**: 1 sale, newest 2026-02-20 at $12
+- **CGC Pristine 10**: 1 sale, newest 2026-03-06 at $100
 
 ## 2008 Pokémon Bonds To the End of Time Japanese Holo Flygon Lv X #073
 `flygon-lv-x-japanese-bonds-to-end-of-time-holo-73` · checked 2026-12-16 · -
