@@ -7082,3 +7082,5 @@ raichu-japanese-promo-holo-114 | ONEREAD-DONE | 2026-12-16 | replaced 17 sales (
 kyogre-legends-awakened-reverse-holo-32 | ONEREAD-DONE | 2026-12-16 | replaced 7 sales (last 12 months + Alt's span per grade) with 31 from Alt; pop 22 grades
 beedrill-great-encounters-reverse-holo-13 | ONEREAD-DONE | 2026-12-16 | replaced 5 sales (last 12 months + Alt's span per grade) with 18 from Alt; pop 17 grades
 regigigas-lv-x-japanese-intense-fight-in-destroyed-sky-holo-80 | ONEREAD-DONE | 2026-12-16 | replaced 11 sales (last 12 months + Alt's span per grade) with 43 from Alt; pop 18 grades
+palkia-g-lv-x-japanese-galactics-conquest-1st-edition-holo-33 | ONEREAD-DONE | 2026-12-16 | replaced 22 sales (last 12 months + Alt's span per grade) with 62 from Alt; pop 28 grades
+duskull-japanese-intense-fight-in-destroyed-sky-1st-edition-holo-39 | ONEREAD-DONE | 2026-12-16 | replaced 11 sales (last 12 months + Alt's span per grade) with 52 from Alt; pop 16 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 314172 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 314253 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -54639,12 +54639,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-11-13 at $65
 
 ## 2008 Pokémon Intense Fight In the Destroyed Sky Japanese Holo 1st Edition Duskull #39
-`duskull-japanese-intense-fight-in-destroyed-sky-1st-edition-holo-39` · checked 2026-12-16 · -
+`duskull-japanese-intense-fight-in-destroyed-sky-1st-edition-holo-39` · checked 2026-12-16 · https://alt.xyz/itm/7695ff1c-0384-4689-80b1-c3616ecc9139/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-13 at $2,355
-- **PSA 9**: 5 sales, newest 2026-11-05 at $690
-- **PSA 8**: 4 sales, newest 2026-11-04 at $350
-- **CGC 9**: 1 sale, newest 2026-10-06 at $250
+- **PSA 10**: 16 sales, newest 2026-10-13 at $2,355
+- **PSA 9**: 16 sales, newest 2026-11-05 at $740
+- **PSA 8**: 15 sales, newest 2026-11-04 at $350
+- **PSA 7**: 3 sales, newest 2024-05-17 at $29
+- **PSA 4**: 1 sale, newest 2026-01-31 at $50
+- **PSA 8.5**: 1 sale, newest 2023-12-19 at $20
 
 ## 2008 Pokémon Intense Fight In the Destroyed Sky Japanese Holo Regigigas Lv X #80
 `regigigas-lv-x-japanese-intense-fight-in-destroyed-sky-holo-80` · checked 2026-12-16 · https://alt.xyz/itm/838ed2ba-bdcd-42c6-98b1-518454bd754d/sold
@@ -55253,14 +55255,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6**: 1 sale, newest 2026-08-23 at $20
 
 ## 2008 Pokémon Japanese Galactic's Conquest Holo 1st Edition Palkia G Lv X #33
-`palkia-g-lv-x-japanese-galactics-conquest-1st-edition-holo-33` · checked 2026-12-16 · -
+`palkia-g-lv-x-japanese-galactics-conquest-1st-edition-holo-33` · checked 2026-12-16 · https://alt.xyz/itm/af8ec273-d424-4013-89eb-bc4416468d93/sold
 
-- **PSA 10**: 13 sales, newest 2026-12-13 at $2,000
-- **PSA 9**: 5 sales, newest 2026-10-27 at $348
-- **PSA 8**: 1 sale, newest 2026-12-06 at $101
+- **PSA 10**: 16 sales, newest 2026-12-13 at $2,000
+- **PSA 9**: 16 sales, newest 2026-10-27 at $348
+- **PSA 8**: 10 sales, newest 2026-12-06 at $101
+- **PSA 7**: 3 sales, newest 2026-04-07 at $45
+- **PSA 6**: 1 sale, newest 2025-10-17 at $55
+- **PSA 5**: 1 sale, newest 2025-04-06 at $30
 - **PSA 1**: 1 sale, newest 2026-10-01 at $100
-- **CGC 9**: 1 sale, newest 2026-09-30 at $150
+- **CGC 10**: 3 sales, newest 2026-01-25 at $81
+- **CGC 9**: 4 sales, newest 2026-09-30 at $150
 - **CGC 3.5**: 1 sale, newest 2026-12-12 at $66
+- **CGC 4.5**: 3 sales, newest 2026-10-27 at $24
+- **CGC 6.5**: 1 sale, newest 2024-07-15 at $9
+- **CGC Authentic**: 1 sale, newest 2026-10-14 at $27
+- **PSA Authentic**: 1 sale, newest 2025-11-30 at $20
 
 ## 2008 Pokémon Japanese Galactic's Conquest Lotad #6
 `lotad-japanese-galactics-conquest-6` · checked 2026-12-16 · -
