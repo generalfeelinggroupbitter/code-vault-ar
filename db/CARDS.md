@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 326221 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 326236 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -50839,9 +50839,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 4 sales, newest 2026-08-12 at $320
 
 ## 2008 Pokémon Bonds To the End of Time Japanese 1st Edition Trapinch #50
-`trapinch-japanese-bonds-to-end-of-time-1st-edition-50` · checked 2026-12-16 · -
+`trapinch-japanese-bonds-to-end-of-time-1st-edition-50` · checked 2026-12-17 · https://alt.xyz/itm/6cd8f9ea-c509-4039-aa59-6badfe4ee1bb/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-03 at $100
+- **PSA 10**: 3 sales, newest 2026-11-03 at $100
+- **PSA 9**: 2 sales, newest 2026-09-20 at $19
+- **CGC 10**: 2 sales, newest 2026-10-11 at $14
+- **CGC 9.5**: 1 sale, newest 2025-12-21 at $6
+- **CGC 9**: 2 sales, newest 2026-09-25 at $10
+- **CGC 8.5**: 1 sale, newest 2026-10-06 at $3
+- **CGC Pristine 10**: 2 sales, newest 2026-04-07 at $30
 
 ## 2008 Pokémon Bonds To the End of Time Japanese 1st Edition Vaporeon #14
 `vaporeon-japanese-bonds-to-end-of-time-1st-edition-14` · checked 2026-12-17 · https://alt.xyz/itm/84680515-3516-49f6-b81e-a6c7e8269954/sold
@@ -53895,8 +53901,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 2 sales, newest 2026-10-22 at $56
 
 ## 2008 Pokémon Diamond and Pearl Legends Awakened Reverse Holo Meowth #106
-`meowth-legends-awakened-reverse-holo-106` · checked 2026-12-16 · -
+`meowth-legends-awakened-reverse-holo-106` · checked 2026-12-17 · https://alt.xyz/itm/e2ac1304-b889-4ad7-84cf-b75b17311bfc/sold
 
+- **PSA 8**: 1 sale, newest 2023-04-11 at $11
+- **PSA 7**: 1 sale, newest 2026-08-22 at $46
+- **PSA 6**: 1 sale, newest 2024-06-20 at $17
+- **CGC 10**: 1 sale, newest 2026-05-22 at $450
 - **CGC 9**: 1 sale, newest 2026-09-27 at $60
 - **BGS 8.5**: 1 sale, newest 2026-12-13 at $101
 

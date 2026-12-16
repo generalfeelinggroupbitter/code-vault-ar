@@ -7484,3 +7484,5 @@ gyarados-japanese-stormfront-17 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (
 mesprit-legends-awakened-reverse-holo-34 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 14 from Alt; pop 22 grades
 piloswine-stormfront-staff-prerelease-46 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 31 from Alt; pop 6 grades
 munchlax-japanese-bonds-to-end-of-time-69 | ONEREAD-DONE | 2026-12-17 | replaced 4 sales (last 12 months + Alt's span per grade) with 8 from Alt; pop 7 grades
+meowth-legends-awakened-reverse-holo-106 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 6 from Alt; pop 12 grades
+trapinch-japanese-bonds-to-end-of-time-1st-edition-50 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 13 from Alt; pop 16 grades
