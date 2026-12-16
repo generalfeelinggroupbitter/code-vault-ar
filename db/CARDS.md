@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 321341 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 321383 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -55561,10 +55561,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-10-09 at $750
 
 ## 2008 Pokémon Intense Fight In the Destroyed Sky Japanese 1st Edition Holo Regigigas #79
-`regigigas-japanese-intense-fight-in-destroyed-sky-1st-edition-holo-79` · checked 2026-12-16 · -
+`regigigas-japanese-intense-fight-in-destroyed-sky-1st-edition-holo-79` · checked 2026-12-16 · https://alt.xyz/itm/062edd17-12af-4042-bd14-213b9a3e786f/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-18 at $410
-- **PSA 9**: 2 sales, newest 2026-11-25 at $62
+- **PSA 10**: 16 sales, newest 2026-10-18 at $410
+- **PSA 9**: 12 sales, newest 2026-11-25 at $62
+- **PSA 8**: 3 sales, newest 2026-08-30 at $25
+- **CGC 10**: 2 sales, newest 2026-01-11 at $32
+- **CGC 9.5**: 1 sale, newest 2026-02-05 at $10
+- **CGC 9**: 1 sale, newest 2026-11-16 at $38
+- **BGS 9.5**: 3 sales, newest 2026-08-30 at $37
+- **CGC 5**: 2 sales, newest 2026-09-07 at $10
+- **CGC Pristine 10**: 2 sales, newest 2026-11-15 at $126
 
 ## 2008 Pokémon Intense Fight In the Destroyed Sky Japanese 1st Edition Lumineon #20
 `lumineon-japanese-intense-fight-in-destroyed-sky-1st-edition-20` · checked 2026-12-16 · -
@@ -56409,9 +56416,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-13 at $99
 
 ## 2008 Pokémon Japanese Infernape Half Deck Infernape 4 #3
-`infernape-4-japanese-half-deck-3` · checked 2026-12-16 · -
+`infernape-4-japanese-half-deck-3` · checked 2026-12-16 · https://alt.xyz/itm/a09fd10b-0d18-4396-8531-9638056279a5/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-27 at $409
+- **PSA 10**: 5 sales, newest 2026-10-27 at $409
+- **PSA 9**: 1 sale, newest 2026-02-11 at $8
 
 ## 2008 Pokémon Japanese Infernape Half Deck Infernape 4 Lv X #4
 `infernape-4-lv-x-japanese-half-deck-4` · checked 2026-12-16 · -
