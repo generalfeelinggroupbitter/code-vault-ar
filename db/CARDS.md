@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 319414 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 319491 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -49993,11 +49993,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-10-08 at $55
 
 ## 2008 Galactic's Conquest - Pt1 Japanese Holo 1st Edition Blaziken #22
-`blaziken-japanese-galactics-conquest-1st-edition-holo-22` · checked 2026-12-16 · -
+`blaziken-japanese-galactics-conquest-1st-edition-holo-22` · checked 2026-12-16 · https://alt.xyz/itm/272d2044-6434-4157-9a10-e7fad7cb1863/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-03 at $318
-- **PSA 9**: 1 sale, newest 2026-10-25 at $125
-- **PSA 8**: 1 sale, newest 2026-11-05 at $65
+- **PSA 10**: 16 sales, newest 2026-12-03 at $318
+- **PSA 9**: 16 sales, newest 2026-12-06 at $44
+- **PSA 8**: 9 sales, newest 2026-12-07 at $43
+- **PSA 7**: 1 sale, newest 2026-10-11 at $32
+- **PSA 6**: 1 sale, newest 2026-11-23 at $21
+- **CGC 10**: 2 sales, newest 2026-10-20 at $47
+- **CGC 9.5**: 2 sales, newest 2025-01-26 at $23
+- **CGC 9**: 3 sales, newest 2026-07-26 at $47
+- **CGC 7**: 1 sale, newest 2026-10-02 at $10
+- **CGC 2.5**: 1 sale, newest 2026-08-02 at $6
+- **CGC Pristine 10**: 1 sale, newest 2025-12-08 at $90
 
 ## 2008 Galactic's Conquest - Pt1 Japanese Holo 1st Edition Dialga G #65
 `dialga-g-japanese-galactics-conquest-1st-edition-holo-65` · checked 2026-12-16 · https://alt.xyz/itm/408d0ee3-dfe0-4faa-8b66-27caed02e838/sold
@@ -55168,12 +55176,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-11-20 at $89
 
 ## 2008 Pokémon Intense Fight In the Destroyed Sky 1st Edition Japanese Magikarp #16
-`magikarp-japanese-intense-fight-in-destroyed-sky-1st-edition-16` · checked 2026-12-16 · -
+`magikarp-japanese-intense-fight-in-destroyed-sky-1st-edition-16` · checked 2026-12-16 · https://alt.xyz/itm/3d42db0c-b2c1-4b50-8b87-2743d8b2f409/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-12 at $405
-- **PSA 9**: 2 sales, newest 2026-11-14 at $58
-- **PSA 8**: 1 sale, newest 2026-10-26 at $75
-- **CGC 10**: 1 sale, newest 2026-10-05 at $81
+- **PSA 10**: 16 sales, newest 2026-12-12 at $405
+- **PSA 9**: 11 sales, newest 2026-11-14 at $58
+- **PSA 8**: 5 sales, newest 2026-12-05 at $44
+- **CGC 10**: 4 sales, newest 2026-11-23 at $45
+- **CGC 9**: 5 sales, newest 2026-11-09 at $26
+- **CGC Authentic**: 1 sale, newest 2026-02-20 at $12
+- **CGC Pristine 10**: 1 sale, newest 2026-03-07 at $424
 
 ## 2008 Pokémon Intense Fight In the Destroyed Sky 1st Edition Japanese Magnezone #68
 `magnezone-japanese-intense-fight-in-destroyed-sky-1st-edition-68` · checked 2026-12-16 · -

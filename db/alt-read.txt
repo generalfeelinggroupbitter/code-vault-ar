@@ -7235,3 +7235,5 @@ dialga-japanese-intense-fight-in-destroyed-sky-1st-edition-holo-71 | ONEREAD-DON
 jirachi-japanese-bonds-to-end-of-time-1st-edition-holo-66 | ONEREAD-DONE | 2026-12-16 | replaced 21 sales (last 12 months + Alt's span per grade) with 76 from Alt; pop 24 grades
 arcanine-japanese-bonds-to-end-of-time-1st-edition-10 | ONEREAD-DONE | 2026-12-16 | replaced 19 sales (last 12 months + Alt's span per grade) with 55 from Alt; pop 13 grades
 lucario-gl-japanese-bonds-to-end-of-time-1st-edition-53 | ONEREAD-DONE | 2026-12-16 | replaced 8 sales (last 12 months + Alt's span per grade) with 66 from Alt; pop 21 grades
+magikarp-japanese-intense-fight-in-destroyed-sky-1st-edition-16 | ONEREAD-DONE | 2026-12-16 | replaced 10 sales (last 12 months + Alt's span per grade) with 43 from Alt; pop 16 grades
+blaziken-japanese-galactics-conquest-1st-edition-holo-22 | ONEREAD-DONE | 2026-12-16 | replaced 9 sales (last 12 months + Alt's span per grade) with 53 from Alt; pop 23 grades
