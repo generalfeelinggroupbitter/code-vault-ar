@@ -7007,3 +7007,5 @@ magnezone-lv-x-legends-awakened-holo-142 | ONEREAD-DONE | 2026-12-16 | replaced 
 togekiss-great-encounters-holo-11 | ONEREAD-DONE | 2026-12-16 | replaced 16 sales (last 12 months + Alt's span per grade) with 103 from Alt; pop 27 grades
 rayquaza-japanese-cry-from-mysterious-holo-442 | ONEREAD-DONE | 2026-12-16 | replaced 41 sales (last 12 months + Alt's span per grade) with 84 from Alt; pop 27 grades
 darkrai-great-encounters-holo-4 | ONEREAD-DONE | 2026-12-16 | replaced 47 sales (last 12 months + Alt's span per grade) with 109 from Alt; pop 30 grades
+palkia-great-encounters-reverse-holo-26 | ONEREAD-DONE | 2026-12-16 | replaced 5 sales (last 12 months + Alt's span per grade) with 38 from Alt; pop 10 grades
+infernape-stormfront-holo-3 | ONEREAD-DONE | 2026-12-16 | replaced 13 sales (last 12 months + Alt's span per grade) with 90 from Alt; pop 22 grades
