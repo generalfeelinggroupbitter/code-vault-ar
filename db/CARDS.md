@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 327977 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 328119 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -60035,12 +60035,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-11-08 at $324
 
 ## 2009 Pokémon Legend Promo Japanese Shiny Pokemon Present Campaign Suicune #063
-`suicune-japanese-legend-promo-63` · checked 2026-12-16 · -
+`suicune-japanese-legend-promo-63` · checked 2026-12-17 · https://alt.xyz/itm/8b228ecc-23b6-4bd6-8b1c-6e78d14ca070/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-10 at $54,293
-- **PSA 9**: 2 sales, newest 2026-11-26 at $10,757
-- **PSA 8**: 1 sale, newest 2026-09-27 at $4,050
-- **BGS 9.5**: 2 sales, newest 2026-11-22 at $8,100
+- **PSA 10**: 15 sales, newest 2026-12-10 at $54,293
+- **PSA 9**: 7 sales, newest 2026-11-26 at $10,757
+- **PSA 8**: 7 sales, newest 2026-09-27 at $4,050
+- **PSA 7**: 5 sales, newest 2025-05-04 at $510
+- **PSA 3**: 1 sale, newest 2024-04-21 at $408
+- **PSA 2**: 3 sales, newest 2025-12-13 at $550
+- **CGC 10**: 1 sale, newest 2025-08-17 at $2,520
+- **BGS 9.5**: 3 sales, newest 2026-11-22 at $8,100
+- **BGS 8.5**: 1 sale, newest 2026-07-14 at $3,663
+- **BGS 8**: 1 sale, newest 2026-08-02 at $3,960
+- **BGS 6.5**: 1 sale, newest 2023-09-03 at $480
+- **BGS 7.5**: 1 sale, newest 2025-03-23 at $630
+- **CGC 3.5**: 1 sale, newest 2024-09-17 at $285
 
 ## 2009 Pokémon Legend Promos Battle Challenge Knockout Battle Winner Prize Holo Noctowl #026LP
 `noctowl-legend-promo-holo-26` · checked 2026-12-16 · -
@@ -60797,14 +60806,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2026-12-13 at $210
 
 ## 2009 Pokémon Platinum Holo Giratina #9
-`giratina-platinum-holo-9` · checked 2026-12-16 · -
+`giratina-platinum-holo-9` · checked 2026-12-17 · https://alt.xyz/itm/0a4d78cd-2e2a-4431-9ae6-1416db324b1c/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-10 at $54,300
-- **PSA 9**: 3 sales, newest 2026-11-08 at $2,900
-- **PSA 8**: 3 sales, newest 2026-12-07 at $350
-- **PSA 7**: 1 sale, newest 2026-10-07 at $500
-- **CGC 10**: 1 sale, newest 2026-11-29 at $2,760
-- **CGC 9**: 3 sales, newest 2026-12-03 at $310
+- **PSA 10**: 11 sales, newest 2026-12-10 at $54,300
+- **PSA 9**: 15 sales, newest 2026-11-08 at $2,900
+- **PSA 8**: 16 sales, newest 2026-12-12 at $125
+- **PSA 7**: 15 sales, newest 2026-10-07 at $500
+- **PSA 6**: 11 sales, newest 2026-11-30 at $67
+- **PSA 4**: 2 sales, newest 2026-08-28 at $35
+- **CGC 10**: 3 sales, newest 2026-11-29 at $2,760
+- **CGC 9.5**: 1 sale, newest 2025-06-05 at $90
+- **CGC 9**: 16 sales, newest 2026-12-03 at $310
+- **CGC 8.5**: 8 sales, newest 2026-09-14 at $125
+- **CGC 8**: 2 sales, newest 2026-12-02 at $89
+- **BGS 9.5**: 2 sales, newest 2023-10-14 at $600
+- **BGS 9**: 1 sale, newest 2022-06-12 at $38
+- **CGC 3.5**: 8 sales, newest 2026-11-18 at $17
+- **CGC 6**: 1 sale, newest 2026-10-10 at $50
+- **CGC 6.5**: 1 sale, newest 2026-11-08 at $43
+- **CGC 7.5**: 2 sales, newest 2026-02-06 at $40
+- **CGC Authentic**: 1 sale, newest 2026-11-01 at $7
+- **PSA 8.5**: 4 sales, newest 2023-07-23 at $28
+- **PSA Authentic**: 1 sale, newest 2023-04-18 at $1,045
 
 ## 2009 Pokémon Platinum Holo Hitmonchan #129
 `hitmonchan-platinum-holo-129` · checked 2026-12-16 · -

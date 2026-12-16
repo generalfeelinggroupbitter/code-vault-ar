@@ -863,3 +863,5 @@ mewtwo-rumble-promo-9 | PSA 10 | $753 | 2023-02-05 | Alt-reported eBay (auction)
 mewtwo-rumble-promo-9 | PSA 10 | $875 | 2023-01-27 | Alt-reported eBay (auction) | grade median $4,875 | OPEN
 absol-g-lv-x-platinum-supreme-victors-holo-141 | BGS 9 | $42 | 2025-04-06 | Alt-reported eBay (auction) | grade median $235 | OPEN
 absol-g-lv-x-platinum-supreme-victors-holo-141 | PSA 1 | $11 | 2023-10-17 | Alt-reported eBay (auction) | grade median $60 | OPEN
+suicune-japanese-legend-promo-63 | BGS 9.5 | $1,449 | 2025-07-29 | Alt-reported eBay (auction) | grade median $8,100 | OPEN
+giratina-platinum-holo-9 | PSA 6 | $6 | 2024-01-23 | Alt-reported eBay (auction) | grade median $25 | OPEN
