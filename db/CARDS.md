@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 320582 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 320625 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -55583,9 +55583,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-08 at $208
 
 ## 2008 Pokémon Intense Fight In the Destroyed Sky Unlimited Japanese Infernape #60
-`infernape-japanese-intense-fight-in-destroyed-sky-60` · checked 2026-12-16 · -
+`infernape-japanese-intense-fight-in-destroyed-sky-60` · checked 2026-12-16 · https://alt.xyz/itm/d0bb021b-b333-407b-9bfc-18dfa19c2209/sold
 
-- **PSA 10**: 4 sales, newest 2026-10-12 at $500
+- **PSA 10**: 16 sales, newest 2026-10-12 at $500
+- **PSA 9**: 10 sales, newest 2026-05-12 at $45
+- **PSA 8**: 1 sale, newest 2025-12-14 at $19
+- **PSA 6**: 2 sales, newest 2025-08-24 at $12
+- **CGC 10**: 1 sale, newest 2026-04-12 at $37
+- **CGC 8.5**: 1 sale, newest 2026-10-07 at $20
+- **CGC 4**: 2 sales, newest 2026-10-06 at $10
+- **CGC Authentic**: 1 sale, newest 2026-11-17 at $14
+- **CGC Pristine 10**: 4 sales, newest 2026-10-03 at $180
 
 ## 2008 Pokémon Intense Fight In the Destroyed Sky Unlimited Japanese Magikarp #16
 `magikarp-japanese-intense-fight-in-destroyed-sky-16` · checked 2026-12-16 · https://alt.xyz/itm/49b720cf-6e62-4918-af86-9ef3c83d9dc9/sold
@@ -56453,10 +56461,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-12-06 at $52
 
 ## 2008 Pokémon Japanese Promo Meiji Chocolate Shellos #84
-`shellos-japanese-promo-84` · checked 2026-12-16 · -
+`shellos-japanese-promo-84` · checked 2026-12-16 · https://alt.xyz/itm/eeafff55-d6ae-499f-8828-8da2d1f9a39d/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-13 at $223
-- **PSA 9**: 1 sale, newest 2026-10-21 at $150
+- **PSA 10**: 4 sales, newest 2026-12-13 at $223
+- **PSA 9**: 2 sales, newest 2026-10-21 at $150
+- **PSA 8**: 1 sale, newest 2025-07-01 at $7
+- **PSA 7**: 1 sale, newest 2023-02-19 at $10
+- **PSA 5**: 2 sales, newest 2026-09-02 at $14
+- **CGC 9**: 1 sale, newest 2026-11-15 at $12
+- **CGC 8.5**: 1 sale, newest 2026-06-27 at $13
 
 ## 2008 Pokémon Japanese Promo Moonlit Pursuit/Dawn Dash Special Pack Porygon Z #106
 `porygon-z-japanese-promo-106` · checked 2026-12-16 · -
