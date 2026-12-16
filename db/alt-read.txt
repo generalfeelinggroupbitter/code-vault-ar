@@ -7029,3 +7029,5 @@ latias-great-encounters-reverse-holo-22 | ONEREAD-DONE | 2026-12-16 | replaced 5
 dragonite-japanese-cry-from-mysterious-holo-180 | ONEREAD-DONE | 2026-12-16 | replaced 22 sales (last 12 months + Alt's span per grade) with 61 from Alt; pop 16 grades
 pikachu-japanese-promo-99 | ONEREAD-DONE | 2026-12-16 | replaced 4 sales (last 12 months + Alt's span per grade) with 94 from Alt; pop 26 grades
 captain-pikachu-japanese-promo | ONEREAD-DONE | 2026-12-16 | replaced 2 sales (last 12 months + Alt's span per grade) with 7 from Alt; pop 8 grades
+unown-g-great-encounters-reverse-holo-57 | ONEREAD-DONE | 2026-12-16 | replaced 4 sales (last 12 months + Alt's span per grade) with 10 from Alt; pop 14 grades
+kangaskhan-majestic-dawn-reverse-holo-38 | ONEREAD-DONE | 2026-12-16 | replaced 3 sales (last 12 months + Alt's span per grade) with 29 from Alt; pop 17 grades

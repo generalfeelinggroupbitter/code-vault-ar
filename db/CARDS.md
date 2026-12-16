@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 312326 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 312358 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -52324,10 +52324,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-10-12 at $50
 
 ## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Unown G #57
-`unown-g-great-encounters-reverse-holo-57` · checked 2026-12-16 · -
+`unown-g-great-encounters-reverse-holo-57` · checked 2026-12-16 · https://alt.xyz/itm/6ebeb2e9-e3ad-4950-a95e-b293b68ee58c/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-09 at $5,000
+- **PSA 10**: 5 sales, newest 2026-12-09 at $5,000
+- **PSA 9**: 1 sale, newest 2026-07-01 at $91
+- **PSA 8**: 1 sale, newest 2025-03-23 at $15
 - **CGC 10**: 1 sale, newest 2026-09-21 at $140
+- **CGC 9.5**: 1 sale, newest 2025-08-04 at $13
 - **CGC 9**: 1 sale, newest 2026-12-06 at $55
 
 ## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Wailmer #58
@@ -53221,11 +53224,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-09-27 at $72
 
 ## 2008 Pokémon Diamond and Pearl Majestic Dawn Reverse Holo Kangaskhan #38
-`kangaskhan-majestic-dawn-reverse-holo-38` · checked 2026-12-16 · -
+`kangaskhan-majestic-dawn-reverse-holo-38` · checked 2026-12-16 · https://alt.xyz/itm/857290da-52b8-4d5f-ac7c-4bbd49ce5d11/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-28 at $5,000
-- **PSA 8**: 1 sale, newest 2026-10-11 at $52
-- **PSA 7**: 1 sale, newest 2026-10-07 at $65
+- **PSA 10**: 2 sales, newest 2026-10-28 at $5,000
+- **PSA 9**: 3 sales, newest 2026-03-11 at $60
+- **PSA 8**: 2 sales, newest 2026-10-11 at $52
+- **PSA 7**: 2 sales, newest 2026-10-07 at $65
+- **CGC 10**: 7 sales, newest 2025-07-23 at $120
+- **CGC 9.5**: 5 sales, newest 2025-08-23 at $15
+- **CGC 9**: 2 sales, newest 2025-02-27 at $16
+- **CGC 8**: 6 sales, newest 2026-12-01 at $23
 
 ## 2008 Pokémon Diamond and Pearl Majestic Dawn Reverse Holo Leafeon #7
 `leafeon-majestic-dawn-reverse-holo-7` · checked 2026-12-16 · -
