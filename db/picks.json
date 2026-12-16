@@ -3,12 +3,12 @@
  "updated": "2026-12-16",
  "issue": 2,
  "scanned": 4007,
- "thin": 1571,
+ "thin": 1568,
  "unchecked": 148,
  "unscarce": 0,
  "quiet": 0,
- "enough": 2436,
- "checked": 2288,
+ "enough": 2439,
+ "checked": 2291,
  "eligible": 1077,
  "norms": {
   "vintage": {
@@ -21,7 +21,7 @@
    "ten_nine": 8.5,
    "ten_eight": 19.6,
    "nine_eight": 2.1,
-   "n": 932
+   "n": 933
   },
   "modern": {
    "ten_nine": 2.7,
@@ -82,7 +82,7 @@
       }
      },
      "photo": {
-      "url": "https://images.scrydex.com/pokemon/ecard4_ja-9/medium",
+      "url": "https://images.scrydex.com/pokemon/ecard4_ja-9/large",
       "title": "Crobat 009/088 Split Earth (Japanese)",
       "source": "Scrydex card image (16 Dec 2026)",
       "kind": "card"
@@ -536,7 +536,7 @@
       }
      },
      "photo": {
-      "url": "https://images.scrydex.com/pokemon/ecard5_ja-17/medium",
+      "url": "https://images.scrydex.com/pokemon/ecard5_ja-17/large",
       "title": "Arcanine 017/088 Mysterious Mountains (Japanese)",
       "source": "Scrydex card image (16 Dec 2026)",
       "kind": "card"
@@ -979,9 +979,9 @@
       }
      },
      "photo": {
-      "url": "https://generalfeelinggroupbitter.github.io/code-vault-ar/db/slab-photos/dark-charizard-japanese-web-1st-edition-holo-42-card.webp",
-      "title": "2001 Pokemon Japanese Web 1st Edition Dark Charizard #042 PSA 10",
-      "source": "card cut out of a PSA 10 listing photo, straightened (15 Dec 2026)",
+      "url": "https://images.scrydex.com/pokemon/web1_ja-42/large",
+      "title": "Dark Charizard 042/048 Pokemon Web (Japanese)",
+      "source": "Scrydex card image, large 726x1024 (16 Dec 2026: owner 'find better looking versions of the card', replaces a slab-photo cut-out)",
       "kind": "card"
      },
      "why": [
