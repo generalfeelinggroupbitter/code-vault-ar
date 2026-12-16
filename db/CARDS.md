@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 324525 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 324559 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -50471,10 +50471,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 8**: 1 sale, newest 2024-08-15 at $8
 
 ## 2008 Pokémon Bonds To the End of Time 1st Edition Japanese Jolteon #28
-`jolteon-japanese-bonds-to-end-of-time-1st-edition-28` · checked 2026-12-16 · -
+`jolteon-japanese-bonds-to-end-of-time-1st-edition-28` · checked 2026-12-17 · https://alt.xyz/itm/f86e3eec-edfd-4f8c-97a6-d19939bd3b4f/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-21 at $196
-- **CGC 10**: 1 sale, newest 2026-11-23 at $86
+- **PSA 10**: 16 sales, newest 2026-11-21 at $196
+- **PSA 9**: 13 sales, newest 2026-09-29 at $39
+- **PSA 8**: 4 sales, newest 2026-12-06 at $29
 
 ## 2008 Pokémon Bonds To the End of Time 1st Edition Japanese Kecleon #74
 `kecleon-japanese-bonds-to-end-of-time-1st-edition-74` · checked 2026-12-16 · -
@@ -56411,9 +56412,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-08 at $114
 
 ## 2008 Pokémon Japanese Bonds To the End of Time Leafeon #8
-`leafeon-japanese-bonds-to-end-of-time-8` · checked 2026-12-16 · -
+`leafeon-japanese-bonds-to-end-of-time-8` · checked 2026-12-17 · https://alt.xyz/itm/4b55a2fc-efa1-4ca0-8ae8-0fd4725a01bf/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-27 at $199
+- **PSA 10**: 6 sales, newest 2026-10-27 at $199
 
 ## 2008 Pokémon Japanese Bonds to the End of Time Luxray GL Lv.X #30 Holo
 `luxray-gl-lv-x-japanese-bonds-end-of-time-holo-30` · checked 2026-12-12 · https://alt.xyz/itm/1bd2d294-1b91-4b30-8864-0f2a6c0fc0aa/sold
