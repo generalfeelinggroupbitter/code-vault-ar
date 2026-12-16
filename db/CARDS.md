@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 330379 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 330515 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -60519,15 +60519,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-12-08 at $500
 
 ## 2009 Pokémon Platinum Arceus Holo Arceus #AR8
-`arceus-platinum-holo-ar8` · checked 2026-12-16 · -
+`arceus-platinum-holo-ar8` · checked 2026-12-17 · https://alt.xyz/itm/6d6f43b5-756c-4e6c-b908-b9c1234a8ebe/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-22 at $4,920
-- **PSA 9**: 12 sales, newest 2026-12-10 at $498
-- **PSA 8**: 9 sales, newest 2026-12-13 at $500
-- **PSA 7**: 1 sale, newest 2026-10-26 at $200
+- **PSA 10**: 16 sales, newest 2026-11-22 at $4,920
+- **PSA 9**: 16 sales, newest 2026-12-10 at $498
+- **PSA 8**: 16 sales, newest 2026-12-13 at $500
+- **PSA 7**: 15 sales, newest 2026-12-06 at $128
+- **PSA 6**: 15 sales, newest 2026-11-16 at $90
+- **PSA 5**: 6 sales, newest 2026-11-29 at $12
 - **PSA 1**: 1 sale, newest 2026-10-04 at $250
-- **CGC 10**: 1 sale, newest 2026-09-24 at $700
-- **CGC 9**: 1 sale, newest 2026-11-08 at $222
+- **CGC 10**: 5 sales, newest 2026-09-24 at $700
+- **CGC 9.5**: 1 sale, newest 2025-03-15 at $43
+- **CGC 9**: 16 sales, newest 2026-12-06 at $168
+- **CGC 8.5**: 14 sales, newest 2026-11-11 at $66
+- **CGC 8**: 7 sales, newest 2026-11-12 at $47
+- **CGC 7**: 2 sales, newest 2026-07-31 at $50
+- **BGS 9**: 1 sale, newest 2025-07-13 at $22
+- **BGS 8.5**: 1 sale, newest 2026-04-18 at $35
+- **CGC 5**: 3 sales, newest 2026-08-20 at $14
+- **CGC 6**: 2 sales, newest 2026-10-12 at $30
+- **CGC 7.5**: 2 sales, newest 2025-05-20 at $15
+- **CGC Authentic**: 2 sales, newest 2026-10-11 at $156
+- **PSA 8.5**: 2 sales, newest 2026-07-05 at $213
+- **TAG 6**: 1 sale, newest 2026-04-09 at $18
 
 ## 2009 Pokémon Platinum Arceus Holo Arceus #AR9
 `arceus-platinum-holo-ar9` · checked 2026-12-17 · https://alt.xyz/itm/42006aeb-d3ac-4e4d-9e3c-cf313afc4d51/sold
@@ -61161,13 +61175,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-12-13 at $372
 
 ## 2009 Pokémon Platinum Reverse Holo Squirtle #96
-`squirtle-platinum-reverse-holo-96` · checked 2026-12-16 · -
+`squirtle-platinum-reverse-holo-96` · checked 2026-12-17 · https://alt.xyz/itm/0d16a05c-4f76-4187-9f0c-afbe2b887ecc/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-25 at $21,000
-- **PSA 9**: 1 sale, newest 2026-10-25 at $1,650
-- **PSA 8**: 1 sale, newest 2026-10-13 at $600
+- **PSA 10**: 2 sales, newest 2026-10-25 at $21,000
+- **PSA 9**: 6 sales, newest 2026-10-25 at $1,650
+- **PSA 8**: 10 sales, newest 2026-10-13 at $600
 - **PSA 7**: 2 sales, newest 2026-11-25 at $325
+- **PSA 6**: 1 sale, newest 2024-04-27 at $5
 - **CGC 10**: 1 sale, newest 2026-09-21 at $3,000
+- **CGC 9.5**: 1 sale, newest 2024-02-02 at $80
+- **CGC 9**: 2 sales, newest 2026-07-31 at $199
+- **CGC 7**: 3 sales, newest 2026-11-01 at $49
 
 ## 2009 Pokémon Platinum Reverse Holo Torterra #39
 `torterra-platinum-reverse-holo-39` · checked 2026-12-16 · -

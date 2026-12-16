@@ -7557,3 +7557,5 @@ swampert-platinum-supreme-victors-holo-12 | ONEREAD-DONE | 2026-12-17 | replaced
 arceus-platinum-holo-ar2 | ONEREAD-DONE | 2026-12-17 | replaced 20 sales (last 12 months + Alt's span per grade) with 161 from Alt; pop 36 grades
 roserade-gl-platinum-rising-rivals-holo-12 | ONEREAD-DONE | 2026-12-17 | replaced 3 sales (last 12 months + Alt's span per grade) with 52 from Alt; pop 22 grades
 bagon-platinum-arceus-reverse-holo-sh10 | ONEREAD-DONE | 2026-12-17 | replaced 18 sales (last 12 months + Alt's span per grade) with 100 from Alt; pop 27 grades
+arceus-platinum-holo-ar8 | ONEREAD-DONE | 2026-12-17 | replaced 30 sales (last 12 months + Alt's span per grade) with 144 from Alt; pop 30 grades
+squirtle-platinum-reverse-holo-96 | ONEREAD-DONE | 2026-12-17 | replaced 6 sales (last 12 months + Alt's span per grade) with 28 from Alt; pop 16 grades
