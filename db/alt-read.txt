@@ -7094,3 +7094,5 @@ deoxys-japanese-temple-of-anger-1st-edition-holo-444 | ONEREAD-DONE | 2026-12-16
 voltorb-japanese-intense-fight-in-destroyed-sky-28 | ONEREAD-DONE | 2026-12-16 | replaced 8 sales (last 12 months + Alt's span per grade) with 45 from Alt; pop 15 grades
 dialga-g-lv-x-japanese-galactics-conquest-1st-edition-holo-66 | ONEREAD-DONE | 2026-12-16 | replaced 11 sales (last 12 months + Alt's span per grade) with 61 from Alt; pop 25 grades
 kingler-great-encounters-reverse-holo-20 | ONEREAD-DONE | 2026-12-16 | replaced 2 sales (last 12 months + Alt's span per grade) with 53 from Alt; pop 15 grades
+leafeon-majestic-dawn-holo-24 | ONEREAD-DONE | 2026-12-16 | replaced 12 sales (last 12 months + Alt's span per grade) with 69 from Alt; pop 11 grades
+turtwig-japanese-half-deck-1 | ONEREAD-DONE | 2026-12-16 | replaced 6 sales (last 12 months + Alt's span per grade) with 32 from Alt; pop 7 grades

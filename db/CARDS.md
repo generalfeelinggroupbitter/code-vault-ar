@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 314662 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 314745 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -53164,13 +53164,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-07-05 at $22
 
 ## 2008 Pokémon Diamond and Pearl Majestic Dawn Holo Leafeon #24
-`leafeon-majestic-dawn-holo-24` · checked 2026-12-16 · -
+`leafeon-majestic-dawn-holo-24` · checked 2026-12-16 · https://alt.xyz/itm/128f55a9-03d9-463c-8efe-0b4eb2392ca9/sold
 
-- **PSA 9**: 4 sales, newest 2026-11-15 at $840
-- **PSA 8**: 4 sales, newest 2026-11-18 at $350
-- **PSA 7**: 1 sale, newest 2026-12-14 at $271
-- **CGC 9**: 1 sale, newest 2026-11-25 at $128
-- **CGC 8.5**: 2 sales, newest 2026-10-11 at $150
+- **PSA 10**: 5 sales, newest 2024-08-06 at $850
+- **PSA 9**: 15 sales, newest 2026-11-15 at $840
+- **PSA 8**: 15 sales, newest 2026-11-18 at $350
+- **PSA 7**: 10 sales, newest 2026-12-14 at $271
+- **PSA 6**: 16 sales, newest 2026-10-18 at $43
+- **PSA 5**: 3 sales, newest 2026-03-21 at $11
+- **PSA 4**: 3 sales, newest 2026-03-23 at $33
+- **PSA 3**: 1 sale, newest 2022-12-12 at $40
+- **PSA 2**: 1 sale, newest 2025-03-17 at $43
 
 ## 2008 Pokémon Diamond and Pearl Majestic Dawn Holo Leafeon #7
 `leafeon-majestic-dawn-holo-7` · checked 2026-12-16 · -
@@ -55729,11 +55733,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-30 at $200
 
 ## 2008 Pokémon Japanese Turtwig Half Deck Turtwig #1
-`turtwig-japanese-half-deck-1` · checked 2026-12-16 · -
+`turtwig-japanese-half-deck-1` · checked 2026-12-16 · https://alt.xyz/itm/4c8d88d3-9cdf-43ae-a311-75a426fa1b78/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-02 at $2,100
-- **PSA 9**: 3 sales, newest 2026-11-05 at $205
-- **PSA 8**: 1 sale, newest 2026-11-28 at $120
+- **PSA 10**: 16 sales, newest 2026-12-02 at $2,100
+- **PSA 9**: 9 sales, newest 2026-11-05 at $205
+- **PSA 8**: 3 sales, newest 2026-11-28 at $120
+- **PSA 7**: 1 sale, newest 2023-07-02 at $11
+- **PSA 6**: 1 sale, newest 2025-06-08 at $28
+- **PSA 5**: 2 sales, newest 2023-12-15 at $10
 
 ## 2008 Pokémon Pikachu Half Deck Japanese Holo Pikachu #DP16
 `pikachu-japanese-half-deck-holo-dp16` · checked 2026-12-16 · -
