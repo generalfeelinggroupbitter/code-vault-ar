@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 324298 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 324349 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -54312,10 +54312,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2026-09-27 at $18
 
 ## 2008 Pokémon Diamond and Pearl Majestic Dawn Reverse Holo Munchlax #68
-`munchlax-majestic-dawn-reverse-holo-68` · checked 2026-12-16 · -
+`munchlax-majestic-dawn-reverse-holo-68` · checked 2026-12-17 · https://alt.xyz/itm/a83d214a-aa22-436f-aa58-e06193c6a949/sold
 
-- **PSA 8**: 2 sales, newest 2026-09-24 at $154
-- **CGC 8.5**: 2 sales, newest 2026-09-26 at $175
+- **PSA 9**: 4 sales, newest 2024-02-23 at $100
+- **PSA 8**: 6 sales, newest 2026-09-24 at $213
+- **PSA 7**: 3 sales, newest 2026-05-30 at $77
+- **CGC 10**: 1 sale, newest 2026-06-07 at $400
+- **CGC 9.5**: 3 sales, newest 2026-04-12 at $105
+- **CGC 9**: 8 sales, newest 2026-05-25 at $130
+- **CGC 8.5**: 5 sales, newest 2026-09-26 at $175
+- **CGC 8**: 2 sales, newest 2025-01-07 at $13
+- **CGC 7.5**: 1 sale, newest 2024-12-23 at $12
+- **PSA Authentic**: 1 sale, newest 2026-05-09 at $120
 
 ## 2008 Pokémon Diamond and Pearl Majestic Dawn Reverse Holo Pachirisu #43
 `pachirisu-majestic-dawn-reverse-holo-43` · checked 2026-12-16 · -
@@ -55908,10 +55916,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-09-22 at $300
 
 ## 2008 Pokémon Intense Fight In the Destroyed Sky 1st Edition Japanese Haunter #31
-`haunter-japanese-intense-fight-in-destroyed-sky-1st-edition-31` · checked 2026-12-16 · -
+`haunter-japanese-intense-fight-in-destroyed-sky-1st-edition-31` · checked 2026-12-17 · https://alt.xyz/itm/e33407cc-5e42-4f04-b910-825a45c08805/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-13 at $129
-- **PSA 9**: 1 sale, newest 2026-11-20 at $89
+- **PSA 10**: 10 sales, newest 2026-12-13 at $129
+- **PSA 9**: 8 sales, newest 2026-11-20 at $89
+- **PSA 8**: 2 sales, newest 2026-07-04 at $20
+- **PSA 4**: 1 sale, newest 2025-12-07 at $9
+- **CGC 10**: 1 sale, newest 2025-04-30 at $15
+- **CGC 9**: 2 sales, newest 2026-12-06 at $17
+- **CGC 7.5**: 1 sale, newest 2026-11-23 at $9
+- **CGC Authentic**: 1 sale, newest 2025-11-20 at $30
+- **CGC Pristine 10**: 1 sale, newest 2025-08-04 at $65
 
 ## 2008 Pokémon Intense Fight In the Destroyed Sky 1st Edition Japanese Magikarp #16
 `magikarp-japanese-intense-fight-in-destroyed-sky-1st-edition-16` · checked 2026-12-16 · https://alt.xyz/itm/3d42db0c-b2c1-4b50-8b87-2743d8b2f409/sold
