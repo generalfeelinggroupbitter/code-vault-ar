@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 318675 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 318807 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -51841,16 +51841,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-11-08 at $16
 
 ## 2008 Pokémon Diamond and Pearl Black Star Promo Holo Rhyperior Lv X #DP29
-`rhyperior-lv-x-star-promo-holo-dp29` · checked 2026-12-16 · -
+`rhyperior-lv-x-star-promo-holo-dp29` · checked 2026-12-16 · https://alt.xyz/itm/7f30f050-50a7-4265-a8eb-cc871b42aab9/sold
 
-- **PSA 7**: 8 sales, newest 2026-11-15 at $150
-- **PSA 6**: 2 sales, newest 2026-11-21 at $79
-- **PSA 5**: 4 sales, newest 2026-12-02 at $55
+- **PSA 9**: 13 sales, newest 2025-10-23 at $600
+- **PSA 8**: 15 sales, newest 2026-07-20 at $202
+- **PSA 7**: 15 sales, newest 2026-11-15 at $150
+- **PSA 6**: 16 sales, newest 2026-11-21 at $79
+- **PSA 5**: 12 sales, newest 2026-12-02 at $55
+- **PSA 4**: 2 sales, newest 2024-06-02 at $10
+- **PSA 3**: 3 sales, newest 2026-09-24 at $31
 - **PSA 2**: 1 sale, newest 2026-10-03 at $55
-- **CGC 9**: 2 sales, newest 2026-11-23 at $305
-- **CGC 8**: 2 sales, newest 2026-12-03 at $105
+- **PSA 1**: 3 sales, newest 2026-07-05 at $50
+- **CGC 9**: 4 sales, newest 2026-11-23 at $305
+- **CGC 8.5**: 3 sales, newest 2026-04-14 at $75
+- **CGC 8**: 5 sales, newest 2026-12-03 at $105
 - **CGC 7**: 1 sale, newest 2026-11-08 at $77
 - **BGS 8.5**: 1 sale, newest 2026-11-11 at $129
+- **BGS 7**: 1 sale, newest 2026-01-29 at $32
+- **CGC 2**: 2 sales, newest 2025-02-13 at $18
+- **CGC 3.5**: 2 sales, newest 2026-04-04 at $15
+- **CGC 5.5**: 1 sale, newest 2026-11-29 at $28
+- **CGC 7.5**: 3 sales, newest 2026-04-30 at $40
+- **CGC Authentic**: 5 sales, newest 2026-11-15 at $19
 
 ## 2008 Pokémon Diamond and Pearl Black Star Promo Raichu #DP21
 `raichu-star-promo-dp21` · checked 2026-12-16 · -
@@ -53872,10 +53884,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 2 sales, newest 2026-07-29 at $515
 
 ## 2008 Pokémon Diamond and Pearl Promo Japanese Cry From Mysterious/Temple of Anger Official Visual Book Heatran Lv.X #092DPP
-`heatran-lv-x-japanese-promo-92` · checked 2026-12-16 · -
+`heatran-lv-x-japanese-promo-92` · checked 2026-12-16 · https://alt.xyz/itm/5663be28-96f3-4a66-835c-dad459192442/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-08 at $451
-- **PSA 9**: 2 sales, newest 2026-12-06 at $93
+- **PSA 10**: 15 sales, newest 2026-12-08 at $600
+- **PSA 9**: 16 sales, newest 2026-12-06 at $93
+- **PSA 8**: 5 sales, newest 2026-07-11 at $36
+- **PSA 7**: 3 sales, newest 2026-04-26 at $22
+- **PSA 4**: 1 sale, newest 2023-05-20 at $15
+- **CGC 10**: 3 sales, newest 2025-07-06 at $35
+- **CGC 9**: 5 sales, newest 2026-12-06 at $40
+- **CGC 8.5**: 1 sale, newest 2026-09-13 at $36
+- **CGC 7**: 2 sales, newest 2026-09-27 at $34
+- **BGS 9.5**: 1 sale, newest 2026-01-06 at $55
+- **CGC Pristine 10**: 1 sale, newest 2026-10-25 at $480
 
 ## 2008 Pokémon Diamond and Pearl Promo Japanese Cry From the Mysterious Temple of Anger Dialga Lv X #107DPP
 `dialga-lv-x-japanese-promo-107` · checked 2026-12-16 · https://alt.xyz/itm/619cc7e5-5bfd-4230-abcf-d77b55aacdc3/sold
