@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 326356 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 326408 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -53930,10 +53930,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 2 sales, newest 2025-10-14 at $20
 
 ## 2008 Pokémon Diamond and Pearl Legends Awakened Reverse Holo Poliwhirl #115
-`poliwhirl-legends-awakened-reverse-holo-115` · checked 2026-12-16 · -
+`poliwhirl-legends-awakened-reverse-holo-115` · checked 2026-12-17 · https://alt.xyz/itm/1e0c94e2-90c1-4ae5-a976-67b0107fb716/sold
 
-- **PSA 8**: 1 sale, newest 2026-09-26 at $99
-- **CGC 8**: 1 sale, newest 2026-11-25 at $50
+- **PSA 9**: 1 sale, newest 2025-12-04 at $84
+- **PSA 8**: 3 sales, newest 2026-09-26 at $99
+- **PSA 5**: 1 sale, newest 2025-12-04 at $27
+- **CGC 10**: 4 sales, newest 2026-05-23 at $35
+- **CGC 9.5**: 2 sales, newest 2025-01-15 at $17
+- **CGC 9**: 14 sales, newest 2026-10-07 at $36
+- **CGC 8.5**: 1 sale, newest 2025-03-16 at $10
+- **CGC 8**: 2 sales, newest 2026-11-25 at $50
+- **CGC 7.5**: 2 sales, newest 2025-02-11 at $8
 
 ## 2008 Pokémon Diamond and Pearl Legends Awakened Reverse Holo Regigigas #15
 `regigigas-legends-awakened-reverse-holo-15` · checked 2026-12-16 · -
@@ -58267,9 +58274,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 2 sales, newest 2026-11-15 at $62
 
 ## 2008 SP Pokémon Dp Infernape Vs Gallade Competitive Deck Kit Infernape Half Deck 1st Edition Japanese Infernape #003
-`infernape-japanese-sp-1st-edition-3` · checked 2026-12-16 · -
+`infernape-japanese-sp-1st-edition-3` · checked 2026-12-17 · https://alt.xyz/itm/f36ee5d7-571c-487f-b875-33c330034242/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-12 at $100
+- **PSA 10**: 9 sales, newest 2026-12-12 at $100
+- **PSA 9**: 7 sales, newest 2026-08-24 at $66
+- **PSA 8**: 1 sale, newest 2023-10-08 at $16
+- **CGC 10**: 6 sales, newest 2026-12-06 at $29
+- **CGC 9**: 1 sale, newest 2026-11-22 at $13
+- **CGC 8.5**: 2 sales, newest 2026-11-29 at $10
 
 ## 2008 Stormfront English Cosmos Holo (Cos. Holo) Dark Rampage Theme Deck Tyranitar #30
 `tyranitar-stormfront-cosmos-holo-30` · checked 2026-12-16 · https://alt.xyz/itm/c08642fa-7f57-4b12-9c43-6e5e4b32e5be/sold
