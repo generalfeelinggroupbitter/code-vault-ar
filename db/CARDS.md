@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 311938 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 312068 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -51868,16 +51868,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 4 sales, newest 2026-12-06 at $1,410
 
 ## 2008 Pokémon Diamond and Pearl Great Encounters Holo Sceptile #8
-`sceptile-great-encounters-holo-8` · checked 2026-12-16 · -
+`sceptile-great-encounters-holo-8` · checked 2026-12-16 · https://alt.xyz/itm/ec97f2ee-b7db-4d05-86ae-0fedd59a5756/sold
 
-- **PSA 10**: 12 sales, newest 2026-11-15 at $2,760
-- **PSA 9**: 6 sales, newest 2026-12-12 at $202
-- **PSA 8**: 1 sale, newest 2026-11-12 at $70
-- **PSA 7**: 3 sales, newest 2026-11-12 at $113
+- **PSA 10**: 15 sales, newest 2026-11-15 at $3,000
+- **PSA 9**: 15 sales, newest 2026-11-24 at $455
+- **PSA 8**: 16 sales, newest 2026-11-12 at $70
+- **PSA 7**: 6 sales, newest 2026-11-12 at $113
 - **PSA 6**: 2 sales, newest 2026-10-17 at $70
-- **CGC 10**: 1 sale, newest 2026-11-22 at $310
+- **PSA 5**: 3 sales, newest 2026-08-28 at $13
+- **PSA 3**: 1 sale, newest 2025-11-26 at $30
+- **CGC 10**: 5 sales, newest 2026-11-22 at $310
 - **CGC 9.5**: 1 sale, newest 2026-12-11 at $135
-- **CGC 7**: 1 sale, newest 2026-11-02 at $71
+- **CGC 9**: 9 sales, newest 2026-09-10 at $100
+- **CGC 8.5**: 6 sales, newest 2026-06-28 at $47
+- **CGC 8**: 4 sales, newest 2026-04-26 at $19
+- **CGC 7**: 2 sales, newest 2026-11-02 at $71
+- **BGS 9.5**: 2 sales, newest 2026-04-12 at $405
+- **CGC 3.5**: 1 sale, newest 2026-10-04 at $19
+- **CGC 6**: 1 sale, newest 2026-06-24 at $28
+- **CGC 7.5**: 3 sales, newest 2026-10-17 at $49
+- **CGC Authentic**: 2 sales, newest 2025-08-04 at $18
+- **CGC Pristine 10**: 1 sale, newest 2024-10-05 at $211
 
 ## 2008 Pokémon Diamond and Pearl Great Encounters Holo Togekiss #11
 `togekiss-great-encounters-holo-11` · checked 2026-12-16 · https://alt.xyz/itm/2618c58a-4128-4715-b436-1facbead835a/sold
@@ -53622,15 +53633,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-10-11 at $252
 
 ## 2008 Pokémon Diamond and Pearl Stormfront Reverse Holo Gengar #18
-`gengar-stormfront-reverse-holo-18` · checked 2026-12-16 · -
+`gengar-stormfront-reverse-holo-18` · checked 2026-12-16 · https://alt.xyz/itm/a88c79c5-ff65-41e6-82db-43241f3eaf00/sold
 
-- **PSA 9**: 1 sale, newest 2026-11-05 at $4,750
-- **PSA 8**: 12 sales, newest 2026-12-10 at $910
-- **PSA 7**: 2 sales, newest 2026-11-25 at $468
-- **PSA 6**: 6 sales, newest 2026-12-14 at $500
-- **PSA 5**: 3 sales, newest 2026-11-29 at $217
+- **PSA 10**: 2 sales, newest 2026-08-02 at $156,000
+- **PSA 9**: 15 sales, newest 2026-11-05 at $4,750
+- **PSA 8**: 16 sales, newest 2026-12-10 at $910
+- **PSA 7**: 13 sales, newest 2026-11-25 at $468
+- **PSA 6**: 14 sales, newest 2026-12-14 at $500
+- **PSA 5**: 8 sales, newest 2026-11-29 at $217
 - **PSA 2**: 1 sale, newest 2026-09-28 at $90
+- **PSA 1**: 2 sales, newest 2026-08-02 at $300
+- **CGC 10**: 1 sale, newest 2026-04-19 at $1,230
+- **CGC 9.5**: 2 sales, newest 2026-08-19 at $1,913
+- **CGC 8.5**: 6 sales, newest 2026-08-13 at $599
+- **CGC 8**: 1 sale, newest 2026-05-18 at $300
+- **BGS 8**: 2 sales, newest 2026-06-03 at $185
 - **CGC 5.5**: 1 sale, newest 2026-10-12 at $201
+- **CGC 7.5**: 1 sale, newest 2026-09-12 at $351
+- **PSA Authentic**: 2 sales, newest 2025-08-24 at $150
+- **TAG 10**: 1 sale, newest 2026-11-12 at $120,000
 
 ## 2008 Pokémon Diamond and Pearl Stormfront Reverse Holo Grovyle #39
 `grovyle-stormfront-reverse-holo-39` · checked 2026-12-16 · -
