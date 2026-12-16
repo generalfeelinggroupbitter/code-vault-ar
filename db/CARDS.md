@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 325666 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 325760 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -50361,9 +50361,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 14 sales, newest 2026-12-08 at $223
 
 ## 2008 Pokémon 11th Movie Commemoration Promo Japanese Holo Shieldon #007
-`shieldon-japanese-11th-movie-commemoration-promo-holo-7` · checked 2026-12-16 · -
+`shieldon-japanese-11th-movie-commemoration-promo-holo-7` · checked 2026-12-17 · https://alt.xyz/itm/0b870660-57ad-4101-a477-15c01f4ca812/sold
 
 - **PSA 10**: 15 sales, newest 2026-12-14 at $110
+- **PSA 9**: 15 sales, newest 2026-12-10 at $27
+- **PSA 8**: 10 sales, newest 2026-12-08 at $19
+- **PSA 7**: 2 sales, newest 2026-01-04 at $10
+- **PSA 6**: 2 sales, newest 2021-09-10 at $10
+- **PSA 5**: 3 sales, newest 2026-01-02 at $8
+- **PSA 1**: 1 sale, newest 2025-04-07 at $33
+- **CGC 10**: 15 sales, newest 2026-12-08 at $47
+- **CGC 9.5**: 2 sales, newest 2026-11-21 at $25
+- **CGC 9**: 3 sales, newest 2026-02-26 at $8
+- **CGC 8.5**: 2 sales, newest 2026-09-16 at $25
+- **CGC 8**: 2 sales, newest 2026-09-06 at $12
+- **CGC 7**: 1 sale, newest 2026-09-04 at $17
+- **BGS 10**: 1 sale, newest 2026-03-22 at $90
+- **BGS 9.5**: 6 sales, newest 2026-11-01 at $34
+- **BGS 9**: 1 sale, newest 2024-10-09 at $10
+- **CGC 6**: 1 sale, newest 2025-06-19 at $8
+- **CGC Authentic**: 1 sale, newest 2026-05-31 at $10
+- **CGC Pristine 10**: 12 sales, newest 2026-10-18 at $79
 
 ## 2008 Pokémon 11th Movie Commemoration Promos Japanese Giratina Holo Signed Kagemaru Himeno #005
 `kagemaru-himeno-japanese-11th-movie-commemoration-promo-holo-5` · checked 2026-12-16 · -
@@ -54477,10 +54495,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2026-05-09 at $120
 
 ## 2008 Pokémon Diamond and Pearl Majestic Dawn Reverse Holo Pachirisu #43
-`pachirisu-majestic-dawn-reverse-holo-43` · checked 2026-12-16 · -
+`pachirisu-majestic-dawn-reverse-holo-43` · checked 2026-12-17 · https://alt.xyz/itm/6c704f22-ba9b-4177-90db-edf0c48d58ca/sold
 
-- **CGC 9**: 1 sale, newest 2026-09-29 at $150
-- **CGC 8.5**: 1 sale, newest 2026-12-03 at $120
+- **PSA 10**: 2 sales, newest 2023-07-02 at $76
+- **PSA 9**: 1 sale, newest 2023-04-17 at $21
+- **CGC 10**: 1 sale, newest 2024-10-26 at $33
+- **CGC 9.5**: 1 sale, newest 2024-12-23 at $11
+- **CGC 9**: 4 sales, newest 2026-09-29 at $150
+- **CGC 8.5**: 6 sales, newest 2026-12-03 at $120
+- **CGC 8**: 1 sale, newest 2025-03-02 at $11
 
 ## 2008 Pokémon Diamond and Pearl Majestic Dawn Reverse Holo Palkia #11
 `palkia-majestic-dawn-reverse-holo-11` · checked 2026-12-16 · https://alt.xyz/itm/4a8d28e4-3e53-4354-b83d-8af70d1797f1/sold
