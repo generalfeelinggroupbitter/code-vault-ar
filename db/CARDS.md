@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 319569 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 319612 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -52405,11 +52405,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 7 sales, newest 2026-10-30 at $2,025
 
 ## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Kakuna #73
-`kakuna-great-encounters-reverse-holo-73` · checked 2026-12-16 · -
+`kakuna-great-encounters-reverse-holo-73` · checked 2026-12-16 · https://alt.xyz/itm/d0ca9dd0-f19b-4a89-a174-cc121dc11cf7/sold
 
-- **PSA 10**: 1 sale, newest 2026-09-28 at $641
+- **PSA 10**: 3 sales, newest 2026-09-28 at $641
 - **PSA 9**: 2 sales, newest 2026-10-29 at $159
-- **CGC 10**: 2 sales, newest 2026-10-13 at $60
+- **PSA 8**: 2 sales, newest 2026-10-29 at $46
+- **CGC 10**: 16 sales, newest 2026-10-13 at $60
+- **CGC 9.5**: 2 sales, newest 2025-08-24 at $10
+- **CGC 9**: 8 sales, newest 2026-07-03 at $14
+- **CGC Pristine 10**: 2 sales, newest 2026-09-27 at $250
 
 ## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Kingler #20
 `kingler-great-encounters-reverse-holo-20` · checked 2026-12-16 · https://alt.xyz/itm/024800d4-add6-4ce6-8f4b-325c9004ab74/sold
@@ -55856,11 +55860,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 3 sales, newest 2026-12-13 at $75
 
 ## 2008 Pokémon Japanese Diamond & Pearl Temple of Anger 1st Edition Luxray
-`luxray-japanese-temple-of-anger-1st-edition` · checked 2026-12-16 · -
+`luxray-japanese-temple-of-anger-1st-edition` · checked 2026-12-16 · https://alt.xyz/itm/a2d9fdf3-026d-41ad-abb4-89bcf9bbffa7/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-27 at $650
-- **PSA 9**: 2 sales, newest 2026-10-11 at $190
-- **PSA 8**: 1 sale, newest 2026-11-03 at $61
+- **CGC 10**: 5 sales, newest 2026-05-31 at $32
+- **CGC 9.5**: 6 sales, newest 2026-05-27 at $24
+- **CGC 9**: 1 sale, newest 2025-05-11 at $9
+- **CGC 7**: 1 sale, newest 2024-10-03 at $16
+- **CGC 3.5**: 1 sale, newest 2026-11-26 at $19
+- **CGC 7.5**: 1 sale, newest 2025-03-05 at $9
+- **CGC Pristine 10**: 3 sales, newest 2026-04-30 at $450
 
 ## 2008 Pokémon Japanese Diamond & Pearl Temple of Anger 1st Edition Magnezone Lv X
 `magnezone-lv-x-japanese-temple-of-anger-1st-edition` · checked 2026-12-16 · -

@@ -7239,3 +7239,5 @@ magikarp-japanese-intense-fight-in-destroyed-sky-1st-edition-16 | ONEREAD-DONE |
 blaziken-japanese-galactics-conquest-1st-edition-holo-22 | ONEREAD-DONE | 2026-12-16 | replaced 9 sales (last 12 months + Alt's span per grade) with 53 from Alt; pop 23 grades
 hitmonchan-japanese-galactics-conquest-1st-edition-96 | ONEREAD-DONE | 2026-12-16 | replaced 11 sales (last 12 months + Alt's span per grade) with 44 from Alt; pop 23 grades
 hippowdon-lv-x-japanese-bonds-to-end-of-time-1st-edition-56 | ONEREAD-DONE | 2026-12-16 | replaced 11 sales (last 12 months + Alt's span per grade) with 56 from Alt; pop 18 grades
+luxray-japanese-temple-of-anger-1st-edition | ONEREAD-DONE | 2026-12-16 | replaced 5 sales (last 12 months + Alt's span per grade) with 18 from Alt; pop 13 grades
+kakuna-great-encounters-reverse-holo-73 | ONEREAD-DONE | 2026-12-16 | replaced 5 sales (last 12 months + Alt's span per grade) with 35 from Alt; pop 9 grades
