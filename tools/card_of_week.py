@@ -52,7 +52,8 @@ except Exception:
     pass
 # Cards whose sales are mixed up with a reprint, never picked until the miners fix them (15 Dec 2026):
 # the 2000 Wizards Birthday Pikachu #24 file holds the 2021 Celebrations reprint's ~$150 PSA 10 sales.
-SKIP = {"birthday-pikachu-wizards-black-star-promo-24-holo"}
+SKIP = {"birthday-pikachu-wizards-black-star-promo-24-holo",
+        "rocket-s-tyranitar-japanese-vs-series-holo-142"}   # 16 Dec: same sales as the 1st Edition file (VS was only printed 1st Edition): a duplicate, for the Miners to merge
 VINTAGE_UNTIL = 2007          # owner: vintage and modern are two different spectrums
 
 
@@ -311,6 +312,8 @@ def build():
         total12 = sum(1 for s in d.get("sales") or [] if (day(s.get("d") or "") and 0 <= (TODAY - day(s["d"])).days <= 365))
         perweek = len([1 for dd, _ in t10 if (TODAY - dd).days <= 180]) / (180 / 7)
         era = era_of(d); nm_ = NORMS[era]
+        if era == "modern":   # owner, 16 Dec 2026 17:06: "do picks of the week strictly by mid era and vintage" (no modern picks)
+            continue
         pops = nm_["pops"]
         pop_pct = (100.0 * sum(1 for x in pops if x > pop10) / len(pops)) if (pops and pop10 is not None) else None   # share of same-era cards with a bigger PSA 10 population
         if False:      # owner: scarcity is half the case; population must rate 3 out of 5 or better (scarcer than 40% of its era)
@@ -326,7 +329,7 @@ def build():
         VOL[x[0]] = VOL.get(x[0], 0) + x[1]
     res = {}
     for key, label, lo, hi in TIERS:
-        rows = sorted([c for c in cands if lo <= c["last"] < hi], key=lambda c: (-overall_of(c)[1], -c["score"]))[:3]
+        rows = sorted([c for c in cands if lo <= c["last"] < hi], key=lambda c: (c["era"] != "vintage", -overall_of(c)[1], -c["score"]))[:3]   # owner 16 Dec 17:06: "vintage first", then mid era
         res[key] = dict(label=label, picks=[pick(c, i == 0) for i, c in enumerate(rows)])
     for t_ in res.values():
         for q in t_["picks"]:
