@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 326150 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 326188 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -53895,9 +53895,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8.5**: 1 sale, newest 2026-12-13 at $101
 
 ## 2008 Pokémon Diamond and Pearl Legends Awakened Reverse Holo Mesprit #34
-`mesprit-legends-awakened-reverse-holo-34` · checked 2026-12-16 · -
+`mesprit-legends-awakened-reverse-holo-34` · checked 2026-12-17 · https://alt.xyz/itm/9b15d109-38bf-42b7-948c-b47619c7bfdb/sold
 
-- **CGC 9**: 2 sales, newest 2026-11-08 at $56
+- **PSA 9**: 4 sales, newest 2025-08-05 at $22
+- **PSA 7**: 3 sales, newest 2026-09-09 at $75
+- **PSA 5**: 2 sales, newest 2026-10-06 at $30
+- **CGC 9**: 3 sales, newest 2026-11-08 at $56
+- **CGC 8.5**: 2 sales, newest 2025-10-14 at $20
 
 ## 2008 Pokémon Diamond and Pearl Legends Awakened Reverse Holo Poliwhirl #115
 `poliwhirl-legends-awakened-reverse-holo-115` · checked 2026-12-16 · -
@@ -58023,10 +58027,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2026-08-30 at $41
 
 ## 2008 Pokémon Stormfront Japanese Gyarados #17
-`gyarados-japanese-stormfront-17` · checked 2026-12-16 · -
+`gyarados-japanese-stormfront-17` · checked 2026-12-17 · https://alt.xyz/itm/1b677808-159b-42a7-bc79-071f9ae72215/sold
 
-- **PSA 9**: 1 sale, newest 2026-11-16 at $122
-- **CGC 9**: 1 sale, newest 2026-11-15 at $66
+- **PSA 10**: 12 sales, newest 2026-09-02 at $525
+- **PSA 9**: 5 sales, newest 2026-11-16 at $122
+- **PSA 8**: 4 sales, newest 2026-09-27 at $47
+- **PSA 7**: 2 sales, newest 2026-04-12 at $14
+- **PSA 6**: 1 sale, newest 2026-06-28 at $30
+- **CGC 9**: 3 sales, newest 2026-11-15 at $66
+- **CGC 7.5**: 1 sale, newest 2026-05-17 at $12
 
 ## 2008 Pokémon Stormfront Japanese Holo Charmeleon #91
 `charmeleon-japanese-stormfront-holo-91` · checked 2026-12-16 · https://alt.xyz/itm/583d286e-ab57-4f45-9a7c-1d5a607acccc/sold
