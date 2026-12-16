@@ -7549,3 +7549,5 @@ flygon-lv-x-platinum-rising-rivals-holo-105 | ONEREAD-DONE | 2026-12-17 | replac
 lucario-platinum-rising-rivals-holo-8 | ONEREAD-DONE | 2026-12-17 | replaced 5 sales (last 12 months + Alt's span per grade) with 76 from Alt; pop 25 grades
 giratina-platinum-reverse-holo-28 | ONEREAD-DONE | 2026-12-17 | replaced 8 sales (last 12 months + Alt's span per grade) with 47 from Alt; pop 20 grades
 swablu-platinum-holo-sh5 | ONEREAD-DONE | 2026-12-17 | replaced 21 sales (last 12 months + Alt's span per grade) with 104 from Alt; pop 26 grades
+absol-g-platinum-rising-rivals-holo-1 | ONEREAD-DONE | 2026-12-17 | replaced 8 sales (last 12 months + Alt's span per grade) with 67 from Alt; pop 9 grades
+ponyta-platinum-arceus-reverse-holo-sh11 | ONEREAD-DONE | 2026-12-17 | replaced 37 sales (last 12 months + Alt's span per grade) with 126 from Alt; pop 33 grades
