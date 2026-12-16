@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 317178 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 317249 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -53675,13 +53675,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-12-03 at $120
 
 ## 2008 Pokémon Diamond and Pearl Majestic Dawn Reverse Holo Palkia #11
-`palkia-majestic-dawn-reverse-holo-11` · checked 2026-12-16 · -
+`palkia-majestic-dawn-reverse-holo-11` · checked 2026-12-16 · https://alt.xyz/itm/4a8d28e4-3e53-4354-b83d-8af70d1797f1/sold
 
-- **PSA 9**: 2 sales, newest 2026-11-18 at $936
-- **PSA 8**: 1 sale, newest 2026-11-18 at $301
-- **PSA 7**: 2 sales, newest 2026-12-09 at $81
+- **PSA 9**: 14 sales, newest 2026-11-18 at $936
+- **PSA 8**: 7 sales, newest 2026-11-18 at $301
+- **PSA 7**: 3 sales, newest 2026-12-09 at $81
+- **PSA 6**: 1 sale, newest 2021-11-03 at $30
 - **PSA 1**: 2 sales, newest 2026-10-21 at $112
-- **CGC 8.5**: 1 sale, newest 2026-11-15 at $153
+- **CGC 9.5**: 2 sales, newest 2024-10-12 at $26
+- **CGC 9**: 2 sales, newest 2026-09-01 at $48
+- **CGC 8.5**: 6 sales, newest 2026-11-15 at $153
+- **CGC 7.5**: 1 sale, newest 2024-12-09 at $3
 
 ## 2008 Pokémon Diamond and Pearl Majestic Dawn Reverse Holo Pikachu #70
 `pikachu-majestic-dawn-reverse-holo-70` · checked 2026-12-16 · https://alt.xyz/itm/6ef1aa80-1630-450c-bdf6-a8e86a663363/sold
@@ -56069,11 +56073,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-06-28 at $8
 
 ## 2008 Pokémon Japanese Stormfront Holo Raichu #25
-`raichu-japanese-stormfront-holo-25` · checked 2026-12-16 · -
+`raichu-japanese-stormfront-holo-25` · checked 2026-12-16 · https://alt.xyz/itm/94de56a5-cf33-40ac-8a13-a2b00f5d33a6/sold
 
-- **PSA 10**: 4 sales, newest 2026-10-14 at $944
-- **PSA 9**: 5 sales, newest 2026-10-31 at $97
-- **CGC 9**: 1 sale, newest 2026-11-03 at $78
+- **PSA 10**: 16 sales, newest 2026-10-14 at $944
+- **PSA 9**: 16 sales, newest 2026-10-31 at $97
+- **PSA 8**: 8 sales, newest 2026-11-06 at $25
+- **PSA 7**: 1 sale, newest 2026-12-14 at $44
+- **PSA 6**: 1 sale, newest 2026-08-16 at $29
+- **PSA 2**: 1 sale, newest 2023-11-19 at $12
+- **CGC 10**: 2 sales, newest 2024-12-04 at $35
+- **CGC 9.5**: 1 sale, newest 2026-03-22 at $12
+- **CGC 9**: 2 sales, newest 2026-11-22 at $25
+- **CGC 7**: 1 sale, newest 2026-10-25 at $18
+- **CGC Pristine 10**: 2 sales, newest 2026-11-08 at $468
 
 ## 2008 Pokémon Japanese Stormfront Pichu #23
 `pichu-japanese-stormfront-23` · checked 2026-12-16 · -
