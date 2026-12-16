@@ -7213,3 +7213,5 @@ mewtwo-japanese-heatran-vs-regigigas-competition-deck-kit-1st-edition-150 | ONER
 giratina-holo-japanese-vs-dialga-holo-7 | ONEREAD-DONE | 2026-12-16 | replaced 5 sales (last 12 months + Alt's span per grade) with 26 from Alt; pop 8 grades
 cyruss-conspiracy-japanese-promo-7 | ONEREAD-DONE | 2026-12-16 | replaced 5 sales (last 12 months + Alt's span per grade) with 25 from Alt; pop 6 grades
 palkia-japanese-half-deck-1st-edition-holo-5 | ONEREAD-DONE | 2026-12-16 | replaced 16 sales (last 12 months + Alt's span per grade) with 46 from Alt; pop 21 grades
+politoed-legends-awakened-12 | ONEREAD-DONE | 2026-12-16 | replaced 10 sales (last 12 months + Alt's span per grade) with 77 from Alt; pop 25 grades
+rhyperior-lv-x-japanese-cry-from-mysterious-1st-edition-holo | ONEREAD-DONE | 2026-12-16 | replaced 25 sales (last 12 months + Alt's span per grade) with 24 from Alt; pop 13 grades

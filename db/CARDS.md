@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 318533 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 318599 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -51239,16 +51239,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 1 sale, newest 2026-11-29 at $168
 
 ## 2008 Pokémon Diamond & Pearl Legends Awakened Politoed #12
-`politoed-legends-awakened-12` · checked 2026-12-16 · -
+`politoed-legends-awakened-12` · checked 2026-12-16 · https://alt.xyz/itm/1c88ef57-154a-4728-b352-33e57f8e63ba/sold
 
-- **PSA 9**: 2 sales, newest 2026-10-27 at $800
-- **PSA 8**: 2 sales, newest 2026-11-01 at $310
-- **PSA 7**: 1 sale, newest 2026-11-05 at $200
-- **PSA 6**: 1 sale, newest 2026-10-05 at $150
+- **PSA 10**: 1 sale, newest 2024-04-21 at $2,220
+- **PSA 9**: 16 sales, newest 2026-10-27 at $800
+- **PSA 8**: 14 sales, newest 2026-11-01 at $310
+- **PSA 7**: 14 sales, newest 2026-11-05 at $200
+- **PSA 6**: 4 sales, newest 2026-10-05 at $150
+- **PSA 5**: 1 sale, newest 2026-05-10 at $20
+- **PSA 4**: 1 sale, newest 2025-09-07 at $26
 - **PSA 1**: 1 sale, newest 2026-11-17 at $60
-- **CGC 10**: 1 sale, newest 2026-09-18 at $399
-- **BGS 9**: 1 sale, newest 2026-11-03 at $200
+- **CGC 10**: 4 sales, newest 2026-09-18 at $399
+- **CGC 9**: 7 sales, newest 2026-07-23 at $80
+- **CGC 8.5**: 8 sales, newest 2026-07-23 at $50
+- **CGC 8**: 1 sale, newest 2025-09-05 at $32
+- **CGC 7**: 1 sale, newest 2026-12-06 at $24
+- **BGS 9**: 2 sales, newest 2026-11-03 at $200
 - **CGC 6.5**: 1 sale, newest 2026-10-16 at $100
+- **CGC Authentic**: 1 sale, newest 2026-05-02 at $300
 
 ## 2008 Pokémon Diamond & Pearl Legends Awakened Prerelease Staff #130 Buck's Training
 `buck-s-training-legends-awakened-prerelease-staff-130` · checked 2026-12-11 · https://alt.xyz/itm/c77d4dc6-8bba-420f-baac-234bd1f69c3c/sold
@@ -51939,13 +51947,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-10-05 at $58
 
 ## 2008 Pokémon Diamond and Pearl Cry From the Mysterious Japanese 1st Edition Holo Rhyperior Lv X
-`rhyperior-lv-x-japanese-cry-from-mysterious-1st-edition-holo` · checked 2026-12-16 · -
+`rhyperior-lv-x-japanese-cry-from-mysterious-1st-edition-holo` · checked 2026-12-16 · https://alt.xyz/itm/7a01de04-f893-4131-8870-6d803d042fa4/sold
 
-- **PSA 10**: 11 sales, newest 2026-10-23 at $730
-- **PSA 9**: 10 sales, newest 2026-12-06 at $99
-- **PSA 8**: 2 sales, newest 2026-10-08 at $75
-- **CGC 10**: 1 sale, newest 2026-11-25 at $209
-- **BGS 8**: 1 sale, newest 2026-11-27 at $65
+- **CGC 10**: 8 sales, newest 2026-11-25 at $209
+- **CGC 9**: 2 sales, newest 2026-02-28 at $44
+- **CGC 8.5**: 2 sales, newest 2026-12-05 at $40
+- **CGC 8**: 3 sales, newest 2026-06-14 at $16
+- **CGC 7**: 1 sale, newest 2026-10-14 at $39
+- **CGC 3**: 1 sale, newest 2026-08-02 at $10
+- **CGC 7.5**: 1 sale, newest 2026-11-05 at $49
+- **CGC Authentic**: 2 sales, newest 2026-01-07 at $25
+- **CGC Pristine 10**: 4 sales, newest 2026-10-18 at $396
 
 ## 2008 Pokémon Diamond and Pearl Cry From the Mysterious Japanese 1st Edition Holo Spiritomb #501
 `spiritomb-japanese-cry-from-mysterious-1st-edition-holo-501` · checked 2026-12-16 · -
