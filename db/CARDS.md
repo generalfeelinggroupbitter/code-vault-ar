@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 323364 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 323382 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -53505,11 +53505,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-10-12 at $80
 
 ## 2008 Pokémon Diamond and Pearl Legends Awakened Reverse Holo Jirachi #31
-`jirachi-legends-awakened-reverse-holo-31` · checked 2026-12-16 · -
+`jirachi-legends-awakened-reverse-holo-31` · checked 2026-12-17 · https://alt.xyz/itm/5a08d755-ff9e-4d8d-bdd7-7b516d03be24/sold
 
-- **PSA 8**: 1 sale, newest 2026-11-08 at $280
+- **PSA 9**: 5 sales, newest 2025-04-03 at $19
+- **PSA 8**: 3 sales, newest 2026-11-08 at $280
+- **PSA 6**: 2 sales, newest 2025-06-08 at $17
 - **PSA 1**: 1 sale, newest 2026-09-25 at $163
-- **CGC 8**: 1 sale, newest 2026-12-13 at $132
+- **CGC 9.5**: 1 sale, newest 2025-11-16 at $23
+- **CGC 9**: 2 sales, newest 2026-05-27 at $70
+- **CGC 8.5**: 2 sales, newest 2026-07-19 at $40
+- **CGC 8**: 1 sale, newest 2025-10-24 at $25
 
 ## 2008 Pokémon Diamond and Pearl Legends Awakened Reverse Holo Kingdra #7
 `kingdra-legends-awakened-reverse-holo-7` · checked 2026-12-16 · -
@@ -56762,10 +56767,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 5 sales, newest 2026-12-06 at $128
 
 ## 2008 Pokémon Japanese Infernape Half Deck 1st Edition Holo Rhyperior #8
-`rhyperior-japanese-infernape-half-deck-1st-edition-holo-8` · checked 2026-12-16 · -
+`rhyperior-japanese-infernape-half-deck-1st-edition-holo-8` · checked 2026-12-17 · https://alt.xyz/itm/86db2db3-88e3-495b-b8d2-a1e8c99f6b55/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-18 at $285
-- **PSA 9**: 2 sales, newest 2026-12-04 at $53
+- **CGC 10**: 1 sale, newest 2026-05-03 at $20
+- **CGC 9**: 3 sales, newest 2026-12-06 at $18
+- **CGC 8.5**: 2 sales, newest 2026-11-15 at $16
+- **CGC 8**: 1 sale, newest 2026-11-22 at $14
+- **CGC Pristine 10**: 1 sale, newest 2026-02-08 at $50
 
 ## 2008 Pokémon Japanese Infernape Half Deck 1st Edition Rapidash 4 #1
 `rapidash-4-japanese-infernape-half-deck-1st-edition-1` · checked 2026-12-16 · -

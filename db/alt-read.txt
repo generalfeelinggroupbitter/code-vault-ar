@@ -7378,3 +7378,5 @@ porygon-z-japanese-promo-106 | ONEREAD-DONE | 2026-12-17 | replaced 4 sales (las
 heatran-lv-x-star-promo-holo-dp31 | ONEREAD-DONE | 2026-12-17 | replaced 14 sales (last 12 months + Alt's span per grade) with 103 from Alt; pop 23 grades
 weezing-great-encounters-reverse-holo-31 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 40 from Alt; pop 15 grades
 houndoom-japanese-galactics-conquest-1st-edition-19 | ONEREAD-DONE | 2026-12-17 | replaced 4 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 12 grades
+rhyperior-japanese-infernape-half-deck-1st-edition-holo-8 | ONEREAD-DONE | 2026-12-17 | replaced 4 sales (last 12 months + Alt's span per grade) with 8 from Alt; pop 12 grades
+jirachi-legends-awakened-reverse-holo-31 | ONEREAD-DONE | 2026-12-17 | replaced 3 sales (last 12 months + Alt's span per grade) with 17 from Alt; pop 20 grades
