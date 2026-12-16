@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 317670 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 317772 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -50529,10 +50529,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7**: 1 sale, newest 2026-10-25 at $86
 
 ## 2008 Pokémon Bonds To the End of Time Japanese Holo Jirachi #66
-`jirachi-japanese-bonds-to-end-of-time-holo-66` · checked 2026-12-16 · -
+`jirachi-japanese-bonds-to-end-of-time-holo-66` · checked 2026-12-16 · https://alt.xyz/itm/dc043e88-042b-48e2-936c-59a7738ebfe2/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-22 at $810
-- **PSA 9**: 3 sales, newest 2026-12-14 at $102
+- **PSA 10**: 8 sales, newest 2026-11-22 at $810
+- **PSA 9**: 5 sales, newest 2026-12-14 at $102
+- **PSA 6**: 2 sales, newest 2026-09-27 at $15
+- **CGC 8.5**: 2 sales, newest 2026-02-08 at $22
+- **CGC 7**: 1 sale, newest 2026-02-13 at $12
+- **CGC 5.5**: 1 sale, newest 2026-05-07 at $15
+- **CGC 6**: 2 sales, newest 2024-11-17 at $17
 
 ## 2008 Pokémon Bonds To the End of Time Unlimited Japanese Hippowdon Lv X #56
 `hippowdon-lv-x-japanese-bonds-to-end-of-time-56` · checked 2026-12-16 · https://alt.xyz/itm/a8a76e49-af96-4692-9ba5-ea92aed13b3e/sold
@@ -54432,11 +54437,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-10-15 at $250
 
 ## 2008 Pokémon Dpt Series Promos Movie Commemoration Special Pack 2009 Michina Temple #044DPtP
-`michina-temple-dpt-series-promo-44` · checked 2026-12-16 · -
+`michina-temple-dpt-series-promo-44` · checked 2026-12-16 · https://alt.xyz/itm/7440ae98-bc16-4786-9df4-4fac86deda66/sold
 
-- **PSA 10**: 5 sales, newest 2026-10-04 at $936
-- **PSA 9**: 1 sale, newest 2026-10-01 at $188
-- **CGC 10**: 1 sale, newest 2026-09-27 at $208
+- **PSA 10**: 16 sales, newest 2026-11-22 at $900
+- **PSA 9**: 14 sales, newest 2026-11-22 at $132
+- **PSA 8**: 16 sales, newest 2026-10-03 at $140
+- **PSA 7**: 2 sales, newest 2026-02-03 at $102
+- **PSA 6**: 3 sales, newest 2026-11-16 at $59
+- **PSA 5**: 3 sales, newest 2026-10-21 at $133
+- **CGC 10**: 3 sales, newest 2026-09-27 at $208
+- **CGC 9**: 2 sales, newest 2026-07-06 at $200
+- **CGC 8.5**: 8 sales, newest 2026-09-13 at $110
+- **CGC 8**: 3 sales, newest 2026-11-19 at $40
+- **BGS 10**: 3 sales, newest 2026-09-06 at $630
+- **BGS 9.5**: 5 sales, newest 2026-03-12 at $225
+- **BGS 8.5**: 1 sale, newest 2024-07-05 at $17
+- **BGS Black Label 10**: 3 sales, newest 2026-08-27 at $3,120
+- **CGC 5.5**: 3 sales, newest 2026-08-02 at $54
+- **CGC 6**: 1 sale, newest 2024-06-04 at $11
+- **CGC 6.5**: 1 sale, newest 2024-09-18 at $12
+- **CGC 7.5**: 1 sale, newest 2026-07-19 at $49
+- **CGC Pristine 10**: 5 sales, newest 2026-10-02 at $677
 
 ## 2008 Pokémon Dpt Series Promos Victory Medal #036DPtP
 `victory-medal-dpt-series-promo-36` · checked 2026-12-16 · -
