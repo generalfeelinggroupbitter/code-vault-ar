@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 326188 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 326221 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -50899,10 +50899,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2024-07-29 at $16
 
 ## 2008 Pokémon Bonds To the End of Time Unlimited Japanese Munchlax #69
-`munchlax-japanese-bonds-to-end-of-time-69` · checked 2026-12-16 · -
+`munchlax-japanese-bonds-to-end-of-time-69` · checked 2026-12-17 · https://alt.xyz/itm/78937165-b69c-42d0-9ee6-8ca7566749a9/sold
 
-- **PSA 9**: 3 sales, newest 2026-11-14 at $103
+- **PSA 10**: 2 sales, newest 2026-06-10 at $1,400
+- **PSA 9**: 4 sales, newest 2026-11-14 at $103
 - **CGC 9**: 1 sale, newest 2026-10-27 at $50
+- **CGC 8.5**: 1 sale, newest 2024-12-08 at $12
 
 ## 2008 Pokémon Bonds To the End of Time Unlimited Japanese Roserade Gl #7
 `roserade-gl-japanese-bonds-to-end-of-time-7` · checked 2026-12-16 · https://alt.xyz/itm/218aac35-e825-47f0-ad5b-539d48417456/sold
@@ -52042,9 +52044,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 3 sales, newest 2026-11-14 at $24
 
 ## 2008 Pokémon Diamond & Pearl Stormfront Prerelease-Staff Piloswine #46
-`piloswine-stormfront-staff-prerelease-46` · checked 2026-12-16 · -
+`piloswine-stormfront-staff-prerelease-46` · checked 2026-12-17 · https://alt.xyz/itm/85ba1dc5-7e1b-4d00-8284-26c80b7878d3/sold
 
-- **PSA 8**: 2 sales, newest 2026-10-09 at $100
+- **PSA 9**: 15 sales, newest 2026-06-26 at $115
+- **PSA 8**: 10 sales, newest 2026-10-09 at $100
+- **PSA 7**: 3 sales, newest 2024-04-28 at $27
+- **PSA 6**: 2 sales, newest 2026-06-18 at $73
+- **PSA 5**: 1 sale, newest 2024-02-10 at $32
 
 ## 2008 Pokémon Diamond & Pearl Stormfront Raichu Lv.X #99 Holo
 `raichu-lv-x-stormfront-holo-99` · checked 2026-12-16 · https://alt.xyz/itm/9ae2335f-ba28-41d4-9f9f-5488d6d54cf1/sold

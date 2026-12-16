@@ -7482,3 +7482,5 @@ kabutops-majestic-dawn-reverse-holo-6 | ONEREAD-DONE | 2026-12-17 | replaced 2 s
 pichu-stormfront-reverse-holo-45 | ONEREAD-DONE | 2026-12-17 | replaced 3 sales (last 12 months + Alt's span per grade) with 45 from Alt; pop 22 grades
 gyarados-japanese-stormfront-17 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 28 from Alt; pop 15 grades
 mesprit-legends-awakened-reverse-holo-34 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 14 from Alt; pop 22 grades
+piloswine-stormfront-staff-prerelease-46 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 31 from Alt; pop 6 grades
+munchlax-japanese-bonds-to-end-of-time-69 | ONEREAD-DONE | 2026-12-17 | replaced 4 sales (last 12 months + Alt's span per grade) with 8 from Alt; pop 7 grades
