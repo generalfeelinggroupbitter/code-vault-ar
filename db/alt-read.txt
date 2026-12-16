@@ -7052,3 +7052,5 @@ raichu-stormfront-holo-8 | MACHINE-FAIL | 2026-12-16 | no exact match in Alt sea
 porygon2-great-encounters-staff-prerelease-49 | MACHINE-FAIL | 2026-12-16 | no exact match in Alt search; Alt showed: nothing
 voltorb-stormfront-reverse-holo-sh3 | MACHINE-FAIL | 2026-12-16 | no exact match in Alt search; Alt showed: nothing
 pikachu-star-promo-holo-dp16 | MACHINE-FAIL | 2026-12-16 | no exact match in Alt search; Alt showed: nothing
+darkrai-great-encounters-reverse-holo-3 | ONEREAD-DONE | 2026-12-16 | replaced 9 sales (last 12 months + Alt's span per grade) with 48 from Alt; pop 17 grades
+pachirisu-great-encounters-holo-5 | ONEREAD-DONE | 2026-12-16 | replaced 15 sales (last 12 months + Alt's span per grade) with 74 from Alt; pop 20 grades
