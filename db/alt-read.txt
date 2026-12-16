@@ -7432,3 +7432,5 @@ porygon-great-encounters-reverse-holo-81 | ONEREAD-DONE | 2026-12-17 | replaced 
 houndour-great-encounters-reverse-holo-69 | ONEREAD-DONE | 2026-12-17 | replaced 3 sales (last 12 months + Alt's span per grade) with 61 from Alt; pop 14 grades
 bastiodon-gl-japanese-bonds-to-end-of-time-1st-edition-67 | ONEREAD-DONE | 2026-12-17 | replaced 5 sales (last 12 months + Alt's span per grade) with 61 from Alt; pop 21 grades
 probopass-japanese-temple-of-anger-1st-edition-350 | ONEREAD-DONE | 2026-12-17 | replaced 3 sales (last 12 months + Alt's span per grade) with 15 from Alt; pop 16 grades
+slugma-great-encounters-reverse-holo-83 | ONEREAD-DONE | 2026-12-17 | replaced 4 sales (last 12 months + Alt's span per grade) with 61 from Alt; pop 14 grades
+swablu-great-encounters-reverse-holo-86 | ONEREAD-DONE | 2026-12-17 | replaced 4 sales (last 12 months + Alt's span per grade) with 60 from Alt; pop 15 grades
