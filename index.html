@@ -364,9 +364,9 @@ html, body { font-family: Poppins, system-ui, sans-serif; }
 .realbar { font: 700 13px Poppins, sans-serif; } .realbar .dot { background: var(--red); } .realbar.ok .dot { background: #19a34a; }
 .realbar button { background: #111; color: #fff; font: 700 12px Poppins, sans-serif; }
 .realbar .torch { background: #eceef1; color: #111; } .realbar .torch[aria-pressed="true"] { background: var(--red); color: #fff; }
-.rframe { --c: #ffffff; } .rframe.ok { --c: var(--red); } .rframe::after { background: #fff; box-shadow: 0 0 10px rgba(255,255,255,.8); }
+.rframe { --c: #ffffff; } .rframe.ok { --c: var(--red); } .rframe::after { background: none; border-top-color: #fff; filter: drop-shadow(0 0 6px rgba(255,255,255,.9)); }   /* 16 Dec 22:10 (owner: "I dont understand this red block"): since cv-app-475 the line is the TOP BORDER of a frame-tall box, so a white background filled the whole box */
 .rframe .lz { border-color: rgba(255,255,255,.85); color: #fff; font: 700 10px Poppins, sans-serif; } .rframe span { color: #fff; font: 700 11px Poppins, sans-serif; letter-spacing: .04em; text-transform: none; text-shadow: 0 1px 6px rgba(0,0,0,.7); }
-.snapv .scanline { background: #fff; box-shadow: 0 0 18px 4px rgba(255,255,255,.6); }
+.snapv .scanline { background: none; border-top-color: #fff; filter: drop-shadow(0 0 10px rgba(255,255,255,.8)); }
 .snapstat { font: 700 13.5px Poppins, sans-serif; }
 .srf { font: 700 10.5px Poppins, sans-serif; letter-spacing: .06em; } .srf input, .field input { background: #f3f4f6; color: #111; border-color: transparent; font: 600 15px Poppins, sans-serif; }
 .srlabel { background: #f3f4f6; }
