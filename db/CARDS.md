@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 325931 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 325961 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -52658,10 +52658,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2024-12-22 at $46
 
 ## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Baltoy #60
-`baltoy-great-encounters-reverse-holo-60` · checked 2026-12-16 · -
+`baltoy-great-encounters-reverse-holo-60` · checked 2026-12-17 · https://alt.xyz/itm/295c0a29-99d2-47de-a56f-dfa81323bdbe/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-29 at $136
-- **CGC 10**: 1 sale, newest 2026-10-02 at $115
+- **PSA 10**: 2 sales, newest 2025-09-07 at $89
+- **PSA 9**: 4 sales, newest 2026-10-29 at $136
+- **PSA 8**: 1 sale, newest 2026-03-01 at $26
+- **CGC 10**: 5 sales, newest 2026-10-02 at $115
+- **CGC 9.5**: 1 sale, newest 2026-09-09 at $11
+- **CGC 9**: 4 sales, newest 2026-02-20 at $13
+- **CGC Authentic**: 5 sales, newest 2026-03-13 at $6
 
 ## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Beedrill #13
 `beedrill-great-encounters-reverse-holo-13` · checked 2026-12-16 · https://alt.xyz/itm/59731c6a-4f17-4f06-922d-1c2b636cda2c/sold
@@ -57211,9 +57216,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-10-02 at $51
 
 ## 2008 Pokémon Japanese Giratina Half Deck 1st Edition Turtwig #1
-`turtwig-japanese-giratina-half-deck-1st-edition-1` · checked 2026-12-16 · -
+`turtwig-japanese-giratina-half-deck-1st-edition-1` · checked 2026-12-17 · https://alt.xyz/itm/73ae65db-2179-4518-b14d-b07e8bb22cb4/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-11 at $135
+- **PSA 10**: 8 sales, newest 2026-10-11 at $135
+- **PSA 9**: 4 sales, newest 2026-09-29 at $41
 
 ## 2008 Pokémon Japanese Giratina Vs. Dialga Giratina Half Deck Giratina-Holo #7
 `giratina-holo-japanese-vs-dialga-holo-7` · checked 2026-12-16 · https://alt.xyz/itm/4fec499c-152e-4498-9e34-ba28a3d38d81/sold

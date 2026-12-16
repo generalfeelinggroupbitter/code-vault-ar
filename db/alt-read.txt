@@ -7472,3 +7472,5 @@ magnezone-japanese-intense-fight-in-destroyed-sky-68 | ONEREAD-DONE | 2026-12-17
 bubble-coat-reverse-foil-legends-awakened-reverse-holo-129 | ONEREAD-DONE | 2026-12-17 | replaced 3 sales (last 12 months + Alt's span per grade) with 8 from Alt; pop 9 grades
 mamoswine-gl-japanese-bonds-to-end-of-time-1st-edition-25 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 8 from Alt; pop 11 grades
 ho-oh-holo-german-secret-wonders-holo-10 | ONEREAD-DONE | 2026-12-17 | replaced 4 sales (last 12 months + Alt's span per grade) with 6 from Alt; pop 5 grades
+turtwig-japanese-giratina-half-deck-1st-edition-1 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 12 from Alt; pop 3 grades
+baltoy-great-encounters-reverse-holo-60 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 22 from Alt; pop 12 grades
