@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 313534 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 313689 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -50158,18 +50158,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 1 sale, newest 2026-11-01 at $56
 
 ## 2008 Pokémon 11th Movie Commemoration Promo Japanese Holo Reverse World's Giratina #5
-`reverse-worlds-giratina-japanese-11th-movie-commemoration-promo-reverse-holo-5` · checked 2026-12-16 · -
+`reverse-worlds-giratina-japanese-11th-movie-commemoration-promo-reverse-holo-5` · checked 2026-12-16 · https://alt.xyz/itm/4c60a1a0-5606-40cb-b0f5-2e2665bde0d6/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-15 at $450
 - **PSA 9**: 16 sales, newest 2026-12-05 at $103
-- **PSA 8**: 3 sales, newest 2026-11-14 at $110
-- **PSA 7**: 1 sale, newest 2026-12-06 at $72
-- **PSA 6**: 4 sales, newest 2026-12-07 at $70
-- **PSA 1**: 1 sale, newest 2026-11-06 at $76
-- **CGC 10**: 2 sales, newest 2026-09-27 at $2,520
-- **CGC 9**: 4 sales, newest 2026-11-22 at $56
-- **CGC 8.5**: 1 sale, newest 2026-10-14 at $103
-- **CGC 8**: 1 sale, newest 2026-12-13 at $52
+- **PSA 8**: 15 sales, newest 2026-11-14 at $110
+- **PSA 7**: 8 sales, newest 2026-12-06 at $72
+- **PSA 6**: 15 sales, newest 2026-12-07 at $70
+- **PSA 5**: 11 sales, newest 2026-08-09 at $56
+- **PSA 1**: 2 sales, newest 2026-11-06 at $76
+- **CGC 10**: 14 sales, newest 2026-09-27 at $2,520
+- **CGC 9.5**: 2 sales, newest 2026-04-12 at $62
+- **CGC 9**: 16 sales, newest 2026-12-15 at $193
+- **CGC 8.5**: 10 sales, newest 2026-10-14 at $103
+- **CGC 8**: 4 sales, newest 2026-08-23 at $70
+- **BGS 10**: 4 sales, newest 2025-09-04 at $270
+- **BGS 9.5**: 3 sales, newest 2024-09-08 at $19
+- **BGS 9**: 3 sales, newest 2026-02-27 at $136
+- **BGS 8.5**: 2 sales, newest 2026-06-21 at $103
+- **BGS Black Label 10**: 1 sale, newest 2026-08-30 at $10,502
+- **CGC 5**: 1 sale, newest 2026-08-02 at $41
+- **CGC 6**: 2 sales, newest 2026-11-18 at $30
+- **CGC 6.5**: 3 sales, newest 2026-10-18 at $41
+- **CGC 7.5**: 3 sales, newest 2026-05-31 at $47
+- **CGC Pristine 10**: 14 sales, newest 2026-12-08 at $223
 
 ## 2008 Pokémon 11th Movie Commemoration Promo Japanese Holo Shieldon #007
 `shieldon-japanese-11th-movie-commemoration-promo-holo-7` · checked 2026-12-16 · -
@@ -54500,13 +54512,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 2 sales, newest 2025-07-24 at $1,400
 
 ## 2008 Pokémon Intense Fight In the Destroyed Sky Japanese 1st Edition Holo Drifloon #44
-`drifloon-japanese-intense-fight-in-destroyed-sky-1st-edition-holo-44` · checked 2026-12-16 · -
+`drifloon-japanese-intense-fight-in-destroyed-sky-1st-edition-holo-44` · checked 2026-12-16 · https://alt.xyz/itm/d1cc687c-8fd0-4355-945d-5c7aa4743fce/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-15 at $3,000
-- **PSA 9**: 5 sales, newest 2026-10-25 at $485
-- **PSA 8**: 5 sales, newest 2026-11-12 at $276
-- **PSA 7**: 1 sale, newest 2026-10-22 at $90
-- **CGC 9**: 1 sale, newest 2026-10-06 at $150
+- **PSA 10**: 15 sales, newest 2026-11-15 at $3,000
+- **PSA 9**: 16 sales, newest 2026-10-25 at $485
+- **PSA 8**: 12 sales, newest 2026-11-12 at $276
+- **PSA 7**: 4 sales, newest 2026-10-22 at $90
+- **PSA 6**: 1 sale, newest 2025-02-21 at $40
+- **CGC 9**: 2 sales, newest 2026-10-06 at $150
+- **CGC 8.5**: 1 sale, newest 2025-06-02 at $14
+- **PSA 7.5**: 1 sale, newest 2021-04-07 at $122
 
 ## 2008 Pokémon Intense Fight In the Destroyed Sky Japanese 1st Edition Holo Dusknoir Lv X #42
 `dusknoir-lv-x-japanese-intense-fight-in-destroyed-sky-1st-edition-holo-42` · checked 2026-12-16 · -
