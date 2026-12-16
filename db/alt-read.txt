@@ -6981,3 +6981,5 @@ cresselia-lv-x-great-encounters-holo-103 | ONEREAD-DONE | 2026-12-16 | replaced 
 flying-pikachu-japanese-bonds-to-end-of-time-holo-90 | ONEREAD-DONE | 2026-12-16 | replaced 5 sales (last 12 months + Alt's span per grade) with 13 from Alt; pop 14 grades
 mewtwo-legends-awakened-holo-11 | ONEREAD-DONE | 2026-12-16 | replaced 29 sales (last 12 months + Alt's span per grade) with 128 from Alt; pop 35 grades
 palkia-majestic-dawn-holo-11 | ONEREAD-DONE | 2026-12-16 | replaced 21 sales (last 12 months + Alt's span per grade) with 91 from Alt; pop 31 grades
+mesprit-lv-x-legends-awakened-holo-143 | ONEREAD-DONE | 2026-12-16 | replaced 19 sales (last 12 months + Alt's span per grade) with 107 from Alt; pop 31 grades
+zapdos-majestic-dawn-holo-14 | ONEREAD-DONE | 2026-12-16 | replaced 33 sales (last 12 months + Alt's span per grade) with 119 from Alt; pop 33 grades

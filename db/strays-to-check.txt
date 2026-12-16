@@ -508,3 +508,7 @@ cresselia-lv-x-great-encounters-holo-103 | CGC 8.5 | $15 | 2024-09-30 | Alt-repo
 cresselia-lv-x-great-encounters-holo-103 | PSA 4 | $7 | 2023-12-10 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $32 | OPEN
 palkia-majestic-dawn-holo-11 | PSA 8 | $14 | 2025-03-28 | Alt-reported eBay (auction) | grade median $127 | OPEN
 palkia-majestic-dawn-holo-11 | PSA 8.5 | $26 | 2022-09-17 | Alt-reported eBay (auction) | grade median $120 | OPEN
+mesprit-lv-x-legends-awakened-holo-143 | PSA 6 | $15 | 2022-07-10 | Alt-reported eBay (auction) | grade median $78 | OPEN
+mesprit-lv-x-legends-awakened-holo-143 | BGS 9 | $91 | 2022-05-01 | Alt-reported eBay (auction) | grade median $370 | OPEN
+zapdos-majestic-dawn-holo-14 | PSA 7 | $12 | 2024-10-19 | Alt-reported eBay (auction) | grade median $69 | OPEN
+zapdos-majestic-dawn-holo-14 | PSA 7 | $10 | 2024-05-02 | Alt-reported eBay (auction) | grade median $69 | OPEN

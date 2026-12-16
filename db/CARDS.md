@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 309451 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 309625 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -52382,17 +52382,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2026-11-15 at $77
 
 ## 2008 Pokémon Diamond and Pearl Legends Awakened Holo Mesprit Lv X #143
-`mesprit-lv-x-legends-awakened-holo-143` · checked 2026-12-16 · -
+`mesprit-lv-x-legends-awakened-holo-143` · checked 2026-12-16 · https://alt.xyz/itm/7e5fe7b5-5c8d-4e99-981f-49a942fb3bd2/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-04 at $66,000
-- **PSA 9**: 3 sales, newest 2026-11-18 at $2,025
-- **PSA 8**: 5 sales, newest 2026-12-12 at $328
-- **PSA 7**: 2 sales, newest 2026-11-15 at $186
-- **PSA 5**: 1 sale, newest 2026-09-27 at $140
+- **PSA 10**: 5 sales, newest 2026-10-04 at $66,000
+- **PSA 9**: 16 sales, newest 2026-11-18 at $2,025
+- **PSA 8**: 16 sales, newest 2026-12-12 at $328
+- **PSA 7**: 16 sales, newest 2026-11-15 at $186
+- **PSA 6**: 10 sales, newest 2026-08-16 at $135
+- **PSA 5**: 7 sales, newest 2026-09-27 at $140
+- **PSA 4**: 2 sales, newest 2025-09-27 at $27
 - **PSA 3**: 1 sale, newest 2026-09-27 at $115
-- **CGC 7**: 1 sale, newest 2026-11-08 at $144
-- **BGS 9**: 2 sales, newest 2026-09-24 at $780
-- **CGC 7.5**: 3 sales, newest 2026-12-13 at $91
+- **PSA 2**: 1 sale, newest 2026-04-15 at $29
+- **CGC 10**: 3 sales, newest 2026-02-04 at $2,800
+- **CGC 9.5**: 4 sales, newest 2025-08-18 at $125
+- **CGC 9**: 5 sales, newest 2025-12-27 at $100
+- **CGC 8.5**: 3 sales, newest 2026-05-02 at $189
+- **CGC 8**: 1 sale, newest 2025-09-22 at $80
+- **CGC 7**: 2 sales, newest 2026-11-08 at $144
+- **BGS 9**: 6 sales, newest 2026-09-24 at $1,697
+- **BGS 8.5**: 1 sale, newest 2025-07-12 at $117
+- **BGS 6**: 1 sale, newest 2026-07-26 at $42
+- **BGS 7.5**: 1 sale, newest 2024-07-13 at $21
+- **CGC 6**: 1 sale, newest 2024-12-28 at $27
+- **CGC 7.5**: 2 sales, newest 2026-12-06 at $106
+- **CGC Authentic**: 1 sale, newest 2025-08-04 at $30
+- **PSA 8.5**: 1 sale, newest 2024-10-20 at $100
+- **SGC 9**: 1 sale, newest 2023-03-30 at $38
 
 ## 2008 Pokémon Diamond and Pearl Legends Awakened Holo Mewtwo #11
 `mewtwo-legends-awakened-holo-11` · checked 2026-12-16 · https://alt.xyz/itm/ff570679-bf30-4752-9fb4-73259b83249d/sold
@@ -52830,16 +52845,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-11-20 at $125
 
 ## 2008 Pokémon Diamond and Pearl Majestic Dawn Holo Zapdos #14
-`zapdos-majestic-dawn-holo-14` · checked 2026-12-16 · -
+`zapdos-majestic-dawn-holo-14` · checked 2026-12-16 · https://alt.xyz/itm/b2543c03-46fe-4c1c-9b96-0b04809cd86a/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-22 at $30,000
-- **PSA 9**: 8 sales, newest 2026-11-29 at $384
-- **PSA 8**: 8 sales, newest 2026-12-06 at $280
-- **PSA 7**: 7 sales, newest 2026-12-11 at $150
-- **PSA 6**: 2 sales, newest 2026-11-21 at $55
+- **PSA 10**: 5 sales, newest 2026-10-22 at $58,380
+- **PSA 9**: 15 sales, newest 2026-11-17 at $952
+- **PSA 8**: 16 sales, newest 2026-12-06 at $280
+- **PSA 7**: 16 sales, newest 2026-12-11 at $150
+- **PSA 6**: 9 sales, newest 2026-11-21 at $55
+- **PSA 5**: 2 sales, newest 2025-03-25 at $11
+- **PSA 4**: 1 sale, newest 2026-02-15 at $8
 - **PSA 1**: 2 sales, newest 2026-11-19 at $60
-- **CGC 8.5**: 1 sale, newest 2026-11-25 at $76
-- **BGS 8.5**: 1 sale, newest 2026-10-25 at $282
+- **CGC 9.5**: 5 sales, newest 2026-07-05 at $250
+- **CGC 9**: 14 sales, newest 2026-09-09 at $250
+- **CGC 8.5**: 16 sales, newest 2026-11-25 at $76
+- **CGC 8**: 5 sales, newest 2026-09-01 at $90
+- **CGC 7**: 1 sale, newest 2025-07-07 at $22
+- **BGS 9.5**: 1 sale, newest 2025-08-26 at $350
+- **BGS 8.5**: 2 sales, newest 2026-10-25 at $282
+- **BGS 8**: 1 sale, newest 2022-11-16 at $19
+- **CGC 6.5**: 2 sales, newest 2026-02-10 at $20
+- **CGC 7.5**: 3 sales, newest 2026-11-25 at $41
+- **CGC Authentic**: 1 sale, newest 2026-07-21 at $45
 - **PSA 1.5**: 1 sale, newest 2026-11-24 at $55
 - **PSA 8.5**: 1 sale, newest 2026-10-05 at $800
 
