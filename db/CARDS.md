@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 313893 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 313972 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -50349,13 +50349,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-11-08 at $65
 
 ## 2008 Pokémon Bonds To the End of Time Japanese 1st Edition Holo Flygon Lv X #73
-`flygon-lv-x-japanese-bonds-to-end-of-time-1st-edition-holo-73` · checked 2026-12-16 · -
+`flygon-lv-x-japanese-bonds-to-end-of-time-1st-edition-holo-73` · checked 2026-12-16 · https://alt.xyz/itm/ce4bd60e-5af2-481f-81a7-4d87b343ca5d/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-05 at $708
-- **PSA 9**: 10 sales, newest 2026-12-06 at $200
-- **PSA 8**: 2 sales, newest 2026-12-13 at $120
-- **PSA 7**: 1 sale, newest 2026-10-04 at $72
-- **BGS 9.5**: 1 sale, newest 2026-10-02 at $500
+- **PSA 10**: 9 sales, newest 2026-12-05 at $708
+- **PSA 9**: 16 sales, newest 2026-12-06 at $200
+- **PSA 8**: 10 sales, newest 2026-12-13 at $120
+- **PSA 7**: 3 sales, newest 2026-10-04 at $72
+- **PSA 6**: 4 sales, newest 2025-11-13 at $34
+- **CGC 10**: 3 sales, newest 2025-10-19 at $150
+- **CGC 9.5**: 1 sale, newest 2026-03-22 at $84
+- **CGC 8.5**: 1 sale, newest 2024-08-29 at $13
+- **BGS 10**: 4 sales, newest 2026-03-29 at $810
+- **BGS 9.5**: 2 sales, newest 2026-10-02 at $500
+- **CGC 6.5**: 1 sale, newest 2025-01-21 at $6
+- **CGC Authentic**: 1 sale, newest 2026-01-01 at $15
+- **CGC Pristine 10**: 1 sale, newest 2026-05-10 at $595
 
 ## 2008 Pokémon Bonds To the End of Time Japanese 1st Edition Holo Jirachi #66
 `jirachi-japanese-bonds-to-end-of-time-1st-edition-holo-66` · checked 2026-12-16 · -
@@ -55861,13 +55869,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-11-15 at $66
 
 ## 2008 Pokémon Stormfront Japanese Holo Charmeleon #91
-`charmeleon-japanese-stormfront-holo-91` · checked 2026-12-16 · -
+`charmeleon-japanese-stormfront-holo-91` · checked 2026-12-16 · https://alt.xyz/itm/583d286e-ab57-4f45-9a7c-1d5a607acccc/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-08 at $2,800
-- **PSA 9**: 4 sales, newest 2026-12-06 at $180
-- **PSA 8**: 1 sale, newest 2026-11-13 at $51
-- **PSA 6**: 1 sale, newest 2026-10-28 at $80
-- **CGC 9**: 1 sale, newest 2026-11-01 at $64
+- **PSA 10**: 16 sales, newest 2026-11-08 at $2,800
+- **PSA 9**: 16 sales, newest 2026-12-06 at $180
+- **PSA 8**: 15 sales, newest 2026-11-15 at $37
+- **PSA 7**: 4 sales, newest 2024-10-12 at $6
+- **PSA 6**: 3 sales, newest 2026-10-28 at $80
+- **CGC 10**: 3 sales, newest 2026-05-01 at $180
+- **CGC 9**: 2 sales, newest 2026-11-01 at $64
+- **CGC 8.5**: 2 sales, newest 2025-11-23 at $17
+- **CGC 8**: 1 sale, newest 2026-09-14 at $47
+- **CGC 6**: 1 sale, newest 2026-11-29 at $31
 
 ## 2008 Pokémon Stormfront Japanese Holo Dialga #71
 `dialga-japanese-stormfront-holo-71` · checked 2026-12-16 · -
