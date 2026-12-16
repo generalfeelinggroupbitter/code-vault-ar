@@ -7031,3 +7031,5 @@ pikachu-japanese-promo-99 | ONEREAD-DONE | 2026-12-16 | replaced 4 sales (last 1
 captain-pikachu-japanese-promo | ONEREAD-DONE | 2026-12-16 | replaced 2 sales (last 12 months + Alt's span per grade) with 7 from Alt; pop 8 grades
 unown-g-great-encounters-reverse-holo-57 | ONEREAD-DONE | 2026-12-16 | replaced 4 sales (last 12 months + Alt's span per grade) with 10 from Alt; pop 14 grades
 kangaskhan-majestic-dawn-reverse-holo-38 | ONEREAD-DONE | 2026-12-16 | replaced 3 sales (last 12 months + Alt's span per grade) with 29 from Alt; pop 17 grades
+mewtwo-majestic-dawn-holo-9 | ONEREAD-DONE | 2026-12-16 | replaced 33 sales (last 12 months + Alt's span per grade) with 145 from Alt; pop 31 grades
+regigigas-lv-x-star-promo-holo-dp30 | ONEREAD-DONE | 2026-12-16 | replaced 32 sales (last 12 months + Alt's span per grade) with 127 from Alt; pop 28 grades

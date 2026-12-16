@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 312358 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 312565 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -51628,19 +51628,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2026-10-12 at $65
 
 ## 2008 Pokémon Diamond and Pearl Black Star Promo Holo Regigigas Lv X #DP30
-`regigigas-lv-x-star-promo-holo-dp30` · checked 2026-12-16 · -
+`regigigas-lv-x-star-promo-holo-dp30` · checked 2026-12-16 · https://alt.xyz/itm/4d1fab8c-bf76-43ff-8649-56f8e22b95f5/sold
 
-- **PSA 9**: 6 sales, newest 2026-12-06 at $2,500
-- **PSA 8**: 3 sales, newest 2026-11-22 at $377
-- **PSA 7**: 11 sales, newest 2026-11-28 at $273
-- **PSA 6**: 4 sales, newest 2026-11-15 at $100
-- **PSA 5**: 2 sales, newest 2026-12-09 at $70
-- **PSA 1**: 1 sale, newest 2026-09-20 at $116
-- **CGC 9**: 1 sale, newest 2026-11-29 at $288
-- **CGC 8.5**: 1 sale, newest 2026-11-23 at $123
+- **PSA 10**: 2 sales, newest 2024-07-09 at $3,725
+- **PSA 9**: 15 sales, newest 2026-12-06 at $2,500
+- **PSA 8**: 16 sales, newest 2026-11-22 at $377
+- **PSA 7**: 16 sales, newest 2026-11-28 at $273
+- **PSA 6**: 16 sales, newest 2026-12-15 at $70
+- **PSA 5**: 8 sales, newest 2026-12-09 at $70
+- **PSA 4**: 9 sales, newest 2026-07-02 at $62
+- **PSA 3**: 3 sales, newest 2026-08-02 at $26
+- **PSA 1**: 10 sales, newest 2026-09-20 at $116
+- **CGC 9**: 2 sales, newest 2026-11-29 at $288
+- **CGC 8.5**: 2 sales, newest 2026-11-23 at $123
 - **CGC 8**: 1 sale, newest 2026-12-06 at $126
-- **CGC 6**: 1 sale, newest 2026-11-08 at $66
-- **CGC 7.5**: 1 sale, newest 2026-10-18 at $150
+- **CGC 7**: 6 sales, newest 2026-07-29 at $32
+- **CGC 3**: 1 sale, newest 2024-12-31 at $8
+- **CGC 4.5**: 1 sale, newest 2026-09-17 at $42
+- **CGC 5**: 4 sales, newest 2026-09-28 at $49
+- **CGC 5.5**: 1 sale, newest 2026-11-22 at $15
+- **CGC 6**: 4 sales, newest 2026-11-08 at $66
+- **CGC 6.5**: 2 sales, newest 2025-12-25 at $25
+- **CGC 7.5**: 7 sales, newest 2026-10-18 at $150
+- **CGC Authentic**: 1 sale, newest 2026-11-08 at $16
 
 ## 2008 Pokémon Diamond and Pearl Black Star Promo Holo Rhyperior Lv X #DP29
 `rhyperior-lv-x-star-promo-holo-dp29` · checked 2026-12-16 · -
@@ -53011,20 +53021,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 1 sale, newest 2026-10-01 at $100
 
 ## 2008 Pokémon Diamond and Pearl Majestic Dawn Holo Mewtwo #9
-`mewtwo-majestic-dawn-holo-9` · checked 2026-12-16 · -
+`mewtwo-majestic-dawn-holo-9` · checked 2026-12-16 · https://alt.xyz/itm/a7a2f5d5-b6be-46c2-ade3-7137d9fecda7/sold
 
-- **PSA 9**: 4 sales, newest 2026-12-13 at $1,350
-- **PSA 8**: 3 sales, newest 2026-12-09 at $320
-- **PSA 7**: 5 sales, newest 2026-12-11 at $430
-- **PSA 6**: 4 sales, newest 2026-11-22 at $129
-- **PSA 5**: 2 sales, newest 2026-10-26 at $265
-- **PSA 1**: 1 sale, newest 2026-10-07 at $230
-- **CGC 9**: 2 sales, newest 2026-11-01 at $610
-- **CGC 8.5**: 4 sales, newest 2026-12-02 at $231
-- **CGC 8**: 1 sale, newest 2026-10-19 at $305
-- **CGC 7**: 1 sale, newest 2026-09-24 at $130
-- **CGC 6.5**: 1 sale, newest 2026-11-01 at $79
-- **CGC 7.5**: 5 sales, newest 2026-11-23 at $250
+- **PSA 10**: 5 sales, newest 2026-08-02 at $45,600
+- **PSA 9**: 15 sales, newest 2026-12-13 at $1,350
+- **PSA 8**: 16 sales, newest 2026-12-09 at $320
+- **PSA 7**: 16 sales, newest 2026-12-11 at $430
+- **PSA 6**: 16 sales, newest 2026-11-22 at $129
+- **PSA 5**: 10 sales, newest 2026-10-26 at $265
+- **PSA 1**: 4 sales, newest 2026-10-07 at $230
+- **CGC 10**: 3 sales, newest 2025-07-15 at $266
+- **CGC 9.5**: 1 sale, newest 2026-06-14 at $293
+- **CGC 9**: 13 sales, newest 2026-11-01 at $610
+- **CGC 8.5**: 12 sales, newest 2026-12-02 at $231
+- **CGC 8**: 3 sales, newest 2026-10-19 at $305
+- **CGC 7**: 5 sales, newest 2026-09-24 at $130
+- **BGS 8.5**: 1 sale, newest 2025-08-06 at $99
+- **BGS 7.5**: 1 sale, newest 2026-09-06 at $111
+- **CGC 5**: 2 sales, newest 2026-07-12 at $65
+- **CGC 5.5**: 1 sale, newest 2026-06-03 at $50
+- **CGC 6.5**: 3 sales, newest 2026-11-01 at $79
+- **CGC 7.5**: 10 sales, newest 2026-11-23 at $250
+- **CGC Authentic**: 4 sales, newest 2026-11-29 at $94
+- **PSA Authentic**: 3 sales, newest 2026-09-02 at $250
+- **SGC 5**: 1 sale, newest 2026-12-14 at $53
 
 ## 2008 Pokémon Diamond and Pearl Majestic Dawn Holo Palkia #11
 `palkia-majestic-dawn-holo-11` · checked 2026-12-16 · https://alt.xyz/itm/48fb0cb2-3de8-4dfa-85f8-11efb0aea390/sold
