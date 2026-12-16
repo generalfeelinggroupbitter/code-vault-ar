@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 324071 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 324134 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -50327,9 +50327,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 5**: 1 sale, newest 2026-11-12 at $1,061
 
 ## 2008 Pokémon Bonds To the End of Time 1st Edition Japanese 1st Edition Holo Mismagius Gl #46
-`mismagius-gl-japanese-bonds-to-end-of-time-1st-edition-holo-46` · checked 2026-12-16 · -
+`mismagius-gl-japanese-bonds-to-end-of-time-1st-edition-holo-46` · checked 2026-12-17 · https://alt.xyz/itm/e39a6a50-8eb8-4fe0-b439-0ea3c4c2cd14/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-02 at $230
+- **PSA 10**: 15 sales, newest 2026-11-02 at $230
+- **PSA 9**: 16 sales, newest 2026-12-08 at $28
+- **PSA 8**: 3 sales, newest 2026-09-09 at $35
+- **PSA 7**: 1 sale, newest 2026-10-01 at $23
+- **PSA 5**: 2 sales, newest 2026-05-30 at $13
+- **CGC 10**: 1 sale, newest 2026-10-18 at $37
+- **CGC 9.5**: 3 sales, newest 2026-11-12 at $30
+- **CGC 9**: 6 sales, newest 2026-10-18 at $14
+- **CGC 8.5**: 1 sale, newest 2026-09-06 at $8
+- **CGC 8**: 1 sale, newest 2026-10-11 at $12
+- **CGC 6**: 2 sales, newest 2026-09-27 at $16
+- **CGC 6.5**: 1 sale, newest 2026-04-15 at $6
+- **CGC 7.5**: 1 sale, newest 2026-10-11 at $16
+- **CGC Authentic**: 1 sale, newest 2026-10-04 at $12
+- **CGC Pristine 10**: 6 sales, newest 2026-10-18 at $91
 
 ## 2008 Pokémon Bonds To the End of Time 1st Edition Japanese Arcanine #10
 `arcanine-japanese-bonds-to-end-of-time-1st-edition-10` · checked 2026-12-16 · https://alt.xyz/itm/16155612-a47e-4a8c-bcfd-6abadd5ffe1a/sold
@@ -50486,9 +50500,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 2 sales, newest 2026-10-23 at $54
 
 ## 2008 Pokémon Bonds To the End of Time 1st Edition Japanese Sharpedo #60
-`sharpedo-japanese-bonds-to-end-of-time-1st-edition-60` · checked 2026-12-16 · -
+`sharpedo-japanese-bonds-to-end-of-time-1st-edition-60` · checked 2026-12-17 · https://alt.xyz/itm/26ad9814-badd-4bff-a74d-b3ec947537c2/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-24 at $204
+- **PSA 10**: 4 sales, newest 2026-11-24 at $204
+- **PSA 9**: 3 sales, newest 2026-12-14 at $38
+- **CGC 10**: 1 sale, newest 2025-11-25 at $18
+- **CGC 8.5**: 1 sale, newest 2024-10-05 at $5
 
 ## 2008 Pokémon Bonds To the End of Time 1st Edition Japanese Shellos East Sea #22
 `shellos-east-sea-japanese-bonds-to-end-of-time-1st-edition-22` · checked 2026-12-17 · https://alt.xyz/itm/1448883f-5a20-4cfd-a8d0-7a6c6a8e1d9d/sold
