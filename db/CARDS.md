@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 311332 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 311421 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -50494,12 +50494,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 3 sales, newest 2026-12-08 at $130
 
 ## 2008 Pokémon D & P La St/Prv/Ter Champ Staff Dragonair #52
-`dragonair-d-p-staff-52` · checked 2026-12-16 · -
+`dragonair-d-p-staff-52` · checked 2026-12-16 · https://alt.xyz/itm/12ab5605-5e80-4b55-a474-38268fabb6a4/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-25 at $9,000
-- **PSA 8**: 1 sale, newest 2026-10-28 at $487
-- **PSA 7**: 1 sale, newest 2026-11-04 at $790
-- **CGC 9**: 1 sale, newest 2026-09-19 at $349
+- **PSA 10**: 2 sales, newest 2026-10-25 at $9,000
+- **PSA 9**: 11 sales, newest 2026-07-08 at $512
+- **PSA 8**: 16 sales, newest 2026-10-28 at $487
+- **PSA 7**: 3 sales, newest 2026-11-04 at $790
+- **PSA 6**: 1 sale, newest 2026-03-22 at $113
+- **CGC 9**: 2 sales, newest 2026-09-19 at $349
+- **CGC 8.5**: 1 sale, newest 2026-04-24 at $375
+- **CGC 6**: 2 sales, newest 2026-07-12 at $150
 
 ## 2008 Pokémon Dialga Half Deck Japanese 1st Edition Infernape #4
 `infernape-japanese-dialga-half-deck-1st-edition-4` · checked 2026-12-16 · -
@@ -53681,13 +53685,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 2 sales, newest 2026-10-14 at $60
 
 ## 2008 Pokémon Diamond and Pearl Stormfront Reverse Holo Tyranitar #30
-`tyranitar-stormfront-reverse-holo-30` · checked 2026-12-16 · -
+`tyranitar-stormfront-reverse-holo-30` · checked 2026-12-16 · https://alt.xyz/itm/6462a74a-12e0-4db8-ab93-040c017db45d/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-15 at $9,000
-- **PSA 8**: 1 sale, newest 2026-10-01 at $160
-- **PSA 7**: 2 sales, newest 2026-10-11 at $100
-- **CGC 9**: 2 sales, newest 2026-10-08 at $105
-- **CGC 8.5**: 1 sale, newest 2026-12-07 at $99
+- **PSA 10**: 5 sales, newest 2026-11-15 at $9,000
+- **PSA 9**: 14 sales, newest 2026-07-05 at $153
+- **PSA 8**: 13 sales, newest 2026-10-01 at $160
+- **PSA 7**: 4 sales, newest 2026-10-11 at $100
+- **PSA 6**: 7 sales, newest 2026-05-02 at $28
+- **CGC 10**: 1 sale, newest 2024-10-21 at $154
+- **CGC 9**: 5 sales, newest 2026-10-08 at $105
+- **CGC 8.5**: 5 sales, newest 2026-12-07 at $99
+- **CGC 8**: 2 sales, newest 2026-01-13 at $40
+- **CGC 5**: 1 sale, newest 2026-11-15 at $18
+- **CGC 5.5**: 1 sale, newest 2025-08-23 at $4
+- **CGC 6.5**: 2 sales, newest 2026-09-13 at $20
+- **CGC 7.5**: 1 sale, newest 2026-08-30 at $26
+- **PSA 8.5**: 1 sale, newest 2025-12-01 at $60
 
 ## 2008 Pokémon Diamond and Pearl Stormfront Reverse Holo Voltorb #SH3
 `voltorb-stormfront-reverse-holo-sh3` · checked 2026-12-16 · -

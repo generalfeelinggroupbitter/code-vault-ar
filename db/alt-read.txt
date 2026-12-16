@@ -7011,3 +7011,5 @@ palkia-great-encounters-reverse-holo-26 | ONEREAD-DONE | 2026-12-16 | replaced 5
 infernape-stormfront-holo-3 | ONEREAD-DONE | 2026-12-16 | replaced 13 sales (last 12 months + Alt's span per grade) with 90 from Alt; pop 22 grades
 happiny-mysterious-treasures-promo-52 | ONEREAD-DONE | 2026-12-16 | replaced 4 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 24 grades
 infernape-stormfront-reverse-holo-3 | ONEREAD-DONE | 2026-12-16 | replaced 2 sales (last 12 months + Alt's span per grade) with 19 from Alt; pop 19 grades
+tyranitar-stormfront-reverse-holo-30 | ONEREAD-DONE | 2026-12-16 | replaced 7 sales (last 12 months + Alt's span per grade) with 62 from Alt; pop 22 grades
+dragonair-d-p-staff-52 | ONEREAD-DONE | 2026-12-16 | replaced 4 sales (last 12 months + Alt's span per grade) with 38 from Alt; pop 15 grades
