@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 320404 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 320446 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -51163,10 +51163,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-05-14 at $11
 
 ## 2008 Pokémon Diamond & Pearl Legends Awakened Deoxys-Reverse #1
-`deoxys-reverse-legends-awakened-reverse-holo-1` · checked 2026-12-16 · -
+`deoxys-reverse-legends-awakened-reverse-holo-1` · checked 2026-12-16 · https://alt.xyz/itm/05ddc0f9-586b-4932-ac8d-617d9b43637c/sold
 
-- **CGC 8.5**: 3 sales, newest 2026-12-14 at $210
-- **CGC 8**: 4 sales, newest 2026-11-10 at $250
+- **PSA 10**: 3 sales, newest 2023-04-01 at $160
+- **PSA 9**: 3 sales, newest 2026-08-12 at $1,500
+- **PSA 8**: 4 sales, newest 2026-07-02 at $105
+- **PSA 7**: 2 sales, newest 2025-06-27 at $16
+- **PSA 5**: 2 sales, newest 2023-11-06 at $9
+- **CGC 9**: 1 sale, newest 2026-07-15 at $150
+- **CGC 8.5**: 5 sales, newest 2026-12-14 at $210
+- **CGC 8**: 6 sales, newest 2026-11-10 at $250
+- **CGC 7**: 1 sale, newest 2026-02-15 at $16
 - **BGS 9**: 1 sale, newest 2026-10-18 at $530
 - **BGS 8.5**: 2 sales, newest 2026-11-01 at $150
 
@@ -52738,12 +52745,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 3 sales, newest 2026-11-21 at $16
 
 ## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Treecko #90
-`treecko-great-encounters-reverse-holo-90` · checked 2026-12-16 · -
+`treecko-great-encounters-reverse-holo-90` · checked 2026-12-16 · https://alt.xyz/itm/d16f5937-5999-47b9-ad29-b9c12399068a/sold
 
-- **PSA 9**: 1 sale, newest 2026-11-16 at $520
+- **PSA 10**: 5 sales, newest 2024-06-02 at $68
+- **PSA 9**: 6 sales, newest 2026-11-16 at $520
 - **PSA 8**: 1 sale, newest 2026-11-08 at $156
-- **CGC 10**: 1 sale, newest 2026-11-15 at $324
+- **CGC 10**: 8 sales, newest 2026-11-15 at $324
+- **CGC 9**: 2 sales, newest 2025-09-29 at $22
 - **CGC 7.5**: 1 sale, newest 2026-10-12 at $50
+- **CGC Authentic**: 2 sales, newest 2026-08-30 at $22
+- **CGC Pristine 10**: 1 sale, newest 2026-09-26 at $1,500
 
 ## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Unown G #57
 `unown-g-great-encounters-reverse-holo-57` · checked 2026-12-16 · https://alt.xyz/itm/6ebeb2e9-e3ad-4950-a95e-b293b68ee58c/sold

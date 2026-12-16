@@ -7271,3 +7271,5 @@ magnezone-japanese-intense-fight-in-destroyed-sky-1st-edition-68 | ONEREAD-DONE 
 claydol-great-encounters-promo-holo-15 | ONEREAD-DONE | 2026-12-16 | replaced 6 sales (last 12 months + Alt's span per grade) with 104 from Alt; pop 20 grades
 gyarados-g-japanese-galactics-conquest-28 | ONEREAD-DONE | 2026-12-16 | replaced 2 sales (last 12 months + Alt's span per grade) with 17 from Alt; pop 9 grades
 jolteon-majestic-dawn-reverse-holo-23 | ONEREAD-DONE | 2026-12-16 | replaced 2 sales (last 12 months + Alt's span per grade) with 32 from Alt; pop 15 grades
+deoxys-reverse-legends-awakened-reverse-holo-1 | ONEREAD-DONE | 2026-12-16 | replaced 10 sales (last 12 months + Alt's span per grade) with 30 from Alt; pop 18 grades
+treecko-great-encounters-reverse-holo-90 | ONEREAD-DONE | 2026-12-16 | replaced 4 sales (last 12 months + Alt's span per grade) with 26 from Alt; pop 16 grades
