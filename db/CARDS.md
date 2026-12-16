@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 317333 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 317344 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -54790,9 +54790,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-12-07 at $60
 
 ## 2008 Pokémon Galactics Conquest Unlimited Japanese Torchic #20
-`torchic-japanese-galactics-conquest-20` · checked 2026-12-16 · -
+`torchic-japanese-galactics-conquest-20` · checked 2026-12-16 · https://alt.xyz/itm/c64442a6-9812-464e-8098-95b2f537872c/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-11 at $413
+- **PSA 10**: 12 sales, newest 2026-12-11 at $413
+- **CGC 9**: 1 sale, newest 2026-10-04 at $13
+- **CGC 8.5**: 1 sale, newest 2025-06-29 at $8
 
 ## 2008 Pokémon Gallade Half Deck Japanese 1st Edition Espeon 4 #6
 `espeon-4-japanese-gallade-half-deck-1st-edition-6` · checked 2026-12-16 · -
