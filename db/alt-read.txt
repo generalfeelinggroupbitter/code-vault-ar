@@ -6975,3 +6975,5 @@ pikachu-ex-ur-japanese-super-electric-breaker-136 | MACHINE-FAIL | 2026-12-16 | 
 aerodactyl-majestic-dawn-reverse-holo-15 | ONEREAD-DONE | 2026-12-16 | replaced 3 sales of the last 12 months with 6 from Alt; pop 10 grades
 alakazam-4-japanese-promo-12 | ONEREAD-DONE | 2026-12-16 | replaced 11 sales of the last 12 months with 16 from Alt; pop 6 grades
 alakazam-4-lv-x-japanese-bonds-to-end-of-time-1st-edition-42 | MACHINE-FAIL | 2026-12-16 | no exact match in Alt search; Alt showed: nothing
+cresselia-great-encounters-holo-2 | ONEREAD-DONE | 2026-12-16 | replaced 47 sales (last 12 months + Alt's span per grade) with 105 from Alt; pop 29 grades
+garchomp-majestic-dawn-holo-97 | ONEREAD-DONE | 2026-12-16 | replaced 53 sales (last 12 months + Alt's span per grade) with 136 from Alt; pop 35 grades
