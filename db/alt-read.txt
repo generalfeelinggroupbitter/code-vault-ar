@@ -7295,3 +7295,5 @@ torchic-japanese-galactics-conquest-1st-edition-20 | ONEREAD-DONE | 2026-12-16 |
 kyogre-japanese-cry-from-mysterious-1st-edition-440 | ONEREAD-DONE | 2026-12-16 | replaced 3 sales (last 12 months + Alt's span per grade) with 17 from Alt; pop 6 grades
 pikachu-volt-tackle-japanese-attack-kids-8-2008-6 | ONEREAD-DONE | 2026-12-16 | replaced 2 sales (last 12 months + Alt's span per grade) with 11 from Alt; pop 9 grades
 raichu-japanese-pikachu-half-deck-5 | ONEREAD-DONE | 2026-12-16 | replaced 3 sales (last 12 months + Alt's span per grade) with 14 from Alt; pop 5 grades
+squirtle-japanese-galactics-conquest-1st-edition-23 | ONEREAD-DONE | 2026-12-16 | replaced 6 sales (last 12 months + Alt's span per grade) with 34 from Alt; pop 16 grades
+infernape-japanese-stormfront-1st-edition-holo-60 | ONEREAD-DONE | 2026-12-16 | replaced 11 sales (last 12 months + Alt's span per grade) with 54 from Alt; pop 23 grades

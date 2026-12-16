@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 321121 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 321192 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -55046,10 +55046,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 5**: 2 sales, newest 2023-03-12 at $16
 
 ## 2008 Pokémon Galactics Conquest Japanese 1st Edition Squirtle #23
-`squirtle-japanese-galactics-conquest-1st-edition-23` · checked 2026-12-16 · -
+`squirtle-japanese-galactics-conquest-1st-edition-23` · checked 2026-12-16 · https://alt.xyz/itm/a279610e-085e-482d-9290-687a84366671/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-20 at $338
-- **PSA 9**: 3 sales, newest 2026-12-05 at $64
+- **PSA 10**: 10 sales, newest 2026-11-20 at $338
+- **PSA 9**: 10 sales, newest 2026-12-05 at $64
+- **PSA 8**: 5 sales, newest 2026-12-05 at $24
+- **CGC 10**: 4 sales, newest 2026-11-23 at $49
+- **CGC 8.5**: 1 sale, newest 2026-10-25 at $14
+- **CGC Authentic**: 1 sale, newest 2026-05-17 at $12
+- **CGC Pristine 10**: 3 sales, newest 2026-03-28 at $400
 
 ## 2008 Pokémon Galactics Conquest Japanese 1st Edition Torchic #020
 `torchic-japanese-galactics-conquest-1st-edition-20` · checked 2026-12-16 · https://alt.xyz/itm/47dc1a71-68cf-4fbb-a376-84e9f6d4d8c7/sold
@@ -56996,11 +57001,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 4 sales, newest 2026-01-02 at $15
 
 ## 2008 Pokémon Stormfront Japanese 1st Edition Holo Infernape #60
-`infernape-japanese-stormfront-1st-edition-holo-60` · checked 2026-12-16 · -
+`infernape-japanese-stormfront-1st-edition-holo-60` · checked 2026-12-16 · https://alt.xyz/itm/97c19105-748d-484d-8575-8b31cca79b94/sold
 
-- **PSA 10**: 8 sales, newest 2026-11-21 at $330
-- **PSA 9**: 1 sale, newest 2026-12-06 at $100
-- **CGC 10**: 2 sales, newest 2026-10-30 at $170
+- **PSA 10**: 13 sales, newest 2026-11-21 at $330
+- **PSA 9**: 16 sales, newest 2026-12-06 at $100
+- **PSA 8**: 5 sales, newest 2026-10-16 at $33
+- **CGC 10**: 7 sales, newest 2026-10-30 at $180
+- **CGC 9.5**: 2 sales, newest 2025-11-30 at $16
+- **CGC 9**: 3 sales, newest 2026-10-15 at $18
+- **CGC 8.5**: 3 sales, newest 2026-09-20 at $12
+- **CGC 8**: 1 sale, newest 2026-04-12 at $11
+- **CGC 7**: 1 sale, newest 2025-04-28 at $10
+- **CGC Pristine 10**: 3 sales, newest 2026-05-14 at $273
 
 ## 2008 Pokémon Stormfront Japanese 1st Edition Holo Raichu #25
 `raichu-japanese-stormfront-1st-edition-holo-25` · checked 2026-12-16 · https://alt.xyz/itm/64d0cea0-0473-4091-a716-60e76f559004/sold
