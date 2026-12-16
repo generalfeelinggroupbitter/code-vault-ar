@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 325923 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 325931 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -50772,9 +50772,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 4 sales, newest 2026-09-20 at $55
 
 ## 2008 Pokémon Bonds To the End of Time Japanese 1st Edition Mamoswine Gl #25
-`mamoswine-gl-japanese-bonds-to-end-of-time-1st-edition-25` · checked 2026-12-16 · -
+`mamoswine-gl-japanese-bonds-to-end-of-time-1st-edition-25` · checked 2026-12-17 · https://alt.xyz/itm/817ce80f-21b1-4fc6-a7d0-5d1aa1ea8b1e/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-24 at $140
+- **PSA 10**: 5 sales, newest 2026-11-24 at $140
+- **CGC 10**: 3 sales, newest 2026-09-05 at $25
 
 ## 2008 Pokémon Bonds To the End of Time Japanese 1st Edition Pikachu #88
 `pikachu-japanese-bonds-to-end-of-time-1st-edition-88` · checked 2026-12-16 · https://alt.xyz/itm/60d1d5b6-0b1e-40e8-8152-69a29bfd09ac/sold
@@ -55993,9 +55994,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-11-12 at $215
 
 ## 2008 Pokémon German Diamond & Pearl Secret Wonders Ho-Oh-Holo #10
-`ho-oh-holo-german-secret-wonders-holo-10` · checked 2026-12-16 · -
+`ho-oh-holo-german-secret-wonders-holo-10` · checked 2026-12-17 · https://alt.xyz/itm/03aac654-5370-4e99-8b0b-488b41930e95/sold
 
-- **PSA 7**: 4 sales, newest 2026-10-25 at $138
+- **PSA 7**: 5 sales, newest 2026-10-25 at $138
+- **PSA 6**: 1 sale, newest 2026-07-19 at $35
 
 ## 2008 Pokémon Giratina Vs Dialga Deck Kit Giratina Half Deck Japanese 1st Edition Holo Giratina #007
 `giratina-japanese-vs-dialga-deck-kit-half-deck-1st-edition-holo-7` · checked 2026-12-16 · https://alt.xyz/itm/cdda884c-bd71-473d-bf70-fdf39ace15fd/sold
