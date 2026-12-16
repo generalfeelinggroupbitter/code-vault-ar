@@ -7572,3 +7572,5 @@ venusaur-rumble-promo-1 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt sear
 darkrai-star-promo-holo-dp52 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
 mew-japanese-melee-scramble-10 | ONEREAD-DONE | 2026-12-17 | replaced 15 sales (last 12 months + Alt's span per grade) with 52 from Alt; pop 19 grades
 venusaur-platinum-supreme-victors-holo-13 | ONEREAD-DONE | 2026-12-17 | replaced 9 sales (last 12 months + Alt's span per grade) with 109 from Alt; pop 33 grades
+mewtwo-japanese-melee-scramble-9 | ONEREAD-DONE | 2026-12-17 | replaced 12 sales (last 12 months + Alt's span per grade) with 47 from Alt; pop 21 grades
+cresselia-star-promo-dp51 | ONEREAD-DONE | 2026-12-17 | replaced 17 sales (last 12 months + Alt's span per grade) with 113 from Alt; pop 28 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 330993 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 331124 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -59187,12 +59187,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-10-11 at $396
 
 ## 2009 Pokémon Diamond and Pearl Black Star Promo Cresselia #DP51
-`cresselia-star-promo-dp51` · checked 2026-12-16 · -
+`cresselia-star-promo-dp51` · checked 2026-12-17 · https://alt.xyz/itm/112311d4-181b-4db4-8d71-2e3af96a3423/sold
 
-- **PSA 10**: 6 sales, newest 2026-11-29 at $8,100
-- **PSA 9**: 5 sales, newest 2026-11-09 at $1,425
-- **PSA 8**: 3 sales, newest 2026-11-15 at $305
-- **CGC 10**: 3 sales, newest 2026-11-04 at $850
+- **PSA 10**: 16 sales, newest 2026-11-29 at $8,100
+- **PSA 9**: 15 sales, newest 2026-11-09 at $1,425
+- **PSA 8**: 15 sales, newest 2026-11-15 at $305
+- **PSA 7**: 7 sales, newest 2026-11-11 at $49
+- **PSA 6**: 3 sales, newest 2026-03-11 at $10
+- **PSA 5**: 3 sales, newest 2026-10-25 at $56
+- **PSA 1**: 1 sale, newest 2026-09-16 at $220
+- **CGC 10**: 8 sales, newest 2026-11-04 at $850
+- **CGC 9.5**: 1 sale, newest 2025-12-14 at $27
+- **CGC 9**: 16 sales, newest 2026-11-26 at $103
+- **CGC 8.5**: 11 sales, newest 2026-11-22 at $30
+- **CGC 8**: 7 sales, newest 2026-10-16 at $49
+- **CGC 7**: 2 sales, newest 2026-10-11 at $25
+- **BGS 8**: 1 sale, newest 2026-11-29 at $143
+- **CGC 1**: 1 sale, newest 2026-07-05 at $19
+- **CGC 5**: 2 sales, newest 2026-09-23 at $16
+- **CGC 6.5**: 1 sale, newest 2026-10-26 at $35
+- **CGC 7.5**: 2 sales, newest 2026-11-23 at $1
+- **CGC Authentic**: 1 sale, newest 2026-08-09 at $12
 
 ## 2009 Pokémon Diamond and Pearl Black Star Promo Holo Charizard G Lv X #DP45
 `charizard-g-lv-x-star-promo-holo-dp45` · checked 2026-12-17 · https://alt.xyz/itm/83c8cd48-df17-4424-8159-4bb0c125e710/sold
@@ -60215,12 +60230,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2025-04-27 at $91
 
 ## 2009 Pokémon Melee! Scramble Japanese Mewtwo #009
-`mewtwo-japanese-melee-scramble-9` · checked 2026-12-16 · -
+`mewtwo-japanese-melee-scramble-9` · checked 2026-12-17 · https://alt.xyz/itm/2ae58355-6463-4007-8f3c-32a836185c92/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-22 at $7,100
-- **PSA 9**: 4 sales, newest 2026-12-03 at $1,320
-- **PSA 8**: 1 sale, newest 2026-10-18 at $923
-- **CGC 10**: 2 sales, newest 2026-11-11 at $2,225
+- **PSA 10**: 14 sales, newest 2026-11-22 at $7,100
+- **PSA 9**: 16 sales, newest 2026-12-03 at $1,320
+- **PSA 8**: 5 sales, newest 2026-10-18 at $923
+- **PSA 7**: 1 sale, newest 2025-10-25 at $132
+- **PSA 6**: 1 sale, newest 2025-09-12 at $144
+- **PSA 5**: 4 sales, newest 2024-07-05 at $33
+- **CGC 10**: 3 sales, newest 2026-11-11 at $2,225
+- **CGC 9**: 2 sales, newest 2025-09-14 at $372
+- **BGS 10**: 1 sale, newest 2026-04-05 at $12,005
 
 ## 2009 Pokémon Melee! Scramble Japanese Pikachu #007
 `pikachu-japanese-melee-scramble-7` · checked 2026-12-17 · https://alt.xyz/itm/1dc04a4d-d7dc-4dcb-84c5-117cc43d844d/sold
