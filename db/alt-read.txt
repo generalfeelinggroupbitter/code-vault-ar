@@ -7215,3 +7215,5 @@ cyruss-conspiracy-japanese-promo-7 | ONEREAD-DONE | 2026-12-16 | replaced 5 sale
 palkia-japanese-half-deck-1st-edition-holo-5 | ONEREAD-DONE | 2026-12-16 | replaced 16 sales (last 12 months + Alt's span per grade) with 46 from Alt; pop 21 grades
 politoed-legends-awakened-12 | ONEREAD-DONE | 2026-12-16 | replaced 10 sales (last 12 months + Alt's span per grade) with 77 from Alt; pop 25 grades
 rhyperior-lv-x-japanese-cry-from-mysterious-1st-edition-holo | ONEREAD-DONE | 2026-12-16 | replaced 25 sales (last 12 months + Alt's span per grade) with 24 from Alt; pop 13 grades
+scyther-stormfront-reverse-holo-49 | ONEREAD-DONE | 2026-12-16 | replaced 5 sales (last 12 months + Alt's span per grade) with 38 from Alt; pop 17 grades
+drapion-lv-x-japanese-galactics-conquest-1st-edition-holo-60 | ONEREAD-DONE | 2026-12-16 | replaced 11 sales (last 12 months + Alt's span per grade) with 54 from Alt; pop 18 grades

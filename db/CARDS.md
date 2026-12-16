@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 318599 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 318675 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -51689,12 +51689,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 3 sales, newest 2024-09-08 at $222
 
 ## 2008 Pokémon Diamond & Pearl Stormfront Reverse Scyther #49
-`scyther-stormfront-reverse-holo-49` · checked 2026-12-16 · -
+`scyther-stormfront-reverse-holo-49` · checked 2026-12-16 · https://alt.xyz/itm/78d9dedb-db69-4cc5-adc0-382191bb9a7e/sold
 
-- **PSA 9**: 2 sales, newest 2026-10-13 at $800
-- **PSA 8**: 1 sale, newest 2026-10-10 at $295
-- **CGC 9**: 1 sale, newest 2026-09-24 at $100
-- **CGC 8.5**: 1 sale, newest 2026-10-18 at $123
+- **PSA 9**: 7 sales, newest 2026-10-13 at $800
+- **PSA 8**: 11 sales, newest 2026-10-10 at $295
+- **PSA 7**: 2 sales, newest 2026-10-04 at $46
+- **CGC 9.5**: 3 sales, newest 2026-04-24 at $90
+- **CGC 9**: 4 sales, newest 2026-09-24 at $100
+- **CGC 8.5**: 8 sales, newest 2026-10-18 at $123
+- **CGC 8**: 2 sales, newest 2025-11-02 at $25
+- **CGC Authentic**: 1 sale, newest 2025-02-09 at $11
 
 ## 2008 Pokémon Diamond & Pearl Stormfront Sableye #48 Reverse Holo
 `sableye-stormfront-reverse-holo-48` · checked 2026-12-11 · https://alt.xyz/itm/02450b0b-4c52-40a7-8b93-a901049c163e/sold
@@ -54717,12 +54721,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 2 sales, newest 2024-06-17 at $550
 
 ## 2008 Pokémon Galactics Conquest Japanese 1st Edition Holo Drapion Lv X #60
-`drapion-lv-x-japanese-galactics-conquest-1st-edition-holo-60` · checked 2026-12-16 · -
+`drapion-lv-x-japanese-galactics-conquest-1st-edition-holo-60` · checked 2026-12-16 · https://alt.xyz/itm/a2fa09c0-182d-4b4f-ab47-6b2174481839/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-10 at $461
-- **PSA 9**: 2 sales, newest 2026-10-04 at $115
-- **CGC 10**: 1 sale, newest 2026-09-29 at $199
-- **CGC 9**: 1 sale, newest 2026-10-04 at $103
+- **PSA 10**: 16 sales, newest 2026-12-10 at $461
+- **PSA 9**: 16 sales, newest 2026-10-04 at $115
+- **PSA 8**: 8 sales, newest 2026-12-13 at $37
+- **PSA 7**: 3 sales, newest 2025-03-24 at $4
+- **CGC 10**: 2 sales, newest 2026-09-29 at $199
+- **CGC 9**: 3 sales, newest 2026-10-04 at $103
+- **CGC 8.5**: 1 sale, newest 2024-07-29 at $16
+- **CGC 8**: 2 sales, newest 2026-06-19 at $27
+- **CGC Authentic**: 2 sales, newest 2026-07-26 at $20
+- **CGC Pristine 10**: 1 sale, newest 2025-10-23 at $59
 
 ## 2008 Pokémon Galactics Conquest Japanese 1st Edition Holo Giratina Lv X #052
 `giratina-lv-x-japanese-galactics-conquest-1st-edition-holo-52` · checked 2026-12-16 · https://alt.xyz/itm/9eab98e6-97af-450f-8043-21175db3cd10/sold
