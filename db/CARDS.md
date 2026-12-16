@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 324134 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 324259 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -50282,12 +50282,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 12 sales, newest 2026-09-30 at $200
 
 ## 2008 Pokémon 11th Movie Commemoration Promo Japanese Holo Regigigas #9
-`regigigas-japanese-11th-movie-commemoration-promo-holo-9` · checked 2026-12-16 · -
+`regigigas-japanese-11th-movie-commemoration-promo-holo-9` · checked 2026-12-17 · https://alt.xyz/itm/3cc9e468-53f8-47a3-96df-375f4bba975f/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-10 at $163
-- **PSA 9**: 4 sales, newest 2026-11-20 at $50
-- **CGC 10**: 2 sales, newest 2026-11-14 at $100
-- **BGS 9.5**: 1 sale, newest 2026-11-01 at $56
+- **PSA 10**: 15 sales, newest 2026-12-10 at $163
+- **PSA 9**: 14 sales, newest 2026-12-13 at $41
+- **PSA 8**: 12 sales, newest 2026-08-02 at $34
+- **PSA 7**: 6 sales, newest 2026-01-04 at $7
+- **PSA 6**: 4 sales, newest 2026-04-26 at $14
+- **PSA 5**: 3 sales, newest 2025-03-01 at $11
+- **PSA 4**: 1 sale, newest 2026-04-26 at $31
+- **PSA 1**: 1 sale, newest 2025-03-09 at $35
+- **CGC 10**: 14 sales, newest 2026-11-22 at $43
+- **CGC 9**: 6 sales, newest 2026-11-15 at $14
+- **CGC 8.5**: 2 sales, newest 2025-10-09 at $7
+- **CGC 8**: 3 sales, newest 2026-03-19 at $15
+- **CGC 7**: 1 sale, newest 2026-02-26 at $8
+- **BGS 10**: 4 sales, newest 2025-06-08 at $90
+- **BGS 9.5**: 5 sales, newest 2026-11-01 at $56
+- **CGC 4**: 1 sale, newest 2026-08-02 at $7
+- **CGC 4.5**: 1 sale, newest 2026-08-02 at $8
+- **CGC 5.5**: 3 sales, newest 2026-10-17 at $15
+- **CGC 6**: 4 sales, newest 2026-08-13 at $12
+- **CGC 7.5**: 4 sales, newest 2026-08-19 at $18
+- **CGC Pristine 10**: 3 sales, newest 2026-12-08 at $80
 
 ## 2008 Pokémon 11th Movie Commemoration Promo Japanese Holo Reverse World's Giratina #5
 `reverse-worlds-giratina-japanese-11th-movie-commemoration-promo-reverse-holo-5` · checked 2026-12-16 · https://alt.xyz/itm/4c60a1a0-5606-40cb-b0f5-2e2665bde0d6/sold
@@ -52898,10 +52915,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 10 sales, newest 2026-05-16 at $220
 
 ## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Seviper #52
-`seviper-great-encounters-reverse-holo-52` · checked 2026-12-16 · -
+`seviper-great-encounters-reverse-holo-52` · checked 2026-12-17 · https://alt.xyz/itm/21451b54-7004-4e31-973c-024073de3d6d/sold
 
-- **PSA 9**: 1 sale, newest 2026-11-15 at $223
-- **CGC 10**: 1 sale, newest 2026-10-01 at $105
+- **PSA 10**: 5 sales, newest 2026-07-09 at $3,000
+- **PSA 9**: 3 sales, newest 2026-11-15 at $223
+- **PSA 8**: 1 sale, newest 2025-09-21 at $7
+- **CGC 10**: 15 sales, newest 2026-10-01 at $105
+- **CGC 9.5**: 2 sales, newest 2025-03-13 at $7
+- **CGC 9**: 6 sales, newest 2026-04-23 at $16
+- **CGC 8.5**: 1 sale, newest 2026-12-06 at $13
+- **BGS 9.5**: 1 sale, newest 2026-08-14 at $40
+- **CGC Pristine 10**: 9 sales, newest 2026-11-08 at $480
 
 ## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Skarmory #53
 `skarmory-great-encounters-reverse-holo-53` · checked 2026-12-17 · https://alt.xyz/itm/0f2a355c-2b11-4f2e-8586-cc3628b2fafa/sold
