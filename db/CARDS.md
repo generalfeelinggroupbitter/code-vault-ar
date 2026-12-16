@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 321570 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 321608 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -52686,11 +52686,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9.5**: 1 sale, newest 2026-10-14 at $60
 
 ## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Porygon2 #49
-`porygon2-great-encounters-reverse-holo-49` · checked 2026-12-16 · -
+`porygon2-great-encounters-reverse-holo-49` · checked 2026-12-16 · https://alt.xyz/itm/c72bc0ad-89ba-46bc-ad9f-5552913f8dc7/sold
 
-- **PSA 9**: 2 sales, newest 2026-10-18 at $384
-- **PSA 8**: 2 sales, newest 2026-10-29 at $145
+- **PSA 10**: 1 sale, newest 2025-04-12 at $300
+- **PSA 9**: 6 sales, newest 2026-10-18 at $384
+- **PSA 8**: 3 sales, newest 2026-10-29 at $183
 - **CGC 10**: 1 sale, newest 2026-10-12 at $300
+- **CGC 9.5**: 1 sale, newest 2025-09-10 at $24
+- **CGC 9**: 3 sales, newest 2025-08-18 at $19
+- **CGC 8.5**: 1 sale, newest 2025-03-03 at $12
+- **CGC 8**: 1 sale, newest 2026-12-06 at $19
 
 ## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Primeape #27
 `primeape-great-encounters-reverse-holo-27` · checked 2026-12-16 · https://alt.xyz/itm/17291b0b-0b6f-47a0-be05-debe1b32b6b8/sold
@@ -55780,10 +55785,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 4 sales, newest 2026-03-07 at $6
 
 ## 2008 Pokémon Intense Fight In the Destroyed Sky Unlimited Japanese Regigigas #79
-`regigigas-japanese-intense-fight-in-destroyed-sky-79` · checked 2026-12-16 · -
+`regigigas-japanese-intense-fight-in-destroyed-sky-79` · checked 2026-12-16 · https://alt.xyz/itm/2c1c340b-e896-4531-924b-bb488fef87de/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-04 at $384
-- **CGC 10**: 1 sale, newest 2026-12-13 at $50
+- **PSA 10**: 12 sales, newest 2026-11-04 at $384
+- **PSA 9**: 5 sales, newest 2025-01-15 at $27
+- **CGC 10**: 1 sale, newest 2024-05-05 at $19
+- **CGC 9**: 1 sale, newest 2026-05-10 at $16
+- **CGC 8.5**: 2 sales, newest 2026-03-27 at $14
+- **CGC 3.5**: 4 sales, newest 2026-10-14 at $10
+- **CGC 4**: 1 sale, newest 2025-01-12 at $6
+- **CGC 7.5**: 1 sale, newest 2026-08-02 at $8
+- **CGC Pristine 10**: 1 sale, newest 2025-07-20 at $48
 
 ## 2008 Pokémon Intense Fight In the Destroyed Sky Unlimited Japanese Salamence #74
 `salamence-japanese-intense-fight-in-destroyed-sky-74` · checked 2026-12-16 · -
