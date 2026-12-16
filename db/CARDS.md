@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 318102 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 318157 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -50365,10 +50365,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7**: 1 sale, newest 2026-10-25 at $82
 
 ## 2008 Pokémon Bonds To the End of Time 1st Edition Japanese Turtwig Gl #6
-`turtwig-gl-japanese-bonds-to-end-of-time-1st-edition-6` · checked 2026-12-16 · -
+`turtwig-gl-japanese-bonds-to-end-of-time-1st-edition-6` · checked 2026-12-16 · https://alt.xyz/itm/3710ca34-f23a-46ee-9363-ccdee40bb625/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-11 at $900
-- **CGC 10**: 1 sale, newest 2026-12-07 at $53
+- **PSA 10**: 7 sales, newest 2026-12-11 at $900
+- **PSA 9**: 3 sales, newest 2026-08-13 at $49
+- **CGC 10**: 6 sales, newest 2026-12-07 at $53
+- **CGC 9.5**: 1 sale, newest 2026-05-25 at $7
+- **CGC 9**: 2 sales, newest 2026-07-25 at $25
+- **CGC Authentic**: 3 sales, newest 2026-10-14 at $17
+- **CGC Pristine 10**: 8 sales, newest 2026-10-25 at $89
 
 ## 2008 Pokémon Bonds To the End of Time Japanese 1st Edition Gengar Gl #43
 `gengar-gl-japanese-bonds-to-end-of-time-1st-edition-43` · checked 2026-12-16 · https://alt.xyz/itm/80ad2c4e-8362-4c44-a973-4da6983691cf/sold
@@ -54132,9 +54137,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-10-28 at $61
 
 ## 2008 Pokémon Diamond and Pearl Stormfront Japanese Holo Shaymin Lv X #12
-`shaymin-lv-x-japanese-stormfront-holo-12` · checked 2026-12-16 · -
+`shaymin-lv-x-japanese-stormfront-holo-12` · checked 2026-12-16 · https://alt.xyz/itm/c24bb769-357d-4d23-a223-06161345a862/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-13 at $900
+- **PSA 10**: 15 sales, newest 2026-11-13 at $900
+- **PSA 9**: 10 sales, newest 2026-06-18 at $249
+- **PSA 8**: 5 sales, newest 2026-09-10 at $61
+- **PSA 3**: 1 sale, newest 2026-05-20 at $26
 
 ## 2008 Pokémon Diamond and Pearl Stormfront Reverse Holo Bagon #53
 `bagon-stormfront-reverse-holo-53` · checked 2026-12-16 · https://alt.xyz/itm/de16572f-25e7-4804-ab6e-50d5c036f30a/sold

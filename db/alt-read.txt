@@ -7199,3 +7199,5 @@ shaymin-lv-x-japanese-galactics-conquest-1st-edition-15 | ONEREAD-DONE | 2026-12
 floatzel-gl-lv-x-japanese-bonds-to-end-of-time-1st-edition-holo-20 | ONEREAD-DONE | 2026-12-16 | replaced 17 sales (last 12 months + Alt's span per grade) with 62 from Alt; pop 24 grades
 piplup-japanese-palkia-half-deck-1st-edition-2 | ONEREAD-DONE | 2026-12-16 | replaced 5 sales (last 12 months + Alt's span per grade) with 22 from Alt; pop 5 grades
 dialga-great-encounters-16 | ONEREAD-DONE | 2026-12-16 | replaced 12 sales (last 12 months + Alt's span per grade) with 34 from Alt; pop 10 grades
+turtwig-gl-japanese-bonds-to-end-of-time-1st-edition-6 | ONEREAD-DONE | 2026-12-16 | replaced 4 sales (last 12 months + Alt's span per grade) with 30 from Alt; pop 12 grades
+shaymin-lv-x-japanese-stormfront-holo-12 | ONEREAD-DONE | 2026-12-16 | replaced 2 sales (last 12 months + Alt's span per grade) with 31 from Alt; pop 8 grades
