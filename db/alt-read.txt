@@ -7068,3 +7068,5 @@ voltorb-japanese-stormfront-1st-edition-holo-28 | ONEREAD-DONE | 2026-12-16 | re
 dialga-majestic-dawn-holo-4 | ONEREAD-DONE | 2026-12-16 | replaced 12 sales (last 12 months + Alt's span per grade) with 78 from Alt; pop 27 grades
 reverse-worlds-giratina-japanese-11th-movie-commemoration-promo-reverse-holo-5 | ONEREAD-DONE | 2026-12-16 | replaced 49 sales (last 12 months + Alt's span per grade) with 165 from Alt; pop 34 grades
 drifloon-japanese-intense-fight-in-destroyed-sky-1st-edition-holo-44 | ONEREAD-DONE | 2026-12-16 | replaced 13 sales (last 12 months + Alt's span per grade) with 52 from Alt; pop 11 grades
+groudon-legends-awakened-reverse-holo-29 | ONEREAD-DONE | 2026-12-16 | replaced 4 sales (last 12 months + Alt's span per grade) with 35 from Alt; pop 24 grades
+mawile-great-encounters-reverse-holo-24 | ONEREAD-DONE | 2026-12-16 | replaced 4 sales (last 12 months + Alt's span per grade) with 43 from Alt; pop 16 grades
