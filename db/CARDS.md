@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 317134 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 317178 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -49840,10 +49840,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 2 sales, newest 2026-11-29 at $432
 
 ## 2008 Battle Road Promos English Spring 2007-2008 Victory Medal
-`victory-medal-battle-road-promo` · checked 2026-12-16 · -
+`victory-medal-battle-road-promo` · checked 2026-12-16 · https://alt.xyz/itm/ba710e34-8a58-4f3d-a903-d6bc1bccadb8/sold
 
-- **PSA 9**: 1 sale, newest 2026-09-20 at $588
-- **PSA 8**: 1 sale, newest 2026-10-11 at $1,050
+- **PSA 10**: 1 sale, newest 2022-11-06 at $690
+- **PSA 9**: 7 sales, newest 2025-07-01 at $300
+- **PSA 8**: 15 sales, newest 2026-06-02 at $600
+- **PSA 7**: 9 sales, newest 2026-09-13 at $263
+- **PSA 6**: 4 sales, newest 2026-07-26 at $191
+- **PSA 5**: 1 sale, newest 2023-01-29 at $51
+- **CGC 10**: 2 sales, newest 2026-01-08 at $250
+- **CGC 9.5**: 1 sale, newest 2026-01-17 at $92
+- **CGC 6**: 1 sale, newest 2026-03-03 at $85
+- **CGC 7.5**: 1 sale, newest 2026-05-05 at $135
 
 ## 2008 Bonds To the End of Time - Pt2 Japanese 1st Edition Alakazam 4 Lv X #42
 `alakazam-4-lv-x-japanese-bonds-to-end-of-time-1st-edition-42` · checked 2026-12-16 · -
@@ -55476,10 +55484,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 4 sales, newest 2026-08-26 at $40
 
 ## 2008 Pokémon Japanese Diamond & Pearl Temple of Anger 1st Edition Ditto #156
-`ditto-japanese-temple-of-anger-1st-edition-156` · checked 2026-12-16 · -
+`ditto-japanese-temple-of-anger-1st-edition-156` · checked 2026-12-16 · https://alt.xyz/itm/6e14b6f3-bb41-4687-a588-e32338337b18/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-19 at $680
-- **PSA 9**: 1 sale, newest 2026-12-13 at $75
+- **PSA 10**: 5 sales, newest 2026-11-19 at $680
+- **PSA 9**: 3 sales, newest 2026-12-13 at $75
 
 ## 2008 Pokémon Japanese Diamond & Pearl Temple of Anger 1st Edition Luxray
 `luxray-japanese-temple-of-anger-1st-edition` · checked 2026-12-16 · -

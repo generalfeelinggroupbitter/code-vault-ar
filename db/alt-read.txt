@@ -7159,3 +7159,5 @@ dusknoir-lv-x-japanese-intense-fight-in-destroyed-sky-1st-edition-holo-42 | ONER
 charmander-stormfront-holo-101 | ONEREAD-DONE | 2026-12-16 | replaced 31 sales (last 12 months + Alt's span per grade) with 149 from Alt; pop 37 grades
 dusknoir-lv-x-japanese-stormfront-42 | ONEREAD-DONE | 2026-12-16 | replaced 5 sales (last 12 months + Alt's span per grade) with 50 from Alt; pop 21 grades
 spiky-eared-pichu-japanese-promo-42 | ONEREAD-DONE | 2026-12-16 | replaced 5 sales (last 12 months + Alt's span per grade) with 41 from Alt; pop 14 grades
+ditto-japanese-temple-of-anger-1st-edition-156 | ONEREAD-DONE | 2026-12-16 | replaced 4 sales (last 12 months + Alt's span per grade) with 8 from Alt; pop 3 grades
+victory-medal-battle-road-promo | ONEREAD-DONE | 2026-12-16 | replaced 2 sales (last 12 months + Alt's span per grade) with 42 from Alt; pop 17 grades
