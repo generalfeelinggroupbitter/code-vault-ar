@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 324502 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 324525 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -53630,10 +53630,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2026-08-16 at $31
 
 ## 2008 Pokémon Diamond and Pearl Legends Awakened Reverse Holo Gulpin #98
-`gulpin-legends-awakened-reverse-holo-98` · checked 2026-12-16 · -
+`gulpin-legends-awakened-reverse-holo-98` · checked 2026-12-17 · https://alt.xyz/itm/823b8f45-8287-4d59-81f7-c362d7fb351e/sold
 
 - **CGC 10**: 1 sale, newest 2026-09-20 at $200
-- **CGC 8.5**: 1 sale, newest 2026-09-28 at $60
+- **CGC 9**: 2 sales, newest 2025-01-28 at $9
+- **CGC 8.5**: 6 sales, newest 2026-09-28 at $60
+- **CGC 8**: 2 sales, newest 2025-02-12 at $6
+- **CGC 7.5**: 2 sales, newest 2025-02-23 at $7
+- **CGC Authentic**: 3 sales, newest 2026-10-25 at $18
 
 ## 2008 Pokémon Diamond and Pearl Legends Awakened Reverse Holo Houndoom #57
 `houndoom-legends-awakened-reverse-holo-57` · checked 2026-12-16 · -
@@ -56325,9 +56329,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2025-05-11 at $186
 
 ## 2008 Pokémon Intense Fight In the Destroyed Sky Unlimited Japanese Scyther #3
-`scyther-japanese-intense-fight-in-destroyed-sky-3` · checked 2026-12-16 · -
+`scyther-japanese-intense-fight-in-destroyed-sky-3` · checked 2026-12-17 · https://alt.xyz/itm/505006b7-b9e3-4d2b-be30-f8f99f09b768/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-12 at $174
+- **PSA 10**: 4 sales, newest 2026-12-12 at $174
+- **PSA 9**: 1 sale, newest 2026-04-19 at $25
+- **CGC 10**: 1 sale, newest 2025-12-13 at $10
+- **CGC 9**: 2 sales, newest 2026-08-08 at $9
+- **CGC 8.5**: 1 sale, newest 2025-04-28 at $10
+- **CGC Authentic**: 2 sales, newest 2026-03-28 at $10
 
 ## 2008 Pokémon Intense Fight In the Destroyed Sky Unlimited Japanese Voltorb #28
 `voltorb-japanese-intense-fight-in-destroyed-sky-28` · checked 2026-12-16 · https://alt.xyz/itm/6825ddc6-ac05-4278-8019-36d670c5c6a0/sold

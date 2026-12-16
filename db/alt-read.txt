@@ -7420,3 +7420,5 @@ slaking-japanese-galactics-conquest-1st-edition-74 | ONEREAD-DONE | 2026-12-17 |
 oddish-japanese-cry-from-mysterious-1st-edition | ONEREAD-DONE | 2026-12-17 | replaced 4 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 3 grades
 gliscor-japanese-cry-from-mysterious-1st-edition-264 | ONEREAD-DONE | 2026-12-17 | replaced 3 sales (last 12 months + Alt's span per grade) with 49 from Alt; pop 17 grades
 voltorb-japanese-stormfront-27 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 2 from Alt; pop 2 grades
+gulpin-legends-awakened-reverse-holo-98 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 11 grades
+scyther-japanese-intense-fight-in-destroyed-sky-3 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 11 from Alt; pop 8 grades
