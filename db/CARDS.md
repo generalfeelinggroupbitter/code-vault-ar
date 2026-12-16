@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 325872 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 325890 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -52387,10 +52387,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-01-11 at $180
 
 ## 2008 Pokémon Diamond and Pearl Cry From the Mysterious Japanese 1st Edition Heatran #524
-`heatran-japanese-cry-from-mysterious-1st-edition-524` · checked 2026-12-16 · -
+`heatran-japanese-cry-from-mysterious-1st-edition-524` · checked 2026-12-17 · https://alt.xyz/itm/6e7f95e4-202e-461a-951b-cdb9c6fdb43f/sold
 
-- **PSA 10**: 1 sale, newest 2026-09-20 at $148
-- **PSA 9**: 1 sale, newest 2026-10-05 at $58
+- **CGC 10**: 9 sales, newest 2026-10-07 at $70
+- **CGC 9.5**: 3 sales, newest 2026-10-19 at $26
+- **CGC 9**: 4 sales, newest 2026-09-16 at $11
+- **CGC 5.5**: 2 sales, newest 2026-09-04 at $10
+- **CGC 6**: 1 sale, newest 2026-08-02 at $7
+- **CGC Pristine 10**: 1 sale, newest 2026-03-29 at $81
 
 ## 2008 Pokémon Diamond and Pearl Cry From the Mysterious Japanese 1st Edition Holo Rhyperior Lv X
 `rhyperior-lv-x-japanese-cry-from-mysterious-1st-edition-holo` · checked 2026-12-16 · https://alt.xyz/itm/7a01de04-f893-4131-8870-6d803d042fa4/sold
@@ -56625,7 +56629,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-10-04 at $162
 
 ## 2008 Pokémon Japanese Bonds To the End of Time Koffing #44
-`koffing-japanese-bonds-to-end-of-time-44` · checked 2026-12-16 · -
+`koffing-japanese-bonds-to-end-of-time-44` · checked 2026-12-17 · https://alt.xyz/itm/32eb757d-b2ac-43fa-a103-1ce3aecf4ea9/sold
 
 - **PSA 10**: 2 sales, newest 2026-11-08 at $114
 
