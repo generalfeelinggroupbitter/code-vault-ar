@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 321236 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 321273 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -54656,10 +54656,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2025-05-11 at $18
 
 ## 2008 Pokémon Dp Entry Pack Dpt Giratina Half Deck 1st Edition Japanese Torterra #003
-`torterra-japanese-entry-pack-dpt-giratina-half-deck-1st-edition-3` · checked 2026-12-16 · -
+`torterra-japanese-entry-pack-dpt-giratina-half-deck-1st-edition-3` · checked 2026-12-16 · https://alt.xyz/itm/e28b7a40-4e7c-4db1-9e38-e3af050ba074/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-06 at $440
-- **PSA 9**: 1 sale, newest 2026-12-06 at $51
+- **PSA 10**: 13 sales, newest 2026-10-06 at $440
+- **PSA 9**: 13 sales, newest 2026-12-06 at $51
+- **PSA 8**: 1 sale, newest 2026-04-08 at $40
+- **PSA 1**: 2 sales, newest 2026-05-22 at $150
+- **CGC 10**: 1 sale, newest 2026-04-12 at $50
+- **CGC 9**: 1 sale, newest 2025-10-05 at $10
+- **CGC 4**: 2 sales, newest 2026-07-29 at $17
+- **CGC 6**: 2 sales, newest 2026-10-18 at $14
 
 ## 2008 Pokémon Dp Giratina Vs Dialga Deck Kit Dialga Half Deck Japanese 1st Edition Holo Dialga #007
 `dialga-japanese-giratina-vs-deck-kit-half-deck-1st-edition-holo-7` · checked 2026-12-16 · https://alt.xyz/itm/a36c65d7-f502-441e-ab0c-1115852c0616/sold
@@ -55386,9 +55392,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 10**: 2 sales, newest 2026-10-04 at $690
 
 ## 2008 Pokémon Infernape Half Deck Japanese Hippowdon 4 #7
-`hippowdon-4-japanese-infernape-half-deck-7` · checked 2026-12-16 · -
+`hippowdon-4-japanese-infernape-half-deck-7` · checked 2026-12-16 · https://alt.xyz/itm/18b07050-a8fc-4e5c-accc-30a60555c850/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-27 at $442
+- **PSA 10**: 3 sales, newest 2026-10-27 at $442
+- **CGC 10**: 2 sales, newest 2026-04-12 at $14
+- **CGC 9**: 1 sale, newest 2025-03-18 at $10
 
 ## 2008 Pokémon Intense Fight In the Destroyed Sky 1st Edition Japanese Dusknoir #41
 `dusknoir-japanese-intense-fight-in-destroyed-sky-1st-edition-41` · checked 2026-12-16 · -

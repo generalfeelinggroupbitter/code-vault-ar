@@ -7311,3 +7311,5 @@ treecko-japanese-giratina-vs-dialga-deck-kit-giratina-half-deck-1st-edition-1 | 
 gardevoir-japanese-galactics-conquest-1st-edition-holo-45 | MACHINE-FAIL | 2026-12-16 | no exact match in Alt search; Alt showed: nothing
 delcatty-japanese-galactics-conquest-76 | ONEREAD-DONE | 2026-12-16 | replaced 5 sales (last 12 months + Alt's span per grade) with 37 from Alt; pop 17 grades
 chimchar-majestic-dawn-reverse-holo-56 | ONEREAD-DONE | 2026-12-16 | replaced 2 sales (last 12 months + Alt's span per grade) with 14 from Alt; pop 16 grades
+hippowdon-4-japanese-infernape-half-deck-7 | ONEREAD-DONE | 2026-12-16 | replaced 2 sales (last 12 months + Alt's span per grade) with 6 from Alt; pop 5 grades
+torterra-japanese-entry-pack-dpt-giratina-half-deck-1st-edition-3 | ONEREAD-DONE | 2026-12-16 | replaced 2 sales (last 12 months + Alt's span per grade) with 35 from Alt; pop 20 grades
