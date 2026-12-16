@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 322936 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 322959 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -53616,11 +53616,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2024-09-05 at $20
 
 ## 2008 Pokémon Diamond and Pearl Majestic Dawn Holo Flareon-Reverse #19
-`flareon-reverse-majestic-dawn-reverse-holo-19` · checked 2026-12-16 · -
+`flareon-reverse-majestic-dawn-reverse-holo-19` · checked 2026-12-17 · https://alt.xyz/itm/0db808d0-029a-425e-9993-8213eb86df38/sold
 
-- **PSA 9**: 2 sales, newest 2026-09-27 at $300
-- **PSA 8**: 1 sale, newest 2026-10-13 at $220
-- **PSA 7**: 1 sale, newest 2026-11-13 at $100
+- **CGC 10**: 2 sales, newest 2026-01-02 at $175
+- **CGC 9**: 4 sales, newest 2026-04-14 at $60
+- **CGC 8.5**: 5 sales, newest 2026-02-28 at $34
+- **CGC 5**: 1 sale, newest 2024-12-09 at $3
+- **CGC 7.5**: 2 sales, newest 2026-10-04 at $54
+- **CGC Authentic**: 3 sales, newest 2025-08-17 at $8
 
 ## 2008 Pokémon Diamond and Pearl Majestic Dawn Holo Garchomp #97
 `garchomp-majestic-dawn-holo-97` · checked 2026-12-16 · https://alt.xyz/itm/9ed42cb5-7227-4b09-9d14-19b12c64b3aa/sold
@@ -56891,10 +56894,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 1 sale, newest 2026-06-08 at $45
 
 ## 2008 Pokémon Japanese Promo Meiji Chocolate Phione #85
-`phione-japanese-promo-85` · checked 2026-12-16 · -
+`phione-japanese-promo-85` · checked 2026-12-17 · https://alt.xyz/itm/48ccb12d-17f6-4f0e-86de-e128a15ea8f6/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-13 at $300
-- **PSA 9**: 1 sale, newest 2026-12-06 at $52
+- **PSA 10**: 3 sales, newest 2026-12-13 at $300
+- **PSA 9**: 4 sales, newest 2026-12-06 at $52
+- **PSA 7**: 2 sales, newest 2026-09-02 at $13
+- **PSA 5**: 1 sale, newest 2026-11-15 at $20
+- **CGC 7.5**: 1 sale, newest 2026-11-29 at $17
+- **Factory Sealed**: 1 sale, newest 2026-09-13 at $50
 
 ## 2008 Pokémon Japanese Promo Meiji Chocolate Shellos #84
 `shellos-japanese-promo-84` · checked 2026-12-16 · https://alt.xyz/itm/eeafff55-d6ae-499f-8828-8da2d1f9a39d/sold
