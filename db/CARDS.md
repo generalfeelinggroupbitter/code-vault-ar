@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 330753 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 330856 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -61111,11 +61111,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 3 sales, newest 2026-12-02 at $18
 
 ## 2009 Pokémon Platinum Pokemon League Holo Dialga G #7
-`dialga-g-platinum-holo-7` · checked 2026-12-16 · -
+`dialga-g-platinum-holo-7` · checked 2026-12-17 · https://alt.xyz/itm/88877b67-7042-49fb-8663-10d52b19635c/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-13 at $990
-- **PSA 9**: 5 sales, newest 2026-11-23 at $410
-- **CGC 10**: 5 sales, newest 2026-11-29 at $1,230
+- **PSA 10**: 10 sales, newest 2026-10-11 at $18,000
+- **PSA 9**: 16 sales, newest 2026-11-23 at $410
+- **PSA 8**: 14 sales, newest 2026-08-23 at $40
+- **PSA 7**: 11 sales, newest 2026-10-05 at $79
+- **PSA 6**: 4 sales, newest 2026-08-31 at $70
+- **PSA 1**: 1 sale, newest 2026-08-06 at $50
+- **CGC 10**: 1 sale, newest 2026-11-29 at $1,230
+- **CGC 9**: 1 sale, newest 2026-12-06 at $87
+- **CGC 8.5**: 4 sales, newest 2026-09-14 at $50
+- **CGC 8**: 5 sales, newest 2026-10-09 at $35
+- **CGC 7**: 1 sale, newest 2026-10-25 at $33
+- **CGC 5.5**: 1 sale, newest 2026-10-25 at $13
+- **CGC Authentic**: 4 sales, newest 2026-07-28 at $18
+- **PSA 8.5**: 1 sale, newest 2021-04-26 at $60
+- **SGC 4**: 1 sale, newest 2023-07-11 at $3
 
 ## 2009 Pokémon Platinum Promos Prerelease Staff Lucario #53b127
 `lucario-platinum-promo-staff-prerelease-53b127` · checked 2026-12-16 · -
@@ -61462,10 +61474,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2021-04-26 at $90
 
 ## 2009 Pokémon Platinum Rising Rivals Holo Luxray Gl #9
-`luxray-gl-platinum-rising-rivals-holo-9` · checked 2026-12-16 · -
+`luxray-gl-platinum-rising-rivals-holo-9` · checked 2026-12-17 · https://alt.xyz/itm/461c09e3-956c-4f40-955f-33d19ea08ac3/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-15 at $18,000
-- **PSA 9**: 1 sale, newest 2026-10-04 at $1,700
+- **PSA 10**: 4 sales, newest 2026-10-15 at $18,000
+- **PSA 9**: 7 sales, newest 2026-10-04 at $1,700
+- **PSA 8**: 16 sales, newest 2026-06-26 at $42
+- **PSA 7**: 7 sales, newest 2026-07-13 at $35
+- **PSA 6**: 3 sales, newest 2026-05-22 at $17
+- **PSA 4**: 1 sale, newest 2023-08-18 at $2
+- **CGC 10**: 1 sale, newest 2026-04-17 at $189
+- **CGC 9**: 7 sales, newest 2026-11-19 at $28
+- **CGC 8.5**: 5 sales, newest 2026-09-26 at $35
+- **CGC 8**: 2 sales, newest 2026-10-15 at $25
+- **CGC 7**: 2 sales, newest 2026-09-20 at $13
+- **CGC 6.5**: 1 sale, newest 2025-04-06 at $7
+- **CGC Authentic**: 1 sale, newest 2026-03-01 at $7
 
 ## 2009 Pokémon Platinum Rising Rivals Holo Mismagius Gl Lv X #110
 `mismagius-gl-lv-x-platinum-rising-rivals-holo-110` · checked 2026-12-16 · -
