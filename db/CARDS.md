@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 313972 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 314066 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -52392,12 +52392,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 5 sales, newest 2026-12-06 at $5,520
 
 ## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Togekiss #11
-`togekiss-great-encounters-reverse-holo-11` · checked 2026-12-16 · -
+`togekiss-great-encounters-reverse-holo-11` · checked 2026-12-16 · https://alt.xyz/itm/4af1a623-f5c5-410d-9f64-dc2252d51d30/sold
 
-- **PSA 9**: 4 sales, newest 2026-11-22 at $153
-- **PSA 8**: 1 sale, newest 2026-09-27 at $51
-- **CGC 10**: 1 sale, newest 2026-12-10 at $175
-- **CGC 9**: 1 sale, newest 2026-11-01 at $65
+- **PSA 10**: 3 sales, newest 2026-03-14 at $700
+- **PSA 9**: 10 sales, newest 2026-11-22 at $153
+- **PSA 8**: 2 sales, newest 2026-09-27 at $51
+- **PSA 6**: 1 sale, newest 2026-03-29 at $13
+- **PSA 5**: 1 sale, newest 2026-04-03 at $4
+- **CGC 10**: 13 sales, newest 2026-12-10 at $175
+- **CGC 9**: 2 sales, newest 2026-11-01 at $65
+- **CGC 6**: 1 sale, newest 2025-04-27 at $8
+- **CGC Pristine 10**: 1 sale, newest 2026-08-03 at $350
 
 ## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Togepi #88
 `togepi-great-encounters-reverse-holo-88` · checked 2026-12-16 · -
@@ -52450,19 +52455,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1**: 1 sale, newest 2026-09-27 at $61
 
 ## 2008 Pokémon Diamond and Pearl Japanese 1st Edition Regigigas Half Deck Holo Mewtwo Lv X
-`mewtwo-lv-x-japanese-1st-edition-holo` · checked 2026-12-16 · -
+`mewtwo-lv-x-japanese-1st-edition-holo` · checked 2026-12-16 · https://alt.xyz/itm/17d8573f-bde1-4d90-965d-2a40e1e05c48/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-13 at $989
-- **PSA 9**: 11 sales, newest 2026-12-13 at $336
-- **PSA 8**: 1 sale, newest 2026-10-08 at $342
-- **PSA 7**: 3 sales, newest 2026-10-04 at $208
-- **PSA 3**: 1 sale, newest 2026-10-21 at $110
-- **CGC 10**: 2 sales, newest 2026-12-13 at $296
-- **CGC 9**: 2 sales, newest 2026-10-25 at $300
-- **CGC 8.5**: 1 sale, newest 2026-11-06 at $210
-- **CGC 8**: 1 sale, newest 2026-11-13 at $200
+- **PSA 10**: 15 sales, newest 2026-12-13 at $989
+- **PSA 9**: 16 sales, newest 2026-11-08 at $312
+- **PSA 8**: 15 sales, newest 2026-10-08 at $342
+- **PSA 7**: 11 sales, newest 2026-10-04 at $208
+- **PSA 6**: 6 sales, newest 2026-09-11 at $65
+- **PSA 4**: 3 sales, newest 2026-09-06 at $38
+- **PSA 3**: 3 sales, newest 2026-10-21 at $110
+- **PSA 1**: 2 sales, newest 2026-12-11 at $46
+- **CGC 10**: 10 sales, newest 2026-12-13 at $296
+- **CGC 9**: 3 sales, newest 2026-10-25 at $300
+- **CGC 8.5**: 3 sales, newest 2026-11-06 at $210
+- **CGC 8**: 4 sales, newest 2026-11-13 at $200
+- **CGC 7**: 1 sale, newest 2025-10-21 at $27
+- **CGC 2**: 1 sale, newest 2026-12-06 at $38
+- **CGC 3.5**: 1 sale, newest 2026-08-02 at $26
 - **CGC 5**: 1 sale, newest 2026-10-11 at $50
-- **CGC 6.5**: 2 sales, newest 2026-12-07 at $85
+- **CGC 5.5**: 1 sale, newest 2024-07-18 at $5
+- **CGC 6.5**: 4 sales, newest 2026-12-07 at $85
+- **CGC Authentic**: 2 sales, newest 2026-04-26 at $20
+- **CGC Pristine 10**: 6 sales, newest 2026-10-11 at $1,530
 
 ## 2008 Pokémon Diamond and Pearl Japanese Promo Holo Battle Road Spring Qualifier Dusknoir #094DPP
 `dusknoir-japanese-promo-holo-94` · checked 2026-12-16 · -
