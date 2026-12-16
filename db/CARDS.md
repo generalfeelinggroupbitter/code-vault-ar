@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 311836 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 311938 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -51851,14 +51851,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 2 sales, newest 2026-12-13 at $156
 
 ## 2008 Pokémon Diamond and Pearl Great Encounters Holo Rotom #7
-`rotom-great-encounters-holo-7` · checked 2026-12-16 · -
+`rotom-great-encounters-holo-7` · checked 2026-12-16 · https://alt.xyz/itm/3adb70cc-a57c-4292-a208-e771c2fde959/sold
 
-- **PSA 10**: 12 sales, newest 2026-12-03 at $2,100
-- **PSA 9**: 5 sales, newest 2026-11-03 at $360
-- **PSA 8**: 1 sale, newest 2026-11-05 at $51
-- **CGC 10**: 2 sales, newest 2026-11-16 at $150
-- **CGC 9.5**: 1 sale, newest 2026-11-22 at $65
-- **CGC 9**: 1 sale, newest 2026-10-14 at $90
+- **PSA 10**: 16 sales, newest 2026-12-03 at $2,100
+- **PSA 9**: 16 sales, newest 2026-11-03 at $360
+- **PSA 8**: 11 sales, newest 2026-11-05 at $51
+- **PSA 7**: 9 sales, newest 2026-12-13 at $31
+- **PSA 6**: 2 sales, newest 2026-09-26 at $26
+- **PSA 5**: 2 sales, newest 2026-12-03 at $30
+- **CGC 10**: 11 sales, newest 2026-11-16 at $150
+- **CGC 9.5**: 3 sales, newest 2026-11-22 at $65
+- **CGC 9**: 4 sales, newest 2026-10-14 at $90
+- **CGC 8.5**: 2 sales, newest 2026-10-18 at $50
+- **CGC 7.5**: 2 sales, newest 2026-04-09 at $20
+- **CGC Authentic**: 1 sale, newest 2026-11-06 at $10
+- **CGC Pristine 10**: 4 sales, newest 2026-12-06 at $1,410
 
 ## 2008 Pokémon Diamond and Pearl Great Encounters Holo Sceptile #8
 `sceptile-great-encounters-holo-8` · checked 2026-12-16 · -
@@ -53948,17 +53955,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-10-04 at $103
 
 ## 2008 Pokémon Galactics Conquest Japanese 1st Edition Holo Giratina Lv X #052
-`giratina-lv-x-japanese-galactics-conquest-1st-edition-holo-52` · checked 2026-12-16 · -
+`giratina-lv-x-japanese-galactics-conquest-1st-edition-holo-52` · checked 2026-12-16 · https://alt.xyz/itm/9eab98e6-97af-450f-8043-21175db3cd10/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-11 at $1,938
-- **PSA 9**: 7 sales, newest 2026-11-18 at $402
-- **PSA 8**: 2 sales, newest 2026-12-06 at $222
-- **PSA 4**: 1 sale, newest 2026-10-03 at $158
+- **PSA 9**: 15 sales, newest 2026-11-18 at $402
+- **PSA 8**: 16 sales, newest 2026-12-06 at $222
+- **PSA 7**: 1 sale, newest 2023-09-24 at $26
+- **PSA 6**: 1 sale, newest 2026-04-27 at $58
+- **PSA 4**: 2 sales, newest 2026-10-03 at $158
 - **PSA 1**: 1 sale, newest 2026-10-15 at $300
-- **CGC 10**: 1 sale, newest 2026-10-14 at $990
-- **CGC 8.5**: 1 sale, newest 2026-10-22 at $299
+- **CGC 10**: 5 sales, newest 2026-10-14 at $990
+- **CGC 9.5**: 1 sale, newest 2024-08-23 at $86
+- **CGC 9**: 1 sale, newest 2024-09-22 at $47
+- **CGC 8.5**: 2 sales, newest 2026-10-22 at $299
+- **BGS 7**: 1 sale, newest 2026-02-12 at $40
+- **BGS 7.5**: 1 sale, newest 2025-04-19 at $53
 - **CGC 4.5**: 1 sale, newest 2026-10-09 at $69
+- **CGC 5**: 2 sales, newest 2026-05-15 at $50
+- **CGC 5.5**: 3 sales, newest 2026-08-23 at $55
+- **CGC 6.5**: 1 sale, newest 2026-03-29 at $53
 - **CGC 7.5**: 1 sale, newest 2026-11-27 at $103
+- **CGC Pristine 10**: 1 sale, newest 2026-04-19 at $1,725
 
 ## 2008 Pokémon Galactics Conquest Japanese 1st Edition Holo Lotad #006
 `lotad-japanese-galactics-conquest-1st-edition-holo-6` · checked 2026-12-16 · -
