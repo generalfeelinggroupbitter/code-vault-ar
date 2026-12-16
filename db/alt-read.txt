@@ -7025,3 +7025,5 @@ sceptile-great-encounters-holo-8 | ONEREAD-DONE | 2026-12-16 | replaced 27 sales
 gengar-stormfront-reverse-holo-18 | ONEREAD-DONE | 2026-12-16 | replaced 26 sales (last 12 months + Alt's span per grade) with 88 from Alt; pop 30 grades
 combusken-great-encounters-reverse-holo-35 | ONEREAD-DONE | 2026-12-16 | replaced 4 sales (last 12 months + Alt's span per grade) with 66 from Alt; pop 18 grades
 magnezone-stormfront-6 | ONEREAD-DONE | 2026-12-16 | replaced 4 sales (last 12 months + Alt's span per grade) with 61 from Alt; pop 20 grades
+latias-great-encounters-reverse-holo-22 | ONEREAD-DONE | 2026-12-16 | replaced 5 sales (last 12 months + Alt's span per grade) with 10 from Alt; pop 12 grades
+dragonite-japanese-cry-from-mysterious-holo-180 | ONEREAD-DONE | 2026-12-16 | replaced 22 sales (last 12 months + Alt's span per grade) with 61 from Alt; pop 16 grades

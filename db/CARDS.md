@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 312187 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 312231 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -50478,14 +50478,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 5 sales, newest 2026-12-12 at $120
 
 ## 2008 Pokémon Cry From the Mysterious Japanese Holo Dragonite #180
-`dragonite-japanese-cry-from-mysterious-holo-180` · checked 2026-12-16 · -
+`dragonite-japanese-cry-from-mysterious-holo-180` · checked 2026-12-16 · https://alt.xyz/itm/4b3022f7-2131-4232-b353-823eb3b49958/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-13 at $2,058
-- **PSA 9**: 5 sales, newest 2026-11-14 at $400
-- **PSA 8**: 4 sales, newest 2026-12-02 at $255
-- **PSA 7**: 2 sales, newest 2026-10-06 at $154
-- **PSA 6**: 4 sales, newest 2026-12-09 at $100
+- **PSA 10**: 16 sales, newest 2026-12-13 at $2,058
+- **PSA 9**: 16 sales, newest 2026-11-14 at $400
+- **PSA 8**: 15 sales, newest 2026-12-02 at $255
+- **PSA 7**: 4 sales, newest 2026-10-06 at $154
+- **PSA 6**: 7 sales, newest 2026-12-09 at $100
 - **PSA 1**: 1 sale, newest 2026-10-14 at $200
+- **BGS 10**: 2 sales, newest 2025-05-18 at $690
 
 ## 2008 Pokémon Cry From the Mysterious Japanese Holo Giratina #NoNum
 `giratina-japanese-cry-from-mysterious-holo` · checked 2026-12-16 · -
@@ -52088,12 +52089,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 2 sales, newest 2026-11-25 at $56
 
 ## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Latias #22
-`latias-great-encounters-reverse-holo-22` · checked 2026-12-16 · -
+`latias-great-encounters-reverse-holo-22` · checked 2026-12-16 · https://alt.xyz/itm/39a23ed3-51f6-4097-a71b-b7caf93f759b/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-29 at $5,340
-- **PSA 9**: 2 sales, newest 2026-10-11 at $1,175
-- **PSA 8**: 1 sale, newest 2026-09-29 at $169
-- **PSA 7**: 1 sale, newest 2026-11-04 at $76
+- **CGC 10**: 4 sales, newest 2026-02-17 at $102
+- **CGC 9.5**: 2 sales, newest 2025-11-02 at $35
+- **CGC 9**: 1 sale, newest 2025-05-06 at $32
+- **CGC 8.5**: 1 sale, newest 2025-12-19 at $36
+- **CGC Authentic**: 1 sale, newest 2025-02-09 at $8
+- **CGC Pristine 10**: 1 sale, newest 2026-03-07 at $525
 
 ## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Leftovers #99
 `leftovers-great-encounters-reverse-holo-99` · checked 2026-12-16 · -
