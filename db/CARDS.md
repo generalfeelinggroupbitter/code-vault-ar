@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 314864 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 314927 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -52892,12 +52892,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2026-12-13 at $65
 
 ## 2008 Pokémon Diamond and Pearl Legends Awakened Reverse Holo Deoxys Defense Form #25
-`deoxys-defense-form-legends-awakened-reverse-holo-25` · checked 2026-12-16 · -
+`deoxys-defense-form-legends-awakened-reverse-holo-25` · checked 2026-12-16 · https://alt.xyz/itm/86f0d3a1-924a-44f9-9404-703dc8e3d5d4/sold
 
-- **PSA 8**: 1 sale, newest 2026-09-26 at $250
-- **CGC 10**: 1 sale, newest 2026-10-15 at $2,000
-- **CGC 9**: 1 sale, newest 2026-09-27 at $98
+- **PSA 9**: 6 sales, newest 2026-03-30 at $225
+- **PSA 8**: 5 sales, newest 2026-09-26 at $250
+- **PSA 7**: 1 sale, newest 2024-02-04 at $17
+- **CGC 10**: 2 sales, newest 2026-10-15 at $2,000
+- **CGC 9**: 6 sales, newest 2026-09-27 at $98
+- **CGC 8.5**: 2 sales, newest 2026-09-11 at $70
+- **CGC 8**: 1 sale, newest 2026-02-15 at $22
+- **BGS 9.5**: 1 sale, newest 2025-09-07 at $60
 - **BGS 8.5**: 1 sale, newest 2026-10-18 at $130
+- **CGC 5.5**: 1 sale, newest 2026-10-10 at $25
+- **CGC 6.5**: 1 sale, newest 2024-02-17 at $6
 
 ## 2008 Pokémon Diamond and Pearl Legends Awakened Reverse Holo Ditto #27
 `ditto-legends-awakened-reverse-holo-27` · checked 2026-12-16 · -
@@ -54409,13 +54416,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-11-08 at $54
 
 ## 2008 Pokémon Galactics Conquest Unlimited Japanese Giratina #51
-`giratina-japanese-galactics-conquest-51` · checked 2026-12-16 · -
+`giratina-japanese-galactics-conquest-51` · checked 2026-12-16 · https://alt.xyz/itm/4a8fca9d-ba55-4106-9203-836ded465eef/sold
 
-- **PSA 10**: 7 sales, newest 2026-11-19 at $1,176
-- **PSA 9**: 6 sales, newest 2026-11-15 at $380
-- **PSA 7**: 1 sale, newest 2026-10-26 at $202
+- **PSA 10**: 16 sales, newest 2026-12-15 at $1,025
+- **PSA 9**: 16 sales, newest 2026-11-15 at $380
+- **PSA 8**: 12 sales, newest 2026-09-01 at $224
+- **PSA 7**: 2 sales, newest 2026-10-26 at $202
 - **PSA 1**: 2 sales, newest 2026-11-11 at $225
-- **CGC 9**: 1 sale, newest 2026-11-01 at $154
+- **CGC 10**: 1 sale, newest 2025-01-19 at $138
+- **CGC 9**: 3 sales, newest 2026-11-01 at $154
+- **CGC 8**: 1 sale, newest 2026-11-22 at $49
+- **BGS 9.5**: 1 sale, newest 2024-10-20 at $41
+- **BGS 8.5**: 1 sale, newest 2025-07-22 at $73
+- **CGC 7.5**: 1 sale, newest 2026-08-30 at $55
+- **CGC Pristine 10**: 1 sale, newest 2025-07-13 at $281
 
 ## 2008 Pokémon Galactics Conquest Unlimited Japanese Gyarados G #28
 `gyarados-g-japanese-galactics-conquest-28` · checked 2026-12-16 · -

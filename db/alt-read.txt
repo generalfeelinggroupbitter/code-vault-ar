@@ -7100,3 +7100,5 @@ pelipper-great-encounters-reverse-holo-48 | ONEREAD-DONE | 2026-12-16 | replaced
 chimchar-japanese-half-deck-3 | ONEREAD-DONE | 2026-12-16 | replaced 2 sales (last 12 months + Alt's span per grade) with 29 from Alt; pop 7 grades
 pikachu-japanese-stormfront-24 | ONEREAD-DONE | 2026-12-16 | replaced 6 sales (last 12 months + Alt's span per grade) with 34 from Alt; pop 8 grades
 moonlight-stadium-great-encounters-reverse-holo-100 | ONEREAD-DONE | 2026-12-16 | replaced 3 sales (last 12 months + Alt's span per grade) with 12 from Alt; pop 13 grades
+giratina-japanese-galactics-conquest-51 | ONEREAD-DONE | 2026-12-16 | replaced 17 sales (last 12 months + Alt's span per grade) with 57 from Alt; pop 23 grades
+deoxys-defense-form-legends-awakened-reverse-holo-25 | ONEREAD-DONE | 2026-12-16 | replaced 4 sales (last 12 months + Alt's span per grade) with 27 from Alt; pop 20 grades
