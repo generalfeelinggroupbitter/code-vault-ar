@@ -7219,3 +7219,5 @@ scyther-stormfront-reverse-holo-49 | ONEREAD-DONE | 2026-12-16 | replaced 5 sale
 drapion-lv-x-japanese-galactics-conquest-1st-edition-holo-60 | ONEREAD-DONE | 2026-12-16 | replaced 11 sales (last 12 months + Alt's span per grade) with 54 from Alt; pop 18 grades
 rhyperior-lv-x-star-promo-holo-dp29 | ONEREAD-DONE | 2026-12-16 | replaced 21 sales (last 12 months + Alt's span per grade) with 108 from Alt; pop 34 grades
 heatran-lv-x-japanese-promo-92 | ONEREAD-DONE | 2026-12-16 | replaced 8 sales (last 12 months + Alt's span per grade) with 53 from Alt; pop 21 grades
+slowpoke-great-encounters-reverse-holo-82 | ONEREAD-DONE | 2026-12-16 | replaced 7 sales (last 12 months + Alt's span per grade) with 29 from Alt; pop 18 grades
+gliscor-lv-x-japanese-heatran-vs-regigigas-competition-deck-kit-holo | ONEREAD-DONE | 2026-12-16 | replaced 11 sales (last 12 months + Alt's span per grade) with 47 from Alt; pop 20 grades

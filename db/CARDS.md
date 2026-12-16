@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 318807 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 318865 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -52582,14 +52582,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-12-13 at $400
 
 ## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Slowpoke #82
-`slowpoke-great-encounters-reverse-holo-82` · checked 2026-12-16 · -
+`slowpoke-great-encounters-reverse-holo-82` · checked 2026-12-16 · https://alt.xyz/itm/6ba746f7-c1f4-4b10-a345-1ac7ec63abb8/sold
 
-- **PSA 9**: 1 sale, newest 2026-09-27 at $799
+- **PSA 10**: 6 sales, newest 2026-05-10 at $1,860
+- **PSA 9**: 7 sales, newest 2026-09-27 at $799
+- **PSA 8**: 1 sale, newest 2025-08-24 at $57
 - **PSA 7**: 1 sale, newest 2026-10-11 at $600
 - **PSA 3**: 1 sale, newest 2026-10-17 at $100
 - **PSA 1**: 1 sale, newest 2026-11-28 at $250
-- **CGC 9**: 1 sale, newest 2026-11-29 at $272
-- **CGC 8.5**: 2 sales, newest 2026-12-06 at $192
+- **CGC 10**: 2 sales, newest 2026-01-28 at $175
+- **CGC 9**: 5 sales, newest 2026-11-29 at $272
+- **CGC 8.5**: 3 sales, newest 2026-12-06 at $192
+- **CGC Pristine 10**: 2 sales, newest 2026-03-02 at $499
 
 ## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Slugma #83
 `slugma-great-encounters-reverse-holo-83` · checked 2026-12-16 · -
@@ -55044,12 +55048,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-09-30 at $60
 
 ## 2008 Pokémon Heatran Vs Regigigas Competition Deck Kit Japanese Holo Gliscor Lv X
-`gliscor-lv-x-japanese-heatran-vs-regigigas-competition-deck-kit-holo` · checked 2026-12-16 · -
+`gliscor-lv-x-japanese-heatran-vs-regigigas-competition-deck-kit-holo` · checked 2026-12-16 · https://alt.xyz/itm/960359fb-d20d-4f00-83d4-4ebc80541daa/sold
 
-- **PSA 10**: 7 sales, newest 2026-11-04 at $570
-- **PSA 9**: 2 sales, newest 2026-12-06 at $148
+- **PSA 10**: 15 sales, newest 2026-11-04 at $570
+- **PSA 9**: 14 sales, newest 2026-12-06 at $148
+- **PSA 8**: 3 sales, newest 2026-08-24 at $80
+- **PSA 7**: 1 sale, newest 2025-07-10 at $40
 - **PSA 6**: 1 sale, newest 2026-11-05 at $70
-- **CGC 10**: 1 sale, newest 2026-12-11 at $99
+- **PSA 1**: 1 sale, newest 2026-11-19 at $36
+- **CGC 10**: 2 sales, newest 2026-12-11 at $99
+- **CGC 9**: 2 sales, newest 2026-06-19 at $40
+- **CGC 8.5**: 1 sale, newest 2024-11-24 at $14
+- **CGC 7**: 1 sale, newest 2026-07-08 at $28
+- **CGC 5**: 1 sale, newest 2024-07-14 at $6
+- **CGC 5.5**: 2 sales, newest 2026-08-02 at $11
+- **CGC Authentic**: 2 sales, newest 2026-10-06 at $19
+- **CGC Pristine 10**: 1 sale, newest 2026-08-24 at $315
 
 ## 2008 Pokémon Heatran Vs Regigigas Deck Kit Gliscor Lv X #NNO
 `gliscor-lv-x-heatran-vs-regigigas-deck-kit` · checked 2026-12-16 · -
