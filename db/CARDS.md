@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 326086 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 326150 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -54454,10 +54454,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 4**: 1 sale, newest 2025-10-19 at $8
 
 ## 2008 Pokémon Diamond and Pearl Majestic Dawn Reverse Holo Kabutops #6
-`kabutops-majestic-dawn-reverse-holo-6` · checked 2026-12-16 · -
+`kabutops-majestic-dawn-reverse-holo-6` · checked 2026-12-17 · https://alt.xyz/itm/690a30fe-c1d4-417e-8842-f41e0f291946/sold
 
-- **PSA 8**: 1 sale, newest 2026-10-25 at $126
-- **CGC 9**: 1 sale, newest 2026-09-27 at $72
+- **PSA 9**: 2 sales, newest 2023-06-05 at $24
+- **PSA 8**: 5 sales, newest 2026-10-25 at $126
+- **PSA 7**: 2 sales, newest 2022-09-09 at $10
+- **PSA 5**: 2 sales, newest 2026-09-09 at $44
+- **CGC 9.5**: 1 sale, newest 2024-12-12 at $15
+- **CGC 9**: 5 sales, newest 2026-09-27 at $72
+- **CGC 8.5**: 3 sales, newest 2025-12-05 at $15
+- **CGC 8**: 1 sale, newest 2025-07-23 at $9
+- **CGC 7**: 2 sales, newest 2025-01-04 at $10
+- **CGC 7.5**: 1 sale, newest 2024-12-23 at $9
 
 ## 2008 Pokémon Diamond and Pearl Majestic Dawn Reverse Holo Kangaskhan #38
 `kangaskhan-majestic-dawn-reverse-holo-38` · checked 2026-12-16 · https://alt.xyz/itm/857290da-52b8-4d5f-ac7c-4bbd49ce5d11/sold
@@ -55256,10 +55264,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-02-08 at $7
 
 ## 2008 Pokémon Diamond and Pearl Stormfront Reverse Holo Pichu #45
-`pichu-stormfront-reverse-holo-45` · checked 2026-12-16 · -
+`pichu-stormfront-reverse-holo-45` · checked 2026-12-17 · https://alt.xyz/itm/8d1eb2d6-0ced-4199-a3f9-8f0ba59c17bd/sold
 
-- **PSA 7**: 1 sale, newest 2026-11-19 at $60
-- **CGC 8.5**: 2 sales, newest 2026-10-14 at $125
+- **PSA 9**: 15 sales, newest 2026-09-07 at $400
+- **PSA 8**: 8 sales, newest 2025-06-15 at $25
+- **PSA 7**: 4 sales, newest 2026-11-19 at $60
+- **PSA 6**: 4 sales, newest 2026-03-05 at $9
+- **CGC 10**: 1 sale, newest 2024-12-28 at $53
+- **CGC 9.5**: 2 sales, newest 2025-12-14 at $40
+- **CGC 9**: 4 sales, newest 2026-08-26 at $171
+- **CGC 8.5**: 4 sales, newest 2026-10-14 at $125
+- **CGC 7.5**: 2 sales, newest 2026-08-23 at $28
+- **CGC Authentic**: 1 sale, newest 2026-05-31 at $19
 
 ## 2008 Pokémon Diamond and Pearl Stormfront Reverse Holo Raichu #8
 `raichu-stormfront-reverse-holo-8` · checked 2026-12-17 · https://alt.xyz/itm/1e1f5a99-41ab-48d0-8459-b4868422f888/sold
