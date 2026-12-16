@@ -671,6 +671,24 @@ html.kflock, html.kflock body { background: #fbfaf8; }
 .cwpics .cwpt .crwho, .cwpics .cwpt .pkwho { bottom: 7px !important; gap: 0 !important; } .crwho > *, .pkwho > * { display: block; line-height: 1.15 !important; margin: 0 !important; } .crwho i, .pkwho i { font-size: 6px !important; margin-bottom: 1px !important; } .crwho b, .pkwho b { font-size: 13px !important; } .kfitw b { font-size: 12.5px; } .crwho em, .pkwho em { font-size: 8.5px !important; }
 .cwpics .cwpt.dkfmt { position: relative; overflow: hidden; } .cwpics .cwpt.dkfmt .cwpeek { position: absolute !important; left: 0; right: 0; top: 6px; bottom: auto !important; height: calc(100% - 58px) !important; min-height: 0 !important; max-height: none !important; width: 100% !important; margin: 0 !important; object-fit: contain !important; }
 .cwpics .cwpt.dkfmt .dkwho { position: absolute; left: 0; right: 0; bottom: 7px; display: flex; flex-direction: column; align-items: center; text-align: center; color: #1d1a22; padding: 0 !important; } .dkwho > * { display: block; line-height: 1.12 !important; } .cwpics .cwpt.dkfmt .dkwho { max-height: 42px; } .dkwho i { white-space: nowrap; font: 700 7.5px Poppins, sans-serif; font-style: normal; letter-spacing: .08em; font-variant-caps: all-small-caps; opacity: .7; margin-bottom: 1px; } .dkwho b { font: 800 13px Poppins, sans-serif; } .dkwho em { font: 600 8.5px Poppins, sans-serif; font-style: normal; opacity: .75; }
+/* Picks page as infographics, few words (owner, 16 Dec 2026 17:15: "a clearer page ... not too many words ... infographics ... like collector of the week ... why these are good buys right now ... why they are going up") */
+.pkv { max-width: 640px; margin: 0 auto; font-family: Poppins, sans-serif; color: #1d1a22; }
+.pkhero { margin: 10px 0 0; padding: 22px 0 18px; border-radius: 26px; background: linear-gradient(160deg, #ff3b3b, #e80012 55%, #6e000d); text-align: center; color: #fff; }
+.pkhero img { display: block; margin: 0 auto; max-height: 300px; max-width: 64%; border-radius: 10px; box-shadow: 0 16px 34px rgba(60,0,8,.45); }
+.pkhero small { display: block; margin-top: 14px; font: 600 10px Poppins, sans-serif; letter-spacing: .22em; text-transform: uppercase; opacity: .85; }
+.pkhero h2 { margin: 4px 16px 0; font: 900 26px/1.1 Poppins, sans-serif; letter-spacing: -.02em; }
+.pkverd { display: inline-block; margin-top: 12px; padding: 7px 16px; border-radius: 99px; background: #fff; color: #b0000f; font: 800 13px Poppins, sans-serif; }
+.pktiles { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 16px 0 0; }
+.pktile { padding: 14px 12px; border-radius: 18px; background: #f6f3f0; text-align: center; } .pktile b { display: block; font: 900 26px/1.05 Poppins, sans-serif; letter-spacing: -.02em; } .pktile b.up { color: #1f8a3b; } .pktile b.dn { color: #c4001a; } .pktile small { display: block; margin-top: 4px; color: #77727c; font: 500 11.5px/1.3 Poppins, sans-serif; }
+.pktile:first-child { grid-column: 1 / -1; background: #1d1a22; color: #fff; } .pktile:first-child b { font-size: 40px; } .pktile:first-child small { color: rgba(255,255,255,.7); }
+.pkscore { margin: 16px 0 0; padding: 18px 16px 8px; border-radius: 22px; background: #fff; border: 1px solid #ece6e1; } .pkst { display: flex; align-items: center; gap: 14px; padding-bottom: 14px; border-bottom: 1px solid #f0ebe6; } .pkst b { font: 900 46px/1 Poppins, sans-serif; letter-spacing: -.03em; } .pkst b small { font-size: 20px; color: #9a949f; } .pkst div { font: 700 13px/1.3 Poppins, sans-serif; } .pkst i { display: block; color: #e80012; font-size: 20px; font-style: normal; letter-spacing: 2px; }
+.pkrow { display: grid; grid-template-columns: 1fr auto; gap: 2px 10px; align-items: center; padding: 11px 0; border-bottom: 1px solid #f4f0ec; } .pkrow:last-child { border-bottom: 0; } .pkrow b { font: 700 13.5px Poppins, sans-serif; } .pkdots { display: flex; gap: 4px; } .pkdots span { width: 16px; height: 8px; border-radius: 4px; background: #ece6e1; } .pkdots span.on { background: #e80012; } .pkrow small { grid-column: 1 / -1; color: #8a848f; font: 400 11.5px/1.35 Poppins, sans-serif; }
+.pkcmp { padding: 6px 14px; border-radius: 20px; background: #fff; border: 1px solid #ece6e1; } .pkcr { display: grid; grid-template-columns: 1fr auto; gap: 4px 10px; padding: 10px 0; border-bottom: 1px solid #f4f0ec; } .pkcr:last-child { border-bottom: 0; } .pkcr b { font: 600 12.5px/1.3 Poppins, sans-serif; } .pkcr .pp { align-self: start; padding: 3px 9px; border-radius: 99px; background: #f1eeeb; font: 700 11.5px Poppins, sans-serif; white-space: nowrap; } .pkbar { grid-column: 1 / -1; display: flex; align-items: center; gap: 8px; } .pkbar i { display: block; height: 10px; border-radius: 5px; background: #cfc9c4; } .pkbar small { font: 700 12px Poppins, sans-serif; color: #4a4550; } .pkcr.me b { color: #e80012; font-weight: 800; } .pkcr.me .pkbar i { background: #e80012; } .pkcr.me .pp { background: #e80012; color: #fff; }
+.pkline { margin: 0 0 10px; padding: 12px 14px; border-radius: 16px; background: #1d1a22; color: #fff; font: 600 13.5px/1.4 Poppins, sans-serif; }
+.pkh { margin: 26px 0 10px; font: 900 22px/1.1 Poppins, sans-serif; letter-spacing: -.02em; } .pkh em { display: block; margin-top: 2px; color: #e80012; font: italic 300 14px Poppins, sans-serif; letter-spacing: 0; }
+.pksig { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; } .pksig div { display: flex; gap: 8px; align-items: center; padding: 10px 11px; border-radius: 14px; background: #f6f3f0; font: 600 12.5px/1.25 Poppins, sans-serif; } .pksig i { flex: none; display: grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; font: 800 13px Poppins, sans-serif; font-style: normal; color: #fff; background: #1f8a3b; } .pksig div.no { color: #9a949f; } .pksig div.no i { background: #cfc9c4; }
+.pkup { display: grid; gap: 10px; } .pkup div { display: flex; gap: 12px; align-items: flex-start; padding: 14px; border-radius: 18px; background: #fff4f4; border: 1px solid #ffd9dc; } .pkup span { flex: none; display: grid; place-items: center; width: 40px; height: 40px; border-radius: 12px; background: #e80012; color: #fff; font: 800 19px Poppins, sans-serif; } .pkup b { display: block; font: 800 15px/1.2 Poppins, sans-serif; } .pkup p { margin: 3px 0 0; color: #4a4550; font: 400 13.5px/1.45 Poppins, sans-serif; }
+.pkmore { margin: 26px 0 0; border-top: 1px solid #e7e2dd; padding-top: 6px; } .pkmore summary { cursor: pointer; padding: 12px 0; font: 700 14px Poppins, sans-serif; color: #77727c; list-style: none; } .pkmore summary::after { content: " ›"; }
 .cwartph { margin: 14px 0 16px; padding: 18px 0; border-radius: 22px; background: #f3f1ee; display: flex; justify-content: center; } .cwartph img { display: block; max-height: 360px; max-width: 78%; width: auto; border-radius: 8px; box-shadow: 0 10px 24px rgba(0,0,0,.18); }
 </style>
 <script src="config.js"></script><script src="modfilter.js"></script><script src="sync.js"></script><script src="gallery.js"></script><script src="market.js"></script><script src="plans.js"></script><script src="store.js"></script><script>window.CV_SOCIAL_MANUAL = true;</script><script src="social.js"></script>
@@ -1920,6 +1938,31 @@ function renderRed(main) {   // Code Red: a weekly magazine. Cover with three pi
     [pts[0], last].forEach((q, i) => { const t = sv("text", { x: X(q.d), y: H - 8, "text-anchor": i ? "end" : "start", class: "cwt m" }); t.textContent = q.d.slice(0, 7); svg.append(t); });
     return svg;
   };
+  const pkChart = (tr, buy, avg6) => {   // owner, 16 Dec 2026 17:16: "the graph you will draw the support line": support (where buyers have stepped in), the 6-month average, today
+    const pts = (tr && tr.points) || []; if (pts.length < 3) return el("p", "cwp2", "Not enough sales yet to draw the chart.");
+    const vals = pts.map((q) => q.v).slice().sort((x, y) => x - y), pct = (f) => vals[Math.min(vals.length - 1, Math.max(0, Math.round(f * (vals.length - 1))))];
+    const sup = pct(0.2), res = pct(0.85), today = buy ? buy.price : pts[pts.length - 1].v;
+    const W = 340, H = 210, L = 8, R = 70, T = 16, B = 26, t0 = +new Date(pts[0].d), t1 = Math.max(+new Date(pts[pts.length - 1].d), t0 + 864e5);
+    const all = vals.concat([avg6 || today, today]), lo = Math.min(...all) * 0.9, hi = Math.max(...all) * 1.06;
+    const X = (d) => L + ((+new Date(d) - t0) / (t1 - t0)) * (W - L - R), Y = (v) => T + (1 - (v - lo) / (hi - lo)) * (H - T - B);
+    const svg = sv("svg", { viewBox: "0 0 " + W + " " + H, class: "cwchart", role: "img", "aria-label": "PSA 10 sales with support line, 6-month average and today's price" });
+    const line = (v, col, dash, label, bold) => { svg.append(sv("line", { x1: L, x2: W - R + 4, y1: Y(v), y2: Y(v), stroke: col, "stroke-width": bold ? 2 : 1.5, "stroke-dasharray": dash || "" }));
+      const t = sv("text", { x: W - R + 8, y: Y(v) + 4, class: "cwt", fill: col }); t.style.fill = col; t.style.fontWeight = "700"; t.textContent = label; svg.append(t);
+      const u = sv("text", { x: W - R + 8, y: Y(v) + 16, class: "cwt m" }); u.textContent = usd(v); svg.append(u); };
+    svg.append(sv("rect", { x: L, y: Y(sup), width: W - L - R, height: Math.max(2, H - B - Y(sup)), fill: "#1f8a3b", opacity: 0.07 }));
+    line(sup, "#1f8a3b", "6 4", "support"); if (avg6) line(avg6, "#7a7480", "2 4", "6-mo avg");
+    const avg = []; pts.forEach((q, i) => { const w_ = pts.slice(Math.max(0, i - 2), i + 1); avg.push({ d: q.d, v: w_.reduce((s2, x) => s2 + x.v, 0) / w_.length }); });
+    svg.append(sv("path", { d: avg.map((q, i) => (i ? "L" : "M") + X(q.d).toFixed(1) + " " + Y(q.v).toFixed(1)).join(" "), fill: "none", stroke: "#e11d2e", "stroke-width": 2.5, "stroke-linejoin": "round" }));
+    pts.forEach((q) => svg.append(sv("circle", { cx: X(q.d), cy: Y(q.v), r: 3, fill: "#fff", stroke: "#e11d2e", "stroke-width": 1.5 })));
+    const lastD = pts[pts.length - 1].d, m30 = +new Date(lastD) > +new Date(Date.now() - 30 * 864e5) ? Date.now() - 30 * 864e5 : null;   // last 30 days shaded, last sale dated (owner, 16 Dec 2026 17:29)
+    if (m30 && m30 > t0) { const x30 = X(new Date(m30).toISOString()); svg.insertBefore(sv("rect", { x: x30, y: T - 6, width: Math.max(2, W - R - x30), height: H - B - T + 6, fill: "#ffe3e6", opacity: 0.7 }), svg.firstChild); const tl = sv("text", { x: x30 + 3, y: T + 4, class: "cwt m" }); tl.textContent = "last 30 days"; svg.append(tl); }
+    const lx = X(lastD); svg.append(sv("circle", { cx: lx, cy: Y(today), r: 6, fill: "#e80012", stroke: "#fff", "stroke-width": 2 }));
+    const tt = sv("text", { x: lx - 8, y: Y(today) + 18, "text-anchor": "end", class: "cwt" }); tt.style.fontWeight = "800"; tt.textContent = "now " + usd(today) + " · last sale " + new Date(lastD).toLocaleDateString("en-GB", { day: "numeric", month: "short" }); svg.append(tt);
+    if (avg6 && avg6 > today * 1.03) { svg.append(sv("path", { d: "M" + (lx - 2) + " " + (Y(today) - 8) + " L" + (lx - 2) + " " + (Y(avg6) + 6), stroke: "#1f8a3b", "stroke-width": 2, "marker-end": "" }));
+      const up = sv("text", { x: lx - 8, y: (Y(today) + Y(avg6)) / 2, "text-anchor": "end", class: "cwt" }); up.style.fill = "#1f8a3b"; up.style.fontWeight = "800"; up.textContent = "+" + Math.round((avg6 / today - 1) * 100) + "% to avg"; svg.append(up); }
+    [pts[0], pts[pts.length - 1]].forEach((q, i) => { const t = sv("text", { x: X(q.d), y: H - 8, "text-anchor": i ? "end" : "start", class: "cwt m" }); t.textContent = q.d.slice(0, 7); svg.append(t); });
+    const box = el("div"); box.append(svg, el("p", "cwfine", "Dots: each PSA 10 sale. Red line: average of the last 3 sales. Green dashed: support, the level buyers have stepped in at (8 in 10 sales were above it). Grey: 6-month average.")); return box;
+  };
   const rangeBar = (tr, buy) => {   // the 12-month low to high, the fair band and where today's price sits
     const box = el("div", "cwrange"), W = 320, H = 64, L = 10, R = 10, lo = Math.min(tr.low, buy.fair.lo), hi = Math.max(tr.high, buy.fair.hi), X = (v) => L + ((v - lo) / Math.max(1, hi - lo)) * (W - L - R);
     const svg = sv("svg", { viewBox: "0 0 " + W + " " + H, class: "cwchart", role: "img", "aria-label": "12-month price range and today's price" });
@@ -1933,7 +1976,44 @@ function renderRed(main) {   // Code Red: a weekly magazine. Cover with three pi
   const signals = (buy) => { const u = el("ul", "cwy"); buy.signals.forEach((g) => u.append(el("li", "", (g.ok ? "✓ " : "✗ ") + g.label))); return u; };
   const article = (p, tierLabel, backFn) => {
     w.textContent = ""; const a = p.article, back = el("button", "cwback", backFn ? "‹ Back" : "‹ Back to this edition"); back.type = "button"; back.addEventListener("click", backFn || issue);
-    w.append(back, el("span", "cwtag", tierLabel + "  ·  Edition " + data.issue + "  ·  " + fdate(data.updated)), el("h2", "cwh1", a.headline), el("p", "cwsub", a.deck));
+    w.append(back, el("span", "cwtag", tierLabel + "  ·  Edition " + data.issue + "  ·  " + fdate(data.updated))); if (!(a.tiles && a.up)) w.append(el("h2", "cwh1", a.headline), el("p", "cwsub", a.deck));   /* the infographic page has its own title (owner, 16 Dec 2026) */
+    if (a.tiles && a.up) {   // infographic page (owner, 16 Dec 2026 17:15); the full numbers stay one tap away
+      const v = el("div", "pkv"), hero = el("div", "pkhero"), pu0 = p.photo && (p.photo.url || p.photo);
+      if (pu0) { const im = el("img"); im.src = pu0; im.alt = short(p.name); im.referrerPolicy = "no-referrer"; im.decoding = "async"; im.addEventListener("error", () => im.remove()); hero.append(im); }
+      hero.append(el("small", "", tierLabel), el("h2", "", short(p.name)));
+      if (a.buy) hero.append(el("span", "pkverd", a.buy.verdict + "  ·  " + a.buy.score + "/6 signals")); v.append(hero);
+      const tl = el("div", "pktiles"); a.tiles.forEach((t) => { const d = el("div", "pktile"), b = el("b", /^\+/.test(t.big) ? "up" : /^-/.test(t.big) ? "dn" : "", t.big); d.append(b, el("small", "", t.small)); tl.append(d); }); v.append(tl);
+      { const box = el("div", "pkscore"), top = el("div", "pkst"), b = el("b", "", String(p.overall.stars)); b.append(el("small", "", "/5")); const t = el("div", "", "Our score"); t.append(el("i", "", "★".repeat(p.overall.stars) + "☆".repeat(5 - p.overall.stars))); top.append(b, t); box.append(top);   // the 1-5 ratings, nicer (owner, 16 Dec 2026 17:22: "I like the one where you give it four out of five, five out of five")
+        [["popularity", "Pokémon popularity"], ["priceGap", "Price vs its grades"], ["population", "Scarcity"], ["setTier", "Set and era"], ["newSets", "New sets coming"], ["salesPerWeek", "How often it sells"], ["risk", "Steady prices"]].forEach(([k, l]) => { const r = p.ratings[k]; if (!r) return; const row = el("div", "pkrow"), d = el("div", "pkdots"); for (let i = 1; i <= 5; i++) d.append(el("span", r.stars != null && i <= r.stars ? "on" : "")); row.append(el("b", "", l), d, el("small", "", (r.note || "").split(/; |\. (?=[A-Z(])/)[0].replace(/\.$/, ""))); box.append(row); });
+        v.append(box); }
+      if (a.buy && a.trend) { v.append(el("h3", "pkh", "Why it's a good buy now")); const g = el("div", "pksig"); a.buy.signals.forEach((x) => { const d = el("div", x.ok ? "" : "no"); d.append(el("i", "", x.ok ? "✓" : "–"), x.label); g.append(d); }); v.append(g, rangeBar(a.trend, a.buy)); }
+      if (a.up.length) { const h = el("h3", "pkh", "Why it could go up"); h.append(el("em", "", "What our own sales show")); v.append(h); const u = el("div", "pkup"); const IC = { trend: "↗", gap: "⤴", demand: "👥", scarce: "💎", new: "✨", fan: "★", fixed: "🔒" };
+        a.up.forEach((x) => { const d = el("div"), t = el("div"); t.style.cssText = "display:block;padding:0;border:0;background:none"; t.append(el("b", "", x.head), el("p", "", x.text)); d.append(el("span", "", IC[x.icon] || "•"), t); u.append(d); }); v.append(u); }
+      if (a.peers && a.peers.rows.length > 1) { const h = el("h3", "pkh", "Compared with similar cards"); h.append(el("em", "", "Price, and how many PSA 10s exist")); v.append(h, el("p", "pkline", a.peers.line.replace(/\b(19|20)\d\d (Japanese )?/g, "")));   // owner, 16 Dec 2026 17:26
+        const box = el("div", "pkcmp"), mx = Math.max(...a.peers.rows.map((r) => r.price));
+        a.peers.rows.forEach((r) => { const row = el("div", "pkcr" + (r.me ? " me" : "")), bar = el("div", "pkbar"), i = el("i"); i.style.width = Math.max(6, Math.round(r.price / mx * 70)) + "%"; bar.append(i, el("small", "", usd(r.price)));
+          row.append(el("b", "", (r.me ? "This pick: " : "") + r.name.replace(/^(19|20)\d\d /, "")), el("span", "pp", r.pop10.toLocaleString("en-US") + " PSA 10s"), bar); if (r.fan) bar.append(el("small", "", "  " + "★".repeat(r.fan) + "☆".repeat(5 - r.fan))); box.append(row); });
+        v.append(box, el("p", "cwfine", a.peers.note)); }
+      if (a.trend) { const h = el("h3", "pkh", "The chart"); h.append(el("em", "", "Every PSA 10 sale in 12 months, with its support line")); v.append(h, pkChart(a.trend, a.buy, p.avg6)); }
+      if (a.market) v.append(el("p", "pkline", "The whole market, last 30 days: " + (a.market.change > 0 ? "+" : "") + Math.round(a.market.change * 100) + "% (" + Math.round(a.market.down * 100) + "% of " + a.market.n.toLocaleString("en-US") + " cards fell). This card has a sale in the last 30 days and has not fallen faster than the market."));
+      if (a.peers && a.peers.fair) { const f = a.peers.fair, h = el("h3", "pkh", "Fair value on our data"); h.append(el("em", "", usd(f.lo) + " to " + usd(f.hi))); v.append(h); const u = el("div", "pkup");
+        [["⌀", "Its own 6-month average", usd(f.avg6)], f.peer ? ["≈", "Cards as rare and as popular", usd(f.peer) + (f.peers.length ? " (" + f.peers.map((n) => n.replace(/^(19|20)\d\d (Japanese )?/, "")).slice(0, 2).join(", ") + ")" : "")] : null, ["●", "Today", usd(p.price) + (p.price < f.lo ? ", below the fair range" : p.price <= f.hi ? ", inside the fair range" : ", above the fair range")]].filter(Boolean).forEach(([ic, hd, tx]) => { const d = el("div"), t = el("div"); t.style.cssText = "display:block;padding:0;border:0;background:none"; t.append(el("b", "", hd), el("p", "", tx)); d.append(el("span", "", ic), t); u.append(d); }); v.append(u); }
+      w.append(v);
+      const more = el("details", "pkmore"); more.append(el("summary", "", "All the numbers")); const n0 = w.childNodes.length;
+    /* photo already shown above */
+    const pr = el("div", "cwp"); pr.append("PSA 10 recently about ", el("b", "", usd(p.price)), "  ·  6-month average " + usd(p.avg6)); w.append(pr);
+    const ovr = rate("Overall", { stars: p.overall.stars, note: p.overall.note + (p.fivestar ? "" : ". No card in this price range scored 5/5 this week; this is the highest.") }); ovr.classList.add("cwovr"); w.append(ovr);
+    const RL = [["popularity", "Pokémon popularity"], ["priceGap", "Price gap vs step table"], ["population", "Population"], ["setTier", "Set tier"], ["newSets", "New sets coming up"], ["salesPerWeek", "Sales per week"], ["risk", "Steady prices (low risk)"]];
+    RL.forEach(([k, l]) => { if (p.ratings[k]) w.append(rate(l, p.ratings[k])); });
+    if (a.buy && a.trend) { const v = el("div", "cwp"); v.append(el("b", "", a.buy.verdict), "  ·  " + a.buy.score + " of 6 buying signals"); w.append(sec("Is it a good time to buy?", [v, rangeBar(a.trend, a.buy), signals(a.buy), ...paras(a.buy.text)]));
+      w.append(sec("Price trend: every PSA 10 sale, last 12 months", [trendChart(a.trend, a.buy), ...paras(a.trend.text), el("p", "cwfine", "Dots: each PSA 10 sale. Line: average of the last 3 sales. Green band: a fair price on our data.")])); }
+    w.append(sec("The case in short", paras(a.thesis)), sec("The grade gap: PSA 10 vs 9 vs 8", [ladder(a.ladder), ...paras(a.gap)]), sec("PSA 10 prices, month by month", [chart(a.series), el("p", "cwfine", "Median PSA 10 sold price per month, from our own sales. Months with few sales are less reliable.")]));
+    if (a.recent.length) w.append(sec("Latest PSA 10 sales", [bullets(a.recent.map((r) => r.d + "  ·  " + usd(r.usd) + (r.venue ? "  ·  " + r.venue : "")))]));
+    w.append(sec("How often it sells", paras(a.liquidity)), sec("Scarcity", paras(a.scarcity)));
+    if (a.background.length) w.append(sec("About the card", a.background.map((b) => el("p", "cwp2", b.text))));
+    w.append(sec("Risks", [bullets(a.risks)]), sec("What to watch", [bullets(a.watch)]), sec("Our read", paras([a.takeaway])));
+      [...w.childNodes].slice(n0).forEach((n) => more.append(n)); w.append(more);
+    } else {
     const pu = p.photo && (p.photo.url || p.photo); if (pu) { const f = el("figure", "cwartph"), im = el("img"); im.src = pu; im.alt = "PSA 10 slab of " + short(p.name); im.referrerPolicy = "no-referrer"; im.decoding = "async"; im.addEventListener("error", () => f.remove()); f.append(im); w.append(f); }   // the card's slab photo on its page (owner, 15 Dec 2026)
     const pr = el("div", "cwp"); pr.append("PSA 10 recently about ", el("b", "", usd(p.price)), "  ·  6-month average " + usd(p.avg6)); w.append(pr);
     const ovr = rate("Overall", { stars: p.overall.stars, note: p.overall.note + (p.fivestar ? "" : ". No card in this price range scored 5/5 this week; this is the highest.") }); ovr.classList.add("cwovr"); w.append(ovr);
@@ -1946,6 +2026,7 @@ function renderRed(main) {   // Code Red: a weekly magazine. Cover with three pi
     w.append(sec("How often it sells", paras(a.liquidity)), sec("Scarcity", paras(a.scarcity)));
     if (a.background.length) w.append(sec("About the card", a.background.map((b) => el("p", "cwp2", b.text))));
     w.append(sec("Risks", [bullets(a.risks)]), sec("What to watch", [bullets(a.watch)]), sec("Our read", paras([a.takeaway])));
+    }
     w.append(el("p", "cwfine", "This is analysis of past sold prices in Code Vault's own database. It is data, not financial advice, and not a prediction. Prices can fall as well as rise.")); scrollTo(0, 0);
   };
   const issue = () => {
