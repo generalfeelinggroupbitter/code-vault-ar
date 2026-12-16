@@ -7147,3 +7147,5 @@ vulpix-japanese-galactics-conquest-17 | ONEREAD-DONE | 2026-12-16 | replaced 4 s
 snorlax-japanese-bonds-to-end-of-time-1st-edition-70 | ONEREAD-DONE | 2026-12-16 | replaced 18 sales (last 12 months + Alt's span per grade) with 60 from Alt; pop 19 grades
 blastoise-japanese-galactics-conquest-holo-25 | ONEREAD-DONE | 2026-12-16 | replaced 15 sales (last 12 months + Alt's span per grade) with 58 from Alt; pop 24 grades
 manaphy-majestic-dawn-holo-8 | ONEREAD-DONE | 2026-12-16 | replaced 7 sales (last 12 months + Alt's span per grade) with 65 from Alt; pop 23 grades
+spiritomb-legends-awakened-holo-16 | ONEREAD-DONE | 2026-12-16 | replaced 7 sales (last 12 months + Alt's span per grade) with 61 from Alt; pop 19 grades
+leafeon-majestic-dawn-holo-7 | ONEREAD-DONE | 2026-12-16 | replaced 24 sales (last 12 months + Alt's span per grade) with 126 from Alt; pop 29 grades

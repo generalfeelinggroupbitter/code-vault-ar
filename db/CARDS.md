@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 316561 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 316717 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -52932,13 +52932,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 5.5**: 1 sale, newest 2026-10-18 at $82
 
 ## 2008 Pokémon Diamond and Pearl Legends Awakened Holo Spiritomb #16
-`spiritomb-legends-awakened-holo-16` · checked 2026-12-16 · -
+`spiritomb-legends-awakened-holo-16` · checked 2026-12-16 · https://alt.xyz/itm/3d01819d-6888-43c2-82cd-a1203ed11b57/sold
 
-- **PSA 9**: 1 sale, newest 2026-12-13 at $800
-- **PSA 8**: 3 sales, newest 2026-10-05 at $60
-- **CGC 10**: 1 sale, newest 2026-10-16 at $1,200
-- **CGC 8.5**: 1 sale, newest 2026-10-28 at $60
+- **PSA 10**: 1 sale, newest 2021-12-02 at $350
+- **PSA 9**: 15 sales, newest 2026-12-13 at $800
+- **PSA 8**: 13 sales, newest 2026-10-05 at $60
+- **PSA 7**: 9 sales, newest 2026-05-10 at $45
+- **PSA 6**: 2 sales, newest 2026-10-18 at $32
+- **PSA 5**: 3 sales, newest 2023-08-23 at $6
+- **CGC 10**: 2 sales, newest 2026-10-16 at $1,200
+- **CGC 9.5**: 1 sale, newest 2026-06-20 at $100
+- **CGC 9**: 6 sales, newest 2026-10-12 at $40
+- **CGC 8.5**: 3 sales, newest 2026-10-28 at $60
+- **CGC 8**: 1 sale, newest 2025-10-21 at $6
+- **CGC 7**: 1 sale, newest 2024-05-02 at $13
 - **BGS 9**: 1 sale, newest 2026-11-01 at $51
+- **CGC 7.5**: 3 sales, newest 2026-10-01 at $19
 
 ## 2008 Pokémon Diamond and Pearl Legends Awakened Holo Uxie Lv X #146
 `uxie-lv-x-legends-awakened-holo-146` · checked 2026-12-16 · https://alt.xyz/itm/5cc1bfbe-0ca5-4b7c-a625-19a0c7bc6f66/sold
@@ -53300,16 +53309,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 2**: 1 sale, newest 2025-03-17 at $43
 
 ## 2008 Pokémon Diamond and Pearl Majestic Dawn Holo Leafeon #7
-`leafeon-majestic-dawn-holo-7` · checked 2026-12-16 · -
+`leafeon-majestic-dawn-holo-7` · checked 2026-12-16 · https://alt.xyz/itm/c5994b8e-fb5c-4565-83ea-763d2cb42701/sold
 
-- **PSA 9**: 2 sales, newest 2026-11-29 at $1,000
-- **PSA 8**: 6 sales, newest 2026-11-19 at $600
-- **PSA 7**: 5 sales, newest 2026-11-27 at $120
-- **PSA 6**: 1 sale, newest 2026-10-13 at $155
-- **PSA 5**: 2 sales, newest 2026-12-03 at $60
-- **CGC 9**: 5 sales, newest 2026-11-22 at $203
-- **CGC 8.5**: 1 sale, newest 2026-11-02 at $250
-- **CGC 8**: 2 sales, newest 2026-11-24 at $66
+- **PSA 10**: 5 sales, newest 2024-12-01 at $1,560
+- **PSA 9**: 15 sales, newest 2026-11-29 at $1,000
+- **PSA 8**: 16 sales, newest 2026-11-19 at $600
+- **PSA 7**: 16 sales, newest 2026-11-27 at $120
+- **PSA 6**: 10 sales, newest 2026-10-13 at $155
+- **PSA 5**: 11 sales, newest 2026-12-03 at $60
+- **PSA 1**: 1 sale, newest 2026-07-26 at $71
+- **CGC 10**: 3 sales, newest 2026-05-07 at $1,585
+- **CGC 9.5**: 3 sales, newest 2026-05-11 at $149
+- **CGC 9**: 12 sales, newest 2026-11-22 at $203
+- **CGC 8.5**: 12 sales, newest 2026-11-02 at $250
+- **CGC 8**: 5 sales, newest 2026-11-24 at $66
+- **CGC 7**: 3 sales, newest 2026-05-26 at $34
+- **BGS 7.5**: 1 sale, newest 2022-07-24 at $30
+- **CGC 5.5**: 1 sale, newest 2026-04-12 at $31
+- **CGC 6.5**: 4 sales, newest 2026-04-19 at $36
+- **CGC 7.5**: 6 sales, newest 2026-11-22 at $7
+- **CGC Authentic**: 1 sale, newest 2025-11-16 at $35
+- **SGC 7.5**: 1 sale, newest 2022-08-09 at $91
 
 ## 2008 Pokémon Diamond and Pearl Majestic Dawn Holo Manaphy #8
 `manaphy-majestic-dawn-holo-8` · checked 2026-12-16 · https://alt.xyz/itm/8c77c087-808f-41ab-a398-96befd4b33dd/sold
