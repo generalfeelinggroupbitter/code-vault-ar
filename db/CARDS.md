@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 317344 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 317372 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -53537,11 +53537,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-10-01 at $60
 
 ## 2008 Pokémon Diamond and Pearl Majestic Dawn Reverse Holo Dialga #4
-`dialga-majestic-dawn-reverse-holo-4` · checked 2026-12-16 · -
+`dialga-majestic-dawn-reverse-holo-4` · checked 2026-12-16 · https://alt.xyz/itm/e867cb00-b173-4135-a967-a831ddaccbc1/sold
 
-- **PSA 8**: 2 sales, newest 2026-11-28 at $300
+- **PSA 10**: 2 sales, newest 2023-06-09 at $150
+- **PSA 9**: 7 sales, newest 2026-04-21 at $250
+- **PSA 8**: 6 sales, newest 2026-11-28 at $300
 - **PSA 7**: 1 sale, newest 2026-09-30 at $280
-- **CGC 10**: 1 sale, newest 2026-09-27 at $1,000
+- **PSA 6**: 1 sale, newest 2023-06-25 at $7
+- **CGC 10**: 3 sales, newest 2026-09-27 at $1,000
+- **CGC 9**: 10 sales, newest 2026-09-07 at $99
+- **CGC 8.5**: 1 sale, newest 2026-06-10 at $57
+- **BGS 8**: 1 sale, newest 2024-07-30 at $15
 
 ## 2008 Pokémon Diamond and Pearl Majestic Dawn Reverse Holo Eevee #62
 `eevee-majestic-dawn-reverse-holo-62` · checked 2026-12-16 · https://alt.xyz/itm/724a45a7-e80b-4205-9239-67316e9a02c0/sold

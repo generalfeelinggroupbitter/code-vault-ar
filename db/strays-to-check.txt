@@ -694,3 +694,6 @@ torchic-japanese-galactics-conquest-20 | PSA 10 | $26 | 2025-04-20 | Alt-reporte
 torchic-japanese-galactics-conquest-20 | PSA 10 | $33 | 2024-11-07 | Alt-reported Goldin (auction) | grade median $168 | OPEN
 torchic-japanese-galactics-conquest-20 | PSA 10 | $32 | 2023-09-03 | Alt-reported eBay (auction) | grade median $168 | OPEN
 torchic-japanese-galactics-conquest-20 | PSA 10 | $27 | 2023-06-16 | Alt-reported eBay (auction) | grade median $168 | OPEN
+dialga-majestic-dawn-reverse-holo-4 | PSA 8 | $25 | 2025-08-11 | Alt-reported eBay (auction) | grade median $102 | OPEN
+dialga-majestic-dawn-reverse-holo-4 | PSA 9 | $29 | 2024-11-14 | Alt-reported Alt (auction) | grade median $250 | OPEN
+dialga-majestic-dawn-reverse-holo-4 | PSA 8 | $15 | 2023-06-25 | Alt-reported eBay (auction) | grade median $102 | OPEN
