@@ -7207,3 +7207,5 @@ regirock-legends-awakened-reverse-holo-38 | ONEREAD-DONE | 2026-12-16 | replaced
 empoleon-stormfront-reverse-holo-2 | ONEREAD-DONE | 2026-12-16 | replaced 2 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 16 grades
 raichu-japanese-stormfront-1st-edition-holo-25 | ONEREAD-DONE | 2026-12-16 | replaced 22 sales (last 12 months + Alt's span per grade) with 57 from Alt; pop 21 grades
 gyarados-stormfront-reverse-holo-19 | ONEREAD-DONE | 2026-12-16 | replaced 11 sales (last 12 months + Alt's span per grade) with 53 from Alt; pop 26 grades
+gallade-4-lv-x-japanese-competitive-half-deck-1st-edition-holo-9 | ONEREAD-DONE | 2026-12-16 | replaced 36 sales (last 12 months + Alt's span per grade) with 75 from Alt; pop 22 grades
+darkrai-g-japanese-promo-5 | ONEREAD-DONE | 2026-12-16 | replaced 9 sales (last 12 months + Alt's span per grade) with 12 from Alt; pop 11 grades

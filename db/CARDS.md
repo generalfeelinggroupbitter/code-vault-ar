@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 318401 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 318443 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -51904,15 +51904,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 3 sales, newest 2026-11-03 at $165
 
 ## 2008 Pokémon Diamond and Pearl Competitive Half Deck Japanese 1st Edition Holo Gallade 4 Lv X #009
-`gallade-4-lv-x-japanese-competitive-half-deck-1st-edition-holo-9` · checked 2026-12-16 · -
+`gallade-4-lv-x-japanese-competitive-half-deck-1st-edition-holo-9` · checked 2026-12-16 · https://alt.xyz/itm/4e49a194-f37e-4a1b-a594-8d80afa36951/sold
 
-- **PSA 10**: 15 sales, newest 2026-12-12 at $455
-- **PSA 9**: 15 sales, newest 2026-12-04 at $128
-- **PSA 8**: 1 sale, newest 2026-10-15 at $110
-- **PSA 7**: 1 sale, newest 2026-10-18 at $100
-- **CGC 10**: 2 sales, newest 2026-11-01 at $144
-- **CGC 8.5**: 1 sale, newest 2026-10-13 at $100
+- **PSA 10**: 16 sales, newest 2026-12-12 at $455
+- **PSA 9**: 16 sales, newest 2026-12-04 at $128
+- **PSA 8**: 12 sales, newest 2026-10-15 at $110
+- **PSA 7**: 9 sales, newest 2026-10-18 at $100
+- **PSA 6**: 1 sale, newest 2025-08-20 at $18
+- **PSA 5**: 3 sales, newest 2026-10-03 at $44
+- **PSA 4**: 2 sales, newest 2025-08-18 at $9
+- **CGC 10**: 7 sales, newest 2026-11-01 at $144
+- **CGC 8.5**: 2 sales, newest 2026-10-13 at $100
+- **CGC 8**: 1 sale, newest 2025-09-28 at $18
+- **CGC 7**: 1 sale, newest 2026-08-11 at $17
 - **CGC 7.5**: 1 sale, newest 2026-10-12 at $50
+- **CGC Pristine 10**: 4 sales, newest 2026-06-24 at $450
 
 ## 2008 Pokémon Diamond and Pearl Cry From the Mysterious Japanese 1st Edition Giratina #526
 `giratina-japanese-cry-from-mysterious-1st-edition-526` · checked 2026-12-16 · https://alt.xyz/itm/e83c73af-ba4d-497d-a330-1e4932e9961c/sold
@@ -56165,12 +56171,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2025-11-02 at $4,080
 
 ## 2008 Pokémon Japanese Promos Galactic's Conquest Release Campaign Darkrai G #005DPtP
-`darkrai-g-japanese-promo-5` · checked 2026-12-16 · -
+`darkrai-g-japanese-promo-5` · checked 2026-12-16 · https://alt.xyz/itm/e8d4bb27-f223-47b2-b309-d79e37dc024a/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-18 at $810
-- **PSA 9**: 5 sales, newest 2026-11-23 at $108
-- **PSA 7**: 1 sale, newest 2026-10-23 at $80
-- **PSA 1**: 1 sale, newest 2026-09-28 at $50
+- **CGC 10**: 6 sales, newest 2026-11-26 at $213
+- **CGC 9.5**: 2 sales, newest 2025-07-06 at $25
+- **CGC 9**: 1 sale, newest 2025-05-25 at $23
+- **CGC 6**: 1 sale, newest 2026-02-12 at $16
+- **CGC Authentic**: 2 sales, newest 2026-05-10 at $30
 
 ## 2008 Pokémon Japanese Stormfront 1st Edition Holo Charmander #90
 `charmander-japanese-stormfront-1st-edition-holo-90` · checked 2026-12-16 · https://alt.xyz/itm/f4cd8737-1c8d-4267-b153-6e9b7d49d531/sold
