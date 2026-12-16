@@ -7539,3 +7539,5 @@ blaziken-platinum-holo-3 | ONEREAD-DONE | 2026-12-17 | replaced 10 sales (last 1
 charizard-platinum-arceus-reverse-holo-1 | ONEREAD-DONE | 2026-12-17 | replaced 16 sales (last 12 months + Alt's span per grade) with 123 from Alt; pop 33 grades
 alakazam-4-lv-x-platinum-rising-rivals-holo-103 | ONEREAD-DONE | 2026-12-17 | replaced 42 sales (last 12 months + Alt's span per grade) with 120 from Alt; pop 29 grades
 pikachu-japanese-melee-scramble-7 | ONEREAD-DONE | 2026-12-17 | replaced 16 sales (last 12 months + Alt's span per grade) with 64 from Alt; pop 25 grades
+gyarados-rumble-promo-6 | ONEREAD-DONE | 2026-12-17 | replaced 48 sales (last 12 months + Alt's span per grade) with 131 from Alt; pop 33 grades
+shaymin-lv-x-platinum-holo-127 | ONEREAD-DONE | 2026-12-17 | replaced 17 sales (last 12 months + Alt's span per grade) with 128 from Alt; pop 33 grades

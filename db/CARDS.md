@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 328816 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 329010 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -60904,14 +60904,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-11-29 at $560
 
 ## 2009 Pokémon Platinum Holo Shaymin Lv X #127
-`shaymin-lv-x-platinum-holo-127` · checked 2026-12-16 · -
+`shaymin-lv-x-platinum-holo-127` · checked 2026-12-17 · https://alt.xyz/itm/d489e018-b603-41ae-883a-93d310cd5535/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-08 at $41,045
-- **PSA 9**: 7 sales, newest 2026-12-05 at $807
-- **PSA 8**: 4 sales, newest 2026-11-11 at $500
-- **PSA 7**: 2 sales, newest 2026-11-18 at $203
-- **PSA 6**: 1 sale, newest 2026-11-01 at $280
-- **CGC 9**: 1 sale, newest 2026-10-15 at $632
+- **PSA 10**: 14 sales, newest 2026-10-08 at $41,045
+- **PSA 9**: 15 sales, newest 2026-12-05 at $807
+- **PSA 8**: 16 sales, newest 2026-11-11 at $500
+- **PSA 7**: 16 sales, newest 2026-11-18 at $203
+- **PSA 6**: 13 sales, newest 2026-11-01 at $280
+- **PSA 5**: 6 sales, newest 2026-12-02 at $54
+- **PSA 4**: 2 sales, newest 2024-11-03 at $14
+- **PSA 3**: 1 sale, newest 2026-09-14 at $12
+- **PSA 2**: 3 sales, newest 2026-09-09 at $65
+- **PSA 1**: 1 sale, newest 2026-03-14 at $31
+- **CGC 10**: 2 sales, newest 2025-10-30 at $450
+- **CGC 9.5**: 1 sale, newest 2026-05-10 at $208
+- **CGC 9**: 7 sales, newest 2026-10-15 at $632
+- **CGC 8.5**: 11 sales, newest 2026-11-15 at $132
+- **CGC 8**: 5 sales, newest 2026-01-14 at $75
+- **CGC 7**: 2 sales, newest 2026-08-21 at $68
+- **BGS 9**: 1 sale, newest 2026-01-11 at $185
+- **CGC 3.5**: 1 sale, newest 2026-10-20 at $41
+- **CGC 5**: 1 sale, newest 2024-09-27 at $6
+- **CGC 6.5**: 3 sales, newest 2026-12-02 at $40
+- **CGC 7.5**: 3 sales, newest 2026-10-25 at $104
+- **CGC Authentic**: 1 sale, newest 2025-08-04 at $30
+- **PSA 6.5**: 1 sale, newest 2026-08-03 at $70
+- **PSA 8.5**: 2 sales, newest 2026-07-19 at $203
 
 ## 2009 Pokémon Platinum Holo Swablu #SH5
 `swablu-platinum-holo-sh5` · checked 2026-12-16 · -
@@ -62137,25 +62155,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BBlack Label 10**: 1 sale, newest 2026-10-04 at $5,040
 
 ## 2009 Pokémon Rumble Promo Gyarados #6
-`gyarados-rumble-promo-6` · checked 2026-12-16 · -
+`gyarados-rumble-promo-6` · checked 2026-12-17 · https://alt.xyz/itm/209d1241-4cb3-44f8-ba3a-3c7adf6f2610/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-22 at $42,000
-- **PSA 9**: 4 sales, newest 2026-11-01 at $3,550
-- **PSA 8**: 6 sales, newest 2026-12-06 at $736
-- **PSA 7**: 11 sales, newest 2026-12-03 at $511
-- **PSA 6**: 8 sales, newest 2026-12-13 at $445
-- **PSA 4**: 1 sale, newest 2026-12-03 at $286
+- **PSA 10**: 11 sales, newest 2026-10-22 at $42,000
+- **PSA 9**: 16 sales, newest 2026-11-01 at $4,680
+- **PSA 8**: 13 sales, newest 2026-12-06 at $736
+- **PSA 7**: 16 sales, newest 2026-12-03 at $511
+- **PSA 6**: 16 sales, newest 2026-12-13 at $445
+- **PSA 5**: 2 sales, newest 2026-05-10 at $118
+- **PSA 4**: 2 sales, newest 2026-12-03 at $286
 - **PSA 2**: 1 sale, newest 2026-10-11 at $315
-- **PSA 1**: 1 sale, newest 2026-10-17 at $500
-- **CGC 10**: 2 sales, newest 2026-11-22 at $5,040
-- **CGC 9**: 2 sales, newest 2026-11-19 at $930
-- **CGC 8.5**: 2 sales, newest 2026-11-22 at $576
-- **CGC 8**: 3 sales, newest 2026-11-11 at $1,100
-- **BGS 9**: 2 sales, newest 2026-12-03 at $836
+- **PSA 1**: 3 sales, newest 2026-10-17 at $500
+- **CGC 10**: 3 sales, newest 2026-11-22 at $5,040
+- **CGC 9**: 6 sales, newest 2026-11-19 at $930
+- **CGC 8.5**: 11 sales, newest 2026-11-22 at $576
+- **CGC 8**: 10 sales, newest 2026-11-11 at $1,100
+- **BGS 9**: 4 sales, newest 2026-12-03 at $836
 - **BGS 8.5**: 1 sale, newest 2026-10-21 at $1,525
 - **CGC 5**: 1 sale, newest 2026-11-29 at $324
+- **CGC 6**: 1 sale, newest 2024-07-12 at $26
+- **CGC 7.5**: 3 sales, newest 2026-04-22 at $280
+- **CGC Authentic**: 4 sales, newest 2026-07-28 at $80
+- **PSA 1.5**: 1 sale, newest 2026-08-21 at $280
 - **PSA 7.5**: 1 sale, newest 2026-12-12 at $530
-- **SGC 7**: 1 sale, newest 2026-11-07 at $658
+- **SGC 7**: 2 sales, newest 2026-11-07 at $658
+- **SGC 9.5**: 1 sale, newest 2025-08-03 at $200
+- **TAG 8**: 2 sales, newest 2026-10-21 at $1,750
 
 ## 2009 Pokémon Rumble Promo Lucario #12
 `lucario-rumble-promo-12` · checked 2026-12-17 · https://alt.xyz/itm/34626c0f-7bd9-4d2b-8a5d-ae0f7358798c/sold
