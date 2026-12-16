@@ -6977,3 +6977,5 @@ alakazam-4-japanese-promo-12 | ONEREAD-DONE | 2026-12-16 | replaced 11 sales of 
 alakazam-4-lv-x-japanese-bonds-to-end-of-time-1st-edition-42 | MACHINE-FAIL | 2026-12-16 | no exact match in Alt search; Alt showed: nothing
 cresselia-great-encounters-holo-2 | ONEREAD-DONE | 2026-12-16 | replaced 47 sales (last 12 months + Alt's span per grade) with 105 from Alt; pop 29 grades
 garchomp-majestic-dawn-holo-97 | ONEREAD-DONE | 2026-12-16 | replaced 53 sales (last 12 months + Alt's span per grade) with 136 from Alt; pop 35 grades
+cresselia-lv-x-great-encounters-holo-103 | ONEREAD-DONE | 2026-12-16 | replaced 48 sales (last 12 months + Alt's span per grade) with 167 from Alt; pop 35 grades
+flying-pikachu-japanese-bonds-to-end-of-time-holo-90 | ONEREAD-DONE | 2026-12-16 | replaced 5 sales (last 12 months + Alt's span per grade) with 13 from Alt; pop 14 grades

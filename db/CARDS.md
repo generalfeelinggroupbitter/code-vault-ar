@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 309155 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 309282 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -50401,12 +50401,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-10-02 at $123
 
 ## 2008 Pokémon Bonds To the End of Time Japanese Holo Flying Pikachu #090
-`flying-pikachu-japanese-bonds-to-end-of-time-holo-90` · checked 2026-12-16 · -
+`flying-pikachu-japanese-bonds-to-end-of-time-holo-90` · checked 2026-12-16 · https://alt.xyz/itm/ca611a2f-46d4-4ade-a4ee-0727259d5b9f/sold
 
 - **PSA 10**: 1 sale, newest 2026-11-19 at $132,000
-- **PSA 9**: 1 sale, newest 2026-10-19 at $3,000
+- **PSA 9**: 6 sales, newest 2026-10-19 at $3,000
+- **PSA 8**: 1 sale, newest 2024-07-24 at $48
 - **PSA 7**: 1 sale, newest 2026-11-16 at $850
+- **PSA 1**: 1 sale, newest 2026-06-26 at $106
 - **CGC 9**: 1 sale, newest 2026-12-08 at $690
+- **CGC 8**: 1 sale, newest 2026-03-22 at $91
 - **CGC 7**: 1 sale, newest 2026-10-25 at $86
 
 ## 2008 Pokémon Bonds To the End of Time Japanese Holo Jirachi #66
@@ -51770,19 +51773,36 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6.5**: 1 sale, newest 2026-05-03 at $20
 
 ## 2008 Pokémon Diamond and Pearl Great Encounters Holo Cresselia Lv X #103
-`cresselia-lv-x-great-encounters-holo-103` · checked 2026-12-16 · -
+`cresselia-lv-x-great-encounters-holo-103` · checked 2026-12-16 · https://alt.xyz/itm/2f12a102-4c22-42e0-a9eb-ad321cf0c7e7/sold
 
-- **PSA 10**: 11 sales, newest 2026-12-06 at $7,500
-- **PSA 9**: 13 sales, newest 2026-12-08 at $450
-- **PSA 8**: 8 sales, newest 2026-11-15 at $335
-- **PSA 7**: 5 sales, newest 2026-11-21 at $330
-- **PSA 6**: 2 sales, newest 2026-11-04 at $143
-- **PSA 5**: 2 sales, newest 2026-11-26 at $110
-- **PSA 4**: 1 sale, newest 2026-10-28 at $74
-- **CGC 8.5**: 2 sales, newest 2026-11-29 at $204
-- **CGC 8**: 2 sales, newest 2026-11-04 at $200
-- **BGS 9**: 1 sale, newest 2026-11-29 at $258
+- **PSA 10**: 16 sales, newest 2026-12-06 at $7,500
+- **PSA 9**: 16 sales, newest 2026-12-08 at $450
+- **PSA 8**: 16 sales, newest 2026-11-15 at $335
+- **PSA 7**: 14 sales, newest 2026-11-21 at $330
+- **PSA 6**: 16 sales, newest 2026-11-04 at $143
+- **PSA 5**: 16 sales, newest 2026-11-26 at $110
+- **PSA 4**: 4 sales, newest 2026-10-28 at $74
+- **PSA 2**: 5 sales, newest 2026-09-10 at $48
+- **PSA 1**: 3 sales, newest 2026-08-21 at $150
+- **CGC 9.5**: 3 sales, newest 2024-10-14 at $55
+- **CGC 9**: 5 sales, newest 2026-08-27 at $200
+- **CGC 8.5**: 10 sales, newest 2026-11-29 at $204
+- **CGC 8**: 6 sales, newest 2026-11-04 at $200
+- **CGC 7**: 4 sales, newest 2026-02-01 at $28
+- **BGS 9**: 3 sales, newest 2026-11-29 at $258
+- **BGS 8.5**: 2 sales, newest 2026-05-31 at $100
+- **BGS 8**: 1 sale, newest 2025-10-26 at $42
 - **BGS 7**: 1 sale, newest 2026-09-18 at $80
+- **BGS 7.5**: 1 sale, newest 2026-11-25 at $43
+- **CGC 4**: 2 sales, newest 2026-08-31 at $40
+- **CGC 4.5**: 1 sale, newest 2026-07-29 at $30
+- **CGC 5.5**: 1 sale, newest 2025-07-27 at $16
+- **CGC 6**: 6 sales, newest 2026-08-08 at $26
+- **CGC 6.5**: 2 sales, newest 2026-08-26 at $47
+- **CGC 7.5**: 4 sales, newest 2026-04-21 at $35
+- **CGC Authentic**: 6 sales, newest 2026-11-15 at $38
+- **PSA 1.5**: 2 sales, newest 2026-08-20 at $150
+- **PSA 7.5**: 1 sale, newest 2026-05-09 at $124
 
 ## 2008 Pokémon Diamond and Pearl Great Encounters Holo Darkrai #4
 `darkrai-great-encounters-holo-4` · checked 2026-12-16 · -
