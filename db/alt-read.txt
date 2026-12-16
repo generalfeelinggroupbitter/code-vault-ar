@@ -7167,3 +7167,17 @@ empoleon-japanese-palkia-half-deck-1st-edition-4 | ONEREAD-DONE | 2026-12-16 | r
 blastoise-japanese-galactics-conquest-1st-edition-holo-25 | ONEREAD-DONE | 2026-12-16 | replaced 26 sales (last 12 months + Alt's span per grade) with 83 from Alt; pop 22 grades
 torchic-japanese-galactics-conquest-20 | ONEREAD-DONE | 2026-12-16 | replaced 3 sales (last 12 months + Alt's span per grade) with 14 from Alt; pop 11 grades
 dialga-majestic-dawn-reverse-holo-4 | ONEREAD-DONE | 2026-12-16 | replaced 4 sales (last 12 months + Alt's span per grade) with 32 from Alt; pop 22 grades
+munchlax-japanese-promo-91 | MACHINE-FAIL | 2026-12-16 | no exact match in Alt search; Alt showed: nothing
+flygon-lv-x-japanese-bonds-to-end-of-time-holo-73 | MACHINE-FAIL | 2026-12-16 | no exact match in Alt search; Alt showed: 2008 Pokemon Bonds To the End of Time Japanese 1st Edition Holo Flygon Lv X #73 (x3)
+infernape-4-lv-x-japanese-half-deck-4 | MACHINE-FAIL | 2026-12-16 | no exact match in Alt search; Alt showed: nothing
+porygon-z-lv-x-japanese-temple-of-anger-1st-edition | MACHINE-FAIL | 2026-12-16 | no exact match in Alt search; Alt showed: nothing
+chansey-world-championship-decks | MACHINE-FAIL | 2026-12-16 | no exact match in Alt search; Alt showed: nothing
+tropical-wind-star-promo-dp25 | MACHINE-FAIL | 2026-12-16 | no exact match in Alt search; Alt showed: 2008 Pokemon Diamond and Pearl Black Star Promo World '08 Staff Tropical Wind #DP25 (x2) / 2008 Black Star Promos - Diamond & Pearl French World Championships Tropical Wind #DP25
+pikachu-japanese-11th-movie-commemoration-promo-holo-3 | MACHINE-FAIL | 2026-12-16 | no exact match in Alt search; Alt showed: nothing
+empoleon-stormfront-holo-2 | MACHINE-FAIL | 2026-12-16 | no exact match in Alt search; Alt showed: nothing
+heatran-lv-x-japanese-stormfront-holo-15 | MACHINE-FAIL | 2026-12-16 | no exact match in Alt search; Alt showed: 2008 Pokemon Japanese Stormfront 1st Edition Heatran Lv.X #15 (x3)
+arcanine-japanese-bonds-to-end-of-time-10 | MACHINE-FAIL | 2026-12-16 | no exact match in Alt search; Alt showed: nothing
+mesprit-lv-x-japanese-cry-from-mysterious-1st-edition | MACHINE-FAIL | 2026-12-16 | no exact match in Alt search; Alt showed: nothing
+eevee-majestic-dawn-reverse-holo-63 | MACHINE-FAIL | 2026-12-16 | no exact match in Alt search; Alt showed: nothing
+magnezone-lv-x-japanese-temple-of-anger-1st-edition | MACHINE-FAIL | 2026-12-16 | no exact match in Alt search; Alt showed: nothing
+ampharos-japanese-galactics-conquest-1st-edition-holo-36 | MACHINE-FAIL | 2026-12-16 | no exact match in Alt search; Alt showed: nothing
