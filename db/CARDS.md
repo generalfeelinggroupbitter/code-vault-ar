@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 324418 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 324456 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -56464,10 +56464,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 1 sale, newest 2026-10-15 at $31
 
 ## 2008 Pokémon Japanese Diamond & Pearl Cry From the Mysterious 1st Edition Oddish
-`oddish-japanese-cry-from-mysterious-1st-edition` · checked 2026-12-16 · -
+`oddish-japanese-cry-from-mysterious-1st-edition` · checked 2026-12-17 · https://alt.xyz/itm/13ab2922-d967-4262-a267-4291aa5775ce/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-10 at $200
-- **PSA 9**: 3 sales, newest 2026-12-06 at $72
+- **PSA 10**: 7 sales, newest 2026-10-10 at $200
+- **PSA 9**: 8 sales, newest 2026-12-06 at $72
+- **PSA 8**: 1 sale, newest 2026-11-23 at $15
 
 ## 2008 Pokémon Japanese Diamond & Pearl Cry from the Mysterious Dragonite #180 1st Edition Holo
 `dragonite-japanese-diamond-pearl-cry-from-the-mysterious-1st-edition-holo-180` · checked 2026-12-16 · https://alt.xyz/itm/bacb63e4-1889-489f-9468-1a588583937f/sold
@@ -56856,10 +56857,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-09-29 at $120
 
 ## 2008 Pokémon Japanese Galactic's Conquest 1st Edition Slaking #74
-`slaking-japanese-galactics-conquest-1st-edition-74` · checked 2026-12-16 · -
+`slaking-japanese-galactics-conquest-1st-edition-74` · checked 2026-12-17 · https://alt.xyz/itm/e03ece87-045c-4ccd-b15b-8799400caee5/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-23 at $200
-- **CGC 10**: 1 sale, newest 2026-10-31 at $65
+- **PSA 10**: 16 sales, newest 2026-11-23 at $200
+- **PSA 9**: 13 sales, newest 2026-10-14 at $45
+- **PSA 8**: 1 sale, newest 2025-01-20 at $3
 
 ## 2008 Pokémon Japanese Galactic's Conquest Dialga G Lv.X #66 Holo
 `dialga-g-lv-x-japanese-galactics-conquest-holo-66` · checked 2026-12-11 · https://alt.xyz/itm/6082e9ad-952e-4e91-9d68-44c80fe4705f/sold
