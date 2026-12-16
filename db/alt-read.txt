@@ -7229,3 +7229,5 @@ squirtle-japanese-galactics-conquest-23 | ONEREAD-DONE | 2026-12-16 | replaced 3
 gliscor-lv-x-japanese-heatran-half-deck-1st-edition-holo | ONEREAD-DONE | 2026-12-16 | replaced 19 sales (last 12 months + Alt's span per grade) with 45 from Alt; pop 9 grades
 victory-medal-dpt-series-promo-36 | ONEREAD-DONE | 2026-12-16 | replaced 6 sales (last 12 months + Alt's span per grade) with 61 from Alt; pop 21 grades
 torterra-stormfront-holo-11 | ONEREAD-DONE | 2026-12-16 | replaced 19 sales (last 12 months + Alt's span per grade) with 72 from Alt; pop 23 grades
+dialga-g-japanese-galactics-conquest-1st-edition-holo-65 | ONEREAD-DONE | 2026-12-16 | replaced 15 sales (last 12 months + Alt's span per grade) with 57 from Alt; pop 18 grades
+dialga-japanese-giratina-vs-deck-kit-half-deck-1st-edition-holo-7 | ONEREAD-DONE | 2026-12-16 | replaced 16 sales (last 12 months + Alt's span per grade) with 58 from Alt; pop 23 grades

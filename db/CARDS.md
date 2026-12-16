@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 319135 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 319219 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -50000,12 +50000,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-11-05 at $65
 
 ## 2008 Galactic's Conquest - Pt1 Japanese Holo 1st Edition Dialga G #65
-`dialga-g-japanese-galactics-conquest-1st-edition-holo-65` · checked 2026-12-16 · -
+`dialga-g-japanese-galactics-conquest-1st-edition-holo-65` · checked 2026-12-16 · https://alt.xyz/itm/408d0ee3-dfe0-4faa-8b66-27caed02e838/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-10 at $380
-- **PSA 9**: 6 sales, newest 2026-11-19 at $96
-- **PSA 8**: 1 sale, newest 2026-12-06 at $59
-- **CGC 10**: 1 sale, newest 2026-10-25 at $89
+- **PSA 10**: 16 sales, newest 2026-12-10 at $380
+- **PSA 9**: 16 sales, newest 2026-11-19 at $96
+- **PSA 8**: 5 sales, newest 2026-12-06 at $59
+- **PSA 7**: 1 sale, newest 2026-05-01 at $18
+- **PSA 6**: 1 sale, newest 2026-09-29 at $41
+- **PSA 5**: 1 sale, newest 2026-05-01 at $26
+- **CGC 10**: 2 sales, newest 2026-10-25 at $89
+- **CGC 9**: 5 sales, newest 2026-11-22 at $30
+- **CGC 8.5**: 5 sales, newest 2026-12-05 at $30
+- **CGC 8**: 1 sale, newest 2026-10-04 at $19
+- **CGC 3.5**: 1 sale, newest 2026-08-02 at $7
+- **CGC 6**: 1 sale, newest 2026-08-02 at $7
+- **CGC 6.5**: 1 sale, newest 2026-08-23 at $16
+- **CGC Pristine 10**: 1 sale, newest 2026-04-12 at $108
 
 ## 2008 Galactic's Conquest - Pt1 Japanese Holo 1st Edition Gardevoir #45
 `gardevoir-japanese-galactics-conquest-1st-edition-holo-45` · checked 2026-12-16 · -
@@ -54470,12 +54480,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-12-06 at $51
 
 ## 2008 Pokémon Dp Giratina Vs Dialga Deck Kit Dialga Half Deck Japanese 1st Edition Holo Dialga #007
-`dialga-japanese-giratina-vs-deck-kit-half-deck-1st-edition-holo-7` · checked 2026-12-16 · -
+`dialga-japanese-giratina-vs-deck-kit-half-deck-1st-edition-holo-7` · checked 2026-12-16 · https://alt.xyz/itm/a36c65d7-f502-441e-ab0c-1115852c0616/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-28 at $700
-- **PSA 9**: 8 sales, newest 2026-11-13 at $56
-- **PSA 8**: 2 sales, newest 2026-11-16 at $55
+- **PSA 10**: 16 sales, newest 2026-11-28 at $700
+- **PSA 9**: 15 sales, newest 2026-11-13 at $56
+- **PSA 8**: 10 sales, newest 2026-11-16 at $55
+- **PSA 7**: 4 sales, newest 2026-04-07 at $30
+- **PSA 6**: 5 sales, newest 2026-04-07 at $25
+- **PSA 5**: 1 sale, newest 2024-07-27 at $15
+- **PSA 2**: 1 sale, newest 2026-09-24 at $46
 - **CGC 10**: 3 sales, newest 2026-11-22 at $72
+- **CGC 8.5**: 2 sales, newest 2026-03-24 at $17
+- **CGC 8**: 1 sale, newest 2025-07-13 at $14
 
 ## 2008 Pokémon Dp Giratina Vs Dialga Deck Kit Giratina Half Deck 1st Edition Japanese Dusknoir #006
 `dusknoir-japanese-giratina-vs-dialga-deck-kit-giratina-half-deck-1st-edition-6` · checked 2026-12-16 · -
