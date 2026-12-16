@@ -11,9 +11,11 @@ workflows:
     integrations:
       app_store_connect: codevault_asc
     environment:
-      ios_signing:
-        distribution_type: app_store
-        bundle_identifier: com.generalfeeling.codevault
+      ios_signing:   # 16 Dec 2026: Push Notifications turned on, so the App Store profile was remade and fetched as codevault_appstore_push
+        provisioning_profiles:
+          - codevault_appstore_push
+        certificates:
+          - codevault_distribution
       node: 22
       xcode: latest
       cocoapods: default
