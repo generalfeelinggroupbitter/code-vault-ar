@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 326591 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 326621 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -49890,9 +49890,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2026-10-04 at $19
 
 ## 2008 Cry From the Mysterious - Dp5 Japanese 1st Edition Groudon
-`groudon-japanese-cry-from-mysterious-1st-edition` · checked 2026-12-16 · -
+`groudon-japanese-cry-from-mysterious-1st-edition` · checked 2026-12-17 · https://alt.xyz/itm/14a4c356-6279-4927-adb8-392c90854bbc/sold
 
-- **CGC 10**: 1 sale, newest 2026-12-13 at $50
+- **PSA 10**: 13 sales, newest 2026-09-24 at $502
+- **PSA 9**: 2 sales, newest 2026-06-09 at $85
+- **PSA 8**: 1 sale, newest 2026-09-27 at $23
 
 ## 2008 Cry From the Mysterious - Dp5 Japanese Holo 1st Edition Rayquaza
 `rayquaza-japanese-cry-from-mysterious-1st-edition-holo` · checked 2026-12-17 · https://alt.xyz/itm/93dcc55c-e568-42c1-9d9e-a0eb40a93ac9/sold
@@ -55422,10 +55424,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2026-11-01 at $228
 
 ## 2008 Pokémon Diamond and Pearl Temple of Anger Japanese 1st Edition Jirachi #443
-`jirachi-japanese-temple-of-anger-1st-edition-443` · checked 2026-12-16 · -
+`jirachi-japanese-temple-of-anger-1st-edition-443` · checked 2026-12-17 · https://alt.xyz/itm/849a1c3d-912e-435c-8f4a-da5350635263/sold
 
-- **PSA 8**: 1 sale, newest 2026-10-09 at $59
-- **CGC 10**: 1 sale, newest 2026-12-13 at $53
+- **PSA 10**: 4 sales, newest 2026-09-05 at $550
+- **PSA 9**: 4 sales, newest 2026-09-27 at $38
+- **PSA 8**: 2 sales, newest 2026-10-09 at $59
+- **CGC 9**: 1 sale, newest 2026-06-28 at $49
+- **CGC 8.5**: 2 sales, newest 2025-02-16 at $8
+- **CGC 5.5**: 2 sales, newest 2026-02-02 at $20
+- **CGC Pristine 10**: 2 sales, newest 2026-03-20 at $230
 
 ## 2008 Pokémon Dp Entry Pack Dpt Giratina Half Deck 1st Edition Japanese Giratina #008
 `giratina-japanese-entry-pack-dpt-half-deck-1st-edition-8` · checked 2026-12-16 · https://alt.xyz/itm/9dde30fb-c46f-46ad-851c-85836630deb3/sold

@@ -7504,3 +7504,5 @@ ditto-legends-awakened-27 | ONEREAD-DONE | 2026-12-17 | replaced 1 sales (last 1
 dragonair-legends-awakened-52 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 13 from Alt; pop 18 grades
 lumineon-stormfront-reverse-holo-4 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 12 from Alt; pop 11 grades
 sceptile-stormfront-reverse-holo-10 | ONEREAD-DONE | 2026-12-17 | replaced 3 sales (last 12 months + Alt's span per grade) with 25 from Alt; pop 16 grades
+jirachi-japanese-temple-of-anger-1st-edition-443 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 17 from Alt; pop 15 grades
+groudon-japanese-cry-from-mysterious-1st-edition | ONEREAD-DONE | 2026-12-17 | replaced 1 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 4 grades
