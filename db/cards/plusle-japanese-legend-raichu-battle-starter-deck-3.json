@@ -1,0 +1,51 @@
+{
+ "id": "plusle-japanese-legend-raichu-battle-starter-deck-3",
+ "name": "2009 Pokémon Legend Raichu Battle Starter Deck Japanese Plusle #003",
+ "game": "pokemon",
+ "match": [
+  "PLUSLE",
+  "STARTER",
+  "JAPANESE",
+  "3"
+ ],
+ "not": [
+  "1ST EDITION",
+  "REVERSE"
+ ],
+ "lang": "ja",
+ "nonHolo": true,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-12",
+   "g": "PSA 10",
+   "usd": 202,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-12-02",
+   "g": "PSA 10",
+   "usd": 218,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-06",
+   "g": "PSA 10",
+   "usd": 201,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-20",
+   "g": "PSA 10",
+   "usd": 340,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [],
+ "note": "Era sweep 16 Dec 2026 from Alt sold listings (90 days, sales of $50+).",
+ "asOf": "2026-12-16"
+}

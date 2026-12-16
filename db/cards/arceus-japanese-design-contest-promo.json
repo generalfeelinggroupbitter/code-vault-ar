@@ -1,0 +1,44 @@
+{
+ "id": "arceus-japanese-design-contest-promo",
+ "name": "2009 Pokémon Japanese Design Contest Promo 5th Grade Winner Arceus",
+ "game": "pokemon",
+ "match": [
+  "ARCEUS",
+  "DESIGN CONTEST",
+  "JAPANESE"
+ ],
+ "not": [
+  "1ST EDITION",
+  "REVERSE"
+ ],
+ "lang": "ja",
+ "nonHolo": true,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-14",
+   "g": "PSA 8.5",
+   "usd": 150000,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "PSA 10",
+   "usd": 100040,
+   "v": "Alt-reported Goldin (auction)"
+  },
+  {
+   "d": "2026-10-11",
+   "g": "PSA 5",
+   "usd": 57600,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [],
+ "note": "Era sweep 16 Dec 2026 from Alt sold listings (90 days, sales of $50+).",
+ "asOf": "2026-12-16"
+}

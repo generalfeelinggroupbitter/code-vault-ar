@@ -1,0 +1,51 @@
+{
+ "id": "squirtle-japanese-legend-blastoise-battle-starter-deck-1",
+ "name": "2009 Pokémon Legend Blastoise Battle Starter Deck Japanese Squirtle #001",
+ "game": "pokemon",
+ "match": [
+  "SQUIRTLE",
+  "BLASTOISE",
+  "JAPANESE",
+  "1"
+ ],
+ "not": [
+  "1ST EDITION",
+  "REVERSE"
+ ],
+ "lang": "ja",
+ "nonHolo": true,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-30",
+   "g": "PSA 10",
+   "usd": 223,
+   "v": "Alt-reported CardHobby (auction)"
+  },
+  {
+   "d": "2026-10-11",
+   "g": "PSA 10",
+   "usd": 241,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-28",
+   "g": "PSA 10",
+   "usd": 225,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-20",
+   "g": "PSA 10",
+   "usd": 285,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [],
+ "note": "Era sweep 16 Dec 2026 from Alt sold listings (90 days, sales of $50+).",
+ "asOf": "2026-12-16"
+}

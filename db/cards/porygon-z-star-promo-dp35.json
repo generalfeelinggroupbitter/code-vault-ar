@@ -1,0 +1,38 @@
+{
+ "id": "porygon-z-star-promo-dp35",
+ "name": "2009 Pokémon Diamond and Pearl Black Star Promo Porygon Z #DP35",
+ "game": "pokemon",
+ "match": [
+  "PORYGON",
+  "STAR",
+  "DP35"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": true,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-05",
+   "g": "PSA 8",
+   "usd": 504,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-09-21",
+   "g": "PSA 9",
+   "usd": 860,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [],
+ "note": "Era sweep 16 Dec 2026 from Alt sold listings (90 days, sales of $50+).",
+ "asOf": "2026-12-16"
+}

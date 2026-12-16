@@ -1,0 +1,57 @@
+{
+ "id": "pichu-japanese-advent-of-arceus-release-commemoration-promo-38",
+ "name": "2009 Pokémon Promo Advent of Arceus Release Commemoration Japanese Pichu #038DPtP",
+ "game": "pokemon",
+ "match": [
+  "PICHU",
+  "COMMEMORATION",
+  "JAPANESE",
+  "38"
+ ],
+ "not": [
+  "1ST EDITION",
+  "REVERSE"
+ ],
+ "lang": "ja",
+ "nonHolo": true,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-26",
+   "g": "PSA 8",
+   "usd": 1076,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-05",
+   "g": "PSA 5",
+   "usd": 760,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-03",
+   "g": "PSA 10",
+   "usd": 10000,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-10-04",
+   "g": "PSA 5",
+   "usd": 744,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-20",
+   "g": "PSA 10",
+   "usd": 8100,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [],
+ "note": "Era sweep 16 Dec 2026 from Alt sold listings (90 days, sales of $50+). Also seen on Alt as: pichu-japanese-dpt-p-promo-38",
+ "asOf": "2026-12-16"
+}

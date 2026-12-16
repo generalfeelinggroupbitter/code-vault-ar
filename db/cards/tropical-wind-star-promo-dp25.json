@@ -35,6 +35,12 @@
    "v": "Alt-reported eBay (auction)"
   },
   {
+   "d": "2026-12-11",
+   "g": "CGC 8",
+   "usd": 321,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
    "d": "2026-11-28",
    "g": "CGC 8",
    "usd": 330,
@@ -69,6 +75,12 @@
    "g": "CGC 9",
    "usd": 1300,
    "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-09-26",
+   "g": "CGC 8",
+   "usd": 599,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
   }
  ],
  "searched": [

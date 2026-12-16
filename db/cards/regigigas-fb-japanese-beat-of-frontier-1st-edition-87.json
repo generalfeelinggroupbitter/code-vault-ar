@@ -1,0 +1,44 @@
+{
+ "id": "regigigas-fb-japanese-beat-of-frontier-1st-edition-87",
+ "name": "2009 Pokémon Japanese Beat of the Frontier 1st Edition Regigigas Fb #87",
+ "game": "pokemon",
+ "match": [
+  "REGIGIGAS",
+  "BEAT FRONTIER",
+  "JAPANESE",
+  "87"
+ ],
+ "not": [
+  "REVERSE"
+ ],
+ "lang": "ja",
+ "nonHolo": true,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-23",
+   "g": "PSA 10",
+   "usd": 225,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-15",
+   "g": "PSA 10",
+   "usd": 220,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-06",
+   "g": "PSA 10",
+   "usd": 250,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [],
+ "note": "Era sweep 16 Dec 2026 from Alt sold listings (90 days, sales of $50+).",
+ "asOf": "2026-12-16"
+}

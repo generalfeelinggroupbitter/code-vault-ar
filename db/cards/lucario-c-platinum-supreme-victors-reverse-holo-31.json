@@ -1,0 +1,37 @@
+{
+ "id": "lucario-c-platinum-supreme-victors-reverse-holo-31",
+ "name": "2009 Pokémon Platinum Supreme Victors Reverse Holo Lucario C #31",
+ "game": "pokemon",
+ "match": [
+  "LUCARIO",
+  "PLATINUM",
+  "31"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-18",
+   "g": "PSA 8",
+   "usd": 339,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-23",
+   "g": "PSA 8",
+   "usd": 480,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [],
+ "note": "Era sweep 16 Dec 2026 from Alt sold listings (90 days, sales of $50+).",
+ "asOf": "2026-12-16"
+}

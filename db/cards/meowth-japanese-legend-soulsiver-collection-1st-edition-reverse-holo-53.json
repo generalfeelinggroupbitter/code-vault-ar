@@ -1,0 +1,36 @@
+{
+ "id": "meowth-japanese-legend-soulsiver-collection-1st-edition-reverse-holo-53",
+ "name": "2009 Pokémon TCG Legend Soulsiver Collection Reverse Foil 1st Edition Japanese Meowth #53",
+ "game": "pokemon",
+ "match": [
+  "MEOWTH",
+  "COLLECTION",
+  "JAPANESE",
+  "53"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-22",
+   "g": "PSA 10",
+   "usd": 351,
+   "v": "Alt-reported CardHobby (auction)"
+  },
+  {
+   "d": "2026-11-01",
+   "g": "PSA 10",
+   "usd": 600,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [],
+ "note": "Era sweep 16 Dec 2026 from Alt sold listings (90 days, sales of $50+).",
+ "asOf": "2026-12-16"
+}
