@@ -7112,3 +7112,4 @@ pikachu-japanese-stormfront-1st-edition-24 | ONEREAD-DONE | 2026-12-16 | replace
 empoleon-lv-x-japanese-promo-holo-78 | ONEREAD-DONE | 2026-12-16 | replaced 22 sales (last 12 months + Alt's span per grade) with 63 from Alt; pop 26 grades
 giratina-japanese-galactics-conquest-1st-edition-holo-51 | ONEREAD-DONE | 2026-12-16 | replaced 38 sales (last 12 months + Alt's span per grade) with 94 from Alt; pop 32 grades
 hippowdon-lv-x-japanese-bonds-to-end-of-time-56 | ONEREAD-DONE | 2026-12-16 | replaced 3 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 10 grades
+deoxys-japanese-temple-of-anger-1st-edition-445 | ONEREAD-DONE | 2026-12-16 | replaced 6 sales (last 12 months + Alt's span per grade) with 6 from Alt; pop 6 grades

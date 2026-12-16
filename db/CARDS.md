@@ -55204,10 +55204,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-10-09 at $321
 
 ## 2008 Pokémon Japanese Diamond & Pearl Temple of Anger 1st Edition Deoxys #445
-`deoxys-japanese-temple-of-anger-1st-edition-445` · checked 2026-12-16 · -
+`deoxys-japanese-temple-of-anger-1st-edition-445` · checked 2026-12-16 · https://alt.xyz/itm/991de419-c11f-449f-8439-b49230b60f47/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-29 at $690
-- **PSA 9**: 3 sales, newest 2026-10-24 at $120
+- **CGC 10**: 1 sale, newest 2025-02-16 at $20
+- **CGC 9**: 4 sales, newest 2026-09-13 at $11
+- **CGC 8.5**: 1 sale, newest 2025-10-01 at $35
 
 ## 2008 Pokémon Japanese Diamond & Pearl Temple of Anger 1st Edition Deoxys #446
 `deoxys-japanese-temple-of-anger-1st-edition-446` · checked 2026-12-16 · -
