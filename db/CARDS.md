@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 320359 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 320404 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -53788,10 +53788,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 2 sales, newest 2026-12-09 at $300
 
 ## 2008 Pokémon Diamond and Pearl Majestic Dawn Reverse Holo Jolteon #23
-`jolteon-majestic-dawn-reverse-holo-23` · checked 2026-12-16 · -
+`jolteon-majestic-dawn-reverse-holo-23` · checked 2026-12-16 · https://alt.xyz/itm/f2cadc14-b2f5-4dce-9382-f4b899846b27/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-15 at $537
-- **CGC 8.5**: 1 sale, newest 2026-09-27 at $79
+- **PSA 9**: 16 sales, newest 2026-10-15 at $537
+- **PSA 8**: 3 sales, newest 2024-12-05 at $25
+- **PSA 7**: 1 sale, newest 2022-10-31 at $19
+- **PSA 6**: 2 sales, newest 2026-09-10 at $32
+- **PSA 5**: 2 sales, newest 2026-02-17 at $15
+- **CGC 9**: 4 sales, newest 2026-05-26 at $75
+- **CGC 8.5**: 2 sales, newest 2026-09-27 at $79
+- **CGC 8**: 1 sale, newest 2024-11-10 at $21
+- **CGC 4**: 1 sale, newest 2025-10-19 at $8
 
 ## 2008 Pokémon Diamond and Pearl Majestic Dawn Reverse Holo Kabutops #6
 `kabutops-majestic-dawn-reverse-holo-6` · checked 2026-12-16 · -
@@ -55047,10 +55054,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2025-07-13 at $281
 
 ## 2008 Pokémon Galactics Conquest Unlimited Japanese Gyarados G #28
-`gyarados-g-japanese-galactics-conquest-28` · checked 2026-12-16 · -
+`gyarados-g-japanese-galactics-conquest-28` · checked 2026-12-16 · https://alt.xyz/itm/4d309917-9a82-4868-8a83-bf5f12b4be55/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-04 at $540
-- **PSA 9**: 1 sale, newest 2026-10-03 at $75
+- **PSA 10**: 10 sales, newest 2026-10-04 at $540
+- **PSA 9**: 2 sales, newest 2026-10-03 at $75
+- **PSA 8**: 1 sale, newest 2026-07-24 at $27
+- **PSA 7**: 1 sale, newest 2026-10-12 at $43
+- **BGS 9**: 2 sales, newest 2024-12-15 at $22
+- **BGS 6.5**: 1 sale, newest 2024-12-08 at $14
 
 ## 2008 Pokémon Galactics Conquest Unlimited Japanese Hitmonchan #96
 `hitmonchan-japanese-galactics-conquest-96` · checked 2026-12-16 · https://alt.xyz/itm/9aed39d8-dcf4-4fd5-82b1-c27a7b42f1b2/sold
