@@ -7042,3 +7042,13 @@ lapras-great-encounters-reverse-holo-21 | ONEREAD-DONE | 2026-12-16 | replaced 5
 pikachu-japanese-promo-101 | ONEREAD-DONE | 2026-12-16 | replaced 9 sales (last 12 months + Alt's span per grade) with 48 from Alt; pop 26 grades
 giratina-japanese-entry-pack-dpt-half-deck-1st-edition-8 | ONEREAD-DONE | 2026-12-16 | replaced 20 sales (last 12 months + Alt's span per grade) with 54 from Alt; pop 23 grades
 duskull-japanese-intense-fight-in-destroyed-sky-39 | ONEREAD-DONE | 2026-12-16 | replaced 10 sales (last 12 months + Alt's span per grade) with 52 from Alt; pop 18 grades
+dialga-lv-x-star-promo-holo-dp17 | MACHINE-FAIL | 2026-12-16 | no exact match in Alt search; Alt showed: nothing
+palkia-lv-x-star-promo-holo-dp18 | MACHINE-FAIL | 2026-12-16 | no exact match in Alt search; Alt showed: nothing
+rhyperior-lv-x-legends-awakened-holo-145 | MACHINE-FAIL | 2026-12-16 | no exact match in Alt search; Alt showed: nothing
+azelf-lv-x-legends-awakened-holo-140 | MACHINE-FAIL | 2026-12-16 | no exact match in Alt search; Alt showed: nothing
+regigigas-legends-awakened-reverse-holo-15 | MACHINE-FAIL | 2026-12-16 | no exact match in Alt search; Alt showed: nothing
+charmander-japanese-10th-anniversary-promo-124 | MACHINE-FAIL | 2026-12-16 | no exact match in Alt search; Alt showed: nothing
+raichu-stormfront-holo-8 | MACHINE-FAIL | 2026-12-16 | no exact match in Alt search; Alt showed: nothing
+porygon2-great-encounters-staff-prerelease-49 | MACHINE-FAIL | 2026-12-16 | no exact match in Alt search; Alt showed: nothing
+voltorb-stormfront-reverse-holo-sh3 | MACHINE-FAIL | 2026-12-16 | no exact match in Alt search; Alt showed: nothing
+pikachu-star-promo-holo-dp16 | MACHINE-FAIL | 2026-12-16 | no exact match in Alt search; Alt showed: nothing
