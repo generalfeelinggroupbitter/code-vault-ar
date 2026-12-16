@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 322217 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 322292 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -54965,10 +54965,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 4 sales, newest 2026-12-14 at $899
 
 ## 2008 Pokémon Galactic's Conquest Japanese 1st Edition Manectric #38
-`manectric-japanese-galactics-conquest-1st-edition-38` · checked 2026-12-16 · -
+`manectric-japanese-galactics-conquest-1st-edition-38` · checked 2026-12-17 · https://alt.xyz/itm/5b089550-47ca-4151-9793-36a84f404ce0/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-08 at $332
-- **CGC 10**: 1 sale, newest 2026-10-13 at $75
+- **PSA 10**: 16 sales, newest 2026-12-08 at $332
+- **PSA 9**: 11 sales, newest 2026-12-08 at $36
+- **PSA 8**: 2 sales, newest 2026-05-10 at $23
+- **CGC 10**: 4 sales, newest 2026-10-13 at $75
+- **CGC 9**: 2 sales, newest 2026-09-10 at $15
+- **CGC 8.5**: 2 sales, newest 2025-07-13 at $12
+- **CGC 8**: 2 sales, newest 2026-06-24 at $10
+- **BGS 10**: 1 sale, newest 2026-04-05 at $205
+- **CGC Authentic**: 1 sale, newest 2026-08-23 at $7
+- **CGC Pristine 10**: 7 sales, newest 2026-12-04 at $103
+- **SGC 8**: 1 sale, newest 2024-09-26 at $5
 
 ## 2008 Pokémon Galactic's Conquest Japanese 1st Edition Weavile G #61
 `weavile-g-japanese-galactics-conquest-1st-edition-61` · checked 2026-12-16 · https://alt.xyz/itm/b65e3b05-5108-4efa-a8e2-f33bf942f561/sold
@@ -55545,9 +55554,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2025-03-18 at $10
 
 ## 2008 Pokémon Intense Fight In the Destroyed Sky 1st Edition Japanese Dusknoir #41
-`dusknoir-japanese-intense-fight-in-destroyed-sky-1st-edition-41` · checked 2026-12-16 · -
+`dusknoir-japanese-intense-fight-in-destroyed-sky-1st-edition-41` · checked 2026-12-17 · https://alt.xyz/itm/5bd1fe05-fe02-4b96-b90d-713b53ce2add/sold
 
-- **PSA 10**: 7 sales, newest 2026-11-09 at $255
+- **PSA 10**: 16 sales, newest 2026-11-09 at $255
+- **PSA 9**: 10 sales, newest 2026-08-13 at $27
+- **PSA 7**: 1 sale, newest 2024-05-06 at $20
+- **CGC 10**: 1 sale, newest 2025-07-10 at $27
+- **CGC 9.5**: 1 sale, newest 2025-08-24 at $12
+- **CGC 9**: 1 sale, newest 2026-08-05 at $30
+- **CGC 8.5**: 1 sale, newest 2026-10-11 at $20
+- **BGS 9.5**: 1 sale, newest 2025-08-16 at $17
+- **CGC 7.5**: 2 sales, newest 2025-06-01 at $7
+- **CGC Pristine 10**: 4 sales, newest 2026-07-08 at $136
 
 ## 2008 Pokémon Intense Fight In the Destroyed Sky 1st Edition Japanese Gyarados #17
 `gyarados-japanese-intense-fight-in-destroyed-sky-1st-edition-17` · checked 2026-12-16 · https://alt.xyz/itm/49edcbc4-e5f0-4940-8ce0-5516c57cd09f/sold
