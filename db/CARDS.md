@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 318974 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 319027 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -54989,10 +54989,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 4**: 1 sale, newest 2026-08-02 at $11
 
 ## 2008 Pokémon Galactics Conquest Unlimited Japanese Squirtle #23
-`squirtle-japanese-galactics-conquest-23` · checked 2026-12-16 · -
+`squirtle-japanese-galactics-conquest-23` · checked 2026-12-16 · https://alt.xyz/itm/58eed7bb-cd15-42c3-adc3-6ce7ca320b38/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-15 at $750
-- **PSA 9**: 2 sales, newest 2026-12-07 at $60
+- **PSA 10**: 16 sales, newest 2026-10-15 at $750
+- **PSA 9**: 7 sales, newest 2026-12-07 at $60
+- **PSA 8**: 1 sale, newest 2026-12-10 at $28
+- **CGC 10**: 3 sales, newest 2026-06-10 at $100
+- **CGC 8.5**: 1 sale, newest 2024-11-25 at $14
+- **CGC Pristine 10**: 2 sales, newest 2025-06-05 at $86
 
 ## 2008 Pokémon Galactics Conquest Unlimited Japanese Torchic #20
 `torchic-japanese-galactics-conquest-20` · checked 2026-12-16 · https://alt.xyz/itm/c64442a6-9812-464e-8098-95b2f537872c/sold
@@ -55060,11 +55064,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2025-10-17 at $80
 
 ## 2008 Pokémon Heatran Half Deck Japanese Holo 1st Edition Gliscor Lv X
-`gliscor-lv-x-japanese-heatran-half-deck-1st-edition-holo` · checked 2026-12-16 · -
+`gliscor-lv-x-japanese-heatran-half-deck-1st-edition-holo` · checked 2026-12-16 · https://alt.xyz/itm/bee126b8-4979-4e54-91a4-a50c798679fe/sold
 
-- **PSA 10**: 11 sales, newest 2026-12-13 at $405
-- **PSA 9**: 7 sales, newest 2026-11-28 at $150
-- **PSA 8**: 1 sale, newest 2026-09-30 at $60
+- **PSA 10**: 16 sales, newest 2026-12-13 at $405
+- **PSA 9**: 15 sales, newest 2026-11-28 at $150
+- **PSA 8**: 6 sales, newest 2026-09-30 at $60
+- **PSA 7**: 2 sales, newest 2025-09-05 at $12
+- **PSA 6**: 2 sales, newest 2025-10-07 at $15
+- **PSA 5**: 3 sales, newest 2026-05-26 at $30
+- **PSA 4**: 1 sale, newest 2025-02-01 at $15
 
 ## 2008 Pokémon Heatran Vs Regigigas Competition Deck Kit Japanese Holo Gliscor Lv X
 `gliscor-lv-x-japanese-heatran-vs-regigigas-competition-deck-kit-holo` · checked 2026-12-16 · https://alt.xyz/itm/960359fb-d20d-4f00-83d4-4ebc80541daa/sold
