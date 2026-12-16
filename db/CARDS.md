@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 325583 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 325666 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -50155,9 +50155,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-11-08 at $620
 
 ## 2008 Legends Awakened English C. Holo Diamond and Pearl Collection Cynthia's Feelings #131
-`cynthias-feelings-legends-awakened-holo-131` · checked 2026-12-16 · -
+`cynthias-feelings-legends-awakened-holo-131` · checked 2026-12-17 · https://alt.xyz/itm/e4fb6956-d553-43e0-b992-d0dc76c298d9/sold
 
-- **PSA 8**: 3 sales, newest 2026-10-31 at $110
+- **PSA 9**: 11 sales, newest 2026-09-01 at $1,000
+- **PSA 8**: 15 sales, newest 2026-10-31 at $110
+- **PSA 7**: 13 sales, newest 2026-08-16 at $39
+- **PSA 6**: 3 sales, newest 2026-11-13 at $20
+- **PSA 5**: 1 sale, newest 2026-11-14 at $35
+- **PSA 4**: 2 sales, newest 2026-01-03 at $37
+- **CGC 9**: 3 sales, newest 2026-03-02 at $165
+- **CGC 8.5**: 3 sales, newest 2026-04-26 at $25
+- **CGC 7.5**: 2 sales, newest 2025-10-05 at $13
+- **CGC Authentic**: 2 sales, newest 2026-04-30 at $29
+- **PSA Authentic**: 2 sales, newest 2025-08-14 at $101
 
 ## 2008 Legends Awakened English Crosshatch Holo (Cross. Holo) Pokémon League Uxie #43
 `uxie-legends-awakened-holo-43` · checked 2026-12-17 · https://alt.xyz/itm/d83e3c5b-f533-43b2-b052-22351c146eca/sold
@@ -52891,10 +52901,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 12 sales, newest 2026-12-03 at $380
 
 ## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Mankey #79
-`mankey-great-encounters-reverse-holo-79` · checked 2026-12-16 · -
+`mankey-great-encounters-reverse-holo-79` · checked 2026-12-17 · https://alt.xyz/itm/641efe2a-a1b9-4c7f-8589-8b945a56d29d/sold
 
-- **PSA 9**: 1 sale, newest 2026-09-29 at $150
-- **CGC 10**: 1 sale, newest 2026-10-12 at $80
+- **PSA 10**: 2 sales, newest 2026-08-20 at $365
+- **PSA 9**: 3 sales, newest 2026-09-29 at $150
+- **PSA 8**: 1 sale, newest 2026-09-28 at $49
+- **CGC 10**: 15 sales, newest 2026-10-12 at $80
+- **CGC 9.5**: 1 sale, newest 2025-03-24 at $11
+- **CGC 9**: 5 sales, newest 2026-12-06 at $42
+- **CGC Pristine 10**: 4 sales, newest 2025-03-27 at $125
 
 ## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Marshtomp #46
 `marshtomp-great-encounters-reverse-holo-46` · checked 2026-12-16 · https://alt.xyz/itm/fa599084-2a89-49aa-92d0-476592becee7/sold
