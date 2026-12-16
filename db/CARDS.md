@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 326306 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 326356 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -54628,10 +54628,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 5**: 1 sale, newest 2026-12-13 at $26
 
 ## 2008 Pokémon Diamond and Pearl Majestic Dawn Reverse Holo Turtwig #78
-`turtwig-majestic-dawn-reverse-holo-78` · checked 2026-12-16 · -
+`turtwig-majestic-dawn-reverse-holo-78` · checked 2026-12-17 · https://alt.xyz/itm/73a2b784-0563-45ea-ac0b-4d29d8514f89/sold
 
-- **PSA 8**: 1 sale, newest 2026-11-12 at $93
-- **CGC 8.5**: 1 sale, newest 2026-10-07 at $100
+- **PSA 9**: 3 sales, newest 2026-09-01 at $535
+- **PSA 8**: 3 sales, newest 2026-11-12 at $93
+- **CGC 10**: 3 sales, newest 2025-08-24 at $47
+- **CGC 9**: 2 sales, newest 2025-11-30 at $50
+- **CGC 8.5**: 3 sales, newest 2026-10-07 at $100
 
 ## 2008 Pokémon Diamond and Pearl Majestic Dawn Reverse Holo Vaporeon #34
 `vaporeon-majestic-dawn-reverse-holo-34` · checked 2026-12-17 · https://alt.xyz/itm/de0a9203-05be-49e1-9173-8831fd39023d/sold
@@ -55138,10 +55141,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 2 sales, newest 2026-05-17 at $6
 
 ## 2008 Pokémon Diamond and Pearl Stormfront Reverse Holo Dusclops #35
-`dusclops-stormfront-reverse-holo-35` · checked 2026-12-16 · -
+`dusclops-stormfront-reverse-holo-35` · checked 2026-12-17 · https://alt.xyz/itm/a9d4974a-f265-4acf-8960-41061042b1ec/sold
 
-- **PSA 8**: 3 sales, newest 2026-10-14 at $79
-- **CGC 9.5**: 2 sales, newest 2026-12-03 at $98
+- **PSA 8**: 4 sales, newest 2026-10-14 at $79
+- **CGC 10**: 6 sales, newest 2025-01-15 at $29
+- **CGC 9.5**: 12 sales, newest 2026-12-03 at $100
+- **CGC 9**: 15 sales, newest 2026-11-26 at $25
+- **CGC 8.5**: 1 sale, newest 2024-11-25 at $9
+- **CGC 8**: 2 sales, newest 2025-10-05 at $7
+- **BGS 7**: 1 sale, newest 2026-07-11 at $8
+- **CGC Authentic**: 2 sales, newest 2026-11-02 at $12
 
 ## 2008 Pokémon Diamond and Pearl Stormfront Reverse Holo Dusknoir #17
 `dusknoir-stormfront-reverse-holo-17` · checked 2026-12-17 · https://alt.xyz/itm/6f687579-d508-4552-987a-9f9a3599e02a/sold
