@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 316717 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 316762 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -52678,9 +52678,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 1 sale, newest 2026-09-21 at $70
 
 ## 2008 Pokémon Diamond and Pearl Legends Awakened Deoxys Speed Form #26
-`deoxys-speed-form-legends-awakened-26` · checked 2026-12-16 · -
+`deoxys-speed-form-legends-awakened-26` · checked 2026-12-16 · https://alt.xyz/itm/92a51a95-4a12-46f6-a40a-c34da937c175/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-29 at $828
+- **PSA 10**: 4 sales, newest 2026-10-29 at $828
+- **PSA 9**: 2 sales, newest 2023-03-22 at $16
+- **PSA 8**: 2 sales, newest 2025-11-22 at $13
+- **PSA 6**: 3 sales, newest 2026-12-14 at $35
+- **CGC 8.5**: 2 sales, newest 2026-11-08 at $30
+- **CGC 7.5**: 1 sale, newest 2025-02-16 at $5
+- **CGC Authentic**: 3 sales, newest 2026-11-09 at $17
 
 ## 2008 Pokémon Diamond and Pearl Legends Awakened Ditto #27
 `ditto-legends-awakened-27` · checked 2026-12-16 · -
@@ -55984,12 +55990,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 6 sales, newest 2026-11-30 at $58
 
 ## 2008 Pokémon Japanese Stormfront Holo 1st Edition Machamp Lv X #52
-`machamp-lv-x-japanese-stormfront-1st-edition-holo-52` · checked 2026-12-16 · -
+`machamp-lv-x-japanese-stormfront-1st-edition-holo-52` · checked 2026-12-16 · https://alt.xyz/itm/f9e47fad-ec6f-492b-88ab-078b0d5ee495/sold
 
-- **PSA 10**: 12 sales, newest 2026-12-07 at $725
-- **PSA 9**: 2 sales, newest 2026-11-06 at $256
-- **CGC 10**: 1 sale, newest 2026-12-01 at $176
+- **PSA 10**: 16 sales, newest 2026-12-07 at $725
+- **PSA 9**: 13 sales, newest 2026-11-06 at $256
+- **PSA 8**: 3 sales, newest 2025-08-26 at $36
+- **PSA 7**: 4 sales, newest 2026-07-20 at $60
+- **PSA 6**: 1 sale, newest 2023-09-09 at $11
+- **PSA 5**: 1 sale, newest 2026-05-21 at $47
+- **CGC 10**: 3 sales, newest 2026-12-01 at $176
+- **CGC 8**: 3 sales, newest 2026-01-01 at $21
 - **CGC 7.5**: 1 sale, newest 2026-10-05 at $75
+- **CGC Authentic**: 1 sale, newest 2026-06-28 at $8
 
 ## 2008 Pokémon Japanese Stormfront Holo Raichu #25
 `raichu-japanese-stormfront-holo-25` · checked 2026-12-16 · -
