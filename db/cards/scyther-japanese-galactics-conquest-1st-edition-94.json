@@ -1,0 +1,80 @@
+{
+ "id": "scyther-japanese-galactics-conquest-1st-edition-94",
+ "name": "2008 Pokémon Galactics Conquest 1st Edition Japanese Scyther #94",
+ "game": "pokemon",
+ "match": [
+  "SCYTHER",
+  "GALACTICS CONQUEST",
+  "JAPANESE",
+  "94"
+ ],
+ "not": [
+  "REVERSE"
+ ],
+ "lang": "ja",
+ "nonHolo": true,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-02",
+   "g": "PSA 10",
+   "usd": 579,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-26",
+   "g": "PSA 10",
+   "usd": 567,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-25",
+   "g": "PSA 9",
+   "usd": 101,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-22",
+   "g": "PSA 8",
+   "usd": 60,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-18",
+   "g": "PSA 9",
+   "usd": 75,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-11",
+   "g": "PSA 9",
+   "usd": 101,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-08",
+   "g": "PSA 9",
+   "usd": 70,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-09-27",
+   "g": "PSA 9",
+   "usd": 100,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-25",
+   "g": "PSA 9",
+   "usd": 80,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [],
+ "note": "Era sweep 16 Dec 2026 from Alt sold listings (90 days, sales of $50+).",
+ "asOf": "2026-12-16"
+}

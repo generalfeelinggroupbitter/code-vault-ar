@@ -1,0 +1,44 @@
+{
+ "id": "politoed-japanese-cry-from-mysterious-holo",
+ "name": "2008 Pokémon Diamond and Pearl Cry From the Mysterious Japanese Holo Politoed #NoNum",
+ "game": "pokemon",
+ "match": [
+  "POLITOED",
+  "MYSTERIOUS",
+  "JAPANESE"
+ ],
+ "not": [
+  "1ST EDITION",
+  "REVERSE"
+ ],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-29",
+   "g": "PSA 10",
+   "usd": 504,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-05",
+   "g": "PSA 9",
+   "usd": 81,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-07",
+   "g": "PSA 9",
+   "usd": 80,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [],
+ "note": "Era sweep 16 Dec 2026 from Alt sold listings (90 days, sales of $50+).",
+ "asOf": "2026-12-16"
+}

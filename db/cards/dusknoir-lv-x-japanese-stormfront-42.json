@@ -1,0 +1,57 @@
+{
+ "id": "dusknoir-lv-x-japanese-stormfront-42",
+ "name": "2008 Pokémon Stormfront Japanese Dusknoir Lv X #42",
+ "game": "pokemon",
+ "match": [
+  "DUSKNOIR",
+  "STORMFRONT",
+  "JAPANESE",
+  "42"
+ ],
+ "not": [
+  "1ST EDITION",
+  "REVERSE"
+ ],
+ "lang": "ja",
+ "nonHolo": true,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-02",
+   "g": "PSA 9",
+   "usd": 380,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-29",
+   "g": "PSA 10",
+   "usd": 1081,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-10-27",
+   "g": "PSA 9",
+   "usd": 203,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-25",
+   "g": "PSA 10",
+   "usd": 1050,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-09-24",
+   "g": "PSA 10",
+   "usd": 937,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [],
+ "note": "Era sweep 16 Dec 2026 from Alt sold listings (90 days, sales of $50+).",
+ "asOf": "2026-12-16"
+}

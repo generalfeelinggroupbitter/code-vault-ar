@@ -1,0 +1,55 @@
+{
+ "id": "beedrill-great-encounters-reverse-holo-13",
+ "name": "2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Beedrill #13",
+ "game": "pokemon",
+ "match": [
+  "BEEDRILL",
+  "GREAT ENCOUNTERS",
+  "13"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-03",
+   "g": "PSA 10",
+   "usd": 2460,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-10-29",
+   "g": "PSA 5",
+   "usd": 53,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-30",
+   "g": "CGC 10",
+   "usd": 106,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-09-29",
+   "g": "PSA 10",
+   "usd": 1700,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-09-24",
+   "g": "PSA 9",
+   "usd": 120,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [],
+ "note": "Era sweep 16 Dec 2026 from Alt sold listings (90 days, sales of $50+).",
+ "asOf": "2026-12-16"
+}

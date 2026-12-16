@@ -1,0 +1,43 @@
+{
+ "id": "cherubi-stormfront-reverse-holo-56",
+ "name": "2008 Pokémon Diamond and Pearl Stormfront Reverse Holo Cherubi #56",
+ "game": "pokemon",
+ "match": [
+  "CHERUBI",
+  "STORMFRONT",
+  "56"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-03",
+   "g": "CGC 9.5",
+   "usd": 63,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-12-03",
+   "g": "CGC 9.5",
+   "usd": 65,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-26",
+   "g": "CGC 9.5",
+   "usd": 66,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [],
+ "note": "Era sweep 16 Dec 2026 from Alt sold listings (90 days, sales of $50+).",
+ "asOf": "2026-12-16"
+}

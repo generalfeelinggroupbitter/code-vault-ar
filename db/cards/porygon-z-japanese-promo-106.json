@@ -1,0 +1,50 @@
+{
+ "id": "porygon-z-japanese-promo-106",
+ "name": "2008 Pokémon Japanese Promo Moonlit Pursuit/Dawn Dash Special Pack Porygon Z #106",
+ "game": "pokemon",
+ "match": [
+  "PORYGON",
+  "JAPANESE",
+  "106"
+ ],
+ "not": [
+  "1ST EDITION",
+  "REVERSE"
+ ],
+ "lang": "ja",
+ "nonHolo": true,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-14",
+   "g": "PSA 10",
+   "usd": 231,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-02",
+   "g": "PSA 10",
+   "usd": 264,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-02",
+   "g": "PSA 10",
+   "usd": 295,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-09-27",
+   "g": "PSA 10",
+   "usd": 285,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [],
+ "note": "Era sweep 16 Dec 2026 from Alt sold listings (90 days, sales of $50+).",
+ "asOf": "2026-12-16"
+}

@@ -1,0 +1,39 @@
+{
+ "id": "gyarados-japanese-stormfront-17",
+ "name": "2008 Pokémon Stormfront Japanese Gyarados #17",
+ "game": "pokemon",
+ "match": [
+  "GYARADOS",
+  "STORMFRONT",
+  "JAPANESE",
+  "17"
+ ],
+ "not": [
+  "1ST EDITION",
+  "REVERSE"
+ ],
+ "lang": "ja",
+ "nonHolo": true,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-16",
+   "g": "PSA 9",
+   "usd": 122,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-15",
+   "g": "CGC 9",
+   "usd": 66,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [],
+ "note": "Era sweep 16 Dec 2026 from Alt sold listings (90 days, sales of $50+).",
+ "asOf": "2026-12-16"
+}

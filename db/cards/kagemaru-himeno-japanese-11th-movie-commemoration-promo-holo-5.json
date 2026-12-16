@@ -1,0 +1,39 @@
+{
+ "id": "kagemaru-himeno-japanese-11th-movie-commemoration-promo-holo-5",
+ "name": "2008 Pokémon 11th Movie Commemoration Promos Japanese Giratina Holo Signed Kagemaru Himeno #005",
+ "game": "pokemon",
+ "match": [
+  "KAGEMARU",
+  "COMMEMORATION",
+  "JAPANESE",
+  "5"
+ ],
+ "not": [
+  "1ST EDITION",
+  "REVERSE"
+ ],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-12",
+   "g": "PSA 5",
+   "usd": 1061,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-09-24",
+   "g": "PSA 9",
+   "usd": 1876,
+   "v": "Alt-reported Alt (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [],
+ "note": "Era sweep 16 Dec 2026 from Alt sold listings (90 days, sales of $50+).",
+ "asOf": "2026-12-16"
+}

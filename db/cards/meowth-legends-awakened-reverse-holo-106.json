@@ -1,0 +1,37 @@
+{
+ "id": "meowth-legends-awakened-reverse-holo-106",
+ "name": "2008 Pokémon Diamond and Pearl Legends Awakened Reverse Holo Meowth #106",
+ "game": "pokemon",
+ "match": [
+  "MEOWTH",
+  "LEGENDS AWAKENED",
+  "106"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-13",
+   "g": "BGS 8.5",
+   "usd": 101,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-27",
+   "g": "CGC 9",
+   "usd": 60,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [],
+ "note": "Era sweep 16 Dec 2026 from Alt sold listings (90 days, sales of $50+).",
+ "asOf": "2026-12-16"
+}

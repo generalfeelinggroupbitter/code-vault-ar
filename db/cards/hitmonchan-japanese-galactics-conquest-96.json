@@ -1,0 +1,39 @@
+{
+ "id": "hitmonchan-japanese-galactics-conquest-96",
+ "name": "2008 Pokémon Galactics Conquest Unlimited Japanese Hitmonchan #96",
+ "game": "pokemon",
+ "match": [
+  "HITMONCHAN",
+  "GALACTICS CONQUEST",
+  "JAPANESE",
+  "96"
+ ],
+ "not": [
+  "1ST EDITION",
+  "REVERSE"
+ ],
+ "lang": "ja",
+ "nonHolo": true,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-22",
+   "g": "PSA 10",
+   "usd": 630,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-30",
+   "g": "PSA 9",
+   "usd": 99,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [],
+ "note": "Era sweep 16 Dec 2026 from Alt sold listings (90 days, sales of $50+).",
+ "asOf": "2026-12-16"
+}

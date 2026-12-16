@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-3053 cards, 299249 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+3595 cards, 304117 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -49829,6 +49829,676 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 1 sale, newest 2026-09-27 at $299
 - **CGC Pristine 10**: 1 sale, newest 2026-11-23 at $3,960
 
+## 2008 Attack Pokémon Kids 8 (2008) - Japanese Pikachu Volt Tackle #006
+`pikachu-volt-tackle-japanese-attack-kids-8-2008-6` · checked 2026-12-16 · -
+
+- **CGC 10**: 2 sales, newest 2026-11-29 at $456
+
+## 2008 Bandai Kids Cards (2008 Copyright) Japanese Umbroen #207
+`umbroen-japanese-bandai-kids-cards-2008-copyright-207` · checked 2026-12-16 · -
+
+- **CGC 10**: 2 sales, newest 2026-11-29 at $432
+
+## 2008 Battle Road Promos English Spring 2007-2008 Victory Medal
+`victory-medal-battle-road-promo` · checked 2026-12-16 · -
+
+- **PSA 9**: 1 sale, newest 2026-09-20 at $588
+- **PSA 8**: 1 sale, newest 2026-10-11 at $1,050
+
+## 2008 Bonds To the End of Time - Pt2 Japanese 1st Edition Alakazam 4 Lv X #42
+`alakazam-4-lv-x-japanese-bonds-to-end-of-time-1st-edition-42` · checked 2026-12-16 · -
+
+- **PSA 10**: 14 sales, newest 2026-11-29 at $1,200
+- **PSA 9**: 7 sales, newest 2026-12-13 at $368
+- **PSA 8**: 1 sale, newest 2026-11-05 at $400
+- **PSA 4**: 1 sale, newest 2026-10-25 at $72
+- **PSA 1**: 1 sale, newest 2026-11-09 at $153
+- **CGC 10**: 2 sales, newest 2026-10-09 at $650
+- **CGC 8.5**: 1 sale, newest 2026-12-06 at $240
+
+## 2008 Bonds To the End of Time - Pt2 Japanese 1st Edition Flareon #11
+`flareon-japanese-bonds-to-end-of-time-1st-edition-11` · checked 2026-12-16 · -
+
+- **PSA 10**: 2 sales, newest 2026-12-06 at $81
+- **PSA 9**: 1 sale, newest 2026-09-18 at $51
+- **PSA 8**: 1 sale, newest 2026-11-06 at $70
+
+## 2008 Bonds To the End of Time - Pt2 Japanese Holo 1st Edition Rampardos Gl #51
+`rampardos-gl-japanese-bonds-to-end-of-time-1st-edition-holo-51` · checked 2026-12-16 · -
+
+- **PSA 10**: 5 sales, newest 2026-12-02 at $162
+
+## 2008 Bonds To the End of Time - Pt2 Japanese Holo Mismagius #46
+`mismagius-japanese-bonds-to-end-of-time-holo-46` · checked 2026-12-16 · -
+
+- **PSA 10**: 2 sales, newest 2026-11-22 at $360
+- **PSA 9**: 1 sale, newest 2026-11-03 at $50
+
+## 2008 Cry From the Mysterious - Dp5 Japanese 1st Edition Groudon
+`groudon-japanese-cry-from-mysterious-1st-edition` · checked 2026-12-16 · -
+
+- **CGC 10**: 1 sale, newest 2026-12-13 at $50
+
+## 2008 Cry From the Mysterious - Dp5 Japanese Holo 1st Edition Rayquaza
+`rayquaza-japanese-cry-from-mysterious-1st-edition-holo` · checked 2026-12-16 · -
+
+- **CGC 8.5**: 1 sale, newest 2026-10-29 at $129
+- **CGC 7**: 1 sale, newest 2026-10-27 at $92
+- **CGC 5**: 1 sale, newest 2026-11-11 at $60
+
+## 2008 Diamond & Pearl Promos Japanese 10th Anniversary - Yokohama Pikachu #99
+`pikachu-japanese-promo-99` · checked 2026-12-16 · -
+
+- **PSA 10**: 2 sales, newest 2026-11-01 at $3,720
+- **PSA 9**: 1 sale, newest 2026-11-23 at $801
+- **PSA 8**: 1 sale, newest 2026-11-15 at $548
+
+## 2008 Diamond & Pearl Promos Japanese Battle Road Spring 2008 Visitors Prize Magnezone #93
+`magnezone-japanese-promo-93` · checked 2026-12-16 · -
+
+- **PSA 10**: 2 sales, newest 2026-10-07 at $158
+- **PSA 9**: 1 sale, newest 2026-10-07 at $65
+- **PSA 8**: 1 sale, newest 2026-11-17 at $72
+
+## 2008 Diamond & Pearl Promos Japanese Collection Challenge: Giratina and the Sky's Bouquet: Shaymi Croagunk #122
+`croagunk-japanese-promo-122` · checked 2026-12-16 · -
+
+- **PSA 10**: 2 sales, newest 2026-10-16 at $500
+
+## 2008 Diamond & Pearl Promos Japanese Collection Challenge: Jr Stamp Rally Turtwig #117
+`turtwig-japanese-promo-117` · checked 2026-12-16 · -
+
+- **PSA 10**: 2 sales, newest 2026-11-05 at $850
+
+## 2008 Diamond & Pearl Promos Japanese Collection Challenge: Trade Please Dp Event Buneary #115
+`buneary-japanese-promo-115` · checked 2026-12-16 · -
+
+- **PSA 10**: 1 sale, newest 2026-10-20 at $500
+- **PSA 9**: 1 sale, newest 2026-09-30 at $67
+
+## 2008 Diamond & Pearl Promos Japanese Collection Challenge: Trade Please Dp Event Lopunny #116
+`lopunny-japanese-promo-116` · checked 2026-12-16 · -
+
+- **PSA 10**: 7 sales, newest 2026-10-25 at $335
+- **PSA 9**: 1 sale, newest 2026-11-01 at $120
+- **PSA 8**: 1 sale, newest 2026-09-29 at $57
+- **PSA 7**: 1 sale, newest 2026-11-11 at $60
+- **CGC 9.5**: 1 sale, newest 2026-11-08 at $81
+
+## 2008 Diamond & Pearl Promos Japanese Cry From the Mysterious Temple of Anger Special Pack Gliscor #108
+`gliscor-japanese-promo-108` · checked 2026-12-16 · -
+
+- **PSA 10**: 2 sales, newest 2026-10-01 at $968
+- **PSA 9**: 2 sales, newest 2026-12-10 at $50
+
+## 2008 Diamond & Pearl Promos Japanese Meiji Chocolate Munchlax #91
+`munchlax-japanese-promo-91` · checked 2026-12-16 · -
+
+- **PSA 10**: 4 sales, newest 2026-12-11 at $1,675
+- **PSA 9**: 2 sales, newest 2026-12-07 at $285
+- **PSA 8**: 2 sales, newest 2026-11-27 at $56
+- **PSA 6**: 1 sale, newest 2026-10-16 at $55
+- **CGC 8**: 1 sale, newest 2026-10-27 at $53
+
+## 2008 Diamond & Pearl Promos Japanese Winter Challenge: Beginner's Classroom Dp Participation Turtwig #72
+`turtwig-japanese-promo-72` · checked 2026-12-16 · -
+
+- **PSA 9**: 2 sales, newest 2026-12-07 at $1,830
+- **PSA 5**: 1 sale, newest 2026-10-05 at $1,300
+
+## 2008 Galactic's Conquest - Pt1 Japanese 1st Edition Gyarados G #28
+`gyarados-g-japanese-galactics-conquest-1st-edition-28` · checked 2026-12-16 · -
+
+- **PSA 9**: 2 sales, newest 2026-10-23 at $101
+- **PSA 8**: 1 sale, newest 2026-11-14 at $54
+
+## 2008 Galactic's Conquest - Pt1 Japanese 1st Edition Swablu #78
+`swablu-japanese-galactics-conquest-1st-edition-78` · checked 2026-12-16 · -
+
+- **PSA 10**: 1 sale, newest 2026-11-15 at $3,960
+- **PSA 9**: 4 sales, newest 2026-10-19 at $300
+- **PSA 8**: 2 sales, newest 2026-12-06 at $126
+- **PSA 7**: 1 sale, newest 2026-10-10 at $116
+- **CGC 8.5**: 1 sale, newest 2026-10-07 at $150
+
+## 2008 Galactic's Conquest - Pt1 Japanese Holo 1st Edition Ampharos #36
+`ampharos-japanese-galactics-conquest-1st-edition-holo-36` · checked 2026-12-16 · -
+
+- **PSA 10**: 3 sales, newest 2026-12-10 at $660
+- **PSA 7**: 1 sale, newest 2026-11-27 at $60
+- **CGC 10**: 1 sale, newest 2026-11-18 at $130
+- **CGC 8.5**: 1 sale, newest 2026-10-08 at $55
+
+## 2008 Galactic's Conquest - Pt1 Japanese Holo 1st Edition Blaziken #22
+`blaziken-japanese-galactics-conquest-1st-edition-holo-22` · checked 2026-12-16 · -
+
+- **PSA 10**: 7 sales, newest 2026-12-03 at $318
+- **PSA 9**: 1 sale, newest 2026-10-25 at $125
+- **PSA 8**: 1 sale, newest 2026-11-05 at $65
+
+## 2008 Galactic's Conquest - Pt1 Japanese Holo 1st Edition Dialga G #65
+`dialga-g-japanese-galactics-conquest-1st-edition-holo-65` · checked 2026-12-16 · -
+
+- **PSA 10**: 7 sales, newest 2026-12-10 at $380
+- **PSA 9**: 6 sales, newest 2026-11-19 at $96
+- **PSA 8**: 1 sale, newest 2026-12-06 at $59
+- **CGC 10**: 1 sale, newest 2026-10-25 at $89
+
+## 2008 Galactic's Conquest - Pt1 Japanese Holo 1st Edition Gardevoir #45
+`gardevoir-japanese-galactics-conquest-1st-edition-holo-45` · checked 2026-12-16 · -
+
+- **PSA 10**: 1 sale, newest 2026-10-01 at $456
+- **PSA 9**: 1 sale, newest 2026-10-08 at $95
+- **PSA 8**: 1 sale, newest 2026-09-26 at $59
+- **CGC 10**: 2 sales, newest 2026-11-09 at $230
+
+## 2008 Galactic's Conquest - Pt1 Japanese Holo 1st Edition Palkia G #32
+`palkia-g-japanese-galactics-conquest-1st-edition-holo-32` · checked 2026-12-16 · -
+
+- **PSA 10**: 5 sales, newest 2026-12-09 at $305
+- **PSA 9**: 5 sales, newest 2026-12-05 at $60
+- **PSA 8**: 1 sale, newest 2026-10-11 at $58
+
+## 2008 Galactic's Conquest - Pt1 Japanese Holo Electabuzz #95
+`electabuzz-japanese-galactics-conquest-holo-95` · checked 2026-12-16 · -
+
+- **PSA 9**: 1 sale, newest 2026-11-18 at $140
+- **PSA 8**: 1 sale, newest 2026-11-04 at $65
+
+## 2008 Great Encounters English Reverse Holo Igglybuff #70
+`igglybuff-great-encounters-reverse-holo-70` · checked 2026-12-16 · -
+
+- **PSA 9**: 1 sale, newest 2026-11-15 at $508
+- **PSA 8**: 1 sale, newest 2026-10-29 at $128
+
+## 2008 Great Encounters English Reverse Holo Pachirisu #5
+`pachirisu-great-encounters-reverse-holo-5` · checked 2026-12-16 · -
+
+- **CGC 10**: 1 sale, newest 2026-10-18 at $400
+- **CGC 9**: 1 sale, newest 2026-12-06 at $74
+
+## 2008 Great Encounters English Reverse Holo Wigglytuff #32
+`wigglytuff-great-encounters-reverse-holo-32` · checked 2026-12-16 · -
+
+- **PSA 8**: 1 sale, newest 2026-11-29 at $72
+- **CGC 10**: 1 sale, newest 2026-10-12 at $270
+- **CGC 9.5**: 1 sale, newest 2026-10-07 at $63
+
+## 2008 Heatran Vs Regigigas Deck Kit - Dp5 - Japanese 1st Edition Regigigas Half Deck Mewtwo
+`mewtwo-japanese-heatran-vs-regigigas-deck-kit-1st-edition` · checked 2026-12-16 · -
+
+- **CGC 9**: 2 sales, newest 2026-11-22 at $86
+
+## 2008 Heatran Vs Regigigas Deck Kit - Dp5 Japanese 1st Edition - Holo Heatran Half Deck Gliscor Lv X
+`gliscor-lv-x-japanese-heatran-vs-regigigas-deck-kit-1st-edition-holo` · checked 2026-12-16 · -
+
+- **CGC 10**: 1 sale, newest 2026-11-06 at $208
+- **CGC 9**: 1 sale, newest 2026-10-01 at $100
+
+## 2008 Infernape Vs Gallade SP Deck Kit - Pt (Purple) Japanese Gallade Half Deck Gallade 4 Lv X #9
+`gallade-4-lv-x-japanese-infernape-vs-sp-deck-kit-purple-9` · checked 2026-12-16 · -
+
+- **CGC 10**: 2 sales, newest 2026-12-14 at $169
+
+## 2008 Intense Fight In the Destroyed Sky - Japanese Holo Drifloon #044
+`drifloon-japanese-intense-fight-in-destroyed-sky-holo-44` · checked 2026-12-16 · -
+
+- **PSA 8**: 2 sales, newest 2026-10-18 at $113
+- **CGC 9**: 1 sale, newest 2026-10-14 at $203
+
+## 2008 Intense Fight In the Destroyed Sky Japanese Holo 1st Edition Regigigas Lv X #80
+`regigigas-lv-x-japanese-intense-fight-in-destroyed-sky-1st-edition-holo-80` · checked 2026-12-16 · -
+
+- **PSA 10**: 7 sales, newest 2026-12-05 at $540
+- **PSA 9**: 3 sales, newest 2026-10-15 at $199
+- **PSA 8**: 4 sales, newest 2026-11-25 at $71
+
+## 2008 Intense Fight In the Destroyed Sky Japanese Holo Machamp Lv X #52
+`machamp-lv-x-japanese-intense-fight-in-destroyed-sky-holo-52` · checked 2026-12-16 · -
+
+- **PSA 10**: 4 sales, newest 2026-11-29 at $1,201
+- **PSA 9**: 2 sales, newest 2026-11-21 at $265
+- **PSA 7**: 4 sales, newest 2026-11-11 at $90
+- **CGC 10**: 1 sale, newest 2026-11-08 at $262
+- **CGC 8**: 1 sale, newest 2026-10-02 at $69
+
+## 2008 Legends Awakened English C. Holo Diamond and Pearl Collection Cynthia's Feelings #131
+`cynthias-feelings-legends-awakened-holo-131` · checked 2026-12-16 · -
+
+- **PSA 8**: 3 sales, newest 2026-10-31 at $110
+
+## 2008 Legends Awakened English Crosshatch Holo (Cross. Holo) Pokémon League Uxie #43
+`uxie-legends-awakened-holo-43` · checked 2026-12-16 · -
+
+- **PSA 9**: 3 sales, newest 2026-11-08 at $178
+- **PSA 6**: 1 sale, newest 2026-12-03 at $55
+- **CGC 10**: 2 sales, newest 2026-10-15 at $90
+- **CGC 8**: 1 sale, newest 2026-10-21 at $85
+
+## 2008 Legends Awakened English Reverse Holo Chinchou #87
+`chinchou-legends-awakened-reverse-holo-87` · checked 2026-12-16 · -
+
+- **CGC 10**: 1 sale, newest 2026-11-26 at $125
+- **CGC 9.5**: 1 sale, newest 2026-12-10 at $65
+
+## 2008 Pokémon 11th Movie Commemoration Promo Japanese Holo Dialga #8
+`dialga-japanese-11th-movie-commemoration-promo-holo-8` · checked 2026-12-16 · -
+
+- **PSA 10**: 16 sales, newest 2026-12-14 at $250
+- **PSA 9**: 13 sales, newest 2026-12-06 at $71
+- **PSA 8**: 1 sale, newest 2026-11-30 at $56
+- **PSA 7**: 1 sale, newest 2026-11-08 at $50
+- **PSA 5**: 1 sale, newest 2026-10-20 at $60
+- **CGC 10**: 2 sales, newest 2026-11-01 at $126
+- **CGC 9.5**: 1 sale, newest 2026-10-19 at $95
+- **BGS 9.5**: 1 sale, newest 2026-11-01 at $138
+
+## 2008 Pokémon 11th Movie Commemoration Promo Japanese Holo Icy Sky's Shaymin #1
+`icy-skys-shaymin-japanese-11th-movie-commemoration-promo-holo-1` · checked 2026-12-16 · -
+
+- **PSA 10**: 16 sales, newest 2026-12-10 at $151
+- **PSA 9**: 8 sales, newest 2026-12-13 at $75
+- **PSA 8**: 1 sale, newest 2026-10-09 at $91
+- **CGC 10**: 1 sale, newest 2026-11-08 at $81
+- **BGS 9.5**: 1 sale, newest 2026-11-01 at $51
+
+## 2008 Pokémon 11th Movie Commemoration Promo Japanese Holo Magnezone #4
+`magnezone-japanese-11th-movie-commemoration-promo-holo-4` · checked 2026-12-16 · -
+
+- **PSA 10**: 16 sales, newest 2026-12-12 at $129
+- **PSA 9**: 1 sale, newest 2026-12-08 at $50
+- **BGS 10**: 1 sale, newest 2026-11-01 at $172
+
+## 2008 Pokémon 11th Movie Commemoration Promo Japanese Holo Pikachu #003
+`pikachu-japanese-11th-movie-commemoration-promo-holo-3` · checked 2026-12-16 · -
+
+- **PSA 10**: 16 sales, newest 2026-12-13 at $697
+- **PSA 9**: 16 sales, newest 2026-12-14 at $220
+- **PSA 8**: 2 sales, newest 2026-11-08 at $120
+- **PSA 7**: 7 sales, newest 2026-12-07 at $103
+- **PSA 6**: 1 sale, newest 2026-09-18 at $170
+- **PSA 5**: 2 sales, newest 2026-11-24 at $60
+- **PSA 2**: 1 sale, newest 2026-10-04 at $74
+- **PSA 1**: 3 sales, newest 2026-12-11 at $76
+- **CGC 10**: 5 sales, newest 2026-11-22 at $264
+- **CGC 9**: 1 sale, newest 2026-11-01 at $144
+- **CGC 8.5**: 2 sales, newest 2026-12-13 at $108
+- **CGC 8**: 3 sales, newest 2026-12-13 at $98
+- **BGS 9.5**: 1 sale, newest 2026-10-28 at $650
+
+## 2008 Pokémon 11th Movie Commemoration Promo Japanese Holo Piplup #2
+`piplup-japanese-11th-movie-commemoration-promo-holo-2` · checked 2026-12-16 · -
+
+- **PSA 10**: 16 sales, newest 2026-12-13 at $255
+- **PSA 9**: 8 sales, newest 2026-12-14 at $80
+- **PSA 8**: 2 sales, newest 2026-12-08 at $69
+- **CGC 10**: 3 sales, newest 2026-11-19 at $93
+
+## 2008 Pokémon 11th Movie Commemoration Promo Japanese Holo Regigigas #9
+`regigigas-japanese-11th-movie-commemoration-promo-holo-9` · checked 2026-12-16 · -
+
+- **PSA 10**: 16 sales, newest 2026-12-10 at $163
+- **PSA 9**: 4 sales, newest 2026-11-20 at $50
+- **CGC 10**: 2 sales, newest 2026-11-14 at $100
+- **BGS 9.5**: 1 sale, newest 2026-11-01 at $56
+
+## 2008 Pokémon 11th Movie Commemoration Promo Japanese Holo Reverse World's Giratina #5
+`reverse-worlds-giratina-japanese-11th-movie-commemoration-promo-reverse-holo-5` · checked 2026-12-16 · -
+
+- **PSA 10**: 16 sales, newest 2026-12-15 at $450
+- **PSA 9**: 16 sales, newest 2026-12-05 at $103
+- **PSA 8**: 3 sales, newest 2026-11-14 at $110
+- **PSA 7**: 1 sale, newest 2026-12-06 at $72
+- **PSA 6**: 4 sales, newest 2026-12-07 at $70
+- **PSA 1**: 1 sale, newest 2026-11-06 at $76
+- **CGC 10**: 2 sales, newest 2026-09-27 at $2,520
+- **CGC 9**: 4 sales, newest 2026-11-22 at $56
+- **CGC 8.5**: 1 sale, newest 2026-10-14 at $103
+- **CGC 8**: 1 sale, newest 2026-12-13 at $52
+
+## 2008 Pokémon 11th Movie Commemoration Promo Japanese Holo Shieldon #007
+`shieldon-japanese-11th-movie-commemoration-promo-holo-7` · checked 2026-12-16 · -
+
+- **PSA 10**: 15 sales, newest 2026-12-14 at $110
+
+## 2008 Pokémon 11th Movie Commemoration Promos Japanese Giratina Holo Signed Kagemaru Himeno #005
+`kagemaru-himeno-japanese-11th-movie-commemoration-promo-holo-5` · checked 2026-12-16 · -
+
+- **PSA 9**: 1 sale, newest 2026-09-24 at $1,876
+- **PSA 5**: 1 sale, newest 2026-11-12 at $1,061
+
+## 2008 Pokémon Bonds To the End of Time 1st Edition Japanese 1st Edition Holo Mismagius Gl #46
+`mismagius-gl-japanese-bonds-to-end-of-time-1st-edition-holo-46` · checked 2026-12-16 · -
+
+- **PSA 10**: 4 sales, newest 2026-11-02 at $230
+
+## 2008 Pokémon Bonds To the End of Time 1st Edition Japanese Arcanine #10
+`arcanine-japanese-bonds-to-end-of-time-1st-edition-10` · checked 2026-12-16 · -
+
+- **PSA 10**: 8 sales, newest 2026-12-05 at $488
+- **PSA 9**: 8 sales, newest 2026-12-14 at $71
+- **PSA 8**: 2 sales, newest 2026-09-27 at $62
+- **BGS 9**: 1 sale, newest 2026-10-25 at $113
+
+## 2008 Pokémon Bonds To the End of Time 1st Edition Japanese Bastiodon Gl #67
+`bastiodon-gl-japanese-bonds-to-end-of-time-1st-edition-67` · checked 2026-12-16 · -
+
+- **PSA 10**: 5 sales, newest 2026-12-06 at $126
+
+## 2008 Pokémon Bonds To the End of Time 1st Edition Japanese Eevee #68
+`eevee-japanese-bonds-to-end-of-time-1st-edition-68` · checked 2026-12-16 · -
+
+- **PSA 10**: 5 sales, newest 2026-10-20 at $155
+- **CGC 10**: 1 sale, newest 2026-10-22 at $75
+
+## 2008 Pokémon Bonds To the End of Time 1st Edition Japanese Flygon #72
+`flygon-japanese-bonds-to-end-of-time-1st-edition-72` · checked 2026-12-16 · -
+
+- **PSA 10**: 5 sales, newest 2026-10-18 at $346
+- **PSA 9**: 5 sales, newest 2026-11-06 at $85
+- **CGC 10**: 1 sale, newest 2026-10-25 at $65
+
+## 2008 Pokémon Bonds To the End of Time 1st Edition Japanese Flying Pikachu #90
+`flying-pikachu-japanese-bonds-to-end-of-time-1st-edition-90` · checked 2026-12-16 · -
+
+- **PSA 10**: 1 sale, newest 2026-11-24 at $25,000
+- **PSA 9**: 3 sales, newest 2026-11-29 at $810
+- **PSA 8**: 7 sales, newest 2026-11-25 at $134
+- **PSA 7**: 4 sales, newest 2026-11-29 at $118
+- **PSA 6**: 2 sales, newest 2026-11-11 at $115
+- **CGC 8.5**: 1 sale, newest 2026-12-14 at $121
+- **CGC 7.5**: 1 sale, newest 2026-10-18 at $77
+
+## 2008 Pokémon Bonds To the End of Time 1st Edition Japanese Froslass Gl #26
+`froslass-gl-japanese-bonds-to-end-of-time-1st-edition-26` · checked 2026-12-16 · -
+
+- **PSA 10**: 7 sales, newest 2026-12-06 at $300
+
+## 2008 Pokémon Bonds To the End of Time 1st Edition Japanese Glaceon #24
+`glaceon-japanese-bonds-to-end-of-time-1st-edition-24` · checked 2026-12-16 · -
+
+- **PSA 10**: 3 sales, newest 2026-11-07 at $233
+- **PSA 9**: 2 sales, newest 2026-11-08 at $87
+
+## 2008 Pokémon Bonds To the End of Time 1st Edition Japanese Growlithe #9
+`growlithe-japanese-bonds-to-end-of-time-1st-edition-9` · checked 2026-12-16 · -
+
+- **PSA 10**: 1 sale, newest 2026-09-29 at $250
+- **CGC 10**: 1 sale, newest 2026-10-14 at $50
+
+## 2008 Pokémon Bonds To the End of Time 1st Edition Japanese Holo R Luxray Gl #29
+`luxray-gl-japanese-bonds-to-end-of-time-1st-edition-holo-29` · checked 2026-12-16 · -
+
+- **PSA 10**: 3 sales, newest 2026-10-18 at $500
+- **PSA 9**: 2 sales, newest 2026-12-14 at $66
+- **CGC 10**: 1 sale, newest 2026-10-11 at $80
+
+## 2008 Pokémon Bonds To the End of Time 1st Edition Japanese Jolteon #28
+`jolteon-japanese-bonds-to-end-of-time-1st-edition-28` · checked 2026-12-16 · -
+
+- **PSA 10**: 2 sales, newest 2026-11-21 at $196
+- **CGC 10**: 1 sale, newest 2026-11-23 at $86
+
+## 2008 Pokémon Bonds To the End of Time 1st Edition Japanese Kecleon #74
+`kecleon-japanese-bonds-to-end-of-time-1st-edition-74` · checked 2026-12-16 · -
+
+- **PSA 10**: 2 sales, newest 2026-10-12 at $158
+
+## 2008 Pokémon Bonds To the End of Time 1st Edition Japanese Leafeon #8
+`leafeon-japanese-bonds-to-end-of-time-1st-edition-8` · checked 2026-12-16 · -
+
+- **PSA 10**: 4 sales, newest 2026-11-21 at $101
+
+## 2008 Pokémon Bonds To the End of Time 1st Edition Japanese Munchlax #69
+`munchlax-japanese-bonds-to-end-of-time-1st-edition-69` · checked 2026-12-16 · -
+
+- **PSA 10**: 5 sales, newest 2026-12-10 at $560
+- **PSA 9**: 5 sales, newest 2026-12-10 at $65
+- **CGC 10**: 1 sale, newest 2026-10-11 at $200
+
+## 2008 Pokémon Bonds To the End of Time 1st Edition Japanese Roserade Gl #7
+`roserade-gl-japanese-bonds-to-end-of-time-1st-edition-7` · checked 2026-12-16 · -
+
+- **PSA 10**: 1 sale, newest 2026-10-01 at $170
+- **CGC 10**: 2 sales, newest 2026-10-23 at $54
+
+## 2008 Pokémon Bonds To the End of Time 1st Edition Japanese Sharpedo #60
+`sharpedo-japanese-bonds-to-end-of-time-1st-edition-60` · checked 2026-12-16 · -
+
+- **PSA 10**: 2 sales, newest 2026-11-24 at $204
+
+## 2008 Pokémon Bonds To the End of Time 1st Edition Japanese Shellos East Sea #22
+`shellos-east-sea-japanese-bonds-to-end-of-time-1st-edition-22` · checked 2026-12-16 · -
+
+- **PSA 10**: 2 sales, newest 2026-11-06 at $300
+
+## 2008 Pokémon Bonds To the End of Time 1st Edition Japanese Shiftry #58
+`shiftry-japanese-bonds-to-end-of-time-1st-edition-58` · checked 2026-12-16 · -
+
+- **PSA 10**: 3 sales, newest 2026-12-02 at $320
+
+## 2008 Pokémon Bonds To the End of Time 1st Edition Japanese Steelix #62
+`steelix-japanese-bonds-to-end-of-time-1st-edition-62` · checked 2026-12-16 · -
+
+- **PSA 10**: 2 sales, newest 2026-10-27 at $400
+
+## 2008 Pokémon Bonds To the End of Time 1st Edition Japanese Surfing Pikachu #89
+`surfing-pikachu-japanese-bonds-to-end-of-time-1st-edition-89` · checked 2026-12-16 · -
+
+- **PSA 9**: 2 sales, newest 2026-11-29 at $432
+- **PSA 8**: 3 sales, newest 2026-11-18 at $350
+- **PSA 7**: 3 sales, newest 2026-11-29 at $141
+- **CGC 8.5**: 1 sale, newest 2026-11-09 at $121
+- **CGC 8**: 1 sale, newest 2026-10-11 at $155
+- **CGC 7**: 1 sale, newest 2026-10-25 at $82
+
+## 2008 Pokémon Bonds To the End of Time 1st Edition Japanese Turtwig Gl #6
+`turtwig-gl-japanese-bonds-to-end-of-time-1st-edition-6` · checked 2026-12-16 · -
+
+- **PSA 10**: 3 sales, newest 2026-12-11 at $900
+- **CGC 10**: 1 sale, newest 2026-12-07 at $53
+
+## 2008 Pokémon Bonds To the End of Time Japanese 1st Edition Gengar Gl #43
+`gengar-gl-japanese-bonds-to-end-of-time-1st-edition-43` · checked 2026-12-16 · -
+
+- **PSA 10**: 9 sales, newest 2026-12-11 at $950
+- **PSA 9**: 14 sales, newest 2026-11-29 at $122
+- **PSA 8**: 2 sales, newest 2026-12-06 at $78
+- **PSA 1**: 4 sales, newest 2026-11-27 at $102
+- **CGC 10**: 1 sale, newest 2026-11-11 at $267
+
+## 2008 Pokémon Bonds To the End of Time Japanese 1st Edition Holo Floatzel Gl Lv X #20
+`floatzel-gl-lv-x-japanese-bonds-to-end-of-time-1st-edition-holo-20` · checked 2026-12-16 · -
+
+- **PSA 10**: 10 sales, newest 2026-12-03 at $448
+- **PSA 9**: 2 sales, newest 2026-10-30 at $285
+- **PSA 8**: 1 sale, newest 2026-12-06 at $69
+- **CGC 10**: 3 sales, newest 2026-12-01 at $238
+- **CGC 9**: 1 sale, newest 2026-11-08 at $65
+
+## 2008 Pokémon Bonds To the End of Time Japanese 1st Edition Holo Flygon Lv X #73
+`flygon-lv-x-japanese-bonds-to-end-of-time-1st-edition-holo-73` · checked 2026-12-16 · -
+
+- **PSA 10**: 16 sales, newest 2026-12-05 at $708
+- **PSA 9**: 10 sales, newest 2026-12-06 at $200
+- **PSA 8**: 2 sales, newest 2026-12-13 at $120
+- **PSA 7**: 1 sale, newest 2026-10-04 at $72
+- **BGS 9.5**: 1 sale, newest 2026-10-02 at $500
+
+## 2008 Pokémon Bonds To the End of Time Japanese 1st Edition Holo Jirachi #66
+`jirachi-japanese-bonds-to-end-of-time-1st-edition-holo-66` · checked 2026-12-16 · -
+
+- **PSA 10**: 12 sales, newest 2026-12-11 at $405
+- **PSA 9**: 5 sales, newest 2026-11-14 at $130
+- **PSA 8**: 3 sales, newest 2026-11-01 at $225
+- **CGC 9**: 1 sale, newest 2026-12-06 at $58
+
+## 2008 Pokémon Bonds To the End of Time Japanese 1st Edition Holo Luxray Gl Lv X #30
+`luxray-gl-lv-x-japanese-bonds-to-end-of-time-1st-edition-holo-30` · checked 2026-12-16 · -
+
+- **PSA 10**: 2 sales, newest 2026-09-27 at $1,620
+- **PSA 9**: 8 sales, newest 2026-12-04 at $113
+- **PSA 8**: 3 sales, newest 2026-11-02 at $66
+- **CGC 10**: 1 sale, newest 2026-10-11 at $325
+
+## 2008 Pokémon Bonds To the End of Time Japanese 1st Edition Koffing #44
+`koffing-japanese-bonds-to-end-of-time-1st-edition-44` · checked 2026-12-16 · -
+
+- **PSA 10**: 1 sale, newest 2026-11-01 at $192
+- **PSA 9**: 1 sale, newest 2026-11-06 at $125
+- **CGC 10**: 1 sale, newest 2026-11-27 at $85
+
+## 2008 Pokémon Bonds To the End of Time Japanese 1st Edition Mamoswine Gl #25
+`mamoswine-gl-japanese-bonds-to-end-of-time-1st-edition-25` · checked 2026-12-16 · -
+
+- **PSA 10**: 2 sales, newest 2026-11-24 at $140
+
+## 2008 Pokémon Bonds To the End of Time Japanese 1st Edition Pikachu #88
+`pikachu-japanese-bonds-to-end-of-time-1st-edition-88` · checked 2026-12-16 · -
+
+- **PSA 9**: 1 sale, newest 2026-12-11 at $1,483
+- **PSA 8**: 9 sales, newest 2026-11-05 at $1,250
+- **PSA 7**: 4 sales, newest 2026-10-28 at $650
+- **PSA 6**: 4 sales, newest 2026-11-29 at $290
+- **PSA 1**: 1 sale, newest 2026-10-28 at $255
+- **CGC 8.5**: 1 sale, newest 2026-09-21 at $299
+- **CGC 8**: 2 sales, newest 2026-11-22 at $104
+- **CGC 7**: 1 sale, newest 2026-11-29 at $70
+- **BGS 7.5**: 1 sale, newest 2026-10-15 at $211
+- **CGC 6.5**: 1 sale, newest 2026-10-29 at $169
+- **CGC 7.5**: 1 sale, newest 2026-11-05 at $399
+
+## 2008 Pokémon Bonds To the End of Time Japanese 1st Edition Raichu #27
+`raichu-japanese-bonds-to-end-of-time-1st-edition-27` · checked 2026-12-16 · -
+
+- **PSA 10**: 5 sales, newest 2026-11-05 at $197
+
+## 2008 Pokémon Bonds To the End of Time Japanese 1st Edition Snorlax #70
+`snorlax-japanese-bonds-to-end-of-time-1st-edition-70` · checked 2026-12-16 · -
+
+- **PSA 10**: 7 sales, newest 2026-12-13 at $585
+- **PSA 9**: 7 sales, newest 2026-12-10 at $90
+- **PSA 8**: 1 sale, newest 2026-11-14 at $54
+- **PSA 7**: 1 sale, newest 2026-10-21 at $91
+- **CGC 10**: 2 sales, newest 2026-12-06 at $101
+
+## 2008 Pokémon Bonds To the End of Time Japanese 1st Edition Trapinch #50
+`trapinch-japanese-bonds-to-end-of-time-1st-edition-50` · checked 2026-12-16 · -
+
+- **PSA 10**: 2 sales, newest 2026-11-03 at $100
+
+## 2008 Pokémon Bonds To the End of Time Japanese 1st Edition Vaporeon #14
+`vaporeon-japanese-bonds-to-end-of-time-1st-edition-14` · checked 2026-12-16 · -
+
+- **PSA 10**: 4 sales, newest 2026-11-29 at $254
+- **PSA 9**: 3 sales, newest 2026-12-06 at $78
+
+## 2008 Pokémon Bonds To the End of Time Japanese Holo Flygon Lv X #073
+`flygon-lv-x-japanese-bonds-to-end-of-time-holo-73` · checked 2026-12-16 · -
+
+- **PSA 10**: 1 sale, newest 2026-10-29 at $1,720
+- **PSA 9**: 1 sale, newest 2026-12-06 at $183
+- **CGC 9**: 1 sale, newest 2026-10-02 at $123
+
+## 2008 Pokémon Bonds To the End of Time Japanese Holo Flying Pikachu #090
+`flying-pikachu-japanese-bonds-to-end-of-time-holo-90` · checked 2026-12-16 · -
+
+- **PSA 10**: 1 sale, newest 2026-11-19 at $132,000
+- **PSA 9**: 1 sale, newest 2026-10-19 at $3,000
+- **PSA 7**: 1 sale, newest 2026-11-16 at $850
+- **CGC 9**: 1 sale, newest 2026-12-08 at $690
+- **CGC 7**: 1 sale, newest 2026-10-25 at $86
+
+## 2008 Pokémon Bonds To the End of Time Japanese Holo Jirachi #66
+`jirachi-japanese-bonds-to-end-of-time-holo-66` · checked 2026-12-16 · -
+
+- **PSA 10**: 2 sales, newest 2026-11-22 at $810
+- **PSA 9**: 3 sales, newest 2026-12-14 at $102
+
+## 2008 Pokémon Bonds To the End of Time Unlimited Japanese Hippowdon Lv X #56
+`hippowdon-lv-x-japanese-bonds-to-end-of-time-56` · checked 2026-12-16 · -
+
+- **PSA 10**: 1 sale, newest 2026-10-25 at $1,920
+- **PSA 9**: 2 sales, newest 2026-12-13 at $105
+
+## 2008 Pokémon Bonds To the End of Time Unlimited Japanese Munchlax #69
+`munchlax-japanese-bonds-to-end-of-time-69` · checked 2026-12-16 · -
+
+- **PSA 9**: 3 sales, newest 2026-11-14 at $103
+- **CGC 9**: 1 sale, newest 2026-10-27 at $50
+
+## 2008 Pokémon Bonds To the End of Time Unlimited Japanese Roserade Gl #7
+`roserade-gl-japanese-bonds-to-end-of-time-7` · checked 2026-12-16 · -
+
+- **PSA 10**: 2 sales, newest 2026-12-13 at $118
+
+## 2008 Pokémon Bonds To the End of Time Unlimited Japanese Snorlax #70
+`snorlax-japanese-bonds-to-end-of-time-70` · checked 2026-12-16 · -
+
+- **PSA 10**: 2 sales, newest 2026-12-06 at $1,708
+- **PSA 9**: 1 sale, newest 2026-09-20 at $312
+
+## 2008 Pokémon Cry From the Mysterious 1st Edition Japanese Mesprit Lv X #NoNum
+`mesprit-lv-x-japanese-cry-from-mysterious-1st-edition` · checked 2026-12-16 · -
+
+- **PSA 10**: 8 sales, newest 2026-12-10 at $838
+- **PSA 9**: 7 sales, newest 2026-10-30 at $200
+- **PSA 8**: 2 sales, newest 2026-10-08 at $110
+- **PSA 6**: 1 sale, newest 2026-10-04 at $61
+
+## 2008 Pokémon Cry From the Mysterious Japanese 1st Edition Gliscor #264
+`gliscor-japanese-cry-from-mysterious-1st-edition-264` · checked 2026-12-16 · -
+
+- **PSA 10**: 1 sale, newest 2026-10-03 at $200
+- **PSA 9**: 2 sales, newest 2026-10-15 at $120
+
+## 2008 Pokémon Cry From the Mysterious Japanese 1st Edition Uxie Lv X #NoNum
+`uxie-lv-x-japanese-cry-from-mysterious-1st-edition` · checked 2026-12-16 · -
+
+- **PSA 10**: 7 sales, newest 2026-12-13 at $760
+- **PSA 9**: 9 sales, newest 2026-11-24 at $114
+- **PSA 8**: 1 sale, newest 2026-10-13 at $153
+- **PSA 7**: 1 sale, newest 2026-10-08 at $120
+- **CGC 10**: 3 sales, newest 2026-10-25 at $240
+- **CGC 8.5**: 1 sale, newest 2026-11-05 at $77
+- **CGC 8**: 1 sale, newest 2026-11-01 at $86
+
+## 2008 Pokémon Cry From the Mysterious Japanese Holo 1st Edition Politoed #068
+`politoed-japanese-cry-from-mysterious-1st-edition-holo-68` · checked 2026-12-16 · -
+
+- **PSA 10**: 3 sales, newest 2026-11-19 at $432
+- **PSA 9**: 5 sales, newest 2026-12-12 at $120
+
+## 2008 Pokémon Cry From the Mysterious Japanese Holo Dragonite #180
+`dragonite-japanese-cry-from-mysterious-holo-180` · checked 2026-12-16 · -
+
+- **PSA 10**: 6 sales, newest 2026-12-13 at $2,058
+- **PSA 9**: 5 sales, newest 2026-11-14 at $400
+- **PSA 8**: 4 sales, newest 2026-12-02 at $255
+- **PSA 7**: 2 sales, newest 2026-10-06 at $154
+- **PSA 6**: 4 sales, newest 2026-12-09 at $100
+- **PSA 1**: 1 sale, newest 2026-10-14 at $200
+
+## 2008 Pokémon Cry From the Mysterious Japanese Holo Giratina #NoNum
+`giratina-japanese-cry-from-mysterious-holo` · checked 2026-12-16 · -
+
+- **PSA 10**: 5 sales, newest 2026-12-03 at $930
+- **PSA 9**: 3 sales, newest 2026-12-08 at $130
+
+## 2008 Pokémon D & P La St/Prv/Ter Champ Staff Dragonair #52
+`dragonair-d-p-staff-52` · checked 2026-12-16 · -
+
+- **PSA 10**: 1 sale, newest 2026-10-25 at $9,000
+- **PSA 8**: 1 sale, newest 2026-10-28 at $487
+- **PSA 7**: 1 sale, newest 2026-11-04 at $790
+- **CGC 9**: 1 sale, newest 2026-09-19 at $349
+
+## 2008 Pokémon Dialga Half Deck Japanese 1st Edition Infernape #4
+`infernape-japanese-dialga-half-deck-1st-edition-4` · checked 2026-12-16 · -
+
+- **PSA 9**: 3 sales, newest 2026-11-01 at $103
+- **CGC 10**: 1 sale, newest 2026-11-15 at $162
+
 ## 2008 Pokémon Diamond & Pearl Black Star Promo #DP19 Darkrai Lv.X Holo
 `darkrai-lv-x-diamond-pearl-black-star-promo-dp19-holo` · checked 2026-12-16 · https://alt.xyz/itm/03475ca0-e594-4362-bd47-be2a5e310eef/sold
 
@@ -49900,6 +50570,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 4 sales, newest 2026-12-02 at $90
 - **PSA 6.5**: 1 sale, newest 2026-10-15 at $751
 
+## 2008 Pokémon Diamond & Pearl Black Star Promo Magnezone #DP32
+`magnezone-star-promo-dp32` · checked 2026-12-16 · -
+
+- **PSA 8**: 2 sales, newest 2026-10-12 at $550
+
+## 2008 Pokémon Diamond & Pearl Black Star Promo Mime Jr. #DP22
+`mime-jr-star-promo-dp22` · checked 2026-12-16 · -
+
+- **PSA 8**: 1 sale, newest 2026-11-12 at $350
+- **PSA 7**: 2 sales, newest 2026-11-12 at $79
+
+## 2008 Pokémon Diamond & Pearl Burger King Collection Reverse Holo Chimchar #76
+`chimchar-reverse-holo-76` · checked 2026-12-16 · -
+
+- **PSA 9**: 1 sale, newest 2026-10-25 at $1,650
+- **PSA 6**: 1 sale, newest 2026-11-16 at $181
+- **CGC 10**: 1 sale, newest 2026-10-05 at $900
+- **CGC 9.5**: 1 sale, newest 2026-11-26 at $344
+
 ## 2008 Pokémon Diamond & Pearl Great Encounters Arbok #33 Reverse Holo
 `arbok-great-encounters-reverse-holo-33` · checked 2026-12-16 · https://alt.xyz/itm/ddba9f9f-09e8-4949-b3f9-79918e0c7512/sold
 
@@ -49929,6 +50618,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 3**: 1 sale, newest 2026-11-08 at $17
 - **CGC 7.5**: 1 sale, newest 2026-04-04 at $30
 
+## 2008 Pokémon Diamond & Pearl Great Encounters Burger King Collection 2009 Dialga #16
+`dialga-great-encounters-16` · checked 2026-12-16 · -
+
+- **PSA 8**: 4 sales, newest 2026-10-20 at $800
+- **PSA 7**: 3 sales, newest 2026-12-07 at $180
+- **PSA 5**: 2 sales, newest 2026-10-10 at $80
+- **PSA 1**: 1 sale, newest 2026-09-27 at $81
+- **CGC 10**: 1 sale, newest 2026-09-23 at $900
+- **CGC 8**: 1 sale, newest 2026-09-21 at $90
+
 ## 2008 Pokémon Diamond & Pearl Great Encounters Claydol #15 Holo
 `claydol-great-encounters-holo-15` · checked 2026-12-09 · https://alt.xyz/itm/ef9d7166-66e9-4c50-bd3b-0994faff0641/sold
 
@@ -49953,6 +50652,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2026-09-13 at $13
 - **CGC Authentic**: 2 sales, newest 2026-10-26 at $19
 - **CGC Pristine 10**: 1 sale, newest 2026-03-08 at $99
+
+## 2008 Pokémon Diamond & Pearl Great Encounters Cosmos Palkia #26
+`palkia-great-encounters-cosmos-26` · checked 2026-12-16 · -
+
+- **PSA 9**: 1 sale, newest 2026-09-29 at $3,500
+- **PSA 8**: 1 sale, newest 2026-12-13 at $1,500
 
 ## 2008 Pokémon Diamond & Pearl Great Encounters Darkrai #3 Holo
 `darkrai-great-encounters-holo-3` · checked 2026-12-16 · https://alt.xyz/itm/f94f3677-9903-4bcb-9411-89d6e5efa7d4/sold
@@ -50122,6 +50827,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-06-07 at $10
 - **CGC Pristine 10**: 3 sales, newest 2026-10-25 at $1,260
 
+## 2008 Pokémon Diamond & Pearl Great Encounters Prerelease-Staff Porygon2 #49
+`porygon2-great-encounters-staff-prerelease-49` · checked 2026-12-16 · -
+
+- **PSA 10**: 1 sale, newest 2026-10-09 at $6,366
+- **PSA 9**: 1 sale, newest 2026-11-04 at $500
+- **CGC 9.5**: 1 sale, newest 2026-09-18 at $325
+- **CGC 9**: 1 sale, newest 2026-10-06 at $175
+- **CGC 8.5**: 3 sales, newest 2026-11-22 at $198
+
+## 2008 Pokémon Diamond & Pearl Great Encounters Reverse Foil Cacnea #62
+`cacnea-great-encounters-reverse-holo-62` · checked 2026-12-16 · -
+
+- **CGC 10**: 2 sales, newest 2026-10-19 at $150
+
 ## 2008 Pokémon Diamond & Pearl Great Encounters Slowking #28 Reverse Holo
 `slowking-great-encounters-reverse-holo-28` · checked 2026-12-11 · https://alt.xyz/itm/d1b6fe52-5064-4ae3-ba00-035266307c3e/sold
 
@@ -50190,6 +50909,46 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6**: 3 sales, newest 2026-12-06 at $80
 - **CGC 7.5**: 2 sales, newest 2026-12-06 at $62
 
+## 2008 Pokémon Diamond & Pearl Legends Awakened Bubble Coat-Reverse Foil #129
+`bubble-coat-reverse-foil-legends-awakened-reverse-holo-129` · checked 2026-12-16 · -
+
+- **PSA 7**: 2 sales, newest 2026-10-26 at $65
+- **BGS 8.5**: 1 sale, newest 2026-10-18 at $143
+
+## 2008 Pokémon Diamond & Pearl Legends Awakened Castform (Rain Form)-Reverse Foil #49
+`castform-rain-form-reverse-foil-legends-awakened-reverse-holo-49` · checked 2026-12-16 · -
+
+- **PSA 8**: 1 sale, newest 2026-10-02 at $100
+- **CGC 9**: 1 sale, newest 2026-09-28 at $100
+
+## 2008 Pokémon Diamond & Pearl Legends Awakened Crosshatch-2010 Pokemon League Azelf #19
+`azelf-legends-awakened-holo-19` · checked 2026-12-16 · -
+
+- **PSA 10**: 1 sale, newest 2026-10-25 at $1,804
+- **PSA 9**: 3 sales, newest 2026-10-19 at $136
+- **CGC 10**: 3 sales, newest 2026-11-22 at $70
+
+## 2008 Pokémon Diamond & Pearl Legends Awakened Deoxys #24
+`deoxys-legends-awakened-24` · checked 2026-12-16 · -
+
+- **PSA 10**: 1 sale, newest 2026-12-07 at $560
+- **CGC 9**: 2 sales, newest 2026-11-15 at $55
+
+## 2008 Pokémon Diamond & Pearl Legends Awakened Deoxys-Reverse #1
+`deoxys-reverse-legends-awakened-reverse-holo-1` · checked 2026-12-16 · -
+
+- **CGC 8.5**: 3 sales, newest 2026-12-14 at $210
+- **CGC 8**: 4 sales, newest 2026-11-10 at $250
+- **BGS 9**: 1 sale, newest 2026-10-18 at $530
+- **BGS 8.5**: 2 sales, newest 2026-11-01 at $150
+
+## 2008 Pokémon Diamond & Pearl Legends Awakened Deoxys-Reverse #26
+`deoxys-reverse-legends-awakened-reverse-holo-26` · checked 2026-12-16 · -
+
+- **PSA 9**: 2 sales, newest 2026-11-29 at $1,410
+- **CGC 10**: 2 sales, newest 2026-12-02 at $1,225
+- **CGC 9**: 5 sales, newest 2026-11-15 at $135
+
 ## 2008 Pokémon Diamond & Pearl Legends Awakened Dragonite #2 Holo
 `dragonite-legends-awakened-2-holo` · checked 2026-12-16 · https://alt.xyz/itm/559e9ac6-4e9a-4017-b5de-6f7adca9e06a/sold
 
@@ -50257,6 +51016,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-03-16 at $225
 - **CGC 8.5**: 2 sales, newest 2026-02-09 at $175
 
+## 2008 Pokémon Diamond & Pearl Legends Awakened Holo Cosmos Heatran #30
+`heatran-legends-awakened-cosmos-holo-30` · checked 2026-12-16 · -
+
+- **PSA 9**: 2 sales, newest 2026-11-13 at $1,495
+
+## 2008 Pokémon Diamond & Pearl Legends Awakened Mamoswine #9
+`mamoswine-legends-awakened-9` · checked 2026-12-16 · -
+
+- **PSA 8**: 3 sales, newest 2026-10-17 at $150
+- **CGC 9**: 1 sale, newest 2026-12-01 at $58
+
 ## 2008 Pokémon Diamond & Pearl Legends Awakened Mewtwo Lv.X #144 Holo
 `mewtwo-lv-x-legends-awakened-144-holo` · checked 2026-12-16 · https://alt.xyz/itm/38e8a160-ebbf-41da-8c34-0a80cb6ec6b9/sold
 
@@ -50281,6 +51051,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 3**: 2 sales, newest 2026-10-16 at $159
 - **CGC 4.5**: 1 sale, newest 2026-08-30 at $62
 - **CGC 7.5**: 1 sale, newest 2026-12-13 at $228
+
+## 2008 Pokémon Diamond & Pearl Legends Awakened National Championships Dragonite #2
+`dragonite-legends-awakened-2` · checked 2026-12-16 · -
+
+- **PSA 9**: 1 sale, newest 2026-12-06 at $560
+- **PSA 8**: 3 sales, newest 2026-10-12 at $400
+- **PSA 7**: 3 sales, newest 2026-11-07 at $251
+- **PSA 6**: 1 sale, newest 2026-11-29 at $168
+
+## 2008 Pokémon Diamond & Pearl Legends Awakened Politoed #12
+`politoed-legends-awakened-12` · checked 2026-12-16 · -
+
+- **PSA 9**: 2 sales, newest 2026-10-27 at $800
+- **PSA 8**: 2 sales, newest 2026-11-01 at $310
+- **PSA 7**: 1 sale, newest 2026-11-05 at $200
+- **PSA 6**: 1 sale, newest 2026-10-05 at $150
+- **PSA 1**: 1 sale, newest 2026-11-17 at $60
+- **CGC 10**: 1 sale, newest 2026-09-18 at $399
+- **BGS 9**: 1 sale, newest 2026-11-03 at $200
+- **CGC 6.5**: 1 sale, newest 2026-10-16 at $100
 
 ## 2008 Pokémon Diamond & Pearl Legends Awakened Prerelease Staff #130 Buck's Training
 `buck-s-training-legends-awakened-prerelease-staff-130` · checked 2026-12-11 · https://alt.xyz/itm/c77d4dc6-8bba-420f-baac-234bd1f69c3c/sold
@@ -50484,6 +51274,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 7.5**: 2 sales, newest 2026-11-26 at $180
 - **CGC 5**: 2 sales, newest 2026-04-16 at $90
 
+## 2008 Pokémon Diamond & Pearl Majestic Dawn Prerelease-Staff Mothim #42
+`mothim-majestic-dawn-staff-prerelease-42` · checked 2026-12-16 · -
+
+- **PSA 9**: 5 sales, newest 2026-10-13 at $355
+- **PSA 8**: 2 sales, newest 2026-12-13 at $180
+- **CGC 8.5**: 1 sale, newest 2026-12-09 at $75
+- **CGC 6**: 1 sale, newest 2026-09-22 at $140
+- **PSA 8.5**: 1 sale, newest 2026-10-21 at $98
+
 ## 2008 Pokémon Diamond & Pearl Stormfront Charizard #103 Holo
 `charizard-stormfront-103-holo` · checked 2026-12-09 · https://alt.xyz/itm/c6276bbb-eb71-4339-900a-7a39d841282f/sold
 
@@ -50543,6 +51342,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-11-15 at $67
 - **SGC 7**: 1 sale, newest 2026-02-28 at $51
 - **SGC 8**: 1 sale, newest 2026-01-16 at $67
+
+## 2008 Pokémon Diamond & Pearl Stormfront Cosmos Gyarados #19
+`gyarados-stormfront-cosmos-19` · checked 2026-12-16 · -
+
+- **PSA 8**: 3 sales, newest 2026-11-02 at $367
+- **PSA 7**: 1 sale, newest 2026-11-01 at $150
+- **PSA 5**: 1 sale, newest 2026-12-02 at $66
+- **CGC 7.5**: 3 sales, newest 2026-10-22 at $73
 
 ## 2008 Pokémon Diamond & Pearl Stormfront Dusknoir Lv.X Holo #96
 `dusknoir-lv-x-stormfront-96-holo` · checked 2026-12-10 · https://alt.xyz/itm/34495be1-27bb-4a04-a6c5-fb7cef5b1578/sold
@@ -50610,6 +51417,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 2 sales, newest 2026-11-08 at $113
 - **PSA 8.5**: 1 sale, newest 2026-06-15 at $305
 
+## 2008 Pokémon Diamond & Pearl Stormfront Magnezone #6
+`magnezone-stormfront-6` · checked 2026-12-16 · -
+
+- **PSA 10**: 1 sale, newest 2026-10-26 at $5,350
+- **PSA 9**: 1 sale, newest 2026-11-01 at $223
+- **PSA 8**: 1 sale, newest 2026-12-11 at $50
+- **CGC 9**: 1 sale, newest 2026-11-14 at $60
+
+## 2008 Pokémon Diamond & Pearl Stormfront Prerelease-Staff Piloswine #46
+`piloswine-stormfront-staff-prerelease-46` · checked 2026-12-16 · -
+
+- **PSA 8**: 2 sales, newest 2026-10-09 at $100
+
 ## 2008 Pokémon Diamond & Pearl Stormfront Raichu Lv.X #99 Holo
 `raichu-lv-x-stormfront-holo-99` · checked 2026-12-16 · https://alt.xyz/itm/9ae2335f-ba28-41d4-9f9f-5488d6d54cf1/sold
 
@@ -50655,6 +51475,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-03-07 at $45
 - **CGC Authentic**: 2 sales, newest 2026-11-01 at $86
 
+## 2008 Pokémon Diamond & Pearl Stormfront Reverse Foil Gyarados #19
+`gyarados-stormfront-reverse-holo-19` · checked 2026-12-16 · -
+
+- **PSA 8**: 3 sales, newest 2026-12-04 at $305
+- **PSA 7**: 1 sale, newest 2026-10-07 at $254
+- **PSA 6**: 3 sales, newest 2026-12-07 at $91
+- **PSA 5**: 1 sale, newest 2026-10-13 at $140
+- **CGC 9.5**: 1 sale, newest 2026-10-14 at $650
+- **CGC 8.5**: 1 sale, newest 2026-10-25 at $399
+- **BGS 6.5**: 1 sale, newest 2026-12-04 at $56
+
+## 2008 Pokémon Diamond & Pearl Stormfront Reverse Scyther #49
+`scyther-stormfront-reverse-holo-49` · checked 2026-12-16 · -
+
+- **PSA 9**: 2 sales, newest 2026-10-13 at $800
+- **PSA 8**: 1 sale, newest 2026-10-10 at $295
+- **CGC 9**: 1 sale, newest 2026-09-24 at $100
+- **CGC 8.5**: 1 sale, newest 2026-10-18 at $123
+
 ## 2008 Pokémon Diamond & Pearl Stormfront Sableye #48 Reverse Holo
 `sableye-stormfront-reverse-holo-48` · checked 2026-12-11 · https://alt.xyz/itm/02450b0b-4c52-40a7-8b93-a901049c163e/sold
 
@@ -50693,10 +51532,2591 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-09-13 at $31
 - **CGC Authentic**: 3 sales, newest 2026-11-01 at $56
 
+## 2008 Pokémon Diamond and Pearl Black Star Promo Holo Dialga Lv X #DP17
+`dialga-lv-x-star-promo-holo-dp17` · checked 2026-12-16 · -
+
+- **PSA 10**: 1 sale, newest 2026-10-29 at $72,830
+- **PSA 9**: 6 sales, newest 2026-11-08 at $3,050
+- **PSA 8**: 16 sales, newest 2026-12-10 at $650
+- **PSA 7**: 6 sales, newest 2026-12-13 at $300
+- **PSA 6**: 9 sales, newest 2026-12-09 at $128
+- **PSA 5**: 4 sales, newest 2026-10-09 at $400
+- **PSA 4**: 1 sale, newest 2026-09-28 at $65
+- **PSA 3**: 1 sale, newest 2026-10-18 at $76
+- **PSA 2**: 1 sale, newest 2026-11-10 at $63
+- **PSA 1**: 1 sale, newest 2026-10-30 at $250
+- **CGC 9**: 1 sale, newest 2026-12-03 at $610
+- **CGC 8.5**: 2 sales, newest 2026-10-22 at $699
+- **CGC 8**: 6 sales, newest 2026-12-06 at $198
+- **CGC 7**: 1 sale, newest 2026-10-18 at $168
+- **BGS 8.5**: 1 sale, newest 2026-10-17 at $1,400
+- **BGS 8**: 1 sale, newest 2026-11-18 at $324
+- **BGS 7.5**: 1 sale, newest 2026-10-11 at $435
+- **CGC 3.5**: 1 sale, newest 2026-10-27 at $69
+- **CGC 5**: 1 sale, newest 2026-10-09 at $69
+- **CGC 6**: 1 sale, newest 2026-12-10 at $89
+
+## 2008 Pokémon Diamond and Pearl Black Star Promo Holo Heatran Lv X #DP31
+`heatran-lv-x-star-promo-holo-dp31` · checked 2026-12-16 · -
+
+- **PSA 7**: 3 sales, newest 2026-11-24 at $250
+- **PSA 6**: 3 sales, newest 2026-11-15 at $65
+- **PSA 5**: 2 sales, newest 2026-11-23 at $80
+- **PSA 1**: 3 sales, newest 2026-10-25 at $100
+- **CGC 8.5**: 1 sale, newest 2026-11-23 at $113
+- **CGC 8**: 2 sales, newest 2026-10-22 at $250
+
+## 2008 Pokémon Diamond and Pearl Black Star Promo Holo Palkia Lv X #DP18
+`palkia-lv-x-star-promo-holo-dp18` · checked 2026-12-16 · -
+
+- **PSA 10**: 1 sale, newest 2026-11-19 at $50,400
+- **PSA 9**: 10 sales, newest 2026-12-13 at $2,040
+- **PSA 8**: 16 sales, newest 2026-12-14 at $550
+- **PSA 7**: 6 sales, newest 2026-12-07 at $215
+- **PSA 6**: 8 sales, newest 2026-12-01 at $272
+- **PSA 5**: 5 sales, newest 2026-12-12 at $117
+- **PSA 4**: 1 sale, newest 2026-12-03 at $73
+- **PSA 1**: 3 sales, newest 2026-12-13 at $59
+- **CGC 9**: 1 sale, newest 2026-09-21 at $850
+- **CGC 8.5**: 1 sale, newest 2026-10-08 at $300
+- **CGC 8**: 1 sale, newest 2026-11-18 at $510
+- **CGC 7**: 2 sales, newest 2026-12-10 at $167
+- **BGS 8**: 1 sale, newest 2026-10-10 at $1,150
+- **CGC 4.5**: 1 sale, newest 2026-10-09 at $50
+- **CGC 5**: 1 sale, newest 2026-11-08 at $56
+- **CGC 5.5**: 2 sales, newest 2026-12-01 at $63
+
+## 2008 Pokémon Diamond and Pearl Black Star Promo Holo Premium Box Dialga #DP26
+`dialga-star-promo-holo-dp26` · checked 2026-12-16 · -
+
+- **PSA 9**: 6 sales, newest 2026-12-08 at $1,100
+- **PSA 8**: 3 sales, newest 2026-10-05 at $680
+- **PSA 6**: 1 sale, newest 2026-09-21 at $100
+- **PSA 5**: 2 sales, newest 2026-10-12 at $63
+- **CGC 6.5**: 1 sale, newest 2026-10-12 at $65
+
+## 2008 Pokémon Diamond and Pearl Black Star Promo Holo Regigigas Lv X #DP30
+`regigigas-lv-x-star-promo-holo-dp30` · checked 2026-12-16 · -
+
+- **PSA 9**: 6 sales, newest 2026-12-06 at $2,500
+- **PSA 8**: 3 sales, newest 2026-11-22 at $377
+- **PSA 7**: 11 sales, newest 2026-11-28 at $273
+- **PSA 6**: 4 sales, newest 2026-11-15 at $100
+- **PSA 5**: 2 sales, newest 2026-12-09 at $70
+- **PSA 1**: 1 sale, newest 2026-09-20 at $116
+- **CGC 9**: 1 sale, newest 2026-11-29 at $288
+- **CGC 8.5**: 1 sale, newest 2026-11-23 at $123
+- **CGC 8**: 1 sale, newest 2026-12-06 at $126
+- **CGC 6**: 1 sale, newest 2026-11-08 at $66
+- **CGC 7.5**: 1 sale, newest 2026-10-18 at $150
+
+## 2008 Pokémon Diamond and Pearl Black Star Promo Holo Rhyperior Lv X #DP29
+`rhyperior-lv-x-star-promo-holo-dp29` · checked 2026-12-16 · -
+
+- **PSA 7**: 8 sales, newest 2026-11-15 at $150
+- **PSA 6**: 2 sales, newest 2026-11-21 at $79
+- **PSA 5**: 4 sales, newest 2026-12-02 at $55
+- **PSA 2**: 1 sale, newest 2026-10-03 at $55
+- **CGC 9**: 2 sales, newest 2026-11-23 at $305
+- **CGC 8**: 2 sales, newest 2026-12-03 at $105
+- **CGC 7**: 1 sale, newest 2026-11-08 at $77
+- **BGS 8.5**: 1 sale, newest 2026-11-11 at $129
+
+## 2008 Pokémon Diamond and Pearl Black Star Promo Raichu #DP21
+`raichu-star-promo-dp21` · checked 2026-12-16 · -
+
+- **PSA 8**: 2 sales, newest 2026-10-25 at $295
+- **PSA 7**: 1 sale, newest 2026-10-25 at $305
+- **PSA 5**: 1 sale, newest 2026-10-09 at $63
+
+## 2008 Pokémon Diamond and Pearl Black Star Promo World '08 Staff Tropical Wind #DP25
+`tropical-wind-star-promo-staff-dp25` · checked 2026-12-16 · -
+
+- **PSA 10**: 1 sale, newest 2026-11-05 at $8,340
+- **PSA 9**: 1 sale, newest 2026-10-28 at $2,500
+- **PSA 8**: 2 sales, newest 2026-11-29 at $1,110
+- **CGC 9**: 1 sale, newest 2026-12-13 at $519
+- **CGC 8.5**: 3 sales, newest 2026-12-13 at $805
+- **CGC 7**: 1 sale, newest 2026-12-11 at $345
+
+## 2008 Pokémon Diamond and Pearl Black Star Promos Countdown Calendar Holo Pikachu #DP16
+`pikachu-star-promo-holo-dp16` · checked 2026-12-16 · -
+
+- **PSA 7**: 4 sales, newest 2026-12-14 at $4,750
+- **PSA 6**: 1 sale, newest 2026-09-25 at $615
+- **PSA 4**: 1 sale, newest 2026-09-22 at $499
+- **CGC 7**: 1 sale, newest 2026-09-30 at $600
+- **CGC 7.5**: 1 sale, newest 2026-12-14 at $900
+
+## 2008 Pokémon Diamond and Pearl Black Star Promos Top 32 World 08 Tropical Wind #DP25
+`tropical-wind-star-promo-dp25` · checked 2026-12-16 · -
+
+- **PSA 7**: 1 sale, newest 2026-11-05 at $226
+- **CGC 9**: 2 sales, newest 2026-10-16 at $1,000
+- **CGC 8**: 5 sales, newest 2026-12-11 at $504
+- **CGC 6.5**: 1 sale, newest 2026-11-28 at $560
+
+## 2008 Pokémon Diamond and Pearl Burger King Collection Reverse Holo Pachirisu #35
+`pachirisu-burger-king-collection-reverse-holo-35` · checked 2026-12-16 · -
+
+- **PSA 8**: 1 sale, newest 2026-12-12 at $217
+- **PSA 1**: 1 sale, newest 2026-12-06 at $77
+- **CGC 8**: 1 sale, newest 2026-10-02 at $80
+
+## 2008 Pokémon Diamond and Pearl Burger King Collection Reverse Holo Piplup #93
+`piplup-burger-king-collection-reverse-holo-93` · checked 2026-12-16 · -
+
+- **PSA 9**: 2 sales, newest 2026-12-10 at $3,960
+- **PSA 8**: 1 sale, newest 2026-09-21 at $210
+- **PSA 5**: 1 sale, newest 2026-09-30 at $100
+- **CGC 9**: 2 sales, newest 2026-11-26 at $292
+
+## 2008 Pokémon Diamond and Pearl Competitive Half Deck Japanese 1st Edition Holo Gallade 4 Lv X #009
+`gallade-4-lv-x-japanese-competitive-half-deck-1st-edition-holo-9` · checked 2026-12-16 · -
+
+- **PSA 10**: 15 sales, newest 2026-12-12 at $455
+- **PSA 9**: 15 sales, newest 2026-12-04 at $128
+- **PSA 8**: 1 sale, newest 2026-10-15 at $110
+- **PSA 7**: 1 sale, newest 2026-10-18 at $100
+- **CGC 10**: 2 sales, newest 2026-11-01 at $144
+- **CGC 8.5**: 1 sale, newest 2026-10-13 at $100
+- **CGC 7.5**: 1 sale, newest 2026-10-12 at $50
+
+## 2008 Pokémon Diamond and Pearl Cry From the Mysterious Japanese 1st Edition Giratina #526
+`giratina-japanese-cry-from-mysterious-1st-edition-526` · checked 2026-12-16 · -
+
+- **PSA 10**: 6 sales, newest 2026-12-09 at $728
+- **PSA 9**: 3 sales, newest 2026-12-06 at $165
+- **PSA 8**: 2 sales, newest 2026-12-01 at $61
+- **PSA 2**: 1 sale, newest 2026-10-24 at $56
+
+## 2008 Pokémon Diamond and Pearl Cry From the Mysterious Japanese 1st Edition Heatran #524
+`heatran-japanese-cry-from-mysterious-1st-edition-524` · checked 2026-12-16 · -
+
+- **PSA 10**: 1 sale, newest 2026-09-20 at $148
+- **PSA 9**: 1 sale, newest 2026-10-05 at $58
+
+## 2008 Pokémon Diamond and Pearl Cry From the Mysterious Japanese 1st Edition Holo Rhyperior Lv X
+`rhyperior-lv-x-japanese-cry-from-mysterious-1st-edition-holo` · checked 2026-12-16 · -
+
+- **PSA 10**: 11 sales, newest 2026-10-23 at $730
+- **PSA 9**: 10 sales, newest 2026-12-06 at $99
+- **PSA 8**: 2 sales, newest 2026-10-08 at $75
+- **CGC 10**: 1 sale, newest 2026-11-25 at $209
+- **BGS 8**: 1 sale, newest 2026-11-27 at $65
+
+## 2008 Pokémon Diamond and Pearl Cry From the Mysterious Japanese 1st Edition Holo Spiritomb #501
+`spiritomb-japanese-cry-from-mysterious-1st-edition-holo-501` · checked 2026-12-16 · -
+
+- **PSA 10**: 2 sales, newest 2026-10-17 at $477
+
+## 2008 Pokémon Diamond and Pearl Cry From the Mysterious Japanese Holo Mesprit Lv X
+`mesprit-lv-x-japanese-cry-from-mysterious-holo` · checked 2026-12-16 · -
+
+- **PSA 10**: 2 sales, newest 2026-11-19 at $937
+- **PSA 9**: 1 sale, newest 2026-09-20 at $71
+- **PSA 8**: 1 sale, newest 2026-12-13 at $152
+
+## 2008 Pokémon Diamond and Pearl Cry From the Mysterious Japanese Holo Politoed #NoNum
+`politoed-japanese-cry-from-mysterious-holo` · checked 2026-12-16 · -
+
+- **PSA 10**: 1 sale, newest 2026-11-29 at $504
+- **PSA 9**: 2 sales, newest 2026-11-05 at $81
+
+## 2008 Pokémon Diamond and Pearl Cry From the Mysterious Japanese Holo Rayquaza #442
+`rayquaza-japanese-cry-from-mysterious-holo-442` · checked 2026-12-16 · -
+
+- **PSA 10**: 16 sales, newest 2026-12-12 at $2,150
+- **PSA 9**: 8 sales, newest 2026-11-22 at $450
+- **PSA 8**: 3 sales, newest 2026-11-29 at $290
+- **PSA 7**: 1 sale, newest 2026-10-05 at $199
+- **PSA 6**: 2 sales, newest 2026-10-24 at $85
+- **PSA 2**: 3 sales, newest 2026-12-12 at $71
+- **PSA 1**: 2 sales, newest 2026-10-25 at $125
+- **CGC 9**: 1 sale, newest 2026-11-19 at $326
+- **CGC 8.5**: 1 sale, newest 2026-11-22 at $77
+- **BGS 10**: 1 sale, newest 2026-10-29 at $3,262
+- **BGS 9**: 1 sale, newest 2026-11-17 at $245
+- **BGS 8**: 1 sale, newest 2026-12-06 at $163
+- **CGC 6.5**: 1 sale, newest 2026-11-23 at $72
+
+## 2008 Pokémon Diamond and Pearl Great Encounters Holo Cresselia #2
+`cresselia-great-encounters-holo-2` · checked 2026-12-16 · -
+
+- **PSA 10**: 15 sales, newest 2026-12-01 at $5,180
+- **PSA 9**: 16 sales, newest 2026-12-06 at $351
+- **PSA 8**: 5 sales, newest 2026-10-13 at $610
+- **PSA 7**: 3 sales, newest 2026-12-12 at $62
+- **CGC 10**: 1 sale, newest 2026-11-04 at $2,925
+- **CGC 9**: 3 sales, newest 2026-12-06 at $113
+- **CGC 8.5**: 2 sales, newest 2026-10-21 at $99
+- **CGC 8**: 1 sale, newest 2026-11-16 at $76
+- **BGS 8.5**: 1 sale, newest 2026-11-19 at $114
+
+## 2008 Pokémon Diamond and Pearl Great Encounters Holo Cresselia Lv X #103
+`cresselia-lv-x-great-encounters-holo-103` · checked 2026-12-16 · -
+
+- **PSA 10**: 11 sales, newest 2026-12-06 at $7,500
+- **PSA 9**: 13 sales, newest 2026-12-08 at $450
+- **PSA 8**: 8 sales, newest 2026-11-15 at $335
+- **PSA 7**: 5 sales, newest 2026-11-21 at $330
+- **PSA 6**: 2 sales, newest 2026-11-04 at $143
+- **PSA 5**: 2 sales, newest 2026-11-26 at $110
+- **PSA 4**: 1 sale, newest 2026-10-28 at $74
+- **CGC 8.5**: 2 sales, newest 2026-11-29 at $204
+- **CGC 8**: 2 sales, newest 2026-11-04 at $200
+- **BGS 9**: 1 sale, newest 2026-11-29 at $258
+- **BGS 7**: 1 sale, newest 2026-09-18 at $80
+
+## 2008 Pokémon Diamond and Pearl Great Encounters Holo Darkrai #4
+`darkrai-great-encounters-holo-4` · checked 2026-12-16 · -
+
+- **PSA 10**: 14 sales, newest 2026-12-07 at $3,999
+- **PSA 9**: 15 sales, newest 2026-12-09 at $483
+- **PSA 8**: 8 sales, newest 2026-12-13 at $129
+- **PSA 7**: 1 sale, newest 2026-10-04 at $56
+- **PSA 6**: 3 sales, newest 2026-11-01 at $130
+- **PSA 1**: 2 sales, newest 2026-11-16 at $159
+- **CGC 9**: 2 sales, newest 2026-12-08 at $225
+- **CGC 8.5**: 1 sale, newest 2026-10-05 at $82
+- **BGS 9**: 1 sale, newest 2026-11-26 at $190
+
+## 2008 Pokémon Diamond and Pearl Great Encounters Holo Pachirisu #5
+`pachirisu-great-encounters-holo-5` · checked 2026-12-16 · -
+
+- **PSA 10**: 5 sales, newest 2026-11-19 at $3,049
+- **PSA 9**: 6 sales, newest 2026-11-15 at $276
+- **PSA 8**: 2 sales, newest 2026-11-02 at $260
+- **CGC 10**: 2 sales, newest 2026-12-13 at $156
+
+## 2008 Pokémon Diamond and Pearl Great Encounters Holo Rotom #7
+`rotom-great-encounters-holo-7` · checked 2026-12-16 · -
+
+- **PSA 10**: 12 sales, newest 2026-12-03 at $2,100
+- **PSA 9**: 5 sales, newest 2026-11-03 at $360
+- **PSA 8**: 1 sale, newest 2026-11-05 at $51
+- **CGC 10**: 2 sales, newest 2026-11-16 at $150
+- **CGC 9.5**: 1 sale, newest 2026-11-22 at $65
+- **CGC 9**: 1 sale, newest 2026-10-14 at $90
+
+## 2008 Pokémon Diamond and Pearl Great Encounters Holo Sceptile #8
+`sceptile-great-encounters-holo-8` · checked 2026-12-16 · -
+
+- **PSA 10**: 12 sales, newest 2026-11-15 at $2,760
+- **PSA 9**: 6 sales, newest 2026-12-12 at $202
+- **PSA 8**: 1 sale, newest 2026-11-12 at $70
+- **PSA 7**: 3 sales, newest 2026-11-12 at $113
+- **PSA 6**: 2 sales, newest 2026-10-17 at $70
+- **CGC 10**: 1 sale, newest 2026-11-22 at $310
+- **CGC 9.5**: 1 sale, newest 2026-12-11 at $135
+- **CGC 7**: 1 sale, newest 2026-11-02 at $71
+
+## 2008 Pokémon Diamond and Pearl Great Encounters Holo Togekiss #11
+`togekiss-great-encounters-holo-11` · checked 2026-12-16 · -
+
+- **PSA 10**: 7 sales, newest 2026-11-22 at $4,080
+- **PSA 9**: 5 sales, newest 2026-10-25 at $432
+- **PSA 8**: 1 sale, newest 2026-11-06 at $81
+- **PSA 7**: 2 sales, newest 2026-10-09 at $79
+- **CGC 8.5**: 1 sale, newest 2026-12-11 at $70
+
+## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Foil Combusken #35
+`combusken-great-encounters-reverse-holo-35` · checked 2026-12-16 · -
+
+- **PSA 10**: 2 sales, newest 2026-10-29 at $5,360
+- **CGC 10**: 2 sales, newest 2026-12-03 at $163
+
+## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Altaria #12
+`altaria-great-encounters-reverse-holo-12` · checked 2026-12-16 · -
+
+- **CGC 10**: 4 sales, newest 2026-10-28 at $191
+
+## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Baltoy #60
+`baltoy-great-encounters-reverse-holo-60` · checked 2026-12-16 · -
+
+- **PSA 9**: 1 sale, newest 2026-10-29 at $136
+- **CGC 10**: 1 sale, newest 2026-10-02 at $115
+
+## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Beedrill #13
+`beedrill-great-encounters-reverse-holo-13` · checked 2026-12-16 · -
+
+- **PSA 10**: 2 sales, newest 2026-12-03 at $2,460
+- **PSA 9**: 1 sale, newest 2026-09-24 at $120
+- **PSA 5**: 1 sale, newest 2026-10-29 at $53
+- **CGC 10**: 1 sale, newest 2026-09-30 at $106
+
+## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Blaziken #1
+`blaziken-great-encounters-reverse-holo-1` · checked 2026-12-16 · -
+
+- **PSA 10**: 3 sales, newest 2026-11-15 at $13,200
+- **PSA 9**: 2 sales, newest 2026-10-08 at $725
+- **PSA 8**: 1 sale, newest 2026-12-06 at $132
+
+## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Butterfree #14
+`butterfree-great-encounters-reverse-holo-14` · checked 2026-12-16 · -
+
+- **PSA 10**: 2 sales, newest 2026-11-22 at $2,400
+- **PSA 9**: 1 sale, newest 2026-09-24 at $200
+- **CGC 8.5**: 1 sale, newest 2026-11-30 at $100
+
+## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Cacturne #34
+`cacturne-great-encounters-reverse-holo-34` · checked 2026-12-16 · -
+
+- **PSA 10**: 2 sales, newest 2026-11-22 at $1,740
+- **PSA 9**: 1 sale, newest 2026-10-29 at $255
+- **CGC 10**: 2 sales, newest 2026-10-30 at $95
+
+## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Clamperl #64
+`clamperl-great-encounters-reverse-holo-64` · checked 2026-12-16 · -
+
+- **PSA 10**: 1 sale, newest 2026-10-04 at $2,000
+- **CGC 10**: 2 sales, newest 2026-11-11 at $85
+
+## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Cresselia #2
+`cresselia-great-encounters-reverse-holo-2` · checked 2026-12-16 · -
+
+- **PSA 8**: 2 sales, newest 2026-11-29 at $108
+- **CGC 10**: 1 sale, newest 2026-09-27 at $336
+- **CGC 9**: 1 sale, newest 2026-11-11 at $320
+
+## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Darkrai #3
+`darkrai-great-encounters-reverse-holo-3` · checked 2026-12-16 · -
+
+- **PSA 10**: 3 sales, newest 2026-11-12 at $3,138
+- **PSA 9**: 2 sales, newest 2026-10-26 at $887
+- **PSA 8**: 1 sale, newest 2026-09-26 at $80
+- **CGC 10**: 1 sale, newest 2026-09-30 at $599
+- **CGC 9**: 2 sales, newest 2026-12-13 at $101
+
+## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Darkrai #4
+`darkrai-great-encounters-reverse-holo-4` · checked 2026-12-16 · -
+
+- **PSA 10**: 5 sales, newest 2026-12-07 at $2,500
+- **PSA 9**: 1 sale, newest 2026-10-31 at $455
+- **CGC 10**: 3 sales, newest 2026-10-18 at $2,010
+
+## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Drowzee #65
+`drowzee-great-encounters-reverse-holo-65` · checked 2026-12-16 · -
+
+- **CGC 10**: 2 sales, newest 2026-11-09 at $150
+
+## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Exploud #17
+`exploud-great-encounters-reverse-holo-17` · checked 2026-12-16 · -
+
+- **PSA 10**: 1 sale, newest 2026-10-16 at $2,000
+- **PSA 9**: 3 sales, newest 2026-11-15 at $204
+
+## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Floatzel #37
+`floatzel-great-encounters-reverse-holo-37` · checked 2026-12-16 · -
+
+- **PSA 10**: 1 sale, newest 2026-09-20 at $2,880
+- **PSA 8**: 1 sale, newest 2026-11-15 at $60
+- **CGC 10**: 2 sales, newest 2026-12-09 at $300
+- **CGC 9**: 1 sale, newest 2026-11-07 at $90
+
+## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Grovyle #40
+`grovyle-great-encounters-reverse-holo-40` · checked 2026-12-16 · -
+
+- **PSA 8**: 1 sale, newest 2026-11-15 at $53
+- **CGC 10**: 1 sale, newest 2026-12-03 at $148
+
+## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Houndour #69
+`houndour-great-encounters-reverse-holo-69` · checked 2026-12-16 · -
+
+- **PSA 9**: 1 sale, newest 2026-12-11 at $180
+- **CGC 10**: 1 sale, newest 2026-10-13 at $127
+- **CGC 9**: 1 sale, newest 2026-12-06 at $52
+
+## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Hypno #19
+`hypno-great-encounters-reverse-holo-19` · checked 2026-12-16 · -
+
+- **PSA 10**: 1 sale, newest 2026-10-25 at $3,120
+- **PSA 9**: 2 sales, newest 2026-10-24 at $500
+- **PSA 8**: 1 sale, newest 2026-12-11 at $125
+- **CGC 9**: 1 sale, newest 2026-10-31 at $219
+
+## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Jigglypuff #72
+`jigglypuff-great-encounters-reverse-holo-72` · checked 2026-12-16 · -
+
+- **PSA 10**: 3 sales, newest 2026-12-13 at $16,800
+- **PSA 9**: 2 sales, newest 2026-11-15 at $700
+- **CGC 10**: 1 sale, newest 2026-09-24 at $250
+
+## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Kakuna #73
+`kakuna-great-encounters-reverse-holo-73` · checked 2026-12-16 · -
+
+- **PSA 10**: 1 sale, newest 2026-09-28 at $641
+- **PSA 9**: 2 sales, newest 2026-10-29 at $159
+- **CGC 10**: 2 sales, newest 2026-10-13 at $60
+
+## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Kingler #20
+`kingler-great-encounters-reverse-holo-20` · checked 2026-12-16 · -
+
+- **PSA 10**: 2 sales, newest 2026-10-18 at $1,331
+
+## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Lapras #21
+`lapras-great-encounters-reverse-holo-21` · checked 2026-12-16 · -
+
+- **PSA 10**: 2 sales, newest 2026-11-22 at $4,560
+- **CGC 8.5**: 1 sale, newest 2026-12-06 at $98
+- **CGC 8**: 2 sales, newest 2026-11-25 at $56
+
+## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Latias #22
+`latias-great-encounters-reverse-holo-22` · checked 2026-12-16 · -
+
+- **PSA 10**: 1 sale, newest 2026-10-29 at $5,340
+- **PSA 9**: 2 sales, newest 2026-10-11 at $1,175
+- **PSA 8**: 1 sale, newest 2026-09-29 at $169
+- **PSA 7**: 1 sale, newest 2026-11-04 at $76
+
+## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Leftovers #99
+`leftovers-great-encounters-reverse-holo-99` · checked 2026-12-16 · -
+
+- **PSA 10**: 1 sale, newest 2026-10-25 at $1,710
+- **PSA 7**: 1 sale, newest 2026-10-29 at $100
+
+## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Lunatone #76
+`lunatone-great-encounters-reverse-holo-76` · checked 2026-12-16 · -
+
+- **PSA 8**: 1 sale, newest 2026-10-29 at $153
+- **CGC 10**: 1 sale, newest 2026-11-08 at $100
+
+## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Magcargo #45
+`magcargo-great-encounters-reverse-holo-45` · checked 2026-12-16 · -
+
+- **PSA 9**: 1 sale, newest 2026-10-29 at $330
+- **PSA 8**: 1 sale, newest 2026-11-15 at $58
+- **CGC 10**: 3 sales, newest 2026-12-13 at $106
+
+## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Mankey #79
+`mankey-great-encounters-reverse-holo-79` · checked 2026-12-16 · -
+
+- **PSA 9**: 1 sale, newest 2026-09-29 at $150
+- **CGC 10**: 1 sale, newest 2026-10-12 at $80
+
+## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Marshtomp #46
+`marshtomp-great-encounters-reverse-holo-46` · checked 2026-12-16 · -
+
+- **PSA 9**: 1 sale, newest 2026-10-29 at $510
+- **PSA 8**: 1 sale, newest 2026-10-18 at $174
+- **CGC 10**: 2 sales, newest 2026-10-20 at $424
+
+## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Mawile #24
+`mawile-great-encounters-reverse-holo-24` · checked 2026-12-16 · -
+
+- **PSA 10**: 2 sales, newest 2026-10-16 at $3,000
+- **CGC 10**: 2 sales, newest 2026-11-05 at $190
+
+## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Milotic #25
+`milotic-great-encounters-reverse-holo-25` · checked 2026-12-16 · -
+
+- **PSA 10**: 3 sales, newest 2026-09-29 at $8,250
+- **PSA 9**: 2 sales, newest 2026-10-20 at $1,300
+- **PSA 8**: 3 sales, newest 2026-10-29 at $400
+- **PSA 7**: 1 sale, newest 2026-09-21 at $60
+- **PSA 6**: 1 sale, newest 2026-12-09 at $60
+- **CGC 10**: 1 sale, newest 2026-12-13 at $198
+- **CGC 8.5**: 1 sale, newest 2026-12-09 at $150
+- **CGC 8**: 1 sale, newest 2026-11-16 at $100
+
+## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Moonlight Stadium #100
+`moonlight-stadium-great-encounters-reverse-holo-100` · checked 2026-12-16 · -
+
+- **PSA 10**: 1 sale, newest 2026-10-25 at $2,010
+- **CGC 10**: 2 sales, newest 2026-12-06 at $210
+
+## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Mudkip #80
+`mudkip-great-encounters-reverse-holo-80` · checked 2026-12-16 · -
+
+- **PSA 8**: 2 sales, newest 2026-10-15 at $1,002
+- **PSA 7**: 1 sale, newest 2026-11-20 at $525
+- **CGC 10**: 2 sales, newest 2026-12-11 at $4,000
+- **CGC 8.5**: 1 sale, newest 2026-10-04 at $348
+- **BGS 8.5**: 1 sale, newest 2026-12-13 at $275
+- **CGC 7.5**: 1 sale, newest 2026-09-20 at $81
+
+## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Palkia #26
+`palkia-great-encounters-reverse-holo-26` · checked 2026-12-16 · -
+
+- **PSA 10**: 2 sales, newest 2026-12-10 at $11,056
+- **PSA 9**: 2 sales, newest 2026-09-19 at $500
+- **CGC 8**: 1 sale, newest 2026-12-06 at $74
+
+## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Pelipper #48
+`pelipper-great-encounters-reverse-holo-48` · checked 2026-12-16 · -
+
+- **PSA 10**: 1 sale, newest 2026-10-25 at $2,040
+- **PSA 9**: 1 sale, newest 2026-10-29 at $183
+- **CGC 10**: 1 sale, newest 2026-12-13 at $96
+
+## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Porygon #81
+`porygon-great-encounters-reverse-holo-81` · checked 2026-12-16 · -
+
+- **PSA 8**: 2 sales, newest 2026-11-08 at $61
+- **CGC 9.5**: 1 sale, newest 2026-12-06 at $106
+
+## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Porygon Z #6
+`porygon-z-great-encounters-reverse-holo-6` · checked 2026-12-16 · -
+
+- **PSA 8**: 1 sale, newest 2026-10-05 at $100
+- **CGC 9.5**: 1 sale, newest 2026-10-14 at $60
+
+## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Porygon2 #49
+`porygon2-great-encounters-reverse-holo-49` · checked 2026-12-16 · -
+
+- **PSA 9**: 2 sales, newest 2026-10-18 at $384
+- **PSA 8**: 2 sales, newest 2026-10-29 at $145
+- **CGC 10**: 1 sale, newest 2026-10-12 at $300
+
+## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Primeape #27
+`primeape-great-encounters-reverse-holo-27` · checked 2026-12-16 · -
+
+- **PSA 10**: 4 sales, newest 2026-11-06 at $1,500
+- **CGC 10**: 1 sale, newest 2026-12-06 at $62
+
+## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Seviper #52
+`seviper-great-encounters-reverse-holo-52` · checked 2026-12-16 · -
+
+- **PSA 9**: 1 sale, newest 2026-11-15 at $223
+- **CGC 10**: 1 sale, newest 2026-10-01 at $105
+
+## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Skarmory #53
+`skarmory-great-encounters-reverse-holo-53` · checked 2026-12-16 · -
+
+- **PSA 9**: 1 sale, newest 2026-11-13 at $76
+- **CGC 10**: 1 sale, newest 2026-11-08 at $300
+
+## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Slowbro #54
+`slowbro-great-encounters-reverse-holo-54` · checked 2026-12-16 · -
+
+- **PSA 9**: 1 sale, newest 2026-09-21 at $495
+- **CGC 10**: 1 sale, newest 2026-12-13 at $400
+
+## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Slowpoke #82
+`slowpoke-great-encounters-reverse-holo-82` · checked 2026-12-16 · -
+
+- **PSA 9**: 1 sale, newest 2026-09-27 at $799
+- **PSA 7**: 1 sale, newest 2026-10-11 at $600
+- **PSA 3**: 1 sale, newest 2026-10-17 at $100
+- **PSA 1**: 1 sale, newest 2026-11-28 at $250
+- **CGC 9**: 1 sale, newest 2026-11-29 at $272
+- **CGC 8.5**: 2 sales, newest 2026-12-06 at $192
+
+## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Slugma #83
+`slugma-great-encounters-reverse-holo-83` · checked 2026-12-16 · -
+
+- **PSA 9**: 3 sales, newest 2026-11-28 at $55
+- **CGC 10**: 1 sale, newest 2026-11-21 at $120
+
+## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Snubbull #84
+`snubbull-great-encounters-reverse-holo-84` · checked 2026-12-16 · -
+
+- **PSA 9**: 1 sale, newest 2026-10-29 at $370
+- **CGC 10**: 2 sales, newest 2026-11-05 at $119
+- **CGC 9**: 1 sale, newest 2026-12-10 at $50
+
+## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Solrock #85
+`solrock-great-encounters-reverse-holo-85` · checked 2026-12-16 · -
+
+- **PSA 9**: 1 sale, newest 2026-11-15 at $156
+- **CGC 10**: 1 sale, newest 2026-09-29 at $140
+
+## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Swablu #86
+`swablu-great-encounters-reverse-holo-86` · checked 2026-12-16 · -
+
+- **CGC 10**: 4 sales, newest 2026-11-30 at $92
+
+## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Swampert #9
+`swampert-great-encounters-reverse-holo-9` · checked 2026-12-16 · -
+
+- **PSA 10**: 2 sales, newest 2026-10-18 at $24,000
+- **PSA 8**: 3 sales, newest 2026-10-29 at $360
+- **PSA 7**: 1 sale, newest 2026-09-24 at $60
+- **PSA 6**: 1 sale, newest 2026-10-05 at $50
+- **CGC 9**: 1 sale, newest 2026-09-24 at $143
+
+## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Togekiss #11
+`togekiss-great-encounters-reverse-holo-11` · checked 2026-12-16 · -
+
+- **PSA 9**: 4 sales, newest 2026-11-22 at $153
+- **PSA 8**: 1 sale, newest 2026-09-27 at $51
+- **CGC 10**: 1 sale, newest 2026-12-10 at $175
+- **CGC 9**: 1 sale, newest 2026-11-01 at $65
+
+## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Togepi #88
+`togepi-great-encounters-reverse-holo-88` · checked 2026-12-16 · -
+
+- **PSA 9**: 1 sale, newest 2026-12-10 at $400
+- **PSA 8**: 1 sale, newest 2026-10-16 at $71
+- **CGC 10**: 1 sale, newest 2026-12-14 at $1,500
+- **CGC 8.5**: 1 sale, newest 2026-10-07 at $60
+
+## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Torchic #89
+`torchic-great-encounters-reverse-holo-89` · checked 2026-12-16 · -
+
+- **PSA 9**: 1 sale, newest 2026-10-13 at $2,300
+- **PSA 8**: 2 sales, newest 2026-11-28 at $156
+- **PSA 7**: 1 sale, newest 2026-09-28 at $150
+- **CGC 8.5**: 2 sales, newest 2026-10-07 at $175
+
+## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Treecko #90
+`treecko-great-encounters-reverse-holo-90` · checked 2026-12-16 · -
+
+- **PSA 9**: 1 sale, newest 2026-11-16 at $520
+- **PSA 8**: 1 sale, newest 2026-11-08 at $156
+- **CGC 10**: 1 sale, newest 2026-11-15 at $324
+- **CGC 7.5**: 1 sale, newest 2026-10-12 at $50
+
+## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Unown G #57
+`unown-g-great-encounters-reverse-holo-57` · checked 2026-12-16 · -
+
+- **PSA 10**: 2 sales, newest 2026-12-09 at $5,000
+- **CGC 10**: 1 sale, newest 2026-09-21 at $140
+- **CGC 9**: 1 sale, newest 2026-12-06 at $55
+
+## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Wailmer #58
+`wailmer-great-encounters-reverse-holo-58` · checked 2026-12-16 · -
+
+- **CGC 10**: 2 sales, newest 2026-12-11 at $250
+
+## 2008 Pokémon Diamond and Pearl Heatran Vs Regigigas Competition Deck Kit Japanese Holo Mewtwo Lv X
+`mewtwo-lv-x-japanese-heatran-vs-regigigas-competition-deck-kit-holo` · checked 2026-12-16 · -
+
+- **PSA 10**: 12 sales, newest 2026-12-04 at $1,670
+- **PSA 9**: 2 sales, newest 2026-09-28 at $400
+- **PSA 8**: 2 sales, newest 2026-11-30 at $222
+- **PSA 7**: 1 sale, newest 2026-09-22 at $153
+- **PSA 5**: 1 sale, newest 2026-11-01 at $225
+- **PSA 4**: 1 sale, newest 2026-12-06 at $86
+- **PSA 1**: 1 sale, newest 2026-09-27 at $61
+
+## 2008 Pokémon Diamond and Pearl Japanese 1st Edition Regigigas Half Deck Holo Mewtwo Lv X
+`mewtwo-lv-x-japanese-1st-edition-holo` · checked 2026-12-16 · -
+
+- **PSA 10**: 16 sales, newest 2026-12-13 at $989
+- **PSA 9**: 11 sales, newest 2026-12-13 at $336
+- **PSA 8**: 1 sale, newest 2026-10-08 at $342
+- **PSA 7**: 3 sales, newest 2026-10-04 at $208
+- **PSA 3**: 1 sale, newest 2026-10-21 at $110
+- **CGC 10**: 2 sales, newest 2026-12-13 at $296
+- **CGC 9**: 2 sales, newest 2026-10-25 at $300
+- **CGC 8.5**: 1 sale, newest 2026-11-06 at $210
+- **CGC 8**: 1 sale, newest 2026-11-13 at $200
+- **CGC 5**: 1 sale, newest 2026-10-11 at $50
+- **CGC 6.5**: 2 sales, newest 2026-12-07 at $85
+
+## 2008 Pokémon Diamond and Pearl Japanese Promo Holo Battle Road Spring Qualifier Dusknoir #094DPP
+`dusknoir-japanese-promo-holo-94` · checked 2026-12-16 · -
+
+- **PSA 10**: 10 sales, newest 2026-11-19 at $205
+- **PSA 9**: 1 sale, newest 2026-10-07 at $57
+
+## 2008 Pokémon Diamond and Pearl Japanese Promos 10th Anniversary Commemorative Card Nagoya Pikachu #101DPP
+`pikachu-japanese-promo-101` · checked 2026-12-16 · -
+
+- **PSA 10**: 4 sales, newest 2026-11-20 at $4,050
+- **PSA 9**: 1 sale, newest 2026-11-23 at $1,000
+- **PSA 8**: 1 sale, newest 2026-09-27 at $707
+- **PSA 5**: 1 sale, newest 2026-12-09 at $232
+- **PSA 2**: 1 sale, newest 2026-11-15 at $198
+- **CGC 8**: 1 sale, newest 2026-11-10 at $685
+
+## 2008 Pokémon Diamond and Pearl Legends Awakened Burger King Reverse Holo '09 Giratina #4
+`giratina-legends-awakened-reverse-holo-4` · checked 2026-12-16 · -
+
+- **PSA 10**: 2 sales, newest 2026-11-12 at $33,900
+- **PSA 8**: 2 sales, newest 2026-12-05 at $527
+- **PSA 7**: 4 sales, newest 2026-11-08 at $385
+- **PSA 5**: 1 sale, newest 2026-11-03 at $150
+- **PSA 1**: 1 sale, newest 2026-10-15 at $125
+- **CGC 10**: 1 sale, newest 2026-09-22 at $1,800
+- **CGC 9**: 2 sales, newest 2026-09-22 at $238
+- **CGC 7.5**: 2 sales, newest 2026-11-25 at $68
+
+## 2008 Pokémon Diamond and Pearl Legends Awakened City Championships Dratini #91
+`dratini-legends-awakened-91` · checked 2026-12-16 · -
+
+- **PSA 10**: 1 sale, newest 2026-09-20 at $492
+- **PSA 9**: 3 sales, newest 2026-11-10 at $130
+- **PSA 7**: 1 sale, newest 2026-09-21 at $70
+
+## 2008 Pokémon Diamond and Pearl Legends Awakened Deoxys Speed Form #26
+`deoxys-speed-form-legends-awakened-26` · checked 2026-12-16 · -
+
+- **PSA 10**: 2 sales, newest 2026-10-29 at $828
+
+## 2008 Pokémon Diamond and Pearl Legends Awakened Ditto #27
+`ditto-legends-awakened-27` · checked 2026-12-16 · -
+
+- **CGC 9**: 1 sale, newest 2026-10-28 at $75
+
+## 2008 Pokémon Diamond and Pearl Legends Awakened Dragonair #52
+`dragonair-legends-awakened-52` · checked 2026-12-16 · -
+
+- **PSA 9**: 1 sale, newest 2026-11-08 at $68
+- **CGC 5.5**: 1 sale, newest 2026-10-15 at $66
+
+## 2008 Pokémon Diamond and Pearl Legends Awakened Holo Azelf Lv X #140
+`azelf-lv-x-legends-awakened-holo-140` · checked 2026-12-16 · -
+
+- **PSA 10**: 2 sales, newest 2026-10-25 at $15,000
+- **PSA 9**: 3 sales, newest 2026-10-21 at $2,609
+- **PSA 8**: 9 sales, newest 2026-12-12 at $280
+- **PSA 7**: 5 sales, newest 2026-12-02 at $244
+- **PSA 6**: 4 sales, newest 2026-11-08 at $74
+- **PSA 1**: 1 sale, newest 2026-09-27 at $150
+- **CGC 9**: 1 sale, newest 2026-11-29 at $227
+- **CGC 8.5**: 1 sale, newest 2026-09-20 at $125
+- **CGC 8**: 1 sale, newest 2026-11-29 at $144
+- **BGS 9**: 1 sale, newest 2026-09-24 at $810
+- **BGS 8.5**: 1 sale, newest 2026-09-22 at $250
+- **CGC 7.5**: 2 sales, newest 2026-12-06 at $132
+
+## 2008 Pokémon Diamond and Pearl Legends Awakened Holo Deoxys Normal Forme #1
+`deoxys-normal-forme-legends-awakened-holo-1` · checked 2026-12-16 · -
+
+- **PSA 9**: 5 sales, newest 2026-12-07 at $2,475
+- **PSA 8**: 5 sales, newest 2026-11-08 at $900
+- **PSA 7**: 1 sale, newest 2026-12-03 at $219
+- **PSA 6**: 1 sale, newest 2026-11-10 at $250
+- **PSA 1**: 1 sale, newest 2026-10-08 at $145
+- **CGC 9.5**: 1 sale, newest 2026-09-24 at $700
+- **CGC 9**: 2 sales, newest 2026-10-25 at $408
+- **CGC 8.5**: 5 sales, newest 2026-12-13 at $98
+- **BGS 8.5**: 2 sales, newest 2026-10-25 at $432
+- **CGC 6**: 1 sale, newest 2026-10-09 at $69
+
+## 2008 Pokémon Diamond and Pearl Legends Awakened Holo Giratina #4
+`giratina-legends-awakened-holo-4` · checked 2026-12-16 · -
+
+- **PSA 9**: 4 sales, newest 2026-11-04 at $3,300
+- **PSA 8**: 10 sales, newest 2026-12-03 at $277
+- **PSA 7**: 2 sales, newest 2026-11-25 at $136
+- **PSA 6**: 1 sale, newest 2026-12-11 at $150
+- **CGC 9**: 4 sales, newest 2026-11-19 at $374
+- **CGC 8.5**: 3 sales, newest 2026-10-14 at $243
+- **BGS 9**: 1 sale, newest 2026-09-20 at $795
+- **CGC 6.5**: 1 sale, newest 2026-11-13 at $97
+- **SGC 8.5**: 1 sale, newest 2026-11-03 at $86
+
+## 2008 Pokémon Diamond and Pearl Legends Awakened Holo Gliscor #5
+`gliscor-legends-awakened-holo-5` · checked 2026-12-16 · -
+
+- **PSA 8**: 1 sale, newest 2026-09-24 at $51
+- **PSA 7**: 1 sale, newest 2026-11-18 at $80
+- **CGC 9.5**: 1 sale, newest 2026-10-31 at $156
+- **CGC 9**: 1 sale, newest 2026-10-08 at $250
+
+## 2008 Pokémon Diamond and Pearl Legends Awakened Holo Heatran #6
+`heatran-legends-awakened-holo-6` · checked 2026-12-16 · -
+
+- **PSA 10**: 1 sale, newest 2026-11-01 at $20,400
+- **PSA 9**: 2 sales, newest 2026-10-25 at $840
+- **PSA 8**: 1 sale, newest 2026-10-20 at $395
+- **CGC 9**: 1 sale, newest 2026-11-19 at $66
+- **BGS 9.5**: 2 sales, newest 2026-11-25 at $610
+- **PSA 8.5**: 1 sale, newest 2026-10-01 at $499
+
+## 2008 Pokémon Diamond and Pearl Legends Awakened Holo Kingdra #7
+`kingdra-legends-awakened-holo-7` · checked 2026-12-16 · -
+
+- **PSA 9**: 1 sale, newest 2026-10-28 at $810
+- **PSA 8**: 2 sales, newest 2026-11-02 at $185
+- **PSA 5**: 1 sale, newest 2026-10-03 at $100
+- **BGS 8**: 1 sale, newest 2026-10-30 at $103
+
+## 2008 Pokémon Diamond and Pearl Legends Awakened Holo Luxray #8
+`luxray-legends-awakened-holo-8` · checked 2026-12-16 · -
+
+- **PSA 10**: 1 sale, newest 2026-11-26 at $39,356
+- **PSA 8**: 2 sales, newest 2026-10-28 at $267
+
+## 2008 Pokémon Diamond and Pearl Legends Awakened Holo Magnezone Lv X #142
+`magnezone-lv-x-legends-awakened-holo-142` · checked 2026-12-16 · -
+
+- **PSA 10**: 4 sales, newest 2026-12-15 at $7,500
+- **PSA 9**: 3 sales, newest 2026-11-15 at $1,187
+- **PSA 8**: 3 sales, newest 2026-11-24 at $248
+- **PSA 7**: 4 sales, newest 2026-10-06 at $914
+- **PSA 1**: 1 sale, newest 2026-10-21 at $77
+- **CGC 9**: 1 sale, newest 2026-09-27 at $425
+- **CGC 7**: 1 sale, newest 2026-09-26 at $150
+- **BGS 9**: 2 sales, newest 2026-12-03 at $312
+- **BGS 8**: 1 sale, newest 2026-09-24 at $156
+- **CGC 6.5**: 1 sale, newest 2026-11-15 at $77
+
+## 2008 Pokémon Diamond and Pearl Legends Awakened Holo Mesprit Lv X #143
+`mesprit-lv-x-legends-awakened-holo-143` · checked 2026-12-16 · -
+
+- **PSA 10**: 1 sale, newest 2026-10-04 at $66,000
+- **PSA 9**: 3 sales, newest 2026-11-18 at $2,025
+- **PSA 8**: 5 sales, newest 2026-12-12 at $328
+- **PSA 7**: 2 sales, newest 2026-11-15 at $186
+- **PSA 5**: 1 sale, newest 2026-09-27 at $140
+- **PSA 3**: 1 sale, newest 2026-09-27 at $115
+- **CGC 7**: 1 sale, newest 2026-11-08 at $144
+- **BGS 9**: 2 sales, newest 2026-09-24 at $780
+- **CGC 7.5**: 3 sales, newest 2026-12-13 at $91
+
+## 2008 Pokémon Diamond and Pearl Legends Awakened Holo Mewtwo #11
+`mewtwo-legends-awakened-holo-11` · checked 2026-12-16 · -
+
+- **PSA 10**: 1 sale, newest 2026-10-07 at $80,000
+- **PSA 9**: 1 sale, newest 2026-10-18 at $3,720
+- **PSA 8**: 7 sales, newest 2026-12-13 at $878
+- **PSA 7**: 5 sales, newest 2026-12-08 at $365
+- **PSA 6**: 2 sales, newest 2026-11-14 at $350
+- **PSA 5**: 1 sale, newest 2026-10-27 at $203
+- **PSA 1**: 2 sales, newest 2026-11-02 at $250
+- **CGC 9.5**: 1 sale, newest 2026-09-21 at $399
+- **CGC 8.5**: 3 sales, newest 2026-11-30 at $302
+- **CGC 8**: 2 sales, newest 2026-10-15 at $290
+- **CGC 7**: 1 sale, newest 2026-10-07 at $229
+- **BGS 8.5**: 1 sale, newest 2026-11-26 at $400
+- **CGC 4.5**: 1 sale, newest 2026-10-16 at $75
+- **CGC 7.5**: 1 sale, newest 2026-09-22 at $169
+
+## 2008 Pokémon Diamond and Pearl Legends Awakened Holo Rayquaza #14
+`rayquaza-legends-awakened-holo-14` · checked 2026-12-16 · -
+
+- **PSA 9**: 12 sales, newest 2026-12-13 at $2,280
+- **PSA 8**: 14 sales, newest 2026-12-13 at $800
+- **PSA 7**: 14 sales, newest 2026-12-09 at $209
+- **PSA 6**: 7 sales, newest 2026-11-28 at $214
+- **PSA 5**: 6 sales, newest 2026-12-01 at $145
+- **PSA 1**: 4 sales, newest 2026-11-11 at $255
+- **CGC 9.5**: 1 sale, newest 2026-11-23 at $785
+- **CGC 9**: 2 sales, newest 2026-10-25 at $1,440
+- **CGC 8.5**: 6 sales, newest 2026-12-11 at $500
+- **CGC 8**: 3 sales, newest 2026-11-22 at $495
+- **CGC 7**: 1 sale, newest 2026-09-26 at $200
+- **BGS 9.5**: 1 sale, newest 2026-09-24 at $24,600
+- **BGS 9**: 1 sale, newest 2026-10-01 at $11,700
+- **BGS 8.5**: 1 sale, newest 2026-11-11 at $631
+- **BGS 6.5**: 1 sale, newest 2026-10-18 at $260
+- **CGC 3.5**: 2 sales, newest 2026-12-05 at $115
+- **CGC 4.5**: 2 sales, newest 2026-12-06 at $96
+- **CGC 5.5**: 3 sales, newest 2026-12-12 at $175
+- **CGC 7.5**: 3 sales, newest 2026-10-03 at $550
+
+## 2008 Pokémon Diamond and Pearl Legends Awakened Holo Rhyperior Lv X #145
+`rhyperior-lv-x-legends-awakened-holo-145` · checked 2026-12-16 · -
+
+- **PSA 10**: 1 sale, newest 2026-09-18 at $38,000
+- **PSA 8**: 7 sales, newest 2026-12-09 at $151
+- **PSA 7**: 9 sales, newest 2026-12-12 at $145
+- **PSA 6**: 4 sales, newest 2026-12-05 at $70
+- **PSA 1**: 3 sales, newest 2026-10-24 at $65
+- **CGC 9**: 1 sale, newest 2026-10-25 at $492
+- **CGC 8**: 1 sale, newest 2026-09-25 at $150
+- **BGS 9**: 1 sale, newest 2026-09-24 at $492
+- **CGC 5.5**: 1 sale, newest 2026-10-18 at $82
+
+## 2008 Pokémon Diamond and Pearl Legends Awakened Holo Spiritomb #16
+`spiritomb-legends-awakened-holo-16` · checked 2026-12-16 · -
+
+- **PSA 9**: 1 sale, newest 2026-12-13 at $800
+- **PSA 8**: 3 sales, newest 2026-10-05 at $60
+- **CGC 10**: 1 sale, newest 2026-10-16 at $1,200
+- **CGC 8.5**: 1 sale, newest 2026-10-28 at $60
+- **BGS 9**: 1 sale, newest 2026-11-01 at $51
+
+## 2008 Pokémon Diamond and Pearl Legends Awakened Holo Uxie Lv X #146
+`uxie-lv-x-legends-awakened-holo-146` · checked 2026-12-16 · -
+
+- **PSA 10**: 3 sales, newest 2026-11-15 at $13,800
+- **PSA 9**: 5 sales, newest 2026-12-07 at $3,186
+- **PSA 8**: 2 sales, newest 2026-11-22 at $810
+- **PSA 7**: 3 sales, newest 2026-11-15 at $186
+- **PSA 5**: 2 sales, newest 2026-11-04 at $110
+- **CGC 10**: 1 sale, newest 2026-11-15 at $1,275
+- **CGC 9**: 1 sale, newest 2026-10-08 at $599
+- **CGC 8**: 2 sales, newest 2026-11-21 at $225
+- **BGS 9.5**: 2 sales, newest 2026-11-02 at $736
+- **BGS 9**: 1 sale, newest 2026-09-24 at $966
+- **CGC 5**: 1 sale, newest 2026-09-27 at $100
+
+## 2008 Pokémon Diamond and Pearl Legends Awakened Probopass #13
+`probopass-legends-awakened-13` · checked 2026-12-16 · -
+
+- **PSA 8**: 1 sale, newest 2026-09-22 at $53
+- **CGC 10**: 4 sales, newest 2026-11-05 at $192
+- **CGC 9.5**: 1 sale, newest 2026-10-11 at $60
+
+## 2008 Pokémon Diamond and Pearl Legends Awakened Reverse Foil Mewtwo #11
+`mewtwo-legends-awakened-reverse-holo-11` · checked 2026-12-16 · -
+
+- **PSA 8**: 1 sale, newest 2026-09-20 at $246
+- **PSA 7**: 8 sales, newest 2026-11-20 at $349
+- **PSA 6**: 1 sale, newest 2026-10-01 at $100
+- **PSA 4**: 1 sale, newest 2026-10-02 at $80
+- **PSA 1**: 1 sale, newest 2026-09-20 at $60
+- **CGC 7.5**: 1 sale, newest 2026-11-04 at $123
+
+## 2008 Pokémon Diamond and Pearl Legends Awakened Reverse Holo Cradily #21
+`cradily-legends-awakened-reverse-holo-21` · checked 2026-12-16 · -
+
+- **PSA 9**: 1 sale, newest 2026-10-28 at $266
+- **CGC 9.5**: 1 sale, newest 2026-11-26 at $53
+
+## 2008 Pokémon Diamond and Pearl Legends Awakened Reverse Holo Deoxys Attack #24
+`deoxys-attack-legends-awakened-reverse-holo-24` · checked 2026-12-16 · -
+
+- **PSA 8**: 1 sale, newest 2026-11-21 at $350
+- **CGC 8.5**: 1 sale, newest 2026-09-23 at $150
+- **CGC 8**: 1 sale, newest 2026-12-13 at $65
+
+## 2008 Pokémon Diamond and Pearl Legends Awakened Reverse Holo Deoxys Defense Form #25
+`deoxys-defense-form-legends-awakened-reverse-holo-25` · checked 2026-12-16 · -
+
+- **PSA 8**: 1 sale, newest 2026-09-26 at $250
+- **CGC 10**: 1 sale, newest 2026-10-15 at $2,000
+- **CGC 9**: 1 sale, newest 2026-09-27 at $98
+- **BGS 8.5**: 1 sale, newest 2026-10-18 at $130
+
+## 2008 Pokémon Diamond and Pearl Legends Awakened Reverse Holo Ditto #27
+`ditto-legends-awakened-reverse-holo-27` · checked 2026-12-16 · -
+
+- **PSA 8**: 3 sales, newest 2026-10-29 at $200
+- **CGC 8.5**: 1 sale, newest 2026-10-29 at $269
+
+## 2008 Pokémon Diamond and Pearl Legends Awakened Reverse Holo Dragonair #52
+`dragonair-legends-awakened-reverse-holo-52` · checked 2026-12-16 · -
+
+- **PSA 7**: 1 sale, newest 2026-10-28 at $266
+- **CGC 9**: 1 sale, newest 2026-09-24 at $250
+- **CGC 8.5**: 2 sales, newest 2026-11-26 at $140
+- **CGC 8**: 1 sale, newest 2026-10-22 at $150
+
+## 2008 Pokémon Diamond and Pearl Legends Awakened Reverse Holo Groudon #29
+`groudon-legends-awakened-reverse-holo-29` · checked 2026-12-16 · -
+
+- **PSA 9**: 3 sales, newest 2026-11-23 at $850
+- **PSA 8**: 1 sale, newest 2026-09-27 at $350
+
+## 2008 Pokémon Diamond and Pearl Legends Awakened Reverse Holo Gulpin #98
+`gulpin-legends-awakened-reverse-holo-98` · checked 2026-12-16 · -
+
+- **CGC 10**: 1 sale, newest 2026-09-20 at $200
+- **CGC 8.5**: 1 sale, newest 2026-09-28 at $60
+
+## 2008 Pokémon Diamond and Pearl Legends Awakened Reverse Holo Houndoom #57
+`houndoom-legends-awakened-reverse-holo-57` · checked 2026-12-16 · -
+
+- **PSA 7**: 1 sale, newest 2026-10-08 at $135
+- **BGS 8.5**: 1 sale, newest 2026-10-18 at $104
+- **CGC 7.5**: 1 sale, newest 2026-10-12 at $80
+
+## 2008 Pokémon Diamond and Pearl Legends Awakened Reverse Holo Jirachi #31
+`jirachi-legends-awakened-reverse-holo-31` · checked 2026-12-16 · -
+
+- **PSA 8**: 1 sale, newest 2026-11-08 at $280
+- **PSA 1**: 1 sale, newest 2026-09-25 at $163
+- **CGC 8**: 1 sale, newest 2026-12-13 at $132
+
+## 2008 Pokémon Diamond and Pearl Legends Awakened Reverse Holo Kingdra #7
+`kingdra-legends-awakened-reverse-holo-7` · checked 2026-12-16 · -
+
+- **PSA 9**: 1 sale, newest 2026-09-29 at $300
+- **PSA 8**: 1 sale, newest 2026-09-20 at $65
+- **CGC 9**: 1 sale, newest 2026-09-27 at $55
+
+## 2008 Pokémon Diamond and Pearl Legends Awakened Reverse Holo Kyogre #32
+`kyogre-legends-awakened-reverse-holo-32` · checked 2026-12-16 · -
+
+- **PSA 9**: 2 sales, newest 2026-11-01 at $1,470
+- **PSA 8**: 2 sales, newest 2026-11-03 at $400
+- **CGC 9**: 1 sale, newest 2026-12-06 at $169
+- **CGC 8.5**: 1 sale, newest 2026-09-27 at $162
+- **BGS 9**: 1 sale, newest 2026-10-18 at $430
+
+## 2008 Pokémon Diamond and Pearl Legends Awakened Reverse Holo Mamoswine #9
+`mamoswine-legends-awakened-reverse-holo-9` · checked 2026-12-16 · -
+
+- **CGC 10**: 2 sales, newest 2026-10-22 at $56
+
+## 2008 Pokémon Diamond and Pearl Legends Awakened Reverse Holo Meowth #106
+`meowth-legends-awakened-reverse-holo-106` · checked 2026-12-16 · -
+
+- **CGC 9**: 1 sale, newest 2026-09-27 at $60
+- **BGS 8.5**: 1 sale, newest 2026-12-13 at $101
+
+## 2008 Pokémon Diamond and Pearl Legends Awakened Reverse Holo Mesprit #34
+`mesprit-legends-awakened-reverse-holo-34` · checked 2026-12-16 · -
+
+- **CGC 9**: 2 sales, newest 2026-11-08 at $56
+
+## 2008 Pokémon Diamond and Pearl Legends Awakened Reverse Holo Poliwhirl #115
+`poliwhirl-legends-awakened-reverse-holo-115` · checked 2026-12-16 · -
+
+- **PSA 8**: 1 sale, newest 2026-09-26 at $99
+- **CGC 8**: 1 sale, newest 2026-11-25 at $50
+
+## 2008 Pokémon Diamond and Pearl Legends Awakened Reverse Holo Regigigas #15
+`regigigas-legends-awakened-reverse-holo-15` · checked 2026-12-16 · -
+
+- **PSA 10**: 1 sale, newest 2026-11-05 at $20,400
+- **CGC 8**: 1 sale, newest 2026-10-11 at $56
+
+## 2008 Pokémon Diamond and Pearl Legends Awakened Reverse Holo Regigigas #37
+`regigigas-legends-awakened-reverse-holo-37` · checked 2026-12-16 · -
+
+- **PSA 9**: 2 sales, newest 2026-11-12 at $858
+
+## 2008 Pokémon Diamond and Pearl Legends Awakened Reverse Holo Regirock #38
+`regirock-legends-awakened-reverse-holo-38` · checked 2026-12-16 · -
+
+- **PSA 9**: 1 sale, newest 2026-10-29 at $875
+- **CGC 9**: 2 sales, newest 2026-12-13 at $58
+
+## 2008 Pokémon Diamond and Pearl Legends Awakened Reverse Holo Registeel #39
+`registeel-legends-awakened-reverse-holo-39` · checked 2026-12-16 · -
+
+- **PSA 8**: 1 sale, newest 2026-11-04 at $241
+- **PSA 7**: 1 sale, newest 2026-12-13 at $59
+
+## 2008 Pokémon Diamond and Pearl Legends Awakened Reverse Holo Swalot #72
+`swalot-legends-awakened-reverse-holo-72` · checked 2026-12-16 · -
+
+- **CGC 9.5**: 2 sales, newest 2026-11-27 at $90
+
+## 2008 Pokémon Diamond and Pearl Legends Awakened Reverse Holo Swinub #123
+`swinub-legends-awakened-reverse-holo-123` · checked 2026-12-16 · -
+
+- **PSA 9**: 1 sale, newest 2026-10-28 at $266
+- **CGC 9.5**: 1 sale, newest 2026-12-03 at $65
+
+## 2008 Pokémon Diamond and Pearl Legends Awakened Reverse Holo Tauros #74
+`tauros-legends-awakened-reverse-holo-74` · checked 2026-12-16 · -
+
+- **PSA 9**: 1 sale, newest 2026-10-28 at $239
+- **CGC 9.5**: 1 sale, newest 2026-11-07 at $72
+
+## 2008 Pokémon Diamond and Pearl Legends Awakened Reverse Holo Uxie #43
+`uxie-legends-awakened-reverse-holo-43` · checked 2026-12-16 · -
+
+- **PSA 9**: 3 sales, newest 2026-11-15 at $324
+
+## 2008 Pokémon Diamond and Pearl Majestic Dawn Holo Articuno #1
+`articuno-majestic-dawn-holo-1` · checked 2026-12-16 · -
+
+- **PSA 10**: 1 sale, newest 2026-10-25 at $34,200
+- **PSA 9**: 4 sales, newest 2026-11-28 at $1,200
+- **PSA 8**: 5 sales, newest 2026-12-02 at $150
+- **PSA 7**: 2 sales, newest 2026-10-27 at $596
+- **CGC 10**: 1 sale, newest 2026-12-03 at $1,206
+- **CGC 9**: 1 sale, newest 2026-09-27 at $216
+- **BGS 8**: 1 sale, newest 2026-11-19 at $126
+- **CGC 6**: 1 sale, newest 2026-10-05 at $115
+- **CGC 7.5**: 2 sales, newest 2026-11-25 at $60
+- **PSA 7.5**: 1 sale, newest 2026-09-22 at $85
+
+## 2008 Pokémon Diamond and Pearl Majestic Dawn Holo Dialga #4
+`dialga-majestic-dawn-holo-4` · checked 2026-12-16 · -
+
+- **PSA 9**: 2 sales, newest 2026-11-08 at $3,120
+- **PSA 8**: 3 sales, newest 2026-11-05 at $710
+- **PSA 7**: 2 sales, newest 2026-11-22 at $104
+- **PSA 5**: 1 sale, newest 2026-11-10 at $128
+- **CGC 9**: 2 sales, newest 2026-11-15 at $204
+- **CGC 8.5**: 1 sale, newest 2026-11-19 at $185
+- **CGC 8**: 1 sale, newest 2026-12-06 at $150
+
+## 2008 Pokémon Diamond and Pearl Majestic Dawn Holo Flareon-Reverse #19
+`flareon-reverse-majestic-dawn-reverse-holo-19` · checked 2026-12-16 · -
+
+- **PSA 9**: 2 sales, newest 2026-09-27 at $300
+- **PSA 8**: 1 sale, newest 2026-10-13 at $220
+- **PSA 7**: 1 sale, newest 2026-11-13 at $100
+
+## 2008 Pokémon Diamond and Pearl Majestic Dawn Holo Garchomp #97
+`garchomp-majestic-dawn-holo-97` · checked 2026-12-16 · -
+
+- **PSA 10**: 2 sales, newest 2026-11-12 at $352,955
+- **PSA 9**: 9 sales, newest 2026-11-29 at $6,300
+- **PSA 8**: 9 sales, newest 2026-12-04 at $980
+- **PSA 7**: 9 sales, newest 2026-12-13 at $600
+- **PSA 6**: 7 sales, newest 2026-12-13 at $376
+- **PSA 3**: 2 sales, newest 2026-12-08 at $265
+- **PSA 1**: 2 sales, newest 2026-11-10 at $285
+- **CGC 10**: 1 sale, newest 2026-11-01 at $6,300
+- **CGC 9**: 1 sale, newest 2026-10-04 at $3,150
+- **CGC 8.5**: 2 sales, newest 2026-11-04 at $1,550
+- **BGS 8.5**: 1 sale, newest 2026-12-13 at $709
+- **BGS 7**: 1 sale, newest 2026-11-19 at $360
+- **BGS 7.5**: 2 sales, newest 2026-10-22 at $900
+- **CGC 5.5**: 1 sale, newest 2026-11-15 at $400
+- **CGC 7.5**: 3 sales, newest 2026-12-10 at $490
+- **PSA 5.5**: 1 sale, newest 2026-11-27 at $520
+
+## 2008 Pokémon Diamond and Pearl Majestic Dawn Holo Glaceon #20
+`glaceon-majestic-dawn-holo-20` · checked 2026-12-16 · -
+
+- **PSA 10**: 2 sales, newest 2026-12-15 at $44,000
+- **PSA 9**: 4 sales, newest 2026-12-07 at $1,333
+- **PSA 8**: 4 sales, newest 2026-12-09 at $305
+- **PSA 7**: 5 sales, newest 2026-11-15 at $86
+- **PSA 6**: 2 sales, newest 2026-10-22 at $195
+- **PSA 5**: 1 sale, newest 2026-10-11 at $50
+- **PSA 1**: 1 sale, newest 2026-10-21 at $115
+- **CGC 9**: 1 sale, newest 2026-10-06 at $300
+- **CGC 8.5**: 2 sales, newest 2026-10-07 at $80
+- **CGC 8**: 1 sale, newest 2026-09-19 at $57
+
+## 2008 Pokémon Diamond and Pearl Majestic Dawn Holo Glaceon #5
+`glaceon-majestic-dawn-holo-5` · checked 2026-12-16 · -
+
+- **PSA 8**: 6 sales, newest 2026-11-22 at $720
+- **PSA 7**: 9 sales, newest 2026-12-05 at $356
+- **PSA 6**: 4 sales, newest 2026-10-22 at $192
+- **PSA 5**: 1 sale, newest 2026-11-26 at $125
+- **PSA 1**: 1 sale, newest 2026-12-14 at $130
+- **CGC 9.5**: 1 sale, newest 2026-11-05 at $600
+- **CGC 9**: 2 sales, newest 2026-09-24 at $299
+- **CGC 8.5**: 2 sales, newest 2026-11-16 at $250
+- **CGC 8**: 2 sales, newest 2026-11-18 at $200
+
+## 2008 Pokémon Diamond and Pearl Majestic Dawn Holo Kabutops #6
+`kabutops-majestic-dawn-holo-6` · checked 2026-12-16 · -
+
+- **PSA 10**: 2 sales, newest 2026-11-08 at $16,800
+- **PSA 9**: 3 sales, newest 2026-11-08 at $246
+- **PSA 8**: 5 sales, newest 2026-10-15 at $199
+- **PSA 7**: 1 sale, newest 2026-10-06 at $60
+- **CGC 9.5**: 1 sale, newest 2026-09-27 at $115
+- **CGC 8.5**: 1 sale, newest 2026-10-01 at $53
+
+## 2008 Pokémon Diamond and Pearl Majestic Dawn Holo Leafeon #24
+`leafeon-majestic-dawn-holo-24` · checked 2026-12-16 · -
+
+- **PSA 9**: 4 sales, newest 2026-11-15 at $840
+- **PSA 8**: 4 sales, newest 2026-11-18 at $350
+- **PSA 7**: 1 sale, newest 2026-12-14 at $271
+- **CGC 9**: 1 sale, newest 2026-11-25 at $128
+- **CGC 8.5**: 2 sales, newest 2026-10-11 at $150
+
+## 2008 Pokémon Diamond and Pearl Majestic Dawn Holo Leafeon #7
+`leafeon-majestic-dawn-holo-7` · checked 2026-12-16 · -
+
+- **PSA 9**: 2 sales, newest 2026-11-29 at $1,000
+- **PSA 8**: 6 sales, newest 2026-11-19 at $600
+- **PSA 7**: 5 sales, newest 2026-11-27 at $120
+- **PSA 6**: 1 sale, newest 2026-10-13 at $155
+- **PSA 5**: 2 sales, newest 2026-12-03 at $60
+- **CGC 9**: 5 sales, newest 2026-11-22 at $203
+- **CGC 8.5**: 1 sale, newest 2026-11-02 at $250
+- **CGC 8**: 2 sales, newest 2026-11-24 at $66
+
+## 2008 Pokémon Diamond and Pearl Majestic Dawn Holo Manaphy #8
+`manaphy-majestic-dawn-holo-8` · checked 2026-12-16 · -
+
+- **PSA 9**: 3 sales, newest 2026-10-18 at $1,080
+- **PSA 8**: 1 sale, newest 2026-09-23 at $57
+- **CGC 10**: 1 sale, newest 2026-12-06 at $1,200
+- **CGC 9**: 1 sale, newest 2026-10-03 at $75
+- **BGS 9**: 1 sale, newest 2026-10-01 at $100
+
+## 2008 Pokémon Diamond and Pearl Majestic Dawn Holo Mewtwo #9
+`mewtwo-majestic-dawn-holo-9` · checked 2026-12-16 · -
+
+- **PSA 9**: 4 sales, newest 2026-12-13 at $1,350
+- **PSA 8**: 3 sales, newest 2026-12-09 at $320
+- **PSA 7**: 5 sales, newest 2026-12-11 at $430
+- **PSA 6**: 4 sales, newest 2026-11-22 at $129
+- **PSA 5**: 2 sales, newest 2026-10-26 at $265
+- **PSA 1**: 1 sale, newest 2026-10-07 at $230
+- **CGC 9**: 2 sales, newest 2026-11-01 at $610
+- **CGC 8.5**: 4 sales, newest 2026-12-02 at $231
+- **CGC 8**: 1 sale, newest 2026-10-19 at $305
+- **CGC 7**: 1 sale, newest 2026-09-24 at $130
+- **CGC 6.5**: 1 sale, newest 2026-11-01 at $79
+- **CGC 7.5**: 5 sales, newest 2026-11-23 at $250
+
+## 2008 Pokémon Diamond and Pearl Majestic Dawn Holo Palkia #11
+`palkia-majestic-dawn-holo-11` · checked 2026-12-16 · -
+
+- **PSA 10**: 2 sales, newest 2026-11-05 at $78,902
+- **PSA 9**: 3 sales, newest 2026-11-22 at $1,520
+- **PSA 8**: 5 sales, newest 2026-11-04 at $900
+- **PSA 7**: 1 sale, newest 2026-10-07 at $524
+- **PSA 2**: 1 sale, newest 2026-09-25 at $54
+- **PSA 1**: 1 sale, newest 2026-10-01 at $87
+- **CGC 9.5**: 1 sale, newest 2026-12-03 at $905
+- **CGC 8.5**: 1 sale, newest 2026-09-27 at $210
+- **CGC 8**: 4 sales, newest 2026-11-03 at $250
+- **BGS 8**: 2 sales, newest 2026-12-06 at $299
+
+## 2008 Pokémon Diamond and Pearl Majestic Dawn Holo Phione #12
+`phione-majestic-dawn-holo-12` · checked 2026-12-16 · -
+
+- **PSA 10**: 2 sales, newest 2026-11-15 at $24,600
+- **PSA 9**: 4 sales, newest 2026-12-12 at $295
+- **PSA 8**: 2 sales, newest 2026-10-18 at $179
+- **CGC 9**: 3 sales, newest 2026-12-13 at $62
+
+## 2008 Pokémon Diamond and Pearl Majestic Dawn Holo Rotom #13
+`rotom-majestic-dawn-holo-13` · checked 2026-12-16 · -
+
+- **PSA 10**: 1 sale, newest 2026-11-01 at $18,000
+- **PSA 9**: 1 sale, newest 2026-10-18 at $408
+- **CGC 9.5**: 1 sale, newest 2026-09-29 at $70
+- **CGC 8.5**: 1 sale, newest 2026-11-20 at $125
+
+## 2008 Pokémon Diamond and Pearl Majestic Dawn Holo Zapdos #14
+`zapdos-majestic-dawn-holo-14` · checked 2026-12-16 · -
+
+- **PSA 10**: 2 sales, newest 2026-10-22 at $30,000
+- **PSA 9**: 8 sales, newest 2026-11-29 at $384
+- **PSA 8**: 8 sales, newest 2026-12-06 at $280
+- **PSA 7**: 7 sales, newest 2026-12-11 at $150
+- **PSA 6**: 2 sales, newest 2026-11-21 at $55
+- **PSA 1**: 2 sales, newest 2026-11-19 at $60
+- **CGC 8.5**: 1 sale, newest 2026-11-25 at $76
+- **BGS 8.5**: 1 sale, newest 2026-10-25 at $282
+- **PSA 1.5**: 1 sale, newest 2026-11-24 at $55
+- **PSA 8.5**: 1 sale, newest 2026-10-05 at $800
+
+## 2008 Pokémon Diamond and Pearl Majestic Dawn Reverse Foil Holo Chimchar #56
+`chimchar-majestic-dawn-reverse-holo-56` · checked 2026-12-16 · -
+
+- **PSA 8**: 1 sale, newest 2026-10-30 at $450
+- **CGC 9**: 1 sale, newest 2026-10-11 at $65
+
+## 2008 Pokémon Diamond and Pearl Majestic Dawn Reverse Foil Umbreon #32
+`umbreon-majestic-dawn-reverse-holo-32` · checked 2026-12-16 · -
+
+- **PSA 9**: 9 sales, newest 2026-12-08 at $1,000
+- **PSA 8**: 3 sales, newest 2026-10-29 at $810
+- **PSA 7**: 6 sales, newest 2026-12-08 at $161
+- **PSA 6**: 3 sales, newest 2026-12-12 at $71
+- **CGC 10**: 1 sale, newest 2026-09-19 at $2,999
+- **CGC 9**: 4 sales, newest 2026-12-07 at $494
+- **CGC 8**: 2 sales, newest 2026-10-18 at $219
+- **CGC 5**: 1 sale, newest 2026-10-27 at $50
+- **CGC 6**: 1 sale, newest 2026-10-21 at $79
+
+## 2008 Pokémon Diamond and Pearl Majestic Dawn Reverse Holo Aerodactyl #15
+`aerodactyl-majestic-dawn-reverse-holo-15` · checked 2026-12-16 · -
+
+- **CGC 9**: 1 sale, newest 2026-09-24 at $75
+- **CGC 8.5**: 1 sale, newest 2026-09-27 at $50
+- **BGS 8**: 1 sale, newest 2026-10-07 at $60
+
+## 2008 Pokémon Diamond and Pearl Majestic Dawn Reverse Holo Articuno #1
+`articuno-majestic-dawn-reverse-holo-1` · checked 2026-12-16 · -
+
+- **PSA 9**: 1 sale, newest 2026-10-08 at $1,200
+- **PSA 8**: 1 sale, newest 2026-09-26 at $130
+- **CGC 9.5**: 1 sale, newest 2026-10-17 at $262
+
+## 2008 Pokémon Diamond and Pearl Majestic Dawn Reverse Holo Chimchar #57
+`chimchar-majestic-dawn-reverse-holo-57` · checked 2026-12-16 · -
+
+- **PSA 8**: 2 sales, newest 2026-10-04 at $79
+- **CGC 9.5**: 1 sale, newest 2026-09-22 at $85
+- **CGC 9**: 1 sale, newest 2026-10-01 at $60
+
+## 2008 Pokémon Diamond and Pearl Majestic Dawn Reverse Holo Dialga #4
+`dialga-majestic-dawn-reverse-holo-4` · checked 2026-12-16 · -
+
+- **PSA 8**: 2 sales, newest 2026-11-28 at $300
+- **PSA 7**: 1 sale, newest 2026-09-30 at $280
+- **CGC 10**: 1 sale, newest 2026-09-27 at $1,000
+
+## 2008 Pokémon Diamond and Pearl Majestic Dawn Reverse Holo Eevee #62
+`eevee-majestic-dawn-reverse-holo-62` · checked 2026-12-16 · -
+
+- **PSA 10**: 1 sale, newest 2026-11-01 at $55,200
+- **PSA 8**: 1 sale, newest 2026-09-24 at $300
+- **PSA 7**: 2 sales, newest 2026-10-12 at $220
+- **CGC 10**: 1 sale, newest 2026-09-29 at $1,500
+- **CGC 9**: 1 sale, newest 2026-10-01 at $250
+
+## 2008 Pokémon Diamond and Pearl Majestic Dawn Reverse Holo Eevee #63
+`eevee-majestic-dawn-reverse-holo-63` · checked 2026-12-16 · -
+
+- **PSA 8**: 1 sale, newest 2026-09-24 at $180
+- **PSA 7**: 4 sales, newest 2026-11-13 at $170
+- **CGC 10**: 1 sale, newest 2026-10-04 at $1,050
+
+## 2008 Pokémon Diamond and Pearl Majestic Dawn Reverse Holo Empoleon #17
+`empoleon-majestic-dawn-reverse-holo-17` · checked 2026-12-16 · -
+
+- **PSA 8**: 3 sales, newest 2026-10-29 at $405
+
+## 2008 Pokémon Diamond and Pearl Majestic Dawn Reverse Holo Espeon #18
+`espeon-majestic-dawn-reverse-holo-18` · checked 2026-12-16 · -
+
+- **PSA 10**: 1 sale, newest 2026-11-29 at $16,592
+- **PSA 8**: 2 sales, newest 2026-11-04 at $265
+- **CGC 8.5**: 2 sales, newest 2026-11-22 at $116
+
+## 2008 Pokémon Diamond and Pearl Majestic Dawn Reverse Holo Glaceon #20
+`glaceon-majestic-dawn-reverse-holo-20` · checked 2026-12-16 · -
+
+- **PSA 8**: 6 sales, newest 2026-11-29 at $139
+
+## 2008 Pokémon Diamond and Pearl Majestic Dawn Reverse Holo Glaceon #5
+`glaceon-majestic-dawn-reverse-holo-5` · checked 2026-12-16 · -
+
+- **PSA 9**: 1 sale, newest 2026-09-22 at $569
+- **PSA 8**: 4 sales, newest 2026-10-19 at $215
+- **PSA 5**: 1 sale, newest 2026-11-07 at $115
+
+## 2008 Pokémon Diamond and Pearl Majestic Dawn Reverse Holo Hippowdon #21
+`hippowdon-majestic-dawn-reverse-holo-21` · checked 2026-12-16 · -
+
+- **CGC 10**: 2 sales, newest 2026-12-09 at $300
+
+## 2008 Pokémon Diamond and Pearl Majestic Dawn Reverse Holo Jolteon #23
+`jolteon-majestic-dawn-reverse-holo-23` · checked 2026-12-16 · -
+
+- **PSA 9**: 1 sale, newest 2026-10-15 at $537
+- **CGC 8.5**: 1 sale, newest 2026-09-27 at $79
+
+## 2008 Pokémon Diamond and Pearl Majestic Dawn Reverse Holo Kabutops #6
+`kabutops-majestic-dawn-reverse-holo-6` · checked 2026-12-16 · -
+
+- **PSA 8**: 1 sale, newest 2026-10-25 at $126
+- **CGC 9**: 1 sale, newest 2026-09-27 at $72
+
+## 2008 Pokémon Diamond and Pearl Majestic Dawn Reverse Holo Kangaskhan #38
+`kangaskhan-majestic-dawn-reverse-holo-38` · checked 2026-12-16 · -
+
+- **PSA 10**: 1 sale, newest 2026-10-28 at $5,000
+- **PSA 8**: 1 sale, newest 2026-10-11 at $52
+- **PSA 7**: 1 sale, newest 2026-10-07 at $65
+
+## 2008 Pokémon Diamond and Pearl Majestic Dawn Reverse Holo Leafeon #7
+`leafeon-majestic-dawn-reverse-holo-7` · checked 2026-12-16 · -
+
+- **PSA 9**: 1 sale, newest 2026-10-25 at $372
+- **PSA 8**: 3 sales, newest 2026-11-18 at $171
+- **PSA 7**: 2 sales, newest 2026-12-02 at $105
+- **PSA 6**: 1 sale, newest 2026-10-31 at $100
+
+## 2008 Pokémon Diamond and Pearl Majestic Dawn Reverse Holo Mewtwo #9
+`mewtwo-majestic-dawn-reverse-holo-9` · checked 2026-12-16 · -
+
+- **PSA 10**: 2 sales, newest 2026-12-13 at $19,800
+- **PSA 7**: 3 sales, newest 2026-11-29 at $300
+- **CGC 9**: 1 sale, newest 2026-09-21 at $275
+
+## 2008 Pokémon Diamond and Pearl Majestic Dawn Reverse Holo Moltres #10
+`moltres-majestic-dawn-reverse-holo-10` · checked 2026-12-16 · -
+
+- **PSA 9**: 1 sale, newest 2026-11-29 at $490
+- **BGS 8**: 1 sale, newest 2026-11-19 at $70
+
+## 2008 Pokémon Diamond and Pearl Majestic Dawn Reverse Holo Monferno #41
+`monferno-majestic-dawn-reverse-holo-41` · checked 2026-12-16 · -
+
+- **PSA 9**: 1 sale, newest 2026-10-11 at $600
+- **CGC 10**: 2 sales, newest 2026-11-09 at $293
+
+## 2008 Pokémon Diamond and Pearl Majestic Dawn Reverse Holo Munchlax #68
+`munchlax-majestic-dawn-reverse-holo-68` · checked 2026-12-16 · -
+
+- **PSA 8**: 2 sales, newest 2026-09-24 at $154
+- **CGC 8.5**: 2 sales, newest 2026-09-26 at $175
+
+## 2008 Pokémon Diamond and Pearl Majestic Dawn Reverse Holo Pachirisu #43
+`pachirisu-majestic-dawn-reverse-holo-43` · checked 2026-12-16 · -
+
+- **CGC 9**: 1 sale, newest 2026-09-29 at $150
+- **CGC 8.5**: 1 sale, newest 2026-12-03 at $120
+
+## 2008 Pokémon Diamond and Pearl Majestic Dawn Reverse Holo Palkia #11
+`palkia-majestic-dawn-reverse-holo-11` · checked 2026-12-16 · -
+
+- **PSA 9**: 2 sales, newest 2026-11-18 at $936
+- **PSA 8**: 1 sale, newest 2026-11-18 at $301
+- **PSA 7**: 2 sales, newest 2026-12-09 at $81
+- **PSA 1**: 2 sales, newest 2026-10-21 at $112
+- **CGC 8.5**: 1 sale, newest 2026-11-15 at $153
+
+## 2008 Pokémon Diamond and Pearl Majestic Dawn Reverse Holo Pikachu #70
+`pikachu-majestic-dawn-reverse-holo-70` · checked 2026-12-16 · -
+
+- **PSA 9**: 2 sales, newest 2026-11-29 at $1,602
+- **PSA 8**: 1 sale, newest 2026-12-04 at $500
+- **PSA 7**: 2 sales, newest 2026-11-09 at $77
+- **PSA 6**: 3 sales, newest 2026-12-07 at $86
+- **CGC 9**: 2 sales, newest 2026-11-13 at $680
+- **CGC 8.5**: 1 sale, newest 2026-10-06 at $400
+- **CGC 7**: 1 sale, newest 2026-11-07 at $100
+- **CGC 7.5**: 1 sale, newest 2026-10-17 at $200
+
+## 2008 Pokémon Diamond and Pearl Majestic Dawn Reverse Holo Piplup #72
+`piplup-majestic-dawn-reverse-holo-72` · checked 2026-12-16 · -
+
+- **PSA 9**: 1 sale, newest 2026-09-20 at $570
+- **PSA 8**: 1 sale, newest 2026-09-23 at $96
+- **PSA 7**: 2 sales, newest 2026-11-18 at $118
+
+## 2008 Pokémon Diamond and Pearl Majestic Dawn Reverse Holo Turtwig #78
+`turtwig-majestic-dawn-reverse-holo-78` · checked 2026-12-16 · -
+
+- **PSA 8**: 1 sale, newest 2026-11-12 at $93
+- **CGC 8.5**: 1 sale, newest 2026-10-07 at $100
+
+## 2008 Pokémon Diamond and Pearl Majestic Dawn Reverse Holo Vaporeon #34
+`vaporeon-majestic-dawn-reverse-holo-34` · checked 2026-12-16 · -
+
+- **PSA 9**: 2 sales, newest 2026-11-10 at $250
+- **PSA 8**: 2 sales, newest 2026-11-04 at $153
+- **PSA 7**: 1 sale, newest 2026-10-12 at $130
+- **CGC 8**: 1 sale, newest 2026-10-12 at $75
+
+## 2008 Pokémon Diamond and Pearl Promo 10th Anniversary Japanese Charmander #124
+`charmander-japanese-10th-anniversary-promo-124` · checked 2026-12-16 · -
+
+- **PSA 10**: 3 sales, newest 2026-11-01 at $4,550
+- **PSA 9**: 12 sales, newest 2026-11-25 at $589
+- **PSA 8**: 4 sales, newest 2026-11-29 at $430
+- **PSA 7**: 1 sale, newest 2026-09-22 at $178
+- **PSA 6**: 2 sales, newest 2026-10-28 at $399
+- **PSA 4**: 1 sale, newest 2026-10-19 at $100
+- **PSA 1**: 1 sale, newest 2026-10-12 at $300
+- **CGC 7**: 2 sales, newest 2026-10-25 at $234
+- **CGC 6**: 1 sale, newest 2026-12-13 at $150
+- **CGC 6.5**: 1 sale, newest 2026-11-08 at $138
+
+## 2008 Pokémon Diamond and Pearl Promo Japanese Autumn Battle Road Holo Gible #097DPP
+`gible-japanese-promo-holo-97` · checked 2026-12-16 · -
+
+- **PSA 10**: 2 sales, newest 2026-10-13 at $600
+- **PSA 9**: 2 sales, newest 2026-11-15 at $150
+
+## 2008 Pokémon Diamond and Pearl Promo Japanese Card Exchange Holo Pichu #112DPP
+`pichu-japanese-promo-holo-112` · checked 2026-12-16 · -
+
+- **PSA 10**: 12 sales, newest 2026-11-22 at $1,988
+- **PSA 9**: 10 sales, newest 2026-12-13 at $347
+- **PSA 8**: 4 sales, newest 2026-12-10 at $201
+- **PSA 7**: 3 sales, newest 2026-12-10 at $150
+- **PSA 5**: 1 sale, newest 2026-10-03 at $192
+- **CGC 9.5**: 1 sale, newest 2026-12-06 at $550
+- **CGC 7**: 1 sale, newest 2026-12-13 at $91
+- **BGS 10**: 1 sale, newest 2026-10-18 at $4,080
+- **BGS 9.5**: 1 sale, newest 2026-09-24 at $618
+- **CGC 5**: 1 sale, newest 2026-10-08 at $115
+- **CGC 5.5**: 1 sale, newest 2026-11-06 at $269
+
+## 2008 Pokémon Diamond and Pearl Promo Japanese Card Exchange Holo Raichu #114DPP
+`raichu-japanese-promo-holo-114` · checked 2026-12-16 · -
+
+- **PSA 10**: 6 sales, newest 2026-12-02 at $1,250
+- **PSA 9**: 7 sales, newest 2026-11-19 at $214
+- **PSA 8**: 4 sales, newest 2026-12-09 at $183
+
+## 2008 Pokémon Diamond and Pearl Promo Japanese Cry From Mysterious/Temple of Anger Official Visual Book Heatran Lv.X #092DPP
+`heatran-lv-x-japanese-promo-92` · checked 2026-12-16 · -
+
+- **PSA 10**: 6 sales, newest 2026-12-08 at $451
+- **PSA 9**: 2 sales, newest 2026-12-06 at $93
+
+## 2008 Pokémon Diamond and Pearl Promo Japanese Cry From the Mysterious Temple of Anger Dialga Lv X #107DPP
+`dialga-lv-x-japanese-promo-107` · checked 2026-12-16 · -
+
+- **PSA 10**: 16 sales, newest 2026-11-30 at $840
+- **PSA 9**: 10 sales, newest 2026-11-29 at $275
+- **PSA 8**: 5 sales, newest 2026-12-05 at $180
+- **PSA 7**: 1 sale, newest 2026-10-15 at $112
+- **PSA 5**: 1 sale, newest 2026-10-08 at $57
+- **CGC 9**: 1 sale, newest 2026-11-19 at $123
+- **CGC 8.5**: 3 sales, newest 2026-12-06 at $84
+- **CGC 7.5**: 1 sale, newest 2026-11-01 at $52
+
+## 2008 Pokémon Diamond and Pearl Promo Japanese Holo Empoleon Lv X #078DPP
+`empoleon-lv-x-japanese-promo-holo-78` · checked 2026-12-16 · -
+
+- **PSA 10**: 16 sales, newest 2026-12-09 at $910
+- **PSA 9**: 4 sales, newest 2026-12-06 at $188
+- **PSA 8**: 1 sale, newest 2026-12-05 at $94
+- **CGC 8.5**: 1 sale, newest 2026-11-25 at $105
+
+## 2008 Pokémon Diamond and Pearl Promo Japanese Meiji Chocolate March Probopass #090DPP
+`probopass-japanese-promo-90` · checked 2026-12-16 · -
+
+- **PSA 10**: 1 sale, newest 2026-12-03 at $264
+- **PSA 9**: 2 sales, newest 2026-10-01 at $58
+
+## 2008 Pokémon Diamond and Pearl Promo Japanese Spring Battle Road Holo Pikachu #095
+`pikachu-japanese-promo-holo-95` · checked 2026-12-16 · -
+
+- **PSA 10**: 16 sales, newest 2026-12-09 at $830
+- **PSA 9**: 16 sales, newest 2026-11-30 at $120
+- **PSA 8**: 3 sales, newest 2026-10-17 at $125
+- **PSA 7**: 4 sales, newest 2026-12-10 at $61
+- **CGC 10**: 2 sales, newest 2026-11-08 at $410
+- **CGC 9**: 1 sale, newest 2026-11-10 at $104
+
+## 2008 Pokémon Diamond and Pearl Promo Meiji Chocolate Japanese Combee #081DPP
+`combee-japanese-meiji-chocolate-promo-81` · checked 2026-12-16 · -
+
+- **PSA 10**: 2 sales, newest 2026-12-05 at $182
+
+## 2008 Pokémon Diamond and Pearl Promo Premium Box Darkrai #DP24
+`darkrai-promo-dp24` · checked 2026-12-16 · -
+
+- **PSA 9**: 2 sales, newest 2026-10-18 at $3,250
+- **PSA 8**: 3 sales, newest 2026-10-30 at $710
+- **PSA 7**: 1 sale, newest 2026-12-08 at $148
+- **PSA 6**: 1 sale, newest 2026-12-13 at $93
+- **PSA 2**: 1 sale, newest 2026-10-17 at $50
+- **PSA 1**: 1 sale, newest 2026-10-06 at $66
+- **CGC 9**: 1 sale, newest 2026-11-19 at $306
+- **CGC 6.5**: 1 sale, newest 2026-10-04 at $50
+- **CGC 7.5**: 1 sale, newest 2026-11-13 at $60
+
+## 2008 Pokémon Diamond and Pearl Promos Japanese Autumn Battle Road Gabite #103DPP
+`gabite-japanese-promo-103` · checked 2026-12-16 · -
+
+- **PSA 10**: 5 sales, newest 2026-11-15 at $350
+- **PSA 9**: 2 sales, newest 2026-12-10 at $100
+- **CGC 6**: 1 sale, newest 2026-10-11 at $56
+
+## 2008 Pokémon Diamond and Pearl Regigigas Half Deck Japanese 1st Edition Regigigas
+`regigigas-japanese-half-deck-1st-edition` · checked 2026-12-16 · -
+
+- **PSA 10**: 3 sales, newest 2026-11-12 at $300
+- **PSA 9**: 1 sale, newest 2026-11-29 at $60
+
+## 2008 Pokémon Diamond and Pearl Secret Wonders Shellos East Sea #106
+`shellos-east-sea-secret-wonders-106` · checked 2026-12-16 · -
+
+- **CGC 9**: 1 sale, newest 2026-10-05 at $94
+- **CGC 6.5**: 1 sale, newest 2026-12-12 at $90
+- **CGC 7.5**: 1 sale, newest 2026-10-12 at $50
+
+## 2008 Pokémon Diamond and Pearl Stormfront '09 Burger King Collection Platinum Reverse Holo Pichu #9
+`pichu-stormfront-09-burger-king-collection-reverse-holo-9` · checked 2026-12-16 · -
+
+- **PSA 9**: 2 sales, newest 2026-10-04 at $2,350
+- **PSA 8**: 4 sales, newest 2026-12-07 at $500
+- **PSA 7**: 3 sales, newest 2026-12-06 at $156
+- **PSA 6**: 3 sales, newest 2026-11-22 at $91
+- **PSA 5**: 1 sale, newest 2026-09-29 at $150
+- **PSA 3**: 1 sale, newest 2026-11-02 at $94
+- **PSA 1**: 1 sale, newest 2026-10-19 at $95
+- **CGC 8.5**: 1 sale, newest 2026-10-12 at $370
+- **CGC 7**: 1 sale, newest 2026-10-25 at $126
+- **CGC 7.5**: 1 sale, newest 2026-09-29 at $174
+
+## 2008 Pokémon Diamond and Pearl Stormfront Holo Charmander #101
+`charmander-stormfront-holo-101` · checked 2026-12-16 · -
+
+- **PSA 9**: 3 sales, newest 2026-11-22 at $432
+- **PSA 8**: 9 sales, newest 2026-11-01 at $376
+- **PSA 7**: 11 sales, newest 2026-12-02 at $192
+- **PSA 6**: 2 sales, newest 2026-11-04 at $103
+- **PSA 1**: 1 sale, newest 2026-11-11 at $119
+- **CGC 9**: 1 sale, newest 2026-11-19 at $139
+- **CGC 8**: 1 sale, newest 2026-10-06 at $245
+- **BGS 9**: 3 sales, newest 2026-11-19 at $288
+
+## 2008 Pokémon Diamond and Pearl Stormfront Holo Charmeleon #102
+`charmeleon-stormfront-holo-102` · checked 2026-12-16 · -
+
+- **PSA 10**: 6 sales, newest 2026-11-26 at $24,484
+- **PSA 9**: 11 sales, newest 2026-12-13 at $410
+- **PSA 8**: 8 sales, newest 2026-12-12 at $163
+- **PSA 7**: 4 sales, newest 2026-11-30 at $120
+- **PSA 6**: 3 sales, newest 2026-12-13 at $78
+- **CGC 9.5**: 2 sales, newest 2026-12-10 at $250
+- **CGC 9**: 1 sale, newest 2026-10-22 at $550
+- **CGC 8.5**: 4 sales, newest 2026-11-18 at $103
+- **BGS 9**: 1 sale, newest 2026-10-10 at $460
+- **BGS 8.5**: 1 sale, newest 2026-11-19 at $128
+
+## 2008 Pokémon Diamond and Pearl Stormfront Holo Dusknoir #1
+`dusknoir-stormfront-holo-1` · checked 2026-12-16 · -
+
+- **PSA 10**: 1 sale, newest 2026-10-18 at $13,800
+- **PSA 9**: 3 sales, newest 2026-11-05 at $268
+- **PSA 8**: 7 sales, newest 2026-11-08 at $89
+- **PSA 7**: 1 sale, newest 2026-11-19 at $65
+- **CGC 10**: 2 sales, newest 2026-11-29 at $384
+- **CGC 9**: 1 sale, newest 2026-11-09 at $65
+
+## 2008 Pokémon Diamond and Pearl Stormfront Holo Empoleon #2
+`empoleon-stormfront-holo-2` · checked 2026-12-16 · -
+
+- **PSA 9**: 7 sales, newest 2026-11-29 at $380
+- **PSA 8**: 3 sales, newest 2026-11-07 at $143
+- **CGC 9.5**: 1 sale, newest 2026-11-26 at $51
+
+## 2008 Pokémon Diamond and Pearl Stormfront Holo Infernape #3
+`infernape-stormfront-holo-3` · checked 2026-12-16 · -
+
+- **PSA 10**: 2 sales, newest 2026-11-08 at $10,000
+- **PSA 9**: 4 sales, newest 2026-10-30 at $510
+- **PSA 8**: 2 sales, newest 2026-11-26 at $175
+- **PSA 5**: 1 sale, newest 2026-11-25 at $60
+- **CGC 9.5**: 2 sales, newest 2026-11-26 at $170
+- **CGC 9**: 2 sales, newest 2026-12-13 at $288
+
+## 2008 Pokémon Diamond and Pearl Stormfront Holo Lumineon #4
+`lumineon-stormfront-holo-4` · checked 2026-12-16 · -
+
+- **PSA 9**: 1 sale, newest 2026-09-22 at $134
+- **PSA 8**: 2 sales, newest 2026-10-29 at $86
+
+## 2008 Pokémon Diamond and Pearl Stormfront Holo Magnezone #5
+`magnezone-stormfront-holo-5` · checked 2026-12-16 · -
+
+- **PSA 9**: 2 sales, newest 2026-10-30 at $399
+- **PSA 8**: 3 sales, newest 2026-10-25 at $91
+- **CGC 9.5**: 1 sale, newest 2026-11-26 at $55
+
+## 2008 Pokémon Diamond and Pearl Stormfront Holo Mismagius #7
+`mismagius-stormfront-holo-7` · checked 2026-12-16 · -
+
+- **PSA 9**: 5 sales, newest 2026-11-15 at $170
+- **PSA 8**: 3 sales, newest 2026-10-22 at $158
+
+## 2008 Pokémon Diamond and Pearl Stormfront Holo Raichu #8
+`raichu-stormfront-holo-8` · checked 2026-12-16 · -
+
+- **PSA 10**: 2 sales, newest 2026-11-22 at $8,400
+- **PSA 9**: 4 sales, newest 2026-10-11 at $660
+- **PSA 8**: 2 sales, newest 2026-10-29 at $361
+- **PSA 7**: 1 sale, newest 2026-09-20 at $50
+- **PSA 6**: 1 sale, newest 2026-10-23 at $60
+- **CGC 9.5**: 1 sale, newest 2026-11-19 at $93
+- **CGC 9**: 1 sale, newest 2026-10-03 at $125
+- **CGC 8.5**: 2 sales, newest 2026-10-25 at $90
+
+## 2008 Pokémon Diamond and Pearl Stormfront Holo Regigigas #9
+`regigigas-stormfront-holo-9` · checked 2026-12-16 · -
+
+- **PSA 9**: 4 sales, newest 2026-11-03 at $500
+- **PSA 8**: 3 sales, newest 2026-10-18 at $178
+- **CGC 10**: 2 sales, newest 2026-10-03 at $400
+- **CGC 9**: 2 sales, newest 2026-10-03 at $50
+- **CGC 8.5**: 1 sale, newest 2026-11-13 at $51
+
+## 2008 Pokémon Diamond and Pearl Stormfront Holo Torterra #11
+`torterra-stormfront-holo-11` · checked 2026-12-16 · -
+
+- **PSA 9**: 5 sales, newest 2026-11-13 at $636
+- **PSA 8**: 7 sales, newest 2026-10-22 at $178
+- **PSA 7**: 4 sales, newest 2026-12-11 at $100
+- **CGC 9.5**: 1 sale, newest 2026-11-26 at $151
+- **CGC 9**: 1 sale, newest 2026-10-01 at $53
+- **CGC 8.5**: 1 sale, newest 2026-10-28 at $61
+
+## 2008 Pokémon Diamond and Pearl Stormfront Japanese Holo Shaymin Lv X #12
+`shaymin-lv-x-japanese-stormfront-holo-12` · checked 2026-12-16 · -
+
+- **PSA 10**: 2 sales, newest 2026-11-13 at $900
+
+## 2008 Pokémon Diamond and Pearl Stormfront Reverse Holo Bagon #53
+`bagon-stormfront-reverse-holo-53` · checked 2026-12-16 · -
+
+- **PSA 9**: 1 sale, newest 2026-09-19 at $1,000
+- **PSA 7**: 1 sale, newest 2026-11-29 at $81
+
+## 2008 Pokémon Diamond and Pearl Stormfront Reverse Holo Cherubi #56
+`cherubi-stormfront-reverse-holo-56` · checked 2026-12-16 · -
+
+- **CGC 9.5**: 3 sales, newest 2026-12-03 at $63
+
+## 2008 Pokémon Diamond and Pearl Stormfront Reverse Holo Drifloon #SH1
+`drifloon-stormfront-reverse-holo-sh1` · checked 2026-12-16 · -
+
+- **PSA 9**: 4 sales, newest 2026-12-03 at $1,440
+- **PSA 8**: 1 sale, newest 2026-12-13 at $372
+- **PSA 7**: 1 sale, newest 2026-09-29 at $300
+- **PSA 5**: 2 sales, newest 2026-11-01 at $130
+- **CGC 8.5**: 2 sales, newest 2026-12-13 at $336
+
+## 2008 Pokémon Diamond and Pearl Stormfront Reverse Holo Dusclops #34
+`dusclops-stormfront-reverse-holo-34` · checked 2026-12-16 · -
+
+- **CGC 10**: 1 sale, newest 2026-10-26 at $190
+- **CGC 9**: 1 sale, newest 2026-10-27 at $60
+
+## 2008 Pokémon Diamond and Pearl Stormfront Reverse Holo Dusclops #35
+`dusclops-stormfront-reverse-holo-35` · checked 2026-12-16 · -
+
+- **PSA 8**: 3 sales, newest 2026-10-14 at $79
+- **CGC 9.5**: 2 sales, newest 2026-12-03 at $98
+
+## 2008 Pokémon Diamond and Pearl Stormfront Reverse Holo Dusknoir #17
+`dusknoir-stormfront-reverse-holo-17` · checked 2026-12-16 · -
+
+- **PSA 8**: 1 sale, newest 2026-11-26 at $250
+- **CGC 9.5**: 1 sale, newest 2026-11-26 at $55
+
+## 2008 Pokémon Diamond and Pearl Stormfront Reverse Holo Duskull #SH2
+`duskull-stormfront-reverse-holo-sh2` · checked 2026-12-16 · -
+
+- **PSA 9**: 4 sales, newest 2026-12-03 at $3,520
+- **PSA 8**: 3 sales, newest 2026-11-01 at $519
+- **PSA 7**: 4 sales, newest 2026-10-13 at $800
+- **PSA 6**: 3 sales, newest 2026-10-24 at $340
+- **PSA 5**: 2 sales, newest 2026-12-10 at $169
+- **PSA 1**: 1 sale, newest 2026-12-04 at $200
+- **CGC 9**: 1 sale, newest 2026-09-19 at $599
+- **CGC 8**: 1 sale, newest 2026-11-22 at $204
+
+## 2008 Pokémon Diamond and Pearl Stormfront Reverse Holo Empoleon #2
+`empoleon-stormfront-reverse-holo-2` · checked 2026-12-16 · -
+
+- **PSA 9**: 1 sale, newest 2026-12-13 at $870
+- **PSA 8**: 1 sale, newest 2026-12-13 at $71
+
+## 2008 Pokémon Diamond and Pearl Stormfront Reverse Holo Gastly #62
+`gastly-stormfront-reverse-holo-62` · checked 2026-12-16 · -
+
+- **PSA 8**: 1 sale, newest 2026-12-02 at $169
+- **PSA 7**: 2 sales, newest 2026-11-22 at $106
+- **CGC 9**: 1 sale, newest 2026-10-11 at $252
+
+## 2008 Pokémon Diamond and Pearl Stormfront Reverse Holo Gengar #18
+`gengar-stormfront-reverse-holo-18` · checked 2026-12-16 · -
+
+- **PSA 9**: 1 sale, newest 2026-11-05 at $4,750
+- **PSA 8**: 12 sales, newest 2026-12-10 at $910
+- **PSA 7**: 2 sales, newest 2026-11-25 at $468
+- **PSA 6**: 6 sales, newest 2026-12-14 at $500
+- **PSA 5**: 3 sales, newest 2026-11-29 at $217
+- **PSA 2**: 1 sale, newest 2026-09-28 at $90
+- **CGC 5.5**: 1 sale, newest 2026-10-12 at $201
+
+## 2008 Pokémon Diamond and Pearl Stormfront Reverse Holo Grovyle #39
+`grovyle-stormfront-reverse-holo-39` · checked 2026-12-16 · -
+
+- **PSA 8**: 2 sales, newest 2026-10-28 at $150
+- **CGC 9.5**: 1 sale, newest 2026-11-26 at $81
+
+## 2008 Pokémon Diamond and Pearl Stormfront Reverse Holo Haunter #40
+`haunter-stormfront-reverse-holo-40` · checked 2026-12-16 · -
+
+- **PSA 8**: 2 sales, newest 2026-11-12 at $350
+- **PSA 7**: 2 sales, newest 2026-11-19 at $78
+- **PSA 6**: 1 sale, newest 2026-11-11 at $51
+- **CGC 9.5**: 1 sale, newest 2026-10-12 at $499
+- **CGC 9**: 3 sales, newest 2026-10-25 at $300
+- **CGC 8.5**: 1 sale, newest 2026-12-13 at $67
+
+## 2008 Pokémon Diamond and Pearl Stormfront Reverse Holo Infernape #3
+`infernape-stormfront-reverse-holo-3` · checked 2026-12-16 · -
+
+- **PSA 10**: 1 sale, newest 2026-09-20 at $9,300
+- **CGC 9**: 1 sale, newest 2026-11-02 at $135
+
+## 2008 Pokémon Diamond and Pearl Stormfront Reverse Holo Larvitar #63
+`larvitar-stormfront-reverse-holo-63` · checked 2026-12-16 · -
+
+- **CGC 9**: 1 sale, newest 2026-11-26 at $66
+- **CGC 8.5**: 1 sale, newest 2026-10-11 at $94
+
+## 2008 Pokémon Diamond and Pearl Stormfront Reverse Holo Lumineon #4
+`lumineon-stormfront-reverse-holo-4` · checked 2026-12-16 · -
+
+- **CGC 9**: 2 sales, newest 2026-12-12 at $63
+
+## 2008 Pokémon Diamond and Pearl Stormfront Reverse Holo Magikarp #65
+`magikarp-stormfront-reverse-holo-65` · checked 2026-12-16 · -
+
+- **PSA 7**: 1 sale, newest 2026-09-22 at $133
+- **PSA 6**: 3 sales, newest 2026-12-13 at $114
+- **CGC 9.5**: 3 sales, newest 2026-12-09 at $515
+- **CGC 8**: 2 sales, newest 2026-10-19 at $111
+
+## 2008 Pokémon Diamond and Pearl Stormfront Reverse Holo Mamoswine #21
+`mamoswine-stormfront-reverse-holo-21` · checked 2026-12-16 · -
+
+- **CGC 10**: 1 sale, newest 2026-12-09 at $220
+- **CGC 9.5**: 1 sale, newest 2026-12-01 at $65
+
+## 2008 Pokémon Diamond and Pearl Stormfront Reverse Holo Pichu #45
+`pichu-stormfront-reverse-holo-45` · checked 2026-12-16 · -
+
+- **PSA 7**: 1 sale, newest 2026-11-19 at $60
+- **CGC 8.5**: 2 sales, newest 2026-10-14 at $125
+
+## 2008 Pokémon Diamond and Pearl Stormfront Reverse Holo Raichu #8
+`raichu-stormfront-reverse-holo-8` · checked 2026-12-16 · -
+
+- **PSA 9**: 1 sale, newest 2026-10-27 at $130
+- **PSA 8**: 1 sale, newest 2026-11-11 at $83
+- **CGC 9**: 1 sale, newest 2026-09-27 at $50
+- **CGC 8**: 1 sale, newest 2026-10-01 at $50
+
+## 2008 Pokémon Diamond and Pearl Stormfront Reverse Holo Sceptile #10
+`sceptile-stormfront-reverse-holo-10` · checked 2026-12-16 · -
+
+- **CGC 9**: 1 sale, newest 2026-11-26 at $61
+- **CGC 8.5**: 2 sales, newest 2026-10-14 at $60
+
+## 2008 Pokémon Diamond and Pearl Stormfront Reverse Holo Tyranitar #30
+`tyranitar-stormfront-reverse-holo-30` · checked 2026-12-16 · -
+
+- **PSA 10**: 1 sale, newest 2026-11-15 at $9,000
+- **PSA 8**: 1 sale, newest 2026-10-01 at $160
+- **PSA 7**: 2 sales, newest 2026-10-11 at $100
+- **CGC 9**: 2 sales, newest 2026-10-08 at $105
+- **CGC 8.5**: 1 sale, newest 2026-12-07 at $99
+
+## 2008 Pokémon Diamond and Pearl Stormfront Reverse Holo Voltorb #SH3
+`voltorb-stormfront-reverse-holo-sh3` · checked 2026-12-16 · -
+
+- **PSA 9**: 5 sales, newest 2026-12-03 at $2,525
+- **PSA 8**: 2 sales, newest 2026-11-30 at $430
+- **PSA 7**: 5 sales, newest 2026-11-23 at $439
+- **PSA 6**: 2 sales, newest 2026-11-14 at $139
+- **PSA 5**: 2 sales, newest 2026-12-07 at $150
+- **PSA 3**: 1 sale, newest 2026-09-30 at $70
+- **CGC 8**: 1 sale, newest 2026-11-01 at $228
+
+## 2008 Pokémon Diamond and Pearl Temple of Anger Japanese 1st Edition Jirachi #443
+`jirachi-japanese-temple-of-anger-1st-edition-443` · checked 2026-12-16 · -
+
+- **PSA 8**: 1 sale, newest 2026-10-09 at $59
+- **CGC 10**: 1 sale, newest 2026-12-13 at $53
+
+## 2008 Pokémon Dp Entry Pack Dpt Giratina Half Deck 1st Edition Japanese Giratina #008
+`giratina-japanese-entry-pack-dpt-half-deck-1st-edition-8` · checked 2026-12-16 · -
+
+- **PSA 10**: 10 sales, newest 2026-11-29 at $1,325
+- **PSA 9**: 4 sales, newest 2026-11-27 at $148
+- **PSA 8**: 2 sales, newest 2026-11-09 at $61
+- **CGC 9**: 3 sales, newest 2026-11-30 at $210
+- **BGS 9.5**: 1 sale, newest 2026-12-03 at $910
+
+## 2008 Pokémon Dp Entry Pack Dpt Giratina Half Deck 1st Edition Japanese Torterra #003
+`torterra-japanese-entry-pack-dpt-giratina-half-deck-1st-edition-3` · checked 2026-12-16 · -
+
+- **PSA 10**: 1 sale, newest 2026-10-06 at $440
+- **PSA 9**: 1 sale, newest 2026-12-06 at $51
+
+## 2008 Pokémon Dp Giratina Vs Dialga Deck Kit Dialga Half Deck Japanese 1st Edition Holo Dialga #007
+`dialga-japanese-giratina-vs-deck-kit-half-deck-1st-edition-holo-7` · checked 2026-12-16 · -
+
+- **PSA 10**: 3 sales, newest 2026-11-28 at $700
+- **PSA 9**: 8 sales, newest 2026-11-13 at $56
+- **PSA 8**: 2 sales, newest 2026-11-16 at $55
+- **CGC 10**: 3 sales, newest 2026-11-22 at $72
+
+## 2008 Pokémon Dp Giratina Vs Dialga Deck Kit Giratina Half Deck 1st Edition Japanese Dusknoir #006
+`dusknoir-japanese-giratina-vs-dialga-deck-kit-giratina-half-deck-1st-edition-6` · checked 2026-12-16 · -
+
+- **PSA 10**: 2 sales, newest 2026-10-01 at $300
+
+## 2008 Pokémon Dp Giratina Vs Dialga Deck Kit Giratina Half Deck 1st Edition Japanese Treecko #001
+`treecko-japanese-giratina-vs-dialga-deck-kit-giratina-half-deck-1st-edition-1` · checked 2026-12-16 · -
+
+- **PSA 10**: 3 sales, newest 2026-12-01 at $455
+- **PSA 9**: 1 sale, newest 2026-09-28 at $69
+
+## 2008 Pokémon Dp Heatran Vs Regigigas Competition Deck Kit 1st Edition Japanese Mewtwo #150
+`mewtwo-japanese-heatran-vs-regigigas-competition-deck-kit-1st-edition-150` · checked 2026-12-16 · -
+
+- **PSA 10**: 5 sales, newest 2026-11-13 at $817
+- **PSA 9**: 1 sale, newest 2026-09-20 at $96
+- **BGS 9.5**: 1 sale, newest 2026-11-03 at $600
+
+## 2008 Pokémon Dp Majestic Dawn Promos Leafeon (Holofoil Forest Force Theme Deck Exclusive) #24100
+`leafeon-holofoil-forest-force-theme-deck-exclusive-majestic-dawn-promo-24100` · checked 2026-12-16 · -
+
+- **BGS 8.5**: 2 sales, newest 2026-11-19 at $145
+
+## 2008 Pokémon Dp Promos Mewtwo #DP28
+`mewtwo-promo-dp28` · checked 2026-12-16 · -
+
+- **PSA 8**: 2 sales, newest 2026-12-11 at $1,398
+- **PSA 7**: 5 sales, newest 2026-12-13 at $433
+- **PSA 6**: 3 sales, newest 2026-12-13 at $455
+- **PSA 5**: 1 sale, newest 2026-12-10 at $103
+
+## 2008 Pokémon Dp Promos Regigigas #DP40
+`regigigas-promo-dp40` · checked 2026-12-16 · -
+
+- **PSA 6**: 1 sale, newest 2026-10-28 at $76
+- **CGC 8.5**: 1 sale, newest 2026-11-07 at $129
+
+## 2008 Pokémon Dpt Series Promos Arceus #040DPtP
+`arceus-dpt-series-promo-40` · checked 2026-12-16 · -
+
+- **PSA 10**: 3 sales, newest 2026-11-01 at $900
+- **PSA 9**: 1 sale, newest 2026-10-15 at $250
+
+## 2008 Pokémon Dpt Series Promos Movie Commemoration Special Pack 2009 Michina Temple #044DPtP
+`michina-temple-dpt-series-promo-44` · checked 2026-12-16 · -
+
+- **PSA 10**: 5 sales, newest 2026-10-04 at $936
+- **PSA 9**: 1 sale, newest 2026-10-01 at $188
+- **CGC 10**: 1 sale, newest 2026-09-27 at $208
+
+## 2008 Pokémon Dpt Series Promos Victory Medal #036DPtP
+`victory-medal-dpt-series-promo-36` · checked 2026-12-16 · -
+
+- **PSA 10**: 2 sales, newest 2026-10-06 at $635
+- **PSA 9**: 3 sales, newest 2026-10-26 at $300
+- **PSA 8**: 1 sale, newest 2026-10-25 at $131
+
+## 2008 Pokémon Dpt Series Promos Victory Medal #051DPtP
+`victory-medal-dpt-series-promo-51` · checked 2026-12-16 · -
+
+- **PSA 10**: 2 sales, newest 2026-11-13 at $949
+- **PSA 9**: 3 sales, newest 2026-12-13 at $399
+- **CGC 8.5**: 1 sale, newest 2026-10-30 at $288
+
+## 2008 Pokémon Galactic's Conquest Japanese 1st Edition Holo Giratina #51
+`giratina-japanese-galactics-conquest-1st-edition-holo-51` · checked 2026-12-16 · -
+
+- **PSA 10**: 16 sales, newest 2026-11-29 at $835
+- **PSA 9**: 9 sales, newest 2026-12-11 at $398
+- **PSA 8**: 3 sales, newest 2026-12-07 at $175
+- **PSA 7**: 2 sales, newest 2026-12-06 at $92
+- **PSA 6**: 2 sales, newest 2026-11-08 at $62
+- **CGC 9**: 3 sales, newest 2026-11-22 at $114
+- **CGC 8**: 2 sales, newest 2026-12-12 at $150
+- **BGS 9**: 1 sale, newest 2026-10-06 at $200
+
+## 2008 Pokémon Galactic's Conquest Japanese 1st Edition Manectric #38
+`manectric-japanese-galactics-conquest-1st-edition-38` · checked 2026-12-16 · -
+
+- **PSA 10**: 4 sales, newest 2026-12-08 at $332
+- **CGC 10**: 1 sale, newest 2026-10-13 at $75
+
+## 2008 Pokémon Galactic's Conquest Japanese 1st Edition Weavile G #61
+`weavile-g-japanese-galactics-conquest-1st-edition-61` · checked 2026-12-16 · -
+
+- **PSA 10**: 3 sales, newest 2026-12-02 at $480
+- **PSA 9**: 3 sales, newest 2026-11-10 at $55
+
+## 2008 Pokémon Galactic's Conquest Japanese Holo Palkia G #32
+`palkia-g-japanese-galactics-conquest-holo-32` · checked 2026-12-16 · -
+
+- **PSA 10**: 5 sales, newest 2026-11-19 at $391
+
+## 2008 Pokémon Galactics Conquest 1st Edition Japanese Delcatty #76
+`delcatty-japanese-galactics-conquest-1st-edition-76` · checked 2026-12-16 · -
+
+- **PSA 10**: 2 sales, newest 2026-10-08 at $500
+
+## 2008 Pokémon Galactics Conquest 1st Edition Japanese Electabuzz #95
+`electabuzz-japanese-galactics-conquest-1st-edition-95` · checked 2026-12-16 · -
+
+- **PSA 9**: 2 sales, newest 2026-10-23 at $150
+- **PSA 8**: 1 sale, newest 2026-10-26 at $80
+
+## 2008 Pokémon Galactics Conquest 1st Edition Japanese Hitmonchan #96
+`hitmonchan-japanese-galactics-conquest-1st-edition-96` · checked 2026-12-16 · -
+
+- **PSA 10**: 7 sales, newest 2026-12-11 at $518
+- **PSA 9**: 4 sales, newest 2026-10-16 at $75
+
+## 2008 Pokémon Galactics Conquest 1st Edition Japanese Houndoom #19
+`houndoom-japanese-galactics-conquest-1st-edition-19` · checked 2026-12-16 · -
+
+- **PSA 10**: 2 sales, newest 2026-11-20 at $105
+- **PSA 9**: 2 sales, newest 2026-12-06 at $51
+
+## 2008 Pokémon Galactics Conquest 1st Edition Japanese Psyduck #26
+`psyduck-japanese-galactics-conquest-1st-edition-26` · checked 2026-12-16 · -
+
+- **PSA 10**: 6 sales, newest 2026-12-11 at $514
+- **PSA 9**: 5 sales, newest 2026-11-20 at $140
+- **CGC 10**: 1 sale, newest 2026-10-15 at $187
+- **CGC 9**: 1 sale, newest 2026-11-05 at $74
+
+## 2008 Pokémon Galactics Conquest 1st Edition Japanese Rampardos #56
+`rampardos-japanese-galactics-conquest-1st-edition-56` · checked 2026-12-16 · -
+
+- **PSA 10**: 1 sale, newest 2026-11-26 at $380
+- **CGC 10**: 2 sales, newest 2026-12-09 at $125
+
+## 2008 Pokémon Galactics Conquest 1st Edition Japanese Scyther #94
+`scyther-japanese-galactics-conquest-1st-edition-94` · checked 2026-12-16 · -
+
+- **PSA 10**: 2 sales, newest 2026-12-02 at $579
+- **PSA 9**: 6 sales, newest 2026-10-25 at $101
+- **PSA 8**: 1 sale, newest 2026-10-22 at $60
+
+## 2008 Pokémon Galactics Conquest 1st Edition Japanese Shaymin #14
+`shaymin-japanese-galactics-conquest-1st-edition-14` · checked 2026-12-16 · -
+
+- **PSA 10**: 3 sales, newest 2026-11-17 at $255
+- **PSA 9**: 2 sales, newest 2026-10-11 at $100
+- **CGC 10**: 1 sale, newest 2026-10-31 at $80
+
+## 2008 Pokémon Galactics Conquest 1st Edition Japanese Shaymin Lv X #15
+`shaymin-lv-x-japanese-galactics-conquest-1st-edition-15` · checked 2026-12-16 · -
+
+- **PSA 10**: 4 sales, newest 2026-11-04 at $900
+- **PSA 9**: 3 sales, newest 2026-12-11 at $91
+- **PSA 8**: 2 sales, newest 2026-10-08 at $95
+- **PSA 1**: 1 sale, newest 2026-09-28 at $50
+- **CGC 10**: 1 sale, newest 2026-11-16 at $153
+- **CGC 9**: 1 sale, newest 2026-10-03 at $88
+- **CGC 8**: 1 sale, newest 2026-11-03 at $67
+
+## 2008 Pokémon Galactics Conquest 1st Edition Japanese Vulpix #17
+`vulpix-japanese-galactics-conquest-1st-edition-17` · checked 2026-12-16 · -
+
+- **PSA 9**: 1 sale, newest 2026-10-18 at $889
+- **PSA 8**: 1 sale, newest 2026-10-07 at $255
+- **PSA 7**: 1 sale, newest 2026-11-01 at $140
+
+## 2008 Pokémon Galactics Conquest Japanese 1st Edition Holo Blastoise #25
+`blastoise-japanese-galactics-conquest-1st-edition-holo-25` · checked 2026-12-16 · -
+
+- **PSA 10**: 8 sales, newest 2026-12-11 at $594
+- **PSA 9**: 8 sales, newest 2026-12-08 at $153
+- **PSA 8**: 4 sales, newest 2026-12-06 at $123
+- **CGC 10**: 3 sales, newest 2026-11-03 at $320
+- **CGC 8.5**: 1 sale, newest 2026-12-06 at $53
+- **CGC 6**: 1 sale, newest 2026-12-09 at $74
+- **CGC 7.5**: 1 sale, newest 2026-10-24 at $96
+
+## 2008 Pokémon Galactics Conquest Japanese 1st Edition Holo Dialga G Lv X #66
+`dialga-g-lv-x-japanese-galactics-conquest-1st-edition-holo-66` · checked 2026-12-16 · -
+
+- **PSA 10**: 5 sales, newest 2026-11-07 at $1,500
+- **PSA 8**: 1 sale, newest 2026-10-07 at $180
+- **PSA 7**: 1 sale, newest 2026-12-06 at $103
+- **PSA 5**: 1 sale, newest 2026-11-29 at $57
+- **CGC 10**: 1 sale, newest 2026-10-06 at $400
+- **CGC 9.5**: 1 sale, newest 2026-09-24 at $189
+- **CGC 8**: 1 sale, newest 2026-10-10 at $150
+
+## 2008 Pokémon Galactics Conquest Japanese 1st Edition Holo Drapion Lv X #60
+`drapion-lv-x-japanese-galactics-conquest-1st-edition-holo-60` · checked 2026-12-16 · -
+
+- **PSA 10**: 7 sales, newest 2026-12-10 at $461
+- **PSA 9**: 2 sales, newest 2026-10-04 at $115
+- **CGC 10**: 1 sale, newest 2026-09-29 at $199
+- **CGC 9**: 1 sale, newest 2026-10-04 at $103
+
+## 2008 Pokémon Galactics Conquest Japanese 1st Edition Holo Giratina Lv X #052
+`giratina-lv-x-japanese-galactics-conquest-1st-edition-holo-52` · checked 2026-12-16 · -
+
+- **PSA 10**: 16 sales, newest 2026-12-11 at $1,938
+- **PSA 9**: 7 sales, newest 2026-11-18 at $402
+- **PSA 8**: 2 sales, newest 2026-12-06 at $222
+- **PSA 4**: 1 sale, newest 2026-10-03 at $158
+- **PSA 1**: 1 sale, newest 2026-10-15 at $300
+- **CGC 10**: 1 sale, newest 2026-10-14 at $990
+- **CGC 8.5**: 1 sale, newest 2026-10-22 at $299
+- **CGC 4.5**: 1 sale, newest 2026-10-09 at $69
+- **CGC 7.5**: 1 sale, newest 2026-11-27 at $103
+
+## 2008 Pokémon Galactics Conquest Japanese 1st Edition Holo Lotad #006
+`lotad-japanese-galactics-conquest-1st-edition-holo-6` · checked 2026-12-16 · -
+
+- **PSA 10**: 2 sales, newest 2026-11-05 at $4,702
+- **PSA 9**: 2 sales, newest 2026-10-25 at $550
+- **PSA 8**: 1 sale, newest 2026-10-01 at $170
+
+## 2008 Pokémon Galactics Conquest Japanese 1st Edition Squirtle #23
+`squirtle-japanese-galactics-conquest-1st-edition-23` · checked 2026-12-16 · -
+
+- **PSA 10**: 3 sales, newest 2026-11-20 at $338
+- **PSA 9**: 3 sales, newest 2026-12-05 at $64
+
+## 2008 Pokémon Galactics Conquest Japanese 1st Edition Torchic #020
+`torchic-japanese-galactics-conquest-1st-edition-20` · checked 2026-12-16 · -
+
+- **PSA 10**: 2 sales, newest 2026-12-12 at $473
+- **PSA 9**: 1 sale, newest 2026-12-05 at $66
+- **PSA 8**: 1 sale, newest 2026-09-30 at $50
+- **CGC 10**: 1 sale, newest 2026-10-11 at $105
+
+## 2008 Pokémon Galactics Conquest Japanese Holo Blastoise #25
+`blastoise-japanese-galactics-conquest-holo-25` · checked 2026-12-16 · -
+
+- **PSA 10**: 9 sales, newest 2026-12-12 at $814
+- **PSA 9**: 3 sales, newest 2026-12-10 at $103
+- **PSA 6**: 1 sale, newest 2026-11-22 at $55
+- **CGC 10**: 1 sale, newest 2026-10-04 at $235
+- **BGS 8.5**: 1 sale, newest 2026-10-22 at $109
+
+## 2008 Pokémon Galactics Conquest Japanese Holo Blaziken #22
+`blaziken-japanese-galactics-conquest-holo-22` · checked 2026-12-16 · -
+
+- **PSA 10**: 3 sales, newest 2026-12-09 at $435
+- **PSA 9**: 1 sale, newest 2026-12-13 at $65
+- **PSA 8**: 1 sale, newest 2026-11-11 at $50
+
+## 2008 Pokémon Galactics Conquest Japanese Holo Dialga G #65
+`dialga-g-japanese-galactics-conquest-holo-65` · checked 2026-12-16 · -
+
+- **PSA 10**: 3 sales, newest 2026-09-27 at $396
+- **PSA 9**: 1 sale, newest 2026-09-22 at $94
+
+## 2008 Pokémon Galactics Conquest Japanese Holo Drapion Lv X #60
+`drapion-lv-x-japanese-galactics-conquest-holo-60` · checked 2026-12-16 · -
+
+- **PSA 10**: 1 sale, newest 2026-09-27 at $780
+- **PSA 9**: 2 sales, newest 2026-10-28 at $165
+- **CGC 9.5**: 1 sale, newest 2026-09-25 at $100
+- **CGC 9**: 1 sale, newest 2026-10-07 at $101
+- **CGC 8**: 1 sale, newest 2026-10-07 at $81
+
+## 2008 Pokémon Galactics Conquest Japanese Holo Gardevoir #45
+`gardevoir-japanese-galactics-conquest-holo-45` · checked 2026-12-16 · -
+
+- **PSA 10**: 2 sales, newest 2026-12-09 at $589
+- **PSA 9**: 1 sale, newest 2026-11-05 at $100
+
+## 2008 Pokémon Galactics Conquest Japanese Holo Giratina Lv X #52
+`giratina-lv-x-japanese-galactics-conquest-holo-52` · checked 2026-12-16 · -
+
+- **PSA 10**: 7 sales, newest 2026-12-08 at $2,638
+- **PSA 9**: 1 sale, newest 2026-12-01 at $550
+- **PSA 8**: 3 sales, newest 2026-12-05 at $320
+- **PSA 1**: 2 sales, newest 2026-11-11 at $120
+- **CGC 9**: 1 sale, newest 2026-10-05 at $350
+
+## 2008 Pokémon Galactics Conquest Unlimited Japanese Ampharos #36
+`ampharos-japanese-galactics-conquest-36` · checked 2026-12-16 · -
+
+- **PSA 10**: 3 sales, newest 2026-10-12 at $1,600
+- **PSA 9**: 1 sale, newest 2026-09-29 at $75
+
+## 2008 Pokémon Galactics Conquest Unlimited Japanese Delcatty #76
+`delcatty-japanese-galactics-conquest-76` · checked 2026-12-16 · -
+
+- **PSA 10**: 4 sales, newest 2026-11-25 at $318
+- **CGC 10**: 1 sale, newest 2026-11-08 at $54
+
+## 2008 Pokémon Galactics Conquest Unlimited Japanese Giratina #51
+`giratina-japanese-galactics-conquest-51` · checked 2026-12-16 · -
+
+- **PSA 10**: 7 sales, newest 2026-11-19 at $1,176
+- **PSA 9**: 6 sales, newest 2026-11-15 at $380
+- **PSA 7**: 1 sale, newest 2026-10-26 at $202
+- **PSA 1**: 2 sales, newest 2026-11-11 at $225
+- **CGC 9**: 1 sale, newest 2026-11-01 at $154
+
+## 2008 Pokémon Galactics Conquest Unlimited Japanese Gyarados G #28
+`gyarados-g-japanese-galactics-conquest-28` · checked 2026-12-16 · -
+
+- **PSA 10**: 1 sale, newest 2026-10-04 at $540
+- **PSA 9**: 1 sale, newest 2026-10-03 at $75
+
+## 2008 Pokémon Galactics Conquest Unlimited Japanese Hitmonchan #96
+`hitmonchan-japanese-galactics-conquest-96` · checked 2026-12-16 · -
+
+- **PSA 10**: 1 sale, newest 2026-11-22 at $630
+- **PSA 9**: 1 sale, newest 2026-10-30 at $99
+
+## 2008 Pokémon Galactics Conquest Unlimited Japanese Ninetales #18
+`ninetales-japanese-galactics-conquest-18` · checked 2026-12-16 · -
+
+- **PSA 10**: 1 sale, newest 2026-10-28 at $203
+- **PSA 9**: 1 sale, newest 2026-10-08 at $65
+
+## 2008 Pokémon Galactics Conquest Unlimited Japanese Palkia G Lv X #33
+`palkia-g-lv-x-japanese-galactics-conquest-33` · checked 2026-12-16 · -
+
+- **PSA 10**: 8 sales, newest 2026-11-22 at $1,225
+- **PSA 9**: 4 sales, newest 2026-12-06 at $353
+- **PSA 8**: 3 sales, newest 2026-10-13 at $201
+- **PSA 6**: 1 sale, newest 2026-09-18 at $69
+
+## 2008 Pokémon Galactics Conquest Unlimited Japanese Scyther #94
+`scyther-japanese-galactics-conquest-94` · checked 2026-12-16 · -
+
+- **PSA 10**: 1 sale, newest 2026-11-18 at $1,500
+- **PSA 9**: 3 sales, newest 2026-10-26 at $100
+- **PSA 2**: 1 sale, newest 2026-09-27 at $50
+- **CGC 9.5**: 1 sale, newest 2026-10-08 at $95
+
+## 2008 Pokémon Galactics Conquest Unlimited Japanese Shaymin #14
+`shaymin-japanese-galactics-conquest-14` · checked 2026-12-16 · -
+
+- **PSA 10**: 2 sales, newest 2026-11-21 at $305
+
+## 2008 Pokémon Galactics Conquest Unlimited Japanese Shaymin Lv X #15
+`shaymin-lv-x-japanese-galactics-conquest-15` · checked 2026-12-16 · -
+
+- **PSA 10**: 2 sales, newest 2026-11-21 at $810
+- **PSA 9**: 1 sale, newest 2026-11-15 at $103
+
+## 2008 Pokémon Galactics Conquest Unlimited Japanese Squirtle #23
+`squirtle-japanese-galactics-conquest-23` · checked 2026-12-16 · -
+
+- **PSA 10**: 1 sale, newest 2026-10-15 at $750
+- **PSA 9**: 2 sales, newest 2026-12-07 at $60
+
+## 2008 Pokémon Galactics Conquest Unlimited Japanese Torchic #20
+`torchic-japanese-galactics-conquest-20` · checked 2026-12-16 · -
+
+- **PSA 10**: 3 sales, newest 2026-12-11 at $413
+
+## 2008 Pokémon Gallade Half Deck Japanese 1st Edition Espeon 4 #6
+`espeon-4-japanese-gallade-half-deck-1st-edition-6` · checked 2026-12-16 · -
+
+- **PSA 10**: 5 sales, newest 2026-12-07 at $344
+- **PSA 9**: 1 sale, newest 2026-10-11 at $66
+- **CGC 10**: 1 sale, newest 2026-11-15 at $168
+
+## 2008 Pokémon Gallade Half Deck Japanese Heracross 4 #002
+`heracross-4-japanese-gallade-half-deck-2` · checked 2026-12-16 · -
+
+- **PSA 10**: 3 sales, newest 2026-11-12 at $215
+
+## 2008 Pokémon German Diamond & Pearl Secret Wonders Ho-Oh-Holo #10
+`ho-oh-holo-german-secret-wonders-holo-10` · checked 2026-12-16 · -
+
+- **PSA 7**: 4 sales, newest 2026-10-25 at $138
+
+## 2008 Pokémon Giratina Vs Dialga Deck Kit Giratina Half Deck Japanese 1st Edition Holo Giratina #007
+`giratina-japanese-vs-dialga-deck-kit-half-deck-1st-edition-holo-7` · checked 2026-12-16 · -
+
+- **PSA 10**: 6 sales, newest 2026-12-03 at $425
+- **PSA 9**: 1 sale, newest 2026-11-13 at $272
+- **PSA 8**: 2 sales, newest 2026-10-30 at $142
+- **CGC 9**: 1 sale, newest 2026-09-28 at $57
+
+## 2008 Pokémon Giratina Vs Dialga Japanese Dialga Half Deck 1st Edition Magnezone #003
+`magnezone-japanese-giratina-vs-dialga-1st-edition-3` · checked 2026-12-16 · -
+
+- **PSA 10**: 1 sale, newest 2026-12-03 at $81
+- **PSA 9**: 1 sale, newest 2026-10-22 at $60
+- **PSA 8**: 1 sale, newest 2026-10-11 at $50
+
+## 2008 Pokémon Great Encounters Promo Pokemon League Crosshatch Holo Claydol #15
+`claydol-great-encounters-promo-holo-15` · checked 2026-12-16 · -
+
+- **PSA 10**: 5 sales, newest 2026-11-25 at $500
+- **PSA 9**: 1 sale, newest 2026-10-21 at $80
+
+## 2008 Pokémon Great Encounters Reverse Holo Weezing #31
+`weezing-great-encounters-reverse-holo-31` · checked 2026-12-16 · -
+
+- **PSA 9**: 1 sale, newest 2026-10-13 at $285
+- **CGC 9**: 1 sale, newest 2026-10-12 at $54
+
+## 2008 Pokémon Half Deck Japanese 1st Edition Holo Palkia #5
+`palkia-japanese-half-deck-1st-edition-holo-5` · checked 2026-12-16 · -
+
+- **PSA 10**: 7 sales, newest 2026-11-29 at $610
+- **PSA 9**: 5 sales, newest 2026-11-14 at $75
+- **PSA 8**: 3 sales, newest 2026-12-03 at $55
+- **CGC 10**: 1 sale, newest 2026-11-03 at $170
+
+## 2008 Pokémon Heatran Half Deck Japanese Holo 1st Edition Gliscor Lv X
+`gliscor-lv-x-japanese-heatran-half-deck-1st-edition-holo` · checked 2026-12-16 · -
+
+- **PSA 10**: 11 sales, newest 2026-12-13 at $405
+- **PSA 9**: 7 sales, newest 2026-11-28 at $150
+- **PSA 8**: 1 sale, newest 2026-09-30 at $60
+
+## 2008 Pokémon Heatran Vs Regigigas Competition Deck Kit Japanese Holo Gliscor Lv X
+`gliscor-lv-x-japanese-heatran-vs-regigigas-competition-deck-kit-holo` · checked 2026-12-16 · -
+
+- **PSA 10**: 7 sales, newest 2026-11-04 at $570
+- **PSA 9**: 2 sales, newest 2026-12-06 at $148
+- **PSA 6**: 1 sale, newest 2026-11-05 at $70
+- **CGC 10**: 1 sale, newest 2026-12-11 at $99
+
+## 2008 Pokémon Heatran Vs Regigigas Deck Kit Gliscor Lv X #NNO
+`gliscor-lv-x-heatran-vs-regigigas-deck-kit` · checked 2026-12-16 · -
+
+- **BGS 10**: 2 sales, newest 2026-10-04 at $690
+
+## 2008 Pokémon Infernape Half Deck Japanese Hippowdon 4 #7
+`hippowdon-4-japanese-infernape-half-deck-7` · checked 2026-12-16 · -
+
+- **PSA 10**: 2 sales, newest 2026-10-27 at $442
+
+## 2008 Pokémon Intense Fight In the Destroyed Sky 1st Edition Japanese Dusknoir #41
+`dusknoir-japanese-intense-fight-in-destroyed-sky-1st-edition-41` · checked 2026-12-16 · -
+
+- **PSA 10**: 7 sales, newest 2026-11-09 at $255
+
+## 2008 Pokémon Intense Fight In the Destroyed Sky 1st Edition Japanese Gyarados #17
+`gyarados-japanese-intense-fight-in-destroyed-sky-1st-edition-17` · checked 2026-12-16 · -
+
+- **PSA 10**: 4 sales, newest 2026-11-22 at $331
+- **PSA 9**: 2 sales, newest 2026-10-11 at $74
+- **CGC 10**: 1 sale, newest 2026-11-23 at $161
+
+## 2008 Pokémon Intense Fight In the Destroyed Sky 1st Edition Japanese Haunter #31
+`haunter-japanese-intense-fight-in-destroyed-sky-1st-edition-31` · checked 2026-12-16 · -
+
+- **PSA 10**: 5 sales, newest 2026-12-13 at $129
+- **PSA 9**: 1 sale, newest 2026-11-20 at $89
+
+## 2008 Pokémon Intense Fight In the Destroyed Sky 1st Edition Japanese Magikarp #16
+`magikarp-japanese-intense-fight-in-destroyed-sky-1st-edition-16` · checked 2026-12-16 · -
+
+- **PSA 10**: 6 sales, newest 2026-12-12 at $405
+- **PSA 9**: 2 sales, newest 2026-11-14 at $58
+- **PSA 8**: 1 sale, newest 2026-10-26 at $75
+- **CGC 10**: 1 sale, newest 2026-10-05 at $81
+
+## 2008 Pokémon Intense Fight In the Destroyed Sky 1st Edition Japanese Magnezone #68
+`magnezone-japanese-intense-fight-in-destroyed-sky-1st-edition-68` · checked 2026-12-16 · -
+
+- **PSA 10**: 1 sale, newest 2026-10-13 at $550
+- **PSA 9**: 2 sales, newest 2026-10-14 at $60
+
+## 2008 Pokémon Intense Fight In the Destroyed Sky 1st Edition Japanese Pichu #23
+`pichu-japanese-intense-fight-in-destroyed-sky-1st-edition-23` · checked 2026-12-16 · -
+
+- **PSA 10**: 1 sale, newest 2026-09-30 at $305
+- **PSA 9**: 1 sale, newest 2026-10-09 at $75
+- **CGC 10**: 1 sale, newest 2026-11-23 at $65
+
+## 2008 Pokémon Intense Fight In the Destroyed Sky 1st Edition Japanese Salamence #74
+`salamence-japanese-intense-fight-in-destroyed-sky-1st-edition-74` · checked 2026-12-16 · -
+
+- **PSA 10**: 4 sales, newest 2026-12-06 at $108
+
+## 2008 Pokémon Intense Fight In the Destroyed Sky 1st Edition Japanese Tyranitar #61
+`tyranitar-japanese-intense-fight-in-destroyed-sky-1st-edition-61` · checked 2026-12-16 · -
+
+- **PSA 10**: 6 sales, newest 2026-12-06 at $249
+- **PSA 9**: 2 sales, newest 2026-12-05 at $178
+
+## 2008 Pokémon Intense Fight In the Destroyed Sky Japanese 1st Edition Empoleon #70
+`empoleon-japanese-intense-fight-in-destroyed-sky-1st-edition-70` · checked 2026-12-16 · -
+
+- **PSA 10**: 7 sales, newest 2026-12-09 at $252
+- **PSA 9**: 1 sale, newest 2026-11-24 at $51
+
+## 2008 Pokémon Intense Fight In the Destroyed Sky Japanese 1st Edition Holo Charizard #092
+`charizard-japanese-intense-fight-in-destroyed-sky-1st-edition-holo-92` · checked 2026-12-16 · -
+
+- **PSA 10**: 14 sales, newest 2026-12-02 at $6,300
+- **PSA 9**: 9 sales, newest 2026-12-09 at $1,045
+- **PSA 8**: 4 sales, newest 2026-12-13 at $621
+- **PSA 7**: 2 sales, newest 2026-11-20 at $365
+- **PSA 6**: 3 sales, newest 2026-12-04 at $400
+- **PSA 5**: 1 sale, newest 2026-11-02 at $360
+- **PSA 2**: 1 sale, newest 2026-11-18 at $220
+- **PSA 1**: 2 sales, newest 2026-10-24 at $350
+- **CGC 10**: 1 sale, newest 2026-11-19 at $1,500
+- **CGC 8**: 2 sales, newest 2026-11-01 at $468
+- **CGC 7**: 1 sale, newest 2026-12-08 at $500
+- **BGS 9.5**: 1 sale, newest 2026-10-12 at $1,413
+- **BGS 7.5**: 1 sale, newest 2026-11-15 at $356
+- **CGC 4**: 1 sale, newest 2026-12-07 at $131
+- **CGC 5**: 2 sales, newest 2026-11-20 at $270
+- **CGC 6**: 1 sale, newest 2026-10-16 at $300
+- **CGC 6.5**: 1 sale, newest 2026-12-02 at $156
+
+## 2008 Pokémon Intense Fight In the Destroyed Sky Japanese 1st Edition Holo Drifloon #44
+`drifloon-japanese-intense-fight-in-destroyed-sky-1st-edition-holo-44` · checked 2026-12-16 · -
+
+- **PSA 10**: 1 sale, newest 2026-11-15 at $3,000
+- **PSA 9**: 5 sales, newest 2026-10-25 at $485
+- **PSA 8**: 5 sales, newest 2026-11-12 at $276
+- **PSA 7**: 1 sale, newest 2026-10-22 at $90
+- **CGC 9**: 1 sale, newest 2026-10-06 at $150
+
+## 2008 Pokémon Intense Fight In the Destroyed Sky Japanese 1st Edition Holo Dusknoir Lv X #42
+`dusknoir-lv-x-japanese-intense-fight-in-destroyed-sky-1st-edition-holo-42` · checked 2026-12-16 · -
+
+- **PSA 10**: 9 sales, newest 2026-12-10 at $679
+- **PSA 9**: 2 sales, newest 2026-11-02 at $400
+
+## 2008 Pokémon Intense Fight In the Destroyed Sky Japanese 1st Edition Holo Regigigas #79
+`regigigas-japanese-intense-fight-in-destroyed-sky-1st-edition-holo-79` · checked 2026-12-16 · -
+
+- **PSA 10**: 2 sales, newest 2026-10-18 at $410
+- **PSA 9**: 2 sales, newest 2026-11-25 at $62
+
+## 2008 Pokémon Intense Fight In the Destroyed Sky Japanese 1st Edition Lumineon #20
+`lumineon-japanese-intense-fight-in-destroyed-sky-1st-edition-20` · checked 2026-12-16 · -
+
+- **PSA 10**: 1 sale, newest 2026-09-20 at $192
+- **PSA 9**: 1 sale, newest 2026-10-13 at $89
+- **BGS 9**: 1 sale, newest 2026-10-01 at $66
+
+## 2008 Pokémon Intense Fight In the Destroyed Sky Japanese 1st Edition Mismagius #034
+`mismagius-japanese-intense-fight-in-destroyed-sky-1st-edition-34` · checked 2026-12-16 · -
+
+- **PSA 10**: 6 sales, newest 2026-12-10 at $305
+- **PSA 9**: 2 sales, newest 2026-10-12 at $66
+- **CGC 10**: 2 sales, newest 2026-11-06 at $76
+
+## 2008 Pokémon Intense Fight In the Destroyed Sky Japanese 1st Edition Torterra #59
+`torterra-japanese-intense-fight-in-destroyed-sky-1st-edition-59` · checked 2026-12-16 · -
+
+- **PSA 10**: 1 sale, newest 2026-11-22 at $161
+- **PSA 9**: 2 sales, newest 2026-10-06 at $50
+- **CGC 10**: 1 sale, newest 2026-09-27 at $68
+
+## 2008 Pokémon Intense Fight In the Destroyed Sky Japanese Holo 1st Edition Dialga #71
+`dialga-japanese-intense-fight-in-destroyed-sky-1st-edition-holo-71` · checked 2026-12-16 · -
+
+- **PSA 10**: 9 sales, newest 2026-12-10 at $518
+- **PSA 9**: 3 sales, newest 2026-11-29 at $106
+- **PSA 8**: 1 sale, newest 2026-09-29 at $60
+- **CGC 10**: 1 sale, newest 2026-11-02 at $350
+- **CGC 8.5**: 1 sale, newest 2026-11-13 at $65
+
+## 2008 Pokémon Intense Fight In the Destroyed Sky Japanese Holo 1st Edition Duskull #39
+`duskull-japanese-intense-fight-in-destroyed-sky-1st-edition-holo-39` · checked 2026-12-16 · -
+
+- **PSA 10**: 1 sale, newest 2026-10-13 at $2,355
+- **PSA 9**: 5 sales, newest 2026-11-05 at $690
+- **PSA 8**: 4 sales, newest 2026-11-04 at $350
+- **CGC 9**: 1 sale, newest 2026-10-06 at $250
+
+## 2008 Pokémon Intense Fight In the Destroyed Sky Japanese Holo Regigigas Lv X #80
+`regigigas-lv-x-japanese-intense-fight-in-destroyed-sky-holo-80` · checked 2026-12-16 · -
+
+- **PSA 10**: 7 sales, newest 2026-12-12 at $660
+- **PSA 9**: 3 sales, newest 2026-12-14 at $200
+- **PSA 8**: 1 sale, newest 2026-09-23 at $75
+
+## 2008 Pokémon Intense Fight In the Destroyed Sky Japanese Magnezone #68
+`magnezone-japanese-intense-fight-in-destroyed-sky-68` · checked 2026-12-16 · -
+
+- **PSA 10**: 1 sale, newest 2026-12-13 at $143
+- **PSA 9**: 4 sales, newest 2026-11-13 at $100
+- **CGC 10**: 1 sale, newest 2026-11-04 at $51
+
+## 2008 Pokémon Intense Fight In the Destroyed Sky Unlimited Japanese Charmander #90
+`charmander-japanese-intense-fight-in-destroyed-sky-90` · checked 2026-12-16 · -
+
+- **PSA 9**: 3 sales, newest 2026-11-17 at $270
+- **PSA 8**: 1 sale, newest 2026-10-15 at $125
+- **CGC 10**: 1 sale, newest 2026-11-01 at $232
+- **CGC 9**: 1 sale, newest 2026-11-29 at $72
+
+## 2008 Pokémon Intense Fight In the Destroyed Sky Unlimited Japanese Dusknoir #41
+`dusknoir-japanese-intense-fight-in-destroyed-sky-41` · checked 2026-12-16 · -
+
+- **PSA 10**: 2 sales, newest 2026-10-31 at $300
+- **PSA 9**: 1 sale, newest 2026-10-12 at $66
+
+## 2008 Pokémon Intense Fight In the Destroyed Sky Unlimited Japanese Duskull #39
+`duskull-japanese-intense-fight-in-destroyed-sky-39` · checked 2026-12-16 · -
+
+- **PSA 10**: 1 sale, newest 2026-10-18 at $4,320
+- **PSA 9**: 3 sales, newest 2026-11-08 at $510
+- **PSA 8**: 1 sale, newest 2026-10-07 at $521
+- **PSA 7**: 1 sale, newest 2026-10-25 at $110
+- **PSA 6**: 1 sale, newest 2026-12-04 at $118
+- **CGC 9**: 1 sale, newest 2026-10-07 at $300
+- **CGC 8**: 2 sales, newest 2026-12-08 at $160
+
+## 2008 Pokémon Intense Fight In the Destroyed Sky Unlimited Japanese Empoleon #70
+`empoleon-japanese-intense-fight-in-destroyed-sky-70` · checked 2026-12-16 · -
+
+- **PSA 10**: 4 sales, newest 2026-12-11 at $300
+- **PSA 9**: 2 sales, newest 2026-11-27 at $52
+
+## 2008 Pokémon Intense Fight In the Destroyed Sky Unlimited Japanese Gengar #32
+`gengar-japanese-intense-fight-in-destroyed-sky-32` · checked 2026-12-16 · -
+
+- **PSA 10**: 1 sale, newest 2026-12-09 at $1,176
+- **PSA 9**: 7 sales, newest 2026-11-22 at $168
+- **PSA 8**: 4 sales, newest 2026-11-22 at $71
+- **PSA 1**: 1 sale, newest 2026-12-12 at $82
+
+## 2008 Pokémon Intense Fight In the Destroyed Sky Unlimited Japanese Giratina #48
+`giratina-japanese-intense-fight-in-destroyed-sky-48` · checked 2026-12-16 · -
+
+- **PSA 10**: 8 sales, newest 2026-10-28 at $880
+- **PSA 9**: 2 sales, newest 2026-10-12 at $160
+- **PSA 2**: 1 sale, newest 2026-10-08 at $100
+- **PSA 1**: 2 sales, newest 2026-11-11 at $127
+- **CGC 10**: 1 sale, newest 2026-10-07 at $200
+- **CGC 8.5**: 1 sale, newest 2026-11-21 at $60
+
+## 2008 Pokémon Intense Fight In the Destroyed Sky Unlimited Japanese Haunter #31
+`haunter-japanese-intense-fight-in-destroyed-sky-31` · checked 2026-12-16 · -
+
+- **PSA 10**: 2 sales, newest 2026-11-08 at $208
+
+## 2008 Pokémon Intense Fight In the Destroyed Sky Unlimited Japanese Infernape #60
+`infernape-japanese-intense-fight-in-destroyed-sky-60` · checked 2026-12-16 · -
+
+- **PSA 10**: 4 sales, newest 2026-10-12 at $500
+
+## 2008 Pokémon Intense Fight In the Destroyed Sky Unlimited Japanese Magikarp #16
+`magikarp-japanese-intense-fight-in-destroyed-sky-16` · checked 2026-12-16 · -
+
+- **PSA 10**: 2 sales, newest 2026-12-03 at $976
+- **PSA 9**: 3 sales, newest 2026-10-27 at $62
+
+## 2008 Pokémon Intense Fight In the Destroyed Sky Unlimited Japanese Regigigas #79
+`regigigas-japanese-intense-fight-in-destroyed-sky-79` · checked 2026-12-16 · -
+
+- **PSA 10**: 1 sale, newest 2026-11-04 at $384
+- **CGC 10**: 1 sale, newest 2026-12-13 at $50
+
+## 2008 Pokémon Intense Fight In the Destroyed Sky Unlimited Japanese Salamence #74
+`salamence-japanese-intense-fight-in-destroyed-sky-74` · checked 2026-12-16 · -
+
+- **PSA 10**: 2 sales, newest 2026-12-06 at $106
+
+## 2008 Pokémon Intense Fight In the Destroyed Sky Unlimited Japanese Sceptile #5
+`sceptile-japanese-intense-fight-in-destroyed-sky-5` · checked 2026-12-16 · -
+
+- **PSA 10**: 6 sales, newest 2026-11-20 at $760
+- **PSA 9**: 2 sales, newest 2026-10-28 at $212
+- **PSA 8**: 2 sales, newest 2026-12-14 at $88
+
+## 2008 Pokémon Intense Fight In the Destroyed Sky Unlimited Japanese Scyther #3
+`scyther-japanese-intense-fight-in-destroyed-sky-3` · checked 2026-12-16 · -
+
+- **PSA 10**: 2 sales, newest 2026-12-12 at $174
+
+## 2008 Pokémon Intense Fight In the Destroyed Sky Unlimited Japanese Voltorb #28
+`voltorb-japanese-intense-fight-in-destroyed-sky-28` · checked 2026-12-16 · -
+
+- **PSA 10**: 1 sale, newest 2026-11-21 at $2,202
+- **PSA 9**: 4 sales, newest 2026-10-24 at $475
+- **PSA 8**: 1 sale, newest 2026-11-15 at $56
+- **PSA 6**: 1 sale, newest 2026-10-09 at $83
+- **CGC 9**: 1 sale, newest 2026-10-16 at $250
+
+## 2008 Pokémon Japanese Bonds To the End of Time 1st Edition Floatzel Gl #19
+`floatzel-gl-japanese-bonds-to-end-of-time-1st-edition-19` · checked 2026-12-16 · -
+
+- **PSA 10**: 5 sales, newest 2026-12-05 at $113
+- **PSA 9**: 2 sales, newest 2026-10-08 at $116
+- **CGC 10**: 1 sale, newest 2026-10-10 at $100
+
+## 2008 Pokémon Japanese Bonds To the End of Time 1st Edition Hippowdon Lv X #56
+`hippowdon-lv-x-japanese-bonds-to-end-of-time-1st-edition-56` · checked 2026-12-16 · -
+
+- **PSA 10**: 4 sales, newest 2026-12-13 at $610
+- **PSA 9**: 3 sales, newest 2026-11-15 at $110
+- **PSA 8**: 1 sale, newest 2026-10-24 at $72
+- **CGC 10**: 1 sale, newest 2026-10-07 at $237
+- **CGC 9**: 2 sales, newest 2026-12-05 at $51
+
+## 2008 Pokémon Japanese Bonds To the End of Time 1st Edition Lucario Gl #53
+`lucario-gl-japanese-bonds-to-end-of-time-1st-edition-53` · checked 2026-12-16 · -
+
+- **PSA 10**: 6 sales, newest 2026-11-22 at $251
+- **PSA 9**: 2 sales, newest 2026-12-10 at $59
+
 ## 2008 Pokémon Japanese Bonds to the End of Time Alakazam Lv.X #42 Holo
 `alakazam-lv-x-japanese-bonds-end-of-time-holo-42` · checked 2026-12-05 · -
 
 - **PSA 10**: 1 sale, newest 2024-08-28 at $155
+
+## 2008 Pokémon Japanese Bonds To the End of Time Arcanine #10
+`arcanine-japanese-bonds-to-end-of-time-10` · checked 2026-12-16 · -
+
+- **PSA 10**: 1 sale, newest 2026-10-13 at $1,175
+- **CGC 9**: 1 sale, newest 2026-10-04 at $162
+
+## 2008 Pokémon Japanese Bonds To the End of Time Koffing #44
+`koffing-japanese-bonds-to-end-of-time-44` · checked 2026-12-16 · -
+
+- **PSA 10**: 2 sales, newest 2026-11-08 at $114
+
+## 2008 Pokémon Japanese Bonds To the End of Time Leafeon #8
+`leafeon-japanese-bonds-to-end-of-time-8` · checked 2026-12-16 · -
+
+- **PSA 10**: 2 sales, newest 2026-10-27 at $199
 
 ## 2008 Pokémon Japanese Bonds to the End of Time Luxray GL Lv.X #30 Holo
 `luxray-gl-lv-x-japanese-bonds-end-of-time-holo-30` · checked 2026-12-12 · https://alt.xyz/itm/1bd2d294-1b91-4b30-8864-0f2a6c0fc0aa/sold
@@ -50704,6 +54124,34 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-08-01 at $2,937
 - **PSA 9**: 5 sales, newest 2026-10-03 at $255
 - **CGC 9**: 1 sale, newest 2026-04-26 at $40
+
+## 2008 Pokémon Japanese Bonds To the End of Time Rampardos Gl #51
+`rampardos-gl-japanese-bonds-to-end-of-time-51` · checked 2026-12-16 · -
+
+- **PSA 10**: 1 sale, newest 2026-10-22 at $220
+- **PSA 9**: 1 sale, newest 2026-11-29 at $73
+
+## 2008 Pokémon Japanese Bonds To the End of Time Surfing Pikachu #89
+`surfing-pikachu-japanese-bonds-to-end-of-time-89` · checked 2026-12-16 · -
+
+- **PSA 8**: 1 sale, newest 2026-10-23 at $575
+- **PSA 1**: 1 sale, newest 2026-09-27 at $100
+
+## 2008 Pokémon Japanese Chimchar Half Deck Chimchar #3
+`chimchar-japanese-half-deck-3` · checked 2026-12-16 · -
+
+- **PSA 10**: 1 sale, newest 2026-12-01 at $2,025
+- **PSA 9**: 1 sale, newest 2026-10-31 at $200
+
+## 2008 Pokémon Japanese Chimchar Half Deck Magikarp #4
+`magikarp-japanese-chimchar-half-deck-4` · checked 2026-12-16 · -
+
+- **PSA 10**: 2 sales, newest 2026-11-20 at $254
+
+## 2008 Pokémon Japanese Chimchar Half Deck Moltres #2
+`moltres-japanese-chimchar-half-deck-2` · checked 2026-12-16 · -
+
+- **PSA 10**: 3 sales, newest 2026-10-27 at $300
 
 ## 2008 Pokémon Japanese Cry from the Mysterious Rhyperior Lv.X Holo
 `rhyperior-lv-x-japanese-cry-from-the-mysterious-holo` · checked 2026-12-11 · https://alt.xyz/itm/88da3fd8-d758-483f-bca6-981f0dadd730/sold
@@ -50715,6 +54163,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9.5**: 2 sales, newest 2026-09-29 at $100
 - **CGC 9**: 2 sales, newest 2026-04-12 at $24
 - **CGC 8**: 1 sale, newest 2026-07-06 at $40
+
+## 2008 Pokémon Japanese Dialga Half Deck 1st Edition Chimchar #2
+`chimchar-japanese-dialga-half-deck-1st-edition-2` · checked 2026-12-16 · -
+
+- **PSA 10**: 3 sales, newest 2026-11-23 at $340
+- **PSA 9**: 1 sale, newest 2026-09-29 at $51
+
+## 2008 Pokémon Japanese Diamond & Pearl Cry From the Mysterious 1st Edition Kyogre #440
+`kyogre-japanese-cry-from-mysterious-1st-edition-440` · checked 2026-12-16 · -
+
+- **PSA 10**: 2 sales, newest 2026-10-15 at $396
+- **PSA 9**: 1 sale, newest 2026-10-19 at $250
+
+## 2008 Pokémon Japanese Diamond & Pearl Cry From the Mysterious 1st Edition Oddish
+`oddish-japanese-cry-from-mysterious-1st-edition` · checked 2026-12-16 · -
+
+- **PSA 10**: 1 sale, newest 2026-10-10 at $200
+- **PSA 9**: 3 sales, newest 2026-12-06 at $72
 
 ## 2008 Pokémon Japanese Diamond & Pearl Cry from the Mysterious Dragonite #180 1st Edition Holo
 `dragonite-japanese-diamond-pearl-cry-from-the-mysterious-1st-edition-holo-180` · checked 2026-12-16 · https://alt.xyz/itm/bacb63e4-1889-489f-9468-1a588583937f/sold
@@ -50750,6 +54216,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 3 sales, newest 2026-10-06 at $154
 - **PSA 6**: 6 sales, newest 2026-11-22 at $85
 - **PSA 1**: 1 sale, newest 2026-10-14 at $200
+
+## 2008 Pokémon Japanese Diamond & Pearl Cry From the Mysterious Gliscor #264
+`gliscor-japanese-cry-from-mysterious-264` · checked 2026-12-16 · -
+
+- **PSA 10**: 2 sales, newest 2026-10-08 at $250
 
 ## 2008 Pokémon Japanese Diamond & Pearl Cry from the Mysterious Rayquaza #442 1st Edition Holo
 `rayquaza-japanese-diamond-pearl-cry-from-the-mysterious-1st-edition-holo-442` · checked 2026-12-16 · https://alt.xyz/itm/e12d208a-77ee-4d1d-af10-4880c8c80151/sold
@@ -50807,6 +54278,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-05-11 at $15
 - **PSA 8**: 2 sales, newest 2026-12-09 at $36
 
+## 2008 Pokémon Japanese Diamond & Pearl Cry From the Mysterious Yanmega #222
+`yanmega-japanese-cry-from-mysterious-222` · checked 2026-12-16 · -
+
+- **PSA 10**: 2 sales, newest 2026-11-23 at $235
+
 ## 2008 Pokémon Japanese Diamond & Pearl Cry from the Mysterious Yanmega Holo
 `yanmega-japanese-diamond-pearl-cry-from-the-mysterious-holo` · checked 2026-12-11 · https://alt.xyz/itm/b6e37fc4-427a-4f49-8b51-66946012a744/sold
 
@@ -50819,6 +54295,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 9 sales, newest 2026-12-06 at $128
 - **PSA 9**: 2 sales, newest 2026-11-14 at $16
 - **PSA 8**: 1 sale, newest 2026-09-22 at $31
+
+## 2008 Pokémon Japanese Diamond & Pearl Heatran Half Deck 1st Edition Riolu
+`riolu-japanese-heatran-half-deck-1st-edition` · checked 2026-12-16 · -
+
+- **PSA 10**: 3 sales, newest 2026-11-06 at $84
 
 ## 2008 Pokémon Japanese Diamond & Pearl Heatran Half Deck Gliscor Lv.X Holo
 `gliscor-lv-x-japanese-diamond-pearl-heatran-half-deck-holo` · checked 2026-12-08 · -
@@ -50886,6 +54367,54 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 7 sales, newest 2026-11-01 at $210
 - **PSA 9**: 2 sales, newest 2026-12-09 at $99
 - **PSA 6**: 2 sales, newest 2026-11-23 at $27
+
+## 2008 Pokémon Japanese Diamond & Pearl Temple of Anger 1st Edition Azelf
+`azelf-japanese-temple-of-anger-1st-edition` · checked 2026-12-16 · -
+
+- **PSA 10**: 1 sale, newest 2026-10-14 at $316
+- **PSA 9**: 2 sales, newest 2026-10-09 at $321
+
+## 2008 Pokémon Japanese Diamond & Pearl Temple of Anger 1st Edition Deoxys #445
+`deoxys-japanese-temple-of-anger-1st-edition-445` · checked 2026-12-16 · -
+
+- **PSA 10**: 3 sales, newest 2026-11-29 at $690
+- **PSA 9**: 3 sales, newest 2026-10-24 at $120
+
+## 2008 Pokémon Japanese Diamond & Pearl Temple of Anger 1st Edition Deoxys #446
+`deoxys-japanese-temple-of-anger-1st-edition-446` · checked 2026-12-16 · -
+
+- **PSA 10**: 2 sales, newest 2026-11-29 at $456
+- **PSA 9**: 4 sales, newest 2026-11-04 at $163
+
+## 2008 Pokémon Japanese Diamond & Pearl Temple of Anger 1st Edition Deoxys #447
+`deoxys-japanese-temple-of-anger-1st-edition-447` · checked 2026-12-16 · -
+
+- **PSA 10**: 3 sales, newest 2026-11-22 at $840
+
+## 2008 Pokémon Japanese Diamond & Pearl Temple of Anger 1st Edition Ditto #156
+`ditto-japanese-temple-of-anger-1st-edition-156` · checked 2026-12-16 · -
+
+- **PSA 10**: 3 sales, newest 2026-11-19 at $680
+- **PSA 9**: 1 sale, newest 2026-12-13 at $75
+
+## 2008 Pokémon Japanese Diamond & Pearl Temple of Anger 1st Edition Luxray
+`luxray-japanese-temple-of-anger-1st-edition` · checked 2026-12-16 · -
+
+- **PSA 10**: 2 sales, newest 2026-11-27 at $650
+- **PSA 9**: 2 sales, newest 2026-10-11 at $190
+- **PSA 8**: 1 sale, newest 2026-11-03 at $61
+
+## 2008 Pokémon Japanese Diamond & Pearl Temple of Anger 1st Edition Magnezone Lv X
+`magnezone-lv-x-japanese-temple-of-anger-1st-edition` · checked 2026-12-16 · -
+
+- **PSA 10**: 7 sales, newest 2026-12-07 at $448
+- **PSA 9**: 5 sales, newest 2026-12-06 at $120
+
+## 2008 Pokémon Japanese Diamond & Pearl Temple of Anger 1st Edition Probopass #350
+`probopass-japanese-temple-of-anger-1st-edition-350` · checked 2026-12-16 · -
+
+- **PSA 10**: 2 sales, newest 2026-10-31 at $83
+- **PSA 9**: 1 sale, newest 2026-11-19 at $51
 
 ## 2008 Pokémon Japanese Diamond & Pearl Temple of Anger Azelf 1st Edition Holo
 `azelf-japanese-diamond-pearl-temple-of-anger-1st-edition-holo` · checked 2026-12-09 · https://alt.xyz/itm/4436c33b-eeaf-452d-b634-24ce54008f88/sold
@@ -51010,6 +54539,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 1 sale, newest 2026-04-29 at $80
 - **PSA 5**: 1 sale, newest 2026-11-18 at $28
 
+## 2008 Pokémon Japanese Galactic's Conquest 1st Edition Bastiodon #63
+`bastiodon-japanese-galactics-conquest-1st-edition-63` · checked 2026-12-16 · -
+
+- **PSA 10**: 2 sales, newest 2026-09-29 at $120
+
+## 2008 Pokémon Japanese Galactic's Conquest 1st Edition Slaking #74
+`slaking-japanese-galactics-conquest-1st-edition-74` · checked 2026-12-16 · -
+
+- **PSA 10**: 3 sales, newest 2026-11-23 at $200
+- **CGC 10**: 1 sale, newest 2026-10-31 at $65
+
 ## 2008 Pokémon Japanese Galactic's Conquest Dialga G Lv.X #66 Holo
 `dialga-g-lv-x-japanese-galactics-conquest-holo-66` · checked 2026-12-11 · https://alt.xyz/itm/6082e9ad-952e-4e91-9d68-44c80fe4705f/sold
 
@@ -51020,10 +54560,100 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 4**: 1 sale, newest 2026-08-23 at $22
 - **CGC 6**: 1 sale, newest 2026-08-23 at $20
 
+## 2008 Pokémon Japanese Galactic's Conquest Holo 1st Edition Palkia G Lv X #33
+`palkia-g-lv-x-japanese-galactics-conquest-1st-edition-holo-33` · checked 2026-12-16 · -
+
+- **PSA 10**: 13 sales, newest 2026-12-13 at $2,000
+- **PSA 9**: 5 sales, newest 2026-10-27 at $348
+- **PSA 8**: 1 sale, newest 2026-12-06 at $101
+- **PSA 1**: 1 sale, newest 2026-10-01 at $100
+- **CGC 9**: 1 sale, newest 2026-09-30 at $150
+- **CGC 3.5**: 1 sale, newest 2026-12-12 at $66
+
+## 2008 Pokémon Japanese Galactic's Conquest Lotad #6
+`lotad-japanese-galactics-conquest-6` · checked 2026-12-16 · -
+
+- **PSA 8**: 2 sales, newest 2026-10-11 at $251
+
+## 2008 Pokémon Japanese Galactic's Conquest Vulpix #17
+`vulpix-japanese-galactics-conquest-17` · checked 2026-12-16 · -
+
+- **PSA 9**: 1 sale, newest 2026-11-27 at $1,225
+- **PSA 8**: 1 sale, newest 2026-10-07 at $204
+- **PSA 7**: 1 sale, newest 2026-11-29 at $123
+- **PSA 6**: 1 sale, newest 2026-11-15 at $113
+
+## 2008 Pokémon Japanese Galactic's Conquest Weavile G #61
+`weavile-g-japanese-galactics-conquest-61` · checked 2026-12-16 · -
+
+- **PSA 10**: 2 sales, newest 2026-11-18 at $400
+- **PSA 7**: 1 sale, newest 2026-12-05 at $55
+
+## 2008 Pokémon Japanese Gallade Half Deck 1st Edition Mr. Mime 4 #5
+`mr-mime-4-japanese-gallade-half-deck-1st-edition-5` · checked 2026-12-16 · -
+
+- **PSA 10**: 2 sales, newest 2026-11-14 at $81
+
+## 2008 Pokémon Japanese Gallade Half Deck 1st Edition Vespiquen 4 #3
+`vespiquen-4-japanese-gallade-half-deck-1st-edition-3` · checked 2026-12-16 · -
+
+- **PSA 10**: 2 sales, newest 2026-10-25 at $218
+- **PSA 9**: 1 sale, newest 2026-10-07 at $69
+
+## 2008 Pokémon Japanese Gallade Half Deck Espeon 4 #6
+`espeon-4-japanese-gallade-half-deck-6` · checked 2026-12-16 · -
+
+- **PSA 9**: 2 sales, newest 2026-11-14 at $141
+
 ## 2008 Pokémon Japanese Gallade Half Deck Gallade 4 Lv.X Holo
 `gallade-4-lv-x-japanese-half-deck-holo` · checked 2026-12-05 · -
 
 - **PSA 10**: 1 sale, newest 2024-10-16 at $70
+
+## 2008 Pokémon Japanese Gallade Half Deck Vespiquen 4 #3
+`vespiquen-4-japanese-gallade-half-deck-3` · checked 2026-12-16 · -
+
+- **PSA 10**: 1 sale, newest 2026-10-12 at $200
+- **PSA 9**: 1 sale, newest 2026-10-02 at $51
+
+## 2008 Pokémon Japanese Giratina Half Deck 1st Edition Turtwig #1
+`turtwig-japanese-giratina-half-deck-1st-edition-1` · checked 2026-12-16 · -
+
+- **PSA 10**: 2 sales, newest 2026-10-11 at $135
+
+## 2008 Pokémon Japanese Giratina Vs. Dialga Giratina Half Deck Giratina-Holo #7
+`giratina-holo-japanese-vs-dialga-holo-7` · checked 2026-12-16 · -
+
+- **PSA 10**: 4 sales, newest 2026-12-10 at $635
+- **PSA 9**: 1 sale, newest 2026-10-01 at $520
+
+## 2008 Pokémon Japanese Heatran Half Deck 1st Edition Lucario
+`lucario-japanese-heatran-half-deck-1st-edition` · checked 2026-12-16 · -
+
+- **PSA 10**: 5 sales, newest 2026-12-06 at $128
+
+## 2008 Pokémon Japanese Infernape Half Deck 1st Edition Holo Rhyperior #8
+`rhyperior-japanese-infernape-half-deck-1st-edition-holo-8` · checked 2026-12-16 · -
+
+- **PSA 10**: 2 sales, newest 2026-11-18 at $285
+- **PSA 9**: 2 sales, newest 2026-12-04 at $53
+
+## 2008 Pokémon Japanese Infernape Half Deck 1st Edition Rapidash 4 #1
+`rapidash-4-japanese-infernape-half-deck-1st-edition-1` · checked 2026-12-16 · -
+
+- **PSA 10**: 2 sales, newest 2026-11-13 at $99
+
+## 2008 Pokémon Japanese Infernape Half Deck Infernape 4 #3
+`infernape-4-japanese-half-deck-3` · checked 2026-12-16 · -
+
+- **PSA 10**: 2 sales, newest 2026-10-27 at $409
+
+## 2008 Pokémon Japanese Infernape Half Deck Infernape 4 Lv X #4
+`infernape-4-lv-x-japanese-half-deck-4` · checked 2026-12-16 · -
+
+- **PSA 10**: 3 sales, newest 2026-10-19 at $1,550
+- **PSA 9**: 2 sales, newest 2026-10-31 at $150
+- **PSA 7**: 1 sale, newest 2026-09-21 at $100
 
 ## 2008 Pokémon Japanese Infernape Half Deck Infernape 4 Lv.X #4 Holo 1st Edition
 `infernape-4-lv-x-japanese-half-deck-1st-edition-holo-4` · checked 2026-12-16 · https://alt.xyz/itm/38164fbd-7a4d-4206-9e45-33ca43820c4a/sold
@@ -51113,17 +54743,58 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 5**: 1 sale, newest 2026-12-13 at $47
 - **CGC 9**: 1 sale, newest 2026-11-15 at $9
 
-## 2008 Pokémon Japanese Promo Domino's Pizza Snorlax Lv.X #127 Holo
-`snorlax-lv-x-japanese-dominos-pizza-promo-holo-127` · checked 2026-12-12 · https://alt.xyz/itm/a58eb035-086c-43ff-9a3a-d8709aea788d/sold
+## 2008 Pokémon Japanese Palkia Half Deck 1st Edition Empoleon #4
+`empoleon-japanese-palkia-half-deck-1st-edition-4` · checked 2026-12-16 · -
 
-- **PSA 10**: 16 sales, newest 2026-12-06 at $4,150
-- **PSA 9**: 16 sales, newest 2026-11-14 at $1,875
+- **PSA 10**: 3 sales, newest 2026-11-23 at $1,000
+- **PSA 9**: 1 sale, newest 2026-11-01 at $126
+
+## 2008 Pokémon Japanese Palkia Half Deck 1st Edition Piplup #2
+`piplup-japanese-palkia-half-deck-1st-edition-2` · checked 2026-12-16 · -
+
+- **PSA 10**: 5 sales, newest 2026-12-15 at $400
+
+## 2008 Pokémon Japanese Pikachu Half Deck Raichu #5
+`raichu-japanese-pikachu-half-deck-5` · checked 2026-12-16 · -
+
+- **PSA 10**: 2 sales, newest 2026-10-18 at $456
+- **PSA 9**: 1 sale, newest 2026-10-20 at $214
+
+## 2008 Pokémon Japanese Piplup Half Deck Piplup #5
+`piplup-japanese-half-deck-5` · checked 2026-12-16 · -
+
+- **PSA 10**: 5 sales, newest 2026-11-03 at $3,600
+- **PSA 9**: 1 sale, newest 2026-09-27 at $183
+- **PSA 8**: 1 sale, newest 2026-10-02 at $114
+
+## 2008 Pokémon Japanese Promo 10th Anniversary Squirtle #9
+`squirtle-japanese-promo-9` · checked 2026-12-16 · -
+
+- **PSA 10**: 7 sales, newest 2026-12-14 at $1,726
+- **PSA 9**: 2 sales, newest 2026-11-29 at $472
+- **PSA 8**: 3 sales, newest 2026-12-01 at $391
+- **PSA 7**: 1 sale, newest 2026-10-10 at $306
+- **PSA 1**: 1 sale, newest 2026-12-09 at $210
+
+## 2008 Pokémon Japanese Promo Bonds To End of Time Gym Challenge Alakazam 4 #12
+`alakazam-4-japanese-promo-12` · checked 2026-12-16 · -
+
+- **PSA 10**: 6 sales, newest 2026-11-19 at $1,150
+- **PSA 9**: 4 sales, newest 2026-12-06 at $520
+- **PSA 8**: 1 sale, newest 2026-11-14 at $190
+
+## 2008 Pokémon Japanese Promo Domino's Pizza Snorlax Lv.X #127 Holo
+`snorlax-lv-x-japanese-dominos-pizza-promo-holo-127` · checked 2026-12-16 · https://alt.xyz/itm/a58eb035-086c-43ff-9a3a-d8709aea788d/sold
+
+- **PSA 10**: 17 sales, newest 2026-12-15 at $3,825
+- **PSA 9**: 18 sales, newest 2026-12-14 at $1,651
 - **PSA 8**: 15 sales, newest 2026-11-20 at $1,100
 - **PSA 7**: 8 sales, newest 2026-11-01 at $1,140
 - **PSA 6**: 7 sales, newest 2026-11-14 at $635
-- **PSA 5**: 4 sales, newest 2026-06-23 at $420
+- **PSA 5**: 5 sales, newest 2026-12-13 at $385
 - **PSA 4**: 2 sales, newest 2026-08-06 at $462
 - **PSA 3**: 1 sale, newest 2026-02-03 at $225
+- **PSA 2**: 1 sale, newest 2026-12-13 at $432
 - **PSA 1**: 16 sales, newest 2026-12-01 at $375
 - **CGC 10**: 3 sales, newest 2026-10-05 at $2,700
 - **CGC 9**: 1 sale, newest 2026-08-20 at $722
@@ -51135,6 +54806,40 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2026-05-12 at $512
 - **CGC Authentic**: 1 sale, newest 2026-10-25 at $420
 - **CGC Pristine 10**: 7 sales, newest 2026-07-09 at $5,000
+
+## 2008 Pokémon Japanese Promo Galactic's Conquest Gym Challenge Bronzong G #6
+`bronzong-g-japanese-promo-6` · checked 2026-12-16 · -
+
+- **PSA 9**: 2 sales, newest 2026-10-18 at $125
+
+## 2008 Pokémon Japanese Promo Galactic's Conquest Gym Challenge Cyrus's Conspiracy #7
+`cyruss-conspiracy-japanese-promo-7` · checked 2026-12-16 · -
+
+- **PSA 10**: 3 sales, newest 2026-12-08 at $660
+- **PSA 9**: 1 sale, newest 2026-10-02 at $120
+- **PSA 8**: 1 sale, newest 2026-12-15 at $105
+
+## 2008 Pokémon Japanese Promo Meiji Chocolate Phione #85
+`phione-japanese-promo-85` · checked 2026-12-16 · -
+
+- **PSA 10**: 1 sale, newest 2026-12-13 at $300
+- **PSA 9**: 1 sale, newest 2026-12-06 at $52
+
+## 2008 Pokémon Japanese Promo Meiji Chocolate Shellos #84
+`shellos-japanese-promo-84` · checked 2026-12-16 · -
+
+- **PSA 10**: 2 sales, newest 2026-12-13 at $223
+- **PSA 9**: 1 sale, newest 2026-10-21 at $150
+
+## 2008 Pokémon Japanese Promo Moonlit Pursuit/Dawn Dash Special Pack Porygon Z #106
+`porygon-z-japanese-promo-106` · checked 2026-12-16 · -
+
+- **PSA 10**: 4 sales, newest 2026-12-14 at $231
+
+## 2008 Pokémon Japanese Promo Pc Birthday Gift-Jumbo Pikachu S
+`pikachu-s-japanese-promo` · checked 2026-12-16 · -
+
+- **PSA 8**: 2 sales, newest 2026-11-29 at $578
 
 ## 2008 Pokémon Japanese Promo Pokemon Center 10th Anniversary Tokyo Pikachu #98
 `10th-anniversary-tokyo-pikachu-promo-center-98` · checked 2026-12-16 · https://alt.xyz/itm/019d2df2-466b-492f-a9c4-30d83f974269/sold
@@ -51148,6 +54853,60 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1**: 1 sale, newest 2026-12-13 at $500
 - **Factory Sealed**: 1 sale, newest 2026-11-03 at $1,150
 - **SGC 9.5**: 1 sale, newest 2026-10-01 at $846
+
+## 2008 Pokémon Japanese Promo Shaymin Gym Challenge Magnemite #110
+`magnemite-japanese-promo-110` · checked 2026-12-16 · -
+
+- **PSA 10**: 2 sales, newest 2026-11-05 at $750
+
+## 2008 Pokémon Japanese Promo Shining Darkness Mothim-Holo #79
+`mothim-holo-japanese-promo-holo-79` · checked 2026-12-16 · -
+
+- **PSA 10**: 3 sales, newest 2026-12-09 at $128
+
+## 2008 Pokémon Japanese Promo Shohen Sunday Magazine Spiky-Eared Pichu #042DPtP
+`spiky-eared-pichu-japanese-promo-42` · checked 2026-12-16 · -
+
+- **PSA 9**: 2 sales, newest 2026-09-29 at $860
+- **PSA 8**: 2 sales, newest 2026-11-29 at $690
+- **PSA 4**: 1 sale, newest 2026-10-07 at $210
+
+## 2008 Pokémon Japanese Promo Yokohama Pokemon Center Jumbo Captain Pikachu
+`captain-pikachu-japanese-promo` · checked 2026-12-16 · -
+
+- **PSA 7**: 1 sale, newest 2026-11-05 at $5,000
+- **PSA 5**: 1 sale, newest 2026-12-04 at $931
+
+## 2008 Pokémon Japanese Promos Galactic's Conquest Release Campaign Darkrai G #005DPtP
+`darkrai-g-japanese-promo-5` · checked 2026-12-16 · -
+
+- **PSA 10**: 2 sales, newest 2026-11-18 at $810
+- **PSA 9**: 5 sales, newest 2026-11-23 at $108
+- **PSA 7**: 1 sale, newest 2026-10-23 at $80
+- **PSA 1**: 1 sale, newest 2026-09-28 at $50
+
+## 2008 Pokémon Japanese Stormfront 1st Edition Holo Charmander #90
+`charmander-japanese-stormfront-1st-edition-holo-90` · checked 2026-12-16 · -
+
+- **PSA 10**: 1 sale, newest 2026-09-28 at $1,975
+- **PSA 9**: 1 sale, newest 2026-12-01 at $219
+- **PSA 8**: 5 sales, newest 2026-11-24 at $70
+- **PSA 6**: 1 sale, newest 2026-11-05 at $100
+
+## 2008 Pokémon Japanese Stormfront 1st Edition Holo Shaymin Lv X #012
+`shaymin-lv-x-japanese-stormfront-1st-edition-holo-12` · checked 2026-12-16 · -
+
+- **PSA 10**: 8 sales, newest 2026-11-12 at $702
+- **PSA 9**: 3 sales, newest 2026-11-15 at $117
+- **CGC 10**: 1 sale, newest 2026-11-01 at $178
+- **CGC 9**: 1 sale, newest 2026-10-24 at $113
+- **CGC 8.5**: 1 sale, newest 2026-09-30 at $70
+
+## 2008 Pokémon Japanese Stormfront 1st Edition Raichu Lv X #26
+`raichu-lv-x-japanese-stormfront-1st-edition-26` · checked 2026-12-16 · -
+
+- **PSA 10**: 9 sales, newest 2026-11-18 at $2,025
+- **PSA 9**: 3 sales, newest 2026-12-14 at $223
 
 ## 2008 Pokémon Japanese Stormfront Giratina #48 1st Edition Holo
 `giratina-japanese-stormfront-1st-edition-holo-48` · checked 2026-12-16 · https://alt.xyz/itm/7038a96c-6ae5-4a59-bd89-90c002ba4566/sold
@@ -51173,6 +54932,69 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 17 sales, newest 2026-12-06 at $666
 - **PSA 9**: 6 sales, newest 2026-11-30 at $58
+
+## 2008 Pokémon Japanese Stormfront Holo 1st Edition Machamp Lv X #52
+`machamp-lv-x-japanese-stormfront-1st-edition-holo-52` · checked 2026-12-16 · -
+
+- **PSA 10**: 12 sales, newest 2026-12-07 at $725
+- **PSA 9**: 2 sales, newest 2026-11-06 at $256
+- **CGC 10**: 1 sale, newest 2026-12-01 at $176
+- **CGC 7.5**: 1 sale, newest 2026-10-05 at $75
+
+## 2008 Pokémon Japanese Stormfront Holo Raichu #25
+`raichu-japanese-stormfront-holo-25` · checked 2026-12-16 · -
+
+- **PSA 10**: 4 sales, newest 2026-10-14 at $944
+- **PSA 9**: 5 sales, newest 2026-10-31 at $97
+- **CGC 9**: 1 sale, newest 2026-11-03 at $78
+
+## 2008 Pokémon Japanese Stormfront Pichu #23
+`pichu-japanese-stormfront-23` · checked 2026-12-16 · -
+
+- **PSA 10**: 1 sale, newest 2026-12-13 at $299
+- **PSA 9**: 1 sale, newest 2026-10-09 at $65
+
+## 2008 Pokémon Japanese Stormfront Pikachu #024
+`pikachu-japanese-stormfront-24` · checked 2026-12-16 · -
+
+- **PSA 10**: 4 sales, newest 2026-11-28 at $1,100
+- **PSA 9**: 2 sales, newest 2026-11-14 at $118
+
+## 2008 Pokémon Japanese Stormfront Shaymin #11
+`shaymin-japanese-stormfront-11` · checked 2026-12-16 · -
+
+- **PSA 10**: 4 sales, newest 2026-12-13 at $310
+- **PSA 9**: 1 sale, newest 2026-09-27 at $54
+
+## 2008 Pokémon Japanese Stormfront Voltorb #27
+`voltorb-japanese-stormfront-27` · checked 2026-12-16 · -
+
+- **PSA 10**: 2 sales, newest 2026-11-30 at $200
+
+## 2008 Pokémon Japanese Turtwig Half Deck Turtwig #1
+`turtwig-japanese-half-deck-1` · checked 2026-12-16 · -
+
+- **PSA 10**: 2 sales, newest 2026-12-02 at $2,100
+- **PSA 9**: 3 sales, newest 2026-11-05 at $205
+- **PSA 8**: 1 sale, newest 2026-11-28 at $120
+
+## 2008 Pokémon Pikachu Half Deck Japanese Holo Pikachu #DP16
+`pikachu-japanese-half-deck-holo-dp16` · checked 2026-12-16 · -
+
+- **PSA 10**: 3 sales, newest 2026-11-23 at $3,500
+- **PSA 9**: 1 sale, newest 2026-09-23 at $360
+- **PSA 8**: 3 sales, newest 2026-12-04 at $172
+- **PSA 7**: 3 sales, newest 2026-10-22 at $134
+- **PSA 6**: 1 sale, newest 2026-09-22 at $54
+
+## 2008 Pokémon Players Club Promos Japanese Fan Club 3000 Points Holo Manaphy #004
+`manaphy-japanese-players-club-promo-holo-4` · checked 2026-12-16 · -
+
+- **PSA 10**: 15 sales, newest 2026-12-12 at $383
+- **PSA 9**: 7 sales, newest 2026-12-06 at $81
+- **PSA 8**: 2 sales, newest 2026-11-27 at $125
+- **CGC 10**: 1 sale, newest 2026-10-04 at $175
+- **CGC 9**: 3 sales, newest 2026-12-10 at $56
 
 ## 2008 Pokémon POP Series 7 Ampharos #1 Holo
 `ampharos-pop-series-7-holo-1` · checked 2026-12-12 · https://alt.xyz/itm/6f63f17b-86f1-4450-9059-d7f6c53ddbd6/sold
@@ -51238,6 +55060,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 9**: 2 sales, newest 2024-06-28 at $60
 
+## 2008 Pokémon Pop Series 8 Cracked Ice Chimchar #12
+`chimchar-pop-series-8-cracked-ice-12` · checked 2026-12-16 · -
+
+- **PSA 8**: 1 sale, newest 2026-10-14 at $550
+- **PSA 7**: 1 sale, newest 2026-10-27 at $350
+
 ## 2008 Pokémon POP Series 8 Happiny #14 Holo
 `happiny-pop-series-8-holo-14` · checked 2026-12-05 · -
 
@@ -51279,6 +55107,273 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-10-06 at $1,000
 - **PSA 8**: 6 sales, newest 2026-11-01 at $100
 - **CGC 9**: 1 sale, newest 2026-04-13 at $40
+
+## 2008 Pokémon Portuguese Diamond & Pearl Mysterious Treasures Tyranitar-Holo #17
+`tyranitar-holo-portuguese-mysterious-treasures-holo-17` · checked 2026-12-16 · -
+
+- **PSA 9**: 3 sales, newest 2026-10-06 at $350
+
+## 2008 Pokémon Promo 11th Movie Commemoration Set Japanese Holo Mamoswine #006
+`mamoswine-japanese-11th-movie-commemoration-set-promo-holo-6` · checked 2026-12-16 · -
+
+- **PSA 10**: 13 sales, newest 2026-12-13 at $140
+- **PSA 9**: 2 sales, newest 2026-10-05 at $62
+- **CGC 10**: 2 sales, newest 2026-12-01 at $90
+
+## 2008 Pokémon Promo Japanese Secret of the Lakes Holo Torterra Lv X #076DPP
+`torterra-lv-x-japanese-promo-holo-76` · checked 2026-12-16 · -
+
+- **PSA 10**: 13 sales, newest 2026-12-14 at $560
+- **PSA 9**: 5 sales, newest 2026-10-09 at $239
+- **PSA 8**: 1 sale, newest 2026-12-10 at $76
+- **CGC 10**: 1 sale, newest 2026-09-27 at $195
+
+## 2008 Pokémon Promo World Championship Psychic Lock Jason Klaczynski Jolteon Gold Star #101
+`jolteon-world-championship-psychic-lock-promo-101` · checked 2026-12-16 · -
+
+- **PSA 10**: 2 sales, newest 2026-11-17 at $7,250
+- **PSA 9**: 2 sales, newest 2026-09-30 at $740
+- **PSA 8**: 6 sales, newest 2026-12-06 at $300
+- **PSA 7**: 4 sales, newest 2026-11-13 at $450
+- **PSA 5**: 1 sale, newest 2026-11-22 at $206
+- **PSA 1**: 4 sales, newest 2026-10-20 at $300
+- **CGC 10**: 1 sale, newest 2026-10-04 at $995
+- **CGC 9.5**: 1 sale, newest 2026-10-18 at $390
+- **CGC 8.5**: 1 sale, newest 2026-09-26 at $750
+- **CGC 8**: 1 sale, newest 2026-12-13 at $132
+- **CGC 7**: 1 sale, newest 2026-11-29 at $234
+- **CGC 5**: 1 sale, newest 2026-11-01 at $250
+- **CGC 6**: 1 sale, newest 2026-10-19 at $300
+
+## 2008 Pokémon Stormfront Japanese 1st Edition Gengar #32
+`gengar-japanese-stormfront-1st-edition-32` · checked 2026-12-16 · -
+
+- **PSA 10**: 8 sales, newest 2026-12-09 at $1,025
+- **PSA 9**: 2 sales, newest 2026-10-11 at $174
+- **PSA 8**: 1 sale, newest 2026-10-10 at $160
+- **PSA 1**: 4 sales, newest 2026-11-26 at $100
+- **CGC 9.5**: 1 sale, newest 2026-11-23 at $103
+- **CGC 8.5**: 1 sale, newest 2026-12-06 at $62
+- **CGC 8**: 1 sale, newest 2026-11-13 at $90
+- **CGC 6**: 1 sale, newest 2026-10-14 at $75
+
+## 2008 Pokémon Stormfront Japanese 1st Edition Holo Infernape #60
+`infernape-japanese-stormfront-1st-edition-holo-60` · checked 2026-12-16 · -
+
+- **PSA 10**: 8 sales, newest 2026-11-21 at $330
+- **PSA 9**: 1 sale, newest 2026-12-06 at $100
+- **CGC 10**: 2 sales, newest 2026-10-30 at $170
+
+## 2008 Pokémon Stormfront Japanese 1st Edition Holo Raichu #25
+`raichu-japanese-stormfront-1st-edition-holo-25` · checked 2026-12-16 · -
+
+- **PSA 10**: 12 sales, newest 2026-12-09 at $400
+- **PSA 9**: 10 sales, newest 2026-12-09 at $134
+
+## 2008 Pokémon Stormfront Japanese 1st Edition Holo Voltorb #028
+`voltorb-japanese-stormfront-1st-edition-holo-28` · checked 2026-12-16 · -
+
+- **PSA 10**: 2 sales, newest 2026-12-12 at $2,075
+- **PSA 9**: 3 sales, newest 2026-10-17 at $500
+- **PSA 8**: 3 sales, newest 2026-11-08 at $89
+- **CGC 10**: 1 sale, newest 2026-10-10 at $499
+- **CGC 8.5**: 1 sale, newest 2026-10-07 at $101
+
+## 2008 Pokémon Stormfront Japanese 1st Edition Pikachu #024
+`pikachu-japanese-stormfront-1st-edition-24` · checked 2026-12-16 · -
+
+- **PSA 10**: 6 sales, newest 2026-12-11 at $1,111
+- **PSA 9**: 2 sales, newest 2026-10-13 at $150
+- **PSA 5**: 1 sale, newest 2026-09-25 at $50
+
+## 2008 Pokémon Stormfront Japanese Dusknoir Lv X #42
+`dusknoir-lv-x-japanese-stormfront-42` · checked 2026-12-16 · -
+
+- **PSA 10**: 3 sales, newest 2026-10-29 at $1,081
+- **PSA 9**: 2 sales, newest 2026-11-02 at $380
+
+## 2008 Pokémon Stormfront Japanese Gyarados #17
+`gyarados-japanese-stormfront-17` · checked 2026-12-16 · -
+
+- **PSA 9**: 1 sale, newest 2026-11-16 at $122
+- **CGC 9**: 1 sale, newest 2026-11-15 at $66
+
+## 2008 Pokémon Stormfront Japanese Holo Charmeleon #91
+`charmeleon-japanese-stormfront-holo-91` · checked 2026-12-16 · -
+
+- **PSA 10**: 3 sales, newest 2026-11-08 at $2,800
+- **PSA 9**: 4 sales, newest 2026-12-06 at $180
+- **PSA 8**: 1 sale, newest 2026-11-13 at $51
+- **PSA 6**: 1 sale, newest 2026-10-28 at $80
+- **CGC 9**: 1 sale, newest 2026-11-01 at $64
+
+## 2008 Pokémon Stormfront Japanese Holo Dialga #71
+`dialga-japanese-stormfront-holo-71` · checked 2026-12-16 · -
+
+- **PSA 10**: 5 sales, newest 2026-11-25 at $685
+- **PSA 9**: 5 sales, newest 2026-11-02 at $250
+- **CGC 10**: 2 sales, newest 2026-11-15 at $150
+- **CGC 8.5**: 2 sales, newest 2026-12-08 at $55
+
+## 2008 Pokémon Stormfront Japanese Holo Heatran Lv.X #015
+`heatran-lv-x-japanese-stormfront-holo-15` · checked 2026-12-16 · -
+
+- **PSA 10**: 2 sales, newest 2026-10-29 at $1,160
+- **PSA 9**: 1 sale, newest 2026-09-27 at $163
+
+## 2008 Pokémon Stormfront Japanese Holo Raichu Lv X #26
+`raichu-lv-x-japanese-stormfront-holo-26` · checked 2026-12-16 · -
+
+- **PSA 10**: 2 sales, newest 2026-11-22 at $1,930
+- **PSA 9**: 4 sales, newest 2026-11-08 at $430
+- **PSA 8**: 1 sale, newest 2026-11-11 at $191
+
+## 2008 Pokémon TCG Diamond & Pearl Mysterious Treasures Promo Burger King Collection Happiny #52
+`happiny-mysterious-treasures-promo-52` · checked 2026-12-16 · -
+
+- **PSA 10**: 1 sale, newest 2026-11-08 at $9,900
+- **PSA 5**: 1 sale, newest 2026-10-08 at $100
+- **CGC 8**: 2 sales, newest 2026-12-12 at $110
+
+## 2008 Pokémon TCG Diamond and Pearl Temple of Anger Unlimited Japanese Mamoswine #278
+`mamoswine-japanese-temple-of-anger-278` · checked 2026-12-16 · -
+
+- **PSA 10**: 2 sales, newest 2026-12-12 at $306
+- **PSA 9**: 1 sale, newest 2026-09-29 at $60
+
+## 2008 Pokémon Temple of Anger 1st Edition Japanese Kingdra #NoNum
+`kingdra-japanese-temple-of-anger-1st-edition` · checked 2026-12-16 · -
+
+- **PSA 10**: 4 sales, newest 2026-11-22 at $550
+- **PSA 9**: 2 sales, newest 2026-11-01 at $78
+
+## 2008 Pokémon Temple of Anger Japanese 1st Edition Azelf Lv X
+`azelf-lv-x-japanese-temple-of-anger-1st-edition` · checked 2026-12-16 · -
+
+- **PSA 10**: 6 sales, newest 2026-12-13 at $906
+- **PSA 9**: 6 sales, newest 2026-12-06 at $119
+- **PSA 8**: 3 sales, newest 2026-11-09 at $78
+- **CGC 10**: 1 sale, newest 2026-09-29 at $250
+
+## 2008 Pokémon Temple of Anger Japanese 1st Edition Froslass #420
+`froslass-japanese-temple-of-anger-1st-edition-420` · checked 2026-12-16 · -
+
+- **PSA 10**: 1 sale, newest 2026-12-09 at $153
+- **PSA 9**: 1 sale, newest 2026-09-30 at $51
+
+## 2008 Pokémon Temple of Anger Japanese 1st Edition Metagross
+`metagross-japanese-temple-of-anger-1st-edition` · checked 2026-12-16 · -
+
+- **PSA 10**: 2 sales, newest 2026-12-09 at $355
+- **PSA 9**: 1 sale, newest 2026-10-05 at $75
+- **CGC 10**: 1 sale, newest 2026-10-29 at $141
+
+## 2008 Pokémon Temple of Anger Japanese 1st Edition Porygon Z Lv X
+`porygon-z-lv-x-japanese-temple-of-anger-1st-edition` · checked 2026-12-16 · -
+
+- **PSA 10**: 8 sales, newest 2026-12-03 at $668
+- **PSA 9**: 5 sales, newest 2026-11-11 at $332
+- **PSA 8**: 2 sales, newest 2026-10-10 at $132
+- **PSA 5**: 1 sale, newest 2026-10-05 at $50
+- **CGC 10**: 2 sales, newest 2026-11-16 at $178
+- **CGC 9**: 1 sale, newest 2026-09-28 at $69
+- **CGC 8.5**: 1 sale, newest 2026-11-25 at $55
+
+## 2008 Pokémon Temple of Anger Japanese Holo 1st Edition Deoxys #444
+`deoxys-japanese-temple-of-anger-1st-edition-holo-444` · checked 2026-12-16 · -
+
+- **PSA 10**: 15 sales, newest 2026-12-08 at $920
+- **PSA 9**: 15 sales, newest 2026-12-08 at $190
+- **PSA 8**: 3 sales, newest 2026-11-08 at $86
+- **PSA 7**: 1 sale, newest 2026-11-05 at $100
+
+## 2008 Pokémon Temple of Anger Japanese Holo 1st Edition Magnezone Lv X
+`magnezone-lv-x-japanese-temple-of-anger-1st-edition-holo` · checked 2026-12-16 · -
+
+- **PSA 10**: 3 sales, newest 2026-10-15 at $1,125
+- **PSA 9**: 6 sales, newest 2026-12-06 at $203
+- **PSA 7**: 1 sale, newest 2026-10-30 at $90
+- **CGC 10**: 1 sale, newest 2026-10-04 at $150
+- **CGC 9.5**: 1 sale, newest 2026-10-07 at $179
+- **CGC 9**: 1 sale, newest 2026-10-18 at $53
+- **CGC 8**: 1 sale, newest 2026-11-25 at $70
+
+## 2008 Pokémon World Championships Decks Psychic Lock Gardevoir Lv X #131
+`gardevoir-lv-x-world-championships-decks-psychic-lock-131` · checked 2026-12-16 · -
+
+- **PSA 10**: 1 sale, newest 2026-11-01 at $1,800
+- **PSA 9**: 2 sales, newest 2026-11-01 at $99
+
+## 2008 Pokémon World Championships Promo Gold Star Empotech Mew #101
+`mew-gold-star-world-championships-promo-101` · checked 2026-12-16 · -
+
+- **PSA 10**: 8 sales, newest 2026-12-12 at $16,250
+- **PSA 9**: 10 sales, newest 2026-12-13 at $1,890
+- **PSA 8**: 8 sales, newest 2026-12-05 at $1,021
+- **PSA 7**: 3 sales, newest 2026-12-09 at $1,400
+- **PSA 6**: 1 sale, newest 2026-10-12 at $1,200
+- **PSA 5**: 5 sales, newest 2026-12-12 at $818
+- **PSA 4**: 3 sales, newest 2026-11-07 at $500
+- **PSA 2**: 1 sale, newest 2026-09-18 at $350
+- **PSA 1**: 6 sales, newest 2026-11-16 at $787
+- **CGC 8.5**: 1 sale, newest 2026-12-13 at $443
+- **CGC 8**: 1 sale, newest 2026-10-11 at $552
+- **CGC 5.5**: 1 sale, newest 2026-10-04 at $599
+
+## 2008 SP Dp Infernape Vs Gallade Competitive Deck Kit Infernape Half Deck 1st Edition Japanese Flareon #002
+`flareon-japanese-sp-1st-edition-2` · checked 2026-12-16 · -
+
+- **PSA 10**: 4 sales, newest 2026-12-06 at $127
+
+## 2008 SP Dp Infernape Vs Gallade Competitive Deck Kit Infernape Half Deck 1st Edition Japanese Houndoom #010
+`houndoom-japanese-sp-1st-edition-10` · checked 2026-12-16 · -
+
+- **PSA 10**: 2 sales, newest 2026-12-06 at $89
+- **CGC 10**: 2 sales, newest 2026-11-15 at $62
+
+## 2008 SP Pokémon Dp Infernape Vs Gallade Competitive Deck Kit Infernape Half Deck 1st Edition Japanese Infernape #003
+`infernape-japanese-sp-1st-edition-3` · checked 2026-12-16 · -
+
+- **PSA 10**: 2 sales, newest 2026-12-12 at $100
+
+## 2008 Stormfront English Cosmos Holo (Cos. Holo) Dark Rampage Theme Deck Tyranitar #30
+`tyranitar-stormfront-cosmos-holo-30` · checked 2026-12-16 · -
+
+- **PSA 9**: 2 sales, newest 2026-11-01 at $1,230
+- **PSA 6**: 2 sales, newest 2026-11-21 at $70
+- **PSA 1**: 1 sale, newest 2026-10-25 at $98
+- **CGC 10**: 2 sales, newest 2026-12-06 at $1,230
+- **CGC 6**: 1 sale, newest 2026-11-27 at $75
+- **CGC 6.5**: 1 sale, newest 2026-09-23 at $79
+
+## 2008 Stormfront English Reverse Holo Misdreavus #68
+`misdreavus-stormfront-reverse-holo-68` · checked 2026-12-16 · -
+
+- **CGC 10**: 1 sale, newest 2026-10-08 at $249
+- **CGC 9.5**: 1 sale, newest 2026-10-09 at $65
+
+## 2008 Temple of Anger - Dp5 Japanese Holo 1st Edition Deoxys Normal Forme
+`deoxys-normal-forme-japanese-temple-of-anger-1st-edition-holo` · checked 2026-12-16 · -
+
+- **CGC 10**: 1 sale, newest 2026-10-14 at $510
+- **CGC 9**: 1 sale, newest 2026-12-05 at $75
+- **CGC 8.5**: 2 sales, newest 2026-12-10 at $55
+
+## 2008 Temple of Anger - Dp5 Japanese Holo 1st Edition Regigigas
+`regigigas-japanese-temple-of-anger-1st-edition-holo` · checked 2026-12-16 · -
+
+- **CGC 10**: 2 sales, newest 2026-12-14 at $95
+
+## 2008 Unnumbered Promo Japanese Holo Spring Battle Road Buck's Training
+`bucks-training-japanese-unnumbered-promo-holo` · checked 2026-12-16 · -
+
+- **PSA 10**: 3 sales, newest 2026-10-25 at $472
+
+## 2008 World Championship Decks English Bliss Control Paul Atanassov Chansey
+`chansey-world-championship-decks` · checked 2026-12-16 · -
+
+- **PSA 10**: 1 sale, newest 2026-10-10 at $1,500
+- **PSA 9**: 1 sale, newest 2026-11-22 at $100
 
 ## 2009 Pokémon Diamond & Pearl Black Star Promo #DP37 Dialga Lv.X Holo
 `dialga-lv-x-diamond-pearl-black-star-promo-dp37-holo` · checked 2026-12-10 · https://alt.xyz/itm/8be17dbb-31d1-4f49-8e35-1a667bc76dbf/sold

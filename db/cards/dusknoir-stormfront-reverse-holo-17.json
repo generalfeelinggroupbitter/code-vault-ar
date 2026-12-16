@@ -1,0 +1,37 @@
+{
+ "id": "dusknoir-stormfront-reverse-holo-17",
+ "name": "2008 Pokémon Diamond and Pearl Stormfront Reverse Holo Dusknoir #17",
+ "game": "pokemon",
+ "match": [
+  "DUSKNOIR",
+  "STORMFRONT",
+  "17"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-26",
+   "g": "CGC 9.5",
+   "usd": 55,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-26",
+   "g": "PSA 8",
+   "usd": 250,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [],
+ "note": "Era sweep 16 Dec 2026 from Alt sold listings (90 days, sales of $50+).",
+ "asOf": "2026-12-16"
+}

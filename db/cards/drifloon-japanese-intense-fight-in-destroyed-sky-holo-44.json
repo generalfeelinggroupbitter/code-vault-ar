@@ -1,0 +1,45 @@
+{
+ "id": "drifloon-japanese-intense-fight-in-destroyed-sky-holo-44",
+ "name": "2008 Intense Fight In the Destroyed Sky - Japanese Holo Drifloon #044",
+ "game": "pokemon",
+ "match": [
+  "DRIFLOON",
+  "DESTROYED",
+  "JAPANESE",
+  "44"
+ ],
+ "not": [
+  "1ST EDITION",
+  "REVERSE"
+ ],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-18",
+   "g": "PSA 8",
+   "usd": 113,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-18",
+   "g": "PSA 8",
+   "usd": 235,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-14",
+   "g": "CGC 9",
+   "usd": 203,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [],
+ "note": "Era sweep 16 Dec 2026 from Alt sold listings (90 days, sales of $50+).",
+ "asOf": "2026-12-16"
+}

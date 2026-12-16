@@ -1,0 +1,38 @@
+{
+ "id": "croagunk-japanese-promo-122",
+ "name": "2008 Diamond & Pearl Promos Japanese Collection Challenge: Giratina and the Sky's Bouquet: Shaymi Croagunk #122",
+ "game": "pokemon",
+ "match": [
+  "CROAGUNK",
+  "JAPANESE",
+  "122"
+ ],
+ "not": [
+  "1ST EDITION",
+  "REVERSE"
+ ],
+ "lang": "ja",
+ "nonHolo": true,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-16",
+   "g": "PSA 10",
+   "usd": 500,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-10-15",
+   "g": "PSA 10",
+   "usd": 311,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [],
+ "note": "Era sweep 16 Dec 2026 from Alt sold listings (90 days, sales of $50+).",
+ "asOf": "2026-12-16"
+}

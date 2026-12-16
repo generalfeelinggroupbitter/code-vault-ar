@@ -1,0 +1,45 @@
+{
+ "id": "snorlax-japanese-bonds-to-end-of-time-70",
+ "name": "2008 Pokémon Bonds To the End of Time Unlimited Japanese Snorlax #70",
+ "game": "pokemon",
+ "match": [
+  "SNORLAX",
+  "BONDS",
+  "JAPANESE",
+  "70"
+ ],
+ "not": [
+  "1ST EDITION",
+  "REVERSE"
+ ],
+ "lang": "ja",
+ "nonHolo": true,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-06",
+   "g": "PSA 10",
+   "usd": 1708,
+   "v": "Alt-reported Goldin (auction)"
+  },
+  {
+   "d": "2026-11-28",
+   "g": "PSA 10",
+   "usd": 1376,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-20",
+   "g": "PSA 9",
+   "usd": 312,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [],
+ "note": "Era sweep 16 Dec 2026 from Alt sold listings (90 days, sales of $50+).",
+ "asOf": "2026-12-16"
+}

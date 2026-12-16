@@ -1,0 +1,37 @@
+{
+ "id": "leftovers-great-encounters-reverse-holo-99",
+ "name": "2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Leftovers #99",
+ "game": "pokemon",
+ "match": [
+  "LEFTOVERS",
+  "GREAT ENCOUNTERS",
+  "99"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-29",
+   "g": "PSA 7",
+   "usd": 100,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-25",
+   "g": "PSA 10",
+   "usd": 1710,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [],
+ "note": "Era sweep 16 Dec 2026 from Alt sold listings (90 days, sales of $50+).",
+ "asOf": "2026-12-16"
+}

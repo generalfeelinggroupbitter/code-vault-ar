@@ -1,0 +1,38 @@
+{
+ "id": "froslass-japanese-temple-of-anger-1st-edition-420",
+ "name": "2008 Pokémon Temple of Anger Japanese 1st Edition Froslass #420",
+ "game": "pokemon",
+ "match": [
+  "FROSLASS",
+  "TEMPLE ANGER",
+  "JAPANESE",
+  "420"
+ ],
+ "not": [
+  "REVERSE"
+ ],
+ "lang": "ja",
+ "nonHolo": true,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-09",
+   "g": "PSA 10",
+   "usd": 153,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-30",
+   "g": "PSA 9",
+   "usd": 51,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [],
+ "note": "Era sweep 16 Dec 2026 from Alt sold listings (90 days, sales of $50+).",
+ "asOf": "2026-12-16"
+}

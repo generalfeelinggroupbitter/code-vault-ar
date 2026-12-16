@@ -1,0 +1,39 @@
+{
+ "id": "umbroen-japanese-bandai-kids-cards-2008-copyright-207",
+ "name": "2008 Bandai Kids Cards (2008 Copyright) Japanese Umbroen #207",
+ "game": "pokemon",
+ "match": [
+  "UMBROEN",
+  "COPYRIGHT",
+  "JAPANESE",
+  "207"
+ ],
+ "not": [
+  "1ST EDITION",
+  "REVERSE"
+ ],
+ "lang": "ja",
+ "nonHolo": true,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-29",
+   "g": "CGC 10",
+   "usd": 432,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-09-27",
+   "g": "CGC 10",
+   "usd": 174,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [],
+ "note": "Era sweep 16 Dec 2026 from Alt sold listings (90 days, sales of $50+).",
+ "asOf": "2026-12-16"
+}

@@ -1,0 +1,39 @@
+{
+ "id": "surfing-pikachu-japanese-bonds-to-end-of-time-89",
+ "name": "2008 Pokémon Japanese Bonds To the End of Time Surfing Pikachu #89",
+ "game": "pokemon",
+ "match": [
+  "SURFING",
+  "BONDS",
+  "JAPANESE",
+  "89"
+ ],
+ "not": [
+  "1ST EDITION",
+  "REVERSE"
+ ],
+ "lang": "ja",
+ "nonHolo": true,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-23",
+   "g": "PSA 8",
+   "usd": 575,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-27",
+   "g": "PSA 1",
+   "usd": 100,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [],
+ "note": "Era sweep 16 Dec 2026 from Alt sold listings (90 days, sales of $50+).",
+ "asOf": "2026-12-16"
+}

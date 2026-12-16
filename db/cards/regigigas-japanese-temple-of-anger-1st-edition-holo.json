@@ -1,0 +1,37 @@
+{
+ "id": "regigigas-japanese-temple-of-anger-1st-edition-holo",
+ "name": "2008 Temple of Anger - Dp5 Japanese Holo 1st Edition Regigigas",
+ "game": "pokemon",
+ "match": [
+  "REGIGIGAS",
+  "TEMPLE ANGER",
+  "JAPANESE"
+ ],
+ "not": [
+  "REVERSE"
+ ],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-14",
+   "g": "CGC 10",
+   "usd": 95,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-12-13",
+   "g": "CGC 10",
+   "usd": 52,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [],
+ "note": "Era sweep 16 Dec 2026 from Alt sold listings (90 days, sales of $50+).",
+ "asOf": "2026-12-16"
+}

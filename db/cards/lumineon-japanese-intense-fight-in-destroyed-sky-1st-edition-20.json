@@ -1,0 +1,44 @@
+{
+ "id": "lumineon-japanese-intense-fight-in-destroyed-sky-1st-edition-20",
+ "name": "2008 Pokémon Intense Fight In the Destroyed Sky Japanese 1st Edition Lumineon #20",
+ "game": "pokemon",
+ "match": [
+  "LUMINEON",
+  "DESTROYED",
+  "JAPANESE",
+  "20"
+ ],
+ "not": [
+  "REVERSE"
+ ],
+ "lang": "ja",
+ "nonHolo": true,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-13",
+   "g": "PSA 9",
+   "usd": 89,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-01",
+   "g": "BGS 9",
+   "usd": 66,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-09-20",
+   "g": "PSA 10",
+   "usd": 192,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [],
+ "note": "Era sweep 16 Dec 2026 from Alt sold listings (90 days, sales of $50+).",
+ "asOf": "2026-12-16"
+}

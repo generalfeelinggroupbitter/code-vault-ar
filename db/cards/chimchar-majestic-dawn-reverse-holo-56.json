@@ -1,0 +1,37 @@
+{
+ "id": "chimchar-majestic-dawn-reverse-holo-56",
+ "name": "2008 Pokémon Diamond and Pearl Majestic Dawn Reverse Foil Holo Chimchar #56",
+ "game": "pokemon",
+ "match": [
+  "CHIMCHAR",
+  "MAJESTIC DAWN",
+  "56"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-30",
+   "g": "PSA 8",
+   "usd": 450,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-11",
+   "g": "CGC 9",
+   "usd": 65,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [],
+ "note": "Era sweep 16 Dec 2026 from Alt sold listings (90 days, sales of $50+).",
+ "asOf": "2026-12-16"
+}

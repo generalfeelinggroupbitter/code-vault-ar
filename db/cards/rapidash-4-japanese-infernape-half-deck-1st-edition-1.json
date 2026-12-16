@@ -1,0 +1,38 @@
+{
+ "id": "rapidash-4-japanese-infernape-half-deck-1st-edition-1",
+ "name": "2008 Pokémon Japanese Infernape Half Deck 1st Edition Rapidash 4 #1",
+ "game": "pokemon",
+ "match": [
+  "RAPIDASH",
+  "INFERNAPE",
+  "JAPANESE",
+  "1"
+ ],
+ "not": [
+  "REVERSE"
+ ],
+ "lang": "ja",
+ "nonHolo": true,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-13",
+   "g": "PSA 10",
+   "usd": 99,
+   "v": "Alt-reported CardHobby (auction)"
+  },
+  {
+   "d": "2026-10-18",
+   "g": "PSA 10",
+   "usd": 67,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [],
+ "note": "Era sweep 16 Dec 2026 from Alt sold listings (90 days, sales of $50+).",
+ "asOf": "2026-12-16"
+}

@@ -1,0 +1,37 @@
+{
+ "id": "slowbro-great-encounters-reverse-holo-54",
+ "name": "2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Slowbro #54",
+ "game": "pokemon",
+ "match": [
+  "SLOWBRO",
+  "GREAT ENCOUNTERS",
+  "54"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-13",
+   "g": "CGC 10",
+   "usd": 400,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-21",
+   "g": "PSA 9",
+   "usd": 495,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [],
+ "note": "Era sweep 16 Dec 2026 from Alt sold listings (90 days, sales of $50+).",
+ "asOf": "2026-12-16"
+}

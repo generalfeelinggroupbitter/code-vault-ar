@@ -1,0 +1,39 @@
+{
+ "id": "shaymin-lv-x-japanese-stormfront-holo-12",
+ "name": "2008 Pokémon Diamond and Pearl Stormfront Japanese Holo Shaymin Lv X #12",
+ "game": "pokemon",
+ "match": [
+  "SHAYMIN",
+  "STORMFRONT",
+  "JAPANESE",
+  "12"
+ ],
+ "not": [
+  "1ST EDITION",
+  "REVERSE"
+ ],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-13",
+   "g": "PSA 10",
+   "usd": 900,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-09-21",
+   "g": "PSA 10",
+   "usd": 500,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [],
+ "note": "Era sweep 16 Dec 2026 from Alt sold listings (90 days, sales of $50+).",
+ "asOf": "2026-12-16"
+}

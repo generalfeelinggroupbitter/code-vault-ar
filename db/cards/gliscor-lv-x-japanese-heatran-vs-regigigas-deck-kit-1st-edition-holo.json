@@ -1,0 +1,37 @@
+{
+ "id": "gliscor-lv-x-japanese-heatran-vs-regigigas-deck-kit-1st-edition-holo",
+ "name": "2008 Heatran Vs Regigigas Deck Kit - Dp5 Japanese 1st Edition - Holo Heatran Half Deck Gliscor Lv X",
+ "game": "pokemon",
+ "match": [
+  "GLISCOR",
+  "REGIGIGAS",
+  "JAPANESE"
+ ],
+ "not": [
+  "REVERSE"
+ ],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-06",
+   "g": "CGC 10",
+   "usd": 208,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-01",
+   "g": "CGC 9",
+   "usd": 100,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [],
+ "note": "Era sweep 16 Dec 2026 from Alt sold listings (90 days, sales of $50+).",
+ "asOf": "2026-12-16"
+}

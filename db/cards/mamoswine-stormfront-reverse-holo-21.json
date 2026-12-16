@@ -1,0 +1,37 @@
+{
+ "id": "mamoswine-stormfront-reverse-holo-21",
+ "name": "2008 Pokémon Diamond and Pearl Stormfront Reverse Holo Mamoswine #21",
+ "game": "pokemon",
+ "match": [
+  "MAMOSWINE",
+  "STORMFRONT",
+  "21"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-09",
+   "g": "CGC 10",
+   "usd": 220,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-12-01",
+   "g": "CGC 9.5",
+   "usd": 65,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [],
+ "note": "Era sweep 16 Dec 2026 from Alt sold listings (90 days, sales of $50+).",
+ "asOf": "2026-12-16"
+}

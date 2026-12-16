@@ -1,0 +1,31 @@
+{
+ "id": "groudon-japanese-cry-from-mysterious-1st-edition",
+ "name": "2008 Cry From the Mysterious - Dp5 Japanese 1st Edition Groudon",
+ "game": "pokemon",
+ "match": [
+  "GROUDON",
+  "MYSTERIOUS",
+  "JAPANESE"
+ ],
+ "not": [
+  "REVERSE"
+ ],
+ "lang": "ja",
+ "nonHolo": true,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-13",
+   "g": "CGC 10",
+   "usd": 50,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [],
+ "note": "Era sweep 16 Dec 2026 from Alt sold listings (90 days, sales of $50+).",
+ "asOf": "2026-12-16"
+}

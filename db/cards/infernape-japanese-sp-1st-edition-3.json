@@ -1,0 +1,37 @@
+{
+ "id": "infernape-japanese-sp-1st-edition-3",
+ "name": "2008 SP Pokémon Dp Infernape Vs Gallade Competitive Deck Kit Infernape Half Deck 1st Edition Japanese Infernape #003",
+ "game": "pokemon",
+ "match": [
+  "INFERNAPE",
+  "JAPANESE",
+  "3"
+ ],
+ "not": [
+  "REVERSE"
+ ],
+ "lang": "ja",
+ "nonHolo": true,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-12",
+   "g": "PSA 10",
+   "usd": 100,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-12-06",
+   "g": "PSA 10",
+   "usd": 73,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [],
+ "note": "Era sweep 16 Dec 2026 from Alt sold listings (90 days, sales of $50+).",
+ "asOf": "2026-12-16"
+}
