@@ -7365,3 +7365,5 @@ flareon-reverse-majestic-dawn-reverse-holo-19 | ONEREAD-DONE | 2026-12-17 | repl
 phione-japanese-promo-85 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 12 from Alt; pop 13 grades
 altaria-great-encounters-reverse-holo-12 | ONEREAD-DONE | 2026-12-17 | replaced 4 sales (last 12 months + Alt's span per grade) with 40 from Alt; pop 15 grades
 charmander-japanese-intense-fight-in-destroyed-sky-90 | ONEREAD-DONE | 2026-12-17 | replaced 6 sales (last 12 months + Alt's span per grade) with 65 from Alt; pop 26 grades
+skarmory-great-encounters-reverse-holo-53 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 65 from Alt; pop 18 grades
+pichu-japanese-stormfront-23 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 15 from Alt; pop 9 grades
