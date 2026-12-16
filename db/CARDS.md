@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 317772 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 317847 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -54431,10 +54431,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-11-07 at $129
 
 ## 2008 Pokémon Dpt Series Promos Arceus #040DPtP
-`arceus-dpt-series-promo-40` · checked 2026-12-16 · -
+`arceus-dpt-series-promo-40` · checked 2026-12-16 · https://alt.xyz/itm/15291d6f-fd15-4e10-ba9f-f0f120d73249/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-01 at $900
-- **PSA 9**: 1 sale, newest 2026-10-15 at $250
+- **PSA 10**: 16 sales, newest 2026-11-01 at $930
+- **PSA 9**: 8 sales, newest 2026-10-15 at $250
+- **PSA 8**: 5 sales, newest 2026-01-17 at $750
+- **PSA 6**: 4 sales, newest 2025-06-23 at $13
+- **PSA 5**: 1 sale, newest 2024-08-15 at $34
+- **PSA 4**: 1 sale, newest 2025-11-24 at $20
+- **CGC 10**: 1 sale, newest 2026-03-29 at $217
+- **CGC 9**: 1 sale, newest 2025-06-19 at $57
+- **CGC 7**: 1 sale, newest 2025-11-17 at $20
 
 ## 2008 Pokémon Dpt Series Promos Movie Commemoration Special Pack 2009 Michina Temple #044DPtP
 `michina-temple-dpt-series-promo-44` · checked 2026-12-16 · https://alt.xyz/itm/7440ae98-bc16-4786-9df4-4fac86deda66/sold
@@ -54467,11 +54474,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-10-25 at $131
 
 ## 2008 Pokémon Dpt Series Promos Victory Medal #051DPtP
-`victory-medal-dpt-series-promo-51` · checked 2026-12-16 · -
+`victory-medal-dpt-series-promo-51` · checked 2026-12-16 · https://alt.xyz/itm/d0313734-4e93-4aa5-b7d5-f9022d10783c/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-13 at $949
-- **PSA 9**: 3 sales, newest 2026-12-13 at $399
+- **PSA 10**: 16 sales, newest 2026-11-13 at $949
+- **PSA 9**: 15 sales, newest 2026-12-13 at $399
+- **PSA 8**: 3 sales, newest 2024-11-17 at $52
+- **PSA 7**: 4 sales, newest 2026-04-26 at $118
+- **CGC 10**: 2 sales, newest 2026-06-21 at $372
 - **CGC 8.5**: 1 sale, newest 2026-10-30 at $288
+- **BGS 8**: 2 sales, newest 2026-03-15 at $120
+- **CGC Authentic**: 2 sales, newest 2026-08-05 at $115
+- **CGC Pristine 10**: 2 sales, newest 2025-05-04 at $210
 
 ## 2008 Pokémon Galactic's Conquest Japanese 1st Edition Holo Giratina #51
 `giratina-japanese-galactics-conquest-1st-edition-holo-51` · checked 2026-12-16 · https://alt.xyz/itm/b17b5537-a6ba-4e0f-a220-e20acd46dbe0/sold
