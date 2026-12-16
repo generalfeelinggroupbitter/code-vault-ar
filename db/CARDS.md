@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 318443 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 318483 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -54431,10 +54431,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-09-28 at $69
 
 ## 2008 Pokémon Dp Heatran Vs Regigigas Competition Deck Kit 1st Edition Japanese Mewtwo #150
-`mewtwo-japanese-heatran-vs-regigigas-competition-deck-kit-1st-edition-150` · checked 2026-12-16 · -
+`mewtwo-japanese-heatran-vs-regigigas-competition-deck-kit-1st-edition-150` · checked 2026-12-16 · https://alt.xyz/itm/bbd94f94-132a-49a5-89fa-5caa15632fe5/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-13 at $817
-- **PSA 9**: 1 sale, newest 2026-09-20 at $96
+- **PSA 10**: 16 sales, newest 2026-11-13 at $817
+- **PSA 9**: 4 sales, newest 2026-09-20 at $96
+- **PSA 8**: 3 sales, newest 2026-12-10 at $46
+- **PSA 7**: 2 sales, newest 2025-09-20 at $55
 - **BGS 9.5**: 1 sale, newest 2026-11-03 at $600
 
 ## 2008 Pokémon Dp Majestic Dawn Promos Leafeon (Holofoil Forest Force Theme Deck Exclusive) #24100
@@ -55906,10 +55908,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-11 at $135
 
 ## 2008 Pokémon Japanese Giratina Vs. Dialga Giratina Half Deck Giratina-Holo #7
-`giratina-holo-japanese-vs-dialga-holo-7` · checked 2026-12-16 · -
+`giratina-holo-japanese-vs-dialga-holo-7` · checked 2026-12-16 · https://alt.xyz/itm/4fec499c-152e-4498-9e34-ba28a3d38d81/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-10 at $635
-- **PSA 9**: 1 sale, newest 2026-10-01 at $520
+- **PSA 10**: 16 sales, newest 2026-12-10 at $635
+- **PSA 9**: 5 sales, newest 2026-10-01 at $520
+- **PSA 8**: 2 sales, newest 2025-10-19 at $16
+- **PSA 7**: 1 sale, newest 2023-06-14 at $45
+- **PSA 6**: 1 sale, newest 2026-09-06 at $27
+- **PSA 1**: 1 sale, newest 2026-08-22 at $70
 
 ## 2008 Pokémon Japanese Heatran Half Deck 1st Edition Lucario
 `lucario-japanese-heatran-half-deck-1st-edition` · checked 2026-12-16 · -

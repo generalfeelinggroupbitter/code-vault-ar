@@ -7209,3 +7209,5 @@ raichu-japanese-stormfront-1st-edition-holo-25 | ONEREAD-DONE | 2026-12-16 | rep
 gyarados-stormfront-reverse-holo-19 | ONEREAD-DONE | 2026-12-16 | replaced 11 sales (last 12 months + Alt's span per grade) with 53 from Alt; pop 26 grades
 gallade-4-lv-x-japanese-competitive-half-deck-1st-edition-holo-9 | ONEREAD-DONE | 2026-12-16 | replaced 36 sales (last 12 months + Alt's span per grade) with 75 from Alt; pop 22 grades
 darkrai-g-japanese-promo-5 | ONEREAD-DONE | 2026-12-16 | replaced 9 sales (last 12 months + Alt's span per grade) with 12 from Alt; pop 11 grades
+mewtwo-japanese-heatran-vs-regigigas-competition-deck-kit-1st-edition-150 | ONEREAD-DONE | 2026-12-16 | replaced 7 sales (last 12 months + Alt's span per grade) with 26 from Alt; pop 7 grades
+giratina-holo-japanese-vs-dialga-holo-7 | ONEREAD-DONE | 2026-12-16 | replaced 5 sales (last 12 months + Alt's span per grade) with 26 from Alt; pop 8 grades
