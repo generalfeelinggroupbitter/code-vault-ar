@@ -7104,3 +7104,5 @@ giratina-japanese-galactics-conquest-51 | ONEREAD-DONE | 2026-12-16 | replaced 1
 deoxys-defense-form-legends-awakened-reverse-holo-25 | ONEREAD-DONE | 2026-12-16 | replaced 4 sales (last 12 months + Alt's span per grade) with 27 from Alt; pop 20 grades
 primeape-great-encounters-reverse-holo-27 | ONEREAD-DONE | 2026-12-16 | replaced 5 sales (last 12 months + Alt's span per grade) with 48 from Alt; pop 13 grades
 clamperl-great-encounters-reverse-holo-64 | ONEREAD-DONE | 2026-12-16 | replaced 3 sales (last 12 months + Alt's span per grade) with 32 from Alt; pop 12 grades
+pikachu-japanese-promo-holo-95 | ONEREAD-DONE | 2026-12-16 | replaced 42 sales (last 12 months + Alt's span per grade) with 97 from Alt; pop 30 grades
+exploud-great-encounters-reverse-holo-17 | ONEREAD-DONE | 2026-12-16 | replaced 4 sales (last 12 months + Alt's span per grade) with 37 from Alt; pop 13 grades

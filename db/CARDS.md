@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 314999 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 315087 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -52135,10 +52135,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 2 sales, newest 2026-11-09 at $150
 
 ## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Exploud #17
-`exploud-great-encounters-reverse-holo-17` · checked 2026-12-16 · -
+`exploud-great-encounters-reverse-holo-17` · checked 2026-12-16 · https://alt.xyz/itm/5c9bc256-781b-4efa-9545-9421e5cc7f2e/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-16 at $2,000
-- **PSA 9**: 3 sales, newest 2026-11-15 at $204
+- **PSA 10**: 7 sales, newest 2026-10-16 at $2,000
+- **PSA 9**: 4 sales, newest 2026-11-15 at $204
+- **PSA 7**: 1 sale, newest 2026-07-03 at $9
+- **CGC 10**: 3 sales, newest 2025-01-20 at $26
+- **CGC 9.5**: 6 sales, newest 2025-08-24 at $10
+- **CGC 9**: 9 sales, newest 2026-07-03 at $27
+- **CGC 8.5**: 4 sales, newest 2026-04-05 at $15
+- **CGC 6.5**: 1 sale, newest 2025-02-25 at $3
+- **CGC Pristine 10**: 2 sales, newest 2024-12-31 at $51
 
 ## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Floatzel #37
 `floatzel-great-encounters-reverse-holo-37` · checked 2026-12-16 · https://alt.xyz/itm/e516f415-a8f8-43b5-b534-5cd84c46dff3/sold
@@ -53658,14 +53665,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-10-01 at $58
 
 ## 2008 Pokémon Diamond and Pearl Promo Japanese Spring Battle Road Holo Pikachu #095
-`pikachu-japanese-promo-holo-95` · checked 2026-12-16 · -
+`pikachu-japanese-promo-holo-95` · checked 2026-12-16 · https://alt.xyz/itm/25ca7618-556c-406e-a28f-939374dd3b9d/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-09 at $830
-- **PSA 9**: 16 sales, newest 2026-11-30 at $120
-- **PSA 8**: 3 sales, newest 2026-10-17 at $125
-- **PSA 7**: 4 sales, newest 2026-12-10 at $61
-- **CGC 10**: 2 sales, newest 2026-11-08 at $410
-- **CGC 9**: 1 sale, newest 2026-11-10 at $104
+- **PSA 10**: 16 sales, newest 2026-12-13 at $4,050
+- **PSA 9**: 15 sales, newest 2026-10-24 at $1,821
+- **PSA 8**: 12 sales, newest 2026-10-12 at $850
+- **PSA 7**: 9 sales, newest 2026-12-04 at $675
+- **PSA 6**: 11 sales, newest 2025-11-22 at $275
+- **PSA 5**: 6 sales, newest 2026-05-16 at $384
+- **PSA 4**: 9 sales, newest 2026-10-25 at $420
+- **PSA 3**: 3 sales, newest 2026-11-09 at $300
+- **PSA 2**: 1 sale, newest 2024-04-28 at $91
+- **PSA 1**: 3 sales, newest 2026-11-08 at $426
+- **CGC 9**: 1 sale, newest 2024-11-17 at $255
+- **CGC 8**: 2 sales, newest 2026-05-04 at $677
+- **BGS 10**: 2 sales, newest 2023-07-09 at $4,320
+- **BGS 8.5**: 1 sale, newest 2022-08-28 at $198
+- **CGC 5**: 1 sale, newest 2025-12-29 at $285
+- **CGC 5.5**: 1 sale, newest 2025-05-31 at $140
+- **CGC 6.5**: 1 sale, newest 2023-10-27 at $74
+- **CGC 7.5**: 2 sales, newest 2025-10-25 at $240
+- **PSA Authentic**: 1 sale, newest 2025-09-22 at $910
 
 ## 2008 Pokémon Diamond and Pearl Promo Meiji Chocolate Japanese Combee #081DPP
 `combee-japanese-meiji-chocolate-promo-81` · checked 2026-12-16 · -
