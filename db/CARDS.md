@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 326518 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 326534 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -54395,11 +54395,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2025-07-07 at $11
 
 ## 2008 Pokémon Diamond and Pearl Majestic Dawn Reverse Holo Chimchar #57
-`chimchar-majestic-dawn-reverse-holo-57` · checked 2026-12-16 · -
+`chimchar-majestic-dawn-reverse-holo-57` · checked 2026-12-17 · https://alt.xyz/itm/d7a1683c-e5e1-4cdb-bd3a-6c7665c0c79e/sold
 
-- **PSA 8**: 2 sales, newest 2026-10-04 at $79
+- **PSA 9**: 2 sales, newest 2025-03-20 at $50
+- **PSA 8**: 4 sales, newest 2026-10-04 at $79
+- **PSA 6**: 1 sale, newest 2026-02-26 at $11
 - **CGC 9.5**: 1 sale, newest 2026-09-22 at $85
-- **CGC 9**: 1 sale, newest 2026-10-01 at $60
+- **CGC 9**: 3 sales, newest 2026-10-01 at $60
 
 ## 2008 Pokémon Diamond and Pearl Majestic Dawn Reverse Holo Dialga #4
 `dialga-majestic-dawn-reverse-holo-4` · checked 2026-12-16 · https://alt.xyz/itm/e867cb00-b173-4135-a967-a831ddaccbc1/sold
@@ -57299,9 +57301,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-08-02 at $11
 
 ## 2008 Pokémon Japanese Gallade Half Deck 1st Edition Mr. Mime 4 #5
-`mr-mime-4-japanese-gallade-half-deck-1st-edition-5` · checked 2026-12-16 · -
+`mr-mime-4-japanese-gallade-half-deck-1st-edition-5` · checked 2026-12-17 · https://alt.xyz/itm/38925005-dc9d-4b1b-9809-0e3db8472464/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-14 at $81
+- **PSA 10**: 9 sales, newest 2026-11-14 at $81
+- **PSA 9**: 2 sales, newest 2025-03-13 at $40
 
 ## 2008 Pokémon Japanese Gallade Half Deck 1st Edition Vespiquen 4 #3
 `vespiquen-4-japanese-gallade-half-deck-1st-edition-3` · checked 2026-12-16 · -
