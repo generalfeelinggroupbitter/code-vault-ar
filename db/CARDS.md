@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 331761 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 331915 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -58839,21 +58839,33 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-11-30 at $1,700
 
 ## 2009 Pokémon Beat of the Frontier Japanese 1st Edition Holo Rayquaza C Lv X #079
-`rayquaza-c-lv-x-japanese-beat-of-frontier-1st-edition-holo-79` · checked 2026-12-16 · -
+`rayquaza-c-lv-x-japanese-beat-of-frontier-1st-edition-holo-79` · checked 2026-12-17 · https://alt.xyz/itm/78631244-7195-4623-85b5-ec657e334653/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-13 at $3,938
-- **PSA 9**: 9 sales, newest 2026-12-09 at $860
-- **PSA 8**: 2 sales, newest 2026-11-21 at $665
-- **PSA 7**: 3 sales, newest 2026-11-29 at $312
-- **PSA 6**: 2 sales, newest 2026-11-29 at $280
-- **PSA 5**: 1 sale, newest 2026-09-28 at $215
+- **PSA 9**: 15 sales, newest 2026-12-09 at $860
+- **PSA 8**: 15 sales, newest 2026-11-21 at $665
+- **PSA 7**: 16 sales, newest 2026-11-29 at $312
+- **PSA 6**: 6 sales, newest 2026-11-29 at $280
+- **PSA 5**: 4 sales, newest 2026-09-28 at $215
+- **PSA 4**: 3 sales, newest 2026-10-07 at $114
+- **PSA 3**: 2 sales, newest 2026-12-12 at $81
 - **PSA 2**: 1 sale, newest 2026-10-04 at $203
-- **CGC 10**: 1 sale, newest 2026-09-28 at $4,250
-- **CGC 9**: 1 sale, newest 2026-09-23 at $999
-- **BGS 10**: 1 sale, newest 2026-11-29 at $5,280
-- **BGS 9.5**: 1 sale, newest 2026-10-11 at $2,025
+- **PSA 1**: 2 sales, newest 2026-05-13 at $244
+- **CGC 10**: 4 sales, newest 2026-09-28 at $4,250
+- **CGC 9**: 3 sales, newest 2026-09-23 at $999
+- **CGC 8.5**: 3 sales, newest 2025-11-04 at $168
+- **CGC 8**: 2 sales, newest 2026-06-07 at $234
+- **CGC 7**: 1 sale, newest 2023-09-10 at $33
+- **BGS 10**: 4 sales, newest 2026-11-29 at $5,280
+- **BGS 9.5**: 3 sales, newest 2026-10-11 at $2,025
+- **BGS 8**: 3 sales, newest 2026-08-17 at $255
+- **BGS 4**: 2 sales, newest 2026-10-15 at $156
+- **BGS 4.5**: 1 sale, newest 2026-05-13 at $86
+- **CGC 5**: 1 sale, newest 2024-08-21 at $17
 - **CGC 6**: 1 sale, newest 2026-10-05 at $250
 - **CGC 6.5**: 1 sale, newest 2026-11-21 at $415
+- **CGC Pristine 10**: 2 sales, newest 2025-08-03 at $1,000
+- **PSA 1.5**: 1 sale, newest 2026-05-08 at $230
 
 ## 2009 Pokémon Beat of the Frontier Japanese 1st Edition Holo Staraptor Fb Lv X #081
 `staraptor-fb-lv-x-japanese-beat-of-frontier-1st-edition-holo-81` · checked 2026-12-16 · -
@@ -60698,10 +60710,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2021-05-17 at $180
 
 ## 2009 Pokémon Platinum Arceus Holo Kabutops #4
-`kabutops-platinum-arceus-holo-4` · checked 2026-12-16 · -
+`kabutops-platinum-arceus-holo-4` · checked 2026-12-17 · https://alt.xyz/itm/a35463bb-584d-4b5d-b36b-30d5407e40d8/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-22 at $9,600
-- **PSA 9**: 3 sales, newest 2026-11-24 at $275
+- **PSA 10**: 9 sales, newest 2026-11-22 at $9,600
+- **PSA 9**: 15 sales, newest 2026-11-24 at $275
+- **PSA 8**: 16 sales, newest 2026-11-10 at $100
+- **PSA 7**: 11 sales, newest 2026-11-29 at $56
+- **PSA 6**: 5 sales, newest 2026-10-15 at $42
+- **PSA 5**: 5 sales, newest 2026-09-03 at $17
+- **PSA 1**: 1 sale, newest 2026-11-20 at $130
+- **CGC 10**: 2 sales, newest 2026-05-17 at $252
+- **CGC 9.5**: 3 sales, newest 2025-10-31 at $47
+- **CGC 9**: 6 sales, newest 2026-09-24 at $50
+- **CGC 8.5**: 3 sales, newest 2026-11-01 at $38
+- **CGC 8**: 3 sales, newest 2026-02-03 at $21
+- **CGC 7**: 1 sale, newest 2025-12-14 at $10
+- **BGS 9.5**: 1 sale, newest 2025-08-24 at $125
+- **CGC 6.5**: 3 sales, newest 2026-05-12 at $16
+- **CGC 7.5**: 2 sales, newest 2026-08-16 at $22
+- **PSA 8.5**: 1 sale, newest 2025-11-21 at $22
 
 ## 2009 Pokémon Platinum Arceus Holo Raichu #27
 `raichu-platinum-arceus-holo-27` · checked 2026-12-16 · -

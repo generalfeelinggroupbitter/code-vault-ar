@@ -7584,3 +7584,5 @@ staraptor-fb-platinum-supreme-victors-holo-11 | ONEREAD-DONE | 2026-12-17 | repl
 rayquaza-c-lv-x-japanese-beat-of-frontier-holo-79 | ONEREAD-DONE | 2026-12-17 | replaced 5 sales (last 12 months + Alt's span per grade) with 30 from Alt; pop 18 grades
 slowking-japanese-legend-collection-1st-edition-holo-39 | ONEREAD-DONE | 2026-12-17 | replaced 27 sales (last 12 months + Alt's span per grade) with 82 from Alt; pop 27 grades
 blaziken-fb-platinum-supreme-victors-holo-2 | ONEREAD-DONE | 2026-12-17 | replaced 9 sales (last 12 months + Alt's span per grade) with 100 from Alt; pop 27 grades
+rayquaza-c-lv-x-japanese-beat-of-frontier-1st-edition-holo-79 | ONEREAD-DONE | 2026-12-17 | replaced 40 sales (last 12 months + Alt's span per grade) with 112 from Alt; pop 33 grades
+kabutops-platinum-arceus-holo-4 | ONEREAD-DONE | 2026-12-17 | replaced 5 sales (last 12 months + Alt's span per grade) with 87 from Alt; pop 26 grades
