@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 311421 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 311484 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -51642,17 +51642,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 5**: 1 sale, newest 2026-10-09 at $63
 
 ## 2008 Pokémon Diamond and Pearl Black Star Promo World '08 Staff Tropical Wind #DP25
-`tropical-wind-star-promo-staff-dp25` · checked 2026-12-16 · -
+`tropical-wind-star-promo-staff-dp25` · checked 2026-12-16 · https://alt.xyz/itm/0c78eb99-1a91-4fd0-9ddd-ee027441fe84/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-05 at $8,340
-- **PSA 9**: 1 sale, newest 2026-10-28 at $2,500
-- **PSA 8**: 2 sales, newest 2026-11-29 at $1,110
-- **PSA 7**: 2 sales, newest 2026-11-29 at $372
-- **CGC 10**: 1 sale, newest 2026-10-15 at $1,139
-- **CGC 9**: 2 sales, newest 2026-12-13 at $519
-- **CGC 8.5**: 3 sales, newest 2026-12-13 at $805
+- **PSA 10**: 7 sales, newest 2026-11-05 at $8,340
+- **PSA 9**: 8 sales, newest 2026-10-28 at $2,500
+- **PSA 8**: 16 sales, newest 2026-11-29 at $1,110
+- **PSA 7**: 5 sales, newest 2026-07-09 at $264
+- **PSA 6**: 1 sale, newest 2025-05-26 at $208
+- **PSA 5**: 1 sale, newest 2022-07-08 at $163
+- **CGC 9**: 3 sales, newest 2026-06-01 at $760
+- **CGC 8.5**: 4 sales, newest 2026-12-11 at $310
+- **CGC 8**: 3 sales, newest 2025-12-29 at $400
 - **CGC 7**: 1 sale, newest 2026-12-11 at $345
-- **CGC 7.5**: 1 sale, newest 2026-11-23 at $400
 
 ## 2008 Pokémon Diamond and Pearl Black Star Promos Countdown Calendar Holo Pikachu #DP16
 `pikachu-star-promo-holo-dp16` · checked 2026-12-16 · -
@@ -52101,16 +52102,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 2 sales, newest 2026-11-05 at $190
 
 ## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Milotic #25
-`milotic-great-encounters-reverse-holo-25` · checked 2026-12-16 · -
+`milotic-great-encounters-reverse-holo-25` · checked 2026-12-16 · https://alt.xyz/itm/74367ee1-11b2-4101-954e-bd277af31483/sold
 
-- **PSA 10**: 3 sales, newest 2026-09-29 at $8,250
-- **PSA 9**: 2 sales, newest 2026-10-20 at $1,300
-- **PSA 8**: 3 sales, newest 2026-10-29 at $400
+- **PSA 10**: 12 sales, newest 2026-09-29 at $8,250
+- **PSA 9**: 4 sales, newest 2026-10-20 at $1,300
+- **PSA 8**: 8 sales, newest 2026-10-29 at $455
 - **PSA 7**: 1 sale, newest 2026-09-21 at $60
 - **PSA 6**: 1 sale, newest 2026-12-09 at $60
-- **CGC 10**: 1 sale, newest 2026-12-13 at $198
-- **CGC 8.5**: 1 sale, newest 2026-12-09 at $150
-- **CGC 8**: 1 sale, newest 2026-11-16 at $100
+- **CGC 10**: 4 sales, newest 2026-12-13 at $198
+- **CGC 9.5**: 3 sales, newest 2026-04-06 at $62
+- **CGC 9**: 3 sales, newest 2026-04-28 at $90
+- **CGC 8.5**: 2 sales, newest 2026-12-09 at $150
+- **CGC 8**: 2 sales, newest 2026-11-16 at $100
+- **CGC 6.5**: 1 sale, newest 2025-11-02 at $6
 
 ## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Moonlight Stadium #100
 `moonlight-stadium-great-encounters-reverse-holo-100` · checked 2026-12-16 · -
