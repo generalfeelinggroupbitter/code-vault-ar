@@ -7317,3 +7317,5 @@ mismagius-stormfront-holo-7 | ONEREAD-DONE | 2026-12-16 | replaced 8 sales (last
 gliscor-japanese-cry-from-mysterious-264 | ONEREAD-DONE | 2026-12-16 | replaced 2 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 4 grades
 regigigas-japanese-intense-fight-in-destroyed-sky-1st-edition-holo-79 | ONEREAD-DONE | 2026-12-16 | replaced 4 sales (last 12 months + Alt's span per grade) with 42 from Alt; pop 19 grades
 infernape-4-japanese-half-deck-3 | ONEREAD-DONE | 2026-12-16 | replaced 2 sales (last 12 months + Alt's span per grade) with 6 from Alt; pop 2 grades
+empoleon-majestic-dawn-reverse-holo-17 | ONEREAD-DONE | 2026-12-16 | replaced 3 sales (last 12 months + Alt's span per grade) with 18 from Alt; pop 14 grades
+flygon-japanese-bonds-to-end-of-time-1st-edition-72 | ONEREAD-DONE | 2026-12-16 | replaced 11 sales (last 12 months + Alt's span per grade) with 60 from Alt; pop 23 grades

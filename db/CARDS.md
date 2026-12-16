@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 321383 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 321447 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -50309,11 +50309,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-10-22 at $75
 
 ## 2008 Pokémon Bonds To the End of Time 1st Edition Japanese Flygon #72
-`flygon-japanese-bonds-to-end-of-time-1st-edition-72` · checked 2026-12-16 · -
+`flygon-japanese-bonds-to-end-of-time-1st-edition-72` · checked 2026-12-16 · https://alt.xyz/itm/34520a92-bd6f-4d39-9e63-5696af17047d/sold
 
-- **PSA 10**: 5 sales, newest 2026-10-18 at $346
-- **PSA 9**: 5 sales, newest 2026-11-06 at $85
-- **CGC 10**: 1 sale, newest 2026-10-25 at $65
+- **PSA 10**: 16 sales, newest 2026-10-18 at $346
+- **PSA 9**: 16 sales, newest 2026-11-06 at $85
+- **PSA 8**: 4 sales, newest 2026-07-27 at $18
+- **PSA 7**: 4 sales, newest 2024-03-28 at $12
+- **PSA 6**: 1 sale, newest 2023-01-29 at $10
+- **CGC 10**: 3 sales, newest 2026-10-25 at $65
+- **CGC 9.5**: 5 sales, newest 2026-09-20 at $40
+- **CGC 9**: 3 sales, newest 2026-07-29 at $16
+- **CGC 8**: 1 sale, newest 2024-03-18 at $14
+- **CGC 3.5**: 1 sale, newest 2026-08-02 at $6
+- **CGC 4.5**: 2 sales, newest 2026-09-23 at $11
+- **CGC 6**: 1 sale, newest 2026-07-27 at $6
+- **CGC 7.5**: 1 sale, newest 2026-11-17 at $25
+- **CGC Authentic**: 1 sale, newest 2026-08-23 at $10
+- **CGC Pristine 10**: 1 sale, newest 2026-10-11 at $275
 
 ## 2008 Pokémon Bonds To the End of Time 1st Edition Japanese Flying Pikachu #90
 `flying-pikachu-japanese-bonds-to-end-of-time-1st-edition-90` · checked 2026-12-16 · https://alt.xyz/itm/85560005-5a2a-4ab9-b529-5e460b6b73f1/sold
@@ -53833,9 +53845,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-10-04 at $1,050
 
 ## 2008 Pokémon Diamond and Pearl Majestic Dawn Reverse Holo Empoleon #17
-`empoleon-majestic-dawn-reverse-holo-17` · checked 2026-12-16 · -
+`empoleon-majestic-dawn-reverse-holo-17` · checked 2026-12-16 · https://alt.xyz/itm/d44bfba0-e6c1-46b7-818a-9600a7413373/sold
 
+- **PSA 9**: 8 sales, newest 2026-05-03 at $163
 - **PSA 8**: 3 sales, newest 2026-10-29 at $405
+- **PSA 7**: 2 sales, newest 2024-11-03 at $13
+- **CGC 10**: 1 sale, newest 2026-05-07 at $150
+- **CGC 9**: 4 sales, newest 2026-08-23 at $50
 
 ## 2008 Pokémon Diamond and Pearl Majestic Dawn Reverse Holo Espeon #18
 `espeon-majestic-dawn-reverse-holo-18` · checked 2026-12-16 · https://alt.xyz/itm/0781af3d-7141-485a-b53a-8585a94eb2d2/sold
