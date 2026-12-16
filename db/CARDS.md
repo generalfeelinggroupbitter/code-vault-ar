@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 321784 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 321868 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -49883,10 +49883,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 5 sales, newest 2026-12-02 at $162
 
 ## 2008 Bonds To the End of Time - Pt2 Japanese Holo Mismagius #46
-`mismagius-japanese-bonds-to-end-of-time-holo-46` · checked 2026-12-16 · -
+`mismagius-japanese-bonds-to-end-of-time-holo-46` · checked 2026-12-17 · https://alt.xyz/itm/d3a468f4-1223-449f-b3d6-5e0d0bbeeb02/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-22 at $360
-- **PSA 9**: 1 sale, newest 2026-11-03 at $50
+- **PSA 10**: 8 sales, newest 2026-11-22 at $360
+- **PSA 9**: 5 sales, newest 2026-11-03 at $50
+- **CGC 8**: 1 sale, newest 2026-10-04 at $19
 
 ## 2008 Cry From the Mysterious - Dp5 Japanese 1st Edition Groudon
 `groudon-japanese-cry-from-mysterious-1st-edition` · checked 2026-12-16 · -
@@ -51653,12 +51654,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 8**: 1 sale, newest 2026-01-16 at $67
 
 ## 2008 Pokémon Diamond & Pearl Stormfront Cosmos Gyarados #19
-`gyarados-stormfront-cosmos-19` · checked 2026-12-16 · -
+`gyarados-stormfront-cosmos-19` · checked 2026-12-17 · https://alt.xyz/itm/ed3afceb-8ff5-44da-8dd1-0797fbeda3d6/sold
 
-- **PSA 8**: 3 sales, newest 2026-11-02 at $367
-- **PSA 7**: 1 sale, newest 2026-11-01 at $150
-- **PSA 5**: 1 sale, newest 2026-12-02 at $66
-- **CGC 7.5**: 3 sales, newest 2026-10-22 at $73
+- **PSA 9**: 6 sales, newest 2026-07-29 at $899
+- **PSA 8**: 14 sales, newest 2026-11-02 at $367
+- **PSA 7**: 15 sales, newest 2026-11-01 at $150
+- **PSA 6**: 4 sales, newest 2026-08-04 at $67
+- **PSA 5**: 3 sales, newest 2026-12-02 at $66
+- **PSA 2**: 1 sale, newest 2026-05-05 at $18
+- **PSA 1**: 1 sale, newest 2026-08-09 at $51
+- **CGC 9**: 3 sales, newest 2026-06-08 at $158
+- **CGC 8.5**: 2 sales, newest 2025-02-05 at $26
+- **CGC 8**: 5 sales, newest 2026-05-04 at $67
+- **CGC 7**: 3 sales, newest 2026-09-06 at $20
+- **BGS 9**: 1 sale, newest 2026-03-10 at $138
+- **CGC 1**: 1 sale, newest 2025-07-13 at $23
+- **CGC 4**: 1 sale, newest 2026-11-15 at $12
+- **CGC 6**: 1 sale, newest 2026-08-30 at $14
+- **CGC 6.5**: 1 sale, newest 2026-08-23 at $17
+- **CGC 7.5**: 5 sales, newest 2026-10-22 at $73
+- **CGC Authentic**: 2 sales, newest 2026-10-10 at $26
+- **PSA Authentic**: 12 sales, newest 2026-12-07 at $16
 
 ## 2008 Pokémon Diamond & Pearl Stormfront Dusknoir Lv.X Holo #96
 `dusknoir-lv-x-stormfront-96-holo` · checked 2026-12-10 · https://alt.xyz/itm/34495be1-27bb-4a04-a6c5-fb7cef5b1578/sold
