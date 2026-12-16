@@ -7129,3 +7129,5 @@ dialga-japanese-11th-movie-commemoration-promo-holo-8 | ONEREAD-DONE | 2026-12-1
 snorlax-japanese-bonds-to-end-of-time-70 | ONEREAD-DONE | 2026-12-16 | replaced 3 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 8 grades
 torterra-lv-x-japanese-promo-holo-76 | ONEREAD-DONE | 2026-12-16 | replaced 20 sales (last 12 months + Alt's span per grade) with 61 from Alt; pop 28 grades
 chimchar-reverse-holo-76 | ONEREAD-DONE | 2026-12-16 | replaced 4 sales (last 12 months + Alt's span per grade) with 39 from Alt; pop 25 grades
+luxray-gl-lv-x-japanese-bonds-to-end-of-time-1st-edition-holo-30 | ONEREAD-DONE | 2026-12-16 | replaced 14 sales (last 12 months + Alt's span per grade) with 72 from Alt; pop 24 grades
+ampharos-japanese-galactics-conquest-36 | ONEREAD-DONE | 2026-12-16 | replaced 4 sales (last 12 months + Alt's span per grade) with 38 from Alt; pop 17 grades

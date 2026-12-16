@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 315635 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 315727 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -50394,12 +50394,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-12-06 at $58
 
 ## 2008 Pokémon Bonds To the End of Time Japanese 1st Edition Holo Luxray Gl Lv X #30
-`luxray-gl-lv-x-japanese-bonds-to-end-of-time-1st-edition-holo-30` · checked 2026-12-16 · -
+`luxray-gl-lv-x-japanese-bonds-to-end-of-time-1st-edition-holo-30` · checked 2026-12-16 · https://alt.xyz/itm/d7227914-72a3-4ed6-b74f-1f4b51710c9b/sold
 
-- **PSA 10**: 2 sales, newest 2026-09-27 at $1,620
-- **PSA 9**: 8 sales, newest 2026-12-04 at $113
-- **PSA 8**: 3 sales, newest 2026-11-02 at $66
-- **CGC 10**: 1 sale, newest 2026-10-11 at $325
+- **PSA 10**: 16 sales, newest 2026-09-27 at $1,620
+- **PSA 9**: 16 sales, newest 2026-12-04 at $113
+- **PSA 8**: 13 sales, newest 2026-12-15 at $61
+- **PSA 7**: 1 sale, newest 2026-08-27 at $41
+- **PSA 5**: 1 sale, newest 2026-07-28 at $21
+- **PSA 4**: 1 sale, newest 2025-01-18 at $10
+- **CGC 10**: 7 sales, newest 2026-10-11 at $325
+- **CGC 9.5**: 2 sales, newest 2024-12-12 at $13
+- **CGC 9**: 3 sales, newest 2026-07-03 at $75
+- **CGC 7**: 1 sale, newest 2026-09-04 at $57
+- **BGS 4.5**: 1 sale, newest 2025-07-13 at $10
+- **CGC 4**: 2 sales, newest 2026-08-18 at $20
+- **CGC 5**: 1 sale, newest 2024-02-03 at $8
+- **CGC 5.5**: 1 sale, newest 2025-03-21 at $13
+- **CGC Authentic**: 1 sale, newest 2026-06-28 at $38
+- **CGC Pristine 10**: 5 sales, newest 2026-09-22 at $825
 
 ## 2008 Pokémon Bonds To the End of Time Japanese 1st Edition Koffing #44
 `koffing-japanese-bonds-to-end-of-time-1st-edition-44` · checked 2026-12-16 · -
@@ -54497,10 +54509,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-06-15 at $435
 
 ## 2008 Pokémon Galactics Conquest Unlimited Japanese Ampharos #36
-`ampharos-japanese-galactics-conquest-36` · checked 2026-12-16 · -
+`ampharos-japanese-galactics-conquest-36` · checked 2026-12-16 · https://alt.xyz/itm/880dccfe-4ccf-41da-bcd9-1ef8e2a4ca84/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-12 at $1,600
-- **PSA 9**: 1 sale, newest 2026-09-29 at $75
+- **PSA 10**: 16 sales, newest 2026-10-12 at $1,600
+- **PSA 9**: 11 sales, newest 2026-09-29 at $75
+- **PSA 8**: 3 sales, newest 2026-08-20 at $34
+- **CGC 10**: 6 sales, newest 2026-02-03 at $54
+- **CGC 6**: 1 sale, newest 2025-09-18 at $17
+- **CGC Pristine 10**: 1 sale, newest 2026-07-01 at $178
 
 ## 2008 Pokémon Galactics Conquest Unlimited Japanese Delcatty #76
 `delcatty-japanese-galactics-conquest-76` · checked 2026-12-16 · -
