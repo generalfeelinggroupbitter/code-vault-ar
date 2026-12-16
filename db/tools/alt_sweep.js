@@ -20,7 +20,7 @@
     const x = parseFloat(g); if (isNaN(x)) return null; return x === 0 ? co + " Authentic" : co + " " + x; };
   const H = (h) => /fanatics|pwcc/i.test(h) ? "PWCC/Fanatics Collect" : /^ebay/i.test(h) ? "eBay" : /goldin/i.test(h) ? "Goldin" : /heritage/i.test(h) ? "Heritage" : /cardhobby/i.test(h) ? "CardHobby" : /^alt/i.test(h) ? "Alt" : (h || "Alt");
   const T = { AUCTION: "auction", BEST_OFFER: "best offer", BUY_NOW: "buy now", FIXED_PRICE: "fixed price" };
-  S.add = (d) => { const g = S.g(d); if (!g || !d.assetId || !(+d.price > 0) || d.skippedReason || !d.soldDate) return;
+  S.add = (d) => { const g = S.g(d); if (d.category && d.category !== "POKEMON_CARDS") return; if (/yu.?gi.?oh|one piece|magic the gathering|dragon ball|digimon/i.test(d.name || "")) return; if (!g || !d.assetId || !(+d.price > 0) || d.skippedReason || !d.soldDate) return;
     const a = S.data[d.assetId] = S.data[d.assetId] || { n: d.name, no: d.cardNumber, b: d.brand, y: d.year, sj: d.subject || "", v: d.variety || "", s: {} };
     if (a.sj === undefined) { a.sj = d.subject || ""; a.v = d.variety || ""; }
     a.s[d.id] = [d.soldDate, g, Math.round(+d.price), H(d.auctionHouse), T[d.auctionType] || "auction"]; };
