@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 322669 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 322757 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -50356,9 +50356,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 3 sales, newest 2026-10-18 at $77
 
 ## 2008 Pokémon Bonds To the End of Time 1st Edition Japanese Froslass Gl #26
-`froslass-gl-japanese-bonds-to-end-of-time-1st-edition-26` · checked 2026-12-16 · -
+`froslass-gl-japanese-bonds-to-end-of-time-1st-edition-26` · checked 2026-12-17 · https://alt.xyz/itm/eca031de-f770-4489-9968-2e2c93070f36/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-06 at $300
+- **PSA 10**: 16 sales, newest 2026-12-06 at $300
+- **PSA 9**: 14 sales, newest 2026-11-09 at $32
+- **PSA 8**: 1 sale, newest 2025-12-21 at $22
+- **CGC 10**: 8 sales, newest 2026-12-15 at $69
+- **CGC 9.5**: 1 sale, newest 2026-04-12 at $14
+- **CGC 9**: 3 sales, newest 2026-09-27 at $24
+- **CGC 8.5**: 6 sales, newest 2026-10-14 at $18
+- **CGC 7**: 2 sales, newest 2026-12-01 at $16
+- **BGS 9.5**: 1 sale, newest 2024-01-03 at $28
+- **CGC 5**: 1 sale, newest 2025-07-09 at $7
+- **CGC 6.5**: 2 sales, newest 2026-09-27 at $16
+- **CGC Pristine 10**: 3 sales, newest 2026-05-31 at $62
 
 ## 2008 Pokémon Bonds To the End of Time 1st Edition Japanese Glaceon #24
 `glaceon-japanese-bonds-to-end-of-time-1st-edition-24` · checked 2026-12-16 · -
@@ -55893,10 +55904,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2023-11-12 at $15
 
 ## 2008 Pokémon Intense Fight In the Destroyed Sky Unlimited Japanese Empoleon #70
-`empoleon-japanese-intense-fight-in-destroyed-sky-70` · checked 2026-12-16 · -
+`empoleon-japanese-intense-fight-in-destroyed-sky-70` · checked 2026-12-17 · https://alt.xyz/itm/ed0d641f-79fe-4a34-9cae-d94128a84249/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-11 at $300
-- **PSA 9**: 2 sales, newest 2026-11-27 at $52
+- **PSA 10**: 16 sales, newest 2026-12-11 at $300
+- **PSA 9**: 10 sales, newest 2026-11-27 at $52
+- **PSA 8**: 5 sales, newest 2026-02-06 at $20
+- **PSA 6**: 1 sale, newest 2025-05-05 at $9
+- **CGC 10**: 2 sales, newest 2026-10-18 at $36
+- **CGC 9**: 1 sale, newest 2026-06-02 at $15
+- **BGS 9.5**: 2 sales, newest 2026-08-23 at $56
+- **CGC 3**: 2 sales, newest 2026-08-16 at $9
+- **CGC Pristine 10**: 4 sales, newest 2026-09-27 at $191
 
 ## 2008 Pokémon Intense Fight In the Destroyed Sky Unlimited Japanese Gengar #32
 `gengar-japanese-intense-fight-in-destroyed-sky-32` · checked 2026-12-16 · https://alt.xyz/itm/b53baf83-0516-4f51-b7dc-ad70af5b4cea/sold

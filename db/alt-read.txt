@@ -7353,3 +7353,5 @@ mismagius-japanese-intense-fight-in-destroyed-sky-1st-edition-34 | ONEREAD-DONE 
 shaymin-japanese-galactics-conquest-14 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 30 from Alt; pop 15 grades
 regigigas-japanese-half-deck-1st-edition | ONEREAD-DONE | 2026-12-17 | replaced 4 sales (last 12 months + Alt's span per grade) with 108 from Alt; pop 26 grades
 pichu-japanese-intense-fight-in-destroyed-sky-1st-edition-23 | ONEREAD-DONE | 2026-12-17 | replaced 3 sales (last 12 months + Alt's span per grade) with 30 from Alt; pop 14 grades
+froslass-gl-japanese-bonds-to-end-of-time-1st-edition-26 | ONEREAD-DONE | 2026-12-17 | replaced 7 sales (last 12 months + Alt's span per grade) with 58 from Alt; pop 20 grades
+empoleon-japanese-intense-fight-in-destroyed-sky-70 | ONEREAD-DONE | 2026-12-17 | replaced 6 sales (last 12 months + Alt's span per grade) with 43 from Alt; pop 23 grades
