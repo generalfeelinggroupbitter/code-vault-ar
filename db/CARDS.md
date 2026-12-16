@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 320545 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 320582 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -52070,10 +52070,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2024-12-15 at $65
 
 ## 2008 Pokémon Diamond and Pearl Cry From the Mysterious Japanese Holo Politoed #NoNum
-`politoed-japanese-cry-from-mysterious-holo` · checked 2026-12-16 · -
+`politoed-japanese-cry-from-mysterious-holo` · checked 2026-12-16 · https://alt.xyz/itm/060e1bb6-dbeb-4828-ae9d-47f861b144f1/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-29 at $504
-- **PSA 9**: 2 sales, newest 2026-11-05 at $81
+- **PSA 10**: 16 sales, newest 2026-11-29 at $504
+- **PSA 9**: 12 sales, newest 2026-11-05 at $81
+- **PSA 8**: 1 sale, newest 2023-05-09 at $22
 
 ## 2008 Pokémon Diamond and Pearl Cry From the Mysterious Japanese Holo Rayquaza #442
 `rayquaza-japanese-cry-from-mysterious-holo-442` · checked 2026-12-16 · https://alt.xyz/itm/8a484be1-d164-4d64-9f27-4690e8c26918/sold
@@ -55735,9 +55736,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-20 at $254
 
 ## 2008 Pokémon Japanese Chimchar Half Deck Moltres #2
-`moltres-japanese-chimchar-half-deck-2` · checked 2026-12-16 · -
+`moltres-japanese-chimchar-half-deck-2` · checked 2026-12-16 · https://alt.xyz/itm/4ede4140-6796-4bbb-bfc9-1a48759ebc84/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-27 at $300
+- **PSA 10**: 11 sales, newest 2026-10-27 at $500
+- **PSA 9**: 3 sales, newest 2026-03-26 at $32
 
 ## 2008 Pokémon Japanese Cry from the Mysterious Rhyperior Lv.X Holo
 `rhyperior-lv-x-japanese-cry-from-the-mysterious-holo` · checked 2026-12-11 · https://alt.xyz/itm/88da3fd8-d758-483f-bca6-981f0dadd730/sold
