@@ -7001,3 +7001,5 @@ kabutops-majestic-dawn-holo-6 | ONEREAD-DONE | 2026-12-16 | replaced 13 sales (l
 rotom-majestic-dawn-holo-13 | ONEREAD-DONE | 2026-12-16 | replaced 4 sales (last 12 months + Alt's span per grade) with 70 from Alt; pop 21 grades
 jigglypuff-great-encounters-reverse-holo-72 | ONEREAD-DONE | 2026-12-16 | replaced 6 sales (last 12 months + Alt's span per grade) with 55 from Alt; pop 15 grades
 espeon-majestic-dawn-reverse-holo-18 | ONEREAD-DONE | 2026-12-16 | replaced 5 sales (last 12 months + Alt's span per grade) with 59 from Alt; pop 20 grades
+blaziken-great-encounters-reverse-holo-1 | ONEREAD-DONE | 2026-12-16 | replaced 6 sales (last 12 months + Alt's span per grade) with 42 from Alt; pop 22 grades
+dusknoir-stormfront-holo-1 | ONEREAD-DONE | 2026-12-16 | replaced 15 sales (last 12 months + Alt's span per grade) with 67 from Alt; pop 24 grades
