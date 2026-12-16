@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 325451 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 325488 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -52711,9 +52711,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 4 sales, newest 2026-10-18 at $3,600
 
 ## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Drowzee #65
-`drowzee-great-encounters-reverse-holo-65` · checked 2026-12-16 · -
+`drowzee-great-encounters-reverse-holo-65` · checked 2026-12-17 · https://alt.xyz/itm/123ed4c4-0825-405c-a41d-14b651175292/sold
 
-- **CGC 10**: 2 sales, newest 2026-11-09 at $150
+- **PSA 10**: 2 sales, newest 2025-08-04 at $94
+- **PSA 9**: 3 sales, newest 2026-05-29 at $35
+- **PSA 8**: 1 sale, newest 2026-12-13 at $40
+- **PSA 7**: 1 sale, newest 2026-11-15 at $17
+- **CGC 10**: 14 sales, newest 2026-11-09 at $150
+- **CGC 9.5**: 1 sale, newest 2025-03-22 at $13
+- **CGC 9**: 6 sales, newest 2026-05-06 at $35
+- **CGC 8.5**: 1 sale, newest 2025-03-19 at $7
+- **CGC Pristine 10**: 4 sales, newest 2025-05-04 at $48
 
 ## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Exploud #17
 `exploud-great-encounters-reverse-holo-17` · checked 2026-12-16 · https://alt.xyz/itm/5c9bc256-781b-4efa-9545-9421e5cc7f2e/sold
@@ -56736,9 +56744,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-09-22 at $31
 
 ## 2008 Pokémon Japanese Diamond & Pearl Heatran Half Deck 1st Edition Riolu
-`riolu-japanese-heatran-half-deck-1st-edition` · checked 2026-12-16 · -
+`riolu-japanese-heatran-half-deck-1st-edition` · checked 2026-12-17 · https://alt.xyz/itm/fa1cd02d-cca1-4c66-9a78-3441d590829b/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-06 at $84
+- **PSA 10**: 8 sales, newest 2026-11-06 at $84
+- **PSA 9**: 1 sale, newest 2026-11-14 at $36
 
 ## 2008 Pokémon Japanese Diamond & Pearl Heatran Half Deck Gliscor Lv.X Holo
 `gliscor-lv-x-japanese-diamond-pearl-heatran-half-deck-holo` · checked 2026-12-08 · -
