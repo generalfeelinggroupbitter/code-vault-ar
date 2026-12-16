@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 325890 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 325923 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -51444,9 +51444,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 2 sales, newest 2026-12-06 at $62
 
 ## 2008 Pokémon Diamond & Pearl Legends Awakened Bubble Coat-Reverse Foil #129
-`bubble-coat-reverse-foil-legends-awakened-reverse-holo-129` · checked 2026-12-16 · -
+`bubble-coat-reverse-foil-legends-awakened-reverse-holo-129` · checked 2026-12-17 · https://alt.xyz/itm/441f9e26-9b43-456f-bff1-99c52f856512/sold
 
+- **PSA 9**: 1 sale, newest 2026-08-23 at $355
 - **PSA 7**: 2 sales, newest 2026-10-26 at $65
+- **CGC 8.5**: 3 sales, newest 2026-11-10 at $30
+- **CGC 8**: 1 sale, newest 2025-09-05 at $8
 - **BGS 8.5**: 1 sale, newest 2026-10-18 at $143
 
 ## 2008 Pokémon Diamond & Pearl Legends Awakened Castform (Rain Form)-Reverse Foil #49
@@ -56374,11 +56377,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 5**: 1 sale, newest 2026-08-23 at $18
 
 ## 2008 Pokémon Intense Fight In the Destroyed Sky Japanese Magnezone #68
-`magnezone-japanese-intense-fight-in-destroyed-sky-68` · checked 2026-12-16 · -
+`magnezone-japanese-intense-fight-in-destroyed-sky-68` · checked 2026-12-17 · https://alt.xyz/itm/5bacb35d-53c1-4ed4-9e9f-1a9e752d84d7/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-13 at $143
-- **PSA 9**: 4 sales, newest 2026-11-13 at $100
+- **PSA 10**: 16 sales, newest 2026-12-13 at $143
+- **PSA 9**: 9 sales, newest 2026-11-13 at $100
+- **PSA 8**: 1 sale, newest 2026-07-08 at $14
+- **PSA 1**: 1 sale, newest 2026-12-06 at $26
 - **CGC 10**: 1 sale, newest 2026-11-04 at $51
+- **CGC 9**: 2 sales, newest 2026-02-20 at $15
+- **CGC 8**: 1 sale, newest 2024-05-31 at $4
+- **CGC 5.5**: 2 sales, newest 2026-11-26 at $11
+- **CGC Pristine 10**: 1 sale, newest 2025-07-20 at $30
 
 ## 2008 Pokémon Intense Fight In the Destroyed Sky Unlimited Japanese Charmander #90
 `charmander-japanese-intense-fight-in-destroyed-sky-90` · checked 2026-12-17 · https://alt.xyz/itm/091c33cb-e5a3-4313-ad2f-5241f3c732da/sold
