@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 322105 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 322165 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -53307,14 +53307,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9.5**: 1 sale, newest 2026-10-11 at $60
 
 ## 2008 Pokémon Diamond and Pearl Legends Awakened Reverse Foil Mewtwo #11
-`mewtwo-legends-awakened-reverse-holo-11` · checked 2026-12-16 · -
+`mewtwo-legends-awakened-reverse-holo-11` · checked 2026-12-17 · https://alt.xyz/itm/d1bfe7ac-3e62-4d6c-b551-4ffc115592de/sold
 
-- **PSA 8**: 1 sale, newest 2026-09-20 at $246
-- **PSA 7**: 8 sales, newest 2026-11-20 at $349
-- **PSA 6**: 1 sale, newest 2026-10-01 at $100
+- **PSA 9**: 13 sales, newest 2026-08-09 at $690
+- **PSA 8**: 14 sales, newest 2026-09-20 at $246
+- **PSA 7**: 15 sales, newest 2026-11-20 at $349
+- **PSA 6**: 3 sales, newest 2026-10-01 at $100
 - **PSA 4**: 1 sale, newest 2026-10-02 at $80
-- **PSA 1**: 1 sale, newest 2026-09-20 at $60
+- **PSA 2**: 1 sale, newest 2025-09-06 at $9
+- **PSA 1**: 2 sales, newest 2026-09-20 at $60
+- **CGC 10**: 2 sales, newest 2026-02-07 at $499
+- **CGC 9.5**: 2 sales, newest 2026-04-17 at $269
+- **CGC 9**: 2 sales, newest 2024-07-17 at $34
+- **CGC 8.5**: 2 sales, newest 2026-05-28 at $150
+- **BGS 9**: 2 sales, newest 2025-11-18 at $82
 - **CGC 7.5**: 1 sale, newest 2026-11-04 at $123
+- **CGC Authentic**: 2 sales, newest 2026-10-19 at $75
+- **PSA 8.5**: 1 sale, newest 2025-01-16 at $21
 
 ## 2008 Pokémon Diamond and Pearl Legends Awakened Reverse Holo Cradily #21
 `cradily-legends-awakened-reverse-holo-21` · checked 2026-12-16 · -
@@ -56026,10 +56035,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2026-07-06 at $40
 
 ## 2008 Pokémon Japanese Dialga Half Deck 1st Edition Chimchar #2
-`chimchar-japanese-dialga-half-deck-1st-edition-2` · checked 2026-12-16 · -
+`chimchar-japanese-dialga-half-deck-1st-edition-2` · checked 2026-12-17 · https://alt.xyz/itm/86379255-76ee-41a6-a0b7-ff23a301c156/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-23 at $340
-- **PSA 9**: 1 sale, newest 2026-09-29 at $51
+- **PSA 10**: 10 sales, newest 2026-11-23 at $340
+- **PSA 9**: 4 sales, newest 2026-09-30 at $32
 
 ## 2008 Pokémon Japanese Diamond & Pearl Cry From the Mysterious 1st Edition Kyogre #440
 `kyogre-japanese-cry-from-mysterious-1st-edition-440` · checked 2026-12-16 · https://alt.xyz/itm/d02a12e8-2482-4e06-aa51-156b2d94d55b/sold

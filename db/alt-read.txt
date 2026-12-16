@@ -7339,3 +7339,5 @@ lopunny-japanese-promo-116 | ONEREAD-DONE | 2026-12-17 | replaced 11 sales (last
 tyranitar-holo-portuguese-mysterious-treasures-holo-17 | ONEREAD-DONE | 2026-12-17 | replaced 3 sales (last 12 months + Alt's span per grade) with 9 from Alt; pop 3 grades
 metagross-japanese-temple-of-anger-1st-edition | ONEREAD-DONE | 2026-12-17 | replaced 4 sales (last 12 months + Alt's span per grade) with 55 from Alt; pop 23 grades
 pachirisu-great-encounters-reverse-holo-5 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 41 from Alt; pop 12 grades
+mewtwo-legends-awakened-reverse-holo-11 | ONEREAD-DONE | 2026-12-17 | replaced 13 sales (last 12 months + Alt's span per grade) with 63 from Alt; pop 27 grades
+chimchar-japanese-dialga-half-deck-1st-edition-2 | ONEREAD-DONE | 2026-12-17 | replaced 4 sales (last 12 months + Alt's span per grade) with 14 from Alt; pop 2 grades
