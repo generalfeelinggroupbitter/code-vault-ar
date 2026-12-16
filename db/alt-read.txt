@@ -6985,3 +6985,5 @@ mesprit-lv-x-legends-awakened-holo-143 | ONEREAD-DONE | 2026-12-16 | replaced 19
 zapdos-majestic-dawn-holo-14 | ONEREAD-DONE | 2026-12-16 | replaced 33 sales (last 12 months + Alt's span per grade) with 119 from Alt; pop 33 grades
 eevee-majestic-dawn-reverse-holo-62 | ONEREAD-DONE | 2026-12-16 | replaced 6 sales (last 12 months + Alt's span per grade) with 42 from Alt; pop 16 grades
 charmeleon-stormfront-holo-102 | ONEREAD-DONE | 2026-12-16 | replaced 41 sales (last 12 months + Alt's span per grade) with 151 from Alt; pop 32 grades
+glaceon-majestic-dawn-holo-20 | ONEREAD-DONE | 2026-12-16 | replaced 23 sales (last 12 months + Alt's span per grade) with 113 from Alt; pop 39 grades
+luxray-legends-awakened-holo-8 | ONEREAD-DONE | 2026-12-16 | replaced 3 sales (last 12 months + Alt's span per grade) with 64 from Alt; pop 29 grades
