@@ -7113,3 +7113,11 @@ empoleon-lv-x-japanese-promo-holo-78 | ONEREAD-DONE | 2026-12-16 | replaced 22 s
 giratina-japanese-galactics-conquest-1st-edition-holo-51 | ONEREAD-DONE | 2026-12-16 | replaced 38 sales (last 12 months + Alt's span per grade) with 94 from Alt; pop 32 grades
 hippowdon-lv-x-japanese-bonds-to-end-of-time-56 | ONEREAD-DONE | 2026-12-16 | replaced 3 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 10 grades
 deoxys-japanese-temple-of-anger-1st-edition-445 | ONEREAD-DONE | 2026-12-16 | replaced 6 sales (last 12 months + Alt's span per grade) with 6 from Alt; pop 6 grades
+pikachu-japanese-half-deck-holo-dp16 | MACHINE-FAIL | 2026-12-16 | no exact match in Alt search; Alt showed: nothing
+darkrai-promo-dp24 | MACHINE-FAIL | 2026-12-16 | no exact match in Alt search; Alt showed: nothing
+hypno-great-encounters-reverse-holo-19 | MACHINE-FAIL | 2026-12-16 | no exact match in Alt search; Alt showed: nothing
+mewtwo-lv-x-japanese-heatran-vs-regigigas-competition-deck-kit-holo | MACHINE-FAIL | 2026-12-16 | no exact match in Alt search; Alt showed: nothing
+giratina-japanese-cry-from-mysterious-holo | MACHINE-FAIL | 2026-12-16 | no exact match in Alt search; Alt showed: nothing
+raichu-lv-x-japanese-stormfront-holo-26 | MACHINE-FAIL | 2026-12-16 | no exact match in Alt search; Alt showed: 2008 Pokemon Japanese Stormfront 1st Edition Raichu Lv X #26 / 2008 Intense Fight In the Destroyed Sky Japanese Holo Raichu Lv X #26 / 2008 Pokemon Japanese Stormfront 1st Edition Raichu Lv X #26
+kagemaru-himeno-japanese-11th-movie-commemoration-promo-holo-5 | MACHINE-FAIL | 2026-12-16 | no exact match in Alt search; Alt showed: 2008 Pokemon 11th Movie Commemoration Promo Japanese Holo Reverse World's Giratina #5
+turtwig-japanese-promo-72 | MACHINE-FAIL | 2026-12-16 | no exact match in Alt search; Alt showed: nothing
