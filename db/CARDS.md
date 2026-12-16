@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 312854 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 312927 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -52400,14 +52400,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-10-07 at $57
 
 ## 2008 Pokémon Diamond and Pearl Japanese Promos 10th Anniversary Commemorative Card Nagoya Pikachu #101DPP
-`pikachu-japanese-promo-101` · checked 2026-12-16 · -
+`pikachu-japanese-promo-101` · checked 2026-12-16 · https://alt.xyz/itm/5005656a-95e3-4959-aa42-11a8ed9e7bd5/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-20 at $4,050
-- **PSA 9**: 1 sale, newest 2026-11-23 at $1,000
-- **PSA 8**: 1 sale, newest 2026-09-27 at $707
+- **PSA 10**: 16 sales, newest 2026-11-20 at $4,050
+- **PSA 9**: 11 sales, newest 2026-11-23 at $1,000
+- **PSA 8**: 6 sales, newest 2026-09-27 at $707
+- **PSA 7**: 2 sales, newest 2024-06-25 at $92
 - **PSA 5**: 1 sale, newest 2026-12-09 at $232
 - **PSA 2**: 1 sale, newest 2026-11-15 at $198
-- **CGC 8**: 1 sale, newest 2026-11-10 at $685
+- **CGC 10**: 4 sales, newest 2024-12-12 at $346
+- **CGC 8**: 4 sales, newest 2026-11-10 at $685
+- **CGC 7**: 1 sale, newest 2024-11-06 at $110
+- **BGS 6.5**: 1 sale, newest 2023-07-02 at $49
+- **CGC Pristine 10**: 1 sale, newest 2025-08-11 at $1,281
 
 ## 2008 Pokémon Diamond and Pearl Legends Awakened Burger King Reverse Holo '09 Giratina #4
 `giratina-legends-awakened-reverse-holo-4` · checked 2026-12-16 · https://alt.xyz/itm/4af74b1b-1cb3-4215-beb7-bf1c07a8bf50/sold
@@ -53854,13 +53859,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-12-13 at $53
 
 ## 2008 Pokémon Dp Entry Pack Dpt Giratina Half Deck 1st Edition Japanese Giratina #008
-`giratina-japanese-entry-pack-dpt-half-deck-1st-edition-8` · checked 2026-12-16 · -
+`giratina-japanese-entry-pack-dpt-half-deck-1st-edition-8` · checked 2026-12-16 · https://alt.xyz/itm/9dde30fb-c46f-46ad-851c-85836630deb3/sold
 
-- **PSA 10**: 10 sales, newest 2026-11-29 at $1,325
-- **PSA 9**: 4 sales, newest 2026-11-27 at $148
-- **PSA 8**: 2 sales, newest 2026-11-09 at $61
+- **PSA 10**: 16 sales, newest 2026-11-29 at $1,325
+- **PSA 9**: 16 sales, newest 2026-11-27 at $148
+- **PSA 8**: 7 sales, newest 2026-11-09 at $61
+- **PSA 6**: 1 sale, newest 2026-07-19 at $55
+- **PSA 2**: 2 sales, newest 2026-12-02 at $18
+- **CGC 10**: 1 sale, newest 2026-01-24 at $69
 - **CGC 9**: 3 sales, newest 2026-11-30 at $210
+- **CGC 8**: 1 sale, newest 2026-06-22 at $40
 - **BGS 9.5**: 1 sale, newest 2026-12-03 at $910
+- **CGC 5**: 4 sales, newest 2026-08-02 at $13
+- **CGC 5.5**: 1 sale, newest 2024-04-28 at $10
+- **CGC 7.5**: 1 sale, newest 2025-05-11 at $18
 
 ## 2008 Pokémon Dp Entry Pack Dpt Giratina Half Deck 1st Edition Japanese Torterra #003
 `torterra-japanese-entry-pack-dpt-giratina-half-deck-1st-edition-3` · checked 2026-12-16 · -
