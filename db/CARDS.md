@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 315559 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 315635 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -50660,12 +50660,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 2 sales, newest 2026-11-12 at $79
 
 ## 2008 Pokémon Diamond & Pearl Burger King Collection Reverse Holo Chimchar #76
-`chimchar-reverse-holo-76` · checked 2026-12-16 · -
+`chimchar-reverse-holo-76` · checked 2026-12-16 · https://alt.xyz/itm/fbb85ed5-1b34-496f-9291-8ebd45abdcac/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-25 at $1,650
-- **PSA 6**: 1 sale, newest 2026-11-16 at $181
-- **CGC 10**: 1 sale, newest 2026-10-05 at $900
-- **CGC 9.5**: 1 sale, newest 2026-11-26 at $344
+- **PSA 9**: 6 sales, newest 2026-10-25 at $1,650
+- **PSA 8**: 8 sales, newest 2026-09-08 at $190
+- **PSA 7**: 3 sales, newest 2026-10-21 at $74
+- **PSA 6**: 4 sales, newest 2026-11-16 at $181
+- **PSA 5**: 1 sale, newest 2025-03-04 at $7
+- **PSA 4**: 2 sales, newest 2025-10-31 at $15
+- **CGC 10**: 2 sales, newest 2026-10-05 at $900
+- **CGC 9.5**: 2 sales, newest 2026-11-26 at $344
+- **CGC 8.5**: 6 sales, newest 2026-06-09 at $19
+- **CGC 8**: 1 sale, newest 2025-03-12 at $25
+- **CGC 7**: 2 sales, newest 2026-09-16 at $26
+- **CGC 7.5**: 2 sales, newest 2025-11-16 at $13
 
 ## 2008 Pokémon Diamond & Pearl Great Encounters Arbok #33 Reverse Holo
 `arbok-great-encounters-reverse-holo-33` · checked 2026-12-16 · https://alt.xyz/itm/ddba9f9f-09e8-4949-b3f9-79918e0c7512/sold
@@ -56009,12 +56017,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 2 sales, newest 2026-12-01 at $90
 
 ## 2008 Pokémon Promo Japanese Secret of the Lakes Holo Torterra Lv X #076DPP
-`torterra-lv-x-japanese-promo-holo-76` · checked 2026-12-16 · -
+`torterra-lv-x-japanese-promo-holo-76` · checked 2026-12-16 · https://alt.xyz/itm/20f9bdc8-3c74-4bd8-8e80-8bb7f0962cc5/sold
 
-- **PSA 10**: 13 sales, newest 2026-12-14 at $560
-- **PSA 9**: 5 sales, newest 2026-10-09 at $239
-- **PSA 8**: 1 sale, newest 2026-12-10 at $76
-- **CGC 10**: 1 sale, newest 2026-09-27 at $195
+- **PSA 10**: 16 sales, newest 2026-12-14 at $560
+- **PSA 9**: 16 sales, newest 2026-12-15 at $225
+- **PSA 8**: 8 sales, newest 2026-12-10 at $76
+- **PSA 7**: 1 sale, newest 2026-04-19 at $45
+- **PSA 6**: 1 sale, newest 2022-08-29 at $45
+- **PSA 5**: 1 sale, newest 2024-06-09 at $13
+- **PSA 4**: 1 sale, newest 2026-01-22 at $21
+- **CGC 10**: 8 sales, newest 2026-09-27 at $195
+- **CGC 9**: 1 sale, newest 2026-05-30 at $60
+- **CGC 8**: 2 sales, newest 2026-04-27 at $50
+- **CGC 3.5**: 1 sale, newest 2024-12-22 at $6
+- **CGC 5**: 1 sale, newest 2026-08-02 at $12
+- **CGC 6**: 1 sale, newest 2026-08-15 at $20
+- **CGC Authentic**: 2 sales, newest 2026-06-28 at $16
+- **CGC Pristine 10**: 1 sale, newest 2026-06-27 at $935
 
 ## 2008 Pokémon Promo World Championship Psychic Lock Jason Klaczynski Jolteon Gold Star #101
 `jolteon-world-championship-psychic-lock-promo-101` · checked 2026-12-16 · https://alt.xyz/itm/652a96e8-edc5-40ab-830a-8860c8169651/sold
