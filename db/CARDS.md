@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 310259 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 310359 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -50199,15 +50199,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-10-25 at $65
 
 ## 2008 Pokémon Bonds To the End of Time 1st Edition Japanese Flying Pikachu #90
-`flying-pikachu-japanese-bonds-to-end-of-time-1st-edition-90` · checked 2026-12-16 · -
+`flying-pikachu-japanese-bonds-to-end-of-time-1st-edition-90` · checked 2026-12-16 · https://alt.xyz/itm/85560005-5a2a-4ab9-b529-5e460b6b73f1/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-24 at $25,000
-- **PSA 9**: 3 sales, newest 2026-11-29 at $810
-- **PSA 8**: 7 sales, newest 2026-11-25 at $134
-- **PSA 7**: 4 sales, newest 2026-11-29 at $118
-- **PSA 6**: 2 sales, newest 2026-11-11 at $115
-- **CGC 8.5**: 1 sale, newest 2026-12-14 at $121
-- **CGC 7.5**: 1 sale, newest 2026-10-18 at $77
+- **PSA 10**: 4 sales, newest 2026-11-24 at $25,000
+- **PSA 9**: 16 sales, newest 2026-11-29 at $810
+- **PSA 8**: 14 sales, newest 2026-11-25 at $134
+- **PSA 7**: 14 sales, newest 2026-11-29 at $118
+- **PSA 6**: 6 sales, newest 2026-11-11 at $115
+- **PSA 2**: 2 sales, newest 2026-08-28 at $125
+- **PSA 1**: 2 sales, newest 2026-08-14 at $160
+- **CGC 8.5**: 4 sales, newest 2026-12-14 at $121
+- **CGC 8**: 2 sales, newest 2025-11-16 at $32
+- **CGC 4.5**: 2 sales, newest 2026-10-25 at $37
+- **CGC 6.5**: 1 sale, newest 2024-12-29 at $24
+- **CGC 7.5**: 3 sales, newest 2026-10-18 at $77
 
 ## 2008 Pokémon Bonds To the End of Time 1st Edition Japanese Froslass Gl #26
 `froslass-gl-japanese-bonds-to-end-of-time-1st-edition-26` · checked 2026-12-16 · -
@@ -52887,12 +52892,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 8**: 1 sale, newest 2024-04-11 at $2
 
 ## 2008 Pokémon Diamond and Pearl Majestic Dawn Holo Phione #12
-`phione-majestic-dawn-holo-12` · checked 2026-12-16 · -
+`phione-majestic-dawn-holo-12` · checked 2026-12-16 · https://alt.xyz/itm/96839e6c-2717-4011-a4e2-3a6349f06b35/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-15 at $24,600
-- **PSA 9**: 4 sales, newest 2026-12-12 at $295
-- **PSA 8**: 2 sales, newest 2026-10-18 at $179
-- **CGC 9**: 3 sales, newest 2026-12-13 at $62
+- **PSA 10**: 7 sales, newest 2026-11-15 at $24,600
+- **PSA 9**: 16 sales, newest 2026-12-12 at $295
+- **PSA 8**: 14 sales, newest 2026-10-18 at $179
+- **PSA 7**: 2 sales, newest 2024-12-12 at $11
+- **PSA 6**: 2 sales, newest 2026-12-03 at $40
+- **CGC 10**: 2 sales, newest 2025-04-27 at $44
+- **CGC 9**: 11 sales, newest 2026-12-13 at $62
+- **CGC 8.5**: 4 sales, newest 2026-09-27 at $21
+- **CGC 8**: 2 sales, newest 2026-09-30 at $20
 
 ## 2008 Pokémon Diamond and Pearl Majestic Dawn Holo Rotom #13
 `rotom-majestic-dawn-holo-13` · checked 2026-12-16 · -
