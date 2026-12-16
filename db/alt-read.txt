@@ -7033,3 +7033,5 @@ unown-g-great-encounters-reverse-holo-57 | ONEREAD-DONE | 2026-12-16 | replaced 
 kangaskhan-majestic-dawn-reverse-holo-38 | ONEREAD-DONE | 2026-12-16 | replaced 3 sales (last 12 months + Alt's span per grade) with 29 from Alt; pop 17 grades
 mewtwo-majestic-dawn-holo-9 | ONEREAD-DONE | 2026-12-16 | replaced 33 sales (last 12 months + Alt's span per grade) with 145 from Alt; pop 31 grades
 regigigas-lv-x-star-promo-holo-dp30 | ONEREAD-DONE | 2026-12-16 | replaced 32 sales (last 12 months + Alt's span per grade) with 127 from Alt; pop 28 grades
+darkrai-great-encounters-reverse-holo-4 | ONEREAD-DONE | 2026-12-16 | replaced 9 sales (last 12 months + Alt's span per grade) with 51 from Alt; pop 18 grades
+butterfree-great-encounters-reverse-holo-14 | ONEREAD-DONE | 2026-12-16 | replaced 4 sales (last 12 months + Alt's span per grade) with 30 from Alt; pop 18 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 312565 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 312633 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -51994,11 +51994,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2025-05-12 at $160
 
 ## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Butterfree #14
-`butterfree-great-encounters-reverse-holo-14` · checked 2026-12-16 · -
+`butterfree-great-encounters-reverse-holo-14` · checked 2026-12-16 · https://alt.xyz/itm/c9314c9f-70fd-4cde-8b7d-034013d0d6aa/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-22 at $2,400
-- **PSA 9**: 1 sale, newest 2026-09-24 at $200
-- **CGC 8.5**: 1 sale, newest 2026-11-30 at $100
+- **PSA 10**: 10 sales, newest 2026-11-22 at $2,400
+- **PSA 9**: 3 sales, newest 2026-09-24 at $200
+- **PSA 8**: 2 sales, newest 2023-09-17 at $10
+- **PSA 7**: 1 sale, newest 2025-01-27 at $9
+- **CGC 10**: 3 sales, newest 2025-08-24 at $25
+- **CGC 9**: 5 sales, newest 2025-10-25 at $30
+- **CGC 8.5**: 2 sales, newest 2026-11-30 at $100
+- **CGC 7.5**: 2 sales, newest 2026-04-29 at $23
+- **CGC Pristine 10**: 2 sales, newest 2026-11-05 at $1,694
 
 ## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Cacturne #34
 `cacturne-great-encounters-reverse-holo-34` · checked 2026-12-16 · -
@@ -52030,11 +52036,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 2 sales, newest 2026-12-13 at $101
 
 ## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Darkrai #4
-`darkrai-great-encounters-reverse-holo-4` · checked 2026-12-16 · -
+`darkrai-great-encounters-reverse-holo-4` · checked 2026-12-16 · https://alt.xyz/itm/7b0accea-29aa-4ed1-9823-8b0bb4e4d6c3/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-07 at $2,500
-- **PSA 9**: 1 sale, newest 2026-10-31 at $455
-- **CGC 10**: 3 sales, newest 2026-10-18 at $2,010
+- **PSA 10**: 16 sales, newest 2026-12-07 at $2,500
+- **PSA 9**: 14 sales, newest 2026-10-31 at $455
+- **PSA 8**: 3 sales, newest 2025-09-25 at $24
+- **PSA 6**: 1 sale, newest 2023-05-28 at $8
+- **CGC 10**: 10 sales, newest 2026-10-18 at $2,010
+- **CGC 8**: 1 sale, newest 2026-11-22 at $38
+- **CGC 6.5**: 1 sale, newest 2024-10-13 at $11
+- **CGC 7.5**: 1 sale, newest 2026-11-16 at $7
+- **CGC Pristine 10**: 4 sales, newest 2026-10-18 at $3,600
 
 ## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Drowzee #65
 `drowzee-great-encounters-reverse-holo-65` · checked 2026-12-16 · -
