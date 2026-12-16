@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 325348 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 325390 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -50409,10 +50409,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2025-10-19 at $22
 
 ## 2008 Pokémon Bonds To the End of Time 1st Edition Japanese Eevee #68
-`eevee-japanese-bonds-to-end-of-time-1st-edition-68` · checked 2026-12-16 · -
+`eevee-japanese-bonds-to-end-of-time-1st-edition-68` · checked 2026-12-17 · https://alt.xyz/itm/89d1e5ab-87c6-4d6f-b628-a38db1bbd55a/sold
 
-- **PSA 10**: 5 sales, newest 2026-10-20 at $155
-- **CGC 10**: 1 sale, newest 2026-10-22 at $75
+- **PSA 10**: 16 sales, newest 2026-10-20 at $155
+- **PSA 9**: 7 sales, newest 2026-08-09 at $49
+- **PSA 7**: 1 sale, newest 2026-10-13 at $41
+- **CGC 10**: 3 sales, newest 2026-10-22 at $75
+- **CGC 9**: 1 sale, newest 2025-06-15 at $11
+- **CGC 8.5**: 2 sales, newest 2026-06-19 at $18
+- **CGC Authentic**: 2 sales, newest 2026-03-01 at $6
+- **CGC Pristine 10**: 3 sales, newest 2026-04-21 at $80
 
 ## 2008 Pokémon Bonds To the End of Time 1st Edition Japanese Flygon #72
 `flygon-japanese-bonds-to-end-of-time-1st-edition-72` · checked 2026-12-16 · https://alt.xyz/itm/34520a92-bd6f-4d39-9e63-5696af17047d/sold
@@ -56419,9 +56425,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2025-07-20 at $48
 
 ## 2008 Pokémon Intense Fight In the Destroyed Sky Unlimited Japanese Salamence #74
-`salamence-japanese-intense-fight-in-destroyed-sky-74` · checked 2026-12-16 · -
+`salamence-japanese-intense-fight-in-destroyed-sky-74` · checked 2026-12-17 · https://alt.xyz/itm/e8e8f394-cbd4-4322-b78d-aa54b4ee381d/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-06 at $106
+- **PSA 10**: 6 sales, newest 2026-12-06 at $106
+- **PSA 9**: 1 sale, newest 2026-09-27 at $26
+- **PSA 8**: 1 sale, newest 2024-09-05 at $25
+- **CGC 10**: 3 sales, newest 2026-07-10 at $54
+- **CGC 9**: 1 sale, newest 2026-04-08 at $16
+- **CGC Authentic**: 2 sales, newest 2026-03-22 at $6
+- **CGC Pristine 10**: 1 sale, newest 2026-02-25 at $50
 
 ## 2008 Pokémon Intense Fight In the Destroyed Sky Unlimited Japanese Sceptile #5
 `sceptile-japanese-intense-fight-in-destroyed-sky-5` · checked 2026-12-16 · https://alt.xyz/itm/ee542bc8-9d3b-457c-9b3c-50267a561a47/sold
