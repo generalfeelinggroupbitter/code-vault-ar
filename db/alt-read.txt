@@ -7267,3 +7267,5 @@ palkia-g-japanese-galactics-conquest-1st-edition-holo-32 | ONEREAD-DONE | 2026-1
 magikarp-stormfront-reverse-holo-65 | ONEREAD-DONE | 2026-12-16 | replaced 9 sales (last 12 months + Alt's span per grade) with 26 from Alt; pop 16 grades
 chimchar-pop-series-8-cracked-ice-12 | ONEREAD-DONE | 2026-12-16 | replaced 2 sales (last 12 months + Alt's span per grade) with 17 from Alt; pop 7 grades
 magnezone-star-promo-dp32 | ONEREAD-DONE | 2026-12-16 | replaced 2 sales (last 12 months + Alt's span per grade) with 11 from Alt; pop 18 grades
+magnezone-japanese-intense-fight-in-destroyed-sky-1st-edition-68 | ONEREAD-DONE | 2026-12-16 | replaced 3 sales (last 12 months + Alt's span per grade) with 46 from Alt; pop 20 grades
+claydol-great-encounters-promo-holo-15 | ONEREAD-DONE | 2026-12-16 | replaced 6 sales (last 12 months + Alt's span per grade) with 104 from Alt; pop 20 grades

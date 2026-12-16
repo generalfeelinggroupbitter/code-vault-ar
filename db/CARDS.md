@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 320218 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 320359 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -55171,10 +55171,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-10-11 at $50
 
 ## 2008 Pokémon Great Encounters Promo Pokemon League Crosshatch Holo Claydol #15
-`claydol-great-encounters-promo-holo-15` · checked 2026-12-16 · -
+`claydol-great-encounters-promo-holo-15` · checked 2026-12-16 · https://alt.xyz/itm/7127a7a2-0652-4961-ba92-5ae3d10421b2/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-25 at $500
-- **PSA 9**: 1 sale, newest 2026-10-21 at $80
+- **PSA 10**: 16 sales, newest 2026-11-25 at $500
+- **PSA 9**: 15 sales, newest 2026-10-21 at $80
+- **PSA 8**: 2 sales, newest 2025-01-05 at $20
+- **PSA 7**: 1 sale, newest 2026-08-23 at $11
+- **PSA 5**: 1 sale, newest 2022-08-29 at $8
+- **CGC 10**: 15 sales, newest 2026-12-12 at $11
+- **CGC 9.5**: 15 sales, newest 2026-11-10 at $18
+- **CGC 9**: 16 sales, newest 2026-12-01 at $7
+- **CGC 8.5**: 6 sales, newest 2026-09-23 at $22
+- **CGC 8**: 2 sales, newest 2025-10-26 at $10
+- **CGC 7**: 1 sale, newest 2025-09-23 at $3
+- **CGC Authentic**: 3 sales, newest 2026-04-05 at $10
+- **CGC Pristine 10**: 9 sales, newest 2026-12-13 at $103
+- **PSA Authentic**: 2 sales, newest 2026-05-27 at $300
 
 ## 2008 Pokémon Great Encounters Reverse Holo Weezing #31
 `weezing-great-encounters-reverse-holo-31` · checked 2026-12-16 · -
@@ -55274,10 +55286,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-03-07 at $424
 
 ## 2008 Pokémon Intense Fight In the Destroyed Sky 1st Edition Japanese Magnezone #68
-`magnezone-japanese-intense-fight-in-destroyed-sky-1st-edition-68` · checked 2026-12-16 · -
+`magnezone-japanese-intense-fight-in-destroyed-sky-1st-edition-68` · checked 2026-12-16 · https://alt.xyz/itm/3f857267-9363-4282-b310-752ba786f111/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-13 at $550
-- **PSA 9**: 2 sales, newest 2026-10-14 at $60
+- **PSA 10**: 15 sales, newest 2026-10-13 at $550
+- **PSA 9**: 16 sales, newest 2026-10-14 at $60
+- **PSA 8**: 3 sales, newest 2026-03-22 at $19
+- **CGC 10**: 7 sales, newest 2026-11-22 at $34
+- **CGC 9.5**: 1 sale, newest 2025-08-24 at $13
+- **CGC 9**: 3 sales, newest 2025-11-28 at $5
+- **CGC Pristine 10**: 1 sale, newest 2025-07-13 at $49
 
 ## 2008 Pokémon Intense Fight In the Destroyed Sky 1st Edition Japanese Pichu #23
 `pichu-japanese-intense-fight-in-destroyed-sky-1st-edition-23` · checked 2026-12-16 · -
