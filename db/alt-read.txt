@@ -7398,3 +7398,5 @@ icy-skys-shaymin-japanese-11th-movie-commemoration-promo-holo-1 | ONEREAD-DONE |
 growlithe-japanese-bonds-to-end-of-time-1st-edition-9 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 10 from Alt; pop 7 grades
 wailmer-great-encounters-reverse-holo-58 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 34 from Alt; pop 12 grades
 misdreavus-stormfront-reverse-holo-68 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 22 from Alt; pop 6 grades
+registeel-legends-awakened-reverse-holo-39 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 16 grades
+tauros-legends-awakened-reverse-holo-74 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 25 from Alt; pop 9 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 323918 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 323955 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -53657,10 +53657,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 4**: 3 sales, newest 2026-08-16 at $10
 
 ## 2008 Pokémon Diamond and Pearl Legends Awakened Reverse Holo Registeel #39
-`registeel-legends-awakened-reverse-holo-39` · checked 2026-12-16 · -
+`registeel-legends-awakened-reverse-holo-39` · checked 2026-12-17 · https://alt.xyz/itm/9b6e1e46-5c9f-472f-b169-798615d02cac/sold
 
+- **PSA 9**: 5 sales, newest 2026-03-30 at $250
 - **PSA 8**: 1 sale, newest 2026-11-04 at $241
-- **PSA 7**: 1 sale, newest 2026-12-13 at $59
+- **PSA 7**: 3 sales, newest 2026-12-13 at $59
+- **CGC 9.5**: 3 sales, newest 2025-09-12 at $25
+- **CGC 9**: 2 sales, newest 2026-05-27 at $50
+- **CGC 8.5**: 1 sale, newest 2025-03-02 at $12
+- **BGS 9**: 1 sale, newest 2026-02-01 at $17
 
 ## 2008 Pokémon Diamond and Pearl Legends Awakened Reverse Holo Swalot #72
 `swalot-legends-awakened-reverse-holo-72` · checked 2026-12-16 · -
@@ -53680,10 +53685,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 1 sale, newest 2026-02-14 at $15
 
 ## 2008 Pokémon Diamond and Pearl Legends Awakened Reverse Holo Tauros #74
-`tauros-legends-awakened-reverse-holo-74` · checked 2026-12-16 · -
+`tauros-legends-awakened-reverse-holo-74` · checked 2026-12-17 · https://alt.xyz/itm/7abb5ad8-eb00-4496-86db-35f0ae072c00/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-28 at $239
-- **CGC 9.5**: 1 sale, newest 2026-11-07 at $72
+- **PSA 9**: 2 sales, newest 2026-10-28 at $239
+- **CGC 10**: 3 sales, newest 2025-01-18 at $42
+- **CGC 9.5**: 3 sales, newest 2026-11-07 at $72
+- **CGC 9**: 10 sales, newest 2026-01-16 at $45
+- **CGC 8.5**: 7 sales, newest 2026-12-09 at $22
 
 ## 2008 Pokémon Diamond and Pearl Legends Awakened Reverse Holo Uxie #43
 `uxie-legends-awakened-reverse-holo-43` · checked 2026-12-16 · https://alt.xyz/itm/63676eda-4a5c-42a5-acbb-c3258e0b42b7/sold
