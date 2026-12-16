@@ -7559,3 +7559,5 @@ roserade-gl-platinum-rising-rivals-holo-12 | ONEREAD-DONE | 2026-12-17 | replace
 bagon-platinum-arceus-reverse-holo-sh10 | ONEREAD-DONE | 2026-12-17 | replaced 18 sales (last 12 months + Alt's span per grade) with 100 from Alt; pop 27 grades
 arceus-platinum-holo-ar8 | ONEREAD-DONE | 2026-12-17 | replaced 30 sales (last 12 months + Alt's span per grade) with 144 from Alt; pop 30 grades
 squirtle-platinum-reverse-holo-96 | ONEREAD-DONE | 2026-12-17 | replaced 6 sales (last 12 months + Alt's span per grade) with 28 from Alt; pop 16 grades
+arceus-platinum-holo-ar1 | ONEREAD-DONE | 2026-12-17 | replaced 36 sales (last 12 months + Alt's span per grade) with 142 from Alt; pop 33 grades
+palkia-g-platinum-holo-12 | ONEREAD-DONE | 2026-12-17 | replaced 8 sales (last 12 months + Alt's span per grade) with 83 from Alt; pop 25 grades
