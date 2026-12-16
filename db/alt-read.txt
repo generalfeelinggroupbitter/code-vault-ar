@@ -7525,3 +7525,5 @@ pikachu-rumble-promo-7 | ONEREAD-DONE | 2026-12-17 | replaced 71 sales (last 12 
 arceus-lv-x-platinum-holo-95 | ONEREAD-DONE | 2026-12-17 | replaced 51 sales (last 12 months + Alt's span per grade) with 168 from Alt; pop 34 grades
 arceus-japanese-design-contest-promo | ONEREAD-DONE | 2026-12-17 | replaced 3 sales (last 12 months + Alt's span per grade) with 5 from Alt; pop 3 grades
 garchomp-platinum-supreme-victors-holo-5 | ONEREAD-DONE | 2026-12-17 | replaced 13 sales (last 12 months + Alt's span per grade) with 92 from Alt; pop 27 grades
+rayquaza-c-platinum-supreme-victors-holo-8 | ONEREAD-DONE | 2026-12-17 | replaced 55 sales (last 12 months + Alt's span per grade) with 145 from Alt; pop 34 grades
+mewtwo-rumble-promo-9 | ONEREAD-DONE | 2026-12-17 | replaced 54 sales (last 12 months + Alt's span per grade) with 157 from Alt; pop 44 grades

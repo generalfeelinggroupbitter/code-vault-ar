@@ -844,3 +844,20 @@ arceus-lv-x-platinum-holo-95 | PSA 10 | $725 | 2022-05-30 | Alt-reported eBay (b
 garchomp-platinum-supreme-victors-holo-5 | CGC 8 | $11 | 2025-02-11 | Alt-reported eBay (auction) | grade median $50 | OPEN
 garchomp-platinum-supreme-victors-holo-5 | CGC 9 | $11 | 2023-09-30 | Alt-reported eBay (auction) | grade median $135 | OPEN
 garchomp-platinum-supreme-victors-holo-5 | PSA 6 | $4 | 2023-06-21 | Alt-reported eBay (auction) | grade median $18 | OPEN
+rayquaza-c-platinum-supreme-victors-holo-8 | CGC 8.5 | $25 | 2024-12-08 | Alt-reported eBay (auction) | grade median $106 | OPEN
+rayquaza-c-platinum-supreme-victors-holo-8 | PSA 6 | $12 | 2024-11-17 | Alt-reported eBay (auction) | grade median $72 | OPEN
+mewtwo-rumble-promo-9 | PSA 3 | $75 | 2025-10-31 | Alt-reported eBay (best offer) | grade median $375 | OPEN
+mewtwo-rumble-promo-9 | PSA 8 | $320 | 2025-08-31 | Alt-reported eBay (auction) | grade median $1,325 | OPEN
+mewtwo-rumble-promo-9 | PSA 8 | $291 | 2025-08-29 | Alt-reported eBay (auction) | grade median $1,325 | OPEN
+mewtwo-rumble-promo-9 | PSA 8 | $290 | 2025-08-04 | Alt-reported eBay (best offer) | grade median $1,325 | OPEN
+mewtwo-rumble-promo-9 | PSA 4 | $31 | 2025-03-30 | Alt-reported eBay (auction) | grade median $460 | OPEN
+mewtwo-rumble-promo-9 | CGC 8 | $110 | 2025-02-24 | Alt-reported eBay (auction) | grade median $1,100 | OPEN
+mewtwo-rumble-promo-9 | CGC 7.5 | $67 | 2024-08-31 | Alt-reported eBay (auction) | grade median $318 | OPEN
+mewtwo-rumble-promo-9 | CGC 9.5 | $132 | 2024-07-22 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $926 | OPEN
+mewtwo-rumble-promo-9 | PSA 10 | $677 | 2024-05-26 | Alt-reported eBay (auction) | grade median $4,875 | OPEN
+mewtwo-rumble-promo-9 | PSA 10 | $686 | 2024-01-07 | Alt-reported eBay (auction) | grade median $4,875 | OPEN
+mewtwo-rumble-promo-9 | PSA 10 | $580 | 2023-11-28 | Alt-reported eBay (best offer) | grade median $4,875 | OPEN
+mewtwo-rumble-promo-9 | PSA 4 | $60 | 2023-09-14 | Alt-reported eBay (best offer) | grade median $460 | OPEN
+mewtwo-rumble-promo-9 | PSA 10 | $1,050 | 2023-04-15 | Alt-reported eBay (best offer) | grade median $4,875 | OPEN
+mewtwo-rumble-promo-9 | PSA 10 | $753 | 2023-02-05 | Alt-reported eBay (auction) | grade median $4,875 | OPEN
+mewtwo-rumble-promo-9 | PSA 10 | $875 | 2023-01-27 | Alt-reported eBay (auction) | grade median $4,875 | OPEN
