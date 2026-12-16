@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 328119 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 328330 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -60793,17 +60793,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-11-22 at $299
 
 ## 2009 Pokémon Platinum Holo Giratina #10
-`giratina-platinum-holo-10` · checked 2026-12-16 · -
+`giratina-platinum-holo-10` · checked 2026-12-17 · https://alt.xyz/itm/a1a5fbbb-b691-4bda-9789-97c03e1f8f56/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-10 at $40,000
-- **PSA 9**: 8 sales, newest 2026-11-22 at $1,950
-- **PSA 8**: 11 sales, newest 2026-12-09 at $789
-- **PSA 7**: 4 sales, newest 2026-11-10 at $450
-- **PSA 6**: 1 sale, newest 2026-10-07 at $235
-- **PSA 1**: 1 sale, newest 2026-11-19 at $200
-- **CGC 9**: 2 sales, newest 2026-10-11 at $1,000
-- **CGC 8.5**: 1 sale, newest 2026-12-09 at $401
-- **CGC 8**: 1 sale, newest 2026-12-13 at $210
+- **PSA 10**: 16 sales, newest 2026-11-10 at $40,000
+- **PSA 9**: 16 sales, newest 2026-11-22 at $1,950
+- **PSA 8**: 16 sales, newest 2026-12-09 at $789
+- **PSA 7**: 14 sales, newest 2026-12-15 at $274
+- **PSA 6**: 14 sales, newest 2026-11-25 at $154
+- **PSA 5**: 6 sales, newest 2026-09-13 at $69
+- **PSA 1**: 5 sales, newest 2026-11-19 at $200
+- **CGC 10**: 2 sales, newest 2026-07-07 at $1,300
+- **CGC 9**: 12 sales, newest 2026-10-11 at $1,000
+- **CGC 8.5**: 15 sales, newest 2026-12-09 at $401
+- **CGC 8**: 6 sales, newest 2026-09-17 at $350
+- **CGC 7**: 1 sale, newest 2025-07-30 at $60
+- **BGS 9**: 2 sales, newest 2026-09-03 at $710
+- **CGC 2.5**: 1 sale, newest 2024-10-13 at $10
+- **CGC 4.5**: 1 sale, newest 2026-10-27 at $40
+- **CGC 6**: 1 sale, newest 2026-03-25 at $46
+- **CGC 7.5**: 1 sale, newest 2025-03-20 at $20
+- **CGC Authentic**: 1 sale, newest 2026-05-24 at $46
+- **CGC Pristine 10**: 1 sale, newest 2026-11-19 at $15,300
+- **PSA 8.5**: 2 sales, newest 2026-07-08 at $599
 
 ## 2009 Pokémon Platinum Holo Giratina #9
 `giratina-platinum-holo-9` · checked 2026-12-17 · https://alt.xyz/itm/0a4d78cd-2e2a-4431-9ae6-1416db324b1c/sold
@@ -61577,17 +61588,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-10-15 at $278
 
 ## 2009 Pokémon Platinum Supreme Victors Holo Blaziken Fb Lv X #142
-`blaziken-fb-lv-x-platinum-supreme-victors-holo-142` · checked 2026-12-16 · -
+`blaziken-fb-lv-x-platinum-supreme-victors-holo-142` · checked 2026-12-17 · https://alt.xyz/itm/c9351a9e-17c3-404b-ab23-a743f97e5ba6/sold
 
-- **PSA 10**: 8 sales, newest 2026-11-19 at $10,500
-- **PSA 9**: 10 sales, newest 2026-11-30 at $711
+- **PSA 10**: 14 sales, newest 2026-11-19 at $10,500
+- **PSA 9**: 12 sales, newest 2026-11-30 at $711
 - **PSA 8**: 15 sales, newest 2026-12-09 at $380
-- **PSA 7**: 2 sales, newest 2026-11-12 at $213
-- **PSA 6**: 3 sales, newest 2026-11-23 at $250
-- **CGC 9**: 1 sale, newest 2026-09-23 at $500
-- **CGC 8.5**: 3 sales, newest 2026-11-29 at $228
-- **CGC 8**: 1 sale, newest 2026-11-01 at $216
-- **BGS 9**: 1 sale, newest 2026-09-21 at $700
+- **PSA 7**: 15 sales, newest 2026-12-13 at $160
+- **PSA 6**: 14 sales, newest 2026-11-23 at $250
+- **PSA 5**: 7 sales, newest 2026-10-23 at $175
+- **PSA 4**: 8 sales, newest 2026-10-30 at $140
+- **PSA 2**: 3 sales, newest 2026-05-08 at $45
+- **PSA 1**: 8 sales, newest 2026-09-21 at $105
+- **CGC 10**: 1 sale, newest 2026-01-09 at $500
+- **CGC 9**: 7 sales, newest 2026-09-23 at $500
+- **CGC 8.5**: 15 sales, newest 2026-11-29 at $228
+- **CGC 8**: 8 sales, newest 2026-11-01 at $216
+- **CGC 7**: 4 sales, newest 2026-07-30 at $100
+- **BGS 9**: 3 sales, newest 2026-09-21 at $700
+- **BGS 7.5**: 1 sale, newest 2026-11-25 at $74
+- **CGC 3.5**: 2 sales, newest 2026-09-22 at $57
+- **CGC 6**: 3 sales, newest 2026-11-22 at $94
+- **CGC 6.5**: 3 sales, newest 2026-06-23 at $85
+- **CGC 7.5**: 5 sales, newest 2026-11-18 at $175
+- **PSA 6.5**: 1 sale, newest 2026-01-30 at $42
+- **PSA 7.5**: 1 sale, newest 2025-12-01 at $35
+- **PSA 8.5**: 3 sales, newest 2022-06-13 at $65
+- **PSA Authentic**: 1 sale, newest 2026-07-16 at $18
 
 ## 2009 Pokémon Platinum Supreme Victors Holo Electivire Fb Lv X #144
 `electivire-fb-lv-x-platinum-supreme-victors-holo-144` · checked 2026-12-16 · -
