@@ -872,3 +872,10 @@ giratina-platinum-holo-10 | PSA 5 | $8 | 2023-09-10 | Alt-reported eBay (auction
 giratina-platinum-holo-10 | PSA 10 | $626 | 2023-08-09 | Alt-reported eBay (auction) | grade median $4,275 | OPEN
 giratina-platinum-holo-10 | PSA 10 | $800 | 2023-03-05 | Alt-reported eBay (auction) | grade median $4,275 | OPEN
 blaziken-fb-lv-x-platinum-supreme-victors-holo-142 | PSA 1 | $12 | 2022-12-28 | Alt-reported Goldin (auction) | grade median $86 | OPEN
+arcanine-platinum-rising-rivals-holo-1 | CGC 9 | $21 | 2024-11-25 | Alt-reported eBay (auction) | grade median $142 | OPEN
+arcanine-platinum-rising-rivals-holo-1 | CGC 9 | $30 | 2024-08-13 | Alt-reported eBay (auction) | grade median $142 | OPEN
+arcanine-platinum-rising-rivals-holo-1 | CGC 9 | $23 | 2024-04-10 | Alt-reported eBay (auction) | grade median $142 | OPEN
+lucario-rumble-promo-12 | PSA 5 | $23 | 2025-03-23 | Alt-reported eBay (best offer) | grade median $100 | OPEN
+lucario-rumble-promo-12 | CGC 8.5 | $28 | 2024-06-29 | Alt-reported eBay (auction) | grade median $199 | OPEN
+lucario-rumble-promo-12 | PSA 7 | $26 | 2024-06-05 | Alt-reported eBay (auction) | grade median $136 | OPEN
+lucario-rumble-promo-12 | PSA 7 | $22 | 2023-12-21 | Alt-reported Goldin (auction) | grade median $136 | OPEN

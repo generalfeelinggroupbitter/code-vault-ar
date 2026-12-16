@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 328330 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 328517 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -61081,14 +61081,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2026-09-27 at $299
 
 ## 2009 Pokémon Platinum Rising Rivals Holo Arcanine #1
-`arcanine-platinum-rising-rivals-holo-1` · checked 2026-12-16 · -
+`arcanine-platinum-rising-rivals-holo-1` · checked 2026-12-17 · https://alt.xyz/itm/00a601aa-794d-45a2-a15d-b5cb87972f57/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-10 at $52,411
-- **PSA 9**: 3 sales, newest 2026-11-21 at $1,075
-- **PSA 8**: 6 sales, newest 2026-11-23 at $275
-- **PSA 7**: 1 sale, newest 2026-10-08 at $202
-- **CGC 9.5**: 2 sales, newest 2026-11-13 at $550
-- **CGC 9**: 1 sale, newest 2026-12-01 at $210
+- **PSA 10**: 5 sales, newest 2026-12-10 at $52,411
+- **PSA 9**: 16 sales, newest 2026-11-21 at $1,075
+- **PSA 8**: 16 sales, newest 2026-11-23 at $275
+- **PSA 7**: 16 sales, newest 2026-10-26 at $80
+- **PSA 6**: 13 sales, newest 2026-12-13 at $51
+- **PSA 5**: 5 sales, newest 2026-09-01 at $53
+- **PSA 1**: 1 sale, newest 2026-12-14 at $120
+- **CGC 10**: 1 sale, newest 2025-07-01 at $385
+- **CGC 9.5**: 4 sales, newest 2026-11-13 at $550
+- **CGC 9**: 16 sales, newest 2026-12-02 at $129
+- **CGC 8.5**: 11 sales, newest 2026-10-18 at $165
+- **CGC 8**: 6 sales, newest 2026-10-31 at $150
+- **BGS 9.5**: 2 sales, newest 2025-05-05 at $140
+- **BGS 8.5**: 1 sale, newest 2023-07-15 at $50
+- **CGC 5**: 1 sale, newest 2025-10-03 at $21
+- **CGC 6**: 1 sale, newest 2024-08-21 at $25
+- **CGC 7.5**: 3 sales, newest 2026-11-25 at $57
+- **PSA 8.5**: 1 sale, newest 2025-07-08 at $75
+- **PSA Authentic**: 2 sales, newest 2025-04-29 at $115
 
 ## 2009 Pokémon Platinum Rising Rivals Holo Charon's Choice #RT6
 `charons-choice-platinum-rising-rivals-holo-rt6` · checked 2026-12-16 · -
@@ -62095,23 +62108,31 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 7**: 1 sale, newest 2026-11-07 at $658
 
 ## 2009 Pokémon Rumble Promo Lucario #12
-`lucario-rumble-promo-12` · checked 2026-12-16 · -
+`lucario-rumble-promo-12` · checked 2026-12-17 · https://alt.xyz/itm/34626c0f-7bd9-4d2b-8a5d-ae0f7358798c/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-18 at $50,400
-- **PSA 9**: 5 sales, newest 2026-11-29 at $1,800
-- **PSA 8**: 10 sales, newest 2026-12-07 at $810
-- **PSA 7**: 3 sales, newest 2026-11-07 at $616
-- **PSA 6**: 9 sales, newest 2026-11-18 at $560
-- **PSA 5**: 1 sale, newest 2026-12-02 at $365
-- **PSA 1**: 1 sale, newest 2026-11-01 at $288
+- **PSA 10**: 10 sales, newest 2026-10-18 at $50,400
+- **PSA 9**: 14 sales, newest 2026-11-29 at $2,850
+- **PSA 8**: 15 sales, newest 2026-12-07 at $810
+- **PSA 7**: 16 sales, newest 2026-12-15 at $360
+- **PSA 6**: 14 sales, newest 2026-11-18 at $560
+- **PSA 5**: 6 sales, newest 2026-12-02 at $365
+- **PSA 4**: 1 sale, newest 2024-04-29 at $21
+- **PSA 3**: 2 sales, newest 2026-08-05 at $175
+- **PSA 1**: 3 sales, newest 2026-11-01 at $288
 - **CGC 10**: 2 sales, newest 2026-11-22 at $3,720
-- **CGC 9**: 2 sales, newest 2026-11-16 at $1,225
-- **CGC 8.5**: 2 sales, newest 2026-11-19 at $336
-- **CGC 7**: 1 sale, newest 2026-09-18 at $340
-- **BGS 8.5**: 1 sale, newest 2026-11-08 at $860
-- **CGC 6**: 1 sale, newest 2026-12-13 at $329
-- **CGC 7.5**: 2 sales, newest 2026-12-14 at $450
+- **CGC 9.5**: 1 sale, newest 2024-07-22 at $82
+- **CGC 9**: 6 sales, newest 2026-11-16 at $1,225
+- **CGC 8.5**: 7 sales, newest 2026-11-19 at $336
+- **CGC 8**: 2 sales, newest 2026-06-07 at $285
+- **CGC 7**: 2 sales, newest 2026-09-18 at $340
+- **BGS 10**: 1 sale, newest 2026-08-30 at $1,920
+- **BGS 9**: 2 sales, newest 2024-02-18 at $86
+- **BGS 8.5**: 2 sales, newest 2026-11-08 at $860
+- **CGC 7.5**: 3 sales, newest 2026-12-14 at $450
+- **CGC Authentic**: 9 sales, newest 2026-11-24 at $250
 - **PSA 8.5**: 1 sale, newest 2026-12-13 at $976
+- **SGC 4**: 1 sale, newest 2023-06-07 at $31
+- **SGC 9.5**: 2 sales, newest 2026-05-14 at $300
 
 ## 2009 Pokémon Rumble Promo Mewtwo #9
 `mewtwo-rumble-promo-9` · checked 2026-12-17 · https://alt.xyz/itm/34501961-9354-456d-bf3a-9170db72b756/sold

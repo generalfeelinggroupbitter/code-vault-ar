@@ -7533,3 +7533,5 @@ suicune-japanese-legend-promo-63 | ONEREAD-DONE | 2026-12-17 | replaced 12 sales
 giratina-platinum-holo-9 | ONEREAD-DONE | 2026-12-17 | replaced 14 sales (last 12 months + Alt's span per grade) with 121 from Alt; pop 30 grades
 giratina-platinum-holo-10 | ONEREAD-DONE | 2026-12-17 | replaced 32 sales (last 12 months + Alt's span per grade) with 133 from Alt; pop 31 grades
 blaziken-fb-lv-x-platinum-supreme-victors-holo-142 | ONEREAD-DONE | 2026-12-17 | replaced 44 sales (last 12 months + Alt's span per grade) with 154 from Alt; pop 37 grades
+arcanine-platinum-rising-rivals-holo-1 | ONEREAD-DONE | 2026-12-17 | replaced 14 sales (last 12 months + Alt's span per grade) with 121 from Alt; pop 32 grades
+lucario-rumble-promo-12 | ONEREAD-DONE | 2026-12-17 | replaced 42 sales (last 12 months + Alt's span per grade) with 122 from Alt; pop 31 grades
