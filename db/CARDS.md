@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 317053 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 317134 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -55959,11 +55959,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-12-09 at $128
 
 ## 2008 Pokémon Japanese Promo Shohen Sunday Magazine Spiky-Eared Pichu #042DPtP
-`spiky-eared-pichu-japanese-promo-42` · checked 2026-12-16 · -
+`spiky-eared-pichu-japanese-promo-42` · checked 2026-12-16 · https://alt.xyz/itm/cd5b8e05-c64e-4258-8684-955529445dfd/sold
 
-- **PSA 9**: 2 sales, newest 2026-09-29 at $860
-- **PSA 8**: 2 sales, newest 2026-11-29 at $690
-- **PSA 4**: 1 sale, newest 2026-10-07 at $210
+- **PSA 10**: 10 sales, newest 2025-10-19 at $780
+- **PSA 9**: 14 sales, newest 2026-09-29 at $860
+- **PSA 8**: 6 sales, newest 2026-11-29 at $690
+- **PSA 7**: 1 sale, newest 2023-09-10 at $29
+- **PSA 6**: 2 sales, newest 2022-09-18 at $23
+- **PSA 5**: 5 sales, newest 2025-08-30 at $20
+- **PSA 4**: 2 sales, newest 2026-10-07 at $210
+- **BGS 9**: 1 sale, newest 2026-08-15 at $300
 
 ## 2008 Pokémon Japanese Promo Yokohama Pokemon Center Jumbo Captain Pikachu
 `captain-pikachu-japanese-promo` · checked 2026-12-16 · https://alt.xyz/itm/a450ea97-28c1-4bb3-b8a7-48f1c82011c1/sold
@@ -56344,10 +56349,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-05-27 at $30
 
 ## 2008 Pokémon Stormfront Japanese Dusknoir Lv X #42
-`dusknoir-lv-x-japanese-stormfront-42` · checked 2026-12-16 · -
+`dusknoir-lv-x-japanese-stormfront-42` · checked 2026-12-16 · https://alt.xyz/itm/fd545e52-b1a2-4882-8a95-654d6ab514d5/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-29 at $1,081
-- **PSA 9**: 2 sales, newest 2026-11-02 at $380
+- **PSA 10**: 16 sales, newest 2026-10-29 at $1,081
+- **PSA 9**: 16 sales, newest 2026-11-02 at $380
+- **PSA 8**: 8 sales, newest 2025-03-15 at $34
+- **PSA 7**: 5 sales, newest 2026-09-25 at $32
+- **CGC 10**: 3 sales, newest 2026-03-17 at $103
+- **CGC 8.5**: 1 sale, newest 2026-01-11 at $16
+- **CGC 8**: 1 sale, newest 2026-08-30 at $41
 
 ## 2008 Pokémon Stormfront Japanese Gyarados #17
 `gyarados-japanese-stormfront-17` · checked 2026-12-16 · -
