@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 331124 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 331248 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -60709,12 +60709,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8.5**: 3 sales, newest 2026-11-04 at $495
 
 ## 2009 Pokémon Platinum Arceus Promo Prerelease Staff Raichu #27
-`raichu-platinum-arceus-promo-staff-prerelease-27` · checked 2026-12-16 · -
+`raichu-platinum-arceus-promo-staff-prerelease-27` · checked 2026-12-17 · https://alt.xyz/itm/d1ab4d4d-dc87-4b9d-9abc-99a0699141bd/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-25 at $15,600
-- **PSA 9**: 1 sale, newest 2026-10-20 at $1,485
-- **PSA 7**: 1 sale, newest 2026-10-10 at $1,200
-- **CGC 8**: 1 sale, newest 2026-10-04 at $444
+- **PSA 10**: 3 sales, newest 2026-10-25 at $15,600
+- **PSA 9**: 16 sales, newest 2026-10-20 at $1,485
+- **PSA 8**: 11 sales, newest 2026-02-10 at $280
+- **PSA 7**: 6 sales, newest 2026-10-10 at $1,200
+- **PSA 6**: 1 sale, newest 2024-07-21 at $71
+- **CGC 10**: 1 sale, newest 2026-03-01 at $761
+- **CGC 9**: 2 sales, newest 2026-07-13 at $630
+- **CGC 8.5**: 2 sales, newest 2026-03-25 at $499
+- **CGC 8**: 3 sales, newest 2026-10-04 at $444
+- **CGC 6.5**: 2 sales, newest 2024-11-10 at $37
+- **CGC 7.5**: 1 sale, newest 2024-12-03 at $43
+- **PSA 8.5**: 1 sale, newest 2021-02-25 at $203
 
 ## 2009 Pokémon Platinum Arceus Reverse Holo Bagon #SH10
 `bagon-platinum-arceus-reverse-holo-sh10` · checked 2026-12-17 · https://alt.xyz/itm/1864ad14-44d5-4a62-9b0c-3e0b4a4f87a6/sold
@@ -61519,13 +61527,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-03-01 at $7
 
 ## 2009 Pokémon Platinum Rising Rivals Holo Mismagius Gl Lv X #110
-`mismagius-gl-lv-x-platinum-rising-rivals-holo-110` · checked 2026-12-16 · -
+`mismagius-gl-lv-x-platinum-rising-rivals-holo-110` · checked 2026-12-17 · https://alt.xyz/itm/e51cf305-229d-410a-8b87-b38e2d826c8f/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-01 at $15,600
-- **PSA 8**: 6 sales, newest 2026-11-08 at $372
-- **PSA 7**: 1 sale, newest 2026-10-05 at $417
-- **CGC 8.5**: 4 sales, newest 2026-12-02 at $252
-- **BGS 9**: 1 sale, newest 2026-09-24 at $781
+- **PSA 10**: 8 sales, newest 2026-11-01 at $15,600
+- **PSA 9**: 15 sales, newest 2026-09-14 at $1,200
+- **PSA 8**: 16 sales, newest 2026-11-08 at $372
+- **PSA 7**: 15 sales, newest 2026-10-05 at $417
+- **PSA 6**: 5 sales, newest 2026-11-15 at $56
+- **PSA 5**: 5 sales, newest 2026-12-07 at $110
+- **PSA 1**: 2 sales, newest 2026-11-07 at $77
+- **CGC 9.5**: 2 sales, newest 2026-05-03 at $180
+- **CGC 9**: 3 sales, newest 2026-05-16 at $150
+- **CGC 8.5**: 9 sales, newest 2026-12-02 at $252
+- **CGC 8**: 4 sales, newest 2026-07-05 at $100
+- **CGC 7**: 1 sale, newest 2025-06-08 at $39
+- **BGS 9**: 4 sales, newest 2026-09-24 at $781
+- **CGC 6.5**: 1 sale, newest 2026-05-04 at $55
+- **CGC 7.5**: 3 sales, newest 2026-11-08 at $177
 
 ## 2009 Pokémon Platinum Rising Rivals Holo Mow Rotom #RT4
 `mow-rotom-platinum-rising-rivals-holo-rt4` · checked 2026-12-16 · -
