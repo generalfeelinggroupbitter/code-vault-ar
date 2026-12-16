@@ -7151,3 +7151,5 @@ spiritomb-legends-awakened-holo-16 | ONEREAD-DONE | 2026-12-16 | replaced 7 sale
 leafeon-majestic-dawn-holo-7 | ONEREAD-DONE | 2026-12-16 | replaced 24 sales (last 12 months + Alt's span per grade) with 126 from Alt; pop 29 grades
 machamp-lv-x-japanese-stormfront-1st-edition-holo-52 | ONEREAD-DONE | 2026-12-16 | replaced 16 sales (last 12 months + Alt's span per grade) with 46 from Alt; pop 18 grades
 deoxys-speed-form-legends-awakened-26 | ONEREAD-DONE | 2026-12-16 | replaced 2 sales (last 12 months + Alt's span per grade) with 17 from Alt; pop 18 grades
+regigigas-lv-x-japanese-intense-fight-in-destroyed-sky-1st-edition-holo-80 | ONEREAD-DONE | 2026-12-16 | replaced 14 sales (last 12 months + Alt's span per grade) with 46 from Alt; pop 13 grades
+articuno-majestic-dawn-reverse-holo-1 | ONEREAD-DONE | 2026-12-16 | replaced 3 sales (last 12 months + Alt's span per grade) with 30 from Alt; pop 22 grades

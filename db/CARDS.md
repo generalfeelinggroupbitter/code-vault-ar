@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 316762 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 316821 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -50062,11 +50062,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-10-14 at $203
 
 ## 2008 Intense Fight In the Destroyed Sky Japanese Holo 1st Edition Regigigas Lv X #80
-`regigigas-lv-x-japanese-intense-fight-in-destroyed-sky-1st-edition-holo-80` · checked 2026-12-16 · -
+`regigigas-lv-x-japanese-intense-fight-in-destroyed-sky-1st-edition-holo-80` · checked 2026-12-16 · https://alt.xyz/itm/d71b8413-81da-48de-88ac-47684adb68fb/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-05 at $540
-- **PSA 9**: 3 sales, newest 2026-10-15 at $199
-- **PSA 8**: 4 sales, newest 2026-11-25 at $71
+- **PSA 10**: 16 sales, newest 2026-12-05 at $540
+- **PSA 9**: 15 sales, newest 2026-10-15 at $199
+- **PSA 8**: 8 sales, newest 2026-11-25 at $71
+- **PSA 7**: 3 sales, newest 2026-04-13 at $60
+- **CGC 10**: 1 sale, newest 2026-03-26 at $100
+- **CGC 8**: 1 sale, newest 2024-07-29 at $15
+- **BGS 9.5**: 1 sale, newest 2026-05-31 at $100
+- **CGC 6.5**: 1 sale, newest 2026-11-08 at $22
 
 ## 2008 Intense Fight In the Destroyed Sky Japanese Holo Machamp Lv X #52
 `machamp-lv-x-japanese-intense-fight-in-destroyed-sky-holo-52` · checked 2026-12-16 · https://alt.xyz/itm/2dc595ef-6b70-4492-b292-2e125511b1d6/sold
@@ -53499,11 +53504,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8**: 1 sale, newest 2026-10-07 at $60
 
 ## 2008 Pokémon Diamond and Pearl Majestic Dawn Reverse Holo Articuno #1
-`articuno-majestic-dawn-reverse-holo-1` · checked 2026-12-16 · -
+`articuno-majestic-dawn-reverse-holo-1` · checked 2026-12-16 · https://alt.xyz/itm/da7550aa-475a-4aff-9c70-523822c17e99/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-08 at $1,200
-- **PSA 8**: 1 sale, newest 2026-09-26 at $130
-- **CGC 9.5**: 1 sale, newest 2026-10-17 at $262
+- **PSA 9**: 5 sales, newest 2026-10-08 at $1,200
+- **PSA 8**: 10 sales, newest 2026-09-26 at $130
+- **PSA 7**: 5 sales, newest 2026-05-20 at $40
+- **PSA 6**: 2 sales, newest 2026-04-26 at $8
+- **CGC 9.5**: 4 sales, newest 2026-10-17 at $262
+- **CGC 9**: 1 sale, newest 2026-02-14 at $26
+- **CGC 8.5**: 1 sale, newest 2024-10-22 at $21
+- **CGC 3**: 1 sale, newest 2026-09-06 at $8
+- **CGC 6.5**: 1 sale, newest 2025-07-07 at $11
 
 ## 2008 Pokémon Diamond and Pearl Majestic Dawn Reverse Holo Chimchar #57
 `chimchar-majestic-dawn-reverse-holo-57` · checked 2026-12-16 · -
