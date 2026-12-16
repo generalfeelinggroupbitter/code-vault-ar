@@ -7367,3 +7367,8 @@ altaria-great-encounters-reverse-holo-12 | ONEREAD-DONE | 2026-12-17 | replaced 
 charmander-japanese-intense-fight-in-destroyed-sky-90 | ONEREAD-DONE | 2026-12-17 | replaced 6 sales (last 12 months + Alt's span per grade) with 65 from Alt; pop 26 grades
 skarmory-great-encounters-reverse-holo-53 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 65 from Alt; pop 18 grades
 pichu-japanese-stormfront-23 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 15 from Alt; pop 9 grades
+umbroen-japanese-bandai-kids-cards-2008-copyright-207 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing (first try showed: 2000 Pokemon Neo Genesis 1st Edition Holo Typhlosion #18 / 2025 Pokemon Mega Evolution Phantasmal Flames Mega Gengar Ex #056 / 2000 Pokemon Wizards of the Coast Black Star Promo Mew #8)
+heracross-4-japanese-gallade-half-deck-2 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: 2023 Upper Deck Young Guns Connor Bedard #451 / 2010 Topps New England Patriots Gold Randy Moss/Tom Brady #347 /2010 / 2018 Panini Court Kings Heir Apparent Autograph Luka Doncic #HA-LDC /199
+gallade-4-lv-x-japanese-infernape-vs-sp-deck-kit-purple-9 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
+raichu-star-promo-dp21 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
+kingdra-legends-awakened-reverse-holo-7 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
