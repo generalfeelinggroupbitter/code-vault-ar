@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 325219 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 325282 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -56198,11 +56198,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 7 sales, newest 2026-11-19 at $104
 
 ## 2008 Pokémon Intense Fight In the Destroyed Sky Japanese 1st Edition Torterra #59
-`torterra-japanese-intense-fight-in-destroyed-sky-1st-edition-59` · checked 2026-12-16 · -
+`torterra-japanese-intense-fight-in-destroyed-sky-1st-edition-59` · checked 2026-12-17 · https://alt.xyz/itm/a686ca89-5380-4053-846e-3319e5a961a9/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-22 at $161
-- **PSA 9**: 2 sales, newest 2026-10-06 at $50
-- **CGC 10**: 1 sale, newest 2026-09-27 at $68
+- **PSA 10**: 16 sales, newest 2026-11-22 at $161
+- **PSA 9**: 16 sales, newest 2026-10-06 at $70
+- **PSA 8**: 2 sales, newest 2023-09-03 at $15
+- **PSA 7**: 2 sales, newest 2024-01-13 at $11
+- **PSA 6**: 3 sales, newest 2026-09-08 at $26
+- **CGC 10**: 12 sales, newest 2026-09-27 at $68
+- **CGC 9**: 2 sales, newest 2026-06-04 at $20
+- **CGC 8**: 1 sale, newest 2026-03-16 at $17
+- **CGC 4**: 2 sales, newest 2026-10-17 at $10
+- **CGC 5.5**: 6 sales, newest 2026-09-23 at $10
+- **CGC 6**: 1 sale, newest 2026-08-02 at $7
+- **CGC 6.5**: 1 sale, newest 2025-09-17 at $8
+- **CGC Pristine 10**: 3 sales, newest 2026-05-14 at $273
 
 ## 2008 Pokémon Intense Fight In the Destroyed Sky Japanese Holo 1st Edition Dialga #71
 `dialga-japanese-intense-fight-in-destroyed-sky-1st-edition-holo-71` · checked 2026-12-16 · https://alt.xyz/itm/c1994ae5-b554-48b5-afa0-01365041f730/sold
