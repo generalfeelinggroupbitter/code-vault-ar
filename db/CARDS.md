@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 320023 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 320073 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -53743,11 +53743,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 6 sales, newest 2026-11-29 at $139
 
 ## 2008 Pokémon Diamond and Pearl Majestic Dawn Reverse Holo Glaceon #5
-`glaceon-majestic-dawn-reverse-holo-5` · checked 2026-12-16 · -
+`glaceon-majestic-dawn-reverse-holo-5` · checked 2026-12-16 · https://alt.xyz/itm/e0db3222-b542-454f-b7e7-75d050c8f9b9/sold
 
-- **PSA 9**: 1 sale, newest 2026-09-22 at $569
-- **PSA 8**: 4 sales, newest 2026-10-19 at $215
-- **PSA 5**: 1 sale, newest 2026-11-07 at $115
+- **PSA 9**: 10 sales, newest 2026-09-22 at $569
+- **PSA 8**: 13 sales, newest 2026-10-19 at $215
+- **PSA 7**: 3 sales, newest 2026-08-22 at $46
+- **PSA 6**: 3 sales, newest 2025-11-21 at $13
+- **PSA 5**: 2 sales, newest 2026-11-07 at $115
+- **CGC 10**: 7 sales, newest 2026-06-25 at $133
+- **CGC 9**: 3 sales, newest 2026-03-27 at $160
+- **CGC 8.5**: 1 sale, newest 2026-01-06 at $75
+- **CGC 6.5**: 1 sale, newest 2025-08-24 at $10
 
 ## 2008 Pokémon Diamond and Pearl Majestic Dawn Reverse Holo Hippowdon #21
 `hippowdon-majestic-dawn-reverse-holo-21` · checked 2026-12-16 · -
@@ -53861,11 +53867,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 4 sales, newest 2026-09-27 at $72
 
 ## 2008 Pokémon Diamond and Pearl Majestic Dawn Reverse Holo Piplup #72
-`piplup-majestic-dawn-reverse-holo-72` · checked 2026-12-16 · -
+`piplup-majestic-dawn-reverse-holo-72` · checked 2026-12-16 · https://alt.xyz/itm/c2e4cff1-05f8-489f-96a6-3f8365f553f2/sold
 
-- **PSA 9**: 1 sale, newest 2026-09-20 at $570
-- **PSA 8**: 1 sale, newest 2026-09-23 at $96
-- **PSA 7**: 2 sales, newest 2026-11-18 at $118
+- **PSA 9**: 7 sales, newest 2026-09-20 at $570
+- **PSA 8**: 2 sales, newest 2026-09-23 at $96
+- **PSA 7**: 3 sales, newest 2026-11-18 at $118
+- **CGC 9**: 3 sales, newest 2026-02-17 at $45
+- **CGC 8.5**: 1 sale, newest 2026-08-11 at $50
+- **CGC 5**: 1 sale, newest 2026-12-13 at $26
 
 ## 2008 Pokémon Diamond and Pearl Majestic Dawn Reverse Holo Turtwig #78
 `turtwig-majestic-dawn-reverse-holo-78` · checked 2026-12-16 · -
