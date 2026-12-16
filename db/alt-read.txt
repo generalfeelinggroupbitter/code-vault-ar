@@ -7428,3 +7428,5 @@ mamoswine-japanese-11th-movie-commemoration-set-promo-holo-6 | ONEREAD-DONE | 20
 koffing-japanese-bonds-to-end-of-time-1st-edition-44 | ONEREAD-DONE | 2026-12-17 | replaced 3 sales (last 12 months + Alt's span per grade) with 15 from Alt; pop 8 grades
 lumineon-japanese-intense-fight-in-destroyed-sky-1st-edition-20 | ONEREAD-DONE | 2026-12-17 | replaced 3 sales (last 12 months + Alt's span per grade) with 35 from Alt; pop 22 grades
 dusclops-stormfront-reverse-holo-34 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 40 from Alt; pop 14 grades
+porygon-great-encounters-reverse-holo-81 | ONEREAD-DONE | 2026-12-17 | replaced 3 sales (last 12 months + Alt's span per grade) with 55 from Alt; pop 13 grades
+houndour-great-encounters-reverse-holo-69 | ONEREAD-DONE | 2026-12-17 | replaced 3 sales (last 12 months + Alt's span per grade) with 61 from Alt; pop 14 grades
