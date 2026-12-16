@@ -7331,3 +7331,5 @@ snubbull-great-encounters-reverse-holo-84 | ONEREAD-DONE | 2026-12-16 | replaced
 shaymin-japanese-galactics-conquest-1st-edition-14 | ONEREAD-DONE | 2026-12-16 | replaced 6 sales (last 12 months + Alt's span per grade) with 49 from Alt; pop 18 grades
 gyarados-stormfront-cosmos-19 | ONEREAD-DONE | 2026-12-17 | replaced 8 sales (last 12 months + Alt's span per grade) with 81 from Alt; pop 30 grades
 mismagius-japanese-bonds-to-end-of-time-holo-46 | ONEREAD-DONE | 2026-12-17 | replaced 3 sales (last 12 months + Alt's span per grade) with 14 from Alt; pop 14 grades
+mothim-majestic-dawn-staff-prerelease-42 | ONEREAD-DONE | 2026-12-17 | replaced 10 sales (last 12 months + Alt's span per grade) with 35 from Alt; pop 14 grades
+gabite-japanese-promo-103 | ONEREAD-DONE | 2026-12-17 | replaced 8 sales (last 12 months + Alt's span per grade) with 44 from Alt; pop 16 grades

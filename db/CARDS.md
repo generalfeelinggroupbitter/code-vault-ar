@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 321868 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 321929 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -51585,13 +51585,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 5**: 2 sales, newest 2026-04-16 at $90
 
 ## 2008 Pokémon Diamond & Pearl Majestic Dawn Prerelease-Staff Mothim #42
-`mothim-majestic-dawn-staff-prerelease-42` · checked 2026-12-16 · -
+`mothim-majestic-dawn-staff-prerelease-42` · checked 2026-12-17 · https://alt.xyz/itm/5dc51201-c7d5-4548-aab5-fe0d0398f2d1/sold
 
-- **PSA 9**: 5 sales, newest 2026-10-13 at $355
-- **PSA 8**: 2 sales, newest 2026-12-13 at $180
-- **CGC 8.5**: 1 sale, newest 2026-12-09 at $75
+- **PSA 10**: 1 sale, newest 2023-02-25 at $750
+- **PSA 9**: 11 sales, newest 2026-10-13 at $355
+- **PSA 8**: 12 sales, newest 2026-12-13 at $180
+- **PSA 7**: 3 sales, newest 2026-04-19 at $38
+- **CGC 9**: 3 sales, newest 2025-08-17 at $44
+- **CGC 8**: 3 sales, newest 2024-12-01 at $26
 - **CGC 6**: 1 sale, newest 2026-09-22 at $140
-- **PSA 8.5**: 1 sale, newest 2026-10-21 at $98
+- **CGC 7.5**: 1 sale, newest 2024-09-22 at $19
 
 ## 2008 Pokémon Diamond & Pearl Stormfront Charizard #103 Holo
 `charizard-stormfront-103-holo` · checked 2026-12-09 · https://alt.xyz/itm/c6276bbb-eb71-4339-900a-7a39d841282f/sold
@@ -54234,11 +54237,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-11-13 at $60
 
 ## 2008 Pokémon Diamond and Pearl Promos Japanese Autumn Battle Road Gabite #103DPP
-`gabite-japanese-promo-103` · checked 2026-12-16 · -
+`gabite-japanese-promo-103` · checked 2026-12-17 · https://alt.xyz/itm/aa3a4df3-9f89-4e84-8856-6a779d23f638/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-15 at $350
-- **PSA 9**: 2 sales, newest 2026-12-10 at $100
+- **PSA 10**: 15 sales, newest 2026-11-15 at $350
+- **PSA 9**: 14 sales, newest 2026-12-10 at $100
+- **PSA 8**: 1 sale, newest 2024-11-14 at $35
+- **CGC 10**: 3 sales, newest 2026-09-08 at $50
+- **CGC 9.5**: 2 sales, newest 2026-08-09 at $36
+- **CGC 9**: 2 sales, newest 2026-06-18 at $37
+- **BGS 9.5**: 1 sale, newest 2026-08-30 at $156
 - **CGC 6**: 1 sale, newest 2026-10-11 at $56
+- **CGC Pristine 10**: 5 sales, newest 2026-12-04 at $114
 
 ## 2008 Pokémon Diamond and Pearl Regigigas Half Deck Japanese 1st Edition Regigigas
 `regigigas-japanese-half-deck-1st-edition` · checked 2026-12-16 · -
