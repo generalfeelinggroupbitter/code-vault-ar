@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 314127 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 314172 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -52019,12 +52019,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-10-02 at $115
 
 ## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Beedrill #13
-`beedrill-great-encounters-reverse-holo-13` · checked 2026-12-16 · -
+`beedrill-great-encounters-reverse-holo-13` · checked 2026-12-16 · https://alt.xyz/itm/59731c6a-4f17-4f06-922d-1c2b636cda2c/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-03 at $2,460
-- **PSA 9**: 1 sale, newest 2026-09-24 at $120
+- **PSA 10**: 5 sales, newest 2026-12-03 at $2,460
+- **PSA 9**: 2 sales, newest 2026-09-24 at $120
+- **PSA 8**: 2 sales, newest 2026-09-20 at $26
 - **PSA 5**: 1 sale, newest 2026-10-29 at $53
-- **CGC 10**: 1 sale, newest 2026-09-30 at $106
+- **CGC 10**: 2 sales, newest 2026-09-30 at $106
+- **CGC 9**: 4 sales, newest 2026-12-06 at $40
+- **CGC Authentic**: 1 sale, newest 2026-06-07 at $8
+- **CGC Pristine 10**: 1 sale, newest 2025-08-14 at $80
 
 ## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Blaziken #1
 `blaziken-great-encounters-reverse-holo-1` · checked 2026-12-16 · https://alt.xyz/itm/fafcfd16-cd44-4ca3-b395-ff6a575f7bc5/sold
@@ -54643,11 +54647,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-10-06 at $250
 
 ## 2008 Pokémon Intense Fight In the Destroyed Sky Japanese Holo Regigigas Lv X #80
-`regigigas-lv-x-japanese-intense-fight-in-destroyed-sky-holo-80` · checked 2026-12-16 · -
+`regigigas-lv-x-japanese-intense-fight-in-destroyed-sky-holo-80` · checked 2026-12-16 · https://alt.xyz/itm/838ed2ba-bdcd-42c6-98b1-518454bd754d/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-12 at $660
-- **PSA 9**: 3 sales, newest 2026-12-14 at $200
-- **PSA 8**: 1 sale, newest 2026-09-23 at $75
+- **PSA 10**: 16 sales, newest 2026-12-12 at $660
+- **PSA 9**: 16 sales, newest 2026-12-14 at $200
+- **PSA 8**: 5 sales, newest 2026-09-23 at $75
+- **PSA 7**: 1 sale, newest 2023-09-24 at $19
+- **CGC 10**: 3 sales, newest 2026-05-03 at $104
+- **CGC 8.5**: 1 sale, newest 2024-07-29 at $15
+- **CGC 5**: 1 sale, newest 2026-08-23 at $18
 
 ## 2008 Pokémon Intense Fight In the Destroyed Sky Japanese Magnezone #68
 `magnezone-japanese-intense-fight-in-destroyed-sky-68` · checked 2026-12-16 · -

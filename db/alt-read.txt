@@ -7080,3 +7080,5 @@ mewtwo-lv-x-japanese-1st-edition-holo | ONEREAD-DONE | 2026-12-16 | replaced 41 
 togekiss-great-encounters-reverse-holo-11 | ONEREAD-DONE | 2026-12-16 | replaced 7 sales (last 12 months + Alt's span per grade) with 34 from Alt; pop 14 grades
 raichu-japanese-promo-holo-114 | ONEREAD-DONE | 2026-12-16 | replaced 17 sales (last 12 months + Alt's span per grade) with 54 from Alt; pop 21 grades
 kyogre-legends-awakened-reverse-holo-32 | ONEREAD-DONE | 2026-12-16 | replaced 7 sales (last 12 months + Alt's span per grade) with 31 from Alt; pop 22 grades
+beedrill-great-encounters-reverse-holo-13 | ONEREAD-DONE | 2026-12-16 | replaced 5 sales (last 12 months + Alt's span per grade) with 18 from Alt; pop 17 grades
+regigigas-lv-x-japanese-intense-fight-in-destroyed-sky-holo-80 | ONEREAD-DONE | 2026-12-16 | replaced 11 sales (last 12 months + Alt's span per grade) with 43 from Alt; pop 18 grades
