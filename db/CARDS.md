@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 316121 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 316227 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -50351,13 +50351,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-12-07 at $53
 
 ## 2008 Pokémon Bonds To the End of Time Japanese 1st Edition Gengar Gl #43
-`gengar-gl-japanese-bonds-to-end-of-time-1st-edition-43` · checked 2026-12-16 · -
+`gengar-gl-japanese-bonds-to-end-of-time-1st-edition-43` · checked 2026-12-16 · https://alt.xyz/itm/80ad2c4e-8362-4c44-a973-4da6983691cf/sold
 
-- **PSA 10**: 9 sales, newest 2026-12-11 at $950
-- **PSA 9**: 14 sales, newest 2026-11-29 at $122
-- **PSA 8**: 2 sales, newest 2026-12-06 at $78
-- **PSA 1**: 4 sales, newest 2026-11-27 at $102
-- **CGC 10**: 1 sale, newest 2026-11-11 at $267
+- **PSA 10**: 16 sales, newest 2026-12-11 at $950
+- **PSA 9**: 16 sales, newest 2026-11-29 at $122
+- **PSA 8**: 13 sales, newest 2026-12-06 at $78
+- **PSA 7**: 5 sales, newest 2026-10-30 at $35
+- **PSA 6**: 4 sales, newest 2026-09-22 at $39
+- **PSA 5**: 1 sale, newest 2025-10-09 at $20
+- **PSA 1**: 5 sales, newest 2026-11-27 at $102
+- **CGC 10**: 12 sales, newest 2026-11-11 at $267
+- **CGC 9.5**: 4 sales, newest 2026-03-08 at $115
+- **CGC 9**: 6 sales, newest 2026-11-22 at $43
+- **CGC 8.5**: 4 sales, newest 2026-02-15 at $31
+- **CGC 8**: 4 sales, newest 2026-07-19 at $31
+- **BGS 9**: 2 sales, newest 2026-05-03 at $87
+- **CGC 3**: 1 sale, newest 2026-08-02 at $16
+- **CGC 3.5**: 1 sale, newest 2026-12-03 at $45
+- **CGC 5.5**: 1 sale, newest 2026-08-09 at $20
+- **CGC Authentic**: 3 sales, newest 2026-03-22 at $23
 
 ## 2008 Pokémon Bonds To the End of Time Japanese 1st Edition Holo Floatzel Gl Lv X #20
 `floatzel-gl-lv-x-japanese-bonds-to-end-of-time-1st-edition-holo-20` · checked 2026-12-16 · -
@@ -56224,12 +56236,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6**: 1 sale, newest 2026-11-29 at $31
 
 ## 2008 Pokémon Stormfront Japanese Holo Dialga #71
-`dialga-japanese-stormfront-holo-71` · checked 2026-12-16 · -
+`dialga-japanese-stormfront-holo-71` · checked 2026-12-16 · https://alt.xyz/itm/2686d068-71b6-4d2b-a872-6c053b79071a/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-25 at $685
-- **PSA 9**: 5 sales, newest 2026-11-02 at $250
-- **CGC 10**: 2 sales, newest 2026-11-15 at $150
-- **CGC 8.5**: 2 sales, newest 2026-12-08 at $55
+- **PSA 10**: 15 sales, newest 2026-11-25 at $685
+- **PSA 9**: 15 sales, newest 2026-11-02 at $250
+- **PSA 8**: 4 sales, newest 2025-01-02 at $30
+- **PSA 7**: 1 sale, newest 2026-02-19 at $18
+- **PSA 6**: 1 sale, newest 2026-09-27 at $37
+- **PSA 5**: 1 sale, newest 2026-12-12 at $39
+- **CGC 10**: 5 sales, newest 2026-11-15 at $150
+- **CGC 9**: 1 sale, newest 2026-04-05 at $30
+- **CGC 8.5**: 5 sales, newest 2026-12-08 at $55
+- **CGC 4.5**: 1 sale, newest 2026-08-02 at $6
+- **CGC 6.5**: 1 sale, newest 2024-09-18 at $9
+- **CGC Authentic**: 1 sale, newest 2026-07-12 at $10
+- **CGC Pristine 10**: 1 sale, newest 2026-10-03 at $350
 
 ## 2008 Pokémon Stormfront Japanese Holo Heatran Lv.X #015
 `heatran-lv-x-japanese-stormfront-holo-15` · checked 2026-12-16 · -
