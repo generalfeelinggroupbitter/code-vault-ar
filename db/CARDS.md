@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 319219 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 319320 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -50443,12 +50443,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-05-10 at $595
 
 ## 2008 Pokémon Bonds To the End of Time Japanese 1st Edition Holo Jirachi #66
-`jirachi-japanese-bonds-to-end-of-time-1st-edition-holo-66` · checked 2026-12-16 · -
+`jirachi-japanese-bonds-to-end-of-time-1st-edition-holo-66` · checked 2026-12-16 · https://alt.xyz/itm/77f6c331-15cd-4484-87d3-44c8f0f1371d/sold
 
-- **PSA 10**: 12 sales, newest 2026-12-11 at $405
-- **PSA 9**: 5 sales, newest 2026-11-14 at $130
-- **PSA 8**: 3 sales, newest 2026-11-01 at $225
-- **CGC 9**: 1 sale, newest 2026-12-06 at $58
+- **PSA 10**: 16 sales, newest 2026-12-11 at $405
+- **PSA 9**: 15 sales, newest 2026-11-14 at $130
+- **PSA 8**: 14 sales, newest 2026-11-01 at $225
+- **PSA 7**: 4 sales, newest 2026-11-29 at $35
+- **PSA 6**: 1 sale, newest 2025-12-09 at $10
+- **PSA 5**: 1 sale, newest 2025-04-11 at $14
+- **CGC 10**: 6 sales, newest 2026-03-15 at $70
+- **CGC 9.5**: 3 sales, newest 2026-02-13 at $20
+- **CGC 9**: 4 sales, newest 2026-12-06 at $58
+- **CGC 8.5**: 1 sale, newest 2026-12-11 at $30
+- **BGS 9.5**: 2 sales, newest 2025-02-23 at $26
+- **CGC 5**: 1 sale, newest 2026-08-02 at $10
+- **CGC 5.5**: 2 sales, newest 2026-05-01 at $16
+- **CGC 7.5**: 2 sales, newest 2025-03-02 at $11
+- **CGC Authentic**: 2 sales, newest 2026-10-04 at $18
+- **CGC Pristine 10**: 2 sales, newest 2026-09-16 at $228
 
 ## 2008 Pokémon Bonds To the End of Time Japanese 1st Edition Holo Luxray Gl Lv X #30
 `luxray-gl-lv-x-japanese-bonds-to-end-of-time-1st-edition-holo-30` · checked 2026-12-16 · https://alt.xyz/itm/d7227914-72a3-4ed6-b74f-1f4b51710c9b/sold
@@ -55279,13 +55291,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-09-27 at $68
 
 ## 2008 Pokémon Intense Fight In the Destroyed Sky Japanese Holo 1st Edition Dialga #71
-`dialga-japanese-intense-fight-in-destroyed-sky-1st-edition-holo-71` · checked 2026-12-16 · -
+`dialga-japanese-intense-fight-in-destroyed-sky-1st-edition-holo-71` · checked 2026-12-16 · https://alt.xyz/itm/c1994ae5-b554-48b5-afa0-01365041f730/sold
 
-- **PSA 10**: 9 sales, newest 2026-12-10 at $518
-- **PSA 9**: 3 sales, newest 2026-11-29 at $106
-- **PSA 8**: 1 sale, newest 2026-09-29 at $60
-- **CGC 10**: 1 sale, newest 2026-11-02 at $350
-- **CGC 8.5**: 1 sale, newest 2026-11-13 at $65
+- **PSA 10**: 16 sales, newest 2026-12-10 at $518
+- **PSA 9**: 15 sales, newest 2026-11-29 at $131
+- **PSA 8**: 3 sales, newest 2026-09-29 at $60
+- **PSA 7**: 3 sales, newest 2025-07-15 at $16
+- **PSA 6**: 2 sales, newest 2026-12-10 at $40
+- **CGC 10**: 5 sales, newest 2026-11-02 at $350
+- **CGC 9.5**: 3 sales, newest 2026-08-07 at $67
+- **CGC 9**: 2 sales, newest 2025-08-24 at $13
+- **CGC 8.5**: 4 sales, newest 2026-11-13 at $65
+- **CGC 8**: 1 sale, newest 2026-11-13 at $45
+- **BGS 10**: 1 sale, newest 2025-11-16 at $204
+- **BGS 9.5**: 1 sale, newest 2023-09-02 at $19
+- **CGC 6.5**: 1 sale, newest 2026-10-19 at $26
+- **CGC 7.5**: 1 sale, newest 2026-05-19 at $3
+- **CGC Pristine 10**: 3 sales, newest 2026-12-03 at $295
 
 ## 2008 Pokémon Intense Fight In the Destroyed Sky Japanese Holo 1st Edition Duskull #39
 `duskull-japanese-intense-fight-in-destroyed-sky-1st-edition-holo-39` · checked 2026-12-16 · https://alt.xyz/itm/7695ff1c-0384-4689-80b1-c3616ecc9139/sold
