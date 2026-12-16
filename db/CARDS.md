@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 325996 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 326086 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -49895,11 +49895,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-12-13 at $50
 
 ## 2008 Cry From the Mysterious - Dp5 Japanese Holo 1st Edition Rayquaza
-`rayquaza-japanese-cry-from-mysterious-1st-edition-holo` · checked 2026-12-16 · -
+`rayquaza-japanese-cry-from-mysterious-1st-edition-holo` · checked 2026-12-17 · https://alt.xyz/itm/93dcc55c-e568-42c1-9d9e-a0eb40a93ac9/sold
 
-- **CGC 8.5**: 1 sale, newest 2026-10-29 at $129
-- **CGC 7**: 1 sale, newest 2026-10-27 at $92
-- **CGC 5**: 1 sale, newest 2026-11-11 at $60
+- **PSA 10**: 16 sales, newest 2026-12-14 at $1,665
+- **PSA 9**: 15 sales, newest 2026-12-12 at $310
+- **PSA 8**: 16 sales, newest 2026-12-07 at $132
+- **PSA 7**: 8 sales, newest 2026-12-08 at $103
+- **PSA 6**: 11 sales, newest 2026-12-05 at $120
+- **PSA 5**: 1 sale, newest 2026-08-09 at $46
+- **PSA 4**: 2 sales, newest 2026-08-09 at $44
+- **PSA 3**: 1 sale, newest 2026-10-18 at $57
+- **PSA 2**: 1 sale, newest 2026-10-18 at $32
+- **PSA 1**: 5 sales, newest 2026-10-18 at $119
+- **BGS 10**: 3 sales, newest 2026-10-25 at $4,680
+- **BGS 9.5**: 1 sale, newest 2025-12-13 at $175
 
 ## 2008 Diamond & Pearl Promos Japanese 10th Anniversary - Yokohama Pikachu #99
 `pikachu-japanese-promo-99` · checked 2026-12-16 · https://alt.xyz/itm/a398622a-097a-4e78-ba8c-bbcaf4734aa0/sold
@@ -55416,10 +55425,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 2 sales, newest 2025-02-13 at $100
 
 ## 2008 Pokémon Dp Promos Regigigas #DP40
-`regigigas-promo-dp40` · checked 2026-12-16 · -
+`regigigas-promo-dp40` · checked 2026-12-17 · https://alt.xyz/itm/909518ff-0167-4c46-8836-c75726a43cd8/sold
 
-- **PSA 6**: 1 sale, newest 2026-10-28 at $76
+- **PSA 9**: 4 sales, newest 2025-02-17 at $90
+- **PSA 8**: 2 sales, newest 2026-05-02 at $70
+- **PSA 6**: 6 sales, newest 2026-12-02 at $21
 - **CGC 8.5**: 1 sale, newest 2026-11-07 at $129
+- **CGC Authentic**: 2 sales, newest 2026-02-22 at $8
 
 ## 2008 Pokémon Dpt Series Promos Arceus #040DPtP
 `arceus-dpt-series-promo-40` · checked 2026-12-16 · https://alt.xyz/itm/15291d6f-fd15-4e10-ba9f-f0f120d73249/sold
