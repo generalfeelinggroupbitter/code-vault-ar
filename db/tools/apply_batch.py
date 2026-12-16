@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Save a batch of cards read by THE MACHINE (db/tools/alt_machine.js). Owner, 8 Dec 2026 19:50.
    python3 db/tools/apply_batch.py "<text from cvMachine.take()>"      (or put the text in a file and pass @file)
-   It unpacks the batch and saves every card with apply_oneread.py (same rules: last 12 months, 16 per grade, pop, strays),
+   It unpacks the batch and saves every card with apply_oneread.py (same rules: 16 newest sales per grade from any date (owner 16 Dec "Last 16 sales"), pop, strays),
    then runs dbtool list + validate once. Prints one short line per card."""
 import base64, gzip, json, subprocess, sys
 arg = sys.argv[1]
