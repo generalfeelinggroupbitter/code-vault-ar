@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 317847 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 317920 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -50580,15 +50580,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-10-15 at $120
 
 ## 2008 Pokémon Cry From the Mysterious Japanese 1st Edition Uxie Lv X #NoNum
-`uxie-lv-x-japanese-cry-from-mysterious-1st-edition` · checked 2026-12-16 · -
+`uxie-lv-x-japanese-cry-from-mysterious-1st-edition` · checked 2026-12-16 · https://alt.xyz/itm/fd7f48a7-d962-46ca-b5bf-91d58af4bb98/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-13 at $760
-- **PSA 9**: 9 sales, newest 2026-11-24 at $114
-- **PSA 8**: 1 sale, newest 2026-10-13 at $153
-- **PSA 7**: 1 sale, newest 2026-10-08 at $120
-- **CGC 10**: 3 sales, newest 2026-10-25 at $240
-- **CGC 8.5**: 1 sale, newest 2026-11-05 at $77
-- **CGC 8**: 1 sale, newest 2026-11-01 at $86
+- **PSA 10**: 16 sales, newest 2026-12-13 at $760
+- **PSA 9**: 15 sales, newest 2026-11-24 at $114
+- **PSA 8**: 9 sales, newest 2026-10-13 at $153
+- **PSA 7**: 8 sales, newest 2026-10-08 at $120
+- **CGC 10**: 6 sales, newest 2026-10-25 at $240
+- **CGC 9**: 3 sales, newest 2026-07-11 at $57
+- **CGC 8.5**: 2 sales, newest 2026-11-05 at $77
+- **CGC 8**: 4 sales, newest 2026-12-06 at $48
+- **BGS 9.5**: 1 sale, newest 2024-09-23 at $50
+- **BGS 9**: 1 sale, newest 2024-02-09 at $15
+- **CGC Authentic**: 1 sale, newest 2026-04-26 at $17
+- **CGC Pristine 10**: 2 sales, newest 2026-10-14 at $1,200
 
 ## 2008 Pokémon Cry From the Mysterious Japanese Holo 1st Edition Politoed #068
 `politoed-japanese-cry-from-mysterious-1st-edition-holo-68` · checked 2026-12-16 · -
@@ -54715,10 +54720,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-11-11 at $50
 
 ## 2008 Pokémon Galactics Conquest Japanese Holo Dialga G #65
-`dialga-g-japanese-galactics-conquest-holo-65` · checked 2026-12-16 · -
+`dialga-g-japanese-galactics-conquest-holo-65` · checked 2026-12-16 · https://alt.xyz/itm/538993e8-eaa5-4870-8d38-43385396a91c/sold
 
-- **PSA 10**: 3 sales, newest 2026-09-27 at $396
-- **PSA 9**: 1 sale, newest 2026-09-22 at $94
+- **PSA 10**: 14 sales, newest 2026-09-27 at $396
+- **PSA 9**: 7 sales, newest 2026-09-22 at $94
+- **PSA 8**: 2 sales, newest 2026-05-14 at $22
+- **PSA 7**: 2 sales, newest 2026-11-29 at $26
+- **CGC 9**: 3 sales, newest 2026-10-19 at $45
+- **CGC 8**: 1 sale, newest 2026-08-02 at $7
+- **CGC 3.5**: 2 sales, newest 2026-08-16 at $10
+- **CGC Pristine 10**: 1 sale, newest 2025-11-28 at $33
 
 ## 2008 Pokémon Galactics Conquest Japanese Holo Drapion Lv X #60
 `drapion-lv-x-japanese-galactics-conquest-holo-60` · checked 2026-12-16 · -
