@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 323414 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 323459 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -53427,10 +53427,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2025-01-16 at $21
 
 ## 2008 Pokémon Diamond and Pearl Legends Awakened Reverse Holo Cradily #21
-`cradily-legends-awakened-reverse-holo-21` · checked 2026-12-16 · -
+`cradily-legends-awakened-reverse-holo-21` · checked 2026-12-17 · https://alt.xyz/itm/b80495a8-1ea2-46f1-ae92-fd5ed0a7572c/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-28 at $266
-- **CGC 9.5**: 1 sale, newest 2026-11-26 at $53
+- **PSA 9**: 3 sales, newest 2026-10-28 at $266
+- **PSA 8**: 1 sale, newest 2026-03-29 at $36
+- **PSA 7**: 1 sale, newest 2026-08-22 at $10
+- **CGC 10**: 6 sales, newest 2026-07-15 at $63
+- **CGC 9.5**: 9 sales, newest 2026-11-26 at $53
+- **CGC 9**: 8 sales, newest 2026-02-19 at $22
+- **CGC 7**: 1 sale, newest 2025-01-29 at $7
+- **BGS 8.5**: 1 sale, newest 2026-11-01 at $19
 
 ## 2008 Pokémon Diamond and Pearl Legends Awakened Reverse Holo Deoxys Attack #24
 `deoxys-attack-legends-awakened-reverse-holo-24` · checked 2026-12-17 · https://alt.xyz/itm/c92a8948-8ff6-442b-9e22-c78cd524b7c4/sold
@@ -53600,10 +53606,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9.5**: 2 sales, newest 2026-11-27 at $90
 
 ## 2008 Pokémon Diamond and Pearl Legends Awakened Reverse Holo Swinub #123
-`swinub-legends-awakened-reverse-holo-123` · checked 2026-12-16 · -
+`swinub-legends-awakened-reverse-holo-123` · checked 2026-12-17 · https://alt.xyz/itm/9c47af50-438b-4c04-aa3e-b0e610e0292f/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-28 at $266
-- **CGC 9.5**: 1 sale, newest 2026-12-03 at $65
+- **PSA 9**: 2 sales, newest 2026-10-28 at $266
+- **PSA 6**: 1 sale, newest 2026-09-26 at $25
+- **CGC 10**: 6 sales, newest 2026-03-19 at $90
+- **CGC 9.5**: 3 sales, newest 2026-12-03 at $65
+- **CGC 9**: 2 sales, newest 2024-12-28 at $10
+- **CGC 8.5**: 2 sales, newest 2025-03-07 at $8
+- **CGC 8**: 2 sales, newest 2025-03-07 at $9
+- **BGS 9**: 1 sale, newest 2026-02-14 at $15
 
 ## 2008 Pokémon Diamond and Pearl Legends Awakened Reverse Holo Tauros #74
 `tauros-legends-awakened-reverse-holo-74` · checked 2026-12-16 · -
