@@ -7035,3 +7035,5 @@ mewtwo-majestic-dawn-holo-9 | ONEREAD-DONE | 2026-12-16 | replaced 33 sales (las
 regigigas-lv-x-star-promo-holo-dp30 | ONEREAD-DONE | 2026-12-16 | replaced 32 sales (last 12 months + Alt's span per grade) with 127 from Alt; pop 28 grades
 darkrai-great-encounters-reverse-holo-4 | ONEREAD-DONE | 2026-12-16 | replaced 9 sales (last 12 months + Alt's span per grade) with 51 from Alt; pop 18 grades
 butterfree-great-encounters-reverse-holo-14 | ONEREAD-DONE | 2026-12-16 | replaced 4 sales (last 12 months + Alt's span per grade) with 30 from Alt; pop 18 grades
+lotad-japanese-galactics-conquest-1st-edition-holo-6 | ONEREAD-DONE | 2026-12-16 | replaced 5 sales (last 12 months + Alt's span per grade) with 50 from Alt; pop 8 grades
+duskull-stormfront-reverse-holo-sh2 | ONEREAD-DONE | 2026-12-16 | replaced 19 sales (last 12 months + Alt's span per grade) with 95 from Alt; pop 33 grades

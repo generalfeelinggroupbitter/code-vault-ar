@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 312633 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 312754 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -53677,16 +53677,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9.5**: 1 sale, newest 2026-11-26 at $55
 
 ## 2008 Pokémon Diamond and Pearl Stormfront Reverse Holo Duskull #SH2
-`duskull-stormfront-reverse-holo-sh2` · checked 2026-12-16 · -
+`duskull-stormfront-reverse-holo-sh2` · checked 2026-12-16 · https://alt.xyz/itm/eb79e40c-89b7-4d39-8cdf-acb5862b1cdf/sold
 
-- **PSA 9**: 4 sales, newest 2026-12-03 at $3,520
-- **PSA 8**: 3 sales, newest 2026-11-01 at $519
-- **PSA 7**: 4 sales, newest 2026-10-13 at $800
-- **PSA 6**: 3 sales, newest 2026-10-24 at $340
-- **PSA 5**: 2 sales, newest 2026-12-10 at $169
+- **PSA 9**: 16 sales, newest 2026-12-03 at $3,520
+- **PSA 8**: 16 sales, newest 2026-11-01 at $519
+- **PSA 7**: 16 sales, newest 2026-10-13 at $800
+- **PSA 6**: 15 sales, newest 2026-10-24 at $340
+- **PSA 5**: 9 sales, newest 2026-12-10 at $169
 - **PSA 1**: 1 sale, newest 2026-12-04 at $200
-- **CGC 9**: 1 sale, newest 2026-09-19 at $599
-- **CGC 8**: 1 sale, newest 2026-11-22 at $204
+- **CGC 10**: 1 sale, newest 2024-08-12 at $225
+- **CGC 9.5**: 2 sales, newest 2026-08-01 at $854
+- **CGC 9**: 5 sales, newest 2026-09-19 at $599
+- **CGC 8.5**: 4 sales, newest 2026-06-08 at $213
+- **CGC 8**: 3 sales, newest 2026-11-22 at $204
+- **BGS 8.5**: 1 sale, newest 2023-03-17 at $34
+- **CGC 6.5**: 1 sale, newest 2025-05-03 at $30
+- **CGC 7.5**: 4 sales, newest 2026-06-14 at $175
+- **SGC 8**: 1 sale, newest 2024-07-20 at $73
 
 ## 2008 Pokémon Diamond and Pearl Stormfront Reverse Holo Empoleon #2
 `empoleon-stormfront-reverse-holo-2` · checked 2026-12-16 · -
@@ -54068,11 +54075,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-04-19 at $1,725
 
 ## 2008 Pokémon Galactics Conquest Japanese 1st Edition Holo Lotad #006
-`lotad-japanese-galactics-conquest-1st-edition-holo-6` · checked 2026-12-16 · -
+`lotad-japanese-galactics-conquest-1st-edition-holo-6` · checked 2026-12-16 · https://alt.xyz/itm/675df6e5-f4de-492e-8ec7-8ceaf3c95ea8/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-05 at $4,702
-- **PSA 9**: 2 sales, newest 2026-10-25 at $550
-- **PSA 8**: 1 sale, newest 2026-10-01 at $170
+- **PSA 10**: 16 sales, newest 2026-11-05 at $4,702
+- **PSA 9**: 16 sales, newest 2026-10-25 at $550
+- **PSA 8**: 13 sales, newest 2026-10-01 at $170
+- **PSA 7**: 3 sales, newest 2026-04-17 at $50
+- **PSA 5**: 2 sales, newest 2023-03-12 at $16
 
 ## 2008 Pokémon Galactics Conquest Japanese 1st Edition Squirtle #23
 `squirtle-japanese-galactics-conquest-1st-edition-23` · checked 2026-12-16 · -
