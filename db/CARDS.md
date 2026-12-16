@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 325018 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 325173 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -50235,11 +50235,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 5 sales, newest 2026-10-18 at $118
 
 ## 2008 Pokémon 11th Movie Commemoration Promo Japanese Holo Magnezone #4
-`magnezone-japanese-11th-movie-commemoration-promo-holo-4` · checked 2026-12-16 · -
+`magnezone-japanese-11th-movie-commemoration-promo-holo-4` · checked 2026-12-17 · https://alt.xyz/itm/8a1ea7db-e844-4487-ba3e-dfe8325f716f/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-12 at $129
-- **PSA 9**: 1 sale, newest 2026-12-08 at $50
-- **BGS 10**: 1 sale, newest 2026-11-01 at $172
+- **PSA 10**: 15 sales, newest 2026-12-12 at $129
+- **PSA 9**: 16 sales, newest 2026-12-09 at $39
+- **PSA 8**: 8 sales, newest 2026-05-08 at $13
+- **PSA 7**: 7 sales, newest 2022-12-29 at $10
+- **PSA 6**: 9 sales, newest 2026-11-12 at $28
+- **PSA 5**: 3 sales, newest 2026-07-19 at $3
+- **PSA 1**: 1 sale, newest 2021-08-23 at $15
+- **CGC 10**: 16 sales, newest 2026-12-06 at $21
+- **CGC 9.5**: 2 sales, newest 2025-12-16 at $10
+- **CGC 9**: 8 sales, newest 2026-11-15 at $10
+- **CGC 8**: 2 sales, newest 2026-03-12 at $11
+- **BGS 10**: 3 sales, newest 2026-11-01 at $172
+- **BGS 9.5**: 4 sales, newest 2026-04-01 at $35
+- **CGC 4.5**: 1 sale, newest 2026-06-21 at $8
+- **CGC 7.5**: 1 sale, newest 2026-09-09 at $10
+- **CGC Pristine 10**: 12 sales, newest 2026-10-02 at $175
+- **TAG 10**: 1 sale, newest 2025-12-11 at $29
 
 ## 2008 Pokémon 11th Movie Commemoration Promo Japanese Holo Pikachu #003
 `pikachu-japanese-11th-movie-commemoration-promo-holo-3` · checked 2026-12-16 · -
@@ -50523,10 +50537,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 5 sales, newest 2026-03-27 at $350
 
 ## 2008 Pokémon Bonds To the End of Time 1st Edition Japanese Roserade Gl #7
-`roserade-gl-japanese-bonds-to-end-of-time-1st-edition-7` · checked 2026-12-16 · -
+`roserade-gl-japanese-bonds-to-end-of-time-1st-edition-7` · checked 2026-12-17 · https://alt.xyz/itm/3f2270f0-9ddf-421c-95d5-14b65fc5303f/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-01 at $170
-- **CGC 10**: 2 sales, newest 2026-10-23 at $54
+- **PSA 10**: 16 sales, newest 2026-10-01 at $170
+- **PSA 9**: 16 sales, newest 2026-12-13 at $27
+- **PSA 8**: 4 sales, newest 2026-08-30 at $20
+- **PSA 5**: 1 sale, newest 2023-04-02 at $2
+- **CGC 10**: 6 sales, newest 2026-10-23 at $54
+- **CGC 9.5**: 2 sales, newest 2026-09-15 at $14
+- **CGC 9**: 9 sales, newest 2026-12-06 at $19
+- **CGC 8.5**: 3 sales, newest 2026-09-28 at $24
+- **CGC 8**: 2 sales, newest 2026-12-06 at $17
+- **CGC 7**: 1 sale, newest 2025-12-22 at $2
+- **BGS 9.5**: 2 sales, newest 2026-02-07 at $49
+- **CGC 6.5**: 1 sale, newest 2026-09-13 at $7
+- **CGC 7.5**: 1 sale, newest 2026-06-28 at $13
+- **CGC Authentic**: 1 sale, newest 2026-10-04 at $17
+- **CGC Pristine 10**: 2 sales, newest 2026-10-13 at $250
 
 ## 2008 Pokémon Bonds To the End of Time 1st Edition Japanese Sharpedo #60
 `sharpedo-japanese-bonds-to-end-of-time-1st-edition-60` · checked 2026-12-17 · https://alt.xyz/itm/26ad9814-badd-4bff-a74d-b3ec947537c2/sold

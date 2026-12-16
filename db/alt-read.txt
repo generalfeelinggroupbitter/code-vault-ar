@@ -7434,3 +7434,5 @@ bastiodon-gl-japanese-bonds-to-end-of-time-1st-edition-67 | ONEREAD-DONE | 2026-
 probopass-japanese-temple-of-anger-1st-edition-350 | ONEREAD-DONE | 2026-12-17 | replaced 3 sales (last 12 months + Alt's span per grade) with 15 from Alt; pop 16 grades
 slugma-great-encounters-reverse-holo-83 | ONEREAD-DONE | 2026-12-17 | replaced 4 sales (last 12 months + Alt's span per grade) with 61 from Alt; pop 14 grades
 swablu-great-encounters-reverse-holo-86 | ONEREAD-DONE | 2026-12-17 | replaced 4 sales (last 12 months + Alt's span per grade) with 60 from Alt; pop 15 grades
+magnezone-japanese-11th-movie-commemoration-promo-holo-4 | ONEREAD-DONE | 2026-12-17 | replaced 18 sales (last 12 months + Alt's span per grade) with 109 from Alt; pop 31 grades
+roserade-gl-japanese-bonds-to-end-of-time-1st-edition-7 | ONEREAD-DONE | 2026-12-17 | replaced 3 sales (last 12 months + Alt's span per grade) with 67 from Alt; pop 20 grades
