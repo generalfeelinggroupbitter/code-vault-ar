@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 320663 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 320717 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -49931,10 +49931,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-05 at $850
 
 ## 2008 Diamond & Pearl Promos Japanese Collection Challenge: Trade Please Dp Event Buneary #115
-`buneary-japanese-promo-115` · checked 2026-12-16 · -
+`buneary-japanese-promo-115` · checked 2026-12-16 · https://alt.xyz/itm/bf919dc1-97cb-41a7-89a0-97c33d913ca3/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-20 at $500
-- **PSA 9**: 1 sale, newest 2026-09-30 at $67
+- **PSA 10**: 16 sales, newest 2026-10-20 at $500
+- **PSA 9**: 16 sales, newest 2026-09-30 at $67
+- **PSA 8**: 8 sales, newest 2026-08-23 at $53
+- **PSA 7**: 1 sale, newest 2025-11-16 at $33
+- **CGC 10**: 4 sales, newest 2026-05-03 at $52
+- **CGC Pristine 10**: 4 sales, newest 2026-10-18 at $204
+- **Factory Sealed**: 1 sale, newest 2026-11-28 at $173
 
 ## 2008 Diamond & Pearl Promos Japanese Collection Challenge: Trade Please Dp Event Lopunny #116
 `lopunny-japanese-promo-116` · checked 2026-12-16 · -
@@ -55745,9 +55750,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 1 sale, newest 2026-09-11 at $37
 
 ## 2008 Pokémon Japanese Chimchar Half Deck Magikarp #4
-`magikarp-japanese-chimchar-half-deck-4` · checked 2026-12-16 · -
+`magikarp-japanese-chimchar-half-deck-4` · checked 2026-12-16 · https://alt.xyz/itm/9294ef77-22a0-4065-a60c-cf6d05dd11bb/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-20 at $254
+- **PSA 10**: 8 sales, newest 2026-11-20 at $254
 
 ## 2008 Pokémon Japanese Chimchar Half Deck Moltres #2
 `moltres-japanese-chimchar-half-deck-2` · checked 2026-12-16 · https://alt.xyz/itm/4ede4140-6796-4bbb-bfc9-1a48759ebc84/sold
