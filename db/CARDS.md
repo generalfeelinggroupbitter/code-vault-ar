@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 310720 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 310823 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -51977,11 +51977,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-10-31 at $219
 
 ## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Jigglypuff #72
-`jigglypuff-great-encounters-reverse-holo-72` · checked 2026-12-16 · -
+`jigglypuff-great-encounters-reverse-holo-72` · checked 2026-12-16 · https://alt.xyz/itm/6a49071e-4dc8-480b-a1e4-12636d375268/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-13 at $16,800
-- **PSA 9**: 2 sales, newest 2026-11-15 at $700
-- **CGC 10**: 1 sale, newest 2026-09-24 at $250
+- **PSA 10**: 4 sales, newest 2026-10-25 at $16,800
+- **PSA 9**: 7 sales, newest 2026-11-15 at $700
+- **PSA 8**: 3 sales, newest 2024-03-17 at $31
+- **PSA 7**: 3 sales, newest 2026-09-04 at $50
+- **CGC 10**: 15 sales, newest 2026-09-24 at $250
+- **CGC 9.5**: 2 sales, newest 2025-03-11 at $14
+- **CGC 9**: 8 sales, newest 2026-04-07 at $25
+- **CGC 8.5**: 4 sales, newest 2025-12-03 at $30
+- **CGC 8**: 1 sale, newest 2025-01-21 at $9
+- **CGC 7**: 1 sale, newest 2024-12-23 at $9
+- **CGC Pristine 10**: 7 sales, newest 2026-10-30 at $2,025
 
 ## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Kakuna #73
 `kakuna-great-encounters-reverse-holo-73` · checked 2026-12-16 · -
@@ -53050,11 +53058,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 3 sales, newest 2026-10-29 at $405
 
 ## 2008 Pokémon Diamond and Pearl Majestic Dawn Reverse Holo Espeon #18
-`espeon-majestic-dawn-reverse-holo-18` · checked 2026-12-16 · -
+`espeon-majestic-dawn-reverse-holo-18` · checked 2026-12-16 · https://alt.xyz/itm/0781af3d-7141-485a-b53a-8585a94eb2d2/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-29 at $16,592
-- **PSA 8**: 2 sales, newest 2026-11-04 at $265
-- **CGC 8.5**: 2 sales, newest 2026-11-22 at $116
+- **PSA 10**: 5 sales, newest 2026-11-29 at $16,592
+- **PSA 9**: 11 sales, newest 2026-02-18 at $300
+- **PSA 8**: 15 sales, newest 2026-11-04 at $265
+- **PSA 7**: 4 sales, newest 2025-04-28 at $35
+- **PSA 6**: 2 sales, newest 2026-08-20 at $30
+- **CGC 9.5**: 1 sale, newest 2025-09-20 at $375
+- **CGC 9**: 9 sales, newest 2026-08-07 at $179
+- **CGC 8.5**: 5 sales, newest 2026-11-22 at $116
+- **CGC 6**: 2 sales, newest 2026-07-21 at $19
+- **CGC Authentic**: 3 sales, newest 2026-04-19 at $32
+- **CGC Pristine 10**: 2 sales, newest 2026-08-30 at $4,560
 
 ## 2008 Pokémon Diamond and Pearl Majestic Dawn Reverse Holo Glaceon #20
 `glaceon-majestic-dawn-reverse-holo-20` · checked 2026-12-16 · -

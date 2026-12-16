@@ -6999,3 +6999,5 @@ heatran-legends-awakened-holo-6 | ONEREAD-DONE | 2026-12-16 | replaced 8 sales (
 mewtwo-majestic-dawn-reverse-holo-9 | ONEREAD-DONE | 2026-12-16 | replaced 6 sales (last 12 months + Alt's span per grade) with 65 from Alt; pop 24 grades
 kabutops-majestic-dawn-holo-6 | ONEREAD-DONE | 2026-12-16 | replaced 13 sales (last 12 months + Alt's span per grade) with 89 from Alt; pop 26 grades
 rotom-majestic-dawn-holo-13 | ONEREAD-DONE | 2026-12-16 | replaced 4 sales (last 12 months + Alt's span per grade) with 70 from Alt; pop 21 grades
+jigglypuff-great-encounters-reverse-holo-72 | ONEREAD-DONE | 2026-12-16 | replaced 6 sales (last 12 months + Alt's span per grade) with 55 from Alt; pop 15 grades
+espeon-majestic-dawn-reverse-holo-18 | ONEREAD-DONE | 2026-12-16 | replaced 5 sales (last 12 months + Alt's span per grade) with 59 from Alt; pop 20 grades
