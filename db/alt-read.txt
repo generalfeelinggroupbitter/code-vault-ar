@@ -7084,3 +7084,5 @@ beedrill-great-encounters-reverse-holo-13 | ONEREAD-DONE | 2026-12-16 | replaced
 regigigas-lv-x-japanese-intense-fight-in-destroyed-sky-holo-80 | ONEREAD-DONE | 2026-12-16 | replaced 11 sales (last 12 months + Alt's span per grade) with 43 from Alt; pop 18 grades
 palkia-g-lv-x-japanese-galactics-conquest-1st-edition-holo-33 | ONEREAD-DONE | 2026-12-16 | replaced 22 sales (last 12 months + Alt's span per grade) with 62 from Alt; pop 28 grades
 duskull-japanese-intense-fight-in-destroyed-sky-1st-edition-holo-39 | ONEREAD-DONE | 2026-12-16 | replaced 11 sales (last 12 months + Alt's span per grade) with 52 from Alt; pop 16 grades
+pichu-stormfront-09-burger-king-collection-reverse-holo-9 | ONEREAD-DONE | 2026-12-16 | replaced 18 sales (last 12 months + Alt's span per grade) with 80 from Alt; pop 30 grades
+torchic-great-encounters-reverse-holo-89 | ONEREAD-DONE | 2026-12-16 | replaced 6 sales (last 12 months + Alt's span per grade) with 28 from Alt; pop 18 grades

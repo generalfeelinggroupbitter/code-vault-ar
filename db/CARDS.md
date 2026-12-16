@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 314253 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 314337 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -52417,12 +52417,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-10-07 at $60
 
 ## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Torchic #89
-`torchic-great-encounters-reverse-holo-89` · checked 2026-12-16 · -
+`torchic-great-encounters-reverse-holo-89` · checked 2026-12-16 · https://alt.xyz/itm/d840e1e5-ad94-4d09-be31-80f7d2873c5f/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-13 at $2,300
-- **PSA 8**: 2 sales, newest 2026-11-28 at $156
-- **PSA 7**: 1 sale, newest 2026-09-28 at $150
-- **CGC 8.5**: 2 sales, newest 2026-10-07 at $175
+- **PSA 10**: 2 sales, newest 2026-03-17 at $5,000
+- **PSA 9**: 4 sales, newest 2026-10-13 at $2,300
+- **PSA 8**: 8 sales, newest 2026-11-28 at $156
+- **PSA 7**: 2 sales, newest 2026-09-28 at $150
+- **CGC 10**: 3 sales, newest 2026-09-15 at $600
+- **CGC 8.5**: 4 sales, newest 2026-10-07 at $175
+- **CGC 8**: 2 sales, newest 2026-03-11 at $20
+- **CGC Authentic**: 3 sales, newest 2026-11-21 at $16
 
 ## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Treecko #90
 `treecko-great-encounters-reverse-holo-90` · checked 2026-12-16 · -
@@ -53643,18 +53647,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-10-12 at $50
 
 ## 2008 Pokémon Diamond and Pearl Stormfront '09 Burger King Collection Platinum Reverse Holo Pichu #9
-`pichu-stormfront-09-burger-king-collection-reverse-holo-9` · checked 2026-12-16 · -
+`pichu-stormfront-09-burger-king-collection-reverse-holo-9` · checked 2026-12-16 · https://alt.xyz/itm/fb17ac77-8d71-42b4-afe4-878e038897c0/sold
 
-- **PSA 9**: 2 sales, newest 2026-10-04 at $2,350
-- **PSA 8**: 4 sales, newest 2026-12-07 at $500
-- **PSA 7**: 3 sales, newest 2026-12-06 at $156
-- **PSA 6**: 3 sales, newest 2026-11-22 at $91
-- **PSA 5**: 1 sale, newest 2026-09-29 at $150
+- **PSA 10**: 2 sales, newest 2026-07-18 at $9,500
+- **PSA 9**: 10 sales, newest 2026-10-04 at $2,350
+- **PSA 8**: 13 sales, newest 2026-12-07 at $500
+- **PSA 7**: 9 sales, newest 2026-12-06 at $156
+- **PSA 6**: 13 sales, newest 2026-12-15 at $57
+- **PSA 5**: 2 sales, newest 2026-09-29 at $150
+- **PSA 4**: 2 sales, newest 2026-09-15 at $60
 - **PSA 3**: 1 sale, newest 2026-11-02 at $94
-- **PSA 1**: 1 sale, newest 2026-10-19 at $95
-- **CGC 8.5**: 1 sale, newest 2026-10-12 at $370
-- **CGC 7**: 1 sale, newest 2026-10-25 at $126
-- **CGC 7.5**: 1 sale, newest 2026-09-29 at $174
+- **PSA 2**: 1 sale, newest 2023-04-16 at $11
+- **PSA 1**: 3 sales, newest 2026-10-19 at $95
+- **CGC 10**: 1 sale, newest 2025-06-26 at $105
+- **CGC 9.5**: 2 sales, newest 2025-05-15 at $33
+- **CGC 9**: 2 sales, newest 2026-07-08 at $338
+- **CGC 8.5**: 3 sales, newest 2026-10-12 at $370
+- **CGC 8**: 2 sales, newest 2026-04-07 at $75
+- **CGC 7**: 3 sales, newest 2026-10-25 at $126
+- **BGS 10**: 3 sales, newest 2024-03-29 at $128
+- **BGS 8.5**: 2 sales, newest 2026-03-31 at $170
+- **CGC 3**: 1 sale, newest 2026-01-17 at $20
+- **CGC 5.5**: 1 sale, newest 2025-11-02 at $4
+- **CGC 6**: 2 sales, newest 2026-12-14 at $21
+- **CGC 7.5**: 2 sales, newest 2026-09-29 at $174
 
 ## 2008 Pokémon Diamond and Pearl Stormfront Holo Charmander #101
 `charmander-stormfront-holo-101` · checked 2026-12-16 · -
