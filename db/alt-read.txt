@@ -7163,3 +7163,5 @@ ditto-japanese-temple-of-anger-1st-edition-156 | ONEREAD-DONE | 2026-12-16 | rep
 victory-medal-battle-road-promo | ONEREAD-DONE | 2026-12-16 | replaced 2 sales (last 12 months + Alt's span per grade) with 42 from Alt; pop 17 grades
 palkia-majestic-dawn-reverse-holo-11 | ONEREAD-DONE | 2026-12-16 | replaced 8 sales (last 12 months + Alt's span per grade) with 38 from Alt; pop 17 grades
 raichu-japanese-stormfront-holo-25 | ONEREAD-DONE | 2026-12-16 | replaced 10 sales (last 12 months + Alt's span per grade) with 51 from Alt; pop 23 grades
+empoleon-japanese-palkia-half-deck-1st-edition-4 | ONEREAD-DONE | 2026-12-16 | replaced 4 sales (last 12 months + Alt's span per grade) with 31 from Alt; pop 9 grades
+blastoise-japanese-galactics-conquest-1st-edition-holo-25 | ONEREAD-DONE | 2026-12-16 | replaced 26 sales (last 12 months + Alt's span per grade) with 83 from Alt; pop 22 grades

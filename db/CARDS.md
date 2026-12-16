@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 317249 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 317333 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -54534,14 +54534,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 1 sale, newest 2026-11-01 at $140
 
 ## 2008 Pokémon Galactics Conquest Japanese 1st Edition Holo Blastoise #25
-`blastoise-japanese-galactics-conquest-1st-edition-holo-25` · checked 2026-12-16 · -
+`blastoise-japanese-galactics-conquest-1st-edition-holo-25` · checked 2026-12-16 · https://alt.xyz/itm/5eadf733-6ba2-4f10-b1b6-59b6014f0d18/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-11 at $594
-- **PSA 9**: 8 sales, newest 2026-12-08 at $153
-- **PSA 8**: 4 sales, newest 2026-12-06 at $123
-- **CGC 10**: 3 sales, newest 2026-11-03 at $320
-- **CGC 8.5**: 1 sale, newest 2026-12-06 at $53
+- **PSA 10**: 16 sales, newest 2026-12-11 at $594
+- **PSA 9**: 15 sales, newest 2026-12-08 at $153
+- **PSA 8**: 14 sales, newest 2026-12-06 at $123
+- **PSA 7**: 6 sales, newest 2026-07-19 at $95
+- **PSA 6**: 4 sales, newest 2026-08-02 at $65
+- **PSA 5**: 2 sales, newest 2025-05-10 at $15
+- **CGC 10**: 10 sales, newest 2026-11-03 at $320
+- **CGC 9.5**: 3 sales, newest 2025-12-12 at $16
+- **CGC 9**: 2 sales, newest 2026-06-11 at $55
+- **CGC 8.5**: 3 sales, newest 2026-12-06 at $53
+- **CGC 8**: 2 sales, newest 2026-04-19 at $25
+- **CGC 7**: 1 sale, newest 2026-11-01 at $23
+- **BGS 8.5**: 1 sale, newest 2026-05-01 at $30
+- **CGC 5.5**: 1 sale, newest 2025-11-23 at $14
 - **CGC 6**: 1 sale, newest 2026-12-09 at $74
+- **CGC 6.5**: 1 sale, newest 2026-11-15 at $22
 - **CGC 7.5**: 1 sale, newest 2026-10-24 at $96
 
 ## 2008 Pokémon Galactics Conquest Japanese 1st Edition Holo Dialga G Lv X #66
@@ -55851,10 +55861,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-11-15 at $9
 
 ## 2008 Pokémon Japanese Palkia Half Deck 1st Edition Empoleon #4
-`empoleon-japanese-palkia-half-deck-1st-edition-4` · checked 2026-12-16 · -
+`empoleon-japanese-palkia-half-deck-1st-edition-4` · checked 2026-12-16 · https://alt.xyz/itm/f3d235b8-cd42-4d2e-8805-7c1b3951f6a1/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-23 at $1,000
-- **PSA 9**: 1 sale, newest 2026-11-01 at $126
+- **PSA 10**: 16 sales, newest 2026-11-23 at $1,000
+- **PSA 9**: 14 sales, newest 2026-11-01 at $126
+- **PSA 5**: 1 sale, newest 2026-09-14 at $13
 
 ## 2008 Pokémon Japanese Palkia Half Deck 1st Edition Piplup #2
 `piplup-japanese-palkia-half-deck-1st-edition-2` · checked 2026-12-16 · -
