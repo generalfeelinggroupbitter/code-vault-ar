@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 324410 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 324418 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -55149,7 +55149,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 1 sale, newest 2026-11-03 at $600
 
 ## 2008 Pokémon Dp Majestic Dawn Promos Leafeon (Holofoil Forest Force Theme Deck Exclusive) #24100
-`leafeon-holofoil-forest-force-theme-deck-exclusive-majestic-dawn-promo-24100` · checked 2026-12-16 · -
+`leafeon-holofoil-forest-force-theme-deck-exclusive-majestic-dawn-promo-24100` · checked 2026-12-17 · https://alt.xyz/itm/114e636f-79df-4c7d-85dd-c02140e6442c/sold
 
 - **BGS 8.5**: 2 sales, newest 2026-11-19 at $145
 
@@ -55690,10 +55690,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-02-26 at $20
 
 ## 2008 Pokémon Galactics Conquest Unlimited Japanese Ninetales #18
-`ninetales-japanese-galactics-conquest-18` · checked 2026-12-16 · -
+`ninetales-japanese-galactics-conquest-18` · checked 2026-12-17 · https://alt.xyz/itm/a2e6375e-1a68-452a-aeb6-27ba83a679a9/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-28 at $203
-- **PSA 9**: 1 sale, newest 2026-10-08 at $65
+- **PSA 10**: 5 sales, newest 2026-10-28 at $203
+- **PSA 9**: 4 sales, newest 2026-10-08 at $65
+- **CGC 8.5**: 1 sale, newest 2025-12-07 at $8
 
 ## 2008 Pokémon Galactics Conquest Unlimited Japanese Palkia G Lv X #33
 `palkia-g-lv-x-japanese-galactics-conquest-33` · checked 2026-12-16 · https://alt.xyz/itm/abfb63e2-7fa4-4f31-bd4a-76914d0c26cc/sold
