@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 322420 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 322469 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -54128,12 +54128,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-10-07 at $100
 
 ## 2008 Pokémon Diamond and Pearl Majestic Dawn Reverse Holo Vaporeon #34
-`vaporeon-majestic-dawn-reverse-holo-34` · checked 2026-12-16 · -
+`vaporeon-majestic-dawn-reverse-holo-34` · checked 2026-12-17 · https://alt.xyz/itm/de0a9203-05be-49e1-9173-8831fd39023d/sold
 
-- **PSA 9**: 2 sales, newest 2026-11-10 at $250
-- **PSA 8**: 2 sales, newest 2026-11-04 at $153
-- **PSA 7**: 1 sale, newest 2026-10-12 at $130
+- **PSA 9**: 9 sales, newest 2026-11-10 at $250
+- **PSA 8**: 9 sales, newest 2026-11-04 at $153
+- **PSA 7**: 7 sales, newest 2026-10-12 at $130
+- **PSA 6**: 2 sales, newest 2026-08-31 at $40
+- **CGC 10**: 1 sale, newest 2026-02-15 at $238
+- **CGC 9**: 3 sales, newest 2026-04-27 at $90
+- **CGC 8.5**: 4 sales, newest 2026-08-21 at $45
 - **CGC 8**: 1 sale, newest 2026-10-12 at $75
+- **CGC 6**: 1 sale, newest 2024-07-05 at $10
 
 ## 2008 Pokémon Diamond and Pearl Promo 10th Anniversary Japanese Charmander #124
 `charmander-japanese-10th-anniversary-promo-124` · checked 2026-12-16 · -
@@ -57373,10 +57378,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6**: 1 sale, newest 2025-02-16 at $7
 
 ## 2008 Pokémon TCG Diamond and Pearl Temple of Anger Unlimited Japanese Mamoswine #278
-`mamoswine-japanese-temple-of-anger-278` · checked 2026-12-16 · -
+`mamoswine-japanese-temple-of-anger-278` · checked 2026-12-17 · https://alt.xyz/itm/6d6704a3-f161-4b4c-9f9c-3cc3b6db3dc7/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-12 at $306
-- **PSA 9**: 1 sale, newest 2026-09-29 at $60
+- **PSA 10**: 15 sales, newest 2026-12-12 at $306
+- **PSA 9**: 4 sales, newest 2026-09-29 at $60
+- **PSA 8**: 2 sales, newest 2026-09-15 at $40
 
 ## 2008 Pokémon Temple of Anger 1st Edition Japanese Kingdra #NoNum
 `kingdra-japanese-temple-of-anger-1st-edition` · checked 2026-12-16 · -
