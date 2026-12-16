@@ -7227,3 +7227,5 @@ magnemite-japanese-promo-110 | ONEREAD-DONE | 2026-12-16 | replaced 2 sales (las
 uxie-legends-awakened-reverse-holo-43 | ONEREAD-DONE | 2026-12-16 | replaced 3 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 16 grades
 squirtle-japanese-galactics-conquest-23 | ONEREAD-DONE | 2026-12-16 | replaced 3 sales (last 12 months + Alt's span per grade) with 30 from Alt; pop 13 grades
 gliscor-lv-x-japanese-heatran-half-deck-1st-edition-holo | ONEREAD-DONE | 2026-12-16 | replaced 19 sales (last 12 months + Alt's span per grade) with 45 from Alt; pop 9 grades
+victory-medal-dpt-series-promo-36 | ONEREAD-DONE | 2026-12-16 | replaced 6 sales (last 12 months + Alt's span per grade) with 61 from Alt; pop 21 grades
+torterra-stormfront-holo-11 | ONEREAD-DONE | 2026-12-16 | replaced 19 sales (last 12 months + Alt's span per grade) with 72 from Alt; pop 23 grades

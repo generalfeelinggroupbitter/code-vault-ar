@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 319027 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 319135 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -54196,14 +54196,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2025-06-08 at $13
 
 ## 2008 Pokémon Diamond and Pearl Stormfront Holo Torterra #11
-`torterra-stormfront-holo-11` · checked 2026-12-16 · -
+`torterra-stormfront-holo-11` · checked 2026-12-16 · https://alt.xyz/itm/29192d2c-f268-4032-8a1d-6724bf908d81/sold
 
-- **PSA 9**: 5 sales, newest 2026-11-13 at $636
-- **PSA 8**: 7 sales, newest 2026-10-22 at $178
-- **PSA 7**: 4 sales, newest 2026-12-11 at $100
-- **CGC 9.5**: 1 sale, newest 2026-11-26 at $151
-- **CGC 9**: 1 sale, newest 2026-10-01 at $53
-- **CGC 8.5**: 1 sale, newest 2026-10-28 at $61
+- **PSA 9**: 16 sales, newest 2026-11-13 at $636
+- **PSA 8**: 16 sales, newest 2026-10-22 at $178
+- **PSA 7**: 11 sales, newest 2026-12-11 at $100
+- **PSA 6**: 2 sales, newest 2026-11-01 at $27
+- **CGC 10**: 2 sales, newest 2025-04-08 at $165
+- **CGC 9.5**: 4 sales, newest 2026-11-26 at $151
+- **CGC 9**: 6 sales, newest 2026-10-01 at $53
+- **CGC 8.5**: 6 sales, newest 2026-10-28 at $61
+- **CGC 8**: 2 sales, newest 2026-08-29 at $54
+- **BGS 9**: 1 sale, newest 2021-10-25 at $48
+- **BGS 8.5**: 1 sale, newest 2022-07-24 at $26
+- **CGC 5.5**: 1 sale, newest 2026-07-12 at $10
+- **CGC 6.5**: 1 sale, newest 2026-11-15 at $16
+- **CGC 7.5**: 2 sales, newest 2026-04-12 at $13
+- **CGC Authentic**: 1 sale, newest 2025-02-02 at $7
 
 ## 2008 Pokémon Diamond and Pearl Stormfront Japanese Holo Shaymin Lv X #12
 `shaymin-lv-x-japanese-stormfront-holo-12` · checked 2026-12-16 · https://alt.xyz/itm/c24bb769-357d-4d23-a223-06161345a862/sold
@@ -54573,11 +54582,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 5 sales, newest 2026-10-02 at $677
 
 ## 2008 Pokémon Dpt Series Promos Victory Medal #036DPtP
-`victory-medal-dpt-series-promo-36` · checked 2026-12-16 · -
+`victory-medal-dpt-series-promo-36` · checked 2026-12-16 · https://alt.xyz/itm/ddc08ad4-4c13-4f48-83be-858554e0eeaf/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-06 at $635
-- **PSA 9**: 3 sales, newest 2026-10-26 at $300
-- **PSA 8**: 1 sale, newest 2026-10-25 at $131
+- **PSA 10**: 14 sales, newest 2026-10-06 at $635
+- **PSA 9**: 16 sales, newest 2026-10-26 at $300
+- **PSA 8**: 16 sales, newest 2026-10-25 at $131
+- **PSA 7**: 3 sales, newest 2025-11-22 at $1
+- **PSA 4**: 1 sale, newest 2022-04-17 at $55
+- **CGC 10**: 3 sales, newest 2026-05-17 at $173
+- **CGC 9**: 6 sales, newest 2026-06-29 at $110
+- **CGC 8.5**: 1 sale, newest 2025-09-05 at $80
+- **BGS 9**: 1 sale, newest 2026-02-18 at $142
 
 ## 2008 Pokémon Dpt Series Promos Victory Medal #051DPtP
 `victory-medal-dpt-series-promo-51` · checked 2026-12-16 · https://alt.xyz/itm/d0313734-4e93-4aa5-b7d5-f9022d10783c/sold
