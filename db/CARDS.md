@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 324559 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 324657 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -50686,11 +50686,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 5 sales, newest 2026-09-22 at $825
 
 ## 2008 Pokémon Bonds To the End of Time Japanese 1st Edition Koffing #44
-`koffing-japanese-bonds-to-end-of-time-1st-edition-44` · checked 2026-12-16 · -
+`koffing-japanese-bonds-to-end-of-time-1st-edition-44` · checked 2026-12-17 · https://alt.xyz/itm/38d46ed1-8afa-44e8-a39c-81260a314ea0/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-01 at $192
-- **PSA 9**: 1 sale, newest 2026-11-06 at $125
-- **CGC 10**: 1 sale, newest 2026-11-27 at $85
+- **PSA 10**: 2 sales, newest 2026-11-01 at $192
+- **PSA 9**: 5 sales, newest 2026-11-06 at $125
+- **CGC 10**: 4 sales, newest 2026-11-27 at $85
+- **CGC Pristine 10**: 4 sales, newest 2026-09-20 at $55
 
 ## 2008 Pokémon Bonds To the End of Time Japanese 1st Edition Mamoswine Gl #25
 `mamoswine-gl-japanese-bonds-to-end-of-time-1st-edition-25` · checked 2026-12-16 · -
@@ -57585,11 +57586,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 1 sale, newest 2025-03-16 at $23
 
 ## 2008 Pokémon Promo 11th Movie Commemoration Set Japanese Holo Mamoswine #006
-`mamoswine-japanese-11th-movie-commemoration-set-promo-holo-6` · checked 2026-12-16 · -
+`mamoswine-japanese-11th-movie-commemoration-set-promo-holo-6` · checked 2026-12-17 · https://alt.xyz/itm/3d3224ea-3255-43d4-a0b1-7e483f1c25cf/sold
 
-- **PSA 10**: 13 sales, newest 2026-12-13 at $140
-- **PSA 9**: 2 sales, newest 2026-10-05 at $62
-- **CGC 10**: 2 sales, newest 2026-12-01 at $90
+- **PSA 10**: 15 sales, newest 2026-12-13 at $140
+- **PSA 9**: 16 sales, newest 2026-12-15 at $40
+- **PSA 8**: 12 sales, newest 2026-06-15 at $21
+- **PSA 7**: 4 sales, newest 2026-07-02 at $22
+- **PSA 6**: 2 sales, newest 2026-07-11 at $20
+- **PSA 5**: 3 sales, newest 2026-09-19 at $16
+- **PSA 3**: 1 sale, newest 2026-12-06 at $13
+- **PSA 1**: 2 sales, newest 2021-09-10 at $14
+- **CGC 10**: 14 sales, newest 2026-12-08 at $48
+- **CGC 9**: 5 sales, newest 2026-08-29 at $38
+- **CGC 8.5**: 2 sales, newest 2026-11-15 at $16
+- **CGC 8**: 3 sales, newest 2026-02-26 at $6
+- **CGC 7**: 2 sales, newest 2026-02-09 at $10
+- **BGS 10**: 2 sales, newest 2026-03-22 at $90
+- **BGS 9.5**: 3 sales, newest 2026-09-03 at $40
+- **CGC 6.5**: 1 sale, newest 2026-08-23 at $11
+- **CGC 7.5**: 3 sales, newest 2026-12-08 at $20
+- **CGC Pristine 10**: 13 sales, newest 2026-10-25 at $62
 
 ## 2008 Pokémon Promo Japanese Secret of the Lakes Holo Torterra Lv X #076DPP
 `torterra-lv-x-japanese-promo-holo-76` · checked 2026-12-16 · https://alt.xyz/itm/20f9bdc8-3c74-4bd8-8e80-8bb7f0962cc5/sold
