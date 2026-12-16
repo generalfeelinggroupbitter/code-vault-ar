@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 325760 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 325789 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -55515,10 +55515,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-08 at $500
 
 ## 2008 Pokémon Galactics Conquest 1st Edition Japanese Electabuzz #95
-`electabuzz-japanese-galactics-conquest-1st-edition-95` · checked 2026-12-16 · -
+`electabuzz-japanese-galactics-conquest-1st-edition-95` · checked 2026-12-17 · https://alt.xyz/itm/dc704d44-d2e2-4198-9c85-83e7f64d4183/sold
 
-- **PSA 9**: 2 sales, newest 2026-10-23 at $150
-- **PSA 8**: 1 sale, newest 2026-10-26 at $80
+- **PSA 10**: 4 sales, newest 2026-05-05 at $590
+- **PSA 9**: 15 sales, newest 2026-10-23 at $150
+- **PSA 8**: 5 sales, newest 2026-10-26 at $80
+- **PSA 7**: 1 sale, newest 2024-01-26 at $17
+- **PSA 5**: 1 sale, newest 2023-12-29 at $14
+- **CGC 9**: 5 sales, newest 2026-03-31 at $33
+- **CGC 8.5**: 1 sale, newest 2024-09-29 at $25
+- **CGC 8**: 1 sale, newest 2025-11-30 at $11
 
 ## 2008 Pokémon Galactics Conquest 1st Edition Japanese Hitmonchan #96
 `hitmonchan-japanese-galactics-conquest-1st-edition-96` · checked 2026-12-16 · https://alt.xyz/itm/b5bcb265-30ef-4493-b3d8-2924a4bc2899/sold
@@ -57376,9 +57382,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 7 sales, newest 2026-07-09 at $5,000
 
 ## 2008 Pokémon Japanese Promo Galactic's Conquest Gym Challenge Bronzong G #6
-`bronzong-g-japanese-promo-6` · checked 2026-12-16 · -
+`bronzong-g-japanese-promo-6` · checked 2026-12-17 · https://alt.xyz/itm/e9c3664e-2b30-41fd-af20-a98a34d018fd/sold
 
-- **PSA 9**: 2 sales, newest 2026-10-18 at $125
+- **PSA 9**: 1 sale, newest 2026-12-08 at $30
 
 ## 2008 Pokémon Japanese Promo Galactic's Conquest Gym Challenge Cyrus's Conspiracy #7
 `cyruss-conspiracy-japanese-promo-7` · checked 2026-12-16 · https://alt.xyz/itm/e422a5e7-0dae-4f08-b6ee-59777d562ec1/sold
