@@ -515,3 +515,7 @@ zapdos-majestic-dawn-holo-14 | PSA 7 | $10 | 2024-05-02 | Alt-reported eBay (auc
 eevee-majestic-dawn-reverse-holo-62 | PSA 7 | $11 | 2022-07-28 | Alt-reported eBay (auction) | grade median $48 | OPEN
 charmeleon-stormfront-holo-102 | CGC 9 | $49 | 2024-09-12 | Alt-reported eBay (auction) | grade median $222 | OPEN
 glaceon-majestic-dawn-holo-20 | PSA 9 | $43 | 2024-08-04 | Alt-reported eBay (auction) | grade median $175 | OPEN
+giratina-legends-awakened-reverse-holo-4 | PSA 6 | $4 | 2024-05-26 | Alt-reported eBay (auction) | grade median $24 | OPEN
+giratina-legends-awakened-reverse-holo-4 | PSA 8 | $14 | 2024-05-07 | Alt-reported eBay (auction) | grade median $66 | OPEN
+giratina-legends-awakened-reverse-holo-4 | PSA 8 | $16 | 2023-05-22 | Alt-reported eBay (auction) | grade median $66 | OPEN
+uxie-lv-x-legends-awakened-holo-146 | BGS 8.5 | $32 | 2023-12-24 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $129 | OPEN

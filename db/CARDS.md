@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 309922 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 310068 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -52258,16 +52258,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2026-11-10 at $685
 
 ## 2008 Pokémon Diamond and Pearl Legends Awakened Burger King Reverse Holo '09 Giratina #4
-`giratina-legends-awakened-reverse-holo-4` · checked 2026-12-16 · -
+`giratina-legends-awakened-reverse-holo-4` · checked 2026-12-16 · https://alt.xyz/itm/4af74b1b-1cb3-4215-beb7-bf1c07a8bf50/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-12 at $33,900
-- **PSA 8**: 2 sales, newest 2026-12-05 at $527
-- **PSA 7**: 4 sales, newest 2026-11-08 at $385
-- **PSA 5**: 1 sale, newest 2026-11-03 at $150
-- **PSA 1**: 1 sale, newest 2026-10-15 at $125
-- **CGC 10**: 1 sale, newest 2026-09-22 at $1,800
-- **CGC 9**: 2 sales, newest 2026-09-22 at $238
-- **CGC 7.5**: 2 sales, newest 2026-11-25 at $68
+- **PSA 10**: 4 sales, newest 2026-11-12 at $33,900
+- **PSA 9**: 6 sales, newest 2026-08-20 at $800
+- **PSA 8**: 10 sales, newest 2026-12-05 at $527
+- **PSA 7**: 8 sales, newest 2026-11-08 at $385
+- **PSA 6**: 7 sales, newest 2026-09-11 at $67
+- **PSA 5**: 6 sales, newest 2026-11-03 at $150
+- **PSA 4**: 2 sales, newest 2026-09-15 at $50
+- **PSA 3**: 3 sales, newest 2026-07-23 at $55
+- **PSA 1**: 2 sales, newest 2026-10-15 at $125
+- **CGC 10**: 4 sales, newest 2026-03-07 at $540
+- **CGC 9**: 4 sales, newest 2026-09-13 at $399
+- **CGC 8.5**: 1 sale, newest 2026-06-13 at $105
+- **CGC 7**: 2 sales, newest 2025-07-27 at $23
+- **CGC 5**: 1 sale, newest 2026-05-31 at $22
+- **CGC 5.5**: 2 sales, newest 2026-10-13 at $39
+- **CGC 6**: 2 sales, newest 2024-12-28 at $11
+- **CGC 6.5**: 2 sales, newest 2026-03-15 at $11
+- **CGC 7.5**: 7 sales, newest 2026-11-23 at $155
+- **PSA 8.5**: 1 sale, newest 2025-12-31 at $95
 
 ## 2008 Pokémon Diamond and Pearl Legends Awakened City Championships Dratini #91
 `dratini-legends-awakened-91` · checked 2026-12-16 · -
@@ -52497,19 +52508,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 1 sale, newest 2026-11-01 at $51
 
 ## 2008 Pokémon Diamond and Pearl Legends Awakened Holo Uxie Lv X #146
-`uxie-lv-x-legends-awakened-holo-146` · checked 2026-12-16 · -
+`uxie-lv-x-legends-awakened-holo-146` · checked 2026-12-16 · https://alt.xyz/itm/5cc1bfbe-0ca5-4b7c-a625-19a0c7bc6f66/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-15 at $13,800
-- **PSA 9**: 5 sales, newest 2026-12-07 at $3,186
-- **PSA 8**: 2 sales, newest 2026-11-22 at $810
-- **PSA 7**: 3 sales, newest 2026-11-15 at $186
-- **PSA 5**: 2 sales, newest 2026-11-04 at $110
-- **CGC 10**: 1 sale, newest 2026-11-15 at $1,275
+- **PSA 10**: 11 sales, newest 2026-11-15 at $13,800
+- **PSA 9**: 16 sales, newest 2026-12-07 at $3,186
+- **PSA 8**: 15 sales, newest 2026-11-22 at $810
+- **PSA 7**: 16 sales, newest 2026-11-15 at $186
+- **PSA 6**: 10 sales, newest 2026-02-13 at $45
+- **PSA 5**: 7 sales, newest 2026-11-04 at $110
+- **PSA 4**: 1 sale, newest 2026-09-13 at $62
+- **PSA 3**: 1 sale, newest 2025-09-27 at $36
+- **PSA 1**: 1 sale, newest 2025-07-26 at $75
+- **CGC 10**: 4 sales, newest 2026-11-15 at $1,275
+- **CGC 9.5**: 1 sale, newest 2024-09-12 at $114
 - **CGC 9**: 1 sale, newest 2026-10-08 at $599
+- **CGC 8.5**: 6 sales, newest 2026-05-03 at $135
 - **CGC 8**: 2 sales, newest 2026-11-21 at $225
-- **BGS 9.5**: 2 sales, newest 2026-11-02 at $736
-- **BGS 9**: 1 sale, newest 2026-09-24 at $966
+- **CGC 7**: 1 sale, newest 2025-11-25 at $55
+- **BGS 9.5**: 4 sales, newest 2026-11-02 at $736
+- **BGS 9**: 6 sales, newest 2026-09-24 at $966
+- **BGS 8.5**: 4 sales, newest 2026-07-05 at $155
 - **CGC 5**: 1 sale, newest 2026-09-27 at $100
+- **CGC 7.5**: 1 sale, newest 2025-02-24 at $60
+- **CGC Authentic**: 1 sale, newest 2026-08-02 at $32
 
 ## 2008 Pokémon Diamond and Pearl Legends Awakened Probopass #13
 `probopass-legends-awakened-13` · checked 2026-12-16 · -
