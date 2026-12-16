@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 321065 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 321101 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -55046,12 +55046,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 3 sales, newest 2026-12-05 at $64
 
 ## 2008 Pokémon Galactics Conquest Japanese 1st Edition Torchic #020
-`torchic-japanese-galactics-conquest-1st-edition-20` · checked 2026-12-16 · -
+`torchic-japanese-galactics-conquest-1st-edition-20` · checked 2026-12-16 · https://alt.xyz/itm/47dc1a71-68cf-4fbb-a376-84e9f6d4d8c7/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-12 at $473
-- **PSA 9**: 1 sale, newest 2026-12-05 at $66
-- **PSA 8**: 1 sale, newest 2026-09-30 at $50
-- **CGC 10**: 1 sale, newest 2026-10-11 at $105
+- **PSA 10**: 6 sales, newest 2026-12-12 at $473
+- **PSA 9**: 12 sales, newest 2026-12-05 at $66
+- **PSA 8**: 3 sales, newest 2026-09-30 at $50
+- **CGC 10**: 3 sales, newest 2026-10-11 at $105
+- **CGC 9**: 2 sales, newest 2026-11-01 at $24
+- **CGC 8.5**: 1 sale, newest 2026-09-14 at $14
 
 ## 2008 Pokémon Galactics Conquest Japanese Holo Blastoise #25
 `blastoise-japanese-galactics-conquest-holo-25` · checked 2026-12-16 · https://alt.xyz/itm/669e40ab-aa42-4a3f-82c6-ea6b9fc6b768/sold
@@ -55852,10 +55854,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-09-29 at $51
 
 ## 2008 Pokémon Japanese Diamond & Pearl Cry From the Mysterious 1st Edition Kyogre #440
-`kyogre-japanese-cry-from-mysterious-1st-edition-440` · checked 2026-12-16 · -
+`kyogre-japanese-cry-from-mysterious-1st-edition-440` · checked 2026-12-16 · https://alt.xyz/itm/d02a12e8-2482-4e06-aa51-156b2d94d55b/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-15 at $396
-- **PSA 9**: 1 sale, newest 2026-10-19 at $250
+- **PSA 10**: 9 sales, newest 2026-10-15 at $396
+- **PSA 9**: 3 sales, newest 2026-10-19 at $250
+- **PSA 8**: 4 sales, newest 2026-12-14 at $19
+- **PSA 7**: 1 sale, newest 2026-10-15 at $31
 
 ## 2008 Pokémon Japanese Diamond & Pearl Cry From the Mysterious 1st Edition Oddish
 `oddish-japanese-cry-from-mysterious-1st-edition` · checked 2026-12-16 · -

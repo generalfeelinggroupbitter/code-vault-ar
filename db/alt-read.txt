@@ -7291,3 +7291,5 @@ moltres-majestic-dawn-reverse-holo-10 | ONEREAD-DONE | 2026-12-16 | replaced 2 s
 weavile-g-japanese-galactics-conquest-1st-edition-61 | ONEREAD-DONE | 2026-12-16 | replaced 6 sales (last 12 months + Alt's span per grade) with 51 from Alt; pop 25 grades
 piplup-japanese-11th-movie-commemoration-promo-holo-2 | ONEREAD-DONE | 2026-12-16 | replaced 29 sales (last 12 months + Alt's span per grade) with 128 from Alt; pop 26 grades
 spiritomb-japanese-cry-from-mysterious-1st-edition-holo-501 | ONEREAD-DONE | 2026-12-16 | replaced 2 sales (last 12 months + Alt's span per grade) with 47 from Alt; pop 18 grades
+torchic-japanese-galactics-conquest-1st-edition-20 | ONEREAD-DONE | 2026-12-16 | replaced 5 sales (last 12 months + Alt's span per grade) with 27 from Alt; pop 12 grades
+kyogre-japanese-cry-from-mysterious-1st-edition-440 | ONEREAD-DONE | 2026-12-16 | replaced 3 sales (last 12 months + Alt's span per grade) with 17 from Alt; pop 6 grades
