@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 322959 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 323054 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -52415,9 +52415,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 6 sales, newest 2026-10-28 at $1,025
 
 ## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Altaria #12
-`altaria-great-encounters-reverse-holo-12` · checked 2026-12-16 · -
+`altaria-great-encounters-reverse-holo-12` · checked 2026-12-17 · https://alt.xyz/itm/cdce4bd7-cd49-4c27-b4f4-de39a72acc68/sold
 
-- **CGC 10**: 4 sales, newest 2026-10-28 at $191
+- **PSA 10**: 2 sales, newest 2026-09-04 at $2,000
+- **PSA 9**: 5 sales, newest 2026-09-17 at $174
+- **PSA 8**: 2 sales, newest 2026-03-29 at $25
+- **PSA 7**: 2 sales, newest 2026-08-02 at $15
+- **CGC 10**: 16 sales, newest 2026-10-28 at $191
+- **CGC 9.5**: 1 sale, newest 2025-01-14 at $11
+- **CGC 9**: 4 sales, newest 2025-09-04 at $16
+- **CGC 8.5**: 3 sales, newest 2026-07-03 at $12
+- **CGC 8**: 3 sales, newest 2025-10-12 at $14
+- **CGC 7**: 1 sale, newest 2026-04-28 at $12
+- **CGC Pristine 10**: 1 sale, newest 2024-12-22 at $46
 
 ## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Baltoy #60
 `baltoy-great-encounters-reverse-holo-60` · checked 2026-12-16 · -
@@ -55911,12 +55921,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-11-04 at $51
 
 ## 2008 Pokémon Intense Fight In the Destroyed Sky Unlimited Japanese Charmander #90
-`charmander-japanese-intense-fight-in-destroyed-sky-90` · checked 2026-12-16 · -
+`charmander-japanese-intense-fight-in-destroyed-sky-90` · checked 2026-12-17 · https://alt.xyz/itm/091c33cb-e5a3-4313-ad2f-5241f3c732da/sold
 
-- **PSA 9**: 3 sales, newest 2026-11-17 at $270
-- **PSA 8**: 1 sale, newest 2026-10-15 at $125
-- **CGC 10**: 1 sale, newest 2026-11-01 at $232
-- **CGC 9**: 1 sale, newest 2026-11-29 at $72
+- **PSA 10**: 15 sales, newest 2026-09-17 at $1,229
+- **PSA 9**: 14 sales, newest 2026-11-17 at $270
+- **PSA 8**: 14 sales, newest 2026-10-15 at $125
+- **PSA 7**: 6 sales, newest 2026-03-19 at $50
+- **PSA 6**: 1 sale, newest 2025-02-27 at $16
+- **PSA 5**: 3 sales, newest 2024-11-25 at $12
+- **PSA 4**: 1 sale, newest 2021-10-16 at $29
+- **CGC 10**: 3 sales, newest 2026-11-01 at $232
+- **CGC 9**: 2 sales, newest 2026-11-29 at $72
+- **CGC 8.5**: 1 sale, newest 2024-11-09 at $31
+- **CGC 8**: 1 sale, newest 2026-09-14 at $42
+- **BGS 8**: 1 sale, newest 2023-09-17 at $26
+- **CGC Authentic**: 2 sales, newest 2026-09-24 at $500
+- **PSA Authentic**: 1 sale, newest 2021-08-28 at $650
 
 ## 2008 Pokémon Intense Fight In the Destroyed Sky Unlimited Japanese Dusknoir #41
 `dusknoir-japanese-intense-fight-in-destroyed-sky-41` · checked 2026-12-17 · https://alt.xyz/itm/6fe6045b-beb5-4a22-8aaa-1b1ff0a8c037/sold
