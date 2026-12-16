@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 321192 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 321236 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -53737,10 +53737,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-10-05 at $800
 
 ## 2008 Pokémon Diamond and Pearl Majestic Dawn Reverse Foil Holo Chimchar #56
-`chimchar-majestic-dawn-reverse-holo-56` · checked 2026-12-16 · -
+`chimchar-majestic-dawn-reverse-holo-56` · checked 2026-12-16 · https://alt.xyz/itm/b9025d0a-93aa-4cf8-88c8-73b4ccc4f858/sold
 
-- **PSA 8**: 1 sale, newest 2026-10-30 at $450
-- **CGC 9**: 1 sale, newest 2026-10-11 at $65
+- **PSA 10**: 1 sale, newest 2025-09-07 at $540
+- **PSA 9**: 1 sale, newest 2025-04-23 at $16
+- **PSA 8**: 2 sales, newest 2026-10-30 at $450
+- **CGC 10**: 1 sale, newest 2025-10-30 at $143
+- **CGC 9.5**: 2 sales, newest 2024-12-13 at $2
+- **CGC 9**: 6 sales, newest 2026-10-11 at $65
+- **CGC 8.5**: 1 sale, newest 2026-09-27 at $18
 
 ## 2008 Pokémon Diamond and Pearl Majestic Dawn Reverse Foil Umbreon #32
 `umbreon-majestic-dawn-reverse-holo-32` · checked 2026-12-16 · https://alt.xyz/itm/3abeed0b-023d-4c89-8f3c-9700f398c529/sold
@@ -55151,10 +55156,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-07-01 at $178
 
 ## 2008 Pokémon Galactics Conquest Unlimited Japanese Delcatty #76
-`delcatty-japanese-galactics-conquest-76` · checked 2026-12-16 · -
+`delcatty-japanese-galactics-conquest-76` · checked 2026-12-16 · https://alt.xyz/itm/5e8904db-6bab-4a36-a450-5b6554a8b03f/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-25 at $318
-- **CGC 10**: 1 sale, newest 2026-11-08 at $54
+- **PSA 10**: 16 sales, newest 2026-11-25 at $318
+- **PSA 9**: 8 sales, newest 2026-04-05 at $30
+- **PSA 8**: 2 sales, newest 2023-12-08 at $15
+- **CGC 10**: 4 sales, newest 2026-12-06 at $49
+- **CGC 9.5**: 1 sale, newest 2026-12-06 at $25
+- **CGC 9**: 1 sale, newest 2024-09-08 at $44
+- **CGC 8.5**: 2 sales, newest 2025-11-06 at $8
+- **BGS 8.5**: 1 sale, newest 2026-08-15 at $30
+- **CGC Authentic**: 1 sale, newest 2026-11-22 at $8
+- **CGC Pristine 10**: 1 sale, newest 2026-12-06 at $138
 
 ## 2008 Pokémon Galactics Conquest Unlimited Japanese Giratina #51
 `giratina-japanese-galactics-conquest-51` · checked 2026-12-16 · https://alt.xyz/itm/4a8fca9d-ba55-4106-9203-836ded465eef/sold
