@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 322863 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 322936 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -54894,9 +54894,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2025-07-13 at $14
 
 ## 2008 Pokémon Dp Giratina Vs Dialga Deck Kit Giratina Half Deck 1st Edition Japanese Dusknoir #006
-`dusknoir-japanese-giratina-vs-dialga-deck-kit-giratina-half-deck-1st-edition-6` · checked 2026-12-16 · -
+`dusknoir-japanese-giratina-vs-dialga-deck-kit-giratina-half-deck-1st-edition-6` · checked 2026-12-17 · https://alt.xyz/itm/7997386b-5d0d-4521-84a8-0f4748792ee5/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-01 at $300
+- **PSA 10**: 16 sales, newest 2026-10-01 at $300
+- **PSA 9**: 16 sales, newest 2026-10-15 at $30
+- **PSA 8**: 3 sales, newest 2025-10-23 at $27
+- **PSA 7**: 2 sales, newest 2026-04-01 at $30
+- **CGC 10**: 3 sales, newest 2025-12-02 at $8
+- **CGC 9**: 1 sale, newest 2026-12-04 at $17
+- **CGC 7**: 1 sale, newest 2026-10-04 at $16
 
 ## 2008 Pokémon Dp Giratina Vs Dialga Deck Kit Giratina Half Deck 1st Edition Japanese Treecko #001
 `treecko-japanese-giratina-vs-dialga-deck-kit-giratina-half-deck-1st-edition-1` · checked 2026-12-16 · -
@@ -55910,10 +55916,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-11-29 at $72
 
 ## 2008 Pokémon Intense Fight In the Destroyed Sky Unlimited Japanese Dusknoir #41
-`dusknoir-japanese-intense-fight-in-destroyed-sky-41` · checked 2026-12-16 · -
+`dusknoir-japanese-intense-fight-in-destroyed-sky-41` · checked 2026-12-17 · https://alt.xyz/itm/6fe6045b-beb5-4a22-8aaa-1b1ff0a8c037/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-31 at $300
-- **PSA 9**: 1 sale, newest 2026-10-12 at $66
+- **PSA 10**: 16 sales, newest 2026-10-31 at $300
+- **PSA 9**: 9 sales, newest 2026-11-19 at $21
+- **PSA 8**: 3 sales, newest 2026-06-23 at $20
+- **PSA 7**: 1 sale, newest 2025-04-18 at $12
+- **CGC 10**: 3 sales, newest 2025-07-27 at $18
+- **CGC 9**: 1 sale, newest 2025-10-29 at $24
+- **CGC 8.5**: 2 sales, newest 2026-08-16 at $10
+- **CGC Pristine 10**: 1 sale, newest 2025-07-20 at $26
 
 ## 2008 Pokémon Intense Fight In the Destroyed Sky Unlimited Japanese Duskull #39
 `duskull-japanese-intense-fight-in-destroyed-sky-39` · checked 2026-12-16 · https://alt.xyz/itm/23e9b16d-17da-44f3-8cd7-71106d9172b9/sold
