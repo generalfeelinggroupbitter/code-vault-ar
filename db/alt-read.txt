@@ -7123,3 +7123,5 @@ kagemaru-himeno-japanese-11th-movie-commemoration-promo-holo-5 | MACHINE-FAIL | 
 turtwig-japanese-promo-72 | MACHINE-FAIL | 2026-12-16 | no exact match in Alt search; Alt showed: nothing
 gardevoir-lv-x-world-championships-decks-psychic-lock-131 | ONEREAD-DONE | 2026-12-16 | replaced 3 sales (last 12 months + Alt's span per grade) with 18 from Alt; pop 16 grades
 dialga-lv-x-japanese-promo-107 | ONEREAD-DONE | 2026-12-16 | replaced 38 sales (last 12 months + Alt's span per grade) with 83 from Alt; pop 26 grades
+gengar-japanese-stormfront-1st-edition-32 | ONEREAD-DONE | 2026-12-16 | replaced 19 sales (last 12 months + Alt's span per grade) with 72 from Alt; pop 26 grades
+leftovers-great-encounters-reverse-holo-99 | ONEREAD-DONE | 2026-12-16 | replaced 2 sales (last 12 months + Alt's span per grade) with 11 from Alt; pop 9 grades

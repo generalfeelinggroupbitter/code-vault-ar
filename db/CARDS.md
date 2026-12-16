@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 315374 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 315436 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -52241,10 +52241,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-03-07 at $525
 
 ## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Leftovers #99
-`leftovers-great-encounters-reverse-holo-99` · checked 2026-12-16 · -
+`leftovers-great-encounters-reverse-holo-99` · checked 2026-12-16 · https://alt.xyz/itm/faa83e4c-16b8-44b4-97d0-0582d37f8852/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-25 at $1,710
+- **PSA 10**: 3 sales, newest 2026-10-25 at $1,710
 - **PSA 7**: 1 sale, newest 2026-10-29 at $100
+- **CGC 10**: 2 sales, newest 2026-12-06 at $42
+- **CGC 9**: 3 sales, newest 2025-11-13 at $4
+- **CGC 8.5**: 2 sales, newest 2026-04-20 at $25
 
 ## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Lunatone #76
 `lunatone-great-encounters-reverse-holo-76` · checked 2026-12-16 · -
@@ -56021,16 +56024,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-09-02 at $3,500
 
 ## 2008 Pokémon Stormfront Japanese 1st Edition Gengar #32
-`gengar-japanese-stormfront-1st-edition-32` · checked 2026-12-16 · -
+`gengar-japanese-stormfront-1st-edition-32` · checked 2026-12-16 · https://alt.xyz/itm/3be4c912-8fba-4fb7-afcd-653c10ea55ea/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-09 at $1,025
-- **PSA 9**: 2 sales, newest 2026-10-11 at $174
-- **PSA 8**: 1 sale, newest 2026-10-10 at $160
-- **PSA 1**: 4 sales, newest 2026-11-26 at $100
+- **PSA 10**: 14 sales, newest 2026-12-09 at $1,025
+- **PSA 9**: 16 sales, newest 2026-10-11 at $174
+- **PSA 8**: 8 sales, newest 2026-10-10 at $160
+- **PSA 7**: 3 sales, newest 2026-08-12 at $108
+- **PSA 6**: 2 sales, newest 2025-03-22 at $39
+- **PSA 4**: 2 sales, newest 2026-09-09 at $70
+- **PSA 1**: 7 sales, newest 2026-11-26 at $100
+- **CGC 10**: 3 sales, newest 2026-06-21 at $350
 - **CGC 9.5**: 1 sale, newest 2026-11-23 at $103
-- **CGC 8.5**: 1 sale, newest 2026-12-06 at $62
+- **CGC 9**: 4 sales, newest 2026-08-12 at $54
+- **CGC 8.5**: 5 sales, newest 2026-12-06 at $62
 - **CGC 8**: 1 sale, newest 2026-11-13 at $90
+- **BGS 8**: 1 sale, newest 2026-04-28 at $94
 - **CGC 6**: 1 sale, newest 2026-10-14 at $75
+- **CGC Authentic**: 4 sales, newest 2026-01-02 at $15
 
 ## 2008 Pokémon Stormfront Japanese 1st Edition Holo Infernape #60
 `infernape-japanese-stormfront-1st-edition-holo-60` · checked 2026-12-16 · -
