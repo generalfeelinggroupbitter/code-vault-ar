@@ -7297,3 +7297,15 @@ pikachu-volt-tackle-japanese-attack-kids-8-2008-6 | ONEREAD-DONE | 2026-12-16 | 
 raichu-japanese-pikachu-half-deck-5 | ONEREAD-DONE | 2026-12-16 | replaced 3 sales (last 12 months + Alt's span per grade) with 14 from Alt; pop 5 grades
 squirtle-japanese-galactics-conquest-1st-edition-23 | ONEREAD-DONE | 2026-12-16 | replaced 6 sales (last 12 months + Alt's span per grade) with 34 from Alt; pop 16 grades
 infernape-japanese-stormfront-1st-edition-holo-60 | ONEREAD-DONE | 2026-12-16 | replaced 11 sales (last 12 months + Alt's span per grade) with 54 from Alt; pop 23 grades
+gible-japanese-promo-holo-97 | MACHINE-FAIL | 2026-12-16 | no exact match in Alt search; Alt showed: nothing
+dragonite-legends-awakened-2 | MACHINE-FAIL | 2026-12-16 | no exact match in Alt search; Alt showed: nothing
+kingdra-japanese-temple-of-anger-1st-edition | MACHINE-FAIL | 2026-12-16 | no exact match in Alt search; Alt showed: nothing
+blaziken-japanese-galactics-conquest-holo-22 | MACHINE-FAIL | 2026-12-16 | no exact match in Alt search; Alt showed: nothing
+palkia-g-japanese-galactics-conquest-holo-32 | MACHINE-FAIL | 2026-12-16 | no exact match in Alt search; Alt showed: nothing
+deoxys-normal-forme-japanese-temple-of-anger-1st-edition-holo | MACHINE-FAIL | 2026-12-16 | no exact match in Alt search; Alt showed: nothing
+igglybuff-great-encounters-reverse-holo-70 | MACHINE-FAIL | 2026-12-16 | no exact match in Alt search; Alt showed: nothing
+croagunk-japanese-promo-122 | MACHINE-FAIL | 2026-12-16 | no exact match in Alt search; Alt showed: nothing
+delcatty-japanese-galactics-conquest-1st-edition-76 | MACHINE-FAIL | 2026-12-16 | no exact match in Alt search; Alt showed: nothing
+bucks-training-japanese-unnumbered-promo-holo | MACHINE-FAIL | 2026-12-16 | no exact match in Alt search; Alt showed: nothing
+treecko-japanese-giratina-vs-dialga-deck-kit-giratina-half-deck-1st-edition-1 | MACHINE-FAIL | 2026-12-16 | no exact match in Alt search; Alt showed: nothing
+gardevoir-japanese-galactics-conquest-1st-edition-holo-45 | MACHINE-FAIL | 2026-12-16 | no exact match in Alt search; Alt showed: nothing
