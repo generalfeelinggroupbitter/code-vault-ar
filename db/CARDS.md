@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 328690 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 328816 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -60207,14 +60207,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 2 sales, newest 2026-11-11 at $2,225
 
 ## 2009 Pokémon Melee! Scramble Japanese Pikachu #007
-`pikachu-japanese-melee-scramble-7` · checked 2026-12-16 · -
+`pikachu-japanese-melee-scramble-7` · checked 2026-12-17 · https://alt.xyz/itm/1dc04a4d-d7dc-4dcb-84c5-117cc43d844d/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-29 at $786
-- **PSA 9**: 5 sales, newest 2026-12-10 at $3,120
-- **PSA 8**: 1 sale, newest 2026-10-04 at $2,325
-- **PSA 7**: 3 sales, newest 2026-12-03 at $961
-- **PSA 5**: 1 sale, newest 2026-11-14 at $910
-- **PSA 1**: 1 sale, newest 2026-11-11 at $928
+- **PSA 10**: 15 sales, newest 2026-11-08 at $45,600
+- **PSA 9**: 16 sales, newest 2026-12-10 at $3,120
+- **PSA 8**: 5 sales, newest 2026-10-04 at $2,325
+- **PSA 7**: 8 sales, newest 2026-12-03 at $961
+- **PSA 6**: 1 sale, newest 2022-12-25 at $55
+- **PSA 5**: 6 sales, newest 2026-11-14 at $910
+- **PSA 3**: 1 sale, newest 2026-08-28 at $600
+- **PSA 2**: 1 sale, newest 2025-11-22 at $165
+- **PSA 1**: 3 sales, newest 2026-11-11 at $928
+- **CGC 8**: 1 sale, newest 2026-07-12 at $2,375
+- **CGC 7**: 2 sales, newest 2026-01-11 at $600
+- **BGS 10**: 1 sale, newest 2026-09-05 at $39,700
+- **BGS 9.5**: 1 sale, newest 2026-02-28 at $6,061
+- **BGS 9**: 1 sale, newest 2024-08-18 at $348
+- **CGC 6.5**: 1 sale, newest 2024-10-21 at $85
+- **CGC 7.5**: 1 sale, newest 2026-02-11 at $1,199
 
 ## 2009 Pokémon Melee! Scramble Japanese Rattata #015
 `rattata-japanese-melee-scramble-15` · checked 2026-12-16 · -
@@ -61094,21 +61104,31 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 4 sales, newest 2026-11-02 at $301
 
 ## 2009 Pokémon Platinum Rising Rivals Holo Alakazam 4 Lv X #103
-`alakazam-4-lv-x-platinum-rising-rivals-holo-103` · checked 2026-12-16 · -
+`alakazam-4-lv-x-platinum-rising-rivals-holo-103` · checked 2026-12-17 · https://alt.xyz/itm/e4dbe32e-1d4a-4175-a0bd-709d9803443b/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-10 at $55,500
-- **PSA 9**: 6 sales, newest 2026-11-26 at $1,860
-- **PSA 8**: 13 sales, newest 2026-12-07 at $850
-- **PSA 7**: 7 sales, newest 2026-12-04 at $600
-- **PSA 6**: 2 sales, newest 2026-11-28 at $450
-- **PSA 5**: 2 sales, newest 2026-10-07 at $376
-- **PSA 1**: 1 sale, newest 2026-11-16 at $200
-- **CGC 9**: 3 sales, newest 2026-11-20 at $638
+- **PSA 10**: 10 sales, newest 2026-12-10 at $55,500
+- **PSA 9**: 16 sales, newest 2026-11-26 at $1,860
+- **PSA 8**: 16 sales, newest 2026-12-07 at $850
+- **PSA 7**: 16 sales, newest 2026-12-04 at $600
+- **PSA 6**: 16 sales, newest 2026-11-28 at $450
+- **PSA 5**: 5 sales, newest 2026-10-07 at $376
+- **PSA 3**: 2 sales, newest 2026-03-23 at $125
+- **PSA 2**: 1 sale, newest 2026-03-18 at $135
+- **PSA 1**: 2 sales, newest 2026-11-16 at $200
+- **CGC 9**: 5 sales, newest 2026-11-20 at $638
+- **CGC 8.5**: 4 sales, newest 2026-07-01 at $400
+- **CGC 8**: 5 sales, newest 2026-09-11 at $575
 - **CGC 7**: 1 sale, newest 2026-12-06 at $238
-- **BGS 8.5**: 1 sale, newest 2026-09-22 at $935
-- **BGS 8**: 1 sale, newest 2026-09-24 at $522
-- **CGC 5.5**: 2 sales, newest 2026-11-17 at $240
+- **BGS 9**: 3 sales, newest 2025-07-09 at $325
+- **BGS 8.5**: 3 sales, newest 2026-09-22 at $935
+- **BGS 8**: 5 sales, newest 2026-09-24 at $522
+- **BGS 6**: 1 sale, newest 2026-06-21 at $150
+- **CGC 5**: 1 sale, newest 2024-11-25 at $14
+- **CGC 5.5**: 4 sales, newest 2026-11-17 at $240
 - **CGC 6.5**: 1 sale, newest 2026-09-27 at $299
+- **CGC 7.5**: 1 sale, newest 2025-08-17 at $126
+- **PSA 8.5**: 1 sale, newest 2024-05-09 at $100
+- **SGC 7**: 1 sale, newest 2023-09-04 at $44
 
 ## 2009 Pokémon Platinum Rising Rivals Holo Arcanine #1
 `arcanine-platinum-rising-rivals-holo-1` · checked 2026-12-17 · https://alt.xyz/itm/00a601aa-794d-45a2-a15d-b5cb87972f57/sold
