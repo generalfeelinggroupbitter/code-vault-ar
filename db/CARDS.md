@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 318865 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 318943 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -54650,12 +54650,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-12-06 at $51
 
 ## 2008 Pokémon Galactics Conquest 1st Edition Japanese Psyduck #26
-`psyduck-japanese-galactics-conquest-1st-edition-26` · checked 2026-12-16 · -
+`psyduck-japanese-galactics-conquest-1st-edition-26` · checked 2026-12-16 · https://alt.xyz/itm/3417830c-4c8b-48d1-8cf8-dfd44402f31d/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-11 at $514
-- **PSA 9**: 5 sales, newest 2026-11-20 at $140
-- **CGC 10**: 1 sale, newest 2026-10-15 at $187
-- **CGC 9**: 1 sale, newest 2026-11-05 at $74
+- **PSA 10**: 16 sales, newest 2026-12-11 at $514
+- **PSA 9**: 10 sales, newest 2026-11-20 at $140
+- **PSA 8**: 2 sales, newest 2026-12-05 at $36
+- **PSA 7**: 1 sale, newest 2025-03-02 at $22
+- **CGC 10**: 5 sales, newest 2026-10-15 at $187
+- **CGC 9.5**: 3 sales, newest 2026-03-27 at $80
+- **CGC 9**: 4 sales, newest 2026-11-05 at $74
+- **CGC 8.5**: 8 sales, newest 2026-09-30 at $25
+- **CGC Authentic**: 2 sales, newest 2026-02-03 at $9
 
 ## 2008 Pokémon Galactics Conquest 1st Edition Japanese Rampardos #56
 `rampardos-japanese-galactics-conquest-1st-edition-56` · checked 2026-12-16 · -
@@ -54843,13 +54848,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2025-11-28 at $33
 
 ## 2008 Pokémon Galactics Conquest Japanese Holo Drapion Lv X #60
-`drapion-lv-x-japanese-galactics-conquest-holo-60` · checked 2026-12-16 · -
+`drapion-lv-x-japanese-galactics-conquest-holo-60` · checked 2026-12-16 · https://alt.xyz/itm/bb9d910f-0775-4edd-8a2c-99667ea32c97/sold
 
-- **PSA 10**: 1 sale, newest 2026-09-27 at $780
-- **PSA 9**: 2 sales, newest 2026-10-28 at $165
-- **CGC 9.5**: 1 sale, newest 2026-09-25 at $100
-- **CGC 9**: 1 sale, newest 2026-10-07 at $101
-- **CGC 8**: 1 sale, newest 2026-10-07 at $81
+- **PSA 10**: 16 sales, newest 2026-09-27 at $780
+- **PSA 9**: 15 sales, newest 2026-10-28 at $165
+- **PSA 8**: 2 sales, newest 2026-03-19 at $35
+- **PSA 7**: 2 sales, newest 2026-05-24 at $18
+- **PSA 5**: 1 sale, newest 2026-01-04 at $15
+- **CGC 10**: 1 sale, newest 2026-01-18 at $41
+- **CGC 9.5**: 2 sales, newest 2026-09-25 at $100
+- **CGC 9**: 3 sales, newest 2026-10-07 at $101
+- **CGC 8**: 2 sales, newest 2026-10-07 at $81
+- **CGC 7**: 1 sale, newest 2026-12-06 at $31
+- **CGC 6**: 1 sale, newest 2026-05-13 at $3
 
 ## 2008 Pokémon Galactics Conquest Japanese Holo Gardevoir #45
 `gardevoir-japanese-galactics-conquest-holo-45` · checked 2026-12-16 · -
