@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 315314 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 315635 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -50101,16 +50101,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9.5**: 1 sale, newest 2026-12-10 at $65
 
 ## 2008 Pokémon 11th Movie Commemoration Promo Japanese Holo Dialga #8
-`dialga-japanese-11th-movie-commemoration-promo-holo-8` · checked 2026-12-16 · -
+`dialga-japanese-11th-movie-commemoration-promo-holo-8` · checked 2026-12-16 · https://alt.xyz/itm/a2e48416-8169-43c0-b1f3-f7e2816b7f49/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-14 at $250
-- **PSA 9**: 13 sales, newest 2026-12-06 at $71
-- **PSA 8**: 1 sale, newest 2026-11-30 at $56
-- **PSA 7**: 1 sale, newest 2026-11-08 at $50
-- **PSA 5**: 1 sale, newest 2026-10-20 at $60
-- **CGC 10**: 2 sales, newest 2026-11-01 at $126
+- **PSA 9**: 15 sales, newest 2026-12-06 at $107
+- **PSA 8**: 15 sales, newest 2026-11-30 at $56
+- **PSA 7**: 10 sales, newest 2026-11-08 at $50
+- **PSA 6**: 7 sales, newest 2026-08-03 at $51
+- **PSA 5**: 9 sales, newest 2026-12-13 at $34
+- **PSA 4**: 3 sales, newest 2026-04-26 at $21
+- **PSA 3**: 3 sales, newest 2026-12-06 at $16
+- **CGC 10**: 16 sales, newest 2026-11-01 at $126
 - **CGC 9.5**: 1 sale, newest 2026-10-19 at $95
-- **BGS 9.5**: 1 sale, newest 2026-11-01 at $138
+- **CGC 9**: 11 sales, newest 2026-12-06 at $37
+- **CGC 8.5**: 2 sales, newest 2026-01-17 at $16
+- **CGC 8**: 1 sale, newest 2026-05-24 at $32
+- **BGS 10**: 6 sales, newest 2026-02-26 at $170
+- **BGS 9.5**: 5 sales, newest 2026-11-01 at $138
+- **BGS 8**: 1 sale, newest 2026-02-26 at $30
+- **BGS 6**: 1 sale, newest 2026-04-04 at $50
+- **BGS Black Label 10**: 2 sales, newest 2025-10-26 at $813
+- **CGC 4.5**: 1 sale, newest 2026-08-02 at $10
+- **CGC 5.5**: 1 sale, newest 2025-12-16 at $16
+- **CGC 6.5**: 2 sales, newest 2026-08-30 at $28
+- **CGC 7.5**: 2 sales, newest 2026-08-01 at $25
+- **CGC Authentic**: 1 sale, newest 2026-03-29 at $11
+- **CGC Pristine 10**: 15 sales, newest 2026-11-15 at $299
 
 ## 2008 Pokémon 11th Movie Commemoration Promo Japanese Holo Icy Sky's Shaymin #1
 `icy-skys-shaymin-japanese-11th-movie-commemoration-promo-holo-1` · checked 2026-12-16 · -
@@ -50488,10 +50504,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-13 at $118
 
 ## 2008 Pokémon Bonds To the End of Time Unlimited Japanese Snorlax #70
-`snorlax-japanese-bonds-to-end-of-time-70` · checked 2026-12-16 · -
+`snorlax-japanese-bonds-to-end-of-time-70` · checked 2026-12-16 · https://alt.xyz/itm/091798b5-308c-4052-804e-b1eb39500f66/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-06 at $1,708
-- **PSA 9**: 1 sale, newest 2026-09-20 at $312
+- **PSA 10**: 5 sales, newest 2026-12-06 at $1,708
+- **PSA 9**: 9 sales, newest 2026-09-20 at $312
+- **CGC 8**: 1 sale, newest 2025-10-19 at $12
+- **CGC 7**: 1 sale, newest 2025-11-02 at $18
 
 ## 2008 Pokémon Cry From the Mysterious 1st Edition Japanese Mesprit Lv X #NoNum
 `mesprit-lv-x-japanese-cry-from-mysterious-1st-edition` · checked 2026-12-16 · -
@@ -50642,12 +50660,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 2 sales, newest 2026-11-12 at $79
 
 ## 2008 Pokémon Diamond & Pearl Burger King Collection Reverse Holo Chimchar #76
-`chimchar-reverse-holo-76` · checked 2026-12-16 · -
+`chimchar-reverse-holo-76` · checked 2026-12-16 · https://alt.xyz/itm/fbb85ed5-1b34-496f-9291-8ebd45abdcac/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-25 at $1,650
-- **PSA 6**: 1 sale, newest 2026-11-16 at $181
-- **CGC 10**: 1 sale, newest 2026-10-05 at $900
-- **CGC 9.5**: 1 sale, newest 2026-11-26 at $344
+- **PSA 9**: 6 sales, newest 2026-10-25 at $1,650
+- **PSA 8**: 8 sales, newest 2026-09-08 at $190
+- **PSA 7**: 3 sales, newest 2026-10-21 at $74
+- **PSA 6**: 4 sales, newest 2026-11-16 at $181
+- **PSA 5**: 1 sale, newest 2025-03-04 at $7
+- **PSA 4**: 2 sales, newest 2025-10-31 at $15
+- **CGC 10**: 2 sales, newest 2026-10-05 at $900
+- **CGC 9.5**: 2 sales, newest 2026-11-26 at $344
+- **CGC 8.5**: 6 sales, newest 2026-06-09 at $19
+- **CGC 8**: 1 sale, newest 2025-03-12 at $25
+- **CGC 7**: 2 sales, newest 2026-09-16 at $26
+- **CGC 7.5**: 2 sales, newest 2025-11-16 at $13
 
 ## 2008 Pokémon Diamond & Pearl Great Encounters Arbok #33 Reverse Holo
 `arbok-great-encounters-reverse-holo-33` · checked 2026-12-16 · https://alt.xyz/itm/ddba9f9f-09e8-4949-b3f9-79918e0c7512/sold
@@ -52241,10 +52267,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-03-07 at $525
 
 ## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Leftovers #99
-`leftovers-great-encounters-reverse-holo-99` · checked 2026-12-16 · -
+`leftovers-great-encounters-reverse-holo-99` · checked 2026-12-16 · https://alt.xyz/itm/faa83e4c-16b8-44b4-97d0-0582d37f8852/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-25 at $1,710
+- **PSA 10**: 3 sales, newest 2026-10-25 at $1,710
 - **PSA 7**: 1 sale, newest 2026-10-29 at $100
+- **CGC 10**: 2 sales, newest 2026-12-06 at $42
+- **CGC 9**: 3 sales, newest 2025-11-13 at $4
+- **CGC 8.5**: 2 sales, newest 2026-04-20 at $25
 
 ## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Lunatone #76
 `lunatone-great-encounters-reverse-holo-76` · checked 2026-12-16 · -
@@ -53640,16 +53669,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-12-06 at $93
 
 ## 2008 Pokémon Diamond and Pearl Promo Japanese Cry From the Mysterious Temple of Anger Dialga Lv X #107DPP
-`dialga-lv-x-japanese-promo-107` · checked 2026-12-16 · -
+`dialga-lv-x-japanese-promo-107` · checked 2026-12-16 · https://alt.xyz/itm/619cc7e5-5bfd-4230-abcf-d77b55aacdc3/sold
 
-- **PSA 10**: 16 sales, newest 2026-11-30 at $840
-- **PSA 9**: 10 sales, newest 2026-11-29 at $275
-- **PSA 8**: 5 sales, newest 2026-12-05 at $180
-- **PSA 7**: 1 sale, newest 2026-10-15 at $112
-- **PSA 5**: 1 sale, newest 2026-10-08 at $57
-- **CGC 9**: 1 sale, newest 2026-11-19 at $123
-- **CGC 8.5**: 3 sales, newest 2026-12-06 at $84
+- **PSA 10**: 15 sales, newest 2026-11-30 at $840
+- **PSA 9**: 15 sales, newest 2026-11-29 at $275
+- **PSA 8**: 16 sales, newest 2026-12-05 at $180
+- **PSA 7**: 6 sales, newest 2026-10-15 at $112
+- **PSA 6**: 1 sale, newest 2025-01-22 at $31
+- **PSA 5**: 2 sales, newest 2026-10-08 at $57
+- **PSA 1**: 1 sale, newest 2026-06-16 at $126
+- **CGC 10**: 6 sales, newest 2026-03-22 at $203
+- **CGC 9**: 4 sales, newest 2026-11-19 at $123
+- **CGC 8.5**: 4 sales, newest 2026-12-06 at $84
+- **CGC 7**: 2 sales, newest 2026-04-08 at $30
+- **BGS 9**: 1 sale, newest 2023-08-13 at $25
+- **CGC 6**: 1 sale, newest 2026-09-01 at $25
+- **CGC 6.5**: 2 sales, newest 2025-02-23 at $12
 - **CGC 7.5**: 1 sale, newest 2026-11-01 at $52
+- **CGC Authentic**: 4 sales, newest 2026-12-06 at $28
+- **CGC Pristine 10**: 2 sales, newest 2025-10-01 at $191
 
 ## 2008 Pokémon Diamond and Pearl Promo Japanese Holo Empoleon Lv X #078DPP
 `empoleon-lv-x-japanese-promo-holo-78` · checked 2026-12-16 · https://alt.xyz/itm/e8726401-a6d3-4e92-8412-18290a7c0a74/sold
@@ -55979,12 +56017,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 2 sales, newest 2026-12-01 at $90
 
 ## 2008 Pokémon Promo Japanese Secret of the Lakes Holo Torterra Lv X #076DPP
-`torterra-lv-x-japanese-promo-holo-76` · checked 2026-12-16 · -
+`torterra-lv-x-japanese-promo-holo-76` · checked 2026-12-16 · https://alt.xyz/itm/20f9bdc8-3c74-4bd8-8e80-8bb7f0962cc5/sold
 
-- **PSA 10**: 13 sales, newest 2026-12-14 at $560
-- **PSA 9**: 5 sales, newest 2026-10-09 at $239
-- **PSA 8**: 1 sale, newest 2026-12-10 at $76
-- **CGC 10**: 1 sale, newest 2026-09-27 at $195
+- **PSA 10**: 16 sales, newest 2026-12-14 at $560
+- **PSA 9**: 16 sales, newest 2026-12-15 at $225
+- **PSA 8**: 8 sales, newest 2026-12-10 at $76
+- **PSA 7**: 1 sale, newest 2026-04-19 at $45
+- **PSA 6**: 1 sale, newest 2022-08-29 at $45
+- **PSA 5**: 1 sale, newest 2024-06-09 at $13
+- **PSA 4**: 1 sale, newest 2026-01-22 at $21
+- **CGC 10**: 8 sales, newest 2026-09-27 at $195
+- **CGC 9**: 1 sale, newest 2026-05-30 at $60
+- **CGC 8**: 2 sales, newest 2026-04-27 at $50
+- **CGC 3.5**: 1 sale, newest 2024-12-22 at $6
+- **CGC 5**: 1 sale, newest 2026-08-02 at $12
+- **CGC 6**: 1 sale, newest 2026-08-15 at $20
+- **CGC Authentic**: 2 sales, newest 2026-06-28 at $16
+- **CGC Pristine 10**: 1 sale, newest 2026-06-27 at $935
 
 ## 2008 Pokémon Promo World Championship Psychic Lock Jason Klaczynski Jolteon Gold Star #101
 `jolteon-world-championship-psychic-lock-promo-101` · checked 2026-12-16 · https://alt.xyz/itm/652a96e8-edc5-40ab-830a-8860c8169651/sold
@@ -56012,16 +56061,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-09-02 at $3,500
 
 ## 2008 Pokémon Stormfront Japanese 1st Edition Gengar #32
-`gengar-japanese-stormfront-1st-edition-32` · checked 2026-12-16 · -
+`gengar-japanese-stormfront-1st-edition-32` · checked 2026-12-16 · https://alt.xyz/itm/3be4c912-8fba-4fb7-afcd-653c10ea55ea/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-09 at $1,025
-- **PSA 9**: 2 sales, newest 2026-10-11 at $174
-- **PSA 8**: 1 sale, newest 2026-10-10 at $160
-- **PSA 1**: 4 sales, newest 2026-11-26 at $100
+- **PSA 10**: 14 sales, newest 2026-12-09 at $1,025
+- **PSA 9**: 16 sales, newest 2026-10-11 at $174
+- **PSA 8**: 8 sales, newest 2026-10-10 at $160
+- **PSA 7**: 3 sales, newest 2026-08-12 at $108
+- **PSA 6**: 2 sales, newest 2025-03-22 at $39
+- **PSA 4**: 2 sales, newest 2026-09-09 at $70
+- **PSA 1**: 7 sales, newest 2026-11-26 at $100
+- **CGC 10**: 3 sales, newest 2026-06-21 at $350
 - **CGC 9.5**: 1 sale, newest 2026-11-23 at $103
-- **CGC 8.5**: 1 sale, newest 2026-12-06 at $62
+- **CGC 9**: 4 sales, newest 2026-08-12 at $54
+- **CGC 8.5**: 5 sales, newest 2026-12-06 at $62
 - **CGC 8**: 1 sale, newest 2026-11-13 at $90
+- **BGS 8**: 1 sale, newest 2026-04-28 at $94
 - **CGC 6**: 1 sale, newest 2026-10-14 at $75
+- **CGC Authentic**: 4 sales, newest 2026-01-02 at $15
 
 ## 2008 Pokémon Stormfront Japanese 1st Edition Holo Infernape #60
 `infernape-japanese-stormfront-1st-edition-holo-60` · checked 2026-12-16 · -
@@ -56184,10 +56240,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 4 sales, newest 2026-06-21 at $34
 
 ## 2008 Pokémon World Championships Decks Psychic Lock Gardevoir Lv X #131
-`gardevoir-lv-x-world-championships-decks-psychic-lock-131` · checked 2026-12-16 · -
+`gardevoir-lv-x-world-championships-decks-psychic-lock-131` · checked 2026-12-16 · https://alt.xyz/itm/3baeca2a-decc-4340-97e4-9f43c901f9de/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-01 at $1,800
-- **PSA 9**: 2 sales, newest 2026-11-01 at $99
+- **PSA 10**: 6 sales, newest 2026-11-01 at $1,800
+- **PSA 9**: 7 sales, newest 2026-11-01 at $99
+- **PSA 8**: 3 sales, newest 2025-07-28 at $75
+- **PSA 7**: 1 sale, newest 2025-11-15 at $30
+- **PSA 4**: 1 sale, newest 2026-02-22 at $14
 
 ## 2008 Pokémon World Championships Promo Gold Star Empotech Mew #101
 `mew-gold-star-world-championships-promo-101` · checked 2026-12-16 · https://alt.xyz/itm/3fcb180e-e786-43b4-8deb-c7d1337c9443/sold
