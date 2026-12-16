@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 327120 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 327346 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -59152,17 +59152,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-10-09 at $220
 
 ## 2009 Pokémon Diamond and Pearl Black Star Promo Arceus Collector's Tin Holo Arceus Lv X #DP53
-`arceus-lv-x-star-collectors-tin-promo-holo-dp53` · checked 2026-12-16 · -
+`arceus-lv-x-star-collectors-tin-promo-holo-dp53` · checked 2026-12-17 · https://alt.xyz/itm/8c0e8459-275c-4afe-a557-f1867b5b0f6b/sold
 
 - **PSA 10**: 1 sale, newest 2026-10-22 at $180,000
-- **PSA 8**: 6 sales, newest 2026-12-09 at $750
-- **PSA 7**: 5 sales, newest 2026-11-15 at $360
-- **PSA 6**: 4 sales, newest 2026-11-24 at $206
-- **CGC 9**: 3 sales, newest 2026-11-15 at $1,401
-- **CGC 8.5**: 3 sales, newest 2026-12-14 at $500
-- **CGC 8**: 1 sale, newest 2026-10-23 at $599
-- **CGC 7**: 1 sale, newest 2026-11-01 at $312
-- **CGC 7.5**: 2 sales, newest 2026-11-08 at $276
+- **PSA 9**: 13 sales, newest 2026-07-12 at $5,555
+- **PSA 8**: 15 sales, newest 2026-12-09 at $750
+- **PSA 7**: 16 sales, newest 2026-11-15 at $360
+- **PSA 6**: 16 sales, newest 2026-11-24 at $206
+- **PSA 5**: 16 sales, newest 2026-11-08 at $79
+- **PSA 4**: 2 sales, newest 2026-10-05 at $97
+- **PSA 1**: 5 sales, newest 2026-11-18 at $46
+- **CGC 9**: 8 sales, newest 2026-11-15 at $1,401
+- **CGC 8.5**: 15 sales, newest 2026-12-14 at $500
+- **CGC 8**: 15 sales, newest 2026-11-18 at $198
+- **CGC 7**: 4 sales, newest 2026-11-01 at $312
+- **BGS 8**: 1 sale, newest 2025-09-21 at $72
+- **BGS 6**: 1 sale, newest 2026-10-21 at $51
+- **CGC 4.5**: 1 sale, newest 2026-11-29 at $51
+- **CGC 5.5**: 1 sale, newest 2024-12-26 at $11
+- **CGC 6**: 2 sales, newest 2026-09-21 at $90
+- **CGC 6.5**: 4 sales, newest 2026-08-01 at $60
+- **CGC 7.5**: 10 sales, newest 2026-11-08 at $276
+- **CGC Authentic**: 4 sales, newest 2026-11-08 at $20
 
 ## 2009 Pokémon Diamond and Pearl Black Star Promo Arceus Collector's Tins Holo Arceus Lv X #DP56
 `arceus-lv-x-star-collectors-tins-promo-holo-dp56` · checked 2026-12-16 · -
@@ -61240,24 +61251,31 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 3 sales, newest 2025-05-18 at $600
 
 ## 2009 Pokémon Platinum Rising Rivals Holo Surfing Pikachu #114
-`surfing-pikachu-platinum-rising-rivals-holo-114` · checked 2026-12-16 · -
+`surfing-pikachu-platinum-rising-rivals-holo-114` · checked 2026-12-17 · https://alt.xyz/itm/db599a0a-9b98-4eca-a522-5a86934e6e53/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-12 at $198,000
-- **PSA 9**: 6 sales, newest 2026-11-22 at $2,370
-- **PSA 8**: 11 sales, newest 2026-11-19 at $665
-- **PSA 7**: 2 sales, newest 2026-11-25 at $405
-- **PSA 6**: 6 sales, newest 2026-12-13 at $445
-- **PSA 5**: 1 sale, newest 2026-12-12 at $275
-- **PSA 4**: 1 sale, newest 2026-10-13 at $350
-- **PSA 3**: 1 sale, newest 2026-10-03 at $200
+- **PSA 10**: 6 sales, newest 2026-11-12 at $198,000
+- **PSA 9**: 16 sales, newest 2026-11-22 at $2,370
+- **PSA 8**: 16 sales, newest 2026-11-19 at $665
+- **PSA 7**: 13 sales, newest 2026-11-25 at $405
+- **PSA 6**: 16 sales, newest 2026-12-13 at $445
+- **PSA 5**: 9 sales, newest 2026-12-12 at $275
+- **PSA 4**: 4 sales, newest 2026-10-13 at $350
+- **PSA 3**: 3 sales, newest 2026-10-03 at $200
 - **PSA 1**: 2 sales, newest 2026-10-06 at $320
-- **CGC 8.5**: 2 sales, newest 2026-11-20 at $750
-- **CGC 8**: 2 sales, newest 2026-11-30 at $320
+- **CGC 9**: 8 sales, newest 2026-05-16 at $635
+- **CGC 8.5**: 16 sales, newest 2026-11-20 at $750
+- **CGC 8**: 7 sales, newest 2026-11-30 at $320
 - **CGC 7**: 1 sale, newest 2026-11-15 at $209
+- **BGS 9.5**: 4 sales, newest 2026-04-07 at $2,750
+- **BGS 9**: 3 sales, newest 2026-04-07 at $675
 - **BGS 8.5**: 1 sale, newest 2026-12-13 at $415
-- **BGS 8**: 1 sale, newest 2026-10-11 at $425
+- **BGS 8**: 5 sales, newest 2026-10-11 at $425
 - **BGS 7**: 1 sale, newest 2026-11-14 at $500
-- **CGC 7.5**: 2 sales, newest 2026-12-02 at $375
+- **BGS 7.5**: 1 sale, newest 2024-05-19 at $46
+- **CGC 5.5**: 1 sale, newest 2026-09-06 at $106
+- **CGC 7.5**: 6 sales, newest 2026-12-02 at $375
+- **CGC Authentic**: 1 sale, newest 2025-06-15 at $72
+- **PSA 8.5**: 4 sales, newest 2024-06-15 at $145
 
 ## 2009 Pokémon Platinum Rising Rivals Holo Wash Rotom #RT5
 `wash-rotom-platinum-rising-rivals-holo-rt5` · checked 2026-12-16 · -

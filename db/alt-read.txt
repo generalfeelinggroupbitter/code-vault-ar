@@ -7519,3 +7519,5 @@ infernape-4-lv-x-platinum-rising-rivals-holo-108 | ONEREAD-DONE | 2026-12-17 | r
 pikachu-platinum-rising-rivals-holo-112 | ONEREAD-DONE | 2026-12-17 | replaced 40 sales (last 12 months + Alt's span per grade) with 159 from Alt; pop 37 grades
 charizard-g-lv-x-star-promo-holo-dp45 | ONEREAD-DONE | 2026-12-17 | replaced 113 sales (last 12 months + Alt's span per grade) with 296 from Alt; pop 53 grades
 snorlax-lv-x-platinum-rising-rivals-holo-111 | ONEREAD-DONE | 2026-12-17 | replaced 73 sales (last 12 months + Alt's span per grade) with 177 from Alt; pop 41 grades
+surfing-pikachu-platinum-rising-rivals-holo-114 | ONEREAD-DONE | 2026-12-17 | replaced 42 sales (last 12 months + Alt's span per grade) with 144 from Alt; pop 35 grades
+arceus-lv-x-star-collectors-tin-promo-holo-dp53 | ONEREAD-DONE | 2026-12-17 | replaced 26 sales (last 12 months + Alt's span per grade) with 150 from Alt; pop 32 grades
