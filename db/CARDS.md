@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 314337 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 314440 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -50069,13 +50069,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 4 sales, newest 2026-11-25 at $71
 
 ## 2008 Intense Fight In the Destroyed Sky Japanese Holo Machamp Lv X #52
-`machamp-lv-x-japanese-intense-fight-in-destroyed-sky-holo-52` · checked 2026-12-16 · -
+`machamp-lv-x-japanese-intense-fight-in-destroyed-sky-holo-52` · checked 2026-12-16 · https://alt.xyz/itm/2dc595ef-6b70-4492-b292-2e125511b1d6/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-29 at $1,201
-- **PSA 9**: 2 sales, newest 2026-11-21 at $265
-- **PSA 7**: 4 sales, newest 2026-11-11 at $90
-- **CGC 10**: 1 sale, newest 2026-11-08 at $262
+- **PSA 10**: 14 sales, newest 2026-11-29 at $1,201
+- **PSA 9**: 15 sales, newest 2026-11-21 at $265
+- **PSA 8**: 3 sales, newest 2026-03-20 at $40
+- **PSA 7**: 7 sales, newest 2026-11-11 at $90
+- **PSA 6**: 1 sale, newest 2023-10-21 at $17
+- **PSA 5**: 1 sale, newest 2026-11-09 at $43
+- **CGC 10**: 4 sales, newest 2026-11-08 at $262
 - **CGC 8**: 1 sale, newest 2026-10-02 at $69
+- **CGC Pristine 10**: 2 sales, newest 2026-11-08 at $620
 
 ## 2008 Legends Awakened English C. Holo Diamond and Pearl Collection Cynthia's Feelings #131
 `cynthias-feelings-legends-awakened-holo-131` · checked 2026-12-16 · -
@@ -50394,19 +50398,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-24 at $140
 
 ## 2008 Pokémon Bonds To the End of Time Japanese 1st Edition Pikachu #88
-`pikachu-japanese-bonds-to-end-of-time-1st-edition-88` · checked 2026-12-16 · -
+`pikachu-japanese-bonds-to-end-of-time-1st-edition-88` · checked 2026-12-16 · https://alt.xyz/itm/60d1d5b6-0b1e-40e8-8152-69a29bfd09ac/sold
 
-- **PSA 9**: 1 sale, newest 2026-12-11 at $1,483
-- **PSA 8**: 9 sales, newest 2026-11-05 at $1,250
-- **PSA 7**: 4 sales, newest 2026-10-28 at $650
-- **PSA 6**: 4 sales, newest 2026-11-29 at $290
-- **PSA 1**: 1 sale, newest 2026-10-28 at $255
-- **CGC 8.5**: 1 sale, newest 2026-09-21 at $299
-- **CGC 8**: 2 sales, newest 2026-11-22 at $104
-- **CGC 7**: 1 sale, newest 2026-11-29 at $70
+- **PSA 10**: 6 sales, newest 2026-03-29 at $33,600
+- **PSA 9**: 16 sales, newest 2026-12-11 at $1,483
+- **PSA 8**: 15 sales, newest 2026-11-05 at $1,250
+- **PSA 7**: 16 sales, newest 2026-10-28 at $650
+- **PSA 6**: 9 sales, newest 2026-11-29 at $290
+- **PSA 5**: 2 sales, newest 2025-10-19 at $30
+- **PSA 2**: 1 sale, newest 2026-08-06 at $165
+- **PSA 1**: 2 sales, newest 2026-10-28 at $255
+- **CGC 10**: 1 sale, newest 2026-07-11 at $1,525
+- **CGC 8.5**: 2 sales, newest 2026-09-21 at $299
+- **CGC 8**: 3 sales, newest 2026-11-22 at $104
+- **CGC 7**: 4 sales, newest 2026-11-29 at $70
 - **BGS 7.5**: 1 sale, newest 2026-10-15 at $211
-- **CGC 6.5**: 1 sale, newest 2026-10-29 at $169
-- **CGC 7.5**: 1 sale, newest 2026-11-05 at $399
+- **CGC 3.5**: 1 sale, newest 2025-07-20 at $13
+- **CGC 6.5**: 2 sales, newest 2026-10-29 at $169
+- **CGC 7.5**: 2 sales, newest 2026-11-05 at $399
+- **CGC Authentic**: 3 sales, newest 2026-05-31 at $154
+- **PSA Authentic**: 7 sales, newest 2026-11-01 at $812
 
 ## 2008 Pokémon Bonds To the End of Time Japanese 1st Edition Raichu #27
 `raichu-japanese-bonds-to-end-of-time-1st-edition-27` · checked 2026-12-16 · -

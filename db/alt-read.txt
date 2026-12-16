@@ -7086,3 +7086,5 @@ palkia-g-lv-x-japanese-galactics-conquest-1st-edition-holo-33 | ONEREAD-DONE | 2
 duskull-japanese-intense-fight-in-destroyed-sky-1st-edition-holo-39 | ONEREAD-DONE | 2026-12-16 | replaced 11 sales (last 12 months + Alt's span per grade) with 52 from Alt; pop 16 grades
 pichu-stormfront-09-burger-king-collection-reverse-holo-9 | ONEREAD-DONE | 2026-12-16 | replaced 18 sales (last 12 months + Alt's span per grade) with 80 from Alt; pop 30 grades
 torchic-great-encounters-reverse-holo-89 | ONEREAD-DONE | 2026-12-16 | replaced 6 sales (last 12 months + Alt's span per grade) with 28 from Alt; pop 18 grades
+machamp-lv-x-japanese-intense-fight-in-destroyed-sky-holo-52 | ONEREAD-DONE | 2026-12-16 | replaced 12 sales (last 12 months + Alt's span per grade) with 48 from Alt; pop 18 grades
+pikachu-japanese-bonds-to-end-of-time-1st-edition-88 | ONEREAD-DONE | 2026-12-16 | replaced 26 sales (last 12 months + Alt's span per grade) with 93 from Alt; pop 23 grades
