@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 323459 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 323519 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -53027,10 +53027,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 6 sales, newest 2026-10-11 at $1,530
 
 ## 2008 Pokémon Diamond and Pearl Japanese Promo Holo Battle Road Spring Qualifier Dusknoir #094DPP
-`dusknoir-japanese-promo-holo-94` · checked 2026-12-16 · -
+`dusknoir-japanese-promo-holo-94` · checked 2026-12-17 · https://alt.xyz/itm/47e4a169-00aa-48ed-9aeb-f024aee05094/sold
 
-- **PSA 10**: 10 sales, newest 2026-11-19 at $205
-- **PSA 9**: 1 sale, newest 2026-10-07 at $57
+- **PSA 10**: 16 sales, newest 2026-11-19 at $205
+- **PSA 9**: 13 sales, newest 2026-10-07 at $57
+- **PSA 8**: 5 sales, newest 2024-02-09 at $10
+- **PSA 7**: 1 sale, newest 2023-01-29 at $10
+- **PSA 5**: 1 sale, newest 2025-06-24 at $8
+- **CGC 10**: 6 sales, newest 2026-11-09 at $45
+- **CGC 9.5**: 2 sales, newest 2026-10-25 at $36
+- **CGC 9**: 3 sales, newest 2026-11-01 at $37
+- **CGC 8.5**: 1 sale, newest 2024-10-21 at $15
+- **CGC Pristine 10**: 2 sales, newest 2025-10-19 at $31
 
 ## 2008 Pokémon Diamond and Pearl Japanese Promos 10th Anniversary Commemorative Card Nagoya Pikachu #101DPP
 `pikachu-japanese-promo-101` · checked 2026-12-16 · https://alt.xyz/itm/5005656a-95e3-4959-aa42-11a8ed9e7bd5/sold
@@ -54356,10 +54364,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-07-01 at $1,050
 
 ## 2008 Pokémon Diamond and Pearl Promo Japanese Meiji Chocolate March Probopass #090DPP
-`probopass-japanese-promo-90` · checked 2026-12-16 · -
+`probopass-japanese-promo-90` · checked 2026-12-17 · https://alt.xyz/itm/8b570d1d-394f-4fc3-a488-892d66886b82/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-03 at $264
-- **PSA 9**: 2 sales, newest 2026-10-01 at $58
+- **PSA 10**: 7 sales, newest 2026-12-03 at $264
+- **PSA 9**: 4 sales, newest 2026-10-01 at $58
+- **PSA 8**: 2 sales, newest 2026-09-03 at $17
+- **PSA 4**: 1 sale, newest 2026-07-07 at $8
+- **CGC 7.5**: 1 sale, newest 2026-11-15 at $11
+- **CGC Authentic**: 9 sales, newest 2026-04-19 at $25
 
 ## 2008 Pokémon Diamond and Pearl Promo Japanese Spring Battle Road Holo Pikachu #095
 `pikachu-japanese-promo-holo-95` · checked 2026-12-16 · https://alt.xyz/itm/25ca7618-556c-406e-a28f-939374dd3b9d/sold

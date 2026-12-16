@@ -7384,3 +7384,5 @@ lucario-japanese-heatran-half-deck-1st-edition | ONEREAD-DONE | 2026-12-17 | rep
 dragonair-legends-awakened-reverse-holo-52 | ONEREAD-DONE | 2026-12-17 | replaced 5 sales (last 12 months + Alt's span per grade) with 22 from Alt; pop 20 grades
 swinub-legends-awakened-reverse-holo-123 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 19 from Alt; pop 11 grades
 cradily-legends-awakened-reverse-holo-21 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 30 from Alt; pop 17 grades
+dusknoir-japanese-promo-holo-94 | ONEREAD-DONE | 2026-12-17 | replaced 11 sales (last 12 months + Alt's span per grade) with 50 from Alt; pop 21 grades
+probopass-japanese-promo-90 | ONEREAD-DONE | 2026-12-17 | replaced 3 sales (last 12 months + Alt's span per grade) with 24 from Alt; pop 12 grades
