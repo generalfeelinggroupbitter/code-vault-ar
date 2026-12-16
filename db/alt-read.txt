@@ -7096,3 +7096,5 @@ dialga-g-lv-x-japanese-galactics-conquest-1st-edition-holo-66 | ONEREAD-DONE | 2
 kingler-great-encounters-reverse-holo-20 | ONEREAD-DONE | 2026-12-16 | replaced 2 sales (last 12 months + Alt's span per grade) with 53 from Alt; pop 15 grades
 leafeon-majestic-dawn-holo-24 | ONEREAD-DONE | 2026-12-16 | replaced 12 sales (last 12 months + Alt's span per grade) with 69 from Alt; pop 11 grades
 turtwig-japanese-half-deck-1 | ONEREAD-DONE | 2026-12-16 | replaced 6 sales (last 12 months + Alt's span per grade) with 32 from Alt; pop 7 grades
+pelipper-great-encounters-reverse-holo-48 | ONEREAD-DONE | 2026-12-16 | replaced 3 sales (last 12 months + Alt's span per grade) with 58 from Alt; pop 15 grades
+chimchar-japanese-half-deck-3 | ONEREAD-DONE | 2026-12-16 | replaced 2 sales (last 12 months + Alt's span per grade) with 29 from Alt; pop 7 grades

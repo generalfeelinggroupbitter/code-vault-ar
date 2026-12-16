@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 314745 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 314827 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -52322,11 +52322,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1**: 2 sales, newest 2026-12-15 at $41
 
 ## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Pelipper #48
-`pelipper-great-encounters-reverse-holo-48` · checked 2026-12-16 · -
+`pelipper-great-encounters-reverse-holo-48` · checked 2026-12-16 · https://alt.xyz/itm/026d6912-de5f-422c-9214-f66335ffeff4/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-25 at $2,040
-- **PSA 9**: 1 sale, newest 2026-10-29 at $183
-- **CGC 10**: 1 sale, newest 2026-12-13 at $96
+- **PSA 10**: 5 sales, newest 2026-10-25 at $2,040
+- **PSA 9**: 5 sales, newest 2026-10-29 at $183
+- **PSA 6**: 1 sale, newest 2023-09-24 at $6
+- **CGC 10**: 16 sales, newest 2025-09-08 at $32
+- **CGC 9.5**: 7 sales, newest 2026-07-19 at $25
+- **CGC 9**: 5 sales, newest 2025-08-04 at $12
+- **CGC 8**: 2 sales, newest 2025-03-07 at $8
+- **CGC 7.5**: 1 sale, newest 2026-12-06 at $11
+- **CGC Authentic**: 5 sales, newest 2025-08-10 at $6
+- **CGC Pristine 10**: 11 sales, newest 2026-10-05 at $500
 
 ## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Porygon #81
 `porygon-great-encounters-reverse-holo-81` · checked 2026-12-16 · -
@@ -54884,10 +54891,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1**: 1 sale, newest 2026-09-27 at $100
 
 ## 2008 Pokémon Japanese Chimchar Half Deck Chimchar #3
-`chimchar-japanese-half-deck-3` · checked 2026-12-16 · -
+`chimchar-japanese-half-deck-3` · checked 2026-12-16 · https://alt.xyz/itm/a69f6f79-545d-482a-a2f1-5cd9774f0e11/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-01 at $2,025
-- **PSA 9**: 1 sale, newest 2026-10-31 at $200
+- **PSA 10**: 15 sales, newest 2026-12-01 at $2,025
+- **PSA 9**: 9 sales, newest 2026-10-31 at $200
+- **PSA 8**: 4 sales, newest 2026-07-02 at $36
+- **PSA 7**: 1 sale, newest 2026-09-11 at $37
 
 ## 2008 Pokémon Japanese Chimchar Half Deck Magikarp #4
 `magikarp-japanese-chimchar-half-deck-4` · checked 2026-12-16 · -
