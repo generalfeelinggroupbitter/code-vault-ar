@@ -7155,3 +7155,5 @@ regigigas-lv-x-japanese-intense-fight-in-destroyed-sky-1st-edition-holo-80 | ONE
 articuno-majestic-dawn-reverse-holo-1 | ONEREAD-DONE | 2026-12-16 | replaced 3 sales (last 12 months + Alt's span per grade) with 30 from Alt; pop 22 grades
 mesprit-lv-x-japanese-cry-from-mysterious-holo | ONEREAD-DONE | 2026-12-16 | replaced 4 sales (last 12 months + Alt's span per grade) with 43 from Alt; pop 18 grades
 gengar-japanese-intense-fight-in-destroyed-sky-32 | ONEREAD-DONE | 2026-12-16 | replaced 13 sales (last 12 months + Alt's span per grade) with 54 from Alt; pop 22 grades
+dusknoir-lv-x-japanese-intense-fight-in-destroyed-sky-1st-edition-holo-42 | ONEREAD-DONE | 2026-12-16 | replaced 11 sales (last 12 months + Alt's span per grade) with 45 from Alt; pop 21 grades
+charmander-stormfront-holo-101 | ONEREAD-DONE | 2026-12-16 | replaced 31 sales (last 12 months + Alt's span per grade) with 149 from Alt; pop 37 grades

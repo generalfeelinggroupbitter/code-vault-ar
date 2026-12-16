@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 316901 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 317053 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -53905,16 +53905,36 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 2 sales, newest 2026-09-29 at $174
 
 ## 2008 Pokémon Diamond and Pearl Stormfront Holo Charmander #101
-`charmander-stormfront-holo-101` · checked 2026-12-16 · -
+`charmander-stormfront-holo-101` · checked 2026-12-16 · https://alt.xyz/itm/ad8ffca8-9535-478c-bad2-fbf3275eb933/sold
 
-- **PSA 9**: 3 sales, newest 2026-11-22 at $432
-- **PSA 8**: 9 sales, newest 2026-11-01 at $376
-- **PSA 7**: 11 sales, newest 2026-12-02 at $192
-- **PSA 6**: 2 sales, newest 2026-11-04 at $103
-- **PSA 1**: 1 sale, newest 2026-11-11 at $119
-- **CGC 9**: 1 sale, newest 2026-11-19 at $139
-- **CGC 8**: 1 sale, newest 2026-10-06 at $245
-- **BGS 9**: 3 sales, newest 2026-11-19 at $288
+- **PSA 10**: 13 sales, newest 2025-07-13 at $2,700
+- **PSA 9**: 16 sales, newest 2026-11-22 at $432
+- **PSA 8**: 16 sales, newest 2026-11-01 at $376
+- **PSA 7**: 16 sales, newest 2026-12-02 at $192
+- **PSA 6**: 16 sales, newest 2026-11-04 at $103
+- **PSA 5**: 9 sales, newest 2026-09-17 at $69
+- **PSA 4**: 4 sales, newest 2026-03-01 at $70
+- **PSA 3**: 1 sale, newest 2026-04-20 at $32
+- **PSA 1**: 4 sales, newest 2026-11-11 at $119
+- **CGC 10**: 2 sales, newest 2024-09-04 at $689
+- **CGC 9.5**: 1 sale, newest 2025-02-09 at $99
+- **CGC 9**: 6 sales, newest 2026-11-19 at $139
+- **CGC 8.5**: 8 sales, newest 2026-09-13 at $180
+- **CGC 8**: 6 sales, newest 2026-10-06 at $245
+- **CGC 7**: 2 sales, newest 2026-07-08 at $127
+- **BGS 9.5**: 1 sale, newest 2023-05-21 at $500
+- **BGS 9**: 5 sales, newest 2026-11-19 at $288
+- **BGS 8.5**: 7 sales, newest 2026-07-19 at $162
+- **CGC 4.5**: 1 sale, newest 2026-04-22 at $106
+- **CGC 5**: 1 sale, newest 2024-10-04 at $38
+- **CGC 5.5**: 1 sale, newest 2026-02-22 at $79
+- **CGC 6**: 2 sales, newest 2025-02-24 at $34
+- **CGC 6.5**: 1 sale, newest 2026-09-13 at $88
+- **CGC 7.5**: 6 sales, newest 2026-03-03 at $135
+- **CGC Authentic**: 1 sale, newest 2026-04-26 at $89
+- **PSA 7.5**: 1 sale, newest 2021-06-11 at $101
+- **SGC 7**: 1 sale, newest 2024-08-14 at $32
+- **SGC 8**: 1 sale, newest 2023-06-07 at $45
 
 ## 2008 Pokémon Diamond and Pearl Stormfront Holo Charmeleon #102
 `charmeleon-stormfront-holo-102` · checked 2026-12-16 · https://alt.xyz/itm/e487a565-8825-44a6-a99e-90659f83b412/sold
@@ -54933,10 +54953,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7.5**: 1 sale, newest 2021-04-07 at $122
 
 ## 2008 Pokémon Intense Fight In the Destroyed Sky Japanese 1st Edition Holo Dusknoir Lv X #42
-`dusknoir-lv-x-japanese-intense-fight-in-destroyed-sky-1st-edition-holo-42` · checked 2026-12-16 · -
+`dusknoir-lv-x-japanese-intense-fight-in-destroyed-sky-1st-edition-holo-42` · checked 2026-12-16 · https://alt.xyz/itm/a9f387c0-00d3-4043-b0b9-6b1482ffc91f/sold
 
-- **PSA 10**: 9 sales, newest 2026-12-10 at $679
-- **PSA 9**: 2 sales, newest 2026-11-02 at $400
+- **PSA 10**: 16 sales, newest 2026-12-10 at $679
+- **PSA 9**: 15 sales, newest 2026-11-02 at $400
+- **PSA 8**: 3 sales, newest 2024-10-20 at $35
+- **PSA 7**: 2 sales, newest 2026-04-08 at $23
+- **PSA 5**: 1 sale, newest 2025-03-30 at $11
+- **PSA 4**: 1 sale, newest 2024-06-09 at $13
+- **CGC 10**: 1 sale, newest 2025-08-24 at $70
+- **CGC 9**: 1 sale, newest 2025-08-24 at $26
+- **CGC 8**: 1 sale, newest 2026-01-17 at $12
+- **CGC 4**: 1 sale, newest 2026-08-02 at $10
+- **CGC Pristine 10**: 3 sales, newest 2026-10-09 at $750
 
 ## 2008 Pokémon Intense Fight In the Destroyed Sky Japanese 1st Edition Holo Regigigas #79
 `regigigas-japanese-intense-fight-in-destroyed-sky-1st-edition-holo-79` · checked 2026-12-16 · -
