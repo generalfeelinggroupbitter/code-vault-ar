@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 315245 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 315314 verified sales. Updated 2026-12-16. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -50470,10 +50470,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 3 sales, newest 2026-12-14 at $102
 
 ## 2008 Pokémon Bonds To the End of Time Unlimited Japanese Hippowdon Lv X #56
-`hippowdon-lv-x-japanese-bonds-to-end-of-time-56` · checked 2026-12-16 · -
+`hippowdon-lv-x-japanese-bonds-to-end-of-time-56` · checked 2026-12-16 · https://alt.xyz/itm/a8a76e49-af96-4692-9ba5-ea92aed13b3e/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-25 at $1,920
-- **PSA 9**: 2 sales, newest 2026-12-13 at $105
+- **PSA 10**: 6 sales, newest 2026-10-25 at $1,920
+- **PSA 9**: 9 sales, newest 2026-12-13 at $105
+- **CGC 8**: 1 sale, newest 2024-07-29 at $16
 
 ## 2008 Pokémon Bonds To the End of Time Unlimited Japanese Munchlax #69
 `munchlax-japanese-bonds-to-end-of-time-69` · checked 2026-12-16 · -
@@ -54212,16 +54213,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-10-30 at $288
 
 ## 2008 Pokémon Galactic's Conquest Japanese 1st Edition Holo Giratina #51
-`giratina-japanese-galactics-conquest-1st-edition-holo-51` · checked 2026-12-16 · -
+`giratina-japanese-galactics-conquest-1st-edition-holo-51` · checked 2026-12-16 · https://alt.xyz/itm/b17b5537-a6ba-4e0f-a220-e20acd46dbe0/sold
 
-- **PSA 10**: 16 sales, newest 2026-11-29 at $835
-- **PSA 9**: 9 sales, newest 2026-12-11 at $398
-- **PSA 8**: 3 sales, newest 2026-12-07 at $175
-- **PSA 7**: 2 sales, newest 2026-12-06 at $92
-- **PSA 6**: 2 sales, newest 2026-11-08 at $62
-- **CGC 9**: 3 sales, newest 2026-11-22 at $114
-- **CGC 8**: 2 sales, newest 2026-12-12 at $150
-- **BGS 9**: 1 sale, newest 2026-10-06 at $200
+- **PSA 10**: 14 sales, newest 2026-11-29 at $885
+- **PSA 9**: 15 sales, newest 2026-12-11 at $398
+- **PSA 8**: 13 sales, newest 2026-12-07 at $175
+- **PSA 7**: 8 sales, newest 2026-12-06 at $92
+- **PSA 6**: 6 sales, newest 2026-11-15 at $43
+- **PSA 5**: 2 sales, newest 2026-12-15 at $41
+- **PSA 4**: 1 sale, newest 2026-07-15 at $60
+- **CGC 10**: 1 sale, newest 2025-05-18 at $118
+- **CGC 9.5**: 1 sale, newest 2025-11-01 at $183
+- **CGC 9**: 6 sales, newest 2026-12-15 at $210
+- **CGC 8.5**: 3 sales, newest 2025-12-31 at $51
+- **CGC 8**: 3 sales, newest 2026-12-12 at $150
+- **CGC 7**: 1 sale, newest 2026-08-30 at $70
+- **BGS 9.5**: 3 sales, newest 2026-09-15 at $1,073
+- **BGS 9**: 2 sales, newest 2026-10-06 at $200
+- **CGC 3**: 2 sales, newest 2026-09-26 at $25
+- **CGC 3.5**: 3 sales, newest 2025-07-07 at $13
+- **CGC 4.5**: 2 sales, newest 2026-09-26 at $30
+- **CGC 5.5**: 2 sales, newest 2026-03-06 at $44
+- **CGC 7.5**: 2 sales, newest 2024-10-06 at $23
+- **CGC Pristine 10**: 4 sales, newest 2026-12-14 at $899
 
 ## 2008 Pokémon Galactic's Conquest Japanese 1st Edition Manectric #38
 `manectric-japanese-galactics-conquest-1st-edition-38` · checked 2026-12-16 · -
