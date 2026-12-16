@@ -7507,3 +7507,11 @@ sceptile-stormfront-reverse-holo-10 | ONEREAD-DONE | 2026-12-17 | replaced 3 sal
 jirachi-japanese-temple-of-anger-1st-edition-443 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 17 from Alt; pop 15 grades
 groudon-japanese-cry-from-mysterious-1st-edition | ONEREAD-DONE | 2026-12-17 | replaced 1 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 4 grades
 espeon-legend-promo-holo-53 | ONEREAD-DONE | 2026-12-17 | replaced 5 sales (last 12 months + Alt's span per grade) with 26 from Alt; pop 15 grades
+electabuzz-japanese-galactics-conquest-holo-95 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
+lumineon-stormfront-holo-4 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
+chinchou-legends-awakened-reverse-holo-87 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
+flareon-japanese-bonds-to-end-of-time-1st-edition-11 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
+gyarados-g-japanese-galactics-conquest-1st-edition-28 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
+rapidash-4-japanese-infernape-half-deck-1st-edition-1 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
+magnezone-japanese-giratina-vs-dialga-1st-edition-3 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
+cherubi-stormfront-reverse-holo-56 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
