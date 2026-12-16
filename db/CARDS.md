@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 331537 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 331615 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -58892,12 +58892,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 2 sales, newest 2026-10-04 at $1,018
 
 ## 2009 Pokémon Beat of the Frontier Japanese Holo Rayquaza C Lv X #79
-`rayquaza-c-lv-x-japanese-beat-of-frontier-holo-79` · checked 2026-12-16 · -
+`rayquaza-c-lv-x-japanese-beat-of-frontier-holo-79` · checked 2026-12-17 · https://alt.xyz/itm/8f440e9d-cee4-4a2b-9f31-6a1358249e11/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-26 at $8,100
-- **PSA 9**: 1 sale, newest 2026-11-29 at $1,369
+- **PSA 10**: 13 sales, newest 2026-11-26 at $8,100
+- **PSA 9**: 7 sales, newest 2026-11-29 at $1,369
+- **PSA 8**: 3 sales, newest 2025-09-24 at $455
+- **PSA 7**: 1 sale, newest 2023-06-04 at $32
+- **PSA 5**: 1 sale, newest 2023-12-24 at $14
 - **PSA 1**: 1 sale, newest 2026-10-18 at $402
+- **CGC 9.5**: 1 sale, newest 2024-06-06 at $122
 - **CGC 8.5**: 1 sale, newest 2026-10-04 at $415
+- **BGS 9**: 2 sales, newest 2025-11-16 at $183
 
 ## 2009 Pokémon Beat of the Frontier Release Promo Japanese Holo Battle Tower #019
 `battle-tower-japanese-beat-of-frontier-release-promo-holo-19` · checked 2026-12-16 · -
@@ -62134,10 +62139,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 2 sales, newest 2026-11-25 at $26
 
 ## 2009 Pokémon Platinum Supreme Victors Holo Staraptor Fb #11
-`staraptor-fb-platinum-supreme-victors-holo-11` · checked 2026-12-16 · -
+`staraptor-fb-platinum-supreme-victors-holo-11` · checked 2026-12-17 · https://alt.xyz/itm/8203f255-3709-47a5-82f6-1093d3c14ca9/sold
 
-- **PSA 10**: 1 sale, newest 2026-09-20 at $13,800
-- **PSA 9**: 1 sale, newest 2026-12-02 at $340
+- **PSA 10**: 7 sales, newest 2026-09-20 at $13,800
+- **PSA 9**: 16 sales, newest 2026-12-15 at $595
+- **PSA 8**: 11 sales, newest 2026-12-02 at $56
+- **PSA 7**: 7 sales, newest 2026-11-09 at $70
+- **PSA 6**: 1 sale, newest 2025-11-16 at $16
+- **CGC 10**: 2 sales, newest 2026-08-31 at $499
+- **CGC 9**: 4 sales, newest 2026-05-02 at $30
+- **CGC 8.5**: 2 sales, newest 2026-11-08 at $42
+- **CGC 8**: 3 sales, newest 2026-09-20 at $11
+- **CGC 5.5**: 1 sale, newest 2025-02-02 at $6
+- **CGC 7.5**: 1 sale, newest 2026-09-13 at $19
 
 ## 2009 Pokémon Platinum Supreme Victors Holo Staraptor Fb Lv X #147
 `staraptor-fb-lv-x-platinum-supreme-victors-holo-147` · checked 2026-12-16 · -

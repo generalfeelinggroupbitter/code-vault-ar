@@ -7580,3 +7580,5 @@ mewtwo-lv-x-legends-awakened-promo-144 | ONEREAD-DONE | 2026-12-17 | replaced 3 
 tangrowth-lv-x-platinum-arceus-holo-99 | ONEREAD-DONE | 2026-12-17 | replaced 16 sales (last 12 months + Alt's span per grade) with 148 from Alt; pop 30 grades
 electivire-fb-lv-x-platinum-supreme-victors-holo-144 | ONEREAD-DONE | 2026-12-17 | replaced 21 sales (last 12 months + Alt's span per grade) with 142 from Alt; pop 36 grades
 honchkrow-g-platinum-reverse-holo-77 | ONEREAD-DONE | 2026-12-17 | replaced 3 sales (last 12 months + Alt's span per grade) with 11 from Alt; pop 11 grades
+staraptor-fb-platinum-supreme-victors-holo-11 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 55 from Alt; pop 19 grades
+rayquaza-c-lv-x-japanese-beat-of-frontier-holo-79 | ONEREAD-DONE | 2026-12-17 | replaced 5 sales (last 12 months + Alt's span per grade) with 30 from Alt; pop 18 grades
