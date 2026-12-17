@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 341984 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 342120 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -63652,14 +63652,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-09-13 at $19
 
 ## 2009 Pokémon Platinum Supreme Victors Holo Staraptor Fb Lv X #147
-`staraptor-fb-lv-x-platinum-supreme-victors-holo-147` · checked 2026-12-16 · -
+`staraptor-fb-lv-x-platinum-supreme-victors-holo-147` · checked 2026-12-17 · https://alt.xyz/itm/580b6c9d-28ae-4409-b2fb-47e8fdd8de6f/sold
 
-- **PSA 9**: 1 sale, newest 2026-09-19 at $536
-- **PSA 8**: 8 sales, newest 2026-11-18 at $226
-- **PSA 7**: 2 sales, newest 2026-10-14 at $240
-- **PSA 6**: 1 sale, newest 2026-10-04 at $215
-- **CGC 9**: 2 sales, newest 2026-10-21 at $499
-- **BGS 9**: 1 sale, newest 2026-11-08 at $228
+- **PSA 10**: 5 sales, newest 2026-03-15 at $5,600
+- **PSA 9**: 14 sales, newest 2026-09-19 at $536
+- **PSA 8**: 16 sales, newest 2026-11-18 at $226
+- **PSA 7**: 15 sales, newest 2026-11-15 at $132
+- **PSA 6**: 10 sales, newest 2026-10-04 at $215
+- **PSA 5**: 6 sales, newest 2026-08-17 at $58
+- **PSA 4**: 4 sales, newest 2026-10-07 at $51
+- **PSA 2**: 2 sales, newest 2026-06-17 at $45
+- **PSA 1**: 2 sales, newest 2026-06-07 at $65
+- **CGC 9.5**: 3 sales, newest 2025-08-28 at $86
+- **CGC 9**: 7 sales, newest 2026-10-21 at $499
+- **CGC 8.5**: 7 sales, newest 2026-11-02 at $100
+- **CGC 8**: 3 sales, newest 2026-11-29 at $43
+- **CGC 7**: 1 sale, newest 2025-06-19 at $28
+- **BGS 9**: 3 sales, newest 2026-11-08 at $228
+- **CGC 5**: 1 sale, newest 2025-09-23 at $20
+- **CGC 6**: 1 sale, newest 2026-06-28 at $40
+- **CGC 7.5**: 1 sale, newest 2024-12-04 at $18
+- **CGC Authentic**: 4 sales, newest 2026-09-27 at $40
+- **PSA 7.5**: 1 sale, newest 2026-04-23 at $103
+- **PSA 8.5**: 1 sale, newest 2025-05-31 at $63
 
 ## 2009 Pokémon Platinum Supreme Victors Holo Swampert #12
 `swampert-platinum-supreme-victors-holo-12` · checked 2026-12-17 · https://alt.xyz/itm/b3205af8-10cf-4136-a29e-1be2faad743e/sold
@@ -64636,10 +64651,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2025-09-30 at $405
 
 ## 2009 Pokémon Supreme Victors Crosshatch Holo City Championships Staff Gible #106
-`gible-supreme-victors-staff-holo-106` · checked 2026-12-16 · -
+`gible-supreme-victors-staff-holo-106` · checked 2026-12-17 · https://alt.xyz/itm/ab934428-8ec6-4881-967f-4609653c4173/sold
 
-- **PSA 9**: 2 sales, newest 2026-11-04 at $407
+- **PSA 9**: 14 sales, newest 2026-11-04 at $407
+- **PSA 8**: 13 sales, newest 2026-05-26 at $145
+- **PSA 7**: 4 sales, newest 2026-09-24 at $115
+- **PSA 6**: 3 sales, newest 2026-11-26 at $105
+- **CGC 10**: 1 sale, newest 2024-12-01 at $67
+- **CGC 9**: 2 sales, newest 2026-08-31 at $126
+- **CGC 8.5**: 7 sales, newest 2026-11-01 at $89
 - **CGC 8**: 1 sale, newest 2026-11-08 at $225
+- **CGC 7.5**: 1 sale, newest 2026-07-12 at $43
+- **Factory Sealed**: 1 sale, newest 2026-11-28 at $625
 
 ## 2009 Pokémon Supreme Victors Reverse Holo Dragonite Fb #56
 `dragonite-fb-supreme-victors-reverse-holo-56` · checked 2026-12-17 · https://alt.xyz/itm/9ab3bc19-9602-486c-aa91-5470563cb29f/sold
