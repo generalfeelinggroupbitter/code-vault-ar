@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 339846 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 339914 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -58587,10 +58587,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-12-03 at $224
 
 ## 2009 Pokémon Advent of Arceus Japanese 1st Edition Holo Arceus #65
-`arceus-japanese-advent-of-1st-edition-holo-65` · checked 2026-12-16 · -
+`arceus-japanese-advent-of-1st-edition-holo-65` · checked 2026-12-17 · https://alt.xyz/itm/7d31ce32-29f5-446c-8bbd-07246fc55008/sold
 
-- **PSA 10**: 15 sales, newest 2026-12-11 at $456
-- **PSA 9**: 1 sale, newest 2026-11-14 at $200
+- **PSA 10**: 16 sales, newest 2026-12-11 at $456
+- **PSA 9**: 15 sales, newest 2026-11-14 at $200
+- **PSA 8**: 4 sales, newest 2026-11-11 at $66
+- **PSA 7**: 3 sales, newest 2026-10-15 at $40
+- **PSA 6**: 2 sales, newest 2025-11-24 at $24
+- **PSA 5**: 1 sale, newest 2023-05-14 at $9
+- **CGC 10**: 7 sales, newest 2026-07-24 at $130
+- **CGC 9**: 2 sales, newest 2026-09-03 at $95
+- **CGC 8.5**: 1 sale, newest 2026-09-01 at $70
+- **CGC 8**: 1 sale, newest 2026-12-06 at $25
+- **CGC 7**: 1 sale, newest 2026-04-26 at $17
+- **BGS 9.5**: 1 sale, newest 2026-10-23 at $61
+- **CGC 4.5**: 3 sales, newest 2025-10-09 at $31
+- **CGC Pristine 10**: 2 sales, newest 2026-08-18 at $550
+- **PSA Authentic**: 4 sales, newest 2026-02-08 at $396
 
 ## 2009 Pokémon Advent of Arceus Japanese 1st Edition Holo Arceus #76
 `arceus-japanese-advent-of-1st-edition-holo-76` · checked 2026-12-17 · https://alt.xyz/itm/5e3243ca-8250-4436-a074-b6c1405dae4f/sold
@@ -63485,11 +63498,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-07-31 at $350
 
 ## 2009 Pokémon Platinum Supreme Victors Reverse Foil Garchomp #5
-`garchomp-platinum-supreme-victors-reverse-holo-5` · checked 2026-12-16 · -
+`garchomp-platinum-supreme-victors-reverse-holo-5` · checked 2026-12-17 · https://alt.xyz/itm/b936cd88-8915-4060-88b0-8b7c97e52abf/sold
 
-- **PSA 9**: 2 sales, newest 2026-10-25 at $750
-- **PSA 8**: 1 sale, newest 2026-10-17 at $212
-- **PSA 7**: 1 sale, newest 2026-10-21 at $250
+- **PSA 9**: 6 sales, newest 2026-10-25 at $750
+- **PSA 8**: 4 sales, newest 2026-10-17 at $212
+- **PSA 7**: 5 sales, newest 2026-10-21 at $250
+- **PSA 6**: 1 sale, newest 2026-10-02 at $40
+- **PSA 5**: 1 sale, newest 2024-08-08 at $9
+- **CGC 9**: 3 sales, newest 2026-12-02 at $114
+- **CGC 8.5**: 3 sales, newest 2026-11-11 at $125
+- **CGC Authentic**: 2 sales, newest 2025-03-23 at $6
 
 ## 2009 Pokémon Platinum Supreme Victors Reverse Holo Blaziken Fb #2
 `blaziken-fb-platinum-supreme-victors-reverse-holo-2` · checked 2026-12-17 · https://alt.xyz/itm/e689851a-cc49-4811-b272-c135b91b3988/sold
