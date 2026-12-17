@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 346312 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 346658 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -66224,25 +66224,52 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-09-27 at $49
 
 ## 2010 Pokémon HeartGold & SoulSilver Undaunted Umbreon #86 Holo
-`umbreon-undaunted-86-holo` · checked 2026-12-16 · -
+`umbreon-undaunted-86-holo` · checked 2026-12-17 · https://alt.xyz/itm/d763d67e-8d2b-471e-8b6d-da6aab1d8994/sold
 
-- **PSA 10**: 16 sales, newest 2026-11-29 at $66,000
-- **PSA 9**: 17 sales, newest 2026-12-14 at $4,500
-- **PSA 8**: 2 sales, newest 2026-12-13 at $1,125
-- **PSA 7**: 2 sales, newest 2026-12-14 at $750
-- **PSA 5**: 1 sale, newest 2026-12-13 at $495
-- **CGC 10**: 7 sales, newest 2026-11-22 at $4,920
-- **CGC 9.5**: 2 sales, newest 2026-10-18 at $3,960
-- **CGC 9**: 12 sales, newest 2026-11-19 at $1,450
+- **PSA 10**: 15 sales, newest 2026-11-29 at $66,000
+- **PSA 9**: 16 sales, newest 2026-12-15 at $4,176
+- **PSA 8**: 16 sales, newest 2026-12-16 at $1,300
+- **PSA 7**: 16 sales, newest 2026-12-15 at $810
+- **PSA 6**: 14 sales, newest 2026-12-10 at $660
+- **PSA 5**: 14 sales, newest 2026-12-13 at $495
+- **PSA 4**: 16 sales, newest 2026-11-13 at $400
+- **PSA 3**: 14 sales, newest 2026-12-01 at $243
+- **PSA 2**: 16 sales, newest 2026-12-05 at $203
+- **PSA 1**: 15 sales, newest 2026-12-12 at $300
+- **CGC 10**: 15 sales, newest 2026-12-12 at $4,500
+- **CGC 9.5**: 6 sales, newest 2026-10-18 at $3,960
+- **CGC 9**: 16 sales, newest 2026-11-19 at $1,450
 - **CGC 8.5**: 16 sales, newest 2026-11-13 at $1,600
 - **CGC 8**: 16 sales, newest 2026-11-18 at $660
-- **CGC 7**: 1 sale, newest 2026-12-13 at $552
-- **BGS 9.5**: 7 sales, newest 2026-11-19 at $5,933
-- **BGS 9**: 13 sales, newest 2026-11-19 at $2,219
-- **BGS 8.5**: 15 sales, newest 2026-12-13 at $1,170
-- **BGS 8**: 6 sales, newest 2026-10-11 at $1,394
-- **CGC 4**: 1 sale, newest 2026-12-13 at $280
-- **PSA 8.5**: 3 sales, newest 2026-10-13 at $4,000
+- **CGC 7**: 14 sales, newest 2026-12-08 at $750
+- **BGS 9.5**: 12 sales, newest 2026-11-19 at $5,933
+- **BGS 9**: 15 sales, newest 2026-12-03 at $2,100
+- **BGS 8.5**: 11 sales, newest 2026-12-08 at $1,949
+- **BGS 8**: 13 sales, newest 2026-10-11 at $1,394
+- **BGS 4**: 1 sale, newest 2026-05-07 at $310
+- **BGS 5.5**: 1 sale, newest 2023-09-15 at $40
+- **BGS 6**: 1 sale, newest 2026-11-03 at $501
+- **BGS 6.5**: 3 sales, newest 2026-05-07 at $383
+- **BGS 7**: 5 sales, newest 2026-10-05 at $850
+- **BGS 7.5**: 4 sales, newest 2026-11-11 at $790
+- **CGC 4**: 2 sales, newest 2026-12-13 at $280
+- **CGC 4.5**: 1 sale, newest 2025-07-27 at $43
+- **CGC 5**: 5 sales, newest 2026-12-15 at $300
+- **CGC 5.5**: 4 sales, newest 2026-11-08 at $276
+- **CGC 6**: 7 sales, newest 2026-12-08 at $475
+- **CGC 6.5**: 10 sales, newest 2026-12-06 at $396
+- **CGC 7.5**: 14 sales, newest 2026-12-08 at $799
+- **CGC Authentic**: 1 sale, newest 2026-05-31 at $372
+- **CGC Pristine 10**: 2 sales, newest 2026-11-29 at $47,580
+- **PSA 1.5**: 1 sale, newest 2026-05-26 at $760
+- **PSA 8.5**: 10 sales, newest 2026-10-13 at $4,000
+- **PSA Authentic**: 2 sales, newest 2026-09-19 at $440
+- **SGC 2**: 2 sales, newest 2026-06-01 at $188
+- **SGC 6**: 1 sale, newest 2023-02-07 at $30
+- **SGC 7**: 2 sales, newest 2025-12-23 at $250
+- **SGC 8**: 2 sales, newest 2025-01-11 at $99
+- **SGC 8.5**: 1 sale, newest 2025-07-25 at $350
+- **SGC 9**: 4 sales, newest 2025-02-22 at $400
 
 ## 2010 Pokémon HeartGold & SoulSilver Unleashed #86 Lanturn Holo
 `lanturn-heartgold-soulsilver-unleashed-86-holo` · checked 2026-12-16 · https://alt.xyz/itm/77eb43ce-c4d6-4c29-9950-48a2f8c481ef/sold
@@ -71780,9 +71807,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 2 sales, newest 2026-03-07 at $33
 
 ## 2023 Pokémon Paradox Rift Vanillish #190 Illustration Rare
-`vanillish-paradox-rift-illustration-rare-190` · checked 2026-12-07 · -
+`vanillish-paradox-rift-illustration-rare-190` · checked 2026-12-17 · https://alt.xyz/itm/4907c655-c497-4d7d-8d66-7724c51897ff/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-04 at $110
+- **PSA 10**: 16 sales, newest 2026-12-03 at $110
+- **PSA 9**: 15 sales, newest 2026-12-01 at $35
+- **PSA 8**: 16 sales, newest 2026-10-13 at $11
+- **PSA 7**: 2 sales, newest 2025-07-06 at $19
+- **CGC 10**: 16 sales, newest 2026-11-24 at $23
+- **CGC 9.5**: 7 sales, newest 2026-11-18 at $19
+- **CGC 9**: 16 sales, newest 2026-09-25 at $14
+- **CGC 8.5**: 1 sale, newest 2025-05-07 at $9
+- **CGC 8**: 2 sales, newest 2026-05-16 at $8
+- **BGS 9.5**: 1 sale, newest 2026-10-10 at $20
+- **BGS 9**: 4 sales, newest 2026-09-26 at $19
+- **BGS 8.5**: 3 sales, newest 2026-05-09 at $3
+- **CGC 7.5**: 2 sales, newest 2026-01-08 at $6
+- **CGC Authentic**: 1 sale, newest 2025-03-30 at $14
+- **CGC Pristine 10**: 7 sales, newest 2026-03-12 at $49
+- **SGC 10**: 1 sale, newest 2025-01-29 at $25
+- **SGC 7**: 1 sale, newest 2025-12-01 at $9
+- **SGC 9.5**: 1 sale, newest 2024-09-01 at $10
 
 ## 2023 Pokémon Scarlet & Violet 151 Alakazam ex #201/165 Special Illustration Rare
 `alakazam-ex-scarlet-violet-151-special-illustration-rare-201` · checked 2026-12-16 · Alt sold, Fanatics sales history, eBay sold, https://alt.xyz/itm/e0630372-4772-4131-b83c-a785d86fd7d5/sold
