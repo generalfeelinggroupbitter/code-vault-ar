@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 335439 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 335566 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -61660,12 +61660,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 1 sale, newest 2026-09-24 at $200
 
 ## 2009 Pokémon Platinum Reverse Holo Lotad #SH4
-`lotad-platinum-reverse-holo-sh4` · checked 2026-12-16 · -
+`lotad-platinum-reverse-holo-sh4` · checked 2026-12-17 · https://alt.xyz/itm/5d066a15-6695-437f-91ba-74e790bd79e9/sold
 
-- **PSA 9**: 4 sales, newest 2026-12-03 at $2,580
-- **CGC 8.5**: 2 sales, newest 2026-10-21 at $563
-- **CGC 8**: 1 sale, newest 2026-11-02 at $315
+- **PSA 9**: 15 sales, newest 2026-12-03 at $2,580
+- **PSA 8**: 13 sales, newest 2026-10-22 at $960
+- **PSA 7**: 15 sales, newest 2026-10-07 at $180
+- **PSA 6**: 15 sales, newest 2026-10-05 at $160
+- **PSA 5**: 6 sales, newest 2026-06-05 at $85
+- **PSA 4**: 2 sales, newest 2026-09-16 at $79
+- **CGC 9**: 11 sales, newest 2026-09-11 at $300
+- **CGC 8.5**: 9 sales, newest 2026-10-21 at $563
+- **CGC 8**: 7 sales, newest 2026-11-02 at $315
+- **BGS 9.5**: 1 sale, newest 2024-12-18 at $275
+- **BGS 9**: 4 sales, newest 2026-08-08 at $400
+- **BGS 8.5**: 1 sale, newest 2022-02-11 at $21
 - **BGS 8**: 1 sale, newest 2026-11-19 at $285
+- **BGS 7.5**: 1 sale, newest 2026-11-26 at $181
+- **CGC 4.5**: 1 sale, newest 2025-11-30 at $28
 
 ## 2009 Pokémon Platinum Reverse Holo Mareep #82
 `mareep-platinum-reverse-holo-82` · checked 2026-12-16 · -
@@ -63060,11 +63071,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 4**: 2 sales, newest 2023-09-01 at $110
 
 ## 2009 Pokémon Promo Beat of the Frontier Release Japanese Holo Dragonite #018
-`dragonite-japanese-beat-of-frontier-release-promo-holo-18` · checked 2026-12-16 · -
+`dragonite-japanese-beat-of-frontier-release-promo-holo-18` · checked 2026-12-17 · https://alt.xyz/itm/cc25171b-e136-4930-a68d-e55ace59f74b/sold
 
-- **PSA 10**: 6 sales, newest 2026-11-05 at $1,920
-- **PSA 9**: 6 sales, newest 2026-12-05 at $898
-- **PSA 8**: 1 sale, newest 2026-09-20 at $645
+- **PSA 10**: 16 sales, newest 2026-11-05 at $1,920
+- **PSA 9**: 16 sales, newest 2026-11-22 at $444
+- **PSA 8**: 7 sales, newest 2026-09-20 at $645
+- **PSA 7**: 2 sales, newest 2026-07-24 at $300
+- **PSA 5**: 1 sale, newest 2025-12-13 at $76
+- **CGC 10**: 2 sales, newest 2026-06-12 at $1,049
+- **CGC 7.5**: 2 sales, newest 2026-01-28 at $85
 
 ## 2009 Pokémon Promo Japanese 1st Place Gym Challenge Victory Medal #033
 `victory-medal-japanese-promo-33` · checked 2026-12-16 · -

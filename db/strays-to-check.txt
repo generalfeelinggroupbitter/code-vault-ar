@@ -1006,3 +1006,7 @@ shaymin-lv-x-japanese-collection-pack-holo-3 | CGC 8 | $1 | 2025-09-07 | Alt-rep
 drapion-lv-x-platinum-holo-123 | PSA 6 | $4 | 2023-06-26 | Alt-reported eBay (auction) | grade median $38 | OPEN
 absol-g-lv-x-japanese-beat-of-frontier-1st-edition-holo-65 | PSA 8 | $6 | 2023-09-07 | Alt-reported eBay (auction) | grade median $31 | OPEN
 ponyta-japanese-advent-of-arceus-1st-edition-holo-19 | CGC 9 | $62 | 2025-10-26 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $275 | OPEN
+lotad-platinum-reverse-holo-sh4 | PSA 9 | $119 | 2026-03-31 | Alt-reported eBay (auction) | grade median $673 | OPEN
+lotad-platinum-reverse-holo-sh4 | PSA 7 | $13 | 2025-04-06 | Alt-reported eBay (auction) | grade median $65 | OPEN
+lotad-platinum-reverse-holo-sh4 | PSA 9 | $120 | 2024-11-20 | Alt-reported eBay (auction) | grade median $673 | OPEN
+lotad-platinum-reverse-holo-sh4 | CGC 9 | $30 | 2024-09-11 | Alt-reported eBay (auction) | grade median $158 | OPEN

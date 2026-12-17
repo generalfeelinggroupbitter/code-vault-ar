@@ -7653,3 +7653,5 @@ absol-g-lv-x-japanese-beat-of-frontier-1st-edition-holo-65 | ONEREAD-DONE | 2026
 blaziken-fb-lv-x-japanese-beat-of-frontier-1st-edition-holo-20 | ONEREAD-DONE | 2026-12-17 | replaced 10 sales (last 12 months + Alt's span per grade) with 66 from Alt; pop 26 grades
 ponyta-japanese-advent-of-arceus-1st-edition-holo-19 | ONEREAD-DONE | 2026-12-17 | replaced 15 sales (last 12 months + Alt's span per grade) with 65 from Alt; pop 27 grades
 tropical-wind-star-promo-dp48 | ONEREAD-DONE | 2026-12-17 | replaced 22 sales (last 12 months + Alt's span per grade) with 44 from Alt; pop 11 grades
+lotad-platinum-reverse-holo-sh4 | ONEREAD-DONE | 2026-12-17 | replaced 8 sales (last 12 months + Alt's span per grade) with 102 from Alt; pop 28 grades
+dragonite-japanese-beat-of-frontier-release-promo-holo-18 | ONEREAD-DONE | 2026-12-17 | replaced 13 sales (last 12 months + Alt's span per grade) with 46 from Alt; pop 14 grades
