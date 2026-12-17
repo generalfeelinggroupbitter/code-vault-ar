@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 345797 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 345834 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -62900,9 +62900,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-07-12 at $6
 
 ## 2009 Pokémon Platinum Reverse Holo Blaziken #3
-`blaziken-platinum-reverse-holo-3` · checked 2026-12-16 · -
+`blaziken-platinum-reverse-holo-3` · checked 2026-12-17 · https://alt.xyz/itm/6e0b6e14-5f6d-420e-bd20-703347da42f3/sold
 
-- **PSA 8**: 2 sales, newest 2026-10-21 at $255
+- **PSA 9**: 4 sales, newest 2024-12-28 at $25
+- **PSA 8**: 12 sales, newest 2026-11-19 at $141
+- **PSA 7**: 3 sales, newest 2026-10-31 at $130
+- **PSA 6**: 1 sale, newest 2022-09-15 at $13
+- **PSA 4**: 1 sale, newest 2026-05-02 at $19
+- **CGC 10**: 3 sales, newest 2026-09-14 at $250
+- **CGC 9**: 3 sales, newest 2026-10-07 at $140
+- **CGC 8.5**: 4 sales, newest 2026-10-04 at $40
+- **CGC 8**: 4 sales, newest 2026-10-05 at $40
+- **CGC 7**: 1 sale, newest 2026-04-28 at $18
+- **CGC 5.5**: 2 sales, newest 2024-12-18 at $6
+- **CGC 7.5**: 1 sale, newest 2026-09-20 at $19
 
 ## 2009 Pokémon Platinum Reverse Holo Crobat G #47
 `crobat-g-platinum-reverse-holo-47` · checked 2026-12-17 · https://alt.xyz/itm/67ff053d-2ed8-4cd2-be95-0534d55237b3/sold
