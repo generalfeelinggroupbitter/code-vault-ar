@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 340489 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 340529 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -58973,9 +58973,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-11-27 at $200
 
 ## 2009 Pokémon Beat of the Frontier 1st Edition Japanese Mudkip #27
-`mudkip-japanese-beat-of-frontier-1st-edition-27` · checked 2026-12-16 · -
+`mudkip-japanese-beat-of-frontier-1st-edition-27` · checked 2026-12-17 · https://alt.xyz/itm/5c6f7713-dd53-4476-a030-d81b3a7e4a5e/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-15 at $690
+- **PSA 10**: 6 sales, newest 2026-11-15 at $690
+- **PSA 9**: 7 sales, newest 2026-09-27 at $59
+- **PSA 8**: 2 sales, newest 2026-09-20 at $30
+- **PSA 6**: 1 sale, newest 2025-04-13 at $19
+- **CGC 10**: 2 sales, newest 2025-06-12 at $65
+- **CGC 8**: 1 sale, newest 2026-08-10 at $18
 
 ## 2009 Pokémon Beat of the Frontier 1st Edition Japanese Relicanth #61
 `relicanth-japanese-beat-of-frontier-1st-edition-61` · checked 2026-12-16 · -
@@ -59661,10 +59666,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2025-08-04 at $19
 
 ## 2009 Pokémon Diamond and Pearl Black Star Promo Porygon Z #DP35
-`porygon-z-star-promo-dp35` · checked 2026-12-16 · -
+`porygon-z-star-promo-dp35` · checked 2026-12-17 · https://alt.xyz/itm/319d286f-725a-4025-abc5-15db99130533/sold
 
-- **PSA 9**: 1 sale, newest 2026-09-21 at $860
-- **PSA 8**: 1 sale, newest 2026-11-05 at $504
+- **PSA 9**: 4 sales, newest 2026-09-21 at $860
+- **PSA 8**: 2 sales, newest 2026-11-05 at $504
+- **PSA 7**: 4 sales, newest 2026-09-29 at $47
+- **PSA 6**: 8 sales, newest 2026-06-16 at $25
+- **PSA 5**: 1 sale, newest 2025-10-27 at $26
+- **PSA 3**: 1 sale, newest 2026-06-05 at $30
+- **CGC 8.5**: 4 sales, newest 2026-08-06 at $17
+- **CGC 8**: 2 sales, newest 2026-11-30 at $17
 
 ## 2009 Pokémon Diamond and Pearl Black Star Promo World 09 Quarter Finalist Tropical Wind #DP48
 `tropical-wind-star-promo-dp48` · checked 2026-12-17 · https://alt.xyz/itm/81e25ffe-aae9-4c11-913a-e30ca2f4a69a/sold
