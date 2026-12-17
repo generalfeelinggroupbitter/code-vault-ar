@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 345834 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 345868 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -60658,9 +60658,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 2 sales, newest 2024-01-24 at $8
 
 ## 2009 Pokémon Japanese Heartgold Collection Lightning Energy
-`lightning-energy-japanese-collection` · checked 2026-12-16 · -
+`lightning-energy-japanese-collection` · checked 2026-12-17 · https://alt.xyz/itm/47f39c4c-d3f9-406e-ab4c-3bfdc236086f/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-10 at $230
+- **PSA 10**: 16 sales, newest 2026-12-10 at $230
+- **PSA 9**: 15 sales, newest 2026-10-14 at $41
+- **PSA 8**: 6 sales, newest 2026-08-16 at $26
 
 ## 2009 Pokémon Japanese Heartgold Collection Reverse Foil 1st Edition Pokemon Reversal #65
 `pokemon-reversal-japanese-collection-1st-edition-reverse-holo-65` · checked 2026-12-17 · https://alt.xyz/itm/609ffbde-7ac0-49e3-8b35-40e369231121/sold
