@@ -7864,3 +7864,5 @@ magikarp-japanese-legend-soulsiver-collection-1st-edition-reverse-holo-22 | ONER
 porygon-z-japanese-promo-35 | ONEREAD-DONE | 2026-12-17 | replaced 7 sales (last 12 months + Alt's span per grade) with 67 from Alt; pop 14 grades
 pichu-japanese-advent-of-arceus-1st-edition-30 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 35 from Alt; pop 15 grades
 charmander-platinum-arceus-reverse-holo-59 | ONEREAD-DONE | 2026-12-17 | replaced 3 sales (last 12 months + Alt's span per grade) with 42 from Alt; pop 18 grades
+magnezone-star-promo-holo-dp44 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 50 from Alt; pop 20 grades
+blaziken-fb-japanese-beat-of-frontier-1st-edition-19 | ONEREAD-DONE | 2026-12-17 | replaced 7 sales (last 12 months + Alt's span per grade) with 58 from Alt; pop 23 grades

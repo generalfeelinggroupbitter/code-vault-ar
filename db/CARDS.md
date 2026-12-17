@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 341885 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 341984 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -59116,9 +59116,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 5.5**: 1 sale, newest 2025-07-28 at $28
 
 ## 2009 Pokémon Beat of the Frontier Japanese 1st Edition Blaziken Fb #19
-`blaziken-fb-japanese-beat-of-frontier-1st-edition-19` · checked 2026-12-16 · -
+`blaziken-fb-japanese-beat-of-frontier-1st-edition-19` · checked 2026-12-17 · https://alt.xyz/itm/35ce76c2-0471-4b83-8a44-25f168124f72/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-02 at $330
+- **PSA 10**: 15 sales, newest 2026-12-02 at $330
+- **PSA 9**: 16 sales, newest 2026-12-04 at $118
+- **PSA 8**: 7 sales, newest 2025-05-13 at $25
+- **PSA 7**: 2 sales, newest 2026-01-14 at $6
+- **CGC 10**: 3 sales, newest 2026-03-29 at $77
+- **CGC 9.5**: 2 sales, newest 2025-12-14 at $19
+- **CGC 9**: 5 sales, newest 2026-04-05 at $19
+- **CGC 8.5**: 1 sale, newest 2026-11-15 at $26
+- **CGC 8**: 2 sales, newest 2026-11-23 at $38
+- **CGC 6**: 1 sale, newest 2026-10-25 at $19
+- **CGC 7.5**: 1 sale, newest 2026-10-25 at $22
+- **CGC Authentic**: 1 sale, newest 2026-07-12 at $10
+- **CGC Pristine 10**: 2 sales, newest 2026-08-30 at $198
 
 ## 2009 Pokémon Beat of the Frontier Japanese 1st Edition Holo Absol G Lv X #65
 `absol-g-lv-x-japanese-beat-of-frontier-1st-edition-holo-65` · checked 2026-12-17 · https://alt.xyz/itm/5ec2763a-378d-4da0-b753-24b1567d143b/sold
@@ -59760,10 +59772,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 1 sale, newest 2026-12-14 at $200
 
 ## 2009 Pokémon Diamond and Pearl Black Star Promo Holo Magnezone #DP44
-`magnezone-star-promo-holo-dp44` · checked 2026-12-16 · -
+`magnezone-star-promo-holo-dp44` · checked 2026-12-17 · https://alt.xyz/itm/92e2cd99-c57a-4cbf-8c00-4c18dd9d88f5/sold
 
-- **PSA 9**: 1 sale, newest 2026-11-01 at $549
-- **PSA 8**: 1 sale, newest 2026-11-20 at $300
+- **PSA 9**: 13 sales, newest 2026-11-01 at $549
+- **PSA 8**: 14 sales, newest 2026-11-20 at $300
+- **PSA 7**: 2 sales, newest 2026-10-17 at $54
+- **PSA 6**: 7 sales, newest 2026-09-08 at $30
+- **PSA 5**: 1 sale, newest 2022-02-09 at $8
+- **CGC 9**: 3 sales, newest 2026-10-02 at $30
+- **CGC 8.5**: 4 sales, newest 2026-12-05 at $32
+- **CGC 8**: 2 sales, newest 2026-02-24 at $10
+- **CGC 5**: 1 sale, newest 2024-10-02 at $1
+- **CGC 7.5**: 3 sales, newest 2026-07-19 at $13
 
 ## 2009 Pokémon Diamond and Pearl Black Star Promo Holo Shaymin Lv X #DP39
 `shaymin-lv-x-star-promo-holo-dp39` · checked 2026-12-17 · https://alt.xyz/itm/865360de-c123-418e-908d-d87e5d904583/sold
