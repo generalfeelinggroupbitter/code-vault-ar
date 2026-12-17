@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 340215 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 340319 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -58892,10 +58892,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 2 sales, newest 2026-10-22 at $524
 
 ## 2009 Pokémon Battle Starter Deck Japanese Raichu Deck Holo Raichu #002
-`raichu-japanese-battle-starter-deck-holo-2` · checked 2026-12-16 · -
+`raichu-japanese-battle-starter-deck-holo-2` · checked 2026-12-17 · https://alt.xyz/itm/405f25a0-5f91-4df4-95b8-d395fe4ad942/sold
 
-- **PSA 10**: 12 sales, newest 2026-12-09 at $490
-- **PSA 9**: 1 sale, newest 2026-11-21 at $300
+- **PSA 10**: 16 sales, newest 2026-12-09 at $490
+- **PSA 9**: 12 sales, newest 2026-11-21 at $300
+- **PSA 8**: 9 sales, newest 2026-07-16 at $90
+- **PSA 7**: 3 sales, newest 2026-02-13 at $29
+- **PSA 6**: 3 sales, newest 2026-11-03 at $8
+- **PSA 5**: 2 sales, newest 2026-10-27 at $46
+- **CGC 9**: 2 sales, newest 2026-07-16 at $64
+- **CGC 7**: 2 sales, newest 2026-09-21 at $22
+- **CGC Authentic**: 4 sales, newest 2026-11-01 at $29
 
 ## 2009 Pokémon Beat of the Frontier 1st Edition Japanese Articuno #99
 `articuno-japanese-beat-of-frontier-1st-edition-99` · checked 2026-12-16 · -
@@ -59746,9 +59753,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 1 sale, newest 2026-10-18 at $250
 
 ## 2009 Pokémon Heartgold Collection Japanese 1st Edition Holo Donphan #46
-`donphan-japanese-collection-1st-edition-holo-46` · checked 2026-12-16 · -
+`donphan-japanese-collection-1st-edition-holo-46` · checked 2026-12-17 · https://alt.xyz/itm/7e152f50-3d8a-47eb-baaa-4489f2609f13/sold
 
 - **PSA 10**: 16 sales, newest 2026-11-29 at $294
+- **PSA 9**: 16 sales, newest 2026-11-01 at $82
+- **PSA 8**: 15 sales, newest 2026-11-29 at $62
+- **PSA 7**: 3 sales, newest 2024-12-25 at $16
+- **PSA 5**: 1 sale, newest 2023-10-02 at $11
+- **CGC 10**: 9 sales, newest 2026-11-30 at $90
+- **CGC 9**: 4 sales, newest 2026-11-05 at $39
+- **CGC 8.5**: 4 sales, newest 2026-10-26 at $29
+- **CGC 7**: 1 sale, newest 2026-05-03 at $14
+- **BGS 9.5**: 1 sale, newest 2024-09-14 at $26
+- **BGS 8**: 1 sale, newest 2023-07-14 at $22
+- **CGC 5**: 1 sale, newest 2024-04-21 at $12
+- **CGC Authentic**: 1 sale, newest 2026-11-01 at $21
+- **CGC Pristine 10**: 7 sales, newest 2026-12-10 at $256
 
 ## 2009 Pokémon Heartgold Collection Japanese 1st Edition Holo Feraligatr #025
 `feraligatr-japanese-collection-1st-edition-holo-25` · checked 2026-12-17 · https://alt.xyz/itm/7710a1f6-d332-4afe-ac3e-dc3a03267347/sold

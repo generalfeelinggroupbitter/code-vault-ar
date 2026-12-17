@@ -7813,3 +7813,5 @@ psyduck-platinum-reverse-holo-87 | ONEREAD-DONE | 2026-12-17 | replaced 6 sales 
 garchomp-japanese-beat-of-frontier-1st-edition-85 | ONEREAD-DONE | 2026-12-17 | replaced 8 sales (last 12 months + Alt's span per grade) with 61 from Alt; pop 23 grades
 gastly-platinum-arceus-reverse-holo-36 | ONEREAD-DONE | 2026-12-17 | replaced 4 sales (last 12 months + Alt's span per grade) with 19 from Alt; pop 17 grades
 bulbasaur-platinum-supreme-victors-reverse-holo-93 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 22 from Alt; pop 17 grades
+donphan-japanese-collection-1st-edition-holo-46 | ONEREAD-DONE | 2026-12-17 | replaced 16 sales (last 12 months + Alt's span per grade) with 80 from Alt; pop 26 grades
+raichu-japanese-battle-starter-deck-holo-2 | ONEREAD-DONE | 2026-12-17 | replaced 13 sales (last 12 months + Alt's span per grade) with 53 from Alt; pop 18 grades
