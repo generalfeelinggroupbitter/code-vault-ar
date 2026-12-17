@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 340642 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 340728 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -58828,9 +58828,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-10-11 at $2,750
 
 ## 2009 Pokémon Advent of Arceus Japanese Holo Salamence #71
-`salamence-japanese-advent-of-arceus-holo-71` · checked 2026-12-16 · -
+`salamence-japanese-advent-of-arceus-holo-71` · checked 2026-12-17 · https://alt.xyz/itm/ef37c2c5-5559-4142-83b2-fe75c6f216d1/sold
 
-- **PSA 10**: 1 sale, newest 2026-09-20 at $840
+- **PSA 10**: 8 sales, newest 2026-09-20 at $840
+- **PSA 9**: 5 sales, newest 2026-08-19 at $100
+- **PSA 8**: 3 sales, newest 2026-11-13 at $85
+- **CGC 10**: 1 sale, newest 2026-04-12 at $37
 
 ## 2009 Pokémon Advent of Arceus Promo Japanese Holo Pikachu M Lv X #043
 `pikachu-m-lv-x-japanese-advent-of-arceus-promo-holo-43` · checked 2026-12-17 · https://alt.xyz/itm/a8d11bc2-98bf-46d4-8698-06ce1f0335bc/sold
@@ -59823,11 +59826,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 5 sales, newest 2026-12-10 at $631
 
 ## 2009 Pokémon Heartgold Collection Japanese 1st Edition Holo Ho-Oh Legend #015
-`ho-oh-legend-japanese-collection-1st-edition-holo-15` · checked 2026-12-16 · -
+`ho-oh-legend-japanese-collection-1st-edition-holo-15` · checked 2026-12-17 · https://alt.xyz/itm/dcccfd19-da5a-4d84-9d38-83d15d10e9e6/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-08 at $428
-- **PSA 9**: 3 sales, newest 2026-12-05 at $250
-- **PSA 8**: 1 sale, newest 2026-10-13 at $300
+- **PSA 10**: 15 sales, newest 2026-12-08 at $428
+- **PSA 9**: 13 sales, newest 2026-12-05 at $250
+- **PSA 8**: 16 sales, newest 2026-11-29 at $91
+- **PSA 7**: 15 sales, newest 2026-10-27 at $175
+- **PSA 6**: 4 sales, newest 2026-04-12 at $37
+- **PSA 5**: 4 sales, newest 2026-11-08 at $58
+- **PSA 4**: 1 sale, newest 2021-10-16 at $31
+- **PSA 3**: 3 sales, newest 2026-10-15 at $100
+- **PSA 2**: 1 sale, newest 2026-04-01 at $31
+- **PSA 1**: 3 sales, newest 2026-10-25 at $129
+- **BGS 9.5**: 2 sales, newest 2022-05-15 at $86
+- **BGS 9**: 4 sales, newest 2025-04-27 at $50
+- **PSA 8.5**: 1 sale, newest 2026-10-31 at $169
 
 ## 2009 Pokémon Heartgold Collection Japanese 1st Edition Wobbuffet #41
 `wobbuffet-japanese-collection-1st-edition-41` · checked 2026-12-16 · -
