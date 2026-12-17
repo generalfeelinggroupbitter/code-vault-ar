@@ -7985,3 +7985,5 @@ blaziken-platinum-reverse-holo-3 | MACHINE-FAIL | 2026-12-17 | no exact match in
 dialga-japanese-mewtwo-lv-collection-pack-10 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
 buneary-m-japanese-movie-commemoration-random-pack-19 | ONEREAD-DONE | 2026-12-17 | replaced 8 sales (last 12 months + Alt's span per grade) with 70 from Alt; pop 21 grades
 politoed-japanese-collection-1st-edition-holo-21 | ONEREAD-DONE | 2026-12-17 | replaced 16 sales (last 12 months + Alt's span per grade) with 66 from Alt; pop 23 grades
+heat-rotom-rising-rivals-reverse-holo-rt3 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 54 from Alt; pop 19 grades
+mareep-legend-promo-8 | ONEREAD-DONE | 2026-12-17 | replaced 6 sales (last 12 months + Alt's span per grade) with 74 from Alt; pop 21 grades

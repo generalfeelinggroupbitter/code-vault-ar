@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 345608 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 345728 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -61275,9 +61275,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-12-03 at $206
 
 ## 2009 Pokémon Legend Promos Heartgold and Soulsilver Collection Mareep #008LP
-`mareep-legend-promo-8` · checked 2026-12-16 · -
+`mareep-legend-promo-8` · checked 2026-12-17 · https://alt.xyz/itm/4ad444c5-7b96-46d1-ba1f-e119c3f0ae62/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-08 at $305
+- **PSA 10**: 16 sales, newest 2026-12-08 at $305
+- **PSA 9**: 15 sales, newest 2026-10-04 at $51
+- **PSA 8**: 6 sales, newest 2026-10-17 at $74
+- **PSA 7**: 3 sales, newest 2026-10-12 at $40
+- **PSA 6**: 3 sales, newest 2023-01-01 at $17
+- **PSA 5**: 1 sale, newest 2024-01-11 at $8
+- **PSA 4**: 1 sale, newest 2021-11-28 at $34
+- **CGC 10**: 10 sales, newest 2026-12-04 at $105
+- **CGC 9.5**: 1 sale, newest 2026-04-12 at $40
+- **CGC 9**: 5 sales, newest 2026-06-14 at $30
+- **CGC 8**: 3 sales, newest 2026-07-26 at $21
+- **CGC 5**: 1 sale, newest 2024-12-03 at $7
+- **CGC Authentic**: 1 sale, newest 2026-01-04 at $18
+- **CGC Pristine 10**: 8 sales, newest 2026-12-05 at $225
 
 ## 2009 Pokémon Legend Promos Japanese Heartgold and Soulsilver Release Campaign Holo Phanpy #009LP
 `phanpy-japanese-legend-promo-holo-9` · checked 2026-12-17 · https://alt.xyz/itm/d25c93bc-b239-48a9-b430-60fc69ead455/sold
@@ -65481,9 +65494,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 6 sales, newest 2026-07-12 at $72
 
 ## 2009 Rising Rivals English Reverse Holo Rotom Sub-Set Heat Rotom #RT3
-`heat-rotom-rising-rivals-reverse-holo-rt3` · checked 2026-12-16 · -
+`heat-rotom-rising-rivals-reverse-holo-rt3` · checked 2026-12-17 · https://alt.xyz/itm/2f5f7611-bc7c-4e2d-8ba6-6eb4fd7c3899/sold
 
-- **PSA 9**: 2 sales, newest 2026-10-03 at $399
+- **PSA 10**: 3 sales, newest 2024-02-10 at $300
+- **PSA 9**: 16 sales, newest 2026-10-03 at $399
+- **PSA 8**: 15 sales, newest 2026-10-05 at $100
+- **PSA 7**: 3 sales, newest 2026-08-17 at $66
+- **PSA 5**: 1 sale, newest 2022-06-24 at $6
+- **CGC 10**: 1 sale, newest 2026-03-08 at $372
+- **CGC 9**: 11 sales, newest 2026-10-29 at $41
+- **CGC 8.5**: 1 sale, newest 2026-01-29 at $40
+- **BGS 9**: 1 sale, newest 2024-11-24 at $22
+- **PSA 8.5**: 2 sales, newest 2021-09-19 at $49
 
 ## 2009 Shaymin Lv.X Collection Pack Japanese Eevee #011
 `eevee-japanese-shaymin-lv-collection-pack-11` · checked 2026-12-16 · -
