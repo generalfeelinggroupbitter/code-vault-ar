@@ -7902,3 +7902,5 @@ teddiursa-japanese-promo-10 | ONEREAD-DONE | 2026-12-17 | replaced 16 sales (las
 electivire-fb-japanese-beat-of-frontier-1st-edition-38 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 59 from Alt; pop 22 grades
 regigigas-platinum-supreme-victors-holo-9 | ONEREAD-DONE | 2026-12-17 | replaced 3 sales (last 12 months + Alt's span per grade) with 55 from Alt; pop 12 grades
 munchlax-platinum-rising-rivals-reverse-holo-70 | ONEREAD-DONE | 2026-12-17 | replaced 3 sales (last 12 months + Alt's span per grade) with 9 from Alt; pop 10 grades
+espeon-4-platinum-rising-rivals-reverse-holo-18 | ONEREAD-DONE | 2026-12-17 | replaced 5 sales (last 12 months + Alt's span per grade) with 54 from Alt; pop 19 grades
+phanpy-japanese-legend-promo-holo-9 | ONEREAD-DONE | 2026-12-17 | replaced 9 sales (last 12 months + Alt's span per grade) with 42 from Alt; pop 8 grades

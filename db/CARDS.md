@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 343302 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 343384 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -61000,9 +61000,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 6 sales, newest 2026-12-08 at $305
 
 ## 2009 Pokémon Legend Promos Japanese Heartgold and Soulsilver Release Campaign Holo Phanpy #009LP
-`phanpy-japanese-legend-promo-holo-9` · checked 2026-12-16 · -
+`phanpy-japanese-legend-promo-holo-9` · checked 2026-12-17 · https://alt.xyz/itm/d25c93bc-b239-48a9-b430-60fc69ead455/sold
 
-- **PSA 10**: 9 sales, newest 2026-12-14 at $219
+- **PSA 10**: 16 sales, newest 2026-12-14 at $219
+- **PSA 9**: 16 sales, newest 2026-10-04 at $82
+- **PSA 8**: 6 sales, newest 2026-10-31 at $76
+- **PSA 7**: 2 sales, newest 2025-05-05 at $11
+- **PSA 6**: 2 sales, newest 2026-12-06 at $31
 
 ## 2009 Pokémon Legend Promos Japanese Legend Battle Prize Holo Sentret #022LP
 `sentret-japanese-legend-promo-holo-22` · checked 2026-12-17 · https://alt.xyz/itm/49d064f2-b4a6-4c29-a301-0a105f0bc222/sold
@@ -63343,12 +63347,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-12-01 at $138
 
 ## 2009 Pokémon Platinum Rising Rivals Reverse Holo Espeon 4 #18
-`espeon-4-platinum-rising-rivals-reverse-holo-18` · checked 2026-12-16 · -
+`espeon-4-platinum-rising-rivals-reverse-holo-18` · checked 2026-12-17 · https://alt.xyz/itm/2f3d8e53-a18d-42b8-8687-71721462bb74/sold
 
-- **PSA 8**: 1 sale, newest 2026-11-01 at $222
-- **PSA 7**: 2 sales, newest 2026-11-03 at $237
-- **PSA 6**: 1 sale, newest 2026-10-16 at $270
-- **CGC 9.5**: 1 sale, newest 2026-11-20 at $415
+- **PSA 9**: 4 sales, newest 2026-03-30 at $600
+- **PSA 8**: 14 sales, newest 2026-11-01 at $222
+- **PSA 7**: 7 sales, newest 2026-11-03 at $237
+- **PSA 6**: 2 sales, newest 2026-10-16 at $270
+- **CGC 10**: 1 sale, newest 2026-05-03 at $348
+- **CGC 9.5**: 2 sales, newest 2026-11-20 at $415
+- **CGC 9**: 4 sales, newest 2026-09-24 at $199
+- **CGC 8.5**: 1 sale, newest 2025-09-07 at $29
+- **CGC 8**: 1 sale, newest 2026-04-01 at $50
+- **CGC 5**: 3 sales, newest 2026-07-19 at $23
+- **CGC 5.5**: 2 sales, newest 2026-05-05 at $21
+- **CGC 6**: 6 sales, newest 2026-05-05 at $27
+- **CGC 6.5**: 5 sales, newest 2026-08-30 at $19
+- **CGC 7.5**: 2 sales, newest 2026-01-29 at $40
 
 ## 2009 Pokémon Platinum Rising Rivals Reverse Holo Gallade 4 #20
 `gallade-4-platinum-rising-rivals-reverse-holo-20` · checked 2026-12-17 · https://alt.xyz/itm/e0833a2f-d025-4246-a9fc-f504e516e76f/sold
