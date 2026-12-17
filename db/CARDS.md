@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 333542 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 333739 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -59019,15 +59019,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-09-13 at $114
 
 ## 2009 Pokémon Charizard Half-Deck Japanese 1st Edition Holo Charizard G Lv.X #002
-`charizard-g-lv-x-japanese-half-deck-1st-edition-holo-2` · checked 2026-12-16 · -
+`charizard-g-lv-x-japanese-half-deck-1st-edition-holo-2` · checked 2026-12-17 · https://alt.xyz/itm/5dfbe0de-b62e-4627-90eb-0ed679d91a88/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-15 at $2,508
-- **PSA 9**: 12 sales, newest 2026-12-03 at $424
-- **PSA 8**: 5 sales, newest 2026-12-15 at $425
-- **PSA 7**: 6 sales, newest 2026-12-08 at $265
-- **PSA 6**: 1 sale, newest 2026-10-11 at $260
-- **CGC 8**: 2 sales, newest 2026-10-28 at $310
+- **PSA 9**: 14 sales, newest 2026-12-03 at $424
+- **PSA 8**: 15 sales, newest 2026-12-15 at $425
+- **PSA 7**: 16 sales, newest 2026-12-08 at $265
+- **PSA 6**: 15 sales, newest 2026-10-11 at $260
+- **PSA 5**: 14 sales, newest 2026-12-08 at $89
+- **PSA 4**: 15 sales, newest 2026-12-12 at $99
+- **PSA 3**: 3 sales, newest 2026-09-06 at $70
+- **PSA 2**: 5 sales, newest 2026-05-16 at $75
+- **PSA 1**: 16 sales, newest 2026-11-22 at $84
+- **CGC 10**: 6 sales, newest 2026-04-14 at $1,225
+- **CGC 9.5**: 3 sales, newest 2025-07-06 at $186
+- **CGC 9**: 3 sales, newest 2026-09-14 at $699
+- **CGC 8.5**: 1 sale, newest 2025-11-10 at $165
+- **CGC 8**: 4 sales, newest 2026-12-06 at $174
+- **CGC 7**: 2 sales, newest 2024-08-04 at $42
+- **BGS 10**: 2 sales, newest 2024-04-10 at $258
+- **BGS 9.5**: 2 sales, newest 2026-05-08 at $700
 - **BGS 9**: 1 sale, newest 2026-10-29 at $509
+- **BGS 8**: 1 sale, newest 2026-11-18 at $163
+- **CGC 2.5**: 1 sale, newest 2026-05-31 at $52
+- **CGC 5**: 4 sales, newest 2026-11-22 at $91
+- **CGC 6**: 4 sales, newest 2026-10-25 at $62
+- **CGC Pristine 10**: 4 sales, newest 2026-08-10 at $5,500
 
 ## 2009 Pokémon Charizard Half-Deck Japanese Holo Charizard G #1
 `charizard-g-japanese-half-deck-holo-1` · checked 2026-12-16 · -
@@ -60364,11 +60381,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-12-10 at $250
 
 ## 2009 Pokémon Movie Commemoration Random Pack Japanese Arceus #21
-`arceus-japanese-movie-commemoration-random-pack-21` · checked 2026-12-16 · -
+`arceus-japanese-movie-commemoration-random-pack-21` · checked 2026-12-17 · https://alt.xyz/itm/bf5a9ec0-db7b-466c-ab4f-97cb67e1b87a/sold
 
-- **PSA 10**: 12 sales, newest 2026-12-05 at $444
-- **PSA 9**: 1 sale, newest 2026-10-06 at $250
-- **BBlack Label 10**: 2 sales, newest 2026-10-04 at $3,120
+- **PSA 10**: 11 sales, newest 2026-12-05 at $453
+- **PSA 9**: 16 sales, newest 2026-12-15 at $100
+- **PSA 8**: 16 sales, newest 2026-11-28 at $66
+- **PSA 7**: 9 sales, newest 2026-08-31 at $33
+- **PSA 6**: 7 sales, newest 2026-06-17 at $40
+- **PSA 5**: 1 sale, newest 2023-11-12 at $13
+- **PSA 4**: 1 sale, newest 2025-12-18 at $38
+- **PSA 1**: 1 sale, newest 2026-07-27 at $155
+- **CGC 10**: 6 sales, newest 2026-10-05 at $195
+- **CGC 9.5**: 1 sale, newest 2024-10-02 at $38
+- **CGC 9**: 3 sales, newest 2026-11-02 at $100
+- **CGC 8**: 2 sales, newest 2026-03-15 at $40
+- **BGS 9.5**: 3 sales, newest 2026-03-28 at $60
+- **BGS Black Label 10**: 6 sales, newest 2026-10-04 at $3,120
+- **CGC 4**: 1 sale, newest 2026-02-01 at $17
+- **CGC 5**: 1 sale, newest 2026-11-29 at $18
+- **CGC Pristine 10**: 3 sales, newest 2026-07-28 at $450
 
 ## 2009 Pokémon Movie Commemoration Random Pack Japanese Holo Arceus #20
 `arceus-japanese-movie-commemoration-random-pack-holo-20` · checked 2026-12-16 · -
