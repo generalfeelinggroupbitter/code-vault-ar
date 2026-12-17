@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 342573 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 342649 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -60374,9 +60374,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-09-13 at $750
 
 ## 2009 Pokémon Japanese Heartgold Collection 1st Edition Mareep-Reverse #31
-`mareep-reverse-japanese-collection-1st-edition-reverse-holo-31` · checked 2026-12-16 · -
+`mareep-reverse-japanese-collection-1st-edition-reverse-holo-31` · checked 2026-12-17 · https://alt.xyz/itm/8307805d-4e8a-4cc4-91f6-dbead0d0e8a9/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-12 at $499
+- **PSA 10**: 16 sales, newest 2026-12-12 at $499
+- **PSA 9**: 4 sales, newest 2026-11-12 at $30
+- **PSA 8**: 2 sales, newest 2024-01-24 at $8
 
 ## 2009 Pokémon Japanese Heartgold Collection Lightning Energy
 `lightning-energy-japanese-collection` · checked 2026-12-16 · -
@@ -64582,9 +64584,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-10-29 at $600
 
 ## 2009 Pokémon Shaymin Lv X Collection Pack Holo Glaceon #5
-`glaceon-shaymin-lv-collection-pack-holo-5` · checked 2026-12-16 · -
+`glaceon-shaymin-lv-collection-pack-holo-5` · checked 2026-12-17 · https://alt.xyz/itm/0427c7ad-9bac-4eb6-ad7d-a51c40189c0d/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-03 at $270
+- **PSA 10**: 15 sales, newest 2026-12-03 at $270
+- **PSA 9**: 14 sales, newest 2026-11-16 at $100
+- **PSA 8**: 8 sales, newest 2026-08-20 at $41
+- **PSA 7**: 2 sales, newest 2026-08-03 at $35
+- **CGC 10**: 13 sales, newest 2026-12-06 at $106
+- **CGC 9**: 4 sales, newest 2026-10-02 at $75
+- **CGC 8.5**: 1 sale, newest 2026-02-08 at $14
+- **BGS 10**: 3 sales, newest 2024-08-11 at $113
+- **BGS 9.5**: 3 sales, newest 2026-02-28 at $54
+- **BGS 9**: 1 sale, newest 2026-09-28 at $74
+- **BGS 7**: 1 sale, newest 2026-11-19 at $21
+- **CGC Pristine 10**: 6 sales, newest 2026-10-04 at $250
+- **PSA Authentic**: 1 sale, newest 2022-04-02 at $2,795
 
 ## 2009 Pokémon Soulsilver Collection 1st Edition Japanese Alph Lithograph #71
 `alph-lithograph-japanese-collection-1st-edition-71` · checked 2026-12-17 · https://alt.xyz/itm/7958996f-1c94-4c58-a2f5-807ae63bc052/sold

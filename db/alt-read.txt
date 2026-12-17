@@ -7882,3 +7882,5 @@ moltres-japanese-beat-of-frontier-1st-edition-98 | ONEREAD-DONE | 2026-12-17 | r
 sentret-japanese-legend-promo-holo-22 | ONEREAD-DONE | 2026-12-17 | replaced 9 sales (last 12 months + Alt's span per grade) with 51 from Alt; pop 14 grades
 noctowl-japanese-collection-1st-edition-holo-59 | ONEREAD-DONE | 2026-12-17 | replaced 17 sales (last 12 months + Alt's span per grade) with 60 from Alt; pop 22 grades
 crobat-g-platinum-reverse-holo-47 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 10 from Alt; pop 13 grades
+mareep-reverse-japanese-collection-1st-edition-reverse-holo-31 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 22 from Alt; pop 5 grades
+glaceon-shaymin-lv-collection-pack-holo-5 | ONEREAD-DONE | 2026-12-17 | replaced 16 sales (last 12 months + Alt's span per grade) with 72 from Alt; pop 25 grades
