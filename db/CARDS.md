@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 345338 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 345441 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -60378,9 +60378,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-06-15 at $85
 
 ## 2009 Pokémon Japanese Beat of the Frontier 1st Edition Regigigas Fb #87
-`regigigas-fb-japanese-beat-of-frontier-1st-edition-87` · checked 2026-12-16 · -
+`regigigas-fb-japanese-beat-of-frontier-1st-edition-87` · checked 2026-12-17 · https://alt.xyz/itm/c95ac926-3eb3-4c4a-84d6-16498d23caf8/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-23 at $225
+- **PSA 10**: 16 sales, newest 2026-11-23 at $225
+- **PSA 9**: 13 sales, newest 2026-08-30 at $35
+- **PSA 8**: 2 sales, newest 2024-11-11 at $10
+- **PSA 6**: 1 sale, newest 2024-02-25 at $14
+- **CGC 10**: 7 sales, newest 2026-10-02 at $36
+- **CGC 9.5**: 5 sales, newest 2026-04-12 at $14
+- **CGC 9**: 4 sales, newest 2026-11-15 at $26
+- **CGC 8**: 4 sales, newest 2026-11-03 at $27
+- **BGS 9.5**: 3 sales, newest 2025-11-19 at $25
+- **CGC Pristine 10**: 2 sales, newest 2026-09-25 at $130
 
 ## 2009 Pokémon Japanese Beat of the Frontier Milotic #34
 `milotic-japanese-beat-of-frontier-34` · checked 2026-12-16 · -
@@ -65086,9 +65095,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 10**: 1 sale, newest 2024-04-27 at $33
 
 ## 2009 Pokémon Soulsilver Collection 1st Edition Japanese Sudowoodo #47
-`sudowoodo-japanese-collection-1st-edition-47` · checked 2026-12-16 · -
+`sudowoodo-japanese-collection-1st-edition-47` · checked 2026-12-17 · https://alt.xyz/itm/9311919e-e5ad-46ed-bab9-55964b4fb65f/sold
 
-- **PSA 10**: 4 sales, newest 2026-10-13 at $220
+- **PSA 10**: 15 sales, newest 2026-12-02 at $193
+- **PSA 9**: 11 sales, newest 2026-10-21 at $91
+- **PSA 8**: 6 sales, newest 2026-07-03 at $21
+- **PSA 7**: 1 sale, newest 2025-04-25 at $20
+- **PSA 5**: 1 sale, newest 2026-05-15 at $21
+- **CGC 10**: 4 sales, newest 2026-11-25 at $100
+- **CGC 9**: 2 sales, newest 2026-12-06 at $20
+- **CGC 8.5**: 1 sale, newest 2026-11-16 at $40
+- **CGC 8**: 1 sale, newest 2026-12-06 at $20
+- **CGC 7**: 1 sale, newest 2026-04-26 at $15
+- **BGS 10**: 1 sale, newest 2025-07-07 at $74
+- **CGC Pristine 10**: 9 sales, newest 2026-11-07 at $220
 
 ## 2009 Pokémon Soulsilver Collection 1st Edition Japanese Xatu #43
 `xatu-japanese-collection-1st-edition-43` · checked 2026-12-16 · -
