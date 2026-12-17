@@ -7801,3 +7801,5 @@ arceus-japanese-dpt-p-promo-40 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (l
 gallade-4-lv-x-platinum-rising-rivals-holo-106 | ONEREAD-DONE | 2026-12-17 | replaced 10 sales (last 12 months + Alt's span per grade) with 83 from Alt; pop 28 grades
 mismagius-gl-lv-x-japanese-special-pack-promo-11 | ONEREAD-DONE | 2026-12-17 | replaced 11 sales (last 12 months + Alt's span per grade) with 101 from Alt; pop 32 grades
 piplup-m-japanese-movie-commemoration-random-pack-7 | ONEREAD-DONE | 2026-12-17 | replaced 6 sales (last 12 months + Alt's span per grade) with 57 from Alt; pop 23 grades
+ampharos-platinum-holo-1 | ONEREAD-DONE | 2026-12-17 | replaced 6 sales (last 12 months + Alt's span per grade) with 82 from Alt; pop 28 grades
+charmeleon-platinum-arceus-reverse-holo-35 | ONEREAD-DONE | 2026-12-17 | replaced 6 sales (last 12 months + Alt's span per grade) with 57 from Alt; pop 18 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 339719 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 339846 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -61538,10 +61538,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 3 sales, newest 2026-10-26 at $550
 
 ## 2009 Pokémon Platinum Arceus Reverse Holo Charmeleon #35
-`charmeleon-platinum-arceus-reverse-holo-35` · checked 2026-12-16 · -
+`charmeleon-platinum-arceus-reverse-holo-35` · checked 2026-12-17 · https://alt.xyz/itm/9f37a11a-2327-4dde-a716-c3488c7a032f/sold
 
-- **PSA 9**: 4 sales, newest 2026-10-15 at $1,000
-- **PSA 8**: 2 sales, newest 2026-11-13 at $250
+- **PSA 10**: 4 sales, newest 2023-10-01 at $310
+- **PSA 9**: 12 sales, newest 2026-10-15 at $1,000
+- **PSA 8**: 12 sales, newest 2026-11-13 at $250
+- **PSA 7**: 2 sales, newest 2026-09-13 at $45
+- **PSA 6**: 3 sales, newest 2026-11-01 at $51
+- **PSA 2**: 3 sales, newest 2021-10-31 at $8
+- **CGC 9**: 11 sales, newest 2026-11-08 at $56
+- **CGC 8.5**: 2 sales, newest 2026-04-19 at $20
+- **CGC 8**: 5 sales, newest 2026-10-05 at $56
+- **BGS 9**: 1 sale, newest 2026-03-14 at $50
+- **CGC 7.5**: 2 sales, newest 2026-04-26 at $20
 
 ## 2009 Pokémon Platinum Arceus Reverse Holo Gastly #36
 `gastly-platinum-arceus-reverse-holo-36` · checked 2026-12-16 · -
@@ -61739,13 +61748,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 2 sales, newest 2026-06-24 at $600
 
 ## 2009 Pokémon Platinum Holo Ampharos #1
-`ampharos-platinum-holo-1` · checked 2026-12-16 · -
+`ampharos-platinum-holo-1` · checked 2026-12-17 · https://alt.xyz/itm/80bcd98c-2004-450a-9beb-9d248709e707/sold
 
-- **PSA 9**: 2 sales, newest 2026-11-22 at $950
-- **PSA 8**: 1 sale, newest 2026-10-11 at $235
-- **CGC 10**: 1 sale, newest 2026-10-31 at $1,000
+- **PSA 10**: 2 sales, newest 2025-06-22 at $2,000
+- **PSA 9**: 16 sales, newest 2026-11-22 at $950
+- **PSA 8**: 15 sales, newest 2026-10-11 at $235
+- **PSA 7**: 11 sales, newest 2026-12-06 at $67
+- **PSA 6**: 3 sales, newest 2026-06-02 at $29
+- **PSA 5**: 1 sale, newest 2021-06-28 at $26
+- **PSA 4**: 1 sale, newest 2026-03-24 at $17
+- **PSA 1**: 1 sale, newest 2026-01-03 at $34
+- **CGC 10**: 2 sales, newest 2026-10-31 at $1,000
 - **CGC 9.5**: 1 sale, newest 2026-09-25 at $219
-- **CGC 9**: 1 sale, newest 2026-11-01 at $259
+- **CGC 9**: 13 sales, newest 2026-11-01 at $259
+- **CGC 8.5**: 7 sales, newest 2026-12-06 at $76
+- **CGC 8**: 3 sales, newest 2026-01-29 at $30
+- **BGS 9**: 1 sale, newest 2026-02-02 at $17
+- **BGS 8**: 1 sale, newest 2026-10-08 at $70
+- **CGC 6**: 2 sales, newest 2026-03-01 at $20
+- **CGC 7.5**: 1 sale, newest 2025-03-02 at $12
+- **CGC Pristine 10**: 1 sale, newest 2025-01-12 at $189
 
 ## 2009 Pokémon Platinum Holo Blastoise #2
 `blastoise-platinum-holo-2` · checked 2026-12-16 · -
