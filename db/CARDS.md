@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 334137 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 334223 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -58952,10 +58952,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-10-18 at $365
 
 ## 2009 Pokémon Beat of the Frontier Unlimited Japanese Absol G Lv X #65
-`absol-g-lv-x-japanese-beat-of-frontier-65` · checked 2026-12-16 · -
+`absol-g-lv-x-japanese-beat-of-frontier-65` · checked 2026-12-17 · https://alt.xyz/itm/7378cc30-c30f-4b51-abc8-a1c9b493dcae/sold
 
-- **PSA 10**: 1 sale, newest 2026-09-30 at $4,212
-- **PSA 9**: 1 sale, newest 2026-10-28 at $250
+- **PSA 10**: 9 sales, newest 2026-09-30 at $4,212
+- **PSA 9**: 11 sales, newest 2026-10-28 at $250
+- **PSA 8**: 1 sale, newest 2023-07-16 at $31
+- **PSA 7**: 1 sale, newest 2026-05-19 at $75
+- **PSA 6**: 1 sale, newest 2025-02-11 at $21
+- **CGC 10**: 1 sale, newest 2025-10-08 at $250
+- **CGC 8**: 1 sale, newest 2024-09-26 at $22
 
 ## 2009 Pokémon Beat of the Frontier Unlimited Japanese Blaziken #19
 `blaziken-japanese-beat-of-frontier-19` · checked 2026-12-16 · -
@@ -60991,18 +60996,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 2 sales, newest 2026-10-21 at $400
 
 ## 2009 Pokémon Platinum Arceus Reverse Holo Gengar #17
-`gengar-platinum-arceus-reverse-holo-17` · checked 2026-12-16 · -
+`gengar-platinum-arceus-reverse-holo-17` · checked 2026-12-17 · https://alt.xyz/itm/7756a67c-374c-48a8-aa2e-ba216b409de3/sold
 
-- **PSA 9**: 2 sales, newest 2026-10-27 at $4,550
-- **PSA 8**: 9 sales, newest 2026-11-29 at $1,050
-- **PSA 7**: 5 sales, newest 2026-11-25 at $275
-- **PSA 6**: 3 sales, newest 2026-12-13 at $265
+- **PSA 9**: 15 sales, newest 2026-10-27 at $4,550
+- **PSA 8**: 16 sales, newest 2026-11-29 at $1,050
+- **PSA 7**: 16 sales, newest 2026-11-25 at $275
+- **PSA 6**: 10 sales, newest 2026-12-13 at $265
 - **PSA 5**: 1 sale, newest 2026-10-01 at $203
-- **PSA 3**: 1 sale, newest 2026-11-04 at $200
+- **PSA 4**: 1 sale, newest 2026-05-22 at $100
+- **PSA 3**: 3 sales, newest 2026-11-04 at $200
 - **PSA 1**: 1 sale, newest 2026-10-02 at $210
-- **CGC 9**: 1 sale, newest 2026-11-22 at $1,075
-- **CGC 8.5**: 3 sales, newest 2026-11-21 at $517
-- **CGC 8**: 3 sales, newest 2026-11-08 at $405
+- **CGC 9.5**: 3 sales, newest 2026-06-23 at $720
+- **CGC 9**: 3 sales, newest 2026-11-22 at $1,075
+- **CGC 8.5**: 4 sales, newest 2026-11-21 at $517
+- **CGC 8**: 6 sales, newest 2026-11-08 at $405
+- **CGC 7**: 2 sales, newest 2024-01-16 at $24
+- **CGC 5**: 1 sale, newest 2026-11-16 at $180
+- **CGC 6.5**: 4 sales, newest 2026-03-14 at $175
+- **CGC Authentic**: 1 sale, newest 2026-04-26 at $98
+- **PSA Authentic**: 4 sales, newest 2026-10-25 at $255
+- **SGC 7**: 1 sale, newest 2023-07-08 at $53
 
 ## 2009 Pokémon Platinum Arceus Reverse Holo Haunter #41
 `haunter-platinum-arceus-reverse-holo-41` · checked 2026-12-16 · -
