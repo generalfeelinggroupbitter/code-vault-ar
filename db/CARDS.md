@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 344900 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 345002 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -59274,10 +59274,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-06-14 at $23
 
 ## 2009 Pokémon Beat of the Frontier Japanese 1st Edition Holo Magmortar #18
-`magmortar-japanese-beat-of-frontier-1st-edition-holo-18` · checked 2026-12-16 · -
+`magmortar-japanese-beat-of-frontier-1st-edition-holo-18` · checked 2026-12-17 · https://alt.xyz/itm/1471d104-06bd-4d80-90f3-024bfd5d0798/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-06 at $208
-- **BGS 10**: 1 sale, newest 2026-09-20 at $300
+- **PSA 10**: 16 sales, newest 2026-12-06 at $208
+- **PSA 9**: 14 sales, newest 2026-11-01 at $91
+- **PSA 8**: 2 sales, newest 2026-09-22 at $35
+- **PSA 7**: 1 sale, newest 2024-08-14 at $12
+- **CGC 10**: 10 sales, newest 2026-10-18 at $40
+- **CGC 9.5**: 2 sales, newest 2026-04-26 at $12
+- **CGC 8.5**: 1 sale, newest 2026-11-08 at $10
+- **CGC 8**: 2 sales, newest 2026-06-02 at $22
+- **BGS 10**: 2 sales, newest 2026-09-20 at $300
+- **BGS 9**: 1 sale, newest 2026-08-30 at $15
+- **CGC 6.5**: 1 sale, newest 2026-02-11 at $8
+- **CGC Pristine 10**: 5 sales, newest 2026-10-16 at $126
 
 ## 2009 Pokémon Beat of the Frontier Japanese 1st Edition Holo Rayquaza #78
 `rayquaza-japanese-beat-of-frontier-1st-edition-holo-78` · checked 2026-12-17 · https://alt.xyz/itm/002e7838-3395-45ea-8c4c-aec953779387/sold
@@ -62983,9 +62993,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 8.5**: 2 sales, newest 2022-04-24 at $100
 
 ## 2009 Pokémon Platinum Rising Rivals Cosmos Holo Gallade #20
-`gallade-platinum-rising-rivals-cosmos-holo-20` · checked 2026-12-16 · -
+`gallade-platinum-rising-rivals-cosmos-holo-20` · checked 2026-12-17 · https://alt.xyz/itm/71ec4241-18c6-4f19-b96c-36fd67fe0803/sold
 
-- **PSA 8**: 2 sales, newest 2026-12-06 at $221
+- **PSA 10**: 5 sales, newest 2026-01-07 at $2,100
+- **PSA 9**: 10 sales, newest 2026-03-22 at $123
+- **PSA 8**: 11 sales, newest 2026-12-06 at $221
+- **PSA 7**: 8 sales, newest 2026-10-13 at $50
+- **PSA 6**: 2 sales, newest 2025-10-20 at $17
+- **PSA 5**: 3 sales, newest 2026-08-26 at $19
+- **CGC 9**: 4 sales, newest 2026-11-08 at $28
+- **CGC 8**: 3 sales, newest 2026-11-29 at $23
+- **CGC 7**: 1 sale, newest 2025-10-05 at $8
+- **CGC 6**: 1 sale, newest 2025-11-08 at $12
+- **CGC Authentic**: 2 sales, newest 2026-06-16 at $14
 
 ## 2009 Pokémon Platinum Rising Rivals Cracked Ice Flareon-Reverse #60
 `flareon-reverse-platinum-rising-rivals-cracked-ice-reverse-holo-60` · checked 2026-12-17 · https://alt.xyz/itm/f1b720ab-ba81-49e4-9ccf-dc76218bd7a6/sold
