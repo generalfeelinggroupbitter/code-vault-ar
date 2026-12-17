@@ -76,8 +76,8 @@ export function findQuad(src, guide, opts = {}) {
     const tol = opts.rectTol || 0.16; if (Math.abs(l.s - r.s) > tol || Math.abs(t.s - b.s) > tol || Math.abs((l.s + r.s) / 2 + (t.s + b.s) / 2) > Math.min(0.1, tol)) continue;
     const qq = [meet(l, t), meet(r, t), meet(r, b), meet(l, b)];
     const wT = dist(qq[0], qq[1]), wB = dist(qq[3], qq[2]), hL = dist(qq[0], qq[3]), hR = dist(qq[1], qq[2]), asp = (wT + wB) / (hL + hR);
-    if (Math.abs(asp - want) > 0.05 || wT < gd.w * 0.45 || hL < gd.h * 0.45 || Math.max(wT, wB) / Math.min(wT, wB) > 1.25 || Math.max(hL, hR) / Math.min(hL, hR) > 1.25) continue;
-    const area = (wT + wB) * (hL + hR) / 4, sc = 0.5 * (l.sc + r.sc + t.sc + b.sc) - 12 * Math.abs(asp - want) + 4 * Math.min(1.4, area / gA);   // the outermost slab-shaped box wins
+    if (Math.abs(asp - want) > (opts.aspTol || 0.05) || wT < gd.w * 0.45 || hL < gd.h * 0.45 || Math.max(wT, wB) / Math.min(wT, wB) > 1.25 || Math.max(hL, hR) / Math.min(hL, hR) > 1.25) continue;
+    const area = (wT + wB) * (hL + hR) / 4, sc = 0.5 * (l.sc + r.sc + t.sc + b.sc) - 12 * Math.abs(asp - want) + (opts.inner ? -6 * Math.abs(area / gA - 1) : 4 * Math.min(1.4, area / gA));   // the outermost slab-shaped box wins (for the card inside a slab: the one the expected size)
     const off = (Math.abs(l.o - gd.x) + Math.abs(r.o - gd.x - gd.w)) / gd.w + (Math.abs(t.o - gd.y) + Math.abs(b.o - gd.y - gd.h)) / gd.h;   // people line the slab up with the frame
     const scAll = sc - 3 * off;
     if (!top || scAll > top.sc) top = { sc: scAll, qq };
@@ -284,6 +284,9 @@ export function aspectOf(q) {
 // frames: [{src, q}] with the most front-on first. Returns a canvas: the finished scan.
 // The first frame's edges set the crop; every other frame is lined up to it by following points across the slab (so small errors
 // in finding each frame's edges never double the picture), then the frames are blended without glare.
+// every scan comes out this size, the card in the same place (from graders' slabs: sides 13% of the card's width, above the card 43% of
+// its height for the label, below it 9%)
+const SLAB = { side: 0.13, top: 0.43, bottom: 0.09 }, SCAN_W = 1000, SCAN_H = Math.round(1000 * (1 + SLAB.top + SLAB.bottom) / ((1 + 2 * SLAB.side) * 0.716));
 const expandQ = (q, m) => { const Hn = homography([[0, 0], [1, 0], [1, 1], [0, 1]], q); return Hn ? [[-m, -m], [1 + m, -m], [1 + m, 1 + m], [-m, 1 + m]].map(([x, y]) => applyH(Hn, x, y)) : q; };
 export function scanFromFrames(frames, outW = 1000, info) {
   if (!frames.length) return null;
@@ -302,7 +305,8 @@ export function scanFromFrames(frames, outW = 1000, info) {
   }
   if (info) { info.used = used; info.size = [W, H]; }
   const fused = onWhite(fuseFrames(list, W, H), W, H);
-  const pol = polishSlab(fused, M, info) || cropMargin(fused, M);
+  let pol = polishSlab(fused, M, info);
+  if (!pol) { const c = cropMargin(fused, M); pol = document.createElement("canvas"); pol.width = SCAN_W; pol.height = SCAN_H; pol.getContext("2d").drawImage(c, 0, 0, SCAN_W, SCAN_H); }   // same size either way
   const px = pol.getContext("2d").getImageData(0, 0, pol.width, pol.height).data;
   return onWhite(finishScan(px, pol.width, pol.height), pol.width, pol.height);
 }
@@ -312,8 +316,8 @@ function cropMargin(c, M) { const W = Math.round(c.width / (1 + 2 * M)), H = Mat
 // then crop off the margin and darken what shows through the clear plastic. Returns a canvas, or null to keep the plain crop.
 export function polishSlab(src, M, info) {
   const sw0 = src.width, sh0 = src.height;
-  const cw0 = sw0 * 0.62, guide = { x: (sw0 - cw0) / 2, y: sh0 * 0.36, w: cw0, h: cw0 / 0.716 };
-  const card = findQuad(src, guide, { aspect: 0.716, maxSide: 480, rectTol: 0.06 });
+  const cw0 = sw0 * 0.66, guide = { x: (sw0 - cw0) / 2, y: sh0 * 0.345, w: cw0, h: cw0 / 0.716 };
+  const card = findQuad(src, guide, { aspect: 0.716, aspTol: 0.022, maxSide: 560, rectTol: 0.06, inner: true });   // the card itself, not the slab or its well
   if (!card) { if (info) info.polish = "no card"; return null; }
   const cwd = (dist(card[0], card[1]) + dist(card[3], card[2])) / 2, chd = (dist(card[0], card[3]) + dist(card[1], card[2])) / 2;
   if (cwd < sw0 * 0.48 || cwd > sw0 * 0.8 || Math.abs(cwd / chd - 0.716) > 0.035) { if (info) info.polish = "card unsure"; return null; }
@@ -324,24 +328,26 @@ export function polishSlab(src, M, info) {
   const big = rect.some((r, i) => dist(r, card[i]) > sw0 * 0.1);   // a very big change means the card may be misread: don't straighten, only darken around it
   const fixed = big ? src.getContext("2d").getImageData(0, 0, sw0, sh0).data : warpH(src, Hc, sw0, sh0);
   const cardOut = big ? card : rect;
-  // 17 Dec 21:15 (owner: "some parts are cropped off"): the crop takes a little more than the slab's found edges (more at the top, where
-  // the grader's name sits), and everything beside and below the card, and above the slab's top edge, goes dark like a scanner's black lid
-  const ox0 = Math.round(sw0 * M / (1 + 2 * M)), oy0 = Math.round(sh0 * M / (1 + 2 * M)), Wi = sw0 - 2 * ox0, Hi = sh0 - 2 * oy0;
-  const eS = Math.round(Wi * 0.035), eT = Math.round(Hi * 0.07), eB = Math.round(Hi * 0.03), ox = ox0 - eS, oy = oy0 - eT, W = Wi + 2 * eS, H = Hi + eT + eB;
+  // 17 Dec 21:28 (owner: "the front is smaller than the back? can both be always the same size"): the slab is cut out around the card
+  // with the same proportions every time (the card sits in the same place on every grader's slab), so every scan, front and back,
+  // comes out the same size with the card in the same place; and nothing but the card and the label is kept (no fingers, no table)
+  const cq = cardOut, cxs = cq.map((p) => p[0]), cys = cq.map((p) => p[1]);
+  const c0 = Math.min(...cxs), c1 = Math.max(...cxs), r0 = Math.min(...cys), r1 = Math.max(...cys), cw = c1 - c0, ch = r1 - r0;
+  const X0 = c0 - SLAB.side * cw, Y0 = r0 - SLAB.top * ch, SW = cw * (1 + 2 * SLAB.side), SH = ch * (1 + SLAB.top + SLAB.bottom);
+  const W = SCAN_W, H = SCAN_H, k = W / SW;
   const out = document.createElement("canvas"); out.width = W; out.height = H; const g = out.getContext("2d"); g.fillStyle = "#151515"; g.fillRect(0, 0, W, H);
   const tmp = document.createElement("canvas"); tmp.width = sw0; tmp.height = sh0; tmp.getContext("2d").putImageData(new ImageData(fixed, sw0, sh0), 0, 0);
-  g.drawImage(tmp, -ox, -oy);
-  const d = g.getImageData(0, 0, W, H), p = d.data, cq = cardOut.map(([x, y]) => [x - ox, y - oy]);
-  const c0 = Math.min(cq[0][0], cq[3][0]), c1 = Math.max(cq[1][0], cq[2][0]), r0 = Math.min(cq[0][1], cq[1][1]), r1 = Math.max(cq[2][1], cq[3][1]);
-  const Hin = homography(cq, [[0, 0], [1, 0], [1, 1], [0, 1]]), inCard = (x, y) => { const [u, v] = applyH(Hin, x, y); const e = 0.008; return u > -e && u < 1 + e && v > -e && v < 1 + e; };
-  const pad = Math.round(W * 0.008), cw = c1 - c0, xs0 = Math.max(0, Math.round(c0 - cw * 0.06)), xs1 = Math.min(W, Math.round(c1 + cw * 0.06));
-  // the label and the grader's name sit in a band above the card about half the card's height tall on every grader's slab; above it is
-  // the table or a hand
-  const topY = Math.max(0, Math.round(r0 - (r1 - r0) * 0.45));
+  g.drawImage(tmp, X0, Y0, SW, SH, 0, 0, W, H);
+  const d = g.getImageData(0, 0, W, H), p = d.data, q = cq.map(([x, y]) => [(x - X0) * k, (y - Y0) * (H / SH)]);
+  const Hin = homography(q, [[0, 0], [1, 0], [1, 1], [0, 1]]), inCard = (x, y) => { const [u, v] = applyH(Hin, x, y); const e = 0.006; return u > -e && u < 1 + e && v > -e && v < 1 + e; };
+  const kc0 = (c0 - X0) * k, kc1 = (c1 - X0) * k, kr0 = (r0 - Y0) * (H / SH), lab0 = kc0 - cw * k * 0.03, lab1 = kc1 + cw * k * 0.03, labTop = H * 0.015, pad = Math.round(W * 0.006);
+  // the label itself: the bright rows of the band (its white card), plus a little above for the grader's name strip; the clear plastic
+  // between the label and the card (where a hand shows through) goes dark too
+  const lb = labelBox(p, W, H, kr0, kc0, kc1), lTop = lb ? Math.max(labTop, lb[1] - H * 0.04) : labTop, lBot = lb ? Math.min(kr0 - pad, lb[3] + H * 0.006) : kr0 - pad;
   const dark = (o) => { const v = 16 + (p[o] * 0.3 + p[o + 1] * 0.59 + p[o + 2] * 0.11) * 0.22; p[o] = p[o + 1] = p[o + 2] = v; };
   for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) {
-    if (y < r0 - pad) { if (x >= xs0 && x < xs1 && y >= topY - 2) continue; }   // the label and the grader's name above the card stay as they are
-    else if (x > c0 - pad && x < c1 + pad && y < r1 + pad && inCard(x, y)) continue;   // the card
+    if (y < kr0 - pad) { if (x >= (lb ? Math.max(lab0, lb[0]) : lab0) && x < (lb ? Math.min(lab1, lb[2]) : lab1) && y >= lTop && y < lBot) continue; }   // the label, with the grader's name
+    else if (inCard(x, y)) continue;   // the card
     dark((y * W + x) * 4);
   }
   g.putImageData(d, 0, 0);
@@ -351,9 +357,13 @@ export function polishSlab(src, M, info) {
 // the label: the band above the card where the rows are mostly bright or busy (printing); returns [x0, y0, x1, y1] or null
 function labelBox(p, W, H, cardTop, cx0, cx1) {
   const y1max = Math.round(cardTop - W * 0.02), rows = [];
-  for (let y = Math.round(W * 0.03); y < y1max; y++) { let n = 0, c = 0; for (let x = Math.round(cx0); x < cx1; x += 2) { const o = (y * W + x) * 4, L = p[o] * 0.3 + p[o + 1] * 0.59 + p[o + 2] * 0.11; if (L > 140) n++; c++; } rows.push([y, n / c]); }
+  for (let y = Math.round(W * 0.03); y < y1max; y++) { let n = 0, c = 0; for (let x = Math.round(cx0); x < cx1; x += 2) { const o = (y * W + x) * 4, L = p[o] * 0.3 + p[o + 1] * 0.59 + p[o + 2] * 0.11, sat = Math.max(p[o], p[o + 1], p[o + 2]) - Math.min(p[o], p[o + 1], p[o + 2]); if (L > 140 && sat < 45) n++; c++; } rows.push([y, n / c]); }   // white label stock, not a pink finger
   let bs = -1, be = -1, s = -1; for (const [y, f] of rows) { if (f > 0.45) { if (s < 0) s = y; if (y - s > be - bs) { bs = s; be = y; } } else s = -1; }
   if (bs < 0 || be - bs < W * 0.08) return null;
+  // trim plain rows off both ends (clear plastic with something light behind it): the label's rows carry printing, plain plastic doesn't
+  const ink = (y) => { let e = 0, c = 0; for (let x = Math.round(cx0) + 2; x < cx1 - 2; x += 2) { const o = (y * W + x) * 4; e += Math.abs(p[o] - p[o - 8]) + Math.abs(p[o + 1] - p[o - 7]); c++; } return e / (c || 1); };
+  const inks = []; for (let y = bs; y <= be; y++) inks.push(ink(y)); const med = [...inks].sort((a, b) => a - b)[inks.length >> 1];
+  while (bs < be && ink(bs) < med * 0.25 && ink(bs + 1) < med * 0.25) bs++; while (be > bs && ink(be) < med * 0.25 && ink(be - 1) < med * 0.25) be--;
   let xa = cx0, xb = cx1;
   const colOk = (x) => { let n = 0, c = 0; for (let y = bs; y <= be; y += 2) { const o = (y * W + x) * 4; if (p[o] * 0.3 + p[o + 1] * 0.59 + p[o + 2] * 0.11 > 140) n++; c++; } return n / c > 0.35; };
   while (xa > W * 0.04 && colOk(Math.round(xa - 2))) xa -= 2; while (xb < W * 0.96 && colOk(Math.round(xb + 2))) xb += 2;
