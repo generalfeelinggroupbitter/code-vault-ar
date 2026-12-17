@@ -7904,3 +7904,4 @@ regigigas-platinum-supreme-victors-holo-9 | ONEREAD-DONE | 2026-12-17 | replaced
 munchlax-platinum-rising-rivals-reverse-holo-70 | ONEREAD-DONE | 2026-12-17 | replaced 3 sales (last 12 months + Alt's span per grade) with 9 from Alt; pop 10 grades
 espeon-4-platinum-rising-rivals-reverse-holo-18 | ONEREAD-DONE | 2026-12-17 | replaced 5 sales (last 12 months + Alt's span per grade) with 54 from Alt; pop 19 grades
 phanpy-japanese-legend-promo-holo-9 | ONEREAD-DONE | 2026-12-17 | replaced 9 sales (last 12 months + Alt's span per grade) with 42 from Alt; pop 8 grades
+arcanine-japanese-collection-1st-edition-holo-14 | ONEREAD-DONE | 2026-12-17 | replaced 17 sales (last 12 months + Alt's span per grade) with 95 from Alt; pop 28 grades

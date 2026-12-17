@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 343384 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 343462 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -59978,10 +59978,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 8 sales, newest 2026-11-13 at $276
 
 ## 2009 Pokémon Heartgold Collection Japanese 1st Edition Holo Arcanine #14
-`arcanine-japanese-collection-1st-edition-holo-14` · checked 2026-12-16 · -
+`arcanine-japanese-collection-1st-edition-holo-14` · checked 2026-12-17 · https://alt.xyz/itm/dfeb9060-a974-40f0-af03-6a0e9c9a89ec/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-06 at $272
-- **BGS 9.5**: 1 sale, newest 2026-10-18 at $250
+- **PSA 10**: 14 sales, newest 2026-12-06 at $272
+- **PSA 9**: 16 sales, newest 2026-11-26 at $66
+- **PSA 8**: 16 sales, newest 2026-12-15 at $48
+- **PSA 7**: 3 sales, newest 2024-05-19 at $12
+- **PSA 6**: 1 sale, newest 2025-11-22 at $31
+- **PSA 5**: 1 sale, newest 2024-03-26 at $15
+- **PSA 4**: 3 sales, newest 2026-05-11 at $9
+- **PSA 1**: 1 sale, newest 2024-01-07 at $11
+- **CGC 10**: 4 sales, newest 2026-11-06 at $161
+- **CGC 9.5**: 1 sale, newest 2026-01-11 at $26
+- **CGC 9**: 3 sales, newest 2026-10-18 at $32
+- **CGC 8**: 1 sale, newest 2025-06-12 at $20
+- **BGS 10**: 5 sales, newest 2026-04-05 at $355
+- **BGS 9.5**: 6 sales, newest 2026-10-18 at $250
+- **BGS 9**: 1 sale, newest 2022-10-29 at $50
+- **CGC 4.5**: 1 sale, newest 2026-08-02 at $12
+- **CGC 6.5**: 1 sale, newest 2025-09-25 at $6
+- **CGC 7.5**: 2 sales, newest 2025-08-24 at $27
+- **CGC Authentic**: 5 sales, newest 2026-11-29 at $23
+- **CGC Pristine 10**: 10 sales, newest 2026-12-04 at $256
 
 ## 2009 Pokémon Heartgold Collection Japanese 1st Edition Holo Donphan #46
 `donphan-japanese-collection-1st-edition-holo-46` · checked 2026-12-17 · https://alt.xyz/itm/7e152f50-3d8a-47eb-baaa-4489f2609f13/sold
