@@ -117,7 +117,7 @@ a.fn { text-decoration: none; }
 .item .tag { font: 700 10px Poppins, sans-serif; letter-spacing: .1em; color: #111; background: linear-gradient(135deg, #e80012, #e80012); padding: 4px 7px; border-radius: 999px; }
 .item .del { border: 0; background: none; color: var(--muted); font: 700 13px Poppins, sans-serif; padding: 10px; cursor: pointer; }
 .addpick.many[hidden] { display: none; } .addpick.many { margin-top: 10px; border-style: dashed; } .addpick { display: grid; gap: 4px; justify-items: center; text-align: center; padding: 26px 16px; border-radius: 18px; background: #fff1f2; box-shadow: inset 0 0 0 2px #e80012; color: #111; cursor: pointer; margin: 6px 0 12px; }
-.addpick.cam { margin-top: 10px; width: 100%; border: 0; cursor: pointer; font: inherit; } .addpick b { font: 800 16px Poppins, sans-serif; color: #e80012; } .addpick small { font: 500 12.5px/1.4 Poppins, sans-serif; color: #6d7178; }
+.addpick b { font: 800 16px Poppins, sans-serif; color: #e80012; } .addpick small { font: 500 12.5px/1.4 Poppins, sans-serif; color: #6d7178; }
 .addpick.small { padding: 10px 14px; grid-auto-flow: column; justify-content: center; } .addpick.small small { display: none; } .addpick.small b { font-size: 13.5px; }
 .addpick.small b::after { content: " again"; }
 .swap { display: block; margin: 8px auto 0; border: 0; background: none; color: #6d7178; font: 700 12.5px Poppins, sans-serif; cursor: pointer; }
@@ -693,7 +693,6 @@ input, textarea, select { font-size: 16px !important; }
     <small>* No scans? (older PSA certs, BGS) Take a straight photo on a plain, dark background, then tap <b>✂ Crop</b> to trim it to the slab. We even out the colours for you.</small></div>
   <label class="addpick" for="aBoth" id="aBothBtn"><b>＋ Choose your scans</b><small>Front and back together, and we'll read the label for you. Got lots of slabs? Pick all their front scans and each one goes in your vault.</small></label>
   <input type="file" id="aBoth" accept="image/*" multiple hidden>
-  <button class="addpick cam" id="aScanBtn" type="button"><b>📷 Scan it with your camera</b><small>No scans? Hold your slab up and tilt it a little each way. We make a clean, glare-free scan for AR, and you can save it to use anywhere.</small></button>
   <label class="addpick many" for="aMany" id="aManyBtn" hidden><b>＋ Add many slabs at once</b><small>Pick all your front scans. Each label is read and every slab goes in your vault.</small></label>
   <input type="file" id="aMany" accept="image/*" multiple hidden>
   <div class="picks" id="aPicks" hidden>
@@ -2725,25 +2724,6 @@ async function addDetect0() {
 }
 $("aName").addEventListener("input", addBtn);
 $("aCert").addEventListener("change", () => { addDupCheck(); });
-// 17 Dec 2026 (owner: "a photocopy scanner", "looks like a scan", "save the photo to use it for something else", "for AR"): the Slab Scanner
-// (slabscan.js) makes front and back scans from the camera; they go in as the slab's pictures just like uploaded scans
-function saveScan(blob, side) {
-  const file = new File([blob], "slab-" + side + "-scan.jpg", { type: "image/jpeg" });
-  if (window.Capacitor && Capacitor.isNativePlatform && Capacitor.isNativePlatform()) { saveViewer(blob, file); setTimeout(() => { const v = $("saveView"); if (v) v.style.zIndex = 10001; }, 60); return; }
-  if (navigator.canShare && navigator.canShare({ files: [file] })) { navigator.share({ files: [file] }).catch(() => {}); return; }
-  const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = file.name; document.body.append(a); a.click(); a.remove();
-}
-window.__cvSaveScan = saveScan;
-$("aScanBtn").addEventListener("click", async () => {
-  let M; try { M = await import("./slabscan.js?v=1"); } catch (e) { toast("Couldn't open the scanner. Check your connection"); return; }
-  const camOn = !!stream; if (camOn) try { stream.getTracks().forEach((t) => t.stop()); } catch (e) {}   // one camera user at a time (iPhone)
-  const r = await M.openSlabScanner({ allowBack: true, useLabel: "Use for my slab", save: saveScan });
-  if (camOn) resumeCam(true);
-  if (!r) return;
-  if (r.front) addFront = new File([r.front], "front-scan.jpg", { type: "image/jpeg" });
-  if (r.back) addBack = new File([r.back], "back-scan.jpg", { type: "image/jpeg" });
-  addSync(); if (r.front) addDetect();
-});
 $("aBoth").addEventListener("change", () => { const fs = [...$("aBoth").files]; if (!fs.length) return; if (fs.length > 2) { $("aBoth").value = ""; addMany(fs); return; } addFront = fs[0]; addBack = fs[1] || null; addSync(); addDetect(); $("aBoth").value = ""; });
 $("aFront").addEventListener("change", () => { const f = $("aFront").files[0]; if (!f) return; addFront = f; addSync(); addDetect(); });
 $("aBack").addEventListener("change", () => { const f = $("aBack").files[0]; if (!f) return; addBack = f; addSync(); if (!addRead) addDetect(); });
