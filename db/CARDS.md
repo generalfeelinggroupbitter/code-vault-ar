@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 342763 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 342833 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -60091,9 +60091,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 4 sales, newest 2026-11-15 at $256
 
 ## 2009 Pokémon Heartgold Collection Japanese Water Energy #NoNum
-`water-energy-japanese-collection` · checked 2026-12-16 · -
+`water-energy-japanese-collection` · checked 2026-12-17 · https://alt.xyz/itm/c89bd4c6-6849-4b0f-a977-6d4dfe61727c/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-06 at $250
+- **PSA 10**: 16 sales, newest 2026-10-06 at $250
+- **PSA 9**: 16 sales, newest 2026-11-21 at $40
+- **PSA 8**: 7 sales, newest 2026-10-26 at $33
+- **PSA 7**: 3 sales, newest 2026-10-15 at $35
+- **BGS 9.5**: 1 sale, newest 2026-05-23 at $50
+- **BGS 9**: 1 sale, newest 2025-06-22 at $29
+- **BGS 8.5**: 1 sale, newest 2024-06-09 at $12
 
 ## 2009 Pokémon Japanese Advent of Arceus 1st Edition Gengar Lv.X #43 Holo
 `gengar-lv-x-japanese-advent-of-arceus-1st-edition-holo-43` · checked 2026-12-16 · https://alt.xyz/itm/06459fe6-d973-4d3b-b031-07c3e802c1a7/sold
@@ -64858,9 +64864,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-01 at $211
 
 ## 2009 Pokémon TCG Legend Heartgold Collection Reverse Foil 1st Edition Japanese Ampharos #033
-`ampharos-japanese-legend-collection-1st-edition-reverse-holo-33` · checked 2026-12-16 · -
+`ampharos-japanese-legend-collection-1st-edition-reverse-holo-33` · checked 2026-12-17 · https://alt.xyz/itm/5b565ee9-7be2-471d-bba8-59d3be2c22e4/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-03 at $326
+- **PSA 10**: 16 sales, newest 2026-11-03 at $326
+- **PSA 9**: 7 sales, newest 2026-10-31 at $95
+- **PSA 8**: 2 sales, newest 2025-11-23 at $15
+- **PSA 6**: 2 sales, newest 2026-11-17 at $15
+- **CGC 10**: 2 sales, newest 2026-10-23 at $120
 
 ## 2009 Pokémon TCG Legend Heartgold Collection Reverse Foil 1st Edition Japanese Slowpoke #017
 `slowpoke-japanese-legend-collection-1st-edition-reverse-holo-17` · checked 2026-12-16 · -
