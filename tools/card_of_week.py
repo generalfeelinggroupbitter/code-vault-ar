@@ -364,12 +364,13 @@ def build():
             _l6 = [p_ for _, p_ in sales_of(c["d"], "PSA 10", 120)[:6]]   # newest first
             if len(_l6) >= 5 and all(_l6[i] <= _l6[i + 1] for i in range(len(_l6) - 1)) and _l6[0] < 0.75 * _l6[-1]: crash = True   # still falling: every sale lower than the one before, 25%+ in all (owner chose Arcanine over the Vending Eevee, 16 Dec 2026 17:43)   # more than a quarter off in a month, and not rare+popular+good set: a falling knife
             fit = b_["score"] + 2 * (r_["popularity"]["stars"] or 0) + (r_["population"]["stars"] or 0) + 2 * (r_["risk"]["stars"] or 0)   # the best investment: buy signals, a Pokémon people want (x2), scarce, steady (x2)
-            return dict(buy=b_["score"] if (cheap and steady and not crash) else 0, pop=r_["popularity"]["stars"], new=r_["newSets"]["stars"] >= 5, ov=ov_, fit=fit, disc=(1 - c["last"] / f_["lo"]) if f_ else 0)
+            sp_ = supply_of(c); fit += 1 if sp_["held"] else 0
+            return dict(buy=b_["score"] if (cheap and steady and not crash and not sp_["flood"] and not sp_["thin"]) else 0, sup=sp_, pop=r_["popularity"]["stars"], new=r_["newSets"]["stars"] >= 5, ov=ov_, fit=fit, disc=(1 - c["last"] / f_["lo"]) if f_ else 0)
         band = [c for c in cands if lo <= c["last"] < hi and sales_of(c["d"], "PSA 10", 30)]   # a PSA 10 sale in the last 30 days, so the price is current (owner, 16 Dec 2026 17:29: "show when's the last sale ... it does matter")
         for c in band: c["_inv"] = _inv(c)
         rows = []
         for need in (4,):   # no fallback: an empty price range is better than a so-so pick (16 Dec 2026)
-            ok = [c for c in band if c["_inv"]["buy"] >= need and c["_inv"]["pop"] >= 3]
+            ok = [c for c in band if c["_inv"]["buy"] >= need and c["_inv"]["pop"] >= 4]   # 17 Dec 2026 (owner's Nostalgix video): blue chips only, a Pokémon people really want (4+ stars); obscure cards are a shot in the dark
             if ok:
                 rows = sorted(ok, key=lambda c: (c["era"] != "vintage", -(c["_inv"]["fit"] + (1 if c["_inv"]["new"] else 0)), -c["_inv"]["disc"]))[:1]   # 16 Dec 2026 17:41 (owner: "the best pick you can select")
                 break
@@ -394,6 +395,31 @@ def short(name):
 
 PEERS = []
 MARKET30 = None
+
+
+def supply_of(c):
+    """17 Dec 2026 (owner: apply the Nostalgix broker video to our picks). Supply, not only price:
+    flood - more copies are surfacing than before and the price is slipping (one big sale baits out the other copies,
+            like Gold Stars this year: "you're the fifth gold star of the week", no FOMO): wait until they go back into hiding.
+    held  - few of the PSA 10s change hands in a year: collectors are holding them ("black hole" collectors), so the real
+            float is smaller than the census; a good sign when the Pokémon is wanted.
+    thin  - too few sales to read (a pop 1 or 2 with no history is "a shot in the dark"): no pick.
+    The Miner keeps each grade's 16 newest sales, so counts are only trusted when those sales reach back past the window."""
+    d = c["d"]; t_all = sales_of(d, "PSA 10", 100000)
+    if not t_all: return dict(flood=False, held=False, thin=True, n12=0, turnover=None)
+    oldest = max((TODAY - dd).days for dd, _ in t_all)
+    n3 = len([1 for dd, _ in t_all if (TODAY - dd).days <= 91]); n36 = len([1 for dd, _ in t_all if 91 < (TODAY - dd).days <= 182])
+    n12 = len([1 for dd, _ in t_all if (TODAY - dd).days <= 365])
+    m3 = [p for dd, p in t_all if (TODAY - dd).days <= 91]; m36 = [p for dd, p in t_all if 91 < (TODAY - dd).days <= 182]
+    slip = (st.median(m3) / st.median(m36) - 1) if (m3 and m36) else None
+    mc_ = month_change(d)
+    mkt = (MARKET30 or {}).get("change") if isinstance(MARKET30, dict) else None
+    sliding = mc_ is not None and mc_ < ((mkt if mkt is not None else 0) - 0.05)   # falling faster than the whole market last month
+    flood = n3 >= 6 and n3 >= 2 * max(n36, 1) and (sliding or (slip is not None and slip < -0.10))   # copies surfacing fast while the price slides
+    turnover = (n12 / float(c["pop10"])) if (oldest > 365 and c.get("pop10")) else None
+    held = turnover is not None and turnover <= 0.05
+    thin = len(t_all) < 6
+    return dict(flood=bool(flood), held=bool(held), thin=thin, n12=n12, n3=n3, n36=n36, turnover=turnover and round(turnover, 3))
 def month_change(d):
     """PSA 10: median of the last 30 days against days 31-180. None when either side has no sale."""
     t = sales_of(d, "PSA 10", 180)
@@ -571,6 +597,8 @@ def article(c):
     if c["pop10"] is not None and ((c["pop_pct"] or 0) >= 70 or (gem_ or 0) >= 3): up.append(dict(icon="scarce", head="Hard to find in a 10", text="Only %s PSA 10s%s." % ("{:,}".format(c["pop10"]), (", about 1 in %d graded copies" % round(gem_)) if gem_ else "")))
     if _r["newSets"]["stars"] >= 5: up.append(dict(icon="new", head="New set spotlight", text=_r["newSets"]["note"].replace("Featured in: ", "%s features in " % (sp_ or "This Pokémon")) + "."))
     if sp_ and sp_.lower() in POLL_ALL[:10]: up.append(dict(icon="fan", head="A fan favourite", text="%s is #%d in the Pokémon of the Year fan vote." % (sp_, POLL_ALL.index(sp_.lower()) + 1)))
+    _sp = supply_of(c)
+    if _sp["held"]: up.insert(0, dict(icon="scarce", head="Tightly held", text="Only %d of its %s PSA 10s sold in the past year: collectors are keeping theirs, so fewer copies are really for sale." % (_sp["n12"], "{:,}".format(c["pop10"]))))
     if ERA == "vintage": up.append(dict(icon="fixed", head="Fixed supply", text="A %s print: no new copies are being made." % (year_of(d) or "vintage")))
     return dict(market=MARKET30, lastSale=(t10[0][0].isoformat() if t10 else None), peers=peers_of(c), tiles=tiles, up=up[:4], trend=_tr, buy=buy_of(c, _tr, _g, _exp), headline=nm + ": a PSA 10 priced below its recent level" if disc > 0.05 else nm + ": a PSA 10 holding steady", deck="Why this card tops the list this week, with the numbers behind it.",
                 thesis=th, gap=gap, traits=trait_stats(c), series=series, recent=recent, ladder=ladder, liquidity=liq, scarcity=sc, background=bg, risks=rk, watch=watch, takeaway=take)
