@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 338057 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 338203 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -60822,11 +60822,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 2 sales, newest 2026-12-13 at $222
 
 ## 2009 Pokémon Movie Commemoration Random Pack Japanese Spiky Eared Pichu #009
-`spiky-eared-pichu-japanese-movie-commemoration-random-pack-9` · checked 2026-12-16 · -
+`spiky-eared-pichu-japanese-movie-commemoration-random-pack-9` · checked 2026-12-17 · https://alt.xyz/itm/ebc07a91-a527-48c4-b3b8-2d3e04838942/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-15 at $665
-- **PSA 9**: 8 sales, newest 2026-12-03 at $250
-- **CGC 10**: 1 sale, newest 2026-10-18 at $276
+- **PSA 10**: 14 sales, newest 2026-12-15 at $665
+- **PSA 9**: 16 sales, newest 2026-12-03 at $250
+- **PSA 8**: 16 sales, newest 2026-11-14 at $173
+- **PSA 7**: 9 sales, newest 2026-12-09 at $154
+- **PSA 6**: 9 sales, newest 2026-11-29 at $68
+- **PSA 5**: 1 sale, newest 2026-09-03 at $100
+- **PSA 4**: 2 sales, newest 2024-01-12 at $15
+- **CGC 10**: 4 sales, newest 2026-10-18 at $276
+- **CGC 9**: 7 sales, newest 2026-08-19 at $120
+- **CGC 8.5**: 2 sales, newest 2026-03-11 at $92
+- **CGC 8**: 4 sales, newest 2026-06-06 at $96
+- **CGC 7**: 2 sales, newest 2026-06-27 at $113
+- **BGS 10**: 1 sale, newest 2026-07-06 at $1,775
+- **BGS 9.5**: 1 sale, newest 2024-04-14 at $53
+- **BGS Black Label 10**: 1 sale, newest 2024-08-14 at $861
+- **CGC 3.5**: 2 sales, newest 2024-06-07 at $9
+- **CGC 4**: 2 sales, newest 2026-08-16 at $53
+- **CGC 5.5**: 2 sales, newest 2026-08-23 at $56
+- **CGC 6**: 2 sales, newest 2026-09-21 at $73
+- **CGC Authentic**: 3 sales, newest 2026-11-29 at $65
+- **CGC Pristine 10**: 5 sales, newest 2026-09-09 at $1,025
+- **PSA 8.5**: 1 sale, newest 2025-11-20 at $68
 
 ## 2009 Pokémon Movie Commemoration Random Pack Japanese Spiky-Eared Pichu #010
 `spiky-eared-pichu-japanese-movie-commemoration-random-pack-10` · checked 2026-12-17 · https://alt.xyz/itm/2147df3e-05d0-47da-b57b-11a29d68a809/sold
@@ -63819,10 +63838,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 2 sales, newest 2026-09-30 at $330
 
 ## 2009 Pokémon Soulsilver Collection Japanese Holo 1st Edition Typhlosion #17
-`typhlosion-japanese-collection-1st-edition-holo-17` · checked 2026-12-16 · -
+`typhlosion-japanese-collection-1st-edition-holo-17` · checked 2026-12-17 · https://alt.xyz/itm/89a3e0ea-5028-45f1-9306-b2137eede6d9/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-02 at $790
-- **BGS 10**: 1 sale, newest 2026-11-19 at $1,171
+- **PSA 10**: 15 sales, newest 2026-12-02 at $790
+- **PSA 9**: 16 sales, newest 2026-11-22 at $105
+- **PSA 8**: 15 sales, newest 2026-12-06 at $87
+- **PSA 7**: 3 sales, newest 2025-03-18 at $21
+- **PSA 6**: 3 sales, newest 2026-01-17 at $15
+- **PSA 4**: 1 sale, newest 2025-09-15 at $8
+- **CGC 10**: 1 sale, newest 2025-02-13 at $81
+- **CGC 9.5**: 1 sale, newest 2025-12-28 at $57
+- **CGC 9**: 7 sales, newest 2026-11-22 at $100
+- **CGC 8.5**: 5 sales, newest 2026-10-18 at $56
+- **CGC 8**: 2 sales, newest 2026-06-14 at $38
+- **CGC 7**: 3 sales, newest 2026-05-11 at $30
+- **BGS 10**: 4 sales, newest 2026-11-19 at $1,171
+- **BGS 9.5**: 2 sales, newest 2026-03-02 at $250
+- **CGC 7.5**: 1 sale, newest 2024-04-21 at $19
+- **CGC Pristine 10**: 2 sales, newest 2026-12-10 at $630
+- **PSA 8.5**: 1 sale, newest 2026-08-21 at $100
 
 ## 2009 Pokémon Soulsilver Collection Unlimited Japanese Holo Lugia Legend #29
 `lugia-legend-japanese-collection-holo-29` · checked 2026-12-16 · -

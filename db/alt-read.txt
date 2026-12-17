@@ -7759,3 +7759,5 @@ ampharos-japanese-collection-1st-edition-holo-34 | ONEREAD-DONE | 2026-12-17 | r
 totodile-japanese-promo-36 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 23 from Alt; pop 3 grades
 totodile-japanese-legend-promo-holo-7 | ONEREAD-DONE | 2026-12-17 | replaced 19 sales (last 12 months + Alt's span per grade) with 74 from Alt; pop 24 grades
 arceus-japanese-advent-of-holo-58 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 11 from Alt; pop 5 grades
+spiky-eared-pichu-japanese-movie-commemoration-random-pack-9 | ONEREAD-DONE | 2026-12-17 | replaced 25 sales (last 12 months + Alt's span per grade) with 106 from Alt; pop 37 grades
+typhlosion-japanese-collection-1st-edition-holo-17 | ONEREAD-DONE | 2026-12-17 | replaced 17 sales (last 12 months + Alt's span per grade) with 82 from Alt; pop 29 grades
