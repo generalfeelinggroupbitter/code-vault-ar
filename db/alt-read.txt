@@ -7785,3 +7785,5 @@ ampharos-japanese-legend-collection-1st-edition-reverse-holo-34 | MACHINE-FAIL |
 blastoise-platinum-holo-2 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
 squirtle-japanese-platinum-promo-9 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
 electabuzz-legend-promo-69 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
+torterra-platinum-reverse-holo-39 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 15 grades
+victory-medal-japanese-legend-promo-31 | ONEREAD-DONE | 2026-12-17 | replaced 29 sales (last 12 months + Alt's span per grade) with 89 from Alt; pop 28 grades

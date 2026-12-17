@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 338963 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 339037 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -60437,14 +60437,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2025-07-10 at $399
 
 ## 2009 Pokémon Legend Promo Japanese 3rd Place Gym Challenge Victory Medal #031LP
-`victory-medal-japanese-legend-promo-31` · checked 2026-12-16 · -
+`victory-medal-japanese-legend-promo-31` · checked 2026-12-17 · https://alt.xyz/itm/c6b43cda-7898-49b8-83d9-322829bdeb04/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-15 at $620
-- **PSA 9**: 7 sales, newest 2026-12-07 at $300
-- **PSA 8**: 2 sales, newest 2026-10-24 at $300
-- **PSA 6**: 1 sale, newest 2026-11-06 at $272
-- **CGC 10**: 2 sales, newest 2026-10-11 at $600
-- **CGC 9.5**: 1 sale, newest 2026-09-21 at $251
+- **PSA 9**: 16 sales, newest 2026-12-07 at $300
+- **PSA 8**: 14 sales, newest 2026-11-27 at $144
+- **PSA 7**: 5 sales, newest 2024-12-11 at $76
+- **PSA 6**: 4 sales, newest 2026-12-02 at $128
+- **PSA 5**: 3 sales, newest 2026-04-15 at $125
+- **PSA 4**: 4 sales, newest 2026-10-04 at $170
+- **CGC 10**: 6 sales, newest 2026-10-11 at $600
+- **CGC 9.5**: 2 sales, newest 2025-01-19 at $88
+- **CGC 9**: 4 sales, newest 2026-06-28 at $140
+- **CGC 8**: 1 sale, newest 2026-07-20 at $220
+- **BGS 10**: 1 sale, newest 2023-11-18 at $231
+- **BGS 9.5**: 1 sale, newest 2026-08-03 at $348
+- **BGS 9**: 1 sale, newest 2025-09-28 at $157
+- **BGS 8.5**: 2 sales, newest 2026-06-12 at $135
+- **BGS Black Label 10**: 1 sale, newest 2023-08-04 at $1,133
+- **CGC 4.5**: 1 sale, newest 2026-07-15 at $53
+- **CGC 7.5**: 3 sales, newest 2026-09-13 at $179
+- **CGC Pristine 10**: 2 sales, newest 2026-07-19 at $1,680
+- **SGC 8.5**: 1 sale, newest 2024-04-07 at $60
+- **SGC 9.5**: 1 sale, newest 2026-03-05 at $145
 
 ## 2009 Pokémon Legend Promo Japanese Daisuki Club 5200 Points Holo Raichu #044LP
 `raichu-japanese-legend-promo-holo-44` · checked 2026-12-17 · https://alt.xyz/itm/3fcb3638-71d0-494b-8311-1bd6e349d499/sold
@@ -62157,9 +62172,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7**: 3 sales, newest 2026-11-01 at $49
 
 ## 2009 Pokémon Platinum Reverse Holo Torterra #39
-`torterra-platinum-reverse-holo-39` · checked 2026-12-16 · -
+`torterra-platinum-reverse-holo-39` · checked 2026-12-17 · https://alt.xyz/itm/a5cdbff4-854d-4b99-a210-c411232e5066/sold
 
-- **PSA 9**: 2 sales, newest 2026-12-03 at $1,129
+- **PSA 10**: 1 sale, newest 2024-10-10 at $368
+- **PSA 9**: 7 sales, newest 2026-12-03 at $1,129
+- **PSA 8**: 3 sales, newest 2026-11-15 at $103
+- **PSA 7**: 1 sale, newest 2026-11-08 at $51
+- **CGC 9.5**: 1 sale, newest 2025-11-18 at $40
+- **CGC 9**: 1 sale, newest 2026-09-27 at $37
+- **CGC 8.5**: 1 sale, newest 2026-11-01 at $67
+- **CGC 7.5**: 1 sale, newest 2024-04-13 at $12
 
 ## 2009 Pokémon Platinum Reverse Holo Vulpix #SH6
 `vulpix-platinum-reverse-holo-sh6` · checked 2026-12-17 · https://alt.xyz/itm/e8bb3592-7acb-484f-a258-12e05ba5fb57/sold
