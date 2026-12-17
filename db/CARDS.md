@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 331987 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 332141 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -58806,12 +58806,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-11-24 at $280
 
 ## 2009 Pokémon Beat of the Frontier 1st Edition Japanese Zapdos #100
-`zapdos-japanese-beat-of-frontier-1st-edition-100` · checked 2026-12-16 · -
+`zapdos-japanese-beat-of-frontier-1st-edition-100` · checked 2026-12-17 · https://alt.xyz/itm/6fa198dd-9be8-4523-a0d5-421c5249a1d7/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-05 at $10,000
-- **PSA 8**: 2 sales, newest 2026-09-26 at $250
-- **PSA 7**: 1 sale, newest 2026-10-17 at $203
-- **CGC 9**: 1 sale, newest 2026-10-08 at $499
+- **PSA 10**: 7 sales, newest 2026-10-05 at $10,000
+- **PSA 9**: 7 sales, newest 2025-11-30 at $126
+- **PSA 8**: 11 sales, newest 2026-12-06 at $114
+- **PSA 7**: 10 sales, newest 2026-10-17 at $203
+- **PSA 6**: 3 sales, newest 2026-02-18 at $80
+- **PSA 5**: 2 sales, newest 2026-08-09 at $74
+- **PSA 4**: 2 sales, newest 2026-08-28 at $175
+- **CGC 9**: 3 sales, newest 2026-10-08 at $499
+- **CGC 8**: 2 sales, newest 2026-12-02 at $89
+- **CGC 5**: 1 sale, newest 2025-02-24 at $11
+- **CGC 5.5**: 1 sale, newest 2025-07-28 at $28
 
 ## 2009 Pokémon Beat of the Frontier Japanese 1st Edition Blaziken Fb #19
 `blaziken-fb-japanese-beat-of-frontier-1st-edition-19` · checked 2026-12-16 · -
@@ -62492,11 +62499,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-01-16 at $50
 
 ## 2009 Pokémon Pop Series 9 Promo Pokemon Day Pikachu #15
-`pikachu-pop-series-9-promo-15` · checked 2026-12-16 · -
+`pikachu-pop-series-9-promo-15` · checked 2026-12-17 · https://alt.xyz/itm/b561ca10-a730-401a-86c0-05d996eb8acf/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-18 at $9,600
-- **PSA 9**: 15 sales, newest 2026-12-13 at $219
-- **PSA 8**: 2 sales, newest 2026-11-17 at $200
+- **PSA 10**: 8 sales, newest 2026-10-18 at $9,600
+- **PSA 9**: 15 sales, newest 2026-11-29 at $216
+- **PSA 8**: 16 sales, newest 2026-12-10 at $142
+- **PSA 7**: 15 sales, newest 2026-11-17 at $194
+- **PSA 6**: 12 sales, newest 2026-10-23 at $92
+- **PSA 5**: 6 sales, newest 2026-02-21 at $100
+- **PSA 4**: 2 sales, newest 2023-07-06 at $20
+- **PSA 3**: 1 sale, newest 2026-08-23 at $91
+- **CGC 9**: 1 sale, newest 2026-04-25 at $30
+- **CGC 8.5**: 2 sales, newest 2026-10-11 at $134
+- **CGC 8**: 13 sales, newest 2026-11-15 at $131
+- **CGC 7**: 12 sales, newest 2026-11-01 at $128
+- **CGC 5.5**: 3 sales, newest 2026-09-27 at $114
+- **CGC 6**: 5 sales, newest 2026-09-27 at $109
+- **CGC 6.5**: 4 sales, newest 2026-10-11 at $67
+- **CGC 7.5**: 5 sales, newest 2026-11-08 at $69
+- **CGC Authentic**: 8 sales, newest 2026-05-18 at $95
 
 ## 2009 Pokémon POP Series 9 Raichu #3 Cracked Ice Reverse Holo
 `raichu-pop-series-9-cracked-ice-reverse-holo-3` · checked 2026-12-12 · https://alt.xyz/itm/857b3b88-e9a2-47ed-9926-ba66ec340249/sold

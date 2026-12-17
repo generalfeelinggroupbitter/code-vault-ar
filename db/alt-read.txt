@@ -7588,3 +7588,5 @@ rayquaza-c-lv-x-japanese-beat-of-frontier-1st-edition-holo-79 | ONEREAD-DONE | 2
 kabutops-platinum-arceus-holo-4 | ONEREAD-DONE | 2026-12-17 | replaced 5 sales (last 12 months + Alt's span per grade) with 87 from Alt; pop 26 grades
 mow-rotom-platinum-rising-rivals-holo-rt4 | ONEREAD-DONE | 2026-12-17 | replaced 6 sales (last 12 months + Alt's span per grade) with 60 from Alt; pop 23 grades
 pichu-japanese-advent-of-arceus-release-commemoration-promo-38 | ONEREAD-DONE | 2026-12-17 | replaced 5 sales (last 12 months + Alt's span per grade) with 23 from Alt; pop 10 grades
+zapdos-japanese-beat-of-frontier-1st-edition-100 | ONEREAD-DONE | 2026-12-17 | replaced 5 sales (last 12 months + Alt's span per grade) with 49 from Alt; pop 16 grades
+pikachu-pop-series-9-promo-15 | ONEREAD-DONE | 2026-12-17 | replaced 18 sales (last 12 months + Alt's span per grade) with 128 from Alt; pop 22 grades
