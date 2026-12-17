@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 343770 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 343839 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -59729,9 +59729,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 6 sales, newest 2026-11-29 at $86
 
 ## 2009 Pokémon Diamond & Pearl Black Star Promo Holo Probopass G #DP43
-`probopass-g-star-promo-holo-dp43` · checked 2026-12-16 · -
+`probopass-g-star-promo-holo-dp43` · checked 2026-12-17 · https://alt.xyz/itm/2fb57324-567d-40c1-96a2-e551049438a2/sold
 
-- **PSA 9**: 2 sales, newest 2026-12-07 at $399
+- **PSA 9**: 10 sales, newest 2026-12-07 at $399
+- **PSA 8**: 1 sale, newest 2023-04-03 at $19
+- **PSA 7**: 3 sales, newest 2026-04-28 at $50
+- **PSA 6**: 1 sale, newest 2026-07-10 at $8
+- **PSA 5**: 1 sale, newest 2026-05-21 at $21
+- **PSA 4**: 1 sale, newest 2022-10-11 at $4
+- **CGC 9**: 1 sale, newest 2025-02-23 at $12
 
 ## 2009 Pokémon Diamond & Pearl Black Star Promo Holo Toxicroak G #DP41
 `toxicroak-g-star-promo-holo-dp41` · checked 2026-12-17 · https://alt.xyz/itm/dd1b7234-c5c3-4b2f-9f68-99300623e714/sold
@@ -61367,10 +61373,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 9 sales, newest 2026-12-13 at $255
 
 ## 2009 Pokémon Mewtwo Lv.X Collection Pack Japanese Riolu #008
-`riolu-japanese-mewtwo-lv-collection-pack-8` · checked 2026-12-16 · -
+`riolu-japanese-mewtwo-lv-collection-pack-8` · checked 2026-12-17 · https://alt.xyz/itm/743cdd16-f39a-40f6-ba92-56ce7923b91f/sold
 
-- **PSA 10**: 9 sales, newest 2026-12-05 at $390
-- **PSA 9**: 1 sale, newest 2026-12-10 at $250
+- **PSA 10**: 16 sales, newest 2026-12-05 at $390
+- **PSA 9**: 16 sales, newest 2026-12-10 at $250
+- **PSA 8**: 3 sales, newest 2025-12-27 at $21
+- **CGC 10**: 7 sales, newest 2026-11-15 at $96
+- **CGC 9.5**: 2 sales, newest 2025-08-11 at $15
+- **CGC 9**: 1 sale, newest 2026-08-30 at $18
+- **CGC 8.5**: 4 sales, newest 2026-05-05 at $15
+- **CGC 8**: 2 sales, newest 2024-03-18 at $15
+- **CGC 7**: 1 sale, newest 2026-08-16 at $18
+- **CGC 5**: 1 sale, newest 2024-12-25 at $5
+- **CGC 7.5**: 1 sale, newest 2025-06-07 at $10
+- **CGC Pristine 10**: 9 sales, newest 2026-12-11 at $163
 
 ## 2009 Pokémon Movie Commemoration Random Pack Japanese Arceus #21
 `arceus-japanese-movie-commemoration-random-pack-21` · checked 2026-12-17 · https://alt.xyz/itm/bf5a9ec0-db7b-466c-ab4f-97cb67e1b87a/sold
