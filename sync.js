@@ -190,14 +190,44 @@
       saved = true;
     } catch (e) {}
   });
+  // 17 Dec 2026 (owner: ask at a good moment, "Yeah, do that"): no cold iOS pop-up at start. A phone that already said yes
+  // registers quietly; otherwise Code asks in its own words at a moment that makes sense (after you pick your Code Name,
+  // add someone to your crew, send a message or join a base), and only a "Turn on" there brings up Apple's pop-up.
   setTimeout(async () => {
     try {
       const a = window.cvSession ? await window.cvSession() : null; if (!a) return;   // only for signed-in people
-      let st = await P.checkPermissions(); if (st.receive === "prompt") st = await P.requestPermissions();
-      if (st.receive === "granted") await P.register();
+      const st = await P.checkPermissions(); if (st.receive === "granted") { await P.register(); return; }
+      let me = {}; try { me = JSON.parse(localStorage.getItem("cv.social.me") || "{}"); } catch (e) {}
+      if (me.code && window.cvPush) window.cvPush.ask("welcome");
     } catch (e) {}
   }, 4000);
   // 16 Dec 2026 (owner: "Add a enable notification button so I can receive message outside the app"): the Code Name page's switch
   window.cvPush = { status: async () => { try { return (await P.checkPermissions()).receive; } catch (e) { return "unknown"; } },
-    enable: async () => { let st = await P.checkPermissions(); if (st.receive === "prompt" || st.receive === "prompt-with-rationale") st = await P.requestPermissions(); if (st.receive === "granted") { saved = false; await P.register(); } return st.receive; } };
+    enable: async () => { let st = await P.checkPermissions(); if (st.receive === "prompt" || st.receive === "prompt-with-rationale") st = await P.requestPermissions(); if (st.receive === "granted") { saved = false; await P.register(); } return st.receive; },
+    // a soft ask in Code's own words; each moment asks once, "Not now" rests every ask for 3 days, and never more than 3 asks in all
+    ask: async (moment) => {
+      try {
+        if (document.getElementById("cvPushAsk")) return;
+        const st = (await P.checkPermissions()).receive; if (st !== "prompt" && st !== "prompt-with-rationale") return;
+        const K = "cv.pushAsk", m = JSON.parse(localStorage.getItem(K) || "{}"), now = Date.now();
+        if (m[moment] || (m.rest || 0) > now || Object.keys(m).filter((k) => k !== "rest").length >= 3) return;
+        const W = { welcome: ["Don't miss a thing", "Get a ping when friends message you, add you to their crew or post in your bases."],
+          follow: ["Know when they reply", "Get a ping when your crew messages you or adds you back."],
+          dm: ["Get their reply instantly", "Turn on notifications to hear back even when Code is closed."],
+          base: ["Stay in the loop", "Get a ping when people post in your base."] }[moment] || ["Turn on notifications", "Get a ping when friends message you."];
+        m[moment] = now; localStorage.setItem(K, JSON.stringify(m));
+        const box = document.createElement("div"); box.id = "cvPushAsk"; box.setAttribute("role", "dialog"); box.setAttribute("aria-label", W[0]);
+        box.style.cssText = "position:fixed;left:12px;right:12px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:99999;background:#fff;color:#111;border-radius:20px;padding:18px 18px 14px;box-shadow:0 12px 40px rgba(0,0,0,.35);font:15px/1.4 Poppins,system-ui,sans-serif;max-width:460px;margin:0 auto";
+        const h = document.createElement("b"); h.textContent = "\u{1F514} " + W[0]; h.style.cssText = "display:block;font-size:17px;margin-bottom:4px";
+        const t = document.createElement("div"); t.textContent = W[1]; t.style.cssText = "color:#555";
+        const row = document.createElement("div"); row.style.cssText = "display:flex;gap:10px;margin-top:14px";
+        const no = document.createElement("button"), yes = document.createElement("button"); no.type = yes.type = "button";
+        no.textContent = "Not now"; yes.textContent = "Turn on";
+        no.style.cssText = "flex:1;min-height:46px;border-radius:999px;border:1.5px solid #ddd;background:#fff;color:#111;font:600 15px Poppins,system-ui,sans-serif";
+        yes.style.cssText = "flex:1;min-height:46px;border-radius:999px;border:0;background:#e80012;color:#fff;font:700 15px Poppins,system-ui,sans-serif";
+        row.append(no, yes); box.append(h, t, row); document.body.append(box);
+        no.onclick = () => { m.rest = Date.now() + 3 * 864e5; localStorage.setItem(K, JSON.stringify(m)); box.remove(); };
+        yes.onclick = async () => { box.remove(); await window.cvPush.enable().catch(() => {}); };
+      } catch (e) {}
+    } };
 })();

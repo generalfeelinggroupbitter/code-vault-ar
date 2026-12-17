@@ -98,7 +98,7 @@
     await rest("people?on_conflict=user_id", { method: "POST", headers: { Prefer: "resolution=merge-duplicates,return=minimal" }, body: JSON.stringify(row) });
     jset("cv.soc.pub", h);
   }
-  async function follow(code) { const u = uidFor(code); if (!u) return; await rest("follows", { method: "POST", headers: { Prefer: "resolution=ignore-duplicates,return=minimal" }, body: JSON.stringify({ follower: S.uid, followee: u }) }); S.follows.push({ follower: S.uid, followee: u }); }
+  async function follow(code) { const u = uidFor(code); if (!u) return; await rest("follows", { method: "POST", headers: { Prefer: "resolution=ignore-duplicates,return=minimal" }, body: JSON.stringify({ follower: S.uid, followee: u }) }); S.follows.push({ follower: S.uid, followee: u }); if (window.cvPush) window.cvPush.ask("follow"); }
   async function unfollow(code) { const u = uidFor(code); if (!u) return; await rest("follows?follower=eq." + S.uid + "&followee=eq." + u, { method: "DELETE" }); S.follows = S.follows.filter((f) => !(f.follower === S.uid && f.followee === u)); }
   async function deny(code) { const u = uidFor(code); if (!u) return; await rest("follows?follower=eq." + u + "&followee=eq." + S.uid, { method: "DELETE" }); S.follows = S.follows.filter((f) => !(f.follower === u && f.followee === S.uid)); }
   async function createBase(b, myCode) {
@@ -161,7 +161,7 @@
     if (on) await rest("thread_votes", { method: "POST", headers: { Prefer: "resolution=ignore-duplicates,return=minimal" }, body: JSON.stringify({ base_id: id, thread_id: threadId, user_id: S.uid, code: myCode }) });
     else await rest("thread_votes?thread_id=eq." + threadId + "&user_id=eq." + S.uid, { method: "DELETE" });
   }
-  async function dm(code, text) { const u = uidFor(code); if (!u) throw new Error("no such person"); const r = await rest("dms", { method: "POST", headers: { Prefer: "return=representation" }, body: JSON.stringify({ from_id: S.uid, to_id: u, text }) }); if (r && r[0]) S.dms.push(r[0]); }
+  async function dm(code, text) { const u = uidFor(code); if (!u) throw new Error("no such person"); const r = await rest("dms", { method: "POST", headers: { Prefer: "return=representation" }, body: JSON.stringify({ from_id: S.uid, to_id: u, text }) }); if (r && r[0]) S.dms.push(r[0]); if (window.cvPush) setTimeout(() => window.cvPush.ask("dm"), 800); }
   async function newDms() {
     const last = S.dms.reduce((n, m) => Math.max(n, m.id), 0);
     const rows = await rest("dms?select=id,from_id,to_id,text,at&id=gt." + last + "&order=id.asc&limit=100"); (rows || []).forEach((m) => S.dms.push(m)); return (rows || []).length;

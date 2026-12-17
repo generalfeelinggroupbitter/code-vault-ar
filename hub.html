@@ -876,7 +876,7 @@ const baseOf = (id) => allBases().find((b) => b.id === id);
 const normKey = (k) => String(k || "").toUpperCase().replace(/[^A-Z0-9]/g, "");
 const keyMatch = (k) => allBases().find((b) => b.visibility === "private" && b.key && normKey(b.key) === normKey(k));
 const isMember = (b) => myBaseIds().includes(b.id) || (madeBases().some((m) => m.id === b.id));
-function joinBase(b) { if (live()) CVSocial.join(b.id, myProfile().code).then(() => applySocial()).then(render).catch(liveErr); store.set("bases", [...new Set([...myBaseIds(), b.id])]); toast("You're in " + b.name); }
+function joinBase(b) { if (window.cvPush) setTimeout(() => window.cvPush.ask("base"), 800);   /* 17 Dec: a good moment to ask about notifications */ if (live()) CVSocial.join(b.id, myProfile().code).then(() => applySocial()).then(render).catch(liveErr); store.set("bases", [...new Set([...myBaseIds(), b.id])]); toast("You're in " + b.name); }
 function leaveBase(b) { if (live()) CVSocial.leave(b.id).catch(liveErr); store.set("bases", myBaseIds().filter((x) => x !== b.id)); toast("You left " + b.name); }
 const basePic = (id) => store.get("bpic." + id, "");
 const canEditBase = (b) => (SOC ? !!b.mine : madeBases().some((m) => m.id === b.id) || (OWN && BASES.some((x) => x.id === b.id)));   // whoever made the base (the app's sample bases: the owner)
