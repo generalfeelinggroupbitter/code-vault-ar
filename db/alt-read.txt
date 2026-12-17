@@ -7789,3 +7789,5 @@ torterra-platinum-reverse-holo-39 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales
 victory-medal-japanese-legend-promo-31 | ONEREAD-DONE | 2026-12-17 | replaced 29 sales (last 12 months + Alt's span per grade) with 89 from Alt; pop 28 grades
 jirachi-platinum-rising-rivals-holo-7 | ONEREAD-DONE | 2026-12-17 | replaced 9 sales (last 12 months + Alt's span per grade) with 86 from Alt; pop 28 grades
 munchlax-platinum-rising-rivals-reverse-holo-69 | ONEREAD-DONE | 2026-12-17 | replaced 6 sales (last 12 months + Alt's span per grade) with 22 from Alt; pop 12 grades
+meganium-japanese-collection-1st-edition-holo-9 | ONEREAD-DONE | 2026-12-17 | replaced 18 sales (last 12 months + Alt's span per grade) with 72 from Alt; pop 32 grades
+ursaring-japanese-collection-1st-edition-holo-61 | ONEREAD-DONE | 2026-12-17 | replaced 16 sales (last 12 months + Alt's span per grade) with 64 from Alt; pop 25 grades
