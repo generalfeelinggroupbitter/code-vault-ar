@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 337024 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 337111 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -58540,10 +58540,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 2 sales, newest 2026-11-08 at $1,230
 
 ## 2009 Pokémon Advent of Arceus Japanese 1st Edition Gengar #42
-`gengar-japanese-advent-of-arceus-1st-edition-42` · checked 2026-12-16 · -
+`gengar-japanese-advent-of-arceus-1st-edition-42` · checked 2026-12-17 · https://alt.xyz/itm/15b76108-8d28-4f53-88d7-bcb6e983fe92/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-29 at $831
-- **PSA 8**: 1 sale, newest 2026-10-18 at $384
+- **PSA 10**: 14 sales, newest 2026-11-29 at $831
+- **PSA 9**: 14 sales, newest 2026-11-27 at $170
+- **PSA 8**: 14 sales, newest 2026-11-29 at $132
+- **PSA 7**: 4 sales, newest 2026-07-19 at $36
+- **PSA 6**: 6 sales, newest 2026-11-07 at $55
+- **PSA 5**: 2 sales, newest 2026-11-20 at $100
+- **PSA 2**: 1 sale, newest 2026-08-10 at $80
+- **PSA 1**: 6 sales, newest 2026-12-11 at $91
+- **CGC 10**: 2 sales, newest 2026-06-04 at $247
+- **CGC 9**: 5 sales, newest 2026-11-25 at $152
+- **CGC 8.5**: 2 sales, newest 2026-05-27 at $75
+- **CGC 7**: 2 sales, newest 2026-06-07 at $28
+- **BGS 9**: 1 sale, newest 2026-03-22 at $70
+- **CGC 7.5**: 1 sale, newest 2026-11-23 at $57
+- **CGC Authentic**: 6 sales, newest 2026-01-24 at $27
 
 ## 2009 Pokémon Advent of Arceus Japanese 1st Edition Holo Arceus #29
 `arceus-japanese-advent-of-1st-edition-holo-29` · checked 2026-12-16 · -
@@ -60091,10 +60104,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-29 at $15,600
 
 ## 2009 Pokémon Japanese Promo Pokemon Battle Tour Deck Heatran #50
-`heatran-japanese-promo-50` · checked 2026-12-16 · -
+`heatran-japanese-promo-50` · checked 2026-12-17 · https://alt.xyz/itm/0ce29796-f6f5-4ecb-b749-9c43f9f8a069/sold
 
-- **PSA 10**: 1 sale, newest 2026-09-20 at $1,999
-- **PSA 9**: 1 sale, newest 2026-10-01 at $300
+- **PSA 10**: 5 sales, newest 2026-09-20 at $1,999
+- **PSA 9**: 6 sales, newest 2026-10-01 at $300
+- **PSA 8**: 1 sale, newest 2024-06-25 at $30
 
 ## 2009 Pokémon Japanese Promo Pokemon Center Totodile #36
 `totodile-japanese-promo-36` · checked 2026-12-16 · -

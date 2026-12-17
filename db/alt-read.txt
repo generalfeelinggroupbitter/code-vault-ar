@@ -7733,3 +7733,5 @@ starmie-japanese-melee-scramble-5 | ONEREAD-DONE | 2026-12-17 | replaced 9 sales
 victory-medal-japanese-promo-33 | ONEREAD-DONE | 2026-12-17 | replaced 28 sales (last 12 months + Alt's span per grade) with 104 from Alt; pop 29 grades
 cresselia-japanese-promo-holo-20 | ONEREAD-DONE | 2026-12-17 | replaced 19 sales (last 12 months + Alt's span per grade) with 35 from Alt; pop 16 grades
 garchomp-japanese-beat-of-frontier-85 | ONEREAD-DONE | 2026-12-17 | replaced 3 sales (last 12 months + Alt's span per grade) with 17 from Alt; pop 5 grades
+heatran-japanese-promo-50 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 12 from Alt; pop 5 grades
+gengar-japanese-advent-of-arceus-1st-edition-42 | ONEREAD-DONE | 2026-12-17 | replaced 3 sales (last 12 months + Alt's span per grade) with 80 from Alt; pop 26 grades
