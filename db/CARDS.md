@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 346245 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 346312 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -41504,13 +41504,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1**: 1 sale, newest 2026-03-06 at $579
 
 ## 2005 Pokémon Japanese Golden Sky, Silvery Ocean Gold Star Suicune #032 Holo Unlimited
-`suicune-japanese-golden-sky-silvery-ocean-gold-star-032` · checked 2026-12-05 · -
+`suicune-japanese-golden-sky-silvery-ocean-gold-star-032` · checked 2026-12-17 · https://alt.xyz/itm/9118c1eb-c74e-45da-ac14-a64b955c2b64/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-04 at $5,300
-- **PSA 8**: 1 sale, newest 2025-12-25 at $1,265
-- **PSA 6**: 1 sale, newest 2025-11-02 at $1,000
-- **PSA 3**: 1 sale, newest 2026-05-02 at $850
-- **PSA 1**: 1 sale, newest 2026-11-01 at $1,675
+- **PSA 10**: 16 sales, newest 2026-12-06 at $24,000
+- **PSA 9**: 11 sales, newest 2026-08-30 at $4,087
+- **PSA 8**: 3 sales, newest 2026-09-10 at $2,777
+- **PSA 7**: 2 sales, newest 2026-11-02 at $2,800
+- **PSA 6**: 1 sale, newest 2025-09-14 at $670
+- **PSA 5**: 2 sales, newest 2025-09-21 at $1,205
+- **PSA 4**: 6 sales, newest 2026-09-24 at $1,250
+- **PSA 3**: 4 sales, newest 2026-12-16 at $915
+- **PSA 2**: 2 sales, newest 2026-07-25 at $620
+- **PSA 1**: 1 sale, newest 2026-03-06 at $579
+- **BGS 9**: 1 sale, newest 2023-05-14 at $780
+- **BGS 8.5**: 2 sales, newest 2026-01-12 at $1,580
+- **BGS 5**: 1 sale, newest 2025-12-07 at $780
+- **BGS 6.5**: 2 sales, newest 2025-03-20 at $360
+- **TAG 3**: 1 sale, newest 2026-10-15 at $968
 
 ## 2005 Pokémon Japanese Holon Research Tower Gold Star Groudon #056 Holo 1st Edition
 `groudon-japanese-holon-research-tower-gold-star-1st-edition-056` · checked 2026-12-12 · https://alt.xyz/itm/c590e8f6-d46c-43ce-89c1-743a791b1f5e/sold
@@ -46550,11 +46560,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 2 sales, newest 2026-08-20 at $35
 
 ## 2006 Pokémon Japanese Diamond & Pearl Space-Time Creation Torterra Lv.X Holo
-`torterra-lv-x-japanese-diamond-pearl-space-time-creation-holo` · checked 2026-12-08 · -
+`torterra-lv-x-japanese-diamond-pearl-space-time-creation-holo` · checked 2026-12-17 · https://alt.xyz/itm/bc73fc1e-c3d5-4f5a-b116-ececc54c498b/sold
 
-- **PSA 10**: 18 sales, newest 2026-12-03 at $1,740
-- **PSA 9**: 5 sales, newest 2026-10-31 at $233
-- **PSA 8**: 1 sale, newest 2026-02-20 at $45
+- **PSA 10**: 15 sales, newest 2026-12-03 at $1,740
+- **PSA 9**: 16 sales, newest 2026-10-31 at $233
+- **PSA 8**: 6 sales, newest 2026-02-20 at $45
+- **PSA 7**: 2 sales, newest 2026-10-18 at $109
+- **PSA 6**: 2 sales, newest 2026-08-20 at $35
 
 ## 2006 Pokémon Japanese Dragon Frontiers Gold Star Charizard #052 Holo 1st Edition
 `charizard-japanese-dragon-frontiers-gold-star-1st-edition-052` · checked 2026-12-16 · https://alt.xyz/itm/af52acaf-5dc2-4cfd-88aa-4ee43478eafe/sold
