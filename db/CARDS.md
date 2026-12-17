@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 335901 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 335967 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -58514,10 +58514,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-10-07 at $850
 
 ## 2009 Platinum Promos Japanese Challenge Hiroba Participation Prize (August 2009) Jigglypuff #47
-`jigglypuff-japanese-platinum-promo-47` · checked 2026-12-16 · -
+`jigglypuff-japanese-platinum-promo-47` · checked 2026-12-17 · https://alt.xyz/itm/77597935-ea2e-4cab-a202-b1000fbde797/sold
 
-- **PSA 10**: 1 sale, newest 2026-09-20 at $2,555
-- **PSA 9**: 1 sale, newest 2026-10-02 at $1,100
+- **PSA 10**: 16 sales, newest 2026-09-20 at $2,555
+- **PSA 9**: 16 sales, newest 2026-10-02 at $1,100
+- **PSA 8**: 7 sales, newest 2026-07-06 at $455
+- **PSA 7**: 1 sale, newest 2025-11-15 at $61
+- **CGC 9**: 1 sale, newest 2025-02-10 at $100
 
 ## 2009 Platinum Promos Japanese Challenge Hiroba: Card Get Battle Participation Prize Ponyta #34
 `ponyta-japanese-platinum-promo-34` · checked 2026-12-16 · -
@@ -60442,11 +60445,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 4.5**: 1 sale, newest 2025-04-12 at $27
 
 ## 2009 Pokémon Melee Scramble Japanese Lucario #12
-`lucario-japanese-melee-scramble-12` · checked 2026-12-16 · -
+`lucario-japanese-melee-scramble-12` · checked 2026-12-17 · https://alt.xyz/itm/73bd32a1-2766-497a-af11-3398a86a3824/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-10 at $1,858
-- **PSA 9**: 4 sales, newest 2026-11-29 at $851
+- **PSA 10**: 16 sales, newest 2026-12-10 at $1,858
+- **PSA 9**: 10 sales, newest 2026-11-29 at $851
+- **PSA 7**: 4 sales, newest 2024-07-31 at $25
+- **PSA 1**: 1 sale, newest 2026-05-23 at $293
+- **BGS 10**: 2 sales, newest 2026-08-02 at $2,520
 - **CGC 7.5**: 1 sale, newest 2026-12-13 at $340
+- **CGC Pristine 10**: 5 sales, newest 2026-11-05 at $1,920
 
 ## 2009 Pokémon Melee Scramble Japanese Zapdos #8
 `zapdos-japanese-melee-scramble-8` · checked 2026-12-17 · https://alt.xyz/itm/8145aefe-e957-435b-843d-e4bb9047ffa0/sold
