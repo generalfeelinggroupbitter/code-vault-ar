@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 334091 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 334137 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -58737,11 +58737,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 16 sales, newest 2026-11-28 at $212
 
 ## 2009 Pokémon Arceus Reverse Holo Gulpin #40
-`gulpin-arceus-reverse-holo-40` · checked 2026-12-16 · -
+`gulpin-arceus-reverse-holo-40` · checked 2026-12-17 · https://alt.xyz/itm/a2f54623-01f3-454b-94ce-9468ff76775a/sold
 
-- **PSA 10**: 1 sale, newest 2026-09-29 at $4,750
-- **PSA 9**: 1 sale, newest 2026-10-29 at $604
+- **PSA 10**: 4 sales, newest 2026-09-29 at $4,750
+- **PSA 9**: 3 sales, newest 2026-10-29 at $604
 - **PSA 8**: 1 sale, newest 2026-10-11 at $203
+- **PSA 7**: 1 sale, newest 2026-06-26 at $42
+- **CGC 9**: 1 sale, newest 2024-10-21 at $9
+- **CGC 8**: 1 sale, newest 2026-10-04 at $20
+- **CGC Authentic**: 1 sale, newest 2025-12-07 at $6
 
 ## 2009 Pokémon Arceus Reverse Holo Pichu #25
 `pichu-arceus-reverse-holo-25` · checked 2026-12-16 · -
@@ -59387,11 +59391,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 3 sales, newest 2026-12-11 at $315
 
 ## 2009 Pokémon Dpt Series Promos Holo Battle Tour Participation Prize Mewtwo #049DPtP
-`mewtwo-dpt-series-promo-holo-49` · checked 2026-12-16 · -
+`mewtwo-dpt-series-promo-holo-49` · checked 2026-12-17 · https://alt.xyz/itm/3bfcbc84-1121-4f85-a2af-9f8bcfc7d6fe/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-08 at $3,584
-- **PSA 9**: 2 sales, newest 2026-10-25 at $810
-- **PSA 8**: 2 sales, newest 2026-09-29 at $200
+- **PSA 10**: 15 sales, newest 2026-11-08 at $3,584
+- **PSA 9**: 16 sales, newest 2026-10-25 at $810
+- **PSA 8**: 13 sales, newest 2026-11-18 at $165
+- **PSA 5**: 1 sale, newest 2021-10-16 at $11
+- **CGC 4**: 1 sale, newest 2026-03-04 at $30
 
 ## 2009 Pokémon Garchomp Half Deck Japanese Holo 1st Edition Garchomp C Lv X #007
 `garchomp-c-lv-x-japanese-half-deck-1st-edition-holo-7` · checked 2026-12-16 · -

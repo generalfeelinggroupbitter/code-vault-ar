@@ -7620,3 +7620,5 @@ zapdos-platinum-supreme-victors-holo-150 | ONEREAD-DONE | 2026-12-17 | replaced 
 slowking-japanese-legend-dominos-pizza-exciting-pack-promo-holo-30 | ONEREAD-DONE | 2026-12-17 | replaced 18 sales (last 12 months + Alt's span per grade) with 54 from Alt; pop 23 grades
 copycat-japanese-promo-holo-24 | ONEREAD-DONE | 2026-12-17 | replaced 6 sales (last 12 months + Alt's span per grade) with 38 from Alt; pop 15 grades
 giratina-platinum-reverse-holo-10 | ONEREAD-DONE | 2026-12-17 | replaced 10 sales (last 12 months + Alt's span per grade) with 75 from Alt; pop 26 grades
+gulpin-arceus-reverse-holo-40 | ONEREAD-DONE | 2026-12-17 | replaced 3 sales (last 12 months + Alt's span per grade) with 12 from Alt; pop 12 grades
+mewtwo-dpt-series-promo-holo-49 | ONEREAD-DONE | 2026-12-17 | replaced 9 sales (last 12 months + Alt's span per grade) with 46 from Alt; pop 19 grades
