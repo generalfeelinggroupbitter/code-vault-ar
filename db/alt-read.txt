@@ -7837,3 +7837,5 @@ salamence-japanese-advent-of-arceus-1st-edition-holo-71 | ONEREAD-DONE | 2026-12
 zapdos-g-japanese-advent-of-arceus-holo-33 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 25 from Alt; pop 11 grades
 jirachi-japanese-leafeon-vs-metagross-expert-deck-online-metagross-deck-6 | ONEREAD-DONE | 2026-12-17 | replaced 5 sales (last 12 months + Alt's span per grade) with 38 from Alt; pop 13 grades
 floatzel-gl-lv-x-platinum-rising-rivals-holo-104 | ONEREAD-DONE | 2026-12-17 | replaced 13 sales (last 12 months + Alt's span per grade) with 95 from Alt; pop 27 grades
+blastoise-japanese-legend-battle-starter-deck-holo-3 | ONEREAD-DONE | 2026-12-17 | replaced 15 sales (last 12 months + Alt's span per grade) with 52 from Alt; pop 14 grades
+pikachu-japanese-collection-1st-edition-32 | ONEREAD-DONE | 2026-12-17 | replaced 12 sales (last 12 months + Alt's span per grade) with 52 from Alt; pop 10 grades

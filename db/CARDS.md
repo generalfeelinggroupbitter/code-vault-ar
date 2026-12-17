@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 341154 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 341231 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -60549,9 +60549,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-10-18 at $200
 
 ## 2009 Pokémon Legend Battle Starter Deck Japanese Holo Blastoise #003
-`blastoise-japanese-legend-battle-starter-deck-holo-3` · checked 2026-12-16 · -
+`blastoise-japanese-legend-battle-starter-deck-holo-3` · checked 2026-12-17 · https://alt.xyz/itm/6f5742b6-3b78-4eef-a737-b7ed0b7520cb/sold
 
-- **PSA 10**: 15 sales, newest 2026-12-13 at $456
+- **PSA 10**: 16 sales, newest 2026-12-03 at $458
+- **PSA 9**: 15 sales, newest 2026-11-05 at $138
+- **PSA 8**: 7 sales, newest 2026-09-26 at $45
+- **PSA 7**: 5 sales, newest 2025-03-13 at $15
+- **PSA 2**: 1 sale, newest 2025-01-25 at $21
+- **CGC 10**: 1 sale, newest 2025-07-20 at $50
+- **CGC 9**: 2 sales, newest 2026-02-22 at $21
+- **CGC 8.5**: 1 sale, newest 2025-11-21 at $7
+- **CGC Pristine 10**: 3 sales, newest 2026-01-02 at $45
+- **PSA Authentic**: 1 sale, newest 2022-08-09 at $550
 
 ## 2009 Pokémon Legend Blastoise Battle Starter Deck Japanese Squirtle #001
 `squirtle-japanese-legend-blastoise-battle-starter-deck-1` · checked 2026-12-16 · -
@@ -64402,9 +64411,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-04-03 at $400
 
 ## 2009 Pokémon Soulsilver Collection Japanese 1st Edition Pikachu #032
-`pikachu-japanese-collection-1st-edition-32` · checked 2026-12-16 · -
+`pikachu-japanese-collection-1st-edition-32` · checked 2026-12-17 · https://alt.xyz/itm/2434ebdf-aad6-4851-951e-6a668a37f3fb/sold
 
-- **PSA 10**: 12 sales, newest 2026-12-12 at $388
+- **PSA 10**: 16 sales, newest 2026-12-12 at $388
+- **PSA 9**: 16 sales, newest 2026-11-20 at $117
+- **PSA 8**: 12 sales, newest 2026-10-12 at $87
+- **PSA 7**: 1 sale, newest 2026-11-26 at $30
+- **PSA 6**: 3 sales, newest 2025-10-19 at $18
+- **PSA 5**: 1 sale, newest 2025-09-08 at $10
+- **PSA 1**: 3 sales, newest 2026-12-07 at $100
 
 ## 2009 Pokémon Soulsilver Collection Japanese 1st Edition Reverse Holo Pikachu #32
 `pikachu-japanese-collection-1st-edition-reverse-holo-32` · checked 2026-12-16 · -
