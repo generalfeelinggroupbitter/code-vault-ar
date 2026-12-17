@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 344561 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 344618 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -59149,9 +59149,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2025-06-30 at $50
 
 ## 2009 Pokémon Beat of the Frontier 1st Edition Japanese Minun #37
-`minun-japanese-beat-of-frontier-1st-edition-37` · checked 2026-12-16 · -
+`minun-japanese-beat-of-frontier-1st-edition-37` · checked 2026-12-17 · https://alt.xyz/itm/6187b566-1180-4947-81ed-699b0e0ec62f/sold
 
 - **PSA 10**: 2 sales, newest 2026-09-26 at $320
+- **PSA 9**: 3 sales, newest 2026-12-11 at $47
+- **PSA 7**: 1 sale, newest 2026-03-22 at $12
 
 ## 2009 Pokémon Beat of the Frontier 1st Edition Japanese Moltres #98
 `moltres-japanese-beat-of-frontier-1st-edition-98` · checked 2026-12-17 · https://alt.xyz/itm/3c579fcf-3bf4-47ab-8e40-5a8bd67c9a0a/sold
@@ -60650,9 +60652,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 3 sales, newest 2025-05-14 at $120
 
 ## 2009 Pokémon Japanese Movie Commemoration Random Pack Staraptor M #18
-`staraptor-m-japanese-movie-commemoration-random-pack-18` · checked 2026-12-16 · -
+`staraptor-m-japanese-movie-commemoration-random-pack-18` · checked 2026-12-17 · https://alt.xyz/itm/4b91dcac-ef06-4bd4-bdbf-06a438b856d0/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-11 at $204
+- **PSA 10**: 16 sales, newest 2026-12-11 at $204
+- **PSA 9**: 15 sales, newest 2026-12-08 at $65
+- **PSA 8**: 2 sales, newest 2026-10-11 at $64
+- **PSA 7**: 2 sales, newest 2026-12-08 at $36
+- **PSA 5**: 2 sales, newest 2025-02-22 at $12
+- **CGC 10**: 7 sales, newest 2026-06-16 at $50
+- **CGC 9.5**: 1 sale, newest 2025-10-26 at $17
+- **CGC 9**: 3 sales, newest 2026-12-06 at $26
+- **CGC 8**: 2 sales, newest 2025-10-19 at $6
+- **CGC 7.5**: 2 sales, newest 2026-10-11 at $37
+- **CGC Pristine 10**: 8 sales, newest 2026-11-18 at $400
 
 ## 2009 Pokémon Japanese Platinum Collection Pack Dusknoir #7 Holo
 `dusknoir-japanese-collection-pack-holo-7` · checked 2026-12-11 · https://alt.xyz/itm/03e5eea1-9d86-4c0d-b402-dcc3702c25f5/sold
