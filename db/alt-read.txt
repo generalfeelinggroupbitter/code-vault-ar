@@ -7755,3 +7755,5 @@ treecko-platinum-arceus-reverse-holo-78 | ONEREAD-DONE | 2026-12-17 | replaced 2
 arceus-japanese-advent-of-holo-76 | ONEREAD-DONE | 2026-12-17 | replaced 3 sales (last 12 months + Alt's span per grade) with 24 from Alt; pop 13 grades
 garchomp-c-lv-x-japanese-half-deck-1st-edition-holo-7 | ONEREAD-DONE | 2026-12-17 | replaced 23 sales (last 12 months + Alt's span per grade) with 88 from Alt; pop 27 grades
 ponyta-japanese-platinum-promo-34 | ONEREAD-DONE | 2026-12-17 | replaced 3 sales (last 12 months + Alt's span per grade) with 28 from Alt; pop 13 grades
+ampharos-japanese-collection-1st-edition-holo-34 | ONEREAD-DONE | 2026-12-17 | replaced 19 sales (last 12 months + Alt's span per grade) with 70 from Alt; pop 26 grades
+totodile-japanese-promo-36 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 23 from Alt; pop 3 grades

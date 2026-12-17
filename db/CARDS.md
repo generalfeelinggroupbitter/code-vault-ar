@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 337921 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 337993 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -59744,11 +59744,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-11-14 at $353
 
 ## 2009 Pokémon Heartgold Collection Japanese Holo 1st Edition Ampharos #34
-`ampharos-japanese-collection-1st-edition-holo-34` · checked 2026-12-16 · -
+`ampharos-japanese-collection-1st-edition-holo-34` · checked 2026-12-17 · https://alt.xyz/itm/c641ff72-d7a0-400c-9d80-c1286994bbb0/sold
 
-- **PSA 10**: 16 sales, newest 2026-11-29 at $525
-- **PSA 9**: 2 sales, newest 2026-10-25 at $228
-- **CGC 10**: 1 sale, newest 2026-09-29 at $499
+- **PSA 10**: 14 sales, newest 2026-11-29 at $630
+- **PSA 9**: 15 sales, newest 2026-12-04 at $150
+- **PSA 8**: 16 sales, newest 2026-10-30 at $82
+- **PSA 7**: 4 sales, newest 2025-03-22 at $18
+- **PSA 6**: 1 sale, newest 2025-03-28 at $4
+- **PSA 4**: 2 sales, newest 2026-01-24 at $7
+- **CGC 10**: 2 sales, newest 2026-09-29 at $499
+- **CGC 9**: 3 sales, newest 2026-10-20 at $150
+- **CGC 8.5**: 4 sales, newest 2026-02-15 at $26
+- **CGC 8**: 1 sale, newest 2025-08-11 at $20
+- **BGS 9.5**: 3 sales, newest 2026-03-01 at $66
+- **BGS 9**: 1 sale, newest 2024-11-24 at $16
+- **BGS 8.5**: 1 sale, newest 2026-01-18 at $23
+- **CGC 7.5**: 1 sale, newest 2025-10-05 at $19
+- **CGC Pristine 10**: 2 sales, newest 2026-10-24 at $560
 
 ## 2009 Pokémon Heartgold Collection Japanese Holo 1st Edition Bottom Half Hooh Legend #16
 `hooh-legend-japanese-collection-1st-edition-holo-16` · checked 2026-12-16 · -
@@ -60197,10 +60209,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2024-06-25 at $30
 
 ## 2009 Pokémon Japanese Promo Pokemon Center Totodile #36
-`totodile-japanese-promo-36` · checked 2026-12-16 · -
+`totodile-japanese-promo-36` · checked 2026-12-17 · https://alt.xyz/itm/835e0960-935e-4383-b363-4a0e94f4ea03/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-01 at $1,425
-- **PSA 8**: 1 sale, newest 2026-10-09 at $299
+- **PSA 10**: 10 sales, newest 2026-12-01 at $1,425
+- **PSA 9**: 9 sales, newest 2026-04-01 at $220
+- **PSA 8**: 4 sales, newest 2026-10-09 at $299
 
 ## 2009 Pokémon Japanese Promo Pokemon Fan Magazine Typhlosion #3
 `typhlosion-japanese-promo-3` · checked 2026-12-16 · -
