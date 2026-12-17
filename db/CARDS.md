@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 339232 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 339341 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -62118,10 +62118,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 3 sales, newest 2026-12-06 at $56
 
 ## 2009 Pokémon Platinum Reverse Holo Infernape #31
-`infernape-platinum-reverse-holo-31` · checked 2026-12-16 · -
+`infernape-platinum-reverse-holo-31` · checked 2026-12-17 · https://alt.xyz/itm/e8b60a9e-e59c-48c5-a535-90229a08a07c/sold
 
-- **PSA 9**: 4 sales, newest 2026-12-09 at $777
+- **PSA 10**: 1 sale, newest 2025-05-11 at $1,225
+- **PSA 9**: 15 sales, newest 2026-12-09 at $777
+- **PSA 8**: 3 sales, newest 2026-11-03 at $133
 - **PSA 7**: 1 sale, newest 2026-09-24 at $200
+- **CGC 10**: 2 sales, newest 2026-03-19 at $220
+- **CGC 9**: 8 sales, newest 2026-12-06 at $104
+- **CGC 8.5**: 5 sales, newest 2026-11-08 at $36
+- **CGC 7.5**: 1 sale, newest 2025-05-19 at $15
+- **CGC Authentic**: 1 sale, newest 2025-11-02 at $8
 
 ## 2009 Pokémon Platinum Reverse Holo Lotad #SH4
 `lotad-platinum-reverse-holo-sh4` · checked 2026-12-17 · https://alt.xyz/itm/5d066a15-6695-437f-91ba-74e790bd79e9/sold
@@ -63644,10 +63651,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-08-02 at $93
 
 ## 2009 Pokémon Promo Advent of Arceus Japanese Holo Michina Temple #044DPtP
-`michina-temple-japanese-advent-of-arceus-promo-holo-44` · checked 2026-12-16 · -
+`michina-temple-japanese-advent-of-arceus-promo-holo-44` · checked 2026-12-17 · https://alt.xyz/itm/ba201cee-4472-4063-8983-cd35922aa494/sold
 
-- **PSA 10**: 14 sales, newest 2026-11-28 at $638
-- **PSA 9**: 4 sales, newest 2026-10-21 at $270
+- **PSA 10**: 16 sales, newest 2026-11-22 at $900
+- **PSA 9**: 16 sales, newest 2026-11-22 at $132
+- **PSA 8**: 16 sales, newest 2026-10-03 at $140
+- **PSA 7**: 2 sales, newest 2026-02-03 at $102
+- **PSA 6**: 3 sales, newest 2026-11-16 at $59
+- **PSA 5**: 3 sales, newest 2026-10-21 at $133
+- **CGC 10**: 3 sales, newest 2026-09-27 at $208
+- **CGC 9**: 2 sales, newest 2026-07-06 at $200
+- **CGC 8.5**: 8 sales, newest 2026-09-13 at $110
+- **CGC 8**: 3 sales, newest 2026-11-19 at $40
+- **BGS 10**: 3 sales, newest 2026-09-06 at $630
+- **BGS 9.5**: 5 sales, newest 2026-03-12 at $225
+- **BGS 8.5**: 1 sale, newest 2024-07-05 at $17
+- **BGS Black Label 10**: 3 sales, newest 2026-08-27 at $3,120
+- **CGC 5.5**: 3 sales, newest 2026-08-02 at $54
+- **CGC 6**: 1 sale, newest 2024-06-04 at $11
+- **CGC 6.5**: 1 sale, newest 2024-09-18 at $12
+- **CGC 7.5**: 1 sale, newest 2026-07-19 at $49
+- **CGC Pristine 10**: 5 sales, newest 2026-10-02 at $677
 
 ## 2009 Pokémon Promo Advent of Arceus Release Commemoration Japanese Pichu #038DPtP
 `pichu-japanese-advent-of-arceus-release-commemoration-promo-38` · checked 2026-12-17 · https://alt.xyz/itm/9bce900b-c589-4e2f-b398-758578b81d78/sold
