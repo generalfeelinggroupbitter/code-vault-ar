@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 334886 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 334909 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -63012,9 +63012,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 3 sales, newest 2026-10-19 at $550
 
 ## 2009 Pokémon Promo Japanese Super Rank Prize Holo Darkrai #021LP
-`darkrai-japanese-promo-holo-21` · checked 2026-12-16 · -
+`darkrai-japanese-promo-holo-21` · checked 2026-12-17 · https://alt.xyz/itm/6f51f669-e251-4cee-b402-3c4b91dec1a3/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-10 at $1,440
+- **PSA 10**: 16 sales, newest 2026-12-10 at $1,440
+- **PSA 9**: 8 sales, newest 2026-01-09 at $255
+- **PSA 8**: 3 sales, newest 2026-04-15 at $454
+- **PSA 7**: 1 sale, newest 2025-07-31 at $67
+- **PSA 6**: 1 sale, newest 2022-12-25 at $28
+- **PSA 1**: 1 sale, newest 2026-10-18 at $82
+- **BGS 9.5**: 1 sale, newest 2025-01-16 at $280
 
 ## 2009 Pokémon Promo10th Anniversary Japanese Bulbasaur #30
 `bulbasaur-japanese-promo10th-anniversary-30` · checked 2026-12-16 · -
