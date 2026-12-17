@@ -7933,3 +7933,5 @@ leafeon-japanese-vs-metagross-expert-deck-online-deck-4 | ONEREAD-DONE | 2026-12
 magikarp-platinum-supreme-victors-reverse-holo-110 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 11 from Alt; pop 14 grades
 battle-tower-japanese-beat-of-frontier-release-promo-holo-19 | ONEREAD-DONE | 2026-12-17 | replaced 3 sales (last 12 months + Alt's span per grade) with 52 from Alt; pop 17 grades
 shuckle-japanese-collection-1st-edition-11 | ONEREAD-DONE | 2026-12-17 | replaced 12 sales (last 12 months + Alt's span per grade) with 36 from Alt; pop 13 grades
+arceus-japanese-lv-deck-lightning-psychic-3 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 44 from Alt; pop 20 grades
+fire-energy-japanese-collection | ONEREAD-DONE | 2026-12-17 | replaced 3 sales (last 12 months + Alt's span per grade) with 41 from Alt; pop 13 grades
