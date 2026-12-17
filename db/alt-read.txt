@@ -7831,3 +7831,5 @@ arceus-japanese-advent-of-1st-edition-holo-60 | ONEREAD-DONE | 2026-12-17 | repl
 relicanth-japanese-beat-of-frontier-1st-edition-61 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 42 from Alt; pop 20 grades
 pikachu-japanese-advent-of-arceus-1st-edition-31 | ONEREAD-DONE | 2026-12-17 | replaced 4 sales (last 12 months + Alt's span per grade) with 61 from Alt; pop 24 grades
 arceus-japanese-advent-of-1st-edition-holo-29 | ONEREAD-DONE | 2026-12-17 | replaced 9 sales (last 12 months + Alt's span per grade) with 50 from Alt; pop 22 grades
+victory-medal-japanese-dpt-p-promo-36 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 2 from Alt; pop 8 grades
+pikachu-japanese-legend-raichu-battle-starter-deck-1 | ONEREAD-DONE | 2026-12-17 | replaced 16 sales (last 12 months + Alt's span per grade) with 54 from Alt; pop 18 grades

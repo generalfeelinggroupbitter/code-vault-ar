@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 340921 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 340959 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -60061,7 +60061,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-12-06 at $510
 
 ## 2009 Pokémon Japanese Dpt-P Promo Battle Tour-Winner Victory Medal #36
-`victory-medal-japanese-dpt-p-promo-36` · checked 2026-12-16 · -
+`victory-medal-japanese-dpt-p-promo-36` · checked 2026-12-17 · https://alt.xyz/itm/11e75bef-16a4-4b15-af4c-411e77c6301f/sold
 
 - **PSA 10**: 1 sale, newest 2026-10-25 at $790
 - **PSA 9**: 1 sale, newest 2026-11-02 at $371
@@ -60800,9 +60800,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2026-07-20 at $103
 
 ## 2009 Pokémon Legend Raichu Battle Starter Deck Japanese Pikachu #001
-`pikachu-japanese-legend-raichu-battle-starter-deck-1` · checked 2026-12-16 · -
+`pikachu-japanese-legend-raichu-battle-starter-deck-1` · checked 2026-12-17 · https://alt.xyz/itm/99371e61-91a2-4e92-a644-d7973bcb1828/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-12 at $506
+- **PSA 9**: 16 sales, newest 2026-12-15 at $57
+- **PSA 8**: 3 sales, newest 2026-01-12 at $20
+- **PSA 7**: 3 sales, newest 2022-06-12 at $19
+- **PSA 6**: 4 sales, newest 2026-09-28 at $44
+- **PSA 5**: 2 sales, newest 2026-10-21 at $50
+- **PSA 3**: 2 sales, newest 2023-12-17 at $6
+- **PSA 1**: 1 sale, newest 2026-04-30 at $100
+- **CGC 10**: 2 sales, newest 2026-08-23 at $44
+- **CGC 9.5**: 2 sales, newest 2026-07-16 at $22
+- **CGC 9**: 2 sales, newest 2026-07-16 at $26
+- **CGC 8.5**: 1 sale, newest 2026-04-12 at $24
 
 ## 2009 Pokémon Legend Raichu Battle Starter Deck Japanese Plusle #003
 `plusle-japanese-legend-raichu-battle-starter-deck-3` · checked 2026-12-16 · -
