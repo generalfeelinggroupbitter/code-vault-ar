@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 340362 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 340489 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -59833,12 +59833,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-10-24 at $560
 
 ## 2009 Pokémon Heartgold Collection Japanese Holo 1st Edition Bottom Half Hooh Legend #16
-`hooh-legend-japanese-collection-1st-edition-holo-16` · checked 2026-12-16 · -
+`hooh-legend-japanese-collection-1st-edition-holo-16` · checked 2026-12-17 · https://alt.xyz/itm/a09b14f5-1c2d-4a8a-9361-a8ad24c6e352/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-06 at $488
-- **PSA 9**: 2 sales, newest 2026-11-12 at $215
-- **PSA 8**: 1 sale, newest 2026-10-13 at $300
-- **CGC 10**: 1 sale, newest 2026-10-07 at $399
+- **PSA 10**: 16 sales, newest 2026-12-06 at $488
+- **PSA 9**: 16 sales, newest 2026-11-12 at $215
+- **PSA 8**: 16 sales, newest 2026-11-14 at $130
+- **PSA 7**: 10 sales, newest 2026-11-29 at $59
+- **PSA 6**: 4 sales, newest 2026-10-14 at $100
+- **PSA 5**: 2 sales, newest 2026-10-28 at $100
+- **PSA 4**: 3 sales, newest 2026-07-06 at $50
+- **PSA 3**: 2 sales, newest 2026-04-26 at $23
+- **PSA 2**: 2 sales, newest 2026-04-26 at $23
+- **PSA 1**: 1 sale, newest 2026-04-26 at $44
+- **CGC 10**: 3 sales, newest 2026-10-07 at $399
+- **CGC 9**: 2 sales, newest 2024-12-28 at $30
+- **CGC 8**: 2 sales, newest 2026-11-15 at $63
+- **CGC 7**: 1 sale, newest 2023-10-22 at $26
+- **BGS 9.5**: 7 sales, newest 2026-03-18 at $185
+- **CGC 5.5**: 2 sales, newest 2026-08-30 at $55
+- **CGC 6**: 5 sales, newest 2026-02-01 at $28
+- **CGC Pristine 10**: 4 sales, newest 2026-12-12 at $699
 
 ## 2009 Pokémon Heartgold Collection Japanese Holo 1st Edition Noctowl #059
 `noctowl-japanese-collection-1st-edition-holo-59` · checked 2026-12-16 · -
@@ -62230,11 +62244,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 5.5**: 1 sale, newest 2026-08-23 at $53
 
 ## 2009 Pokémon Platinum Reverse Holo Giratina #27
-`giratina-platinum-reverse-holo-27` · checked 2026-12-16 · -
+`giratina-platinum-reverse-holo-27` · checked 2026-12-17 · https://alt.xyz/itm/953feeba-e367-40ad-bc7c-a401937ae357/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-25 at $870
-- **PSA 8**: 3 sales, newest 2026-12-09 at $208
-- **CGC 8.5**: 1 sale, newest 2026-10-09 at $200
+- **PSA 10**: 1 sale, newest 2024-06-29 at $300
+- **PSA 9**: 9 sales, newest 2026-10-25 at $870
+- **PSA 8**: 12 sales, newest 2026-12-09 at $208
+- **PSA 7**: 9 sales, newest 2026-11-07 at $103
+- **PSA 6**: 1 sale, newest 2025-09-05 at $16
+- **CGC 8.5**: 11 sales, newest 2026-10-09 at $200
+- **CGC 7.5**: 1 sale, newest 2026-08-02 at $22
 
 ## 2009 Pokémon Platinum Reverse Holo Giratina #28
 `giratina-platinum-reverse-holo-28` · checked 2026-12-17 · https://alt.xyz/itm/59df0203-50d6-4700-a224-9a5ae2641dc4/sold
