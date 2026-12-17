@@ -7693,3 +7693,27 @@ garchomp-c-supreme-victors-staff-holo-60 | MACHINE-FAIL | 2026-12-17 | no exact 
 drifblim-fb-japanese-promo-17 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
 arceus-japanese-advent-of-1st-edition-holo-76 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
 charizard-g-half-deck-japaese-1st-edition-holo-1 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
+electivire-fb-lv-x-japanese-beat-of-frontier-holo-39 | MACHINE-RETRY | 2026-12-17 | re-queued: Alt returned blank searches from ~09:47 in the 09:21 shift, so 'Alt showed: nothing' was not a real miss
+butterfree-fb-platinum-supreme-victors-holo-17 | MACHINE-RETRY | 2026-12-17 | re-queued: Alt returned blank searches from ~09:47 in the 09:21 shift, so 'Alt showed: nothing' was not a real miss
+mudkip-platinum-supreme-victors-reverse-holo-116 | MACHINE-RETRY | 2026-12-17 | re-queued: Alt returned blank searches from ~09:47 in the 09:21 shift, so 'Alt showed: nothing' was not a real miss
+gengar-gl-platinum-rising-rivals-reverse-holo-40 | MACHINE-RETRY | 2026-12-17 | re-queued: Alt returned blank searches from ~09:47 in the 09:21 shift, so 'Alt showed: nothing' was not a real miss
+rayquaza-japanese-beat-of-frontier-1st-edition-holo-78 | MACHINE-RETRY | 2026-12-17 | re-queued: Alt returned blank searches from ~09:47 in the 09:21 shift, so 'Alt showed: nothing' was not a real miss
+snorlax-platinum-rising-rivals-reverse-holo-33 | MACHINE-RETRY | 2026-12-17 | re-queued: Alt returned blank searches from ~09:47 in the 09:21 shift, so 'Alt showed: nothing' was not a real miss
+crobat-japanese-legend-collection-1st-edition-reverse-holo-37 | MACHINE-RETRY | 2026-12-17 | re-queued: Alt returned blank searches from ~09:47 in the 09:21 shift, so 'Alt showed: nothing' was not a real miss
+arceus-lv-x-star-collectors-tins-promo-holo-dp56 | MACHINE-RETRY | 2026-12-17 | re-queued: Alt returned blank searches from ~09:47 in the 09:21 shift, so 'Alt showed: nothing' was not a real miss
+snorlax-platinum-rising-rivals-reverse-holo-81 | MACHINE-RETRY | 2026-12-17 | re-queued: Alt returned blank searches from ~09:47 in the 09:21 shift, so 'Alt showed: nothing' was not a real miss
+bagon-japanese-advent-of-arceus-1st-edition-holo-69 | MACHINE-RETRY | 2026-12-17 | re-queued: Alt returned blank searches from ~09:47 in the 09:21 shift, so 'Alt showed: nothing' was not a real miss
+gallade-4-platinum-rising-rivals-reverse-holo-20 | MACHINE-RETRY | 2026-12-17 | re-queued: Alt returned blank searches from ~09:47 in the 09:21 shift, so 'Alt showed: nothing' was not a real miss
+mewtwo-japanese-dpt-p-promo-49 | MACHINE-RETRY | 2026-12-17 | re-queued: Alt returned blank searches from ~09:47 in the 09:21 shift, so 'Alt showed: nothing' was not a real miss
+starmie-japanese-melee-scramble-5 | MACHINE-RETRY | 2026-12-17 | re-queued: Alt returned blank searches from ~09:47 in the 09:21 shift, so 'Alt showed: nothing' was not a real miss
+victory-medal-japanese-promo-33 | MACHINE-RETRY | 2026-12-17 | re-queued: Alt returned blank searches from ~09:47 in the 09:21 shift, so 'Alt showed: nothing' was not a real miss
+cresselia-japanese-promo-holo-20 | MACHINE-RETRY | 2026-12-17 | re-queued: Alt returned blank searches from ~09:47 in the 09:21 shift, so 'Alt showed: nothing' was not a real miss
+garchomp-japanese-beat-of-frontier-85 | MACHINE-RETRY | 2026-12-17 | re-queued: Alt returned blank searches from ~09:47 in the 09:21 shift, so 'Alt showed: nothing' was not a real miss
+typhlosion-japanese-legend-collection-1st-edition-reverse-holo-17 | MACHINE-RETRY | 2026-12-17 | re-queued: Alt returned blank searches from ~09:47 in the 09:21 shift, so 'Alt showed: nothing' was not a real miss
+heatran-japanese-promo-50 | MACHINE-RETRY | 2026-12-17 | re-queued: Alt returned blank searches from ~09:47 in the 09:21 shift, so 'Alt showed: nothing' was not a real miss
+gengar-japanese-advent-of-arceus-1st-edition-42 | MACHINE-RETRY | 2026-12-17 | re-queued: Alt returned blank searches from ~09:47 in the 09:21 shift, so 'Alt showed: nothing' was not a real miss
+pikachu-platinum-supreme-victors-reverse-holo-120 | MACHINE-RETRY | 2026-12-17 | re-queued: Alt returned blank searches from ~09:47 in the 09:21 shift, so 'Alt showed: nothing' was not a real miss
+garchomp-c-supreme-victors-staff-holo-60 | MACHINE-RETRY | 2026-12-17 | re-queued: Alt returned blank searches from ~09:47 in the 09:21 shift, so 'Alt showed: nothing' was not a real miss
+drifblim-fb-japanese-promo-17 | MACHINE-RETRY | 2026-12-17 | re-queued: Alt returned blank searches from ~09:47 in the 09:21 shift, so 'Alt showed: nothing' was not a real miss
+arceus-japanese-advent-of-1st-edition-holo-76 | MACHINE-RETRY | 2026-12-17 | re-queued: Alt returned blank searches from ~09:47 in the 09:21 shift, so 'Alt showed: nothing' was not a real miss
+charizard-g-half-deck-japaese-1st-edition-holo-1 | MACHINE-RETRY | 2026-12-17 | re-queued: Alt returned blank searches from ~09:47 in the 09:21 shift, so 'Alt showed: nothing' was not a real miss
