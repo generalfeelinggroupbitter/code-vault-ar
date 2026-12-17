@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 343160 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 343244 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -59031,9 +59031,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2025-12-30 at $5
 
 ## 2009 Pokémon Beat of the Frontier 1st Edition Japanese Electivire Fb #38
-`electivire-fb-japanese-beat-of-frontier-1st-edition-38` · checked 2026-12-16 · -
+`electivire-fb-japanese-beat-of-frontier-1st-edition-38` · checked 2026-12-17 · https://alt.xyz/itm/94bf429d-2416-4de1-964c-b73185d8c71a/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-09 at $429
+- **PSA 10**: 16 sales, newest 2026-12-09 at $418
+- **PSA 9**: 16 sales, newest 2026-07-07 at $38
+- **PSA 8**: 8 sales, newest 2026-08-30 at $31
+- **PSA 7**: 2 sales, newest 2026-08-09 at $38
+- **PSA 3**: 1 sale, newest 2024-01-14 at $8
+- **CGC 10**: 5 sales, newest 2026-11-03 at $120
+- **CGC 9.5**: 2 sales, newest 2026-10-24 at $45
+- **CGC 9**: 4 sales, newest 2026-11-15 at $10
+- **CGC 8.5**: 2 sales, newest 2026-12-06 at $19
+- **BGS 10**: 1 sale, newest 2025-07-04 at $51
+- **BGS 7**: 1 sale, newest 2026-07-19 at $23
+- **CGC 6**: 1 sale, newest 2026-06-28 at $12
 
 ## 2009 Pokémon Beat of the Frontier 1st Edition Japanese Electivire Fb Lv X #39
 `electivire-fb-lv-x-japanese-beat-of-frontier-1st-edition-39` · checked 2026-12-17 · https://alt.xyz/itm/2cad863d-b103-44e7-8b46-033d52716f2c/sold
@@ -60561,9 +60572,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 4 sales, newest 2026-11-05 at $168
 
 ## 2009 Pokémon Japanese Promo Hg & Ss Release Campaign Teddiursa #10
-`teddiursa-japanese-promo-10` · checked 2026-12-16 · -
+`teddiursa-japanese-promo-10` · checked 2026-12-17 · https://alt.xyz/itm/e0835112-a4a1-4a3e-8658-f8f18631b244/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-07 at $252
+- **PSA 9**: 16 sales, newest 2026-12-01 at $100
+- **PSA 8**: 7 sales, newest 2026-12-04 at $99
+- **PSA 7**: 2 sales, newest 2022-02-11 at $5
+- **PSA 6**: 1 sale, newest 2022-02-13 at $48
+- **PSA 1**: 1 sale, newest 2026-09-29 at $50
 
 ## 2009 Pokémon Japanese Promo Hgss Legends Campaign-Jumbo Ho-Oh/Lugia Legend
 `ho-oh-lugia-legend-japanese-promo` · checked 2026-12-16 · -
