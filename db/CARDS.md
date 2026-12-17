@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 336994 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 337024 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -59087,10 +59087,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-09 at $610
 
 ## 2009 Pokémon Beat of the Frontier Unlimited Japanese Garchomp #85
-`garchomp-japanese-beat-of-frontier-85` · checked 2026-12-16 · -
+`garchomp-japanese-beat-of-frontier-85` · checked 2026-12-17 · https://alt.xyz/itm/4410d883-dd7f-4936-80f5-5ce1a6f8e6b7/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-15 at $1,600
-- **PSA 9**: 1 sale, newest 2026-11-14 at $250
+- **PSA 10**: 9 sales, newest 2026-10-21 at $2,000
+- **PSA 9**: 6 sales, newest 2026-11-14 at $250
+- **PSA 8**: 1 sale, newest 2026-10-09 at $75
+- **PSA 7**: 1 sale, newest 2023-12-27 at $17
 
 ## 2009 Pokémon Card Game Dpt Arceus Lv.X Deck: Grass & Fire Japanese Arceus Lv X #011
 `arceus-lv-x-japanese-card-game-dpt-deck-grass-fire-11` · checked 2026-12-16 · -
@@ -63328,10 +63330,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7**: 1 sale, newest 2024-02-24 at $500
 
 ## 2009 Pokémon Promo Japanese Super Rank Prize Holo Cresselia #20
-`cresselia-japanese-promo-holo-20` · checked 2026-12-16 · -
+`cresselia-japanese-promo-holo-20` · checked 2026-12-17 · https://alt.xyz/itm/7407ebeb-e632-4d2d-90a6-4e37bf1250bd/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-10 at $812
-- **PSA 9**: 3 sales, newest 2026-10-19 at $550
+- **PSA 9**: 11 sales, newest 2026-10-19 at $550
+- **PSA 8**: 6 sales, newest 2025-02-28 at $151
+- **PSA 1**: 1 sale, newest 2026-10-18 at $126
+- **CGC 10**: 1 sale, newest 2024-01-05 at $48
 
 ## 2009 Pokémon Promo Japanese Super Rank Prize Holo Darkrai #021LP
 `darkrai-japanese-promo-holo-21` · checked 2026-12-17 · https://alt.xyz/itm/6f51f669-e251-4cee-b402-3c4b91dec1a3/sold
