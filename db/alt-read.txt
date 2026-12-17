@@ -7868,3 +7868,5 @@ magnezone-star-promo-holo-dp44 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (l
 blaziken-fb-japanese-beat-of-frontier-1st-edition-19 | ONEREAD-DONE | 2026-12-17 | replaced 7 sales (last 12 months + Alt's span per grade) with 58 from Alt; pop 23 grades
 gible-supreme-victors-staff-holo-106 | ONEREAD-DONE | 2026-12-17 | replaced 3 sales (last 12 months + Alt's span per grade) with 47 from Alt; pop 13 grades
 staraptor-fb-lv-x-platinum-supreme-victors-holo-147 | ONEREAD-DONE | 2026-12-17 | replaced 15 sales (last 12 months + Alt's span per grade) with 107 from Alt; pop 33 grades
+slowpoke-japanese-collection-1st-edition-17 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 38 from Alt; pop 16 grades
+pichu-arceus-reverse-holo-25 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 26 from Alt; pop 19 grades

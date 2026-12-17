@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 342120 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 342180 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -58973,9 +58973,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2025-12-07 at $6
 
 ## 2009 Pokémon Arceus Reverse Holo Pichu #25
-`pichu-arceus-reverse-holo-25` · checked 2026-12-16 · -
+`pichu-arceus-reverse-holo-25` · checked 2026-12-17 · https://alt.xyz/itm/b0c33902-5475-47da-90ca-d08b2f5bfe21/sold
 
-- **PSA 8**: 2 sales, newest 2026-10-22 at $524
+- **PSA 10**: 3 sales, newest 2026-01-19 at $2,000
+- **PSA 9**: 4 sales, newest 2024-11-17 at $22
+- **PSA 8**: 8 sales, newest 2026-10-22 at $524
+- **PSA 7**: 1 sale, newest 2025-09-13 at $30
+- **PSA 6**: 2 sales, newest 2026-10-13 at $64
+- **CGC 9**: 2 sales, newest 2026-08-30 at $100
+- **CGC 8.5**: 3 sales, newest 2026-04-12 at $38
+- **CGC 7**: 3 sales, newest 2026-10-11 at $28
 
 ## 2009 Pokémon Battle Starter Deck Japanese Raichu Deck Holo Raichu #002
 `raichu-japanese-battle-starter-deck-holo-2` · checked 2026-12-17 · https://alt.xyz/itm/405f25a0-5f91-4df4-95b8-d395fe4ad942/sold
@@ -59893,10 +59900,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 12 sales, newest 2026-11-08 at $269
 
 ## 2009 Pokémon Heartgold Collection 1st Edition Japanese Slowpoke #17
-`slowpoke-japanese-collection-1st-edition-17` · checked 2026-12-16 · -
+`slowpoke-japanese-collection-1st-edition-17` · checked 2026-12-17 · https://alt.xyz/itm/e9a0c63c-eabe-4f1b-9610-71e3699d2a75/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-10 at $280
-- **PSA 8**: 1 sale, newest 2026-10-04 at $525
+- **PSA 10**: 16 sales, newest 2026-11-10 at $280
+- **PSA 9**: 10 sales, newest 2026-12-15 at $18
+- **PSA 8**: 2 sales, newest 2026-10-04 at $525
+- **CGC 10**: 3 sales, newest 2026-07-01 at $38
+- **CGC 9.5**: 1 sale, newest 2025-06-22 at $6
+- **CGC 8.5**: 1 sale, newest 2025-08-11 at $9
+- **CGC Pristine 10**: 4 sales, newest 2026-10-24 at $167
+- **PSA Authentic**: 1 sale, newest 2026-11-21 at $1,902
 
 ## 2009 Pokémon Heartgold Collection Japanese 1st Edition Cleffa #49
 `cleffa-japanese-collection-1st-edition-49` · checked 2026-12-16 · -
