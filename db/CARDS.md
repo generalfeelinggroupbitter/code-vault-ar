@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 344684 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 344821 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -60539,9 +60539,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-01-01 at $114
 
 ## 2009 Pokémon Japanese Heartgold Collection 1st Edition Clefable #51
-`clefable-japanese-collection-1st-edition-51` · checked 2026-12-16 · -
+`clefable-japanese-collection-1st-edition-51` · checked 2026-12-17 · https://alt.xyz/itm/38c6a88d-5698-4952-a497-6db005ec4978/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-10 at $229
+- **PSA 10**: 15 sales, newest 2026-12-10 at $229
+- **PSA 9**: 16 sales, newest 2026-12-11 at $50
+- **PSA 8**: 7 sales, newest 2026-08-09 at $29
+- **PSA 5**: 1 sale, newest 2024-05-19 at $8
+- **CGC 10**: 14 sales, newest 2026-12-11 at $21
+- **CGC 9.5**: 3 sales, newest 2025-11-30 at $10
+- **CGC 9**: 6 sales, newest 2026-11-13 at $36
+- **CGC 8.5**: 2 sales, newest 2025-11-30 at $10
+- **BGS 10**: 1 sale, newest 2023-10-14 at $39
+- **BGS 9.5**: 3 sales, newest 2026-04-30 at $15
+- **CGC 4**: 2 sales, newest 2026-08-10 at $8
+- **CGC 5**: 2 sales, newest 2026-08-23 at $10
+- **CGC Pristine 10**: 10 sales, newest 2026-07-06 at $190
 
 ## 2009 Pokémon Japanese HeartGold Collection 1st Edition Feraligatr #25 Reverse Holo
 `feraligatr-japanese-heartgold-collection-1st-edition-reverse-holo-25` · checked 2026-12-05 · -
@@ -65324,9 +65336,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 16 sales, newest 2026-12-13 at $295
 
 ## 2009 Supreme Victors English Crosshatch Holo (Cross. Holo) Pokémon League Dragonite Fb #56
-`dragonite-fb-supreme-victors-holo-56` · checked 2026-12-16 · -
+`dragonite-fb-supreme-victors-holo-56` · checked 2026-12-17 · https://alt.xyz/itm/602dc3fa-8dbd-450e-84db-41b11f964ed0/sold
 
-- **CGC 10**: 5 sales, newest 2026-11-29 at $314
+- **CGC 10**: 14 sales, newest 2026-11-29 at $314
+- **CGC 9.5**: 14 sales, newest 2026-12-13 at $142
+- **CGC 9**: 15 sales, newest 2026-12-04 at $110
+- **CGC 8.5**: 8 sales, newest 2026-10-07 at $66
+- **CGC 8**: 3 sales, newest 2026-12-07 at $55
+- **CGC 7**: 1 sale, newest 2025-11-21 at $15
+- **CGC 6**: 1 sale, newest 2024-10-19 at $10
+- **CGC 7.5**: 2 sales, newest 2026-11-15 at $41
+- **CGC Pristine 10**: 6 sales, newest 2026-09-03 at $1,300
+- **Factory Sealed**: 1 sale, newest 2026-10-21 at $5,000
 
 ## 2009 Supreme Victors English Crosshatch Holo (Cross. Holo) Regional Championships - Staff Garchomp C #60
 `garchomp-c-supreme-victors-staff-holo-60` · checked 2026-12-16 · -
