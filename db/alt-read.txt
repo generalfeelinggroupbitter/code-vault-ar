@@ -8003,3 +8003,23 @@ suicune-japanese-golden-sky-silvery-ocean-gold-star-032 | ONEREAD-DONE | 2026-12
 torterra-lv-x-japanese-diamond-pearl-space-time-creation-holo | ONEREAD-DONE | 2026-12-17 | replaced 24 sales (last 12 months + Alt's span per grade) with 41 from Alt; pop 9 grades
 umbreon-undaunted-86-holo | ONEREAD-DONE | 2026-12-17 | replaced 136 sales (last 12 months + Alt's span per grade) with 371 from Alt; pop 47 grades
 vanillish-paradox-rift-illustration-rare-190 | ONEREAD-DONE | 2026-12-17 | replaced 1 sales (last 12 months + Alt's span per grade) with 112 from Alt; pop 26 grades
+arceus-holo-lv-deck-grass-fire-holo-5 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
+cyndaquil-m-japanese-movie-commemoration-random-pack-4 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
+magmortar-japanese-legend-battle-starter-deck-4 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
+eevee-japanese-leafeon-vs-metagross-expert-deck-online-leafeon-deck-7 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
+ursaring-japanese-legend-collection-1st-edition-reverse-holo-60 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
+chikorita-m-japanese-movie-commemoration-random-pack-1 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
+smoochum-japanese-collection-l1-red-1st-edition-holo-37 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
+luxray-japanese-mewtwo-lv-collection-pack-4 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
+dialga-japanese-mewtwo-lv-collection-pack-10 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
+rayquaza-vmax-japanese-vmax-climax-csr-252 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
+roserade-diamond-pearl-holo-13 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
+rotom-v-japanese-lost-abyss-full-art-104 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
+scovillain-ex-fa-japanese-super-electric-breaker-120 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
+tornadus-master-ball-japanese-white-flare-78 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
+torterra-diamond-pearl-holo-17 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
+turtwig-pop-series-6-holo-17 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
+pikachu-vmax-japanese-vmax-climax-csr-223 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search (failed twice this shift); Alt showed: 2021 Pokemon Sword and Shield Vmax Climax Japanese Pikachu Vmax #223 (x3)
+rotom-pop-series-9-cracked-ice-reverse-holo-5 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: 2009 Pokemon Organized Play Series 9 Rotom #5 / 2009 Pokemon Pop Series 9 Cracked Ice Rotom #5 (x2)
+serena-fa-japanese-incandescent-arcana-full-art-081 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: 2022 Pokemon Sword and Shield Incandescent Arcana Japanese Serena #81 (x3)
+terapagos-ex-ur-gold-japanese-stellar-miracle-133 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: 2024 Pokemon Scarlet and Violet Stellar Miracle Japanese Ultra Rare Terapagos Ex #133 (x2)
