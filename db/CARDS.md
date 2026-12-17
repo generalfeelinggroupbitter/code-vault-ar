@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 344821 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 344900 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -60561,9 +60561,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2026-12-03 at $1,127
 
 ## 2009 Pokémon Japanese Heartgold Collection 1st Edition Growlithe-Reverse Foil #13
-`growlithe-reverse-foil-japanese-collection-1st-edition-reverse-holo-13` · checked 2026-12-16 · -
+`growlithe-reverse-foil-japanese-collection-1st-edition-reverse-holo-13` · checked 2026-12-17 · https://alt.xyz/itm/99a2a565-8a3e-4a39-93b2-7ea49b82f1b8/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-08 at $300
+- **PSA 10**: 16 sales, newest 2026-11-08 at $300
+- **PSA 9**: 11 sales, newest 2026-11-01 at $110
+- **PSA 8**: 2 sales, newest 2024-04-14 at $11
+- **PSA 7**: 1 sale, newest 2025-09-30 at $25
 
 ## 2009 Pokémon Japanese HeartGold Collection 1st Edition Ho-Oh LEGEND #15/#16 Holo
 `ho-oh-legend-japanese-heartgold-collection-1st-edition-holo-15-16` · checked 2026-12-11 · https://alt.xyz/itm/9bf90640-08b3-49ce-b77c-67cba9bda692/sold
@@ -64971,9 +64974,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 6 sales, newest 2026-09-13 at $162
 
 ## 2009 Pokémon Soulsilver Collection 1st Edition Japanese Magikarp #22
-`magikarp-japanese-collection-1st-edition-22` · checked 2026-12-16 · -
+`magikarp-japanese-collection-1st-edition-22` · checked 2026-12-17 · https://alt.xyz/itm/d273ad32-3fe9-44a9-8b88-b59785f5e3b6/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-01 at $248
+- **PSA 10**: 16 sales, newest 2026-12-15 at $175
+- **PSA 9**: 16 sales, newest 2026-12-10 at $31
+- **PSA 8**: 2 sales, newest 2025-06-13 at $16
+- **PSA 7**: 2 sales, newest 2025-11-23 at $6
+- **CGC 10**: 8 sales, newest 2026-12-08 at $25
+- **CGC 9.5**: 1 sale, newest 2024-12-01 at $8
+- **CGC 9**: 4 sales, newest 2026-09-13 at $13
+- **BGS 8.5**: 1 sale, newest 2022-10-16 at $12
+- **CGC Pristine 10**: 5 sales, newest 2026-09-20 at $94
 
 ## 2009 Pokémon Soulsilver Collection 1st Edition Japanese Quagsire #27
 `quagsire-japanese-collection-1st-edition-27` · checked 2026-12-17 · https://alt.xyz/itm/4b45f8a3-a2d5-4319-8165-26c7c2c545cf/sold
