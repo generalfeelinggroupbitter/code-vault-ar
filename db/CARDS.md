@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 333825 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 333994 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -60076,11 +60076,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8.5**: 1 sale, newest 2024-11-09 at $4,049
 
 ## 2009 Pokémon Legend Promo Domino's Pizza Exciting Pack Japanese Holo Slowking #030LP
-`slowking-japanese-legend-dominos-pizza-exciting-pack-promo-holo-30` · checked 2026-12-16 · -
+`slowking-japanese-legend-dominos-pizza-exciting-pack-promo-holo-30` · checked 2026-12-17 · https://alt.xyz/itm/989f578c-1874-429c-b5aa-04ab55a6cac7/sold
 
-- **PSA 10**: 13 sales, newest 2026-11-22 at $2,130
-- **PSA 9**: 2 sales, newest 2026-12-06 at $564
-- **PSA 8**: 3 sales, newest 2026-12-09 at $415
+- **PSA 10**: 15 sales, newest 2026-11-22 at $2,130
+- **PSA 9**: 16 sales, newest 2026-12-06 at $564
+- **PSA 8**: 13 sales, newest 2026-12-09 at $415
+- **PSA 7**: 1 sale, newest 2023-01-30 at $46
+- **PSA 6**: 2 sales, newest 2026-05-09 at $109
+- **PSA 5**: 1 sale, newest 2025-12-13 at $82
+- **PSA 2**: 1 sale, newest 2026-08-06 at $113
+- **BGS 10**: 3 sales, newest 2024-05-28 at $261
+- **CGC Pristine 10**: 2 sales, newest 2025-07-10 at $399
 
 ## 2009 Pokémon Legend Promo Japanese 3rd Place Gym Challenge Victory Medal #031LP
 `victory-medal-japanese-legend-promo-31` · checked 2026-12-16 · -
@@ -62521,21 +62527,36 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-12-11 at $300
 
 ## 2009 Pokémon Platinum Supreme Victors Holo Zapdos #150
-`zapdos-platinum-supreme-victors-holo-150` · checked 2026-12-16 · -
+`zapdos-platinum-supreme-victors-holo-150` · checked 2026-12-17 · https://alt.xyz/itm/c6606249-a779-44f8-993c-857aca5a86ce/sold
 
-- **PSA 9**: 8 sales, newest 2026-12-09 at $1,077
-- **PSA 8**: 14 sales, newest 2026-12-02 at $570
-- **PSA 7**: 6 sales, newest 2026-10-28 at $600
-- **PSA 6**: 6 sales, newest 2026-12-08 at $300
-- **PSA 5**: 4 sales, newest 2026-11-21 at $203
-- **CGC 9**: 3 sales, newest 2026-11-09 at $620
-- **CGC 8.5**: 7 sales, newest 2026-12-13 at $415
-- **CGC 8**: 2 sales, newest 2026-10-08 at $588
+- **PSA 10**: 10 sales, newest 2026-09-13 at $37,820
+- **PSA 9**: 16 sales, newest 2026-12-09 at $1,077
+- **PSA 8**: 16 sales, newest 2026-12-02 at $570
+- **PSA 7**: 13 sales, newest 2026-10-28 at $600
+- **PSA 6**: 15 sales, newest 2026-12-15 at $330
+- **PSA 5**: 14 sales, newest 2026-12-06 at $170
+- **PSA 4**: 10 sales, newest 2026-11-04 at $170
+- **PSA 3**: 5 sales, newest 2026-11-27 at $76
+- **PSA 1**: 15 sales, newest 2026-11-13 at $180
+- **CGC 9.5**: 3 sales, newest 2026-07-06 at $750
+- **CGC 9**: 7 sales, newest 2026-11-09 at $620
+- **CGC 8.5**: 16 sales, newest 2026-12-13 at $415
+- **CGC 8**: 10 sales, newest 2026-10-08 at $588
 - **CGC 7**: 1 sale, newest 2026-11-03 at $302
-- **BGS 9**: 1 sale, newest 2026-11-15 at $504
-- **CGC 6**: 1 sale, newest 2026-11-27 at $225
-- **CGC 6.5**: 1 sale, newest 2026-11-22 at $225
-- **CGC 7.5**: 1 sale, newest 2026-12-06 at $300
+- **BGS 9**: 5 sales, newest 2026-11-15 at $504
+- **BGS 8.5**: 5 sales, newest 2026-08-09 at $464
+- **BGS 6.5**: 1 sale, newest 2025-09-28 at $97
+- **CGC 1**: 1 sale, newest 2026-10-13 at $160
+- **CGC 3.5**: 1 sale, newest 2026-05-04 at $150
+- **CGC 4**: 3 sales, newest 2026-12-01 at $130
+- **CGC 4.5**: 1 sale, newest 2024-05-15 at $27
+- **CGC 5**: 2 sales, newest 2026-09-10 at $170
+- **CGC 6**: 2 sales, newest 2026-11-27 at $225
+- **CGC 6.5**: 5 sales, newest 2026-11-22 at $225
+- **CGC 7.5**: 4 sales, newest 2026-12-06 at $300
+- **SGC 7**: 1 sale, newest 2024-01-01 at $70
+- **SGC 8.5**: 4 sales, newest 2025-02-12 at $185
+- **SGC 9.5**: 2 sales, newest 2023-12-25 at $215
 
 ## 2009 Pokémon Platinum Supreme Victors Pokemon League Crosshatch Holo Empoleon Fb #27
 `empoleon-fb-platinum-supreme-victors-holo-27` · checked 2026-12-16 · -
