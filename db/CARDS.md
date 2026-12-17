@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 345095 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 345216 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -60676,9 +60676,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 5 sales, newest 2026-05-05 at $370
 
 ## 2009 Pokémon Japanese Movie Commemoration Random Pack Heracross M #2
-`heracross-m-japanese-movie-commemoration-random-pack-2` · checked 2026-12-16 · -
+`heracross-m-japanese-movie-commemoration-random-pack-2` · checked 2026-12-17 · https://alt.xyz/itm/b32dfe98-c431-40da-9c60-4d6e8ed2cdd1/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-16 at $275
+- **PSA 10**: 15 sales, newest 2026-11-16 at $275
+- **PSA 9**: 11 sales, newest 2026-12-08 at $32
+- **PSA 8**: 2 sales, newest 2024-07-07 at $10
+- **PSA 7**: 1 sale, newest 2024-07-21 at $11
+- **PSA 6**: 1 sale, newest 2025-01-08 at $11
+- **CGC 10**: 9 sales, newest 2026-11-15 at $36
+- **CGC 9.5**: 2 sales, newest 2025-07-13 at $7
+- **CGC 9**: 3 sales, newest 2026-12-06 at $18
+- **CGC 8.5**: 4 sales, newest 2026-07-11 at $24
+- **CGC 8**: 1 sale, newest 2026-03-15 at $8
+- **CGC Authentic**: 1 sale, newest 2026-01-19 at $8
+- **CGC Pristine 10**: 6 sales, newest 2026-05-31 at $222
 
 ## 2009 Pokémon Japanese Movie Commemoration Random Pack Piplup M #7
 `piplup-m-japanese-movie-commemoration-random-pack-7` · checked 2026-12-17 · https://alt.xyz/itm/e4cfcece-e2e5-4951-94fc-e9a9bb624da8/sold
@@ -64232,9 +64243,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-04-05 at $99
 
 ## 2009 Pokémon Platinum Supreme Victors Promo Crosshatch Holo Pokemon League Milotic C #35
-`milotic-c-platinum-supreme-victors-promo-holo-35` · checked 2026-12-16 · -
+`milotic-c-platinum-supreme-victors-promo-holo-35` · checked 2026-12-17 · https://alt.xyz/itm/cfc2046b-0bf9-459a-91fa-0adcd09a0d5e/sold
 
-- **CGC 10**: 7 sales, newest 2026-12-09 at $218
+- **CGC 10**: 13 sales, newest 2026-12-09 at $218
+- **CGC 9.5**: 16 sales, newest 2026-12-14 at $26
+- **CGC 9**: 14 sales, newest 2026-12-06 at $45
+- **CGC 8.5**: 15 sales, newest 2026-11-28 at $24
+- **CGC 8**: 1 sale, newest 2026-04-09 at $12
+- **CGC 7**: 1 sale, newest 2026-03-23 at $10
+- **CGC 5.5**: 1 sale, newest 2026-12-15 at $5
+- **CGC 7.5**: 1 sale, newest 2024-05-20 at $8
+- **CGC Pristine 10**: 14 sales, newest 2026-11-29 at $564
 
 ## 2009 Pokémon Platinum Supreme Victors Promo Crosshatch Pokemon League Holo Arcanine G #15
 `arcanine-g-platinum-supreme-victors-promo-holo-15` · checked 2026-12-17 · https://alt.xyz/itm/12be372e-2526-49ba-94eb-d3632367319d/sold
