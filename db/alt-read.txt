@@ -7633,3 +7633,4 @@ snorlax-platinum-rising-rivals-promo-holo-33 | ONEREAD-DONE | 2026-12-17 | repla
 shaymin-lv-x-japanese-collection-pack-holo-3 | ONEREAD-DONE | 2026-12-17 | replaced 18 sales (last 12 months + Alt's span per grade) with 119 from Alt; pop 27 grades
 charizard-japanese-advent-of-arceus-1st-edition-holo-17 | ONEREAD-DONE | 2026-12-17 | replaced 35 sales (last 12 months + Alt's span per grade) with 153 from Alt; pop 40 grades
 darkrai-japanese-promo-holo-21 | ONEREAD-DONE | 2026-12-17 | replaced 8 sales (last 12 months + Alt's span per grade) with 31 from Alt; pop 11 grades
+drapion-lv-x-platinum-holo-123 | ONEREAD-DONE | 2026-12-17 | replaced 10 sales (last 12 months + Alt's span per grade) with 99 from Alt; pop 30 grades

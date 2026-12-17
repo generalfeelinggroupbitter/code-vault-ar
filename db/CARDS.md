@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 334909 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 334998 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -61256,12 +61256,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-12-10 at $1,380
 
 ## 2009 Pokémon Platinum Holo Drapion Lv X #123
-`drapion-lv-x-platinum-holo-123` · checked 2026-12-16 · -
+`drapion-lv-x-platinum-holo-123` · checked 2026-12-17 · https://alt.xyz/itm/e0745220-56d1-4df9-8a70-634968a85e7a/sold
 
-- **PSA 9**: 3 sales, newest 2026-11-05 at $1,182
-- **PSA 8**: 4 sales, newest 2026-11-15 at $216
-- **PSA 7**: 2 sales, newest 2026-10-31 at $200
-- **CGC 8.5**: 1 sale, newest 2026-09-28 at $212
+- **PSA 9**: 14 sales, newest 2026-11-05 at $1,182
+- **PSA 8**: 16 sales, newest 2026-11-15 at $216
+- **PSA 7**: 16 sales, newest 2026-11-17 at $131
+- **PSA 6**: 10 sales, newest 2026-10-15 at $125
+- **PSA 5**: 6 sales, newest 2026-09-30 at $62
+- **PSA 3**: 2 sales, newest 2026-03-10 at $20
+- **PSA 2**: 1 sale, newest 2026-07-12 at $40
+- **PSA 1**: 3 sales, newest 2026-07-18 at $56
+- **CGC 10**: 1 sale, newest 2026-04-10 at $675
+- **CGC 9**: 2 sales, newest 2026-05-05 at $119
+- **CGC 8.5**: 9 sales, newest 2026-09-28 at $212
+- **CGC 8**: 6 sales, newest 2026-11-29 at $101
+- **CGC 7**: 1 sale, newest 2026-11-10 at $31
+- **BGS 9**: 3 sales, newest 2026-04-05 at $273
+- **CGC 4.5**: 2 sales, newest 2026-09-05 at $45
+- **CGC 6.5**: 2 sales, newest 2025-07-29 at $24
+- **CGC 7.5**: 2 sales, newest 2026-11-08 at $71
+- **PSA 8.5**: 3 sales, newest 2021-09-04 at $54
 
 ## 2009 Pokémon Platinum Holo Electabuzz #128
 `electabuzz-platinum-holo-128` · checked 2026-12-16 · -
