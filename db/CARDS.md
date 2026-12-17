@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 339341 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 339429 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -61556,12 +61556,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 7**: 1 sale, newest 2023-07-08 at $53
 
 ## 2009 Pokémon Platinum Arceus Reverse Holo Haunter #41
-`haunter-platinum-arceus-reverse-holo-41` · checked 2026-12-16 · -
+`haunter-platinum-arceus-reverse-holo-41` · checked 2026-12-17 · https://alt.xyz/itm/0443d11a-74d9-4c64-a1bc-1003354e008b/sold
 
-- **PSA 9**: 2 sales, newest 2026-11-29 at $1,050
-- **PSA 8**: 2 sales, newest 2026-11-20 at $228
-- **CGC 10**: 1 sale, newest 2026-11-07 at $765
-- **CGC 9**: 2 sales, newest 2026-10-10 at $250
+- **PSA 10**: 3 sales, newest 2026-08-05 at $3,500
+- **PSA 9**: 7 sales, newest 2026-11-29 at $1,050
+- **PSA 8**: 5 sales, newest 2026-11-20 at $228
+- **PSA 7**: 2 sales, newest 2026-12-07 at $75
+- **PSA 6**: 1 sale, newest 2024-10-15 at $20
+- **PSA 5**: 1 sale, newest 2025-12-23 at $17
+- **PSA 4**: 1 sale, newest 2026-04-26 at $46
+- **CGC 10**: 3 sales, newest 2026-11-07 at $765
+- **CGC 9.5**: 2 sales, newest 2025-10-23 at $72
+- **CGC 9**: 5 sales, newest 2026-10-10 at $250
+- **CGC 8.5**: 9 sales, newest 2026-11-04 at $181
+- **CGC 8**: 1 sale, newest 2025-05-18 at $25
+- **CGC 7**: 2 sales, newest 2026-11-30 at $50
+- **BGS 9**: 1 sale, newest 2025-06-01 at $50
+- **CGC 5.5**: 1 sale, newest 2025-05-11 at $12
+- **CGC Authentic**: 1 sale, newest 2026-09-13 at $25
 
 ## 2009 Pokémon Platinum Arceus Reverse Holo Pikachu #71
 `pikachu-platinum-arceus-reverse-holo-71` · checked 2026-12-17 · https://alt.xyz/itm/a55925f7-e6dc-450a-86ac-03d228f7ffce/sold
@@ -63767,11 +63779,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 1 sale, newest 2025-01-16 at $280
 
 ## 2009 Pokémon Promo10th Anniversary Japanese Bulbasaur #30
-`bulbasaur-japanese-promo10th-anniversary-30` · checked 2026-12-16 · -
+`bulbasaur-japanese-promo10th-anniversary-30` · checked 2026-12-17 · https://alt.xyz/itm/c096cf02-29a7-4af4-baf1-0beca070e0b0/sold
 
-- **PSA 9**: 9 sales, newest 2026-12-15 at $560
-- **PSA 8**: 2 sales, newest 2026-12-02 at $355
-- **PSA 7**: 3 sales, newest 2026-10-28 at $383
+- **PSA 10**: 16 sales, newest 2026-08-20 at $4,158
+- **PSA 9**: 15 sales, newest 2026-12-15 at $560
+- **PSA 8**: 14 sales, newest 2026-10-04 at $1,050
+- **PSA 7**: 8 sales, newest 2026-10-07 at $340
+- **PSA 6**: 2 sales, newest 2025-12-20 at $87
+- **PSA 5**: 1 sale, newest 2026-08-08 at $261
+- **PSA 2**: 1 sale, newest 2026-12-09 at $170
+- **PSA 1**: 2 sales, newest 2026-05-28 at $500
+- **CGC 9**: 1 sale, newest 2024-12-10 at $200
+- **CGC 8**: 2 sales, newest 2024-11-24 at $39
+- **CGC 7.5**: 2 sales, newest 2025-12-11 at $66
 
 ## 2009 Pokémon Regigigas Lv.X Collection Pack Japanese Cresselia #008
 `cresselia-japanese-regigigas-lv-collection-pack-8` · checked 2026-12-16 · -
