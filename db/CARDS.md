@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 335246 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 335367 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -58881,11 +58881,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 7 sales, newest 2026-12-02 at $330
 
 ## 2009 Pokémon Beat of the Frontier Japanese 1st Edition Holo Absol G Lv X #65
-`absol-g-lv-x-japanese-beat-of-frontier-1st-edition-holo-65` · checked 2026-12-16 · -
+`absol-g-lv-x-japanese-beat-of-frontier-1st-edition-holo-65` · checked 2026-12-17 · https://alt.xyz/itm/5ec2763a-378d-4da0-b753-24b1567d143b/sold
 
-- **PSA 10**: 10 sales, newest 2026-12-13 at $1,359
-- **PSA 9**: 5 sales, newest 2026-11-15 at $265
-- **CGC 10**: 2 sales, newest 2026-11-08 at $324
+- **PSA 10**: 15 sales, newest 2026-12-13 at $1,359
+- **PSA 9**: 15 sales, newest 2026-11-15 at $265
+- **PSA 8**: 11 sales, newest 2026-10-01 at $160
+- **PSA 7**: 6 sales, newest 2026-09-25 at $130
+- **PSA 6**: 6 sales, newest 2026-03-26 at $85
+- **PSA 5**: 1 sale, newest 2023-02-21 at $13
+- **PSA 4**: 1 sale, newest 2025-01-13 at $11
+- **CGC 10**: 5 sales, newest 2026-11-08 at $324
+- **CGC 9.5**: 2 sales, newest 2025-10-19 at $89
+- **CGC 9**: 7 sales, newest 2026-05-15 at $100
+- **CGC 8.5**: 7 sales, newest 2026-11-25 at $172
+- **CGC 8**: 2 sales, newest 2026-10-10 at $105
+- **CGC 7**: 1 sale, newest 2026-08-23 at $48
+- **BGS 10**: 1 sale, newest 2023-06-10 at $520
+- **CGC 6.5**: 1 sale, newest 2026-12-13 at $70
+- **CGC Authentic**: 1 sale, newest 2026-06-14 at $23
 
 ## 2009 Pokémon Beat of the Frontier Japanese 1st Edition Holo Magmortar #18
 `magmortar-japanese-beat-of-frontier-1st-edition-holo-18` · checked 2026-12-16 · -
@@ -58945,12 +58958,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 9 sales, newest 2026-12-04 at $507
 
 ## 2009 Pokémon Beat of the Frontier Japanese Holo 1st Edition Blaziken Fb Lv X #20
-`blaziken-fb-lv-x-japanese-beat-of-frontier-1st-edition-holo-20` · checked 2026-12-16 · -
+`blaziken-fb-lv-x-japanese-beat-of-frontier-1st-edition-holo-20` · checked 2026-12-17 · https://alt.xyz/itm/97ca55ee-4468-4ee6-bf75-e20a17f64a66/sold
 
-- **PSA 10**: 6 sales, newest 2026-11-06 at $1,918
-- **PSA 9**: 2 sales, newest 2026-10-07 at $370
-- **CGC 10**: 1 sale, newest 2026-10-22 at $899
+- **PSA 10**: 13 sales, newest 2026-11-06 at $1,918
+- **PSA 9**: 14 sales, newest 2026-10-07 at $370
+- **PSA 8**: 11 sales, newest 2026-09-25 at $130
+- **PSA 7**: 1 sale, newest 2026-10-31 at $85
+- **PSA 6**: 1 sale, newest 2025-02-07 at $12
+- **PSA 3**: 1 sale, newest 2024-01-14 at $11
+- **PSA 1**: 1 sale, newest 2026-08-11 at $100
+- **CGC 10**: 4 sales, newest 2026-10-22 at $899
+- **CGC 9.5**: 4 sales, newest 2024-12-12 at $34
+- **CGC 9**: 3 sales, newest 2026-06-21 at $150
+- **CGC 8.5**: 2 sales, newest 2026-10-25 at $60
+- **CGC 8**: 2 sales, newest 2026-08-18 at $79
+- **BGS 10**: 1 sale, newest 2024-10-20 at $114
+- **BGS 9.5**: 1 sale, newest 2026-05-24 at $462
 - **BGS 9**: 1 sale, newest 2026-10-11 at $241
+- **CGC 6.5**: 1 sale, newest 2025-12-17 at $25
+- **CGC 7.5**: 1 sale, newest 2023-10-02 at $23
+- **CGC Authentic**: 1 sale, newest 2026-10-14 at $30
+- **CGC Pristine 10**: 3 sales, newest 2025-10-19 at $325
 
 ## 2009 Pokémon Beat of the Frontier Japanese Holo 1st Edition Metagross #70
 `metagross-japanese-beat-of-frontier-1st-edition-holo-70` · checked 2026-12-16 · -

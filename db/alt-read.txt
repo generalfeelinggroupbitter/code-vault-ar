@@ -7649,3 +7649,5 @@ arceus-lv-x-japanese-card-game-dpt-deck-grass-fire-11 | MACHINE-FAIL | 2026-12-1
 gengar-arceus-reverse-holo-16 | MACHINE-FAIL | 2026-12-17 | no sales on https://alt.xyz/itm/d30f5fca-9e10-4291-b2f0-3a263185a0f4/sold
 pikachu-japanese-collection-1st-edition-reverse-holo-32 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
 arceus-lv-x-japanese-advent-of-holo-77 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
+absol-g-lv-x-japanese-beat-of-frontier-1st-edition-holo-65 | ONEREAD-DONE | 2026-12-17 | replaced 17 sales (last 12 months + Alt's span per grade) with 82 from Alt; pop 26 grades
+blaziken-fb-lv-x-japanese-beat-of-frontier-1st-edition-holo-20 | ONEREAD-DONE | 2026-12-17 | replaced 10 sales (last 12 months + Alt's span per grade) with 66 from Alt; pop 26 grades
