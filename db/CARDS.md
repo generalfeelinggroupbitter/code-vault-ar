@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 339037 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 339130 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -62456,11 +62456,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-06-07 at $38
 
 ## 2009 Pokémon Platinum Rising Rivals Holo Jirachi #7
-`jirachi-platinum-rising-rivals-holo-7` · checked 2026-12-16 · -
+`jirachi-platinum-rising-rivals-holo-7` · checked 2026-12-17 · https://alt.xyz/itm/617eec45-206f-4388-9f33-8128aeb04c41/sold
 
-- **PSA 9**: 2 sales, newest 2026-10-28 at $1,125
-- **PSA 8**: 5 sales, newest 2026-12-01 at $225
-- **CGC 9**: 2 sales, newest 2026-11-08 at $222
+- **PSA 10**: 5 sales, newest 2026-08-02 at $5,880
+- **PSA 9**: 15 sales, newest 2026-10-28 at $1,125
+- **PSA 8**: 15 sales, newest 2026-12-02 at $169
+- **PSA 7**: 11 sales, newest 2026-10-18 at $142
+- **PSA 6**: 7 sales, newest 2026-08-17 at $32
+- **PSA 5**: 6 sales, newest 2026-10-12 at $41
+- **CGC 9**: 6 sales, newest 2026-12-16 at $200
+- **CGC 8.5**: 8 sales, newest 2026-10-15 at $169
+- **CGC 8**: 2 sales, newest 2026-09-16 at $85
+- **CGC 6**: 1 sale, newest 2026-02-20 at $15
+- **CGC Authentic**: 5 sales, newest 2026-02-18 at $18
+- **PSA Authentic**: 5 sales, newest 2026-11-01 at $130
 
 ## 2009 Pokémon Platinum Rising Rivals Holo Lucario #8
 `lucario-platinum-rising-rivals-holo-8` · checked 2026-12-17 · https://alt.xyz/itm/ecf313d4-c073-43d1-8aaa-759723670c57/sold
@@ -62778,12 +62787,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-08-28 at $1,000
 
 ## 2009 Pokémon Platinum Rising Rivals Reverse Holo Munchlax #69
-`munchlax-platinum-rising-rivals-reverse-holo-69` · checked 2026-12-16 · -
+`munchlax-platinum-rising-rivals-reverse-holo-69` · checked 2026-12-17 · https://alt.xyz/itm/fd90804c-49d7-4a27-98cf-57d346ca7584/sold
 
-- **PSA 7**: 2 sales, newest 2026-11-08 at $400
+- **PSA 9**: 3 sales, newest 2024-10-24 at $32
+- **PSA 8**: 5 sales, newest 2026-06-23 at $195
+- **PSA 7**: 4 sales, newest 2026-11-08 at $400
 - **CGC 10**: 1 sale, newest 2026-11-15 at $1,110
-- **CGC 9**: 2 sales, newest 2026-11-03 at $299
-- **CGC 8.5**: 1 sale, newest 2026-11-08 at $225
+- **CGC 9**: 5 sales, newest 2026-11-03 at $299
+- **CGC 8.5**: 3 sales, newest 2026-11-08 at $225
+- **PSA Authentic**: 1 sale, newest 2025-06-19 at $95
 
 ## 2009 Pokémon Platinum Rising Rivals Reverse Holo Munchlax #70
 `munchlax-platinum-rising-rivals-reverse-holo-70` · checked 2026-12-16 · -
