@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 343462 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 343619 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -58958,9 +58958,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-11-06 at $312
 
 ## 2009 Pokémon Arceus Lv. X Light and Psychic Japanese Holo 1st Edition Arceus #3
-`arceus-japanese-lv-light-psychic-1st-edition-holo-3` · checked 2026-12-16 · -
+`arceus-japanese-lv-light-psychic-1st-edition-holo-3` · checked 2026-12-17 · https://alt.xyz/itm/1620964a-8188-4849-a857-925213f0bf2a/sold
 
 - **PSA 10**: 16 sales, newest 2026-11-28 at $355
+- **PSA 9**: 16 sales, newest 2026-12-13 at $90
+- **PSA 8**: 9 sales, newest 2026-09-04 at $87
+- **PSA 7**: 2 sales, newest 2026-10-31 at $25
+- **PSA 6**: 3 sales, newest 2026-12-12 at $25
+- **CGC 10**: 6 sales, newest 2026-12-06 at $58
+- **CGC 9.5**: 3 sales, newest 2026-04-27 at $30
+- **CGC 9**: 4 sales, newest 2026-12-06 at $24
+- **BGS 9**: 3 sales, newest 2024-06-16 at $12
+- **CGC 4.5**: 9 sales, newest 2026-08-02 at $6
+- **CGC 5**: 2 sales, newest 2025-01-18 at $7
+- **CGC Authentic**: 2 sales, newest 2026-11-01 at $21
+- **CGC Pristine 10**: 8 sales, newest 2026-06-25 at $240
 
 ## 2009 Pokémon Arceus Lv.X Deck Lightning & Psychic Japanese Arceus #3
 `arceus-japanese-lv-deck-lightning-psychic-3` · checked 2026-12-16 · -
@@ -59496,9 +59508,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 10**: 2 sales, newest 2023-06-08 at $275
 
 ## 2009 Pokémon Deck Grass and Fire Japanese Holo 1st Edition Arceus #005
-`arceus-japanese-deck-grass-fire-1st-edition-holo-5` · checked 2026-12-16 · -
+`arceus-japanese-deck-grass-fire-1st-edition-holo-5` · checked 2026-12-17 · https://alt.xyz/itm/fa4c9700-d28f-4e37-bc26-452017d2bd0a/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-14 at $250
+- **PSA 10**: 15 sales, newest 2026-12-14 at $320
+- **PSA 9**: 16 sales, newest 2026-12-11 at $100
+- **PSA 8**: 15 sales, newest 2026-11-30 at $38
+- **PSA 7**: 4 sales, newest 2026-11-25 at $26
+- **PSA 6**: 2 sales, newest 2026-12-10 at $38
+- **PSA 5**: 2 sales, newest 2023-12-24 at $9
+- **PSA 4**: 1 sale, newest 2026-09-22 at $22
+- **CGC 10**: 7 sales, newest 2026-09-10 at $190
+- **CGC 9.5**: 4 sales, newest 2026-07-24 at $65
+- **CGC 9**: 9 sales, newest 2026-11-06 at $54
+- **CGC 8.5**: 3 sales, newest 2026-04-11 at $18
+- **CGC 8**: 4 sales, newest 2026-10-31 at $28
+- **CGC 7**: 1 sale, newest 2026-08-16 at $18
+- **BGS 9.5**: 3 sales, newest 2023-10-15 at $24
+- **CGC 4**: 5 sales, newest 2025-09-18 at $5
+- **CGC 4.5**: 1 sale, newest 2026-08-02 at $6
+- **CGC 5**: 2 sales, newest 2025-03-18 at $8
+- **CGC 5.5**: 2 sales, newest 2025-09-29 at $6
+- **CGC 7.5**: 1 sale, newest 2026-06-17 at $17
+- **CGC Authentic**: 2 sales, newest 2026-11-01 at $25
+- **CGC Pristine 10**: 7 sales, newest 2026-10-11 at $349
 
 ## 2009 Pokémon Deck Lightning and Psychic 1st Edition Arceus Holo #8
 `arceus-holo-deck-lightning-psychic-1st-edition-holo-8` · checked 2026-12-16 · -

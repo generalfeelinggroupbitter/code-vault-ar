@@ -7917,3 +7917,5 @@ absol-g-japanese-beat-of-frontier-1st-edition-holo-64 | MACHINE-FAIL | 2026-12-1
 tropical-wind-star-promo-staff-dp48 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
 gabite-platinum-supreme-victors-promo-staff-holo-59b147 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
 zapdos-japanese-advent-of-arceus-1st-edition-holo-33 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
+arceus-japanese-deck-grass-fire-1st-edition-holo-5 | ONEREAD-DONE | 2026-12-17 | replaced 16 sales (last 12 months + Alt's span per grade) with 106 from Alt; pop 24 grades
+arceus-japanese-lv-light-psychic-1st-edition-holo-3 | ONEREAD-DONE | 2026-12-17 | replaced 16 sales (last 12 months + Alt's span per grade) with 83 from Alt; pop 22 grades
