@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 345496 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 345608 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -58514,9 +58514,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-09-29 at $225
 
 ## 2009 Movie Commemoration Random Pack Japanese Buneary M #19
-`buneary-m-japanese-movie-commemoration-random-pack-19` · checked 2026-12-16 · -
+`buneary-m-japanese-movie-commemoration-random-pack-19` · checked 2026-12-17 · https://alt.xyz/itm/675eb998-5315-4cee-9daf-fd0d4c9173c0/sold
 
-- **PSA 10**: 8 sales, newest 2026-11-21 at $285
+- **PSA 10**: 15 sales, newest 2026-11-21 at $285
+- **PSA 9**: 16 sales, newest 2026-12-12 at $56
+- **PSA 8**: 6 sales, newest 2026-11-15 at $35
+- **PSA 6**: 2 sales, newest 2024-07-21 at $11
+- **PSA 5**: 1 sale, newest 2025-12-13 at $30
+- **PSA 1**: 1 sale, newest 2026-08-11 at $128
+- **CGC 10**: 16 sales, newest 2026-11-01 at $109
+- **CGC 9.5**: 2 sales, newest 2026-05-03 at $18
+- **CGC 9**: 3 sales, newest 2026-11-15 at $32
+- **CGC 8.5**: 2 sales, newest 2026-08-20 at $38
+- **CGC 8**: 1 sale, newest 2024-12-07 at $7
+- **CGC Pristine 10**: 3 sales, newest 2026-10-11 at $186
+- **PSA Authentic**: 2 sales, newest 2025-04-18 at $130
 
 ## 2009 Movie Commemoration Random Pack Japanese Chikorita M #1
 `chikorita-m-japanese-movie-commemoration-random-pack-1` · checked 2026-12-16 · -
@@ -65147,9 +65159,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-12-10 at $371
 
 ## 2009 Pokémon Soulsilver Collection Japanese 1st Edition Holo Politoed #21
-`politoed-japanese-collection-1st-edition-holo-21` · checked 2026-12-16 · -
+`politoed-japanese-collection-1st-edition-holo-21` · checked 2026-12-17 · https://alt.xyz/itm/084630da-cf8d-42a0-a1ca-b17ed163c42f/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-06 at $250
+- **PSA 10**: 15 sales, newest 2026-12-06 at $250
+- **PSA 9**: 13 sales, newest 2026-11-21 at $67
+- **PSA 8**: 8 sales, newest 2026-11-15 at $99
+- **PSA 7**: 1 sale, newest 2026-03-24 at $24
+- **PSA 6**: 1 sale, newest 2025-05-24 at $9
+- **CGC 10**: 9 sales, newest 2026-10-05 at $125
+- **CGC 9.5**: 6 sales, newest 2026-10-08 at $80
+- **CGC 9**: 3 sales, newest 2026-03-21 at $18
+- **BGS 10**: 1 sale, newest 2025-07-07 at $123
+- **BGS 9**: 1 sale, newest 2026-12-13 at $36
+- **CGC 4.5**: 1 sale, newest 2026-08-02 at $6
+- **CGC Pristine 10**: 7 sales, newest 2026-10-01 at $81
 
 ## 2009 Pokémon Soulsilver Collection Japanese 1st Edition Holo Ursaring #61
 `ursaring-japanese-collection-1st-edition-holo-61` · checked 2026-12-17 · https://alt.xyz/itm/b508577a-7721-4459-808f-f8b5379185e7/sold
