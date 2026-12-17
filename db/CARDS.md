@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 340728 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 340823 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -58591,10 +58591,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 2 sales, newest 2026-01-29 at $35
 
 ## 2009 Pokémon Advent of Arceus Japanese 1st Edition Holo Arceus #60
-`arceus-japanese-advent-of-1st-edition-holo-60` · checked 2026-12-16 · -
+`arceus-japanese-advent-of-1st-edition-holo-60` · checked 2026-12-17 · https://alt.xyz/itm/e43fa023-4b42-4c87-b243-cb4d6f2035d3/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-05 at $665
-- **PSA 9**: 1 sale, newest 2026-12-03 at $224
+- **PSA 10**: 16 sales, newest 2026-12-05 at $665
+- **PSA 9**: 13 sales, newest 2026-12-06 at $169
+- **PSA 8**: 13 sales, newest 2026-11-11 at $79
+- **PSA 7**: 2 sales, newest 2026-03-27 at $20
+- **PSA 6**: 1 sale, newest 2024-03-28 at $10
+- **PSA 5**: 2 sales, newest 2023-05-17 at $15
+- **CGC 10**: 2 sales, newest 2025-06-22 at $49
+- **CGC 9.5**: 1 sale, newest 2026-07-11 at $140
+- **CGC 9**: 2 sales, newest 2026-05-10 at $41
+- **CGC 8**: 1 sale, newest 2026-04-26 at $20
+- **BGS 10**: 1 sale, newest 2023-09-03 at $132
+- **BGS 5**: 1 sale, newest 2026-08-18 at $22
+- **CGC 4**: 1 sale, newest 2025-06-01 at $11
+- **CGC 7.5**: 4 sales, newest 2026-11-22 at $36
+- **CGC Pristine 10**: 2 sales, newest 2026-03-02 at $350
 
 ## 2009 Pokémon Advent of Arceus Japanese 1st Edition Holo Arceus #65
 `arceus-japanese-advent-of-1st-edition-holo-65` · checked 2026-12-17 · https://alt.xyz/itm/7d31ce32-29f5-446c-8bbd-07246fc55008/sold
@@ -58996,10 +59009,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2026-08-10 at $18
 
 ## 2009 Pokémon Beat of the Frontier 1st Edition Japanese Relicanth #61
-`relicanth-japanese-beat-of-frontier-1st-edition-61` · checked 2026-12-16 · -
+`relicanth-japanese-beat-of-frontier-1st-edition-61` · checked 2026-12-17 · https://alt.xyz/itm/d5fdbd9c-5a00-4b22-a42f-5e75d72b3990/sold
 
-- **PSA 9**: 1 sale, newest 2026-11-04 at $811
-- **PSA 8**: 1 sale, newest 2026-11-14 at $400
+- **PSA 9**: 7 sales, newest 2026-11-04 at $811
+- **PSA 8**: 15 sales, newest 2026-11-14 at $400
+- **PSA 7**: 10 sales, newest 2026-09-01 at $85
+- **PSA 6**: 1 sale, newest 2026-11-29 at $75
+- **PSA 5**: 1 sale, newest 2024-03-03 at $10
+- **CGC 10**: 1 sale, newest 2025-06-22 at $34
+- **CGC 8.5**: 1 sale, newest 2026-04-10 at $100
+- **BGS 9**: 1 sale, newest 2026-09-09 at $404
+- **CGC 5.5**: 2 sales, newest 2025-12-18 at $3
+- **CGC 6.5**: 1 sale, newest 2025-12-29 at $29
+- **CGC 7.5**: 1 sale, newest 2025-01-01 at $30
+- **CGC Authentic**: 1 sale, newest 2026-07-07 at $35
 
 ## 2009 Pokémon Beat of the Frontier 1st Edition Japanese Staraptor Fb #80
 `staraptor-fb-japanese-beat-of-frontier-1st-edition-80` · checked 2026-12-16 · -

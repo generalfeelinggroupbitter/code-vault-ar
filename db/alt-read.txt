@@ -7827,3 +7827,5 @@ altaria-platinum-reverse-holo-18 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales 
 milotic-japanese-beat-of-frontier-1st-edition-33 | ONEREAD-DONE | 2026-12-17 | replaced 3 sales (last 12 months + Alt's span per grade) with 33 from Alt; pop 12 grades
 salamence-japanese-advent-of-arceus-holo-71 | ONEREAD-DONE | 2026-12-17 | replaced 1 sales (last 12 months + Alt's span per grade) with 17 from Alt; pop 9 grades
 ho-oh-legend-japanese-collection-1st-edition-holo-15 | ONEREAD-DONE | 2026-12-17 | replaced 12 sales (last 12 months + Alt's span per grade) with 82 from Alt; pop 20 grades
+arceus-japanese-advent-of-1st-edition-holo-60 | ONEREAD-DONE | 2026-12-17 | replaced 7 sales (last 12 months + Alt's span per grade) with 62 from Alt; pop 26 grades
+relicanth-japanese-beat-of-frontier-1st-edition-61 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 42 from Alt; pop 20 grades
