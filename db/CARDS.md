@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 332763 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 332808 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -59572,13 +59572,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-11-05 at $275
 
 ## 2009 Pokémon Japanese Dpt-P Promo Weekly Shonen Sunday No.33 Spiky-Eared Pichu M #42
-`spiky-eared-pichu-m-japanese-dpt-p-promo-42` · checked 2026-12-16 · -
+`spiky-eared-pichu-m-japanese-dpt-p-promo-42` · checked 2026-12-17 · https://alt.xyz/itm/4d74e96c-c582-4317-8afa-ff771078e508/sold
 
 - **PSA 10**: 1 sale, newest 2026-12-10 at $7,150
 - **PSA 9**: 3 sales, newest 2026-11-22 at $1,100
 - **PSA 8**: 1 sale, newest 2026-10-25 at $611
 - **PSA 5**: 1 sale, newest 2026-12-08 at $645
-- **CGC 8**: 1 sale, newest 2026-12-13 at $290
+- **CGC 10**: 1 sale, newest 2026-04-26 at $1,794
+- **CGC 9**: 1 sale, newest 2026-03-13 at $325
+- **CGC 8.5**: 1 sale, newest 2026-09-17 at $401
+- **CGC 8**: 2 sales, newest 2026-12-13 at $290
+- **CGC 7.5**: 2 sales, newest 2026-04-20 at $250
 
 ## 2009 Pokémon Japanese Garchomp Half Deck 1st Edition Garchomp C #6
 `garchomp-c-japanese-half-deck-1st-edition-6` · checked 2026-12-16 · -
@@ -61775,9 +61779,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2024-07-22 at $82
 
 ## 2009 Pokémon Platinum Rising Rivals Holo Shiftry #13
-`shiftry-platinum-rising-rivals-holo-13` · checked 2026-12-16 · -
+`shiftry-platinum-rising-rivals-holo-13` · checked 2026-12-17 · https://alt.xyz/itm/e722a852-be30-4933-a6f4-2c95835b2044/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-18 at $6,000
+- **PSA 10**: 3 sales, newest 2026-10-18 at $6,000
+- **PSA 9**: 8 sales, newest 2026-09-01 at $64
+- **PSA 8**: 15 sales, newest 2026-09-15 at $29
+- **PSA 7**: 1 sale, newest 2026-05-13 at $15
+- **PSA 6**: 2 sales, newest 2022-10-27 at $8
+- **CGC 10**: 1 sale, newest 2025-09-06 at $100
+- **CGC 9.5**: 2 sales, newest 2026-03-29 at $30
+- **CGC 9**: 4 sales, newest 2026-12-01 at $66
+- **CGC 8.5**: 2 sales, newest 2026-05-03 at $20
+- **CGC 8**: 2 sales, newest 2026-10-07 at $25
+- **CGC Authentic**: 1 sale, newest 2026-03-22 at $6
 
 ## 2009 Pokémon Platinum Rising Rivals Holo Snorlax Lv X #111
 `snorlax-lv-x-platinum-rising-rivals-holo-111` · checked 2026-12-17 · https://alt.xyz/itm/4f5da6a2-fad4-4611-b8c9-9859e3cdda81/sold
