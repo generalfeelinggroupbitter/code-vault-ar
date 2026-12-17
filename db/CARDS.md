@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 343929 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 345312 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -58529,9 +58529,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 6 sales, newest 2026-12-09 at $219
 
 ## 2009 Movie Commemoration Random Pack Japanese Palkia M #8
-`palkia-m-japanese-movie-commemoration-random-pack-8` · checked 2026-12-16 · -
+`palkia-m-japanese-movie-commemoration-random-pack-8` · checked 2026-12-17 · https://alt.xyz/itm/ddb7b3f8-e566-4691-9f2a-05ca07885c4c/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-13 at $276
+- **PSA 10**: 16 sales, newest 2026-12-06 at $228
+- **PSA 9**: 16 sales, newest 2026-12-10 at $54
+- **PSA 8**: 3 sales, newest 2026-12-03 at $29
+- **CGC 10**: 7 sales, newest 2026-11-15 at $126
+- **CGC 9.5**: 4 sales, newest 2026-07-19 at $25
+- **CGC 9**: 2 sales, newest 2026-11-25 at $30
+- **CGC 8.5**: 1 sale, newest 2026-03-15 at $7
+- **CGC 8**: 2 sales, newest 2026-11-15 at $23
+- **CGC Authentic**: 4 sales, newest 2026-09-05 at $9
 
 ## 2009 Movie Commemoration Random Pack Japanese Totodile M #6
 `totodile-m-japanese-movie-commemoration-random-pack-6` · checked 2026-12-16 · -
@@ -58728,14 +58736,38 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 3 sales, newest 2026-11-15 at $1,050
 
 ## 2009 Pokémon Advent of Arceus Japanese 1st Edition Holo Froslass #28
-`froslass-japanese-advent-of-arceus-1st-edition-holo-28` · checked 2026-12-16 · -
+`froslass-japanese-advent-of-arceus-1st-edition-holo-28` · checked 2026-12-17 · https://alt.xyz/itm/1622693a-5f14-441c-87b0-f9942ede8f47/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-03 at $200
+- **PSA 10**: 16 sales, newest 2026-12-03 at $200
+- **PSA 9**: 13 sales, newest 2026-10-25 at $60
+- **PSA 8**: 2 sales, newest 2026-03-15 at $12
+- **CGC 10**: 1 sale, newest 2026-02-05 at $35
+- **CGC 9.5**: 3 sales, newest 2026-09-27 at $19
+- **CGC 9**: 4 sales, newest 2026-10-18 at $16
+- **CGC 8.5**: 1 sale, newest 2025-12-30 at $10
+- **CGC 7**: 1 sale, newest 2026-02-15 at $10
+- **CGC 4**: 1 sale, newest 2026-08-02 at $7
+- **CGC 7.5**: 1 sale, newest 2026-03-28 at $13
+- **CGC Authentic**: 1 sale, newest 2026-03-29 at $6
+- **CGC Pristine 10**: 5 sales, newest 2026-11-25 at $109
 
 ## 2009 Pokémon Advent of Arceus Japanese 1st Edition Holo Kabutops #50
-`kabutops-japanese-advent-of-arceus-1st-edition-holo-50` · checked 2026-12-16 · -
+`kabutops-japanese-advent-of-arceus-1st-edition-holo-50` · checked 2026-12-17 · https://alt.xyz/itm/bd37f4d7-9421-48fe-9c97-5379a0d208a4/sold
 
-- **PSA 10**: 7 sales, newest 2026-11-10 at $310
+- **PSA 10**: 15 sales, newest 2026-11-10 at $310
+- **PSA 9**: 16 sales, newest 2026-12-04 at $65
+- **PSA 8**: 6 sales, newest 2026-10-09 at $49
+- **PSA 7**: 3 sales, newest 2024-11-12 at $9
+- **CGC 10**: 2 sales, newest 2026-11-21 at $125
+- **CGC 9.5**: 1 sale, newest 2024-07-14 at $23
+- **CGC 9**: 2 sales, newest 2026-11-22 at $23
+- **CGC 7**: 1 sale, newest 2025-07-14 at $12
+- **CGC 3.5**: 2 sales, newest 2026-09-05 at $10
+- **CGC 4**: 1 sale, newest 2024-12-01 at $7
+- **CGC 5.5**: 2 sales, newest 2026-10-25 at $16
+- **CGC 7.5**: 1 sale, newest 2025-08-11 at $7
+- **CGC Pristine 10**: 2 sales, newest 2026-11-05 at $380
+- **SGC 8**: 3 sales, newest 2026-11-22 at $6
 
 ## 2009 Pokémon Advent of Arceus Japanese 1st Edition Holo Luxray #39
 `luxray-japanese-advent-of-arceus-1st-edition-holo-39` · checked 2026-12-16 · -
@@ -58854,10 +58886,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-11-01 at $21
 
 ## 2009 Pokémon Advent of Arceus Japanese Holo Arceus #60
-`arceus-japanese-advent-of-holo-60` · checked 2026-12-16 · -
+`arceus-japanese-advent-of-holo-60` · checked 2026-12-17 · https://alt.xyz/itm/051fea3a-a8ed-46b8-998c-533a91380035/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-31 at $280
+- **PSA 10**: 5 sales, newest 2025-06-16 at $140
+- **PSA 9**: 13 sales, newest 2026-10-31 at $280
+- **PSA 8**: 1 sale, newest 2024-09-13 at $12
 - **CGC 10**: 1 sale, newest 2026-09-28 at $350
+- **BGS 9.5**: 1 sale, newest 2024-10-20 at $100
 
 ## 2009 Pokémon Advent of Arceus Japanese Holo Arceus #76
 `arceus-japanese-advent-of-holo-76` · checked 2026-12-17 · https://alt.xyz/itm/9f15c806-1fc6-4179-8a5b-bceb746dcbe9/sold
@@ -58975,9 +59010,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 8 sales, newest 2026-06-25 at $240
 
 ## 2009 Pokémon Arceus Lv.X Deck Lightning & Psychic Japanese Arceus #3
-`arceus-japanese-lv-deck-lightning-psychic-3` · checked 2026-12-16 · -
+`arceus-japanese-lv-deck-lightning-psychic-3` · checked 2026-12-17 · https://alt.xyz/itm/531d0c1d-c379-459d-a329-1e4c5afe386d/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-09 at $305
+- **PSA 10**: 14 sales, newest 2026-10-09 at $361
+- **PSA 9**: 12 sales, newest 2026-11-15 at $47
+- **PSA 8**: 1 sale, newest 2023-05-20 at $15
+- **PSA 7**: 3 sales, newest 2026-08-01 at $26
+- **PSA 6**: 2 sales, newest 2026-03-11 at $25
+- **PSA 1**: 1 sale, newest 2026-11-19 at $23
+- **CGC 10**: 1 sale, newest 2026-11-01 at $57
+- **CGC 8.5**: 1 sale, newest 2025-08-01 at $19
+- **CGC 8**: 1 sale, newest 2026-04-12 at $9
+- **BGS 10**: 3 sales, newest 2023-03-19 at $98
+- **BGS 8.5**: 1 sale, newest 2026-11-03 at $56
+- **CGC 3**: 1 sale, newest 2026-08-02 at $11
+- **CGC 6.5**: 1 sale, newest 2026-07-06 at $7
+- **PSA 8.5**: 2 sales, newest 2025-09-18 at $11
 
 ## 2009 Pokémon Arceus Lv.X Deck: Grass and Fire Japanese 1st Edition Arceus #8
 `arceus-japanese-lv-deck-grass-fire-1st-edition-8` · checked 2026-12-17 · https://alt.xyz/itm/a8bd93ee-f649-456b-86f0-2fd62ecacfd4/sold
@@ -59039,10 +59087,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 4 sales, newest 2026-11-01 at $29
 
 ## 2009 Pokémon Beat of the Frontier 1st Edition Japanese Articuno #99
-`articuno-japanese-beat-of-frontier-1st-edition-99` · checked 2026-12-16 · -
+`articuno-japanese-beat-of-frontier-1st-edition-99` · checked 2026-12-17 · https://alt.xyz/itm/241dc197-c627-4101-b067-357139e27313/sold
 
-- **CGC 9**: 1 sale, newest 2026-11-22 at $252
-- **CGC 8**: 1 sale, newest 2026-09-24 at $250
+- **PSA 10**: 1 sale, newest 2023-02-18 at $1,000
+- **PSA 9**: 5 sales, newest 2025-08-31 at $191
+- **PSA 8**: 11 sales, newest 2026-12-06 at $108
+- **PSA 7**: 8 sales, newest 2026-08-06 at $89
+- **PSA 6**: 11 sales, newest 2026-12-09 at $56
+- **PSA 5**: 3 sales, newest 2026-05-17 at $62
+- **PSA 4**: 1 sale, newest 2026-08-28 at $100
+- **PSA 1**: 2 sales, newest 2026-08-31 at $100
+- **CGC 9**: 2 sales, newest 2026-11-22 at $252
+- **CGC 8**: 3 sales, newest 2026-09-24 at $250
+- **CGC 3.5**: 1 sale, newest 2025-04-29 at $25
+- **CGC 4**: 1 sale, newest 2025-07-28 at $24
+- **CGC 7.5**: 2 sales, newest 2026-06-18 at $100
 
 ## 2009 Pokémon Beat of the Frontier 1st Edition Japanese Dragonite Fb #73
 `dragonite-fb-japanese-beat-of-frontier-1st-edition-73` · checked 2026-12-17 · https://alt.xyz/itm/0bffb854-ca68-4497-bbc0-fab2d3e2f93f/sold
@@ -59125,9 +59184,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2025-06-30 at $50
 
 ## 2009 Pokémon Beat of the Frontier 1st Edition Japanese Minun #37
-`minun-japanese-beat-of-frontier-1st-edition-37` · checked 2026-12-16 · -
+`minun-japanese-beat-of-frontier-1st-edition-37` · checked 2026-12-17 · https://alt.xyz/itm/6187b566-1180-4947-81ed-699b0e0ec62f/sold
 
 - **PSA 10**: 2 sales, newest 2026-09-26 at $320
+- **PSA 9**: 3 sales, newest 2026-12-11 at $47
+- **PSA 7**: 1 sale, newest 2026-03-22 at $12
 
 ## 2009 Pokémon Beat of the Frontier 1st Edition Japanese Moltres #98
 `moltres-japanese-beat-of-frontier-1st-edition-98` · checked 2026-12-17 · https://alt.xyz/itm/3c579fcf-3bf4-47ab-8e40-5a8bd67c9a0a/sold
@@ -59171,9 +59232,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-07-07 at $35
 
 ## 2009 Pokémon Beat of the Frontier 1st Edition Japanese Staraptor Fb #80
-`staraptor-fb-japanese-beat-of-frontier-1st-edition-80` · checked 2026-12-16 · -
+`staraptor-fb-japanese-beat-of-frontier-1st-edition-80` · checked 2026-12-17 · https://alt.xyz/itm/345207ac-3145-4dbb-aada-171e06d44894/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-24 at $280
+- **PSA 10**: 16 sales, newest 2026-11-24 at $280
+- **PSA 9**: 16 sales, newest 2026-10-09 at $120
+- **PSA 8**: 5 sales, newest 2025-03-04 at $10
+- **PSA 5**: 1 sale, newest 2024-01-14 at $8
+- **CGC 10**: 5 sales, newest 2026-05-03 at $31
+- **CGC 9.5**: 1 sale, newest 2024-03-17 at $18
+- **CGC 9**: 2 sales, newest 2026-12-05 at $30
+- **CGC Pristine 10**: 1 sale, newest 2026-12-06 at $108
 
 ## 2009 Pokémon Beat of the Frontier 1st Edition Japanese Zapdos #100
 `zapdos-japanese-beat-of-frontier-1st-edition-100` · checked 2026-12-17 · https://alt.xyz/itm/6fa198dd-9be8-4523-a0d5-421c5249a1d7/sold
@@ -59228,10 +59296,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-06-14 at $23
 
 ## 2009 Pokémon Beat of the Frontier Japanese 1st Edition Holo Magmortar #18
-`magmortar-japanese-beat-of-frontier-1st-edition-holo-18` · checked 2026-12-16 · -
+`magmortar-japanese-beat-of-frontier-1st-edition-holo-18` · checked 2026-12-17 · https://alt.xyz/itm/1471d104-06bd-4d80-90f3-024bfd5d0798/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-06 at $208
-- **BGS 10**: 1 sale, newest 2026-09-20 at $300
+- **PSA 10**: 16 sales, newest 2026-12-06 at $208
+- **PSA 9**: 14 sales, newest 2026-11-01 at $91
+- **PSA 8**: 2 sales, newest 2026-09-22 at $35
+- **PSA 7**: 1 sale, newest 2024-08-14 at $12
+- **CGC 10**: 10 sales, newest 2026-10-18 at $40
+- **CGC 9.5**: 2 sales, newest 2026-04-26 at $12
+- **CGC 8.5**: 1 sale, newest 2026-11-08 at $10
+- **CGC 8**: 2 sales, newest 2026-06-02 at $22
+- **BGS 10**: 2 sales, newest 2026-09-20 at $300
+- **BGS 9**: 1 sale, newest 2026-08-30 at $15
+- **CGC 6.5**: 1 sale, newest 2026-02-11 at $8
+- **CGC Pristine 10**: 5 sales, newest 2026-10-16 at $126
 
 ## 2009 Pokémon Beat of the Frontier Japanese 1st Edition Holo Rayquaza #78
 `rayquaza-japanese-beat-of-frontier-1st-edition-holo-78` · checked 2026-12-17 · https://alt.xyz/itm/002e7838-3395-45ea-8c4c-aec953779387/sold
@@ -59388,9 +59466,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 2 sales, newest 2025-11-16 at $183
 
 ## 2009 Pokémon Beat of the Frontier Release Promo Japanese Holo Battle Tower #019
-`battle-tower-japanese-beat-of-frontier-release-promo-holo-19` · checked 2026-12-16 · -
+`battle-tower-japanese-beat-of-frontier-release-promo-holo-19` · checked 2026-12-17 · https://alt.xyz/itm/488a7eb2-20eb-404e-bb99-9df36edf33d9/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-18 at $365
+- **PSA 10**: 15 sales, newest 2026-12-10 at $128
+- **PSA 9**: 15 sales, newest 2026-11-15 at $52
+- **PSA 8**: 7 sales, newest 2026-07-05 at $11
+- **PSA 7**: 2 sales, newest 2026-11-23 at $60
+- **PSA 6**: 1 sale, newest 2024-12-08 at $18
+- **CGC 9**: 4 sales, newest 2026-11-06 at $40
+- **CGC 8**: 4 sales, newest 2026-07-03 at $24
+- **CGC 7**: 1 sale, newest 2025-08-11 at $1
+- **CGC 7.5**: 1 sale, newest 2026-10-19 at $6
+- **CGC Pristine 10**: 2 sales, newest 2026-11-19 at $129
 
 ## 2009 Pokémon Beat of the Frontier Unlimited Japanese Absol G Lv X #65
 `absol-g-lv-x-japanese-beat-of-frontier-65` · checked 2026-12-17 · https://alt.xyz/itm/7378cc30-c30f-4b51-abc8-a1c9b493dcae/sold
@@ -60023,9 +60110,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2025-11-30 at $644
 
 ## 2009 Pokémon Heartgold Collection 1st Edition Japanese Shuckle #11
-`shuckle-japanese-collection-1st-edition-11` · checked 2026-12-16 · -
+`shuckle-japanese-collection-1st-edition-11` · checked 2026-12-17 · https://alt.xyz/itm/ecf76a11-b585-4d1a-b9ec-31fb4280f19b/sold
 
-- **PSA 10**: 12 sales, newest 2026-11-08 at $269
+- **PSA 10**: 13 sales, newest 2026-12-15 at $180
+- **PSA 9**: 16 sales, newest 2026-12-15 at $46
+- **PSA 8**: 4 sales, newest 2026-09-23 at $38
+- **PSA 7**: 2 sales, newest 2025-05-05 at $7
+- **BGS 9**: 1 sale, newest 2026-11-29 at $36
 
 ## 2009 Pokémon Heartgold Collection 1st Edition Japanese Slowpoke #17
 `slowpoke-japanese-collection-1st-edition-17` · checked 2026-12-17 · https://alt.xyz/itm/e9a0c63c-eabe-4f1b-9610-71e3699d2a75/sold
@@ -60040,9 +60131,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2026-11-21 at $1,902
 
 ## 2009 Pokémon Heartgold Collection Japanese 1st Edition Cleffa #49
-`cleffa-japanese-collection-1st-edition-49` · checked 2026-12-16 · -
+`cleffa-japanese-collection-1st-edition-49` · checked 2026-12-17 · https://alt.xyz/itm/f36bba55-3392-445c-81bb-c97112d92ca4/sold
 
-- **PSA 10**: 8 sales, newest 2026-11-13 at $276
+- **PSA 10**: 16 sales, newest 2026-12-13 at $171
+- **PSA 9**: 16 sales, newest 2026-10-08 at $59
+- **PSA 8**: 6 sales, newest 2026-11-26 at $22
+- **PSA 7**: 2 sales, newest 2026-07-16 at $17
+- **CGC 10**: 3 sales, newest 2026-10-24 at $100
+- **CGC 9**: 4 sales, newest 2026-12-11 at $27
+- **CGC 8.5**: 3 sales, newest 2026-08-31 at $32
+- **BGS 9.5**: 2 sales, newest 2026-04-05 at $52
+- **CGC Authentic**: 1 sale, newest 2025-01-19 at $6
+- **CGC Pristine 10**: 7 sales, newest 2026-11-19 at $104
 
 ## 2009 Pokémon Heartgold Collection Japanese 1st Edition Holo Arcanine #14
 `arcanine-japanese-collection-1st-edition-holo-14` · checked 2026-12-17 · https://alt.xyz/itm/dfeb9060-a974-40f0-af03-6a0e9c9a89ec/sold
@@ -60130,14 +60230,31 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-10-31 at $169
 
 ## 2009 Pokémon Heartgold Collection Japanese 1st Edition Wobbuffet #41
-`wobbuffet-japanese-collection-1st-edition-41` · checked 2026-12-16 · -
+`wobbuffet-japanese-collection-1st-edition-41` · checked 2026-12-17 · https://alt.xyz/itm/fde17a78-ccb4-455f-a561-c92ae21ed5c5/sold
 
-- **PSA 10**: 8 sales, newest 2026-11-14 at $280
+- **PSA 10**: 15 sales, newest 2026-11-14 at $280
+- **PSA 9**: 16 sales, newest 2026-11-24 at $90
+- **PSA 8**: 11 sales, newest 2026-06-06 at $55
+- **PSA 7**: 1 sale, newest 2023-11-15 at $12
+- **CGC 10**: 9 sales, newest 2026-12-12 at $81
+- **CGC 9.5**: 1 sale, newest 2025-07-13 at $14
+- **CGC 9**: 6 sales, newest 2026-10-02 at $41
+- **CGC 8.5**: 3 sales, newest 2026-09-15 at $45
+- **CGC 8**: 4 sales, newest 2026-12-07 at $45
+- **CGC 3.5**: 2 sales, newest 2025-01-07 at $12
+- **CGC 6.5**: 3 sales, newest 2026-09-02 at $30
+- **CGC Authentic**: 1 sale, newest 2026-12-04 at $14
+- **CGC Pristine 10**: 1 sale, newest 2026-12-04 at $236
 
 ## 2009 Pokémon Heartgold Collection Japanese Fire Energy
-`fire-energy-japanese-collection` · checked 2026-12-16 · -
+`fire-energy-japanese-collection` · checked 2026-12-17 · https://alt.xyz/itm/ac608b57-7e9d-4b13-9918-8ee84bef9a3f/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-14 at $353
+- **PSA 10**: 15 sales, newest 2026-11-14 at $353
+- **PSA 9**: 16 sales, newest 2026-10-20 at $26
+- **PSA 8**: 6 sales, newest 2026-04-27 at $30
+- **PSA 7**: 1 sale, newest 2026-09-26 at $23
+- **BGS 10**: 2 sales, newest 2026-04-26 at $160
+- **BGS 9**: 1 sale, newest 2026-04-24 at $39
 
 ## 2009 Pokémon Heartgold Collection Japanese Holo 1st Edition Ampharos #34
 `ampharos-japanese-collection-1st-edition-holo-34` · checked 2026-12-17 · https://alt.xyz/itm/c641ff72-d7a0-400c-9d80-c1286994bbb0/sold
@@ -60240,9 +60357,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1**: 2 sales, newest 2026-12-07 at $250
 
 ## 2009 Pokémon Japanese Battle Starter Decks Raichu Starter Deck Minun #4
-`minun-japanese-battle-starter-decks-4` · checked 2026-12-16 · -
+`minun-japanese-battle-starter-decks-4` · checked 2026-12-17 · https://alt.xyz/itm/6b70448a-db4e-4c22-b0f8-61ea6db94fc5/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-12 at $229
+- **PSA 10**: 15 sales, newest 2026-12-12 at $229
+- **PSA 9**: 5 sales, newest 2026-08-13 at $50
+- **CGC 9.5**: 1 sale, newest 2026-05-17 at $17
+- **CGC 9**: 3 sales, newest 2026-10-29 at $19
+- **CGC 8.5**: 1 sale, newest 2026-02-20 at $13
 
 ## 2009 Pokémon Japanese Beat of the Frontier 1st Edition Bulbasaur #1
 `bulbasaur-japanese-beat-of-frontier-1st-edition-1` · checked 2026-12-17 · https://alt.xyz/itm/82df906e-5c87-436f-981a-df2d1e4de2d4/sold
@@ -60374,9 +60495,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2026-09-20 at $40
 
 ## 2009 Pokémon Japanese Garchomp Half Deck 1st Edition Lucario C #4
-`lucario-c-japanese-garchomp-half-deck-1st-edition-4` · checked 2026-12-16 · -
+`lucario-c-japanese-garchomp-half-deck-1st-edition-4` · checked 2026-12-17 · https://alt.xyz/itm/31b9271c-2527-4147-864b-cef285686bf6/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-18 at $326
+- **PSA 10**: 16 sales, newest 2026-11-18 at $326
+- **PSA 9**: 10 sales, newest 2026-06-17 at $25
 
 ## 2009 Pokémon Japanese Garchomp Half Deck Garchomp C #6
 `garchomp-c-japanese-half-deck-6` · checked 2026-12-17 · https://alt.xyz/itm/f160df0c-f3b2-4ce3-a861-4e4abbff6749/sold
@@ -60458,9 +60580,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-01-01 at $114
 
 ## 2009 Pokémon Japanese Heartgold Collection 1st Edition Clefable #51
-`clefable-japanese-collection-1st-edition-51` · checked 2026-12-16 · -
+`clefable-japanese-collection-1st-edition-51` · checked 2026-12-17 · https://alt.xyz/itm/38c6a88d-5698-4952-a497-6db005ec4978/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-10 at $229
+- **PSA 10**: 15 sales, newest 2026-12-10 at $229
+- **PSA 9**: 16 sales, newest 2026-12-11 at $50
+- **PSA 8**: 7 sales, newest 2026-08-09 at $29
+- **PSA 5**: 1 sale, newest 2024-05-19 at $8
+- **CGC 10**: 14 sales, newest 2026-12-11 at $21
+- **CGC 9.5**: 3 sales, newest 2025-11-30 at $10
+- **CGC 9**: 6 sales, newest 2026-11-13 at $36
+- **CGC 8.5**: 2 sales, newest 2025-11-30 at $10
+- **BGS 10**: 1 sale, newest 2023-10-14 at $39
+- **BGS 9.5**: 3 sales, newest 2026-04-30 at $15
+- **CGC 4**: 2 sales, newest 2026-08-10 at $8
+- **CGC 5**: 2 sales, newest 2026-08-23 at $10
+- **CGC Pristine 10**: 10 sales, newest 2026-07-06 at $190
 
 ## 2009 Pokémon Japanese HeartGold Collection 1st Edition Feraligatr #25 Reverse Holo
 `feraligatr-japanese-heartgold-collection-1st-edition-reverse-holo-25` · checked 2026-12-05 · -
@@ -60468,9 +60602,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2026-12-03 at $1,127
 
 ## 2009 Pokémon Japanese Heartgold Collection 1st Edition Growlithe-Reverse Foil #13
-`growlithe-reverse-foil-japanese-collection-1st-edition-reverse-holo-13` · checked 2026-12-16 · -
+`growlithe-reverse-foil-japanese-collection-1st-edition-reverse-holo-13` · checked 2026-12-17 · https://alt.xyz/itm/99a2a565-8a3e-4a39-93b2-7ea49b82f1b8/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-08 at $300
+- **PSA 10**: 16 sales, newest 2026-11-08 at $300
+- **PSA 9**: 11 sales, newest 2026-11-01 at $110
+- **PSA 8**: 2 sales, newest 2024-04-14 at $11
+- **PSA 7**: 1 sale, newest 2025-09-30 at $25
 
 ## 2009 Pokémon Japanese HeartGold Collection 1st Edition Ho-Oh LEGEND #15/#16 Holo
 `ho-oh-legend-japanese-heartgold-collection-1st-edition-holo-15-16` · checked 2026-12-11 · https://alt.xyz/itm/9bf90640-08b3-49ce-b77c-67cba9bda692/sold
@@ -60561,9 +60698,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 5 sales, newest 2026-05-05 at $370
 
 ## 2009 Pokémon Japanese Movie Commemoration Random Pack Heracross M #2
-`heracross-m-japanese-movie-commemoration-random-pack-2` · checked 2026-12-16 · -
+`heracross-m-japanese-movie-commemoration-random-pack-2` · checked 2026-12-17 · https://alt.xyz/itm/b32dfe98-c431-40da-9c60-4d6e8ed2cdd1/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-16 at $275
+- **PSA 10**: 15 sales, newest 2026-11-16 at $275
+- **PSA 9**: 11 sales, newest 2026-12-08 at $32
+- **PSA 8**: 2 sales, newest 2024-07-07 at $10
+- **PSA 7**: 1 sale, newest 2024-07-21 at $11
+- **PSA 6**: 1 sale, newest 2025-01-08 at $11
+- **CGC 10**: 9 sales, newest 2026-11-15 at $36
+- **CGC 9.5**: 2 sales, newest 2025-07-13 at $7
+- **CGC 9**: 3 sales, newest 2026-12-06 at $18
+- **CGC 8.5**: 4 sales, newest 2026-07-11 at $24
+- **CGC 8**: 1 sale, newest 2026-03-15 at $8
+- **CGC Authentic**: 1 sale, newest 2026-01-19 at $8
+- **CGC Pristine 10**: 6 sales, newest 2026-05-31 at $222
 
 ## 2009 Pokémon Japanese Movie Commemoration Random Pack Piplup M #7
 `piplup-m-japanese-movie-commemoration-random-pack-7` · checked 2026-12-17 · https://alt.xyz/itm/e4cfcece-e2e5-4951-94fc-e9a9bb624da8/sold
@@ -60584,9 +60732,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 3 sales, newest 2025-05-14 at $120
 
 ## 2009 Pokémon Japanese Movie Commemoration Random Pack Staraptor M #18
-`staraptor-m-japanese-movie-commemoration-random-pack-18` · checked 2026-12-16 · -
+`staraptor-m-japanese-movie-commemoration-random-pack-18` · checked 2026-12-17 · https://alt.xyz/itm/4b91dcac-ef06-4bd4-bdbf-06a438b856d0/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-11 at $204
+- **PSA 10**: 16 sales, newest 2026-12-11 at $204
+- **PSA 9**: 15 sales, newest 2026-12-08 at $65
+- **PSA 8**: 2 sales, newest 2026-10-11 at $64
+- **PSA 7**: 2 sales, newest 2026-12-08 at $36
+- **PSA 5**: 2 sales, newest 2025-02-22 at $12
+- **CGC 10**: 7 sales, newest 2026-06-16 at $50
+- **CGC 9.5**: 1 sale, newest 2025-10-26 at $17
+- **CGC 9**: 3 sales, newest 2026-12-06 at $26
+- **CGC 8**: 2 sales, newest 2025-10-19 at $6
+- **CGC 7.5**: 2 sales, newest 2026-10-11 at $37
+- **CGC Pristine 10**: 8 sales, newest 2026-11-18 at $400
 
 ## 2009 Pokémon Japanese Platinum Collection Pack Dusknoir #7 Holo
 `dusknoir-japanese-collection-pack-holo-7` · checked 2026-12-11 · https://alt.xyz/itm/03e5eea1-9d86-4c0d-b402-dcc3702c25f5/sold
@@ -60843,9 +61001,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2022-08-09 at $550
 
 ## 2009 Pokémon Legend Blastoise Battle Starter Deck Japanese Squirtle #001
-`squirtle-japanese-legend-blastoise-battle-starter-deck-1` · checked 2026-12-16 · -
+`squirtle-japanese-legend-blastoise-battle-starter-deck-1` · checked 2026-12-17 · https://alt.xyz/itm/0d4c23b2-f049-43a0-8048-41ef418c1793/sold
 
-- **PSA 10**: 4 sales, newest 2026-10-30 at $223
+- **PSA 10**: 16 sales, newest 2026-12-03 at $186
+- **PSA 9**: 14 sales, newest 2026-12-13 at $34
+- **PSA 8**: 3 sales, newest 2026-12-14 at $23
+- **PSA 7**: 1 sale, newest 2025-12-01 at $46
+- **PSA 5**: 2 sales, newest 2023-06-25 at $6
+- **CGC 10**: 4 sales, newest 2026-01-04 at $21
+- **CGC 8.5**: 2 sales, newest 2026-04-12 at $13
+- **CGC 6.5**: 1 sale, newest 2025-10-19 at $8
+- **CGC 7.5**: 1 sale, newest 2026-02-23 at $13
+- **CGC Pristine 10**: 1 sale, newest 2025-10-26 at $40
 
 ## 2009 Pokémon Legend Heartgold Collection Japanese 1st Edition Holo Slowking #39
 `slowking-japanese-legend-collection-1st-edition-holo-39` · checked 2026-12-17 · https://alt.xyz/itm/a0fbe6dc-529f-4c00-a458-4ecb65a8cbcd/sold
@@ -61143,9 +61310,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-04-12 at $24
 
 ## 2009 Pokémon Legend Raichu Battle Starter Deck Japanese Plusle #003
-`plusle-japanese-legend-raichu-battle-starter-deck-3` · checked 2026-12-16 · -
+`plusle-japanese-legend-raichu-battle-starter-deck-3` · checked 2026-12-17 · https://alt.xyz/itm/da5cf7c2-b4df-49b4-ac51-fb81163503d3/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-12 at $202
+- **PSA 10**: 10 sales, newest 2026-12-12 at $202
+- **PSA 9**: 6 sales, newest 2026-08-13 at $50
+- **PSA 7**: 2 sales, newest 2026-10-05 at $70
+- **CGC 10**: 2 sales, newest 2026-07-16 at $16
+- **CGC 9**: 1 sale, newest 2025-10-19 at $11
 
 ## 2009 Pokémon Legend Soulsilver Collection Japanese 1st Edition Holo Gyarados #023
 `gyarados-japanese-legend-collection-1st-edition-holo-23` · checked 2026-12-17 · https://alt.xyz/itm/ef29e4ee-7580-4393-914a-99ccdd52fd60/sold
@@ -62873,9 +63044,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 8.5**: 2 sales, newest 2022-04-24 at $100
 
 ## 2009 Pokémon Platinum Rising Rivals Cosmos Holo Gallade #20
-`gallade-platinum-rising-rivals-cosmos-holo-20` · checked 2026-12-16 · -
+`gallade-platinum-rising-rivals-cosmos-holo-20` · checked 2026-12-17 · https://alt.xyz/itm/71ec4241-18c6-4f19-b96c-36fd67fe0803/sold
 
-- **PSA 8**: 2 sales, newest 2026-12-06 at $221
+- **PSA 10**: 5 sales, newest 2026-01-07 at $2,100
+- **PSA 9**: 10 sales, newest 2026-03-22 at $123
+- **PSA 8**: 11 sales, newest 2026-12-06 at $221
+- **PSA 7**: 8 sales, newest 2026-10-13 at $50
+- **PSA 6**: 2 sales, newest 2025-10-20 at $17
+- **PSA 5**: 3 sales, newest 2026-08-26 at $19
+- **CGC 9**: 4 sales, newest 2026-11-08 at $28
+- **CGC 8**: 3 sales, newest 2026-11-29 at $23
+- **CGC 7**: 1 sale, newest 2025-10-05 at $8
+- **CGC 6**: 1 sale, newest 2025-11-08 at $12
+- **CGC Authentic**: 2 sales, newest 2026-06-16 at $14
 
 ## 2009 Pokémon Platinum Rising Rivals Cracked Ice Flareon-Reverse #60
 `flareon-reverse-platinum-rising-rivals-cracked-ice-reverse-holo-60` · checked 2026-12-17 · https://alt.xyz/itm/f1b720ab-ba81-49e4-9ccf-dc76218bd7a6/sold
@@ -64084,9 +64265,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-04-05 at $99
 
 ## 2009 Pokémon Platinum Supreme Victors Promo Crosshatch Holo Pokemon League Milotic C #35
-`milotic-c-platinum-supreme-victors-promo-holo-35` · checked 2026-12-16 · -
+`milotic-c-platinum-supreme-victors-promo-holo-35` · checked 2026-12-17 · https://alt.xyz/itm/cfc2046b-0bf9-459a-91fa-0adcd09a0d5e/sold
 
-- **CGC 10**: 7 sales, newest 2026-12-09 at $218
+- **CGC 10**: 13 sales, newest 2026-12-09 at $218
+- **CGC 9.5**: 16 sales, newest 2026-12-14 at $26
+- **CGC 9**: 14 sales, newest 2026-12-06 at $45
+- **CGC 8.5**: 15 sales, newest 2026-11-28 at $24
+- **CGC 8**: 1 sale, newest 2026-04-09 at $12
+- **CGC 7**: 1 sale, newest 2026-03-23 at $10
+- **CGC 5.5**: 1 sale, newest 2026-12-15 at $5
+- **CGC 7.5**: 1 sale, newest 2024-05-20 at $8
+- **CGC Pristine 10**: 14 sales, newest 2026-11-29 at $564
 
 ## 2009 Pokémon Platinum Supreme Victors Promo Crosshatch Pokemon League Holo Arcanine G #15
 `arcanine-g-platinum-supreme-victors-promo-holo-15` · checked 2026-12-17 · https://alt.xyz/itm/12be372e-2526-49ba-94eb-d3632367319d/sold
@@ -64124,9 +64313,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-11-20 at $390
 
 ## 2009 Pokémon Platinum Supreme Victors Promo Prerelease Milotic #70147
-`milotic-platinum-supreme-victors-promo-prerelease-70147` · checked 2026-12-16 · -
+`milotic-platinum-supreme-victors-promo-prerelease-70147` · checked 2026-12-17 · https://alt.xyz/itm/8222bc74-144a-404f-9aa8-5a0c3266110c/sold
 
-- **PSA 9**: 3 sales, newest 2026-10-07 at $350
+- **PSA 10**: 9 sales, newest 2025-08-13 at $460
+- **PSA 9**: 16 sales, newest 2026-10-07 at $350
+- **PSA 8**: 16 sales, newest 2026-08-23 at $60
+- **PSA 7**: 14 sales, newest 2026-11-29 at $119
+- **PSA 6**: 3 sales, newest 2026-08-18 at $26
+- **PSA 5**: 2 sales, newest 2025-09-11 at $18
+- **CGC 10**: 3 sales, newest 2026-02-04 at $233
+- **CGC 9**: 10 sales, newest 2026-12-14 at $54
+- **CGC 8.5**: 15 sales, newest 2026-08-20 at $75
+- **CGC 8**: 2 sales, newest 2026-03-10 at $35
+- **CGC 7**: 1 sale, newest 2025-08-17 at $18
+- **CGC 5.5**: 1 sale, newest 2026-06-21 at $28
+- **CGC 7.5**: 3 sales, newest 2026-06-03 at $200
+- **PSA Authentic**: 2 sales, newest 2026-11-29 at $175
 
 ## 2009 Pokémon Platinum Supreme Victors Promos Staff Crosshatch Holo State/Province/Territory Championships '09-10 Gabite #59b147
 `gabite-platinum-supreme-victors-promo-staff-holo-59b147` · checked 2026-12-16 · -
@@ -64298,10 +64500,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-07-26 at $14
 
 ## 2009 Pokémon Platinum Supreme Victors Reverse Holo Magikarp #110
-`magikarp-platinum-supreme-victors-reverse-holo-110` · checked 2026-12-16 · -
+`magikarp-platinum-supreme-victors-reverse-holo-110` · checked 2026-12-17 · https://alt.xyz/itm/ef53bf0f-af8a-41e5-8ed0-d606a1e51df8/sold
 
-- **PSA 6**: 1 sale, newest 2026-10-03 at $369
+- **PSA 10**: 1 sale, newest 2021-11-17 at $160
+- **PSA 9**: 2 sales, newest 2024-06-09 at $207
+- **PSA 8**: 2 sales, newest 2026-05-15 at $116
+- **PSA 7**: 1 sale, newest 2022-10-25 at $9
+- **PSA 6**: 2 sales, newest 2026-12-15 at $79
 - **PSA 1**: 1 sale, newest 2026-12-05 at $215
+- **CGC 9**: 2 sales, newest 2025-11-30 at $28
 
 ## 2009 Pokémon Platinum Supreme Victors Reverse Holo Meowth #114
 `meowth-platinum-supreme-victors-reverse-holo-114` · checked 2026-12-17 · https://alt.xyz/itm/85b2fc36-d421-4d43-a43f-8e9dc613596d/sold
@@ -64583,9 +64790,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 2 sales, newest 2025-12-11 at $66
 
 ## 2009 Pokémon Regigigas Lv.X Collection Pack Japanese Cresselia #008
-`cresselia-japanese-regigigas-lv-collection-pack-8` · checked 2026-12-16 · -
+`cresselia-japanese-regigigas-lv-collection-pack-8` · checked 2026-12-17 · https://alt.xyz/itm/99a08d2b-4749-48aa-8136-375ae767f9c6/sold
 
-- **PSA 10**: 11 sales, newest 2026-12-04 at $220
+- **PSA 10**: 13 sales, newest 2026-12-06 at $169
+- **PSA 9**: 16 sales, newest 2026-11-20 at $50
+- **PSA 8**: 5 sales, newest 2026-10-09 at $32
+- **PSA 7**: 1 sale, newest 2026-03-17 at $20
+- **PSA 6**: 1 sale, newest 2026-05-01 at $14
+- **CGC 10**: 8 sales, newest 2025-11-26 at $28
+- **CGC 9.5**: 2 sales, newest 2026-10-01 at $78
+- **CGC 9**: 1 sale, newest 2026-12-10 at $50
+- **CGC 8.5**: 2 sales, newest 2026-11-25 at $30
+- **CGC 7**: 1 sale, newest 2026-09-13 at $19
+- **BGS 10**: 2 sales, newest 2024-01-29 at $100
+- **BGS 9.5**: 1 sale, newest 2022-11-19 at $80
+- **CGC 3**: 2 sales, newest 2025-09-07 at $6
+- **CGC 5**: 2 sales, newest 2026-09-13 at $14
+- **CGC 6.5**: 1 sale, newest 2026-08-16 at $12
+- **CGC 7.5**: 1 sale, newest 2026-10-04 at $24
+- **CGC Authentic**: 2 sales, newest 2026-10-20 at $14
+- **CGC Pristine 10**: 14 sales, newest 2026-10-25 at $174
 
 ## 2009 Pokémon Regigigas Lv.X Collection Pack Japanese Time Space Distortion #012
 `time-space-distortion-japanese-regigigas-lv-collection-pack-12` · checked 2026-12-17 · https://alt.xyz/itm/c11e35b9-a68c-45f2-9162-47526665c4dd/sold
@@ -64829,14 +65053,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 6 sales, newest 2026-09-13 at $162
 
 ## 2009 Pokémon Soulsilver Collection 1st Edition Japanese Magikarp #22
-`magikarp-japanese-collection-1st-edition-22` · checked 2026-12-16 · -
+`magikarp-japanese-collection-1st-edition-22` · checked 2026-12-17 · https://alt.xyz/itm/d273ad32-3fe9-44a9-8b88-b59785f5e3b6/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-01 at $248
+- **PSA 10**: 16 sales, newest 2026-12-15 at $175
+- **PSA 9**: 16 sales, newest 2026-12-10 at $31
+- **PSA 8**: 2 sales, newest 2025-06-13 at $16
+- **PSA 7**: 2 sales, newest 2025-11-23 at $6
+- **CGC 10**: 8 sales, newest 2026-12-08 at $25
+- **CGC 9.5**: 1 sale, newest 2024-12-01 at $8
+- **CGC 9**: 4 sales, newest 2026-09-13 at $13
+- **BGS 8.5**: 1 sale, newest 2022-10-16 at $12
+- **CGC Pristine 10**: 5 sales, newest 2026-09-20 at $94
 
 ## 2009 Pokémon Soulsilver Collection 1st Edition Japanese Quagsire #27
-`quagsire-japanese-collection-1st-edition-27` · checked 2026-12-16 · -
+`quagsire-japanese-collection-1st-edition-27` · checked 2026-12-17 · https://alt.xyz/itm/4b45f8a3-a2d5-4319-8165-26c7c2c545cf/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-05 at $298
+- **PSA 10**: 16 sales, newest 2026-12-16 at $196
+- **PSA 9**: 15 sales, newest 2026-11-29 at $68
+- **PSA 8**: 4 sales, newest 2026-04-21 at $33
+- **PSA 7**: 1 sale, newest 2026-05-19 at $25
+- **PSA 6**: 1 sale, newest 2024-05-19 at $8
+- **BGS 10**: 1 sale, newest 2024-04-27 at $33
 
 ## 2009 Pokémon Soulsilver Collection 1st Edition Japanese Sudowoodo #47
 `sudowoodo-japanese-collection-1st-edition-47` · checked 2026-12-16 · -
@@ -65044,9 +65281,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 5 sales, newest 2026-11-15 at $208
 
 ## 2009 Pokémon TCG Leafeon Vs Metagross Expert Deck + Online Leafeon Deck Japanese Leafeon #004
-`leafeon-japanese-vs-metagross-expert-deck-online-deck-4` · checked 2026-12-16 · -
+`leafeon-japanese-vs-metagross-expert-deck-online-deck-4` · checked 2026-12-17 · https://alt.xyz/itm/e67d13cb-1e0a-4aba-8b00-6f9402628f3f/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-01 at $243
+- **PSA 10**: 15 sales, newest 2026-12-01 at $243
+- **PSA 9**: 16 sales, newest 2026-11-25 at $36
+- **PSA 8**: 5 sales, newest 2026-11-15 at $24
+- **PSA 7**: 2 sales, newest 2026-11-04 at $114
+- **PSA 5**: 1 sale, newest 2026-06-14 at $41
+- **CGC 10**: 2 sales, newest 2026-11-19 at $26
+- **CGC 9**: 1 sale, newest 2025-06-14 at $23
+- **CGC 8.5**: 1 sale, newest 2026-12-05 at $30
+- **CGC 8**: 2 sales, newest 2026-08-26 at $30
+- **CGC Pristine 10**: 2 sales, newest 2025-07-06 at $48
 
 ## 2009 Pokémon TCG Leafeon Vs Metagross Expert Deck + Online Leafeon Deck Japanese Shaymin #005
 `shaymin-japanese-leafeon-vs-metagross-expert-deck-online-leafeon-deck-5` · checked 2026-12-16 · -
@@ -65088,9 +65334,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 5**: 1 sale, newest 2025-12-27 at $168
 
 ## 2009 Pokémon TCG Legend Heartgold Collection Reverse Foil 1st Edition Japanese Tauros #055
-`tauros-japanese-legend-collection-1st-edition-reverse-holo-55` · checked 2026-12-16 · -
+`tauros-japanese-legend-collection-1st-edition-reverse-holo-55` · checked 2026-12-17 · https://alt.xyz/itm/dd01fe24-e501-4072-b2aa-6c72daff21be/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-03 at $255
+- **PSA 10**: 8 sales, newest 2026-12-12 at $126
+- **PSA 9**: 5 sales, newest 2026-08-24 at $85
+- **PSA 8**: 1 sale, newest 2025-05-22 at $13
+- **CGC 10**: 3 sales, newest 2024-11-21 at $29
+- **CGC 9**: 1 sale, newest 2024-09-01 at $13
+- **CGC 8.5**: 1 sale, newest 2026-04-12 at $3
 
 ## 2009 Pokémon TCG Legend Soulsiver Collection Reverse Foil 1st Edition Japanese Magikarp #22
 `magikarp-japanese-legend-soulsiver-collection-1st-edition-reverse-holo-22` · checked 2026-12-17 · https://alt.xyz/itm/710f1fd1-2b62-46e6-8617-9eba0f247ed9/sold
@@ -65175,9 +65426,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 16 sales, newest 2026-12-13 at $295
 
 ## 2009 Supreme Victors English Crosshatch Holo (Cross. Holo) Pokémon League Dragonite Fb #56
-`dragonite-fb-supreme-victors-holo-56` · checked 2026-12-16 · -
+`dragonite-fb-supreme-victors-holo-56` · checked 2026-12-17 · https://alt.xyz/itm/602dc3fa-8dbd-450e-84db-41b11f964ed0/sold
 
-- **CGC 10**: 5 sales, newest 2026-11-29 at $314
+- **CGC 10**: 14 sales, newest 2026-11-29 at $314
+- **CGC 9.5**: 14 sales, newest 2026-12-13 at $142
+- **CGC 9**: 15 sales, newest 2026-12-04 at $110
+- **CGC 8.5**: 8 sales, newest 2026-10-07 at $66
+- **CGC 8**: 3 sales, newest 2026-12-07 at $55
+- **CGC 7**: 1 sale, newest 2025-11-21 at $15
+- **CGC 6**: 1 sale, newest 2024-10-19 at $10
+- **CGC 7.5**: 2 sales, newest 2026-11-15 at $41
+- **CGC Pristine 10**: 6 sales, newest 2026-09-03 at $1,300
+- **Factory Sealed**: 1 sale, newest 2026-10-21 at $5,000
 
 ## 2009 Supreme Victors English Crosshatch Holo (Cross. Holo) Regional Championships - Staff Garchomp C #60
 `garchomp-c-supreme-victors-staff-holo-60` · checked 2026-12-16 · -
