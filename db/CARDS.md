@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 333739 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 333825 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -60289,10 +60289,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-10-02 at $499
 
 ## 2009 Pokémon Melee Scramble Japanese Gyarados #6
-`gyarados-japanese-melee-scramble-6` · checked 2026-12-16 · -
+`gyarados-japanese-melee-scramble-6` · checked 2026-12-17 · https://alt.xyz/itm/ee849e97-da57-48cc-813f-b426e57bc187/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-14 at $5,000
-- **PSA 9**: 3 sales, newest 2026-12-10 at $871
+- **PSA 10**: 13 sales, newest 2026-11-14 at $5,000
+- **PSA 9**: 16 sales, newest 2026-12-10 at $871
+- **PSA 8**: 5 sales, newest 2024-03-27 at $89
+- **PSA 7**: 3 sales, newest 2026-08-17 at $643
+- **PSA 6**: 2 sales, newest 2024-07-06 at $31
+- **PSA 4**: 1 sale, newest 2026-06-01 at $150
+- **PSA 1**: 1 sale, newest 2026-08-16 at $355
+- **CGC 9**: 1 sale, newest 2025-11-12 at $153
+- **CGC 4.5**: 1 sale, newest 2025-04-12 at $27
 
 ## 2009 Pokémon Melee Scramble Japanese Lucario #12
 `lucario-japanese-melee-scramble-12` · checked 2026-12-16 · -
@@ -62860,10 +62867,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 11 sales, newest 2026-12-04 at $220
 
 ## 2009 Pokémon Regigigas Lv.X Collection Pack Japanese Time Space Distortion #012
-`time-space-distortion-japanese-regigigas-lv-collection-pack-12` · checked 2026-12-16 · -
+`time-space-distortion-japanese-regigigas-lv-collection-pack-12` · checked 2026-12-17 · https://alt.xyz/itm/c11e35b9-a68c-45f2-9162-47526665c4dd/sold
 
 - **PSA 10**: 16 sales, newest 2026-11-29 at $301
-- **BBlack Label 10**: 1 sale, newest 2026-10-04 at $5,040
+- **PSA 9**: 16 sales, newest 2026-12-14 at $80
+- **PSA 8**: 8 sales, newest 2026-11-28 at $80
+- **PSA 7**: 2 sales, newest 2024-12-22 at $11
+- **PSA 6**: 1 sale, newest 2026-06-30 at $20
+- **PSA 5**: 2 sales, newest 2024-01-28 at $14
+- **PSA 1**: 2 sales, newest 2026-04-14 at $100
+- **CGC 10**: 7 sales, newest 2026-12-02 at $169
+- **CGC 9.5**: 1 sale, newest 2024-09-14 at $8
+- **CGC 8.5**: 1 sale, newest 2026-11-08 at $26
+- **CGC 8**: 1 sale, newest 2026-03-20 at $25
+- **BGS 10**: 1 sale, newest 2025-10-01 at $54
+- **CGC 4.5**: 2 sales, newest 2026-07-29 at $18
+- **CGC Pristine 10**: 7 sales, newest 2026-05-20 at $250
 
 ## 2009 Pokémon Rumble Promo Gyarados #6
 `gyarados-rumble-promo-6` · checked 2026-12-17 · https://alt.xyz/itm/209d1241-4cb3-44f8-ba3a-3c7adf6f2610/sold

@@ -7614,3 +7614,5 @@ slaking-holo-platinum-holo-16 | ONEREAD-DONE | 2026-12-17 | replaced 7 sales (la
 pikachu-platinum-arceus-reverse-holo-71 | ONEREAD-DONE | 2026-12-17 | replaced 6 sales (last 12 months + Alt's span per grade) with 57 from Alt; pop 21 grades
 arceus-japanese-movie-commemoration-random-pack-21 | ONEREAD-DONE | 2026-12-17 | replaced 15 sales (last 12 months + Alt's span per grade) with 88 from Alt; pop 30 grades
 charizard-g-lv-x-japanese-half-deck-1st-edition-holo-2 | ONEREAD-DONE | 2026-12-17 | replaced 43 sales (last 12 months + Alt's span per grade) with 167 from Alt; pop 34 grades
+time-space-distortion-japanese-regigigas-lv-collection-pack-12 | ONEREAD-DONE | 2026-12-17 | replaced 17 sales (last 12 months + Alt's span per grade) with 67 from Alt; pop 29 grades
+gyarados-japanese-melee-scramble-6 | ONEREAD-DONE | 2026-12-17 | replaced 7 sales (last 12 months + Alt's span per grade) with 43 from Alt; pop 19 grades
