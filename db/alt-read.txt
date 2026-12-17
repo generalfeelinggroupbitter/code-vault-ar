@@ -7735,3 +7735,5 @@ cresselia-japanese-promo-holo-20 | ONEREAD-DONE | 2026-12-17 | replaced 19 sales
 garchomp-japanese-beat-of-frontier-85 | ONEREAD-DONE | 2026-12-17 | replaced 3 sales (last 12 months + Alt's span per grade) with 17 from Alt; pop 5 grades
 heatran-japanese-promo-50 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 12 from Alt; pop 5 grades
 gengar-japanese-advent-of-arceus-1st-edition-42 | ONEREAD-DONE | 2026-12-17 | replaced 3 sales (last 12 months + Alt's span per grade) with 80 from Alt; pop 26 grades
+pikachu-platinum-supreme-victors-reverse-holo-120 | ONEREAD-DONE | 2026-12-17 | replaced 3 sales (last 12 months + Alt's span per grade) with 40 from Alt; pop 16 grades
+drifblim-fb-japanese-promo-17 | ONEREAD-DONE | 2026-12-17 | replaced 6 sales (last 12 months + Alt's span per grade) with 3 from Alt

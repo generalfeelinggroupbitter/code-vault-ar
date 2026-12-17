@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 337111 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 337145 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -60062,9 +60062,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 7 sales, newest 2026-10-18 at $350
 
 ## 2009 Pokémon Japanese Promo Beat of the Frontier Commmemorative Rally Drifblim Fb #17
-`drifblim-fb-japanese-promo-17` · checked 2026-12-16 · -
+`drifblim-fb-japanese-promo-17` · checked 2026-12-17 · https://alt.xyz/itm/ba237411-65f3-435c-9cab-2a874767f1b2/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-08 at $910
+- **PSA 10**: 2 sales, newest 2026-12-08 at $910
 - **PSA 9**: 1 sale, newest 2026-12-13 at $750
 
 ## 2009 Pokémon Japanese Promo Challenge Road Meganium #1
@@ -63175,11 +63175,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-11-08 at $203
 
 ## 2009 Pokémon Platinum Supreme Victors Reverse Holo Pikachu #120
-`pikachu-platinum-supreme-victors-reverse-holo-120` · checked 2026-12-16 · -
+`pikachu-platinum-supreme-victors-reverse-holo-120` · checked 2026-12-17 · https://alt.xyz/itm/771531cd-2239-4caf-92ff-06eecbfff7e2/sold
 
-- **PSA 9**: 1 sale, newest 2026-12-03 at $1,875
-- **PSA 8**: 1 sale, newest 2026-10-10 at $982
-- **PSA 7**: 1 sale, newest 2026-10-18 at $405
+- **PSA 9**: 5 sales, newest 2026-12-03 at $1,875
+- **PSA 8**: 16 sales, newest 2026-10-10 at $982
+- **PSA 7**: 7 sales, newest 2026-10-18 at $405
+- **PSA 6**: 1 sale, newest 2025-04-28 at $15
+- **PSA 5**: 1 sale, newest 2022-10-25 at $20
+- **CGC 10**: 2 sales, newest 2026-04-14 at $2,700
+- **CGC 9**: 1 sale, newest 2025-09-25 at $100
+- **CGC 8.5**: 4 sales, newest 2026-03-20 at $150
+- **CGC 8**: 1 sale, newest 2025-11-30 at $80
+- **CGC 7**: 1 sale, newest 2026-12-02 at $150
+- **CGC 7.5**: 1 sale, newest 2025-02-08 at $50
 
 ## 2009 Pokémon Platinum Supreme Victors Reverse Holo Plusle #76
 `plusle-platinum-supreme-victors-reverse-holo-76` · checked 2026-12-16 · -
