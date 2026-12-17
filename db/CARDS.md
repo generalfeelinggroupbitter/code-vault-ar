@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 342193 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 342270 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -60189,9 +60189,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 2 sales, newest 2026-04-20 at $250
 
 ## 2009 Pokémon Japanese Garchomp Half Deck 1st Edition Garchomp C #6
-`garchomp-c-japanese-half-deck-1st-edition-6` · checked 2026-12-16 · -
+`garchomp-c-japanese-half-deck-1st-edition-6` · checked 2026-12-17 · https://alt.xyz/itm/d49a2a3f-02c9-498e-b5a0-ccc0e323019e/sold
 
 - **PSA 10**: 9 sales, newest 2026-11-01 at $405
+- **PSA 9**: 16 sales, newest 2026-11-03 at $124
+- **PSA 8**: 6 sales, newest 2026-07-28 at $76
+- **PSA 7**: 3 sales, newest 2025-09-21 at $24
+- **PSA 6**: 2 sales, newest 2026-11-12 at $41
+- **PSA 4**: 1 sale, newest 2026-07-28 at $30
+- **CGC 9**: 1 sale, newest 2026-11-25 at $90
+- **CGC 8.5**: 2 sales, newest 2026-08-16 at $44
+- **BGS 10**: 1 sale, newest 2026-03-06 at $175
+- **BGS 9.5**: 3 sales, newest 2026-11-01 at $150
+- **CGC 5.5**: 2 sales, newest 2026-09-20 at $31
+- **CGC 6.5**: 1 sale, newest 2026-09-20 at $40
 
 ## 2009 Pokémon Japanese Garchomp Half Deck 1st Edition Lucario C #4
 `lucario-c-japanese-garchomp-half-deck-1st-edition-4` · checked 2026-12-16 · -
@@ -63755,10 +63766,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 2 sales, newest 2025-01-18 at $48
 
 ## 2009 Pokémon Platinum Supreme Victors Holo Yanmega #14
-`yanmega-platinum-supreme-victors-holo-14` · checked 2026-12-16 · -
+`yanmega-platinum-supreme-victors-holo-14` · checked 2026-12-17 · https://alt.xyz/itm/e9c1cf77-b2b5-4f84-af33-d8ad8c3023e9/sold
 
-- **PSA 9**: 1 sale, newest 2026-11-15 at $510
-- **CGC 10**: 1 sale, newest 2026-12-11 at $300
+- **PSA 10**: 4 sales, newest 2025-12-10 at $600
+- **PSA 9**: 15 sales, newest 2026-11-15 at $510
+- **PSA 8**: 9 sales, newest 2026-10-17 at $123
+- **PSA 7**: 2 sales, newest 2026-10-31 at $40
+- **PSA 6**: 3 sales, newest 2026-12-02 at $30
+- **PSA 5**: 1 sale, newest 2021-09-27 at $11
+- **CGC 10**: 2 sales, newest 2026-12-11 at $300
+- **CGC 9**: 4 sales, newest 2026-12-02 at $40
+- **CGC 8.5**: 1 sale, newest 2025-03-22 at $7
 
 ## 2009 Pokémon Platinum Supreme Victors Holo Zapdos #150
 `zapdos-platinum-supreme-victors-holo-150` · checked 2026-12-17 · https://alt.xyz/itm/c6606249-a779-44f8-993c-857aca5a86ce/sold
