@@ -7965,3 +7965,21 @@ regigigas-fb-japanese-beat-of-frontier-1st-edition-87 | ONEREAD-DONE | 2026-12-1
 sudowoodo-japanese-collection-1st-edition-47 | ONEREAD-DONE | 2026-12-17 | replaced 4 sales (last 12 months + Alt's span per grade) with 53 from Alt; pop 19 grades
 typhlosion-japanese-legend-collection-1st-edition-reverse-holo-16 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 1 from Alt
 xatu-japanese-collection-1st-edition-43 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 58 from Alt; pop 21 grades
+buneary-m-japanese-movie-commemoration-random-pack-19 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
+politoed-japanese-collection-1st-edition-holo-21 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
+heat-rotom-rising-rivals-reverse-holo-rt3 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
+mareep-legend-promo-8 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
+arceus-holo-lv-deck-grass-fire-holo-5 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
+cyndaquil-m-japanese-movie-commemoration-random-pack-4 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
+magmortar-japanese-legend-battle-starter-deck-4 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
+metagross-holo-japanese-leafeon-vs-expert-deck-deck-holo-5 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
+eevee-japanese-leafeon-vs-metagross-expert-deck-online-leafeon-deck-7 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
+rare-candy-japanese-leafeon-vs-metagross-expert-deck-online-metagross-deck-9 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
+ursaring-japanese-legend-collection-1st-edition-reverse-holo-60 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
+pokemon-reversal-japanese-collection-1st-edition-reverse-holo-65 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: 2026 Pokemon TCG Mega Evolution Ascended Heroes Psyduck Energy Reverse #039 / 2026 Pokemon 30c En-30th Celebration Classic Collection Raikou #50 / 2003 Skyridge English Reverse Holo Snubbull #101
+chikorita-m-japanese-movie-commemoration-random-pack-1 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
+smoochum-japanese-collection-l1-red-1st-edition-holo-37 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
+shaymin-japanese-leafeon-vs-metagross-expert-deck-online-leafeon-deck-5 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
+luxray-japanese-mewtwo-lv-collection-pack-4 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
+blaziken-platinum-reverse-holo-3 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
+dialga-japanese-mewtwo-lv-collection-pack-10 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
