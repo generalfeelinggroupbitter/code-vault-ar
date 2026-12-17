@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 342341 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 342432 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -58937,9 +58937,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2025-07-10 at $476
 
 ## 2009 Pokémon Arceus Lv X Deck Grass and Fire Japanese Arceus #008
-`arceus-japanese-lv-deck-grass-fire-8` · checked 2026-12-16 · -
+`arceus-japanese-lv-deck-grass-fire-8` · checked 2026-12-17 · https://alt.xyz/itm/3300c0a4-9bf7-4213-a0c3-53da93677ab0/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-01 at $494
+- **PSA 10**: 15 sales, newest 2026-11-01 at $478
+- **PSA 9**: 4 sales, newest 2026-12-04 at $90
+- **PSA 8**: 4 sales, newest 2026-10-28 at $60
+- **PSA 7**: 2 sales, newest 2026-12-12 at $35
+- **PSA 5**: 1 sale, newest 2022-12-04 at $20
+- **PSA 4**: 1 sale, newest 2026-03-13 at $20
+- **CGC 9**: 1 sale, newest 2025-11-30 at $12
+- **CGC 8**: 1 sale, newest 2026-01-18 at $24
+- **BGS 10**: 1 sale, newest 2023-02-12 at $82
+- **BGS Black Label 10**: 1 sale, newest 2023-03-19 at $630
+- **CGC 1.5**: 1 sale, newest 2026-08-02 at $6
+- **CGC Authentic**: 1 sale, newest 2026-11-01 at $16
 
 ## 2009 Pokémon Arceus Lv. X Deck: Grass & Fire Arceus Holo #5
 `arceus-holo-lv-deck-grass-fire-holo-5` · checked 2026-12-16 · -
@@ -59897,10 +59908,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-11-25 at $540
 
 ## 2009 Pokémon Heart Gold Collection Japanese Darkness Energy
-`darkness-energy-japanese-heart-gold-collection` · checked 2026-12-16 · -
+`darkness-energy-japanese-heart-gold-collection` · checked 2026-12-17 · https://alt.xyz/itm/dac14bdc-15da-4c39-b12e-192e11a9bfa0/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-06 at $500
-- **CGC 10**: 1 sale, newest 2026-11-10 at $300
+- **PSA 10**: 16 sales, newest 2026-11-06 at $500
+- **PSA 9**: 16 sales, newest 2026-12-09 at $51
+- **PSA 8**: 13 sales, newest 2026-09-02 at $154
+- **PSA 7**: 2 sales, newest 2025-02-11 at $25
+- **PSA 6**: 3 sales, newest 2026-11-05 at $60
+- **PSA 1**: 1 sale, newest 2026-08-23 at $30
+- **CGC 10**: 6 sales, newest 2026-11-10 at $300
+- **CGC 8.5**: 1 sale, newest 2026-05-10 at $23
+- **CGC 8**: 2 sales, newest 2026-07-30 at $37
+- **BGS 10**: 1 sale, newest 2023-10-01 at $100
+- **BGS 9.5**: 2 sales, newest 2025-03-16 at $19
+- **BGS 9**: 1 sale, newest 2026-05-05 at $115
+- **CGC 7.5**: 1 sale, newest 2025-11-30 at $10
+- **CGC Pristine 10**: 1 sale, newest 2026-10-23 at $341
+- **PSA Authentic**: 1 sale, newest 2025-11-30 at $644
 
 ## 2009 Pokémon Heartgold Collection 1st Edition Japanese Shuckle #11
 `shuckle-japanese-collection-1st-edition-11` · checked 2026-12-16 · -

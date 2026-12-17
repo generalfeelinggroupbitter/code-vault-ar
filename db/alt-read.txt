@@ -7876,3 +7876,5 @@ garchomp-c-japanese-half-deck-1st-edition-6 | ONEREAD-DONE | 2026-12-17 | replac
 yanmega-platinum-supreme-victors-holo-14 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 41 from Alt; pop 20 grades
 slowbro-japanese-legend-collection-1st-edition-reverse-holo-18 | ONEREAD-DONE | 2026-12-17 | replaced 3 sales (last 12 months + Alt's span per grade) with 31 from Alt; pop 7 grades
 milotic-japanese-beat-of-frontier-1st-edition-34 | ONEREAD-DONE | 2026-12-17 | replaced 7 sales (last 12 months + Alt's span per grade) with 50 from Alt; pop 21 grades
+darkness-energy-japanese-heart-gold-collection | ONEREAD-DONE | 2026-12-17 | replaced 4 sales (last 12 months + Alt's span per grade) with 67 from Alt; pop 27 grades
+arceus-japanese-lv-deck-grass-fire-8 | ONEREAD-DONE | 2026-12-17 | replaced 5 sales (last 12 months + Alt's span per grade) with 33 from Alt; pop 16 grades
