@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 336232 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 336405 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -59459,13 +59459,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-11-20 at $300
 
 ## 2009 Pokémon Diamond and Pearl Black Star Promo Holo Shaymin Lv X #DP39
-`shaymin-lv-x-star-promo-holo-dp39` · checked 2026-12-16 · -
+`shaymin-lv-x-star-promo-holo-dp39` · checked 2026-12-17 · https://alt.xyz/itm/865360de-c123-418e-908d-d87e5d904583/sold
 
-- **PSA 9**: 4 sales, newest 2026-12-07 at $1,400
-- **PSA 8**: 8 sales, newest 2026-12-13 at $248
-- **PSA 7**: 3 sales, newest 2026-11-19 at $212
-- **CGC 8**: 1 sale, newest 2026-09-30 at $225
-- **CGC 7.5**: 1 sale, newest 2026-11-02 at $225
+- **PSA 9**: 12 sales, newest 2026-12-07 at $1,400
+- **PSA 8**: 16 sales, newest 2026-12-13 at $248
+- **PSA 7**: 15 sales, newest 2026-11-19 at $212
+- **PSA 6**: 16 sales, newest 2026-11-21 at $91
+- **PSA 5**: 8 sales, newest 2026-09-18 at $50
+- **PSA 4**: 2 sales, newest 2026-10-13 at $100
+- **PSA 3**: 1 sale, newest 2026-09-23 at $100
+- **PSA 2**: 1 sale, newest 2025-02-25 at $18
+- **PSA 1**: 3 sales, newest 2026-10-12 at $110
+- **CGC 9.5**: 2 sales, newest 2025-05-18 at $84
+- **CGC 9**: 3 sales, newest 2026-04-06 at $143
+- **CGC 8.5**: 5 sales, newest 2026-06-01 at $81
+- **CGC 8**: 5 sales, newest 2026-11-24 at $81
+- **CGC 7**: 1 sale, newest 2026-05-17 at $55
+- **BGS 9**: 1 sale, newest 2026-06-21 at $150
+- **BGS 8.5**: 1 sale, newest 2024-11-03 at $25
+- **CGC 4**: 1 sale, newest 2025-03-16 at $14
+- **CGC 5**: 1 sale, newest 2025-07-27 at $14
+- **CGC 6**: 1 sale, newest 2026-08-02 at $18
+- **CGC 6.5**: 2 sales, newest 2026-08-16 at $31
+- **CGC 7.5**: 5 sales, newest 2026-11-02 at $225
+- **CGC Authentic**: 1 sale, newest 2025-08-04 at $19
 
 ## 2009 Pokémon Diamond and Pearl Black Star Promo Porygon Z #DP35
 `porygon-z-star-promo-dp35` · checked 2026-12-16 · -
@@ -62874,10 +62891,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-07-26 at $54
 
 ## 2009 Pokémon Platinum Supreme Victors Promo Pokemon League Crosshatch Holo Skarmory Fb #83
-`skarmory-fb-platinum-supreme-victors-promo-holo-83` · checked 2026-12-16 · -
+`skarmory-fb-platinum-supreme-victors-promo-holo-83` · checked 2026-12-17 · https://alt.xyz/itm/a2429313-39b0-4b15-b970-6ff80c52c986/sold
 
-- **PSA 10**: 7 sales, newest 2026-11-08 at $990
-- **CGC 10**: 1 sale, newest 2026-12-11 at $200
+- **PSA 10**: 15 sales, newest 2026-11-08 at $990
+- **PSA 9**: 14 sales, newest 2026-10-25 at $100
+- **PSA 8**: 9 sales, newest 2026-11-02 at $68
+- **PSA 7**: 3 sales, newest 2026-11-15 at $31
+- **CGC 10**: 16 sales, newest 2026-12-13 at $103
+- **CGC 9.5**: 15 sales, newest 2026-12-12 at $35
+- **CGC 9**: 14 sales, newest 2026-11-18 at $16
+- **CGC 8.5**: 5 sales, newest 2026-11-18 at $14
+- **CGC 8**: 2 sales, newest 2026-05-20 at $8
+- **CGC Pristine 10**: 2 sales, newest 2026-11-20 at $390
 
 ## 2009 Pokémon Platinum Supreme Victors Promo Prerelease Milotic #70147
 `milotic-platinum-supreme-victors-promo-prerelease-70147` · checked 2026-12-16 · -

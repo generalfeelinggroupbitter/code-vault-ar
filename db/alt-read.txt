@@ -7667,3 +7667,5 @@ lucario-platinum-promo-staff-prerelease-53b127 | ONEREAD-DONE | 2026-12-17 | rep
 slowpoke-japanese-legend-promo-28 | ONEREAD-DONE | 2026-12-17 | replaced 14 sales (last 12 months + Alt's span per grade) with 56 from Alt; pop 14 grades
 shinx-japanese-advent-of-arceus-1st-edition-37 | ONEREAD-DONE | 2026-12-17 | replaced 9 sales (last 12 months + Alt's span per grade) with 51 from Alt; pop 26 grades
 flareon-reverse-platinum-rising-rivals-cracked-ice-reverse-holo-60 | ONEREAD-DONE | 2026-12-17 | replaced 11 sales (last 12 months + Alt's span per grade) with 35 from Alt; pop 11 grades
+shaymin-lv-x-star-promo-holo-dp39 | ONEREAD-DONE | 2026-12-17 | replaced 17 sales (last 12 months + Alt's span per grade) with 103 from Alt; pop 30 grades
+skarmory-fb-platinum-supreme-victors-promo-holo-83 | ONEREAD-DONE | 2026-12-17 | replaced 8 sales (last 12 months + Alt's span per grade) with 95 from Alt; pop 19 grades
