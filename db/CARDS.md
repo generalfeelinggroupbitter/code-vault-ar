@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 337263 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 337412 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -58874,11 +58874,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-09 at $429
 
 ## 2009 Pokémon Beat of the Frontier 1st Edition Japanese Electivire Fb Lv X #39
-`electivire-fb-lv-x-japanese-beat-of-frontier-1st-edition-39` · checked 2026-12-16 · -
+`electivire-fb-lv-x-japanese-beat-of-frontier-1st-edition-39` · checked 2026-12-17 · https://alt.xyz/itm/2cad863d-b103-44e7-8b46-033d52716f2c/sold
 
-- **PSA 10**: 12 sales, newest 2026-12-10 at $636
-- **PSA 9**: 5 sales, newest 2026-10-26 at $200
-- **CGC 10**: 1 sale, newest 2026-10-10 at $371
+- **PSA 10**: 16 sales, newest 2026-12-10 at $636
+- **PSA 9**: 16 sales, newest 2026-10-26 at $225
+- **PSA 8**: 8 sales, newest 2026-11-02 at $91
+- **PSA 7**: 4 sales, newest 2026-11-28 at $100
+- **PSA 6**: 2 sales, newest 2026-09-21 at $35
+- **PSA 4**: 3 sales, newest 2026-05-27 at $27
+- **CGC 10**: 6 sales, newest 2026-10-10 at $371
+- **CGC 9.5**: 1 sale, newest 2025-06-22 at $36
+- **CGC 9**: 1 sale, newest 2025-06-08 at $24
+- **CGC 8.5**: 3 sales, newest 2026-05-03 at $25
+- **CGC 8**: 1 sale, newest 2024-05-25 at $16
+- **CGC 7**: 1 sale, newest 2026-02-14 at $15
+- **CGC 7.5**: 1 sale, newest 2026-04-07 at $42
+- **CGC Pristine 10**: 3 sales, newest 2026-12-03 at $370
 
 ## 2009 Pokémon Beat of the Frontier 1st Edition Japanese Garchomp #85
 `garchomp-japanese-beat-of-frontier-1st-edition-85` · checked 2026-12-16 · -
@@ -62977,10 +62988,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 2 sales, newest 2023-12-25 at $215
 
 ## 2009 Pokémon Platinum Supreme Victors Pokemon League Crosshatch Holo Empoleon Fb #27
-`empoleon-fb-platinum-supreme-victors-holo-27` · checked 2026-12-16 · -
+`empoleon-fb-platinum-supreme-victors-holo-27` · checked 2026-12-17 · https://alt.xyz/itm/4060c927-12d1-4cd1-89f4-175bb1cd720c/sold
 
-- **PSA 10**: 7 sales, newest 2026-11-25 at $1,325
-- **PSA 9**: 1 sale, newest 2026-11-27 at $200
+- **PSA 10**: 15 sales, newest 2026-11-25 at $1,325
+- **PSA 9**: 15 sales, newest 2026-12-13 at $77
+- **PSA 8**: 16 sales, newest 2026-11-10 at $31
+- **PSA 7**: 5 sales, newest 2026-10-13 at $35
+- **PSA 6**: 1 sale, newest 2021-09-26 at $16
+- **CGC 10**: 16 sales, newest 2026-11-29 at $50
+- **CGC 9.5**: 15 sales, newest 2026-11-25 at $30
+- **CGC 9**: 15 sales, newest 2026-11-08 at $22
+- **CGC 8.5**: 7 sales, newest 2026-12-15 at $25
+- **CGC 7.5**: 1 sale, newest 2024-06-14 at $5
+- **CGC Pristine 10**: 3 sales, newest 2026-09-30 at $575
 
 ## 2009 Pokémon Platinum Supreme Victors Promo Crosshatch Holo Pokemon League Dusknoir Fb #26
 `dusknoir-fb-platinum-supreme-victors-promo-holo-26` · checked 2026-12-17 · https://alt.xyz/itm/a809a404-f0a9-4947-be0d-feeab4bb93f0/sold
