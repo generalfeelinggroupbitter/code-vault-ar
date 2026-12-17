@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 345002 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 345095 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -60109,9 +60109,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2026-11-21 at $1,902
 
 ## 2009 Pokémon Heartgold Collection Japanese 1st Edition Cleffa #49
-`cleffa-japanese-collection-1st-edition-49` · checked 2026-12-16 · -
+`cleffa-japanese-collection-1st-edition-49` · checked 2026-12-17 · https://alt.xyz/itm/f36bba55-3392-445c-81bb-c97112d92ca4/sold
 
-- **PSA 10**: 8 sales, newest 2026-11-13 at $276
+- **PSA 10**: 16 sales, newest 2026-12-13 at $171
+- **PSA 9**: 16 sales, newest 2026-10-08 at $59
+- **PSA 8**: 6 sales, newest 2026-11-26 at $22
+- **PSA 7**: 2 sales, newest 2026-07-16 at $17
+- **CGC 10**: 3 sales, newest 2026-10-24 at $100
+- **CGC 9**: 4 sales, newest 2026-12-11 at $27
+- **CGC 8.5**: 3 sales, newest 2026-08-31 at $32
+- **BGS 9.5**: 2 sales, newest 2026-04-05 at $52
+- **CGC Authentic**: 1 sale, newest 2025-01-19 at $6
+- **CGC Pristine 10**: 7 sales, newest 2026-11-19 at $104
 
 ## 2009 Pokémon Heartgold Collection Japanese 1st Edition Holo Arcanine #14
 `arcanine-japanese-collection-1st-edition-holo-14` · checked 2026-12-17 · https://alt.xyz/itm/dfeb9060-a974-40f0-af03-6a0e9c9a89ec/sold
@@ -60959,9 +60968,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2022-08-09 at $550
 
 ## 2009 Pokémon Legend Blastoise Battle Starter Deck Japanese Squirtle #001
-`squirtle-japanese-legend-blastoise-battle-starter-deck-1` · checked 2026-12-16 · -
+`squirtle-japanese-legend-blastoise-battle-starter-deck-1` · checked 2026-12-17 · https://alt.xyz/itm/0d4c23b2-f049-43a0-8048-41ef418c1793/sold
 
-- **PSA 10**: 4 sales, newest 2026-10-30 at $223
+- **PSA 10**: 16 sales, newest 2026-12-03 at $186
+- **PSA 9**: 14 sales, newest 2026-12-13 at $34
+- **PSA 8**: 3 sales, newest 2026-12-14 at $23
+- **PSA 7**: 1 sale, newest 2025-12-01 at $46
+- **PSA 5**: 2 sales, newest 2023-06-25 at $6
+- **CGC 10**: 4 sales, newest 2026-01-04 at $21
+- **CGC 8.5**: 2 sales, newest 2026-04-12 at $13
+- **CGC 6.5**: 1 sale, newest 2025-10-19 at $8
+- **CGC 7.5**: 1 sale, newest 2026-02-23 at $13
+- **CGC Pristine 10**: 1 sale, newest 2025-10-26 at $40
 
 ## 2009 Pokémon Legend Heartgold Collection Japanese 1st Edition Holo Slowking #39
 `slowking-japanese-legend-collection-1st-edition-holo-39` · checked 2026-12-17 · https://alt.xyz/itm/a0fbe6dc-529f-4c00-a458-4ecb65a8cbcd/sold
