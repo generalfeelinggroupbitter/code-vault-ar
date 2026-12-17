@@ -63,9 +63,18 @@ function meet(a, b) {   // where a vertical-ish and a horizontal-ish line cross:
 }
 const dist = (p, q) => Math.hypot(p[0] - q[0], p[1] - q[1]);
 // guide: the frame the slab should be in, in the source picture's pixels. Returns [tl, tr, br, bl] in source pixels, or null.
+// edges in colour, not just brightness: a yellow or blue card border against clear plastic can be the same brightness but a very
+// different colour. Per pixel, the strongest of the red, green and blue edges (same picture size as G).
+function colourEdges(src, G) {
+  const c = document.createElement("canvas"); c.width = G.w; c.height = G.h; const x = c.getContext("2d", { willReadFrequently: true }); x.drawImage(src, 0, 0, G.w, G.h);
+  const d = x.getImageData(0, 0, G.w, G.h).data, n = G.w * G.h, ch = [0, 1, 2].map((k) => { const a = new Float32Array(n); for (let i = 0; i < n; i++) a[i] = d[i * 4 + k]; return sobel(a, G.w, G.h); });
+  const gx = new Float32Array(n), gy = new Float32Array(n);
+  for (let i = 0; i < n; i++) { let bx = 0, by = 0; for (const e of ch) { if (Math.abs(e.gx[i]) > Math.abs(bx)) bx = e.gx[i]; if (Math.abs(e.gy[i]) > Math.abs(by)) by = e.gy[i]; } gx[i] = bx; gy[i] = by; }
+  return { gx, gy };
+}
 export function findQuad(src, guide, opts = {}) {
   const G = grayOf(src, opts.maxSide || 360), k = G.k, gd = { x: guide.x / k, y: guide.y / k, w: guide.w / k, h: guide.h / k };
-  const E = sobel(G.g, G.w, G.h);
+  const E = opts.colour ? colourEdges(src, G) : sobel(G.g, G.w, G.h);
   const L = sideLine(E, G.w, G.h, "l", gd, 0.34), R = sideLine(E, G.w, G.h, "r", gd, 0.34), T = sideLine(E, G.w, G.h, "t", gd, 0.26), B = sideLine(E, G.w, G.h, "b", gd, 0.26);
   if (!L || !R || !T || !B) return null;
   // every mix of candidate edges: the slab is the one with a slab's shape (width/height 0.6-0.66; a bare card is 0.72, so the card's
@@ -77,9 +86,9 @@ export function findQuad(src, guide, opts = {}) {
     const qq = [meet(l, t), meet(r, t), meet(r, b), meet(l, b)];
     const wT = dist(qq[0], qq[1]), wB = dist(qq[3], qq[2]), hL = dist(qq[0], qq[3]), hR = dist(qq[1], qq[2]), asp = (wT + wB) / (hL + hR);
     if (Math.abs(asp - want) > (opts.aspTol || 0.05) || wT < gd.w * 0.45 || hL < gd.h * 0.45 || Math.max(wT, wB) / Math.min(wT, wB) > 1.25 || Math.max(hL, hR) / Math.min(hL, hR) > 1.25) continue;
-    const area = (wT + wB) * (hL + hR) / 4, sc = 0.5 * (l.sc + r.sc + t.sc + b.sc) - 12 * Math.abs(asp - want) + (opts.inner ? -6 * Math.abs(area / gA - 1) : 4 * Math.min(1.4, area / gA));   // the outermost slab-shaped box wins (for the card inside a slab: the one the expected size)
+    const area = (wT + wB) * (hL + hR) / 4, sc = 0.5 * (l.sc + r.sc + t.sc + b.sc) - 12 * Math.abs(asp - want) + (opts.inner ? -(opts.sizeW || 6) * Math.abs(area / gA - 1) : 4 * Math.min(1.4, area / gA));   // the outermost slab-shaped box wins (for the card inside a slab: the one the expected size)
     const off = (Math.abs(l.o - gd.x) + Math.abs(r.o - gd.x - gd.w)) / gd.w + (Math.abs(t.o - gd.y) + Math.abs(b.o - gd.y - gd.h)) / gd.h;   // people line the slab up with the frame
-    const scAll = sc - 3 * off;
+    const scAll = sc - (opts.offW || 3) * off;
     if (!top || scAll > top.sc) top = { sc: scAll, qq };
   }
   findQuad.dbg = { L, R, T, B, top };
@@ -113,6 +122,18 @@ function refineQuad(src, q) {
   const r = [meet(lines.l, lines.t), meet(lines.r, lines.t), meet(lines.r, lines.b), meet(lines.l, lines.b)].map(([x, y]) => [x * k, y * k]);
   for (let i = 0; i < 4; i++) if (dist(r[i], q[i]) > 12 * k) return null;   // the fine look wandered off: keep the first answer
   return r;
+}
+// 17 Dec 23:29 (owner's photo: a clear slab on a granite worktop, never picked up): the clear plastic edge can vanish into a busy
+// background, but the card inside it never does (a printed border, exactly 63 x 88 mm). So the card is found first and the slab is
+// worked out around it with the same proportions the scan is cut to (SLAB). Returns the slab's corners, or null.
+export function findSlabByCard(src, guide) {
+  const S = 1 + 2 * SLAB.side, T = 1 + SLAB.top + SLAB.bottom, cw = guide.w / S, ch = cw / 0.716;
+  const cg = { x: guide.x + guide.w * SLAB.side / S, y: guide.y + ch * SLAB.top * (guide.h / (ch * T)), w: cw, h: ch };
+  const card = findQuad(src, cg, { aspect: 0.716, aspTol: 0.03, rectTol: 0.1, inner: true, sizeW: 0.6, offW: 0.6, maxSide: 480, colour: true });   // the card's own strong border decides, not the size we expect (people hold the slab smaller or bigger than the box)
+  if (!card) return null;
+  const Hn = homography([[0, 0], [1, 0], [1, 1], [0, 1]], card); if (!Hn) return null;
+  const sq = [[-SLAB.side, -SLAB.top], [1 + SLAB.side, -SLAB.top], [1 + SLAB.side, 1 + SLAB.bottom], [-SLAB.side, 1 + SLAB.bottom]].map(([x, y]) => applyH(Hn, x, y));
+  findSlabByCard.card = card; return sq;
 }
 // how the slab is turned: + when its right edge is nearer (looks longer) / its bottom is nearer
 export function tiltOf(q) {
@@ -317,7 +338,7 @@ function cropMargin(c, M) { const W = Math.round(c.width / (1 + 2 * M)), H = Mat
 export function polishSlab(src, M, info) {
   const sw0 = src.width, sh0 = src.height;
   const cw0 = sw0 * 0.66, guide = { x: (sw0 - cw0) / 2, y: sh0 * 0.345, w: cw0, h: cw0 / 0.716 };
-  const card = findQuad(src, guide, { aspect: 0.716, aspTol: 0.022, maxSide: 560, rectTol: 0.06, inner: true });   // the card itself, not the slab or its well
+  const card = findQuad(src, guide, { aspect: 0.716, aspTol: 0.022, maxSide: 560, rectTol: 0.06, inner: true, colour: true });   // the card itself, not the slab or its well
   if (!card) { if (info) info.polish = "no card"; return null; }
   const cwd = (dist(card[0], card[1]) + dist(card[3], card[2])) / 2, chd = (dist(card[0], card[3]) + dist(card[1], card[2])) / 2;
   if (cwd < sw0 * 0.48 || cwd > sw0 * 0.8 || Math.abs(cwd / chd - 0.716) > 0.035) { if (info) info.polish = "card unsure"; return null; }
@@ -569,7 +590,7 @@ export function openSlabScanner(opts = {}) {
       if (video.readyState < 2 || !video.videoWidth) { timer = setTimeout(tick, 120); return; }
       const now = performance.now(), c = grab(), gv = guideInVideo(), s = STEPS[step];
       if (s.k === "c") {
-        let q = findQuad(c, gv); if (q && !nearGuide(q, gv)) q = null; lastC = c;
+        let q = findSlabByCard(c, gv); if (q && !nearGuide(q, gv)) q = null; if (!q) { q = findQuad(c, gv); if (q && !nearGuide(q, gv)) q = null; } lastC = c;
         steady = q && moved(q, lastQ) < 0.035 ? steady + 1 : 0; lastQ = q; outline(q); shade.classList.toggle("ok", !!q && steady >= 1);
         if (!q) { if (now - seen > 2500) hint("Fill the white box with your slab", "Out of any case · move closer or further until it fits"); tapBtn.hidden = now - startT < 3500; timer = setTimeout(tick, 110); return; }
         seen = now; if (hinted) { hinted = false; paint(); }
@@ -585,7 +606,7 @@ export function openSlabScanner(opts = {}) {
       // building up: follow the slab, and if it's lost (turned too fast or too far) find it again; never start over
       let q = follow(c);
       if (!q) {
-        let r = findQuad(c, gv);
+        let r = findSlabByCard(c, gv) || findQuad(c, gv);
         if (r && side === "back" && frontSig && sameSide(frontSig, sigOf(c, r), c, r)) r = null;
         if (r && !sameSlab(c, r)) r = null;   // only take it back if it really lines up with the first look (not a hand or case edge)
         if (r && startTrack(c, r)) q = r;
