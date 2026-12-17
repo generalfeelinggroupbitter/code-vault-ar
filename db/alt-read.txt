@@ -7775,3 +7775,4 @@ crobat-japanese-collection-1st-edition-holo-37 | ONEREAD-DONE | 2026-12-17 | rep
 victory-medal-japanese-promo-41 | ONEREAD-DONE | 2026-12-17 | replaced 3 sales (last 12 months + Alt's span per grade) with 41 from Alt; pop 18 grades
 spiky-eared-pichu-japanese-movie-commemoration-random-pack-11 | ONEREAD-DONE | 2026-12-17 | replaced 25 sales (last 12 months + Alt's span per grade) with 114 from Alt; pop 34 grades
 lucario-japanese-dpt-p-promo-15 | ONEREAD-DONE | 2026-12-17 | replaced 3 sales (last 12 months + Alt's span per grade) with 3 from Alt; pop 9 grades
+ursaring-japanese-legend-collection-1st-edition-reverse-holo-61 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 22 from Alt; pop 11 grades

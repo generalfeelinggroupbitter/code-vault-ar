@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 338943 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 338963 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -58479,9 +58479,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-11-14 at $1,431
 
 ## 2009 Legend Soulsilver Collection Reverse Foil 1st Edition Japanese Ursaring #061
-`ursaring-japanese-legend-collection-1st-edition-reverse-holo-61` · checked 2026-12-16 · -
+`ursaring-japanese-legend-collection-1st-edition-reverse-holo-61` · checked 2026-12-17 · https://alt.xyz/itm/2d6ae83b-b729-42d4-8dac-e1d03a5d2733/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-17 at $900
+- **PSA 10**: 13 sales, newest 2026-11-17 at $900
+- **PSA 9**: 3 sales, newest 2024-11-03 at $15
+- **PSA 8**: 2 sales, newest 2025-04-25 at $81
+- **CGC 8.5**: 2 sales, newest 2026-12-05 at $61
+- **CGC 8**: 1 sale, newest 2026-12-10 at $45
+- **BGS 9**: 1 sale, newest 2026-02-27 at $20
 
 ## 2009 Mewtwo Lv.X Collection Pack Japanese Luxray #004
 `luxray-japanese-mewtwo-lv-collection-pack-4` · checked 2026-12-16 · -
