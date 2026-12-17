@@ -7638,3 +7638,14 @@ charizard-japanese-advent-of-arceus-holo-17 | ONEREAD-DONE | 2026-12-17 | replac
 relicanth-platinum-supreme-victors-reverse-holo-sh8 | ONEREAD-DONE | 2026-12-17 | replaced 15 sales (last 12 months + Alt's span per grade) with 98 from Alt; pop 26 grades
 charizard-g-japanese-half-deck-holo-1 | ONEREAD-DONE | 2026-12-17 | replaced 6 sales (last 12 months + Alt's span per grade) with 59 from Alt; pop 11 grades
 gyarados-japanese-legend-promo-holo-4 | ONEREAD-DONE | 2026-12-17 | replaced 52 sales (last 12 months + Alt's span per grade) with 114 from Alt; pop 32 grades
+pikachu-japanese-promo-holo-16 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
+gengar-lv-x-japanese-advent-of-arceus-holo-43 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
+drifblim-fb-supreme-victors-holo-3 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
+arceus-platinum-holo-ar5 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: 1939 W.D. & H.O. Wills Association Footballers J. E. Stephenson #43 / 2025 Topps Now Fc Barcelona Lamine Yamal #002 / 2026 Pokemon Mega Evolution Ascended Heroes Illustration Rare Team Rocket's Dugtrio #239
+arceus-platinum-holo-ar7 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
+ho-oh-lugia-legend-japanese-promo | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: 2010 Pokemon Legend Promo Japanese World Championship Holo Lugia #047LP (x3)
+arceus-platinum-holo-ar6 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
+arceus-lv-x-japanese-card-game-dpt-deck-grass-fire-11 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
+gengar-arceus-reverse-holo-16 | MACHINE-FAIL | 2026-12-17 | no sales on https://alt.xyz/itm/d30f5fca-9e10-4291-b2f0-3a263185a0f4/sold
+pikachu-japanese-collection-1st-edition-reverse-holo-32 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
+arceus-lv-x-japanese-advent-of-holo-77 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
