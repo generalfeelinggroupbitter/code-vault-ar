@@ -7669,3 +7669,27 @@ shinx-japanese-advent-of-arceus-1st-edition-37 | ONEREAD-DONE | 2026-12-17 | rep
 flareon-reverse-platinum-rising-rivals-cracked-ice-reverse-holo-60 | ONEREAD-DONE | 2026-12-17 | replaced 11 sales (last 12 months + Alt's span per grade) with 35 from Alt; pop 11 grades
 shaymin-lv-x-star-promo-holo-dp39 | ONEREAD-DONE | 2026-12-17 | replaced 17 sales (last 12 months + Alt's span per grade) with 103 from Alt; pop 30 grades
 skarmory-fb-platinum-supreme-victors-promo-holo-83 | ONEREAD-DONE | 2026-12-17 | replaced 8 sales (last 12 months + Alt's span per grade) with 95 from Alt; pop 19 grades
+electivire-fb-lv-x-japanese-beat-of-frontier-holo-39 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
+butterfree-fb-platinum-supreme-victors-holo-17 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
+mudkip-platinum-supreme-victors-reverse-holo-116 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
+gengar-gl-platinum-rising-rivals-reverse-holo-40 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
+rayquaza-japanese-beat-of-frontier-1st-edition-holo-78 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
+snorlax-platinum-rising-rivals-reverse-holo-33 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
+crobat-japanese-legend-collection-1st-edition-reverse-holo-37 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
+arceus-lv-x-star-collectors-tins-promo-holo-dp56 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
+snorlax-platinum-rising-rivals-reverse-holo-81 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
+bagon-japanese-advent-of-arceus-1st-edition-holo-69 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
+gallade-4-platinum-rising-rivals-reverse-holo-20 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
+mewtwo-japanese-dpt-p-promo-49 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
+starmie-japanese-melee-scramble-5 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
+victory-medal-japanese-promo-33 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
+cresselia-japanese-promo-holo-20 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
+garchomp-japanese-beat-of-frontier-85 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
+typhlosion-japanese-legend-collection-1st-edition-reverse-holo-17 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
+heatran-japanese-promo-50 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
+gengar-japanese-advent-of-arceus-1st-edition-42 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
+pikachu-platinum-supreme-victors-reverse-holo-120 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
+garchomp-c-supreme-victors-staff-holo-60 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
+drifblim-fb-japanese-promo-17 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
+arceus-japanese-advent-of-1st-edition-holo-76 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
+charizard-g-half-deck-japaese-1st-edition-holo-1 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
