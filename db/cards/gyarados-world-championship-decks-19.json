@@ -1,0 +1,39 @@
+{
+ "id": "gyarados-world-championship-decks-19",
+ "name": "2010 World Championship Decks English Happy Luck Mychael Bryan Gyarados #19",
+ "game": "pokemon",
+ "match": [
+  "GYARADOS",
+  "WORLD CHAMPIONSHIP DECKS",
+  "19"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-01",
+   "g": "PSA 9",
+   "usd": 118,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-09-20",
+   "g": "PSA 10",
+   "usd": 690,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/27656feb-0fa9-4194-9c60-0d4134ae7c2b/sold"
+ ],
+ "note": "Era sweep 2010 (HGSS era): new card from Alt sold listings (90 days, $50+). The Miner gives it its full read.",
+ "asOf": "2026-12-17"
+}

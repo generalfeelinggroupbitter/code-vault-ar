@@ -1,0 +1,93 @@
+{
+ "id": "machamp-japanese-clash-at-summit-1st-edition-holo-45",
+ "name": "2010 Pokémon Clash At the Summit Japanese Holo 1st Edition Machamp #45",
+ "game": "pokemon",
+ "match": [
+  "MACHAMP",
+  "CLASH AT SUMMIT",
+  "45"
+ ],
+ "not": [
+  "REVERSE"
+ ],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-05",
+   "g": "PSA 8",
+   "usd": 100,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-11-22",
+   "g": "PSA 10",
+   "usd": 750,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-26",
+   "g": "PSA 10",
+   "usd": 1111,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-25",
+   "g": "PSA 10",
+   "usd": 1025,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-24",
+   "g": "PSA 10",
+   "usd": 910,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-24",
+   "g": "PSA 10",
+   "usd": 963,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-24",
+   "g": "PSA 10",
+   "usd": 1400,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-22",
+   "g": "PSA 10",
+   "usd": 870,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-10-18",
+   "g": "PSA 10",
+   "usd": 1230,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-17",
+   "g": "PSA 10",
+   "usd": 989,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-25",
+   "g": "PSA 9",
+   "usd": 180,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/54b93b55-e4b8-451c-b4ca-5a9018d4480e/sold"
+ ],
+ "note": "Era sweep 2010 (HGSS era): new card from Alt sold listings (90 days, $50+). The Miner gives it its full read.",
+ "asOf": "2026-12-17"
+}

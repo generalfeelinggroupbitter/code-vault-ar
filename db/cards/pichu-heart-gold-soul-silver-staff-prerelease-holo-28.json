@@ -1,0 +1,112 @@
+{
+ "id": "pichu-heart-gold-soul-silver-staff-prerelease-holo-28",
+ "name": "2010 Pokémon Heart Gold and Soul Silver Prerelease Staff Holo Pichu #28",
+ "game": "pokemon",
+ "match": [
+  "PICHU",
+  "HEART GOLD SOUL SILVER",
+  "28"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-10",
+   "g": "PSA 8",
+   "usd": 870,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-11-01",
+   "g": "PSA 9",
+   "usd": 3120,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-25",
+   "g": "CGC 8.5",
+   "usd": 750,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-25",
+   "g": "PSA 8",
+   "usd": 1175,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-23",
+   "g": "PSA 8",
+   "usd": 937,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-10-19",
+   "g": "PSA 7",
+   "usd": 1200,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-11",
+   "g": "PSA 8",
+   "usd": 2400,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-06",
+   "g": "CGC 8.5",
+   "usd": 700,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-10-05",
+   "g": "PSA 9",
+   "usd": 3509,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-04",
+   "g": "PSA 8",
+   "usd": 869,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-10-03",
+   "g": "PSA 8",
+   "usd": 800,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-02",
+   "g": "PSA 7",
+   "usd": 450,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-09-30",
+   "g": "PSA 9",
+   "usd": 2000,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-09-23",
+   "g": "PSA 8",
+   "usd": 660,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/b9b3e5b8-c089-4d99-9e1e-cc3ca5f3d896/sold"
+ ],
+ "note": "Era sweep 2010 (HGSS era): new card from Alt sold listings (90 days, $50+). The Miner gives it its full read.",
+ "asOf": "2026-12-17"
+}

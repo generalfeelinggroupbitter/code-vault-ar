@@ -1,0 +1,45 @@
+{
+ "id": "blissey-prime-spanish-106",
+ "name": "2010 Pokémon Heartgold Soulsilver Spanish Blissey Prime #106",
+ "game": "pokemon",
+ "match": [
+  "BLISSEY PRIME",
+  "SPANISH",
+  "106"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-09",
+   "g": "PSA 8",
+   "usd": 121,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-16",
+   "g": "PSA 8",
+   "usd": 285,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-09-27",
+   "g": "PSA 9",
+   "usd": 206,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/8d72ef2a-c38b-4c01-9bc2-89f72365bde3/sold"
+ ],
+ "note": "Era sweep 2010 (HGSS era): new card from Alt sold listings (90 days, $50+). The Miner gives it its full read.",
+ "asOf": "2026-12-17"
+}

@@ -1,0 +1,39 @@
+{
+ "id": "manaphy-hs-unleashed-reverse-holo-3",
+ "name": "2010 Pokémon Hs Unleashed Reverse Holo Manaphy #3",
+ "game": "pokemon",
+ "match": [
+  "MANAPHY",
+  "HS UNLEASHED",
+  "3"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-04",
+   "g": "BGS 9",
+   "usd": 51,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-27",
+   "g": "CGC 9",
+   "usd": 84,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/be681d5a-34c3-43fd-a7b8-e6f5dc67ff59/sold"
+ ],
+ "note": "Era sweep 2010 (HGSS era): new card from Alt sold listings (90 days, $50+). The Miner gives it its full read.",
+ "asOf": "2026-12-17"
+}

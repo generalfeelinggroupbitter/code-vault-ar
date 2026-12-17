@@ -1,0 +1,38 @@
+{
+ "id": "grass-energy-115",
+ "name": "2010 Pokémon Heartgold Soulsilver Grass Energy #115",
+ "game": "pokemon",
+ "match": [
+  "GRASS ENERGY",
+  "115"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-03",
+   "g": "PSA 9",
+   "usd": 190,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-09",
+   "g": "PSA 10",
+   "usd": 750,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/c026ff50-175c-48b2-b086-aecf1f037bae/sold"
+ ],
+ "note": "Era sweep 2010 (HGSS era): new card from Alt sold listings (90 days, $50+). The Miner gives it its full read.",
+ "asOf": "2026-12-17"
+}

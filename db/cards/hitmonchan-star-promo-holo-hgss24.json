@@ -1,0 +1,46 @@
+{
+ "id": "hitmonchan-star-promo-holo-hgss24",
+ "name": "2010 Black Star Promos - Heartgold & Soulsilver English Cr. Ice Holo Call of Legends 3-Pack Blister Hitmonchan #HGSS24",
+ "game": "pokemon",
+ "match": [
+  "HITMONCHAN",
+  "STAR",
+  "HGSS24"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-10",
+   "g": "CGC 7.5",
+   "usd": 95,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-09",
+   "g": "PSA 9",
+   "usd": 1185,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-12",
+   "g": "PSA 9",
+   "usd": 796,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/57ee218d-7042-4caa-addf-f3c0f8c22330/sold"
+ ],
+ "note": "Era sweep 2010 (HGSS era): new card from Alt sold listings (90 days, $50+). The Miner gives it its full read.",
+ "asOf": "2026-12-17"
+}

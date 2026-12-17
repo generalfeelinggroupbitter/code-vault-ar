@@ -1,0 +1,37 @@
+{
+ "id": "venomoth-japanese-card-game-legend-lost-link-enhanced-expansion-pack-2",
+ "name": "2010 Pokémon Card Game Legend Lost Link Enhanced Expansion Pack Japanese Venomoth #002",
+ "game": "pokemon",
+ "match": [
+  "VENOMOTH",
+  "CARD GAME LEGEND LOST LINK ENHANCED EXPANSION PACK",
+  "2"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-27",
+   "g": "PSA 10",
+   "usd": 360,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-27",
+   "g": "PSA 10",
+   "usd": 195,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/c15aea61-b47d-4ef3-bd94-2c4af83f3a06/sold"
+ ],
+ "note": "Era sweep 2010 (HGSS era): new card from Alt sold listings (90 days, $50+). The Miner gives it its full read.",
+ "asOf": "2026-12-17"
+}

@@ -1,0 +1,43 @@
+{
+ "id": "pidgeot-japanese-clash-at-summit-1st-edition-60",
+ "name": "2010 Pokémon Clash At the Summit Japanese 1st Edition Pidgeot #060",
+ "game": "pokemon",
+ "match": [
+  "PIDGEOT",
+  "CLASH AT SUMMIT",
+  "60"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-03",
+   "g": "PSA 10",
+   "usd": 239,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-11-26",
+   "g": "PSA 10",
+   "usd": 382,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-10-29",
+   "g": "PSA 10",
+   "usd": 580,
+   "v": "Alt-reported Alt (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/a6645bae-f2f4-40ea-8d0d-f8090ff7dec2/sold"
+ ],
+ "note": "Era sweep 2010 (HGSS era): new card from Alt sold listings (90 days, $50+). The Miner gives it its full read.",
+ "asOf": "2026-12-17"
+}

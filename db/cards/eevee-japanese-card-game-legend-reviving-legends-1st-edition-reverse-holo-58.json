@@ -1,0 +1,37 @@
+{
+ "id": "eevee-japanese-card-game-legend-reviving-legends-1st-edition-reverse-holo-58",
+ "name": "2010 Pokémon Card Game Legend Reviving Legends Reverse Foil 1st Edition Japanese Eevee #058",
+ "game": "pokemon",
+ "match": [
+  "EEVEE",
+  "CARD GAME LEGEND REVIVING LEGENDS",
+  "58"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-08",
+   "g": "PSA 9",
+   "usd": 89,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-27",
+   "g": "PSA 10",
+   "usd": 630,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/12c9e514-f019-4bc0-92ff-16ec5a3d7a2b/sold"
+ ],
+ "note": "Era sweep 2010 (HGSS era): new card from Alt sold listings (90 days, $50+). The Miner gives it its full read.",
+ "asOf": "2026-12-17"
+}

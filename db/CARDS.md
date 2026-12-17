@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 346658 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 351595 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -65680,6 +65680,156 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 9**: 3 sales, newest 2026-11-23 at $499
 
+## 2010 Arceus English Crosshatch Holo (Cross. Holo) Pokémon League Expert Belt #87
+`expert-belt-arceus-holo-87` · checked 2026-12-17 · https://alt.xyz/itm/b7b6f507-68b5-4add-abd2-2df60931952f/sold
+
+- **PSA 10**: 4 sales, newest 2026-12-13 at $163
+
+## 2010 Arceus English Crosshatch Holo (Cross. Holo) Pokémon League Spiritomb #32
+`spiritomb-arceus-holo-32` · checked 2026-12-17 · https://alt.xyz/itm/8c271e01-c84d-4ce8-a4f7-c2fc7c189324/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-03 at $2,000
+- **PSA 9**: 1 sale, newest 2026-10-11 at $100
+- **PSA 8**: 1 sale, newest 2026-10-27 at $60
+- **CGC 10**: 1 sale, newest 2026-10-28 at $51
+
+## 2010 Attack Pokémon Kids Dp 6 (2010) - Japanese Charizard #002
+`charizard-japanese-attack-kids-6-2010-2` · checked 2026-12-17 · https://alt.xyz/itm/9b510d7a-724f-49c3-a07b-f304031f87c9/sold
+
+- **CGC 9.5**: 1 sale, newest 2026-11-08 at $103
+- **CGC 9**: 1 sale, newest 2026-09-27 at $156
+
+## 2010 Black & White Promos - Japanese Pizza-La Pokémon Campaign Scraggy #049
+`scraggy-japanese-promo-49` · checked 2026-12-17 · https://alt.xyz/itm/a4de4216-437f-4bb4-8b02-2e0693257c44/sold
+
+- **PSA 9**: 2 sales, newest 2026-12-06 at $288
+
+## 2010 Black Collection - Bw1 (Black) Japanese 1st Edition Reshiram #55
+`reshiram-japanese-collection-bw1-1st-edition-55` · checked 2026-12-17 · https://alt.xyz/itm/a979d17a-f173-4f2f-9707-73f1b55c0067/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-21 at $2,155
+- **PSA 9**: 1 sale, newest 2026-11-03 at $399
+- **CGC 9.5**: 1 sale, newest 2026-11-23 at $184
+
+## 2010 Black Star Promos - Heartgold & Soulsilver English Cr. Ice Holo Call of Legends 3-Pack Blister Hitmonchan #HGSS24
+`hitmonchan-star-promo-holo-hgss24` · checked 2026-12-17 · https://alt.xyz/itm/57ee218d-7042-4caa-addf-f3c0f8c22330/sold
+
+- **PSA 9**: 2 sales, newest 2026-11-09 at $1,185
+- **CGC 7.5**: 1 sale, newest 2026-12-10 at $95
+
+## 2010 Black Star Promos - Heartgold & Soulsilver English Cracked Ice Holo Call of Legends 3-Pack Blister Hitmonlee #HGSS25
+`hitmonlee-star-promo-cracked-ice-holo-hgss25` · checked 2026-12-17 · https://alt.xyz/itm/e1436f40-4928-4032-ae20-483a1dd2245f/sold
+
+- **PSA 9**: 1 sale, newest 2026-10-12 at $750
+- **PSA 8**: 1 sale, newest 2026-09-25 at $160
+- **PSA 7**: 2 sales, newest 2026-10-27 at $250
+
+## 2010 Black Star Promos - Heartgold & Soulsilver English Holo Undaunted Blisters Lapras #HGSS14
+`lapras-star-promo-holo-hgss14` · checked 2026-12-17 · https://alt.xyz/itm/43fd30fe-0902-46e8-9ee3-ac66526c18c9/sold
+
+- **CGC 9**: 1 sale, newest 2026-11-23 at $153
+- **CGC 8.5**: 1 sale, newest 2026-12-05 at $50
+
+## 2010 Card Game Legend Lost Link Enhanced Expansion Pack Japanese Dratini #029
+`dratini-japanese-card-game-legend-lost-link-enhanced-expansion-pack-29` · checked 2026-12-17 · https://alt.xyz/itm/e88293cd-2a5a-4721-936d-43861badb574/sold
+
+- **PSA 10**: 5 sales, newest 2026-12-03 at $175
+
+## 2010 Card Game Legend Lost Link Enhanced Expansion Pack Japanese Haunter #014
+`haunter-japanese-card-game-legend-lost-link-enhanced-expansion-pack-14` · checked 2026-12-17 · https://alt.xyz/itm/7247e265-3d02-4d47-804f-a1f1d2f66675/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-30 at $250
+- **PSA 9**: 1 sale, newest 2026-11-08 at $52
+
+## 2010 Card Game Legend Lost Link Enhanced Expansion Pack Japanese Zangoose #034
+`zangoose-japanese-card-game-legend-lost-link-enhanced-expansion-pack-34` · checked 2026-12-17 · https://alt.xyz/itm/3dc9e4fb-c1d7-4934-b3da-71f3fec7d787/sold
+
+- **PSA 10**: 3 sales, newest 2026-12-06 at $66
+
+## 2010 Clash At the Summit - L3 - Japanese 1st Edition Reverse Holo Cubone #046
+`cubone-japanese-clash-at-summit-l3-1st-edition-reverse-holo-46` · checked 2026-12-17 · https://alt.xyz/itm/4bc08359-e8e5-47cc-a36a-37aac6b4442c/sold
+
+- **PSA 10**: 3 sales, newest 2026-10-10 at $800
+- **PSA 9**: 2 sales, newest 2026-10-20 at $155
+
+## 2010 Clash At the Summit - L3 - Japanese Magmortar #014
+`magmortar-japanese-clash-at-summit-l3-14` · checked 2026-12-17 · https://alt.xyz/itm/18ed38b1-3cec-40ab-ad94-ed59909468d2/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-15 at $70
+
+## 2010 Clash At the Summit - L3 Japanese 1st Edition Bottom Half Groudon Legend/Kyogre #71
+`groudon-legend-kyogre-japanese-clash-at-summit-l3-1st-edition-71` · checked 2026-12-17 · https://alt.xyz/itm/237f4e70-039f-4f2b-a601-608c3c4e8706/sold
+
+- **PSA 9**: 2 sales, newest 2026-12-07 at $306
+- **PSA 8**: 3 sales, newest 2026-11-28 at $203
+
+## 2010 Clash At the Summit - L3 Japanese 1st Edition Bottom Half Rayquaza & Deoxys Legend #75
+`rayquaza-deoxys-legend-japanese-clash-at-summit-l3-1st-edition-75` · checked 2026-12-17 · https://alt.xyz/itm/a7b70475-a5a9-4dbb-9975-1da63fb577b6/sold
+
+- **PSA 10**: 2 sales, newest 2026-09-21 at $6,000
+- **PSA 9**: 1 sale, newest 2026-10-08 at $700
+- **PSA 8**: 1 sale, newest 2026-10-09 at $389
+- **PSA 7**: 1 sale, newest 2026-10-31 at $168
+- **CGC 9**: 1 sale, newest 2026-12-01 at $255
+- **CGC 7.5**: 1 sale, newest 2026-10-20 at $444
+
+## 2010 Clash At the Summit - L3 Japanese 1st Edition Rev. Holo Marowak #47
+`marowak-japanese-clash-at-summit-l3-1st-edition-holo-47` · checked 2026-12-17 · https://alt.xyz/itm/d0777011-ef87-475a-be4a-c8faac34980e/sold
+
+- **PSA 10**: 1 sale, newest 2026-09-24 at $96
+- **PSA 9**: 1 sale, newest 2026-09-23 at $101
+
+## 2010 Clash At the Summit - L3 Japanese Holo 1st Edition Celebi #37
+`celebi-japanese-clash-at-summit-l3-1st-edition-holo-37` · checked 2026-12-17 · https://alt.xyz/itm/a08e971f-c58d-491d-8b08-997256e97069/sold
+
+- **PSA 10**: 2 sales, newest 2026-09-30 at $1,101
+- **CGC 10**: 1 sale, newest 2026-10-16 at $194
+
+## 2010 Clash At the Summit - L3 Japanese Holo 1st Edition Porygon Z #67
+`porygon-z-japanese-clash-at-summit-l3-1st-edition-holo-67` · checked 2026-12-17 · https://alt.xyz/itm/e0a96978-ec2d-48ce-af26-d50aaf0028a3/sold
+
+- **PSA 10**: 4 sales, newest 2026-11-14 at $203
+- **PSA 9**: 1 sale, newest 2026-09-23 at $100
+
+## 2010 Clash At the Summit Japanese 1st Edition Reverse Holo Wailmer #22
+`wailmer-japanese-clash-at-summit-1st-edition-reverse-holo-22` · checked 2026-12-17 · https://alt.xyz/itm/9643a612-987b-48be-9c31-95ed0925625d/sold
+
+- **PSA 10**: 3 sales, newest 2026-12-01 at $140
+
+## 2010 Heartgold & Soulsilver English Cosmos Holo Mind Flood Theme Deck Feraligatr #20
+`feraligatr-cosmos-holo-20` · checked 2026-12-17 · https://alt.xyz/itm/8a91dec8-0b68-4211-8663-3637722288d2/sold
+
+- **PSA 9**: 1 sale, newest 2026-10-05 at $1,250
+- **PSA 7**: 1 sale, newest 2026-10-12 at $100
+- **PSA 6**: 2 sales, newest 2026-10-13 at $100
+- **CGC 8.5**: 4 sales, newest 2026-10-14 at $68
+
+## 2010 Heartgold & Soulsilver English Holo Azumarill #2
+`azumarill-holo-2` · checked 2026-12-17 · https://alt.xyz/itm/275910ef-a7ef-46ab-9dc5-c686e112620b/sold
+
+- **PSA 8**: 2 sales, newest 2026-10-12 at $169
+
+## 2010 Heartgold & Soulsilver English Holo Ninetales #7
+`ninetales-holo-7` · checked 2026-12-17 · https://alt.xyz/itm/0e8f19a5-1f48-4c04-a720-d1f551b257db/sold
+
+- **PSA 9**: 2 sales, newest 2026-11-20 at $1,000
+- **PSA 8**: 2 sales, newest 2026-10-05 at $200
+- **CGC 9**: 1 sale, newest 2026-10-18 at $299
+- **CGC 8.5**: 1 sale, newest 2026-09-30 at $75
+
+## 2010 Heartgold & Soulsilver English Reverse Holo Pikachu #78
+`pikachu-reverse-holo-78` · checked 2026-12-17 · https://alt.xyz/itm/3295df74-2550-4e47-8ee2-052a34d078b0/sold
+
+- **CGC 8.5**: 1 sale, newest 2026-12-01 at $75
+- **CGC 8**: 2 sales, newest 2026-12-07 at $125
+- **CGC 7.5**: 1 sale, newest 2026-12-04 at $50
+
+## 2010 Legend Promos Japanese Holo Clash At the Summit - Winner Indigo Plateau #70
+`indigo-plateau-japanese-legend-promo-holo-70` · checked 2026-12-17 · https://alt.xyz/itm/554765b4-ca75-4335-81a4-17fa5d689325/sold
+
+- **PSA 10**: 7 sales, newest 2026-11-26 at $3,161
+- **PSA 9**: 4 sales, newest 2026-09-26 at $1,800
+
 ## 2010 Naruto CCG Promo #PR061 Naruto Uzumaki Gen Con Indy Exclusive
 `naruto-ccg-promo-pr061-gen-con-indy` · checked 2026-12-07 · eBay, Alt
 
@@ -65700,6 +65850,463 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - BGS 9.5: *none found*
 - BGS 9: *none found*
 - **Raw**: 5 sales, newest 2026-10-25 at $1,525
+
+## 2010 Pikachu World Collection - Italian (Non Jp Back) Holo Pikachu
+`pikachu-world-collection-italian-holo` · checked 2026-12-17 · https://alt.xyz/itm/8eafb2fb-e3dc-4dd6-b77a-d6e78b62a6a5/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-13 at $429
+- **PSA 9**: 15 sales, newest 2026-12-15 at $234
+- **PSA 8**: 3 sales, newest 2026-11-15 at $98
+- **PSA 2**: 1 sale, newest 2026-12-06 at $51
+- **BGS 10**: 2 sales, newest 2026-10-25 at $545
+
+## 2010 Play! Pokémon Promos English Silver (Autumn) 2010-2011 Victory Medal
+`victory-medal-play-promo` · checked 2026-12-17 · https://alt.xyz/itm/6039e279-b5a5-4ec9-9b72-8fab5f192613/sold, https://alt.xyz/itm/bb0a21fa-89c3-49e5-874d-5b03a8396406/sold
+
+- **PSA 9**: 1 sale, newest 2026-10-04 at $1,000
+- **CGC 10**: 5 sales, newest 2026-12-11 at $443
+- **CGC 9.5**: 1 sale, newest 2026-11-26 at $225
+- **CGC 9**: 1 sale, newest 2026-11-16 at $331
+- **CGC 7**: 1 sale, newest 2026-11-10 at $475
+
+## 2010 Pokemoin Clash At the Summit Japanese 1st Edition Elekid #28
+`elekid-japanese-pokemoin-clash-at-summit-1st-edition-28` · checked 2026-12-17 · https://alt.xyz/itm/5e1339be-28ab-4ff5-9402-5f44305c0878/sold
+
+- **PSA 10**: 3 sales, newest 2026-12-05 at $87
+
+## 2010 Pokémon Black and White Collection Japanese 1st Edition Secret Holo Pikachu #56
+`pikachu-japanese-collection-1st-edition-holo-56` · checked 2026-12-17 · https://alt.xyz/itm/9a0807ab-b11c-4133-ac2a-bf1197f0f0d0/sold
+
+- **PSA 10**: 6 sales, newest 2026-12-10 at $3,120
+- **PSA 9**: 4 sales, newest 2026-12-01 at $470
+- **PSA 8**: 1 sale, newest 2026-11-24 at $446
+- **PSA 7**: 1 sale, newest 2026-12-06 at $153
+- **PSA 5**: 1 sale, newest 2026-10-26 at $150
+- **PSA 1**: 1 sale, newest 2026-10-25 at $100
+
+## 2010 Pokémon Black and White Collection Japanese Foil Pikachu #56
+`pikachu-japanese-collection-56` · checked 2026-12-17 · https://alt.xyz/itm/6852f369-c93f-47d3-a9f4-29e9b41f05ac/sold, https://alt.xyz/itm/0fc40220-08a6-492e-aa2f-e1e8657f67e2/sold
+
+- **PSA 10**: 2 sales, newest 2026-12-10 at $2,521
+- **PSA 9**: 1 sale, newest 2026-12-15 at $416
+- **PSA 8**: 1 sale, newest 2026-12-04 at $385
+- **PSA 7**: 1 sale, newest 2026-10-13 at $147
+- **PSA 6**: 1 sale, newest 2026-11-29 at $107
+- **PSA 3**: 1 sale, newest 2026-10-11 at $86
+- **PSA 1**: 1 sale, newest 2026-10-28 at $150
+- **CGC 3**: 1 sale, newest 2026-11-01 at $144
+- **CGC 5.5**: 1 sale, newest 2026-12-05 at $58
+
+## 2010 Pokémon Black and White Japanese Black Collection Reshiram #55
+`reshiram-japanese-55` · checked 2026-12-17 · https://alt.xyz/itm/833c46c9-d340-495e-94d2-1075ea797b21/sold
+
+- **PSA 10**: 5 sales, newest 2026-10-28 at $1,581
+- **PSA 9**: 3 sales, newest 2026-11-10 at $275
+- **PSA 6**: 1 sale, newest 2026-11-06 at $75
+- **PSA 4**: 1 sale, newest 2026-11-05 at $55
+
+## 2010 Pokémon Black and White Japanese Promo Dragon Blast Dragon Blade Booster Box Purchase Ninetales #123BWP
+`ninetales-japanese-dragon-blast-dragon-blade-booster-box-purchase-promo-123` · checked 2026-12-17 · https://alt.xyz/itm/7236fd48-14ce-4524-969a-91716016bfe5/sold
+
+- **PSA 10**: 1 sale, newest 2026-09-20 at $630
+- **PSA 9**: 2 sales, newest 2026-11-06 at $190
+
+## 2010 Pokémon Black and White Japanese Promos Corocoro Haxorus #121BWP
+`haxorus-japanese-promo-121` · checked 2026-12-17 · https://alt.xyz/itm/e362fc19-83d1-4dfb-aa2d-5e915188299b/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-01 at $21,600
+- **PSA 9**: 1 sale, newest 2026-10-09 at $225
+
+## 2010 Pokémon Black and White Japanese Promos Eevee #213BWP
+`eevee-japanese-promo-213` · checked 2026-12-17 · https://alt.xyz/itm/da89ecdc-a487-4bf2-b2fd-dfdeed6c57a4/sold
+
+- **PSA 10**: 3 sales, newest 2026-11-01 at $334
+- **PSA 9**: 5 sales, newest 2026-11-12 at $116
+
+## 2010 Pokémon Black and White Japanese Promos Purrloin #149BWP
+`purrloin-japanese-promo-149` · checked 2026-12-17 · https://alt.xyz/itm/673da3e7-14d8-42c9-9939-118a851c0445/sold
+
+- **PSA 10**: 1 sale, newest 2026-12-01 at $250
+- **PSA 9**: 2 sales, newest 2026-10-08 at $82
+
+## 2010 Pokémon Black and White Japanese White Collection Holo Zekrom #20
+`zekrom-japanese-holo-20` · checked 2026-12-17 · https://alt.xyz/itm/0c032414-7599-4540-82a7-85cef26f19f6/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-25 at $384
+- **PSA 9**: 2 sales, newest 2026-10-01 at $70
+- **CGC 10**: 2 sales, newest 2026-10-15 at $204
+
+## 2010 Pokémon Black and White Japanese White Collection Zekrom #55
+`zekrom-japanese-55` · checked 2026-12-17 · https://alt.xyz/itm/31a7a2a1-c69a-4786-beab-d57092da4a01/sold
+
+- **PSA 10**: 4 sales, newest 2026-11-20 at $1,600
+- **PSA 9**: 2 sales, newest 2026-11-10 at $209
+- **PSA 8**: 2 sales, newest 2026-11-15 at $188
+- **PSA 7**: 1 sale, newest 2026-11-01 at $150
+- **PSA 6**: 1 sale, newest 2026-10-19 at $199
+
+## 2010 Pokémon Black and White Promo Japanese Flareon #183BWP
+`flareon-japanese-promo-183` · checked 2026-12-17 · https://alt.xyz/itm/9728358b-e290-4767-bb16-1e4d01541520/sold
+
+- **PSA 10**: 4 sales, newest 2026-12-13 at $675
+- **PSA 9**: 5 sales, newest 2026-11-05 at $145
+
+## 2010 Pokémon Black and White Promo Japanese Gym Challenge Pack Psyduck #167BWP
+`psyduck-japanese-promo-167` · checked 2026-12-17 · https://alt.xyz/itm/b46677d1-dafa-4641-a796-9b5de8414673/sold
+
+- **PSA 10**: 8 sales, newest 2026-12-16 at $890
+- **PSA 9**: 3 sales, newest 2026-11-17 at $275
+- **PSA 8**: 2 sales, newest 2026-09-20 at $99
+- **CGC 8**: 1 sale, newest 2026-11-12 at $143
+
+## 2010 Pokémon Black and White Promo Japanese Spring Battle Carnival Kyurem #150BWP
+`kyurem-japanese-promo-150` · checked 2026-12-17 · https://alt.xyz/itm/445da494-c390-4d06-985f-15210a12584e/sold
+
+- **PSA 9**: 1 sale, newest 2026-11-12 at $242
+- **CGC 9.5**: 1 sale, newest 2026-10-25 at $118
+
+## 2010 Pokémon Black and White Promo Japanese White Collection 15th Anniversary Zekrom #055
+`zekrom-japanese-promo-55` · checked 2026-12-17 · https://alt.xyz/itm/21df4355-f6d7-462a-bc7d-6b7dfa5cc1c7/sold
+
+- **PSA 10**: 3 sales, newest 2026-12-10 at $10,801
+- **PSA 9**: 1 sale, newest 2026-09-27 at $5,040
+
+## 2010 Pokémon Black and White Promo Mewtwo Vs Genesect Deck Kit Purchase Japanese Shaymin #233BWP
+`shaymin-japanese-mewtwo-vs-genesect-deck-kit-purchase-promo-233` · checked 2026-12-17 · https://alt.xyz/itm/23bc5af4-819a-4789-8bb4-282765d9d5d1/sold
+
+- **PSA 10**: 4 sales, newest 2026-12-12 at $360
+
+## 2010 Pokémon Black Collection 1st Edition Japanese Emboar #10
+`emboar-japanese-collection-1st-edition-10` · checked 2026-12-17 · https://alt.xyz/itm/fc08faed-e5fc-49e4-ae94-dc1005984b61/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-04 at $234
+- **CGC 10**: 1 sale, newest 2026-12-10 at $125
+
+## 2010 Pokémon Black Collection 1st Edition Japanese Tornadus #54
+`tornadus-japanese-collection-1st-edition-54` · checked 2026-12-17 · https://alt.xyz/itm/90088f0e-27e7-4d4f-befc-292299ebe7b5/sold
+
+- **PSA 10**: 3 sales, newest 2026-12-02 at $500
+- **PSA 9**: 1 sale, newest 2026-09-20 at $51
+
+## 2010 Pokémon Black Collection Unlimited Japanese Tornadus #54
+`tornadus-japanese-collection-54` · checked 2026-12-17 · https://alt.xyz/itm/60726019-334c-4562-900e-0c5eb57f8b28/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-28 at $800
+- **PSA 9**: 1 sale, newest 2026-10-08 at $100
+- **CGC 10**: 1 sale, newest 2026-12-13 at $210
+
+## 2010 Pokémon Black Star Promo Heartgold and Soulsilver Holo Triumphant Three Pack Blisters Porygon2 #HGSS23
+`porygon2-star-promo-holo-hgss23` · checked 2026-12-17 · https://alt.xyz/itm/6917bff8-59b5-4e56-a39d-2467bb57d259/sold
+
+- **PSA 9**: 11 sales, newest 2026-11-30 at $200
+- **PSA 8**: 10 sales, newest 2026-12-03 at $96
+- **CGC 10**: 1 sale, newest 2026-10-05 at $500
+- **CGC 9.5**: 1 sale, newest 2026-10-15 at $79
+
+## 2010 Pokémon Black Star Promos Heartgold and Soulsilver Holo Fall Collector's Tins Entei #HGSS20
+`entei-star-promo-holo-hgss20` · checked 2026-12-17 · https://alt.xyz/itm/f70b301f-8bbe-473b-98b1-24274be51eac/sold
+
+- **PSA 9**: 7 sales, newest 2026-11-19 at $3,240
+- **PSA 8**: 10 sales, newest 2026-12-16 at $288
+- **PSA 7**: 2 sales, newest 2026-10-16 at $499
+- **PSA 6**: 7 sales, newest 2026-10-30 at $350
+- **PSA 5**: 1 sale, newest 2026-10-05 at $100
+- **PSA 3**: 1 sale, newest 2026-10-25 at $63
+- **PSA 1**: 4 sales, newest 2026-10-29 at $100
+- **CGC 8.5**: 1 sale, newest 2026-09-22 at $189
+- **CGC 8**: 3 sales, newest 2026-12-08 at $136
+- **CGC 7**: 1 sale, newest 2026-10-19 at $120
+- **BGS 8.5**: 2 sales, newest 2026-11-13 at $500
+
+## 2010 Pokémon Bw Beginning Set Oshawott Half Deck Japanese Oshawott #011
+`oshawott-japanese-beginning-set-half-deck-11` · checked 2026-12-17 · https://alt.xyz/itm/9df344f7-fa20-4f6a-930a-b817deaa8833/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-18 at $1,595
+- **PSA 9**: 1 sale, newest 2026-10-18 at $100
+
+## 2010 Pokémon Bw Beginning Set Oshawott Half Deck Japanese Samurott #013
+`samurott-japanese-beginning-set-oshawott-half-deck-13` · checked 2026-12-17 · https://alt.xyz/itm/a634b2e3-b2ae-45e4-b9e2-786be4457df5/sold
+
+- **PSA 9**: 2 sales, newest 2026-10-21 at $56
+
+## 2010 Pokémon Card Game Legend Lost Link Enhanced Expansion Pack Japanese Absol #027
+`absol-japanese-card-game-legend-lost-link-enhanced-expansion-pack-27` · checked 2026-12-17 · https://alt.xyz/itm/68cfa987-74f3-45dd-b104-34bfbef7e94a/sold
+
+- **PSA 10**: 4 sales, newest 2026-12-13 at $3,000
+- **PSA 9**: 3 sales, newest 2026-11-14 at $355
+- **PSA 8**: 1 sale, newest 2026-10-16 at $290
+- **CGC 10**: 1 sale, newest 2026-09-21 at $1,500
+
+## 2010 Pokémon Card Game Legend Lost Link Enhanced Expansion Pack Japanese Altaria #033
+`altaria-japanese-card-game-legend-lost-link-enhanced-expansion-pack-33` · checked 2026-12-17 · https://alt.xyz/itm/2b959e27-301f-4cf4-b20f-0800428041d8/sold
+
+- **PSA 10**: 4 sales, newest 2026-11-01 at $763
+- **PSA 9**: 1 sale, newest 2026-10-31 at $65
+- **BGS 9**: 1 sale, newest 2026-10-03 at $69
+
+## 2010 Pokémon Card Game Legend Lost Link Enhanced Expansion Pack Japanese Dragonair #030
+`dragonair-japanese-card-game-legend-lost-link-enhanced-expansion-pack-30` · checked 2026-12-17 · https://alt.xyz/itm/96017407-a597-46b6-bf34-ee53bfcd6849/sold
+
+- **PSA 10**: 6 sales, newest 2026-12-03 at $125
+
+## 2010 Pokémon Card Game Legend Lost Link Enhanced Expansion Pack Japanese Dragonite #031
+`dragonite-japanese-card-game-legend-lost-link-enhanced-expansion-pack-31` · checked 2026-12-17 · https://alt.xyz/itm/7125170f-af1f-44ec-a3c9-d36d0ac00fb6/sold
+
+- **PSA 10**: 7 sales, newest 2026-11-06 at $612
+- **PSA 9**: 1 sale, newest 2026-09-21 at $68
+- **PSA 8**: 1 sale, newest 2026-10-31 at $67
+- **BGS 9**: 1 sale, newest 2026-10-03 at $90
+
+## 2010 Pokémon Card Game Legend Lost Link Enhanced Expansion Pack Japanese Gastly #013
+`gastly-japanese-card-game-legend-lost-link-enhanced-expansion-pack-13` · checked 2026-12-17 · https://alt.xyz/itm/4b610743-375d-4304-bb2f-ba9c1f1ce16b/sold
+
+- **PSA 10**: 3 sales, newest 2026-11-08 at $158
+- **PSA 9**: 1 sale, newest 2026-10-19 at $80
+- **CGC 10**: 1 sale, newest 2026-10-30 at $75
+
+## 2010 Pokémon Card Game Legend Lost Link Enhanced Expansion Pack Japanese Holo Lucario #026
+`lucario-japanese-card-game-legend-lost-link-enhanced-expansion-pack-holo-26` · checked 2026-12-17 · https://alt.xyz/itm/56fa5435-2e16-4118-af7b-3959e70ece90/sold
+
+- **PSA 10**: 5 sales, newest 2026-12-13 at $549
+- **PSA 9**: 6 sales, newest 2026-12-14 at $80
+- **BGS 9.5**: 1 sale, newest 2026-10-03 at $271
+
+## 2010 Pokémon Card Game Legend Lost Link Enhanced Expansion Pack Japanese Mime Jr. #016
+`mime-jr-japanese-card-game-legend-lost-link-enhanced-expansion-pack-16` · checked 2026-12-17 · https://alt.xyz/itm/26f8f731-2037-4f5f-92cc-142882f4287e/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-01 at $150
+- **PSA 9**: 1 sale, newest 2026-12-11 at $100
+
+## 2010 Pokémon Card Game Legend Lost Link Enhanced Expansion Pack Japanese Seeker #039
+`seeker-japanese-card-game-legend-lost-link-enhanced-expansion-pack-39` · checked 2026-12-17 · https://alt.xyz/itm/bae5916d-c69b-483b-aafd-51f6e8832259/sold
+
+- **PSA 10**: 1 sale, newest 2026-09-29 at $315
+- **PSA 9**: 2 sales, newest 2026-11-20 at $87
+- **CGC 10**: 1 sale, newest 2026-10-10 at $143
+
+## 2010 Pokémon Card Game Legend Lost Link Enhanced Expansion Pack Japanese Seviper #019
+`seviper-japanese-card-game-legend-lost-link-enhanced-expansion-pack-19` · checked 2026-12-17 · https://alt.xyz/itm/8503a7cc-7623-40ff-a6e9-516163e499e2/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-25 at $52
+
+## 2010 Pokémon Card Game Legend Lost Link Enhanced Expansion Pack Japanese Spiritomb #022
+`spiritomb-japanese-card-game-legend-lost-link-enhanced-expansion-pack-22` · checked 2026-12-17 · https://alt.xyz/itm/e760baee-060f-4bd1-a9b0-d0cd5e476d1b/sold
+
+- **PSA 10**: 4 sales, newest 2026-10-04 at $192
+
+## 2010 Pokémon Card Game Legend Lost Link Enhanced Expansion Pack Japanese Venomoth #002
+`venomoth-japanese-card-game-legend-lost-link-enhanced-expansion-pack-2` · checked 2026-12-17 · https://alt.xyz/itm/c15aea61-b47d-4ef3-bd94-2c4af83f3a06/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-27 at $360
+
+## 2010 Pokémon Card Game Legend Reviving Legends Reverse Foil 1st Edition Japanese Eevee #058
+`eevee-japanese-card-game-legend-reviving-legends-1st-edition-reverse-holo-58` · checked 2026-12-17 · https://alt.xyz/itm/12c9e514-f019-4bc0-92ff-16ec5a3d7a2b/sold
+
+- **PSA 10**: 1 sale, newest 2026-09-27 at $630
+- **PSA 9**: 1 sale, newest 2026-12-08 at $89
+
+## 2010 Pokémon Card Game Legend Reviving Legends Reverse Foil 1st Edition Japanese Flareon #009
+`flareon-japanese-card-game-legend-reviving-legends-1st-edition-reverse-holo-9` · checked 2026-12-17 · https://alt.xyz/itm/d7d5bb19-a606-4de2-a25d-a83cd2f07ab7/sold
+
+- **PSA 10**: 3 sales, newest 2026-12-05 at $1,025
+- **PSA 9**: 2 sales, newest 2026-12-16 at $73
+- **PSA 8**: 1 sale, newest 2026-11-05 at $82
+
+## 2010 Pokémon Card Game Legend Reviving Legends Reverse Foil 1st Edition Japanese Grimer #022
+`grimer-japanese-card-game-legend-reviving-legends-1st-edition-reverse-holo-22` · checked 2026-12-17 · https://alt.xyz/itm/235d5418-39e1-4e1b-b808-305f71be0088/sold
+
+- **PSA 10**: 2 sales, newest 2026-12-08 at $189
+
+## 2010 Pokémon Card Game Legend Reviving Legends Reverse Foil 1st Edition Japanese Houndour #042
+`houndour-japanese-card-game-legend-reviving-legends-1st-edition-reverse-holo-42` · checked 2026-12-17 · https://alt.xyz/itm/45504c9e-83a8-4156-846f-d8d53697c5e4/sold
+
+- **PSA 10**: 3 sales, newest 2026-10-25 at $400
+
+## 2010 Pokémon Card Game Legend Reviving Legends Reverse Foil 1st Edition Japanese Kingdra #014
+`kingdra-japanese-card-game-legend-reviving-legends-1st-edition-reverse-holo-14` · checked 2026-12-17 · https://alt.xyz/itm/cf35ff6b-51e3-40f6-9fda-e06b0f216731/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-21 at $250
+- **PSA 9**: 1 sale, newest 2026-10-03 at $53
+
+## 2010 Pokémon Card Game Legend Reviving Legends Reverse Foil 1st Edition Japanese Larvitar #033
+`larvitar-japanese-card-game-legend-reviving-legends-1st-edition-reverse-holo-33` · checked 2026-12-17 · https://alt.xyz/itm/f449853a-0083-4c63-bc27-a82bcb5797a4/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-06 at $300
+
+## 2010 Pokémon Card Game Legend Reviving Legends Reverse Foil 1st Edition Japanese Onix #030
+`onix-japanese-card-game-legend-reviving-legends-1st-edition-reverse-holo-30` · checked 2026-12-17 · https://alt.xyz/itm/101c3626-5d2d-4255-a9fc-e78b2c202f7a/sold
+
+- **PSA 10**: 3 sales, newest 2026-12-01 at $131
+- **CGC 10**: 1 sale, newest 2026-10-20 at $115
+
+## 2010 Pokémon Card Game Legend Reviving Legends Reverse Foil 1st Edition Japanese Sableye #045
+`sableye-japanese-card-game-legend-reviving-legends-1st-edition-reverse-holo-45` · checked 2026-12-17 · https://alt.xyz/itm/0bad50f2-4f1f-4e5a-8b89-3f9f941016f5/sold
+
+- **PSA 10**: 1 sale, newest 2026-11-28 at $500
+- **CGC 9.5**: 1 sale, newest 2026-11-01 at $70
+
+## 2010 Pokémon Card Game Legend Reviving Legends Reverse Foil 1st Edition Japanese Togepi #059
+`togepi-japanese-card-game-legend-reviving-legends-1st-edition-reverse-holo-59` · checked 2026-12-17 · https://alt.xyz/itm/9dbbcb5c-8613-4777-9ca0-6640bfbb3d22/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-15 at $400
+- **CGC 10**: 2 sales, newest 2026-11-27 at $133
+
+## 2010 Pokémon Card Game Legend Reviving Legends Reverse Foil 1st Edition Japanese Togetic #060
+`togetic-japanese-card-game-legend-reviving-legends-1st-edition-reverse-holo-60` · checked 2026-12-17 · https://alt.xyz/itm/3d4ba1ff-6b59-47f9-b3a0-91fcfff229ff/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-16 at $226
+
+## 2010 Pokémon Card Game Pikachu World Set Japanese Pikachu/(German) #NNO
+`pikachu-german-japanese-card-game-world-set` · checked 2026-12-17 · https://alt.xyz/itm/17b8863f-5d67-4861-9ea8-9c610d7775d0/sold
+
+- **BGS 9.5**: 1 sale, newest 2026-10-18 at $300
+- **BGS 7.5**: 1 sale, newest 2026-10-07 at $115
+
+## 2010 Pokémon Clash At the Summit Japanese 1st Edition Celebi #037
+`celebi-japanese-clash-at-summit-1st-edition-37` · checked 2026-12-17 · https://alt.xyz/itm/b003ea3c-7365-45b1-8647-c37b74943eaa/sold
+
+- **PSA 10**: 12 sales, newest 2026-12-16 at $406
+- **PSA 9**: 5 sales, newest 2026-11-20 at $155
+
+## 2010 Pokémon Clash At the Summit Japanese 1st Edition Cubone #46
+`cubone-japanese-clash-at-summit-1st-edition-46` · checked 2026-12-17 · https://alt.xyz/itm/e006d42f-8c10-4fd8-bc65-496ff5e7c643/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-07 at $218
+
+## 2010 Pokémon Clash At the Summit Japanese 1st Edition Dialga Legend/Palkia #73
+`dialga-legend-palkia-japanese-clash-at-summit-1st-edition-73` · checked 2026-12-17 · https://alt.xyz/itm/801b58d0-88b8-4257-b31e-5a7239edfc27/sold
+
+- **PSA 10**: 2 sales, newest 2026-12-16 at $630
+- **PSA 9**: 2 sales, newest 2026-11-22 at $186
+- **PSA 8**: 3 sales, newest 2026-11-19 at $146
+- **PSA 5**: 1 sale, newest 2026-09-21 at $70
+- **CGC 10**: 1 sale, newest 2026-11-26 at $301
+
+## 2010 Pokémon Clash At the Summit Japanese 1st Edition Holo Deoxys/Rayquaza Legend #74
+`deoxys-rayquaza-legend-japanese-clash-at-summit-1st-edition-holo-74` · checked 2026-12-17 · https://alt.xyz/itm/91168752-247a-4674-9865-395287d93073/sold
+
+- **PSA 10**: 6 sales, newest 2026-12-11 at $1,725
+- **PSA 7**: 1 sale, newest 2026-11-06 at $575
+- **PSA 5**: 1 sale, newest 2026-11-29 at $153
+- **CGC 9**: 1 sale, newest 2026-12-01 at $310
+
+## 2010 Pokémon Clash At the Summit Japanese 1st Edition Holo Deoxys/Rayquaza Legend #75
+`deoxys-rayquaza-legend-japanese-clash-at-summit-1st-edition-holo-75` · checked 2026-12-17 · https://alt.xyz/itm/16307518-6b91-406e-9879-46bfc6dec6ed/sold
+
+- **PSA 10**: 5 sales, newest 2026-12-16 at $1,426
+- **PSA 9**: 5 sales, newest 2026-11-15 at $380
+
+## 2010 Pokémon Clash At the Summit Japanese 1st Edition Nidoking #41
+`nidoking-japanese-clash-at-summit-1st-edition-41` · checked 2026-12-17 · https://alt.xyz/itm/d20241d6-2b3c-497b-93ea-5854c31e70b5/sold
+
+- **PSA 10**: 5 sales, newest 2026-12-11 at $186
+- **PSA 9**: 2 sales, newest 2026-11-13 at $69
+- **PSA 8**: 1 sale, newest 2026-12-16 at $57
+- **CGC 10**: 1 sale, newest 2026-11-03 at $95
+
+## 2010 Pokémon Clash At the Summit Japanese 1st Edition Pidgeot #060
+`pidgeot-japanese-clash-at-summit-1st-edition-60` · checked 2026-12-17 · https://alt.xyz/itm/a6645bae-f2f4-40ea-8d0d-f8090ff7dec2/sold
+
+- **PSA 10**: 3 sales, newest 2026-12-03 at $239
+
+## 2010 Pokémon Clash At the Summit Japanese 1st Edition Reverse Foil Psyduck #15
+`psyduck-japanese-clash-at-summit-1st-edition-reverse-holo-15` · checked 2026-12-17 · https://alt.xyz/itm/b8f1e7f8-4bd5-423a-9d1c-63409c427192/sold
+
+- **PSA 10**: 3 sales, newest 2026-11-29 at $1,125
+- **PSA 9**: 2 sales, newest 2026-11-12 at $232
+- **PSA 7**: 1 sale, newest 2026-11-08 at $167
+
+## 2010 Pokémon Clash At the Summit Japanese 1st Edition Reverse Holo Celebi #7
+`celebi-japanese-clash-at-summit-1st-edition-reverse-holo-7` · checked 2026-12-17 · https://alt.xyz/itm/c0442f2c-0b4f-42d5-93ed-5bae8aa747a1/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-06 at $1,900
+- **PSA 9**: 11 sales, newest 2026-12-10 at $253
+- **PSA 8**: 1 sale, newest 2026-11-04 at $171
+- **PSA 5**: 1 sale, newest 2026-10-01 at $70
+- **PSA 2**: 1 sale, newest 2026-09-19 at $55
+- **CGC 10**: 2 sales, newest 2026-11-24 at $540
+- **CGC 7**: 1 sale, newest 2026-12-06 at $56
+
+## 2010 Pokémon Clash At the Summit Japanese 1st Edition Sharpedo #51
+`sharpedo-japanese-clash-at-summit-1st-edition-51` · checked 2026-12-17 · https://alt.xyz/itm/7c63e341-d286-40ba-91a0-95fbf0bcea94/sold
+
+- **PSA 10**: 3 sales, newest 2026-09-27 at $168
+- **PSA 9**: 1 sale, newest 2026-11-29 at $111
+
+## 2010 Pokémon Clash At the Summit Japanese 1st Edition Twins #78
+`twins-japanese-clash-at-summit-1st-edition-78` · checked 2026-12-17 · https://alt.xyz/itm/7a4c0608-307a-43c3-9175-635617eae21b/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-05 at $372
+
+## 2010 Pokémon Clash At the Summit Japanese 1st Edition Yanmega #6
+`yanmega-japanese-clash-at-summit-1st-edition-6` · checked 2026-12-17 · https://alt.xyz/itm/764ec952-e09f-4ae6-a0e1-08d94581fa6d/sold
+
+- **PSA 10**: 4 sales, newest 2026-12-16 at $600
+- **PSA 8**: 1 sale, newest 2026-09-19 at $59
+
+## 2010 Pokémon Clash At the Summit Japanese Holo 1st Edition Electrode #27
+`electrode-japanese-clash-at-summit-1st-edition-holo-27` · checked 2026-12-17 · https://alt.xyz/itm/7d5aa712-267c-4dae-ada9-acdeb5ce23ea/sold
+
+- **PSA 10**: 12 sales, newest 2026-12-09 at $762
+- **PSA 9**: 5 sales, newest 2026-10-30 at $123
+- **CGC 10**: 2 sales, newest 2026-10-14 at $250
+- **CGC 9**: 1 sale, newest 2026-11-15 at $102
+
+## 2010 Pokémon Clash At the Summit Japanese Holo 1st Edition Machamp #45
+`machamp-japanese-clash-at-summit-1st-edition-holo-45` · checked 2026-12-17 · https://alt.xyz/itm/54b93b55-e4b8-451c-b4ca-5a9018d4480e/sold
+
+- **PSA 10**: 9 sales, newest 2026-11-22 at $750
+- **PSA 9**: 1 sale, newest 2026-09-25 at $180
+- **PSA 8**: 1 sale, newest 2026-12-05 at $100
+
+## 2010 Pokémon Clash At the Summit Japanese Holo Dialga Legend/Palkia #73
+`dialga-legend-palkia-japanese-clash-at-summit-holo-73` · checked 2026-12-17 · https://alt.xyz/itm/40db11e5-8686-45c3-be72-b433fca53897/sold
+
+- **PSA 9**: 2 sales, newest 2026-12-10 at $211
+
+## 2010 Pokémon Clash At the Summit Unlimited Japanese Deoxys/Rayquaza Legend #74
+`deoxys-rayquaza-legend-japanese-clash-at-summit-74` · checked 2026-12-17 · https://alt.xyz/itm/873d2e1f-52b7-4688-86c2-a724f9feca2d/sold
+
+- **PSA 10**: 5 sales, newest 2026-12-08 at $5,500
+
+## 2010 Pokémon Design Contest Promo Japanese Chosen Entry Prize Illusion's Zoroark
+`illusions-zoroark-japanese-design-contest-promo` · checked 2026-12-17 · https://alt.xyz/itm/d97b0958-8472-46da-a3f5-e294c7a2d239/sold, https://alt.xyz/itm/6856ff81-b5a0-4cc9-90af-70b5ca5b739b/sold, https://alt.xyz/itm/93ba0e78-551b-4907-8173-bc1534b14aff/sold
+
+- **PSA 10**: 4 sales, newest 2026-12-03 at $375,000
+- **PSA 9**: 2 sales, newest 2026-10-18 at $9,900
+- **PSA 8**: 1 sale, newest 2026-11-08 at $6,000
+- **PSA 7**: 1 sale, newest 2026-10-04 at $4,320
+- **PSA 6**: 1 sale, newest 2026-12-02 at $5,250
+
+## 2010 Pokémon Diamond and Pearl Secret Wonders Crosshatch Pokémon League Roseanne's Research #125
+`roseannes-research-secret-wonders-125` · checked 2026-12-17 · https://alt.xyz/itm/d6458f50-f20d-417e-b3a2-e875345afc67/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-31 at $700
+- **PSA 9**: 1 sale, newest 2026-10-07 at $103
+- **CGC 10**: 1 sale, newest 2026-10-30 at $51
+
+## 2010 Pokémon Heart Gold and Soul Silver Prerelease Staff Holo Pichu #28
+`pichu-heart-gold-soul-silver-staff-prerelease-holo-28` · checked 2026-12-17 · https://alt.xyz/itm/b9b3e5b8-c089-4d99-9e1e-cc3ca5f3d896/sold
+
+- **PSA 9**: 3 sales, newest 2026-11-01 at $3,120
+- **PSA 8**: 7 sales, newest 2026-12-10 at $870
+- **PSA 7**: 2 sales, newest 2026-10-19 at $1,200
+- **CGC 8.5**: 2 sales, newest 2026-10-25 at $750
+
+## 2010 Pokémon Heart Gold and Soul Silver Unleashed Holo Ursaring #89
+`ursaring-heart-gold-soul-silver-unleashed-holo-89` · checked 2026-12-17 · https://alt.xyz/itm/98d45313-8e89-4138-bac0-7fa4971fb271/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-01 at $20,100
+- **PSA 9**: 9 sales, newest 2026-12-07 at $405
+- **PSA 8**: 5 sales, newest 2026-11-04 at $385
+- **PSA 7**: 7 sales, newest 2026-11-22 at $153
+- **PSA 6**: 8 sales, newest 2026-12-12 at $132
+- **PSA 5**: 2 sales, newest 2026-11-07 at $72
+- **PSA 4**: 1 sale, newest 2026-10-12 at $50
+- **PSA 1**: 2 sales, newest 2026-12-15 at $200
+- **CGC 9**: 1 sale, newest 2026-09-28 at $300
+- **CGC 8.5**: 1 sale, newest 2026-11-08 at $160
+- **CGC 8**: 1 sale, newest 2026-09-27 at $150
 
 ## 2010 Pokémon HeartGold & SoulSilver #10 Raichu Holo
 `raichu-heartgold-soulsilver-holo-10` · checked 2026-12-12 · https://alt.xyz/itm/57ec0516-a7da-432e-93e4-1f27a96a0a57/sold
@@ -65853,6 +66460,86 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7.5**: 1 sale, newest 2026-06-21 at $630
 - **PSA 8.5**: 1 sale, newest 2026-10-08 at $1,895
 
+## 2010 Pokémon Heartgold & Soulsilver Ariados #15
+`ariados-15` · checked 2026-12-17 · https://alt.xyz/itm/826b5df9-ba9e-45c4-a8ed-3fb881da8c56/sold
+
+- **PSA 8**: 1 sale, newest 2026-11-08 at $57
+- **CGC 10**: 1 sale, newest 2026-10-28 at $120
+
+## 2010 Pokémon Heartgold & Soulsilver Clefable #3
+`clefable-3` · checked 2026-12-17 · https://alt.xyz/itm/42a1200b-5b7a-4234-9eb0-eb1b21361628/sold
+
+- **PSA 9**: 1 sale, newest 2026-10-10 at $299
+- **CGC 10**: 1 sale, newest 2026-09-22 at $250
+
+## 2010 Pokémon Heartgold & Soulsilver Cracked Ice-Stage 1 Blisters Ninetales #7
+`ninetales-cracked-ice-7` · checked 2026-12-17 · https://alt.xyz/itm/09d5d1ab-41ee-41ca-b20d-7e8e0e81f13a/sold
+
+- **PSA 8**: 1 sale, newest 2026-11-12 at $600
+- **PSA 7**: 2 sales, newest 2026-11-21 at $380
+- **PSA 5**: 2 sales, newest 2026-10-01 at $113
+- **CGC 8.5**: 1 sale, newest 2026-11-11 at $235
+- **CGC 7**: 1 sale, newest 2026-10-16 at $99
+
+## 2010 Pokémon Heartgold & Soulsilver Fisherman-Reverse Foil #92
+`fisherman-reverse-foil-reverse-holo-92` · checked 2026-12-17 · https://alt.xyz/itm/c17b4281-0cf0-4dd6-8d49-db566f9dbc24/sold
+
+- **PSA 9**: 1 sale, newest 2026-11-26 at $1,425
+- **CGC 8.5**: 1 sale, newest 2026-11-30 at $200
+
+## 2010 Pokémon Heartgold & Soulsilver Jumpluff #6
+`jumpluff-holo-6` · checked 2026-12-17 · https://alt.xyz/itm/a8292720-6688-4bd0-ac34-18ae4b0254e7/sold, https://alt.xyz/itm/12ecf190-a8ab-496a-b9a8-37747b1315bf/sold
+
+- **PSA 9**: 3 sales, newest 2026-11-15 at $345
+- **PSA 8**: 2 sales, newest 2026-10-06 at $60
+
+## 2010 Pokémon Heartgold & Soulsilver Ninetales-Reverse Foil #7
+`ninetales-reverse-foil-reverse-holo-7` · checked 2026-12-17 · https://alt.xyz/itm/a23095bd-6be5-4178-a5ea-53dfa9cf90b6/sold
+
+- **PSA 8**: 2 sales, newest 2026-11-04 at $250
+
+## 2010 Pokémon Heartgold & Soulsilver Promo Cracked Ice Holo Latias #HGSS10
+`latias-promo-cracked-ice-holo-hgss10` · checked 2026-12-17 · https://alt.xyz/itm/6f195598-4abc-4790-9200-319ef9f52e2c/sold
+
+- **PSA 8**: 1 sale, newest 2026-10-16 at $2,500
+- **PSA 7**: 2 sales, newest 2026-10-21 at $1,250
+- **PSA 5**: 3 sales, newest 2026-11-07 at $320
+- **CGC 8**: 2 sales, newest 2026-12-14 at $300
+- **CGC 5.5**: 1 sale, newest 2026-11-01 at $239
+
+## 2010 Pokémon Heartgold & Soulsilver Promo Cracked Ice Holo Latios #HGSS11
+`latios-promo-cracked-ice-holo-hgss11` · checked 2026-12-17 · https://alt.xyz/itm/445a4576-ce52-4075-ae7a-e695b7def7de/sold
+
+- **PSA 8**: 3 sales, newest 2026-11-22 at $1,350
+- **PSA 7**: 2 sales, newest 2026-10-21 at $1,500
+- **PSA 6**: 1 sale, newest 2026-11-13 at $549
+- **PSA 5**: 2 sales, newest 2026-09-29 at $100
+- **PSA 4**: 1 sale, newest 2026-12-10 at $133
+- **PSA 3**: 1 sale, newest 2026-10-27 at $300
+- **CGC 8**: 2 sales, newest 2026-12-14 at $265
+
+## 2010 Pokémon Heartgold & Soulsilver Promo Minun #HGSS17
+`minun-promo-hgss17` · checked 2026-12-17 · https://alt.xyz/itm/400d5d00-6fa3-41e7-849f-f7ff63a86aa5/sold
+
+- **PSA 9**: 1 sale, newest 2026-09-27 at $1,470
+- **PSA 8**: 1 sale, newest 2026-11-08 at $211
+- **CGC 7.5**: 1 sale, newest 2026-12-03 at $100
+
+## 2010 Pokémon Heartgold & Soulsilver Promo Plusle #HGSS16
+`plusle-promo-hgss16` · checked 2026-12-17 · https://alt.xyz/itm/c8634b7e-47d5-4413-84b7-f20b661e496d/sold
+
+- **PSA 9**: 1 sale, newest 2026-09-27 at $1,260
+- **PSA 4**: 1 sale, newest 2026-11-01 at $61
+
+## 2010 Pokémon Heartgold & Soulsilver Promo Promo Noctowl #HGSS06
+`noctowl-promo-hgss06` · checked 2026-12-17 · https://alt.xyz/itm/ee4ddf73-6146-49a3-86e1-c0d8b546eaaf/sold
+
+- **PSA 7**: 1 sale, newest 2026-12-16 at $300
+- **PSA 6**: 1 sale, newest 2026-10-19 at $109
+- **PSA 3**: 1 sale, newest 2026-10-18 at $90
+- **CGC 10**: 1 sale, newest 2026-10-18 at $499
+- **CGC 8.5**: 1 sale, newest 2026-10-25 at $52
+
 ## 2010 Pokémon HeartGold & SoulSilver Promo Suicune #HGSS21 Holo
 `suicune-hgss-promo-hgss21-holo` · checked 2026-12-07 · -
 
@@ -65861,6 +66548,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-04-26 at $250
 - **CGC 8.5**: 8 sales, newest 2026-09-21 at $100
 - **CGC 8**: 8 sales, newest 2026-11-19 at $189
+
+## 2010 Pokémon Heartgold & Soulsilver Slowking #12
+`slowking-12` · checked 2026-12-17 · https://alt.xyz/itm/4913814c-5a68-4b0d-8891-3fb8f6b73242/sold
+
+- **PSA 9**: 4 sales, newest 2026-11-24 at $950
+- **PSA 8**: 2 sales, newest 2026-11-22 at $310
+- **PSA 7**: 1 sale, newest 2026-10-04 at $105
+- **PSA 6**: 1 sale, newest 2026-10-16 at $190
+- **CGC 10**: 1 sale, newest 2026-09-20 at $1,400
+- **CGC 8.5**: 3 sales, newest 2026-11-16 at $98
 
 ## 2010 Pokémon HeartGold & SoulSilver Spanish #10 Raichu Holo
 `raichu-spanish-heartgold-soulsilver-holo-10` · checked 2026-12-08 · -
@@ -66054,6 +66751,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 2 sales, newest 2026-11-29 at $1,050
 - **SGC 6**: 1 sale, newest 2026-08-14 at $420
 
+## 2010 Pokémon Heartgold & Soulsilver Triumphant Prerelease Electivire #20
+`electivire-triumphant-prerelease-20` · checked 2026-12-17 · https://alt.xyz/itm/cf8d8b80-95a7-4216-8827-c25ab666ec0e/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-02 at $3,800
+- **PSA 9**: 4 sales, newest 2026-10-30 at $385
+- **PSA 8**: 4 sales, newest 2026-10-10 at $140
+- **PSA 6**: 1 sale, newest 2026-10-03 at $50
+- **PSA 1**: 1 sale, newest 2026-12-05 at $88
+- **PSA 8.5**: 1 sale, newest 2026-10-04 at $215
+
+## 2010 Pokémon Heartgold & Soulsilver Triumphant Promo Jumbo Cresselia Legend/Darkrai #100
+`cresselia-legend-darkrai-triumphant-promo-100` · checked 2026-12-17 · https://alt.xyz/itm/0a220f1e-6053-45fd-af28-bfe0b6e11bb0/sold
+
+- **PSA 7**: 1 sale, newest 2026-11-22 at $300
+- **PSA 6**: 1 sale, newest 2026-09-25 at $409
+- **PSA 5**: 1 sale, newest 2026-11-29 at $153
+
 ## 2010 Pokémon HeartGold & SoulSilver Triumphant Rapidash #8 Holo
 `rapidash-heartgold-soulsilver-triumphant-8-holo` · checked 2026-12-12 · https://alt.xyz/itm/4e5d1443-f40b-428f-b030-baf2f5c47e34/sold
 
@@ -66223,6 +66937,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6**: 2 sales, newest 2026-11-15 at $34
 - **CGC Authentic**: 1 sale, newest 2026-09-27 at $49
 
+## 2010 Pokémon Heartgold & Soulsilver Undaunted Metagross #18
+`metagross-undaunted-18` · checked 2026-12-17 · https://alt.xyz/itm/fa059039-d432-4d89-b468-590285b7ab0d/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-26 at $900
+- **PSA 9**: 1 sale, newest 2026-10-11 at $55
+
+## 2010 Pokémon Heartgold & Soulsilver Undaunted Prerelease Leafeon #17
+`leafeon-undaunted-prerelease-17` · checked 2026-12-17 · https://alt.xyz/itm/642581f4-f827-4f88-82a5-3127e67c1c58/sold
+
+- **PSA 9**: 2 sales, newest 2026-11-15 at $529
+- **PSA 8**: 2 sales, newest 2026-11-18 at $222
+- **PSA 7**: 1 sale, newest 2026-11-02 at $247
+- **PSA 6**: 3 sales, newest 2026-11-02 at $183
+
+## 2010 Pokémon Heartgold & Soulsilver Undaunted Prerelease-Staff Leafeon #17
+`leafeon-undaunted-staff-prerelease-17` · checked 2026-12-17 · https://alt.xyz/itm/0fa8190a-e086-4574-985a-3b39f8f09b5d/sold
+
+- **PSA 9**: 1 sale, newest 2026-10-06 at $2,800
+- **PSA 8**: 1 sale, newest 2026-11-08 at $766
+
 ## 2010 Pokémon HeartGold & SoulSilver Undaunted Umbreon #86 Holo
 `umbreon-undaunted-86-holo` · checked 2026-12-17 · https://alt.xyz/itm/d763d67e-8d2b-471e-8b6d-da6aab1d8994/sold
 
@@ -66341,6 +67075,1757 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-11-08 at $174
 - **CGC 8**: 1 sale, newest 2026-11-08 at $84
 
+## 2010 Pokémon Heartgold & Soulsilver Unleashed Cosmos Steelix #24
+`steelix-unleashed-cosmos-24` · checked 2026-12-17 · https://alt.xyz/itm/a87776f0-6837-46b7-a076-f290c197c31c/sold
+
+- **PSA 9**: 2 sales, newest 2026-12-14 at $600
+- **PSA 8**: 1 sale, newest 2026-09-23 at $300
+- **PSA 1**: 1 sale, newest 2026-10-27 at $300
+
+## 2010 Pokémon Heartgold & Soulsilver Unleashed Cracked Ice Magmortar #2
+`magmortar-unleashed-cracked-ice-2` · checked 2026-12-17 · https://alt.xyz/itm/1f937404-68a3-4a5d-a238-1df2b67059f5/sold
+
+- **PSA 8**: 2 sales, newest 2026-11-20 at $150
+- **PSA 7**: 2 sales, newest 2026-10-27 at $200
+
+## 2010 Pokémon Heartgold & Soulsilver Unleashed Cracked Ice Metagross #4
+`metagross-unleashed-cracked-ice-holo-4` · checked 2026-12-17 · https://alt.xyz/itm/2705d998-b81f-41c8-8949-0930c01ca580/sold, https://alt.xyz/itm/56fffaf7-1992-4b3e-80a0-09a24157297e/sold
+
+- **PSA 9**: 2 sales, newest 2026-10-15 at $1,200
+- **PSA 8**: 1 sale, newest 2026-12-08 at $173
+- **PSA 7**: 1 sale, newest 2026-10-24 at $300
+- **CGC 9.5**: 1 sale, newest 2026-10-06 at $79
+- **CGC 8.5**: 1 sale, newest 2026-10-12 at $65
+
+## 2010 Pokémon Heartgold & Soulsilver Unleashed Crosshatch-2010 Regional Championships Staff Poliwrath-Holo #21
+`poliwrath-holo-unleashed-staff-holo-21` · checked 2026-12-17 · https://alt.xyz/itm/c2ca3e1f-5cd5-40d9-bdbe-bac67d51d5ce/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-22 at $4,080
+- **PSA 6**: 1 sale, newest 2026-10-25 at $510
+
+## 2010 Pokémon Heartgold & Soulsilver Unleashed German Holo Despotar #88
+`despotar-unleashed-german-holo-88` · checked 2026-12-17 · https://alt.xyz/itm/3ccdc35c-0174-4d3a-be96-ebeaa3d700dc/sold
+
+- **PSA 8**: 1 sale, newest 2026-11-01 at $318
+- **CGC 8**: 1 sale, newest 2026-11-15 at $180
+
+## 2010 Pokémon Heartgold & Soulsilver Unleashed Holo Mismagius #5
+`mismagius-unleashed-holo-5` · checked 2026-12-17 · https://alt.xyz/itm/e475c2dd-6c3f-4a3a-8985-17fc2edc09b2/sold
+
+- **PSA 9**: 1 sale, newest 2026-11-13 at $250
+- **PSA 1**: 1 sale, newest 2026-11-23 at $60
+
+## 2010 Pokémon Heartgold & Soulsilver Unleashed Holo Politoed #7
+`politoed-unleashed-holo-7` · checked 2026-12-17 · https://alt.xyz/itm/a47c6e17-3bff-479d-93da-cfcf3b10a877/sold, https://alt.xyz/itm/2c09aa78-06c0-4ad3-b098-187d0587fdcf/sold, https://alt.xyz/itm/874e00e2-abfb-4350-9cb3-440cbcaa91b9/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-07 at $6,366
+- **PSA 9**: 1 sale, newest 2026-11-01 at $485
+- **PSA 8**: 2 sales, newest 2026-10-10 at $124
+- **PSA 7**: 1 sale, newest 2026-11-11 at $130
+- **CGC 10**: 2 sales, newest 2026-10-28 at $254
+- **CGC 9.5**: 1 sale, newest 2026-10-16 at $150
+- **CGC 9**: 1 sale, newest 2026-10-07 at $59
+
+## 2010 Pokémon Heartgold & Soulsilver Unleashed Manaphy #3
+`manaphy-unleashed-3` · checked 2026-12-17 · https://alt.xyz/itm/5443bdb0-abd4-43c1-862a-ec77e28d9839/sold
+
+- **PSA 8**: 1 sale, newest 2026-10-04 at $70
+- **PSA 7**: 2 sales, newest 2026-10-21 at $80
+- **CGC 9.5**: 2 sales, newest 2026-10-12 at $170
+- **CGC 9**: 1 sale, newest 2026-10-19 at $75
+
+## 2010 Pokémon Heartgold & Soulsilver Unleashed Octillery #6
+`octillery-unleashed-6` · checked 2026-12-17 · https://alt.xyz/itm/be61f1a1-0fe1-4dc7-b6dc-a5cf07d6001c/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-25 at $4,320
+- **PSA 9**: 5 sales, newest 2026-10-14 at $150
+
+## 2010 Pokémon Heartgold & Soulsilver Unleashed Sudowoodo #9
+`sudowoodo-unleashed-9` · checked 2026-12-17 · https://alt.xyz/itm/d6d1a9ee-02f2-47f2-b71f-c8934e24d315/sold
+
+- **PSA 9**: 1 sale, newest 2026-12-02 at $425
+- **CGC 9**: 1 sale, newest 2026-10-25 at $55
+- **CGC 8**: 1 sale, newest 2026-11-25 at $60
+
+## 2010 Pokémon Heartgold & Soulsilver Unleashed Torterra #10
+`torterra-unleashed-10` · checked 2026-12-17 · https://alt.xyz/itm/6b5d6892-0156-4bab-85c2-f1b83eaaeb8a/sold
+
+- **PSA 10**: 3 sales, newest 2026-10-13 at $14,200
+- **PSA 9**: 2 sales, newest 2026-10-30 at $196
+- **PSA 7**: 1 sale, newest 2026-11-28 at $109
+
+## 2010 Pokémon Heartgold and Solulsilver Reviving Legends Japanese 1st Edition Entei/Raikou Legend #63
+`entei-raikou-legend-japanese-solulsilver-reviving-legends-1st-edition-63` · checked 2026-12-17 · https://alt.xyz/itm/3fee0884-2ff1-4166-8531-ae00a9b63c88/sold
+
+- **PSA 10**: 7 sales, newest 2026-12-14 at $650
+- **PSA 9**: 12 sales, newest 2026-11-10 at $255
+- **PSA 8**: 2 sales, newest 2026-12-06 at $70
+- **PSA 7**: 3 sales, newest 2026-12-06 at $72
+- **PSA 6**: 1 sale, newest 2026-11-21 at $111
+- **BGS 8.5**: 1 sale, newest 2026-09-29 at $61
+
+## 2010 Pokémon Heartgold and Soulsilver Black Star Promo Holo Ho-Oh #HGSS01
+`ho-oh-star-promo-holo-hgss01` · checked 2026-12-17 · https://alt.xyz/itm/0e7194bb-465e-4e08-8d40-71040b19df94/sold
+
+- **PSA 9**: 4 sales, newest 2026-11-15 at $750
+- **PSA 8**: 7 sales, newest 2026-11-27 at $405
+- **PSA 7**: 3 sales, newest 2026-10-13 at $500
+- **PSA 5**: 2 sales, newest 2026-12-06 at $120
+- **PSA 2**: 1 sale, newest 2026-11-06 at $113
+- **PSA 1**: 1 sale, newest 2026-09-29 at $125
+- **CGC 9**: 1 sale, newest 2026-10-27 at $600
+- **CGC 8.5**: 1 sale, newest 2026-10-14 at $285
+- **BGS 8**: 1 sale, newest 2026-11-12 at $410
+
+## 2010 Pokémon Heartgold and Soulsilver Black Star Promo Triumphant 3 Pack Blister Holo Porygon #HGSS22
+`porygon-star-triumphant-promo-holo-hgss22` · checked 2026-12-17 · https://alt.xyz/itm/7aaa0645-bbea-4ccb-8f5b-99c5b3b94454/sold
+
+- **PSA 10**: 7 sales, newest 2026-12-13 at $6,300
+- **PSA 9**: 5 sales, newest 2026-12-03 at $138
+- **PSA 8**: 5 sales, newest 2026-12-03 at $73
+- **PSA 7**: 2 sales, newest 2026-11-22 at $73
+- **CGC 10**: 1 sale, newest 2026-10-20 at $421
+
+## 2010 Pokémon Heartgold and Soulsilver Black Star Promos German 2010 World Championships Tropical Tidal Wave #HGSS18
+`tropical-tidal-wave-star-german-promo-hgss18` · checked 2026-12-17 · https://alt.xyz/itm/f2250729-d758-4a13-9dd7-f39a93ad46d4/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-28 at $860
+- **PSA 8**: 1 sale, newest 2026-10-11 at $349
+
+## 2010 Pokémon Heartgold and Soulsilver Black Star Promos German Latias Cosmos Holo P #HGSS10CSM
+`latias-cosmos-holo-p-star-german-promo-cosmos-holo-hgss10csm` · checked 2026-12-17 · https://alt.xyz/itm/e859d95e-f276-4f82-906b-53f0250e74b7/sold
+
+- **CGC 8**: 1 sale, newest 2026-09-27 at $56
+- **BGS 9**: 1 sale, newest 2026-11-29 at $189
+
+## 2010 Pokémon Heartgold and Soulsilver Black Star Promos Holo Meganium #HGSS8
+`meganium-star-promo-holo-hgss8` · checked 2026-12-17 · https://alt.xyz/itm/5425850b-7c28-486b-bd8d-7a7f52d3ef11/sold
+
+- **PSA 10**: 1 sale, newest 2026-11-19 at $42,000
+- **PSA 8**: 1 sale, newest 2026-11-14 at $400
+- **PSA 7**: 2 sales, newest 2026-10-14 at $551
+- **PSA 6**: 5 sales, newest 2026-10-11 at $156
+- **CGC 8.5**: 3 sales, newest 2026-12-08 at $100
+- **CGC 7.5**: 1 sale, newest 2026-10-30 at $155
+
+## 2010 Pokémon Heartgold and Soulsilver Holo Ampharos #105
+`ampharos-holo-105` · checked 2026-12-17 · https://alt.xyz/itm/ccc36d5e-44a8-4d51-86f1-c2950377f6bf/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-04 at $35,400
+- **PSA 9**: 7 sales, newest 2026-11-18 at $710
+- **PSA 8**: 7 sales, newest 2026-11-29 at $410
+- **PSA 7**: 3 sales, newest 2026-11-10 at $350
+- **PSA 6**: 4 sales, newest 2026-12-12 at $118
+- **PSA 5**: 1 sale, newest 2026-10-08 at $60
+- **PSA 4**: 1 sale, newest 2026-11-10 at $58
+- **PSA 1**: 3 sales, newest 2026-12-06 at $109
+- **CGC 9**: 1 sale, newest 2026-09-23 at $299
+- **CGC 8.5**: 6 sales, newest 2026-12-07 at $201
+- **CGC 8**: 2 sales, newest 2026-11-25 at $139
+- **CGC 7**: 1 sale, newest 2026-10-16 at $175
+- **CGC 7.5**: 1 sale, newest 2026-11-16 at $123
+
+## 2010 Pokémon Heartgold and Soulsilver Holo Cracked Ice Gyarados #4
+`gyarados-cracked-ice-holo-4` · checked 2026-12-17 · https://alt.xyz/itm/94d26b91-3b55-48ff-a737-c7507c94ba40/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-08 at $38,400
+- **PSA 9**: 2 sales, newest 2026-11-17 at $1,030
+- **PSA 8**: 6 sales, newest 2026-11-15 at $950
+- **PSA 7**: 4 sales, newest 2026-12-11 at $229
+- **PSA 6**: 1 sale, newest 2026-10-11 at $140
+- **PSA 1**: 1 sale, newest 2026-10-08 at $105
+- **CGC 9**: 1 sale, newest 2026-12-06 at $156
+- **CGC 8.5**: 1 sale, newest 2026-11-07 at $250
+- **CGC 8**: 1 sale, newest 2026-10-04 at $60
+- **CGC 7**: 1 sale, newest 2026-10-25 at $86
+- **CGC 7.5**: 1 sale, newest 2026-11-17 at $199
+
+## 2010 Pokémon Heartgold and Soulsilver Holo Donphan #107
+`donphan-holo-107` · checked 2026-12-17 · https://alt.xyz/itm/94b370ff-67e5-455e-ba78-5b722448802c/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-08 at $11,000
+- **PSA 9**: 12 sales, newest 2026-11-29 at $285
+- **PSA 8**: 7 sales, newest 2026-11-15 at $162
+- **PSA 7**: 5 sales, newest 2026-11-18 at $75
+- **PSA 6**: 5 sales, newest 2026-12-04 at $76
+- **CGC 9**: 2 sales, newest 2026-10-29 at $193
+- **CGC 8.5**: 1 sale, newest 2026-11-16 at $81
+- **CGC 8**: 1 sale, newest 2026-10-05 at $199
+- **CGC 7**: 1 sale, newest 2026-12-06 at $60
+
+## 2010 Pokémon Heartgold and Soulsilver Holo Feraligatr #108
+`feraligatr-holo-108` · checked 2026-12-17 · https://alt.xyz/itm/3e291968-e757-460c-9823-528d49232608/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-22 at $78,000
+- **PSA 9**: 11 sales, newest 2026-12-09 at $745
+- **PSA 8**: 12 sales, newest 2026-12-13 at $371
+- **PSA 7**: 8 sales, newest 2026-11-25 at $450
+- **PSA 6**: 7 sales, newest 2026-11-27 at $128
+- **PSA 5**: 2 sales, newest 2026-12-09 at $175
+- **PSA 1**: 1 sale, newest 2026-09-30 at $177
+- **CGC 9.5**: 1 sale, newest 2026-10-28 at $2,500
+- **CGC 8.5**: 4 sales, newest 2026-11-16 at $203
+- **CGC 8**: 5 sales, newest 2026-11-16 at $203
+- **CGC 7**: 1 sale, newest 2026-11-29 at $98
+- **BGS 9**: 1 sale, newest 2026-10-06 at $1,300
+- **BGS 7.5**: 1 sale, newest 2026-11-15 at $108
+- **CGC 6.5**: 1 sale, newest 2026-11-22 at $53
+- **CGC 7.5**: 1 sale, newest 2026-11-16 at $183
+
+## 2010 Pokémon Heartgold and Soulsilver Holo Gyarados #123
+`gyarados-holo-123` · checked 2026-12-17 · https://alt.xyz/itm/dd5a183b-6c55-4366-addd-33e7fb089bfd/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-22 at $156,000
+- **PSA 9**: 9 sales, newest 2026-12-02 at $2,750
+- **PSA 8**: 12 sales, newest 2026-11-22 at $1,025
+- **PSA 7**: 3 sales, newest 2026-11-28 at $510
+- **PSA 6**: 9 sales, newest 2026-11-25 at $285
+- **PSA 5**: 4 sales, newest 2026-12-06 at $285
+- **PSA 4**: 1 sale, newest 2026-09-23 at $120
+- **PSA 2**: 1 sale, newest 2026-10-07 at $155
+- **PSA 1**: 1 sale, newest 2026-10-07 at $250
+- **CGC 9**: 1 sale, newest 2026-11-22 at $660
+- **CGC 8**: 1 sale, newest 2026-11-29 at $312
+- **CGC 7**: 1 sale, newest 2026-09-29 at $340
+- **BGS 9**: 1 sale, newest 2026-10-04 at $2,050
+- **PSA 8.5**: 1 sale, newest 2026-11-29 at $1,590
+
+## 2010 Pokémon Heartgold and Soulsilver Holo Gyarados #4
+`gyarados-holo-4` · checked 2026-12-17 · https://alt.xyz/itm/c923e35b-0c51-49e2-a8a0-e657c0daa9e3/sold
+
+- **PSA 9**: 2 sales, newest 2026-11-07 at $1,075
+- **PSA 8**: 6 sales, newest 2026-12-02 at $255
+- **PSA 7**: 2 sales, newest 2026-10-25 at $218
+- **PSA 6**: 1 sale, newest 2026-09-24 at $103
+- **CGC 9**: 1 sale, newest 2026-09-29 at $85
+- **CGC 8.5**: 1 sale, newest 2026-12-10 at $130
+- **CGC 7.5**: 1 sale, newest 2026-12-14 at $53
+
+## 2010 Pokémon Heartgold and Soulsilver Holo Lugia #HGSS02
+`lugia-holo-hgss02` · checked 2026-12-17 · https://alt.xyz/itm/fe22f26a-6e2c-4945-b1aa-ac0dd2b5b129/sold
+
+- **PSA 10**: 3 sales, newest 2026-10-25 at $52,460
+- **PSA 9**: 8 sales, newest 2026-12-09 at $1,734
+- **PSA 8**: 2 sales, newest 2026-10-11 at $3,150
+- **PSA 7**: 5 sales, newest 2026-11-12 at $810
+- **PSA 6**: 4 sales, newest 2026-12-13 at $510
+- **PSA 5**: 1 sale, newest 2026-11-17 at $366
+- **PSA 1**: 1 sale, newest 2026-10-22 at $213
+- **CGC 10**: 1 sale, newest 2026-12-03 at $5,400
+- **CGC 8.5**: 2 sales, newest 2026-11-03 at $1,650
+- **CGC 8**: 2 sales, newest 2026-11-29 at $709
+- **CGC 7**: 2 sales, newest 2026-11-16 at $510
+- **CGC 6.5**: 1 sale, newest 2026-11-06 at $400
+- **CGC 7.5**: 3 sales, newest 2026-11-16 at $700
+
+## 2010 Pokémon Heartgold and Soulsilver Holo Noctowl #8
+`noctowl-holo-8` · checked 2026-12-17 · https://alt.xyz/itm/f1d4d43a-cbb0-43a4-806f-cab10790493c/sold
+
+- **PSA 10**: 1 sale, newest 2026-11-29 at $185,440
+- **PSA 9**: 1 sale, newest 2026-11-11 at $1,000
+- **PSA 8**: 2 sales, newest 2026-12-01 at $400
+- **CGC 9**: 1 sale, newest 2026-10-09 at $150
+
+## 2010 Pokémon Heartgold and Soulsilver Holo Pikachu #HGSS03
+`pikachu-holo-hgss03` · checked 2026-12-17 · https://alt.xyz/itm/93bf5691-4fcb-4ebc-a0a5-40a09cab4a5b/sold
+
+- **PSA 10**: 4 sales, newest 2026-10-22 at $30,300
+- **PSA 9**: 14 sales, newest 2026-11-05 at $1,066
+- **PSA 8**: 16 sales, newest 2026-12-12 at $147
+- **PSA 7**: 16 sales, newest 2026-12-16 at $83
+- **PSA 6**: 9 sales, newest 2026-12-14 at $81
+- **PSA 5**: 6 sales, newest 2026-12-02 at $55
+- **PSA 1**: 13 sales, newest 2026-12-15 at $70
+- **CGC 10**: 1 sale, newest 2026-09-27 at $1,050
+- **CGC 9.5**: 1 sale, newest 2026-10-18 at $492
+- **CGC 9**: 5 sales, newest 2026-12-02 at $189
+- **CGC 8.5**: 5 sales, newest 2026-11-29 at $96
+- **CGC 8**: 8 sales, newest 2026-12-02 at $103
+- **BGS 9**: 2 sales, newest 2026-10-29 at $456
+- **BGS 8.5**: 1 sale, newest 2026-10-19 at $395
+- **CGC 7.5**: 3 sales, newest 2026-12-13 at $68
+
+## 2010 Pokémon Heartgold and Soulsilver Holo Shuckle #11
+`shuckle-holo-11` · checked 2026-12-17 · https://alt.xyz/itm/c2468ca0-c5f3-4e8c-85bc-9aface443043/sold
+
+- **PSA 9**: 2 sales, newest 2026-10-02 at $215
+- **PSA 8**: 2 sales, newest 2026-10-23 at $200
+- **CGC 10**: 1 sale, newest 2026-11-12 at $288
+- **CGC 9**: 1 sale, newest 2026-11-25 at $100
+
+## 2010 Pokémon Heartgold and Soulsilver Holo Typhlosion #110
+`typhlosion-holo-110` · checked 2026-12-17 · https://alt.xyz/itm/529227a5-8ecd-4681-ad06-85bcc7b8500f/sold
+
+- **PSA 10**: 2 sales, newest 2026-12-13 at $40,800
+- **PSA 9**: 12 sales, newest 2026-11-29 at $990
+- **PSA 8**: 16 sales, newest 2026-12-09 at $353
+- **PSA 7**: 15 sales, newest 2026-12-15 at $173
+- **PSA 6**: 3 sales, newest 2026-11-21 at $130
+- **PSA 5**: 2 sales, newest 2026-10-12 at $90
+- **PSA 1**: 1 sale, newest 2026-12-15 at $190
+- **CGC 9**: 1 sale, newest 2026-09-29 at $600
+- **CGC 8.5**: 1 sale, newest 2026-11-29 at $255
+- **CGC 8**: 3 sales, newest 2026-12-16 at $226
+- **CGC 7**: 1 sale, newest 2026-11-29 at $113
+- **BGS 9**: 1 sale, newest 2026-10-02 at $999
+- **BGS 8.5**: 3 sales, newest 2026-10-30 at $516
+- **CGC 4.5**: 1 sale, newest 2026-12-13 at $67
+- **CGC 6.5**: 2 sales, newest 2026-10-11 at $82
+- **CGC 7.5**: 6 sales, newest 2026-11-16 at $202
+- **SGC 6**: 1 sale, newest 2026-10-06 at $120
+
+## 2010 Pokémon Heartgold and Soulsilver Meganium #109
+`meganium-109` · checked 2026-12-17 · https://alt.xyz/itm/ae9ade95-2bd1-40b0-a545-0dcb10a6849c/sold
+
+- **PSA 9**: 6 sales, newest 2026-11-18 at $740
+- **PSA 8**: 7 sales, newest 2026-12-10 at $208
+- **PSA 7**: 11 sales, newest 2026-12-15 at $203
+- **PSA 6**: 4 sales, newest 2026-11-08 at $82
+- **PSA 5**: 2 sales, newest 2026-10-25 at $143
+- **PSA 4**: 1 sale, newest 2026-11-04 at $62
+- **PSA 1**: 1 sale, newest 2026-10-05 at $81
+- **CGC 9**: 2 sales, newest 2026-10-08 at $349
+- **CGC 8.5**: 2 sales, newest 2026-10-29 at $137
+- **CGC 8**: 3 sales, newest 2026-11-16 at $95
+- **CGC 7.5**: 1 sale, newest 2026-11-16 at $81
+- **SGC 5**: 1 sale, newest 2026-10-23 at $80
+
+## 2010 Pokémon Heartgold and Soulsilver Pikachu #78
+`pikachu-78` · checked 2026-12-17 · https://alt.xyz/itm/606ce10c-e2f0-4b4c-936d-aacc05d8960b/sold
+
+- **PSA 9**: 1 sale, newest 2026-11-07 at $200
+- **PSA 8**: 4 sales, newest 2026-11-07 at $80
+
+## 2010 Pokémon Heartgold and Soulsilver Player's Pack Raichu #10
+`raichu-10` · checked 2026-12-17 · https://alt.xyz/itm/0ea4e8d9-2be3-4aba-b854-ccc63468584d/sold
+
+- **PSA 8**: 1 sale, newest 2026-10-12 at $705
+- **PSA 7**: 2 sales, newest 2026-11-29 at $213
+- **PSA 1**: 1 sale, newest 2026-10-09 at $100
+- **CGC 9.5**: 1 sale, newest 2026-11-19 at $133
+- **CGC 8.5**: 1 sale, newest 2026-10-04 at $75
+- **CGC 8**: 1 sale, newest 2026-11-09 at $80
+
+## 2010 Pokémon Heartgold and Soulsilver Promo Cosmos Latias #HGSS10
+`latias-promo-cosmos-hgss10` · checked 2026-12-17 · https://alt.xyz/itm/3392bfe2-e4df-4303-a107-7370a13eaddf/sold
+
+- **PSA 8**: 7 sales, newest 2026-11-17 at $775
+- **PSA 7**: 6 sales, newest 2026-12-14 at $200
+- **PSA 6**: 2 sales, newest 2026-10-04 at $100
+- **PSA 2**: 1 sale, newest 2026-11-16 at $50
+- **PSA 1**: 2 sales, newest 2026-11-21 at $127
+- **CGC 9**: 1 sale, newest 2026-12-14 at $350
+- **CGC 8.5**: 1 sale, newest 2026-10-03 at $199
+- **CGC 8**: 4 sales, newest 2026-11-29 at $258
+- **CGC 7.5**: 1 sale, newest 2026-11-29 at $103
+
+## 2010 Pokémon Heartgold and Soulsilver Promo Crosshatch Holo Pokémon League '10 Delibird #39123
+`delibird-promo-holo-39123` · checked 2026-12-17 · https://alt.xyz/itm/33c34083-aaca-4745-89ed-e1dcdf051a21/sold
+
+- **PSA 10**: 6 sales, newest 2026-11-05 at $1,000
+- **PSA 9**: 1 sale, newest 2026-10-08 at $81
+- **PSA 8**: 1 sale, newest 2026-11-17 at $53
+
+## 2010 Pokémon Heartgold and Soulsilver Promo Holo Raikou #HGSS19
+`raikou-promo-holo-hgss19` · checked 2026-12-17 · https://alt.xyz/itm/6fc45a53-eb93-4948-8d1e-5bf2dcd238e4/sold
+
+- **PSA 9**: 5 sales, newest 2026-11-19 at $2,934
+- **PSA 8**: 9 sales, newest 2026-11-01 at $1,200
+- **PSA 7**: 11 sales, newest 2026-12-07 at $312
+- **PSA 6**: 6 sales, newest 2026-12-02 at $109
+- **PSA 1**: 6 sales, newest 2026-12-04 at $120
+- **CGC 9**: 1 sale, newest 2026-10-02 at $500
+- **CGC 8.5**: 3 sales, newest 2026-11-23 at $250
+- **CGC 8**: 1 sale, newest 2026-09-20 at $96
+- **CGC 7**: 5 sales, newest 2026-12-03 at $103
+- **BGS 8.5**: 1 sale, newest 2026-09-30 at $300
+- **CGC 7.5**: 1 sale, newest 2026-11-18 at $80
+- **PSA 4.5**: 1 sale, newest 2026-11-04 at $325
+- **PSA 8.5**: 1 sale, newest 2026-11-17 at $510
+
+## 2010 Pokémon Heartgold and Soulsilver Promo Holo Suicune #HGSS21
+`suicune-promo-holo-hgss21` · checked 2026-12-17 · https://alt.xyz/itm/f27787bb-f734-42d0-8594-9336ee90cbb2/sold
+
+- **PSA 9**: 5 sales, newest 2026-12-10 at $3,360
+- **PSA 8**: 9 sales, newest 2026-12-13 at $630
+- **PSA 7**: 12 sales, newest 2026-12-13 at $222
+- **PSA 6**: 5 sales, newest 2026-12-16 at $145
+- **PSA 5**: 1 sale, newest 2026-12-08 at $81
+- **PSA 1**: 5 sales, newest 2026-12-06 at $108
+- **CGC 8.5**: 1 sale, newest 2026-09-21 at $100
+- **CGC 8**: 2 sales, newest 2026-11-19 at $189
+- **CGC 7**: 1 sale, newest 2026-11-18 at $150
+- **CGC 5**: 1 sale, newest 2026-11-24 at $130
+- **CGC 6**: 1 sale, newest 2026-11-15 at $62
+- **CGC 6.5**: 2 sales, newest 2026-12-07 at $139
+- **CGC 7.5**: 2 sales, newest 2026-10-05 at $161
+
+## 2010 Pokémon Heartgold and Soulsilver Promo Typhlosion #HGSS9
+`typhlosion-promo-hgss9` · checked 2026-12-17 · https://alt.xyz/itm/f33503e7-6ad8-4fe2-82ae-6587cc68920e/sold
+
+- **PSA 9**: 2 sales, newest 2026-10-30 at $3,432
+- **PSA 8**: 5 sales, newest 2026-11-08 at $620
+- **PSA 7**: 1 sale, newest 2026-11-28 at $250
+- **PSA 6**: 2 sales, newest 2026-10-02 at $105
+- **PSA 5**: 3 sales, newest 2026-12-07 at $80
+- **PSA 3**: 2 sales, newest 2026-10-07 at $150
+- **CGC 8.5**: 1 sale, newest 2026-11-29 at $255
+- **CGC 8**: 2 sales, newest 2026-11-23 at $203
+- **CGC 5.5**: 1 sale, newest 2026-11-28 at $125
+- **CGC 6.5**: 1 sale, newest 2026-11-29 at $70
+
+## 2010 Pokémon Heartgold and Soulsilver Reverse Foil Gyarados #123
+`gyarados-reverse-holo-123` · checked 2026-12-17 · https://alt.xyz/itm/8197cd5f-0610-4d3d-87cb-99ea72d10d85/sold
+
+- **PSA 8**: 5 sales, newest 2026-11-25 at $770
+- **PSA 7**: 7 sales, newest 2026-12-02 at $232
+- **PSA 6**: 4 sales, newest 2026-12-06 at $264
+- **CGC 8.5**: 1 sale, newest 2026-10-11 at $1,050
+- **CGC 8**: 1 sale, newest 2026-12-15 at $355
+- **BGS 8.5**: 1 sale, newest 2026-10-14 at $2,350
+- **CGC 5.5**: 1 sale, newest 2026-11-15 at $89
+- **CGC 6**: 1 sale, newest 2026-12-15 at $104
+
+## 2010 Pokémon Heartgold and Soulsilver Reverse Foil Pichu #28
+`pichu-reverse-holo-28` · checked 2026-12-17 · https://alt.xyz/itm/fb269bf9-4b8a-4dce-a674-59a0f4f62389/sold
+
+- **PSA 9**: 3 sales, newest 2026-11-18 at $800
+- **PSA 8**: 1 sale, newest 2026-10-29 at $325
+- **PSA 6**: 1 sale, newest 2026-11-29 at $132
+- **CGC 9.5**: 1 sale, newest 2026-10-02 at $600
+- **CGC 9**: 2 sales, newest 2026-12-06 at $255
+- **CGC 8.5**: 1 sale, newest 2026-11-16 at $63
+- **CGC 8**: 1 sale, newest 2026-10-02 at $73
+
+## 2010 Pokémon Heartgold and Soulsilver Reverse Holo Feraligatr #20
+`feraligatr-reverse-holo-20` · checked 2026-12-17 · https://alt.xyz/itm/69b7b7ea-4136-4f87-a5f6-ddc33d7a9f8f/sold
+
+- **CGC 9**: 2 sales, newest 2026-10-08 at $150
+- **CGC 8.5**: 1 sale, newest 2026-12-15 at $75
+
+## 2010 Pokémon Heartgold and Soulsilver Reverse Holo Gyarados #4
+`gyarados-reverse-holo-4` · checked 2026-12-17 · https://alt.xyz/itm/2f131e62-9dc0-42d1-be32-0bf74c9c9c60/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-15 at $52,500
+- **PSA 8**: 4 sales, newest 2026-10-25 at $420
+- **CGC 9**: 1 sale, newest 2026-12-06 at $109
+- **CGC 8.5**: 1 sale, newest 2026-09-23 at $83
+
+## 2010 Pokémon Heartgold and Soulsilver Reviving Legends Japanese 1st Edition Eevee #58
+`eevee-japanese-reviving-legends-1st-edition-58` · checked 2026-12-17 · https://alt.xyz/itm/b0a401dc-c524-4809-b100-251b8edc8ea2/sold
+
+- **PSA 10**: 5 sales, newest 2026-11-29 at $216
+- **PSA 9**: 1 sale, newest 2026-12-12 at $68
+
+## 2010 Pokémon Heartgold and Soulsilver Reviving Legends Japanese 1st Edition Entei/Raikou Legend #64
+`entei-raikou-legend-japanese-reviving-legends-1st-edition-64` · checked 2026-12-17 · https://alt.xyz/itm/54bb718e-acb6-439b-9a80-7f78b50656c5/sold
+
+- **PSA 10**: 3 sales, newest 2026-11-19 at $460
+- **PSA 9**: 7 sales, newest 2026-12-10 at $103
+- **PSA 8**: 1 sale, newest 2026-10-12 at $205
+- **PSA 7**: 2 sales, newest 2026-11-15 at $57
+- **PSA 6**: 1 sale, newest 2026-11-28 at $66
+
+## 2010 Pokémon Heartgold and Soulsilver Reviving Legends Japanese 1st Edition Holo Kingdra #15
+`kingdra-japanese-reviving-legends-1st-edition-holo-15` · checked 2026-12-17 · https://alt.xyz/itm/13e67d93-256b-4f79-b8d1-b3615516aff4/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-16 at $910
+- **PSA 9**: 10 sales, newest 2026-12-03 at $240
+- **PSA 8**: 2 sales, newest 2026-12-13 at $55
+- **CGC 10**: 1 sale, newest 2026-12-13 at $203
+- **CGC 9**: 3 sales, newest 2026-10-29 at $93
+- **CGC 8**: 1 sale, newest 2026-10-07 at $53
+
+## 2010 Pokémon Heartgold and Soulsilver Reviving Legends Japanese 1st Edition Holo Steelix #47
+`steelix-japanese-reviving-legends-1st-edition-holo-47` · checked 2026-12-17 · https://alt.xyz/itm/ada1c402-5f22-4d4c-b28d-1cce768370a2/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-16 at $1,125
+- **PSA 9**: 14 sales, newest 2026-12-05 at $125
+- **PSA 8**: 3 sales, newest 2026-11-14 at $100
+- **CGC 10**: 2 sales, newest 2026-12-13 at $144
+- **CGC 9.5**: 2 sales, newest 2026-10-19 at $181
+
+## 2010 Pokémon Heartgold and Soulsilver Reviving Legends Japanese 1st Edition Reverse Holo Scizor #48
+`scizor-japanese-reviving-legends-1st-edition-reverse-holo-48` · checked 2026-12-17 · https://alt.xyz/itm/f932eb06-57e6-4b82-a162-bacfdddc1824/sold
+
+- **PSA 10**: 3 sales, newest 2026-10-29 at $1,628
+
+## 2010 Pokémon Heartgold and Soulsilver Reviving Legends Japanese 1st Edition Reverse Holo Steelix #47
+`steelix-japanese-reviving-legends-1st-edition-reverse-holo-47` · checked 2026-12-17 · https://alt.xyz/itm/0c8dfca4-0afc-44e1-987a-af3fad4ba131/sold
+
+- **PSA 10**: 3 sales, newest 2026-11-17 at $2,247
+
+## 2010 Pokémon Heartgold and Soulsilver Reviving Legends Japanese 1st Edition Reverse Holo Tyranitar #44
+`tyranitar-japanese-reviving-legends-1st-edition-reverse-holo-44` · checked 2026-12-17 · https://alt.xyz/itm/afdbbabb-4734-4906-86db-88c715475647/sold
+
+- **PSA 10**: 5 sales, newest 2026-12-16 at $1,755
+
+## 2010 Pokémon Heartgold and Soulsilver Reviving Legends Japanese Reverse Holo 1st Edition Kingdra #15
+`kingdra-japanese-reviving-legends-1st-edition-reverse-holo-15` · checked 2026-12-17 · https://alt.xyz/itm/66eedda5-545b-44e9-af36-2fbe710d467c/sold
+
+- **PSA 10**: 4 sales, newest 2026-11-17 at $1,425
+- **PSA 9**: 2 sales, newest 2026-11-20 at $300
+- **PSA 8**: 1 sale, newest 2026-09-28 at $117
+
+## 2010 Pokémon Heartgold and Soulsilver Special Pack Japanese Holo Latias #045
+`latias-japanese-special-pack-holo-45` · checked 2026-12-17 · https://alt.xyz/itm/bc932261-40b4-4ac8-acda-0c557ddcbf7a/sold
+
+- **PSA 10**: 13 sales, newest 2026-11-22 at $657
+- **PSA 9**: 10 sales, newest 2026-11-16 at $183
+- **PSA 8**: 3 sales, newest 2026-12-09 at $118
+- **PSA 1**: 2 sales, newest 2026-12-03 at $81
+- **CGC 8.5**: 1 sale, newest 2026-11-03 at $175
+- **CGC 7.5**: 1 sale, newest 2026-10-16 at $63
+
+## 2010 Pokémon Heartgold and Soulsilver Triumphant Dragonite #18
+`dragonite-triumphant-18` · checked 2026-12-17 · https://alt.xyz/itm/ef1e5f19-f639-45ec-8216-aaca2a0bd184/sold
+
+- **PSA 10**: 1 sale, newest 2026-09-30 at $5,600
+- **PSA 9**: 2 sales, newest 2026-10-29 at $340
+- **PSA 8**: 2 sales, newest 2026-11-24 at $200
+- **PSA 7**: 1 sale, newest 2026-11-03 at $93
+- **PSA 5**: 1 sale, newest 2026-11-05 at $60
+
+## 2010 Pokémon Heartgold and Soulsilver Triumphant German Holo Gengar #94
+`gengar-triumphant-german-holo-94` · checked 2026-12-17 · https://alt.xyz/itm/da85d45c-1a44-43da-8607-2c5ffbbd0bed/sold
+
+- **PSA 9**: 1 sale, newest 2026-11-08 at $1,788
+- **PSA 7**: 1 sale, newest 2026-12-06 at $525
+- **CGC 4.5**: 1 sale, newest 2026-11-15 at $336
+
+## 2010 Pokémon Heartgold and Soulsilver Triumphant Holo Aggron #1
+`aggron-triumphant-holo-1` · checked 2026-12-17 · https://alt.xyz/itm/e1942082-90e7-4928-9607-d5e47055bba2/sold
+
+- **PSA 10**: 5 sales, newest 2026-11-19 at $7,500
+- **PSA 9**: 5 sales, newest 2026-11-15 at $151
+- **PSA 8**: 1 sale, newest 2026-10-09 at $85
+- **CGC 10**: 1 sale, newest 2026-10-19 at $499
+- **CGC 9.5**: 1 sale, newest 2026-11-28 at $140
+- **BGS 9.5**: 1 sale, newest 2026-09-30 at $203
+- **BGS 9**: 2 sales, newest 2026-12-08 at $54
+
+## 2010 Pokémon Heartgold and Soulsilver Triumphant Holo Celebi #3
+`celebi-triumphant-holo-3` · checked 2026-12-17 · https://alt.xyz/itm/27d490ad-15af-43d5-8f83-a5806a840198/sold
+
+- **PSA 10**: 4 sales, newest 2026-11-29 at $5,734
+- **PSA 9**: 3 sales, newest 2026-11-04 at $700
+- **PSA 8**: 4 sales, newest 2026-10-12 at $250
+- **PSA 7**: 3 sales, newest 2026-11-29 at $86
+- **PSA 6**: 1 sale, newest 2026-12-09 at $100
+- **CGC 9**: 3 sales, newest 2026-11-03 at $100
+- **CGC 8.5**: 3 sales, newest 2026-10-04 at $80
+
+## 2010 Pokémon Heartgold and Soulsilver Triumphant Holo Cresselia/Darkrai Legend #100
+`cresselia-darkrai-legend-triumphant-holo-100` · checked 2026-12-17 · https://alt.xyz/itm/a2c434ff-9d7b-499c-ba90-051fd45da2e5/sold
+
+- **PSA 10**: 14 sales, newest 2026-12-14 at $2,500
+- **PSA 9**: 16 sales, newest 2026-11-17 at $490
+- **PSA 8**: 14 sales, newest 2026-11-30 at $220
+- **PSA 7**: 3 sales, newest 2026-10-25 at $182
+- **PSA 6**: 3 sales, newest 2026-10-18 at $84
+- **PSA 4**: 1 sale, newest 2026-09-26 at $160
+- **CGC 10**: 5 sales, newest 2026-12-13 at $234
+- **CGC 9**: 1 sale, newest 2026-10-25 at $291
+- **CGC 8.5**: 2 sales, newest 2026-11-07 at $250
+- **BGS 7.5**: 1 sale, newest 2026-11-02 at $145
+- **CGC 3.5**: 1 sale, newest 2026-09-23 at $219
+- **CGC 5**: 1 sale, newest 2026-09-23 at $124
+
+## 2010 Pokémon Heartgold and Soulsilver Triumphant Holo Dialga/Palkia Legend #102
+`dialga-palkia-legend-triumphant-holo-102` · checked 2026-12-17 · https://alt.xyz/itm/52899248-684a-47fa-9d37-58564c0247f9/sold
+
+- **PSA 10**: 3 sales, newest 2026-10-28 at $9,000
+- **PSA 9**: 10 sales, newest 2026-11-29 at $376
+- **PSA 8**: 7 sales, newest 2026-12-14 at $235
+- **PSA 7**: 3 sales, newest 2026-12-16 at $126
+- **PSA 6**: 3 sales, newest 2026-11-13 at $82
+- **PSA 5**: 1 sale, newest 2026-10-06 at $130
+- **CGC 9**: 3 sales, newest 2026-12-14 at $153
+- **CGC 8.5**: 2 sales, newest 2026-10-03 at $199
+- **CGC 8**: 1 sale, newest 2026-11-15 at $78
+- **BGS 7**: 1 sale, newest 2026-10-17 at $62
+- **CGC 5.5**: 1 sale, newest 2026-10-18 at $76
+
+## 2010 Pokémon Heartgold and Soulsilver Triumphant Holo Nidoking #6
+`nidoking-triumphant-holo-6` · checked 2026-12-17 · https://alt.xyz/itm/b9425b4e-030f-423b-a2c9-9d158a8cbd2a/sold, https://alt.xyz/itm/d02e6dc9-6bbd-4000-8503-21e2d8e211f4/sold
+
+- **PSA 10**: 4 sales, newest 2026-11-29 at $3,355
+- **PSA 9**: 5 sales, newest 2026-10-14 at $120
+- **PSA 8**: 4 sales, newest 2026-12-06 at $121
+- **CGC 10**: 1 sale, newest 2026-09-19 at $205
+
+## 2010 Pokémon Heartgold and Soulsilver Triumphant Holo Prerelease Staff Electivire #20
+`electivire-triumphant-staff-prerelease-holo-20` · checked 2026-12-17 · https://alt.xyz/itm/83675de4-1ae7-4a2f-bd34-83aa4e627319/sold
+
+- **PSA 8**: 3 sales, newest 2026-11-14 at $140
+- **PSA 7**: 1 sale, newest 2026-10-03 at $205
+
+## 2010 Pokémon Heartgold and Soulsilver Triumphant Holo Solrock #9
+`solrock-triumphant-holo-9` · checked 2026-12-17 · https://alt.xyz/itm/2be4da43-cef4-4111-8357-e10ff4d6c1c7/sold
+
+- **PSA 10**: 6 sales, newest 2026-12-05 at $7,900
+- **PSA 9**: 3 sales, newest 2026-12-06 at $89
+
+## 2010 Pokémon Heartgold and Soulsilver Triumphant Holo Spiritomb #10
+`spiritomb-triumphant-holo-10` · checked 2026-12-17 · https://alt.xyz/itm/cf31fdae-d108-400e-babe-a0eae5c069f9/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-12 at $5,899
+- **PSA 9**: 3 sales, newest 2026-12-03 at $180
+- **CGC 9.5**: 1 sale, newest 2026-11-03 at $110
+
+## 2010 Pokémon Heartgold and Soulsilver Triumphant Holo Venomoth #11
+`venomoth-triumphant-holo-11` · checked 2026-12-17 · https://alt.xyz/itm/7aeffb9c-d1ad-4697-b5c6-251601b1b426/sold
+
+- **PSA 10**: 7 sales, newest 2026-11-01 at $3,050
+- **PSA 9**: 1 sale, newest 2026-10-02 at $90
+- **CGC 10**: 1 sale, newest 2026-12-02 at $61
+
+## 2010 Pokémon Heartgold and Soulsilver Triumphant Holo Yanmega #98
+`yanmega-triumphant-holo-98` · checked 2026-12-17 · https://alt.xyz/itm/d305dec1-8c49-463a-bb3f-fecaa2f4e275/sold, https://alt.xyz/itm/4186724e-bd55-4750-a21e-7fdc2ac56384/sold
+
+- **PSA 10**: 12 sales, newest 2026-11-11 at $2,025
+- **PSA 9**: 16 sales, newest 2026-12-03 at $193
+- **PSA 8**: 14 sales, newest 2026-11-26 at $155
+- **PSA 7**: 5 sales, newest 2026-11-26 at $115
+- **PSA 6**: 1 sale, newest 2026-11-01 at $71
+- **PSA 1**: 1 sale, newest 2026-11-26 at $150
+- **CGC 9.5**: 3 sales, newest 2026-11-05 at $108
+- **CGC 9**: 3 sales, newest 2026-10-15 at $250
+- **CGC 8.5**: 2 sales, newest 2026-11-30 at $84
+- **BGS 9.5**: 1 sale, newest 2026-12-03 at $408
+
+## 2010 Pokémon Heartgold and Soulsilver Triumphant Legend Holo Cresselia/Darkrai #99
+`cresselia-darkrai-triumphant-holo-99` · checked 2026-12-17 · https://alt.xyz/itm/b3bdbec7-f6b3-40a9-8a3f-2520551ea584/sold
+
+- **PSA 10**: 1 sale, newest 2026-12-10 at $17,500
+- **PSA 9**: 7 sales, newest 2026-12-14 at $775
+- **PSA 8**: 14 sales, newest 2026-11-18 at $237
+- **PSA 7**: 3 sales, newest 2026-11-17 at $249
+- **PSA 6**: 1 sale, newest 2026-10-18 at $299
+- **PSA 3**: 1 sale, newest 2026-09-30 at $200
+- **CGC 9**: 2 sales, newest 2026-10-25 at $380
+- **CGC 8.5**: 1 sale, newest 2026-11-07 at $265
+- **CGC 8**: 1 sale, newest 2026-10-01 at $364
+- **CGC 7**: 1 sale, newest 2026-10-01 at $249
+
+## 2010 Pokémon Heartgold and Soulsilver Triumphant Legend Holo Dialga/Palkia #101
+`dialga-palkia-triumphant-holo-101` · checked 2026-12-17 · https://alt.xyz/itm/79fc1535-01d0-4bb3-846c-63ea68ad68f3/sold
+
+- **PSA 10**: 11 sales, newest 2026-12-03 at $3,240
+- **PSA 9**: 10 sales, newest 2026-11-15 at $492
+- **PSA 8**: 6 sales, newest 2026-12-13 at $238
+- **PSA 7**: 3 sales, newest 2026-12-06 at $195
+- **PSA 6**: 2 sales, newest 2026-10-27 at $95
+- **PSA 5**: 1 sale, newest 2026-10-06 at $100
+- **CGC 10**: 2 sales, newest 2026-11-01 at $870
+- **CGC 9.5**: 1 sale, newest 2026-12-14 at $203
+- **CGC 9**: 3 sales, newest 2026-11-15 at $264
+- **CGC 8.5**: 1 sale, newest 2026-09-20 at $138
+- **CGC 8**: 1 sale, newest 2026-10-25 at $153
+- **BGS 9**: 1 sale, newest 2026-10-11 at $875
+- **CGC 6**: 1 sale, newest 2026-10-18 at $80
+
+## 2010 Pokémon Heartgold and Soulsilver Triumphant Promo Crosshatch Holo Player Rewards Program Seeker #88
+`seeker-triumphant-promo-holo-88` · checked 2026-12-17 · https://alt.xyz/itm/7bf125b0-9aab-4aff-bdcd-cfbc41b797ee/sold
+
+- **PSA 9**: 1 sale, newest 2026-10-11 at $468
+- **PSA 8**: 1 sale, newest 2026-11-19 at $136
+- **CGC 8**: 1 sale, newest 2026-09-24 at $175
+
+## 2010 Pokémon Heartgold and Soulsilver Triumphant Promo Jumbo Holo Palkia & Dialga Legend
+`palkia-dialga-legend-triumphant-promo-holo` · checked 2026-12-17 · https://alt.xyz/itm/c40a0a82-cd54-4891-b169-48c41a2fc01d/sold
+
+- **PSA 8**: 1 sale, newest 2026-11-01 at $1,000
+- **PSA 7**: 1 sale, newest 2026-11-10 at $399
+- **PSA 6**: 2 sales, newest 2026-11-22 at $409
+- **PSA 3**: 2 sales, newest 2026-11-20 at $255
+
+## 2010 Pokémon Heartgold and Soulsilver Triumphant Psyduck #74
+`psyduck-triumphant-74` · checked 2026-12-17 · https://alt.xyz/itm/b04d4a96-bb1e-4ac6-9a7e-6753d358a41c/sold
+
+- **PSA 9**: 1 sale, newest 2026-09-21 at $299
+- **PSA 8**: 1 sale, newest 2026-11-16 at $199
+- **PSA 7**: 1 sale, newest 2026-11-04 at $80
+- **CGC 10**: 1 sale, newest 2026-12-09 at $199
+
+## 2010 Pokémon Heartgold and Soulsilver Triumphant Reverse Holo Dragonair #32
+`dragonair-triumphant-reverse-holo-32` · checked 2026-12-17 · https://alt.xyz/itm/2f5afd61-5ef6-4d1f-a847-8cf5c5bce47c/sold
+
+- **PSA 9**: 1 sale, newest 2026-11-22 at $355
+- **PSA 8**: 1 sale, newest 2026-11-01 at $120
+- **CGC 9**: 1 sale, newest 2026-10-12 at $320
+- **CGC 7**: 1 sale, newest 2026-10-04 at $55
+
+## 2010 Pokémon Heartgold and Soulsilver Triumphant Reverse Holo Drapion #4
+`drapion-triumphant-reverse-holo-4` · checked 2026-12-17 · https://alt.xyz/itm/a5fdffc6-2603-45f7-9c0b-1eff7b2de946/sold
+
+- **PSA 10**: 1 sale, newest 2026-09-27 at $5,520
+- **PSA 9**: 1 sale, newest 2026-12-03 at $154
+
+## 2010 Pokémon Heartgold and Soulsilver Undaunted Alph Lithograph #SP
+`alph-lithograph-undaunted-sp` · checked 2026-12-17 · https://alt.xyz/itm/c6d152be-6fa4-4853-a7e1-ac568d3a3d79/sold
+
+- **PSA 10**: 1 sale, newest 2026-09-22 at $3,150
+- **PSA 9**: 2 sales, newest 2026-11-01 at $375
+- **PSA 8**: 1 sale, newest 2026-11-08 at $86
+- **PSA 6**: 2 sales, newest 2026-11-06 at $150
+
+## 2010 Pokémon Heartgold and Soulsilver Undaunted Burned Tower #71
+`burned-tower-undaunted-71` · checked 2026-12-17 · https://alt.xyz/itm/3524c651-466a-46ac-8720-db095abc715e/sold
+
+- **PSA 8**: 1 sale, newest 2026-10-05 at $58
+- **BGS 9**: 1 sale, newest 2026-12-06 at $138
+
+## 2010 Pokémon Heartgold and Soulsilver Undaunted Crosshatch '11 Pokémon League Holo Houndoom #5
+`houndoom-undaunted-holo-5` · checked 2026-12-17 · https://alt.xyz/itm/8042f3db-8c18-42c8-bb45-37879ea661b9/sold, https://alt.xyz/itm/73bd50ce-4461-4941-b384-0244ab42964f/sold, https://alt.xyz/itm/18b17751-70de-4c5d-8dea-1ff720935d35/sold
+
+- **PSA 10**: 11 sales, newest 2026-11-26 at $580
+- **PSA 9**: 16 sales, newest 2026-12-06 at $103
+- **PSA 8**: 9 sales, newest 2026-12-08 at $120
+- **CGC 10**: 8 sales, newest 2026-12-14 at $135
+- **CGC 9.5**: 2 sales, newest 2026-12-03 at $55
+- **CGC 9**: 3 sales, newest 2026-11-02 at $70
+- **CGC 8.5**: 1 sale, newest 2026-10-04 at $53
+
+## 2010 Pokémon Heartgold and Soulsilver Undaunted Daybreak Theme Deck Cracked Ice Espeon #2
+`espeon-undaunted-daybreak-theme-deck-cracked-ice-2` · checked 2026-12-17 · https://alt.xyz/itm/72c9ca1a-a636-4ba8-b5d1-1e0a862c0e49/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-04 at $34,800
+- **PSA 9**: 3 sales, newest 2026-12-06 at $1,193
+- **PSA 8**: 3 sales, newest 2026-11-29 at $516
+- **PSA 7**: 5 sales, newest 2026-12-15 at $175
+- **PSA 6**: 2 sales, newest 2026-11-04 at $222
+- **PSA 5**: 1 sale, newest 2026-10-11 at $64
+- **PSA 4**: 1 sale, newest 2026-11-13 at $73
+- **CGC 10**: 1 sale, newest 2026-10-13 at $3,605
+- **CGC 9.5**: 1 sale, newest 2026-11-01 at $420
+- **CGC 9**: 1 sale, newest 2026-12-06 at $312
+- **CGC 8.5**: 1 sale, newest 2026-10-06 at $275
+- **CGC 8**: 2 sales, newest 2026-11-08 at $180
+- **BGS 8.5**: 1 sale, newest 2026-12-03 at $300
+- **CGC 6**: 1 sale, newest 2026-11-29 at $86
+- **CGC 6.5**: 1 sale, newest 2026-10-25 at $60
+- **CGC 7.5**: 1 sale, newest 2026-10-20 at $155
+- **PSA 8.5**: 1 sale, newest 2026-09-28 at $850
+
+## 2010 Pokémon Heartgold and Soulsilver Undaunted Eevee #47
+`eevee-undaunted-47` · checked 2026-12-17 · https://alt.xyz/itm/2838dfb6-2d75-4b2f-8f3c-04d6a5bada67/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-18 at $1,020
+- **PSA 8**: 1 sale, newest 2026-10-05 at $53
+
+## 2010 Pokémon Heartgold and Soulsilver Undaunted Eevee #48
+`eevee-undaunted-48` · checked 2026-12-17 · https://alt.xyz/itm/86fd4a75-8cd6-4058-8d6f-f375455816c9/sold
+
+- **PSA 10**: 1 sale, newest 2026-12-14 at $300
+- **PSA 9**: 2 sales, newest 2026-12-01 at $115
+
+## 2010 Pokémon Heartgold and Soulsilver Undaunted Holo Bottom Half Groudon/Kyogre Legend #88
+`groudon-kyogre-legend-undaunted-holo-88` · checked 2026-12-17 · https://alt.xyz/itm/1f42533e-92e7-4abb-bacd-3be030834ee6/sold
+
+- **PSA 9**: 3 sales, newest 2026-11-15 at $2,050
+- **PSA 8**: 3 sales, newest 2026-11-23 at $416
+- **PSA 7**: 6 sales, newest 2026-11-15 at $288
+- **PSA 6**: 2 sales, newest 2026-10-26 at $213
+- **PSA 5**: 4 sales, newest 2026-11-13 at $160
+- **PSA 1**: 2 sales, newest 2026-12-04 at $170
+- **CGC 8.5**: 1 sale, newest 2026-11-18 at $390
+- **CGC 8**: 3 sales, newest 2026-11-16 at $262
+- **BGS 8.5**: 1 sale, newest 2026-11-20 at $450
+- **CGC 6**: 1 sale, newest 2026-09-23 at $175
+- **CGC 7.5**: 2 sales, newest 2026-11-16 at $161
+
+## 2010 Pokémon Heartgold and Soulsilver Undaunted Holo Deoxys/Rayquaza Legend #90
+`deoxys-rayquaza-legend-undaunted-holo-90` · checked 2026-12-17 · https://alt.xyz/itm/41b6b036-e513-4908-ac26-759bbe5511f6/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-29 at $16,200
+- **PSA 9**: 3 sales, newest 2026-10-29 at $2,700
+- **PSA 8**: 13 sales, newest 2026-12-06 at $560
+- **PSA 7**: 8 sales, newest 2026-11-22 at $504
+- **PSA 6**: 5 sales, newest 2026-12-16 at $200
+- **PSA 5**: 1 sale, newest 2026-10-11 at $275
+- **PSA 4**: 1 sale, newest 2026-12-14 at $150
+- **PSA 1**: 1 sale, newest 2026-10-12 at $240
+- **CGC 8.5**: 2 sales, newest 2026-11-12 at $532
+- **CGC 8**: 3 sales, newest 2026-12-13 at $290
+- **CGC 3**: 1 sale, newest 2026-11-16 at $150
+- **CGC 7.5**: 1 sale, newest 2026-10-16 at $500
+- **PSA 8.5**: 1 sale, newest 2026-11-22 at $484
+
+## 2010 Pokémon Heartgold and Soulsilver Undaunted Holo Espeon #2
+`espeon-undaunted-holo-2` · checked 2026-12-17 · https://alt.xyz/itm/15abadf9-4489-4cdf-88ca-365e69c3af35/sold, https://alt.xyz/itm/fb8318a5-ccc1-43fc-a336-f09c22df6c44/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-01 at $660
+- **PSA 9**: 11 sales, newest 2026-11-15 at $552
+- **PSA 8**: 8 sales, newest 2026-12-16 at $218
+- **PSA 7**: 6 sales, newest 2026-12-14 at $166
+- **PSA 6**: 7 sales, newest 2026-11-16 at $66
+- **PSA 5**: 2 sales, newest 2026-10-30 at $90
+- **CGC 9.5**: 1 sale, newest 2026-10-02 at $322
+- **CGC 9**: 3 sales, newest 2026-11-19 at $217
+- **CGC 8.5**: 3 sales, newest 2026-11-22 at $113
+- **CGC 8**: 1 sale, newest 2026-11-16 at $121
+- **CGC 7**: 2 sales, newest 2026-11-15 at $56
+- **BGS 8.5**: 2 sales, newest 2026-11-05 at $391
+
+## 2010 Pokémon Heartgold and Soulsilver Undaunted Holo Forretress #3
+`forretress-undaunted-holo-3` · checked 2026-12-17 · https://alt.xyz/itm/35cccf60-2ec7-40fb-99bc-3b1a18215f26/sold
+
+- **PSA 10**: 1 sale, newest 2026-09-22 at $2,000
+- **PSA 9**: 2 sales, newest 2026-10-29 at $200
+- **PSA 6**: 1 sale, newest 2026-09-20 at $76
+- **CGC 10**: 1 sale, newest 2026-10-13 at $158
+
+## 2010 Pokémon Heartgold and Soulsilver Undaunted Holo Gliscor #4
+`gliscor-undaunted-holo-4` · checked 2026-12-17 · https://alt.xyz/itm/86220aee-5f9b-4a43-98a9-30ee0ae943b5/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-11 at $10,200
+- **PSA 9**: 1 sale, newest 2026-09-30 at $200
+- **PSA 8**: 1 sale, newest 2026-10-24 at $200
+- **PSA 7**: 1 sale, newest 2026-09-24 at $50
+
+## 2010 Pokémon Heartgold and Soulsilver Undaunted Holo Houndoom #82
+`houndoom-undaunted-holo-82` · checked 2026-12-17 · https://alt.xyz/itm/956e813e-f8a2-42b2-8731-044c23a0040a/sold
+
+- **PSA 10**: 1 sale, newest 2026-09-27 at $96,000
+- **PSA 9**: 6 sales, newest 2026-11-17 at $2,968
+- **PSA 8**: 16 sales, newest 2026-12-15 at $1,040
+- **PSA 7**: 16 sales, newest 2026-12-10 at $310
+- **PSA 6**: 11 sales, newest 2026-12-01 at $325
+- **PSA 5**: 3 sales, newest 2026-10-02 at $270
+- **PSA 4**: 4 sales, newest 2026-12-09 at $140
+- **PSA 2**: 2 sales, newest 2026-10-17 at $170
+- **PSA 1**: 2 sales, newest 2026-12-15 at $405
+- **CGC 9**: 5 sales, newest 2026-11-04 at $1,155
+- **CGC 8.5**: 3 sales, newest 2026-10-19 at $670
+- **CGC 8**: 11 sales, newest 2026-12-13 at $312
+- **BGS 9**: 1 sale, newest 2026-10-02 at $1,300
+- **BGS 8.5**: 1 sale, newest 2026-10-13 at $1,100
+- **CGC 4**: 2 sales, newest 2026-11-05 at $125
+- **CGC 6.5**: 1 sale, newest 2026-11-08 at $204
+- **CGC 7.5**: 1 sale, newest 2026-11-08 at $203
+
+## 2010 Pokémon Heartgold and Soulsilver Undaunted Holo Scizor #7
+`scizor-undaunted-holo-7` · checked 2026-12-17 · https://alt.xyz/itm/660d80f5-1802-4309-9260-90c7a3aac8f8/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-19 at $18,053
+- **PSA 9**: 2 sales, newest 2026-11-08 at $930
+- **PSA 8**: 9 sales, newest 2026-10-28 at $600
+- **PSA 7**: 6 sales, newest 2026-12-11 at $155
+- **PSA 6**: 3 sales, newest 2026-12-05 at $90
+- **PSA 5**: 1 sale, newest 2026-10-05 at $120
+- **CGC 9**: 2 sales, newest 2026-11-21 at $254
+- **CGC 8.5**: 1 sale, newest 2026-09-29 at $189
+- **BGS 8.5**: 1 sale, newest 2026-12-13 at $153
+- **BGS 8**: 2 sales, newest 2026-12-16 at $111
+
+## 2010 Pokémon Heartgold and Soulsilver Undaunted Holo Scizor #84
+`scizor-undaunted-holo-84` · checked 2026-12-17 · https://alt.xyz/itm/1eb08589-b116-4127-a7df-4cc2f7cc4dbd/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-29 at $24,600
+- **PSA 9**: 14 sales, newest 2026-11-22 at $840
+- **PSA 8**: 16 sales, newest 2026-11-22 at $517
+- **PSA 7**: 9 sales, newest 2026-11-22 at $240
+- **PSA 6**: 3 sales, newest 2026-10-17 at $123
+- **PSA 5**: 3 sales, newest 2026-12-13 at $195
+- **PSA 4**: 1 sale, newest 2026-10-14 at $140
+- **PSA 2**: 1 sale, newest 2026-10-05 at $83
+- **PSA 1**: 4 sales, newest 2026-11-30 at $108
+- **CGC 9.5**: 1 sale, newest 2026-09-25 at $1,000
+- **CGC 9**: 1 sale, newest 2026-11-16 at $355
+- **CGC 8.5**: 3 sales, newest 2026-11-25 at $390
+- **CGC 8**: 3 sales, newest 2026-11-16 at $223
+- **CGC 7**: 1 sale, newest 2026-11-08 at $116
+- **BGS 8.5**: 1 sale, newest 2026-12-06 at $361
+- **CGC 6**: 1 sale, newest 2026-10-15 at $51
+- **CGC 7.5**: 2 sales, newest 2026-12-07 at $130
+
+## 2010 Pokémon Heartgold and Soulsilver Undaunted Holo Smeargle #8
+`smeargle-undaunted-holo-8` · checked 2026-12-17 · https://alt.xyz/itm/aec0ba38-76b8-4e7f-b035-1d30810e1bc3/sold
+
+- **PSA 10**: 1 sale, newest 2026-09-27 at $48,000
+- **PSA 9**: 1 sale, newest 2026-10-21 at $460
+
+## 2010 Pokémon Heartgold and Soulsilver Undaunted Holo Togekiss #9
+`togekiss-undaunted-holo-9` · checked 2026-12-17 · https://alt.xyz/itm/af9e88da-3798-4009-adb0-61c2fc3146d9/sold
+
+- **PSA 9**: 2 sales, newest 2026-11-08 at $384
+- **PSA 8**: 1 sale, newest 2026-10-21 at $138
+- **PSA 7**: 1 sale, newest 2026-10-13 at $237
+- **CGC 8.5**: 1 sale, newest 2026-11-25 at $52
+
+## 2010 Pokémon Heartgold and Soulsilver Undaunted Italian Holo Pikachu
+`pikachu-undaunted-italian-holo` · checked 2026-12-17 · https://alt.xyz/itm/1870c288-135e-4b4f-b1a6-3ed09574ed8e/sold
+
+- **PSA 10**: 12 sales, newest 2026-12-10 at $455
+- **PSA 9**: 1 sale, newest 2026-11-14 at $545
+- **CGC 10**: 2 sales, newest 2026-11-15 at $150
+- **CGC 8**: 1 sale, newest 2026-09-23 at $112
+- **CGC 7.5**: 1 sale, newest 2026-10-11 at $91
+
+## 2010 Pokémon Heartgold and Soulsilver Undaunted Jolteon #28
+`jolteon-undaunted-28` · checked 2026-12-17 · https://alt.xyz/itm/bd63c8b9-370a-46fb-9b45-952858752a19/sold
+
+- **PSA 9**: 1 sale, newest 2026-12-13 at $52
+- **PSA 8**: 1 sale, newest 2026-10-12 at $53
+
+## 2010 Pokémon Heartgold and Soulsilver Undaunted Legend Holo Top Half Deoxys/Rayquaza #89
+`deoxys-rayquaza-undaunted-holo-89` · checked 2026-12-17 · https://alt.xyz/itm/56eb2f86-6b61-497c-907b-c9b7d329144a/sold
+
+- **PSA 10**: 1 sale, newest 2026-11-29 at $58,560
+- **PSA 9**: 7 sales, newest 2026-12-13 at $1,581
+- **PSA 8**: 9 sales, newest 2026-11-16 at $1,100
+- **PSA 7**: 13 sales, newest 2026-12-06 at $315
+- **PSA 6**: 5 sales, newest 2026-12-10 at $260
+- **PSA 5**: 1 sale, newest 2026-11-15 at $192
+- **PSA 4**: 1 sale, newest 2026-09-27 at $188
+- **PSA 1**: 1 sale, newest 2026-11-07 at $193
+- **CGC 9**: 1 sale, newest 2026-09-27 at $670
+- **CGC 8.5**: 3 sales, newest 2026-12-13 at $499
+- **CGC 8**: 3 sales, newest 2026-12-13 at $360
+- **CGC 7**: 1 sale, newest 2026-09-27 at $239
+- **CGC 5.5**: 1 sale, newest 2026-12-04 at $200
+- **CGC 6**: 1 sale, newest 2026-11-22 at $250
+- **PSA 7.5**: 1 sale, newest 2026-10-12 at $925
+
+## 2010 Pokémon Heartgold and Soulsilver Undaunted Magcargo #6
+`magcargo-undaunted-6` · checked 2026-12-17 · https://alt.xyz/itm/8bcaaa1e-fd92-450f-831e-3985c54da99a/sold
+
+- **PSA 10**: 2 sales, newest 2026-12-03 at $5,280
+
+## 2010 Pokémon Heartgold and Soulsilver Undaunted Pikachu #61
+`pikachu-undaunted-61` · checked 2026-12-17 · https://alt.xyz/itm/4cf1e223-e255-4d8d-9381-54bb0a3b2e40/sold
+
+- **PSA 10**: 2 sales, newest 2026-12-02 at $1,490
+- **PSA 9**: 2 sales, newest 2026-12-16 at $200
+- **PSA 8**: 7 sales, newest 2026-11-02 at $53
+- **BGS 8.5**: 1 sale, newest 2026-11-02 at $150
+
+## 2010 Pokémon Heartgold and Soulsilver Undaunted Promo Cracked Ice Holo Blisters Exclusive Gliscor #490
+`gliscor-undaunted-promo-cracked-ice-holo-490` · checked 2026-12-17 · https://alt.xyz/itm/ac011ea6-f9ae-4369-8969-769640f12cd0/sold
+
+- **PSA 10**: 1 sale, newest 2026-11-01 at $21,000
+- **PSA 8**: 1 sale, newest 2026-09-28 at $300
+
+## 2010 Pokémon Heartgold and Soulsilver Undaunted Reverse Holo Eevee #47
+`eevee-undaunted-reverse-holo-47` · checked 2026-12-17 · https://alt.xyz/itm/a63425d8-5587-4aff-a5a1-d9e39c1ef077/sold
+
+- **PSA 9**: 1 sale, newest 2026-12-13 at $706
+- **PSA 8**: 2 sales, newest 2026-12-04 at $160
+- **PSA 7**: 1 sale, newest 2026-10-25 at $153
+
+## 2010 Pokémon Heartgold and Soulsilver Undaunted Reverse Holo Eevee #48
+`eevee-undaunted-reverse-holo-48` · checked 2026-12-17 · https://alt.xyz/itm/0065501f-d9f3-4ac5-93b3-f94599013cb0/sold
+
+- **PSA 9**: 1 sale, newest 2026-09-25 at $775
+- **PSA 8**: 2 sales, newest 2026-10-11 at $380
+- **CGC 10**: 1 sale, newest 2026-11-12 at $2,706
+
+## 2010 Pokémon Heartgold and Soulsilver Undaunted Reverse Holo Espeon #2
+`espeon-undaunted-reverse-holo-2` · checked 2026-12-17 · https://alt.xyz/itm/4b25a393-cea3-4945-b77b-803fb4d7f413/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-29 at $50,000
+- **PSA 9**: 1 sale, newest 2026-09-22 at $375
+- **PSA 8**: 1 sale, newest 2026-10-09 at $300
+- **PSA 7**: 3 sales, newest 2026-12-03 at $82
+- **CGC 9**: 1 sale, newest 2026-11-01 at $234
+- **CGC 8.5**: 1 sale, newest 2026-11-12 at $83
+- **CGC 8**: 1 sale, newest 2026-11-16 at $62
+
+## 2010 Pokémon Heartgold and Soulsilver Undaunted Reverse Holo Hitmonchan #51
+`hitmonchan-undaunted-reverse-holo-51` · checked 2026-12-17 · https://alt.xyz/itm/cf943097-40c2-477c-9fa4-20ef23dc6b45/sold
+
+- **PSA 8**: 1 sale, newest 2026-11-02 at $338
+- **CGC 10**: 1 sale, newest 2026-11-29 at $517
+
+## 2010 Pokémon Heartgold and Soulsilver Undaunted Reverse Holo Honchkrow #16
+`honchkrow-undaunted-reverse-holo-16` · checked 2026-12-17 · https://alt.xyz/itm/823aa1ac-0a14-44de-b726-39557674432c/sold
+
+- **PSA 9**: 2 sales, newest 2026-10-13 at $300
+- **PSA 7**: 1 sale, newest 2026-11-01 at $61
+
+## 2010 Pokémon Heartgold and Soulsilver Undaunted Reverse Holo Houndoom #5
+`houndoom-undaunted-reverse-holo-5` · checked 2026-12-17 · https://alt.xyz/itm/aa40a12a-dc3b-40f6-b699-94660b89c7de/sold
+
+- **PSA 9**: 1 sale, newest 2026-10-06 at $499
+- **PSA 8**: 1 sale, newest 2026-10-04 at $85
+- **PSA 6**: 1 sale, newest 2026-10-09 at $60
+
+## 2010 Pokémon Heartgold and Soulsilver Undaunted Reverse Holo Houndour #54
+`houndour-undaunted-reverse-holo-54` · checked 2026-12-17 · https://alt.xyz/itm/ede0b10e-b24b-474c-8f5c-27893bde0fa9/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-22 at $4,320
+
+## 2010 Pokémon Heartgold and Soulsilver Undaunted Reverse Holo Leafeon #17
+`leafeon-undaunted-reverse-holo-17` · checked 2026-12-17 · https://alt.xyz/itm/7a26650e-5372-4d29-a50c-13982abc75fd/sold
+
+- **PSA 9**: 1 sale, newest 2026-10-15 at $1,045
+- **PSA 1**: 1 sale, newest 2026-09-21 at $60
+- **CGC 9**: 1 sale, newest 2026-11-29 at $84
+
+## 2010 Pokémon Heartgold and Soulsilver Undaunted Reverse Holo Pikachu #61
+`pikachu-undaunted-reverse-holo-61` · checked 2026-12-17 · https://alt.xyz/itm/899cca8f-298e-43eb-9bd5-6698e9d03af6/sold
+
+- **PSA 8**: 1 sale, newest 2026-09-20 at $427
+- **PSA 6**: 3 sales, newest 2026-12-14 at $330
+- **CGC 9**: 2 sales, newest 2026-10-04 at $700
+- **PSA 8.5**: 1 sale, newest 2026-10-21 at $1,251
+
+## 2010 Pokémon Heartgold and Soulsilver Undaunted Reverse Holo Raichu #33
+`raichu-undaunted-reverse-holo-33` · checked 2026-12-17 · https://alt.xyz/itm/de08ed80-d691-438f-bc39-cbd6f763f7b5/sold
+
+- **PSA 8**: 2 sales, newest 2026-11-18 at $85
+- **CGC 8**: 1 sale, newest 2026-10-04 at $65
+
+## 2010 Pokémon Heartgold and Soulsilver Undaunted Reverse Holo Scizor #7
+`scizor-undaunted-reverse-holo-7` · checked 2026-12-17 · https://alt.xyz/itm/9c441d5f-8118-47a9-8594-e9ffc8f644e0/sold
+
+- **PSA 9**: 1 sale, newest 2026-11-12 at $2,300
+- **PSA 8**: 1 sale, newest 2026-10-21 at $416
+- **PSA 6**: 1 sale, newest 2026-12-02 at $150
+- **BGS 8.5**: 1 sale, newest 2026-12-13 at $203
+
+## 2010 Pokémon Heartgold and Soulsilver Undaunted Reverse Holo Scyther #36
+`scyther-undaunted-reverse-holo-36` · checked 2026-12-17 · https://alt.xyz/itm/58b40764-a9f4-4d47-ac6b-6db2e0f1ee83/sold
+
+- **PSA 7**: 2 sales, newest 2026-11-01 at $51
+- **CGC 8.5**: 1 sale, newest 2026-10-19 at $150
+
+## 2010 Pokémon Heartgold and Soulsilver Undaunted Reverse Holo Scyther #65
+`scyther-undaunted-reverse-holo-65` · checked 2026-12-17 · https://alt.xyz/itm/ba3eca84-cfef-454a-9d03-cbd51b4de788/sold
+
+- **PSA 9**: 1 sale, newest 2026-10-03 at $275
+- **PSA 8**: 1 sale, newest 2026-11-02 at $85
+
+## 2010 Pokémon Heartgold and Soulsilver Undaunted Reverse Holo Slowbro #38
+`slowbro-undaunted-reverse-holo-38` · checked 2026-12-17 · https://alt.xyz/itm/4874cf59-8f4f-444d-9d91-71d3262c105d/sold
+
+- **PSA 7**: 1 sale, newest 2026-10-11 at $200
+- **CGC 6.5**: 1 sale, newest 2026-10-12 at $50
+
+## 2010 Pokémon Heartgold and Soulsilver Undaunted Reverse Holo Slowpoke #66
+`slowpoke-undaunted-reverse-holo-66` · checked 2026-12-17 · https://alt.xyz/itm/fc1637ca-3f91-43d6-9dde-7966b65b9149/sold
+
+- **PSA 9**: 2 sales, newest 2026-10-18 at $153
+- **PSA 8**: 6 sales, newest 2026-11-04 at $180
+- **PSA 7**: 2 sales, newest 2026-11-18 at $100
+- **CGC 10**: 2 sales, newest 2026-10-27 at $250
+
+## 2010 Pokémon Heartgold and Soulsilver Undaunted Reverse Holo Smeargle #8
+`smeargle-undaunted-reverse-holo-8` · checked 2026-12-17 · https://alt.xyz/itm/e4b2ea2f-8365-4bb1-a11f-1316b6b7f211/sold
+
+- **PSA 9**: 1 sale, newest 2026-09-27 at $300
+- **PSA 7**: 1 sale, newest 2026-10-26 at $56
+
+## 2010 Pokémon Heartgold and Soulsilver Undaunted Reverse Holo Sneasel #68
+`sneasel-undaunted-reverse-holo-68` · checked 2026-12-17 · https://alt.xyz/itm/9c971703-fbfb-429f-aa74-163fba8212df/sold
+
+- **PSA 9**: 1 sale, newest 2026-10-03 at $200
+- **PSA 8**: 1 sale, newest 2026-11-01 at $73
+- **CGC 8.5**: 1 sale, newest 2026-10-04 at $65
+
+## 2010 Pokémon Heartgold and Soulsilver Undaunted Reverse Holo Togepi #70
+`togepi-undaunted-reverse-holo-70` · checked 2026-12-17 · https://alt.xyz/itm/8d7a4e49-4c70-4738-973c-b2fa1f44ea61/sold
+
+- **PSA 8**: 1 sale, newest 2026-10-11 at $249
+- **CGC 8**: 1 sale, newest 2026-10-25 at $67
+
+## 2010 Pokémon Heartgold and Soulsilver Undaunted Togepi #70
+`togepi-undaunted-70` · checked 2026-12-17 · https://alt.xyz/itm/0167657a-ba8d-48c7-9286-e9fe48f12b37/sold
+
+- **PSA 9**: 1 sale, newest 2026-11-04 at $52
+- **PSA 8**: 1 sale, newest 2026-10-12 at $51
+
+## 2010 Pokémon Heartgold and Soulsilver Undaunted Top Half Holo Groudon Legend/Kyogre #87
+`groudon-legend-kyogre-undaunted-holo-87` · checked 2026-12-17 · https://alt.xyz/itm/bbade73f-a859-4fe2-82ed-752b4ee81505/sold
+
+- **PSA 9**: 3 sales, newest 2026-11-26 at $1,110
+- **PSA 8**: 5 sales, newest 2026-11-08 at $757
+- **PSA 7**: 5 sales, newest 2026-11-08 at $333
+- **PSA 6**: 2 sales, newest 2026-10-17 at $256
+- **PSA 1**: 4 sales, newest 2026-12-14 at $165
+- **CGC 8.5**: 1 sale, newest 2026-09-29 at $410
+- **CGC 8**: 1 sale, newest 2026-11-12 at $355
+- **BGS 5**: 1 sale, newest 2026-09-26 at $89
+- **CGC 7.5**: 3 sales, newest 2026-11-16 at $154
+- **PSA 8.5**: 1 sale, newest 2026-12-14 at $898
+
+## 2010 Pokémon Heartgold and Soulsilver Undaunted Vaporeon #41
+`vaporeon-undaunted-41` · checked 2026-12-17 · https://alt.xyz/itm/043f7f4e-4998-4916-90c8-256743940922/sold
+
+- **PSA 9**: 4 sales, newest 2026-12-11 at $52
+- **CGC 9**: 1 sale, newest 2026-11-22 at $59
+
+## 2010 Pokémon Heartgold and Soulsilver Unleashed Blastoise #13
+`blastoise-unleashed-13` · checked 2026-12-17 · https://alt.xyz/itm/cc36d6f0-f505-4fc4-b710-b6ada131a6ad/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-18 at $1,040
+- **PSA 9**: 3 sales, newest 2026-11-15 at $685
+- **PSA 8**: 4 sales, newest 2026-11-01 at $198
+- **PSA 7**: 5 sales, newest 2026-12-12 at $178
+- **PSA 6**: 1 sale, newest 2026-12-14 at $215
+- **PSA 5**: 1 sale, newest 2026-12-12 at $63
+- **PSA 1**: 2 sales, newest 2026-11-11 at $70
+- **CGC 8**: 1 sale, newest 2026-10-18 at $210
+
+## 2010 Pokémon Heartgold and Soulsilver Unleashed Cosmos Tyranitar #26
+`tyranitar-unleashed-cosmos-26` · checked 2026-12-17 · https://alt.xyz/itm/6195d9b8-c159-4add-9baa-b544022dabc2/sold
+
+- **PSA 8**: 1 sale, newest 2026-10-09 at $475
+- **PSA 7**: 2 sales, newest 2026-10-24 at $280
+- **PSA 1**: 1 sale, newest 2026-11-22 at $120
+- **CGC 8.5**: 2 sales, newest 2026-12-14 at $129
+- **CGC 7**: 1 sale, newest 2026-09-26 at $125
+- **CGC 5.5**: 1 sale, newest 2026-11-15 at $70
+
+## 2010 Pokémon Heartgold and Soulsilver Unleashed Crosshatch '11 Pokémon League Holo Steelix #2495
+`steelix-unleashed-holo-2495` · checked 2026-12-17 · https://alt.xyz/itm/1a406921-0ac4-479e-90cf-ee6943666ef4/sold
+
+- **PSA 10**: 13 sales, newest 2026-11-19 at $690
+- **PSA 9**: 8 sales, newest 2026-10-18 at $100
+- **CGC 10**: 3 sales, newest 2026-10-25 at $140
+
+## 2010 Pokémon Heartgold and Soulsilver Unleashed Holo Crobat #84
+`crobat-unleashed-holo-84` · checked 2026-12-17 · https://alt.xyz/itm/3cc1b471-8489-44b2-a94c-8962fa195a53/sold
+
+- **PSA 9**: 6 sales, newest 2026-11-11 at $935
+- **PSA 8**: 8 sales, newest 2026-12-08 at $800
+- **PSA 7**: 7 sales, newest 2026-12-08 at $184
+- **PSA 6**: 2 sales, newest 2026-10-03 at $140
+- **PSA 5**: 2 sales, newest 2026-12-09 at $110
+- **CGC 9**: 2 sales, newest 2026-10-02 at $499
+- **CGC 8.5**: 1 sale, newest 2026-10-15 at $399
+- **CGC 8**: 1 sale, newest 2026-10-04 at $200
+- **BGS 7.5**: 1 sale, newest 2026-12-10 at $74
+
+## 2010 Pokémon Heartgold and Soulsilver Unleashed Holo Entei/Raikou Legend #90
+`entei-raikou-legend-unleashed-holo-90` · checked 2026-12-17 · https://alt.xyz/itm/6d77346e-391a-45cf-9a95-2ad62a0505fc/sold
+
+- **PSA 9**: 4 sales, newest 2026-12-03 at $720
+- **PSA 8**: 3 sales, newest 2026-11-18 at $280
+- **PSA 7**: 2 sales, newest 2026-11-18 at $137
+- **PSA 6**: 3 sales, newest 2026-11-20 at $225
+- **PSA 5**: 1 sale, newest 2026-12-09 at $100
+- **PSA 4**: 1 sale, newest 2026-10-07 at $110
+- **CGC 10**: 1 sale, newest 2026-10-25 at $1,230
+- **CGC 4.5**: 1 sale, newest 2026-11-19 at $75
+- **CGC 5**: 1 sale, newest 2026-10-13 at $140
+- **CGC 5.5**: 2 sales, newest 2026-11-29 at $65
+- **CGC 7.5**: 1 sale, newest 2026-11-08 at $140
+
+## 2010 Pokémon Heartgold and Soulsilver Unleashed Holo Jirachi #1
+`jirachi-unleashed-holo-1` · checked 2026-12-17 · https://alt.xyz/itm/87ee92b5-b837-4990-8be3-a60cc6af810c/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-30 at $10,000
+- **PSA 9**: 1 sale, newest 2026-10-31 at $670
+- **PSA 8**: 3 sales, newest 2026-12-16 at $208
+- **PSA 7**: 1 sale, newest 2026-10-05 at $125
+- **PSA 1**: 1 sale, newest 2026-10-25 at $123
+- **CGC 9**: 1 sale, newest 2026-10-25 at $103
+- **CGC 8.5**: 1 sale, newest 2026-11-03 at $81
+
+## 2010 Pokémon Heartgold and Soulsilver Unleashed Holo Raikou/Suicune Legend #93
+`raikou-suicune-legend-unleashed-holo-93` · checked 2026-12-17 · https://alt.xyz/itm/7c1d22dc-8344-46ac-b478-290bdfe285fc/sold
+
+- **PSA 10**: 1 sale, newest 2026-09-20 at $22,800
+- **PSA 9**: 4 sales, newest 2026-11-29 at $720
+- **PSA 8**: 5 sales, newest 2026-11-25 at $375
+- **PSA 7**: 7 sales, newest 2026-12-07 at $154
+- **PSA 6**: 3 sales, newest 2026-11-08 at $115
+- **PSA 1**: 1 sale, newest 2026-10-19 at $100
+- **CGC 8.5**: 1 sale, newest 2026-12-02 at $350
+
+## 2010 Pokémon Heartgold and Soulsilver Unleashed Holo Tyranitar #88
+`tyranitar-unleashed-holo-88` · checked 2026-12-17 · https://alt.xyz/itm/cd3178dc-3def-48d9-ac08-eed5750ba7f1/sold
+
+- **PSA 10**: 3 sales, newest 2026-11-05 at $124,800
+- **PSA 9**: 14 sales, newest 2026-12-10 at $1,875
+- **PSA 8**: 16 sales, newest 2026-11-29 at $516
+- **PSA 7**: 16 sales, newest 2026-12-14 at $325
+- **PSA 6**: 6 sales, newest 2026-12-01 at $237
+- **PSA 5**: 4 sales, newest 2026-12-07 at $195
+- **PSA 3**: 1 sale, newest 2026-10-07 at $185
+- **PSA 2**: 1 sale, newest 2026-09-30 at $133
+- **PSA 1**: 3 sales, newest 2026-12-13 at $146
+- **CGC 10**: 1 sale, newest 2026-10-11 at $10,000
+- **CGC 9**: 5 sales, newest 2026-11-04 at $1,068
+- **CGC 8.5**: 5 sales, newest 2026-12-01 at $550
+- **CGC 8**: 3 sales, newest 2026-12-10 at $405
+- **CGC 6**: 1 sale, newest 2026-11-08 at $450
+- **CGC 7.5**: 3 sales, newest 2026-11-16 at $450
+- **PSA 8.5**: 1 sale, newest 2026-11-03 at $2,181
+- **SGC 8**: 1 sale, newest 2026-10-16 at $350
+
+## 2010 Pokémon Heartgold and Soulsilver Unleashed Holo Xatu #11
+`xatu-unleashed-holo-11` · checked 2026-12-17 · https://alt.xyz/itm/06005efd-5a34-4421-b3c7-3eb4f182eca4/sold
+
+- **PSA 9**: 1 sale, newest 2026-10-07 at $150
+- **CGC 10**: 1 sale, newest 2026-11-07 at $180
+
+## 2010 Pokémon Heartgold and Soulsilver Unleashed Promo Crosshatch National Championships Staff Politoed #7
+`politoed-unleashed-promo-staff-7` · checked 2026-12-17 · https://alt.xyz/itm/f275d3b7-066e-4324-85ea-287a08736fe5/sold
+
+- **PSA 9**: 2 sales, newest 2026-11-12 at $590
+- **PSA 8**: 1 sale, newest 2026-10-25 at $400
+- **CGC 10**: 1 sale, newest 2026-10-08 at $832
+- **CGC 7.5**: 1 sale, newest 2026-10-04 at $72
+
+## 2010 Pokémon Heartgold and Soulsilver Unleashed Promos '10 Regional Championships Crosshatch Holo Poliwrath #2195
+`poliwrath-unleashed-promo-holo-2195` · checked 2026-12-17 · https://alt.xyz/itm/6a36481d-023c-44de-9768-62e8ba0d8650/sold
+
+- **PSA 9**: 4 sales, newest 2026-10-11 at $110
+- **PSA 8**: 1 sale, newest 2026-10-07 at $70
+- **CGC 10**: 2 sales, newest 2026-11-22 at $82
+
+## 2010 Pokémon Heartgold and Soulsilver Unleashed Reverse Holo Blastoise #13
+`blastoise-unleashed-reverse-holo-13` · checked 2026-12-17 · https://alt.xyz/itm/96ca9cd8-fcb6-4d1a-b177-e8e05f99ec63/sold
+
+- **PSA 9**: 1 sale, newest 2026-12-07 at $530
+- **PSA 8**: 1 sale, newest 2026-10-29 at $200
+- **PSA 7**: 1 sale, newest 2026-10-15 at $119
+- **CGC 9**: 1 sale, newest 2026-10-18 at $225
+- **BGS 9**: 2 sales, newest 2026-09-30 at $178
+- **BGS 8.5**: 3 sales, newest 2026-10-29 at $312
+
+## 2010 Pokémon Heartgold Soulsilver Alph Lithograph #124
+`alph-lithograph-124` · checked 2026-12-17 · https://alt.xyz/itm/8e445e42-5e0b-40c5-b6bc-e35965696301/sold
+
+- **PSA 9**: 2 sales, newest 2026-10-13 at $510
+- **PSA 8**: 1 sale, newest 2026-09-29 at $180
+- **PSA 7**: 2 sales, newest 2026-11-16 at $150
+- **CGC 7**: 2 sales, newest 2026-12-13 at $115
+- **CGC 5.5**: 1 sale, newest 2026-10-13 at $79
+
+## 2010 Pokémon Heartgold Soulsilver Fighting Energy #120
+`fighting-energy-120` · checked 2026-12-17 · https://alt.xyz/itm/dddd11f5-ff6c-4fed-bf32-6a382c32f9a3/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-18 at $220
+- **PSA 9**: 1 sale, newest 2026-12-02 at $50
+
+## 2010 Pokémon Heartgold Soulsilver Fire Energy #116
+`fire-energy-116` · checked 2026-12-17 · https://alt.xyz/itm/e0db7ebd-fae8-4a98-a746-8512fb2be3a8/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-18 at $466
+- **PSA 9**: 1 sale, newest 2026-12-02 at $100
+
+## 2010 Pokémon Heartgold Soulsilver German Lugia Legend Top Holo R #113
+`lugia-legend-top-holo-r-german-holo-113` · checked 2026-12-17 · https://alt.xyz/itm/2eb9970a-7a28-4c5b-a89c-94f41f4cf9cb/sold
+
+- **PSA 8**: 2 sales, newest 2026-12-11 at $204
+- **PSA 6**: 1 sale, newest 2026-12-13 at $67
+
+## 2010 Pokémon Heartgold Soulsilver German Typhlosion Prime Holo R #110
+`typhlosion-prime-holo-r-german-holo-110` · checked 2026-12-17 · https://alt.xyz/itm/2f99fd82-6ab6-4e21-ac33-83df0514cc18/sold
+
+- **PSA 6**: 1 sale, newest 2026-09-27 at $89
+- **CGC 9**: 1 sale, newest 2026-12-13 at $122
+
+## 2010 Pokémon Heartgold Soulsilver Grass Energy #115
+`grass-energy-115` · checked 2026-12-17 · https://alt.xyz/itm/c026ff50-175c-48b2-b086-aecf1f037bae/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-09 at $750
+- **PSA 9**: 1 sale, newest 2026-12-03 at $190
+
+## 2010 Pokémon Heartgold Soulsilver Hitmontop #5
+`hitmontop-5` · checked 2026-12-17 · https://alt.xyz/itm/427459cd-fe5a-4642-b0b5-3c00f3e64b11/sold
+
+- **PSA 9**: 3 sales, newest 2026-11-15 at $365
+
+## 2010 Pokémon Heartgold Soulsilver Holo Arcanine #1
+`arcanine-holo-1` · checked 2026-12-17 · https://alt.xyz/itm/cd3533a1-c36d-427e-b08a-4d5c6bdbb8f5/sold
+
+- **PSA 8**: 3 sales, newest 2026-11-15 at $306
+- **PSA 7**: 1 sale, newest 2026-10-24 at $180
+- **CGC 9**: 1 sale, newest 2026-09-20 at $65
+- **CGC 8.5**: 2 sales, newest 2026-11-25 at $86
+- **CGC 8**: 1 sale, newest 2026-12-07 at $56
+
+## 2010 Pokémon Heartgold Soulsilver Italian Gyarados #123
+`gyarados-italian-123` · checked 2026-12-17 · https://alt.xyz/itm/3eb24bdd-28f3-47ca-9088-e3aebcf7acb7/sold
+
+- **PSA 9**: 3 sales, newest 2026-12-02 at $220
+- **PSA 8**: 2 sales, newest 2026-10-28 at $500
+- **PSA 7**: 1 sale, newest 2026-12-09 at $134
+
+## 2010 Pokémon Heartgold Soulsilver Lightning Energy #118
+`lightning-energy-118` · checked 2026-12-17 · https://alt.xyz/itm/926b090b-5d1a-41e5-99b9-592386ca1a8b/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-18 at $733
+- **PSA 9**: 1 sale, newest 2026-12-03 at $100
+- **PSA 8**: 1 sale, newest 2026-12-03 at $52
+
+## 2010 Pokémon Heartgold Soulsilver Promo Crosshatch Holo Pokémon League Donphan #40123
+`donphan-promo-holo-40123` · checked 2026-12-17 · https://alt.xyz/itm/f24a7e7b-cf99-493c-aa14-44cc1622f969/sold
+
+- **PSA 10**: 5 sales, newest 2026-12-13 at $344
+- **PSA 9**: 3 sales, newest 2026-10-16 at $70
+- **CGC 10**: 3 sales, newest 2026-10-28 at $51
+- **BGS 9.5**: 1 sale, newest 2026-10-25 at $75
+
+## 2010 Pokémon Heartgold Soulsilver Promo Holo Cracked Ice Feraligatr #20
+`feraligatr-promo-cracked-ice-holo-20` · checked 2026-12-17 · https://alt.xyz/itm/abcd95d2-da89-4d4e-b46d-186f0392c991/sold
+
+- **PSA 9**: 3 sales, newest 2026-11-23 at $525
+- **PSA 8**: 2 sales, newest 2026-11-08 at $165
+- **PSA 7**: 1 sale, newest 2026-11-29 at $175
+- **PSA 6**: 2 sales, newest 2026-10-16 at $90
+- **PSA 3**: 1 sale, newest 2026-11-13 at $60
+- **CGC 8.5**: 1 sale, newest 2026-12-04 at $150
+
+## 2010 Pokémon Heartgold Soulsilver Promo Prerelease Holo Pichu #28
+`pichu-promo-prerelease-holo-28` · checked 2026-12-17 · https://alt.xyz/itm/f2624b64-e23e-4be1-8557-43c2a687ce2d/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-11 at $144,000
+- **PSA 9**: 12 sales, newest 2026-11-22 at $655
+- **PSA 8**: 7 sales, newest 2026-11-01 at $335
+- **PSA 7**: 2 sales, newest 2026-11-26 at $345
+- **CGC 10**: 2 sales, newest 2026-12-13 at $2,100
+- **CGC 9**: 2 sales, newest 2026-12-14 at $315
+- **CGC 8.5**: 1 sale, newest 2026-11-08 at $193
+- **BGS 8.5**: 1 sale, newest 2026-10-02 at $600
+- **CGC 7.5**: 2 sales, newest 2026-12-13 at $186
+
+## 2010 Pokémon Heartgold Soulsilver Promos Cracked Ice Holo Typhlosion #32b123
+`typhlosion-promo-cracked-ice-holo-32b123` · checked 2026-12-17 · https://alt.xyz/itm/e5976dd0-c4c5-4713-ad55-3ae802d86b88/sold
+
+- **PSA 10**: 1 sale, newest 2026-09-20 at $8,100
+- **PSA 9**: 1 sale, newest 2026-11-16 at $400
+- **PSA 8**: 1 sale, newest 2026-11-28 at $400
+- **PSA 7**: 2 sales, newest 2026-11-28 at $144
+- **PSA 6**: 1 sale, newest 2026-11-29 at $137
+- **CGC 8**: 1 sale, newest 2026-12-02 at $125
+- **CGC 6.5**: 1 sale, newest 2026-10-15 at $60
+
+## 2010 Pokémon Heartgold Soulsilver Promos Meganium #26b123
+`meganium-promo-26b123` · checked 2026-12-17 · https://alt.xyz/itm/7d7a54ba-b463-42a7-aed9-3d6d4746c9a5/sold
+
+- **PSA 9**: 2 sales, newest 2026-12-04 at $233
+- **PSA 8**: 4 sales, newest 2026-11-11 at $170
+- **PSA 7**: 1 sale, newest 2026-10-13 at $50
+- **CGC 9**: 2 sales, newest 2026-10-25 at $100
+- **CGC 8**: 1 sale, newest 2026-10-25 at $195
+
+## 2010 Pokémon Heartgold Soulsilver Promos Pokémon Day Pikachu #78
+`pikachu-promo-78` · checked 2026-12-17 · https://alt.xyz/itm/344a927c-a2aa-4f7f-bd54-bbe753c7d565/sold
+
+- **PSA 10**: 1 sale, newest 2026-11-26 at $8,488
+- **PSA 9**: 4 sales, newest 2026-11-23 at $216
+- **PSA 8**: 3 sales, newest 2026-12-07 at $257
+- **CGC 8.5**: 1 sale, newest 2026-11-08 at $196
+
+## 2010 Pokémon Heartgold Soulsilver Psychic Energy #119
+`psychic-energy-119` · checked 2026-12-17 · https://alt.xyz/itm/e0b2656a-f7ef-4f84-afb6-9e65fae092eb/sold
+
+- **PSA 10**: 1 sale, newest 2026-11-13 at $1,499
+- **PSA 9**: 1 sale, newest 2026-11-13 at $200
+
+## 2010 Pokémon Heartgold Soulsilver Reverse Foil Arcanine #1
+`arcanine-reverse-holo-1` · checked 2026-12-17 · https://alt.xyz/itm/e74b3fe3-211c-43ba-95b7-93cc27737aa8/sold
+
+- **PSA 6**: 1 sale, newest 2026-09-29 at $60
+- **CGC 8.5**: 1 sale, newest 2026-11-02 at $300
+- **CGC 8**: 1 sale, newest 2026-12-15 at $60
+
+## 2010 Pokémon Heartgold Soulsilver Reverse Foil Dunsparce #41
+`dunsparce-reverse-holo-41` · checked 2026-12-17 · https://alt.xyz/itm/7aec1cb9-8e5e-476f-a8a0-5ce25ffb3f41/sold
+
+- **PSA 8**: 1 sale, newest 2026-09-22 at $203
+- **CGC 8.5**: 1 sale, newest 2026-10-15 at $50
+
+## 2010 Pokémon Heartgold Soulsilver Reverse Foil Growlithe #65
+`growlithe-reverse-holo-65` · checked 2026-12-17 · https://alt.xyz/itm/27b3e086-d09d-4930-a613-4c08da6964e0/sold
+
+- **BGS 8.5**: 1 sale, newest 2026-10-06 at $110
+- **CGC 7.5**: 1 sale, newest 2026-12-13 at $60
+
+## 2010 Pokémon Heartgold Soulsilver Reverse Foil Heracross U #43
+`heracross-u-reverse-holo-43` · checked 2026-12-17 · https://alt.xyz/itm/1a2e9aff-bf80-443d-8c36-135501ddb092/sold
+
+- **CGC 9**: 1 sale, newest 2026-10-13 at $100
+- **CGC 8.5**: 1 sale, newest 2026-11-25 at $55
+
+## 2010 Pokémon Heartgold Soulsilver Reverse Foil Hitmontop #5
+`hitmontop-reverse-holo-5` · checked 2026-12-17 · https://alt.xyz/itm/7a5f0dbf-7832-4e38-a60c-b6376db88c4f/sold
+
+- **PSA 9**: 1 sale, newest 2026-11-08 at $455
+- **CGC 10**: 1 sale, newest 2026-09-30 at $125
+
+## 2010 Pokémon Heartgold Soulsilver Reverse Foil Lapras R #24
+`lapras-r-reverse-holo-24` · checked 2026-12-17 · https://alt.xyz/itm/7c003c07-54d4-4a4a-83d6-8219ff7d48c9/sold
+
+- **PSA 8**: 1 sale, newest 2026-09-24 at $150
+- **CGC 9**: 1 sale, newest 2026-12-15 at $125
+
+## 2010 Pokémon Heartgold Soulsilver Reverse Foil Vulpix #87
+`vulpix-reverse-holo-87` · checked 2026-12-17 · https://alt.xyz/itm/c13073b8-3a51-44c7-82d7-33a025a8b521/sold
+
+- **PSA 9**: 1 sale, newest 2026-10-06 at $500
+- **PSA 6**: 1 sale, newest 2026-10-09 at $50
+
+## 2010 Pokémon Heartgold Soulsilver Reverse Foil Wooper #88
+`wooper-reverse-holo-88` · checked 2026-12-17 · https://alt.xyz/itm/74f1679e-3d12-4151-9bb7-ab392d2edfac/sold
+
+- **CGC 9**: 1 sale, newest 2026-10-19 at $200
+- **CGC 7.5**: 1 sale, newest 2026-11-22 at $65
+
+## 2010 Pokémon Heartgold Soulsilver Reverse Holo Slowking #12
+`slowking-reverse-holo-12` · checked 2026-12-17 · https://alt.xyz/itm/1be0f265-d1a0-48a9-a998-d3a657ce505d/sold
+
+- **CGC 10**: 1 sale, newest 2026-10-31 at $1,000
+- **CGC 8**: 1 sale, newest 2026-11-05 at $85
+
+## 2010 Pokémon Heartgold Soulsilver Sentret #80
+`sentret-80` · checked 2026-12-17 · https://alt.xyz/itm/7fffb790-fb61-4c25-b10b-5a66aff16ae3/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-05 at $149
+
+## 2010 Pokémon Heartgold Soulsilver Spanish Ampharos #105
+`ampharos-spanish-105` · checked 2026-12-17 · https://alt.xyz/itm/9ce1a865-3169-4728-9e4d-869bf15454a6/sold
+
+- **PSA 7**: 1 sale, newest 2026-11-08 at $199
+- **PSA 6**: 1 sale, newest 2026-09-22 at $60
+
+## 2010 Pokémon Heartgold Soulsilver Spanish Blissey Prime #106
+`blissey-prime-spanish-106` · checked 2026-12-17 · https://alt.xyz/itm/8d72ef2a-c38b-4c01-9bc2-89f72365bde3/sold
+
+- **PSA 9**: 1 sale, newest 2026-09-27 at $206
+- **PSA 8**: 2 sales, newest 2026-11-09 at $121
+
+## 2010 Pokémon Heartgold Soulsilver Spanish Feraligatr #108
+`feraligatr-spanish-108` · checked 2026-12-17 · https://alt.xyz/itm/578264b4-88f5-4995-abea-34ad6d19e16e/sold
+
+- **PSA 9**: 2 sales, newest 2026-11-29 at $170
+- **PSA 8**: 1 sale, newest 2026-10-11 at $600
+- **CGC 9**: 1 sale, newest 2026-09-24 at $90
+
+## 2010 Pokémon Heartgold Soulsilver Spanish Gyarados #123
+`gyarados-spanish-123` · checked 2026-12-17 · https://alt.xyz/itm/c1cd4c3b-6b6e-4eb8-a6b4-acfbae4c6369/sold
+
+- **CGC 9.5**: 1 sale, newest 2026-10-09 at $450
+- **CGC 9**: 1 sale, newest 2026-11-15 at $521
+
+## 2010 Pokémon Heartgold Soulsilver Spanish Gyarados #4
+`gyarados-spanish-4` · checked 2026-12-17 · https://alt.xyz/itm/da6a07b5-fcc5-47aa-b879-fb2873b9da9c/sold
+
+- **PSA 9**: 3 sales, newest 2026-12-02 at $95
+- **BGS 9**: 1 sale, newest 2026-10-15 at $150
+
+## 2010 Pokémon Heartgold Soulsilver Spanish Lugia Legend #113
+`lugia-legend-spanish-113` · checked 2026-12-17 · https://alt.xyz/itm/3d521339-8868-41d7-8489-f34ea8232304/sold
+
+- **PSA 8**: 3 sales, newest 2026-12-16 at $170
+- **CGC 9**: 1 sale, newest 2026-12-06 at $178
+
+## 2010 Pokémon Heartgold Soulsilver Spanish Lugia Legend #114
+`lugia-legend-spanish-114` · checked 2026-12-17 · https://alt.xyz/itm/fdfab1c9-da6b-492a-afa6-c6e9e164691b/sold
+
+- **PSA 8**: 2 sales, newest 2026-12-06 at $126
+
+## 2010 Pokémon Heartgold Soulsilver Spanish Raichu #10
+`raichu-spanish-10` · checked 2026-12-17 · https://alt.xyz/itm/c23c8948-feb3-4907-9fe0-95eb42fd707f/sold
+
+- **CGC 9.5**: 1 sale, newest 2026-11-16 at $150
+- **CGC 8.5**: 1 sale, newest 2026-09-29 at $55
+
+## 2010 Pokémon Heartgold Soulsilver Spanish Wobbuffet #13
+`wobbuffet-spanish-13` · checked 2026-12-17 · https://alt.xyz/itm/591fba1f-f4d2-40b6-9d64-432126e485bb/sold
+
+- **PSA 10**: 1 sale, newest 2026-09-28 at $500
+- **PSA 9**: 1 sale, newest 2026-11-13 at $60
+- **PSA 8**: 1 sale, newest 2026-11-24 at $50
+
+## 2010 Pokémon Heartgold Soulsilver Triumphant Holo Porygon Z #7
+`porygon-z-triumphant-holo-7` · checked 2026-12-17 · https://alt.xyz/itm/8bd9f0f9-ad2a-43ba-bb75-9ae9be9f76aa/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-13 at $1,630
+- **PSA 9**: 4 sales, newest 2026-12-09 at $190
+- **CGC 10**: 4 sales, newest 2026-12-02 at $122
+- **CGC 9.5**: 3 sales, newest 2026-10-19 at $65
+
+## 2010 Pokémon Heartgold Soulsilver Unleashed Alph Lithograph #96
+`alph-lithograph-unleashed-96` · checked 2026-12-17 · https://alt.xyz/itm/f3a59a4b-6050-4d06-8643-c803be67bbbc/sold
+
+- **PSA 9**: 1 sale, newest 2026-12-11 at $149
+- **PSA 8**: 4 sales, newest 2026-11-11 at $153
+- **PSA 7**: 1 sale, newest 2026-10-05 at $150
+- **PSA 6**: 1 sale, newest 2026-10-15 at $80
+
+## 2010 Pokémon Heartgold Soulsilver Water Energy #117
+`water-energy-117` · checked 2026-12-17 · https://alt.xyz/itm/79e5cc98-770f-44d2-bdef-ff060b50ff21/sold
+
+- **PSA 10**: 3 sales, newest 2026-11-15 at $1,189
+- **CGC 9**: 1 sale, newest 2026-10-21 at $80
+
+## 2010 Pokémon Heartgold Soulsilver Wobbuffet V #13
+`wobbuffet-v-13` · checked 2026-12-17 · https://alt.xyz/itm/683d8af3-ae16-472c-8c7d-dcb9e3f4674c/sold
+
+- **PSA 9**: 3 sales, newest 2026-11-08 at $500
+- **PSA 8**: 2 sales, newest 2026-11-29 at $82
+
+## 2010 Pokémon Heatgold and Soulsilver Triumphant Reverse Holo Kangaskhan #36
+`kangaskhan-heatgold-triumphant-reverse-holo-36` · checked 2026-12-17 · https://alt.xyz/itm/7dd62f7b-b2dd-4b46-a181-69919ee1efe9/sold
+
+- **PSA 9**: 1 sale, newest 2026-12-03 at $190
+- **PSA 6**: 1 sale, newest 2026-10-12 at $80
+
+## 2010 Pokémon Hs Triumphant Holo Altaria #2
+`altaria-hs-triumphant-holo-2` · checked 2026-12-17 · https://alt.xyz/itm/f2d5bf89-1d9f-4fc9-84a4-ecc2c37214e4/sold
+
+- **PSA 10**: 6 sales, newest 2026-12-03 at $3,360
+- **PSA 9**: 4 sales, newest 2026-11-09 at $400
+- **PSA 8**: 1 sale, newest 2026-12-03 at $58
+- **PSA 6**: 1 sale, newest 2026-11-01 at $50
+- **CGC 10**: 1 sale, newest 2026-09-22 at $159
+- **CGC 9.5**: 1 sale, newest 2026-10-25 at $108
+- **CGC 9**: 1 sale, newest 2026-10-15 at $100
+
+## 2010 Pokémon Hs Triumphant Holo Drapion #4
+`drapion-hs-triumphant-holo-4` · checked 2026-12-17 · https://alt.xyz/itm/8ea5286e-f2d4-4df7-bdb7-47368fda9d00/sold
+
+- **PSA 9**: 2 sales, newest 2026-11-08 at $52
+- **CGC 10**: 1 sale, newest 2026-10-23 at $123
+- **CGC 9**: 1 sale, newest 2026-10-01 at $90
+
+## 2010 Pokémon Hs Triumphant Holo Mamoswine #5
+`mamoswine-hs-triumphant-holo-5` · checked 2026-12-17 · https://alt.xyz/itm/880b1e56-353b-4159-8d33-681a17170512/sold
+
+- **PSA 10**: 4 sales, newest 2026-11-19 at $1,925
+- **PSA 9**: 5 sales, newest 2026-11-15 at $143
+- **PSA 8**: 2 sales, newest 2026-12-03 at $55
+- **CGC 9**: 1 sale, newest 2026-09-23 at $66
+
+## 2010 Pokémon Hs Triumphant Holo Rapidash #8
+`rapidash-hs-triumphant-holo-8` · checked 2026-12-17 · https://alt.xyz/itm/bc2d5c1e-eed6-48a8-b098-dfdf40631c34/sold
+
+- **PSA 10**: 4 sales, newest 2026-12-10 at $5,580
+- **PSA 9**: 6 sales, newest 2026-11-01 at $255
+- **PSA 8**: 2 sales, newest 2026-10-08 at $100
+- **PSA 1**: 1 sale, newest 2026-10-04 at $140
+- **CGC 10**: 1 sale, newest 2026-10-15 at $650
+- **CGC 9.5**: 1 sale, newest 2026-09-30 at $119
+- **CGC 9**: 2 sales, newest 2026-10-18 at $92
+- **CGC 8**: 1 sale, newest 2026-10-13 at $50
+- **BGS 9.5**: 1 sale, newest 2026-11-15 at $360
+
+## 2010 Pokémon Hs Triumphant Holo Victreebel #12
+`victreebel-hs-triumphant-holo-12` · checked 2026-12-17 · https://alt.xyz/itm/ff76f3fa-5729-4e76-ba2f-bff6d989bd7d/sold
+
+- **PSA 10**: 3 sales, newest 2026-10-25 at $2,697
+- **PSA 9**: 8 sales, newest 2026-12-06 at $65
+- **PSA 8**: 2 sales, newest 2026-12-03 at $50
+
+## 2010 Pokémon Hs Triumphant Reverse Holo Celebi #3
+`celebi-hs-triumphant-reverse-holo-3` · checked 2026-12-17 · https://alt.xyz/itm/62f1a58b-7364-4c9f-aaaa-5361d9dbbdea/sold
+
+- **PSA 9**: 4 sales, newest 2026-11-30 at $850
+- **PSA 8**: 1 sale, newest 2026-11-17 at $189
+- **PSA 7**: 1 sale, newest 2026-11-26 at $70
+- **PSA 6**: 1 sale, newest 2026-10-04 at $60
+- **CGC 9**: 1 sale, newest 2026-10-04 at $190
+- **CGC 7.5**: 1 sale, newest 2026-10-04 at $59
+
+## 2010 Pokémon Hs Triumphant Reverse Holo Ditto #17
+`ditto-hs-triumphant-reverse-holo-17` · checked 2026-12-17 · https://alt.xyz/itm/b47cb28b-80dd-4e15-98d6-a747b91c315e/sold
+
+- **PSA 9**: 1 sale, newest 2026-09-27 at $564
+- **PSA 8**: 1 sale, newest 2026-09-28 at $220
+- **PSA 7**: 1 sale, newest 2026-12-07 at $176
+- **PSA 5**: 1 sale, newest 2026-09-30 at $78
+- **CGC 9**: 1 sale, newest 2026-10-19 at $349
+- **BGS 8**: 1 sale, newest 2026-10-08 at $150
+- **CGC 7.5**: 1 sale, newest 2026-11-25 at $95
+
+## 2010 Pokémon Hs Triumphant Reverse Holo Dragonite #18
+`dragonite-hs-triumphant-reverse-holo-18` · checked 2026-12-17 · https://alt.xyz/itm/6823f72e-a263-439e-ba7a-cb145c6f57e2/sold
+
+- **PSA 9**: 2 sales, newest 2026-10-10 at $3,200
+- **PSA 8**: 1 sale, newest 2026-10-18 at $500
+- **PSA 7**: 2 sales, newest 2026-12-11 at $203
+- **PSA 6**: 1 sale, newest 2026-10-25 at $74
+- **PSA 5**: 1 sale, newest 2026-11-18 at $66
+
+## 2010 Pokémon Hs Triumphant Reverse Holo Dratini #62
+`dratini-hs-triumphant-reverse-holo-62` · checked 2026-12-17 · https://alt.xyz/itm/aef35360-9b81-4910-90d3-8e6cba835ace/sold
+
+- **PSA 9**: 1 sale, newest 2026-11-15 at $312
+- **PSA 8**: 2 sales, newest 2026-11-01 at $124
+- **CGC 10**: 2 sales, newest 2026-10-06 at $320
+
+## 2010 Pokémon Hs Triumphant Reverse Holo Electrode #34
+`electrode-hs-triumphant-reverse-holo-34` · checked 2026-12-17 · https://alt.xyz/itm/718772f8-973d-4776-a05d-e8fce87d3978/sold
+
+- **PSA 8**: 2 sales, newest 2026-12-03 at $73
+
+## 2010 Pokémon Hs Triumphant Reverse Holo Gastly #63
+`gastly-hs-triumphant-reverse-holo-63` · checked 2026-12-17 · https://alt.xyz/itm/82736ce4-546d-4d8f-8008-5093dcaf6bef/sold
+
+- **PSA 9**: 1 sale, newest 2026-09-23 at $450
+- **PSA 8**: 2 sales, newest 2026-12-04 at $275
+- **PSA 7**: 1 sale, newest 2026-11-01 at $74
+
+## 2010 Pokémon Hs Triumphant Reverse Holo Golduck #22
+`golduck-hs-triumphant-reverse-holo-22` · checked 2026-12-17 · https://alt.xyz/itm/e0e3d530-932e-404b-bce1-0dedb4a500d5/sold
+
+- **PSA 8**: 1 sale, newest 2026-10-18 at $124
+- **PSA 7**: 1 sale, newest 2026-11-01 at $67
+- **CGC 9**: 2 sales, newest 2026-10-04 at $50
+
+## 2010 Pokémon Hs Triumphant Reverse Holo Haunter #35
+`haunter-hs-triumphant-reverse-holo-35` · checked 2026-12-17 · https://alt.xyz/itm/3231e287-3c0c-466c-aeae-ae3d49266155/sold
+
+- **PSA 9**: 1 sale, newest 2026-09-25 at $640
+- **PSA 8**: 2 sales, newest 2026-12-04 at $330
+
+## 2010 Pokémon Hs Triumphant Reverse Holo Machoke #40
+`machoke-hs-triumphant-reverse-holo-40` · checked 2026-12-17 · https://alt.xyz/itm/8d040d67-1fd5-4a84-a624-67018bfc99e7/sold
+
+- **PSA 8**: 1 sale, newest 2026-12-03 at $85
+- **CGC 10**: 1 sale, newest 2026-10-11 at $420
+
+## 2010 Pokémon Hs Triumphant Reverse Holo Nidoqueen #28
+`nidoqueen-hs-triumphant-reverse-holo-28` · checked 2026-12-17 · https://alt.xyz/itm/a40ce32d-e1ab-4800-a5f3-d6723ea3d318/sold
+
+- **PSA 9**: 1 sale, newest 2026-10-28 at $275
+- **PSA 8**: 2 sales, newest 2026-10-12 at $75
+- **CGC 10**: 1 sale, newest 2026-09-26 at $190
+
+## 2010 Pokémon Hs Triumphant Reverse Holo Pidgeot #29
+`pidgeot-hs-triumphant-reverse-holo-29` · checked 2026-12-17 · https://alt.xyz/itm/cfb9728c-3874-4517-8789-aabd6dcef63d/sold
+
+- **PSA 9**: 1 sale, newest 2026-09-20 at $168
+- **CGC 10**: 1 sale, newest 2026-09-29 at $179
+
+## 2010 Pokémon Hs Triumphant Reverse Holo Psyduck #74
+`psyduck-hs-triumphant-reverse-holo-74` · checked 2026-12-17 · https://alt.xyz/itm/cdd4634f-15e4-45e4-a328-b28107fb739e/sold
+
+- **PSA 8**: 1 sale, newest 2026-10-15 at $1,200
+- **PSA 7**: 3 sales, newest 2026-10-06 at $500
+- **PSA 6**: 1 sale, newest 2026-10-11 at $335
+- **CGC 6**: 1 sale, newest 2026-11-21 at $500
+
+## 2010 Pokémon Hs Triumphant Reverse Holo Wailord #31
+`wailord-hs-triumphant-reverse-holo-31` · checked 2026-12-17 · https://alt.xyz/itm/819c25c4-9bca-41cb-ae2b-2c6b25b35250/sold
+
+- **PSA 9**: 2 sales, newest 2026-11-27 at $984
+- **PSA 6**: 1 sale, newest 2026-10-04 at $70
+
+## 2010 Pokémon Hs Unleashed Holo Politoed-Reverse Foil #7
+`politoed-reverse-foil-hs-unleashed-reverse-holo-7` · checked 2026-12-17 · https://alt.xyz/itm/2b2de419-9c70-41a9-8339-f560c34ec267/sold
+
+- **PSA 8**: 1 sale, newest 2026-12-04 at $50
+- **PSA 7**: 1 sale, newest 2026-11-15 at $53
+
+## 2010 Pokémon Hs Unleashed Holo Shaymin #8
+`shaymin-hs-unleashed-holo-8` · checked 2026-12-17 · https://alt.xyz/itm/efef7281-461d-4df1-b963-7114a77ba96c/sold
+
+- **PSA 9**: 1 sale, newest 2026-09-20 at $180
+- **PSA 8**: 2 sales, newest 2026-12-02 at $120
+- **PSA 7**: 1 sale, newest 2026-10-11 at $65
+- **CGC 10**: 1 sale, newest 2026-10-31 at $2,500
+
+## 2010 Pokémon Hs Unleashed Holo Wartortle #42
+`wartortle-hs-unleashed-holo-42` · checked 2026-12-17 · https://alt.xyz/itm/fc895828-306a-4a8b-aa34-e03ac63d2e19/sold
+
+- **PSA 8**: 1 sale, newest 2026-10-28 at $100
+- **CGC 9**: 1 sale, newest 2026-10-18 at $67
+
+## 2010 Pokémon Hs Unleashed Promos Blastoise #13b95
+`blastoise-hs-unleashed-promo-13b95` · checked 2026-12-17 · https://alt.xyz/itm/ba1f98d0-58b9-4279-adcc-3ab28c97aeef/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-29 at $8,540
+- **PSA 9**: 3 sales, newest 2026-10-21 at $2,922
+- **PSA 8**: 1 sale, newest 2026-10-25 at $988
+- **PSA 7**: 2 sales, newest 2026-11-05 at $975
+
+## 2010 Pokémon Hs Unleashed Promos Crobat #1495
+`crobat-hs-unleashed-promo-1495` · checked 2026-12-17 · https://alt.xyz/itm/8ca775aa-8177-4b95-977e-f8f18f291401/sold
+
+- **PSA 10**: 3 sales, newest 2026-10-27 at $1,756
+- **PSA 9**: 4 sales, newest 2026-11-27 at $100
+- **PSA 8**: 1 sale, newest 2026-10-14 at $80
+- **CGC 10**: 2 sales, newest 2026-11-07 at $100
+
+## 2010 Pokémon Hs Unleashed Promos Poliwag #58b95
+`poliwag-hs-unleashed-promo-58b95` · checked 2026-12-17 · https://alt.xyz/itm/2cc95c98-5eea-47bb-b6b5-6f2636483b2f/sold
+
+- **PSA 9**: 4 sales, newest 2026-11-07 at $400
+- **PSA 8**: 2 sales, newest 2026-11-15 at $113
+
+## 2010 Pokémon Hs Unleashed Promos Poliwhirl #37b95
+`poliwhirl-hs-unleashed-promo-37b95` · checked 2026-12-17 · https://alt.xyz/itm/9b150149-3bab-4a76-91db-dcc8964d962b/sold
+
+- **PSA 10**: 1 sale, newest 2026-12-11 at $4,450
+- **PSA 9**: 1 sale, newest 2026-10-10 at $550
+- **PSA 8**: 1 sale, newest 2026-11-12 at $350
+- **CGC 10**: 1 sale, newest 2026-12-06 at $315
+
+## 2010 Pokémon Hs Unleashed Reverse Holo Larvitar #50
+`larvitar-hs-unleashed-reverse-holo-50` · checked 2026-12-17 · https://alt.xyz/itm/19d52b53-e02b-487b-a951-23323cbbd503/sold
+
+- **PSA 9**: 1 sale, newest 2026-10-02 at $300
+- **PSA 8**: 1 sale, newest 2026-10-14 at $350
+- **PSA 7**: 1 sale, newest 2026-11-15 at $51
+
+## 2010 Pokémon Hs Unleashed Reverse Holo Magmortar #2
+`magmortar-hs-unleashed-reverse-holo-2` · checked 2026-12-17 · https://alt.xyz/itm/1efeb88b-7bb6-4cd3-9bb5-b5c7fdaaddfe/sold
+
+- **PSA 9**: 1 sale, newest 2026-09-28 at $128
+- **CGC 8.5**: 1 sale, newest 2026-10-04 at $60
+- **CGC 6.5**: 1 sale, newest 2026-10-16 at $50
+
+## 2010 Pokémon Hs Unleashed Reverse Holo Manaphy #3
+`manaphy-hs-unleashed-reverse-holo-3` · checked 2026-12-17 · https://alt.xyz/itm/be681d5a-34c3-43fd-a7b8-e6f5dc67ff59/sold
+
+- **CGC 9**: 1 sale, newest 2026-09-27 at $84
+- **BGS 9**: 1 sale, newest 2026-11-04 at $51
+
+## 2010 Pokémon Hs Unleashed Reverse Holo Metagross #4
+`metagross-hs-unleashed-reverse-holo-4` · checked 2026-12-17 · https://alt.xyz/itm/2bdb4c4d-6368-41ee-aaca-1072f3fe121c/sold
+
+- **PSA 8**: 1 sale, newest 2026-10-24 at $138
+- **PSA 7**: 1 sale, newest 2026-11-15 at $100
+
+## 2010 Pokémon Hs Unleashed Reverse Holo Plusle #36
+`plusle-hs-unleashed-reverse-holo-36` · checked 2026-12-17 · https://alt.xyz/itm/10f786e6-5c29-4002-a4bd-6351439c0a68/sold
+
+- **PSA 9**: 1 sale, newest 2026-10-02 at $199
+- **PSA 8**: 1 sale, newest 2026-11-15 at $123
+
+## 2010 Pokémon Hs Unleashed Reverse Holo Poliwrath #21
+`poliwrath-hs-unleashed-reverse-holo-21` · checked 2026-12-17 · https://alt.xyz/itm/0523be8d-0aee-45c9-9389-2b12bb871586/sold
+
+- **PSA 8**: 1 sale, newest 2026-12-14 at $130
+- **PSA 6**: 1 sale, newest 2026-10-09 at $50
+
+## 2010 Pokémon Hs Unleashed Reverse Holo Steelix #24
+`steelix-hs-unleashed-reverse-holo-24` · checked 2026-12-17 · https://alt.xyz/itm/b6244985-a57b-494c-b0a5-9ee6237328c0/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-29 at $510
+
+## 2010 Pokémon Hs Unleashed Reverse Holo Tyranitar #26
+`tyranitar-hs-unleashed-reverse-holo-26` · checked 2026-12-17 · https://alt.xyz/itm/1fe72239-32f7-43f9-8a7c-3866332ea015/sold
+
+- **PSA 7**: 1 sale, newest 2026-12-06 at $53
+- **CGC 8.5**: 1 sale, newest 2026-09-27 at $56
+- **CGC 4.5**: 1 sale, newest 2026-10-24 at $60
+
+## 2010 Pokémon Hs Unleashed Reverse Holo Vulpix #68
+`vulpix-hs-unleashed-reverse-holo-68` · checked 2026-12-17 · https://alt.xyz/itm/7750849b-4a1c-4c63-9fab-5816bd23b633/sold
+
+- **PSA 8**: 1 sale, newest 2026-11-15 at $72
+- **CGC 9**: 1 sale, newest 2026-10-02 at $85
+
+## 2010 Pokémon Japanese Black & White Black Collection Gothitelle-Holo #28
+`gothitelle-holo-japanese-holo-28` · checked 2026-12-17 · https://alt.xyz/itm/81a79381-18ea-42dd-94d5-f89e3aa96e3b/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-23 at $190
+
+## 2010 Pokémon Japanese Black & White Promo Black & White Collection Zoroark #7
+`zoroark-japanese-promo-7` · checked 2026-12-17 · https://alt.xyz/itm/46a6e25a-9634-4b15-9d96-dc6aa1f321af/sold
+
+- **PSA 10**: 1 sale, newest 2026-12-06 at $550
+- **PSA 9**: 1 sale, newest 2026-10-25 at $114
+
 ## 2010 Pokémon Japanese Black & White Promo Center 15th Anniversary Full Art Pikachu #229
 `15th-anniversary-full-art-pikachu-bw-promo-center-229` · checked 2026-12-11 · https://alt.xyz/itm/1c519f53-42e7-4c66-abf3-23b1abaf7061/sold
 
@@ -66363,6 +68848,74 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2026-05-10 at $2,300
 - **CGC Pristine 10**: 2 sales, newest 2026-08-06 at $17,640
 
+## 2010 Pokémon Japanese Black & White White Collection Samurott #13
+`samurott-japanese-13` · checked 2026-12-17 · https://alt.xyz/itm/3197b121-fb92-42eb-88e7-e0fb03912f62/sold
+
+- **PSA 10**: 1 sale, newest 2026-11-04 at $350
+- **PSA 9**: 1 sale, newest 2026-10-20 at $75
+
+## 2010 Pokémon Japanese Black & White White Collection-1st Edition Thundurus #19
+`thundurus-japanese-1st-edition-19` · checked 2026-12-17 · https://alt.xyz/itm/c5ca4282-22ec-44c7-a352-729ebf27b288/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-25 at $204
+- **PSA 9**: 1 sale, newest 2026-10-05 at $52
+
+## 2010 Pokémon Japanese Clash At the Summit 1st Edition Ambipom-Reverse Foil #69
+`ambipom-reverse-foil-japanese-clash-at-summit-1st-edition-reverse-holo-69` · checked 2026-12-17 · https://alt.xyz/itm/e549b182-06de-4e82-a75f-0cedc3f879a8/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-25 at $229
+
+## 2010 Pokémon Japanese Clash At the Summit 1st Edition Bronzor-Reverse Foil #56
+`bronzor-reverse-foil-japanese-clash-at-summit-1st-edition-reverse-holo-56` · checked 2026-12-17 · https://alt.xyz/itm/d90ccdd4-a757-4810-a458-a6233e071b6b/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-18 at $139
+- **PSA 9**: 1 sale, newest 2026-10-11 at $60
+
+## 2010 Pokémon Japanese Clash At the Summit 1st Edition Celebi-Reverse Foil #37
+`celebi-reverse-foil-japanese-clash-at-summit-1st-edition-reverse-holo-37` · checked 2026-12-17 · https://alt.xyz/itm/6337d6c7-d592-489c-bd8f-eebcd0cd423b/sold
+
+- **PSA 10**: 1 sale, newest 2026-09-30 at $730
+- **PSA 9**: 2 sales, newest 2026-11-04 at $158
+- **CGC 10**: 1 sale, newest 2026-12-05 at $200
+
+## 2010 Pokémon Japanese Clash At the Summit 1st Edition Electabuzz-Reverse Foil #29
+`electabuzz-reverse-foil-japanese-clash-at-summit-1st-edition-reverse-holo-29` · checked 2026-12-17 · https://alt.xyz/itm/8320f043-e3c5-4507-9cf2-79c68ea74f20/sold
+
+- **PSA 10**: 4 sales, newest 2026-11-21 at $249
+
+## 2010 Pokémon Japanese Clash At the Summit 1st Edition Indigo Plateau-Reverse Foil #79
+`indigo-plateau-reverse-foil-japanese-clash-at-summit-1st-edition-reverse-holo-79` · checked 2026-12-17 · https://alt.xyz/itm/80cb1389-6d12-4af2-a617-b7aeb114bd35/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-14 at $784
+- **CGC 10**: 1 sale, newest 2026-10-22 at $340
+
+## 2010 Pokémon Japanese Clash At the Summit 1st Edition Luvdisc-Reverse Foil #24
+`luvdisc-reverse-foil-japanese-clash-at-summit-1st-edition-reverse-holo-24` · checked 2026-12-17 · https://alt.xyz/itm/a5027fc3-6461-4156-b78b-d6c0b6653d6a/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-08 at $176
+- **PSA 9**: 1 sale, newest 2026-11-22 at $56
+
+## 2010 Pokémon Japanese Clash At the Summit 1st Edition Machamp-Reverse #45
+`machamp-reverse-japanese-clash-at-summit-1st-edition-reverse-holo-45` · checked 2026-12-17 · https://alt.xyz/itm/73ea01d9-1a3a-44e7-9dc5-5889f7d9327a/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-09 at $1,200
+- **PSA 9**: 1 sale, newest 2026-11-21 at $290
+
+## 2010 Pokémon Japanese Clash At the Summit 1st Edition Magby-Reverse Foil #12
+`magby-reverse-foil-japanese-clash-at-summit-1st-edition-reverse-holo-12` · checked 2026-12-17 · https://alt.xyz/itm/f5c574b4-9daa-4b00-b1f4-f6a192341a6f/sold
+
+- **PSA 9**: 2 sales, newest 2026-10-30 at $59
+
+## 2010 Pokémon Japanese Clash At the Summit 1st Edition Magmar-Reverse #13
+`magmar-reverse-japanese-clash-at-summit-1st-edition-reverse-holo-13` · checked 2026-12-17 · https://alt.xyz/itm/08619127-7b58-4243-a39c-24b2ea1a58a2/sold
+
+- **PSA 10**: 3 sales, newest 2026-10-17 at $1,000
+
+## 2010 Pokémon Japanese Clash At the Summit 1st Edition Magmortar-Reverse Foil #14
+`magmortar-reverse-foil-japanese-clash-at-summit-1st-edition-reverse-holo-14` · checked 2026-12-17 · https://alt.xyz/itm/27afe5bd-a3d2-4508-9213-8d5b10b0c2db/sold
+
+- **PSA 10**: 3 sales, newest 2026-12-03 at $235
+
 ## 2010 Pokémon Japanese Clash at the Summit 1st Edition Palkia & Dialga LEGEND #72 Holo
 `palkia-dialga-legend-japanese-clash-at-the-summit-1st-edition-holo-72` · checked 2026-12-11 · https://alt.xyz/itm/36967aec-2124-4eaf-b0a5-0abb2f8c83cb/sold
 
@@ -66375,6 +68928,46 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-09-07 at $143
 - **CGC 7**: 1 sale, newest 2026-01-11 at $29
 - **BGS 8.5**: 1 sale, newest 2026-08-17 at $118
+
+## 2010 Pokémon Japanese Clash At the Summit 1st Edition Pidgeotto-Reverse Foil #59
+`pidgeotto-reverse-foil-japanese-clash-at-summit-1st-edition-reverse-holo-59` · checked 2026-12-17 · https://alt.xyz/itm/aac5f792-9e66-40ac-8141-8fbd6a501acf/sold
+
+- **PSA 10**: 2 sales, newest 2026-12-13 at $139
+- **PSA 9**: 1 sale, newest 2026-10-22 at $59
+
+## 2010 Pokémon Japanese Clash At the Summit 1st Edition Rapidash #11
+`rapidash-japanese-clash-at-summit-1st-edition-11` · checked 2026-12-17 · https://alt.xyz/itm/03b638dd-3541-4e0d-bd2e-247810642079/sold
+
+- **PSA 10**: 7 sales, newest 2026-11-22 at $350
+- **PSA 9**: 1 sale, newest 2026-10-14 at $150
+- **CGC 10**: 1 sale, newest 2026-11-03 at $94
+
+## 2010 Pokémon Japanese Clash At the Summit 1st Edition Reverse Holo Yanmega #6
+`yanmega-japanese-clash-at-summit-1st-edition-reverse-holo-6` · checked 2026-12-17 · https://alt.xyz/itm/efb0d1b9-ff92-4a15-824e-9ef3aa151057/sold
+
+- **PSA 9**: 2 sales, newest 2026-11-19 at $175
+
+## 2010 Pokémon Japanese Clash At the Summit 1st Edition Wailord-Reverse Foil #23
+`wailord-reverse-foil-japanese-clash-at-summit-1st-edition-reverse-holo-23` · checked 2026-12-17 · https://alt.xyz/itm/c8c9ed22-efd4-4a91-a459-b69063645577/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-05 at $350
+
+## 2010 Pokémon Japanese Clash At the Summit Machamp #45
+`machamp-japanese-clash-at-summit-45` · checked 2026-12-17 · https://alt.xyz/itm/c025c33f-28f7-41d5-ab30-60f853031ccd/sold
+
+- **PSA 10**: 3 sales, newest 2026-11-29 at $605
+
+## 2010 Pokémon Japanese Clash At the Summit Reverse Foil 1st Edition Machop #42
+`machop-japanese-clash-at-summit-1st-edition-reverse-holo-42` · checked 2026-12-17 · https://alt.xyz/itm/271cc01c-9a3b-4767-b70a-f67cf2f956b0/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-09 at $236
+- **CGC 10**: 1 sale, newest 2026-12-08 at $50
+
+## 2010 Pokémon Japanese Clash At the Summit Reverse Foil 1st Edition Porygon2 #66
+`porygon2-japanese-clash-at-summit-1st-edition-reverse-holo-66` · checked 2026-12-17 · https://alt.xyz/itm/45e764c0-9c02-4338-925c-87be260e8d6b/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-15 at $900
+- **PSA 9**: 1 sale, newest 2026-11-14 at $180
 
 ## 2010 Pokémon Japanese HeartGold & SoulSilver Reviving Legends 1st Edition Tyranitar #44 Holo
 `tyranitar-japanese-reviving-legends-1st-edition-holo-44` · checked 2026-12-12 · https://alt.xyz/itm/ca072064-ebdb-4ffe-acd9-f68f33c5a521/sold
@@ -66406,6 +68999,51 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 4**: 1 sale, newest 2026-11-15 at $77
 - **CGC 4.5**: 1 sale, newest 2026-11-29 at $70
 
+## 2010 Pokémon Japanese Promo Challenge Battle/August Porygon2 #78
+`porygon2-japanese-promo-78` · checked 2026-12-17 · https://alt.xyz/itm/54940eb9-97b2-4166-8cb0-c83913da0cba/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-07 at $460
+- **PSA 9**: 1 sale, newest 2026-11-19 at $102
+
+## 2010 Pokémon Japanese Promo Clash At the Summit-Jumbo Celebi/Zorua
+`celebi-zorua-japanese-promo` · checked 2026-12-17 · https://alt.xyz/itm/6dd1c7fe-3cad-42e3-a0a1-6f04e609c6ac/sold
+
+- **PSA 9**: 2 sales, newest 2026-11-28 at $599
+- **PSA 8**: 1 sale, newest 2026-11-28 at $180
+
+## 2010 Pokémon Japanese Promo Holo Reviving Legends Prize Scyther #49
+`scyther-japanese-promo-holo-49` · checked 2026-12-17 · https://alt.xyz/itm/25c18350-c9bb-418c-a883-688e2c61ea4c/sold
+
+- **PSA 10**: 5 sales, newest 2026-11-29 at $1,050
+- **PSA 9**: 3 sales, newest 2026-11-26 at $500
+- **PSA 6**: 1 sale, newest 2026-12-01 at $282
+
+## 2010 Pokémon Japanese Promo L3 Purchase Campaign-Jumbo Zoroark/Lgndry Pkmn
+`zoroark-lgndry-pkmn-japanese-promo` · checked 2026-12-17 · https://alt.xyz/itm/5b0e145c-7d28-46fb-bf4b-b13bc4f2e622/sold
+
+- **PSA 9**: 1 sale, newest 2026-10-23 at $265
+- **PSA 8**: 1 sale, newest 2026-10-20 at $128
+
+## 2010 Pokémon Japanese Promo L3 Purchase Campaign-Jumbo Zorua and Celebi
+`zorua-and-celebi-japanese-promo` · checked 2026-12-17 · https://alt.xyz/itm/99052aea-993b-4e71-b5bf-432ec0432b10/sold
+
+- **PSA 8**: 2 sales, newest 2026-11-18 at $115
+
+## 2010 Pokémon Japanese Promo Lost Link Prize Holo Zangoose #56
+`zangoose-japanese-promo-holo-56` · checked 2026-12-17 · https://alt.xyz/itm/20f8ea5f-6203-4510-96f5-984c698858af/sold
+
+- **PSA 10**: 6 sales, newest 2026-10-08 at $500
+- **PSA 9**: 2 sales, newest 2026-10-23 at $99
+- **CGC 10**: 1 sale, newest 2026-10-18 at $198
+- **CGC 9**: 1 sale, newest 2026-10-29 at $150
+- **CGC 8.5**: 1 sale, newest 2026-10-11 at $86
+
+## 2010 Pokémon Japanese Promo Plaza Challenge Winner Victory Medal #042LP
+`victory-medal-japanese-promo-42` · checked 2026-12-17 · https://alt.xyz/itm/cb35dcf2-176a-4318-a3fd-30b85971cc22/sold
+
+- **PSA 10**: 5 sales, newest 2026-12-06 at $2,640
+- **PSA 9**: 1 sale, newest 2026-10-18 at $324
+
 ## 2010 Pokémon Japanese Reviving Legends 1st Edition Espeon #24 Holo
 `espeon-japanese-reviving-legends-1st-edition-holo-24` · checked 2026-12-11 · https://alt.xyz/itm/55bff4c9-e0a5-451e-986a-2022c569e57e/sold
 
@@ -66419,10 +69057,81 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 10**: 2 sales, newest 2026-11-15 at $610
 - **BGS 9**: 1 sale, newest 2026-08-09 at $94
 
+## 2010 Pokémon Japanese Reviving Legends 1st Edition Espeon-Reverse #24
+`espeon-reverse-japanese-reviving-legends-1st-edition-reverse-holo-24` · checked 2026-12-17 · https://alt.xyz/itm/8070f702-60c2-474d-b4a4-db0e3a3dafd5/sold
+
+- **PSA 10**: 5 sales, newest 2026-12-13 at $817
+
+## 2010 Pokémon Japanese Reviving Legends 1st Edition Muk-Reverse #23
+`muk-reverse-japanese-reviving-legends-1st-edition-reverse-holo-23` · checked 2026-12-17 · https://alt.xyz/itm/22ca1bc5-b53d-4933-ae7e-30b31cbaf81b/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-15 at $234
+
+## 2010 Pokémon Japanese Reviving Legends 1st Edition Oddish-Reverse Foil #1
+`oddish-reverse-foil-japanese-reviving-legends-1st-edition-reverse-holo-1` · checked 2026-12-17 · https://alt.xyz/itm/4a9bb2a4-4c42-4cd5-9b4d-850b33fea8d7/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-29 at $220
+- **PSA 9**: 1 sale, newest 2026-10-08 at $65
+
+## 2010 Pokémon Japanese Reviving Legends 1st Edition Pupitar-Reverse Foil #34
+`pupitar-reverse-foil-japanese-reviving-legends-1st-edition-reverse-holo-34` · checked 2026-12-17 · https://alt.xyz/itm/1f70e0fc-f539-4a31-806a-320d10564684/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-15 at $140
+
 ## 2010 Pokémon Japanese Reviving Legends 1st Edition Raikou & Suicune LEGEND (Top) #67 Holo
 `raikou-suicune-legend-japanese-reviving-legends-1st-edition-holo-67` · checked 2026-12-05 · -
 
 - **PSA 10**: 1 sale, newest 2026-12-03 at $580
+
+## 2010 Pokémon Japanese Reviving Legends 1st Edition Rare Candy-Reverse Foil #71
+`rare-candy-reverse-foil-japanese-reviving-legends-1st-edition-reverse-holo-71` · checked 2026-12-17 · https://alt.xyz/itm/aa76f5e1-546f-4622-b869-e650669d7222/sold
+
+- **PSA 10**: 2 sales, newest 2026-09-28 at $310
+- **PSA 9**: 2 sales, newest 2026-12-01 at $360
+
+## 2010 Pokémon Japanese Reviving Legends 1st Edition Raticate-Reverse Foil #55
+`raticate-reverse-foil-japanese-reviving-legends-1st-edition-reverse-holo-55` · checked 2026-12-17 · https://alt.xyz/itm/a4dde368-c206-4e32-88a3-f3f8911fb168/sold
+
+- **PSA 10**: 2 sales, newest 2026-09-24 at $104
+
+## 2010 Pokémon Japanese Reviving Legends 1st Edition Rattata-Reverse Foil #54
+`rattata-reverse-foil-japanese-reviving-legends-1st-edition-reverse-holo-54` · checked 2026-12-17 · https://alt.xyz/itm/0d8036f8-e484-4a7d-8f34-9f05e32aa61d/sold
+
+- **PSA 10**: 2 sales, newest 2026-09-23 at $125
+
+## 2010 Pokémon Japanese Reviving Legends 1st Edition Rotom-Reverse Foil #21
+`rotom-reverse-foil-japanese-reviving-legends-1st-edition-reverse-holo-21` · checked 2026-12-17 · https://alt.xyz/itm/8ec7c3aa-2bd4-4d5d-b938-f5cbb6b2a85d/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-13 at $221
+
+## 2010 Pokémon Japanese Reviving Legends 1st Edition Scyther-Reverse #5
+`scyther-reverse-japanese-reviving-legends-1st-edition-reverse-holo-5` · checked 2026-12-17 · https://alt.xyz/itm/58837d63-70b7-4431-9deb-51848a060884/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-21 at $301
+
+## 2010 Pokémon Japanese Reviving Legends 1st Edition Sneasel-Reverse Foil #40
+`sneasel-reverse-foil-japanese-reviving-legends-1st-edition-reverse-holo-40` · checked 2026-12-17 · https://alt.xyz/itm/c38e1210-8d6f-4681-b9c7-c753056e4cf0/sold
+
+- **PSA 10**: 4 sales, newest 2026-10-06 at $235
+
+## 2010 Pokémon Japanese Reviving Legends 1st Edition Togekiss-Reverse Foil #61
+`togekiss-reverse-foil-japanese-reviving-legends-1st-edition-reverse-holo-61` · checked 2026-12-17 · https://alt.xyz/itm/2cca1606-4b2c-4377-b7ef-7c9dd0e04311/sold
+
+- **PSA 10**: 2 sales, newest 2026-12-06 at $300
+
+## 2010 Pokémon Japanese Reviving Legends 1st Edition Vaporeon Reverse Foil #16
+`vaporeon-reverse-foil-japanese-reviving-legends-1st-edition-reverse-holo-16` · checked 2026-12-17 · https://alt.xyz/itm/d772145e-ebc6-4bc8-8ca1-784bb7e12767/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-15 at $612
+
+## 2010 Pokémon Japanese Reviving Legends Reverse Holo 1st Edition Burned Tower #078
+`burned-tower-japanese-reviving-legends-1st-edition-reverse-holo-78` · checked 2026-12-17 · https://alt.xyz/itm/4200271f-d3d6-47cc-be7a-cde5242c62e8/sold
+
+- **PSA 10**: 1 sale, newest 2026-09-30 at $1,000
+- **PSA 9**: 2 sales, newest 2026-11-25 at $71
+- **PSA 8**: 1 sale, newest 2026-11-14 at $108
+- **PSA 7**: 1 sale, newest 2026-11-22 at $99
+- **BGS 9.5**: 1 sale, newest 2026-10-01 at $396
 
 ## 2010 Pokémon Japanese Reviving Legends Unlimited Tyranitar #44 Super Rare
 `tyranitar-japanese-reviving-legends-unlimited-super-rare-44` · checked 2026-12-13 · https://alt.xyz/itm/683ccac9-03fe-40d5-b5f3-0a54cbfc14ab/sold
@@ -66432,6 +69141,1079 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 4 sales, newest 2026-12-11 at $242
 - **PSA 1**: 1 sale, newest 2026-06-05 at $230
 - **CGC 5.5**: 1 sale, newest 2026-11-08 at $192
+
+## 2010 Pokémon Japanese Steelix Constructed Standard Deck 1st Edition Pokémon Collector #17
+`pokemon-collector-japanese-steelix-constructed-standard-deck-1st-edition-17` · checked 2026-12-17 · https://alt.xyz/itm/c7cad1b1-30f7-4b12-a0be-2bf727ab10d9/sold
+
+- **PSA 10**: 3 sales, newest 2026-11-02 at $141
+
+## 2010 Pokémon Japanese Steelix Constructed Standard Deck 1st Edition Switch #12
+`switch-japanese-steelix-constructed-standard-deck-1st-edition-12` · checked 2026-12-17 · https://alt.xyz/itm/206b5818-9166-4ea6-a5bc-1d2c43560db6/sold
+
+- **PSA 10**: 3 sales, newest 2026-10-31 at $95
+
+## 2010 Pokémon Japanese Tyranitar Constructed Standard Deck 1st Edition Tyranitar #9
+`tyranitar-japanese-constructed-standard-deck-1st-edition-9` · checked 2026-12-17 · https://alt.xyz/itm/0eed6138-dce0-4d8d-a08f-cdc61d14c743/sold, https://alt.xyz/itm/b776b263-8a7f-4635-a8f2-bd85b9656f25/sold
+
+- **PSA 10**: 4 sales, newest 2026-12-15 at $560
+- **PSA 9**: 2 sales, newest 2026-10-23 at $138
+- **BBlack Label 10**: 1 sale, newest 2026-10-15 at $9,648
+
+## 2010 Pokémon Japanese Tyranitar Constructed Standard Deck Constructed Standard Dk. Larvitar #3
+`larvitar-japanese-tyranitar-constructed-standard-deck-3` · checked 2026-12-17 · https://alt.xyz/itm/0810afb3-ac0d-4a82-b3ea-83f59e84e692/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-14 at $183
+
+## 2010 Pokémon Japanese Tyranitar Constructed Standard Deck Constructed Standard Dk. Prof.Elm's Trn.Method #14
+`prof-elms-trn-method-japanese-tyranitar-constructed-standard-deck-14` · checked 2026-12-17 · https://alt.xyz/itm/ebc69b32-2d99-45f9-a56c-15ee202adbe8/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-14 at $76
+
+## 2010 Pokémon Legend Clash At the Summit Japanese 1st Edition Electabuzz #29
+`electabuzz-japanese-legend-clash-at-summit-1st-edition-29` · checked 2026-12-17 · https://alt.xyz/itm/719e3b6f-90c6-41a7-b719-4cff8a129b83/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-03 at $131
+
+## 2010 Pokémon Legend Clash At the Summit Japanese 1st Edition Holo Electivire #30
+`electivire-japanese-legend-clash-at-summit-1st-edition-holo-30` · checked 2026-12-17 · https://alt.xyz/itm/0ddfe5c0-6105-4029-a029-7deaeba9b53f/sold
+
+- **PSA 10**: 3 sales, newest 2026-11-09 at $143
+- **PSA 9**: 1 sale, newest 2026-11-03 at $65
+
+## 2010 Pokémon Legend Perfect Set Promo Japanese Holo Entei #59
+`entei-japanese-legend-perfect-set-promo-holo-59` · checked 2026-12-17 · https://alt.xyz/itm/09f1b425-7f88-48fe-a71e-66822f9affe9/sold
+
+- **PSA 10**: 11 sales, newest 2026-12-10 at $1,921
+- **PSA 9**: 5 sales, newest 2026-11-05 at $358
+- **PSA 8**: 1 sale, newest 2026-09-28 at $160
+- **CGC 8.5**: 1 sale, newest 2026-11-25 at $73
+- **CGC 8**: 1 sale, newest 2026-12-01 at $85
+
+## 2010 Pokémon Legend Perfect Set Promo Japanese Holo Raikou #61
+`raikou-japanese-legend-perfect-set-promo-holo-61` · checked 2026-12-17 · https://alt.xyz/itm/064da517-59ff-4d9c-adbd-4ebdc7e7e4a8/sold
+
+- **PSA 10**: 7 sales, newest 2026-12-10 at $2,568
+- **PSA 9**: 5 sales, newest 2026-11-05 at $337
+- **PSA 8**: 2 sales, newest 2026-11-01 at $184
+- **PSA 7**: 2 sales, newest 2026-12-06 at $80
+- **PSA 6**: 1 sale, newest 2026-10-05 at $70
+- **CGC 9.5**: 1 sale, newest 2026-10-29 at $350
+- **CGC 8**: 1 sale, newest 2026-12-06 at $104
+
+## 2010 Pokémon Legend Perfect Set Promo Japanese Holo Suicune #060LP
+`suicune-japanese-legend-perfect-set-promo-holo-60` · checked 2026-12-17 · https://alt.xyz/itm/471a687a-4b14-4ed1-a404-0664470e8dd6/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-19 at $3,800
+- **PSA 9**: 4 sales, newest 2026-11-22 at $600
+- **PSA 8**: 5 sales, newest 2026-10-18 at $178
+- **PSA 5**: 1 sale, newest 2026-10-07 at $65
+- **CGC 9**: 1 sale, newest 2026-09-30 at $250
+
+## 2010 Pokémon Legend Promo Daisuki Club 8600 Pts Holo Master's Scroll #055LP
+`masters-scroll-legend-promo-holo-55` · checked 2026-12-17 · https://alt.xyz/itm/a5b7392e-8496-4432-ab6a-989087d4cfc9/sold
+
+- **PSA 10**: 3 sales, newest 2026-11-08 at $228,000
+- **PSA 9**: 3 sales, newest 2026-12-12 at $27,500
+
+## 2010 Pokémon Legend Promo Heartgold Soulsilver Collection Japanese Holo Latios #046LP
+`latios-japanese-legend-collection-promo-holo-46` · checked 2026-12-17 · https://alt.xyz/itm/d3fada97-c472-485b-90f7-f7e9eb8f3f90/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-16 at $740
+- **PSA 9**: 9 sales, newest 2026-11-14 at $255
+- **PSA 8**: 2 sales, newest 2026-11-14 at $153
+- **CGC 9**: 1 sale, newest 2026-11-15 at $200
+- **CGC 8.5**: 1 sale, newest 2026-11-08 at $67
+- **CGC 8**: 1 sale, newest 2026-11-07 at $105
+
+## 2010 Pokémon Legend Promo Japanese '10 World Championship Holo Ho-Oh #048
+`ho-oh-japanese-legend-promo-holo-48` · checked 2026-12-17 · https://alt.xyz/itm/55f5267f-0e9f-459f-a6d0-4fc9eaedb719/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-16 at $513
+- **PSA 8**: 2 sales, newest 2026-11-30 at $80
+- **PSA 7**: 1 sale, newest 2026-10-08 at $75
+- **PSA 3**: 1 sale, newest 2026-10-27 at $71
+- **BGS 8.5**: 1 sale, newest 2026-10-01 at $92
+
+## 2010 Pokémon Legend Promo Japanese Holo Shiny Pokémon Present Campaign Lugia #66
+`lugia-japanese-legend-promo-holo-66` · checked 2026-12-17 · https://alt.xyz/itm/f23c7b6e-b568-4e75-8b24-d5729a987af9/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-22 at $263,146
+- **PSA 8**: 2 sales, newest 2026-10-29 at $15,000
+- **PSA 6**: 1 sale, newest 2026-09-20 at $4,999
+- **BGS 6.5**: 1 sale, newest 2026-10-17 at $5,621
+
+## 2010 Pokémon Legend Promo Japanese Japan World Finalist Prize Holo Master's Key #068LP
+`masters-key-japanese-legend-promo-holo-68` · checked 2026-12-17 · https://alt.xyz/itm/76571055-84b6-4e42-bd28-5a16e17eef62/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-22 at $161,650
+
+## 2010 Pokémon Legend Promo Japanese World Championship Holo Lugia #047LP
+`lugia-japanese-legend-promo-holo-47` · checked 2026-12-17 · https://alt.xyz/itm/7b7bfdba-adee-444f-a0d5-34e6f4befb6e/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-11 at $1,580
+- **PSA 9**: 8 sales, newest 2026-12-06 at $348
+- **PSA 8**: 3 sales, newest 2026-11-15 at $255
+- **PSA 6**: 2 sales, newest 2026-11-05 at $242
+- **PSA 4**: 1 sale, newest 2026-10-27 at $178
+- **PSA 3**: 1 sale, newest 2026-10-04 at $127
+- **CGC 10**: 2 sales, newest 2026-12-16 at $437
+- **CGC 8**: 1 sale, newest 2026-10-06 at $220
+
+## 2010 Pokémon Legend Promo Reviving Legends Release Tournament Japanese Holo Legend Box #51
+`legend-box-japanese-reviving-legends-release-tournament-promo-holo-51` · checked 2026-12-17 · https://alt.xyz/itm/6e995218-ca05-4102-bbc8-8a308b14daab/sold
+
+- **PSA 9**: 2 sales, newest 2026-11-29 at $198
+- **CGC 6**: 1 sale, newest 2026-11-23 at $250
+
+## 2010 Pokémon Legend Promos Get In Battle! Summer Vacation Battle Campaign Porygon #077LP
+`porygon-legend-promo-77` · checked 2026-12-17 · https://alt.xyz/itm/30e94807-b334-4bb6-99d5-8e26fe13ca7a/sold
+
+- **PSA 10**: 1 sale, newest 2026-11-01 at $386
+- **PSA 9**: 2 sales, newest 2026-11-19 at $155
+- **CGC 10**: 1 sale, newest 2026-12-11 at $130
+- **CGC 9**: 1 sale, newest 2026-11-25 at $70
+
+## 2010 Pokémon Legend Promos Japanese Daisuke Club 7,200 Points Umbreon #054LP
+`umbreon-japanese-legend-promo-54` · checked 2026-12-17 · https://alt.xyz/itm/bf84a765-efae-4b9f-8444-e7f87ceb1f2c/sold
+
+- **PSA 10**: 3 sales, newest 2026-11-26 at $375,000
+- **PSA 6**: 1 sale, newest 2026-11-19 at $32,962
+
+## 2010 Pokémon Legend Promos Japanese Lost Link Prize Holo Lost Remover #057
+`lost-remover-japanese-legend-promo-holo-57` · checked 2026-12-17 · https://alt.xyz/itm/3e162b4c-306f-4fcf-967e-8a3ede7d5b17/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-11 at $5,000
+- **PSA 9**: 3 sales, newest 2026-09-30 at $320
+- **CGC 8.5**: 1 sale, newest 2026-10-13 at $499
+- **BGS 8**: 1 sale, newest 2026-10-13 at $250
+- **CGC 6.5**: 1 sale, newest 2026-11-08 at $110
+
+## 2010 Pokémon Legend Strength Pack Lost Link Japanese Holo Gengar #015
+`gengar-japanese-legend-strength-pack-lost-link-holo-15` · checked 2026-12-17 · https://alt.xyz/itm/f98e3b53-c9ad-487d-a1b2-a871c00804ba/sold
+
+- **PSA 10**: 14 sales, newest 2026-12-10 at $6,300
+- **PSA 9**: 7 sales, newest 2026-12-03 at $1,081
+- **PSA 8**: 3 sales, newest 2026-11-22 at $492
+- **PSA 7**: 1 sale, newest 2026-10-18 at $685
+- **PSA 6**: 2 sales, newest 2026-11-05 at $312
+- **PSA 1**: 1 sale, newest 2026-11-18 at $550
+- **CGC 8**: 1 sale, newest 2026-09-21 at $476
+- **BGS 9**: 1 sale, newest 2026-11-05 at $848
+- **CGC 4**: 1 sale, newest 2026-11-08 at $156
+
+## 2010 Pokémon Legend Strength Pack Lost Link Japanese Holo Mew #018
+`mew-japanese-legend-strength-pack-lost-link-holo-18` · checked 2026-12-17 · https://alt.xyz/itm/4985efce-fca3-4b1f-bac1-336d0f23467b/sold
+
+- **PSA 10**: 11 sales, newest 2026-12-16 at $5,015
+- **PSA 9**: 1 sale, newest 2026-11-20 at $830
+- **PSA 8**: 3 sales, newest 2026-11-04 at $565
+- **PSA 7**: 2 sales, newest 2026-11-30 at $470
+- **PSA 6**: 1 sale, newest 2026-11-16 at $399
+- **PSA 1**: 1 sale, newest 2026-12-10 at $320
+- **CGC 9**: 1 sale, newest 2026-09-30 at $899
+
+## 2010 Pokémon Legend Tyranitar Constructed Standard Deck 1st Edition Japanese Hitmonlee #001
+`hitmonlee-japanese-legend-tyranitar-constructed-standard-deck-1st-edition-1` · checked 2026-12-17 · https://alt.xyz/itm/0cf0f13c-b126-44af-a630-53ec4e177d7b/sold
+
+- **PSA 10**: 3 sales, newest 2026-12-13 at $79
+
+## 2010 Pokémon Legend Tyranitar Constructed Standard Deck 1st Edition Japanese Larvitar #003
+`larvitar-japanese-legend-tyranitar-constructed-standard-deck-1st-edition-3` · checked 2026-12-17 · https://alt.xyz/itm/ec685391-fec3-4d06-a82b-36d2ed0c9b1e/sold
+
+- **PSA 10**: 1 sale, newest 2026-12-10 at $182
+- **PSA 9**: 1 sale, newest 2026-12-03 at $51
+
+## 2010 Pokémon Legend Tyranitar Constructed Standard Deck 1st Edition Japanese Murkrow #005
+`murkrow-japanese-legend-tyranitar-constructed-standard-deck-1st-edition-5` · checked 2026-12-17 · https://alt.xyz/itm/925bf358-6faa-43bd-be30-82da1088cb09/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-07 at $179
+
+## 2010 Pokémon Legend Tyranitar Constructed Standard Deck Japanese 1st Edition Houndoom #008
+`houndoom-japanese-legend-tyranitar-constructed-standard-deck-1st-edition-8` · checked 2026-12-17 · https://alt.xyz/itm/4523fad1-6f52-42f4-8927-5fb9f76c7649/sold
+
+- **PSA 10**: 15 sales, newest 2026-12-16 at $3,200
+- **PSA 9**: 7 sales, newest 2026-12-16 at $333
+- **PSA 8**: 1 sale, newest 2026-11-19 at $350
+- **PSA 6**: 1 sale, newest 2026-11-07 at $255
+- **CGC 9**: 3 sales, newest 2026-11-25 at $369
+
+## 2010 Pokémon Legendary Pokémon Present Campaign Promo Japanese Holo Groudon #072LP
+`groudon-japanese-legendary-present-campaign-promo-holo-72` · checked 2026-12-17 · https://alt.xyz/itm/0e1a2bbc-5929-4551-bc15-dfe5feec668c/sold
+
+- **PSA 10**: 10 sales, newest 2026-12-13 at $6,300
+- **PSA 9**: 5 sales, newest 2026-12-01 at $1,550
+- **PSA 5**: 1 sale, newest 2026-11-29 at $900
+- **CGC 6**: 1 sale, newest 2026-10-30 at $402
+
+## 2010 Pokémon Legendary Pokémon Present Campaign Promo Japanese Holo Palkia #073
+`palkia-japanese-legendary-present-campaign-promo-holo-73` · checked 2026-12-17 · https://alt.xyz/itm/12056e94-d843-4b60-8ab2-32c525f7212f/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-13 at $3,600
+- **PSA 9**: 3 sales, newest 2026-12-12 at $746
+- **PSA 8**: 3 sales, newest 2026-11-30 at $663
+
+## 2010 Pokémon Legendary Pokémon Present Campaign Promo Japanese Holo Rayquaza #075
+`rayquaza-japanese-legendary-present-campaign-promo-holo-75` · checked 2026-12-17 · https://alt.xyz/itm/a422db67-5076-42bb-bae1-b0e50a9f4bff/sold
+
+- **PSA 10**: 16 sales, newest 2026-11-29 at $34,800
+- **PSA 9**: 7 sales, newest 2026-12-06 at $4,400
+- **PSA 8**: 1 sale, newest 2026-11-12 at $3,120
+- **PSA 7**: 1 sale, newest 2026-10-04 at $2,588
+- **PSA 6**: 3 sales, newest 2026-11-15 at $1,350
+- **CGC 9**: 1 sale, newest 2026-12-05 at $2,502
+- **CGC 8.5**: 1 sale, newest 2026-10-25 at $3,000
+- **BGS 10**: 2 sales, newest 2026-10-18 at $27,127
+
+## 2010 Pokémon Lost Link Enhanced Expansion Pack Japanese Holo Magnezone #011
+`magnezone-japanese-lost-link-enhanced-expansion-pack-holo-11` · checked 2026-12-17 · https://alt.xyz/itm/69005d3e-eb2b-4770-9431-f264d504ec41/sold
+
+- **PSA 10**: 7 sales, newest 2026-11-30 at $860
+- **PSA 9**: 3 sales, newest 2026-11-15 at $79
+
+## 2010 Pokémon Lost Link Enhanced Expansion Pack Japanese Holo Pachirisu #012
+`pachirisu-japanese-lost-link-enhanced-expansion-pack-holo-12` · checked 2026-12-17 · https://alt.xyz/itm/719ec06d-bb1a-4259-b191-c256e4753876/sold
+
+- **PSA 10**: 8 sales, newest 2026-12-06 at $360
+- **PSA 9**: 1 sale, newest 2026-10-04 at $82
+
+## 2010 Pokémon Lost Link Japanese Holo Cresselia/Darkrai Legend #35
+`cresselia-darkrai-legend-japanese-lost-link-holo-35` · checked 2026-12-17 · https://alt.xyz/itm/e35b22bc-2dcb-466a-a5e6-bdee89750761/sold
+
+- **PSA 10**: 9 sales, newest 2026-12-06 at $930
+- **PSA 9**: 5 sales, newest 2026-12-06 at $280
+- **PSA 8**: 1 sale, newest 2026-09-25 at $280
+
+## 2010 Pokémon Lost Link Japanese Holo Cresselia/Darkrai Legend #36
+`cresselia-darkrai-legend-japanese-lost-link-holo-36` · checked 2026-12-17 · https://alt.xyz/itm/76b9a6e7-1b83-4594-8fc2-33d53edc16cf/sold
+
+- **PSA 10**: 5 sales, newest 2026-12-06 at $930
+- **PSA 9**: 4 sales, newest 2026-11-25 at $203
+- **PSA 8**: 2 sales, newest 2026-10-19 at $200
+
+## 2010 Pokémon Lost Link Japanese Holo Snorlax #028
+`snorlax-japanese-lost-link-holo-28` · checked 2026-12-17 · https://alt.xyz/itm/3a0d76b0-2283-4ed1-86cc-20848aed69af/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-13 at $1,700
+- **PSA 9**: 11 sales, newest 2026-12-12 at $200
+- **PSA 8**: 7 sales, newest 2026-12-10 at $121
+- **PSA 7**: 2 sales, newest 2026-10-18 at $168
+- **PSA 6**: 3 sales, newest 2026-12-06 at $67
+- **CGC 9**: 1 sale, newest 2026-09-19 at $144
+- **BGS 9**: 1 sale, newest 2026-10-03 at $252
+
+## 2010 Pokémon Pikachu World Collection French Holo Pikachu
+`pikachu-world-collection-french-holo` · checked 2026-12-17 · https://alt.xyz/itm/4d635b87-a23a-4abe-848e-007d9c6db304/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-16 at $600
+- **PSA 9**: 13 sales, newest 2026-11-28 at $490
+- **PSA 8**: 3 sales, newest 2026-11-22 at $210
+- **PSA 7**: 1 sale, newest 2026-10-04 at $316
+- **PSA 6**: 4 sales, newest 2026-12-16 at $92
+- **PSA 5**: 2 sales, newest 2026-11-25 at $127
+- **PSA 3**: 1 sale, newest 2026-11-25 at $61
+- **PSA 2**: 2 sales, newest 2026-12-06 at $63
+- **CGC 10**: 1 sale, newest 2026-11-15 at $312
+- **CGC 6.5**: 1 sale, newest 2026-12-06 at $111
+
+## 2010 Pokémon Pikachu World Collection German Holo Pikachu
+`pikachu-world-collection-german-holo` · checked 2026-12-17 · https://alt.xyz/itm/dc2a1f90-184f-4d67-81c2-6cf7df6e398b/sold, https://alt.xyz/itm/ee70d06d-6ef6-493d-aed2-0796aa0db96a/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-13 at $459
+- **PSA 9**: 16 sales, newest 2026-12-11 at $200
+- **PSA 8**: 2 sales, newest 2026-11-27 at $118
+- **PSA 7**: 1 sale, newest 2026-12-11 at $150
+- **PSA 6**: 5 sales, newest 2026-12-16 at $78
+- **PSA 2**: 1 sale, newest 2026-12-06 at $60
+- **PSA 1**: 1 sale, newest 2026-11-12 at $108
+- **CGC 10**: 1 sale, newest 2026-10-25 at $300
+- **CGC 9**: 1 sale, newest 2026-11-01 at $153
+- **CGC 8.5**: 2 sales, newest 2026-11-15 at $86
+- **CGC 6.5**: 1 sale, newest 2026-12-07 at $90
+- **PSA 3.5**: 1 sale, newest 2026-12-02 at $165
+
+## 2010 Pokémon Pikachu World Collection Holo Pikachu
+`pikachu-world-collection-holo` · checked 2026-12-17 · https://alt.xyz/itm/1385afc3-b4a4-4060-9679-d83399bd3461/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-16 at $1,261
+- **PSA 9**: 11 sales, newest 2026-11-28 at $465
+- **PSA 8**: 6 sales, newest 2026-12-15 at $260
+- **PSA 7**: 4 sales, newest 2026-11-15 at $229
+- **PSA 6**: 1 sale, newest 2026-10-16 at $309
+- **PSA 5**: 4 sales, newest 2026-10-22 at $411
+- **PSA 3**: 2 sales, newest 2026-12-06 at $109
+- **CGC 10**: 3 sales, newest 2026-11-24 at $540
+- **CGC 9**: 1 sale, newest 2026-11-15 at $312
+- **CGC 5**: 1 sale, newest 2026-12-02 at $183
+- **CGC 5.5**: 1 sale, newest 2026-11-25 at $400
+- **CGC 6**: 1 sale, newest 2026-12-10 at $160
+
+## 2010 Pokémon Pikachu World Collection Japanese English Pikachu #NNO
+`pikachu-japanese-world-collection` · checked 2026-12-17 · https://alt.xyz/itm/f414c597-3f17-4b10-8bff-78132eaf7dee/sold
+
+- **PSA 7**: 4 sales, newest 2026-11-29 at $1,200
+- **PSA 6**: 5 sales, newest 2026-12-11 at $315
+- **PSA 5**: 3 sales, newest 2026-10-26 at $420
+- **PSA 4**: 1 sale, newest 2026-10-05 at $777
+- **PSA 3**: 1 sale, newest 2026-10-05 at $577
+
+## 2010 Pokémon Pikachu World Collection Polish Holo Pikachu
+`pikachu-world-collection-polish-holo` · checked 2026-12-17 · https://alt.xyz/itm/b93fb6c0-9f7d-4645-8841-41c01225fd2a/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-16 at $900
+- **PSA 9**: 11 sales, newest 2026-12-06 at $492
+- **PSA 8**: 4 sales, newest 2026-11-22 at $338
+- **PSA 7**: 2 sales, newest 2026-10-05 at $550
+- **PSA 6**: 2 sales, newest 2026-11-15 at $255
+- **PSA 4**: 3 sales, newest 2026-11-08 at $210
+- **PSA 3**: 1 sale, newest 2026-12-06 at $110
+- **PSA 1**: 1 sale, newest 2026-09-27 at $433
+- **CGC 6**: 1 sale, newest 2026-11-11 at $250
+
+## 2010 Pokémon Pikachu World Collection Portuguese Holo Pikachu
+`pikachu-world-collection-portuguese-holo` · checked 2026-12-17 · https://alt.xyz/itm/00d5ef6b-85b2-4496-ac47-cc8f6e6f21fc/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-13 at $369
+- **PSA 9**: 12 sales, newest 2026-12-03 at $199
+- **PSA 8**: 5 sales, newest 2026-12-06 at $85
+- **PSA 7**: 3 sales, newest 2026-12-06 at $69
+- **PSA 5**: 1 sale, newest 2026-10-20 at $114
+
+## 2010 Pokémon Pikachu World Collection Spanish Holo Pikachu
+`pikachu-world-collection-spanish-holo` · checked 2026-12-17 · https://alt.xyz/itm/a90ccda6-55c7-40a1-a5b1-863afd358042/sold, https://alt.xyz/itm/94de757d-ca94-445c-812f-ae2d71525911/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-13 at $468
+- **PSA 9**: 16 sales, newest 2026-12-12 at $240
+- **PSA 8**: 6 sales, newest 2026-12-13 at $138
+- **PSA 7**: 1 sale, newest 2026-11-27 at $78
+- **PSA 6**: 1 sale, newest 2026-09-29 at $160
+- **PSA 2**: 1 sale, newest 2026-12-06 at $56
+- **BGS 10**: 1 sale, newest 2026-11-01 at $1,800
+- **BGS 8.5**: 1 sale, newest 2026-11-01 at $171
+
+## 2010 Pokémon Pikachu World Promo Japanese Pikachu
+`pikachu-japanese-world-promo` · checked 2026-12-17 · https://alt.xyz/itm/823bd112-fed4-4b4a-a5ac-b58106f235f2/sold
+
+- **PSA 10**: 9 sales, newest 2026-11-22 at $2,340
+- **PSA 9**: 3 sales, newest 2026-12-12 at $618
+- **PSA 7**: 1 sale, newest 2026-10-11 at $275
+- **BGS 10**: 1 sale, newest 2026-10-11 at $2,274
+- **BGS 9.5**: 2 sales, newest 2026-10-24 at $960
+
+## 2010 Pokémon Promo Challenge Battle Winner Japanese Lapras #058LP
+`lapras-japanese-challenge-battle-winner-promo-58` · checked 2026-12-17 · https://alt.xyz/itm/a6d570c8-6b97-454e-8592-87b3d70f94ba/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-11 at $5,640
+- **PSA 9**: 2 sales, newest 2026-10-25 at $820
+
+## 2010 Pokémon Promo Design Contest Japanese Pucchigmi Winner Miho Sugano Illusion's Zorua
+`illusions-zorua-japanese-design-contest-promo` · checked 2026-12-17 · https://alt.xyz/itm/e8eb701f-97d5-4ffd-9867-445f2b126434/sold, https://alt.xyz/itm/95ef7b08-1ee7-4604-8908-88186e5292be/sold
+
+- **PSA 9**: 2 sales, newest 2026-11-29 at $28,200
+
+## 2010 Pokémon Promo Japanese Design Contest 3rd Grade Winner Ryusuke Mori Illusion's Zoroark
+`illusions-zoroark-japanese-promo` · checked 2026-12-17 · https://alt.xyz/itm/1904d53c-742f-483d-8ddb-8eeba54eb971/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-25 at $96,000
+
+## 2010 Pokémon Promo Japanese Shiny Pokémon Present Campaign Holo Entei #062
+`entei-japanese-promo-holo-62` · checked 2026-12-17 · https://alt.xyz/itm/1df37b72-dbc2-4212-95c1-9f73913f529a/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-15 at $59,240
+- **PSA 9**: 2 sales, newest 2026-11-29 at $3,840
+- **PSA 4**: 1 sale, newest 2026-12-16 at $2,000
+- **BGS 6.5**: 1 sale, newest 2026-10-25 at $1,675
+
+## 2010 Pokémon Promo Japanese Shiny Pokémon Present Campaign Holo Ho-Oh-Holo #65
+`ho-oh-holo-japanese-promo-holo-65` · checked 2026-12-17 · https://alt.xyz/itm/eacc4fcd-2a80-4d4b-8cbc-23ec733871ad/sold
+
+- **PSA 10**: 5 sales, newest 2026-12-09 at $49,500
+- **PSA 8**: 1 sale, newest 2026-12-04 at $3,400
+- **PSA 7**: 1 sale, newest 2026-10-05 at $3,700
+- **PSA 6**: 1 sale, newest 2026-11-15 at $2,880
+- **PSA 5**: 2 sales, newest 2026-11-30 at $1,875
+- **CGC 9**: 1 sale, newest 2026-09-20 at $5,280
+
+## 2010 Pokémon Promo Legendary Pokémon Present Campaign Japanese Holo Deoxys #076LP
+`deoxys-japanese-legendary-present-campaign-promo-holo-76` · checked 2026-12-17 · https://alt.xyz/itm/87f83ead-1875-483a-970a-49d27cb9ca48/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-08 at $8,099
+- **PSA 8**: 1 sale, newest 2026-10-04 at $1,620
+- **PSA 7**: 2 sales, newest 2026-10-19 at $1,250
+- **PSA 5**: 1 sale, newest 2026-12-03 at $660
+- **PSA 3**: 1 sale, newest 2026-10-03 at $365
+
+## 2010 Pokémon Promo Legendary Pokémon Present Campaign Japanese Holo Dialga #074
+`dialga-japanese-legendary-present-campaign-promo-holo-74` · checked 2026-12-17 · https://alt.xyz/itm/7b8fbba5-45ba-4461-8169-5223006ef902/sold
+
+- **PSA 10**: 10 sales, newest 2026-12-03 at $3,172
+- **PSA 9**: 2 sales, newest 2026-11-15 at $870
+- **CGC 8.5**: 1 sale, newest 2026-11-22 at $372
+- **CGC 6.5**: 1 sale, newest 2026-12-06 at $228
+
+## 2010 Pokémon Promo Legendary Pokémon Present Campaign Japanese Holo Kyogre #071LP
+`kyogre-japanese-legendary-present-campaign-promo-holo-71` · checked 2026-12-17 · https://alt.xyz/itm/a4f2b55b-abad-43c1-90ac-51cd8b006d1e/sold
+
+- **PSA 10**: 6 sales, newest 2026-12-03 at $6,600
+- **PSA 9**: 4 sales, newest 2026-12-09 at $1,425
+- **PSA 8**: 3 sales, newest 2026-12-13 at $520
+- **CGC 8**: 1 sale, newest 2026-11-01 at $780
+- **BGS 9.5**: 1 sale, newest 2026-12-13 at $1,629
+
+## 2010 Pokémon Reviving Legends 1st Edition Japanese Alph Lithograph #81
+`alph-lithograph-japanese-reviving-legends-1st-edition-81` · checked 2026-12-17 · https://alt.xyz/itm/d9d1b53d-383f-4a47-b020-59f10db6c660/sold
+
+- **PSA 10**: 3 sales, newest 2026-12-13 at $544
+- **CGC 10**: 1 sale, newest 2026-10-05 at $499
+- **CGC 9**: 1 sale, newest 2026-09-19 at $65
+
+## 2010 Pokémon Reviving Legends 1st Edition Japanese Burned Tower #78
+`burned-tower-japanese-reviving-legends-1st-edition-78` · checked 2026-12-17 · https://alt.xyz/itm/1ff5adf2-df07-41b8-bdc7-69b713f2f668/sold
+
+- **PSA 9**: 1 sale, newest 2026-10-09 at $100
+- **PSA 7**: 1 sale, newest 2026-10-06 at $60
+- **CGC 10**: 1 sale, newest 2026-10-17 at $50
+- **CGC 9**: 1 sale, newest 2026-12-06 at $70
+
+## 2010 Pokémon Reviving Legends 1st Edition Japanese Chinchou #18
+`chinchou-japanese-reviving-legends-1st-edition-18` · checked 2026-12-17 · https://alt.xyz/itm/bba8c17a-4833-484e-b8b9-0c741dab6e09/sold
+
+- **PSA 10**: 2 sales, newest 2026-12-03 at $55
+
+## 2010 Pokémon Reviving Legends 1st Edition Japanese Entei/Suicune Legend #66
+`entei-suicune-legend-japanese-reviving-legends-1st-edition-66` · checked 2026-12-17 · https://alt.xyz/itm/230fc221-98db-445d-992e-b3f06e9e3b80/sold
+
+- **PSA 10**: 4 sales, newest 2026-11-10 at $485
+- **PSA 9**: 5 sales, newest 2026-11-22 at $241
+- **PSA 8**: 1 sale, newest 2026-11-05 at $166
+- **PSA 5**: 1 sale, newest 2026-10-25 at $101
+- **PSA 3**: 1 sale, newest 2026-11-08 at $81
+- **CGC 10**: 1 sale, newest 2026-12-12 at $299
+- **CGC 9**: 1 sale, newest 2026-10-11 at $162
+
+## 2010 Pokémon Reviving Legends 1st Edition Japanese Flareon #9
+`flareon-japanese-reviving-legends-1st-edition-9` · checked 2026-12-17 · https://alt.xyz/itm/1d62a639-c821-40ad-944a-71cc82bb086d/sold
+
+- **PSA 10**: 5 sales, newest 2026-10-28 at $550
+- **PSA 9**: 1 sale, newest 2026-10-31 at $51
+
+## 2010 Pokémon Reviving Legends 1st Edition Japanese Magcargo #11
+`magcargo-japanese-reviving-legends-1st-edition-11` · checked 2026-12-17 · https://alt.xyz/itm/22195f6a-fed2-4bde-a3c1-14ce54b598e0/sold
+
+- **PSA 10**: 6 sales, newest 2026-12-06 at $250
+
+## 2010 Pokémon Reviving Legends 1st Edition Japanese Makuhita #35
+`makuhita-japanese-reviving-legends-1st-edition-35` · checked 2026-12-17 · https://alt.xyz/itm/d84b7ef6-6500-47c5-82c7-6e64e8949c69/sold
+
+- **PSA 10**: 3 sales, newest 2026-12-15 at $203
+
+## 2010 Pokémon Reviving Legends 1st Edition Japanese Metagross #53
+`metagross-japanese-reviving-legends-1st-edition-53` · checked 2026-12-17 · https://alt.xyz/itm/c875762b-8ea7-473a-9ace-429780c46ebd/sold
+
+- **PSA 10**: 3 sales, newest 2026-12-12 at $156
+
+## 2010 Pokémon Reviving Legends 1st Edition Japanese Raikou/Suicune Legend #68
+`raikou-suicune-legend-japanese-reviving-legends-1st-edition-68` · checked 2026-12-17 · https://alt.xyz/itm/f5c6a6ce-d5f6-4339-8588-c27a6720e4a1/sold
+
+- **PSA 10**: 4 sales, newest 2026-12-06 at $405
+- **PSA 9**: 4 sales, newest 2026-11-29 at $180
+- **PSA 7**: 1 sale, newest 2026-09-27 at $100
+- **PSA 4**: 1 sale, newest 2026-10-17 at $90
+- **CGC 10**: 1 sale, newest 2026-10-09 at $399
+- **CGC 8.5**: 1 sale, newest 2026-12-02 at $178
+
+## 2010 Pokémon Reviving Legends 1st Edition Japanese Sableye #45
+`sableye-japanese-reviving-legends-1st-edition-45` · checked 2026-12-17 · https://alt.xyz/itm/a5a09cdd-8f84-40f6-bf7d-4adb176f0e74/sold
+
+- **PSA 10**: 3 sales, newest 2026-10-07 at $175
+
+## 2010 Pokémon Reviving Legends Japanese 1st Edition Forretress #46
+`forretress-japanese-reviving-legends-1st-edition-46` · checked 2026-12-17 · https://alt.xyz/itm/f4da5510-c15d-49da-bc08-6e006e8b5da7/sold
+
+- **PSA 10**: 3 sales, newest 2026-10-09 at $249
+- **CGC 10**: 1 sale, newest 2026-10-14 at $75
+
+## 2010 Pokémon Reviving Legends Japanese 1st Edition Holo Houndoom #043
+`houndoom-japanese-reviving-legends-1st-edition-holo-43` · checked 2026-12-17 · https://alt.xyz/itm/f772da3f-81b6-41a5-b008-a1c82bac055c/sold
+
+- **PSA 10**: 15 sales, newest 2026-12-13 at $336
+- **PSA 9**: 4 sales, newest 2026-10-25 at $103
+- **PSA 8**: 2 sales, newest 2026-12-08 at $74
+
+## 2010 Pokémon Reviving Legends Japanese 1st Edition Holo R Entei/Suicune #65
+`entei-suicune-japanese-reviving-legends-1st-edition-holo-65` · checked 2026-12-17 · https://alt.xyz/itm/5dfa5838-1dfe-48e2-b224-7bcd80d793c0/sold
+
+- **PSA 10**: 7 sales, newest 2026-12-13 at $435
+- **PSA 9**: 5 sales, newest 2026-11-22 at $284
+- **PSA 8**: 1 sale, newest 2026-09-28 at $232
+- **PSA 6**: 1 sale, newest 2026-10-25 at $101
+- **PSA 3**: 1 sale, newest 2026-11-08 at $81
+- **CGC 10**: 2 sales, newest 2026-12-12 at $299
+
+## 2010 Pokémon Reviving Legends Japanese 1st Edition Holo Scizor #048
+`scizor-japanese-reviving-legends-1st-edition-holo-48` · checked 2026-12-17 · https://alt.xyz/itm/d0b1b4b3-3431-4ee5-bc4e-cd90b55527a0/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-11 at $980
+- **PSA 9**: 7 sales, newest 2026-12-03 at $180
+- **PSA 8**: 4 sales, newest 2026-12-08 at $80
+- **CGC 10**: 5 sales, newest 2026-11-21 at $586
+- **CGC 8.5**: 1 sale, newest 2026-10-03 at $71
+- **CGC 7**: 1 sale, newest 2026-11-13 at $63
+
+## 2010 Pokémon Reviving Legends Japanese 1st Edition Holo Togekiss #61
+`togekiss-japanese-reviving-legends-1st-edition-holo-61` · checked 2026-12-17 · https://alt.xyz/itm/4d711cd5-8d3c-43fe-a8e4-3d00c9cbe025/sold
+
+- **PSA 10**: 4 sales, newest 2026-11-15 at $305
+- **PSA 9**: 1 sale, newest 2026-10-27 at $80
+- **PSA 8**: 1 sale, newest 2026-12-16 at $70
+- **CGC 10**: 1 sale, newest 2026-10-15 at $104
+
+## 2010 Pokémon Reviving Legends Japanese 1st Edition Holo Umbreon #37
+`umbreon-japanese-reviving-legends-1st-edition-holo-37` · checked 2026-12-17 · https://alt.xyz/itm/54b21bf8-f54f-4911-9f04-850e6e6b7a6c/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-16 at $1,300
+- **PSA 9**: 9 sales, newest 2026-11-22 at $365
+- **PSA 8**: 6 sales, newest 2026-12-13 at $196
+- **PSA 7**: 4 sales, newest 2026-12-08 at $139
+- **PSA 6**: 3 sales, newest 2026-11-26 at $153
+- **CGC 9**: 2 sales, newest 2026-11-06 at $320
+- **CGC 8.5**: 3 sales, newest 2026-12-02 at $155
+- **CGC 8**: 1 sale, newest 2026-12-06 at $174
+- **BGS 10**: 2 sales, newest 2026-12-11 at $1,011
+- **BGS 9.5**: 2 sales, newest 2026-10-18 at $1,170
+- **CGC 2**: 1 sale, newest 2026-10-29 at $58
+- **CGC 6**: 3 sales, newest 2026-12-09 at $100
+- **CGC 7.5**: 1 sale, newest 2026-09-21 at $106
+
+## 2010 Pokémon Reviving Legends Japanese 1st Edition Jolteon #17
+`jolteon-japanese-reviving-legends-1st-edition-17` · checked 2026-12-17 · https://alt.xyz/itm/1da89018-eafe-4f47-8a6c-945c46df4920/sold
+
+- **PSA 10**: 1 sale, newest 2026-12-12 at $217
+- **PSA 9**: 1 sale, newest 2026-11-29 at $51
+
+## 2010 Pokémon Reviving Legends Japanese 1st Edition Lanturn #20
+`lanturn-japanese-reviving-legends-1st-edition-20` · checked 2026-12-17 · https://alt.xyz/itm/cf262860-9b30-4012-b14e-30cd8bad5add/sold
+
+- **PSA 10**: 10 sales, newest 2026-12-16 at $440
+- **PSA 9**: 11 sales, newest 2026-12-10 at $71
+- **PSA 8**: 2 sales, newest 2026-10-31 at $52
+- **CGC 10**: 2 sales, newest 2026-12-04 at $145
+- **CGC 9.5**: 5 sales, newest 2026-12-13 at $59
+- **CGC 9**: 1 sale, newest 2026-10-15 at $75
+
+## 2010 Pokémon Reviving Legends Japanese 1st Edition Reverse Holo Lanturn #20
+`lanturn-japanese-reviving-legends-1st-edition-reverse-holo-20` · checked 2026-12-17 · https://alt.xyz/itm/5de642d1-53a9-46d0-9baf-b173e60f3933/sold
+
+- **PSA 10**: 3 sales, newest 2026-11-21 at $916
+- **PSA 9**: 1 sale, newest 2026-11-18 at $108
+- **PSA 8**: 1 sale, newest 2026-11-28 at $88
+- **CGC 10**: 1 sale, newest 2026-10-05 at $400
+
+## 2010 Pokémon Reviving Legends Japanese 1st Edition Vaporeon U #16
+`vaporeon-u-japanese-reviving-legends-1st-edition-16` · checked 2026-12-17 · https://alt.xyz/itm/e988006f-2746-4b35-a87b-a986e5bee38f/sold
+
+- **PSA 10**: 7 sales, newest 2026-11-04 at $420
+
+## 2010 Pokémon Reviving Legends Japanese Holo 1st Edition Bellossom #4
+`bellossom-japanese-reviving-legends-1st-edition-holo-4` · checked 2026-12-17 · https://alt.xyz/itm/453292a4-7f98-4bb1-9c82-61adc9b79c52/sold
+
+- **PSA 10**: 5 sales, newest 2026-10-29 at $250
+- **PSA 9**: 1 sale, newest 2026-11-03 at $90
+
+## 2010 Pokémon Reviving Legends Japanese Holo Raikou/Suicune Legend #68
+`raikou-suicune-legend-japanese-reviving-legends-holo-68` · checked 2026-12-17 · https://alt.xyz/itm/99306a59-daa8-4ded-8ada-97cc3e5c1425/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-25 at $1,290
+- **PSA 9**: 2 sales, newest 2026-10-25 at $264
+- **PSA 8**: 1 sale, newest 2026-11-06 at $114
+- **PSA 5**: 1 sale, newest 2026-10-17 at $66
+
+## 2010 Pokémon Reviving Legends Japanese Shiny Pokémon Present Camp Entei/Raikou Legend #64
+`entei-raikou-legend-japanese-reviving-legends-64` · checked 2026-12-17 · https://alt.xyz/itm/f856e9ac-d28e-4063-91e1-ae7dc5b31247/sold
+
+- **PSA 10**: 3 sales, newest 2026-11-26 at $59,432
+- **PSA 3**: 1 sale, newest 2026-12-16 at $1,000
+
+## 2010 Pokémon Reviving Legends Unlimited Japanese Entei/Suicune #66
+`entei-suicune-japanese-reviving-legends-66` · checked 2026-12-17 · https://alt.xyz/itm/6b299956-d517-4465-b84c-a2d0889fa113/sold
+
+- **PSA 9**: 2 sales, newest 2026-10-25 at $132
+
+## 2010 Pokémon Reviving Legends Unlimited Japanese Gliscor #32
+`gliscor-japanese-reviving-legends-32` · checked 2026-12-17 · https://alt.xyz/itm/45068800-8f23-422b-95e0-e2010d1e69b5/sold
+
+- **PSA 10**: 5 sales, newest 2026-10-18 at $234
+- **PSA 9**: 3 sales, newest 2026-11-01 at $60
+
+## 2010 Pokémon Reviving Legends Unlimited Japanese Raikou/Suicune Legend #67
+`raikou-suicune-legend-japanese-reviving-legends-67` · checked 2026-12-17 · https://alt.xyz/itm/22b6b69d-cf8a-4e4f-be41-943bfe215faa/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-09 at $1,399
+- **PSA 9**: 1 sale, newest 2026-10-25 at $300
+- **PSA 8**: 1 sale, newest 2026-10-25 at $203
+- **PSA 5**: 1 sale, newest 2026-10-17 at $143
+
+## 2010 Pokémon Reviving Legends Unlimited Japanese Scizor #48
+`scizor-japanese-reviving-legends-48` · checked 2026-12-17 · https://alt.xyz/itm/6082c948-01e2-44ea-a755-cc8594675b71/sold
+
+- **PSA 10**: 2 sales, newest 2026-12-09 at $6,500
+- **PSA 9**: 2 sales, newest 2026-10-17 at $375
+- **CGC 9**: 1 sale, newest 2026-11-08 at $250
+
+## 2010 Pokémon Reviving Legends Unlimited Japanese Togekiss #61
+`togekiss-japanese-reviving-legends-61` · checked 2026-12-17 · https://alt.xyz/itm/897f53a8-46f4-4bb4-b60f-bf94cd01c137/sold
+
+- **PSA 10**: 3 sales, newest 2026-11-10 at $2,500
+
+## 2010 Pokémon Reviving Legends Unlimited Japanese Umbreon #37
+`umbreon-japanese-reviving-legends-37` · checked 2026-12-17 · https://alt.xyz/itm/029140ac-debd-4a97-9c71-5726c99d0227/sold
+
+- **PSA 10**: 3 sales, newest 2026-12-06 at $1,350
+- **PSA 9**: 1 sale, newest 2026-10-02 at $595
+- **PSA 8**: 3 sales, newest 2026-10-30 at $415
+- **PSA 3**: 1 sale, newest 2026-10-18 at $71
+- **BGS 9.5**: 1 sale, newest 2026-09-20 at $870
+
+## 2010 Pokémon Steelix Constructed Standard Deck Japanese 1st Edition Holo Scizor #8
+`scizor-japanese-steelix-constructed-standard-deck-1st-edition-holo-8` · checked 2026-12-17 · https://alt.xyz/itm/6f2f4454-6c86-487a-9e13-c078ba722221/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-16 at $1,111
+- **PSA 9**: 4 sales, newest 2026-12-13 at $183
+- **PSA 8**: 1 sale, newest 2026-10-23 at $300
+- **CGC 10**: 1 sale, newest 2026-11-29 at $324
+
+## 2010 Pokémon TCG Diamond & Pearl Secret Wonders Promos Entei Cracked Ice/(Fall Collector's Tin) #4
+`entei-cracked-ice-fall-collectors-tin-secret-wonders-promo-cracked-ice-4` · checked 2026-12-17 · https://alt.xyz/itm/c5c27c00-6fe7-4913-bc1b-cf84500d6b89/sold
+
+- **BGS 9**: 1 sale, newest 2026-09-30 at $340
+- **BGS 8**: 1 sale, newest 2026-11-19 at $103
+
+## 2010 Pokémon TCG Heartgold & Soulsilver Promos German Pikachu Stamp [Gold Snowflake]/(Advent Calendar) #78
+`pikachu-stamp-gold-snowflake-advent-calendar-german-promo-78` · checked 2026-12-17 · https://alt.xyz/itm/63520e42-3493-4ed6-bfc8-dcd02c683f2c/sold
+
+- **BGS 8.5**: 2 sales, newest 2026-11-29 at $52
+
+## 2010 Pokémon TCG Heartgold and Soulsilver Darkness Energy #121
+`darkness-energy-121` · checked 2026-12-17 · https://alt.xyz/itm/21355b20-4e95-4c8d-8861-beca649f221f/sold
+
+- **PSA 9**: 3 sales, newest 2026-11-17 at $250
+- **CGC 9**: 2 sales, newest 2026-10-06 at $122
+
+## 2010 Pokémon TCG Platinum Supreme Victors Promos Garchomp C #60
+`garchomp-c-platinum-supreme-victors-promo-60` · checked 2026-12-17 · https://alt.xyz/itm/3d2a0d26-83b8-4cf2-8658-ce41af70778e/sold
+
+- **PSA 10**: 1 sale, newest 2026-11-19 at $4,800
+- **PSA 9**: 2 sales, newest 2026-09-29 at $1,000
+- **PSA 7**: 2 sales, newest 2026-12-03 at $165
+- **CGC 9.5**: 1 sale, newest 2026-10-31 at $275
+- **CGC 9**: 1 sale, newest 2026-09-27 at $297
+- **CGC 8.5**: 1 sale, newest 2026-11-15 at $350
+
+## 2010 Pokémon TCG Promos Victory Medal #NNO
+`victory-medal-promo` · checked 2026-12-17 · https://alt.xyz/itm/84fb83a0-6559-4254-887d-a5440556368d/sold
+
+- **PSA 8**: 1 sale, newest 2026-10-09 at $400
+- **BGS 7.5**: 1 sale, newest 2026-12-04 at $200
+
+## 2010 Pokémon Tyranitar Constructed Starter Deck Japanese Holo Tyranitar #009
+`tyranitar-japanese-constructed-starter-deck-holo-9` · checked 2026-12-17 · https://alt.xyz/itm/3c60707a-c72d-437d-ba3f-8f53be85920a/sold
+
+- **PSA 10**: 3 sales, newest 2026-11-13 at $2,600
+- **PSA 9**: 1 sale, newest 2026-09-28 at $400
+
+## 2010 Pokémon Unleashed Cracked Ice Holo Blastoise #13
+`blastoise-unleashed-cracked-ice-holo-13` · checked 2026-12-17 · https://alt.xyz/itm/443196f1-7f16-4421-b353-8cee9b27922f/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-05 at $9,193
+- **PSA 9**: 9 sales, newest 2026-12-13 at $685
+- **PSA 8**: 7 sales, newest 2026-11-29 at $348
+- **PSA 7**: 9 sales, newest 2026-11-21 at $255
+- **PSA 6**: 3 sales, newest 2026-11-25 at $130
+- **PSA 5**: 1 sale, newest 2026-11-26 at $70
+- **PSA 4**: 1 sale, newest 2026-11-03 at $120
+- **CGC 9**: 1 sale, newest 2026-10-18 at $216
+- **CGC 8**: 2 sales, newest 2026-11-14 at $255
+- **BGS 8.5**: 1 sale, newest 2026-09-23 at $128
+- **CGC 6**: 2 sales, newest 2026-11-22 at $50
+- **CGC 7.5**: 3 sales, newest 2026-11-09 at $129
+
+## 2010 Pokémon Unleashed Holo Kingdra #85
+`kingdra-unleashed-holo-85` · checked 2026-12-17 · https://alt.xyz/itm/69dcbe6c-6ff5-4e6f-98e0-44028c41bb28/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-11 at $45,600
+- **PSA 9**: 7 sales, newest 2026-11-26 at $1,226
+- **PSA 8**: 11 sales, newest 2026-11-08 at $444
+- **PSA 7**: 12 sales, newest 2026-11-17 at $261
+- **PSA 6**: 2 sales, newest 2026-12-06 at $299
+- **PSA 3**: 1 sale, newest 2026-10-08 at $88
+- **PSA 1**: 2 sales, newest 2026-10-30 at $250
+- **CGC 9**: 1 sale, newest 2026-10-19 at $480
+- **CGC 8**: 1 sale, newest 2026-11-08 at $188
+- **BGS 8.5**: 1 sale, newest 2026-11-11 at $280
+- **CGC 5.5**: 1 sale, newest 2026-10-24 at $91
+- **CGC 6**: 1 sale, newest 2026-10-07 at $109
+
+## 2010 Pokémon White Collection 1st Edition Japanese Zekrom #55
+`zekrom-japanese-collection-1st-edition-55` · checked 2026-12-17 · https://alt.xyz/itm/912fb2d1-955b-47aa-8ed1-811215699b26/sold
+
+- **PSA 10**: 4 sales, newest 2026-11-08 at $1,740
+- **PSA 9**: 2 sales, newest 2026-12-07 at $525
+- **PSA 5**: 1 sale, newest 2026-12-16 at $81
+
+## 2010 Pokémon White Collection Japanese 1st Edition Thundurus #54
+`thundurus-japanese-collection-1st-edition-54` · checked 2026-12-17 · https://alt.xyz/itm/0023a6eb-a078-4764-a076-7efd3c994309/sold
+
+- **PSA 10**: 5 sales, newest 2026-11-29 at $225
+- **PSA 7**: 2 sales, newest 2026-11-05 at $56
+
+## 2010 Pokémon World Championships Deck Uxie Lv X #146
+`uxie-lv-x-world-championships-deck-146` · checked 2026-12-17 · https://alt.xyz/itm/20e458b2-dd64-4a3f-80d2-3d0b23f458ba/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-26 at $1,004
+- **PSA 9**: 1 sale, newest 2026-09-23 at $60
+- **PSA 6**: 1 sale, newest 2026-09-27 at $80
+- **CGC 9**: 1 sale, newest 2026-09-19 at $300
+
+## 2010 Pokémon World Championships Holo No. 1 Trainer
+`no-1-trainer-world-championships-holo` · checked 2026-12-17 · https://alt.xyz/itm/d86347bd-3aac-4b73-95ee-7f182aeef08a/sold
+
+- **CGC 8**: 2 sales, newest 2026-12-12 at $45,000
+- **CGC 7**: 1 sale, newest 2026-12-06 at $102,500
+- **CGC 7.5**: 1 sale, newest 2026-09-19 at $78,125
+
+## 2010 Pokémon World Championships Promo Happy Luck Luxray Gl Lv.X #109
+`luxray-gl-lv-x-world-championships-promo-109` · checked 2026-12-17 · https://alt.xyz/itm/648da907-916d-4575-89ef-0d44be102f7d/sold
+
+- **PSA 9**: 1 sale, newest 2026-10-24 at $287
+- **PSA 8**: 2 sales, newest 2026-10-15 at $60
+
+## 2010 Pokémon World Championships Promo Japanese Tropical Tidal Wave #LP
+`tropical-tidal-wave-japanese-world-championships-promo-lp` · checked 2026-12-17 · https://alt.xyz/itm/0830b790-2ef1-4087-9daf-e8c0809c9bc1/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-18 at $6,600
+- **PSA 9**: 1 sale, newest 2026-11-15 at $1,770
+- **PSA 7**: 1 sale, newest 2026-09-28 at $1,500
+
+## 2010 Pokémon World Championships Promo Luxchomp of the Spirit Garchomp C Lv X #145
+`garchomp-c-lv-x-world-championships-promo-145` · checked 2026-12-17 · https://alt.xyz/itm/15d864fc-fe86-4d6d-bcbe-8d3dfd66a11c/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-18 at $3,360
+- **PSA 9**: 1 sale, newest 2026-11-01 at $70
+- **PSA 8**: 1 sale, newest 2026-10-19 at $386
+
+## 2010 Pokémon World Championships Promo Luxchomp of the Spirit Lucario Gl #8
+`lucario-gl-world-championships-promo-8` · checked 2026-12-17 · https://alt.xyz/itm/262f2581-cc4b-45ca-a1ed-ec7cc6df8399/sold
+
+- **PSA 10**: 1 sale, newest 2026-11-29 at $550
+- **PSA 9**: 1 sale, newest 2026-10-30 at $151
+
+## 2010 Pokémon World Championships Promo Luxchomp Spirit Garchomp C #60
+`garchomp-c-world-championships-promo-60` · checked 2026-12-17 · https://alt.xyz/itm/4a9b042f-5e0f-45d8-911f-945b83e63df3/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-23 at $896
+- **PSA 8**: 1 sale, newest 2026-11-23 at $85
+
+## 2010 Pokémon World Championships Promo Tropical Tidal Wave #HGSS18
+`tropical-tidal-wave-world-championships-promo-hgss18` · checked 2026-12-17 · https://alt.xyz/itm/365fcfb7-40f7-4604-af5c-744f2ce6f0d6/sold
+
+- **PSA 10**: 1 sale, newest 2026-11-15 at $27,600
+- **PSA 9**: 1 sale, newest 2026-09-30 at $1,555
+- **PSA 8**: 1 sale, newest 2026-11-04 at $1,125
+- **PSA 5**: 1 sale, newest 2026-09-27 at $500
+
+## 2010 Pokémon World Collection Japanese Holo Pikachu
+`pikachu-japanese-world-collection-holo` · checked 2026-12-17 · https://alt.xyz/itm/f5806f33-751c-4792-afe2-164964bc1e36/sold, https://alt.xyz/itm/bdbce6a8-dbc2-435e-acc3-9977559952c3/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-13 at $1,475
+- **PSA 9**: 10 sales, newest 2026-12-16 at $449
+- **PSA 8**: 6 sales, newest 2026-12-09 at $472
+- **PSA 6**: 6 sales, newest 2026-12-11 at $141
+- **PSA 5**: 4 sales, newest 2026-12-01 at $222
+- **PSA 4**: 4 sales, newest 2026-12-03 at $550
+- **PSA 3**: 1 sale, newest 2026-10-04 at $91
+- **PSA 2**: 1 sale, newest 2026-12-06 at $62
+- **PSA 1**: 1 sale, newest 2026-11-25 at $810
+- **CGC 10**: 1 sale, newest 2026-10-18 at $1,151
+- **CGC 9**: 1 sale, newest 2026-11-15 at $456
+- **CGC 7.5**: 1 sale, newest 2026-09-27 at $233
+
+## 2010 Pokémon World Collection Korean Holo Pikachu
+`pikachu-world-collection-korean-holo` · checked 2026-12-17 · https://alt.xyz/itm/f1c58375-5a9e-4319-82d4-f4f46e910c4b/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-15 at $500
+- **PSA 9**: 16 sales, newest 2026-12-06 at $168
+- **PSA 8**: 2 sales, newest 2026-11-27 at $100
+- **PSA 6**: 3 sales, newest 2026-10-25 at $250
+- **PSA 4**: 2 sales, newest 2026-11-05 at $76
+- **PSA 3**: 1 sale, newest 2026-12-06 at $51
+- **PSA 2**: 1 sale, newest 2026-11-15 at $79
+- **BGS 9.5**: 1 sale, newest 2026-12-02 at $200
+
+## 2010 Reviving Legends - L2 Japanese Bottom Half Entei/Raikou Legend #64
+`entei-raikou-legend-japanese-reviving-legends-l2-64` · checked 2026-12-17 · https://alt.xyz/itm/66409e5a-62a9-4701-8216-9005a9b4fcea/sold
+
+- **PSA 10**: 1 sale, newest 2026-12-14 at $500
+- **PSA 9**: 1 sale, newest 2026-09-21 at $328
+- **PSA 8**: 2 sales, newest 2026-10-31 at $153
+
+## 2010 Reviving Legends - L2 Japanese Holo 1st Edition Smeargle #62
+`smeargle-japanese-reviving-legends-l2-1st-edition-holo-62` · checked 2026-12-17 · https://alt.xyz/itm/58c81d43-dd5d-4408-ae17-66c6638da5c7/sold
+
+- **PSA 10**: 7 sales, newest 2026-12-07 at $450
+- **PSA 9**: 1 sale, newest 2026-12-06 at $62
+- **PSA 8**: 1 sale, newest 2026-11-07 at $65
+
+## 2010 Reviving Legends - L2 Japanese Holo Bellossom #4
+`bellossom-japanese-reviving-legends-l2-holo-4` · checked 2026-12-17 · https://alt.xyz/itm/4943ae5b-de18-4b1e-8fdd-35570d3959a1/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-11 at $800
+- **PSA 9**: 1 sale, newest 2026-10-25 at $76
+
+## 2010 Star Pokémon Hs Black Promos Feraligatr #HGSS7
+`feraligatr-star-promo-hgss7` · checked 2026-12-17 · https://alt.xyz/itm/7f2fec1b-13cc-4287-8a2a-3227bffd3f50/sold
+
+- **PSA 9**: 2 sales, newest 2026-10-02 at $6,000
+- **PSA 8**: 3 sales, newest 2026-10-11 at $1,199
+- **PSA 7**: 1 sale, newest 2026-10-11 at $600
+- **PSA 6**: 3 sales, newest 2026-12-05 at $150
+- **PSA 5**: 1 sale, newest 2026-10-07 at $400
+- **PSA 1**: 2 sales, newest 2026-10-01 at $210
+- **CGC 7**: 2 sales, newest 2026-11-11 at $238
+- **CGC 5.5**: 1 sale, newest 2026-12-11 at $110
+- **CGC 7.5**: 1 sale, newest 2026-11-29 at $65
+
+## 2010 Star Pokémon Hs Black Promos Latios #HGSS11CSM
+`latios-star-promo-hgss11csm` · checked 2026-12-17 · https://alt.xyz/itm/9d416799-4680-4ad8-9577-6e00c5167431/sold
+
+- **PSA 9**: 2 sales, newest 2026-11-19 at $2,328
+- **PSA 8**: 4 sales, newest 2026-11-17 at $775
+- **PSA 7**: 5 sales, newest 2026-11-04 at $302
+- **PSA 6**: 3 sales, newest 2026-11-04 at $220
+- **PSA 5**: 1 sale, newest 2026-11-01 at $91
+- **PSA 1**: 2 sales, newest 2026-11-15 at $80
+- **CGC 9**: 1 sale, newest 2026-11-04 at $405
+- **CGC 8.5**: 5 sales, newest 2026-12-14 at $103
+- **CGC 7**: 1 sale, newest 2026-11-14 at $79
+- **BGS 8.5**: 1 sale, newest 2026-11-04 at $488
+- **CGC 7.5**: 1 sale, newest 2026-12-05 at $80
+
+## 2010 Star Pokémon Hs Black Promos Tropical Tidal Wave #HGSS18
+`tropical-tidal-wave-star-promo-hgss18` · checked 2026-12-17 · https://alt.xyz/itm/527c590f-5ee2-47c5-8929-ba5a6ed7c775/sold
+
+- **PSA 9**: 2 sales, newest 2026-10-31 at $3,250
+- **PSA 8**: 2 sales, newest 2026-11-08 at $1,675
+- **CGC 9.5**: 1 sale, newest 2026-10-12 at $3,750
+
+## 2010 Star Pokémon Hs Black Promos Wobbuffet #HGSS4
+`wobbuffet-star-promo-hgss4` · checked 2026-12-17 · https://alt.xyz/itm/a785a1a6-3e7b-420a-89f4-252539f5e7cf/sold
+
+- **PSA 8**: 1 sale, newest 2026-10-08 at $130
+- **PSA 1**: 1 sale, newest 2026-11-25 at $125
+- **CGC 8**: 1 sale, newest 2026-11-01 at $170
+- **BGS 9**: 1 sale, newest 2026-10-05 at $109
+
+## 2010 Star Pokémon TCG Black Promos Entei Cracked Ice/(Fall '10 Collector's Tin Exclusive) #4
+`entei-cracked-ice-fall-10-collectors-tin-exclusive-star-promo-cracked-ice-4` · checked 2026-12-17 · https://alt.xyz/itm/f21ad23a-38ca-4963-81f5-d36779481ec3/sold
+
+- **BGS 8.5**: 2 sales, newest 2026-11-01 at $360
+
+## 2010 Steelix Constructed Standard Deck (Black) - Japanese 1st Edition Steelix #007
+`steelix-japanese-constructed-standard-deck-1st-edition-7` · checked 2026-12-17 · https://alt.xyz/itm/6f20a435-429c-46c2-9ba6-cfb29fb330d4/sold
+
+- **PSA 10**: 3 sales, newest 2026-12-06 at $170
+
+## 2010 Steelix Constructed Standard Deck Japanese Holo 1st Edition Steelix #7
+`steelix-japanese-constructed-standard-deck-1st-edition-holo-7` · checked 2026-12-17 · https://alt.xyz/itm/d3237ed6-d3f7-4b20-90e5-842ad99aeda6/sold
+
+- **PSA 10**: 4 sales, newest 2026-10-31 at $283
+- **PSA 9**: 2 sales, newest 2026-12-09 at $107
+
+## 2010 Summit Pokémon Clash At the 1st Edition Japanese Aggron #55
+`aggron-japanese-summit-1st-edition-55` · checked 2026-12-17 · https://alt.xyz/itm/9bddf9d0-0b01-4bf9-ad6a-3e1b88e32e2f/sold
+
+- **PSA 10**: 3 sales, newest 2026-11-15 at $216
+- **PSA 9**: 2 sales, newest 2026-11-25 at $92
+- **CGC 10**: 1 sale, newest 2026-10-14 at $70
+
+## 2010 Summit Pokémon Clash At the 1st Edition Japanese Alph Lithograph #81
+`alph-lithograph-japanese-summit-1st-edition-81` · checked 2026-12-17 · https://alt.xyz/itm/259b7047-1a32-4c44-bf8d-27b52d37b3fc/sold
+
+- **PSA 6**: 1 sale, newest 2026-11-07 at $118
+- **CGC 10**: 1 sale, newest 2026-10-05 at $499
+- **CGC 9**: 1 sale, newest 2026-09-19 at $116
+
+## 2010 Summit Pokémon Clash At the 1st Edition Japanese Ditto #64
+`ditto-japanese-summit-1st-edition-64` · checked 2026-12-17 · https://alt.xyz/itm/ac7c74dc-d64b-42e3-b7a7-7b4b1962b810/sold
+
+- **PSA 10**: 1 sale, newest 2026-12-16 at $333
+- **PSA 9**: 1 sale, newest 2026-11-01 at $89
+- **PSA 6**: 1 sale, newest 2026-09-30 at $55
+
+## 2010 Summit Pokémon Clash At the 1st Edition Japanese Drapion #52
+`drapion-japanese-summit-1st-edition-52` · checked 2026-12-17 · https://alt.xyz/itm/4037df84-6c47-4664-ac90-7723a3a5f027/sold
+
+- **PSA 10**: 6 sales, newest 2026-12-08 at $119
+- **PSA 9**: 1 sale, newest 2026-10-28 at $90
+- **CGC 9.5**: 1 sale, newest 2026-10-14 at $55
+
+## 2010 Summit Pokémon Clash At the 1st Edition Japanese Golduck #16
+`golduck-japanese-summit-1st-edition-16` · checked 2026-12-17 · https://alt.xyz/itm/7010b1f8-a6b1-4bf2-b510-b3f8a56ae14a/sold
+
+- **PSA 10**: 2 sales, newest 2026-12-06 at $475
+- **PSA 9**: 1 sale, newest 2026-11-21 at $109
+
+## 2010 Summit Pokémon Clash At the 1st Edition Japanese Groudon Legend/Kyogre #70
+`groudon-legend-kyogre-japanese-summit-1st-edition-70` · checked 2026-12-17 · https://alt.xyz/itm/ab571e20-8bb6-4a15-97ce-11ba853a8964/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-03 at $1,076
+- **PSA 9**: 2 sales, newest 2026-11-10 at $600
+- **PSA 8**: 2 sales, newest 2026-11-28 at $203
+
+## 2010 Summit Pokémon Clash At the 1st Edition Japanese Mamoswine #21
+`mamoswine-japanese-summit-1st-edition-21` · checked 2026-12-17 · https://alt.xyz/itm/cd3cbd83-245a-45ff-a7b9-2e74d3323375/sold
+
+- **PSA 10**: 3 sales, newest 2026-11-25 at $96
+
+## 2010 Summit Pokémon Clash At the 1st Edition Japanese Psyduck #15
+`psyduck-japanese-summit-1st-edition-15` · checked 2026-12-17 · https://alt.xyz/itm/14a476ad-8d3b-4ad8-8a7b-18568c251789/sold
+
+- **PSA 10**: 8 sales, newest 2026-12-16 at $338
+- **PSA 9**: 4 sales, newest 2026-10-11 at $68
+- **PSA 8**: 1 sale, newest 2026-10-11 at $64
+
+## 2010 Summit Pokémon Clash At the Unlimited Japanese Dialga/Palkia Legend #72
+`dialga-palkia-legend-japanese-summit-72` · checked 2026-12-17 · https://alt.xyz/itm/9e67ff84-a0a4-45d2-911a-22400970bc36/sold
+
+- **PSA 10**: 1 sale, newest 2026-11-04 at $761
+- **PSA 9**: 1 sale, newest 2026-11-11 at $266
+- **PSA 7**: 1 sale, newest 2026-12-10 at $104
+
+## 2010 Summit Pokémon Clash At the Unlimited Japanese Psyduck #15
+`psyduck-japanese-summit-15` · checked 2026-12-17 · https://alt.xyz/itm/c465483b-4570-447c-8f81-b9f4fe5472b0/sold
+
+- **PSA 10**: 2 sales, newest 2026-12-15 at $3,000
+- **PSA 9**: 1 sale, newest 2026-11-11 at $285
+
+## 2010 Triumphant English Reverse Holo Shuppet #75
+`shuppet-triumphant-reverse-holo-75` · checked 2026-12-17 · https://alt.xyz/itm/668d784a-b68f-4809-9eaf-62c0a0217662/sold
+
+- **PSA 7**: 1 sale, newest 2026-11-01 at $97
+- **CGC 9.5**: 2 sales, newest 2026-12-01 at $100
+
+## 2010 Triumphant English Triumphant Prerelease Promo Electivire #20
+`electivire-triumphant-promo-prerelease-20` · checked 2026-12-17 · https://alt.xyz/itm/1d69e4f9-3c80-4f33-81a5-33b79fd0a117/sold
+
+- **CGC 10**: 1 sale, newest 2026-12-02 at $310
+- **CGC 9**: 2 sales, newest 2026-10-12 at $72
+- **CGC 8.5**: 1 sale, newest 2026-10-16 at $60
+- **CGC 8**: 1 sale, newest 2026-11-08 at $59
+
+## 2010 Tyranitar Constructed Starter Deck Japanese 1st Edition Holo Tyranitar #9
+`tyranitar-japanese-constructed-starter-deck-1st-edition-holo-9` · checked 2026-12-17 · https://alt.xyz/itm/9d231051-cac5-4c21-a1f2-559f0a779aad/sold
+
+- **PSA 10**: 5 sales, newest 2026-12-06 at $1,525
+- **PSA 9**: 1 sale, newest 2026-10-23 at $550
+
+## 2010 Tyranitar Constructed Starter Deck Japanese Holo Houndoom #8
+`houndoom-japanese-tyranitar-constructed-starter-deck-holo-8` · checked 2026-12-17 · https://alt.xyz/itm/4f1cd8f2-a5e5-4a7d-b4ab-05eeb2c8342f/sold
+
+- **CGC 9**: 1 sale, newest 2026-12-03 at $223
+- **CGC 7.5**: 1 sale, newest 2026-11-11 at $200
+
+## 2010 Undaunted English Undaunted Prerelease Promo Leafeon #17
+`leafeon-undaunted-promo-prerelease-17` · checked 2026-12-17 · https://alt.xyz/itm/e17b14d0-12f6-4e79-b599-85ca98655850/sold
+
+- **CGC 10**: 1 sale, newest 2026-11-30 at $2,000
+- **CGC 9**: 1 sale, newest 2026-09-24 at $185
+- **CGC 8.5**: 1 sale, newest 2026-10-07 at $190
+- **CGC 8**: 1 sale, newest 2026-10-30 at $250
+
+## 2010 Undaunted English Undaunted Prerelease Promo Staff Leafeon #17
+`leafeon-undaunted-promo-staff-prerelease-17` · checked 2026-12-17 · https://alt.xyz/itm/5d8fd68c-3f20-4b0e-898a-e1e310db0890/sold
+
+- **CGC 10**: 1 sale, newest 2026-10-28 at $3,800
+- **CGC 9**: 1 sale, newest 2026-10-14 at $695
+- **CGC 8.5**: 1 sale, newest 2026-10-04 at $456
+
+## 2010 Unleashed English Bottom Half Entei/Raikou Legend #91
+`entei-raikou-legend-unleashed-91` · checked 2026-12-17 · https://alt.xyz/itm/1fb3937c-373c-4d7d-a38d-c5419b6b4dd9/sold
+
+- **PSA 9**: 2 sales, newest 2026-12-03 at $516
+- **PSA 8**: 6 sales, newest 2026-11-23 at $215
+- **PSA 7**: 6 sales, newest 2026-12-02 at $113
+- **PSA 6**: 2 sales, newest 2026-10-07 at $122
+- **PSA 4**: 1 sale, newest 2026-10-10 at $117
+- **CGC 9**: 1 sale, newest 2026-11-23 at $375
+- **CGC 8.5**: 1 sale, newest 2026-11-08 at $300
+- **CGC 8**: 1 sale, newest 2026-11-25 at $119
+- **CGC 6.5**: 1 sale, newest 2026-11-08 at $63
+- **CGC 7.5**: 1 sale, newest 2026-11-15 at $89
+
+## 2010 Unleashed English Bottom Half Entei/Suicune Legend #95
+`entei-suicune-legend-unleashed-95` · checked 2026-12-17 · https://alt.xyz/itm/db0cc073-6507-41c7-b645-c13a3794ccc3/sold
+
+- **PSA 9**: 4 sales, newest 2026-11-13 at $1,300
+- **PSA 8**: 7 sales, newest 2026-11-15 at $228
+- **PSA 7**: 2 sales, newest 2026-12-02 at $134
+- **PSA 6**: 3 sales, newest 2026-12-12 at $103
+- **CGC 8.5**: 3 sales, newest 2026-11-08 at $174
+- **CGC 8**: 1 sale, newest 2026-11-08 at $84
+- **CGC 7**: 1 sale, newest 2026-10-11 at $103
+- **BGS 7.5**: 1 sale, newest 2026-10-04 at $110
+- **CGC 6**: 1 sale, newest 2026-11-11 at $81
+
+## 2010 Unleashed English Cracked Ice Holo Stage 1 Blisters Xatu #11
+`xatu-unleashed-cracked-ice-holo-11` · checked 2026-12-17 · https://alt.xyz/itm/e054e868-46fd-4faf-b74a-358fc48759e4/sold
+
+- **CGC 10**: 1 sale, newest 2026-10-13 at $279
+- **CGC 9**: 1 sale, newest 2026-10-13 at $60
+
+## 2010 Unleashed English Crosshatch Holo (Cross. Holo) City Championships Poliwag #58
+`poliwag-unleashed-holo-58` · checked 2026-12-17 · https://alt.xyz/itm/646a6305-0a24-4253-abc0-bf3409c8cb72/sold
+
+- **PSA 8**: 1 sale, newest 2026-10-08 at $60
+- **CGC 10**: 1 sale, newest 2026-10-06 at $60
+
+## 2010 Unleashed English Holo Metagross #4
+`metagross-unleashed-holo-4` · checked 2026-12-17 · https://alt.xyz/itm/d380dc50-2589-49d6-9c5d-d15dc177761d/sold
+
+- **PSA 9**: 2 sales, newest 2026-10-21 at $430
+- **PSA 7**: 1 sale, newest 2026-10-24 at $120
+- **CGC 10**: 1 sale, newest 2026-10-25 at $336
+- **CGC 9**: 1 sale, newest 2026-09-29 at $112
+
+## 2010 Unleashed English Top Half Raikou/Suicune Legend #92
+`raikou-suicune-legend-unleashed-92` · checked 2026-12-17 · https://alt.xyz/itm/06d03b1e-3896-46ca-a9ce-8fb407a2cfa6/sold
+
+- **PSA 9**: 9 sales, newest 2026-12-02 at $715
+- **PSA 8**: 8 sales, newest 2026-12-15 at $470
+- **PSA 7**: 3 sales, newest 2026-12-12 at $405
+- **PSA 1**: 2 sales, newest 2026-10-10 at $125
+- **CGC 10**: 1 sale, newest 2026-10-11 at $1,600
+- **CGC 8.5**: 1 sale, newest 2026-09-27 at $188
+- **CGC 6**: 1 sale, newest 2026-11-15 at $86
+
+## 2010 Unleashed English Unleashed Prerelease Promo Staff Blastoise #13
+`blastoise-unleashed-promo-staff-prerelease-13` · checked 2026-12-17 · https://alt.xyz/itm/ea70aa6a-f4a1-437e-845b-3216d86fbc49/sold
+
+- **CGC 8.5**: 1 sale, newest 2026-10-04 at $540
+- **CGC 7.5**: 1 sale, newest 2026-10-18 at $444
+
+## 2010 White Collection - Bw1 (White) Japanese Holo 1st Edition Zoroark Gx #37
+`zoroark-gx-japanese-collection-bw1-1st-edition-holo-37` · checked 2026-12-17 · https://alt.xyz/itm/4fe393c8-b0a5-42bb-9a31-93fdf1056ea8/sold
+
+- **PSA 10**: 1 sale, newest 2026-09-28 at $209
+- **CGC 10**: 1 sale, newest 2026-11-01 at $72
+
+## 2010 White Collection - Bw1 (White) Japanese Thundurus #54
+`thundurus-japanese-collection-bw1-54` · checked 2026-12-17 · https://alt.xyz/itm/d38f41e9-0205-4c45-ad7a-4c32053675ad/sold
+
+- **PSA 10**: 3 sales, newest 2026-12-08 at $823
+
+## 2010 World Championship Decks English Happy Luck Mychael Bryan Gyarados #19
+`gyarados-world-championship-decks-19` · checked 2026-12-17 · https://alt.xyz/itm/27656feb-0fa9-4194-9c60-0d4134ae7c2b/sold
+
+- **PSA 10**: 1 sale, newest 2026-09-20 at $690
+- **PSA 9**: 1 sale, newest 2026-11-01 at $118
 
 ## 2011 Pokémon HeartGold & SoulSilver Call of Legends Raikou #SL9 Holo
 `raikou-call-of-legends-sl9-holo` · checked 2026-12-16 · https://alt.xyz/itm/25c5cee6-ec48-4c90-9c6b-f16d4b0eea59/sold

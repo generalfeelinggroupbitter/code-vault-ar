@@ -1,0 +1,37 @@
+{
+ "id": "haunter-japanese-card-game-legend-lost-link-enhanced-expansion-pack-14",
+ "name": "2010 Card Game Legend Lost Link Enhanced Expansion Pack Japanese Haunter #014",
+ "game": "pokemon",
+ "match": [
+  "HAUNTER",
+  "CARD GAME LEGEND LOST LINK ENHANCED EXPANSION PACK",
+  "14"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-08",
+   "g": "PSA 9",
+   "usd": 52,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-30",
+   "g": "PSA 10",
+   "usd": 250,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/7247e265-3d02-4d47-804f-a1f1d2f66675/sold"
+ ],
+ "note": "Era sweep 2010 (HGSS era): new card from Alt sold listings (90 days, $50+). The Miner gives it its full read.",
+ "asOf": "2026-12-17"
+}

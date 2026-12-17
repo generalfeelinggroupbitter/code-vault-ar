@@ -1,0 +1,61 @@
+{
+ "id": "altaria-japanese-card-game-legend-lost-link-enhanced-expansion-pack-33",
+ "name": "2010 Pokémon Card Game Legend Lost Link Enhanced Expansion Pack Japanese Altaria #033",
+ "game": "pokemon",
+ "match": [
+  "ALTARIA",
+  "CARD GAME LEGEND LOST LINK ENHANCED EXPANSION PACK",
+  "33"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-01",
+   "g": "PSA 10",
+   "usd": 763,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-31",
+   "g": "PSA 9",
+   "usd": 65,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-22",
+   "g": "PSA 10",
+   "usd": 638,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-10-03",
+   "g": "BGS 9",
+   "usd": 69,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-25",
+   "g": "PSA 10",
+   "usd": 769,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-20",
+   "g": "PSA 10",
+   "usd": 396,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/2b959e27-301f-4cf4-b20f-0800428041d8/sold"
+ ],
+ "note": "Era sweep 2010 (HGSS era): new card from Alt sold listings (90 days, $50+). The Miner gives it its full read.",
+ "asOf": "2026-12-17"
+}

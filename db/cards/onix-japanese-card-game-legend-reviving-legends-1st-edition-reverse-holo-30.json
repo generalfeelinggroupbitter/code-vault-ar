@@ -1,0 +1,49 @@
+{
+ "id": "onix-japanese-card-game-legend-reviving-legends-1st-edition-reverse-holo-30",
+ "name": "2010 Pokémon Card Game Legend Reviving Legends Reverse Foil 1st Edition Japanese Onix #030",
+ "game": "pokemon",
+ "match": [
+  "ONIX",
+  "CARD GAME LEGEND REVIVING LEGENDS",
+  "30"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-01",
+   "g": "PSA 10",
+   "usd": 131,
+   "v": "Alt-reported CardHobby (auction)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "PSA 10",
+   "usd": 100,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-11-13",
+   "g": "PSA 10",
+   "usd": 161,
+   "v": "Alt-reported CardHobby (auction)"
+  },
+  {
+   "d": "2026-10-20",
+   "g": "CGC 10",
+   "usd": 115,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/101c3626-5d2d-4255-a9fc-e78b2c202f7a/sold"
+ ],
+ "note": "Era sweep 2010 (HGSS era): new card from Alt sold listings (90 days, $50+). The Miner gives it its full read.",
+ "asOf": "2026-12-17"
+}

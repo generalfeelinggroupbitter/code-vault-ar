@@ -1,0 +1,45 @@
+{
+ "id": "legend-box-japanese-reviving-legends-release-tournament-promo-holo-51",
+ "name": "2010 Pokémon Legend Promo Reviving Legends Release Tournament Japanese Holo Legend Box #51",
+ "game": "pokemon",
+ "match": [
+  "LEGEND BOX",
+  "REVIVING LEGENDS RELEASE TOURNAMENT",
+  "51"
+ ],
+ "not": [
+  "REVERSE"
+ ],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-29",
+   "g": "PSA 9",
+   "usd": 198,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-23",
+   "g": "CGC 6",
+   "usd": 250,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-22",
+   "g": "PSA 9",
+   "usd": 210,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/6e995218-ca05-4102-bbc8-8a308b14daab/sold"
+ ],
+ "note": "Era sweep 2010 (HGSS era): new card from Alt sold listings (90 days, $50+). The Miner gives it its full read.",
+ "asOf": "2026-12-17"
+}

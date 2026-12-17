@@ -1,0 +1,45 @@
+{
+ "id": "magmortar-hs-unleashed-reverse-holo-2",
+ "name": "2010 Pokémon Hs Unleashed Reverse Holo Magmortar #2",
+ "game": "pokemon",
+ "match": [
+  "MAGMORTAR",
+  "HS UNLEASHED",
+  "2"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-16",
+   "g": "CGC 6.5",
+   "usd": 50,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-04",
+   "g": "CGC 8.5",
+   "usd": 60,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-09-28",
+   "g": "PSA 9",
+   "usd": 128,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/1efeb88b-7bb6-4cd3-9bb5-b5c7fdaaddfe/sold"
+ ],
+ "note": "Era sweep 2010 (HGSS era): new card from Alt sold listings (90 days, $50+). The Miner gives it its full read.",
+ "asOf": "2026-12-17"
+}

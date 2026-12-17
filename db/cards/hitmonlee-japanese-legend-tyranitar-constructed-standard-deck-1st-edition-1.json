@@ -1,0 +1,43 @@
+{
+ "id": "hitmonlee-japanese-legend-tyranitar-constructed-standard-deck-1st-edition-1",
+ "name": "2010 Pokémon Legend Tyranitar Constructed Standard Deck 1st Edition Japanese Hitmonlee #001",
+ "game": "pokemon",
+ "match": [
+  "HITMONLEE",
+  "LEGEND TYRANITAR CONSTRUCTED STANDARD DECK",
+  "1"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-13",
+   "g": "PSA 10",
+   "usd": 79,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-02",
+   "g": "PSA 10",
+   "usd": 86,
+   "v": "Alt-reported CardHobby (auction)"
+  },
+  {
+   "d": "2026-09-20",
+   "g": "PSA 10",
+   "usd": 79,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/0cf0f13c-b126-44af-a630-53ec4e177d7b/sold"
+ ],
+ "note": "Era sweep 2010 (HGSS era): new card from Alt sold listings (90 days, $50+). The Miner gives it its full read.",
+ "asOf": "2026-12-17"
+}

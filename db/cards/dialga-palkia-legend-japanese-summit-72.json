@@ -1,0 +1,43 @@
+{
+ "id": "dialga-palkia-legend-japanese-summit-72",
+ "name": "2010 Summit Pokémon Clash At the Unlimited Japanese Dialga/Palkia Legend #72",
+ "game": "pokemon",
+ "match": [
+  "DIALGA PALKIA LEGEND",
+  "SUMMIT",
+  "72"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-10",
+   "g": "PSA 7",
+   "usd": 104,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-11-11",
+   "g": "PSA 9",
+   "usd": 266,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-04",
+   "g": "PSA 10",
+   "usd": 761,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/9e67ff84-a0a4-45d2-911a-22400970bc36/sold"
+ ],
+ "note": "Era sweep 2010 (HGSS era): new card from Alt sold listings (90 days, $50+). The Miner gives it its full read.",
+ "asOf": "2026-12-17"
+}

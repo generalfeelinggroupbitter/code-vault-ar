@@ -1,0 +1,39 @@
+{
+ "id": "masters-key-japanese-legend-promo-holo-68",
+ "name": "2010 Pokémon Legend Promo Japanese Japan World Finalist Prize Holo Master's Key #068LP",
+ "game": "pokemon",
+ "match": [
+  "MASTERS KEY",
+  "LEGEND",
+  "68LP"
+ ],
+ "not": [
+  "REVERSE"
+ ],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-22",
+   "g": "PSA 10",
+   "usd": 161650,
+   "v": "Alt-reported Goldin (auction)"
+  },
+  {
+   "d": "2026-10-22",
+   "g": "PSA 10",
+   "usd": 198000,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/76571055-84b6-4e42-bd28-5a16e17eef62/sold"
+ ],
+ "note": "Era sweep 2010 (HGSS era): new card from Alt sold listings (90 days, $50+). The Miner gives it its full read.",
+ "asOf": "2026-12-17"
+}

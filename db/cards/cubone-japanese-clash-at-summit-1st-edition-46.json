@@ -1,0 +1,37 @@
+{
+ "id": "cubone-japanese-clash-at-summit-1st-edition-46",
+ "name": "2010 Pokémon Clash At the Summit Japanese 1st Edition Cubone #46",
+ "game": "pokemon",
+ "match": [
+  "CUBONE",
+  "CLASH AT SUMMIT",
+  "46"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-07",
+   "g": "PSA 10",
+   "usd": 218,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-09-24",
+   "g": "PSA 10",
+   "usd": 73,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/e006d42f-8c10-4fd8-bc65-496ff5e7c643/sold"
+ ],
+ "note": "Era sweep 2010 (HGSS era): new card from Alt sold listings (90 days, $50+). The Miner gives it its full read.",
+ "asOf": "2026-12-17"
+}

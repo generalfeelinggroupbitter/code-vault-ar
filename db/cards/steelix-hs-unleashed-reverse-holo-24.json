@@ -1,0 +1,39 @@
+{
+ "id": "steelix-hs-unleashed-reverse-holo-24",
+ "name": "2010 Pokémon Hs Unleashed Reverse Holo Steelix #24",
+ "game": "pokemon",
+ "match": [
+  "STEELIX",
+  "HS UNLEASHED",
+  "24"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-29",
+   "g": "PSA 10",
+   "usd": 510,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-24",
+   "g": "PSA 10",
+   "usd": 450,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/b6244985-a57b-494c-b0a5-9ee6237328c0/sold"
+ ],
+ "note": "Era sweep 2010 (HGSS era): new card from Alt sold listings (90 days, $50+). The Miner gives it its full read.",
+ "asOf": "2026-12-17"
+}

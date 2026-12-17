@@ -1,0 +1,39 @@
+{
+ "id": "zoroark-gx-japanese-collection-bw1-1st-edition-holo-37",
+ "name": "2010 White Collection - Bw1 (White) Japanese Holo 1st Edition Zoroark Gx #37",
+ "game": "pokemon",
+ "match": [
+  "ZOROARK GX",
+  "COLLECTION BW1",
+  "37"
+ ],
+ "not": [
+  "REVERSE"
+ ],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-01",
+   "g": "CGC 10",
+   "usd": 72,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-09-28",
+   "g": "PSA 10",
+   "usd": 209,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/4fe393c8-b0a5-42bb-9a31-93fdf1056ea8/sold"
+ ],
+ "note": "Era sweep 2010 (HGSS era): new card from Alt sold listings (90 days, $50+). The Miner gives it its full read.",
+ "asOf": "2026-12-17"
+}

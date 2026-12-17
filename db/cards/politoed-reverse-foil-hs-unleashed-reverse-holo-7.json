@@ -1,0 +1,39 @@
+{
+ "id": "politoed-reverse-foil-hs-unleashed-reverse-holo-7",
+ "name": "2010 Pokémon Hs Unleashed Holo Politoed-Reverse Foil #7",
+ "game": "pokemon",
+ "match": [
+  "POLITOED REVERSE FOIL",
+  "HS UNLEASHED",
+  "7"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-04",
+   "g": "PSA 8",
+   "usd": 50,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-15",
+   "g": "PSA 7",
+   "usd": 53,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/2b2de419-9c70-41a9-8339-f560c34ec267/sold"
+ ],
+ "note": "Era sweep 2010 (HGSS era): new card from Alt sold listings (90 days, $50+). The Miner gives it its full read.",
+ "asOf": "2026-12-17"
+}

@@ -1,0 +1,39 @@
+{
+ "id": "electrode-hs-triumphant-reverse-holo-34",
+ "name": "2010 Pokémon Hs Triumphant Reverse Holo Electrode #34",
+ "game": "pokemon",
+ "match": [
+  "ELECTRODE",
+  "HS TRIUMPHANT",
+  "34"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-03",
+   "g": "PSA 8",
+   "usd": 73,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-10-05",
+   "g": "PSA 8",
+   "usd": 129,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/718772f8-973d-4776-a05d-e8fce87d3978/sold"
+ ],
+ "note": "Era sweep 2010 (HGSS era): new card from Alt sold listings (90 days, $50+). The Miner gives it its full read.",
+ "asOf": "2026-12-17"
+}

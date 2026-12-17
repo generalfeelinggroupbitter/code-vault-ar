@@ -1,0 +1,36 @@
+{
+ "id": "kyurem-japanese-promo-150",
+ "name": "2010 Pokémon Black and White Promo Japanese Spring Battle Carnival Kyurem #150BWP",
+ "game": "pokemon",
+ "match": [
+  "KYUREM",
+  "150BWP"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-12",
+   "g": "PSA 9",
+   "usd": 242,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-10-25",
+   "g": "CGC 9.5",
+   "usd": 118,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/445da494-c390-4d06-985f-15210a12584e/sold"
+ ],
+ "note": "Era sweep 2010 (HGSS era): new card from Alt sold listings (90 days, $50+). The Miner gives it its full read.",
+ "asOf": "2026-12-17"
+}

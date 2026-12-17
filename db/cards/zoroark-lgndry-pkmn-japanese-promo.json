@@ -1,0 +1,35 @@
+{
+ "id": "zoroark-lgndry-pkmn-japanese-promo",
+ "name": "2010 Pokémon Japanese Promo L3 Purchase Campaign-Jumbo Zoroark/Lgndry Pkmn",
+ "game": "pokemon",
+ "match": [
+  "ZOROARK LGNDRY PKMN"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-23",
+   "g": "PSA 9",
+   "usd": 265,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-20",
+   "g": "PSA 8",
+   "usd": 128,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/5b0e145c-7d28-46fb-bf4b-b13bc4f2e622/sold"
+ ],
+ "note": "Era sweep 2010 (HGSS era): new card from Alt sold listings (90 days, $50+). The Miner gives it its full read.",
+ "asOf": "2026-12-17"
+}

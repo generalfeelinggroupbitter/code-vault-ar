@@ -1,0 +1,49 @@
+{
+ "id": "spiritomb-japanese-card-game-legend-lost-link-enhanced-expansion-pack-22",
+ "name": "2010 Pokémon Card Game Legend Lost Link Enhanced Expansion Pack Japanese Spiritomb #022",
+ "game": "pokemon",
+ "match": [
+  "SPIRITOMB",
+  "CARD GAME LEGEND LOST LINK ENHANCED EXPANSION PACK",
+  "22"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-04",
+   "g": "PSA 10",
+   "usd": 192,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-02",
+   "g": "PSA 10",
+   "usd": 310,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-01",
+   "g": "PSA 10",
+   "usd": 285,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-24",
+   "g": "PSA 10",
+   "usd": 500,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/e760baee-060f-4bd1-a9b0-d0cd5e476d1b/sold"
+ ],
+ "note": "Era sweep 2010 (HGSS era): new card from Alt sold listings (90 days, $50+). The Miner gives it its full read.",
+ "asOf": "2026-12-17"
+}

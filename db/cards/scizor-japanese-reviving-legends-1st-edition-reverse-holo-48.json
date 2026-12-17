@@ -1,0 +1,43 @@
+{
+ "id": "scizor-japanese-reviving-legends-1st-edition-reverse-holo-48",
+ "name": "2010 Pokémon Heartgold and Soulsilver Reviving Legends Japanese 1st Edition Reverse Holo Scizor #48",
+ "game": "pokemon",
+ "match": [
+  "SCIZOR",
+  "REVIVING LEGENDS",
+  "48"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-29",
+   "g": "PSA 10",
+   "usd": 1628,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-10-25",
+   "g": "PSA 10",
+   "usd": 2190,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-15",
+   "g": "PSA 10",
+   "usd": 2500,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/f932eb06-57e6-4b82-a162-bacfdddc1824/sold"
+ ],
+ "note": "Era sweep 2010 (HGSS era): new card from Alt sold listings (90 days, $50+). The Miner gives it its full read.",
+ "asOf": "2026-12-17"
+}

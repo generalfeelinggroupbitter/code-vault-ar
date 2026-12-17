@@ -1,0 +1,40 @@
+{
+ "id": "mismagius-unleashed-holo-5",
+ "name": "2010 Pokémon Heartgold & Soulsilver Unleashed Holo Mismagius #5",
+ "game": "pokemon",
+ "match": [
+  "MISMAGIUS",
+  "UNLEASHED",
+  "5"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-23",
+   "g": "PSA 1",
+   "usd": 60,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-11-13",
+   "g": "PSA 9",
+   "usd": 250,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/e475c2dd-6c3f-4a3a-8985-17fc2edc09b2/sold"
+ ],
+ "note": "Era sweep 2010 (HGSS era): new card from Alt sold listings (90 days, $50+). The Miner gives it its full read.",
+ "asOf": "2026-12-17"
+}

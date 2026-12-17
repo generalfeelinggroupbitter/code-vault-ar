@@ -1,0 +1,39 @@
+{
+ "id": "lugia-legend-spanish-114",
+ "name": "2010 Pokémon Heartgold Soulsilver Spanish Lugia Legend #114",
+ "game": "pokemon",
+ "match": [
+  "LUGIA LEGEND",
+  "SPANISH",
+  "114"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-06",
+   "g": "PSA 8",
+   "usd": 126,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-12-01",
+   "g": "PSA 8",
+   "usd": 150,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/fdfab1c9-da6b-492a-afa6-c6e9e164691b/sold"
+ ],
+ "note": "Era sweep 2010 (HGSS era): new card from Alt sold listings (90 days, $50+). The Miner gives it its full read.",
+ "asOf": "2026-12-17"
+}

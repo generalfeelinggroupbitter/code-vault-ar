@@ -1,0 +1,39 @@
+{
+ "id": "lucario-gl-world-championships-promo-8",
+ "name": "2010 Pokémon World Championships Promo Luxchomp of the Spirit Lucario Gl #8",
+ "game": "pokemon",
+ "match": [
+  "LUCARIO GL",
+  "WORLD CHAMPIONSHIPS",
+  "8"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-29",
+   "g": "PSA 10",
+   "usd": 550,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-30",
+   "g": "PSA 9",
+   "usd": 151,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/262f2581-cc4b-45ca-a1ed-ec7cc6df8399/sold"
+ ],
+ "note": "Era sweep 2010 (HGSS era): new card from Alt sold listings (90 days, $50+). The Miner gives it its full read.",
+ "asOf": "2026-12-17"
+}

@@ -1,0 +1,37 @@
+{
+ "id": "illusions-zorua-japanese-design-contest-promo",
+ "name": "2010 Pokémon Promo Design Contest Japanese Pucchigmi Winner Miho Sugano Illusion's Zorua",
+ "game": "pokemon",
+ "match": [
+  "ILLUSIONS ZORUA",
+  "DESIGN CONTEST"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-29",
+   "g": "PSA 9",
+   "usd": 28200,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-09-30",
+   "g": "PSA 9",
+   "usd": 21000,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/e8eb701f-97d5-4ffd-9867-445f2b126434/sold",
+  "https://alt.xyz/itm/95ef7b08-1ee7-4604-8908-88186e5292be/sold"
+ ],
+ "note": "Era sweep 2010 (HGSS era): new card from Alt sold listings (90 days, $50+). The Miner gives it its full read.",
+ "asOf": "2026-12-17"
+}

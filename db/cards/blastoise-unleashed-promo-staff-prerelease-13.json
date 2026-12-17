@@ -1,0 +1,39 @@
+{
+ "id": "blastoise-unleashed-promo-staff-prerelease-13",
+ "name": "2010 Unleashed English Unleashed Prerelease Promo Staff Blastoise #13",
+ "game": "pokemon",
+ "match": [
+  "BLASTOISE",
+  "UNLEASHED",
+  "13"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-18",
+   "g": "CGC 7.5",
+   "usd": 444,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-04",
+   "g": "CGC 8.5",
+   "usd": 540,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/ea70aa6a-f4a1-437e-845b-3216d86fbc49/sold"
+ ],
+ "note": "Era sweep 2010 (HGSS era): new card from Alt sold listings (90 days, $50+). The Miner gives it its full read.",
+ "asOf": "2026-12-17"
+}

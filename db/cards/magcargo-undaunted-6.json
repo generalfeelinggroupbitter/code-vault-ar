@@ -1,0 +1,39 @@
+{
+ "id": "magcargo-undaunted-6",
+ "name": "2010 Pokémon Heartgold and Soulsilver Undaunted Magcargo #6",
+ "game": "pokemon",
+ "match": [
+  "MAGCARGO",
+  "UNDAUNTED",
+  "6"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-03",
+   "g": "PSA 10",
+   "usd": 5280,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-09-27",
+   "g": "PSA 10",
+   "usd": 3300,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/8bcaaa1e-fd92-450f-831e-3985c54da99a/sold"
+ ],
+ "note": "Era sweep 2010 (HGSS era): new card from Alt sold listings (90 days, $50+). The Miner gives it its full read.",
+ "asOf": "2026-12-17"
+}

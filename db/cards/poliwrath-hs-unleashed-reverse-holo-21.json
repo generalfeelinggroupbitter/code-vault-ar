@@ -1,0 +1,39 @@
+{
+ "id": "poliwrath-hs-unleashed-reverse-holo-21",
+ "name": "2010 Pokémon Hs Unleashed Reverse Holo Poliwrath #21",
+ "game": "pokemon",
+ "match": [
+  "POLIWRATH",
+  "HS UNLEASHED",
+  "21"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-14",
+   "g": "PSA 8",
+   "usd": 130,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-09",
+   "g": "PSA 6",
+   "usd": 50,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/0523be8d-0aee-45c9-9389-2b12bb871586/sold"
+ ],
+ "note": "Era sweep 2010 (HGSS era): new card from Alt sold listings (90 days, $50+). The Miner gives it its full read.",
+ "asOf": "2026-12-17"
+}

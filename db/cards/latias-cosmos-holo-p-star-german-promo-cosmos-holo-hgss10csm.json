@@ -1,0 +1,40 @@
+{
+ "id": "latias-cosmos-holo-p-star-german-promo-cosmos-holo-hgss10csm",
+ "name": "2010 Pokémon Heartgold and Soulsilver Black Star Promos German Latias Cosmos Holo P #HGSS10CSM",
+ "game": "pokemon",
+ "match": [
+  "LATIAS COSMOS HOLO P",
+  "STAR GERMAN",
+  "HGSS10CSM"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-29",
+   "g": "BGS 9",
+   "usd": 189,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-27",
+   "g": "CGC 8",
+   "usd": 56,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/e859d95e-f276-4f82-906b-53f0250e74b7/sold"
+ ],
+ "note": "Era sweep 2010 (HGSS era): new card from Alt sold listings (90 days, $50+). The Miner gives it its full read.",
+ "asOf": "2026-12-17"
+}

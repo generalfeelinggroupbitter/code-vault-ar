@@ -1,0 +1,43 @@
+{
+ "id": "wailmer-japanese-clash-at-summit-1st-edition-reverse-holo-22",
+ "name": "2010 Clash At the Summit Japanese 1st Edition Reverse Holo Wailmer #22",
+ "game": "pokemon",
+ "match": [
+  "WAILMER",
+  "CLASH AT SUMMIT",
+  "22"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-01",
+   "g": "PSA 10",
+   "usd": 140,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "PSA 10",
+   "usd": 101,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-04",
+   "g": "PSA 10",
+   "usd": 143,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/9643a612-987b-48be-9c31-95ed0925625d/sold"
+ ],
+ "note": "Era sweep 2010 (HGSS era): new card from Alt sold listings (90 days, $50+). The Miner gives it its full read.",
+ "asOf": "2026-12-17"
+}

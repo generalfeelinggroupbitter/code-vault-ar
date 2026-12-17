@@ -1,0 +1,39 @@
+{
+ "id": "leafeon-undaunted-staff-prerelease-17",
+ "name": "2010 Pokémon Heartgold & Soulsilver Undaunted Prerelease-Staff Leafeon #17",
+ "game": "pokemon",
+ "match": [
+  "LEAFEON",
+  "UNDAUNTED",
+  "17"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-08",
+   "g": "PSA 8",
+   "usd": 766,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-06",
+   "g": "PSA 9",
+   "usd": 2800,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/0fa8190a-e086-4574-985a-3b39f8f09b5d/sold"
+ ],
+ "note": "Era sweep 2010 (HGSS era): new card from Alt sold listings (90 days, $50+). The Miner gives it its full read.",
+ "asOf": "2026-12-17"
+}

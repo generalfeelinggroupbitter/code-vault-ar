@@ -1,0 +1,37 @@
+{
+ "id": "larvitar-japanese-tyranitar-constructed-standard-deck-3",
+ "name": "2010 Pokémon Japanese Tyranitar Constructed Standard Deck Constructed Standard Dk. Larvitar #3",
+ "game": "pokemon",
+ "match": [
+  "LARVITAR",
+  "TYRANITAR CONSTRUCTED STANDARD DECK",
+  "3"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-14",
+   "g": "PSA 10",
+   "usd": 183,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-14",
+   "g": "PSA 10",
+   "usd": 193,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/0810afb3-ac0d-4a82-b3ea-83f59e84e692/sold"
+ ],
+ "note": "Era sweep 2010 (HGSS era): new card from Alt sold listings (90 days, $50+). The Miner gives it its full read.",
+ "asOf": "2026-12-17"
+}

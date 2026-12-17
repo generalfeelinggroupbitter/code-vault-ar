@@ -1,0 +1,43 @@
+{
+ "id": "elekid-japanese-pokemoin-clash-at-summit-1st-edition-28",
+ "name": "2010 Pokemoin Clash At the Summit Japanese 1st Edition Elekid #28",
+ "game": "pokemon",
+ "match": [
+  "ELEKID",
+  "POKEMOIN CLASH AT SUMMIT",
+  "28"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-05",
+   "g": "PSA 10",
+   "usd": 87,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-21",
+   "g": "PSA 10",
+   "usd": 125,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-09-21",
+   "g": "PSA 10",
+   "usd": 133,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/5e1339be-28ab-4ff5-9402-5f44305c0878/sold"
+ ],
+ "note": "Era sweep 2010 (HGSS era): new card from Alt sold listings (90 days, $50+). The Miner gives it its full read.",
+ "asOf": "2026-12-17"
+}

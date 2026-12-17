@@ -1,0 +1,39 @@
+{
+ "id": "togepi-undaunted-reverse-holo-70",
+ "name": "2010 Pokémon Heartgold and Soulsilver Undaunted Reverse Holo Togepi #70",
+ "game": "pokemon",
+ "match": [
+  "TOGEPI",
+  "UNDAUNTED",
+  "70"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-25",
+   "g": "CGC 8",
+   "usd": 67,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-11",
+   "g": "PSA 8",
+   "usd": 249,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/8d7a4e49-4c70-4738-973c-b2fa1f44ea61/sold"
+ ],
+ "note": "Era sweep 2010 (HGSS era): new card from Alt sold listings (90 days, $50+). The Miner gives it its full read.",
+ "asOf": "2026-12-17"
+}

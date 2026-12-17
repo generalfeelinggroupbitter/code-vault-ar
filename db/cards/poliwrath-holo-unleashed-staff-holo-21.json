@@ -1,0 +1,46 @@
+{
+ "id": "poliwrath-holo-unleashed-staff-holo-21",
+ "name": "2010 Pokémon Heartgold & Soulsilver Unleashed Crosshatch-2010 Regional Championships Staff Poliwrath-Holo #21",
+ "game": "pokemon",
+ "match": [
+  "POLIWRATH HOLO",
+  "UNLEASHED",
+  "21"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-22",
+   "g": "PSA 10",
+   "usd": 4080,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-25",
+   "g": "PSA 6",
+   "usd": 510,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-11",
+   "g": "PSA 10",
+   "usd": 8500,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/c2ca3e1f-5cd5-40d9-bdbe-bac67d51d5ce/sold"
+ ],
+ "note": "Era sweep 2010 (HGSS era): new card from Alt sold listings (90 days, $50+). The Miner gives it its full read.",
+ "asOf": "2026-12-17"
+}

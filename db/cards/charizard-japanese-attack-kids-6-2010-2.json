@@ -1,0 +1,37 @@
+{
+ "id": "charizard-japanese-attack-kids-6-2010-2",
+ "name": "2010 Attack Pokémon Kids Dp 6 (2010) - Japanese Charizard #002",
+ "game": "pokemon",
+ "match": [
+  "CHARIZARD",
+  "ATTACK KIDS 6 2010",
+  "2"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-08",
+   "g": "CGC 9.5",
+   "usd": 103,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-09-27",
+   "g": "CGC 9",
+   "usd": 156,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/9b510d7a-724f-49c3-a07b-f304031f87c9/sold"
+ ],
+ "note": "Era sweep 2010 (HGSS era): new card from Alt sold listings (90 days, $50+). The Miner gives it its full read.",
+ "asOf": "2026-12-17"
+}

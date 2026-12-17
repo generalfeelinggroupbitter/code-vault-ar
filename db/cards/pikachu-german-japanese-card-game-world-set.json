@@ -1,0 +1,36 @@
+{
+ "id": "pikachu-german-japanese-card-game-world-set",
+ "name": "2010 Pokémon Card Game Pikachu World Set Japanese Pikachu/(German) #NNO",
+ "game": "pokemon",
+ "match": [
+  "PIKACHU GERMAN",
+  "CARD GAME WORLD SET"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-18",
+   "g": "BGS 9.5",
+   "usd": 300,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-07",
+   "g": "BGS 7.5",
+   "usd": 115,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/17b8863f-5d67-4861-9ea8-9c610d7775d0/sold"
+ ],
+ "note": "Era sweep 2010 (HGSS era): new card from Alt sold listings (90 days, $50+). The Miner gives it its full read.",
+ "asOf": "2026-12-17"
+}

@@ -1,0 +1,43 @@
+{
+ "id": "switch-japanese-steelix-constructed-standard-deck-1st-edition-12",
+ "name": "2010 Pokémon Japanese Steelix Constructed Standard Deck 1st Edition Switch #12",
+ "game": "pokemon",
+ "match": [
+  "SWITCH",
+  "STEELIX CONSTRUCTED STANDARD DECK",
+  "12"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-31",
+   "g": "PSA 10",
+   "usd": 95,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-27",
+   "g": "PSA 10",
+   "usd": 53,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-27",
+   "g": "PSA 10",
+   "usd": 55,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/206b5818-9166-4ea6-a5bc-1d2c43560db6/sold"
+ ],
+ "note": "Era sweep 2010 (HGSS era): new card from Alt sold listings (90 days, $50+). The Miner gives it its full read.",
+ "asOf": "2026-12-17"
+}

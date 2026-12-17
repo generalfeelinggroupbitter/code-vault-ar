@@ -1,0 +1,39 @@
+{
+ "id": "houndoom-japanese-tyranitar-constructed-starter-deck-holo-8",
+ "name": "2010 Tyranitar Constructed Starter Deck Japanese Holo Houndoom #8",
+ "game": "pokemon",
+ "match": [
+  "HOUNDOOM",
+  "TYRANITAR CONSTRUCTED STARTER DECK",
+  "8"
+ ],
+ "not": [
+  "REVERSE"
+ ],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-03",
+   "g": "CGC 9",
+   "usd": 223,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-11",
+   "g": "CGC 7.5",
+   "usd": 200,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/4f1cd8f2-a5e5-4a7d-b4ab-05eeb2c8342f/sold"
+ ],
+ "note": "Era sweep 2010 (HGSS era): new card from Alt sold listings (90 days, $50+). The Miner gives it its full read.",
+ "asOf": "2026-12-17"
+}

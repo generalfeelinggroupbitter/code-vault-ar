@@ -1,0 +1,39 @@
+{
+ "id": "tropical-tidal-wave-star-german-promo-hgss18",
+ "name": "2010 Pokémon Heartgold and Soulsilver Black Star Promos German 2010 World Championships Tropical Tidal Wave #HGSS18",
+ "game": "pokemon",
+ "match": [
+  "TROPICAL TIDAL WAVE",
+  "STAR GERMAN",
+  "HGSS18"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-28",
+   "g": "PSA 10",
+   "usd": 860,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-11",
+   "g": "PSA 8",
+   "usd": 349,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/f2250729-d758-4a13-9dd7-f39a93ad46d4/sold"
+ ],
+ "note": "Era sweep 2010 (HGSS era): new card from Alt sold listings (90 days, $50+). The Miner gives it its full read.",
+ "asOf": "2026-12-17"
+}

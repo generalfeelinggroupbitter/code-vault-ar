@@ -1,0 +1,39 @@
+{
+ "id": "vulpix-hs-unleashed-reverse-holo-68",
+ "name": "2010 Pokémon Hs Unleashed Reverse Holo Vulpix #68",
+ "game": "pokemon",
+ "match": [
+  "VULPIX",
+  "HS UNLEASHED",
+  "68"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-15",
+   "g": "PSA 8",
+   "usd": 72,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-02",
+   "g": "CGC 9",
+   "usd": 85,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/7750849b-4a1c-4c63-9fab-5816bd23b633/sold"
+ ],
+ "note": "Era sweep 2010 (HGSS era): new card from Alt sold listings (90 days, $50+). The Miner gives it its full read.",
+ "asOf": "2026-12-17"
+}

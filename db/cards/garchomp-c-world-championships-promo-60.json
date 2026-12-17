@@ -1,0 +1,39 @@
+{
+ "id": "garchomp-c-world-championships-promo-60",
+ "name": "2010 Pokémon World Championships Promo Luxchomp Spirit Garchomp C #60",
+ "game": "pokemon",
+ "match": [
+  "GARCHOMP C",
+  "WORLD CHAMPIONSHIPS",
+  "60"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-23",
+   "g": "PSA 8",
+   "usd": 85,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-23",
+   "g": "PSA 10",
+   "usd": 896,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/4a9b042f-5e0f-45d8-911f-945b83e63df3/sold"
+ ],
+ "note": "Era sweep 2010 (HGSS era): new card from Alt sold listings (90 days, $50+). The Miner gives it its full read.",
+ "asOf": "2026-12-17"
+}

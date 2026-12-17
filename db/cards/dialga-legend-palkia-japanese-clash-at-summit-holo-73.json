@@ -1,0 +1,39 @@
+{
+ "id": "dialga-legend-palkia-japanese-clash-at-summit-holo-73",
+ "name": "2010 Pokémon Clash At the Summit Japanese Holo Dialga Legend/Palkia #73",
+ "game": "pokemon",
+ "match": [
+  "DIALGA LEGEND PALKIA",
+  "CLASH AT SUMMIT",
+  "73"
+ ],
+ "not": [
+  "REVERSE"
+ ],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-10",
+   "g": "PSA 9",
+   "usd": 211,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-10-26",
+   "g": "PSA 9",
+   "usd": 222,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/40db11e5-8686-45c3-be72-b433fca53897/sold"
+ ],
+ "note": "Era sweep 2010 (HGSS era): new card from Alt sold listings (90 days, $50+). The Miner gives it its full read.",
+ "asOf": "2026-12-17"
+}

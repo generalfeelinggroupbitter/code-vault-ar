@@ -1,0 +1,37 @@
+{
+ "id": "emboar-japanese-collection-1st-edition-10",
+ "name": "2010 Pokémon Black Collection 1st Edition Japanese Emboar #10",
+ "game": "pokemon",
+ "match": [
+  "EMBOAR",
+  "COLLECTION",
+  "10"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-10",
+   "g": "CGC 10",
+   "usd": 125,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-10-04",
+   "g": "PSA 10",
+   "usd": 234,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/fc08faed-e5fc-49e4-ae94-dc1005984b61/sold"
+ ],
+ "note": "Era sweep 2010 (HGSS era): new card from Alt sold listings (90 days, $50+). The Miner gives it its full read.",
+ "asOf": "2026-12-17"
+}

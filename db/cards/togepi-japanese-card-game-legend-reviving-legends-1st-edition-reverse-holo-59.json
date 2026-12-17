@@ -1,0 +1,43 @@
+{
+ "id": "togepi-japanese-card-game-legend-reviving-legends-1st-edition-reverse-holo-59",
+ "name": "2010 Pokémon Card Game Legend Reviving Legends Reverse Foil 1st Edition Japanese Togepi #059",
+ "game": "pokemon",
+ "match": [
+  "TOGEPI",
+  "CARD GAME LEGEND REVIVING LEGENDS",
+  "59"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-27",
+   "g": "CGC 10",
+   "usd": 133,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-15",
+   "g": "PSA 10",
+   "usd": 400,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-20",
+   "g": "CGC 10",
+   "usd": 50,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/9dbbcb5c-8613-4777-9ca0-6640bfbb3d22/sold"
+ ],
+ "note": "Era sweep 2010 (HGSS era): new card from Alt sold listings (90 days, $50+). The Miner gives it its full read.",
+ "asOf": "2026-12-17"
+}

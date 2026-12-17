@@ -1,0 +1,43 @@
+{
+ "id": "machop-japanese-clash-at-summit-1st-edition-reverse-holo-42",
+ "name": "2010 Pokémon Japanese Clash At the Summit Reverse Foil 1st Edition Machop #42",
+ "game": "pokemon",
+ "match": [
+  "MACHOP",
+  "CLASH AT SUMMIT",
+  "42"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-08",
+   "g": "CGC 10",
+   "usd": 50,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-11-09",
+   "g": "PSA 10",
+   "usd": 236,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-08",
+   "g": "PSA 10",
+   "usd": 200,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/271cc01c-9a3b-4767-b70a-f67cf2f956b0/sold"
+ ],
+ "note": "Era sweep 2010 (HGSS era): new card from Alt sold listings (90 days, $50+). The Miner gives it its full read.",
+ "asOf": "2026-12-17"
+}

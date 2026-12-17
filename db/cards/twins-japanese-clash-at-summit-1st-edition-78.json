@@ -1,0 +1,37 @@
+{
+ "id": "twins-japanese-clash-at-summit-1st-edition-78",
+ "name": "2010 Pokémon Clash At the Summit Japanese 1st Edition Twins #78",
+ "game": "pokemon",
+ "match": [
+  "TWINS",
+  "CLASH AT SUMMIT",
+  "78"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-05",
+   "g": "PSA 10",
+   "usd": 372,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-10-02",
+   "g": "PSA 10",
+   "usd": 265,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/7a4c0608-307a-43c3-9175-635617eae21b/sold"
+ ],
+ "note": "Era sweep 2010 (HGSS era): new card from Alt sold listings (90 days, $50+). The Miner gives it its full read.",
+ "asOf": "2026-12-17"
+}

@@ -1,0 +1,39 @@
+{
+ "id": "houndour-undaunted-reverse-holo-54",
+ "name": "2010 Pokémon Heartgold and Soulsilver Undaunted Reverse Holo Houndour #54",
+ "game": "pokemon",
+ "match": [
+  "HOUNDOUR",
+  "UNDAUNTED",
+  "54"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-22",
+   "g": "PSA 10",
+   "usd": 4320,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-02",
+   "g": "PSA 10",
+   "usd": 6000,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/ede0b10e-b24b-474c-8f5c-27893bde0fa9/sold"
+ ],
+ "note": "Era sweep 2010 (HGSS era): new card from Alt sold listings (90 days, $50+). The Miner gives it its full read.",
+ "asOf": "2026-12-17"
+}

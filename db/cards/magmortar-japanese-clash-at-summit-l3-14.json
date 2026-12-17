@@ -1,0 +1,37 @@
+{
+ "id": "magmortar-japanese-clash-at-summit-l3-14",
+ "name": "2010 Clash At the Summit - L3 - Japanese Magmortar #014",
+ "game": "pokemon",
+ "match": [
+  "MAGMORTAR",
+  "CLASH AT SUMMIT L3",
+  "14"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-15",
+   "g": "PSA 10",
+   "usd": 70,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-09-24",
+   "g": "PSA 10",
+   "usd": 61,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/18ed38b1-3cec-40ab-ad94-ed59909468d2/sold"
+ ],
+ "note": "Era sweep 2010 (HGSS era): new card from Alt sold listings (90 days, $50+). The Miner gives it its full read.",
+ "asOf": "2026-12-17"
+}

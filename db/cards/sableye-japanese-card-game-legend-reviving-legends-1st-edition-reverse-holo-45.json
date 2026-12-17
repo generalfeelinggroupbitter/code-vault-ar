@@ -1,0 +1,37 @@
+{
+ "id": "sableye-japanese-card-game-legend-reviving-legends-1st-edition-reverse-holo-45",
+ "name": "2010 Pokémon Card Game Legend Reviving Legends Reverse Foil 1st Edition Japanese Sableye #045",
+ "game": "pokemon",
+ "match": [
+  "SABLEYE",
+  "CARD GAME LEGEND REVIVING LEGENDS",
+  "45"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-28",
+   "g": "PSA 10",
+   "usd": 500,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-01",
+   "g": "CGC 9.5",
+   "usd": 70,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/0bad50f2-4f1f-4e5a-8b89-3f9f941016f5/sold"
+ ],
+ "note": "Era sweep 2010 (HGSS era): new card from Alt sold listings (90 days, $50+). The Miner gives it its full read.",
+ "asOf": "2026-12-17"
+}

@@ -1,0 +1,40 @@
+{
+ "id": "lapras-star-promo-holo-hgss14",
+ "name": "2010 Black Star Promos - Heartgold & Soulsilver English Holo Undaunted Blisters Lapras #HGSS14",
+ "game": "pokemon",
+ "match": [
+  "LAPRAS",
+  "STAR",
+  "HGSS14"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-05",
+   "g": "CGC 8.5",
+   "usd": 50,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-11-23",
+   "g": "CGC 9",
+   "usd": 153,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/43fd30fe-0902-46e8-9ee3-ac66526c18c9/sold"
+ ],
+ "note": "Era sweep 2010 (HGSS era): new card from Alt sold listings (90 days, $50+). The Miner gives it its full read.",
+ "asOf": "2026-12-17"
+}
