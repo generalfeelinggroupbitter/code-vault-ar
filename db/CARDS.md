@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 339429 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 339504 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -59961,9 +59961,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-18 at $326
 
 ## 2009 Pokémon Japanese Garchomp Half Deck Garchomp C #6
-`garchomp-c-japanese-half-deck-6` · checked 2026-12-16 · -
+`garchomp-c-japanese-half-deck-6` · checked 2026-12-17 · https://alt.xyz/itm/f160df0c-f3b2-4ce3-a861-4e4abbff6749/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-04 at $730
+- **PSA 10**: 16 sales, newest 2026-12-04 at $730
+- **PSA 9**: 7 sales, newest 2026-02-16 at $40
+- **PSA 8**: 3 sales, newest 2026-11-02 at $117
+- **PSA 7**: 1 sale, newest 2023-02-21 at $30
 
 ## 2009 Pokémon Japanese HeartGold & SoulSilver Release Campaign Promo Chikorita #5/L-P Holo
 `chikorita-japanese-hgss-campaign-promo-holo-5` · checked 2026-12-11 · https://alt.xyz/itm/cb7c1739-7879-45a6-86b7-ae1bbcc54425/sold
@@ -63726,13 +63729,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 10**: 1 sale, newest 2026-03-05 at $604
 
 ## 2009 Pokémon Promo Japanese 2nd Place Gym Challenge Victory Medal #032LP
-`victory-medal-japanese-promo-32` · checked 2026-12-16 · -
+`victory-medal-japanese-promo-32` · checked 2026-12-17 · https://alt.xyz/itm/5ca5b2fd-ff27-474d-ac67-d4af87a672a3/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-12 at $550
-- **PSA 9**: 4 sales, newest 2026-12-07 at $425
-- **PSA 8**: 1 sale, newest 2026-09-28 at $200
-- **PSA 7**: 1 sale, newest 2026-10-04 at $204
-- **BGS 10**: 1 sale, newest 2026-11-01 at $990
+- **PSA 10**: 14 sales, newest 2026-12-12 at $550
+- **PSA 9**: 15 sales, newest 2026-12-07 at $425
+- **PSA 8**: 16 sales, newest 2026-10-04 at $144
+- **PSA 7**: 5 sales, newest 2026-10-04 at $204
+- **PSA 6**: 3 sales, newest 2026-12-09 at $138
+- **PSA 5**: 1 sale, newest 2022-08-04 at $80
+- **CGC 10**: 1 sale, newest 2026-04-29 at $427
+- **CGC 9.5**: 1 sale, newest 2024-09-01 at $86
+- **CGC 9**: 2 sales, newest 2026-01-17 at $138
+- **CGC 8.5**: 1 sale, newest 2025-10-04 at $90
+- **CGC 7**: 1 sale, newest 2026-02-08 at $115
+- **BGS 10**: 3 sales, newest 2026-11-01 at $990
+- **BGS 9.5**: 5 sales, newest 2026-08-03 at $390
+- **BGS 9**: 1 sale, newest 2025-07-01 at $130
+- **BGS 8**: 1 sale, newest 2025-11-11 at $202
+- **CGC 7.5**: 1 sale, newest 2026-01-18 at $103
+- **CGC Pristine 10**: 1 sale, newest 2025-11-23 at $396
+- **SGC 10**: 1 sale, newest 2026-03-05 at $176
+- **SGC 9**: 1 sale, newest 2024-04-07 at $79
 
 ## 2009 Pokémon Promo Japanese Challenge Battle Winner Victory Medal #41
 `victory-medal-japanese-promo-41` · checked 2026-12-17 · https://alt.xyz/itm/679c3333-0044-4f58-b30e-1b78d8052f0e/sold

@@ -7795,3 +7795,5 @@ michina-temple-japanese-advent-of-arceus-promo-holo-44 | ONEREAD-DONE | 2026-12-
 infernape-platinum-reverse-holo-31 | ONEREAD-DONE | 2026-12-17 | replaced 5 sales (last 12 months + Alt's span per grade) with 37 from Alt; pop 14 grades
 haunter-platinum-arceus-reverse-holo-41 | ONEREAD-DONE | 2026-12-17 | replaced 7 sales (last 12 months + Alt's span per grade) with 45 from Alt; pop 20 grades
 bulbasaur-japanese-promo10th-anniversary-30 | ONEREAD-DONE | 2026-12-17 | replaced 14 sales (last 12 months + Alt's span per grade) with 64 from Alt; pop 20 grades
+garchomp-c-japanese-half-deck-6 | ONEREAD-DONE | 2026-12-17 | replaced 3 sales (last 12 months + Alt's span per grade) with 27 from Alt; pop 7 grades
+victory-medal-japanese-promo-32 | ONEREAD-DONE | 2026-12-17 | replaced 23 sales (last 12 months + Alt's span per grade) with 74 from Alt; pop 28 grades
