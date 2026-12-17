@@ -142,7 +142,10 @@ window.CVResolveFoil = async function (foil, opts) {
   const f = foil && foil.front; if (!f || !f.auto) return false;
   // 13 Dec 2026 16:35 (owner: his "UV Coated Spectratech Foil" test print showed cosmos holo): when the label itself names the foil,
   // the label wins over the database and the internet, and a slab that was given another foil before is put right.
-  const named = foilFromLabel((opts && opts.label) || "");
+  let named = foilFromLabel((opts && opts.label) || "");
+  // 17 Dec 2026 (check 204, Dragon Frontiers Milotic "Reverse Foil"): "Reverse Holo/Foil" on a label only says WHERE the foil is, not
+  // which foil; when the exact card is in the database with its own foil (EX Dragon Frontiers reverses put a plain sheen on the art), the database wins.
+  if (named && PATTERN_KEYS[named.pattern] === "reverse_sheen") { try { const c0 = await dbCard((opts || {}).label, (opts || {}).cert); if (c0 && c0.f && c0.f.p) named = null; } catch (e) {} }
   if (named && PATTERN_KEYS[named.pattern]) { const key = PATTERN_KEYS[named.pattern], ch = key !== f.pattern || (named.mode || 1) !== f.mode; f.pattern = key; f.patternIndex = named.pattern; f.mode = named.mode || 1; f.resolved = "label"; if (f.card) f.rect = artWindow(f.card, f.layout); return ch; }
   if (f.resolved === "db") return false;
   const o = opts || {}, once = (window.__cvFoilAsked = window.__cvFoilAsked || new Set()), k = o.key || o.label;
