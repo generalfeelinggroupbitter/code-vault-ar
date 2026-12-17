@@ -305,12 +305,12 @@ const CSS = `
 .ssc .cam.ok{box-shadow:0 0 0 4px #fff,0 0 0 10px rgba(255,255,255,.28),0 18px 50px rgba(0,0,0,.35)}
 .ssc .cam video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .ssc .qv{position:absolute;left:0;top:0;pointer-events:none}.ssc .qv polygon{fill:rgba(61,220,132,.12);stroke:#3ddc84;stroke-width:3;stroke-linejoin:round}
-.ssc .guide{position:absolute;border:2px dashed rgba(255,255,255,.75);border-radius:12px;pointer-events:none;transition:border-color .2s}
+.ssc .guide{position:absolute;border:3px dashed rgba(255,255,255,.9);border-radius:12px;pointer-events:none;transition:border-color .2s}
 .ssc .cam.ok .guide{border:2px solid #fff}
 .ssc svg.ring{position:absolute;left:0;top:0;pointer-events:none;overflow:visible}
 .ssc svg.ring line{stroke:rgba(255,255,255,.28);stroke-width:4;stroke-linecap:round;transition:stroke .3s}
 .ssc svg.ring line.on{stroke:#fff}
-.ssc .top{position:absolute;left:0;right:0;top:0;z-index:2;padding:calc(14px + env(safe-area-inset-top)) 16px 0;display:flex;justify-content:space-between;align-items:center}
+.ssc .top{position:absolute;left:0;right:0;top:0;z-index:6;padding:calc(14px + env(safe-area-inset-top)) 16px 0;display:flex;justify-content:space-between;align-items:center}
 .ssc .top b{font-size:17px;font-weight:800;letter-spacing:.2px}.ssc button{font:700 14px Poppins,system-ui,sans-serif;border:0;border-radius:999px;padding:10px 18px;cursor:pointer}
 .ssc .x{background:rgba(255,255,255,.2);color:#fff}
 .ssc .say{position:absolute;left:0;right:0;z-index:2;text-align:center;padding:0 28px;font-size:22px;font-weight:800;line-height:1.25}
@@ -320,6 +320,14 @@ const CSS = `
 .ssc .arw{position:absolute;z-index:2;width:44px;height:44px;margin:-22px 0 0 -22px;display:none;align-items:center;justify-content:center;border-radius:50%;background:#fff;color:#e80012;font-size:26px;font-weight:900;box-shadow:0 6px 18px rgba(0,0,0,.25)}
 .ssc .arw.show{display:flex;animation:sscNudge 1.1s ease-in-out infinite}
 @keyframes sscNudge{0%,100%{transform:translate(0,0)}50%{transform:translate(var(--nx),var(--ny))}}
+.ssc .tapgo{position:absolute;z-index:3;left:50%;transform:translateX(-50%);background:#fff;color:#e80012;font-size:15px;padding:13px 20px;box-shadow:0 8px 22px rgba(0,0,0,.25);white-space:nowrap}
+.ssc .intro{position:absolute;inset:0;z-index:5;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:18px;padding:24px;background:radial-gradient(120% 90% at 50% 45%,#f2192b 0%,#e80012 45%,#a8000d 100%)}
+.ssc .intro h3{margin:0;font-size:24px;font-weight:800;text-align:center}
+.ssc .intro ol{list-style:none;margin:0;padding:0;display:grid;gap:12px;max-width:330px;width:100%}
+.ssc .intro li{display:flex;gap:12px;align-items:center;font-size:16px;font-weight:600;line-height:1.3;background:rgba(255,255,255,.12);border-radius:14px;padding:12px 14px}
+.ssc .intro li b{flex:none;width:30px;height:30px;border-radius:50%;background:#fff;color:#e80012;display:flex;align-items:center;justify-content:center;font-weight:900}
+.ssc .intro .go{background:#fff;color:#e80012;font-size:17px;padding:14px 46px;margin-top:6px}
+.ssc .guide{border-width:3px !important}
 .ssc .res{position:absolute;inset:0;z-index:3;background:#f6f5f2;color:#111;display:flex;flex-direction:column;align-items:center;padding:calc(16px + env(safe-area-inset-top)) 16px calc(16px + env(safe-area-inset-bottom));gap:12px}
 .ssc .res h3{margin:0;font-size:19px;font-weight:800}.ssc .res p{margin:0;font-size:13px;color:#555;text-align:center;max-width:340px}
 .ssc .res img{flex:1;min-height:0;max-width:100%;object-fit:contain;filter:drop-shadow(0 8px 22px rgba(0,0,0,.2))}
@@ -335,11 +343,11 @@ const CSS = `
 @keyframes sscSpin{to{transform:rotate(360deg)}}
 `;
 const STEPS = [   // tilt either way first; the second step asks for the other way
-  { k: "c", say: "Fit your slab in the circle", sub: "Hold it flat, label at the top" },
-  { k: "s1", ax: "lr", say: "Tilt it left or right", sub: "Just a little, like setting up Face ID" },
-  { k: "s2", ax: "lr", say: "Now the other side", sub: "" },
-  { k: "v1", ax: "ud", say: "Tilt it up or down", sub: "Just a little" },
-  { k: "v2", ax: "ud", say: "Now the other way", sub: "" },
+  { k: "c", say: "Fill the white box with your slab", sub: "Label at the top · hold it flat and still" },
+  { k: "s1", ax: "lr", say: "Turn it a little to the side", sub: "Follow the arrow · keep it in the box" },
+  { k: "s2", ax: "lr", say: "Now turn it to the other side", sub: "Follow the arrow" },
+  { k: "v1", ax: "ud", say: "Tip the top towards you or away", sub: "Just a little · keep it in the box" },
+  { k: "v2", ax: "ud", say: "Now tip it the other way", sub: "Follow the arrow" },
 ];
 // opts: { side: "front" | "back", save(blob), onUse(blob) , allowBack }. Resolves with { front, back } blobs (either may be null) or null.
 export function openSlabScanner(opts = {}) {
@@ -349,9 +357,9 @@ export function openSlabScanner(opts = {}) {
     // 17 Dec 2026 18:45 (owner): "a red background, in the middle a circle" where the camera shows, and you point left, right, up and down
     root.innerHTML = `<div class="cam"><video playsinline muted autoplay></video><div class="guide"></div><svg class="qv"><polygon class="q"/></svg></div><svg class="ring"></svg>
       <div class="top"><b class="ttl">Scan the front</b><button class="x" type="button">Cancel</button></div><div class="say"></div><div class="steps"></div>
-      <div class="arw" data-d="l">←</div><div class="arw" data-d="r">→</div><div class="arw" data-d="u">↑</div><div class="arw" data-d="d">↓</div>`;
+      <button class="tapgo" type="button" hidden>My slab fills the box · Start</button><div class="intro"><h3>Make a scan of your slab</h3><ol><li><b>1</b>Take it out of any case</li><li><b>2</b>Hold it so it fills the white box, label at the top</li><li><b>3</b>Follow the arrows: turn it a little each way</li><li><b>4</b>Flip it over and do the back</li></ol><button class="go" type="button">Start</button></div><div class="arw" data-d="l">←</div><div class="arw" data-d="r">→</div><div class="arw" data-d="u">↑</div><div class="arw" data-d="d">↓</div>`;
     document.body.appendChild(root);
-    const video = root.querySelector("video"), cam = root.querySelector(".cam"), guideEl = root.querySelector(".guide"), ring = root.querySelector("svg.ring"), say = root.querySelector(".say"), ttl = root.querySelector(".ttl"), dots = root.querySelector(".steps"), quadEl = root.querySelector(".qv polygon"), qv = root.querySelector(".qv");
+    const video = root.querySelector("video"), cam = root.querySelector(".cam"), guideEl = root.querySelector(".guide"), ring = root.querySelector("svg.ring"), say = root.querySelector(".say"), ttl = root.querySelector(".ttl"), dots = root.querySelector(".steps"), quadEl = root.querySelector(".qv polygon"), qv = root.querySelector(".qv"), tapBtn = root.querySelector(".tapgo"), intro = root.querySelector(".intro");
     const shade = { classList: { toggle: (k, on) => cam.classList.toggle(k, on) } };
     let stream = null, alive = true, side = opts.side || "front", got = {}, frames = [], step = 0, best = {}, stepT = 0, okRun = 0, timer = 0, startT = 0, raf = 0;
     const out = { front: null, back: null };
@@ -368,7 +376,7 @@ export function openSlabScanner(opts = {}) {
       for (let i = 0; i < N; i++) { const a = (i / N) * Math.PI * 2 - Math.PI / 2, deg = (i / N) * 360, k = deg >= 315 || deg < 45 ? "u" : deg < 135 ? "r" : deg < 225 ? "d" : "l";
         t += `<line data-k="${k}" x1="${cx + Math.cos(a) * r0}" y1="${cy + Math.sin(a) * r0}" x2="${cx + Math.cos(a) * r1}" y2="${cy + Math.sin(a) * r1}"/>`; }
       ring.innerHTML = t;
-      say.style.top = Math.max(64, cy - r1 - 118) + "px"; dots.style.top = cy + r1 + 74 + "px";
+      say.style.top = Math.max(64, cy - r1 - 118) + "px"; dots.style.top = cy + r1 + 74 + "px"; root.querySelector(".tapgo").style.top = cy + r1 + 100 + "px";
       const R = r1 + 34, RX = Math.min(R, W / 2 - 30); for (const el of root.querySelectorAll(".arw")) { const d = el.dataset.d, x = d === "l" ? cx - RX : d === "r" ? cx + RX : cx, y = d === "u" ? cy - R : d === "d" ? cy + R : cy;
         el.style.left = x + "px"; el.style.top = y + "px"; el.style.setProperty("--nx", (d === "l" ? -8 : d === "r" ? 8 : 0) + "px"); el.style.setProperty("--ny", (d === "u" ? -8 : d === "d" ? 8 : 0) + "px"); }
       // the guide frame in screen px (for guideInVideo)
@@ -395,12 +403,18 @@ export function openSlabScanner(opts = {}) {
       let s = 0, n = 0; for (let y = y0; y < y1; y++) for (let x = x0; x < x1; x++) { const i = y * G.w + x; s += Math.abs(4 * G.g[i] - G.g[i - 1] - G.g[i + 1] - G.g[i - G.w] - G.g[i + G.w]); n++; }
       return n ? s / n : 0;
     }
-    const TH = { lr: 0.035, ud: 0.05 }, segOf = (ax, sign) => (ax === "lr" ? (sign < 0 ? "l" : "r") : sign < 0 ? "u" : "d");
+    const TH = { lr: 0.03, ud: 0.04 }, segOf = (ax, sign) => (ax === "lr" ? (sign < 0 ? "l" : "r") : sign < 0 ? "u" : "d");
     let firstSign = {}, seen = 0;
     // 17 Dec 2026 19:53 (owner's first real try, a slab in a purple case held in the hand, came out as a ghosted mess: "if you don't get the
     // info you want, don't let it go to the next"): no timers and no guessing. A step only moves on when the slab's edges are found and
     // held steady over several looks (the green outline on screen shows what it sees), the label is sharp, and the angle is reached.
-    let lastQ = null, steady = 0;
+    let lastQ = null, steady = 0, lastC = null;
+    tapBtn.onclick = () => {   // "it's lined up": the white box is the slab's edges for the first look
+      const c = lastC; if (!c || STEPS[step].k !== "c") return; const g = guideInVideo(), q = [[g.x, g.y], [g.x + g.w, g.y], [g.x + g.w, g.y + g.h], [g.x, g.y + g.h]];
+      if (side === "back" && frontSig && sameSide(frontSig, sigOf(c, q))) { hint("Flip it over to the back", "We still see the front"); return; }
+      if (!startTrack(c, q)) { hint("Hold it closer and steady", "We need a clear look at the slab"); return; }
+      tapBtn.hidden = true; frames.push({ src: c, q, sh: 0, tapped: true }); got.c = true; next();
+    };
     const moved = (a, b) => { if (!a || !b) return 1; const h = dist(a[0], a[3]); return Math.max(...a.map((p, i) => dist(p, b[i]))) / h; };
     function outline(q) {   // the slab's edges as the scanner sees them, drawn on the camera circle
       if (!q) { quadEl.setAttribute("points", ""); return; }
@@ -439,18 +453,21 @@ export function openSlabScanner(opts = {}) {
       trk.P = keepP; trk.Q = keepQ;
       return cur.map(([u, v]) => [u * trk.k, v * trk.k]);
     }
-    const nearGuide = (q, g) => { const gc = [[g.x, g.y], [g.x + g.w, g.y], [g.x + g.w, g.y + g.h], [g.x, g.y + g.h]]; return Math.max(...q.map((p, i) => dist(p, gc[i]))) / g.h < 0.16; };
+    const nearGuide = (q, g) => { const gc = [[g.x, g.y], [g.x + g.w, g.y], [g.x + g.w, g.y + g.h], [g.x, g.y + g.h]]; return Math.max(...q.map((p, i) => dist(p, gc[i]))) / g.h < 0.24; };
     function tick() {
       if (!alive || step >= STEPS.length) return;
       if (video.readyState < 2 || !video.videoWidth) { timer = setTimeout(tick, 120); return; }
       const now = performance.now(), c = grab(), gv = guideInVideo(), s = STEPS[step];
       let q;
-      if (s.k === "c") { q = findQuad(c, gv); if (q && !nearGuide(q, gv)) q = null; }   // the first look: the slab lined up with the dashed frame
+      if (s.k === "c") { q = findQuad(c, gv); if (q && !nearGuide(q, gv)) q = null; lastC = c; }   // the first look: the slab lined up with the dashed frame
       else { q = follow(c); if (!q && trk && trk.lost > 6) { hint("Hold it steady", "Keep the slab in the frame while you tilt"); } }
-      steady = q && moved(q, lastQ) < 0.02 ? steady + 1 : 0; lastQ = q; outline(q);
+      steady = q && moved(q, lastQ) < 0.035 ? steady + 1 : 0; lastQ = q; outline(q);
       shade.classList.toggle("ok", !!q && steady >= 1); if (q) seen = now;
       if (!q) {
-        if (s.k === "c" && now - seen > 2500) hint("Line the slab up with the dashed frame", "Take it out of any case · a plain background helps");
+        if (s.k === "c" && now - seen > 2500) hint("Fill the white box with your slab", "Out of any case · move closer or further until it fits");
+        // 17 Dec 2026 20:25 (owner: "the slab doesn't get recognised, it took too long"): when its edges can't be told from the
+        // background, the person can say "it's lined up" with one tap; from there the slab is followed by tracking, as usual
+        if (s.k === "c") tapBtn.hidden = now - startT < 3500;
         if (s.k !== "c" && trk && trk.lost > 25) { hint("Lost the slab", "Let's start that side again"); setTimeout(() => restart(true), 900); alive = false; return; }
         timer = setTimeout(tick, 110); return;
       }
@@ -458,11 +475,12 @@ export function openSlabScanner(opts = {}) {
       const t = tiltOf(q), sh = sharpOf(c, q);
       if (s.k === "c") {
         if (side === "back" && frontSig && sameSide(frontSig, sigOf(c, q))) { okRun = 0; hint("Flip it over to the back", "We still see the front"); timer = setTimeout(tick, 110); return; }
-        const flat = Math.abs(t.lr) < 0.03 && Math.abs(t.ud) < 0.04;
-        if (flat && sh > 6 && steady >= 2) okRun++; else okRun = 0;
-        if (flat && steady >= 2 && (!best.c || sh > best.c.sh)) best.c = { src: c, q, sh };
-        if (!flat && steady >= 2) hint("Hold it flat to the camera", "Face it straight on");
-        if (okRun >= 3 && best.c && startTrack(best.c.src, best.c.q)) { frames.push(best.c); got.c = true; follow(c); next(); }
+        const flat = Math.abs(t.lr) < 0.05 && Math.abs(t.ud) < 0.06;
+        if (flat && sh > 4 && steady >= 1) okRun++; else okRun = 0;
+        if (flat && steady >= 1 && (!best.c || sh > best.c.sh)) best.c = { src: c, q, sh };
+        if (!flat && steady >= 3) hint("Hold it flat to the camera", "Face it straight on");
+        tapBtn.hidden = true;
+        if (okRun >= 2 && best.c && startTrack(best.c.src, best.c.q)) { frames.push(best.c); got.c = true; follow(c); next(); }
       } else {
         const v = t[s.ax], second = s.k.endsWith("2"), sign = second ? -(firstSign[s.ax] || 1) : 0;
         const amount = second ? (v * sign) / TH[s.ax] : Math.abs(v) / TH[s.ax], score = amount * Math.min(1, sh / 8);
@@ -472,7 +490,7 @@ export function openSlabScanner(opts = {}) {
       timer = setTimeout(tick, 70);
     }
     function next() {
-      step++; stepT = performance.now(); okRun = 0;
+      step++; stepT = performance.now(); okRun = 0; tapBtn.hidden = true;
       if (step >= STEPS.length) { finish(); return; }
       paint(); if (navigator.vibrate) try { navigator.vibrate(15); } catch (e) {}
     }
@@ -524,6 +542,6 @@ export function openSlabScanner(opts = {}) {
       } catch (e) { say.innerHTML = "The camera isn't available<small>Allow camera access for Code Vault and try again</small>"; }
     }
     if (opts.__noCamera) { root.__test = { finish: () => finish(), frames, showResult, setFrames: (f) => { frames = f; } }; resolve.__root = root; opts.__noCamera(root); return; }
-    restart();
+    paint(); intro.querySelector(".go").onclick = () => { intro.remove(); restart(); };
   });
 }
