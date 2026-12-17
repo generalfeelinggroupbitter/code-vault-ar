@@ -7618,3 +7618,5 @@ time-space-distortion-japanese-regigigas-lv-collection-pack-12 | ONEREAD-DONE | 
 gyarados-japanese-melee-scramble-6 | ONEREAD-DONE | 2026-12-17 | replaced 7 sales (last 12 months + Alt's span per grade) with 43 from Alt; pop 19 grades
 zapdos-platinum-supreme-victors-holo-150 | ONEREAD-DONE | 2026-12-17 | replaced 55 sales (last 12 months + Alt's span per grade) with 188 from Alt; pop 40 grades
 slowking-japanese-legend-dominos-pizza-exciting-pack-promo-holo-30 | ONEREAD-DONE | 2026-12-17 | replaced 18 sales (last 12 months + Alt's span per grade) with 54 from Alt; pop 23 grades
+copycat-japanese-promo-holo-24 | ONEREAD-DONE | 2026-12-17 | replaced 6 sales (last 12 months + Alt's span per grade) with 38 from Alt; pop 15 grades
+giratina-platinum-reverse-holo-10 | ONEREAD-DONE | 2026-12-17 | replaced 10 sales (last 12 months + Alt's span per grade) with 75 from Alt; pop 26 grades

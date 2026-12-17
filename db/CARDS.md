@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 333994 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 334091 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -61434,13 +61434,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9.5**: 1 sale, newest 2026-10-26 at $300
 
 ## 2009 Pokémon Platinum Reverse Holo Giratina #10
-`giratina-platinum-reverse-holo-10` · checked 2026-12-16 · -
+`giratina-platinum-reverse-holo-10` · checked 2026-12-17 · https://alt.xyz/itm/1da12b79-8125-4474-b2a8-fe7275996b63/sold
 
-- **PSA 9**: 2 sales, newest 2026-12-08 at $4,750
-- **PSA 8**: 2 sales, newest 2026-12-06 at $405
-- **PSA 7**: 2 sales, newest 2026-12-06 at $300
-- **CGC 9**: 2 sales, newest 2026-09-22 at $325
-- **CGC 8.5**: 2 sales, newest 2026-10-15 at $250
+- **PSA 10**: 1 sale, newest 2023-07-28 at $1,211
+- **PSA 9**: 12 sales, newest 2026-12-08 at $4,750
+- **PSA 8**: 14 sales, newest 2026-12-06 at $405
+- **PSA 7**: 15 sales, newest 2026-12-06 at $300
+- **PSA 6**: 7 sales, newest 2026-12-13 at $91
+- **PSA 5**: 4 sales, newest 2024-06-21 at $3
+- **PSA 1**: 1 sale, newest 2026-06-23 at $450
+- **CGC 10**: 2 sales, newest 2026-08-03 at $854
+- **CGC 9.5**: 3 sales, newest 2026-09-12 at $400
+- **CGC 9**: 3 sales, newest 2026-09-22 at $325
+- **CGC 8.5**: 5 sales, newest 2026-10-15 at $250
+- **CGC 8**: 3 sales, newest 2026-10-01 at $199
+- **CGC 7**: 1 sale, newest 2026-03-24 at $45
+- **BGS 8.5**: 1 sale, newest 2026-05-08 at $175
+- **CGC 4.5**: 2 sales, newest 2026-12-09 at $125
+- **CGC 5.5**: 1 sale, newest 2026-08-23 at $53
 
 ## 2009 Pokémon Platinum Reverse Holo Giratina #27
 `giratina-platinum-reverse-holo-27` · checked 2026-12-16 · -
@@ -62860,9 +62871,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-10-25 at $927
 
 ## 2009 Pokémon Promo Japanese Legend Winner's Prize Holo Copycat #24
-`copycat-japanese-promo-holo-24` · checked 2026-12-16 · -
+`copycat-japanese-promo-holo-24` · checked 2026-12-17 · https://alt.xyz/itm/1e340f35-c664-4dd1-9276-0944360cd3d6/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-06 at $2,033
+- **PSA 10**: 16 sales, newest 2026-12-06 at $2,033
+- **PSA 9**: 9 sales, newest 2026-07-19 at $1,000
+- **PSA 8**: 7 sales, newest 2025-08-30 at $406
+- **PSA 7**: 1 sale, newest 2024-02-25 at $408
+- **PSA 6**: 2 sales, newest 2025-08-16 at $400
+- **CGC 8.5**: 2 sales, newest 2026-07-16 at $394
+- **CGC 7**: 1 sale, newest 2024-02-24 at $500
 
 ## 2009 Pokémon Promo Japanese Super Rank Prize Holo Cresselia #20
 `cresselia-japanese-promo-holo-20` · checked 2026-12-16 · -
