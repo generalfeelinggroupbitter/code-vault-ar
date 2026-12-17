@@ -619,7 +619,7 @@ input, textarea, select { font-size: 16px !important; }
   </div>
 </div>
 <div class="flash" id="flash"></div>
-<div class="realbar glass guide" id="realBar" hidden role="status"><span class="dot"></span><span id="realText">Hold your slab up, label to the camera</span><button id="torchBtn" class="torch" type="button" aria-pressed="false" aria-label="Light" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L5 13h6l-1 9 8-11h-6z"/></svg></button><button id="realList" type="button" hidden>Add</button><button id="realUp" type="button" aria-label="Upload photos to the vendor list">Upload</button><button id="realClear" type="button" hidden>Clear</button><button id="realPick" type="button">Choose</button></div>
+<div class="realbar glass guide" id="realBar" hidden role="status"><span class="dot"></span><span id="realText">Hold your slab up, label to the camera</span><button id="torchBtn" class="torch" type="button" aria-pressed="false" aria-label="Light" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L5 13h6l-1 9 8-11h-6z"/></svg></button><button id="realList" type="button" hidden>Add</button><button id="realPhoto" class="torch" type="button" aria-label="Check a slab from a photo" title="Check a slab from a photo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm1 12h14l-4.5-6-3.5 4.5-2.5-3z"/><circle cx="8" cy="9" r="1.6"/></svg></button><button id="realUp" type="button" aria-label="Upload photos to the vendor list">Upload</button><button id="realClear" type="button" hidden>Clear</button><button id="realPick" type="button">Choose</button></div>
 <div class="snapv" id="snapV" hidden><div class="scanline"></div>
   <div class="snapres glass" id="snapRes" hidden><b id="srTitle">Read from the label</b><small id="srSub">Fix anything it misread, then check the market.</small><small class="srtip">Tip: on iPhone, tap a box and choose <b>Scan Text</b> to fill it with the camera.</small>
     <img class="srlabel" id="srLabel" alt="">
@@ -627,7 +627,7 @@ input, textarea, select { font-size: 16px !important; }
     <div class="srrow"><label class="srf">Grader<input id="srGrader" type="text" autocomplete="off" maxlength="6"></label><label class="srf">Grade<input id="srGrade" type="text" autocomplete="off" maxlength="14"></label><label class="srf">Cert<input id="srCert" type="text" inputmode="numeric" autocomplete="off" maxlength="12"></label></div>
     <div class="row"><button class="btn ghost" id="srRetake" type="button">Retake</button><button class="btn" id="srGo" type="button">Check market</button></div></div>
   <div class="snapstat glass" id="snapStat">Analysing your photo…</div></div>
-<input type="file" id="camShot" accept="image/*" capture="environment" hidden>
+<input type="file" id="camShot" accept="image/*" hidden>
 <div class="rframe" id="rFrame" hidden><i class="lz"></i><span id="rFrameText"></span></div>
 <div class="fitbar glass" id="fitBar" hidden role="dialog" aria-label="Fit the slab to your hand">
   <b>Fit it to your hand</b>
@@ -1476,6 +1476,7 @@ function syncListBtn() { const b = $("realList"); if (!b || !window.CVList) retu
   const th = $("tapHint"); if (th) { const want = !realMode ? "Tap your card to see its details.<br>Tap again to hide them." : !realId || b.hidden ? "Tap ◯ to scan,<br>or hold still and it reads by itself." : "";   /* 16 Dec 2026 (owner: "the yellow line and the line below is saying the same thing"): the yellow / green vendor-list button says it, so no second line under it */
     if (th.innerHTML !== want) th.innerHTML = want; th.hidden = !want; }
   h.hidden = !realMode || b.hidden; h.textContent = inL ? "✓ In your vendor list · View ›" : "📸 Press again to add to vendor list"; if (!h.onclick) h.onclick = () => { if (h.classList.contains("done")) location.href = (window.cvFresh ? cvFresh("list.html") : "list.html"); };   /* 15:36 owner: open the vendor list from Scans */ h.classList.toggle("done", inL); }
+$("realPhoto").addEventListener("click", () => { $("camShot").value = ""; $("camShot").click(); });
 $("realUp").addEventListener("click", () => { location.href = (window.cvFresh ? cvFresh("list.html?upload=1") : "list.html?upload=1"); });
 $("realList").addEventListener("click", async () => {
   const s = listSlab(), b = $("realList"); if (!window.CVList) return; if (!s) { toast("Scan a slab first, then tap Add"); return; } if (window.CVList.has(s.id)) { location.href = (window.cvFresh ? cvFresh("list.html") : "list.html"); return; }
@@ -2013,8 +2014,9 @@ async function claudeCheck(s, L) {
   }
 }
 // a photo from the phone's camera: read the barcode and the label text
+let fromPhoto = false;
 $("camShot").addEventListener("change", async () => {
-  const f = $("camShot").files[0]; resumeCam(); if (!f || snapping) return; snapping = true; snapShot = null; snapBox = null;
+  const f = $("camShot").files[0]; resumeCam(); if (!f || snapping) return; snapping = true; fromPhoto = true; snapShot = null; snapBox = null;
   const sv = $("snapV"); sv.hidden = false; $("snapRes").hidden = true; $("snapStat").hidden = false; $("snapStat").textContent = "Opening your photo…";
   try {
     const url = URL.createObjectURL(f), im = await new Promise((res, rej) => { const i = new Image(); i.onload = () => res(i); i.onerror = rej; i.src = url; });
@@ -2026,13 +2028,18 @@ $("camShot").addEventListener("change", async () => {
     let code = await readCode(photo); if (!code) code = await readCode(top);
     const tall = ph > pw * 1.15;   // a whole slab in the photo: the label is its top part; a close-up of the label: use it all
     const crops = tall ? [[cropOf(photo, 0, 0, pw, ph * 0.34, 1800, true), [6, 3]], [cropOf(photo, 0, 0, pw, ph, 1800, true), [6]]] : [[cropOf(photo, 0, 0, pw, ph, 2000, true), [6, 3]], [cropOf(photo, 0, 0, pw, ph * 0.5, 1800, true), [6]]];
-    const L = await bestReading(crops, (i) => { $("snapStat").textContent = ocrW ? "Reading the label… " + i + "/3" : "Loading the label reader (first time only)…"; });
+    // 17 Dec 2026 (owner: "people uploading photos of the slab and we can get scans right away"): a photo from the camera roll is read by the
+    // same fast label reader as the live scanner (not the slow reader on the phone), then goes straight to the market check
+    $("snapStat").textContent = "Reading the label…"; void crops;
+    const v = await visionRead(photo, { x: 0, y: 0, w: pw, h: tall ? ph : ph * 3 }, pw, ph, true);
+    if (v === null && !OWNER && scansUsed() >= FREE_SCANS) { fromPhoto = false; snapClose(); return; }
+    const L = v && !v.none && (v.name || v.cert) ? visionL(v) : parseLabel("");
     const nums = code ? (String(code).match(/\d{7,10}/g) || []) : []; if (nums.length) L.cert = nums.sort((p, q) => q.length - p.length)[0];
     if (!snapping) return;
     lastPhoto = tall ? photo : null; showReading(L, tall ? top : photo);
     // a clear reading goes straight to the market check: no extra tap
     if ((L.cert && L.grade && L.name) || !!vaultMatch(L)) { $("snapRes").hidden = true; $("snapStat").hidden = false; $("snapStat").textContent = "Checking the market…"; $("srGo").click(); }
-  } catch (e) { snapClose(); toast("Couldn't open that photo. Try again"); }
+  } catch (e) { fromPhoto = false; snapClose(); toast("Couldn't open that photo. Try again"); }
 });
 function showReading(L, preview) {
   $("snapV").classList.add("done"); $("snapStat").hidden = true; $("srLabel").src = preview.toDataURL("image/jpeg", 0.8);
@@ -2104,6 +2111,7 @@ async function goMarket(f, look) {   // f: {name, grader, grade, cert}; look: {s
   foundReal(s, "snap", null, null);
   setRealText(lastPhoto ? "Point the camera at your slab…" : "Hold your slab in the frame…", false);
   const ph = lastPhoto; lastPhoto = null; setTimeout(() => acquire(s, ph), ph ? 200 : 1300);
+  if (fromPhoto) { fromPhoto = false; infoTab = "value"; drawDetail(); }   // 17 Dec 2026: a slab photo from the camera roll shows its comps at once, no camera needed
 }
 $("srGo").addEventListener("click", async () => {
   const btn = $("srGo"); btn.disabled = true; btn.textContent = "Checking…";
@@ -2280,7 +2288,7 @@ async function snapLive() {
     if (r.L.vision && r.L.grade && (r.L.cert || vaultMatch(r.L)) && (r.L.full || r.L.name)) setTimeout(() => { if (snapping && !$("snapRes").hidden) $("srGo").click(); }, 150);   // a clear read goes straight on
   } catch (e) { snapClose(); toast("Couldn't read that. Try again"); }
 }
-$("srRetake").addEventListener("click", snapClose);
+$("srRetake").addEventListener("click", () => { fromPhoto = false; snapClose(); });
 
 if (location.hostname === "localhost" || /[?&]debug=1/.test(location.search)) { window.__cvScan = onCode; window.__cvOpen = (tab) => { infoTab = tab; drawDetail(); return info.innerText; }; window.__cvSlab = (id) => { const x = slabs.find((q) => q.id === (id || currentId)); return x ? JSON.parse(JSON.stringify({ id: x.id, name: x.name, builtin: !!x.builtin, info: x.info || null, foil: x.foil || null })) : null; }; window.__cvIds = () => slabs.map((q) => q.id); window.__cvGo = (f) => goMarket(f, null); window.__cvVision = (cv, force) => visionRead(cv, { x: cv.width * 0.2, y: cv.height * 0.12, w: cv.width * 0.6, h: cv.height * 0.76 }, cv.width, cv.height, force); window.__cvClock = scanClock; window.__cvBar = setRealText; window.__cvCrop = cropOf; window.__cvVote = voteCert; window.__cvMatch = (L) => { const m = vaultMatch(L); return m ? m.id : null; }; window.__cvSnap = snapCheck; window.__cvParse = parseLabel; window.__cvAutoMask = async (id) => { const x = slabs.find((q) => q.id === id); await autoMask(x, "front"); return x.foil.front.mask || null; }; window.__cvShow = showReading; window.__cvMarket = marketFor; window.__cvFollow = () => follow && { ok: follow.ok, cx: Math.round(follow.cx), cy: Math.round(follow.cy), h: Math.round(follow.h), ang: follow.ang || 0, pts: follow.klt ? follow.klt.pts.length : 0, miss: follow.miss, t: video.currentTime.toFixed(1) }; }   // local testing only
 function foundReal(s, how, at, tpl) {
