@@ -7809,3 +7809,5 @@ meganium-japanese-promo-1 | ONEREAD-DONE | 2026-12-17 | replaced 4 sales (last 1
 alph-lithograph-japanese-collection-1st-edition-71 | ONEREAD-DONE | 2026-12-17 | replaced 4 sales (last 12 months + Alt's span per grade) with 34 from Alt; pop 11 grades
 houndour-japanese-legend-promo-holo-50 | ONEREAD-DONE | 2026-12-17 | replaced 7 sales (last 12 months + Alt's span per grade) with 47 from Alt; pop 15 grades
 arceus-japanese-movie-commemoration-random-pack-holo-20 | ONEREAD-DONE | 2026-12-17 | replaced 17 sales (last 12 months + Alt's span per grade) with 101 from Alt; pop 28 grades
+psyduck-platinum-reverse-holo-87 | ONEREAD-DONE | 2026-12-17 | replaced 6 sales (last 12 months + Alt's span per grade) with 36 from Alt; pop 17 grades
+garchomp-japanese-beat-of-frontier-1st-edition-85 | ONEREAD-DONE | 2026-12-17 | replaced 8 sales (last 12 months + Alt's span per grade) with 61 from Alt; pop 23 grades

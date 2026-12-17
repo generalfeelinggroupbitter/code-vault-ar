@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 340097 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 340180 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -58932,10 +58932,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-12-03 at $370
 
 ## 2009 Pokémon Beat of the Frontier 1st Edition Japanese Garchomp #85
-`garchomp-japanese-beat-of-frontier-1st-edition-85` · checked 2026-12-16 · -
+`garchomp-japanese-beat-of-frontier-1st-edition-85` · checked 2026-12-17 · https://alt.xyz/itm/6cb4bdd3-0460-4060-8ea6-cb3a92e4d250/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-11 at $588
-- **CGC 10**: 1 sale, newest 2026-10-08 at $250
+- **PSA 10**: 16 sales, newest 2026-12-11 at $592
+- **PSA 9**: 15 sales, newest 2026-11-24 at $96
+- **PSA 8**: 3 sales, newest 2026-12-10 at $59
+- **PSA 7**: 3 sales, newest 2025-06-08 at $7
+- **CGC 10**: 9 sales, newest 2026-11-12 at $175
+- **CGC 9.5**: 2 sales, newest 2026-10-25 at $105
+- **CGC 9**: 2 sales, newest 2026-11-15 at $28
+- **CGC 8.5**: 2 sales, newest 2026-11-15 at $19
+- **CGC 7**: 1 sale, newest 2026-09-27 at $28
+- **BGS 9**: 2 sales, newest 2026-11-12 at $100
+- **CGC 7.5**: 4 sales, newest 2026-05-13 at $45
+- **CGC Pristine 10**: 2 sales, newest 2026-04-11 at $250
 
 ## 2009 Pokémon Beat of the Frontier 1st Edition Japanese Milotic #34
 `milotic-japanese-beat-of-frontier-1st-edition-34` · checked 2026-12-16 · -
@@ -62248,13 +62258,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 2 sales, newest 2026-02-26 at $27
 
 ## 2009 Pokémon Platinum Reverse Holo Psyduck #87
-`psyduck-platinum-reverse-holo-87` · checked 2026-12-16 · -
+`psyduck-platinum-reverse-holo-87` · checked 2026-12-17 · https://alt.xyz/itm/89c7833a-a9c3-46a3-b28d-385e11aa622d/sold
 
-- **PSA 7**: 2 sales, newest 2026-11-01 at $808
-- **PSA 5**: 1 sale, newest 2026-10-22 at $300
-- **CGC 8.5**: 1 sale, newest 2026-12-14 at $449
-- **CGC 8**: 1 sale, newest 2026-09-18 at $330
-- **CGC 7.5**: 1 sale, newest 2026-12-13 at $372
+- **PSA 9**: 6 sales, newest 2026-08-01 at $3,700
+- **PSA 8**: 5 sales, newest 2025-08-11 at $27
+- **PSA 7**: 4 sales, newest 2026-11-01 at $808
+- **PSA 6**: 1 sale, newest 2023-04-29 at $17
+- **PSA 5**: 3 sales, newest 2026-10-22 at $300
+- **CGC 9.5**: 1 sale, newest 2024-12-09 at $21
+- **CGC 9**: 5 sales, newest 2026-03-01 at $225
+- **CGC 8.5**: 4 sales, newest 2026-12-14 at $449
+- **CGC 8**: 2 sales, newest 2026-09-18 at $330
+- **CGC 7**: 1 sale, newest 2026-09-16 at $86
+- **CGC 6**: 2 sales, newest 2026-09-07 at $145
+- **CGC 6.5**: 1 sale, newest 2026-09-27 at $180
+- **CGC 7.5**: 1 sale, newest 2025-07-28 at $20
 
 ## 2009 Pokémon Platinum Reverse Holo Squirtle #96
 `squirtle-platinum-reverse-holo-96` · checked 2026-12-17 · https://alt.xyz/itm/0d16a05c-4f76-4187-9f0c-afbe2b887ecc/sold
