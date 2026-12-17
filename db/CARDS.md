@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 334998 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 335048 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -58695,11 +58695,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 2 sales, newest 2026-12-08 at $225
 
 ## 2009 Pokémon Advent of Arceus Japanese Holo Charizard #17
-`charizard-japanese-advent-of-arceus-holo-17` · checked 2026-12-16 · -
+`charizard-japanese-advent-of-arceus-holo-17` · checked 2026-12-17 · https://alt.xyz/itm/f602a01d-5670-4629-a271-0dca777dc2ef/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-29 at $2,580
-- **PSA 9**: 3 sales, newest 2026-10-18 at $400
-- **PSA 8**: 1 sale, newest 2026-10-30 at $200
+- **PSA 10**: 15 sales, newest 2026-10-29 at $2,580
+- **PSA 9**: 16 sales, newest 2026-10-18 at $400
+- **PSA 8**: 6 sales, newest 2026-10-30 at $200
+- **PSA 7**: 3 sales, newest 2026-05-31 at $120
+- **PSA 6**: 2 sales, newest 2025-06-07 at $11
+- **PSA 4**: 1 sale, newest 2023-04-16 at $25
+- **CGC 7**: 1 sale, newest 2026-11-22 at $64
+- **BGS 9**: 1 sale, newest 2025-10-26 at $65
+- **BGS 2.5**: 3 sales, newest 2026-06-12 at $50
+- **CGC 6**: 1 sale, newest 2025-02-23 at $24
+- **CGC 7.5**: 3 sales, newest 2026-03-11 at $38
+- **CGC Authentic**: 3 sales, newest 2026-12-12 at $50
+- **PSA 8.5**: 1 sale, newest 2026-08-10 at $695
 
 ## 2009 Pokémon Advent of Arceus Japanese Holo Gengar Lv X #043
 `gengar-lv-x-japanese-advent-of-arceus-holo-43` · checked 2026-12-16 · -
