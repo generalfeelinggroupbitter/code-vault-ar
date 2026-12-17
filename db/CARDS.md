@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 337609 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 337630 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -59127,9 +59127,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2024-09-26 at $22
 
 ## 2009 Pokémon Beat of the Frontier Unlimited Japanese Blaziken #19
-`blaziken-japanese-beat-of-frontier-19` · checked 2026-12-16 · -
+`blaziken-japanese-beat-of-frontier-19` · checked 2026-12-17 · https://alt.xyz/itm/2e0747c3-da4b-4646-bc95-921bb115b06f/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-09 at $610
+- **PSA 10**: 12 sales, newest 2026-12-09 at $610
+- **PSA 9**: 9 sales, newest 2026-09-25 at $65
+- **PSA 7**: 1 sale, newest 2024-07-28 at $18
+- **CGC 10**: 1 sale, newest 2026-04-19 at $119
 
 ## 2009 Pokémon Beat of the Frontier Unlimited Japanese Garchomp #85
 `garchomp-japanese-beat-of-frontier-85` · checked 2026-12-17 · https://alt.xyz/itm/4410d883-dd7f-4936-80f5-5ce1a6f8e6b7/sold
