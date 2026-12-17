@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 343069 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 343160 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -64801,9 +64801,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 7.5**: 1 sale, newest 2024-08-11 at $43
 
 ## 2009 Pokémon Soulsilver Japanese 1st Edition Holo Ninetales #13
-`ninetales-japanese-1st-edition-holo-13` · checked 2026-12-16 · -
+`ninetales-japanese-1st-edition-holo-13` · checked 2026-12-17 · https://alt.xyz/itm/cf6c3c5b-3002-4eb2-96ee-6ff639fa6cb0/sold
 
-- **PSA 10**: 15 sales, newest 2026-12-06 at $276
+- **PSA 10**: 14 sales, newest 2026-12-06 at $315
+- **PSA 9**: 16 sales, newest 2026-12-14 at $51
+- **PSA 8**: 16 sales, newest 2026-10-31 at $66
+- **PSA 7**: 2 sales, newest 2025-08-31 at $8
+- **PSA 6**: 4 sales, newest 2025-05-23 at $21
+- **PSA 5**: 2 sales, newest 2022-12-25 at $13
+- **CGC 10**: 4 sales, newest 2026-07-24 at $309
+- **CGC 9.5**: 1 sale, newest 2024-12-14 at $41
+- **CGC 9**: 4 sales, newest 2026-06-04 at $75
+- **CGC 8.5**: 3 sales, newest 2026-11-26 at $45
+- **CGC 8**: 1 sale, newest 2025-02-05 at $20
+- **BGS 9.5**: 6 sales, newest 2026-05-17 at $168
+- **CGC 5**: 2 sales, newest 2026-08-02 at $18
+- **CGC Authentic**: 1 sale, newest 2026-08-02 at $20
+- **CGC Pristine 10**: 3 sales, newest 2026-11-22 at $400
+- **PSA Authentic**: 3 sales, newest 2026-05-03 at $203
 
 ## 2009 Pokémon Spring Battle Road Promo Victory Medal
 `victory-medal-spring-battle-road-promo` · checked 2026-12-17 · https://alt.xyz/itm/699852c7-0444-4b2f-a35a-97b749915dbf/sold
@@ -64905,9 +64920,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 2 sales, newest 2026-10-23 at $120
 
 ## 2009 Pokémon TCG Legend Heartgold Collection Reverse Foil 1st Edition Japanese Slowpoke #017
-`slowpoke-japanese-legend-collection-1st-edition-reverse-holo-17` · checked 2026-12-16 · -
+`slowpoke-japanese-legend-collection-1st-edition-reverse-holo-17` · checked 2026-12-17 · https://alt.xyz/itm/fb5edcf1-32c6-4f5c-9c44-b249cd2cee73/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-21 at $326
+- **PSA 10**: 12 sales, newest 2026-11-21 at $326
+- **PSA 9**: 11 sales, newest 2026-10-09 at $81
+- **PSA 8**: 1 sale, newest 2025-11-15 at $12
+- **PSA 7**: 1 sale, newest 2024-01-22 at $25
+- **PSA 5**: 1 sale, newest 2025-12-27 at $168
 
 ## 2009 Pokémon TCG Legend Heartgold Collection Reverse Foil 1st Edition Japanese Tauros #055
 `tauros-japanese-legend-collection-1st-edition-reverse-holo-55` · checked 2026-12-16 · -
