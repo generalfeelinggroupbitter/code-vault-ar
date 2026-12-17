@@ -7630,3 +7630,4 @@ zapdos-japanese-melee-scramble-8 | ONEREAD-DONE | 2026-12-17 | replaced 16 sales
 arcanine-g-platinum-supreme-victors-promo-holo-15 | ONEREAD-DONE | 2026-12-17 | replaced 12 sales (last 12 months + Alt's span per grade) with 117 from Alt; pop 26 grades
 shinx-platinum-arceus-reverse-holo-sh12 | ONEREAD-DONE | 2026-12-17 | replaced 30 sales (last 12 months + Alt's span per grade) with 121 from Alt; pop 32 grades
 snorlax-platinum-rising-rivals-promo-holo-33 | ONEREAD-DONE | 2026-12-17 | replaced 34 sales (last 12 months + Alt's span per grade) with 155 from Alt; pop 26 grades
+shaymin-lv-x-japanese-collection-pack-holo-3 | ONEREAD-DONE | 2026-12-17 | replaced 18 sales (last 12 months + Alt's span per grade) with 119 from Alt; pop 27 grades

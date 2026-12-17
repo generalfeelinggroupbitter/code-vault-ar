@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 334667 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 334768 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -59945,11 +59945,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-10-11 at $228
 
 ## 2009 Pokémon Japanese Shaymin Lv.X Collection Pack Holo Shaymin Lv X #003
-`shaymin-lv-x-japanese-collection-pack-holo-3` · checked 2026-12-16 · -
+`shaymin-lv-x-japanese-collection-pack-holo-3` · checked 2026-12-17 · https://alt.xyz/itm/b4c9bfa2-33de-4156-9c23-bef2d7bb76bd/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-10 at $380
-- **BGS 10**: 1 sale, newest 2026-10-18 at $1,350
-- **BBlack Label 10**: 1 sale, newest 2026-10-25 at $3,240
+- **PSA 9**: 14 sales, newest 2026-12-04 at $82
+- **PSA 8**: 15 sales, newest 2026-10-24 at $72
+- **PSA 7**: 7 sales, newest 2026-10-17 at $60
+- **PSA 6**: 2 sales, newest 2026-10-25 at $52
+- **PSA 1**: 1 sale, newest 2026-04-29 at $60
+- **CGC 10**: 9 sales, newest 2026-12-03 at $168
+- **CGC 9.5**: 4 sales, newest 2026-06-29 at $70
+- **CGC 9**: 4 sales, newest 2026-10-10 at $79
+- **CGC 8.5**: 6 sales, newest 2026-10-02 at $35
+- **CGC 8**: 8 sales, newest 2026-10-11 at $35
+- **CGC 7**: 1 sale, newest 2026-04-12 at $14
+- **BGS 10**: 3 sales, newest 2026-10-18 at $1,350
+- **BGS 9.5**: 1 sale, newest 2024-05-12 at $31
+- **BGS Black Label 10**: 3 sales, newest 2026-10-25 at $3,240
+- **CGC 3.5**: 1 sale, newest 2026-08-09 at $13
+- **CGC 4**: 2 sales, newest 2026-08-17 at $25
+- **CGC 5.5**: 2 sales, newest 2026-01-14 at $15
+- **CGC 7.5**: 2 sales, newest 2026-10-29 at $43
+- **CGC Authentic**: 3 sales, newest 2026-10-10 at $42
+- **CGC Pristine 10**: 15 sales, newest 2026-10-14 at $600
 
 ## 2009 Pokémon Japanese SoulSilver Collection 1st Edition Lugia LEGEND #29 Holo
 `lugia-legend-japanese-soulsilver-collection-1st-edition-holo-29` · checked 2026-12-11 · https://alt.xyz/itm/7cca6629-67f6-4fa4-a9e9-d15bd2d18967/sold
