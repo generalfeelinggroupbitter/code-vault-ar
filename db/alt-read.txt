@@ -7989,3 +7989,5 @@ heat-rotom-rising-rivals-reverse-holo-rt3 | ONEREAD-DONE | 2026-12-17 | replaced
 mareep-legend-promo-8 | ONEREAD-DONE | 2026-12-17 | replaced 6 sales (last 12 months + Alt's span per grade) with 74 from Alt; pop 21 grades
 metagross-holo-japanese-leafeon-vs-expert-deck-deck-holo-5 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 30 from Alt; pop 13 grades
 rare-candy-japanese-leafeon-vs-metagross-expert-deck-online-metagross-deck-9 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 2 from Alt; pop 1 grades
+pokemon-reversal-japanese-collection-1st-edition-reverse-holo-65 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 15 from Alt; pop 6 grades
+shaymin-japanese-leafeon-vs-metagross-expert-deck-online-leafeon-deck-5 | ONEREAD-DONE | 2026-12-17 | replaced 6 sales (last 12 months + Alt's span per grade) with 34 from Alt; pop 11 grades
