@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 340319 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 340362 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -60797,9 +60797,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-07-05 at $1,400
 
 ## 2009 Pokémon Melee Scramble Japanese Bastiodon #14
-`bastiodon-japanese-melee-scramble-14` · checked 2026-12-16 · -
+`bastiodon-japanese-melee-scramble-14` · checked 2026-12-17 · https://alt.xyz/itm/0836fdc3-7bfa-4066-a498-93e79f6a7abf/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-10 at $564
+- **PSA 10**: 16 sales, newest 2026-12-10 at $564
+- **PSA 9**: 9 sales, newest 2026-11-15 at $62
+- **PSA 8**: 2 sales, newest 2026-11-06 at $185
+- **PSA 7**: 1 sale, newest 2026-07-05 at $41
+- **PSA 6**: 1 sale, newest 2022-12-25 at $8
+- **PSA 4**: 1 sale, newest 2024-07-05 at $9
+- **PSA 1**: 1 sale, newest 2026-06-18 at $100
+- **CGC 10**: 3 sales, newest 2026-07-28 at $238
+- **CGC 9**: 1 sale, newest 2026-02-22 at $56
+- **CGC Pristine 10**: 2 sales, newest 2026-05-10 at $520
 
 ## 2009 Pokémon Melee Scramble Japanese Bibarel #016
 `bibarel-japanese-melee-scramble-16` · checked 2026-12-17 · https://alt.xyz/itm/879023d2-b909-4f5a-bddf-3c1b3694676a/sold
@@ -61721,9 +61730,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 7**: 1 sale, newest 2024-09-03 at $58
 
 ## 2009 Pokémon Platinum Arceus Reverse Holo Porygon Z #26
-`porygon-z-platinum-arceus-reverse-holo-26` · checked 2026-12-16 · -
+`porygon-z-platinum-arceus-reverse-holo-26` · checked 2026-12-17 · https://alt.xyz/itm/5f3b72e0-fd99-44c2-8fec-54e53aa50fa8/sold
 
-- **PSA 9**: 2 sales, newest 2026-10-31 at $900
+- **PSA 10**: 3 sales, newest 2026-05-31 at $1,601
+- **PSA 9**: 3 sales, newest 2026-10-31 at $900
+- **PSA 8**: 2 sales, newest 2024-03-03 at $41
+- **PSA 7**: 1 sale, newest 2026-11-01 at $110
+- **PSA 5**: 1 sale, newest 2026-11-08 at $41
+- **CGC 9.5**: 1 sale, newest 2025-07-29 at $100
+- **CGC 9**: 1 sale, newest 2026-11-24 at $141
+- **CGC 8**: 1 sale, newest 2024-03-21 at $23
+- **CGC 4.5**: 2 sales, newest 2026-08-11 at $32
 
 ## 2009 Pokémon Platinum Arceus Reverse Holo Sceptile #31
 `sceptile-platinum-arceus-reverse-holo-31` · checked 2026-12-16 · -
