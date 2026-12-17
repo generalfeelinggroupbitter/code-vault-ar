@@ -7840,3 +7840,13 @@ floatzel-gl-lv-x-platinum-rising-rivals-holo-104 | ONEREAD-DONE | 2026-12-17 | r
 blastoise-japanese-legend-battle-starter-deck-holo-3 | ONEREAD-DONE | 2026-12-17 | replaced 15 sales (last 12 months + Alt's span per grade) with 52 from Alt; pop 14 grades
 pikachu-japanese-collection-1st-edition-32 | ONEREAD-DONE | 2026-12-17 | replaced 12 sales (last 12 months + Alt's span per grade) with 52 from Alt; pop 10 grades
 wash-rotom-platinum-rising-rivals-holo-rt5 | ONEREAD-DONE | 2026-12-17 | replaced 3 sales (last 12 months + Alt's span per grade) with 64 from Alt; pop 24 grades
+staraptor-fb-lv-x-japanese-beat-of-frontier-1st-edition-holo-81 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
+swampert-japanese-beat-of-frontier-1st-edition-holo-29 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
+eevee-japanese-shaymin-lv-collection-pack-11 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
+arceus-japanese-movie-commemoration-random-pack-22 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
+gyarados-japanese-legend-collection-1st-edition-reverse-holo-23 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: 2009 Pokemon Legend Soulsilver Collection Reverse Foil 1st Edition Japanese Gyarados R #23
+beginning-door-japanese-platinum-promo-37 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
+tangrowth-lv-x-japanese-advent-of-arceus-1st-edition-holo-4 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
+gengar-world-championships-decks-queengar | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
+meowth-m-japanese-movie-commemoration-random-pack-17 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
+cyndaquil-japanese-legend-promo-holo-6 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
