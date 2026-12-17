@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 342180 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 342193 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -61994,9 +61994,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 4.5**: 2 sales, newest 2026-08-11 at $32
 
 ## 2009 Pokémon Platinum Arceus Reverse Holo Sceptile #31
-`sceptile-platinum-arceus-reverse-holo-31` · checked 2026-12-16 · -
+`sceptile-platinum-arceus-reverse-holo-31` · checked 2026-12-17 · https://alt.xyz/itm/93c3bead-1872-4782-a244-f983bf24fe5e/sold
 
-- **PSA 9**: 2 sales, newest 2026-10-18 at $516
+- **PSA 9**: 7 sales, newest 2026-10-18 at $516
+- **PSA 8**: 1 sale, newest 2022-10-26 at $23
+- **CGC 9.5**: 1 sale, newest 2026-04-04 at $45
+- **CGC 9**: 1 sale, newest 2026-10-13 at $100
 
 ## 2009 Pokémon Platinum Arceus Reverse Holo Shinx #SH12
 `shinx-platinum-arceus-reverse-holo-sh12` · checked 2026-12-17 · https://alt.xyz/itm/c9ea7a33-686f-47b5-93a7-df5d3feac0e4/sold
@@ -64015,11 +64018,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1**: 1 sale, newest 2026-12-05 at $215
 
 ## 2009 Pokémon Platinum Supreme Victors Reverse Holo Meowth #114
-`meowth-platinum-supreme-victors-reverse-holo-114` · checked 2026-12-16 · -
+`meowth-platinum-supreme-victors-reverse-holo-114` · checked 2026-12-17 · https://alt.xyz/itm/85b2fc36-d421-4d43-a43f-8e9dc613596d/sold
 
-- **CGC 10**: 1 sale, newest 2026-09-27 at $516
-- **CGC 9.5**: 1 sale, newest 2026-12-07 at $225
-- **CGC 9**: 1 sale, newest 2026-10-16 at $395
+- **PSA 7**: 1 sale, newest 2022-10-25 at $12
+- **CGC 10**: 2 sales, newest 2026-09-27 at $516
+- **CGC 9.5**: 2 sales, newest 2026-12-07 at $225
+- **CGC 9**: 3 sales, newest 2026-10-16 at $395
 
 ## 2009 Pokémon Platinum Supreme Victors Reverse Holo Mudkip #116
 `mudkip-platinum-supreme-victors-reverse-holo-116` · checked 2026-12-17 · https://alt.xyz/itm/be90c5fa-74ce-4645-9a61-26ee845db370/sold
