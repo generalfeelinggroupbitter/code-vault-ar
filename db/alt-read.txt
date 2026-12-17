@@ -7635,3 +7635,4 @@ charizard-japanese-advent-of-arceus-1st-edition-holo-17 | ONEREAD-DONE | 2026-12
 darkrai-japanese-promo-holo-21 | ONEREAD-DONE | 2026-12-17 | replaced 8 sales (last 12 months + Alt's span per grade) with 31 from Alt; pop 11 grades
 drapion-lv-x-platinum-holo-123 | ONEREAD-DONE | 2026-12-17 | replaced 10 sales (last 12 months + Alt's span per grade) with 99 from Alt; pop 30 grades
 charizard-japanese-advent-of-arceus-holo-17 | ONEREAD-DONE | 2026-12-17 | replaced 6 sales (last 12 months + Alt's span per grade) with 56 from Alt; pop 26 grades
+relicanth-platinum-supreme-victors-reverse-holo-sh8 | ONEREAD-DONE | 2026-12-17 | replaced 15 sales (last 12 months + Alt's span per grade) with 98 from Alt; pop 26 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 335048 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 335131 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -62900,13 +62900,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 2 sales, newest 2026-10-04 at $465
 
 ## 2009 Pokémon Platinum Supreme Victors Reverse Holo Relicanth #SH8
-`relicanth-platinum-supreme-victors-reverse-holo-sh8` · checked 2026-12-16 · -
+`relicanth-platinum-supreme-victors-reverse-holo-sh8` · checked 2026-12-17 · https://alt.xyz/itm/d0c587ac-b2f9-4f8d-963b-2958646ea5d8/sold
 
-- **PSA 9**: 6 sales, newest 2026-12-03 at $786
-- **PSA 8**: 2 sales, newest 2026-11-16 at $400
-- **PSA 7**: 5 sales, newest 2026-12-10 at $230
-- **CGC 9**: 1 sale, newest 2026-09-28 at $525
-- **CGC 8.5**: 1 sale, newest 2026-11-22 at $200
+- **PSA 10**: 10 sales, newest 2026-02-13 at $1,200
+- **PSA 9**: 16 sales, newest 2026-12-03 at $786
+- **PSA 8**: 15 sales, newest 2026-11-16 at $400
+- **PSA 7**: 14 sales, newest 2026-12-10 at $230
+- **PSA 6**: 12 sales, newest 2026-11-09 at $81
+- **PSA 5**: 2 sales, newest 2025-02-26 at $35
+- **CGC 10**: 1 sale, newest 2024-02-11 at $115
+- **CGC 9.5**: 2 sales, newest 2026-02-04 at $200
+- **CGC 9**: 6 sales, newest 2026-09-28 at $525
+- **CGC 8.5**: 8 sales, newest 2026-11-22 at $200
+- **CGC 8**: 1 sale, newest 2024-10-14 at $25
+- **BGS 9**: 1 sale, newest 2024-09-04 at $145
+- **BGS 8**: 1 sale, newest 2026-01-22 at $91
+- **CGC 6**: 3 sales, newest 2026-09-21 at $60
+- **CGC 6.5**: 1 sale, newest 2026-09-16 at $25
+- **CGC 7.5**: 4 sales, newest 2025-02-04 at $35
+- **SGC 9.5**: 1 sale, newest 2022-03-20 at $49
 
 ## 2009 Pokémon Platinum Supreme Victors Reverse Holo Spiritomb C #84
 `spiritomb-c-platinum-supreme-victors-reverse-holo-84` · checked 2026-12-16 · -
