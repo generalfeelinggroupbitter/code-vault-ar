@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 345978 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 346245 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -66422,19 +66422,41 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-04-29 at $111
 
 ## 2011 Pokémon HeartGold & SoulSilver Call of Legends Rayquaza #SL10 Holo
-`rayquaza-call-of-legends-sl10-holo` · checked 2026-12-16 · -
+`rayquaza-call-of-legends-sl10-holo` · checked 2026-12-17 · https://alt.xyz/itm/1d670384-8fe3-492f-8108-f5f351d52bc2/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-12 at $368,207
-- **PSA 9**: 16 sales, newest 2026-12-06 at $12,600
-- **PSA 8**: 17 sales, newest 2026-11-22 at $5,280
-- **PSA 6**: 17 sales, newest 2026-12-13 at $1,274
-- **PSA 5**: 1 sale, newest 2026-12-13 at $810
-- **CGC 9**: 5 sales, newest 2026-11-20 at $4,973
-- **CGC 8.5**: 5 sales, newest 2026-12-05 at $2,670
-- **CGC 8**: 3 sales, newest 2026-08-13 at $2,012
-- **BGS 8.5**: 2 sales, newest 2026-12-06 at $2,900
-- **BGS 4**: 1 sale, newest 2026-12-13 at $492
+- **PSA 10**: 7 sales, newest 2026-12-10 at $405,192
+- **PSA 9**: 15 sales, newest 2026-12-06 at $12,600
+- **PSA 8**: 13 sales, newest 2026-11-22 at $5,280
+- **PSA 7**: 16 sales, newest 2026-12-16 at $2,247
+- **PSA 6**: 11 sales, newest 2026-12-13 at $1,451
+- **PSA 5**: 14 sales, newest 2026-12-15 at $850
+- **PSA 4**: 16 sales, newest 2026-12-10 at $864
+- **PSA 3**: 11 sales, newest 2026-12-01 at $790
+- **PSA 2**: 12 sales, newest 2026-11-23 at $765
+- **PSA 1**: 15 sales, newest 2026-12-10 at $721
+- **CGC 9**: 7 sales, newest 2026-11-20 at $4,973
+- **CGC 8.5**: 10 sales, newest 2026-12-05 at $2,670
+- **CGC 8**: 10 sales, newest 2026-12-09 at $1,890
+- **CGC 7**: 4 sales, newest 2026-11-18 at $2,999
+- **BGS 9.5**: 1 sale, newest 2025-05-04 at $1,825
+- **BGS 9**: 10 sales, newest 2026-10-25 at $9,900
+- **BGS 8.5**: 10 sales, newest 2026-11-30 at $4,002
+- **BGS 8**: 12 sales, newest 2026-12-03 at $3,000
+- **BGS 4**: 1 sale, newest 2026-11-15 at $780
+- **BGS 4.5**: 2 sales, newest 2026-09-15 at $800
+- **BGS 7**: 2 sales, newest 2026-11-15 at $1,530
+- **BGS 7.5**: 6 sales, newest 2026-11-01 at $3,050
+- **CGC 2.5**: 2 sales, newest 2026-06-21 at $312
+- **CGC 4.5**: 7 sales, newest 2026-12-10 at $900
+- **CGC 5.5**: 3 sales, newest 2026-10-06 at $2,999
+- **CGC 6**: 3 sales, newest 2024-11-20 at $165
+- **CGC 6.5**: 5 sales, newest 2026-11-22 at $960
+- **CGC 7.5**: 5 sales, newest 2026-07-01 at $1,600
+- **PSA 1.5**: 1 sale, newest 2026-01-15 at $300
 - **PSA 8.5**: 3 sales, newest 2026-11-08 at $6,322
+- **PSA Authentic**: 1 sale, newest 2024-04-02 at $250
+- **SGC 6**: 1 sale, newest 2026-11-08 at $2,326
+- **SGC 9**: 3 sales, newest 2025-11-07 at $510
 
 ## 2011 Pokémon Japanese BW Promo Tohoku Poke Center Grand Opening Pikachu #120
 `tohoku-poke-center-grand-opening-pikachu-120` · checked 2026-12-12 · https://alt.xyz/itm/07b82c47-c177-40f7-b1f7-6864da0b3db3/sold
@@ -67468,10 +67490,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 10**: 1 sale, newest 2026-07-20 at $43
 
 ## 2020 Pokémon Japanese Shiny Star V Skyla #195/190 Full Art
-`skyla-japanese-shiny-star-v-full-art-195` · checked 2026-12-16 · -
+`skyla-japanese-shiny-star-v-full-art-195` · checked 2026-12-17 · https://alt.xyz/itm/650a4ee5-1f03-4a1e-836a-37e3cb494084/sold
 
-- **PSA 10**: 35 sales, newest 2026-12-13 at $74
-- **PSA 9**: 2 sales, newest 2026-12-14 at $10
+- **PSA 10**: 37 sales, newest 2026-12-10 at $40
+- **PSA 9**: 16 sales, newest 2026-12-16 at $16
+- **PSA 8**: 4 sales, newest 2026-05-29 at $29
+- **PSA 6**: 1 sale, newest 2023-03-02 at $45
+- **PSA 5**: 1 sale, newest 2025-03-30 at $16
+- **CGC 10**: 16 sales, newest 2026-12-06 at $13
+- **CGC 9.5**: 2 sales, newest 2025-01-19 at $18
+- **CGC 9**: 4 sales, newest 2025-02-26 at $25
+- **CGC 8.5**: 1 sale, newest 2026-09-13 at $18
+- **CGC 8**: 1 sale, newest 2023-11-03 at $20
+- **BGS 10**: 12 sales, newest 2026-01-13 at $71
+- **BGS 9.5**: 15 sales, newest 2026-11-13 at $34
+- **BGS 9**: 9 sales, newest 2026-03-05 at $35
+- **BGS Black Label 10**: 1 sale, newest 2026-10-26 at $1,325
+- **CGC Pristine 10**: 16 sales, newest 2026-12-10 at $28
 
 ## 2020 Pokémon Japanese Sword & Shield Promo Center Holo Kanazawa's Pikachu #144
 `kanazawa-pikachu-swsh-promo-center-144` · checked 2026-12-16 · https://alt.xyz/itm/655baffe-9aeb-4a6b-9ca4-287385939680/sold

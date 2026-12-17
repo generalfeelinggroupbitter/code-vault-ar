@@ -7997,3 +7997,5 @@ luxray-japanese-advent-of-arceus-1st-edition-holo-39 | ONEREAD-DONE | 2026-12-17
 pikachu-pop-series-4-holo-13 | ONEREAD-DONE | 2026-12-17 | replaced 8 sales (last 12 months + Alt's span per grade) with 1 from Alt
 piplup-pop-series-6-holo-15 | ONEREAD-DONE | 2026-12-17 | replaced 22 sales (last 12 months + Alt's span per grade) with 65 from Alt; pop 20 grades
 raichu-mysterious-treasures-holo-15 | ONEREAD-DONE | 2026-12-17 | replaced 87 sales (last 12 months + Alt's span per grade) with 116 from Alt; pop 31 grades
+rayquaza-call-of-legends-sl10-holo | ONEREAD-DONE | 2026-12-17 | replaced 69 sales (last 12 months + Alt's span per grade) with 237 from Alt; pop 44 grades
+skyla-japanese-shiny-star-v-full-art-195 | ONEREAD-DONE | 2026-12-17 | replaced 13 sales (last 12 months + Alt's span per grade) with 112 from Alt; pop 24 grades
