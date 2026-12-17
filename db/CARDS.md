@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 334768 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 334886 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -58574,12 +58574,37 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 3 sales, newest 2026-11-29 at $288
 
 ## 2009 Pokémon Advent of Arceus Japanese 1st Edition Holo Charizard #17
-`charizard-japanese-advent-of-arceus-1st-edition-holo-17` · checked 2026-12-16 · -
+`charizard-japanese-advent-of-arceus-1st-edition-holo-17` · checked 2026-12-17 · https://alt.xyz/itm/ecc872dd-99d7-496c-82cd-9d7046d8585b/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-11 at $1,775
-- **PSA 9**: 15 sales, newest 2026-12-07 at $214
-- **CGC 10**: 3 sales, newest 2026-12-14 at $1,174
-- **CGC 9.5**: 1 sale, newest 2026-10-13 at $412
+- **PSA 10**: 13 sales, newest 2026-12-11 at $1,775
+- **PSA 9**: 14 sales, newest 2026-12-07 at $214
+- **PSA 8**: 14 sales, newest 2026-11-24 at $112
+- **PSA 7**: 15 sales, newest 2026-10-18 at $143
+- **PSA 6**: 14 sales, newest 2026-11-21 at $113
+- **PSA 5**: 6 sales, newest 2026-10-28 at $58
+- **PSA 4**: 1 sale, newest 2026-12-06 at $46
+- **PSA 3**: 2 sales, newest 2024-08-30 at $35
+- **PSA 2**: 1 sale, newest 2026-07-09 at $70
+- **PSA 1**: 5 sales, newest 2026-08-07 at $86
+- **CGC 10**: 9 sales, newest 2026-12-14 at $1,174
+- **CGC 9.5**: 5 sales, newest 2026-10-13 at $412
+- **CGC 9**: 5 sales, newest 2026-07-24 at $213
+- **CGC 8.5**: 9 sales, newest 2026-11-22 at $70
+- **CGC 8**: 7 sales, newest 2026-09-07 at $75
+- **CGC 7**: 1 sale, newest 2026-07-23 at $47
+- **BGS 9.5**: 5 sales, newest 2025-12-05 at $205
+- **BGS 9**: 4 sales, newest 2026-09-22 at $193
+- **BGS 8.5**: 2 sales, newest 2026-04-20 at $71
+- **BGS 2.5**: 2 sales, newest 2024-12-25 at $13
+- **BGS 5**: 1 sale, newest 2026-07-07 at $28
+- **BGS 7.5**: 2 sales, newest 2026-03-15 at $46
+- **BGS Authentic**: 1 sale, newest 2026-03-29 at $29
+- **BGS Black Label 10**: 1 sale, newest 2023-07-10 at $2,325
+- **CGC 5**: 1 sale, newest 2026-11-23 at $25
+- **CGC 6.5**: 2 sales, newest 2026-03-26 at $30
+- **CGC 7.5**: 3 sales, newest 2026-06-12 at $49
+- **CGC Pristine 10**: 5 sales, newest 2026-06-10 at $4,500
+- **PSA Authentic**: 3 sales, newest 2026-11-15 at $1,050
 
 ## 2009 Pokémon Advent of Arceus Japanese 1st Edition Holo Froslass #28
 `froslass-japanese-advent-of-arceus-1st-edition-holo-28` · checked 2026-12-16 · -
