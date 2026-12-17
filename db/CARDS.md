@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 332610 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 332763 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -61148,10 +61148,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 2 sales, newest 2026-05-10 at $6
 
 ## 2009 Pokémon Platinum Holo Scyther #130
-`scyther-platinum-holo-130` · checked 2026-12-16 · -
+`scyther-platinum-holo-130` · checked 2026-12-17 · https://alt.xyz/itm/d0abce83-5d71-4759-a54b-b82436ddd8ac/sold
 
-- **PSA 10**: 2 sales, newest 2026-09-24 at $7,800
-- **PSA 9**: 2 sales, newest 2026-11-15 at $361
+- **PSA 10**: 9 sales, newest 2026-09-24 at $8,000
+- **PSA 9**: 16 sales, newest 2026-12-04 at $189
+- **PSA 8**: 16 sales, newest 2026-08-23 at $73
+- **PSA 7**: 14 sales, newest 2026-11-27 at $34
+- **PSA 6**: 6 sales, newest 2026-08-09 at $70
+- **PSA 5**: 1 sale, newest 2026-03-30 at $19
+- **PSA 3**: 1 sale, newest 2024-08-22 at $10
+- **CGC 10**: 4 sales, newest 2025-04-13 at $106
+- **CGC 9.5**: 1 sale, newest 2024-06-22 at $100
+- **CGC 9**: 11 sales, newest 2026-05-31 at $41
+- **CGC 8.5**: 13 sales, newest 2026-11-02 at $56
+- **CGC 8**: 3 sales, newest 2026-10-11 at $51
+- **CGC 7**: 2 sales, newest 2026-08-23 at $16
+- **CGC 5.5**: 1 sale, newest 2025-07-06 at $11
+- **CGC 6**: 2 sales, newest 2026-11-15 at $20
+- **CGC 6.5**: 2 sales, newest 2026-02-08 at $13
+- **CGC 7.5**: 2 sales, newest 2026-09-16 at $18
+- **PSA Authentic**: 2 sales, newest 2026-08-09 at $170
 
 ## 2009 Pokémon Platinum Holo Shaymin #14
 `shaymin-platinum-holo-14` · checked 2026-12-16 · -
@@ -61480,10 +61496,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-11 at $6,900
 
 ## 2009 Pokémon Platinum Rising Rivals Holo Fan Rotom #RT1
-`fan-rotom-platinum-rising-rivals-holo-rt1` · checked 2026-12-16 · -
+`fan-rotom-platinum-rising-rivals-holo-rt1` · checked 2026-12-17 · https://alt.xyz/itm/7403ab79-af38-484a-aa49-c7863150935f/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-08 at $4,200
-- **PSA 9**: 2 sales, newest 2026-10-30 at $399
+- **PSA 10**: 6 sales, newest 2026-11-08 at $4,200
+- **PSA 9**: 15 sales, newest 2026-10-30 at $399
+- **PSA 8**: 10 sales, newest 2026-09-07 at $19
+- **PSA 7**: 3 sales, newest 2026-09-16 at $34
+- **PSA 5**: 1 sale, newest 2024-04-01 at $10
+- **PSA 4**: 1 sale, newest 2023-06-11 at $3
+- **CGC 9.5**: 2 sales, newest 2026-11-20 at $81
+- **CGC 9**: 8 sales, newest 2026-11-15 at $54
+- **CGC 8.5**: 3 sales, newest 2026-10-02 at $35
+- **BGS 9**: 2 sales, newest 2026-09-01 at $120
+- **CGC 7.5**: 2 sales, newest 2026-10-11 at $31
+- **CGC Authentic**: 1 sale, newest 2026-03-20 at $19
+- **PSA 7.5**: 2 sales, newest 2021-09-19 at $33
 
 ## 2009 Pokémon Platinum Rising Rivals Holo Floatzel Gl Lv X #104
 `floatzel-gl-lv-x-platinum-rising-rivals-holo-104` · checked 2026-12-16 · -
