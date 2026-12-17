@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 344341 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 344450 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -59187,9 +59187,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-07-07 at $35
 
 ## 2009 Pokémon Beat of the Frontier 1st Edition Japanese Staraptor Fb #80
-`staraptor-fb-japanese-beat-of-frontier-1st-edition-80` · checked 2026-12-16 · -
+`staraptor-fb-japanese-beat-of-frontier-1st-edition-80` · checked 2026-12-17 · https://alt.xyz/itm/345207ac-3145-4dbb-aada-171e06d44894/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-24 at $280
+- **PSA 10**: 16 sales, newest 2026-11-24 at $280
+- **PSA 9**: 16 sales, newest 2026-10-09 at $120
+- **PSA 8**: 5 sales, newest 2025-03-04 at $10
+- **PSA 5**: 1 sale, newest 2024-01-14 at $8
+- **CGC 10**: 5 sales, newest 2026-05-03 at $31
+- **CGC 9.5**: 1 sale, newest 2024-03-17 at $18
+- **CGC 9**: 2 sales, newest 2026-12-05 at $30
+- **CGC Pristine 10**: 1 sale, newest 2026-12-06 at $108
 
 ## 2009 Pokémon Beat of the Frontier 1st Edition Japanese Zapdos #100
 `zapdos-japanese-beat-of-frontier-1st-edition-100` · checked 2026-12-17 · https://alt.xyz/itm/6fa198dd-9be8-4523-a0d5-421c5249a1d7/sold
@@ -60159,9 +60166,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-10-31 at $169
 
 ## 2009 Pokémon Heartgold Collection Japanese 1st Edition Wobbuffet #41
-`wobbuffet-japanese-collection-1st-edition-41` · checked 2026-12-16 · -
+`wobbuffet-japanese-collection-1st-edition-41` · checked 2026-12-17 · https://alt.xyz/itm/fde17a78-ccb4-455f-a561-c92ae21ed5c5/sold
 
-- **PSA 10**: 8 sales, newest 2026-11-14 at $280
+- **PSA 10**: 15 sales, newest 2026-11-14 at $280
+- **PSA 9**: 16 sales, newest 2026-11-24 at $90
+- **PSA 8**: 11 sales, newest 2026-06-06 at $55
+- **PSA 7**: 1 sale, newest 2023-11-15 at $12
+- **CGC 10**: 9 sales, newest 2026-12-12 at $81
+- **CGC 9.5**: 1 sale, newest 2025-07-13 at $14
+- **CGC 9**: 6 sales, newest 2026-10-02 at $41
+- **CGC 8.5**: 3 sales, newest 2026-09-15 at $45
+- **CGC 8**: 4 sales, newest 2026-12-07 at $45
+- **CGC 3.5**: 2 sales, newest 2025-01-07 at $12
+- **CGC 6.5**: 3 sales, newest 2026-09-02 at $30
+- **CGC Authentic**: 1 sale, newest 2026-12-04 at $14
+- **CGC Pristine 10**: 1 sale, newest 2026-12-04 at $236
 
 ## 2009 Pokémon Heartgold Collection Japanese Fire Energy
 `fire-energy-japanese-collection` · checked 2026-12-17 · https://alt.xyz/itm/ac608b57-7e9d-4b13-9918-8ee84bef9a3f/sold

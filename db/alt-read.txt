@@ -7937,3 +7937,5 @@ arceus-japanese-lv-deck-lightning-psychic-3 | ONEREAD-DONE | 2026-12-17 | replac
 fire-energy-japanese-collection | ONEREAD-DONE | 2026-12-17 | replaced 3 sales (last 12 months + Alt's span per grade) with 41 from Alt; pop 13 grades
 milotic-platinum-supreme-victors-promo-prerelease-70147 | ONEREAD-DONE | 2026-12-17 | replaced 3 sales (last 12 months + Alt's span per grade) with 97 from Alt; pop 19 grades
 arceus-japanese-advent-of-holo-60 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 21 from Alt; pop 9 grades
+wobbuffet-japanese-collection-1st-edition-41 | ONEREAD-DONE | 2026-12-17 | replaced 8 sales (last 12 months + Alt's span per grade) with 73 from Alt; pop 23 grades
+staraptor-fb-japanese-beat-of-frontier-1st-edition-80 | ONEREAD-DONE | 2026-12-17 | replaced 3 sales (last 12 months + Alt's span per grade) with 47 from Alt; pop 21 grades
