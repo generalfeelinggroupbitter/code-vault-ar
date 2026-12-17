@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 342270 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 342341 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -59059,10 +59059,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-04-11 at $250
 
 ## 2009 Pokémon Beat of the Frontier 1st Edition Japanese Milotic #34
-`milotic-japanese-beat-of-frontier-1st-edition-34` · checked 2026-12-16 · -
+`milotic-japanese-beat-of-frontier-1st-edition-34` · checked 2026-12-17 · https://alt.xyz/itm/2a4b8cae-75d4-4500-88fd-4896e1d4428e/sold
 
-- **PSA 8**: 4 sales, newest 2026-11-27 at $419
-- **PSA 7**: 3 sales, newest 2026-11-06 at $387
+- **PSA 10**: 1 sale, newest 2025-12-07 at $6,000
+- **PSA 9**: 4 sales, newest 2026-08-04 at $1,325
+- **PSA 8**: 16 sales, newest 2026-11-27 at $419
+- **PSA 7**: 16 sales, newest 2026-11-06 at $387
+- **PSA 6**: 4 sales, newest 2025-11-23 at $31
+- **PSA 5**: 4 sales, newest 2026-01-01 at $78
+- **CGC 9**: 2 sales, newest 2025-08-14 at $249
+- **CGC 8.5**: 1 sale, newest 2026-02-16 at $81
+- **CGC 6.5**: 1 sale, newest 2025-12-29 at $49
+- **CGC 7.5**: 1 sale, newest 2025-06-30 at $50
 
 ## 2009 Pokémon Beat of the Frontier 1st Edition Japanese Minun #37
 `minun-japanese-beat-of-frontier-1st-edition-37` · checked 2026-12-16 · -
@@ -60698,9 +60706,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 5 sales, newest 2026-11-29 at $699
 
 ## 2009 Pokémon Legend Heartgold Collection Japanese 1st Edition Reverse Holo Slowbro #018
-`slowbro-japanese-legend-collection-1st-edition-reverse-holo-18` · checked 2026-12-16 · -
+`slowbro-japanese-legend-collection-1st-edition-reverse-holo-18` · checked 2026-12-17 · https://alt.xyz/itm/78928ef9-c8ec-4914-9ea4-aaed896580f5/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-10 at $510
+- **PSA 10**: 13 sales, newest 2026-12-10 at $510
+- **PSA 9**: 14 sales, newest 2026-10-11 at $103
+- **PSA 8**: 2 sales, newest 2023-10-22 at $8
+- **PSA 7**: 1 sale, newest 2026-05-17 at $15
+- **CGC Pristine 10**: 1 sale, newest 2026-11-22 at $221
 
 ## 2009 Pokémon Legend Promo Daisuki Club 7200 Points Holo Espeon #053LP
 `espeon-legend-promo-holo-53` · checked 2026-12-17 · https://alt.xyz/itm/df9d720d-f836-42d4-bf80-eef78f43730b/sold
