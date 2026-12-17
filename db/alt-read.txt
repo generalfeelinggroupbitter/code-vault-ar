@@ -7665,3 +7665,5 @@ toxicroak-g-star-promo-holo-dp41 | ONEREAD-DONE | 2026-12-17 | replaced 3 sales 
 dusknoir-fb-platinum-supreme-victors-promo-holo-26 | ONEREAD-DONE | 2026-12-17 | replaced 10 sales (last 12 months + Alt's span per grade) with 100 from Alt; pop 16 grades
 lucario-platinum-promo-staff-prerelease-53b127 | ONEREAD-DONE | 2026-12-17 | replaced 6 sales (last 12 months + Alt's span per grade) with 53 from Alt; pop 18 grades
 slowpoke-japanese-legend-promo-28 | ONEREAD-DONE | 2026-12-17 | replaced 14 sales (last 12 months + Alt's span per grade) with 56 from Alt; pop 14 grades
+shinx-japanese-advent-of-arceus-1st-edition-37 | ONEREAD-DONE | 2026-12-17 | replaced 9 sales (last 12 months + Alt's span per grade) with 51 from Alt; pop 26 grades
+flareon-reverse-platinum-rising-rivals-cracked-ice-reverse-holo-60 | ONEREAD-DONE | 2026-12-17 | replaced 11 sales (last 12 months + Alt's span per grade) with 35 from Alt; pop 11 grades

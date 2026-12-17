@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 336166 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 336232 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -58675,11 +58675,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-11-28 at $370
 
 ## 2009 Pokémon Advent of Arceus Japanese 1st Edition Shinx #37
-`shinx-japanese-advent-of-arceus-1st-edition-37` · checked 2026-12-16 · -
+`shinx-japanese-advent-of-arceus-1st-edition-37` · checked 2026-12-17 · https://alt.xyz/itm/a062067e-93bc-4fe8-befb-a71a6f80d142/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-03 at $2,250
-- **PSA 9**: 5 sales, newest 2026-12-07 at $500
-- **PSA 8**: 3 sales, newest 2026-10-31 at $247
+- **PSA 10**: 14 sales, newest 2026-10-03 at $2,250
+- **PSA 9**: 15 sales, newest 2026-12-07 at $500
+- **PSA 8**: 12 sales, newest 2026-10-31 at $247
+- **PSA 7**: 3 sales, newest 2026-05-10 at $82
+- **PSA 5**: 1 sale, newest 2023-06-25 at $34
+- **CGC 10**: 1 sale, newest 2025-06-25 at $111
+- **CGC 9.5**: 1 sale, newest 2026-05-09 at $170
+- **BGS 3.5**: 1 sale, newest 2025-05-03 at $25
+- **BGS Black Label 10**: 2 sales, newest 2026-02-17 at $3,407
+- **CGC Pristine 10**: 1 sale, newest 2025-02-17 at $700
 
 ## 2009 Pokémon Advent of Arceus Japanese Holo Arceus #58
 `arceus-japanese-advent-of-holo-58` · checked 2026-12-16 · -
@@ -61774,15 +61781,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 2 sales, newest 2026-12-06 at $221
 
 ## 2009 Pokémon Platinum Rising Rivals Cracked Ice Flareon-Reverse #60
-`flareon-reverse-platinum-rising-rivals-cracked-ice-reverse-holo-60` · checked 2026-12-16 · -
+`flareon-reverse-platinum-rising-rivals-cracked-ice-reverse-holo-60` · checked 2026-12-17 · https://alt.xyz/itm/f1b720ab-ba81-49e4-9ccf-dc76218bd7a6/sold
 
-- **PSA 8**: 2 sales, newest 2026-10-14 at $1,999
-- **PSA 7**: 4 sales, newest 2026-12-13 at $270
-- **PSA 6**: 1 sale, newest 2026-10-12 at $220
-- **PSA 5**: 1 sale, newest 2026-10-21 at $315
+- **PSA 9**: 4 sales, newest 2025-06-12 at $400
+- **PSA 8**: 7 sales, newest 2026-10-14 at $1,999
+- **PSA 7**: 13 sales, newest 2026-12-13 at $270
+- **PSA 6**: 6 sales, newest 2026-10-12 at $220
+- **PSA 5**: 4 sales, newest 2026-11-15 at $198
 - **PSA 1**: 1 sale, newest 2026-10-20 at $200
-- **CGC 8**: 1 sale, newest 2026-09-28 at $225
-- **CGC 7**: 1 sale, newest 2026-10-27 at $399
 
 ## 2009 Pokémon Platinum Rising Rivals Flareon-Reverse #19
 `flareon-reverse-platinum-rising-rivals-reverse-holo-19` · checked 2026-12-16 · -
