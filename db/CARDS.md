@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 341292 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 341345 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -62344,10 +62344,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 2 sales, newest 2026-11-22 at $366
 
 ## 2009 Pokémon Platinum Reverse Holo Gardevoir #8
-`gardevoir-platinum-reverse-holo-8` · checked 2026-12-16 · -
+`gardevoir-platinum-reverse-holo-8` · checked 2026-12-17 · https://alt.xyz/itm/1a553dbf-8923-42cf-b272-9a5a73f82301/sold
 
-- **PSA 9**: 2 sales, newest 2026-10-06 at $700
-- **CGC 9.5**: 1 sale, newest 2026-10-26 at $300
+- **PSA 10**: 3 sales, newest 2026-07-22 at $2,750
+- **PSA 9**: 10 sales, newest 2026-10-06 at $700
+- **PSA 8**: 5 sales, newest 2026-12-04 at $89
+- **PSA 7**: 3 sales, newest 2026-08-27 at $21
+- **CGC 10**: 1 sale, newest 2026-07-20 at $248
+- **CGC 9.5**: 2 sales, newest 2026-10-26 at $300
+- **CGC 9**: 2 sales, newest 2026-05-24 at $30
+- **CGC 8.5**: 1 sale, newest 2026-06-30 at $30
+- **CGC 5.5**: 1 sale, newest 2026-09-14 at $19
 
 ## 2009 Pokémon Platinum Reverse Holo Giratina #10
 `giratina-platinum-reverse-holo-10` · checked 2026-12-17 · https://alt.xyz/itm/1da12b79-8125-4474-b2a8-fe7275996b63/sold
@@ -62525,10 +62532,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1**: 1 sale, newest 2026-10-20 at $200
 
 ## 2009 Pokémon Platinum Rising Rivals Flareon-Reverse #19
-`flareon-reverse-platinum-rising-rivals-reverse-holo-19` · checked 2026-12-16 · -
+`flareon-reverse-platinum-rising-rivals-reverse-holo-19` · checked 2026-12-17 · https://alt.xyz/itm/9ac16e5a-bb39-4e5c-8741-90f86c253773/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-07 at $700
-- **PSA 8**: 1 sale, newest 2026-10-25 at $252
+- **PSA 9**: 8 sales, newest 2026-10-07 at $700
+- **PSA 8**: 15 sales, newest 2026-10-25 at $252
+- **PSA 7**: 3 sales, newest 2026-10-08 at $75
+- **PSA 6**: 2 sales, newest 2026-11-13 at $40
+- **PSA 5**: 1 sale, newest 2026-12-06 at $66
+- **BGS 9**: 1 sale, newest 2023-05-01 at $25
 
 ## 2009 Pokémon Platinum Rising Rivals Holo Absol G #1
 `absol-g-platinum-rising-rivals-holo-1` · checked 2026-12-17 · https://alt.xyz/itm/6539043d-afe8-49fe-bc7b-b22449b4cfdd/sold
