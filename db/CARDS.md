@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 332141 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 332219 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -59822,11 +59822,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-10-28 at $340
 
 ## 2009 Pokémon Japanese Promo Domino's Pizza Slowbro #29
-`slowbro-japanese-promo-29` · checked 2026-12-16 · -
+`slowbro-japanese-promo-29` · checked 2026-12-17 · https://alt.xyz/itm/312b6c96-8ee1-464f-a4b8-c51506b2750b/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-03 at $4,050
-- **PSA 9**: 2 sales, newest 2026-10-12 at $1,200
-- **CGC 8**: 1 sale, newest 2026-10-12 at $400
+- **PSA 10**: 14 sales, newest 2026-12-03 at $4,050
+- **PSA 9**: 16 sales, newest 2026-10-12 at $1,200
+- **PSA 8**: 3 sales, newest 2025-03-13 at $46
+- **CGC 8**: 2 sales, newest 2026-10-12 at $400
 
 ## 2009 Pokémon Japanese Promo Gym Challenge Feraligatr #2
 `feraligatr-japanese-promo-2` · checked 2026-12-16 · -
@@ -61184,10 +61185,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 1 sale, newest 2022-03-06 at $62
 
 ## 2009 Pokémon Platinum Holo Weavile G #17
-`weavile-g-platinum-holo-17` · checked 2026-12-16 · -
+`weavile-g-platinum-holo-17` · checked 2026-12-17 · https://alt.xyz/itm/2d171a15-7deb-4b9f-ac72-eb66dc5f07ea/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-13 at $9,500
-- **PSA 9**: 3 sales, newest 2026-11-11 at $570
+- **PSA 10**: 10 sales, newest 2026-12-13 at $9,500
+- **PSA 9**: 15 sales, newest 2026-11-11 at $570
+- **PSA 8**: 16 sales, newest 2026-12-03 at $96
+- **PSA 7**: 3 sales, newest 2026-02-14 at $14
+- **PSA 6**: 1 sale, newest 2026-05-26 at $11
+- **CGC 9.5**: 1 sale, newest 2024-02-14 at $30
+- **CGC 9**: 4 sales, newest 2026-12-06 at $143
+- **CGC 8.5**: 2 sales, newest 2026-05-17 at $13
+- **CGC Authentic**: 5 sales, newest 2026-07-19 at $7
 
 ## 2009 Pokémon Platinum Palkia G Lv.X Holo #125
 `palkia-g-lv-x-platinum-125-holo` · checked 2026-12-16 · https://alt.xyz/itm/7b22cc95-a15d-4ed7-afab-34e4d0f5e7dc/sold
