@@ -7823,3 +7823,5 @@ mudkip-japanese-beat-of-frontier-1st-edition-27 | ONEREAD-DONE | 2026-12-17 | re
 porygon-z-star-promo-dp35 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 26 from Alt; pop 21 grades
 noctowl-legend-promo-holo-26 | ONEREAD-DONE | 2026-12-17 | replaced 3 sales (last 12 months + Alt's span per grade) with 37 from Alt; pop 15 grades
 arceus-japanese-advent-of-1st-edition-holo-58 | ONEREAD-DONE | 2026-12-17 | replaced 6 sales (last 12 months + Alt's span per grade) with 46 from Alt; pop 22 grades
+altaria-platinum-reverse-holo-18 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 11 from Alt; pop 11 grades
+milotic-japanese-beat-of-frontier-1st-edition-33 | ONEREAD-DONE | 2026-12-17 | replaced 3 sales (last 12 months + Alt's span per grade) with 33 from Alt; pop 12 grades
