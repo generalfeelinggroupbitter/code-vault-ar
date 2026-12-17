@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 341453 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 341500 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -60670,9 +60670,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-10-29 at $1,740
 
 ## 2009 Pokémon Legend Promo Japanese Heartgold and Soulsilver Release Campaign Holo Chikorita #005LP
-`chikorita-japanese-legend-promo-holo-5` · checked 2026-12-16 · -
+`chikorita-japanese-legend-promo-holo-5` · checked 2026-12-17 · https://alt.xyz/itm/81a8ca82-07bc-4e11-acd8-369b594f5d98/sold
 
-- **PSA 10**: 11 sales, newest 2026-11-29 at $308
+- **PSA 10**: 16 sales, newest 2026-11-29 at $308
+- **PSA 9**: 16 sales, newest 2026-12-14 at $160
+- **PSA 8**: 6 sales, newest 2026-12-01 at $85
+- **PSA 7**: 1 sale, newest 2025-03-15 at $6
+- **PSA 6**: 1 sale, newest 2026-12-13 at $80
+- **PSA 4**: 1 sale, newest 2025-02-04 at $8
+- **PSA 1**: 2 sales, newest 2026-09-14 at $200
 
 ## 2009 Pokémon Legend Promo Japanese Heartgold and Soulsilver Release Campaign Holo Cyndaquil #006LP
 `cyndaquil-japanese-legend-promo-holo-6` · checked 2026-12-16 · -
@@ -60900,9 +60906,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-14 at $350
 
 ## 2009 Pokémon Legend Soulsilver Collection Reverse Foil 1st Edition Japanese Wooper #026
-`wooper-japanese-legend-collection-1st-edition-reverse-holo-26` · checked 2026-12-16 · -
+`wooper-japanese-legend-collection-1st-edition-reverse-holo-26` · checked 2026-12-17 · https://alt.xyz/itm/71d25664-1785-498a-a17a-66af157dc44a/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-15 at $470
+- **PSA 10**: 11 sales, newest 2026-11-15 at $470
+- **PSA 9**: 2 sales, newest 2025-02-08 at $30
+- **CGC 10**: 1 sale, newest 2025-03-02 at $36
+- **CGC 9.5**: 1 sale, newest 2026-04-16 at $80
+- **CGC 9**: 1 sale, newest 2025-12-04 at $18
+- **CGC Pristine 10**: 2 sales, newest 2026-08-14 at $499
 
 ## 2009 Pokémon Melee Pokemon Scramble Japanese Cherrim #2
 `cherrim-japanese-melee-scramble-2` · checked 2026-12-17 · https://alt.xyz/itm/92603ad6-65d2-4c0a-823c-eb08ba391792/sold
