@@ -108,7 +108,7 @@ def run(w):
     pg.locator(".ssc .x").click(); pg.wait_for_timeout(300)
     assert pg.locator(".ssc").count() == 0 and not pg.evaluate("() => document.getElementById('addSheet').hidden"), "closing the scanner didn't go back to Add a slab"
     src = open("slabscan.js").read()
-    assert "Now flip it over to the back" in src and "We still see the front" in src, "front and back aren't scanned in one go (no flip step)"
+    assert "Turn the slab over, then tap" in src and "We still see the front" in src, "front and back aren't scanned in one go (no flip step)"
     # every scan the same size (front and back alike)
     sz = pg.evaluate("async () => { const M = await import('/slabscan.js?v=sz'); const c = document.createElement('canvas'); c.width = 700; c.height = 1200; const g = c.getContext('2d'); g.fillStyle = '#555'; g.fillRect(0, 0, 700, 1200); const o = M.scanFromFrames([{ src: c, q: [[100, 100], [600, 100], [600, 1100], [100, 1100]] }], 1000); return [o.width, o.height]; }")
     assert sz == [1000, 1685], "scans don't all come out the same size: %s" % sz

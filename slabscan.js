@@ -133,7 +133,12 @@ export function findSlabByCard(src, guide) {
   if (!card) return null;
   const Hn = homography([[0, 0], [1, 0], [1, 1], [0, 1]], card); if (!Hn) return null;
   const sq = [[-SLAB.side, -SLAB.top], [1 + SLAB.side, -SLAB.top], [1 + SLAB.side, 1 + SLAB.bottom], [-SLAB.side, 1 + SLAB.bottom]].map(([x, y]) => applyH(Hn, x, y));
-  findSlabByCard.card = card; return sq;
+  findSlabByCard.card = card; findSlabByCard.lastSrc = src;
+  // where the slab's own plastic edges CAN be seen near that, use them (exact for every grader); otherwise the worked-out shape
+  const xs = sq.map((p) => p[0]), ys = sq.map((p) => p[1]), bx = { x: Math.min(...xs), y: Math.min(...ys), w: Math.max(...xs) - Math.min(...xs), h: Math.max(...ys) - Math.min(...ys) };
+  const real = findQuad(src, bx, { maxSide: 480 });
+  if (real && real.every((p, i) => dist(p, sq[i]) < bx.h * 0.06)) return real;
+  return sq;
 }
 // how the slab is turned: + when its right edge is nearer (looks longer) / its bottom is nearer
 export function tiltOf(q) {
@@ -442,7 +447,7 @@ const CSS = `
 // while you move the slab any way you like, keeps the looks that show parts of the slab without glare, and the ring fills as more of
 // the slab has been seen clean. Done when the whole slab has been seen without glare.
 const STEPS = [
-  { k: "c", say: "Fill the white box with your slab", sub: "Label at the top · hold it flat and still" },
+  { k: "c", say: "Show your slab in the box", sub: "Label at the top · hold it still" },
   { k: "m", say: "Now tilt it slowly, any way you like", sub: "Watch the ring fill up · keep it in the box" },
 ];
 // opts: { side: "front" | "back", save(blob), onUse(blob) , allowBack }. Resolves with { front, back } blobs (either may be null) or null.
@@ -453,7 +458,7 @@ export function openSlabScanner(opts = {}) {
     // 17 Dec 2026 18:45 (owner): "a red background, in the middle a circle" where the camera shows, and you point left, right, up and down
     root.innerHTML = `<div class="cam"><video playsinline muted autoplay></video><div class="guide"></div><svg class="qv"><polygon class="q"/></svg></div><svg class="ring"></svg>
       <div class="top"><b class="ttl">Scan the front</b><button class="x" type="button">Cancel</button></div><div class="say"></div><div class="steps"></div>
-      <button class="tapgo" type="button" hidden>My slab fills the box · Start</button><div class="intro"><h3>Make a scan of your slab</h3><ol><li><b>1</b>Take it out of any case</li><li><b>2</b>Hold it so it fills the white box, label at the top</li><li><b>3</b>Tilt it slowly, any way you like, until the ring is full</li><li><b>4</b>Flip it over and do the back</li></ol><button class="go" type="button">Start</button></div><div class="arw" data-d="l">←</div><div class="arw" data-d="r">→</div><div class="arw" data-d="u">↑</div><div class="arw" data-d="d">↓</div>`;
+      <button class="tapgo" type="button" hidden>My slab fills the box · Start</button><div class="intro"><h3>Make a scan of your slab</h3><ol><li><b>1</b>Take it out of any case</li><li><b>2</b>Show it in the white box, label at the top</li><li><b>3</b>Tilt it slowly, any way you like, until the ring is full</li><li><b>4</b>Flip it over and do the back</li></ol><button class="go" type="button">Start</button></div><div class="arw" data-d="l">←</div><div class="arw" data-d="r">→</div><div class="arw" data-d="u">↑</div><div class="arw" data-d="d">↓</div>`;
     document.body.appendChild(root);
     const video = root.querySelector("video"), cam = root.querySelector(".cam"), guideEl = root.querySelector(".guide"), ring = root.querySelector("svg.ring"), say = root.querySelector(".say"), ttl = root.querySelector(".ttl"), dots = root.querySelector(".steps"), quadEl = root.querySelector(".qv polygon"), qv = root.querySelector(".qv"), tapBtn = root.querySelector(".tapgo"), intro = root.querySelector(".intro");
     const shade = { classList: { toggle: (k, on) => cam.classList.toggle(k, on) } };
@@ -499,7 +504,7 @@ export function openSlabScanner(opts = {}) {
       return n ? s / n : 0;
     }
     const TH = { lr: 0.03, ud: 0.04 }, segOf = (ax, sign) => (ax === "lr" ? (sign < 0 ? "l" : "r") : sign < 0 ? "u" : "d");
-    let firstSign = {}, seen = 0;
+    let firstSign = {}, seen = 0, sawFlip = false, flipGap = 0, diffRun = 0;
     // 17 Dec 2026 19:53 (owner's first real try, a slab in a purple case held in the hand, came out as a ghosted mess: "if you don't get the
     // info you want, don't let it go to the next"): no timers and no guessing. A step only moves on when the slab's edges are found and
     // held steady over several looks (the green outline on screen shows what it sees), the label is sharp, and the angle is reached.
@@ -548,7 +553,7 @@ export function openSlabScanner(opts = {}) {
       trk.P = keepP; trk.Q = keepQ;
       return cur.map(([u, v]) => [u * trk.k, v * trk.k]);
     }
-    const nearGuide = (q, g) => { const gc = [[g.x, g.y], [g.x + g.w, g.y], [g.x + g.w, g.y + g.h], [g.x, g.y + g.h]]; return Math.max(...q.map((p, i) => dist(p, gc[i]))) / g.h < 0.24; };
+    const nearGuide = (q, g, lim = 0.24) => { const gc = [[g.x, g.y], [g.x + g.w, g.y], [g.x + g.w, g.y + g.h], [g.x, g.y + g.h]]; return Math.max(...q.map((p, i) => dist(p, gc[i]))) / g.h < lim; };
     // ---- building up the slab: a grid over the slab; a cell counts once it has been seen without glare ----
     const GW = 12, GH = 19; let chk = 0, coverage = 0, cellMin = null, pool = [], refSh = 0, lastGain = 0, tooFar = 0, seenWay = { l: 0, r: 0, u: 0, d: 0 };
     function cellsOf(G, q) {   // mean brightness and blown-out share per grid cell, from the small grey picture
@@ -590,13 +595,15 @@ export function openSlabScanner(opts = {}) {
       if (video.readyState < 2 || !video.videoWidth) { timer = setTimeout(tick, 120); return; }
       const now = performance.now(), c = grab(), gv = guideInVideo(), s = STEPS[step];
       if (s.k === "c") {
-        let q = findSlabByCard(c, gv); if (q && !nearGuide(q, gv)) q = null; if (!q) { q = findQuad(c, gv); if (q && !nearGuide(q, gv)) q = null; } lastC = c;
+        // 17 Dec 23:39 (owner: "still frustrating to use"): the first look goes by the CARD only (a wrong outline from the slab's faint
+        // plastic edge read as 'tilted' and never let go), and a slab a bit off the box is fine
+        let q = findSlabByCard(c, gv); if (q && !nearGuide(q, gv, 0.35)) q = null; lastC = c;
         steady = q && moved(q, lastQ) < 0.035 ? steady + 1 : 0; lastQ = q; outline(q); shade.classList.toggle("ok", !!q && steady >= 1);
-        if (!q) { if (now - seen > 2500) hint("Fill the white box with your slab", "Out of any case · move closer or further until it fits"); tapBtn.hidden = now - startT < 3500; timer = setTimeout(tick, 110); return; }
+        if (!q) { if (now - seen > 2500) hint("Fill the white box with your slab", "Out of any case · move closer or further until it fits"); tapBtn.hidden = now - startT < 2500; timer = setTimeout(tick, 110); return; }
         seen = now; if (hinted) { hinted = false; paint(); }
         const t = tiltOf(q), sh = sharpOf(c, q);
         if (side === "back" && frontSig && sameSide(frontSig, sigOf(c, q), c, q)) { okRun = 0; hint("Flip it over to the back", "We still see the front"); timer = setTimeout(tick, 110); return; }
-        const flat = Math.abs(t.lr) < 0.05 && Math.abs(t.ud) < 0.06;
+        const flat = Math.abs(t.lr) < 0.07 && Math.abs(t.ud) < 0.08;
         if (flat && sh > 4 && steady >= 1) okRun++; else okRun = 0;
         if (flat && steady >= 1 && (!best.c || sh > best.c.sh)) best.c = { src: c, q, sh };
         if (!flat && steady >= 3) hint("Hold it flat to the camera", "Face it straight on");
@@ -675,10 +682,11 @@ export function openSlabScanner(opts = {}) {
       if (side === "front" && opts.allowBack && !out.back) { frontSig = sigOf(frames[0].src, frames[0].q); frontFlat = refFlat; flip(); return; }
       showResult();
     }
-    async function flip() {   // "Now flip it over": a short pause on the red screen, then the back, same steps
-      side = "back"; const f = document.createElement("div"); f.className = "busy flip"; f.innerHTML = "Front done ✓<small style='font-size:15px;font-weight:600;opacity:.9'>Now flip it over to the back</small>"; root.appendChild(f);
-      if (navigator.vibrate) try { navigator.vibrate([20, 60, 20]); } catch (e) {}
-      await new Promise((r) => setTimeout(r, 1800)); f.remove(); restart(true);
+    async function flip() {   // "Now flip it over": one tap when the back is facing the camera (no guessing whether it has been turned)
+      side = "back"; const f = document.createElement("div"); f.className = "busy flip";
+      f.innerHTML = "Front done ✓<small style='font-size:15px;font-weight:600;opacity:.9;margin-top:4px'>Turn the slab over, then tap</small><button type='button' class='go' style='margin-top:18px;background:#fff;color:#e80012;font-size:17px;padding:14px 30px'>The back is showing · Scan it</button>";
+      root.appendChild(f); if (navigator.vibrate) try { navigator.vibrate([20, 60, 20]); } catch (e) {}
+      await new Promise((r) => (f.querySelector(".go").onclick = r)); f.remove(); restart(true); sawFlip = true;
     }
     function showResult() {
       const sides = ["front", "back"].filter((k) => out[k]), urls = {}; sides.forEach((k) => (urls[k] = URL.createObjectURL(out[k])));
@@ -697,7 +705,7 @@ export function openSlabScanner(opts = {}) {
       };
     }
     async function restart(keepCam) {
-      refFlat = null; alive = true; frames = []; got = {}; best = {}; firstSign = {}; step = 0; okRun = 0; lastQ = null; steady = 0; hinted = false; trk = null; pool = []; cellMin = null; coverage = 0; ttl.textContent = side === "back" ? "Scan the back" : "Scan the front"; xb.textContent = side === "back" && out.front ? "Skip the back" : "Cancel";
+      refFlat = null; sawFlip = false; flipGap = 0; diffRun = 0; alive = true; frames = []; got = {}; best = {}; firstSign = {}; step = 0; okRun = 0; lastQ = null; steady = 0; hinted = false; trk = null; pool = []; cellMin = null; coverage = 0; ttl.textContent = side === "back" ? "Scan the back" : "Scan the front"; xb.textContent = side === "back" && out.front ? "Skip the back" : "Cancel";
       paint(); if (!(keepCam && stream)) await startCam(); stepT = startT = seen = performance.now(); tick();
     }
     async function startCam() {
