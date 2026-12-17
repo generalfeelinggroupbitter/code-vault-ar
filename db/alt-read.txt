@@ -7745,3 +7745,5 @@ mareep-platinum-reverse-holo-82 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (
 cherrim-japanese-melee-scramble-2 | ONEREAD-DONE | 2026-12-17 | replaced 9 sales (last 12 months + Alt's span per grade) with 42 from Alt; pop 12 grades
 spiritomb-c-platinum-supreme-victors-reverse-holo-84 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 7 from Alt; pop 12 grades
 spiky-eared-pichu-japanese-movie-commemoration-random-pack-10 | ONEREAD-DONE | 2026-12-17 | replaced 34 sales (last 12 months + Alt's span per grade) with 99 from Alt; pop 37 grades
+rattata-japanese-melee-scramble-15 | ONEREAD-DONE | 2026-12-17 | replaced 7 sales (last 12 months + Alt's span per grade) with 44 from Alt; pop 19 grades
+salamence-lv-x-japanese-advent-of-arceus-1st-edition-holo-72 | ONEREAD-DONE | 2026-12-17 | replaced 18 sales (last 12 months + Alt's span per grade) with 71 from Alt; pop 26 grades

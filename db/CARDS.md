@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 337519 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 337609 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -58688,12 +58688,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 7 sales, newest 2026-12-13 at $408
 
 ## 2009 Pokémon Advent of Arceus Japanese 1st Edition Holo Salamence Lv X #72
-`salamence-lv-x-japanese-advent-of-arceus-1st-edition-holo-72` · checked 2026-12-16 · -
+`salamence-lv-x-japanese-advent-of-arceus-1st-edition-holo-72` · checked 2026-12-17 · https://alt.xyz/itm/b1c53d5c-b0d0-4bf7-b794-3f5d134acaf9/sold
 
-- **PSA 10**: 9 sales, newest 2026-12-10 at $735
-- **PSA 9**: 7 sales, newest 2026-12-11 at $300
-- **CGC 10**: 1 sale, newest 2026-12-06 at $203
+- **PSA 10**: 14 sales, newest 2026-12-10 at $735
+- **PSA 9**: 15 sales, newest 2026-12-11 at $300
+- **PSA 8**: 13 sales, newest 2026-12-02 at $140
+- **PSA 7**: 6 sales, newest 2026-10-17 at $145
+- **PSA 6**: 2 sales, newest 2026-10-27 at $51
+- **CGC 10**: 9 sales, newest 2026-12-06 at $203
+- **CGC 9.5**: 4 sales, newest 2026-08-02 at $94
 - **BGS 10**: 1 sale, newest 2026-11-18 at $1,580
+- **BGS 9.5**: 1 sale, newest 2024-11-01 at $57
+- **CGC 7.5**: 1 sale, newest 2026-11-01 at $82
+- **CGC Authentic**: 1 sale, newest 2026-06-28 at $8
+- **CGC Pristine 10**: 4 sales, newest 2026-09-13 at $700
 
 ## 2009 Pokémon Advent of Arceus Japanese 1st Edition Holo Tangrowth Lv X #4
 `tangrowth-lv-x-japanese-advent-of-arceus-1st-edition-holo-4` · checked 2026-12-16 · -
@@ -60678,10 +60686,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-02-11 at $1,199
 
 ## 2009 Pokémon Melee! Scramble Japanese Rattata #015
-`rattata-japanese-melee-scramble-15` · checked 2026-12-16 · -
+`rattata-japanese-melee-scramble-15` · checked 2026-12-17 · https://alt.xyz/itm/1815734c-1280-4eb6-929e-05b1497a2492/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-10 at $870
-- **PSA 9**: 3 sales, newest 2026-11-05 at $350
+- **PSA 10**: 14 sales, newest 2026-12-10 at $870
+- **PSA 9**: 16 sales, newest 2026-11-15 at $118
+- **PSA 8**: 2 sales, newest 2026-08-14 at $160
+- **PSA 4**: 2 sales, newest 2025-01-27 at $30
+- **PSA 1**: 1 sale, newest 2026-06-18 at $116
+- **CGC 9**: 2 sales, newest 2026-08-25 at $140
+- **CGC 8.5**: 1 sale, newest 2026-12-06 at $74
+- **CGC 8**: 1 sale, newest 2026-12-09 at $95
+- **CGC 4**: 1 sale, newest 2026-11-13 at $64
+- **CGC 6.5**: 1 sale, newest 2026-11-08 at $54
+- **CGC Pristine 10**: 3 sales, newest 2026-10-15 at $1,200
 
 ## 2009 Pokémon Mewtwo Lv.X Collection Pack Japanese Dialga #010
 `dialga-japanese-mewtwo-lv-collection-pack-10` · checked 2026-12-16 · -
