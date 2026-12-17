@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 337630 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 337680 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -59259,10 +59259,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 16 sales, newest 2026-12-15 at $233
 
 ## 2009 Pokémon Deck Lightning and Psychic Japanese Holo 1st Edition Arceus Lv X #011
-`arceus-lv-x-japanese-deck-lightning-psychic-1st-edition-holo-11` · checked 2026-12-16 · -
+`arceus-lv-x-japanese-deck-lightning-psychic-1st-edition-holo-11` · checked 2026-12-17 · https://alt.xyz/itm/4ab9752c-374f-4c5d-bafb-7c86bcd86df6/sold
 
-- **PSA 10**: 11 sales, newest 2026-12-15 at $1,297
-- **PSA 9**: 8 sales, newest 2026-12-07 at $275
+- **PSA 10**: 16 sales, newest 2026-11-11 at $1,308
+- **PSA 9**: 14 sales, newest 2026-12-07 at $275
+- **PSA 8**: 10 sales, newest 2026-11-22 at $76
+- **PSA 7**: 4 sales, newest 2026-03-18 at $35
+- **PSA 6**: 4 sales, newest 2025-12-15 at $37
+- **PSA 5**: 4 sales, newest 2025-01-10 at $15
+- **PSA 4**: 3 sales, newest 2026-09-12 at $60
+- **PSA 3**: 1 sale, newest 2025-11-11 at $67
+- **CGC 10**: 2 sales, newest 2026-05-03 at $330
+- **CGC 9**: 2 sales, newest 2024-12-03 at $13
+- **CGC 8.5**: 1 sale, newest 2024-08-24 at $10
+- **CGC 8**: 1 sale, newest 2026-10-08 at $125
+- **BGS 9**: 1 sale, newest 2026-09-22 at $109
+- **BGS 5.5**: 2 sales, newest 2025-09-07 at $12
+- **CGC 3.5**: 1 sale, newest 2025-02-25 at $13
+- **CGC 6.5**: 1 sale, newest 2026-09-08 at $45
+- **CGC Pristine 10**: 2 sales, newest 2026-03-22 at $300
 
 ## 2009 Pokémon Diamond & Pearl Black Star Promo #DP37 Dialga Lv.X Holo
 `dialga-lv-x-diamond-pearl-black-star-promo-dp37-holo` · checked 2026-12-10 · https://alt.xyz/itm/8be17dbb-31d1-4f49-8e35-1a667bc76dbf/sold
