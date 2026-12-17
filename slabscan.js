@@ -210,10 +210,12 @@ export function fuseFrames(list, W, H) {
   const f = 4, w = Math.ceil(W / f), h = Math.ceil(H / f), Ls = list.map(() => new Float32Array(w * h)), cnt = new Float32Array(w * h);
   for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) { const o = (y * W + x) * 4, j = ((y / f) | 0) * w + ((x / f) | 0); if (!list[0][o + 3]) continue; cnt[j]++; for (let i = 0; i < n; i++) { const p = list[i]; Ls[i][j] += p[o + 3] ? p[o] * 0.3 + p[o + 1] * 0.59 + p[o + 2] * 0.11 : 999; } }
   for (let i = 0; i < n; i++) for (let j = 0; j < w * h; j++) Ls[i][j] = cnt[j] ? Ls[i][j] / cnt[j] : 999;
-  const refIdx = n >= 4 ? 1 : 0, Wt = list.map(() => new Float32Array(w * h)), tmp = new Float32Array(n);
+  // 17 Dec 21:15 (owner: "I still see my fingers and like shadow"): the reference is a lower-middle look (~35%), so a finger's shadow
+  // seen in one or two looks is left out just like glare is
+  const refIdx = Math.min(n - 1, Math.round(0.35 * (n - 1))), Wt = list.map(() => new Float32Array(w * h)), tmp = new Float32Array(n);
   for (let j = 0; j < w * h; j++) {
     for (let i = 0; i < n; i++) tmp[i] = Ls[i][j]; const srt = Array.from(tmp).sort((p, q) => p - q), ref = srt[Math.min(refIdx, n - 1)];
-    for (let i = 0; i < n; i++) { const e = Math.max(0, Ls[i][j] - ref - 6), dk = Math.max(0, ref - Ls[i][j] - 30); Wt[i][j] = Ls[i][j] > 900 ? 0 : 1 / (1 + (e / 9) ** 2) / (1 + (dk / 20) ** 2); }
+    for (let i = 0; i < n; i++) { const e = Math.max(0, Ls[i][j] - ref - 6), dk = Math.max(0, ref - Ls[i][j] - 10); Wt[i][j] = Ls[i][j] > 900 ? 0 : 1 / (1 + (e / 9) ** 2) / (1 + (dk / 10) ** 2); }
   }
   const blur = (a) => { const t = new Float32Array(w * h), o = new Float32Array(w * h), R = 2;
     for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) { let s = 0, c = 0; for (let k = -R; k <= R; k++) { const xx = x + k; if (xx >= 0 && xx < w) { s += a[y * w + xx]; c++; } } t[y * w + x] = s / c; }
@@ -319,23 +321,31 @@ export function polishSlab(src, M, info) {
   const cx = card.reduce((t, p) => t + p[0], 0) / 4, cy = card.reduce((t, p) => t + p[1], 0) / 4, w2 = cwd / 2, h2 = cwd / 0.716 / 2;
   const rect = [[cx - w2, cy - h2], [cx + w2, cy - h2], [cx + w2, cy + h2], [cx - w2, cy + h2]];
   const Hc = homography(rect, card); if (!Hc) return null;
-  for (let i = 0; i < 4; i++) if (dist(rect[i], card[i]) > sw0 * 0.06) { if (info) info.polish = "too big a change"; return null; }   // a big change means the card was misread
-  const fixed = warpH(src, Hc, sw0, sh0);
-  const ox = Math.round(sw0 * M / (1 + 2 * M)), oy = Math.round(sh0 * M / (1 + 2 * M)), W = sw0 - 2 * ox, H = sh0 - 2 * oy;
-  const out = document.createElement("canvas"); out.width = W; out.height = H; const g = out.getContext("2d");
+  const big = rect.some((r, i) => dist(r, card[i]) > sw0 * 0.1);   // a very big change means the card may be misread: don't straighten, only darken around it
+  const fixed = big ? src.getContext("2d").getImageData(0, 0, sw0, sh0).data : warpH(src, Hc, sw0, sh0);
+  const cardOut = big ? card : rect;
+  // 17 Dec 21:15 (owner: "some parts are cropped off"): the crop takes a little more than the slab's found edges (more at the top, where
+  // the grader's name sits), and everything beside and below the card, and above the slab's top edge, goes dark like a scanner's black lid
+  const ox0 = Math.round(sw0 * M / (1 + 2 * M)), oy0 = Math.round(sh0 * M / (1 + 2 * M)), Wi = sw0 - 2 * ox0, Hi = sh0 - 2 * oy0;
+  const eS = Math.round(Wi * 0.035), eT = Math.round(Hi * 0.07), eB = Math.round(Hi * 0.03), ox = ox0 - eS, oy = oy0 - eT, W = Wi + 2 * eS, H = Hi + eT + eB;
+  const out = document.createElement("canvas"); out.width = W; out.height = H; const g = out.getContext("2d"); g.fillStyle = "#151515"; g.fillRect(0, 0, W, H);
   const tmp = document.createElement("canvas"); tmp.width = sw0; tmp.height = sh0; tmp.getContext("2d").putImageData(new ImageData(fixed, sw0, sh0), 0, 0);
   g.drawImage(tmp, -ox, -oy);
-  // what shows through the clear plastic beside and below the card (a hand, the table) goes dark grey, like a grader's scan on black
-  const d = g.getImageData(0, 0, W, H), p = d.data, c0 = cx - w2 - ox, c1 = cx + w2 - ox, r0 = cy - h2 - oy, r1 = cy + h2 - oy;
-  const lab = labelBox(p, W, H, r0, c0, c1), rim = Math.round(W * 0.014), pad = Math.round(W * 0.008);
+  const d = g.getImageData(0, 0, W, H), p = d.data, cq = cardOut.map(([x, y]) => [x - ox, y - oy]);
+  const c0 = Math.min(cq[0][0], cq[3][0]), c1 = Math.max(cq[1][0], cq[2][0]), r0 = Math.min(cq[0][1], cq[1][1]), r1 = Math.max(cq[2][1], cq[3][1]);
+  const Hin = homography(cq, [[0, 0], [1, 0], [1, 1], [0, 1]]), inCard = (x, y) => { const [u, v] = applyH(Hin, x, y); const e = 0.008; return u > -e && u < 1 + e && v > -e && v < 1 + e; };
+  const pad = Math.round(W * 0.008), cw = c1 - c0, xs0 = Math.max(0, Math.round(c0 - cw * 0.06)), xs1 = Math.min(W, Math.round(c1 + cw * 0.06));
+  // the label and the grader's name sit in a band above the card about half the card's height tall on every grader's slab; above it is
+  // the table or a hand
+  const topY = Math.max(0, Math.round(r0 - (r1 - r0) * 0.45));
+  const dark = (o) => { const v = 16 + (p[o] * 0.3 + p[o + 1] * 0.59 + p[o + 2] * 0.11) * 0.22; p[o] = p[o + 1] = p[o + 2] = v; };
   for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) {
-    if (x > c0 - pad && x < c1 + pad && y > r0 - pad && y < r1 + pad) continue;   // the card
-    if (lab ? x > lab[0] && x < lab[2] && y > lab[1] && y < lab[3] : y < r0 - pad) continue;   // the label (or, if it can't be found, everything above the card)
-    const edge = x < rim || y < rim || x >= W - rim || y >= H - rim;   // the slab's own edge stays a little lighter, like on a grader's scan
-    const o = (y * W + x) * 4, L = p[o] * 0.3 + p[o + 1] * 0.59 + p[o + 2] * 0.11, v = edge ? 30 + L * 0.45 : 16 + L * 0.25; p[o] = p[o + 1] = p[o + 2] = v;
+    if (y < r0 - pad) { if (x >= xs0 && x < xs1 && y >= topY - 2) continue; }   // the label and the grader's name above the card stay as they are
+    else if (x > c0 - pad && x < c1 + pad && y < r1 + pad && inCard(x, y)) continue;   // the card
+    dark((y * W + x) * 4);
   }
   g.putImageData(d, 0, 0);
-  if (info) { info.polish = "ok"; info.card = card; }
+  if (info) { info.polish = big ? "darkened only" : "ok"; info.card = card; }
   return out;
 }
 // the label: the band above the card where the rows are mostly bright or busy (printing); returns [x0, y0, x1, y1] or null

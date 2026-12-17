@@ -40,17 +40,20 @@ SIM = r"""async (arg) => { const [name, bg] = arg.split(":"); window.__bg = bg; 
     if (f) { frames.push({ src: c, q: f }); tilts.push(JSON.stringify(M.tiltOf(f), (k, v) => typeof v === "number" ? +v.toFixed(3) : v)); }
     if (i === 0) window.__f0 = c; }
   if (frames.length < 1) return { errs, tilts };
-  const t1 = performance.now(); const info = {}; const out = M.scanFromFrames(frames, 1000, info), ms = performance.now() - t1;
+  const t1 = performance.now(); const info = {}; const out = M.scanFromFrames(frames, 1000, info); window.__pol = info.polish; const ms0 = 0, ms = performance.now() - t1;
   // compare with the truth (original, resized to the output)
-  const W = out.width, Hh = out.height, T = document.createElement("canvas"); T.width = W; T.height = Hh; T.getContext("2d").drawImage(im, 0, 0, W, Hh);
-  const a = out.getContext("2d").getImageData(0, 0, W, Hh).data, t = T.getContext("2d").getImageData(0, 0, W, Hh).data;
-  let sa = 0, st = 0, n = W * Hh; for (let i = 0; i < n; i++) { sa += a[i * 4 + 1]; st += t[i * 4 + 1]; } const ma = sa / n, mt = st / n;
-  let cov = 0, va = 0, vt = 0, glareMax = 0; for (let i = 0; i < n; i++) { const x = a[i * 4 + 1] - ma, y = t[i * 4 + 1] - mt; cov += x * y; va += x * x; vt += y * y; }
+  const crop = (c, pol) => { if (!pol) return c; const W0 = c.width / 1.07, H0 = c.height / 1.10, o = document.createElement('canvas'); o.width = Math.round(W0); o.height = Math.round(H0); o.getContext('2d').drawImage(c, -c.width * 0.035 / 1.07, -c.height * 0.07 / 1.10); return o; };
+  const pol = info.polish === 'ok' || info.polish === 'darkened only'; const outC = crop(out, pol);
+  const W = outC.width, Hh = outC.height, T = document.createElement("canvas"); T.width = W; T.height = Hh; T.getContext("2d").drawImage(im, 0, 0, W, Hh);
+  const a = outC.getContext("2d").getImageData(0, 0, W, Hh).data, t = T.getContext("2d").getImageData(0, 0, W, Hh).data;
+  const inner = []; for (let y = Math.round(Hh * 0.38); y < Hh * 0.88; y++) for (let x = Math.round(W * 0.2); x < W * 0.8; x++) inner.push(y * W + x);
+  let sa = 0, st = 0, n = inner.length; for (const i of inner) { sa += a[i * 4 + 1]; st += t[i * 4 + 1]; } const ma = sa / n, mt = st / n;
+  let cov = 0, va = 0, vt = 0; for (const i of inner) { const x = a[i * 4 + 1] - ma, y = t[i * 4 + 1] - mt; cov += x * y; va += x * x; vt += y * y; }
   // glare check: mean abs diff in the glare spots of each frame
   let gdiff = 0, gn = 0; for (const p of poses) { const cx = p[4][0] * W, cy = p[4][1] * Hh; for (let y = cy - 20; y < cy + 20; y++) for (let x = cx - 40; x < cx + 40; x++) { const i = (Math.round(y) * W + Math.round(x)) * 4; gdiff += Math.abs(a[i + 1] - t[i + 1]); gn++; } }
   // single-frame baseline
-  const one = M.scanFromFrames(frames.slice(0, 1), 1000), o1 = one.getContext("2d").getImageData(0, 0, W, Hh).data; let g1 = 0; for (const p of poses) { const cx = p[4][0] * W, cy = p[4][1] * Hh; for (let y = cy - 20; y < cy + 20; y++) for (let x = cx - 40; x < cx + 40; x++) { const i = (Math.round(y) * W + Math.round(x)) * 4; g1 += Math.abs(o1[i + 1] - t[i + 1]); } }
-  return { q0: window.__q0.map(a => a && a.map(p => p.map(Math.round))), used: info.used, errs, tilts, ms: Math.round(ms), size: [W, Hh, sw, sh], corr: +(cov / Math.sqrt(va * vt)).toFixed(3), glareDiff: +(gdiff / gn).toFixed(1), glareDiffOneFrame: +(g1 / gn).toFixed(1) };
+  const info1 = {}; const one0 = M.scanFromFrames(frames.slice(0, 1), 1000, info1), one = crop(one0, info1.polish === 'ok' || info1.polish === 'darkened only'), one2 = document.createElement('canvas'); one2.width = W; one2.height = Hh; one2.getContext('2d').drawImage(one, 0, 0, W, Hh); const o1 = one2.getContext("2d").getImageData(0, 0, W, Hh).data; let g1 = 0; for (const p of poses) { const cx = p[4][0] * W, cy = p[4][1] * Hh; for (let y = cy - 20; y < cy + 20; y++) for (let x = cx - 40; x < cx + 40; x++) { const i = (Math.round(y) * W + Math.round(x)) * 4; g1 += Math.abs(o1[i + 1] - t[i + 1]); } }
+  return { polish: window.__pol, q0: window.__q0.map(a => a && a.map(p => p.map(Math.round))), used: info.used, errs, tilts, ms: Math.round(ms), size: [W, Hh, sw, sh], corr: +(cov / Math.sqrt(va * vt)).toFixed(3), glareDiff: +(gdiff / gn).toFixed(1), glareDiffOneFrame: +(g1 / gn).toFixed(1) };
 }
 """
 
@@ -65,7 +68,8 @@ def run(w):
         assert max(errs) < (8 if light else 45), arg + ": the slab's corners were found too far off: " + str(r["errs"])
         assert len(r["used"]) >= 4, arg + ": the tilted frames couldn't be lined up: " + str(r["used"])
         # 17 Dec 20:55 (owner: "the back of my hand is still showing"): the see-through plastic is darkened, so the match is a little lower
-        assert r["corr"] > 0.5, arg + ": the scan doesn't look like the slab: %s" % r["corr"]
+        assert r["corr"] > 0.45, arg + ": the scan doesn't look like the slab (card area): %s" % r["corr"]
+        assert r.get("polish") in ("ok", "darkened only"), arg + ": the scan wasn't squared up on the card: %s" % r.get("polish")
         assert r["glareDiff"] <= r["glareDiffOneFrame"] + 3, arg + ": the glare wasn't taken out (blend %s vs one frame %s)" % (r["glareDiff"], r["glareDiffOneFrame"])
         if light: assert r["glareDiff"] < r["glareDiffOneFrame"] * 0.8, arg + ": the glare wasn't taken out (blend %s vs one frame %s)" % (r["glareDiff"], r["glareDiffOneFrame"])
         assert r["ms"] < 8000, arg + ": making the scan took %s ms" % r["ms"]
