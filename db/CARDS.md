@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 340959 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 341039 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -58397,9 +58397,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-11-22 at $100
 
 ## 2009 Advent of Arceus - Pt4 Japanese Holo Zapdos G #33
-`zapdos-g-japanese-advent-of-arceus-holo-33` · checked 2026-12-16 · -
+`zapdos-g-japanese-advent-of-arceus-holo-33` · checked 2026-12-17 · https://alt.xyz/itm/8832c95b-8bd6-4c49-b15d-815187b03a42/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-18 at $324
+- **PSA 10**: 14 sales, newest 2026-10-18 at $324
+- **PSA 9**: 7 sales, newest 2026-11-04 at $120
+- **PSA 8**: 1 sale, newest 2026-11-01 at $117
+- **PSA 5**: 1 sale, newest 2023-09-20 at $18
+- **CGC 9**: 2 sales, newest 2026-03-27 at $24
 
 ## 2009 Arceus English Holo Salamence #8
 `salamence-arceus-holo-8` · checked 2026-12-16 · -
@@ -58739,9 +58743,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-12-10 at $3,840
 
 ## 2009 Pokémon Advent of Arceus Japanese 1st Edition Holo Salamence #71
-`salamence-japanese-advent-of-arceus-1st-edition-holo-71` · checked 2026-12-16 · -
+`salamence-japanese-advent-of-arceus-1st-edition-holo-71` · checked 2026-12-17 · https://alt.xyz/itm/12fff829-df6d-45cb-bee3-d8317c5a0aa4/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-13 at $408
+- **PSA 10**: 16 sales, newest 2026-12-11 at $449
+- **PSA 9**: 16 sales, newest 2026-11-22 at $78
+- **PSA 8**: 9 sales, newest 2026-11-24 at $50
+- **PSA 7**: 1 sale, newest 2026-01-26 at $20
+- **PSA 6**: 4 sales, newest 2026-03-24 at $19
+- **CGC 10**: 5 sales, newest 2026-11-08 at $101
+- **CGC 9.5**: 2 sales, newest 2026-07-25 at $30
+- **CGC 9**: 4 sales, newest 2026-08-23 at $60
+- **CGC 8.5**: 1 sale, newest 2026-11-15 at $28
+- **CGC 8**: 2 sales, newest 2026-08-16 at $26
+- **CGC 4.5**: 2 sales, newest 2026-09-14 at $13
+- **CGC Pristine 10**: 2 sales, newest 2026-09-20 at $417
 
 ## 2009 Pokémon Advent of Arceus Japanese 1st Edition Holo Salamence Lv X #72
 `salamence-lv-x-japanese-advent-of-arceus-1st-edition-holo-72` · checked 2026-12-17 · https://alt.xyz/itm/b1c53d5c-b0d0-4bf7-b794-3f5d134acaf9/sold
