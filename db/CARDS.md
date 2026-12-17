@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 339973 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 340097 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -60574,10 +60574,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1.5**: 1 sale, newest 2026-08-08 at $200
 
 ## 2009 Pokémon Legend Promo Japanese Reviving Legends Prize Holo Houndour #050LP
-`houndour-japanese-legend-promo-holo-50` · checked 2026-12-16 · -
+`houndour-japanese-legend-promo-holo-50` · checked 2026-12-17 · https://alt.xyz/itm/d9628043-da2c-4ec9-8d79-1b1ed6add66d/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-07 at $513
-- **PSA 9**: 2 sales, newest 2026-11-08 at $324
+- **PSA 10**: 14 sales, newest 2026-12-07 at $513
+- **PSA 9**: 16 sales, newest 2026-11-08 at $324
+- **PSA 8**: 10 sales, newest 2026-06-21 at $86
+- **PSA 6**: 1 sale, newest 2023-11-19 at $21
+- **PSA 5**: 1 sale, newest 2022-09-25 at $22
+- **CGC 9**: 1 sale, newest 2026-09-27 at $144
+- **CGC 8**: 2 sales, newest 2024-12-15 at $16
+- **CGC 7**: 1 sale, newest 2025-12-14 at $20
+- **PSA 8.5**: 1 sale, newest 2021-05-29 at $58
 
 ## 2009 Pokémon Legend Promo Japanese Shiny Pokemon Present Campaign Suicune #063
 `suicune-japanese-legend-promo-63` · checked 2026-12-17 · https://alt.xyz/itm/8b228ecc-23b6-4bd6-8b1c-6e78d14ca070/sold
@@ -60921,11 +60928,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-07-28 at $450
 
 ## 2009 Pokémon Movie Commemoration Random Pack Japanese Holo Arceus #20
-`arceus-japanese-movie-commemoration-random-pack-holo-20` · checked 2026-12-16 · -
+`arceus-japanese-movie-commemoration-random-pack-holo-20` · checked 2026-12-17 · https://alt.xyz/itm/7e181e7b-bbf7-475a-8bec-49fa67a5d530/sold
 
-- **PSA 10**: 15 sales, newest 2026-12-12 at $505
-- **CGC 9**: 1 sale, newest 2026-11-04 at $225
-- **BGS 10**: 1 sale, newest 2026-10-01 at $937
+- **PSA 10**: 16 sales, newest 2026-12-12 at $505
+- **PSA 9**: 15 sales, newest 2026-12-10 at $103
+- **PSA 8**: 16 sales, newest 2026-12-03 at $93
+- **PSA 7**: 4 sales, newest 2024-02-11 at $24
+- **PSA 6**: 5 sales, newest 2026-11-25 at $46
+- **PSA 5**: 3 sales, newest 2025-11-24 at $35
+- **CGC 10**: 9 sales, newest 2026-06-30 at $300
+- **CGC 9.5**: 1 sale, newest 2024-12-18 at $40
+- **CGC 9**: 8 sales, newest 2026-11-04 at $225
+- **CGC 8.5**: 3 sales, newest 2026-11-03 at $136
+- **CGC 8**: 1 sale, newest 2025-02-18 at $8
+- **CGC 7**: 1 sale, newest 2026-10-18 at $59
+- **BGS 10**: 5 sales, newest 2026-10-01 at $937
+- **BGS 9.5**: 3 sales, newest 2025-12-14 at $63
+- **BGS Black Label 10**: 2 sales, newest 2025-12-07 at $1,513
+- **CGC 4**: 1 sale, newest 2026-08-30 at $19
+- **CGC 5**: 1 sale, newest 2026-09-09 at $43
+- **CGC 5.5**: 1 sale, newest 2026-11-29 at $23
+- **CGC 6**: 1 sale, newest 2026-10-25 at $41
+- **CGC 6.5**: 1 sale, newest 2026-02-22 at $20
+- **CGC Pristine 10**: 4 sales, newest 2026-12-15 at $450
 
 ## 2009 Pokémon Movie Commemoration Random Pack Japanese Pikachu M #012
 `pikachu-m-japanese-movie-commemoration-random-pack-12` · checked 2026-12-17 · https://alt.xyz/itm/070b5505-d20f-4184-937c-23413005cb35/sold
