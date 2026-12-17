@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 339504 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 339578 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -59927,9 +59927,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-11-02 at $371
 
 ## 2009 Pokémon Japanese Dpt-P Promo Deck Case Arceus #40
-`arceus-japanese-dpt-p-promo-40` · checked 2026-12-16 · -
+`arceus-japanese-dpt-p-promo-40` · checked 2026-12-17 · https://alt.xyz/itm/56f7f2af-84dd-4880-ab2c-28a9da813512/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-03 at $898
+- **PSA 10**: 2 sales, newest 2026-11-03 at $1,009
+- **PSA 9**: 1 sale, newest 2026-12-15 at $131
 
 ## 2009 Pokémon Japanese Dpt-P Promo Pokemon Sunday Lucario #15
 `lucario-japanese-dpt-p-promo-15` · checked 2026-12-17 · https://alt.xyz/itm/9f7372a0-8d26-4b6b-a837-123510042e43/sold
@@ -62426,13 +62427,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 3 sales, newest 2025-08-02 at $50
 
 ## 2009 Pokémon Platinum Rising Rivals Holo Gallade 4 Lv X #106
-`gallade-4-lv-x-platinum-rising-rivals-holo-106` · checked 2026-12-16 · -
+`gallade-4-lv-x-platinum-rising-rivals-holo-106` · checked 2026-12-17 · https://alt.xyz/itm/74310077-19ec-4641-b5b8-0fae4986a130/sold
 
-- **PSA 9**: 1 sale, newest 2026-11-19 at $1,003
-- **PSA 8**: 3 sales, newest 2026-12-13 at $670
-- **PSA 7**: 3 sales, newest 2026-11-15 at $216
-- **CGC 8.5**: 2 sales, newest 2026-11-08 at $216
+- **PSA 10**: 6 sales, newest 2026-08-30 at $66,000
+- **PSA 9**: 16 sales, newest 2026-11-19 at $1,003
+- **PSA 8**: 12 sales, newest 2026-12-13 at $670
+- **PSA 7**: 16 sales, newest 2026-11-15 at $216
+- **PSA 6**: 8 sales, newest 2026-09-02 at $170
+- **PSA 5**: 3 sales, newest 2026-04-28 at $100
+- **PSA 4**: 3 sales, newest 2026-11-24 at $96
+- **PSA 3**: 1 sale, newest 2026-06-16 at $214
+- **PSA 1**: 1 sale, newest 2025-07-18 at $60
+- **CGC 8.5**: 7 sales, newest 2026-11-08 at $216
+- **CGC 8**: 1 sale, newest 2026-06-07 at $219
+- **CGC 7**: 2 sales, newest 2024-12-28 at $21
+- **BGS 9**: 2 sales, newest 2026-05-19 at $325
 - **BGS 8**: 1 sale, newest 2026-11-16 at $408
+- **CGC 5**: 1 sale, newest 2025-11-20 at $40
+- **CGC 6.5**: 1 sale, newest 2025-06-18 at $38
+- **CGC Authentic**: 1 sale, newest 2026-08-02 at $20
+- **SGC 9**: 1 sale, newest 2023-11-28 at $26
 
 ## 2009 Pokémon Platinum Rising Rivals Holo Hippowdon Lv X #107
 `hippowdon-lv-x-platinum-rising-rivals-holo-107` · checked 2026-12-17 · https://alt.xyz/itm/287b3098-e54b-44aa-b13f-578aabd63521/sold
