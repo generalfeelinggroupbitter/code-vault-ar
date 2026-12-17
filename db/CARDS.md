@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 341719 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 341813 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -60394,9 +60394,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2026-09-27 at $16
 
 ## 2009 Pokémon Japanese Promo Advent of Arceus Porygon Z #35
-`porygon-z-japanese-promo-35` · checked 2026-12-16 · -
+`porygon-z-japanese-promo-35` · checked 2026-12-17 · https://alt.xyz/itm/2580bf8b-4bea-44cc-8627-175415409ce2/sold
 
-- **PSA 10**: 7 sales, newest 2026-10-18 at $350
+- **PSA 10**: 16 sales, newest 2026-10-18 at $350
+- **PSA 9**: 15 sales, newest 2026-12-08 at $100
+- **PSA 8**: 2 sales, newest 2026-05-12 at $55
+- **PSA 7**: 3 sales, newest 2022-02-27 at $16
+- **CGC 10**: 10 sales, newest 2026-09-16 at $119
+- **CGC 9.5**: 2 sales, newest 2026-04-12 at $41
+- **CGC 9**: 7 sales, newest 2026-11-22 at $70
+- **CGC 8.5**: 4 sales, newest 2026-11-22 at $62
+- **CGC 8**: 3 sales, newest 2026-07-04 at $75
+- **CGC 7**: 2 sales, newest 2025-11-17 at $32
+- **CGC 5.5**: 1 sale, newest 2026-03-29 at $24
+- **CGC Pristine 10**: 2 sales, newest 2025-11-09 at $49
 
 ## 2009 Pokémon Japanese Promo Beat of the Frontier Commmemorative Rally Drifblim Fb #17
 `drifblim-fb-japanese-promo-17` · checked 2026-12-17 · https://alt.xyz/itm/ba237411-65f3-435c-9cab-2a874767f1b2/sold
@@ -64668,9 +64679,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-11-03 at $255
 
 ## 2009 Pokémon TCG Legend Soulsiver Collection Reverse Foil 1st Edition Japanese Magikarp #22
-`magikarp-japanese-legend-soulsiver-collection-1st-edition-reverse-holo-22` · checked 2026-12-16 · -
+`magikarp-japanese-legend-soulsiver-collection-1st-edition-reverse-holo-22` · checked 2026-12-17 · https://alt.xyz/itm/710f1fd1-2b62-46e6-8617-9eba0f247ed9/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-01 at $580
+- **PSA 10**: 16 sales, newest 2026-11-01 at $580
+- **PSA 9**: 16 sales, newest 2026-10-26 at $185
+- **PSA 8**: 4 sales, newest 2026-03-31 at $25
+- **PSA 1**: 1 sale, newest 2026-10-10 at $54
+- **CGC 4**: 1 sale, newest 2026-08-02 at $18
 
 ## 2009 Pokémon TCG Legend Soulsiver Collection Reverse Foil 1st Edition Japanese Meowth #53
 `meowth-japanese-legend-soulsiver-collection-1st-edition-reverse-holo-53` · checked 2026-12-17 · https://alt.xyz/itm/197b1000-d6b6-4de0-9468-5b6f0d3f627b/sold

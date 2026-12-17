@@ -7860,3 +7860,5 @@ salamence-arceus-holo-8 | ONEREAD-DONE | 2026-12-17 | replaced 9 sales (last 12 
 dragonite-fb-japanese-beat-of-frontier-1st-edition-73 | ONEREAD-DONE | 2026-12-17 | replaced 5 sales (last 12 months + Alt's span per grade) with 51 from Alt; pop 21 grades
 venusaur-japanese-beat-of-frontier-1st-edition-3 | ONEREAD-DONE | 2026-12-17 | replaced 9 sales (last 12 months + Alt's span per grade) with 79 from Alt; pop 27 grades
 meowth-japanese-legend-soulsiver-collection-1st-edition-reverse-holo-53 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 23 from Alt; pop 10 grades
+magikarp-japanese-legend-soulsiver-collection-1st-edition-reverse-holo-22 | ONEREAD-DONE | 2026-12-17 | replaced 4 sales (last 12 months + Alt's span per grade) with 38 from Alt; pop 17 grades
+porygon-z-japanese-promo-35 | ONEREAD-DONE | 2026-12-17 | replaced 7 sales (last 12 months + Alt's span per grade) with 67 from Alt; pop 14 grades
