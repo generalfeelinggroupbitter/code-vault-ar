@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 345312 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 345338 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -61359,9 +61359,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8.5**: 1 sale, newest 2026-09-27 at $871
 
 ## 2009 Pokémon Legend Soulsilver Collection Reverse Foil 1st Edition Japanese Ledian #011
-`ledian-japanese-legend-collection-1st-edition-reverse-holo-11` · checked 2026-12-16 · -
+`ledian-japanese-legend-collection-1st-edition-reverse-holo-11` · checked 2026-12-17 · https://alt.xyz/itm/258ffd17-7207-476c-ab42-e6f82dd43246/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-08 at $250
+- **PSA 10**: 6 sales, newest 2026-11-08 at $250
+- **PSA 9**: 2 sales, newest 2026-06-13 at $27
+- **PSA 8**: 2 sales, newest 2024-05-19 at $8
+- **CGC 9.5**: 2 sales, newest 2026-07-02 at $28
 
 ## 2009 Pokémon Legend Soulsilver Collection Reverse Foil 1st Edition Japanese Typhlosion #016
 `typhlosion-japanese-legend-collection-1st-edition-reverse-holo-16` · checked 2026-12-16 · -
@@ -63598,9 +63601,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2025-04-04 at $33
 
 ## 2009 Pokémon Platinum Rising Rivals Reverse Eevee #59
-`eevee-platinum-rising-rivals-reverse-holo-59` · checked 2026-12-16 · -
+`eevee-platinum-rising-rivals-reverse-holo-59` · checked 2026-12-17 · https://alt.xyz/itm/10ffbcfa-469e-4e4e-8f6a-09269ba1d30e/sold
 
-- **PSA 8**: 2 sales, newest 2026-11-27 at $214
+- **PSA 9**: 3 sales, newest 2024-11-10 at $99
+- **PSA 8**: 5 sales, newest 2026-11-27 at $214
+- **PSA 7**: 2 sales, newest 2026-10-11 at $100
+- **PSA 6**: 1 sale, newest 2026-11-28 at $36
+- **CGC 9.5**: 1 sale, newest 2026-11-19 at $173
+- **CGC 9**: 2 sales, newest 2026-04-16 at $60
+- **CGC 8.5**: 3 sales, newest 2026-10-08 at $79
+- **CGC Authentic**: 1 sale, newest 2025-04-27 at $11
 
 ## 2009 Pokémon Platinum Rising Rivals Reverse Foil Snorlax #33
 `snorlax-platinum-rising-rivals-reverse-holo-33` · checked 2026-12-17 · https://alt.xyz/itm/c6f84af0-6230-48c7-8dd3-791534192a16/sold

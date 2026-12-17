@@ -7959,3 +7959,5 @@ milotic-c-platinum-supreme-victors-promo-holo-35 | ONEREAD-DONE | 2026-12-17 | r
 heracross-m-japanese-movie-commemoration-random-pack-2 | ONEREAD-DONE | 2026-12-17 | replaced 4 sales (last 12 months + Alt's span per grade) with 56 from Alt; pop 16 grades
 froslass-japanese-advent-of-arceus-1st-edition-holo-28 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 49 from Alt; pop 21 grades
 articuno-japanese-beat-of-frontier-1st-edition-99 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 51 from Alt; pop 23 grades
+ledian-japanese-legend-collection-1st-edition-reverse-holo-11 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 12 from Alt; pop 10 grades
+eevee-platinum-rising-rivals-reverse-holo-59 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 18 from Alt; pop 20 grades
