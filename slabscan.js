@@ -281,9 +281,15 @@ export function finishScan(px, W, H, opts = {}) {
   }
   for (let i = 0; i < n; i++) { const o = i * 4; d[o] = d[o] * gr; d[o + 1] = d[o + 1] * gg; d[o + 2] = d[o + 2] * gb; }
   // tones: only a gentle lift when the photo is flat (dim room): at most half-way to full range, one curve for all colours
-  const hist = new Uint32Array(256); for (let i = 0; i < n; i++) { const o = i * 4; hist[Math.round(d[o] * 0.3 + d[o + 1] * 0.59 + d[o + 2] * 0.11)]++; }
-  let lo = 0, hi = 255, acc = 0; for (; lo < 255; lo++) { acc += hist[lo]; if (acc > n * 0.005) break; } acc = 0; for (; hi > 0; hi--) { acc += hist[hi]; if (acc > n * 0.005) break; }
-  if (hi - lo > 60 && hi - lo < 235) { const a = 250 / (hi - lo); for (let i = 0; i < n; i++) { const o = i * 4; for (let c = 0; c < 3; c++) { const v = d[o + c]; d[o + c] = v + (((v - lo) * a + 3) - v) * 0.5; } } }
+  const K = opts.keep, kn = K ? K.reduce((t, v) => t + v, 0) : n;
+  const hist = new Uint32Array(256); for (let i = 0; i < n; i++) { if (K && !K[i]) continue; const o = i * 4; hist[Math.round(clamp(d[o] * 0.3 + d[o + 1] * 0.59 + d[o + 2] * 0.11, 0, 255))]++; }
+  let lo = 0, hi = 255, acc = 0; for (; lo < 255; lo++) { acc += hist[lo]; if (acc > kn * 0.005) break; } acc = 0; for (; hi > 0; hi--) { acc += hist[hi]; if (acc > kn * 0.005) break; }
+  const mix = opts.punch ? 0.75 : 0.5;   // 18 Dec 00:16 (owner: "up the contrast of the slab"): the tones are stretched most of the way, not half
+  if (hi - lo > 60 && hi - lo < 245) { const a = 250 / (hi - lo); for (let i = 0; i < n; i++) { const o = i * 4; for (let c = 0; c < 3; c++) { const v = d[o + c]; d[o + c] = v + (((v - lo) * a + 3) - v) * mix; } } }
+  if (opts.punch) for (let i = 0; i < n; i++) {   // a gentle S-curve and a touch more colour, like a scanner's output
+    const o = i * 4, Lm = (d[o] * 0.3 + d[o + 1] * 0.59 + d[o + 2] * 0.11);
+    for (let c = 0; c < 3; c++) { let v = clamp(d[o + c], 0, 255) / 255; v = v < 0.5 ? 0.5 * Math.pow(2 * v, 1.12) : 1 - 0.5 * Math.pow(2 * (1 - v), 1.12); d[o + c] = Lm + (v * 255 - Lm) * 1.07; }
+  }
   // crisp: unsharp mask (box blur radius 2, 60%)
   const amt = opts.sharpen == null ? 0.45 : opts.sharpen;
   if (amt > 0) {
@@ -312,6 +318,8 @@ export function aspectOf(q) {
 // in finding each frame's edges never double the picture), then the frames are blended without glare.
 // every scan comes out this size, the card in the same place (from graders' slabs: sides 13% of the card's width, above the card 43% of
 // its height for the label, below it 9%)
+// 18 Dec 00:16 (owner: "the black is a bit too jarring, maybe grey"): the surround is a soft dark grey
+const FILL = [64, 66, 70];
 const SLAB = { side: 0.13, top: 0.43, bottom: 0.09 }, SCAN_W = 1000, SCAN_H = Math.round(1000 * (1 + SLAB.top + SLAB.bottom) / ((1 + 2 * SLAB.side) * 0.716));
 const expandQ = (q, m) => { const Hn = homography([[0, 0], [1, 0], [1, 1], [0, 1]], q); return Hn ? [[-m, -m], [1 + m, -m], [1 + m, 1 + m], [-m, 1 + m]].map(([x, y]) => applyH(Hn, x, y)) : q; };
 export function scanFromFrames(frames, outW = 1000, info) {
@@ -333,8 +341,25 @@ export function scanFromFrames(frames, outW = 1000, info) {
   const fused = onWhite(fuseFrames(list, W, H), W, H);
   let pol = polishSlab(fused, M, info);
   if (!pol) { const c = cropMargin(fused, M); pol = document.createElement("canvas"); pol.width = SCAN_W; pol.height = SCAN_H; pol.getContext("2d").drawImage(c, 0, 0, SCAN_W, SCAN_H); }   // same size either way
-  const px = pol.getContext("2d").getImageData(0, 0, pol.width, pol.height).data;
-  return onWhite(finishScan(px, pol.width, pol.height), pol.width, pol.height);
+  // 18 Dec 00:16 (owner: "it doesn't fill up the whole space"): cut in to what was kept (the label and the card), so the slab fills
+  // the picture, then bring it back to the standard size; the colour work and extra contrast go on the kept part only
+  if (pol.keep) pol = fillOut(pol);
+  const W2 = pol.width, H2 = pol.height, px = pol.getContext("2d").getImageData(0, 0, W2, H2).data, keep = pol.keep;
+  const f = finishScan(px, W2, H2, { keep, punch: true });
+  if (keep) for (let i = 0; i < W2 * H2; i++) if (!keep[i]) { f[i * 4] = FILL[0]; f[i * 4 + 1] = FILL[1]; f[i * 4 + 2] = FILL[2]; }
+  return onWhite(f, W2, H2);
+}
+function fillOut(c) {
+  const W = c.width, H = c.height, k = c.keep; let x0 = W, y0 = H, x1 = 0, y1 = 0;
+  for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) if (k[y * W + x]) { if (x < x0) x0 = x; if (x > x1) x1 = x; if (y < y0) y0 = y; if (y > y1) y1 = y; }
+  if (x1 <= x0 || y1 <= y0) return c;
+  const m = Math.round(W * 0.025); x0 = Math.max(0, x0 - m); y0 = Math.max(0, y0 - m); x1 = Math.min(W - 1, x1 + m); y1 = Math.min(H - 1, y1 + m);
+  const bw = x1 - x0 + 1, bh = y1 - y0 + 1, sc = Math.min(W / bw, H / bh), dw = Math.round(bw * sc), dh = Math.round(bh * sc), dx = Math.round((W - dw) / 2), dy = Math.round((H - dh) / 2);
+  const o = document.createElement("canvas"); o.width = W; o.height = H; const g = o.getContext("2d"); g.fillStyle = `rgb(${FILL})`; g.fillRect(0, 0, W, H);
+  g.imageSmoothingQuality = "high"; g.drawImage(c, x0, y0, bw, bh, dx, dy, dw, dh);
+  // the kept-pixels mask, moved the same way
+  const nk = new Uint8Array(W * H); for (let y = 0; y < dh; y++) { const sy = Math.min(H - 1, y0 + Math.floor(y / sc)); for (let x = 0; x < dw; x++) { const sx = Math.min(W - 1, x0 + Math.floor(x / sc)); nk[(y + dy) * W + x + dx] = k[sy * W + sx]; } }
+  o.keep = nk; return o;
 }
 function cropMargin(c, M) { const W = Math.round(c.width / (1 + 2 * M)), H = Math.round(c.height / (1 + 2 * M)), o = document.createElement("canvas"); o.width = W; o.height = H; o.getContext("2d").drawImage(c, -Math.round(c.width * M / (1 + 2 * M)), -Math.round(c.height * M / (1 + 2 * M))); return o; }
 
@@ -373,7 +398,8 @@ export function polishSlab(src, M, info) {
   // found by its own frame edges; the clear plastic around it and between it and the card goes the same flat dark as the sides
   const kr1 = (r1 - Y0) * (H / SH), lr = labelRect(p, W, H, kc0, kc1, kr0, kr1 - kr0);
   const lb = lr || labelBox(p, W, H, kr0, kc0, kc1), lTop = lr ? lr[1] : lb ? Math.max(labTop, lb[1] - H * 0.04) : labTop, lBot = lr ? lr[3] : lb ? Math.min(kr0 - pad, lb[3] + H * 0.006) : kr0 - pad;
-  const dark = (o) => { p[o] = 22; p[o + 1] = 22; p[o + 2] = 24; };   // one flat dark, like a scanner lid (no shadows of hands or the table)
+  const keep = new Uint8Array(W * H).fill(1);
+  const dark = (o) => { keep[o >> 2] = 0; p[o] = FILL[0]; p[o + 1] = FILL[1]; p[o + 2] = FILL[2]; };   // one flat colour, like a scanner lid (no shadows of hands or the table)
   for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) {
     if (y < kr0 - pad) { if (x >= (lb ? (lr ? lb[0] : Math.max(lab0, lb[0])) : lab0) && x < (lb ? (lr ? lb[2] : Math.min(lab1, lb[2])) : lab1) && y >= lTop && y < lBot) continue; }   // the label, with the grader's name
     else if (inCard(x, y)) continue;   // the card
@@ -381,6 +407,7 @@ export function polishSlab(src, M, info) {
   }
   g.putImageData(d, 0, 0);
   if (info) { info.polish = big ? "darkened only" : "ok"; info.card = card; }
+  out.keep = keep;
   return out;
 }
 // the label holder: a rectangle above the card with strong edges all round (its frame against the clear plastic). Its top, bottom and
