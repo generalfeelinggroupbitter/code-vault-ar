@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 339578 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 339719 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -60147,10 +60147,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-11-16 at $275
 
 ## 2009 Pokémon Japanese Movie Commemoration Random Pack Piplup M #7
-`piplup-m-japanese-movie-commemoration-random-pack-7` · checked 2026-12-16 · -
+`piplup-m-japanese-movie-commemoration-random-pack-7` · checked 2026-12-17 · https://alt.xyz/itm/e4cfcece-e2e5-4951-94fc-e9a9bb624da8/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-13 at $425
-- **PSA 9**: 2 sales, newest 2026-12-06 at $222
+- **PSA 10**: 15 sales, newest 2026-12-13 at $425
+- **PSA 9**: 16 sales, newest 2026-12-13 at $72
+- **PSA 8**: 3 sales, newest 2026-05-16 at $98
+- **PSA 7**: 1 sale, newest 2024-05-21 at $15
+- **PSA 5**: 1 sale, newest 2024-07-07 at $8
+- **PSA 1**: 1 sale, newest 2026-08-24 at $105
+- **CGC 10**: 7 sales, newest 2026-11-15 at $86
+- **CGC 9**: 1 sale, newest 2025-10-26 at $16
+- **CGC 8**: 3 sales, newest 2025-07-20 at $12
+- **CGC 6.5**: 1 sale, newest 2026-08-23 at $23
+- **CGC 7.5**: 1 sale, newest 2026-01-28 at $13
+- **CGC Authentic**: 2 sales, newest 2026-04-26 at $12
+- **CGC Pristine 10**: 2 sales, newest 2026-09-23 at $700
+- **PSA Authentic**: 3 sales, newest 2025-05-14 at $120
 
 ## 2009 Pokémon Japanese Movie Commemoration Random Pack Staraptor M #18
 `staraptor-m-japanese-movie-commemoration-random-pack-18` · checked 2026-12-16 · -
@@ -64007,10 +64019,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG 8.5**: 1 sale, newest 2025-12-11 at $65
 
 ## 2009 Pokémon Series Promo Galactic's Conquest Bonds To the End of Time Special Pack Japanese Mismagius Gl Lv X #011
-`mismagius-gl-lv-x-japanese-special-pack-promo-11` · checked 2026-12-16 · -
+`mismagius-gl-lv-x-japanese-special-pack-promo-11` · checked 2026-12-17 · https://alt.xyz/itm/f287b777-2594-4159-b47d-03f67b231d5d/sold
 
-- **PSA 10**: 9 sales, newest 2026-12-10 at $403
-- **CGC 10**: 2 sales, newest 2026-10-10 at $230
+- **PSA 10**: 16 sales, newest 2026-10-18 at $750
+- **PSA 9**: 16 sales, newest 2026-12-10 at $79
+- **PSA 8**: 16 sales, newest 2026-12-12 at $32
+- **PSA 7**: 3 sales, newest 2026-03-05 at $24
+- **PSA 6**: 3 sales, newest 2025-04-15 at $22
+- **PSA 4**: 1 sale, newest 2023-01-22 at $12
+- **CGC 10**: 14 sales, newest 2026-10-10 at $230
+- **CGC 9.5**: 4 sales, newest 2026-05-07 at $46
+- **CGC 9**: 14 sales, newest 2026-12-06 at $43
+- **CGC 8.5**: 1 sale, newest 2023-10-13 at $14
+- **CGC 8**: 1 sale, newest 2026-04-26 at $32
+- **CGC 7**: 1 sale, newest 2024-08-14 at $9
+- **BGS 9.5**: 2 sales, newest 2024-12-15 at $32
+- **CGC 3**: 1 sale, newest 2026-08-09 at $11
+- **CGC 3.5**: 1 sale, newest 2026-09-05 at $17
+- **CGC 4**: 1 sale, newest 2026-06-05 at $16
+- **CGC 4.5**: 1 sale, newest 2026-08-02 at $11
+- **CGC Authentic**: 3 sales, newest 2026-07-26 at $12
+- **CGC Pristine 10**: 2 sales, newest 2026-10-29 at $600
 
 ## 2009 Pokémon Shaymin Lv X Collection Pack Holo Glaceon #5
 `glaceon-shaymin-lv-collection-pack-holo-5` · checked 2026-12-16 · -

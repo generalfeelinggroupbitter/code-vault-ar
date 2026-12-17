@@ -7799,3 +7799,5 @@ garchomp-c-japanese-half-deck-6 | ONEREAD-DONE | 2026-12-17 | replaced 3 sales (
 victory-medal-japanese-promo-32 | ONEREAD-DONE | 2026-12-17 | replaced 23 sales (last 12 months + Alt's span per grade) with 74 from Alt; pop 28 grades
 arceus-japanese-dpt-p-promo-40 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 3 from Alt; pop 10 grades
 gallade-4-lv-x-platinum-rising-rivals-holo-106 | ONEREAD-DONE | 2026-12-17 | replaced 10 sales (last 12 months + Alt's span per grade) with 83 from Alt; pop 28 grades
+mismagius-gl-lv-x-japanese-special-pack-promo-11 | ONEREAD-DONE | 2026-12-17 | replaced 11 sales (last 12 months + Alt's span per grade) with 101 from Alt; pop 32 grades
+piplup-m-japanese-movie-commemoration-random-pack-7 | ONEREAD-DONE | 2026-12-17 | replaced 6 sales (last 12 months + Alt's span per grade) with 57 from Alt; pop 23 grades
