@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 333194 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 333382 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -58684,20 +58684,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2026-09-20 at $840
 
 ## 2009 Pokémon Advent of Arceus Promo Japanese Holo Pikachu M Lv X #043
-`pikachu-m-lv-x-japanese-advent-of-arceus-promo-holo-43` · checked 2026-12-16 · -
+`pikachu-m-lv-x-japanese-advent-of-arceus-promo-holo-43` · checked 2026-12-17 · https://alt.xyz/itm/a8d11bc2-98bf-46d4-8698-06ce1f0335bc/sold
 
-- **PSA 10**: 15 sales, newest 2026-12-13 at $3,500
+- **PSA 10**: 16 sales, newest 2026-12-13 at $3,500
 - **PSA 9**: 16 sales, newest 2026-12-06 at $1,110
-- **PSA 8**: 8 sales, newest 2026-11-13 at $1,200
-- **PSA 7**: 2 sales, newest 2026-11-04 at $799
-- **PSA 6**: 5 sales, newest 2026-11-26 at $637
-- **PSA 5**: 3 sales, newest 2026-11-28 at $400
-- **PSA 4**: 3 sales, newest 2026-12-09 at $375
-- **PSA 2**: 1 sale, newest 2026-12-10 at $330
-- **PSA 1**: 5 sales, newest 2026-11-26 at $360
-- **CGC 8.5**: 1 sale, newest 2026-10-04 at $730
-- **BGS 10**: 1 sale, newest 2026-12-12 at $5,250
+- **PSA 8**: 15 sales, newest 2026-10-16 at $1,025
+- **PSA 7**: 15 sales, newest 2026-10-03 at $773
+- **PSA 6**: 15 sales, newest 2026-10-03 at $480
+- **PSA 5**: 11 sales, newest 2026-08-04 at $385
+- **PSA 4**: 6 sales, newest 2026-09-19 at $350
+- **PSA 3**: 4 sales, newest 2026-07-31 at $324
+- **PSA 1**: 14 sales, newest 2026-11-16 at $400
+- **CGC 10**: 8 sales, newest 2026-05-03 at $2,050
+- **CGC 9**: 1 sale, newest 2026-03-04 at $700
+- **CGC 8.5**: 3 sales, newest 2026-10-04 at $730
+- **CGC 8**: 2 sales, newest 2026-03-14 at $525
+- **CGC 7**: 1 sale, newest 2024-11-25 at $72
+- **BGS 10**: 2 sales, newest 2026-12-12 at $5,250
+- **BGS 9.5**: 5 sales, newest 2026-05-24 at $2,750
+- **BGS 9**: 3 sales, newest 2026-05-29 at $1,925
+- **BGS 8.5**: 1 sale, newest 2024-03-10 at $73
+- **BGS 8**: 4 sales, newest 2026-01-17 at $750
+- **CGC 5.5**: 1 sale, newest 2025-06-25 at $130
 - **CGC 6**: 1 sale, newest 2026-09-27 at $445
+- **CGC 6.5**: 1 sale, newest 2026-04-22 at $400
+- **CGC 7.5**: 2 sales, newest 2026-09-07 at $713
+- **PSA Authentic**: 1 sale, newest 2025-07-10 at $476
 
 ## 2009 Pokémon Arceus Lv X Deck Grass and Fire Japanese Arceus #008
 `arceus-japanese-lv-deck-grass-fire-8` · checked 2026-12-16 · -
@@ -63195,21 +63207,34 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7**: 1 sale, newest 2026-09-25 at $249
 
 ## 2009 Supreme Victors English Reverse Holo Milotic #SH7
-`milotic-supreme-victors-reverse-holo-sh7` · checked 2026-12-16 · -
+`milotic-supreme-victors-reverse-holo-sh7` · checked 2026-12-17 · https://alt.xyz/itm/53efee75-9ff5-47dd-89dd-f7e443b77063/sold
 
-- **PSA 9**: 4 sales, newest 2026-12-03 at $3,360
-- **PSA 8**: 10 sales, newest 2026-12-07 at $810
-- **PSA 7**: 6 sales, newest 2026-12-14 at $550
-- **PSA 6**: 8 sales, newest 2026-12-13 at $254
-- **PSA 5**: 2 sales, newest 2026-10-08 at $255
-- **CGC 9**: 2 sales, newest 2026-11-29 at $557
-- **CGC 8.5**: 4 sales, newest 2026-11-02 at $725
-- **CGC 8**: 2 sales, newest 2026-10-26 at $700
-- **CGC 7**: 2 sales, newest 2026-11-30 at $325
-- **BGS 8.5**: 1 sale, newest 2026-11-08 at $840
+- **PSA 10**: 2 sales, newest 2025-07-13 at $5,100
+- **PSA 9**: 16 sales, newest 2026-12-03 at $3,360
+- **PSA 8**: 15 sales, newest 2026-12-07 at $810
+- **PSA 7**: 15 sales, newest 2026-12-14 at $550
+- **PSA 6**: 16 sales, newest 2026-12-13 at $254
+- **PSA 5**: 14 sales, newest 2026-10-08 at $255
+- **PSA 4**: 4 sales, newest 2026-11-01 at $180
+- **PSA 1**: 3 sales, newest 2026-08-14 at $148
+- **CGC 10**: 1 sale, newest 2025-12-28 at $710
+- **CGC 9**: 7 sales, newest 2026-11-29 at $557
+- **CGC 8.5**: 12 sales, newest 2026-11-02 at $725
+- **CGC 8**: 13 sales, newest 2026-10-26 at $700
+- **CGC 7**: 3 sales, newest 2026-11-30 at $325
+- **BGS 9.5**: 2 sales, newest 2025-11-09 at $880
+- **BGS 9**: 2 sales, newest 2024-09-24 at $265
+- **BGS 8.5**: 2 sales, newest 2026-11-08 at $840
+- **BGS 8**: 2 sales, newest 2026-07-01 at $153
 - **BGS 6.5**: 1 sale, newest 2026-12-15 at $234
-- **BGS 7.5**: 1 sale, newest 2026-11-01 at $455
-- **CGC 7.5**: 2 sales, newest 2026-09-26 at $260
+- **BGS 7.5**: 2 sales, newest 2026-11-01 at $455
+- **BGS Authentic**: 1 sale, newest 2025-03-23 at $25
+- **CGC 3**: 1 sale, newest 2026-10-16 at $133
+- **CGC 5.5**: 1 sale, newest 2025-06-06 at $56
+- **CGC 6.5**: 2 sales, newest 2026-02-28 at $151
+- **CGC 7.5**: 6 sales, newest 2026-09-26 at $270
+- **PSA 7.5**: 1 sale, newest 2022-11-27 at $75
+- **SGC 6**: 2 sales, newest 2024-11-23 at $30
 
 ## 2009 TCG Legend Heartgold Collection Reverse Foil 1st Edition Japanese Ampharos #034
 `ampharos-japanese-legend-collection-1st-edition-reverse-holo-34` · checked 2026-12-16 · -

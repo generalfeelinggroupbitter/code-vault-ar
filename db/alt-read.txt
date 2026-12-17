@@ -7606,3 +7606,5 @@ charizard-g-lv-x-japanese-half-deck-holo-2 | ONEREAD-DONE | 2026-12-17 | replace
 charons-choice-platinum-rising-rivals-holo-rt6 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 56 from Alt; pop 20 grades
 arceus-platinum-holo-ar3 | ONEREAD-DONE | 2026-12-17 | replaced 21 sales (last 12 months + Alt's span per grade) with 172 from Alt; pop 36 grades
 hitmonchan-platinum-holo-129 | ONEREAD-DONE | 2026-12-17 | replaced 3 sales (last 12 months + Alt's span per grade) with 85 from Alt; pop 29 grades
+pikachu-m-lv-x-japanese-advent-of-arceus-promo-holo-43 | ONEREAD-DONE | 2026-12-17 | replaced 61 sales (last 12 months + Alt's span per grade) with 148 from Alt; pop 44 grades
+milotic-supreme-victors-reverse-holo-sh7 | ONEREAD-DONE | 2026-12-17 | replaced 45 sales (last 12 months + Alt's span per grade) with 146 from Alt; pop 34 grades
