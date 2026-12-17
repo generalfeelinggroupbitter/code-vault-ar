@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 342833 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 342953 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -61830,11 +61830,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2025-11-21 at $22
 
 ## 2009 Pokémon Platinum Arceus Holo Raichu #27
-`raichu-platinum-arceus-holo-27` · checked 2026-12-16 · -
+`raichu-platinum-arceus-holo-27` · checked 2026-12-17 · https://alt.xyz/itm/4b8415e5-3c74-45a1-b4ed-89702c88c6ed/sold
 
-- **PSA 9**: 2 sales, newest 2026-10-02 at $465
-- **PSA 8**: 1 sale, newest 2026-10-22 at $210
-- **PSA 7**: 1 sale, newest 2026-10-06 at $240
+- **PSA 10**: 4 sales, newest 2026-04-12 at $1,110
+- **PSA 9**: 16 sales, newest 2026-10-02 at $465
+- **PSA 8**: 16 sales, newest 2026-11-16 at $187
+- **PSA 7**: 2 sales, newest 2026-10-06 at $240
+- **PSA 6**: 3 sales, newest 2025-03-09 at $16
+- **PSA 5**: 1 sale, newest 2024-09-21 at $36
+- **CGC 10**: 3 sales, newest 2026-11-11 at $125
+- **CGC 9**: 2 sales, newest 2026-08-27 at $18
+- **BGS 9**: 1 sale, newest 2025-03-07 at $28
+- **CGC 5**: 1 sale, newest 2024-02-07 at $8
+- **CGC Authentic**: 1 sale, newest 2026-11-29 at $5
 
 ## 2009 Pokémon Platinum Arceus Holo Tangrowth Lv X #99
 `tangrowth-lv-x-platinum-arceus-holo-99` · checked 2026-12-17 · https://alt.xyz/itm/664a4ffc-7f1c-493b-9631-23ae386bc3e9/sold
@@ -63650,10 +63658,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 2 sales, newest 2026-04-26 at $134
 
 ## 2009 Pokémon Platinum Supreme Victors Holo Metagross #7
-`metagross-platinum-supreme-victors-holo-7` · checked 2026-12-16 · -
+`metagross-platinum-supreme-victors-holo-7` · checked 2026-12-17 · https://alt.xyz/itm/f16c48c4-ac29-4699-9aea-ea2c84775e4b/sold
 
-- **PSA 9**: 4 sales, newest 2026-12-07 at $415
-- **PSA 8**: 1 sale, newest 2026-11-05 at $300
+- **PSA 10**: 14 sales, newest 2026-08-02 at $9,600
+- **PSA 9**: 16 sales, newest 2026-12-07 at $415
+- **PSA 8**: 14 sales, newest 2026-11-05 at $300
+- **PSA 7**: 11 sales, newest 2026-10-18 at $103
+- **PSA 6**: 2 sales, newest 2025-11-05 at $26
+- **CGC 10**: 4 sales, newest 2026-05-11 at $130
+- **CGC 9**: 7 sales, newest 2026-12-06 at $100
+- **CGC 8.5**: 4 sales, newest 2026-09-11 at $29
+- **CGC 8**: 5 sales, newest 2026-12-06 at $32
+- **CGC 7**: 1 sale, newest 2026-02-21 at $5
+- **BGS 8**: 1 sale, newest 2022-07-24 at $23
 
 ## 2009 Pokémon Platinum Supreme Victors Holo Moltres #149
 `moltres-platinum-supreme-victors-holo-149` · checked 2026-12-17 · https://alt.xyz/itm/c9c2b96e-9599-4c18-b181-39c8ebe4d38a/sold
