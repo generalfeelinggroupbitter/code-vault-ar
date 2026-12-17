@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 338758 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 338854 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -63639,9 +63639,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 10**: 1 sale, newest 2026-11-01 at $990
 
 ## 2009 Pokémon Promo Japanese Challenge Battle Winner Victory Medal #41
-`victory-medal-japanese-promo-41` · checked 2026-12-16 · -
+`victory-medal-japanese-promo-41` · checked 2026-12-17 · https://alt.xyz/itm/679c3333-0044-4f58-b30e-1b78d8052f0e/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-25 at $927
+- **PSA 10**: 16 sales, newest 2026-10-25 at $927
+- **PSA 9**: 12 sales, newest 2026-03-19 at $154
+- **PSA 8**: 7 sales, newest 2026-11-08 at $138
+- **PSA 7**: 1 sale, newest 2022-11-13 at $56
+- **PSA 6**: 1 sale, newest 2023-11-19 at $30
+- **CGC 10**: 1 sale, newest 2024-07-12 at $100
+- **CGC 8.5**: 1 sale, newest 2026-12-06 at $175
+- **CGC 7**: 1 sale, newest 2026-01-18 at $96
+- **CGC 6**: 1 sale, newest 2025-07-02 at $36
 
 ## 2009 Pokémon Promo Japanese Legend Winner's Prize Holo Copycat #24
 `copycat-japanese-promo-holo-24` · checked 2026-12-17 · https://alt.xyz/itm/1e340f35-c664-4dd1-9276-0944360cd3d6/sold
@@ -63932,10 +63940,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 8 sales, newest 2026-12-07 at $955
 
 ## 2009 Pokémon Soulsilver Collection Japanese Holo 1st Edition Crobat #37
-`crobat-japanese-collection-1st-edition-holo-37` · checked 2026-12-16 · -
+`crobat-japanese-collection-1st-edition-holo-37` · checked 2026-12-17 · https://alt.xyz/itm/495d1572-4ce7-47c3-a574-4aa0a40fe468/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-05 at $754
-- **CGC 10**: 2 sales, newest 2026-09-30 at $330
+- **PSA 10**: 15 sales, newest 2026-12-05 at $754
+- **PSA 9**: 15 sales, newest 2026-11-23 at $81
+- **PSA 8**: 15 sales, newest 2026-10-14 at $95
+- **PSA 7**: 6 sales, newest 2026-09-02 at $56
+- **PSA 6**: 2 sales, newest 2026-10-02 at $50
+- **CGC 10**: 3 sales, newest 2026-09-30 at $330
+- **CGC 9.5**: 2 sales, newest 2026-05-06 at $100
+- **CGC 9**: 3 sales, newest 2026-10-04 at $120
+- **CGC 8.5**: 3 sales, newest 2026-10-01 at $76
+- **CGC 7**: 1 sale, newest 2026-10-25 at $49
+- **BGS 9.5**: 1 sale, newest 2023-02-04 at $272
+- **BGS 8.5**: 1 sale, newest 2023-07-14 at $23
+- **CGC 3.5**: 2 sales, newest 2026-10-24 at $60
+- **CGC 6.5**: 1 sale, newest 2026-11-01 at $62
+- **CGC Authentic**: 1 sale, newest 2026-11-01 at $34
+- **CGC Pristine 10**: 5 sales, newest 2026-12-10 at $504
 
 ## 2009 Pokémon Soulsilver Collection Japanese Holo 1st Edition Typhlosion #17
 `typhlosion-japanese-collection-1st-edition-holo-17` · checked 2026-12-17 · https://alt.xyz/itm/89a3e0ea-5028-45f1-9306-b2137eede6d9/sold
