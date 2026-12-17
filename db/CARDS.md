@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 345728 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 345756 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -60668,9 +60668,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-16 at $325
 
 ## 2009 Pokémon Japanese Leafeon Vs Metagross Expert Deck: Metagross Deck Metagross-Holo #5
-`metagross-holo-japanese-leafeon-vs-expert-deck-deck-holo-5` · checked 2026-12-16 · -
+`metagross-holo-japanese-leafeon-vs-expert-deck-deck-holo-5` · checked 2026-12-17 · https://alt.xyz/itm/3550dea3-b430-477c-81f8-f69d9da3470f/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-02 at $349
+- **PSA 10**: 16 sales, newest 2026-12-02 at $349
+- **PSA 9**: 8 sales, newest 2026-12-10 at $39
+- **PSA 8**: 3 sales, newest 2026-10-21 at $45
+- **PSA 7**: 2 sales, newest 2026-01-26 at $15
+- **CGC 9.5**: 1 sale, newest 2026-11-08 at $31
 
 ## 2009 Pokémon Japanese Legend Promo Electabuzz #069/L-P Holo
 `electabuzz-japanese-legend-promo-holo-69` · checked 2026-12-15 · https://alt.xyz/itm/aea6f5b4-a67a-49e0-b5c1-128e1e843ca0/sold
@@ -65389,9 +65393,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2025-10-09 at $82
 
 ## 2009 Pokémon TCG Leafeon Vs Metagross Expert Deck + Online Metagross Deck Japanese Rare Candy #009
-`rare-candy-japanese-leafeon-vs-metagross-expert-deck-online-metagross-deck-9` · checked 2026-12-16 · -
+`rare-candy-japanese-leafeon-vs-metagross-expert-deck-online-metagross-deck-9` · checked 2026-12-17 · https://alt.xyz/itm/19c25573-3d12-4835-af51-a2349525a8b4/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-01 at $211
+- **PSA 10**: 2 sales, newest 2026-12-01 at $350
 
 ## 2009 Pokémon TCG Legend Heartgold Collection Reverse Foil 1st Edition Japanese Ampharos #033
 `ampharos-japanese-legend-collection-1st-edition-reverse-holo-33` · checked 2026-12-17 · https://alt.xyz/itm/5b565ee9-7be2-471d-bba8-59d3be2c22e4/sold
