@@ -7850,3 +7850,7 @@ tangrowth-lv-x-japanese-advent-of-arceus-1st-edition-holo-4 | MACHINE-FAIL | 202
 gengar-world-championships-decks-queengar | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
 meowth-m-japanese-movie-commemoration-random-pack-17 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
 cyndaquil-japanese-legend-promo-holo-6 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
+flareon-reverse-platinum-rising-rivals-reverse-holo-19 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 30 from Alt; pop 10 grades
+gardevoir-platinum-reverse-holo-8 | ONEREAD-DONE | 2026-12-17 | replaced 3 sales (last 12 months + Alt's span per grade) with 28 from Alt; pop 17 grades
+electabuzz-platinum-holo-128 | ONEREAD-DONE | 2026-12-17 | replaced 4 sales (last 12 months + Alt's span per grade) with 71 from Alt; pop 23 grades
+victory-medal-spring-battle-road-promo | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 43 from Alt; pop 20 grades

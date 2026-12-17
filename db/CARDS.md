@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 341292 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 341453 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -62074,10 +62074,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 3 sales, newest 2021-09-04 at $54
 
 ## 2009 Pokémon Platinum Holo Electabuzz #128
-`electabuzz-platinum-holo-128` · checked 2026-12-16 · -
+`electabuzz-platinum-holo-128` · checked 2026-12-17 · https://alt.xyz/itm/f7f2768b-2cae-473f-971b-22b3c2339d3c/sold
 
-- **PSA 9**: 3 sales, newest 2026-10-25 at $348
-- **CGC 10**: 1 sale, newest 2026-11-22 at $299
+- **PSA 9**: 16 sales, newest 2026-10-25 at $348
+- **PSA 8**: 16 sales, newest 2026-09-20 at $57
+- **PSA 7**: 11 sales, newest 2026-08-19 at $22
+- **PSA 6**: 5 sales, newest 2026-09-21 at $16
+- **PSA 5**: 1 sale, newest 2026-04-13 at $17
+- **PSA 4**: 1 sale, newest 2026-02-15 at $12
+- **CGC 10**: 3 sales, newest 2026-11-22 at $299
+- **CGC 9**: 5 sales, newest 2026-08-08 at $125
+- **CGC 8.5**: 6 sales, newest 2026-05-07 at $38
+- **CGC 8**: 2 sales, newest 2026-09-16 at $16
+- **CGC 7**: 2 sales, newest 2026-04-08 at $16
+- **CGC 6.5**: 1 sale, newest 2026-03-22 at $13
+- **CGC 7.5**: 1 sale, newest 2026-09-13 at $19
+- **PSA 8.5**: 1 sale, newest 2025-06-20 at $50
 
 ## 2009 Pokémon Platinum Holo Giratina #10
 `giratina-platinum-holo-10` · checked 2026-12-17 · https://alt.xyz/itm/a1a5fbbb-b691-4bda-9789-97c03e1f8f56/sold
@@ -62344,10 +62356,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 2 sales, newest 2026-11-22 at $366
 
 ## 2009 Pokémon Platinum Reverse Holo Gardevoir #8
-`gardevoir-platinum-reverse-holo-8` · checked 2026-12-16 · -
+`gardevoir-platinum-reverse-holo-8` · checked 2026-12-17 · https://alt.xyz/itm/1a553dbf-8923-42cf-b272-9a5a73f82301/sold
 
-- **PSA 9**: 2 sales, newest 2026-10-06 at $700
-- **CGC 9.5**: 1 sale, newest 2026-10-26 at $300
+- **PSA 10**: 3 sales, newest 2026-07-22 at $2,750
+- **PSA 9**: 10 sales, newest 2026-10-06 at $700
+- **PSA 8**: 5 sales, newest 2026-12-04 at $89
+- **PSA 7**: 3 sales, newest 2026-08-27 at $21
+- **CGC 10**: 1 sale, newest 2026-07-20 at $248
+- **CGC 9.5**: 2 sales, newest 2026-10-26 at $300
+- **CGC 9**: 2 sales, newest 2026-05-24 at $30
+- **CGC 8.5**: 1 sale, newest 2026-06-30 at $30
+- **CGC 5.5**: 1 sale, newest 2026-09-14 at $19
 
 ## 2009 Pokémon Platinum Reverse Holo Giratina #10
 `giratina-platinum-reverse-holo-10` · checked 2026-12-17 · https://alt.xyz/itm/1da12b79-8125-4474-b2a8-fe7275996b63/sold
@@ -62525,10 +62544,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1**: 1 sale, newest 2026-10-20 at $200
 
 ## 2009 Pokémon Platinum Rising Rivals Flareon-Reverse #19
-`flareon-reverse-platinum-rising-rivals-reverse-holo-19` · checked 2026-12-16 · -
+`flareon-reverse-platinum-rising-rivals-reverse-holo-19` · checked 2026-12-17 · https://alt.xyz/itm/9ac16e5a-bb39-4e5c-8741-90f86c253773/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-07 at $700
-- **PSA 8**: 1 sale, newest 2026-10-25 at $252
+- **PSA 9**: 8 sales, newest 2026-10-07 at $700
+- **PSA 8**: 15 sales, newest 2026-10-25 at $252
+- **PSA 7**: 3 sales, newest 2026-10-08 at $75
+- **PSA 6**: 2 sales, newest 2026-11-13 at $40
+- **PSA 5**: 1 sale, newest 2026-12-06 at $66
+- **BGS 9**: 1 sale, newest 2023-05-01 at $25
 
 ## 2009 Pokémon Platinum Rising Rivals Holo Absol G #1
 `absol-g-platinum-rising-rivals-holo-1` · checked 2026-12-17 · https://alt.xyz/itm/6539043d-afe8-49fe-bc7b-b22449b4cfdd/sold
@@ -64496,9 +64519,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 15 sales, newest 2026-12-06 at $276
 
 ## 2009 Pokémon Spring Battle Road Promo Victory Medal
-`victory-medal-spring-battle-road-promo` · checked 2026-12-16 · -
+`victory-medal-spring-battle-road-promo` · checked 2026-12-17 · https://alt.xyz/itm/699852c7-0444-4b2f-a35a-97b749915dbf/sold
 
-- **PSA 8**: 2 sales, newest 2026-11-16 at $660
+- **PSA 10**: 2 sales, newest 2026-09-06 at $12,681
+- **PSA 9**: 16 sales, newest 2026-12-12 at $995
+- **PSA 8**: 14 sales, newest 2026-10-11 at $1,050
+- **PSA 7**: 3 sales, newest 2025-07-25 at $120
+- **PSA 6**: 1 sale, newest 2022-08-07 at $58
+- **CGC 9**: 1 sale, newest 2026-01-17 at $90
+- **CGC 8.5**: 2 sales, newest 2026-01-17 at $81
+- **CGC 6**: 1 sale, newest 2026-04-12 at $43
+- **CGC Authentic**: 1 sale, newest 2025-02-09 at $49
+- **PSA 8.5**: 1 sale, newest 2022-02-13 at $103
+- **PSA Authentic**: 1 sale, newest 2025-09-30 at $405
 
 ## 2009 Pokémon Supreme Victors Crosshatch Holo City Championships Staff Gible #106
 `gible-supreme-victors-staff-holo-106` · checked 2026-12-16 · -
