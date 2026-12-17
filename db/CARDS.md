@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 338203 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 338316 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -59723,11 +59723,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 16 sales, newest 2026-11-29 at $294
 
 ## 2009 Pokémon Heartgold Collection Japanese 1st Edition Holo Feraligatr #025
-`feraligatr-japanese-collection-1st-edition-holo-25` · checked 2026-12-16 · -
+`feraligatr-japanese-collection-1st-edition-holo-25` · checked 2026-12-17 · https://alt.xyz/itm/7710a1f6-d332-4afe-ac3e-dc3a03267347/sold
 
 - **PSA 10**: 15 sales, newest 2026-11-29 at $850
-- **PSA 9**: 2 sales, newest 2026-10-25 at $255
-- **CGC 10**: 1 sale, newest 2026-09-30 at $399
+- **PSA 9**: 16 sales, newest 2026-12-15 at $163
+- **PSA 8**: 14 sales, newest 2026-12-08 at $90
+- **PSA 7**: 4 sales, newest 2026-03-12 at $45
+- **PSA 6**: 3 sales, newest 2025-10-13 at $17
+- **PSA 5**: 1 sale, newest 2026-12-15 at $40
+- **PSA 1**: 1 sale, newest 2024-03-16 at $60
+- **CGC 10**: 4 sales, newest 2026-09-30 at $399
+- **CGC 9.5**: 3 sales, newest 2026-11-21 at $116
+- **CGC 9**: 4 sales, newest 2026-11-01 at $103
+- **CGC 8.5**: 4 sales, newest 2026-05-14 at $47
+- **CGC 8**: 2 sales, newest 2026-09-06 at $43
+- **BGS 10**: 3 sales, newest 2026-08-09 at $2,190
+- **BGS 9.5**: 2 sales, newest 2023-04-16 at $114
+- **BGS 9**: 2 sales, newest 2025-12-25 at $48
+- **BGS 8.5**: 1 sale, newest 2023-10-31 at $23
+- **CGC 5**: 3 sales, newest 2026-12-10 at $25
+- **CGC 5.5**: 2 sales, newest 2026-10-16 at $35
+- **CGC 6.5**: 1 sale, newest 2026-09-06 at $29
+- **CGC 7.5**: 1 sale, newest 2026-02-15 at $19
+- **CGC Authentic**: 1 sale, newest 2026-11-01 at $41
+- **CGC Pristine 10**: 5 sales, newest 2026-12-10 at $631
 
 ## 2009 Pokémon Heartgold Collection Japanese 1st Edition Holo Ho-Oh Legend #015
 `ho-oh-legend-japanese-collection-1st-edition-holo-15` · checked 2026-12-16 · -
@@ -60659,11 +60678,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 7 sales, newest 2026-12-10 at $564
 
 ## 2009 Pokémon Melee Scramble Japanese Bibarel #016
-`bibarel-japanese-melee-scramble-16` · checked 2026-12-16 · -
+`bibarel-japanese-melee-scramble-16` · checked 2026-12-17 · https://alt.xyz/itm/879023d2-b909-4f5a-bddf-3c1b3694676a/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-09 at $1,025
-- **PSA 9**: 1 sale, newest 2026-10-22 at $214
+- **PSA 10**: 16 sales, newest 2026-12-09 at $1,025
+- **PSA 9**: 10 sales, newest 2026-12-01 at $171
+- **PSA 8**: 8 sales, newest 2026-12-10 at $139
+- **PSA 7**: 3 sales, newest 2026-11-08 at $91
+- **PSA 6**: 2 sales, newest 2024-07-14 at $13
+- **PSA 5**: 1 sale, newest 2026-08-08 at $67
+- **PSA 1**: 1 sale, newest 2026-06-18 at $153
 - **CGC 10**: 1 sale, newest 2026-10-02 at $499
+- **CGC 9**: 1 sale, newest 2025-10-19 at $38
+- **BGS 10**: 1 sale, newest 2026-04-05 at $1,175
+- **CGC 7.5**: 1 sale, newest 2025-11-23 at $41
 
 ## 2009 Pokémon Melee Scramble Japanese Gyarados #6
 `gyarados-japanese-melee-scramble-6` · checked 2026-12-17 · https://alt.xyz/itm/ee849e97-da57-48cc-813f-b426e57bc187/sold
