@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 344026 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 344075 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -64298,10 +64298,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-07-26 at $14
 
 ## 2009 Pokémon Platinum Supreme Victors Reverse Holo Magikarp #110
-`magikarp-platinum-supreme-victors-reverse-holo-110` · checked 2026-12-16 · -
+`magikarp-platinum-supreme-victors-reverse-holo-110` · checked 2026-12-17 · https://alt.xyz/itm/ef53bf0f-af8a-41e5-8ed0-d606a1e51df8/sold
 
-- **PSA 6**: 1 sale, newest 2026-10-03 at $369
+- **PSA 10**: 1 sale, newest 2021-11-17 at $160
+- **PSA 9**: 2 sales, newest 2024-06-09 at $207
+- **PSA 8**: 2 sales, newest 2026-05-15 at $116
+- **PSA 7**: 1 sale, newest 2022-10-25 at $9
+- **PSA 6**: 2 sales, newest 2026-12-15 at $79
 - **PSA 1**: 1 sale, newest 2026-12-05 at $215
+- **CGC 9**: 2 sales, newest 2025-11-30 at $28
 
 ## 2009 Pokémon Platinum Supreme Victors Reverse Holo Meowth #114
 `meowth-platinum-supreme-victors-reverse-holo-114` · checked 2026-12-17 · https://alt.xyz/itm/85b2fc36-d421-4d43-a43f-8e9dc613596d/sold
@@ -65066,9 +65071,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 5 sales, newest 2026-11-15 at $208
 
 ## 2009 Pokémon TCG Leafeon Vs Metagross Expert Deck + Online Leafeon Deck Japanese Leafeon #004
-`leafeon-japanese-vs-metagross-expert-deck-online-deck-4` · checked 2026-12-16 · -
+`leafeon-japanese-vs-metagross-expert-deck-online-deck-4` · checked 2026-12-17 · https://alt.xyz/itm/e67d13cb-1e0a-4aba-8b00-6f9402628f3f/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-01 at $243
+- **PSA 10**: 15 sales, newest 2026-12-01 at $243
+- **PSA 9**: 16 sales, newest 2026-11-25 at $36
+- **PSA 8**: 5 sales, newest 2026-11-15 at $24
+- **PSA 7**: 2 sales, newest 2026-11-04 at $114
+- **PSA 5**: 1 sale, newest 2026-06-14 at $41
+- **CGC 10**: 2 sales, newest 2026-11-19 at $26
+- **CGC 9**: 1 sale, newest 2025-06-14 at $23
+- **CGC 8.5**: 1 sale, newest 2026-12-05 at $30
+- **CGC 8**: 2 sales, newest 2026-08-26 at $30
+- **CGC Pristine 10**: 2 sales, newest 2025-07-06 at $48
 
 ## 2009 Pokémon TCG Leafeon Vs Metagross Expert Deck + Online Leafeon Deck Japanese Shaymin #005
 `shaymin-japanese-leafeon-vs-metagross-expert-deck-online-leafeon-deck-5` · checked 2026-12-16 · -
