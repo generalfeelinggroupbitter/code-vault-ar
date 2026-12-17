@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 336077 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 336166 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -60331,12 +60331,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 1 sale, newest 2023-11-05 at $930
 
 ## 2009 Pokémon Legend Promos Domino's Pizza Japanese Slowpoke #028LP
-`slowpoke-japanese-legend-promo-28` · checked 2026-12-16 · -
+`slowpoke-japanese-legend-promo-28` · checked 2026-12-17 · https://alt.xyz/itm/c396e287-36a3-4396-9351-34d7179f480b/sold
 
-- **PSA 10**: 10 sales, newest 2026-12-13 at $1,245
-- **PSA 9**: 1 sale, newest 2026-12-06 at $408
-- **PSA 8**: 2 sales, newest 2026-11-18 at $345
-- **PSA 6**: 1 sale, newest 2026-10-18 at $252
+- **PSA 10**: 15 sales, newest 2026-12-13 at $1,245
+- **PSA 9**: 16 sales, newest 2026-12-06 at $408
+- **PSA 8**: 12 sales, newest 2026-11-18 at $345
+- **PSA 7**: 5 sales, newest 2026-03-15 at $110
+- **PSA 6**: 3 sales, newest 2026-10-18 at $252
+- **PSA 5**: 1 sale, newest 2025-12-13 at $73
+- **PSA 4**: 1 sale, newest 2023-01-11 at $17
+- **BGS 10**: 1 sale, newest 2026-03-08 at $3,720
+- **PSA Authentic**: 2 sales, newest 2025-12-06 at $695
 
 ## 2009 Pokémon Legend Promos Electabuzz #069LP
 `electabuzz-legend-promo-69` · checked 2026-12-16 · -
@@ -61593,12 +61598,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 4**: 1 sale, newest 2023-07-11 at $3
 
 ## 2009 Pokémon Platinum Promos Prerelease Staff Lucario #53b127
-`lucario-platinum-promo-staff-prerelease-53b127` · checked 2026-12-16 · -
+`lucario-platinum-promo-staff-prerelease-53b127` · checked 2026-12-17 · https://alt.xyz/itm/e7e7dfc1-fc0d-4660-9c3a-97215a1c8b6c/sold
 
-- **PSA 8**: 3 sales, newest 2026-12-05 at $2,300
-- **PSA 7**: 1 sale, newest 2026-11-08 at $650
-- **PSA 6**: 1 sale, newest 2026-12-12 at $600
+- **PSA 10**: 4 sales, newest 2025-10-12 at $1,440
+- **PSA 9**: 14 sales, newest 2026-06-26 at $1,205
+- **PSA 8**: 16 sales, newest 2026-12-05 at $2,300
+- **PSA 7**: 4 sales, newest 2026-11-08 at $650
+- **PSA 6**: 5 sales, newest 2026-12-12 at $600
+- **PSA 5**: 2 sales, newest 2026-07-19 at $258
+- **PSA 4**: 1 sale, newest 2023-12-03 at $37
+- **CGC 10**: 2 sales, newest 2026-08-23 at $2,000
+- **CGC 9.5**: 1 sale, newest 2024-02-26 at $158
+- **CGC 8.5**: 1 sale, newest 2026-09-04 at $625
+- **CGC 8**: 1 sale, newest 2026-05-19 at $391
 - **CGC 6**: 1 sale, newest 2026-09-27 at $222
+- **CGC 7.5**: 1 sale, newest 2025-07-27 at $126
 
 ## 2009 Pokémon Platinum Reverse Holo Altaria #18
 `altaria-platinum-reverse-holo-18` · checked 2026-12-16 · -
