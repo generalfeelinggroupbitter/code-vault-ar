@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 336556 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 336653 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -58930,11 +58930,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 10**: 1 sale, newest 2026-09-20 at $300
 
 ## 2009 Pokémon Beat of the Frontier Japanese 1st Edition Holo Rayquaza #78
-`rayquaza-japanese-beat-of-frontier-1st-edition-holo-78` · checked 2026-12-16 · -
+`rayquaza-japanese-beat-of-frontier-1st-edition-holo-78` · checked 2026-12-17 · https://alt.xyz/itm/002e7838-3395-45ea-8c4c-aec953779387/sold
 
-- **PSA 10**: 14 sales, newest 2026-12-13 at $829
+- **PSA 10**: 14 sales, newest 2026-12-13 at $1,012
 - **PSA 9**: 16 sales, newest 2026-11-29 at $325
-- **CGC 10**: 1 sale, newest 2026-11-30 at $1,700
+- **PSA 8**: 15 sales, newest 2026-12-09 at $138
+- **PSA 7**: 13 sales, newest 2026-12-14 at $97
+- **PSA 6**: 9 sales, newest 2026-12-13 at $73
+- **PSA 5**: 5 sales, newest 2026-12-12 at $63
+- **PSA 4**: 1 sale, newest 2026-12-03 at $75
+- **PSA 1**: 4 sales, newest 2026-10-06 at $100
+- **CGC 10**: 7 sales, newest 2026-11-30 at $1,700
+- **CGC 9**: 4 sales, newest 2026-11-01 at $138
+- **CGC 8.5**: 2 sales, newest 2026-11-15 at $65
+- **CGC 8**: 1 sale, newest 2024-12-18 at $13
+- **CGC 7**: 2 sales, newest 2026-09-17 at $90
+- **BGS 10**: 2 sales, newest 2025-04-06 at $128
+- **BGS 9**: 2 sales, newest 2026-08-05 at $300
+- **BGS 8.5**: 1 sale, newest 2026-05-11 at $196
+- **BGS 6.5**: 3 sales, newest 2025-12-21 at $19
+- **CGC 6**: 1 sale, newest 2026-11-14 at $80
+- **CGC 6.5**: 1 sale, newest 2025-01-26 at $32
+- **CGC 7.5**: 1 sale, newest 2026-11-08 at $64
+- **CGC Pristine 10**: 3 sales, newest 2026-06-26 at $1,925
 
 ## 2009 Pokémon Beat of the Frontier Japanese 1st Edition Holo Rayquaza C Lv X #079
 `rayquaza-c-lv-x-japanese-beat-of-frontier-1st-edition-holo-79` · checked 2026-12-17 · https://alt.xyz/itm/78631244-7195-4623-85b5-ec657e334653/sold
@@ -62301,12 +62319,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 2 sales, newest 2026-11-27 at $214
 
 ## 2009 Pokémon Platinum Rising Rivals Reverse Foil Snorlax #33
-`snorlax-platinum-rising-rivals-reverse-holo-33` · checked 2026-12-16 · -
+`snorlax-platinum-rising-rivals-reverse-holo-33` · checked 2026-12-17 · https://alt.xyz/itm/c6f84af0-6230-48c7-8dd3-791534192a16/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-01 at $1,800
+- **PSA 9**: 9 sales, newest 2026-10-01 at $1,800
+- **PSA 8**: 6 sales, newest 2026-03-18 at $256
 - **PSA 7**: 1 sale, newest 2026-09-27 at $211
-- **CGC 10**: 1 sale, newest 2026-09-30 at $2,499
-- **CGC 9**: 1 sale, newest 2026-09-29 at $499
+- **PSA 6**: 1 sale, newest 2026-05-21 at $55
+- **CGC 10**: 4 sales, newest 2026-09-30 at $2,499
+- **CGC 9**: 2 sales, newest 2026-09-29 at $499
+- **CGC 8.5**: 1 sale, newest 2025-11-08 at $50
+- **CGC Authentic**: 1 sale, newest 2026-09-13 at $41
 
 ## 2009 Pokémon Platinum Rising Rivals Reverse Holo Darkrai G #3
 `darkrai-g-platinum-rising-rivals-reverse-holo-3` · checked 2026-12-17 · https://alt.xyz/itm/99438169-0932-4d21-b68c-1a277d1595c2/sold
