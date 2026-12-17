@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 335184 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 335246 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -60208,16 +60208,31 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 4 sales, newest 2026-12-01 at $200
 
 ## 2009 Pokémon Legend Promo Japanese Random Basic Pack Holo Gyarados #004LP
-`gyarados-japanese-legend-promo-holo-4` · checked 2026-12-16 · -
+`gyarados-japanese-legend-promo-holo-4` · checked 2026-12-17 · https://alt.xyz/itm/39736742-7679-4173-9e14-a5a7e9995062/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-13 at $1,293
-- **PSA 9**: 16 sales, newest 2026-12-13 at $261
-- **PSA 8**: 11 sales, newest 2026-12-13 at $213
-- **PSA 7**: 3 sales, newest 2026-11-08 at $207
-- **CGC 10**: 1 sale, newest 2026-12-14 at $404
-- **CGC 9**: 2 sales, newest 2026-11-29 at $250
-- **CGC 8.5**: 2 sales, newest 2026-10-21 at $299
+- **PSA 10**: 15 sales, newest 2026-12-13 at $1,293
+- **PSA 9**: 14 sales, newest 2026-12-13 at $261
+- **PSA 8**: 16 sales, newest 2026-12-13 at $213
+- **PSA 7**: 15 sales, newest 2026-12-15 at $135
+- **PSA 6**: 6 sales, newest 2026-12-15 at $126
+- **PSA 5**: 6 sales, newest 2026-10-08 at $117
+- **PSA 4**: 2 sales, newest 2025-11-11 at $36
+- **PSA 3**: 2 sales, newest 2026-10-14 at $100
+- **PSA 1**: 8 sales, newest 2026-12-11 at $116
+- **CGC 10**: 4 sales, newest 2026-12-14 at $404
+- **CGC 9**: 5 sales, newest 2026-11-29 at $250
+- **CGC 8.5**: 5 sales, newest 2026-10-21 at $299
+- **CGC 8**: 3 sales, newest 2026-03-03 at $100
+- **CGC 7**: 1 sale, newest 2026-04-16 at $64
 - **BGS 9.5**: 1 sale, newest 2026-11-11 at $586
+- **BGS 9**: 2 sales, newest 2025-07-07 at $44
+- **CGC 3**: 1 sale, newest 2026-04-01 at $39
+- **CGC 3.5**: 1 sale, newest 2023-12-17 at $19
+- **CGC 4**: 1 sale, newest 2026-11-08 at $50
+- **CGC 5**: 1 sale, newest 2026-07-16 at $32
+- **CGC 6**: 1 sale, newest 2026-08-23 at $31
+- **CGC 7.5**: 3 sales, newest 2026-04-02 at $60
+- **PSA 1.5**: 1 sale, newest 2026-08-08 at $200
 
 ## 2009 Pokémon Legend Promo Japanese Reviving Legends Prize Holo Houndour #050LP
 `houndour-japanese-legend-promo-holo-50` · checked 2026-12-16 · -
