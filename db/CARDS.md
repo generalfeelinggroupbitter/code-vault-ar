@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 343619 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 343708 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -58980,9 +58980,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-09 at $305
 
 ## 2009 Pokémon Arceus Lv.X Deck: Grass and Fire Japanese 1st Edition Arceus #8
-`arceus-japanese-lv-deck-grass-fire-1st-edition-8` · checked 2026-12-16 · -
+`arceus-japanese-lv-deck-grass-fire-1st-edition-8` · checked 2026-12-17 · https://alt.xyz/itm/a8bd93ee-f649-456b-86f0-2fd62ecacfd4/sold
 
-- **PSA 10**: 16 sales, newest 2026-11-28 at $212
+- **PSA 10**: 16 sales, newest 2026-11-28 at $275
+- **PSA 9**: 16 sales, newest 2026-12-03 at $71
+- **PSA 8**: 10 sales, newest 2026-07-26 at $18
+- **PSA 7**: 10 sales, newest 2026-10-30 at $52
+- **PSA 6**: 4 sales, newest 2026-06-23 at $100
+- **PSA 5**: 3 sales, newest 2025-12-26 at $24
+- **PSA 4**: 1 sale, newest 2023-10-02 at $10
+- **PSA 1**: 2 sales, newest 2026-08-02 at $80
+- **CGC 10**: 9 sales, newest 2026-10-04 at $67
+- **CGC 9.5**: 3 sales, newest 2026-03-22 at $30
+- **CGC 9**: 3 sales, newest 2026-08-30 at $19
+- **CGC 8.5**: 4 sales, newest 2025-12-03 at $14
+- **CGC 8**: 3 sales, newest 2026-11-15 at $22
+- **BGS 9**: 4 sales, newest 2026-05-03 at $45
+- **CGC 5.5**: 1 sale, newest 2024-07-14 at $10
+- **CGC 6.5**: 2 sales, newest 2026-09-08 at $27
+- **CGC 7.5**: 1 sale, newest 2025-12-21 at $3
+- **CGC Authentic**: 1 sale, newest 2026-11-01 at $12
+- **CGC Pristine 10**: 8 sales, newest 2026-06-25 at $300
 
 ## 2009 Pokémon Arceus Reverse Holo Gulpin #40
 `gulpin-arceus-reverse-holo-40` · checked 2026-12-17 · https://alt.xyz/itm/a2f54623-01f3-454b-94ce-9468ff76775a/sold
@@ -64154,10 +64172,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7**: 1 sale, newest 2026-03-06 at $30
 
 ## 2009 Pokémon Platinum Supreme Victors Reverse Holo Buneary #94
-`buneary-platinum-supreme-victors-reverse-holo-94` · checked 2026-12-16 · -
+`buneary-platinum-supreme-victors-reverse-holo-94` · checked 2026-12-17 · https://alt.xyz/itm/0fac9605-8e11-415b-b050-368e7bd5d2c2/sold
 
-- **PSA 8**: 1 sale, newest 2026-10-24 at $280
+- **PSA 8**: 2 sales, newest 2026-10-24 at $280
+- **PSA 6**: 1 sale, newest 2026-11-01 at $10
+- **PSA 5**: 1 sale, newest 2025-11-07 at $8
 - **CGC 10**: 1 sale, newest 2026-09-28 at $400
+- **CGC 8**: 1 sale, newest 2026-03-17 at $16
 
 ## 2009 Pokémon Platinum Supreme Victors Reverse Holo Charizard G #20
 `charizard-g-platinum-supreme-victors-reverse-holo-20` · checked 2026-12-17 · https://alt.xyz/itm/2948c860-50be-400b-8d35-9d6f5e4d4adb/sold
