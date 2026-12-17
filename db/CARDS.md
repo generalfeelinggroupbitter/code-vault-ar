@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 334223 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 334317 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -58420,9 +58420,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-10-20 at $299
 
 ## 2009 Arceus Lv.X Deck Lightning & Psychic Japanese Gengar #006
-`gengar-japanese-arceus-lv-deck-lightning-psychic-6` · checked 2026-12-16 · -
+`gengar-japanese-arceus-lv-deck-lightning-psychic-6` · checked 2026-12-17 · https://alt.xyz/itm/26f660cc-4283-4291-85a8-33f328032492/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-02 at $3,750
+- **PSA 10**: 10 sales, newest 2026-10-02 at $3,750
+- **PSA 9**: 3 sales, newest 2026-09-12 at $306
+- **PSA 8**: 1 sale, newest 2026-01-01 at $65
+- **PSA 1**: 1 sale, newest 2026-06-11 at $200
+- **BGS 8**: 1 sale, newest 2026-04-18 at $118
 
 ## 2009 Beat of the Frontier - Pt3 Japanese Holo 1st Edition Absol G #64
 `absol-g-japanese-beat-of-frontier-1st-edition-holo-64` · checked 2026-12-16 · -
@@ -61550,16 +61554,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-12-03 at $1,129
 
 ## 2009 Pokémon Platinum Reverse Holo Vulpix #SH6
-`vulpix-platinum-reverse-holo-sh6` · checked 2026-12-16 · -
+`vulpix-platinum-reverse-holo-sh6` · checked 2026-12-17 · https://alt.xyz/itm/e8bb3592-7acb-484f-a258-12e05ba5fb57/sold
 
-- **PSA 9**: 5 sales, newest 2026-12-03 at $2,340
-- **PSA 8**: 6 sales, newest 2026-11-25 at $520
-- **PSA 7**: 4 sales, newest 2026-12-08 at $380
-- **PSA 6**: 1 sale, newest 2026-10-30 at $300
+- **PSA 10**: 4 sales, newest 2026-03-22 at $12,995
+- **PSA 9**: 15 sales, newest 2026-12-03 at $2,340
+- **PSA 8**: 16 sales, newest 2026-11-25 at $520
+- **PSA 7**: 16 sales, newest 2026-12-15 at $172
+- **PSA 6**: 11 sales, newest 2026-11-22 at $126
+- **PSA 5**: 7 sales, newest 2026-09-01 at $125
+- **PSA 4**: 2 sales, newest 2026-02-27 at $99
 - **PSA 1**: 1 sale, newest 2026-10-07 at $200
-- **CGC 8.5**: 1 sale, newest 2026-09-30 at $299
-- **CGC 8**: 1 sale, newest 2026-10-01 at $250
-- **CGC 7.5**: 1 sale, newest 2026-10-20 at $425
+- **CGC 10**: 3 sales, newest 2026-09-08 at $2,250
+- **CGC 9**: 2 sales, newest 2026-08-14 at $569
+- **CGC 8.5**: 5 sales, newest 2026-09-30 at $299
+- **CGC 8**: 2 sales, newest 2026-10-01 at $250
+- **CGC 7**: 1 sale, newest 2026-03-22 at $120
+- **BGS 9**: 2 sales, newest 2026-06-28 at $1,000
+- **BGS 8.5**: 2 sales, newest 2025-11-13 at $104
+- **CGC 6**: 2 sales, newest 2025-09-28 at $48
+- **CGC 6.5**: 1 sale, newest 2025-09-28 at $50
+- **CGC 7.5**: 5 sales, newest 2026-10-20 at $425
+- **CGC Authentic**: 1 sale, newest 2026-10-25 at $70
+- **SGC 8.5**: 2 sales, newest 2022-04-24 at $100
 
 ## 2009 Pokémon Platinum Rising Rivals Cosmos Holo Gallade #20
 `gallade-platinum-rising-rivals-cosmos-holo-20` · checked 2026-12-16 · -

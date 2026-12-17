@@ -7624,3 +7624,5 @@ gulpin-arceus-reverse-holo-40 | ONEREAD-DONE | 2026-12-17 | replaced 3 sales (la
 mewtwo-dpt-series-promo-holo-49 | ONEREAD-DONE | 2026-12-17 | replaced 9 sales (last 12 months + Alt's span per grade) with 46 from Alt; pop 19 grades
 gengar-platinum-arceus-reverse-holo-17 | ONEREAD-DONE | 2026-12-17 | replaced 29 sales (last 12 months + Alt's span per grade) with 92 from Alt; pop 28 grades
 absol-g-lv-x-japanese-beat-of-frontier-65 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 25 from Alt; pop 13 grades
+gengar-japanese-arceus-lv-deck-lightning-psychic-6 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 7 grades
+vulpix-platinum-reverse-holo-sh6 | ONEREAD-DONE | 2026-12-17 | replaced 20 sales (last 12 months + Alt's span per grade) with 100 from Alt; pop 32 grades
