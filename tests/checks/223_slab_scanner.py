@@ -64,7 +64,8 @@ def run(w):
         light = arg.endswith("light")
         assert max(errs) < (8 if light else 45), arg + ": the slab's corners were found too far off: " + str(r["errs"])
         assert len(r["used"]) >= 4, arg + ": the tilted frames couldn't be lined up: " + str(r["used"])
-        assert r["corr"] > (0.7 if light else 0.6), arg + ": the scan doesn't look like the slab: %s" % r["corr"]
+        # 17 Dec 20:55 (owner: "the back of my hand is still showing"): the see-through plastic is darkened, so the match is a little lower
+        assert r["corr"] > 0.5, arg + ": the scan doesn't look like the slab: %s" % r["corr"]
         assert r["glareDiff"] <= r["glareDiffOneFrame"] + 3, arg + ": the glare wasn't taken out (blend %s vs one frame %s)" % (r["glareDiff"], r["glareDiffOneFrame"])
         if light: assert r["glareDiff"] < r["glareDiffOneFrame"] * 0.8, arg + ": the glare wasn't taken out (blend %s vs one frame %s)" % (r["glareDiff"], r["glareDiffOneFrame"])
         assert r["ms"] < 8000, arg + ": making the scan took %s ms" % r["ms"]

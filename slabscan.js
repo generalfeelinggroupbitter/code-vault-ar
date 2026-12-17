@@ -73,7 +73,7 @@ export function findQuad(src, guide, opts = {}) {
   let top = null; const gA = gd.w * gd.h, want = opts.aspect || 0.625;
   for (const l of L) for (const r of R) for (const t of T) for (const b of B) {
     // a rectangle seen nearly front-on: opposite sides nearly parallel, and the corners nearly square (a turn in the hand turns all four)
-    if (Math.abs(l.s - r.s) > 0.16 || Math.abs(t.s - b.s) > 0.16 || Math.abs((l.s + r.s) / 2 + (t.s + b.s) / 2) > 0.1) continue;
+    const tol = opts.rectTol || 0.16; if (Math.abs(l.s - r.s) > tol || Math.abs(t.s - b.s) > tol || Math.abs((l.s + r.s) / 2 + (t.s + b.s) / 2) > Math.min(0.1, tol)) continue;
     const qq = [meet(l, t), meet(r, t), meet(r, b), meet(l, b)];
     const wT = dist(qq[0], qq[1]), wB = dist(qq[3], qq[2]), hL = dist(qq[0], qq[3]), hR = dist(qq[1], qq[2]), asp = (wT + wB) / (hL + hR);
     if (Math.abs(asp - want) > 0.05 || wT < gd.w * 0.45 || hL < gd.h * 0.45 || Math.max(wT, wB) / Math.min(wT, wB) > 1.25 || Math.max(hL, hR) / Math.min(hL, hR) > 1.25) continue;
@@ -282,20 +282,72 @@ export function aspectOf(q) {
 // frames: [{src, q}] with the most front-on first. Returns a canvas: the finished scan.
 // The first frame's edges set the crop; every other frame is lined up to it by following points across the slab (so small errors
 // in finding each frame's edges never double the picture), then the frames are blended without glare.
+const expandQ = (q, m) => { const Hn = homography([[0, 0], [1, 0], [1, 1], [0, 1]], q); return Hn ? [[-m, -m], [1 + m, -m], [1 + m, 1 + m], [-m, 1 + m]].map(([x, y]) => applyH(Hn, x, y)) : q; };
 export function scanFromFrames(frames, outW = 1000, info) {
   if (!frames.length) return null;
-  const asp = aspectOf(frames[0].q), W = outW, H = Math.round(outW / asp), sw = 520, sh = Math.round(sw / asp), k = W / sw;
-  const H0 = quadH(frames[0].q, W, H); if (!H0) return null;
+  // 17 Dec 2026 20:55 (owner: "the back is tilted", "the back of my hand is still showing"): the looks are flattened with a margin
+  // around the slab, then polishSlab squares it up on the card inside (a card is an exact rectangle), finds the slab's real edges
+  // and darkens what shows through the clear plastic, like a grader's scan on black
+  const M = 0.09, fr = frames.map((f) => ({ src: f.src, q: expandQ(f.q, M) }));
+  const asp = aspectOf(frames[0].q), W = Math.round(outW * (1 + 2 * M)), H = Math.round((outW / asp) * (1 + 2 * M)), sw = 560, sh = Math.round(sw * H / W), k = W / sw;
+  const H0 = quadH(fr[0].q, W, H); if (!H0) return null;
   const S = [k, 0, 0, 0, k, 0, 0, 0, 1], Si = [1 / k, 0, 0, 0, 1 / k, 0, 0, 0, 1];
-  const refSmall = grayPx(warpH(frames[0].src, mulH(H0, S), sw, sh), sw, sh), list = [warpH(frames[0].src, H0, W, H)], used = [0];
-  for (let i = 1; i < frames.length; i++) {
-    const Hi = quadH(frames[i].q, W, H) || H0, cur = warpH(frames[i].src, mulH(Hi, S), sw, sh);
+  const refSmall = grayPx(warpH(fr[0].src, mulH(H0, S), sw, sh), sw, sh), list = [warpH(fr[0].src, H0, W, H)], used = [0];
+  for (let i = 1; i < fr.length; i++) {
+    const Hi = quadH(fr[i].q, W, H) || H0, cur = warpH(fr[i].src, mulH(Hi, S), sw, sh);
     const R = alignFlat(refSmall, grayPx(cur, sw, sh), sw, sh); if (!R) continue;   // couldn't line it up: leave it out rather than blur
-    // output px -> small ref -> small cur -> output-sized cur -> source
-    list.push(warpH(frames[i].src, mulH(Hi, mulH(S, mulH(R, Si))), W, H)); used.push(i);
+    list.push(warpH(fr[i].src, mulH(Hi, mulH(S, mulH(R, Si))), W, H)); used.push(i);
   }
   if (info) { info.used = used; info.size = [W, H]; }
-  return onWhite(finishScan(fuseFrames(list, W, H), W, H), W, H);
+  const fused = onWhite(fuseFrames(list, W, H), W, H);
+  const pol = polishSlab(fused, M, info) || cropMargin(fused, M);
+  const px = pol.getContext("2d").getImageData(0, 0, pol.width, pol.height).data;
+  return onWhite(finishScan(px, pol.width, pol.height), pol.width, pol.height);
+}
+function cropMargin(c, M) { const W = Math.round(c.width / (1 + 2 * M)), H = Math.round(c.height / (1 + 2 * M)), o = document.createElement("canvas"); o.width = W; o.height = H; o.getContext("2d").drawImage(c, -Math.round(c.width * M / (1 + 2 * M)), -Math.round(c.height * M / (1 + 2 * M))); return o; }
+
+// Square the slab up on the card inside it (a card is an exact 63 x 88 mm rectangle, so if it isn't square the whole picture is tilted),
+// then crop off the margin and darken what shows through the clear plastic. Returns a canvas, or null to keep the plain crop.
+export function polishSlab(src, M, info) {
+  const sw0 = src.width, sh0 = src.height;
+  const cw0 = sw0 * 0.62, guide = { x: (sw0 - cw0) / 2, y: sh0 * 0.36, w: cw0, h: cw0 / 0.716 };
+  const card = findQuad(src, guide, { aspect: 0.716, maxSide: 480, rectTol: 0.06 });
+  if (!card) { if (info) info.polish = "no card"; return null; }
+  const cwd = (dist(card[0], card[1]) + dist(card[3], card[2])) / 2, chd = (dist(card[0], card[3]) + dist(card[1], card[2])) / 2;
+  if (cwd < sw0 * 0.48 || cwd > sw0 * 0.8 || Math.abs(cwd / chd - 0.716) > 0.035) { if (info) info.polish = "card unsure"; return null; }
+  // the card, made exactly rectangular where it is (same middle, same size): the small turn or tilt left over is taken out of everything
+  const cx = card.reduce((t, p) => t + p[0], 0) / 4, cy = card.reduce((t, p) => t + p[1], 0) / 4, w2 = cwd / 2, h2 = cwd / 0.716 / 2;
+  const rect = [[cx - w2, cy - h2], [cx + w2, cy - h2], [cx + w2, cy + h2], [cx - w2, cy + h2]];
+  const Hc = homography(rect, card); if (!Hc) return null;
+  for (let i = 0; i < 4; i++) if (dist(rect[i], card[i]) > sw0 * 0.06) { if (info) info.polish = "too big a change"; return null; }   // a big change means the card was misread
+  const fixed = warpH(src, Hc, sw0, sh0);
+  const ox = Math.round(sw0 * M / (1 + 2 * M)), oy = Math.round(sh0 * M / (1 + 2 * M)), W = sw0 - 2 * ox, H = sh0 - 2 * oy;
+  const out = document.createElement("canvas"); out.width = W; out.height = H; const g = out.getContext("2d");
+  const tmp = document.createElement("canvas"); tmp.width = sw0; tmp.height = sh0; tmp.getContext("2d").putImageData(new ImageData(fixed, sw0, sh0), 0, 0);
+  g.drawImage(tmp, -ox, -oy);
+  // what shows through the clear plastic beside and below the card (a hand, the table) goes dark grey, like a grader's scan on black
+  const d = g.getImageData(0, 0, W, H), p = d.data, c0 = cx - w2 - ox, c1 = cx + w2 - ox, r0 = cy - h2 - oy, r1 = cy + h2 - oy;
+  const lab = labelBox(p, W, H, r0, c0, c1), rim = Math.round(W * 0.014), pad = Math.round(W * 0.008);
+  for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) {
+    if (x > c0 - pad && x < c1 + pad && y > r0 - pad && y < r1 + pad) continue;   // the card
+    if (lab ? x > lab[0] && x < lab[2] && y > lab[1] && y < lab[3] : y < r0 - pad) continue;   // the label (or, if it can't be found, everything above the card)
+    const edge = x < rim || y < rim || x >= W - rim || y >= H - rim;   // the slab's own edge stays a little lighter, like on a grader's scan
+    const o = (y * W + x) * 4, L = p[o] * 0.3 + p[o + 1] * 0.59 + p[o + 2] * 0.11, v = edge ? 30 + L * 0.45 : 16 + L * 0.25; p[o] = p[o + 1] = p[o + 2] = v;
+  }
+  g.putImageData(d, 0, 0);
+  if (info) { info.polish = "ok"; info.card = card; }
+  return out;
+}
+// the label: the band above the card where the rows are mostly bright or busy (printing); returns [x0, y0, x1, y1] or null
+function labelBox(p, W, H, cardTop, cx0, cx1) {
+  const y1max = Math.round(cardTop - W * 0.02), rows = [];
+  for (let y = Math.round(W * 0.03); y < y1max; y++) { let n = 0, c = 0; for (let x = Math.round(cx0); x < cx1; x += 2) { const o = (y * W + x) * 4, L = p[o] * 0.3 + p[o + 1] * 0.59 + p[o + 2] * 0.11; if (L > 140) n++; c++; } rows.push([y, n / c]); }
+  let bs = -1, be = -1, s = -1; for (const [y, f] of rows) { if (f > 0.45) { if (s < 0) s = y; if (y - s > be - bs) { bs = s; be = y; } } else s = -1; }
+  if (bs < 0 || be - bs < W * 0.08) return null;
+  let xa = cx0, xb = cx1;
+  const colOk = (x) => { let n = 0, c = 0; for (let y = bs; y <= be; y += 2) { const o = (y * W + x) * 4; if (p[o] * 0.3 + p[o + 1] * 0.59 + p[o + 2] * 0.11 > 140) n++; c++; } return n / c > 0.35; };
+  while (xa > W * 0.04 && colOk(Math.round(xa - 2))) xa -= 2; while (xb < W * 0.96 && colOk(Math.round(xb + 2))) xb += 2;
+  const m = W * 0.012; return [xa - m, bs - m, xb + m, be + m];
 }
 
 // ---------- the camera screen ----------
@@ -328,7 +380,7 @@ const CSS = `
 .ssc .intro li b{flex:none;width:30px;height:30px;border-radius:50%;background:#fff;color:#e80012;display:flex;align-items:center;justify-content:center;font-weight:900}
 .ssc .intro .go{background:#fff;color:#e80012;font-size:17px;padding:14px 46px;margin-top:6px}
 .ssc .guide{border-width:3px !important}
-.ssc .res{position:absolute;inset:0;z-index:3;background:#f6f5f2;color:#111;display:flex;flex-direction:column;align-items:center;padding:calc(16px + env(safe-area-inset-top)) 16px calc(16px + env(safe-area-inset-bottom));gap:12px}
+.ssc .res{position:absolute;inset:0;z-index:8;background:#f6f5f2;color:#111;display:flex;flex-direction:column;align-items:center;padding:calc(16px + env(safe-area-inset-top)) 16px calc(16px + env(safe-area-inset-bottom));gap:12px}
 .ssc .res h3{margin:0;font-size:19px;font-weight:800}.ssc .res p{margin:0;font-size:13px;color:#555;text-align:center;max-width:340px}
 .ssc .res img{flex:1;min-height:0;max-width:100%;object-fit:contain;filter:drop-shadow(0 8px 22px rgba(0,0,0,.2))}
 .ssc .busy.flip{font-size:24px;text-align:center}.ssc .busy.flip:before{content:"↻";border:0;width:auto;height:auto;font-size:52px;animation:sscSpin 1.6s ease-in-out infinite}
@@ -336,7 +388,9 @@ const CSS = `
 .ssc .res figure{margin:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;min-width:0;min-height:0;flex:1}
 .ssc .res figure img{flex:0 1 auto;min-height:0;max-height:calc(100% - 26px);max-width:100%;object-fit:contain;filter:drop-shadow(0 8px 22px rgba(0,0,0,.2))}
 .ssc .res figcaption{font-size:12px;font-weight:700;color:#666}
-.ssc .res .row{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
+.ssc .res .row{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;width:100%;max-width:420px}
+.ssc .res .row button{flex:1 1 0;white-space:nowrap;padding:12px 10px;border-radius:14px}
+.ssc .res .row .p{flex:1 1 100%;padding:15px;font-size:16px}
 .ssc .res .p{background:#e80012;color:#fff}.ssc .res .g{background:#e6e5e1;color:#111}
 .ssc .busy{position:absolute;inset:0;z-index:4;display:flex;flex-direction:column;gap:14px;align-items:center;justify-content:center;background:rgba(168,0,13,.85);font-size:18px;font-weight:800}
 .ssc .busy:before{content:"";width:42px;height:42px;border-radius:50%;border:4px solid rgba(255,255,255,.3);border-top-color:#fff;animation:sscSpin .8s linear infinite}
@@ -455,7 +509,7 @@ export function openSlabScanner(opts = {}) {
     }
     const nearGuide = (q, g) => { const gc = [[g.x, g.y], [g.x + g.w, g.y], [g.x + g.w, g.y + g.h], [g.x, g.y + g.h]]; return Math.max(...q.map((p, i) => dist(p, gc[i]))) / g.h < 0.24; };
     // ---- building up the slab: a grid over the slab; a cell counts once it has been seen without glare ----
-    const GW = 12, GH = 19; let coverage = 0, cellMin = null, pool = [], refSh = 0, lastGain = 0, tooFar = 0, seenWay = { l: 0, r: 0, u: 0, d: 0 };
+    const GW = 12, GH = 19; let chk = 0, coverage = 0, cellMin = null, pool = [], refSh = 0, lastGain = 0, tooFar = 0, seenWay = { l: 0, r: 0, u: 0, d: 0 };
     function cellsOf(G, q) {   // mean brightness and blown-out share per grid cell, from the small grey picture
       const k = G.k, qs = q.map(([x, y]) => [x / k, y / k]), Hm = homography([[0, 0], [GW * 4, 0], [GW * 4, GH * 4], [0, GH * 4]], qs); if (!Hm) return null;
       const m = new Float32Array(GW * GH), sat = new Float32Array(GW * GH);
@@ -516,6 +570,7 @@ export function openSlabScanner(opts = {}) {
         if (r && !sameSlab(c, r)) r = null;   // only take it back if it really lines up with the first look (not a hand or case edge)
         if (r && startTrack(c, r)) q = r;
       }
+      if (q && refFlat && ++chk % 6 === 0) { const g = flatGray(c, q); if (!g || (cardNcc(refFlat, g) < 0.2 && cardMatch(refFlat, g) < 0.3)) { q = null; trk = null; } }   // every few looks: is it still this side of the slab?
       outline(q); shade.classList.toggle("ok", !!q);
       if (!q) {
         if (now - seen > 1200) hint("Bring it back into the box", "Then keep tilting slowly");
@@ -558,7 +613,14 @@ export function openSlabScanner(opts = {}) {
     function cardNcc(A, B) { let ma = 0, mb = 0, n = 0; for (let y = Math.round(RH * 0.32); y < RH * 0.9; y += 2) for (let x = Math.round(RW * 0.15); x < RW * 0.85; x += 2) { ma += A[y * RW + x]; mb += B[y * RW + x]; n++; }
       ma /= n; mb /= n; let sab = 0, saa = 0, sbb = 0; for (let y = Math.round(RH * 0.32); y < RH * 0.9; y += 2) for (let x = Math.round(RW * 0.15); x < RW * 0.85; x += 2) { const a = A[y * RW + x] - ma, b = B[y * RW + x] - mb; sab += a * b; saa += a * a; sbb += b * b; }
       return sab / Math.sqrt(saa * sbb || 1); }
-    const sameSide = (a, b, c, q) => { if (!frontFlat || !c || !q) return false; const g = flatGray(c, q); return !!g && cardNcc(frontFlat, g) > 0.5; };
+    function cardMatch(A, B) {   // points on the card in A followed into B: most of them agree only if it's the same picture
+      const pts = kCorners(A, RW, RH, { x0: RW * 0.15, y0: RH * 0.33, x1: RW * 0.85, y1: RH * 0.9 }, 120); if (pts.length < 20) return 0;
+      const PA = kPyr(A, RW, RH, 3), PB = kPyr(B, RW, RH, 3), flat = []; for (const [x, y] of pts) flat.push(x, y);
+      const fw = kLk(PA, PB, flat, 5, 10); let ok = 0;
+      for (let i = 0; i < pts.length; i++) if (isFinite(fw[2 * i]) && Math.hypot(fw[2 * i] - pts[i][0], fw[2 * i + 1] - pts[i][1]) < 6) ok++;
+      return ok / pts.length;
+    }
+    const sameSide = (a, b, c, q) => { if (!frontFlat || !c || !q) return false; const g = flatGray(c, q); return !!g && (cardNcc(frontFlat, g) > 0.6 || cardMatch(frontFlat, g) > 0.45); };
     async function finish() {
       clearTimeout(timer); const b = document.createElement("div"); b.className = "busy"; b.textContent = side === "back" ? "Making your scans…" : "Making your scan…"; root.appendChild(b);
       await new Promise((r) => setTimeout(r, 30));
