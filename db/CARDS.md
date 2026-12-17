@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 336653 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 336781 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -59385,15 +59385,31 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 4 sales, newest 2026-11-08 at $20
 
 ## 2009 Pokémon Diamond and Pearl Black Star Promo Arceus Collector's Tins Holo Arceus Lv X #DP56
-`arceus-lv-x-star-collectors-tins-promo-holo-dp56` · checked 2026-12-16 · -
+`arceus-lv-x-star-collectors-tins-promo-holo-dp56` · checked 2026-12-17 · https://alt.xyz/itm/d457368e-4e75-4ca4-8a3a-29405fc273bb/sold
 
-- **PSA 9**: 2 sales, newest 2026-11-08 at $2,130
-- **PSA 8**: 6 sales, newest 2026-11-18 at $725
-- **PSA 7**: 9 sales, newest 2026-11-22 at $225
-- **PSA 6**: 3 sales, newest 2026-11-05 at $200
-- **CGC 9**: 1 sale, newest 2026-11-08 at $431
+- **PSA 10**: 5 sales, newest 2023-12-08 at $3,000
+- **PSA 9**: 16 sales, newest 2026-11-08 at $2,130
+- **PSA 8**: 15 sales, newest 2026-11-18 at $725
+- **PSA 7**: 16 sales, newest 2026-12-15 at $262
+- **PSA 6**: 14 sales, newest 2026-11-29 at $114
+- **PSA 5**: 10 sales, newest 2026-12-08 at $99
+- **PSA 4**: 2 sales, newest 2026-06-20 at $45
+- **PSA 3**: 7 sales, newest 2026-11-03 at $93
+- **PSA 1**: 5 sales, newest 2026-12-14 at $80
+- **CGC 9**: 4 sales, newest 2026-11-08 at $431
+- **CGC 8.5**: 6 sales, newest 2026-09-12 at $345
+- **CGC 8**: 3 sales, newest 2026-04-03 at $113
+- **CGC 7**: 5 sales, newest 2026-11-08 at $172
 - **BGS 8**: 1 sale, newest 2026-09-18 at $300
-- **CGC 7.5**: 1 sale, newest 2026-10-11 at $396
+- **BGS 7**: 1 sale, newest 2023-07-02 at $16
+- **CGC 3**: 1 sale, newest 2026-11-22 at $41
+- **CGC 6**: 4 sales, newest 2026-09-20 at $54
+- **CGC 6.5**: 1 sale, newest 2024-12-23 at $16
+- **CGC 7.5**: 3 sales, newest 2026-10-11 at $396
+- **CGC Authentic**: 3 sales, newest 2026-11-08 at $67
+- **PSA 8.5**: 1 sale, newest 2025-01-28 at $90
+- **SGC 7**: 1 sale, newest 2023-11-28 at $13
+- **SGC 9**: 2 sales, newest 2026-07-07 at $175
 
 ## 2009 Pokémon Diamond and Pearl Black Star Promo Cresselia #DP51
 `cresselia-star-promo-dp51` · checked 2026-12-17 · https://alt.xyz/itm/112311d4-181b-4db4-8d71-2e3af96a3423/sold
@@ -60435,9 +60451,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 10**: 1 sale, newest 2026-12-05 at $1,000
 
 ## 2009 Pokémon Legend Soulsilver Collection Reverse Foil 1st Edition Japanese Crobat #037
-`crobat-japanese-legend-collection-1st-edition-reverse-holo-37` · checked 2026-12-16 · -
+`crobat-japanese-legend-collection-1st-edition-reverse-holo-37` · checked 2026-12-17 · https://alt.xyz/itm/a7b26927-0a97-4306-a3de-7998a4f89d1d/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-14 at $1,009
+- **PSA 10**: 15 sales, newest 2026-11-14 at $1,009
+- **PSA 9**: 7 sales, newest 2026-09-11 at $108
+- **PSA 8**: 4 sales, newest 2026-08-31 at $75
+- **PSA 7**: 1 sale, newest 2026-06-17 at $105
+- **CGC 8.5**: 1 sale, newest 2026-10-24 at $61
 
 ## 2009 Pokémon Legend Soulsilver Collection Reverse Foil 1st Edition Japanese Gyarados #023
 `gyarados-japanese-legend-collection-1st-edition-reverse-holo-23` · checked 2026-12-16 · -

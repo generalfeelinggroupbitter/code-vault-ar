@@ -7723,3 +7723,5 @@ mudkip-platinum-supreme-victors-reverse-holo-116 | ONEREAD-DONE | 2026-12-17 | r
 gengar-gl-platinum-rising-rivals-reverse-holo-40 | ONEREAD-DONE | 2026-12-17 | replaced 18 sales (last 12 months + Alt's span per grade) with 92 from Alt; pop 24 grades
 rayquaza-japanese-beat-of-frontier-1st-edition-holo-78 | ONEREAD-DONE | 2026-12-17 | replaced 31 sales (last 12 months + Alt's span per grade) with 107 from Alt; pop 30 grades
 snorlax-platinum-rising-rivals-reverse-holo-33 | ONEREAD-DONE | 2026-12-17 | replaced 4 sales (last 12 months + Alt's span per grade) with 25 from Alt; pop 20 grades
+crobat-japanese-legend-collection-1st-edition-reverse-holo-37 | ONEREAD-DONE | 2026-12-17 | replaced 3 sales (last 12 months + Alt's span per grade) with 28 from Alt; pop 14 grades
+arceus-lv-x-star-collectors-tins-promo-holo-dp56 | ONEREAD-DONE | 2026-12-17 | replaced 23 sales (last 12 months + Alt's span per grade) with 126 from Alt; pop 31 grades
