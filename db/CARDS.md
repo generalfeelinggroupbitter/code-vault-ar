@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 336405 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 336478 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -58439,9 +58439,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 11 sales, newest 2026-10-29 at $741
 
 ## 2009 Beat of the Frontier - Pt3 Japanese Holo Electivire Fb Lv X #39
-`electivire-fb-lv-x-japanese-beat-of-frontier-holo-39` · checked 2026-12-16 · -
+`electivire-fb-lv-x-japanese-beat-of-frontier-holo-39` · checked 2026-12-17 · https://alt.xyz/itm/cfa2d57b-6f44-4eba-807f-c272a1bd12a7/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-18 at $2,750
+- **PSA 10**: 14 sales, newest 2026-10-18 at $2,750
+- **PSA 9**: 10 sales, newest 2026-03-14 at $51
+- **PSA 8**: 1 sale, newest 2024-03-24 at $24
+- **PSA 6**: 1 sale, newest 2024-11-01 at $11
+- **CGC 10**: 2 sales, newest 2026-02-15 at $125
+- **CGC 9**: 1 sale, newest 2025-08-10 at $32
 
 ## 2009 Heartgold Collection - L1 (Red) Japanese Holo 1st Edition Smoochum #37
 `smoochum-japanese-collection-l1-red-1st-edition-holo-37` · checked 2026-12-16 · -
@@ -62430,10 +62435,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 8**: 1 sale, newest 2026-09-20 at $399
 
 ## 2009 Pokémon Platinum Supreme Victors Crosshatch Holo Pokemon League Butterfree Fb #17
-`butterfree-fb-platinum-supreme-victors-holo-17` · checked 2026-12-16 · -
+`butterfree-fb-platinum-supreme-victors-holo-17` · checked 2026-12-17 · https://alt.xyz/itm/902d2215-f7c0-48f6-9b43-9ab503f337ad/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-06 at $1,200
-- **PSA 9**: 1 sale, newest 2026-11-04 at $200
+- **PSA 10**: 14 sales, newest 2026-12-06 at $1,200
+- **PSA 9**: 16 sales, newest 2026-12-10 at $74
+- **PSA 8**: 16 sales, newest 2026-12-15 at $60
+- **PSA 7**: 4 sales, newest 2026-07-26 at $20
+- **PSA 5**: 1 sale, newest 2023-08-14 at $7
+- **PSA 8.5**: 1 sale, newest 2026-10-29 at $120
 
 ## 2009 Pokémon Platinum Supreme Victors Crosshatch-2009 National Championships-Staff Garchomp #5
 `garchomp-platinum-supreme-victors-staff-5` · checked 2026-12-16 · -

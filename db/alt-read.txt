@@ -7717,3 +7717,5 @@ garchomp-c-supreme-victors-staff-holo-60 | MACHINE-RETRY | 2026-12-17 | re-queue
 drifblim-fb-japanese-promo-17 | MACHINE-RETRY | 2026-12-17 | re-queued: Alt returned blank searches from ~09:47 in the 09:21 shift, so 'Alt showed: nothing' was not a real miss
 arceus-japanese-advent-of-1st-edition-holo-76 | MACHINE-RETRY | 2026-12-17 | re-queued: Alt returned blank searches from ~09:47 in the 09:21 shift, so 'Alt showed: nothing' was not a real miss
 charizard-g-half-deck-japaese-1st-edition-holo-1 | MACHINE-RETRY | 2026-12-17 | re-queued: Alt returned blank searches from ~09:47 in the 09:21 shift, so 'Alt showed: nothing' was not a real miss
+electivire-fb-lv-x-japanese-beat-of-frontier-holo-39 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 29 from Alt; pop 10 grades
+butterfree-fb-platinum-supreme-victors-holo-17 | ONEREAD-DONE | 2026-12-17 | replaced 6 sales (last 12 months + Alt's span per grade) with 52 from Alt; pop 10 grades
