@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 338854 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 338943 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -59927,7 +59927,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-03 at $898
 
 ## 2009 Pokémon Japanese Dpt-P Promo Pokemon Sunday Lucario #15
-`lucario-japanese-dpt-p-promo-15` · checked 2026-12-16 · -
+`lucario-japanese-dpt-p-promo-15` · checked 2026-12-17 · https://alt.xyz/itm/9f7372a0-8d26-4b6b-a837-123510042e43/sold
 
 - **PSA 10**: 1 sale, newest 2026-11-22 at $1,150
 - **PSA 9**: 2 sales, newest 2026-11-05 at $275
@@ -60954,11 +60954,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 1 sale, newest 2022-01-26 at $40
 
 ## 2009 Pokémon Movie Commemoration Random Pack Japanese Spiky-Eared Pichu #11
-`spiky-eared-pichu-japanese-movie-commemoration-random-pack-11` · checked 2026-12-16 · -
+`spiky-eared-pichu-japanese-movie-commemoration-random-pack-11` · checked 2026-12-17 · https://alt.xyz/itm/28ff951b-6267-4122-8ca1-c95f43f60eaf/sold
 
-- **PSA 10**: 15 sales, newest 2026-11-20 at $710
-- **PSA 9**: 9 sales, newest 2026-12-01 at $203
-- **CGC 10**: 1 sale, newest 2026-11-05 at $701
+- **PSA 10**: 16 sales, newest 2026-12-16 at $700
+- **PSA 9**: 16 sales, newest 2026-12-16 at $174
+- **PSA 8**: 16 sales, newest 2026-12-09 at $104
+- **PSA 7**: 9 sales, newest 2026-10-24 at $51
+- **PSA 6**: 9 sales, newest 2026-11-21 at $80
+- **PSA 5**: 5 sales, newest 2026-11-23 at $100
+- **PSA 3**: 2 sales, newest 2022-12-05 at $7
+- **PSA 1**: 1 sale, newest 2026-02-15 at $110
+- **CGC 10**: 6 sales, newest 2026-11-05 at $701
+- **CGC 9.5**: 1 sale, newest 2024-10-15 at $26
+- **CGC 9**: 5 sales, newest 2026-07-08 at $145
+- **CGC 8.5**: 3 sales, newest 2026-03-05 at $80
+- **CGC 8**: 3 sales, newest 2026-12-01 at $68
+- **BGS 9.5**: 1 sale, newest 2024-04-14 at $54
+- **BGS Black Label 10**: 1 sale, newest 2024-08-14 at $697
+- **CGC 4**: 1 sale, newest 2025-09-28 at $11
+- **CGC 4.5**: 1 sale, newest 2025-11-24 at $14
+- **CGC 5**: 2 sales, newest 2026-03-11 at $42
+- **CGC 5.5**: 1 sale, newest 2026-03-11 at $46
+- **CGC 6.5**: 2 sales, newest 2025-07-27 at $13
+- **CGC 7.5**: 2 sales, newest 2026-08-02 at $82
+- **CGC Authentic**: 3 sales, newest 2026-08-09 at $44
+- **CGC Pristine 10**: 7 sales, newest 2026-09-27 at $660
+- **SGC 7.5**: 1 sale, newest 2022-10-21 at $16
 
 ## 2009 Pokémon Platinum Arceus #1 Charizard Cracked Ice Holo
 `charizard-platinum-arceus-cracked-ice-holo-1` · checked 2026-12-16 · https://alt.xyz/itm/b5ac9ec5-f754-4248-a3d0-a1e8b4026a31/sold
