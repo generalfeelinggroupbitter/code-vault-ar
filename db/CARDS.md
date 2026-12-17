@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 334317 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 334455 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -60330,12 +60330,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-12-13 at $340
 
 ## 2009 Pokémon Melee Scramble Japanese Zapdos #8
-`zapdos-japanese-melee-scramble-8` · checked 2026-12-16 · -
+`zapdos-japanese-melee-scramble-8` · checked 2026-12-17 · https://alt.xyz/itm/8145aefe-e957-435b-843d-e4bb9047ffa0/sold
 
-- **PSA 10**: 9 sales, newest 2026-11-22 at $3,360
-- **PSA 9**: 4 sales, newest 2026-11-30 at $510
+- **PSA 10**: 16 sales, newest 2026-12-10 at $2,700
+- **PSA 9**: 16 sales, newest 2026-11-30 at $510
+- **PSA 8**: 2 sales, newest 2026-09-15 at $377
 - **PSA 7**: 2 sales, newest 2026-11-26 at $350
+- **PSA 5**: 1 sale, newest 2021-05-29 at $41
+- **PSA 4**: 1 sale, newest 2024-07-05 at $17
+- **PSA 1**: 3 sales, newest 2026-08-30 at $256
+- **CGC 10**: 2 sales, newest 2026-08-30 at $899
 - **BGS 8.5**: 1 sale, newest 2026-11-08 at $384
+- **CGC 5.5**: 3 sales, newest 2026-12-10 at $158
+- **CGC 7.5**: 1 sale, newest 2026-11-01 at $144
+- **CGC Pristine 10**: 1 sale, newest 2025-08-27 at $800
 
 ## 2009 Pokémon Melee! Scramble Japanese Mew #010
 `mew-japanese-melee-scramble-10` · checked 2026-12-17 · https://alt.xyz/itm/f2865851-36ca-4e60-a3e7-f8abcae0559f/sold
@@ -62622,12 +62630,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 7 sales, newest 2026-12-09 at $218
 
 ## 2009 Pokémon Platinum Supreme Victors Promo Crosshatch Pokemon League Holo Arcanine G #15
-`arcanine-g-platinum-supreme-victors-promo-holo-15` · checked 2026-12-16 · -
+`arcanine-g-platinum-supreme-victors-promo-holo-15` · checked 2026-12-17 · https://alt.xyz/itm/12be372e-2526-49ba-94eb-d3632367319d/sold
 
-- **PSA 10**: 7 sales, newest 2026-11-25 at $866
-- **PSA 9**: 3 sales, newest 2026-12-06 at $280
-- **PSA 8**: 1 sale, newest 2026-10-27 at $207
-- **CGC 10**: 1 sale, newest 2026-12-08 at $400
+- **PSA 10**: 16 sales, newest 2026-11-25 at $866
+- **PSA 9**: 15 sales, newest 2026-12-10 at $193
+- **PSA 8**: 15 sales, newest 2026-11-14 at $55
+- **PSA 7**: 9 sales, newest 2026-11-26 at $30
+- **PSA 6**: 1 sale, newest 2026-11-08 at $59
+- **PSA 5**: 1 sale, newest 2022-07-30 at $22
+- **CGC 10**: 14 sales, newest 2026-12-08 at $400
+- **CGC 9.5**: 6 sales, newest 2026-10-14 at $75
+- **CGC 9**: 16 sales, newest 2026-11-26 at $56
+- **CGC 8.5**: 11 sales, newest 2026-12-07 at $160
+- **CGC 8**: 4 sales, newest 2026-07-01 at $20
+- **BGS 9**: 1 sale, newest 2023-11-19 at $50
+- **CGC 6.5**: 1 sale, newest 2026-04-12 at $12
+- **CGC 7.5**: 3 sales, newest 2026-10-21 at $20
+- **CGC Authentic**: 1 sale, newest 2026-03-29 at $14
+- **CGC Pristine 10**: 2 sales, newest 2026-10-18 at $1,080
+- **PSA 8.5**: 1 sale, newest 2026-07-26 at $54
 
 ## 2009 Pokémon Platinum Supreme Victors Promo Pokemon League Crosshatch Holo Skarmory Fb #83
 `skarmory-fb-platinum-supreme-victors-promo-holo-83` · checked 2026-12-16 · -
