@@ -9,7 +9,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TODAY = datetime.date.today()
 TEN_OVER_NINE = 5.8          # typical PSA 10 / PSA 9 price multiple measured on our own database (5 Dec 2026)
 TIERS = [("entry", "Under $1,000", 0, 1000), ("budget", "$1,000 to $5,000", 1000, 5000), ("mid", "$5,000 to $10,000", 5000, 10000), ("top", "$10,000 and more", 10000, 1e12)]   # owner, 9 Dec 2026: an under-$1k band too
-WEIGHTS = dict(popularity=.20, priceGap=.20, population=.15, setTier=.15, newSets=.10, salesPerWeek=.10, risk=.10)   # owner, 9 Dec 2026: five criteria, then sales per week and price swings added
+WEIGHTS = dict(popularity=.30, priceGap=.15, population=.25, setTier=.10, newSets=.05, salesPerWeek=.05, risk=.10)   # owner, 17 Dec 2026: "scarcity and popularity should be very very important" (were 20% and 15%)   # owner, 9 Dec 2026: five criteria, then sales per week and price swings added
 POLL = json.load(open(os.path.join(ROOT, "db", "popularity.json")))
 UPCOMING = json.load(open(os.path.join(ROOT, "db", "upcoming.json")))
 
@@ -363,9 +363,9 @@ def build():
             mc_ = month_change(c["d"]); crash = mc_ is not None and mc_ < -0.25 and not _keeper(c)
             _l6 = [p_ for _, p_ in sales_of(c["d"], "PSA 10", 120)[:6]]   # newest first
             if len(_l6) >= 5 and all(_l6[i] <= _l6[i + 1] for i in range(len(_l6) - 1)) and _l6[0] < 0.75 * _l6[-1]: crash = True   # still falling: every sale lower than the one before, 25%+ in all (owner chose Arcanine over the Vending Eevee, 16 Dec 2026 17:43)   # more than a quarter off in a month, and not rare+popular+good set: a falling knife
-            fit = b_["score"] + 2 * (r_["popularity"]["stars"] or 0) + (r_["population"]["stars"] or 0) + 2 * (r_["risk"]["stars"] or 0)   # the best investment: buy signals, a Pokémon people want (x2), scarce, steady (x2)
-            sp_ = supply_of(c); fit += 1 if sp_["held"] else 0
-            return dict(buy=b_["score"] if (cheap and steady and not crash and not sp_["flood"] and not sp_["thin"]) else 0, sup=sp_, pop=r_["popularity"]["stars"], new=r_["newSets"]["stars"] >= 5, ov=ov_, fit=fit, disc=(1 - c["last"] / f_["lo"]) if f_ else 0)
+            fit = b_["score"] + 3 * (r_["popularity"]["stars"] or 0) + 3 * (r_["population"]["stars"] or 0) + (r_["risk"]["stars"] or 0)   # owner, 17 Dec 2026: popularity and scarcity count most (x3 each); steadiness is already a gate   # the best investment: buy signals, a Pokémon people want (x2), scarce, steady (x2)
+            sp_ = supply_of(c); fit += 1 if sp_["held"] else 0   # buy also needs scarcity: 3+ stars (a PSA 10 count lower than at least 40% of its era) or tightly held (owner, 17 Dec 2026)
+            return dict(buy=b_["score"] if (cheap and steady and not crash and not sp_["flood"] and not sp_["thin"] and ((r_["population"]["stars"] or 0) >= 3 or sp_["held"])) else 0, sup=sp_, pop=r_["popularity"]["stars"], new=r_["newSets"]["stars"] >= 5, ov=ov_, fit=fit, disc=(1 - c["last"] / f_["lo"]) if f_ else 0)
         band = [c for c in cands if lo <= c["last"] < hi and sales_of(c["d"], "PSA 10", 30)]   # a PSA 10 sale in the last 30 days, so the price is current (owner, 16 Dec 2026 17:29: "show when's the last sale ... it does matter")
         for c in band: c["_inv"] = _inv(c)
         rows = []
