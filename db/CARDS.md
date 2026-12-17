@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 336781 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 336865 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -58576,10 +58576,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-10-24 at $230
 
 ## 2009 Pokémon Advent of Arceus Japanese 1st Edition Holo Bagon #69
-`bagon-japanese-advent-of-arceus-1st-edition-holo-69` · checked 2026-12-16 · -
+`bagon-japanese-advent-of-arceus-1st-edition-holo-69` · checked 2026-12-17 · https://alt.xyz/itm/0584b09e-3dcf-41e9-a3aa-2eaa06dabec0/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-09 at $1,500
-- **PSA 9**: 3 sales, newest 2026-11-29 at $288
+- **PSA 10**: 16 sales, newest 2026-12-09 at $1,500
+- **PSA 9**: 16 sales, newest 2026-11-29 at $288
+- **PSA 8**: 12 sales, newest 2026-09-13 at $129
+- **PSA 7**: 7 sales, newest 2026-09-01 at $130
+- **PSA 6**: 1 sale, newest 2025-01-13 at $12
+- **CGC 10**: 1 sale, newest 2025-06-22 at $74
+- **CGC 9**: 2 sales, newest 2025-10-09 at $26
+- **BGS 10**: 1 sale, newest 2023-07-23 at $504
+- **BGS 8.5**: 1 sale, newest 2023-02-15 at $110
+- **CGC 6**: 1 sale, newest 2026-01-25 at $22
+- **CGC 6.5**: 1 sale, newest 2025-12-18 at $14
+- **CGC 7.5**: 1 sale, newest 2026-07-09 at $37
+- **CGC Authentic**: 2 sales, newest 2026-08-02 at $30
 
 ## 2009 Pokémon Advent of Arceus Japanese 1st Edition Holo Charizard #17
 `charizard-japanese-advent-of-arceus-1st-edition-holo-17` · checked 2026-12-17 · https://alt.xyz/itm/ecc872dd-99d7-496c-82cd-9d7046d8585b/sold
@@ -62413,13 +62424,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 3 sales, newest 2026-12-07 at $420
 
 ## 2009 Pokémon Platinum Rising Rivals Reverse Holo Snorlax #81
-`snorlax-platinum-rising-rivals-reverse-holo-81` · checked 2026-12-16 · -
+`snorlax-platinum-rising-rivals-reverse-holo-81` · checked 2026-12-17 · https://alt.xyz/itm/f984c87c-1395-4ac2-a7c5-3262062efe02/sold
 
-- **PSA 9**: 1 sale, newest 2026-09-30 at $2,450
-- **PSA 8**: 2 sales, newest 2026-11-04 at $600
-- **PSA 7**: 1 sale, newest 2026-09-24 at $450
-- **CGC 9**: 1 sale, newest 2026-11-20 at $360
-- **CGC 8.5**: 1 sale, newest 2026-10-18 at $399
+- **PSA 9**: 8 sales, newest 2026-09-30 at $2,450
+- **PSA 8**: 10 sales, newest 2026-11-04 at $600
+- **PSA 7**: 5 sales, newest 2026-09-24 at $450
+- **PSA 5**: 1 sale, newest 2025-06-08 at $15
+- **CGC 9**: 4 sales, newest 2026-11-20 at $360
+- **CGC 8.5**: 3 sales, newest 2026-10-18 at $399
+- **CGC 8**: 1 sale, newest 2025-06-08 at $19
+- **CGC 6**: 1 sale, newest 2026-09-21 at $50
+- **CGC Authentic**: 1 sale, newest 2026-02-26 at $80
+- **PSA Authentic**: 2 sales, newest 2023-07-26 at $611
 
 ## 2009 Pokémon Platinum Shaymin Lv.X Holo #126
 `shaymin-lv-x-platinum-126-holo` · checked 2026-12-16 · https://alt.xyz/itm/112daff4-593b-460d-a28a-8781b351af46/sold
