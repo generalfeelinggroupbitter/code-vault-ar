@@ -1,7 +1,8 @@
 TITLE = "Slab Scanner: the camera makes a clean scan (edges found, frames lined up, glare taken out, the slab's own colours); it sits under Add a slab with Save and Scan the back"
 # Owner, 17 Dec 2026 18:31-18:45: wants grader-style scans for any slab ("like a photocopy scanner", "it looks like a scan", "you can save
 # the photo to use it for something else", "for AR", "under the category of upload a scan", "should not standardize to the same look",
-# "a red background, in the middle a circle" where the camera shows, and you tilt left, right, up and down like Face ID).
+# "a red background, in the middle a circle" where the camera shows, and you tilt left, right, up and down like Face ID),
+# 19:02 "can front and back be done together at one go?": front, then "flip it over", then the back, in one go.
 
 SIM = r"""async (arg) => { const [name, bg] = arg.split(":"); window.__bg = bg; const M = await import("/slabscan.js?v=t" + Date.now());
   const im = new Image(); im.src = "/slabs/" + name; await im.decode();
@@ -88,3 +89,5 @@ def run(w):
     btn.click(); pg.wait_for_selector(".ssc", timeout=8000)
     pg.locator(".ssc .x").click(); pg.wait_for_timeout(300)
     assert pg.locator(".ssc").count() == 0 and not pg.evaluate("() => document.getElementById('addSheet').hidden"), "closing the scanner didn't go back to Add a slab"
+    src = open("slabscan.js").read()
+    assert "Now flip it over to the back" in src and "We still see the front" in src, "front and back aren't scanned in one go (no flip step)"

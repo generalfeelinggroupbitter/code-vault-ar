@@ -307,6 +307,11 @@ const CSS = `
 .ssc .res{position:absolute;inset:0;z-index:3;background:#f6f5f2;color:#111;display:flex;flex-direction:column;align-items:center;padding:calc(16px + env(safe-area-inset-top)) 16px calc(16px + env(safe-area-inset-bottom));gap:12px}
 .ssc .res h3{margin:0;font-size:19px;font-weight:800}.ssc .res p{margin:0;font-size:13px;color:#555;text-align:center;max-width:340px}
 .ssc .res img{flex:1;min-height:0;max-width:100%;object-fit:contain;filter:drop-shadow(0 8px 22px rgba(0,0,0,.2))}
+.ssc .busy.flip{font-size:24px;text-align:center}.ssc .busy.flip:before{content:"↻";border:0;width:auto;height:auto;font-size:52px;animation:sscSpin 1.6s ease-in-out infinite}
+.ssc .res .pics{flex:1;min-height:0;display:flex;gap:14px;justify-content:center;align-items:stretch;width:100%;padding:6px 0}
+.ssc .res figure{margin:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;min-width:0;min-height:0;flex:1}
+.ssc .res figure img{flex:0 1 auto;min-height:0;max-height:calc(100% - 26px);max-width:100%;object-fit:contain;filter:drop-shadow(0 8px 22px rgba(0,0,0,.2))}
+.ssc .res figcaption{font-size:12px;font-weight:700;color:#666}
 .ssc .res .row{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
 .ssc .res .p{background:#e80012;color:#fff}.ssc .res .g{background:#e6e5e1;color:#111}
 .ssc .busy{position:absolute;inset:0;z-index:4;display:flex;flex-direction:column;gap:14px;align-items:center;justify-content:center;background:rgba(168,0,13,.85);font-size:18px;font-weight:800}
@@ -336,7 +341,7 @@ export function openSlabScanner(opts = {}) {
     const out = { front: null, back: null };
     const stop = () => { alive = false; cancelAnimationFrame(raf); clearTimeout(timer); if (stream) stream.getTracks().forEach((t) => t.stop()); stream = null; };
     const close = (v) => { stop(); root.remove(); resolve(v); };
-    root.querySelector(".x").onclick = () => close(out.front || out.back ? out : null);
+    const xb = root.querySelector(".x"); xb.onclick = () => { if (side === "back" && out.front && !out.back && !root.querySelector(".res")) { stop(); showResult(); return; } close(out.front || out.back ? out : null); };
     function layout() {   // the camera circle, the slab-shaped guide inside it, and the ring of ticks around it (Face ID style)
       const W = root.clientWidth, H = root.clientHeight, D = Math.min(W * 0.84, H * 0.5), cx = W / 2, cy = H * 0.5 + 6, r = D / 2;
       Object.assign(cam.style, { left: cx - r + "px", top: cy - r + "px", width: D + "px", height: D + "px" });
@@ -390,6 +395,8 @@ export function openSlabScanner(opts = {}) {
       if (q) {
         const t = tiltOf(q), sh = sharpOf(c, q), s = STEPS[step];
         if (s.k === "c") {
+          if (side === "back" && frontSig && sameSide(frontSig, sigOf(c, q))) { okRun = 0; say.innerHTML = "Flip it over to the back<small>We still see the front</small>"; seen = now; stepT = now; timer = setTimeout(tick, 110); return; }
+          if (side === "back" && frontSig && say.innerText.startsWith("Flip")) paint();
           const flat = Math.abs(t.lr) < 0.03 && Math.abs(t.ud) < 0.04;
           if (flat && sh > 6) okRun++; else okRun = 0;
           if (!best.c || (flat && sh > best.c.sh)) best.c = { src: c, q, sh };
@@ -410,31 +417,45 @@ export function openSlabScanner(opts = {}) {
       if (step >= STEPS.length) { finish(); return; }
       paint(); if (navigator.vibrate) try { navigator.vibrate(15); } catch (e) {}
     }
+    // 17 Dec 2026 19:02 (owner: "can front and back be done together at one go?"): after the front, it says "flip it over" and goes
+    // straight on to the back with the camera still running; it waits until it really sees a different side before taking the back
+    let frontSig = null;
+    function sigOf(src, q) { const px = warpQuad(src, q, 24, 38); if (!px) return null; const g = new Float32Array(24 * 38); let m = 0; for (let i = 0; i < g.length; i++) { g[i] = px[i * 4] * 0.3 + px[i * 4 + 1] * 0.59 + px[i * 4 + 2] * 0.11; m += g[i] / g.length; } let v = 0; for (let i = 0; i < g.length; i++) { g[i] -= m; v += g[i] * g[i]; } v = Math.sqrt(v) || 1; for (let i = 0; i < g.length; i++) g[i] /= v; return g; }
+    const sameSide = (a, b) => { if (!a || !b) return false; let d = 0; for (let i = 0; i < a.length; i++) d += a[i] * b[i]; return d > 0.8; };
     async function finish() {
-      clearTimeout(timer); const b = document.createElement("div"); b.className = "busy"; b.textContent = "Making your scan…"; root.appendChild(b);
+      clearTimeout(timer); const b = document.createElement("div"); b.className = "busy"; b.textContent = side === "back" ? "Making your scans…" : "Making your scan…"; root.appendChild(b);
       await new Promise((r) => setTimeout(r, 30));
       let cv = null; try { cv = scanFromFrames(frames.filter(Boolean), 1100); } catch (e) { cv = null; }
       b.remove();
       if (!cv) { say.innerHTML = "That didn't work<small>Try again with more light</small>"; restart(); return; }
-      const blob = await new Promise((r) => cv.toBlob(r, "image/jpeg", 0.93)); out[side] = blob; showResult(blob);
+      const blob = await new Promise((r) => cv.toBlob(r, "image/jpeg", 0.93)); out[side] = blob;
+      if (side === "front" && opts.allowBack && !out.back) { frontSig = sigOf(frames[0].src, frames[0].q); flip(); return; }
+      showResult();
     }
-    function showResult(blob) {
-      const url = URL.createObjectURL(blob), r = document.createElement("div"); r.className = "res";
-      const both = side === "back" || !opts.allowBack ? "" : `<button class="g" type="button" data-a="back">Scan the back</button>`;
-      r.innerHTML = `<h3>Your ${side} scan</h3><p>Flattened square and the glare taken out, with the slab's own colours. It's ready for AR, and you can save it to use anywhere.</p><img alt="Your slab scan" src="${url}">
-        <div class="row"><button class="g" type="button" data-a="again">Redo</button><button class="g" type="button" data-a="save">Save to Photos</button>${both}<button class="p" type="button" data-a="use">${opts.useLabel || "Done"}</button></div>`;
+    async function flip() {   // "Now flip it over": a short pause on the red screen, then the back, same steps
+      side = "back"; const f = document.createElement("div"); f.className = "busy flip"; f.innerHTML = "Front done ✓<small style='font-size:15px;font-weight:600;opacity:.9'>Now flip it over to the back</small>"; root.appendChild(f);
+      if (navigator.vibrate) try { navigator.vibrate([20, 60, 20]); } catch (e) {}
+      await new Promise((r) => setTimeout(r, 1800)); f.remove(); restart(true);
+    }
+    function showResult() {
+      const sides = ["front", "back"].filter((k) => out[k]), urls = {}; sides.forEach((k) => (urls[k] = URL.createObjectURL(out[k])));
+      const r = document.createElement("div"); r.className = "res";
+      const two = sides.length > 1;
+      r.innerHTML = `<h3>Your ${two ? "scans" : sides[0] + " scan"}</h3><p>Flattened square and the glare taken out, with the slab's own colours. Ready for AR, and you can save ${two ? "them" : "it"} to use anywhere.</p>
+        <div class="pics">${sides.map((k) => `<figure><img alt="Your slab's ${k}" src="${urls[k]}"><figcaption>${k === "front" ? "Front" : "Back"}</figcaption></figure>`).join("")}</div>
+        <div class="row"><button class="g" type="button" data-a="again">Redo</button>${sides.map((k) => `<button class="g" type="button" data-a="save" data-s="${k}">Save ${two ? k : "to Photos"}</button>`).join("")}${!two && opts.allowBack && !out.back ? `<button class="g" type="button" data-a="back">Scan the back</button>` : ""}<button class="p" type="button" data-a="use">${opts.useLabel || "Done"}</button></div>`;
       root.appendChild(r); stop();
       r.onclick = async (e) => {
         const a = e.target.dataset && e.target.dataset.a; if (!a) return;
-        if (a === "save") { if (opts.save) opts.save(blob, side); else { const l = document.createElement("a"); l.href = url; l.download = "slab-" + side + "-scan.jpg"; document.body.appendChild(l); l.click(); l.remove(); } return; }
-        if (a === "again") { out[side] = null; r.remove(); restart(); return; }
+        if (a === "save") { const k = e.target.dataset.s, blob = out[k]; if (opts.save) opts.save(blob, k); else { const l = document.createElement("a"); l.href = urls[k]; l.download = "slab-" + k + "-scan.jpg"; document.body.appendChild(l); l.click(); l.remove(); } return; }
+        if (a === "again") { out.front = out.back = null; frontSig = null; side = "front"; r.remove(); restart(); return; }
         if (a === "back") { r.remove(); side = "back"; restart(); return; }
         if (a === "use") close(out);
       };
     }
-    async function restart() {
-      alive = true; frames = []; got = {}; best = {}; firstSign = {}; step = 0; okRun = 0; ttl.textContent = side === "back" ? "Scan the back" : "Scan the front";
-      paint(); await startCam(); stepT = startT = seen = performance.now(); tick();
+    async function restart(keepCam) {
+      alive = true; frames = []; got = {}; best = {}; firstSign = {}; step = 0; okRun = 0; ttl.textContent = side === "back" ? "Scan the back" : "Scan the front"; xb.textContent = side === "back" && out.front ? "Skip the back" : "Cancel";
+      paint(); if (!(keepCam && stream)) await startCam(); stepT = startT = seen = performance.now(); tick();
     }
     async function startCam() {
       try {
