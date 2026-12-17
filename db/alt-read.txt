@@ -7767,3 +7767,5 @@ garchomp-platinum-supreme-victors-staff-5 | ONEREAD-DONE | 2026-12-17 | replaced
 pikachu-m-japanese-movie-commemoration-random-pack-12 | ONEREAD-DONE | 2026-12-17 | replaced 26 sales (last 12 months + Alt's span per grade) with 123 from Alt; pop 34 grades
 typhlosion-japanese-promo-3 | ONEREAD-DONE | 2026-12-17 | replaced 3 sales (last 12 months + Alt's span per grade) with 14 from Alt; pop 11 grades
 feraligatr-japanese-promo-2 | ONEREAD-DONE | 2026-12-17 | replaced 15 sales (last 12 months + Alt's span per grade) with 38 from Alt; pop 6 grades
+gyarados-japanese-legend-collection-1st-edition-holo-23 | ONEREAD-DONE | 2026-12-17 | replaced 19 sales (last 12 months + Alt's span per grade) with 114 from Alt; pop 30 grades
+lugia-legend-japanese-collection-holo-29 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 22 from Alt; pop 15 grades

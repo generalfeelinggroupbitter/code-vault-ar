@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 338492 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 338607 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -60614,11 +60614,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-12-12 at $202
 
 ## 2009 Pokémon Legend Soulsilver Collection Japanese 1st Edition Holo Gyarados #023
-`gyarados-japanese-legend-collection-1st-edition-holo-23` · checked 2026-12-16 · -
+`gyarados-japanese-legend-collection-1st-edition-holo-23` · checked 2026-12-17 · https://alt.xyz/itm/ef29e4ee-7580-4393-914a-99ccdd52fd60/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-13 at $286
-- **PSA 9**: 2 sales, newest 2026-11-13 at $249
-- **BGS 10**: 1 sale, newest 2026-12-05 at $1,000
+- **PSA 10**: 13 sales, newest 2026-12-13 at $286
+- **PSA 9**: 13 sales, newest 2026-11-29 at $58
+- **PSA 8**: 14 sales, newest 2026-11-17 at $75
+- **PSA 7**: 13 sales, newest 2026-12-08 at $51
+- **PSA 6**: 5 sales, newest 2026-02-19 at $13
+- **PSA 1**: 1 sale, newest 2026-08-20 at $160
+- **CGC 10**: 16 sales, newest 2026-12-10 at $188
+- **CGC 9.5**: 1 sale, newest 2024-06-04 at $24
+- **CGC 9**: 2 sales, newest 2026-08-30 at $22
+- **CGC 8.5**: 5 sales, newest 2026-12-13 at $52
+- **CGC 8**: 3 sales, newest 2026-11-14 at $41
+- **CGC 7**: 1 sale, newest 2026-06-07 at $42
+- **BGS 10**: 9 sales, newest 2026-12-05 at $1,000
+- **BGS 9.5**: 8 sales, newest 2026-09-04 at $150
+- **BGS 9**: 2 sales, newest 2026-02-07 at $63
+- **BGS 8.5**: 1 sale, newest 2024-03-20 at $30
+- **CGC 4.5**: 1 sale, newest 2025-08-10 at $14
+- **CGC 6.5**: 1 sale, newest 2023-10-29 at $10
+- **CGC 7.5**: 2 sales, newest 2026-01-04 at $14
+- **CGC Pristine 10**: 2 sales, newest 2026-11-30 at $876
+- **PSA Authentic**: 1 sale, newest 2024-02-10 at $277
 
 ## 2009 Pokémon Legend Soulsilver Collection Reverse Foil 1st Edition Japanese Crobat #037
 `crobat-japanese-legend-collection-1st-edition-reverse-holo-37` · checked 2026-12-17 · https://alt.xyz/itm/a7b26927-0a97-4306-a3de-7998a4f89d1d/sold
@@ -63916,10 +63934,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-08-21 at $100
 
 ## 2009 Pokémon Soulsilver Collection Unlimited Japanese Holo Lugia Legend #29
-`lugia-legend-japanese-collection-holo-29` · checked 2026-12-16 · -
+`lugia-legend-japanese-collection-holo-29` · checked 2026-12-17 · https://alt.xyz/itm/38c86f23-437a-42e9-94de-9048b2dcff83/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-07 at $1,225
-- **PSA 8**: 1 sale, newest 2026-11-18 at $600
+- **PSA 10**: 8 sales, newest 2026-12-07 at $1,225
+- **PSA 9**: 7 sales, newest 2026-08-30 at $300
+- **PSA 8**: 3 sales, newest 2026-11-18 at $600
+- **PSA 7**: 1 sale, newest 2025-02-14 at $30
+- **PSA 6**: 1 sale, newest 2025-08-06 at $76
+- **BGS 9**: 1 sale, newest 2024-02-26 at $515
+- **BGS 7.5**: 1 sale, newest 2024-08-11 at $43
 
 ## 2009 Pokémon Soulsilver Japanese 1st Edition Holo Ninetales #13
 `ninetales-japanese-1st-edition-holo-13` · checked 2026-12-16 · -
