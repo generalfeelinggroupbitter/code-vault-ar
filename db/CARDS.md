@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 341231 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 341292 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -62994,9 +62994,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 4 sales, newest 2024-06-15 at $145
 
 ## 2009 Pokémon Platinum Rising Rivals Holo Wash Rotom #RT5
-`wash-rotom-platinum-rising-rivals-holo-rt5` · checked 2026-12-16 · -
+`wash-rotom-platinum-rising-rivals-holo-rt5` · checked 2026-12-17 · https://alt.xyz/itm/f5dc0e5d-8b60-4f96-8789-f296aa37ccf1/sold
 
-- **PSA 9**: 3 sales, newest 2026-10-25 at $500
+- **PSA 10**: 7 sales, newest 2026-08-30 at $10,800
+- **PSA 9**: 16 sales, newest 2026-11-08 at $188
+- **PSA 8**: 16 sales, newest 2026-10-08 at $145
+- **PSA 7**: 4 sales, newest 2026-08-17 at $62
+- **PSA 6**: 2 sales, newest 2026-04-11 at $17
+- **PSA 5**: 1 sale, newest 2022-10-17 at $4
+- **CGC 9.5**: 4 sales, newest 2026-09-01 at $130
+- **CGC 9**: 5 sales, newest 2026-09-27 at $82
+- **CGC 8.5**: 2 sales, newest 2026-05-10 at $45
+- **CGC 8**: 2 sales, newest 2026-11-22 at $30
+- **BGS 9**: 2 sales, newest 2025-01-13 at $50
+- **CGC 7.5**: 2 sales, newest 2026-12-02 at $30
+- **CGC Authentic**: 1 sale, newest 2026-05-31 at $18
 
 ## 2009 Pokémon Platinum Rising Rivals Luxray GL Lv.X Holo #109
 `luxray-gl-lv-x-platinum-rising-rivals-109-holo` · checked 2026-12-11 · https://alt.xyz/itm/88a2adb5-92a8-4800-bdeb-efd2345ade91/sold
