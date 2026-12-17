@@ -7921,3 +7921,5 @@ arceus-japanese-deck-grass-fire-1st-edition-holo-5 | ONEREAD-DONE | 2026-12-17 |
 arceus-japanese-lv-light-psychic-1st-edition-holo-3 | ONEREAD-DONE | 2026-12-17 | replaced 16 sales (last 12 months + Alt's span per grade) with 83 from Alt; pop 22 grades
 arceus-japanese-lv-deck-grass-fire-1st-edition-8 | ONEREAD-DONE | 2026-12-17 | replaced 16 sales (last 12 months + Alt's span per grade) with 101 from Alt; pop 22 grades
 buneary-platinum-supreme-victors-reverse-holo-94 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 6 from Alt; pop 8 grades
+bulbasaur-japanese-beat-of-frontier-1st-edition-1 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 49 from Alt; pop 13 grades
+electivire-fb-platinum-supreme-victors-reverse-holo-4 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 17 from Alt; pop 15 grades

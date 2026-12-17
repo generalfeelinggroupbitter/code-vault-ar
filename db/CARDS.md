@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 343708 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 343770 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -60228,9 +60228,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-12-12 at $229
 
 ## 2009 Pokémon Japanese Beat of the Frontier 1st Edition Bulbasaur #1
-`bulbasaur-japanese-beat-of-frontier-1st-edition-1` · checked 2026-12-16 · -
+`bulbasaur-japanese-beat-of-frontier-1st-edition-1` · checked 2026-12-17 · https://alt.xyz/itm/82df906e-5c87-436f-981a-df2d1e4de2d4/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-12 at $201
+- **PSA 10**: 12 sales, newest 2026-12-12 at $201
+- **PSA 9**: 16 sales, newest 2026-09-12 at $59
+- **CGC 10**: 8 sales, newest 2026-08-12 at $34
+- **CGC 9**: 3 sales, newest 2026-09-11 at $26
+- **CGC 8.5**: 2 sales, newest 2026-09-28 at $12
+- **CGC 8**: 2 sales, newest 2026-05-14 at $20
+- **CGC Authentic**: 3 sales, newest 2026-05-31 at $95
+- **CGC Pristine 10**: 3 sales, newest 2026-06-15 at $85
 
 ## 2009 Pokémon Japanese Beat of the Frontier 1st Edition Regigigas Fb #87
 `regigigas-fb-japanese-beat-of-frontier-1st-edition-87` · checked 2026-12-16 · -
@@ -64212,9 +64219,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 8**: 1 sale, newest 2022-10-17 at $46
 
 ## 2009 Pokémon Platinum Supreme Victors Reverse Holo Electivire Fb #4
-`electivire-fb-platinum-supreme-victors-reverse-holo-4` · checked 2026-12-16 · -
+`electivire-fb-platinum-supreme-victors-reverse-holo-4` · checked 2026-12-17 · https://alt.xyz/itm/ecb25a39-4e5b-460f-bb5d-aed5510cabf2/sold
 
-- **PSA 9**: 2 sales, newest 2026-10-12 at $390
+- **PSA 9**: 6 sales, newest 2026-10-12 at $390
+- **PSA 8**: 1 sale, newest 2022-10-24 at $15
+- **PSA 7**: 4 sales, newest 2026-10-17 at $63
+- **PSA 6**: 1 sale, newest 2022-09-21 at $11
+- **CGC 9**: 3 sales, newest 2026-05-27 at $40
+- **CGC 6.5**: 1 sale, newest 2025-06-03 at $2
+- **CGC 7.5**: 1 sale, newest 2026-10-10 at $10
 
 ## 2009 Pokémon Platinum Supreme Victors Reverse Holo Empoleon Fb #27
 `empoleon-fb-platinum-supreme-victors-reverse-holo-27` · checked 2026-12-17 · https://alt.xyz/itm/94ad5531-ae43-4bf6-a125-ccc93369bad5/sold
