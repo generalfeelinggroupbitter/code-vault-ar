@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 343005 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 343069 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -64941,9 +64941,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 4 sales, newest 2026-11-14 at $255
 
 ## 2009 Pokémon TCG Movie Commemoration Random Pack Japanese Croagunk #013
-`croagunk-japanese-movie-commemoration-random-pack-13` · checked 2026-12-16 · -
+`croagunk-japanese-movie-commemoration-random-pack-13` · checked 2026-12-17 · https://alt.xyz/itm/5ff95a1d-8707-414a-b2d6-e6c2a7900598/sold
 
-- **PSA 10**: 13 sales, newest 2026-12-12 at $399
+- **PSA 10**: 16 sales, newest 2026-12-12 at $399
+- **PSA 9**: 11 sales, newest 2026-10-17 at $80
+- **PSA 8**: 4 sales, newest 2026-12-08 at $34
+- **PSA 1**: 3 sales, newest 2026-11-15 at $44
 
 ## 2009 Pokémon TCG Movie Commemoration Random Pack Japanese Dialga #016
 `dialga-japanese-movie-commemoration-random-pack-16` · checked 2026-12-17 · https://alt.xyz/itm/fbe51d87-5de9-4512-9788-cc64f70be607/sold
@@ -65063,9 +65066,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 2 sales, newest 2026-12-14 at $225
 
 ## 2009 TCG Movie Commemoration Random Pack Japanese Giratina #014
-`giratina-japanese-movie-commemoration-random-pack-14` · checked 2026-12-16 · -
+`giratina-japanese-movie-commemoration-random-pack-14` · checked 2026-12-17 · https://alt.xyz/itm/962fc9ec-be7d-4924-afed-62b8667046a9/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-11 at $320
+- **PSA 10**: 16 sales, newest 2026-12-11 at $320
+- **PSA 9**: 15 sales, newest 2026-12-06 at $75
+- **PSA 8**: 3 sales, newest 2026-10-26 at $58
+- **PSA 1**: 1 sale, newest 2026-08-16 at $100
+- **CGC 10**: 8 sales, newest 2026-11-25 at $69
+- **CGC 9.5**: 1 sale, newest 2025-02-05 at $39
+- **CGC 9**: 2 sales, newest 2026-02-15 at $16
+- **CGC 8**: 1 sale, newest 2026-12-10 at $30
+- **CGC 5**: 2 sales, newest 2025-12-28 at $7
+- **CGC Pristine 10**: 1 sale, newest 2026-04-19 at $228
 
 ## 2009 TCG Movie Commemoration Random Pack Japanese Meowth M #17
 `meowth-m-japanese-movie-commemoration-random-pack-17` · checked 2026-12-16 · -
