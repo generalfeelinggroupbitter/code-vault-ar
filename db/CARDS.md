@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 341628 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 341719 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -59208,9 +59208,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-03-01 at $10
 
 ## 2009 Pokémon Beat of the Frontier Japanese 1st Edition Venusaur #3
-`venusaur-japanese-beat-of-frontier-1st-edition-3` · checked 2026-12-16 · -
+`venusaur-japanese-beat-of-frontier-1st-edition-3` · checked 2026-12-17 · https://alt.xyz/itm/6072bdaf-415d-4ef5-bf16-26d112e519cd/sold
 
-- **PSA 10**: 9 sales, newest 2026-12-04 at $507
+- **PSA 10**: 15 sales, newest 2026-12-04 at $507
+- **PSA 9**: 16 sales, newest 2026-12-13 at $75
+- **PSA 8**: 15 sales, newest 2026-11-02 at $100
+- **PSA 7**: 4 sales, newest 2026-05-16 at $47
+- **PSA 6**: 4 sales, newest 2026-12-03 at $35
+- **PSA 5**: 2 sales, newest 2026-10-18 at $25
+- **CGC 10**: 6 sales, newest 2026-05-27 at $130
+- **CGC 9**: 4 sales, newest 2025-10-26 at $46
+- **CGC 8.5**: 2 sales, newest 2026-11-06 at $56
+- **CGC 8**: 2 sales, newest 2026-11-11 at $20
+- **CGC 7**: 1 sale, newest 2026-11-03 at $49
+- **BGS 8**: 1 sale, newest 2024-12-23 at $16
+- **CGC 4.5**: 3 sales, newest 2026-10-29 at $20
+- **CGC 6**: 1 sale, newest 2023-10-11 at $20
+- **CGC Pristine 10**: 3 sales, newest 2026-11-22 at $288
 
 ## 2009 Pokémon Beat of the Frontier Japanese Holo 1st Edition Blaziken Fb Lv X #20
 `blaziken-fb-lv-x-japanese-beat-of-frontier-1st-edition-holo-20` · checked 2026-12-17 · https://alt.xyz/itm/97ca55ee-4468-4ee6-bf75-e20a17f64a66/sold
@@ -64659,9 +64673,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-11-01 at $580
 
 ## 2009 Pokémon TCG Legend Soulsiver Collection Reverse Foil 1st Edition Japanese Meowth #53
-`meowth-japanese-legend-soulsiver-collection-1st-edition-reverse-holo-53` · checked 2026-12-16 · -
+`meowth-japanese-legend-soulsiver-collection-1st-edition-reverse-holo-53` · checked 2026-12-17 · https://alt.xyz/itm/197b1000-d6b6-4de0-9468-5b6f0d3f627b/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-22 at $351
+- **PSA 10**: 9 sales, newest 2026-11-22 at $351
+- **PSA 9**: 7 sales, newest 2026-09-25 at $54
+- **PSA 8**: 3 sales, newest 2026-09-29 at $36
+- **CGC 10**: 1 sale, newest 2026-09-20 at $23
+- **CGC 9.5**: 1 sale, newest 2025-07-13 at $13
+- **CGC 9**: 2 sales, newest 2026-11-03 at $36
 
 ## 2009 Pokémon TCG Legend Soulsiver Collection Reverse Foil 1st Edition Japanese Quagsire #27
 `quagsire-japanese-legend-soulsiver-collection-1st-edition-reverse-holo-27` · checked 2026-12-16 · -
