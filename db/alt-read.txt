@@ -7763,3 +7763,5 @@ spiky-eared-pichu-japanese-movie-commemoration-random-pack-9 | ONEREAD-DONE | 20
 typhlosion-japanese-collection-1st-edition-holo-17 | ONEREAD-DONE | 2026-12-17 | replaced 17 sales (last 12 months + Alt's span per grade) with 82 from Alt; pop 29 grades
 bibarel-japanese-melee-scramble-16 | ONEREAD-DONE | 2026-12-17 | replaced 6 sales (last 12 months + Alt's span per grade) with 45 from Alt; pop 15 grades
 feraligatr-japanese-collection-1st-edition-holo-25 | ONEREAD-DONE | 2026-12-17 | replaced 18 sales (last 12 months + Alt's span per grade) with 92 from Alt; pop 27 grades
+garchomp-platinum-supreme-victors-staff-5 | ONEREAD-DONE | 2026-12-17 | replaced 5 sales (last 12 months + Alt's span per grade) with 50 from Alt; pop 11 grades
+pikachu-m-japanese-movie-commemoration-random-pack-12 | ONEREAD-DONE | 2026-12-17 | replaced 26 sales (last 12 months + Alt's span per grade) with 123 from Alt; pop 34 grades

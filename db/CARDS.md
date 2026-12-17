@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 338316 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 338458 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -60841,12 +60841,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 10**: 1 sale, newest 2026-10-01 at $937
 
 ## 2009 Pokémon Movie Commemoration Random Pack Japanese Pikachu M #012
-`pikachu-m-japanese-movie-commemoration-random-pack-12` · checked 2026-12-16 · -
+`pikachu-m-japanese-movie-commemoration-random-pack-12` · checked 2026-12-17 · https://alt.xyz/itm/070b5505-d20f-4184-937c-23413005cb35/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-05 at $625
-- **PSA 9**: 7 sales, newest 2026-11-08 at $305
-- **PSA 8**: 1 sale, newest 2026-09-21 at $385
-- **CGC 10**: 2 sales, newest 2026-12-13 at $222
+- **PSA 10**: 15 sales, newest 2026-12-05 at $1,250
+- **PSA 9**: 14 sales, newest 2026-11-29 at $167
+- **PSA 8**: 15 sales, newest 2026-11-19 at $148
+- **PSA 7**: 11 sales, newest 2026-12-12 at $100
+- **PSA 6**: 7 sales, newest 2026-10-06 at $75
+- **PSA 5**: 5 sales, newest 2026-11-27 at $79
+- **PSA 4**: 1 sale, newest 2026-02-23 at $65
+- **PSA 3**: 4 sales, newest 2026-08-10 at $50
+- **PSA 1**: 10 sales, newest 2026-12-11 at $82
+- **CGC 10**: 7 sales, newest 2026-11-17 at $450
+- **CGC 9**: 8 sales, newest 2026-11-01 at $129
+- **CGC 8.5**: 2 sales, newest 2026-02-15 at $49
+- **CGC 8**: 3 sales, newest 2026-08-26 at $204
+- **BGS 10**: 2 sales, newest 2022-12-17 at $250
+- **BGS 9.5**: 1 sale, newest 2026-01-08 at $255
+- **CGC 2**: 2 sales, newest 2025-06-27 at $22
+- **CGC 5.5**: 1 sale, newest 2026-01-11 at $23
+- **CGC 6.5**: 1 sale, newest 2026-06-17 at $51
+- **CGC 7.5**: 2 sales, newest 2026-08-30 at $86
+- **CGC Authentic**: 1 sale, newest 2026-03-01 at $31
+- **PSA Authentic**: 11 sales, newest 2026-11-05 at $323
 
 ## 2009 Pokémon Movie Commemoration Random Pack Japanese Spiky Eared Pichu #009
 `spiky-eared-pichu-japanese-movie-commemoration-random-pack-9` · checked 2026-12-17 · https://alt.xyz/itm/ebc07a91-a527-48c4-b3b8-2d3e04838942/sold
@@ -62761,12 +62778,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-10-29 at $120
 
 ## 2009 Pokémon Platinum Supreme Victors Crosshatch-2009 National Championships-Staff Garchomp #5
-`garchomp-platinum-supreme-victors-staff-5` · checked 2026-12-16 · -
+`garchomp-platinum-supreme-victors-staff-5` · checked 2026-12-17 · https://alt.xyz/itm/16b8e7b3-ff41-4e1b-b999-cc80f6fb3430/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-06 at $1,250
-- **PSA 8**: 2 sales, newest 2026-11-29 at $500
-- **PSA 7**: 1 sale, newest 2026-11-18 at $610
-- **CGC 10**: 1 sale, newest 2026-10-18 at $1,259
+- **PSA 9**: 15 sales, newest 2026-10-06 at $1,250
+- **PSA 8**: 16 sales, newest 2026-11-29 at $500
+- **PSA 7**: 11 sales, newest 2026-11-18 at $610
+- **CGC 10**: 4 sales, newest 2026-10-18 at $1,259
+- **CGC 9**: 2 sales, newest 2025-11-03 at $225
+- **CGC 8**: 2 sales, newest 2026-03-30 at $100
 
 ## 2009 Pokémon Platinum Supreme Victors Garchomp C Lv.X Holo #145
 `garchomp-c-lv-x-platinum-supreme-victors-145-holo` · checked 2026-12-16 · https://alt.xyz/itm/f0299e43-4ab4-458a-b4b2-2fdac097d433/sold
