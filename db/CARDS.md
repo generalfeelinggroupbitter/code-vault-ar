@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 345441 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 345496 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -61376,9 +61376,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9.5**: 2 sales, newest 2026-07-02 at $28
 
 ## 2009 Pokémon Legend Soulsilver Collection Reverse Foil 1st Edition Japanese Typhlosion #016
-`typhlosion-japanese-legend-collection-1st-edition-reverse-holo-16` · checked 2026-12-16 · -
+`typhlosion-japanese-legend-collection-1st-edition-reverse-holo-16` · checked 2026-12-17 · https://alt.xyz/itm/fb6e6a10-93bf-4cfc-a22d-472a19924dd5/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-23 at $240
+- **BGS 9**: 1 sale, newest 2026-12-13 at $21
 
 ## 2009 Pokémon Legend Soulsilver Collection Reverse Foil 1st Edition Japanese Ursaring #060
 `ursaring-japanese-legend-collection-1st-edition-reverse-holo-60` · checked 2026-12-16 · -
@@ -65111,9 +65111,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 9 sales, newest 2026-11-07 at $220
 
 ## 2009 Pokémon Soulsilver Collection 1st Edition Japanese Xatu #43
-`xatu-japanese-collection-1st-edition-43` · checked 2026-12-16 · -
+`xatu-japanese-collection-1st-edition-43` · checked 2026-12-17 · https://alt.xyz/itm/7cb28bf6-7809-4c7e-978c-7c219e4ef637/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-20 at $200
+- **PSA 10**: 16 sales, newest 2026-12-06 at $112
+- **PSA 9**: 16 sales, newest 2026-10-03 at $53
+- **PSA 8**: 8 sales, newest 2026-10-19 at $33
+- **CGC 10**: 4 sales, newest 2026-11-22 at $26
+- **CGC 9.5**: 3 sales, newest 2026-06-07 at $23
+- **CGC 9**: 2 sales, newest 2026-05-17 at $13
+- **CGC 8.5**: 1 sale, newest 2026-11-22 at $16
+- **CGC 8**: 1 sale, newest 2026-11-15 at $16
+- **BGS 10**: 1 sale, newest 2025-07-07 at $74
+- **BGS Black Label 10**: 1 sale, newest 2025-04-17 at $219
+- **CGC 4.5**: 2 sales, newest 2026-08-14 at $8
+- **CGC 7.5**: 1 sale, newest 2024-11-10 at $13
+- **CGC Pristine 10**: 2 sales, newest 2026-02-23 at $70
 
 ## 2009 Pokémon Soulsilver Collection Japanese 1st Edition Holo Meganium #9
 `meganium-japanese-collection-1st-edition-holo-9` · checked 2026-12-17 · https://alt.xyz/itm/7d65ff44-0507-47be-8261-f70100e69841/sold
