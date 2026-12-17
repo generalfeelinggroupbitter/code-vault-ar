@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 335691 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 335901 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -62915,14 +62915,35 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-09-28 at $400
 
 ## 2009 Pokémon Platinum Supreme Victors Reverse Holo Charizard G #20
-`charizard-g-platinum-supreme-victors-reverse-holo-20` · checked 2026-12-16 · -
+`charizard-g-platinum-supreme-victors-reverse-holo-20` · checked 2026-12-17 · https://alt.xyz/itm/2948c860-50be-400b-8d35-9d6f5e4d4adb/sold
 
-- **PSA 9**: 3 sales, newest 2026-11-02 at $2,000
-- **PSA 8**: 4 sales, newest 2026-12-03 at $480
-- **PSA 7**: 9 sales, newest 2026-12-04 at $300
-- **PSA 6**: 1 sale, newest 2026-10-12 at $230
-- **CGC 8.5**: 3 sales, newest 2026-11-22 at $336
-- **PSA 8.5**: 2 sales, newest 2026-10-03 at $745
+- **PSA 10**: 5 sales, newest 2026-08-30 at $102,000
+- **PSA 9**: 14 sales, newest 2026-11-02 at $2,000
+- **PSA 8**: 16 sales, newest 2026-12-03 at $480
+- **PSA 7**: 15 sales, newest 2026-12-04 at $300
+- **PSA 6**: 16 sales, newest 2026-12-13 at $140
+- **PSA 5**: 13 sales, newest 2026-11-09 at $105
+- **PSA 4**: 2 sales, newest 2026-06-11 at $48
+- **PSA 3**: 2 sales, newest 2026-09-13 at $51
+- **PSA 2**: 2 sales, newest 2026-06-07 at $72
+- **PSA 1**: 8 sales, newest 2026-07-20 at $100
+- **CGC 9**: 8 sales, newest 2026-09-04 at $499
+- **CGC 8.5**: 7 sales, newest 2026-11-22 at $336
+- **CGC 8**: 2 sales, newest 2026-07-24 at $125
+- **CGC 7**: 1 sale, newest 2026-10-12 at $70
+- **BGS 9**: 5 sales, newest 2026-04-05 at $220
+- **BGS 8.5**: 2 sales, newest 2026-08-14 at $185
+- **BGS 8**: 1 sale, newest 2023-03-17 at $38
+- **BGS 7**: 1 sale, newest 2023-11-19 at $25
+- **CGC 3**: 1 sale, newest 2026-08-09 at $32
+- **CGC 5.5**: 1 sale, newest 2024-12-08 at $20
+- **CGC 6**: 1 sale, newest 2025-05-25 at $29
+- **CGC 6.5**: 1 sale, newest 2024-06-23 at $35
+- **CGC 7.5**: 3 sales, newest 2026-05-31 at $65
+- **PSA 7.5**: 1 sale, newest 2022-12-25 at $45
+- **PSA 8.5**: 6 sales, newest 2026-10-03 at $745
+- **PSA Authentic**: 1 sale, newest 2025-07-30 at $145
+- **SGC 8**: 1 sale, newest 2022-10-17 at $46
 
 ## 2009 Pokémon Platinum Supreme Victors Reverse Holo Electivire Fb #4
 `electivire-fb-platinum-supreme-victors-reverse-holo-4` · checked 2026-12-16 · -
@@ -63538,13 +63559,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 8 sales, newest 2026-12-08 at $281
 
 ## 2009 Rising Rivals English Holo Darkrai G #3
-`darkrai-g-rising-rivals-holo-3` · checked 2026-12-16 · -
+`darkrai-g-rising-rivals-holo-3` · checked 2026-12-17 · https://alt.xyz/itm/9052bfa6-427e-47bf-833d-5ff13e247236/sold
 
-- **PSA 9**: 1 sale, newest 2026-11-29 at $1,311
-- **PSA 7**: 2 sales, newest 2026-10-13 at $265
+- **PSA 10**: 3 sales, newest 2022-12-18 at $2,152
+- **PSA 9**: 14 sales, newest 2026-11-29 at $1,311
+- **PSA 8**: 16 sales, newest 2026-10-02 at $369
+- **PSA 7**: 15 sales, newest 2026-10-13 at $265
+- **PSA 6**: 9 sales, newest 2026-12-15 at $115
+- **PSA 5**: 3 sales, newest 2026-11-03 at $86
+- **PSA 1**: 2 sales, newest 2026-11-15 at $118
 - **CGC 10**: 1 sale, newest 2026-10-07 at $2,600
-- **CGC 7.5**: 1 sale, newest 2026-10-29 at $200
-- **PSA 8.5**: 1 sale, newest 2026-10-04 at $550
+- **CGC 9**: 8 sales, newest 2026-11-29 at $450
+- **CGC 8.5**: 6 sales, newest 2026-11-08 at $126
+- **CGC 8**: 4 sales, newest 2026-11-04 at $225
+- **BGS 9.5**: 3 sales, newest 2025-03-31 at $153
+- **CGC 5.5**: 1 sale, newest 2026-01-20 at $11
+- **CGC 7.5**: 5 sales, newest 2026-10-29 at $200
+- **CGC Authentic**: 3 sales, newest 2026-10-04 at $120
+- **PSA 8.5**: 3 sales, newest 2026-10-04 at $550
+- **PSA Authentic**: 6 sales, newest 2026-07-12 at $72
 
 ## 2009 Rising Rivals English Reverse Holo Rotom Sub-Set Heat Rotom #RT3
 `heat-rotom-rising-rivals-reverse-holo-rt3` · checked 2026-12-16 · -

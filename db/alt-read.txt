@@ -7657,3 +7657,5 @@ lotad-platinum-reverse-holo-sh4 | ONEREAD-DONE | 2026-12-17 | replaced 8 sales (
 dragonite-japanese-beat-of-frontier-release-promo-holo-18 | ONEREAD-DONE | 2026-12-17 | replaced 13 sales (last 12 months + Alt's span per grade) with 46 from Alt; pop 14 grades
 yanma-platinum-supreme-victors-holo-sh9 | ONEREAD-DONE | 2026-12-17 | replaced 17 sales (last 12 months + Alt's span per grade) with 104 from Alt; pop 28 grades
 pikachu-japanese-legend-promo-holo-19 | ONEREAD-DONE | 2026-12-17 | replaced 18 sales (last 12 months + Alt's span per grade) with 56 from Alt; pop 28 grades
+charizard-g-platinum-supreme-victors-reverse-holo-20 | ONEREAD-DONE | 2026-12-17 | replaced 22 sales (last 12 months + Alt's span per grade) with 136 from Alt; pop 32 grades
+darkrai-g-rising-rivals-holo-3 | ONEREAD-DONE | 2026-12-17 | replaced 6 sales (last 12 months + Alt's span per grade) with 102 from Alt; pop 29 grades
