@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 343839 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 343929 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -59551,9 +59551,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 7 sales, newest 2026-10-11 at $349
 
 ## 2009 Pokémon Deck Lightning and Psychic 1st Edition Arceus Holo #8
-`arceus-holo-deck-lightning-psychic-1st-edition-holo-8` · checked 2026-12-16 · -
+`arceus-holo-deck-lightning-psychic-1st-edition-holo-8` · checked 2026-12-17 · https://alt.xyz/itm/60999b89-c445-4efb-8ded-12cb5908d14e/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-15 at $233
+- **PSA 9**: 15 sales, newest 2026-12-06 at $83
+- **PSA 8**: 12 sales, newest 2026-11-20 at $43
+- **PSA 7**: 3 sales, newest 2026-03-04 at $3
+- **PSA 6**: 2 sales, newest 2026-04-25 at $15
+- **PSA 5**: 4 sales, newest 2026-04-28 at $24
+- **BGS 10**: 7 sales, newest 2026-04-22 at $250
+- **BGS 9.5**: 3 sales, newest 2023-10-08 at $31
+- **BGS 9**: 1 sale, newest 2023-10-15 at $22
+- **BGS 8.5**: 1 sale, newest 2026-08-26 at $45
+- **BGS 7.5**: 1 sale, newest 2026-10-31 at $30
+- **PSA Authentic**: 1 sale, newest 2026-11-27 at $1,625
 
 ## 2009 Pokémon Deck Lightning and Psychic Japanese Holo 1st Edition Arceus Lv X #011
 `arceus-lv-x-japanese-deck-lightning-psychic-1st-edition-holo-11` · checked 2026-12-17 · https://alt.xyz/itm/4ab9752c-374f-4c5d-bafb-7c86bcd86df6/sold
@@ -64804,9 +64815,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-11-28 at $146
 
 ## 2009 Pokémon Soulsilver Collection 1st Edition Japanese Azumarill #25
-`azumarill-japanese-collection-1st-edition-25` · checked 2026-12-16 · -
+`azumarill-japanese-collection-1st-edition-25` · checked 2026-12-17 · https://alt.xyz/itm/9a187a6d-82d9-4009-9606-6ef70ded663d/sold
 
-- **PSA 10**: 13 sales, newest 2026-12-10 at $387
+- **PSA 10**: 15 sales, newest 2026-12-13 at $164
+- **PSA 9**: 14 sales, newest 2026-11-17 at $62
+- **PSA 8**: 7 sales, newest 2026-10-31 at $23
+- **CGC 10**: 4 sales, newest 2026-07-08 at $40
+- **CGC 9.5**: 1 sale, newest 2026-03-06 at $7
+- **CGC 9**: 2 sales, newest 2026-10-05 at $30
+- **CGC 8.5**: 1 sale, newest 2026-11-29 at $12
+- **BGS 9**: 1 sale, newest 2024-08-18 at $17
+- **CGC 6.5**: 2 sales, newest 2026-09-06 at $10
+- **CGC Pristine 10**: 6 sales, newest 2026-09-13 at $162
 
 ## 2009 Pokémon Soulsilver Collection 1st Edition Japanese Magikarp #22
 `magikarp-japanese-collection-1st-edition-22` · checked 2026-12-16 · -
