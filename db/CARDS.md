@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 342697 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 342763 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -64892,9 +64892,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 2 sales, newest 2026-11-03 at $36
 
 ## 2009 Pokémon TCG Legend Soulsiver Collection Reverse Foil 1st Edition Japanese Quagsire #27
-`quagsire-japanese-legend-soulsiver-collection-1st-edition-reverse-holo-27` · checked 2026-12-16 · -
+`quagsire-japanese-legend-soulsiver-collection-1st-edition-reverse-holo-27` · checked 2026-12-17 · https://alt.xyz/itm/595f2149-7bc5-4a6f-ad67-07f97086b5e5/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-06 at $430
+- **PSA 10**: 10 sales, newest 2026-12-06 at $430
+- **CGC 10**: 6 sales, newest 2026-09-27 at $56
+- **CGC Pristine 10**: 4 sales, newest 2026-11-14 at $255
 
 ## 2009 Pokémon TCG Movie Commemoration Random Pack Japanese Croagunk #013
 `croagunk-japanese-movie-commemoration-random-pack-13` · checked 2026-12-16 · -
@@ -64902,9 +64904,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 13 sales, newest 2026-12-12 at $399
 
 ## 2009 Pokémon TCG Movie Commemoration Random Pack Japanese Dialga #016
-`dialga-japanese-movie-commemoration-random-pack-16` · checked 2026-12-16 · -
+`dialga-japanese-movie-commemoration-random-pack-16` · checked 2026-12-17 · https://alt.xyz/itm/fbe51d87-5de9-4512-9788-cc64f70be607/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-08 at $281
+- **PSA 10**: 16 sales, newest 2026-12-08 at $281
+- **PSA 9**: 16 sales, newest 2026-10-17 at $90
+- **PSA 8**: 7 sales, newest 2026-11-15 at $32
+- **PSA 7**: 1 sale, newest 2026-01-24 at $14
+- **PSA 5**: 1 sale, newest 2025-07-19 at $5
+- **PSA 1**: 1 sale, newest 2026-08-17 at $100
+- **CGC 10**: 7 sales, newest 2026-05-04 at $100
+- **CGC 9**: 3 sales, newest 2026-05-28 at $15
+- **CGC 8.5**: 1 sale, newest 2026-10-25 at $30
+- **CGC 7**: 1 sale, newest 2025-06-19 at $13
+- **CGC 7.5**: 1 sale, newest 2025-06-22 at $8
+- **CGC Authentic**: 1 sale, newest 2026-03-15 at $6
+- **SGC 8**: 2 sales, newest 2026-01-24 at $8
 
 ## 2009 Rising Rivals English Holo Darkrai G #3
 `darkrai-g-rising-rivals-holo-3` · checked 2026-12-17 · https://alt.xyz/itm/9052bfa6-427e-47bf-833d-5ff13e247236/sold
