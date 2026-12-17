@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 332808 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 332961 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -58976,15 +58976,35 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 1 sale, newest 2026-09-30 at $280
 
 ## 2009 Pokémon Charizard Half Deck Japanese Holo Charizard G Lv X #002
-`charizard-g-lv-x-japanese-half-deck-holo-2` · checked 2026-12-16 · -
+`charizard-g-lv-x-japanese-half-deck-holo-2` · checked 2026-12-17 · https://alt.xyz/itm/dba25bfc-870e-4a45-97dc-8740d80f6a09/sold
 
-- **PSA 10**: 14 sales, newest 2026-12-13 at $2,550
-- **PSA 9**: 5 sales, newest 2026-12-12 at $610
-- **PSA 8**: 1 sale, newest 2026-10-17 at $600
-- **PSA 7**: 2 sales, newest 2026-10-24 at $285
-- **PSA 6**: 2 sales, newest 2026-10-08 at $200
-- **PSA 5**: 1 sale, newest 2026-10-11 at $200
-- **CGC 10**: 1 sale, newest 2026-11-18 at $920
+- **PSA 10**: 16 sales, newest 2026-12-13 at $2,550
+- **PSA 9**: 14 sales, newest 2026-12-12 at $610
+- **PSA 8**: 14 sales, newest 2026-10-17 at $600
+- **PSA 7**: 14 sales, newest 2026-10-24 at $285
+- **PSA 6**: 12 sales, newest 2026-12-06 at $162
+- **PSA 5**: 5 sales, newest 2026-10-11 at $200
+- **PSA 4**: 1 sale, newest 2026-10-09 at $135
+- **PSA 3**: 3 sales, newest 2026-11-01 at $90
+- **PSA 2**: 5 sales, newest 2026-08-30 at $81
+- **PSA 1**: 6 sales, newest 2026-11-01 at $104
+- **CGC 10**: 4 sales, newest 2026-11-18 at $920
+- **CGC 9.5**: 1 sale, newest 2024-06-06 at $74
+- **CGC 9**: 3 sales, newest 2025-01-19 at $72
+- **CGC 8.5**: 3 sales, newest 2026-05-24 at $225
+- **CGC 8**: 4 sales, newest 2026-09-13 at $126
+- **CGC 7**: 1 sale, newest 2026-10-02 at $199
+- **BGS 9.5**: 3 sales, newest 2025-12-30 at $305
+- **BGS 9**: 3 sales, newest 2025-06-15 at $150
+- **BGS 8.5**: 1 sale, newest 2025-06-25 at $88
+- **BGS 8**: 1 sale, newest 2023-11-19 at $56
+- **BGS 4**: 2 sales, newest 2024-08-24 at $36
+- **BGS 7**: 1 sale, newest 2026-08-29 at $170
+- **BGS 7.5**: 1 sale, newest 2023-07-26 at $70
+- **BGS Black Label 10**: 3 sales, newest 2026-04-19 at $18,000
+- **CGC 3**: 1 sale, newest 2026-08-11 at $41
+- **CGC 5.5**: 2 sales, newest 2026-07-26 at $55
+- **CGC 7.5**: 1 sale, newest 2026-09-13 at $114
 
 ## 2009 Pokémon Charizard Half-Deck Japanese 1st Edition Holo Charizard G Lv.X #002
 `charizard-g-lv-x-japanese-half-deck-1st-edition-holo-2` · checked 2026-12-16 · -
@@ -61495,9 +61515,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 2 sales, newest 2025-04-29 at $115
 
 ## 2009 Pokémon Platinum Rising Rivals Holo Charon's Choice #RT6
-`charons-choice-platinum-rising-rivals-holo-rt6` · checked 2026-12-16 · -
+`charons-choice-platinum-rising-rivals-holo-rt6` · checked 2026-12-17 · https://alt.xyz/itm/0f14115d-80d1-4fca-9cbc-109866908ba2/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-11 at $6,900
+- **PSA 10**: 8 sales, newest 2026-10-11 at $6,900
+- **PSA 9**: 16 sales, newest 2026-09-01 at $130
+- **PSA 8**: 10 sales, newest 2026-05-28 at $35
+- **PSA 7**: 7 sales, newest 2026-08-07 at $30
+- **PSA 4**: 1 sale, newest 2026-04-21 at $12
+- **PSA 3**: 1 sale, newest 2026-08-10 at $30
+- **CGC 10**: 1 sale, newest 2024-12-04 at $50
+- **CGC 9**: 5 sales, newest 2026-10-11 at $49
+- **CGC 8.5**: 4 sales, newest 2026-11-22 at $38
+- **CGC 8**: 1 sale, newest 2026-06-29 at $9
+- **CGC 4.5**: 1 sale, newest 2025-10-05 at $5
+- **CGC 7.5**: 1 sale, newest 2026-03-14 at $20
 
 ## 2009 Pokémon Platinum Rising Rivals Holo Fan Rotom #RT1
 `fan-rotom-platinum-rising-rivals-holo-rt1` · checked 2026-12-17 · https://alt.xyz/itm/7403ab79-af38-484a-aa49-c7863150935f/sold
