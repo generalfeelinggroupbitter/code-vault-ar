@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 334546 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 334667 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -62076,12 +62076,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-11-01 at $38
 
 ## 2009 Pokémon Platinum Rising Rivals Promo Pokemon League Crosshatch Holo Snorlax #33
-`snorlax-platinum-rising-rivals-promo-holo-33` · checked 2026-12-16 · -
+`snorlax-platinum-rising-rivals-promo-holo-33` · checked 2026-12-17 · https://alt.xyz/itm/cd8551cb-0952-4bab-9bd3-666d6780f107/sold
 
-- **PSA 10**: 11 sales, newest 2026-12-06 at $1,410
-- **PSA 9**: 12 sales, newest 2026-12-05 at $261
-- **CGC 10**: 10 sales, newest 2026-11-14 at $239
-- **CGC 9.5**: 1 sale, newest 2026-10-19 at $201
+- **PSA 10**: 15 sales, newest 2026-12-06 at $1,410
+- **PSA 9**: 15 sales, newest 2026-12-12 at $155
+- **PSA 8**: 16 sales, newest 2026-12-13 at $70
+- **PSA 7**: 15 sales, newest 2026-10-13 at $70
+- **PSA 6**: 5 sales, newest 2026-10-06 at $42
+- **CGC 10**: 13 sales, newest 2026-11-14 at $239
+- **CGC 9.5**: 16 sales, newest 2026-12-07 at $83
+- **CGC 9**: 14 sales, newest 2026-11-12 at $51
+- **CGC 8.5**: 16 sales, newest 2026-12-05 at $60
+- **CGC 8**: 7 sales, newest 2026-11-25 at $52
+- **CGC 7**: 1 sale, newest 2026-10-25 at $28
+- **BGS 8.5**: 4 sales, newest 2026-11-29 at $64
+- **CGC 7.5**: 1 sale, newest 2025-11-23 at $18
+- **CGC Authentic**: 5 sales, newest 2026-08-13 at $100
+- **CGC Pristine 10**: 10 sales, newest 2026-12-10 at $900
+- **SGC 10**: 1 sale, newest 2024-12-18 at $55
+- **SGC 9.5**: 1 sale, newest 2025-04-04 at $33
 
 ## 2009 Pokémon Platinum Rising Rivals Reverse Eevee #59
 `eevee-platinum-rising-rivals-reverse-holo-59` · checked 2026-12-16 · -
