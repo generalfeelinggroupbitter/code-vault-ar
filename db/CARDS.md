@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 337412 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 337449 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -60549,10 +60549,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-11-15 at $470
 
 ## 2009 Pokémon Melee Pokemon Scramble Japanese Cherrim #2
-`cherrim-japanese-melee-scramble-2` · checked 2026-12-16 · -
+`cherrim-japanese-melee-scramble-2` · checked 2026-12-17 · https://alt.xyz/itm/92603ad6-65d2-4c0a-823c-eb08ba391792/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-25 at $1,625
-- **PSA 9**: 7 sales, newest 2026-12-10 at $202
+- **PSA 10**: 14 sales, newest 2026-10-25 at $1,625
+- **PSA 9**: 16 sales, newest 2026-12-10 at $202
+- **PSA 8**: 2 sales, newest 2026-07-18 at $75
+- **PSA 7**: 1 sale, newest 2024-11-04 at $26
+- **PSA 6**: 1 sale, newest 2026-08-31 at $88
+- **PSA 1**: 1 sale, newest 2026-06-18 at $106
+- **CGC 10**: 3 sales, newest 2026-08-15 at $396
+- **CGC 9**: 2 sales, newest 2026-04-12 at $61
+- **CGC 8.5**: 2 sales, newest 2026-05-26 at $120
 
 ## 2009 Pokémon Melee Pokemon Scramble Japanese Starmie #5
 `starmie-japanese-melee-scramble-5` · checked 2026-12-17 · https://alt.xyz/itm/90b3b8df-f6bc-4c75-b6fb-56669cbcd78d/sold
@@ -61852,9 +61859,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 4.5**: 1 sale, newest 2025-11-30 at $28
 
 ## 2009 Pokémon Platinum Reverse Holo Mareep #82
-`mareep-platinum-reverse-holo-82` · checked 2026-12-16 · -
+`mareep-platinum-reverse-holo-82` · checked 2026-12-17 · https://alt.xyz/itm/6c9b6445-042f-44e8-8115-4d8accab2a35/sold
 
-- **PSA 9**: 2 sales, newest 2026-11-15 at $750
+- **PSA 9**: 3 sales, newest 2026-11-15 at $750
+- **PSA 8**: 1 sale, newest 2023-01-08 at $27
+- **CGC 9**: 2 sales, newest 2026-02-26 at $27
 
 ## 2009 Pokémon Platinum Reverse Holo Psyduck #87
 `psyduck-platinum-reverse-holo-87` · checked 2026-12-16 · -

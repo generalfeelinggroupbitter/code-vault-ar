@@ -7741,3 +7741,5 @@ arceus-japanese-advent-of-1st-edition-holo-76 | ONEREAD-DONE | 2026-12-17 | repl
 charizard-g-half-deck-japaese-1st-edition-holo-1 | ONEREAD-DONE | 2026-12-17 | replaced 22 sales (last 12 months + Alt's span per grade) with 90 from Alt; pop 33 grades
 electivire-fb-lv-x-japanese-beat-of-frontier-1st-edition-39 | ONEREAD-DONE | 2026-12-17 | replaced 18 sales (last 12 months + Alt's span per grade) with 66 from Alt; pop 21 grades
 empoleon-fb-platinum-supreme-victors-holo-27 | ONEREAD-DONE | 2026-12-17 | replaced 8 sales (last 12 months + Alt's span per grade) with 109 from Alt; pop 18 grades
+mareep-platinum-reverse-holo-82 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 6 from Alt; pop 12 grades
+cherrim-japanese-melee-scramble-2 | ONEREAD-DONE | 2026-12-17 | replaced 9 sales (last 12 months + Alt's span per grade) with 42 from Alt; pop 12 grades
