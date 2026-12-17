@@ -7991,3 +7991,9 @@ metagross-holo-japanese-leafeon-vs-expert-deck-deck-holo-5 | ONEREAD-DONE | 2026
 rare-candy-japanese-leafeon-vs-metagross-expert-deck-online-metagross-deck-9 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 2 from Alt; pop 1 grades
 pokemon-reversal-japanese-collection-1st-edition-reverse-holo-65 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 15 from Alt; pop 6 grades
 shaymin-japanese-leafeon-vs-metagross-expert-deck-online-leafeon-deck-5 | ONEREAD-DONE | 2026-12-17 | replaced 6 sales (last 12 months + Alt's span per grade) with 34 from Alt; pop 11 grades
+blaziken-platinum-reverse-holo-3 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 39 from Alt; pop 18 grades
+lightning-energy-japanese-collection | ONEREAD-DONE | 2026-12-17 | replaced 3 sales (last 12 months + Alt's span per grade) with 37 from Alt; pop 5 grades
+luxray-japanese-advent-of-arceus-1st-edition-holo-39 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 47 from Alt; pop 21 grades
+pikachu-pop-series-4-holo-13 | ONEREAD-DONE | 2026-12-17 | replaced 8 sales (last 12 months + Alt's span per grade) with 1 from Alt
+piplup-pop-series-6-holo-15 | ONEREAD-DONE | 2026-12-17 | replaced 22 sales (last 12 months + Alt's span per grade) with 65 from Alt; pop 20 grades
+raichu-mysterious-treasures-holo-15 | ONEREAD-DONE | 2026-12-17 | replaced 87 sales (last 12 months + Alt's span per grade) with 116 from Alt; pop 31 grades
