@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 335967 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 336077 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -59319,10 +59319,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-12-07 at $399
 
 ## 2009 Pokémon Diamond & Pearl Black Star Promo Holo Toxicroak G #DP41
-`toxicroak-g-star-promo-holo-dp41` · checked 2026-12-16 · -
+`toxicroak-g-star-promo-holo-dp41` · checked 2026-12-17 · https://alt.xyz/itm/dd1b7234-c5c3-4b2f-9f68-99300623e714/sold
 
-- **PSA 9**: 2 sales, newest 2026-11-15 at $2,520
-- **PSA 8**: 1 sale, newest 2026-10-09 at $220
+- **PSA 9**: 4 sales, newest 2026-11-15 at $2,520
+- **PSA 8**: 6 sales, newest 2026-12-07 at $113
+- **PSA 7**: 3 sales, newest 2024-12-29 at $27
+- **PSA 6**: 3 sales, newest 2026-11-04 at $80
+- **PSA 4**: 2 sales, newest 2025-08-29 at $25
+- **CGC 7**: 1 sale, newest 2025-01-08 at $26
+- **CGC Authentic**: 3 sales, newest 2026-07-07 at $11
+- **PSA 1.5**: 1 sale, newest 2026-05-02 at $69
 
 ## 2009 Pokémon Diamond and Pearl Black Star Promo Arceus Collector's Tin Holo Arceus Lv X #DP53
 `arceus-lv-x-star-collectors-tin-promo-holo-dp53` · checked 2026-12-17 · https://alt.xyz/itm/8c0e8459-275c-4afe-a557-f1867b5b0f6b/sold
@@ -62807,10 +62813,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-11-27 at $200
 
 ## 2009 Pokémon Platinum Supreme Victors Promo Crosshatch Holo Pokemon League Dusknoir Fb #26
-`dusknoir-fb-platinum-supreme-victors-promo-holo-26` · checked 2026-12-16 · -
+`dusknoir-fb-platinum-supreme-victors-promo-holo-26` · checked 2026-12-17 · https://alt.xyz/itm/a809a404-f0a9-4947-be0d-feeab4bb93f0/sold
 
-- **PSA 10**: 9 sales, newest 2026-11-29 at $408
-- **CGC 10**: 1 sale, newest 2026-12-01 at $200
+- **PSA 10**: 14 sales, newest 2026-11-29 at $408
+- **PSA 9**: 12 sales, newest 2026-11-15 at $131
+- **PSA 8**: 14 sales, newest 2026-10-10 at $28
+- **PSA 7**: 4 sales, newest 2026-10-29 at $30
+- **CGC 10**: 16 sales, newest 2026-12-14 at $103
+- **CGC 9.5**: 14 sales, newest 2026-12-13 at $38
+- **CGC 9**: 15 sales, newest 2026-11-08 at $51
+- **CGC 8.5**: 5 sales, newest 2026-09-18 at $19
+- **CGC 8**: 2 sales, newest 2026-10-12 at $26
+- **CGC 7.5**: 2 sales, newest 2026-11-12 at $15
+- **CGC Pristine 10**: 2 sales, newest 2026-04-05 at $99
 
 ## 2009 Pokémon Platinum Supreme Victors Promo Crosshatch Holo Pokemon League Milotic C #35
 `milotic-c-platinum-supreme-victors-promo-holo-35` · checked 2026-12-16 · -
