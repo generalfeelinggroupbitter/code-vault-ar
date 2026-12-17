@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 334455 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 334546 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -61092,15 +61092,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-10-18 at $516
 
 ## 2009 Pokémon Platinum Arceus Reverse Holo Shinx #SH12
-`shinx-platinum-arceus-reverse-holo-sh12` · checked 2026-12-16 · -
+`shinx-platinum-arceus-reverse-holo-sh12` · checked 2026-12-17 · https://alt.xyz/itm/c9ea7a33-686f-47b5-93a7-df5d3feac0e4/sold
 
-- **PSA 9**: 7 sales, newest 2026-12-06 at $2,025
-- **PSA 8**: 7 sales, newest 2026-11-25 at $700
-- **PSA 7**: 9 sales, newest 2026-11-20 at $450
-- **PSA 6**: 2 sales, newest 2026-10-22 at $280
-- **CGC 9**: 1 sale, newest 2026-11-05 at $399
-- **CGC 8.5**: 3 sales, newest 2026-11-15 at $456
-- **CGC 8**: 1 sale, newest 2026-09-25 at $250
+- **PSA 10**: 8 sales, newest 2026-01-18 at $3,500
+- **PSA 9**: 16 sales, newest 2026-12-06 at $2,025
+- **PSA 8**: 16 sales, newest 2026-11-25 at $700
+- **PSA 7**: 15 sales, newest 2026-11-20 at $450
+- **PSA 6**: 16 sales, newest 2026-10-22 at $280
+- **PSA 5**: 6 sales, newest 2026-09-24 at $83
+- **PSA 4**: 2 sales, newest 2026-09-09 at $99
+- **PSA 3**: 2 sales, newest 2026-08-12 at $90
+- **CGC 10**: 1 sale, newest 2024-02-02 at $426
+- **CGC 9.5**: 2 sales, newest 2026-07-04 at $550
+- **CGC 9**: 11 sales, newest 2026-11-05 at $399
+- **CGC 8.5**: 11 sales, newest 2026-11-15 at $456
+- **CGC 8**: 4 sales, newest 2026-09-25 at $250
+- **CGC 7**: 1 sale, newest 2026-07-01 at $125
+- **BGS 9**: 2 sales, newest 2025-07-30 at $249
+- **BGS 8.5**: 2 sales, newest 2026-09-15 at $400
+- **CGC 3.5**: 1 sale, newest 2026-10-04 at $40
+- **CGC 6**: 3 sales, newest 2026-11-15 at $138
+- **CGC 6.5**: 2 sales, newest 2026-09-13 at $95
 
 ## 2009 Pokémon Platinum Arceus Reverse Holo Treecko #78
 `treecko-platinum-arceus-reverse-holo-78` · checked 2026-12-16 · -
