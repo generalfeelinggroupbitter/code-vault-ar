@@ -369,16 +369,33 @@ export function polishSlab(src, M, info) {
   const kc0 = (c0 - X0) * k, kc1 = (c1 - X0) * k, kr0 = (r0 - Y0) * (H / SH), lab0 = kc0 - cw * k * 0.03, lab1 = kc1 + cw * k * 0.03, labTop = H * 0.015, pad = Math.round(W * 0.006);
   // the label itself: the bright rows of the band (its white card), plus a little above for the grader's name strip; the clear plastic
   // between the label and the card (where a hand shows through) goes dark too
-  const lb = labelBox(p, W, H, kr0, kc0, kc1), lTop = lb ? Math.max(labTop, lb[1] - H * 0.04) : labTop, lBot = lb ? Math.min(kr0 - pad, lb[3] + H * 0.006) : kr0 - pad;
-  const dark = (o) => { const v = 16 + (p[o] * 0.3 + p[o + 1] * 0.59 + p[o + 2] * 0.11) * 0.22; p[o] = p[o + 1] = p[o + 2] = v; };
+  // 18 Dec 00:07 (owner: "the in between transparent part, can it also be black like the sides"): only the label holder itself is kept,
+  // found by its own frame edges; the clear plastic around it and between it and the card goes the same flat dark as the sides
+  const kr1 = (r1 - Y0) * (H / SH), lr = labelRect(p, W, H, kc0, kc1, kr0, kr1 - kr0);
+  const lb = lr || labelBox(p, W, H, kr0, kc0, kc1), lTop = lr ? lr[1] : lb ? Math.max(labTop, lb[1] - H * 0.04) : labTop, lBot = lr ? lr[3] : lb ? Math.min(kr0 - pad, lb[3] + H * 0.006) : kr0 - pad;
+  const dark = (o) => { p[o] = 22; p[o + 1] = 22; p[o + 2] = 24; };   // one flat dark, like a scanner lid (no shadows of hands or the table)
   for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) {
-    if (y < kr0 - pad) { if (x >= (lb ? Math.max(lab0, lb[0]) : lab0) && x < (lb ? Math.min(lab1, lb[2]) : lab1) && y >= lTop && y < lBot) continue; }   // the label, with the grader's name
+    if (y < kr0 - pad) { if (x >= (lb ? (lr ? lb[0] : Math.max(lab0, lb[0])) : lab0) && x < (lb ? (lr ? lb[2] : Math.min(lab1, lb[2])) : lab1) && y >= lTop && y < lBot) continue; }   // the label, with the grader's name
     else if (inCard(x, y)) continue;   // the card
     dark((y * W + x) * 4);
   }
   g.putImageData(d, 0, 0);
   if (info) { info.polish = big ? "darkened only" : "ok"; info.card = card; }
   return out;
+}
+// the label holder: a rectangle above the card with strong edges all round (its frame against the clear plastic). Its top, bottom and
+// sides are the strongest straight edges where a grader's label can be. Returns [x0, y0, x1, y1] or null.
+export function labelRect(p, W, H, c0, c1, cardTop, ch) {
+  const L = (x, y) => { const o = (y * W + x) * 4; return p[o] * 0.3 + p[o + 1] * 0.59 + p[o + 2] * 0.11; }, cw = c1 - c0;
+  const row = (y) => { if (y < 2 || y >= H - 2) return 0; let e = 0, n = 0; for (let x = Math.round(c0 + cw * 0.06); x < c1 - cw * 0.06; x += 2) { e += Math.abs(L(x, y + 2) - L(x, y - 2)); n++; } return e / (n || 1); };
+  const pk = (f, a, b) => { let bv = 0, bi = -1; for (let v = Math.round(Math.max(2, a)); v <= Math.min(b, 1e9); v++) { const e = f(v); if (e > bv) { bv = e; bi = v; } } return [bi, bv]; };
+  const [yb, eb] = pk(row, cardTop - ch * 0.17, cardTop - ch * 0.015), [yt, et] = pk(row, cardTop - ch * 0.47, cardTop - ch * 0.27);
+  if (yb < 0 || yt < 0 || eb < 12 || et < 12) return null;
+  const col = (x) => { if (x < 2 || x >= W - 2) return 0; let e = 0, n = 0; for (let y = yt + 4; y < yb - 4; y += 2) { e += Math.abs(L(x + 2, y) - L(x - 2, y)); n++; } return e / (n || 1); };
+  const [xl, el] = pk(col, c0 - cw * 0.08, c0 + cw * 0.05), [xr, er] = pk(col, c1 - cw * 0.05, c1 + cw * 0.08);
+  if (xl < 0 || xr < 0 || el < 10 || er < 10) return null;
+  const h = yb - yt; if (h < ch * 0.15 || h > ch * 0.45) return null;
+  return [xl - 1, yt - 1, xr + 2, yb + 2];
 }
 // the label: the band above the card where the rows are mostly bright or busy (printing); returns [x0, y0, x1, y1] or null
 function labelBox(p, W, H, cardTop, cx0, cx1) {
