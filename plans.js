@@ -1,10 +1,10 @@
-// Code Vault plans (owner, 9 Dec 2026 17:37; vault and AR wording 18:14; 17 Dec 2026 15:23: Free 10 scans, Plus 50 scans and 50 slabs): Free 10 scans, Plus $5 a month, Unlimited $9.99 a month (USD).
+// Code Vault plans (owner, 9 Dec 2026 17:37; vault and AR wording 18:14; 17 Dec 2026 15:23: Free 10 scans and 10 slabs, Plus 50 scans and 50 slabs): Free 10 scans, Plus $5 a month, Unlimited $9.99 a month (USD).
 // Subscriptions are paid through the App Store and Google Play once the store apps launch. Until then everyone is on Free.
 // Plans live under Code Name (hub.html#me/plans).
 (function () {
   const PLANS = [
-    { id: "free", name: "Free", price: 0, per: "", scans: 10, vault: 3, groups: 1, tag: "",
-      perks: ["10 free scans to try Scan & Check", "Add 3 slabs to your vault", "Access to AR mode with your slabs", "Join 1 public base"] },
+    { id: "free", name: "Free", price: 0, per: "", scans: 10, vault: 10, groups: 1, tag: "",
+      perks: ["10 free scans to try Scan & Check", "Add 10 slabs to your vault", "Access to AR mode with your slabs", "Join 1 public base"] },
     { id: "plus", name: "Plus", price: 5, per: "month", scans: 50, vault: 50, groups: 3, tag: "",
       perks: ["50 scans a month", "Add 50 slabs to your vault", "Access to AR mode with your slabs", "View and tap your friends' slabs in AR", "Join up to 3 public bases", "Start your own public base", "Start at Silver in every base"] },
     { id: "unlimited", name: "Unlimited", price: 9.99, per: "month", scans: Infinity, vault: Infinity, groups: Infinity, tag: "Best value", day: "About 33¢ a day",
