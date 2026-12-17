@@ -137,5 +137,10 @@
  "208_code_red.py": "Its part 082 ran 040 and 060, which required the Code Red tiles to read just 'Picks' / 'Collectors' with the name under an icon. The owner redesigned the tiles (collector cut out on red, 'Collector of the week' and the Instagram name at the bottom; Picks tile shows the Card of the Week slab). Owner's OK, 15 Dec 2026 15:24: 'Just release'. Replaced by 211, which runs every other part unchanged (053 directly) plus a new tile check.",
  "211_code_red.py": "RETIRED 16 Dec 2026 00:20 (owner's OK: \"Yes\"): Code Red was redesigned (three big wiggling cards and a new Picks page, owner 16 Dec 00:09-00:16), so its tiles and swipe-strip parts no longer apply. Replaced by 213_code_red_redesign.py.",
  "209_vendor_list.py": "RETIRED 16 Dec 2026 01:37 with 130 (its part). Replaced by 216_vendor_list.py (087 + 215).",
- "215_vendor_list_history.py": "Runs as a part of 216_vendor_list.py."
+ "215_vendor_list_history.py": "Runs as a part of 216_vendor_list.py.",
+ "206_scans_plans_and_invites.py": "Owner, 17 Dec 2026 15:23: \"change basic to free 10 scans and you can move up those tiers ... change it everywhere on the app\": Free 3 -> 10 scans, Plus 15 -> 50 scans and slabs. Replaced by 221_scans_plans_and_invites.py (same parts with the new numbers).",
+ "217_free_10_scans_and_creator.py": "Runs as a part of 221_scans_plans_and_invites.py.",
+ "218_free_scans_popup_at_10.py": "Runs as a part of 221_scans_plans_and_invites.py.",
+ "219_plans_colours_plus_50.py": "Runs as a part of 221_scans_plans_and_invites.py.",
+ "220_plans_wording_10_and_50.py": "Runs as a part of 221_scans_plans_and_invites.py."
 }

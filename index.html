@@ -2120,12 +2120,12 @@ function sharpness(src, x, y, w, h) {   // how crisp the label area is (average 
 function labelBox(b, vw, vh) { const x = Math.max(0, b.x - b.w * 0.05), y = Math.max(0, b.y - b.h * 0.04); return { x, y, w: Math.min(vw - x, b.w * 1.1), h: Math.min(vh - y, b.h * 0.3) }; }
 // Claude reads the label from the photo (via the scan service): far more reliable than on-phone text reading
 let visionN = 0, visionWait = 0, visionFull = false;   // at most 30 label reads a session, and a pause after a photo with no label
-/* Free plan: each person gets 3 free scans (Plus and Unlimited come with the store apps; see plans.js) (a scan reads labels with the owner's API). AR is unlimited. The owner's phone has no limit */
-const FREE_SCANS = 3, scansUsed = () => { try { return parseInt(localStorage.getItem("cv.scansUsed") || "0") || 0; } catch (e) { return 0; } };
+/* Free plan: each person gets 10 free scans (owner 17 Dec 2026; was 3) (Plus and Unlimited come with the store apps; see plans.js) (a scan reads labels with the owner's API). AR is unlimited. The owner's phone has no limit */
+const FREE_SCANS = 10, scansUsed = () => { try { return parseInt(localStorage.getItem("cv.scansUsed") || "0") || 0; } catch (e) { return 0; } };
 let scanCounted = false;
 function scanLimitSheet() {   // owner, 9 Dec 17:31: a gentle pop-up when the free scans run out, pointing to the plans under Code Name
   let w = document.getElementById("scanLimit"); if (w) { w.hidden = false; return; }
-  w = document.createElement("div"); w.id = "scanLimit"; w.innerHTML = '<div class="slbox"><div class="slic">📷</div><h3>You\'ve used your free scans</h3><p>Want to keep scanning? <b>Plus</b> gives you 15 scans a month for $5, or go <b>Unlimited</b> for $9.99 a month. Plans live under <b>Code Name</b>.</p><a class="slok slplans" href="hub.html#me/plans">See plans</a><button type="button" class="slnot">Not now</button></div>';
+  w = document.createElement("div"); w.id = "scanLimit"; w.innerHTML = '<div class="slbox"><div class="slic">📷</div><h3>You\'ve used your free scans</h3><p>Want to keep scanning? <b>Plus</b> gives you 50 scans a month for $5, or go <b>Unlimited</b> for $9.99 a month. Plans live under <b>Code Name</b>.</p><a class="slok slplans" href="hub.html#me/plans">See plans</a><button type="button" class="slnot">Not now</button></div>';
   w.addEventListener("click", (e) => { if (e.target === w || e.target.closest(".slnot")) w.hidden = true; }); document.body.append(w);
 }
 function countScan() {
