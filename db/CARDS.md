@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 337145 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 337263 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -58582,11 +58582,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-11-14 at $200
 
 ## 2009 Pokémon Advent of Arceus Japanese 1st Edition Holo Arceus #76
-`arceus-japanese-advent-of-1st-edition-holo-76` · checked 2026-12-16 · -
+`arceus-japanese-advent-of-1st-edition-holo-76` · checked 2026-12-17 · https://alt.xyz/itm/5e3243ca-8250-4436-a074-b6c1405dae4f/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-11 at $860
-- **PSA 9**: 2 sales, newest 2026-11-19 at $330
-- **CGC 9**: 1 sale, newest 2026-10-24 at $230
+- **PSA 10**: 16 sales, newest 2026-12-11 at $860
+- **PSA 9**: 16 sales, newest 2026-11-25 at $120
+- **PSA 8**: 8 sales, newest 2026-03-11 at $30
+- **PSA 7**: 1 sale, newest 2022-03-12 at $19
+- **PSA 6**: 1 sale, newest 2026-10-15 at $69
+- **CGC 10**: 4 sales, newest 2026-03-29 at $190
+- **CGC 9**: 4 sales, newest 2026-12-06 at $30
+- **CGC 8.5**: 1 sale, newest 2026-12-04 at $38
+- **CGC 8**: 1 sale, newest 2023-11-17 at $17
+- **CGC 7**: 2 sales, newest 2026-01-29 at $35
+- **BGS 10**: 1 sale, newest 2024-10-20 at $173
+- **BGS 9.5**: 1 sale, newest 2024-10-27 at $25
+- **BGS Authentic**: 1 sale, newest 2026-04-19 at $21
+- **CGC 6.5**: 1 sale, newest 2026-11-22 at $18
+- **CGC 7.5**: 1 sale, newest 2024-07-10 at $6
+- **CGC Pristine 10**: 1 sale, newest 2026-09-15 at $700
 
 ## 2009 Pokémon Advent of Arceus Japanese 1st Edition Holo Bagon #69
 `bagon-japanese-advent-of-arceus-1st-edition-holo-69` · checked 2026-12-17 · https://alt.xyz/itm/0584b09e-3dcf-41e9-a3aa-2eaa06dabec0/sold
@@ -59122,13 +59135,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-21 at $380
 
 ## 2009 Pokémon Charizard Half Deck Japaese 1st Edition Holo Charizard G #001
-`charizard-g-half-deck-japaese-1st-edition-holo-1` · checked 2026-12-16 · -
+`charizard-g-half-deck-japaese-1st-edition-holo-1` · checked 2026-12-17 · https://alt.xyz/itm/1b1e068d-f7f8-4467-a087-fa7e1edeadfe/sold
 
-- **PSA 10**: 12 sales, newest 2026-12-06 at $870
-- **PSA 9**: 4 sales, newest 2026-12-07 at $203
-- **CGC 10**: 3 sales, newest 2026-12-13 at $234
-- **BGS 10**: 2 sales, newest 2026-11-08 at $1,327
+- **PSA 10**: 13 sales, newest 2026-12-06 at $870
+- **PSA 9**: 15 sales, newest 2026-12-07 at $203
+- **PSA 8**: 16 sales, newest 2026-12-14 at $178
+- **PSA 7**: 9 sales, newest 2026-09-30 at $76
+- **PSA 6**: 6 sales, newest 2026-10-08 at $22
+- **PSA 5**: 9 sales, newest 2026-05-24 at $44
+- **PSA 4**: 1 sale, newest 2025-10-17 at $30
+- **PSA 2**: 1 sale, newest 2023-11-16 at $11
+- **CGC 10**: 5 sales, newest 2026-09-27 at $504
+- **CGC 9**: 1 sale, newest 2025-07-06 at $30
+- **CGC 8**: 3 sales, newest 2026-09-13 at $115
+- **BGS 9.5**: 4 sales, newest 2026-05-14 at $340
 - **BGS 9**: 1 sale, newest 2026-09-30 at $280
+- **BGS 4**: 1 sale, newest 2026-02-12 at $25
+- **CGC 5.5**: 1 sale, newest 2026-05-03 at $30
+- **CGC 7.5**: 1 sale, newest 2026-12-06 at $37
+- **CGC Pristine 10**: 3 sales, newest 2026-09-13 at $1,851
 
 ## 2009 Pokémon Charizard Half Deck Japanese Holo Charizard G Lv X #002
 `charizard-g-lv-x-japanese-half-deck-holo-2` · checked 2026-12-17 · https://alt.xyz/itm/dba25bfc-870e-4a45-97dc-8740d80f6a09/sold
