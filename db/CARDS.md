@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 342432 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 342522 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -59089,11 +59089,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-09-26 at $320
 
 ## 2009 Pokémon Beat of the Frontier 1st Edition Japanese Moltres #98
-`moltres-japanese-beat-of-frontier-1st-edition-98` · checked 2026-12-16 · -
+`moltres-japanese-beat-of-frontier-1st-edition-98` · checked 2026-12-17 · https://alt.xyz/itm/3c579fcf-3bf4-47ab-8e40-5a8bd67c9a0a/sold
 
-- **PSA 7**: 2 sales, newest 2026-10-17 at $241
-- **CGC 9**: 1 sale, newest 2026-10-08 at $500
-- **CGC 8.5**: 1 sale, newest 2026-11-27 at $200
+- **PSA 10**: 1 sale, newest 2024-06-09 at $348
+- **PSA 9**: 5 sales, newest 2025-02-27 at $180
+- **PSA 8**: 15 sales, newest 2026-07-13 at $76
+- **PSA 7**: 11 sales, newest 2026-10-17 at $241
+- **PSA 6**: 3 sales, newest 2026-08-28 at $210
+- **PSA 5**: 3 sales, newest 2025-08-17 at $47
+- **CGC 9**: 3 sales, newest 2026-10-08 at $500
+- **CGC 8.5**: 4 sales, newest 2026-11-27 at $200
+- **CGC 8**: 5 sales, newest 2026-10-18 at $96
+- **CGC 6**: 1 sale, newest 2026-12-02 at $53
+- **CGC 6.5**: 1 sale, newest 2025-07-28 at $41
 
 ## 2009 Pokémon Beat of the Frontier 1st Edition Japanese Mudkip #27
 `mudkip-japanese-beat-of-frontier-1st-edition-27` · checked 2026-12-17 · https://alt.xyz/itm/5c6f7713-dd53-4476-a030-d81b3a7e4a5e/sold
@@ -60953,9 +60961,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 9 sales, newest 2026-12-14 at $219
 
 ## 2009 Pokémon Legend Promos Japanese Legend Battle Prize Holo Sentret #022LP
-`sentret-japanese-legend-promo-holo-22` · checked 2026-12-16 · -
+`sentret-japanese-legend-promo-holo-22` · checked 2026-12-17 · https://alt.xyz/itm/49d064f2-b4a6-4c29-a301-0a105f0bc222/sold
 
-- **PSA 10**: 9 sales, newest 2026-12-12 at $375
+- **PSA 10**: 16 sales, newest 2026-12-12 at $375
+- **PSA 9**: 16 sales, newest 2026-12-02 at $96
+- **PSA 8**: 8 sales, newest 2026-09-26 at $80
+- **PSA 7**: 3 sales, newest 2026-11-22 at $52
+- **PSA 1**: 1 sale, newest 2026-04-23 at $40
+- **CGC 10**: 3 sales, newest 2025-12-07 at $43
+- **CGC 9**: 1 sale, newest 2026-08-17 at $105
+- **CGC 8.5**: 1 sale, newest 2025-08-24 at $18
+- **CGC 8**: 1 sale, newest 2025-12-20 at $20
+- **CGC Pristine 10**: 1 sale, newest 2026-11-19 at $263
 
 ## 2009 Pokémon Legend Promos Victory Medal #027LP
 `victory-medal-legend-promo-27` · checked 2026-12-17 · https://alt.xyz/itm/0c634d44-001f-446f-86eb-090fd975e0fb/sold
