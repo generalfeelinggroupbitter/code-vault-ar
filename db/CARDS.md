@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 338458 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 338492 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -60202,10 +60202,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 2 sales, newest 2026-10-12 at $400
 
 ## 2009 Pokémon Japanese Promo Gym Challenge Feraligatr #2
-`feraligatr-japanese-promo-2` · checked 2026-12-16 · -
+`feraligatr-japanese-promo-2` · checked 2026-12-17 · https://alt.xyz/itm/cc744ee1-673e-43a5-b44d-ba52e99eb460/sold
 
-- **PSA 10**: 10 sales, newest 2026-12-12 at $720
-- **PSA 9**: 5 sales, newest 2026-11-23 at $450
+- **PSA 10**: 16 sales, newest 2026-12-12 at $720
+- **PSA 9**: 16 sales, newest 2026-11-23 at $450
+- **PSA 8**: 2 sales, newest 2023-06-26 at $46
+- **PSA 7**: 4 sales, newest 2026-11-05 at $168
 
 ## 2009 Pokémon Japanese Promo Hg & Ss Release Campaign Teddiursa #10
 `teddiursa-japanese-promo-10` · checked 2026-12-16 · -
@@ -60238,10 +60240,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 4 sales, newest 2026-10-09 at $299
 
 ## 2009 Pokémon Japanese Promo Pokemon Fan Magazine Typhlosion #3
-`typhlosion-japanese-promo-3` · checked 2026-12-16 · -
+`typhlosion-japanese-promo-3` · checked 2026-12-17 · https://alt.xyz/itm/b1554d15-46d2-48bb-b07a-a9b8570fbb8b/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-03 at $1,250
-- **PSA 9**: 1 sale, newest 2026-10-11 at $228
+- **CGC 9.5**: 1 sale, newest 2024-07-14 at $38
+- **CGC 8.5**: 1 sale, newest 2026-03-22 at $62
+- **CGC 7**: 1 sale, newest 2026-11-29 at $56
+- **CGC 2**: 1 sale, newest 2023-12-17 at $16
+- **CGC 3.5**: 2 sales, newest 2026-10-04 at $43
+- **CGC 4**: 1 sale, newest 2026-08-23 at $10
+- **CGC 4.5**: 1 sale, newest 2026-08-09 at $19
+- **CGC 5.5**: 2 sales, newest 2026-04-03 at $20
+- **CGC 6.5**: 1 sale, newest 2023-10-02 at $19
+- **CGC 7.5**: 1 sale, newest 2026-08-23 at $19
+- **CGC Authentic**: 2 sales, newest 2026-05-24 at $24
 
 ## 2009 Pokémon Japanese Shaymin Lv.X Collection Pack Holo Shaymin Lv X #003
 `shaymin-lv-x-japanese-collection-pack-holo-3` · checked 2026-12-17 · https://alt.xyz/itm/b4c9bfa2-33de-4156-9c23-bef2d7bb76bd/sold
