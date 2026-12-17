@@ -7884,3 +7884,5 @@ noctowl-japanese-collection-1st-edition-holo-59 | ONEREAD-DONE | 2026-12-17 | re
 crobat-g-platinum-reverse-holo-47 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 10 from Alt; pop 13 grades
 mareep-reverse-japanese-collection-1st-edition-reverse-holo-31 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 22 from Alt; pop 5 grades
 glaceon-shaymin-lv-collection-pack-holo-5 | ONEREAD-DONE | 2026-12-17 | replaced 16 sales (last 12 months + Alt's span per grade) with 72 from Alt; pop 25 grades
+ivysaur-platinum-supreme-victors-reverse-holo-62 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 19 from Alt; pop 17 grades
+lucario-c-platinum-supreme-victors-reverse-holo-31 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 33 from Alt; pop 19 grades

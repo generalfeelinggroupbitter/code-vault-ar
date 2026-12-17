@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 342649 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 342697 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -64089,14 +64089,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-10-23 at $900
 
 ## 2009 Pokémon Platinum Supreme Victors Reverse Holo Ivysaur #62
-`ivysaur-platinum-supreme-victors-reverse-holo-62` · checked 2026-12-16 · -
+`ivysaur-platinum-supreme-victors-reverse-holo-62` · checked 2026-12-17 · https://alt.xyz/itm/805a6762-3988-497f-b0bd-a6754c61a28d/sold
 
-- **PSA 9**: 2 sales, newest 2026-10-07 at $331
+- **PSA 10**: 2 sales, newest 2026-01-18 at $750
+- **PSA 9**: 3 sales, newest 2026-10-07 at $331
+- **PSA 8**: 1 sale, newest 2022-10-25 at $18
+- **PSA 6**: 5 sales, newest 2026-11-01 at $32
+- **PSA 5**: 1 sale, newest 2026-10-20 at $45
+- **CGC 10**: 3 sales, newest 2026-06-21 at $67
+- **CGC 9.5**: 2 sales, newest 2026-02-22 at $31
+- **CGC 9**: 1 sale, newest 2025-12-28 at $47
+- **CGC 6.5**: 1 sale, newest 2025-09-07 at $12
 
 ## 2009 Pokémon Platinum Supreme Victors Reverse Holo Lucario C #31
-`lucario-c-platinum-supreme-victors-reverse-holo-31` · checked 2026-12-16 · -
+`lucario-c-platinum-supreme-victors-reverse-holo-31` · checked 2026-12-17 · https://alt.xyz/itm/ae0e1a80-bb63-4075-9f20-0dd21e720712/sold
 
-- **PSA 8**: 2 sales, newest 2026-10-18 at $339
+- **PSA 9**: 1 sale, newest 2026-07-30 at $1,350
+- **PSA 8**: 12 sales, newest 2026-10-18 at $339
+- **PSA 7**: 11 sales, newest 2026-10-16 at $99
+- **PSA 6**: 2 sales, newest 2026-09-06 at $125
+- **CGC 10**: 1 sale, newest 2026-05-10 at $171
+- **CGC 9**: 3 sales, newest 2025-09-09 at $60
+- **CGC 8**: 1 sale, newest 2026-10-19 at $153
+- **CGC 7.5**: 1 sale, newest 2026-09-20 at $23
+- **CGC Authentic**: 1 sale, newest 2026-07-26 at $14
 
 ## 2009 Pokémon Platinum Supreme Victors Reverse Holo Magikarp #110
 `magikarp-platinum-supreme-victors-reverse-holo-110` · checked 2026-12-16 · -
