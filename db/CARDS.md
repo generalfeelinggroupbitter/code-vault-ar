@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 332329 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 332429 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -58903,12 +58903,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 9 sales, newest 2026-12-02 at $350
 
 ## 2009 Pokémon Beat of the Frontier Japanese Holo Rayquaza C #78
-`rayquaza-c-japanese-beat-of-frontier-holo-78` · checked 2026-12-16 · -
+`rayquaza-c-japanese-beat-of-frontier-holo-78` · checked 2026-12-17 · https://alt.xyz/itm/744f1127-7fc8-4cbe-ab7f-70eceb4b2368/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-10 at $1,742
-- **PSA 9**: 1 sale, newest 2026-10-11 at $331
-- **PSA 8**: 3 sales, newest 2026-12-13 at $233
-- **CGC 10**: 2 sales, newest 2026-10-04 at $1,018
+- **PSA 10**: 15 sales, newest 2026-12-10 at $1,742
+- **PSA 9**: 7 sales, newest 2026-10-11 at $331
+- **PSA 8**: 5 sales, newest 2026-12-13 at $233
+- **PSA 4**: 1 sale, newest 2023-10-07 at $10
+- **CGC 10**: 3 sales, newest 2026-10-04 at $1,018
+- **CGC 9.5**: 1 sale, newest 2026-02-13 at $82
+- **CGC 9**: 1 sale, newest 2025-09-02 at $50
+- **CGC 8**: 1 sale, newest 2026-10-08 at $162
+- **BGS 9.5**: 1 sale, newest 2023-08-15 at $54
+- **CGC 6.5**: 2 sales, newest 2026-11-22 at $40
+- **CGC Pristine 10**: 4 sales, newest 2026-06-20 at $2,000
 
 ## 2009 Pokémon Beat of the Frontier Japanese Holo Rayquaza C Lv X #79
 `rayquaza-c-lv-x-japanese-beat-of-frontier-holo-79` · checked 2026-12-17 · https://alt.xyz/itm/8f440e9d-cee4-4a2b-9f31-6a1358249e11/sold
@@ -61528,10 +61535,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2026-10-11 at $371
 
 ## 2009 Pokémon Platinum Rising Rivals Holo Frost Rotom #RT2
-`frost-rotom-platinum-rising-rivals-holo-rt2` · checked 2026-12-16 · -
+`frost-rotom-platinum-rising-rivals-holo-rt2` · checked 2026-12-17 · https://alt.xyz/itm/43040cb4-125c-46e6-a22a-304a4dbbe138/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-11 at $8,700
-- **PSA 9**: 1 sale, newest 2026-10-01 at $399
+- **PSA 10**: 8 sales, newest 2026-10-11 at $8,700
+- **PSA 9**: 15 sales, newest 2026-10-01 at $399
+- **PSA 8**: 16 sales, newest 2026-11-14 at $135
+- **PSA 7**: 10 sales, newest 2026-11-04 at $90
+- **PSA 6**: 4 sales, newest 2026-06-29 at $38
+- **PSA 5**: 2 sales, newest 2023-01-31 at $20
+- **CGC 10**: 1 sale, newest 2023-09-03 at $110
+- **CGC 9.5**: 3 sales, newest 2026-11-15 at $89
+- **CGC 9**: 7 sales, newest 2026-11-15 at $38
+- **CGC 8.5**: 2 sales, newest 2025-06-08 at $17
+- **BGS 7**: 1 sale, newest 2022-07-24 at $13
+- **CGC Authentic**: 1 sale, newest 2026-11-08 at $225
+- **PSA 8.5**: 3 sales, newest 2025-08-02 at $50
 
 ## 2009 Pokémon Platinum Rising Rivals Holo Gallade 4 Lv X #106
 `gallade-4-lv-x-platinum-rising-rivals-holo-106` · checked 2026-12-16 · -
