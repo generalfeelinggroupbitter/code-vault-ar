@@ -7995,3 +7995,5 @@ blaziken-platinum-reverse-holo-3 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales 
 lightning-energy-japanese-collection | ONEREAD-DONE | 2026-12-17 | replaced 3 sales (last 12 months + Alt's span per grade) with 37 from Alt; pop 5 grades
 luxray-japanese-advent-of-arceus-1st-edition-holo-39 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 47 from Alt; pop 21 grades
 pikachu-pop-series-4-holo-13 | ONEREAD-DONE | 2026-12-17 | replaced 8 sales (last 12 months + Alt's span per grade) with 1 from Alt
+piplup-pop-series-6-holo-15 | ONEREAD-DONE | 2026-12-17 | replaced 22 sales (last 12 months + Alt's span per grade) with 65 from Alt; pop 20 grades
+raichu-mysterious-treasures-holo-15 | ONEREAD-DONE | 2026-12-17 | replaced 87 sales (last 12 months + Alt's span per grade) with 116 from Alt; pop 31 grades

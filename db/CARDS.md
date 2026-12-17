@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 345906 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 345978 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -47258,17 +47258,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-06-02 at $18
 
 ## 2007 Pokémon Diamond & Pearl Mysterious Treasures Raichu #15 Holo
-`raichu-mysterious-treasures-holo-15` · checked 2026-12-08 · -
+`raichu-mysterious-treasures-holo-15` · checked 2026-12-17 · https://alt.xyz/itm/26e52300-acbc-488e-b9c2-3bc83fbd5657/sold
 
-- **PSA 9**: 36 sales, newest 2026-11-05 at $710
-- **PSA 8**: 17 sales, newest 2026-11-28 at $160
-- **PSA 7**: 10 sales, newest 2026-12-02 at $80
-- **CGC 10**: 1 sale, newest 2026-09-30 at $499
-- **CGC 9.5**: 1 sale, newest 2026-07-05 at $92
-- **CGC 9**: 11 sales, newest 2026-11-11 at $109
-- **CGC 8.5**: 7 sales, newest 2026-12-06 at $41
-- **CGC 8**: 4 sales, newest 2026-08-25 at $57
+- **PSA 10**: 10 sales, newest 2025-08-29 at $1,176
+- **PSA 9**: 17 sales, newest 2026-11-05 at $710
+- **PSA 8**: 16 sales, newest 2026-11-28 at $160
+- **PSA 7**: 15 sales, newest 2026-12-02 at $80
+- **PSA 6**: 8 sales, newest 2026-11-20 at $43
+- **PSA 5**: 2 sales, newest 2026-01-31 at $13
+- **PSA 4**: 1 sale, newest 2024-03-12 at $16
+- **PSA 1**: 2 sales, newest 2025-07-13 at $30
+- **CGC 10**: 3 sales, newest 2026-09-30 at $499
+- **CGC 9.5**: 2 sales, newest 2026-12-15 at $501
+- **CGC 9**: 14 sales, newest 2026-11-11 at $109
+- **CGC 8.5**: 10 sales, newest 2026-12-06 at $41
+- **CGC 8**: 6 sales, newest 2026-08-25 at $57
 - **BGS 9**: 1 sale, newest 2026-03-31 at $63
+- **BGS 8.5**: 1 sale, newest 2025-10-23 at $32
+- **CGC 3.5**: 1 sale, newest 2025-06-01 at $11
+- **CGC 5.5**: 3 sales, newest 2026-11-22 at $17
+- **CGC 6**: 1 sale, newest 2023-12-15 at $7
+- **CGC 7.5**: 3 sales, newest 2026-02-01 at $17
+- **CGC Authentic**: 1 sale, newest 2026-08-09 at $10
 
 ## 2007 Pokémon Diamond & Pearl Mysterious Treasures Snover #101 Reverse Holo
 `snover-mysterious-treasures-reverse-holo-101` · checked 2026-12-12 · https://alt.xyz/itm/b9a0bfaa-0e00-499b-83e9-a47b09b14edb/sold
@@ -49808,17 +49819,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-03-27 at $61
 
 ## 2007 Pokémon POP Series 6 Piplup #15 Holo
-`piplup-pop-series-6-holo-15` · checked 2026-12-07 · -
+`piplup-pop-series-6-holo-15` · checked 2026-12-17 · https://alt.xyz/itm/b27153c8-166b-40ce-853f-6583d5fcdf21/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-13 at $18,500
-- **PSA 9**: 5 sales, newest 2026-10-07 at $3,000
-- **PSA 8**: 5 sales, newest 2026-10-15 at $1,508
-- **PSA 7**: 4 sales, newest 2026-10-15 at $750
+- **PSA 10**: 3 sales, newest 2026-09-25 at $50,000
+- **PSA 9**: 8 sales, newest 2026-10-07 at $3,000
+- **PSA 8**: 10 sales, newest 2026-11-01 at $577
+- **PSA 7**: 7 sales, newest 2026-10-15 at $750
 - **PSA 6**: 2 sales, newest 2026-09-02 at $40
 - PSA 5: *none found*
 - **PSA 4**: 1 sale, newest 2025-09-17 at $20
-- **PSA 3**: 1 sale, newest 2025-05-23 at $9
+- **PSA 3**: 2 sales, newest 2025-05-23 at $9
 - **PSA 1**: 2 sales, newest 2026-09-25 at $120
+- **CGC 10**: 1 sale, newest 2026-05-19 at $2,500
+- **CGC 9.5**: 3 sales, newest 2026-09-29 at $761
+- **CGC 9**: 13 sales, newest 2026-12-04 at $203
+- **CGC 8.5**: 10 sales, newest 2026-10-25 at $324
+- **CGC 8**: 1 sale, newest 2026-06-26 at $28
+- **CGC 7.5**: 1 sale, newest 2026-02-22 at $11
+- **CGC Authentic**: 1 sale, newest 2026-09-21 at $130
 
 ## 2007 Pokémon POP Series 6 Turtwig #17 Holo
 `turtwig-pop-series-6-holo-17` · checked 2026-12-05 · -
