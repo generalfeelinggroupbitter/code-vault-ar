@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 345608 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 345797 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -60663,14 +60663,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-12-10 at $230
 
 ## 2009 Pokémon Japanese Heartgold Collection Reverse Foil 1st Edition Pokemon Reversal #65
-`pokemon-reversal-japanese-collection-1st-edition-reverse-holo-65` · checked 2026-12-16 · -
+`pokemon-reversal-japanese-collection-1st-edition-reverse-holo-65` · checked 2026-12-17 · https://alt.xyz/itm/609ffbde-7ac0-49e3-8b35-40e369231121/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-16 at $325
+- **PSA 10**: 11 sales, newest 2026-11-16 at $325
+- **PSA 9**: 2 sales, newest 2024-06-23 at $12
+- **PSA 6**: 2 sales, newest 2026-08-18 at $20
 
 ## 2009 Pokémon Japanese Leafeon Vs Metagross Expert Deck: Metagross Deck Metagross-Holo #5
-`metagross-holo-japanese-leafeon-vs-expert-deck-deck-holo-5` · checked 2026-12-16 · -
+`metagross-holo-japanese-leafeon-vs-expert-deck-deck-holo-5` · checked 2026-12-17 · https://alt.xyz/itm/3550dea3-b430-477c-81f8-f69d9da3470f/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-02 at $349
+- **PSA 10**: 16 sales, newest 2026-12-02 at $349
+- **PSA 9**: 8 sales, newest 2026-12-10 at $39
+- **PSA 8**: 3 sales, newest 2026-10-21 at $45
+- **PSA 7**: 2 sales, newest 2026-01-26 at $15
+- **CGC 9.5**: 1 sale, newest 2026-11-08 at $31
 
 ## 2009 Pokémon Japanese Legend Promo Electabuzz #069/L-P Holo
 `electabuzz-japanese-legend-promo-holo-69` · checked 2026-12-15 · https://alt.xyz/itm/aea6f5b4-a67a-49e0-b5c1-128e1e843ca0/sold
@@ -61275,9 +61281,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-12-03 at $206
 
 ## 2009 Pokémon Legend Promos Heartgold and Soulsilver Collection Mareep #008LP
-`mareep-legend-promo-8` · checked 2026-12-16 · -
+`mareep-legend-promo-8` · checked 2026-12-17 · https://alt.xyz/itm/4ad444c5-7b96-46d1-ba1f-e119c3f0ae62/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-08 at $305
+- **PSA 10**: 16 sales, newest 2026-12-08 at $305
+- **PSA 9**: 15 sales, newest 2026-10-04 at $51
+- **PSA 8**: 6 sales, newest 2026-10-17 at $74
+- **PSA 7**: 3 sales, newest 2026-10-12 at $40
+- **PSA 6**: 3 sales, newest 2023-01-01 at $17
+- **PSA 5**: 1 sale, newest 2024-01-11 at $8
+- **PSA 4**: 1 sale, newest 2021-11-28 at $34
+- **CGC 10**: 10 sales, newest 2026-12-04 at $105
+- **CGC 9.5**: 1 sale, newest 2026-04-12 at $40
+- **CGC 9**: 5 sales, newest 2026-06-14 at $30
+- **CGC 8**: 3 sales, newest 2026-07-26 at $21
+- **CGC 5**: 1 sale, newest 2024-12-03 at $7
+- **CGC Authentic**: 1 sale, newest 2026-01-04 at $18
+- **CGC Pristine 10**: 8 sales, newest 2026-12-05 at $225
 
 ## 2009 Pokémon Legend Promos Japanese Heartgold and Soulsilver Release Campaign Holo Phanpy #009LP
 `phanpy-japanese-legend-promo-holo-9` · checked 2026-12-17 · https://alt.xyz/itm/d25c93bc-b239-48a9-b430-60fc69ead455/sold
@@ -65360,9 +65379,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2025-07-06 at $48
 
 ## 2009 Pokémon TCG Leafeon Vs Metagross Expert Deck + Online Leafeon Deck Japanese Shaymin #005
-`shaymin-japanese-leafeon-vs-metagross-expert-deck-online-leafeon-deck-5` · checked 2026-12-16 · -
+`shaymin-japanese-leafeon-vs-metagross-expert-deck-online-leafeon-deck-5` · checked 2026-12-17 · https://alt.xyz/itm/07f0c90f-d5b8-4a5c-b47f-551fb72ced54/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-03 at $250
+- **PSA 10**: 15 sales, newest 2026-12-03 at $250
+- **PSA 9**: 11 sales, newest 2026-07-19 at $47
+- **PSA 8**: 1 sale, newest 2025-08-17 at $16
+- **PSA 5**: 1 sale, newest 2026-05-20 at $21
+- **CGC 10**: 4 sales, newest 2026-05-18 at $90
+- **CGC 9.5**: 1 sale, newest 2025-09-02 at $25
+- **CGC 9**: 1 sale, newest 2026-12-13 at $30
 
 ## 2009 Pokémon TCG Leafeon Vs Metagross Expert Deck + Online Metagross Deck Japanese Jirachi #006
 `jirachi-japanese-leafeon-vs-metagross-expert-deck-online-metagross-deck-6` · checked 2026-12-17 · https://alt.xyz/itm/b95b755c-803d-48cd-9810-511583e831b3/sold
@@ -65376,9 +65401,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2025-10-09 at $82
 
 ## 2009 Pokémon TCG Leafeon Vs Metagross Expert Deck + Online Metagross Deck Japanese Rare Candy #009
-`rare-candy-japanese-leafeon-vs-metagross-expert-deck-online-metagross-deck-9` · checked 2026-12-16 · -
+`rare-candy-japanese-leafeon-vs-metagross-expert-deck-online-metagross-deck-9` · checked 2026-12-17 · https://alt.xyz/itm/19c25573-3d12-4835-af51-a2349525a8b4/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-01 at $211
+- **PSA 10**: 2 sales, newest 2026-12-01 at $350
 
 ## 2009 Pokémon TCG Legend Heartgold Collection Reverse Foil 1st Edition Japanese Ampharos #033
 `ampharos-japanese-legend-collection-1st-edition-reverse-holo-33` · checked 2026-12-17 · https://alt.xyz/itm/5b565ee9-7be2-471d-bba8-59d3be2c22e4/sold
@@ -65481,9 +65506,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 6 sales, newest 2026-07-12 at $72
 
 ## 2009 Rising Rivals English Reverse Holo Rotom Sub-Set Heat Rotom #RT3
-`heat-rotom-rising-rivals-reverse-holo-rt3` · checked 2026-12-16 · -
+`heat-rotom-rising-rivals-reverse-holo-rt3` · checked 2026-12-17 · https://alt.xyz/itm/2f5f7611-bc7c-4e2d-8ba6-6eb4fd7c3899/sold
 
-- **PSA 9**: 2 sales, newest 2026-10-03 at $399
+- **PSA 10**: 3 sales, newest 2024-02-10 at $300
+- **PSA 9**: 16 sales, newest 2026-10-03 at $399
+- **PSA 8**: 15 sales, newest 2026-10-05 at $100
+- **PSA 7**: 3 sales, newest 2026-08-17 at $66
+- **PSA 5**: 1 sale, newest 2022-06-24 at $6
+- **CGC 10**: 1 sale, newest 2026-03-08 at $372
+- **CGC 9**: 11 sales, newest 2026-10-29 at $41
+- **CGC 8.5**: 1 sale, newest 2026-01-29 at $40
+- **BGS 9**: 1 sale, newest 2024-11-24 at $22
+- **PSA 8.5**: 2 sales, newest 2021-09-19 at $49
 
 ## 2009 Shaymin Lv.X Collection Pack Japanese Eevee #011
 `eevee-japanese-shaymin-lv-collection-pack-11` · checked 2026-12-16 · -
