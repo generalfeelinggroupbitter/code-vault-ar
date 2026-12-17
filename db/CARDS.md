@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 337831 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 337921 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -58528,11 +58528,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2025-02-10 at $100
 
 ## 2009 Platinum Promos Japanese Challenge Hiroba: Card Get Battle Participation Prize Ponyta #34
-`ponyta-japanese-platinum-promo-34` · checked 2026-12-16 · -
+`ponyta-japanese-platinum-promo-34` · checked 2026-12-17 · https://alt.xyz/itm/dbc0ae2b-5b32-434e-a750-93a5c5b52887/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-04 at $1,430
-- **PSA 6**: 1 sale, newest 2026-10-11 at $225
-- **CGC 8**: 1 sale, newest 2026-10-21 at $200
+- **PSA 10**: 5 sales, newest 2026-10-04 at $1,430
+- **PSA 9**: 14 sales, newest 2026-08-11 at $270
+- **PSA 8**: 1 sale, newest 2024-04-28 at $29
+- **PSA 7**: 1 sale, newest 2022-02-13 at $56
+- **PSA 6**: 2 sales, newest 2026-10-11 at $225
+- **PSA 4**: 1 sale, newest 2022-07-01 at $16
+- **CGC 9**: 1 sale, newest 2024-07-26 at $27
+- **CGC 8.5**: 1 sale, newest 2024-03-03 at $30
+- **CGC 8**: 2 sales, newest 2026-10-21 at $200
 
 ## 2009 Platinum Promos Japanese Pokémon Center 10th Anniversary Squirtle #9
 `squirtle-japanese-platinum-promo-9` · checked 2026-12-16 · -
@@ -59653,13 +59659,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 4**: 1 sale, newest 2026-03-04 at $30
 
 ## 2009 Pokémon Garchomp Half Deck Japanese Holo 1st Edition Garchomp C Lv X #007
-`garchomp-c-lv-x-japanese-half-deck-1st-edition-holo-7` · checked 2026-12-16 · -
+`garchomp-c-lv-x-japanese-half-deck-1st-edition-holo-7` · checked 2026-12-17 · https://alt.xyz/itm/58507260-44cc-4c7f-8b8a-efdbd9e179ec/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-06 at $690
-- **PSA 9**: 2 sales, newest 2026-10-15 at $400
-- **CGC 10**: 3 sales, newest 2026-11-15 at $492
-- **BGS 10**: 1 sale, newest 2026-09-26 at $780
-- **BGS 9.5**: 1 sale, newest 2026-10-29 at $400
+- **PSA 9**: 15 sales, newest 2026-12-06 at $148
+- **PSA 8**: 16 sales, newest 2026-10-07 at $117
+- **PSA 7**: 2 sales, newest 2025-09-16 at $21
+- **PSA 6**: 2 sales, newest 2026-12-02 at $60
+- **PSA 5**: 1 sale, newest 2023-11-03 at $17
+- **PSA 2**: 1 sale, newest 2022-12-13 at $11
+- **CGC 10**: 7 sales, newest 2026-11-15 at $492
+- **CGC 9.5**: 1 sale, newest 2025-07-20 at $29
+- **CGC 9**: 8 sales, newest 2026-10-14 at $150
+- **CGC 8.5**: 4 sales, newest 2026-12-02 at $119
+- **CGC 8**: 1 sale, newest 2026-09-27 at $46
+- **BGS 10**: 2 sales, newest 2026-09-26 at $780
+- **BGS 9.5**: 2 sales, newest 2026-10-29 at $400
+- **CGC 4**: 1 sale, newest 2026-02-05 at $20
+- **CGC 5.5**: 1 sale, newest 2026-08-09 at $19
+- **CGC Authentic**: 1 sale, newest 2026-11-01 at $26
+- **CGC Pristine 10**: 7 sales, newest 2026-10-08 at $1,050
 
 ## 2009 Pokémon Garchomp Half Deck Japanese Holo Garchomp Lv X #007
 `garchomp-lv-x-japanese-half-deck-holo-7` · checked 2026-12-16 · -
