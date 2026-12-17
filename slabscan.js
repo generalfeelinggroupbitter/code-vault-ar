@@ -36,7 +36,7 @@ function sideLine(E, w, h, side, guide, band) {
   const base = side === "l" ? guide.x : side === "r" ? guide.x + guide.w : side === "t" ? guide.y : guide.y + guide.h;
   const span = (vert ? guide.w : guide.h) * band, mid = (along0 + along1) / 2, G = vert ? E.gx : E.gy;
   const res = [];
-  for (let s = -0.2; s <= 0.2001; s += 0.02) {
+  for (let s = -0.3; s <= 0.3001; s += 0.025) {   // a slab held in the hand is often turned a little
     for (let o = base - span; o <= base + span; o += 0.5) {
       let sc = 0, n = 0;
       for (let a = along0; a <= along1; a += 1.5) {
@@ -54,7 +54,7 @@ function sideLine(E, w, h, side, guide, band) {
   const best = Math.max(...res.map((r) => r.sc)); if (best < 12) return null;
   const peak = res.filter((r) => r.sc >= best * 0.22 && !res.some((q) => Math.abs(q.o - r.o) <= 2.5 && q.sc > r.sc));
   peak.sort((p, q) => q.sc - p.sc);
-  const keep = []; for (const r of peak) { if (keep.every((k) => Math.abs(k.o - r.o) > 3)) keep.push(r); if (keep.length >= 6) break; }
+  const keep = []; for (const r of peak) { if (keep.every((k) => Math.abs(k.o - r.o) > 3)) keep.push(r); if (keep.length >= 8) break; }
   return keep.map((r) => ({ vert, o: r.o, s: r.s, mid, sc: r.sc / best, out: out * r.o }));
 }
 function meet(a, b) {   // where a vertical-ish and a horizontal-ish line cross: x = a.o + a.s*(y - a.mid), y = b.o + b.s*(x - b.mid)
@@ -66,12 +66,14 @@ const dist = (p, q) => Math.hypot(p[0] - q[0], p[1] - q[1]);
 export function findQuad(src, guide, opts = {}) {
   const G = grayOf(src, opts.maxSide || 360), k = G.k, gd = { x: guide.x / k, y: guide.y / k, w: guide.w / k, h: guide.h / k };
   const E = sobel(G.g, G.w, G.h);
-  const L = sideLine(E, G.w, G.h, "l", gd, 0.3), R = sideLine(E, G.w, G.h, "r", gd, 0.3), T = sideLine(E, G.w, G.h, "t", gd, 0.22), B = sideLine(E, G.w, G.h, "b", gd, 0.22);
+  const L = sideLine(E, G.w, G.h, "l", gd, 0.34), R = sideLine(E, G.w, G.h, "r", gd, 0.34), T = sideLine(E, G.w, G.h, "t", gd, 0.26), B = sideLine(E, G.w, G.h, "b", gd, 0.26);
   if (!L || !R || !T || !B) return null;
   // every mix of candidate edges: the slab is the one with a slab's shape (width/height 0.6-0.66; a bare card is 0.72, so the card's
   // own border inside the slab never wins), strong edges, and the most outward lines
   let top = null; const gA = gd.w * gd.h, want = opts.aspect || 0.625;
   for (const l of L) for (const r of R) for (const t of T) for (const b of B) {
+    // a rectangle seen nearly front-on: opposite sides nearly parallel, and the corners nearly square (a turn in the hand turns all four)
+    if (Math.abs(l.s - r.s) > 0.16 || Math.abs(t.s - b.s) > 0.16 || Math.abs((l.s + r.s) / 2 + (t.s + b.s) / 2) > 0.1) continue;
     const qq = [meet(l, t), meet(r, t), meet(r, b), meet(l, b)];
     const wT = dist(qq[0], qq[1]), wB = dist(qq[3], qq[2]), hL = dist(qq[0], qq[3]), hR = dist(qq[1], qq[2]), asp = (wT + wB) / (hL + hR);
     if (Math.abs(asp - want) > 0.05 || wT < gd.w * 0.45 || hL < gd.h * 0.45 || Math.max(wT, wB) / Math.min(wT, wB) > 1.25 || Math.max(hL, hR) / Math.min(hL, hR) > 1.25) continue;
@@ -203,18 +205,31 @@ function alignFlat(refG, curG, w, h) {
 // value (the darkest alone is noisy), and every frame within a small step of it is averaged. A glare spot is in a different place in
 // each tilted frame, so it is dropped wherever another frame saw that spot clean.
 export function fuseFrames(list, W, H) {
-  const n = list.length, out = new Uint8ClampedArray(W * H * 4), L = new Float32Array(n);
-  if (n === 1) return list[0].slice();
-  const refIdx = n >= 4 ? 1 : 0;
-  for (let p = 0; p < W * H; p++) {
-    const o = p * 4; let m = 0;
-    for (let i = 0; i < n; i++) { const f = list[i]; L[i] = f[o + 3] ? f[o] * 0.3 + f[o + 1] * 0.59 + f[o + 2] * 0.11 : 1e9; if (f[o + 3]) m++; }
-    if (!m) { out[o] = out[o + 1] = out[o + 2] = 255; out[o + 3] = 255; continue; }
-    const s = Array.from(L).filter((v) => v < 1e9).sort((a, b) => a - b), ref = s[Math.min(refIdx, s.length - 1)], lim = ref + 14 + ref * 0.04;
-    let r = 0, g = 0, b = 0, c = 0;
-    for (let i = 0; i < n; i++) if (L[i] <= lim && L[i] >= ref - 40) { const f = list[i]; r += f[o]; g += f[o + 1]; b += f[o + 2]; c++; }
-    if (!c) { for (let i = 0; i < n; i++) if (L[i] === s[0]) { const f = list[i]; r = f[o]; g = f[o + 1]; b = f[o + 2]; c = 1; break; } }
-    out[o] = r / c; out[o + 1] = g / c; out[o + 2] = b / c; out[o + 3] = 255;
+  // smooth weights, worked out at a quarter size and blurred, so the blend has no speckles where frames disagree by a little
+  const n = list.length, out = new Uint8ClampedArray(W * H * 4); if (n === 1) return list[0].slice();
+  const f = 4, w = Math.ceil(W / f), h = Math.ceil(H / f), Ls = list.map(() => new Float32Array(w * h)), cnt = new Float32Array(w * h);
+  for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) { const o = (y * W + x) * 4, j = ((y / f) | 0) * w + ((x / f) | 0); if (!list[0][o + 3]) continue; cnt[j]++; for (let i = 0; i < n; i++) { const p = list[i]; Ls[i][j] += p[o + 3] ? p[o] * 0.3 + p[o + 1] * 0.59 + p[o + 2] * 0.11 : 999; } }
+  for (let i = 0; i < n; i++) for (let j = 0; j < w * h; j++) Ls[i][j] = cnt[j] ? Ls[i][j] / cnt[j] : 999;
+  const refIdx = n >= 4 ? 1 : 0, Wt = list.map(() => new Float32Array(w * h)), tmp = new Float32Array(n);
+  for (let j = 0; j < w * h; j++) {
+    for (let i = 0; i < n; i++) tmp[i] = Ls[i][j]; const srt = Array.from(tmp).sort((p, q) => p - q), ref = srt[Math.min(refIdx, n - 1)];
+    for (let i = 0; i < n; i++) { const e = Math.max(0, Ls[i][j] - ref - 6), dk = Math.max(0, ref - Ls[i][j] - 30); Wt[i][j] = Ls[i][j] > 900 ? 0 : 1 / (1 + (e / 9) ** 2) / (1 + (dk / 20) ** 2); }
+  }
+  const blur = (a) => { const t = new Float32Array(w * h), o = new Float32Array(w * h), R = 2;
+    for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) { let s = 0, c = 0; for (let k = -R; k <= R; k++) { const xx = x + k; if (xx >= 0 && xx < w) { s += a[y * w + xx]; c++; } } t[y * w + x] = s / c; }
+    for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) { let s = 0, c = 0; for (let k = -R; k <= R; k++) { const yy = y + k; if (yy >= 0 && yy < h) { s += t[yy * w + x]; c++; } } o[y * w + x] = s / c; } return o; };
+  const Wb = Wt.map(blur);
+  for (let y = 0; y < H; y++) {
+    const fy = Math.min(h - 1.001, Math.max(0, y / f - 0.5)), y0 = fy | 0, ty = fy - y0;
+    for (let x = 0; x < W; x++) {
+      const fx = Math.min(w - 1.001, Math.max(0, x / f - 0.5)), x0 = fx | 0, tx = fx - x0, j = y0 * w + x0, o = (y * W + x) * 4;
+      let r = 0, g = 0, b = 0, sw = 0;
+      for (let i = 0; i < n; i++) { const p = list[i]; if (!p[o + 3]) continue; const A = Wb[i];
+        const wt = (A[j] * (1 - tx) + A[j + 1] * tx) * (1 - ty) + (A[j + w] * (1 - tx) + A[j + w + 1] * tx) * ty + 1e-4;
+        r += p[o] * wt; g += p[o + 1] * wt; b += p[o + 2] * wt; sw += wt; }
+      if (!sw) { out[o] = out[o + 1] = out[o + 2] = 255; } else { out[o] = r / sw; out[o + 1] = g / sw; out[o + 2] = b / sw; }
+      out[o + 3] = 255;
+    }
   }
   return out;
 }
@@ -289,6 +304,7 @@ const CSS = `
 .ssc .cam{position:absolute;border-radius:50%;overflow:hidden;background:#3a0006;box-shadow:0 0 0 4px rgba(255,255,255,.95),0 18px 50px rgba(0,0,0,.35);transition:box-shadow .25s}
 .ssc .cam.ok{box-shadow:0 0 0 4px #fff,0 0 0 10px rgba(255,255,255,.28),0 18px 50px rgba(0,0,0,.35)}
 .ssc .cam video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ssc .qv{position:absolute;left:0;top:0;pointer-events:none}.ssc .qv polygon{fill:rgba(61,220,132,.12);stroke:#3ddc84;stroke-width:3;stroke-linejoin:round}
 .ssc .guide{position:absolute;border:2px dashed rgba(255,255,255,.75);border-radius:12px;pointer-events:none;transition:border-color .2s}
 .ssc .cam.ok .guide{border:2px solid #fff}
 .ssc svg.ring{position:absolute;left:0;top:0;pointer-events:none;overflow:visible}
@@ -331,11 +347,11 @@ export function openSlabScanner(opts = {}) {
     if (!document.getElementById("sscCss")) { const s = document.createElement("style"); s.id = "sscCss"; s.textContent = CSS; document.head.appendChild(s); }
     const root = document.createElement("div"); root.className = "ssc"; root.setAttribute("role", "dialog"); root.setAttribute("aria-label", "Slab scanner");
     // 17 Dec 2026 18:45 (owner): "a red background, in the middle a circle" where the camera shows, and you point left, right, up and down
-    root.innerHTML = `<div class="cam"><video playsinline muted autoplay></video><div class="guide"></div></div><svg class="ring"></svg>
+    root.innerHTML = `<div class="cam"><video playsinline muted autoplay></video><div class="guide"></div><svg class="qv"><polygon class="q"/></svg></div><svg class="ring"></svg>
       <div class="top"><b class="ttl">Scan the front</b><button class="x" type="button">Cancel</button></div><div class="say"></div><div class="steps"></div>
       <div class="arw" data-d="l">←</div><div class="arw" data-d="r">→</div><div class="arw" data-d="u">↑</div><div class="arw" data-d="d">↓</div>`;
     document.body.appendChild(root);
-    const video = root.querySelector("video"), cam = root.querySelector(".cam"), guideEl = root.querySelector(".guide"), ring = root.querySelector("svg.ring"), say = root.querySelector(".say"), ttl = root.querySelector(".ttl"), dots = root.querySelector(".steps");
+    const video = root.querySelector("video"), cam = root.querySelector(".cam"), guideEl = root.querySelector(".guide"), ring = root.querySelector("svg.ring"), say = root.querySelector(".say"), ttl = root.querySelector(".ttl"), dots = root.querySelector(".steps"), quadEl = root.querySelector(".qv polygon"), qv = root.querySelector(".qv");
     const shade = { classList: { toggle: (k, on) => cam.classList.toggle(k, on) } };
     let stream = null, alive = true, side = opts.side || "front", got = {}, frames = [], step = 0, best = {}, stepT = 0, okRun = 0, timer = 0, startT = 0, raf = 0;
     const out = { front: null, back: null };
@@ -346,12 +362,13 @@ export function openSlabScanner(opts = {}) {
       const W = root.clientWidth, H = root.clientHeight, D = Math.min(W * 0.84, H * 0.5), cx = W / 2, cy = H * 0.5 + 6, r = D / 2;
       Object.assign(cam.style, { left: cx - r + "px", top: cy - r + "px", width: D + "px", height: D + "px" });
       const fh = D * 0.84, fw = fh * 0.62; Object.assign(guideEl.style, { left: (D - fw) / 2 + "px", top: (D - fh) / 2 + "px", width: fw + "px", height: fh + "px" });
+      qv.setAttribute("width", D); qv.setAttribute("height", D); qv.setAttribute("viewBox", `0 0 ${D} ${D}`);
       ring.setAttribute("width", W); ring.setAttribute("height", H); ring.setAttribute("viewBox", `0 0 ${W} ${H}`);
       let t = ""; const N = 72, r0 = r + 14, r1 = r + 28;
       for (let i = 0; i < N; i++) { const a = (i / N) * Math.PI * 2 - Math.PI / 2, deg = (i / N) * 360, k = deg >= 315 || deg < 45 ? "u" : deg < 135 ? "r" : deg < 225 ? "d" : "l";
         t += `<line data-k="${k}" x1="${cx + Math.cos(a) * r0}" y1="${cy + Math.sin(a) * r0}" x2="${cx + Math.cos(a) * r1}" y2="${cy + Math.sin(a) * r1}"/>`; }
       ring.innerHTML = t;
-      say.style.top = Math.max(64, cy - r1 - 118) + "px"; dots.style.top = cy + r1 + 26 + "px";
+      say.style.top = Math.max(64, cy - r1 - 118) + "px"; dots.style.top = cy + r1 + 74 + "px";
       const R = r1 + 34, RX = Math.min(R, W / 2 - 30); for (const el of root.querySelectorAll(".arw")) { const d = el.dataset.d, x = d === "l" ? cx - RX : d === "r" ? cx + RX : cx, y = d === "u" ? cy - R : d === "d" ? cy + R : cy;
         el.style.left = x + "px"; el.style.top = y + "px"; el.style.setProperty("--nx", (d === "l" ? -8 : d === "r" ? 8 : 0) + "px"); el.style.setProperty("--ny", (d === "u" ? -8 : d === "d" ? 8 : 0) + "px"); }
       // the guide frame in screen px (for guideInVideo)
@@ -380,37 +397,79 @@ export function openSlabScanner(opts = {}) {
     }
     const TH = { lr: 0.035, ud: 0.05 }, segOf = (ax, sign) => (ax === "lr" ? (sign < 0 ? "l" : "r") : sign < 0 ? "u" : "d");
     let firstSign = {}, seen = 0;
+    // 17 Dec 2026 19:53 (owner's first real try, a slab in a purple case held in the hand, came out as a ghosted mess: "if you don't get the
+    // info you want, don't let it go to the next"): no timers and no guessing. A step only moves on when the slab's edges are found and
+    // held steady over several looks (the green outline on screen shows what it sees), the label is sharp, and the angle is reached.
+    let lastQ = null, steady = 0;
+    const moved = (a, b) => { if (!a || !b) return 1; const h = dist(a[0], a[3]); return Math.max(...a.map((p, i) => dist(p, b[i]))) / h; };
+    function outline(q) {   // the slab's edges as the scanner sees them, drawn on the camera circle
+      if (!q) { quadEl.setAttribute("points", ""); return; }
+      const vw = video.videoWidth, vh = video.videoHeight, sc = Math.max(L.D / vw, L.D / vh), ox = (L.D - vw * sc) / 2, oy = (L.D - vh * sc) / 2;
+      quadEl.setAttribute("points", q.map(([x, y]) => (x * sc + ox).toFixed(1) + "," + (y * sc + oy).toFixed(1)).join(" "));
+    }
+    function hint(t, sub) { say.innerHTML = t + (sub ? `<small>${sub}</small>` : ""); hinted = true; }
+    let hinted = false;
+    // Once the slab is found flat and lined up with the frame, it is FOLLOWED (points on the slab tracked from look to look, the
+    // perspective fitted to them) instead of searched for again, so a busy background, a hand or a case edge can't be mistaken for it
+    let trk = null;
+    function startTrack(c, q) {
+      const G = grayOf(c, 480), k = G.k, qs = q.map(([x, y]) => [x / k, y / k]), xs = qs.map((p) => p[0]), ys = qs.map((p) => p[1]);
+      const Hin = homography([[0, 0], [1, 0], [1, 1], [0, 1]], qs), Hi = homography(qs, [[0, 0], [1, 0], [1, 1], [0, 1]]), inside = (x, y) => { if (!Hi) return false; const [u, v] = applyH(Hi, x, y); return u > 0.05 && u < 0.95 && v > 0.04 && v < 0.96; };
+      const pts = kCorners(G.g, G.w, G.h, { x0: Math.min(...xs), y0: Math.min(...ys), x1: Math.max(...xs), y1: Math.max(...ys) }, 220, inside);
+      if (pts.length < 30 || !Hin) { trk = null; return false; }
+      trk = { P: pts, Q: pts.map((p) => p.slice()), pyr: kPyr(G.g, G.w, G.h, 4), k, w: G.w, h: G.h, qs }; return true;
+    }
+    function follow(c) {
+      if (!trk) return null;
+      const G = grayOf(c, 480); if (G.w !== trk.w) return null;
+      const pyr = kPyr(G.g, G.w, G.h, 4), flat = []; for (const p of trk.Q) flat.push(p[0], p[1]);
+      const fw = kLk(trk.pyr, pyr, flat, 6, 12), P = [], Q = [];
+      for (let i = 0; i < trk.Q.length; i++) { const x = fw[2 * i], y = fw[2 * i + 1]; if (isFinite(x) && isFinite(y)) { P.push(trk.P[i]); Q.push([x, y]); } }
+      const r = P.length >= 20 ? ransacH(P, Q, 2) : null;
+      if (!r || r.inliers < Math.max(18, P.length * 0.4)) { trk.lost = (trk.lost || 0) + 1; return null; }
+      trk.lost = 0; trk.pyr = pyr;
+      // keep only the points that agree, and top up with fresh ones on the slab as points drop out (glare, edges of the picture)
+      const keepP = [], keepQ = []; for (let i = 0; i < P.length; i++) { const [u, v] = applyH(r.H, P[i][0], P[i][1]); if (Math.hypot(u - Q[i][0], v - Q[i][1]) < 2) { keepP.push(P[i]); keepQ.push(Q[i]); } }
+      const cur = trk.qs.map(([x, y]) => applyH(r.H, x, y));
+      if (keepP.length < 140) {
+        const Hinv = homography(cur, trk.qs), Hu = homography(cur, [[0, 0], [1, 0], [1, 1], [0, 1]]), xs = cur.map((p) => p[0]), ys = cur.map((p) => p[1]);
+        if (Hinv && Hu) { const fresh = kCorners(G.g, G.w, G.h, { x0: Math.min(...xs), y0: Math.min(...ys), x1: Math.max(...xs), y1: Math.max(...ys) }, 200, (x, y) => { const [u, v] = applyH(Hu, x, y); return u > 0.05 && u < 0.95 && v > 0.04 && v < 0.96; });
+          for (const f of fresh) { if (keepQ.some((q) => Math.abs(q[0] - f[0]) + Math.abs(q[1] - f[1]) < 4)) continue; keepQ.push(f); keepP.push(applyH(Hinv, f[0], f[1])); if (keepP.length >= 220) break; } }
+      }
+      trk.P = keepP; trk.Q = keepQ;
+      return cur.map(([u, v]) => [u * trk.k, v * trk.k]);
+    }
+    const nearGuide = (q, g) => { const gc = [[g.x, g.y], [g.x + g.w, g.y], [g.x + g.w, g.y + g.h], [g.x, g.y + g.h]]; return Math.max(...q.map((p, i) => dist(p, gc[i]))) / g.h < 0.16; };
     function tick() {
       if (!alive || step >= STEPS.length) return;
       if (video.readyState < 2 || !video.videoWidth) { timer = setTimeout(tick, 120); return; }
-      const now = performance.now(), c = grab(), gv = guideInVideo(); let q = findQuad(c, gv);
-      shade.classList.toggle("ok", !!q); if (q) seen = now;
-      // the slab's edges can't be told from the background (dark slab on a dark table): after a few seconds, trust that it's lined up
-      // with the frame, take each angle on a timer, and let the point-following line the frames up
-      if (!q && now - seen > 3500 && now - stepT > 3500) {
-        const g = [[gv.x, gv.y], [gv.x + gv.w, gv.y], [gv.x + gv.w, gv.y + gv.h], [gv.x, gv.y + gv.h]], s = STEPS[step];
-        frames.push({ src: c, q: g, guess: true }); if (s.k === "c") got.c = true; else { const sg = s.k.endsWith("2") ? -1 : 1; got[segOf(s.ax, sg)] = true; }
-        next(); timer = setTimeout(tick, 110); return;
+      const now = performance.now(), c = grab(), gv = guideInVideo(), s = STEPS[step];
+      let q;
+      if (s.k === "c") { q = findQuad(c, gv); if (q && !nearGuide(q, gv)) q = null; }   // the first look: the slab lined up with the dashed frame
+      else { q = follow(c); if (!q && trk && trk.lost > 6) { hint("Hold it steady", "Keep the slab in the frame while you tilt"); } }
+      steady = q && moved(q, lastQ) < 0.02 ? steady + 1 : 0; lastQ = q; outline(q);
+      shade.classList.toggle("ok", !!q && steady >= 1); if (q) seen = now;
+      if (!q) {
+        if (s.k === "c" && now - seen > 2500) hint("Line the slab up with the dashed frame", "Take it out of any case · a plain background helps");
+        if (s.k !== "c" && trk && trk.lost > 25) { hint("Lost the slab", "Let's start that side again"); setTimeout(() => restart(true), 900); alive = false; return; }
+        timer = setTimeout(tick, 110); return;
       }
-      if (q) {
-        const t = tiltOf(q), sh = sharpOf(c, q), s = STEPS[step];
-        if (s.k === "c") {
-          if (side === "back" && frontSig && sameSide(frontSig, sigOf(c, q))) { okRun = 0; say.innerHTML = "Flip it over to the back<small>We still see the front</small>"; seen = now; stepT = now; timer = setTimeout(tick, 110); return; }
-          if (side === "back" && frontSig && say.innerText.startsWith("Flip")) paint();
-          const flat = Math.abs(t.lr) < 0.03 && Math.abs(t.ud) < 0.04;
-          if (flat && sh > 6) okRun++; else okRun = 0;
-          if (!best.c || (flat && sh > best.c.sh)) best.c = { src: c, q, sh };
-          if (okRun >= 3 || (now - stepT > 6000 && best.c)) { frames.push(best.c); got.c = true; next(); }
-        } else {
-          const v = t[s.ax], second = s.k.endsWith("2"), sign = second ? -(firstSign[s.ax] || 1) : 0;
-          const amount = second ? (v * sign) / TH[s.ax] : Math.abs(v) / TH[s.ax], score = amount * Math.min(1, sh / 8);
-          if (amount > 0.3 && (!best[s.k] || score > best[s.k].score)) best[s.k] = { src: c, q, sh, score, sign: Math.sign(v) };
-          const done = (amount >= 1 && sh > 5) || (now - stepT > 4500 && best[s.k]);
-          if (done) { const b = best[s.k]; frames.push(b); if (!second) firstSign[s.ax] = b.sign; got[segOf(s.ax, b.sign)] = true; next(); }
-          else if (now - stepT > 9000) next();   // couldn't see that angle: carry on with the rest
-        }
+      if (hinted) { hinted = false; paint(); }
+      const t = tiltOf(q), sh = sharpOf(c, q);
+      if (s.k === "c") {
+        if (side === "back" && frontSig && sameSide(frontSig, sigOf(c, q))) { okRun = 0; hint("Flip it over to the back", "We still see the front"); timer = setTimeout(tick, 110); return; }
+        const flat = Math.abs(t.lr) < 0.03 && Math.abs(t.ud) < 0.04;
+        if (flat && sh > 6 && steady >= 2) okRun++; else okRun = 0;
+        if (flat && steady >= 2 && (!best.c || sh > best.c.sh)) best.c = { src: c, q, sh };
+        if (!flat && steady >= 2) hint("Hold it flat to the camera", "Face it straight on");
+        if (okRun >= 3 && best.c && startTrack(best.c.src, best.c.q)) { frames.push(best.c); got.c = true; follow(c); next(); }
+      } else {
+        const v = t[s.ax], second = s.k.endsWith("2"), sign = second ? -(firstSign[s.ax] || 1) : 0;
+        const amount = second ? (v * sign) / TH[s.ax] : Math.abs(v) / TH[s.ax], score = amount * Math.min(1, sh / 8);
+        if (amount >= 1 && sh > 5 && (!best[s.k] || score > best[s.k].score)) best[s.k] = { src: c, q, sh, score, sign: Math.sign(v), at: now };
+        if (best[s.k] && now - best[s.k].at > 250) { const b = best[s.k]; frames.push(b); if (!second) firstSign[s.ax] = b.sign; got[segOf(s.ax, b.sign)] = true; next(); }
       }
-      timer = setTimeout(tick, 110);
+      timer = setTimeout(tick, 70);
     }
     function next() {
       step++; stepT = performance.now(); okRun = 0;
@@ -425,9 +484,10 @@ export function openSlabScanner(opts = {}) {
     async function finish() {
       clearTimeout(timer); const b = document.createElement("div"); b.className = "busy"; b.textContent = side === "back" ? "Making your scans…" : "Making your scan…"; root.appendChild(b);
       await new Promise((r) => setTimeout(r, 30));
-      let cv = null; try { cv = scanFromFrames(frames.filter(Boolean), 1100); } catch (e) { cv = null; }
+      let cv = null; const info = {}; try { cv = scanFromFrames(frames.filter(Boolean), 1100, info); } catch (e) { cv = null; }
       b.remove();
-      if (!cv) { say.innerHTML = "That didn't work<small>Try again with more light</small>"; restart(); return; }
+      // every angle must line up with the first look, or the scan would be ghosted: start that side again instead of showing a bad scan
+      if (!cv || !info.used || info.used.length < 4) { restart(true); hint("Let's try that side again", "Hold the slab steady in the frame while you tilt"); return; }
       const blob = await new Promise((r) => cv.toBlob(r, "image/jpeg", 0.93)); out[side] = blob;
       if (side === "front" && opts.allowBack && !out.back) { frontSig = sigOf(frames[0].src, frames[0].q); flip(); return; }
       showResult();
@@ -454,7 +514,7 @@ export function openSlabScanner(opts = {}) {
       };
     }
     async function restart(keepCam) {
-      alive = true; frames = []; got = {}; best = {}; firstSign = {}; step = 0; okRun = 0; ttl.textContent = side === "back" ? "Scan the back" : "Scan the front"; xb.textContent = side === "back" && out.front ? "Skip the back" : "Cancel";
+      alive = true; frames = []; got = {}; best = {}; firstSign = {}; step = 0; okRun = 0; lastQ = null; steady = 0; hinted = false; trk = null; ttl.textContent = side === "back" ? "Scan the back" : "Scan the front"; xb.textContent = side === "back" && out.front ? "Skip the back" : "Cancel";
       paint(); if (!(keepCam && stream)) await startCam(); stepT = startT = seen = performance.now(); tick();
     }
     async function startCam() {
