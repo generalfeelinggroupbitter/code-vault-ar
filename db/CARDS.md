@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 344075 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 344148 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -59388,9 +59388,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 2 sales, newest 2025-11-16 at $183
 
 ## 2009 Pokémon Beat of the Frontier Release Promo Japanese Holo Battle Tower #019
-`battle-tower-japanese-beat-of-frontier-release-promo-holo-19` · checked 2026-12-16 · -
+`battle-tower-japanese-beat-of-frontier-release-promo-holo-19` · checked 2026-12-17 · https://alt.xyz/itm/488a7eb2-20eb-404e-bb99-9df36edf33d9/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-18 at $365
+- **PSA 10**: 15 sales, newest 2026-12-10 at $128
+- **PSA 9**: 15 sales, newest 2026-11-15 at $52
+- **PSA 8**: 7 sales, newest 2026-07-05 at $11
+- **PSA 7**: 2 sales, newest 2026-11-23 at $60
+- **PSA 6**: 1 sale, newest 2024-12-08 at $18
+- **CGC 9**: 4 sales, newest 2026-11-06 at $40
+- **CGC 8**: 4 sales, newest 2026-07-03 at $24
+- **CGC 7**: 1 sale, newest 2025-08-11 at $1
+- **CGC 7.5**: 1 sale, newest 2026-10-19 at $6
+- **CGC Pristine 10**: 2 sales, newest 2026-11-19 at $129
 
 ## 2009 Pokémon Beat of the Frontier Unlimited Japanese Absol G Lv X #65
 `absol-g-lv-x-japanese-beat-of-frontier-65` · checked 2026-12-17 · https://alt.xyz/itm/7378cc30-c30f-4b51-abc8-a1c9b493dcae/sold
@@ -60023,9 +60032,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2025-11-30 at $644
 
 ## 2009 Pokémon Heartgold Collection 1st Edition Japanese Shuckle #11
-`shuckle-japanese-collection-1st-edition-11` · checked 2026-12-16 · -
+`shuckle-japanese-collection-1st-edition-11` · checked 2026-12-17 · https://alt.xyz/itm/ecf76a11-b585-4d1a-b9ec-31fb4280f19b/sold
 
-- **PSA 10**: 12 sales, newest 2026-11-08 at $269
+- **PSA 10**: 13 sales, newest 2026-12-15 at $180
+- **PSA 9**: 16 sales, newest 2026-12-15 at $46
+- **PSA 8**: 4 sales, newest 2026-09-23 at $38
+- **PSA 7**: 2 sales, newest 2025-05-05 at $7
+- **BGS 9**: 1 sale, newest 2026-11-29 at $36
 
 ## 2009 Pokémon Heartgold Collection 1st Edition Japanese Slowpoke #17
 `slowpoke-japanese-collection-1st-edition-17` · checked 2026-12-17 · https://alt.xyz/itm/e9a0c63c-eabe-4f1b-9610-71e3699d2a75/sold
