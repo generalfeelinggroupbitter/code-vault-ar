@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 336865 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 336877 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -59775,7 +59775,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 2 sales, newest 2026-12-14 at $150,000
 
 ## 2009 Pokémon Japanese Dpt-P Promo Battle Tour Mewtwo #49
-`mewtwo-japanese-dpt-p-promo-49` · checked 2026-12-16 · -
+`mewtwo-japanese-dpt-p-promo-49` · checked 2026-12-17 · https://alt.xyz/itm/b5b920b4-0b4f-49ef-a444-edb05cf5a082/sold
 
 - **PSA 10**: 2 sales, newest 2026-11-26 at $2,025
 - **PSA 9**: 1 sale, newest 2026-12-06 at $510
@@ -62385,9 +62385,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9.5**: 1 sale, newest 2026-11-20 at $415
 
 ## 2009 Pokémon Platinum Rising Rivals Reverse Holo Gallade 4 #20
-`gallade-4-platinum-rising-rivals-reverse-holo-20` · checked 2026-12-16 · -
+`gallade-4-platinum-rising-rivals-reverse-holo-20` · checked 2026-12-17 · https://alt.xyz/itm/e0833a2f-d025-4246-a9fc-f504e516e76f/sold
 
 - **PSA 9**: 2 sales, newest 2026-11-08 at $1,530
+- **PSA 8**: 3 sales, newest 2026-05-27 at $25
+- **PSA 7**: 5 sales, newest 2026-05-04 at $20
+- **PSA 5**: 1 sale, newest 2025-12-03 at $18
+- **CGC 10**: 1 sale, newest 2024-08-07 at $90
+- **CGC 9**: 1 sale, newest 2024-11-25 at $25
+- **CGC 8.5**: 1 sale, newest 2026-05-10 at $20
 
 ## 2009 Pokémon Platinum Rising Rivals Reverse Holo Gengar Gl #40
 `gengar-gl-platinum-rising-rivals-reverse-holo-40` · checked 2026-12-17 · https://alt.xyz/itm/54da029f-b6be-4a17-9a0d-7c1fc1e79791/sold
