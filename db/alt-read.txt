@@ -7892,3 +7892,5 @@ ampharos-japanese-legend-collection-1st-edition-reverse-holo-33 | ONEREAD-DONE |
 water-energy-japanese-collection | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 45 from Alt; pop 12 grades
 metagross-platinum-supreme-victors-holo-7 | ONEREAD-DONE | 2026-12-17 | replaced 5 sales (last 12 months + Alt's span per grade) with 79 from Alt; pop 22 grades
 raichu-platinum-arceus-holo-27 | ONEREAD-DONE | 2026-12-17 | replaced 4 sales (last 12 months + Alt's span per grade) with 50 from Alt; pop 19 grades
+plusle-platinum-supreme-victors-reverse-holo-76 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 13 from Alt; pop 14 grades
+metagross-japanese-beat-of-frontier-1st-edition-holo-70 | ONEREAD-DONE | 2026-12-17 | replaced 9 sales (last 12 months + Alt's span per grade) with 50 from Alt; pop 20 grades

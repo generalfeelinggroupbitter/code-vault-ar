@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 342953 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 343005 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -59304,9 +59304,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2025-10-19 at $325
 
 ## 2009 Pokémon Beat of the Frontier Japanese Holo 1st Edition Metagross #70
-`metagross-japanese-beat-of-frontier-1st-edition-holo-70` · checked 2026-12-16 · -
+`metagross-japanese-beat-of-frontier-1st-edition-holo-70` · checked 2026-12-17 · https://alt.xyz/itm/65cda9b3-8b60-46a1-b838-959fe66b42a7/sold
 
-- **PSA 10**: 9 sales, newest 2026-12-02 at $350
+- **PSA 10**: 16 sales, newest 2026-12-02 at $350
+- **PSA 9**: 16 sales, newest 2026-10-18 at $71
+- **PSA 8**: 1 sale, newest 2026-01-31 at $30
+- **PSA 7**: 2 sales, newest 2024-07-07 at $8
+- **PSA 6**: 2 sales, newest 2026-12-12 at $35
+- **CGC 10**: 6 sales, newest 2026-12-06 at $53
+- **CGC 9.5**: 2 sales, newest 2026-02-15 at $17
+- **CGC 9**: 2 sales, newest 2026-05-07 at $17
+- **CGC 5.5**: 1 sale, newest 2026-11-11 at $6
+- **CGC 6.5**: 1 sale, newest 2026-07-19 at $13
+- **CGC Pristine 10**: 1 sale, newest 2026-03-22 at $133
 
 ## 2009 Pokémon Beat of the Frontier Japanese Holo Rayquaza C #78
 `rayquaza-c-japanese-beat-of-frontier-holo-78` · checked 2026-12-17 · https://alt.xyz/itm/744f1127-7fc8-4cbe-ab7f-70eceb4b2368/sold
@@ -64178,9 +64188,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2025-02-08 at $50
 
 ## 2009 Pokémon Platinum Supreme Victors Reverse Holo Plusle #76
-`plusle-platinum-supreme-victors-reverse-holo-76` · checked 2026-12-16 · -
+`plusle-platinum-supreme-victors-reverse-holo-76` · checked 2026-12-17 · https://alt.xyz/itm/5b0f6568-44a1-4e25-ab94-15426240e0d9/sold
 
+- **PSA 9**: 3 sales, newest 2026-03-18 at $180
+- **PSA 8**: 3 sales, newest 2026-06-30 at $87
+- **PSA 7**: 2 sales, newest 2026-12-14 at $145
 - **CGC 10**: 2 sales, newest 2026-10-04 at $465
+- **CGC 9**: 2 sales, newest 2026-08-31 at $125
+- **CGC 7.5**: 1 sale, newest 2026-02-25 at $23
 
 ## 2009 Pokémon Platinum Supreme Victors Reverse Holo Relicanth #SH8
 `relicanth-platinum-supreme-victors-reverse-holo-sh8` · checked 2026-12-17 · https://alt.xyz/itm/d0c587ac-b2f9-4f8d-963b-2958646ea5d8/sold
