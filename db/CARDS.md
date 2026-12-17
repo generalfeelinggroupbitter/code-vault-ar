@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 341039 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 341154 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -62616,15 +62616,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7.5**: 2 sales, newest 2021-09-19 at $33
 
 ## 2009 Pokémon Platinum Rising Rivals Holo Floatzel Gl Lv X #104
-`floatzel-gl-lv-x-platinum-rising-rivals-holo-104` · checked 2026-12-16 · -
+`floatzel-gl-lv-x-platinum-rising-rivals-holo-104` · checked 2026-12-17 · https://alt.xyz/itm/70167169-f7f9-4715-9754-7166bfdceeff/sold
 
-- **PSA 9**: 4 sales, newest 2026-11-12 at $720
-- **PSA 8**: 3 sales, newest 2026-11-30 at $355
-- **PSA 7**: 2 sales, newest 2026-12-15 at $201
-- **PSA 6**: 1 sale, newest 2026-09-27 at $218
-- **CGC 9**: 1 sale, newest 2026-11-15 at $270
-- **CGC 8.5**: 1 sale, newest 2026-11-27 at $200
+- **PSA 10**: 14 sales, newest 2026-09-06 at $9,000
+- **PSA 9**: 16 sales, newest 2026-11-12 at $720
+- **PSA 8**: 15 sales, newest 2026-11-30 at $355
+- **PSA 7**: 16 sales, newest 2026-12-15 at $201
+- **PSA 6**: 9 sales, newest 2026-12-10 at $105
+- **PSA 5**: 3 sales, newest 2026-11-07 at $155
+- **PSA 4**: 4 sales, newest 2022-06-03 at $29
+- **PSA 1**: 3 sales, newest 2026-09-16 at $55
+- **CGC 9**: 2 sales, newest 2026-11-15 at $270
+- **CGC 8.5**: 7 sales, newest 2026-11-27 at $200
+- **CGC 8**: 1 sale, newest 2024-10-14 at $56
 - **BGS 9**: 1 sale, newest 2026-09-24 at $571
+- **BGS 6.5**: 1 sale, newest 2026-04-04 at $80
+- **CGC 6**: 2 sales, newest 2026-11-15 at $65
+- **CGC 7.5**: 1 sale, newest 2026-11-22 at $144
 
 ## 2009 Pokémon Platinum Rising Rivals Holo Flygon #5
 `flygon-platinum-rising-rivals-holo-5` · checked 2026-12-17 · https://alt.xyz/itm/05bb2050-eab4-4295-805e-82b2ec135329/sold
@@ -64517,9 +64525,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 6 sales, newest 2026-12-03 at $250
 
 ## 2009 Pokémon TCG Leafeon Vs Metagross Expert Deck + Online Metagross Deck Japanese Jirachi #006
-`jirachi-japanese-leafeon-vs-metagross-expert-deck-online-metagross-deck-6` · checked 2026-12-16 · -
+`jirachi-japanese-leafeon-vs-metagross-expert-deck-online-metagross-deck-6` · checked 2026-12-17 · https://alt.xyz/itm/b95b755c-803d-48cd-9810-511583e831b3/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-06 at $560
+- **PSA 10**: 16 sales, newest 2026-12-06 at $560
+- **PSA 9**: 14 sales, newest 2026-09-21 at $112
+- **PSA 8**: 4 sales, newest 2025-07-27 at $30
+- **PSA 6**: 1 sale, newest 2025-02-18 at $6
+- **CGC 8.5**: 1 sale, newest 2026-02-12 at $26
+- **BGS 9.5**: 1 sale, newest 2026-01-25 at $45
+- **CGC Pristine 10**: 1 sale, newest 2025-10-09 at $82
 
 ## 2009 Pokémon TCG Leafeon Vs Metagross Expert Deck + Online Metagross Deck Japanese Rare Candy #009
 `rare-candy-japanese-leafeon-vs-metagross-expert-deck-online-metagross-deck-9` · checked 2026-12-16 · -
