@@ -7729,3 +7729,5 @@ snorlax-platinum-rising-rivals-reverse-holo-81 | ONEREAD-DONE | 2026-12-17 | rep
 bagon-japanese-advent-of-arceus-1st-edition-holo-69 | ONEREAD-DONE | 2026-12-17 | replaced 8 sales (last 12 months + Alt's span per grade) with 62 from Alt; pop 23 grades
 gallade-4-platinum-rising-rivals-reverse-holo-20 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 14 from Alt; pop 12 grades
 mewtwo-japanese-dpt-p-promo-49 | ONEREAD-DONE | 2026-12-17 | replaced 3 sales (last 12 months + Alt's span per grade) with 3 from Alt; pop 7 grades
+starmie-japanese-melee-scramble-5 | ONEREAD-DONE | 2026-12-17 | replaced 9 sales (last 12 months + Alt's span per grade) with 50 from Alt; pop 17 grades
+victory-medal-japanese-promo-33 | ONEREAD-DONE | 2026-12-17 | replaced 28 sales (last 12 months + Alt's span per grade) with 104 from Alt; pop 29 grades

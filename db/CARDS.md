@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 336877 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 336994 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -60503,10 +60503,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 7 sales, newest 2026-12-10 at $202
 
 ## 2009 Pokémon Melee Pokemon Scramble Japanese Starmie #5
-`starmie-japanese-melee-scramble-5` · checked 2026-12-16 · -
+`starmie-japanese-melee-scramble-5` · checked 2026-12-17 · https://alt.xyz/itm/90b3b8df-f6bc-4c75-b6fb-56669cbcd78d/sold
 
-- **PSA 10**: 8 sales, newest 2026-11-22 at $1,410
-- **PSA 9**: 1 sale, newest 2026-10-02 at $500
+- **PSA 10**: 15 sales, newest 2026-11-22 at $1,410
+- **PSA 9**: 12 sales, newest 2026-11-22 at $168
+- **PSA 8**: 5 sales, newest 2026-12-10 at $166
+- **PSA 6**: 4 sales, newest 2024-07-05 at $9
+- **PSA 1**: 4 sales, newest 2026-11-23 at $137
+- **CGC 10**: 2 sales, newest 2026-02-19 at $575
+- **CGC 8.5**: 2 sales, newest 2026-07-22 at $150
+- **CGC 7**: 1 sale, newest 2026-03-15 at $123
+- **BGS Authentic**: 1 sale, newest 2026-11-08 at $46
+- **CGC 6.5**: 1 sale, newest 2026-11-08 at $94
+- **CGC Pristine 10**: 3 sales, newest 2026-07-05 at $1,400
 
 ## 2009 Pokémon Melee Scramble Japanese Bastiodon #14
 `bastiodon-japanese-melee-scramble-14` · checked 2026-12-16 · -
@@ -63274,13 +63283,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 2 sales, newest 2026-01-28 at $85
 
 ## 2009 Pokémon Promo Japanese 1st Place Gym Challenge Victory Medal #033
-`victory-medal-japanese-promo-33` · checked 2026-12-16 · -
+`victory-medal-japanese-promo-33` · checked 2026-12-17 · https://alt.xyz/itm/8c44194d-aed2-4d45-a290-fce246bd5c44/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-14 at $1,111
-- **PSA 9**: 7 sales, newest 2026-12-07 at $600
-- **PSA 8**: 3 sales, newest 2026-10-05 at $500
-- **CGC 9**: 1 sale, newest 2026-12-06 at $435
-- **CGC 8**: 1 sale, newest 2026-11-05 at $321
+- **PSA 9**: 13 sales, newest 2026-12-07 at $600
+- **PSA 8**: 16 sales, newest 2026-10-05 at $500
+- **PSA 7**: 10 sales, newest 2026-05-24 at $276
+- **PSA 6**: 6 sales, newest 2024-09-24 at $70
+- **PSA 5**: 3 sales, newest 2024-12-25 at $75
+- **CGC 10**: 5 sales, newest 2026-09-13 at $660
+- **CGC 9**: 5 sales, newest 2026-12-06 at $435
+- **CGC 8.5**: 2 sales, newest 2025-10-10 at $210
+- **CGC 8**: 9 sales, newest 2026-11-05 at $321
+- **BGS 10**: 2 sales, newest 2025-10-19 at $1,380
+- **BGS 9.5**: 7 sales, newest 2026-03-22 at $396
+- **BGS Black Label 10**: 5 sales, newest 2026-06-28 at $11,594
+- **CGC 7.5**: 1 sale, newest 2025-07-28 at $100
+- **CGC Pristine 10**: 3 sales, newest 2026-07-27 at $1,595
+- **SGC 10**: 1 sale, newest 2026-03-05 at $604
 
 ## 2009 Pokémon Promo Japanese 2nd Place Gym Challenge Victory Medal #032LP
 `victory-medal-japanese-promo-32` · checked 2026-12-16 · -
