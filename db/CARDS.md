@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 332219 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 332329 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -61475,11 +61475,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 1 sale, newest 2026-09-24 at $571
 
 ## 2009 Pokémon Platinum Rising Rivals Holo Flygon #5
-`flygon-platinum-rising-rivals-holo-5` · checked 2026-12-16 · -
+`flygon-platinum-rising-rivals-holo-5` · checked 2026-12-17 · https://alt.xyz/itm/05bb2050-eab4-4295-805e-82b2ec135329/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-18 at $9,000
-- **PSA 9**: 2 sales, newest 2026-11-08 at $1,000
-- **PSA 8**: 1 sale, newest 2026-11-08 at $285
+- **PSA 10**: 3 sales, newest 2026-10-18 at $9,000
+- **PSA 9**: 11 sales, newest 2026-11-08 at $1,000
+- **PSA 8**: 15 sales, newest 2026-11-15 at $139
+- **PSA 7**: 9 sales, newest 2026-10-04 at $43
+- **PSA 6**: 5 sales, newest 2025-01-09 at $25
+- **PSA 5**: 2 sales, newest 2026-08-28 at $25
+- **PSA 4**: 1 sale, newest 2026-02-05 at $8
+- **PSA 1**: 2 sales, newest 2026-10-17 at $53
+- **CGC 9.5**: 2 sales, newest 2026-11-19 at $76
+- **CGC 9**: 13 sales, newest 2026-11-15 at $145
+- **CGC 8.5**: 4 sales, newest 2026-09-05 at $40
+- **CGC 8**: 1 sale, newest 2025-08-05 at $22
+- **CGC 7**: 2 sales, newest 2026-08-07 at $25
+- **CGC 7.5**: 1 sale, newest 2026-01-23 at $25
+- **CGC Pristine 10**: 1 sale, newest 2026-05-17 at $1,321
 
 ## 2009 Pokémon Platinum Rising Rivals Holo Flygon Lv X #105
 `flygon-lv-x-platinum-rising-rivals-holo-105` · checked 2026-12-17 · https://alt.xyz/itm/1af5ad1f-2e86-4a2c-9038-bd37ef683740/sold
@@ -62426,10 +62438,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-10-12 at $390
 
 ## 2009 Pokémon Platinum Supreme Victors Reverse Holo Empoleon Fb #27
-`empoleon-fb-platinum-supreme-victors-reverse-holo-27` · checked 2026-12-16 · -
+`empoleon-fb-platinum-supreme-victors-reverse-holo-27` · checked 2026-12-17 · https://alt.xyz/itm/94ad5531-ae43-4bf6-a125-ccc93369bad5/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-07 at $8,865
-- **CGC 10**: 1 sale, newest 2026-10-25 at $360
+- **PSA 10**: 2 sales, newest 2026-12-07 at $8,865
+- **PSA 9**: 3 sales, newest 2026-06-03 at $178
+- **PSA 8**: 2 sales, newest 2026-11-22 at $126
+- **PSA 7**: 1 sale, newest 2026-11-03 at $58
+- **PSA 6**: 1 sale, newest 2022-10-24 at $8
+- **PSA 5**: 1 sale, newest 2025-11-12 at $8
+- **CGC 10**: 13 sales, newest 2026-10-26 at $180
+- **CGC 9.5**: 8 sales, newest 2026-10-13 at $30
+- **CGC 9**: 9 sales, newest 2026-11-11 at $25
+- **CGC 8.5**: 2 sales, newest 2025-12-18 at $17
+- **CGC Pristine 10**: 2 sales, newest 2026-10-23 at $900
 
 ## 2009 Pokémon Platinum Supreme Victors Reverse Holo Ivysaur #62
 `ivysaur-platinum-supreme-victors-reverse-holo-62` · checked 2026-12-16 · -

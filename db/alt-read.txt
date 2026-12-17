@@ -7592,3 +7592,5 @@ zapdos-japanese-beat-of-frontier-1st-edition-100 | ONEREAD-DONE | 2026-12-17 | r
 pikachu-pop-series-9-promo-15 | ONEREAD-DONE | 2026-12-17 | replaced 18 sales (last 12 months + Alt's span per grade) with 128 from Alt; pop 22 grades
 weavile-g-platinum-holo-17 | ONEREAD-DONE | 2026-12-17 | replaced 6 sales (last 12 months + Alt's span per grade) with 57 from Alt; pop 19 grades
 slowbro-japanese-promo-29 | ONEREAD-DONE | 2026-12-17 | replaced 8 sales (last 12 months + Alt's span per grade) with 35 from Alt; pop 14 grades
+flygon-platinum-rising-rivals-holo-5 | ONEREAD-DONE | 2026-12-17 | replaced 4 sales (last 12 months + Alt's span per grade) with 72 from Alt; pop 22 grades
+empoleon-fb-platinum-supreme-victors-reverse-holo-27 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 44 from Alt; pop 14 grades
