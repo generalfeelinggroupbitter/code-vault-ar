@@ -24,52 +24,10 @@
  "certs": {},
  "sales": [
   {
-   "d": "2026-11-30",
-   "g": "PSA 8",
-   "usd": 780.0,
-   "v": "Fanatics (auction)"
-  },
-  {
-   "d": "2026-11-23",
-   "g": "PSA 8",
-   "usd": 870.0,
-   "v": "Fanatics (auction)"
-  },
-  {
-   "d": "2026-11-16",
-   "g": "PSA 6",
-   "usd": 372.0,
-   "v": "Fanatics (auction)"
-  },
-  {
-   "d": "2026-11-09",
-   "g": "PSA 8",
-   "usd": 2200,
-   "v": "eBay (buy now)"
-  },
-  {
-   "d": "2026-06-26",
-   "g": "PSA 7",
-   "usd": 370.0,
-   "v": "eBay (buy now)"
-  },
-  {
-   "d": "2026-04-27",
-   "g": "PSA 8",
-   "usd": 500.0,
-   "v": "eBay (buy now)"
-  },
-  {
-   "d": "2026-02-22",
-   "g": "PSA 7",
-   "usd": 80.49,
-   "v": "eBay (buy now)"
-  },
-  {
-   "d": "2026-01-27",
-   "g": "PSA 7",
-   "usd": 100.0,
-   "v": "eBay (buy now)"
+   "d": "2025-06-05",
+   "g": "SGC 8",
+   "usd": 88,
+   "v": "Alt-reported eBay (best offer)"
   }
  ],
  "searched": [
@@ -79,7 +37,7 @@
   "Heritage",
   "eBay"
  ],
- "asOf": "2026-12-05",
+ "asOf": "2026-12-17",
  "note": "PSA 8 $2,200 on 2026-11-09 is more than 2x the next PSA 8 sale ($870), lot page not checked.",
  "story": [
   [
@@ -94,5 +52,8 @@
    "Collector note",
    "It looks a lot like the Jungle Pikachu, but it is not a reprint. Check the attack cost: this one asks for Lightning plus Colorless, while Jungle demands two Lightning."
   ]
+ ],
+ "sources": [
+  "https://alt.xyz/itm/db7e1820-9624-44c2-a6bf-68178e9d1f0c/sold"
  ]
 }

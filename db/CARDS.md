@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 345868 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 345906 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -46937,11 +46937,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 3 sales, newest 2026-12-07 at $550
 
 ## 2006 Pokémon POP Series 4 Pikachu #13 Holo
-`pikachu-pop-series-4-holo-13` · checked 2026-12-05 · -
+`pikachu-pop-series-4-holo-13` · checked 2026-12-17 · https://alt.xyz/itm/db7e1820-9624-44c2-a6bf-68178e9d1f0c/sold
 
-- **PSA 8**: 4 sales, newest 2026-11-30 at $780
-- **PSA 7**: 3 sales, newest 2026-06-26 at $370
-- **PSA 6**: 1 sale, newest 2026-11-16 at $372
+- **SGC 8**: 1 sale, newest 2025-06-05 at $88
 
 ## 2006 Pokémon POP Series 4 Squirtle #14 Holo
 `squirtle-pop-series-4-holo-14` · checked 2026-12-05 · -
@@ -58782,9 +58780,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 8**: 3 sales, newest 2026-11-22 at $6
 
 ## 2009 Pokémon Advent of Arceus Japanese 1st Edition Holo Luxray #39
-`luxray-japanese-advent-of-arceus-1st-edition-holo-39` · checked 2026-12-16 · -
+`luxray-japanese-advent-of-arceus-1st-edition-holo-39` · checked 2026-12-17 · https://alt.xyz/itm/654f77b1-4a94-4131-bf30-3bdeb0d667f3/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-23 at $201
+- **PSA 10**: 15 sales, newest 2026-10-23 at $218
+- **PSA 9**: 16 sales, newest 2026-11-30 at $90
+- **PSA 8**: 2 sales, newest 2026-10-15 at $75
+- **PSA 5**: 1 sale, newest 2026-08-28 at $20
+- **CGC 10**: 1 sale, newest 2026-11-08 at $65
+- **CGC 9**: 2 sales, newest 2025-08-24 at $8
+- **CGC 8.5**: 1 sale, newest 2024-06-09 at $13
+- **CGC 8**: 2 sales, newest 2026-10-04 at $10
+- **CGC 7**: 1 sale, newest 2026-10-25 at $13
+- **BGS 9.5**: 1 sale, newest 2026-11-19 at $26
+- **CGC 4**: 2 sales, newest 2026-10-02 at $10
+- **CGC 6.5**: 1 sale, newest 2025-09-21 at $10
+- **PSA Authentic**: 2 sales, newest 2025-09-14 at $13
 
 ## 2009 Pokémon Advent of Arceus Japanese 1st Edition Holo Ponyta #19
 `ponyta-japanese-advent-of-arceus-1st-edition-holo-19` · checked 2026-12-17 · https://alt.xyz/itm/e87e6056-fe4f-4f27-b675-2b8486e03b9c/sold
