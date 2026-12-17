@@ -7880,3 +7880,5 @@ darkness-energy-japanese-heart-gold-collection | ONEREAD-DONE | 2026-12-17 | rep
 arceus-japanese-lv-deck-grass-fire-8 | ONEREAD-DONE | 2026-12-17 | replaced 5 sales (last 12 months + Alt's span per grade) with 33 from Alt; pop 16 grades
 moltres-japanese-beat-of-frontier-1st-edition-98 | ONEREAD-DONE | 2026-12-17 | replaced 4 sales (last 12 months + Alt's span per grade) with 52 from Alt; pop 19 grades
 sentret-japanese-legend-promo-holo-22 | ONEREAD-DONE | 2026-12-17 | replaced 9 sales (last 12 months + Alt's span per grade) with 51 from Alt; pop 14 grades
+noctowl-japanese-collection-1st-edition-holo-59 | ONEREAD-DONE | 2026-12-17 | replaced 17 sales (last 12 months + Alt's span per grade) with 60 from Alt; pop 22 grades
+crobat-g-platinum-reverse-holo-47 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 10 from Alt; pop 13 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 342522 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 342573 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -60075,10 +60075,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 4 sales, newest 2026-12-12 at $699
 
 ## 2009 Pokémon Heartgold Collection Japanese Holo 1st Edition Noctowl #059
-`noctowl-japanese-collection-1st-edition-holo-59` · checked 2026-12-16 · -
+`noctowl-japanese-collection-1st-edition-holo-59` · checked 2026-12-17 · https://alt.xyz/itm/5593aa59-e218-4c54-9063-1ac829695f10/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-05 at $300
-- **BGS 10**: 1 sale, newest 2026-10-05 at $500
+- **PSA 9**: 16 sales, newest 2026-11-17 at $86
+- **PSA 8**: 7 sales, newest 2026-08-30 at $32
+- **PSA 7**: 2 sales, newest 2025-07-02 at $6
+- **CGC 10**: 6 sales, newest 2026-07-29 at $28
+- **CGC 8.5**: 3 sales, newest 2026-08-11 at $16
+- **CGC 8**: 1 sale, newest 2025-10-05 at $16
+- **CGC 7**: 1 sale, newest 2026-06-01 at $24
+- **BGS 10**: 2 sales, newest 2026-10-05 at $500
+- **BGS 9.5**: 1 sale, newest 2024-07-28 at $17
+- **CGC 7.5**: 1 sale, newest 2025-06-07 at $15
+- **CGC Pristine 10**: 4 sales, newest 2026-11-15 at $256
 
 ## 2009 Pokémon Heartgold Collection Japanese Water Energy #NoNum
 `water-energy-japanese-collection` · checked 2026-12-16 · -
@@ -62533,9 +62543,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 2 sales, newest 2026-10-21 at $255
 
 ## 2009 Pokémon Platinum Reverse Holo Crobat G #47
-`crobat-g-platinum-reverse-holo-47` · checked 2026-12-16 · -
+`crobat-g-platinum-reverse-holo-47` · checked 2026-12-17 · https://alt.xyz/itm/67ff053d-2ed8-4cd2-be95-0534d55237b3/sold
 
-- **CGC 10**: 2 sales, newest 2026-11-22 at $366
+- **PSA 9**: 1 sale, newest 2023-02-16 at $36
+- **PSA 7**: 1 sale, newest 2026-08-22 at $29
+- **PSA 6**: 2 sales, newest 2026-12-12 at $25
+- **CGC 10**: 3 sales, newest 2026-11-22 at $366
+- **CGC Authentic**: 3 sales, newest 2026-11-21 at $26
 
 ## 2009 Pokémon Platinum Reverse Holo Gardevoir #8
 `gardevoir-platinum-reverse-holo-8` · checked 2026-12-17 · https://alt.xyz/itm/1a553dbf-8923-42cf-b272-9a5a73f82301/sold
