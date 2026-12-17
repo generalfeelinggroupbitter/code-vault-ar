@@ -7821,3 +7821,5 @@ hooh-legend-japanese-collection-1st-edition-holo-16 | ONEREAD-DONE | 2026-12-17 
 giratina-platinum-reverse-holo-27 | ONEREAD-DONE | 2026-12-17 | replaced 5 sales (last 12 months + Alt's span per grade) with 44 from Alt; pop 16 grades
 mudkip-japanese-beat-of-frontier-1st-edition-27 | ONEREAD-DONE | 2026-12-17 | replaced 3 sales (last 12 months + Alt's span per grade) with 19 from Alt; pop 14 grades
 porygon-z-star-promo-dp35 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 26 from Alt; pop 21 grades
+noctowl-legend-promo-holo-26 | ONEREAD-DONE | 2026-12-17 | replaced 3 sales (last 12 months + Alt's span per grade) with 37 from Alt; pop 15 grades
+arceus-japanese-advent-of-1st-edition-holo-58 | ONEREAD-DONE | 2026-12-17 | replaced 6 sales (last 12 months + Alt's span per grade) with 46 from Alt; pop 22 grades

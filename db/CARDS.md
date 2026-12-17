@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 340529 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 340603 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -58576,9 +58576,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-11-30 at $275
 
 ## 2009 Pokémon Advent of Arceus Japanese 1st Edition Holo Arceus #58
-`arceus-japanese-advent-of-1st-edition-holo-58` · checked 2026-12-16 · -
+`arceus-japanese-advent-of-1st-edition-holo-58` · checked 2026-12-17 · https://alt.xyz/itm/3c062070-c0de-46e7-83db-6e5849470526/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-10 at $550
+- **PSA 10**: 16 sales, newest 2026-12-10 at $550
+- **PSA 9**: 16 sales, newest 2026-12-11 at $100
+- **PSA 8**: 3 sales, newest 2025-07-07 at $27
+- **PSA 6**: 1 sale, newest 2024-11-03 at $5
+- **PSA 5**: 1 sale, newest 2024-02-22 at $11
+- **CGC 10**: 1 sale, newest 2025-06-22 at $49
+- **CGC 9**: 2 sales, newest 2026-10-30 at $50
+- **CGC 8.5**: 2 sales, newest 2026-02-24 at $26
+- **CGC 8**: 1 sale, newest 2025-11-03 at $19
+- **CGC 4**: 1 sale, newest 2026-08-02 at $6
+- **CGC 6.5**: 2 sales, newest 2026-01-29 at $35
 
 ## 2009 Pokémon Advent of Arceus Japanese 1st Edition Holo Arceus #60
 `arceus-japanese-advent-of-1st-edition-holo-60` · checked 2026-12-16 · -
@@ -60659,10 +60669,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 3.5**: 1 sale, newest 2024-09-17 at $285
 
 ## 2009 Pokémon Legend Promos Battle Challenge Knockout Battle Winner Prize Holo Noctowl #026LP
-`noctowl-legend-promo-holo-26` · checked 2026-12-16 · -
+`noctowl-legend-promo-holo-26` · checked 2026-12-17 · https://alt.xyz/itm/2404d694-8768-4ddb-9d01-fcbaeb0f7fd7/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-12 at $850
-- **CGC 10**: 2 sales, newest 2026-11-01 at $300
+- **PSA 10**: 12 sales, newest 2026-08-08 at $1,525
+- **PSA 9**: 16 sales, newest 2026-10-12 at $850
+- **PSA 8**: 2 sales, newest 2026-07-05 at $106
+- **PSA 6**: 1 sale, newest 2026-06-07 at $45
+- **CGC 10**: 3 sales, newest 2026-11-01 at $300
+- **CGC 9**: 3 sales, newest 2026-11-08 at $82
 
 ## 2009 Pokémon Legend Promos Burned Tower #052LP
 `burned-tower-legend-promo-52` · checked 2026-12-17 · https://alt.xyz/itm/78d7fd91-4b54-40a9-a1c7-bac9b6892bb2/sold
