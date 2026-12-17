@@ -1,0 +1,448 @@
+// Slab Scanner (owner, 17 Dec 2026: "creating like a photocopy scanner", "it looks like a scan", "you can save the photo to use it for something else").
+// Hold the slab up to the camera and tilt it left, right, up and down (like setting up Face ID). Each angle moves the glare to a
+// different place, so the frames are flattened square to the slab, lined up, and blended keeping only the parts without glare.
+// Then the label's white sets the colour balance, the tones are stretched, the picture is sharpened and set on clean white.
+// Pure image steps are exported for the checks: findQuad, warpQuad, fuseFrames, finishScan, scanFromFrames.
+
+import { pyramid as kPyr, lk as kLk, corners as kCorners } from "./klt.js?v=2";
+const clamp = (v, a, b) => (v < a ? a : v > b ? b : v);
+
+// ---------- greyscale + edges ----------
+export function grayOf(src, maxSide) {   // src: canvas/video/image; returns {g, w, h, k} where k = picture px per grey px
+  const sw = src.videoWidth || src.naturalWidth || src.width, sh = src.videoHeight || src.naturalHeight || src.height;
+  const k = Math.max(1, Math.max(sw, sh) / maxSide), w = Math.round(sw / k), h = Math.round(sh / k);
+  const c = document.createElement("canvas"); c.width = w; c.height = h; const x = c.getContext("2d", { willReadFrequently: true }); x.drawImage(src, 0, 0, w, h);
+  const d = x.getImageData(0, 0, w, h).data, g = new Float32Array(w * h);
+  for (let i = 0; i < w * h; i++) g[i] = 0.299 * d[i * 4] + 0.587 * d[i * 4 + 1] + 0.114 * d[i * 4 + 2];
+  return { g, w, h, k: sw / w };
+}
+function sobel(g, w, h) {
+  const gx = new Float32Array(w * h), gy = new Float32Array(w * h);
+  for (let y = 1; y < h - 1; y++) for (let x = 1; x < w - 1; x++) {
+    const i = y * w + x;
+    gx[i] = (g[i - w + 1] + 2 * g[i + 1] + g[i + w + 1]) - (g[i - w - 1] + 2 * g[i - 1] + g[i + w - 1]);
+    gy[i] = (g[i + w - 1] + 2 * g[i + w] + g[i + w + 1]) - (g[i - w - 1] + 2 * g[i - w] + g[i - w + 1]);
+  }
+  return { gx, gy };
+}
+
+// ---------- the slab's four edges ----------
+// Each side is a straight line searched in a band around the guide frame: offset and slope, scored by the edge strength across it
+// (only edges of the right direction count). The slab's plastic edge is the OUTERMOST strong line: the card's own border inside
+// the slab is often stronger, so the outermost line scoring at least 55% of the best one wins.
+function sideLine(E, w, h, side, guide, band) {
+  const vert = side === "l" || side === "r", out = side === "l" || side === "t" ? -1 : 1;
+  const along0 = vert ? guide.y + guide.h * 0.12 : guide.x + guide.w * 0.12, along1 = vert ? guide.y + guide.h * 0.88 : guide.x + guide.w * 0.88;
+  const base = side === "l" ? guide.x : side === "r" ? guide.x + guide.w : side === "t" ? guide.y : guide.y + guide.h;
+  const span = (vert ? guide.w : guide.h) * band, mid = (along0 + along1) / 2, G = vert ? E.gx : E.gy;
+  const res = [];
+  for (let s = -0.2; s <= 0.2001; s += 0.02) {
+    for (let o = base - span; o <= base + span; o += 0.5) {
+      let sc = 0, n = 0;
+      for (let a = along0; a <= along1; a += 1.5) {
+        const p = o + s * (a - mid), xi = vert ? p : a, yi = vert ? a : p;
+        const x0 = xi | 0, y0 = yi | 0; if (x0 < 1 || y0 < 1 || x0 >= w - 2 || y0 >= h - 2) continue;
+        const fx = xi - x0, fy = yi - y0, i = y0 * w + x0;
+        const v = (G[i] * (1 - fx) + G[i + 1] * fx) * (1 - fy) + (G[i + w] * (1 - fx) + G[i + w + 1] * fx) * fy;
+        sc += Math.abs(v); n++;
+      }
+      if (n > 10) res.push({ o, s, sc: sc / n });
+    }
+  }
+  if (!res.length) return null;
+  // candidates: the strongest few separate lines (local peaks); the slab's own shape picks among them (findQuad)
+  const best = Math.max(...res.map((r) => r.sc)); if (best < 12) return null;
+  const peak = res.filter((r) => r.sc >= best * 0.22 && !res.some((q) => Math.abs(q.o - r.o) <= 2.5 && q.sc > r.sc));
+  peak.sort((p, q) => q.sc - p.sc);
+  const keep = []; for (const r of peak) { if (keep.every((k) => Math.abs(k.o - r.o) > 3)) keep.push(r); if (keep.length >= 6) break; }
+  return keep.map((r) => ({ vert, o: r.o, s: r.s, mid, sc: r.sc / best, out: out * r.o }));
+}
+function meet(a, b) {   // where a vertical-ish and a horizontal-ish line cross: x = a.o + a.s*(y - a.mid), y = b.o + b.s*(x - b.mid)
+  const y = (b.o + b.s * (a.o - a.s * a.mid - b.mid)) / (1 - b.s * a.s), x = a.o + a.s * (y - a.mid);
+  return [x, y];
+}
+const dist = (p, q) => Math.hypot(p[0] - q[0], p[1] - q[1]);
+// guide: the frame the slab should be in, in the source picture's pixels. Returns [tl, tr, br, bl] in source pixels, or null.
+export function findQuad(src, guide, opts = {}) {
+  const G = grayOf(src, opts.maxSide || 360), k = G.k, gd = { x: guide.x / k, y: guide.y / k, w: guide.w / k, h: guide.h / k };
+  const E = sobel(G.g, G.w, G.h);
+  const L = sideLine(E, G.w, G.h, "l", gd, 0.3), R = sideLine(E, G.w, G.h, "r", gd, 0.3), T = sideLine(E, G.w, G.h, "t", gd, 0.22), B = sideLine(E, G.w, G.h, "b", gd, 0.22);
+  if (!L || !R || !T || !B) return null;
+  // every mix of candidate edges: the slab is the one with a slab's shape (width/height 0.6-0.66; a bare card is 0.72, so the card's
+  // own border inside the slab never wins), strong edges, and the most outward lines
+  let top = null; const gA = gd.w * gd.h, want = opts.aspect || 0.625;
+  for (const l of L) for (const r of R) for (const t of T) for (const b of B) {
+    const qq = [meet(l, t), meet(r, t), meet(r, b), meet(l, b)];
+    const wT = dist(qq[0], qq[1]), wB = dist(qq[3], qq[2]), hL = dist(qq[0], qq[3]), hR = dist(qq[1], qq[2]), asp = (wT + wB) / (hL + hR);
+    if (Math.abs(asp - want) > 0.05 || wT < gd.w * 0.45 || hL < gd.h * 0.45 || Math.max(wT, wB) / Math.min(wT, wB) > 1.25 || Math.max(hL, hR) / Math.min(hL, hR) > 1.25) continue;
+    const area = (wT + wB) * (hL + hR) / 4, sc = 0.5 * (l.sc + r.sc + t.sc + b.sc) - 12 * Math.abs(asp - want) + 4 * Math.min(1.4, area / gA);   // the outermost slab-shaped box wins
+    const off = (Math.abs(l.o - gd.x) + Math.abs(r.o - gd.x - gd.w)) / gd.w + (Math.abs(t.o - gd.y) + Math.abs(b.o - gd.y - gd.h)) / gd.h;   // people line the slab up with the frame
+    const scAll = sc - 3 * off;
+    if (!top || scAll > top.sc) top = { sc: scAll, qq };
+  }
+  findQuad.dbg = { L, R, T, B, top };
+  if (!top) return null;
+  let q = top.qq;
+  q = q.map(([x, y]) => [x * k, y * k]);
+  if (opts.refine !== false) q = refineQuad(src, q) || q;
+  return q;
+}
+// a second, finer look at each edge at 3x the detail, in a narrow band around the first answer
+function refineQuad(src, q) {
+  const G = grayOf(src, 1100), k = G.k, E = sobel(G.g, G.w, G.h), p = q.map(([x, y]) => [x / k, y / k]);
+  const sides = [["t", p[0], p[1]], ["r", p[1], p[2]], ["b", p[3], p[2]], ["l", p[0], p[3]]], lines = {};
+  for (const [s, a, b] of sides) {
+    const vert = s === "l" || s === "r", mid = vert ? (a[1] + b[1]) / 2 : (a[0] + b[0]) / 2;
+    const s0 = vert ? (b[0] - a[0]) / (b[1] - a[1]) : (b[1] - a[1]) / (b[0] - a[0]), o0 = vert ? (a[0] + b[0]) / 2 : (a[1] + b[1]) / 2;
+    const a0 = vert ? Math.min(a[1], b[1]) : Math.min(a[0], b[0]), a1 = vert ? Math.max(a[1], b[1]) : Math.max(a[0], b[0]), len = a1 - a0;
+    let best = null; const Gd = vert ? E.gx : E.gy;
+    for (let ds = -0.03; ds <= 0.0301; ds += 0.005) for (let o = o0 - 5; o <= o0 + 5; o += 0.25) {
+      let sc = 0, n = 0; const ss = s0 + ds;
+      for (let t = a0 + len * 0.1; t <= a1 - len * 0.1; t += 2) {
+        const pp = o + ss * (t - mid), xi = vert ? pp : t, yi = vert ? t : pp, x0 = xi | 0, y0 = yi | 0;
+        if (x0 < 1 || y0 < 1 || x0 >= G.w - 2 || y0 >= G.h - 2) continue;
+        const fx = xi - x0, fy = yi - y0, i = y0 * G.w + x0;
+        sc += Math.abs((Gd[i] * (1 - fx) + Gd[i + 1] * fx) * (1 - fy) + (Gd[i + G.w] * (1 - fx) + Gd[i + G.w + 1] * fx) * fy); n++;
+      }
+      if (n > 10 && (!best || sc / n > best.sc)) best = { o, s: ss, mid, sc: sc / n };
+    }
+    if (!best) return null; lines[s] = best;
+  }
+  const r = [meet(lines.l, lines.t), meet(lines.r, lines.t), meet(lines.r, lines.b), meet(lines.l, lines.b)].map(([x, y]) => [x * k, y * k]);
+  for (let i = 0; i < 4; i++) if (dist(r[i], q[i]) > 12 * k) return null;   // the fine look wandered off: keep the first answer
+  return r;
+}
+// how the slab is turned: + when its right edge is nearer (looks longer) / its bottom is nearer
+export function tiltOf(q) {
+  const hL = dist(q[0], q[3]), hR = dist(q[1], q[2]), wT = dist(q[0], q[1]), wB = dist(q[3], q[2]);
+  return { lr: (hR - hL) / ((hR + hL) / 2), ud: (wB - wT) / ((wB + wT) / 2) };
+}
+
+// ---------- flatten ----------
+function homography(s, d) {   // maps s[i] -> d[i]
+  const A = [], b = [];
+  for (let i = 0; i < 4; i++) { const [x, y] = s[i], [u, v] = d[i]; A.push([x, y, 1, 0, 0, 0, -u * x, -u * y]); b.push(u); A.push([0, 0, 0, x, y, 1, -v * x, -v * y]); b.push(v); }
+  for (let c = 0; c < 8; c++) {
+    let piv = c; for (let r = c + 1; r < 8; r++) if (Math.abs(A[r][c]) > Math.abs(A[piv][c])) piv = r;
+    if (Math.abs(A[piv][c]) < 1e-12) return null;
+    [A[c], A[piv]] = [A[piv], A[c]]; [b[c], b[piv]] = [b[piv], b[c]];
+    for (let r = 0; r < 8; r++) if (r !== c) { const f = A[r][c] / A[c][c]; for (let k = c; k < 8; k++) A[r][k] -= f * A[c][k]; b[r] -= f * b[c]; }
+  }
+  const h = b.map((v, i) => v / A[i][i]); return [h[0], h[1], h[2], h[3], h[4], h[5], h[6], h[7], 1];
+}
+function pixelsOf(src) {
+  const w = src.videoWidth || src.naturalWidth || src.width, h = src.videoHeight || src.naturalHeight || src.height;
+  if (src.getContext && src.__px) return src.__px;
+  const c = document.createElement("canvas"); c.width = w; c.height = h; const x = c.getContext("2d", { willReadFrequently: true }); x.drawImage(src, 0, 0);
+  const px = { d: x.getImageData(0, 0, w, h).data, w, h }; if (src.getContext) src.__px = px; return px;
+}
+const quadH = (q, W, H) => homography([[0, 0], [W - 1, 0], [W - 1, H - 1], [0, H - 1]], q);   // output px -> source px
+const mulH = (A, B) => { const r = []; for (let i = 0; i < 3; i++) for (let j = 0; j < 3; j++) r.push(A[i * 3] * B[j] + A[i * 3 + 1] * B[3 + j] + A[i * 3 + 2] * B[6 + j]); return r.map((v) => v / r[8]); };
+const applyH = (Hm, x, y) => { const z = Hm[6] * x + Hm[7] * y + Hm[8]; return [(Hm[0] * x + Hm[1] * y + Hm[2]) / z, (Hm[3] * x + Hm[4] * y + Hm[5]) / z]; };
+// the slab, flattened to W x H: returns RGBA Uint8ClampedArray
+export function warpQuad(src, q, W, H) { const Hm = quadH(q, W, H); return Hm ? warpH(src, Hm, W, H) : null; }
+export function warpH(src, Hm, W, H) {
+  const P = pixelsOf(src), out = new Uint8ClampedArray(W * H * 4), d = P.d, sw = P.w, sh = P.h;
+  for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) {
+    const z = Hm[6] * x + Hm[7] * y + Hm[8], u = (Hm[0] * x + Hm[1] * y + Hm[2]) / z, v = (Hm[3] * x + Hm[4] * y + Hm[5]) / z, o = (y * W + x) * 4;
+    const x0 = Math.floor(u), y0 = Math.floor(v);
+    if (x0 < 0 || y0 < 0 || x0 >= sw - 1 || y0 >= sh - 1) { out[o] = out[o + 1] = out[o + 2] = 255; out[o + 3] = 0; continue; }
+    const fx = u - x0, fy = v - y0, i = (y0 * sw + x0) * 4, j = i + sw * 4;
+    for (let c = 0; c < 3; c++) out[o + c] = (d[i + c] * (1 - fx) + d[i + 4 + c] * fx) * (1 - fy) + (d[j + c] * (1 - fx) + d[j + 4 + c] * fx) * fy;
+    out[o + 3] = 255;
+  }
+  return out;
+}
+// least-squares homography from point pairs (P -> Q), h33 = 1, points normalised for stability
+function fitH(P, Q, idx) {
+  const n = idx.length; if (n < 4) return null;
+  let mx = 0, my = 0, ux = 0, uy = 0; for (const i of idx) { mx += P[i][0] / n; my += P[i][1] / n; ux += Q[i][0] / n; uy += Q[i][1] / n; }
+  let sp = 0, sq = 0; for (const i of idx) { sp += Math.hypot(P[i][0] - mx, P[i][1] - my) / n; sq += Math.hypot(Q[i][0] - ux, Q[i][1] - uy) / n; }
+  const kp = Math.SQRT2 / (sp || 1), kq = Math.SQRT2 / (sq || 1), M = Array.from({ length: 8 }, () => new Float64Array(8)), v = new Float64Array(8);
+  for (const i of idx) {
+    const x = (P[i][0] - mx) * kp, y = (P[i][1] - my) * kp, u = (Q[i][0] - ux) * kq, w = (Q[i][1] - uy) * kq;
+    const r1 = [x, y, 1, 0, 0, 0, -u * x, -u * y], r2 = [0, 0, 0, x, y, 1, -w * x, -w * y];
+    for (let a = 0; a < 8; a++) { v[a] += r1[a] * u + r2[a] * w; for (let b = 0; b < 8; b++) M[a][b] += r1[a] * r1[b] + r2[a] * r2[b]; }
+  }
+  for (let c = 0; c < 8; c++) { let piv = c; for (let r = c + 1; r < 8; r++) if (Math.abs(M[r][c]) > Math.abs(M[piv][c])) piv = r; if (Math.abs(M[piv][c]) < 1e-12) return null;
+    [M[c], M[piv]] = [M[piv], M[c]]; [v[c], v[piv]] = [v[piv], v[c]];
+    for (let r = 0; r < 8; r++) if (r !== c) { const f = M[r][c] / M[c][c]; for (let k = c; k < 8; k++) M[r][k] -= f * M[c][k]; v[r] -= f * v[c]; } }
+  const h = Array.from(v, (x, i) => x / M[i][i]), Hn = [h[0], h[1], h[2], h[3], h[4], h[5], h[6], h[7], 1];
+  const Tp = [kp, 0, -kp * mx, 0, kp, -kp * my, 0, 0, 1], Tqi = [1 / kq, 0, ux, 0, 1 / kq, uy, 0, 0, 1];
+  return mulH(Tqi, mulH(Hn, Tp));
+}
+function ransacH(P, Q, thr, iters = 300) {
+  const n = P.length; if (n < 8) return null; let best = null, bestIn = [];
+  let seed = 12345; const rnd = () => ((seed = (seed * 1103515245 + 12345) & 0x7fffffff) / 0x7fffffff);
+  for (let it = 0; it < iters; it++) {
+    const pick = new Set(); while (pick.size < 4) pick.add(Math.floor(rnd() * n));
+    const Hm = fitH(P, Q, [...pick]); if (!Hm) continue;
+    const inl = []; for (let i = 0; i < n; i++) { const [x, y] = applyH(Hm, P[i][0], P[i][1]); if (Math.hypot(x - Q[i][0], y - Q[i][1]) < thr) inl.push(i); }
+    if (inl.length > bestIn.length) { bestIn = inl; best = Hm; }
+  }
+  if (bestIn.length < Math.max(8, n * 0.3)) return null;
+  for (let k = 0; k < 2; k++) { const Hm = fitH(P, Q, bestIn); if (!Hm) break; best = Hm; const inl = []; for (let i = 0; i < n; i++) { const [x, y] = applyH(best, P[i][0], P[i][1]); if (Math.hypot(x - Q[i][0], y - Q[i][1]) < thr) inl.push(i); } bestIn = inl; }
+  return { H: best, inliers: bestIn.length, of: n };
+}
+const grayPx = (px, W, H) => { const g = new Float32Array(W * H); for (let i = 0; i < W * H; i++) g[i] = px[i * 4] * 0.299 + px[i * 4 + 1] * 0.587 + px[i * 4 + 2] * 0.114; return g; };
+// how frame i lines up with the reference, inside the flattened slab: points followed from the reference's flattened picture to this
+// frame's (glare spots don't follow and are thrown out), and the leftover perspective fitted to them. Returns a homography
+// reference-flat px -> this-frame-flat px (at the small size), or null.
+function alignFlat(refG, curG, w, h) {
+  const pts = kCorners(refG, w, h, { x0: w * 0.04, y0: h * 0.03, x1: w * 0.96, y1: h * 0.97 }, 260);
+  if (pts.length < 12) return null;
+  const A = kPyr(refG, w, h, 4), B = kPyr(curG, w, h, 4), flat = []; for (const [x, y] of pts) flat.push(x, y);
+  const fw = kLk(A, B, flat, 6, 14), bw = kLk(B, A, fw, 6, 14), P = [], Q = [];
+  for (let i = 0; i < pts.length; i++) { const x = fw[2 * i], y = fw[2 * i + 1]; if (!isFinite(x) || !isFinite(bw[2 * i])) continue;
+    if (Math.hypot(bw[2 * i] - pts[i][0], bw[2 * i + 1] - pts[i][1]) > 1) continue; P.push(pts[i]); Q.push([x, y]); }
+  const r = ransacH(P, Q, 1.5); return r ? r.H : null;
+}
+
+// ---------- blend without glare ----------
+// For every pixel: the frames' brightness is sorted; glare only ever makes a pixel brighter, so the reference is the second-darkest
+// value (the darkest alone is noisy), and every frame within a small step of it is averaged. A glare spot is in a different place in
+// each tilted frame, so it is dropped wherever another frame saw that spot clean.
+export function fuseFrames(list, W, H) {
+  const n = list.length, out = new Uint8ClampedArray(W * H * 4), L = new Float32Array(n);
+  if (n === 1) return list[0].slice();
+  const refIdx = n >= 4 ? 1 : 0;
+  for (let p = 0; p < W * H; p++) {
+    const o = p * 4; let m = 0;
+    for (let i = 0; i < n; i++) { const f = list[i]; L[i] = f[o + 3] ? f[o] * 0.3 + f[o + 1] * 0.59 + f[o + 2] * 0.11 : 1e9; if (f[o + 3]) m++; }
+    if (!m) { out[o] = out[o + 1] = out[o + 2] = 255; out[o + 3] = 255; continue; }
+    const s = Array.from(L).filter((v) => v < 1e9).sort((a, b) => a - b), ref = s[Math.min(refIdx, s.length - 1)], lim = ref + 14 + ref * 0.04;
+    let r = 0, g = 0, b = 0, c = 0;
+    for (let i = 0; i < n; i++) if (L[i] <= lim && L[i] >= ref - 40) { const f = list[i]; r += f[o]; g += f[o + 1]; b += f[o + 2]; c++; }
+    if (!c) { for (let i = 0; i < n; i++) if (L[i] === s[0]) { const f = list[i]; r = f[o]; g = f[o + 1]; b = f[o + 2]; c = 1; break; } }
+    out[o] = r / c; out[o + 1] = g / c; out[o + 2] = b / c; out[o + 3] = 255;
+  }
+  return out;
+}
+
+// ---------- make it look scanned ----------
+export function finishScan(px, W, H, opts = {}) {
+  const d = new Uint8ClampedArray(px), n = W * H;
+  // white balance from the label: the brightest, least coloured pixels in the top 22% (the label's white card stock)
+  const cand = [];
+  for (let y = Math.round(H * 0.02); y < H * 0.22; y += 2) for (let x = Math.round(W * 0.05); x < W * 0.95; x += 2) {
+    const o = (y * W + x) * 4, r = d[o], g = d[o + 1], b = d[o + 2], mx = Math.max(r, g, b), mn = Math.min(r, g, b);
+    if (mx > 90 && mx - mn < 0.25 * mx) cand.push([r + g + b, r, g, b]);
+  }
+  let gr = 1, gg = 1, gb = 1;
+  if (cand.length > 50) {
+    cand.sort((a, b) => b[0] - a[0]); const top = cand.slice(0, Math.max(20, Math.round(cand.length * 0.15)));
+    const mr = top.reduce((s, c) => s + c[1], 0) / top.length, mg = top.reduce((s, c) => s + c[2], 0) / top.length, mb = top.reduce((s, c) => s + c[3], 0) / top.length;
+    // owner, 17 Dec 18:37: "it should not standardize to the same look": only the room's colour cast is taken out (the label's white is
+    // made neutral, half-way), never a set look; each slab keeps its own colours and brightness
+    const avg = (mr + mg + mb) / 3, half = (v) => 1 + (avg / v - 1) * 0.6; gr = clamp(half(mr), 0.8, 1.25); gg = clamp(half(mg), 0.8, 1.25); gb = clamp(half(mb), 0.8, 1.25);
+  }
+  for (let i = 0; i < n; i++) { const o = i * 4; d[o] = d[o] * gr; d[o + 1] = d[o + 1] * gg; d[o + 2] = d[o + 2] * gb; }
+  // tones: only a gentle lift when the photo is flat (dim room): at most half-way to full range, one curve for all colours
+  const hist = new Uint32Array(256); for (let i = 0; i < n; i++) { const o = i * 4; hist[Math.round(d[o] * 0.3 + d[o + 1] * 0.59 + d[o + 2] * 0.11)]++; }
+  let lo = 0, hi = 255, acc = 0; for (; lo < 255; lo++) { acc += hist[lo]; if (acc > n * 0.005) break; } acc = 0; for (; hi > 0; hi--) { acc += hist[hi]; if (acc > n * 0.005) break; }
+  if (hi - lo > 60 && hi - lo < 235) { const a = 250 / (hi - lo); for (let i = 0; i < n; i++) { const o = i * 4; for (let c = 0; c < 3; c++) { const v = d[o + c]; d[o + c] = v + (((v - lo) * a + 3) - v) * 0.5; } } }
+  // crisp: unsharp mask (box blur radius 2, 60%)
+  const amt = opts.sharpen == null ? 0.45 : opts.sharpen;
+  if (amt > 0) {
+    const bl = new Float32Array(n * 3), tmp = new Float32Array(n * 3), R = 2, D = 2 * R + 1;
+    for (let y = 0; y < H; y++) for (let c = 0; c < 3; c++) { let s = 0; for (let x = -R; x <= R; x++) s += d[(y * W + clamp(x, 0, W - 1)) * 4 + c]; for (let x = 0; x < W; x++) { tmp[(y * W + x) * 3 + c] = s / D; s += d[(y * W + clamp(x + R + 1, 0, W - 1)) * 4 + c] - d[(y * W + clamp(x - R, 0, W - 1)) * 4 + c]; } }
+    for (let x = 0; x < W; x++) for (let c = 0; c < 3; c++) { let s = 0; for (let y = -R; y <= R; y++) s += tmp[(clamp(y, 0, H - 1) * W + x) * 3 + c]; for (let y = 0; y < H; y++) { bl[(y * W + x) * 3 + c] = s / D; s += tmp[(clamp(y + R + 1, 0, H - 1) * W + x) * 3 + c] - tmp[(clamp(y - R, 0, H - 1) * W + x) * 3 + c]; } }
+    for (let i = 0; i < n; i++) for (let c = 0; c < 3; c++) { const o = i * 4 + c; d[o] = d[o] + amt * (d[o] - bl[i * 3 + c]); }
+  }
+  return d;
+}
+// the slab alone, edge to edge like a grader's scan (that's what AR and the display case expect); m: an optional white margin
+export function onWhite(px, W, H, m = 0) {
+  m = Math.round(m); const c = document.createElement("canvas"); c.width = W + 2 * m; c.height = H + 2 * m; const x = c.getContext("2d");
+  x.fillStyle = "#fff"; x.fillRect(0, 0, c.width, c.height);
+  const t = document.createElement("canvas"); t.width = W; t.height = H; t.getContext("2d").putImageData(new ImageData(px, W, H), 0, 0);
+  x.drawImage(t, m, m); return c;
+}
+const SLAB_ASPECTS = [0.616, 0.625, 0.636, 0.643];   // PSA, CGC, BGS, SGC (width / height)
+export function aspectOf(q) {
+  const a = (dist(q[0], q[1]) + dist(q[3], q[2])) / (dist(q[0], q[3]) + dist(q[1], q[2]));
+  let best = a; for (const s of SLAB_ASPECTS) if (Math.abs(s - a) < 0.02 && Math.abs(s - a) < Math.abs(best - a) + 1e-9) best = s;
+  return clamp(best, 0.55, 0.72);
+}
+// frames: [{src, q}] with the most front-on first. Returns a canvas: the finished scan.
+// The first frame's edges set the crop; every other frame is lined up to it by following points across the slab (so small errors
+// in finding each frame's edges never double the picture), then the frames are blended without glare.
+export function scanFromFrames(frames, outW = 1000, info) {
+  if (!frames.length) return null;
+  const asp = aspectOf(frames[0].q), W = outW, H = Math.round(outW / asp), sw = 520, sh = Math.round(sw / asp), k = W / sw;
+  const H0 = quadH(frames[0].q, W, H); if (!H0) return null;
+  const S = [k, 0, 0, 0, k, 0, 0, 0, 1], Si = [1 / k, 0, 0, 0, 1 / k, 0, 0, 0, 1];
+  const refSmall = grayPx(warpH(frames[0].src, mulH(H0, S), sw, sh), sw, sh), list = [warpH(frames[0].src, H0, W, H)], used = [0];
+  for (let i = 1; i < frames.length; i++) {
+    const Hi = quadH(frames[i].q, W, H) || H0, cur = warpH(frames[i].src, mulH(Hi, S), sw, sh);
+    const R = alignFlat(refSmall, grayPx(cur, sw, sh), sw, sh); if (!R) continue;   // couldn't line it up: leave it out rather than blur
+    // output px -> small ref -> small cur -> output-sized cur -> source
+    list.push(warpH(frames[i].src, mulH(Hi, mulH(S, mulH(R, Si))), W, H)); used.push(i);
+  }
+  if (info) { info.used = used; info.size = [W, H]; }
+  return onWhite(finishScan(fuseFrames(list, W, H), W, H), W, H);
+}
+
+// ---------- the camera screen ----------
+const CSS = `
+.ssc{position:fixed;inset:0;z-index:9999;color:#fff;font:600 15px Poppins,system-ui,sans-serif;background:radial-gradient(120% 90% at 50% 45%,#f2192b 0%,#e80012 45%,#a8000d 100%);overflow:hidden}
+.ssc .cam{position:absolute;border-radius:50%;overflow:hidden;background:#3a0006;box-shadow:0 0 0 4px rgba(255,255,255,.95),0 18px 50px rgba(0,0,0,.35);transition:box-shadow .25s}
+.ssc .cam.ok{box-shadow:0 0 0 4px #fff,0 0 0 10px rgba(255,255,255,.28),0 18px 50px rgba(0,0,0,.35)}
+.ssc .cam video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ssc .guide{position:absolute;border:2px dashed rgba(255,255,255,.75);border-radius:12px;pointer-events:none;transition:border-color .2s}
+.ssc .cam.ok .guide{border:2px solid #fff}
+.ssc svg.ring{position:absolute;left:0;top:0;pointer-events:none;overflow:visible}
+.ssc svg.ring line{stroke:rgba(255,255,255,.28);stroke-width:4;stroke-linecap:round;transition:stroke .3s}
+.ssc svg.ring line.on{stroke:#fff}
+.ssc .top{position:absolute;left:0;right:0;top:0;z-index:2;padding:calc(14px + env(safe-area-inset-top)) 16px 0;display:flex;justify-content:space-between;align-items:center}
+.ssc .top b{font-size:17px;font-weight:800;letter-spacing:.2px}.ssc button{font:700 14px Poppins,system-ui,sans-serif;border:0;border-radius:999px;padding:10px 18px;cursor:pointer}
+.ssc .x{background:rgba(255,255,255,.2);color:#fff}
+.ssc .say{position:absolute;left:0;right:0;z-index:2;text-align:center;padding:0 28px;font-size:22px;font-weight:800;line-height:1.25}
+.ssc .say small{display:block;font-size:14px;font-weight:600;opacity:.9;margin-top:6px}
+.ssc .steps{position:absolute;left:0;right:0;z-index:2;display:flex;justify-content:center;gap:8px}
+.ssc .steps i{width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.35);transition:all .25s}.ssc .steps i.on{background:#fff;width:22px;border-radius:5px}
+.ssc .arw{position:absolute;z-index:2;width:44px;height:44px;margin:-22px 0 0 -22px;display:none;align-items:center;justify-content:center;border-radius:50%;background:#fff;color:#e80012;font-size:26px;font-weight:900;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+.ssc .arw.show{display:flex;animation:sscNudge 1.1s ease-in-out infinite}
+@keyframes sscNudge{0%,100%{transform:translate(0,0)}50%{transform:translate(var(--nx),var(--ny))}}
+.ssc .res{position:absolute;inset:0;z-index:3;background:#f6f5f2;color:#111;display:flex;flex-direction:column;align-items:center;padding:calc(16px + env(safe-area-inset-top)) 16px calc(16px + env(safe-area-inset-bottom));gap:12px}
+.ssc .res h3{margin:0;font-size:19px;font-weight:800}.ssc .res p{margin:0;font-size:13px;color:#555;text-align:center;max-width:340px}
+.ssc .res img{flex:1;min-height:0;max-width:100%;object-fit:contain;filter:drop-shadow(0 8px 22px rgba(0,0,0,.2))}
+.ssc .res .row{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
+.ssc .res .p{background:#e80012;color:#fff}.ssc .res .g{background:#e6e5e1;color:#111}
+.ssc .busy{position:absolute;inset:0;z-index:4;display:flex;flex-direction:column;gap:14px;align-items:center;justify-content:center;background:rgba(168,0,13,.85);font-size:18px;font-weight:800}
+.ssc .busy:before{content:"";width:42px;height:42px;border-radius:50%;border:4px solid rgba(255,255,255,.3);border-top-color:#fff;animation:sscSpin .8s linear infinite}
+@keyframes sscSpin{to{transform:rotate(360deg)}}
+`;
+const STEPS = [   // tilt either way first; the second step asks for the other way
+  { k: "c", say: "Fit your slab in the circle", sub: "Hold it flat, label at the top" },
+  { k: "s1", ax: "lr", say: "Tilt it left or right", sub: "Just a little, like setting up Face ID" },
+  { k: "s2", ax: "lr", say: "Now the other side", sub: "" },
+  { k: "v1", ax: "ud", say: "Tilt it up or down", sub: "Just a little" },
+  { k: "v2", ax: "ud", say: "Now the other way", sub: "" },
+];
+// opts: { side: "front" | "back", save(blob), onUse(blob) , allowBack }. Resolves with { front, back } blobs (either may be null) or null.
+export function openSlabScanner(opts = {}) {
+  return new Promise((resolve) => {
+    if (!document.getElementById("sscCss")) { const s = document.createElement("style"); s.id = "sscCss"; s.textContent = CSS; document.head.appendChild(s); }
+    const root = document.createElement("div"); root.className = "ssc"; root.setAttribute("role", "dialog"); root.setAttribute("aria-label", "Slab scanner");
+    // 17 Dec 2026 18:45 (owner): "a red background, in the middle a circle" where the camera shows, and you point left, right, up and down
+    root.innerHTML = `<div class="cam"><video playsinline muted autoplay></video><div class="guide"></div></div><svg class="ring"></svg>
+      <div class="top"><b class="ttl">Scan the front</b><button class="x" type="button">Cancel</button></div><div class="say"></div><div class="steps"></div>
+      <div class="arw" data-d="l">←</div><div class="arw" data-d="r">→</div><div class="arw" data-d="u">↑</div><div class="arw" data-d="d">↓</div>`;
+    document.body.appendChild(root);
+    const video = root.querySelector("video"), cam = root.querySelector(".cam"), guideEl = root.querySelector(".guide"), ring = root.querySelector("svg.ring"), say = root.querySelector(".say"), ttl = root.querySelector(".ttl"), dots = root.querySelector(".steps");
+    const shade = { classList: { toggle: (k, on) => cam.classList.toggle(k, on) } };
+    let stream = null, alive = true, side = opts.side || "front", got = {}, frames = [], step = 0, best = {}, stepT = 0, okRun = 0, timer = 0, startT = 0, raf = 0;
+    const out = { front: null, back: null };
+    const stop = () => { alive = false; cancelAnimationFrame(raf); clearTimeout(timer); if (stream) stream.getTracks().forEach((t) => t.stop()); stream = null; };
+    const close = (v) => { stop(); root.remove(); resolve(v); };
+    root.querySelector(".x").onclick = () => close(out.front || out.back ? out : null);
+    function layout() {   // the camera circle, the slab-shaped guide inside it, and the ring of ticks around it (Face ID style)
+      const W = root.clientWidth, H = root.clientHeight, D = Math.min(W * 0.84, H * 0.5), cx = W / 2, cy = H * 0.5 + 6, r = D / 2;
+      Object.assign(cam.style, { left: cx - r + "px", top: cy - r + "px", width: D + "px", height: D + "px" });
+      const fh = D * 0.84, fw = fh * 0.62; Object.assign(guideEl.style, { left: (D - fw) / 2 + "px", top: (D - fh) / 2 + "px", width: fw + "px", height: fh + "px" });
+      ring.setAttribute("width", W); ring.setAttribute("height", H); ring.setAttribute("viewBox", `0 0 ${W} ${H}`);
+      let t = ""; const N = 72, r0 = r + 14, r1 = r + 28;
+      for (let i = 0; i < N; i++) { const a = (i / N) * Math.PI * 2 - Math.PI / 2, deg = (i / N) * 360, k = deg >= 315 || deg < 45 ? "u" : deg < 135 ? "r" : deg < 225 ? "d" : "l";
+        t += `<line data-k="${k}" x1="${cx + Math.cos(a) * r0}" y1="${cy + Math.sin(a) * r0}" x2="${cx + Math.cos(a) * r1}" y2="${cy + Math.sin(a) * r1}"/>`; }
+      ring.innerHTML = t;
+      say.style.top = Math.max(64, cy - r1 - 118) + "px"; dots.style.top = cy + r1 + 26 + "px";
+      const R = r1 + 34, RX = Math.min(R, W / 2 - 30); for (const el of root.querySelectorAll(".arw")) { const d = el.dataset.d, x = d === "l" ? cx - RX : d === "r" ? cx + RX : cx, y = d === "u" ? cy - R : d === "d" ? cy + R : cy;
+        el.style.left = x + "px"; el.style.top = y + "px"; el.style.setProperty("--nx", (d === "l" ? -8 : d === "r" ? 8 : 0) + "px"); el.style.setProperty("--ny", (d === "u" ? -8 : d === "d" ? 8 : 0) + "px"); }
+      // the guide frame in screen px (for guideInVideo)
+      return { fx: cx - r + (D - fw) / 2, fy: cy - r + (D - fh) / 2, fw, fh, W, H, cx, cy, D, camX: cx - r, camY: cy - r };
+    }
+    let L = layout(); window.addEventListener("resize", () => { if (alive) L = layout(); });
+    function guideInVideo() {   // the guide in camera-picture pixels (the video fills the circle's square box, cropped)
+      const vw = video.videoWidth, vh = video.videoHeight, sc = Math.max(L.D / vw, L.D / vh), ox = (L.D - vw * sc) / 2, oy = (L.D - vh * sc) / 2;
+      return { x: (L.fx - L.camX - ox) / sc, y: (L.fy - L.camY - oy) / sc, w: L.fw / sc, h: L.fh / sc };
+    }
+    function paint() {
+      const s = STEPS[step] || STEPS[STEPS.length - 1];
+      for (const p of ring.querySelectorAll("line")) p.classList.toggle("on", !!got[p.dataset.k]);
+      say.innerHTML = s.say + (s.sub ? `<small>${s.sub}</small>` : "");
+      dots.innerHTML = STEPS.map((_, i) => `<i class="${i < step ? "on" : ""}"></i>`).join("");
+      const show = { l: 0, r: 0, u: 0, d: 0 };
+      if (s.ax === "lr") { if (s.k === "s1") show.l = show.r = 1; else show[got.l ? "r" : "l"] = 1; }
+      if (s.ax === "ud") { if (s.k === "v1") show.u = show.d = 1; else show[got.u ? "d" : "u"] = 1; }
+      for (const el of root.querySelectorAll(".arw")) el.classList.toggle("show", !!show[el.dataset.d]);
+    }
+    const grab = () => { const c = document.createElement("canvas"); c.width = video.videoWidth; c.height = video.videoHeight; c.getContext("2d").drawImage(video, 0, 0); return c; };
+    function sharpOf(c, q) {   // how crisp the label area is
+      const G = grayOf(c, 500), k = G.k, x0 = Math.max(1, Math.round(Math.min(q[0][0], q[3][0]) / k)), x1 = Math.min(G.w - 2, Math.round(Math.max(q[1][0], q[2][0]) / k)), y0 = Math.max(1, Math.round(q[0][1] / k)), y1 = Math.min(G.h - 2, Math.round((q[0][1] + (q[3][1] - q[0][1]) * 0.25) / k));
+      let s = 0, n = 0; for (let y = y0; y < y1; y++) for (let x = x0; x < x1; x++) { const i = y * G.w + x; s += Math.abs(4 * G.g[i] - G.g[i - 1] - G.g[i + 1] - G.g[i - G.w] - G.g[i + G.w]); n++; }
+      return n ? s / n : 0;
+    }
+    const TH = { lr: 0.035, ud: 0.05 }, segOf = (ax, sign) => (ax === "lr" ? (sign < 0 ? "l" : "r") : sign < 0 ? "u" : "d");
+    let firstSign = {}, seen = 0;
+    function tick() {
+      if (!alive || step >= STEPS.length) return;
+      if (video.readyState < 2 || !video.videoWidth) { timer = setTimeout(tick, 120); return; }
+      const now = performance.now(), c = grab(), gv = guideInVideo(); let q = findQuad(c, gv);
+      shade.classList.toggle("ok", !!q); if (q) seen = now;
+      // the slab's edges can't be told from the background (dark slab on a dark table): after a few seconds, trust that it's lined up
+      // with the frame, take each angle on a timer, and let the point-following line the frames up
+      if (!q && now - seen > 3500 && now - stepT > 3500) {
+        const g = [[gv.x, gv.y], [gv.x + gv.w, gv.y], [gv.x + gv.w, gv.y + gv.h], [gv.x, gv.y + gv.h]], s = STEPS[step];
+        frames.push({ src: c, q: g, guess: true }); if (s.k === "c") got.c = true; else { const sg = s.k.endsWith("2") ? -1 : 1; got[segOf(s.ax, sg)] = true; }
+        next(); timer = setTimeout(tick, 110); return;
+      }
+      if (q) {
+        const t = tiltOf(q), sh = sharpOf(c, q), s = STEPS[step];
+        if (s.k === "c") {
+          const flat = Math.abs(t.lr) < 0.03 && Math.abs(t.ud) < 0.04;
+          if (flat && sh > 6) okRun++; else okRun = 0;
+          if (!best.c || (flat && sh > best.c.sh)) best.c = { src: c, q, sh };
+          if (okRun >= 3 || (now - stepT > 6000 && best.c)) { frames.push(best.c); got.c = true; next(); }
+        } else {
+          const v = t[s.ax], second = s.k.endsWith("2"), sign = second ? -(firstSign[s.ax] || 1) : 0;
+          const amount = second ? (v * sign) / TH[s.ax] : Math.abs(v) / TH[s.ax], score = amount * Math.min(1, sh / 8);
+          if (amount > 0.3 && (!best[s.k] || score > best[s.k].score)) best[s.k] = { src: c, q, sh, score, sign: Math.sign(v) };
+          const done = (amount >= 1 && sh > 5) || (now - stepT > 4500 && best[s.k]);
+          if (done) { const b = best[s.k]; frames.push(b); if (!second) firstSign[s.ax] = b.sign; got[segOf(s.ax, b.sign)] = true; next(); }
+          else if (now - stepT > 9000) next();   // couldn't see that angle: carry on with the rest
+        }
+      }
+      timer = setTimeout(tick, 110);
+    }
+    function next() {
+      step++; stepT = performance.now(); okRun = 0;
+      if (step >= STEPS.length) { finish(); return; }
+      paint(); if (navigator.vibrate) try { navigator.vibrate(15); } catch (e) {}
+    }
+    async function finish() {
+      clearTimeout(timer); const b = document.createElement("div"); b.className = "busy"; b.textContent = "Making your scan…"; root.appendChild(b);
+      await new Promise((r) => setTimeout(r, 30));
+      let cv = null; try { cv = scanFromFrames(frames.filter(Boolean), 1100); } catch (e) { cv = null; }
+      b.remove();
+      if (!cv) { say.innerHTML = "That didn't work<small>Try again with more light</small>"; restart(); return; }
+      const blob = await new Promise((r) => cv.toBlob(r, "image/jpeg", 0.93)); out[side] = blob; showResult(blob);
+    }
+    function showResult(blob) {
+      const url = URL.createObjectURL(blob), r = document.createElement("div"); r.className = "res";
+      const both = side === "back" || !opts.allowBack ? "" : `<button class="g" type="button" data-a="back">Scan the back</button>`;
+      r.innerHTML = `<h3>Your ${side} scan</h3><p>Flattened square and the glare taken out, with the slab's own colours. It's ready for AR, and you can save it to use anywhere.</p><img alt="Your slab scan" src="${url}">
+        <div class="row"><button class="g" type="button" data-a="again">Redo</button><button class="g" type="button" data-a="save">Save to Photos</button>${both}<button class="p" type="button" data-a="use">${opts.useLabel || "Done"}</button></div>`;
+      root.appendChild(r); stop();
+      r.onclick = async (e) => {
+        const a = e.target.dataset && e.target.dataset.a; if (!a) return;
+        if (a === "save") { if (opts.save) opts.save(blob, side); else { const l = document.createElement("a"); l.href = url; l.download = "slab-" + side + "-scan.jpg"; document.body.appendChild(l); l.click(); l.remove(); } return; }
+        if (a === "again") { out[side] = null; r.remove(); restart(); return; }
+        if (a === "back") { r.remove(); side = "back"; restart(); return; }
+        if (a === "use") close(out);
+      };
+    }
+    async function restart() {
+      alive = true; frames = []; got = {}; best = {}; firstSign = {}; step = 0; okRun = 0; ttl.textContent = side === "back" ? "Scan the back" : "Scan the front";
+      paint(); await startCam(); stepT = startT = seen = performance.now(); tick();
+    }
+    async function startCam() {
+      try {
+        stream = await navigator.mediaDevices.getUserMedia({ audio: false, video: { facingMode: { ideal: "environment" }, width: { ideal: 1920 }, height: { ideal: 1080 } } });
+        video.srcObject = stream; await video.play().catch(() => {});
+      } catch (e) { say.innerHTML = "The camera isn't available<small>Allow camera access for Code Vault and try again</small>"; }
+    }
+    if (opts.__noCamera) { root.__test = { finish: () => finish(), frames, showResult, setFrames: (f) => { frames = f; } }; resolve.__root = root; opts.__noCamera(root); return; }
+    restart();
+  });
+}
