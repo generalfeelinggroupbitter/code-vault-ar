@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 337993 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 338057 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -58745,9 +58745,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2025-02-17 at $700
 
 ## 2009 Pokémon Advent of Arceus Japanese Holo Arceus #58
-`arceus-japanese-advent-of-holo-58` · checked 2026-12-16 · -
+`arceus-japanese-advent-of-holo-58` · checked 2026-12-17 · https://alt.xyz/itm/5fcf8407-4210-4fe3-9cc8-c47b40112463/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-13 at $678
+- **PSA 10**: 5 sales, newest 2026-12-13 at $678
+- **PSA 9**: 4 sales, newest 2026-09-11 at $185
+- **PSA 7**: 1 sale, newest 2024-11-01 at $9
+- **CGC Authentic**: 1 sale, newest 2026-11-01 at $21
 
 ## 2009 Pokémon Advent of Arceus Japanese Holo Arceus #60
 `arceus-japanese-advent-of-holo-60` · checked 2026-12-16 · -
@@ -60445,10 +60448,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1**: 1 sale, newest 2026-10-15 at $200
 
 ## 2009 Pokémon Legend Promo Japanese Heartgold and Soulsilver Release Campaign Holo Totodile #007LP
-`totodile-japanese-legend-promo-holo-7` · checked 2026-12-16 · -
+`totodile-japanese-legend-promo-holo-7` · checked 2026-12-17 · https://alt.xyz/itm/4a4cea7e-a741-4275-b052-7eee0a0adddc/sold
 
-- **PSA 10**: 15 sales, newest 2026-11-29 at $589
-- **PSA 9**: 4 sales, newest 2026-12-01 at $200
+- **PSA 10**: 16 sales, newest 2026-11-29 at $589
+- **PSA 9**: 15 sales, newest 2026-12-14 at $154
+- **PSA 8**: 5 sales, newest 2026-08-02 at $127
+- **PSA 7**: 3 sales, newest 2026-09-21 at $75
+- **PSA 6**: 3 sales, newest 2026-09-20 at $69
+- **PSA 1**: 2 sales, newest 2026-11-21 at $100
+- **CGC 10**: 9 sales, newest 2026-09-21 at $179
+- **CGC 9**: 5 sales, newest 2026-02-10 at $50
+- **CGC 8.5**: 2 sales, newest 2025-12-03 at $20
+- **CGC 8**: 7 sales, newest 2026-03-08 at $26
+- **BGS 9.5**: 1 sale, newest 2024-10-10 at $93
+- **CGC 5**: 1 sale, newest 2024-04-28 at $12
+- **CGC Pristine 10**: 5 sales, newest 2026-10-11 at $510
 
 ## 2009 Pokémon Legend Promo Japanese Random Basic Pack Holo Gyarados #004LP
 `gyarados-japanese-legend-promo-holo-4` · checked 2026-12-17 · https://alt.xyz/itm/39736742-7679-4173-9e14-a5a7e9995062/sold

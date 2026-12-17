@@ -7757,3 +7757,5 @@ garchomp-c-lv-x-japanese-half-deck-1st-edition-holo-7 | ONEREAD-DONE | 2026-12-1
 ponyta-japanese-platinum-promo-34 | ONEREAD-DONE | 2026-12-17 | replaced 3 sales (last 12 months + Alt's span per grade) with 28 from Alt; pop 13 grades
 ampharos-japanese-collection-1st-edition-holo-34 | ONEREAD-DONE | 2026-12-17 | replaced 19 sales (last 12 months + Alt's span per grade) with 70 from Alt; pop 26 grades
 totodile-japanese-promo-36 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 23 from Alt; pop 3 grades
+totodile-japanese-legend-promo-holo-7 | ONEREAD-DONE | 2026-12-17 | replaced 19 sales (last 12 months + Alt's span per grade) with 74 from Alt; pop 24 grades
+arceus-japanese-advent-of-holo-58 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 11 from Alt; pop 5 grades
