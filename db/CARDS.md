@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 345216 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 345312 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -58736,9 +58736,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 3 sales, newest 2026-11-15 at $1,050
 
 ## 2009 Pokémon Advent of Arceus Japanese 1st Edition Holo Froslass #28
-`froslass-japanese-advent-of-arceus-1st-edition-holo-28` · checked 2026-12-16 · -
+`froslass-japanese-advent-of-arceus-1st-edition-holo-28` · checked 2026-12-17 · https://alt.xyz/itm/1622693a-5f14-441c-87b0-f9942ede8f47/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-03 at $200
+- **PSA 10**: 16 sales, newest 2026-12-03 at $200
+- **PSA 9**: 13 sales, newest 2026-10-25 at $60
+- **PSA 8**: 2 sales, newest 2026-03-15 at $12
+- **CGC 10**: 1 sale, newest 2026-02-05 at $35
+- **CGC 9.5**: 3 sales, newest 2026-09-27 at $19
+- **CGC 9**: 4 sales, newest 2026-10-18 at $16
+- **CGC 8.5**: 1 sale, newest 2025-12-30 at $10
+- **CGC 7**: 1 sale, newest 2026-02-15 at $10
+- **CGC 4**: 1 sale, newest 2026-08-02 at $7
+- **CGC 7.5**: 1 sale, newest 2026-03-28 at $13
+- **CGC Authentic**: 1 sale, newest 2026-03-29 at $6
+- **CGC Pristine 10**: 5 sales, newest 2026-11-25 at $109
 
 ## 2009 Pokémon Advent of Arceus Japanese 1st Edition Holo Kabutops #50
 `kabutops-japanese-advent-of-arceus-1st-edition-holo-50` · checked 2026-12-17 · https://alt.xyz/itm/bd37f4d7-9421-48fe-9c97-5379a0d208a4/sold
@@ -59076,10 +59087,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 4 sales, newest 2026-11-01 at $29
 
 ## 2009 Pokémon Beat of the Frontier 1st Edition Japanese Articuno #99
-`articuno-japanese-beat-of-frontier-1st-edition-99` · checked 2026-12-16 · -
+`articuno-japanese-beat-of-frontier-1st-edition-99` · checked 2026-12-17 · https://alt.xyz/itm/241dc197-c627-4101-b067-357139e27313/sold
 
-- **CGC 9**: 1 sale, newest 2026-11-22 at $252
-- **CGC 8**: 1 sale, newest 2026-09-24 at $250
+- **PSA 10**: 1 sale, newest 2023-02-18 at $1,000
+- **PSA 9**: 5 sales, newest 2025-08-31 at $191
+- **PSA 8**: 11 sales, newest 2026-12-06 at $108
+- **PSA 7**: 8 sales, newest 2026-08-06 at $89
+- **PSA 6**: 11 sales, newest 2026-12-09 at $56
+- **PSA 5**: 3 sales, newest 2026-05-17 at $62
+- **PSA 4**: 1 sale, newest 2026-08-28 at $100
+- **PSA 1**: 2 sales, newest 2026-08-31 at $100
+- **CGC 9**: 2 sales, newest 2026-11-22 at $252
+- **CGC 8**: 3 sales, newest 2026-09-24 at $250
+- **CGC 3.5**: 1 sale, newest 2025-04-29 at $25
+- **CGC 4**: 1 sale, newest 2025-07-28 at $24
+- **CGC 7.5**: 2 sales, newest 2026-06-18 at $100
 
 ## 2009 Pokémon Beat of the Frontier 1st Edition Japanese Dragonite Fb #73
 `dragonite-fb-japanese-beat-of-frontier-1st-edition-73` · checked 2026-12-17 · https://alt.xyz/itm/0bffb854-ca68-4497-bbc0-fab2d3e2f93f/sold
