@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 335566 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 335691 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -60221,12 +60221,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1**: 1 sale, newest 2026-04-14 at $3,500
 
 ## 2009 Pokémon Legend Promo Japanese Daisuki Club Gold Rank Holo Pikachu #019LP
-`pikachu-japanese-legend-promo-holo-19` · checked 2026-12-16 · -
+`pikachu-japanese-legend-promo-holo-19` · checked 2026-12-17 · https://alt.xyz/itm/afc26abc-7af8-4692-9355-9a3f06bb391a/sold
 
-- **PSA 10**: 10 sales, newest 2026-12-15 at $2,225
-- **PSA 9**: 5 sales, newest 2026-12-08 at $560
-- **PSA 7**: 1 sale, newest 2026-11-03 at $503
-- **PSA 6**: 2 sales, newest 2026-11-22 at $270
+- **PSA 10**: 16 sales, newest 2026-12-15 at $2,225
+- **PSA 9**: 15 sales, newest 2026-12-08 at $560
+- **PSA 8**: 7 sales, newest 2026-06-09 at $730
+- **PSA 7**: 4 sales, newest 2026-11-03 at $503
+- **PSA 6**: 5 sales, newest 2026-11-22 at $270
+- **PSA 5**: 3 sales, newest 2026-08-30 at $171
+- **CGC 10**: 1 sale, newest 2026-09-02 at $760
+- **CGC 8.5**: 1 sale, newest 2024-10-03 at $104
+- **BGS 9.5**: 1 sale, newest 2025-03-02 at $228
+- **BGS Black Label 10**: 1 sale, newest 2024-09-12 at $5,236
+- **CGC Pristine 10**: 2 sales, newest 2026-10-29 at $1,740
 
 ## 2009 Pokémon Legend Promo Japanese Heartgold and Soulsilver Release Campaign Holo Chikorita #005LP
 `chikorita-japanese-legend-promo-holo-5` · checked 2026-12-16 · -
@@ -62728,13 +62735,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 2 sales, newest 2023-09-21 at $491
 
 ## 2009 Pokémon Platinum Supreme Victors Holo Yanma #SH9
-`yanma-platinum-supreme-victors-holo-sh9` · checked 2026-12-16 · -
+`yanma-platinum-supreme-victors-holo-sh9` · checked 2026-12-17 · https://alt.xyz/itm/ee9ee90b-aa06-4ad1-8016-27ec933b9084/sold
 
-- **PSA 9**: 7 sales, newest 2026-11-30 at $2,000
-- **PSA 8**: 5 sales, newest 2026-12-06 at $277
-- **PSA 7**: 1 sale, newest 2026-10-01 at $300
-- **CGC 9**: 2 sales, newest 2026-12-14 at $550
-- **CGC 8**: 2 sales, newest 2026-11-15 at $228
+- **PSA 10**: 10 sales, newest 2026-04-14 at $12,000
+- **PSA 9**: 16 sales, newest 2026-11-30 at $2,000
+- **PSA 8**: 15 sales, newest 2026-12-06 at $277
+- **PSA 7**: 16 sales, newest 2026-10-01 at $300
+- **PSA 6**: 15 sales, newest 2026-10-22 at $139
+- **PSA 5**: 5 sales, newest 2026-12-12 at $125
+- **PSA 3**: 1 sale, newest 2025-10-30 at $30
+- **PSA 1**: 1 sale, newest 2026-09-13 at $104
+- **CGC 9.5**: 1 sale, newest 2025-07-08 at $150
+- **CGC 9**: 9 sales, newest 2026-12-14 at $550
+- **CGC 8.5**: 4 sales, newest 2026-05-22 at $165
+- **CGC 8**: 3 sales, newest 2026-11-15 at $228
+- **CGC 7**: 2 sales, newest 2026-03-02 at $60
+- **BGS 9**: 2 sales, newest 2024-12-01 at $53
+- **BGS 8.5**: 1 sale, newest 2026-01-18 at $64
+- **CGC 4.5**: 1 sale, newest 2025-03-30 at $22
+- **CGC 7.5**: 2 sales, newest 2025-01-18 at $48
 
 ## 2009 Pokémon Platinum Supreme Victors Holo Yanmega #14
 `yanmega-platinum-supreme-victors-holo-14` · checked 2026-12-16 · -

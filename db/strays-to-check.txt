@@ -1010,3 +1010,5 @@ lotad-platinum-reverse-holo-sh4 | PSA 9 | $119 | 2026-03-31 | Alt-reported eBay 
 lotad-platinum-reverse-holo-sh4 | PSA 7 | $13 | 2025-04-06 | Alt-reported eBay (auction) | grade median $65 | OPEN
 lotad-platinum-reverse-holo-sh4 | PSA 9 | $120 | 2024-11-20 | Alt-reported eBay (auction) | grade median $673 | OPEN
 lotad-platinum-reverse-holo-sh4 | CGC 9 | $30 | 2024-09-11 | Alt-reported eBay (auction) | grade median $158 | OPEN
+yanma-platinum-supreme-victors-holo-sh9 | CGC 8 | $27 | 2025-06-25 | Alt-reported eBay (auction) | grade median $228 | OPEN
+pikachu-japanese-legend-promo-holo-19 | PSA 5 | $21 | 2022-11-27 | Alt-reported eBay (auction) | grade median $171 | OPEN
