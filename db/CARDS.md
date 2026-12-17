@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 335367 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 335439 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -58622,12 +58622,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-23 at $201
 
 ## 2009 Pokémon Advent of Arceus Japanese 1st Edition Holo Ponyta #19
-`ponyta-japanese-advent-of-arceus-1st-edition-holo-19` · checked 2026-12-16 · -
+`ponyta-japanese-advent-of-arceus-1st-edition-holo-19` · checked 2026-12-17 · https://alt.xyz/itm/e87e6056-fe4f-4f27-b675-2b8486e03b9c/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-15 at $2,010
-- **PSA 9**: 8 sales, newest 2026-12-07 at $535
+- **PSA 10**: 15 sales, newest 2026-11-15 at $2,010
+- **PSA 9**: 16 sales, newest 2026-12-07 at $535
+- **PSA 8**: 16 sales, newest 2026-07-01 at $240
+- **PSA 7**: 6 sales, newest 2025-06-16 at $50
+- **PSA 6**: 1 sale, newest 2023-11-12 at $22
+- **PSA 3**: 1 sale, newest 2026-10-05 at $125
+- **PSA 1**: 1 sale, newest 2026-04-25 at $60
 - **CGC 10**: 1 sale, newest 2026-11-27 at $541
-- **CGC 9**: 2 sales, newest 2026-10-07 at $275
+- **CGC 9**: 3 sales, newest 2026-10-07 at $300
+- **CGC 8.5**: 1 sale, newest 2026-01-20 at $42
+- **CGC 8**: 1 sale, newest 2025-10-09 at $42
+- **CGC Pristine 10**: 3 sales, newest 2026-12-10 at $3,840
 
 ## 2009 Pokémon Advent of Arceus Japanese 1st Edition Holo Salamence #71
 `salamence-japanese-advent-of-arceus-1st-edition-holo-71` · checked 2026-12-16 · -
@@ -59450,14 +59458,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-11-05 at $504
 
 ## 2009 Pokémon Diamond and Pearl Black Star Promo World 09 Quarter Finalist Tropical Wind #DP48
-`tropical-wind-star-promo-dp48` · checked 2026-12-16 · -
+`tropical-wind-star-promo-dp48` · checked 2026-12-17 · https://alt.xyz/itm/81e25ffe-aae9-4c11-913a-e30ca2f4a69a/sold
 
-- **PSA 9**: 1 sale, newest 2026-11-05 at $510
-- **PSA 8**: 1 sale, newest 2026-11-01 at $1,560
+- **PSA 9**: 5 sales, newest 2026-11-05 at $510
+- **PSA 8**: 4 sales, newest 2026-04-13 at $550
 - **PSA 7**: 1 sale, newest 2026-09-29 at $670
-- **CGC 9**: 4 sales, newest 2026-11-12 at $650
-- **CGC 8.5**: 9 sales, newest 2026-12-11 at $394
-- **CGC 8**: 6 sales, newest 2026-11-30 at $2,780
+- **CGC 10**: 1 sale, newest 2026-08-29 at $900
+- **CGC 9.5**: 2 sales, newest 2026-08-20 at $600
+- **CGC 9**: 10 sales, newest 2026-11-12 at $650
+- **CGC 8.5**: 16 sales, newest 2026-12-11 at $405
+- **CGC 8**: 5 sales, newest 2025-12-14 at $264
 
 ## 2009 Pokémon Diamond and Pearl Black Star Promo World Championship Staff Tropical Wind #DP48
 `tropical-wind-star-promo-staff-dp48` · checked 2026-12-16 · -

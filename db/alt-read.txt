@@ -7651,3 +7651,5 @@ pikachu-japanese-collection-1st-edition-reverse-holo-32 | MACHINE-FAIL | 2026-12
 arceus-lv-x-japanese-advent-of-holo-77 | MACHINE-FAIL | 2026-12-17 | no exact match in Alt search; Alt showed: nothing
 absol-g-lv-x-japanese-beat-of-frontier-1st-edition-holo-65 | ONEREAD-DONE | 2026-12-17 | replaced 17 sales (last 12 months + Alt's span per grade) with 82 from Alt; pop 26 grades
 blaziken-fb-lv-x-japanese-beat-of-frontier-1st-edition-holo-20 | ONEREAD-DONE | 2026-12-17 | replaced 10 sales (last 12 months + Alt's span per grade) with 66 from Alt; pop 26 grades
+ponyta-japanese-advent-of-arceus-1st-edition-holo-19 | ONEREAD-DONE | 2026-12-17 | replaced 15 sales (last 12 months + Alt's span per grade) with 65 from Alt; pop 27 grades
+tropical-wind-star-promo-dp48 | ONEREAD-DONE | 2026-12-17 | replaced 22 sales (last 12 months + Alt's span per grade) with 44 from Alt; pop 11 grades
