@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 343244 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 343302 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -63394,9 +63394,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2025-06-19 at $95
 
 ## 2009 Pokémon Platinum Rising Rivals Reverse Holo Munchlax #70
-`munchlax-platinum-rising-rivals-reverse-holo-70` · checked 2026-12-16 · -
+`munchlax-platinum-rising-rivals-reverse-holo-70` · checked 2026-12-17 · https://alt.xyz/itm/cb7d4cf8-a989-4823-8f8c-b3b83558de26/sold
 
-- **CGC 9**: 3 sales, newest 2026-12-07 at $420
+- **CGC 10**: 1 sale, newest 2025-09-27 at $250
+- **CGC 9**: 4 sales, newest 2026-12-07 at $420
+- **CGC 8.5**: 2 sales, newest 2026-10-29 at $199
+- **CGC 8**: 1 sale, newest 2026-05-19 at $90
+- **BGS 9**: 1 sale, newest 2023-06-08 at $17
 
 ## 2009 Pokémon Platinum Rising Rivals Reverse Holo Snorlax #81
 `snorlax-platinum-rising-rivals-reverse-holo-81` · checked 2026-12-17 · https://alt.xyz/itm/f984c87c-1395-4ac2-a7c5-3262062efe02/sold
@@ -63762,10 +63766,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 2 sales, newest 2026-03-14 at $103
 
 ## 2009 Pokémon Platinum Supreme Victors Holo Regigigas #9
-`regigigas-platinum-supreme-victors-holo-9` · checked 2026-12-16 · -
+`regigigas-platinum-supreme-victors-holo-9` · checked 2026-12-17 · https://alt.xyz/itm/ce6a6ec1-6e7c-4587-83db-adff343f1c28/sold
 
-- **PSA 9**: 2 sales, newest 2026-10-18 at $424
-- **PSA 8**: 1 sale, newest 2026-10-14 at $300
+- **PSA 10**: 12 sales, newest 2026-08-09 at $9,000
+- **PSA 9**: 16 sales, newest 2026-10-18 at $424
+- **PSA 8**: 15 sales, newest 2026-10-14 at $300
+- **PSA 7**: 3 sales, newest 2026-03-22 at $15
+- **PSA 6**: 4 sales, newest 2026-10-01 at $36
+- **PSA 5**: 4 sales, newest 2026-08-02 at $14
+- **BGS 9.5**: 1 sale, newest 2023-09-24 at $43
 
 ## 2009 Pokémon Platinum Supreme Victors Holo Reverse Foil Arcanine G #15
 `arcanine-g-platinum-supreme-victors-reverse-holo-15` · checked 2026-12-17 · https://alt.xyz/itm/f7ae2931-3576-4a28-acbf-e8093104c6f6/sold
