@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 335131 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 335184 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -59095,10 +59095,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 4 sales, newest 2026-08-10 at $5,500
 
 ## 2009 Pokémon Charizard Half-Deck Japanese Holo Charizard G #1
-`charizard-g-japanese-half-deck-holo-1` · checked 2026-12-16 · -
+`charizard-g-japanese-half-deck-holo-1` · checked 2026-12-17 · https://alt.xyz/itm/a9d2b40f-40be-4b5e-8c29-301ded7272f3/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-11 at $1,550
-- **PSA 9**: 2 sales, newest 2026-11-30 at $314
+- **PSA 10**: 16 sales, newest 2026-12-11 at $1,550
+- **PSA 9**: 16 sales, newest 2026-11-30 at $314
+- **PSA 8**: 10 sales, newest 2026-08-13 at $167
+- **PSA 7**: 9 sales, newest 2026-08-17 at $71
+- **PSA 6**: 4 sales, newest 2026-05-22 at $35
+- **PSA 3**: 1 sale, newest 2026-09-06 at $31
+- **PSA 2**: 1 sale, newest 2026-10-30 at $43
+- **BGS 10**: 2 sales, newest 2023-06-08 at $275
 
 ## 2009 Pokémon Deck Grass and Fire Japanese Holo 1st Edition Arceus #005
 `arceus-japanese-deck-grass-fire-1st-edition-holo-5` · checked 2026-12-16 · -
