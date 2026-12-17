@@ -7608,3 +7608,5 @@ arceus-platinum-holo-ar3 | ONEREAD-DONE | 2026-12-17 | replaced 21 sales (last 1
 hitmonchan-platinum-holo-129 | ONEREAD-DONE | 2026-12-17 | replaced 3 sales (last 12 months + Alt's span per grade) with 85 from Alt; pop 29 grades
 pikachu-m-lv-x-japanese-advent-of-arceus-promo-holo-43 | ONEREAD-DONE | 2026-12-17 | replaced 61 sales (last 12 months + Alt's span per grade) with 148 from Alt; pop 44 grades
 milotic-supreme-victors-reverse-holo-sh7 | ONEREAD-DONE | 2026-12-17 | replaced 45 sales (last 12 months + Alt's span per grade) with 146 from Alt; pop 34 grades
+blaziken-fb-platinum-supreme-victors-reverse-holo-2 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 45 from Alt; pop 19 grades
+dragonite-fb-supreme-victors-reverse-holo-56 | ONEREAD-DONE | 2026-12-17 | replaced 25 sales (last 12 months + Alt's span per grade) with 78 from Alt; pop 26 grades

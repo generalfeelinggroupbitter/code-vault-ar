@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 333382 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 333478 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -62569,10 +62569,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 1 sale, newest 2026-10-21 at $250
 
 ## 2009 Pokémon Platinum Supreme Victors Reverse Holo Blaziken Fb #2
-`blaziken-fb-platinum-supreme-victors-reverse-holo-2` · checked 2026-12-16 · -
+`blaziken-fb-platinum-supreme-victors-reverse-holo-2` · checked 2026-12-17 · https://alt.xyz/itm/e689851a-cc49-4811-b272-c135b91b3988/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-13 at $6,000
-- **CGC 10**: 1 sale, newest 2026-10-11 at $900
+- **PSA 10**: 2 sales, newest 2026-12-13 at $6,000
+- **PSA 9**: 8 sales, newest 2026-09-10 at $300
+- **PSA 8**: 10 sales, newest 2026-12-08 at $120
+- **PSA 7**: 8 sales, newest 2026-08-29 at $35
+- **PSA 6**: 3 sales, newest 2026-06-23 at $14
+- **PSA 5**: 1 sale, newest 2026-09-10 at $40
+- **CGC 10**: 2 sales, newest 2026-10-11 at $900
+- **CGC 9.5**: 1 sale, newest 2024-12-22 at $23
+- **CGC 9**: 5 sales, newest 2026-10-07 at $150
+- **CGC 8.5**: 3 sales, newest 2026-09-06 at $27
+- **CGC 8**: 2 sales, newest 2025-10-05 at $12
 
 ## 2009 Pokémon Platinum Supreme Victors Reverse Holo Bulbasaur #93
 `bulbasaur-platinum-supreme-victors-reverse-holo-93` · checked 2026-12-16 · -
@@ -63075,12 +63084,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2026-11-08 at $225
 
 ## 2009 Pokémon Supreme Victors Reverse Holo Dragonite Fb #56
-`dragonite-fb-supreme-victors-reverse-holo-56` · checked 2026-12-16 · -
+`dragonite-fb-supreme-victors-reverse-holo-56` · checked 2026-12-17 · https://alt.xyz/itm/9ab3bc19-9602-486c-aa91-5470563cb29f/sold
 
-- **PSA 10**: 10 sales, newest 2026-12-13 at $2,000
-- **PSA 9**: 12 sales, newest 2026-12-11 at $300
-- **PSA 8**: 1 sale, newest 2026-11-12 at $400
-- **CGC 10**: 2 sales, newest 2026-11-26 at $288
+- **PSA 10**: 15 sales, newest 2026-12-13 at $2,000
+- **PSA 9**: 13 sales, newest 2026-12-11 at $300
+- **PSA 8**: 13 sales, newest 2026-12-06 at $77
+- **PSA 7**: 16 sales, newest 2026-12-01 at $51
+- **PSA 6**: 3 sales, newest 2026-09-30 at $56
+- **PSA 5**: 1 sale, newest 2026-04-21 at $40
+- **PSA 4**: 1 sale, newest 2021-09-27 at $30
+- **PSA 3**: 1 sale, newest 2021-08-22 at $30
+- **CGC 10**: 4 sales, newest 2026-11-26 at $288
+- **CGC 9**: 7 sales, newest 2026-11-30 at $99
+- **CGC 8.5**: 2 sales, newest 2026-08-29 at $105
+- **CGC 5.5**: 1 sale, newest 2026-11-11 at $42
+- **CGC 7.5**: 1 sale, newest 2026-11-02 at $76
 
 ## 2009 Pokémon TCG Diamond & Pearl Legends Awakened Promos Mewtwo Lv X #144
 `mewtwo-lv-x-legends-awakened-promo-144` · checked 2026-12-17 · https://alt.xyz/itm/267a616f-604f-434f-8394-452e2f849b44/sold
