@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 344450 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 344516 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -58529,9 +58529,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 6 sales, newest 2026-12-09 at $219
 
 ## 2009 Movie Commemoration Random Pack Japanese Palkia M #8
-`palkia-m-japanese-movie-commemoration-random-pack-8` · checked 2026-12-16 · -
+`palkia-m-japanese-movie-commemoration-random-pack-8` · checked 2026-12-17 · https://alt.xyz/itm/ddb7b3f8-e566-4691-9f2a-05ca07885c4c/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-13 at $276
+- **PSA 10**: 16 sales, newest 2026-12-06 at $228
+- **PSA 9**: 16 sales, newest 2026-12-10 at $54
+- **PSA 8**: 3 sales, newest 2026-12-03 at $29
+- **CGC 10**: 7 sales, newest 2026-11-15 at $126
+- **CGC 9.5**: 4 sales, newest 2026-07-19 at $25
+- **CGC 9**: 2 sales, newest 2026-11-25 at $30
+- **CGC 8.5**: 1 sale, newest 2026-03-15 at $7
+- **CGC 8**: 2 sales, newest 2026-11-15 at $23
+- **CGC Authentic**: 4 sales, newest 2026-09-05 at $9
 
 ## 2009 Movie Commemoration Random Pack Japanese Totodile M #6
 `totodile-m-japanese-movie-commemoration-random-pack-6` · checked 2026-12-16 · -
@@ -61196,9 +61204,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-04-12 at $24
 
 ## 2009 Pokémon Legend Raichu Battle Starter Deck Japanese Plusle #003
-`plusle-japanese-legend-raichu-battle-starter-deck-3` · checked 2026-12-16 · -
+`plusle-japanese-legend-raichu-battle-starter-deck-3` · checked 2026-12-17 · https://alt.xyz/itm/da5cf7c2-b4df-49b4-ac51-fb81163503d3/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-12 at $202
+- **PSA 10**: 10 sales, newest 2026-12-12 at $202
+- **PSA 9**: 6 sales, newest 2026-08-13 at $50
+- **PSA 7**: 2 sales, newest 2026-10-05 at $70
+- **CGC 10**: 2 sales, newest 2026-07-16 at $16
+- **CGC 9**: 1 sale, newest 2025-10-19 at $11
 
 ## 2009 Pokémon Legend Soulsilver Collection Japanese 1st Edition Holo Gyarados #023
 `gyarados-japanese-legend-collection-1st-edition-holo-23` · checked 2026-12-17 · https://alt.xyz/itm/ef29e4ee-7580-4393-914a-99ccdd52fd60/sold

@@ -7939,3 +7939,5 @@ milotic-platinum-supreme-victors-promo-prerelease-70147 | ONEREAD-DONE | 2026-12
 arceus-japanese-advent-of-holo-60 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 21 from Alt; pop 9 grades
 wobbuffet-japanese-collection-1st-edition-41 | ONEREAD-DONE | 2026-12-17 | replaced 8 sales (last 12 months + Alt's span per grade) with 73 from Alt; pop 23 grades
 staraptor-fb-japanese-beat-of-frontier-1st-edition-80 | ONEREAD-DONE | 2026-12-17 | replaced 3 sales (last 12 months + Alt's span per grade) with 47 from Alt; pop 21 grades
+palkia-m-japanese-movie-commemoration-random-pack-8 | ONEREAD-DONE | 2026-12-17 | replaced 6 sales (last 12 months + Alt's span per grade) with 55 from Alt; pop 19 grades
+plusle-japanese-legend-raichu-battle-starter-deck-3 | ONEREAD-DONE | 2026-12-17 | replaced 4 sales (last 12 months + Alt's span per grade) with 21 from Alt; pop 10 grades
