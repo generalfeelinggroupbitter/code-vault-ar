@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 339914 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 339973 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -60222,10 +60222,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-12-13 at $750
 
 ## 2009 Pokémon Japanese Promo Challenge Road Meganium #1
-`meganium-japanese-promo-1` · checked 2026-12-16 · -
+`meganium-japanese-promo-1` · checked 2026-12-17 · https://alt.xyz/itm/9aad6db7-9303-4033-bf71-160a73d3a4ac/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-01 at $961
-- **PSA 9**: 2 sales, newest 2026-10-28 at $340
+- **PSA 10**: 16 sales, newest 2026-12-01 at $961
+- **PSA 9**: 9 sales, newest 2026-10-28 at $345
+- **PSA 8**: 4 sales, newest 2026-04-01 at $176
+- **PSA 7**: 2 sales, newest 2025-10-12 at $15
+- **PSA 6**: 2 sales, newest 2026-09-06 at $37
 
 ## 2009 Pokémon Japanese Promo Domino's Pizza Slowbro #29
 `slowbro-japanese-promo-29` · checked 2026-12-17 · https://alt.xyz/itm/312b6c96-8ee1-464f-a4b8-c51506b2750b/sold
@@ -64087,9 +64090,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 16 sales, newest 2026-12-03 at $270
 
 ## 2009 Pokémon Soulsilver Collection 1st Edition Japanese Alph Lithograph #71
-`alph-lithograph-japanese-collection-1st-edition-71` · checked 2026-12-16 · -
+`alph-lithograph-japanese-collection-1st-edition-71` · checked 2026-12-17 · https://alt.xyz/itm/7958996f-1c94-4c58-a2f5-807ae63bc052/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-27 at $955
+- **PSA 10**: 16 sales, newest 2026-11-27 at $955
+- **PSA 9**: 12 sales, newest 2026-11-08 at $160
+- **PSA 8**: 2 sales, newest 2026-12-06 at $52
+- **PSA 7**: 2 sales, newest 2026-01-13 at $67
+- **PSA 6**: 1 sale, newest 2026-08-12 at $51
+- **CGC 9**: 1 sale, newest 2026-11-28 at $146
 
 ## 2009 Pokémon Soulsilver Collection 1st Edition Japanese Azumarill #25
 `azumarill-japanese-collection-1st-edition-25` · checked 2026-12-16 · -
