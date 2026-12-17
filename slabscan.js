@@ -428,6 +428,7 @@ const CSS = `
 .ssc .top{position:absolute;left:0;right:0;top:0;z-index:6;padding:calc(14px + env(safe-area-inset-top)) 16px 0;display:flex;justify-content:space-between;align-items:center}
 .ssc .top b{font-size:17px;font-weight:800;letter-spacing:.2px}.ssc button{font:700 14px Poppins,system-ui,sans-serif;border:0;border-radius:999px;padding:10px 18px;cursor:pointer}
 .ssc .x{background:rgba(255,255,255,.2);color:#fff}
+.ssc .lt{background:rgba(255,255,255,.2);color:#fff;padding:9px 13px;display:flex;align-items:center}.ssc .lt[hidden]{display:none}.ssc .lt[aria-pressed="true"]{background:#ffd54a;color:#111}
 .ssc .say{position:absolute;left:0;right:0;z-index:2;text-align:center;padding:0 28px;font-size:22px;font-weight:800;line-height:1.25}
 .ssc .say small{display:block;font-size:14px;font-weight:600;opacity:.9;margin-top:6px}
 .ssc .steps{position:absolute;left:0;right:0;z-index:2;display:flex;justify-content:center;gap:8px}
@@ -474,7 +475,7 @@ export function openSlabScanner(opts = {}) {
     const root = document.createElement("div"); root.className = "ssc"; root.setAttribute("role", "dialog"); root.setAttribute("aria-label", "Slab scanner");
     // 17 Dec 2026 18:45 (owner): "a red background, in the middle a circle" where the camera shows, and you point left, right, up and down
     root.innerHTML = `<div class="cam"><video playsinline muted autoplay></video><div class="guide"></div><svg class="qv"><polygon class="q"/></svg></div><svg class="ring"></svg>
-      <div class="top"><b class="ttl">Scan the front</b><button class="x" type="button">Cancel</button></div><div class="say"></div><div class="steps"></div>
+      <div class="top"><b class="ttl">Scan the front</b><span style="display:flex;gap:8px"><button class="lt" type="button" hidden aria-label="Light" aria-pressed="false"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M13 2L5 13h6l-1 9 8-11h-6z"/></svg></button><button class="x" type="button">Cancel</button></span></div><div class="say"></div><div class="steps"></div>
       <button class="tapgo" type="button" hidden>My slab fills the box · Start</button><div class="intro"><h3>Make a scan of your slab</h3><ol><li><b>1</b>Take it out of any case</li><li><b>2</b>Show it in the white box, label at the top</li><li><b>3</b>Tilt it slowly, any way you like, until the ring is full</li><li><b>4</b>Flip it over and do the back</li></ol><button class="go" type="button">Start</button></div><div class="arw" data-d="l">←</div><div class="arw" data-d="r">→</div><div class="arw" data-d="u">↑</div><div class="arw" data-d="d">↓</div>`;
     document.body.appendChild(root);
     const video = root.querySelector("video"), cam = root.querySelector(".cam"), guideEl = root.querySelector(".guide"), ring = root.querySelector("svg.ring"), say = root.querySelector(".say"), ttl = root.querySelector(".ttl"), dots = root.querySelector(".steps"), quadEl = root.querySelector(".qv polygon"), qv = root.querySelector(".qv"), tapBtn = root.querySelector(".tapgo"), intro = root.querySelector(".intro");
@@ -611,6 +612,7 @@ export function openSlabScanner(opts = {}) {
       if (!alive || step >= STEPS.length) return;
       if (video.readyState < 2 || !video.videoWidth) { timer = setTimeout(tick, 120); return; }
       const now = performance.now(), c = grab(), gv = guideInVideo(), s = STEPS[step];
+      autoLight(c);
       if (s.k === "c") {
         // 17 Dec 23:39 (owner: "still frustrating to use"): the first look goes by the CARD only (a wrong outline from the slab's faint
         // plastic edge read as 'tilted' and never let go), and a slab a bit off the box is fine
@@ -725,10 +727,20 @@ export function openSlabScanner(opts = {}) {
       refFlat = null; sawFlip = false; flipGap = 0; diffRun = 0; alive = true; frames = []; got = {}; best = {}; firstSign = {}; step = 0; okRun = 0; lastQ = null; steady = 0; hinted = false; trk = null; pool = []; cellMin = null; coverage = 0; ttl.textContent = side === "back" ? "Scan the back" : "Scan the front"; xb.textContent = side === "back" && out.front ? "Skip the back" : "Cancel";
       paint(); if (!(keepCam && stream)) await startCam(); stepT = startT = seen = performance.now(); tick();
     }
+    // 18 Dec 00:09 (owner: "how about using flash"): the phone's light gives a sharper, less grainy scan in a dim room; its bright
+    // reflection is just more glare, which tilting slides off the slab like any other. On by itself when the picture is dark; the
+    // lightning button switches it on or off (then it stays as you set it).
+    const ltBtn = root.querySelector(".lt"); let lightOn = false, lightUser = false;
+    const camTrack = () => { const t = stream && stream.getVideoTracks()[0]; try { return t && t.getCapabilities && t.getCapabilities().torch ? t : null; } catch (e) { return null; } };
+    async function setLight(on) { const t = camTrack(); if (!t) return false; try { await t.applyConstraints({ advanced: [{ torch: !!on }] }); } catch (e) { return false; } lightOn = !!on; ltBtn.setAttribute("aria-pressed", String(lightOn)); return true; }
+    ltBtn.onclick = () => { lightUser = true; setLight(!lightOn); };
+    let darkLooks = 0;
+    function autoLight(c) { if (lightUser || lightOn || !camTrack()) return; const G = grayOf(c, 120); let m = 0; for (let i = 0; i < G.g.length; i++) m += G.g[i]; m /= G.g.length; darkLooks = m < 75 ? darkLooks + 1 : 0; if (darkLooks >= 4) setLight(true); }
     async function startCam() {
       try {
         stream = await navigator.mediaDevices.getUserMedia({ audio: false, video: { facingMode: { ideal: "environment" }, width: { ideal: 1920 }, height: { ideal: 1080 } } });
         video.srcObject = stream; await video.play().catch(() => {});
+        setTimeout(() => { ltBtn.hidden = !camTrack(); if (lightOn) setLight(true); }, 600);
       } catch (e) { say.innerHTML = "The camera isn't available<small>Allow camera access for Code Vault and try again</small>"; }
     }
     if (opts.__noCamera) { root.__test = { finish: () => finish(), frames, showResult, setFrames: (f) => { frames = f; } }; resolve.__root = root; opts.__noCamera(root); return; }
