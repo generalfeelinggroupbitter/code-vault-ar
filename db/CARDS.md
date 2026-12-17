@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 344228 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 344341 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -58854,10 +58854,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-11-01 at $21
 
 ## 2009 Pokémon Advent of Arceus Japanese Holo Arceus #60
-`arceus-japanese-advent-of-holo-60` · checked 2026-12-16 · -
+`arceus-japanese-advent-of-holo-60` · checked 2026-12-17 · https://alt.xyz/itm/051fea3a-a8ed-46b8-998c-533a91380035/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-31 at $280
+- **PSA 10**: 5 sales, newest 2025-06-16 at $140
+- **PSA 9**: 13 sales, newest 2026-10-31 at $280
+- **PSA 8**: 1 sale, newest 2024-09-13 at $12
 - **CGC 10**: 1 sale, newest 2026-09-28 at $350
+- **BGS 9.5**: 1 sale, newest 2024-10-20 at $100
 
 ## 2009 Pokémon Advent of Arceus Japanese Holo Arceus #76
 `arceus-japanese-advent-of-holo-76` · checked 2026-12-17 · https://alt.xyz/itm/9f15c806-1fc6-4179-8a5b-bceb746dcbe9/sold
@@ -64155,9 +64158,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-11-20 at $390
 
 ## 2009 Pokémon Platinum Supreme Victors Promo Prerelease Milotic #70147
-`milotic-platinum-supreme-victors-promo-prerelease-70147` · checked 2026-12-16 · -
+`milotic-platinum-supreme-victors-promo-prerelease-70147` · checked 2026-12-17 · https://alt.xyz/itm/8222bc74-144a-404f-9aa8-5a0c3266110c/sold
 
-- **PSA 9**: 3 sales, newest 2026-10-07 at $350
+- **PSA 10**: 9 sales, newest 2025-08-13 at $460
+- **PSA 9**: 16 sales, newest 2026-10-07 at $350
+- **PSA 8**: 16 sales, newest 2026-08-23 at $60
+- **PSA 7**: 14 sales, newest 2026-11-29 at $119
+- **PSA 6**: 3 sales, newest 2026-08-18 at $26
+- **PSA 5**: 2 sales, newest 2025-09-11 at $18
+- **CGC 10**: 3 sales, newest 2026-02-04 at $233
+- **CGC 9**: 10 sales, newest 2026-12-14 at $54
+- **CGC 8.5**: 15 sales, newest 2026-08-20 at $75
+- **CGC 8**: 2 sales, newest 2026-03-10 at $35
+- **CGC 7**: 1 sale, newest 2025-08-17 at $18
+- **CGC 5.5**: 1 sale, newest 2026-06-21 at $28
+- **CGC 7.5**: 3 sales, newest 2026-06-03 at $200
+- **PSA Authentic**: 2 sales, newest 2026-11-29 at $175
 
 ## 2009 Pokémon Platinum Supreme Victors Promos Staff Crosshatch Holo State/Province/Territory Championships '09-10 Gabite #59b147
 `gabite-platinum-supreme-victors-promo-staff-holo-59b147` · checked 2026-12-16 · -

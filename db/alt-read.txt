@@ -7935,3 +7935,5 @@ battle-tower-japanese-beat-of-frontier-release-promo-holo-19 | ONEREAD-DONE | 20
 shuckle-japanese-collection-1st-edition-11 | ONEREAD-DONE | 2026-12-17 | replaced 12 sales (last 12 months + Alt's span per grade) with 36 from Alt; pop 13 grades
 arceus-japanese-lv-deck-lightning-psychic-3 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 44 from Alt; pop 20 grades
 fire-energy-japanese-collection | ONEREAD-DONE | 2026-12-17 | replaced 3 sales (last 12 months + Alt's span per grade) with 41 from Alt; pop 13 grades
+milotic-platinum-supreme-victors-promo-prerelease-70147 | ONEREAD-DONE | 2026-12-17 | replaced 3 sales (last 12 months + Alt's span per grade) with 97 from Alt; pop 19 grades
+arceus-japanese-advent-of-holo-60 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 21 from Alt; pop 9 grades
