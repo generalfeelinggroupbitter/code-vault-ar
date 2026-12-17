@@ -7945,3 +7945,5 @@ lucario-c-japanese-garchomp-half-deck-1st-edition-4 | ONEREAD-DONE | 2026-12-17 
 minun-japanese-battle-starter-decks-4 | ONEREAD-DONE | 2026-12-17 | replaced 4 sales (last 12 months + Alt's span per grade) with 25 from Alt; pop 8 grades
 minun-japanese-beat-of-frontier-1st-edition-37 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 6 from Alt; pop 5 grades
 staraptor-m-japanese-movie-commemoration-random-pack-18 | ONEREAD-DONE | 2026-12-17 | replaced 7 sales (last 12 months + Alt's span per grade) with 60 from Alt; pop 23 grades
+tauros-japanese-legend-collection-1st-edition-reverse-holo-55 | ONEREAD-DONE | 2026-12-17 | replaced 3 sales (last 12 months + Alt's span per grade) with 19 from Alt; pop 9 grades
+kabutops-japanese-advent-of-arceus-1st-edition-holo-50 | ONEREAD-DONE | 2026-12-17 | replaced 7 sales (last 12 months + Alt's span per grade) with 57 from Alt; pop 26 grades

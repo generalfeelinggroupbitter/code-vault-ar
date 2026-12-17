@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 344618 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 344684 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -58741,9 +58741,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-03 at $200
 
 ## 2009 Pokémon Advent of Arceus Japanese 1st Edition Holo Kabutops #50
-`kabutops-japanese-advent-of-arceus-1st-edition-holo-50` · checked 2026-12-16 · -
+`kabutops-japanese-advent-of-arceus-1st-edition-holo-50` · checked 2026-12-17 · https://alt.xyz/itm/bd37f4d7-9421-48fe-9c97-5379a0d208a4/sold
 
-- **PSA 10**: 7 sales, newest 2026-11-10 at $310
+- **PSA 10**: 15 sales, newest 2026-11-10 at $310
+- **PSA 9**: 16 sales, newest 2026-12-04 at $65
+- **PSA 8**: 6 sales, newest 2026-10-09 at $49
+- **PSA 7**: 3 sales, newest 2024-11-12 at $9
+- **CGC 10**: 2 sales, newest 2026-11-21 at $125
+- **CGC 9.5**: 1 sale, newest 2024-07-14 at $23
+- **CGC 9**: 2 sales, newest 2026-11-22 at $23
+- **CGC 7**: 1 sale, newest 2025-07-14 at $12
+- **CGC 3.5**: 2 sales, newest 2026-09-05 at $10
+- **CGC 4**: 1 sale, newest 2024-12-01 at $7
+- **CGC 5.5**: 2 sales, newest 2026-10-25 at $16
+- **CGC 7.5**: 1 sale, newest 2025-08-11 at $7
+- **CGC Pristine 10**: 2 sales, newest 2026-11-05 at $380
+- **SGC 8**: 3 sales, newest 2026-11-22 at $6
 
 ## 2009 Pokémon Advent of Arceus Japanese 1st Edition Holo Luxray #39
 `luxray-japanese-advent-of-arceus-1st-edition-holo-39` · checked 2026-12-16 · -
@@ -65219,9 +65232,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 5**: 1 sale, newest 2025-12-27 at $168
 
 ## 2009 Pokémon TCG Legend Heartgold Collection Reverse Foil 1st Edition Japanese Tauros #055
-`tauros-japanese-legend-collection-1st-edition-reverse-holo-55` · checked 2026-12-16 · -
+`tauros-japanese-legend-collection-1st-edition-reverse-holo-55` · checked 2026-12-17 · https://alt.xyz/itm/dd01fe24-e501-4072-b2aa-6c72daff21be/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-03 at $255
+- **PSA 10**: 8 sales, newest 2026-12-12 at $126
+- **PSA 9**: 5 sales, newest 2026-08-24 at $85
+- **PSA 8**: 1 sale, newest 2025-05-22 at $13
+- **CGC 10**: 3 sales, newest 2024-11-21 at $29
+- **CGC 9**: 1 sale, newest 2024-09-01 at $13
+- **CGC 8.5**: 1 sale, newest 2026-04-12 at $3
 
 ## 2009 Pokémon TCG Legend Soulsiver Collection Reverse Foil 1st Edition Japanese Magikarp #22
 `magikarp-japanese-legend-soulsiver-collection-1st-edition-reverse-holo-22` · checked 2026-12-17 · https://alt.xyz/itm/710f1fd1-2b62-46e6-8617-9eba0f247ed9/sold
