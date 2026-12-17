@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 344516 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 344561 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -60301,9 +60301,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1**: 2 sales, newest 2026-12-07 at $250
 
 ## 2009 Pokémon Japanese Battle Starter Decks Raichu Starter Deck Minun #4
-`minun-japanese-battle-starter-decks-4` · checked 2026-12-16 · -
+`minun-japanese-battle-starter-decks-4` · checked 2026-12-17 · https://alt.xyz/itm/6b70448a-db4e-4c22-b0f8-61ea6db94fc5/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-12 at $229
+- **PSA 10**: 15 sales, newest 2026-12-12 at $229
+- **PSA 9**: 5 sales, newest 2026-08-13 at $50
+- **CGC 9.5**: 1 sale, newest 2026-05-17 at $17
+- **CGC 9**: 3 sales, newest 2026-10-29 at $19
+- **CGC 8.5**: 1 sale, newest 2026-02-20 at $13
 
 ## 2009 Pokémon Japanese Beat of the Frontier 1st Edition Bulbasaur #1
 `bulbasaur-japanese-beat-of-frontier-1st-edition-1` · checked 2026-12-17 · https://alt.xyz/itm/82df906e-5c87-436f-981a-df2d1e4de2d4/sold
@@ -60435,9 +60439,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2026-09-20 at $40
 
 ## 2009 Pokémon Japanese Garchomp Half Deck 1st Edition Lucario C #4
-`lucario-c-japanese-garchomp-half-deck-1st-edition-4` · checked 2026-12-16 · -
+`lucario-c-japanese-garchomp-half-deck-1st-edition-4` · checked 2026-12-17 · https://alt.xyz/itm/31b9271c-2527-4147-864b-cef285686bf6/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-18 at $326
+- **PSA 10**: 16 sales, newest 2026-11-18 at $326
+- **PSA 9**: 10 sales, newest 2026-06-17 at $25
 
 ## 2009 Pokémon Japanese Garchomp Half Deck Garchomp C #6
 `garchomp-c-japanese-half-deck-6` · checked 2026-12-17 · https://alt.xyz/itm/f160df0c-f3b2-4ce3-a861-4e4abbff6749/sold
