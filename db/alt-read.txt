@@ -7604,3 +7604,5 @@ shiftry-platinum-rising-rivals-holo-13 | ONEREAD-DONE | 2026-12-17 | replaced 2 
 spiky-eared-pichu-m-japanese-dpt-p-promo-42 | ONEREAD-DONE | 2026-12-17 | replaced 7 sales (last 12 months + Alt's span per grade) with 13 from Alt; pop 20 grades
 charizard-g-lv-x-japanese-half-deck-holo-2 | ONEREAD-DONE | 2026-12-17 | replaced 26 sales (last 12 months + Alt's span per grade) with 125 from Alt; pop 36 grades
 charons-choice-platinum-rising-rivals-holo-rt6 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 56 from Alt; pop 20 grades
+arceus-platinum-holo-ar3 | ONEREAD-DONE | 2026-12-17 | replaced 21 sales (last 12 months + Alt's span per grade) with 172 from Alt; pop 36 grades
+hitmonchan-platinum-holo-129 | ONEREAD-DONE | 2026-12-17 | replaced 3 sales (last 12 months + Alt's span per grade) with 85 from Alt; pop 29 grades

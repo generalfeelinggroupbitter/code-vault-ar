@@ -963,3 +963,6 @@ hippowdon-lv-x-platinum-rising-rivals-holo-107 | BGS 9 | $40 | 2024-06-09 | Alt-
 arceus-platinum-holo-ar4 | PSA 9 | $128 | 2026-07-29 | Alt-reported eBay (auction) | grade median $628 | OPEN
 fan-rotom-platinum-rising-rivals-holo-rt1 | CGC 9 | $16 | 2025-12-21 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $64 | OPEN
 charizard-g-lv-x-japanese-half-deck-holo-2 | PSA 8 | $15 | 2025-03-11 | Alt-reported eBay (auction) | grade median $102 | OPEN
+arceus-platinum-holo-ar3 | PSA 6 | $7 | 2025-11-23 | Alt-reported eBay (auction) | grade median $35 | OPEN
+arceus-platinum-holo-ar3 | CGC 10 | $42 | 2024-10-20 | Alt-reported eBay (auction) | grade median $292 | OPEN
+hitmonchan-platinum-holo-129 | CGC 7.5 | $6 | 2024-10-20 | Alt-reported eBay (auction) | grade median $30 | OPEN
