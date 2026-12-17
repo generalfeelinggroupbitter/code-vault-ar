@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 340180 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 340215 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -61604,10 +61604,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 2 sales, newest 2026-04-26 at $20
 
 ## 2009 Pokémon Platinum Arceus Reverse Holo Gastly #36
-`gastly-platinum-arceus-reverse-holo-36` · checked 2026-12-16 · -
+`gastly-platinum-arceus-reverse-holo-36` · checked 2026-12-17 · https://alt.xyz/itm/f0087587-37d4-492b-a40c-425da419dbae/sold
 
-- **PSA 9**: 2 sales, newest 2026-10-29 at $945
-- **PSA 8**: 2 sales, newest 2026-10-21 at $400
+- **PSA 9**: 4 sales, newest 2026-10-29 at $945
+- **PSA 8**: 7 sales, newest 2026-10-21 at $400
+- **PSA 7**: 2 sales, newest 2025-10-29 at $47
+- **PSA 6**: 1 sale, newest 2024-02-08 at $12
+- **CGC 10**: 1 sale, newest 2025-02-27 at $60
+- **CGC 9**: 3 sales, newest 2026-12-02 at $195
+- **CGC 8.5**: 1 sale, newest 2025-07-07 at $25
 
 ## 2009 Pokémon Platinum Arceus Reverse Holo Gengar #17
 `gengar-platinum-arceus-reverse-holo-17` · checked 2026-12-17 · https://alt.xyz/itm/7756a67c-374c-48a8-aa2e-ba216b409de3/sold
@@ -63571,10 +63576,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 2 sales, newest 2025-10-05 at $12
 
 ## 2009 Pokémon Platinum Supreme Victors Reverse Holo Bulbasaur #93
-`bulbasaur-platinum-supreme-victors-reverse-holo-93` · checked 2026-12-16 · -
+`bulbasaur-platinum-supreme-victors-reverse-holo-93` · checked 2026-12-17 · https://alt.xyz/itm/a05788e0-fdee-435f-9cd0-2e303d85df57/sold
 
-- **PSA 8**: 1 sale, newest 2026-11-13 at $900
-- **PSA 7**: 1 sale, newest 2026-10-18 at $225
+- **PSA 9**: 5 sales, newest 2026-04-11 at $2,300
+- **PSA 8**: 5 sales, newest 2026-11-13 at $900
+- **PSA 7**: 2 sales, newest 2026-10-18 at $225
+- **PSA 6**: 2 sales, newest 2026-12-02 at $62
+- **CGC 9.5**: 2 sales, newest 2025-12-27 at $100
+- **CGC 9**: 1 sale, newest 2025-12-02 at $70
+- **CGC 8.5**: 4 sales, newest 2026-06-28 at $82
+- **CGC 7**: 1 sale, newest 2026-03-06 at $30
 
 ## 2009 Pokémon Platinum Supreme Victors Reverse Holo Buneary #94
 `buneary-platinum-supreme-victors-reverse-holo-94` · checked 2026-12-16 · -
