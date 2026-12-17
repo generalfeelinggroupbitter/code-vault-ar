@@ -342,12 +342,13 @@ const CSS = `
 .ssc .busy:before{content:"";width:42px;height:42px;border-radius:50%;border:4px solid rgba(255,255,255,.3);border-top-color:#fff;animation:sscSpin .8s linear infinite}
 @keyframes sscSpin{to{transform:rotate(360deg)}}
 `;
-const STEPS = [   // tilt either way first; the second step asks for the other way
+// 17 Dec 2026 20:35 (owner, after a screen recording where he turned the slab right round and it kept losing it: "I want the best one,
+// regardless of how I turn it, it records and builds up the slab"): no set order of tilts. After the first look it keeps recording
+// while you move the slab any way you like, keeps the looks that show parts of the slab without glare, and the ring fills as more of
+// the slab has been seen clean. Done when the whole slab has been seen without glare.
+const STEPS = [
   { k: "c", say: "Fill the white box with your slab", sub: "Label at the top · hold it flat and still" },
-  { k: "s1", ax: "lr", say: "Turn it a little to the side", sub: "Follow the arrow · keep it in the box" },
-  { k: "s2", ax: "lr", say: "Now turn it to the other side", sub: "Follow the arrow" },
-  { k: "v1", ax: "ud", say: "Tip the top towards you or away", sub: "Just a little · keep it in the box" },
-  { k: "v2", ax: "ud", say: "Now tip it the other way", sub: "Follow the arrow" },
+  { k: "m", say: "Now tilt it slowly, any way you like", sub: "Watch the ring fill up · keep it in the box" },
 ];
 // opts: { side: "front" | "back", save(blob), onUse(blob) , allowBack }. Resolves with { front, back } blobs (either may be null) or null.
 export function openSlabScanner(opts = {}) {
@@ -357,7 +358,7 @@ export function openSlabScanner(opts = {}) {
     // 17 Dec 2026 18:45 (owner): "a red background, in the middle a circle" where the camera shows, and you point left, right, up and down
     root.innerHTML = `<div class="cam"><video playsinline muted autoplay></video><div class="guide"></div><svg class="qv"><polygon class="q"/></svg></div><svg class="ring"></svg>
       <div class="top"><b class="ttl">Scan the front</b><button class="x" type="button">Cancel</button></div><div class="say"></div><div class="steps"></div>
-      <button class="tapgo" type="button" hidden>My slab fills the box · Start</button><div class="intro"><h3>Make a scan of your slab</h3><ol><li><b>1</b>Take it out of any case</li><li><b>2</b>Hold it so it fills the white box, label at the top</li><li><b>3</b>Follow the arrows: turn it a little each way</li><li><b>4</b>Flip it over and do the back</li></ol><button class="go" type="button">Start</button></div><div class="arw" data-d="l">←</div><div class="arw" data-d="r">→</div><div class="arw" data-d="u">↑</div><div class="arw" data-d="d">↓</div>`;
+      <button class="tapgo" type="button" hidden>My slab fills the box · Start</button><div class="intro"><h3>Make a scan of your slab</h3><ol><li><b>1</b>Take it out of any case</li><li><b>2</b>Hold it so it fills the white box, label at the top</li><li><b>3</b>Tilt it slowly, any way you like, until the ring is full</li><li><b>4</b>Flip it over and do the back</li></ol><button class="go" type="button">Start</button></div><div class="arw" data-d="l">←</div><div class="arw" data-d="r">→</div><div class="arw" data-d="u">↑</div><div class="arw" data-d="d">↓</div>`;
     document.body.appendChild(root);
     const video = root.querySelector("video"), cam = root.querySelector(".cam"), guideEl = root.querySelector(".guide"), ring = root.querySelector("svg.ring"), say = root.querySelector(".say"), ttl = root.querySelector(".ttl"), dots = root.querySelector(".steps"), quadEl = root.querySelector(".qv polygon"), qv = root.querySelector(".qv"), tapBtn = root.querySelector(".tapgo"), intro = root.querySelector(".intro");
     const shade = { classList: { toggle: (k, on) => cam.classList.toggle(k, on) } };
@@ -389,14 +390,13 @@ export function openSlabScanner(opts = {}) {
     }
     function paint() {
       const s = STEPS[step] || STEPS[STEPS.length - 1];
-      for (const p of ring.querySelectorAll("line")) p.classList.toggle("on", !!got[p.dataset.k]);
+      const lines = ring.querySelectorAll("line"), n = Math.round(lines.length * (step === 0 ? 0 : coverage));
+      lines.forEach((l, i) => l.classList.toggle("on", i < n));
       say.innerHTML = s.say + (s.sub ? `<small>${s.sub}</small>` : "");
-      dots.innerHTML = STEPS.map((_, i) => `<i class="${i < step ? "on" : ""}"></i>`).join("");
-      const show = { l: 0, r: 0, u: 0, d: 0 };
-      if (s.ax === "lr") { if (s.k === "s1") show.l = show.r = 1; else show[got.l ? "r" : "l"] = 1; }
-      if (s.ax === "ud") { if (s.k === "v1") show.u = show.d = 1; else show[got.u ? "d" : "u"] = 1; }
-      for (const el of root.querySelectorAll(".arw")) el.classList.toggle("show", !!show[el.dataset.d]);
+      dots.innerHTML = step === 0 ? "" : `<b style="font-size:15px;font-weight:800">${Math.round(coverage * 100)}%</b>`;
+      for (const el of root.querySelectorAll(".arw")) el.classList.remove("show");
     }
+    function paintRing() { const lines = ring.querySelectorAll("line"), w = seenWay ? (seenWay.l + seenWay.r + seenWay.u + seenWay.d) / 4 : 0, prog = Math.min(coverage, 0.5 + 0.5 * w), n = Math.round(lines.length * prog); lines.forEach((l, i) => l.classList.toggle("on", i < n)); dots.innerHTML = `<b style="font-size:15px;font-weight:800">${Math.round(prog * 100)}%</b>`; }
     const grab = () => { const c = document.createElement("canvas"); c.width = video.videoWidth; c.height = video.videoHeight; c.getContext("2d").drawImage(video, 0, 0); return c; };
     function sharpOf(c, q) {   // how crisp the label area is
       const G = grayOf(c, 500), k = G.k, x0 = Math.max(1, Math.round(Math.min(q[0][0], q[3][0]) / k)), x1 = Math.min(G.w - 2, Math.round(Math.max(q[1][0], q[2][0]) / k)), y0 = Math.max(1, Math.round(q[0][1] / k)), y1 = Math.min(G.h - 2, Math.round((q[0][1] + (q[3][1] - q[0][1]) * 0.25) / k));
@@ -410,10 +410,10 @@ export function openSlabScanner(opts = {}) {
     // held steady over several looks (the green outline on screen shows what it sees), the label is sharp, and the angle is reached.
     let lastQ = null, steady = 0, lastC = null;
     tapBtn.onclick = () => {   // "it's lined up": the white box is the slab's edges for the first look
-      const c = lastC; if (!c || STEPS[step].k !== "c") return; const g = guideInVideo(), q = [[g.x, g.y], [g.x + g.w, g.y], [g.x + g.w, g.y + g.h], [g.x, g.y + g.h]];
-      if (side === "back" && frontSig && sameSide(frontSig, sigOf(c, q))) { hint("Flip it over to the back", "We still see the front"); return; }
+      const c = lastC; if (!c || !STEPS[step] || STEPS[step].k !== "c") return; const g = guideInVideo(), q = [[g.x, g.y], [g.x + g.w, g.y], [g.x + g.w, g.y + g.h], [g.x, g.y + g.h]];
+      if (side === "back" && frontSig && sameSide(frontSig, sigOf(c, q), c, q)) { hint("Flip it over to the back", "We still see the front"); return; }
       if (!startTrack(c, q)) { hint("Hold it closer and steady", "We need a clear look at the slab"); return; }
-      tapBtn.hidden = true; frames.push({ src: c, q, sh: 0, tapped: true }); got.c = true; next();
+      tapBtn.hidden = true; lockOn({ src: c, q, sh: sharpOf(c, q) });
     };
     const moved = (a, b) => { if (!a || !b) return 1; const h = dist(a[0], a[3]); return Math.max(...a.map((p, i) => dist(p, b[i]))) / h; };
     function outline(q) {   // the slab's edges as the scanner sees them, drawn on the camera circle
@@ -454,60 +454,122 @@ export function openSlabScanner(opts = {}) {
       return cur.map(([u, v]) => [u * trk.k, v * trk.k]);
     }
     const nearGuide = (q, g) => { const gc = [[g.x, g.y], [g.x + g.w, g.y], [g.x + g.w, g.y + g.h], [g.x, g.y + g.h]]; return Math.max(...q.map((p, i) => dist(p, gc[i]))) / g.h < 0.24; };
+    // ---- building up the slab: a grid over the slab; a cell counts once it has been seen without glare ----
+    const GW = 12, GH = 19; let coverage = 0, cellMin = null, pool = [], refSh = 0, lastGain = 0, tooFar = 0, seenWay = { l: 0, r: 0, u: 0, d: 0 };
+    function cellsOf(G, q) {   // mean brightness and blown-out share per grid cell, from the small grey picture
+      const k = G.k, qs = q.map(([x, y]) => [x / k, y / k]), Hm = homography([[0, 0], [GW * 4, 0], [GW * 4, GH * 4], [0, GH * 4]], qs); if (!Hm) return null;
+      const m = new Float32Array(GW * GH), sat = new Float32Array(GW * GH);
+      for (let cy = 0; cy < GH * 4; cy++) for (let cx = 0; cx < GW * 4; cx++) {
+        const [u, v] = applyH(Hm, cx + 0.5, cy + 0.5), x0 = u | 0, y0 = v | 0; if (x0 < 0 || y0 < 0 || x0 >= G.w || y0 >= G.h) return null;
+        const g = G.g[y0 * G.w + x0], j = ((cy / 4) | 0) * GW + ((cx / 4) | 0); m[j] += g / 16; if (g > 243) sat[j] += 1 / 16;
+      }
+      return { m, sat };
+    }
+    function consider(c, q, G, sh, t) {   // keep this look if it shows parts of the slab clean that no kept look shows yet
+      const cl = cellsOf(G, q); if (!cl) return;
+      if (!cellMin) cellMin = cl.m.slice(); else for (let j = 0; j < cl.m.length; j++) cellMin[j] = Math.min(cellMin[j], cl.m[j]);
+      const clean = new Uint8Array(GW * GH); for (let j = 0; j < clean.length; j++) clean[j] = cl.m[j] <= cellMin[j] + 14 ? 1 : 0;   // glare only ever makes a spot brighter
+      for (const f of pool) for (let j = 0; j < clean.length; j++) f.clean[j] = f.clean[j] && f.m[j] <= cellMin[j] + 14 ? 1 : 0;   // a darker look elsewhere shows an older "clean" was glare
+      const cov = new Uint8Array(GW * GH); for (const f of pool) for (let j = 0; j < cov.length; j++) cov[j] |= f.clean[j];
+      let gain = 0; for (let j = 0; j < cov.length; j++) if (clean[j] && !cov[j]) gain++;
+      if (gain >= 2 || pool.length === 0) {
+        pool.push({ src: c, q, sh, clean, m: cl.m, t });
+        if (pool.length > 8) {   // keep the 8 looks that between them show the most of the slab clean (the first look always stays)
+          let worst = -1, wv = 1e9; for (let i = 1; i < pool.length; i++) { let own = 0; for (let j = 0; j < cov.length; j++) if (pool[i].clean[j] && !pool.some((f, k) => k !== i && f.clean[j])) own++; if (own < wv) { wv = own; worst = i; } }
+          pool.splice(worst, 1);
+        }
+        lastGain = performance.now();
+      }
+      const all = new Uint8Array(GW * GH); for (const f of pool) for (let j = 0; j < all.length; j++) all[j] |= f.clean[j];
+      let n = 0; for (let j = 0; j < all.length; j++) n += all[j]; coverage = n / all.length; paintRing();
+      return all;
+    }
+    function where(all) {   // which part of the slab still has glare on it
+      let top = 0, mid = 0, bot = 0, lft = 0, rgt = 0;
+      for (let y = 0; y < GH; y++) for (let x = 0; x < GW; x++) if (!all[y * GW + x]) { if (y < GH * 0.3) top++; else if (y < GH * 0.65) mid++; else bot++; if (x < GW / 2) lft++; else rgt++; }
+      const part = top >= mid && top >= bot ? "the label" : mid >= bot ? "the middle" : "the bottom", sideW = lft > rgt * 1.5 ? " left" : rgt > lft * 1.5 ? " right" : "";
+      return "Glare still on " + part + (sideW ? " (" + sideW.trim() + " side)" : "");
+    }
     function tick() {
       if (!alive || step >= STEPS.length) return;
       if (video.readyState < 2 || !video.videoWidth) { timer = setTimeout(tick, 120); return; }
       const now = performance.now(), c = grab(), gv = guideInVideo(), s = STEPS[step];
-      let q;
-      if (s.k === "c") { q = findQuad(c, gv); if (q && !nearGuide(q, gv)) q = null; lastC = c; }   // the first look: the slab lined up with the dashed frame
-      else { q = follow(c); if (!q && trk && trk.lost > 6) { hint("Hold it steady", "Keep the slab in the frame while you tilt"); } }
-      steady = q && moved(q, lastQ) < 0.035 ? steady + 1 : 0; lastQ = q; outline(q);
-      shade.classList.toggle("ok", !!q && steady >= 1); if (q) seen = now;
-      if (!q) {
-        if (s.k === "c" && now - seen > 2500) hint("Fill the white box with your slab", "Out of any case · move closer or further until it fits");
-        // 17 Dec 2026 20:25 (owner: "the slab doesn't get recognised, it took too long"): when its edges can't be told from the
-        // background, the person can say "it's lined up" with one tap; from there the slab is followed by tracking, as usual
-        if (s.k === "c") tapBtn.hidden = now - startT < 3500;
-        if (s.k !== "c" && trk && trk.lost > 25) { hint("Lost the slab", "Let's start that side again"); setTimeout(() => restart(true), 900); alive = false; return; }
-        timer = setTimeout(tick, 110); return;
-      }
-      if (hinted) { hinted = false; paint(); }
-      const t = tiltOf(q), sh = sharpOf(c, q);
       if (s.k === "c") {
-        if (side === "back" && frontSig && sameSide(frontSig, sigOf(c, q))) { okRun = 0; hint("Flip it over to the back", "We still see the front"); timer = setTimeout(tick, 110); return; }
+        let q = findQuad(c, gv); if (q && !nearGuide(q, gv)) q = null; lastC = c;
+        steady = q && moved(q, lastQ) < 0.035 ? steady + 1 : 0; lastQ = q; outline(q); shade.classList.toggle("ok", !!q && steady >= 1);
+        if (!q) { if (now - seen > 2500) hint("Fill the white box with your slab", "Out of any case · move closer or further until it fits"); tapBtn.hidden = now - startT < 3500; timer = setTimeout(tick, 110); return; }
+        seen = now; if (hinted) { hinted = false; paint(); }
+        const t = tiltOf(q), sh = sharpOf(c, q);
+        if (side === "back" && frontSig && sameSide(frontSig, sigOf(c, q), c, q)) { okRun = 0; hint("Flip it over to the back", "We still see the front"); timer = setTimeout(tick, 110); return; }
         const flat = Math.abs(t.lr) < 0.05 && Math.abs(t.ud) < 0.06;
         if (flat && sh > 4 && steady >= 1) okRun++; else okRun = 0;
         if (flat && steady >= 1 && (!best.c || sh > best.c.sh)) best.c = { src: c, q, sh };
         if (!flat && steady >= 3) hint("Hold it flat to the camera", "Face it straight on");
-        tapBtn.hidden = true;
-        if (okRun >= 2 && best.c && startTrack(best.c.src, best.c.q)) { frames.push(best.c); got.c = true; follow(c); next(); }
-      } else {
-        const v = t[s.ax], second = s.k.endsWith("2"), sign = second ? -(firstSign[s.ax] || 1) : 0;
-        const amount = second ? (v * sign) / TH[s.ax] : Math.abs(v) / TH[s.ax], score = amount * Math.min(1, sh / 8);
-        if (amount >= 1 && sh > 5 && (!best[s.k] || score > best[s.k].score)) best[s.k] = { src: c, q, sh, score, sign: Math.sign(v), at: now };
-        if (best[s.k] && now - best[s.k].at > 250) { const b = best[s.k]; frames.push(b); if (!second) firstSign[s.ax] = b.sign; got[segOf(s.ax, b.sign)] = true; next(); }
+        if (okRun >= 2 && best.c && startTrack(best.c.src, best.c.q)) { tapBtn.hidden = true; lockOn(best.c); }
+        timer = setTimeout(tick, 110); return;
       }
-      timer = setTimeout(tick, 70);
+      // building up: follow the slab, and if it's lost (turned too fast or too far) find it again; never start over
+      let q = follow(c);
+      if (!q) {
+        let r = findQuad(c, gv);
+        if (r && side === "back" && frontSig && sameSide(frontSig, sigOf(c, r), c, r)) r = null;
+        if (r && !sameSlab(c, r)) r = null;   // only take it back if it really lines up with the first look (not a hand or case edge)
+        if (r && startTrack(c, r)) q = r;
+      }
+      outline(q); shade.classList.toggle("ok", !!q);
+      if (!q) {
+        if (now - seen > 1200) hint("Bring it back into the box", "Then keep tilting slowly");
+        if (now - seen > 4000 && pool.length <= 2) { step = 0; trk = null; refFlat = null; best = {}; okRun = 0; pool = []; coverage = 0; paint(); }   // lost it right after the first look: take the first look again
+        timer = setTimeout(tick, 90); return; }
+      seen = now;
+      const t = tiltOf(q), G = grayOf(c, 480), sh = sharpOf(c, q);
+      if (Math.abs(t.lr) > 0.22 || Math.abs(t.ud) > 0.28) { tooFar++; if (tooFar > 3) hint("Not so far", "Just a little tilt is enough"); timer = setTimeout(tick, 90); return; }
+      tooFar = 0;
+      if (sh < refSh * 0.55) { timer = setTimeout(tick, 90); return; }   // blurry from moving: skip this look
+      const all = consider(c, q, G, sh, t);
+      if (hinted && now - lastGain < 400) { hinted = false; paint(); }
+      // the slab must also have been seen turned each way (left, right, up, down), so the glare has really been moved off every part
+      if (t.lr < -0.02) seenWay.l = 1; if (t.lr > 0.02) seenWay.r = 1; if (t.ud < -0.025) seenWay.u = 1; if (t.ud > 0.025) seenWay.d = 1;
+      const ways = seenWay.l + seenWay.r + seenWay.u + seenWay.d;
+      if (coverage >= 0.96 && pool.length >= 3 && ways >= 4) { next(); return; }
+      if (coverage >= 0.96 && ways < 4 && now - lastGain > 1500) hint(!seenWay.l || !seenWay.r ? "Now tilt it a little to the side" : "Now tip it a little up or down", "Both ways, slowly");
+      if (all && now - lastGain > 2500 && now - startT > 4000) hint(where(all), "Tilt it slowly so the light moves off it");
+      timer = setTimeout(tick, 90);
+    }
+    let refFlat = null; const RW = 200, RH = Math.round(200 / 0.625);
+    const flatGray = (src, q) => { const px = warpQuad(src, q, RW, RH); return px ? grayPx(px, RW, RH) : null; };
+    function sameSlab(c, q) { if (!refFlat) return true; const g = flatGray(c, q); return !!(g && alignFlat(refFlat, g, RW, RH)); }
+    function lockOn(first) {   // the first look: the reference every other look is lined up to
+      refFlat = flatGray(first.src, first.q); frames = []; pool = []; cellMin = null; coverage = 0; refSh = first.sh; lastGain = performance.now(); seenWay = { l: 0, r: 0, u: 0, d: 0 };
+      const G = grayOf(first.src, 480); consider(first.src, first.q, G, first.sh, tiltOf(first.q));
+      got.c = true; step = 1; stepT = performance.now(); paint(); if (navigator.vibrate) try { navigator.vibrate(15); } catch (e) {}
     }
     function next() {
-      step++; stepT = performance.now(); okRun = 0; tapBtn.hidden = true;
-      if (step >= STEPS.length) { finish(); return; }
-      paint(); if (navigator.vibrate) try { navigator.vibrate(15); } catch (e) {}
+      step = STEPS.length; tapBtn.hidden = true; frames = pool.map((f) => ({ src: f.src, q: f.q, sh: f.sh }));
+      finish();
     }
     // 17 Dec 2026 19:02 (owner: "can front and back be done together at one go?"): after the front, it says "flip it over" and goes
     // straight on to the back with the camera still running; it waits until it really sees a different side before taking the back
     let frontSig = null;
     function sigOf(src, q) { const px = warpQuad(src, q, 24, 38); if (!px) return null; const g = new Float32Array(24 * 38); let m = 0; for (let i = 0; i < g.length; i++) { g[i] = px[i * 4] * 0.3 + px[i * 4 + 1] * 0.59 + px[i * 4 + 2] * 0.11; m += g[i] / g.length; } let v = 0; for (let i = 0; i < g.length; i++) { g[i] -= m; v += g[i] * g[i]; } v = Math.sqrt(v) || 1; for (let i = 0; i < g.length; i++) g[i] /= v; return g; }
-    const sameSide = (a, b) => { if (!a || !b) return false; let d = 0; for (let i = 0; i < a.length; i++) d += a[i] * b[i]; return d > 0.8; };
+    // is this still the front? the card window (the middle of the slab, not the slab's frame or label layout, which match on both
+    // sides) is compared with the front's: front and back of a card look nothing alike
+    let frontFlat = null;
+    function cardNcc(A, B) { let ma = 0, mb = 0, n = 0; for (let y = Math.round(RH * 0.32); y < RH * 0.9; y += 2) for (let x = Math.round(RW * 0.15); x < RW * 0.85; x += 2) { ma += A[y * RW + x]; mb += B[y * RW + x]; n++; }
+      ma /= n; mb /= n; let sab = 0, saa = 0, sbb = 0; for (let y = Math.round(RH * 0.32); y < RH * 0.9; y += 2) for (let x = Math.round(RW * 0.15); x < RW * 0.85; x += 2) { const a = A[y * RW + x] - ma, b = B[y * RW + x] - mb; sab += a * b; saa += a * a; sbb += b * b; }
+      return sab / Math.sqrt(saa * sbb || 1); }
+    const sameSide = (a, b, c, q) => { if (!frontFlat || !c || !q) return false; const g = flatGray(c, q); return !!g && cardNcc(frontFlat, g) > 0.5; };
     async function finish() {
       clearTimeout(timer); const b = document.createElement("div"); b.className = "busy"; b.textContent = side === "back" ? "Making your scans…" : "Making your scan…"; root.appendChild(b);
       await new Promise((r) => setTimeout(r, 30));
       let cv = null; const info = {}; try { cv = scanFromFrames(frames.filter(Boolean), 1100, info); } catch (e) { cv = null; }
       b.remove();
       // every angle must line up with the first look, or the scan would be ghosted: start that side again instead of showing a bad scan
-      if (!cv || !info.used || info.used.length < 4) { restart(true); hint("Let's try that side again", "Hold the slab steady in the frame while you tilt"); return; }
+      if (!cv || !info.used || info.used.length < Math.min(3, frames.length)) {   // the looks didn't line up: keep the ones that did and carry on building
+        const keep = new Set(info.used || [0]); pool = pool.filter((f, i) => keep.has(i)); lastGain = performance.now();
+        step = 1; alive = true; hint("A few more looks", "Keep tilting slowly"); timer = setTimeout(tick, 90); return; }
       const blob = await new Promise((r) => cv.toBlob(r, "image/jpeg", 0.93)); out[side] = blob;
-      if (side === "front" && opts.allowBack && !out.back) { frontSig = sigOf(frames[0].src, frames[0].q); flip(); return; }
+      if (side === "front" && opts.allowBack && !out.back) { frontSig = sigOf(frames[0].src, frames[0].q); frontFlat = refFlat; flip(); return; }
       showResult();
     }
     async function flip() {   // "Now flip it over": a short pause on the red screen, then the back, same steps
@@ -526,13 +588,13 @@ export function openSlabScanner(opts = {}) {
       r.onclick = async (e) => {
         const a = e.target.dataset && e.target.dataset.a; if (!a) return;
         if (a === "save") { const k = e.target.dataset.s, blob = out[k]; if (opts.save) opts.save(blob, k); else { const l = document.createElement("a"); l.href = urls[k]; l.download = "slab-" + k + "-scan.jpg"; document.body.appendChild(l); l.click(); l.remove(); } return; }
-        if (a === "again") { out.front = out.back = null; frontSig = null; side = "front"; r.remove(); restart(); return; }
+        if (a === "again") { out.front = out.back = null; frontSig = null; frontFlat = null; side = "front"; r.remove(); restart(); return; }
         if (a === "back") { r.remove(); side = "back"; restart(); return; }
         if (a === "use") close(out);
       };
     }
     async function restart(keepCam) {
-      alive = true; frames = []; got = {}; best = {}; firstSign = {}; step = 0; okRun = 0; lastQ = null; steady = 0; hinted = false; trk = null; ttl.textContent = side === "back" ? "Scan the back" : "Scan the front"; xb.textContent = side === "back" && out.front ? "Skip the back" : "Cancel";
+      refFlat = null; alive = true; frames = []; got = {}; best = {}; firstSign = {}; step = 0; okRun = 0; lastQ = null; steady = 0; hinted = false; trk = null; pool = []; cellMin = null; coverage = 0; ttl.textContent = side === "back" ? "Scan the back" : "Scan the front"; xb.textContent = side === "back" && out.front ? "Skip the back" : "Cancel";
       paint(); if (!(keepCam && stream)) await startCam(); stepT = startT = seen = performance.now(); tick();
     }
     async function startCam() {
