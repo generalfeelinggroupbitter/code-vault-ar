@@ -7862,3 +7862,5 @@ venusaur-japanese-beat-of-frontier-1st-edition-3 | ONEREAD-DONE | 2026-12-17 | r
 meowth-japanese-legend-soulsiver-collection-1st-edition-reverse-holo-53 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 23 from Alt; pop 10 grades
 magikarp-japanese-legend-soulsiver-collection-1st-edition-reverse-holo-22 | ONEREAD-DONE | 2026-12-17 | replaced 4 sales (last 12 months + Alt's span per grade) with 38 from Alt; pop 17 grades
 porygon-z-japanese-promo-35 | ONEREAD-DONE | 2026-12-17 | replaced 7 sales (last 12 months + Alt's span per grade) with 67 from Alt; pop 14 grades
+pichu-japanese-advent-of-arceus-1st-edition-30 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 35 from Alt; pop 15 grades
+charmander-platinum-arceus-reverse-holo-59 | ONEREAD-DONE | 2026-12-17 | replaced 3 sales (last 12 months + Alt's span per grade) with 42 from Alt; pop 18 grades

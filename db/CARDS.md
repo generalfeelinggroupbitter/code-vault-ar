@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 341813 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 341885 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -58802,9 +58802,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 11 sales, newest 2026-12-07 at $250
 
 ## 2009 Pokémon Advent of Arceus Japanese 1st Edition Pichu #30
-`pichu-japanese-advent-of-arceus-1st-edition-30` · checked 2026-12-16 · -
+`pichu-japanese-advent-of-arceus-1st-edition-30` · checked 2026-12-17 · https://alt.xyz/itm/0bfb0f3e-477f-413d-972a-663226d9a766/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-28 at $565
+- **PSA 10**: 14 sales, newest 2026-11-28 at $565
+- **PSA 9**: 10 sales, newest 2026-11-15 at $72
+- **PSA 8**: 2 sales, newest 2026-09-07 at $111
+- **PSA 7**: 1 sale, newest 2025-07-10 at $9
+- **PSA 5**: 3 sales, newest 2023-12-31 at $10
+- **CGC 10**: 1 sale, newest 2026-11-01 at $98
+- **CGC 9.5**: 1 sale, newest 2026-11-23 at $26
+- **CGC 8.5**: 1 sale, newest 2024-09-29 at $8
+- **CGC 8**: 2 sales, newest 2025-07-20 at $17
 
 ## 2009 Pokémon Advent of Arceus Japanese 1st Edition Pikachu #031
 `pikachu-japanese-advent-of-arceus-1st-edition-31` · checked 2026-12-17 · https://alt.xyz/itm/63669c89-70d3-4a1e-ad87-c1c017e57125/sold
@@ -61812,9 +61820,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 8**: 2 sales, newest 2026-06-15 at $90
 
 ## 2009 Pokémon Platinum Arceus Reverse Holo Charmander #59
-`charmander-platinum-arceus-reverse-holo-59` · checked 2026-12-16 · -
+`charmander-platinum-arceus-reverse-holo-59` · checked 2026-12-17 · https://alt.xyz/itm/b22c32b6-fad8-4268-9341-46046fa7ac3d/sold
 
-- **PSA 8**: 3 sales, newest 2026-10-26 at $550
+- **PSA 9**: 15 sales, newest 2026-08-09 at $245
+- **PSA 8**: 10 sales, newest 2026-10-26 at $550
+- **PSA 7**: 2 sales, newest 2026-12-06 at $89
+- **PSA 6**: 2 sales, newest 2026-09-02 at $80
+- **CGC 10**: 1 sale, newest 2025-12-27 at $170
+- **CGC 9.5**: 2 sales, newest 2026-09-02 at $199
+- **CGC 9**: 4 sales, newest 2026-09-01 at $150
+- **CGC 8.5**: 2 sales, newest 2026-11-21 at $111
+- **CGC 8**: 1 sale, newest 2026-11-08 at $79
+- **CGC 7**: 1 sale, newest 2026-09-20 at $20
+- **BGS 9**: 1 sale, newest 2026-02-12 at $45
+- **CGC Authentic**: 1 sale, newest 2025-02-09 at $10
 
 ## 2009 Pokémon Platinum Arceus Reverse Holo Charmeleon #35
 `charmeleon-platinum-arceus-reverse-holo-35` · checked 2026-12-17 · https://alt.xyz/itm/9f37a11a-2327-4dde-a716-c3488c7a032f/sold
