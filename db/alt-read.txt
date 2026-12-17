@@ -7769,3 +7769,5 @@ typhlosion-japanese-promo-3 | ONEREAD-DONE | 2026-12-17 | replaced 3 sales (last
 feraligatr-japanese-promo-2 | ONEREAD-DONE | 2026-12-17 | replaced 15 sales (last 12 months + Alt's span per grade) with 38 from Alt; pop 6 grades
 gyarados-japanese-legend-collection-1st-edition-holo-23 | ONEREAD-DONE | 2026-12-17 | replaced 19 sales (last 12 months + Alt's span per grade) with 114 from Alt; pop 30 grades
 lugia-legend-japanese-collection-holo-29 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 22 from Alt; pop 15 grades
+victory-medal-legend-promo-27 | ONEREAD-DONE | 2026-12-17 | replaced 11 sales (last 12 months + Alt's span per grade) with 55 from Alt; pop 22 grades
+giratina-platinum-cosmos-holo-28 | ONEREAD-DONE | 2026-12-17 | replaced 4 sales (last 12 months + Alt's span per grade) with 111 from Alt; pop 27 grades

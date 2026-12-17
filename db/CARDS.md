@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 338607 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 338758 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -60598,10 +60598,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 9 sales, newest 2026-12-12 at $375
 
 ## 2009 Pokémon Legend Promos Victory Medal #027LP
-`victory-medal-legend-promo-27` · checked 2026-12-16 · -
+`victory-medal-legend-promo-27` · checked 2026-12-17 · https://alt.xyz/itm/0c634d44-001f-446f-86eb-090fd975e0fb/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-14 at $755
-- **PSA 9**: 4 sales, newest 2026-10-20 at $493
+- **PSA 10**: 16 sales, newest 2026-12-14 at $755
+- **PSA 9**: 16 sales, newest 2026-10-20 at $493
+- **PSA 8**: 12 sales, newest 2026-10-18 at $186
+- **PSA 7**: 4 sales, newest 2026-11-24 at $158
+- **PSA 6**: 3 sales, newest 2024-01-14 at $46
+- **CGC 9.5**: 1 sale, newest 2025-11-23 at $77
+- **BGS 9.5**: 2 sales, newest 2022-01-16 at $219
+- **CGC 6.5**: 1 sale, newest 2026-07-20 at $103
 
 ## 2009 Pokémon Legend Raichu Battle Starter Deck Japanese Pikachu #001
 `pikachu-japanese-legend-raichu-battle-starter-deck-1` · checked 2026-12-16 · -
@@ -61603,11 +61609,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 3 sales, newest 2026-09-11 at $90
 
 ## 2009 Pokémon Platinum Cosmos Holo Giratina #28
-`giratina-platinum-cosmos-holo-28` · checked 2026-12-16 · -
+`giratina-platinum-cosmos-holo-28` · checked 2026-12-17 · https://alt.xyz/itm/2055c081-7a9b-46c1-96c9-43a50fc5fb61/sold
 
-- **PSA 8**: 2 sales, newest 2026-10-09 at $1,030
-- **CGC 10**: 1 sale, newest 2026-11-29 at $1,200
-- **CGC 9**: 1 sale, newest 2026-10-08 at $700
+- **PSA 9**: 15 sales, newest 2026-09-17 at $750
+- **PSA 8**: 15 sales, newest 2026-10-09 at $1,030
+- **PSA 7**: 16 sales, newest 2026-09-21 at $100
+- **PSA 6**: 12 sales, newest 2026-12-04 at $71
+- **PSA 5**: 7 sales, newest 2026-09-06 at $45
+- **PSA 4**: 3 sales, newest 2026-10-23 at $58
+- **PSA 3**: 1 sale, newest 2026-05-20 at $20
+- **PSA 2**: 1 sale, newest 2026-08-28 at $30
+- **PSA 1**: 2 sales, newest 2026-05-28 at $100
+- **CGC 10**: 2 sales, newest 2026-11-29 at $1,200
+- **CGC 9**: 5 sales, newest 2026-10-08 at $700
+- **CGC 8.5**: 3 sales, newest 2026-06-05 at $108
+- **CGC 8**: 6 sales, newest 2026-12-04 at $135
+- **CGC 7**: 2 sales, newest 2026-10-11 at $40
+- **CGC 3**: 1 sale, newest 2024-09-29 at $7
+- **CGC 3.5**: 2 sales, newest 2026-08-11 at $7
+- **CGC 4.5**: 3 sales, newest 2026-06-24 at $14
+- **CGC 5**: 1 sale, newest 2026-10-21 at $40
+- **CGC 5.5**: 2 sales, newest 2026-03-13 at $22
+- **CGC 6**: 5 sales, newest 2026-10-21 at $45
+- **CGC 7.5**: 3 sales, newest 2026-12-09 at $50
+- **CGC Authentic**: 4 sales, newest 2026-11-08 at $14
 
 ## 2009 Pokémon Platinum Dialga G Lv.X Holo #122
 `dialga-g-lv-x-platinum-122-holo` · checked 2026-12-16 · https://alt.xyz/itm/2e5ff9be-6c0a-4aed-be7b-9db81552b3a2/sold
