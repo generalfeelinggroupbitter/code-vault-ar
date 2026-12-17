@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4018 cards, 337800 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4018 cards, 337831 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -58750,10 +58750,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-09-28 at $350
 
 ## 2009 Pokémon Advent of Arceus Japanese Holo Arceus #76
-`arceus-japanese-advent-of-holo-76` · checked 2026-12-16 · -
+`arceus-japanese-advent-of-holo-76` · checked 2026-12-17 · https://alt.xyz/itm/9f15c806-1fc6-4179-8a5b-bceb746dcbe9/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-17 at $1,500
-- **PSA 9**: 2 sales, newest 2026-10-31 at $330
+- **PSA 10**: 13 sales, newest 2026-10-17 at $1,500
+- **PSA 9**: 6 sales, newest 2026-10-31 at $330
+- **PSA 8**: 1 sale, newest 2024-10-10 at $24
+- **CGC 9**: 1 sale, newest 2025-04-23 at $15
+- **BGS 9.5**: 1 sale, newest 2024-11-01 at $34
+- **BGS 8.5**: 1 sale, newest 2026-08-31 at $75
+- **CGC 7.5**: 1 sale, newest 2025-11-23 at $19
 
 ## 2009 Pokémon Advent of Arceus Japanese Holo Arceus Lv X #77
 `arceus-lv-x-japanese-advent-of-holo-77` · checked 2026-12-16 · -
@@ -61451,9 +61456,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 2 sales, newest 2026-09-13 at $95
 
 ## 2009 Pokémon Platinum Arceus Reverse Holo Treecko #78
-`treecko-platinum-arceus-reverse-holo-78` · checked 2026-12-16 · -
+`treecko-platinum-arceus-reverse-holo-78` · checked 2026-12-17 · https://alt.xyz/itm/0b181ea4-f973-43b0-b87e-e095d841e4a6/sold
 
+- **PSA 9**: 2 sales, newest 2024-06-06 at $17
+- **PSA 8**: 4 sales, newest 2026-05-06 at $51
+- **PSA 7**: 1 sale, newest 2022-10-26 at $10
 - **CGC 10**: 2 sales, newest 2026-10-13 at $1,500
+- **CGC 9**: 3 sales, newest 2026-09-11 at $90
 
 ## 2009 Pokémon Platinum Cosmos Holo Giratina #28
 `giratina-platinum-cosmos-holo-28` · checked 2026-12-16 · -

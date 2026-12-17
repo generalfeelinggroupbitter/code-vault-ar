@@ -7751,3 +7751,5 @@ blaziken-japanese-beat-of-frontier-19 | ONEREAD-DONE | 2026-12-17 | replaced 2 s
 arceus-lv-x-japanese-deck-lightning-psychic-1st-edition-holo-11 | ONEREAD-DONE | 2026-12-17 | replaced 19 sales (last 12 months + Alt's span per grade) with 69 from Alt; pop 30 grades
 shaymin-platinum-holo-14 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 40 from Alt; pop 20 grades
 dialga-platinum-holo-5 | ONEREAD-DONE | 2026-12-17 | replaced 6 sales (last 12 months + Alt's span per grade) with 88 from Alt; pop 26 grades
+treecko-platinum-arceus-reverse-holo-78 | ONEREAD-DONE | 2026-12-17 | replaced 2 sales (last 12 months + Alt's span per grade) with 12 from Alt; pop 12 grades
+arceus-japanese-advent-of-holo-76 | ONEREAD-DONE | 2026-12-17 | replaced 3 sales (last 12 months + Alt's span per grade) with 24 from Alt; pop 13 grades
