@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 361369 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 361429 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -67320,10 +67320,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2026-11-08 at $84
 
 ## 2010 Pokémon Heartgold & Soulsilver Unleashed Cosmos Steelix #24
-`steelix-unleashed-cosmos-24` · checked 2026-12-17 · https://alt.xyz/itm/a87776f0-6837-46b7-a076-f290c197c31c/sold
+`steelix-unleashed-cosmos-24` · checked 2026-12-18 · https://alt.xyz/itm/a87776f0-6837-46b7-a076-f290c197c31c/sold, https://alt.xyz/itm/a1f9b0f6-65e0-4a75-9f38-90eca3d67f9d/sold
 
-- **PSA 9**: 2 sales, newest 2026-12-14 at $600
-- **PSA 8**: 1 sale, newest 2026-09-23 at $300
+- **PSA 10**: 3 sales, newest 2025-04-30 at $800
+- **PSA 9**: 4 sales, newest 2026-12-14 at $600
+- **PSA 8**: 4 sales, newest 2026-09-23 at $300
+- **PSA 7**: 1 sale, newest 2022-12-11 at $11
+- **PSA 6**: 2 sales, newest 2026-10-13 at $39
+- **PSA 4**: 1 sale, newest 2026-10-23 at $50
 - **PSA 1**: 1 sale, newest 2026-10-27 at $300
 
 ## 2010 Pokémon Heartgold & Soulsilver Unleashed Cracked Ice Magmortar #2
@@ -70812,11 +70816,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-10-14 at $75
 
 ## 2010 Pokémon Reviving Legends Japanese 1st Edition Holo Houndoom #043
-`houndoom-japanese-reviving-legends-1st-edition-holo-43` · checked 2026-12-17 · https://alt.xyz/itm/f772da3f-81b6-41a5-b008-a1c82bac055c/sold
+`houndoom-japanese-reviving-legends-1st-edition-holo-43` · checked 2026-12-18 · https://alt.xyz/itm/f772da3f-81b6-41a5-b008-a1c82bac055c/sold, https://alt.xyz/itm/b3e9dc1b-be01-43c4-9223-4128dcce7259/sold
 
-- **PSA 10**: 15 sales, newest 2026-12-13 at $336
-- **PSA 9**: 4 sales, newest 2026-10-25 at $103
-- **PSA 8**: 2 sales, newest 2026-12-08 at $74
+- **PSA 10**: 16 sales, newest 2026-12-13 at $336
+- **PSA 9**: 16 sales, newest 2026-10-25 at $103
+- **PSA 8**: 11 sales, newest 2026-12-08 at $74
+- **PSA 7**: 1 sale, newest 2023-02-12 at $14
+- **PSA 6**: 1 sale, newest 2024-08-05 at $20
+- **CGC 10**: 5 sales, newest 2026-09-06 at $86
+- **CGC 9**: 3 sales, newest 2026-05-02 at $42
+- **BGS 9.5**: 2 sales, newest 2023-09-17 at $33
+- **BGS 9**: 3 sales, newest 2025-10-05 at $51
+- **CGC 2**: 2 sales, newest 2026-10-11 at $12
+- **CGC 4**: 1 sale, newest 2026-08-09 at $16
+- **CGC 5.5**: 1 sale, newest 2026-08-02 at $7
+- **CGC Pristine 10**: 5 sales, newest 2026-12-15 at $375
+- **PSA Authentic**: 2 sales, newest 2026-09-24 at $758
 
 ## 2010 Pokémon Reviving Legends Japanese 1st Edition Holo R Entei/Suicune #65
 `entei-suicune-japanese-reviving-legends-1st-edition-holo-65` · checked 2026-12-18 · https://alt.xyz/itm/5dfa5838-1dfe-48e2-b224-7bcd80d793c0/sold, https://alt.xyz/itm/62e530eb-333e-40a8-b765-12c789d4bdfc/sold

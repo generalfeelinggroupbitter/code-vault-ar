@@ -9234,3 +9234,5 @@ shaymin-japanese-mewtwo-vs-genesect-deck-kit-purchase-promo-233 | ONEREAD-DONE |
 eevee-undaunted-reverse-holo-47 | ONEREAD-DONE | 2026-12-18 | replaced 4 sales (last 12 months + Alt's span per grade) with 27 from Alt; pop 12 grades
 raichu-10 | ONEREAD-DONE | 2026-12-18 | replaced 7 sales (last 12 months + Alt's span per grade) with 88 from Alt; pop 26 grades
 roseannes-research-secret-wonders-125 | ONEREAD-DONE | 2026-12-18 | replaced 4 sales (last 12 months + Alt's span per grade) with 88 from Alt; pop 18 grades
+steelix-unleashed-cosmos-24 | ONEREAD-DONE | 2026-12-18 | replaced 4 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 9 grades
+houndoom-japanese-reviving-legends-1st-edition-holo-43 | ONEREAD-DONE | 2026-12-18 | replaced 21 sales (last 12 months + Alt's span per grade) with 69 from Alt; pop 24 grades
