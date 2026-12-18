@@ -9399,3 +9399,5 @@ latias-cosmos-holo-p-star-german-promo-cosmos-holo-hgss10csm | ONEREAD-DONE | 20
 entei-suicune-japanese-reviving-legends-66 | ONEREAD-DONE | 2026-12-19 | replaced 2 sales (last 12 months + Alt's span per grade) with 20 from Alt; pop 18 grades
 larvitar-japanese-legend-tyranitar-constructed-standard-deck-1st-edition-3 | ONEREAD-DONE | 2026-12-19 | replaced 2 sales (last 12 months + Alt's span per grade) with 25 from Alt; pop 11 grades
 pikachu-reverse-holo-78 | ONEREAD-DONE | 2026-12-19 | replaced 4 sales (last 12 months + Alt's span per grade) with 163 from Alt; pop 34 grades
+xatu-unleashed-holo-11 | ONEREAD-DONE | 2026-12-19 | replaced 2 sales (last 12 months + Alt's span per grade) with 54 from Alt; pop 21 grades
+pidgeot-hs-triumphant-reverse-holo-29 | ONEREAD-DONE | 2026-12-19 | replaced 2 sales (last 12 months + Alt's span per grade) with 13 from Alt; pop 10 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 365531 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 365594 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -69373,10 +69373,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 8**: 1 sale, newest 2026-10-16 at $350
 
 ## 2010 Pokémon Heartgold and Soulsilver Unleashed Holo Xatu #11
-`xatu-unleashed-holo-11` · checked 2026-12-17 · https://alt.xyz/itm/06005efd-5a34-4421-b3c7-3eb4f182eca4/sold
+`xatu-unleashed-holo-11` · checked 2026-12-19 · https://alt.xyz/itm/06005efd-5a34-4421-b3c7-3eb4f182eca4/sold, https://alt.xyz/itm/8c3347b3-ec3a-441b-8574-2cdc781be1ec/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-07 at $150
-- **CGC 10**: 1 sale, newest 2026-11-07 at $180
+- **PSA 10**: 3 sales, newest 2026-01-03 at $1,250
+- **PSA 9**: 16 sales, newest 2026-10-07 at $150
+- **PSA 8**: 16 sales, newest 2026-12-12 at $37
+- **PSA 7**: 2 sales, newest 2026-11-01 at $38
+- **PSA 6**: 1 sale, newest 2025-06-08 at $7
+- **CGC 10**: 2 sales, newest 2026-11-07 at $180
+- **CGC 9**: 3 sales, newest 2026-04-13 at $22
+- **CGC 8.5**: 3 sales, newest 2026-06-23 at $17
+- **BGS 9**: 1 sale, newest 2026-06-11 at $18
+- **CGC 4.5**: 2 sales, newest 2026-08-11 at $8
+- **CGC Authentic**: 1 sale, newest 2026-10-25 at $6
+- **CGC Pristine 10**: 4 sales, newest 2026-03-29 at $510
 
 ## 2010 Pokémon Heartgold and Soulsilver Unleashed Promo Crosshatch National Championships Staff Politoed #7
 `politoed-unleashed-promo-staff-7` · checked 2026-12-18 · https://alt.xyz/itm/f275d3b7-066e-4324-85ea-287a08736fe5/sold, https://alt.xyz/itm/1b5b5db3-631e-45f0-8dcc-24829c78747d/sold
@@ -70097,10 +70107,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2026-03-26 at $14
 
 ## 2010 Pokémon Hs Triumphant Reverse Holo Pidgeot #29
-`pidgeot-hs-triumphant-reverse-holo-29` · checked 2026-12-17 · https://alt.xyz/itm/cfb9728c-3874-4517-8789-aabd6dcef63d/sold
+`pidgeot-hs-triumphant-reverse-holo-29` · checked 2026-12-19 · https://alt.xyz/itm/cfb9728c-3874-4517-8789-aabd6dcef63d/sold, https://alt.xyz/itm/43629241-fc19-4d93-9818-36149058fd95/sold
 
-- **PSA 9**: 1 sale, newest 2026-09-20 at $168
+- **PSA 9**: 3 sales, newest 2026-09-20 at $168
+- **PSA 8**: 3 sales, newest 2026-06-03 at $45
+- **PSA 7**: 2 sales, newest 2026-08-08 at $40
 - **CGC 10**: 1 sale, newest 2026-09-29 at $179
+- **CGC 9**: 2 sales, newest 2026-10-04 at $45
+- **CGC 6**: 1 sale, newest 2024-09-21 at $8
+- **CGC 7.5**: 1 sale, newest 2026-04-02 at $27
 
 ## 2010 Pokémon Hs Triumphant Reverse Holo Psyduck #74
 `psyduck-hs-triumphant-reverse-holo-74` · checked 2026-12-18 · https://alt.xyz/itm/cdd4634f-15e4-45e4-a328-b28107fb739e/sold, https://alt.xyz/itm/10c0f98b-2578-4a70-bbd8-635061f4fdb6/sold
