@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 357091 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 357164 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -68430,11 +68430,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 1 sale, newest 2026-10-25 at $153
 
 ## 2010 Pokémon Heartgold and Soulsilver Undaunted Reverse Holo Eevee #48
-`eevee-undaunted-reverse-holo-48` · checked 2026-12-17 · https://alt.xyz/itm/0065501f-d9f3-4ac5-93b3-f94599013cb0/sold
+`eevee-undaunted-reverse-holo-48` · checked 2026-12-18 · https://alt.xyz/itm/0065501f-d9f3-4ac5-93b3-f94599013cb0/sold, https://alt.xyz/itm/e2f5c4de-47f7-49e0-8857-66c73416dea3/sold
 
-- **PSA 9**: 1 sale, newest 2026-09-25 at $775
-- **PSA 8**: 2 sales, newest 2026-10-11 at $380
-- **CGC 10**: 1 sale, newest 2026-11-12 at $2,706
+- **PSA 9**: 8 sales, newest 2026-09-25 at $775
+- **PSA 8**: 10 sales, newest 2026-10-11 at $380
+- **PSA 7**: 5 sales, newest 2026-05-24 at $42
+- **PSA 6**: 1 sale, newest 2025-12-08 at $15
+- **CGC 10**: 2 sales, newest 2026-11-12 at $2,706
+- **CGC 9**: 1 sale, newest 2025-12-07 at $75
+- **CGC 8.5**: 1 sale, newest 2025-09-28 at $30
+- **CGC 8**: 1 sale, newest 2024-12-08 at $11
+- **CGC 7**: 1 sale, newest 2026-05-04 at $35
+- **CGC 7.5**: 1 sale, newest 2026-05-01 at $40
 
 ## 2010 Pokémon Heartgold and Soulsilver Undaunted Reverse Holo Espeon #2
 `espeon-undaunted-reverse-holo-2` · checked 2026-12-17 · https://alt.xyz/itm/4b25a393-cea3-4945-b77b-803fb4d7f413/sold
@@ -69038,12 +69045,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-10-01 at $90
 
 ## 2010 Pokémon Hs Triumphant Holo Mamoswine #5
-`mamoswine-hs-triumphant-holo-5` · checked 2026-12-17 · https://alt.xyz/itm/880b1e56-353b-4159-8d33-681a17170512/sold
+`mamoswine-hs-triumphant-holo-5` · checked 2026-12-18 · https://alt.xyz/itm/880b1e56-353b-4159-8d33-681a17170512/sold, https://alt.xyz/itm/1112847b-f5a4-46f1-b90f-f50e974fbda0/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-19 at $1,925
-- **PSA 9**: 5 sales, newest 2026-11-15 at $143
-- **PSA 8**: 2 sales, newest 2026-12-03 at $55
-- **CGC 9**: 1 sale, newest 2026-09-23 at $66
+- **PSA 10**: 15 sales, newest 2026-11-19 at $2,760
+- **PSA 9**: 15 sales, newest 2026-11-15 at $143
+- **PSA 8**: 16 sales, newest 2026-12-03 at $55
+- **PSA 7**: 2 sales, newest 2025-09-08 at $14
+- **CGC 10**: 3 sales, newest 2026-03-31 at $78
+- **CGC 9.5**: 1 sale, newest 2023-10-08 at $21
+- **CGC 9**: 3 sales, newest 2026-09-23 at $66
+- **CGC 8.5**: 1 sale, newest 2026-12-13 at $19
+- **CGC 8**: 2 sales, newest 2026-11-24 at $17
 
 ## 2010 Pokémon Hs Triumphant Holo Rapidash #8
 `rapidash-hs-triumphant-holo-8` · checked 2026-12-17 · https://alt.xyz/itm/bc2d5c1e-eed6-48a8-b098-dfdf40631c34/sold

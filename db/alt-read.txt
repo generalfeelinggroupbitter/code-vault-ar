@@ -9098,3 +9098,5 @@ venomoth-triumphant-holo-11 | ONEREAD-DONE | 2026-12-18 | replaced 9 sales (last
 celebi-japanese-clash-at-summit-1st-edition-reverse-holo-7 | ONEREAD-DONE | 2026-12-18 | replaced 33 sales (last 12 months + Alt's span per grade) with 68 from Alt; pop 31 grades
 psyduck-japanese-summit-15 | ONEREAD-DONE | 2026-12-18 | replaced 3 sales (last 12 months + Alt's span per grade) with 6 from Alt; pop 3 grades
 leafeon-undaunted-staff-prerelease-17 | ONEREAD-DONE | 2026-12-18 | replaced 2 sales (last 12 months + Alt's span per grade) with 44 from Alt; pop 6 grades
+mamoswine-hs-triumphant-holo-5 | ONEREAD-DONE | 2026-12-18 | replaced 12 sales (last 12 months + Alt's span per grade) with 58 from Alt; pop 19 grades
+eevee-undaunted-reverse-holo-48 | ONEREAD-DONE | 2026-12-18 | replaced 4 sales (last 12 months + Alt's span per grade) with 31 from Alt; pop 16 grades
