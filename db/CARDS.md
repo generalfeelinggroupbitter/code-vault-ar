@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 362979 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 363070 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -71121,12 +71121,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 5 sales, newest 2026-12-05 at $622
 
 ## 2010 Pokémon Reviving Legends Japanese 1st Edition Holo Togekiss #61
-`togekiss-japanese-reviving-legends-1st-edition-holo-61` · checked 2026-12-17 · https://alt.xyz/itm/4d711cd5-8d3c-43fe-a8e4-3d00c9cbe025/sold
+`togekiss-japanese-reviving-legends-1st-edition-holo-61` · checked 2026-12-18 · https://alt.xyz/itm/4d711cd5-8d3c-43fe-a8e4-3d00c9cbe025/sold, https://alt.xyz/itm/5ad0f7df-e1d4-44a6-ae09-2e4f0d0d6e30/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-15 at $305
-- **PSA 9**: 1 sale, newest 2026-10-27 at $80
-- **PSA 8**: 1 sale, newest 2026-12-16 at $70
-- **CGC 10**: 1 sale, newest 2026-10-15 at $104
+- **PSA 10**: 15 sales, newest 2026-11-15 at $305
+- **PSA 9**: 16 sales, newest 2026-10-27 at $80
+- **PSA 8**: 5 sales, newest 2026-12-16 at $70
+- **PSA 7**: 1 sale, newest 2023-09-03 at $12
+- **CGC 10**: 6 sales, newest 2026-10-15 at $104
+- **CGC 9.5**: 1 sale, newest 2026-04-05 at $24
+- **CGC 9**: 1 sale, newest 2026-11-01 at $45
+- **CGC 8.5**: 1 sale, newest 2026-09-27 at $20
+- **BGS 9.5**: 1 sale, newest 2025-11-02 at $84
+- **CGC Pristine 10**: 5 sales, newest 2026-11-28 at $330
 
 ## 2010 Pokémon Reviving Legends Japanese 1st Edition Holo Umbreon #37
 `umbreon-japanese-reviving-legends-1st-edition-holo-37` · checked 2026-12-18 · https://alt.xyz/itm/54b21bf8-f54f-4911-9f04-850e6e6b7a6c/sold, https://alt.xyz/itm/e7caf05e-db29-4ec5-b46d-29fbc099760f/sold
@@ -71861,12 +71867,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-10-06 at $60
 
 ## 2010 Unleashed English Holo Metagross #4
-`metagross-unleashed-holo-4` · checked 2026-12-17 · https://alt.xyz/itm/d380dc50-2589-49d6-9c5d-d15dc177761d/sold
+`metagross-unleashed-holo-4` · checked 2026-12-18 · https://alt.xyz/itm/d380dc50-2589-49d6-9c5d-d15dc177761d/sold, https://alt.xyz/itm/ef489560-b78a-47d4-81ff-d9fe4f7ccd94/sold
 
-- **PSA 9**: 2 sales, newest 2026-10-21 at $430
-- **PSA 7**: 1 sale, newest 2026-10-24 at $120
-- **CGC 10**: 1 sale, newest 2026-10-25 at $336
-- **CGC 9**: 1 sale, newest 2026-09-29 at $112
+- **PSA 10**: 3 sales, newest 2026-09-14 at $9,000
+- **PSA 9**: 15 sales, newest 2026-10-21 at $430
+- **PSA 8**: 14 sales, newest 2026-06-27 at $64
+- **PSA 7**: 8 sales, newest 2026-10-24 at $120
+- **CGC 10**: 3 sales, newest 2026-10-25 at $336
+- **CGC 9**: 2 sales, newest 2026-09-29 at $112
+- **CGC 8.5**: 1 sale, newest 2024-09-15 at $12
+- **CGC 8**: 3 sales, newest 2026-09-11 at $25
+- **CGC 6.5**: 1 sale, newest 2026-10-25 at $16
+- **CGC 7.5**: 1 sale, newest 2025-09-30 at $20
 
 ## 2010 Unleashed English Top Half Raikou/Suicune Legend #92
 `raikou-suicune-legend-unleashed-92` · checked 2026-12-18 · https://alt.xyz/itm/06d03b1e-3896-46ca-a9ce-8fb407a2cfa6/sold, https://alt.xyz/itm/c4a1e962-0bfa-41c4-a709-1253fa3b6121/sold
