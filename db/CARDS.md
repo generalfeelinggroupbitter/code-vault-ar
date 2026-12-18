@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 364014 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 364032 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -66303,9 +66303,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-10-03 at $53
 
 ## 2010 Pokémon Card Game Legend Reviving Legends Reverse Foil 1st Edition Japanese Larvitar #033
-`larvitar-japanese-card-game-legend-reviving-legends-1st-edition-reverse-holo-33` · checked 2026-12-17 · https://alt.xyz/itm/f449853a-0083-4c63-bc27-a82bcb5797a4/sold
+`larvitar-japanese-card-game-legend-reviving-legends-1st-edition-reverse-holo-33` · checked 2026-12-18 · https://alt.xyz/itm/f449853a-0083-4c63-bc27-a82bcb5797a4/sold, https://alt.xyz/itm/910def2c-6a4c-4b25-9670-6183a6db623c/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-06 at $300
+- **PSA 10**: 9 sales, newest 2026-10-06 at $300
+- **PSA 9**: 6 sales, newest 2026-04-19 at $43
 
 ## 2010 Pokémon Card Game Legend Reviving Legends Reverse Foil 1st Edition Japanese Onix #030
 `onix-japanese-card-game-legend-reviving-legends-1st-edition-reverse-holo-30` · checked 2026-12-17 · https://alt.xyz/itm/101c3626-5d2d-4255-a9fc-e78b2c202f7a/sold
@@ -70419,9 +70420,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 3 sales, newest 2024-10-13 at $30
 
 ## 2010 Pokémon Japanese Reviving Legends 1st Edition Sneasel-Reverse Foil #40
-`sneasel-reverse-foil-japanese-reviving-legends-1st-edition-reverse-holo-40` · checked 2026-12-17 · https://alt.xyz/itm/c38e1210-8d6f-4681-b9c7-c753056e4cf0/sold
+`sneasel-reverse-foil-japanese-reviving-legends-1st-edition-reverse-holo-40` · checked 2026-12-18 · https://alt.xyz/itm/c38e1210-8d6f-4681-b9c7-c753056e4cf0/sold, https://alt.xyz/itm/830974fa-fc4b-461d-bd5f-ade39e6d9f24/sold
 
-- **PSA 10**: 4 sales, newest 2026-10-06 at $235
+- **PSA 10**: 9 sales, newest 2026-10-06 at $300
 
 ## 2010 Pokémon Japanese Reviving Legends 1st Edition Togekiss-Reverse Foil #61
 `togekiss-reverse-foil-japanese-reviving-legends-1st-edition-reverse-holo-61` · checked 2026-12-18 · https://alt.xyz/itm/2cca1606-4b2c-4377-b7ef-7c9dd0e04311/sold, https://alt.xyz/itm/50faab23-1263-4242-8e8d-db4ade93b0d0/sold

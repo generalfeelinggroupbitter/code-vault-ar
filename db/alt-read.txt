@@ -9331,3 +9331,5 @@ pikachu-german-japanese-card-game-world-set | ONEREAD-DONE | 2026-12-18 | replac
 honchkrow-undaunted-reverse-holo-16 | ONEREAD-DONE | 2026-12-18 | replaced 3 sales (last 12 months + Alt's span per grade) with 7 from Alt; pop 4 grades
 eevee-undaunted-48 | ONEREAD-DONE | 2026-12-18 | replaced 3 sales (last 12 months + Alt's span per grade) with 55 from Alt; pop 24 grades
 arcanine-reverse-holo-1 | ONEREAD-DONE | 2026-12-18 | replaced 3 sales (last 12 months + Alt's span per grade) with 25 from Alt; pop 16 grades
+larvitar-japanese-card-game-legend-reviving-legends-1st-edition-reverse-holo-33 | ONEREAD-DONE | 2026-12-18 | replaced 2 sales (last 12 months + Alt's span per grade) with 15 from Alt; pop 4 grades
+sneasel-reverse-foil-japanese-reviving-legends-1st-edition-reverse-holo-40 | ONEREAD-DONE | 2026-12-18 | replaced 4 sales (last 12 months + Alt's span per grade) with 9 from Alt; pop 4 grades
