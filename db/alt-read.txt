@@ -9112,3 +9112,5 @@ scizor-japanese-reviving-legends-1st-edition-reverse-holo-48 | ONEREAD-DONE | 20
 houndoom-undaunted-holo-5 | ONEREAD-DONE | 2026-12-18 | replaced 50 sales (last 12 months + Alt's span per grade) with 121 from Alt; pop 26 grades
 shaymin-hs-unleashed-holo-8 | ONEREAD-DONE | 2026-12-18 | replaced 5 sales (last 12 months + Alt's span per grade) with 73 from Alt; pop 23 grades
 gyarados-holo-4 | ONEREAD-DONE | 2026-12-18 | replaced 14 sales (last 12 months + Alt's span per grade) with 103 from Alt; pop 27 grades
+groudon-legend-kyogre-undaunted-holo-87 | ONEREAD-DONE | 2026-12-18 | replaced 26 sales (last 12 months + Alt's span per grade) with 1 from Alt
+gyarados-reverse-holo-123 | ONEREAD-DONE | 2026-12-18 | replaced 21 sales (last 12 months + Alt's span per grade) with 72 from Alt; pop 27 grades

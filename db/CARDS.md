@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 357662 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 357688 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -67748,16 +67748,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 2 sales, newest 2026-12-04 at $75
 
 ## 2010 Pokémon Heartgold and Soulsilver Reverse Foil Gyarados #123
-`gyarados-reverse-holo-123` · checked 2026-12-17 · https://alt.xyz/itm/8197cd5f-0610-4d3d-87cb-99ea72d10d85/sold
+`gyarados-reverse-holo-123` · checked 2026-12-18 · https://alt.xyz/itm/8197cd5f-0610-4d3d-87cb-99ea72d10d85/sold, https://alt.xyz/itm/cfc4867d-a21b-428d-95dd-1752d963e96f/sold
 
-- **PSA 8**: 5 sales, newest 2026-11-25 at $770
-- **PSA 7**: 7 sales, newest 2026-12-02 at $232
-- **PSA 6**: 4 sales, newest 2026-12-06 at $264
-- **CGC 8.5**: 1 sale, newest 2026-10-11 at $1,050
-- **CGC 8**: 1 sale, newest 2026-12-15 at $355
+- **PSA 10**: 3 sales, newest 2022-03-27 at $2,175
+- **PSA 9**: 5 sales, newest 2026-04-24 at $1,100
+- **PSA 8**: 14 sales, newest 2026-11-25 at $770
+- **PSA 7**: 16 sales, newest 2026-12-02 at $232
+- **PSA 6**: 14 sales, newest 2026-12-06 at $264
+- **PSA 5**: 5 sales, newest 2026-08-04 at $56
+- **PSA 4**: 2 sales, newest 2026-08-09 at $105
+- **PSA 3**: 1 sale, newest 2026-08-31 at $46
+- **PSA 2**: 1 sale, newest 2026-06-01 at $75
+- **PSA 1**: 2 sales, newest 2026-04-12 at $85
+- **CGC 9**: 1 sale, newest 2025-08-31 at $180
+- **CGC 8.5**: 2 sales, newest 2026-10-11 at $1,050
+- **CGC 8**: 1 sale, newest 2025-01-04 at $39
 - **BGS 8.5**: 1 sale, newest 2026-10-14 at $2,350
 - **CGC 5.5**: 1 sale, newest 2026-11-15 at $89
-- **CGC 6**: 1 sale, newest 2026-12-15 at $104
+- **CGC 6**: 2 sales, newest 2026-12-15 at $104
+- **SGC 7.5**: 1 sale, newest 2022-01-13 at $36
 
 ## 2010 Pokémon Heartgold and Soulsilver Reverse Foil Pichu #28
 `pichu-reverse-holo-28` · checked 2026-12-17 · https://alt.xyz/itm/fb269bf9-4b8a-4dce-a674-59a0f4f62389/sold
@@ -68593,18 +68602,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-10-12 at $51
 
 ## 2010 Pokémon Heartgold and Soulsilver Undaunted Top Half Holo Groudon Legend/Kyogre #87
-`groudon-legend-kyogre-undaunted-holo-87` · checked 2026-12-17 · https://alt.xyz/itm/bbade73f-a859-4fe2-82ed-752b4ee81505/sold
+`groudon-legend-kyogre-undaunted-holo-87` · checked 2026-12-18 · https://alt.xyz/itm/bbade73f-a859-4fe2-82ed-752b4ee81505/sold, https://alt.xyz/itm/903a9ae9-5389-4c4c-a528-188575ea7e77/sold
 
-- **PSA 9**: 3 sales, newest 2026-11-26 at $1,110
-- **PSA 8**: 5 sales, newest 2026-11-08 at $757
-- **PSA 7**: 5 sales, newest 2026-11-08 at $333
-- **PSA 6**: 2 sales, newest 2026-10-17 at $256
-- **PSA 1**: 4 sales, newest 2026-12-14 at $165
-- **CGC 8.5**: 1 sale, newest 2026-09-29 at $410
-- **CGC 8**: 1 sale, newest 2026-11-12 at $355
-- **BGS 5**: 1 sale, newest 2026-09-26 at $89
-- **CGC 7.5**: 3 sales, newest 2026-11-16 at $154
-- **PSA 8.5**: 1 sale, newest 2026-12-14 at $898
+- **SGC 9**: 1 sale, newest 2024-08-18 at $109
 
 ## 2010 Pokémon Heartgold and Soulsilver Undaunted Vaporeon #41
 `vaporeon-undaunted-41` · checked 2026-12-17 · https://alt.xyz/itm/043f7f4e-4998-4916-90c8-256743940922/sold
