@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 366028 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 366076 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -70580,9 +70580,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-10-20 at $128
 
 ## 2010 Pokémon Japanese Promo L3 Purchase Campaign-Jumbo Zorua and Celebi
-`zorua-and-celebi-japanese-promo` · checked 2026-12-17 · https://alt.xyz/itm/99052aea-993b-4e71-b5bf-432ec0432b10/sold
+`zorua-and-celebi-japanese-promo` · checked 2026-12-19 · https://alt.xyz/itm/99052aea-993b-4e71-b5bf-432ec0432b10/sold, https://alt.xyz/itm/be724703-976a-4c49-af0b-26eee01cd1d8/sold
 
-- **PSA 8**: 2 sales, newest 2026-11-18 at $115
+- **PSA 10**: 16 sales, newest 2026-12-17 at $1,100
+- **PSA 9**: 15 sales, newest 2026-11-28 at $599
+- **PSA 8**: 8 sales, newest 2026-11-28 at $180
+- **PSA 6**: 1 sale, newest 2023-06-04 at $75
 
 ## 2010 Pokémon Japanese Promo Lost Link Prize Holo Zangoose #56
 `zangoose-japanese-promo-holo-56` · checked 2026-12-18 · https://alt.xyz/itm/20f8ea5f-6203-4510-96f5-984c698858af/sold, https://alt.xyz/itm/1625a5ce-2d0e-4b05-afea-52cfca56dd3f/sold
@@ -70659,9 +70662,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-09-24 at $104
 
 ## 2010 Pokémon Japanese Reviving Legends 1st Edition Rattata-Reverse Foil #54
-`rattata-reverse-foil-japanese-reviving-legends-1st-edition-reverse-holo-54` · checked 2026-12-17 · https://alt.xyz/itm/0d8036f8-e484-4a7d-8f34-9f05e32aa61d/sold
+`rattata-reverse-foil-japanese-reviving-legends-1st-edition-reverse-holo-54` · checked 2026-12-19 · https://alt.xyz/itm/0d8036f8-e484-4a7d-8f34-9f05e32aa61d/sold, https://alt.xyz/itm/a62868d5-5ec9-4d31-8130-8d565cb942c6/sold
 
-- **PSA 10**: 2 sales, newest 2026-09-23 at $125
+- **PSA 10**: 5 sales, newest 2026-09-23 at $125
+- **PSA 9**: 6 sales, newest 2026-09-20 at $28
+- **PSA 8**: 1 sale, newest 2026-07-05 at $18
 
 ## 2010 Pokémon Japanese Reviving Legends 1st Edition Rotom-Reverse Foil #21
 `rotom-reverse-foil-japanese-reviving-legends-1st-edition-reverse-holo-21` · checked 2026-12-18 · https://alt.xyz/itm/8ec7c3aa-2bd4-4d5d-b938-f5cbb6b2a85d/sold, https://alt.xyz/itm/b3d87ebb-71a4-4974-9796-aa8a28cfdfca/sold
