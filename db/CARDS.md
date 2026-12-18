@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 353699 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 353777 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -68187,10 +68187,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8.5**: 1 sale, newest 2026-11-02 at $150
 
 ## 2010 Pokémon Heartgold and Soulsilver Undaunted Promo Cracked Ice Holo Blisters Exclusive Gliscor #490
-`gliscor-undaunted-promo-cracked-ice-holo-490` · checked 2026-12-17 · https://alt.xyz/itm/ac011ea6-f9ae-4369-8969-769640f12cd0/sold
+`gliscor-undaunted-promo-cracked-ice-holo-490` · checked 2026-12-18 · https://alt.xyz/itm/ac011ea6-f9ae-4369-8969-769640f12cd0/sold, https://alt.xyz/itm/dda64fdb-ea8f-4443-8154-0a1038ccbd32/sold
 
 - **PSA 10**: 1 sale, newest 2026-11-01 at $21,000
-- **PSA 8**: 1 sale, newest 2026-09-28 at $300
+- **PSA 9**: 3 sales, newest 2026-06-26 at $150
+- **PSA 8**: 7 sales, newest 2026-09-28 at $300
 
 ## 2010 Pokémon Heartgold and Soulsilver Undaunted Reverse Holo Eevee #47
 `eevee-undaunted-reverse-holo-47` · checked 2026-12-17 · https://alt.xyz/itm/a63425d8-5587-4aff-a5a1-d9e39c1ef077/sold
@@ -70063,20 +70064,33 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-09-28 at $400
 
 ## 2010 Pokémon Unleashed Cracked Ice Holo Blastoise #13
-`blastoise-unleashed-cracked-ice-holo-13` · checked 2026-12-17 · https://alt.xyz/itm/443196f1-7f16-4421-b353-8cee9b27922f/sold
+`blastoise-unleashed-cracked-ice-holo-13` · checked 2026-12-18 · https://alt.xyz/itm/443196f1-7f16-4421-b353-8cee9b27922f/sold, https://alt.xyz/itm/fdd05a94-4063-430a-b732-a7211a57df63/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-05 at $9,193
-- **PSA 9**: 9 sales, newest 2026-12-13 at $685
-- **PSA 8**: 7 sales, newest 2026-11-29 at $348
-- **PSA 7**: 9 sales, newest 2026-11-21 at $255
-- **PSA 6**: 3 sales, newest 2026-11-25 at $130
-- **PSA 5**: 1 sale, newest 2026-11-26 at $70
-- **PSA 4**: 1 sale, newest 2026-11-03 at $120
-- **CGC 9**: 1 sale, newest 2026-10-18 at $216
-- **CGC 8**: 2 sales, newest 2026-11-14 at $255
+- **PSA 10**: 10 sales, newest 2026-11-05 at $9,193
+- **PSA 9**: 16 sales, newest 2026-12-13 at $685
+- **PSA 8**: 16 sales, newest 2026-11-29 at $348
+- **PSA 7**: 15 sales, newest 2026-11-21 at $255
+- **PSA 6**: 10 sales, newest 2026-11-25 at $130
+- **PSA 5**: 6 sales, newest 2026-11-26 at $70
+- **PSA 4**: 2 sales, newest 2026-11-03 at $120
+- **PSA 1**: 1 sale, newest 2026-08-18 at $100
+- **CGC 10**: 1 sale, newest 2026-08-24 at $854
+- **CGC 9.5**: 1 sale, newest 2026-03-09 at $225
+- **CGC 9**: 3 sales, newest 2026-10-18 at $216
+- **CGC 8.5**: 3 sales, newest 2026-03-07 at $65
+- **CGC 8**: 6 sales, newest 2026-11-14 at $255
+- **CGC 7**: 3 sales, newest 2026-09-10 at $20
+- **BGS 9**: 1 sale, newest 2025-02-03 at $26
 - **BGS 8.5**: 1 sale, newest 2026-09-23 at $128
-- **CGC 6**: 2 sales, newest 2026-11-22 at $50
-- **CGC 7.5**: 3 sales, newest 2026-11-09 at $129
+- **CGC 4.5**: 1 sale, newest 2025-09-21 at $18
+- **CGC 5**: 1 sale, newest 2026-04-12 at $28
+- **CGC 6**: 4 sales, newest 2026-11-22 at $50
+- **CGC 6.5**: 1 sale, newest 2024-09-27 at $20
+- **CGC 7.5**: 4 sales, newest 2026-11-09 at $129
+- **CGC Authentic**: 1 sale, newest 2026-12-13 at $70
+- **CGC Pristine 10**: 1 sale, newest 2026-05-10 at $3,050
+- **SGC 8**: 1 sale, newest 2022-10-11 at $34
+- **SGC 8.5**: 1 sale, newest 2023-06-14 at $30
 
 ## 2010 Pokémon Unleashed Holo Kingdra #85
 `kingdra-unleashed-holo-85` · checked 2026-12-18 · https://alt.xyz/itm/69dcbe6c-6ff5-4e6f-98e0-44028c41bb28/sold, https://alt.xyz/itm/88284a47-ca1c-45ce-b871-aaf0a1533b3a/sold

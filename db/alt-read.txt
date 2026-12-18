@@ -9021,3 +9021,5 @@ scizor-undaunted-holo-7 | ONEREAD-DONE | 2026-12-18 | replaced 29 sales (last 12
 scizor-undaunted-holo-84 | ONEREAD-DONE | 2026-12-18 | replaced 66 sales (last 12 months + Alt's span per grade) with 164 from Alt; pop 37 grades
 raikou-suicune-legend-unleashed-holo-93 | ONEREAD-DONE | 2026-12-18 | replaced 22 sales (last 12 months + Alt's span per grade) with 114 from Alt; pop 34 grades
 haxorus-japanese-promo-121 | ONEREAD-DONE | 2026-12-18 | replaced 2 sales (last 12 months + Alt's span per grade) with 9 from Alt; pop 13 grades
+gliscor-undaunted-promo-cracked-ice-holo-490 | ONEREAD-DONE | 2026-12-18 | replaced 2 sales (last 12 months + Alt's span per grade) with 11 from Alt; pop 5 grades
+blastoise-unleashed-cracked-ice-holo-13 | ONEREAD-DONE | 2026-12-18 | replaced 41 sales (last 12 months + Alt's span per grade) with 110 from Alt; pop 31 grades

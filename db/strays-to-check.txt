@@ -1231,3 +1231,6 @@ scizor-undaunted-holo-84 | PSA 10 | $600 | 2022-10-23 | Alt-reported eBay (best 
 scizor-undaunted-holo-84 | PSA 10 | $510 | 2022-02-07 | Alt-reported eBay (auction) | grade median $3,120 | OPEN
 raikou-suicune-legend-unleashed-holo-93 | PSA 6 | $18 | 2023-06-21 | Alt-reported eBay (auction) | grade median $95 | OPEN
 haxorus-japanese-promo-121 | PSA 10 | $84 | 2024-07-28 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $712 | OPEN
+blastoise-unleashed-cracked-ice-holo-13 | PSA 8 | $34 | 2025-11-03 | Alt-reported eBay (auction) | grade median $155 | OPEN
+blastoise-unleashed-cracked-ice-holo-13 | PSA 10 | $300 | 2024-11-10 | Alt-reported eBay (auction) | grade median $3,660 | OPEN
+blastoise-unleashed-cracked-ice-holo-13 | PSA 10 | $325 | 2024-10-13 | Alt-reported eBay (auction) | grade median $3,660 | OPEN
