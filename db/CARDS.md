@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 361824 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 362233 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -69173,13 +69173,57 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 3 sales, newest 2026-11-15 at $365
 
 ## 2010 Pokémon Heartgold Soulsilver Holo Arcanine #1
-`arcanine-holo-1` · checked 2026-12-17 · https://alt.xyz/itm/cd3533a1-c36d-427e-b08a-4d5c6bdbb8f5/sold
+`arcanine-holo-1` · checked 2026-12-18 · https://alt.xyz/itm/cd3533a1-c36d-427e-b08a-4d5c6bdbb8f5/sold, https://alt.xyz/itm/9f8f1a37-97e5-44ea-bcba-ee86bf191208/sold
 
-- **PSA 8**: 3 sales, newest 2026-11-15 at $306
-- **PSA 7**: 1 sale, newest 2026-10-24 at $180
-- **CGC 9**: 1 sale, newest 2026-09-20 at $65
-- **CGC 8.5**: 2 sales, newest 2026-11-25 at $86
-- **CGC 8**: 1 sale, newest 2026-12-07 at $56
+- **PSA 10**: 14 sales, newest 2026-11-16 at $5,300
+- **PSA 9**: 15 sales, newest 2026-12-09 at $412
+- **PSA 8**: 14 sales, newest 2026-12-08 at $250
+- **PSA 7**: 15 sales, newest 2026-12-14 at $120
+- **PSA 6**: 12 sales, newest 2026-12-10 at $80
+- **PSA 5**: 15 sales, newest 2026-12-13 at $63
+- **PSA 4**: 14 sales, newest 2026-11-03 at $65
+- **PSA 3**: 16 sales, newest 2026-10-12 at $54
+- **PSA 2**: 16 sales, newest 2026-12-04 at $60
+- **PSA 1**: 14 sales, newest 2026-12-13 at $134
+- **CGC 10**: 14 sales, newest 2026-11-13 at $686
+- **CGC 9.5**: 7 sales, newest 2026-06-23 at $450
+- **CGC 9**: 16 sales, newest 2026-11-17 at $289
+- **CGC 8.5**: 14 sales, newest 2026-12-02 at $155
+- **CGC 8**: 15 sales, newest 2026-12-12 at $120
+- **CGC 7**: 16 sales, newest 2026-12-13 at $75
+- **BGS 9.5**: 12 sales, newest 2026-08-16 at $1,650
+- **BGS 9**: 14 sales, newest 2026-09-25 at $343
+- **BGS 8.5**: 16 sales, newest 2026-11-20 at $134
+- **BGS 8**: 11 sales, newest 2026-11-18 at $160
+- **BGS 4.5**: 2 sales, newest 2024-08-23 at $22
+- **BGS 6**: 1 sale, newest 2025-04-20 at $49
+- **BGS 6.5**: 2 sales, newest 2023-10-15 at $44
+- **BGS 7**: 7 sales, newest 2026-05-28 at $207
+- **BGS 7.5**: 5 sales, newest 2024-11-01 at $60
+- **CGC 2**: 1 sale, newest 2025-06-22 at $25
+- **CGC 3**: 4 sales, newest 2026-11-22 at $31
+- **CGC 3.5**: 2 sales, newest 2026-06-12 at $85
+- **CGC 4**: 8 sales, newest 2026-12-17 at $59
+- **CGC 4.5**: 4 sales, newest 2025-04-20 at $30
+- **CGC 5**: 9 sales, newest 2026-12-13 at $37
+- **CGC 5.5**: 10 sales, newest 2026-10-18 at $46
+- **CGC 6**: 15 sales, newest 2026-11-15 at $55
+- **CGC 6.5**: 12 sales, newest 2026-12-13 at $60
+- **CGC 7.5**: 16 sales, newest 2026-12-16 at $85
+- **CGC Authentic**: 3 sales, newest 2026-11-12 at $81
+- **CGC Pristine 10**: 4 sales, newest 2026-08-02 at $2,250
+- **PSA 1.5**: 2 sales, newest 2026-11-18 at $198
+- **PSA 2.5**: 2 sales, newest 2026-06-26 at $170
+- **PSA 7.5**: 1 sale, newest 2021-03-29 at $140
+- **PSA 8.5**: 12 sales, newest 2026-07-21 at $213
+- **SGC 3**: 1 sale, newest 2025-11-06 at $27
+- **SGC 6**: 2 sales, newest 2024-05-13 at $22
+- **SGC 7**: 3 sales, newest 2025-05-22 at $47
+- **SGC 7.5**: 2 sales, newest 2025-07-13 at $85
+- **SGC 8**: 4 sales, newest 2026-10-07 at $120
+- **SGC 8.5**: 1 sale, newest 2026-02-11 at $125
+- **SGC 9**: 1 sale, newest 2023-07-24 at $100
+- **SGC 9.5**: 1 sale, newest 2025-06-04 at $163
 
 ## 2010 Pokémon Heartgold Soulsilver Italian Gyarados #123
 `gyarados-italian-123` · checked 2026-12-17 · https://alt.xyz/itm/3eb24bdd-28f3-47ca-9088-e3aebcf7acb7/sold
