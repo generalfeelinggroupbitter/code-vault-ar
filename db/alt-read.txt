@@ -9436,3 +9436,5 @@ metagross-hs-unleashed-reverse-holo-4 | ONEREAD-DONE | 2026-12-19 | replaced 2 s
 burned-tower-undaunted-71 | ONEREAD-DONE | 2026-12-19 | replaced 2 sales (last 12 months + Alt's span per grade) with 22 from Alt; pop 14 grades
 poliwrath-hs-unleashed-reverse-holo-21 | ONEREAD-DONE | 2026-12-19 | replaced 2 sales (last 12 months + Alt's span per grade) with 4 from Alt; pop 4 grades
 electrode-hs-triumphant-reverse-holo-34 | ONEREAD-DONE | 2026-12-19 | replaced 2 sales (last 12 months + Alt's span per grade) with 9 from Alt; pop 8 grades
+magmortar-hs-unleashed-reverse-holo-2 | ONEREAD-DONE | 2026-12-19 | replaced 3 sales (last 12 months + Alt's span per grade) with 7 from Alt; pop 11 grades
+vaporeon-undaunted-41 | ONEREAD-DONE | 2026-12-19 | replaced 5 sales (last 12 months + Alt's span per grade) with 25 from Alt; pop 23 grades

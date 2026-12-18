@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 366215 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 366239 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -69262,10 +69262,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 1 sale, newest 2024-08-18 at $109
 
 ## 2010 Pokémon Heartgold and Soulsilver Undaunted Vaporeon #41
-`vaporeon-undaunted-41` · checked 2026-12-17 · https://alt.xyz/itm/043f7f4e-4998-4916-90c8-256743940922/sold
+`vaporeon-undaunted-41` · checked 2026-12-19 · https://alt.xyz/itm/043f7f4e-4998-4916-90c8-256743940922/sold, https://alt.xyz/itm/2acc3560-f52b-4108-b590-0683a2838a82/sold
 
-- **PSA 9**: 4 sales, newest 2026-12-11 at $52
+- **PSA 10**: 4 sales, newest 2025-11-06 at $90
+- **PSA 9**: 10 sales, newest 2026-12-11 at $52
+- **PSA 8**: 2 sales, newest 2026-06-22 at $20
+- **PSA 7**: 4 sales, newest 2026-10-05 at $12
+- **CGC 10**: 1 sale, newest 2025-07-27 at $47
 - **CGC 9**: 1 sale, newest 2026-11-22 at $59
+- **CGC 8**: 1 sale, newest 2025-01-05 at $8
+- **CGC 7.5**: 2 sales, newest 2026-11-08 at $28
 
 ## 2010 Pokémon Heartgold and Soulsilver Unleashed Blastoise #13
 `blastoise-unleashed-13` · checked 2026-12-18 · https://alt.xyz/itm/cc36d6f0-f505-4fc4-b710-b6ada131a6ad/sold, https://alt.xyz/itm/1a97f5aa-d242-4f12-a41b-bee53482c4c1/sold
@@ -70301,9 +70307,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 2 sales, newest 2026-04-23 at $16
 
 ## 2010 Pokémon Hs Unleashed Reverse Holo Magmortar #2
-`magmortar-hs-unleashed-reverse-holo-2` · checked 2026-12-17 · https://alt.xyz/itm/1efeb88b-7bb6-4cd3-9bb5-b5c7fdaaddfe/sold
+`magmortar-hs-unleashed-reverse-holo-2` · checked 2026-12-19 · https://alt.xyz/itm/1efeb88b-7bb6-4cd3-9bb5-b5c7fdaaddfe/sold, https://alt.xyz/itm/2f91c3fd-3d80-40bd-b551-ba35a6b7fe50/sold
 
+- **PSA 10**: 2 sales, newest 2026-06-22 at $735
 - **PSA 9**: 1 sale, newest 2026-09-28 at $128
+- **PSA 7**: 1 sale, newest 2022-11-20 at $15
+- **PSA 6**: 1 sale, newest 2025-02-16 at $6
 - **CGC 8.5**: 1 sale, newest 2026-10-04 at $60
 - **CGC 6.5**: 1 sale, newest 2026-10-16 at $50
 
