@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 353369 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 353426 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -67962,37 +67962,47 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 2 sales, newest 2026-11-16 at $161
 
 ## 2010 Pokémon Heartgold and Soulsilver Undaunted Holo Deoxys/Rayquaza Legend #90
-`deoxys-rayquaza-legend-undaunted-holo-90` · checked 2026-12-17 · https://alt.xyz/itm/41b6b036-e513-4908-ac26-759bbe5511f6/sold
+`deoxys-rayquaza-legend-undaunted-holo-90` · checked 2026-12-18 · https://alt.xyz/itm/41b6b036-e513-4908-ac26-759bbe5511f6/sold, https://alt.xyz/itm/1246aee6-2c17-4dd7-85df-1980648372dd/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-29 at $16,200
-- **PSA 9**: 3 sales, newest 2026-10-29 at $2,700
-- **PSA 8**: 13 sales, newest 2026-12-06 at $560
-- **PSA 7**: 8 sales, newest 2026-11-22 at $504
-- **PSA 6**: 5 sales, newest 2026-12-16 at $200
-- **PSA 5**: 1 sale, newest 2026-10-11 at $275
-- **PSA 4**: 1 sale, newest 2026-12-14 at $150
-- **PSA 1**: 1 sale, newest 2026-10-12 at $240
-- **CGC 8.5**: 2 sales, newest 2026-11-12 at $532
-- **CGC 8**: 3 sales, newest 2026-12-13 at $290
+- **PSA 10**: 6 sales, newest 2026-10-29 at $16,200
+- **PSA 9**: 16 sales, newest 2026-10-29 at $2,700
+- **PSA 8**: 15 sales, newest 2026-12-06 at $560
+- **PSA 7**: 12 sales, newest 2026-11-22 at $504
+- **PSA 6**: 15 sales, newest 2026-12-16 at $200
+- **PSA 5**: 9 sales, newest 2026-10-11 at $275
+- **PSA 4**: 5 sales, newest 2026-12-14 at $150
+- **PSA 2**: 1 sale, newest 2025-06-05 at $66
+- **PSA 1**: 2 sales, newest 2026-10-12 at $240
+- **CGC 10**: 1 sale, newest 2026-02-11 at $1,500
+- **CGC 9.5**: 2 sales, newest 2026-03-03 at $713
+- **CGC 9**: 2 sales, newest 2025-10-17 at $500
+- **CGC 8.5**: 5 sales, newest 2026-11-12 at $532
+- **CGC 8**: 5 sales, newest 2026-12-13 at $290
+- **BGS 9**: 1 sale, newest 2024-05-03 at $250
+- **BGS 8.5**: 2 sales, newest 2024-05-19 at $62
+- **BGS 7**: 1 sale, newest 2026-03-21 at $235
 - **CGC 3**: 1 sale, newest 2026-11-16 at $150
-- **CGC 7.5**: 1 sale, newest 2026-10-16 at $500
+- **CGC 6.5**: 1 sale, newest 2025-04-10 at $60
+- **CGC 7.5**: 3 sales, newest 2026-10-16 at $500
+- **CGC Authentic**: 1 sale, newest 2025-08-04 at $126
+- **PSA 7.5**: 1 sale, newest 2026-08-27 at $600
 - **PSA 8.5**: 1 sale, newest 2026-11-22 at $484
+- **TAG 7**: 1 sale, newest 2026-03-12 at $214
 
 ## 2010 Pokémon Heartgold and Soulsilver Undaunted Holo Espeon #2
-`espeon-undaunted-holo-2` · checked 2026-12-17 · https://alt.xyz/itm/15abadf9-4489-4cdf-88ca-365e69c3af35/sold, https://alt.xyz/itm/fb8318a5-ccc1-43fc-a336-f09c22df6c44/sold
+`espeon-undaunted-holo-2` · checked 2026-12-18 · https://alt.xyz/itm/15abadf9-4489-4cdf-88ca-365e69c3af35/sold, https://alt.xyz/itm/fb8318a5-ccc1-43fc-a336-f09c22df6c44/sold, https://alt.xyz/itm/e3d4669d-17e9-4da4-a60c-42f6c9b2dbf5/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-01 at $660
-- **PSA 9**: 11 sales, newest 2026-11-15 at $552
-- **PSA 8**: 8 sales, newest 2026-12-16 at $218
-- **PSA 7**: 6 sales, newest 2026-12-14 at $166
-- **PSA 6**: 7 sales, newest 2026-11-16 at $66
-- **PSA 5**: 2 sales, newest 2026-10-30 at $90
-- **CGC 9.5**: 1 sale, newest 2026-10-02 at $322
-- **CGC 9**: 3 sales, newest 2026-11-19 at $217
-- **CGC 8.5**: 3 sales, newest 2026-11-22 at $113
-- **CGC 8**: 1 sale, newest 2026-11-16 at $121
-- **CGC 7**: 2 sales, newest 2026-11-15 at $56
-- **BGS 8.5**: 2 sales, newest 2026-11-05 at $391
+- **PSA 10**: 11 sales, newest 2026-11-01 at $660
+- **PSA 9**: 15 sales, newest 2026-10-13 at $390
+- **PSA 8**: 3 sales, newest 2026-10-21 at $185
+- **PSA 7**: 2 sales, newest 2026-09-01 at $80
+- **PSA 6**: 1 sale, newest 2026-10-14 at $43
+- **PSA 4**: 1 sale, newest 2023-06-25 at $9
+- **CGC 10**: 1 sale, newest 2023-11-03 at $30
+- **CGC 9**: 1 sale, newest 2023-12-03 at $15
+- **CGC 7**: 1 sale, newest 2026-10-25 at $12
+- **BGS 8.5**: 1 sale, newest 2026-09-03 at $200
+- **CGC 6.5**: 1 sale, newest 2026-09-08 at $35
 
 ## 2010 Pokémon Heartgold and Soulsilver Undaunted Holo Forretress #3
 `forretress-undaunted-holo-3` · checked 2026-12-17 · https://alt.xyz/itm/35cccf60-2ec7-40fb-99bc-3b1a18215f26/sold
