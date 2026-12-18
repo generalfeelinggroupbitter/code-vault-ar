@@ -9210,3 +9210,5 @@ porygon2-japanese-clash-at-summit-1st-edition-reverse-holo-66 | ONEREAD-DONE | 2
 garchomp-c-world-championships-promo-60 | ONEREAD-DONE | 2026-12-18 | replaced 2 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 13 grades
 alph-lithograph-japanese-reviving-legends-1st-edition-81 | ONEREAD-DONE | 2026-12-18 | replaced 5 sales (last 12 months + Alt's span per grade) with 31 from Alt; pop 18 grades
 pichu-reverse-holo-28 | ONEREAD-DONE | 2026-12-18 | replaced 10 sales (last 12 months + Alt's span per grade) with 37 from Alt; pop 21 grades
+tropical-tidal-wave-star-german-promo-hgss18 | ONEREAD-DONE | 2026-12-18 | replaced 2 sales (last 12 months + Alt's span per grade) with 31 from Alt; pop 17 grades
+entei-raikou-legend-japanese-solulsilver-reviving-legends-1st-edition-63 | ONEREAD-DONE | 2026-12-18 | replaced 26 sales (last 12 months + Alt's span per grade) with 70 from Alt; pop 27 grades

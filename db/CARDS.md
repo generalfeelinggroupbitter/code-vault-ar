@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 360621 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 360694 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -67383,14 +67383,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-09-13 at $13
 
 ## 2010 Pokémon Heartgold and Solulsilver Reviving Legends Japanese 1st Edition Entei/Raikou Legend #63
-`entei-raikou-legend-japanese-solulsilver-reviving-legends-1st-edition-63` · checked 2026-12-17 · https://alt.xyz/itm/3fee0884-2ff1-4166-8531-ae00a9b63c88/sold
+`entei-raikou-legend-japanese-solulsilver-reviving-legends-1st-edition-63` · checked 2026-12-18 · https://alt.xyz/itm/3fee0884-2ff1-4166-8531-ae00a9b63c88/sold, https://alt.xyz/itm/41c7bdc6-23f1-43e2-831f-6d77bd11d500/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-14 at $650
-- **PSA 9**: 12 sales, newest 2026-11-10 at $255
-- **PSA 8**: 2 sales, newest 2026-12-06 at $70
-- **PSA 7**: 3 sales, newest 2026-12-06 at $72
-- **PSA 6**: 1 sale, newest 2026-11-21 at $111
+- **PSA 10**: 12 sales, newest 2026-11-19 at $516
+- **PSA 9**: 16 sales, newest 2026-11-10 at $255
+- **PSA 8**: 11 sales, newest 2026-12-06 at $70
+- **PSA 7**: 10 sales, newest 2026-12-06 at $72
+- **PSA 6**: 3 sales, newest 2026-11-21 at $111
+- **PSA 5**: 4 sales, newest 2026-10-28 at $41
+- **PSA 4**: 1 sale, newest 2025-05-21 at $21
+- **PSA 1**: 1 sale, newest 2024-07-30 at $50
+- **CGC 10**: 1 sale, newest 2025-10-09 at $93
+- **CGC 9**: 1 sale, newest 2026-03-22 at $132
+- **CGC 8.5**: 2 sales, newest 2026-06-15 at $91
+- **CGC 8**: 1 sale, newest 2025-01-12 at $26
+- **BGS 9.5**: 1 sale, newest 2023-08-23 at $407
 - **BGS 8.5**: 1 sale, newest 2026-09-29 at $61
+- **BGS 7.5**: 1 sale, newest 2026-08-17 at $51
+- **BGS Black Label 10**: 2 sales, newest 2025-07-03 at $1,122
+- **CGC 6**: 1 sale, newest 2026-07-28 at $71
+- **CGC Pristine 10**: 1 sale, newest 2026-09-22 at $899
 
 ## 2010 Pokémon Heartgold and Soulsilver Black Star Promo Holo Ho-Oh #HGSS01
 `ho-oh-star-promo-holo-hgss01` · checked 2026-12-18 · https://alt.xyz/itm/0e7194bb-465e-4e08-8d40-71040b19df94/sold, https://alt.xyz/itm/6b6f0de5-5a46-4761-b7d1-d86e6000a0c0/sold
@@ -67424,10 +67436,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-10-20 at $421
 
 ## 2010 Pokémon Heartgold and Soulsilver Black Star Promos German 2010 World Championships Tropical Tidal Wave #HGSS18
-`tropical-tidal-wave-star-german-promo-hgss18` · checked 2026-12-17 · https://alt.xyz/itm/f2250729-d758-4a13-9dd7-f39a93ad46d4/sold
+`tropical-tidal-wave-star-german-promo-hgss18` · checked 2026-12-18 · https://alt.xyz/itm/f2250729-d758-4a13-9dd7-f39a93ad46d4/sold, https://alt.xyz/itm/06ae63f9-4853-433f-b58f-9448d4bfc6ac/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-28 at $860
-- **PSA 8**: 1 sale, newest 2026-10-11 at $349
+- **PSA 10**: 7 sales, newest 2026-10-28 at $860
+- **PSA 9**: 4 sales, newest 2025-09-14 at $190
+- **PSA 8**: 5 sales, newest 2026-10-11 at $349
+- **PSA 7**: 2 sales, newest 2024-03-24 at $38
+- **CGC 10**: 7 sales, newest 2025-04-13 at $225
+- **CGC 9.5**: 2 sales, newest 2026-06-03 at $275
+- **CGC 9**: 1 sale, newest 2024-08-12 at $133
+- **CGC 8**: 2 sales, newest 2026-08-26 at $263
+- **CGC 6.5**: 1 sale, newest 2025-07-27 at $50
 
 ## 2010 Pokémon Heartgold and Soulsilver Black Star Promos German Latias Cosmos Holo P #HGSS10CSM
 `latias-cosmos-holo-p-star-german-promo-cosmos-holo-hgss10csm` · checked 2026-12-17 · https://alt.xyz/itm/e859d95e-f276-4f82-906b-53f0250e74b7/sold
