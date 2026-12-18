@@ -17,22 +17,16 @@
  "certs": {},
  "sales": [
   {
-   "d": "2026-12-08",
-   "g": "PSA 8",
-   "usd": 173,
-   "v": "Alt-reported eBay (auction)"
+   "d": "2026-11-22",
+   "g": "CGC 7",
+   "usd": 35,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
   },
   {
-   "d": "2026-10-24",
-   "g": "PSA 7",
-   "usd": 300,
-   "v": "Alt-reported eBay (auction)"
-  },
-  {
-   "d": "2026-10-15",
-   "g": "PSA 9",
-   "usd": 1200,
-   "v": "Alt-reported eBay (auction)"
+   "d": "2026-11-15",
+   "g": "CGC 7",
+   "usd": 11,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
   },
   {
    "d": "2026-10-12",
@@ -47,9 +41,15 @@
    "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
   },
   {
-   "d": "2026-10-03",
-   "g": "PSA 9",
-   "usd": 1100,
+   "d": "2026-09-29",
+   "g": "CGC Authentic",
+   "usd": 25,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-04-12",
+   "g": "CGC 6.5",
+   "usd": 25,
    "v": "Alt-reported eBay (best offer)"
   }
  ],
@@ -58,8 +58,51 @@
  ],
  "sources": [
   "https://alt.xyz/itm/2705d998-b81f-41c8-8949-0930c01ca580/sold",
-  "https://alt.xyz/itm/56fffaf7-1992-4b3e-80a0-09a24157297e/sold"
+  "https://alt.xyz/itm/56fffaf7-1992-4b3e-80a0-09a24157297e/sold",
+  "https://alt.xyz/itm/d7ed6ca7-c16c-452d-b23a-f0b7ee078f5c/sold"
  ],
  "note": "Era sweep 2010 (HGSS era): new card from Alt sold listings (90 days, $50+). The Miner gives it its full read.",
- "asOf": "2026-12-17"
+ "asOf": "2026-12-19",
+ "pop": [
+  [
+   "CGC 9.5",
+   1
+  ],
+  [
+   "CGC 9",
+   2
+  ],
+  [
+   "CGC 8.5",
+   3
+  ],
+  [
+   "CGC 8",
+   1
+  ],
+  [
+   "CGC 7.5",
+   2
+  ],
+  [
+   "CGC 7",
+   2
+  ],
+  [
+   "CGC 6.5",
+   1
+  ],
+  [
+   "CGC 6",
+   2
+  ],
+  [
+   "CGC 5",
+   1
+  ],
+  [
+   "CGC Authentic",
+   1
+  ]
+ ]
 }
