@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 363903 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 363936 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -71910,12 +71910,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9.5**: 2 sales, newest 2026-12-01 at $100
 
 ## 2010 Triumphant English Triumphant Prerelease Promo Electivire #20
-`electivire-triumphant-promo-prerelease-20` · checked 2026-12-17 · https://alt.xyz/itm/1d69e4f9-3c80-4f33-81a5-33b79fd0a117/sold
+`electivire-triumphant-promo-prerelease-20` · checked 2026-12-18 · https://alt.xyz/itm/1d69e4f9-3c80-4f33-81a5-33b79fd0a117/sold, https://alt.xyz/itm/113076a8-821d-4ac6-ac4a-90dd352fe701/sold
 
-- **CGC 10**: 1 sale, newest 2026-12-02 at $310
-- **CGC 9**: 2 sales, newest 2026-10-12 at $72
-- **CGC 8.5**: 1 sale, newest 2026-10-16 at $60
-- **CGC 8**: 1 sale, newest 2026-11-08 at $59
+- **CGC 10**: 8 sales, newest 2026-12-02 at $310
+- **CGC 9.5**: 3 sales, newest 2026-05-28 at $68
+- **CGC 9**: 8 sales, newest 2026-10-12 at $72
+- **CGC 8.5**: 6 sales, newest 2026-11-08 at $43
+- **CGC 8**: 2 sales, newest 2026-11-08 at $59
+- **CGC 7**: 1 sale, newest 2026-04-12 at $20
+- **CGC 6**: 1 sale, newest 2026-12-13 at $34
+- **CGC 6.5**: 1 sale, newest 2026-11-29 at $30
+- **CGC 7.5**: 1 sale, newest 2026-04-05 at $25
+- **CGC Authentic**: 3 sales, newest 2026-08-05 at $22
+- **CGC Pristine 10**: 4 sales, newest 2026-10-18 at $1,470
 
 ## 2010 Tyranitar Constructed Starter Deck Japanese 1st Edition Holo Tyranitar #9
 `tyranitar-japanese-constructed-starter-deck-1st-edition-holo-9` · checked 2026-12-18 · https://alt.xyz/itm/9d231051-cac5-4c21-a1f2-559f0a779aad/sold, https://alt.xyz/itm/107c7755-44c0-4bf7-8043-163cf13ee39a/sold
