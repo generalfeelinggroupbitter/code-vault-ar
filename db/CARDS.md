@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 360332 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 360433 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -65681,9 +65681,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 3 sales, newest 2026-11-23 at $499
 
 ## 2010 Arceus English Crosshatch Holo (Cross. Holo) Pokémon League Expert Belt #87
-`expert-belt-arceus-holo-87` · checked 2026-12-17 · https://alt.xyz/itm/b7b6f507-68b5-4add-abd2-2df60931952f/sold
+`expert-belt-arceus-holo-87` · checked 2026-12-18 · https://alt.xyz/itm/b7b6f507-68b5-4add-abd2-2df60931952f/sold, https://alt.xyz/itm/67e84aaf-720b-4c5a-ada1-c515ba391fbe/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-13 at $163
+- **PSA 10**: 5 sales, newest 2026-12-13 at $163
+- **PSA 9**: 4 sales, newest 2026-10-12 at $50
+- **PSA 8**: 2 sales, newest 2026-10-22 at $26
+- **PSA 7**: 1 sale, newest 2025-09-30 at $5
+- **CGC 10**: 8 sales, newest 2026-04-11 at $23
+- **CGC 9.5**: 1 sale, newest 2025-11-30 at $4
+- **CGC 9**: 2 sales, newest 2026-06-11 at $10
+- **CGC 8.5**: 1 sale, newest 2025-10-25 at $4
+- **CGC Pristine 10**: 1 sale, newest 2025-11-30 at $9
 
 ## 2010 Arceus English Crosshatch Holo (Cross. Holo) Pokémon League Spiritomb #32
 `spiritomb-arceus-holo-32` · checked 2026-12-18 · https://alt.xyz/itm/8c271e01-c84d-4ce8-a4f7-c2fc7c189324/sold, https://alt.xyz/itm/36013990-abcf-4c98-926c-0f16f1681d33/sold
@@ -70099,13 +70107,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 2 sales, newest 2026-08-30 at $67
 
 ## 2010 Pokémon Legend Promo Japanese '10 World Championship Holo Ho-Oh #048
-`ho-oh-japanese-legend-promo-holo-48` · checked 2026-12-17 · https://alt.xyz/itm/55f5267f-0e9f-459f-a6d0-4fc9eaedb719/sold
+`ho-oh-japanese-legend-promo-holo-48` · checked 2026-12-18 · https://alt.xyz/itm/55f5267f-0e9f-459f-a6d0-4fc9eaedb719/sold, https://alt.xyz/itm/56fd7c9f-bf73-4831-a9e7-f21a074e32c5/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-16 at $513
-- **PSA 8**: 2 sales, newest 2026-11-30 at $80
-- **PSA 7**: 1 sale, newest 2026-10-08 at $75
+- **PSA 9**: 16 sales, newest 2026-09-14 at $330
+- **PSA 8**: 16 sales, newest 2026-11-30 at $80
+- **PSA 7**: 8 sales, newest 2026-10-08 at $75
+- **PSA 6**: 2 sales, newest 2024-08-18 at $19
+- **PSA 4**: 1 sale, newest 2022-10-16 at $9
 - **PSA 3**: 1 sale, newest 2026-10-27 at $71
-- **BGS 8.5**: 1 sale, newest 2026-10-01 at $92
+- **CGC 10**: 7 sales, newest 2026-04-19 at $200
+- **CGC 9.5**: 1 sale, newest 2026-02-15 at $56
+- **CGC 8.5**: 2 sales, newest 2024-09-03 at $16
+- **CGC 8**: 4 sales, newest 2026-02-05 at $57
+- **BGS 10**: 8 sales, newest 2025-01-17 at $200
+- **BGS 9.5**: 4 sales, newest 2024-08-15 at $46
+- **BGS 9**: 2 sales, newest 2023-04-02 at $74
+- **BGS 8.5**: 2 sales, newest 2026-10-01 at $92
+- **BGS 7**: 1 sale, newest 2023-10-15 at $19
+- **BGS Black Label 10**: 3 sales, newest 2025-05-25 at $1,324
+- **CGC 5.5**: 1 sale, newest 2025-09-07 at $10
+- **CGC Authentic**: 2 sales, newest 2025-10-12 at $16
+- **CGC Pristine 10**: 3 sales, newest 2026-04-08 at $500
+- **Factory Sealed**: 1 sale, newest 2026-05-11 at $700
 
 ## 2010 Pokémon Legend Promo Japanese Holo Shiny Pokémon Present Campaign Lugia #66
 `lugia-japanese-legend-promo-holo-66` · checked 2026-12-18 · https://alt.xyz/itm/f23c7b6e-b568-4e75-8b24-d5729a987af9/sold, https://alt.xyz/itm/4a814e68-03fb-40d8-81f3-293caf9c5531/sold
