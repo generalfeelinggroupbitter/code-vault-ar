@@ -38,14 +38,55 @@
    "g": "CGC 7.5",
    "usd": 78125,
    "v": "Alt-reported Heritage (auction)"
+  },
+  {
+   "d": "2026-05-12",
+   "g": "CGC 8.5",
+   "usd": 31000,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-04-16",
+   "g": "CGC 8",
+   "usd": 27500,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2025-10-30",
+   "g": "CGC 8",
+   "usd": 45174,
+   "v": "Alt-reported Alt (auction)"
   }
  ],
  "searched": [
   "Alt"
  ],
  "sources": [
-  "https://alt.xyz/itm/d86347bd-3aac-4b73-95ee-7f182aeef08a/sold"
+  "https://alt.xyz/itm/d86347bd-3aac-4b73-95ee-7f182aeef08a/sold",
+  "https://alt.xyz/itm/85e994f6-4a26-4e5d-a800-18ef7d20dda4/sold"
  ],
  "note": "Era sweep 2010 (HGSS era): new card from Alt sold listings (90 days, $50+). The Miner gives it its full read.",
- "asOf": "2026-12-17"
+ "asOf": "2026-12-18",
+ "pop": [
+  [
+   "CGC 8",
+   2
+  ],
+  [
+   "CGC 7.5",
+   3
+  ],
+  [
+   "CGC 7",
+   1
+  ],
+  [
+   "CGC 6",
+   1
+  ],
+  [
+   "CGC Authentic",
+   1
+  ]
+ ]
 }

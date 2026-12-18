@@ -8993,3 +8993,5 @@ masters-scroll-legend-promo-holo-55 | ONEREAD-DONE | 2026-12-18 | replaced 6 sal
 lugia-holo-hgss02 | ONEREAD-DONE | 2026-12-18 | replaced 35 sales (last 12 months + Alt's span per grade) with 131 from Alt; pop 28 grades
 masters-key-japanese-legend-promo-holo-68 | ONEREAD-DONE | 2026-12-18 | replaced 2 sales (last 12 months + Alt's span per grade) with 19 from Alt; pop 10 grades
 noctowl-holo-8 | ONEREAD-DONE | 2026-12-18 | replaced 5 sales (last 12 months + Alt's span per grade) with 56 from Alt; pop 20 grades
+gyarados-holo-123 | ONEREAD-DONE | 2026-12-18 | replaced 46 sales (last 12 months + Alt's span per grade) with 333 from Alt; pop 48 grades
+no-1-trainer-world-championships-holo | ONEREAD-DONE | 2026-12-18 | replaced 4 sales (last 12 months + Alt's span per grade) with 7 from Alt; pop 5 grades

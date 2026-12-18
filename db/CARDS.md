@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 351844 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 352134 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -67277,22 +67277,49 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-11-16 at $183
 
 ## 2010 Pokémon Heartgold and Soulsilver Holo Gyarados #123
-`gyarados-holo-123` · checked 2026-12-17 · https://alt.xyz/itm/dd5a183b-6c55-4366-addd-33e7fb089bfd/sold
+`gyarados-holo-123` · checked 2026-12-18 · https://alt.xyz/itm/dd5a183b-6c55-4366-addd-33e7fb089bfd/sold, https://alt.xyz/itm/ca7e3ff2-e968-4dc3-8837-a31289ead92a/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-22 at $156,000
-- **PSA 9**: 9 sales, newest 2026-12-02 at $2,750
-- **PSA 8**: 12 sales, newest 2026-11-22 at $1,025
-- **PSA 7**: 3 sales, newest 2026-11-28 at $510
-- **PSA 6**: 9 sales, newest 2026-11-25 at $285
-- **PSA 5**: 4 sales, newest 2026-12-06 at $285
-- **PSA 4**: 1 sale, newest 2026-09-23 at $120
-- **PSA 2**: 1 sale, newest 2026-10-07 at $155
-- **PSA 1**: 1 sale, newest 2026-10-07 at $250
-- **CGC 9**: 1 sale, newest 2026-11-22 at $660
-- **CGC 8**: 1 sale, newest 2026-11-29 at $312
-- **CGC 7**: 1 sale, newest 2026-09-29 at $340
-- **BGS 9**: 1 sale, newest 2026-10-04 at $2,050
-- **PSA 8.5**: 1 sale, newest 2026-11-29 at $1,590
+- **PSA 10**: 14 sales, newest 2026-12-16 at $3,700
+- **PSA 9**: 15 sales, newest 2026-12-13 at $480
+- **PSA 8**: 15 sales, newest 2026-12-15 at $270
+- **PSA 7**: 11 sales, newest 2026-12-13 at $152
+- **PSA 6**: 16 sales, newest 2026-12-15 at $141
+- **PSA 5**: 16 sales, newest 2026-12-11 at $100
+- **PSA 4**: 16 sales, newest 2026-11-29 at $70
+- **PSA 3**: 12 sales, newest 2026-11-22 at $73
+- **PSA 2**: 10 sales, newest 2026-11-29 at $82
+- **PSA 1**: 14 sales, newest 2026-12-06 at $200
+- **CGC 10**: 16 sales, newest 2026-12-11 at $1,350
+- **CGC 9.5**: 9 sales, newest 2026-11-02 at $750
+- **CGC 9**: 16 sales, newest 2026-12-09 at $350
+- **CGC 8.5**: 15 sales, newest 2026-12-15 at $239
+- **CGC 8**: 16 sales, newest 2026-10-18 at $200
+- **CGC 7**: 10 sales, newest 2026-08-16 at $132
+- **BGS 10**: 3 sales, newest 2024-03-07 at $615
+- **BGS 9.5**: 13 sales, newest 2026-11-14 at $2,600
+- **BGS 9**: 15 sales, newest 2026-10-09 at $400
+- **BGS 8.5**: 14 sales, newest 2026-12-07 at $225
+- **BGS 8**: 4 sales, newest 2026-07-23 at $186
+- **BGS 5.5**: 1 sale, newest 2023-03-10 at $19
+- **BGS 6.5**: 1 sale, newest 2024-07-07 at $26
+- **BGS 7**: 3 sales, newest 2026-06-16 at $165
+- **BGS 7.5**: 2 sales, newest 2026-08-03 at $130
+- **CGC 4.5**: 1 sale, newest 2026-12-14 at $140
+- **CGC 5**: 3 sales, newest 2026-08-22 at $150
+- **CGC 5.5**: 6 sales, newest 2026-10-25 at $106
+- **CGC 6**: 3 sales, newest 2026-10-18 at $150
+- **CGC 6.5**: 4 sales, newest 2026-11-13 at $110
+- **CGC 7.5**: 13 sales, newest 2026-12-01 at $165
+- **CGC Authentic**: 5 sales, newest 2026-12-06 at $204
+- **CGC Pristine 10**: 7 sales, newest 2026-07-19 at $3,175
+- **PSA 1.5**: 1 sale, newest 2026-09-02 at $170
+- **PSA 8.5**: 3 sales, newest 2025-09-12 at $330
+- **PSA Authentic**: 2 sales, newest 2026-06-05 at $1,611
+- **SGC 10**: 2 sales, newest 2023-01-04 at $125
+- **SGC 7**: 1 sale, newest 2026-05-06 at $132
+- **SGC 8**: 1 sale, newest 2023-08-26 at $31
+- **SGC 9**: 3 sales, newest 2025-09-04 at $350
+- **SGC 9.5**: 1 sale, newest 2022-02-21 at $95
 
 ## 2010 Pokémon Heartgold and Soulsilver Holo Gyarados #4
 `gyarados-holo-4` · checked 2026-12-17 · https://alt.xyz/itm/c923e35b-0c51-49e2-a8a0-e657c0daa9e3/sold
@@ -69910,9 +69937,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-09-19 at $300
 
 ## 2010 Pokémon World Championships Holo No. 1 Trainer
-`no-1-trainer-world-championships-holo` · checked 2026-12-17 · https://alt.xyz/itm/d86347bd-3aac-4b73-95ee-7f182aeef08a/sold
+`no-1-trainer-world-championships-holo` · checked 2026-12-18 · https://alt.xyz/itm/d86347bd-3aac-4b73-95ee-7f182aeef08a/sold, https://alt.xyz/itm/85e994f6-4a26-4e5d-a800-18ef7d20dda4/sold
 
-- **CGC 8**: 2 sales, newest 2026-12-12 at $45,000
+- **CGC 8.5**: 1 sale, newest 2026-05-12 at $31,000
+- **CGC 8**: 4 sales, newest 2026-12-12 at $45,000
 - **CGC 7**: 1 sale, newest 2026-12-06 at $102,500
 - **CGC 7.5**: 1 sale, newest 2026-09-19 at $78,125
 

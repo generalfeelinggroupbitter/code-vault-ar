@@ -1176,3 +1176,6 @@ lugia-holo-hgss02 | CGC 6.5 | $6 | 2024-12-20 | Alt-reported eBay (auction) | gr
 lugia-holo-hgss02 | CGC 7.5 | $32 | 2024-12-05 | Alt-reported eBay (best offer) | grade median $305 | OPEN
 lugia-holo-hgss02 | CGC 7.5 | $23 | 2024-11-30 | Alt-reported PWCC/Fanatics Collect (best offer) | grade median $305 | OPEN
 lugia-holo-hgss02 | PSA 10 | $714 | 2024-04-13 | Alt-reported Goldin (auction) | grade median $4,762 | OPEN
+gyarados-holo-123 | BGS 7 | $22 | 2023-12-24 | Alt-reported eBay (auction) | grade median $147 | OPEN
+gyarados-holo-123 | PSA 3 | $16 | 2023-06-26 | Alt-reported eBay (auction) | grade median $79 | OPEN
+gyarados-holo-123 | BGS 8.5 | $32 | 2023-05-21 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $209 | OPEN
