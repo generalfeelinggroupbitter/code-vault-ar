@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 357688 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 357768 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -68543,12 +68543,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2026-10-04 at $65
 
 ## 2010 Pokémon Heartgold and Soulsilver Undaunted Reverse Holo Scizor #7
-`scizor-undaunted-reverse-holo-7` · checked 2026-12-17 · https://alt.xyz/itm/9c441d5f-8118-47a9-8594-e9ffc8f644e0/sold
+`scizor-undaunted-reverse-holo-7` · checked 2026-12-18 · https://alt.xyz/itm/9c441d5f-8118-47a9-8594-e9ffc8f644e0/sold, https://alt.xyz/itm/560086b2-9dfb-4ae8-8609-f0c7d535d84b/sold
 
-- **PSA 9**: 1 sale, newest 2026-11-12 at $2,300
-- **PSA 8**: 1 sale, newest 2026-10-21 at $416
+- **PSA 9**: 5 sales, newest 2026-11-12 at $2,300
+- **PSA 8**: 6 sales, newest 2026-10-21 at $416
+- **PSA 7**: 2 sales, newest 2026-01-23 at $36
 - **PSA 6**: 1 sale, newest 2026-12-02 at $150
 - **BGS 8.5**: 1 sale, newest 2026-12-13 at $203
+- **PSA Authentic**: 1 sale, newest 2025-05-15 at $120
 
 ## 2010 Pokémon Heartgold and Soulsilver Undaunted Reverse Holo Scyther #36
 `scyther-undaunted-reverse-holo-36` · checked 2026-12-17 · https://alt.xyz/itm/58b40764-a9f4-4d47-ac6b-6db2e0f1ee83/sold
@@ -70760,19 +70762,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 2 sales, newest 2026-05-08 at $38
 
 ## 2010 Star Pokémon Hs Black Promos Latios #HGSS11CSM
-`latios-star-promo-hgss11csm` · checked 2026-12-17 · https://alt.xyz/itm/9d416799-4680-4ad8-9577-6e00c5167431/sold
+`latios-star-promo-hgss11csm` · checked 2026-12-18 · https://alt.xyz/itm/9d416799-4680-4ad8-9577-6e00c5167431/sold, https://alt.xyz/itm/77251f96-3e23-4137-9c54-cb406362062f/sold
 
-- **PSA 9**: 2 sales, newest 2026-11-19 at $2,328
-- **PSA 8**: 4 sales, newest 2026-11-17 at $775
-- **PSA 7**: 5 sales, newest 2026-11-04 at $302
-- **PSA 6**: 3 sales, newest 2026-11-04 at $220
-- **PSA 5**: 1 sale, newest 2026-11-01 at $91
-- **PSA 1**: 2 sales, newest 2026-11-15 at $80
-- **CGC 9**: 1 sale, newest 2026-11-04 at $405
-- **CGC 8.5**: 5 sales, newest 2026-12-14 at $103
+- **PSA 10**: 1 sale, newest 2024-07-10 at $600
+- **PSA 9**: 13 sales, newest 2026-11-19 at $2,328
+- **PSA 8**: 15 sales, newest 2026-11-17 at $775
+- **PSA 7**: 14 sales, newest 2026-11-04 at $302
+- **PSA 6**: 13 sales, newest 2026-11-04 at $220
+- **PSA 5**: 5 sales, newest 2026-11-01 at $91
+- **PSA 1**: 4 sales, newest 2026-11-15 at $80
+- **CGC 9**: 8 sales, newest 2026-11-04 at $405
+- **CGC 8.5**: 7 sales, newest 2026-12-14 at $103
+- **CGC 8**: 4 sales, newest 2026-08-20 at $160
 - **CGC 7**: 1 sale, newest 2026-11-14 at $79
 - **BGS 8.5**: 1 sale, newest 2026-11-04 at $488
-- **CGC 7.5**: 1 sale, newest 2026-12-05 at $80
+- **CGC 5.5**: 1 sale, newest 2026-10-11 at $35
+- **CGC 6.5**: 1 sale, newest 2026-05-03 at $12
+- **CGC 7.5**: 2 sales, newest 2026-12-05 at $80
+- **CGC Authentic**: 4 sales, newest 2026-10-26 at $40
 
 ## 2010 Star Pokémon Hs Black Promos Tropical Tidal Wave #HGSS18
 `tropical-tidal-wave-star-promo-hgss18` · checked 2026-12-18 · https://alt.xyz/itm/527c590f-5ee2-47c5-8929-ba5a6ed7c775/sold, https://alt.xyz/itm/88fa781e-3c0d-4915-b5cf-652b023a38ee/sold

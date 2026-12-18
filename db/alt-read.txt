@@ -9114,3 +9114,5 @@ shaymin-hs-unleashed-holo-8 | ONEREAD-DONE | 2026-12-18 | replaced 5 sales (last
 gyarados-holo-4 | ONEREAD-DONE | 2026-12-18 | replaced 14 sales (last 12 months + Alt's span per grade) with 103 from Alt; pop 27 grades
 groudon-legend-kyogre-undaunted-holo-87 | ONEREAD-DONE | 2026-12-18 | replaced 26 sales (last 12 months + Alt's span per grade) with 1 from Alt
 gyarados-reverse-holo-123 | ONEREAD-DONE | 2026-12-18 | replaced 21 sales (last 12 months + Alt's span per grade) with 72 from Alt; pop 27 grades
+latios-star-promo-hgss11csm | ONEREAD-DONE | 2026-12-18 | replaced 26 sales (last 12 months + Alt's span per grade) with 94 from Alt; pop 26 grades
+scizor-undaunted-reverse-holo-7 | ONEREAD-DONE | 2026-12-18 | replaced 4 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 6 grades

@@ -1289,3 +1289,14 @@ shaymin-hs-unleashed-holo-8 | PSA 8 | $2 | 2023-03-19 | Alt-reported eBay (aucti
 gyarados-holo-4 | CGC 7.5 | $8 | 2025-01-22 | Alt-reported eBay (auction) | grade median $35 | OPEN
 gyarados-reverse-holo-123 | PSA 9 | $138 | 2023-05-28 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $567 | OPEN
 gyarados-reverse-holo-123 | PSA 6 | $16 | 2023-01-12 | Alt-reported eBay (auction) | grade median $98 | OPEN
+latios-star-promo-hgss11csm | PSA 8 | $61 | 2026-03-07 | Alt-reported eBay (auction) | grade median $275 | OPEN
+latios-star-promo-hgss11csm | PSA 8 | $50 | 2025-09-23 | Alt-reported eBay (best offer) | grade median $275 | OPEN
+latios-star-promo-hgss11csm | PSA 8 | $50 | 2025-09-14 | Alt-reported eBay (auction) | grade median $275 | OPEN
+latios-star-promo-hgss11csm | PSA 8 | $50 | 2025-09-07 | Alt-reported eBay (best offer) | grade median $275 | OPEN
+latios-star-promo-hgss11csm | PSA 7 | $14 | 2025-08-14 | Alt-reported eBay (auction) | grade median $124 | OPEN
+latios-star-promo-hgss11csm | PSA 7 | $13 | 2025-03-23 | Alt-reported eBay (auction) | grade median $124 | OPEN
+latios-star-promo-hgss11csm | PSA 7 | $17 | 2024-06-16 | Alt-reported eBay (best offer) | grade median $124 | OPEN
+latios-star-promo-hgss11csm | PSA 7 | $8 | 2023-11-26 | Alt-reported eBay (auction) | grade median $124 | OPEN
+latios-star-promo-hgss11csm | PSA 7 | $14 | 2023-01-02 | Alt-reported eBay (auction) | grade median $124 | OPEN
+latios-star-promo-hgss11csm | PSA 5 | $7 | 2022-12-11 | Alt-reported eBay (auction) | grade median $32 | OPEN
+scizor-undaunted-reverse-holo-7 | PSA 8 | $12 | 2024-12-26 | Alt-reported Alt (auction) | grade median $54 | OPEN
