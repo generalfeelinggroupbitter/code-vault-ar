@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 366376 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 366394 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -70273,10 +70273,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 5 sales, newest 2026-11-08 at $17
 
 ## 2010 Pokémon Hs Unleashed Holo Wartortle #42
-`wartortle-hs-unleashed-holo-42` · checked 2026-12-17 · https://alt.xyz/itm/fc895828-306a-4a8b-aa34-e03ac63d2e19/sold
+`wartortle-hs-unleashed-holo-42` · checked 2026-12-19 · https://alt.xyz/itm/fc895828-306a-4a8b-aa34-e03ac63d2e19/sold, https://alt.xyz/itm/35f00b17-b29e-4a6a-97ec-ade9d114b911/sold
 
-- **PSA 8**: 1 sale, newest 2026-10-28 at $100
+- **PSA 9**: 7 sales, newest 2026-06-12 at $150
+- **PSA 8**: 6 sales, newest 2026-10-28 at $100
+- **PSA 7**: 1 sale, newest 2023-02-06 at $25
 - **CGC 9**: 1 sale, newest 2026-10-18 at $67
+- **CGC 8**: 2 sales, newest 2026-09-27 at $20
+- **CGC Authentic**: 1 sale, newest 2025-04-06 at $7
 
 ## 2010 Pokémon Hs Unleashed Promos Blastoise #13b95
 `blastoise-hs-unleashed-promo-13b95` · checked 2026-12-17 · https://alt.xyz/itm/ba1f98d0-58b9-4279-adcc-3ab28c97aeef/sold
@@ -70490,9 +70494,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 1 sale, newest 2025-02-21 at $20
 
 ## 2010 Pokémon Japanese Clash At the Summit 1st Edition Magby-Reverse Foil #12
-`magby-reverse-foil-japanese-clash-at-summit-1st-edition-reverse-holo-12` · checked 2026-12-17 · https://alt.xyz/itm/f5c574b4-9daa-4b00-b1f4-f6a192341a6f/sold
+`magby-reverse-foil-japanese-clash-at-summit-1st-edition-reverse-holo-12` · checked 2026-12-19 · https://alt.xyz/itm/f5c574b4-9daa-4b00-b1f4-f6a192341a6f/sold, https://alt.xyz/itm/2505d85e-47cb-40c1-8912-a708f1802b35/sold
 
-- **PSA 9**: 2 sales, newest 2026-10-30 at $59
+- **PSA 10**: 1 sale, newest 2025-12-18 at $62
+- **PSA 9**: 3 sales, newest 2026-12-04 at $19
 
 ## 2010 Pokémon Japanese Clash At the Summit 1st Edition Magmar-Reverse #13
 `magmar-reverse-japanese-clash-at-summit-1st-edition-reverse-holo-13` · checked 2026-12-18 · https://alt.xyz/itm/08619127-7b58-4243-a39c-24b2ea1a58a2/sold, https://alt.xyz/itm/aebb2532-63fe-4e55-98a5-50e07950abcb/sold

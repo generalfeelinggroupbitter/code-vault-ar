@@ -9446,3 +9446,5 @@ growlithe-reverse-holo-65 | ONEREAD-DONE | 2026-12-19 | replaced 2 sales (last 1
 raticate-reverse-foil-japanese-reviving-legends-1st-edition-reverse-holo-55 | ONEREAD-DONE | 2026-12-19 | replaced 2 sales (last 12 months + Alt's span per grade) with 9 from Alt; pop 4 grades
 marowak-japanese-clash-at-summit-l3-1st-edition-holo-47 | ONEREAD-DONE | 2026-12-19 | replaced 2 sales (last 12 months + Alt's span per grade) with 13 from Alt; pop 8 grades
 burned-tower-japanese-reviving-legends-1st-edition-78 | ONEREAD-DONE | 2026-12-19 | replaced 4 sales (last 12 months + Alt's span per grade) with 47 from Alt; pop 14 grades
+magby-reverse-foil-japanese-clash-at-summit-1st-edition-reverse-holo-12 | ONEREAD-DONE | 2026-12-19 | replaced 2 sales (last 12 months + Alt's span per grade) with 4 from Alt; pop 4 grades
+wartortle-hs-unleashed-holo-42 | ONEREAD-DONE | 2026-12-19 | replaced 2 sales (last 12 months + Alt's span per grade) with 18 from Alt; pop 18 grades
