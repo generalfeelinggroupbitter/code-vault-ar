@@ -16,13 +16,25 @@
   {
    "d": "2026-10-14",
    "g": "PSA 10",
-   "usd": 183,
+   "usd": 193,
    "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-10-14",
    "g": "PSA 10",
-   "usd": 193,
+   "usd": 183,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-14",
+   "g": "PSA 9",
+   "usd": 39,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-14",
+   "g": "PSA 9",
+   "usd": 36,
    "v": "Alt-reported eBay (auction)"
   }
  ],
@@ -30,8 +42,19 @@
   "Alt"
  ],
  "sources": [
-  "https://alt.xyz/itm/0810afb3-ac0d-4a82-b3ea-83f59e84e692/sold"
+  "https://alt.xyz/itm/0810afb3-ac0d-4a82-b3ea-83f59e84e692/sold",
+  "https://alt.xyz/itm/fc8a6f0d-e783-4c86-aa95-3b89f807dacb/sold"
  ],
  "note": "Era sweep 2010 (HGSS era): new card from Alt sold listings (90 days, $50+). The Miner gives it its full read.",
- "asOf": "2026-12-17"
+ "asOf": "2026-12-19",
+ "pop": [
+  [
+   "PSA 10",
+   2
+  ],
+  [
+   "PSA 9",
+   2
+  ]
+ ]
 }

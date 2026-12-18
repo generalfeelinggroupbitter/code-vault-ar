@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 365245 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 365266 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -70632,9 +70632,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 1 sale, newest 2023-09-21 at $16
 
 ## 2010 Pokémon Japanese Tyranitar Constructed Standard Deck Constructed Standard Dk. Larvitar #3
-`larvitar-japanese-tyranitar-constructed-standard-deck-3` · checked 2026-12-17 · https://alt.xyz/itm/0810afb3-ac0d-4a82-b3ea-83f59e84e692/sold
+`larvitar-japanese-tyranitar-constructed-standard-deck-3` · checked 2026-12-19 · https://alt.xyz/itm/0810afb3-ac0d-4a82-b3ea-83f59e84e692/sold, https://alt.xyz/itm/fc8a6f0d-e783-4c86-aa95-3b89f807dacb/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-14 at $183
+- **PSA 10**: 2 sales, newest 2026-10-14 at $193
+- **PSA 9**: 2 sales, newest 2026-10-14 at $39
 
 ## 2010 Pokémon Japanese Tyranitar Constructed Standard Deck Constructed Standard Dk. Prof.Elm's Trn.Method #14
 `prof-elms-trn-method-japanese-tyranitar-constructed-standard-deck-14` · checked 2026-12-17 · https://alt.xyz/itm/ebc69b32-2d99-45f9-a56c-15ee202adbe8/sold
@@ -71359,9 +71360,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-12-06 at $700
 
 ## 2010 Pokémon Reviving Legends 1st Edition Japanese Sableye #45
-`sableye-japanese-reviving-legends-1st-edition-45` · checked 2026-12-17 · https://alt.xyz/itm/a5a09cdd-8f84-40f6-bf7d-4adb176f0e74/sold
+`sableye-japanese-reviving-legends-1st-edition-45` · checked 2026-12-19 · https://alt.xyz/itm/a5a09cdd-8f84-40f6-bf7d-4adb176f0e74/sold, https://alt.xyz/itm/5ed9520f-d72c-4166-baa7-1f0b06ea5a53/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-07 at $175
+- **PSA 10**: 13 sales, newest 2026-10-07 at $175
+- **PSA 9**: 2 sales, newest 2024-06-18 at $11
+- **PSA 7**: 1 sale, newest 2026-10-18 at $17
+- **CGC 10**: 1 sale, newest 2024-12-01 at $17
+- **CGC 9**: 3 sales, newest 2026-11-23 at $11
+- **CGC Pristine 10**: 2 sales, newest 2026-12-13 at $94
 
 ## 2010 Pokémon Reviving Legends Japanese 1st Edition Forretress #46
 `forretress-japanese-reviving-legends-1st-edition-46` · checked 2026-12-18 · https://alt.xyz/itm/f4da5510-c15d-49da-bc08-6e006e8b5da7/sold, https://alt.xyz/itm/972a896e-d687-4884-bd0d-575bbc1faa80/sold
