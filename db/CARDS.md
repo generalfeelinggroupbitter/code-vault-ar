@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 368202 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 368309 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -50027,13 +50027,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-12-10 at $50
 
 ## 2008 Diamond & Pearl Promos Japanese Meiji Chocolate Munchlax #91
-`munchlax-japanese-promo-91` · checked 2026-12-16 · -
+`munchlax-japanese-promo-91` · checked 2026-12-19 · https://alt.xyz/itm/72643b9a-fd3b-4fca-a5a2-4795ef23d777/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-11 at $1,675
-- **PSA 9**: 2 sales, newest 2026-12-07 at $285
-- **PSA 8**: 2 sales, newest 2026-11-27 at $56
+- **PSA 10**: 16 sales, newest 2026-12-16 at $1,500
+- **PSA 9**: 11 sales, newest 2026-12-07 at $285
+- **PSA 8**: 4 sales, newest 2026-11-27 at $56
+- **PSA 7**: 2 sales, newest 2026-09-22 at $31
 - **PSA 6**: 1 sale, newest 2026-10-16 at $55
-- **CGC 8**: 1 sale, newest 2026-10-27 at $53
+- **PSA 5**: 1 sale, newest 2025-02-11 at $12
+- **PSA 4**: 1 sale, newest 2025-11-18 at $16
+- **PSA 1**: 4 sales, newest 2026-07-28 at $100
+- **CGC 10**: 1 sale, newest 2024-09-04 at $44
+- **CGC 8**: 3 sales, newest 2026-10-27 at $53
+- **CGC 7**: 3 sales, newest 2025-12-25 at $16
+- **CGC 6**: 1 sale, newest 2026-08-23 at $12
+- **CGC 7.5**: 1 sale, newest 2024-12-01 at $28
+- **CGC Pristine 10**: 1 sale, newest 2025-09-05 at $135
+- **Factory Sealed**: 2 sales, newest 2026-10-15 at $326
 
 ## 2008 Diamond & Pearl Promos Japanese Winter Challenge: Beginner's Classroom Dp Participation Turtwig #72
 `turtwig-japanese-promo-72` · checked 2026-12-19 · https://alt.xyz/itm/2d625017-6c07-4ae7-bec0-e33f5547160f/sold
@@ -55199,11 +55209,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2024-08-14 at $76
 
 ## 2008 Pokémon Diamond and Pearl Stormfront Holo Empoleon #2
-`empoleon-stormfront-holo-2` · checked 2026-12-16 · -
+`empoleon-stormfront-holo-2` · checked 2026-12-19 · https://alt.xyz/itm/d502530a-9e9b-463c-8920-a71031372f5e/sold
 
-- **PSA 9**: 7 sales, newest 2026-11-29 at $380
-- **PSA 8**: 3 sales, newest 2026-11-07 at $143
-- **CGC 9.5**: 1 sale, newest 2026-11-26 at $51
+- **PSA 10**: 1 sale, newest 2024-01-14 at $810
+- **PSA 9**: 16 sales, newest 2026-11-29 at $380
+- **PSA 8**: 16 sales, newest 2026-11-07 at $143
+- **PSA 7**: 6 sales, newest 2026-07-12 at $29
+- **PSA 6**: 4 sales, newest 2026-04-28 at $24
+- **CGC 10**: 1 sale, newest 2024-09-17 at $218
+- **CGC 9.5**: 2 sales, newest 2026-11-26 at $51
+- **CGC 9**: 2 sales, newest 2026-04-11 at $50
+- **CGC 8.5**: 7 sales, newest 2026-09-11 at $30
+- **CGC 8**: 10 sales, newest 2026-09-01 at $30
+- **CGC 7**: 1 sale, newest 2025-07-07 at $8
+- **CGC 7.5**: 3 sales, newest 2024-11-03 at $6
+- **CGC Authentic**: 2 sales, newest 2026-09-11 at $12
+- **PSA Authentic**: 5 sales, newest 2026-09-24 at $500
 
 ## 2008 Pokémon Diamond and Pearl Stormfront Holo Infernape #3
 `infernape-stormfront-holo-3` · checked 2026-12-16 · https://alt.xyz/itm/3bfe2db9-c7e4-43b0-a74e-fd3c3f8052e8/sold
