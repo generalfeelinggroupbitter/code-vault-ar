@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 363533 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 363583 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -66451,9 +66451,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-11-29 at $111
 
 ## 2010 Pokémon Clash At the Summit Japanese 1st Edition Twins #78
-`twins-japanese-clash-at-summit-1st-edition-78` · checked 2026-12-17 · https://alt.xyz/itm/7a4c0608-307a-43c3-9175-635617eae21b/sold
+`twins-japanese-clash-at-summit-1st-edition-78` · checked 2026-12-18 · https://alt.xyz/itm/7a4c0608-307a-43c3-9175-635617eae21b/sold, https://alt.xyz/itm/d92b2ec2-12f0-42d4-9762-7180ecd1f5c9/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-05 at $372
+- **PSA 10**: 15 sales, newest 2026-11-05 at $372
+- **PSA 9**: 1 sale, newest 2026-11-21 at $33
+- **PSA 7**: 1 sale, newest 2026-06-09 at $13
 
 ## 2010 Pokémon Clash At the Summit Japanese 1st Edition Yanmega #6
 `yanmega-japanese-clash-at-summit-1st-edition-6` · checked 2026-12-18 · https://alt.xyz/itm/764ec952-e09f-4ae6-a0e1-08d94581fa6d/sold, https://alt.xyz/itm/89f4fe85-6d5f-4789-b23b-1aacaf284810/sold
@@ -71505,10 +71507,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 1 sale, newest 2025-02-01 at $115
 
 ## 2010 Pokémon White Collection Japanese 1st Edition Thundurus #54
-`thundurus-japanese-collection-1st-edition-54` · checked 2026-12-17 · https://alt.xyz/itm/0023a6eb-a078-4764-a076-7efd3c994309/sold
+`thundurus-japanese-collection-1st-edition-54` · checked 2026-12-18 · https://alt.xyz/itm/0023a6eb-a078-4764-a076-7efd3c994309/sold, https://alt.xyz/itm/dabb7fc8-a3ec-427a-8d99-db8e312c88c7/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-29 at $225
-- **PSA 7**: 2 sales, newest 2026-11-05 at $56
+- **PSA 10**: 16 sales, newest 2026-11-29 at $225
+- **PSA 9**: 11 sales, newest 2026-08-09 at $65
+- **PSA 8**: 7 sales, newest 2026-06-30 at $30
+- **PSA 7**: 3 sales, newest 2026-11-05 at $56
+- **CGC 10**: 1 sale, newest 2026-11-14 at $46
+- **CGC 9**: 3 sales, newest 2026-03-22 at $31
+- **CGC Pristine 10**: 1 sale, newest 2025-01-10 at $34
 
 ## 2010 Pokémon World Championships Deck Uxie Lv X #146
 `uxie-lv-x-world-championships-deck-146` · checked 2026-12-18 · https://alt.xyz/itm/20e458b2-dd64-4a3f-80d2-3d0b23f458ba/sold, https://alt.xyz/itm/a94c4cc5-88eb-4b25-957a-46991e44b70f/sold

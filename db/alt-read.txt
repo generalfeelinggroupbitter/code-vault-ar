@@ -9309,3 +9309,5 @@ nidoking-japanese-clash-at-summit-1st-edition-41 | ONEREAD-DONE | 2026-12-18 | r
 togekiss-undaunted-holo-9 | ONEREAD-DONE | 2026-12-18 | replaced 5 sales (last 12 months + Alt's span per grade) with 66 from Alt; pop 22 grades
 zekrom-japanese-holo-20 | ONEREAD-DONE | 2026-12-18 | replaced 5 sales (last 12 months + Alt's span per grade) with 17 from Alt; pop 9 grades
 entei-cracked-ice-fall-10-collectors-tin-exclusive-star-promo-cracked-ice-4 | ONEREAD-DONE | 2026-12-18 | replaced 2 sales (last 12 months + Alt's span per grade) with 2 from Alt; pop 7 grades
+thundurus-japanese-collection-1st-edition-54 | ONEREAD-DONE | 2026-12-18 | replaced 7 sales (last 12 months + Alt's span per grade) with 42 from Alt; pop 16 grades
+twins-japanese-clash-at-summit-1st-edition-78 | ONEREAD-DONE | 2026-12-18 | replaced 2 sales (last 12 months + Alt's span per grade) with 17 from Alt; pop 8 grades
