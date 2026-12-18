@@ -9311,3 +9311,5 @@ zekrom-japanese-holo-20 | ONEREAD-DONE | 2026-12-18 | replaced 5 sales (last 12 
 entei-cracked-ice-fall-10-collectors-tin-exclusive-star-promo-cracked-ice-4 | ONEREAD-DONE | 2026-12-18 | replaced 2 sales (last 12 months + Alt's span per grade) with 2 from Alt; pop 7 grades
 thundurus-japanese-collection-1st-edition-54 | ONEREAD-DONE | 2026-12-18 | replaced 7 sales (last 12 months + Alt's span per grade) with 42 from Alt; pop 16 grades
 twins-japanese-clash-at-summit-1st-edition-78 | ONEREAD-DONE | 2026-12-18 | replaced 2 sales (last 12 months + Alt's span per grade) with 17 from Alt; pop 8 grades
+metagross-japanese-reviving-legends-1st-edition-53 | ONEREAD-DONE | 2026-12-18 | replaced 3 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 7 grades
+rare-candy-reverse-foil-japanese-reviving-legends-1st-edition-reverse-holo-71 | ONEREAD-DONE | 2026-12-18 | replaced 4 sales (last 12 months + Alt's span per grade) with 12 from Alt; pop 4 grades
