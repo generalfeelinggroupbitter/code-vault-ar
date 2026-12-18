@@ -8997,3 +8997,5 @@ gyarados-holo-123 | ONEREAD-DONE | 2026-12-18 | replaced 46 sales (last 12 month
 no-1-trainer-world-championships-holo | ONEREAD-DONE | 2026-12-18 | replaced 4 sales (last 12 months + Alt's span per grade) with 7 from Alt; pop 5 grades
 illusions-zoroark-japanese-promo | ONEREAD-DONE | 2026-12-18 | replaced 2 sales (last 12 months + Alt's span per grade) with 14 from Alt; pop 7 grades
 houndoom-undaunted-holo-82 | ONEREAD-DONE | 2026-12-18 | replaced 86 sales (last 12 months + Alt's span per grade) with 168 from Alt; pop 30 grades
+feraligatr-holo-108 | ONEREAD-DONE | 2026-12-18 | replaced 57 sales (last 12 months + Alt's span per grade) with 156 from Alt; pop 33 grades
+ho-oh-holo-japanese-promo-holo-65 | ONEREAD-DONE | 2026-12-18 | replaced 11 sales (last 12 months + Alt's span per grade) with 40 from Alt; pop 17 grades

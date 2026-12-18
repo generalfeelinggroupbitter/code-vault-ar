@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 352228 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 352356 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -67258,23 +67258,34 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7**: 1 sale, newest 2026-12-06 at $60
 
 ## 2010 Pokémon Heartgold and Soulsilver Holo Feraligatr #108
-`feraligatr-holo-108` · checked 2026-12-17 · https://alt.xyz/itm/3e291968-e757-460c-9823-528d49232608/sold
+`feraligatr-holo-108` · checked 2026-12-18 · https://alt.xyz/itm/3e291968-e757-460c-9823-528d49232608/sold, https://alt.xyz/itm/cbc03687-fe84-4e74-a1cd-272879981c1b/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-22 at $78,000
-- **PSA 9**: 11 sales, newest 2026-12-09 at $745
-- **PSA 8**: 12 sales, newest 2026-12-13 at $371
-- **PSA 7**: 8 sales, newest 2026-11-25 at $450
-- **PSA 6**: 7 sales, newest 2026-11-27 at $128
-- **PSA 5**: 2 sales, newest 2026-12-09 at $175
-- **PSA 1**: 1 sale, newest 2026-09-30 at $177
-- **CGC 9.5**: 1 sale, newest 2026-10-28 at $2,500
-- **CGC 8.5**: 4 sales, newest 2026-11-16 at $203
-- **CGC 8**: 5 sales, newest 2026-11-16 at $203
-- **CGC 7**: 1 sale, newest 2026-11-29 at $98
-- **BGS 9**: 1 sale, newest 2026-10-06 at $1,300
-- **BGS 7.5**: 1 sale, newest 2026-11-15 at $108
+- **PSA 10**: 7 sales, newest 2026-10-22 at $78,000
+- **PSA 9**: 12 sales, newest 2026-12-09 at $745
+- **PSA 8**: 14 sales, newest 2026-12-13 at $371
+- **PSA 7**: 16 sales, newest 2026-11-25 at $450
+- **PSA 6**: 15 sales, newest 2026-12-17 at $140
+- **PSA 5**: 13 sales, newest 2026-12-09 at $175
+- **PSA 4**: 6 sales, newest 2024-07-09 at $30
+- **PSA 3**: 1 sale, newest 2025-01-21 at $10
+- **PSA 1**: 5 sales, newest 2026-09-30 at $177
+- **CGC 9.5**: 2 sales, newest 2026-10-28 at $2,500
+- **CGC 9**: 5 sales, newest 2026-05-03 at $160
+- **CGC 8.5**: 16 sales, newest 2026-11-16 at $203
+- **CGC 8**: 16 sales, newest 2026-11-16 at $203
+- **CGC 7**: 5 sales, newest 2026-11-29 at $98
+- **BGS 9**: 3 sales, newest 2026-10-06 at $1,300
+- **BGS 8.5**: 1 sale, newest 2023-12-18 at $39
+- **BGS 5**: 1 sale, newest 2025-11-13 at $17
+- **BGS 7**: 1 sale, newest 2024-05-26 at $26
+- **BGS 7.5**: 2 sales, newest 2026-11-15 at $108
+- **CGC 5.5**: 2 sales, newest 2026-07-15 at $70
 - **CGC 6.5**: 1 sale, newest 2026-11-22 at $53
-- **CGC 7.5**: 1 sale, newest 2026-11-16 at $183
+- **CGC 7.5**: 4 sales, newest 2026-11-16 at $183
+- **CGC Authentic**: 2 sales, newest 2026-06-07 at $74
+- **PSA 8.5**: 1 sale, newest 2023-05-26 at $55
+- **SGC 6**: 2 sales, newest 2023-12-09 at $14
+- **SGC 8**: 3 sales, newest 2026-05-01 at $80
 
 ## 2010 Pokémon Heartgold and Soulsilver Holo Gyarados #123
 `gyarados-holo-123` · checked 2026-12-18 · https://alt.xyz/itm/dd5a183b-6c55-4366-addd-33e7fb089bfd/sold, https://alt.xyz/itm/ca7e3ff2-e968-4dc3-8837-a31289ead92a/sold
@@ -69597,14 +69608,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 6.5**: 1 sale, newest 2026-10-25 at $1,675
 
 ## 2010 Pokémon Promo Japanese Shiny Pokémon Present Campaign Holo Ho-Oh-Holo #65
-`ho-oh-holo-japanese-promo-holo-65` · checked 2026-12-17 · https://alt.xyz/itm/eacc4fcd-2a80-4d4b-8cbc-23ec733871ad/sold
+`ho-oh-holo-japanese-promo-holo-65` · checked 2026-12-18 · https://alt.xyz/itm/eacc4fcd-2a80-4d4b-8cbc-23ec733871ad/sold, https://alt.xyz/itm/7b1db513-15e4-4ff7-84d4-8ad88e8d9fac/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-09 at $49,500
-- **PSA 8**: 1 sale, newest 2026-12-04 at $3,400
+- **PSA 10**: 16 sales, newest 2026-12-09 at $49,500
+- **PSA 9**: 10 sales, newest 2026-09-16 at $6,988
+- **PSA 8**: 4 sales, newest 2026-12-04 at $3,400
 - **PSA 7**: 1 sale, newest 2026-10-05 at $3,700
-- **PSA 6**: 1 sale, newest 2026-11-15 at $2,880
-- **PSA 5**: 2 sales, newest 2026-11-30 at $1,875
+- **PSA 6**: 2 sales, newest 2026-11-15 at $2,880
+- **PSA 5**: 3 sales, newest 2026-11-30 at $1,875
+- **PSA 3**: 1 sale, newest 2024-05-26 at $216
+- **PSA 1**: 1 sale, newest 2025-10-12 at $790
 - **CGC 9**: 1 sale, newest 2026-09-20 at $5,280
+- **CGC Pristine 10**: 1 sale, newest 2026-12-06 at $33,200
 
 ## 2010 Pokémon Promo Legendary Pokémon Present Campaign Japanese Holo Deoxys #076LP
 `deoxys-japanese-legendary-present-campaign-promo-holo-76` · checked 2026-12-17 · https://alt.xyz/itm/87f83ead-1875-483a-970a-49d27cb9ca48/sold

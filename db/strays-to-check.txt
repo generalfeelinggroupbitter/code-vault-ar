@@ -1187,3 +1187,8 @@ houndoom-undaunted-holo-82 | PSA 2 | $12 | 2023-05-11 | Alt-reported Goldin (auc
 houndoom-undaunted-holo-82 | PSA 5 | $18 | 2023-05-11 | Alt-reported Goldin (auction) | grade median $130 | OPEN
 houndoom-undaunted-holo-82 | PSA 4 | $20 | 2023-02-09 | Alt-reported Goldin (auction) | grade median $112 | OPEN
 houndoom-undaunted-holo-82 | PSA 4 | $12 | 2023-01-08 | Alt-reported eBay (best offer) | grade median $112 | OPEN
+feraligatr-holo-108 | PSA 1 | $27 | 2025-07-15 | Alt-reported eBay (auction) | grade median $177 | OPEN
+feraligatr-holo-108 | CGC 8.5 | $26 | 2025-05-18 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $116 | OPEN
+feraligatr-holo-108 | CGC 8.5 | $23 | 2025-03-07 | Alt-reported eBay (auction) | grade median $116 | OPEN
+feraligatr-holo-108 | PSA 1 | $35 | 2024-11-23 | Alt-reported eBay (best offer) | grade median $177 | OPEN
+feraligatr-holo-108 | BGS 9 | $65 | 2023-05-21 | Alt-reported eBay (best offer) | grade median $541 | OPEN
