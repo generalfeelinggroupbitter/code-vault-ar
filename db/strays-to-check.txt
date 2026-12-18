@@ -1223,3 +1223,9 @@ deoxys-rayquaza-legend-undaunted-holo-90 | PSA 9 | $220 | 2025-03-18 | Alt-repor
 deoxys-rayquaza-legend-undaunted-holo-90 | PSA 5 | $11 | 2023-07-30 | Alt-reported eBay (auction) | grade median $50 | OPEN
 espeon-undaunted-holo-2 | PSA 8 | $25 | 2024-10-11 | Alt-reported eBay (best offer) | grade median $185 | OPEN
 scizor-undaunted-holo-7 | PSA 9 | $82 | 2025-11-23 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $403 | OPEN
+scizor-undaunted-holo-84 | PSA 10 | $660 | 2024-12-01 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $3,120 | OPEN
+scizor-undaunted-holo-84 | PSA 10 | $550 | 2023-08-27 | Alt-reported eBay (best offer) | grade median $3,120 | OPEN
+scizor-undaunted-holo-84 | PSA 6 | $3 | 2023-03-26 | Alt-reported eBay (auction) | grade median $40 | OPEN
+scizor-undaunted-holo-84 | PSA 10 | $350 | 2023-03-04 | Alt-reported eBay (best offer) | grade median $3,120 | OPEN
+scizor-undaunted-holo-84 | PSA 10 | $600 | 2022-10-23 | Alt-reported eBay (best offer) | grade median $3,120 | OPEN
+scizor-undaunted-holo-84 | PSA 10 | $510 | 2022-02-07 | Alt-reported eBay (auction) | grade median $3,120 | OPEN

@@ -9018,3 +9018,4 @@ tropical-tidal-wave-world-championships-promo-hgss18 | ONEREAD-DONE | 2026-12-18
 deoxys-rayquaza-legend-undaunted-holo-90 | ONEREAD-DONE | 2026-12-18 | replaced 42 sales (last 12 months + Alt's span per grade) with 109 from Alt; pop 36 grades
 espeon-undaunted-holo-2 | ONEREAD-DONE | 2026-12-18 | replaced 48 sales (last 12 months + Alt's span per grade) with 38 from Alt; pop 20 grades
 scizor-undaunted-holo-7 | ONEREAD-DONE | 2026-12-18 | replaced 29 sales (last 12 months + Alt's span per grade) with 105 from Alt; pop 28 grades
+scizor-undaunted-holo-84 | ONEREAD-DONE | 2026-12-18 | replaced 66 sales (last 12 months + Alt's span per grade) with 164 from Alt; pop 37 grades
