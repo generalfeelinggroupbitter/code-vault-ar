@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 366786 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 366956 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -53500,20 +53500,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 2 sales, newest 2026-09-05 at $22
 
 ## 2008 Pokémon Diamond and Pearl Legends Awakened Holo Azelf Lv X #140
-`azelf-lv-x-legends-awakened-holo-140` · checked 2026-12-16 · -
+`azelf-lv-x-legends-awakened-holo-140` · checked 2026-12-19 · https://alt.xyz/itm/ac9a287a-aaeb-4f33-9d29-7b4f5ec83895/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-25 at $15,000
-- **PSA 9**: 3 sales, newest 2026-10-21 at $2,609
-- **PSA 8**: 9 sales, newest 2026-12-12 at $280
-- **PSA 7**: 5 sales, newest 2026-12-02 at $244
-- **PSA 6**: 4 sales, newest 2026-11-08 at $74
-- **PSA 1**: 1 sale, newest 2026-09-27 at $150
-- **CGC 9**: 1 sale, newest 2026-11-29 at $227
-- **CGC 8.5**: 1 sale, newest 2026-09-20 at $125
-- **CGC 8**: 1 sale, newest 2026-11-29 at $144
-- **BGS 9**: 1 sale, newest 2026-09-24 at $810
+- **PSA 10**: 11 sales, newest 2026-10-25 at $15,000
+- **PSA 9**: 16 sales, newest 2026-10-21 at $2,609
+- **PSA 8**: 14 sales, newest 2026-12-12 at $280
+- **PSA 7**: 15 sales, newest 2026-12-02 at $244
+- **PSA 6**: 12 sales, newest 2026-11-08 at $74
+- **PSA 5**: 5 sales, newest 2025-06-08 at $29
+- **PSA 2**: 1 sale, newest 2025-05-03 at $35
+- **PSA 1**: 3 sales, newest 2026-09-27 at $150
+- **CGC 9.5**: 2 sales, newest 2024-12-01 at $94
+- **CGC 9**: 3 sales, newest 2026-11-29 at $227
+- **CGC 8.5**: 7 sales, newest 2026-09-20 at $125
+- **CGC 8**: 3 sales, newest 2026-11-29 at $144
+- **BGS 9.5**: 2 sales, newest 2025-10-23 at $400
+- **BGS 9**: 6 sales, newest 2026-09-24 at $810
 - **BGS 8.5**: 1 sale, newest 2026-09-22 at $250
-- **CGC 7.5**: 2 sales, newest 2026-12-06 at $132
+- **BGS 8**: 1 sale, newest 2022-10-24 at $44
+- **CGC 5.5**: 1 sale, newest 2026-04-09 at $33
+- **CGC 6**: 1 sale, newest 2024-12-28 at $26
+- **CGC 7.5**: 3 sales, newest 2026-12-06 at $132
+- **CGC Authentic**: 3 sales, newest 2026-11-08 at $72
+- **PSA 8.5**: 1 sale, newest 2026-02-25 at $301
+- **SGC 4**: 1 sale, newest 2023-04-19 at $11
 
 ## 2008 Pokémon Diamond and Pearl Legends Awakened Holo Deoxys Normal Forme #1
 `deoxys-normal-forme-legends-awakened-holo-1` · checked 2026-12-16 · https://alt.xyz/itm/6590774f-dfe4-44c5-a81e-56d3502a91d0/sold
@@ -53733,17 +53743,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2025-05-17 at $130
 
 ## 2008 Pokémon Diamond and Pearl Legends Awakened Holo Rhyperior Lv X #145
-`rhyperior-lv-x-legends-awakened-holo-145` · checked 2026-12-16 · -
+`rhyperior-lv-x-legends-awakened-holo-145` · checked 2026-12-19 · https://alt.xyz/itm/ec4abce0-d0b5-4365-84a0-a34ea20d6684/sold
 
-- **PSA 10**: 1 sale, newest 2026-09-18 at $38,000
-- **PSA 8**: 7 sales, newest 2026-12-09 at $151
-- **PSA 7**: 9 sales, newest 2026-12-12 at $145
-- **PSA 6**: 4 sales, newest 2026-12-05 at $70
+- **PSA 10**: 7 sales, newest 2026-09-18 at $38,000
+- **PSA 9**: 16 sales, newest 2026-09-01 at $515
+- **PSA 8**: 15 sales, newest 2026-12-09 at $203
+- **PSA 7**: 16 sales, newest 2026-12-12 at $145
+- **PSA 6**: 11 sales, newest 2026-12-05 at $70
+- **PSA 5**: 11 sales, newest 2026-09-03 at $65
+- **PSA 4**: 1 sale, newest 2023-02-05 at $15
+- **PSA 3**: 2 sales, newest 2026-02-21 at $33
 - **PSA 1**: 3 sales, newest 2026-10-24 at $65
-- **CGC 9**: 1 sale, newest 2026-10-25 at $492
-- **CGC 8**: 1 sale, newest 2026-09-25 at $150
-- **BGS 9**: 1 sale, newest 2026-09-24 at $492
+- **CGC 10**: 3 sales, newest 2026-08-30 at $1,320
+- **CGC 9**: 6 sales, newest 2026-10-25 at $492
+- **CGC 8.5**: 3 sales, newest 2025-07-30 at $50
+- **CGC 8**: 5 sales, newest 2026-09-25 at $150
+- **CGC 7**: 3 sales, newest 2025-06-08 at $18
+- **BGS 9.5**: 3 sales, newest 2026-07-27 at $610
+- **BGS 9**: 3 sales, newest 2026-09-24 at $492
+- **CGC 3.5**: 1 sale, newest 2026-09-28 at $45
+- **CGC 4**: 1 sale, newest 2026-12-13 at $20
 - **CGC 5.5**: 1 sale, newest 2026-10-18 at $82
+- **CGC 6**: 1 sale, newest 2025-10-08 at $29
+- **CGC 6.5**: 1 sale, newest 2025-05-18 at $11
+- **CGC Authentic**: 1 sale, newest 2026-11-15 at $14
+- **PSA 8.5**: 1 sale, newest 2024-11-20 at $35
+- **SGC 5**: 2 sales, newest 2024-09-30 at $11
 
 ## 2008 Pokémon Diamond and Pearl Legends Awakened Holo Spiritomb #16
 `spiritomb-legends-awakened-holo-16` · checked 2026-12-16 · https://alt.xyz/itm/3d01819d-6888-43c2-82cd-a1203ed11b57/sold
