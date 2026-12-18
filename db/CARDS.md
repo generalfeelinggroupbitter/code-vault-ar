@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 357046 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 357091 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -67046,10 +67046,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 3 sales, newest 2026-11-02 at $183
 
 ## 2010 Pokémon Heartgold & Soulsilver Undaunted Prerelease-Staff Leafeon #17
-`leafeon-undaunted-staff-prerelease-17` · checked 2026-12-17 · https://alt.xyz/itm/0fa8190a-e086-4574-985a-3b39f8f09b5d/sold
+`leafeon-undaunted-staff-prerelease-17` · checked 2026-12-18 · https://alt.xyz/itm/0fa8190a-e086-4574-985a-3b39f8f09b5d/sold, https://alt.xyz/itm/ba1e51b1-2b8c-4bf6-bd05-4b9e5b2d0bf0/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-06 at $2,800
-- **PSA 8**: 1 sale, newest 2026-11-08 at $766
+- **PSA 10**: 1 sale, newest 2025-10-12 at $4,440
+- **PSA 9**: 16 sales, newest 2026-10-06 at $2,800
+- **PSA 8**: 14 sales, newest 2026-11-08 at $766
+- **PSA 7**: 10 sales, newest 2025-04-14 at $130
+- **PSA 6**: 1 sale, newest 2024-03-18 at $82
+- **PSA 5**: 2 sales, newest 2022-07-21 at $60
 
 ## 2010 Pokémon HeartGold & SoulSilver Undaunted Umbreon #86 Holo
 `umbreon-undaunted-86-holo` · checked 2026-12-17 · https://alt.xyz/itm/d763d67e-8d2b-471e-8b6d-da6aab1d8994/sold
@@ -70784,10 +70788,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 1 sale, newest 2026-12-10 at $104
 
 ## 2010 Summit Pokémon Clash At the Unlimited Japanese Psyduck #15
-`psyduck-japanese-summit-15` · checked 2026-12-17 · https://alt.xyz/itm/c465483b-4570-447c-8f81-b9f4fe5472b0/sold
+`psyduck-japanese-summit-15` · checked 2026-12-18 · https://alt.xyz/itm/c465483b-4570-447c-8f81-b9f4fe5472b0/sold, https://alt.xyz/itm/08aa3c40-f1bd-4f50-903a-ba61551377ad/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-15 at $3,000
+- **PSA 10**: 4 sales, newest 2026-12-15 at $3,000
 - **PSA 9**: 1 sale, newest 2026-11-11 at $285
+- **PSA 8**: 1 sale, newest 2023-10-03 at $12
 
 ## 2010 Triumphant English Reverse Holo Shuppet #75
 `shuppet-triumphant-reverse-holo-75` · checked 2026-12-17 · https://alt.xyz/itm/668d784a-b68f-4809-9eaf-62c0a0217662/sold
