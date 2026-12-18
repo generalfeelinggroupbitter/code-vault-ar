@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 364392 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 364472 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -69064,12 +69064,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2026-10-12 at $50
 
 ## 2010 Pokémon Heartgold and Soulsilver Undaunted Reverse Holo Slowpoke #66
-`slowpoke-undaunted-reverse-holo-66` · checked 2026-12-17 · https://alt.xyz/itm/fc1637ca-3f91-43d6-9dde-7966b65b9149/sold
+`slowpoke-undaunted-reverse-holo-66` · checked 2026-12-18 · https://alt.xyz/itm/fc1637ca-3f91-43d6-9dde-7966b65b9149/sold, https://alt.xyz/itm/3554e62f-2f13-4242-b292-1354fe1e5e5e/sold
 
-- **PSA 9**: 2 sales, newest 2026-10-18 at $153
-- **PSA 8**: 6 sales, newest 2026-11-04 at $180
-- **PSA 7**: 2 sales, newest 2026-11-18 at $100
+- **PSA 10**: 4 sales, newest 2026-01-31 at $400
+- **PSA 9**: 7 sales, newest 2026-10-18 at $153
+- **PSA 8**: 12 sales, newest 2026-11-04 at $180
+- **PSA 7**: 6 sales, newest 2026-11-18 at $100
+- **PSA 6**: 1 sale, newest 2026-08-13 at $28
 - **CGC 10**: 2 sales, newest 2026-10-27 at $250
+- **CGC 9.5**: 1 sale, newest 2026-08-12 at $30
+- **CGC 9**: 2 sales, newest 2026-03-31 at $29
+- **CGC 8.5**: 1 sale, newest 2026-11-08 at $27
+- **CGC 8**: 6 sales, newest 2026-12-07 at $18
+- **CGC 5.5**: 1 sale, newest 2026-07-03 at $42
+- **CGC Authentic**: 4 sales, newest 2026-08-16 at $17
 
 ## 2010 Pokémon Heartgold and Soulsilver Undaunted Reverse Holo Smeargle #8
 `smeargle-undaunted-reverse-holo-8` · checked 2026-12-17 · https://alt.xyz/itm/e4b2ea2f-8365-4bb1-a11f-1316b6b7f211/sold
@@ -70718,10 +70726,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 5 sales, newest 2026-04-16 at $1,199
 
 ## 2010 Pokémon Legend Promo Reviving Legends Release Tournament Japanese Holo Legend Box #51
-`legend-box-japanese-reviving-legends-release-tournament-promo-holo-51` · checked 2026-12-17 · https://alt.xyz/itm/6e995218-ca05-4102-bbc8-8a308b14daab/sold
+`legend-box-japanese-reviving-legends-release-tournament-promo-holo-51` · checked 2026-12-18 · https://alt.xyz/itm/6e995218-ca05-4102-bbc8-8a308b14daab/sold, https://alt.xyz/itm/d8fee70e-221f-46b8-92a5-64acc43427e0/sold
 
-- **PSA 9**: 2 sales, newest 2026-11-29 at $198
+- **PSA 10**: 16 sales, newest 2026-09-13 at $549
+- **PSA 9**: 16 sales, newest 2026-11-29 at $198
+- **PSA 8**: 4 sales, newest 2026-04-02 at $200
+- **PSA 7**: 1 sale, newest 2026-08-13 at $119
+- **PSA 6**: 3 sales, newest 2022-01-28 at $200
+- **PSA 5**: 1 sale, newest 2021-04-02 at $46
+- **CGC 10**: 2 sales, newest 2026-04-26 at $240
+- **CGC 9**: 1 sale, newest 2025-11-08 at $187
+- **BGS 7.5**: 1 sale, newest 2026-09-14 at $130
 - **CGC 6**: 1 sale, newest 2026-11-23 at $250
+- **CGC Pristine 10**: 2 sales, newest 2026-09-06 at $1,000
 
 ## 2010 Pokémon Legend Promos Get In Battle! Summer Vacation Battle Campaign Porygon #077LP
 `porygon-legend-promo-77` · checked 2026-12-17 · https://alt.xyz/itm/30e94807-b334-4bb6-99d5-8e26fe13ca7a/sold
