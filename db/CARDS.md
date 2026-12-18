@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 356953 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 357046 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -66281,15 +66281,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 1 sale, newest 2026-11-08 at $167
 
 ## 2010 Pokémon Clash At the Summit Japanese 1st Edition Reverse Holo Celebi #7
-`celebi-japanese-clash-at-summit-1st-edition-reverse-holo-7` · checked 2026-12-17 · https://alt.xyz/itm/c0442f2c-0b4f-42d5-93ed-5bae8aa747a1/sold
+`celebi-japanese-clash-at-summit-1st-edition-reverse-holo-7` · checked 2026-12-18 · https://alt.xyz/itm/c0442f2c-0b4f-42d5-93ed-5bae8aa747a1/sold, https://alt.xyz/itm/b4bd07dc-c601-4ed6-b326-193478693f57/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-06 at $1,900
-- **PSA 9**: 11 sales, newest 2026-12-10 at $253
-- **PSA 8**: 1 sale, newest 2026-11-04 at $171
-- **PSA 5**: 1 sale, newest 2026-10-01 at $70
+- **PSA 10**: 15 sales, newest 2026-12-06 at $1,900
+- **PSA 9**: 12 sales, newest 2026-12-10 at $253
+- **PSA 8**: 12 sales, newest 2026-11-04 at $171
+- **PSA 7**: 6 sales, newest 2026-08-22 at $89
+- **PSA 6**: 2 sales, newest 2026-08-20 at $111
+- **PSA 5**: 2 sales, newest 2026-10-01 at $70
+- **PSA 4**: 1 sale, newest 2026-04-10 at $40
+- **PSA 3**: 1 sale, newest 2026-01-24 at $11
 - **PSA 2**: 1 sale, newest 2026-09-19 at $55
-- **CGC 10**: 2 sales, newest 2026-11-24 at $540
-- **CGC 7**: 1 sale, newest 2026-12-06 at $56
+- **PSA 1**: 1 sale, newest 2025-07-22 at $72
+- **CGC 10**: 5 sales, newest 2026-11-24 at $540
+- **CGC 8.5**: 2 sales, newest 2026-05-03 at $47
+- **CGC 7**: 2 sales, newest 2026-12-06 at $56
+- **BGS 9.5**: 1 sale, newest 2024-10-05 at $77
+- **CGC 4.5**: 1 sale, newest 2026-08-02 at $62
+- **CGC 7.5**: 1 sale, newest 2024-07-10 at $7
+- **CGC Pristine 10**: 3 sales, newest 2026-11-27 at $1,625
 
 ## 2010 Pokémon Clash At the Summit Japanese 1st Edition Sharpedo #51
 `sharpedo-japanese-clash-at-summit-1st-edition-51` · checked 2026-12-17 · https://alt.xyz/itm/7c63e341-d286-40ba-91a0-95fbf0bcea94/sold
@@ -67974,11 +67984,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2025-12-11 at $17
 
 ## 2010 Pokémon Heartgold and Soulsilver Triumphant Holo Venomoth #11
-`venomoth-triumphant-holo-11` · checked 2026-12-17 · https://alt.xyz/itm/7aeffb9c-d1ad-4697-b5c6-251601b1b426/sold
+`venomoth-triumphant-holo-11` · checked 2026-12-18 · https://alt.xyz/itm/7aeffb9c-d1ad-4697-b5c6-251601b1b426/sold, https://alt.xyz/itm/b83ee13b-c0e8-4bbc-b6ff-51fdcf6a5050/sold
 
-- **PSA 10**: 7 sales, newest 2026-11-01 at $3,050
-- **PSA 9**: 1 sale, newest 2026-10-02 at $90
-- **CGC 10**: 1 sale, newest 2026-12-02 at $61
+- **PSA 10**: 15 sales, newest 2026-11-01 at $3,050
+- **PSA 9**: 16 sales, newest 2026-10-02 at $90
+- **PSA 8**: 11 sales, newest 2026-12-16 at $45
+- **PSA 7**: 7 sales, newest 2026-10-13 at $35
+- **PSA 5**: 1 sale, newest 2022-08-27 at $3
+- **CGC 10**: 4 sales, newest 2026-12-02 at $61
+- **CGC 9**: 10 sales, newest 2026-12-13 at $29
+- **CGC 8**: 2 sales, newest 2026-08-15 at $10
+- **CGC 6**: 1 sale, newest 2026-10-25 at $10
 
 ## 2010 Pokémon Heartgold and Soulsilver Triumphant Holo Yanmega #98
 `yanmega-triumphant-holo-98` · checked 2026-12-18 · https://alt.xyz/itm/d305dec1-8c49-463a-bb3f-fecaa2f4e275/sold, https://alt.xyz/itm/4186724e-bd55-4750-a21e-7fdc2ac56384/sold, https://alt.xyz/itm/9caa556d-f76a-449e-9461-068ef33ff752/sold
