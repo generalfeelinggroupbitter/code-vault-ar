@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 353296 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 353369 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -67152,11 +67152,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2026-11-25 at $60
 
 ## 2010 Pokémon Heartgold & Soulsilver Unleashed Torterra #10
-`torterra-unleashed-10` · checked 2026-12-17 · https://alt.xyz/itm/6b5d6892-0156-4bab-85c2-f1b83eaaeb8a/sold
+`torterra-unleashed-10` · checked 2026-12-18 · https://alt.xyz/itm/6b5d6892-0156-4bab-85c2-f1b83eaaeb8a/sold, https://alt.xyz/itm/93e765c6-d033-400f-b3e1-2331397f4348/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-13 at $14,200
-- **PSA 9**: 2 sales, newest 2026-10-30 at $196
-- **PSA 7**: 1 sale, newest 2026-11-28 at $109
+- **PSA 10**: 6 sales, newest 2026-10-13 at $14,200
+- **PSA 9**: 15 sales, newest 2026-10-30 at $196
+- **PSA 8**: 14 sales, newest 2026-06-08 at $33
+- **PSA 7**: 3 sales, newest 2026-11-28 at $109
+- **PSA 5**: 1 sale, newest 2022-09-25 at $8
+- **CGC 10**: 1 sale, newest 2025-11-09 at $62
+- **CGC 9**: 5 sales, newest 2026-04-03 at $40
+- **CGC 8.5**: 1 sale, newest 2026-03-24 at $24
+- **BGS 9**: 1 sale, newest 2025-05-16 at $45
+- **CGC Authentic**: 1 sale, newest 2026-09-13 at $13
 
 ## 2010 Pokémon Heartgold and Solulsilver Reviving Legends Japanese 1st Edition Entei/Raikou Legend #63
 `entei-raikou-legend-japanese-solulsilver-reviving-legends-1st-edition-63` · checked 2026-12-17 · https://alt.xyz/itm/3fee0884-2ff1-4166-8531-ae00a9b63c88/sold
@@ -70121,12 +70128,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-11-23 at $85
 
 ## 2010 Pokémon World Championships Promo Tropical Tidal Wave #HGSS18
-`tropical-tidal-wave-world-championships-promo-hgss18` · checked 2026-12-17 · https://alt.xyz/itm/365fcfb7-40f7-4604-af5c-744f2ce6f0d6/sold
+`tropical-tidal-wave-world-championships-promo-hgss18` · checked 2026-12-18 · https://alt.xyz/itm/365fcfb7-40f7-4604-af5c-744f2ce6f0d6/sold, https://alt.xyz/itm/2cef837b-3186-40d3-9c72-a79dbfb74570/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-15 at $27,600
-- **PSA 9**: 1 sale, newest 2026-09-30 at $1,555
-- **PSA 8**: 1 sale, newest 2026-11-04 at $1,125
+- **PSA 10**: 11 sales, newest 2026-11-15 at $27,600
+- **PSA 9**: 12 sales, newest 2026-09-30 at $1,555
+- **PSA 8**: 6 sales, newest 2026-11-04 at $1,125
+- **PSA 7**: 3 sales, newest 2024-09-29 at $234
 - **PSA 5**: 1 sale, newest 2026-09-27 at $500
+- **PSA 4**: 1 sale, newest 2023-01-29 at $121
+- **PSA 7.5**: 1 sale, newest 2021-10-28 at $300
 
 ## 2010 Pokémon World Collection Japanese Holo Pikachu
 `pikachu-japanese-world-collection-holo` · checked 2026-12-17 · https://alt.xyz/itm/f5806f33-751c-4792-afe2-164964bc1e36/sold, https://alt.xyz/itm/bdbce6a8-dbc2-435e-acc3-9977559952c3/sold

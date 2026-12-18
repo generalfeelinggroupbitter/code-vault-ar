@@ -9013,3 +9013,5 @@ meganium-star-promo-holo-hgss8 | ONEREAD-DONE | 2026-12-18 | replaced 13 sales (
 ampharos-holo-105 | ONEREAD-DONE | 2026-12-18 | replaced 38 sales (last 12 months + Alt's span per grade) with 158 from Alt; pop 34 grades
 espeon-undaunted-daybreak-theme-deck-cracked-ice-2 | ONEREAD-DONE | 2026-12-18 | replaced 27 sales (last 12 months + Alt's span per grade) with 38 from Alt; pop 20 grades
 illusions-zorua-japanese-design-contest-promo | ONEREAD-DONE | 2026-12-18 | replaced 2 sales (last 12 months + Alt's span per grade) with 14 from Alt; pop 6 grades
+torterra-unleashed-10 | ONEREAD-DONE | 2026-12-18 | replaced 6 sales (last 12 months + Alt's span per grade) with 48 from Alt; pop 18 grades
+tropical-tidal-wave-world-championships-promo-hgss18 | ONEREAD-DONE | 2026-12-18 | replaced 4 sales (last 12 months + Alt's span per grade) with 35 from Alt; pop 9 grades
