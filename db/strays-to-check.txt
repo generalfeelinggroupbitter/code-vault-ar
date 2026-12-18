@@ -1418,3 +1418,4 @@ azumarill-holo-2 | PSA 4 | $3 | 2022-06-25 | Alt-reported eBay (auction) | grade
 mamoswine-japanese-summit-1st-edition-21 | CGC 9 | $2 | 2024-09-03 | Alt-reported eBay (auction) | grade median $14 | OPEN
 lugia-legend-spanish-114 | PSA 9 | $24 | 2023-03-17 | Alt-reported eBay (auction) | grade median $100 | OPEN
 gyarados-spanish-4 | PSA 8 | $11 | 2024-06-24 | Alt-reported eBay (auction) | grade median $50 | OPEN
+drapion-hs-triumphant-holo-4 | PSA 9 | $3 | 2023-10-24 | Alt-reported eBay (auction) | grade median $20 | OPEN
