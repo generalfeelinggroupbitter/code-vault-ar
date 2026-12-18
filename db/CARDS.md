@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 359915 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 359981 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -65995,10 +65995,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 1 sale, newest 2026-10-19 at $199
 
 ## 2010 Pokémon Black and White Promo Japanese Flareon #183BWP
-`flareon-japanese-promo-183` · checked 2026-12-17 · https://alt.xyz/itm/9728358b-e290-4767-bb16-1e4d01541520/sold
+`flareon-japanese-promo-183` · checked 2026-12-18 · https://alt.xyz/itm/9728358b-e290-4767-bb16-1e4d01541520/sold, https://alt.xyz/itm/c6db460c-a53f-4df8-826c-b3460e88e279/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-13 at $675
-- **PSA 9**: 5 sales, newest 2026-11-05 at $145
+- **PSA 10**: 16 sales, newest 2026-12-13 at $675
+- **PSA 9**: 16 sales, newest 2026-11-05 at $145
+- **PSA 8**: 7 sales, newest 2026-06-19 at $94
+- **PSA 7**: 5 sales, newest 2025-11-05 at $31
+- **PSA 6**: 2 sales, newest 2024-06-25 at $13
+- **PSA 5**: 1 sale, newest 2025-11-15 at $13
+- **PSA 4**: 1 sale, newest 2024-08-25 at $9
+- **CGC 8.5**: 1 sale, newest 2023-11-24 at $28
+- **CGC Pristine 10**: 1 sale, newest 2024-07-14 at $210
 
 ## 2010 Pokémon Black and White Promo Japanese Gym Challenge Pack Psyduck #167BWP
 `psyduck-japanese-promo-167` · checked 2026-12-18 · https://alt.xyz/itm/b46677d1-dafa-4641-a796-9b5de8414673/sold, https://alt.xyz/itm/8a65416f-335c-4b43-8ccd-c0d98bba5a7d/sold
@@ -69344,13 +69351,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-11-08 at $14
 
 ## 2010 Pokémon Hs Triumphant Reverse Holo Celebi #3
-`celebi-hs-triumphant-reverse-holo-3` · checked 2026-12-17 · https://alt.xyz/itm/62f1a58b-7364-4c9f-aaaa-5361d9dbbdea/sold
+`celebi-hs-triumphant-reverse-holo-3` · checked 2026-12-18 · https://alt.xyz/itm/62f1a58b-7364-4c9f-aaaa-5361d9dbbdea/sold, https://alt.xyz/itm/645f009a-ab00-4b4a-8503-ffa91188e83c/sold
 
-- **PSA 9**: 4 sales, newest 2026-11-30 at $850
-- **PSA 8**: 1 sale, newest 2026-11-17 at $189
-- **PSA 7**: 1 sale, newest 2026-11-26 at $70
+- **PSA 9**: 15 sales, newest 2026-11-30 at $850
+- **PSA 8**: 6 sales, newest 2026-11-17 at $189
+- **PSA 7**: 2 sales, newest 2026-11-26 at $70
 - **PSA 6**: 1 sale, newest 2026-10-04 at $60
-- **CGC 9**: 1 sale, newest 2026-10-04 at $190
+- **PSA 5**: 1 sale, newest 2022-03-27 at $11
+- **CGC 9**: 5 sales, newest 2026-10-04 at $190
+- **CGC 8.5**: 2 sales, newest 2026-11-02 at $28
+- **CGC 6.5**: 1 sale, newest 2026-03-26 at $10
 - **CGC 7.5**: 1 sale, newest 2026-10-04 at $59
 
 ## 2010 Pokémon Hs Triumphant Reverse Holo Ditto #17

@@ -9178,3 +9178,5 @@ ho-oh-star-promo-holo-hgss01 | ONEREAD-DONE | 2026-12-18 | replaced 21 sales (la
 electrode-japanese-clash-at-summit-1st-edition-holo-27 | ONEREAD-DONE | 2026-12-18 | replaced 20 sales (last 12 months + Alt's span per grade) with 53 from Alt; pop 21 grades
 groudon-legend-kyogre-japanese-summit-1st-edition-70 | ONEREAD-DONE | 2026-12-18 | replaced 6 sales (last 12 months + Alt's span per grade) with 52 from Alt; pop 26 grades
 steelix-unleashed-holo-2495 | ONEREAD-DONE | 2026-12-18 | replaced 24 sales (last 12 months + Alt's span per grade) with 102 from Alt; pop 21 grades
+celebi-hs-triumphant-reverse-holo-3 | ONEREAD-DONE | 2026-12-18 | replaced 9 sales (last 12 months + Alt's span per grade) with 34 from Alt; pop 13 grades
+flareon-japanese-promo-183 | ONEREAD-DONE | 2026-12-18 | replaced 9 sales (last 12 months + Alt's span per grade) with 50 from Alt; pop 20 grades
