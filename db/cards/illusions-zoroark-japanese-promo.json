@@ -12,24 +12,127 @@
  "certs": {},
  "sales": [
   {
-   "d": "2026-10-25",
+   "d": "2026-12-03",
    "g": "PSA 10",
-   "usd": 96000,
+   "usd": 375000,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-08-05",
+   "g": "PSA 9",
+   "usd": 60000,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-07-13",
+   "g": "PSA 9",
+   "usd": 35000,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2025-09-28",
+   "g": "PSA 10",
+   "usd": 25800,
    "v": "Alt-reported PWCC/Fanatics Collect (auction)"
   },
   {
-   "d": "2026-10-04",
+   "d": "2025-08-10",
    "g": "PSA 10",
-   "usd": 50400,
+   "usd": 24600,
    "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2025-03-22",
+   "g": "PSA 10",
+   "usd": 18750,
+   "v": "Alt-reported Heritage (auction)"
+  },
+  {
+   "d": "2024-10-24",
+   "g": "PSA 9",
+   "usd": 6600,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2024-10-23",
+   "g": "PSA 9",
+   "usd": 6000,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2024-09-19",
+   "g": "PSA 10",
+   "usd": 18600,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2023-02-06",
+   "g": "PSA 10",
+   "usd": 19800,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2022-12-22",
+   "g": "PSA 7",
+   "usd": 2300,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2022-06-12",
+   "g": "PSA 10",
+   "usd": 13200,
+   "v": "Alt-reported Heritage (auction)"
+  },
+  {
+   "d": "2022-03-06",
+   "g": "PSA 10",
+   "usd": 40800,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2022-02-20",
+   "g": "PSA 9",
+   "usd": 6705,
+   "v": "Alt-reported eBay (auction)"
   }
  ],
  "searched": [
   "Alt"
  ],
  "sources": [
-  "https://alt.xyz/itm/1904d53c-742f-483d-8ddb-8eeba54eb971/sold"
+  "https://alt.xyz/itm/1904d53c-742f-483d-8ddb-8eeba54eb971/sold",
+  "https://alt.xyz/itm/a82bfe8a-e63f-44eb-96ce-f9ca09ac46bd/sold"
  ],
  "note": "Era sweep 2010 (HGSS era): new card from Alt sold listings (90 days, $50+). The Miner gives it its full read.",
- "asOf": "2026-12-17"
+ "asOf": "2026-12-18",
+ "pop": [
+  [
+   "PSA 10",
+   25
+  ],
+  [
+   "PSA 9",
+   22
+  ],
+  [
+   "PSA 8.5",
+   1
+  ],
+  [
+   "PSA 8",
+   2
+  ],
+  [
+   "PSA 7",
+   1
+  ],
+  [
+   "PSA 3",
+   1
+  ],
+  [
+   "PSA Authentic",
+   1
+  ]
+ ]
 }

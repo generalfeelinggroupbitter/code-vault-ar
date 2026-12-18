@@ -1179,3 +1179,11 @@ lugia-holo-hgss02 | PSA 10 | $714 | 2024-04-13 | Alt-reported Goldin (auction) |
 gyarados-holo-123 | BGS 7 | $22 | 2023-12-24 | Alt-reported eBay (auction) | grade median $147 | OPEN
 gyarados-holo-123 | PSA 3 | $16 | 2023-06-26 | Alt-reported eBay (auction) | grade median $79 | OPEN
 gyarados-holo-123 | BGS 8.5 | $32 | 2023-05-21 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $209 | OPEN
+houndoom-undaunted-holo-82 | CGC 8.5 | $50 | 2025-02-26 | Alt-reported eBay (best offer) | grade median $254 | OPEN
+houndoom-undaunted-holo-82 | CGC 8.5 | $50 | 2025-02-13 | Alt-reported eBay (auction) | grade median $254 | OPEN
+houndoom-undaunted-holo-82 | PSA 5 | $18 | 2023-12-03 | Alt-reported eBay (auction) | grade median $130 | OPEN
+houndoom-undaunted-holo-82 | PSA 5 | $31 | 2023-06-24 | Alt-reported eBay (auction) | grade median $130 | OPEN
+houndoom-undaunted-holo-82 | PSA 2 | $12 | 2023-05-11 | Alt-reported Goldin (auction) | grade median $150 | OPEN
+houndoom-undaunted-holo-82 | PSA 5 | $18 | 2023-05-11 | Alt-reported Goldin (auction) | grade median $130 | OPEN
+houndoom-undaunted-holo-82 | PSA 4 | $20 | 2023-02-09 | Alt-reported Goldin (auction) | grade median $112 | OPEN
+houndoom-undaunted-holo-82 | PSA 4 | $12 | 2023-01-08 | Alt-reported eBay (best offer) | grade median $112 | OPEN

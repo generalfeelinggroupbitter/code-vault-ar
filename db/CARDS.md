@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 352134 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 352228 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -67932,25 +67932,33 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 1 sale, newest 2026-09-24 at $50
 
 ## 2010 Pokémon Heartgold and Soulsilver Undaunted Holo Houndoom #82
-`houndoom-undaunted-holo-82` · checked 2026-12-17 · https://alt.xyz/itm/956e813e-f8a2-42b2-8731-044c23a0040a/sold
+`houndoom-undaunted-holo-82` · checked 2026-12-18 · https://alt.xyz/itm/956e813e-f8a2-42b2-8731-044c23a0040a/sold, https://alt.xyz/itm/6fcc8098-45a0-456b-8a57-4e300b44ce92/sold
 
-- **PSA 10**: 1 sale, newest 2026-09-27 at $96,000
-- **PSA 9**: 6 sales, newest 2026-11-17 at $2,968
-- **PSA 8**: 16 sales, newest 2026-12-15 at $1,040
-- **PSA 7**: 16 sales, newest 2026-12-10 at $310
-- **PSA 6**: 11 sales, newest 2026-12-01 at $325
-- **PSA 5**: 3 sales, newest 2026-10-02 at $270
-- **PSA 4**: 4 sales, newest 2026-12-09 at $140
-- **PSA 2**: 2 sales, newest 2026-10-17 at $170
-- **PSA 1**: 2 sales, newest 2026-12-15 at $405
-- **CGC 9**: 5 sales, newest 2026-11-04 at $1,155
-- **CGC 8.5**: 3 sales, newest 2026-10-19 at $670
-- **CGC 8**: 11 sales, newest 2026-12-13 at $312
-- **BGS 9**: 1 sale, newest 2026-10-02 at $1,300
-- **BGS 8.5**: 1 sale, newest 2026-10-13 at $1,100
+- **PSA 10**: 8 sales, newest 2026-09-27 at $96,000
+- **PSA 9**: 14 sales, newest 2026-11-17 at $2,968
+- **PSA 8**: 15 sales, newest 2026-12-15 at $1,040
+- **PSA 7**: 15 sales, newest 2026-12-10 at $400
+- **PSA 6**: 15 sales, newest 2026-12-01 at $325
+- **PSA 5**: 13 sales, newest 2026-10-02 at $270
+- **PSA 4**: 10 sales, newest 2026-12-09 at $140
+- **PSA 3**: 2 sales, newest 2026-04-10 at $75
+- **PSA 2**: 3 sales, newest 2026-10-17 at $170
+- **PSA 1**: 3 sales, newest 2026-12-15 at $405
+- **CGC 10**: 1 sale, newest 2025-11-30 at $600
+- **CGC 9**: 14 sales, newest 2026-11-04 at $1,155
+- **CGC 8.5**: 16 sales, newest 2026-10-19 at $670
+- **CGC 8**: 15 sales, newest 2026-12-13 at $312
+- **CGC 7**: 3 sales, newest 2026-03-29 at $103
+- **BGS 9.5**: 1 sale, newest 2024-07-21 at $360
+- **BGS 9**: 4 sales, newest 2026-10-02 at $1,300
+- **BGS 8.5**: 3 sales, newest 2026-10-13 at $1,100
+- **BGS 8**: 1 sale, newest 2026-05-03 at $420
 - **CGC 4**: 2 sales, newest 2026-11-05 at $125
-- **CGC 6.5**: 1 sale, newest 2026-11-08 at $204
-- **CGC 7.5**: 1 sale, newest 2026-11-08 at $203
+- **CGC 6.5**: 2 sales, newest 2026-11-08 at $204
+- **CGC 7.5**: 5 sales, newest 2026-11-08 at $203
+- **SGC 6**: 1 sale, newest 2024-07-03 at $17
+- **SGC 8.5**: 1 sale, newest 2024-04-01 at $50
+- **SGC 9**: 1 sale, newest 2022-09-14 at $57
 
 ## 2010 Pokémon Heartgold and Soulsilver Undaunted Holo Scizor #7
 `scizor-undaunted-holo-7` · checked 2026-12-17 · https://alt.xyz/itm/660d80f5-1802-4309-9260-90c7a3aac8f8/sold
@@ -69574,9 +69582,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-11-29 at $28,200
 
 ## 2010 Pokémon Promo Japanese Design Contest 3rd Grade Winner Ryusuke Mori Illusion's Zoroark
-`illusions-zoroark-japanese-promo` · checked 2026-12-17 · https://alt.xyz/itm/1904d53c-742f-483d-8ddb-8eeba54eb971/sold
+`illusions-zoroark-japanese-promo` · checked 2026-12-18 · https://alt.xyz/itm/1904d53c-742f-483d-8ddb-8eeba54eb971/sold, https://alt.xyz/itm/a82bfe8a-e63f-44eb-96ce-f9ca09ac46bd/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-25 at $96,000
+- **PSA 10**: 8 sales, newest 2026-12-03 at $375,000
+- **PSA 9**: 5 sales, newest 2026-08-05 at $60,000
+- **PSA 7**: 1 sale, newest 2022-12-22 at $2,300
 
 ## 2010 Pokémon Promo Japanese Shiny Pokémon Present Campaign Holo Entei #062
 `entei-japanese-promo-holo-62` · checked 2026-12-17 · https://alt.xyz/itm/1df37b72-dbc2-4212-95c1-9f73913f529a/sold
