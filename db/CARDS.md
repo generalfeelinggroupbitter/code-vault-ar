@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 363831 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 363872 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -66225,11 +66225,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-12-11 at $100
 
 ## 2010 Pokémon Card Game Legend Lost Link Enhanced Expansion Pack Japanese Seeker #039
-`seeker-japanese-card-game-legend-lost-link-enhanced-expansion-pack-39` · checked 2026-12-17 · https://alt.xyz/itm/bae5916d-c69b-483b-aafd-51f6e8832259/sold
+`seeker-japanese-card-game-legend-lost-link-enhanced-expansion-pack-39` · checked 2026-12-18 · https://alt.xyz/itm/bae5916d-c69b-483b-aafd-51f6e8832259/sold, https://alt.xyz/itm/a074f621-c3f6-4cca-854a-83bd119b49ed/sold
 
-- **PSA 10**: 1 sale, newest 2026-09-29 at $315
-- **PSA 9**: 2 sales, newest 2026-11-20 at $87
-- **CGC 10**: 1 sale, newest 2026-10-10 at $143
+- **PSA 10**: 10 sales, newest 2026-09-29 at $315
+- **PSA 9**: 5 sales, newest 2026-11-20 at $87
+- **PSA 8**: 4 sales, newest 2026-08-24 at $11
+- **PSA 7**: 1 sale, newest 2025-03-01 at $28
+- **CGC 10**: 3 sales, newest 2026-10-25 at $17
+- **CGC 9**: 4 sales, newest 2026-12-06 at $6
+- **CGC 8.5**: 1 sale, newest 2026-10-25 at $10
+- **CGC 8**: 2 sales, newest 2026-10-25 at $10
 
 ## 2010 Pokémon Card Game Legend Lost Link Enhanced Expansion Pack Japanese Seviper #019
 `seviper-japanese-card-game-legend-lost-link-enhanced-expansion-pack-19` · checked 2026-12-17 · https://alt.xyz/itm/8503a7cc-7623-40ff-a6e9-516163e499e2/sold
@@ -67444,10 +67449,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 5**: 1 sale, newest 2026-03-29 at $158
 
 ## 2010 Pokémon Heartgold & Soulsilver Unleashed German Holo Despotar #88
-`despotar-unleashed-german-holo-88` · checked 2026-12-17 · https://alt.xyz/itm/3ccdc35c-0174-4d3a-be96-ebeaa3d700dc/sold
+`despotar-unleashed-german-holo-88` · checked 2026-12-18 · https://alt.xyz/itm/3ccdc35c-0174-4d3a-be96-ebeaa3d700dc/sold, https://alt.xyz/itm/14696a78-cede-4cbb-91c8-3fa8f91f8eaa/sold
 
-- **PSA 8**: 1 sale, newest 2026-11-01 at $318
+- **PSA 10**: 1 sale, newest 2026-05-21 at $1,759
+- **PSA 9**: 3 sales, newest 2026-09-13 at $518
+- **PSA 8**: 5 sales, newest 2026-11-01 at $318
+- **PSA 7**: 3 sales, newest 2026-07-12 at $126
+- **CGC 9**: 2 sales, newest 2025-03-10 at $95
 - **CGC 8**: 1 sale, newest 2026-11-15 at $180
+- **BGS 8.5**: 2 sales, newest 2026-05-03 at $124
 
 ## 2010 Pokémon Heartgold & Soulsilver Unleashed Holo Mismagius #5
 `mismagius-unleashed-holo-5` · checked 2026-12-17 · https://alt.xyz/itm/e475c2dd-6c3f-4a3a-8985-17fc2edc09b2/sold
