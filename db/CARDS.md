@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 360549 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 360568 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -69793,10 +69793,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-12-08 at $50
 
 ## 2010 Pokémon Japanese Clash At the Summit Reverse Foil 1st Edition Porygon2 #66
-`porygon2-japanese-clash-at-summit-1st-edition-reverse-holo-66` · checked 2026-12-17 · https://alt.xyz/itm/45e764c0-9c02-4338-925c-87be260e8d6b/sold
+`porygon2-japanese-clash-at-summit-1st-edition-reverse-holo-66` · checked 2026-12-18 · https://alt.xyz/itm/45e764c0-9c02-4338-925c-87be260e8d6b/sold, https://alt.xyz/itm/a6fc3bd8-5379-4c3a-9b96-a3ce9a3c0fbc/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-15 at $900
+- **PSA 10**: 5 sales, newest 2026-10-15 at $900
 - **PSA 9**: 1 sale, newest 2026-11-14 at $180
+- **PSA 6**: 1 sale, newest 2026-10-22 at $8
 
 ## 2010 Pokémon Japanese HeartGold & SoulSilver Reviving Legends 1st Edition Tyranitar #44 Holo
 `tyranitar-japanese-reviving-legends-1st-edition-holo-44` · checked 2026-12-12 · https://alt.xyz/itm/ca072064-ebdb-4ffe-acd9-f68f33c5a521/sold
@@ -71070,10 +71071,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-10-30 at $151
 
 ## 2010 Pokémon World Championships Promo Luxchomp Spirit Garchomp C #60
-`garchomp-c-world-championships-promo-60` · checked 2026-12-17 · https://alt.xyz/itm/4a9b042f-5e0f-45d8-911f-945b83e63df3/sold
+`garchomp-c-world-championships-promo-60` · checked 2026-12-18 · https://alt.xyz/itm/4a9b042f-5e0f-45d8-911f-945b83e63df3/sold, https://alt.xyz/itm/0216b137-d9e6-42df-a9d7-ae92eb09dff7/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-23 at $896
+- **PSA 10**: 7 sales, newest 2026-10-23 at $896
+- **PSA 9**: 4 sales, newest 2026-05-12 at $50
 - **PSA 8**: 1 sale, newest 2026-11-23 at $85
+- **CGC 10**: 1 sale, newest 2026-01-18 at $84
+- **CGC 8.5**: 1 sale, newest 2025-12-31 at $22
+- **CGC 6**: 1 sale, newest 2026-06-25 at $12
+- **CGC Pristine 10**: 1 sale, newest 2025-11-28 at $250
 
 ## 2010 Pokémon World Championships Promo Tropical Tidal Wave #HGSS18
 `tropical-tidal-wave-world-championships-promo-hgss18` · checked 2026-12-18 · https://alt.xyz/itm/365fcfb7-40f7-4604-af5c-744f2ce6f0d6/sold, https://alt.xyz/itm/2cef837b-3186-40d3-9c72-a79dbfb74570/sold
