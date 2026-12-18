@@ -9407,3 +9407,5 @@ yanmega-japanese-clash-at-summit-1st-edition-reverse-holo-6 | ONEREAD-DONE | 202
 manaphy-unleashed-3 | ONEREAD-DONE | 2026-12-19 | replaced 6 sales (last 12 months + Alt's span per grade) with 68 from Alt; pop 21 grades
 wobbuffet-star-promo-hgss4 | ONEREAD-DONE | 2026-12-19 | replaced 4 sales (last 12 months + Alt's span per grade) with 32 from Alt; pop 21 grades
 azumarill-holo-2 | ONEREAD-DONE | 2026-12-19 | replaced 2 sales (last 12 months + Alt's span per grade) with 263 from Alt; pop 43 grades
+onix-japanese-card-game-legend-reviving-legends-1st-edition-reverse-holo-30 | ONEREAD-DONE | 2026-12-19 | replaced 4 sales (last 12 months + Alt's span per grade) with 14 from Alt; pop 6 grades
+mamoswine-japanese-summit-1st-edition-21 | ONEREAD-DONE | 2026-12-19 | replaced 3 sales (last 12 months + Alt's span per grade) with 65 from Alt; pop 13 grades

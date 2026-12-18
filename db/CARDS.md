@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 365956 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 366028 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -66384,10 +66384,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 6 sales, newest 2026-04-19 at $43
 
 ## 2010 Pokémon Card Game Legend Reviving Legends Reverse Foil 1st Edition Japanese Onix #030
-`onix-japanese-card-game-legend-reviving-legends-1st-edition-reverse-holo-30` · checked 2026-12-17 · https://alt.xyz/itm/101c3626-5d2d-4255-a9fc-e78b2c202f7a/sold
+`onix-japanese-card-game-legend-reviving-legends-1st-edition-reverse-holo-30` · checked 2026-12-19 · https://alt.xyz/itm/101c3626-5d2d-4255-a9fc-e78b2c202f7a/sold, https://alt.xyz/itm/ba4db0e8-9c2b-4357-b959-0995a73c1a43/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-01 at $131
+- **PSA 10**: 8 sales, newest 2026-12-01 at $131
+- **PSA 9**: 3 sales, newest 2026-06-28 at $51
+- **PSA 8**: 1 sale, newest 2026-04-09 at $20
 - **CGC 10**: 1 sale, newest 2026-10-20 at $115
+- **CGC 9**: 1 sale, newest 2026-11-22 at $14
 
 ## 2010 Pokémon Card Game Legend Reviving Legends Reverse Foil 1st Edition Japanese Sableye #045
 `sableye-japanese-card-game-legend-reviving-legends-1st-edition-reverse-holo-45` · checked 2026-12-18 · https://alt.xyz/itm/0bad50f2-4f1f-4e5a-8b89-3f9f941016f5/sold, https://alt.xyz/itm/bd8a227f-7c54-4424-973e-1745fface215/sold
@@ -72236,9 +72239,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-05-17 at $77
 
 ## 2010 Summit Pokémon Clash At the 1st Edition Japanese Mamoswine #21
-`mamoswine-japanese-summit-1st-edition-21` · checked 2026-12-17 · https://alt.xyz/itm/cd3cbd83-245a-45ff-a7b9-2e74d3323375/sold
+`mamoswine-japanese-summit-1st-edition-21` · checked 2026-12-19 · https://alt.xyz/itm/cd3cbd83-245a-45ff-a7b9-2e74d3323375/sold, https://alt.xyz/itm/1f51c52e-913d-420f-ae96-723ecfebdc55/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-25 at $96
+- **PSA 10**: 16 sales, newest 2026-11-25 at $96
+- **PSA 9**: 9 sales, newest 2026-11-04 at $40
+- **PSA 8**: 2 sales, newest 2026-02-11 at $20
+- **CGC 10**: 16 sales, newest 2026-11-29 at $26
+- **CGC 9.5**: 1 sale, newest 2026-04-12 at $18
+- **CGC 9**: 6 sales, newest 2026-07-12 at $14
+- **CGC 8.5**: 4 sales, newest 2026-09-13 at $14
+- **CGC 8**: 2 sales, newest 2026-06-23 at $12
+- **CGC 5**: 2 sales, newest 2026-10-23 at $15
+- **CGC Pristine 10**: 7 sales, newest 2026-09-22 at $76
 
 ## 2010 Summit Pokémon Clash At the 1st Edition Japanese Psyduck #15
 `psyduck-japanese-summit-1st-edition-15` · checked 2026-12-18 · https://alt.xyz/itm/14a476ad-8d3b-4ad8-8a7b-18568c251789/sold, https://alt.xyz/itm/ce75187f-4b06-459b-a38f-3abe6fec1de3/sold
