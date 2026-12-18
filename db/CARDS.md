@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 366142 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 366163 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -69834,7 +69834,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 2 sales, newest 2026-06-28 at $16
 
 ## 2010 Pokémon Heartgold Soulsilver Sentret #80
-`sentret-80` · checked 2026-12-17 · https://alt.xyz/itm/7fffb790-fb61-4c25-b10b-5a66aff16ae3/sold
+`sentret-80` · checked 2026-12-19 · https://alt.xyz/itm/7fffb790-fb61-4c25-b10b-5a66aff16ae3/sold, https://alt.xyz/itm/356fc42c-c62a-4eab-ac0b-b3699e13eea9/sold
 
 - **PSA 10**: 2 sales, newest 2026-11-05 at $149
 
@@ -69878,10 +69878,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2025-05-25 at $103
 
 ## 2010 Pokémon Heartgold Soulsilver Spanish Gyarados #4
-`gyarados-spanish-4` · checked 2026-12-17 · https://alt.xyz/itm/da6a07b5-fcc5-47aa-b879-fb2873b9da9c/sold
+`gyarados-spanish-4` · checked 2026-12-19 · https://alt.xyz/itm/da6a07b5-fcc5-47aa-b879-fb2873b9da9c/sold, https://alt.xyz/itm/1c09c753-d22b-4bb5-a794-3bca6c2b1855/sold
 
-- **PSA 9**: 3 sales, newest 2026-12-02 at $95
-- **BGS 9**: 1 sale, newest 2026-10-15 at $150
+- **PSA 10**: 2 sales, newest 2026-03-22 at $76
+- **PSA 9**: 9 sales, newest 2026-12-02 at $95
+- **PSA 8**: 3 sales, newest 2026-06-09 at $60
+- **PSA 7**: 1 sale, newest 2025-08-27 at $7
+- **CGC 9.5**: 1 sale, newest 2025-05-25 at $25
+- **CGC 8.5**: 3 sales, newest 2026-07-26 at $18
+- **CGC 8**: 4 sales, newest 2026-08-30 at $14
+- **BGS 9**: 2 sales, newest 2026-10-15 at $150
 
 ## 2010 Pokémon Heartgold Soulsilver Spanish Lugia Legend #113
 `lugia-legend-spanish-113` · checked 2026-12-18 · https://alt.xyz/itm/3d521339-8868-41d7-8489-f34ea8232304/sold, https://alt.xyz/itm/16bdc30d-1b35-4eb8-9736-f3109e8ea3bf/sold
