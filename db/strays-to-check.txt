@@ -1276,3 +1276,11 @@ snorlax-japanese-lost-link-holo-28 | CGC 8 | $18 | 2025-08-17 | Alt-reported PWC
 snorlax-japanese-lost-link-holo-28 | PSA 8 | $20 | 2024-06-02 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $95 | OPEN
 zekrom-japanese-collection-1st-edition-55 | PSA 7 | $21 | 2024-05-16 | Alt-reported Goldin (auction) | grade median $140 | OPEN
 togekiss-japanese-reviving-legends-61 | PSA 10 | $68 | 2024-07-14 | Alt-reported eBay (best offer) | grade median $889 | OPEN
+latios-promo-cracked-ice-holo-hgss11 | PSA 8 | $119 | 2025-11-17 | Alt-reported eBay (auction) | grade median $560 | OPEN
+latios-promo-cracked-ice-holo-hgss11 | PSA 8 | $75 | 2025-09-11 | Alt-reported eBay (best offer) | grade median $560 | OPEN
+latios-promo-cracked-ice-holo-hgss11 | PSA 8 | $120 | 2025-03-25 | Alt-reported eBay (best offer) | grade median $560 | OPEN
+latios-promo-cracked-ice-holo-hgss11 | PSA 8 | $41 | 2025-03-08 | Alt-reported eBay (auction) | grade median $560 | OPEN
+latios-promo-cracked-ice-holo-hgss11 | PSA 5 | $6 | 2023-06-06 | Alt-reported eBay (auction) | grade median $39 | OPEN
+latias-promo-cracked-ice-holo-hgss10 | PSA 6 | $9 | 2023-10-01 | Alt-reported eBay (auction) | grade median $41 | OPEN
+latias-promo-cracked-ice-holo-hgss10 | PSA 6 | $10 | 2023-05-31 | Alt-reported eBay (auction) | grade median $41 | OPEN
+latias-promo-cracked-ice-holo-hgss10 | PSA 6 | $8 | 2023-05-14 | Alt-reported eBay (auction) | grade median $41 | OPEN

@@ -9106,3 +9106,5 @@ victory-medal-japanese-promo-42 | ONEREAD-DONE | 2026-12-18 | replaced 6 sales (
 snorlax-japanese-lost-link-holo-28 | ONEREAD-DONE | 2026-12-18 | replaced 41 sales (last 12 months + Alt's span per grade) with 86 from Alt; pop 24 grades
 zekrom-japanese-collection-1st-edition-55 | ONEREAD-DONE | 2026-12-18 | replaced 7 sales (last 12 months + Alt's span per grade) with 41 from Alt; pop 12 grades
 togekiss-japanese-reviving-legends-61 | ONEREAD-DONE | 2026-12-18 | replaced 3 sales (last 12 months + Alt's span per grade) with 7 from Alt; pop 8 grades
+latios-promo-cracked-ice-holo-hgss11 | ONEREAD-DONE | 2026-12-18 | replaced 12 sales (last 12 months + Alt's span per grade) with 36 from Alt; pop 18 grades
+latias-promo-cracked-ice-holo-hgss10 | ONEREAD-DONE | 2026-12-18 | replaced 9 sales (last 12 months + Alt's span per grade) with 80 from Alt; pop 21 grades

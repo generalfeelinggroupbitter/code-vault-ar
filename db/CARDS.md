@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 357328 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 357423 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -66591,24 +66591,35 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 2 sales, newest 2026-11-04 at $250
 
 ## 2010 Pokémon Heartgold & Soulsilver Promo Cracked Ice Holo Latias #HGSS10
-`latias-promo-cracked-ice-holo-hgss10` · checked 2026-12-17 · https://alt.xyz/itm/6f195598-4abc-4790-9200-319ef9f52e2c/sold
+`latias-promo-cracked-ice-holo-hgss10` · checked 2026-12-18 · https://alt.xyz/itm/6f195598-4abc-4790-9200-319ef9f52e2c/sold, https://alt.xyz/itm/c5dc7e7f-982a-4b1d-9a9c-d3d5c7c54fc8/sold
 
-- **PSA 8**: 1 sale, newest 2026-10-16 at $2,500
-- **PSA 7**: 2 sales, newest 2026-10-21 at $1,250
-- **PSA 5**: 3 sales, newest 2026-11-07 at $320
-- **CGC 8**: 2 sales, newest 2026-12-14 at $300
-- **CGC 5.5**: 1 sale, newest 2026-11-01 at $239
+- **PSA 9**: 13 sales, newest 2026-09-13 at $1,900
+- **PSA 8**: 13 sales, newest 2026-11-17 at $775
+- **PSA 7**: 15 sales, newest 2026-12-14 at $200
+- **PSA 6**: 10 sales, newest 2026-10-04 at $100
+- **PSA 5**: 4 sales, newest 2026-07-25 at $91
+- **PSA 2**: 1 sale, newest 2026-11-16 at $50
+- **PSA 1**: 3 sales, newest 2026-11-21 at $127
+- **CGC 9**: 3 sales, newest 2026-12-14 at $350
+- **CGC 8.5**: 4 sales, newest 2026-10-03 at $199
+- **CGC 8**: 9 sales, newest 2026-11-29 at $258
+- **CGC 5.5**: 3 sales, newest 2026-05-22 at $25
+- **CGC 7.5**: 1 sale, newest 2026-11-29 at $103
+- **CGC Authentic**: 1 sale, newest 2025-12-21 at $31
 
 ## 2010 Pokémon Heartgold & Soulsilver Promo Cracked Ice Holo Latios #HGSS11
-`latios-promo-cracked-ice-holo-hgss11` · checked 2026-12-17 · https://alt.xyz/itm/445a4576-ce52-4075-ae7a-e695b7def7de/sold
+`latios-promo-cracked-ice-holo-hgss11` · checked 2026-12-18 · https://alt.xyz/itm/445a4576-ce52-4075-ae7a-e695b7def7de/sold, https://alt.xyz/itm/96b2f00b-8b45-4a6e-8d7a-7aa5b7f693af/sold
 
-- **PSA 8**: 3 sales, newest 2026-11-22 at $1,350
-- **PSA 7**: 2 sales, newest 2026-10-21 at $1,500
-- **PSA 6**: 1 sale, newest 2026-11-13 at $549
-- **PSA 5**: 2 sales, newest 2026-09-29 at $100
-- **PSA 4**: 1 sale, newest 2026-12-10 at $133
+- **PSA 9**: 4 sales, newest 2024-11-09 at $300
+- **PSA 8**: 8 sales, newest 2026-11-22 at $1,350
+- **PSA 7**: 3 sales, newest 2026-10-21 at $1,500
+- **PSA 6**: 5 sales, newest 2026-11-13 at $549
+- **PSA 5**: 5 sales, newest 2026-09-29 at $100
+- **PSA 4**: 2 sales, newest 2026-12-10 at $133
 - **PSA 3**: 1 sale, newest 2026-10-27 at $300
+- **PSA 1**: 4 sales, newest 2026-08-23 at $61
 - **CGC 8**: 2 sales, newest 2026-12-14 at $265
+- **CGC Authentic**: 2 sales, newest 2026-11-14 at $79
 
 ## 2010 Pokémon Heartgold & Soulsilver Promo Minun #HGSS17
 `minun-promo-hgss17` · checked 2026-12-17 · https://alt.xyz/itm/400d5d00-6fa3-41e7-849f-f7ff63a86aa5/sold
