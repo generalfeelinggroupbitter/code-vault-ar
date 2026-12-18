@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 366609 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 366649 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -68993,10 +68993,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-10-11 at $91
 
 ## 2010 Pokémon Heartgold and Soulsilver Undaunted Jolteon #28
-`jolteon-undaunted-28` · checked 2026-12-17 · https://alt.xyz/itm/bd63c8b9-370a-46fb-9b45-952858752a19/sold
+`jolteon-undaunted-28` · checked 2026-12-19 · https://alt.xyz/itm/bd63c8b9-370a-46fb-9b45-952858752a19/sold, https://alt.xyz/itm/e2559353-c29f-4727-913f-62dd189989dd/sold
 
-- **PSA 9**: 1 sale, newest 2026-12-13 at $52
-- **PSA 8**: 1 sale, newest 2026-10-12 at $53
+- **PSA 10**: 1 sale, newest 2022-01-30 at $42
+- **PSA 9**: 8 sales, newest 2026-12-13 at $52
+- **PSA 8**: 6 sales, newest 2026-10-23 at $42
+- **PSA 7**: 1 sale, newest 2026-06-10 at $20
+- **PSA 6**: 2 sales, newest 2025-07-17 at $10
+- **CGC 9.5**: 1 sale, newest 2025-07-27 at $12
+- **CGC 9**: 1 sale, newest 2026-01-20 at $33
+- **CGC 8**: 2 sales, newest 2026-12-06 at $10
+- **CGC Authentic**: 1 sale, newest 2026-02-02 at $9
 
 ## 2010 Pokémon Heartgold and Soulsilver Undaunted Legend Holo Top Half Deoxys/Rayquaza #89
 `deoxys-rayquaza-undaunted-holo-89` · checked 2026-12-18 · https://alt.xyz/itm/56eb2f86-6b61-497c-907b-c9b7d329144a/sold, https://alt.xyz/itm/7f0524b0-fa4f-4c95-bf64-18bb18f112fc/sold
@@ -69267,10 +69274,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-08-30 at $22
 
 ## 2010 Pokémon Heartgold and Soulsilver Undaunted Togepi #70
-`togepi-undaunted-70` · checked 2026-12-17 · https://alt.xyz/itm/0167657a-ba8d-48c7-9286-e9fe48f12b37/sold
+`togepi-undaunted-70` · checked 2026-12-19 · https://alt.xyz/itm/0167657a-ba8d-48c7-9286-e9fe48f12b37/sold, https://alt.xyz/itm/de265a15-6301-47b2-ae50-bf05fb06a261/sold
 
-- **PSA 9**: 1 sale, newest 2026-11-04 at $52
-- **PSA 8**: 1 sale, newest 2026-10-12 at $51
+- **PSA 10**: 2 sales, newest 2026-06-08 at $325
+- **PSA 9**: 3 sales, newest 2026-11-04 at $52
+- **PSA 8**: 3 sales, newest 2026-10-24 at $42
+- **PSA 6**: 1 sale, newest 2026-09-22 at $43
+- **CGC 9**: 3 sales, newest 2026-05-29 at $40
+- **CGC 6**: 2 sales, newest 2026-05-07 at $14
+- **CGC 7.5**: 1 sale, newest 2026-10-25 at $6
+- **CGC Authentic**: 6 sales, newest 2026-07-12 at $6
 
 ## 2010 Pokémon Heartgold and Soulsilver Undaunted Top Half Holo Groudon Legend/Kyogre #87
 `groudon-legend-kyogre-undaunted-holo-87` · checked 2026-12-18 · https://alt.xyz/itm/bbade73f-a859-4fe2-82ed-752b4ee81505/sold, https://alt.xyz/itm/903a9ae9-5389-4c4c-a528-188575ea7e77/sold
