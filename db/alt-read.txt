@@ -9412,3 +9412,13 @@ mamoswine-japanese-summit-1st-edition-21 | ONEREAD-DONE | 2026-12-19 | replaced 
 rattata-reverse-foil-japanese-reviving-legends-1st-edition-reverse-holo-54 | ONEREAD-DONE | 2026-12-19 | replaced 2 sales (last 12 months + Alt's span per grade) with 12 from Alt; pop 3 grades
 zorua-and-celebi-japanese-promo | ONEREAD-DONE | 2026-12-19 | replaced 2 sales (last 12 months + Alt's span per grade) with 40 from Alt; pop 7 grades
 lugia-legend-spanish-114 | ONEREAD-DONE | 2026-12-19 | replaced 2 sales (last 12 months + Alt's span per grade) with 30 from Alt; pop 13 grades
+kingdra-japanese-card-game-legend-reviving-legends-1st-edition-reverse-holo-14 | MACHINE-FAIL | 2026-12-19 | no exact match in Alt search; Alt showed: nothing
+haunter-japanese-card-game-legend-lost-link-enhanced-expansion-pack-14 | MACHINE-FAIL | 2026-12-19 | no exact match in Alt search; Alt showed: nothing
+houndoom-japanese-tyranitar-constructed-starter-deck-holo-8 | MACHINE-FAIL | 2026-12-19 | no exact match in Alt search; Alt showed: nothing
+zoroark-gx-japanese-collection-bw1-1st-edition-holo-37 | MACHINE-FAIL | 2026-12-19 | no exact match in Alt search; Alt showed: nothing
+thundurus-japanese-1st-edition-19 | MACHINE-FAIL | 2026-12-19 | no exact match in Alt search; Alt showed: nothing
+dratini-japanese-card-game-legend-lost-link-enhanced-expansion-pack-29 | MACHINE-FAIL | 2026-12-19 | no exact match in Alt search; Alt showed: nothing
+grimer-japanese-card-game-legend-reviving-legends-1st-edition-reverse-holo-22 | MACHINE-FAIL | 2026-12-19 | no exact match in Alt search; Alt showed: nothing
+electabuzz-japanese-legend-clash-at-summit-1st-edition-29 | MACHINE-FAIL | 2026-12-19 | no exact match in Alt search; Alt showed: nothing
+charizard-japanese-attack-kids-6-2010-2 | MACHINE-FAIL | 2026-12-19 | no exact match in Alt search; Alt showed: nothing
+lapras-star-promo-holo-hgss14 | MACHINE-FAIL | 2026-12-19 | no exact match in Alt search; Alt showed: nothing
