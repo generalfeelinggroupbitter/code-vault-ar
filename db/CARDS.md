@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 366956 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 367030 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -54024,10 +54024,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 2 sales, newest 2025-02-11 at $8
 
 ## 2008 Pokémon Diamond and Pearl Legends Awakened Reverse Holo Regigigas #15
-`regigigas-legends-awakened-reverse-holo-15` · checked 2026-12-16 · -
+`regigigas-legends-awakened-reverse-holo-15` · checked 2026-12-19 · https://alt.xyz/itm/b5119d2a-b7d9-46b4-8661-420ed85e6099/sold
 
 - **PSA 10**: 1 sale, newest 2026-11-05 at $20,400
+- **PSA 9**: 1 sale, newest 2026-03-18 at $330
+- **PSA 8**: 4 sales, newest 2026-08-22 at $40
+- **PSA 7**: 4 sales, newest 2026-09-02 at $30
+- **CGC 10**: 1 sale, newest 2025-10-01 at $30
+- **CGC 9.5**: 1 sale, newest 2026-06-07 at $65
+- **CGC 9**: 1 sale, newest 2026-05-28 at $69
+- **CGC 8.5**: 1 sale, newest 2026-03-06 at $25
 - **CGC 8**: 1 sale, newest 2026-10-11 at $56
+- **CGC 7.5**: 1 sale, newest 2024-06-21 at $11
 
 ## 2008 Pokémon Diamond and Pearl Legends Awakened Reverse Holo Regigigas #37
 `regigigas-legends-awakened-reverse-holo-37` · checked 2026-12-16 · -
@@ -54744,16 +54752,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6**: 1 sale, newest 2024-07-05 at $10
 
 ## 2008 Pokémon Diamond and Pearl Promo 10th Anniversary Japanese Charmander #124
-`charmander-japanese-10th-anniversary-promo-124` · checked 2026-12-16 · -
+`charmander-japanese-10th-anniversary-promo-124` · checked 2026-12-19 · https://alt.xyz/itm/a1df8ff4-17d0-42e6-bcaa-46a01f84c62a/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-01 at $4,550
-- **PSA 9**: 12 sales, newest 2026-11-25 at $589
-- **PSA 8**: 4 sales, newest 2026-11-29 at $430
-- **PSA 7**: 1 sale, newest 2026-09-22 at $178
-- **PSA 6**: 2 sales, newest 2026-10-28 at $399
-- **PSA 4**: 1 sale, newest 2026-10-19 at $100
-- **PSA 1**: 1 sale, newest 2026-10-12 at $300
-- **CGC 7**: 2 sales, newest 2026-10-25 at $234
+- **PSA 10**: 15 sales, newest 2026-11-01 at $4,550
+- **PSA 9**: 15 sales, newest 2026-11-25 at $589
+- **PSA 8**: 15 sales, newest 2026-11-29 at $430
+- **PSA 7**: 13 sales, newest 2026-09-22 at $178
+- **PSA 6**: 7 sales, newest 2026-10-28 at $399
+- **PSA 5**: 3 sales, newest 2026-07-23 at $126
+- **PSA 4**: 3 sales, newest 2026-10-19 at $100
+- **PSA 3**: 1 sale, newest 2024-11-06 at $30
+- **PSA 2**: 2 sales, newest 2025-11-07 at $27
+- **PSA 1**: 3 sales, newest 2026-10-12 at $300
+- **CGC 10**: 1 sale, newest 2025-11-30 at $480
+- **CGC 9**: 1 sale, newest 2026-08-23 at $432
+- **CGC 8**: 4 sales, newest 2026-01-03 at $76
+- **CGC 7**: 3 sales, newest 2026-10-25 at $234
 - **CGC 6**: 1 sale, newest 2026-12-13 at $150
 - **CGC 6.5**: 1 sale, newest 2026-11-08 at $138
 

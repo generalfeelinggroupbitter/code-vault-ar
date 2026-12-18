@@ -9751,3 +9751,5 @@ dialga-lv-x-star-promo-holo-dp17 | ONEREAD-DONE | 2026-12-19 | replaced 62 sales
 palkia-lv-x-star-promo-holo-dp18 | ONEREAD-DONE | 2026-12-19 | replaced 60 sales (last 12 months + Alt's span per grade) with 152 from Alt; pop 37 grades
 rhyperior-lv-x-legends-awakened-holo-145 | ONEREAD-DONE | 2026-12-19 | replaced 28 sales (last 12 months + Alt's span per grade) with 117 from Alt; pop 30 grades
 azelf-lv-x-legends-awakened-holo-140 | ONEREAD-DONE | 2026-12-19 | replaced 31 sales (last 12 months + Alt's span per grade) with 112 from Alt; pop 31 grades
+regigigas-legends-awakened-reverse-holo-15 | ONEREAD-DONE | 2026-12-19 | replaced 2 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 17 grades
+charmander-japanese-10th-anniversary-promo-124 | ONEREAD-DONE | 2026-12-19 | replaced 28 sales (last 12 months + Alt's span per grade) with 88 from Alt; pop 26 grades
