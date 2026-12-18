@@ -9224,3 +9224,5 @@ bellossom-japanese-reviving-legends-l2-holo-4 | ONEREAD-DONE | 2026-12-18 | repl
 indigo-plateau-reverse-foil-japanese-clash-at-summit-1st-edition-reverse-holo-79 | ONEREAD-DONE | 2026-12-18 | replaced 2 sales (last 12 months + Alt's span per grade) with 12 from Alt; pop 10 grades
 altaria-japanese-card-game-legend-lost-link-enhanced-expansion-pack-33 | ONEREAD-DONE | 2026-12-18 | replaced 6 sales (last 12 months + Alt's span per grade) with 45 from Alt; pop 17 grades
 dialga-palkia-legend-japanese-summit-72 | ONEREAD-DONE | 2026-12-18 | replaced 3 sales (last 12 months + Alt's span per grade) with 22 from Alt; pop 9 grades
+dragonite-japanese-card-game-legend-lost-link-enhanced-expansion-pack-31 | ONEREAD-DONE | 2026-12-18 | replaced 10 sales (last 12 months + Alt's span per grade) with 38 from Alt; pop 9 grades
+grass-energy-115 | ONEREAD-DONE | 2026-12-18 | replaced 2 sales (last 12 months + Alt's span per grade) with 38 from Alt; pop 19 grades

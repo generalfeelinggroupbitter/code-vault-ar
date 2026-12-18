@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 361026 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 361090 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -66153,11 +66153,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 6 sales, newest 2026-12-03 at $125
 
 ## 2010 Pokémon Card Game Legend Lost Link Enhanced Expansion Pack Japanese Dragonite #031
-`dragonite-japanese-card-game-legend-lost-link-enhanced-expansion-pack-31` · checked 2026-12-17 · https://alt.xyz/itm/7125170f-af1f-44ec-a3c9-d36d0ac00fb6/sold
+`dragonite-japanese-card-game-legend-lost-link-enhanced-expansion-pack-31` · checked 2026-12-18 · https://alt.xyz/itm/7125170f-af1f-44ec-a3c9-d36d0ac00fb6/sold, https://alt.xyz/itm/bc601f10-bfcc-4fa7-8a1d-02ed18ae5fa5/sold
 
-- **PSA 10**: 7 sales, newest 2026-11-06 at $612
-- **PSA 9**: 1 sale, newest 2026-09-21 at $68
-- **PSA 8**: 1 sale, newest 2026-10-31 at $67
+- **PSA 10**: 16 sales, newest 2026-11-06 at $612
+- **PSA 9**: 16 sales, newest 2026-09-21 at $68
+- **PSA 8**: 3 sales, newest 2026-10-31 at $67
+- **PSA 7**: 2 sales, newest 2023-08-15 at $30
 - **BGS 9**: 1 sale, newest 2026-10-03 at $90
 
 ## 2010 Pokémon Card Game Legend Lost Link Enhanced Expansion Pack Japanese Gastly #013
@@ -69086,10 +69087,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-12-13 at $122
 
 ## 2010 Pokémon Heartgold Soulsilver Grass Energy #115
-`grass-energy-115` · checked 2026-12-17 · https://alt.xyz/itm/c026ff50-175c-48b2-b086-aecf1f037bae/sold
+`grass-energy-115` · checked 2026-12-18 · https://alt.xyz/itm/c026ff50-175c-48b2-b086-aecf1f037bae/sold, https://alt.xyz/itm/f727d144-4db1-4a18-aa7f-464c665e5ea2/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-09 at $750
-- **PSA 9**: 1 sale, newest 2026-12-03 at $190
+- **PSA 10**: 2 sales, newest 2026-10-09 at $750
+- **PSA 9**: 15 sales, newest 2026-12-03 at $190
+- **PSA 8**: 5 sales, newest 2026-07-19 at $46
+- **PSA 6**: 3 sales, newest 2026-06-11 at $25
+- **PSA 5**: 1 sale, newest 2026-01-23 at $16
+- **PSA 4**: 2 sales, newest 2026-06-10 at $20
+- **CGC 10**: 3 sales, newest 2026-06-08 at $47
+- **CGC 9**: 1 sale, newest 2025-08-24 at $16
+- **CGC 8.5**: 1 sale, newest 2026-10-04 at $22
+- **CGC 8**: 1 sale, newest 2026-08-29 at $7
+- **CGC 6**: 1 sale, newest 2026-03-20 at $11
+- **CGC Authentic**: 2 sales, newest 2026-09-27 at $24
+- **PSA Authentic**: 1 sale, newest 2026-09-23 at $410
 
 ## 2010 Pokémon Heartgold Soulsilver Hitmontop #5
 `hitmontop-5` · checked 2026-12-17 · https://alt.xyz/itm/427459cd-fe5a-4642-b0b5-3c00f3e64b11/sold
