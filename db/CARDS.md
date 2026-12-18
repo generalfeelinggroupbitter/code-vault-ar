@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 368072 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 368077 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -58412,10 +58412,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 2 sales, newest 2026-09-15 at $40
 
 ## 2008 Pokémon Temple of Anger 1st Edition Japanese Kingdra #NoNum
-`kingdra-japanese-temple-of-anger-1st-edition` · checked 2026-12-16 · -
+`kingdra-japanese-temple-of-anger-1st-edition` · checked 2026-12-19 · https://alt.xyz/itm/1e9db94f-3321-4ddb-ba2b-d9accc186617/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-22 at $550
-- **PSA 9**: 2 sales, newest 2026-11-01 at $78
+- **CGC 10**: 2 sales, newest 2026-01-11 at $38
+- **CGC 9**: 4 sales, newest 2026-10-08 at $68
+- **CGC 4**: 2 sales, newest 2026-09-09 at $10
+- **CGC Pristine 10**: 3 sales, newest 2026-12-13 at $210
 
 ## 2008 Pokémon Temple of Anger Japanese 1st Edition Azelf Lv X
 `azelf-lv-x-japanese-temple-of-anger-1st-edition` · checked 2026-12-16 · https://alt.xyz/itm/5ab1d970-7961-43f6-9007-c7276265744e/sold

@@ -9775,3 +9775,4 @@ kingdra-legends-awakened-holo-7 | ONEREAD-DONE | 2026-12-19 | replaced 5 sales (
 shaymin-lv-x-japanese-stormfront-1st-edition-holo-12 | ONEREAD-DONE | 2026-12-19 | replaced 14 sales (last 12 months + Alt's span per grade) with 36 from Alt; pop 8 grades
 gible-japanese-promo-holo-97 | ONEREAD-DONE | 2026-12-19 | replaced 4 sales (last 12 months + Alt's span per grade) with 49 from Alt; pop 20 grades
 dragonite-legends-awakened-2 | ONEREAD-DONE | 2026-12-19 | replaced 8 sales (last 12 months + Alt's span per grade) with 167 from Alt; pop 38 grades
+kingdra-japanese-temple-of-anger-1st-edition | ONEREAD-DONE | 2026-12-19 | replaced 6 sales (last 12 months + Alt's span per grade) with 11 from Alt; pop 14 grades
