@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 364771 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 364795 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -66068,10 +66068,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 1 sale, newest 2025-07-13 at $22
 
 ## 2010 Pokémon Black Collection 1st Edition Japanese Emboar #10
-`emboar-japanese-collection-1st-edition-10` · checked 2026-12-17 · https://alt.xyz/itm/fc08faed-e5fc-49e4-ae94-dc1005984b61/sold
+`emboar-japanese-collection-1st-edition-10` · checked 2026-12-18 · https://alt.xyz/itm/fc08faed-e5fc-49e4-ae94-dc1005984b61/sold, https://alt.xyz/itm/a7c5657c-4be8-4ed6-a6fd-14e8fdacf8c1/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-04 at $234
-- **CGC 10**: 1 sale, newest 2026-12-10 at $125
+- **PSA 10**: 3 sales, newest 2026-10-04 at $234
+- **PSA 9**: 5 sales, newest 2026-07-15 at $41
+- **PSA 8**: 1 sale, newest 2025-12-21 at $12
+- **CGC 10**: 3 sales, newest 2026-12-10 at $125
+- **CGC 9**: 3 sales, newest 2026-10-25 at $11
+- **CGC 8**: 1 sale, newest 2026-10-04 at $10
+- **CGC 5.5**: 2 sales, newest 2026-10-05 at $9
+- **CGC Authentic**: 2 sales, newest 2026-11-08 at $6
 
 ## 2010 Pokémon Black Collection 1st Edition Japanese Tornadus #54
 `tornadus-japanese-collection-1st-edition-54` · checked 2026-12-18 · https://alt.xyz/itm/90088f0e-27e7-4d4f-befc-292299ebe7b5/sold, https://alt.xyz/itm/1f867882-1a4c-43d1-b607-1fd5b20c2a5d/sold
@@ -70198,9 +70204,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-10-05 at $52
 
 ## 2010 Pokémon Japanese Clash At the Summit 1st Edition Ambipom-Reverse Foil #69
-`ambipom-reverse-foil-japanese-clash-at-summit-1st-edition-reverse-holo-69` · checked 2026-12-17 · https://alt.xyz/itm/e549b182-06de-4e82-a75f-0cedc3f879a8/sold
+`ambipom-reverse-foil-japanese-clash-at-summit-1st-edition-reverse-holo-69` · checked 2026-12-18 · https://alt.xyz/itm/e549b182-06de-4e82-a75f-0cedc3f879a8/sold, https://alt.xyz/itm/e99defcf-88cf-4a6a-9576-5d89aab17cea/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-25 at $229
+- **PSA 10**: 6 sales, newest 2026-10-25 at $229
+- **PSA 9**: 2 sales, newest 2026-07-06 at $16
 
 ## 2010 Pokémon Japanese Clash At the Summit 1st Edition Bronzor-Reverse Foil #56
 `bronzor-reverse-foil-japanese-clash-at-summit-1st-edition-reverse-holo-56` · checked 2026-12-17 · https://alt.xyz/itm/d90ccdd4-a757-4810-a458-a6233e071b6b/sold
