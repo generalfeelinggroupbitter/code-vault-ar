@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 360568 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 360621 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -67899,15 +67899,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 7.5**: 1 sale, newest 2022-01-13 at $36
 
 ## 2010 Pokémon Heartgold and Soulsilver Reverse Foil Pichu #28
-`pichu-reverse-holo-28` · checked 2026-12-17 · https://alt.xyz/itm/fb269bf9-4b8a-4dce-a674-59a0f4f62389/sold
+`pichu-reverse-holo-28` · checked 2026-12-18 · https://alt.xyz/itm/fb269bf9-4b8a-4dce-a674-59a0f4f62389/sold, https://alt.xyz/itm/6fef714d-66d8-4dcb-a481-2ffccbacc436/sold
 
-- **PSA 9**: 3 sales, newest 2026-11-18 at $800
-- **PSA 8**: 1 sale, newest 2026-10-29 at $325
-- **PSA 6**: 1 sale, newest 2026-11-29 at $132
-- **CGC 9.5**: 1 sale, newest 2026-10-02 at $600
-- **CGC 9**: 2 sales, newest 2026-12-06 at $255
+- **PSA 10**: 3 sales, newest 2025-04-13 at $305
+- **PSA 9**: 12 sales, newest 2026-11-18 at $800
+- **PSA 8**: 3 sales, newest 2026-10-29 at $325
+- **PSA 6**: 2 sales, newest 2026-11-29 at $132
+- **PSA 3**: 1 sale, newest 2025-07-16 at $14
+- **CGC 10**: 1 sale, newest 2025-11-30 at $96
+- **CGC 9.5**: 2 sales, newest 2026-10-02 at $600
+- **CGC 9**: 3 sales, newest 2026-12-06 at $255
 - **CGC 8.5**: 1 sale, newest 2026-11-16 at $63
-- **CGC 8**: 1 sale, newest 2026-10-02 at $73
+- **CGC 8**: 4 sales, newest 2026-11-16 at $45
+- **CGC 7**: 3 sales, newest 2026-10-04 at $30
+- **CGC 6**: 1 sale, newest 2026-11-26 at $43
+- **CGC Authentic**: 1 sale, newest 2026-09-13 at $38
 
 ## 2010 Pokémon Heartgold and Soulsilver Reverse Holo Feraligatr #20
 `feraligatr-reverse-holo-20` · checked 2026-12-17 · https://alt.xyz/itm/69b7b7ea-4136-4f87-a5f6-ddc33d7a9f8f/sold
@@ -70601,11 +70607,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6**: 1 sale, newest 2025-05-25 at $91
 
 ## 2010 Pokémon Reviving Legends 1st Edition Japanese Alph Lithograph #81
-`alph-lithograph-japanese-reviving-legends-1st-edition-81` · checked 2026-12-17 · https://alt.xyz/itm/d9d1b53d-383f-4a47-b020-59f10db6c660/sold
+`alph-lithograph-japanese-reviving-legends-1st-edition-81` · checked 2026-12-18 · https://alt.xyz/itm/d9d1b53d-383f-4a47-b020-59f10db6c660/sold, https://alt.xyz/itm/d3e8e4cb-0279-4425-9eb6-1f4bd7db7027/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-13 at $544
+- **PSA 10**: 16 sales, newest 2026-12-13 at $544
+- **PSA 9**: 7 sales, newest 2026-07-20 at $175
+- **PSA 8**: 3 sales, newest 2025-08-30 at $43
+- **PSA 7**: 1 sale, newest 2024-06-30 at $70
+- **PSA 6**: 1 sale, newest 2023-11-19 at $12
 - **CGC 10**: 1 sale, newest 2026-10-05 at $499
 - **CGC 9**: 1 sale, newest 2026-09-19 at $65
+- **CGC Authentic**: 1 sale, newest 2024-11-25 at $38
 
 ## 2010 Pokémon Reviving Legends 1st Edition Japanese Burned Tower #78
 `burned-tower-japanese-reviving-legends-1st-edition-78` · checked 2026-12-17 · https://alt.xyz/itm/1ff5adf2-df07-41b8-bdc7-69b713f2f668/sold
