@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 355479 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 355585 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -67195,10 +67195,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-10-19 at $75
 
 ## 2010 Pokémon Heartgold & Soulsilver Unleashed Octillery #6
-`octillery-unleashed-6` · checked 2026-12-17 · https://alt.xyz/itm/be61f1a1-0fe1-4dc7-b6dc-a5cf07d6001c/sold
+`octillery-unleashed-6` · checked 2026-12-18 · https://alt.xyz/itm/be61f1a1-0fe1-4dc7-b6dc-a5cf07d6001c/sold, https://alt.xyz/itm/516db514-3f66-4c3a-b3c7-3c7bab73592c/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-25 at $4,320
-- **PSA 9**: 5 sales, newest 2026-10-14 at $150
+- **PSA 10**: 15 sales, newest 2026-10-25 at $4,320
+- **PSA 9**: 16 sales, newest 2026-10-14 at $150
+- **PSA 8**: 10 sales, newest 2026-04-12 at $43
+- **PSA 7**: 2 sales, newest 2026-04-08 at $10
+- **PSA 5**: 2 sales, newest 2026-01-04 at $4
+- **CGC 10**: 1 sale, newest 2026-06-23 at $75
+- **CGC 9.5**: 1 sale, newest 2026-04-21 at $25
+- **CGC 9**: 3 sales, newest 2026-07-05 at $25
+- **CGC 8**: 2 sales, newest 2026-05-31 at $8
+- **CGC 4.5**: 1 sale, newest 2026-11-15 at $12
+- **CGC 6.5**: 1 sale, newest 2026-06-28 at $11
 
 ## 2010 Pokémon Heartgold & Soulsilver Unleashed Sudowoodo #9
 `sudowoodo-unleashed-9` · checked 2026-12-17 · https://alt.xyz/itm/d6d1a9ee-02f2-47f2-b71f-c8934e24d315/sold
@@ -67894,11 +67903,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 2 sales, newest 2026-10-28 at $5
 
 ## 2010 Pokémon Heartgold and Soulsilver Triumphant Holo Spiritomb #10
-`spiritomb-triumphant-holo-10` · checked 2026-12-17 · https://alt.xyz/itm/cf31fdae-d108-400e-babe-a0eae5c069f9/sold
+`spiritomb-triumphant-holo-10` · checked 2026-12-18 · https://alt.xyz/itm/cf31fdae-d108-400e-babe-a0eae5c069f9/sold, https://alt.xyz/itm/850706c6-d1b8-4280-b0e0-e36ed02f40ef/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-12 at $5,899
-- **PSA 9**: 3 sales, newest 2026-12-03 at $180
-- **CGC 9.5**: 1 sale, newest 2026-11-03 at $110
+- **PSA 10**: 16 sales, newest 2026-10-12 at $5,899
+- **PSA 9**: 16 sales, newest 2026-12-03 at $180
+- **PSA 8**: 15 sales, newest 2026-11-25 at $45
+- **PSA 7**: 4 sales, newest 2026-07-11 at $45
+- **CGC 9.5**: 2 sales, newest 2026-11-03 at $110
+- **CGC 9**: 8 sales, newest 2026-09-24 at $40
+- **CGC 8.5**: 2 sales, newest 2026-11-08 at $17
+- **CGC 7.5**: 1 sale, newest 2025-12-11 at $17
 
 ## 2010 Pokémon Heartgold and Soulsilver Triumphant Holo Venomoth #11
 `venomoth-triumphant-holo-11` · checked 2026-12-17 · https://alt.xyz/itm/7aeffb9c-d1ad-4697-b5c6-251601b1b426/sold
