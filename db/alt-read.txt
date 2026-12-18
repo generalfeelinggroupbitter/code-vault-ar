@@ -9214,3 +9214,5 @@ tropical-tidal-wave-star-german-promo-hgss18 | ONEREAD-DONE | 2026-12-18 | repla
 entei-raikou-legend-japanese-solulsilver-reviving-legends-1st-edition-63 | ONEREAD-DONE | 2026-12-18 | replaced 26 sales (last 12 months + Alt's span per grade) with 70 from Alt; pop 27 grades
 latias-promo-cosmos-hgss10 | ONEREAD-DONE | 2026-12-18 | replaced 25 sales (last 12 months + Alt's span per grade) with 80 from Alt; pop 21 grades
 politoed-unleashed-promo-staff-7 | ONEREAD-DONE | 2026-12-18 | replaced 5 sales (last 12 months + Alt's span per grade) with 40 from Alt; pop 13 grades
+lucario-japanese-card-game-legend-lost-link-enhanced-expansion-pack-holo-26 | ONEREAD-DONE | 2026-12-18 | replaced 12 sales (last 12 months + Alt's span per grade) with 46 from Alt; pop 17 grades
+raikou-suicune-legend-japanese-reviving-legends-1st-edition-68 | ONEREAD-DONE | 2026-12-18 | replaced 12 sales (last 12 months + Alt's span per grade) with 66 from Alt; pop 29 grades

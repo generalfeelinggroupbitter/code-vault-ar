@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 360784 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 360872 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -66155,11 +66155,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-10-30 at $75
 
 ## 2010 Pokémon Card Game Legend Lost Link Enhanced Expansion Pack Japanese Holo Lucario #026
-`lucario-japanese-card-game-legend-lost-link-enhanced-expansion-pack-holo-26` · checked 2026-12-17 · https://alt.xyz/itm/56fa5435-2e16-4118-af7b-3959e70ece90/sold
+`lucario-japanese-card-game-legend-lost-link-enhanced-expansion-pack-holo-26` · checked 2026-12-18 · https://alt.xyz/itm/56fa5435-2e16-4118-af7b-3959e70ece90/sold, https://alt.xyz/itm/3117b1ba-09aa-4c1a-a7d7-fda33808e979/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-13 at $549
-- **PSA 9**: 6 sales, newest 2026-12-14 at $80
+- **PSA 10**: 15 sales, newest 2026-12-13 at $549
+- **PSA 9**: 16 sales, newest 2026-12-14 at $80
+- **PSA 8**: 1 sale, newest 2026-05-03 at $19
+- **PSA 7**: 1 sale, newest 2026-01-22 at $10
+- **PSA 6**: 1 sale, newest 2026-10-18 at $19
+- **CGC 10**: 3 sales, newest 2026-02-08 at $26
+- **CGC 9**: 3 sales, newest 2026-01-18 at $12
+- **CGC 8.5**: 1 sale, newest 2025-07-13 at $14
+- **CGC 8**: 2 sales, newest 2025-12-19 at $4
 - **BGS 9.5**: 1 sale, newest 2026-10-03 at $271
+- **CGC 7.5**: 2 sales, newest 2026-09-14 at $18
 
 ## 2010 Pokémon Card Game Legend Lost Link Enhanced Expansion Pack Japanese Mime Jr. #016
 `mime-jr-japanese-card-game-legend-lost-link-enhanced-expansion-pack-16` · checked 2026-12-17 · https://alt.xyz/itm/26f8f731-2037-4f5f-92cc-142882f4287e/sold
@@ -70691,14 +70699,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-12-12 at $156
 
 ## 2010 Pokémon Reviving Legends 1st Edition Japanese Raikou/Suicune Legend #68
-`raikou-suicune-legend-japanese-reviving-legends-1st-edition-68` · checked 2026-12-17 · https://alt.xyz/itm/f5c6a6ce-d5f6-4339-8588-c27a6720e4a1/sold
+`raikou-suicune-legend-japanese-reviving-legends-1st-edition-68` · checked 2026-12-18 · https://alt.xyz/itm/f5c6a6ce-d5f6-4339-8588-c27a6720e4a1/sold, https://alt.xyz/itm/cd447ac6-edec-48cf-a9c2-dc1773b70270/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-06 at $405
-- **PSA 9**: 4 sales, newest 2026-11-29 at $180
-- **PSA 7**: 1 sale, newest 2026-09-27 at $100
-- **PSA 4**: 1 sale, newest 2026-10-17 at $90
-- **CGC 10**: 1 sale, newest 2026-10-09 at $399
+- **PSA 10**: 16 sales, newest 2026-12-06 at $405
+- **PSA 9**: 16 sales, newest 2026-11-29 at $180
+- **PSA 8**: 12 sales, newest 2026-09-03 at $153
+- **PSA 7**: 3 sales, newest 2026-09-27 at $100
+- **PSA 6**: 2 sales, newest 2025-04-18 at $29
+- **PSA 4**: 3 sales, newest 2026-10-17 at $90
+- **CGC 10**: 2 sales, newest 2026-10-09 at $399
 - **CGC 8.5**: 1 sale, newest 2026-12-02 at $178
+- **CGC 7**: 1 sale, newest 2026-08-21 at $150
+- **BGS 9.5**: 4 sales, newest 2024-11-24 at $38
+- **BGS 9**: 2 sales, newest 2022-12-11 at $32
+- **BGS 8**: 1 sale, newest 2025-01-26 at $25
+- **BGS Black Label 10**: 1 sale, newest 2025-04-27 at $1,425
+- **CGC 4**: 1 sale, newest 2024-07-25 at $48
+- **CGC Pristine 10**: 1 sale, newest 2026-12-06 at $700
 
 ## 2010 Pokémon Reviving Legends 1st Edition Japanese Sableye #45
 `sableye-japanese-reviving-legends-1st-edition-45` · checked 2026-12-17 · https://alt.xyz/itm/a5a09cdd-8f84-40f6-bf7d-4adb176f0e74/sold
