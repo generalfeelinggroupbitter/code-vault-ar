@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 366163 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 366180 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -70746,9 +70746,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 5.5**: 1 sale, newest 2026-11-08 at $192
 
 ## 2010 Pokémon Japanese Steelix Constructed Standard Deck 1st Edition Pokémon Collector #17
-`pokemon-collector-japanese-steelix-constructed-standard-deck-1st-edition-17` · checked 2026-12-17 · https://alt.xyz/itm/c7cad1b1-30f7-4b12-a0be-2bf727ab10d9/sold
+`pokemon-collector-japanese-steelix-constructed-standard-deck-1st-edition-17` · checked 2026-12-19 · https://alt.xyz/itm/c7cad1b1-30f7-4b12-a0be-2bf727ab10d9/sold, https://alt.xyz/itm/7507c4b2-af60-4514-8fcc-5d26f678602e/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-02 at $141
+- **PSA 10**: 6 sales, newest 2026-11-02 at $141
+- **PSA 9**: 1 sale, newest 2026-07-05 at $18
+- **PSA 7**: 1 sale, newest 2026-07-17 at $31
 
 ## 2010 Pokémon Japanese Steelix Constructed Standard Deck 1st Edition Switch #12
 `switch-japanese-steelix-constructed-standard-deck-1st-edition-12` · checked 2026-12-17 · https://alt.xyz/itm/206b5818-9166-4ea6-a5bc-1d2c43560db6/sold
@@ -71412,9 +71414,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-12-06 at $70
 
 ## 2010 Pokémon Reviving Legends 1st Edition Japanese Chinchou #18
-`chinchou-japanese-reviving-legends-1st-edition-18` · checked 2026-12-17 · https://alt.xyz/itm/bba8c17a-4833-484e-b8b9-0c741dab6e09/sold
+`chinchou-japanese-reviving-legends-1st-edition-18` · checked 2026-12-19 · https://alt.xyz/itm/bba8c17a-4833-484e-b8b9-0c741dab6e09/sold, https://alt.xyz/itm/a9e56abe-ba4a-4b17-bc9b-137baa8e3ec6/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-03 at $55
+- **PSA 10**: 3 sales, newest 2026-12-03 at $55
+- **PSA 9**: 1 sale, newest 2026-11-21 at $20
+- **CGC 10**: 4 sales, newest 2026-07-04 at $21
+- **CGC 9**: 2 sales, newest 2026-08-10 at $18
+- **CGC 8.5**: 1 sale, newest 2025-04-28 at $10
+- **CGC 8**: 1 sale, newest 2025-04-28 at $10
+- **CGC Pristine 10**: 2 sales, newest 2026-06-04 at $62
 
 ## 2010 Pokémon Reviving Legends 1st Edition Japanese Entei/Suicune Legend #66
 `entei-suicune-legend-japanese-reviving-legends-1st-edition-66` · checked 2026-12-18 · https://alt.xyz/itm/230fc221-98db-445d-992e-b3f06e9e3b80/sold, https://alt.xyz/itm/e785bd5c-4b36-4f97-84d6-8ea806235041/sold
