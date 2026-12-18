@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 366322 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 366376 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -65790,10 +65790,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-10-20 at $444
 
 ## 2010 Clash At the Summit - L3 Japanese 1st Edition Rev. Holo Marowak #47
-`marowak-japanese-clash-at-summit-l3-1st-edition-holo-47` · checked 2026-12-17 · https://alt.xyz/itm/d0777011-ef87-475a-be4a-c8faac34980e/sold
+`marowak-japanese-clash-at-summit-l3-1st-edition-holo-47` · checked 2026-12-19 · https://alt.xyz/itm/d0777011-ef87-475a-be4a-c8faac34980e/sold, https://alt.xyz/itm/e961447f-bc18-4311-a905-867275fe4df0/sold
 
-- **PSA 10**: 1 sale, newest 2026-09-24 at $96
-- **PSA 9**: 1 sale, newest 2026-09-23 at $101
+- **PSA 10**: 7 sales, newest 2026-09-24 at $96
+- **PSA 9**: 4 sales, newest 2026-09-23 at $101
+- **CGC 10**: 1 sale, newest 2024-09-29 at $19
+- **CGC 9**: 1 sale, newest 2025-10-26 at $12
 
 ## 2010 Clash At the Summit - L3 Japanese Holo 1st Edition Celebi #37
 `celebi-japanese-clash-at-summit-l3-1st-edition-holo-37` · checked 2026-12-18 · https://alt.xyz/itm/a08e971f-c58d-491d-8b08-997256e97069/sold, https://alt.xyz/itm/989af073-c005-4a19-8e71-58fab964d8ef/sold
@@ -71447,12 +71449,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2024-11-25 at $38
 
 ## 2010 Pokémon Reviving Legends 1st Edition Japanese Burned Tower #78
-`burned-tower-japanese-reviving-legends-1st-edition-78` · checked 2026-12-17 · https://alt.xyz/itm/1ff5adf2-df07-41b8-bdc7-69b713f2f668/sold
+`burned-tower-japanese-reviving-legends-1st-edition-78` · checked 2026-12-19 · https://alt.xyz/itm/1ff5adf2-df07-41b8-bdc7-69b713f2f668/sold, https://alt.xyz/itm/5308529e-1d7e-49b4-b8d0-8ab26c8e841e/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-09 at $100
-- **PSA 7**: 1 sale, newest 2026-10-06 at $60
-- **CGC 10**: 1 sale, newest 2026-10-17 at $50
-- **CGC 9**: 1 sale, newest 2026-12-06 at $70
+- **PSA 10**: 13 sales, newest 2026-09-11 at $174
+- **PSA 9**: 15 sales, newest 2026-10-09 at $100
+- **PSA 8**: 2 sales, newest 2024-12-22 at $8
+- **PSA 7**: 3 sales, newest 2026-12-14 at $30
+- **CGC 10**: 4 sales, newest 2026-10-17 at $50
+- **CGC 9**: 2 sales, newest 2026-12-06 at $70
+- **CGC 8.5**: 2 sales, newest 2026-11-29 at $34
+- **CGC 7.5**: 1 sale, newest 2026-11-01 at $18
+- **CGC Authentic**: 1 sale, newest 2026-03-08 at $320
+- **CGC Pristine 10**: 4 sales, newest 2025-10-30 at $125
 
 ## 2010 Pokémon Reviving Legends 1st Edition Japanese Chinchou #18
 `chinchou-japanese-reviving-legends-1st-edition-18` · checked 2026-12-19 · https://alt.xyz/itm/bba8c17a-4833-484e-b8b9-0c741dab6e09/sold, https://alt.xyz/itm/a9e56abe-ba4a-4b17-bc9b-137baa8e3ec6/sold
