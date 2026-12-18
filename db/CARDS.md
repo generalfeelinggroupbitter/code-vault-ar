@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 358233 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 358255 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -67920,10 +67920,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2023-07-31 at $307
 
 ## 2010 Pokémon Heartgold and Soulsilver Triumphant German Holo Gengar #94
-`gengar-triumphant-german-holo-94` · checked 2026-12-17 · https://alt.xyz/itm/da85d45c-1a44-43da-8607-2c5ffbbd0bed/sold
+`gengar-triumphant-german-holo-94` · checked 2026-12-18 · https://alt.xyz/itm/da85d45c-1a44-43da-8607-2c5ffbbd0bed/sold, https://alt.xyz/itm/ebeb530b-8a9e-4a9c-9aae-d509948f6c3a/sold
 
-- **PSA 9**: 1 sale, newest 2026-11-08 at $1,788
+- **PSA 9**: 2 sales, newest 2026-11-08 at $1,788
+- **PSA 8**: 1 sale, newest 2024-11-10 at $134
 - **PSA 7**: 1 sale, newest 2026-12-06 at $525
+- **BGS 8.5**: 2 sales, newest 2026-07-19 at $806
+- **BGS 5.5**: 1 sale, newest 2026-01-18 at $140
+- **BGS 6.5**: 1 sale, newest 2026-04-12 at $179
+- **BGS 7.5**: 1 sale, newest 2025-10-12 at $112
 - **CGC 4.5**: 1 sale, newest 2026-11-15 at $336
 
 ## 2010 Pokémon Heartgold and Soulsilver Triumphant Holo Aggron #1
@@ -70169,16 +70174,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 5**: 1 sale, newest 2026-10-20 at $114
 
 ## 2010 Pokémon Pikachu World Collection Spanish Holo Pikachu
-`pikachu-world-collection-spanish-holo` · checked 2026-12-17 · https://alt.xyz/itm/a90ccda6-55c7-40a1-a5b1-863afd358042/sold, https://alt.xyz/itm/94de757d-ca94-445c-812f-ae2d71525911/sold
+`pikachu-world-collection-spanish-holo` · checked 2026-12-18 · https://alt.xyz/itm/a90ccda6-55c7-40a1-a5b1-863afd358042/sold, https://alt.xyz/itm/94de757d-ca94-445c-812f-ae2d71525911/sold, https://alt.xyz/itm/e745256e-6657-4188-909b-854331fde4f3/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-13 at $468
-- **PSA 9**: 16 sales, newest 2026-12-12 at $240
-- **PSA 8**: 6 sales, newest 2026-12-13 at $138
-- **PSA 7**: 1 sale, newest 2026-11-27 at $78
-- **PSA 6**: 1 sale, newest 2026-09-29 at $160
+- **PSA 10**: 16 sales, newest 2026-12-17 at $554
+- **PSA 9**: 15 sales, newest 2026-12-10 at $136
+- **PSA 8**: 12 sales, newest 2026-12-13 at $138
+- **PSA 7**: 3 sales, newest 2026-11-27 at $78
+- **PSA 6**: 3 sales, newest 2026-09-29 at $160
+- **PSA 5**: 3 sales, newest 2026-04-19 at $106
+- **PSA 4**: 1 sale, newest 2026-08-16 at $83
+- **PSA 3**: 3 sales, newest 2026-12-06 at $80
 - **PSA 2**: 1 sale, newest 2026-12-06 at $56
-- **BGS 10**: 1 sale, newest 2026-11-01 at $1,800
-- **BGS 8.5**: 1 sale, newest 2026-11-01 at $171
+- **CGC 8**: 1 sale, newest 2025-11-04 at $70
 
 ## 2010 Pokémon Pikachu World Promo Japanese Pikachu
 `pikachu-japanese-world-promo` · checked 2026-12-17 · https://alt.xyz/itm/823bd112-fed4-4b4a-a5ac-b58106f235f2/sold

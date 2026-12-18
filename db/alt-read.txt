@@ -9140,3 +9140,5 @@ celebi-japanese-clash-at-summit-l3-1st-edition-holo-37 | ONEREAD-DONE | 2026-12-
 slowking-12 | ONEREAD-DONE | 2026-12-18 | replaced 12 sales (last 12 months + Alt's span per grade) with 68 from Alt; pop 22 grades
 machamp-japanese-clash-at-summit-45 | ONEREAD-DONE | 2026-12-18 | replaced 3 sales (last 12 months + Alt's span per grade) with 11 from Alt; pop 8 grades
 tyranitar-japanese-constructed-starter-deck-1st-edition-holo-9 | ONEREAD-DONE | 2026-12-18 | replaced 6 sales (last 12 months + Alt's span per grade) with 51 from Alt; pop 17 grades
+pikachu-world-collection-spanish-holo | ONEREAD-DONE | 2026-12-18 | replaced 43 sales (last 12 months + Alt's span per grade) with 58 from Alt; pop 17 grades
+gengar-triumphant-german-holo-94 | ONEREAD-DONE | 2026-12-18 | replaced 3 sales (last 12 months + Alt's span per grade) with 10 from Alt; pop 27 grades
