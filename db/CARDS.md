@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 364795 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 364853 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -66525,9 +66525,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-10-03 at $1,299
 
 ## 2010 Pokémon Clash At the Summit Japanese Holo Dialga Legend/Palkia #73
-`dialga-legend-palkia-japanese-clash-at-summit-holo-73` · checked 2026-12-17 · https://alt.xyz/itm/40db11e5-8686-45c3-be72-b433fca53897/sold
+`dialga-legend-palkia-japanese-clash-at-summit-holo-73` · checked 2026-12-18 · https://alt.xyz/itm/40db11e5-8686-45c3-be72-b433fca53897/sold, https://alt.xyz/itm/8e048d47-6725-4b82-808b-4ded220b5533/sold
 
-- **PSA 9**: 2 sales, newest 2026-12-10 at $211
+- **PSA 10**: 4 sales, newest 2024-10-20 at $198
+- **PSA 9**: 14 sales, newest 2026-12-10 at $211
+- **PSA 8**: 3 sales, newest 2025-04-21 at $42
+- **PSA 7**: 1 sale, newest 2026-04-27 at $103
+- **BGS 8.5**: 1 sale, newest 2024-08-11 at $67
 
 ## 2010 Pokémon Clash At the Summit Unlimited Japanese Deoxys/Rayquaza Legend #74
 `deoxys-rayquaza-legend-japanese-clash-at-summit-74` · checked 2026-12-18 · https://alt.xyz/itm/873d2e1f-52b7-4688-86c2-a724f9feca2d/sold, https://alt.xyz/itm/b4c242af-d7ad-467a-9c2e-c348d43ffd6e/sold
@@ -68169,10 +68173,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-04-10 at $100
 
 ## 2010 Pokémon Heartgold and Soulsilver Reviving Legends Japanese 1st Edition Eevee #58
-`eevee-japanese-reviving-legends-1st-edition-58` · checked 2026-12-17 · https://alt.xyz/itm/b0a401dc-c524-4809-b100-251b8edc8ea2/sold
+`eevee-japanese-reviving-legends-1st-edition-58` · checked 2026-12-18 · https://alt.xyz/itm/b0a401dc-c524-4809-b100-251b8edc8ea2/sold, https://alt.xyz/itm/b2ff9946-cd77-482c-a522-28c62a8c7622/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-29 at $216
-- **PSA 9**: 1 sale, newest 2026-12-12 at $68
+- **PSA 10**: 15 sales, newest 2026-11-29 at $216
+- **PSA 9**: 15 sales, newest 2026-12-12 at $68
+- **PSA 8**: 2 sales, newest 2026-09-24 at $36
+- **PSA 7**: 2 sales, newest 2026-07-19 at $19
+- **PSA 6**: 1 sale, newest 2025-08-24 at $18
+- **PSA 5**: 1 sale, newest 2026-04-20 at $15
+- **CGC 9**: 4 sales, newest 2026-06-15 at $34
+- **CGC 7**: 1 sale, newest 2026-09-14 at $19
+- **BGS 9**: 1 sale, newest 2024-12-08 at $11
+- **CGC Pristine 10**: 1 sale, newest 2026-04-16 at $150
 
 ## 2010 Pokémon Heartgold and Soulsilver Reviving Legends Japanese 1st Edition Entei/Raikou Legend #64
 `entei-raikou-legend-japanese-reviving-legends-1st-edition-64` · checked 2026-12-18 · https://alt.xyz/itm/54bb718e-acb6-439b-9a80-7f78b50656c5/sold, https://alt.xyz/itm/0773787f-810c-4e07-9f99-2a56f9b2c13a/sold

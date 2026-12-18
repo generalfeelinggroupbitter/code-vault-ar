@@ -9371,3 +9371,5 @@ gliscor-japanese-reviving-legends-32 | ONEREAD-DONE | 2026-12-18 | replaced 8 sa
 muk-reverse-japanese-reviving-legends-1st-edition-reverse-holo-23 | ONEREAD-DONE | 2026-12-18 | replaced 2 sales (last 12 months + Alt's span per grade) with 11 from Alt; pop 3 grades
 emboar-japanese-collection-1st-edition-10 | ONEREAD-DONE | 2026-12-18 | replaced 2 sales (last 12 months + Alt's span per grade) with 20 from Alt; pop 13 grades
 ambipom-reverse-foil-japanese-clash-at-summit-1st-edition-reverse-holo-69 | ONEREAD-DONE | 2026-12-18 | replaced 2 sales (last 12 months + Alt's span per grade) with 8 from Alt; pop 4 grades
+eevee-japanese-reviving-legends-1st-edition-58 | ONEREAD-DONE | 2026-12-18 | replaced 6 sales (last 12 months + Alt's span per grade) with 43 from Alt; pop 17 grades
+dialga-legend-palkia-japanese-clash-at-summit-holo-73 | ONEREAD-DONE | 2026-12-18 | replaced 2 sales (last 12 months + Alt's span per grade) with 23 from Alt; pop 9 grades
