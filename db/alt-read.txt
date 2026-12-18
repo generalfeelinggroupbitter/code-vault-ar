@@ -9757,3 +9757,5 @@ raichu-stormfront-holo-8 | ONEREAD-DONE | 2026-12-19 | replaced 14 sales (last 1
 porygon2-great-encounters-staff-prerelease-49 | ONEREAD-DONE | 2026-12-19 | replaced 7 sales (last 12 months + Alt's span per grade) with 68 from Alt; pop 13 grades
 voltorb-stormfront-reverse-holo-sh3 | ONEREAD-DONE | 2026-12-19 | replaced 18 sales (last 12 months + Alt's span per grade) with 100 from Alt; pop 30 grades
 pikachu-japanese-half-deck-holo-dp16 | ONEREAD-DONE | 2026-12-19 | replaced 11 sales (last 12 months + Alt's span per grade) with 52 from Alt; pop 12 grades
+hypno-great-encounters-reverse-holo-19 | ONEREAD-DONE | 2026-12-19 | replaced 5 sales (last 12 months + Alt's span per grade) with 39 from Alt; pop 14 grades
+mewtwo-lv-x-japanese-heatran-vs-regigigas-competition-deck-kit-holo | ONEREAD-DONE | 2026-12-19 | replaced 20 sales (last 12 months + Alt's span per grade) with 53 from Alt; pop 13 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 367293 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 367360 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -52901,12 +52901,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 6 sales, newest 2026-12-03 at $538
 
 ## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Hypno #19
-`hypno-great-encounters-reverse-holo-19` · checked 2026-12-16 · -
+`hypno-great-encounters-reverse-holo-19` · checked 2026-12-19 · https://alt.xyz/itm/3a2a4b3f-a7c6-42b4-a713-9b9ce2aadc4f/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-25 at $3,120
-- **PSA 9**: 2 sales, newest 2026-10-24 at $500
-- **PSA 8**: 1 sale, newest 2026-12-11 at $125
-- **CGC 9**: 1 sale, newest 2026-10-31 at $219
+- **PSA 10**: 11 sales, newest 2026-10-25 at $3,120
+- **PSA 9**: 5 sales, newest 2026-10-24 at $500
+- **PSA 8**: 3 sales, newest 2026-12-11 at $125
+- **CGC 10**: 6 sales, newest 2025-12-29 at $31
+- **CGC 9.5**: 2 sales, newest 2026-04-19 at $35
+- **CGC 9**: 7 sales, newest 2026-10-31 at $219
+- **CGC 8.5**: 1 sale, newest 2025-02-13 at $8
+- **CGC 5.5**: 1 sale, newest 2025-03-11 at $5
+- **CGC Pristine 10**: 3 sales, newest 2026-03-09 at $201
 
 ## 2008 Pokémon Diamond and Pearl Great Encounters Reverse Holo Jigglypuff #72
 `jigglypuff-great-encounters-reverse-holo-72` · checked 2026-12-16 · https://alt.xyz/itm/6a49071e-4dc8-480b-a1e4-12636d375268/sold
@@ -53363,14 +53368,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 4 sales, newest 2025-10-26 at $100
 
 ## 2008 Pokémon Diamond and Pearl Heatran Vs Regigigas Competition Deck Kit Japanese Holo Mewtwo Lv X
-`mewtwo-lv-x-japanese-heatran-vs-regigigas-competition-deck-kit-holo` · checked 2026-12-16 · -
+`mewtwo-lv-x-japanese-heatran-vs-regigigas-competition-deck-kit-holo` · checked 2026-12-19 · https://alt.xyz/itm/15be61e6-c85d-4166-940b-9ae4aa793c51/sold
 
-- **PSA 10**: 12 sales, newest 2026-12-04 at $1,670
-- **PSA 9**: 2 sales, newest 2026-09-28 at $400
-- **PSA 8**: 2 sales, newest 2026-11-30 at $222
-- **PSA 7**: 1 sale, newest 2026-09-22 at $153
-- **PSA 5**: 1 sale, newest 2026-11-01 at $225
-- **PSA 4**: 1 sale, newest 2026-12-06 at $86
+- **PSA 10**: 14 sales, newest 2026-12-04 at $1,925
+- **PSA 9**: 13 sales, newest 2026-09-28 at $450
+- **PSA 8**: 6 sales, newest 2026-11-30 at $222
+- **PSA 7**: 8 sales, newest 2026-12-16 at $153
+- **PSA 6**: 4 sales, newest 2026-04-08 at $24
+- **PSA 5**: 4 sales, newest 2026-11-01 at $225
+- **PSA 4**: 3 sales, newest 2026-12-06 at $86
 - **PSA 1**: 1 sale, newest 2026-09-27 at $61
 
 ## 2008 Pokémon Diamond and Pearl Japanese 1st Edition Regigigas Half Deck Holo Mewtwo Lv X
