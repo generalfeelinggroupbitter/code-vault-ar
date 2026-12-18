@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 362909 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 362979 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -68418,10 +68418,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2024-08-21 at $330
 
 ## 2010 Pokémon Heartgold and Soulsilver Triumphant Promo Crosshatch Holo Player Rewards Program Seeker #88
-`seeker-triumphant-promo-holo-88` · checked 2026-12-17 · https://alt.xyz/itm/7bf125b0-9aab-4aff-bdcd-cfbc41b797ee/sold
+`seeker-triumphant-promo-holo-88` · checked 2026-12-18 · https://alt.xyz/itm/7bf125b0-9aab-4aff-bdcd-cfbc41b797ee/sold, https://alt.xyz/itm/ec49b655-b146-40f9-98f3-bd5394d1e930/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-11 at $468
-- **PSA 8**: 1 sale, newest 2026-11-19 at $136
+- **PSA 9**: 12 sales, newest 2026-10-11 at $468
+- **PSA 8**: 6 sales, newest 2026-11-19 at $136
+- **PSA 7**: 3 sales, newest 2025-12-16 at $36
+- **PSA 6**: 2 sales, newest 2026-08-24 at $46
+- **CGC 9.5**: 2 sales, newest 2025-05-18 at $53
+- **CGC 9**: 2 sales, newest 2025-11-27 at $90
 - **CGC 8**: 1 sale, newest 2026-09-24 at $175
 
 ## 2010 Pokémon Heartgold and Soulsilver Triumphant Promo Jumbo Holo Palkia & Dialga Legend
@@ -69217,10 +69221,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-12-02 at $50
 
 ## 2010 Pokémon Heartgold Soulsilver Fire Energy #116
-`fire-energy-116` · checked 2026-12-17 · https://alt.xyz/itm/e0db7ebd-fae8-4a98-a746-8512fb2be3a8/sold
+`fire-energy-116` · checked 2026-12-18 · https://alt.xyz/itm/e0db7ebd-fae8-4a98-a746-8512fb2be3a8/sold, https://alt.xyz/itm/6a7136b1-a9a7-4eb3-bcc3-e3bbcf7ba9e8/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-18 at $466
-- **PSA 9**: 1 sale, newest 2026-12-02 at $100
+- **PSA 10**: 8 sales, newest 2026-10-18 at $466
+- **PSA 9**: 16 sales, newest 2026-12-02 at $100
+- **PSA 8**: 5 sales, newest 2026-07-19 at $39
+- **PSA 7**: 2 sales, newest 2026-06-21 at $22
+- **CGC 9.5**: 2 sales, newest 2026-07-30 at $24
+- **CGC 9**: 6 sales, newest 2026-10-04 at $36
+- **CGC 8.5**: 4 sales, newest 2026-10-04 at $28
+- **CGC Authentic**: 4 sales, newest 2026-10-11 at $15
 
 ## 2010 Pokémon Heartgold Soulsilver German Lugia Legend Top Holo R #113
 `lugia-legend-top-holo-r-german-holo-113` · checked 2026-12-17 · https://alt.xyz/itm/2eb9970a-7a28-4c5b-a89c-94f41f4cf9cb/sold
