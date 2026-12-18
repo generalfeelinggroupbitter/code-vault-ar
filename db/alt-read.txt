@@ -9238,3 +9238,5 @@ steelix-unleashed-cosmos-24 | ONEREAD-DONE | 2026-12-18 | replaced 4 sales (last
 houndoom-japanese-reviving-legends-1st-edition-holo-43 | ONEREAD-DONE | 2026-12-18 | replaced 21 sales (last 12 months + Alt's span per grade) with 69 from Alt; pop 24 grades
 pachirisu-japanese-lost-link-enhanced-expansion-pack-holo-12 | ONEREAD-DONE | 2026-12-18 | replaced 9 sales (last 12 months + Alt's span per grade) with 51 from Alt; pop 14 grades
 scyther-reverse-japanese-reviving-legends-1st-edition-reverse-holo-5 | ONEREAD-DONE | 2026-12-18 | replaced 2 sales (last 12 months + Alt's span per grade) with 15 from Alt; pop 4 grades
+lugia-legend-spanish-113 | ONEREAD-DONE | 2026-12-18 | replaced 4 sales (last 12 months + Alt's span per grade) with 30 from Alt; pop 14 grades
+zangoose-japanese-promo-holo-56 | ONEREAD-DONE | 2026-12-18 | replaced 11 sales (last 12 months + Alt's span per grade) with 45 from Alt; pop 13 grades

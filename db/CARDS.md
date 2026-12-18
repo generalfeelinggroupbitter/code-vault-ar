@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 361484 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 361544 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -69370,10 +69370,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 1 sale, newest 2026-10-15 at $150
 
 ## 2010 Pokémon Heartgold Soulsilver Spanish Lugia Legend #113
-`lugia-legend-spanish-113` · checked 2026-12-17 · https://alt.xyz/itm/3d521339-8868-41d7-8489-f34ea8232304/sold
+`lugia-legend-spanish-113` · checked 2026-12-18 · https://alt.xyz/itm/3d521339-8868-41d7-8489-f34ea8232304/sold, https://alt.xyz/itm/16bdc30d-1b35-4eb8-9736-f3109e8ea3bf/sold
 
-- **PSA 8**: 3 sales, newest 2026-12-16 at $170
-- **CGC 9**: 1 sale, newest 2026-12-06 at $178
+- **PSA 10**: 2 sales, newest 2023-11-02 at $153
+- **PSA 9**: 8 sales, newest 2024-12-17 at $26
+- **PSA 8**: 9 sales, newest 2026-12-16 at $170
+- **PSA 7**: 2 sales, newest 2026-03-07 at $53
+- **CGC 10**: 3 sales, newest 2026-03-20 at $300
+- **CGC 9.5**: 1 sale, newest 2024-07-12 at $150
+- **CGC 9**: 2 sales, newest 2026-12-06 at $178
+- **CGC 8.5**: 1 sale, newest 2025-07-29 at $100
+- **BGS 9**: 2 sales, newest 2026-03-19 at $250
 
 ## 2010 Pokémon Heartgold Soulsilver Spanish Lugia Legend #114
 `lugia-legend-spanish-114` · checked 2026-12-17 · https://alt.xyz/itm/fdfab1c9-da6b-492a-afa6-c6e9e164691b/sold
@@ -69982,13 +69989,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 2 sales, newest 2026-11-18 at $115
 
 ## 2010 Pokémon Japanese Promo Lost Link Prize Holo Zangoose #56
-`zangoose-japanese-promo-holo-56` · checked 2026-12-17 · https://alt.xyz/itm/20f8ea5f-6203-4510-96f5-984c698858af/sold
+`zangoose-japanese-promo-holo-56` · checked 2026-12-18 · https://alt.xyz/itm/20f8ea5f-6203-4510-96f5-984c698858af/sold, https://alt.xyz/itm/1625a5ce-2d0e-4b05-afea-52cfca56dd3f/sold
 
-- **PSA 10**: 6 sales, newest 2026-10-08 at $500
-- **PSA 9**: 2 sales, newest 2026-10-23 at $99
-- **CGC 10**: 1 sale, newest 2026-10-18 at $198
-- **CGC 9**: 1 sale, newest 2026-10-29 at $150
-- **CGC 8.5**: 1 sale, newest 2026-10-11 at $86
+- **PSA 10**: 15 sales, newest 2026-10-08 at $500
+- **PSA 9**: 16 sales, newest 2026-10-23 at $99
+- **PSA 8**: 1 sale, newest 2026-08-04 at $85
+- **PSA 6**: 2 sales, newest 2022-03-20 at $16
+- **CGC 10**: 5 sales, newest 2026-10-18 at $198
+- **CGC 9**: 2 sales, newest 2026-10-29 at $150
+- **CGC 8.5**: 3 sales, newest 2026-10-11 at $86
+- **CGC Pristine 10**: 1 sale, newest 2026-10-25 at $720
 
 ## 2010 Pokémon Japanese Promo Plaza Challenge Winner Victory Medal #042LP
 `victory-medal-japanese-promo-42` · checked 2026-12-18 · https://alt.xyz/itm/cb35dcf2-176a-4318-a3fd-30b85971cc22/sold, https://alt.xyz/itm/d9d551c9-247a-4b16-8e0f-f2ed01f1b10c/sold
