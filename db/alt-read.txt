@@ -9172,3 +9172,5 @@ scyther-japanese-promo-holo-49 | ONEREAD-DONE | 2026-12-18 | replaced 9 sales (l
 plusle-promo-hgss16 | ONEREAD-DONE | 2026-12-18 | replaced 2 sales (last 12 months + Alt's span per grade) with 7 from Alt; pop 18 grades
 psyduck-japanese-promo-167 | ONEREAD-DONE | 2026-12-18 | replaced 14 sales (last 12 months + Alt's span per grade) with 46 from Alt; pop 15 grades
 pikachu-undaunted-reverse-holo-61 | ONEREAD-DONE | 2026-12-18 | replaced 7 sales (last 12 months + Alt's span per grade) with 34 from Alt; pop 20 grades
+steelix-japanese-reviving-legends-1st-edition-holo-47 | ONEREAD-DONE | 2026-12-18 | replaced 37 sales (last 12 months + Alt's span per grade) with 68 from Alt; pop 27 grades
+psyduck-hs-triumphant-reverse-holo-74 | ONEREAD-DONE | 2026-12-18 | replaced 6 sales (last 12 months + Alt's span per grade) with 21 from Alt; pop 15 grades

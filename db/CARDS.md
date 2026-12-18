@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 359646 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 359692 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -67930,13 +67930,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 5 sales, newest 2026-11-08 at $560
 
 ## 2010 Pokémon Heartgold and Soulsilver Reviving Legends Japanese 1st Edition Holo Steelix #47
-`steelix-japanese-reviving-legends-1st-edition-holo-47` · checked 2026-12-17 · https://alt.xyz/itm/ada1c402-5f22-4d4c-b28d-1cce768370a2/sold
+`steelix-japanese-reviving-legends-1st-edition-holo-47` · checked 2026-12-18 · https://alt.xyz/itm/ada1c402-5f22-4d4c-b28d-1cce768370a2/sold, https://alt.xyz/itm/fb06d503-fa1d-4177-923e-a47933750fd7/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-16 at $1,125
-- **PSA 9**: 14 sales, newest 2026-12-05 at $125
-- **PSA 8**: 3 sales, newest 2026-11-14 at $100
-- **CGC 10**: 2 sales, newest 2026-12-13 at $144
+- **PSA 9**: 16 sales, newest 2026-12-05 at $125
+- **PSA 8**: 11 sales, newest 2026-11-14 at $100
+- **PSA 6**: 1 sale, newest 2025-02-19 at $30
+- **CGC 10**: 9 sales, newest 2026-12-13 at $144
 - **CGC 9.5**: 2 sales, newest 2026-10-19 at $181
+- **CGC 9**: 2 sales, newest 2026-02-22 at $41
+- **CGC 8.5**: 1 sale, newest 2026-04-07 at $42
+- **BGS 10**: 1 sale, newest 2025-04-17 at $159
+- **BGS 9.5**: 1 sale, newest 2023-02-04 at $123
+- **BGS 9**: 2 sales, newest 2026-01-18 at $53
+- **CGC 4**: 1 sale, newest 2025-05-21 at $13
+- **CGC 7.5**: 2 sales, newest 2026-03-22 at $24
+- **CGC Pristine 10**: 3 sales, newest 2026-08-02 at $521
 
 ## 2010 Pokémon Heartgold and Soulsilver Reviving Legends Japanese 1st Edition Reverse Holo Scizor #48
 `scizor-japanese-reviving-legends-1st-edition-reverse-holo-48` · checked 2026-12-18 · https://alt.xyz/itm/f932eb06-57e6-4b82-a162-bacfdddc1824/sold, https://alt.xyz/itm/c0389921-cc87-4d6d-a845-5440eec784a7/sold
@@ -69395,11 +69404,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-09-29 at $179
 
 ## 2010 Pokémon Hs Triumphant Reverse Holo Psyduck #74
-`psyduck-hs-triumphant-reverse-holo-74` · checked 2026-12-17 · https://alt.xyz/itm/cdd4634f-15e4-45e4-a328-b28107fb739e/sold
+`psyduck-hs-triumphant-reverse-holo-74` · checked 2026-12-18 · https://alt.xyz/itm/cdd4634f-15e4-45e4-a328-b28107fb739e/sold, https://alt.xyz/itm/10c0f98b-2578-4a70-bbd8-635061f4fdb6/sold
 
-- **PSA 8**: 1 sale, newest 2026-10-15 at $1,200
+- **PSA 9**: 4 sales, newest 2025-08-23 at $70
+- **PSA 8**: 7 sales, newest 2026-10-15 at $1,200
 - **PSA 7**: 3 sales, newest 2026-10-06 at $500
 - **PSA 6**: 1 sale, newest 2026-10-11 at $335
+- **PSA 5**: 1 sale, newest 2025-03-22 at $21
+- **CGC 10**: 1 sale, newest 2025-10-12 at $285
+- **CGC 9**: 2 sales, newest 2026-08-12 at $1,000
+- **CGC 8.5**: 1 sale, newest 2024-01-04 at $20
 - **CGC 6**: 1 sale, newest 2026-11-21 at $500
 
 ## 2010 Pokémon Hs Triumphant Reverse Holo Wailord #31
