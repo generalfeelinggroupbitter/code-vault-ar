@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 360189 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 360228 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -66190,11 +66190,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-12-08 at $89
 
 ## 2010 Pokémon Card Game Legend Reviving Legends Reverse Foil 1st Edition Japanese Flareon #009
-`flareon-japanese-card-game-legend-reviving-legends-1st-edition-reverse-holo-9` · checked 2026-12-17 · https://alt.xyz/itm/d7d5bb19-a606-4de2-a25d-a83cd2f07ab7/sold
+`flareon-japanese-card-game-legend-reviving-legends-1st-edition-reverse-holo-9` · checked 2026-12-18 · https://alt.xyz/itm/d7d5bb19-a606-4de2-a25d-a83cd2f07ab7/sold, https://alt.xyz/itm/db65d672-ab48-4fa7-8012-56111b7f4455/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-05 at $1,025
-- **PSA 9**: 2 sales, newest 2026-12-16 at $73
-- **PSA 8**: 1 sale, newest 2026-11-05 at $82
+- **PSA 10**: 13 sales, newest 2026-12-05 at $1,025
+- **PSA 9**: 8 sales, newest 2026-12-16 at $73
+- **PSA 8**: 3 sales, newest 2026-11-05 at $82
+- **PSA 7**: 2 sales, newest 2026-07-07 at $51
+- **CGC 9**: 1 sale, newest 2025-12-28 at $31
+- **CGC 8.5**: 2 sales, newest 2026-07-12 at $24
+- **CGC 8**: 1 sale, newest 2025-08-11 at $61
 
 ## 2010 Pokémon Card Game Legend Reviving Legends Reverse Foil 1st Edition Japanese Grimer #022
 `grimer-japanese-card-game-legend-reviving-legends-1st-edition-reverse-holo-22` · checked 2026-12-17 · https://alt.xyz/itm/235d5418-39e1-4e1b-b808-305f71be0088/sold
@@ -70973,12 +70977,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 2 sales, newest 2026-11-05 at $56
 
 ## 2010 Pokémon World Championships Deck Uxie Lv X #146
-`uxie-lv-x-world-championships-deck-146` · checked 2026-12-17 · https://alt.xyz/itm/20e458b2-dd64-4a3f-80d2-3d0b23f458ba/sold
+`uxie-lv-x-world-championships-deck-146` · checked 2026-12-18 · https://alt.xyz/itm/20e458b2-dd64-4a3f-80d2-3d0b23f458ba/sold, https://alt.xyz/itm/a94c4cc5-88eb-4b25-957a-46991e44b70f/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-26 at $1,004
-- **PSA 9**: 1 sale, newest 2026-09-23 at $60
-- **PSA 6**: 1 sale, newest 2026-09-27 at $80
-- **CGC 9**: 1 sale, newest 2026-09-19 at $300
+- **PSA 10**: 6 sales, newest 2026-11-26 at $1,004
+- **PSA 9**: 7 sales, newest 2026-09-23 at $60
+- **PSA 8**: 2 sales, newest 2026-07-14 at $50
+- **PSA 6**: 2 sales, newest 2026-09-27 at $80
+- **CGC 9**: 2 sales, newest 2026-09-19 at $300
+- **CGC Pristine 10**: 1 sale, newest 2026-01-18 at $120
 
 ## 2010 Pokémon World Championships Holo No. 1 Trainer
 `no-1-trainer-world-championships-holo` · checked 2026-12-18 · https://alt.xyz/itm/d86347bd-3aac-4b73-95ee-7f182aeef08a/sold, https://alt.xyz/itm/85e994f6-4a26-4e5d-a800-18ef7d20dda4/sold

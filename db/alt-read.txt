@@ -9184,3 +9184,5 @@ feraligatr-promo-cracked-ice-holo-20 | ONEREAD-DONE | 2026-12-18 | replaced 10 s
 wailord-hs-triumphant-reverse-holo-31 | ONEREAD-DONE | 2026-12-18 | replaced 3 sales (last 12 months + Alt's span per grade) with 14 from Alt; pop 10 grades
 leafeon-undaunted-reverse-holo-17 | ONEREAD-DONE | 2026-12-18 | replaced 3 sales (last 12 months + Alt's span per grade) with 29 from Alt; pop 17 grades
 blastoise-unleashed-13 | ONEREAD-DONE | 2026-12-18 | replaced 18 sales (last 12 months + Alt's span per grade) with 119 from Alt; pop 27 grades
+flareon-japanese-card-game-legend-reviving-legends-1st-edition-reverse-holo-9 | ONEREAD-DONE | 2026-12-18 | replaced 6 sales (last 12 months + Alt's span per grade) with 30 from Alt; pop 12 grades
+uxie-lv-x-world-championships-deck-146 | ONEREAD-DONE | 2026-12-18 | replaced 5 sales (last 12 months + Alt's span per grade) with 20 from Alt; pop 10 grades
