@@ -9051,3 +9051,16 @@ scizor-japanese-reviving-legends-48 | ONEREAD-DONE | 2026-12-18 | replaced 5 sal
 entei-star-promo-holo-hgss20 | ONEREAD-DONE | 2026-12-18 | replaced 39 sales (last 12 months + Alt's span per grade) with 169 from Alt; pop 30 grades
 pikachu-japanese-world-collection-holo | ONEREAD-DONE | 2026-12-18 | replaced 52 sales (last 12 months + Alt's span per grade) with 122 from Alt; pop 22 grades
 feraligatr-star-promo-hgss7 | ONEREAD-DONE | 2026-12-18 | replaced 16 sales (last 12 months + Alt's span per grade) with 115 from Alt; pop 29 grades
+umbreon-japanese-legend-promo-54 | MACHINE-FAIL | 2026-12-18 | no exact match in Alt search; Alt showed: nothing
+tyranitar-unleashed-holo-88 | MACHINE-FAIL | 2026-12-18 | no exact match in Alt search; Alt showed: nothing
+pichu-promo-prerelease-holo-28 | MACHINE-FAIL | 2026-12-18 | no exact match in Alt search; Alt showed: nothing
+espeon-undaunted-reverse-holo-2 | MACHINE-FAIL | 2026-12-18 | no exact match in Alt search; Alt showed: nothing
+blastoise-hs-unleashed-promo-13b95 | MACHINE-FAIL | 2026-12-18 | no exact match in Alt search; Alt showed: nothing
+dialga-palkia-legend-triumphant-holo-102 | MACHINE-FAIL | 2026-12-18 | no exact match in Alt search; Alt showed: nothing
+donphan-holo-107 | MACHINE-FAIL | 2026-12-18 | no exact match in Alt search; Alt showed: nothing
+rapidash-hs-triumphant-holo-8 | MACHINE-FAIL | 2026-12-18 | no exact match in Alt search; Alt showed: nothing
+dialga-japanese-legendary-present-campaign-promo-holo-74 | MACHINE-FAIL | 2026-12-18 | no exact match in Alt search; Alt showed: 2010 Pokemon Japanese Legendary Promo Holo Dialga #074 (x3)
+pikachu-promo-78 | MACHINE-FAIL | 2026-12-18 | no exact match in Alt search; Alt showed: 2024 Pokemon Scarlet and Violet Black Star Promo Paldea Adventure Chest Pikachu #088 / 2010 Pokemon TCG Heartgold & Soulsilver Promos German Pikachu Stamp [Gold Snowflake]/(Advent Calendar) #78 / 2025 Pokemon Mega Evolution Mcdonald's Promo Japanese Pikachu #020
+celebi-triumphant-holo-3 | MACHINE-FAIL | 2026-12-18 | no exact match in Alt search; Alt showed: nothing
+raikou-promo-holo-hgss19 | MACHINE-FAIL | 2026-12-18 | no exact match in Alt search; Alt showed: nothing
+porygon-star-triumphant-promo-holo-hgss22 | MACHINE-FAIL | 2026-12-18 | no exact match in Alt search; Alt showed: nothing
