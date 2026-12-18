@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 362248 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 362301 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -70873,10 +70873,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-09-22 at $854
 
 ## 2010 Pokémon Reviving Legends 1st Edition Japanese Flareon #9
-`flareon-japanese-reviving-legends-1st-edition-9` · checked 2026-12-17 · https://alt.xyz/itm/1d62a639-c821-40ad-944a-71cc82bb086d/sold
+`flareon-japanese-reviving-legends-1st-edition-9` · checked 2026-12-18 · https://alt.xyz/itm/1d62a639-c821-40ad-944a-71cc82bb086d/sold, https://alt.xyz/itm/480a849b-94ba-4264-8582-5ab6dadabecc/sold
 
-- **PSA 10**: 5 sales, newest 2026-10-28 at $550
-- **PSA 9**: 1 sale, newest 2026-10-31 at $51
+- **PSA 10**: 15 sales, newest 2026-10-28 at $550
+- **PSA 9**: 14 sales, newest 2026-12-10 at $39
+- **PSA 8**: 4 sales, newest 2026-01-08 at $46
+- **PSA 7**: 4 sales, newest 2026-07-12 at $16
+- **PSA 6**: 1 sale, newest 2024-03-30 at $13
+- **CGC 9**: 1 sale, newest 2026-10-05 at $35
+- **CGC 8.5**: 4 sales, newest 2026-03-29 at $8
+- **BGS Black Label 10**: 1 sale, newest 2025-05-25 at $910
+- **CGC 7.5**: 1 sale, newest 2026-06-15 at $26
+- **CGC Authentic**: 2 sales, newest 2026-11-12 at $11
+- **CGC Pristine 10**: 3 sales, newest 2026-11-05 at $340
 
 ## 2010 Pokémon Reviving Legends 1st Edition Japanese Magcargo #11
 `magcargo-japanese-reviving-legends-1st-edition-11` · checked 2026-12-17 · https://alt.xyz/itm/22195f6a-fed2-4bde-a3c1-14ce54b598e0/sold
@@ -70884,9 +70893,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 6 sales, newest 2026-12-06 at $250
 
 ## 2010 Pokémon Reviving Legends 1st Edition Japanese Makuhita #35
-`makuhita-japanese-reviving-legends-1st-edition-35` · checked 2026-12-17 · https://alt.xyz/itm/d84b7ef6-6500-47c5-82c7-6e64e8949c69/sold
+`makuhita-japanese-reviving-legends-1st-edition-35` · checked 2026-12-18 · https://alt.xyz/itm/d84b7ef6-6500-47c5-82c7-6e64e8949c69/sold, https://alt.xyz/itm/b265e410-36b0-4a0e-8b8c-c7269a7c4db0/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-15 at $203
+- **PSA 10**: 5 sales, newest 2026-12-15 at $203
+- **PSA 9**: 3 sales, newest 2026-12-09 at $32
+- **CGC 9**: 2 sales, newest 2026-12-13 at $6
+- **CGC Pristine 10**: 2 sales, newest 2026-02-27 at $50
 
 ## 2010 Pokémon Reviving Legends 1st Edition Japanese Metagross #53
 `metagross-japanese-reviving-legends-1st-edition-53` · checked 2026-12-17 · https://alt.xyz/itm/c875762b-8ea7-473a-9ace-429780c46ebd/sold

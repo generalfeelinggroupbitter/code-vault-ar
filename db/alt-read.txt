@@ -9250,3 +9250,5 @@ psyduck-japanese-summit-1st-edition-15 | ONEREAD-DONE | 2026-12-18 | replaced 13
 feraligatr-spanish-108 | ONEREAD-DONE | 2026-12-18 | replaced 4 sales (last 12 months + Alt's span per grade) with 33 from Alt; pop 16 grades
 arcanine-holo-1 | ONEREAD-DONE | 2026-12-18 | replaced 8 sales (last 12 months + Alt's span per grade) with 417 from Alt; pop 53 grades
 pidgeot-japanese-clash-at-summit-1st-edition-60 | ONEREAD-DONE | 2026-12-18 | replaced 3 sales (last 12 months + Alt's span per grade) with 18 from Alt; pop 8 grades
+flareon-japanese-reviving-legends-1st-edition-9 | ONEREAD-DONE | 2026-12-18 | replaced 6 sales (last 12 months + Alt's span per grade) with 50 from Alt; pop 19 grades
+makuhita-japanese-reviving-legends-1st-edition-35 | ONEREAD-DONE | 2026-12-18 | replaced 3 sales (last 12 months + Alt's span per grade) with 12 from Alt; pop 7 grades
