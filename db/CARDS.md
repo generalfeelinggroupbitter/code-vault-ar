@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 360872 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 360920 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -65884,13 +65884,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **Raw**: 5 sales, newest 2026-10-25 at $1,525
 
 ## 2010 Pikachu World Collection - Italian (Non Jp Back) Holo Pikachu
-`pikachu-world-collection-italian-holo` · checked 2026-12-17 · https://alt.xyz/itm/8eafb2fb-e3dc-4dd6-b77a-d6e78b62a6a5/sold
+`pikachu-world-collection-italian-holo` · checked 2026-12-18 · https://alt.xyz/itm/8eafb2fb-e3dc-4dd6-b77a-d6e78b62a6a5/sold, https://alt.xyz/itm/4a59e9f0-2b48-4671-82aa-0d625e56073b/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-13 at $429
-- **PSA 9**: 15 sales, newest 2026-12-15 at $234
-- **PSA 8**: 3 sales, newest 2026-11-15 at $98
-- **PSA 2**: 1 sale, newest 2026-12-06 at $51
-- **BGS 10**: 2 sales, newest 2026-10-25 at $545
+- **PSA 8**: 1 sale, newest 2026-06-30 at $600
+- **PSA 7**: 7 sales, newest 2026-12-11 at $127
+- **PSA 6**: 7 sales, newest 2026-11-01 at $212
+- **PSA 5**: 3 sales, newest 2026-10-05 at $144
+- **PSA 4**: 4 sales, newest 2026-12-16 at $72
+- **PSA 1**: 1 sale, newest 2026-04-30 at $180
 
 ## 2010 Play! Pokémon Promos English Silver (Autumn) 2010-2011 Victory Medal
 `victory-medal-play-promo` · checked 2026-12-18 · https://alt.xyz/itm/6039e279-b5a5-4ec9-9b72-8fab5f192613/sold, https://alt.xyz/itm/bb0a21fa-89c3-49e5-874d-5b03a8396406/sold, https://alt.xyz/itm/9f97a7d1-426e-4f0f-9289-2156b9abaf77/sold
@@ -70667,15 +70668,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-03 at $55
 
 ## 2010 Pokémon Reviving Legends 1st Edition Japanese Entei/Suicune Legend #66
-`entei-suicune-legend-japanese-reviving-legends-1st-edition-66` · checked 2026-12-17 · https://alt.xyz/itm/230fc221-98db-445d-992e-b3f06e9e3b80/sold
+`entei-suicune-legend-japanese-reviving-legends-1st-edition-66` · checked 2026-12-18 · https://alt.xyz/itm/230fc221-98db-445d-992e-b3f06e9e3b80/sold, https://alt.xyz/itm/e785bd5c-4b36-4f97-84d6-8ea806235041/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-10 at $485
-- **PSA 9**: 5 sales, newest 2026-11-22 at $241
-- **PSA 8**: 1 sale, newest 2026-11-05 at $166
-- **PSA 5**: 1 sale, newest 2026-10-25 at $101
+- **PSA 10**: 16 sales, newest 2026-11-10 at $510
+- **PSA 9**: 16 sales, newest 2026-11-22 at $241
+- **PSA 8**: 14 sales, newest 2026-11-05 at $166
+- **PSA 7**: 3 sales, newest 2026-05-10 at $55
+- **PSA 6**: 4 sales, newest 2026-06-09 at $60
+- **PSA 5**: 2 sales, newest 2026-10-25 at $101
 - **PSA 3**: 1 sale, newest 2026-11-08 at $81
-- **CGC 10**: 1 sale, newest 2026-12-12 at $299
-- **CGC 9**: 1 sale, newest 2026-10-11 at $162
+- **PSA 2**: 2 sales, newest 2026-05-13 at $36
+- **PSA 1**: 3 sales, newest 2026-05-31 at $56
+- **CGC 10**: 3 sales, newest 2026-12-12 at $299
+- **CGC 9**: 4 sales, newest 2026-10-11 at $162
+- **CGC 8.5**: 1 sale, newest 2024-12-15 at $15
+- **CGC 7**: 1 sale, newest 2025-01-12 at $31
+- **BGS 10**: 2 sales, newest 2025-08-12 at $350
+- **BGS 9.5**: 1 sale, newest 2022-10-09 at $82
+- **CGC Pristine 10**: 3 sales, newest 2026-09-22 at $854
 
 ## 2010 Pokémon Reviving Legends 1st Edition Japanese Flareon #9
 `flareon-japanese-reviving-legends-1st-edition-9` · checked 2026-12-17 · https://alt.xyz/itm/1d62a639-c821-40ad-944a-71cc82bb086d/sold
