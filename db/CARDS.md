@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 362711 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 362716 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -69446,10 +69446,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-12-15 at $125
 
 ## 2010 Pokémon Heartgold Soulsilver Reverse Foil Vulpix #87
-`vulpix-reverse-holo-87` · checked 2026-12-17 · https://alt.xyz/itm/c13073b8-3a51-44c7-82d7-33a025a8b521/sold
+`vulpix-reverse-holo-87` · checked 2026-12-18 · https://alt.xyz/itm/c13073b8-3a51-44c7-82d7-33a025a8b521/sold, https://alt.xyz/itm/b7fcf461-61cd-4f6b-b850-ed4ea89a6d73/sold
 
 - **PSA 9**: 1 sale, newest 2026-10-06 at $500
-- **PSA 6**: 1 sale, newest 2026-10-09 at $50
+- **PSA 8**: 1 sale, newest 2024-04-13 at $25
+- **PSA 6**: 2 sales, newest 2026-10-09 at $50
+- **CGC 10**: 1 sale, newest 2026-04-17 at $80
+- **CGC 9**: 1 sale, newest 2026-09-03 at $60
+- **CGC 8.5**: 1 sale, newest 2025-06-17 at $25
 
 ## 2010 Pokémon Heartgold Soulsilver Reverse Foil Wooper #88
 `wooper-reverse-holo-88` · checked 2026-12-17 · https://alt.xyz/itm/74f1679e-3d12-4151-9bb7-ab392d2edfac/sold

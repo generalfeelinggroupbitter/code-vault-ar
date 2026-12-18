@@ -9268,3 +9268,4 @@ porygon2-star-promo-holo-hgss23 | ONEREAD-DONE | 2026-12-18 | replaced 23 sales 
 spiritomb-japanese-card-game-legend-lost-link-enhanced-expansion-pack-22 | ONEREAD-DONE | 2026-12-18 | replaced 4 sales (last 12 months + Alt's span per grade) with 35 from Alt; pop 16 grades
 wobbuffet-spanish-13 | ONEREAD-DONE | 2026-12-18 | replaced 3 sales (last 12 months + Alt's span per grade) with 10 from Alt; pop 9 grades
 eevee-japanese-promo-213 | ONEREAD-DONE | 2026-12-18 | replaced 8 sales (last 12 months + Alt's span per grade) with 29 from Alt; pop 7 grades
+vulpix-reverse-holo-87 | ONEREAD-DONE | 2026-12-18 | replaced 2 sales (last 12 months + Alt's span per grade) with 7 from Alt; pop 13 grades
