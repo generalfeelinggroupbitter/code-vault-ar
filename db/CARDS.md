@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 359473 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 359538 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -66344,10 +66344,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-05 at $372
 
 ## 2010 Pokémon Clash At the Summit Japanese 1st Edition Yanmega #6
-`yanmega-japanese-clash-at-summit-1st-edition-6` · checked 2026-12-17 · https://alt.xyz/itm/764ec952-e09f-4ae6-a0e1-08d94581fa6d/sold
+`yanmega-japanese-clash-at-summit-1st-edition-6` · checked 2026-12-18 · https://alt.xyz/itm/764ec952-e09f-4ae6-a0e1-08d94581fa6d/sold, https://alt.xyz/itm/89f4fe85-6d5f-4789-b23b-1aacaf284810/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-16 at $600
-- **PSA 8**: 1 sale, newest 2026-09-19 at $59
+- **PSA 10**: 16 sales, newest 2026-12-16 at $600
+- **PSA 9**: 15 sales, newest 2026-09-06 at $100
+- **PSA 8**: 12 sales, newest 2026-09-19 at $59
+- **CGC 10**: 2 sales, newest 2024-11-10 at $21
+- **CGC 7**: 1 sale, newest 2025-09-03 at $15
+- **CGC Pristine 10**: 1 sale, newest 2026-11-15 at $264
 
 ## 2010 Pokémon Clash At the Summit Japanese Holo 1st Edition Electrode #27
 `electrode-japanese-clash-at-summit-1st-edition-holo-27` · checked 2026-12-17 · https://alt.xyz/itm/7d5aa712-267c-4dae-ada9-acdeb5ce23ea/sold
@@ -70645,12 +70649,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-11-03 at $90
 
 ## 2010 Pokémon Reviving Legends Japanese Holo Raikou/Suicune Legend #68
-`raikou-suicune-legend-japanese-reviving-legends-holo-68` · checked 2026-12-17 · https://alt.xyz/itm/99306a59-daa8-4ded-8ada-97cc3e5c1425/sold
+`raikou-suicune-legend-japanese-reviving-legends-holo-68` · checked 2026-12-18 · https://alt.xyz/itm/99306a59-daa8-4ded-8ada-97cc3e5c1425/sold, https://alt.xyz/itm/3b4dd254-84e1-4f01-84ed-ebcdce501b50/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-25 at $1,290
-- **PSA 9**: 2 sales, newest 2026-10-25 at $264
-- **PSA 8**: 1 sale, newest 2026-11-06 at $114
+- **PSA 10**: 10 sales, newest 2026-10-25 at $1,290
+- **PSA 9**: 12 sales, newest 2026-10-25 at $382
+- **PSA 8**: 2 sales, newest 2026-11-06 at $114
+- **PSA 7**: 1 sale, newest 2026-02-15 at $62
 - **PSA 5**: 1 sale, newest 2026-10-17 at $66
+- **BGS 9**: 1 sale, newest 2024-08-11 at $79
+- **CGC 4**: 1 sale, newest 2025-05-24 at $19
 
 ## 2010 Pokémon Reviving Legends Japanese Shiny Pokémon Present Camp Entei/Raikou Legend #64
 `entei-raikou-legend-japanese-reviving-legends-64` · checked 2026-12-18 · https://alt.xyz/itm/f856e9ac-d28e-4063-91e1-ae7dc5b31247/sold, https://alt.xyz/itm/6d78dd8f-06dc-49ce-9b58-fd1297ee386c/sold
