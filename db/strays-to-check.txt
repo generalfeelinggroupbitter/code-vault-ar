@@ -1205,3 +1205,4 @@ typhlosion-holo-110 | CGC 7.5 | $15 | 2025-07-21 | Alt-reported eBay (best offer
 typhlosion-holo-110 | CGC 7 | $18 | 2025-06-01 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $78 | OPEN
 typhlosion-holo-110 | CGC 7.5 | $11 | 2024-12-02 | Alt-reported eBay (auction) | grade median $94 | OPEN
 typhlosion-holo-110 | BGS 8.5 | $27 | 2023-07-09 | Alt-reported eBay (auction) | grade median $378 | OPEN
+gyarados-cracked-ice-holo-4 | CGC 7.5 | $8 | 2025-01-22 | Alt-reported eBay (auction) | grade median $35 | OPEN

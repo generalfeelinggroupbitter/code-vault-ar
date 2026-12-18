@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 352751 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 352891 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -67230,19 +67230,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-11-16 at $123
 
 ## 2010 Pokémon Heartgold and Soulsilver Holo Cracked Ice Gyarados #4
-`gyarados-cracked-ice-holo-4` · checked 2026-12-17 · https://alt.xyz/itm/94d26b91-3b55-48ff-a737-c7507c94ba40/sold
+`gyarados-cracked-ice-holo-4` · checked 2026-12-18 · https://alt.xyz/itm/94d26b91-3b55-48ff-a737-c7507c94ba40/sold, https://alt.xyz/itm/199e5459-8885-4a5d-83a6-87f247869a91/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-08 at $38,400
-- **PSA 9**: 2 sales, newest 2026-11-17 at $1,030
-- **PSA 8**: 6 sales, newest 2026-11-15 at $950
-- **PSA 7**: 4 sales, newest 2026-12-11 at $229
-- **PSA 6**: 1 sale, newest 2026-10-11 at $140
-- **PSA 1**: 1 sale, newest 2026-10-08 at $105
-- **CGC 9**: 1 sale, newest 2026-12-06 at $156
-- **CGC 8.5**: 1 sale, newest 2026-11-07 at $250
-- **CGC 8**: 1 sale, newest 2026-10-04 at $60
-- **CGC 7**: 1 sale, newest 2026-10-25 at $86
-- **CGC 7.5**: 1 sale, newest 2026-11-17 at $199
+- **PSA 10**: 3 sales, newest 2025-04-24 at $76
+- **PSA 9**: 15 sales, newest 2026-11-07 at $1,075
+- **PSA 8**: 15 sales, newest 2026-12-02 at $255
+- **PSA 7**: 13 sales, newest 2026-10-25 at $218
+- **PSA 6**: 3 sales, newest 2026-09-24 at $103
+- **PSA 5**: 1 sale, newest 2026-04-30 at $25
+- **CGC 9.5**: 1 sale, newest 2025-09-26 at $75
+- **CGC 9**: 15 sales, newest 2026-09-29 at $85
+- **CGC 8.5**: 13 sales, newest 2026-12-10 at $130
+- **CGC 8**: 10 sales, newest 2026-08-02 at $45
+- **CGC 7**: 3 sales, newest 2026-03-16 at $31
+- **BGS 8**: 2 sales, newest 2026-08-30 at $39
+- **CGC 4.5**: 1 sale, newest 2026-08-04 at $20
+- **CGC 6**: 1 sale, newest 2025-08-04 at $12
+- **CGC 7.5**: 7 sales, newest 2026-12-14 at $53
 
 ## 2010 Pokémon Heartgold and Soulsilver Holo Donphan #107
 `donphan-holo-107` · checked 2026-12-17 · https://alt.xyz/itm/94b370ff-67e5-455e-ba78-5b722448802c/sold
@@ -68043,10 +68047,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 2 sales, newest 2026-12-07 at $130
 
 ## 2010 Pokémon Heartgold and Soulsilver Undaunted Holo Smeargle #8
-`smeargle-undaunted-holo-8` · checked 2026-12-17 · https://alt.xyz/itm/aec0ba38-76b8-4e7f-b035-1d30810e1bc3/sold
+`smeargle-undaunted-holo-8` · checked 2026-12-18 · https://alt.xyz/itm/aec0ba38-76b8-4e7f-b035-1d30810e1bc3/sold, https://alt.xyz/itm/3d859e7c-8b80-410c-8c75-faad63f1223b/sold
 
-- **PSA 10**: 1 sale, newest 2026-09-27 at $48,000
-- **PSA 9**: 1 sale, newest 2026-10-21 at $460
+- **PSA 10**: 8 sales, newest 2026-09-27 at $48,000
+- **PSA 9**: 15 sales, newest 2026-10-21 at $460
+- **PSA 8**: 14 sales, newest 2026-08-07 at $33
+- **PSA 7**: 7 sales, newest 2026-10-16 at $28
+- **PSA 6**: 3 sales, newest 2026-11-02 at $25
+- **CGC 10**: 3 sales, newest 2026-02-03 at $81
+- **CGC 9**: 3 sales, newest 2026-05-24 at $23
+- **CGC 6**: 1 sale, newest 2026-10-22 at $9
+- **CGC 6.5**: 1 sale, newest 2026-10-01 at $12
+- **CGC 7.5**: 2 sales, newest 2026-07-29 at $8
+- **PSA 8.5**: 1 sale, newest 2022-06-16 at $40
+- **PSA Authentic**: 1 sale, newest 2023-06-18 at $206
+- **SGC 9.5**: 1 sale, newest 2025-05-16 at $18
 
 ## 2010 Pokémon Heartgold and Soulsilver Undaunted Holo Togekiss #9
 `togekiss-undaunted-holo-9` · checked 2026-12-17 · https://alt.xyz/itm/af9e88da-3798-4009-adb0-61c2fc3146d9/sold

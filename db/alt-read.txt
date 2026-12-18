@@ -9005,3 +9005,5 @@ deoxys-rayquaza-undaunted-holo-89 | ONEREAD-DONE | 2026-12-18 | replaced 49 sale
 gyarados-reverse-holo-4 | ONEREAD-DONE | 2026-12-18 | replaced 7 sales (last 12 months + Alt's span per grade) with 44 from Alt; pop 20 grades
 pikachu-holo-hgss03 | ONEREAD-DONE | 2026-12-18 | replaced 104 sales (last 12 months + Alt's span per grade) with 238 from Alt; pop 41 grades
 typhlosion-holo-110 | ONEREAD-DONE | 2026-12-18 | replaced 71 sales (last 12 months + Alt's span per grade) with 159 from Alt; pop 39 grades
+smeargle-undaunted-holo-8 | ONEREAD-DONE | 2026-12-18 | replaced 2 sales (last 12 months + Alt's span per grade) with 60 from Alt; pop 20 grades
+gyarados-cracked-ice-holo-4 | ONEREAD-DONE | 2026-12-18 | replaced 21 sales (last 12 months + Alt's span per grade) with 103 from Alt; pop 27 grades
