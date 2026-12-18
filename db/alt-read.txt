@@ -9389,3 +9389,5 @@ dragonair-japanese-card-game-legend-lost-link-enhanced-expansion-pack-30 | ONERE
 poliwrath-unleashed-promo-holo-2195 | ONEREAD-DONE | 2026-12-19 | replaced 7 sales (last 12 months + Alt's span per grade) with 42 from Alt; pop 14 grades
 pikachu-78 | ONEREAD-DONE | 2026-12-19 | replaced 5 sales (last 12 months + Alt's span per grade) with 140 from Alt; pop 31 grades
 sneasel-undaunted-reverse-holo-68 | ONEREAD-DONE | 2026-12-19 | replaced 3 sales (last 12 months + Alt's span per grade) with 13 from Alt; pop 13 grades
+ampharos-spanish-105 | ONEREAD-DONE | 2026-12-19 | replaced 2 sales (last 12 months + Alt's span per grade) with 20 from Alt; pop 12 grades
+plusle-hs-unleashed-reverse-holo-36 | ONEREAD-DONE | 2026-12-19 | replaced 2 sales (last 12 months + Alt's span per grade) with 14 from Alt; pop 12 grades

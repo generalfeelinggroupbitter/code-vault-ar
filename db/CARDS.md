@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 365215 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 365245 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -69744,10 +69744,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-05 at $149
 
 ## 2010 Pokémon Heartgold Soulsilver Spanish Ampharos #105
-`ampharos-spanish-105` · checked 2026-12-17 · https://alt.xyz/itm/9ce1a865-3169-4728-9e4d-869bf15454a6/sold
+`ampharos-spanish-105` · checked 2026-12-19 · https://alt.xyz/itm/9ce1a865-3169-4728-9e4d-869bf15454a6/sold, https://alt.xyz/itm/2a61eda2-4eb8-495c-9968-b14b42f6687f/sold
 
-- **PSA 7**: 1 sale, newest 2026-11-08 at $199
+- **PSA 8**: 5 sales, newest 2026-08-16 at $108
+- **PSA 7**: 3 sales, newest 2026-11-08 at $199
 - **PSA 6**: 1 sale, newest 2026-09-22 at $60
+- **CGC 9.5**: 1 sale, newest 2025-05-25 at $29
+- **CGC 9**: 2 sales, newest 2025-05-25 at $16
+- **BGS 9**: 6 sales, newest 2026-08-29 at $200
+- **BGS 8.5**: 2 sales, newest 2026-04-26 at $120
 
 ## 2010 Pokémon Heartgold Soulsilver Spanish Blissey Prime #106
 `blissey-prime-spanish-106` · checked 2026-12-17 · https://alt.xyz/itm/8d72ef2a-c38b-4c01-9bc2-89f72365bde3/sold
@@ -70183,10 +70188,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 1 sale, newest 2026-11-15 at $100
 
 ## 2010 Pokémon Hs Unleashed Reverse Holo Plusle #36
-`plusle-hs-unleashed-reverse-holo-36` · checked 2026-12-17 · https://alt.xyz/itm/10f786e6-5c29-4002-a4bd-6351439c0a68/sold
+`plusle-hs-unleashed-reverse-holo-36` · checked 2026-12-19 · https://alt.xyz/itm/10f786e6-5c29-4002-a4bd-6351439c0a68/sold, https://alt.xyz/itm/7b291151-e85d-4cff-be07-f9b73aa7ba8b/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-02 at $199
-- **PSA 8**: 1 sale, newest 2026-11-15 at $123
+- **PSA 9**: 2 sales, newest 2026-10-02 at $199
+- **PSA 8**: 2 sales, newest 2026-11-15 at $123
+- **PSA 7**: 1 sale, newest 2026-11-15 at $43
+- **PSA 6**: 1 sale, newest 2026-12-07 at $31
+- **CGC 10**: 1 sale, newest 2026-02-22 at $44
+- **CGC 9**: 4 sales, newest 2026-08-27 at $25
+- **CGC 8.5**: 2 sales, newest 2026-09-27 at $30
+- **CGC 7.5**: 1 sale, newest 2026-09-27 at $20
 
 ## 2010 Pokémon Hs Unleashed Reverse Holo Poliwrath #21
 `poliwrath-hs-unleashed-reverse-holo-21` · checked 2026-12-17 · https://alt.xyz/itm/0523be8d-0aee-45c9-9389-2b12bb871586/sold
