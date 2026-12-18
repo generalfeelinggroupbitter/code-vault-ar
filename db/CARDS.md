@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 361090 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 361157 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -69125,11 +69125,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 1 sale, newest 2026-12-09 at $134
 
 ## 2010 Pokémon Heartgold Soulsilver Lightning Energy #118
-`lightning-energy-118` · checked 2026-12-17 · https://alt.xyz/itm/926b090b-5d1a-41e5-99b9-592386ca1a8b/sold
+`lightning-energy-118` · checked 2026-12-18 · https://alt.xyz/itm/926b090b-5d1a-41e5-99b9-592386ca1a8b/sold, https://alt.xyz/itm/6f4c11f8-f7ef-42fb-a89c-ea24468ddc66/sold
 
 - **PSA 10**: 2 sales, newest 2026-10-18 at $733
-- **PSA 9**: 1 sale, newest 2026-12-03 at $100
-- **PSA 8**: 1 sale, newest 2026-12-03 at $52
+- **PSA 9**: 13 sales, newest 2026-12-03 at $100
+- **PSA 8**: 5 sales, newest 2026-12-03 at $52
+- **PSA 7**: 2 sales, newest 2023-12-03 at $25
+- **PSA 6**: 2 sales, newest 2025-09-21 at $14
+- **PSA 5**: 1 sale, newest 2026-01-23 at $16
+- **CGC 10**: 4 sales, newest 2026-06-11 at $60
+- **CGC 9.5**: 2 sales, newest 2026-10-10 at $40
+- **CGC 9**: 4 sales, newest 2026-03-03 at $35
+- **CGC 8.5**: 2 sales, newest 2026-10-25 at $13
+- **CGC 8**: 2 sales, newest 2026-10-04 at $22
+- **CGC Authentic**: 4 sales, newest 2026-10-15 at $21
+- **TAG 9**: 1 sale, newest 2025-12-11 at $14
 
 ## 2010 Pokémon Heartgold Soulsilver Promo Crosshatch Holo Pokémon League Donphan #40123
 `donphan-promo-holo-40123` · checked 2026-12-17 · https://alt.xyz/itm/f24a7e7b-cf99-493c-aa14-44cc1622f969/sold
@@ -70030,9 +70040,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-06 at $300
 
 ## 2010 Pokémon Japanese Reviving Legends 1st Edition Vaporeon Reverse Foil #16
-`vaporeon-reverse-foil-japanese-reviving-legends-1st-edition-reverse-holo-16` · checked 2026-12-17 · https://alt.xyz/itm/d772145e-ebc6-4bc8-8ca1-784bb7e12767/sold
+`vaporeon-reverse-foil-japanese-reviving-legends-1st-edition-reverse-holo-16` · checked 2026-12-18 · https://alt.xyz/itm/d772145e-ebc6-4bc8-8ca1-784bb7e12767/sold, https://alt.xyz/itm/77d91532-19e8-4d42-b5fc-e899b5d75132/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-15 at $612
+- **PSA 10**: 15 sales, newest 2026-11-15 at $612
+- **PSA 9**: 8 sales, newest 2026-09-06 at $87
+- **PSA 8**: 4 sales, newest 2026-12-12 at $48
+- **PSA 7**: 1 sale, newest 2023-02-21 at $25
+- **PSA 1**: 1 sale, newest 2026-07-07 at $100
 
 ## 2010 Pokémon Japanese Reviving Legends Reverse Holo 1st Edition Burned Tower #078
 `burned-tower-japanese-reviving-legends-1st-edition-reverse-holo-78` · checked 2026-12-17 · https://alt.xyz/itm/4200271f-d3d6-47cc-be7a-cde5242c62e8/sold
