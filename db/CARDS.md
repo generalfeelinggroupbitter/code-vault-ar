@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 365266 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 365331 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -69839,12 +69839,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-05-31 at $610
 
 ## 2010 Pokémon Heartgold Soulsilver Unleashed Alph Lithograph #96
-`alph-lithograph-unleashed-96` · checked 2026-12-17 · https://alt.xyz/itm/f3a59a4b-6050-4d06-8643-c803be67bbbc/sold
+`alph-lithograph-unleashed-96` · checked 2026-12-19 · https://alt.xyz/itm/f3a59a4b-6050-4d06-8643-c803be67bbbc/sold, https://alt.xyz/itm/a05f8bdb-0e66-4ff0-ab66-51881b26670c/sold
 
-- **PSA 9**: 1 sale, newest 2026-12-11 at $149
-- **PSA 8**: 4 sales, newest 2026-11-11 at $153
-- **PSA 7**: 1 sale, newest 2026-10-05 at $150
-- **PSA 6**: 1 sale, newest 2026-10-15 at $80
+- **PSA 10**: 13 sales, newest 2026-08-02 at $1,059
+- **PSA 9**: 16 sales, newest 2026-12-11 at $149
+- **PSA 8**: 13 sales, newest 2026-11-11 at $153
+- **PSA 7**: 10 sales, newest 2026-10-05 at $150
+- **PSA 6**: 2 sales, newest 2026-10-15 at $80
+- **PSA 5**: 2 sales, newest 2026-04-27 at $60
+- **PSA 3**: 1 sale, newest 2026-02-01 at $45
+- **BGS 9.5**: 1 sale, newest 2025-03-19 at $155
+- **BGS 8**: 1 sale, newest 2026-04-09 at $68
 
 ## 2010 Pokémon Heartgold Soulsilver Water Energy #117
 `water-energy-117` · checked 2026-12-18 · https://alt.xyz/itm/79e5cc98-770f-44d2-bdef-ff060b50ff21/sold, https://alt.xyz/itm/3efe63c3-08b6-4f56-b142-51d7db68991d/sold
@@ -69879,10 +69884,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-09-20 at $7
 
 ## 2010 Pokémon Heatgold and Soulsilver Triumphant Reverse Holo Kangaskhan #36
-`kangaskhan-heatgold-triumphant-reverse-holo-36` · checked 2026-12-17 · https://alt.xyz/itm/7dd62f7b-b2dd-4b46-a181-69919ee1efe9/sold
+`kangaskhan-heatgold-triumphant-reverse-holo-36` · checked 2026-12-19 · https://alt.xyz/itm/7dd62f7b-b2dd-4b46-a181-69919ee1efe9/sold, https://alt.xyz/itm/d0a4d86c-0f35-4bd0-998e-d2b48c1221e2/sold
 
-- **PSA 9**: 1 sale, newest 2026-12-03 at $190
+- **PSA 9**: 4 sales, newest 2026-12-03 at $190
+- **PSA 8**: 3 sales, newest 2026-09-24 at $22
 - **PSA 6**: 1 sale, newest 2026-10-12 at $80
+- **CGC 10**: 1 sale, newest 2026-11-24 at $40
+- **CGC 9**: 1 sale, newest 2025-11-16 at $12
+- **CGC 8.5**: 2 sales, newest 2026-09-27 at $22
+- **CGC 8**: 1 sale, newest 2026-05-24 at $10
+- **CGC Authentic**: 2 sales, newest 2026-08-16 at $5
 
 ## 2010 Pokémon Hs Triumphant Holo Altaria #2
 `altaria-hs-triumphant-holo-2` · checked 2026-12-18 · https://alt.xyz/itm/f2d5bf89-1d9f-4fc9-84a4-ecc2c37214e4/sold, https://alt.xyz/itm/75e502fd-147b-4466-b892-35c996d19701/sold

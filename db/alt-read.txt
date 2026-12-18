@@ -9393,3 +9393,5 @@ ampharos-spanish-105 | ONEREAD-DONE | 2026-12-19 | replaced 2 sales (last 12 mon
 plusle-hs-unleashed-reverse-holo-36 | ONEREAD-DONE | 2026-12-19 | replaced 2 sales (last 12 months + Alt's span per grade) with 14 from Alt; pop 12 grades
 sableye-japanese-reviving-legends-1st-edition-45 | ONEREAD-DONE | 2026-12-19 | replaced 3 sales (last 12 months + Alt's span per grade) with 22 from Alt; pop 11 grades
 larvitar-japanese-tyranitar-constructed-standard-deck-3 | ONEREAD-DONE | 2026-12-19 | replaced 2 sales (last 12 months + Alt's span per grade) with 4 from Alt; pop 2 grades
+alph-lithograph-unleashed-96 | ONEREAD-DONE | 2026-12-19 | replaced 7 sales (last 12 months + Alt's span per grade) with 59 from Alt; pop 13 grades
+kangaskhan-heatgold-triumphant-reverse-holo-36 | ONEREAD-DONE | 2026-12-19 | replaced 2 sales (last 12 months + Alt's span per grade) with 15 from Alt; pop 11 grades
