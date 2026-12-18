@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 363662 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 363679 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -70075,10 +70075,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-08-06 at $17,640
 
 ## 2010 Pokémon Japanese Black & White White Collection Samurott #13
-`samurott-japanese-13` · checked 2026-12-17 · https://alt.xyz/itm/3197b121-fb92-42eb-88e7-e0fb03912f62/sold
+`samurott-japanese-13` · checked 2026-12-18 · https://alt.xyz/itm/3197b121-fb92-42eb-88e7-e0fb03912f62/sold, https://alt.xyz/itm/5ba40e2c-8c90-41d4-8649-397088dc0eef/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-04 at $350
-- **PSA 9**: 1 sale, newest 2026-10-20 at $75
+- **PSA 10**: 10 sales, newest 2026-11-04 at $350
+- **PSA 9**: 4 sales, newest 2026-10-20 at $75
+- **PSA 8**: 1 sale, newest 2026-10-25 at $16
 
 ## 2010 Pokémon Japanese Black & White White Collection-1st Edition Thundurus #19
 `thundurus-japanese-1st-edition-19` · checked 2026-12-17 · https://alt.xyz/itm/c5ca4282-22ec-44c7-a352-729ebf27b288/sold
@@ -70194,9 +70195,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-11-19 at $175
 
 ## 2010 Pokémon Japanese Clash At the Summit 1st Edition Wailord-Reverse Foil #23
-`wailord-reverse-foil-japanese-clash-at-summit-1st-edition-reverse-holo-23` · checked 2026-12-17 · https://alt.xyz/itm/c8c9ed22-efd4-4a91-a459-b69063645577/sold
+`wailord-reverse-foil-japanese-clash-at-summit-1st-edition-reverse-holo-23` · checked 2026-12-18 · https://alt.xyz/itm/c8c9ed22-efd4-4a91-a459-b69063645577/sold, https://alt.xyz/itm/85e7d5ce-7fe6-486f-8735-95a5f06aa823/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-05 at $350
+- **PSA 10**: 3 sales, newest 2026-11-05 at $350
+- **PSA 9**: 2 sales, newest 2026-04-02 at $35
+- **PSA 8**: 1 sale, newest 2025-11-26 at $20
 
 ## 2010 Pokémon Japanese Clash At the Summit Machamp #45
 `machamp-japanese-clash-at-summit-45` · checked 2026-12-18 · https://alt.xyz/itm/c025c33f-28f7-41d5-ab30-60f853031ccd/sold, https://alt.xyz/itm/ffb4d203-e8a9-474c-87ad-76912bf1de7d/sold
