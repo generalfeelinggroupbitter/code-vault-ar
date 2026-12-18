@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 362233 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 362248 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -66361,9 +66361,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-11-03 at $95
 
 ## 2010 Pokémon Clash At the Summit Japanese 1st Edition Pidgeot #060
-`pidgeot-japanese-clash-at-summit-1st-edition-60` · checked 2026-12-17 · https://alt.xyz/itm/a6645bae-f2f4-40ea-8d0d-f8090ff7dec2/sold
+`pidgeot-japanese-clash-at-summit-1st-edition-60` · checked 2026-12-18 · https://alt.xyz/itm/a6645bae-f2f4-40ea-8d0d-f8090ff7dec2/sold, https://alt.xyz/itm/0c3d11b1-40ae-42ec-a8d2-00142c5617b6/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-03 at $239
+- **PSA 10**: 8 sales, newest 2026-12-03 at $239
+- **PSA 9**: 4 sales, newest 2026-08-26 at $40
+- **CGC 10**: 4 sales, newest 2026-05-20 at $25
+- **CGC 9**: 2 sales, newest 2025-08-10 at $12
 
 ## 2010 Pokémon Clash At the Summit Japanese 1st Edition Reverse Foil Psyduck #15
 `psyduck-japanese-clash-at-summit-1st-edition-reverse-holo-15` · checked 2026-12-18 · https://alt.xyz/itm/b8f1e7f8-4bd5-423a-9d1c-63409c427192/sold, https://alt.xyz/itm/2372fdf2-604a-4984-be5e-30b96d2df7e1/sold
