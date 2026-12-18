@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 361429 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 361484 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -70061,9 +70061,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-13 at $221
 
 ## 2010 Pokémon Japanese Reviving Legends 1st Edition Scyther-Reverse #5
-`scyther-reverse-japanese-reviving-legends-1st-edition-reverse-holo-5` · checked 2026-12-17 · https://alt.xyz/itm/58837d63-70b7-4431-9deb-51848a060884/sold
+`scyther-reverse-japanese-reviving-legends-1st-edition-reverse-holo-5` · checked 2026-12-18 · https://alt.xyz/itm/58837d63-70b7-4431-9deb-51848a060884/sold, https://alt.xyz/itm/cb235395-4663-4939-bc4e-76feed4d5cf7/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-21 at $301
+- **PSA 10**: 11 sales, newest 2026-11-21 at $301
+- **PSA 9**: 1 sale, newest 2025-04-28 at $58
+- **PSA 8**: 3 sales, newest 2024-10-13 at $30
 
 ## 2010 Pokémon Japanese Reviving Legends 1st Edition Sneasel-Reverse Foil #40
 `sneasel-reverse-foil-japanese-reviving-legends-1st-edition-reverse-holo-40` · checked 2026-12-17 · https://alt.xyz/itm/c38e1210-8d6f-4681-b9c7-c753056e4cf0/sold
@@ -70469,10 +70471,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-08-02 at $50
 
 ## 2010 Pokémon Lost Link Enhanced Expansion Pack Japanese Holo Pachirisu #012
-`pachirisu-japanese-lost-link-enhanced-expansion-pack-holo-12` · checked 2026-12-17 · https://alt.xyz/itm/719ec06d-bb1a-4259-b191-c256e4753876/sold
+`pachirisu-japanese-lost-link-enhanced-expansion-pack-holo-12` · checked 2026-12-18 · https://alt.xyz/itm/719ec06d-bb1a-4259-b191-c256e4753876/sold, https://alt.xyz/itm/398e3d31-ca98-4ad8-9154-e540fbff54af/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-06 at $360
-- **PSA 9**: 1 sale, newest 2026-10-04 at $82
+- **PSA 10**: 16 sales, newest 2026-12-06 at $360
+- **PSA 9**: 16 sales, newest 2026-12-03 at $49
+- **PSA 8**: 2 sales, newest 2026-05-03 at $19
+- **PSA 7**: 3 sales, newest 2026-10-06 at $40
+- **CGC 9**: 5 sales, newest 2026-01-04 at $13
+- **CGC 8.5**: 3 sales, newest 2026-11-08 at $11
+- **CGC 8**: 2 sales, newest 2026-10-29 at $23
+- **CGC 5.5**: 1 sale, newest 2025-06-15 at $6
+- **CGC 6**: 2 sales, newest 2026-09-15 at $22
+- **CGC 7.5**: 1 sale, newest 2026-12-06 at $7
 
 ## 2010 Pokémon Lost Link Japanese Holo Cresselia/Darkrai Legend #35
 `cresselia-darkrai-legend-japanese-lost-link-holo-35` · checked 2026-12-18 · https://alt.xyz/itm/e35b22bc-2dcb-466a-a5e6-bdee89750761/sold, https://alt.xyz/itm/4b930f6a-f3af-489a-ab98-24c9b3f009a9/sold
