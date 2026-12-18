@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 364718 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 364729 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -69375,10 +69375,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 4 sales, newest 2026-10-11 at $15
 
 ## 2010 Pokémon Heartgold Soulsilver German Lugia Legend Top Holo R #113
-`lugia-legend-top-holo-r-german-holo-113` · checked 2026-12-17 · https://alt.xyz/itm/2eb9970a-7a28-4c5b-a89c-94f41f4cf9cb/sold
+`lugia-legend-top-holo-r-german-holo-113` · checked 2026-12-18 · https://alt.xyz/itm/2eb9970a-7a28-4c5b-a89c-94f41f4cf9cb/sold, https://alt.xyz/itm/75ad6f42-fc61-4f4b-85e6-2ecff0898068/sold
 
-- **PSA 8**: 2 sales, newest 2026-12-11 at $204
+- **PSA 8**: 4 sales, newest 2026-12-11 at $204
+- **PSA 7**: 1 sale, newest 2024-11-10 at $53
 - **PSA 6**: 1 sale, newest 2026-12-13 at $67
+- **BGS 9.5**: 1 sale, newest 2023-08-27 at $82
+- **PSA 8.5**: 1 sale, newest 2026-08-23 at $259
 
 ## 2010 Pokémon Heartgold Soulsilver German Typhlosion Prime Holo R #110
 `typhlosion-prime-holo-r-german-holo-110` · checked 2026-12-17 · https://alt.xyz/itm/2f99fd82-6ab6-4e21-ac33-83df0514cc18/sold
@@ -70319,10 +70322,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-09-22 at $1,566
 
 ## 2010 Pokémon Japanese Clash At the Summit Reverse Foil 1st Edition Machop #42
-`machop-japanese-clash-at-summit-1st-edition-reverse-holo-42` · checked 2026-12-17 · https://alt.xyz/itm/271cc01c-9a3b-4767-b70a-f67cf2f956b0/sold
+`machop-japanese-clash-at-summit-1st-edition-reverse-holo-42` · checked 2026-12-18 · https://alt.xyz/itm/271cc01c-9a3b-4767-b70a-f67cf2f956b0/sold, https://alt.xyz/itm/9eb0f646-ec12-4524-83c8-61e1ae01ed0c/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-09 at $236
-- **CGC 10**: 1 sale, newest 2026-12-08 at $50
+- **PSA 10**: 3 sales, newest 2026-11-09 at $236
+- **PSA 9**: 2 sales, newest 2025-08-29 at $6
+- **CGC 10**: 3 sales, newest 2026-12-08 at $50
+- **CGC Pristine 10**: 1 sale, newest 2026-03-27 at $92
 
 ## 2010 Pokémon Japanese Clash At the Summit Reverse Foil 1st Edition Porygon2 #66
 `porygon2-japanese-clash-at-summit-1st-edition-reverse-holo-66` · checked 2026-12-18 · https://alt.xyz/itm/45e764c0-9c02-4338-925c-87be260e8d6b/sold, https://alt.xyz/itm/a6fc3bd8-5379-4c3a-9b96-a3ce9a3c0fbc/sold
