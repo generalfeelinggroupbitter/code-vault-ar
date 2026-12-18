@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 364105 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 364154 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -67875,12 +67875,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 1 sale, newest 2024-10-06 at $22
 
 ## 2010 Pokémon Heartgold and Soulsilver Holo Shuckle #11
-`shuckle-holo-11` · checked 2026-12-17 · https://alt.xyz/itm/c2468ca0-c5f3-4e8c-85bc-9aface443043/sold
+`shuckle-holo-11` · checked 2026-12-18 · https://alt.xyz/itm/c2468ca0-c5f3-4e8c-85bc-9aface443043/sold, https://alt.xyz/itm/5d995211-43bf-48de-b44d-29c0506a6c48/sold
 
-- **PSA 9**: 2 sales, newest 2026-10-02 at $215
-- **PSA 8**: 2 sales, newest 2026-10-23 at $200
-- **CGC 10**: 1 sale, newest 2026-11-12 at $288
-- **CGC 9**: 1 sale, newest 2026-11-25 at $100
+- **PSA 10**: 1 sale, newest 2023-08-15 at $500
+- **PSA 9**: 15 sales, newest 2026-10-02 at $215
+- **PSA 8**: 12 sales, newest 2026-10-23 at $200
+- **PSA 7**: 3 sales, newest 2026-02-24 at $24
+- **PSA 6**: 2 sales, newest 2024-11-17 at $15
+- **CGC 10**: 3 sales, newest 2026-11-12 at $288
+- **CGC 9**: 4 sales, newest 2026-11-25 at $100
+- **CGC 8.5**: 2 sales, newest 2026-01-04 at $13
+- **CGC 7**: 1 sale, newest 2026-12-13 at $16
+- **BGS 8.5**: 1 sale, newest 2024-07-18 at $12
+- **CGC 7.5**: 1 sale, newest 2026-10-11 at $28
+- **CGC Authentic**: 4 sales, newest 2026-10-04 at $20
 
 ## 2010 Pokémon Heartgold and Soulsilver Holo Typhlosion #110
 `typhlosion-holo-110` · checked 2026-12-18 · https://alt.xyz/itm/529227a5-8ecd-4681-ad06-85bcc7b8500f/sold, https://alt.xyz/itm/15695076-9b35-4e68-95d5-a387126d3e2a/sold
@@ -71631,10 +71639,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-09-19 at $78,125
 
 ## 2010 Pokémon World Championships Promo Happy Luck Luxray Gl Lv.X #109
-`luxray-gl-lv-x-world-championships-promo-109` · checked 2026-12-17 · https://alt.xyz/itm/648da907-916d-4575-89ef-0d44be102f7d/sold
+`luxray-gl-lv-x-world-championships-promo-109` · checked 2026-12-18 · https://alt.xyz/itm/648da907-916d-4575-89ef-0d44be102f7d/sold, https://alt.xyz/itm/0f1b6451-cc8b-4567-ae1a-dc4e1e298465/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-24 at $287
-- **PSA 8**: 2 sales, newest 2026-10-15 at $60
+- **PSA 10**: 2 sales, newest 2025-02-10 at $150
+- **PSA 9**: 2 sales, newest 2026-10-24 at $287
+- **PSA 8**: 3 sales, newest 2026-10-15 at $60
+- **PSA 6**: 1 sale, newest 2026-10-04 at $34
+- **PSA 5**: 1 sale, newest 2023-11-18 at $20
 
 ## 2010 Pokémon World Championships Promo Japanese Tropical Tidal Wave #LP
 `tropical-tidal-wave-japanese-world-championships-promo-lp` · checked 2026-12-18 · https://alt.xyz/itm/0830b790-2ef1-4087-9daf-e8c0809c9bc1/sold, https://alt.xyz/itm/da4e9802-9990-4e69-9eec-6af99ae09399/sold

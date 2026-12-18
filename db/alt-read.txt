@@ -9335,3 +9335,5 @@ larvitar-japanese-card-game-legend-reviving-legends-1st-edition-reverse-holo-33 
 sneasel-reverse-foil-japanese-reviving-legends-1st-edition-reverse-holo-40 | ONEREAD-DONE | 2026-12-18 | replaced 4 sales (last 12 months + Alt's span per grade) with 9 from Alt; pop 4 grades
 psyduck-triumphant-74 | ONEREAD-DONE | 2026-12-18 | replaced 4 sales (last 12 months + Alt's span per grade) with 47 from Alt; pop 17 grades
 clefable-3 | ONEREAD-DONE | 2026-12-18 | replaced 2 sales (last 12 months + Alt's span per grade) with 32 from Alt; pop 18 grades
+shuckle-holo-11 | ONEREAD-DONE | 2026-12-18 | replaced 6 sales (last 12 months + Alt's span per grade) with 49 from Alt; pop 17 grades
+luxray-gl-lv-x-world-championships-promo-109 | ONEREAD-DONE | 2026-12-18 | replaced 3 sales (last 12 months + Alt's span per grade) with 9 from Alt; pop 7 grades
