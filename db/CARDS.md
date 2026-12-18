@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 355842 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 355889 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -68040,10 +68040,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7**: 1 sale, newest 2026-10-04 at $55
 
 ## 2010 Pokémon Heartgold and Soulsilver Triumphant Reverse Holo Drapion #4
-`drapion-triumphant-reverse-holo-4` · checked 2026-12-17 · https://alt.xyz/itm/a5fdffc6-2603-45f7-9c0b-1eff7b2de946/sold
+`drapion-triumphant-reverse-holo-4` · checked 2026-12-18 · https://alt.xyz/itm/a5fdffc6-2603-45f7-9c0b-1eff7b2de946/sold, https://alt.xyz/itm/0b673145-6e8a-4c75-bb75-6fa393b0a634/sold
 
 - **PSA 10**: 1 sale, newest 2026-09-27 at $5,520
-- **PSA 9**: 1 sale, newest 2026-12-03 at $154
+- **PSA 9**: 4 sales, newest 2026-12-03 at $154
+- **PSA 8**: 1 sale, newest 2023-06-04 at $12
 
 ## 2010 Pokémon Heartgold and Soulsilver Undaunted Alph Lithograph #SP
 `alph-lithograph-undaunted-sp` · checked 2026-12-17 · https://alt.xyz/itm/c6d152be-6fa4-4853-a7e1-ac568d3a3d79/sold
@@ -70273,12 +70274,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 1 sale, newest 2026-09-20 at $870
 
 ## 2010 Pokémon Steelix Constructed Standard Deck Japanese 1st Edition Holo Scizor #8
-`scizor-japanese-steelix-constructed-standard-deck-1st-edition-holo-8` · checked 2026-12-17 · https://alt.xyz/itm/6f2f4454-6c86-487a-9e13-c078ba722221/sold
+`scizor-japanese-steelix-constructed-standard-deck-1st-edition-holo-8` · checked 2026-12-18 · https://alt.xyz/itm/6f2f4454-6c86-487a-9e13-c078ba722221/sold, https://alt.xyz/itm/03e06c30-87db-411b-9629-fb09157d28ec/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-16 at $1,111
-- **PSA 9**: 4 sales, newest 2026-12-13 at $183
-- **PSA 8**: 1 sale, newest 2026-10-23 at $300
+- **PSA 9**: 16 sales, newest 2026-12-13 at $604
+- **PSA 8**: 10 sales, newest 2026-10-23 at $300
+- **PSA 7**: 4 sales, newest 2026-07-04 at $47
+- **PSA 5**: 1 sale, newest 2024-07-28 at $7
+- **PSA 4**: 2 sales, newest 2021-04-18 at $31
+- **PSA 1**: 1 sale, newest 2025-12-13 at $100
 - **CGC 10**: 1 sale, newest 2026-11-29 at $324
+- **CGC 9.5**: 1 sale, newest 2024-09-01 at $36
+- **CGC 9**: 4 sales, newest 2026-06-21 at $140
+- **CGC 8.5**: 1 sale, newest 2025-09-28 at $32
+- **CGC 8**: 4 sales, newest 2026-04-23 at $50
+- **CGC 7.5**: 1 sale, newest 2026-04-19 at $48
+- **CGC Authentic**: 1 sale, newest 2026-02-08 at $19
+- **CGC Pristine 10**: 2 sales, newest 2026-10-15 at $1,111
 
 ## 2010 Pokémon TCG Diamond & Pearl Secret Wonders Promos Entei Cracked Ice/(Fall Collector's Tin) #4
 `entei-cracked-ice-fall-collectors-tin-secret-wonders-promo-cracked-ice-4` · checked 2026-12-17 · https://alt.xyz/itm/c5c27c00-6fe7-4913-bc1b-cf84500d6b89/sold
