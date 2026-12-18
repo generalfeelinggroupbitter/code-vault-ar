@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 360968 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 361026 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -66136,11 +66136,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2023-08-27 at $20
 
 ## 2010 Pokémon Card Game Legend Lost Link Enhanced Expansion Pack Japanese Altaria #033
-`altaria-japanese-card-game-legend-lost-link-enhanced-expansion-pack-33` · checked 2026-12-17 · https://alt.xyz/itm/2b959e27-301f-4cf4-b20f-0800428041d8/sold
+`altaria-japanese-card-game-legend-lost-link-enhanced-expansion-pack-33` · checked 2026-12-18 · https://alt.xyz/itm/2b959e27-301f-4cf4-b20f-0800428041d8/sold, https://alt.xyz/itm/e36267ec-dcaf-4cd2-84ec-17c5256dde35/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-01 at $763
-- **PSA 9**: 1 sale, newest 2026-10-31 at $65
-- **BGS 9**: 1 sale, newest 2026-10-03 at $69
+- **PSA 10**: 14 sales, newest 2026-11-01 at $763
+- **PSA 9**: 16 sales, newest 2026-10-31 at $65
+- **PSA 8**: 8 sales, newest 2026-12-10 at $29
+- **PSA 7**: 2 sales, newest 2026-12-13 at $24
+- **CGC 10**: 1 sale, newest 2025-07-13 at $23
+- **CGC 9**: 1 sale, newest 2025-09-21 at $16
+- **BGS 9**: 2 sales, newest 2026-11-13 at $28
+- **CGC Pristine 10**: 1 sale, newest 2026-11-10 at $700
 
 ## 2010 Pokémon Card Game Legend Lost Link Enhanced Expansion Pack Japanese Dragonair #030
 `dragonair-japanese-card-game-legend-lost-link-enhanced-expansion-pack-30` · checked 2026-12-17 · https://alt.xyz/itm/96017407-a597-46b6-bf34-ee53bfcd6849/sold
@@ -71377,11 +71382,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-10-11 at $64
 
 ## 2010 Summit Pokémon Clash At the Unlimited Japanese Dialga/Palkia Legend #72
-`dialga-palkia-legend-japanese-summit-72` · checked 2026-12-17 · https://alt.xyz/itm/9e67ff84-a0a4-45d2-911a-22400970bc36/sold
+`dialga-palkia-legend-japanese-summit-72` · checked 2026-12-18 · https://alt.xyz/itm/9e67ff84-a0a4-45d2-911a-22400970bc36/sold, https://alt.xyz/itm/c150cd54-d4cc-4fa2-ad6a-dadd02b8fe4f/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-04 at $761
-- **PSA 9**: 1 sale, newest 2026-11-11 at $266
+- **PSA 10**: 10 sales, newest 2026-11-04 at $761
+- **PSA 9**: 3 sales, newest 2026-11-11 at $266
+- **PSA 8**: 5 sales, newest 2026-06-10 at $400
 - **PSA 7**: 1 sale, newest 2026-12-10 at $104
+- **PSA 6**: 2 sales, newest 2024-05-05 at $19
+- **BGS 9.5**: 1 sale, newest 2024-08-11 at $74
 
 ## 2010 Summit Pokémon Clash At the Unlimited Japanese Psyduck #15
 `psyduck-japanese-summit-15` · checked 2026-12-18 · https://alt.xyz/itm/c465483b-4570-447c-8f81-b9f4fe5472b0/sold, https://alt.xyz/itm/08aa3c40-f1bd-4f50-903a-ba61551377ad/sold
