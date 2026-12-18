@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 357227 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 357290 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -69518,10 +69518,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-10-11 at $86
 
 ## 2010 Pokémon Japanese Promo Plaza Challenge Winner Victory Medal #042LP
-`victory-medal-japanese-promo-42` · checked 2026-12-17 · https://alt.xyz/itm/cb35dcf2-176a-4318-a3fd-30b85971cc22/sold
+`victory-medal-japanese-promo-42` · checked 2026-12-18 · https://alt.xyz/itm/cb35dcf2-176a-4318-a3fd-30b85971cc22/sold, https://alt.xyz/itm/d9d551c9-247a-4b16-8e0f-f2ed01f1b10c/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-06 at $2,640
-- **PSA 9**: 1 sale, newest 2026-10-18 at $324
+- **PSA 10**: 15 sales, newest 2026-12-06 at $2,640
+- **PSA 9**: 5 sales, newest 2026-10-18 at $324
+- **PSA 8**: 3 sales, newest 2026-08-13 at $230
+- **CGC 8**: 1 sale, newest 2026-07-16 at $200
 
 ## 2010 Pokémon Japanese Reviving Legends 1st Edition Espeon #24 Holo
 `espeon-japanese-reviving-legends-1st-edition-holo-24` · checked 2026-12-11 · https://alt.xyz/itm/55bff4c9-e0a5-451e-986a-2022c569e57e/sold
@@ -69980,15 +69982,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 2 sales, newest 2026-10-19 at $200
 
 ## 2010 Pokémon Lost Link Japanese Holo Snorlax #028
-`snorlax-japanese-lost-link-holo-28` · checked 2026-12-17 · https://alt.xyz/itm/3a0d76b0-2283-4ed1-86cc-20848aed69af/sold
+`snorlax-japanese-lost-link-holo-28` · checked 2026-12-18 · https://alt.xyz/itm/3a0d76b0-2283-4ed1-86cc-20848aed69af/sold, https://alt.xyz/itm/ccb177a5-c631-45c1-a9fc-fa1e18cf64cf/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-13 at $1,700
-- **PSA 9**: 11 sales, newest 2026-12-12 at $200
-- **PSA 8**: 7 sales, newest 2026-12-10 at $121
-- **PSA 7**: 2 sales, newest 2026-10-18 at $168
-- **PSA 6**: 3 sales, newest 2026-12-06 at $67
-- **CGC 9**: 1 sale, newest 2026-09-19 at $144
-- **BGS 9**: 1 sale, newest 2026-10-03 at $252
+- **PSA 9**: 15 sales, newest 2026-12-12 at $200
+- **PSA 8**: 16 sales, newest 2026-12-10 at $121
+- **PSA 7**: 6 sales, newest 2026-10-18 at $168
+- **PSA 6**: 5 sales, newest 2026-12-06 at $67
+- **PSA 5**: 1 sale, newest 2023-10-06 at $20
+- **CGC 10**: 4 sales, newest 2026-03-08 at $360
+- **CGC 9.5**: 2 sales, newest 2026-05-22 at $110
+- **CGC 9**: 6 sales, newest 2026-09-19 at $144
+- **CGC 8.5**: 5 sales, newest 2026-05-20 at $87
+- **CGC 8**: 3 sales, newest 2026-09-06 at $132
+- **BGS 9**: 2 sales, newest 2026-10-03 at $252
+- **CGC 6**: 2 sales, newest 2026-01-14 at $25
+- **CGC 7.5**: 2 sales, newest 2026-01-04 at $31
+- **CGC Pristine 10**: 1 sale, newest 2025-12-01 at $360
 
 ## 2010 Pokémon Pikachu World Collection French Holo Pikachu
 `pikachu-world-collection-french-holo` · checked 2026-12-17 · https://alt.xyz/itm/4d635b87-a23a-4abe-848e-007d9c6db304/sold

@@ -9102,3 +9102,5 @@ mamoswine-hs-triumphant-holo-5 | ONEREAD-DONE | 2026-12-18 | replaced 12 sales (
 eevee-undaunted-reverse-holo-48 | ONEREAD-DONE | 2026-12-18 | replaced 4 sales (last 12 months + Alt's span per grade) with 31 from Alt; pop 16 grades
 tyranitar-japanese-constructed-starter-deck-holo-9 | ONEREAD-DONE | 2026-12-18 | replaced 4 sales (last 12 months + Alt's span per grade) with 14 from Alt; pop 10 grades
 victreebel-hs-triumphant-holo-12 | ONEREAD-DONE | 2026-12-18 | replaced 13 sales (last 12 months + Alt's span per grade) with 66 from Alt; pop 18 grades
+victory-medal-japanese-promo-42 | ONEREAD-DONE | 2026-12-18 | replaced 6 sales (last 12 months + Alt's span per grade) with 24 from Alt; pop 16 grades
+snorlax-japanese-lost-link-holo-28 | ONEREAD-DONE | 2026-12-18 | replaced 41 sales (last 12 months + Alt's span per grade) with 86 from Alt; pop 24 grades
