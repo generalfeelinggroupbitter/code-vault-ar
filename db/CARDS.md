@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 360920 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 360947 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -66061,11 +66061,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-09-20 at $51
 
 ## 2010 Pokémon Black Collection Unlimited Japanese Tornadus #54
-`tornadus-japanese-collection-54` · checked 2026-12-17 · https://alt.xyz/itm/60726019-334c-4562-900e-0c5eb57f8b28/sold
+`tornadus-japanese-collection-54` · checked 2026-12-18 · https://alt.xyz/itm/60726019-334c-4562-900e-0c5eb57f8b28/sold, https://alt.xyz/itm/5a96df08-f476-42ee-baf0-10e594f67fc5/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-28 at $800
-- **PSA 9**: 1 sale, newest 2026-10-08 at $100
-- **CGC 10**: 1 sale, newest 2026-12-13 at $210
+- **PSA 10**: 15 sales, newest 2026-10-28 at $800
+- **PSA 9**: 13 sales, newest 2026-10-08 at $100
+- **PSA 8**: 7 sales, newest 2026-07-30 at $45
+- **PSA 7**: 1 sale, newest 2026-10-04 at $31
+- **PSA 5**: 2 sales, newest 2025-05-18 at $13
+- **CGC 10**: 3 sales, newest 2026-12-13 at $210
+- **CGC 9.5**: 1 sale, newest 2026-01-20 at $13
+- **CGC 5.5**: 2 sales, newest 2026-04-29 at $60
+- **CGC 6**: 2 sales, newest 2026-09-06 at $7
+- **CGC Pristine 10**: 2 sales, newest 2025-08-24 at $180
 
 ## 2010 Pokémon Black Star Promo Heartgold and Soulsilver Holo Triumphant Three Pack Blisters Porygon2 #HGSS23
 `porygon2-star-promo-holo-hgss23` · checked 2026-12-17 · https://alt.xyz/itm/6917bff8-59b5-4e56-a39d-2467bb57d259/sold
@@ -71181,16 +71188,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 9 sales, newest 2026-10-08 at $1,625
 
 ## 2010 Pokémon World Collection Korean Holo Pikachu
-`pikachu-world-collection-korean-holo` · checked 2026-12-17 · https://alt.xyz/itm/f1c58375-5a9e-4319-82d4-f4f46e910c4b/sold
+`pikachu-world-collection-korean-holo` · checked 2026-12-18 · https://alt.xyz/itm/f1c58375-5a9e-4319-82d4-f4f46e910c4b/sold, https://alt.xyz/itm/ec941ed5-fac9-4653-890c-bdcc80d82e15/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-15 at $500
-- **PSA 9**: 16 sales, newest 2026-12-06 at $168
-- **PSA 8**: 2 sales, newest 2026-11-27 at $100
-- **PSA 6**: 3 sales, newest 2026-10-25 at $250
-- **PSA 4**: 2 sales, newest 2026-11-05 at $76
-- **PSA 3**: 1 sale, newest 2026-12-06 at $51
-- **PSA 2**: 1 sale, newest 2026-11-15 at $79
-- **BGS 9.5**: 1 sale, newest 2026-12-02 at $200
+- **PSA 10**: 1 sale, newest 2026-11-01 at $545
+- **PSA 7**: 4 sales, newest 2026-12-11 at $128
+- **PSA 6**: 10 sales, newest 2026-11-01 at $177
+- **PSA 5**: 5 sales, newest 2026-10-05 at $82
+- **PSA 4**: 1 sale, newest 2026-12-03 at $70
+- **PSA 3**: 1 sale, newest 2026-12-16 at $61
+- **PSA 2**: 1 sale, newest 2026-06-09 at $95
+- **PSA 1**: 1 sale, newest 2026-11-25 at $153
 
 ## 2010 Reviving Legends - L2 Japanese Bottom Half Entei/Raikou Legend #64
 `entei-raikou-legend-japanese-reviving-legends-l2-64` · checked 2026-12-17 · https://alt.xyz/itm/66409e5a-62a9-4701-8216-9005a9b4fcea/sold
