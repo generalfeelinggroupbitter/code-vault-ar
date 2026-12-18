@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 359324 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 359385 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -70201,11 +70201,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-09-25 at $280
 
 ## 2010 Pokémon Lost Link Japanese Holo Cresselia/Darkrai Legend #36
-`cresselia-darkrai-legend-japanese-lost-link-holo-36` · checked 2026-12-17 · https://alt.xyz/itm/76b9a6e7-1b83-4594-8fc2-33d53edc16cf/sold
+`cresselia-darkrai-legend-japanese-lost-link-holo-36` · checked 2026-12-18 · https://alt.xyz/itm/76b9a6e7-1b83-4594-8fc2-33d53edc16cf/sold, https://alt.xyz/itm/0342cb74-43d6-4b1a-8426-a1485528c7f9/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-06 at $930
-- **PSA 9**: 4 sales, newest 2026-11-25 at $203
-- **PSA 8**: 2 sales, newest 2026-10-19 at $200
+- **PSA 10**: 16 sales, newest 2026-12-06 at $930
+- **PSA 9**: 15 sales, newest 2026-11-25 at $203
+- **PSA 8**: 8 sales, newest 2026-10-19 at $200
+- **PSA 7**: 1 sale, newest 2025-10-14 at $38
+- **PSA 6**: 3 sales, newest 2026-06-26 at $150
+- **CGC 10**: 1 sale, newest 2026-09-07 at $399
+- **CGC 9**: 2 sales, newest 2026-06-21 at $200
+- **CGC 8**: 2 sales, newest 2025-07-06 at $32
+- **CGC 7**: 1 sale, newest 2026-01-28 at $42
+- **CGC 5.5**: 1 sale, newest 2026-06-16 at $150
+- **CGC 7.5**: 1 sale, newest 2026-09-11 at $175
 
 ## 2010 Pokémon Lost Link Japanese Holo Snorlax #028
 `snorlax-japanese-lost-link-holo-28` · checked 2026-12-18 · https://alt.xyz/itm/3a0d76b0-2283-4ed1-86cc-20848aed69af/sold, https://alt.xyz/itm/ccb177a5-c631-45c1-a9fc-fa1e18cf64cf/sold
@@ -70647,12 +70655,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 3 sales, newest 2026-11-01 at $60
 
 ## 2010 Pokémon Reviving Legends Unlimited Japanese Raikou/Suicune Legend #67
-`raikou-suicune-legend-japanese-reviving-legends-67` · checked 2026-12-17 · https://alt.xyz/itm/22b6b69d-cf8a-4e4f-be41-943bfe215faa/sold
+`raikou-suicune-legend-japanese-reviving-legends-67` · checked 2026-12-18 · https://alt.xyz/itm/22b6b69d-cf8a-4e4f-be41-943bfe215faa/sold, https://alt.xyz/itm/95610ec1-12c2-4a08-a836-b56685a6474c/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-09 at $1,399
-- **PSA 9**: 1 sale, newest 2026-10-25 at $300
-- **PSA 8**: 1 sale, newest 2026-10-25 at $203
+- **PSA 10**: 10 sales, newest 2026-10-09 at $1,399
+- **PSA 9**: 10 sales, newest 2026-10-25 at $300
+- **PSA 8**: 3 sales, newest 2026-10-25 at $203
 - **PSA 5**: 1 sale, newest 2026-10-17 at $143
+- **BGS 9.5**: 1 sale, newest 2024-08-11 at $86
 
 ## 2010 Pokémon Reviving Legends Unlimited Japanese Scizor #48
 `scizor-japanese-reviving-legends-48` · checked 2026-12-18 · https://alt.xyz/itm/6082c948-01e2-44ea-a755-cc8594675b71/sold, https://alt.xyz/itm/9bf1de75-cd1b-47a4-ac49-4c89673d3754/sold
