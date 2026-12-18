@@ -9228,3 +9228,5 @@ dragonite-japanese-card-game-legend-lost-link-enhanced-expansion-pack-31 | ONERE
 grass-energy-115 | ONEREAD-DONE | 2026-12-18 | replaced 2 sales (last 12 months + Alt's span per grade) with 38 from Alt; pop 19 grades
 vaporeon-reverse-foil-japanese-reviving-legends-1st-edition-reverse-holo-16 | ONEREAD-DONE | 2026-12-18 | replaced 2 sales (last 12 months + Alt's span per grade) with 29 from Alt; pop 8 grades
 lightning-energy-118 | ONEREAD-DONE | 2026-12-18 | replaced 4 sales (last 12 months + Alt's span per grade) with 44 from Alt; pop 20 grades
+celebi-reverse-foil-japanese-clash-at-summit-1st-edition-reverse-holo-37 | ONEREAD-DONE | 2026-12-18 | replaced 4 sales (last 12 months + Alt's span per grade) with 8 from Alt; pop 6 grades
+celebi-japanese-clash-at-summit-1st-edition-37 | ONEREAD-DONE | 2026-12-18 | replaced 17 sales (last 12 months + Alt's span per grade) with 17 from Alt; pop 13 grades

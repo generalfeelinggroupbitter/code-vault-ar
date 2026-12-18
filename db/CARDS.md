@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 361157 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 361161 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -66279,10 +66279,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 7.5**: 1 sale, newest 2026-10-07 at $115
 
 ## 2010 Pokémon Clash At the Summit Japanese 1st Edition Celebi #037
-`celebi-japanese-clash-at-summit-1st-edition-37` · checked 2026-12-17 · https://alt.xyz/itm/b003ea3c-7365-45b1-8647-c37b74943eaa/sold
+`celebi-japanese-clash-at-summit-1st-edition-37` · checked 2026-12-18 · https://alt.xyz/itm/b003ea3c-7365-45b1-8647-c37b74943eaa/sold, https://alt.xyz/itm/989af073-c005-4a19-8e71-58fab964d8ef/sold
 
-- **PSA 10**: 12 sales, newest 2026-12-16 at $406
-- **PSA 9**: 5 sales, newest 2026-11-20 at $155
+- **PSA 10**: 3 sales, newest 2026-09-30 at $1,101
+- **PSA 9**: 2 sales, newest 2026-07-22 at $150
+- **PSA 7**: 1 sale, newest 2026-06-27 at $45
+- **CGC 10**: 5 sales, newest 2026-10-16 at $194
+- **CGC 9**: 2 sales, newest 2026-11-15 at $28
+- **CGC 8**: 1 sale, newest 2026-07-28 at $32
+- **CGC 5**: 1 sale, newest 2026-08-02 at $19
+- **CGC 7.5**: 1 sale, newest 2025-09-21 at $16
+- **CGC Pristine 10**: 1 sale, newest 2026-02-28 at $220
 
 ## 2010 Pokémon Clash At the Summit Japanese 1st Edition Cubone #46
 `cubone-japanese-clash-at-summit-1st-edition-46` · checked 2026-12-17 · https://alt.xyz/itm/e006d42f-8c10-4fd8-bc65-496ff5e7c643/sold
@@ -69770,10 +69777,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-10-11 at $60
 
 ## 2010 Pokémon Japanese Clash At the Summit 1st Edition Celebi-Reverse Foil #37
-`celebi-reverse-foil-japanese-clash-at-summit-1st-edition-reverse-holo-37` · checked 2026-12-17 · https://alt.xyz/itm/6337d6c7-d592-489c-bd8f-eebcd0cd423b/sold
+`celebi-reverse-foil-japanese-clash-at-summit-1st-edition-reverse-holo-37` · checked 2026-12-18 · https://alt.xyz/itm/6337d6c7-d592-489c-bd8f-eebcd0cd423b/sold, https://alt.xyz/itm/b1543987-cb72-4403-a65d-5b4ec0246b67/sold
 
-- **PSA 10**: 1 sale, newest 2026-09-30 at $730
-- **PSA 9**: 2 sales, newest 2026-11-04 at $158
+- **PSA 10**: 4 sales, newest 2026-09-30 at $730
+- **PSA 9**: 3 sales, newest 2026-11-04 at $158
 - **CGC 10**: 1 sale, newest 2026-12-05 at $200
 
 ## 2010 Pokémon Japanese Clash At the Summit 1st Edition Electabuzz-Reverse Foil #29
