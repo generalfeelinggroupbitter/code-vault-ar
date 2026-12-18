@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 353273 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 353296 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -67913,25 +67913,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-10-04 at $53
 
 ## 2010 Pokémon Heartgold and Soulsilver Undaunted Daybreak Theme Deck Cracked Ice Espeon #2
-`espeon-undaunted-daybreak-theme-deck-cracked-ice-2` · checked 2026-12-17 · https://alt.xyz/itm/72c9ca1a-a636-4ba8-b5d1-1e0a862c0e49/sold
+`espeon-undaunted-daybreak-theme-deck-cracked-ice-2` · checked 2026-12-18 · https://alt.xyz/itm/72c9ca1a-a636-4ba8-b5d1-1e0a862c0e49/sold, https://alt.xyz/itm/e3d4669d-17e9-4da4-a60c-42f6c9b2dbf5/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-04 at $34,800
-- **PSA 9**: 3 sales, newest 2026-12-06 at $1,193
-- **PSA 8**: 3 sales, newest 2026-11-29 at $516
-- **PSA 7**: 5 sales, newest 2026-12-15 at $175
-- **PSA 6**: 2 sales, newest 2026-11-04 at $222
-- **PSA 5**: 1 sale, newest 2026-10-11 at $64
-- **PSA 4**: 1 sale, newest 2026-11-13 at $73
-- **CGC 10**: 1 sale, newest 2026-10-13 at $3,605
-- **CGC 9.5**: 1 sale, newest 2026-11-01 at $420
-- **CGC 9**: 1 sale, newest 2026-12-06 at $312
-- **CGC 8.5**: 1 sale, newest 2026-10-06 at $275
-- **CGC 8**: 2 sales, newest 2026-11-08 at $180
-- **BGS 8.5**: 1 sale, newest 2026-12-03 at $300
-- **CGC 6**: 1 sale, newest 2026-11-29 at $86
-- **CGC 6.5**: 1 sale, newest 2026-10-25 at $60
-- **CGC 7.5**: 1 sale, newest 2026-10-20 at $155
-- **PSA 8.5**: 1 sale, newest 2026-09-28 at $850
+- **PSA 10**: 11 sales, newest 2026-11-01 at $660
+- **PSA 9**: 15 sales, newest 2026-10-13 at $390
+- **PSA 8**: 3 sales, newest 2026-10-21 at $185
+- **PSA 7**: 2 sales, newest 2026-09-01 at $80
+- **PSA 6**: 1 sale, newest 2026-10-14 at $43
+- **PSA 4**: 1 sale, newest 2023-06-25 at $9
+- **CGC 10**: 1 sale, newest 2023-11-03 at $30
+- **CGC 9**: 1 sale, newest 2023-12-03 at $15
+- **CGC 7**: 1 sale, newest 2026-10-25 at $12
+- **BGS 8.5**: 1 sale, newest 2026-09-03 at $200
+- **CGC 6.5**: 1 sale, newest 2026-09-08 at $35
 
 ## 2010 Pokémon Heartgold and Soulsilver Undaunted Eevee #47
 `eevee-undaunted-47` · checked 2026-12-17 · https://alt.xyz/itm/2838dfb6-2d75-4b2f-8f3c-04d6a5bada67/sold
@@ -69683,9 +69677,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-10-25 at $820
 
 ## 2010 Pokémon Promo Design Contest Japanese Pucchigmi Winner Miho Sugano Illusion's Zorua
-`illusions-zorua-japanese-design-contest-promo` · checked 2026-12-17 · https://alt.xyz/itm/e8eb701f-97d5-4ffd-9867-445f2b126434/sold, https://alt.xyz/itm/95ef7b08-1ee7-4604-8908-88186e5292be/sold
+`illusions-zorua-japanese-design-contest-promo` · checked 2026-12-18 · https://alt.xyz/itm/e8eb701f-97d5-4ffd-9867-445f2b126434/sold, https://alt.xyz/itm/95ef7b08-1ee7-4604-8908-88186e5292be/sold, https://alt.xyz/itm/49de720c-6e9e-4d9f-bd46-d01e4f6ab241/sold
 
-- **PSA 9**: 2 sales, newest 2026-11-29 at $28,200
+- **PSA 10**: 7 sales, newest 2026-09-04 at $50,155
+- **PSA 9**: 6 sales, newest 2026-11-29 at $28,200
+- **PSA 4**: 1 sale, newest 2025-03-22 at $1,813
 
 ## 2010 Pokémon Promo Japanese Design Contest 3rd Grade Winner Ryusuke Mori Illusion's Zoroark
 `illusions-zoroark-japanese-promo` · checked 2026-12-18 · https://alt.xyz/itm/1904d53c-742f-483d-8ddb-8eeba54eb971/sold, https://alt.xyz/itm/a82bfe8a-e63f-44eb-96ce-f9ca09ac46bd/sold
