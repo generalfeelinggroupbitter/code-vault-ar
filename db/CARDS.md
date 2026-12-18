@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 365008 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 365010 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -66249,9 +66249,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 2 sales, newest 2026-10-25 at $10
 
 ## 2010 Pokémon Card Game Legend Lost Link Enhanced Expansion Pack Japanese Seviper #019
-`seviper-japanese-card-game-legend-lost-link-enhanced-expansion-pack-19` · checked 2026-12-17 · https://alt.xyz/itm/8503a7cc-7623-40ff-a6e9-516163e499e2/sold
+`seviper-japanese-card-game-legend-lost-link-enhanced-expansion-pack-19` · checked 2026-12-19 · https://alt.xyz/itm/8503a7cc-7623-40ff-a6e9-516163e499e2/sold, https://alt.xyz/itm/18eb99f7-b4f8-424d-b68d-8dda9a802eca/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-25 at $52
+- **PSA 10**: 3 sales, newest 2026-11-25 at $52
+- **PSA 9**: 1 sale, newest 2024-12-01 at $15
 
 ## 2010 Pokémon Card Game Legend Lost Link Enhanced Expansion Pack Japanese Spiritomb #022
 `spiritomb-japanese-card-game-legend-lost-link-enhanced-expansion-pack-22` · checked 2026-12-18 · https://alt.xyz/itm/e760baee-060f-4bd1-a9b0-d0cd5e476d1b/sold, https://alt.xyz/itm/d0903a87-901d-4358-a4b9-7f079524cf88/sold
@@ -69644,7 +69645,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2024-12-01 at $3
 
 ## 2010 Pokémon Heartgold Soulsilver Reverse Foil Dunsparce #41
-`dunsparce-reverse-holo-41` · checked 2026-12-17 · https://alt.xyz/itm/7aec1cb9-8e5e-476f-a8a0-5ce25ffb3f41/sold
+`dunsparce-reverse-holo-41` · checked 2026-12-19 · https://alt.xyz/itm/7aec1cb9-8e5e-476f-a8a0-5ce25ffb3f41/sold, https://alt.xyz/itm/a193bd2b-eea9-4006-bf45-f8ca390b51fe/sold
 
 - **PSA 8**: 1 sale, newest 2026-09-22 at $203
 - **CGC 8.5**: 1 sale, newest 2026-10-15 at $50
