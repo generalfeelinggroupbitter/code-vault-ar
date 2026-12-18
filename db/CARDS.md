@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 358524 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 358616 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -69084,12 +69084,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-11-24 at $50
 
 ## 2010 Pokémon Heartgold Soulsilver Triumphant Holo Porygon Z #7
-`porygon-z-triumphant-holo-7` · checked 2026-12-17 · https://alt.xyz/itm/8bd9f0f9-ad2a-43ba-bb75-9ae9be9f76aa/sold
+`porygon-z-triumphant-holo-7` · checked 2026-12-18 · https://alt.xyz/itm/8bd9f0f9-ad2a-43ba-bb75-9ae9be9f76aa/sold, https://alt.xyz/itm/60f9306e-48d3-47e0-b1fe-f77998089ca5/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-13 at $1,630
-- **PSA 9**: 4 sales, newest 2026-12-09 at $190
-- **CGC 10**: 4 sales, newest 2026-12-02 at $122
-- **CGC 9.5**: 3 sales, newest 2026-10-19 at $65
+- **PSA 10**: 15 sales, newest 2026-10-13 at $1,630
+- **PSA 9**: 16 sales, newest 2026-12-09 at $250
+- **PSA 8**: 15 sales, newest 2026-11-15 at $21
+- **PSA 7**: 11 sales, newest 2026-10-14 at $45
+- **PSA 6**: 1 sale, newest 2021-04-03 at $30
+- **CGC 10**: 5 sales, newest 2026-12-02 at $122
+- **CGC 9.5**: 7 sales, newest 2026-11-04 at $43
+- **CGC 9**: 6 sales, newest 2026-10-08 at $50
+- **CGC 8.5**: 3 sales, newest 2026-10-16 at $30
+- **CGC 8**: 3 sales, newest 2026-12-13 at $19
+- **BGS 8.5**: 1 sale, newest 2026-08-30 at $20
+- **CGC Authentic**: 1 sale, newest 2026-11-02 at $17
+- **CGC Pristine 10**: 2 sales, newest 2026-05-31 at $610
 
 ## 2010 Pokémon Heartgold Soulsilver Unleashed Alph Lithograph #96
 `alph-lithograph-unleashed-96` · checked 2026-12-17 · https://alt.xyz/itm/f3a59a4b-6050-4d06-8643-c803be67bbbc/sold
@@ -70477,12 +70486,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-10-15 at $75
 
 ## 2010 Pokémon Reviving Legends Japanese 1st Edition Reverse Holo Lanturn #20
-`lanturn-japanese-reviving-legends-1st-edition-reverse-holo-20` · checked 2026-12-17 · https://alt.xyz/itm/5de642d1-53a9-46d0-9baf-b173e60f3933/sold
+`lanturn-japanese-reviving-legends-1st-edition-reverse-holo-20` · checked 2026-12-18 · https://alt.xyz/itm/5de642d1-53a9-46d0-9baf-b173e60f3933/sold, https://alt.xyz/itm/966036ee-4aee-4116-968b-d4ec1ea41cc1/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-21 at $916
-- **PSA 9**: 1 sale, newest 2026-11-18 at $108
-- **PSA 8**: 1 sale, newest 2026-11-28 at $88
+- **PSA 10**: 16 sales, newest 2026-11-21 at $916
+- **PSA 9**: 3 sales, newest 2026-11-18 at $108
+- **PSA 8**: 2 sales, newest 2026-11-28 at $88
+- **PSA 5**: 1 sale, newest 2026-10-03 at $46
 - **CGC 10**: 1 sale, newest 2026-10-05 at $400
+- **BGS Black Label 10**: 1 sale, newest 2025-04-17 at $550
 
 ## 2010 Pokémon Reviving Legends Japanese 1st Edition Vaporeon U #16
 `vaporeon-u-japanese-reviving-legends-1st-edition-16` · checked 2026-12-17 · https://alt.xyz/itm/e988006f-2746-4b35-a87b-a986e5bee38f/sold
