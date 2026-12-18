@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 365349 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 365531 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -65853,11 +65853,37 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 5 sales, newest 2026-02-01 at $186
 
 ## 2010 Heartgold & Soulsilver English Reverse Holo Pikachu #78
-`pikachu-reverse-holo-78` · checked 2026-12-17 · https://alt.xyz/itm/3295df74-2550-4e47-8ee2-052a34d078b0/sold
+`pikachu-reverse-holo-78` · checked 2026-12-19 · https://alt.xyz/itm/3295df74-2550-4e47-8ee2-052a34d078b0/sold, https://alt.xyz/itm/ba13b1a6-1193-414e-ad8c-0fe05d4e8fe1/sold
 
-- **CGC 8.5**: 1 sale, newest 2026-12-01 at $75
-- **CGC 8**: 2 sales, newest 2026-12-07 at $125
-- **CGC 7.5**: 1 sale, newest 2026-12-04 at $50
+- **PSA 10**: 15 sales, newest 2026-12-03 at $39,900
+- **PSA 9**: 15 sales, newest 2026-12-06 at $1,500
+- **PSA 8**: 16 sales, newest 2026-12-17 at $1,141
+- **PSA 7**: 16 sales, newest 2026-11-29 at $468
+- **PSA 6**: 9 sales, newest 2026-12-15 at $300
+- **PSA 5**: 9 sales, newest 2026-11-18 at $300
+- **PSA 3**: 2 sales, newest 2026-03-22 at $50
+- **PSA 2**: 1 sale, newest 2026-12-10 at $160
+- **PSA 1**: 7 sales, newest 2026-12-13 at $90
+- **CGC 10**: 14 sales, newest 2026-12-06 at $4,560
+- **CGC 9.5**: 1 sale, newest 2026-11-05 at $1,261
+- **CGC 9**: 15 sales, newest 2026-11-08 at $930
+- **CGC 8.5**: 12 sales, newest 2026-11-28 at $600
+- **CGC 8**: 6 sales, newest 2026-11-19 at $303
+- **CGC 7**: 1 sale, newest 2024-09-04 at $30
+- **BGS 9.5**: 3 sales, newest 2026-11-05 at $4,680
+- **BGS 9**: 2 sales, newest 2026-04-02 at $480
+- **BGS 8.5**: 1 sale, newest 2023-10-08 at $26
+- **BGS 8**: 2 sales, newest 2026-09-27 at $355
+- **BGS 7**: 1 sale, newest 2026-10-19 at $787
+- **CGC 5.5**: 1 sale, newest 2026-09-20 at $168
+- **CGC 6**: 2 sales, newest 2026-01-24 at $25
+- **CGC 6.5**: 4 sales, newest 2026-11-11 at $375
+- **CGC Authentic**: 1 sale, newest 2026-11-22 at $203
+- **CGC Pristine 10**: 2 sales, newest 2025-08-24 at $1,236
+- **PSA Authentic**: 1 sale, newest 2024-09-16 at $130
+- **SGC 6**: 1 sale, newest 2026-10-17 at $213
+- **SGC 8**: 2 sales, newest 2026-12-08 at $293
+- **SGC 9.5**: 1 sale, newest 2022-03-02 at $39
 
 ## 2010 Legend Promos Japanese Holo Clash At the Summit - Winner Indigo Plateau #70
 `indigo-plateau-japanese-legend-promo-holo-70` · checked 2026-12-17 · https://alt.xyz/itm/554765b4-ca75-4335-81a4-17fa5d689325/sold
@@ -70927,10 +70953,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-12-13 at $79
 
 ## 2010 Pokémon Legend Tyranitar Constructed Standard Deck 1st Edition Japanese Larvitar #003
-`larvitar-japanese-legend-tyranitar-constructed-standard-deck-1st-edition-3` · checked 2026-12-17 · https://alt.xyz/itm/ec685391-fec3-4d06-a82b-36d2ed0c9b1e/sold
+`larvitar-japanese-legend-tyranitar-constructed-standard-deck-1st-edition-3` · checked 2026-12-19 · https://alt.xyz/itm/ec685391-fec3-4d06-a82b-36d2ed0c9b1e/sold, https://alt.xyz/itm/d8e24046-15dc-4dd9-8171-d8e061c9533c/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-10 at $182
-- **PSA 9**: 1 sale, newest 2026-12-03 at $51
+- **PSA 10**: 6 sales, newest 2026-12-10 at $182
+- **PSA 9**: 11 sales, newest 2026-12-03 at $51
+- **CGC 10**: 3 sales, newest 2026-05-24 at $20
+- **CGC 9.5**: 2 sales, newest 2026-10-21 at $10
+- **CGC 9**: 1 sale, newest 2026-08-30 at $7
+- **CGC 8.5**: 1 sale, newest 2026-09-20 at $8
+- **CGC Pristine 10**: 1 sale, newest 2026-08-23 at $82
 
 ## 2010 Pokémon Legend Tyranitar Constructed Standard Deck 1st Edition Japanese Murkrow #005
 `murkrow-japanese-legend-tyranitar-constructed-standard-deck-1st-edition-5` · checked 2026-12-17 · https://alt.xyz/itm/925bf358-6faa-43bd-be30-82da1088cb09/sold

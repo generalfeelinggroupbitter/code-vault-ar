@@ -1394,3 +1394,15 @@ pikachu-78 | PSA 9 | $30 | 2025-04-04 | Alt-reported eBay (best offer) | grade m
 pikachu-78 | PSA 9 | $16 | 2025-03-30 | Alt-reported eBay (auction) | grade median $123 | OPEN
 pikachu-78 | PSA 6 | $3 | 2024-01-14 | Alt-reported eBay (auction) | grade median $16 | OPEN
 alph-lithograph-unleashed-96 | PSA 7 | $24 | 2025-02-02 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $97 | OPEN
+pikachu-reverse-holo-78 | PSA 5 | $41 | 2025-12-17 | Alt-reported eBay (auction) | grade median $172 | OPEN
+pikachu-reverse-holo-78 | PSA 5 | $33 | 2025-12-04 | Alt-reported eBay (auction) | grade median $172 | OPEN
+pikachu-reverse-holo-78 | PSA 10 | $456 | 2025-03-27 | Alt-reported Alt (auction) | grade median $4,999 | OPEN
+pikachu-reverse-holo-78 | PSA 10 | $455 | 2025-02-16 | Alt-reported eBay (auction) | grade median $4,999 | OPEN
+pikachu-reverse-holo-78 | CGC 8.5 | $40 | 2024-11-06 | Alt-reported eBay (auction) | grade median $315 | OPEN
+pikachu-reverse-holo-78 | CGC 8.5 | $40 | 2024-08-19 | Alt-reported eBay (auction) | grade median $315 | OPEN
+pikachu-reverse-holo-78 | PSA 10 | $450 | 2024-08-10 | Alt-reported eBay (best offer) | grade median $4,999 | OPEN
+pikachu-reverse-holo-78 | CGC 6.5 | $13 | 2024-07-06 | Alt-reported eBay (auction) | grade median $80 | OPEN
+pikachu-reverse-holo-78 | PSA 10 | $499 | 2024-06-01 | Alt-reported eBay (auction) | grade median $4,999 | OPEN
+pikachu-reverse-holo-78 | PSA 10 | $363 | 2024-04-07 | Alt-reported eBay (auction) | grade median $4,999 | OPEN
+pikachu-reverse-holo-78 | CGC 8.5 | $50 | 2024-01-27 | Alt-reported eBay (auction) | grade median $315 | OPEN
+pikachu-reverse-holo-78 | PSA 6 | $23 | 2023-01-28 | Alt-reported eBay (auction) | grade median $250 | OPEN
