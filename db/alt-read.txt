@@ -9281,3 +9281,5 @@ eevee-japanese-card-game-legend-reviving-legends-1st-edition-reverse-holo-58 | M
 celebi-zorua-japanese-promo | MACHINE-FAIL | 2026-12-18 | no exact match in Alt search; Alt showed: nothing
 blastoise-unleashed-promo-staff-prerelease-13 | MACHINE-FAIL | 2026-12-18 | no exact match in Alt search; Alt showed: nothing
 entei-raikou-legend-japanese-reviving-legends-l2-64 | MACHINE-FAIL | 2026-12-18 | no exact match in Alt search; Alt showed: nothing
+noctowl-promo-hgss06 | ONEREAD-DONE | 2026-12-18 | replaced 5 sales (last 12 months + Alt's span per grade) with 35 from Alt; pop 18 grades
+houndoom-undaunted-reverse-holo-5 | ONEREAD-DONE | 2026-12-18 | replaced 3 sales (last 12 months + Alt's span per grade) with 28 from Alt; pop 15 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 362730 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 362785 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -66808,13 +66808,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-10-25 at $42
 
 ## 2010 Pokémon Heartgold & Soulsilver Promo Promo Noctowl #HGSS06
-`noctowl-promo-hgss06` · checked 2026-12-17 · https://alt.xyz/itm/ee4ddf73-6146-49a3-86e1-c0d8b546eaaf/sold
+`noctowl-promo-hgss06` · checked 2026-12-18 · https://alt.xyz/itm/ee4ddf73-6146-49a3-86e1-c0d8b546eaaf/sold, https://alt.xyz/itm/dcc84774-b785-4051-ad6c-535016f8baf6/sold
 
-- **PSA 7**: 1 sale, newest 2026-12-16 at $300
-- **PSA 6**: 1 sale, newest 2026-10-19 at $109
-- **PSA 3**: 1 sale, newest 2026-10-18 at $90
+- **PSA 10**: 1 sale, newest 2024-04-28 at $766
+- **PSA 9**: 3 sales, newest 2025-05-07 at $65
+- **PSA 8**: 8 sales, newest 2026-07-09 at $62
+- **PSA 7**: 8 sales, newest 2026-12-16 at $300
+- **PSA 6**: 7 sales, newest 2026-10-19 at $109
+- **PSA 3**: 2 sales, newest 2026-10-18 at $90
 - **CGC 10**: 1 sale, newest 2026-10-18 at $499
 - **CGC 8.5**: 1 sale, newest 2026-10-25 at $52
+- **CGC 8**: 2 sales, newest 2026-05-13 at $8
+- **CGC 5.5**: 1 sale, newest 2026-12-13 at $13
+- **CGC 7.5**: 1 sale, newest 2026-07-16 at $17
 
 ## 2010 Pokémon HeartGold & SoulSilver Promo Suicune #HGSS21 Holo
 `suicune-hgss-promo-hgss21-holo` · checked 2026-12-07 · -
@@ -68844,11 +68850,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 1 sale, newest 2026-11-01 at $61
 
 ## 2010 Pokémon Heartgold and Soulsilver Undaunted Reverse Holo Houndoom #5
-`houndoom-undaunted-reverse-holo-5` · checked 2026-12-17 · https://alt.xyz/itm/aa40a12a-dc3b-40f6-b699-94660b89c7de/sold
+`houndoom-undaunted-reverse-holo-5` · checked 2026-12-18 · https://alt.xyz/itm/aa40a12a-dc3b-40f6-b699-94660b89c7de/sold, https://alt.xyz/itm/01cf3a21-50e5-4f8b-95ba-1a96e2fae07a/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-06 at $499
-- **PSA 8**: 1 sale, newest 2026-10-04 at $85
-- **PSA 6**: 1 sale, newest 2026-10-09 at $60
+- **PSA 10**: 1 sale, newest 2026-04-19 at $760
+- **PSA 9**: 8 sales, newest 2026-10-06 at $499
+- **PSA 8**: 3 sales, newest 2026-10-04 at $85
+- **PSA 7**: 1 sale, newest 2025-09-28 at $18
+- **PSA 6**: 2 sales, newest 2026-10-09 at $60
+- **PSA 5**: 2 sales, newest 2026-10-01 at $35
+- **CGC 10**: 1 sale, newest 2024-12-21 at $31
+- **CGC 9**: 2 sales, newest 2026-01-06 at $48
+- **CGC 8.5**: 1 sale, newest 2026-02-22 at $25
+- **CGC 8**: 1 sale, newest 2026-03-22 at $26
+- **CGC 7.5**: 1 sale, newest 2024-12-08 at $5
+- **CGC Authentic**: 5 sales, newest 2026-10-26 at $20
 
 ## 2010 Pokémon Heartgold and Soulsilver Undaunted Reverse Holo Houndour #54
 `houndour-undaunted-reverse-holo-54` · checked 2026-12-18 · https://alt.xyz/itm/ede0b10e-b24b-474c-8f5c-27893bde0fa9/sold, https://alt.xyz/itm/b2726efc-2088-432f-a7d9-9dc033c0bcf9/sold
