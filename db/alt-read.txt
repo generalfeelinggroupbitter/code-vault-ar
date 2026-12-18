@@ -9188,3 +9188,7 @@ flareon-japanese-card-game-legend-reviving-legends-1st-edition-reverse-holo-9 | 
 uxie-lv-x-world-championships-deck-146 | ONEREAD-DONE | 2026-12-18 | replaced 5 sales (last 12 months + Alt's span per grade) with 20 from Alt; pop 10 grades
 entei-suicune-japanese-reviving-legends-1st-edition-holo-65 | ONEREAD-DONE | 2026-12-18 | replaced 17 sales (last 12 months + Alt's span per grade) with 65 from Alt; pop 28 grades
 palkia-dialga-legend-triumphant-promo-holo | ONEREAD-DONE | 2026-12-18 | replaced 6 sales (last 12 months + Alt's span per grade) with 11 from Alt; pop 10 grades
+magmar-reverse-japanese-clash-at-summit-1st-edition-reverse-holo-13 | ONEREAD-DONE | 2026-12-18 | replaced 3 sales (last 12 months + Alt's span per grade) with 8 from Alt; pop 4 grades
+smeargle-japanese-reviving-legends-l2-1st-edition-holo-62 | ONEREAD-DONE | 2026-12-18 | replaced 9 sales (last 12 months + Alt's span per grade) with 46 from Alt; pop 19 grades
+victory-medal-play-promo | ONEREAD-DONE | 2026-12-18 | replaced 9 sales (last 12 months + Alt's span per grade) with 7 from Alt; pop 9 grades
+slowking-reverse-holo-12 | ONEREAD-DONE | 2026-12-18 | replaced 2 sales (last 12 months + Alt's span per grade) with 13 from Alt; pop 15 grades

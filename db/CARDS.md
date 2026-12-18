@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 360281 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 360332 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -65885,13 +65885,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 10**: 2 sales, newest 2026-10-25 at $545
 
 ## 2010 Play! Pokémon Promos English Silver (Autumn) 2010-2011 Victory Medal
-`victory-medal-play-promo` · checked 2026-12-17 · https://alt.xyz/itm/6039e279-b5a5-4ec9-9b72-8fab5f192613/sold, https://alt.xyz/itm/bb0a21fa-89c3-49e5-874d-5b03a8396406/sold
+`victory-medal-play-promo` · checked 2026-12-18 · https://alt.xyz/itm/6039e279-b5a5-4ec9-9b72-8fab5f192613/sold, https://alt.xyz/itm/bb0a21fa-89c3-49e5-874d-5b03a8396406/sold, https://alt.xyz/itm/9f97a7d1-426e-4f0f-9289-2156b9abaf77/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-04 at $1,000
 - **CGC 10**: 5 sales, newest 2026-12-11 at $443
 - **CGC 9.5**: 1 sale, newest 2026-11-26 at $225
 - **CGC 9**: 1 sale, newest 2026-11-16 at $331
-- **CGC 7**: 1 sale, newest 2026-11-10 at $475
 
 ## 2010 Pokemoin Clash At the Summit Japanese 1st Edition Elekid #28
 `elekid-japanese-pokemoin-clash-at-summit-1st-edition-28` · checked 2026-12-17 · https://alt.xyz/itm/5e1339be-28ab-4ff5-9402-5f44305c0878/sold
@@ -69202,10 +69200,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-11-22 at $65
 
 ## 2010 Pokémon Heartgold Soulsilver Reverse Holo Slowking #12
-`slowking-reverse-holo-12` · checked 2026-12-17 · https://alt.xyz/itm/1be0f265-d1a0-48a9-a998-d3a657ce505d/sold
+`slowking-reverse-holo-12` · checked 2026-12-18 · https://alt.xyz/itm/1be0f265-d1a0-48a9-a998-d3a657ce505d/sold, https://alt.xyz/itm/d016f345-fbe8-449b-a7de-46b1bbcafcc1/sold
 
+- **PSA 9**: 2 sales, newest 2026-12-16 at $450
+- **PSA 8**: 3 sales, newest 2026-05-28 at $66
+- **PSA 7**: 1 sale, newest 2024-12-04 at $11
 - **CGC 10**: 1 sale, newest 2026-10-31 at $1,000
-- **CGC 8**: 1 sale, newest 2026-11-05 at $85
+- **CGC 8.5**: 2 sales, newest 2025-10-05 at $19
+- **CGC 8**: 2 sales, newest 2026-11-05 at $85
+- **CGC Authentic**: 2 sales, newest 2026-06-28 at $16
 
 ## 2010 Pokémon Heartgold Soulsilver Sentret #80
 `sentret-80` · checked 2026-12-17 · https://alt.xyz/itm/7fffb790-fb61-4c25-b10b-5a66aff16ae3/sold
@@ -69717,9 +69720,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-10-30 at $59
 
 ## 2010 Pokémon Japanese Clash At the Summit 1st Edition Magmar-Reverse #13
-`magmar-reverse-japanese-clash-at-summit-1st-edition-reverse-holo-13` · checked 2026-12-17 · https://alt.xyz/itm/08619127-7b58-4243-a39c-24b2ea1a58a2/sold
+`magmar-reverse-japanese-clash-at-summit-1st-edition-reverse-holo-13` · checked 2026-12-18 · https://alt.xyz/itm/08619127-7b58-4243-a39c-24b2ea1a58a2/sold, https://alt.xyz/itm/aebb2532-63fe-4e55-98a5-50e07950abcb/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-17 at $1,000
+- **PSA 10**: 6 sales, newest 2026-10-17 at $1,000
+- **PSA 8**: 1 sale, newest 2026-09-24 at $14
+- **PSA 7**: 1 sale, newest 2024-05-05 at $10
 
 ## 2010 Pokémon Japanese Clash At the Summit 1st Edition Magmortar-Reverse Foil #14
 `magmortar-reverse-foil-japanese-clash-at-summit-1st-edition-reverse-holo-14` · checked 2026-12-17 · https://alt.xyz/itm/27afe5bd-a3d2-4508-9213-8d5b10b0c2db/sold
@@ -71093,11 +71098,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 2 sales, newest 2026-10-31 at $153
 
 ## 2010 Reviving Legends - L2 Japanese Holo 1st Edition Smeargle #62
-`smeargle-japanese-reviving-legends-l2-1st-edition-holo-62` · checked 2026-12-17 · https://alt.xyz/itm/58c81d43-dd5d-4408-ae17-66c6638da5c7/sold
+`smeargle-japanese-reviving-legends-l2-1st-edition-holo-62` · checked 2026-12-18 · https://alt.xyz/itm/58c81d43-dd5d-4408-ae17-66c6638da5c7/sold, https://alt.xyz/itm/381389b9-f711-4c27-9cb6-2495ec7fdfb5/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-07 at $450
-- **PSA 9**: 1 sale, newest 2026-12-06 at $62
-- **PSA 8**: 1 sale, newest 2026-11-07 at $65
+- **PSA 10**: 10 sales, newest 2026-12-07 at $450
+- **PSA 9**: 15 sales, newest 2026-12-06 at $62
+- **PSA 8**: 5 sales, newest 2026-11-07 at $65
+- **PSA 7**: 1 sale, newest 2026-12-16 at $39
+- **PSA 6**: 1 sale, newest 2026-03-29 at $8
+- **PSA 5**: 1 sale, newest 2023-12-26 at $11
+- **CGC 10**: 4 sales, newest 2026-08-18 at $65
+- **CGC 9**: 1 sale, newest 2025-05-16 at $10
+- **CGC 8.5**: 1 sale, newest 2025-08-10 at $16
+- **CGC 8**: 2 sales, newest 2026-10-18 at $17
+- **CGC Authentic**: 1 sale, newest 2026-11-01 at $17
+- **CGC Pristine 10**: 4 sales, newest 2026-10-18 at $138
 
 ## 2010 Reviving Legends - L2 Japanese Holo Bellossom #4
 `bellossom-japanese-reviving-legends-l2-holo-4` · checked 2026-12-17 · https://alt.xyz/itm/4943ae5b-de18-4b1e-8fdd-35570d3959a1/sold
