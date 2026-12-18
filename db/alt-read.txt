@@ -9017,3 +9017,4 @@ torterra-unleashed-10 | ONEREAD-DONE | 2026-12-18 | replaced 6 sales (last 12 mo
 tropical-tidal-wave-world-championships-promo-hgss18 | ONEREAD-DONE | 2026-12-18 | replaced 4 sales (last 12 months + Alt's span per grade) with 35 from Alt; pop 9 grades
 deoxys-rayquaza-legend-undaunted-holo-90 | ONEREAD-DONE | 2026-12-18 | replaced 42 sales (last 12 months + Alt's span per grade) with 109 from Alt; pop 36 grades
 espeon-undaunted-holo-2 | ONEREAD-DONE | 2026-12-18 | replaced 48 sales (last 12 months + Alt's span per grade) with 38 from Alt; pop 20 grades
+scizor-undaunted-holo-7 | ONEREAD-DONE | 2026-12-18 | replaced 29 sales (last 12 months + Alt's span per grade) with 105 from Alt; pop 28 grades

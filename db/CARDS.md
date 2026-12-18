@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 353426 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 353502 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -68050,18 +68050,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 1 sale, newest 2022-09-14 at $57
 
 ## 2010 Pokémon Heartgold and Soulsilver Undaunted Holo Scizor #7
-`scizor-undaunted-holo-7` · checked 2026-12-17 · https://alt.xyz/itm/660d80f5-1802-4309-9260-90c7a3aac8f8/sold
+`scizor-undaunted-holo-7` · checked 2026-12-18 · https://alt.xyz/itm/660d80f5-1802-4309-9260-90c7a3aac8f8/sold, https://alt.xyz/itm/4b0c9c99-2d1a-4dbb-9cf5-b1ecf0fe877c/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-19 at $18,053
-- **PSA 9**: 2 sales, newest 2026-11-08 at $930
-- **PSA 8**: 9 sales, newest 2026-10-28 at $600
-- **PSA 7**: 6 sales, newest 2026-12-11 at $155
-- **PSA 6**: 3 sales, newest 2026-12-05 at $90
-- **PSA 5**: 1 sale, newest 2026-10-05 at $120
-- **CGC 9**: 2 sales, newest 2026-11-21 at $254
-- **CGC 8.5**: 1 sale, newest 2026-09-29 at $189
-- **BGS 8.5**: 1 sale, newest 2026-12-13 at $153
+- **PSA 10**: 16 sales, newest 2026-11-19 at $18,053
+- **PSA 9**: 16 sales, newest 2026-11-08 at $930
+- **PSA 8**: 14 sales, newest 2026-10-28 at $600
+- **PSA 7**: 14 sales, newest 2026-12-11 at $155
+- **PSA 6**: 11 sales, newest 2026-12-05 at $90
+- **PSA 5**: 2 sales, newest 2026-10-05 at $120
+- **CGC 10**: 2 sales, newest 2026-07-26 at $324
+- **CGC 9**: 6 sales, newest 2026-11-21 at $254
+- **CGC 8.5**: 11 sales, newest 2026-09-29 at $189
+- **CGC 8**: 1 sale, newest 2026-06-29 at $150
+- **BGS 9.5**: 1 sale, newest 2024-12-28 at $275
+- **BGS 9**: 2 sales, newest 2026-05-10 at $400
+- **BGS 8.5**: 2 sales, newest 2026-12-13 at $153
 - **BGS 8**: 2 sales, newest 2026-12-16 at $111
+- **CGC 5.5**: 1 sale, newest 2026-10-16 at $20
+- **CGC 6**: 1 sale, newest 2026-03-26 at $29
+- **CGC 7.5**: 2 sales, newest 2026-08-23 at $56
+- **CGC Authentic**: 1 sale, newest 2025-04-20 at $11
 
 ## 2010 Pokémon Heartgold and Soulsilver Undaunted Holo Scizor #84
 `scizor-undaunted-holo-84` · checked 2026-12-17 · https://alt.xyz/itm/1eb08589-b116-4127-a7df-4cc2f7cc4dbd/sold
