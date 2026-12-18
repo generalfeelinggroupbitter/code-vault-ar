@@ -9773,3 +9773,5 @@ regigigas-legends-awakened-reverse-holo-37 | ONEREAD-DONE | 2026-12-19 | replace
 turtwig-japanese-promo-117 | ONEREAD-DONE | 2026-12-19 | replaced 2 sales (last 12 months + Alt's span per grade) with 19 from Alt; pop 9 grades
 kingdra-legends-awakened-holo-7 | ONEREAD-DONE | 2026-12-19 | replaced 5 sales (last 12 months + Alt's span per grade) with 65 from Alt; pop 26 grades
 shaymin-lv-x-japanese-stormfront-1st-edition-holo-12 | ONEREAD-DONE | 2026-12-19 | replaced 14 sales (last 12 months + Alt's span per grade) with 36 from Alt; pop 8 grades
+gible-japanese-promo-holo-97 | ONEREAD-DONE | 2026-12-19 | replaced 4 sales (last 12 months + Alt's span per grade) with 49 from Alt; pop 20 grades
+dragonite-legends-awakened-2 | ONEREAD-DONE | 2026-12-19 | replaced 8 sales (last 12 months + Alt's span per grade) with 167 from Alt; pop 38 grades

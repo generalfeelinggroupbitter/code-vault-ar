@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 367868 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 368072 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -51715,12 +51715,39 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-12-13 at $228
 
 ## 2008 Pokémon Diamond & Pearl Legends Awakened National Championships Dragonite #2
-`dragonite-legends-awakened-2` · checked 2026-12-16 · -
+`dragonite-legends-awakened-2` · checked 2026-12-19 · https://alt.xyz/itm/ab8ee5ba-ae1a-44b2-9d6f-da54cbf1b264/sold
 
-- **PSA 9**: 1 sale, newest 2026-12-06 at $560
-- **PSA 8**: 3 sales, newest 2026-10-12 at $400
-- **PSA 7**: 3 sales, newest 2026-11-07 at $251
-- **PSA 6**: 1 sale, newest 2026-11-29 at $168
+- **PSA 10**: 4 sales, newest 2026-10-25 at $161,040
+- **PSA 9**: 16 sales, newest 2026-10-29 at $9,332
+- **PSA 8**: 14 sales, newest 2026-11-23 at $1,800
+- **PSA 7**: 16 sales, newest 2026-12-13 at $380
+- **PSA 6**: 15 sales, newest 2026-12-16 at $280
+- **PSA 5**: 15 sales, newest 2026-11-28 at $186
+- **PSA 4**: 4 sales, newest 2026-06-14 at $153
+- **PSA 3**: 3 sales, newest 2026-12-13 at $127
+- **PSA 2**: 3 sales, newest 2026-10-08 at $113
+- **PSA 1**: 7 sales, newest 2026-09-22 at $260
+- **CGC 10**: 1 sale, newest 2026-11-19 at $7,950
+- **CGC 9.5**: 1 sale, newest 2024-08-09 at $225
+- **CGC 9**: 8 sales, newest 2026-11-19 at $990
+- **CGC 8.5**: 15 sales, newest 2026-12-04 at $515
+- **CGC 8**: 9 sales, newest 2026-10-30 at $865
+- **CGC 7**: 1 sale, newest 2026-08-02 at $132
+- **BGS 9**: 2 sales, newest 2026-09-12 at $2,750
+- **BGS 8.5**: 5 sales, newest 2025-09-12 at $161
+- **BGS 8**: 2 sales, newest 2026-05-21 at $269
+- **BGS 6.5**: 1 sale, newest 2026-05-17 at $90
+- **BGS 7.5**: 2 sales, newest 2026-09-05 at $300
+- **CGC 3.5**: 1 sale, newest 2026-12-06 at $90
+- **CGC 4**: 1 sale, newest 2025-11-07 at $30
+- **CGC 4.5**: 1 sale, newest 2026-04-17 at $67
+- **CGC 5**: 2 sales, newest 2026-10-16 at $150
+- **CGC 5.5**: 1 sale, newest 2026-09-29 at $199
+- **CGC 6**: 3 sales, newest 2026-11-21 at $250
+- **CGC 6.5**: 3 sales, newest 2026-09-22 at $215
+- **CGC 7.5**: 5 sales, newest 2026-09-25 at $750
+- **CGC Authentic**: 2 sales, newest 2026-10-14 at $80
+- **PSA Authentic**: 4 sales, newest 2026-12-13 at $577
 
 ## 2008 Pokémon Diamond & Pearl Legends Awakened Politoed #12
 `politoed-legends-awakened-12` · checked 2026-12-16 · https://alt.xyz/itm/1c88ef57-154a-4728-b352-33e57f8e63ba/sold
@@ -54837,10 +54864,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2026-11-08 at $138
 
 ## 2008 Pokémon Diamond and Pearl Promo Japanese Autumn Battle Road Holo Gible #097DPP
-`gible-japanese-promo-holo-97` · checked 2026-12-16 · -
+`gible-japanese-promo-holo-97` · checked 2026-12-19 · https://alt.xyz/itm/0352a0a3-eb9b-488a-a05e-a8740f200d99/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-13 at $600
-- **PSA 9**: 2 sales, newest 2026-11-15 at $150
+- **PSA 10**: 16 sales, newest 2026-10-13 at $600
+- **PSA 9**: 16 sales, newest 2026-11-15 at $150
+- **PSA 8**: 5 sales, newest 2025-11-02 at $50
+- **PSA 7**: 3 sales, newest 2023-10-08 at $15
+- **CGC 10**: 1 sale, newest 2025-08-07 at $50
+- **CGC 9**: 3 sales, newest 2026-08-09 at $57
+- **CGC 8**: 1 sale, newest 2026-05-10 at $25
+- **CGC 7**: 1 sale, newest 2026-01-08 at $18
+- **BGS 9.5**: 1 sale, newest 2026-08-30 at $156
+- **CGC Pristine 10**: 2 sales, newest 2026-10-10 at $365
 
 ## 2008 Pokémon Diamond and Pearl Promo Japanese Card Exchange Holo Pichu #112DPP
 `pichu-japanese-promo-holo-112` · checked 2026-12-16 · https://alt.xyz/itm/9295a873-2d4d-42bc-bc34-8d9b9227844f/sold
