@@ -9256,3 +9256,5 @@ ditto-hs-triumphant-reverse-holo-17 | ONEREAD-DONE | 2026-12-18 | replaced 7 sal
 zoroark-japanese-promo-7 | ONEREAD-DONE | 2026-12-18 | replaced 2 sales (last 12 months + Alt's span per grade) with 21 from Alt; pop 5 grades
 lucario-gl-world-championships-promo-8 | ONEREAD-DONE | 2026-12-18 | replaced 2 sales (last 12 months + Alt's span per grade) with 8 from Alt; pop 12 grades
 blastoise-unleashed-reverse-holo-13 | ONEREAD-DONE | 2026-12-18 | replaced 9 sales (last 12 months + Alt's span per grade) with 46 from Alt; pop 22 grades
+gyarados-spanish-123 | ONEREAD-DONE | 2026-12-18 | replaced 2 sales (last 12 months + Alt's span per grade) with 6 from Alt; pop 7 grades
+hitmonchan-undaunted-reverse-holo-51 | ONEREAD-DONE | 2026-12-18 | replaced 2 sales (last 12 months + Alt's span per grade) with 14 from Alt; pop 12 grades

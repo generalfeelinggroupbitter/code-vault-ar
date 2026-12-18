@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 362383 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 362399 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -68799,10 +68799,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2026-11-16 at $62
 
 ## 2010 Pokémon Heartgold and Soulsilver Undaunted Reverse Holo Hitmonchan #51
-`hitmonchan-undaunted-reverse-holo-51` · checked 2026-12-17 · https://alt.xyz/itm/cf943097-40c2-477c-9fa4-20ef23dc6b45/sold
+`hitmonchan-undaunted-reverse-holo-51` · checked 2026-12-18 · https://alt.xyz/itm/cf943097-40c2-477c-9fa4-20ef23dc6b45/sold, https://alt.xyz/itm/86fcf234-4af4-4ffe-9208-c355399d3715/sold
 
-- **PSA 8**: 1 sale, newest 2026-11-02 at $338
-- **CGC 10**: 1 sale, newest 2026-11-29 at $517
+- **PSA 10**: 5 sales, newest 2026-08-15 at $1,250
+- **PSA 9**: 2 sales, newest 2024-07-01 at $34
+- **PSA 8**: 3 sales, newest 2026-11-02 at $338
+- **CGC 10**: 2 sales, newest 2026-11-29 at $517
+- **CGC 8.5**: 1 sale, newest 2026-05-03 at $34
+- **CGC Authentic**: 1 sale, newest 2025-11-16 at $7
 
 ## 2010 Pokémon Heartgold and Soulsilver Undaunted Reverse Holo Honchkrow #16
 `honchkrow-undaunted-reverse-holo-16` · checked 2026-12-17 · https://alt.xyz/itm/823aa1ac-0a14-44de-b726-39557674432c/sold
@@ -69448,10 +69452,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 7.5**: 2 sales, newest 2026-03-11 at $80
 
 ## 2010 Pokémon Heartgold Soulsilver Spanish Gyarados #123
-`gyarados-spanish-123` · checked 2026-12-17 · https://alt.xyz/itm/c1cd4c3b-6b6e-4eb8-a6b4-acfbae4c6369/sold
+`gyarados-spanish-123` · checked 2026-12-18 · https://alt.xyz/itm/c1cd4c3b-6b6e-4eb8-a6b4-acfbae4c6369/sold, https://alt.xyz/itm/c00ab6e7-36ea-420c-9f20-a22cc0b24253/sold
 
-- **CGC 9.5**: 1 sale, newest 2026-10-09 at $450
-- **CGC 9**: 1 sale, newest 2026-11-15 at $521
+- **CGC 10**: 1 sale, newest 2026-05-06 at $1,000
+- **CGC 9.5**: 2 sales, newest 2026-10-09 at $450
+- **CGC 9**: 2 sales, newest 2026-11-15 at $521
+- **CGC 8.5**: 1 sale, newest 2025-05-25 at $103
 
 ## 2010 Pokémon Heartgold Soulsilver Spanish Gyarados #4
 `gyarados-spanish-4` · checked 2026-12-17 · https://alt.xyz/itm/da6a07b5-fcc5-47aa-b879-fb2873b9da9c/sold
