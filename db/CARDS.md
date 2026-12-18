@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 364530 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 364632 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -71273,10 +71273,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-10-07 at $175
 
 ## 2010 Pokémon Reviving Legends Japanese 1st Edition Forretress #46
-`forretress-japanese-reviving-legends-1st-edition-46` · checked 2026-12-17 · https://alt.xyz/itm/f4da5510-c15d-49da-bc08-6e006e8b5da7/sold
+`forretress-japanese-reviving-legends-1st-edition-46` · checked 2026-12-18 · https://alt.xyz/itm/f4da5510-c15d-49da-bc08-6e006e8b5da7/sold, https://alt.xyz/itm/972a896e-d687-4884-bd0d-575bbc1faa80/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-09 at $249
-- **CGC 10**: 1 sale, newest 2026-10-14 at $75
+- **PSA 10**: 16 sales, newest 2026-10-09 at $249
+- **PSA 9**: 11 sales, newest 2026-10-17 at $41
+- **PSA 8**: 2 sales, newest 2023-10-22 at $15
+- **CGC 10**: 16 sales, newest 2026-11-01 at $21
+- **CGC 9.5**: 2 sales, newest 2026-04-27 at $20
+- **CGC 9**: 4 sales, newest 2026-09-17 at $17
+- **CGC 8.5**: 3 sales, newest 2026-10-23 at $16
+- **BGS 9**: 1 sale, newest 2026-10-07 at $15
+- **CGC 2.5**: 1 sale, newest 2026-08-02 at $6
+- **CGC 7.5**: 2 sales, newest 2026-12-03 at $10
 
 ## 2010 Pokémon Reviving Legends Japanese 1st Edition Holo Houndoom #043
 `houndoom-japanese-reviving-legends-1st-edition-holo-43` · checked 2026-12-18 · https://alt.xyz/itm/f772da3f-81b6-41a5-b008-a1c82bac055c/sold, https://alt.xyz/itm/b3e9dc1b-be01-43c4-9223-4128dcce7259/sold
@@ -71953,11 +71961,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2025-10-07 at $15
 
 ## 2010 Summit Pokémon Clash At the 1st Edition Japanese Drapion #52
-`drapion-japanese-summit-1st-edition-52` · checked 2026-12-17 · https://alt.xyz/itm/4037df84-6c47-4664-ac90-7723a3a5f027/sold
+`drapion-japanese-summit-1st-edition-52` · checked 2026-12-18 · https://alt.xyz/itm/4037df84-6c47-4664-ac90-7723a3a5f027/sold, https://alt.xyz/itm/b25d529a-d48d-49ea-a8ac-72d00717d3eb/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-08 at $119
-- **PSA 9**: 1 sale, newest 2026-10-28 at $90
-- **CGC 9.5**: 1 sale, newest 2026-10-14 at $55
+- **PSA 10**: 16 sales, newest 2026-12-08 at $119
+- **PSA 9**: 13 sales, newest 2026-10-28 at $90
+- **PSA 8**: 2 sales, newest 2026-02-11 at $8
+- **PSA 6**: 1 sale, newest 2024-01-14 at $7
+- **CGC 10**: 9 sales, newest 2026-09-27 at $30
+- **CGC 9.5**: 3 sales, newest 2026-10-14 at $55
+- **CGC 9**: 2 sales, newest 2026-11-08 at $19
+- **CGC 8**: 1 sale, newest 2026-11-08 at $11
+- **BGS 10**: 2 sales, newest 2024-06-09 at $50
+- **CGC Pristine 10**: 7 sales, newest 2026-09-06 at $84
 
 ## 2010 Summit Pokémon Clash At the 1st Edition Japanese Golduck #16
 `golduck-japanese-summit-1st-edition-16` · checked 2026-12-18 · https://alt.xyz/itm/7010b1f8-a6b1-4bf2-b510-b3f8a56ae14a/sold, https://alt.xyz/itm/d91875c3-25b3-4d86-ae9f-666c735534a0/sold
