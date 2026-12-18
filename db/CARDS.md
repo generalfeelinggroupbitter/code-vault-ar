@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 355889 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 355951 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -67940,18 +67940,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-12-02 at $61
 
 ## 2010 Pokémon Heartgold and Soulsilver Triumphant Holo Yanmega #98
-`yanmega-triumphant-holo-98` · checked 2026-12-17 · https://alt.xyz/itm/d305dec1-8c49-463a-bb3f-fecaa2f4e275/sold, https://alt.xyz/itm/4186724e-bd55-4750-a21e-7fdc2ac56384/sold
+`yanmega-triumphant-holo-98` · checked 2026-12-18 · https://alt.xyz/itm/d305dec1-8c49-463a-bb3f-fecaa2f4e275/sold, https://alt.xyz/itm/4186724e-bd55-4750-a21e-7fdc2ac56384/sold, https://alt.xyz/itm/9caa556d-f76a-449e-9461-068ef33ff752/sold
 
-- **PSA 10**: 12 sales, newest 2026-11-11 at $2,025
+- **PSA 10**: 16 sales, newest 2026-11-11 at $2,025
 - **PSA 9**: 16 sales, newest 2026-12-03 at $193
-- **PSA 8**: 14 sales, newest 2026-11-26 at $155
-- **PSA 7**: 5 sales, newest 2026-11-26 at $115
-- **PSA 6**: 1 sale, newest 2026-11-01 at $71
+- **PSA 8**: 16 sales, newest 2026-11-26 at $155
+- **PSA 7**: 15 sales, newest 2026-12-17 at $125
+- **PSA 6**: 12 sales, newest 2026-11-01 at $71
+- **PSA 5**: 5 sales, newest 2026-05-11 at $32
+- **PSA 4**: 1 sale, newest 2023-03-26 at $4
+- **PSA 3**: 1 sale, newest 2026-02-20 at $21
 - **PSA 1**: 1 sale, newest 2026-11-26 at $150
-- **CGC 9.5**: 3 sales, newest 2026-11-05 at $108
-- **CGC 9**: 3 sales, newest 2026-10-15 at $250
-- **CGC 8.5**: 2 sales, newest 2026-11-30 at $84
-- **BGS 9.5**: 1 sale, newest 2026-12-03 at $408
 
 ## 2010 Pokémon Heartgold and Soulsilver Triumphant Legend Holo Cresselia/Darkrai #99
 `cresselia-darkrai-triumphant-holo-99` · checked 2026-12-18 · https://alt.xyz/itm/b3bdbec7-f6b3-40a9-8a3f-2520551ea584/sold, https://alt.xyz/itm/8c20c0ea-5aea-4aed-895d-2009d4897649/sold
@@ -68329,9 +68328,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG 7.5**: 1 sale, newest 2026-02-26 at $154
 
 ## 2010 Pokémon Heartgold and Soulsilver Undaunted Magcargo #6
-`magcargo-undaunted-6` · checked 2026-12-17 · https://alt.xyz/itm/8bcaaa1e-fd92-450f-831e-3985c54da99a/sold
+`magcargo-undaunted-6` · checked 2026-12-18 · https://alt.xyz/itm/8bcaaa1e-fd92-450f-831e-3985c54da99a/sold, https://alt.xyz/itm/a116d0ad-e1c3-46e4-9e45-c681bf7f4a66/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-03 at $5,280
+- **PSA 10**: 5 sales, newest 2026-12-03 at $5,280
+- **PSA 9**: 15 sales, newest 2026-08-26 at $150
+- **PSA 8**: 14 sales, newest 2026-08-10 at $65
+- **PSA 7**: 1 sale, newest 2023-05-31 at $13
+- **PSA 6**: 2 sales, newest 2026-05-24 at $18
+- **PSA 5**: 1 sale, newest 2026-08-28 at $13
+- **PSA Authentic**: 1 sale, newest 2024-05-26 at $450
 
 ## 2010 Pokémon Heartgold and Soulsilver Undaunted Pikachu #61
 `pikachu-undaunted-61` · checked 2026-12-17 · https://alt.xyz/itm/4cf1e223-e255-4d8d-9381-54bb0a3b2e40/sold

@@ -9074,3 +9074,5 @@ dragonite-triumphant-18 | ONEREAD-DONE | 2026-12-18 | replaced 7 sales (last 12 
 raikou-japanese-legend-perfect-set-promo-holo-61 | ONEREAD-DONE | 2026-12-18 | replaced 19 sales (last 12 months + Alt's span per grade) with 82 from Alt; pop 27 grades
 drapion-triumphant-reverse-holo-4 | ONEREAD-DONE | 2026-12-18 | replaced 2 sales (last 12 months + Alt's span per grade) with 6 from Alt; pop 3 grades
 scizor-japanese-steelix-constructed-standard-deck-1st-edition-holo-8 | ONEREAD-DONE | 2026-12-18 | replaced 22 sales (last 12 months + Alt's span per grade) with 65 from Alt; pop 23 grades
+magcargo-undaunted-6 | ONEREAD-DONE | 2026-12-18 | replaced 2 sales (last 12 months + Alt's span per grade) with 39 from Alt; pop 8 grades
+yanmega-triumphant-holo-98 | ONEREAD-DONE | 2026-12-18 | replaced 58 sales (last 12 months + Alt's span per grade) with 83 from Alt; pop 10 grades
