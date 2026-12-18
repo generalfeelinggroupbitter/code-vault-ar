@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 354992 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 355092 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -69654,15 +69654,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2025-07-31 at $400
 
 ## 2010 Pokémon Legend Strength Pack Lost Link Japanese Holo Mew #018
-`mew-japanese-legend-strength-pack-lost-link-holo-18` · checked 2026-12-17 · https://alt.xyz/itm/4985efce-fca3-4b1f-bac1-336d0f23467b/sold
+`mew-japanese-legend-strength-pack-lost-link-holo-18` · checked 2026-12-18 · https://alt.xyz/itm/4985efce-fca3-4b1f-bac1-336d0f23467b/sold, https://alt.xyz/itm/1bca2986-e4c5-4ab3-908c-f1e1b1829b94/sold
 
-- **PSA 10**: 11 sales, newest 2026-12-16 at $5,015
-- **PSA 9**: 1 sale, newest 2026-11-20 at $830
-- **PSA 8**: 3 sales, newest 2026-11-04 at $565
-- **PSA 7**: 2 sales, newest 2026-11-30 at $470
-- **PSA 6**: 1 sale, newest 2026-11-16 at $399
-- **PSA 1**: 1 sale, newest 2026-12-10 at $320
+- **PSA 10**: 15 sales, newest 2026-12-16 at $5,015
+- **PSA 9**: 12 sales, newest 2026-11-20 at $830
+- **PSA 8**: 16 sales, newest 2026-11-04 at $565
+- **PSA 7**: 16 sales, newest 2026-11-30 at $470
+- **PSA 6**: 4 sales, newest 2026-11-16 at $399
+- **PSA 5**: 3 sales, newest 2026-08-30 at $299
+- **PSA 4**: 1 sale, newest 2025-11-21 at $51
+- **PSA 3**: 1 sale, newest 2025-10-19 at $42
+- **PSA 2**: 1 sale, newest 2026-08-16 at $131
+- **PSA 1**: 6 sales, newest 2026-12-10 at $320
+- **CGC 10**: 2 sales, newest 2025-10-17 at $810
 - **CGC 9**: 1 sale, newest 2026-09-30 at $899
+- **CGC 8.5**: 1 sale, newest 2025-05-25 at $98
+- **CGC 8**: 2 sales, newest 2026-09-06 at $420
+- **CGC 7**: 2 sales, newest 2025-02-25 at $75
+- **BGS 9.5**: 3 sales, newest 2025-04-20 at $210
+- **BGS 9**: 2 sales, newest 2024-11-24 at $135
+- **BGS 8.5**: 1 sale, newest 2023-12-24 at $98
+- **BGS 8**: 1 sale, newest 2026-08-22 at $405
+- **CGC 7.5**: 3 sales, newest 2026-08-03 at $335
 
 ## 2010 Pokémon Legend Tyranitar Constructed Standard Deck 1st Edition Japanese Hitmonlee #001
 `hitmonlee-japanese-legend-tyranitar-constructed-standard-deck-1st-edition-1` · checked 2026-12-17 · https://alt.xyz/itm/0cf0f13c-b126-44af-a630-53ec4e177d7b/sold
@@ -70323,11 +70336,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 2 sales, newest 2026-10-15 at $60
 
 ## 2010 Pokémon World Championships Promo Japanese Tropical Tidal Wave #LP
-`tropical-tidal-wave-japanese-world-championships-promo-lp` · checked 2026-12-17 · https://alt.xyz/itm/0830b790-2ef1-4087-9daf-e8c0809c9bc1/sold
+`tropical-tidal-wave-japanese-world-championships-promo-lp` · checked 2026-12-18 · https://alt.xyz/itm/0830b790-2ef1-4087-9daf-e8c0809c9bc1/sold, https://alt.xyz/itm/da4e9802-9990-4e69-9eec-6af99ae09399/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-18 at $6,600
-- **PSA 9**: 1 sale, newest 2026-11-15 at $1,770
-- **PSA 7**: 1 sale, newest 2026-09-28 at $1,500
+- **PSA 10**: 15 sales, newest 2026-10-18 at $6,600
+- **PSA 9**: 11 sales, newest 2026-11-15 at $1,770
+- **PSA 8**: 2 sales, newest 2022-12-23 at $886
+- **PSA 7**: 2 sales, newest 2026-09-28 at $1,500
 
 ## 2010 Pokémon World Championships Promo Luxchomp of the Spirit Garchomp C Lv X #145
 `garchomp-c-lv-x-world-championships-promo-145` · checked 2026-12-17 · https://alt.xyz/itm/15d864fc-fe86-4d6d-bcbe-8d3dfd66a11c/sold
