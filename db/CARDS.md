@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 364632 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 364718 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -66038,10 +66038,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2026-11-12 at $143
 
 ## 2010 Pokémon Black and White Promo Japanese Spring Battle Carnival Kyurem #150BWP
-`kyurem-japanese-promo-150` · checked 2026-12-17 · https://alt.xyz/itm/445da494-c390-4d06-985f-15210a12584e/sold
+`kyurem-japanese-promo-150` · checked 2026-12-18 · https://alt.xyz/itm/445da494-c390-4d06-985f-15210a12584e/sold, https://alt.xyz/itm/5ea9efce-8d98-46d5-b641-4bb3f2b21b83/sold
 
-- **PSA 9**: 1 sale, newest 2026-11-12 at $242
-- **CGC 9.5**: 1 sale, newest 2026-10-25 at $118
+- **PSA 10**: 16 sales, newest 2026-09-06 at $492
+- **PSA 9**: 11 sales, newest 2026-11-12 at $242
+- **PSA 8**: 4 sales, newest 2026-06-14 at $97
+- **CGC 9.5**: 2 sales, newest 2026-10-25 at $118
+- **CGC 8.5**: 2 sales, newest 2026-05-05 at $93
 
 ## 2010 Pokémon Black and White Promo Japanese White Collection 15th Anniversary Zekrom #055
 `zekrom-japanese-promo-55` · checked 2026-12-18 · https://alt.xyz/itm/21df4355-f6d7-462a-bc7d-6b7dfa5cc1c7/sold, https://alt.xyz/itm/8d5d35a2-c8ab-48db-8981-5cceebb91034/sold
@@ -68387,10 +68390,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-09-25 at $1,500
 
 ## 2010 Pokémon Heartgold and Soulsilver Triumphant Holo Prerelease Staff Electivire #20
-`electivire-triumphant-staff-prerelease-holo-20` · checked 2026-12-17 · https://alt.xyz/itm/83675de4-1ae7-4a2f-bd34-83aa4e627319/sold
+`electivire-triumphant-staff-prerelease-holo-20` · checked 2026-12-18 · https://alt.xyz/itm/83675de4-1ae7-4a2f-bd34-83aa4e627319/sold, https://alt.xyz/itm/d9c03cab-b3d2-47c8-913d-931b273bc07f/sold
 
-- **PSA 8**: 3 sales, newest 2026-11-14 at $140
-- **PSA 7**: 1 sale, newest 2026-10-03 at $205
+- **PSA 10**: 16 sales, newest 2026-05-31 at $1,980
+- **PSA 9**: 16 sales, newest 2026-09-10 at $600
+- **PSA 8**: 16 sales, newest 2026-11-14 at $140
+- **PSA 7**: 8 sales, newest 2026-10-03 at $205
+- **PSA 6**: 1 sale, newest 2024-10-03 at $35
 
 ## 2010 Pokémon Heartgold and Soulsilver Triumphant Holo Solrock #9
 `solrock-triumphant-holo-9` · checked 2026-12-18 · https://alt.xyz/itm/2be4da43-cef4-4111-8357-e10ff4d6c1c7/sold, https://alt.xyz/itm/a605f81e-e436-41a7-ba44-3add67d8f328/sold
