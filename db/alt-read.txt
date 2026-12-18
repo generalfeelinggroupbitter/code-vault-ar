@@ -9037,3 +9037,5 @@ jirachi-unleashed-holo-1 | ONEREAD-DONE | 2026-12-18 | replaced 9 sales (last 12
 altaria-hs-triumphant-holo-2 | ONEREAD-DONE | 2026-12-18 | replaced 15 sales (last 12 months + Alt's span per grade) with 70 from Alt; pop 22 grades
 gengar-japanese-legend-strength-pack-lost-link-holo-15 | ONEREAD-DONE | 2026-12-18 | replaced 31 sales (last 12 months + Alt's span per grade) with 91 from Alt; pop 31 grades
 tyranitar-japanese-constructed-standard-deck-1st-edition-9 | ONEREAD-DONE | 2026-12-18 | replaced 7 sales (last 12 months + Alt's span per grade) with 15 from Alt; pop 4 grades
+aggron-triumphant-holo-1 | ONEREAD-DONE | 2026-12-18 | replaced 16 sales (last 12 months + Alt's span per grade) with 83 from Alt; pop 21 grades
+poliwrath-holo-unleashed-staff-holo-21 | ONEREAD-DONE | 2026-12-18 | replaced 3 sales (last 12 months + Alt's span per grade) with 7 from Alt; pop 6 grades

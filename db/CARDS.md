@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 354615 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 354686 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -67122,10 +67122,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-10-12 at $65
 
 ## 2010 Pokémon Heartgold & Soulsilver Unleashed Crosshatch-2010 Regional Championships Staff Poliwrath-Holo #21
-`poliwrath-holo-unleashed-staff-holo-21` · checked 2026-12-17 · https://alt.xyz/itm/c2ca3e1f-5cd5-40d9-bdbe-bac67d51d5ce/sold
+`poliwrath-holo-unleashed-staff-holo-21` · checked 2026-12-18 · https://alt.xyz/itm/c2ca3e1f-5cd5-40d9-bdbe-bac67d51d5ce/sold, https://alt.xyz/itm/e8aa84a1-9e1d-42a7-b71b-ce2e51e28367/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-22 at $4,080
+- **PSA 10**: 4 sales, newest 2026-11-22 at $4,080
+- **PSA 9**: 1 sale, newest 2023-12-26 at $50
 - **PSA 6**: 1 sale, newest 2026-10-25 at $510
+- **PSA 5**: 1 sale, newest 2026-03-29 at $158
 
 ## 2010 Pokémon Heartgold & Soulsilver Unleashed German Holo Despotar #88
 `despotar-unleashed-german-holo-88` · checked 2026-12-17 · https://alt.xyz/itm/3ccdc35c-0174-4d3a-be96-ebeaa3d700dc/sold
@@ -67751,15 +67753,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 4.5**: 1 sale, newest 2026-11-15 at $336
 
 ## 2010 Pokémon Heartgold and Soulsilver Triumphant Holo Aggron #1
-`aggron-triumphant-holo-1` · checked 2026-12-17 · https://alt.xyz/itm/e1942082-90e7-4928-9607-d5e47055bba2/sold
+`aggron-triumphant-holo-1` · checked 2026-12-18 · https://alt.xyz/itm/e1942082-90e7-4928-9607-d5e47055bba2/sold, https://alt.xyz/itm/1c4aeecf-f6a7-46b2-8dcf-14ada0768500/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-19 at $7,500
-- **PSA 9**: 5 sales, newest 2026-11-15 at $151
-- **PSA 8**: 1 sale, newest 2026-10-09 at $85
-- **CGC 10**: 1 sale, newest 2026-10-19 at $499
-- **CGC 9.5**: 1 sale, newest 2026-11-28 at $140
+- **PSA 10**: 14 sales, newest 2026-11-19 at $7,500
+- **PSA 9**: 16 sales, newest 2026-11-15 at $151
+- **PSA 8**: 15 sales, newest 2026-10-09 at $85
+- **PSA 7**: 3 sales, newest 2026-04-29 at $26
+- **PSA 6**: 2 sales, newest 2026-11-16 at $23
+- **PSA 5**: 1 sale, newest 2026-09-23 at $15
+- **CGC 10**: 4 sales, newest 2026-10-19 at $499
+- **CGC 9.5**: 7 sales, newest 2026-11-28 at $140
+- **CGC 9**: 6 sales, newest 2026-10-05 at $40
+- **CGC 8.5**: 5 sales, newest 2026-11-29 at $36
+- **CGC 8**: 2 sales, newest 2026-10-16 at $40
+- **CGC 7**: 1 sale, newest 2025-08-20 at $15
 - **BGS 9.5**: 1 sale, newest 2026-09-30 at $203
 - **BGS 9**: 2 sales, newest 2026-12-08 at $54
+- **BGS 8.5**: 1 sale, newest 2026-01-24 at $25
+- **CGC Authentic**: 3 sales, newest 2026-12-06 at $12
 
 ## 2010 Pokémon Heartgold and Soulsilver Triumphant Holo Celebi #3
 `celebi-triumphant-holo-3` · checked 2026-12-17 · https://alt.xyz/itm/27d490ad-15af-43d5-8f83-a5806a840198/sold

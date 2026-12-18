@@ -1243,3 +1243,5 @@ dialga-palkia-triumphant-holo-101 | BGS 9 | $44 | 2024-05-19 | Alt-reported PWCC
 dialga-palkia-triumphant-holo-101 | PSA 6 | $20 | 2023-04-23 | Alt-reported eBay (auction) | grade median $84 | OPEN
 kyogre-japanese-legendary-present-campaign-promo-holo-71 | PSA 8 | $66 | 2023-10-29 | Alt-reported eBay (auction) | grade median $330 | OPEN
 gliscor-undaunted-holo-4 | PSA 8 | $4 | 2024-06-30 | Alt-reported eBay (auction) | grade median $29 | OPEN
+poliwrath-holo-unleashed-staff-holo-21 | PSA 10 | $320 | 2023-02-18 | Alt-reported eBay (best offer) | grade median $2,200 | OPEN
+poliwrath-holo-unleashed-staff-holo-21 | PSA 10 | $266 | 2022-08-25 | Alt-reported eBay (auction) | grade median $2,200 | OPEN
