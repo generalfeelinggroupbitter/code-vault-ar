@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 354271 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 354335 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -65970,10 +65970,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9.5**: 1 sale, newest 2026-10-25 at $118
 
 ## 2010 Pokémon Black and White Promo Japanese White Collection 15th Anniversary Zekrom #055
-`zekrom-japanese-promo-55` · checked 2026-12-17 · https://alt.xyz/itm/21df4355-f6d7-462a-bc7d-6b7dfa5cc1c7/sold
+`zekrom-japanese-promo-55` · checked 2026-12-18 · https://alt.xyz/itm/21df4355-f6d7-462a-bc7d-6b7dfa5cc1c7/sold, https://alt.xyz/itm/8d5d35a2-c8ab-48db-8981-5cceebb91034/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-10 at $10,801
-- **PSA 9**: 1 sale, newest 2026-09-27 at $5,040
+- **PSA 10**: 15 sales, newest 2026-12-10 at $10,801
+- **PSA 9**: 4 sales, newest 2026-09-27 at $5,040
+- **PSA 8**: 1 sale, newest 2024-05-18 at $134
+- **PSA 7**: 1 sale, newest 2024-08-04 at $900
+- **PSA 6**: 1 sale, newest 2023-09-25 at $610
+- **CGC 10**: 1 sale, newest 2026-09-08 at $4,650
+- **CGC 8**: 1 sale, newest 2025-05-25 at $1,200
+- **BGS 10**: 1 sale, newest 2024-09-12 at $5,400
 
 ## 2010 Pokémon Black and White Promo Mewtwo Vs Genesect Deck Kit Purchase Japanese Shaymin #233BWP
 `shaymin-japanese-mewtwo-vs-genesect-deck-kit-purchase-promo-233` · checked 2026-12-17 · https://alt.xyz/itm/23bc5af4-819a-4789-8bb4-282765d9d5d1/sold
@@ -69601,12 +69607,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 3 sales, newest 2026-11-25 at $369
 
 ## 2010 Pokémon Legendary Pokémon Present Campaign Promo Japanese Holo Groudon #072LP
-`groudon-japanese-legendary-present-campaign-promo-holo-72` · checked 2026-12-17 · https://alt.xyz/itm/0e1a2bbc-5929-4551-bc15-dfe5feec668c/sold
+`groudon-japanese-legendary-present-campaign-promo-holo-72` · checked 2026-12-18 · https://alt.xyz/itm/0e1a2bbc-5929-4551-bc15-dfe5feec668c/sold, https://alt.xyz/itm/2e4ed1e5-e096-4159-85fa-1d27c90408f4/sold
 
-- **PSA 10**: 10 sales, newest 2026-12-13 at $6,300
-- **PSA 9**: 5 sales, newest 2026-12-01 at $1,550
-- **PSA 5**: 1 sale, newest 2026-11-29 at $900
-- **CGC 6**: 1 sale, newest 2026-10-30 at $402
+- **PSA 10**: 14 sales, newest 2026-12-13 at $6,300
+- **PSA 9**: 15 sales, newest 2026-12-01 at $1,550
+- **PSA 8**: 10 sales, newest 2025-11-18 at $150
+- **PSA 7**: 5 sales, newest 2026-07-19 at $493
+- **PSA 5**: 2 sales, newest 2026-11-29 at $900
+- **PSA 4**: 1 sale, newest 2026-08-16 at $224
+- **CGC 10**: 3 sales, newest 2024-07-04 at $375
+- **BGS 9.5**: 3 sales, newest 2025-11-09 at $456
+- **BGS 8.5**: 1 sale, newest 2023-08-13 at $133
+- **BGS 5.5**: 1 sale, newest 2025-03-02 at $54
+- **CGC 6**: 2 sales, newest 2026-10-30 at $402
+- **CGC Pristine 10**: 2 sales, newest 2026-09-27 at $5,520
+- **PSA 8.5**: 1 sale, newest 2024-05-12 at $120
 
 ## 2010 Pokémon Legendary Pokémon Present Campaign Promo Japanese Holo Palkia #073
 `palkia-japanese-legendary-present-campaign-promo-holo-73` · checked 2026-12-17 · https://alt.xyz/itm/12056e94-d843-4b60-8ab2-32c525f7212f/sold

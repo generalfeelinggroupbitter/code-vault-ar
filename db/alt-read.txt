@@ -9029,3 +9029,5 @@ cresselia-darkrai-triumphant-holo-99 | ONEREAD-DONE | 2026-12-18 | replaced 32 s
 politoed-unleashed-holo-7 | ONEREAD-DONE | 2026-12-18 | replaced 10 sales (last 12 months + Alt's span per grade) with 61 from Alt; pop 21 grades
 deoxys-japanese-legendary-present-campaign-promo-holo-76 | ONEREAD-DONE | 2026-12-18 | replaced 21 sales (last 12 months + Alt's span per grade) with 63 from Alt; pop 17 grades
 dialga-palkia-triumphant-holo-101 | ONEREAD-DONE | 2026-12-18 | replaced 43 sales (last 12 months + Alt's span per grade) with 143 from Alt; pop 32 grades
+groudon-japanese-legendary-present-campaign-promo-holo-72 | ONEREAD-DONE | 2026-12-18 | replaced 17 sales (last 12 months + Alt's span per grade) with 60 from Alt; pop 29 grades
+zekrom-japanese-promo-55 | ONEREAD-DONE | 2026-12-18 | replaced 4 sales (last 12 months + Alt's span per grade) with 25 from Alt; pop 12 grades
