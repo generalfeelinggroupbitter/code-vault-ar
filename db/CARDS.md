@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 365667 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 365956 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -65828,9 +65828,42 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 4 sales, newest 2026-10-14 at $68
 
 ## 2010 Heartgold & Soulsilver English Holo Azumarill #2
-`azumarill-holo-2` · checked 2026-12-17 · https://alt.xyz/itm/275910ef-a7ef-46ab-9dc5-c686e112620b/sold
+`azumarill-holo-2` · checked 2026-12-19 · https://alt.xyz/itm/275910ef-a7ef-46ab-9dc5-c686e112620b/sold, https://alt.xyz/itm/8b03681d-f8e0-414c-938a-495fa81404a5/sold
 
-- **PSA 8**: 2 sales, newest 2026-10-12 at $169
+- **PSA 10**: 13 sales, newest 2026-11-05 at $5,910
+- **PSA 9**: 16 sales, newest 2026-11-16 at $163
+- **PSA 8**: 16 sales, newest 2026-12-13 at $47
+- **PSA 7**: 16 sales, newest 2026-12-15 at $50
+- **PSA 6**: 16 sales, newest 2026-11-10 at $21
+- **PSA 5**: 16 sales, newest 2026-11-16 at $60
+- **PSA 4**: 14 sales, newest 2026-10-29 at $28
+- **PSA 3**: 5 sales, newest 2026-07-29 at $19
+- **PSA 2**: 2 sales, newest 2026-11-24 at $250
+- **PSA 1**: 5 sales, newest 2026-11-18 at $64
+- **CGC 10**: 15 sales, newest 2026-10-25 at $348
+- **CGC 9.5**: 12 sales, newest 2026-11-01 at $84
+- **CGC 9**: 15 sales, newest 2026-12-11 at $99
+- **CGC 8.5**: 16 sales, newest 2026-12-06 at $77
+- **CGC 8**: 16 sales, newest 2026-10-21 at $65
+- **CGC 7**: 7 sales, newest 2026-11-15 at $37
+- **BGS 9**: 6 sales, newest 2026-12-06 at $73
+- **BGS 8.5**: 3 sales, newest 2026-08-17 at $19
+- **BGS 8**: 5 sales, newest 2026-07-21 at $38
+- **BGS 6**: 1 sale, newest 2026-10-15 at $30
+- **BGS 7**: 2 sales, newest 2026-12-11 at $117
+- **CGC 3.5**: 2 sales, newest 2026-09-13 at $17
+- **CGC 4.5**: 2 sales, newest 2026-07-05 at $22
+- **CGC 5.5**: 2 sales, newest 2025-04-14 at $15
+- **CGC 6**: 7 sales, newest 2026-12-09 at $30
+- **CGC 6.5**: 6 sales, newest 2026-09-20 at $20
+- **CGC 7.5**: 11 sales, newest 2025-09-20 at $20
+- **CGC Authentic**: 2 sales, newest 2026-07-12 at $16
+- **PSA 8.5**: 6 sales, newest 2026-11-17 at $100
+- **SGC 1**: 1 sale, newest 2026-11-13 at $31
+- **SGC 6**: 1 sale, newest 2024-02-10 at $15
+- **SGC 8.5**: 3 sales, newest 2024-09-27 at $30
+- **SGC 9**: 1 sale, newest 2026-04-10 at $35
+- **TAG 9**: 2 sales, newest 2026-10-29 at $126
 
 ## 2010 Heartgold & Soulsilver English Holo Ninetales #7
 `ninetales-holo-7` · checked 2026-12-18 · https://alt.xyz/itm/0e8f19a5-1f48-4c04-a720-d1f551b257db/sold, https://alt.xyz/itm/673a39a2-c9f9-4cd6-b701-d83e9a2987e2/sold
@@ -72078,12 +72111,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 2 sales, newest 2023-11-26 at $850
 
 ## 2010 Star Pokémon Hs Black Promos Wobbuffet #HGSS4
-`wobbuffet-star-promo-hgss4` · checked 2026-12-17 · https://alt.xyz/itm/a785a1a6-3e7b-420a-89f4-252539f5e7cf/sold
+`wobbuffet-star-promo-hgss4` · checked 2026-12-19 · https://alt.xyz/itm/a785a1a6-3e7b-420a-89f4-252539f5e7cf/sold, https://alt.xyz/itm/6eb86a6d-fe16-4030-aa08-3fac77281e9a/sold
 
-- **PSA 8**: 1 sale, newest 2026-10-08 at $130
+- **PSA 10**: 1 sale, newest 2022-06-13 at $513
+- **PSA 9**: 5 sales, newest 2026-03-08 at $38
+- **PSA 8**: 8 sales, newest 2026-10-08 at $130
+- **PSA 6**: 2 sales, newest 2025-09-18 at $13
+- **PSA 5**: 2 sales, newest 2021-10-30 at $11
 - **PSA 1**: 1 sale, newest 2026-11-25 at $125
-- **CGC 8**: 1 sale, newest 2026-11-01 at $170
-- **BGS 9**: 1 sale, newest 2026-10-05 at $109
+- **CGC 9**: 2 sales, newest 2026-02-07 at $25
+- **CGC 8**: 3 sales, newest 2026-11-01 at $170
+- **BGS 9**: 2 sales, newest 2026-10-05 at $109
+- **BGS 8.5**: 1 sale, newest 2026-09-03 at $16
+- **CGC 6**: 1 sale, newest 2026-02-28 at $10
+- **CGC 7.5**: 1 sale, newest 2025-01-11 at $6
+- **CGC Authentic**: 3 sales, newest 2026-02-15 at $12
 
 ## 2010 Star Pokémon TCG Black Promos Entei Cracked Ice/(Fall '10 Collector's Tin Exclusive) #4
 `entei-cracked-ice-fall-10-collectors-tin-exclusive-star-promo-cracked-ice-4` · checked 2026-12-18 · https://alt.xyz/itm/f21ad23a-38ca-4963-81f5-d36779481ec3/sold, https://alt.xyz/itm/982a343b-337a-46e9-96c4-ff828238549b/sold

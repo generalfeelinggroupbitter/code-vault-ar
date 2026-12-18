@@ -1411,3 +1411,7 @@ manaphy-unleashed-3 | PSA 10 | $25 | 2026-05-08 | Alt-reported PWCC/Fanatics Col
 manaphy-unleashed-3 | PSA 10 | $11 | 2026-03-29 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $222 | OPEN
 manaphy-unleashed-3 | CGC 9.5 | $28 | 2025-12-06 | Alt-reported eBay (auction) | grade median $115 | OPEN
 manaphy-unleashed-3 | PSA 8 | $4 | 2024-06-30 | Alt-reported eBay (auction) | grade median $18 | OPEN
+wobbuffet-star-promo-hgss4 | CGC 8 | $11 | 2026-02-22 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $45 | OPEN
+wobbuffet-star-promo-hgss4 | PSA 8 | $2 | 2024-04-28 | Alt-reported eBay (auction) | grade median $14 | OPEN
+azumarill-holo-2 | PSA 1 | $12 | 2026-05-20 | Alt-reported eBay (auction) | grade median $60 | OPEN
+azumarill-holo-2 | PSA 4 | $3 | 2022-06-25 | Alt-reported eBay (auction) | grade median $15 | OPEN
