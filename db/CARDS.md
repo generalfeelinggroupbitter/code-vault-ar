@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 355585 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 355736 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -67631,21 +67631,33 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-11-17 at $510
 
 ## 2010 Pokémon Heartgold and Soulsilver Promo Holo Suicune #HGSS21
-`suicune-promo-holo-hgss21` · checked 2026-12-17 · https://alt.xyz/itm/f27787bb-f734-42d0-8594-9336ee90cbb2/sold
+`suicune-promo-holo-hgss21` · checked 2026-12-18 · https://alt.xyz/itm/f27787bb-f734-42d0-8594-9336ee90cbb2/sold, https://alt.xyz/itm/3526d19a-7bc1-43df-b1ac-30c67cd936b7/sold
 
-- **PSA 9**: 5 sales, newest 2026-12-10 at $3,360
-- **PSA 8**: 9 sales, newest 2026-12-13 at $630
-- **PSA 7**: 12 sales, newest 2026-12-13 at $222
-- **PSA 6**: 5 sales, newest 2026-12-16 at $145
-- **PSA 5**: 1 sale, newest 2026-12-08 at $81
-- **PSA 1**: 5 sales, newest 2026-12-06 at $108
-- **CGC 8.5**: 1 sale, newest 2026-09-21 at $100
-- **CGC 8**: 2 sales, newest 2026-11-19 at $189
-- **CGC 7**: 1 sale, newest 2026-11-18 at $150
-- **CGC 5**: 1 sale, newest 2026-11-24 at $130
-- **CGC 6**: 1 sale, newest 2026-11-15 at $62
-- **CGC 6.5**: 2 sales, newest 2026-12-07 at $139
-- **CGC 7.5**: 2 sales, newest 2026-10-05 at $161
+- **PSA 9**: 16 sales, newest 2026-12-10 at $3,360
+- **PSA 8**: 16 sales, newest 2026-12-13 at $630
+- **PSA 7**: 15 sales, newest 2026-12-13 at $223
+- **PSA 6**: 15 sales, newest 2026-12-16 at $145
+- **PSA 5**: 15 sales, newest 2026-12-08 at $81
+- **PSA 4**: 1 sale, newest 2025-02-16 at $16
+- **PSA 3**: 1 sale, newest 2025-09-03 at $33
+- **PSA 2**: 3 sales, newest 2026-12-11 at $41
+- **PSA 1**: 15 sales, newest 2026-12-06 at $108
+- **CGC 9**: 2 sales, newest 2026-04-26 at $250
+- **CGC 8.5**: 16 sales, newest 2026-09-21 at $100
+- **CGC 8**: 13 sales, newest 2026-11-19 at $189
+- **CGC 7**: 9 sales, newest 2026-11-18 at $150
+- **BGS 8.5**: 2 sales, newest 2025-06-29 at $56
+- **BGS 8**: 3 sales, newest 2025-11-24 at $100
+- **CGC 4.5**: 1 sale, newest 2026-11-25 at $21
+- **CGC 5**: 3 sales, newest 2026-11-24 at $130
+- **CGC 5.5**: 3 sales, newest 2026-08-09 at $24
+- **CGC 6**: 3 sales, newest 2026-11-15 at $62
+- **CGC 6.5**: 6 sales, newest 2026-12-07 at $139
+- **CGC 7.5**: 5 sales, newest 2026-10-05 at $161
+- **CGC Authentic**: 1 sale, newest 2026-02-03 at $25
+- **PSA 8.5**: 1 sale, newest 2022-02-21 at $125
+- **SGC 7**: 1 sale, newest 2023-07-12 at $20
+- **SGC 8.5**: 2 sales, newest 2023-08-14 at $45
 
 ## 2010 Pokémon Heartgold and Soulsilver Promo Typhlosion #HGSS9
 `typhlosion-promo-hgss9` · checked 2026-12-17 · https://alt.xyz/itm/f33503e7-6ad8-4fe2-82ae-6587cc68920e/sold
@@ -69929,10 +69941,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 2 sales, newest 2026-10-24 at $960
 
 ## 2010 Pokémon Promo Challenge Battle Winner Japanese Lapras #058LP
-`lapras-japanese-challenge-battle-winner-promo-58` · checked 2026-12-17 · https://alt.xyz/itm/a6d570c8-6b97-454e-8592-87b3d70f94ba/sold
+`lapras-japanese-challenge-battle-winner-promo-58` · checked 2026-12-18 · https://alt.xyz/itm/a6d570c8-6b97-454e-8592-87b3d70f94ba/sold, https://alt.xyz/itm/7c5184d7-9d29-4491-8867-f2716d8f2315/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-11 at $5,640
-- **PSA 9**: 2 sales, newest 2026-10-25 at $820
+- **PSA 10**: 11 sales, newest 2026-10-11 at $5,640
+- **PSA 9**: 16 sales, newest 2026-10-25 at $820
+- **PSA 8**: 5 sales, newest 2026-09-06 at $468
+- **BGS 9**: 1 sale, newest 2024-12-22 at $138
 
 ## 2010 Pokémon Promo Design Contest Japanese Pucchigmi Winner Miho Sugano Illusion's Zorua
 `illusions-zorua-japanese-design-contest-promo` · checked 2026-12-18 · https://alt.xyz/itm/e8eb701f-97d5-4ffd-9867-445f2b126434/sold, https://alt.xyz/itm/95ef7b08-1ee7-4604-8908-88186e5292be/sold, https://alt.xyz/itm/49de720c-6e9e-4d9f-bd46-d01e4f6ab241/sold
