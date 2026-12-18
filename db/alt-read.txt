@@ -9343,3 +9343,13 @@ gothitelle-holo-japanese-holo-28 | ONEREAD-DONE | 2026-12-18 | replaced 2 sales 
 nidoqueen-hs-triumphant-reverse-holo-28 | ONEREAD-DONE | 2026-12-18 | replaced 4 sales (last 12 months + Alt's span per grade) with 18 from Alt; pop 12 grades
 scyther-undaunted-reverse-holo-65 | ONEREAD-DONE | 2026-12-18 | replaced 2 sales (last 12 months + Alt's span per grade) with 17 from Alt; pop 19 grades
 zoroark-lgndry-pkmn-japanese-promo | ONEREAD-DONE | 2026-12-18 | replaced 2 sales (last 12 months + Alt's span per grade) with 2 from Alt; pop 8 grades
+meganium-promo-26b123 | MACHINE-FAIL | 2026-12-18 | no exact match in Alt search; Alt showed: nothing
+porygon-legend-promo-77 | MACHINE-FAIL | 2026-12-18 | no exact match in Alt search; Alt showed: nothing
+jumpluff-holo-6 | MACHINE-FAIL | 2026-12-18 | no exact match in Alt search; Alt showed: nothing
+gastly-japanese-card-game-legend-lost-link-enhanced-expansion-pack-13 | MACHINE-FAIL | 2026-12-18 | no exact match in Alt search; Alt showed: nothing
+groudon-legend-kyogre-japanese-clash-at-summit-l3-1st-edition-71 | MACHINE-FAIL | 2026-12-18 | no exact match in Alt search; Alt showed: nothing
+smeargle-undaunted-reverse-holo-8 | MACHINE-FAIL | 2026-12-18 | no exact match in Alt search; Alt showed: nothing
+porygon-z-japanese-clash-at-summit-l3-1st-edition-holo-67 | MACHINE-FAIL | 2026-12-18 | no exact match in Alt search; Alt showed: nothing
+blissey-prime-spanish-106 | MACHINE-FAIL | 2026-12-18 | no exact match in Alt search; Alt showed: nothing
+togetic-japanese-card-game-legend-reviving-legends-1st-edition-reverse-holo-60 | MACHINE-FAIL | 2026-12-18 | no exact match in Alt search; Alt showed: nothing
+magmortar-unleashed-cracked-ice-2 | MACHINE-FAIL | 2026-12-18 | no exact match in Alt search; Alt showed: nothing
