@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 362301 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 362321 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -69614,15 +69614,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-10-04 at $59
 
 ## 2010 Pokémon Hs Triumphant Reverse Holo Ditto #17
-`ditto-hs-triumphant-reverse-holo-17` · checked 2026-12-17 · https://alt.xyz/itm/b47cb28b-80dd-4e15-98d6-a747b91c315e/sold
+`ditto-hs-triumphant-reverse-holo-17` · checked 2026-12-18 · https://alt.xyz/itm/b47cb28b-80dd-4e15-98d6-a747b91c315e/sold, https://alt.xyz/itm/940ad636-0340-466b-93fd-26fdc6832e6b/sold
 
-- **PSA 9**: 1 sale, newest 2026-09-27 at $564
-- **PSA 8**: 1 sale, newest 2026-09-28 at $220
-- **PSA 7**: 1 sale, newest 2026-12-07 at $176
+- **PSA 10**: 1 sale, newest 2024-12-22 at $200
+- **PSA 9**: 3 sales, newest 2026-09-27 at $564
+- **PSA 8**: 9 sales, newest 2026-09-28 at $220
+- **PSA 7**: 5 sales, newest 2026-12-07 at $176
 - **PSA 5**: 1 sale, newest 2026-09-30 at $78
 - **CGC 9**: 1 sale, newest 2026-10-19 at $349
+- **CGC 8.5**: 2 sales, newest 2025-08-28 at $65
+- **CGC 8**: 1 sale, newest 2025-08-28 at $25
 - **BGS 8**: 1 sale, newest 2026-10-08 at $150
-- **CGC 7.5**: 1 sale, newest 2026-11-25 at $95
+- **CGC 7.5**: 2 sales, newest 2026-11-25 at $95
+- **CGC Authentic**: 1 sale, newest 2026-04-19 at $49
 
 ## 2010 Pokémon Hs Triumphant Reverse Holo Dragonite #18
 `dragonite-hs-triumphant-reverse-holo-18` · checked 2026-12-18 · https://alt.xyz/itm/6823f72e-a263-439e-ba7a-cb145c6f57e2/sold, https://alt.xyz/itm/77de326f-5d87-44e8-995a-eabb97382833/sold
