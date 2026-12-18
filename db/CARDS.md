@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 359277 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 359324 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -66358,11 +66358,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-11-15 at $102
 
 ## 2010 Pokémon Clash At the Summit Japanese Holo 1st Edition Machamp #45
-`machamp-japanese-clash-at-summit-1st-edition-holo-45` · checked 2026-12-17 · https://alt.xyz/itm/54b93b55-e4b8-451c-b4ca-5a9018d4480e/sold
+`machamp-japanese-clash-at-summit-1st-edition-holo-45` · checked 2026-12-18 · https://alt.xyz/itm/54b93b55-e4b8-451c-b4ca-5a9018d4480e/sold, https://alt.xyz/itm/32d1cfea-b173-4b18-a99d-1fac9367c250/sold
 
-- **PSA 10**: 9 sales, newest 2026-11-22 at $750
-- **PSA 9**: 1 sale, newest 2026-09-25 at $180
-- **PSA 8**: 1 sale, newest 2026-12-05 at $100
+- **PSA 10**: 14 sales, newest 2026-11-22 at $750
+- **PSA 9**: 16 sales, newest 2026-09-25 at $180
+- **PSA 8**: 12 sales, newest 2026-12-05 at $100
+- **PSA 7**: 3 sales, newest 2026-07-07 at $86
+- **PSA 6**: 1 sale, newest 2023-10-29 at $16
+- **PSA 4**: 1 sale, newest 2021-04-18 at $22
+- **CGC 9.5**: 1 sale, newest 2026-04-06 at $80
+- **CGC 8.5**: 2 sales, newest 2026-07-01 at $35
+- **CGC 8**: 1 sale, newest 2026-06-23 at $76
+- **BGS 9.5**: 1 sale, newest 2024-04-08 at $71
+- **CGC 5.5**: 1 sale, newest 2026-10-10 at $22
+- **CGC Pristine 10**: 1 sale, newest 2026-10-03 at $1,299
 
 ## 2010 Pokémon Clash At the Summit Japanese Holo Dialga Legend/Palkia #73
 `dialga-legend-palkia-japanese-clash-at-summit-holo-73` · checked 2026-12-17 · https://alt.xyz/itm/40db11e5-8686-45c3-be72-b433fca53897/sold
@@ -66605,9 +66614,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7**: 1 sale, newest 2026-10-16 at $99
 
 ## 2010 Pokémon Heartgold & Soulsilver Fisherman-Reverse Foil #92
-`fisherman-reverse-foil-reverse-holo-92` · checked 2026-12-17 · https://alt.xyz/itm/c17b4281-0cf0-4dd6-8d49-db566f9dbc24/sold
+`fisherman-reverse-foil-reverse-holo-92` · checked 2026-12-18 · https://alt.xyz/itm/c17b4281-0cf0-4dd6-8d49-db566f9dbc24/sold, https://alt.xyz/itm/9440b723-2103-42ca-ae6c-46d9989bcd54/sold
 
 - **PSA 9**: 1 sale, newest 2026-11-26 at $1,425
+- **PSA 8**: 1 sale, newest 2023-05-23 at $30
+- **PSA 7**: 2 sales, newest 2025-05-10 at $9
+- **CGC 9**: 1 sale, newest 2024-02-15 at $50
 - **CGC 8.5**: 1 sale, newest 2026-11-30 at $200
 
 ## 2010 Pokémon Heartgold & Soulsilver Jumpluff #6
