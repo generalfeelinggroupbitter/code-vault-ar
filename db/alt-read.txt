@@ -9313,3 +9313,5 @@ thundurus-japanese-collection-1st-edition-54 | ONEREAD-DONE | 2026-12-18 | repla
 twins-japanese-clash-at-summit-1st-edition-78 | ONEREAD-DONE | 2026-12-18 | replaced 2 sales (last 12 months + Alt's span per grade) with 17 from Alt; pop 8 grades
 metagross-japanese-reviving-legends-1st-edition-53 | ONEREAD-DONE | 2026-12-18 | replaced 3 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 7 grades
 rare-candy-reverse-foil-japanese-reviving-legends-1st-edition-reverse-holo-71 | ONEREAD-DONE | 2026-12-18 | replaced 4 sales (last 12 months + Alt's span per grade) with 12 from Alt; pop 4 grades
+venomoth-japanese-card-game-legend-lost-link-enhanced-expansion-pack-2 | ONEREAD-DONE | 2026-12-18 | replaced 2 sales (last 12 months + Alt's span per grade) with 41 from Alt; pop 14 grades
+dragonair-triumphant-reverse-holo-32 | ONEREAD-DONE | 2026-12-18 | replaced 4 sales (last 12 months + Alt's span per grade) with 23 from Alt; pop 14 grades

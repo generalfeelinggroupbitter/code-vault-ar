@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 363604 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 363662 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -66248,9 +66248,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2024-09-02 at $8
 
 ## 2010 Pokémon Card Game Legend Lost Link Enhanced Expansion Pack Japanese Venomoth #002
-`venomoth-japanese-card-game-legend-lost-link-enhanced-expansion-pack-2` · checked 2026-12-17 · https://alt.xyz/itm/c15aea61-b47d-4ef3-bd94-2c4af83f3a06/sold
+`venomoth-japanese-card-game-legend-lost-link-enhanced-expansion-pack-2` · checked 2026-12-18 · https://alt.xyz/itm/c15aea61-b47d-4ef3-bd94-2c4af83f3a06/sold, https://alt.xyz/itm/d37dc391-3ba7-4b0f-91bc-5566040cfa38/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-27 at $360
+- **PSA 10**: 16 sales, newest 2026-10-27 at $360
+- **PSA 9**: 10 sales, newest 2026-08-27 at $33
+- **PSA 8**: 3 sales, newest 2026-05-10 at $18
+- **PSA 7**: 1 sale, newest 2024-04-22 at $2
+- **PSA 6**: 1 sale, newest 2023-12-17 at $6
+- **CGC 10**: 5 sales, newest 2026-10-18 at $40
+- **CGC 8.5**: 2 sales, newest 2026-09-27 at $17
+- **CGC Authentic**: 1 sale, newest 2026-08-29 at $73
+- **CGC Pristine 10**: 2 sales, newest 2026-03-01 at $44
 
 ## 2010 Pokémon Card Game Legend Reviving Legends Reverse Foil 1st Edition Japanese Eevee #058
 `eevee-japanese-card-game-legend-reviving-legends-1st-edition-reverse-holo-58` · checked 2026-12-17 · https://alt.xyz/itm/12c9e514-f019-4bc0-92ff-16ec5a3d7a2b/sold
@@ -68481,12 +68489,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-12-09 at $199
 
 ## 2010 Pokémon Heartgold and Soulsilver Triumphant Reverse Holo Dragonair #32
-`dragonair-triumphant-reverse-holo-32` · checked 2026-12-17 · https://alt.xyz/itm/2f5afd61-5ef6-4d1f-a847-8cf5c5bce47c/sold
+`dragonair-triumphant-reverse-holo-32` · checked 2026-12-18 · https://alt.xyz/itm/2f5afd61-5ef6-4d1f-a847-8cf5c5bce47c/sold, https://alt.xyz/itm/a2e02180-07b2-4f3a-8850-21d803324534/sold
 
-- **PSA 9**: 1 sale, newest 2026-11-22 at $355
-- **PSA 8**: 1 sale, newest 2026-11-01 at $120
-- **CGC 9**: 1 sale, newest 2026-10-12 at $320
-- **CGC 7**: 1 sale, newest 2026-10-04 at $55
+- **PSA 10**: 1 sale, newest 2023-03-31 at $375
+- **PSA 9**: 9 sales, newest 2026-11-22 at $355
+- **PSA 8**: 3 sales, newest 2026-11-01 at $120
+- **PSA 7**: 1 sale, newest 2026-10-03 at $36
+- **PSA 6**: 1 sale, newest 2022-09-12 at $12
+- **CGC 10**: 1 sale, newest 2025-01-18 at $75
+- **CGC 9**: 4 sales, newest 2026-11-30 at $46
+- **CGC 7**: 2 sales, newest 2026-10-04 at $55
+- **BGS 9**: 1 sale, newest 2026-01-29 at $36
 
 ## 2010 Pokémon Heartgold and Soulsilver Triumphant Reverse Holo Drapion #4
 `drapion-triumphant-reverse-holo-4` · checked 2026-12-18 · https://alt.xyz/itm/a5fdffc6-2603-45f7-9c0b-1eff7b2de946/sold, https://alt.xyz/itm/0b673145-6e8a-4c75-bb75-6fa393b0a634/sold
