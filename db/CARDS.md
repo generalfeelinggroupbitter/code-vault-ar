@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 366394 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 366484 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -69803,10 +69803,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-12-13 at $60
 
 ## 2010 Pokémon Heartgold Soulsilver Reverse Foil Heracross U #43
-`heracross-u-reverse-holo-43` · checked 2026-12-17 · https://alt.xyz/itm/1a2e9aff-bf80-443d-8c36-135501ddb092/sold
+`heracross-u-reverse-holo-43` · checked 2026-12-19 · https://alt.xyz/itm/1a2e9aff-bf80-443d-8c36-135501ddb092/sold, https://alt.xyz/itm/153855b1-b8fb-48c1-8350-461868778bd1/sold
 
-- **CGC 9**: 1 sale, newest 2026-10-13 at $100
-- **CGC 8.5**: 1 sale, newest 2026-11-25 at $55
+- **PSA 10**: 13 sales, newest 2026-08-09 at $2,877
+- **PSA 9**: 16 sales, newest 2026-10-25 at $630
+- **PSA 8**: 15 sales, newest 2026-12-17 at $404
+- **PSA 7**: 5 sales, newest 2026-08-20 at $142
+- **PSA 6**: 4 sales, newest 2026-10-22 at $105
+- **CGC 10**: 10 sales, newest 2026-12-06 at $710
+- **CGC 9.5**: 4 sales, newest 2026-10-15 at $315
+- **CGC 9**: 7 sales, newest 2026-10-11 at $324
+- **CGC 8.5**: 7 sales, newest 2026-03-10 at $96
+- **CGC 7**: 2 sales, newest 2026-12-02 at $109
+- **BGS 8**: 1 sale, newest 2026-10-11 at $156
+- **CGC 6**: 1 sale, newest 2026-09-25 at $119
+- **CGC 7.5**: 1 sale, newest 2026-08-30 at $91
+- **CGC Authentic**: 1 sale, newest 2026-09-27 at $210
+- **CGC Pristine 10**: 1 sale, newest 2025-05-08 at $275
 
 ## 2010 Pokémon Heartgold Soulsilver Reverse Foil Hitmontop #5
 `hitmontop-reverse-holo-5` · checked 2026-12-18 · https://alt.xyz/itm/7a5f0dbf-7832-4e38-a60c-b6376db88c4f/sold, https://alt.xyz/itm/6c42518b-74d2-4c2d-aaf4-9c5318d55bcc/sold
@@ -70801,9 +70814,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 1 sale, newest 2026-07-17 at $31
 
 ## 2010 Pokémon Japanese Steelix Constructed Standard Deck 1st Edition Switch #12
-`switch-japanese-steelix-constructed-standard-deck-1st-edition-12` · checked 2026-12-17 · https://alt.xyz/itm/206b5818-9166-4ea6-a5bc-1d2c43560db6/sold
+`switch-japanese-steelix-constructed-standard-deck-1st-edition-12` · checked 2026-12-19 · https://alt.xyz/itm/206b5818-9166-4ea6-a5bc-1d2c43560db6/sold, https://alt.xyz/itm/23039721-78c9-452a-834f-74323bab8464/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-31 at $95
+- **PSA 10**: 6 sales, newest 2026-10-31 at $95
+- **PSA 6**: 1 sale, newest 2026-07-01 at $5
 
 ## 2010 Pokémon Japanese Tyranitar Constructed Standard Deck 1st Edition Tyranitar #9
 `tyranitar-japanese-constructed-standard-deck-1st-edition-9` · checked 2026-12-18 · https://alt.xyz/itm/0eed6138-dce0-4d8d-a08f-cdc61d14c743/sold, https://alt.xyz/itm/b776b263-8a7f-4635-a8f2-bd85b9656f25/sold, https://alt.xyz/itm/a4c524ee-2c6c-4446-8a1e-d5a674c3cc19/sold
