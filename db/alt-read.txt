@@ -9148,3 +9148,5 @@ pikachu-world-collection-polish-holo | ONEREAD-DONE | 2026-12-18 | replaced 41 s
 delibird-promo-holo-39123 | ONEREAD-DONE | 2026-12-18 | replaced 8 sales (last 12 months + Alt's span per grade) with 60 from Alt; pop 22 grades
 porygon-z-triumphant-holo-7 | ONEREAD-DONE | 2026-12-18 | replaced 12 sales (last 12 months + Alt's span per grade) with 86 from Alt; pop 22 grades
 lanturn-japanese-reviving-legends-1st-edition-reverse-holo-20 | ONEREAD-DONE | 2026-12-18 | replaced 6 sales (last 12 months + Alt's span per grade) with 24 from Alt; pop 15 grades
+water-energy-117 | ONEREAD-DONE | 2026-12-18 | replaced 4 sales (last 12 months + Alt's span per grade) with 53 from Alt; pop 25 grades
+kingdra-japanese-reviving-legends-1st-edition-holo-15 | ONEREAD-DONE | 2026-12-18 | replaced 33 sales (last 12 months + Alt's span per grade) with 57 from Alt; pop 23 grades

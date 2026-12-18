@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 358616 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 358689 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -67855,14 +67855,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 1 sale, newest 2026-11-28 at $66
 
 ## 2010 Pokémon Heartgold and Soulsilver Reviving Legends Japanese 1st Edition Holo Kingdra #15
-`kingdra-japanese-reviving-legends-1st-edition-holo-15` · checked 2026-12-17 · https://alt.xyz/itm/13e67d93-256b-4f79-b8d1-b3615516aff4/sold
+`kingdra-japanese-reviving-legends-1st-edition-holo-15` · checked 2026-12-18 · https://alt.xyz/itm/13e67d93-256b-4f79-b8d1-b3615516aff4/sold, https://alt.xyz/itm/7706c6b7-22d1-41a1-96eb-8b50c702b9dd/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-16 at $910
-- **PSA 9**: 10 sales, newest 2026-12-03 at $240
-- **PSA 8**: 2 sales, newest 2026-12-13 at $55
-- **CGC 10**: 1 sale, newest 2026-12-13 at $203
-- **CGC 9**: 3 sales, newest 2026-10-29 at $93
-- **CGC 8**: 1 sale, newest 2026-10-07 at $53
+- **PSA 9**: 11 sales, newest 2026-12-03 at $240
+- **PSA 8**: 9 sales, newest 2026-12-13 at $55
+- **PSA 6**: 1 sale, newest 2026-12-04 at $38
+- **PSA 2**: 1 sale, newest 2024-06-09 at $8
+- **PSA 1**: 1 sale, newest 2026-08-20 at $150
+- **CGC 10**: 4 sales, newest 2026-12-13 at $203
+- **CGC 9**: 4 sales, newest 2026-10-29 at $93
+- **CGC 8.5**: 1 sale, newest 2025-10-09 at $37
+- **CGC 8**: 2 sales, newest 2026-10-07 at $53
+- **CGC 7.5**: 1 sale, newest 2026-06-21 at $28
+- **CGC Authentic**: 1 sale, newest 2026-11-01 at $45
+- **CGC Pristine 10**: 5 sales, newest 2026-11-08 at $560
 
 ## 2010 Pokémon Heartgold and Soulsilver Reviving Legends Japanese 1st Edition Holo Steelix #47
 `steelix-japanese-reviving-legends-1st-edition-holo-47` · checked 2026-12-17 · https://alt.xyz/itm/ada1c402-5f22-4d4c-b28d-1cce768370a2/sold
@@ -69109,10 +69116,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 1 sale, newest 2026-10-15 at $80
 
 ## 2010 Pokémon Heartgold Soulsilver Water Energy #117
-`water-energy-117` · checked 2026-12-17 · https://alt.xyz/itm/79e5cc98-770f-44d2-bdef-ff060b50ff21/sold
+`water-energy-117` · checked 2026-12-18 · https://alt.xyz/itm/79e5cc98-770f-44d2-bdef-ff060b50ff21/sold, https://alt.xyz/itm/3efe63c3-08b6-4f56-b142-51d7db68991d/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-15 at $1,189
-- **CGC 9**: 1 sale, newest 2026-10-21 at $80
+- **PSA 10**: 14 sales, newest 2026-11-15 at $1,189
+- **PSA 9**: 10 sales, newest 2026-09-15 at $35
+- **PSA 8**: 7 sales, newest 2026-11-15 at $21
+- **PSA 7**: 1 sale, newest 2022-10-23 at $20
+- **PSA 6**: 2 sales, newest 2026-10-11 at $25
+- **CGC 10**: 2 sales, newest 2026-01-17 at $100
+- **CGC 9**: 9 sales, newest 2026-11-15 at $26
+- **CGC 8**: 2 sales, newest 2026-10-04 at $18
+- **CGC 6.5**: 1 sale, newest 2024-10-20 at $13
+- **CGC 7.5**: 2 sales, newest 2026-11-15 at $19
+- **CGC Authentic**: 3 sales, newest 2026-11-29 at $14
 
 ## 2010 Pokémon Heartgold Soulsilver Wobbuffet V #13
 `wobbuffet-v-13` · checked 2026-12-17 · https://alt.xyz/itm/683d8af3-ae16-472c-8c7d-dcb9e3f4674c/sold
