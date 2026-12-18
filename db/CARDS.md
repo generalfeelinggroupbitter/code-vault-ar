@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 364032 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 364105 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -66744,10 +66744,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-10-28 at $120
 
 ## 2010 Pokémon Heartgold & Soulsilver Clefable #3
-`clefable-3` · checked 2026-12-17 · https://alt.xyz/itm/42a1200b-5b7a-4234-9eb0-eb1b21361628/sold
+`clefable-3` · checked 2026-12-18 · https://alt.xyz/itm/42a1200b-5b7a-4234-9eb0-eb1b21361628/sold, https://alt.xyz/itm/cfbf5e47-7c6d-45dd-af3d-938521701045/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-10 at $299
-- **CGC 10**: 1 sale, newest 2026-09-22 at $250
+- **PSA 9**: 15 sales, newest 2026-10-10 at $299
+- **PSA 8**: 5 sales, newest 2025-04-22 at $30
+- **PSA 7**: 3 sales, newest 2026-07-12 at $31
+- **CGC 10**: 2 sales, newest 2026-09-22 at $250
+- **CGC 9**: 1 sale, newest 2025-03-02 at $12
+- **CGC 8.5**: 3 sales, newest 2026-07-12 at $35
+- **CGC 7**: 2 sales, newest 2026-03-28 at $21
+- **CGC 7.5**: 1 sale, newest 2026-10-31 at $17
 
 ## 2010 Pokémon Heartgold & Soulsilver Cracked Ice-Stage 1 Blisters Ninetales #7
 `ninetales-cracked-ice-7` · checked 2026-12-18 · https://alt.xyz/itm/09d5d1ab-41ee-41ca-b20d-7e8e0e81f13a/sold, https://alt.xyz/itm/673a39a2-c9f9-4cd6-b701-d83e9a2987e2/sold
@@ -68492,12 +68498,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 3**: 3 sales, newest 2026-11-20 at $255
 
 ## 2010 Pokémon Heartgold and Soulsilver Triumphant Psyduck #74
-`psyduck-triumphant-74` · checked 2026-12-17 · https://alt.xyz/itm/b04d4a96-bb1e-4ac6-9a7e-6753d358a41c/sold
+`psyduck-triumphant-74` · checked 2026-12-18 · https://alt.xyz/itm/b04d4a96-bb1e-4ac6-9a7e-6753d358a41c/sold, https://alt.xyz/itm/cb73bb54-8aca-4bfc-93a0-410639b713bd/sold
 
-- **PSA 9**: 1 sale, newest 2026-09-21 at $299
-- **PSA 8**: 1 sale, newest 2026-11-16 at $199
-- **PSA 7**: 1 sale, newest 2026-11-04 at $80
-- **CGC 10**: 1 sale, newest 2026-12-09 at $199
+- **PSA 10**: 1 sale, newest 2026-03-11 at $1,750
+- **PSA 9**: 16 sales, newest 2026-09-21 at $299
+- **PSA 8**: 4 sales, newest 2026-11-16 at $199
+- **PSA 7**: 2 sales, newest 2026-11-04 at $80
+- **PSA 6**: 1 sale, newest 2026-07-15 at $56
+- **CGC 10**: 2 sales, newest 2026-12-09 at $199
+- **CGC 9.5**: 1 sale, newest 2025-04-20 at $13
+- **CGC 9**: 11 sales, newest 2026-10-04 at $29
+- **CGC 8.5**: 3 sales, newest 2026-12-06 at $26
+- **CGC 5**: 2 sales, newest 2026-12-13 at $8
+- **CGC 6.5**: 1 sale, newest 2026-11-11 at $10
+- **CGC 7.5**: 1 sale, newest 2026-08-20 at $13
+- **CGC Authentic**: 2 sales, newest 2026-06-14 at $17
 
 ## 2010 Pokémon Heartgold and Soulsilver Triumphant Reverse Holo Dragonair #32
 `dragonair-triumphant-reverse-holo-32` · checked 2026-12-18 · https://alt.xyz/itm/2f5afd61-5ef6-4d1f-a847-8cf5c5bce47c/sold, https://alt.xyz/itm/a2e02180-07b2-4f3a-8850-21d803324534/sold
