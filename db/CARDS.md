@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 367447 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 367492 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -50032,10 +50032,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2026-10-27 at $53
 
 ## 2008 Diamond & Pearl Promos Japanese Winter Challenge: Beginner's Classroom Dp Participation Turtwig #72
-`turtwig-japanese-promo-72` · checked 2026-12-16 · -
+`turtwig-japanese-promo-72` · checked 2026-12-19 · https://alt.xyz/itm/2d625017-6c07-4ae7-bec0-e33f5547160f/sold
 
-- **PSA 9**: 2 sales, newest 2026-12-07 at $1,830
+- **PSA 10**: 1 sale, newest 2024-12-07 at $450
+- **PSA 9**: 7 sales, newest 2026-12-07 at $1,830
+- **PSA 8**: 3 sales, newest 2026-05-18 at $610
+- **PSA 7**: 1 sale, newest 2026-07-01 at $275
 - **PSA 5**: 1 sale, newest 2026-10-05 at $1,300
+- **CGC 6.5**: 1 sale, newest 2025-11-08 at $200
 
 ## 2008 Galactic's Conquest - Pt1 Japanese 1st Edition Gyarados G #28
 `gyarados-g-japanese-galactics-conquest-1st-edition-28` · checked 2026-12-16 · -
@@ -57519,11 +57523,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-02-11 at $8
 
 ## 2008 Pokémon Japanese Infernape Half Deck Infernape 4 Lv X #4
-`infernape-4-lv-x-japanese-half-deck-4` · checked 2026-12-16 · -
+`infernape-4-lv-x-japanese-half-deck-4` · checked 2026-12-19 · https://alt.xyz/itm/c8829f11-22ee-4fb6-ae9e-365e14e3b688/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-19 at $1,550
-- **PSA 9**: 2 sales, newest 2026-10-31 at $150
-- **PSA 7**: 1 sale, newest 2026-09-21 at $100
+- **PSA 10**: 16 sales, newest 2026-12-17 at $1,076
+- **PSA 9**: 16 sales, newest 2026-06-04 at $200
+- **PSA 8**: 4 sales, newest 2025-05-04 at $75
+- **PSA 7**: 4 sales, newest 2026-09-21 at $100
 
 ## 2008 Pokémon Japanese Infernape Half Deck Infernape 4 Lv.X #4 Holo 1st Edition
 `infernape-4-lv-x-japanese-half-deck-1st-edition-holo-4` · checked 2026-12-16 · https://alt.xyz/itm/38164fbd-7a4d-4206-9e45-33ca43820c4a/sold

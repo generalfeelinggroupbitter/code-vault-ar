@@ -9761,3 +9761,5 @@ hypno-great-encounters-reverse-holo-19 | ONEREAD-DONE | 2026-12-19 | replaced 5 
 mewtwo-lv-x-japanese-heatran-vs-regigigas-competition-deck-kit-holo | ONEREAD-DONE | 2026-12-19 | replaced 20 sales (last 12 months + Alt's span per grade) with 53 from Alt; pop 13 grades
 alakazam-4-lv-x-japanese-bonds-to-end-of-time-1st-edition-42 | ONEREAD-DONE | 2026-12-19 | replaced 27 sales (last 12 months + Alt's span per grade) with 86 from Alt; pop 33 grades
 giratina-japanese-cry-from-mysterious-holo | ONEREAD-DONE | 2026-12-19 | replaced 8 sales (last 12 months + Alt's span per grade) with 36 from Alt; pop 10 grades
+turtwig-japanese-promo-72 | ONEREAD-DONE | 2026-12-19 | replaced 3 sales (last 12 months + Alt's span per grade) with 14 from Alt; pop 11 grades
+infernape-4-lv-x-japanese-half-deck-4 | ONEREAD-DONE | 2026-12-19 | replaced 6 sales (last 12 months + Alt's span per grade) with 40 from Alt; pop 7 grades
