@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 351595 verified sales. Updated 2026-12-17. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 351647 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -66270,13 +66270,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 5 sales, newest 2026-12-08 at $5,500
 
 ## 2010 Pokémon Design Contest Promo Japanese Chosen Entry Prize Illusion's Zoroark
-`illusions-zoroark-japanese-design-contest-promo` · checked 2026-12-17 · https://alt.xyz/itm/d97b0958-8472-46da-a3f5-e294c7a2d239/sold, https://alt.xyz/itm/6856ff81-b5a0-4cc9-90af-70b5ca5b739b/sold, https://alt.xyz/itm/93ba0e78-551b-4907-8173-bc1534b14aff/sold
+`illusions-zoroark-japanese-design-contest-promo` · checked 2026-12-18 · https://alt.xyz/itm/d97b0958-8472-46da-a3f5-e294c7a2d239/sold, https://alt.xyz/itm/6856ff81-b5a0-4cc9-90af-70b5ca5b739b/sold, https://alt.xyz/itm/93ba0e78-551b-4907-8173-bc1534b14aff/sold, https://alt.xyz/itm/d9bcff4f-0d07-4598-9f0b-1d517de90c43/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-03 at $375,000
-- **PSA 9**: 2 sales, newest 2026-10-18 at $9,900
-- **PSA 8**: 1 sale, newest 2026-11-08 at $6,000
-- **PSA 7**: 1 sale, newest 2026-10-04 at $4,320
-- **PSA 6**: 1 sale, newest 2026-12-02 at $5,250
+- **PSA 10**: 8 sales, newest 2026-10-18 at $78,000
+- **PSA 9**: 4 sales, newest 2026-10-18 at $9,900
+- **PSA 8**: 2 sales, newest 2026-11-08 at $6,000
+- **PSA 7**: 2 sales, newest 2026-10-04 at $4,320
+- **PSA 6**: 2 sales, newest 2026-12-02 at $5,250
+- **PSA 4**: 1 sale, newest 2024-05-30 at $600
+- **PSA 3**: 1 sale, newest 2026-05-19 at $2,125
+- **PSA 2**: 1 sale, newest 2023-06-04 at $720
+- **PSA Authentic**: 2 sales, newest 2026-04-25 at $3,050
 
 ## 2010 Pokémon Diamond and Pearl Secret Wonders Crosshatch Pokémon League Roseanne's Research #125
 `roseannes-research-secret-wonders-125` · checked 2026-12-17 · https://alt.xyz/itm/d6458f50-f20d-417e-b3a2-e875345afc67/sold
@@ -69235,11 +69239,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8.5**: 1 sale, newest 2026-10-01 at $92
 
 ## 2010 Pokémon Legend Promo Japanese Holo Shiny Pokémon Present Campaign Lugia #66
-`lugia-japanese-legend-promo-holo-66` · checked 2026-12-17 · https://alt.xyz/itm/f23c7b6e-b568-4e75-8b24-d5729a987af9/sold
+`lugia-japanese-legend-promo-holo-66` · checked 2026-12-18 · https://alt.xyz/itm/f23c7b6e-b568-4e75-8b24-d5729a987af9/sold, https://alt.xyz/itm/4a814e68-03fb-40d8-81f3-293caf9c5531/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-22 at $263,146
-- **PSA 8**: 2 sales, newest 2026-10-29 at $15,000
+- **PSA 10**: 16 sales, newest 2026-10-22 at $263,146
+- **PSA 9**: 10 sales, newest 2026-09-13 at $12,100
+- **PSA 8**: 6 sales, newest 2026-10-29 at $15,000
+- **PSA 7**: 2 sales, newest 2023-12-29 at $1,000
 - **PSA 6**: 1 sale, newest 2026-09-20 at $4,999
+- **PSA 5**: 3 sales, newest 2025-07-06 at $990
+- **PSA 2**: 1 sale, newest 2026-02-27 at $1,300
+- **PSA 1**: 2 sales, newest 2025-10-12 at $1,375
+- **CGC 10**: 1 sale, newest 2024-06-30 at $4,440
 - **BGS 6.5**: 1 sale, newest 2026-10-17 at $5,621
 
 ## 2010 Pokémon Legend Promo Japanese Japan World Finalist Prize Holo Master's Key #068LP
