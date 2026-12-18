@@ -9283,3 +9283,5 @@ blastoise-unleashed-promo-staff-prerelease-13 | MACHINE-FAIL | 2026-12-18 | no e
 entei-raikou-legend-japanese-reviving-legends-l2-64 | MACHINE-FAIL | 2026-12-18 | no exact match in Alt search; Alt showed: nothing
 noctowl-promo-hgss06 | ONEREAD-DONE | 2026-12-18 | replaced 5 sales (last 12 months + Alt's span per grade) with 35 from Alt; pop 18 grades
 houndoom-undaunted-reverse-holo-5 | ONEREAD-DONE | 2026-12-18 | replaced 3 sales (last 12 months + Alt's span per grade) with 28 from Alt; pop 15 grades
+alph-lithograph-japanese-summit-1st-edition-81 | ONEREAD-DONE | 2026-12-18 | replaced 3 sales (last 12 months + Alt's span per grade) with 22 from Alt; pop 14 grades
+vaporeon-u-japanese-reviving-legends-1st-edition-16 | ONEREAD-DONE | 2026-12-18 | replaced 7 sales (last 12 months + Alt's span per grade) with 43 from Alt; pop 19 grades

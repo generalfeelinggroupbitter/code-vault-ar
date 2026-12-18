@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 362785 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 362840 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -71172,9 +71172,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS Black Label 10**: 1 sale, newest 2025-04-17 at $550
 
 ## 2010 Pokémon Reviving Legends Japanese 1st Edition Vaporeon U #16
-`vaporeon-u-japanese-reviving-legends-1st-edition-16` · checked 2026-12-17 · https://alt.xyz/itm/e988006f-2746-4b35-a87b-a986e5bee38f/sold
+`vaporeon-u-japanese-reviving-legends-1st-edition-16` · checked 2026-12-18 · https://alt.xyz/itm/e988006f-2746-4b35-a87b-a986e5bee38f/sold, https://alt.xyz/itm/6baa175f-8a69-49b7-a34e-b6877d11bbd3/sold
 
-- **PSA 10**: 7 sales, newest 2026-11-04 at $420
+- **PSA 10**: 16 sales, newest 2026-11-04 at $420
+- **PSA 9**: 15 sales, newest 2026-09-05 at $58
+- **PSA 8**: 3 sales, newest 2024-10-24 at $26
+- **CGC 10**: 1 sale, newest 2026-03-29 at $43
+- **CGC 9**: 1 sale, newest 2025-02-16 at $13
+- **CGC 8.5**: 2 sales, newest 2026-08-09 at $12
+- **CGC 8**: 1 sale, newest 2026-04-05 at $12
+- **CGC 7**: 1 sale, newest 2025-12-28 at $11
+- **BGS 9.5**: 1 sale, newest 2023-09-24 at $58
+- **CGC 5**: 1 sale, newest 2025-06-02 at $9
+- **CGC 7.5**: 1 sale, newest 2026-05-17 at $57
 
 ## 2010 Pokémon Reviving Legends Japanese Holo 1st Edition Bellossom #4
 `bellossom-japanese-reviving-legends-1st-edition-holo-4` · checked 2026-12-17 · https://alt.xyz/itm/453292a4-7f98-4bb1-9c82-61adc9b79c52/sold
@@ -71630,8 +71640,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-10-14 at $70
 
 ## 2010 Summit Pokémon Clash At the 1st Edition Japanese Alph Lithograph #81
-`alph-lithograph-japanese-summit-1st-edition-81` · checked 2026-12-17 · https://alt.xyz/itm/259b7047-1a32-4c44-bf8d-27b52d37b3fc/sold
+`alph-lithograph-japanese-summit-1st-edition-81` · checked 2026-12-18 · https://alt.xyz/itm/259b7047-1a32-4c44-bf8d-27b52d37b3fc/sold, https://alt.xyz/itm/c8f4fc49-d2cf-4624-a5bb-75349fb91aec/sold
 
+- **PSA 10**: 9 sales, newest 2026-06-28 at $660
+- **PSA 9**: 4 sales, newest 2025-12-16 at $213
+- **PSA 8**: 6 sales, newest 2025-03-17 at $40
 - **PSA 6**: 1 sale, newest 2026-11-07 at $118
 - **CGC 10**: 1 sale, newest 2026-10-05 at $499
 - **CGC 9**: 1 sale, newest 2026-09-19 at $116
