@@ -8999,3 +8999,5 @@ illusions-zoroark-japanese-promo | ONEREAD-DONE | 2026-12-18 | replaced 2 sales 
 houndoom-undaunted-holo-82 | ONEREAD-DONE | 2026-12-18 | replaced 86 sales (last 12 months + Alt's span per grade) with 168 from Alt; pop 30 grades
 feraligatr-holo-108 | ONEREAD-DONE | 2026-12-18 | replaced 57 sales (last 12 months + Alt's span per grade) with 156 from Alt; pop 33 grades
 ho-oh-holo-japanese-promo-holo-65 | ONEREAD-DONE | 2026-12-18 | replaced 11 sales (last 12 months + Alt's span per grade) with 40 from Alt; pop 17 grades
+entei-raikou-legend-japanese-reviving-legends-64 | ONEREAD-DONE | 2026-12-18 | replaced 4 sales (last 12 months + Alt's span per grade) with 31 from Alt; pop 17 grades
+entei-japanese-promo-holo-62 | ONEREAD-DONE | 2026-12-18 | replaced 6 sales (last 12 months + Alt's span per grade) with 38 from Alt; pop 22 grades

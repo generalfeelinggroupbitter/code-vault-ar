@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 352356 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 352415 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -69600,12 +69600,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 1 sale, newest 2022-12-22 at $2,300
 
 ## 2010 Pokémon Promo Japanese Shiny Pokémon Present Campaign Holo Entei #062
-`entei-japanese-promo-holo-62` · checked 2026-12-17 · https://alt.xyz/itm/1df37b72-dbc2-4212-95c1-9f73913f529a/sold
+`entei-japanese-promo-holo-62` · checked 2026-12-18 · https://alt.xyz/itm/1df37b72-dbc2-4212-95c1-9f73913f529a/sold, https://alt.xyz/itm/6f122a5e-ce1c-41ef-af19-96f2cedf4474/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-15 at $59,240
-- **PSA 9**: 2 sales, newest 2026-11-29 at $3,840
+- **PSA 10**: 13 sales, newest 2026-10-15 at $59,240
+- **PSA 9**: 7 sales, newest 2026-11-29 at $3,840
+- **PSA 8**: 5 sales, newest 2026-09-17 at $2,501
+- **PSA 6**: 1 sale, newest 2023-11-12 at $396
 - **PSA 4**: 1 sale, newest 2026-12-16 at $2,000
-- **BGS 6.5**: 1 sale, newest 2026-10-25 at $1,675
+- **PSA 3**: 1 sale, newest 2024-04-21 at $336
+- **BGS 10**: 3 sales, newest 2026-09-13 at $21,600
+- **BGS 8.5**: 1 sale, newest 2026-08-02 at $1,710
+- **BGS 6.5**: 2 sales, newest 2026-10-25 at $1,675
+- **CGC 6**: 2 sales, newest 2025-06-08 at $306
+- **CGC Pristine 10**: 2 sales, newest 2025-04-19 at $3,000
 
 ## 2010 Pokémon Promo Japanese Shiny Pokémon Present Campaign Holo Ho-Oh-Holo #65
 `ho-oh-holo-japanese-promo-holo-65` · checked 2026-12-18 · https://alt.xyz/itm/eacc4fcd-2a80-4d4b-8cbc-23ec733871ad/sold, https://alt.xyz/itm/7b1db513-15e4-4ff7-84d4-8ad88e8d9fac/sold
@@ -69816,10 +69823,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 5**: 1 sale, newest 2026-10-17 at $66
 
 ## 2010 Pokémon Reviving Legends Japanese Shiny Pokémon Present Camp Entei/Raikou Legend #64
-`entei-raikou-legend-japanese-reviving-legends-64` · checked 2026-12-17 · https://alt.xyz/itm/f856e9ac-d28e-4063-91e1-ae7dc5b31247/sold
+`entei-raikou-legend-japanese-reviving-legends-64` · checked 2026-12-18 · https://alt.xyz/itm/f856e9ac-d28e-4063-91e1-ae7dc5b31247/sold, https://alt.xyz/itm/6d78dd8f-06dc-49ce-9b58-fd1297ee386c/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-26 at $59,432
+- **PSA 10**: 10 sales, newest 2026-11-26 at $59,432
+- **PSA 9**: 8 sales, newest 2026-09-08 at $3,250
+- **PSA 8**: 2 sales, newest 2026-09-10 at $2,024
+- **PSA 7**: 1 sale, newest 2024-04-21 at $372
+- **PSA 6**: 1 sale, newest 2023-02-06 at $330
+- **PSA 4**: 1 sale, newest 2025-02-27 at $300
 - **PSA 3**: 1 sale, newest 2026-12-16 at $1,000
+- **CGC 10**: 5 sales, newest 2026-08-26 at $5,900
+- **BGS 9**: 1 sale, newest 2024-08-11 at $82
+- **CGC 6**: 1 sale, newest 2024-01-31 at $375
 
 ## 2010 Pokémon Reviving Legends Unlimited Japanese Entei/Suicune #66
 `entei-suicune-japanese-reviving-legends-66` · checked 2026-12-17 · https://alt.xyz/itm/6b299956-d517-4465-b84c-a2d0889fa113/sold
