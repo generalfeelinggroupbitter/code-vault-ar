@@ -9080,3 +9080,5 @@ lost-remover-japanese-legend-promo-holo-57 | ONEREAD-DONE | 2026-12-18 | replace
 pikachu-japanese-collection-1st-edition-holo-56 | ONEREAD-DONE | 2026-12-18 | replaced 14 sales (last 12 months + Alt's span per grade) with 67 from Alt; pop 15 grades
 suicune-japanese-legend-perfect-set-promo-holo-60 | ONEREAD-DONE | 2026-12-18 | replaced 13 sales (last 12 months + Alt's span per grade) with 85 from Alt; pop 27 grades
 garchomp-c-platinum-supreme-victors-promo-60 | ONEREAD-DONE | 2026-12-18 | replaced 8 sales (last 12 months + Alt's span per grade) with 45 from Alt; pop 14 grades
+umbreon-japanese-reviving-legends-37 | ONEREAD-DONE | 2026-12-18 | replaced 9 sales (last 12 months + Alt's span per grade) with 45 from Alt; pop 22 grades
+typhlosion-promo-hgss9 | ONEREAD-DONE | 2026-12-18 | replaced 20 sales (last 12 months + Alt's span per grade) with 129 from Alt; pop 32 grades

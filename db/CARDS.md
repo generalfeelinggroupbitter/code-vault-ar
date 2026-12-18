@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 356154 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 356299 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -67665,18 +67665,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 8.5**: 2 sales, newest 2023-08-14 at $45
 
 ## 2010 Pokémon Heartgold and Soulsilver Promo Typhlosion #HGSS9
-`typhlosion-promo-hgss9` · checked 2026-12-17 · https://alt.xyz/itm/f33503e7-6ad8-4fe2-82ae-6587cc68920e/sold
+`typhlosion-promo-hgss9` · checked 2026-12-18 · https://alt.xyz/itm/f33503e7-6ad8-4fe2-82ae-6587cc68920e/sold, https://alt.xyz/itm/7ad5de3f-8fb8-4efb-811e-37c1e8b7d19c/sold
 
-- **PSA 9**: 2 sales, newest 2026-10-30 at $3,432
-- **PSA 8**: 5 sales, newest 2026-11-08 at $620
-- **PSA 7**: 1 sale, newest 2026-11-28 at $250
-- **PSA 6**: 2 sales, newest 2026-10-02 at $105
-- **PSA 5**: 3 sales, newest 2026-12-07 at $80
-- **PSA 3**: 2 sales, newest 2026-10-07 at $150
-- **CGC 8.5**: 1 sale, newest 2026-11-29 at $255
-- **CGC 8**: 2 sales, newest 2026-11-23 at $203
-- **CGC 5.5**: 1 sale, newest 2026-11-28 at $125
-- **CGC 6.5**: 1 sale, newest 2026-11-29 at $70
+- **PSA 10**: 1 sale, newest 2022-02-14 at $1,338
+- **PSA 9**: 13 sales, newest 2026-10-30 at $3,432
+- **PSA 8**: 16 sales, newest 2026-11-08 at $620
+- **PSA 7**: 15 sales, newest 2026-11-28 at $250
+- **PSA 6**: 15 sales, newest 2026-10-02 at $105
+- **PSA 5**: 10 sales, newest 2026-12-07 at $80
+- **PSA 4**: 7 sales, newest 2026-12-13 at $28
+- **PSA 3**: 6 sales, newest 2026-11-22 at $34
+- **PSA 1**: 3 sales, newest 2026-09-21 at $230
+- **CGC 9**: 2 sales, newest 2025-06-07 at $85
+- **CGC 8.5**: 6 sales, newest 2026-11-29 at $255
+- **CGC 8**: 7 sales, newest 2026-11-23 at $203
+- **CGC 7**: 4 sales, newest 2026-03-23 at $55
+- **BGS 8.5**: 3 sales, newest 2026-09-14 at $300
+- **BGS 7.5**: 3 sales, newest 2026-07-26 at $67
+- **CGC 5.5**: 3 sales, newest 2026-11-28 at $125
+- **CGC 6**: 3 sales, newest 2025-12-13 at $25
+- **CGC 6.5**: 5 sales, newest 2026-11-29 at $70
+- **CGC 7.5**: 5 sales, newest 2026-05-03 at $52
+- **CGC Authentic**: 2 sales, newest 2026-12-04 at $75
 
 ## 2010 Pokémon Heartgold and Soulsilver Reverse Foil Gyarados #123
 `gyarados-reverse-holo-123` · checked 2026-12-17 · https://alt.xyz/itm/8197cd5f-0610-4d3d-87cb-99ea72d10d85/sold
@@ -70287,13 +70297,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-11-10 at $2,500
 
 ## 2010 Pokémon Reviving Legends Unlimited Japanese Umbreon #37
-`umbreon-japanese-reviving-legends-37` · checked 2026-12-17 · https://alt.xyz/itm/029140ac-debd-4a97-9c71-5726c99d0227/sold
+`umbreon-japanese-reviving-legends-37` · checked 2026-12-18 · https://alt.xyz/itm/029140ac-debd-4a97-9c71-5726c99d0227/sold, https://alt.xyz/itm/3fa1f3af-f4a4-4d2f-a90b-23f5bd3dae21/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-06 at $1,350
-- **PSA 9**: 1 sale, newest 2026-10-02 at $595
-- **PSA 8**: 3 sales, newest 2026-10-30 at $415
-- **PSA 3**: 1 sale, newest 2026-10-18 at $71
+- **PSA 10**: 14 sales, newest 2026-12-06 at $1,350
+- **PSA 9**: 12 sales, newest 2026-10-02 at $595
+- **PSA 8**: 8 sales, newest 2026-10-30 at $415
+- **PSA 7**: 5 sales, newest 2025-07-11 at $132
+- **PSA 3**: 2 sales, newest 2026-10-18 at $71
 - **BGS 9.5**: 1 sale, newest 2026-09-20 at $870
+- **CGC Authentic**: 2 sales, newest 2026-02-01 at $840
+- **PSA Authentic**: 1 sale, newest 2026-10-03 at $735
 
 ## 2010 Pokémon Steelix Constructed Standard Deck Japanese 1st Edition Holo Scizor #8
 `scizor-japanese-steelix-constructed-standard-deck-1st-edition-holo-8` · checked 2026-12-18 · https://alt.xyz/itm/6f2f4454-6c86-487a-9e13-c078ba722221/sold, https://alt.xyz/itm/03e06c30-87db-411b-9629-fb09157d28ec/sold
