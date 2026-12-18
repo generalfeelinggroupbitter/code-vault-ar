@@ -9263,3 +9263,4 @@ alph-lithograph-124 | ONEREAD-DONE | 2026-12-18 | replaced 8 sales (last 12 mont
 steelix-hs-unleashed-reverse-holo-24 | ONEREAD-DONE | 2026-12-18 | replaced 2 sales (last 12 months + Alt's span per grade) with 7 from Alt; pop 7 grades
 tornadus-japanese-collection-1st-edition-54 | ONEREAD-DONE | 2026-12-18 | replaced 4 sales (last 12 months + Alt's span per grade) with 53 from Alt; pop 19 grades
 sableye-japanese-card-game-legend-reviving-legends-1st-edition-reverse-holo-45 | ONEREAD-DONE | 2026-12-18 | replaced 2 sales (last 12 months + Alt's span per grade) with 4 from Alt; pop 7 grades
+wobbuffet-v-13 | ONEREAD-DONE | 2026-12-18 | replaced 5 sales (last 12 months + Alt's span per grade) with 47 from Alt; pop 18 grades

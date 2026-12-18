@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 362552 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 362594 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -69565,10 +69565,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 3 sales, newest 2026-11-29 at $14
 
 ## 2010 Pokémon Heartgold Soulsilver Wobbuffet V #13
-`wobbuffet-v-13` · checked 2026-12-17 · https://alt.xyz/itm/683d8af3-ae16-472c-8c7d-dcb9e3f4674c/sold
+`wobbuffet-v-13` · checked 2026-12-18 · https://alt.xyz/itm/683d8af3-ae16-472c-8c7d-dcb9e3f4674c/sold, https://alt.xyz/itm/4b9f4443-4c25-41b9-8664-2c2aa2b3f022/sold
 
-- **PSA 9**: 3 sales, newest 2026-11-08 at $500
-- **PSA 8**: 2 sales, newest 2026-11-29 at $82
+- **PSA 10**: 5 sales, newest 2026-07-05 at $3,960
+- **PSA 9**: 16 sales, newest 2026-11-08 at $500
+- **PSA 8**: 7 sales, newest 2026-11-29 at $82
+- **PSA 7**: 4 sales, newest 2025-11-20 at $15
+- **PSA 6**: 1 sale, newest 2022-10-02 at $20
+- **CGC 10**: 3 sales, newest 2026-08-26 at $275
+- **CGC 9**: 2 sales, newest 2026-04-22 at $35
+- **CGC 8.5**: 2 sales, newest 2026-01-04 at $13
+- **CGC 8**: 1 sale, newest 2025-10-05 at $11
+- **CGC 7**: 1 sale, newest 2025-10-04 at $18
+- **CGC 5**: 1 sale, newest 2026-10-18 at $20
+- **CGC 6.5**: 3 sales, newest 2026-09-16 at $29
+- **CGC 7.5**: 1 sale, newest 2026-09-20 at $7
 
 ## 2010 Pokémon Heatgold and Soulsilver Triumphant Reverse Holo Kangaskhan #36
 `kangaskhan-heatgold-triumphant-reverse-holo-36` · checked 2026-12-17 · https://alt.xyz/itm/7dd62f7b-b2dd-4b46-a181-69919ee1efe9/sold
