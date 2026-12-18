@@ -9198,3 +9198,11 @@ entei-raikou-legend-unleashed-91 | ONEREAD-DONE | 2026-12-18 | replaced 22 sales
 lanturn-japanese-reviving-legends-1st-edition-20 | ONEREAD-DONE | 2026-12-18 | replaced 31 sales (last 12 months + Alt's span per grade) with 68 from Alt; pop 21 grades
 pikachu-world-collection-german-holo | ONEREAD-DONE | 2026-12-18 | replaced 48 sales (last 12 months + Alt's span per grade) with 26 from Alt; pop 20 grades
 metagross-undaunted-18 | ONEREAD-DONE | 2026-12-18 | replaced 2 sales (last 12 months + Alt's span per grade) with 10 from Alt; pop 16 grades
+oshawott-japanese-beginning-set-half-deck-11 | MACHINE-FAIL | 2026-12-18 | no exact match in Alt search; Alt showed: nothing
+entei-raikou-legend-unleashed-holo-90 | MACHINE-FAIL | 2026-12-18 | no exact match in Alt search; Alt showed: nothing
+pikachu-japanese-world-collection | MACHINE-FAIL | 2026-12-18 | no exact match in Alt search; Alt showed: nothing
+pikachu-world-collection-french-holo | MACHINE-FAIL | 2026-12-18 | no exact match in Alt search; Alt showed: 2000 Pokemon Pikachu World Collection French Surfing Pikachu #28 / 2010 Pokemon Japanese World Collection French Holo Pikachu / 2010 Pokemon Japanese World Collection French Holo Pikachu
+feraligatr-cosmos-holo-20 | MACHINE-FAIL | 2026-12-18 | no exact match in Alt search; Alt showed: 2025 Pokemon Svp Promo Korean Illustration Contest 2024 Feraligatr #164 / 2025 Pokemon Scarlet and Violet Black Star Promo Illustration Contest '24 Winner Feraligatr #213 / 2025 Pokemon Scarlet and Violet Black Star Promo Illustration Contest '24 Winner Feraligatr #213
+hitmonchan-star-promo-holo-hgss24 | MACHINE-FAIL | 2026-12-18 | no exact match in Alt search; Alt showed: nothing
+eevee-undaunted-47 | MACHINE-FAIL | 2026-12-18 | no exact match in Alt search; Alt showed: nothing
+burned-tower-japanese-reviving-legends-1st-edition-reverse-holo-78 | MACHINE-FAIL | 2026-12-18 | no exact match in Alt search; Alt showed: nothing
