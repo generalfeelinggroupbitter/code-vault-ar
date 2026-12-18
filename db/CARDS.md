@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 366307 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 366322 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -69791,9 +69791,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-10-15 at $50
 
 ## 2010 Pokémon Heartgold Soulsilver Reverse Foil Growlithe #65
-`growlithe-reverse-holo-65` · checked 2026-12-17 · https://alt.xyz/itm/27b3e086-d09d-4930-a613-4c08da6964e0/sold
+`growlithe-reverse-holo-65` · checked 2026-12-19 · https://alt.xyz/itm/27b3e086-d09d-4930-a613-4c08da6964e0/sold, https://alt.xyz/itm/e5470962-7db2-4917-a579-f540c2abe573/sold
 
-- **BGS 8.5**: 1 sale, newest 2026-10-06 at $110
+- **PSA 10**: 1 sale, newest 2022-05-29 at $162
+- **PSA 9**: 3 sales, newest 2026-03-31 at $100
+- **CGC 9**: 2 sales, newest 2026-08-11 at $19
+- **CGC 8**: 1 sale, newest 2026-04-25 at $60
+- **BGS 8.5**: 2 sales, newest 2026-10-06 at $110
 - **CGC 7.5**: 1 sale, newest 2026-12-13 at $60
 
 ## 2010 Pokémon Heartgold Soulsilver Reverse Foil Heracross U #43
@@ -70717,9 +70721,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2023-10-29 at $22
 
 ## 2010 Pokémon Japanese Reviving Legends 1st Edition Raticate-Reverse Foil #55
-`raticate-reverse-foil-japanese-reviving-legends-1st-edition-reverse-holo-55` · checked 2026-12-17 · https://alt.xyz/itm/a4dde368-c206-4e32-88a3-f3f8911fb168/sold
+`raticate-reverse-foil-japanese-reviving-legends-1st-edition-reverse-holo-55` · checked 2026-12-19 · https://alt.xyz/itm/a4dde368-c206-4e32-88a3-f3f8911fb168/sold, https://alt.xyz/itm/ce8f45b4-5c27-4560-8569-03d3db81558a/sold
 
-- **PSA 10**: 2 sales, newest 2026-09-24 at $104
+- **PSA 10**: 6 sales, newest 2026-09-24 at $104
+- **PSA 9**: 2 sales, newest 2026-05-19 at $23
+- **PSA 8**: 1 sale, newest 2026-04-02 at $11
 
 ## 2010 Pokémon Japanese Reviving Legends 1st Edition Rattata-Reverse Foil #54
 `rattata-reverse-foil-japanese-reviving-legends-1st-edition-reverse-holo-54` · checked 2026-12-19 · https://alt.xyz/itm/0d8036f8-e484-4a7d-8f34-9f05e32aa61d/sold, https://alt.xyz/itm/a62868d5-5ec9-4d31-8130-8d565cb942c6/sold
