@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 365070 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 365215 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -67992,10 +67992,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 6**: 1 sale, newest 2026-05-08 at $14
 
 ## 2010 Pokémon Heartgold and Soulsilver Pikachu #78
-`pikachu-78` · checked 2026-12-17 · https://alt.xyz/itm/606ce10c-e2f0-4b4c-936d-aacc05d8960b/sold
+`pikachu-78` · checked 2026-12-19 · https://alt.xyz/itm/606ce10c-e2f0-4b4c-936d-aacc05d8960b/sold, https://alt.xyz/itm/4e296e46-25de-49fa-b3d0-6dc76f237cce/sold
 
-- **PSA 9**: 1 sale, newest 2026-11-07 at $200
-- **PSA 8**: 4 sales, newest 2026-11-07 at $80
+- **PSA 10**: 15 sales, newest 2026-12-14 at $1,050
+- **PSA 9**: 16 sales, newest 2026-11-29 at $180
+- **PSA 8**: 16 sales, newest 2026-12-17 at $56
+- **PSA 7**: 14 sales, newest 2026-11-22 at $24
+- **PSA 6**: 9 sales, newest 2026-11-29 at $19
+- **PSA 5**: 2 sales, newest 2023-09-30 at $9
+- **PSA 4**: 1 sale, newest 2026-10-01 at $21
+- **PSA 1**: 3 sales, newest 2026-10-07 at $50
+- **CGC 10**: 14 sales, newest 2026-11-08 at $85
+- **CGC 9**: 15 sales, newest 2026-12-06 at $32
+- **CGC 8.5**: 10 sales, newest 2026-12-06 at $24
+- **CGC 8**: 7 sales, newest 2026-09-20 at $20
+- **CGC 7**: 2 sales, newest 2026-08-08 at $29
+- **BGS 9.5**: 1 sale, newest 2026-03-18 at $250
+- **BGS 8**: 1 sale, newest 2025-03-23 at $18
+- **BGS 3.5**: 1 sale, newest 2026-04-06 at $6
+- **CGC 7.5**: 5 sales, newest 2026-09-26 at $30
+- **CGC Authentic**: 5 sales, newest 2026-10-09 at $6
+- **CGC Pristine 10**: 1 sale, newest 2026-03-07 at $216
+- **PSA Authentic**: 2 sales, newest 2026-11-01 at $1,125
 
 ## 2010 Pokémon Heartgold and Soulsilver Player's Pack Raichu #10
 `raichu-10` · checked 2026-12-18 · https://alt.xyz/itm/0ea4e8d9-2be3-4aba-b854-ccc63468584d/sold, https://alt.xyz/itm/df6e48fe-3e42-4778-a6e1-ae694cd2d8c4/sold
@@ -69126,11 +69144,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 1 sale, newest 2026-10-26 at $56
 
 ## 2010 Pokémon Heartgold and Soulsilver Undaunted Reverse Holo Sneasel #68
-`sneasel-undaunted-reverse-holo-68` · checked 2026-12-17 · https://alt.xyz/itm/9c971703-fbfb-429f-aa74-163fba8212df/sold
+`sneasel-undaunted-reverse-holo-68` · checked 2026-12-19 · https://alt.xyz/itm/9c971703-fbfb-429f-aa74-163fba8212df/sold, https://alt.xyz/itm/5915b80c-2923-4219-89c5-cbc5bce8875f/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-03 at $200
-- **PSA 8**: 1 sale, newest 2026-11-01 at $73
-- **CGC 8.5**: 1 sale, newest 2026-10-04 at $65
+- **PSA 10**: 1 sale, newest 2023-03-19 at $132
+- **PSA 9**: 4 sales, newest 2026-10-03 at $200
+- **PSA 8**: 4 sales, newest 2026-11-01 at $73
+- **CGC 8.5**: 2 sales, newest 2026-10-04 at $65
+- **CGC 8**: 2 sales, newest 2026-10-04 at $22
 
 ## 2010 Pokémon Heartgold and Soulsilver Undaunted Reverse Holo Togepi #70
 `togepi-undaunted-reverse-holo-70` · checked 2026-12-18 · https://alt.xyz/itm/8d7a4e49-4c70-4738-973c-b2fa1f44ea61/sold, https://alt.xyz/itm/b55d104e-5e57-4b3d-b3d5-5ca6c9d2f2fa/sold
