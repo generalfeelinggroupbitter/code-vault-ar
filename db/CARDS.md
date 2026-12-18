@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 359587 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 359646 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -66001,11 +66001,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 5 sales, newest 2026-11-05 at $145
 
 ## 2010 Pokémon Black and White Promo Japanese Gym Challenge Pack Psyduck #167BWP
-`psyduck-japanese-promo-167` · checked 2026-12-17 · https://alt.xyz/itm/b46677d1-dafa-4641-a796-9b5de8414673/sold
+`psyduck-japanese-promo-167` · checked 2026-12-18 · https://alt.xyz/itm/b46677d1-dafa-4641-a796-9b5de8414673/sold, https://alt.xyz/itm/8a65416f-335c-4b43-8ccd-c0d98bba5a7d/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-16 at $890
-- **PSA 9**: 3 sales, newest 2026-11-17 at $275
-- **PSA 8**: 2 sales, newest 2026-09-20 at $99
+- **PSA 10**: 16 sales, newest 2026-12-16 at $890
+- **PSA 9**: 15 sales, newest 2026-11-17 at $275
+- **PSA 8**: 10 sales, newest 2026-09-20 at $135
+- **PSA 7**: 2 sales, newest 2024-01-22 at $35
+- **PSA 6**: 1 sale, newest 2025-11-28 at $31
+- **CGC 9.5**: 1 sale, newest 2026-01-18 at $91
 - **CGC 8**: 1 sale, newest 2026-11-12 at $143
 
 ## 2010 Pokémon Black and White Promo Japanese Spring Battle Carnival Kyurem #150BWP
@@ -68668,11 +68671,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-11-29 at $84
 
 ## 2010 Pokémon Heartgold and Soulsilver Undaunted Reverse Holo Pikachu #61
-`pikachu-undaunted-reverse-holo-61` · checked 2026-12-17 · https://alt.xyz/itm/899cca8f-298e-43eb-9bd5-6698e9d03af6/sold
+`pikachu-undaunted-reverse-holo-61` · checked 2026-12-18 · https://alt.xyz/itm/899cca8f-298e-43eb-9bd5-6698e9d03af6/sold, https://alt.xyz/itm/3ede4123-8a2d-406e-98dc-6a995c95de55/sold
 
-- **PSA 8**: 1 sale, newest 2026-09-20 at $427
-- **PSA 6**: 3 sales, newest 2026-12-14 at $330
-- **CGC 9**: 2 sales, newest 2026-10-04 at $700
+- **PSA 9**: 5 sales, newest 2025-10-10 at $250
+- **PSA 8**: 11 sales, newest 2026-09-20 at $427
+- **PSA 7**: 1 sale, newest 2024-10-29 at $10
+- **PSA 6**: 5 sales, newest 2026-12-14 at $330
+- **CGC 9.5**: 2 sales, newest 2026-07-02 at $60
+- **CGC 9**: 5 sales, newest 2026-10-04 at $700
+- **CGC 8.5**: 1 sale, newest 2026-08-31 at $299
+- **CGC 8**: 1 sale, newest 2025-07-15 at $65
+- **CGC Authentic**: 2 sales, newest 2026-10-07 at $80
 - **PSA 8.5**: 1 sale, newest 2026-10-21 at $1,251
 
 ## 2010 Pokémon Heartgold and Soulsilver Undaunted Reverse Holo Raichu #33
