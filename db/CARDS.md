@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 364348 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 364392 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -65987,10 +65987,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 2 sales, newest 2026-10-15 at $39
 
 ## 2010 Pokémon Black and White Japanese Promos Purrloin #149BWP
-`purrloin-japanese-promo-149` · checked 2026-12-17 · https://alt.xyz/itm/673da3e7-14d8-42c9-9939-118a851c0445/sold
+`purrloin-japanese-promo-149` · checked 2026-12-18 · https://alt.xyz/itm/673da3e7-14d8-42c9-9939-118a851c0445/sold, https://alt.xyz/itm/7f069c2d-f2ec-4455-9116-79ded3d42191/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-01 at $250
-- **PSA 9**: 2 sales, newest 2026-10-08 at $82
+- **PSA 10**: 16 sales, newest 2026-12-01 at $250
+- **PSA 9**: 9 sales, newest 2026-10-08 at $82
+- **PSA 8**: 3 sales, newest 2025-12-21 at $24
+- **BGS 10**: 1 sale, newest 2025-11-04 at $171
+- **BGS 9.5**: 2 sales, newest 2025-09-04 at $100
 
 ## 2010 Pokémon Black and White Japanese White Collection Holo Zekrom #20
 `zekrom-japanese-holo-20` · checked 2026-12-18 · https://alt.xyz/itm/0c032414-7599-4540-82a7-85cef26f19f6/sold, https://alt.xyz/itm/e0a3683a-cb98-4a80-9282-8aea85237b72/sold
@@ -66791,9 +66794,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 2 sales, newest 2026-10-06 at $60
 
 ## 2010 Pokémon Heartgold & Soulsilver Ninetales-Reverse Foil #7
-`ninetales-reverse-foil-reverse-holo-7` · checked 2026-12-17 · https://alt.xyz/itm/a23095bd-6be5-4178-a5ea-53dfa9cf90b6/sold
+`ninetales-reverse-foil-reverse-holo-7` · checked 2026-12-18 · https://alt.xyz/itm/a23095bd-6be5-4178-a5ea-53dfa9cf90b6/sold, https://alt.xyz/itm/74c8b0ce-c71a-4131-a138-76a13082a893/sold
 
-- **PSA 8**: 2 sales, newest 2026-11-04 at $250
+- **PSA 9**: 1 sale, newest 2023-08-20 at $31
+- **PSA 8**: 11 sales, newest 2026-11-04 at $250
+- **PSA 7**: 4 sales, newest 2026-05-14 at $22
+- **PSA Authentic**: 2 sales, newest 2026-06-16 at $650
 
 ## 2010 Pokémon Heartgold & Soulsilver Promo Cracked Ice Holo Latias #HGSS10
 `latias-promo-cracked-ice-holo-hgss10` · checked 2026-12-18 · https://alt.xyz/itm/6f195598-4abc-4790-9200-319ef9f52e2c/sold, https://alt.xyz/itm/c5dc7e7f-982a-4b1d-9a9c-d3d5c7c54fc8/sold
