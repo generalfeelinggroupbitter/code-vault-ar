@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 357290 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 357328 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -70414,9 +70414,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-09-25 at $12
 
 ## 2010 Pokémon Reviving Legends Unlimited Japanese Togekiss #61
-`togekiss-japanese-reviving-legends-61` · checked 2026-12-17 · https://alt.xyz/itm/897f53a8-46f4-4bb4-b60f-bf94cd01c137/sold
+`togekiss-japanese-reviving-legends-61` · checked 2026-12-18 · https://alt.xyz/itm/897f53a8-46f4-4bb4-b60f-bf94cd01c137/sold, https://alt.xyz/itm/4d4914d2-4fc7-4c2b-b72b-da9cea0cb338/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-10 at $2,500
+- **PSA 10**: 4 sales, newest 2026-11-10 at $2,500
+- **PSA 7**: 1 sale, newest 2026-04-21 at $33
+- **BGS 9.5**: 1 sale, newest 2026-02-03 at $40
+- **CGC 2.5**: 1 sale, newest 2026-08-09 at $12
 
 ## 2010 Pokémon Reviving Legends Unlimited Japanese Umbreon #37
 `umbreon-japanese-reviving-legends-37` · checked 2026-12-18 · https://alt.xyz/itm/029140ac-debd-4a97-9c71-5726c99d0227/sold, https://alt.xyz/itm/3fa1f3af-f4a4-4d2f-a90b-23f5bd3dae21/sold
@@ -70554,11 +70557,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-09-03 at $500
 
 ## 2010 Pokémon White Collection 1st Edition Japanese Zekrom #55
-`zekrom-japanese-collection-1st-edition-55` · checked 2026-12-17 · https://alt.xyz/itm/912fb2d1-955b-47aa-8ed1-811215699b26/sold
+`zekrom-japanese-collection-1st-edition-55` · checked 2026-12-18 · https://alt.xyz/itm/912fb2d1-955b-47aa-8ed1-811215699b26/sold, https://alt.xyz/itm/cbabbda1-5478-4da6-9a04-a1398333fbe8/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-08 at $1,740
-- **PSA 9**: 2 sales, newest 2026-12-07 at $525
-- **PSA 5**: 1 sale, newest 2026-12-16 at $81
+- **PSA 10**: 14 sales, newest 2026-11-08 at $1,740
+- **PSA 9**: 15 sales, newest 2026-12-07 at $525
+- **PSA 8**: 2 sales, newest 2025-10-24 at $89
+- **PSA 7**: 3 sales, newest 2026-04-28 at $140
+- **PSA 6**: 1 sale, newest 2025-07-27 at $92
+- **PSA 5**: 2 sales, newest 2026-12-16 at $81
+- **PSA 4**: 1 sale, newest 2025-04-06 at $13
+- **PSA 1**: 2 sales, newest 2026-08-16 at $41
+- **BGS 9**: 1 sale, newest 2025-02-01 at $115
 
 ## 2010 Pokémon White Collection Japanese 1st Edition Thundurus #54
 `thundurus-japanese-collection-1st-edition-54` · checked 2026-12-17 · https://alt.xyz/itm/0023a6eb-a078-4764-a076-7efd3c994309/sold
