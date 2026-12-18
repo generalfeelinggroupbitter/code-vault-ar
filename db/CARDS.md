@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 357164 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 357227 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -69071,11 +69071,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 1 sale, newest 2026-11-15 at $360
 
 ## 2010 Pokémon Hs Triumphant Holo Victreebel #12
-`victreebel-hs-triumphant-holo-12` · checked 2026-12-17 · https://alt.xyz/itm/ff76f3fa-5729-4e76-ba2f-bff6d989bd7d/sold
+`victreebel-hs-triumphant-holo-12` · checked 2026-12-18 · https://alt.xyz/itm/ff76f3fa-5729-4e76-ba2f-bff6d989bd7d/sold, https://alt.xyz/itm/339ec269-3212-4316-846a-0dbc63406783/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-25 at $2,697
-- **PSA 9**: 8 sales, newest 2026-12-06 at $65
-- **PSA 8**: 2 sales, newest 2026-12-03 at $50
+- **PSA 10**: 15 sales, newest 2026-10-25 at $2,697
+- **PSA 9**: 15 sales, newest 2026-12-06 at $65
+- **PSA 8**: 12 sales, newest 2026-12-03 at $50
+- **PSA 7**: 4 sales, newest 2026-11-02 at $33
+- **PSA 6**: 1 sale, newest 2022-11-06 at $4
+- **CGC 10**: 1 sale, newest 2025-03-17 at $19
+- **CGC 9.5**: 1 sale, newest 2025-07-27 at $16
+- **CGC 9**: 4 sales, newest 2026-11-05 at $33
+- **CGC 8.5**: 6 sales, newest 2026-10-12 at $20
+- **CGC 8**: 4 sales, newest 2026-10-11 at $17
+- **BGS 9**: 1 sale, newest 2026-04-02 at $11
+- **BGS 8.5**: 1 sale, newest 2024-10-20 at $15
+- **CGC 7.5**: 1 sale, newest 2026-11-08 at $14
 
 ## 2010 Pokémon Hs Triumphant Reverse Holo Celebi #3
 `celebi-hs-triumphant-reverse-holo-3` · checked 2026-12-17 · https://alt.xyz/itm/62f1a58b-7364-4c9f-aaaa-5361d9dbbdea/sold
@@ -70467,10 +70477,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 7.5**: 1 sale, newest 2026-12-04 at $200
 
 ## 2010 Pokémon Tyranitar Constructed Starter Deck Japanese Holo Tyranitar #009
-`tyranitar-japanese-constructed-starter-deck-holo-9` · checked 2026-12-17 · https://alt.xyz/itm/3c60707a-c72d-437d-ba3f-8f53be85920a/sold
+`tyranitar-japanese-constructed-starter-deck-holo-9` · checked 2026-12-18 · https://alt.xyz/itm/3c60707a-c72d-437d-ba3f-8f53be85920a/sold, https://alt.xyz/itm/2428ab8f-3bd9-42da-a3b2-5ea89dfb1f39/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-13 at $2,600
-- **PSA 9**: 1 sale, newest 2026-09-28 at $400
+- **PSA 10**: 9 sales, newest 2026-11-13 at $2,600
+- **PSA 9**: 2 sales, newest 2026-09-28 at $400
+- **PSA 8**: 1 sale, newest 2024-05-09 at $21
+- **CGC 10**: 1 sale, newest 2026-09-06 at $348
+- **CGC 8**: 1 sale, newest 2026-02-14 at $23
 
 ## 2010 Pokémon Unleashed Cracked Ice Holo Blastoise #13
 `blastoise-unleashed-cracked-ice-holo-13` · checked 2026-12-18 · https://alt.xyz/itm/443196f1-7f16-4421-b353-8cee9b27922f/sold, https://alt.xyz/itm/fdd05a94-4063-430a-b732-a7211a57df63/sold
