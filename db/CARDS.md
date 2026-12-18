@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 362594 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 362652 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -66091,12 +66091,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2025-08-24 at $180
 
 ## 2010 Pokémon Black Star Promo Heartgold and Soulsilver Holo Triumphant Three Pack Blisters Porygon2 #HGSS23
-`porygon2-star-promo-holo-hgss23` · checked 2026-12-17 · https://alt.xyz/itm/6917bff8-59b5-4e56-a39d-2467bb57d259/sold
+`porygon2-star-promo-holo-hgss23` · checked 2026-12-18 · https://alt.xyz/itm/6917bff8-59b5-4e56-a39d-2467bb57d259/sold, https://alt.xyz/itm/07135927-d8e8-4b3d-b7a6-15eb8dfe5a3a/sold
 
-- **PSA 9**: 11 sales, newest 2026-11-30 at $200
-- **PSA 8**: 10 sales, newest 2026-12-03 at $96
-- **CGC 10**: 1 sale, newest 2026-10-05 at $500
-- **CGC 9.5**: 1 sale, newest 2026-10-15 at $79
+- **PSA 10**: 11 sales, newest 2026-08-29 at $4,800
+- **PSA 9**: 15 sales, newest 2026-11-30 at $200
+- **PSA 8**: 14 sales, newest 2026-12-03 at $96
+- **PSA 7**: 15 sales, newest 2026-06-04 at $28
+- **PSA 6**: 3 sales, newest 2026-04-06 at $15
+- **PSA 5**: 2 sales, newest 2023-01-10 at $15
+- **PSA 4**: 3 sales, newest 2026-07-26 at $22
+- **CGC 10**: 2 sales, newest 2026-10-05 at $500
+- **CGC 9.5**: 2 sales, newest 2026-10-15 at $79
+- **CGC 9**: 3 sales, newest 2026-04-30 at $38
+- **CGC 8.5**: 3 sales, newest 2026-11-28 at $50
+- **CGC 8**: 3 sales, newest 2026-07-19 at $14
+- **CGC 7**: 1 sale, newest 2026-10-25 at $22
+- **CGC 3.5**: 1 sale, newest 2026-12-13 at $10
+- **CGC 5.5**: 1 sale, newest 2026-07-26 at $10
+- **CGC 6**: 1 sale, newest 2026-07-26 at $14
+- **PSA Authentic**: 1 sale, newest 2024-02-04 at $275
 
 ## 2010 Pokémon Black Star Promos Heartgold and Soulsilver Holo Fall Collector's Tins Entei #HGSS20
 `entei-star-promo-holo-hgss20` · checked 2026-12-18 · https://alt.xyz/itm/f70b301f-8bbe-473b-98b1-24274be51eac/sold, https://alt.xyz/itm/c212ee42-3c13-4b3c-a031-b4bf9f4352ba/sold
