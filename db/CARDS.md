@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 362716 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 362730 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -69994,9 +69994,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-12-05 at $200
 
 ## 2010 Pokémon Japanese Clash At the Summit 1st Edition Electabuzz-Reverse Foil #29
-`electabuzz-reverse-foil-japanese-clash-at-summit-1st-edition-reverse-holo-29` · checked 2026-12-17 · https://alt.xyz/itm/8320f043-e3c5-4507-9cf2-79c68ea74f20/sold
+`electabuzz-reverse-foil-japanese-clash-at-summit-1st-edition-reverse-holo-29` · checked 2026-12-18 · https://alt.xyz/itm/8320f043-e3c5-4507-9cf2-79c68ea74f20/sold, https://alt.xyz/itm/0ac64413-0387-4864-b968-6873ab2204eb/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-21 at $249
+- **PSA 10**: 11 sales, newest 2026-11-21 at $249
+- **PSA 9**: 4 sales, newest 2026-07-12 at $32
+- **PSA 8**: 1 sale, newest 2026-01-26 at $26
+- **CGC 9**: 1 sale, newest 2026-08-02 at $14
+- **CGC Pristine 10**: 1 sale, newest 2026-07-21 at $330
 
 ## 2010 Pokémon Japanese Clash At the Summit 1st Edition Indigo Plateau-Reverse Foil #79
 `indigo-plateau-reverse-foil-japanese-clash-at-summit-1st-edition-reverse-holo-79` · checked 2026-12-18 · https://alt.xyz/itm/80cb1389-6d12-4af2-a617-b7aeb114bd35/sold, https://alt.xyz/itm/a17f076f-7b79-412a-90fa-06266dbf5e7b/sold
