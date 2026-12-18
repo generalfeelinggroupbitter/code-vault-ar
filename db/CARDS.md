@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 365331 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 365349 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -67650,7 +67650,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2025-07-27 at $50
 
 ## 2010 Pokémon Heartgold and Soulsilver Black Star Promos German Latias Cosmos Holo P #HGSS10CSM
-`latias-cosmos-holo-p-star-german-promo-cosmos-holo-hgss10csm` · checked 2026-12-17 · https://alt.xyz/itm/e859d95e-f276-4f82-906b-53f0250e74b7/sold
+`latias-cosmos-holo-p-star-german-promo-cosmos-holo-hgss10csm` · checked 2026-12-19 · https://alt.xyz/itm/e859d95e-f276-4f82-906b-53f0250e74b7/sold, https://alt.xyz/itm/e2773179-f244-4732-a6a8-81ed74fd484f/sold
 
 - **CGC 8**: 1 sale, newest 2026-09-27 at $56
 - **BGS 9**: 1 sale, newest 2026-11-29 at $189
@@ -71591,9 +71591,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6**: 1 sale, newest 2024-01-31 at $375
 
 ## 2010 Pokémon Reviving Legends Unlimited Japanese Entei/Suicune #66
-`entei-suicune-japanese-reviving-legends-66` · checked 2026-12-17 · https://alt.xyz/itm/6b299956-d517-4465-b84c-a2d0889fa113/sold
+`entei-suicune-japanese-reviving-legends-66` · checked 2026-12-19 · https://alt.xyz/itm/6b299956-d517-4465-b84c-a2d0889fa113/sold, https://alt.xyz/itm/71532027-8c64-42b3-923a-66ae39c8b63d/sold
 
-- **PSA 9**: 2 sales, newest 2026-10-25 at $132
+- **PSA 10**: 5 sales, newest 2026-08-06 at $676
+- **PSA 9**: 9 sales, newest 2026-10-25 at $132
+- **PSA 8**: 3 sales, newest 2025-04-21 at $42
+- **PSA 7**: 1 sale, newest 2026-03-29 at $53
+- **BGS 7**: 1 sale, newest 2024-08-11 at $55
+- **CGC 5**: 1 sale, newest 2024-06-16 at $13
 
 ## 2010 Pokémon Reviving Legends Unlimited Japanese Gliscor #32
 `gliscor-japanese-reviving-legends-32` · checked 2026-12-18 · https://alt.xyz/itm/45068800-8f23-422b-95e0-e2010d1e69b5/sold, https://alt.xyz/itm/18f85232-8fad-4488-9186-373a6e030206/sold

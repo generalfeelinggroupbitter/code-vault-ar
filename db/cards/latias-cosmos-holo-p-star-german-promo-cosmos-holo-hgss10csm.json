@@ -33,8 +33,47 @@
   "Alt"
  ],
  "sources": [
-  "https://alt.xyz/itm/e859d95e-f276-4f82-906b-53f0250e74b7/sold"
+  "https://alt.xyz/itm/e859d95e-f276-4f82-906b-53f0250e74b7/sold",
+  "https://alt.xyz/itm/e2773179-f244-4732-a6a8-81ed74fd484f/sold"
  ],
  "note": "Era sweep 2010 (HGSS era): new card from Alt sold listings (90 days, $50+). The Miner gives it its full read.",
- "asOf": "2026-12-17"
+ "asOf": "2026-12-19",
+ "pop": [
+  [
+   "BGS 9.5",
+   1
+  ],
+  [
+   "BGS 9",
+   2
+  ],
+  [
+   "BGS 8.5",
+   1
+  ],
+  [
+   "BGS 8",
+   2
+  ],
+  [
+   "BGS 5.5",
+   1
+  ],
+  [
+   "CGC 9",
+   1
+  ],
+  [
+   "CGC 8.5",
+   4
+  ],
+  [
+   "CGC 8",
+   7
+  ],
+  [
+   "CGC 7",
+   1
+  ]
+ ]
 }
