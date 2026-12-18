@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 358255 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 358387 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -68493,12 +68493,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2024-05-26 at $450
 
 ## 2010 Pokémon Heartgold and Soulsilver Undaunted Pikachu #61
-`pikachu-undaunted-61` · checked 2026-12-17 · https://alt.xyz/itm/4cf1e223-e255-4d8d-9381-54bb0a3b2e40/sold
+`pikachu-undaunted-61` · checked 2026-12-18 · https://alt.xyz/itm/4cf1e223-e255-4d8d-9381-54bb0a3b2e40/sold, https://alt.xyz/itm/52465c46-22a5-447b-a65b-5481dc2f9915/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-02 at $1,490
-- **PSA 9**: 2 sales, newest 2026-12-16 at $200
-- **PSA 8**: 7 sales, newest 2026-11-02 at $53
-- **BGS 8.5**: 1 sale, newest 2026-11-02 at $150
+- **PSA 10**: 11 sales, newest 2026-12-02 at $1,490
+- **PSA 9**: 16 sales, newest 2026-12-16 at $200
+- **PSA 8**: 16 sales, newest 2026-11-02 at $57
+- **PSA 7**: 7 sales, newest 2026-12-16 at $27
+- **PSA 6**: 2 sales, newest 2026-06-09 at $36
+- **PSA 5**: 1 sale, newest 2025-08-29 at $12
+- **CGC 9**: 2 sales, newest 2026-03-04 at $16
+- **CGC 8.5**: 3 sales, newest 2026-11-08 at $20
+- **CGC 8**: 3 sales, newest 2026-05-31 at $8
+- **BGS 8.5**: 3 sales, newest 2026-11-19 at $37
+- **CGC 5.5**: 1 sale, newest 2023-10-16 at $4
+- **CGC 7.5**: 2 sales, newest 2026-10-18 at $13
+- **CGC Authentic**: 2 sales, newest 2026-11-24 at $11
+- **PSA Authentic**: 1 sale, newest 2026-10-28 at $600
 
 ## 2010 Pokémon Heartgold and Soulsilver Undaunted Promo Cracked Ice Holo Blisters Exclusive Gliscor #490
 `gliscor-undaunted-promo-cracked-ice-holo-490` · checked 2026-12-18 · https://alt.xyz/itm/ac011ea6-f9ae-4369-8969-769640f12cd0/sold, https://alt.xyz/itm/dda64fdb-ea8f-4443-8154-0a1038ccbd32/sold
@@ -69305,12 +69315,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 2 sales, newest 2026-11-05 at $975
 
 ## 2010 Pokémon Hs Unleashed Promos Crobat #1495
-`crobat-hs-unleashed-promo-1495` · checked 2026-12-17 · https://alt.xyz/itm/8ca775aa-8177-4b95-977e-f8f18f291401/sold
+`crobat-hs-unleashed-promo-1495` · checked 2026-12-18 · https://alt.xyz/itm/8ca775aa-8177-4b95-977e-f8f18f291401/sold, https://alt.xyz/itm/a93e0a0a-098f-4abe-9a62-d5e66286c9df/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-27 at $1,756
-- **PSA 9**: 4 sales, newest 2026-11-27 at $100
-- **PSA 8**: 1 sale, newest 2026-10-14 at $80
-- **CGC 10**: 2 sales, newest 2026-11-07 at $100
+- **PSA 10**: 14 sales, newest 2026-10-27 at $1,756
+- **PSA 9**: 16 sales, newest 2026-11-27 at $100
+- **PSA 8**: 10 sales, newest 2026-11-07 at $42
+- **PSA 7**: 2 sales, newest 2026-11-01 at $40
+- **CGC 10**: 15 sales, newest 2026-11-07 at $100
+- **CGC 9.5**: 5 sales, newest 2025-01-20 at $15
+- **CGC 9**: 10 sales, newest 2026-11-22 at $22
+- **CGC 8.5**: 4 sales, newest 2026-01-18 at $12
+- **CGC 8**: 2 sales, newest 2025-09-04 at $11
+- **BGS 9**: 2 sales, newest 2026-09-27 at $36
+- **CGC 6**: 1 sale, newest 2026-10-25 at $10
+- **CGC Pristine 10**: 3 sales, newest 2026-04-04 at $125
 
 ## 2010 Pokémon Hs Unleashed Promos Poliwag #58b95
 `poliwag-hs-unleashed-promo-58b95` · checked 2026-12-17 · https://alt.xyz/itm/2cc95c98-5eea-47bb-b6b5-6f2636483b2f/sold
