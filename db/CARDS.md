@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 362399 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 362496 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -69133,13 +69133,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2025-01-25 at $40
 
 ## 2010 Pokémon Heartgold Soulsilver Alph Lithograph #124
-`alph-lithograph-124` · checked 2026-12-17 · https://alt.xyz/itm/8e445e42-5e0b-40c5-b6bc-e35965696301/sold
+`alph-lithograph-124` · checked 2026-12-18 · https://alt.xyz/itm/8e445e42-5e0b-40c5-b6bc-e35965696301/sold, https://alt.xyz/itm/9a30e69c-d6df-413f-b11a-da023b4cb09c/sold
 
-- **PSA 9**: 2 sales, newest 2026-10-13 at $510
-- **PSA 8**: 1 sale, newest 2026-09-29 at $180
-- **PSA 7**: 2 sales, newest 2026-11-16 at $150
+- **PSA 9**: 16 sales, newest 2026-10-13 at $510
+- **PSA 8**: 15 sales, newest 2026-09-29 at $180
+- **PSA 7**: 15 sales, newest 2026-11-16 at $150
+- **PSA 6**: 3 sales, newest 2026-03-27 at $30
+- **PSA 1**: 2 sales, newest 2026-04-09 at $150
+- **CGC 10**: 2 sales, newest 2026-05-24 at $660
+- **CGC 9**: 5 sales, newest 2026-05-29 at $150
+- **CGC 8.5**: 6 sales, newest 2025-07-27 at $50
+- **CGC 8**: 1 sale, newest 2025-03-05 at $47
 - **CGC 7**: 2 sales, newest 2026-12-13 at $115
+- **BGS 9**: 2 sales, newest 2026-02-04 at $42
+- **BGS 8.5**: 1 sale, newest 2024-06-09 at $26
+- **BGS 8**: 1 sale, newest 2026-04-09 at $66
 - **CGC 5.5**: 1 sale, newest 2026-10-13 at $79
+- **CGC 6.5**: 3 sales, newest 2026-09-06 at $53
+- **CGC 7.5**: 1 sale, newest 2025-12-01 at $60
+- **PSA 8.5**: 3 sales, newest 2024-09-07 at $90
 
 ## 2010 Pokémon Heartgold Soulsilver Fighting Energy #120
 `fighting-energy-120` · checked 2026-12-17 · https://alt.xyz/itm/dddd11f5-ff6c-4fed-bf32-6a382c32f9a3/sold
@@ -69183,9 +69195,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2026-09-23 at $410
 
 ## 2010 Pokémon Heartgold Soulsilver Hitmontop #5
-`hitmontop-5` · checked 2026-12-17 · https://alt.xyz/itm/427459cd-fe5a-4642-b0b5-3c00f3e64b11/sold
+`hitmontop-5` · checked 2026-12-18 · https://alt.xyz/itm/427459cd-fe5a-4642-b0b5-3c00f3e64b11/sold, https://alt.xyz/itm/11b2012f-faa7-42ae-a2bb-c198114befb3/sold
 
-- **PSA 9**: 3 sales, newest 2026-11-15 at $365
+- **PSA 9**: 11 sales, newest 2026-11-15 at $365
+- **PSA 8**: 7 sales, newest 2026-07-19 at $25
+- **PSA 7**: 3 sales, newest 2026-08-08 at $6
+- **CGC 10**: 2 sales, newest 2026-02-04 at $26
+- **CGC 9.5**: 1 sale, newest 2026-10-08 at $38
+- **CGC 9**: 2 sales, newest 2026-12-12 at $41
+- **CGC 8.5**: 2 sales, newest 2026-09-02 at $20
+- **CGC 7.5**: 1 sale, newest 2026-05-10 at $7
 
 ## 2010 Pokémon Heartgold Soulsilver Holo Arcanine #1
 `arcanine-holo-1` · checked 2026-12-18 · https://alt.xyz/itm/cd3533a1-c36d-427e-b08a-4d5c6bdbb8f5/sold, https://alt.xyz/itm/9f8f1a37-97e5-44ea-bcba-ee86bf191208/sold

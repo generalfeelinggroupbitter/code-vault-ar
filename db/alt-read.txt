@@ -9258,3 +9258,5 @@ lucario-gl-world-championships-promo-8 | ONEREAD-DONE | 2026-12-18 | replaced 2 
 blastoise-unleashed-reverse-holo-13 | ONEREAD-DONE | 2026-12-18 | replaced 9 sales (last 12 months + Alt's span per grade) with 46 from Alt; pop 22 grades
 gyarados-spanish-123 | ONEREAD-DONE | 2026-12-18 | replaced 2 sales (last 12 months + Alt's span per grade) with 6 from Alt; pop 7 grades
 hitmonchan-undaunted-reverse-holo-51 | ONEREAD-DONE | 2026-12-18 | replaced 2 sales (last 12 months + Alt's span per grade) with 14 from Alt; pop 12 grades
+hitmontop-5 | ONEREAD-DONE | 2026-12-18 | replaced 3 sales (last 12 months + Alt's span per grade) with 29 from Alt; pop 17 grades
+alph-lithograph-124 | ONEREAD-DONE | 2026-12-18 | replaced 8 sales (last 12 months + Alt's span per grade) with 79 from Alt; pop 28 grades
