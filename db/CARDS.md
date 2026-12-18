@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 364853 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 364869 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -70299,10 +70299,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8.5**: 1 sale, newest 2026-08-17 at $118
 
 ## 2010 Pokémon Japanese Clash At the Summit 1st Edition Pidgeotto-Reverse Foil #59
-`pidgeotto-reverse-foil-japanese-clash-at-summit-1st-edition-reverse-holo-59` · checked 2026-12-17 · https://alt.xyz/itm/aac5f792-9e66-40ac-8141-8fbd6a501acf/sold
+`pidgeotto-reverse-foil-japanese-clash-at-summit-1st-edition-reverse-holo-59` · checked 2026-12-18 · https://alt.xyz/itm/aac5f792-9e66-40ac-8141-8fbd6a501acf/sold, https://alt.xyz/itm/ce6222a0-ea4b-4b6d-a86a-46190c85745c/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-13 at $139
-- **PSA 9**: 1 sale, newest 2026-10-22 at $59
+- **PSA 10**: 4 sales, newest 2026-12-13 at $139
+- **PSA 9**: 2 sales, newest 2026-10-22 at $59
 
 ## 2010 Pokémon Japanese Clash At the Summit 1st Edition Rapidash #11
 `rapidash-japanese-clash-at-summit-1st-edition-11` · checked 2026-12-18 · https://alt.xyz/itm/03b638dd-3541-4e0d-bd2e-247810642079/sold, https://alt.xyz/itm/17ac0077-89be-4863-b720-92a5c25803b3/sold
@@ -70505,9 +70505,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-09-23 at $125
 
 ## 2010 Pokémon Japanese Reviving Legends 1st Edition Rotom-Reverse Foil #21
-`rotom-reverse-foil-japanese-reviving-legends-1st-edition-reverse-holo-21` · checked 2026-12-17 · https://alt.xyz/itm/8ec7c3aa-2bd4-4d5d-b938-f5cbb6b2a85d/sold
+`rotom-reverse-foil-japanese-reviving-legends-1st-edition-reverse-holo-21` · checked 2026-12-18 · https://alt.xyz/itm/8ec7c3aa-2bd4-4d5d-b938-f5cbb6b2a85d/sold, https://alt.xyz/itm/b3d87ebb-71a4-4974-9796-aa8a28cfdfca/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-13 at $221
+- **PSA 10**: 10 sales, newest 2026-10-13 at $221
+- **PSA 9**: 4 sales, newest 2025-10-06 at $69
+- **PSA 8**: 1 sale, newest 2025-05-17 at $30
 
 ## 2010 Pokémon Japanese Reviving Legends 1st Edition Scyther-Reverse #5
 `scyther-reverse-japanese-reviving-legends-1st-edition-reverse-holo-5` · checked 2026-12-18 · https://alt.xyz/itm/58837d63-70b7-4431-9deb-51848a060884/sold, https://alt.xyz/itm/cb235395-4663-4939-bc4e-76feed4d5cf7/sold
