@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 366206 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 366215 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -70132,9 +70132,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 2 sales, newest 2026-09-27 at $20
 
 ## 2010 Pokémon Hs Triumphant Reverse Holo Electrode #34
-`electrode-hs-triumphant-reverse-holo-34` · checked 2026-12-17 · https://alt.xyz/itm/718772f8-973d-4776-a05d-e8fce87d3978/sold
+`electrode-hs-triumphant-reverse-holo-34` · checked 2026-12-19 · https://alt.xyz/itm/718772f8-973d-4776-a05d-e8fce87d3978/sold, https://alt.xyz/itm/a201df07-7f02-4fae-85ec-0edfb62766f4/sold
 
-- **PSA 8**: 2 sales, newest 2026-12-03 at $73
+- **PSA 9**: 3 sales, newest 2024-01-14 at $15
+- **PSA 8**: 4 sales, newest 2026-12-03 at $73
+- **CGC 8.5**: 2 sales, newest 2026-10-04 at $12
 
 ## 2010 Pokémon Hs Triumphant Reverse Holo Gastly #63
 `gastly-hs-triumphant-reverse-holo-63` · checked 2026-12-18 · https://alt.xyz/itm/82736ce4-546d-4d8f-8008-5093dcaf6bef/sold, https://alt.xyz/itm/def8d183-92ec-452f-9e69-0749313c4c7d/sold
@@ -70333,9 +70335,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-09-27 at $20
 
 ## 2010 Pokémon Hs Unleashed Reverse Holo Poliwrath #21
-`poliwrath-hs-unleashed-reverse-holo-21` · checked 2026-12-17 · https://alt.xyz/itm/0523be8d-0aee-45c9-9389-2b12bb871586/sold
+`poliwrath-hs-unleashed-reverse-holo-21` · checked 2026-12-19 · https://alt.xyz/itm/0523be8d-0aee-45c9-9389-2b12bb871586/sold, https://alt.xyz/itm/042213e9-73a9-4234-92fd-a626ce002584/sold
 
-- **PSA 8**: 1 sale, newest 2026-12-14 at $130
+- **PSA 8**: 3 sales, newest 2026-12-14 at $130
 - **PSA 6**: 1 sale, newest 2026-10-09 at $50
 
 ## 2010 Pokémon Hs Unleashed Reverse Holo Steelix #24

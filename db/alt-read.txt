@@ -9434,3 +9434,5 @@ pupitar-reverse-foil-japanese-reviving-legends-1st-edition-reverse-holo-34 | ONE
 bronzor-reverse-foil-japanese-clash-at-summit-1st-edition-reverse-holo-56 | ONEREAD-DONE | 2026-12-19 | replaced 2 sales (last 12 months + Alt's span per grade) with 3 from Alt; pop 3 grades
 metagross-hs-unleashed-reverse-holo-4 | ONEREAD-DONE | 2026-12-19 | replaced 2 sales (last 12 months + Alt's span per grade) with 6 from Alt; pop 9 grades
 burned-tower-undaunted-71 | ONEREAD-DONE | 2026-12-19 | replaced 2 sales (last 12 months + Alt's span per grade) with 22 from Alt; pop 14 grades
+poliwrath-hs-unleashed-reverse-holo-21 | ONEREAD-DONE | 2026-12-19 | replaced 2 sales (last 12 months + Alt's span per grade) with 4 from Alt; pop 4 grades
+electrode-hs-triumphant-reverse-holo-34 | ONEREAD-DONE | 2026-12-19 | replaced 2 sales (last 12 months + Alt's span per grade) with 9 from Alt; pop 8 grades
