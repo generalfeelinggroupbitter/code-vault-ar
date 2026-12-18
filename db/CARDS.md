@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 366076 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 366104 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -69885,9 +69885,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 2 sales, newest 2026-03-19 at $250
 
 ## 2010 Pokémon Heartgold Soulsilver Spanish Lugia Legend #114
-`lugia-legend-spanish-114` · checked 2026-12-17 · https://alt.xyz/itm/fdfab1c9-da6b-492a-afa6-c6e9e164691b/sold
+`lugia-legend-spanish-114` · checked 2026-12-19 · https://alt.xyz/itm/fdfab1c9-da6b-492a-afa6-c6e9e164691b/sold, https://alt.xyz/itm/cdc1c293-7b74-4c7d-b7a1-0b747772921c/sold
 
-- **PSA 8**: 2 sales, newest 2026-12-06 at $126
+- **PSA 9**: 9 sales, newest 2026-02-18 at $250
+- **PSA 8**: 9 sales, newest 2026-12-06 at $126
+- **PSA 7**: 5 sales, newest 2026-09-02 at $91
+- **CGC 9.5**: 1 sale, newest 2025-05-25 at $138
+- **CGC 9**: 1 sale, newest 2025-05-25 at $89
+- **CGC 8.5**: 4 sales, newest 2025-08-03 at $124
+- **BGS 8.5**: 1 sale, newest 2026-06-07 at $170
 
 ## 2010 Pokémon Heartgold Soulsilver Spanish Raichu #10
 `raichu-spanish-10` · checked 2026-12-17 · https://alt.xyz/itm/c23c8948-feb3-4907-9fe0-95eb42fd707f/sold
