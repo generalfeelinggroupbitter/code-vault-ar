@@ -9158,3 +9158,5 @@ psychic-energy-119 | ONEREAD-DONE | 2026-12-18 | replaced 2 sales (last 12 month
 latios-japanese-legend-collection-promo-holo-46 | ONEREAD-DONE | 2026-12-18 | replaced 30 sales (last 12 months + Alt's span per grade) with 73 from Alt; pop 31 grades
 crobat-unleashed-holo-84 | ONEREAD-DONE | 2026-12-18 | replaced 30 sales (last 12 months + Alt's span per grade) with 122 from Alt; pop 35 grades
 minun-promo-hgss17 | ONEREAD-DONE | 2026-12-18 | replaced 3 sales (last 12 months + Alt's span per grade) with 10 from Alt; pop 17 grades
+ninetales-holo-7 | ONEREAD-DONE | 2026-12-18 | replaced 6 sales (last 12 months + Alt's span per grade) with 82 from Alt; pop 25 grades
+meganium-109 | ONEREAD-DONE | 2026-12-18 | replaced 41 sales (last 12 months + Alt's span per grade) with 159 from Alt; pop 32 grades

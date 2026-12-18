@@ -1323,3 +1323,5 @@ psychic-energy-119 | PSA 9 | $9 | 2023-05-28 | Alt-reported eBay (auction) | gra
 latios-japanese-legend-collection-promo-holo-46 | CGC 10 | $34 | 2025-02-16 | Alt-reported eBay (auction) | grade median $142 | OPEN
 crobat-unleashed-holo-84 | CGC 8 | $12 | 2025-06-07 | Alt-reported eBay (auction) | grade median $52 | OPEN
 crobat-unleashed-holo-84 | PSA 6 | $10 | 2025-01-11 | Alt-reported eBay (auction) | grade median $50 | OPEN
+meganium-109 | PSA 10 | $31 | 2026-03-29 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $1,000 | OPEN
+meganium-109 | CGC 8 | $6 | 2024-12-20 | Alt-reported eBay (auction) | grade median $58 | OPEN
