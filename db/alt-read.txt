@@ -9132,3 +9132,5 @@ pikachu-japanese-world-promo | MACHINE-FAIL | 2026-12-18 | no exact match in Alt
 pikachu-world-collection-holo | MACHINE-FAIL | 2026-12-18 | no exact match in Alt search; Alt showed: nothing
 zekrom-japanese-55 | MACHINE-FAIL | 2026-12-18 | no exact match in Alt search; Alt showed: nothing
 reshiram-japanese-collection-bw1-1st-edition-55 | MACHINE-FAIL | 2026-12-18 | no exact match in Alt search; Alt showed: nothing
+raikou-suicune-legend-unleashed-92 | ONEREAD-DONE | 2026-12-18 | replaced 25 sales (last 12 months + Alt's span per grade) with 123 from Alt; pop 36 grades
+forretress-undaunted-holo-3 | ONEREAD-DONE | 2026-12-18 | replaced 5 sales (last 12 months + Alt's span per grade) with 62 from Alt; pop 20 grades

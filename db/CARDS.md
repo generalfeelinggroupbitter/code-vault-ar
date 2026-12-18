@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 357894 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 358049 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -68274,12 +68274,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2026-09-08 at $35
 
 ## 2010 Pokémon Heartgold and Soulsilver Undaunted Holo Forretress #3
-`forretress-undaunted-holo-3` · checked 2026-12-17 · https://alt.xyz/itm/35cccf60-2ec7-40fb-99bc-3b1a18215f26/sold
+`forretress-undaunted-holo-3` · checked 2026-12-18 · https://alt.xyz/itm/35cccf60-2ec7-40fb-99bc-3b1a18215f26/sold, https://alt.xyz/itm/091b0573-5282-4962-b5be-6cd2ec7f66c3/sold
 
-- **PSA 10**: 1 sale, newest 2026-09-22 at $2,000
-- **PSA 9**: 2 sales, newest 2026-10-29 at $200
-- **PSA 6**: 1 sale, newest 2026-09-20 at $76
-- **CGC 10**: 1 sale, newest 2026-10-13 at $158
+- **PSA 10**: 4 sales, newest 2026-09-22 at $2,000
+- **PSA 9**: 16 sales, newest 2026-10-29 at $200
+- **PSA 8**: 9 sales, newest 2026-03-04 at $28
+- **PSA 7**: 8 sales, newest 2026-11-08 at $39
+- **PSA 6**: 4 sales, newest 2026-10-21 at $26
+- **CGC 10**: 5 sales, newest 2026-10-13 at $158
+- **CGC 9.5**: 2 sales, newest 2026-04-12 at $45
+- **CGC 9**: 1 sale, newest 2026-03-29 at $11
+- **CGC 8.5**: 6 sales, newest 2026-11-22 at $13
+- **CGC 7**: 1 sale, newest 2024-08-04 at $7
+- **BGS 9**: 3 sales, newest 2023-05-15 at $18
+- **CGC 5**: 1 sale, newest 2026-11-15 at $12
+- **CGC 7.5**: 1 sale, newest 2025-07-06 at $7
+- **CGC Authentic**: 1 sale, newest 2026-07-01 at $180
 
 ## 2010 Pokémon Heartgold and Soulsilver Undaunted Holo Gliscor #4
 `gliscor-undaunted-holo-4` · checked 2026-12-18 · https://alt.xyz/itm/86220aee-5f9b-4a43-98a9-30ee0ae943b5/sold, https://alt.xyz/itm/77e24ef5-bbcb-4842-8cf7-53ca697bf2a0/sold
@@ -70993,15 +71003,31 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-09-29 at $112
 
 ## 2010 Unleashed English Top Half Raikou/Suicune Legend #92
-`raikou-suicune-legend-unleashed-92` · checked 2026-12-17 · https://alt.xyz/itm/06d03b1e-3896-46ca-a9ce-8fb407a2cfa6/sold
+`raikou-suicune-legend-unleashed-92` · checked 2026-12-18 · https://alt.xyz/itm/06d03b1e-3896-46ca-a9ce-8fb407a2cfa6/sold, https://alt.xyz/itm/c4a1e962-0bfa-41c4-a709-1253fa3b6121/sold
 
-- **PSA 9**: 9 sales, newest 2026-12-02 at $715
-- **PSA 8**: 8 sales, newest 2026-12-15 at $470
-- **PSA 7**: 3 sales, newest 2026-12-12 at $405
+- **PSA 10**: 6 sales, newest 2026-02-24 at $9,999
+- **PSA 9**: 16 sales, newest 2026-12-02 at $715
+- **PSA 8**: 16 sales, newest 2026-12-15 at $470
+- **PSA 7**: 16 sales, newest 2026-12-12 at $405
+- **PSA 6**: 16 sales, newest 2026-08-26 at $225
+- **PSA 5**: 10 sales, newest 2026-09-12 at $175
+- **PSA 4**: 3 sales, newest 2026-04-08 at $130
+- **PSA 3**: 2 sales, newest 2026-07-07 at $125
+- **PSA 2**: 1 sale, newest 2023-05-11 at $13
 - **PSA 1**: 2 sales, newest 2026-10-10 at $125
 - **CGC 10**: 1 sale, newest 2026-10-11 at $1,600
-- **CGC 8.5**: 1 sale, newest 2026-09-27 at $188
-- **CGC 6**: 1 sale, newest 2026-11-15 at $86
+- **CGC 9**: 7 sales, newest 2026-08-21 at $400
+- **CGC 8.5**: 6 sales, newest 2026-09-27 at $188
+- **CGC 8**: 4 sales, newest 2026-05-03 at $173
+- **CGC 7**: 3 sales, newest 2026-09-13 at $106
+- **BGS 9**: 3 sales, newest 2025-11-17 at $250
+- **BGS 8.5**: 1 sale, newest 2026-02-15 at $141
+- **BGS 7.5**: 1 sale, newest 2025-11-13 at $77
+- **CGC 5.5**: 2 sales, newest 2026-04-26 at $113
+- **CGC 6**: 3 sales, newest 2026-11-15 at $86
+- **CGC 6.5**: 2 sales, newest 2026-08-17 at $110
+- **CGC Authentic**: 1 sale, newest 2026-09-27 at $77
+- **SGC 6**: 1 sale, newest 2023-04-05 at $16
 
 ## 2010 Unleashed English Unleashed Prerelease Promo Staff Blastoise #13
 `blastoise-unleashed-promo-staff-prerelease-13` · checked 2026-12-17 · https://alt.xyz/itm/ea70aa6a-f4a1-437e-845b-3216d86fbc49/sold
