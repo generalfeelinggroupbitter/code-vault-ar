@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 363940 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 364014 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -68574,10 +68574,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-10-05 at $53
 
 ## 2010 Pokémon Heartgold and Soulsilver Undaunted Eevee #48
-`eevee-undaunted-48` · checked 2026-12-17 · https://alt.xyz/itm/86fd4a75-8cd6-4058-8d6f-f375455816c9/sold
+`eevee-undaunted-48` · checked 2026-12-18 · https://alt.xyz/itm/86fd4a75-8cd6-4058-8d6f-f375455816c9/sold, https://alt.xyz/itm/5ed74b99-41a7-419f-8441-f2eff4b5d332/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-14 at $300
-- **PSA 9**: 2 sales, newest 2026-12-01 at $115
+- **PSA 10**: 13 sales, newest 2026-12-14 at $300
+- **PSA 9**: 15 sales, newest 2026-12-01 at $115
+- **PSA 8**: 13 sales, newest 2026-10-26 at $33
+- **PSA 7**: 2 sales, newest 2026-10-24 at $31
+- **PSA 6**: 1 sale, newest 2026-02-04 at $11
+- **PSA 3**: 1 sale, newest 2026-10-25 at $41
+- **CGC 10**: 3 sales, newest 2026-02-12 at $30
+- **CGC 9**: 2 sales, newest 2026-01-24 at $7
+- **CGC 8**: 1 sale, newest 2025-05-20 at $5
+- **CGC 6.5**: 2 sales, newest 2026-11-01 at $13
+- **CGC 7.5**: 2 sales, newest 2026-11-01 at $12
 
 ## 2010 Pokémon Heartgold and Soulsilver Undaunted Holo Bottom Half Groudon/Kyogre Legend #88
 `groudon-kyogre-legend-undaunted-holo-88` · checked 2026-12-18 · https://alt.xyz/itm/1f42533e-92e7-4abb-bacd-3be030834ee6/sold, https://alt.xyz/itm/7be16360-e2cc-40ee-844d-89f1ce7eea43/sold
@@ -69521,11 +69530,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 4 sales, newest 2026-10-04 at $37
 
 ## 2010 Pokémon Heartgold Soulsilver Reverse Foil Arcanine #1
-`arcanine-reverse-holo-1` · checked 2026-12-17 · https://alt.xyz/itm/e74b3fe3-211c-43ba-95b7-93cc27737aa8/sold
+`arcanine-reverse-holo-1` · checked 2026-12-18 · https://alt.xyz/itm/e74b3fe3-211c-43ba-95b7-93cc27737aa8/sold, https://alt.xyz/itm/a2884898-b4e4-480e-8c2b-3ebe78108773/sold
 
+- **PSA 9**: 3 sales, newest 2025-08-26 at $81
+- **PSA 8**: 5 sales, newest 2026-03-02 at $37
+- **PSA 7**: 4 sales, newest 2026-04-08 at $26
 - **PSA 6**: 1 sale, newest 2026-09-29 at $60
-- **CGC 8.5**: 1 sale, newest 2026-11-02 at $300
-- **CGC 8**: 1 sale, newest 2026-12-15 at $60
+- **CGC 10**: 2 sales, newest 2026-04-21 at $375
+- **CGC 9**: 2 sales, newest 2025-09-27 at $50
+- **CGC 8.5**: 3 sales, newest 2026-11-02 at $300
+- **CGC 8**: 2 sales, newest 2026-12-15 at $60
+- **CGC 7**: 2 sales, newest 2026-05-31 at $32
+- **CGC 7.5**: 1 sale, newest 2024-12-01 at $3
 
 ## 2010 Pokémon Heartgold Soulsilver Reverse Foil Dunsparce #41
 `dunsparce-reverse-holo-41` · checked 2026-12-17 · https://alt.xyz/itm/7aec1cb9-8e5e-476f-a8a0-5ce25ffb3f41/sold

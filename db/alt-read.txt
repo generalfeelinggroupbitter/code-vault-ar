@@ -9329,3 +9329,5 @@ electivire-japanese-legend-clash-at-summit-1st-edition-holo-30 | ONEREAD-DONE | 
 electivire-triumphant-promo-prerelease-20 | ONEREAD-DONE | 2026-12-18 | replaced 5 sales (last 12 months + Alt's span per grade) with 38 from Alt; pop 11 grades
 pikachu-german-japanese-card-game-world-set | ONEREAD-DONE | 2026-12-18 | replaced 2 sales (last 12 months + Alt's span per grade) with 2 from Alt; pop 4 grades
 honchkrow-undaunted-reverse-holo-16 | ONEREAD-DONE | 2026-12-18 | replaced 3 sales (last 12 months + Alt's span per grade) with 7 from Alt; pop 4 grades
+eevee-undaunted-48 | ONEREAD-DONE | 2026-12-18 | replaced 3 sales (last 12 months + Alt's span per grade) with 55 from Alt; pop 24 grades
+arcanine-reverse-holo-1 | ONEREAD-DONE | 2026-12-18 | replaced 3 sales (last 12 months + Alt's span per grade) with 25 from Alt; pop 16 grades
