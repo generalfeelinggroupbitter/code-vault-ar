@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 354432 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 354547 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -68464,15 +68464,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-11-08 at $140
 
 ## 2010 Pokémon Heartgold and Soulsilver Unleashed Holo Jirachi #1
-`jirachi-unleashed-holo-1` · checked 2026-12-17 · https://alt.xyz/itm/87ee92b5-b837-4990-8be3-a60cc6af810c/sold
+`jirachi-unleashed-holo-1` · checked 2026-12-18 · https://alt.xyz/itm/87ee92b5-b837-4990-8be3-a60cc6af810c/sold, https://alt.xyz/itm/e4dddf49-d1a6-4033-a68f-6bff5d483002/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-30 at $10,000
-- **PSA 9**: 1 sale, newest 2026-10-31 at $670
-- **PSA 8**: 3 sales, newest 2026-12-16 at $208
-- **PSA 7**: 1 sale, newest 2026-10-05 at $125
+- **PSA 10**: 14 sales, newest 2026-10-30 at $10,000
+- **PSA 9**: 16 sales, newest 2026-10-31 at $670
+- **PSA 8**: 15 sales, newest 2026-12-16 at $208
+- **PSA 7**: 6 sales, newest 2026-10-05 at $125
+- **PSA 6**: 1 sale, newest 2026-01-12 at $40
+- **PSA 5**: 1 sale, newest 2026-04-30 at $49
 - **PSA 1**: 1 sale, newest 2026-10-25 at $123
-- **CGC 9**: 1 sale, newest 2026-10-25 at $103
-- **CGC 8.5**: 1 sale, newest 2026-11-03 at $81
+- **CGC 10**: 1 sale, newest 2023-12-26 at $49
+- **CGC 9**: 5 sales, newest 2026-10-25 at $103
+- **CGC 8.5**: 5 sales, newest 2026-11-08 at $45
+- **CGC 8**: 2 sales, newest 2026-11-15 at $49
+- **CGC 7.5**: 1 sale, newest 2026-01-18 at $22
+- **SGC 8**: 1 sale, newest 2023-06-20 at $9
 
 ## 2010 Pokémon Heartgold and Soulsilver Unleashed Holo Raikou/Suicune Legend #93
 `raikou-suicune-legend-unleashed-holo-93` · checked 2026-12-18 · https://alt.xyz/itm/7c1d22dc-8344-46ac-b478-290bdfe285fc/sold, https://alt.xyz/itm/a6ef18aa-9ccd-4ff2-8734-e59434ce74a4/sold
@@ -68829,15 +68835,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 1 sale, newest 2026-10-12 at $80
 
 ## 2010 Pokémon Hs Triumphant Holo Altaria #2
-`altaria-hs-triumphant-holo-2` · checked 2026-12-17 · https://alt.xyz/itm/f2d5bf89-1d9f-4fc9-84a4-ecc2c37214e4/sold
+`altaria-hs-triumphant-holo-2` · checked 2026-12-18 · https://alt.xyz/itm/f2d5bf89-1d9f-4fc9-84a4-ecc2c37214e4/sold, https://alt.xyz/itm/75e502fd-147b-4466-b892-35c996d19701/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-03 at $3,360
-- **PSA 9**: 4 sales, newest 2026-11-09 at $400
-- **PSA 8**: 1 sale, newest 2026-12-03 at $58
-- **PSA 6**: 1 sale, newest 2026-11-01 at $50
-- **CGC 10**: 1 sale, newest 2026-09-22 at $159
-- **CGC 9.5**: 1 sale, newest 2026-10-25 at $108
-- **CGC 9**: 1 sale, newest 2026-10-15 at $100
+- **PSA 10**: 15 sales, newest 2026-12-03 at $3,360
+- **PSA 9**: 16 sales, newest 2026-11-09 at $400
+- **PSA 8**: 15 sales, newest 2026-12-03 at $58
+- **PSA 7**: 3 sales, newest 2026-08-30 at $15
+- **PSA 6**: 2 sales, newest 2026-11-01 at $50
+- **PSA 5**: 1 sale, newest 2026-12-11 at $20
+- **PSA 4**: 1 sale, newest 2026-05-16 at $16
+- **CGC 10**: 5 sales, newest 2026-09-22 at $159
+- **CGC 9.5**: 3 sales, newest 2026-10-25 at $108
+- **CGC 9**: 7 sales, newest 2026-10-15 at $100
+- **BGS 9.5**: 1 sale, newest 2024-01-25 at $38
+- **CGC Pristine 10**: 1 sale, newest 2025-09-07 at $900
 
 ## 2010 Pokémon Hs Triumphant Holo Drapion #4
 `drapion-hs-triumphant-holo-4` · checked 2026-12-17 · https://alt.xyz/itm/8ea5286e-f2d4-4df7-bdb7-47368fda9d00/sold
