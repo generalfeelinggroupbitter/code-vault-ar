@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 367712 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 367757 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -56267,11 +56267,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2025-06-29 at $8
 
 ## 2008 Pokémon Gallade Half Deck Japanese 1st Edition Espeon 4 #6
-`espeon-4-japanese-gallade-half-deck-1st-edition-6` · checked 2026-12-16 · -
+`espeon-4-japanese-gallade-half-deck-1st-edition-6` · checked 2026-12-19 · https://alt.xyz/itm/f9be9f00-7936-4b54-b494-4870326e4cbf/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-07 at $344
-- **PSA 9**: 1 sale, newest 2026-10-11 at $66
-- **CGC 10**: 1 sale, newest 2026-11-15 at $168
+- **PSA 10**: 16 sales, newest 2026-12-07 at $344
+- **PSA 9**: 6 sales, newest 2026-10-11 at $66
+- **CGC 10**: 4 sales, newest 2026-11-15 at $168
+- **CGC 9**: 2 sales, newest 2026-11-22 at $35
+- **CGC Authentic**: 1 sale, newest 2026-09-16 at $175
 
 ## 2008 Pokémon Gallade Half Deck Japanese Heracross 4 #002
 `heracross-4-japanese-gallade-half-deck-2` · checked 2026-12-16 · -
@@ -57265,10 +57267,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-04-30 at $450
 
 ## 2008 Pokémon Japanese Diamond & Pearl Temple of Anger 1st Edition Magnezone Lv X
-`magnezone-lv-x-japanese-temple-of-anger-1st-edition` · checked 2026-12-16 · -
+`magnezone-lv-x-japanese-temple-of-anger-1st-edition` · checked 2026-12-19 · https://alt.xyz/itm/d160b8c4-fcd0-4976-93fa-8c01501de461/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-07 at $448
-- **PSA 9**: 5 sales, newest 2026-12-06 at $120
+- **PSA 10**: 16 sales, newest 2026-12-07 at $448
+- **PSA 9**: 15 sales, newest 2026-12-06 at $120
+- **PSA 8**: 4 sales, newest 2026-06-21 at $34
 
 ## 2008 Pokémon Japanese Diamond & Pearl Temple of Anger 1st Edition Probopass #350
 `probopass-japanese-temple-of-anger-1st-edition-350` · checked 2026-12-17 · https://alt.xyz/itm/8b650c78-2f2d-4880-9fac-9b58be3aca65/sold
