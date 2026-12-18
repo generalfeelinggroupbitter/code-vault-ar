@@ -9164,3 +9164,5 @@ fisherman-reverse-foil-reverse-holo-92 | ONEREAD-DONE | 2026-12-18 | replaced 2 
 machamp-japanese-clash-at-summit-1st-edition-holo-45 | ONEREAD-DONE | 2026-12-18 | replaced 11 sales (last 12 months + Alt's span per grade) with 54 from Alt; pop 22 grades
 raikou-suicune-legend-japanese-reviving-legends-67 | ONEREAD-DONE | 2026-12-18 | replaced 4 sales (last 12 months + Alt's span per grade) with 25 from Alt; pop 11 grades
 cresselia-darkrai-legend-japanese-lost-link-holo-36 | ONEREAD-DONE | 2026-12-18 | replaced 11 sales (last 12 months + Alt's span per grade) with 51 from Alt; pop 24 grades
+cresselia-darkrai-legend-japanese-lost-link-holo-35 | ONEREAD-DONE | 2026-12-18 | replaced 15 sales (last 12 months + Alt's span per grade) with 52 from Alt; pop 27 grades
+latias-japanese-special-pack-holo-45 | ONEREAD-DONE | 2026-12-18 | replaced 30 sales (last 12 months + Alt's span per grade) with 81 from Alt; pop 28 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 359385 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 359473 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -67956,14 +67956,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 2 sales, newest 2026-09-28 at $117
 
 ## 2010 Pokémon Heartgold and Soulsilver Special Pack Japanese Holo Latias #045
-`latias-japanese-special-pack-holo-45` · checked 2026-12-17 · https://alt.xyz/itm/bc932261-40b4-4ac8-acda-0c557ddcbf7a/sold
+`latias-japanese-special-pack-holo-45` · checked 2026-12-18 · https://alt.xyz/itm/bc932261-40b4-4ac8-acda-0c557ddcbf7a/sold, https://alt.xyz/itm/1250ddcf-781f-4fb6-ba19-38ff258810db/sold
 
-- **PSA 10**: 13 sales, newest 2026-11-22 at $657
-- **PSA 9**: 10 sales, newest 2026-11-16 at $183
-- **PSA 8**: 3 sales, newest 2026-12-09 at $118
-- **PSA 1**: 2 sales, newest 2026-12-03 at $81
-- **CGC 8.5**: 1 sale, newest 2026-11-03 at $175
-- **CGC 7.5**: 1 sale, newest 2026-10-16 at $63
+- **PSA 10**: 14 sales, newest 2026-11-22 at $657
+- **PSA 9**: 16 sales, newest 2026-11-16 at $183
+- **PSA 8**: 15 sales, newest 2026-12-09 at $118
+- **PSA 7**: 8 sales, newest 2026-03-05 at $100
+- **PSA 6**: 5 sales, newest 2025-02-23 at $22
+- **PSA 5**: 1 sale, newest 2021-05-02 at $26
+- **PSA 4**: 1 sale, newest 2025-01-31 at $12
+- **PSA 1**: 3 sales, newest 2026-12-03 at $81
+- **CGC 10**: 4 sales, newest 2026-07-07 at $600
+- **CGC 9**: 2 sales, newest 2026-03-31 at $80
+- **CGC 8.5**: 2 sales, newest 2026-11-03 at $175
+- **CGC 8**: 1 sale, newest 2026-11-25 at $46
+- **CGC 7**: 1 sale, newest 2025-09-27 at $90
+- **BGS 9.5**: 1 sale, newest 2024-10-05 at $50
+- **BGS 9**: 1 sale, newest 2024-08-07 at $27
+- **BGS 8.5**: 2 sales, newest 2024-02-08 at $105
+- **CGC 7.5**: 2 sales, newest 2026-10-16 at $63
+- **CGC Authentic**: 1 sale, newest 2025-03-02 at $13
+- **CGC Pristine 10**: 1 sale, newest 2025-06-15 at $180
 
 ## 2010 Pokémon Heartgold and Soulsilver Triumphant Dragonite #18
 `dragonite-triumphant-18` · checked 2026-12-18 · https://alt.xyz/itm/ef1e5f19-f639-45ec-8216-aaca2a0bd184/sold, https://alt.xyz/itm/5147f0e0-5362-4675-84e4-cd77167a810d/sold
@@ -70194,11 +70207,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-10-04 at $82
 
 ## 2010 Pokémon Lost Link Japanese Holo Cresselia/Darkrai Legend #35
-`cresselia-darkrai-legend-japanese-lost-link-holo-35` · checked 2026-12-17 · https://alt.xyz/itm/e35b22bc-2dcb-466a-a5e6-bdee89750761/sold
+`cresselia-darkrai-legend-japanese-lost-link-holo-35` · checked 2026-12-18 · https://alt.xyz/itm/e35b22bc-2dcb-466a-a5e6-bdee89750761/sold, https://alt.xyz/itm/4b930f6a-f3af-489a-ab98-24c9b3f009a9/sold
 
-- **PSA 10**: 9 sales, newest 2026-12-06 at $930
-- **PSA 9**: 5 sales, newest 2026-12-06 at $280
-- **PSA 8**: 1 sale, newest 2026-09-25 at $280
+- **PSA 10**: 16 sales, newest 2026-12-06 at $930
+- **PSA 9**: 16 sales, newest 2026-12-06 at $280
+- **PSA 8**: 6 sales, newest 2026-09-25 at $280
+- **PSA 7**: 2 sales, newest 2026-05-10 at $162
+- **PSA 6**: 1 sale, newest 2026-04-12 at $38
+- **PSA 4**: 1 sale, newest 2022-04-24 at $37
+- **CGC 10**: 2 sales, newest 2026-06-13 at $650
+- **CGC 7**: 3 sales, newest 2026-01-28 at $108
+- **BGS 9.5**: 1 sale, newest 2024-04-09 at $118
+- **BGS 9**: 1 sale, newest 2024-08-11 at $56
+- **CGC 4.5**: 1 sale, newest 2026-05-01 at $150
+- **CGC 5.5**: 1 sale, newest 2025-07-06 at $26
+- **CGC Pristine 10**: 1 sale, newest 2026-11-01 at $1,350
 
 ## 2010 Pokémon Lost Link Japanese Holo Cresselia/Darkrai Legend #36
 `cresselia-darkrai-legend-japanese-lost-link-holo-36` · checked 2026-12-18 · https://alt.xyz/itm/76b9a6e7-1b83-4594-8fc2-33d53edc16cf/sold, https://alt.xyz/itm/0342cb74-43d6-4b1a-8426-a1485528c7f9/sold
