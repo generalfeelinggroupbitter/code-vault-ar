@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 363936 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 363940 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -66333,7 +66333,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-16 at $226
 
 ## 2010 Pokémon Card Game Pikachu World Set Japanese Pikachu/(German) #NNO
-`pikachu-german-japanese-card-game-world-set` · checked 2026-12-17 · https://alt.xyz/itm/17b8863f-5d67-4861-9ea8-9c610d7775d0/sold
+`pikachu-german-japanese-card-game-world-set` · checked 2026-12-18 · https://alt.xyz/itm/17b8863f-5d67-4861-9ea8-9c610d7775d0/sold, https://alt.xyz/itm/de73574d-c3e8-42eb-b25f-46c2b68bbf78/sold
 
 - **BGS 9.5**: 1 sale, newest 2026-10-18 at $300
 - **BGS 7.5**: 1 sale, newest 2026-10-07 at $115
@@ -68914,10 +68914,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2025-11-16 at $7
 
 ## 2010 Pokémon Heartgold and Soulsilver Undaunted Reverse Holo Honchkrow #16
-`honchkrow-undaunted-reverse-holo-16` · checked 2026-12-17 · https://alt.xyz/itm/823aa1ac-0a14-44de-b726-39557674432c/sold
+`honchkrow-undaunted-reverse-holo-16` · checked 2026-12-18 · https://alt.xyz/itm/823aa1ac-0a14-44de-b726-39557674432c/sold, https://alt.xyz/itm/15d2b1a3-d484-40ad-8ed3-12dec9c2a5c8/sold
 
-- **PSA 9**: 2 sales, newest 2026-10-13 at $300
-- **PSA 7**: 1 sale, newest 2026-11-01 at $61
+- **PSA 9**: 4 sales, newest 2026-10-13 at $300
+- **PSA 8**: 1 sale, newest 2024-11-26 at $25
+- **PSA 7**: 2 sales, newest 2026-11-07 at $43
 
 ## 2010 Pokémon Heartgold and Soulsilver Undaunted Reverse Holo Houndoom #5
 `houndoom-undaunted-reverse-holo-5` · checked 2026-12-18 · https://alt.xyz/itm/aa40a12a-dc3b-40f6-b699-94660b89c7de/sold, https://alt.xyz/itm/01cf3a21-50e5-4f8b-95ba-1a96e2fae07a/sold
