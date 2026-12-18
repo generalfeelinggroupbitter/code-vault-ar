@@ -9295,3 +9295,5 @@ porygon2-japanese-promo-78 | ONEREAD-DONE | 2026-12-18 | replaced 3 sales (last 
 hitmontop-reverse-holo-5 | ONEREAD-DONE | 2026-12-18 | replaced 2 sales (last 12 months + Alt's span per grade) with 9 from Alt; pop 9 grades
 gastly-hs-triumphant-reverse-holo-63 | ONEREAD-DONE | 2026-12-18 | replaced 4 sales (last 12 months + Alt's span per grade) with 24 from Alt; pop 13 grades
 donphan-promo-holo-40123 | ONEREAD-DONE | 2026-12-18 | replaced 12 sales (last 12 months + Alt's span per grade) with 79 from Alt; pop 22 grades
+sudowoodo-unleashed-9 | ONEREAD-DONE | 2026-12-18 | replaced 3 sales (last 12 months + Alt's span per grade) with 57 from Alt; pop 21 grades
+rapidash-japanese-clash-at-summit-1st-edition-11 | ONEREAD-DONE | 2026-12-18 | replaced 9 sales (last 12 months + Alt's span per grade) with 49 from Alt; pop 20 grades
