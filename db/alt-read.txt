@@ -9027,3 +9027,5 @@ ursaring-heart-gold-soul-silver-unleashed-holo-89 | ONEREAD-DONE | 2026-12-18 | 
 cresselia-darkrai-legend-triumphant-holo-100 | ONEREAD-DONE | 2026-12-18 | replaced 62 sales (last 12 months + Alt's span per grade) with 154 from Alt; pop 35 grades
 cresselia-darkrai-triumphant-holo-99 | ONEREAD-DONE | 2026-12-18 | replaced 32 sales (last 12 months + Alt's span per grade) with 140 from Alt; pop 34 grades
 politoed-unleashed-holo-7 | ONEREAD-DONE | 2026-12-18 | replaced 10 sales (last 12 months + Alt's span per grade) with 61 from Alt; pop 21 grades
+deoxys-japanese-legendary-present-campaign-promo-holo-76 | ONEREAD-DONE | 2026-12-18 | replaced 21 sales (last 12 months + Alt's span per grade) with 63 from Alt; pop 17 grades
+dialga-palkia-triumphant-holo-101 | ONEREAD-DONE | 2026-12-18 | replaced 43 sales (last 12 months + Alt's span per grade) with 143 from Alt; pop 32 grades

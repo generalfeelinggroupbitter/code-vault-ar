@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 354129 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 354271 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -67888,21 +67888,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 1 sale, newest 2022-04-16 at $45
 
 ## 2010 Pokémon Heartgold and Soulsilver Triumphant Legend Holo Dialga/Palkia #101
-`dialga-palkia-triumphant-holo-101` · checked 2026-12-17 · https://alt.xyz/itm/79fc1535-01d0-4bb3-846c-63ea68ad68f3/sold
+`dialga-palkia-triumphant-holo-101` · checked 2026-12-18 · https://alt.xyz/itm/79fc1535-01d0-4bb3-846c-63ea68ad68f3/sold, https://alt.xyz/itm/8e8d730b-e9cc-41f0-bbd3-90798de68c84/sold
 
-- **PSA 10**: 11 sales, newest 2026-12-03 at $3,240
-- **PSA 9**: 10 sales, newest 2026-11-15 at $492
-- **PSA 8**: 6 sales, newest 2026-12-13 at $238
-- **PSA 7**: 3 sales, newest 2026-12-06 at $195
-- **PSA 6**: 2 sales, newest 2026-10-27 at $95
-- **PSA 5**: 1 sale, newest 2026-10-06 at $100
-- **CGC 10**: 2 sales, newest 2026-11-01 at $870
-- **CGC 9.5**: 1 sale, newest 2026-12-14 at $203
-- **CGC 9**: 3 sales, newest 2026-11-15 at $264
-- **CGC 8.5**: 1 sale, newest 2026-09-20 at $138
-- **CGC 8**: 1 sale, newest 2026-10-25 at $153
-- **BGS 9**: 1 sale, newest 2026-10-11 at $875
-- **CGC 6**: 1 sale, newest 2026-10-18 at $80
+- **PSA 10**: 16 sales, newest 2026-12-03 at $3,240
+- **PSA 9**: 16 sales, newest 2026-11-15 at $492
+- **PSA 8**: 15 sales, newest 2026-12-13 at $238
+- **PSA 7**: 16 sales, newest 2026-12-06 at $195
+- **PSA 6**: 6 sales, newest 2026-10-27 at $95
+- **PSA 5**: 6 sales, newest 2026-10-06 at $100
+- **PSA 4**: 2 sales, newest 2025-08-19 at $45
+- **PSA 3**: 2 sales, newest 2023-02-18 at $31
+- **PSA 1**: 2 sales, newest 2026-08-23 at $105
+- **CGC 10**: 11 sales, newest 2026-11-01 at $870
+- **CGC 9.5**: 5 sales, newest 2026-12-14 at $203
+- **CGC 9**: 16 sales, newest 2026-11-15 at $264
+- **CGC 8.5**: 13 sales, newest 2026-09-20 at $138
+- **CGC 8**: 3 sales, newest 2026-10-25 at $153
+- **CGC 7**: 2 sales, newest 2026-06-10 at $126
+- **BGS 9**: 3 sales, newest 2026-10-11 at $875
+- **BGS 8.5**: 1 sale, newest 2022-10-23 at $48
+- **CGC 6**: 3 sales, newest 2026-10-18 at $80
+- **CGC 7.5**: 3 sales, newest 2026-06-14 at $116
+- **CGC Authentic**: 1 sale, newest 2026-09-13 at $138
+- **CGC Pristine 10**: 1 sale, newest 2024-08-21 at $330
 
 ## 2010 Pokémon Heartgold and Soulsilver Triumphant Promo Crosshatch Holo Player Rewards Program Seeker #88
 `seeker-triumphant-promo-holo-88` · checked 2026-12-17 · https://alt.xyz/itm/7bf125b0-9aab-4aff-bdcd-cfbc41b797ee/sold
@@ -69812,13 +69820,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-12-06 at $33,200
 
 ## 2010 Pokémon Promo Legendary Pokémon Present Campaign Japanese Holo Deoxys #076LP
-`deoxys-japanese-legendary-present-campaign-promo-holo-76` · checked 2026-12-17 · https://alt.xyz/itm/87f83ead-1875-483a-970a-49d27cb9ca48/sold
+`deoxys-japanese-legendary-present-campaign-promo-holo-76` · checked 2026-12-18 · https://alt.xyz/itm/87f83ead-1875-483a-970a-49d27cb9ca48/sold, https://alt.xyz/itm/9cb7db08-b6ec-42ef-b5fc-a90b24de022b/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-08 at $8,099
-- **PSA 8**: 1 sale, newest 2026-10-04 at $1,620
-- **PSA 7**: 2 sales, newest 2026-10-19 at $1,250
-- **PSA 5**: 1 sale, newest 2026-12-03 at $660
+- **PSA 9**: 15 sales, newest 2026-03-28 at $1,400
+- **PSA 8**: 16 sales, newest 2026-10-04 at $1,620
+- **PSA 7**: 8 sales, newest 2026-10-19 at $1,250
+- **PSA 6**: 1 sale, newest 2026-01-04 at $220
+- **PSA 5**: 3 sales, newest 2026-12-03 at $660
 - **PSA 3**: 1 sale, newest 2026-10-03 at $365
+- **PSA 1**: 1 sale, newest 2026-08-09 at $1,400
+- **BGS 8**: 2 sales, newest 2024-08-16 at $217
 
 ## 2010 Pokémon Promo Legendary Pokémon Present Campaign Japanese Holo Dialga #074
 `dialga-japanese-legendary-present-campaign-promo-holo-74` · checked 2026-12-17 · https://alt.xyz/itm/7b8fbba5-45ba-4461-8169-5223006ef902/sold
