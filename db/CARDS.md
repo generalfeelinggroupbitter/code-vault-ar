@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 365010 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 365021 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -69090,10 +69090,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2025-02-15 at $24
 
 ## 2010 Pokémon Heartgold and Soulsilver Undaunted Reverse Holo Slowbro #38
-`slowbro-undaunted-reverse-holo-38` · checked 2026-12-17 · https://alt.xyz/itm/4874cf59-8f4f-444d-9d91-71d3262c105d/sold
+`slowbro-undaunted-reverse-holo-38` · checked 2026-12-19 · https://alt.xyz/itm/4874cf59-8f4f-444d-9d91-71d3262c105d/sold, https://alt.xyz/itm/ff7a8c1c-3364-4d44-ace9-0ba25b8f1360/sold
 
+- **PSA 9**: 3 sales, newest 2026-05-19 at $425
+- **PSA 8**: 4 sales, newest 2026-08-09 at $172
 - **PSA 7**: 1 sale, newest 2026-10-11 at $200
+- **CGC 9.5**: 1 sale, newest 2025-09-23 at $47
+- **CGC 4.5**: 1 sale, newest 2026-08-23 at $23
 - **CGC 6.5**: 1 sale, newest 2026-10-12 at $50
+- **CGC Authentic**: 2 sales, newest 2026-03-29 at $17
 
 ## 2010 Pokémon Heartgold and Soulsilver Undaunted Reverse Holo Slowpoke #66
 `slowpoke-undaunted-reverse-holo-66` · checked 2026-12-18 · https://alt.xyz/itm/fc1637ca-3f91-43d6-9dde-7966b65b9149/sold, https://alt.xyz/itm/3554e62f-2f13-4242-b292-1354fe1e5e5e/sold
@@ -69689,7 +69694,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2025-06-17 at $25
 
 ## 2010 Pokémon Heartgold Soulsilver Reverse Foil Wooper #88
-`wooper-reverse-holo-88` · checked 2026-12-17 · https://alt.xyz/itm/74f1679e-3d12-4151-9bb7-ab392d2edfac/sold
+`wooper-reverse-holo-88` · checked 2026-12-19 · https://alt.xyz/itm/74f1679e-3d12-4151-9bb7-ab392d2edfac/sold, https://alt.xyz/itm/28ca4ba6-2884-4b6f-bb13-148017e60527/sold
 
 - **CGC 9**: 1 sale, newest 2026-10-19 at $200
 - **CGC 7.5**: 1 sale, newest 2026-11-22 at $65
