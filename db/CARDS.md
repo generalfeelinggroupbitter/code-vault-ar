@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 352415 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 352529 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -67562,12 +67562,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-12-15 at $75
 
 ## 2010 Pokémon Heartgold and Soulsilver Reverse Holo Gyarados #4
-`gyarados-reverse-holo-4` · checked 2026-12-17 · https://alt.xyz/itm/2f131e62-9dc0-42d1-be32-0bf74c9c9c60/sold
+`gyarados-reverse-holo-4` · checked 2026-12-18 · https://alt.xyz/itm/2f131e62-9dc0-42d1-be32-0bf74c9c9c60/sold, https://alt.xyz/itm/618dbe2d-0f73-4da4-bad5-a62256d0c2bc/sold
 
 - **PSA 10**: 1 sale, newest 2026-10-15 at $52,500
-- **PSA 8**: 4 sales, newest 2026-10-25 at $420
-- **CGC 9**: 1 sale, newest 2026-12-06 at $109
-- **CGC 8.5**: 1 sale, newest 2026-09-23 at $83
+- **PSA 9**: 7 sales, newest 2026-08-26 at $699
+- **PSA 8**: 14 sales, newest 2026-10-25 at $420
+- **PSA 7**: 3 sales, newest 2025-05-06 at $28
+- **PSA 6**: 1 sale, newest 2024-01-04 at $11
+- **PSA 4**: 1 sale, newest 2025-09-22 at $15
+- **CGC 9.5**: 1 sale, newest 2026-04-19 at $125
+- **CGC 9**: 6 sales, newest 2026-12-06 at $109
+- **CGC 8.5**: 4 sales, newest 2026-09-23 at $83
+- **CGC 8**: 1 sale, newest 2026-05-24 at $30
+- **CGC 7**: 1 sale, newest 2026-10-07 at $34
+- **BGS 7.5**: 1 sale, newest 2025-07-14 at $10
+- **CGC 7.5**: 2 sales, newest 2025-01-05 at $18
+- **CGC Authentic**: 1 sale, newest 2026-04-10 at $100
 
 ## 2010 Pokémon Heartgold and Soulsilver Reviving Legends Japanese 1st Edition Eevee #58
 `eevee-japanese-reviving-legends-1st-edition-58` · checked 2026-12-17 · https://alt.xyz/itm/b0a401dc-c524-4809-b100-251b8edc8ea2/sold
@@ -68036,23 +68046,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-10-12 at $53
 
 ## 2010 Pokémon Heartgold and Soulsilver Undaunted Legend Holo Top Half Deoxys/Rayquaza #89
-`deoxys-rayquaza-undaunted-holo-89` · checked 2026-12-17 · https://alt.xyz/itm/56eb2f86-6b61-497c-907b-c9b7d329144a/sold
+`deoxys-rayquaza-undaunted-holo-89` · checked 2026-12-18 · https://alt.xyz/itm/56eb2f86-6b61-497c-907b-c9b7d329144a/sold, https://alt.xyz/itm/7f0524b0-fa4f-4c95-bf64-18bb18f112fc/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-29 at $58,560
-- **PSA 9**: 7 sales, newest 2026-12-13 at $1,581
-- **PSA 8**: 9 sales, newest 2026-11-16 at $1,100
-- **PSA 7**: 13 sales, newest 2026-12-06 at $315
-- **PSA 6**: 5 sales, newest 2026-12-10 at $260
-- **PSA 5**: 1 sale, newest 2026-11-15 at $192
-- **PSA 4**: 1 sale, newest 2026-09-27 at $188
-- **PSA 1**: 1 sale, newest 2026-11-07 at $193
-- **CGC 9**: 1 sale, newest 2026-09-27 at $670
-- **CGC 8.5**: 3 sales, newest 2026-12-13 at $499
-- **CGC 8**: 3 sales, newest 2026-12-13 at $360
+- **PSA 10**: 4 sales, newest 2026-11-29 at $58,560
+- **PSA 9**: 15 sales, newest 2026-12-13 at $1,581
+- **PSA 8**: 14 sales, newest 2026-11-16 at $1,100
+- **PSA 7**: 13 sales, newest 2026-12-06 at $405
+- **PSA 6**: 15 sales, newest 2026-12-10 at $260
+- **PSA 5**: 14 sales, newest 2026-11-15 at $192
+- **PSA 4**: 5 sales, newest 2026-09-27 at $188
+- **PSA 3**: 3 sales, newest 2024-05-22 at $33
+- **PSA 2**: 2 sales, newest 2026-06-07 at $130
+- **PSA 1**: 3 sales, newest 2026-11-07 at $193
+- **CGC 10**: 2 sales, newest 2026-02-06 at $1,500
+- **CGC 9**: 4 sales, newest 2026-09-27 at $670
+- **CGC 8.5**: 8 sales, newest 2026-12-13 at $499
+- **CGC 8**: 4 sales, newest 2026-12-13 at $360
 - **CGC 7**: 1 sale, newest 2026-09-27 at $239
-- **CGC 5.5**: 1 sale, newest 2026-12-04 at $200
+- **BGS 9**: 2 sales, newest 2025-12-03 at $601
+- **BGS 8.5**: 4 sales, newest 2025-08-28 at $142
+- **CGC 5.5**: 2 sales, newest 2026-12-04 at $200
 - **CGC 6**: 1 sale, newest 2026-11-22 at $250
-- **PSA 7.5**: 1 sale, newest 2026-10-12 at $925
+- **CGC 7.5**: 3 sales, newest 2025-02-16 at $46
+- **CGC Authentic**: 1 sale, newest 2025-08-04 at $126
+- **PSA 7.5**: 4 sales, newest 2026-10-12 at $925
+- **PSA 8.5**: 1 sale, newest 2026-06-18 at $1,075
+- **TAG 7.5**: 1 sale, newest 2026-02-26 at $154
 
 ## 2010 Pokémon Heartgold and Soulsilver Undaunted Magcargo #6
 `magcargo-undaunted-6` · checked 2026-12-17 · https://alt.xyz/itm/8bcaaa1e-fd92-450f-831e-3985c54da99a/sold
