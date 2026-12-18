@@ -9136,3 +9136,5 @@ raikou-suicune-legend-unleashed-92 | ONEREAD-DONE | 2026-12-18 | replaced 25 sal
 forretress-undaunted-holo-3 | ONEREAD-DONE | 2026-12-18 | replaced 5 sales (last 12 months + Alt's span per grade) with 62 from Alt; pop 20 grades
 spiritomb-arceus-holo-32 | ONEREAD-DONE | 2026-12-18 | replaced 4 sales (last 12 months + Alt's span per grade) with 44 from Alt; pop 17 grades
 espeon-reverse-japanese-reviving-legends-1st-edition-reverse-holo-24 | ONEREAD-DONE | 2026-12-18 | replaced 5 sales (last 12 months + Alt's span per grade) with 26 from Alt; pop 6 grades
+celebi-japanese-clash-at-summit-l3-1st-edition-holo-37 | ONEREAD-DONE | 2026-12-18 | replaced 3 sales (last 12 months + Alt's span per grade) with 17 from Alt; pop 13 grades
+slowking-12 | ONEREAD-DONE | 2026-12-18 | replaced 12 sales (last 12 months + Alt's span per grade) with 68 from Alt; pop 22 grades

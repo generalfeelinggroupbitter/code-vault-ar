@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 358110 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 358180 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -65785,10 +65785,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-09-23 at $101
 
 ## 2010 Clash At the Summit - L3 Japanese Holo 1st Edition Celebi #37
-`celebi-japanese-clash-at-summit-l3-1st-edition-holo-37` · checked 2026-12-17 · https://alt.xyz/itm/a08e971f-c58d-491d-8b08-997256e97069/sold
+`celebi-japanese-clash-at-summit-l3-1st-edition-holo-37` · checked 2026-12-18 · https://alt.xyz/itm/a08e971f-c58d-491d-8b08-997256e97069/sold, https://alt.xyz/itm/989af073-c005-4a19-8e71-58fab964d8ef/sold
 
-- **PSA 10**: 2 sales, newest 2026-09-30 at $1,101
-- **CGC 10**: 1 sale, newest 2026-10-16 at $194
+- **PSA 10**: 3 sales, newest 2026-09-30 at $1,101
+- **PSA 9**: 2 sales, newest 2026-07-22 at $150
+- **PSA 7**: 1 sale, newest 2026-06-27 at $45
+- **CGC 10**: 5 sales, newest 2026-10-16 at $194
+- **CGC 9**: 2 sales, newest 2026-11-15 at $28
+- **CGC 8**: 1 sale, newest 2026-07-28 at $32
+- **CGC 5**: 1 sale, newest 2026-08-02 at $19
+- **CGC 7.5**: 1 sale, newest 2025-09-21 at $16
+- **CGC Pristine 10**: 1 sale, newest 2026-02-28 at $220
 
 ## 2010 Clash At the Summit - L3 Japanese Holo 1st Edition Porygon Z #67
 `porygon-z-japanese-clash-at-summit-l3-1st-edition-holo-67` · checked 2026-12-17 · https://alt.xyz/itm/e0a96978-ec2d-48ce-af26-d50aaf0028a3/sold
@@ -66665,14 +66672,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 8 sales, newest 2026-11-19 at $189
 
 ## 2010 Pokémon Heartgold & Soulsilver Slowking #12
-`slowking-12` · checked 2026-12-17 · https://alt.xyz/itm/4913814c-5a68-4b0d-8891-3fb8f6b73242/sold
+`slowking-12` · checked 2026-12-18 · https://alt.xyz/itm/4913814c-5a68-4b0d-8891-3fb8f6b73242/sold, https://alt.xyz/itm/f65e7e61-101f-4781-a784-a966926dd751/sold
 
-- **PSA 9**: 4 sales, newest 2026-11-24 at $950
-- **PSA 8**: 2 sales, newest 2026-11-22 at $310
-- **PSA 7**: 1 sale, newest 2026-10-04 at $105
-- **PSA 6**: 1 sale, newest 2026-10-16 at $190
-- **CGC 10**: 1 sale, newest 2026-09-20 at $1,400
-- **CGC 8.5**: 3 sales, newest 2026-11-16 at $98
+- **PSA 10**: 3 sales, newest 2023-06-04 at $228
+- **PSA 9**: 13 sales, newest 2026-11-24 at $950
+- **PSA 8**: 15 sales, newest 2026-11-22 at $310
+- **PSA 7**: 3 sales, newest 2026-10-04 at $105
+- **PSA 6**: 3 sales, newest 2026-10-16 at $190
+- **PSA 5**: 2 sales, newest 2026-06-29 at $43
+- **CGC 10**: 3 sales, newest 2026-09-20 at $1,400
+- **CGC 9.5**: 2 sales, newest 2026-01-26 at $60
+- **CGC 9**: 2 sales, newest 2026-08-07 at $117
+- **CGC 8.5**: 13 sales, newest 2026-11-16 at $98
+- **CGC 8**: 2 sales, newest 2026-07-12 at $60
+- **CGC 7**: 1 sale, newest 2024-11-11 at $16
+- **BGS 8.5**: 3 sales, newest 2025-10-01 at $25
+- **CGC 7.5**: 1 sale, newest 2026-06-23 at $43
+- **CGC Authentic**: 2 sales, newest 2026-05-24 at $11
 
 ## 2010 Pokémon HeartGold & SoulSilver Spanish #10 Raichu Holo
 `raichu-spanish-heartgold-soulsilver-holo-10` · checked 2026-12-08 · -
