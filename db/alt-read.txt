@@ -9025,3 +9025,5 @@ gliscor-undaunted-promo-cracked-ice-holo-490 | ONEREAD-DONE | 2026-12-18 | repla
 blastoise-unleashed-cracked-ice-holo-13 | ONEREAD-DONE | 2026-12-18 | replaced 41 sales (last 12 months + Alt's span per grade) with 110 from Alt; pop 31 grades
 ursaring-heart-gold-soul-silver-unleashed-holo-89 | ONEREAD-DONE | 2026-12-18 | replaced 39 sales (last 12 months + Alt's span per grade) with 140 from Alt; pop 30 grades
 cresselia-darkrai-legend-triumphant-holo-100 | ONEREAD-DONE | 2026-12-18 | replaced 62 sales (last 12 months + Alt's span per grade) with 154 from Alt; pop 35 grades
+cresselia-darkrai-triumphant-holo-99 | ONEREAD-DONE | 2026-12-18 | replaced 32 sales (last 12 months + Alt's span per grade) with 140 from Alt; pop 34 grades
+politoed-unleashed-holo-7 | ONEREAD-DONE | 2026-12-18 | replaced 10 sales (last 12 months + Alt's span per grade) with 61 from Alt; pop 21 grades
