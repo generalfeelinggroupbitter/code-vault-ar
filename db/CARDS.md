@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 363330 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 363375 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -66301,10 +66301,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9.5**: 1 sale, newest 2026-11-01 at $70
 
 ## 2010 Pokémon Card Game Legend Reviving Legends Reverse Foil 1st Edition Japanese Togepi #059
-`togepi-japanese-card-game-legend-reviving-legends-1st-edition-reverse-holo-59` · checked 2026-12-17 · https://alt.xyz/itm/9dbbcb5c-8613-4777-9ca0-6640bfbb3d22/sold
+`togepi-japanese-card-game-legend-reviving-legends-1st-edition-reverse-holo-59` · checked 2026-12-18 · https://alt.xyz/itm/9dbbcb5c-8613-4777-9ca0-6640bfbb3d22/sold, https://alt.xyz/itm/ce43e9a1-a7e6-4fea-85bd-a47edb6cb194/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-15 at $400
+- **PSA 10**: 6 sales, newest 2026-10-15 at $400
+- **PSA 9**: 5 sales, newest 2026-06-12 at $32
 - **CGC 10**: 2 sales, newest 2026-11-27 at $133
+- **CGC Pristine 10**: 1 sale, newest 2026-12-09 at $330
 
 ## 2010 Pokémon Card Game Legend Reviving Legends Reverse Foil 1st Edition Japanese Togetic #060
 `togetic-japanese-card-game-legend-reviving-legends-1st-edition-reverse-holo-60` · checked 2026-12-17 · https://alt.xyz/itm/3d4ba1ff-6b59-47f9-b3a0-91fcfff229ff/sold
@@ -69930,10 +69932,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-04-04 at $125
 
 ## 2010 Pokémon Hs Unleashed Promos Poliwag #58b95
-`poliwag-hs-unleashed-promo-58b95` · checked 2026-12-17 · https://alt.xyz/itm/2cc95c98-5eea-47bb-b6b5-6f2636483b2f/sold
+`poliwag-hs-unleashed-promo-58b95` · checked 2026-12-18 · https://alt.xyz/itm/2cc95c98-5eea-47bb-b6b5-6f2636483b2f/sold, https://alt.xyz/itm/ceddaf37-5bde-453e-8597-9796f60035a8/sold
 
-- **PSA 9**: 4 sales, newest 2026-11-07 at $400
-- **PSA 8**: 2 sales, newest 2026-11-15 at $113
+- **PSA 10**: 12 sales, newest 2026-09-05 at $950
+- **PSA 9**: 16 sales, newest 2026-11-07 at $400
+- **PSA 8**: 12 sales, newest 2026-11-15 at $113
 
 ## 2010 Pokémon Hs Unleashed Promos Poliwhirl #37b95
 `poliwhirl-hs-unleashed-promo-37b95` · checked 2026-12-17 · https://alt.xyz/itm/9b150149-3bab-4a76-91db-dcc8964d962b/sold
