@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 360323 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 360332 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -65885,13 +65885,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 10**: 2 sales, newest 2026-10-25 at $545
 
 ## 2010 Play! Pokémon Promos English Silver (Autumn) 2010-2011 Victory Medal
-`victory-medal-play-promo` · checked 2026-12-17 · https://alt.xyz/itm/6039e279-b5a5-4ec9-9b72-8fab5f192613/sold, https://alt.xyz/itm/bb0a21fa-89c3-49e5-874d-5b03a8396406/sold
+`victory-medal-play-promo` · checked 2026-12-18 · https://alt.xyz/itm/6039e279-b5a5-4ec9-9b72-8fab5f192613/sold, https://alt.xyz/itm/bb0a21fa-89c3-49e5-874d-5b03a8396406/sold, https://alt.xyz/itm/9f97a7d1-426e-4f0f-9289-2156b9abaf77/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-04 at $1,000
 - **CGC 10**: 5 sales, newest 2026-12-11 at $443
 - **CGC 9.5**: 1 sale, newest 2026-11-26 at $225
 - **CGC 9**: 1 sale, newest 2026-11-16 at $331
-- **CGC 7**: 1 sale, newest 2026-11-10 at $475
 
 ## 2010 Pokemoin Clash At the Summit Japanese 1st Edition Elekid #28
 `elekid-japanese-pokemoin-clash-at-summit-1st-edition-28` · checked 2026-12-17 · https://alt.xyz/itm/5e1339be-28ab-4ff5-9402-5f44305c0878/sold
@@ -69202,10 +69200,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-11-22 at $65
 
 ## 2010 Pokémon Heartgold Soulsilver Reverse Holo Slowking #12
-`slowking-reverse-holo-12` · checked 2026-12-17 · https://alt.xyz/itm/1be0f265-d1a0-48a9-a998-d3a657ce505d/sold
+`slowking-reverse-holo-12` · checked 2026-12-18 · https://alt.xyz/itm/1be0f265-d1a0-48a9-a998-d3a657ce505d/sold, https://alt.xyz/itm/d016f345-fbe8-449b-a7de-46b1bbcafcc1/sold
 
+- **PSA 9**: 2 sales, newest 2026-12-16 at $450
+- **PSA 8**: 3 sales, newest 2026-05-28 at $66
+- **PSA 7**: 1 sale, newest 2024-12-04 at $11
 - **CGC 10**: 1 sale, newest 2026-10-31 at $1,000
-- **CGC 8**: 1 sale, newest 2026-11-05 at $85
+- **CGC 8.5**: 2 sales, newest 2025-10-05 at $19
+- **CGC 8**: 2 sales, newest 2026-11-05 at $85
+- **CGC Authentic**: 2 sales, newest 2026-06-28 at $16
 
 ## 2010 Pokémon Heartgold Soulsilver Sentret #80
 `sentret-80` · checked 2026-12-17 · https://alt.xyz/itm/7fffb790-fb61-4c25-b10b-5a66aff16ae3/sold
