@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 355411 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 355479 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -66206,12 +66206,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-11-26 at $301
 
 ## 2010 Pokémon Clash At the Summit Japanese 1st Edition Holo Deoxys/Rayquaza Legend #74
-`deoxys-rayquaza-legend-japanese-clash-at-summit-1st-edition-holo-74` · checked 2026-12-17 · https://alt.xyz/itm/91168752-247a-4674-9865-395287d93073/sold
+`deoxys-rayquaza-legend-japanese-clash-at-summit-1st-edition-holo-74` · checked 2026-12-18 · https://alt.xyz/itm/91168752-247a-4674-9865-395287d93073/sold, https://alt.xyz/itm/abad4f55-c727-4f7b-a579-19d354869aec/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-11 at $1,725
-- **PSA 7**: 1 sale, newest 2026-11-06 at $575
-- **PSA 5**: 1 sale, newest 2026-11-29 at $153
-- **CGC 9**: 1 sale, newest 2026-12-01 at $310
+- **PSA 10**: 15 sales, newest 2026-12-11 at $1,725
+- **PSA 9**: 16 sales, newest 2026-08-30 at $690
+- **PSA 8**: 9 sales, newest 2026-07-09 at $485
+- **PSA 7**: 6 sales, newest 2026-11-06 at $575
+- **PSA 6**: 2 sales, newest 2026-08-16 at $120
+- **PSA 5**: 2 sales, newest 2026-11-29 at $153
+- **PSA 4**: 1 sale, newest 2026-08-08 at $119
+- **PSA 2**: 1 sale, newest 2026-05-01 at $130
+- **CGC 10**: 1 sale, newest 2026-09-07 at $1,500
+- **CGC 9**: 4 sales, newest 2026-12-01 at $310
+- **CGC 7**: 2 sales, newest 2026-06-02 at $253
+- **BGS 9.5**: 1 sale, newest 2024-04-09 at $294
+- **BGS 9**: 4 sales, newest 2026-01-08 at $163
+- **CGC 6**: 1 sale, newest 2026-08-30 at $132
+- **CGC 6.5**: 1 sale, newest 2024-06-26 at $21
+- **CGC 7.5**: 1 sale, newest 2026-08-02 at $144
 
 ## 2010 Pokémon Clash At the Summit Japanese 1st Edition Holo Deoxys/Rayquaza Legend #75
 `deoxys-rayquaza-legend-japanese-clash-at-summit-1st-edition-holo-75` · checked 2026-12-17 · https://alt.xyz/itm/16307518-6b91-406e-9879-46bfc6dec6ed/sold
@@ -68348,9 +68360,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 1 sale, newest 2026-10-09 at $60
 
 ## 2010 Pokémon Heartgold and Soulsilver Undaunted Reverse Holo Houndour #54
-`houndour-undaunted-reverse-holo-54` · checked 2026-12-17 · https://alt.xyz/itm/ede0b10e-b24b-474c-8f5c-27893bde0fa9/sold
+`houndour-undaunted-reverse-holo-54` · checked 2026-12-18 · https://alt.xyz/itm/ede0b10e-b24b-474c-8f5c-27893bde0fa9/sold, https://alt.xyz/itm/b2726efc-2088-432f-a7d9-9dc033c0bcf9/sold
 
 - **PSA 10**: 2 sales, newest 2026-11-22 at $4,320
+- **PSA 9**: 5 sales, newest 2026-01-22 at $40
+- **PSA 8**: 1 sale, newest 2026-05-06 at $40
+- **CGC 9**: 3 sales, newest 2026-05-03 at $48
+- **CGC 8.5**: 1 sale, newest 2025-08-10 at $6
 
 ## 2010 Pokémon Heartgold and Soulsilver Undaunted Reverse Holo Leafeon #17
 `leafeon-undaunted-reverse-holo-17` · checked 2026-12-17 · https://alt.xyz/itm/7a26650e-5372-4d29-a50c-13982abc75fd/sold

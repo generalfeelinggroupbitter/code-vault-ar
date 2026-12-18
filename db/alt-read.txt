@@ -9064,3 +9064,5 @@ pikachu-promo-78 | MACHINE-FAIL | 2026-12-18 | no exact match in Alt search; Alt
 celebi-triumphant-holo-3 | MACHINE-FAIL | 2026-12-18 | no exact match in Alt search; Alt showed: nothing
 raikou-promo-holo-hgss19 | MACHINE-FAIL | 2026-12-18 | no exact match in Alt search; Alt showed: nothing
 porygon-star-triumphant-promo-holo-hgss22 | MACHINE-FAIL | 2026-12-18 | no exact match in Alt search; Alt showed: nothing
+houndour-undaunted-reverse-holo-54 | ONEREAD-DONE | 2026-12-18 | replaced 2 sales (last 12 months + Alt's span per grade) with 12 from Alt; pop 11 grades
+deoxys-rayquaza-legend-japanese-clash-at-summit-1st-edition-holo-74 | ONEREAD-DONE | 2026-12-18 | replaced 9 sales (last 12 months + Alt's span per grade) with 67 from Alt; pop 30 grades
