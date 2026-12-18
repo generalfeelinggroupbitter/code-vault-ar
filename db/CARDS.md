@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 356045 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 356154 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -69611,13 +69611,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2025-07-19 at $170
 
 ## 2010 Pokémon Legend Perfect Set Promo Japanese Holo Suicune #060LP
-`suicune-japanese-legend-perfect-set-promo-holo-60` · checked 2026-12-17 · https://alt.xyz/itm/471a687a-4b14-4ed1-a404-0664470e8dd6/sold
+`suicune-japanese-legend-perfect-set-promo-holo-60` · checked 2026-12-18 · https://alt.xyz/itm/471a687a-4b14-4ed1-a404-0664470e8dd6/sold, https://alt.xyz/itm/dfcab20f-c0c7-4c03-abdd-c90b55cad3b1/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-19 at $3,800
-- **PSA 9**: 4 sales, newest 2026-11-22 at $600
-- **PSA 8**: 5 sales, newest 2026-10-18 at $178
-- **PSA 5**: 1 sale, newest 2026-10-07 at $65
-- **CGC 9**: 1 sale, newest 2026-09-30 at $250
+- **PSA 10**: 16 sales, newest 2026-12-10 at $2,341
+- **PSA 9**: 16 sales, newest 2026-11-22 at $600
+- **PSA 8**: 13 sales, newest 2026-10-18 at $178
+- **PSA 7**: 14 sales, newest 2026-07-28 at $76
+- **PSA 6**: 6 sales, newest 2026-08-23 at $32
+- **PSA 5**: 4 sales, newest 2026-10-07 at $65
+- **CGC 9.5**: 2 sales, newest 2026-04-03 at $200
+- **CGC 9**: 2 sales, newest 2026-09-30 at $250
+- **CGC 8.5**: 4 sales, newest 2026-01-18 at $37
+- **CGC 8**: 2 sales, newest 2026-09-09 at $80
+- **CGC 7**: 1 sale, newest 2026-05-10 at $46
+- **CGC 7.5**: 1 sale, newest 2025-07-25 at $20
+- **CGC Authentic**: 2 sales, newest 2026-10-04 at $20
+- **SGC 10**: 2 sales, newest 2022-04-11 at $123
 
 ## 2010 Pokémon Legend Promo Daisuki Club 8600 Pts Holo Master's Scroll #055LP
 `masters-scroll-legend-promo-holo-55` · checked 2026-12-18 · https://alt.xyz/itm/a5b7392e-8496-4432-ab6a-989087d4cfc9/sold, https://alt.xyz/itm/43675bed-6d2f-496f-9f4f-d6069b5618fd/sold
@@ -70323,14 +70332,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 2 sales, newest 2026-10-06 at $122
 
 ## 2010 Pokémon TCG Platinum Supreme Victors Promos Garchomp C #60
-`garchomp-c-platinum-supreme-victors-promo-60` · checked 2026-12-17 · https://alt.xyz/itm/3d2a0d26-83b8-4cf2-8658-ce41af70778e/sold
+`garchomp-c-platinum-supreme-victors-promo-60` · checked 2026-12-18 · https://alt.xyz/itm/3d2a0d26-83b8-4cf2-8658-ce41af70778e/sold, https://alt.xyz/itm/d48b2812-488f-4ca5-acf5-738b4c7ad8b2/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-19 at $4,800
-- **PSA 9**: 2 sales, newest 2026-09-29 at $1,000
-- **PSA 7**: 2 sales, newest 2026-12-03 at $165
+- **PSA 10**: 4 sales, newest 2026-11-19 at $4,800
+- **PSA 9**: 12 sales, newest 2026-09-29 at $1,000
+- **PSA 8**: 6 sales, newest 2026-08-23 at $91
+- **PSA 7**: 4 sales, newest 2026-12-03 at $165
+- **CGC 10**: 4 sales, newest 2026-08-21 at $158
 - **CGC 9.5**: 1 sale, newest 2026-10-31 at $275
-- **CGC 9**: 1 sale, newest 2026-09-27 at $297
-- **CGC 8.5**: 1 sale, newest 2026-11-15 at $350
+- **CGC 9**: 7 sales, newest 2026-09-27 at $297
+- **CGC 8.5**: 2 sales, newest 2026-11-15 at $350
+- **BGS 8.5**: 1 sale, newest 2026-11-07 at $75
+- **PSA Authentic**: 4 sales, newest 2025-06-17 at $160
 
 ## 2010 Pokémon TCG Promos Victory Medal #NNO
 `victory-medal-promo` · checked 2026-12-17 · https://alt.xyz/itm/84fb83a0-6559-4254-887d-a5440556368d/sold
