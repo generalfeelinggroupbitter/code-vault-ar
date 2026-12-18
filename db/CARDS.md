@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 365594 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 365601 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -70363,10 +70363,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2024-06-30 at $51
 
 ## 2010 Pokémon Japanese Clash At the Summit 1st Edition Luvdisc-Reverse Foil #24
-`luvdisc-reverse-foil-japanese-clash-at-summit-1st-edition-reverse-holo-24` · checked 2026-12-17 · https://alt.xyz/itm/a5027fc3-6461-4156-b78b-d6c0b6653d6a/sold
+`luvdisc-reverse-foil-japanese-clash-at-summit-1st-edition-reverse-holo-24` · checked 2026-12-19 · https://alt.xyz/itm/a5027fc3-6461-4156-b78b-d6c0b6653d6a/sold, https://alt.xyz/itm/c41ac09e-2699-49f5-a23b-f7328635f688/sold
 
 - **PSA 10**: 1 sale, newest 2026-10-08 at $176
-- **PSA 9**: 1 sale, newest 2026-11-22 at $56
+- **PSA 9**: 3 sales, newest 2026-11-22 at $56
 
 ## 2010 Pokémon Japanese Clash At the Summit 1st Edition Machamp-Reverse #45
 `machamp-reverse-japanese-clash-at-summit-1st-edition-reverse-holo-45` · checked 2026-12-18 · https://alt.xyz/itm/73ea01d9-1a3a-44e7-9dc5-5889f7d9327a/sold, https://alt.xyz/itm/c20fc387-9c04-4135-9fca-f37eece0c244/sold
@@ -70979,9 +70979,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-08-23 at $82
 
 ## 2010 Pokémon Legend Tyranitar Constructed Standard Deck 1st Edition Japanese Murkrow #005
-`murkrow-japanese-legend-tyranitar-constructed-standard-deck-1st-edition-5` · checked 2026-12-17 · https://alt.xyz/itm/925bf358-6faa-43bd-be30-82da1088cb09/sold
+`murkrow-japanese-legend-tyranitar-constructed-standard-deck-1st-edition-5` · checked 2026-12-19 · https://alt.xyz/itm/925bf358-6faa-43bd-be30-82da1088cb09/sold, https://alt.xyz/itm/df7fb1a2-b060-455b-add9-55ca18aff96c/sold
 
 - **PSA 10**: 2 sales, newest 2026-11-07 at $179
+- **PSA 9**: 2 sales, newest 2026-10-14 at $26
+- **CGC 9.5**: 1 sale, newest 2026-03-08 at $7
+- **CGC 8**: 1 sale, newest 2026-10-25 at $10
+- **CGC Pristine 10**: 1 sale, newest 2026-10-18 at $94
 
 ## 2010 Pokémon Legend Tyranitar Constructed Standard Deck Japanese 1st Edition Houndoom #008
 `houndoom-japanese-legend-tyranitar-constructed-standard-deck-1st-edition-8` · checked 2026-12-17 · https://alt.xyz/itm/4523fad1-6f52-42f4-8927-5fb9f76c7649/sold

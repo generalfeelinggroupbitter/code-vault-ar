@@ -20,18 +20,75 @@
    "v": "Alt-reported eBay (auction)"
   },
   {
+   "d": "2026-10-25",
+   "g": "CGC 8",
+   "usd": 10,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-18",
+   "g": "CGC Pristine 10",
+   "usd": 94,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
    "d": "2026-10-14",
    "g": "PSA 10",
    "usd": 51,
    "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-14",
+   "g": "PSA 9",
+   "usd": 26,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-14",
+   "g": "PSA 9",
+   "usd": 25,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-03-08",
+   "g": "CGC 9.5",
+   "usd": 7,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
   }
  ],
  "searched": [
   "Alt"
  ],
  "sources": [
-  "https://alt.xyz/itm/925bf358-6faa-43bd-be30-82da1088cb09/sold"
+  "https://alt.xyz/itm/925bf358-6faa-43bd-be30-82da1088cb09/sold",
+  "https://alt.xyz/itm/df7fb1a2-b060-455b-add9-55ca18aff96c/sold"
  ],
  "note": "Era sweep 2010 (HGSS era): new card from Alt sold listings (90 days, $50+). The Miner gives it its full read.",
- "asOf": "2026-12-17"
+ "asOf": "2026-12-19",
+ "pop": [
+  [
+   "PSA 10",
+   1
+  ],
+  [
+   "PSA 9",
+   2
+  ],
+  [
+   "CGC 10",
+   2
+  ],
+  [
+   "CGC 9.5",
+   1
+  ],
+  [
+   "CGC 8",
+   2
+  ],
+  [
+   "CGC Pristine 10",
+   3
+  ]
+ ]
 }

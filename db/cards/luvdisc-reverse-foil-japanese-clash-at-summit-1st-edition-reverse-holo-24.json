@@ -24,14 +24,41 @@
    "g": "PSA 10",
    "usd": 176,
    "v": "Alt-reported CardHobby (auction)"
+  },
+  {
+   "d": "2025-01-19",
+   "g": "PSA 9",
+   "usd": 13,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2024-02-11",
+   "g": "PSA 9",
+   "usd": 10,
+   "v": "Alt-reported eBay (auction)"
   }
  ],
  "searched": [
   "Alt"
  ],
  "sources": [
-  "https://alt.xyz/itm/a5027fc3-6461-4156-b78b-d6c0b6653d6a/sold"
+  "https://alt.xyz/itm/a5027fc3-6461-4156-b78b-d6c0b6653d6a/sold",
+  "https://alt.xyz/itm/c41ac09e-2699-49f5-a23b-f7328635f688/sold"
  ],
  "note": "Era sweep 2010 (HGSS era): new card from Alt sold listings (90 days, $50+). The Miner gives it its full read.",
- "asOf": "2026-12-17"
+ "asOf": "2026-12-19",
+ "pop": [
+  [
+   "PSA 10",
+   9
+  ],
+  [
+   "PSA 9",
+   17
+  ],
+  [
+   "PSA 8",
+   2
+  ]
+ ]
 }

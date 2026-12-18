@@ -9401,3 +9401,5 @@ larvitar-japanese-legend-tyranitar-constructed-standard-deck-1st-edition-3 | ONE
 pikachu-reverse-holo-78 | ONEREAD-DONE | 2026-12-19 | replaced 4 sales (last 12 months + Alt's span per grade) with 163 from Alt; pop 34 grades
 xatu-unleashed-holo-11 | ONEREAD-DONE | 2026-12-19 | replaced 2 sales (last 12 months + Alt's span per grade) with 54 from Alt; pop 21 grades
 pidgeot-hs-triumphant-reverse-holo-29 | ONEREAD-DONE | 2026-12-19 | replaced 2 sales (last 12 months + Alt's span per grade) with 13 from Alt; pop 10 grades
+murkrow-japanese-legend-tyranitar-constructed-standard-deck-1st-edition-5 | ONEREAD-DONE | 2026-12-19 | replaced 2 sales (last 12 months + Alt's span per grade) with 7 from Alt; pop 6 grades
+luvdisc-reverse-foil-japanese-clash-at-summit-1st-edition-reverse-holo-24 | ONEREAD-DONE | 2026-12-19 | replaced 2 sales (last 12 months + Alt's span per grade) with 4 from Alt; pop 3 grades
