@@ -9299,3 +9299,5 @@ sudowoodo-unleashed-9 | ONEREAD-DONE | 2026-12-18 | replaced 3 sales (last 12 mo
 rapidash-japanese-clash-at-summit-1st-edition-11 | ONEREAD-DONE | 2026-12-18 | replaced 9 sales (last 12 months + Alt's span per grade) with 49 from Alt; pop 20 grades
 machoke-hs-triumphant-reverse-holo-40 | ONEREAD-DONE | 2026-12-18 | replaced 2 sales (last 12 months + Alt's span per grade) with 6 from Alt; pop 11 grades
 scraggy-japanese-promo-49 | ONEREAD-DONE | 2026-12-18 | replaced 2 sales (last 12 months + Alt's span per grade) with 10 from Alt; pop 7 grades
+cresselia-legend-darkrai-triumphant-promo-100 | ONEREAD-DONE | 2026-12-18 | replaced 3 sales (last 12 months + Alt's span per grade) with 13 from Alt; pop 10 grades
+steelix-japanese-constructed-standard-deck-1st-edition-holo-7 | ONEREAD-DONE | 2026-12-18 | replaced 6 sales (last 12 months + Alt's span per grade) with 30 from Alt; pop 15 grades
