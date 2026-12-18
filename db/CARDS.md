@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 364899 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 364947 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -66365,9 +66365,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-02-28 at $220
 
 ## 2010 Pokémon Clash At the Summit Japanese 1st Edition Cubone #46
-`cubone-japanese-clash-at-summit-1st-edition-46` · checked 2026-12-17 · https://alt.xyz/itm/e006d42f-8c10-4fd8-bc65-496ff5e7c643/sold
+`cubone-japanese-clash-at-summit-1st-edition-46` · checked 2026-12-18 · https://alt.xyz/itm/e006d42f-8c10-4fd8-bc65-496ff5e7c643/sold, https://alt.xyz/itm/91a5e2db-477e-47b8-8a1e-5cade03f354a/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-07 at $218
+- **PSA 10**: 10 sales, newest 2026-10-07 at $218
+- **PSA 9**: 5 sales, newest 2026-03-02 at $8
+- **PSA 7**: 1 sale, newest 2025-10-03 at $23
+- **CGC 10**: 3 sales, newest 2026-04-12 at $32
+- **CGC 9.5**: 3 sales, newest 2026-07-15 at $33
+- **CGC 9**: 1 sale, newest 2026-07-11 at $30
+- **CGC 8.5**: 1 sale, newest 2025-03-23 at $11
+- **CGC Pristine 10**: 1 sale, newest 2024-12-01 at $43
 
 ## 2010 Pokémon Clash At the Summit Japanese 1st Edition Dialga Legend/Palkia #73
 `dialga-legend-palkia-japanese-clash-at-summit-1st-edition-73` · checked 2026-12-18 · https://alt.xyz/itm/801b58d0-88b8-4257-b31e-5a7239edfc27/sold, https://alt.xyz/itm/60dd5500-a20f-4399-9924-fad49ae4a5cc/sold
@@ -69375,10 +69382,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 3 sales, newest 2024-09-07 at $90
 
 ## 2010 Pokémon Heartgold Soulsilver Fighting Energy #120
-`fighting-energy-120` · checked 2026-12-17 · https://alt.xyz/itm/dddd11f5-ff6c-4fed-bf32-6a382c32f9a3/sold
+`fighting-energy-120` · checked 2026-12-18 · https://alt.xyz/itm/dddd11f5-ff6c-4fed-bf32-6a382c32f9a3/sold, https://alt.xyz/itm/0b7c2ac4-6a19-49d6-ad72-be86ddedfc88/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-18 at $220
-- **PSA 9**: 1 sale, newest 2026-12-02 at $50
+- **PSA 10**: 2 sales, newest 2026-10-18 at $220
+- **PSA 9**: 6 sales, newest 2026-12-02 at $50
+- **PSA 8**: 3 sales, newest 2024-11-10 at $9
+- **PSA 7**: 1 sale, newest 2025-09-21 at $22
+- **CGC 9**: 11 sales, newest 2026-12-06 at $17
+- **CGC 8**: 1 sale, newest 2025-01-19 at $8
+- **CGC 7.5**: 1 sale, newest 2026-10-04 at $17
+- **CGC Authentic**: 2 sales, newest 2026-04-19 at $11
 
 ## 2010 Pokémon Heartgold Soulsilver Fire Energy #116
 `fire-energy-116` · checked 2026-12-18 · https://alt.xyz/itm/e0db7ebd-fae8-4a98-a746-8512fb2be3a8/sold, https://alt.xyz/itm/6a7136b1-a9a7-4eb3-bcc3-e3bbcf7ba9e8/sold
