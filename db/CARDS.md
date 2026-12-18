@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 365021 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 365070 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -66195,9 +66195,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-11-10 at $700
 
 ## 2010 Pokémon Card Game Legend Lost Link Enhanced Expansion Pack Japanese Dragonair #030
-`dragonair-japanese-card-game-legend-lost-link-enhanced-expansion-pack-30` · checked 2026-12-17 · https://alt.xyz/itm/96017407-a597-46b6-bf34-ee53bfcd6849/sold
+`dragonair-japanese-card-game-legend-lost-link-enhanced-expansion-pack-30` · checked 2026-12-19 · https://alt.xyz/itm/96017407-a597-46b6-bf34-ee53bfcd6849/sold, https://alt.xyz/itm/b8fd1296-7239-4e62-865f-4ff07f48655d/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-03 at $125
+- **PSA 10**: 16 sales, newest 2026-12-03 at $125
+- **PSA 9**: 2 sales, newest 2026-11-01 at $24
+- **CGC 9**: 1 sale, newest 2026-04-26 at $10
+- **CGC 7.5**: 1 sale, newest 2026-10-04 at $14
 
 ## 2010 Pokémon Card Game Legend Lost Link Enhanced Expansion Pack Japanese Dragonite #031
 `dragonite-japanese-card-game-legend-lost-link-enhanced-expansion-pack-31` · checked 2026-12-18 · https://alt.xyz/itm/7125170f-af1f-44ec-a3c9-d36d0ac00fb6/sold, https://alt.xyz/itm/bc601f10-bfcc-4fa7-8a1d-02ed18ae5fa5/sold
@@ -69342,11 +69345,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-10-04 at $72
 
 ## 2010 Pokémon Heartgold and Soulsilver Unleashed Promos '10 Regional Championships Crosshatch Holo Poliwrath #2195
-`poliwrath-unleashed-promo-holo-2195` · checked 2026-12-17 · https://alt.xyz/itm/6a36481d-023c-44de-9768-62e8ba0d8650/sold
+`poliwrath-unleashed-promo-holo-2195` · checked 2026-12-19 · https://alt.xyz/itm/6a36481d-023c-44de-9768-62e8ba0d8650/sold, https://alt.xyz/itm/e483cfe8-ff7c-4cc2-8728-2a6abefa39db/sold
 
-- **PSA 9**: 4 sales, newest 2026-10-11 at $110
-- **PSA 8**: 1 sale, newest 2026-10-07 at $70
-- **CGC 10**: 2 sales, newest 2026-11-22 at $82
+- **PSA 10**: 10 sales, newest 2026-09-05 at $1,525
+- **PSA 9**: 15 sales, newest 2026-10-11 at $110
+- **PSA 8**: 6 sales, newest 2026-10-07 at $70
+- **CGC 10**: 4 sales, newest 2026-11-22 at $82
+- **CGC 9.5**: 2 sales, newest 2025-07-06 at $16
+- **CGC 9**: 1 sale, newest 2025-09-14 at $10
+- **CGC 8.5**: 3 sales, newest 2026-06-10 at $40
+- **CGC 8**: 1 sale, newest 2026-02-01 at $19
 
 ## 2010 Pokémon Heartgold and Soulsilver Unleashed Reverse Holo Blastoise #13
 `blastoise-unleashed-reverse-holo-13` · checked 2026-12-18 · https://alt.xyz/itm/96ca9cd8-fcb6-4d1a-b177-e8e05f99ec63/sold, https://alt.xyz/itm/13ff1974-d2b0-42ab-9655-5e5de4a68632/sold

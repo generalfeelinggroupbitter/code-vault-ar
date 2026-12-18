@@ -9385,3 +9385,5 @@ dunsparce-reverse-holo-41 | ONEREAD-DONE | 2026-12-19 | replaced 2 sales (last 1
 seviper-japanese-card-game-legend-lost-link-enhanced-expansion-pack-19 | ONEREAD-DONE | 2026-12-19 | replaced 2 sales (last 12 months + Alt's span per grade) with 4 from Alt; pop 2 grades
 wooper-reverse-holo-88 | ONEREAD-DONE | 2026-12-19 | replaced 2 sales (last 12 months + Alt's span per grade) with 2 from Alt; pop 8 grades
 slowbro-undaunted-reverse-holo-38 | ONEREAD-DONE | 2026-12-19 | replaced 2 sales (last 12 months + Alt's span per grade) with 13 from Alt; pop 14 grades
+dragonair-japanese-card-game-legend-lost-link-enhanced-expansion-pack-30 | ONEREAD-DONE | 2026-12-19 | replaced 6 sales (last 12 months + Alt's span per grade) with 20 from Alt; pop 11 grades
+poliwrath-unleashed-promo-holo-2195 | ONEREAD-DONE | 2026-12-19 | replaced 7 sales (last 12 months + Alt's span per grade) with 42 from Alt; pop 14 grades
