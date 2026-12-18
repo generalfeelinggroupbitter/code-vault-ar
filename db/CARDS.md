@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 354686 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 354791 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -66275,9 +66275,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-12-10 at $211
 
 ## 2010 Pokémon Clash At the Summit Unlimited Japanese Deoxys/Rayquaza Legend #74
-`deoxys-rayquaza-legend-japanese-clash-at-summit-74` · checked 2026-12-17 · https://alt.xyz/itm/873d2e1f-52b7-4688-86c2-a724f9feca2d/sold
+`deoxys-rayquaza-legend-japanese-clash-at-summit-74` · checked 2026-12-18 · https://alt.xyz/itm/873d2e1f-52b7-4688-86c2-a724f9feca2d/sold, https://alt.xyz/itm/b4c242af-d7ad-467a-9c2e-c348d43ffd6e/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-08 at $5,500
+- **PSA 10**: 15 sales, newest 2026-12-08 at $5,500
+- **PSA 9**: 4 sales, newest 2025-07-12 at $148
+- **PSA 8**: 2 sales, newest 2026-07-13 at $400
+- **PSA 7**: 3 sales, newest 2026-08-18 at $300
+- **BGS 8**: 1 sale, newest 2024-08-11 at $115
 
 ## 2010 Pokémon Design Contest Promo Japanese Chosen Entry Prize Illusion's Zoroark
 `illusions-zoroark-japanese-design-contest-promo` · checked 2026-12-18 · https://alt.xyz/itm/d97b0958-8472-46da-a3f5-e294c7a2d239/sold, https://alt.xyz/itm/6856ff81-b5a0-4cc9-90af-70b5ca5b739b/sold, https://alt.xyz/itm/93ba0e78-551b-4907-8173-bc1534b14aff/sold, https://alt.xyz/itm/d9bcff4f-0d07-4598-9f0b-1d517de90c43/sold
@@ -68663,15 +68667,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 2 sales, newest 2026-12-13 at $186
 
 ## 2010 Pokémon Heartgold Soulsilver Promos Cracked Ice Holo Typhlosion #32b123
-`typhlosion-promo-cracked-ice-holo-32b123` · checked 2026-12-17 · https://alt.xyz/itm/e5976dd0-c4c5-4713-ad55-3ae802d86b88/sold
+`typhlosion-promo-cracked-ice-holo-32b123` · checked 2026-12-18 · https://alt.xyz/itm/e5976dd0-c4c5-4713-ad55-3ae802d86b88/sold, https://alt.xyz/itm/397e2ad4-fb94-4513-adb1-68416b91c40f/sold
 
-- **PSA 10**: 1 sale, newest 2026-09-20 at $8,100
-- **PSA 9**: 1 sale, newest 2026-11-16 at $400
-- **PSA 8**: 1 sale, newest 2026-11-28 at $400
-- **PSA 7**: 2 sales, newest 2026-11-28 at $144
-- **PSA 6**: 1 sale, newest 2026-11-29 at $137
-- **CGC 8**: 1 sale, newest 2026-12-02 at $125
-- **CGC 6.5**: 1 sale, newest 2026-10-15 at $60
+- **PSA 10**: 5 sales, newest 2026-09-20 at $8,100
+- **PSA 9**: 15 sales, newest 2026-11-16 at $400
+- **PSA 8**: 15 sales, newest 2026-11-28 at $400
+- **PSA 7**: 15 sales, newest 2026-11-28 at $144
+- **PSA 6**: 10 sales, newest 2026-11-29 at $137
+- **PSA 5**: 9 sales, newest 2026-11-07 at $27
+- **PSA 4**: 1 sale, newest 2023-07-02 at $2
+- **PSA 3**: 1 sale, newest 2026-11-13 at $24
+- **CGC 9.5**: 1 sale, newest 2023-12-16 at $40
+- **CGC 8**: 4 sales, newest 2026-12-02 at $125
+- **CGC 7**: 1 sale, newest 2026-11-25 at $37
+- **BGS 8.5**: 1 sale, newest 2025-08-31 at $69
+- **BGS 6.5**: 1 sale, newest 2025-07-14 at $10
+- **CGC 5**: 1 sale, newest 2025-02-16 at $14
+- **CGC 6**: 2 sales, newest 2026-08-02 at $7
+- **CGC 6.5**: 5 sales, newest 2026-11-08 at $17
+- **CGC 7.5**: 1 sale, newest 2026-09-13 at $11
+- **CGC Authentic**: 5 sales, newest 2026-12-06 at $11
 
 ## 2010 Pokémon Heartgold Soulsilver Promos Meganium #26b123
 `meganium-promo-26b123` · checked 2026-12-17 · https://alt.xyz/itm/7d7a54ba-b463-42a7-aed9-3d6d4746c9a5/sold
