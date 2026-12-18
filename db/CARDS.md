@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 358984 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 359083 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -66641,11 +66641,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 2 sales, newest 2026-11-14 at $79
 
 ## 2010 Pokémon Heartgold & Soulsilver Promo Minun #HGSS17
-`minun-promo-hgss17` · checked 2026-12-17 · https://alt.xyz/itm/400d5d00-6fa3-41e7-849f-f7ff63a86aa5/sold
+`minun-promo-hgss17` · checked 2026-12-18 · https://alt.xyz/itm/400d5d00-6fa3-41e7-849f-f7ff63a86aa5/sold, https://alt.xyz/itm/3a289bbb-8d8e-4e25-9b83-a8ad9d17606d/sold
 
 - **PSA 9**: 1 sale, newest 2026-09-27 at $1,470
-- **PSA 8**: 1 sale, newest 2026-11-08 at $211
-- **CGC 7.5**: 1 sale, newest 2026-12-03 at $100
+- **PSA 8**: 2 sales, newest 2026-11-08 at $211
+- **PSA 6**: 2 sales, newest 2026-03-17 at $55
+- **CGC 8**: 1 sale, newest 2025-08-12 at $22
+- **CGC 7**: 1 sale, newest 2026-09-20 at $24
+- **CGC 7.5**: 3 sales, newest 2026-12-03 at $100
 
 ## 2010 Pokémon Heartgold & Soulsilver Promo Plusle #HGSS16
 `plusle-promo-hgss16` · checked 2026-12-17 · https://alt.xyz/itm/c8634b7e-47d5-4413-84b7-f20b661e496d/sold
@@ -68717,17 +68720,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 3 sales, newest 2026-10-25 at $140
 
 ## 2010 Pokémon Heartgold and Soulsilver Unleashed Holo Crobat #84
-`crobat-unleashed-holo-84` · checked 2026-12-17 · https://alt.xyz/itm/3cc1b471-8489-44b2-a94c-8962fa195a53/sold
+`crobat-unleashed-holo-84` · checked 2026-12-18 · https://alt.xyz/itm/3cc1b471-8489-44b2-a94c-8962fa195a53/sold, https://alt.xyz/itm/22c56132-f329-4bf6-9837-1be06692fbbc/sold
 
-- **PSA 9**: 6 sales, newest 2026-11-11 at $935
-- **PSA 8**: 8 sales, newest 2026-12-08 at $800
-- **PSA 7**: 7 sales, newest 2026-12-08 at $184
-- **PSA 6**: 2 sales, newest 2026-10-03 at $140
-- **PSA 5**: 2 sales, newest 2026-12-09 at $110
-- **CGC 9**: 2 sales, newest 2026-10-02 at $499
-- **CGC 8.5**: 1 sale, newest 2026-10-15 at $399
-- **CGC 8**: 1 sale, newest 2026-10-04 at $200
-- **BGS 7.5**: 1 sale, newest 2026-12-10 at $74
+- **PSA 10**: 3 sales, newest 2026-02-19 at $15,053
+- **PSA 9**: 15 sales, newest 2026-11-11 at $935
+- **PSA 8**: 16 sales, newest 2026-12-08 at $800
+- **PSA 7**: 15 sales, newest 2026-12-08 at $185
+- **PSA 6**: 15 sales, newest 2026-10-03 at $140
+- **PSA 5**: 8 sales, newest 2026-12-09 at $110
+- **PSA 4**: 1 sale, newest 2022-04-20 at $14
+- **PSA 2**: 1 sale, newest 2026-02-21 at $18
+- **PSA 1**: 2 sales, newest 2026-09-13 at $103
+- **CGC 10**: 2 sales, newest 2026-09-13 at $2,130
+- **CGC 9.5**: 1 sale, newest 2024-02-26 at $46
+- **CGC 9**: 6 sales, newest 2026-10-02 at $499
+- **CGC 8.5**: 12 sales, newest 2026-10-15 at $399
+- **CGC 8**: 8 sales, newest 2026-10-04 at $200
+- **CGC 7**: 1 sale, newest 2025-09-03 at $27
+- **BGS 8**: 2 sales, newest 2026-08-13 at $100
+- **BGS 7.5**: 2 sales, newest 2026-12-10 at $74
+- **CGC 6**: 1 sale, newest 2026-05-26 at $50
+- **CGC 6.5**: 3 sales, newest 2026-11-15 at $40
+- **CGC 7.5**: 6 sales, newest 2026-06-02 at $91
+- **CGC Authentic**: 1 sale, newest 2026-02-01 at $26
+- **SGC 7**: 1 sale, newest 2026-09-04 at $61
 
 ## 2010 Pokémon Heartgold and Soulsilver Unleashed Holo Entei/Raikou Legend #90
 `entei-raikou-legend-unleashed-holo-90` · checked 2026-12-17 · https://alt.xyz/itm/6d77346e-391a-45cf-9a95-2ad62a0505fc/sold
