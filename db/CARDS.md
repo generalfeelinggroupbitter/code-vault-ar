@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 361795 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 361824 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -69379,11 +69379,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 2 sales, newest 2026-11-09 at $121
 
 ## 2010 Pokémon Heartgold Soulsilver Spanish Feraligatr #108
-`feraligatr-spanish-108` · checked 2026-12-17 · https://alt.xyz/itm/578264b4-88f5-4995-abea-34ad6d19e16e/sold
+`feraligatr-spanish-108` · checked 2026-12-18 · https://alt.xyz/itm/578264b4-88f5-4995-abea-34ad6d19e16e/sold, https://alt.xyz/itm/42a2c4b7-554a-4ed9-814b-919b7691bac4/sold
 
-- **PSA 9**: 2 sales, newest 2026-11-29 at $170
-- **PSA 8**: 1 sale, newest 2026-10-11 at $600
-- **CGC 9**: 1 sale, newest 2026-09-24 at $90
+- **PSA 10**: 2 sales, newest 2025-10-18 at $600
+- **PSA 9**: 9 sales, newest 2026-11-29 at $170
+- **PSA 8**: 9 sales, newest 2026-10-11 at $600
+- **PSA 7**: 1 sale, newest 2026-03-07 at $22
+- **PSA 6**: 1 sale, newest 2026-02-02 at $35
+- **CGC 9**: 6 sales, newest 2026-09-24 at $90
+- **CGC 8**: 1 sale, newest 2026-02-08 at $45
+- **BGS 9**: 1 sale, newest 2023-08-27 at $8
+- **BGS 8.5**: 1 sale, newest 2023-11-12 at $31
+- **BGS 7.5**: 2 sales, newest 2026-03-11 at $80
 
 ## 2010 Pokémon Heartgold Soulsilver Spanish Gyarados #123
 `gyarados-spanish-123` · checked 2026-12-17 · https://alt.xyz/itm/c1cd4c3b-6b6e-4eb8-a6b4-acfbae4c6369/sold
