@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 366484 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 366505 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -66225,9 +66225,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-10-18 at $100
 
 ## 2010 Pokémon Bw Beginning Set Oshawott Half Deck Japanese Samurott #013
-`samurott-japanese-beginning-set-oshawott-half-deck-13` · checked 2026-12-17 · https://alt.xyz/itm/a634b2e3-b2ae-45e4-b9e2-786be4457df5/sold
+`samurott-japanese-beginning-set-oshawott-half-deck-13` · checked 2026-12-19 · https://alt.xyz/itm/a634b2e3-b2ae-45e4-b9e2-786be4457df5/sold, https://alt.xyz/itm/7dd4cd72-bb0b-47e9-afd6-60d1dcdfe60a/sold
 
-- **PSA 9**: 2 sales, newest 2026-10-21 at $56
+- **PSA 10**: 4 sales, newest 2026-04-15 at $220
+- **PSA 9**: 5 sales, newest 2026-10-21 at $56
+- **PSA 7**: 1 sale, newest 2025-08-13 at $80
+- **PSA 5**: 1 sale, newest 2026-07-29 at $8
+- **PSA 1**: 1 sale, newest 2024-01-14 at $16
+- **CGC 8.5**: 1 sale, newest 2024-10-13 at $7
+- **CGC 4.5**: 2 sales, newest 2026-10-14 at $9
+- **CGC Pristine 10**: 1 sale, newest 2026-04-23 at $110
 
 ## 2010 Pokémon Card Game Legend Lost Link Enhanced Expansion Pack Japanese Absol #027
 `absol-japanese-card-game-legend-lost-link-enhanced-expansion-pack-27` · checked 2026-12-18 · https://alt.xyz/itm/68cfa987-74f3-45dd-b104-34bfbef7e94a/sold, https://alt.xyz/itm/5d13df03-2e82-493e-814f-cc1f08d82f3c/sold
@@ -71106,9 +71113,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 3 sales, newest 2026-08-03 at $335
 
 ## 2010 Pokémon Legend Tyranitar Constructed Standard Deck 1st Edition Japanese Hitmonlee #001
-`hitmonlee-japanese-legend-tyranitar-constructed-standard-deck-1st-edition-1` · checked 2026-12-17 · https://alt.xyz/itm/0cf0f13c-b126-44af-a630-53ec4e177d7b/sold
+`hitmonlee-japanese-legend-tyranitar-constructed-standard-deck-1st-edition-1` · checked 2026-12-19 · https://alt.xyz/itm/0cf0f13c-b126-44af-a630-53ec4e177d7b/sold, https://alt.xyz/itm/cc4732d5-7fb2-480d-9d88-809721aacd30/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-13 at $79
+- **PSA 10**: 5 sales, newest 2026-12-13 at $79
+- **PSA 9**: 1 sale, newest 2023-04-04 at $13
+- **PSA 8**: 1 sale, newest 2024-05-05 at $8
+- **CGC 9.5**: 1 sale, newest 2026-06-14 at $12
+- **CGC Pristine 10**: 2 sales, newest 2026-06-28 at $65
 
 ## 2010 Pokémon Legend Tyranitar Constructed Standard Deck 1st Edition Japanese Larvitar #003
 `larvitar-japanese-legend-tyranitar-constructed-standard-deck-1st-edition-3` · checked 2026-12-19 · https://alt.xyz/itm/ec685391-fec3-4d06-a82b-36d2ed0c9b1e/sold, https://alt.xyz/itm/d8e24046-15dc-4dd9-8171-d8e061c9533c/sold

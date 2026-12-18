@@ -9450,3 +9450,5 @@ magby-reverse-foil-japanese-clash-at-summit-1st-edition-reverse-holo-12 | ONEREA
 wartortle-hs-unleashed-holo-42 | ONEREAD-DONE | 2026-12-19 | replaced 2 sales (last 12 months + Alt's span per grade) with 18 from Alt; pop 18 grades
 heracross-u-reverse-holo-43 | ONEREAD-DONE | 2026-12-19 | replaced 2 sales (last 12 months + Alt's span per grade) with 88 from Alt; pop 25 grades
 switch-japanese-steelix-constructed-standard-deck-1st-edition-12 | ONEREAD-DONE | 2026-12-19 | replaced 3 sales (last 12 months + Alt's span per grade) with 7 from Alt; pop 5 grades
+samurott-japanese-beginning-set-oshawott-half-deck-13 | ONEREAD-DONE | 2026-12-19 | replaced 2 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 18 grades
+hitmonlee-japanese-legend-tyranitar-constructed-standard-deck-1st-edition-1 | ONEREAD-DONE | 2026-12-19 | replaced 3 sales (last 12 months + Alt's span per grade) with 10 from Alt; pop 8 grades
