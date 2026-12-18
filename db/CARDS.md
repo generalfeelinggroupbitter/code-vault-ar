@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 360433 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 360563 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -70765,14 +70765,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-11-29 at $51
 
 ## 2010 Pokémon Reviving Legends Japanese 1st Edition Lanturn #20
-`lanturn-japanese-reviving-legends-1st-edition-20` · checked 2026-12-17 · https://alt.xyz/itm/cf262860-9b30-4012-b14e-30cd8bad5add/sold
+`lanturn-japanese-reviving-legends-1st-edition-20` · checked 2026-12-18 · https://alt.xyz/itm/cf262860-9b30-4012-b14e-30cd8bad5add/sold, https://alt.xyz/itm/7acf4af4-9c1e-42c7-8afd-9c3ede453cd7/sold
 
-- **PSA 10**: 10 sales, newest 2026-12-16 at $440
-- **PSA 9**: 11 sales, newest 2026-12-10 at $71
-- **PSA 8**: 2 sales, newest 2026-10-31 at $52
+- **PSA 10**: 16 sales, newest 2026-12-16 at $440
+- **PSA 9**: 16 sales, newest 2026-12-10 at $71
+- **PSA 8**: 13 sales, newest 2026-11-23 at $41
+- **PSA 7**: 2 sales, newest 2026-03-08 at $19
+- **PSA 6**: 1 sale, newest 2025-04-08 at $9
+- **PSA 5**: 1 sale, newest 2021-05-29 at $20
 - **CGC 10**: 2 sales, newest 2026-12-04 at $145
 - **CGC 9.5**: 5 sales, newest 2026-12-13 at $59
-- **CGC 9**: 1 sale, newest 2026-10-15 at $75
+- **CGC 9**: 3 sales, newest 2026-10-15 at $75
+- **CGC 8.5**: 3 sales, newest 2026-10-25 at $36
+- **CGC 8**: 1 sale, newest 2026-08-09 at $64
+- **BGS 9**: 2 sales, newest 2023-08-13 at $25
+- **CGC 6**: 1 sale, newest 2024-11-17 at $8
+- **CGC Pristine 10**: 2 sales, newest 2026-06-21 at $324
 
 ## 2010 Pokémon Reviving Legends Japanese 1st Edition Reverse Holo Lanturn #20
 `lanturn-japanese-reviving-legends-1st-edition-reverse-holo-20` · checked 2026-12-18 · https://alt.xyz/itm/5de642d1-53a9-46d0-9baf-b173e60f3933/sold, https://alt.xyz/itm/966036ee-4aee-4116-968b-d4ec1ea41cc1/sold
@@ -71354,18 +71362,31 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-10-04 at $456
 
 ## 2010 Unleashed English Bottom Half Entei/Raikou Legend #91
-`entei-raikou-legend-unleashed-91` · checked 2026-12-17 · https://alt.xyz/itm/1fb3937c-373c-4d7d-a38d-c5419b6b4dd9/sold
+`entei-raikou-legend-unleashed-91` · checked 2026-12-18 · https://alt.xyz/itm/1fb3937c-373c-4d7d-a38d-c5419b6b4dd9/sold, https://alt.xyz/itm/cf3983d6-c390-4a89-9983-0b48f9578ea1/sold
 
-- **PSA 9**: 2 sales, newest 2026-12-03 at $516
-- **PSA 8**: 6 sales, newest 2026-11-23 at $215
-- **PSA 7**: 6 sales, newest 2026-12-02 at $113
-- **PSA 6**: 2 sales, newest 2026-10-07 at $122
-- **PSA 4**: 1 sale, newest 2026-10-10 at $117
-- **CGC 9**: 1 sale, newest 2026-11-23 at $375
-- **CGC 8.5**: 1 sale, newest 2026-11-08 at $300
-- **CGC 8**: 1 sale, newest 2026-11-25 at $119
+- **PSA 10**: 4 sales, newest 2025-10-18 at $1,400
+- **PSA 9**: 15 sales, newest 2026-12-03 at $516
+- **PSA 8**: 16 sales, newest 2026-11-23 at $215
+- **PSA 7**: 16 sales, newest 2026-12-02 at $113
+- **PSA 6**: 15 sales, newest 2026-10-07 at $122
+- **PSA 5**: 12 sales, newest 2026-07-27 at $200
+- **PSA 4**: 4 sales, newest 2026-10-10 at $117
+- **PSA 3**: 1 sale, newest 2026-08-16 at $56
+- **PSA 2**: 1 sale, newest 2025-02-20 at $17
+- **PSA 1**: 2 sales, newest 2026-05-22 at $225
+- **CGC 10**: 1 sale, newest 2024-12-01 at $140
+- **CGC 9**: 5 sales, newest 2026-11-23 at $375
+- **CGC 8.5**: 7 sales, newest 2026-11-08 at $300
+- **CGC 8**: 2 sales, newest 2026-11-25 at $119
+- **BGS 9**: 2 sales, newest 2026-01-21 at $280
+- **BGS 8.5**: 3 sales, newest 2025-12-13 at $100
+- **CGC 1**: 1 sale, newest 2026-07-05 at $27
+- **CGC 3**: 1 sale, newest 2026-10-25 at $25
 - **CGC 6.5**: 1 sale, newest 2026-11-08 at $63
-- **CGC 7.5**: 1 sale, newest 2026-11-15 at $89
+- **CGC 7.5**: 2 sales, newest 2026-11-15 at $89
+- **CGC Authentic**: 1 sale, newest 2026-09-27 at $168
+- **PSA 8.5**: 2 sales, newest 2021-12-19 at $76
+- **PSA Authentic**: 1 sale, newest 2026-08-03 at $105
 
 ## 2010 Unleashed English Bottom Half Entei/Suicune Legend #95
 `entei-suicune-legend-unleashed-95` · checked 2026-12-18 · https://alt.xyz/itm/db0cc073-6507-41c7-b645-c13a3794ccc3/sold, https://alt.xyz/itm/6848b0d0-4a85-432a-a6ff-c4a006c94615/sold
