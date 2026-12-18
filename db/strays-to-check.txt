@@ -1195,3 +1195,13 @@ feraligatr-holo-108 | BGS 9 | $65 | 2023-05-21 | Alt-reported eBay (best offer) 
 entei-japanese-promo-holo-62 | BGS 10 | $2,728 | 2024-08-12 | Alt-reported eBay (auction) | grade median $15,000 | OPEN
 deoxys-rayquaza-undaunted-holo-89 | CGC 8.5 | $56 | 2024-01-15 | Alt-reported eBay (auction) | grade median $496 | OPEN
 deoxys-rayquaza-undaunted-holo-89 | PSA 10 | $560 | 2022-02-06 | Alt-reported eBay (auction) | grade median $29,780 | OPEN
+pikachu-holo-hgss03 | CGC 7.5 | $5 | 2024-11-03 | Alt-reported eBay (best offer) | grade median $30 | OPEN
+pikachu-holo-hgss03 | CGC 10 | $31 | 2024-04-29 | Alt-reported eBay (auction) | grade median $397 | OPEN
+pikachu-holo-hgss03 | PSA 10 | $400 | 2024-04-25 | Alt-reported eBay (best offer) | grade median $2,150 | OPEN
+pikachu-holo-hgss03 | PSA 10 | $251 | 2023-12-05 | Alt-reported eBay (auction) | grade median $2,150 | OPEN
+pikachu-holo-hgss03 | PSA 10 | $148 | 2023-09-10 | Alt-reported eBay (auction) | grade median $2,150 | OPEN
+pikachu-holo-hgss03 | PSA 3 | $7 | 2023-03-05 | Alt-reported eBay (auction) | grade median $31 | OPEN
+typhlosion-holo-110 | CGC 7.5 | $15 | 2025-07-21 | Alt-reported eBay (best offer) | grade median $94 | OPEN
+typhlosion-holo-110 | CGC 7 | $18 | 2025-06-01 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $78 | OPEN
+typhlosion-holo-110 | CGC 7.5 | $11 | 2024-12-02 | Alt-reported eBay (auction) | grade median $94 | OPEN
+typhlosion-holo-110 | BGS 8.5 | $27 | 2023-07-09 | Alt-reported eBay (auction) | grade median $378 | OPEN

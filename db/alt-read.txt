@@ -9003,3 +9003,5 @@ entei-raikou-legend-japanese-reviving-legends-64 | ONEREAD-DONE | 2026-12-18 | r
 entei-japanese-promo-holo-62 | ONEREAD-DONE | 2026-12-18 | replaced 6 sales (last 12 months + Alt's span per grade) with 38 from Alt; pop 22 grades
 deoxys-rayquaza-undaunted-holo-89 | ONEREAD-DONE | 2026-12-18 | replaced 49 sales (last 12 months + Alt's span per grade) with 126 from Alt; pop 38 grades
 gyarados-reverse-holo-4 | ONEREAD-DONE | 2026-12-18 | replaced 7 sales (last 12 months + Alt's span per grade) with 44 from Alt; pop 20 grades
+pikachu-holo-hgss03 | ONEREAD-DONE | 2026-12-18 | replaced 104 sales (last 12 months + Alt's span per grade) with 238 from Alt; pop 41 grades
+typhlosion-holo-110 | ONEREAD-DONE | 2026-12-18 | replaced 71 sales (last 12 months + Alt's span per grade) with 159 from Alt; pop 39 grades
