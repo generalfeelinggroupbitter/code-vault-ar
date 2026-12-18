@@ -9108,3 +9108,5 @@ zekrom-japanese-collection-1st-edition-55 | ONEREAD-DONE | 2026-12-18 | replaced
 togekiss-japanese-reviving-legends-61 | ONEREAD-DONE | 2026-12-18 | replaced 3 sales (last 12 months + Alt's span per grade) with 7 from Alt; pop 8 grades
 latios-promo-cracked-ice-holo-hgss11 | ONEREAD-DONE | 2026-12-18 | replaced 12 sales (last 12 months + Alt's span per grade) with 36 from Alt; pop 18 grades
 latias-promo-cracked-ice-holo-hgss10 | ONEREAD-DONE | 2026-12-18 | replaced 9 sales (last 12 months + Alt's span per grade) with 80 from Alt; pop 21 grades
+scizor-japanese-reviving-legends-1st-edition-reverse-holo-48 | ONEREAD-DONE | 2026-12-18 | replaced 3 sales (last 12 months + Alt's span per grade) with 14 from Alt; pop 10 grades
+houndoom-undaunted-holo-5 | ONEREAD-DONE | 2026-12-18 | replaced 50 sales (last 12 months + Alt's span per grade) with 121 from Alt; pop 26 grades

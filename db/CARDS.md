@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 357423 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 357505 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -67821,9 +67821,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9.5**: 2 sales, newest 2026-10-19 at $181
 
 ## 2010 Pokémon Heartgold and Soulsilver Reviving Legends Japanese 1st Edition Reverse Holo Scizor #48
-`scizor-japanese-reviving-legends-1st-edition-reverse-holo-48` · checked 2026-12-17 · https://alt.xyz/itm/f932eb06-57e6-4b82-a162-bacfdddc1824/sold
+`scizor-japanese-reviving-legends-1st-edition-reverse-holo-48` · checked 2026-12-18 · https://alt.xyz/itm/f932eb06-57e6-4b82-a162-bacfdddc1824/sold, https://alt.xyz/itm/c0389921-cc87-4d6d-a845-5440eec784a7/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-29 at $1,628
+- **PSA 10**: 8 sales, newest 2026-10-29 at $1,628
+- **PSA 9**: 2 sales, newest 2026-01-10 at $158
+- **PSA 8**: 2 sales, newest 2026-05-16 at $469
+- **PSA 7**: 1 sale, newest 2026-05-07 at $132
+- **CGC 10**: 1 sale, newest 2025-02-02 at $90
 
 ## 2010 Pokémon Heartgold and Soulsilver Reviving Legends Japanese 1st Edition Reverse Holo Steelix #47
 `steelix-japanese-reviving-legends-1st-edition-reverse-holo-47` · checked 2026-12-17 · https://alt.xyz/itm/0c8dfca4-0afc-44e1-987a-af3fad4ba131/sold
@@ -68134,15 +68138,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 1 sale, newest 2026-12-06 at $138
 
 ## 2010 Pokémon Heartgold and Soulsilver Undaunted Crosshatch '11 Pokémon League Holo Houndoom #5
-`houndoom-undaunted-holo-5` · checked 2026-12-17 · https://alt.xyz/itm/8042f3db-8c18-42c8-bb45-37879ea661b9/sold, https://alt.xyz/itm/73bd50ce-4461-4941-b384-0244ab42964f/sold, https://alt.xyz/itm/18b17751-70de-4c5d-8dea-1ff720935d35/sold
+`houndoom-undaunted-holo-5` · checked 2026-12-18 · https://alt.xyz/itm/8042f3db-8c18-42c8-bb45-37879ea661b9/sold, https://alt.xyz/itm/73bd50ce-4461-4941-b384-0244ab42964f/sold, https://alt.xyz/itm/18b17751-70de-4c5d-8dea-1ff720935d35/sold, https://alt.xyz/itm/4e0acff1-3047-40ab-ab85-73dcbbdc32ca/sold
 
-- **PSA 10**: 11 sales, newest 2026-11-26 at $580
-- **PSA 9**: 16 sales, newest 2026-12-06 at $103
-- **PSA 8**: 9 sales, newest 2026-12-08 at $120
-- **CGC 10**: 8 sales, newest 2026-12-14 at $135
-- **CGC 9.5**: 2 sales, newest 2026-12-03 at $55
-- **CGC 9**: 3 sales, newest 2026-11-02 at $70
-- **CGC 8.5**: 1 sale, newest 2026-10-04 at $53
+- **PSA 10**: 12 sales, newest 2026-12-16 at $850
+- **PSA 9**: 15 sales, newest 2026-12-06 at $103
+- **PSA 8**: 16 sales, newest 2026-10-25 at $46
+- **PSA 7**: 7 sales, newest 2026-10-10 at $40
+- **PSA 6**: 1 sale, newest 2022-04-17 at $15
+- **CGC 10**: 16 sales, newest 2026-12-14 at $135
+- **CGC 9.5**: 9 sales, newest 2026-12-03 at $55
+- **CGC 9**: 15 sales, newest 2026-11-30 at $38
+- **CGC 8.5**: 8 sales, newest 2026-11-28 at $24
+- **CGC 8**: 2 sales, newest 2026-04-17 at $17
+- **CGC 4.5**: 1 sale, newest 2026-09-11 at $8
+- **CGC 6.5**: 2 sales, newest 2026-01-04 at $10
+- **CGC Authentic**: 1 sale, newest 2026-08-16 at $16
+- **CGC Pristine 10**: 16 sales, newest 2026-12-15 at $690
 
 ## 2010 Pokémon Heartgold and Soulsilver Undaunted Daybreak Theme Deck Cracked Ice Espeon #2
 `espeon-undaunted-daybreak-theme-deck-cracked-ice-2` · checked 2026-12-18 · https://alt.xyz/itm/72c9ca1a-a636-4ba8-b5d1-1e0a862c0e49/sold, https://alt.xyz/itm/e3d4669d-17e9-4da4-a60c-42f6c9b2dbf5/sold
