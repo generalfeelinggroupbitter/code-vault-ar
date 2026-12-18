@@ -9121,3 +9121,14 @@ steelix-japanese-reviving-legends-1st-edition-reverse-holo-47 | ONEREAD-DONE | 2
 psyduck-japanese-clash-at-summit-1st-edition-reverse-holo-15 | ONEREAD-DONE | 2026-12-18 | replaced 6 sales (last 12 months + Alt's span per grade) with 23 from Alt; pop 11 grades
 magnezone-japanese-lost-link-enhanced-expansion-pack-holo-11 | ONEREAD-DONE | 2026-12-18 | replaced 10 sales (last 12 months + Alt's span per grade) with 34 from Alt; pop 14 grades
 leafeon-undaunted-promo-prerelease-17 | ONEREAD-DONE | 2026-12-18 | replaced 4 sales (last 12 months + Alt's span per grade) with 27 from Alt; pop 11 grades
+rayquaza-deoxys-legend-japanese-clash-at-summit-l3-1st-edition-75 | MACHINE-FAIL | 2026-12-18 | no exact match in Alt search; Alt showed: nothing
+indigo-plateau-japanese-legend-promo-holo-70 | MACHINE-FAIL | 2026-12-18 | no exact match in Alt search; Alt showed: nothing
+poliwhirl-hs-unleashed-promo-37b95 | MACHINE-FAIL | 2026-12-18 | no exact match in Alt search; Alt showed: nothing
+houndoom-japanese-legend-tyranitar-constructed-standard-deck-1st-edition-8 | MACHINE-FAIL | 2026-12-18 | no exact match in Alt search; Alt showed: nothing
+leafeon-undaunted-promo-staff-prerelease-17 | MACHINE-FAIL | 2026-12-18 | no exact match in Alt search; Alt showed: nothing
+tyranitar-japanese-reviving-legends-1st-edition-reverse-holo-44 | MACHINE-FAIL | 2026-12-18 | no exact match in Alt search; Alt showed: nothing
+pichu-heart-gold-soul-silver-staff-prerelease-holo-28 | MACHINE-FAIL | 2026-12-18 | no exact match in Alt search; Alt showed: nothing
+pikachu-japanese-world-promo | MACHINE-FAIL | 2026-12-18 | no exact match in Alt search; Alt showed: nothing
+pikachu-world-collection-holo | MACHINE-FAIL | 2026-12-18 | no exact match in Alt search; Alt showed: nothing
+zekrom-japanese-55 | MACHINE-FAIL | 2026-12-18 | no exact match in Alt search; Alt showed: nothing
+reshiram-japanese-collection-bw1-1st-edition-55 | MACHINE-FAIL | 2026-12-18 | no exact match in Alt search; Alt showed: nothing
