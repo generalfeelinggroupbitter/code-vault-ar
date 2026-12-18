@@ -9043,3 +9043,5 @@ deoxys-rayquaza-legend-japanese-clash-at-summit-74 | ONEREAD-DONE | 2026-12-18 |
 typhlosion-promo-cracked-ice-holo-32b123 | ONEREAD-DONE | 2026-12-18 | replaced 8 sales (last 12 months + Alt's span per grade) with 93 from Alt; pop 26 grades
 palkia-japanese-legendary-present-campaign-promo-holo-73 | ONEREAD-DONE | 2026-12-18 | replaced 22 sales (last 12 months + Alt's span per grade) with 47 from Alt; pop 18 grades
 solrock-triumphant-holo-9 | ONEREAD-DONE | 2026-12-18 | replaced 9 sales (last 12 months + Alt's span per grade) with 66 from Alt; pop 20 grades
+nidoking-triumphant-holo-6 | ONEREAD-DONE | 2026-12-18 | replaced 14 sales (last 12 months + Alt's span per grade) with 66 from Alt; pop 23 grades
+entei-japanese-legend-perfect-set-promo-holo-59 | ONEREAD-DONE | 2026-12-18 | replaced 19 sales (last 12 months + Alt's span per grade) with 86 from Alt; pop 29 grades

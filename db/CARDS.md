@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 354873 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 354992 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -67831,12 +67831,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 5.5**: 1 sale, newest 2026-10-18 at $76
 
 ## 2010 Pokémon Heartgold and Soulsilver Triumphant Holo Nidoking #6
-`nidoking-triumphant-holo-6` · checked 2026-12-17 · https://alt.xyz/itm/b9425b4e-030f-423b-a2c9-9d158a8cbd2a/sold, https://alt.xyz/itm/d02e6dc9-6bbd-4000-8503-21e2d8e211f4/sold
+`nidoking-triumphant-holo-6` · checked 2026-12-18 · https://alt.xyz/itm/b9425b4e-030f-423b-a2c9-9d158a8cbd2a/sold, https://alt.xyz/itm/d02e6dc9-6bbd-4000-8503-21e2d8e211f4/sold, https://alt.xyz/itm/585d65f9-63ee-4d87-b7d1-204417343c29/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-29 at $3,355
-- **PSA 9**: 5 sales, newest 2026-10-14 at $120
-- **PSA 8**: 4 sales, newest 2026-12-06 at $121
-- **CGC 10**: 1 sale, newest 2026-09-19 at $205
+- **PSA 10**: 15 sales, newest 2026-11-29 at $3,840
+- **PSA 9**: 14 sales, newest 2026-10-14 at $120
+- **PSA 8**: 15 sales, newest 2026-11-21 at $53
+- **PSA 7**: 3 sales, newest 2026-02-12 at $21
+- **PSA 6**: 1 sale, newest 2024-03-24 at $6
+- **PSA 3**: 2 sales, newest 2025-12-01 at $11
+- **CGC 10**: 4 sales, newest 2026-09-19 at $205
+- **CGC 9**: 4 sales, newest 2026-04-10 at $30
+- **CGC 8.5**: 5 sales, newest 2026-12-10 at $29
+- **CGC 8**: 1 sale, newest 2025-09-02 at $16
+- **CGC 6.5**: 1 sale, newest 2026-10-04 at $18
+- **CGC Pristine 10**: 1 sale, newest 2026-09-25 at $1,500
 
 ## 2010 Pokémon Heartgold and Soulsilver Triumphant Holo Prerelease Staff Electivire #20
 `electivire-triumphant-staff-prerelease-holo-20` · checked 2026-12-17 · https://alt.xyz/itm/83675de4-1ae7-4a2f-bd34-83aa4e627319/sold
@@ -69488,13 +69496,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-11-03 at $65
 
 ## 2010 Pokémon Legend Perfect Set Promo Japanese Holo Entei #59
-`entei-japanese-legend-perfect-set-promo-holo-59` · checked 2026-12-17 · https://alt.xyz/itm/09f1b425-7f88-48fe-a71e-66822f9affe9/sold
+`entei-japanese-legend-perfect-set-promo-holo-59` · checked 2026-12-18 · https://alt.xyz/itm/09f1b425-7f88-48fe-a71e-66822f9affe9/sold, https://alt.xyz/itm/74d0b3e1-2a83-4559-a019-70e20aaf7204/sold
 
-- **PSA 10**: 11 sales, newest 2026-12-10 at $1,921
-- **PSA 9**: 5 sales, newest 2026-11-05 at $358
-- **PSA 8**: 1 sale, newest 2026-09-28 at $160
-- **CGC 8.5**: 1 sale, newest 2026-11-25 at $73
-- **CGC 8**: 1 sale, newest 2026-12-01 at $85
+- **PSA 10**: 14 sales, newest 2026-12-10 at $1,921
+- **PSA 9**: 15 sales, newest 2026-11-05 at $358
+- **PSA 8**: 16 sales, newest 2026-09-28 at $160
+- **PSA 7**: 9 sales, newest 2026-07-24 at $50
+- **PSA 6**: 5 sales, newest 2026-07-28 at $36
+- **PSA 5**: 4 sales, newest 2026-08-23 at $16
+- **PSA 4**: 3 sales, newest 2025-04-06 at $12
+- **CGC 10**: 2 sales, newest 2026-06-14 at $295
+- **CGC 9.5**: 3 sales, newest 2026-06-14 at $200
+- **CGC 9**: 3 sales, newest 2026-04-07 at $82
+- **CGC 8.5**: 4 sales, newest 2026-11-25 at $73
+- **CGC 8**: 2 sales, newest 2026-12-01 at $85
+- **CGC 6**: 1 sale, newest 2026-09-28 at $30
+- **CGC 7.5**: 3 sales, newest 2026-05-10 at $31
+- **CGC Authentic**: 1 sale, newest 2026-06-28 at $20
+- **SGC 9.5**: 1 sale, newest 2022-03-13 at $72
 
 ## 2010 Pokémon Legend Perfect Set Promo Japanese Holo Raikou #61
 `raikou-japanese-legend-perfect-set-promo-holo-61` · checked 2026-12-17 · https://alt.xyz/itm/064da517-59ff-4d9c-adbd-4ebdc7e7e4a8/sold
