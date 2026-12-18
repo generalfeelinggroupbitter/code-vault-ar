@@ -9152,3 +9152,5 @@ water-energy-117 | ONEREAD-DONE | 2026-12-18 | replaced 4 sales (last 12 months 
 kingdra-japanese-reviving-legends-1st-edition-holo-15 | ONEREAD-DONE | 2026-12-18 | replaced 33 sales (last 12 months + Alt's span per grade) with 57 from Alt; pop 23 grades
 scizor-japanese-reviving-legends-1st-edition-holo-48 | ONEREAD-DONE | 2026-12-18 | replaced 34 sales (last 12 months + Alt's span per grade) with 85 from Alt; pop 29 grades
 machamp-reverse-japanese-clash-at-summit-1st-edition-reverse-holo-45 | ONEREAD-DONE | 2026-12-18 | replaced 3 sales (last 12 months + Alt's span per grade) with 15 from Alt; pop 6 grades
+leafeon-undaunted-prerelease-17 | ONEREAD-DONE | 2026-12-18 | replaced 8 sales (last 12 months + Alt's span per grade) with 61 from Alt; pop 8 grades
+entei-suicune-legend-unleashed-95 | ONEREAD-DONE | 2026-12-18 | replaced 23 sales (last 12 months + Alt's span per grade) with 114 from Alt; pop 35 grades

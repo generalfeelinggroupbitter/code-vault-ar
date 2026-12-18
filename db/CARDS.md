@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 358752 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 358896 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -67077,12 +67077,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-10-11 at $55
 
 ## 2010 Pokémon Heartgold & Soulsilver Undaunted Prerelease Leafeon #17
-`leafeon-undaunted-prerelease-17` · checked 2026-12-17 · https://alt.xyz/itm/642581f4-f827-4f88-82a5-3127e67c1c58/sold
+`leafeon-undaunted-prerelease-17` · checked 2026-12-18 · https://alt.xyz/itm/642581f4-f827-4f88-82a5-3127e67c1c58/sold, https://alt.xyz/itm/a51d2e39-036a-4f38-9a61-a4f867d126fa/sold
 
-- **PSA 9**: 2 sales, newest 2026-11-15 at $529
-- **PSA 8**: 2 sales, newest 2026-11-18 at $222
-- **PSA 7**: 1 sale, newest 2026-11-02 at $247
-- **PSA 6**: 3 sales, newest 2026-11-02 at $183
+- **PSA 10**: 7 sales, newest 2026-03-29 at $46
+- **PSA 9**: 16 sales, newest 2026-11-15 at $529
+- **PSA 8**: 16 sales, newest 2026-11-18 at $222
+- **PSA 7**: 14 sales, newest 2026-11-02 at $247
+- **PSA 6**: 7 sales, newest 2026-11-02 at $183
+- **PSA 5**: 1 sale, newest 2026-02-18 at $53
 
 ## 2010 Pokémon Heartgold & Soulsilver Undaunted Prerelease-Staff Leafeon #17
 `leafeon-undaunted-staff-prerelease-17` · checked 2026-12-18 · https://alt.xyz/itm/0fa8190a-e086-4574-985a-3b39f8f09b5d/sold, https://alt.xyz/itm/ba1e51b1-2b8c-4bf6-bd05-4b9e5b2d0bf0/sold
@@ -71085,17 +71087,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-11-15 at $89
 
 ## 2010 Unleashed English Bottom Half Entei/Suicune Legend #95
-`entei-suicune-legend-unleashed-95` · checked 2026-12-17 · https://alt.xyz/itm/db0cc073-6507-41c7-b645-c13a3794ccc3/sold
+`entei-suicune-legend-unleashed-95` · checked 2026-12-18 · https://alt.xyz/itm/db0cc073-6507-41c7-b645-c13a3794ccc3/sold, https://alt.xyz/itm/6848b0d0-4a85-432a-a6ff-c4a006c94615/sold
 
-- **PSA 9**: 4 sales, newest 2026-11-13 at $1,300
-- **PSA 8**: 7 sales, newest 2026-11-15 at $228
-- **PSA 7**: 2 sales, newest 2026-12-02 at $134
-- **PSA 6**: 3 sales, newest 2026-12-12 at $103
-- **CGC 8.5**: 3 sales, newest 2026-11-08 at $174
-- **CGC 8**: 1 sale, newest 2026-11-08 at $84
-- **CGC 7**: 1 sale, newest 2026-10-11 at $103
+- **PSA 10**: 4 sales, newest 2025-08-10 at $2,520
+- **PSA 9**: 16 sales, newest 2026-11-13 at $1,300
+- **PSA 8**: 16 sales, newest 2026-11-15 at $228
+- **PSA 7**: 16 sales, newest 2026-12-02 at $134
+- **PSA 6**: 15 sales, newest 2026-12-12 at $103
+- **PSA 5**: 13 sales, newest 2026-08-16 at $120
+- **PSA 4**: 4 sales, newest 2026-06-17 at $80
+- **PSA 3**: 1 sale, newest 2023-09-22 at $20
+- **CGC 9.5**: 1 sale, newest 2025-07-27 at $144
+- **CGC 9**: 3 sales, newest 2025-10-24 at $221
+- **CGC 8.5**: 11 sales, newest 2026-11-08 at $174
+- **CGC 8**: 5 sales, newest 2026-11-08 at $84
+- **CGC 7**: 2 sales, newest 2026-10-11 at $103
+- **BGS 9**: 1 sale, newest 2024-05-19 at $62
+- **BGS 6.5**: 1 sale, newest 2024-12-08 at $16
 - **BGS 7.5**: 1 sale, newest 2026-10-04 at $110
 - **CGC 6**: 1 sale, newest 2026-11-11 at $81
+- **CGC 7.5**: 1 sale, newest 2026-04-06 at $123
+- **CGC Authentic**: 1 sale, newest 2026-05-17 at $89
+- **PSA 8.5**: 1 sale, newest 2023-08-02 at $50
 
 ## 2010 Unleashed English Cracked Ice Holo Stage 1 Blisters Xatu #11
 `xatu-unleashed-cracked-ice-holo-11` · checked 2026-12-17 · https://alt.xyz/itm/e054e868-46fd-4faf-b74a-358fc48759e4/sold
