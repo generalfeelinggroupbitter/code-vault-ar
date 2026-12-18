@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 353600 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 353699 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -65912,10 +65912,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-11-06 at $190
 
 ## 2010 Pokémon Black and White Japanese Promos Corocoro Haxorus #121BWP
-`haxorus-japanese-promo-121` · checked 2026-12-17 · https://alt.xyz/itm/e362fc19-83d1-4dfb-aa2d-5e915188299b/sold
+`haxorus-japanese-promo-121` · checked 2026-12-18 · https://alt.xyz/itm/e362fc19-83d1-4dfb-aa2d-5e915188299b/sold, https://alt.xyz/itm/25683694-43b6-4219-a22c-ba1189c44362/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-01 at $21,600
+- **PSA 10**: 4 sales, newest 2026-10-01 at $21,600
 - **PSA 9**: 1 sale, newest 2026-10-09 at $225
+- **PSA 8**: 1 sale, newest 2024-12-01 at $28
+- **PSA 7**: 1 sale, newest 2024-05-19 at $13
+- **PSA 4**: 1 sale, newest 2026-09-25 at $30
+- **CGC 8.5**: 1 sale, newest 2026-07-11 at $25
 
 ## 2010 Pokémon Black and White Japanese Promos Eevee #213BWP
 `eevee-japanese-promo-213` · checked 2026-12-17 · https://alt.xyz/itm/da89ecdc-a487-4bf2-b2fd-dfdeed6c57a4/sold
@@ -68406,15 +68410,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-11-03 at $81
 
 ## 2010 Pokémon Heartgold and Soulsilver Unleashed Holo Raikou/Suicune Legend #93
-`raikou-suicune-legend-unleashed-holo-93` · checked 2026-12-17 · https://alt.xyz/itm/7c1d22dc-8344-46ac-b478-290bdfe285fc/sold
+`raikou-suicune-legend-unleashed-holo-93` · checked 2026-12-18 · https://alt.xyz/itm/7c1d22dc-8344-46ac-b478-290bdfe285fc/sold, https://alt.xyz/itm/a6ef18aa-9ccd-4ff2-8734-e59434ce74a4/sold
 
-- **PSA 10**: 1 sale, newest 2026-09-20 at $22,800
-- **PSA 9**: 4 sales, newest 2026-11-29 at $720
-- **PSA 8**: 5 sales, newest 2026-11-25 at $375
-- **PSA 7**: 7 sales, newest 2026-12-07 at $154
-- **PSA 6**: 3 sales, newest 2026-11-08 at $115
-- **PSA 1**: 1 sale, newest 2026-10-19 at $100
-- **CGC 8.5**: 1 sale, newest 2026-12-02 at $350
+- **PSA 10**: 9 sales, newest 2026-09-20 at $22,800
+- **PSA 9**: 16 sales, newest 2026-11-29 at $720
+- **PSA 8**: 16 sales, newest 2026-11-25 at $375
+- **PSA 7**: 16 sales, newest 2026-12-07 at $154
+- **PSA 6**: 16 sales, newest 2026-11-08 at $115
+- **PSA 5**: 4 sales, newest 2026-08-18 at $147
+- **PSA 3**: 2 sales, newest 2026-08-26 at $102
+- **PSA 1**: 4 sales, newest 2026-10-19 at $100
+- **CGC 9.5**: 1 sale, newest 2025-07-15 at $189
+- **CGC 9**: 6 sales, newest 2026-06-29 at $285
+- **CGC 8.5**: 10 sales, newest 2026-12-02 at $350
+- **CGC 8**: 7 sales, newest 2026-05-31 at $263
+- **BGS 9**: 3 sales, newest 2025-11-17 at $250
+- **BGS 8.5**: 1 sale, newest 2026-02-15 at $136
+- **CGC 6**: 1 sale, newest 2026-11-17 at $41
+- **CGC 7.5**: 1 sale, newest 2025-12-28 at $123
+- **SGC 6**: 1 sale, newest 2023-07-18 at $18
 
 ## 2010 Pokémon Heartgold and Soulsilver Unleashed Holo Tyranitar #88
 `tyranitar-unleashed-holo-88` · checked 2026-12-17 · https://alt.xyz/itm/cd3178dc-3def-48d9-ac08-eed5750ba7f1/sold

@@ -9019,3 +9019,5 @@ deoxys-rayquaza-legend-undaunted-holo-90 | ONEREAD-DONE | 2026-12-18 | replaced 
 espeon-undaunted-holo-2 | ONEREAD-DONE | 2026-12-18 | replaced 48 sales (last 12 months + Alt's span per grade) with 38 from Alt; pop 20 grades
 scizor-undaunted-holo-7 | ONEREAD-DONE | 2026-12-18 | replaced 29 sales (last 12 months + Alt's span per grade) with 105 from Alt; pop 28 grades
 scizor-undaunted-holo-84 | ONEREAD-DONE | 2026-12-18 | replaced 66 sales (last 12 months + Alt's span per grade) with 164 from Alt; pop 37 grades
+raikou-suicune-legend-unleashed-holo-93 | ONEREAD-DONE | 2026-12-18 | replaced 22 sales (last 12 months + Alt's span per grade) with 114 from Alt; pop 34 grades
+haxorus-japanese-promo-121 | ONEREAD-DONE | 2026-12-18 | replaced 2 sales (last 12 months + Alt's span per grade) with 9 from Alt; pop 13 grades
