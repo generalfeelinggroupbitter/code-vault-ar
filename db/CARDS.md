@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 356370 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 356536 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -70192,21 +70192,36 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-10-15 at $104
 
 ## 2010 Pokémon Reviving Legends Japanese 1st Edition Holo Umbreon #37
-`umbreon-japanese-reviving-legends-1st-edition-holo-37` · checked 2026-12-17 · https://alt.xyz/itm/54b21bf8-f54f-4911-9f04-850e6e6b7a6c/sold
+`umbreon-japanese-reviving-legends-1st-edition-holo-37` · checked 2026-12-18 · https://alt.xyz/itm/54b21bf8-f54f-4911-9f04-850e6e6b7a6c/sold, https://alt.xyz/itm/e7caf05e-db29-4ec5-b46d-29fbc099760f/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-16 at $1,300
-- **PSA 9**: 9 sales, newest 2026-11-22 at $365
-- **PSA 8**: 6 sales, newest 2026-12-13 at $196
-- **PSA 7**: 4 sales, newest 2026-12-08 at $139
-- **PSA 6**: 3 sales, newest 2026-11-26 at $153
-- **CGC 9**: 2 sales, newest 2026-11-06 at $320
-- **CGC 8.5**: 3 sales, newest 2026-12-02 at $155
-- **CGC 8**: 1 sale, newest 2026-12-06 at $174
-- **BGS 10**: 2 sales, newest 2026-12-11 at $1,011
-- **BGS 9.5**: 2 sales, newest 2026-10-18 at $1,170
+- **PSA 10**: 16 sales, newest 2026-12-16 at $1,476
+- **PSA 9**: 15 sales, newest 2026-11-22 at $365
+- **PSA 8**: 16 sales, newest 2026-12-13 at $196
+- **PSA 7**: 16 sales, newest 2026-12-08 at $139
+- **PSA 6**: 15 sales, newest 2026-11-26 at $153
+- **PSA 5**: 3 sales, newest 2026-08-25 at $113
+- **PSA 4**: 1 sale, newest 2024-10-27 at $10
+- **PSA 3**: 2 sales, newest 2026-06-01 at $133
+- **PSA 1**: 3 sales, newest 2026-07-10 at $128
+- **CGC 10**: 7 sales, newest 2026-03-10 at $550
+- **CGC 9**: 9 sales, newest 2026-11-06 at $320
+- **CGC 8.5**: 10 sales, newest 2026-12-02 at $155
+- **CGC 8**: 7 sales, newest 2026-12-06 at $174
+- **CGC 7**: 2 sales, newest 2026-10-20 at $230
+- **BGS 10**: 9 sales, newest 2026-12-11 at $1,011
+- **BGS 9.5**: 13 sales, newest 2026-10-18 at $1,170
+- **BGS 9**: 4 sales, newest 2026-12-17 at $500
+- **BGS 8.5**: 2 sales, newest 2026-08-25 at $194
+- **BGS Black Label 10**: 1 sale, newest 2025-07-19 at $4,100
 - **CGC 2**: 1 sale, newest 2026-10-29 at $58
-- **CGC 6**: 3 sales, newest 2026-12-09 at $100
-- **CGC 7.5**: 1 sale, newest 2026-09-21 at $106
+- **CGC 3.5**: 1 sale, newest 2025-06-22 at $20
+- **CGC 6**: 5 sales, newest 2026-12-09 at $100
+- **CGC 6.5**: 2 sales, newest 2026-04-23 at $60
+- **CGC 7.5**: 5 sales, newest 2026-09-21 at $106
+- **CGC Authentic**: 1 sale, newest 2025-01-17 at $848
+- **CGC Pristine 10**: 4 sales, newest 2026-12-11 at $1,475
+- **PSA 8.5**: 1 sale, newest 2026-06-17 at $350
+- **PSA Authentic**: 2 sales, newest 2025-12-27 at $711
 
 ## 2010 Pokémon Reviving Legends Japanese 1st Edition Jolteon #17
 `jolteon-japanese-reviving-legends-1st-edition-17` · checked 2026-12-17 · https://alt.xyz/itm/1da89018-eafe-4f47-8a6c-945c46df4920/sold
@@ -70597,11 +70612,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-12-05 at $80
 
 ## 2010 Star Pokémon Hs Black Promos Tropical Tidal Wave #HGSS18
-`tropical-tidal-wave-star-promo-hgss18` · checked 2026-12-17 · https://alt.xyz/itm/527c590f-5ee2-47c5-8929-ba5a6ed7c775/sold
+`tropical-tidal-wave-star-promo-hgss18` · checked 2026-12-18 · https://alt.xyz/itm/527c590f-5ee2-47c5-8929-ba5a6ed7c775/sold, https://alt.xyz/itm/88fa781e-3c0d-4915-b5cf-652b023a38ee/sold
 
-- **PSA 9**: 2 sales, newest 2026-10-31 at $3,250
-- **PSA 8**: 2 sales, newest 2026-11-08 at $1,675
-- **CGC 9.5**: 1 sale, newest 2026-10-12 at $3,750
+- **PSA 10**: 9 sales, newest 2023-06-25 at $1,320
+- **PSA 9**: 15 sales, newest 2026-10-31 at $3,250
+- **PSA 8**: 12 sales, newest 2026-11-08 at $1,675
+- **PSA 7**: 8 sales, newest 2026-02-08 at $810
+- **PSA 6**: 1 sale, newest 2026-07-09 at $630
+- **CGC 9.5**: 2 sales, newest 2026-10-12 at $3,750
+- **CGC 9**: 1 sale, newest 2026-08-13 at $600
+- **BGS 8.5**: 1 sale, newest 2024-02-04 at $600
+- **PSA 8.5**: 2 sales, newest 2023-11-26 at $850
 
 ## 2010 Star Pokémon Hs Black Promos Wobbuffet #HGSS4
 `wobbuffet-star-promo-hgss4` · checked 2026-12-17 · https://alt.xyz/itm/a785a1a6-3e7b-420a-89f4-252539f5e7cf/sold
