@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 356665 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 356748 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -66068,12 +66068,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-10-21 at $56
 
 ## 2010 Pokémon Card Game Legend Lost Link Enhanced Expansion Pack Japanese Absol #027
-`absol-japanese-card-game-legend-lost-link-enhanced-expansion-pack-27` · checked 2026-12-17 · https://alt.xyz/itm/68cfa987-74f3-45dd-b104-34bfbef7e94a/sold
+`absol-japanese-card-game-legend-lost-link-enhanced-expansion-pack-27` · checked 2026-12-18 · https://alt.xyz/itm/68cfa987-74f3-45dd-b104-34bfbef7e94a/sold, https://alt.xyz/itm/5d13df03-2e82-493e-814f-cc1f08d82f3c/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-13 at $3,000
-- **PSA 9**: 3 sales, newest 2026-11-14 at $355
-- **PSA 8**: 1 sale, newest 2026-10-16 at $290
+- **PSA 10**: 15 sales, newest 2026-12-13 at $3,000
+- **PSA 9**: 15 sales, newest 2026-11-14 at $355
+- **PSA 8**: 10 sales, newest 2026-10-16 at $290
+- **PSA 7**: 2 sales, newest 2025-09-22 at $45
+- **PSA 6**: 2 sales, newest 2026-08-19 at $103
 - **CGC 10**: 1 sale, newest 2026-09-21 at $1,500
+- **CGC 9**: 2 sales, newest 2025-07-13 at $51
+- **CGC 8**: 1 sale, newest 2025-07-06 at $23
+- **CGC 3**: 1 sale, newest 2026-12-06 at $32
+- **CGC 7.5**: 1 sale, newest 2023-08-27 at $20
 
 ## 2010 Pokémon Card Game Legend Lost Link Enhanced Expansion Pack Japanese Altaria #033
 `altaria-japanese-card-game-legend-lost-link-enhanced-expansion-pack-33` · checked 2026-12-17 · https://alt.xyz/itm/2b959e27-301f-4cf4-b20f-0800428041d8/sold
@@ -66241,10 +66247,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-08-02 at $144
 
 ## 2010 Pokémon Clash At the Summit Japanese 1st Edition Holo Deoxys/Rayquaza Legend #75
-`deoxys-rayquaza-legend-japanese-clash-at-summit-1st-edition-holo-75` · checked 2026-12-17 · https://alt.xyz/itm/16307518-6b91-406e-9879-46bfc6dec6ed/sold
+`deoxys-rayquaza-legend-japanese-clash-at-summit-1st-edition-holo-75` · checked 2026-12-18 · https://alt.xyz/itm/16307518-6b91-406e-9879-46bfc6dec6ed/sold, https://alt.xyz/itm/a7d39da6-d694-451b-974c-912a27a03176/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-16 at $1,426
-- **PSA 9**: 5 sales, newest 2026-11-15 at $380
+- **PSA 10**: 12 sales, newest 2026-12-16 at $1,426
+- **PSA 9**: 16 sales, newest 2026-11-15 at $380
+- **PSA 8**: 8 sales, newest 2026-08-22 at $208
+- **PSA 7**: 4 sales, newest 2026-06-22 at $365
+- **PSA 6**: 2 sales, newest 2026-02-07 at $51
+- **PSA 5**: 3 sales, newest 2026-05-26 at $105
+- **PSA 4**: 1 sale, newest 2026-08-08 at $111
+- **PSA 2**: 1 sale, newest 2025-12-19 at $46
+- **CGC 8.5**: 1 sale, newest 2025-12-28 at $84
+- **BGS 9.5**: 4 sales, newest 2024-09-18 at $87
 
 ## 2010 Pokémon Clash At the Summit Japanese 1st Edition Nidoking #41
 `nidoking-japanese-clash-at-summit-1st-edition-41` · checked 2026-12-17 · https://alt.xyz/itm/d20241d6-2b3c-497b-93ea-5854c31e70b5/sold
