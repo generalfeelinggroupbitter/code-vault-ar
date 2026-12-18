@@ -1448,3 +1448,11 @@ dragonite-legends-awakened-2 | PSA 9 | $126 | 2024-12-01 | Alt-reported PWCC/Fan
 dragonite-legends-awakened-2 | CGC 8 | $55 | 2024-11-06 | Alt-reported eBay (auction) | grade median $250 | OPEN
 dragonite-legends-awakened-2 | PSA 9 | $141 | 2024-07-06 | Alt-reported eBay (auction) | grade median $608 | OPEN
 dragonite-legends-awakened-2 | PSA 5 | $12 | 2023-12-21 | Alt-reported eBay (auction) | grade median $55 | OPEN
+pikachu-star-promo-holo-dp16 | PSA 3 | $53 | 2025-11-09 | Alt-reported eBay (auction) | grade median $250 | OPEN
+pikachu-star-promo-holo-dp16 | CGC 8.5 | $100 | 2025-05-01 | Alt-reported eBay (auction) | grade median $504 | OPEN
+pikachu-star-promo-holo-dp16 | CGC 7.5 | $75 | 2025-02-25 | Alt-reported eBay (best offer) | grade median $499 | OPEN
+pikachu-star-promo-holo-dp16 | PSA 3 | $26 | 2024-09-25 | Alt-reported eBay (best offer) | grade median $250 | OPEN
+pikachu-star-promo-holo-dp16 | PSA 5 | $11 | 2022-12-11 | Alt-reported eBay (auction) | grade median $82 | OPEN
+darkrai-promo-dp24 | PSA 7 | $11 | 2024-08-05 | Alt-reported eBay (auction) | grade median $46 | OPEN
+darkrai-promo-dp24 | PSA 7 | $10 | 2023-09-10 | Alt-reported eBay (auction) | grade median $46 | OPEN
+darkrai-promo-dp24 | PSA 8 | $22 | 2021-12-08 | Alt-reported eBay (auction) | grade median $102 | OPEN

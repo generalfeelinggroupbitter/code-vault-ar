@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 368077 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 368202 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -52434,13 +52434,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7**: 1 sale, newest 2026-12-11 at $345
 
 ## 2008 Pokémon Diamond and Pearl Black Star Promos Countdown Calendar Holo Pikachu #DP16
-`pikachu-star-promo-holo-dp16` · checked 2026-12-16 · -
+`pikachu-star-promo-holo-dp16` · checked 2026-12-19 · https://alt.xyz/itm/045c0e20-ddbc-405c-b150-c7424371d1c1/sold
 
-- **PSA 7**: 4 sales, newest 2026-12-14 at $4,750
-- **PSA 6**: 1 sale, newest 2026-09-25 at $615
-- **PSA 4**: 1 sale, newest 2026-09-22 at $499
-- **CGC 7**: 1 sale, newest 2026-09-30 at $600
-- **CGC 7.5**: 1 sale, newest 2026-12-14 at $900
+- **PSA 9**: 1 sale, newest 2023-02-04 at $666
+- **PSA 8**: 12 sales, newest 2026-12-10 at $6,300
+- **PSA 7**: 15 sales, newest 2026-12-04 at $1,200
+- **PSA 6**: 7 sales, newest 2026-11-21 at $800
+- **PSA 5**: 4 sales, newest 2026-11-01 at $510
+- **PSA 4**: 7 sales, newest 2026-06-21 at $206
+- **PSA 3**: 5 sales, newest 2026-11-25 at $285
+- **PSA 2**: 1 sale, newest 2026-11-15 at $48
+- **PSA 1**: 3 sales, newest 2026-08-26 at $241
+- **CGC 8.5**: 3 sales, newest 2026-10-24 at $2,025
+- **CGC 8**: 2 sales, newest 2026-10-31 at $1,700
+- **CGC 7**: 1 sale, newest 2026-09-13 at $450
+- **BGS 8.5**: 1 sale, newest 2026-03-10 at $750
+- **CGC 5**: 1 sale, newest 2025-10-10 at $62
+- **CGC 5.5**: 3 sales, newest 2026-11-26 at $450
+- **CGC 6**: 3 sales, newest 2026-09-04 at $116
+- **CGC 7.5**: 5 sales, newest 2026-10-31 at $850
+- **CGC Authentic**: 1 sale, newest 2026-12-13 at $126
 
 ## 2008 Pokémon Diamond and Pearl Black Star Promos Top 32 World 08 Tropical Wind #DP25
 `tropical-wind-star-promo-dp25` · checked 2026-12-16 · -
@@ -55008,17 +55021,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-11-15 at $11
 
 ## 2008 Pokémon Diamond and Pearl Promo Premium Box Darkrai #DP24
-`darkrai-promo-dp24` · checked 2026-12-16 · -
+`darkrai-promo-dp24` · checked 2026-12-19 · https://alt.xyz/itm/39b8a442-e891-4385-a819-b0cd1180d5a0/sold
 
-- **PSA 9**: 2 sales, newest 2026-10-18 at $3,250
-- **PSA 8**: 3 sales, newest 2026-10-30 at $710
-- **PSA 7**: 1 sale, newest 2026-12-08 at $148
-- **PSA 6**: 1 sale, newest 2026-12-13 at $93
+- **PSA 9**: 7 sales, newest 2026-10-18 at $3,250
+- **PSA 8**: 12 sales, newest 2026-10-17 at $700
+- **PSA 7**: 10 sales, newest 2026-12-08 at $148
+- **PSA 6**: 6 sales, newest 2026-12-13 at $93
+- **PSA 5**: 7 sales, newest 2026-08-28 at $19
+- **PSA 4**: 1 sale, newest 2022-12-09 at $12
+- **PSA 3**: 3 sales, newest 2026-05-02 at $18
 - **PSA 2**: 1 sale, newest 2026-10-17 at $50
-- **PSA 1**: 1 sale, newest 2026-10-06 at $66
-- **CGC 9**: 1 sale, newest 2026-11-19 at $306
-- **CGC 6.5**: 1 sale, newest 2026-10-04 at $50
-- **CGC 7.5**: 1 sale, newest 2026-11-13 at $60
+- **PSA 1**: 2 sales, newest 2026-10-06 at $66
+- **CGC 9**: 4 sales, newest 2026-11-19 at $306
+- **CGC 8.5**: 1 sale, newest 2026-03-25 at $65
+- **CGC 8**: 2 sales, newest 2026-04-19 at $80
+- **CGC 4**: 1 sale, newest 2026-08-02 at $6
+- **CGC 6**: 1 sale, newest 2025-10-16 at $5
+- **CGC 6.5**: 2 sales, newest 2026-10-04 at $50
+- **CGC 7.5**: 4 sales, newest 2026-11-13 at $60
+- **CGC Authentic**: 6 sales, newest 2026-11-15 at $25
 
 ## 2008 Pokémon Diamond and Pearl Promos Japanese Autumn Battle Road Gabite #103DPP
 `gabite-japanese-promo-103` · checked 2026-12-17 · https://alt.xyz/itm/aa3a4df3-9f89-4e84-8856-6a779d23f638/sold
