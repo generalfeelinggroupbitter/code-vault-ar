@@ -9765,3 +9765,5 @@ turtwig-japanese-promo-72 | ONEREAD-DONE | 2026-12-19 | replaced 3 sales (last 1
 infernape-4-lv-x-japanese-half-deck-4 | ONEREAD-DONE | 2026-12-19 | replaced 6 sales (last 12 months + Alt's span per grade) with 40 from Alt; pop 7 grades
 porygon-z-lv-x-japanese-temple-of-anger-1st-edition | ONEREAD-DONE | 2026-12-19 | replaced 20 sales (last 12 months + Alt's span per grade) with 70 from Alt; pop 24 grades
 pikachu-japanese-11th-movie-commemoration-promo-holo-3 | ONEREAD-DONE | 2026-12-19 | replaced 60 sales (last 12 months + Alt's span per grade) with 156 from Alt; pop 35 grades
+arcanine-japanese-bonds-to-end-of-time-10 | ONEREAD-DONE | 2026-12-19 | replaced 2 sales (last 12 months + Alt's span per grade) with 55 from Alt; pop 20 grades
+eevee-majestic-dawn-reverse-holo-63 | ONEREAD-DONE | 2026-12-19 | replaced 6 sales (last 12 months + Alt's span per grade) with 27 from Alt; pop 15 grades

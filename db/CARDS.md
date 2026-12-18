@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 367638 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 367712 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -54547,11 +54547,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 5.5**: 1 sale, newest 2026-11-01 at $40
 
 ## 2008 Pokémon Diamond and Pearl Majestic Dawn Reverse Holo Eevee #63
-`eevee-majestic-dawn-reverse-holo-63` · checked 2026-12-16 · -
+`eevee-majestic-dawn-reverse-holo-63` · checked 2026-12-19 · https://alt.xyz/itm/c04d70b9-713b-4bfc-a916-f102d144a864/sold
 
-- **PSA 8**: 1 sale, newest 2026-09-24 at $180
-- **PSA 7**: 4 sales, newest 2026-11-13 at $170
-- **CGC 10**: 1 sale, newest 2026-10-04 at $1,050
+- **PSA 9**: 1 sale, newest 2024-12-19 at $125
+- **PSA 8**: 6 sales, newest 2026-09-24 at $180
+- **PSA 7**: 7 sales, newest 2026-12-17 at $111
+- **PSA 6**: 1 sale, newest 2024-07-01 at $15
+- **PSA 5**: 1 sale, newest 2023-02-21 at $30
+- **PSA 4**: 1 sale, newest 2023-07-16 at $12
+- **CGC 10**: 4 sales, newest 2026-10-04 at $1,050
+- **CGC 9.5**: 1 sale, newest 2026-04-06 at $119
+- **CGC 9**: 3 sales, newest 2026-04-14 at $100
+- **CGC 8.5**: 1 sale, newest 2026-08-23 at $143
+- **PSA Authentic**: 1 sale, newest 2024-12-09 at $140
 
 ## 2008 Pokémon Diamond and Pearl Majestic Dawn Reverse Holo Empoleon #17
 `empoleon-majestic-dawn-reverse-holo-17` · checked 2026-12-16 · https://alt.xyz/itm/d44bfba0-e6c1-46b7-818a-9600a7413373/sold
@@ -56911,10 +56919,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2024-08-28 at $155
 
 ## 2008 Pokémon Japanese Bonds To the End of Time Arcanine #10
-`arcanine-japanese-bonds-to-end-of-time-10` · checked 2026-12-16 · -
+`arcanine-japanese-bonds-to-end-of-time-10` · checked 2026-12-19 · https://alt.xyz/itm/90913a4f-2abf-4fed-8f54-73de7e48defc/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-13 at $1,175
-- **CGC 9**: 1 sale, newest 2026-10-04 at $162
+- **PSA 10**: 7 sales, newest 2026-10-13 at $1,175
+- **PSA 9**: 7 sales, newest 2026-07-25 at $93
+- **PSA 8**: 3 sales, newest 2026-10-05 at $48
+- **PSA 6**: 2 sales, newest 2026-08-09 at $35
+- **CGC 10**: 9 sales, newest 2026-05-02 at $73
+- **CGC 9.5**: 1 sale, newest 2026-01-25 at $34
+- **CGC 9**: 3 sales, newest 2026-10-04 at $162
+- **CGC 8.5**: 7 sales, newest 2026-11-25 at $36
+- **CGC 8**: 3 sales, newest 2026-02-21 at $31
+- **CGC 5.5**: 2 sales, newest 2026-08-26 at $19
+- **CGC 6**: 2 sales, newest 2026-11-05 at $25
+- **CGC 7.5**: 2 sales, newest 2026-08-12 at $22
+- **CGC Pristine 10**: 7 sales, newest 2026-10-04 at $408
 
 ## 2008 Pokémon Japanese Bonds To the End of Time Koffing #44
 `koffing-japanese-bonds-to-end-of-time-44` · checked 2026-12-17 · https://alt.xyz/itm/32eb757d-b2ac-43fa-a103-1ce3aecf4ea9/sold
