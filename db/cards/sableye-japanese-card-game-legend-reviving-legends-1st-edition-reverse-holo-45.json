@@ -24,14 +24,57 @@
    "g": "CGC 9.5",
    "usd": 70,
    "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-06-05",
+   "g": "PSA 10",
+   "usd": 400,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2025-04-28",
+   "g": "PSA 10",
+   "usd": 138,
+   "v": "Alt-reported eBay (best offer)"
   }
  ],
  "searched": [
   "Alt"
  ],
  "sources": [
-  "https://alt.xyz/itm/0bad50f2-4f1f-4e5a-8b89-3f9f941016f5/sold"
+  "https://alt.xyz/itm/0bad50f2-4f1f-4e5a-8b89-3f9f941016f5/sold",
+  "https://alt.xyz/itm/bd8a227f-7c54-4424-973e-1745fface215/sold"
  ],
  "note": "Era sweep 2010 (HGSS era): new card from Alt sold listings (90 days, $50+). The Miner gives it its full read.",
- "asOf": "2026-12-17"
+ "asOf": "2026-12-18",
+ "pop": [
+  [
+   "PSA 10",
+   22
+  ],
+  [
+   "PSA 9",
+   5
+  ],
+  [
+   "PSA 8",
+   6
+  ],
+  [
+   "PSA 7",
+   1
+  ],
+  [
+   "CGC 10",
+   1
+  ],
+  [
+   "CGC 9.5",
+   1
+  ],
+  [
+   "CGC Pristine 10",
+   1
+  ]
+ ]
 }

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 362550 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 362552 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -66272,9 +66272,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-10-20 at $115
 
 ## 2010 Pokémon Card Game Legend Reviving Legends Reverse Foil 1st Edition Japanese Sableye #045
-`sableye-japanese-card-game-legend-reviving-legends-1st-edition-reverse-holo-45` · checked 2026-12-17 · https://alt.xyz/itm/0bad50f2-4f1f-4e5a-8b89-3f9f941016f5/sold
+`sableye-japanese-card-game-legend-reviving-legends-1st-edition-reverse-holo-45` · checked 2026-12-18 · https://alt.xyz/itm/0bad50f2-4f1f-4e5a-8b89-3f9f941016f5/sold, https://alt.xyz/itm/bd8a227f-7c54-4424-973e-1745fface215/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-28 at $500
+- **PSA 10**: 3 sales, newest 2026-11-28 at $500
 - **CGC 9.5**: 1 sale, newest 2026-11-01 at $70
 
 ## 2010 Pokémon Card Game Legend Reviving Legends Reverse Foil 1st Edition Japanese Togepi #059
