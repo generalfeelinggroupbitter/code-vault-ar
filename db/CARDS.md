@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 356856 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 356953 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -68087,12 +68087,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2023-06-04 at $12
 
 ## 2010 Pokémon Heartgold and Soulsilver Undaunted Alph Lithograph #SP
-`alph-lithograph-undaunted-sp` · checked 2026-12-17 · https://alt.xyz/itm/c6d152be-6fa4-4853-a7e1-ac568d3a3d79/sold
+`alph-lithograph-undaunted-sp` · checked 2026-12-18 · https://alt.xyz/itm/c6d152be-6fa4-4853-a7e1-ac568d3a3d79/sold, https://alt.xyz/itm/46c71ffd-1b7d-4bfb-8ef8-4ca71659c2c3/sold
 
-- **PSA 10**: 1 sale, newest 2026-09-22 at $3,150
-- **PSA 9**: 2 sales, newest 2026-11-01 at $375
-- **PSA 8**: 1 sale, newest 2026-11-08 at $86
-- **PSA 6**: 2 sales, newest 2026-11-06 at $150
+- **PSA 10**: 16 sales, newest 2026-09-22 at $3,150
+- **PSA 9**: 16 sales, newest 2026-11-01 at $375
+- **PSA 8**: 15 sales, newest 2026-11-08 at $86
+- **PSA 7**: 14 sales, newest 2026-08-04 at $300
+- **PSA 6**: 4 sales, newest 2026-11-06 at $150
+- **PSA 5**: 1 sale, newest 2025-01-28 at $25
 
 ## 2010 Pokémon Heartgold and Soulsilver Undaunted Burned Tower #71
 `burned-tower-undaunted-71` · checked 2026-12-17 · https://alt.xyz/itm/3524c651-466a-46ac-8720-db095abc715e/sold
@@ -69065,13 +69067,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-11-25 at $95
 
 ## 2010 Pokémon Hs Triumphant Reverse Holo Dragonite #18
-`dragonite-hs-triumphant-reverse-holo-18` · checked 2026-12-17 · https://alt.xyz/itm/6823f72e-a263-439e-ba7a-cb145c6f57e2/sold
+`dragonite-hs-triumphant-reverse-holo-18` · checked 2026-12-18 · https://alt.xyz/itm/6823f72e-a263-439e-ba7a-cb145c6f57e2/sold, https://alt.xyz/itm/77de326f-5d87-44e8-995a-eabb97382833/sold
 
-- **PSA 9**: 2 sales, newest 2026-10-10 at $3,200
-- **PSA 8**: 1 sale, newest 2026-10-18 at $500
-- **PSA 7**: 2 sales, newest 2026-12-11 at $203
-- **PSA 6**: 1 sale, newest 2026-10-25 at $74
-- **PSA 5**: 1 sale, newest 2026-11-18 at $66
+- **PSA 9**: 13 sales, newest 2026-10-10 at $3,200
+- **PSA 8**: 12 sales, newest 2026-10-18 at $500
+- **PSA 7**: 5 sales, newest 2026-12-11 at $203
+- **PSA 6**: 2 sales, newest 2026-10-25 at $74
+- **PSA 5**: 3 sales, newest 2026-11-18 at $66
+- **CGC 10**: 1 sale, newest 2025-02-17 at $120
+- **CGC 9**: 1 sale, newest 2025-08-10 at $60
+- **CGC 8.5**: 1 sale, newest 2026-09-13 at $126
+- **CGC 8**: 1 sale, newest 2024-12-31 at $40
+- **CGC 6.5**: 2 sales, newest 2026-01-09 at $75
+- **CGC Authentic**: 3 sales, newest 2026-06-03 at $20
 
 ## 2010 Pokémon Hs Triumphant Reverse Holo Dratini #62
 `dratini-hs-triumphant-reverse-holo-62` · checked 2026-12-17 · https://alt.xyz/itm/aef35360-9b81-4910-90d3-8e6cba835ace/sold
