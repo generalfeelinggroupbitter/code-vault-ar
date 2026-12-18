@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 360062 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 360189 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -68696,11 +68696,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2025-08-10 at $6
 
 ## 2010 Pokémon Heartgold and Soulsilver Undaunted Reverse Holo Leafeon #17
-`leafeon-undaunted-reverse-holo-17` · checked 2026-12-17 · https://alt.xyz/itm/7a26650e-5372-4d29-a50c-13982abc75fd/sold
+`leafeon-undaunted-reverse-holo-17` · checked 2026-12-18 · https://alt.xyz/itm/7a26650e-5372-4d29-a50c-13982abc75fd/sold, https://alt.xyz/itm/a90655fc-2010-4a54-9159-2534eec2995f/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-15 at $1,045
+- **PSA 9**: 6 sales, newest 2026-10-15 at $1,045
+- **PSA 8**: 11 sales, newest 2026-06-17 at $125
+- **PSA 7**: 2 sales, newest 2026-06-14 at $22
 - **PSA 1**: 1 sale, newest 2026-09-21 at $60
-- **CGC 9**: 1 sale, newest 2026-11-29 at $84
+- **CGC 9**: 2 sales, newest 2026-11-29 at $84
+- **CGC 8.5**: 3 sales, newest 2026-08-24 at $70
+- **CGC 8**: 1 sale, newest 2025-09-04 at $14
+- **CGC 7**: 1 sale, newest 2026-01-31 at $13
+- **BGS 8.5**: 1 sale, newest 2025-08-17 at $27
+- **CGC Authentic**: 1 sale, newest 2025-09-21 at $17
 
 ## 2010 Pokémon Heartgold and Soulsilver Undaunted Reverse Holo Pikachu #61
 `pikachu-undaunted-reverse-holo-61` · checked 2026-12-18 · https://alt.xyz/itm/899cca8f-298e-43eb-9bd5-6698e9d03af6/sold, https://alt.xyz/itm/3ede4123-8a2d-406e-98dc-6a995c95de55/sold
@@ -68795,16 +68802,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-11-22 at $59
 
 ## 2010 Pokémon Heartgold and Soulsilver Unleashed Blastoise #13
-`blastoise-unleashed-13` · checked 2026-12-17 · https://alt.xyz/itm/cc36d6f0-f505-4fc4-b710-b6ada131a6ad/sold
+`blastoise-unleashed-13` · checked 2026-12-18 · https://alt.xyz/itm/cc36d6f0-f505-4fc4-b710-b6ada131a6ad/sold, https://alt.xyz/itm/1a97f5aa-d242-4f12-a41b-bee53482c4c1/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-18 at $1,040
-- **PSA 9**: 3 sales, newest 2026-11-15 at $685
-- **PSA 8**: 4 sales, newest 2026-11-01 at $198
-- **PSA 7**: 5 sales, newest 2026-12-12 at $178
-- **PSA 6**: 1 sale, newest 2026-12-14 at $215
-- **PSA 5**: 1 sale, newest 2026-12-12 at $63
-- **PSA 1**: 2 sales, newest 2026-11-11 at $70
-- **CGC 8**: 1 sale, newest 2026-10-18 at $210
+- **PSA 10**: 16 sales, newest 2026-12-17 at $690
+- **PSA 9**: 15 sales, newest 2026-11-15 at $685
+- **PSA 8**: 16 sales, newest 2026-11-01 at $198
+- **PSA 7**: 16 sales, newest 2026-12-12 at $178
+- **PSA 6**: 9 sales, newest 2026-12-14 at $215
+- **PSA 5**: 4 sales, newest 2026-12-12 at $63
+- **PSA 3**: 1 sale, newest 2025-03-19 at $30
+- **PSA 1**: 3 sales, newest 2026-11-11 at $70
+- **CGC 10**: 1 sale, newest 2026-09-04 at $400
+- **CGC 9.5**: 1 sale, newest 2026-02-26 at $178
+- **CGC 9**: 11 sales, newest 2026-09-27 at $46
+- **CGC 8.5**: 5 sales, newest 2026-04-08 at $110
+- **CGC 8**: 4 sales, newest 2026-10-18 at $210
+- **CGC 7**: 1 sale, newest 2025-11-23 at $36
+- **BGS 9**: 4 sales, newest 2025-02-26 at $76
+- **BGS 8**: 2 sales, newest 2023-06-03 at $50
+- **BGS 7.5**: 3 sales, newest 2026-09-01 at $45
+- **CGC 2**: 1 sale, newest 2024-03-22 at $7
+- **CGC 6.5**: 2 sales, newest 2026-04-05 at $49
+- **CGC 7.5**: 2 sales, newest 2026-05-21 at $15
+- **CGC Authentic**: 2 sales, newest 2026-05-31 at $108
 
 ## 2010 Pokémon Heartgold and Soulsilver Unleashed Cosmos Tyranitar #26
 `tyranitar-unleashed-cosmos-26` · checked 2026-12-17 · https://alt.xyz/itm/6195d9b8-c159-4add-9baa-b544022dabc2/sold

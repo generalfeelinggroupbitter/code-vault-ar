@@ -9182,3 +9182,5 @@ celebi-hs-triumphant-reverse-holo-3 | ONEREAD-DONE | 2026-12-18 | replaced 9 sal
 flareon-japanese-promo-183 | ONEREAD-DONE | 2026-12-18 | replaced 9 sales (last 12 months + Alt's span per grade) with 50 from Alt; pop 20 grades
 feraligatr-promo-cracked-ice-holo-20 | ONEREAD-DONE | 2026-12-18 | replaced 10 sales (last 12 months + Alt's span per grade) with 80 from Alt; pop 24 grades
 wailord-hs-triumphant-reverse-holo-31 | ONEREAD-DONE | 2026-12-18 | replaced 3 sales (last 12 months + Alt's span per grade) with 14 from Alt; pop 10 grades
+leafeon-undaunted-reverse-holo-17 | ONEREAD-DONE | 2026-12-18 | replaced 3 sales (last 12 months + Alt's span per grade) with 29 from Alt; pop 17 grades
+blastoise-unleashed-13 | ONEREAD-DONE | 2026-12-18 | replaced 18 sales (last 12 months + Alt's span per grade) with 119 from Alt; pop 27 grades

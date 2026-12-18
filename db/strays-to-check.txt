@@ -1340,3 +1340,11 @@ feraligatr-promo-cracked-ice-holo-20 | PSA 8 | $5 | 2023-04-22 | Alt-reported eB
 feraligatr-promo-cracked-ice-holo-20 | PSA 7 | $7 | 2023-03-05 | Alt-reported eBay (auction) | grade median $30 | OPEN
 wailord-hs-triumphant-reverse-holo-31 | PSA 9 | $16 | 2023-05-14 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $80 | OPEN
 wailord-hs-triumphant-reverse-holo-31 | PSA 9 | $18 | 2023-03-23 | Alt-reported eBay (auction) | grade median $80 | OPEN
+blastoise-unleashed-13 | PSA 8 | $30 | 2026-05-03 | Alt-reported eBay (best offer) | grade median $192 | OPEN
+blastoise-unleashed-13 | PSA 8 | $33 | 2025-12-27 | Alt-reported eBay (auction) | grade median $192 | OPEN
+blastoise-unleashed-13 | PSA 8 | $46 | 2025-12-13 | Alt-reported eBay (auction) | grade median $192 | OPEN
+blastoise-unleashed-13 | PSA 8 | $42 | 2025-11-26 | Alt-reported eBay (auction) | grade median $192 | OPEN
+blastoise-unleashed-13 | PSA 9 | $50 | 2025-11-04 | Alt-reported eBay (auction) | grade median $214 | OPEN
+blastoise-unleashed-13 | PSA 9 | $43 | 2025-04-29 | Alt-reported eBay (auction) | grade median $214 | OPEN
+blastoise-unleashed-13 | PSA 9 | $34 | 2025-04-29 | Alt-reported eBay (auction) | grade median $214 | OPEN
+blastoise-unleashed-13 | PSA 10 | $103 | 2023-01-08 | Alt-reported eBay (auction) | grade median $528 | OPEN
