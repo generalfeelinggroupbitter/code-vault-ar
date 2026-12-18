@@ -9047,3 +9047,5 @@ nidoking-triumphant-holo-6 | ONEREAD-DONE | 2026-12-18 | replaced 14 sales (last
 entei-japanese-legend-perfect-set-promo-holo-59 | ONEREAD-DONE | 2026-12-18 | replaced 19 sales (last 12 months + Alt's span per grade) with 86 from Alt; pop 29 grades
 mew-japanese-legend-strength-pack-lost-link-holo-18 | ONEREAD-DONE | 2026-12-18 | replaced 20 sales (last 12 months + Alt's span per grade) with 93 from Alt; pop 26 grades
 tropical-tidal-wave-japanese-world-championships-promo-lp | ONEREAD-DONE | 2026-12-18 | replaced 3 sales (last 12 months + Alt's span per grade) with 30 from Alt; pop 8 grades
+scizor-japanese-reviving-legends-48 | ONEREAD-DONE | 2026-12-18 | replaced 5 sales (last 12 months + Alt's span per grade) with 25 from Alt; pop 12 grades
+entei-star-promo-holo-hgss20 | ONEREAD-DONE | 2026-12-18 | replaced 39 sales (last 12 months + Alt's span per grade) with 169 from Alt; pop 30 grades

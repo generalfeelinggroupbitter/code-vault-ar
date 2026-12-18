@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 355092 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 355242 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -66014,19 +66014,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9.5**: 1 sale, newest 2026-10-15 at $79
 
 ## 2010 Pokémon Black Star Promos Heartgold and Soulsilver Holo Fall Collector's Tins Entei #HGSS20
-`entei-star-promo-holo-hgss20` · checked 2026-12-17 · https://alt.xyz/itm/f70b301f-8bbe-473b-98b1-24274be51eac/sold
+`entei-star-promo-holo-hgss20` · checked 2026-12-18 · https://alt.xyz/itm/f70b301f-8bbe-473b-98b1-24274be51eac/sold, https://alt.xyz/itm/c212ee42-3c13-4b3c-a031-b4bf9f4352ba/sold
 
-- **PSA 9**: 7 sales, newest 2026-11-19 at $3,240
-- **PSA 8**: 10 sales, newest 2026-12-16 at $288
-- **PSA 7**: 2 sales, newest 2026-10-16 at $499
-- **PSA 6**: 7 sales, newest 2026-10-30 at $350
-- **PSA 5**: 1 sale, newest 2026-10-05 at $100
-- **PSA 3**: 1 sale, newest 2026-10-25 at $63
-- **PSA 1**: 4 sales, newest 2026-10-29 at $100
-- **CGC 8.5**: 1 sale, newest 2026-09-22 at $189
-- **CGC 8**: 3 sales, newest 2026-12-08 at $136
-- **CGC 7**: 1 sale, newest 2026-10-19 at $120
-- **BGS 8.5**: 2 sales, newest 2026-11-13 at $500
+- **PSA 9**: 16 sales, newest 2026-11-19 at $3,240
+- **PSA 8**: 14 sales, newest 2026-12-01 at $630
+- **PSA 7**: 15 sales, newest 2026-10-16 at $499
+- **PSA 6**: 10 sales, newest 2026-10-30 at $350
+- **PSA 5**: 15 sales, newest 2026-10-05 at $100
+- **PSA 4**: 6 sales, newest 2026-08-04 at $36
+- **PSA 3**: 2 sales, newest 2026-10-25 at $63
+- **PSA 1**: 8 sales, newest 2026-10-29 at $100
+- **CGC 9**: 3 sales, newest 2026-09-14 at $495
+- **CGC 8.5**: 13 sales, newest 2026-09-22 at $189
+- **CGC 8**: 16 sales, newest 2026-12-08 at $136
+- **CGC 7**: 7 sales, newest 2026-10-19 at $120
+- **BGS 8.5**: 6 sales, newest 2026-11-13 at $500
+- **BGS 8**: 1 sale, newest 2025-11-09 at $55
+- **BGS 6.5**: 1 sale, newest 2026-04-27 at $24
+- **BGS 7.5**: 4 sales, newest 2026-07-27 at $140
+- **CGC 5**: 1 sale, newest 2026-10-02 at $18
+- **CGC 5.5**: 4 sales, newest 2026-10-25 at $29
+- **CGC 6**: 9 sales, newest 2026-07-11 at $60
+- **CGC 6.5**: 6 sales, newest 2026-12-06 at $37
+- **CGC 7.5**: 5 sales, newest 2026-03-12 at $63
+- **CGC Authentic**: 5 sales, newest 2026-11-14 at $150
+- **SGC 4**: 1 sale, newest 2024-05-20 at $18
+- **SGC 6.5**: 1 sale, newest 2022-03-06 at $19
 
 ## 2010 Pokémon Bw Beginning Set Oshawott Half Deck Japanese Oshawott #011
 `oshawott-japanese-beginning-set-half-deck-11` · checked 2026-12-17 · https://alt.xyz/itm/9df344f7-fa20-4f6a-930a-b817deaa8833/sold
@@ -70175,11 +70188,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 5**: 1 sale, newest 2026-10-17 at $143
 
 ## 2010 Pokémon Reviving Legends Unlimited Japanese Scizor #48
-`scizor-japanese-reviving-legends-48` · checked 2026-12-17 · https://alt.xyz/itm/6082c948-01e2-44ea-a755-cc8594675b71/sold
+`scizor-japanese-reviving-legends-48` · checked 2026-12-18 · https://alt.xyz/itm/6082c948-01e2-44ea-a755-cc8594675b71/sold, https://alt.xyz/itm/9bf1de75-cd1b-47a4-ac49-4c89673d3754/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-09 at $6,500
-- **PSA 9**: 2 sales, newest 2026-10-17 at $375
+- **PSA 10**: 8 sales, newest 2026-12-09 at $6,500
+- **PSA 9**: 13 sales, newest 2026-10-17 at $375
+- **PSA 8**: 2 sales, newest 2025-09-07 at $43
 - **CGC 9**: 1 sale, newest 2026-11-08 at $250
+- **CGC Authentic**: 1 sale, newest 2026-09-25 at $12
 
 ## 2010 Pokémon Reviving Legends Unlimited Japanese Togekiss #61
 `togekiss-japanese-reviving-legends-61` · checked 2026-12-17 · https://alt.xyz/itm/897f53a8-46f4-4bb4-b60f-bf94cd01c137/sold
