@@ -9196,3 +9196,5 @@ expert-belt-arceus-holo-87 | ONEREAD-DONE | 2026-12-18 | replaced 4 sales (last 
 ho-oh-japanese-legend-promo-holo-48 | ONEREAD-DONE | 2026-12-18 | replaced 21 sales (last 12 months + Alt's span per grade) with 101 from Alt; pop 28 grades
 entei-raikou-legend-unleashed-91 | ONEREAD-DONE | 2026-12-18 | replaced 22 sales (last 12 months + Alt's span per grade) with 115 from Alt; pop 36 grades
 lanturn-japanese-reviving-legends-1st-edition-20 | ONEREAD-DONE | 2026-12-18 | replaced 31 sales (last 12 months + Alt's span per grade) with 68 from Alt; pop 21 grades
+pikachu-world-collection-german-holo | ONEREAD-DONE | 2026-12-18 | replaced 48 sales (last 12 months + Alt's span per grade) with 26 from Alt; pop 20 grades
+metagross-undaunted-18 | ONEREAD-DONE | 2026-12-18 | replaced 2 sales (last 12 months + Alt's span per grade) with 10 from Alt; pop 16 grades
