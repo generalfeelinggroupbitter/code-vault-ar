@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 363375 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 363419 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -66273,9 +66273,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-08 at $189
 
 ## 2010 Pokémon Card Game Legend Reviving Legends Reverse Foil 1st Edition Japanese Houndour #042
-`houndour-japanese-card-game-legend-reviving-legends-1st-edition-reverse-holo-42` · checked 2026-12-17 · https://alt.xyz/itm/45504c9e-83a8-4156-846f-d8d53697c5e4/sold
+`houndour-japanese-card-game-legend-reviving-legends-1st-edition-reverse-holo-42` · checked 2026-12-18 · https://alt.xyz/itm/45504c9e-83a8-4156-846f-d8d53697c5e4/sold, https://alt.xyz/itm/3f14c41c-7c37-4078-8b30-3e0be4146f95/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-25 at $400
+- **PSA 10**: 8 sales, newest 2026-10-25 at $400
+- **PSA 9**: 2 sales, newest 2026-04-30 at $54
+- **PSA 8**: 1 sale, newest 2026-05-10 at $45
+- **CGC 9.5**: 1 sale, newest 2026-05-17 at $17
+- **CGC 9**: 7 sales, newest 2026-11-08 at $16
 
 ## 2010 Pokémon Card Game Legend Reviving Legends Reverse Foil 1st Edition Japanese Kingdra #014
 `kingdra-japanese-card-game-legend-reviving-legends-1st-edition-reverse-holo-14` · checked 2026-12-17 · https://alt.xyz/itm/cf35ff6b-51e3-40f6-9fda-e06b0f216731/sold
@@ -71396,9 +71400,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 4 sales, newest 2025-06-17 at $160
 
 ## 2010 Pokémon TCG Promos Victory Medal #NNO
-`victory-medal-promo` · checked 2026-12-17 · https://alt.xyz/itm/84fb83a0-6559-4254-887d-a5440556368d/sold
+`victory-medal-promo` · checked 2026-12-18 · https://alt.xyz/itm/84fb83a0-6559-4254-887d-a5440556368d/sold, https://alt.xyz/itm/40ac60fc-d934-41f8-8f70-49f7170c1390/sold
 
-- **PSA 8**: 1 sale, newest 2026-10-09 at $400
+- **PSA 9**: 15 sales, newest 2026-09-13 at $373
+- **PSA 8**: 10 sales, newest 2026-10-09 at $400
+- **PSA 7**: 3 sales, newest 2026-06-22 at $183
+- **PSA 5**: 1 sale, newest 2021-08-27 at $51
 - **BGS 7.5**: 1 sale, newest 2026-12-04 at $200
 
 ## 2010 Pokémon Tyranitar Constructed Starter Deck Japanese Holo Tyranitar #009

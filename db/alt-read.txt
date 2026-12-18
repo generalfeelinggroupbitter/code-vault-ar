@@ -9303,3 +9303,5 @@ cresselia-legend-darkrai-triumphant-promo-100 | ONEREAD-DONE | 2026-12-18 | repl
 steelix-japanese-constructed-standard-deck-1st-edition-holo-7 | ONEREAD-DONE | 2026-12-18 | replaced 6 sales (last 12 months + Alt's span per grade) with 30 from Alt; pop 15 grades
 poliwag-hs-unleashed-promo-58b95 | ONEREAD-DONE | 2026-12-18 | replaced 6 sales (last 12 months + Alt's span per grade) with 40 from Alt; pop 7 grades
 togepi-japanese-card-game-legend-reviving-legends-1st-edition-reverse-holo-59 | ONEREAD-DONE | 2026-12-18 | replaced 3 sales (last 12 months + Alt's span per grade) with 14 from Alt; pop 8 grades
+victory-medal-promo | ONEREAD-DONE | 2026-12-18 | replaced 2 sales (last 12 months + Alt's span per grade) with 30 from Alt; pop 8 grades
+houndour-japanese-card-game-legend-reviving-legends-1st-edition-reverse-holo-42 | ONEREAD-DONE | 2026-12-18 | replaced 3 sales (last 12 months + Alt's span per grade) with 19 from Alt; pop 7 grades
