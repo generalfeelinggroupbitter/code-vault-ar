@@ -9367,3 +9367,5 @@ electivire-triumphant-staff-prerelease-holo-20 | ONEREAD-DONE | 2026-12-18 | rep
 kyurem-japanese-promo-150 | ONEREAD-DONE | 2026-12-18 | replaced 2 sales (last 12 months + Alt's span per grade) with 35 from Alt; pop 12 grades
 lugia-legend-top-holo-r-german-holo-113 | ONEREAD-DONE | 2026-12-18 | replaced 3 sales (last 12 months + Alt's span per grade) with 8 from Alt; pop 15 grades
 machop-japanese-clash-at-summit-1st-edition-reverse-holo-42 | ONEREAD-DONE | 2026-12-18 | replaced 3 sales (last 12 months + Alt's span per grade) with 9 from Alt; pop 8 grades
+gliscor-japanese-reviving-legends-32 | ONEREAD-DONE | 2026-12-18 | replaced 8 sales (last 12 months + Alt's span per grade) with 41 from Alt; pop 11 grades
+muk-reverse-japanese-reviving-legends-1st-edition-reverse-holo-23 | ONEREAD-DONE | 2026-12-18 | replaced 2 sales (last 12 months + Alt's span per grade) with 11 from Alt; pop 3 grades

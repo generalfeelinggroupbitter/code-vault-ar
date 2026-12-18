@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 364729 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 364771 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -70447,9 +70447,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 1 sale, newest 2025-04-10 at $26
 
 ## 2010 Pokémon Japanese Reviving Legends 1st Edition Muk-Reverse #23
-`muk-reverse-japanese-reviving-legends-1st-edition-reverse-holo-23` · checked 2026-12-17 · https://alt.xyz/itm/22ca1bc5-b53d-4933-ae7e-30b31cbaf81b/sold
+`muk-reverse-japanese-reviving-legends-1st-edition-reverse-holo-23` · checked 2026-12-18 · https://alt.xyz/itm/22ca1bc5-b53d-4933-ae7e-30b31cbaf81b/sold, https://alt.xyz/itm/1cda4efb-a549-4b42-9874-7c8c74d1728d/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-15 at $234
+- **PSA 10**: 7 sales, newest 2026-10-15 at $234
+- **PSA 9**: 4 sales, newest 2025-06-14 at $16
 
 ## 2010 Pokémon Japanese Reviving Legends 1st Edition Oddish-Reverse Foil #1
 `oddish-reverse-foil-japanese-reviving-legends-1st-edition-reverse-holo-1` · checked 2026-12-17 · https://alt.xyz/itm/4a9bb2a4-4c42-4cd5-9b4d-850b33fea8d7/sold
@@ -71493,10 +71494,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-10-25 at $132
 
 ## 2010 Pokémon Reviving Legends Unlimited Japanese Gliscor #32
-`gliscor-japanese-reviving-legends-32` · checked 2026-12-17 · https://alt.xyz/itm/45068800-8f23-422b-95e0-e2010d1e69b5/sold
+`gliscor-japanese-reviving-legends-32` · checked 2026-12-18 · https://alt.xyz/itm/45068800-8f23-422b-95e0-e2010d1e69b5/sold, https://alt.xyz/itm/18f85232-8fad-4488-9186-373a6e030206/sold
 
-- **PSA 10**: 5 sales, newest 2026-10-18 at $234
-- **PSA 9**: 3 sales, newest 2026-11-01 at $60
+- **PSA 10**: 16 sales, newest 2026-10-18 at $234
+- **PSA 9**: 16 sales, newest 2026-11-01 at $60
+- **PSA 8**: 6 sales, newest 2026-07-12 at $20
+- **PSA 5**: 1 sale, newest 2025-10-26 at $13
+- **CGC 10**: 1 sale, newest 2026-10-25 at $38
+- **CGC 9**: 1 sale, newest 2026-02-18 at $15
 
 ## 2010 Pokémon Reviving Legends Unlimited Japanese Raikou/Suicune Legend #67
 `raikou-suicune-legend-japanese-reviving-legends-67` · checked 2026-12-18 · https://alt.xyz/itm/22b6b69d-cf8a-4e4f-be41-943bfe215faa/sold, https://alt.xyz/itm/95610ec1-12c2-4a08-a836-b56685a6474c/sold
