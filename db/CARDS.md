@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 363070 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 363103 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -69472,10 +69472,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-11-25 at $55
 
 ## 2010 Pokémon Heartgold Soulsilver Reverse Foil Hitmontop #5
-`hitmontop-reverse-holo-5` · checked 2026-12-17 · https://alt.xyz/itm/7a5f0dbf-7832-4e38-a60c-b6376db88c4f/sold
+`hitmontop-reverse-holo-5` · checked 2026-12-18 · https://alt.xyz/itm/7a5f0dbf-7832-4e38-a60c-b6376db88c4f/sold, https://alt.xyz/itm/6c42518b-74d2-4c2d-aaf4-9c5318d55bcc/sold
 
-- **PSA 9**: 1 sale, newest 2026-11-08 at $455
+- **PSA 9**: 2 sales, newest 2026-11-08 at $455
+- **PSA 8**: 3 sales, newest 2026-08-04 at $25
+- **PSA 7**: 1 sale, newest 2026-10-04 at $25
 - **CGC 10**: 1 sale, newest 2026-09-30 at $125
+- **CGC 9**: 1 sale, newest 2026-03-12 at $27
+- **CGC 8.5**: 1 sale, newest 2026-12-15 at $14
 
 ## 2010 Pokémon Heartgold Soulsilver Reverse Foil Lapras R #24
 `lapras-r-reverse-holo-24` · checked 2026-12-17 · https://alt.xyz/itm/7c003c07-54d4-4a4a-83d6-8219ff7d48c9/sold
@@ -70168,10 +70172,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 4.5**: 1 sale, newest 2026-11-29 at $70
 
 ## 2010 Pokémon Japanese Promo Challenge Battle/August Porygon2 #78
-`porygon2-japanese-promo-78` · checked 2026-12-17 · https://alt.xyz/itm/54940eb9-97b2-4166-8cb0-c83913da0cba/sold
+`porygon2-japanese-promo-78` · checked 2026-12-18 · https://alt.xyz/itm/54940eb9-97b2-4166-8cb0-c83913da0cba/sold, https://alt.xyz/itm/fe01d4e5-3a24-4f87-af9e-f76a7c4420cd/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-07 at $460
-- **PSA 9**: 1 sale, newest 2026-11-19 at $102
+- **PSA 10**: 15 sales, newest 2026-10-07 at $460
+- **PSA 9**: 7 sales, newest 2026-11-19 at $102
+- **PSA 8**: 4 sales, newest 2026-08-15 at $54
+- **PSA 7**: 2 sales, newest 2024-08-15 at $12
+- **PSA 6**: 1 sale, newest 2024-04-21 at $9
 
 ## 2010 Pokémon Japanese Promo Clash At the Summit-Jumbo Celebi/Zorua
 `celebi-zorua-japanese-promo` · checked 2026-12-17 · https://alt.xyz/itm/6dd1c7fe-3cad-42e3-a0a1-6f04e609c6ac/sold
