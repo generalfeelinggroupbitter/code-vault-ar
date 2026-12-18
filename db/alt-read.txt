@@ -9325,3 +9325,4 @@ darkness-energy-121 | ONEREAD-DONE | 2026-12-18 | replaced 5 sales (last 12 mont
 dratini-hs-triumphant-reverse-holo-62 | ONEREAD-DONE | 2026-12-18 | replaced 5 sales (last 12 months + Alt's span per grade) with 21 from Alt; pop 18 grades
 despotar-unleashed-german-holo-88 | ONEREAD-DONE | 2026-12-18 | replaced 2 sales (last 12 months + Alt's span per grade) with 17 from Alt; pop 18 grades
 seeker-japanese-card-game-legend-lost-link-enhanced-expansion-pack-39 | ONEREAD-DONE | 2026-12-18 | replaced 4 sales (last 12 months + Alt's span per grade) with 30 from Alt; pop 12 grades
+electivire-japanese-legend-clash-at-summit-1st-edition-holo-30 | ONEREAD-DONE | 2026-12-18 | replaced 4 sales (last 12 months + Alt's span per grade) with 35 from Alt; pop 7 grades

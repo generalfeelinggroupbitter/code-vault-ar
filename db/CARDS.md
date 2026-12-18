@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 363872 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 363903 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -70472,10 +70472,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-03 at $131
 
 ## 2010 Pokémon Legend Clash At the Summit Japanese 1st Edition Holo Electivire #30
-`electivire-japanese-legend-clash-at-summit-1st-edition-holo-30` · checked 2026-12-17 · https://alt.xyz/itm/0ddfe5c0-6105-4029-a029-7deaeba9b53f/sold
+`electivire-japanese-legend-clash-at-summit-1st-edition-holo-30` · checked 2026-12-18 · https://alt.xyz/itm/0ddfe5c0-6105-4029-a029-7deaeba9b53f/sold, https://alt.xyz/itm/b4d1dfcd-702f-4b65-a0e7-d45686c97fab/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-09 at $143
-- **PSA 9**: 1 sale, newest 2026-11-03 at $65
+- **PSA 10**: 16 sales, newest 2026-11-09 at $143
+- **PSA 9**: 12 sales, newest 2026-11-03 at $65
+- **PSA 8**: 6 sales, newest 2026-12-06 at $18
+- **PSA Authentic**: 1 sale, newest 2022-12-04 at $222
 
 ## 2010 Pokémon Legend Perfect Set Promo Japanese Holo Entei #59
 `entei-japanese-legend-perfect-set-promo-holo-59` · checked 2026-12-18 · https://alt.xyz/itm/09f1b425-7f88-48fe-a71e-66822f9affe9/sold, https://alt.xyz/itm/74d0b3e1-2a83-4559-a019-70e20aaf7204/sold
