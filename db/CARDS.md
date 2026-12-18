@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 363747 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 363831 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -69828,11 +69828,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 3 sales, newest 2026-06-03 at $20
 
 ## 2010 Pokémon Hs Triumphant Reverse Holo Dratini #62
-`dratini-hs-triumphant-reverse-holo-62` · checked 2026-12-17 · https://alt.xyz/itm/aef35360-9b81-4910-90d3-8e6cba835ace/sold
+`dratini-hs-triumphant-reverse-holo-62` · checked 2026-12-18 · https://alt.xyz/itm/aef35360-9b81-4910-90d3-8e6cba835ace/sold, https://alt.xyz/itm/861e7c66-6e1e-45d6-af2c-e24f928f2627/sold
 
-- **PSA 9**: 1 sale, newest 2026-11-15 at $312
-- **PSA 8**: 2 sales, newest 2026-11-01 at $124
-- **CGC 10**: 2 sales, newest 2026-10-06 at $320
+- **PSA 9**: 5 sales, newest 2026-11-15 at $312
+- **PSA 8**: 4 sales, newest 2026-11-01 at $124
+- **PSA 7**: 1 sale, newest 2026-09-16 at $13
+- **PSA 6**: 1 sale, newest 2022-09-12 at $9
+- **CGC 10**: 4 sales, newest 2026-10-06 at $320
+- **CGC 9.5**: 1 sale, newest 2025-07-27 at $36
+- **CGC 9**: 2 sales, newest 2026-09-06 at $36
+- **CGC 8.5**: 1 sale, newest 2026-07-01 at $50
+- **CGC 8**: 2 sales, newest 2026-09-27 at $20
 
 ## 2010 Pokémon Hs Triumphant Reverse Holo Electrode #34
 `electrode-hs-triumphant-reverse-holo-34` · checked 2026-12-17 · https://alt.xyz/itm/718772f8-973d-4776-a05d-e8fce87d3978/sold
@@ -71429,10 +71435,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8.5**: 2 sales, newest 2026-11-29 at $52
 
 ## 2010 Pokémon TCG Heartgold and Soulsilver Darkness Energy #121
-`darkness-energy-121` · checked 2026-12-17 · https://alt.xyz/itm/21355b20-4e95-4c8d-8861-beca649f221f/sold
+`darkness-energy-121` · checked 2026-12-18 · https://alt.xyz/itm/21355b20-4e95-4c8d-8861-beca649f221f/sold, https://alt.xyz/itm/2ad48144-718f-47d3-a3b4-8c25de9541e1/sold
 
-- **PSA 9**: 3 sales, newest 2026-11-17 at $250
-- **CGC 9**: 2 sales, newest 2026-10-06 at $122
+- **PSA 10**: 3 sales, newest 2024-09-17 at $300
+- **PSA 9**: 15 sales, newest 2026-11-17 at $250
+- **PSA 8**: 16 sales, newest 2026-12-17 at $52
+- **PSA 7**: 6 sales, newest 2026-06-20 at $42
+- **PSA 6**: 1 sale, newest 2023-07-01 at $21
+- **PSA 5**: 1 sale, newest 2026-07-28 at $17
+- **PSA 4**: 1 sale, newest 2026-01-23 at $25
+- **CGC 9.5**: 2 sales, newest 2026-07-16 at $103
+- **CGC 9**: 11 sales, newest 2026-11-15 at $43
+- **CGC 8.5**: 2 sales, newest 2025-07-26 at $50
+- **CGC 8**: 5 sales, newest 2025-06-22 at $16
+- **CGC 5.5**: 1 sale, newest 2025-09-07 at $12
+- **CGC 6.5**: 2 sales, newest 2026-04-16 at $63
+- **CGC 7.5**: 3 sales, newest 2025-01-19 at $19
+- **CGC Authentic**: 4 sales, newest 2026-11-27 at $30
 
 ## 2010 Pokémon TCG Platinum Supreme Victors Promos Garchomp C #60
 `garchomp-c-platinum-supreme-victors-promo-60` · checked 2026-12-18 · https://alt.xyz/itm/3d2a0d26-83b8-4cf2-8658-ce41af70778e/sold, https://alt.xyz/itm/d48b2812-488f-4ca5-acf5-738b4c7ad8b2/sold
