@@ -9747,3 +9747,5 @@ grey-star-jigglypuff-corocoro-comics-promo-glossy-039 | MACHINE-RETRY | 2026-12-
 sharpedo-ex-ruby-sapphire-reverse-holo-22 | MACHINE-RETRY | 2026-12-19 | owner 04:48: stored Alt link was a dead old listing; read again, search by name
 jolteon-pop-series-3-holo-3 | MACHINE-RETRY | 2026-12-19 | owner 04:48: stored Alt link was a dead old listing; read again, search by name
 gengar-arceus-reverse-holo-16 | MACHINE-RETRY | 2026-12-19 | owner 04:48: stored Alt link was a dead old listing; read again, search by name
+dialga-lv-x-star-promo-holo-dp17 | ONEREAD-DONE | 2026-12-19 | replaced 62 sales (last 12 months + Alt's span per grade) with 107 from Alt; pop 15 grades
+palkia-lv-x-star-promo-holo-dp18 | ONEREAD-DONE | 2026-12-19 | replaced 60 sales (last 12 months + Alt's span per grade) with 152 from Alt; pop 37 grades
