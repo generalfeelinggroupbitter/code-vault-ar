@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 359538 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 359587 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -66679,10 +66679,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 3 sales, newest 2026-12-03 at $100
 
 ## 2010 Pokémon Heartgold & Soulsilver Promo Plusle #HGSS16
-`plusle-promo-hgss16` · checked 2026-12-17 · https://alt.xyz/itm/c8634b7e-47d5-4413-84b7-f20b661e496d/sold
+`plusle-promo-hgss16` · checked 2026-12-18 · https://alt.xyz/itm/c8634b7e-47d5-4413-84b7-f20b661e496d/sold, https://alt.xyz/itm/7e7bfc04-161c-4338-8793-a44bdaf89f95/sold
 
 - **PSA 9**: 1 sale, newest 2026-09-27 at $1,260
+- **PSA 8**: 1 sale, newest 2024-09-14 at $23
+- **PSA 7**: 1 sale, newest 2026-02-06 at $21
 - **PSA 4**: 1 sale, newest 2026-11-01 at $61
+- **CGC 9.5**: 1 sale, newest 2025-09-24 at $60
+- **CGC 8.5**: 1 sale, newest 2025-08-31 at $24
+- **CGC 7.5**: 1 sale, newest 2026-10-25 at $42
 
 ## 2010 Pokémon Heartgold & Soulsilver Promo Promo Noctowl #HGSS06
 `noctowl-promo-hgss06` · checked 2026-12-17 · https://alt.xyz/itm/ee4ddf73-6146-49a3-86e1-c0d8b546eaaf/sold
@@ -69720,11 +69725,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-11-28 at $180
 
 ## 2010 Pokémon Japanese Promo Holo Reviving Legends Prize Scyther #49
-`scyther-japanese-promo-holo-49` · checked 2026-12-17 · https://alt.xyz/itm/25c18350-c9bb-418c-a883-688e2c61ea4c/sold
+`scyther-japanese-promo-holo-49` · checked 2026-12-18 · https://alt.xyz/itm/25c18350-c9bb-418c-a883-688e2c61ea4c/sold, https://alt.xyz/itm/5f7a5163-8ed5-4a0e-8238-b9befd47818c/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-29 at $1,050
-- **PSA 9**: 3 sales, newest 2026-11-26 at $500
+- **PSA 10**: 16 sales, newest 2026-11-29 at $1,050
+- **PSA 9**: 16 sales, newest 2026-11-26 at $500
+- **PSA 8**: 9 sales, newest 2026-09-12 at $375
+- **PSA 7**: 2 sales, newest 2024-05-09 at $29
 - **PSA 6**: 1 sale, newest 2026-12-01 at $282
+- **CGC 10**: 4 sales, newest 2026-09-05 at $650
+- **BGS 9.5**: 1 sale, newest 2023-08-13 at $83
+- **BGS 8.5**: 1 sale, newest 2025-10-23 at $95
+- **CGC 5**: 2 sales, newest 2025-12-22 at $95
+- **CGC 7.5**: 1 sale, newest 2024-07-01 at $45
 
 ## 2010 Pokémon Japanese Promo L3 Purchase Campaign-Jumbo Zoroark/Lgndry Pkmn
 `zoroark-lgndry-pkmn-japanese-promo` · checked 2026-12-17 · https://alt.xyz/itm/5b0e145c-7d28-46fb-bf4b-b13bc4f2e622/sold
