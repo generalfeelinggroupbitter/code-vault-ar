@@ -9090,3 +9090,5 @@ pikachu-japanese-collection-56 | ONEREAD-DONE | 2026-12-18 | replaced 10 sales (
 groudon-kyogre-legend-undaunted-holo-88 | ONEREAD-DONE | 2026-12-18 | replaced 28 sales (last 12 months + Alt's span per grade) with 113 from Alt; pop 36 grades
 absol-japanese-card-game-legend-lost-link-enhanced-expansion-pack-27 | ONEREAD-DONE | 2026-12-18 | replaced 9 sales (last 12 months + Alt's span per grade) with 50 from Alt; pop 15 grades
 deoxys-rayquaza-legend-japanese-clash-at-summit-1st-edition-holo-75 | ONEREAD-DONE | 2026-12-18 | replaced 10 sales (last 12 months + Alt's span per grade) with 52 from Alt; pop 25 grades
+lugia-japanese-legend-promo-holo-47 | ONEREAD-DONE | 2026-12-18 | replaced 34 sales (last 12 months + Alt's span per grade) with 116 from Alt; pop 30 grades
+garchomp-c-lv-x-world-championships-promo-145 | ONEREAD-DONE | 2026-12-18 | replaced 4 sales (last 12 months + Alt's span per grade) with 30 from Alt; pop 19 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 356748 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 356856 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -69725,16 +69725,31 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2025-08-23 at $14,412
 
 ## 2010 Pokémon Legend Promo Japanese World Championship Holo Lugia #047LP
-`lugia-japanese-legend-promo-holo-47` · checked 2026-12-17 · https://alt.xyz/itm/7b7bfdba-adee-444f-a0d5-34e6f4befb6e/sold
+`lugia-japanese-legend-promo-holo-47` · checked 2026-12-18 · https://alt.xyz/itm/7b7bfdba-adee-444f-a0d5-34e6f4befb6e/sold, https://alt.xyz/itm/ab212619-2f97-49a5-af25-7d61b87c1b49/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-11 at $1,580
-- **PSA 9**: 8 sales, newest 2026-12-06 at $348
-- **PSA 8**: 3 sales, newest 2026-11-15 at $255
-- **PSA 6**: 2 sales, newest 2026-11-05 at $242
-- **PSA 4**: 1 sale, newest 2026-10-27 at $178
+- **PSA 10**: 15 sales, newest 2026-12-11 at $1,580
+- **PSA 9**: 15 sales, newest 2026-12-06 at $348
+- **PSA 8**: 16 sales, newest 2026-11-15 at $255
+- **PSA 7**: 8 sales, newest 2026-04-15 at $1,000
+- **PSA 6**: 5 sales, newest 2026-11-05 at $242
+- **PSA 5**: 1 sale, newest 2024-03-29 at $103
+- **PSA 4**: 2 sales, newest 2026-10-27 at $178
 - **PSA 3**: 1 sale, newest 2026-10-04 at $127
-- **CGC 10**: 2 sales, newest 2026-12-16 at $437
-- **CGC 8**: 1 sale, newest 2026-10-06 at $220
+- **CGC 10**: 9 sales, newest 2026-12-16 at $437
+- **CGC 9**: 1 sale, newest 2025-06-29 at $62
+- **CGC 8.5**: 1 sale, newest 2024-09-03 at $26
+- **CGC 8**: 4 sales, newest 2026-10-06 at $220
+- **CGC 7**: 3 sales, newest 2024-10-02 at $31
+- **BGS 10**: 9 sales, newest 2026-06-21 at $2,137
+- **BGS 9.5**: 6 sales, newest 2026-06-28 at $1,600
+- **BGS 9**: 8 sales, newest 2026-06-18 at $252
+- **BGS 8.5**: 1 sale, newest 2025-12-14 at $51
+- **BGS 6**: 1 sale, newest 2026-07-02 at $83
+- **BGS 7**: 1 sale, newest 2023-10-15 at $20
+- **BGS Black Label 10**: 2 sales, newest 2025-05-25 at $2,025
+- **CGC 4.5**: 1 sale, newest 2025-05-17 at $30
+- **CGC Authentic**: 1 sale, newest 2024-08-04 at $13
+- **CGC Pristine 10**: 5 sales, newest 2026-04-16 at $1,199
 
 ## 2010 Pokémon Legend Promo Reviving Legends Release Tournament Japanese Holo Legend Box #51
 `legend-box-japanese-reviving-legends-release-tournament-promo-holo-51` · checked 2026-12-17 · https://alt.xyz/itm/6e995218-ca05-4102-bbc8-8a308b14daab/sold
@@ -70519,11 +70534,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 2 sales, newest 2026-09-28 at $1,500
 
 ## 2010 Pokémon World Championships Promo Luxchomp of the Spirit Garchomp C Lv X #145
-`garchomp-c-lv-x-world-championships-promo-145` · checked 2026-12-17 · https://alt.xyz/itm/15d864fc-fe86-4d6d-bcbe-8d3dfd66a11c/sold
+`garchomp-c-lv-x-world-championships-promo-145` · checked 2026-12-18 · https://alt.xyz/itm/15d864fc-fe86-4d6d-bcbe-8d3dfd66a11c/sold, https://alt.xyz/itm/0bb1c665-9d1b-48b3-928f-22373218bced/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-18 at $3,360
-- **PSA 9**: 1 sale, newest 2026-11-01 at $70
-- **PSA 8**: 1 sale, newest 2026-10-19 at $386
+- **PSA 10**: 13 sales, newest 2026-10-18 at $3,360
+- **PSA 9**: 4 sales, newest 2026-11-01 at $70
+- **PSA 8**: 4 sales, newest 2026-10-19 at $386
+- **PSA 7**: 1 sale, newest 2026-05-15 at $85
+- **PSA 4**: 2 sales, newest 2026-08-17 at $26
+- **CGC 10**: 1 sale, newest 2026-01-18 at $53
+- **CGC 8**: 2 sales, newest 2026-07-28 at $20
+- **CGC 4.5**: 2 sales, newest 2026-04-05 at $15
+- **CGC 7.5**: 1 sale, newest 2026-07-01 at $15
 
 ## 2010 Pokémon World Championships Promo Luxchomp of the Spirit Lucario Gl #8
 `lucario-gl-world-championships-promo-8` · checked 2026-12-17 · https://alt.xyz/itm/262f2581-cc4b-45ca-a1ed-ec7cc6df8399/sold
