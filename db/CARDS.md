@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 363419 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 363521 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -66391,12 +66391,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 4 sales, newest 2024-09-18 at $87
 
 ## 2010 Pokémon Clash At the Summit Japanese 1st Edition Nidoking #41
-`nidoking-japanese-clash-at-summit-1st-edition-41` · checked 2026-12-17 · https://alt.xyz/itm/d20241d6-2b3c-497b-93ea-5854c31e70b5/sold
+`nidoking-japanese-clash-at-summit-1st-edition-41` · checked 2026-12-18 · https://alt.xyz/itm/d20241d6-2b3c-497b-93ea-5854c31e70b5/sold, https://alt.xyz/itm/25698831-fcee-4dc1-a03f-8fa14a8de410/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-11 at $186
-- **PSA 9**: 2 sales, newest 2026-11-13 at $69
-- **PSA 8**: 1 sale, newest 2026-12-16 at $57
-- **CGC 10**: 1 sale, newest 2026-11-03 at $95
+- **PSA 10**: 16 sales, newest 2026-12-11 at $186
+- **PSA 9**: 15 sales, newest 2026-11-13 at $69
+- **PSA 8**: 4 sales, newest 2026-12-16 at $57
+- **PSA 7**: 1 sale, newest 2026-05-27 at $20
+- **PSA 6**: 1 sale, newest 2023-04-02 at $3
+- **CGC 10**: 5 sales, newest 2026-11-03 at $95
+- **CGC 9**: 3 sales, newest 2026-09-02 at $15
+- **CGC 8.5**: 1 sale, newest 2026-10-27 at $30
+- **CGC 8**: 1 sale, newest 2025-09-21 at $26
+- **BGS 9.5**: 2 sales, newest 2025-07-16 at $23
+- **CGC Pristine 10**: 1 sale, newest 2026-03-10 at $150
 
 ## 2010 Pokémon Clash At the Summit Japanese 1st Edition Pidgeot #060
 `pidgeot-japanese-clash-at-summit-1st-edition-60` · checked 2026-12-18 · https://alt.xyz/itm/a6645bae-f2f4-40ea-8d0d-f8090ff7dec2/sold, https://alt.xyz/itm/0c3d11b1-40ae-42ec-a8d2-00142c5617b6/sold
@@ -68741,12 +68748,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2025-05-16 at $18
 
 ## 2010 Pokémon Heartgold and Soulsilver Undaunted Holo Togekiss #9
-`togekiss-undaunted-holo-9` · checked 2026-12-17 · https://alt.xyz/itm/af9e88da-3798-4009-adb0-61c2fc3146d9/sold
+`togekiss-undaunted-holo-9` · checked 2026-12-18 · https://alt.xyz/itm/af9e88da-3798-4009-adb0-61c2fc3146d9/sold, https://alt.xyz/itm/9f79ec39-05c5-4275-9c52-e72e15d2f1c4/sold
 
-- **PSA 9**: 2 sales, newest 2026-11-08 at $384
-- **PSA 8**: 1 sale, newest 2026-10-21 at $138
-- **PSA 7**: 1 sale, newest 2026-10-13 at $237
-- **CGC 8.5**: 1 sale, newest 2026-11-25 at $52
+- **PSA 10**: 8 sales, newest 2026-04-28 at $1,500
+- **PSA 9**: 16 sales, newest 2026-11-08 at $384
+- **PSA 8**: 16 sales, newest 2026-10-21 at $138
+- **PSA 7**: 5 sales, newest 2026-10-13 at $237
+- **PSA 5**: 1 sale, newest 2026-08-31 at $14
+- **PSA 3**: 1 sale, newest 2026-11-24 at $14
+- **CGC 10**: 3 sales, newest 2024-10-05 at $150
+- **CGC 9**: 8 sales, newest 2026-04-22 at $35
+- **CGC 8.5**: 3 sales, newest 2026-11-25 at $52
+- **CGC 8**: 3 sales, newest 2026-11-06 at $45
+- **CGC 7.5**: 2 sales, newest 2026-11-25 at $25
 
 ## 2010 Pokémon Heartgold and Soulsilver Undaunted Italian Holo Pikachu
 `pikachu-undaunted-italian-holo` · checked 2026-12-17 · https://alt.xyz/itm/1870c288-135e-4b4f-b1a6-3ed09574ed8e/sold
