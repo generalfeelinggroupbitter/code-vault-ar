@@ -9116,3 +9116,5 @@ groudon-legend-kyogre-undaunted-holo-87 | ONEREAD-DONE | 2026-12-18 | replaced 2
 gyarados-reverse-holo-123 | ONEREAD-DONE | 2026-12-18 | replaced 21 sales (last 12 months + Alt's span per grade) with 72 from Alt; pop 27 grades
 latios-star-promo-hgss11csm | ONEREAD-DONE | 2026-12-18 | replaced 26 sales (last 12 months + Alt's span per grade) with 94 from Alt; pop 26 grades
 scizor-undaunted-reverse-holo-7 | ONEREAD-DONE | 2026-12-18 | replaced 4 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 6 grades
+reshiram-japanese-55 | ONEREAD-DONE | 2026-12-18 | replaced 10 sales (last 12 months + Alt's span per grade) with 51 from Alt; pop 15 grades
+steelix-japanese-reviving-legends-1st-edition-reverse-holo-47 | ONEREAD-DONE | 2026-12-18 | replaced 3 sales (last 12 months + Alt's span per grade) with 24 from Alt; pop 4 grades

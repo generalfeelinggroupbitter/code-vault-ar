@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 357768 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 357830 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -65913,12 +65913,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2024-09-15 at $900
 
 ## 2010 Pokémon Black and White Japanese Black Collection Reshiram #55
-`reshiram-japanese-55` · checked 2026-12-17 · https://alt.xyz/itm/833c46c9-d340-495e-94d2-1075ea797b21/sold
+`reshiram-japanese-55` · checked 2026-12-18 · https://alt.xyz/itm/833c46c9-d340-495e-94d2-1075ea797b21/sold, https://alt.xyz/itm/8279685d-cb14-4225-9c03-de38269071dd/sold
 
-- **PSA 10**: 5 sales, newest 2026-10-28 at $1,581
-- **PSA 9**: 3 sales, newest 2026-11-10 at $275
-- **PSA 6**: 1 sale, newest 2026-11-06 at $75
-- **PSA 4**: 1 sale, newest 2026-11-05 at $55
+- **PSA 10**: 15 sales, newest 2026-10-28 at $1,581
+- **PSA 9**: 14 sales, newest 2026-11-10 at $275
+- **PSA 8**: 5 sales, newest 2026-04-01 at $144
+- **PSA 7**: 5 sales, newest 2026-08-18 at $133
+- **PSA 6**: 3 sales, newest 2026-11-06 at $75
+- **PSA 5**: 2 sales, newest 2026-05-02 at $161
+- **PSA 4**: 3 sales, newest 2026-11-05 at $55
+- **PSA 1**: 1 sale, newest 2026-08-02 at $150
+- **BGS 9.5**: 1 sale, newest 2023-06-11 at $300
+- **BGS 9**: 2 sales, newest 2025-03-30 at $1,980
 
 ## 2010 Pokémon Black and White Japanese Promo Dragon Blast Dragon Blade Booster Box Purchase Ninetales #123BWP
 `ninetales-japanese-dragon-blast-dragon-blade-booster-box-purchase-promo-123` · checked 2026-12-17 · https://alt.xyz/itm/7236fd48-14ce-4524-969a-91716016bfe5/sold
@@ -67847,9 +67853,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2025-02-02 at $90
 
 ## 2010 Pokémon Heartgold and Soulsilver Reviving Legends Japanese 1st Edition Reverse Holo Steelix #47
-`steelix-japanese-reviving-legends-1st-edition-reverse-holo-47` · checked 2026-12-17 · https://alt.xyz/itm/0c8dfca4-0afc-44e1-987a-af3fad4ba131/sold
+`steelix-japanese-reviving-legends-1st-edition-reverse-holo-47` · checked 2026-12-18 · https://alt.xyz/itm/0c8dfca4-0afc-44e1-987a-af3fad4ba131/sold, https://alt.xyz/itm/04584123-8cf4-4f2c-8d87-74f170f20120/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-17 at $2,247
+- **PSA 10**: 16 sales, newest 2026-11-17 at $2,247
+- **PSA 9**: 3 sales, newest 2026-07-07 at $159
+- **PSA 8**: 4 sales, newest 2026-09-17 at $120
+- **PSA 7**: 1 sale, newest 2024-06-16 at $25
 
 ## 2010 Pokémon Heartgold and Soulsilver Reviving Legends Japanese 1st Edition Reverse Holo Tyranitar #44
 `tyranitar-japanese-reviving-legends-1st-edition-reverse-holo-44` · checked 2026-12-17 · https://alt.xyz/itm/afdbbabb-4734-4906-86db-88c715475647/sold
