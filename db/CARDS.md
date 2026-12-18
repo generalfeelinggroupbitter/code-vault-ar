@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 359981 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 360062 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -69041,14 +69041,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 1 sale, newest 2026-10-25 at $75
 
 ## 2010 Pokémon Heartgold Soulsilver Promo Holo Cracked Ice Feraligatr #20
-`feraligatr-promo-cracked-ice-holo-20` · checked 2026-12-17 · https://alt.xyz/itm/abcd95d2-da89-4d4e-b46d-186f0392c991/sold
+`feraligatr-promo-cracked-ice-holo-20` · checked 2026-12-18 · https://alt.xyz/itm/abcd95d2-da89-4d4e-b46d-186f0392c991/sold, https://alt.xyz/itm/26433f86-b248-4171-8d0e-02a04bdaa79b/sold
 
-- **PSA 9**: 3 sales, newest 2026-11-23 at $525
-- **PSA 8**: 2 sales, newest 2026-11-08 at $165
-- **PSA 7**: 1 sale, newest 2026-11-29 at $175
-- **PSA 6**: 2 sales, newest 2026-10-16 at $90
+- **PSA 10**: 5 sales, newest 2026-09-17 at $10,620
+- **PSA 9**: 13 sales, newest 2026-11-23 at $525
+- **PSA 8**: 16 sales, newest 2026-11-08 at $165
+- **PSA 7**: 15 sales, newest 2026-11-29 at $175
+- **PSA 6**: 7 sales, newest 2026-10-16 at $90
+- **PSA 5**: 2 sales, newest 2024-02-14 at $15
+- **PSA 4**: 3 sales, newest 2026-09-09 at $25
 - **PSA 3**: 1 sale, newest 2026-11-13 at $60
-- **CGC 8.5**: 1 sale, newest 2026-12-04 at $150
+- **CGC 10**: 1 sale, newest 2023-11-29 at $80
+- **CGC 9**: 2 sales, newest 2026-05-21 at $85
+- **CGC 8.5**: 2 sales, newest 2026-12-04 at $150
+- **CGC 8**: 1 sale, newest 2024-12-14 at $30
+- **CGC 7**: 2 sales, newest 2026-10-18 at $40
+- **BGS 8.5**: 1 sale, newest 2024-10-19 at $20
+- **CGC 7.5**: 4 sales, newest 2026-09-13 at $11
+- **CGC Authentic**: 4 sales, newest 2026-09-06 at $11
+- **SGC 8**: 1 sale, newest 2026-05-10 at $27
 
 ## 2010 Pokémon Heartgold Soulsilver Promo Prerelease Holo Pichu #28
 `pichu-promo-prerelease-holo-28` · checked 2026-12-17 · https://alt.xyz/itm/f2624b64-e23e-4be1-8557-43c2a687ce2d/sold
@@ -69454,10 +69465,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6**: 1 sale, newest 2026-11-21 at $500
 
 ## 2010 Pokémon Hs Triumphant Reverse Holo Wailord #31
-`wailord-hs-triumphant-reverse-holo-31` · checked 2026-12-17 · https://alt.xyz/itm/819c25c4-9bca-41cb-ae2b-2c6b25b35250/sold
+`wailord-hs-triumphant-reverse-holo-31` · checked 2026-12-18 · https://alt.xyz/itm/819c25c4-9bca-41cb-ae2b-2c6b25b35250/sold, https://alt.xyz/itm/b158bf33-d3f5-49e4-82c0-31c48610a442/sold
 
-- **PSA 9**: 2 sales, newest 2026-11-27 at $984
-- **PSA 6**: 1 sale, newest 2026-10-04 at $70
+- **PSA 9**: 7 sales, newest 2026-11-27 at $984
+- **PSA 8**: 1 sale, newest 2026-06-30 at $81
+- **PSA 6**: 2 sales, newest 2026-10-04 at $70
+- **CGC 10**: 1 sale, newest 2024-01-03 at $41
+- **CGC 9.5**: 1 sale, newest 2025-07-27 at $16
+- **CGC 9**: 1 sale, newest 2026-03-29 at $32
+- **CGC 8.5**: 1 sale, newest 2025-12-10 at $17
 
 ## 2010 Pokémon Hs Unleashed Holo Politoed-Reverse Foil #7
 `politoed-reverse-foil-hs-unleashed-reverse-holo-7` · checked 2026-12-17 · https://alt.xyz/itm/2b2de419-9c70-41a9-8339-f560c34ec267/sold

@@ -1336,3 +1336,7 @@ celebi-hs-triumphant-reverse-holo-3 | PSA 8 | $11 | 2024-06-21 | Alt-reported eB
 celebi-hs-triumphant-reverse-holo-3 | PSA 9 | $22 | 2023-12-03 | Alt-reported eBay (auction) | grade median $250 | OPEN
 celebi-hs-triumphant-reverse-holo-3 | PSA 8 | $14 | 2023-06-04 | Alt-reported eBay (auction) | grade median $56 | OPEN
 celebi-hs-triumphant-reverse-holo-3 | PSA 9 | $25 | 2021-10-10 | Alt-reported eBay (auction) | grade median $250 | OPEN
+feraligatr-promo-cracked-ice-holo-20 | PSA 8 | $5 | 2023-04-22 | Alt-reported eBay (auction) | grade median $51 | OPEN
+feraligatr-promo-cracked-ice-holo-20 | PSA 7 | $7 | 2023-03-05 | Alt-reported eBay (auction) | grade median $30 | OPEN
+wailord-hs-triumphant-reverse-holo-31 | PSA 9 | $16 | 2023-05-14 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $80 | OPEN
+wailord-hs-triumphant-reverse-holo-31 | PSA 9 | $18 | 2023-03-23 | Alt-reported eBay (auction) | grade median $80 | OPEN
