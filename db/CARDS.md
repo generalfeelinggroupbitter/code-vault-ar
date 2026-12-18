@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 367360 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 367447 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -49888,15 +49888,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-05-05 at $135
 
 ## 2008 Bonds To the End of Time - Pt2 Japanese 1st Edition Alakazam 4 Lv X #42
-`alakazam-4-lv-x-japanese-bonds-to-end-of-time-1st-edition-42` · checked 2026-12-16 · -
+`alakazam-4-lv-x-japanese-bonds-to-end-of-time-1st-edition-42` · checked 2026-12-19 · https://alt.xyz/itm/459bdee3-0db3-4aa0-97cb-f2268d733106/sold
 
-- **PSA 10**: 14 sales, newest 2026-11-29 at $1,200
-- **PSA 9**: 7 sales, newest 2026-12-13 at $368
-- **PSA 8**: 1 sale, newest 2026-11-05 at $400
-- **PSA 4**: 1 sale, newest 2026-10-25 at $72
-- **PSA 1**: 1 sale, newest 2026-11-09 at $153
-- **CGC 10**: 2 sales, newest 2026-10-09 at $650
-- **CGC 8.5**: 1 sale, newest 2026-12-06 at $240
+- **PSA 10**: 16 sales, newest 2026-11-29 at $1,200
+- **PSA 9**: 16 sales, newest 2026-12-17 at $275
+- **PSA 8**: 15 sales, newest 2026-11-05 at $400
+- **PSA 7**: 2 sales, newest 2024-04-15 at $15
+- **PSA 6**: 1 sale, newest 2023-08-20 at $32
+- **PSA 5**: 4 sales, newest 2025-12-18 at $41
+- **PSA 4**: 2 sales, newest 2026-10-25 at $72
+- **PSA 1**: 4 sales, newest 2026-11-09 at $153
+- **CGC 10**: 7 sales, newest 2026-10-09 at $650
+- **CGC 9**: 5 sales, newest 2026-09-13 at $223
+- **CGC 8.5**: 2 sales, newest 2026-12-06 at $240
+- **CGC 8**: 1 sale, newest 2024-11-03 at $20
+- **BGS 8.5**: 2 sales, newest 2026-09-15 at $218
+- **BGS Black Label 10**: 2 sales, newest 2025-03-30 at $1,667
+- **CGC 6.5**: 1 sale, newest 2026-04-12 at $12
+- **CGC 7.5**: 1 sale, newest 2026-08-23 at $90
+- **CGC Pristine 10**: 3 sales, newest 2026-02-19 at $575
+- **PSA 8.5**: 2 sales, newest 2026-05-02 at $190
 
 ## 2008 Bonds To the End of Time - Pt2 Japanese 1st Edition Flareon #11
 `flareon-japanese-bonds-to-end-of-time-1st-edition-11` · checked 2026-12-16 · -
@@ -51020,10 +51031,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 10**: 2 sales, newest 2025-05-18 at $690
 
 ## 2008 Pokémon Cry From the Mysterious Japanese Holo Giratina #NoNum
-`giratina-japanese-cry-from-mysterious-holo` · checked 2026-12-16 · -
+`giratina-japanese-cry-from-mysterious-holo` · checked 2026-12-19 · https://alt.xyz/itm/68207f82-a498-4a03-8da3-705980db2a10/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-03 at $930
-- **PSA 9**: 3 sales, newest 2026-12-08 at $130
+- **PSA 10**: 15 sales, newest 2026-12-03 at $930
+- **PSA 9**: 15 sales, newest 2026-12-08 at $130
+- **PSA 8**: 4 sales, newest 2026-08-23 at $80
+- **PSA 7**: 1 sale, newest 2023-06-06 at $15
+- **BGS 9**: 1 sale, newest 2021-11-30 at $50
 
 ## 2008 Pokémon D & P La St/Prv/Ter Champ Staff Dragonair #52
 `dragonair-d-p-staff-52` · checked 2026-12-16 · https://alt.xyz/itm/12ab5605-5e80-4b55-a474-38268fabb6a4/sold
