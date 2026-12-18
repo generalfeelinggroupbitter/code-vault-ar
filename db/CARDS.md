@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 366104 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 366117 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -68251,10 +68251,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-09-13 at $38
 
 ## 2010 Pokémon Heartgold and Soulsilver Reverse Holo Feraligatr #20
-`feraligatr-reverse-holo-20` · checked 2026-12-17 · https://alt.xyz/itm/69b7b7ea-4136-4f87-a5f6-ddc33d7a9f8f/sold
+`feraligatr-reverse-holo-20` · checked 2026-12-19 · https://alt.xyz/itm/69b7b7ea-4136-4f87-a5f6-ddc33d7a9f8f/sold, https://alt.xyz/itm/5b6c08a6-4c87-4e3e-91ac-fbb9932debb6/sold
 
-- **CGC 9**: 2 sales, newest 2026-10-08 at $150
-- **CGC 8.5**: 1 sale, newest 2026-12-15 at $75
+- **PSA 9**: 3 sales, newest 2026-03-22 at $750
+- **PSA 8**: 2 sales, newest 2026-03-26 at $37
+- **CGC 9**: 5 sales, newest 2026-11-10 at $46
+- **CGC 8.5**: 1 sale, newest 2026-01-08 at $13
+- **CGC 8**: 1 sale, newest 2026-08-30 at $36
+- **CGC 6**: 1 sale, newest 2026-07-08 at $25
 
 ## 2010 Pokémon Heartgold and Soulsilver Reverse Holo Gyarados #4
 `gyarados-reverse-holo-4` · checked 2026-12-18 · https://alt.xyz/itm/2f131e62-9dc0-42d1-be32-0bf74c9c9c60/sold, https://alt.xyz/itm/618dbe2d-0f73-4da4-bad5-a62256d0c2bc/sold
@@ -69896,10 +69900,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8.5**: 1 sale, newest 2026-06-07 at $170
 
 ## 2010 Pokémon Heartgold Soulsilver Spanish Raichu #10
-`raichu-spanish-10` · checked 2026-12-17 · https://alt.xyz/itm/c23c8948-feb3-4907-9fe0-95eb42fd707f/sold
+`raichu-spanish-10` · checked 2026-12-19 · https://alt.xyz/itm/c23c8948-feb3-4907-9fe0-95eb42fd707f/sold, https://alt.xyz/itm/1b62eda7-e380-4a9a-a2f3-7253dd4aff32/sold
 
 - **CGC 9.5**: 1 sale, newest 2026-11-16 at $150
-- **CGC 8.5**: 1 sale, newest 2026-09-29 at $55
+- **CGC 8.5**: 3 sales, newest 2026-09-29 at $55
+- **CGC 8**: 1 sale, newest 2025-05-31 at $27
 
 ## 2010 Pokémon Heartgold Soulsilver Spanish Wobbuffet #13
 `wobbuffet-spanish-13` · checked 2026-12-18 · https://alt.xyz/itm/591fba1f-f4d2-40b6-9d64-432126e485bb/sold, https://alt.xyz/itm/d05c68ed-cd24-4951-b6c2-b91d415e33aa/sold
