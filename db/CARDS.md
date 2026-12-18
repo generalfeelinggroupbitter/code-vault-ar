@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 361607 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 361644 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -65958,10 +65958,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 2 sales, newest 2025-03-30 at $1,980
 
 ## 2010 Pokémon Black and White Japanese Promo Dragon Blast Dragon Blade Booster Box Purchase Ninetales #123BWP
-`ninetales-japanese-dragon-blast-dragon-blade-booster-box-purchase-promo-123` · checked 2026-12-17 · https://alt.xyz/itm/7236fd48-14ce-4524-969a-91716016bfe5/sold
+`ninetales-japanese-dragon-blast-dragon-blade-booster-box-purchase-promo-123` · checked 2026-12-18 · https://alt.xyz/itm/7236fd48-14ce-4524-969a-91716016bfe5/sold, https://alt.xyz/itm/0dd2daf5-e98f-4155-bc3b-006d6c0490cb/sold
 
-- **PSA 10**: 1 sale, newest 2026-09-20 at $630
-- **PSA 9**: 2 sales, newest 2026-11-06 at $190
+- **PSA 10**: 16 sales, newest 2026-09-20 at $630
+- **PSA 9**: 16 sales, newest 2026-11-06 at $190
+- **PSA 8**: 2 sales, newest 2026-02-07 at $54
+- **PSA 7**: 1 sale, newest 2023-06-21 at $20
+- **PSA 4**: 1 sale, newest 2023-06-18 at $11
 
 ## 2010 Pokémon Black and White Japanese Promos Corocoro Haxorus #121BWP
 `haxorus-japanese-promo-121` · checked 2026-12-18 · https://alt.xyz/itm/e362fc19-83d1-4dfb-aa2d-5e915188299b/sold, https://alt.xyz/itm/25683694-43b6-4219-a22c-ba1189c44362/sold
@@ -70094,9 +70097,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-10-06 at $235
 
 ## 2010 Pokémon Japanese Reviving Legends 1st Edition Togekiss-Reverse Foil #61
-`togekiss-reverse-foil-japanese-reviving-legends-1st-edition-reverse-holo-61` · checked 2026-12-17 · https://alt.xyz/itm/2cca1606-4b2c-4377-b7ef-7c9dd0e04311/sold
+`togekiss-reverse-foil-japanese-reviving-legends-1st-edition-reverse-holo-61` · checked 2026-12-18 · https://alt.xyz/itm/2cca1606-4b2c-4377-b7ef-7c9dd0e04311/sold, https://alt.xyz/itm/50faab23-1263-4242-8e8d-db4ade93b0d0/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-06 at $300
+- **PSA 10**: 4 sales, newest 2026-12-06 at $300
+- **PSA 9**: 2 sales, newest 2026-06-07 at $55
 
 ## 2010 Pokémon Japanese Reviving Legends 1st Edition Vaporeon Reverse Foil #16
 `vaporeon-reverse-foil-japanese-reviving-legends-1st-edition-reverse-holo-16` · checked 2026-12-18 · https://alt.xyz/itm/d772145e-ebc6-4bc8-8ca1-784bb7e12767/sold, https://alt.xyz/itm/77d91532-19e8-4d42-b5fc-e899b5d75132/sold

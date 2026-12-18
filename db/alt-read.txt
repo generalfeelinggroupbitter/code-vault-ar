@@ -9242,3 +9242,5 @@ lugia-legend-spanish-113 | ONEREAD-DONE | 2026-12-18 | replaced 4 sales (last 12
 zangoose-japanese-promo-holo-56 | ONEREAD-DONE | 2026-12-18 | replaced 11 sales (last 12 months + Alt's span per grade) with 45 from Alt; pop 13 grades
 haunter-hs-triumphant-reverse-holo-35 | ONEREAD-DONE | 2026-12-18 | replaced 3 sales (last 12 months + Alt's span per grade) with 20 from Alt; pop 14 grades
 dialga-legend-palkia-japanese-clash-at-summit-1st-edition-73 | ONEREAD-DONE | 2026-12-18 | replaced 9 sales (last 12 months + Alt's span per grade) with 55 from Alt; pop 27 grades
+togekiss-reverse-foil-japanese-reviving-legends-1st-edition-reverse-holo-61 | ONEREAD-DONE | 2026-12-18 | replaced 2 sales (last 12 months + Alt's span per grade) with 6 from Alt; pop 4 grades
+ninetales-japanese-dragon-blast-dragon-blade-booster-box-purchase-promo-123 | ONEREAD-DONE | 2026-12-18 | replaced 3 sales (last 12 months + Alt's span per grade) with 36 from Alt; pop 6 grades
