@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 366182 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 366206 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -68698,10 +68698,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 5**: 1 sale, newest 2025-01-28 at $25
 
 ## 2010 Pokémon Heartgold and Soulsilver Undaunted Burned Tower #71
-`burned-tower-undaunted-71` · checked 2026-12-17 · https://alt.xyz/itm/3524c651-466a-46ac-8720-db095abc715e/sold
+`burned-tower-undaunted-71` · checked 2026-12-19 · https://alt.xyz/itm/3524c651-466a-46ac-8720-db095abc715e/sold, https://alt.xyz/itm/c69f48ba-2cd4-42fb-895f-124acd0cf38d/sold
 
-- **PSA 8**: 1 sale, newest 2026-10-05 at $58
+- **PSA 9**: 4 sales, newest 2026-02-07 at $27
+- **PSA 8**: 4 sales, newest 2026-10-05 at $58
+- **PSA 7**: 1 sale, newest 2025-09-10 at $35
+- **CGC 10**: 1 sale, newest 2025-04-15 at $40
+- **CGC 8.5**: 8 sales, newest 2026-10-14 at $22
 - **BGS 9**: 1 sale, newest 2026-12-06 at $138
+- **CGC 7.5**: 1 sale, newest 2026-10-25 at $7
+- **CGC Authentic**: 2 sales, newest 2026-03-08 at $320
 
 ## 2010 Pokémon Heartgold and Soulsilver Undaunted Crosshatch '11 Pokémon League Holo Houndoom #5
 `houndoom-undaunted-holo-5` · checked 2026-12-18 · https://alt.xyz/itm/8042f3db-8c18-42c8-bb45-37879ea661b9/sold, https://alt.xyz/itm/73bd50ce-4461-4941-b384-0244ab42964f/sold, https://alt.xyz/itm/18b17751-70de-4c5d-8dea-1ff720935d35/sold, https://alt.xyz/itm/4e0acff1-3047-40ab-ab85-73dcbbdc32ca/sold
@@ -70306,10 +70312,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 1 sale, newest 2026-11-04 at $51
 
 ## 2010 Pokémon Hs Unleashed Reverse Holo Metagross #4
-`metagross-hs-unleashed-reverse-holo-4` · checked 2026-12-17 · https://alt.xyz/itm/2bdb4c4d-6368-41ee-aaca-1072f3fe121c/sold
+`metagross-hs-unleashed-reverse-holo-4` · checked 2026-12-19 · https://alt.xyz/itm/2bdb4c4d-6368-41ee-aaca-1072f3fe121c/sold, https://alt.xyz/itm/8724c26c-5e42-4fdc-bbde-40feba684a36/sold
 
-- **PSA 8**: 1 sale, newest 2026-10-24 at $138
+- **PSA 10**: 1 sale, newest 2025-05-09 at $97
+- **PSA 9**: 1 sale, newest 2025-02-20 at $40
+- **PSA 8**: 2 sales, newest 2026-10-24 at $138
 - **PSA 7**: 1 sale, newest 2026-11-15 at $100
+- **CGC 9**: 1 sale, newest 2026-09-27 at $32
 
 ## 2010 Pokémon Hs Unleashed Reverse Holo Plusle #36
 `plusle-hs-unleashed-reverse-holo-36` · checked 2026-12-19 · https://alt.xyz/itm/10f786e6-5c29-4002-a4bd-6351439c0a68/sold, https://alt.xyz/itm/7b291151-e85d-4cff-be07-f9b73aa7ba8b/sold
