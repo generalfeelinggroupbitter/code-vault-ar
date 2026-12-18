@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 358180 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 358233 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -69515,9 +69515,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-05 at $350
 
 ## 2010 Pokémon Japanese Clash At the Summit Machamp #45
-`machamp-japanese-clash-at-summit-45` · checked 2026-12-17 · https://alt.xyz/itm/c025c33f-28f7-41d5-ab30-60f853031ccd/sold
+`machamp-japanese-clash-at-summit-45` · checked 2026-12-18 · https://alt.xyz/itm/c025c33f-28f7-41d5-ab30-60f853031ccd/sold, https://alt.xyz/itm/ffb4d203-e8a9-474c-87ad-76912bf1de7d/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-29 at $605
+- **PSA 10**: 4 sales, newest 2026-11-29 at $605
+- **PSA 9**: 5 sales, newest 2026-06-28 at $271
+- **PSA 7**: 1 sale, newest 2023-03-26 at $18
+- **CGC Pristine 10**: 1 sale, newest 2026-09-22 at $1,566
 
 ## 2010 Pokémon Japanese Clash At the Summit Reverse Foil 1st Edition Machop #42
 `machop-japanese-clash-at-summit-1st-edition-reverse-holo-42` · checked 2026-12-17 · https://alt.xyz/itm/271cc01c-9a3b-4767-b70a-f67cf2f956b0/sold
@@ -70946,10 +70949,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2026-11-08 at $59
 
 ## 2010 Tyranitar Constructed Starter Deck Japanese 1st Edition Holo Tyranitar #9
-`tyranitar-japanese-constructed-starter-deck-1st-edition-holo-9` · checked 2026-12-17 · https://alt.xyz/itm/9d231051-cac5-4c21-a1f2-559f0a779aad/sold
+`tyranitar-japanese-constructed-starter-deck-1st-edition-holo-9` · checked 2026-12-18 · https://alt.xyz/itm/9d231051-cac5-4c21-a1f2-559f0a779aad/sold, https://alt.xyz/itm/107c7755-44c0-4bf7-8043-163cf13ee39a/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-06 at $1,525
-- **PSA 9**: 1 sale, newest 2026-10-23 at $550
+- **PSA 10**: 16 sales, newest 2026-12-06 at $1,525
+- **PSA 9**: 15 sales, newest 2026-10-23 at $550
+- **PSA 8**: 8 sales, newest 2026-09-14 at $65
+- **PSA 7**: 2 sales, newest 2024-05-19 at $16
+- **PSA 6**: 2 sales, newest 2026-06-26 at $45
+- **PSA 4**: 1 sale, newest 2024-06-16 at $18
+- **PSA 1**: 2 sales, newest 2026-09-06 at $75
+- **CGC 10**: 1 sale, newest 2024-04-14 at $49
+- **CGC 9**: 4 sales, newest 2026-09-13 at $151
 
 ## 2010 Tyranitar Constructed Starter Deck Japanese Holo Houndoom #8
 `houndoom-japanese-tyranitar-constructed-starter-deck-holo-8` · checked 2026-12-17 · https://alt.xyz/itm/4f1cd8f2-a5e5-4a7d-b4ab-05eeb2c8342f/sold
