@@ -9769,3 +9769,5 @@ arcanine-japanese-bonds-to-end-of-time-10 | ONEREAD-DONE | 2026-12-19 | replaced
 eevee-majestic-dawn-reverse-holo-63 | ONEREAD-DONE | 2026-12-19 | replaced 6 sales (last 12 months + Alt's span per grade) with 27 from Alt; pop 15 grades
 magnezone-lv-x-japanese-temple-of-anger-1st-edition | ONEREAD-DONE | 2026-12-19 | replaced 12 sales (last 12 months + Alt's span per grade) with 35 from Alt; pop 7 grades
 espeon-4-japanese-gallade-half-deck-1st-edition-6 | ONEREAD-DONE | 2026-12-19 | replaced 7 sales (last 12 months + Alt's span per grade) with 29 from Alt; pop 14 grades
+regigigas-legends-awakened-reverse-holo-37 | ONEREAD-DONE | 2026-12-19 | replaced 2 sales (last 12 months + Alt's span per grade) with 14 from Alt; pop 19 grades
+turtwig-japanese-promo-117 | ONEREAD-DONE | 2026-12-19 | replaced 2 sales (last 12 months + Alt's span per grade) with 19 from Alt; pop 9 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 367757 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 367786 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -49987,9 +49987,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-16 at $500
 
 ## 2008 Diamond & Pearl Promos Japanese Collection Challenge: Jr Stamp Rally Turtwig #117
-`turtwig-japanese-promo-117` · checked 2026-12-16 · -
+`turtwig-japanese-promo-117` · checked 2026-12-19 · https://alt.xyz/itm/81c503b1-6fd2-4c4f-92e1-27eba4aba0a6/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-05 at $850
+- **PSA 10**: 10 sales, newest 2026-11-05 at $850
+- **PSA 9**: 6 sales, newest 2026-10-29 at $90
+- **PSA 8**: 1 sale, newest 2026-06-30 at $26
+- **CGC 8.5**: 1 sale, newest 2025-11-20 at $11
+- **CGC 8**: 1 sale, newest 2024-06-26 at $26
 
 ## 2008 Diamond & Pearl Promos Japanese Collection Challenge: Trade Please Dp Event Buneary #115
 `buneary-japanese-promo-115` · checked 2026-12-16 · https://alt.xyz/itm/bf919dc1-97cb-41a7-89a0-97c33d913ca3/sold
@@ -54076,9 +54080,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2024-06-21 at $11
 
 ## 2008 Pokémon Diamond and Pearl Legends Awakened Reverse Holo Regigigas #37
-`regigigas-legends-awakened-reverse-holo-37` · checked 2026-12-16 · -
+`regigigas-legends-awakened-reverse-holo-37` · checked 2026-12-19 · https://alt.xyz/itm/6420f50c-ebb5-46fc-ae89-9ff380f3d07b/sold
 
-- **PSA 9**: 2 sales, newest 2026-11-12 at $858
+- **PSA 9**: 9 sales, newest 2026-11-12 at $858
+- **PSA 8**: 1 sale, newest 2025-10-29 at $10
+- **PSA 7**: 2 sales, newest 2026-09-10 at $31
+- **CGC 8**: 1 sale, newest 2026-07-21 at $13
+- **BGS 9**: 1 sale, newest 2026-02-01 at $12
 
 ## 2008 Pokémon Diamond and Pearl Legends Awakened Reverse Holo Regirock #38
 `regirock-legends-awakened-reverse-holo-38` · checked 2026-12-16 · https://alt.xyz/itm/ce50d665-ef23-4d8d-8a0e-058e333b909d/sold
