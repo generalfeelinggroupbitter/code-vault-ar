@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 361644 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 361769 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -66684,13 +66684,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-09-22 at $250
 
 ## 2010 Pokémon Heartgold & Soulsilver Cracked Ice-Stage 1 Blisters Ninetales #7
-`ninetales-cracked-ice-7` · checked 2026-12-17 · https://alt.xyz/itm/09d5d1ab-41ee-41ca-b20d-7e8e0e81f13a/sold
+`ninetales-cracked-ice-7` · checked 2026-12-18 · https://alt.xyz/itm/09d5d1ab-41ee-41ca-b20d-7e8e0e81f13a/sold, https://alt.xyz/itm/673a39a2-c9f9-4cd6-b701-d83e9a2987e2/sold
 
-- **PSA 8**: 1 sale, newest 2026-11-12 at $600
-- **PSA 7**: 2 sales, newest 2026-11-21 at $380
-- **PSA 5**: 2 sales, newest 2026-10-01 at $113
-- **CGC 8.5**: 1 sale, newest 2026-11-11 at $235
-- **CGC 7**: 1 sale, newest 2026-10-16 at $99
+- **PSA 9**: 14 sales, newest 2026-11-20 at $1,000
+- **PSA 8**: 16 sales, newest 2026-10-05 at $200
+- **PSA 7**: 10 sales, newest 2026-11-30 at $142
+- **PSA 6**: 3 sales, newest 2026-07-08 at $35
+- **PSA 5**: 3 sales, newest 2026-05-20 at $31
+- **PSA 3**: 1 sale, newest 2026-02-17 at $9
+- **CGC 10**: 1 sale, newest 2024-05-12 at $24
+- **CGC 9**: 7 sales, newest 2026-10-18 at $299
+- **CGC 8.5**: 12 sales, newest 2026-09-30 at $75
+- **CGC 8**: 3 sales, newest 2026-03-12 at $40
+- **CGC 7**: 1 sale, newest 2024-10-20 at $12
+- **CGC 6**: 1 sale, newest 2026-11-15 at $29
+- **CGC 6.5**: 2 sales, newest 2025-10-10 at $70
+- **CGC 7.5**: 2 sales, newest 2026-03-08 at $34
+- **CGC Authentic**: 1 sale, newest 2026-07-16 at $110
+- **PSA Authentic**: 5 sales, newest 2026-02-01 at $186
 
 ## 2010 Pokémon Heartgold & Soulsilver Fisherman-Reverse Foil #92
 `fisherman-reverse-foil-reverse-holo-92` · checked 2026-12-18 · https://alt.xyz/itm/c17b4281-0cf0-4dd6-8d49-db566f9dbc24/sold, https://alt.xyz/itm/9440b723-2103-42ca-ae6c-46d9989bcd54/sold
@@ -68033,13 +68044,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-12-12 at $68
 
 ## 2010 Pokémon Heartgold and Soulsilver Reviving Legends Japanese 1st Edition Entei/Raikou Legend #64
-`entei-raikou-legend-japanese-reviving-legends-1st-edition-64` · checked 2026-12-17 · https://alt.xyz/itm/54bb718e-acb6-439b-9a80-7f78b50656c5/sold
+`entei-raikou-legend-japanese-reviving-legends-1st-edition-64` · checked 2026-12-18 · https://alt.xyz/itm/54bb718e-acb6-439b-9a80-7f78b50656c5/sold, https://alt.xyz/itm/0773787f-810c-4e07-9f99-2a56f9b2c13a/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-19 at $460
-- **PSA 9**: 7 sales, newest 2026-12-10 at $103
-- **PSA 8**: 1 sale, newest 2026-10-12 at $205
-- **PSA 7**: 2 sales, newest 2026-11-15 at $57
-- **PSA 6**: 1 sale, newest 2026-11-28 at $66
+- **PSA 10**: 15 sales, newest 2026-11-19 at $460
+- **PSA 9**: 16 sales, newest 2026-12-10 at $103
+- **PSA 8**: 11 sales, newest 2026-10-12 at $205
+- **PSA 7**: 5 sales, newest 2026-11-15 at $57
+- **PSA 6**: 4 sales, newest 2026-11-28 at $66
+- **PSA 5**: 1 sale, newest 2026-02-14 at $30
+- **PSA 4**: 2 sales, newest 2026-08-31 at $70
+- **PSA 2**: 2 sales, newest 2026-05-13 at $41
+- **CGC 10**: 4 sales, newest 2025-11-27 at $92
+- **CGC 5.5**: 1 sale, newest 2026-07-28 at $64
+- **CGC 6**: 1 sale, newest 2026-06-15 at $73
+- **CGC 7.5**: 1 sale, newest 2025-01-12 at $25
+- **CGC Pristine 10**: 1 sale, newest 2026-04-05 at $372
 
 ## 2010 Pokémon Heartgold and Soulsilver Reviving Legends Japanese 1st Edition Holo Kingdra #15
 `kingdra-japanese-reviving-legends-1st-edition-holo-15` · checked 2026-12-18 · https://alt.xyz/itm/13e67d93-256b-4f79-b8d1-b3615516aff4/sold, https://alt.xyz/itm/7706c6b7-22d1-41a1-96eb-8b50c702b9dd/sold
