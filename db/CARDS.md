@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 366296 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 366307 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -66827,10 +66827,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-10-08 at $1,895
 
 ## 2010 Pokémon Heartgold & Soulsilver Ariados #15
-`ariados-15` · checked 2026-12-17 · https://alt.xyz/itm/826b5df9-ba9e-45c4-a8ed-3fb881da8c56/sold
+`ariados-15` · checked 2026-12-19 · https://alt.xyz/itm/826b5df9-ba9e-45c4-a8ed-3fb881da8c56/sold, https://alt.xyz/itm/4bcb079d-684e-4539-85db-e48ae1ba4d11/sold
 
-- **PSA 8**: 1 sale, newest 2026-11-08 at $57
-- **CGC 10**: 1 sale, newest 2026-10-28 at $120
+- **PSA 9**: 2 sales, newest 2023-03-11 at $18
+- **PSA 8**: 3 sales, newest 2026-11-08 at $57
+- **CGC 10**: 3 sales, newest 2026-10-28 at $120
 
 ## 2010 Pokémon Heartgold & Soulsilver Clefable #3
 `clefable-3` · checked 2026-12-18 · https://alt.xyz/itm/42a1200b-5b7a-4234-9eb0-eb1b21361628/sold, https://alt.xyz/itm/cfbf5e47-7c6d-45dd-af3d-938521701045/sold
@@ -69552,10 +69553,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-08-23 at $259
 
 ## 2010 Pokémon Heartgold Soulsilver German Typhlosion Prime Holo R #110
-`typhlosion-prime-holo-r-german-holo-110` · checked 2026-12-17 · https://alt.xyz/itm/2f99fd82-6ab6-4e21-ac33-83df0514cc18/sold
+`typhlosion-prime-holo-r-german-holo-110` · checked 2026-12-19 · https://alt.xyz/itm/2f99fd82-6ab6-4e21-ac33-83df0514cc18/sold, https://alt.xyz/itm/53cf2141-55cd-4cfd-873b-681b8fdc2706/sold
 
-- **PSA 6**: 1 sale, newest 2026-09-27 at $89
+- **PSA 9**: 1 sale, newest 2024-01-22 at $95
+- **PSA 8**: 2 sales, newest 2026-08-09 at $169
+- **PSA 6**: 2 sales, newest 2026-09-27 at $89
 - **CGC 9**: 1 sale, newest 2026-12-13 at $122
+- **BGS 8.5**: 1 sale, newest 2026-05-03 at $76
 
 ## 2010 Pokémon Heartgold Soulsilver Grass Energy #115
 `grass-energy-115` · checked 2026-12-18 · https://alt.xyz/itm/c026ff50-175c-48b2-b086-aecf1f037bae/sold, https://alt.xyz/itm/f727d144-4db1-4a18-aa7f-464c665e5ea2/sold

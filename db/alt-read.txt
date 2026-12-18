@@ -9440,3 +9440,5 @@ magmortar-hs-unleashed-reverse-holo-2 | ONEREAD-DONE | 2026-12-19 | replaced 3 s
 vaporeon-undaunted-41 | ONEREAD-DONE | 2026-12-19 | replaced 5 sales (last 12 months + Alt's span per grade) with 25 from Alt; pop 23 grades
 golduck-hs-triumphant-reverse-holo-22 | ONEREAD-DONE | 2026-12-19 | replaced 4 sales (last 12 months + Alt's span per grade) with 12 from Alt; pop 13 grades
 drapion-hs-triumphant-holo-4 | ONEREAD-DONE | 2026-12-19 | replaced 4 sales (last 12 months + Alt's span per grade) with 53 from Alt; pop 16 grades
+typhlosion-prime-holo-r-german-holo-110 | ONEREAD-DONE | 2026-12-19 | replaced 2 sales (last 12 months + Alt's span per grade) with 7 from Alt; pop 15 grades
+ariados-15 | ONEREAD-DONE | 2026-12-19 | replaced 2 sales (last 12 months + Alt's span per grade) with 8 from Alt; pop 9 grades
