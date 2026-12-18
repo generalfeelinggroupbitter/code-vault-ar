@@ -9359,3 +9359,5 @@ ninetales-reverse-foil-reverse-holo-7 | ONEREAD-DONE | 2026-12-18 | replaced 2 s
 purrloin-japanese-promo-149 | ONEREAD-DONE | 2026-12-18 | replaced 3 sales (last 12 months + Alt's span per grade) with 31 from Alt; pop 7 grades
 legend-box-japanese-reviving-legends-release-tournament-promo-holo-51 | ONEREAD-DONE | 2026-12-18 | replaced 3 sales (last 12 months + Alt's span per grade) with 48 from Alt; pop 16 grades
 slowpoke-undaunted-reverse-holo-66 | ONEREAD-DONE | 2026-12-18 | replaced 12 sales (last 12 months + Alt's span per grade) with 47 from Alt; pop 23 grades
+aggron-japanese-summit-1st-edition-55 | ONEREAD-DONE | 2026-12-18 | replaced 6 sales (last 12 months + Alt's span per grade) with 53 from Alt; pop 21 grades
+togepi-undaunted-reverse-holo-70 | ONEREAD-DONE | 2026-12-18 | replaced 2 sales (last 12 months + Alt's span per grade) with 13 from Alt; pop 11 grades

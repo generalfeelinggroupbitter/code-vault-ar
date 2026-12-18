@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 364472 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 364530 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -69093,10 +69093,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-10-04 at $65
 
 ## 2010 Pokémon Heartgold and Soulsilver Undaunted Reverse Holo Togepi #70
-`togepi-undaunted-reverse-holo-70` · checked 2026-12-17 · https://alt.xyz/itm/8d7a4e49-4c70-4738-973c-b2fa1f44ea61/sold
+`togepi-undaunted-reverse-holo-70` · checked 2026-12-18 · https://alt.xyz/itm/8d7a4e49-4c70-4738-973c-b2fa1f44ea61/sold, https://alt.xyz/itm/b55d104e-5e57-4b3d-b3d5-5ca6c9d2f2fa/sold
 
+- **PSA 9**: 4 sales, newest 2024-07-25 at $40
 - **PSA 8**: 1 sale, newest 2026-10-11 at $249
-- **CGC 8**: 1 sale, newest 2026-10-25 at $67
+- **PSA 7**: 1 sale, newest 2026-08-21 at $30
+- **CGC 8.5**: 2 sales, newest 2026-09-27 at $43
+- **CGC 8**: 3 sales, newest 2026-10-25 at $67
+- **CGC 6.5**: 1 sale, newest 2025-05-05 at $6
+- **CGC 7.5**: 1 sale, newest 2026-08-30 at $22
 
 ## 2010 Pokémon Heartgold and Soulsilver Undaunted Togepi #70
 `togepi-undaunted-70` · checked 2026-12-17 · https://alt.xyz/itm/0167657a-ba8d-48c7-9286-e9fe48f12b37/sold
@@ -71911,11 +71916,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2025-01-05 at $76
 
 ## 2010 Summit Pokémon Clash At the 1st Edition Japanese Aggron #55
-`aggron-japanese-summit-1st-edition-55` · checked 2026-12-17 · https://alt.xyz/itm/9bddf9d0-0b01-4bf9-ad6a-3e1b88e32e2f/sold
+`aggron-japanese-summit-1st-edition-55` · checked 2026-12-18 · https://alt.xyz/itm/9bddf9d0-0b01-4bf9-ad6a-3e1b88e32e2f/sold, https://alt.xyz/itm/4a2da967-04ff-44a1-8f5e-c01bb9535085/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-15 at $216
-- **PSA 9**: 2 sales, newest 2026-11-25 at $92
-- **CGC 10**: 1 sale, newest 2026-10-14 at $70
+- **PSA 10**: 15 sales, newest 2026-11-15 at $216
+- **PSA 9**: 16 sales, newest 2026-11-25 at $92
+- **PSA 8**: 3 sales, newest 2026-06-14 at $36
+- **PSA 7**: 2 sales, newest 2026-09-19 at $35
+- **CGC 10**: 5 sales, newest 2026-10-14 at $70
+- **CGC 9.5**: 2 sales, newest 2025-01-19 at $16
+- **CGC 9**: 2 sales, newest 2026-12-14 at $40
+- **CGC 8**: 1 sale, newest 2026-11-15 at $12
+- **BGS 10**: 1 sale, newest 2024-10-02 at $105
+- **BGS 9**: 1 sale, newest 2024-04-07 at $62
+- **CGC 3.5**: 2 sales, newest 2026-08-11 at $8
+- **CGC Pristine 10**: 3 sales, newest 2026-12-11 at $225
 
 ## 2010 Summit Pokémon Clash At the 1st Edition Japanese Alph Lithograph #81
 `alph-lithograph-japanese-summit-1st-edition-81` · checked 2026-12-18 · https://alt.xyz/itm/259b7047-1a32-4c44-bf8d-27b52d37b3fc/sold, https://alt.xyz/itm/c8f4fc49-d2cf-4624-a5bb-75349fb91aec/sold
