@@ -9174,3 +9174,5 @@ psyduck-japanese-promo-167 | ONEREAD-DONE | 2026-12-18 | replaced 14 sales (last
 pikachu-undaunted-reverse-holo-61 | ONEREAD-DONE | 2026-12-18 | replaced 7 sales (last 12 months + Alt's span per grade) with 34 from Alt; pop 20 grades
 steelix-japanese-reviving-legends-1st-edition-holo-47 | ONEREAD-DONE | 2026-12-18 | replaced 37 sales (last 12 months + Alt's span per grade) with 68 from Alt; pop 27 grades
 psyduck-hs-triumphant-reverse-holo-74 | ONEREAD-DONE | 2026-12-18 | replaced 6 sales (last 12 months + Alt's span per grade) with 21 from Alt; pop 15 grades
+ho-oh-star-promo-holo-hgss01 | ONEREAD-DONE | 2026-12-18 | replaced 21 sales (last 12 months + Alt's span per grade) with 87 from Alt; pop 31 grades
+electrode-japanese-clash-at-summit-1st-edition-holo-27 | ONEREAD-DONE | 2026-12-18 | replaced 20 sales (last 12 months + Alt's span per grade) with 53 from Alt; pop 21 grades
