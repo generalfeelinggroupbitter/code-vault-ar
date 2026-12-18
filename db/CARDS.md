@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 362683 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 362690 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -69537,11 +69537,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-09-29 at $55
 
 ## 2010 Pokémon Heartgold Soulsilver Spanish Wobbuffet #13
-`wobbuffet-spanish-13` · checked 2026-12-17 · https://alt.xyz/itm/591fba1f-f4d2-40b6-9d64-432126e485bb/sold
+`wobbuffet-spanish-13` · checked 2026-12-18 · https://alt.xyz/itm/591fba1f-f4d2-40b6-9d64-432126e485bb/sold, https://alt.xyz/itm/d05c68ed-cd24-4951-b6c2-b91d415e33aa/sold
 
-- **PSA 10**: 1 sale, newest 2026-09-28 at $500
-- **PSA 9**: 1 sale, newest 2026-11-13 at $60
-- **PSA 8**: 1 sale, newest 2026-11-24 at $50
+- **PSA 10**: 2 sales, newest 2026-09-28 at $500
+- **PSA 9**: 3 sales, newest 2026-11-13 at $60
+- **PSA 8**: 3 sales, newest 2026-11-24 at $50
+- **CGC 8.5**: 1 sale, newest 2024-06-07 at $12
+- **CGC 7**: 1 sale, newest 2026-09-22 at $13
 
 ## 2010 Pokémon Heartgold Soulsilver Triumphant Holo Porygon Z #7
 `porygon-z-triumphant-holo-7` · checked 2026-12-18 · https://alt.xyz/itm/8bd9f0f9-ad2a-43ba-bb75-9ae9be9f76aa/sold, https://alt.xyz/itm/60f9306e-48d3-47e0-b1fe-f77998089ca5/sold
