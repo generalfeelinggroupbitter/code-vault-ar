@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 364947 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 365008 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -66478,10 +66478,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-11-27 at $1,625
 
 ## 2010 Pokémon Clash At the Summit Japanese 1st Edition Sharpedo #51
-`sharpedo-japanese-clash-at-summit-1st-edition-51` · checked 2026-12-17 · https://alt.xyz/itm/7c63e341-d286-40ba-91a0-95fbf0bcea94/sold
+`sharpedo-japanese-clash-at-summit-1st-edition-51` · checked 2026-12-18 · https://alt.xyz/itm/7c63e341-d286-40ba-91a0-95fbf0bcea94/sold, https://alt.xyz/itm/30a9622d-1bd4-4a05-8ee1-db53aa56c534/sold
 
-- **PSA 10**: 3 sales, newest 2026-09-27 at $168
-- **PSA 9**: 1 sale, newest 2026-11-29 at $111
+- **PSA 10**: 11 sales, newest 2026-09-27 at $213
+- **PSA 9**: 4 sales, newest 2026-11-29 at $111
 
 ## 2010 Pokémon Clash At the Summit Japanese 1st Edition Twins #78
 `twins-japanese-clash-at-summit-1st-edition-78` · checked 2026-12-18 · https://alt.xyz/itm/7a4c0608-307a-43c3-9175-635617eae21b/sold, https://alt.xyz/itm/d92b2ec2-12f0-42d4-9762-7180ecd1f5c9/sold
@@ -71435,10 +71435,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 2 sales, newest 2025-12-27 at $711
 
 ## 2010 Pokémon Reviving Legends Japanese 1st Edition Jolteon #17
-`jolteon-japanese-reviving-legends-1st-edition-17` · checked 2026-12-17 · https://alt.xyz/itm/1da89018-eafe-4f47-8a6c-945c46df4920/sold
+`jolteon-japanese-reviving-legends-1st-edition-17` · checked 2026-12-18 · https://alt.xyz/itm/1da89018-eafe-4f47-8a6c-945c46df4920/sold, https://alt.xyz/itm/52cb3e4d-87d0-4d87-895c-87454fd9bb04/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-12 at $217
-- **PSA 9**: 1 sale, newest 2026-11-29 at $51
+- **PSA 10**: 16 sales, newest 2026-12-12 at $217
+- **PSA 9**: 16 sales, newest 2026-12-06 at $41
+- **PSA 8**: 1 sale, newest 2026-10-23 at $35
+- **PSA 7**: 1 sale, newest 2023-10-17 at $14
+- **PSA 5**: 3 sales, newest 2025-07-12 at $15
+- **CGC 10**: 8 sales, newest 2026-08-02 at $23
+- **CGC 9**: 5 sales, newest 2025-10-19 at $10
+- **CGC 7**: 2 sales, newest 2026-02-20 at $14
 
 ## 2010 Pokémon Reviving Legends Japanese 1st Edition Lanturn #20
 `lanturn-japanese-reviving-legends-1st-edition-20` · checked 2026-12-18 · https://alt.xyz/itm/cf262860-9b30-4012-b14e-30cd8bad5add/sold, https://alt.xyz/itm/7acf4af4-9c1e-42c7-8afd-9c3ede453cd7/sold

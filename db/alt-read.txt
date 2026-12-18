@@ -9379,3 +9379,5 @@ steelix-japanese-constructed-standard-deck-1st-edition-7 | ONEREAD-DONE | 2026-1
 oddish-reverse-foil-japanese-reviving-legends-1st-edition-reverse-holo-1 | ONEREAD-DONE | 2026-12-18 | replaced 2 sales (last 12 months + Alt's span per grade) with 5 from Alt; pop 3 grades
 fighting-energy-120 | ONEREAD-DONE | 2026-12-18 | replaced 2 sales (last 12 months + Alt's span per grade) with 27 from Alt; pop 18 grades
 cubone-japanese-clash-at-summit-1st-edition-46 | ONEREAD-DONE | 2026-12-18 | replaced 2 sales (last 12 months + Alt's span per grade) with 25 from Alt; pop 13 grades
+jolteon-japanese-reviving-legends-1st-edition-17 | ONEREAD-DONE | 2026-12-18 | replaced 2 sales (last 12 months + Alt's span per grade) with 52 from Alt; pop 15 grades
+sharpedo-japanese-clash-at-summit-1st-edition-51 | ONEREAD-DONE | 2026-12-18 | replaced 4 sales (last 12 months + Alt's span per grade) with 15 from Alt; pop 5 grades
