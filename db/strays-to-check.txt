@@ -1306,3 +1306,6 @@ magnezone-japanese-lost-link-enhanced-expansion-pack-holo-11 | PSA 8 | $16 | 202
 raikou-suicune-legend-unleashed-92 | PSA 5 | $12 | 2022-03-20 | Alt-reported eBay (auction) | grade median $60 | OPEN
 forretress-undaunted-holo-3 | PSA 6 | $6 | 2025-06-08 | Alt-reported eBay (auction) | grade median $26 | OPEN
 forretress-undaunted-holo-3 | PSA 8 | $1 | 2022-12-18 | Alt-reported eBay (auction) | grade median $13 | OPEN
+spiritomb-arceus-holo-32 | CGC 10 | $4 | 2026-04-23 | Alt-reported eBay (auction) | grade median $21 | OPEN
+spiritomb-arceus-holo-32 | CGC 10 | $4 | 2025-10-01 | Alt-reported eBay (auction) | grade median $21 | OPEN
+spiritomb-arceus-holo-32 | CGC 8.5 | $1 | 2024-09-01 | Alt-reported eBay (auction) | grade median $12 | OPEN

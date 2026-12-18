@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 358049 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 358110 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -65686,12 +65686,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-12-13 at $163
 
 ## 2010 Arceus English Crosshatch Holo (Cross. Holo) Pokémon League Spiritomb #32
-`spiritomb-arceus-holo-32` · checked 2026-12-17 · https://alt.xyz/itm/8c271e01-c84d-4ce8-a4f7-c2fc7c189324/sold
+`spiritomb-arceus-holo-32` · checked 2026-12-18 · https://alt.xyz/itm/8c271e01-c84d-4ce8-a4f7-c2fc7c189324/sold, https://alt.xyz/itm/36013990-abcf-4c98-926c-0f16f1681d33/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-03 at $2,000
-- **PSA 9**: 1 sale, newest 2026-10-11 at $100
-- **PSA 8**: 1 sale, newest 2026-10-27 at $60
-- **CGC 10**: 1 sale, newest 2026-10-28 at $51
+- **PSA 10**: 4 sales, newest 2026-10-03 at $2,000
+- **PSA 9**: 3 sales, newest 2026-10-11 at $100
+- **PSA 8**: 10 sales, newest 2026-10-27 at $60
+- **PSA 6**: 1 sale, newest 2026-01-04 at $8
+- **CGC 10**: 11 sales, newest 2026-10-28 at $51
+- **CGC 9**: 2 sales, newest 2026-07-12 at $9
+- **CGC 8.5**: 4 sales, newest 2026-07-27 at $16
+- **CGC 8**: 2 sales, newest 2025-12-21 at $7
+- **CGC Pristine 10**: 7 sales, newest 2026-11-08 at $250
 
 ## 2010 Attack Pokémon Kids Dp 6 (2010) - Japanese Charizard #002
 `charizard-japanese-attack-kids-6-2010-2` · checked 2026-12-17 · https://alt.xyz/itm/9b510d7a-724f-49c3-a07b-f304031f87c9/sold
@@ -69601,9 +69606,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 1 sale, newest 2026-08-09 at $94
 
 ## 2010 Pokémon Japanese Reviving Legends 1st Edition Espeon-Reverse #24
-`espeon-reverse-japanese-reviving-legends-1st-edition-reverse-holo-24` · checked 2026-12-17 · https://alt.xyz/itm/8070f702-60c2-474d-b4a4-db0e3a3dafd5/sold
+`espeon-reverse-japanese-reviving-legends-1st-edition-reverse-holo-24` · checked 2026-12-18 · https://alt.xyz/itm/8070f702-60c2-474d-b4a4-db0e3a3dafd5/sold, https://alt.xyz/itm/6298e753-1c23-4723-b77a-fd94b4325850/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-13 at $817
+- **PSA 10**: 16 sales, newest 2026-12-13 at $817
+- **PSA 9**: 9 sales, newest 2026-08-28 at $300
+- **PSA 7**: 1 sale, newest 2025-04-10 at $26
 
 ## 2010 Pokémon Japanese Reviving Legends 1st Edition Muk-Reverse #23
 `muk-reverse-japanese-reviving-legends-1st-edition-reverse-holo-23` · checked 2026-12-17 · https://alt.xyz/itm/22ca1bc5-b53d-4933-ae7e-30b31cbaf81b/sold
