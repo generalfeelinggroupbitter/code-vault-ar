@@ -1300,3 +1300,6 @@ latios-star-promo-hgss11csm | PSA 7 | $8 | 2023-11-26 | Alt-reported eBay (aucti
 latios-star-promo-hgss11csm | PSA 7 | $14 | 2023-01-02 | Alt-reported eBay (auction) | grade median $124 | OPEN
 latios-star-promo-hgss11csm | PSA 5 | $7 | 2022-12-11 | Alt-reported eBay (auction) | grade median $32 | OPEN
 scizor-undaunted-reverse-holo-7 | PSA 8 | $12 | 2024-12-26 | Alt-reported Alt (auction) | grade median $54 | OPEN
+psyduck-japanese-clash-at-summit-1st-edition-reverse-holo-15 | PSA 9 | $28 | 2025-10-29 | Alt-reported eBay (auction) | grade median $235 | OPEN
+magnezone-japanese-lost-link-enhanced-expansion-pack-holo-11 | PSA 9 | $10 | 2025-06-08 | Alt-reported eBay (auction) | grade median $79 | OPEN
+magnezone-japanese-lost-link-enhanced-expansion-pack-holo-11 | PSA 8 | $16 | 2023-05-07 | Alt-reported eBay (auction) | grade median $70 | OPEN

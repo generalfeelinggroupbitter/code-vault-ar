@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 357830 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 357871 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -66280,11 +66280,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-12-03 at $239
 
 ## 2010 Pokémon Clash At the Summit Japanese 1st Edition Reverse Foil Psyduck #15
-`psyduck-japanese-clash-at-summit-1st-edition-reverse-holo-15` · checked 2026-12-17 · https://alt.xyz/itm/b8f1e7f8-4bd5-423a-9d1c-63409c427192/sold
+`psyduck-japanese-clash-at-summit-1st-edition-reverse-holo-15` · checked 2026-12-18 · https://alt.xyz/itm/b8f1e7f8-4bd5-423a-9d1c-63409c427192/sold, https://alt.xyz/itm/2372fdf2-604a-4984-be5e-30b96d2df7e1/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-29 at $1,125
-- **PSA 9**: 2 sales, newest 2026-11-12 at $232
-- **PSA 7**: 1 sale, newest 2026-11-08 at $167
+- **PSA 10**: 9 sales, newest 2026-11-29 at $1,125
+- **PSA 9**: 8 sales, newest 2026-11-12 at $232
+- **PSA 8**: 4 sales, newest 2026-05-17 at $199
+- **PSA 7**: 2 sales, newest 2026-11-08 at $167
 
 ## 2010 Pokémon Clash At the Summit Japanese 1st Edition Reverse Holo Celebi #7
 `celebi-japanese-clash-at-summit-1st-edition-reverse-holo-7` · checked 2026-12-18 · https://alt.xyz/itm/c0442f2c-0b4f-42d5-93ed-5bae8aa747a1/sold, https://alt.xyz/itm/b4bd07dc-c601-4ed6-b326-193478693f57/sold
@@ -70007,10 +70008,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2024-11-15 at $125
 
 ## 2010 Pokémon Lost Link Enhanced Expansion Pack Japanese Holo Magnezone #011
-`magnezone-japanese-lost-link-enhanced-expansion-pack-holo-11` · checked 2026-12-17 · https://alt.xyz/itm/69005d3e-eb2b-4770-9431-f264d504ec41/sold
+`magnezone-japanese-lost-link-enhanced-expansion-pack-holo-11` · checked 2026-12-18 · https://alt.xyz/itm/69005d3e-eb2b-4770-9431-f264d504ec41/sold, https://alt.xyz/itm/4d8769be-6261-4bc4-a517-f71470a6aeba/sold
 
-- **PSA 10**: 7 sales, newest 2026-11-30 at $860
-- **PSA 9**: 3 sales, newest 2026-11-15 at $79
+- **PSA 10**: 14 sales, newest 2026-11-30 at $860
+- **PSA 9**: 15 sales, newest 2026-11-15 at $79
+- **PSA 8**: 3 sales, newest 2026-08-11 at $70
+- **PSA 7**: 1 sale, newest 2025-10-10 at $18
+- **CGC 9**: 1 sale, newest 2026-08-02 at $50
 
 ## 2010 Pokémon Lost Link Enhanced Expansion Pack Japanese Holo Pachirisu #012
 `pachirisu-japanese-lost-link-enhanced-expansion-pack-holo-12` · checked 2026-12-17 · https://alt.xyz/itm/719ec06d-bb1a-4259-b191-c256e4753876/sold
