@@ -9035,3 +9035,5 @@ kyogre-japanese-legendary-present-campaign-promo-holo-71 | ONEREAD-DONE | 2026-1
 gliscor-undaunted-holo-4 | ONEREAD-DONE | 2026-12-18 | replaced 5 sales (last 12 months + Alt's span per grade) with 51 from Alt; pop 15 grades
 jirachi-unleashed-holo-1 | ONEREAD-DONE | 2026-12-18 | replaced 9 sales (last 12 months + Alt's span per grade) with 69 from Alt; pop 22 grades
 altaria-hs-triumphant-holo-2 | ONEREAD-DONE | 2026-12-18 | replaced 15 sales (last 12 months + Alt's span per grade) with 70 from Alt; pop 22 grades
+gengar-japanese-legend-strength-pack-lost-link-holo-15 | ONEREAD-DONE | 2026-12-18 | replaced 31 sales (last 12 months + Alt's span per grade) with 91 from Alt; pop 31 grades
+tyranitar-japanese-constructed-standard-deck-1st-edition-9 | ONEREAD-DONE | 2026-12-18 | replaced 7 sales (last 12 months + Alt's span per grade) with 15 from Alt; pop 4 grades

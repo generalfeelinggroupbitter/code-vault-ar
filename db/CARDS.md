@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 354547 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 354615 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -69424,11 +69424,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-10-31 at $95
 
 ## 2010 Pokémon Japanese Tyranitar Constructed Standard Deck 1st Edition Tyranitar #9
-`tyranitar-japanese-constructed-standard-deck-1st-edition-9` · checked 2026-12-17 · https://alt.xyz/itm/0eed6138-dce0-4d8d-a08f-cdc61d14c743/sold, https://alt.xyz/itm/b776b263-8a7f-4635-a8f2-bd85b9656f25/sold
+`tyranitar-japanese-constructed-standard-deck-1st-edition-9` · checked 2026-12-18 · https://alt.xyz/itm/0eed6138-dce0-4d8d-a08f-cdc61d14c743/sold, https://alt.xyz/itm/b776b263-8a7f-4635-a8f2-bd85b9656f25/sold, https://alt.xyz/itm/a4c524ee-2c6c-4446-8a1e-d5a674c3cc19/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-15 at $560
-- **PSA 9**: 2 sales, newest 2026-10-23 at $138
-- **BBlack Label 10**: 1 sale, newest 2026-10-15 at $9,648
+- **PSA 10**: 10 sales, newest 2026-12-15 at $560
+- **PSA 9**: 4 sales, newest 2026-10-23 at $138
+- **PSA 7**: 1 sale, newest 2023-09-21 at $16
 
 ## 2010 Pokémon Japanese Tyranitar Constructed Standard Deck Constructed Standard Dk. Larvitar #3
 `larvitar-japanese-tyranitar-constructed-standard-deck-3` · checked 2026-12-17 · https://alt.xyz/itm/0810afb3-ac0d-4a82-b3ea-83f59e84e692/sold
@@ -69576,17 +69576,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2026-11-08 at $110
 
 ## 2010 Pokémon Legend Strength Pack Lost Link Japanese Holo Gengar #015
-`gengar-japanese-legend-strength-pack-lost-link-holo-15` · checked 2026-12-17 · https://alt.xyz/itm/f98e3b53-c9ad-487d-a1b2-a871c00804ba/sold
+`gengar-japanese-legend-strength-pack-lost-link-holo-15` · checked 2026-12-18 · https://alt.xyz/itm/f98e3b53-c9ad-487d-a1b2-a871c00804ba/sold, https://alt.xyz/itm/1e82bd67-f8d1-448f-82c1-023d0c6d9cc9/sold
 
-- **PSA 10**: 14 sales, newest 2026-12-10 at $6,300
-- **PSA 9**: 7 sales, newest 2026-12-03 at $1,081
-- **PSA 8**: 3 sales, newest 2026-11-22 at $492
-- **PSA 7**: 1 sale, newest 2026-10-18 at $685
-- **PSA 6**: 2 sales, newest 2026-11-05 at $312
-- **PSA 1**: 1 sale, newest 2026-11-18 at $550
-- **CGC 8**: 1 sale, newest 2026-09-21 at $476
-- **BGS 9**: 1 sale, newest 2026-11-05 at $848
+- **PSA 10**: 15 sales, newest 2026-12-10 at $6,300
+- **PSA 9**: 14 sales, newest 2026-12-03 at $1,081
+- **PSA 8**: 16 sales, newest 2026-11-22 at $492
+- **PSA 7**: 14 sales, newest 2026-10-18 at $685
+- **PSA 6**: 5 sales, newest 2026-11-05 at $312
+- **PSA 5**: 1 sale, newest 2026-09-06 at $1,025
+- **PSA 4**: 1 sale, newest 2025-10-18 at $168
+- **PSA 1**: 4 sales, newest 2026-11-18 at $550
+- **CGC 10**: 1 sale, newest 2026-09-13 at $3,799
+- **CGC 9.5**: 1 sale, newest 2025-02-16 at $271
+- **CGC 9**: 1 sale, newest 2025-05-25 at $234
+- **CGC 8.5**: 3 sales, newest 2025-05-27 at $199
+- **CGC 8**: 3 sales, newest 2026-09-21 at $476
+- **BGS 9**: 3 sales, newest 2026-11-05 at $848
 - **CGC 4**: 1 sale, newest 2026-11-08 at $156
+- **CGC 6**: 1 sale, newest 2025-08-13 at $154
+- **CGC 7.5**: 4 sales, newest 2025-11-01 at $210
+- **CGC Authentic**: 2 sales, newest 2026-04-19 at $204
+- **PSA 8.5**: 1 sale, newest 2025-07-31 at $400
 
 ## 2010 Pokémon Legend Strength Pack Lost Link Japanese Holo Mew #018
 `mew-japanese-legend-strength-pack-lost-link-holo-18` · checked 2026-12-17 · https://alt.xyz/itm/4985efce-fca3-4b1f-bac1-336d0f23467b/sold
