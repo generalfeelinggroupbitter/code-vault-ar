@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 356536 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 356665 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -65890,17 +65890,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 6.5**: 1 sale, newest 2023-10-29 at $59
 
 ## 2010 Pokémon Black and White Collection Japanese Foil Pikachu #56
-`pikachu-japanese-collection-56` · checked 2026-12-17 · https://alt.xyz/itm/6852f369-c93f-47d3-a9f4-29e9b41f05ac/sold, https://alt.xyz/itm/0fc40220-08a6-492e-aa2f-e1e8657f67e2/sold
+`pikachu-japanese-collection-56` · checked 2026-12-18 · https://alt.xyz/itm/6852f369-c93f-47d3-a9f4-29e9b41f05ac/sold, https://alt.xyz/itm/0fc40220-08a6-492e-aa2f-e1e8657f67e2/sold, https://alt.xyz/itm/3889721c-85d5-45ef-a5fd-ec2d01f98b19/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-10 at $2,521
-- **PSA 9**: 1 sale, newest 2026-12-15 at $416
-- **PSA 8**: 1 sale, newest 2026-12-04 at $385
-- **PSA 7**: 1 sale, newest 2026-10-13 at $147
-- **PSA 6**: 1 sale, newest 2026-11-29 at $107
-- **PSA 3**: 1 sale, newest 2026-10-11 at $86
+- **PSA 10**: 13 sales, newest 2026-12-10 at $3,720
+- **PSA 9**: 9 sales, newest 2026-12-15 at $416
+- **PSA 8**: 6 sales, newest 2026-12-04 at $385
+- **PSA 7**: 2 sales, newest 2026-10-13 at $147
+- **PSA 6**: 4 sales, newest 2026-11-29 at $107
+- **PSA 4**: 2 sales, newest 2026-11-15 at $54
+- **PSA 3**: 2 sales, newest 2026-10-11 at $86
+- **PSA 2**: 1 sale, newest 2026-06-25 at $130
 - **PSA 1**: 1 sale, newest 2026-10-28 at $150
-- **CGC 3**: 1 sale, newest 2026-11-01 at $144
-- **CGC 5.5**: 1 sale, newest 2026-12-05 at $58
+- **CGC 10**: 1 sale, newest 2025-01-04 at $338
+- **CGC 9**: 1 sale, newest 2024-09-10 at $86
+- **CGC 7**: 2 sales, newest 2026-06-19 at $420
+- **BGS 9**: 1 sale, newest 2023-05-14 at $360
+- **BGS Authentic**: 1 sale, newest 2024-12-23 at $510
+- **CGC 5**: 1 sale, newest 2024-04-21 at $29
+- **CGC 5.5**: 2 sales, newest 2026-12-05 at $58
+- **CGC 6.5**: 3 sales, newest 2025-12-28 at $54
+- **CGC 7.5**: 1 sale, newest 2024-06-13 at $100
+- **CGC Pristine 10**: 1 sale, newest 2024-09-15 at $900
 
 ## 2010 Pokémon Black and White Japanese Black Collection Reshiram #55
 `reshiram-japanese-55` · checked 2026-12-17 · https://alt.xyz/itm/833c46c9-d340-495e-94d2-1075ea797b21/sold
@@ -68115,19 +68125,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-12-01 at $115
 
 ## 2010 Pokémon Heartgold and Soulsilver Undaunted Holo Bottom Half Groudon/Kyogre Legend #88
-`groudon-kyogre-legend-undaunted-holo-88` · checked 2026-12-17 · https://alt.xyz/itm/1f42533e-92e7-4abb-bacd-3be030834ee6/sold
+`groudon-kyogre-legend-undaunted-holo-88` · checked 2026-12-18 · https://alt.xyz/itm/1f42533e-92e7-4abb-bacd-3be030834ee6/sold, https://alt.xyz/itm/7be16360-e2cc-40ee-844d-89f1ce7eea43/sold
 
-- **PSA 9**: 3 sales, newest 2026-11-15 at $2,050
-- **PSA 8**: 3 sales, newest 2026-11-23 at $416
-- **PSA 7**: 6 sales, newest 2026-11-15 at $288
-- **PSA 6**: 2 sales, newest 2026-10-26 at $213
-- **PSA 5**: 4 sales, newest 2026-11-13 at $160
-- **PSA 1**: 2 sales, newest 2026-12-04 at $170
-- **CGC 8.5**: 1 sale, newest 2026-11-18 at $390
-- **CGC 8**: 3 sales, newest 2026-11-16 at $262
-- **BGS 8.5**: 1 sale, newest 2026-11-20 at $450
-- **CGC 6**: 1 sale, newest 2026-09-23 at $175
-- **CGC 7.5**: 2 sales, newest 2026-11-16 at $161
+- **PSA 10**: 1 sale, newest 2022-08-21 at $1,230
+- **PSA 9**: 16 sales, newest 2026-11-15 at $2,050
+- **PSA 8**: 15 sales, newest 2026-11-23 at $416
+- **PSA 7**: 16 sales, newest 2026-11-15 at $375
+- **PSA 6**: 15 sales, newest 2026-10-26 at $213
+- **PSA 5**: 10 sales, newest 2026-11-13 at $160
+- **PSA 4**: 3 sales, newest 2026-05-02 at $97
+- **PSA 3**: 2 sales, newest 2026-08-24 at $140
+- **PSA 2**: 3 sales, newest 2026-03-09 at $75
+- **PSA 1**: 4 sales, newest 2026-12-04 at $170
+- **CGC 9.5**: 1 sale, newest 2025-06-19 at $225
+- **CGC 9**: 2 sales, newest 2026-03-14 at $335
+- **CGC 8.5**: 9 sales, newest 2026-11-18 at $390
+- **CGC 8**: 5 sales, newest 2026-11-16 at $262
+- **BGS 8.5**: 4 sales, newest 2026-11-20 at $450
+- **CGC 6**: 2 sales, newest 2026-09-23 at $175
+- **CGC 7.5**: 5 sales, newest 2026-11-16 at $161
 
 ## 2010 Pokémon Heartgold and Soulsilver Undaunted Holo Deoxys/Rayquaza Legend #90
 `deoxys-rayquaza-legend-undaunted-holo-90` · checked 2026-12-18 · https://alt.xyz/itm/41b6b036-e513-4908-ac26-759bbe5511f6/sold, https://alt.xyz/itm/1246aee6-2c17-4dd7-85df-1980648372dd/sold
