@@ -9031,3 +9031,5 @@ deoxys-japanese-legendary-present-campaign-promo-holo-76 | ONEREAD-DONE | 2026-1
 dialga-palkia-triumphant-holo-101 | ONEREAD-DONE | 2026-12-18 | replaced 43 sales (last 12 months + Alt's span per grade) with 143 from Alt; pop 32 grades
 groudon-japanese-legendary-present-campaign-promo-holo-72 | ONEREAD-DONE | 2026-12-18 | replaced 17 sales (last 12 months + Alt's span per grade) with 60 from Alt; pop 29 grades
 zekrom-japanese-promo-55 | ONEREAD-DONE | 2026-12-18 | replaced 4 sales (last 12 months + Alt's span per grade) with 25 from Alt; pop 12 grades
+kyogre-japanese-legendary-present-campaign-promo-holo-71 | ONEREAD-DONE | 2026-12-18 | replaced 15 sales (last 12 months + Alt's span per grade) with 66 from Alt; pop 26 grades
+gliscor-undaunted-holo-4 | ONEREAD-DONE | 2026-12-18 | replaced 5 sales (last 12 months + Alt's span per grade) with 51 from Alt; pop 15 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 354335 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 354432 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -68074,12 +68074,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-10-13 at $158
 
 ## 2010 Pokémon Heartgold and Soulsilver Undaunted Holo Gliscor #4
-`gliscor-undaunted-holo-4` · checked 2026-12-17 · https://alt.xyz/itm/86220aee-5f9b-4a43-98a9-30ee0ae943b5/sold
+`gliscor-undaunted-holo-4` · checked 2026-12-18 · https://alt.xyz/itm/86220aee-5f9b-4a43-98a9-30ee0ae943b5/sold, https://alt.xyz/itm/77e24ef5-bbcb-4842-8cf7-53ca697bf2a0/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-11 at $10,200
-- **PSA 9**: 1 sale, newest 2026-09-30 at $200
-- **PSA 8**: 1 sale, newest 2026-10-24 at $200
+- **PSA 10**: 6 sales, newest 2026-10-11 at $10,200
+- **PSA 9**: 15 sales, newest 2026-09-30 at $200
+- **PSA 8**: 14 sales, newest 2026-10-24 at $200
 - **PSA 7**: 1 sale, newest 2026-09-24 at $50
+- **PSA 6**: 2 sales, newest 2026-11-04 at $45
+- **CGC 10**: 3 sales, newest 2025-10-03 at $50
+- **CGC 9**: 3 sales, newest 2026-03-22 at $19
+- **CGC 8.5**: 3 sales, newest 2026-10-18 at $50
+- **CGC 8**: 1 sale, newest 2026-05-31 at $12
+- **CGC 7**: 1 sale, newest 2026-11-08 at $18
+- **PSA 8.5**: 2 sales, newest 2021-07-20 at $73
 
 ## 2010 Pokémon Heartgold and Soulsilver Undaunted Holo Houndoom #82
 `houndoom-undaunted-holo-82` · checked 2026-12-18 · https://alt.xyz/itm/956e813e-f8a2-42b2-8731-044c23a0040a/sold, https://alt.xyz/itm/6fcc8098-45a0-456b-8a57-4e300b44ce92/sold
@@ -69856,13 +69863,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2026-12-06 at $228
 
 ## 2010 Pokémon Promo Legendary Pokémon Present Campaign Japanese Holo Kyogre #071LP
-`kyogre-japanese-legendary-present-campaign-promo-holo-71` · checked 2026-12-17 · https://alt.xyz/itm/a4f2b55b-abad-43c1-90ac-51cd8b006d1e/sold
+`kyogre-japanese-legendary-present-campaign-promo-holo-71` · checked 2026-12-18 · https://alt.xyz/itm/a4f2b55b-abad-43c1-90ac-51cd8b006d1e/sold, https://alt.xyz/itm/63910ae5-fe82-46ba-9377-1f32c1df017c/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-03 at $6,600
-- **PSA 9**: 4 sales, newest 2026-12-09 at $1,425
-- **PSA 8**: 3 sales, newest 2026-12-13 at $520
-- **CGC 8**: 1 sale, newest 2026-11-01 at $780
-- **BGS 9.5**: 1 sale, newest 2026-12-13 at $1,629
+- **PSA 10**: 14 sales, newest 2026-12-03 at $6,600
+- **PSA 9**: 15 sales, newest 2026-12-09 at $1,425
+- **PSA 8**: 16 sales, newest 2026-12-13 at $520
+- **PSA 7**: 7 sales, newest 2026-05-19 at $550
+- **PSA 6**: 1 sale, newest 2021-10-14 at $100
+- **PSA 5**: 2 sales, newest 2026-06-07 at $350
+- **PSA 2**: 1 sale, newest 2026-09-12 at $280
+- **CGC 10**: 1 sale, newest 2025-04-27 at $332
+- **CGC 9.5**: 1 sale, newest 2024-07-12 at $205
+- **CGC 8**: 2 sales, newest 2026-11-01 at $780
+- **BGS 9.5**: 2 sales, newest 2026-12-13 at $1,629
+- **BGS 8.5**: 2 sales, newest 2025-10-02 at $235
+- **BGS 5**: 1 sale, newest 2025-03-02 at $48
+- **CGC 6**: 1 sale, newest 2025-05-25 at $91
 
 ## 2010 Pokémon Reviving Legends 1st Edition Japanese Alph Lithograph #81
 `alph-lithograph-japanese-reviving-legends-1st-edition-81` · checked 2026-12-17 · https://alt.xyz/itm/d9d1b53d-383f-4a47-b020-59f10db6c660/sold
