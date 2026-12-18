@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 361544 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 361607 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -66301,13 +66301,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-07 at $218
 
 ## 2010 Pokémon Clash At the Summit Japanese 1st Edition Dialga Legend/Palkia #73
-`dialga-legend-palkia-japanese-clash-at-summit-1st-edition-73` · checked 2026-12-17 · https://alt.xyz/itm/801b58d0-88b8-4257-b31e-5a7239edfc27/sold
+`dialga-legend-palkia-japanese-clash-at-summit-1st-edition-73` · checked 2026-12-18 · https://alt.xyz/itm/801b58d0-88b8-4257-b31e-5a7239edfc27/sold, https://alt.xyz/itm/60dd5500-a20f-4399-9924-fad49ae4a5cc/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-16 at $630
-- **PSA 9**: 2 sales, newest 2026-11-22 at $186
-- **PSA 8**: 3 sales, newest 2026-11-19 at $146
+- **PSA 10**: 16 sales, newest 2026-12-16 at $630
+- **PSA 9**: 15 sales, newest 2026-11-22 at $186
+- **PSA 8**: 9 sales, newest 2026-11-19 at $146
+- **PSA 7**: 5 sales, newest 2026-07-19 at $53
 - **PSA 5**: 1 sale, newest 2026-09-21 at $70
 - **CGC 10**: 1 sale, newest 2026-11-26 at $301
+- **BGS 9.5**: 1 sale, newest 2024-04-09 at $100
+- **BGS 9**: 2 sales, newest 2025-06-08 at $70
+- **BGS 8.5**: 1 sale, newest 2026-08-17 at $128
+- **CGC 4**: 3 sales, newest 2026-03-26 at $25
+- **CGC 6.5**: 1 sale, newest 2026-09-13 at $44
 
 ## 2010 Pokémon Clash At the Summit Japanese 1st Edition Holo Deoxys/Rayquaza Legend #74
 `deoxys-rayquaza-legend-japanese-clash-at-summit-1st-edition-holo-74` · checked 2026-12-18 · https://alt.xyz/itm/91168752-247a-4674-9865-395287d93073/sold, https://alt.xyz/itm/abad4f55-c727-4f7b-a579-19d354869aec/sold
@@ -69584,10 +69590,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 2 sales, newest 2026-10-04 at $50
 
 ## 2010 Pokémon Hs Triumphant Reverse Holo Haunter #35
-`haunter-hs-triumphant-reverse-holo-35` · checked 2026-12-17 · https://alt.xyz/itm/3231e287-3c0c-466c-aeae-ae3d49266155/sold
+`haunter-hs-triumphant-reverse-holo-35` · checked 2026-12-18 · https://alt.xyz/itm/3231e287-3c0c-466c-aeae-ae3d49266155/sold, https://alt.xyz/itm/124448d8-b25c-46ce-9456-3c72c2a290ef/sold
 
-- **PSA 9**: 1 sale, newest 2026-09-25 at $640
-- **PSA 8**: 2 sales, newest 2026-12-04 at $330
+- **PSA 9**: 9 sales, newest 2026-12-17 at $475
+- **PSA 8**: 3 sales, newest 2026-12-04 at $330
+- **PSA 7**: 2 sales, newest 2025-05-15 at $15
+- **PSA 5**: 1 sale, newest 2022-09-12 at $18
+- **CGC 9.5**: 1 sale, newest 2026-06-07 at $500
+- **CGC 9**: 3 sales, newest 2026-06-13 at $250
+- **CGC 8**: 1 sale, newest 2026-07-20 at $140
 
 ## 2010 Pokémon Hs Triumphant Reverse Holo Machoke #40
 `machoke-hs-triumphant-reverse-holo-40` · checked 2026-12-17 · https://alt.xyz/itm/8d040d67-1fd5-4a84-a624-67018bfc99e7/sold
