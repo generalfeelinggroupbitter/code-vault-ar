@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 362346 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 362383 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -69111,14 +69111,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 2 sales, newest 2026-11-22 at $82
 
 ## 2010 Pokémon Heartgold and Soulsilver Unleashed Reverse Holo Blastoise #13
-`blastoise-unleashed-reverse-holo-13` · checked 2026-12-17 · https://alt.xyz/itm/96ca9cd8-fcb6-4d1a-b177-e8e05f99ec63/sold
+`blastoise-unleashed-reverse-holo-13` · checked 2026-12-18 · https://alt.xyz/itm/96ca9cd8-fcb6-4d1a-b177-e8e05f99ec63/sold, https://alt.xyz/itm/13ff1974-d2b0-42ab-9655-5e5de4a68632/sold
 
-- **PSA 9**: 1 sale, newest 2026-12-07 at $530
-- **PSA 8**: 1 sale, newest 2026-10-29 at $200
-- **PSA 7**: 1 sale, newest 2026-10-15 at $119
-- **CGC 9**: 1 sale, newest 2026-10-18 at $225
-- **BGS 9**: 2 sales, newest 2026-09-30 at $178
+- **PSA 9**: 13 sales, newest 2026-12-07 at $530
+- **PSA 8**: 5 sales, newest 2026-10-29 at $200
+- **PSA 7**: 5 sales, newest 2026-10-15 at $119
+- **CGC 10**: 5 sales, newest 2026-08-08 at $680
+- **CGC 9**: 4 sales, newest 2026-10-18 at $225
+- **CGC 8.5**: 1 sale, newest 2024-05-05 at $20
+- **CGC 8**: 1 sale, newest 2026-07-30 at $64
+- **BGS 9**: 2 sales, newest 2026-09-30 at $180
 - **BGS 8.5**: 3 sales, newest 2026-10-29 at $312
+- **BGS 7.5**: 1 sale, newest 2026-11-11 at $77
+- **CGC 3.5**: 2 sales, newest 2026-07-14 at $18
+- **CGC 5.5**: 1 sale, newest 2026-10-28 at $40
+- **CGC 7.5**: 2 sales, newest 2026-11-25 at $41
+- **PSA 8.5**: 1 sale, newest 2025-01-25 at $40
 
 ## 2010 Pokémon Heartgold Soulsilver Alph Lithograph #124
 `alph-lithograph-124` · checked 2026-12-17 · https://alt.xyz/itm/8e445e42-5e0b-40c5-b6bc-e35965696301/sold
