@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 362340 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 362346 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -71344,10 +71344,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-07-01 at $15
 
 ## 2010 Pokémon World Championships Promo Luxchomp of the Spirit Lucario Gl #8
-`lucario-gl-world-championships-promo-8` · checked 2026-12-17 · https://alt.xyz/itm/262f2581-cc4b-45ca-a1ed-ec7cc6df8399/sold
+`lucario-gl-world-championships-promo-8` · checked 2026-12-18 · https://alt.xyz/itm/262f2581-cc4b-45ca-a1ed-ec7cc6df8399/sold, https://alt.xyz/itm/aff727f9-157f-4243-8127-040b7384de09/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-29 at $550
+- **PSA 10**: 2 sales, newest 2026-11-29 at $550
 - **PSA 9**: 1 sale, newest 2026-10-30 at $151
+- **PSA 7**: 1 sale, newest 2026-04-13 at $250
+- **PSA 6**: 1 sale, newest 2026-05-05 at $104
+- **PSA 5**: 1 sale, newest 2026-03-27 at $130
+- **CGC Authentic**: 2 sales, newest 2026-08-09 at $19
 
 ## 2010 Pokémon World Championships Promo Luxchomp Spirit Garchomp C #60
 `garchomp-c-world-championships-promo-60` · checked 2026-12-18 · https://alt.xyz/itm/4a9b042f-5e0f-45d8-911f-945b83e63df3/sold, https://alt.xyz/itm/0216b137-d9e6-42df-a9d7-ae92eb09dff7/sold
