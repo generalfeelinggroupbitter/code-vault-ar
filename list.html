@@ -260,7 +260,7 @@ async function dbFind(name, cert) {   // the same matching the scanner uses: cer
   try { const c = await (await fetch("db/cards/" + hit.id + ".json?a=" + encodeURIComponent(hit.a || ""))).json(); const g = cert && c.certs && c.certs[cert] ? c.certs[cert] : ""; return { name: c.name, sales: (c.sales || []).filter((x) => !/listing|asking/i.test(x.v || "")), pop: c.pop, certGrade: g }; } catch (e) { return null; }
 }
 const SCAN_INBOX = "https://codevault-scans.generalfeelinggroup.workers.dev";   // the same label reader the scanner uses
-const OWNER = (() => { try { const t = localStorage.getItem("cv.plan"), u = localStorage.getItem("cv.planUntil"); return (t === "unlimited" || t === "creator") && !(u && Date.parse(u) < Date.now()); } catch (e) { return false; } })();   // Unlimited or Creator plan: no scan limit
+const OWNER = !!window.CV_ALL_FREE || (() => { try { const t = localStorage.getItem("cv.plan"), u = localStorage.getItem("cv.planUntil"); return (t === "unlimited" || t === "creator") && !(u && Date.parse(u) < Date.now()); } catch (e) { return false; } })();   // Unlimited or Creator plan: no scan limit
 const scansUsed = () => { try { return parseInt(localStorage.getItem("cv.scansUsed") || "0", 10) || 0; } catch (e) { return 0; } };
 const title = (t) => String(t || "").toLowerCase().replace(/\b[a-z]/g, (c) => c.toUpperCase());
 async function readPhoto(blob) {   // the label read from a slab photo: { name, grader, grade, cert, lines… } or { limit: true } or null

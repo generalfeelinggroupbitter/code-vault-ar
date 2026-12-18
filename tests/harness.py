@@ -235,6 +235,9 @@ class Bench:
             route.fulfill(status=200, content_type="application/javascript", body=body)
         ctx.route("https://cdn.jsdelivr.net/npm/three@*/**", three)
         ctx.route("https://unpkg.com/three@*/**", three)
+        # 19 Dec 2026: the app is free for everyone for now (config.js CV_ALL_FREE). The plan checks keep testing the plans exactly as
+        # they were, so the test phones see the app with plans on; check 225 turns this off to test the free-for-everyone app.
+        ctx.add_init_script("window.__CV_TEST_PLANS = true;")
         ctx.route(SBURL + "/**", self.sb.handle)
         ctx.route(WORKER + "/**", self.worker.handle)
         ph = Phone(self, ctx, code, uid or (code[:8].ljust(8, "0") + "-0000-0000-0000-000000000000"), owner, signed_in, dm)

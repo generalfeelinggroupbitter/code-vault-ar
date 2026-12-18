@@ -732,7 +732,7 @@ catch (e) { BUILTIN = [{ id: "dark-charizard", name: "Dark Charizard", front: "s
 // Codebase / Code Red: ?vault=<Code Name> shows someone else's slabs (their story becomes the first History pointer); your own vault and order are left alone
 const VISIT = (new URLSearchParams(location.search).get("vault") || "").toLowerCase().replace(/[^a-z0-9_.]/g, "");
 const GO = new URLSearchParams(location.search).get("go") || "";   // the display case's tab bar: vault, scan, hold
-const OWNER = (() => { try { const t = localStorage.getItem("cv.plan"), u = localStorage.getItem("cv.planUntil"); return (t === "unlimited" || t === "creator") && !(u && Date.parse(u) < Date.now()); } catch (e) { return false; } })();   // Unlimited or Creator plan: no scan limit (owner mode removed 11 Dec 2026)
+const OWNER = !!window.CV_ALL_FREE || (() => { try { const t = localStorage.getItem("cv.plan"), u = localStorage.getItem("cv.planUntil"); return (t === "unlimited" || t === "creator") && !(u && Date.parse(u) < Date.now()); } catch (e) { return false; } })();   // Unlimited or Creator plan: no scan limit (owner mode removed 11 Dec 2026)
 if (!VISIT) BUILTIN = BUILTIN.filter((x) => x.grail);
 let dbBusy = 0;   // while the comps database is being checked, a slab without comps says "Checking…"
 const syncBuiltin = (async () => {   // the comps database is the source of truth: built-in slabs pick up the newest verified sales the Miner has added
@@ -2808,7 +2808,7 @@ async function addOneNow() {
 setTimeout(() => {
   try {
     if (!(window.Capacitor && Capacitor.isNativePlatform && Capacitor.isNativePlatform())) return;
-    const t = localStorage.getItem("cv.plan") || "free"; if (t !== "free" || localStorage.getItem("cv.trialAsked") || GO) return;
+    const t = localStorage.getItem("cv.plan") || "free"; if (window.CV_ALL_FREE || t !== "free" || localStorage.getItem("cv.trialAsked") || GO) return;
     localStorage.setItem("cv.trialAsked", String(Date.now()));
     const w = document.createElement("div"); w.className = "trialpop";
     w.innerHTML = '<div class="tp"><div class="tpe">✨</div><h3>Try Unlimited free for 3 days</h3><ul><li>Unlimited scans and market checks</li><li>Unlimited slabs in your vault</li><li>Every base, plus the 🥇 Gold badge</li></ul><p>Free for 3 days, then $9.99 a month.<br>Cancel anytime in your Apple settings.</p><button class="tpgo" type="button">Start free trial</button><button class="tpno" type="button">Not now</button></div>';

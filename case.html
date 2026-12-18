@@ -4039,7 +4039,7 @@ if (!VISIT) (async () => {
   // 12 Dec 2026 (owner: Creator still saw "1"): the badge is worked out again whenever this page is shown, including when you come
   // back to it (the phone shows the old page from memory then) and as soon as the server confirms your plan.
   function badge() {
-  try { var b0 = document.getElementById("scanLeft"); if (b0) b0.hidden = true; if ((() => { try { const t = localStorage.getItem("cv.plan"), u = localStorage.getItem("cv.planUntil"); return (t === "unlimited" || t === "creator") && !(u && Date.parse(u) < Date.now()); } catch (e) { return false; } })()) return; var b = document.getElementById("scanLeft"); if (!b) return;
+  try { var b0 = document.getElementById("scanLeft"); if (b0) b0.hidden = true; if (window.CV_ALL_FREE) return; if ((() => { try { const t = localStorage.getItem("cv.plan"), u = localStorage.getItem("cv.planUntil"); return (t === "unlimited" || t === "creator") && !(u && Date.parse(u) < Date.now()); } catch (e) { return false; } })()) return; var b = document.getElementById("scanLeft"); if (!b) return;
     var left = Math.max(0, 3 - (parseInt(localStorage.getItem("cv.scansUsed") || "0") || 0)); b.textContent = left; b.hidden = false; b.classList.toggle("out", !left);
     b.parentNode.setAttribute("aria-label", "Scan, " + left + " free scan" + (left === 1 ? "" : "s") + " left"); } catch (e) {}
   }
