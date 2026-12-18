@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 361161 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 361204 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -66044,9 +66044,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 10**: 1 sale, newest 2024-09-12 at $5,400
 
 ## 2010 Pokémon Black and White Promo Mewtwo Vs Genesect Deck Kit Purchase Japanese Shaymin #233BWP
-`shaymin-japanese-mewtwo-vs-genesect-deck-kit-purchase-promo-233` · checked 2026-12-17 · https://alt.xyz/itm/23bc5af4-819a-4789-8bb4-282765d9d5d1/sold
+`shaymin-japanese-mewtwo-vs-genesect-deck-kit-purchase-promo-233` · checked 2026-12-18 · https://alt.xyz/itm/23bc5af4-819a-4789-8bb4-282765d9d5d1/sold, https://alt.xyz/itm/46c8f0c8-e5d8-46ba-be9c-732182535c20/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-12 at $360
+- **PSA 10**: 16 sales, newest 2026-12-12 at $360
+- **PSA 9**: 4 sales, newest 2026-03-25 at $75
+- **PSA 8**: 1 sale, newest 2026-02-15 at $26
+- **CGC 9**: 2 sales, newest 2026-06-11 at $31
+- **BGS 9.5**: 1 sale, newest 2025-07-13 at $22
 
 ## 2010 Pokémon Black Collection 1st Edition Japanese Emboar #10
 `emboar-japanese-collection-1st-edition-10` · checked 2026-12-17 · https://alt.xyz/itm/fc08faed-e5fc-49e4-ae94-dc1005984b61/sold
@@ -68707,11 +68711,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 7 sales, newest 2026-09-28 at $300
 
 ## 2010 Pokémon Heartgold and Soulsilver Undaunted Reverse Holo Eevee #47
-`eevee-undaunted-reverse-holo-47` · checked 2026-12-17 · https://alt.xyz/itm/a63425d8-5587-4aff-a5a1-d9e39c1ef077/sold
+`eevee-undaunted-reverse-holo-47` · checked 2026-12-18 · https://alt.xyz/itm/a63425d8-5587-4aff-a5a1-d9e39c1ef077/sold, https://alt.xyz/itm/57456647-a18a-4dd6-b122-ec3099d3eb0c/sold
 
-- **PSA 9**: 1 sale, newest 2026-12-13 at $706
-- **PSA 8**: 2 sales, newest 2026-12-04 at $160
-- **PSA 7**: 1 sale, newest 2026-10-25 at $153
+- **PSA 9**: 6 sales, newest 2026-12-13 at $706
+- **PSA 8**: 12 sales, newest 2026-12-04 at $160
+- **PSA 7**: 3 sales, newest 2026-10-25 at $153
+- **CGC 9.5**: 1 sale, newest 2024-10-22 at $21
+- **CGC 8.5**: 4 sales, newest 2026-09-06 at $40
+- **CGC 7.5**: 1 sale, newest 2025-06-25 at $10
 
 ## 2010 Pokémon Heartgold and Soulsilver Undaunted Reverse Holo Eevee #48
 `eevee-undaunted-reverse-holo-48` · checked 2026-12-18 · https://alt.xyz/itm/0065501f-d9f3-4ac5-93b3-f94599013cb0/sold, https://alt.xyz/itm/e2f5c4de-47f7-49e0-8857-66c73416dea3/sold
