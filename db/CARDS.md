@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 363689 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 363747 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -71109,9 +71109,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-11-05 at $340
 
 ## 2010 Pokémon Reviving Legends 1st Edition Japanese Magcargo #11
-`magcargo-japanese-reviving-legends-1st-edition-11` · checked 2026-12-17 · https://alt.xyz/itm/22195f6a-fed2-4bde-a3c1-14ce54b598e0/sold
+`magcargo-japanese-reviving-legends-1st-edition-11` · checked 2026-12-18 · https://alt.xyz/itm/22195f6a-fed2-4bde-a3c1-14ce54b598e0/sold, https://alt.xyz/itm/ac4699f8-5e42-4818-98e0-45ebacf49051/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-06 at $250
+- **PSA 10**: 15 sales, newest 2026-12-06 at $250
+- **PSA 9**: 15 sales, newest 2026-06-12 at $34
+- **PSA 8**: 2 sales, newest 2026-03-18 at $30
+- **PSA 3**: 1 sale, newest 2026-11-29 at $31
+- **CGC 10**: 2 sales, newest 2025-12-18 at $29
+- **CGC 9**: 4 sales, newest 2026-12-06 at $30
+- **CGC 8.5**: 1 sale, newest 2025-06-08 at $13
+- **BGS 9.5**: 1 sale, newest 2026-04-05 at $60
+- **CGC Pristine 10**: 1 sale, newest 2025-07-20 at $29
 
 ## 2010 Pokémon Reviving Legends 1st Edition Japanese Makuhita #35
 `makuhita-japanese-reviving-legends-1st-edition-35` · checked 2026-12-18 · https://alt.xyz/itm/d84b7ef6-6500-47c5-82c7-6e64e8949c69/sold, https://alt.xyz/itm/b265e410-36b0-4a0e-8b8c-c7269a7c4db0/sold
@@ -71790,11 +71798,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-09-19 at $116
 
 ## 2010 Summit Pokémon Clash At the 1st Edition Japanese Ditto #64
-`ditto-japanese-summit-1st-edition-64` · checked 2026-12-17 · https://alt.xyz/itm/ac7c74dc-d64b-42e3-b7a7-7b4b1962b810/sold
+`ditto-japanese-summit-1st-edition-64` · checked 2026-12-18 · https://alt.xyz/itm/ac7c74dc-d64b-42e3-b7a7-7b4b1962b810/sold, https://alt.xyz/itm/eb08f44a-6652-4e2b-9780-a1e10ade9452/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-16 at $333
-- **PSA 9**: 1 sale, newest 2026-11-01 at $89
+- **PSA 10**: 14 sales, newest 2026-12-16 at $333
+- **PSA 9**: 5 sales, newest 2026-11-01 at $89
+- **PSA 8**: 1 sale, newest 2023-08-07 at $21
 - **PSA 6**: 1 sale, newest 2026-09-30 at $55
+- **CGC 10**: 1 sale, newest 2026-04-12 at $56
+- **CGC 9**: 2 sales, newest 2026-06-05 at $21
+- **CGC 8.5**: 1 sale, newest 2025-10-07 at $15
 
 ## 2010 Summit Pokémon Clash At the 1st Edition Japanese Drapion #52
 `drapion-japanese-summit-1st-edition-52` · checked 2026-12-17 · https://alt.xyz/itm/4037df84-6c47-4664-ac90-7723a3a5f027/sold
