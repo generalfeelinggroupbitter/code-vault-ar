@@ -9339,3 +9339,5 @@ shuckle-holo-11 | ONEREAD-DONE | 2026-12-18 | replaced 6 sales (last 12 months +
 luxray-gl-lv-x-world-championships-promo-109 | ONEREAD-DONE | 2026-12-18 | replaced 3 sales (last 12 months + Alt's span per grade) with 9 from Alt; pop 7 grades
 magmortar-reverse-foil-japanese-clash-at-summit-1st-edition-reverse-holo-14 | ONEREAD-DONE | 2026-12-18 | replaced 3 sales (last 12 months + Alt's span per grade) with 15 from Alt; pop 3 grades
 xatu-unleashed-cracked-ice-holo-11 | ONEREAD-DONE | 2026-12-18 | replaced 2 sales (last 12 months + Alt's span per grade) with 54 from Alt; pop 21 grades
+gothitelle-holo-japanese-holo-28 | ONEREAD-DONE | 2026-12-18 | replaced 2 sales (last 12 months + Alt's span per grade) with 6 from Alt; pop 3 grades
+nidoqueen-hs-triumphant-reverse-holo-28 | ONEREAD-DONE | 2026-12-18 | replaced 4 sales (last 12 months + Alt's span per grade) with 18 from Alt; pop 12 grades

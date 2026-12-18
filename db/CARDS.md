@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 364218 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 364236 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -69933,11 +69933,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-10-11 at $420
 
 ## 2010 Pokémon Hs Triumphant Reverse Holo Nidoqueen #28
-`nidoqueen-hs-triumphant-reverse-holo-28` · checked 2026-12-17 · https://alt.xyz/itm/a40ce32d-e1ab-4800-a5f3-d6723ea3d318/sold
+`nidoqueen-hs-triumphant-reverse-holo-28` · checked 2026-12-18 · https://alt.xyz/itm/a40ce32d-e1ab-4800-a5f3-d6723ea3d318/sold, https://alt.xyz/itm/c71673d6-1f09-46f1-9da5-b20da4b46a42/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-28 at $275
-- **PSA 8**: 2 sales, newest 2026-10-12 at $75
+- **PSA 9**: 4 sales, newest 2026-10-28 at $275
+- **PSA 8**: 6 sales, newest 2026-10-12 at $75
+- **PSA 7**: 3 sales, newest 2026-11-01 at $31
+- **PSA 6**: 1 sale, newest 2026-10-09 at $45
 - **CGC 10**: 1 sale, newest 2026-09-26 at $190
+- **CGC 9.5**: 1 sale, newest 2026-02-26 at $40
+- **CGC 9**: 1 sale, newest 2026-09-13 at $21
+- **CGC 8**: 1 sale, newest 2026-03-26 at $14
 
 ## 2010 Pokémon Hs Triumphant Reverse Holo Pidgeot #29
 `pidgeot-hs-triumphant-reverse-holo-29` · checked 2026-12-17 · https://alt.xyz/itm/cfb9728c-3874-4517-8789-aabd6dcef63d/sold
@@ -70100,9 +70105,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-10-02 at $85
 
 ## 2010 Pokémon Japanese Black & White Black Collection Gothitelle-Holo #28
-`gothitelle-holo-japanese-holo-28` · checked 2026-12-17 · https://alt.xyz/itm/81a79381-18ea-42dd-94d5-f89e3aa96e3b/sold
+`gothitelle-holo-japanese-holo-28` · checked 2026-12-18 · https://alt.xyz/itm/81a79381-18ea-42dd-94d5-f89e3aa96e3b/sold, https://alt.xyz/itm/7a889ae1-b636-4996-b8be-d9de040d2076/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-23 at $190
+- **PSA 10**: 6 sales, newest 2026-11-23 at $190
 
 ## 2010 Pokémon Japanese Black & White Promo Black & White Collection Zoroark #7
 `zoroark-japanese-promo-7` · checked 2026-12-18 · https://alt.xyz/itm/46a6e25a-9634-4b15-9d96-dc6aa1f321af/sold, https://alt.xyz/itm/7dddd3c8-ac73-486a-b023-75598dd4e140/sold
