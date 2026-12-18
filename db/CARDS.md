@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 367786 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 367868 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -53650,12 +53650,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 3 sales, newest 2026-10-01 at $499
 
 ## 2008 Pokémon Diamond and Pearl Legends Awakened Holo Kingdra #7
-`kingdra-legends-awakened-holo-7` · checked 2026-12-16 · -
+`kingdra-legends-awakened-holo-7` · checked 2026-12-19 · https://alt.xyz/itm/132797aa-32ff-4685-96e5-abc7b42dd00a/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-28 at $810
-- **PSA 8**: 2 sales, newest 2026-11-02 at $185
-- **PSA 5**: 1 sale, newest 2026-10-03 at $100
+- **PSA 9**: 16 sales, newest 2026-10-28 at $810
+- **PSA 8**: 11 sales, newest 2026-11-02 at $185
+- **PSA 7**: 6 sales, newest 2026-09-29 at $40
+- **PSA 6**: 3 sales, newest 2026-02-01 at $7
+- **PSA 5**: 2 sales, newest 2026-10-03 at $100
+- **CGC 9**: 10 sales, newest 2026-05-28 at $60
+- **CGC 8.5**: 2 sales, newest 2024-12-28 at $25
+- **CGC 8**: 1 sale, newest 2025-09-05 at $24
+- **CGC 7**: 3 sales, newest 2025-08-08 at $9
+- **BGS 9**: 1 sale, newest 2025-12-21 at $36
+- **BGS 8.5**: 3 sales, newest 2025-02-12 at $13
 - **BGS 8**: 1 sale, newest 2026-10-30 at $103
+- **CGC 7.5**: 1 sale, newest 2026-08-16 at $29
+- **CGC Authentic**: 4 sales, newest 2026-10-11 at $17
+- **PSA 8.5**: 1 sale, newest 2025-02-04 at $40
 
 ## 2008 Pokémon Diamond and Pearl Legends Awakened Holo Luxray #8
 `luxray-legends-awakened-holo-8` · checked 2026-12-16 · https://alt.xyz/itm/7cab1f6a-81da-43af-bc51-f53e9be4af43/sold
@@ -57868,13 +57879,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7**: 1 sale, newest 2025-10-09 at $38
 
 ## 2008 Pokémon Japanese Stormfront 1st Edition Holo Shaymin Lv X #012
-`shaymin-lv-x-japanese-stormfront-1st-edition-holo-12` · checked 2026-12-16 · -
+`shaymin-lv-x-japanese-stormfront-1st-edition-holo-12` · checked 2026-12-19 · https://alt.xyz/itm/bec1d3a0-bcca-46a2-b8e7-a55bb3c12e13/sold
 
-- **PSA 10**: 8 sales, newest 2026-11-12 at $702
-- **PSA 9**: 3 sales, newest 2026-11-15 at $117
-- **CGC 10**: 1 sale, newest 2026-11-01 at $178
-- **CGC 9**: 1 sale, newest 2026-10-24 at $113
-- **CGC 8.5**: 1 sale, newest 2026-09-30 at $70
+- **PSA 10**: 16 sales, newest 2026-11-12 at $702
+- **PSA 9**: 15 sales, newest 2026-12-16 at $152
+- **PSA 8**: 4 sales, newest 2026-04-08 at $57
+- **PSA 7**: 1 sale, newest 2026-08-09 at $30
 
 ## 2008 Pokémon Japanese Stormfront 1st Edition Raichu Lv X #26
 `raichu-lv-x-japanese-stormfront-1st-edition-26` · checked 2026-12-16 · https://alt.xyz/itm/36f91223-8fab-4d79-9ae2-21f6cb121359/sold
