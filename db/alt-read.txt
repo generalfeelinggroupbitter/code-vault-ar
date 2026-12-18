@@ -9456,3 +9456,5 @@ raichu-undaunted-reverse-holo-33 | ONEREAD-DONE | 2026-12-19 | replaced 3 sales 
 vulpix-hs-unleashed-reverse-holo-68 | ONEREAD-DONE | 2026-12-19 | replaced 2 sales (last 12 months + Alt's span per grade) with 15 from Alt; pop 11 grades
 manaphy-hs-unleashed-reverse-holo-3 | ONEREAD-DONE | 2026-12-19 | replaced 2 sales (last 12 months + Alt's span per grade) with 6 from Alt; pop 15 grades
 metagross-unleashed-cracked-ice-holo-4 | ONEREAD-DONE | 2026-12-19 | replaced 6 sales (last 12 months + Alt's span per grade) with 6 from Alt; pop 10 grades
+prof-elms-trn-method-japanese-tyranitar-constructed-standard-deck-14 | ONEREAD-DONE | 2026-12-19 | replaced 2 sales (last 12 months + Alt's span per grade) with 2 from Alt; pop 1 grades
+tyranitar-hs-unleashed-reverse-holo-26 | ONEREAD-DONE | 2026-12-19 | replaced 3 sales (last 12 months + Alt's span per grade) with 24 from Alt; pop 17 grades

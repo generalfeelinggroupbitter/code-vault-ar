@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 366552 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 366573 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -70411,10 +70411,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 2 sales, newest 2026-04-12 at $16
 
 ## 2010 Pokémon Hs Unleashed Reverse Holo Tyranitar #26
-`tyranitar-hs-unleashed-reverse-holo-26` · checked 2026-12-17 · https://alt.xyz/itm/1fe72239-32f7-43f9-8a7c-3866332ea015/sold
+`tyranitar-hs-unleashed-reverse-holo-26` · checked 2026-12-19 · https://alt.xyz/itm/1fe72239-32f7-43f9-8a7c-3866332ea015/sold, https://alt.xyz/itm/554a7cd3-fa1a-43d9-ad97-e2a595b688f6/sold
 
-- **PSA 7**: 1 sale, newest 2026-12-06 at $53
-- **CGC 8.5**: 1 sale, newest 2026-09-27 at $56
+- **PSA 10**: 3 sales, newest 2026-01-20 at $2,000
+- **PSA 9**: 3 sales, newest 2025-06-16 at $110
+- **PSA 8**: 6 sales, newest 2026-09-13 at $135
+- **PSA 7**: 4 sales, newest 2026-12-06 at $53
+- **CGC 9**: 2 sales, newest 2025-08-31 at $70
+- **CGC 8.5**: 2 sales, newest 2026-09-27 at $56
+- **CGC 8**: 3 sales, newest 2026-03-19 at $85
 - **CGC 4.5**: 1 sale, newest 2026-10-24 at $60
 
 ## 2010 Pokémon Hs Unleashed Reverse Holo Vulpix #68
@@ -70855,9 +70860,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-10-14 at $39
 
 ## 2010 Pokémon Japanese Tyranitar Constructed Standard Deck Constructed Standard Dk. Prof.Elm's Trn.Method #14
-`prof-elms-trn-method-japanese-tyranitar-constructed-standard-deck-14` · checked 2026-12-17 · https://alt.xyz/itm/ebc69b32-2d99-45f9-a56c-15ee202adbe8/sold
+`prof-elms-trn-method-japanese-tyranitar-constructed-standard-deck-14` · checked 2026-12-19 · https://alt.xyz/itm/ebc69b32-2d99-45f9-a56c-15ee202adbe8/sold, https://alt.xyz/itm/11f17eb4-150d-4818-920a-1e64f3b3b89e/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-14 at $76
+- **PSA 10**: 2 sales, newest 2026-10-14 at $79
 
 ## 2010 Pokémon Legend Clash At the Summit Japanese 1st Edition Electabuzz #29
 `electabuzz-japanese-legend-clash-at-summit-1st-edition-29` · checked 2026-12-17 · https://alt.xyz/itm/719e3b6f-90c6-41a7-b719-4cff8a129b83/sold
