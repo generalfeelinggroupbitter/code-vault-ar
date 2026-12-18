@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 356299 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 356370 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -66810,14 +66810,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 6**: 1 sale, newest 2026-08-14 at $420
 
 ## 2010 Pokémon Heartgold & Soulsilver Triumphant Prerelease Electivire #20
-`electivire-triumphant-prerelease-20` · checked 2026-12-17 · https://alt.xyz/itm/cf8d8b80-95a7-4216-8827-c25ab666ec0e/sold
+`electivire-triumphant-prerelease-20` · checked 2026-12-18 · https://alt.xyz/itm/cf8d8b80-95a7-4216-8827-c25ab666ec0e/sold, https://alt.xyz/itm/5bf68b48-615b-4ca5-95e3-b4eb71fae7bf/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-02 at $3,800
-- **PSA 9**: 4 sales, newest 2026-10-30 at $385
-- **PSA 8**: 4 sales, newest 2026-10-10 at $140
-- **PSA 6**: 1 sale, newest 2026-10-03 at $50
+- **PSA 10**: 14 sales, newest 2026-10-02 at $4,000
+- **PSA 9**: 16 sales, newest 2026-10-30 at $385
+- **PSA 8**: 16 sales, newest 2026-10-10 at $179
+- **PSA 7**: 9 sales, newest 2026-06-28 at $28
+- **PSA 6**: 5 sales, newest 2026-10-03 at $50
 - **PSA 1**: 1 sale, newest 2026-12-05 at $88
 - **PSA 8.5**: 1 sale, newest 2026-10-04 at $215
+- **PSA Authentic**: 1 sale, newest 2022-11-18 at $360
 
 ## 2010 Pokémon Heartgold & Soulsilver Triumphant Promo Jumbo Cresselia Legend/Darkrai #100
 `cresselia-legend-darkrai-triumphant-promo-100` · checked 2026-12-17 · https://alt.xyz/itm/0a220f1e-6053-45fd-af28-bfe0b6e11bb0/sold
@@ -67785,11 +67787,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 5 sales, newest 2026-12-16 at $1,755
 
 ## 2010 Pokémon Heartgold and Soulsilver Reviving Legends Japanese Reverse Holo 1st Edition Kingdra #15
-`kingdra-japanese-reviving-legends-1st-edition-reverse-holo-15` · checked 2026-12-17 · https://alt.xyz/itm/66eedda5-545b-44e9-af36-2fbe710d467c/sold
+`kingdra-japanese-reviving-legends-1st-edition-reverse-holo-15` · checked 2026-12-18 · https://alt.xyz/itm/66eedda5-545b-44e9-af36-2fbe710d467c/sold, https://alt.xyz/itm/da188b50-642d-4e4a-b638-e22f47237403/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-17 at $1,425
-- **PSA 9**: 2 sales, newest 2026-11-20 at $300
-- **PSA 8**: 1 sale, newest 2026-09-28 at $117
+- **PSA 10**: 13 sales, newest 2026-11-17 at $1,425
+- **PSA 9**: 13 sales, newest 2026-11-20 at $300
+- **PSA 8**: 2 sales, newest 2026-09-28 at $117
 
 ## 2010 Pokémon Heartgold and Soulsilver Special Pack Japanese Holo Latias #045
 `latias-japanese-special-pack-holo-45` · checked 2026-12-17 · https://alt.xyz/itm/bc932261-40b4-4ac8-acda-0c557ddcbf7a/sold
