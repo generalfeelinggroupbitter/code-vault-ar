@@ -1429,3 +1429,6 @@ rhyperior-lv-x-legends-awakened-holo-145 | PSA 8 | $41 | 2025-07-10 | Alt-report
 azelf-lv-x-legends-awakened-holo-140 | PSA 7 | $26 | 2025-04-09 | Alt-reported eBay (auction) | grade median $158 | OPEN
 charmander-japanese-10th-anniversary-promo-124 | PSA 10 | $272 | 2024-11-10 | Alt-reported eBay (auction) | grade median $1,500 | OPEN
 charmander-japanese-10th-anniversary-promo-124 | PSA 1 | $31 | 2024-06-26 | Alt-reported eBay (auction) | grade median $171 | OPEN
+voltorb-stormfront-reverse-holo-sh3 | PSA 9 | $96 | 2025-02-06 | Alt-reported eBay (auction) | grade median $690 | OPEN
+pikachu-japanese-half-deck-holo-dp16 | PSA 9 | $24 | 2024-08-31 | Alt-reported eBay (auction) | grade median $117 | OPEN
+pikachu-japanese-half-deck-holo-dp16 | PSA 8 | $19 | 2024-05-07 | Alt-reported eBay (auction) | grade median $190 | OPEN

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 367170 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 367293 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -55497,15 +55497,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2025-12-01 at $60
 
 ## 2008 Pokémon Diamond and Pearl Stormfront Reverse Holo Voltorb #SH3
-`voltorb-stormfront-reverse-holo-sh3` · checked 2026-12-16 · -
+`voltorb-stormfront-reverse-holo-sh3` · checked 2026-12-19 · https://alt.xyz/itm/e831a295-433a-4e93-8efa-f0290678e7d5/sold
 
-- **PSA 9**: 5 sales, newest 2026-12-03 at $2,525
-- **PSA 8**: 2 sales, newest 2026-11-30 at $430
-- **PSA 7**: 5 sales, newest 2026-11-23 at $439
-- **PSA 6**: 2 sales, newest 2026-11-14 at $139
-- **PSA 5**: 2 sales, newest 2026-12-07 at $150
+- **PSA 10**: 8 sales, newest 2026-05-17 at $8,902
+- **PSA 9**: 16 sales, newest 2026-12-03 at $2,525
+- **PSA 8**: 16 sales, newest 2026-11-30 at $430
+- **PSA 7**: 16 sales, newest 2026-11-23 at $439
+- **PSA 6**: 7 sales, newest 2026-11-14 at $139
+- **PSA 5**: 7 sales, newest 2026-12-07 at $150
+- **PSA 4**: 1 sale, newest 2023-05-14 at $20
 - **PSA 3**: 1 sale, newest 2026-09-30 at $70
-- **CGC 8**: 1 sale, newest 2026-11-01 at $228
+- **PSA 2**: 1 sale, newest 2024-02-24 at $9
+- **CGC 10**: 2 sales, newest 2024-10-06 at $270
+- **CGC 9**: 8 sales, newest 2026-09-05 at $350
+- **CGC 8.5**: 6 sales, newest 2026-08-05 at $170
+- **CGC 8**: 2 sales, newest 2026-11-01 at $228
+- **BGS 9**: 1 sale, newest 2023-03-17 at $71
+- **BGS 8.5**: 1 sale, newest 2024-06-09 at $44
+- **BGS 7.5**: 1 sale, newest 2023-03-17 at $22
+- **CGC 7.5**: 2 sales, newest 2024-11-18 at $37
+- **PSA 7.5**: 2 sales, newest 2021-11-21 at $62
+- **SGC 6**: 1 sale, newest 2024-01-02 at $11
+- **SGC 8**: 1 sale, newest 2024-12-08 at $16
 
 ## 2008 Pokémon Diamond and Pearl Temple of Anger Japanese 1st Edition Jirachi #443
 `jirachi-japanese-temple-of-anger-1st-edition-443` · checked 2026-12-17 · https://alt.xyz/itm/849a1c3d-912e-435c-8f4a-da5350635263/sold
@@ -57905,13 +57918,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 5**: 2 sales, newest 2023-12-15 at $10
 
 ## 2008 Pokémon Pikachu Half Deck Japanese Holo Pikachu #DP16
-`pikachu-japanese-half-deck-holo-dp16` · checked 2026-12-16 · -
+`pikachu-japanese-half-deck-holo-dp16` · checked 2026-12-19 · https://alt.xyz/itm/ed7ab4f5-d19b-4673-8938-a912236cfafd/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-23 at $3,500
-- **PSA 9**: 1 sale, newest 2026-09-23 at $360
-- **PSA 8**: 3 sales, newest 2026-12-04 at $172
-- **PSA 7**: 3 sales, newest 2026-10-22 at $134
+- **PSA 10**: 16 sales, newest 2026-11-23 at $3,500
+- **PSA 9**: 15 sales, newest 2026-09-23 at $360
+- **PSA 8**: 8 sales, newest 2026-12-04 at $172
+- **PSA 7**: 8 sales, newest 2026-10-22 at $134
 - **PSA 6**: 1 sale, newest 2026-09-22 at $54
+- **PSA 4**: 2 sales, newest 2026-06-29 at $109
+- **PSA 1**: 1 sale, newest 2026-08-19 at $138
+- **PSA Authentic**: 1 sale, newest 2024-03-29 at $189
 
 ## 2008 Pokémon Players Club Promos Japanese Fan Club 3000 Points Holo Manaphy #004
 `manaphy-japanese-players-club-promo-holo-4` · checked 2026-12-16 · https://alt.xyz/itm/81076782-cd1a-45d3-8f59-e1d2cb5f4e3f/sold

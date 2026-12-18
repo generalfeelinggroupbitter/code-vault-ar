@@ -9755,3 +9755,5 @@ regigigas-legends-awakened-reverse-holo-15 | ONEREAD-DONE | 2026-12-19 | replace
 charmander-japanese-10th-anniversary-promo-124 | ONEREAD-DONE | 2026-12-19 | replaced 28 sales (last 12 months + Alt's span per grade) with 88 from Alt; pop 26 grades
 raichu-stormfront-holo-8 | ONEREAD-DONE | 2026-12-19 | replaced 14 sales (last 12 months + Alt's span per grade) with 93 from Alt; pop 25 grades
 porygon2-great-encounters-staff-prerelease-49 | ONEREAD-DONE | 2026-12-19 | replaced 7 sales (last 12 months + Alt's span per grade) with 68 from Alt; pop 13 grades
+voltorb-stormfront-reverse-holo-sh3 | ONEREAD-DONE | 2026-12-19 | replaced 18 sales (last 12 months + Alt's span per grade) with 100 from Alt; pop 30 grades
+pikachu-japanese-half-deck-holo-dp16 | ONEREAD-DONE | 2026-12-19 | replaced 11 sales (last 12 months + Alt's span per grade) with 52 from Alt; pop 12 grades
