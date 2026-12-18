@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 366573 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 366609 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -71910,7 +71910,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8**: 1 sale, newest 2026-11-19 at $103
 
 ## 2010 Pokémon TCG Heartgold & Soulsilver Promos German Pikachu Stamp [Gold Snowflake]/(Advent Calendar) #78
-`pikachu-stamp-gold-snowflake-advent-calendar-german-promo-78` · checked 2026-12-17 · https://alt.xyz/itm/63520e42-3493-4ed6-bfc8-dcd02c683f2c/sold
+`pikachu-stamp-gold-snowflake-advent-calendar-german-promo-78` · checked 2026-12-19 · https://alt.xyz/itm/63520e42-3493-4ed6-bfc8-dcd02c683f2c/sold, https://alt.xyz/itm/17783dc1-03cc-4290-a9b1-17e7fa87ca42/sold
 
 - **BGS 8.5**: 2 sales, newest 2026-11-29 at $52
 
@@ -72546,10 +72546,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 4 sales, newest 2026-03-29 at $510
 
 ## 2010 Unleashed English Crosshatch Holo (Cross. Holo) City Championships Poliwag #58
-`poliwag-unleashed-holo-58` · checked 2026-12-17 · https://alt.xyz/itm/646a6305-0a24-4253-abc0-bf3409c8cb72/sold
+`poliwag-unleashed-holo-58` · checked 2026-12-19 · https://alt.xyz/itm/646a6305-0a24-4253-abc0-bf3409c8cb72/sold, https://alt.xyz/itm/cdec8cb5-0fef-4397-83a7-6b97be3426f6/sold
 
-- **PSA 8**: 1 sale, newest 2026-10-08 at $60
-- **CGC 10**: 1 sale, newest 2026-10-06 at $60
+- **PSA 10**: 3 sales, newest 2026-08-04 at $214
+- **PSA 9**: 6 sales, newest 2026-10-11 at $50
+- **PSA 8**: 10 sales, newest 2026-10-08 at $60
+- **PSA 6**: 1 sale, newest 2026-10-15 at $35
+- **CGC 10**: 6 sales, newest 2026-10-06 at $60
+- **CGC 9.5**: 4 sales, newest 2026-04-21 at $30
+- **CGC 9**: 3 sales, newest 2025-11-13 at $6
+- **CGC 8.5**: 1 sale, newest 2026-09-27 at $14
+- **CGC 8**: 1 sale, newest 2025-01-26 at $8
+- **CGC Authentic**: 2 sales, newest 2025-03-02 at $8
+- **CGC Pristine 10**: 1 sale, newest 2026-08-19 at $170
 
 ## 2010 Unleashed English Holo Metagross #4
 `metagross-unleashed-holo-4` · checked 2026-12-18 · https://alt.xyz/itm/d380dc50-2589-49d6-9c5d-d15dc177761d/sold, https://alt.xyz/itm/ef489560-b78a-47d4-81ff-d9fe4f7ccd94/sold
