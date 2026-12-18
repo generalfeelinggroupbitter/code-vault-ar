@@ -9186,3 +9186,5 @@ leafeon-undaunted-reverse-holo-17 | ONEREAD-DONE | 2026-12-18 | replaced 3 sales
 blastoise-unleashed-13 | ONEREAD-DONE | 2026-12-18 | replaced 18 sales (last 12 months + Alt's span per grade) with 119 from Alt; pop 27 grades
 flareon-japanese-card-game-legend-reviving-legends-1st-edition-reverse-holo-9 | ONEREAD-DONE | 2026-12-18 | replaced 6 sales (last 12 months + Alt's span per grade) with 30 from Alt; pop 12 grades
 uxie-lv-x-world-championships-deck-146 | ONEREAD-DONE | 2026-12-18 | replaced 5 sales (last 12 months + Alt's span per grade) with 20 from Alt; pop 10 grades
+entei-suicune-japanese-reviving-legends-1st-edition-holo-65 | ONEREAD-DONE | 2026-12-18 | replaced 17 sales (last 12 months + Alt's span per grade) with 65 from Alt; pop 28 grades
+palkia-dialga-legend-triumphant-promo-holo | ONEREAD-DONE | 2026-12-18 | replaced 6 sales (last 12 months + Alt's span per grade) with 11 from Alt; pop 10 grades

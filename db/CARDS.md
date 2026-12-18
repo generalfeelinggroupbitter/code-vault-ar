@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 360228 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 360281 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -68266,12 +68266,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2026-09-24 at $175
 
 ## 2010 Pokémon Heartgold and Soulsilver Triumphant Promo Jumbo Holo Palkia & Dialga Legend
-`palkia-dialga-legend-triumphant-promo-holo` · checked 2026-12-17 · https://alt.xyz/itm/c40a0a82-cd54-4891-b169-48c41a2fc01d/sold
+`palkia-dialga-legend-triumphant-promo-holo` · checked 2026-12-18 · https://alt.xyz/itm/c40a0a82-cd54-4891-b169-48c41a2fc01d/sold, https://alt.xyz/itm/b340b7ed-a86f-4734-b005-23202949a0f8/sold
 
 - **PSA 8**: 1 sale, newest 2026-11-01 at $1,000
-- **PSA 7**: 1 sale, newest 2026-11-10 at $399
-- **PSA 6**: 2 sales, newest 2026-11-22 at $409
-- **PSA 3**: 2 sales, newest 2026-11-20 at $255
+- **PSA 7**: 3 sales, newest 2026-11-10 at $399
+- **PSA 6**: 4 sales, newest 2026-11-22 at $409
+- **PSA 3**: 3 sales, newest 2026-11-20 at $255
 
 ## 2010 Pokémon Heartgold and Soulsilver Triumphant Psyduck #74
 `psyduck-triumphant-74` · checked 2026-12-17 · https://alt.xyz/itm/b04d4a96-bb1e-4ac6-9a7e-6753d358a41c/sold
@@ -70652,14 +70652,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 2 sales, newest 2026-12-08 at $74
 
 ## 2010 Pokémon Reviving Legends Japanese 1st Edition Holo R Entei/Suicune #65
-`entei-suicune-japanese-reviving-legends-1st-edition-holo-65` · checked 2026-12-17 · https://alt.xyz/itm/5dfa5838-1dfe-48e2-b224-7bcd80d793c0/sold
+`entei-suicune-japanese-reviving-legends-1st-edition-holo-65` · checked 2026-12-18 · https://alt.xyz/itm/5dfa5838-1dfe-48e2-b224-7bcd80d793c0/sold, https://alt.xyz/itm/62e530eb-333e-40a8-b765-12c789d4bdfc/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-13 at $435
-- **PSA 9**: 5 sales, newest 2026-11-22 at $284
-- **PSA 8**: 1 sale, newest 2026-09-28 at $232
-- **PSA 6**: 1 sale, newest 2026-10-25 at $101
+- **PSA 10**: 16 sales, newest 2026-12-13 at $435
+- **PSA 9**: 16 sales, newest 2026-11-22 at $284
+- **PSA 8**: 11 sales, newest 2026-09-28 at $232
+- **PSA 7**: 4 sales, newest 2026-04-26 at $86
+- **PSA 6**: 3 sales, newest 2026-10-25 at $101
+- **PSA 5**: 1 sale, newest 2026-05-10 at $74
 - **PSA 3**: 1 sale, newest 2026-11-08 at $81
 - **CGC 10**: 2 sales, newest 2026-12-12 at $299
+- **CGC 8**: 1 sale, newest 2025-07-16 at $78
+- **BGS 9.5**: 3 sales, newest 2026-02-01 at $275
+- **CGC 4**: 2 sales, newest 2024-06-16 at $13
+- **CGC Pristine 10**: 5 sales, newest 2026-09-28 at $1,995
 
 ## 2010 Pokémon Reviving Legends Japanese 1st Edition Holo Scizor #048
 `scizor-japanese-reviving-legends-1st-edition-holo-48` · checked 2026-12-18 · https://alt.xyz/itm/d0b1b4b3-3431-4ee5-bc4e-cd90b55527a0/sold, https://alt.xyz/itm/2c1f48c3-3072-4f6a-aeb0-abf1c14ff103/sold
