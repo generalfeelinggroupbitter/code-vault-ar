@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 366505 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 366548 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -69168,10 +69168,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-10-21 at $1,251
 
 ## 2010 Pokémon Heartgold and Soulsilver Undaunted Reverse Holo Raichu #33
-`raichu-undaunted-reverse-holo-33` · checked 2026-12-17 · https://alt.xyz/itm/de08ed80-d691-438f-bc39-cbd6f763f7b5/sold
+`raichu-undaunted-reverse-holo-33` · checked 2026-12-19 · https://alt.xyz/itm/de08ed80-d691-438f-bc39-cbd6f763f7b5/sold, https://alt.xyz/itm/aa0fc04d-ee14-430b-8328-8d277016d07e/sold
 
-- **PSA 8**: 2 sales, newest 2026-11-18 at $85
-- **CGC 8**: 1 sale, newest 2026-10-04 at $65
+- **PSA 10**: 1 sale, newest 2023-03-23 at $800
+- **PSA 9**: 9 sales, newest 2026-06-12 at $136
+- **PSA 8**: 11 sales, newest 2026-11-18 at $85
+- **PSA 7**: 1 sale, newest 2025-05-20 at $35
+- **CGC 9.5**: 1 sale, newest 2025-03-08 at $44
+- **CGC 9**: 3 sales, newest 2026-05-21 at $67
+- **CGC 8.5**: 5 sales, newest 2026-06-25 at $26
+- **CGC 8**: 2 sales, newest 2026-10-04 at $65
 
 ## 2010 Pokémon Heartgold and Soulsilver Undaunted Reverse Holo Scizor #7
 `scizor-undaunted-reverse-holo-7` · checked 2026-12-18 · https://alt.xyz/itm/9c441d5f-8118-47a9-8594-e9ffc8f644e0/sold, https://alt.xyz/itm/560086b2-9dfb-4ae8-8609-f0c7d535d84b/sold
@@ -70409,10 +70415,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 4.5**: 1 sale, newest 2026-10-24 at $60
 
 ## 2010 Pokémon Hs Unleashed Reverse Holo Vulpix #68
-`vulpix-hs-unleashed-reverse-holo-68` · checked 2026-12-17 · https://alt.xyz/itm/7750849b-4a1c-4c63-9fab-5816bd23b633/sold
+`vulpix-hs-unleashed-reverse-holo-68` · checked 2026-12-19 · https://alt.xyz/itm/7750849b-4a1c-4c63-9fab-5816bd23b633/sold, https://alt.xyz/itm/0915e3b8-baf0-4fe1-9a8c-de0ccba8142f/sold
 
-- **PSA 8**: 1 sale, newest 2026-11-15 at $72
+- **PSA 10**: 1 sale, newest 2021-12-21 at $120
+- **PSA 9**: 7 sales, newest 2026-06-23 at $140
+- **PSA 8**: 2 sales, newest 2026-11-15 at $72
+- **PSA 7**: 1 sale, newest 2026-09-24 at $55
 - **CGC 9**: 1 sale, newest 2026-10-02 at $85
+- **CGC 8.5**: 1 sale, newest 2025-05-11 at $14
+- **CGC 7**: 1 sale, newest 2026-07-24 at $20
+- **CGC 7.5**: 1 sale, newest 2026-10-04 at $49
 
 ## 2010 Pokémon Japanese Black & White Black Collection Gothitelle-Holo #28
 `gothitelle-holo-japanese-holo-28` · checked 2026-12-18 · https://alt.xyz/itm/81a79381-18ea-42dd-94d5-f89e3aa96e3b/sold, https://alt.xyz/itm/7a889ae1-b636-4996-b8be-d9de040d2076/sold
