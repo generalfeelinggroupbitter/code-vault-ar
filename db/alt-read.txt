@@ -8991,3 +8991,5 @@ illusions-zoroark-japanese-design-contest-promo | ONEREAD-DONE | 2026-12-18 | re
 lugia-japanese-legend-promo-holo-66 | ONEREAD-DONE | 2026-12-18 | replaced 5 sales (last 12 months + Alt's span per grade) with 43 from Alt; pop 26 grades
 masters-scroll-legend-promo-holo-55 | ONEREAD-DONE | 2026-12-18 | replaced 6 sales (last 12 months + Alt's span per grade) with 39 from Alt; pop 10 grades
 lugia-holo-hgss02 | ONEREAD-DONE | 2026-12-18 | replaced 35 sales (last 12 months + Alt's span per grade) with 131 from Alt; pop 28 grades
+masters-key-japanese-legend-promo-holo-68 | ONEREAD-DONE | 2026-12-18 | replaced 2 sales (last 12 months + Alt's span per grade) with 19 from Alt; pop 10 grades
+noctowl-holo-8 | ONEREAD-DONE | 2026-12-18 | replaced 5 sales (last 12 months + Alt's span per grade) with 56 from Alt; pop 20 grades

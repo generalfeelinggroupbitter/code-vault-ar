@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 351776 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 351844 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -67329,12 +67329,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2025-09-09 at $2,146
 
 ## 2010 Pokémon Heartgold and Soulsilver Holo Noctowl #8
-`noctowl-holo-8` · checked 2026-12-17 · https://alt.xyz/itm/f1d4d43a-cbb0-43a4-806f-cab10790493c/sold
+`noctowl-holo-8` · checked 2026-12-18 · https://alt.xyz/itm/f1d4d43a-cbb0-43a4-806f-cab10790493c/sold, https://alt.xyz/itm/d1bf220d-acd2-4e11-9fee-4417bf25f27b/sold
 
 - **PSA 10**: 1 sale, newest 2026-11-29 at $185,440
-- **PSA 9**: 1 sale, newest 2026-11-11 at $1,000
-- **PSA 8**: 2 sales, newest 2026-12-01 at $400
-- **CGC 9**: 1 sale, newest 2026-10-09 at $150
+- **PSA 9**: 16 sales, newest 2026-11-11 at $1,000
+- **PSA 8**: 15 sales, newest 2026-12-01 at $400
+- **PSA 7**: 1 sale, newest 2024-12-26 at $14
+- **PSA 6**: 5 sales, newest 2026-09-18 at $16
+- **PSA 5**: 1 sale, newest 2026-06-10 at $20
+- **PSA 4**: 1 sale, newest 2026-12-10 at $25
+- **CGC 10**: 2 sales, newest 2026-06-21 at $120
+- **CGC 9.5**: 1 sale, newest 2024-05-22 at $45
+- **CGC 9**: 5 sales, newest 2026-10-09 at $150
+- **CGC 8.5**: 4 sales, newest 2026-10-13 at $35
+- **CGC 8**: 2 sales, newest 2025-09-09 at $23
+- **BGS 8.5**: 1 sale, newest 2024-01-08 at $12
+- **CGC Authentic**: 1 sale, newest 2026-06-28 at $7
 
 ## 2010 Pokémon Heartgold and Soulsilver Holo Pikachu #HGSS03
 `pikachu-holo-hgss03` · checked 2026-12-17 · https://alt.xyz/itm/93bf5691-4fcb-4ebc-a0a5-40a09cab4a5b/sold
@@ -69262,9 +69272,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 6.5**: 1 sale, newest 2026-10-17 at $5,621
 
 ## 2010 Pokémon Legend Promo Japanese Japan World Finalist Prize Holo Master's Key #068LP
-`masters-key-japanese-legend-promo-holo-68` · checked 2026-12-17 · https://alt.xyz/itm/76571055-84b6-4e42-bd28-5a16e17eef62/sold
+`masters-key-japanese-legend-promo-holo-68` · checked 2026-12-18 · https://alt.xyz/itm/76571055-84b6-4e42-bd28-5a16e17eef62/sold, https://alt.xyz/itm/d1e0bc05-59ce-4ce3-a1c4-51b5329cc378/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-22 at $161,650
+- **PSA 10**: 3 sales, newest 2026-11-22 at $161,650
+- **PSA 9**: 6 sales, newest 2026-07-04 at $43,433
+- **PSA 8**: 4 sales, newest 2026-08-09 at $45,140
+- **CGC 9**: 1 sale, newest 2024-10-17 at $25,882
+- **BGS 9.5**: 2 sales, newest 2024-02-04 at $36,000
+- **BGS 9**: 1 sale, newest 2025-09-25 at $24,900
+- **BGS 7.5**: 1 sale, newest 2024-02-17 at $20,130
+- **PSA 8.5**: 1 sale, newest 2025-08-23 at $14,412
 
 ## 2010 Pokémon Legend Promo Japanese World Championship Holo Lugia #047LP
 `lugia-japanese-legend-promo-holo-47` · checked 2026-12-17 · https://alt.xyz/itm/7b7bfdba-adee-444f-a0d5-34e6f4befb6e/sold

@@ -26,14 +26,159 @@
    "g": "PSA 10",
    "usd": 198000,
    "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-08-09",
+   "g": "PSA 8",
+   "usd": 45140,
+   "v": "Alt-reported Goldin (auction)"
+  },
+  {
+   "d": "2026-07-04",
+   "g": "PSA 9",
+   "usd": 43433,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2025-09-25",
+   "g": "BGS 9",
+   "usd": 24900,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2025-08-23",
+   "g": "PSA 8.5",
+   "usd": 14412,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2025-05-08",
+   "g": "PSA 8",
+   "usd": 17100,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2025-05-03",
+   "g": "PSA 8",
+   "usd": 21350,
+   "v": "Alt-reported Goldin (auction)"
+  },
+  {
+   "d": "2024-12-15",
+   "g": "PSA 9",
+   "usd": 23400,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2024-10-17",
+   "g": "CGC 9",
+   "usd": 25882,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2024-09-22",
+   "g": "PSA 8",
+   "usd": 28800,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2024-09-19",
+   "g": "PSA 10",
+   "usd": 55200,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2024-06-20",
+   "g": "PSA 9",
+   "usd": 28800,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2024-06-06",
+   "g": "PSA 9",
+   "usd": 33600,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2024-02-17",
+   "g": "BGS 7.5",
+   "usd": 20130,
+   "v": "Alt-reported Goldin (auction)"
+  },
+  {
+   "d": "2024-02-04",
+   "g": "BGS 9.5",
+   "usd": 36000,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2023-05-04",
+   "g": "BGS 9.5",
+   "usd": 66000,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2022-03-05",
+   "g": "PSA 9",
+   "usd": 30000,
+   "v": "Alt-reported Heritage (auction)"
+  },
+  {
+   "d": "2021-11-21",
+   "g": "PSA 9",
+   "usd": 20400,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
   }
  ],
  "searched": [
   "Alt"
  ],
  "sources": [
-  "https://alt.xyz/itm/76571055-84b6-4e42-bd28-5a16e17eef62/sold"
+  "https://alt.xyz/itm/76571055-84b6-4e42-bd28-5a16e17eef62/sold",
+  "https://alt.xyz/itm/d1e0bc05-59ce-4ce3-a1c4-51b5329cc378/sold"
  ],
  "note": "Era sweep 2010 (HGSS era): new card from Alt sold listings (90 days, $50+). The Miner gives it its full read.",
- "asOf": "2026-12-17"
+ "asOf": "2026-12-18",
+ "pop": [
+  [
+   "PSA 10",
+   11
+  ],
+  [
+   "PSA 9",
+   13
+  ],
+  [
+   "PSA 8.5",
+   2
+  ],
+  [
+   "PSA 8",
+   11
+  ],
+  [
+   "PSA 7",
+   1
+  ],
+  [
+   "PSA 6",
+   3
+  ],
+  [
+   "BGS 9",
+   2
+  ],
+  [
+   "BGS 8",
+   1
+  ],
+  [
+   "BGS 7.5",
+   1
+  ],
+  [
+   "CGC 9",
+   1
+  ]
+ ]
 }
