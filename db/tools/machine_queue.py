@@ -16,17 +16,22 @@ ids = [l.split(" | ")[0].strip() for l in qlines]
 # 18 Dec 12:10 (owner OK): an era-sweep card's stored Alt /itm/ link points at one old listing that Alt takes down once it has gone
 # (all 482 of the 2010 sweep opened 'This listing could not be found'), so those cards are searched by their official name like every other card
 sweep = {l.split(" | ")[0].strip() for l in qlines if "ERA SWEEP" in l}
+# 19 Dec (owner: "fix the fail cards"): Alt's own exact name for cards the manager checked by hand, and cards whose stored link had gone dead
+altn = json.load(open("db/alt-names.json")) if os.path.exists("db/alt-names.json") else {}
+deadlink = {l.split(" | ")[0] for l in log.splitlines() if " | MACHINE-RETRY | " in l and "search by name" in l}
 ids += sorted(f[:-5] for f in os.listdir("db/cards") if f.endswith(".json") and f[:-5] not in ids)
 out = []
 for cid in ids:
     if cid in done or not os.path.exists(f"db/cards/{cid}.json"): continue
     txt = open(f"db/cards/{cid}.json").read()
     url = next(iter(re.findall(r'https://alt\.xyz/itm/[0-9a-f-]+/(?:sold|external)', txt)), "")
-    if cid in sweep: url = ""
+    if cid in sweep or cid in altn or cid in deadlink: url = ""
     w = [x for x in cid.split("-") if x not in ("holo", "unlimited")]
     # 8 Dec 21:50 (owner): search first by the card's official name, e.g. "2000 Pokemon Gym Challenge 1st Edition Blaine's Charizard #2 Holo"
     nm = json.loads(txt).get("name", "")
     nm = re.sub(r"(#\w+)/\w+", r"\1", nm.replace("Pokémon", "Pokemon").replace("é", "e")).strip()
-    out.append({"id": cid, "n": nm, "q": "pokemon " + " ".join(w), "url": url})
+    o = {"id": cid, "n": nm, "q": "pokemon " + " ".join(w), "url": url}
+    if cid in altn: o["alt"] = altn[cid]
+    out.append(o)
     if len(out) >= n: break
 print(json.dumps(out, separators=(",", ":")))

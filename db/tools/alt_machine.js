@@ -71,6 +71,11 @@
     const ser = id.match(/pop-series-(\d+)/); if (ser) sets.push(new RegExp("\\bseries " + ser[1] + "\\b"));   // POP Series 7 is not Series 8
     return { num: vend ? undefined : num, words, sets, poke: t[0], first: /1st-edition/.test(id), shadowless: /shadowless/.test(id), unlimited: /unlimited/.test(id), norarity: /no-rarity/.test(id), japanese: /japanese|corocoro|-jp$|-jp-|tohoku|yokohama|promo-center|poke-center/.test(id) || /japanese/i.test(nm), holo: /holo/.test(id), reverse: /reverse/.test(id) }; };
   const ALIAS = { base: /\b(base|game|basic|expansion pack)\b/, set: /\b(set|game|basic|expansion pack)\b/, rocket: /\brocket/, team: /\b(team|rocket)/, sm: /\b(sm|sun)\b/, sv: /\b(sv|scarlet)\b/, swsh: /\b(swsh|sword)\b/, xy: /\bxy\b/, dp: /\b(dp|diamond)\b/, bw: /\b(bw|black)\b/, lv: /\blv|\blevel\b/, x: /\bx\b|\blvx\b/, vending: /\b(vending|quick starters?)\b/, pop: /\b(pop|organized play)\b/, corocoro: /coro ?coro/, topsun: /top ?sun/ };
+  // 19 Dec 2026 (owner: "fix the fail cards"): the manager checked these by hand: Alt files the SAME card under its own wording
+  // (e.g. "Black White Rare" for BWR, "Mew 151" for Scarlet & Violet 151). db/alt-names.json gives that exact Alt name; only a result
+  // with exactly that name is accepted, so no other card can be saved in its place.
+  const normA = (x) => (x || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9#]+/g, " ").trim();
+  const sameAlt = (nm, c) => !!(c && c.alt && normA(nm) === normA(c.alt));
   const matches = (name, card, wn) => { const n = " " + name.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/['\u2019]/g, "").replace(/1st ed\.?(ition)?/g, "1st edition").replace(/holographic/g, "holo").replace(/([a-z])japanese\b/g, "$1 japanese").replace(/[^a-z0-9#]+/g, " ") + " ";
     if (wn.num && /#/.test(n) && !/#nonum\b/.test(n)) {   // 15:55: Alt writes "#NoNum" for cards it has no number for
  const m = wn.num.match(/^(h?)(\d+)$/); if (!new RegExp("#" + (/promo/.test(card.id) ? "[a-z]*" : "") + m[1] + "0*" + m[2] + "[a-z]*\\b").test(n)) return false; }
@@ -151,7 +156,7 @@
             return [...name, ...tail].join(" "); };
           const named = c.n && c.n.includes("#") ? [pokeOf(c.n), wn.num || "", wn.japanese ? "japanese" : ""].join(" ").replace(/\s+/g, " ").trim() : "";
           if (c.url && /alt\.xyz\/itm\/.+\/(sold|external)$/.test(c.url)) cands.push([c.url, ""]);
-          else for (const q of [named, short, c.n || c.q, c.q].filter((x, k, a) => x && a.indexOf(x) === k)) {
+          else for (const q of [c.alt, named, short, c.n || c.q, c.q].filter((x, k, a) => x && a.indexOf(x) === k)) {
             {   // 9 Dec 02:05: Alt sometimes drops a query with "#" in it, or is slow to answer: search without "#", and try a slow search once more
               url = "/browse?query=" + encodeURIComponent(q.replace(/#/g, " ").replace(/\s+/g, " ").trim()) + "&soldListings=true&sortBy=newest_first";
               if (!(await load(url, (d) => hitsOf(d).length > 0, 25000))) { seen = []; continue; } }   // 10:40: 1, then 2, then 3 minutes (owner checked: the results do come back)   // 9 Dec 10:40: Alt stops answering searches for a minute or two after ~25 quick ones; an empty page means wait, not "no match"
@@ -162,14 +167,17 @@
             // and waited 6 minutes. Now only results with NO Pokemon card at all (football cards, a blank list) count as resting;
             // Pokemon results without this card are a real no-match: log what Alt showed and move on.
             const junk = (h) => h.length && h.filter(([, nm]) => /pok[eé]mon/i.test(nm || "")).length * 2 < h.length;   // 17:15: Alt's "resting" list is mostly sports cards with a stray Pokemon card or two
-            for (const w of [60000, 120000]) { if (!junk(allHits)) break; M.blocked = (M.blocked || 0) + 1; M.saw = sees(); M.waitUntil = Date.now() + w; await sleep(w); M.waitUntil = 0; newFrame(); await load(url, (d) => hitsOf(d).length > 0, 25000); await sleep(2500); allHits = hitsOf(frame.contentDocument); } seen = allHits.map(([, nm]) => nm).filter(Boolean).slice(0, 3); cands = allHits.filter(([, nm]) => matches(nm || "", c, wn)).slice(0, 3); await sleep(1000);
+            for (const w of [60000, 120000]) { if (!junk(allHits)) break; M.blocked = (M.blocked || 0) + 1; M.saw = sees(); M.waitUntil = Date.now() + w; await sleep(w); M.waitUntil = 0; newFrame(); await load(url, (d) => hitsOf(d).length > 0, 25000); await sleep(2500); allHits = hitsOf(frame.contentDocument); } seen = allHits.map(([, nm]) => nm).filter(Boolean).slice(0, 3); cands = allHits.filter(([, nm]) => (matches(nm || "", c, wn) || sameAlt(nm, c))).slice(0, 3); await sleep(1000);
             if (cands.length) break; }
           // 15:45: if EVERY wording came back empty, Alt itself was blank (the 14:41 shift failed 16 cards that were found this morning
           // with "Alt showed: nothing"). Wait one minute with a fresh frame and try the short wording once more before calling it a miss.
           if (!cands.length && !seen.length && !c.url) { M.blocked = (M.blocked || 0) + 1; M.saw = sees(); M.waitUntil = Date.now() + 60000; await sleep(60000); M.waitUntil = 0; newFrame();
             url = "/browse?query=" + encodeURIComponent(short) + "&soldListings=true&sortBy=newest_first";
-            if (await load(url, (d) => hitsOf(d).length > 0, 15000)) { await sleep(2500); const h2 = hitsOf(frame.contentDocument); seen = h2.map(([, nm]) => nm).filter(Boolean).slice(0, 3); cands = h2.filter(([, nm]) => matches(nm || "", c, wn)).slice(0, 3); } }
+            if (await load(url, (d) => hitsOf(d).length > 0, 15000)) { await sleep(2500); const h2 = hitsOf(frame.contentDocument); seen = h2.map(([, nm]) => nm).filter(Boolean).slice(0, 3); cands = h2.filter(([, nm]) => (matches(nm || "", c, wn) || sameAlt(nm, c))).slice(0, 3); } }
           if (!cands.length) {   // 14:05 (owner): no retries at the end of the line; every miss goes on the fail list and the manager works that list once all cards are done
+            // 19 Dec (owner: "fix the fail cards"): 240 cards failed with "Alt showed: nothing" while Alt itself was blank, and every one checked
+            // by hand was there. A blank answer gets ONE more go at the end of the queue before it counts as a fail.
+            if (!seen.length && !c.again) { M.queue.push({ ...c, again: 1 }); await sleep(6000); continue; }
             M.fail.push({ id: c.id, why: "no exact match in Alt search; Alt showed: " + (seen.join(" / ") || "nothing") }); await sleep(6000); continue; }
           let best = null, bestUrl = "", bestName = "";
           for (const [url, nm] of cands) { const r = await readUrl(url); if (r && (!best || sales(r) > sales(best))) { best = r; bestUrl = url; bestName = nm; } if (best && sales(best) >= 5) break; await sleep(6000); }
