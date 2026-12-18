@@ -9353,3 +9353,5 @@ porygon-z-japanese-clash-at-summit-l3-1st-edition-holo-67 | MACHINE-FAIL | 2026-
 blissey-prime-spanish-106 | MACHINE-FAIL | 2026-12-18 | no exact match in Alt search; Alt showed: nothing
 togetic-japanese-card-game-legend-reviving-legends-1st-edition-reverse-holo-60 | MACHINE-FAIL | 2026-12-18 | no exact match in Alt search; Alt showed: nothing
 magmortar-unleashed-cracked-ice-2 | MACHINE-FAIL | 2026-12-18 | no exact match in Alt search; Alt showed: nothing
+bellossom-japanese-reviving-legends-1st-edition-holo-4 | ONEREAD-DONE | 2026-12-18 | replaced 6 sales (last 12 months + Alt's span per grade) with 52 from Alt; pop 15 grades
+mismagius-unleashed-holo-5 | ONEREAD-DONE | 2026-12-18 | replaced 2 sales (last 12 months + Alt's span per grade) with 53 from Alt; pop 19 grades

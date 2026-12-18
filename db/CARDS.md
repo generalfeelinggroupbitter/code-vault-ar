@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 364251 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 364348 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -67467,10 +67467,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8.5**: 2 sales, newest 2026-05-03 at $124
 
 ## 2010 Pokémon Heartgold & Soulsilver Unleashed Holo Mismagius #5
-`mismagius-unleashed-holo-5` · checked 2026-12-17 · https://alt.xyz/itm/e475c2dd-6c3f-4a3a-8985-17fc2edc09b2/sold
+`mismagius-unleashed-holo-5` · checked 2026-12-18 · https://alt.xyz/itm/e475c2dd-6c3f-4a3a-8985-17fc2edc09b2/sold, https://alt.xyz/itm/61a5cce6-6df4-4a73-aeb4-585363eb0f72/sold
 
-- **PSA 9**: 1 sale, newest 2026-11-13 at $250
+- **PSA 10**: 7 sales, newest 2025-10-26 at $312
+- **PSA 9**: 15 sales, newest 2026-11-13 at $250
+- **PSA 8**: 9 sales, newest 2026-10-23 at $30
+- **PSA 7**: 11 sales, newest 2026-09-07 at $13
+- **PSA 6**: 1 sale, newest 2025-11-07 at $12
 - **PSA 1**: 1 sale, newest 2026-11-23 at $60
+- **CGC 9.5**: 1 sale, newest 2025-03-08 at $30
+- **CGC 9**: 4 sales, newest 2026-05-17 at $15
+- **CGC 8.5**: 2 sales, newest 2026-11-01 at $30
+- **BGS 8.5**: 1 sale, newest 2022-06-20 at $15
+- **CGC 6**: 1 sale, newest 2026-11-15 at $12
 
 ## 2010 Pokémon Heartgold & Soulsilver Unleashed Holo Politoed #7
 `politoed-unleashed-holo-7` · checked 2026-12-18 · https://alt.xyz/itm/a47c6e17-3bff-479d-93da-cfcf3b10a877/sold, https://alt.xyz/itm/2c09aa78-06c0-4ad3-b098-187d0587fdcf/sold, https://alt.xyz/itm/874e00e2-abfb-4350-9cb3-440cbcaa91b9/sold, https://alt.xyz/itm/85a54c44-0dca-4d56-b50c-5ad720dc402f/sold
@@ -71393,10 +71402,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-05-17 at $57
 
 ## 2010 Pokémon Reviving Legends Japanese Holo 1st Edition Bellossom #4
-`bellossom-japanese-reviving-legends-1st-edition-holo-4` · checked 2026-12-17 · https://alt.xyz/itm/453292a4-7f98-4bb1-9c82-61adc9b79c52/sold
+`bellossom-japanese-reviving-legends-1st-edition-holo-4` · checked 2026-12-18 · https://alt.xyz/itm/453292a4-7f98-4bb1-9c82-61adc9b79c52/sold, https://alt.xyz/itm/777ede95-ba38-439e-90c5-8339f51bb833/sold
 
-- **PSA 10**: 5 sales, newest 2026-10-29 at $250
-- **PSA 9**: 1 sale, newest 2026-11-03 at $90
+- **PSA 10**: 15 sales, newest 2026-10-29 at $250
+- **PSA 9**: 15 sales, newest 2026-12-05 at $30
+- **PSA 8**: 2 sales, newest 2026-12-13 at $24
+- **PSA 7**: 3 sales, newest 2026-11-14 at $6
+- **CGC 10**: 5 sales, newest 2026-06-25 at $79
+- **CGC 9.5**: 1 sale, newest 2026-05-31 at $8
+- **CGC 9**: 4 sales, newest 2026-10-18 at $19
+- **CGC 8**: 2 sales, newest 2026-12-06 at $17
+- **BGS 9.5**: 3 sales, newest 2025-01-27 at $16
+- **CGC Pristine 10**: 2 sales, newest 2026-11-19 at $114
 
 ## 2010 Pokémon Reviving Legends Japanese Holo Raikou/Suicune Legend #68
 `raikou-suicune-legend-japanese-reviving-legends-holo-68` · checked 2026-12-18 · https://alt.xyz/itm/99306a59-daa8-4ded-8ada-97cc3e5c1425/sold, https://alt.xyz/itm/3b4dd254-84e1-4f01-84ed-ebcdce501b50/sold
