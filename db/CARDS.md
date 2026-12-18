@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 364236 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 364251 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -69029,10 +69029,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-10-19 at $150
 
 ## 2010 Pokémon Heartgold and Soulsilver Undaunted Reverse Holo Scyther #65
-`scyther-undaunted-reverse-holo-65` · checked 2026-12-17 · https://alt.xyz/itm/ba3eca84-cfef-454a-9d03-cbd51b4de788/sold
+`scyther-undaunted-reverse-holo-65` · checked 2026-12-18 · https://alt.xyz/itm/ba3eca84-cfef-454a-9d03-cbd51b4de788/sold, https://alt.xyz/itm/2e64de9e-1474-4386-a57f-951e3ee02ce9/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-03 at $275
+- **PSA 10**: 1 sale, newest 2023-10-22 at $305
+- **PSA 9**: 6 sales, newest 2026-10-03 at $275
 - **PSA 8**: 1 sale, newest 2026-11-02 at $85
+- **PSA 7**: 1 sale, newest 2026-05-24 at $26
+- **PSA 6**: 2 sales, newest 2026-09-23 at $30
+- **PSA 5**: 1 sale, newest 2026-08-24 at $28
+- **PSA 2**: 2 sales, newest 2021-12-05 at $17
+- **CGC 9**: 1 sale, newest 2026-01-06 at $48
+- **CGC 8.5**: 1 sale, newest 2026-05-03 at $31
+- **CGC 8**: 1 sale, newest 2025-02-15 at $24
 
 ## 2010 Pokémon Heartgold and Soulsilver Undaunted Reverse Holo Slowbro #38
 `slowbro-undaunted-reverse-holo-38` · checked 2026-12-17 · https://alt.xyz/itm/4874cf59-8f4f-444d-9d91-71d3262c105d/sold
@@ -70349,7 +70357,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2024-07-01 at $45
 
 ## 2010 Pokémon Japanese Promo L3 Purchase Campaign-Jumbo Zoroark/Lgndry Pkmn
-`zoroark-lgndry-pkmn-japanese-promo` · checked 2026-12-17 · https://alt.xyz/itm/5b0e145c-7d28-46fb-bf4b-b13bc4f2e622/sold
+`zoroark-lgndry-pkmn-japanese-promo` · checked 2026-12-18 · https://alt.xyz/itm/5b0e145c-7d28-46fb-bf4b-b13bc4f2e622/sold, https://alt.xyz/itm/67da5f42-be23-4e77-9a14-d943751688f7/sold
 
 - **PSA 9**: 1 sale, newest 2026-10-23 at $265
 - **PSA 8**: 1 sale, newest 2026-10-20 at $128

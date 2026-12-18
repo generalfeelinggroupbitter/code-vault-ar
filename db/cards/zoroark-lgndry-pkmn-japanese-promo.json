@@ -28,8 +28,43 @@
   "Alt"
  ],
  "sources": [
-  "https://alt.xyz/itm/5b0e145c-7d28-46fb-bf4b-b13bc4f2e622/sold"
+  "https://alt.xyz/itm/5b0e145c-7d28-46fb-bf4b-b13bc4f2e622/sold",
+  "https://alt.xyz/itm/67da5f42-be23-4e77-9a14-d943751688f7/sold"
  ],
  "note": "Era sweep 2010 (HGSS era): new card from Alt sold listings (90 days, $50+). The Miner gives it its full read.",
- "asOf": "2026-12-17"
+ "asOf": "2026-12-18",
+ "pop": [
+  [
+   "PSA 10",
+   48
+  ],
+  [
+   "PSA 9",
+   52
+  ],
+  [
+   "PSA 8",
+   16
+  ],
+  [
+   "PSA 7",
+   5
+  ],
+  [
+   "PSA 6",
+   4
+  ],
+  [
+   "PSA 5",
+   3
+  ],
+  [
+   "PSA 4",
+   1
+  ],
+  [
+   "PSA Authentic",
+   2
+  ]
+ ]
 }
