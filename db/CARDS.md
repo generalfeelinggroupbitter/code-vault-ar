@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 366117 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 366142 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -69168,10 +69168,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2025-05-15 at $120
 
 ## 2010 Pokémon Heartgold and Soulsilver Undaunted Reverse Holo Scyther #36
-`scyther-undaunted-reverse-holo-36` · checked 2026-12-17 · https://alt.xyz/itm/58b40764-a9f4-4d47-ac6b-6db2e0f1ee83/sold
+`scyther-undaunted-reverse-holo-36` · checked 2026-12-19 · https://alt.xyz/itm/58b40764-a9f4-4d47-ac6b-6db2e0f1ee83/sold, https://alt.xyz/itm/69642acf-d864-4f0f-b14d-d7e1c42b5dd9/sold
 
-- **PSA 7**: 2 sales, newest 2026-11-01 at $51
-- **CGC 8.5**: 1 sale, newest 2026-10-19 at $150
+- **PSA 9**: 6 sales, newest 2026-06-12 at $500
+- **PSA 8**: 3 sales, newest 2026-09-27 at $230
+- **PSA 7**: 3 sales, newest 2026-11-01 at $88
+- **CGC 9**: 3 sales, newest 2026-01-30 at $34
+- **CGC 8.5**: 3 sales, newest 2026-10-19 at $150
+- **CGC Authentic**: 1 sale, newest 2026-08-07 at $100
 
 ## 2010 Pokémon Heartgold and Soulsilver Undaunted Reverse Holo Scyther #65
 `scyther-undaunted-reverse-holo-65` · checked 2026-12-18 · https://alt.xyz/itm/ba3eca84-cfef-454a-9d03-cbd51b4de788/sold, https://alt.xyz/itm/2e64de9e-1474-4386-a57f-951e3ee02ce9/sold
@@ -69793,10 +69797,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-12-15 at $14
 
 ## 2010 Pokémon Heartgold Soulsilver Reverse Foil Lapras R #24
-`lapras-r-reverse-holo-24` · checked 2026-12-17 · https://alt.xyz/itm/7c003c07-54d4-4a4a-83d6-8219ff7d48c9/sold
+`lapras-r-reverse-holo-24` · checked 2026-12-19 · https://alt.xyz/itm/7c003c07-54d4-4a4a-83d6-8219ff7d48c9/sold, https://alt.xyz/itm/4c00f76e-ce68-4bc2-8ff9-823167e5ebdc/sold
 
-- **PSA 8**: 1 sale, newest 2026-09-24 at $150
+- **PSA 9**: 2 sales, newest 2025-07-27 at $103
+- **PSA 8**: 5 sales, newest 2026-09-24 at $150
+- **CGC 10**: 1 sale, newest 2026-01-10 at $189
 - **CGC 9**: 1 sale, newest 2026-12-15 at $125
+- **CGC 6**: 1 sale, newest 2026-10-28 at $50
+- **CGC Authentic**: 1 sale, newest 2025-11-30 at $6
 
 ## 2010 Pokémon Heartgold Soulsilver Reverse Foil Vulpix #87
 `vulpix-reverse-holo-87` · checked 2026-12-18 · https://alt.xyz/itm/c13073b8-3a51-44c7-82d7-33a025a8b521/sold, https://alt.xyz/itm/b7fcf461-61cd-4f6b-b850-ed4ea89a6d73/sold

@@ -9424,3 +9424,5 @@ charizard-japanese-attack-kids-6-2010-2 | MACHINE-FAIL | 2026-12-19 | no exact m
 lapras-star-promo-holo-hgss14 | MACHINE-FAIL | 2026-12-19 | no exact match in Alt search; Alt showed: nothing
 raichu-spanish-10 | ONEREAD-DONE | 2026-12-19 | replaced 2 sales (last 12 months + Alt's span per grade) with 5 from Alt; pop 5 grades
 feraligatr-reverse-holo-20 | ONEREAD-DONE | 2026-12-19 | replaced 3 sales (last 12 months + Alt's span per grade) with 13 from Alt; pop 15 grades
+scyther-undaunted-reverse-holo-36 | ONEREAD-DONE | 2026-12-19 | replaced 3 sales (last 12 months + Alt's span per grade) with 19 from Alt; pop 13 grades
+lapras-r-reverse-holo-24 | ONEREAD-DONE | 2026-12-19 | replaced 2 sales (last 12 months + Alt's span per grade) with 11 from Alt; pop 13 grades
