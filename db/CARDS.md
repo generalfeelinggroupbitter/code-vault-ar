@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 361769 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 361795 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -71502,11 +71502,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-11-25 at $96
 
 ## 2010 Summit Pokémon Clash At the 1st Edition Japanese Psyduck #15
-`psyduck-japanese-summit-1st-edition-15` · checked 2026-12-17 · https://alt.xyz/itm/14a476ad-8d3b-4ad8-8a7b-18568c251789/sold
+`psyduck-japanese-summit-1st-edition-15` · checked 2026-12-18 · https://alt.xyz/itm/14a476ad-8d3b-4ad8-8a7b-18568c251789/sold, https://alt.xyz/itm/ce75187f-4b06-459b-a38f-3abe6fec1de3/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-16 at $338
-- **PSA 9**: 4 sales, newest 2026-10-11 at $68
-- **PSA 8**: 1 sale, newest 2026-10-11 at $64
+- **PSA 10**: 16 sales, newest 2026-12-16 at $338
+- **PSA 9**: 13 sales, newest 2026-10-11 at $74
+- **PSA 8**: 3 sales, newest 2026-10-11 at $64
+- **PSA 6**: 1 sale, newest 2026-08-23 at $100
+- **PSA 4**: 1 sale, newest 2026-12-08 at $24
+- **CGC 10**: 3 sales, newest 2026-06-08 at $90
+- **CGC Pristine 10**: 2 sales, newest 2024-07-24 at $71
 
 ## 2010 Summit Pokémon Clash At the Unlimited Japanese Dialga/Palkia Legend #72
 `dialga-palkia-legend-japanese-summit-72` · checked 2026-12-18 · https://alt.xyz/itm/9e67ff84-a0a4-45d2-911a-22400970bc36/sold, https://alt.xyz/itm/c150cd54-d4cc-4fa2-ad6a-dadd02b8fe4f/sold
