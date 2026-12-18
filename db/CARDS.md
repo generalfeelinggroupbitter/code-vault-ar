@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 362496 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 362501 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -69863,9 +69863,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 1 sale, newest 2026-10-09 at $50
 
 ## 2010 Pokémon Hs Unleashed Reverse Holo Steelix #24
-`steelix-hs-unleashed-reverse-holo-24` · checked 2026-12-17 · https://alt.xyz/itm/b6244985-a57b-494c-b0a5-9ee6237328c0/sold
+`steelix-hs-unleashed-reverse-holo-24` · checked 2026-12-18 · https://alt.xyz/itm/b6244985-a57b-494c-b0a5-9ee6237328c0/sold, https://alt.xyz/itm/7724f0fb-3593-43be-9a4c-0e602daae24d/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-29 at $510
+- **PSA 10**: 3 sales, newest 2026-11-29 at $510
+- **PSA 9**: 2 sales, newest 2023-01-20 at $28
+- **PSA 7**: 2 sales, newest 2026-04-12 at $16
 
 ## 2010 Pokémon Hs Unleashed Reverse Holo Tyranitar #26
 `tyranitar-hs-unleashed-reverse-holo-26` · checked 2026-12-17 · https://alt.xyz/itm/1fe72239-32f7-43f9-8a7c-3866332ea015/sold
