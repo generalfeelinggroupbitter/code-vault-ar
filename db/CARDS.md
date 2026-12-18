@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 355951 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 356045 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -65875,14 +65875,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-12-05 at $87
 
 ## 2010 Pokémon Black and White Collection Japanese 1st Edition Secret Holo Pikachu #56
-`pikachu-japanese-collection-1st-edition-holo-56` · checked 2026-12-17 · https://alt.xyz/itm/9a0807ab-b11c-4133-ac2a-bf1197f0f0d0/sold
+`pikachu-japanese-collection-1st-edition-holo-56` · checked 2026-12-18 · https://alt.xyz/itm/9a0807ab-b11c-4133-ac2a-bf1197f0f0d0/sold, https://alt.xyz/itm/ee10ff12-2b60-48c6-9ddd-483eecd7db72/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-10 at $3,120
-- **PSA 9**: 4 sales, newest 2026-12-01 at $470
-- **PSA 8**: 1 sale, newest 2026-11-24 at $446
-- **PSA 7**: 1 sale, newest 2026-12-06 at $153
-- **PSA 5**: 1 sale, newest 2026-10-26 at $150
-- **PSA 1**: 1 sale, newest 2026-10-25 at $100
+- **PSA 10**: 13 sales, newest 2026-12-10 at $3,120
+- **PSA 9**: 16 sales, newest 2026-12-01 at $470
+- **PSA 8**: 13 sales, newest 2026-11-24 at $446
+- **PSA 7**: 5 sales, newest 2026-12-06 at $153
+- **PSA 6**: 8 sales, newest 2026-05-08 at $143
+- **PSA 5**: 2 sales, newest 2026-10-26 at $150
+- **PSA 4**: 3 sales, newest 2026-08-16 at $99
+- **PSA 3**: 1 sale, newest 2023-11-20 at $12
+- **PSA 2**: 3 sales, newest 2026-08-31 at $69
+- **PSA 1**: 2 sales, newest 2026-10-25 at $100
+- **BGS 6.5**: 1 sale, newest 2023-10-29 at $59
 
 ## 2010 Pokémon Black and White Collection Japanese Foil Pikachu #56
 `pikachu-japanese-collection-56` · checked 2026-12-17 · https://alt.xyz/itm/6852f369-c93f-47d3-a9f4-29e9b41f05ac/sold, https://alt.xyz/itm/0fc40220-08a6-492e-aa2f-e1e8657f67e2/sold
@@ -69701,11 +69706,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 1 sale, newest 2026-11-19 at $32,962
 
 ## 2010 Pokémon Legend Promos Japanese Lost Link Prize Holo Lost Remover #057
-`lost-remover-japanese-legend-promo-holo-57` · checked 2026-12-17 · https://alt.xyz/itm/3e162b4c-306f-4fcf-967e-8a3ede7d5b17/sold
+`lost-remover-japanese-legend-promo-holo-57` · checked 2026-12-18 · https://alt.xyz/itm/3e162b4c-306f-4fcf-967e-8a3ede7d5b17/sold, https://alt.xyz/itm/7eddb213-f0db-40d3-9d72-994fad51794d/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-11 at $5,000
-- **PSA 9**: 3 sales, newest 2026-09-30 at $320
-- **CGC 8.5**: 1 sale, newest 2026-10-13 at $499
+- **PSA 10**: 16 sales, newest 2026-11-11 at $5,000
+- **PSA 9**: 16 sales, newest 2026-09-30 at $320
+- **PSA 8**: 10 sales, newest 2026-05-18 at $130
+- **PSA 7**: 2 sales, newest 2025-08-02 at $53
+- **PSA 5**: 1 sale, newest 2024-04-28 at $18
+- **CGC 8.5**: 2 sales, newest 2026-10-13 at $499
 - **BGS 8**: 1 sale, newest 2026-10-13 at $250
 - **CGC 6.5**: 1 sale, newest 2026-11-08 at $110
 
