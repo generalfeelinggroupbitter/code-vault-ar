@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 364154 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 364218 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -70210,9 +70210,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 1 sale, newest 2024-05-05 at $10
 
 ## 2010 Pokémon Japanese Clash At the Summit 1st Edition Magmortar-Reverse Foil #14
-`magmortar-reverse-foil-japanese-clash-at-summit-1st-edition-reverse-holo-14` · checked 2026-12-17 · https://alt.xyz/itm/27afe5bd-a3d2-4508-9213-8d5b10b0c2db/sold
+`magmortar-reverse-foil-japanese-clash-at-summit-1st-edition-reverse-holo-14` · checked 2026-12-18 · https://alt.xyz/itm/27afe5bd-a3d2-4508-9213-8d5b10b0c2db/sold, https://alt.xyz/itm/f379a740-37e8-4a45-b731-41202d85f4da/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-03 at $235
+- **PSA 10**: 11 sales, newest 2026-12-03 at $235
+- **PSA 9**: 3 sales, newest 2025-07-12 at $20
+- **PSA 8**: 1 sale, newest 2022-08-17 at $16
 
 ## 2010 Pokémon Japanese Clash at the Summit 1st Edition Palkia & Dialga LEGEND #72 Holo
 `palkia-dialga-legend-japanese-clash-at-the-summit-1st-edition-holo-72` · checked 2026-12-11 · https://alt.xyz/itm/36967aec-2124-4eaf-b0a5-0abb2f8c83cb/sold
@@ -72060,10 +72062,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2023-08-02 at $50
 
 ## 2010 Unleashed English Cracked Ice Holo Stage 1 Blisters Xatu #11
-`xatu-unleashed-cracked-ice-holo-11` · checked 2026-12-17 · https://alt.xyz/itm/e054e868-46fd-4faf-b74a-358fc48759e4/sold
+`xatu-unleashed-cracked-ice-holo-11` · checked 2026-12-18 · https://alt.xyz/itm/e054e868-46fd-4faf-b74a-358fc48759e4/sold, https://alt.xyz/itm/8c3347b3-ec3a-441b-8574-2cdc781be1ec/sold
 
-- **CGC 10**: 1 sale, newest 2026-10-13 at $279
-- **CGC 9**: 1 sale, newest 2026-10-13 at $60
+- **PSA 10**: 3 sales, newest 2026-01-03 at $1,250
+- **PSA 9**: 16 sales, newest 2026-10-07 at $150
+- **PSA 8**: 16 sales, newest 2026-12-12 at $37
+- **PSA 7**: 2 sales, newest 2026-11-01 at $38
+- **PSA 6**: 1 sale, newest 2025-06-08 at $7
+- **CGC 10**: 2 sales, newest 2026-11-07 at $180
+- **CGC 9**: 3 sales, newest 2026-04-13 at $22
+- **CGC 8.5**: 3 sales, newest 2026-06-23 at $17
+- **BGS 9**: 1 sale, newest 2026-06-11 at $18
+- **CGC 4.5**: 2 sales, newest 2026-08-11 at $8
+- **CGC Authentic**: 1 sale, newest 2026-10-25 at $6
+- **CGC Pristine 10**: 4 sales, newest 2026-03-29 at $510
 
 ## 2010 Unleashed English Crosshatch Holo (Cross. Holo) City Championships Poliwag #58
 `poliwag-unleashed-holo-58` · checked 2026-12-17 · https://alt.xyz/itm/646a6305-0a24-4253-abc0-bf3409c8cb72/sold
