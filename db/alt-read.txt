@@ -9430,3 +9430,5 @@ gyarados-spanish-4 | ONEREAD-DONE | 2026-12-19 | replaced 4 sales (last 12 month
 sentret-80 | ONEREAD-DONE | 2026-12-19 | replaced 2 sales (last 12 months + Alt's span per grade) with 2 from Alt; pop 11 grades
 pokemon-collector-japanese-steelix-constructed-standard-deck-1st-edition-17 | ONEREAD-DONE | 2026-12-19 | replaced 3 sales (last 12 months + Alt's span per grade) with 8 from Alt; pop 3 grades
 chinchou-japanese-reviving-legends-1st-edition-18 | ONEREAD-DONE | 2026-12-19 | replaced 2 sales (last 12 months + Alt's span per grade) with 14 from Alt; pop 8 grades
+pupitar-reverse-foil-japanese-reviving-legends-1st-edition-reverse-holo-34 | ONEREAD-DONE | 2026-12-19 | replaced 2 sales (last 12 months + Alt's span per grade) with 3 from Alt; pop 3 grades
+bronzor-reverse-foil-japanese-clash-at-summit-1st-edition-reverse-holo-56 | ONEREAD-DONE | 2026-12-19 | replaced 2 sales (last 12 months + Alt's span per grade) with 3 from Alt; pop 3 grades

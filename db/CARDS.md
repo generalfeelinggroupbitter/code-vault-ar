@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 366180 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 366182 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -70404,10 +70404,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-07-06 at $16
 
 ## 2010 Pokémon Japanese Clash At the Summit 1st Edition Bronzor-Reverse Foil #56
-`bronzor-reverse-foil-japanese-clash-at-summit-1st-edition-reverse-holo-56` · checked 2026-12-17 · https://alt.xyz/itm/d90ccdd4-a757-4810-a458-a6233e071b6b/sold
+`bronzor-reverse-foil-japanese-clash-at-summit-1st-edition-reverse-holo-56` · checked 2026-12-19 · https://alt.xyz/itm/d90ccdd4-a757-4810-a458-a6233e071b6b/sold, https://alt.xyz/itm/9e4c2d34-03d4-4361-b939-a33102422dd7/sold
 
 - **PSA 10**: 1 sale, newest 2026-10-18 at $139
-- **PSA 9**: 1 sale, newest 2026-10-11 at $60
+- **PSA 9**: 2 sales, newest 2026-10-11 at $60
 
 ## 2010 Pokémon Japanese Clash At the Summit 1st Edition Celebi-Reverse Foil #37
 `celebi-reverse-foil-japanese-clash-at-summit-1st-edition-reverse-holo-37` · checked 2026-12-18 · https://alt.xyz/itm/6337d6c7-d592-489c-bd8f-eebcd0cd423b/sold, https://alt.xyz/itm/b1543987-cb72-4403-a65d-5b4ec0246b67/sold
@@ -70665,9 +70665,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-10-08 at $65
 
 ## 2010 Pokémon Japanese Reviving Legends 1st Edition Pupitar-Reverse Foil #34
-`pupitar-reverse-foil-japanese-reviving-legends-1st-edition-reverse-holo-34` · checked 2026-12-17 · https://alt.xyz/itm/1f70e0fc-f539-4a31-806a-320d10564684/sold
+`pupitar-reverse-foil-japanese-reviving-legends-1st-edition-reverse-holo-34` · checked 2026-12-19 · https://alt.xyz/itm/1f70e0fc-f539-4a31-806a-320d10564684/sold, https://alt.xyz/itm/652b297a-206e-4533-b819-911e036b203a/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-15 at $140
+- **PSA 10**: 3 sales, newest 2026-11-15 at $140
 
 ## 2010 Pokémon Japanese Reviving Legends 1st Edition Raikou & Suicune LEGEND (Top) #67 Holo
 `raikou-suicune-legend-japanese-reviving-legends-1st-edition-holo-67` · checked 2026-12-05 · -
