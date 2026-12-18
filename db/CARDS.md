@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 362321 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 362340 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -69853,10 +69853,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-23 at $190
 
 ## 2010 Pokémon Japanese Black & White Promo Black & White Collection Zoroark #7
-`zoroark-japanese-promo-7` · checked 2026-12-17 · https://alt.xyz/itm/46a6e25a-9634-4b15-9d96-dc6aa1f321af/sold
+`zoroark-japanese-promo-7` · checked 2026-12-18 · https://alt.xyz/itm/46a6e25a-9634-4b15-9d96-dc6aa1f321af/sold, https://alt.xyz/itm/7dddd3c8-ac73-486a-b023-75598dd4e140/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-06 at $550
-- **PSA 9**: 1 sale, newest 2026-10-25 at $114
+- **PSA 10**: 13 sales, newest 2026-12-06 at $550
+- **PSA 9**: 6 sales, newest 2026-10-25 at $114
+- **PSA 8**: 1 sale, newest 2026-03-15 at $18
+- **PSA 6**: 1 sale, newest 2025-06-17 at $47
 
 ## 2010 Pokémon Japanese Black & White Promo Center 15th Anniversary Full Art Pikachu #229
 `15th-anniversary-full-art-pikachu-bw-promo-center-229` · checked 2026-12-11 · https://alt.xyz/itm/1c519f53-42e7-4c66-abf3-23b1abaf7061/sold
