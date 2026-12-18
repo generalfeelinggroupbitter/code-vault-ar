@@ -1310,3 +1310,5 @@ spiritomb-arceus-holo-32 | CGC 10 | $4 | 2026-04-23 | Alt-reported eBay (auction
 spiritomb-arceus-holo-32 | CGC 10 | $4 | 2025-10-01 | Alt-reported eBay (auction) | grade median $21 | OPEN
 spiritomb-arceus-holo-32 | CGC 8.5 | $1 | 2024-09-01 | Alt-reported eBay (auction) | grade median $12 | OPEN
 celebi-japanese-clash-at-summit-l3-1st-edition-holo-37 | CGC 10 | $20 | 2025-04-13 | Alt-reported eBay (auction) | grade median $86 | OPEN
+pikachu-world-collection-polish-holo | BGS 9.5 | $40 | 2024-01-14 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $210 | OPEN
+pikachu-world-collection-polish-holo | BGS 9.5 | $46 | 2023-12-17 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $210 | OPEN

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 358387 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 358524 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -67699,11 +67699,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-11-29 at $103
 
 ## 2010 Pokémon Heartgold and Soulsilver Promo Crosshatch Holo Pokémon League '10 Delibird #39123
-`delibird-promo-holo-39123` · checked 2026-12-17 · https://alt.xyz/itm/33c34083-aaca-4745-89ed-e1dcdf051a21/sold
+`delibird-promo-holo-39123` · checked 2026-12-18 · https://alt.xyz/itm/33c34083-aaca-4745-89ed-e1dcdf051a21/sold, https://alt.xyz/itm/78da83b7-c3ec-4dd8-b5d4-84eb17940168/sold
 
-- **PSA 10**: 6 sales, newest 2026-11-05 at $1,000
-- **PSA 9**: 1 sale, newest 2026-10-08 at $81
+- **PSA 10**: 15 sales, newest 2026-11-05 at $1,000
+- **PSA 9**: 14 sales, newest 2026-10-08 at $81
 - **PSA 8**: 1 sale, newest 2026-11-17 at $53
+- **PSA 7**: 4 sales, newest 2026-11-09 at $35
+- **PSA 6**: 1 sale, newest 2026-11-30 at $32
+- **CGC 10**: 10 sales, newest 2026-09-18 at $131
+- **CGC 9.5**: 1 sale, newest 2026-11-16 at $45
+- **CGC 9**: 10 sales, newest 2026-11-01 at $25
+- **CGC 8.5**: 2 sales, newest 2026-01-24 at $8
+- **CGC 6.5**: 1 sale, newest 2026-10-25 at $10
+- **CGC 7.5**: 1 sale, newest 2024-08-15 at $5
 
 ## 2010 Pokémon Heartgold and Soulsilver Promo Holo Raikou #HGSS19
 `raikou-promo-holo-hgss19` · checked 2026-12-17 · https://alt.xyz/itm/6fc45a53-eb93-4948-8d1e-5bf2dcd238e4/sold
@@ -70170,17 +70178,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 3**: 1 sale, newest 2026-10-05 at $577
 
 ## 2010 Pokémon Pikachu World Collection Polish Holo Pikachu
-`pikachu-world-collection-polish-holo` · checked 2026-12-17 · https://alt.xyz/itm/b93fb6c0-9f7d-4645-8841-41c01225fd2a/sold
+`pikachu-world-collection-polish-holo` · checked 2026-12-18 · https://alt.xyz/itm/b93fb6c0-9f7d-4645-8841-41c01225fd2a/sold, https://alt.xyz/itm/0f2574df-4bb9-43d6-9752-fa4fadea60de/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-16 at $900
-- **PSA 9**: 11 sales, newest 2026-12-06 at $492
-- **PSA 8**: 4 sales, newest 2026-11-22 at $338
-- **PSA 7**: 2 sales, newest 2026-10-05 at $550
-- **PSA 6**: 2 sales, newest 2026-11-15 at $255
+- **PSA 9**: 16 sales, newest 2026-12-06 at $492
+- **PSA 8**: 15 sales, newest 2026-11-22 at $338
+- **PSA 7**: 9 sales, newest 2026-10-05 at $550
+- **PSA 6**: 16 sales, newest 2026-11-15 at $255
+- **PSA 5**: 9 sales, newest 2026-03-01 at $228
 - **PSA 4**: 3 sales, newest 2026-11-08 at $210
-- **PSA 3**: 1 sale, newest 2026-12-06 at $110
-- **PSA 1**: 1 sale, newest 2026-09-27 at $433
+- **PSA 3**: 4 sales, newest 2026-12-06 at $110
+- **PSA 1**: 2 sales, newest 2026-09-27 at $433
+- **CGC 8**: 2 sales, newest 2026-03-04 at $338
+- **BGS 10**: 16 sales, newest 2026-08-23 at $1,500
+- **BGS 9.5**: 8 sales, newest 2025-10-05 at $228
+- **BGS 8**: 1 sale, newest 2025-10-30 at $167
+- **BGS Black Label 10**: 6 sales, newest 2026-01-25 at $3,550
+- **CGC 4.5**: 1 sale, newest 2026-09-26 at $230
 - **CGC 6**: 1 sale, newest 2026-11-11 at $250
+- **PSA 7.5**: 1 sale, newest 2026-06-30 at $330
 
 ## 2010 Pokémon Pikachu World Collection Portuguese Holo Pikachu
 `pikachu-world-collection-portuguese-holo` · checked 2026-12-17 · https://alt.xyz/itm/00d5ef6b-85b2-4496-ac47-cc8f6e6f21fc/sold

@@ -9144,3 +9144,5 @@ pikachu-world-collection-spanish-holo | ONEREAD-DONE | 2026-12-18 | replaced 43 
 gengar-triumphant-german-holo-94 | ONEREAD-DONE | 2026-12-18 | replaced 3 sales (last 12 months + Alt's span per grade) with 10 from Alt; pop 27 grades
 crobat-hs-unleashed-promo-1495 | ONEREAD-DONE | 2026-12-18 | replaced 10 sales (last 12 months + Alt's span per grade) with 84 from Alt; pop 17 grades
 pikachu-undaunted-61 | ONEREAD-DONE | 2026-12-18 | replaced 12 sales (last 12 months + Alt's span per grade) with 70 from Alt; pop 27 grades
+pikachu-world-collection-polish-holo | ONEREAD-DONE | 2026-12-18 | replaced 41 sales (last 12 months + Alt's span per grade) with 126 from Alt; pop 26 grades
+delibird-promo-holo-39123 | ONEREAD-DONE | 2026-12-18 | replaced 8 sales (last 12 months + Alt's span per grade) with 60 from Alt; pop 22 grades
