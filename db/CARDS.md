@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 355242 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 355411 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -70389,20 +70389,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7.5**: 1 sale, newest 2021-10-28 at $300
 
 ## 2010 Pokémon World Collection Japanese Holo Pikachu
-`pikachu-japanese-world-collection-holo` · checked 2026-12-17 · https://alt.xyz/itm/f5806f33-751c-4792-afe2-164964bc1e36/sold, https://alt.xyz/itm/bdbce6a8-dbc2-435e-acc3-9977559952c3/sold
+`pikachu-japanese-world-collection-holo` · checked 2026-12-18 · https://alt.xyz/itm/f5806f33-751c-4792-afe2-164964bc1e36/sold, https://alt.xyz/itm/bdbce6a8-dbc2-435e-acc3-9977559952c3/sold, https://alt.xyz/itm/7a5d9c4a-55df-4a06-9226-092e3fd85dfc/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-13 at $1,475
-- **PSA 9**: 10 sales, newest 2026-12-16 at $449
-- **PSA 8**: 6 sales, newest 2026-12-09 at $472
-- **PSA 6**: 6 sales, newest 2026-12-11 at $141
-- **PSA 5**: 4 sales, newest 2026-12-01 at $222
-- **PSA 4**: 4 sales, newest 2026-12-03 at $550
-- **PSA 3**: 1 sale, newest 2026-10-04 at $91
+- **PSA 9**: 16 sales, newest 2026-12-16 at $449
+- **PSA 8**: 11 sales, newest 2026-10-29 at $430
+- **PSA 7**: 3 sales, newest 2026-08-10 at $350
+- **PSA 6**: 14 sales, newest 2026-12-11 at $141
+- **PSA 5**: 13 sales, newest 2026-12-01 at $222
+- **PSA 4**: 11 sales, newest 2026-11-25 at $141
+- **PSA 3**: 3 sales, newest 2026-10-04 at $91
 - **PSA 2**: 1 sale, newest 2026-12-06 at $62
-- **PSA 1**: 1 sale, newest 2026-11-25 at $810
-- **CGC 10**: 1 sale, newest 2026-10-18 at $1,151
-- **CGC 9**: 1 sale, newest 2026-11-15 at $456
-- **CGC 7.5**: 1 sale, newest 2026-09-27 at $233
+- **PSA 1**: 3 sales, newest 2026-11-25 at $810
+- **CGC 10**: 9 sales, newest 2026-10-18 at $1,151
+- **CGC 9**: 5 sales, newest 2026-11-15 at $456
+- **CGC 8.5**: 1 sale, newest 2025-02-05 at $65
+- **CGC 8**: 2 sales, newest 2026-11-21 at $229
+- **CGC 7**: 1 sale, newest 2026-12-10 at $162
+- **CGC 5.5**: 1 sale, newest 2025-12-21 at $45
+- **CGC 7.5**: 2 sales, newest 2026-09-27 at $233
+- **CGC Authentic**: 1 sale, newest 2025-08-04 at $150
+- **CGC Pristine 10**: 9 sales, newest 2026-10-08 at $1,625
 
 ## 2010 Pokémon World Collection Korean Holo Pikachu
 `pikachu-world-collection-korean-holo` · checked 2026-12-17 · https://alt.xyz/itm/f1c58375-5a9e-4319-82d4-f4f46e910c4b/sold
@@ -70437,17 +70444,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-10-25 at $76
 
 ## 2010 Star Pokémon Hs Black Promos Feraligatr #HGSS7
-`feraligatr-star-promo-hgss7` · checked 2026-12-17 · https://alt.xyz/itm/7f2fec1b-13cc-4287-8a2a-3227bffd3f50/sold
+`feraligatr-star-promo-hgss7` · checked 2026-12-18 · https://alt.xyz/itm/7f2fec1b-13cc-4287-8a2a-3227bffd3f50/sold, https://alt.xyz/itm/bb932bf7-1b48-4cf1-aace-d32cca432a21/sold
 
-- **PSA 9**: 2 sales, newest 2026-10-02 at $6,000
-- **PSA 8**: 3 sales, newest 2026-10-11 at $1,199
-- **PSA 7**: 1 sale, newest 2026-10-11 at $600
-- **PSA 6**: 3 sales, newest 2026-12-05 at $150
-- **PSA 5**: 1 sale, newest 2026-10-07 at $400
-- **PSA 1**: 2 sales, newest 2026-10-01 at $210
-- **CGC 7**: 2 sales, newest 2026-11-11 at $238
+- **PSA 9**: 16 sales, newest 2026-10-02 at $6,000
+- **PSA 8**: 15 sales, newest 2026-10-11 at $1,199
+- **PSA 7**: 16 sales, newest 2026-10-11 at $600
+- **PSA 6**: 14 sales, newest 2026-12-05 at $150
+- **PSA 5**: 14 sales, newest 2026-10-07 at $400
+- **PSA 4**: 2 sales, newest 2026-08-28 at $60
+- **PSA 3**: 3 sales, newest 2026-03-12 at $25
+- **PSA 1**: 3 sales, newest 2026-10-01 at $210
+- **CGC 9.5**: 1 sale, newest 2025-04-28 at $150
+- **CGC 9**: 3 sales, newest 2026-06-29 at $549
+- **CGC 8.5**: 6 sales, newest 2026-04-04 at $123
+- **CGC 8**: 3 sales, newest 2026-05-31 at $102
+- **CGC 7**: 5 sales, newest 2026-11-11 at $238
+- **CGC 3.5**: 1 sale, newest 2026-12-13 at $24
 - **CGC 5.5**: 1 sale, newest 2026-12-11 at $110
-- **CGC 7.5**: 1 sale, newest 2026-11-29 at $65
+- **CGC 6**: 1 sale, newest 2025-05-04 at $17
+- **CGC 6.5**: 1 sale, newest 2024-12-28 at $26
+- **CGC 7.5**: 8 sales, newest 2026-11-29 at $65
+- **CGC Authentic**: 2 sales, newest 2026-05-08 at $38
 
 ## 2010 Star Pokémon Hs Black Promos Latios #HGSS11CSM
 `latios-star-promo-hgss11csm` · checked 2026-12-17 · https://alt.xyz/itm/9d416799-4680-4ad8-9577-6e00c5167431/sold

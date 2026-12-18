@@ -1250,3 +1250,5 @@ entei-star-promo-holo-hgss20 | PSA 9 | $200 | 2025-12-15 | Alt-reported eBay (be
 entei-star-promo-holo-hgss20 | PSA 9 | $201 | 2025-12-12 | Alt-reported eBay (auction) | grade median $1,448 | OPEN
 entei-star-promo-holo-hgss20 | PSA 1 | $19 | 2025-06-07 | Alt-reported eBay (auction) | grade median $88 | OPEN
 entei-star-promo-holo-hgss20 | PSA 9 | $225 | 2025-05-13 | Alt-reported eBay (best offer) | grade median $1,448 | OPEN
+pikachu-japanese-world-collection-holo | CGC 9 | $49 | 2025-02-23 | Alt-reported eBay (auction) | grade median $349 | OPEN
+feraligatr-star-promo-hgss7 | CGC 7 | $7 | 2024-05-21 | Alt-reported eBay (auction) | grade median $72 | OPEN

@@ -9049,3 +9049,5 @@ mew-japanese-legend-strength-pack-lost-link-holo-18 | ONEREAD-DONE | 2026-12-18 
 tropical-tidal-wave-japanese-world-championships-promo-lp | ONEREAD-DONE | 2026-12-18 | replaced 3 sales (last 12 months + Alt's span per grade) with 30 from Alt; pop 8 grades
 scizor-japanese-reviving-legends-48 | ONEREAD-DONE | 2026-12-18 | replaced 5 sales (last 12 months + Alt's span per grade) with 25 from Alt; pop 12 grades
 entei-star-promo-holo-hgss20 | ONEREAD-DONE | 2026-12-18 | replaced 39 sales (last 12 months + Alt's span per grade) with 169 from Alt; pop 30 grades
+pikachu-japanese-world-collection-holo | ONEREAD-DONE | 2026-12-18 | replaced 52 sales (last 12 months + Alt's span per grade) with 122 from Alt; pop 22 grades
+feraligatr-star-promo-hgss7 | ONEREAD-DONE | 2026-12-18 | replaced 16 sales (last 12 months + Alt's span per grade) with 115 from Alt; pop 29 grades
