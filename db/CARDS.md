@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 365601 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 365667 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -67554,12 +67554,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 4 sales, newest 2026-08-16 at $14
 
 ## 2010 Pokémon Heartgold & Soulsilver Unleashed Manaphy #3
-`manaphy-unleashed-3` · checked 2026-12-17 · https://alt.xyz/itm/5443bdb0-abd4-43c1-862a-ec77e28d9839/sold
+`manaphy-unleashed-3` · checked 2026-12-19 · https://alt.xyz/itm/5443bdb0-abd4-43c1-862a-ec77e28d9839/sold, https://alt.xyz/itm/fc2ab088-7184-4648-a330-7196af9a8f7d/sold
 
-- **PSA 8**: 1 sale, newest 2026-10-04 at $70
-- **PSA 7**: 2 sales, newest 2026-10-21 at $80
-- **CGC 9.5**: 2 sales, newest 2026-10-12 at $170
-- **CGC 9**: 1 sale, newest 2026-10-19 at $75
+- **PSA 10**: 6 sales, newest 2026-05-08 at $25
+- **PSA 9**: 15 sales, newest 2026-09-17 at $186
+- **PSA 8**: 13 sales, newest 2026-10-04 at $70
+- **PSA 7**: 6 sales, newest 2026-10-21 at $80
+- **PSA 6**: 1 sale, newest 2024-06-30 at $16
+- **PSA 5**: 1 sale, newest 2025-09-18 at $10
+- **CGC 10**: 4 sales, newest 2026-06-11 at $110
+- **CGC 9.5**: 4 sales, newest 2026-10-12 at $175
+- **CGC 9**: 6 sales, newest 2026-10-19 at $75
+- **CGC 8.5**: 3 sales, newest 2026-12-13 at $24
+- **CGC 7**: 1 sale, newest 2026-11-22 at $16
+- **BGS 9**: 2 sales, newest 2026-09-03 at $51
+- **CGC 5**: 1 sale, newest 2025-06-22 at $6
+- **CGC 7.5**: 2 sales, newest 2026-08-21 at $17
+- **CGC Authentic**: 3 sales, newest 2026-02-20 at $13
 
 ## 2010 Pokémon Heartgold & Soulsilver Unleashed Octillery #6
 `octillery-unleashed-6` · checked 2026-12-18 · https://alt.xyz/itm/be61f1a1-0fe1-4dc7-b6dc-a5cf07d6001c/sold, https://alt.xyz/itm/516db514-3f66-4c3a-b3c7-3c7bab73592c/sold
@@ -70431,9 +70442,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2025-10-27 at $95
 
 ## 2010 Pokémon Japanese Clash At the Summit 1st Edition Reverse Holo Yanmega #6
-`yanmega-japanese-clash-at-summit-1st-edition-reverse-holo-6` · checked 2026-12-17 · https://alt.xyz/itm/efb0d1b9-ff92-4a15-824e-9ef3aa151057/sold
+`yanmega-japanese-clash-at-summit-1st-edition-reverse-holo-6` · checked 2026-12-19 · https://alt.xyz/itm/efb0d1b9-ff92-4a15-824e-9ef3aa151057/sold, https://alt.xyz/itm/1bf3c642-7728-42bc-a751-2b949a6891e2/sold
 
-- **PSA 9**: 2 sales, newest 2026-11-19 at $175
+- **PSA 10**: 2 sales, newest 2026-05-26 at $1,000
+- **PSA 9**: 3 sales, newest 2026-11-19 at $175
+- **PSA 7**: 1 sale, newest 2026-10-30 at $34
 
 ## 2010 Pokémon Japanese Clash At the Summit 1st Edition Wailord-Reverse Foil #23
 `wailord-reverse-foil-japanese-clash-at-summit-1st-edition-reverse-holo-23` · checked 2026-12-18 · https://alt.xyz/itm/c8c9ed22-efd4-4a91-a459-b69063645577/sold, https://alt.xyz/itm/85e7d5ce-7fe6-486f-8735-95a5f06aa823/sold
