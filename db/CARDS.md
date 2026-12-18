@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 362690 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 362711 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -65977,10 +65977,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-07-11 at $25
 
 ## 2010 Pokémon Black and White Japanese Promos Eevee #213BWP
-`eevee-japanese-promo-213` · checked 2026-12-17 · https://alt.xyz/itm/da89ecdc-a487-4bf2-b2fd-dfdeed6c57a4/sold
+`eevee-japanese-promo-213` · checked 2026-12-18 · https://alt.xyz/itm/da89ecdc-a487-4bf2-b2fd-dfdeed6c57a4/sold, https://alt.xyz/itm/c21995e7-f44b-4bb7-bb81-6d07a19a5576/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-01 at $334
-- **PSA 9**: 5 sales, newest 2026-11-12 at $116
+- **PSA 10**: 16 sales, newest 2026-11-01 at $334
+- **PSA 9**: 11 sales, newest 2026-11-12 at $116
+- **PSA 8**: 2 sales, newest 2026-10-15 at $39
 
 ## 2010 Pokémon Black and White Japanese Promos Purrloin #149BWP
 `purrloin-japanese-promo-149` · checked 2026-12-17 · https://alt.xyz/itm/673da3e7-14d8-42c9-9939-118a851c0445/sold
