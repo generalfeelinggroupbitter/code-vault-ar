@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 362840 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 362909 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -69006,14 +69006,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 2 sales, newest 2026-05-31 at $108
 
 ## 2010 Pokémon Heartgold and Soulsilver Unleashed Cosmos Tyranitar #26
-`tyranitar-unleashed-cosmos-26` · checked 2026-12-17 · https://alt.xyz/itm/6195d9b8-c159-4add-9baa-b544022dabc2/sold
+`tyranitar-unleashed-cosmos-26` · checked 2026-12-18 · https://alt.xyz/itm/6195d9b8-c159-4add-9baa-b544022dabc2/sold, https://alt.xyz/itm/dd954280-e41a-4084-b4b1-af8d9d9ceeff/sold
 
-- **PSA 8**: 1 sale, newest 2026-10-09 at $475
-- **PSA 7**: 2 sales, newest 2026-10-24 at $280
-- **PSA 1**: 1 sale, newest 2026-11-22 at $120
-- **CGC 8.5**: 2 sales, newest 2026-12-14 at $129
-- **CGC 7**: 1 sale, newest 2026-09-26 at $125
+- **PSA 9**: 10 sales, newest 2026-08-30 at $700
+- **PSA 8**: 9 sales, newest 2026-10-09 at $475
+- **PSA 7**: 7 sales, newest 2026-10-24 at $280
+- **PSA 6**: 4 sales, newest 2026-09-18 at $120
+- **PSA 5**: 3 sales, newest 2026-08-19 at $29
+- **PSA 4**: 1 sale, newest 2026-08-12 at $60
+- **PSA 1**: 4 sales, newest 2026-11-22 at $120
+- **CGC 10**: 2 sales, newest 2023-11-13 at $100
+- **CGC 9**: 2 sales, newest 2025-05-02 at $109
+- **CGC 8.5**: 5 sales, newest 2026-12-14 at $129
+- **CGC 8**: 6 sales, newest 2026-07-25 at $50
+- **CGC 7**: 2 sales, newest 2026-09-26 at $125
+- **BGS 8.5**: 1 sale, newest 2026-07-18 at $135
+- **CGC 5**: 1 sale, newest 2024-11-19 at $8
 - **CGC 5.5**: 1 sale, newest 2026-11-15 at $70
+- **CGC 7.5**: 2 sales, newest 2025-11-08 at $35
+- **CGC Authentic**: 3 sales, newest 2026-10-24 at $16
+- **PSA 8.5**: 3 sales, newest 2025-05-11 at $35
+- **PSA Authentic**: 1 sale, newest 2025-07-28 at $150
 
 ## 2010 Pokémon Heartgold and Soulsilver Unleashed Crosshatch '11 Pokémon League Holo Steelix #2495
 `steelix-unleashed-holo-2495` · checked 2026-12-18 · https://alt.xyz/itm/1a406921-0ac4-479e-90cf-ee6943666ef4/sold, https://alt.xyz/itm/faea5fe3-4915-47d2-a41d-5aafc03956d7/sold
@@ -71664,10 +71677,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9.5**: 1 sale, newest 2026-10-14 at $55
 
 ## 2010 Summit Pokémon Clash At the 1st Edition Japanese Golduck #16
-`golduck-japanese-summit-1st-edition-16` · checked 2026-12-17 · https://alt.xyz/itm/7010b1f8-a6b1-4bf2-b510-b3f8a56ae14a/sold
+`golduck-japanese-summit-1st-edition-16` · checked 2026-12-18 · https://alt.xyz/itm/7010b1f8-a6b1-4bf2-b510-b3f8a56ae14a/sold, https://alt.xyz/itm/d91875c3-25b3-4d86-ae9f-666c735534a0/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-06 at $475
-- **PSA 9**: 1 sale, newest 2026-11-21 at $109
+- **PSA 10**: 8 sales, newest 2026-12-06 at $475
+- **PSA 9**: 3 sales, newest 2026-11-21 at $109
+- **CGC 10**: 1 sale, newest 2026-07-02 at $38
+- **CGC Authentic**: 1 sale, newest 2026-01-02 at $5
 
 ## 2010 Summit Pokémon Clash At the 1st Edition Japanese Groudon Legend/Kyogre #70
 `groudon-legend-kyogre-japanese-summit-1st-edition-70` · checked 2026-12-18 · https://alt.xyz/itm/ab571e20-8bb6-4a15-97ce-11ba853a8964/sold, https://alt.xyz/itm/8495a474-5f23-4120-a899-c934dc02603f/sold
