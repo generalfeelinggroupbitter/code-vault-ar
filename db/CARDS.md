@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 362652 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 362683 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -66231,9 +66231,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-25 at $52
 
 ## 2010 Pokémon Card Game Legend Lost Link Enhanced Expansion Pack Japanese Spiritomb #022
-`spiritomb-japanese-card-game-legend-lost-link-enhanced-expansion-pack-22` · checked 2026-12-17 · https://alt.xyz/itm/e760baee-060f-4bd1-a9b0-d0cd5e476d1b/sold
+`spiritomb-japanese-card-game-legend-lost-link-enhanced-expansion-pack-22` · checked 2026-12-18 · https://alt.xyz/itm/e760baee-060f-4bd1-a9b0-d0cd5e476d1b/sold, https://alt.xyz/itm/d0903a87-901d-4358-a4b9-7f079524cf88/sold
 
-- **PSA 10**: 4 sales, newest 2026-10-04 at $192
+- **PSA 10**: 16 sales, newest 2026-10-04 at $192
+- **PSA 9**: 8 sales, newest 2026-08-28 at $14
+- **PSA 8**: 2 sales, newest 2026-07-29 at $22
+- **CGC 10**: 5 sales, newest 2026-08-16 at $58
+- **CGC 9.5**: 2 sales, newest 2025-10-05 at $13
+- **CGC 9**: 1 sale, newest 2025-06-08 at $17
+- **CGC 7.5**: 1 sale, newest 2024-09-02 at $8
 
 ## 2010 Pokémon Card Game Legend Lost Link Enhanced Expansion Pack Japanese Venomoth #002
 `venomoth-japanese-card-game-legend-lost-link-enhanced-expansion-pack-2` · checked 2026-12-17 · https://alt.xyz/itm/c15aea61-b47d-4ef3-bd94-2c4af83f3a06/sold
