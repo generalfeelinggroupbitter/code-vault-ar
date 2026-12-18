@@ -9120,3 +9120,4 @@ reshiram-japanese-55 | ONEREAD-DONE | 2026-12-18 | replaced 10 sales (last 12 mo
 steelix-japanese-reviving-legends-1st-edition-reverse-holo-47 | ONEREAD-DONE | 2026-12-18 | replaced 3 sales (last 12 months + Alt's span per grade) with 24 from Alt; pop 4 grades
 psyduck-japanese-clash-at-summit-1st-edition-reverse-holo-15 | ONEREAD-DONE | 2026-12-18 | replaced 6 sales (last 12 months + Alt's span per grade) with 23 from Alt; pop 11 grades
 magnezone-japanese-lost-link-enhanced-expansion-pack-holo-11 | ONEREAD-DONE | 2026-12-18 | replaced 10 sales (last 12 months + Alt's span per grade) with 34 from Alt; pop 14 grades
+leafeon-undaunted-promo-prerelease-17 | ONEREAD-DONE | 2026-12-18 | replaced 4 sales (last 12 months + Alt's span per grade) with 27 from Alt; pop 11 grades

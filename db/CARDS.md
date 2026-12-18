@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 357871 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 357894 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -70925,12 +70925,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-11-11 at $200
 
 ## 2010 Undaunted English Undaunted Prerelease Promo Leafeon #17
-`leafeon-undaunted-promo-prerelease-17` · checked 2026-12-17 · https://alt.xyz/itm/e17b14d0-12f6-4e79-b599-85ca98655850/sold
+`leafeon-undaunted-promo-prerelease-17` · checked 2026-12-18 · https://alt.xyz/itm/e17b14d0-12f6-4e79-b599-85ca98655850/sold, https://alt.xyz/itm/d2f92fd5-4ae8-42a3-b83c-e8ee803605d8/sold
 
 - **CGC 10**: 1 sale, newest 2026-11-30 at $2,000
-- **CGC 9**: 1 sale, newest 2026-09-24 at $185
-- **CGC 8.5**: 1 sale, newest 2026-10-07 at $190
-- **CGC 8**: 1 sale, newest 2026-10-30 at $250
+- **CGC 9.5**: 1 sale, newest 2024-08-08 at $44
+- **CGC 9**: 4 sales, newest 2026-09-24 at $185
+- **CGC 8.5**: 3 sales, newest 2026-10-07 at $190
+- **CGC 8**: 9 sales, newest 2026-10-30 at $250
+- **CGC 7**: 2 sales, newest 2026-02-03 at $57
+- **CGC 6**: 1 sale, newest 2024-01-31 at $8
+- **CGC 6.5**: 1 sale, newest 2026-07-12 at $37
+- **CGC 7.5**: 2 sales, newest 2026-07-12 at $46
+- **CGC Authentic**: 3 sales, newest 2026-08-09 at $53
 
 ## 2010 Undaunted English Undaunted Prerelease Promo Staff Leafeon #17
 `leafeon-undaunted-promo-staff-prerelease-17` · checked 2026-12-17 · https://alt.xyz/itm/5d8fd68c-3f20-4b0e-898a-e1e310db0890/sold
