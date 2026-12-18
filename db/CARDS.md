@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 351647 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 351776 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -67306,21 +67306,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-12-14 at $53
 
 ## 2010 Pokémon Heartgold and Soulsilver Holo Lugia #HGSS02
-`lugia-holo-hgss02` · checked 2026-12-17 · https://alt.xyz/itm/fe22f26a-6e2c-4945-b1aa-ac0dd2b5b129/sold
+`lugia-holo-hgss02` · checked 2026-12-18 · https://alt.xyz/itm/fe22f26a-6e2c-4945-b1aa-ac0dd2b5b129/sold, https://alt.xyz/itm/eacebd17-c9e4-4df1-88ee-5234de65e690/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-25 at $52,460
-- **PSA 9**: 8 sales, newest 2026-12-09 at $1,734
-- **PSA 8**: 2 sales, newest 2026-10-11 at $3,150
-- **PSA 7**: 5 sales, newest 2026-11-12 at $810
-- **PSA 6**: 4 sales, newest 2026-12-13 at $510
-- **PSA 5**: 1 sale, newest 2026-11-17 at $366
-- **PSA 1**: 1 sale, newest 2026-10-22 at $213
+- **PSA 10**: 14 sales, newest 2026-10-25 at $52,460
+- **PSA 9**: 15 sales, newest 2026-12-09 at $1,734
+- **PSA 8**: 16 sales, newest 2026-10-11 at $3,150
+- **PSA 7**: 15 sales, newest 2026-11-12 at $810
+- **PSA 6**: 14 sales, newest 2026-12-13 at $510
+- **PSA 5**: 11 sales, newest 2026-11-17 at $366
+- **PSA 3**: 2 sales, newest 2026-09-14 at $150
+- **PSA 2**: 1 sale, newest 2026-04-09 at $56
+- **PSA 1**: 7 sales, newest 2026-10-22 at $213
 - **CGC 10**: 1 sale, newest 2026-12-03 at $5,400
-- **CGC 8.5**: 2 sales, newest 2026-11-03 at $1,650
-- **CGC 8**: 2 sales, newest 2026-11-29 at $709
-- **CGC 7**: 2 sales, newest 2026-11-16 at $510
-- **CGC 6.5**: 1 sale, newest 2026-11-06 at $400
-- **CGC 7.5**: 3 sales, newest 2026-11-16 at $700
+- **CGC 9**: 3 sales, newest 2025-11-23 at $99
+- **CGC 8.5**: 8 sales, newest 2026-11-03 at $1,650
+- **CGC 8**: 4 sales, newest 2026-11-29 at $709
+- **CGC 7**: 4 sales, newest 2026-11-16 at $629
+- **BGS 9**: 3 sales, newest 2024-07-22 at $90
+- **CGC 6**: 2 sales, newest 2025-07-05 at $30
+- **CGC 6.5**: 5 sales, newest 2026-11-06 at $400
+- **CGC 7.5**: 5 sales, newest 2026-11-16 at $700
+- **CGC Pristine 10**: 1 sale, newest 2025-09-09 at $2,146
 
 ## 2010 Pokémon Heartgold and Soulsilver Holo Noctowl #8
 `noctowl-holo-8` · checked 2026-12-17 · https://alt.xyz/itm/f1d4d43a-cbb0-43a4-806f-cab10790493c/sold
@@ -69214,10 +69220,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-09-30 at $250
 
 ## 2010 Pokémon Legend Promo Daisuki Club 8600 Pts Holo Master's Scroll #055LP
-`masters-scroll-legend-promo-holo-55` · checked 2026-12-17 · https://alt.xyz/itm/a5b7392e-8496-4432-ab6a-989087d4cfc9/sold
+`masters-scroll-legend-promo-holo-55` · checked 2026-12-18 · https://alt.xyz/itm/a5b7392e-8496-4432-ab6a-989087d4cfc9/sold, https://alt.xyz/itm/43675bed-6d2f-496f-9f4f-d6069b5618fd/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-08 at $228,000
-- **PSA 9**: 3 sales, newest 2026-12-12 at $27,500
+- **PSA 10**: 16 sales, newest 2026-11-08 at $228,000
+- **PSA 9**: 15 sales, newest 2026-12-12 at $27,500
+- **PSA 8**: 3 sales, newest 2025-06-15 at $8,100
+- **PSA 6**: 2 sales, newest 2026-04-26 at $9,101
+- **BGS 9.5**: 3 sales, newest 2026-04-05 at $19,200
 
 ## 2010 Pokémon Legend Promo Heartgold Soulsilver Collection Japanese Holo Latios #046LP
 `latios-japanese-legend-collection-promo-holo-46` · checked 2026-12-17 · https://alt.xyz/itm/d3fada97-c472-485b-90f7-f7e9eb8f3f90/sold

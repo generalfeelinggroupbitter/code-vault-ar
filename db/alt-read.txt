@@ -8989,3 +8989,5 @@ politoed-reverse-foil-hs-unleashed-reverse-holo-7 | MACHINE-RETRY | 2026-12-18 |
 togepi-undaunted-70 | MACHINE-RETRY | 2026-12-18 | owner OK 12:09: stored Alt link was a dead old listing; read again by searching the card's name
 illusions-zoroark-japanese-design-contest-promo | ONEREAD-DONE | 2026-12-18 | replaced 9 sales (last 12 months + Alt's span per grade) with 23 from Alt; pop 10 grades
 lugia-japanese-legend-promo-holo-66 | ONEREAD-DONE | 2026-12-18 | replaced 5 sales (last 12 months + Alt's span per grade) with 43 from Alt; pop 26 grades
+masters-scroll-legend-promo-holo-55 | ONEREAD-DONE | 2026-12-18 | replaced 6 sales (last 12 months + Alt's span per grade) with 39 from Alt; pop 10 grades
+lugia-holo-hgss02 | ONEREAD-DONE | 2026-12-18 | replaced 35 sales (last 12 months + Alt's span per grade) with 131 from Alt; pop 28 grades
