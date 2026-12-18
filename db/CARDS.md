@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 367492 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 367638 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -50328,21 +50328,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG 10**: 1 sale, newest 2025-12-11 at $29
 
 ## 2008 Pokémon 11th Movie Commemoration Promo Japanese Holo Pikachu #003
-`pikachu-japanese-11th-movie-commemoration-promo-holo-3` · checked 2026-12-16 · -
+`pikachu-japanese-11th-movie-commemoration-promo-holo-3` · checked 2026-12-19 · https://alt.xyz/itm/7d0a9dc4-ac52-491b-ad98-38f4a627396e/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-13 at $697
-- **PSA 9**: 16 sales, newest 2026-12-14 at $220
-- **PSA 8**: 2 sales, newest 2026-11-08 at $120
-- **PSA 7**: 7 sales, newest 2026-12-07 at $103
-- **PSA 6**: 1 sale, newest 2026-09-18 at $170
-- **PSA 5**: 2 sales, newest 2026-11-24 at $60
+- **PSA 10**: 13 sales, newest 2026-12-13 at $828
+- **PSA 9**: 15 sales, newest 2026-12-14 at $220
+- **PSA 8**: 15 sales, newest 2026-12-15 at $123
+- **PSA 7**: 16 sales, newest 2026-12-07 at $103
+- **PSA 6**: 12 sales, newest 2026-09-18 at $170
+- **PSA 5**: 8 sales, newest 2026-11-24 at $60
+- **PSA 4**: 4 sales, newest 2026-06-28 at $71
+- **PSA 3**: 1 sale, newest 2026-07-07 at $153
 - **PSA 2**: 1 sale, newest 2026-10-04 at $74
-- **PSA 1**: 3 sales, newest 2026-12-11 at $76
-- **CGC 10**: 5 sales, newest 2026-11-22 at $264
-- **CGC 9**: 1 sale, newest 2026-11-01 at $144
-- **CGC 8.5**: 2 sales, newest 2026-12-13 at $108
-- **CGC 8**: 3 sales, newest 2026-12-13 at $98
-- **BGS 9.5**: 1 sale, newest 2026-10-28 at $650
+- **PSA 1**: 7 sales, newest 2026-12-15 at $111
+- **CGC 10**: 14 sales, newest 2026-11-22 at $264
+- **CGC 9.5**: 3 sales, newest 2026-02-26 at $155
+- **CGC 9**: 6 sales, newest 2026-11-01 at $144
+- **CGC 8.5**: 5 sales, newest 2026-12-13 at $108
+- **CGC 8**: 7 sales, newest 2026-12-13 at $98
+- **BGS 10**: 7 sales, newest 2026-05-18 at $1,375
+- **BGS 9.5**: 6 sales, newest 2026-10-28 at $650
+- **BGS 9**: 3 sales, newest 2026-02-26 at $162
+- **BGS 7**: 1 sale, newest 2026-08-30 at $124
+- **CGC 4.5**: 1 sale, newest 2025-11-30 at $19
+- **CGC Pristine 10**: 10 sales, newest 2026-08-12 at $1,000
+- **PSA 8.5**: 1 sale, newest 2023-01-09 at $50
 
 ## 2008 Pokémon 11th Movie Commemoration Promo Japanese Holo Piplup #2
 `piplup-japanese-11th-movie-commemoration-promo-holo-2` · checked 2026-12-16 · https://alt.xyz/itm/07ea6d53-a70f-4c25-9483-bcfa4e366d18/sold
@@ -58375,15 +58384,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-12-15 at $350
 
 ## 2008 Pokémon Temple of Anger Japanese 1st Edition Porygon Z Lv X
-`porygon-z-lv-x-japanese-temple-of-anger-1st-edition` · checked 2026-12-16 · -
+`porygon-z-lv-x-japanese-temple-of-anger-1st-edition` · checked 2026-12-19 · https://alt.xyz/itm/f73d86cd-5dd3-45e0-a9ca-f48cf2863abe/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-03 at $668
-- **PSA 9**: 5 sales, newest 2026-11-11 at $332
-- **PSA 8**: 2 sales, newest 2026-10-10 at $132
-- **PSA 5**: 1 sale, newest 2026-10-05 at $50
-- **CGC 10**: 2 sales, newest 2026-11-16 at $178
-- **CGC 9**: 1 sale, newest 2026-09-28 at $69
-- **CGC 8.5**: 1 sale, newest 2026-11-25 at $55
+- **PSA 10**: 16 sales, newest 2026-12-16 at $504
+- **PSA 9**: 15 sales, newest 2026-11-11 at $332
+- **PSA 8**: 15 sales, newest 2026-10-10 at $150
+- **PSA 7**: 3 sales, newest 2026-06-22 at $46
+- **PSA 6**: 3 sales, newest 2025-11-10 at $35
+- **PSA 5**: 2 sales, newest 2026-10-05 at $50
+- **CGC 10**: 7 sales, newest 2026-11-16 at $178
+- **CGC 9**: 2 sales, newest 2026-09-28 at $69
+- **CGC 8.5**: 2 sales, newest 2026-11-25 at $55
+- **CGC 8**: 1 sale, newest 2026-08-30 at $37
+- **CGC 3**: 1 sale, newest 2026-08-02 at $14
+- **CGC 5.5**: 1 sale, newest 2026-08-09 at $31
+- **CGC 7.5**: 1 sale, newest 2026-07-05 at $37
+- **CGC Pristine 10**: 1 sale, newest 2026-03-09 at $295
 
 ## 2008 Pokémon Temple of Anger Japanese Holo 1st Edition Deoxys #444
 `deoxys-japanese-temple-of-anger-1st-edition-holo-444` · checked 2026-12-16 · https://alt.xyz/itm/1779d503-74fb-4a75-8a82-4c40750f0171/sold

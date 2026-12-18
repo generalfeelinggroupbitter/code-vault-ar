@@ -9763,3 +9763,5 @@ alakazam-4-lv-x-japanese-bonds-to-end-of-time-1st-edition-42 | ONEREAD-DONE | 20
 giratina-japanese-cry-from-mysterious-holo | ONEREAD-DONE | 2026-12-19 | replaced 8 sales (last 12 months + Alt's span per grade) with 36 from Alt; pop 10 grades
 turtwig-japanese-promo-72 | ONEREAD-DONE | 2026-12-19 | replaced 3 sales (last 12 months + Alt's span per grade) with 14 from Alt; pop 11 grades
 infernape-4-lv-x-japanese-half-deck-4 | ONEREAD-DONE | 2026-12-19 | replaced 6 sales (last 12 months + Alt's span per grade) with 40 from Alt; pop 7 grades
+porygon-z-lv-x-japanese-temple-of-anger-1st-edition | ONEREAD-DONE | 2026-12-19 | replaced 20 sales (last 12 months + Alt's span per grade) with 70 from Alt; pop 24 grades
+pikachu-japanese-11th-movie-commemoration-promo-holo-3 | ONEREAD-DONE | 2026-12-19 | replaced 60 sales (last 12 months + Alt's span per grade) with 156 from Alt; pop 35 grades
