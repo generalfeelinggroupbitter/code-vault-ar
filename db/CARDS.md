@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 352891 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 353054 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -69495,16 +69495,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 3 sales, newest 2026-11-30 at $663
 
 ## 2010 Pokémon Legendary Pokémon Present Campaign Promo Japanese Holo Rayquaza #075
-`rayquaza-japanese-legendary-present-campaign-promo-holo-75` · checked 2026-12-17 · https://alt.xyz/itm/a422db67-5076-42bb-bae1-b0e50a9f4bff/sold
+`rayquaza-japanese-legendary-present-campaign-promo-holo-75` · checked 2026-12-18 · https://alt.xyz/itm/a422db67-5076-42bb-bae1-b0e50a9f4bff/sold, https://alt.xyz/itm/bb725711-07dd-41e4-96e3-f425b22a1208/sold
 
 - **PSA 10**: 16 sales, newest 2026-11-29 at $34,800
-- **PSA 9**: 7 sales, newest 2026-12-06 at $4,400
-- **PSA 8**: 1 sale, newest 2026-11-12 at $3,120
-- **PSA 7**: 1 sale, newest 2026-10-04 at $2,588
-- **PSA 6**: 3 sales, newest 2026-11-15 at $1,350
+- **PSA 9**: 15 sales, newest 2026-12-06 at $4,400
+- **PSA 8**: 16 sales, newest 2026-11-12 at $3,120
+- **PSA 7**: 8 sales, newest 2026-10-04 at $2,588
+- **PSA 6**: 8 sales, newest 2026-11-15 at $1,350
+- **PSA 5**: 2 sales, newest 2026-04-15 at $500
+- **PSA 4**: 1 sale, newest 2023-04-08 at $120
+- **PSA 1**: 2 sales, newest 2026-06-23 at $1,425
+- **CGC 10**: 1 sale, newest 2024-08-04 at $630
 - **CGC 9**: 1 sale, newest 2026-12-05 at $2,502
-- **CGC 8.5**: 1 sale, newest 2026-10-25 at $3,000
-- **BGS 10**: 2 sales, newest 2026-10-18 at $27,127
+- **CGC 8.5**: 3 sales, newest 2026-10-25 at $3,000
+- **CGC 8**: 1 sale, newest 2024-07-15 at $165
+- **BGS 10**: 4 sales, newest 2026-10-18 at $27,127
+- **BGS 9.5**: 1 sale, newest 2022-12-30 at $780
+- **BGS 8.5**: 2 sales, newest 2026-02-19 at $845
+- **CGC 6.5**: 1 sale, newest 2024-11-15 at $125
 
 ## 2010 Pokémon Lost Link Enhanced Expansion Pack Japanese Holo Magnezone #011
 `magnezone-japanese-lost-link-enhanced-expansion-pack-holo-11` · checked 2026-12-17 · https://alt.xyz/itm/69005d3e-eb2b-4770-9431-f264d504ec41/sold
@@ -70000,20 +70008,33 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 3 sales, newest 2026-11-09 at $129
 
 ## 2010 Pokémon Unleashed Holo Kingdra #85
-`kingdra-unleashed-holo-85` · checked 2026-12-17 · https://alt.xyz/itm/69dcbe6c-6ff5-4e6f-98e0-44028c41bb28/sold
+`kingdra-unleashed-holo-85` · checked 2026-12-18 · https://alt.xyz/itm/69dcbe6c-6ff5-4e6f-98e0-44028c41bb28/sold, https://alt.xyz/itm/88284a47-ca1c-45ce-b871-aaf0a1533b3a/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-11 at $45,600
-- **PSA 9**: 7 sales, newest 2026-11-26 at $1,226
-- **PSA 8**: 11 sales, newest 2026-11-08 at $444
-- **PSA 7**: 12 sales, newest 2026-11-17 at $261
-- **PSA 6**: 2 sales, newest 2026-12-06 at $299
+- **PSA 10**: 13 sales, newest 2026-10-11 at $45,600
+- **PSA 9**: 16 sales, newest 2026-11-26 at $1,226
+- **PSA 8**: 16 sales, newest 2026-11-08 at $444
+- **PSA 7**: 16 sales, newest 2026-11-17 at $261
+- **PSA 6**: 15 sales, newest 2026-12-06 at $299
+- **PSA 5**: 10 sales, newest 2026-07-20 at $139
 - **PSA 3**: 1 sale, newest 2026-10-08 at $88
-- **PSA 1**: 2 sales, newest 2026-10-30 at $250
-- **CGC 9**: 1 sale, newest 2026-10-19 at $480
-- **CGC 8**: 1 sale, newest 2026-11-08 at $188
-- **BGS 8.5**: 1 sale, newest 2026-11-11 at $280
-- **CGC 5.5**: 1 sale, newest 2026-10-24 at $91
-- **CGC 6**: 1 sale, newest 2026-10-07 at $109
+- **PSA 2**: 2 sales, newest 2025-06-25 at $25
+- **PSA 1**: 3 sales, newest 2026-10-30 at $250
+- **CGC 9**: 9 sales, newest 2026-10-19 at $480
+- **CGC 8.5**: 15 sales, newest 2026-05-30 at $160
+- **CGC 8**: 7 sales, newest 2026-11-08 at $188
+- **CGC 7**: 7 sales, newest 2026-06-18 at $170
+- **BGS 9**: 3 sales, newest 2026-04-07 at $199
+- **BGS 8.5**: 4 sales, newest 2026-11-11 at $280
+- **BGS 8**: 1 sale, newest 2026-07-02 at $110
+- **BGS 7**: 1 sale, newest 2023-05-28 at $20
+- **CGC 4**: 1 sale, newest 2026-05-26 at $21
+- **CGC 5.5**: 2 sales, newest 2026-10-24 at $91
+- **CGC 6**: 3 sales, newest 2026-10-07 at $109
+- **CGC 7.5**: 2 sales, newest 2025-07-05 at $24
+- **CGC Authentic**: 3 sales, newest 2026-10-11 at $75
+- **PSA 4.5**: 1 sale, newest 2025-11-16 at $26
+- **PSA 7.5**: 2 sales, newest 2025-10-01 at $19
+- **PSA 8.5**: 1 sale, newest 2026-09-03 at $500
 
 ## 2010 Pokémon White Collection 1st Edition Japanese Zekrom #55
 `zekrom-japanese-collection-1st-edition-55` · checked 2026-12-17 · https://alt.xyz/itm/912fb2d1-955b-47aa-8ed1-811215699b26/sold

@@ -1206,3 +1206,11 @@ typhlosion-holo-110 | CGC 7 | $18 | 2025-06-01 | Alt-reported PWCC/Fanatics Coll
 typhlosion-holo-110 | CGC 7.5 | $11 | 2024-12-02 | Alt-reported eBay (auction) | grade median $94 | OPEN
 typhlosion-holo-110 | BGS 8.5 | $27 | 2023-07-09 | Alt-reported eBay (auction) | grade median $378 | OPEN
 gyarados-cracked-ice-holo-4 | CGC 7.5 | $8 | 2025-01-22 | Alt-reported eBay (auction) | grade median $35 | OPEN
+kingdra-unleashed-holo-85 | PSA 9 | $191 | 2026-02-10 | Alt-reported eBay (auction) | grade median $860 | OPEN
+kingdra-unleashed-holo-85 | PSA 6 | $7 | 2025-02-09 | Alt-reported eBay (auction) | grade median $58 | OPEN
+kingdra-unleashed-holo-85 | CGC 6 | $12 | 2024-12-28 | Alt-reported eBay (auction) | grade median $80 | OPEN
+kingdra-unleashed-holo-85 | BGS 8.5 | $20 | 2024-06-09 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $94 | OPEN
+rayquaza-japanese-legendary-present-campaign-promo-holo-75 | BGS 10 | $2,000 | 2025-03-25 | Alt-reported PWCC/Fanatics Collect (best offer) | grade median $14,564 | OPEN
+rayquaza-japanese-legendary-present-campaign-promo-holo-75 | BGS 10 | $1,400 | 2025-01-12 | Alt-reported PWCC/Fanatics Collect (best offer) | grade median $14,564 | OPEN
+rayquaza-japanese-legendary-present-campaign-promo-holo-75 | CGC 8.5 | $203 | 2024-03-08 | Alt-reported eBay (auction) | grade median $2,000 | OPEN
+rayquaza-japanese-legendary-present-campaign-promo-holo-75 | PSA 6 | $200 | 2022-12-17 | Alt-reported eBay (best offer) | grade median $1,350 | OPEN

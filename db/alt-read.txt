@@ -9007,3 +9007,5 @@ pikachu-holo-hgss03 | ONEREAD-DONE | 2026-12-18 | replaced 104 sales (last 12 mo
 typhlosion-holo-110 | ONEREAD-DONE | 2026-12-18 | replaced 71 sales (last 12 months + Alt's span per grade) with 159 from Alt; pop 39 grades
 smeargle-undaunted-holo-8 | ONEREAD-DONE | 2026-12-18 | replaced 2 sales (last 12 months + Alt's span per grade) with 60 from Alt; pop 20 grades
 gyarados-cracked-ice-holo-4 | ONEREAD-DONE | 2026-12-18 | replaced 21 sales (last 12 months + Alt's span per grade) with 103 from Alt; pop 27 grades
+kingdra-unleashed-holo-85 | ONEREAD-DONE | 2026-12-18 | replaced 41 sales (last 12 months + Alt's span per grade) with 154 from Alt; pop 37 grades
+rayquaza-japanese-legendary-present-campaign-promo-holo-75 | ONEREAD-DONE | 2026-12-18 | replaced 32 sales (last 12 months + Alt's span per grade) with 82 from Alt; pop 29 grades
