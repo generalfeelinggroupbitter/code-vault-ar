@@ -9070,3 +9070,5 @@ spiritomb-triumphant-holo-10 | ONEREAD-DONE | 2026-12-18 | replaced 5 sales (las
 octillery-unleashed-6 | ONEREAD-DONE | 2026-12-18 | replaced 7 sales (last 12 months + Alt's span per grade) with 54 from Alt; pop 19 grades
 suicune-promo-holo-hgss21 | ONEREAD-DONE | 2026-12-18 | replaced 47 sales (last 12 months + Alt's span per grade) with 168 from Alt; pop 33 grades
 lapras-japanese-challenge-battle-winner-promo-58 | ONEREAD-DONE | 2026-12-18 | replaced 3 sales (last 12 months + Alt's span per grade) with 33 from Alt; pop 11 grades
+dragonite-triumphant-18 | ONEREAD-DONE | 2026-12-18 | replaced 7 sales (last 12 months + Alt's span per grade) with 50 from Alt; pop 21 grades
+raikou-japanese-legend-perfect-set-promo-holo-61 | ONEREAD-DONE | 2026-12-18 | replaced 19 sales (last 12 months + Alt's span per grade) with 82 from Alt; pop 27 grades
