@@ -9270,3 +9270,14 @@ wobbuffet-spanish-13 | ONEREAD-DONE | 2026-12-18 | replaced 3 sales (last 12 mon
 eevee-japanese-promo-213 | ONEREAD-DONE | 2026-12-18 | replaced 8 sales (last 12 months + Alt's span per grade) with 29 from Alt; pop 7 grades
 vulpix-reverse-holo-87 | ONEREAD-DONE | 2026-12-18 | replaced 2 sales (last 12 months + Alt's span per grade) with 7 from Alt; pop 13 grades
 electabuzz-reverse-foil-japanese-clash-at-summit-1st-edition-reverse-holo-29 | ONEREAD-DONE | 2026-12-18 | replaced 4 sales (last 12 months + Alt's span per grade) with 18 from Alt; pop 8 grades
+cubone-japanese-clash-at-summit-l3-1st-edition-reverse-holo-46 | MACHINE-FAIL | 2026-12-18 | no exact match in Alt search; Alt showed: nothing
+pikachu-world-collection-portuguese-holo | MACHINE-FAIL | 2026-12-18 | no exact match in Alt search; Alt showed: nothing
+gyarados-italian-123 | MACHINE-FAIL | 2026-12-18 | no exact match in Alt search; Alt showed: nothing
+thundurus-japanese-collection-bw1-54 | MACHINE-FAIL | 2026-12-18 | no exact match in Alt search; Alt showed: nothing
+hitmonlee-star-promo-cracked-ice-holo-hgss25 | MACHINE-FAIL | 2026-12-18 | no exact match in Alt search; Alt showed: nothing
+pikachu-undaunted-italian-holo | MACHINE-FAIL | 2026-12-18 | no exact match in Alt search; Alt showed: nothing
+gyarados-world-championship-decks-19 | MACHINE-FAIL | 2026-12-18 | no exact match in Alt search; Alt showed: nothing
+eevee-japanese-card-game-legend-reviving-legends-1st-edition-reverse-holo-58 | MACHINE-FAIL | 2026-12-18 | no exact match in Alt search; Alt showed: nothing
+celebi-zorua-japanese-promo | MACHINE-FAIL | 2026-12-18 | no exact match in Alt search; Alt showed: nothing
+blastoise-unleashed-promo-staff-prerelease-13 | MACHINE-FAIL | 2026-12-18 | no exact match in Alt search; Alt showed: nothing
+entei-raikou-legend-japanese-reviving-legends-l2-64 | MACHINE-FAIL | 2026-12-18 | no exact match in Alt search; Alt showed: nothing
