@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 358896 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 358984 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -68972,10 +68972,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-11-08 at $196
 
 ## 2010 Pokémon Heartgold Soulsilver Psychic Energy #119
-`psychic-energy-119` · checked 2026-12-17 · https://alt.xyz/itm/e0b2656a-f7ef-4f84-afb6-9e65fae092eb/sold
+`psychic-energy-119` · checked 2026-12-18 · https://alt.xyz/itm/e0b2656a-f7ef-4f84-afb6-9e65fae092eb/sold, https://alt.xyz/itm/f5bac984-175d-42c7-be1e-a2713860e741/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-13 at $1,499
-- **PSA 9**: 1 sale, newest 2026-11-13 at $200
+- **PSA 10**: 8 sales, newest 2026-11-13 at $1,499
+- **PSA 9**: 14 sales, newest 2026-11-13 at $200
+- **PSA 8**: 4 sales, newest 2026-09-13 at $35
+- **PSA 7**: 4 sales, newest 2026-09-09 at $31
+- **CGC 9.5**: 2 sales, newest 2026-01-27 at $38
+- **CGC 9**: 3 sales, newest 2026-05-17 at $21
+- **CGC 8.5**: 4 sales, newest 2026-11-15 at $30
+- **CGC 8**: 2 sales, newest 2026-10-24 at $12
+- **CGC 7**: 1 sale, newest 2026-08-23 at $25
+- **CGC 5.5**: 1 sale, newest 2025-11-04 at $15
+- **CGC Authentic**: 4 sales, newest 2026-10-04 at $37
 
 ## 2010 Pokémon Heartgold Soulsilver Reverse Foil Arcanine #1
 `arcanine-reverse-holo-1` · checked 2026-12-17 · https://alt.xyz/itm/e74b3fe3-211c-43ba-95b7-93cc27737aa8/sold
@@ -69880,14 +69889,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 3 sales, newest 2026-04-05 at $19,200
 
 ## 2010 Pokémon Legend Promo Heartgold Soulsilver Collection Japanese Holo Latios #046LP
-`latios-japanese-legend-collection-promo-holo-46` · checked 2026-12-17 · https://alt.xyz/itm/d3fada97-c472-485b-90f7-f7e9eb8f3f90/sold
+`latios-japanese-legend-collection-promo-holo-46` · checked 2026-12-18 · https://alt.xyz/itm/d3fada97-c472-485b-90f7-f7e9eb8f3f90/sold, https://alt.xyz/itm/702e6ca3-5e5f-491f-a7e8-b335d193d2c1/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-16 at $740
-- **PSA 9**: 9 sales, newest 2026-11-14 at $255
-- **PSA 8**: 2 sales, newest 2026-11-14 at $153
-- **CGC 9**: 1 sale, newest 2026-11-15 at $200
+- **PSA 9**: 16 sales, newest 2026-11-14 at $280
+- **PSA 8**: 16 sales, newest 2026-11-14 at $153
+- **PSA 7**: 4 sales, newest 2025-12-02 at $55
+- **PSA 6**: 3 sales, newest 2025-11-28 at $23
+- **PSA 5**: 1 sale, newest 2024-07-28 at $10
+- **PSA 2**: 1 sale, newest 2026-11-04 at $27
+- **PSA 1**: 1 sale, newest 2026-08-16 at $75
+- **CGC 10**: 6 sales, newest 2026-09-06 at $607
+- **CGC 9**: 3 sales, newest 2026-11-15 at $200
 - **CGC 8.5**: 1 sale, newest 2026-11-08 at $67
 - **CGC 8**: 1 sale, newest 2026-11-07 at $105
+- **BGS 9**: 1 sale, newest 2023-12-27 at $18
+- **BGS 8.5**: 1 sale, newest 2023-09-22 at $29
+- **CGC 7.5**: 2 sales, newest 2026-08-30 at $67
 
 ## 2010 Pokémon Legend Promo Japanese '10 World Championship Holo Ho-Oh #048
 `ho-oh-japanese-legend-promo-holo-48` · checked 2026-12-17 · https://alt.xyz/itm/55f5267f-0e9f-459f-a6d0-4fc9eaedb719/sold

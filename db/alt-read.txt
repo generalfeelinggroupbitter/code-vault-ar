@@ -9154,3 +9154,5 @@ scizor-japanese-reviving-legends-1st-edition-holo-48 | ONEREAD-DONE | 2026-12-18
 machamp-reverse-japanese-clash-at-summit-1st-edition-reverse-holo-45 | ONEREAD-DONE | 2026-12-18 | replaced 3 sales (last 12 months + Alt's span per grade) with 15 from Alt; pop 6 grades
 leafeon-undaunted-prerelease-17 | ONEREAD-DONE | 2026-12-18 | replaced 8 sales (last 12 months + Alt's span per grade) with 61 from Alt; pop 8 grades
 entei-suicune-legend-unleashed-95 | ONEREAD-DONE | 2026-12-18 | replaced 23 sales (last 12 months + Alt's span per grade) with 114 from Alt; pop 35 grades
+psychic-energy-119 | ONEREAD-DONE | 2026-12-18 | replaced 2 sales (last 12 months + Alt's span per grade) with 47 from Alt; pop 24 grades
+latios-japanese-legend-collection-promo-holo-46 | ONEREAD-DONE | 2026-12-18 | replaced 30 sales (last 12 months + Alt's span per grade) with 73 from Alt; pop 31 grades
