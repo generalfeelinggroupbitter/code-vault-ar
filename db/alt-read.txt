@@ -9232,3 +9232,5 @@ celebi-reverse-foil-japanese-clash-at-summit-1st-edition-reverse-holo-37 | ONERE
 celebi-japanese-clash-at-summit-1st-edition-37 | ONEREAD-DONE | 2026-12-18 | replaced 17 sales (last 12 months + Alt's span per grade) with 17 from Alt; pop 13 grades
 shaymin-japanese-mewtwo-vs-genesect-deck-kit-purchase-promo-233 | ONEREAD-DONE | 2026-12-18 | replaced 4 sales (last 12 months + Alt's span per grade) with 24 from Alt; pop 12 grades
 eevee-undaunted-reverse-holo-47 | ONEREAD-DONE | 2026-12-18 | replaced 4 sales (last 12 months + Alt's span per grade) with 27 from Alt; pop 12 grades
+raichu-10 | ONEREAD-DONE | 2026-12-18 | replaced 7 sales (last 12 months + Alt's span per grade) with 88 from Alt; pop 26 grades
+roseannes-research-secret-wonders-125 | ONEREAD-DONE | 2026-12-18 | replaced 4 sales (last 12 months + Alt's span per grade) with 88 from Alt; pop 18 grades

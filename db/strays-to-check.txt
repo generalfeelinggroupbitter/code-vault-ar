@@ -1365,3 +1365,5 @@ lightning-energy-118 | PSA 9 | $6 | 2022-11-26 | Alt-reported eBay (auction) | g
 celebi-reverse-foil-japanese-clash-at-summit-1st-edition-reverse-holo-37 | PSA 9 | $18 | 2023-09-17 | Alt-reported eBay (auction) | grade median $149 | OPEN
 celebi-japanese-clash-at-summit-1st-edition-37 | CGC 10 | $20 | 2025-04-13 | Alt-reported eBay (auction) | grade median $86 | OPEN
 eevee-undaunted-reverse-holo-47 | PSA 9 | $19 | 2023-02-06 | Alt-reported eBay (auction) | grade median $90 | OPEN
+raichu-10 | PSA 8 | $8 | 2025-02-23 | Alt-reported eBay (auction) | grade median $42 | OPEN
+roseannes-research-secret-wonders-125 | CGC 9 | $1 | 2025-12-03 | Alt-reported eBay (auction) | grade median $12 | OPEN

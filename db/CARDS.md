@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 361204 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 361369 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -66465,11 +66465,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 2 sales, newest 2026-04-25 at $3,050
 
 ## 2010 Pokémon Diamond and Pearl Secret Wonders Crosshatch Pokémon League Roseanne's Research #125
-`roseannes-research-secret-wonders-125` · checked 2026-12-17 · https://alt.xyz/itm/d6458f50-f20d-417e-b3a2-e875345afc67/sold
+`roseannes-research-secret-wonders-125` · checked 2026-12-18 · https://alt.xyz/itm/d6458f50-f20d-417e-b3a2-e875345afc67/sold, https://alt.xyz/itm/79296025-ec7d-4fe9-bf90-5c6704c13ff8/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-31 at $700
-- **PSA 9**: 1 sale, newest 2026-10-07 at $103
-- **CGC 10**: 1 sale, newest 2026-10-30 at $51
+- **PSA 10**: 6 sales, newest 2026-10-31 at $700
+- **PSA 9**: 9 sales, newest 2026-10-07 at $103
+- **PSA 8**: 4 sales, newest 2026-09-20 at $40
+- **CGC 10**: 16 sales, newest 2026-11-09 at $26
+- **CGC 9.5**: 16 sales, newest 2026-11-20 at $13
+- **CGC 9**: 16 sales, newest 2026-11-14 at $16
+- **CGC 8.5**: 5 sales, newest 2026-02-23 at $5
+- **CGC Authentic**: 15 sales, newest 2026-12-13 at $8
+- **CGC Pristine 10**: 1 sale, newest 2025-12-25 at $36
 
 ## 2010 Pokémon Heart Gold and Soul Silver Prerelease Staff Holo Pichu #28
 `pichu-heart-gold-soul-silver-staff-prerelease-holo-28` · checked 2026-12-17 · https://alt.xyz/itm/b9b3e5b8-c089-4d99-9e1e-cc3ca5f3d896/sold
@@ -67822,14 +67828,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 4 sales, newest 2026-11-07 at $80
 
 ## 2010 Pokémon Heartgold and Soulsilver Player's Pack Raichu #10
-`raichu-10` · checked 2026-12-17 · https://alt.xyz/itm/0ea4e8d9-2be3-4aba-b854-ccc63468584d/sold
+`raichu-10` · checked 2026-12-18 · https://alt.xyz/itm/0ea4e8d9-2be3-4aba-b854-ccc63468584d/sold, https://alt.xyz/itm/df6e48fe-3e42-4778-a6e1-ae694cd2d8c4/sold
 
-- **PSA 8**: 1 sale, newest 2026-10-12 at $705
-- **PSA 7**: 2 sales, newest 2026-11-29 at $213
-- **PSA 1**: 1 sale, newest 2026-10-09 at $100
-- **CGC 9.5**: 1 sale, newest 2026-11-19 at $133
-- **CGC 8.5**: 1 sale, newest 2026-10-04 at $75
-- **CGC 8**: 1 sale, newest 2026-11-09 at $80
+- **PSA 10**: 8 sales, newest 2026-12-03 at $22,763
+- **PSA 9**: 14 sales, newest 2026-11-15 at $420
+- **PSA 8**: 16 sales, newest 2026-09-07 at $139
+- **PSA 7**: 9 sales, newest 2026-12-07 at $70
+- **PSA 6**: 5 sales, newest 2026-04-21 at $34
+- **PSA 5**: 2 sales, newest 2021-12-14 at $16
+- **PSA 1**: 1 sale, newest 2026-10-12 at $130
+- **CGC 9**: 8 sales, newest 2026-12-17 at $82
+- **CGC 8.5**: 7 sales, newest 2026-11-16 at $128
+- **CGC 8**: 8 sales, newest 2026-11-16 at $78
+- **CGC 7**: 2 sales, newest 2026-10-22 at $49
+- **BGS 8.5**: 2 sales, newest 2026-11-29 at $103
+- **BGS 7.5**: 1 sale, newest 2025-09-19 at $18
+- **CGC 5.5**: 1 sale, newest 2024-10-21 at $9
+- **CGC 6**: 1 sale, newest 2025-03-09 at $6
+- **CGC 6.5**: 1 sale, newest 2025-05-23 at $6
+- **SGC 7**: 1 sale, newest 2023-02-22 at $16
+- **SGC 8**: 1 sale, newest 2023-12-03 at $10
 
 ## 2010 Pokémon Heartgold and Soulsilver Promo Cosmos Latias #HGSS10
 `latias-promo-cosmos-hgss10` · checked 2026-12-18 · https://alt.xyz/itm/3392bfe2-e4df-4303-a107-7370a13eaddf/sold, https://alt.xyz/itm/c5dc7e7f-982a-4b1d-9a9c-d3d5c7c54fc8/sold
