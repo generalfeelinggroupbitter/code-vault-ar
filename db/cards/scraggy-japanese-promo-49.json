@@ -23,14 +23,93 @@
    "g": "PSA 9",
    "usd": 415,
    "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-05-03",
+   "g": "PSA 10",
+   "usd": 1631,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2025-12-07",
+   "g": "PSA 9",
+   "usd": 98,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2025-07-13",
+   "g": "PSA 10",
+   "usd": 408,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2025-06-22",
+   "g": "PSA 10",
+   "usd": 500,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2025-06-02",
+   "g": "CGC 9",
+   "usd": 41,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2025-04-15",
+   "g": "PSA 10",
+   "usd": 479,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2024-08-12",
+   "g": "PSA 8",
+   "usd": 32,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2024-02-06",
+   "g": "PSA 9",
+   "usd": 382,
+   "v": "Alt-reported eBay (auction)"
   }
  ],
  "searched": [
   "Alt"
  ],
  "sources": [
-  "https://alt.xyz/itm/a4de4216-437f-4bb4-8b02-2e0693257c44/sold"
+  "https://alt.xyz/itm/a4de4216-437f-4bb4-8b02-2e0693257c44/sold",
+  "https://alt.xyz/itm/cc75ec65-b83e-4f4b-a90d-bd8baa55e756/sold"
  ],
  "note": "Era sweep 2010 (HGSS era): new card from Alt sold listings (90 days, $50+). The Miner gives it its full read.",
- "asOf": "2026-12-17"
+ "asOf": "2026-12-18",
+ "pop": [
+  [
+   "PSA 10",
+   29
+  ],
+  [
+   "PSA 9",
+   21
+  ],
+  [
+   "PSA 8",
+   5
+  ],
+  [
+   "PSA 7",
+   5
+  ],
+  [
+   "PSA 6",
+   1
+  ],
+  [
+   "PSA 5",
+   3
+  ],
+  [
+   "CGC 9",
+   1
+  ]
+ ]
 }

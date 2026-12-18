@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 363284 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 363296 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -65713,9 +65713,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-09-27 at $156
 
 ## 2010 Black & White Promos - Japanese Pizza-La Pokémon Campaign Scraggy #049
-`scraggy-japanese-promo-49` · checked 2026-12-17 · https://alt.xyz/itm/a4de4216-437f-4bb4-8b02-2e0693257c44/sold
+`scraggy-japanese-promo-49` · checked 2026-12-18 · https://alt.xyz/itm/a4de4216-437f-4bb4-8b02-2e0693257c44/sold, https://alt.xyz/itm/cc75ec65-b83e-4f4b-a90d-bd8baa55e756/sold
 
-- **PSA 9**: 2 sales, newest 2026-12-06 at $288
+- **PSA 10**: 4 sales, newest 2026-05-03 at $1,631
+- **PSA 9**: 4 sales, newest 2026-12-06 at $288
+- **PSA 8**: 1 sale, newest 2024-08-12 at $32
+- **CGC 9**: 1 sale, newest 2025-06-02 at $41
 
 ## 2010 Black Collection - Bw1 (Black) Japanese 1st Edition Reshiram #55
 `reshiram-japanese-collection-bw1-1st-edition-55` · checked 2026-12-17 · https://alt.xyz/itm/a979d17a-f173-4f2f-9707-73f1b55c0067/sold
@@ -69825,9 +69828,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2026-07-20 at $140
 
 ## 2010 Pokémon Hs Triumphant Reverse Holo Machoke #40
-`machoke-hs-triumphant-reverse-holo-40` · checked 2026-12-17 · https://alt.xyz/itm/8d040d67-1fd5-4a84-a624-67018bfc99e7/sold
+`machoke-hs-triumphant-reverse-holo-40` · checked 2026-12-18 · https://alt.xyz/itm/8d040d67-1fd5-4a84-a624-67018bfc99e7/sold, https://alt.xyz/itm/2295a485-0690-4f3a-99de-a38b3e2b80e5/sold
 
-- **PSA 8**: 1 sale, newest 2026-12-03 at $85
+- **PSA 9**: 3 sales, newest 2026-05-31 at $41
+- **PSA 8**: 2 sales, newest 2026-12-03 at $85
 - **CGC 10**: 1 sale, newest 2026-10-11 at $420
 
 ## 2010 Pokémon Hs Triumphant Reverse Holo Nidoqueen #28
