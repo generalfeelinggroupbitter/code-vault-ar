@@ -9041,3 +9041,5 @@ aggron-triumphant-holo-1 | ONEREAD-DONE | 2026-12-18 | replaced 16 sales (last 1
 poliwrath-holo-unleashed-staff-holo-21 | ONEREAD-DONE | 2026-12-18 | replaced 3 sales (last 12 months + Alt's span per grade) with 7 from Alt; pop 6 grades
 deoxys-rayquaza-legend-japanese-clash-at-summit-74 | ONEREAD-DONE | 2026-12-18 | replaced 5 sales (last 12 months + Alt's span per grade) with 25 from Alt; pop 11 grades
 typhlosion-promo-cracked-ice-holo-32b123 | ONEREAD-DONE | 2026-12-18 | replaced 8 sales (last 12 months + Alt's span per grade) with 93 from Alt; pop 26 grades
+palkia-japanese-legendary-present-campaign-promo-holo-73 | ONEREAD-DONE | 2026-12-18 | replaced 22 sales (last 12 months + Alt's span per grade) with 47 from Alt; pop 18 grades
+solrock-triumphant-holo-9 | ONEREAD-DONE | 2026-12-18 | replaced 9 sales (last 12 months + Alt's span per grade) with 66 from Alt; pop 20 grades

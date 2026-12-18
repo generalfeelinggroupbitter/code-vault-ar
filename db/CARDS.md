@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 354791 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 354873 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -67845,10 +67845,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 1 sale, newest 2026-10-03 at $205
 
 ## 2010 Pokémon Heartgold and Soulsilver Triumphant Holo Solrock #9
-`solrock-triumphant-holo-9` · checked 2026-12-17 · https://alt.xyz/itm/2be4da43-cef4-4111-8357-e10ff4d6c1c7/sold
+`solrock-triumphant-holo-9` · checked 2026-12-18 · https://alt.xyz/itm/2be4da43-cef4-4111-8357-e10ff4d6c1c7/sold, https://alt.xyz/itm/a605f81e-e436-41a7-ba44-3add67d8f328/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-05 at $7,900
-- **PSA 9**: 3 sales, newest 2026-12-06 at $89
+- **PSA 10**: 16 sales, newest 2026-12-05 at $7,900
+- **PSA 9**: 16 sales, newest 2026-12-06 at $89
+- **PSA 8**: 15 sales, newest 2026-07-13 at $18
+- **PSA 7**: 3 sales, newest 2026-10-13 at $38
+- **PSA 6**: 1 sale, newest 2026-10-10 at $34
+- **CGC 10**: 1 sale, newest 2026-03-20 at $20
+- **CGC 9.5**: 2 sales, newest 2026-07-27 at $50
+- **CGC 9**: 4 sales, newest 2026-10-25 at $19
+- **CGC 8.5**: 1 sale, newest 2025-10-06 at $9
+- **CGC 8**: 4 sales, newest 2026-12-06 at $13
+- **CGC 6.5**: 1 sale, newest 2024-04-28 at $11
+- **CGC Authentic**: 2 sales, newest 2026-10-28 at $5
 
 ## 2010 Pokémon Heartgold and Soulsilver Triumphant Holo Spiritomb #10
 `spiritomb-triumphant-holo-10` · checked 2026-12-17 · https://alt.xyz/itm/cf31fdae-d108-400e-babe-a0eae5c069f9/sold
@@ -69678,11 +69688,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2024-05-12 at $120
 
 ## 2010 Pokémon Legendary Pokémon Present Campaign Promo Japanese Holo Palkia #073
-`palkia-japanese-legendary-present-campaign-promo-holo-73` · checked 2026-12-17 · https://alt.xyz/itm/12056e94-d843-4b60-8ab2-32c525f7212f/sold
+`palkia-japanese-legendary-present-campaign-promo-holo-73` · checked 2026-12-18 · https://alt.xyz/itm/12056e94-d843-4b60-8ab2-32c525f7212f/sold, https://alt.xyz/itm/d20fe68a-ef99-4acd-aebc-ed68c1f038df/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-13 at $3,600
-- **PSA 9**: 3 sales, newest 2026-12-12 at $746
-- **PSA 8**: 3 sales, newest 2026-11-30 at $663
+- **PSA 10**: 12 sales, newest 2026-12-13 at $3,600
+- **PSA 9**: 14 sales, newest 2026-12-12 at $746
+- **PSA 8**: 15 sales, newest 2026-11-30 at $663
+- **PSA 7**: 3 sales, newest 2026-08-16 at $316
+- **CGC 10**: 1 sale, newest 2025-04-27 at $218
+- **BGS 10**: 1 sale, newest 2022-07-07 at $863
+- **CGC Pristine 10**: 1 sale, newest 2024-09-15 at $384
 
 ## 2010 Pokémon Legendary Pokémon Present Campaign Promo Japanese Holo Rayquaza #075
 `rayquaza-japanese-legendary-present-campaign-promo-holo-75` · checked 2026-12-18 · https://alt.xyz/itm/a422db67-5076-42bb-bae1-b0e50a9f4bff/sold, https://alt.xyz/itm/bb725711-07dd-41e4-96e3-f425b22a1208/sold
