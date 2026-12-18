@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 360947 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 360968 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -69755,10 +69755,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-11-21 at $249
 
 ## 2010 Pokémon Japanese Clash At the Summit 1st Edition Indigo Plateau-Reverse Foil #79
-`indigo-plateau-reverse-foil-japanese-clash-at-summit-1st-edition-reverse-holo-79` · checked 2026-12-17 · https://alt.xyz/itm/80cb1389-6d12-4af2-a617-b7aeb114bd35/sold
+`indigo-plateau-reverse-foil-japanese-clash-at-summit-1st-edition-reverse-holo-79` · checked 2026-12-18 · https://alt.xyz/itm/80cb1389-6d12-4af2-a617-b7aeb114bd35/sold, https://alt.xyz/itm/a17f076f-7b79-412a-90fa-06266dbf5e7b/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-14 at $784
+- **PSA 10**: 6 sales, newest 2026-10-14 at $784
+- **PSA 9**: 2 sales, newest 2025-05-04 at $31
+- **PSA 8**: 2 sales, newest 2025-07-02 at $20
 - **CGC 10**: 1 sale, newest 2026-10-22 at $340
+- **CGC Pristine 10**: 1 sale, newest 2024-06-30 at $51
 
 ## 2010 Pokémon Japanese Clash At the Summit 1st Edition Luvdisc-Reverse Foil #24
 `luvdisc-reverse-foil-japanese-clash-at-summit-1st-edition-reverse-holo-24` · checked 2026-12-17 · https://alt.xyz/itm/a5027fc3-6461-4156-b78b-d6c0b6653d6a/sold
@@ -71223,10 +71226,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 4 sales, newest 2026-10-18 at $138
 
 ## 2010 Reviving Legends - L2 Japanese Holo Bellossom #4
-`bellossom-japanese-reviving-legends-l2-holo-4` · checked 2026-12-17 · https://alt.xyz/itm/4943ae5b-de18-4b1e-8fdd-35570d3959a1/sold
+`bellossom-japanese-reviving-legends-l2-holo-4` · checked 2026-12-18 · https://alt.xyz/itm/4943ae5b-de18-4b1e-8fdd-35570d3959a1/sold, https://alt.xyz/itm/798e467c-45ca-408c-8f6c-1fe13827cb6f/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-11 at $800
-- **PSA 9**: 1 sale, newest 2026-10-25 at $76
+- **PSA 10**: 6 sales, newest 2026-10-11 at $800
+- **PSA 9**: 4 sales, newest 2026-10-25 at $76
+- **PSA 8**: 1 sale, newest 2022-10-23 at $4
+- **CGC 6.5**: 1 sale, newest 2025-01-12 at $10
+- **CGC 7.5**: 1 sale, newest 2024-03-30 at $4
 
 ## 2010 Star Pokémon Hs Black Promos Feraligatr #HGSS7
 `feraligatr-star-promo-hgss7` · checked 2026-12-18 · https://alt.xyz/itm/7f2fec1b-13cc-4287-8a2a-3227bffd3f50/sold, https://alt.xyz/itm/bb932bf7-1b48-4cf1-aace-d32cca432a21/sold
