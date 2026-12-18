@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 364869 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 364899 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -70472,10 +70472,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 4 sales, newest 2025-06-14 at $16
 
 ## 2010 Pokémon Japanese Reviving Legends 1st Edition Oddish-Reverse Foil #1
-`oddish-reverse-foil-japanese-reviving-legends-1st-edition-reverse-holo-1` · checked 2026-12-17 · https://alt.xyz/itm/4a9bb2a4-4c42-4cd5-9b4d-850b33fea8d7/sold
+`oddish-reverse-foil-japanese-reviving-legends-1st-edition-reverse-holo-1` · checked 2026-12-18 · https://alt.xyz/itm/4a9bb2a4-4c42-4cd5-9b4d-850b33fea8d7/sold, https://alt.xyz/itm/6f31e03e-52df-4a5b-9006-96129ab1c427/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-29 at $220
-- **PSA 9**: 1 sale, newest 2026-10-08 at $65
+- **PSA 10**: 3 sales, newest 2026-10-29 at $220
+- **PSA 9**: 2 sales, newest 2026-10-08 at $65
 
 ## 2010 Pokémon Japanese Reviving Legends 1st Edition Pupitar-Reverse Foil #34
 `pupitar-reverse-foil-japanese-reviving-legends-1st-edition-reverse-holo-34` · checked 2026-12-17 · https://alt.xyz/itm/1f70e0fc-f539-4a31-806a-320d10564684/sold
@@ -71942,9 +71942,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8.5**: 2 sales, newest 2026-11-01 at $360
 
 ## 2010 Steelix Constructed Standard Deck (Black) - Japanese 1st Edition Steelix #007
-`steelix-japanese-constructed-standard-deck-1st-edition-7` · checked 2026-12-17 · https://alt.xyz/itm/6f20a435-429c-46c2-9ba6-cfb29fb330d4/sold
+`steelix-japanese-constructed-standard-deck-1st-edition-7` · checked 2026-12-18 · https://alt.xyz/itm/6f20a435-429c-46c2-9ba6-cfb29fb330d4/sold, https://alt.xyz/itm/6cd8c39c-e92c-434b-adfe-5a07cb0a3fec/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-06 at $170
+- **PSA 10**: 16 sales, newest 2026-10-31 at $283
+- **PSA 9**: 3 sales, newest 2026-12-09 at $107
+- **PSA 8**: 1 sale, newest 2025-02-03 at $32
+- **PSA 6**: 1 sale, newest 2023-10-16 at $18
+- **PSA 5**: 1 sale, newest 2024-03-26 at $15
+- **CGC 10**: 1 sale, newest 2025-10-17 at $68
+- **CGC 9.5**: 2 sales, newest 2026-05-12 at $40
+- **CGC 9**: 2 sales, newest 2026-12-05 at $30
+- **CGC 7.5**: 2 sales, newest 2026-05-05 at $19
+- **CGC Pristine 10**: 1 sale, newest 2025-01-05 at $76
 
 ## 2010 Steelix Constructed Standard Deck Japanese Holo 1st Edition Steelix #7
 `steelix-japanese-constructed-standard-deck-1st-edition-holo-7` · checked 2026-12-18 · https://alt.xyz/itm/d3237ed6-d3f7-4b20-90e5-842ad99aeda6/sold, https://alt.xyz/itm/6cd8c39c-e92c-434b-adfe-5a07cb0a3fec/sold

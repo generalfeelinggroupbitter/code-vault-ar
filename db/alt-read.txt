@@ -9375,3 +9375,5 @@ eevee-japanese-reviving-legends-1st-edition-58 | ONEREAD-DONE | 2026-12-18 | rep
 dialga-legend-palkia-japanese-clash-at-summit-holo-73 | ONEREAD-DONE | 2026-12-18 | replaced 2 sales (last 12 months + Alt's span per grade) with 23 from Alt; pop 9 grades
 rotom-reverse-foil-japanese-reviving-legends-1st-edition-reverse-holo-21 | ONEREAD-DONE | 2026-12-18 | replaced 2 sales (last 12 months + Alt's span per grade) with 15 from Alt; pop 4 grades
 pidgeotto-reverse-foil-japanese-clash-at-summit-1st-edition-reverse-holo-59 | ONEREAD-DONE | 2026-12-18 | replaced 3 sales (last 12 months + Alt's span per grade) with 6 from Alt; pop 4 grades
+steelix-japanese-constructed-standard-deck-1st-edition-7 | ONEREAD-DONE | 2026-12-18 | replaced 3 sales (last 12 months + Alt's span per grade) with 30 from Alt; pop 15 grades
+oddish-reverse-foil-japanese-reviving-legends-1st-edition-reverse-holo-1 | ONEREAD-DONE | 2026-12-18 | replaced 2 sales (last 12 months + Alt's span per grade) with 5 from Alt; pop 3 grades
