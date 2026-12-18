@@ -54,6 +54,37 @@ except Exception:
 # the 2000 Wizards Birthday Pikachu #24 file holds the 2021 Celebrations reprint's ~$150 PSA 10 sales.
 SKIP = {"birthday-pikachu-wizards-black-star-promo-24-holo",
         "rocket-s-tyranitar-japanese-vs-series-holo-142"}   # 16 Dec: same sales as the 1st Edition file (VS was only printed 1st Edition): a duplicate, for the Miners to merge
+# 18 Dec 2026 deep dive (claude/picks-deep-dive-2026-12-18.md): mixed with another card or a duplicate file, for the Miners to fix
+SKIP |= {
+    "umbreon-pop-series-5-gold-star-17",          # holds the 2021 Celebrations reprint (PSA 10 ~$250, pop 21,121 = the reprint's pop; same Alt link as the Celebrations file)
+    "mew-ex-ex-legend-maker-holo-88",             # holds the 2021 Celebrations Classic Collection reprint (PSA 10 ~$100, pop 8,410); the one $2,673 PSA 9 is the real 2006 card
+    "pikachu-s-japanese-promo",                   # matches on PIKACHU + JAPANESE only: 16 PSA 10s in 10 days at ~$130, pop 15,164: a common modern promo mixed in
+    "charizard-base-set-1st-edition-holo-4",      # PSA 10 sales of $1,750, $4,950 and $17,000 beside ~$1M ones: other versions mixed in
+    "charizard-dragon-frontiers-gold-star-100",   # PSA 10 sales of $12, $15, $5,500, $9,000 beside ~$300k-500k: other cards mixed in
+    "charizard-ex-dragon-holo-100",               # EX Dragon Charizard #100 file holds the Dragon Frontiers Gold Star's sales (28 shared)
+    "meganium-109",                               # PSA 10 sales of $31, $19,400 and $86,000 on a pop-10 card: mixed with another card
+    "alakazam-ex-crystal-guardians-gold-star-99", # duplicate of alakazam-crystal-guardians-gold-star-99 (same Alt link, same sales)
+    "azelf-japanese-temple-of-anger-1st-edition", "azelf-japanese-diamond-pearl-temple-of-anger-1st-edition-holo",
+    "azelf-lv-x-japanese-temple-of-anger-1st-edition",   # three copies of azelf-lv-x-japanese-diamond-pearl-temple-of-anger-1st-edition-holo (all 31 sales shared)
+    "magnezone-lv-x-japanese-temple-of-anger-1st-edition-holo", "magnezone-lv-x-japanese-temple-of-anger-1st-edition",   # copies of the diamond-pearl Magnezone LV.X file
+    "leafeon-japanese-diamond-pearl-dawn-dash-1st-edition-holo",   # copy of the Leafeon LV.X Dawn Dash file (same Alt link)
+    "lucario-japanese-heatran-half-deck-1st-edition",     # all 11 sales are in lucario-japanese-diamond-pearl-heatran-half-deck-1st-edition-holo
+    "mewtwo-japanese-heatran-vs-regigigas-deck-kit-1st-edition",   # copy of the -150 file (same Alt link, all 20 sales)
+    "regigigas-japanese-half-deck-1st-edition",   # holds Mewtwo LV.X sales (same Alt link as mewtwo-lv-x-japanese-1st-edition-holo)
+    "mewtwo-lv-x-japanese-1st-edition-holo",      # copy of mewtwo-lv-x-japanese-diamond-pearl-regigigas-half-deck-1st-edition-holo; matches on MEWTWO + JAPANESE only
+    "dialga-japanese-giratina-vs-deck-kit-half-deck-1st-edition-holo-7", "giratina-japanese-vs-dialga-deck-kit-half-deck-1st-edition-holo-7",   # two different cards holding the same 31 sales
+    "arceus-lv-x-japanese-lightning-psychic-deck", "arceus-lv-x-japanese-card-game-dpt-deck-grass-fire-11",   # two deck versions sharing 7 sales: mixed
+    "mewtwo-japanese-vending-series-1-150", "mewtwo-japanese-vending-series-3-150",   # two vending series holding 28 of the same sales: which is which unknown
+    "omanyte-japanese-vending-series-2-138", "omanyte-japanese-vending-series-3-138",  # same: one Alt link, 32 identical sales
+    "charmeleon-stormfront-holo-102",             # copy of charmeleon-stormfront-secret-rare-holo (26 of 27 sales)
+    "dragonite-japanese-cry-from-mysterious-holo-180",   # copy of dragonite-japanese-diamond-pearl-cry-from-the-mysterious-holo
+    "electabuzz-legend-promo-69",                 # its 11 sales are all in electabuzz-japanese-legend-promo-holo-69
+    "erika-s-vileplume-japanese-tamamushi-city-gym-deck-45-holo",   # copy of the Leaders' Stadium file (same Alt link)
+    "gliscor-lv-x-japanese-heatran-vs-regigigas-competition-deck-kit-holo",   # 19 sales shared with the Heatran half deck file
+    "hooh-legend-japanese-collection-1st-edition-holo-16",   # copy of ho-oh-legend-japanese-heartgold-collection-1st-edition-holo-15-16
+    "mareep-legend-promo-8", "phanpy-japanese-hgss-campaign-promo-holo-9", "totodile-japanese-legend-promo-holo-7",   # HGSS campaign promos saved twice
+    "michina-temple-dpt-series-promo-44",         # copy of michina-temple-japanese-advent-of-arceus-promo-holo-44
+}
 VINTAGE_UNTIL = 2007          # owner: vintage and modern are two different spectrums
 
 
@@ -378,7 +409,7 @@ def build():
     for t_ in res.values():
         for q in t_["picks"]:
             q["fivestar"] = q["overall"]["stars"] >= 5
-    return dict(v=2, updated=TODAY.isoformat(), issue=((TODAY - datetime.date(2026, 12, 5)).days // 7) + 1, scanned=scanned, thin=thin, unchecked=unchecked, unscarce=unscarce, quiet=quiet, enough=scanned - thin, checked=scanned - thin - unchecked, eligible=len(cands), norms={k: {a: b for a, b in v.items() if a != "pops"} for k, v in NORMS.items()},
+    return dict(v=2, updated=TODAY.isoformat(), issue=((TODAY - datetime.date(2026, 12, 4)).days // 7) + 1, scanned=scanned, thin=thin, unchecked=unchecked, unscarce=unscarce, quiet=quiet, enough=scanned - thin, checked=scanned - thin - unchecked, eligible=len(cands), norms={k: {a: b for a, b in v.items() if a != "pops"} for k, v in NORMS.items()},
                 note="Every card in the Code Vault database was scanned, and picks come only from our own sold prices. Data, not financial advice.", tiers=res)
 
 
@@ -416,7 +447,14 @@ def supply_of(c):
     mkt = (MARKET30 or {}).get("change") if isinstance(MARKET30, dict) else None
     sliding = mc_ is not None and mc_ < ((mkt if mkt is not None else 0) - 0.05)   # falling faster than the whole market last month
     flood = n3 >= 6 and n3 >= 2 * max(n36, 1) and (sliding or (slip is not None and slip < -0.10))   # copies surfacing fast while the price slides
-    turnover = (n12 / float(c["pop10"])) if (oldest > 365 and c.get("pop10")) else None
+    # 18 Dec 2026 deep dive: a hole in the record is not collectors holding. The Alt era sweeps read only 90 days, so many files
+    # have PSA 10 sales from 2025 and from Sep 2026 on, and none in between: that made 95 cards look "tightly held" (e.g. Dark
+    # Ampharos Neo 4: 13 sales in 3 months, about 10% of its PSA 10s a year, but counted as 3%). Trust the yearly count only when
+    # no stretch of the past year is quieter than 3 times its own sales pace (and at least 4 months).
+    d12 = sorted([TODAY - datetime.timedelta(days=365)] + [dd for dd, _ in t_all if (TODAY - dd).days <= 365] + [TODAY])
+    gap12 = max((b - a).days for a, b in zip(d12, d12[1:]))
+    complete = n12 > 0 and gap12 <= max(120, 3 * 365.0 / n12)
+    turnover = (n12 / float(c["pop10"])) if (oldest > 365 and c.get("pop10") and complete) else None
     held = turnover is not None and turnover <= 0.05
     thin = len(t_all) < 6
     return dict(flood=bool(flood), held=bool(held), thin=thin, n12=n12, n3=n3, n36=n36, turnover=turnover and round(turnover, 3))
