@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 358689 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 358752 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -69514,10 +69514,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-11-22 at $56
 
 ## 2010 Pokémon Japanese Clash At the Summit 1st Edition Machamp-Reverse #45
-`machamp-reverse-japanese-clash-at-summit-1st-edition-reverse-holo-45` · checked 2026-12-17 · https://alt.xyz/itm/73ea01d9-1a3a-44e7-9dc5-5889f7d9327a/sold
+`machamp-reverse-japanese-clash-at-summit-1st-edition-reverse-holo-45` · checked 2026-12-18 · https://alt.xyz/itm/73ea01d9-1a3a-44e7-9dc5-5889f7d9327a/sold, https://alt.xyz/itm/c20fc387-9c04-4135-9fca-f37eece0c244/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-09 at $1,200
-- **PSA 9**: 1 sale, newest 2026-11-21 at $290
+- **PSA 10**: 8 sales, newest 2026-11-09 at $1,200
+- **PSA 9**: 5 sales, newest 2026-11-21 at $290
+- **PSA 8**: 1 sale, newest 2025-07-07 at $82
+- **PSA 6**: 1 sale, newest 2025-02-21 at $20
 
 ## 2010 Pokémon Japanese Clash At the Summit 1st Edition Magby-Reverse Foil #12
 `magby-reverse-foil-japanese-clash-at-summit-1st-edition-reverse-holo-12` · checked 2026-12-17 · https://alt.xyz/itm/f5c574b4-9daa-4b00-b1f4-f6a192341a6f/sold
@@ -70436,14 +70438,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 2 sales, newest 2026-12-12 at $299
 
 ## 2010 Pokémon Reviving Legends Japanese 1st Edition Holo Scizor #048
-`scizor-japanese-reviving-legends-1st-edition-holo-48` · checked 2026-12-17 · https://alt.xyz/itm/d0b1b4b3-3431-4ee5-bc4e-cd90b55527a0/sold
+`scizor-japanese-reviving-legends-1st-edition-holo-48` · checked 2026-12-18 · https://alt.xyz/itm/d0b1b4b3-3431-4ee5-bc4e-cd90b55527a0/sold, https://alt.xyz/itm/2c1f48c3-3072-4f6a-aeb0-abf1c14ff103/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-11 at $980
-- **PSA 9**: 7 sales, newest 2026-12-03 at $180
-- **PSA 8**: 4 sales, newest 2026-12-08 at $80
-- **CGC 10**: 5 sales, newest 2026-11-21 at $586
-- **CGC 8.5**: 1 sale, newest 2026-10-03 at $71
+- **PSA 9**: 13 sales, newest 2026-12-03 at $180
+- **PSA 8**: 16 sales, newest 2026-12-08 at $80
+- **PSA 7**: 3 sales, newest 2026-08-08 at $100
+- **PSA 6**: 3 sales, newest 2026-10-19 at $46
+- **PSA 5**: 3 sales, newest 2025-09-10 at $12
+- **PSA 1**: 2 sales, newest 2026-08-01 at $130
+- **CGC 10**: 8 sales, newest 2026-11-21 at $586
+- **CGC 9**: 5 sales, newest 2026-04-19 at $125
+- **CGC 8.5**: 2 sales, newest 2026-10-03 at $71
+- **CGC 8**: 1 sale, newest 2026-04-05 at $37
 - **CGC 7**: 1 sale, newest 2026-11-13 at $63
+- **BGS 10**: 1 sale, newest 2022-12-28 at $1,200
+- **BGS 9**: 2 sales, newest 2026-03-12 at $90
+- **BGS 8.5**: 2 sales, newest 2023-04-16 at $100
+- **CGC 3**: 1 sale, newest 2026-11-08 at $12
+- **CGC 7.5**: 1 sale, newest 2024-01-23 at $14
+- **CGC Pristine 10**: 5 sales, newest 2026-12-05 at $622
 
 ## 2010 Pokémon Reviving Legends Japanese 1st Edition Holo Togekiss #61
 `togekiss-japanese-reviving-legends-1st-edition-holo-61` · checked 2026-12-17 · https://alt.xyz/itm/4d711cd5-8d3c-43fe-a8e4-3d00c9cbe025/sold
