@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 360694 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 360784 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -67799,17 +67799,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2026-11-09 at $80
 
 ## 2010 Pokémon Heartgold and Soulsilver Promo Cosmos Latias #HGSS10
-`latias-promo-cosmos-hgss10` · checked 2026-12-17 · https://alt.xyz/itm/3392bfe2-e4df-4303-a107-7370a13eaddf/sold
+`latias-promo-cosmos-hgss10` · checked 2026-12-18 · https://alt.xyz/itm/3392bfe2-e4df-4303-a107-7370a13eaddf/sold, https://alt.xyz/itm/c5dc7e7f-982a-4b1d-9a9c-d3d5c7c54fc8/sold
 
-- **PSA 8**: 7 sales, newest 2026-11-17 at $775
-- **PSA 7**: 6 sales, newest 2026-12-14 at $200
-- **PSA 6**: 2 sales, newest 2026-10-04 at $100
+- **PSA 9**: 13 sales, newest 2026-09-13 at $1,900
+- **PSA 8**: 13 sales, newest 2026-11-17 at $775
+- **PSA 7**: 15 sales, newest 2026-12-14 at $200
+- **PSA 6**: 10 sales, newest 2026-10-04 at $100
+- **PSA 5**: 4 sales, newest 2026-07-25 at $91
 - **PSA 2**: 1 sale, newest 2026-11-16 at $50
-- **PSA 1**: 2 sales, newest 2026-11-21 at $127
-- **CGC 9**: 1 sale, newest 2026-12-14 at $350
-- **CGC 8.5**: 1 sale, newest 2026-10-03 at $199
-- **CGC 8**: 4 sales, newest 2026-11-29 at $258
+- **PSA 1**: 3 sales, newest 2026-11-21 at $127
+- **CGC 9**: 3 sales, newest 2026-12-14 at $350
+- **CGC 8.5**: 4 sales, newest 2026-10-03 at $199
+- **CGC 8**: 9 sales, newest 2026-11-29 at $258
+- **CGC 5.5**: 3 sales, newest 2026-05-22 at $25
 - **CGC 7.5**: 1 sale, newest 2026-11-29 at $103
+- **CGC Authentic**: 1 sale, newest 2025-12-21 at $31
 
 ## 2010 Pokémon Heartgold and Soulsilver Promo Crosshatch Holo Pokémon League '10 Delibird #39123
 `delibird-promo-holo-39123` · checked 2026-12-18 · https://alt.xyz/itm/33c34083-aaca-4745-89ed-e1dcdf051a21/sold, https://alt.xyz/itm/78da83b7-c3ec-4dd8-b5d4-84eb17940168/sold
@@ -68999,11 +69003,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-11-07 at $180
 
 ## 2010 Pokémon Heartgold and Soulsilver Unleashed Promo Crosshatch National Championships Staff Politoed #7
-`politoed-unleashed-promo-staff-7` · checked 2026-12-17 · https://alt.xyz/itm/f275d3b7-066e-4324-85ea-287a08736fe5/sold
+`politoed-unleashed-promo-staff-7` · checked 2026-12-18 · https://alt.xyz/itm/f275d3b7-066e-4324-85ea-287a08736fe5/sold, https://alt.xyz/itm/1b5b5db3-631e-45f0-8dcc-24829c78747d/sold
 
-- **PSA 9**: 2 sales, newest 2026-11-12 at $590
-- **PSA 8**: 1 sale, newest 2026-10-25 at $400
-- **CGC 10**: 1 sale, newest 2026-10-08 at $832
+- **PSA 10**: 5 sales, newest 2026-02-27 at $1,100
+- **PSA 9**: 16 sales, newest 2026-11-12 at $590
+- **PSA 8**: 6 sales, newest 2026-10-25 at $400
+- **PSA 6**: 1 sale, newest 2024-05-29 at $21
+- **CGC 10**: 8 sales, newest 2026-10-08 at $832
+- **CGC 8.5**: 2 sales, newest 2026-01-02 at $171
+- **CGC 6.5**: 1 sale, newest 2024-06-23 at $52
 - **CGC 7.5**: 1 sale, newest 2026-10-04 at $72
 
 ## 2010 Pokémon Heartgold and Soulsilver Unleashed Promos '10 Regional Championships Crosshatch Holo Poliwrath #2195
