@@ -9307,3 +9307,5 @@ victory-medal-promo | ONEREAD-DONE | 2026-12-18 | replaced 2 sales (last 12 mont
 houndour-japanese-card-game-legend-reviving-legends-1st-edition-reverse-holo-42 | ONEREAD-DONE | 2026-12-18 | replaced 3 sales (last 12 months + Alt's span per grade) with 19 from Alt; pop 7 grades
 nidoking-japanese-clash-at-summit-1st-edition-41 | ONEREAD-DONE | 2026-12-18 | replaced 9 sales (last 12 months + Alt's span per grade) with 50 from Alt; pop 20 grades
 togekiss-undaunted-holo-9 | ONEREAD-DONE | 2026-12-18 | replaced 5 sales (last 12 months + Alt's span per grade) with 66 from Alt; pop 22 grades
+zekrom-japanese-holo-20 | ONEREAD-DONE | 2026-12-18 | replaced 5 sales (last 12 months + Alt's span per grade) with 17 from Alt; pop 9 grades
+entei-cracked-ice-fall-10-collectors-tin-exclusive-star-promo-cracked-ice-4 | ONEREAD-DONE | 2026-12-18 | replaced 2 sales (last 12 months + Alt's span per grade) with 2 from Alt; pop 7 grades

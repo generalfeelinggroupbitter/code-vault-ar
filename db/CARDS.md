@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 363521 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 363533 verified sales. Updated 2026-12-18. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -65993,11 +65993,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-10-08 at $82
 
 ## 2010 Pokémon Black and White Japanese White Collection Holo Zekrom #20
-`zekrom-japanese-holo-20` · checked 2026-12-17 · https://alt.xyz/itm/0c032414-7599-4540-82a7-85cef26f19f6/sold
+`zekrom-japanese-holo-20` · checked 2026-12-18 · https://alt.xyz/itm/0c032414-7599-4540-82a7-85cef26f19f6/sold, https://alt.xyz/itm/e0a3683a-cb98-4a80-9282-8aea85237b72/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-25 at $384
-- **PSA 9**: 2 sales, newest 2026-10-01 at $70
-- **CGC 10**: 2 sales, newest 2026-10-15 at $204
+- **PSA 10**: 6 sales, newest 2026-01-18 at $34
+- **PSA 9**: 1 sale, newest 2023-02-16 at $6
+- **CGC 10**: 4 sales, newest 2026-07-03 at $10
+- **CGC 8.5**: 1 sale, newest 2025-12-21 at $12
+- **CGC Pristine 10**: 5 sales, newest 2026-11-22 at $33
 
 ## 2010 Pokémon Black and White Japanese White Collection Zekrom #55
 `zekrom-japanese-55` · checked 2026-12-17 · https://alt.xyz/itm/31a7a2a1-c69a-4786-beab-d57092da4a01/sold
@@ -71717,7 +71719,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 1 sale, newest 2026-10-05 at $109
 
 ## 2010 Star Pokémon TCG Black Promos Entei Cracked Ice/(Fall '10 Collector's Tin Exclusive) #4
-`entei-cracked-ice-fall-10-collectors-tin-exclusive-star-promo-cracked-ice-4` · checked 2026-12-17 · https://alt.xyz/itm/f21ad23a-38ca-4963-81f5-d36779481ec3/sold
+`entei-cracked-ice-fall-10-collectors-tin-exclusive-star-promo-cracked-ice-4` · checked 2026-12-18 · https://alt.xyz/itm/f21ad23a-38ca-4963-81f5-d36779481ec3/sold, https://alt.xyz/itm/982a343b-337a-46e9-96c4-ff828238549b/sold
 
 - **BGS 8.5**: 2 sales, newest 2026-11-01 at $360
 
