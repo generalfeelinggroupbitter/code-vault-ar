@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 369651 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 369796 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -63017,12 +63017,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2025-01-12 at $189
 
 ## 2009 Pokémon Platinum Holo Blastoise #2
-`blastoise-platinum-holo-2` · checked 2026-12-16 · -
+`blastoise-platinum-holo-2` · checked 2026-12-19 · https://alt.xyz/itm/538b7ea1-b20c-4782-b0a1-5afd43da28f7/sold
 
-- **PSA 9**: 5 sales, newest 2026-11-15 at $480
-- **PSA 8**: 4 sales, newest 2026-10-28 at $280
-- **CGC 10**: 1 sale, newest 2026-11-04 at $1,100
-- **CGC 8.5**: 1 sale, newest 2026-12-03 at $250
+- **PSA 10**: 10 sales, newest 2026-06-18 at $9,000
+- **PSA 9**: 16 sales, newest 2026-11-15 at $480
+- **PSA 8**: 15 sales, newest 2026-12-02 at $193
+- **PSA 7**: 16 sales, newest 2026-12-15 at $103
+- **PSA 6**: 9 sales, newest 2026-11-08 at $80
+- **PSA 5**: 6 sales, newest 2026-09-20 at $35
+- **PSA 4**: 1 sale, newest 2022-09-27 at $16
+- **PSA 2**: 1 sale, newest 2023-07-14 at $21
+- **PSA 1**: 3 sales, newest 2026-10-19 at $96
+- **CGC 10**: 3 sales, newest 2026-11-04 at $1,100
+- **CGC 9**: 15 sales, newest 2026-12-06 at $145
+- **CGC 8.5**: 15 sales, newest 2026-12-03 at $250
+- **CGC 8**: 8 sales, newest 2026-10-12 at $110
+- **CGC 7**: 5 sales, newest 2026-12-01 at $79
+- **BGS 9.5**: 1 sale, newest 2025-04-02 at $85
+- **BGS 9**: 1 sale, newest 2025-08-31 at $100
+- **CGC 6.5**: 3 sales, newest 2026-10-25 at $50
+- **CGC 7.5**: 4 sales, newest 2026-10-13 at $90
 
 ## 2009 Pokémon Platinum Holo Blaziken #3
 `blaziken-platinum-holo-3` · checked 2026-12-17 · https://alt.xyz/itm/c4c6c28b-cd08-40fa-9d94-91809c1cdf82/sold
@@ -66100,9 +66114,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 6**: 2 sales, newest 2024-11-23 at $30
 
 ## 2009 TCG Legend Heartgold Collection Reverse Foil 1st Edition Japanese Ampharos #034
-`ampharos-japanese-legend-collection-1st-edition-reverse-holo-34` · checked 2026-12-16 · -
+`ampharos-japanese-legend-collection-1st-edition-reverse-holo-34` · checked 2026-12-19 · https://alt.xyz/itm/0fdb7e5e-67cc-4671-aa3f-1e04620c82ba/sold
 
-- **PSA 10**: 6 sales, newest 2026-11-28 at $941
+- **PSA 10**: 16 sales, newest 2026-11-28 at $941
+- **PSA 9**: 5 sales, newest 2026-08-14 at $88
+- **PSA 8**: 5 sales, newest 2026-10-16 at $87
+- **PSA 7**: 2 sales, newest 2026-02-23 at $20
+- **CGC Pristine 10**: 2 sales, newest 2026-10-24 at $805
 
 ## 2009 TCG Movie Commemoration Random Pack Japanese Arceus #22
 `arceus-japanese-movie-commemoration-random-pack-22` · checked 2026-12-16 · -
