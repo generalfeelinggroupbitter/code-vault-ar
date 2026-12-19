@@ -9836,3 +9836,5 @@ ampharos-japanese-legend-collection-1st-edition-reverse-holo-34 | ONEREAD-DONE |
 blastoise-platinum-holo-2 | ONEREAD-DONE | 2026-12-19 | replaced 11 sales (last 12 months + Alt's span per grade) with 132 from Alt; pop 33 grades
 squirtle-japanese-platinum-promo-9 | ONEREAD-DONE | 2026-12-19 | replaced 2 sales (last 12 months + Alt's span per grade) with 8 from Alt; pop 13 grades
 swampert-japanese-beat-of-frontier-1st-edition-holo-29 | ONEREAD-DONE | 2026-12-19 | replaced 11 sales (last 12 months + Alt's span per grade) with 69 from Alt; pop 22 grades
+eevee-japanese-shaymin-lv-collection-pack-11 | ONEREAD-DONE | 2026-12-19 | replaced 16 sales (last 12 months + Alt's span per grade) with 68 from Alt; pop 24 grades
+arceus-japanese-movie-commemoration-random-pack-22 | ONEREAD-DONE | 2026-12-19 | replaced 11 sales (last 12 months + Alt's span per grade) with 91 from Alt; pop 25 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 369860 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 369992 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -66061,9 +66061,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 2 sales, newest 2021-09-19 at $49
 
 ## 2009 Shaymin Lv.X Collection Pack Japanese Eevee #011
-`eevee-japanese-shaymin-lv-collection-pack-11` · checked 2026-12-16 · -
+`eevee-japanese-shaymin-lv-collection-pack-11` · checked 2026-12-19 · https://alt.xyz/itm/406b8695-5a05-45c8-8207-a7637a74ccfa/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-13 at $295
+- **PSA 10**: 16 sales, newest 2026-12-18 at $355
+- **PSA 9**: 16 sales, newest 2026-12-08 at $80
+- **PSA 8**: 10 sales, newest 2026-11-25 at $95
+- **PSA 7**: 2 sales, newest 2026-04-12 at $12
+- **PSA 6**: 1 sale, newest 2022-10-09 at $10
+- **PSA 1**: 1 sale, newest 2024-05-19 at $21
+- **CGC 10**: 6 sales, newest 2026-12-13 at $144
+- **CGC 9.5**: 3 sales, newest 2026-10-01 at $90
+- **CGC 8**: 1 sale, newest 2026-11-10 at $34
+- **CGC 7**: 1 sale, newest 2025-05-16 at $15
+- **BGS 10**: 1 sale, newest 2023-11-19 at $52
+- **BGS 9.5**: 1 sale, newest 2025-12-17 at $26
+- **BGS 9**: 1 sale, newest 2025-11-07 at $20
+- **CGC 6**: 1 sale, newest 2024-04-21 at $13
+- **CGC Pristine 10**: 7 sales, newest 2026-08-13 at $364
 
 ## 2009 Supreme Victors English Crosshatch Holo (Cross. Holo) Pokémon League Dragonite Fb #56
 `dragonite-fb-supreme-victors-holo-56` · checked 2026-12-17 · https://alt.xyz/itm/602dc3fa-8dbd-450e-84db-41b11f964ed0/sold
@@ -66141,11 +66155,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-10-24 at $805
 
 ## 2009 TCG Movie Commemoration Random Pack Japanese Arceus #22
-`arceus-japanese-movie-commemoration-random-pack-22` · checked 2026-12-16 · -
+`arceus-japanese-movie-commemoration-random-pack-22` · checked 2026-12-19 · https://alt.xyz/itm/c8357251-308e-4609-b0d1-8ae8e0b26963/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-07 at $810
-- **PSA 9**: 1 sale, newest 2026-11-03 at $268
-- **CGC 10**: 2 sales, newest 2026-12-14 at $225
+- **PSA 10**: 14 sales, newest 2026-12-07 at $810
+- **PSA 9**: 16 sales, newest 2026-12-18 at $125
+- **PSA 8**: 16 sales, newest 2026-11-28 at $81
+- **PSA 7**: 16 sales, newest 2026-10-05 at $80
+- **PSA 6**: 5 sales, newest 2026-05-12 at $56
+- **PSA 5**: 1 sale, newest 2024-05-12 at $12
+- **PSA 4**: 1 sale, newest 2026-10-04 at $23
+- **CGC 10**: 6 sales, newest 2026-12-14 at $225
+- **CGC 9**: 6 sales, newest 2026-10-24 at $71
+- **CGC 8**: 1 sale, newest 2025-11-17 at $19
+- **BGS 10**: 1 sale, newest 2024-08-28 at $91
+- **BGS 9.5**: 1 sale, newest 2023-06-04 at $60
+- **BGS 4.5**: 1 sale, newest 2025-06-06 at $9
+- **CGC Authentic**: 1 sale, newest 2026-10-31 at $500
+- **CGC Pristine 10**: 5 sales, newest 2026-10-15 at $1,300
 
 ## 2009 TCG Movie Commemoration Random Pack Japanese Giratina #014
 `giratina-japanese-movie-commemoration-random-pack-14` · checked 2026-12-17 · https://alt.xyz/itm/962fc9ec-be7d-4924-afed-62b8667046a9/sold
