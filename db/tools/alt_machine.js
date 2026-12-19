@@ -154,7 +154,12 @@
             const tail = []; if (/^(ex|v|gx|vmax|vstar|lv\.?x?|star)$/i.test(w[w.length - 1] || "")) tail.unshift(w.pop());
             const name = [w.pop()]; if (w.length && (/(dark|light|shining|crystal|mega|alolan|galarian|hisuian|paldean|radiant|team|rocket's|'s)$/i.test(w[w.length - 1]))) name.unshift(w.pop());
             return [...name, ...tail].join(" "); };
-          const named = c.n && c.n.includes("#") ? [pokeOf(c.n), wn.num || "", wn.japanese ? "japanese" : ""].join(" ").replace(/\s+/g, " ").trim() : "";
+          // 19 Dec 23:20 (owner: "deeper analysis"): for names like "Raichu Lv X #26", "Gyarados G #28", "Staraptor Fb Lv X #81" or "Mime Jr. #016"
+          // pokeOf picked the last word ("X", "G", "Fb", "Jr.") and the Miner searched "X 26 japanese": Alt answered junk, the Miner took it for
+          // "Alt resting" and the card failed with "Alt showed: nothing". Such a word is replaced by the Pokemon's name from the card's id.
+          const idName = () => { const t = c.id.split("-"); const two = /^(dark|light|shining|crystal|team|mime|porygon|ho|mr|black|white|lt|misty|grey|double|jet|burned|beginning|professor|tropical|entei|rayquaza|celebi|raging|bianca|kagemaru)$/; return (two.test(t[0]) && t[1] ? t[0] + " " + t[1] : t[0]); };
+          const pk = (() => { const p = pokeOf(c.n || ""); const w0 = p.split(" ")[0] || ""; return (!w0 || w0.length < 3 || /^(lv\.?x?|fb|jr\.?|prime|foil|legend|door|tower|sparkle|pearl|energy|promo|wind|unleashed|elm|star|ex|gx|vmax|vstar)$/i.test(w0) || /^\d+$/.test(w0)) ? idName() : p; })();
+          const named = c.n && c.n.includes("#") ? [pk, wn.num || "", wn.japanese ? "japanese" : ""].join(" ").replace(/\s+/g, " ").trim() : "";
           if (c.url && /alt\.xyz\/itm\/.+\/(sold|external)$/.test(c.url)) cands.push([c.url, ""]);
           else for (const q of (qs = [named, short, c.alt, c.n || c.q, c.q].filter((x, k, a) => x && a.indexOf(x) === k))) {
             {   // 9 Dec 02:05: Alt sometimes drops a query with "#" in it, or is slow to answer: search without "#", and try a slow search once more
