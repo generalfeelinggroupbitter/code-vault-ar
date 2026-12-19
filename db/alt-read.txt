@@ -9983,3 +9983,47 @@ giratina-vstar-japanese-lost-abyss-gold-ur-125 | ONEREAD-DONE | 2026-12-19 | rep
 pidgeot-pop-series-2-holo-2 | ONEREAD-DONE | 2026-12-19 | replaced 2 sales (last 12 months + Alt's span per grade) with 97 from Alt; pop 26 grades
 roserade-diamond-pearl-holo-13 | ONEREAD-DONE | 2026-12-19 | replaced 13 sales (last 12 months + Alt's span per grade) with 50 from Alt; pop 27 grades
 torterra-diamond-pearl-holo-17 | ONEREAD-DONE | 2026-12-19 | replaced 38 sales (last 12 months + Alt's span per grade) with 110 from Alt; pop 32 grades
+dark-charizard-dark-gyarados-team-rocket-test-print-holo | MACHINE-FAIL | 2026-12-19 | no exact match in Alt search; Alt showed: nothing
+ducklett-master-ball-japanese-white-flare-22 | MACHINE-FAIL | 2026-12-19 | page title does not match: 2025 Pokemon Card Game Scarlet & Violet White Flare Japanese Ducklett Master Ball Reverse #022
+gengar-japanese-base-expansion-pack-1st-edition-85 | MACHINE-FAIL | 2026-12-19 | no exact match in Alt search; Alt showed: nothing
+gliscor-lv-x-legends-awakened-141-holo | MACHINE-FAIL | 2026-12-19 | no exact match in Alt search; Alt showed: nothing
+grey-star-ivy-pikachu-corocoro-comics-promo-glossy-025 | MACHINE-FAIL | 2026-12-19 | no exact match in Alt search; Alt showed: nothing
+infernape-lv-x-japanese-winter-challenge-promo-holo-71 | MACHINE-FAIL | 2026-12-19 | no exact match in Alt search; Alt showed: nothing
+kangaskhan-family-event-trophy-1998-jp | MACHINE-FAIL | 2026-12-19 | no exact match in Alt search; Alt showed: 2021 Donruss Optic Rated Rookie Blue Velocity Cade Cunningham #161 / 2021 Panini Chronicles Phoenix Rookie Autograph Cade Cunningham #PRA-CCU /75 / 2026 Panini Prizm Sensational Signatures Wave Drew Beam #SS-DB
+lt-surge-s-magneton-japanese-kuchiba-city-gym-deck-82-holo | MACHINE-FAIL | 2026-12-19 | no exact match in Alt search; Alt showed: nothing
+lucario-lv-x-japanese-black-star-promo-4 | MACHINE-FAIL | 2026-12-19 | no exact match in Alt search; Alt showed: nothing
+palkia-lv-x-japanese-dp-1st-edition-holo-promo | MACHINE-FAIL | 2026-12-19 | no exact match in Alt search; Alt showed: 2008 Pokemon Diamond and Pearl Japanese Holo Moonlit Pursuit Dawn Dash Special Pack Palkia Lv X #105DPP (x3)
+ramos-select-la-liga-2023-white-sparkle-183 | MACHINE-FAIL | 2026-12-19 | no exact match in Alt search; Alt showed: nothing
+suicune-hgss-promo-hgss21-holo | MACHINE-FAIL | 2026-12-19 | no exact match in Alt search; Alt showed: nothing
+torterra-lv-x-japanese-space-time-creation-1st-edition-promo | MACHINE-FAIL | 2026-12-19 | no exact match in Alt search; Alt showed: nothing
+black-kyurem-ex-fa-japanese-paradise-dragona-77 | MACHINE-FAIL | 2026-12-19 | no exact match in Alt search; Alt showed: nothing
+charizard-ex-ur-gold-japanese-ruler-of-the-black-flame-139 | MACHINE-FAIL | 2026-12-19 | no exact match in Alt search; Alt showed: nothing
+chimchar-pop-series-8-reverse-holo-12 | MACHINE-FAIL | 2026-12-19 | no exact match in Alt search; Alt showed: nothing
+entei-suicune-legend-heartgold-soulsilver-unleashed-95-bottom-half-holo | MACHINE-FAIL | 2026-12-19 | no exact match in Alt search; Alt showed: nothing
+garchomp-ex-ur-gold-japanese-raging-surf-90 | MACHINE-FAIL | 2026-12-19 | page title does not match: 2023 Pokemon Scarlet and Violet Raging Surf Japanese Ultra Rare Garchomp Ex #90
+gengar-bandai-carddass-vending-1996-green-prism | MACHINE-FAIL | 2026-12-19 | no exact match in Alt search; Alt showed: 1996 Pokemon Bandai Carddass Vending Japanese Green Prism Gengar #94 (x3)
+gengar-ex-fa-japanese-wild-force-88 | MACHINE-FAIL | 2026-12-19 | no exact match in Alt search; Alt showed: nothing
+gliscor-lv-x-japanese-diamond-pearl-heatran-half-deck-holo | MACHINE-FAIL | 2026-12-19 | page title does not match: 2008 Pokemon Heatran Half Deck Japanese Holo 1st Edition Gliscor Lv X
+grey-star-jigglypuff-corocoro-comics-promo-glossy-039 | MACHINE-FAIL | 2026-12-19 | no exact match in Alt search; Alt showed: nothing
+jet-energy-gold-japanese-paradise-dragona-94 | MACHINE-FAIL | 2026-12-19 | no exact match in Alt search; Alt showed: nothing
+jolteon-pop-series-3-holo-3 | MACHINE-FAIL | 2026-12-19 | no exact match in Alt search; Alt showed: nothing
+kyogre-ex-corocoro-promo-001-adv-p | MACHINE-FAIL | 2026-12-19 | no exact match in Alt search; Alt showed: nothing
+kyogre-japanese-shiny-star-v-amazing-rare-036 | MACHINE-FAIL | 2026-12-19 | no exact match in Alt search; Alt showed: nothing
+latios-ar-japanese-paradise-dragona-70 | MACHINE-FAIL | 2026-12-19 | no exact match in Alt search; Alt showed: nothing
+moltres-bandai-carddass-vending-1996-red-prism | MACHINE-FAIL | 2026-12-19 | no exact match in Alt search; Alt showed: nothing
+perrin-fa-japanese-crimson-haze-87 | MACHINE-FAIL | 2026-12-19 | no exact match in Alt search; Alt showed: nothing
+pikachu-bandai-carddass-vending-1997-prism-25 | MACHINE-FAIL | 2026-12-19 | no exact match in Alt search; Alt showed: 2026 Vendetta Shen #138 / 2004 Pokemon Ex Fire Red Leaf Green Charmander #58 / 2026 Pokemon 30th Anniversary Celebration Classic Collection Confetti Holo Charizard #4
+pikachu-ex-ur-japanese-super-electric-breaker-136 | MACHINE-FAIL | 2026-12-19 | page title does not match: 2024 Pokemon Scarlet and Violet Super Electric Breaker Ultra Rare Pikachu Ex #136
+pikachu-v-japanese-vmax-climax-csr-222 | MACHINE-FAIL | 2026-12-19 | page title does not match: 2021 Pokemon Sword and Shield Vmax Climax Japanese Character Super Rare Pikachu V #222
+pikachu-vmax-japanese-vmax-climax-csr-223 | MACHINE-FAIL | 2026-12-19 | page title does not match: 2021 Pokemon Sword and Shield Vmax Climax Japanese Pikachu Vmax #223
+raging-bolt-ex-temporal-forces-gold-rare-218 | MACHINE-FAIL | 2026-12-19 | page title does not match: 2024 Pokemon Temporal Forces Hyper Rare Raging Bolt Ex #218
+rayquaza-vmax-japanese-vmax-climax-csr-252 | MACHINE-FAIL | 2026-12-19 | no exact match in Alt search; Alt showed: 2021 Pokemon Sword and Shield Vmax Climax Japanese Character Super Rare Rayquaza Vmax #252 (x3)
+rotom-pop-series-9-cracked-ice-reverse-holo-5 | MACHINE-FAIL | 2026-12-19 | page title does not match: 2009 Pokemon Pop Series 9 Cracked Ice Rotom #5
+rotom-v-japanese-lost-abyss-full-art-104 | MACHINE-FAIL | 2026-12-19 | no exact match in Alt search; Alt showed: nothing
+scovillain-ex-fa-japanese-super-electric-breaker-120 | MACHINE-FAIL | 2026-12-19 | no exact match in Alt search; Alt showed: nothing
+serena-fa-japanese-incandescent-arcana-full-art-081 | MACHINE-FAIL | 2026-12-19 | no exact match in Alt search; Alt showed: nothing
+terapagos-ex-ur-gold-japanese-stellar-miracle-133 | MACHINE-FAIL | 2026-12-19 | page title does not match: 2024 Pokemon Scarlet and Violet Stellar Miracle Japanese Ultra Rare Terapagos Ex #133
+tornadus-master-ball-japanese-white-flare-78 | MACHINE-FAIL | 2026-12-19 | no exact match in Alt search; Alt showed: nothing
+turtwig-pop-series-6-holo-17 | MACHINE-FAIL | 2026-12-19 | no exact match in Alt search; Alt showed: 2007 Pokemon Pop Series 6 Pop Series 6 Turtwig #17 (x3)
+zapdos-ex-scarlet-violet-151-special-illustration-rare-202 | MACHINE-FAIL | 2026-12-19 | page title does not match: 2023 Pokemon Mew 151 Special Illustration Rare Zapdos Ex #202
+zekrom-ex-bwr-japanese-black-bolt-174 | MACHINE-FAIL | 2026-12-19 | page title does not match: 2025 Pokemon Scarlet and Violet Black Bolt Japanese Black White Rare Zekrom Ex #174
