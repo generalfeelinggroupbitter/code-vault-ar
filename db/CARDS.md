@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 371013 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 371091 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -66528,10 +66528,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2022-03-02 at $39
 
 ## 2010 Legend Promos Japanese Holo Clash At the Summit - Winner Indigo Plateau #70
-`indigo-plateau-japanese-legend-promo-holo-70` · checked 2026-12-17 · https://alt.xyz/itm/554765b4-ca75-4335-81a4-17fa5d689325/sold
+`indigo-plateau-japanese-legend-promo-holo-70` · checked 2026-12-19 · https://alt.xyz/itm/554765b4-ca75-4335-81a4-17fa5d689325/sold, https://alt.xyz/itm/2859477b-c409-47e4-bdd7-6475543ec9a4/sold
 
-- **PSA 10**: 7 sales, newest 2026-11-26 at $3,161
-- **PSA 9**: 4 sales, newest 2026-09-26 at $1,800
+- **PSA 10**: 16 sales, newest 2026-11-26 at $3,161
+- **PSA 9**: 15 sales, newest 2026-09-26 at $1,950
+- **PSA 8**: 10 sales, newest 2026-08-16 at $691
+- **PSA 7**: 4 sales, newest 2026-06-21 at $468
+- **CGC 9**: 2 sales, newest 2025-12-21 at $300
 
 ## 2010 Naruto CCG Promo #PR061 Naruto Uzumaki Gen Con Indy Exclusive
 `naruto-ccg-promo-pr061-gen-con-indy` · checked 2026-12-07 · eBay, Alt
@@ -71020,12 +71023,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 12 sales, newest 2026-11-15 at $113
 
 ## 2010 Pokémon Hs Unleashed Promos Poliwhirl #37b95
-`poliwhirl-hs-unleashed-promo-37b95` · checked 2026-12-17 · https://alt.xyz/itm/9b150149-3bab-4a76-91db-dcc8964d962b/sold
+`poliwhirl-hs-unleashed-promo-37b95` · checked 2026-12-19 · https://alt.xyz/itm/9b150149-3bab-4a76-91db-dcc8964d962b/sold, https://alt.xyz/itm/79959367-a0b4-41bc-8ba7-58265a16d26c/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-11 at $4,450
-- **PSA 9**: 1 sale, newest 2026-10-10 at $550
-- **PSA 8**: 1 sale, newest 2026-11-12 at $350
-- **CGC 10**: 1 sale, newest 2026-12-06 at $315
+- **PSA 10**: 15 sales, newest 2026-12-11 at $4,450
+- **PSA 9**: 16 sales, newest 2026-10-10 at $550
+- **PSA 8**: 2 sales, newest 2026-11-12 at $350
+- **PSA 6**: 1 sale, newest 2026-03-03 at $110
+- **CGC 10**: 6 sales, newest 2026-12-06 at $315
+- **CGC 9.5**: 3 sales, newest 2026-04-26 at $52
+- **CGC 8**: 1 sale, newest 2026-10-04 at $29
+- **CGC 6**: 1 sale, newest 2025-02-16 at $9
+- **CGC Pristine 10**: 1 sale, newest 2026-01-04 at $218
 
 ## 2010 Pokémon Hs Unleashed Reverse Holo Larvitar #50
 `larvitar-hs-unleashed-reverse-holo-50` · checked 2026-12-18 · https://alt.xyz/itm/19d52b53-e02b-487b-a951-23323cbbd503/sold, https://alt.xyz/itm/8a7bc9c9-ecd6-43b0-9304-7bfaa4fc3d1d/sold

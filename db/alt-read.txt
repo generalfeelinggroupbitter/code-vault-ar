@@ -9883,3 +9883,5 @@ donphan-holo-107 | ONEREAD-DONE | 2026-12-19 | replaced 36 sales (last 12 months
 rapidash-hs-triumphant-holo-8 | ONEREAD-DONE | 2026-12-19 | replaced 19 sales (last 12 months + Alt's span per grade) with 89 from Alt; pop 22 grades
 celebi-triumphant-holo-3 | ONEREAD-DONE | 2026-12-19 | replaced 21 sales (last 12 months + Alt's span per grade) with 114 from Alt; pop 25 grades
 raikou-promo-holo-hgss19 | ONEREAD-DONE | 2026-12-19 | replaced 51 sales (last 12 months + Alt's span per grade) with 167 from Alt; pop 31 grades
+indigo-plateau-japanese-legend-promo-holo-70 | ONEREAD-DONE | 2026-12-19 | replaced 11 sales (last 12 months + Alt's span per grade) with 47 from Alt; pop 15 grades
+poliwhirl-hs-unleashed-promo-37b95 | ONEREAD-DONE | 2026-12-19 | replaced 4 sales (last 12 months + Alt's span per grade) with 46 from Alt; pop 13 grades
