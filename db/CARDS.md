@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 374255 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 374476 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -39395,10 +39395,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7**: 1 sale, newest 2026-08-30 at $49
 
 ## 2005 Pokémon EX Emerald Combusken #25 Reverse Holo
-`combusken-ex-emerald-reverse-holo-25` · checked 2026-12-16 · eBay
+`combusken-ex-emerald-reverse-holo-25` · checked 2026-12-20 · eBay, https://alt.xyz/itm/eb70e8b7-d313-4e63-bbac-a6a1993fbfc4/sold
 
-- **PSA 9**: 3 sales, newest 2026-12-13 at $430
-- **CGC 8.5**: 1 sale, newest 2026-07-12 at $71
+- **PSA 10**: 5 sales, newest 2026-10-04 at $9,300
+- **PSA 9**: 16 sales, newest 2026-12-13 at $430
+- **PSA 8**: 10 sales, newest 2026-11-15 at $143
+- **PSA 7**: 1 sale, newest 2025-07-22 at $30
+- **PSA 5**: 2 sales, newest 2026-08-05 at $65
+- **PSA 2**: 1 sale, newest 2026-10-07 at $50
+- **PSA Authentic**: 3 sales, newest 2025-09-06 at $750
 
 ## 2005 Pokémon EX Emerald Deoxys #2 Holo
 `deoxys-ex-emerald-holo-2` · checked 2026-12-16 · eBay, https://alt.xyz/itm/65c95c6d-0051-423a-bf62-a2be92eb6f5d/sold
@@ -83267,9 +83272,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 3 sales, newest 2026-10-18 at $13
 
 ## Pokémon SV Black Star Promo #175 Espeon ex
-`espeon-ex-sv-black-star-promo-175-holo` · checked 2026-12-07 · -
+`espeon-ex-sv-black-star-promo-175-holo` · checked 2026-12-20 · https://alt.xyz/itm/bcf97c99-7e54-4560-8539-55f8577c873f/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-04 at $75
+- **PSA 10**: 15 sales, newest 2026-12-19 at $73
+- **PSA 9**: 15 sales, newest 2026-12-17 at $34
+- **PSA 8**: 14 sales, newest 2026-12-15 at $28
+- **PSA 7**: 4 sales, newest 2026-11-26 at $17
+- **PSA 6**: 1 sale, newest 2026-05-02 at $29
+- **PSA 5**: 1 sale, newest 2026-06-20 at $24
+- **PSA 4**: 1 sale, newest 2026-02-20 at $17
+- **CGC 10**: 16 sales, newest 2026-12-17 at $34
+- **CGC 9.5**: 15 sales, newest 2026-12-17 at $30
+- **CGC 9**: 16 sales, newest 2026-12-17 at $18
+- **CGC 8.5**: 16 sales, newest 2026-12-14 at $25
+- **CGC 8**: 15 sales, newest 2026-12-06 at $12
+- **CGC 7**: 4 sales, newest 2026-09-02 at $20
+- **BGS 10**: 10 sales, newest 2026-11-21 at $178
+- **BGS 9.5**: 16 sales, newest 2026-12-06 at $28
+- **BGS 9**: 13 sales, newest 2026-11-19 at $25
+- **CGC 6.5**: 3 sales, newest 2026-09-20 at $12
+- **CGC 7.5**: 6 sales, newest 2026-10-21 at $17
+- **CGC Authentic**: 1 sale, newest 2026-11-22 at $14
+- **CGC Pristine 10**: 13 sales, newest 2026-12-17 at $68
 
 ## Pokémon SV Black Star Promo #176 Umbreon ex
 `umbreon-ex-sv-black-star-promo-176-holo` · checked 2026-12-07 · -
