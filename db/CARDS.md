@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 368718 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 368783 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -56223,11 +56223,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 2 sales, newest 2026-03-29 at $12
 
 ## 2008 Pokémon Galactics Conquest Japanese Holo Blaziken #22
-`blaziken-japanese-galactics-conquest-holo-22` · checked 2026-12-16 · -
+`blaziken-japanese-galactics-conquest-holo-22` · checked 2026-12-19 · https://alt.xyz/itm/4d18937c-0876-4ceb-906e-6c45b417dd4c/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-09 at $435
-- **PSA 9**: 1 sale, newest 2026-12-13 at $65
-- **PSA 8**: 1 sale, newest 2026-11-11 at $50
+- **PSA 10**: 16 sales, newest 2026-12-09 at $435
+- **PSA 9**: 10 sales, newest 2026-12-13 at $65
+- **PSA 8**: 3 sales, newest 2026-11-11 at $50
+- **CGC 10**: 2 sales, newest 2024-07-14 at $35
+- **CGC 9**: 4 sales, newest 2026-11-15 at $26
+- **CGC 8**: 1 sale, newest 2025-04-06 at $10
+- **CGC 7**: 1 sale, newest 2026-02-15 at $12
+- **CGC 7.5**: 1 sale, newest 2026-11-15 at $13
+- **CGC Pristine 10**: 1 sale, newest 2026-09-13 at $250
 
 ## 2008 Pokémon Galactics Conquest Japanese Holo Dialga G #65
 `dialga-g-japanese-galactics-conquest-holo-65` · checked 2026-12-16 · https://alt.xyz/itm/538993e8-eaa5-4870-8d38-43385396a91c/sold
@@ -56257,10 +56263,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6**: 1 sale, newest 2026-05-13 at $3
 
 ## 2008 Pokémon Galactics Conquest Japanese Holo Gardevoir #45
-`gardevoir-japanese-galactics-conquest-holo-45` · checked 2026-12-16 · -
+`gardevoir-japanese-galactics-conquest-holo-45` · checked 2026-12-19 · https://alt.xyz/itm/9fc7c6d7-ad59-43a6-bfd3-bd1bd704ad0b/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-09 at $589
-- **PSA 9**: 1 sale, newest 2026-11-05 at $100
+- **PSA 10**: 16 sales, newest 2026-12-09 at $589
+- **PSA 9**: 10 sales, newest 2026-11-05 at $100
+- **PSA 8**: 3 sales, newest 2025-08-28 at $28
+- **PSA 7**: 1 sale, newest 2025-09-11 at $31
+- **PSA 1**: 1 sale, newest 2026-05-13 at $70
+- **CGC 10**: 1 sale, newest 2026-03-20 at $50
+- **CGC 9.5**: 1 sale, newest 2025-05-07 at $16
+- **CGC 8**: 1 sale, newest 2025-09-21 at $17
 
 ## 2008 Pokémon Galactics Conquest Japanese Holo Giratina Lv X #52
 `giratina-lv-x-japanese-galactics-conquest-holo-52` · checked 2026-12-16 · https://alt.xyz/itm/0e2be986-3d9c-4896-85ee-5808bf13539f/sold

@@ -9795,3 +9795,5 @@ vespiquen-4-japanese-gallade-half-deck-1st-edition-3 | ONEREAD-DONE | 2026-12-19
 espeon-4-japanese-gallade-half-deck-6 | ONEREAD-DONE | 2026-12-19 | replaced 2 sales (last 12 months + Alt's span per grade) with 22 from Alt; pop 4 grades
 electabuzz-japanese-galactics-conquest-holo-95 | ONEREAD-DONE | 2026-12-19 | replaced 2 sales (last 12 months + Alt's span per grade) with 24 from Alt; pop 12 grades
 lumineon-stormfront-holo-4 | ONEREAD-DONE | 2026-12-19 | replaced 3 sales (last 12 months + Alt's span per grade) with 56 from Alt; pop 21 grades
+gardevoir-japanese-galactics-conquest-holo-45 | ONEREAD-DONE | 2026-12-19 | replaced 3 sales (last 12 months + Alt's span per grade) with 34 from Alt; pop 18 grades
+blaziken-japanese-galactics-conquest-holo-22 | ONEREAD-DONE | 2026-12-19 | replaced 5 sales (last 12 months + Alt's span per grade) with 39 from Alt; pop 16 grades
