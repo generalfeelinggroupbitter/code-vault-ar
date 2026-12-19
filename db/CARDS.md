@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 370403 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 370501 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -58931,9 +58931,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 1 sale, newest 2026-02-27 at $20
 
 ## 2009 Mewtwo Lv.X Collection Pack Japanese Luxray #004
-`luxray-japanese-mewtwo-lv-collection-pack-4` · checked 2026-12-16 · -
+`luxray-japanese-mewtwo-lv-collection-pack-4` · checked 2026-12-19 · https://alt.xyz/itm/31aac3f8-4395-4353-b52e-4441672c8b29/sold
 
-- **PSA 10**: 2 sales, newest 2026-09-29 at $225
+- **PSA 10**: 14 sales, newest 2026-10-31 at $178
+- **PSA 9**: 16 sales, newest 2026-12-04 at $40
+- **PSA 8**: 4 sales, newest 2025-01-23 at $13
+- **PSA 5**: 1 sale, newest 2024-09-24 at $7
+- **CGC 10**: 7 sales, newest 2026-09-20 at $39
+- **CGC 9.5**: 4 sales, newest 2026-05-14 at $24
+- **CGC 9**: 3 sales, newest 2026-04-29 at $35
+- **CGC 8.5**: 2 sales, newest 2024-10-21 at $12
+- **CGC 8**: 1 sale, newest 2024-11-12 at $10
+- **BGS 10**: 2 sales, newest 2025-07-07 at $89
+- **BGS 9.5**: 1 sale, newest 2026-04-29 at $68
+- **BGS Black Label 10**: 1 sale, newest 2025-05-20 at $400
+- **CGC Pristine 10**: 8 sales, newest 2026-10-29 at $458
 
 ## 2009 Movie Commemoration Random Pack Japanese Buneary M #19
 `buneary-m-japanese-movie-commemoration-random-pack-19` · checked 2026-12-17 · https://alt.xyz/itm/675eb998-5315-4cee-9daf-fd0d4c9173c0/sold
@@ -69689,15 +69701,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-05-01 at $40
 
 ## 2010 Pokémon Heartgold and Soulsilver Undaunted Reverse Holo Espeon #2
-`espeon-undaunted-reverse-holo-2` · checked 2026-12-17 · https://alt.xyz/itm/4b25a393-cea3-4945-b77b-803fb4d7f413/sold
+`espeon-undaunted-reverse-holo-2` · checked 2026-12-19 · https://alt.xyz/itm/4b25a393-cea3-4945-b77b-803fb4d7f413/sold, https://alt.xyz/itm/8ae8aa66-407f-4eee-9537-40892caa138d/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-29 at $50,000
-- **PSA 9**: 1 sale, newest 2026-09-22 at $375
-- **PSA 8**: 1 sale, newest 2026-10-09 at $300
-- **PSA 7**: 3 sales, newest 2026-12-03 at $82
-- **CGC 9**: 1 sale, newest 2026-11-01 at $234
-- **CGC 8.5**: 1 sale, newest 2026-11-12 at $83
+- **PSA 10**: 4 sales, newest 2026-11-29 at $50,000
+- **PSA 9**: 7 sales, newest 2026-09-22 at $375
+- **PSA 8**: 11 sales, newest 2026-10-09 at $300
+- **PSA 7**: 7 sales, newest 2026-12-03 at $82
+- **PSA 6**: 2 sales, newest 2026-05-15 at $40
+- **PSA 1**: 1 sale, newest 2026-07-27 at $135
+- **CGC 10**: 2 sales, newest 2026-04-12 at $780
+- **CGC 9**: 5 sales, newest 2026-11-01 at $234
+- **CGC 8.5**: 3 sales, newest 2026-11-12 at $83
 - **CGC 8**: 1 sale, newest 2026-11-16 at $62
+- **BGS 9**: 1 sale, newest 2025-02-15 at $33
+- **CGC Authentic**: 2 sales, newest 2026-03-01 at $13
 
 ## 2010 Pokémon Heartgold and Soulsilver Undaunted Reverse Holo Hitmonchan #51
 `hitmonchan-undaunted-reverse-holo-51` · checked 2026-12-18 · https://alt.xyz/itm/cf943097-40c2-477c-9fa4-20ef23dc6b45/sold, https://alt.xyz/itm/86fcf234-4af4-4ffe-9208-c355399d3715/sold

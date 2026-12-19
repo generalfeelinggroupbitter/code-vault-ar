@@ -9846,3 +9846,5 @@ zapdos-japanese-advent-of-arceus-1st-edition-holo-33 | ONEREAD-DONE | 2026-12-19
 cyndaquil-m-japanese-movie-commemoration-random-pack-4 | ONEREAD-DONE | 2026-12-19 | replaced 6 sales (last 12 months + Alt's span per grade) with 55 from Alt; pop 21 grades
 chikorita-m-japanese-movie-commemoration-random-pack-1 | ONEREAD-DONE | 2026-12-19 | replaced 2 sales (last 12 months + Alt's span per grade) with 46 from Alt; pop 20 grades
 smoochum-japanese-collection-l1-red-1st-edition-holo-37 | ONEREAD-DONE | 2026-12-19 | replaced 3 sales (last 12 months + Alt's span per grade) with 68 from Alt; pop 22 grades
+luxray-japanese-mewtwo-lv-collection-pack-4 | ONEREAD-DONE | 2026-12-19 | replaced 2 sales (last 12 months + Alt's span per grade) with 64 from Alt; pop 23 grades
+espeon-undaunted-reverse-holo-2 | ONEREAD-DONE | 2026-12-19 | replaced 10 sales (last 12 months + Alt's span per grade) with 46 from Alt; pop 19 grades
