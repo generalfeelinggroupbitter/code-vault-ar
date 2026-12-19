@@ -9801,3 +9801,5 @@ palkia-g-japanese-galactics-conquest-holo-32 | ONEREAD-DONE | 2026-12-19 | repla
 gallade-4-lv-x-japanese-infernape-vs-sp-deck-kit-purple-9 | ONEREAD-DONE | 2026-12-19 | replaced 2 sales (last 12 months + Alt's span per grade) with 6 from Alt; pop 4 grades
 rampardos-gl-japanese-bonds-to-end-of-time-51 | ONEREAD-DONE | 2026-12-19 | replaced 2 sales (last 12 months + Alt's span per grade) with 15 from Alt; pop 14 grades
 rampardos-gl-japanese-bonds-to-end-of-time-1st-edition-holo-51 | ONEREAD-DONE | 2026-12-19 | replaced 5 sales (last 12 months + Alt's span per grade) with 69 from Alt; pop 20 grades
+houndoom-japanese-sp-1st-edition-10 | ONEREAD-DONE | 2026-12-19 | replaced 4 sales (last 12 months + Alt's span per grade) with 55 from Alt; pop 17 grades
+chinchou-legends-awakened-reverse-holo-87 | ONEREAD-DONE | 2026-12-19 | replaced 2 sales (last 12 months + Alt's span per grade) with 17 from Alt; pop 7 grades

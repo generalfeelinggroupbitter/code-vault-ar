@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 368894 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 368960 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -50285,10 +50285,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 7 sales, newest 2026-03-29 at $7
 
 ## 2008 Legends Awakened English Reverse Holo Chinchou #87
-`chinchou-legends-awakened-reverse-holo-87` · checked 2026-12-16 · -
+`chinchou-legends-awakened-reverse-holo-87` · checked 2026-12-19 · https://alt.xyz/itm/b6a561c3-10df-418d-813f-4d0ab2b4acbb/sold
 
-- **CGC 10**: 1 sale, newest 2026-11-26 at $125
-- **CGC 9.5**: 1 sale, newest 2026-12-10 at $65
+- **CGC 10**: 4 sales, newest 2026-11-26 at $125
+- **CGC 9.5**: 5 sales, newest 2026-12-10 at $65
+- **CGC 9**: 1 sale, newest 2024-12-23 at $7
+- **CGC 8.5**: 5 sales, newest 2025-03-07 at $9
+- **CGC 8**: 1 sale, newest 2025-01-16 at $8
+- **CGC 7.5**: 1 sale, newest 2025-01-25 at $4
 
 ## 2008 Pokémon 11th Movie Commemoration Promo Japanese Holo Dialga #8
 `dialga-japanese-11th-movie-commemoration-promo-holo-8` · checked 2026-12-16 · https://alt.xyz/itm/a2e48416-8169-43c0-b1f3-f7e2816b7f49/sold
@@ -58684,10 +58688,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-08-16 at $132
 
 ## 2008 SP Dp Infernape Vs Gallade Competitive Deck Kit Infernape Half Deck 1st Edition Japanese Houndoom #010
-`houndoom-japanese-sp-1st-edition-10` · checked 2026-12-16 · -
+`houndoom-japanese-sp-1st-edition-10` · checked 2026-12-19 · https://alt.xyz/itm/ad0f0b17-b3ab-4440-8879-009e8f56dd19/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-06 at $89
-- **CGC 10**: 2 sales, newest 2026-11-15 at $62
+- **PSA 10**: 16 sales, newest 2026-12-03 at $112
+- **PSA 9**: 13 sales, newest 2026-11-19 at $23
+- **PSA 8**: 4 sales, newest 2026-10-04 at $23
+- **PSA 6**: 2 sales, newest 2025-02-12 at $14
+- **PSA 5**: 3 sales, newest 2026-05-21 at $28
+- **CGC 10**: 4 sales, newest 2026-12-05 at $45
+- **CGC 8.5**: 1 sale, newest 2026-02-26 at $21
+- **CGC 8**: 1 sale, newest 2025-07-27 at $20
+- **BGS 10**: 2 sales, newest 2025-12-21 at $81
+- **BGS 9.5**: 4 sales, newest 2026-05-22 at $104
+- **CGC Pristine 10**: 5 sales, newest 2026-10-14 at $200
 
 ## 2008 SP Pokémon Dp Infernape Vs Gallade Competitive Deck Kit Infernape Half Deck 1st Edition Japanese Infernape #003
 `infernape-japanese-sp-1st-edition-3` · checked 2026-12-17 · https://alt.xyz/itm/f36ee5d7-571c-487f-b875-33c330034242/sold
