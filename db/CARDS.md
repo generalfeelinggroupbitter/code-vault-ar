@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 370804 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 371013 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -68769,21 +68769,33 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2024-08-15 at $5
 
 ## 2010 Pokémon Heartgold and Soulsilver Promo Holo Raikou #HGSS19
-`raikou-promo-holo-hgss19` · checked 2026-12-17 · https://alt.xyz/itm/6fc45a53-eb93-4948-8d1e-5bf2dcd238e4/sold
+`raikou-promo-holo-hgss19` · checked 2026-12-19 · https://alt.xyz/itm/6fc45a53-eb93-4948-8d1e-5bf2dcd238e4/sold, https://alt.xyz/itm/7a388de7-4c00-4db9-b0a3-e70840adae12/sold
 
-- **PSA 9**: 5 sales, newest 2026-11-19 at $2,934
-- **PSA 8**: 9 sales, newest 2026-11-01 at $1,200
-- **PSA 7**: 11 sales, newest 2026-12-07 at $312
-- **PSA 6**: 6 sales, newest 2026-12-02 at $109
-- **PSA 1**: 6 sales, newest 2026-12-04 at $120
-- **CGC 9**: 1 sale, newest 2026-10-02 at $500
-- **CGC 8.5**: 3 sales, newest 2026-11-23 at $250
-- **CGC 8**: 1 sale, newest 2026-09-20 at $96
-- **CGC 7**: 5 sales, newest 2026-12-03 at $103
-- **BGS 8.5**: 1 sale, newest 2026-09-30 at $300
-- **CGC 7.5**: 1 sale, newest 2026-11-18 at $80
+- **PSA 10**: 1 sale, newest 2022-10-16 at $1,860
+- **PSA 9**: 16 sales, newest 2026-11-19 at $2,934
+- **PSA 8**: 14 sales, newest 2026-11-01 at $1,200
+- **PSA 7**: 16 sales, newest 2026-12-07 at $312
+- **PSA 6**: 15 sales, newest 2026-12-02 at $109
+- **PSA 5**: 11 sales, newest 2026-10-01 at $33
+- **PSA 4**: 7 sales, newest 2026-06-21 at $50
+- **PSA 3**: 1 sale, newest 2026-12-15 at $42
+- **PSA 2**: 1 sale, newest 2025-03-21 at $24
+- **PSA 1**: 11 sales, newest 2026-12-04 at $120
+- **CGC 9**: 5 sales, newest 2026-10-02 at $500
+- **CGC 8.5**: 14 sales, newest 2026-11-23 at $250
+- **CGC 8**: 15 sales, newest 2026-09-20 at $96
+- **CGC 7**: 11 sales, newest 2026-12-03 at $103
+- **BGS 9**: 1 sale, newest 2022-07-24 at $76
+- **BGS 8.5**: 2 sales, newest 2026-09-30 at $300
+- **BGS 8**: 1 sale, newest 2026-03-29 at $43
+- **BGS 7.5**: 1 sale, newest 2024-08-04 at $14
+- **CGC 5.5**: 1 sale, newest 2026-12-15 at $35
+- **CGC 6**: 1 sale, newest 2026-06-23 at $29
+- **CGC 6.5**: 1 sale, newest 2026-09-08 at $50
+- **CGC 7.5**: 7 sales, newest 2026-11-18 at $80
+- **CGC Authentic**: 4 sales, newest 2026-10-03 at $170
 - **PSA 4.5**: 1 sale, newest 2026-11-04 at $325
-- **PSA 8.5**: 1 sale, newest 2026-11-17 at $510
+- **PSA 8.5**: 9 sales, newest 2026-11-17 at $510
 
 ## 2010 Pokémon Heartgold and Soulsilver Promo Holo Suicune #HGSS21
 `suicune-promo-holo-hgss21` · checked 2026-12-18 · https://alt.xyz/itm/f27787bb-f734-42d0-8594-9336ee90cbb2/sold, https://alt.xyz/itm/3526d19a-7bc1-43df-b1ac-30c67cd936b7/sold
@@ -69070,15 +69082,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 3 sales, newest 2026-12-06 at $12
 
 ## 2010 Pokémon Heartgold and Soulsilver Triumphant Holo Celebi #3
-`celebi-triumphant-holo-3` · checked 2026-12-17 · https://alt.xyz/itm/27d490ad-15af-43d5-8f83-a5806a840198/sold
+`celebi-triumphant-holo-3` · checked 2026-12-19 · https://alt.xyz/itm/27d490ad-15af-43d5-8f83-a5806a840198/sold, https://alt.xyz/itm/dd2592ec-6173-44e4-8281-b5dfbfbaa6a0/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-29 at $5,734
-- **PSA 9**: 3 sales, newest 2026-11-04 at $700
-- **PSA 8**: 4 sales, newest 2026-10-12 at $250
-- **PSA 7**: 3 sales, newest 2026-11-29 at $86
-- **PSA 6**: 1 sale, newest 2026-12-09 at $100
-- **CGC 9**: 3 sales, newest 2026-11-03 at $100
-- **CGC 8.5**: 3 sales, newest 2026-10-04 at $80
+- **PSA 10**: 16 sales, newest 2026-11-29 at $5,734
+- **PSA 9**: 16 sales, newest 2026-12-18 at $304
+- **PSA 8**: 15 sales, newest 2026-10-12 at $250
+- **PSA 7**: 16 sales, newest 2026-11-29 at $86
+- **PSA 6**: 4 sales, newest 2026-12-09 at $100
+- **PSA 4**: 1 sale, newest 2026-07-07 at $16
+- **PSA 2**: 1 sale, newest 2025-02-16 at $7
+- **PSA 1**: 1 sale, newest 2026-07-24 at $90
+- **CGC 10**: 12 sales, newest 2026-09-17 at $199
+- **CGC 9.5**: 2 sales, newest 2026-02-15 at $35
+- **CGC 9**: 16 sales, newest 2026-11-03 at $100
+- **CGC 8.5**: 9 sales, newest 2026-10-04 at $80
+- **CGC 8**: 1 sale, newest 2025-01-15 at $24
+- **CGC 7**: 1 sale, newest 2026-11-10 at $25
+- **CGC 6.5**: 1 sale, newest 2026-11-27 at $20
+- **CGC Pristine 10**: 2 sales, newest 2026-09-13 at $2,010
 
 ## 2010 Pokémon Heartgold and Soulsilver Triumphant Holo Cresselia/Darkrai Legend #100
 `cresselia-darkrai-legend-triumphant-holo-100` · checked 2026-12-18 · https://alt.xyz/itm/a2c434ff-9d7b-499c-ba90-051fd45da2e5/sold, https://alt.xyz/itm/f06dc79f-a271-41f0-ae1a-cce3d6617776/sold

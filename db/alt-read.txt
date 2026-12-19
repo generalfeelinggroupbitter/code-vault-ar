@@ -9881,3 +9881,5 @@ blastoise-hs-unleashed-promo-13b95 | ONEREAD-DONE | 2026-12-19 | replaced 8 sale
 dialga-palkia-legend-triumphant-holo-102 | ONEREAD-DONE | 2026-12-19 | replaced 35 sales (last 12 months + Alt's span per grade) with 132 from Alt; pop 34 grades
 donphan-holo-107 | ONEREAD-DONE | 2026-12-19 | replaced 36 sales (last 12 months + Alt's span per grade) with 131 from Alt; pop 30 grades
 rapidash-hs-triumphant-holo-8 | ONEREAD-DONE | 2026-12-19 | replaced 19 sales (last 12 months + Alt's span per grade) with 89 from Alt; pop 22 grades
+celebi-triumphant-holo-3 | ONEREAD-DONE | 2026-12-19 | replaced 21 sales (last 12 months + Alt's span per grade) with 114 from Alt; pop 25 grades
+raikou-promo-holo-hgss19 | ONEREAD-DONE | 2026-12-19 | replaced 51 sales (last 12 months + Alt's span per grade) with 167 from Alt; pop 31 grades
