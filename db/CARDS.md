@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 372011 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 372180 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -34665,9 +34665,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1.5**: 2 sales, newest 2026-11-01 at $250
 
 ## 2004 Pokémon EX FireRed & LeafGreen Wartortle #50 Reverse Holo
-`wartortle-ex-firered-leafgreen-reverse-holo-50` · checked 2026-12-08 · eBay, Alt, Goldin, Heritage, Fanatics
+`wartortle-ex-firered-leafgreen-reverse-holo-50` · checked 2026-12-19 · eBay, Alt, Goldin, Heritage, Fanatics, https://alt.xyz/itm/e83dcc60-f5e4-4724-a413-c9950ed227df/sold
 
-- **PSA 10**: 1 sale, newest 2026-05-15 at $1,000
+- **PSA 10**: 15 sales, newest 2026-11-15 at $2,550
+- **PSA 9**: 16 sales, newest 2026-11-22 at $432
+- **PSA 8**: 16 sales, newest 2026-11-22 at $181
+- **PSA 7**: 12 sales, newest 2026-11-22 at $78
+- **PSA 6**: 2 sales, newest 2026-11-15 at $79
+- **PSA 5**: 3 sales, newest 2026-06-09 at $35
+- **PSA 4**: 2 sales, newest 2023-06-13 at $4
+- **CGC 10**: 7 sales, newest 2026-10-01 at $499
+- **CGC 9.5**: 1 sale, newest 2026-02-22 at $80
+- **CGC 9**: 9 sales, newest 2026-11-29 at $155
+- **CGC 8.5**: 2 sales, newest 2026-06-20 at $45
+- **CGC 8**: 2 sales, newest 2026-08-12 at $37
+- **CGC 7**: 1 sale, newest 2025-05-25 at $22
+- **BGS 8**: 1 sale, newest 2022-11-16 at $17
+- **CGC 6**: 1 sale, newest 2026-07-12 at $37
+- **CGC Authentic**: 2 sales, newest 2025-05-22 at $10
+- **CGC Pristine 10**: 3 sales, newest 2025-07-13 at $396
+- **PSA 8.5**: 1 sale, newest 2026-10-02 at $330
+- **PSA Authentic**: 1 sale, newest 2026-10-26 at $530
 
 ## 2004 Pokémon EX FireRed & LeafGreen Weepinbell #51 Reverse Holo
 `weepinbell-ex-firered-leafgreen-reverse-holo-51` · checked 2026-12-16 · eBay, Alt, Goldin, Heritage, Fanatics, https://alt.xyz/itm/d394873e-c3db-4491-94d9-24d43db7315c/sold
@@ -39144,10 +39162,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6**: 1 sale, newest 2026-09-13 at $13
 
 ## 2005 Pokémon EX Delta Species Weezing #33 Reverse Holo
-`weezing-ex-delta-species-reverse-holo-33` · checked 2026-12-06 · Fanatics
+`weezing-ex-delta-species-reverse-holo-33` · checked 2026-12-19 · Fanatics, https://alt.xyz/itm/75347de7-7539-4dc6-88b4-8a4fd5ad4e57/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-23 at $2,520
-- **CGC 9**: 1 sale, newest 2026-11-09 at $150
+- **PSA 10**: 16 sales, newest 2026-11-27 at $5,000
+- **PSA 9**: 16 sales, newest 2026-11-18 at $400
+- **PSA 8**: 16 sales, newest 2026-10-20 at $102
+- **PSA 7**: 12 sales, newest 2026-12-16 at $59
+- **PSA 5**: 1 sale, newest 2026-01-29 at $16
+- **CGC 10**: 4 sales, newest 2026-12-06 at $425
+- **CGC 9**: 8 sales, newest 2026-11-25 at $98
+- **CGC 8.5**: 1 sale, newest 2026-10-14 at $99
+- **CGC Authentic**: 1 sale, newest 2026-11-01 at $25
 
 ## 2005 Pokémon EX Deoxys Rayquaza Gold Star #107/107
 `rayquaza-ex-deoxys-gold-star-107` · checked 2026-12-16 · Alt, Fanatics Collect, Goldin, Heritage, eBay (3-year), https://alt.xyz/itm/215ff076-e2bb-43be-b5de-305af16b8d60/sold
