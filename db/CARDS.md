@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 368577 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 368617 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -50163,11 +50163,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-10-06 at $19
 
 ## 2008 Great Encounters English Reverse Holo Wigglytuff #32
-`wigglytuff-great-encounters-reverse-holo-32` · checked 2026-12-16 · -
+`wigglytuff-great-encounters-reverse-holo-32` · checked 2026-12-19 · https://alt.xyz/itm/18fdf254-2f73-4b5b-9a9b-82b1791fae01/sold
 
+- **PSA 10**: 8 sales, newest 2026-08-09 at $646
 - **PSA 8**: 1 sale, newest 2026-11-29 at $72
-- **CGC 10**: 1 sale, newest 2026-10-12 at $270
-- **CGC 9.5**: 1 sale, newest 2026-10-07 at $63
+- **PSA 7**: 1 sale, newest 2026-11-10 at $31
+- **CGC 10**: 16 sales, newest 2026-12-16 at $275
+- **CGC 9.5**: 5 sales, newest 2026-10-07 at $63
+- **CGC 9**: 9 sales, newest 2026-07-03 at $45
+- **CGC 8**: 1 sale, newest 2025-03-05 at $9
+- **CGC 7**: 1 sale, newest 2026-12-06 at $18
+- **CGC Pristine 10**: 1 sale, newest 2024-12-22 at $53
 
 ## 2008 Heatran Vs Regigigas Deck Kit - Dp5 - Japanese 1st Edition Regigigas Half Deck Mewtwo
 `mewtwo-japanese-heatran-vs-regigigas-deck-kit-1st-edition` · checked 2026-12-17 · https://alt.xyz/itm/bbd94f94-132a-49a5-89fa-5caa15632fe5/sold
