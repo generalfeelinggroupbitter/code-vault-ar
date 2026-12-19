@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 369489 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 369651 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -59925,13 +59925,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 1 sale, newest 2023-12-27 at $17
 
 ## 2009 Pokémon Card Game Dpt Arceus Lv.X Deck: Grass & Fire Japanese Arceus Lv X #011
-`arceus-lv-x-japanese-card-game-dpt-deck-grass-fire-11` · checked 2026-12-16 · -
+`arceus-lv-x-japanese-card-game-dpt-deck-grass-fire-11` · checked 2026-12-19 · https://alt.xyz/itm/1c9fdca9-df63-4424-b311-b61f9035e90b/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-15 at $1,213
-- **PSA 9**: 13 sales, newest 2026-12-11 at $255
-- **PSA 8**: 1 sale, newest 2026-10-13 at $203
-- **PSA 6**: 1 sale, newest 2026-10-04 at $225
+- **PSA 10**: 14 sales, newest 2026-12-16 at $1,036
+- **PSA 9**: 16 sales, newest 2026-12-15 at $285
+- **PSA 8**: 11 sales, newest 2026-10-13 at $203
+- **PSA 7**: 3 sales, newest 2026-01-17 at $54
+- **PSA 6**: 7 sales, newest 2026-11-25 at $53
+- **PSA 5**: 1 sale, newest 2024-05-12 at $11
+- **PSA 4**: 2 sales, newest 2024-05-17 at $15
+- **PSA 3**: 1 sale, newest 2023-11-20 at $7
 - **CGC 10**: 1 sale, newest 2026-10-04 at $1,575
+- **CGC 8.5**: 1 sale, newest 2026-09-14 at $125
+- **CGC 8**: 1 sale, newest 2025-07-06 at $17
+- **CGC 5.5**: 1 sale, newest 2026-01-11 at $12
+- **CGC 6.5**: 1 sale, newest 2026-03-18 at $20
+- **CGC Pristine 10**: 1 sale, newest 2025-07-29 at $385
 
 ## 2009 Pokémon Card Game Dpt Arceus Lv.X Deck: Grass & Fire Japanese Treecko #002
 `treecko-japanese-card-game-dpt-arceus-lv-deck-grass-fire-2` · checked 2026-12-16 · -
@@ -62445,13 +62454,31 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 2 sales, newest 2026-10-05 at $525
 
 ## 2009 Pokémon Platinum Arceus Holo Arceus #AR6
-`arceus-platinum-holo-ar6` · checked 2026-12-16 · -
+`arceus-platinum-holo-ar6` · checked 2026-12-19 · https://alt.xyz/itm/bd310532-af8e-49b4-bbb1-d69e651003b1/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-19 at $8,400
-- **PSA 9**: 12 sales, newest 2026-11-27 at $1,350
-- **PSA 8**: 7 sales, newest 2026-11-08 at $218
-- **CGC 10**: 2 sales, newest 2026-12-02 at $1,225
-- **CGC 9**: 1 sale, newest 2026-11-01 at $234
+- **PSA 10**: 16 sales, newest 2026-11-19 at $8,400
+- **PSA 9**: 16 sales, newest 2026-11-27 at $1,350
+- **PSA 8**: 16 sales, newest 2026-12-17 at $550
+- **PSA 7**: 16 sales, newest 2026-10-07 at $155
+- **PSA 6**: 16 sales, newest 2026-11-13 at $115
+- **PSA 5**: 12 sales, newest 2026-11-13 at $64
+- **PSA 4**: 1 sale, newest 2025-05-01 at $20
+- **PSA 1**: 3 sales, newest 2026-11-28 at $170
+- **CGC 10**: 5 sales, newest 2026-12-02 at $1,225
+- **CGC 9.5**: 3 sales, newest 2026-03-20 at $73
+- **CGC 9**: 14 sales, newest 2026-11-01 at $234
+- **CGC 8.5**: 15 sales, newest 2026-12-13 at $55
+- **CGC 8**: 7 sales, newest 2026-10-12 at $125
+- **BGS 9**: 3 sales, newest 2025-08-24 at $41
+- **BGS 8.5**: 1 sale, newest 2026-11-25 at $150
+- **BGS 4.5**: 1 sale, newest 2026-09-25 at $25
+- **CGC 1**: 1 sale, newest 2026-08-02 at $20
+- **CGC 6**: 2 sales, newest 2025-09-29 at $8
+- **CGC 6.5**: 3 sales, newest 2026-11-03 at $49
+- **CGC 7.5**: 2 sales, newest 2026-01-08 at $27
+- **CGC Authentic**: 1 sale, newest 2026-05-17 at $26
+- **PSA 8.5**: 3 sales, newest 2025-11-06 at $30
+- **SGC 7**: 1 sale, newest 2026-09-28 at $45
 
 ## 2009 Pokémon Platinum Arceus Holo Arceus #AR7
 `arceus-platinum-holo-ar7` · checked 2026-12-19 · https://alt.xyz/itm/3f9d7bf1-6e2d-46b8-afec-4a1e68104a41/sold

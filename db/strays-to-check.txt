@@ -1483,3 +1483,9 @@ darkrai-star-promo-holo-dp52 | PSA 10 | $174 | 2024-09-01 | Alt-reported PWCC/Fa
 darkrai-star-promo-holo-dp52 | PSA 10 | $118 | 2024-05-05 | Alt-reported eBay (auction) | grade median $5,520 | OPEN
 darkrai-star-promo-holo-dp52 | PSA 10 | $143 | 2024-04-28 | Alt-reported eBay (auction) | grade median $5,520 | OPEN
 arceus-platinum-holo-ar7 | PSA 7 | $7 | 2025-11-23 | Alt-reported eBay (auction) | grade median $43 | OPEN
+arceus-platinum-holo-ar6 | CGC 6.5 | $7 | 2026-02-02 | Alt-reported eBay (auction) | grade median $35 | OPEN
+arceus-platinum-holo-ar6 | CGC 8.5 | $7 | 2025-03-15 | Alt-reported eBay (auction) | grade median $36 | OPEN
+arceus-platinum-holo-ar6 | PSA 10 | $190 | 2024-01-22 | Alt-reported eBay (best offer) | grade median $2,680 | OPEN
+arceus-platinum-holo-ar6 | PSA 10 | $150 | 2023-10-31 | Alt-reported eBay (auction) | grade median $2,680 | OPEN
+arceus-platinum-holo-ar6 | PSA 10 | $155 | 2023-09-17 | Alt-reported eBay (auction) | grade median $2,680 | OPEN
+arceus-platinum-holo-ar6 | PSA 5 | $1 | 2022-09-26 | Alt-reported eBay (auction) | grade median $15 | OPEN
