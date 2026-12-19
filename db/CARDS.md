@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 373727 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 373796 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -67273,10 +67273,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-03-01 at $44
 
 ## 2010 Pokémon Card Game Legend Reviving Legends Reverse Foil 1st Edition Japanese Eevee #058
-`eevee-japanese-card-game-legend-reviving-legends-1st-edition-reverse-holo-58` · checked 2026-12-17 · https://alt.xyz/itm/12c9e514-f019-4bc0-92ff-16ec5a3d7a2b/sold
+`eevee-japanese-card-game-legend-reviving-legends-1st-edition-reverse-holo-58` · checked 2026-12-20 · https://alt.xyz/itm/12c9e514-f019-4bc0-92ff-16ec5a3d7a2b/sold, https://alt.xyz/itm/81835737-e624-4054-a60f-4b3d3ed75d26/sold
 
-- **PSA 10**: 1 sale, newest 2026-09-27 at $630
-- **PSA 9**: 1 sale, newest 2026-12-08 at $89
+- **PSA 10**: 12 sales, newest 2026-09-27 at $630
+- **PSA 9**: 13 sales, newest 2026-12-08 at $89
+- **PSA 8**: 5 sales, newest 2026-12-08 at $46
+- **PSA 7**: 1 sale, newest 2026-11-24 at $35
+- **CGC 10**: 1 sale, newest 2025-12-15 at $60
+- **CGC 9.5**: 1 sale, newest 2026-12-17 at $34
+- **CGC 9**: 1 sale, newest 2025-08-17 at $41
 
 ## 2010 Pokémon Card Game Legend Reviving Legends Reverse Foil 1st Edition Japanese Flareon #009
 `flareon-japanese-card-game-legend-reviving-legends-1st-edition-reverse-holo-9` · checked 2026-12-18 · https://alt.xyz/itm/d7d5bb19-a606-4de2-a25d-a83cd2f07ab7/sold, https://alt.xyz/itm/db65d672-ab48-4fa7-8012-56111b7f4455/sold
@@ -71741,10 +71746,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 1 sale, newest 2024-04-21 at $9
 
 ## 2010 Pokémon Japanese Promo Clash At the Summit-Jumbo Celebi/Zorua
-`celebi-zorua-japanese-promo` · checked 2026-12-17 · https://alt.xyz/itm/6dd1c7fe-3cad-42e3-a0a1-6f04e609c6ac/sold
+`celebi-zorua-japanese-promo` · checked 2026-12-20 · https://alt.xyz/itm/6dd1c7fe-3cad-42e3-a0a1-6f04e609c6ac/sold, https://alt.xyz/itm/be724703-976a-4c49-af0b-26eee01cd1d8/sold
 
-- **PSA 9**: 2 sales, newest 2026-11-28 at $599
-- **PSA 8**: 1 sale, newest 2026-11-28 at $180
+- **PSA 10**: 16 sales, newest 2026-12-17 at $1,100
+- **PSA 9**: 15 sales, newest 2026-11-28 at $599
+- **PSA 8**: 8 sales, newest 2026-11-28 at $180
+- **PSA 6**: 1 sale, newest 2023-06-04 at $75
 
 ## 2010 Pokémon Japanese Promo Holo Reviving Legends Prize Scyther #49
 `scyther-japanese-promo-holo-49` · checked 2026-12-18 · https://alt.xyz/itm/25c18350-c9bb-418c-a883-688e2c61ea4c/sold, https://alt.xyz/itm/5f7a5163-8ed5-4a0e-8238-b9befd47818c/sold
