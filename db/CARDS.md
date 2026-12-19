@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 371091 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 371185 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -70054,19 +70054,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 7**: 1 sale, newest 2026-09-04 at $61
 
 ## 2010 Pokémon Heartgold and Soulsilver Unleashed Holo Entei/Raikou Legend #90
-`entei-raikou-legend-unleashed-holo-90` · checked 2026-12-17 · https://alt.xyz/itm/6d77346e-391a-45cf-9a95-2ad62a0505fc/sold
+`entei-raikou-legend-unleashed-holo-90` · checked 2026-12-19 · https://alt.xyz/itm/6d77346e-391a-45cf-9a95-2ad62a0505fc/sold, https://alt.xyz/itm/f1844e96-7ec9-4834-83c3-ad58ba0f592c/sold
 
-- **PSA 9**: 4 sales, newest 2026-12-03 at $720
-- **PSA 8**: 3 sales, newest 2026-11-18 at $280
-- **PSA 7**: 2 sales, newest 2026-11-18 at $137
-- **PSA 6**: 3 sales, newest 2026-11-20 at $225
-- **PSA 5**: 1 sale, newest 2026-12-09 at $100
-- **PSA 4**: 1 sale, newest 2026-10-07 at $110
-- **CGC 10**: 1 sale, newest 2026-10-25 at $1,230
+- **PSA 10**: 8 sales, newest 2026-08-04 at $5,000
+- **PSA 9**: 15 sales, newest 2026-12-03 at $720
+- **PSA 8**: 16 sales, newest 2026-11-18 at $280
+- **PSA 7**: 15 sales, newest 2026-11-18 at $137
+- **PSA 6**: 13 sales, newest 2026-11-20 at $225
+- **PSA 5**: 7 sales, newest 2026-12-09 at $100
+- **PSA 4**: 5 sales, newest 2026-12-02 at $36
+- **PSA 3**: 1 sale, newest 2022-09-25 at $46
+- **PSA 1**: 3 sales, newest 2026-07-18 at $123
+- **CGC 10**: 2 sales, newest 2026-10-25 at $1,230
+- **CGC 9.5**: 1 sale, newest 2024-07-15 at $100
+- **CGC 9**: 3 sales, newest 2026-06-21 at $204
+- **CGC 8.5**: 6 sales, newest 2026-05-29 at $179
+- **CGC 8**: 3 sales, newest 2026-04-10 at $157
+- **CGC 7**: 1 sale, newest 2024-07-06 at $48
+- **BGS 9.5**: 1 sale, newest 2026-04-08 at $800
+- **BGS 9**: 1 sale, newest 2026-01-21 at $203
+- **BGS 8.5**: 1 sale, newest 2024-05-02 at $55
 - **CGC 4.5**: 1 sale, newest 2026-11-19 at $75
 - **CGC 5**: 1 sale, newest 2026-10-13 at $140
 - **CGC 5.5**: 2 sales, newest 2026-11-29 at $65
-- **CGC 7.5**: 1 sale, newest 2026-11-08 at $140
+- **CGC 7.5**: 3 sales, newest 2026-11-08 at $140
+- **PSA 8.5**: 1 sale, newest 2025-07-05 at $96
+- **SGC 8**: 1 sale, newest 2024-07-25 at $80
 
 ## 2010 Pokémon Heartgold and Soulsilver Unleashed Holo Jirachi #1
 `jirachi-unleashed-holo-1` · checked 2026-12-18 · https://alt.xyz/itm/87ee92b5-b837-4990-8be3-a60cc6af810c/sold, https://alt.xyz/itm/e4dddf49-d1a6-4033-a68f-6bff5d483002/sold
@@ -73160,11 +73173,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 3 sales, newest 2026-08-09 at $53
 
 ## 2010 Undaunted English Undaunted Prerelease Promo Staff Leafeon #17
-`leafeon-undaunted-promo-staff-prerelease-17` · checked 2026-12-17 · https://alt.xyz/itm/5d8fd68c-3f20-4b0e-898a-e1e310db0890/sold
+`leafeon-undaunted-promo-staff-prerelease-17` · checked 2026-12-19 · https://alt.xyz/itm/5d8fd68c-3f20-4b0e-898a-e1e310db0890/sold, https://alt.xyz/itm/090ae007-1783-49d0-9b6f-be8df1ed7805/sold
 
 - **CGC 10**: 1 sale, newest 2026-10-28 at $3,800
 - **CGC 9**: 1 sale, newest 2026-10-14 at $695
 - **CGC 8.5**: 1 sale, newest 2026-10-04 at $456
+- **CGC 8**: 3 sales, newest 2026-07-12 at $240
 
 ## 2010 Unleashed English Bottom Half Entei/Raikou Legend #91
 `entei-raikou-legend-unleashed-91` · checked 2026-12-18 · https://alt.xyz/itm/1fb3937c-373c-4d7d-a38d-c5419b6b4dd9/sold, https://alt.xyz/itm/cf3983d6-c390-4a89-9983-0b48f9578ea1/sold
