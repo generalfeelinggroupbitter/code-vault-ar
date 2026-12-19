@@ -10216,3 +10216,5 @@ rayquaza-deoxys-legend-japanese-clash-at-summit-l3-1st-edition-75 | MACHINE-FAIL
 houndoom-japanese-legend-tyranitar-constructed-standard-deck-1st-edition-8 | MACHINE-FAIL | 2026-12-20 | no exact match in Alt search; Alt showed: nothing
 tyranitar-japanese-reviving-legends-1st-edition-reverse-holo-44 | MACHINE-FAIL | 2026-12-20 | no exact match in Alt search; Alt showed: 2010 Pokemon Heartgold and Soulsilver Reviving Legends Japanese 1st Edition Holo Tyranitar #44 (x3; Holo, not Reverse Holo)
 pikachu-world-collection-holo | MACHINE-FAIL | 2026-12-20 | no exact match in Alt search; Alt showed: 2000 Pokemon Pikachu World Collection Dutch Pikachu #4 / 2000 Pokemon Pikachu World Collection Birthday Pikachu #24 / 2010 Pikachu World Collection - Spanish Holo (Non Jp Back) Pikachu
+zekrom-japanese-55 | ONEREAD-DONE | 2026-12-20 | replaced 10 sales (last 12 months + Alt's span per grade) with 63 from Alt; pop 17 grades
+reshiram-japanese-collection-bw1-1st-edition-55 | ONEREAD-DONE | 2026-12-20 | replaced 3 sales (last 12 months + Alt's span per grade) with 68 from Alt; pop 28 grades

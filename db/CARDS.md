@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 373292 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 373410 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -66580,11 +66580,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2025-06-02 at $41
 
 ## 2010 Black Collection - Bw1 (Black) Japanese 1st Edition Reshiram #55
-`reshiram-japanese-collection-bw1-1st-edition-55` · checked 2026-12-17 · https://alt.xyz/itm/a979d17a-f173-4f2f-9707-73f1b55c0067/sold
+`reshiram-japanese-collection-bw1-1st-edition-55` · checked 2026-12-20 · https://alt.xyz/itm/a979d17a-f173-4f2f-9707-73f1b55c0067/sold, https://alt.xyz/itm/2b866eb9-6cef-42fe-9ad7-66d4a1ce6385/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-21 at $2,155
-- **PSA 9**: 1 sale, newest 2026-11-03 at $399
+- **PSA 10**: 14 sales, newest 2026-10-21 at $2,155
+- **PSA 9**: 16 sales, newest 2026-12-17 at $305
+- **PSA 8**: 16 sales, newest 2026-08-29 at $143
+- **PSA 7**: 7 sales, newest 2026-05-03 at $56
+- **PSA 6**: 1 sale, newest 2024-03-03 at $25
+- **PSA 5**: 1 sale, newest 2025-12-02 at $50
+- **PSA 3**: 1 sale, newest 2022-03-31 at $21
+- **PSA 1**: 1 sale, newest 2024-12-12 at $31
+- **CGC 10**: 1 sale, newest 2024-06-24 at $207
 - **CGC 9.5**: 1 sale, newest 2026-11-23 at $184
+- **CGC 7**: 1 sale, newest 2024-07-21 at $19
+- **BGS 9.5**: 3 sales, newest 2025-05-04 at $400
+- **CGC 4**: 1 sale, newest 2026-05-18 at $51
+- **CGC 7.5**: 2 sales, newest 2025-04-08 at $52
+- **CGC Authentic**: 1 sale, newest 2025-06-22 at $56
+- **CGC Pristine 10**: 1 sale, newest 2026-12-10 at $1,500
 
 ## 2010 Black Star Promos - Heartgold & Soulsilver English Cr. Ice Holo Call of Legends 3-Pack Blister Hitmonchan #HGSS24
 `hitmonchan-star-promo-holo-hgss24` · checked 2026-12-17 · https://alt.xyz/itm/57ee218d-7042-4caa-addf-f3c0f8c22330/sold
@@ -66956,13 +66969,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 5 sales, newest 2026-11-22 at $33
 
 ## 2010 Pokémon Black and White Japanese White Collection Zekrom #55
-`zekrom-japanese-55` · checked 2026-12-17 · https://alt.xyz/itm/31a7a2a1-c69a-4786-beab-d57092da4a01/sold
+`zekrom-japanese-55` · checked 2026-12-20 · https://alt.xyz/itm/31a7a2a1-c69a-4786-beab-d57092da4a01/sold, https://alt.xyz/itm/79d75c35-3246-4e22-aab1-4cf82fb45933/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-20 at $1,600
-- **PSA 9**: 2 sales, newest 2026-11-10 at $209
-- **PSA 8**: 2 sales, newest 2026-11-15 at $188
-- **PSA 7**: 1 sale, newest 2026-11-01 at $150
-- **PSA 6**: 1 sale, newest 2026-10-19 at $199
+- **PSA 10**: 15 sales, newest 2026-11-20 at $1,600
+- **PSA 9**: 16 sales, newest 2026-11-10 at $209
+- **PSA 8**: 13 sales, newest 2026-11-15 at $188
+- **PSA 7**: 3 sales, newest 2026-11-01 at $150
+- **PSA 6**: 2 sales, newest 2026-10-19 at $199
+- **PSA 5**: 1 sale, newest 2025-12-04 at $30
+- **PSA 3**: 1 sale, newest 2026-01-08 at $55
+- **PSA 2**: 2 sales, newest 2025-10-30 at $60
+- **PSA 1**: 2 sales, newest 2026-04-11 at $150
+- **BGS 9.5**: 1 sale, newest 2024-03-31 at $180
+- **BGS 9**: 5 sales, newest 2026-04-30 at $251
+- **CGC Pristine 10**: 1 sale, newest 2024-10-27 at $2,854
+- **PSA 1.5**: 1 sale, newest 2025-10-16 at $240
 
 ## 2010 Pokémon Black and White Promo Japanese Flareon #183BWP
 `flareon-japanese-promo-183` · checked 2026-12-18 · https://alt.xyz/itm/9728358b-e290-4767-bb16-1e4d01541520/sold, https://alt.xyz/itm/c6db460c-a53f-4df8-826c-b3460e88e279/sold
