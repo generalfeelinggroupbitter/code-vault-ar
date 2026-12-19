@@ -9932,3 +9932,5 @@ haunter-japanese-card-game-legend-lost-link-enhanced-expansion-pack-14 | MACHINE
 zoroark-gx-japanese-collection-bw1-1st-edition-holo-37 | MACHINE-FAIL | 2026-12-19 | no exact match in Alt search; Alt showed: unrelated sports cards
 grimer-japanese-card-game-legend-reviving-legends-1st-edition-reverse-holo-22 | MACHINE-FAIL | 2026-12-19 | no exact match in Alt search; Alt showed: nothing
 electabuzz-japanese-legend-clash-at-summit-1st-edition-29 | MACHINE-FAIL | 2026-12-19 | no exact match in Alt search; Alt showed: nothing
+charizard-japanese-attack-kids-6-2010-2 | ONEREAD-DONE | 2026-12-19 | replaced 2 sales (last 12 months + Alt's span per grade) with 9 from Alt; pop 6 grades
+lapras-star-promo-holo-hgss14 | ONEREAD-DONE | 2026-12-19 | replaced 2 sales (last 12 months + Alt's span per grade) with 52 from Alt; pop 20 grades

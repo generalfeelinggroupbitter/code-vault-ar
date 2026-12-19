@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 371458 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 371515 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -66314,10 +66314,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 7 sales, newest 2026-11-08 at $250
 
 ## 2010 Attack Pokémon Kids Dp 6 (2010) - Japanese Charizard #002
-`charizard-japanese-attack-kids-6-2010-2` · checked 2026-12-17 · https://alt.xyz/itm/9b510d7a-724f-49c3-a07b-f304031f87c9/sold
+`charizard-japanese-attack-kids-6-2010-2` · checked 2026-12-19 · https://alt.xyz/itm/9b510d7a-724f-49c3-a07b-f304031f87c9/sold, https://alt.xyz/itm/43ef6c28-1d4d-4cba-99b0-fcf4226e7d11/sold
 
 - **CGC 9.5**: 1 sale, newest 2026-11-08 at $103
-- **CGC 9**: 1 sale, newest 2026-09-27 at $156
+- **CGC 9**: 4 sales, newest 2026-09-27 at $156
+- **CGC 8.5**: 2 sales, newest 2026-08-02 at $86
+- **CGC 5**: 2 sales, newest 2026-08-02 at $28
 
 ## 2010 Black & White Promos - Japanese Pizza-La Pokémon Campaign Scraggy #049
 `scraggy-japanese-promo-49` · checked 2026-12-18 · https://alt.xyz/itm/a4de4216-437f-4bb4-8b02-2e0693257c44/sold, https://alt.xyz/itm/cc75ec65-b83e-4f4b-a90d-bd8baa55e756/sold
@@ -66348,10 +66350,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 2 sales, newest 2026-10-27 at $250
 
 ## 2010 Black Star Promos - Heartgold & Soulsilver English Holo Undaunted Blisters Lapras #HGSS14
-`lapras-star-promo-holo-hgss14` · checked 2026-12-17 · https://alt.xyz/itm/43fd30fe-0902-46e8-9ee3-ac66526c18c9/sold
+`lapras-star-promo-holo-hgss14` · checked 2026-12-19 · https://alt.xyz/itm/43fd30fe-0902-46e8-9ee3-ac66526c18c9/sold, https://alt.xyz/itm/c9a936f6-2b53-4cd8-b792-7efce2610a8f/sold
 
+- **PSA 10**: 1 sale, newest 2022-06-13 at $423
+- **PSA 9**: 9 sales, newest 2026-04-13 at $130
+- **PSA 8**: 11 sales, newest 2026-09-18 at $125
+- **PSA 7**: 4 sales, newest 2026-02-20 at $28
+- **PSA 6**: 2 sales, newest 2026-11-22 at $78
 - **CGC 9**: 1 sale, newest 2026-11-23 at $153
-- **CGC 8.5**: 1 sale, newest 2026-12-05 at $50
+- **CGC 8.5**: 14 sales, newest 2026-12-05 at $50
+- **CGC 8**: 4 sales, newest 2026-01-04 at $55
+- **CGC 7**: 1 sale, newest 2026-08-30 at $18
+- **CGC 6**: 1 sale, newest 2026-06-19 at $20
+- **CGC 6.5**: 2 sales, newest 2025-10-20 at $15
+- **CGC 7.5**: 1 sale, newest 2026-12-13 at $38
+- **PSA 8.5**: 1 sale, newest 2026-06-22 at $149
 
 ## 2010 Card Game Legend Lost Link Enhanced Expansion Pack Japanese Dratini #029
 `dratini-japanese-card-game-legend-lost-link-enhanced-expansion-pack-29` · checked 2026-12-19 · https://alt.xyz/itm/e88293cd-2a5a-4721-936d-43861badb574/sold, https://alt.xyz/itm/3b1f0057-91d0-4bb3-91be-9f9b4c6a78dd/sold
