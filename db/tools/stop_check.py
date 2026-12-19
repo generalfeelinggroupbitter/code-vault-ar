@@ -3,7 +3,7 @@
    The switch is the file db/STOP on GitHub main: its first line is a Unix time. A shift whose /tmp/shift_start is at or before that
    time must stop now: cvMachine.stop(), save what is left, write the shift log with STOPPED BECAUSE: owner stop, release the lock, end.
    Shifts that start later are not affected. Exit code 3 = stop, 0 = carry on."""
-import os, subprocess, sys
+import os, subprocess, sys, time
 subprocess.run(["git", "fetch", "-q", "origin", "main"], capture_output=True, timeout=60)
 r = subprocess.run(["git", "show", "FETCH_HEAD:db/STOP"], capture_output=True, text=True)
 if r.returncode != 0 and os.path.exists("db/STOP"): r = subprocess.CompletedProcess([], 0, open("db/STOP").read(), "")
@@ -11,6 +11,16 @@ try: cutoff = int(r.stdout.split()[0]) if r.returncode == 0 else 0
 except Exception: cutoff = 0
 try: start = int(open("/tmp/shift_start").read().split()[0])
 except Exception: start = 0
+# 19 Dec 2026 13:18 (owner: "stop the miners now and the next shifts, then start again"): db/PAUSE_UNTIL holds a Unix time;
+# every shift that starts before it ends at once without opening Alt.
+pr = subprocess.run(["git", "show", "FETCH_HEAD:db/PAUSE_UNTIL"], capture_output=True, text=True)
+try: until = int(pr.stdout.split()[0]) if pr.returncode == 0 else 0
+except Exception: until = 0
+if until and time.time() < until:
+    print("MINERS PAUSED BY THE OWNER until " + time.strftime("%H:%M", time.gmtime(until + 8 * 3600)) + " Singapore time: do NOT open Alt. "
+          "If cvMachine is running, run cvMachine.stop() and save what is left. Write your shift log line with STOPPED BECAUSE: owner pause, "
+          "rm -f /tmp/miner_lock_v2, close the tab and end now.")
+    sys.exit(3)
 if cutoff and start and start <= cutoff:
     print("STOP SWITCH IS ON (the owner asked to stop this shift): run cvMachine.stop(), save what is left, write your shift log line "
           "with STOPPED BECAUSE: owner stop, rm -f /tmp/miner_lock_v2, close the tab and end now.")

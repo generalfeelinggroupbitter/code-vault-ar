@@ -141,7 +141,7 @@
             let last = -1, same = 0; for (let k = 0; k < 20 && same < 3; k++) { await sleep(1500); let n = 0; walk(frame.contentDocument, (o) => (o.__typename === "MarketTransaction" || o.__typename === "CardPop" ? (n++, true) : false)); same = n === last ? same + 1 : 0; last = n; }
             return ok ? read(frame.contentDocument) : null; };
           let cands = [], seen = [];   // 9 Dec 01:05: on a no-match, log the names Alt showed, so the matching can be fixed
-          let url = "";   // 13:58: declared here so the junk-results retry can reach it (it threw "url is not defined")
+          let url = "", qs = [];   // 13:58: declared here so the junk-results retry can reach it (it threw "url is not defined")
           // 14:40 (found by the manager, owner's 14:08 shift): Alt returns NOTHING for some long official names (e.g. "1999 Pokemon Japanese
           // Neo Genesis Heracross 214 Holo") while "heracross 214 japanese" finds it at once. An empty result is a bad wording, not Alt
           // resting: go straight to the next wording, and try a SHORT one (the card's own words + number) second.
@@ -156,10 +156,10 @@
             return [...name, ...tail].join(" "); };
           const named = c.n && c.n.includes("#") ? [pokeOf(c.n), wn.num || "", wn.japanese ? "japanese" : ""].join(" ").replace(/\s+/g, " ").trim() : "";
           if (c.url && /alt\.xyz\/itm\/.+\/(sold|external)$/.test(c.url)) cands.push([c.url, ""]);
-          else for (const q of [c.alt, named, short, c.n || c.q, c.q].filter((x, k, a) => x && a.indexOf(x) === k)) {
+          else for (const q of (qs = [named, short, c.alt, c.n || c.q, c.q].filter((x, k, a) => x && a.indexOf(x) === k))) {
             {   // 9 Dec 02:05: Alt sometimes drops a query with "#" in it, or is slow to answer: search without "#", and try a slow search once more
               url = "/browse?query=" + encodeURIComponent(q.replace(/#/g, " ").replace(/\s+/g, " ").trim()) + "&soldListings=true&sortBy=newest_first";
-              if (!(await load(url, (d) => hitsOf(d).length > 0, 25000))) { seen = []; continue; } }   // 10:40: 1, then 2, then 3 minutes (owner checked: the results do come back)   // 9 Dec 10:40: Alt stops answering searches for a minute or two after ~25 quick ones; an empty page means wait, not "no match"
+              if (!(await load(url, (d) => hitsOf(d).length > 0, 25000))) { seen = []; if (q === qs[0]) break; continue; } }   // 19 Dec 13:18 (owner): a blank answer to the FIRST (short) wording means Alt is resting: stop searching, wait once below, instead of firing 3 more searches at it   // 10:40: 1, then 2, then 3 minutes (owner checked: the results do come back)   // 9 Dec 10:40: Alt stops answering searches for a minute or two after ~25 quick ones; an empty page means wait, not "no match"
             await sleep(2500);   // let every result's name arrive before matching
             let allHits = hitsOf(frame.contentDocument);
             // 10:55: a resting Alt can also show OTHER results (football cards, the last search's card): none share a word with this card, so wait and search again
@@ -175,9 +175,7 @@
             url = "/browse?query=" + encodeURIComponent(short) + "&soldListings=true&sortBy=newest_first";
             if (await load(url, (d) => hitsOf(d).length > 0, 15000)) { await sleep(2500); const h2 = hitsOf(frame.contentDocument); seen = h2.map(([, nm]) => nm).filter(Boolean).slice(0, 3); cands = h2.filter(([, nm]) => (matches(nm || "", c, wn) || sameAlt(nm, c))).slice(0, 3); } }
           if (!cands.length) {   // 14:05 (owner): no retries at the end of the line; every miss goes on the fail list and the manager works that list once all cards are done
-            // 19 Dec (owner: "fix the fail cards"): 240 cards failed with "Alt showed: nothing" while Alt itself was blank, and every one checked
-            // by hand was there. A blank answer gets ONE more go at the end of the queue before it counts as a fail.
-            if (!seen.length && !c.again) { M.queue.push({ ...c, again: 1 }); await sleep(6000); continue; }
+            // 19 Dec 13:18 (owner): the end-of-queue second go for blank answers (added 04:50) doubled the searches while Alt was pushing back; removed.
             M.fail.push({ id: c.id, why: "no exact match in Alt search; Alt showed: " + (seen.join(" / ") || "nothing") }); await sleep(6000); continue; }
           let best = null, bestUrl = "", bestName = "";
           for (const [url, nm] of cands) { const r = await readUrl(url); if (r && (!best || sales(r) > sales(best))) { best = r; bestUrl = url; bestName = nm; } if (best && sales(best) >= 5) break; await sleep(6000); }
