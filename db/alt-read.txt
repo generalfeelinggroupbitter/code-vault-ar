@@ -10177,3 +10177,4 @@ beginning-door-japanese-platinum-promo-37 | ONEREAD-DONE | 2026-12-20 | replaced
 tangrowth-lv-x-japanese-advent-of-arceus-1st-edition-holo-4 | ONEREAD-DONE | 2026-12-20 | replaced 15 sales (last 12 months + Alt's span per grade) with 71 from Alt; pop 23 grades
 absol-g-japanese-beat-of-frontier-1st-edition-holo-64 | ONEREAD-DONE | 2026-12-20 | replaced 5 sales (last 12 months + Alt's span per grade) with 53 from Alt; pop 24 grades
 arceus-holo-lv-deck-grass-fire-holo-5 | ONEREAD-DONE | 2026-12-20 | replaced 3 sales (last 12 months + Alt's span per grade) with 27 from Alt; pop 8 grades
+pichu-promo-prerelease-holo-28 | ONEREAD-DONE | 2026-12-20 | replaced 30 sales (last 12 months + Alt's span per grade) with 87 from Alt; pop 21 grades

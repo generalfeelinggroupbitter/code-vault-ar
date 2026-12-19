@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 373036 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 373093 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -70693,17 +70693,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 8**: 1 sale, newest 2026-05-10 at $27
 
 ## 2010 Pokémon Heartgold Soulsilver Promo Prerelease Holo Pichu #28
-`pichu-promo-prerelease-holo-28` · checked 2026-12-17 · https://alt.xyz/itm/f2624b64-e23e-4be1-8557-43c2a687ce2d/sold
+`pichu-promo-prerelease-holo-28` · checked 2026-12-20 · https://alt.xyz/itm/f2624b64-e23e-4be1-8557-43c2a687ce2d/sold, https://alt.xyz/itm/723c19b1-b7e9-4904-9c67-fd712acc4d9d/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-11 at $144,000
-- **PSA 9**: 12 sales, newest 2026-11-22 at $655
-- **PSA 8**: 7 sales, newest 2026-11-01 at $335
-- **PSA 7**: 2 sales, newest 2026-11-26 at $345
-- **CGC 10**: 2 sales, newest 2026-12-13 at $2,100
-- **CGC 9**: 2 sales, newest 2026-12-14 at $315
-- **CGC 8.5**: 1 sale, newest 2026-11-08 at $193
-- **BGS 8.5**: 1 sale, newest 2026-10-02 at $600
-- **CGC 7.5**: 2 sales, newest 2026-12-13 at $186
+- **PSA 10**: 7 sales, newest 2026-10-11 at $144,000
+- **PSA 9**: 13 sales, newest 2026-11-22 at $655
+- **PSA 8**: 15 sales, newest 2026-11-01 at $335
+- **PSA 7**: 13 sales, newest 2026-11-26 at $345
+- **PSA 6**: 10 sales, newest 2026-08-23 at $76
+- **PSA 5**: 3 sales, newest 2025-05-19 at $25
+- **PSA 3**: 1 sale, newest 2025-07-03 at $22
+- **CGC 10**: 10 sales, newest 2026-12-13 at $2,100
+- **CGC 9**: 5 sales, newest 2026-12-14 at $315
+- **CGC 8.5**: 2 sales, newest 2026-11-08 at $193
+- **CGC 7**: 1 sale, newest 2024-11-25 at $41
+- **BGS 8.5**: 2 sales, newest 2026-10-02 at $600
+- **CGC 6.5**: 1 sale, newest 2024-12-23 at $15
+- **CGC 7.5**: 4 sales, newest 2026-12-13 at $186
 
 ## 2010 Pokémon Heartgold Soulsilver Promos Cracked Ice Holo Typhlosion #32b123
 `typhlosion-promo-cracked-ice-holo-32b123` · checked 2026-12-18 · https://alt.xyz/itm/e5976dd0-c4c5-4713-ad55-3ae802d86b88/sold, https://alt.xyz/itm/397e2ad4-fb94-4513-adb1-68416b91c40f/sold

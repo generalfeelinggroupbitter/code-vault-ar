@@ -1526,3 +1526,7 @@ roserade-diamond-pearl-holo-13 | PSA 8 | $3 | 2023-10-24 | Alt-reported eBay (au
 roserade-diamond-pearl-holo-13 | PSA 9 | $11 | 2022-11-24 | Alt-reported eBay (auction) | grade median $62 | OPEN
 torterra-diamond-pearl-holo-17 | CGC 8 | $6 | 2024-08-18 | Alt-reported eBay (auction) | grade median $37 | OPEN
 igglybuff-great-encounters-reverse-holo-70 | PSA 9 | $9 | 2024-03-11 | Alt-reported eBay (auction) | grade median $86 | OPEN
+pichu-promo-prerelease-holo-28 | CGC 7.5 | $13 | 2025-07-06 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $98 | OPEN
+pichu-promo-prerelease-holo-28 | CGC 7.5 | $15 | 2024-10-20 | Alt-reported eBay (auction) | grade median $98 | OPEN
+pichu-promo-prerelease-holo-28 | CGC 10 | $82 | 2023-12-04 | Alt-reported eBay (auction) | grade median $400 | OPEN
+pichu-promo-prerelease-holo-28 | PSA 10 | $193 | 2022-11-24 | Alt-reported eBay (auction) | grade median $900 | OPEN
