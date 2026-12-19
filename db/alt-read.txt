@@ -10250,3 +10250,5 @@ sprigatito-sv-black-star-promo-191-holo | ONEREAD-DONE | 2026-12-20 | replaced 1
 tentacruel-ex-legend-maker-reverse-holo-45 | ONEREAD-DONE | 2026-12-20 | replaced 3 sales (last 12 months + Alt's span per grade) with 61 from Alt; pop 22 grades
 wooper-ex-unseen-forces-reverse-holo-79 | ONEREAD-DONE | 2026-12-20 | replaced 2 sales (last 12 months + Alt's span per grade) with 58 from Alt; pop 18 grades
 wooper-japanese-the-town-on-no-map-1st-edition-27 | ONEREAD-DONE | 2026-12-20 | replaced 2 sales (last 12 months + Alt's span per grade) with 33 from Alt; pop 11 grades
+gallade-4-lv-x-japanese-half-deck-holo | ONEREAD-DONE | 2026-12-20 | replaced 0 sales (last 12 months + Alt's span per grade) with 74 from Alt; pop 22 grades
+leafeon-lv-x-japanese-collection-pack-holo-2 | ONEREAD-DONE | 2026-12-20 | replaced 1 sales (last 12 months + Alt's span per grade) with 73 from Alt; pop 26 grades

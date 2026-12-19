@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 375141 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 375287 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -57980,9 +57980,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2024-12-08 at $17
 
 ## 2008 Pokémon Japanese Gallade Half Deck Gallade 4 Lv.X Holo
-`gallade-4-lv-x-japanese-half-deck-holo` · checked 2026-12-05 · -
+`gallade-4-lv-x-japanese-half-deck-holo` · checked 2026-12-20 · https://alt.xyz/itm/b62355d2-5d1b-41d8-afeb-fb4e8c2d8e9f/sold
 
-- **PSA 10**: 1 sale, newest 2024-10-16 at $70
+- **PSA 10**: 17 sales, newest 2026-12-18 at $424
+- **PSA 9**: 15 sales, newest 2026-12-04 at $128
+- **PSA 8**: 12 sales, newest 2026-10-15 at $110
+- **PSA 7**: 9 sales, newest 2026-10-18 at $100
+- **PSA 6**: 1 sale, newest 2025-08-20 at $18
+- **PSA 5**: 3 sales, newest 2026-10-03 at $44
+- **PSA 4**: 2 sales, newest 2025-08-18 at $9
+- **CGC 10**: 7 sales, newest 2026-11-01 at $144
+- **CGC 8.5**: 2 sales, newest 2026-10-13 at $100
+- **CGC 8**: 1 sale, newest 2025-09-28 at $18
+- **CGC 7**: 1 sale, newest 2026-08-11 at $17
+- **CGC 7.5**: 1 sale, newest 2026-10-12 at $50
+- **CGC Pristine 10**: 4 sales, newest 2026-06-24 at $450
 
 ## 2008 Pokémon Japanese Gallade Half Deck Vespiquen 4 #3
 `vespiquen-4-japanese-gallade-half-deck-3` · checked 2026-12-16 · -
@@ -61249,9 +61261,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 1 sale, newest 2026-10-05 at $400
 
 ## 2009 Pokémon Japanese Collection Pack Leafeon Lv.X #2 Holo
-`leafeon-lv-x-japanese-collection-pack-holo-2` · checked 2026-12-16 · -
+`leafeon-lv-x-japanese-collection-pack-holo-2` · checked 2026-12-20 · https://alt.xyz/itm/ef8c477c-b9b6-42a1-bfd1-43a1de0bde40/sold
 
-- **PSA 9**: 2 sales, newest 2026-12-13 at $56
+- **PSA 10**: 14 sales, newest 2026-12-09 at $265
+- **PSA 9**: 17 sales, newest 2026-12-13 at $56
+- **PSA 8**: 9 sales, newest 2026-07-24 at $37
+- **PSA 7**: 4 sales, newest 2026-08-06 at $40
+- **PSA 5**: 1 sale, newest 2025-11-07 at $17
+- **PSA 1**: 1 sale, newest 2026-10-03 at $120
+- **CGC 10**: 8 sales, newest 2026-12-13 at $210
+- **CGC 9.5**: 2 sales, newest 2026-03-23 at $53
+- **CGC 9**: 2 sales, newest 2026-10-20 at $65
+- **BGS 10**: 1 sale, newest 2023-01-29 at $186
+- **BGS 9.5**: 1 sale, newest 2025-09-13 at $65
+- **BGS 9**: 3 sales, newest 2026-09-15 at $65
+- **CGC 5.5**: 1 sale, newest 2026-11-26 at $26
+- **CGC 7.5**: 2 sales, newest 2026-11-08 at $22
+- **CGC Pristine 10**: 8 sales, newest 2026-06-24 at $300
 
 ## 2009 Pokémon Japanese Collection Pack Mewtwo Lv.X #6 Holo
 `mewtwo-lv-x-japanese-collection-pack-holo-6` · checked 2026-12-16 · https://alt.xyz/itm/a84b28d2-8c83-4d3a-b9e7-389c48637cd7/sold
