@@ -16,10 +16,40 @@
  "certs": {},
  "sales": [
   {
-   "d": "2026-12-04",
+   "d": "2026-12-03",
    "g": "CGC Pristine 10",
-   "usd": 50.0,
-   "v": "Fanatics (buy now)"
+   "usd": 43,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-11-16",
+   "g": "CGC Pristine 10",
+   "usd": 50,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-10-28",
+   "g": "CGC 10",
+   "usd": 21,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-10-27",
+   "g": "CGC 10",
+   "usd": 17,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-04-12",
+   "g": "CGC Pristine 10",
+   "usd": 28,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-02-15",
+   "g": "CGC 9",
+   "usd": 9,
+   "v": "Alt-reported eBay (best offer)"
   }
  ],
  "searched": [
@@ -29,8 +59,10 @@
   "Goldin",
   "Heritage"
  ],
- "sources": [],
- "asOf": "2026-12-07",
+ "sources": [
+  "https://alt.xyz/itm/984923d4-33c6-4aef-ab49-d1f1f26d3b61/sold"
+ ],
+ "asOf": "2026-12-20",
  "story": [
   [
    "Artwork",
@@ -43,6 +75,28 @@
   [
    "Release",
    "In English the card shifts slightly to 076/086 in Black Bolt, which landed on 18 July 2025. Mind the number when matching graded slabs across languages."
+  ]
+ ],
+ "pop": [
+  [
+   "BGS 9.5",
+   2
+  ],
+  [
+   "CGC 10",
+   9
+  ],
+  [
+   "CGC 9",
+   3
+  ],
+  [
+   "CGC 8.5",
+   1
+  ],
+  [
+   "CGC Pristine 10",
+   8
   ]
  ]
 }

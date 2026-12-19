@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 375287 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 375296 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -81480,9 +81480,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 16 sales, newest 2026-12-04 at $20
 
 ## 2025 Pokémon Japanese Black Bolt Cinccino #078 Master Ball Reverse Holo
-`cinccino-master-ball-japanese-black-bolt-78` · checked 2026-12-07 · -
+`cinccino-master-ball-japanese-black-bolt-78` · checked 2026-12-20 · https://alt.xyz/itm/984923d4-33c6-4aef-ab49-d1f1f26d3b61/sold
 
-- **CGC Pristine 10**: 1 sale, newest 2026-12-04 at $50
+- **CGC 10**: 2 sales, newest 2026-10-28 at $21
+- **CGC 9**: 1 sale, newest 2026-02-15 at $9
+- **CGC Pristine 10**: 3 sales, newest 2026-12-03 at $43
 
 ## 2025 Pokémon Japanese Black Bolt Haxorus #152 AR
 `haxorus-ar-japanese-black-bolt-152` · checked 2026-12-16 · https://alt.xyz/itm/b6f7b5c0-8f1f-4722-a81d-be74e3223d2b/sold
@@ -82065,9 +82067,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 16 sales, newest 2026-12-06 at $16
 
 ## 2025 Pokémon Japanese White Flare Ducklett #22 Master Ball Reverse Holo
-`ducklett-master-ball-japanese-white-flare-22` · checked 2026-12-07 · -
+`ducklett-master-ball-japanese-white-flare-22` · checked 2026-12-20 · https://alt.xyz/itm/cf8e55d1-cf0f-4ea9-968e-6d7fd6dbce20/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-30 at $95
+- **PSA 10**: 2 sales, newest 2026-11-29 at $95
+- **CGC 10**: 1 sale, newest 2025-11-07 at $10
+- **CGC 9**: 1 sale, newest 2025-12-21 at $10
+- **CGC 8**: 1 sale, newest 2025-12-17 at $2
 
 ## 2025 Pokémon Japanese White Flare Hydreigon ex #171 SAR
 `hydreigon-ex-sar-japanese-white-flare-171` · checked 2026-12-12 · https://alt.xyz/itm/ec43dda1-3166-4798-b81b-700aa77d7d42/sold
