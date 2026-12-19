@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 375054 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 375141 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -21770,9 +21770,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2025-12-21 at $2,075
 
 ## 2001 Pokémon Japanese The Town on No Map Wooper #027 1st Edition
-`wooper-japanese-the-town-on-no-map-1st-edition-27` · checked 2026-12-16 · Fanatics Collect
+`wooper-japanese-the-town-on-no-map-1st-edition-27` · checked 2026-12-20 · Fanatics Collect, https://alt.xyz/itm/14e883a3-021b-4079-8bb3-bbea955ac33d/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-13 at $620
+- **PSA 10**: 16 sales, newest 2026-12-13 at $620
+- **PSA 9**: 9 sales, newest 2026-12-13 at $151
+- **PSA 8**: 3 sales, newest 2026-08-30 at $70
+- **PSA 6**: 1 sale, newest 2026-07-26 at $58
+- **CGC 10**: 2 sales, newest 2026-05-22 at $350
+- **CGC 9**: 1 sale, newest 2026-03-10 at $85
+- **CGC Pristine 10**: 1 sale, newest 2024-10-08 at $80
 
 ## 2001 Pokémon Japanese The Town on No Map Zapdos #038 Holo (Unlimited)
 `zapdos-japanese-the-town-on-no-map-holo-38` · checked 2026-12-11 · Fanatics Collect, eBay (3-year), https://alt.xyz/itm/b73c627f-0441-4af0-9d88-617be4924807/sold
@@ -41535,10 +41541,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 4.5**: 1 sale, newest 2026-08-02 at $62
 
 ## 2005 Pokémon EX Unseen Forces Wooper #79 Reverse Holo
-`wooper-ex-unseen-forces-reverse-holo-79` · checked 2026-12-06 · Fanatics, Goldin, Heritage, eBay
+`wooper-ex-unseen-forces-reverse-holo-79` · checked 2026-12-20 · Fanatics, Goldin, Heritage, eBay, https://alt.xyz/itm/a4f9c842-71f2-4f9a-8ad3-bc506f7bb413/sold
 
-- **PSA 10**: 1 sale, newest 2025-09-01 at $800
-- **CGC 8**: 1 sale, newest 2026-11-17 at $160
+- **PSA 10**: 6 sales, newest 2026-11-02 at $10,100
+- **PSA 9**: 16 sales, newest 2026-11-08 at $960
+- **PSA 8**: 9 sales, newest 2026-12-13 at $205
+- **PSA 7**: 7 sales, newest 2026-10-26 at $330
+- **PSA 6**: 1 sale, newest 2026-10-05 at $123
+- **CGC 10**: 3 sales, newest 2026-12-06 at $1,230
+- **CGC 9.5**: 3 sales, newest 2026-06-28 at $180
+- **CGC 9**: 7 sales, newest 2026-06-09 at $97
+- **CGC 8.5**: 2 sales, newest 2026-10-19 at $281
+- **CGC 8**: 2 sales, newest 2026-11-16 at $160
+- **CGC 6**: 1 sale, newest 2026-09-07 at $27
+- **CGC Authentic**: 1 sale, newest 2025-04-27 at $11
 
 ## 2005 Pokémon EX Unseen Forces Yanma #50 Reverse Holo
 `yanma-ex-unseen-forces-reverse-holo-50` · checked 2026-12-11 · Fanatics, Goldin, Heritage, eBay, https://alt.xyz/itm/d214da4a-2dc2-4fa3-a252-2962e49f9618/sold

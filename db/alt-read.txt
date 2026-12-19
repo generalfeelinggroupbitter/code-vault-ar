@@ -10248,3 +10248,5 @@ mew-ex-sv-black-star-promo-053-holo | ONEREAD-DONE | 2026-12-20 | replaced 3 sal
 rhydon-ex-hidden-legends-reverse-holo-46 | ONEREAD-DONE | 2026-12-20 | replaced 1 sales (last 12 months + Alt's span per grade) with 55 from Alt; pop 19 grades
 sprigatito-sv-black-star-promo-191-holo | ONEREAD-DONE | 2026-12-20 | replaced 1 sales (last 12 months + Alt's span per grade) with 96 from Alt; pop 20 grades
 tentacruel-ex-legend-maker-reverse-holo-45 | ONEREAD-DONE | 2026-12-20 | replaced 3 sales (last 12 months + Alt's span per grade) with 61 from Alt; pop 22 grades
+wooper-ex-unseen-forces-reverse-holo-79 | ONEREAD-DONE | 2026-12-20 | replaced 2 sales (last 12 months + Alt's span per grade) with 58 from Alt; pop 18 grades
+wooper-japanese-the-town-on-no-map-1st-edition-27 | ONEREAD-DONE | 2026-12-20 | replaced 2 sales (last 12 months + Alt's span per grade) with 33 from Alt; pop 11 grades
