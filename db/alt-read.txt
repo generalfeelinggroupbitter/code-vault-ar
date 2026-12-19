@@ -10252,3 +10252,13 @@ wooper-ex-unseen-forces-reverse-holo-79 | ONEREAD-DONE | 2026-12-20 | replaced 2
 wooper-japanese-the-town-on-no-map-1st-edition-27 | ONEREAD-DONE | 2026-12-20 | replaced 2 sales (last 12 months + Alt's span per grade) with 33 from Alt; pop 11 grades
 gallade-4-lv-x-japanese-half-deck-holo | ONEREAD-DONE | 2026-12-20 | replaced 0 sales (last 12 months + Alt's span per grade) with 74 from Alt; pop 22 grades
 leafeon-lv-x-japanese-collection-pack-holo-2 | ONEREAD-DONE | 2026-12-20 | replaced 1 sales (last 12 months + Alt's span per grade) with 73 from Alt; pop 26 grades
+gastly-japanese-card-game-legend-lost-link-enhanced-expansion-pack-13 | MACHINE-FAIL | 2026-12-20 | no exact match in Alt search; Alt showed: nothing
+mime-jr-japanese-card-game-legend-lost-link-enhanced-expansion-pack-16 | MACHINE-FAIL | 2026-12-20 | no exact match in Alt search; Alt showed: nothing
+zangoose-japanese-card-game-legend-lost-link-enhanced-expansion-pack-34 | MACHINE-FAIL | 2026-12-20 | no exact match in Alt search; Alt showed: nothing
+bellossom-japanese-wind-from-the-sea-holo-20 | MACHINE-FAIL | 2026-12-20 | no exact match in Alt search; Alt showed: 2002 Pokemon Wind From the Sea Japanese 1st Edition Holo Bellossom #20 (x3)
+dugtrio-3v3-team-battle-extra-rule-japanese-vending-series-3 | MACHINE-FAIL | 2026-12-20 | no exact match in Alt search; Alt showed: 1998 Pokemon Vending Series 3 Japanese 3 Vs 3 Dugtrio Team Battle Extra Rule
+pokemon-retransfer-trainer-japanese-vending-series-3 | MACHINE-FAIL | 2026-12-20 | no exact match in Alt search; Alt showed: nothing
+raichu-japanese-diamond-pearl-secret-of-the-lakes-1st-edition-holo-27 | MACHINE-FAIL | 2026-12-20 | no exact match in Alt search; Alt showed: 2007 Pokemon Secret of the Lakes Japanese Holo Raichu #027 (x3, no 1st Edition)
+charizard-ex-fa-shiny-japanese-shiny-treasure-331 | MACHINE-FAIL | 2026-12-20 | no exact match in Alt search; Alt showed: nothing
+bianca-devotion-sar-japanese-cyber-judge-97 | MACHINE-FAIL | 2026-12-20 | no exact match in Alt search; Alt showed: nothing
+lapras-ex-fa-japanese-stellar-miracle-117 | MACHINE-FAIL | 2026-12-20 | no exact match in Alt search; Alt showed: nothing
