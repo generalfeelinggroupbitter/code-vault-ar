@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 368517 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 368577 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -54075,11 +54075,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2025-10-24 at $25
 
 ## 2008 Pokémon Diamond and Pearl Legends Awakened Reverse Holo Kingdra #7
-`kingdra-legends-awakened-reverse-holo-7` · checked 2026-12-16 · -
+`kingdra-legends-awakened-reverse-holo-7` · checked 2026-12-19 · https://alt.xyz/itm/be23bda2-4726-48b8-a267-efdb271bcb89/sold
 
-- **PSA 9**: 1 sale, newest 2026-09-29 at $300
-- **PSA 8**: 1 sale, newest 2026-09-20 at $65
-- **CGC 9**: 1 sale, newest 2026-09-27 at $55
+- **PSA 9**: 3 sales, newest 2026-09-29 at $300
+- **PSA 8**: 4 sales, newest 2026-09-20 at $65
+- **PSA 6**: 1 sale, newest 2026-07-28 at $36
+- **CGC 10**: 3 sales, newest 2026-04-07 at $130
+- **CGC 9.5**: 1 sale, newest 2024-12-12 at $12
+- **CGC 9**: 14 sales, newest 2026-09-27 at $55
+- **CGC 8.5**: 10 sales, newest 2026-04-07 at $28
+- **CGC 8**: 2 sales, newest 2026-03-18 at $19
+- **CGC 6.5**: 1 sale, newest 2025-04-18 at $15
+- **CGC 7.5**: 1 sale, newest 2025-04-14 at $12
+- **CGC Authentic**: 2 sales, newest 2025-05-04 at $10
 
 ## 2008 Pokémon Diamond and Pearl Legends Awakened Reverse Holo Kyogre #32
 `kyogre-legends-awakened-reverse-holo-32` · checked 2026-12-16 · https://alt.xyz/itm/18b5ee80-072a-404e-bf0f-34be13eac796/sold
@@ -55736,10 +55744,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7**: 1 sale, newest 2026-10-04 at $16
 
 ## 2008 Pokémon Dp Giratina Vs Dialga Deck Kit Giratina Half Deck 1st Edition Japanese Treecko #001
-`treecko-japanese-giratina-vs-dialga-deck-kit-giratina-half-deck-1st-edition-1` · checked 2026-12-16 · -
+`treecko-japanese-giratina-vs-dialga-deck-kit-giratina-half-deck-1st-edition-1` · checked 2026-12-19 · https://alt.xyz/itm/0411bc97-896e-40d3-9782-7bea6f11daf6/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-01 at $455
-- **PSA 9**: 1 sale, newest 2026-09-28 at $69
+- **PSA 10**: 14 sales, newest 2026-12-01 at $455
+- **PSA 9**: 10 sales, newest 2026-09-28 at $69
+- **PSA 8**: 1 sale, newest 2026-10-20 at $39
 
 ## 2008 Pokémon Dp Heatran Vs Regigigas Competition Deck Kit 1st Edition Japanese Mewtwo #150
 `mewtwo-japanese-heatran-vs-regigigas-competition-deck-kit-1st-edition-150` · checked 2026-12-16 · https://alt.xyz/itm/bbd94f94-132a-49a5-89fa-5caa15632fe5/sold
