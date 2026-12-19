@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 370294 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 370403 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -58878,9 +58878,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2025-08-10 at $32
 
 ## 2009 Heartgold Collection - L1 (Red) Japanese Holo 1st Edition Smoochum #37
-`smoochum-japanese-collection-l1-red-1st-edition-holo-37` · checked 2026-12-16 · -
+`smoochum-japanese-collection-l1-red-1st-edition-holo-37` · checked 2026-12-19 · https://alt.xyz/itm/877960f8-d46b-4ad2-b7a9-2d517afedbe3/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-14 at $325
+- **PSA 10**: 16 sales, newest 2026-11-14 at $325
+- **PSA 9**: 16 sales, newest 2026-11-25 at $51
+- **PSA 8**: 9 sales, newest 2026-09-28 at $44
+- **PSA 7**: 2 sales, newest 2026-02-08 at $17
+- **CGC 10**: 7 sales, newest 2026-09-24 at $76
+- **CGC 9.5**: 2 sales, newest 2026-07-31 at $23
+- **CGC 9**: 4 sales, newest 2026-05-31 at $12
+- **CGC 8**: 2 sales, newest 2026-03-17 at $16
+- **BGS 9.5**: 1 sale, newest 2026-08-30 at $84
+- **BGS Black Label 10**: 1 sale, newest 2025-04-17 at $263
+- **CGC 5**: 2 sales, newest 2026-09-14 at $14
+- **CGC 5.5**: 1 sale, newest 2026-08-02 at $7
+- **CGC 7.5**: 2 sales, newest 2026-11-13 at $22
+- **CGC Pristine 10**: 3 sales, newest 2026-07-05 at $130
 
 ## 2009 Legend Magmortar Battle Starter Deck Japanese Magmortar #004
 `magmortar-japanese-legend-battle-starter-deck-4` · checked 2026-12-16 · -
@@ -58940,9 +58953,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 2 sales, newest 2025-04-18 at $130
 
 ## 2009 Movie Commemoration Random Pack Japanese Chikorita M #1
-`chikorita-m-japanese-movie-commemoration-random-pack-1` · checked 2026-12-16 · -
+`chikorita-m-japanese-movie-commemoration-random-pack-1` · checked 2026-12-19 · https://alt.xyz/itm/3b77fc91-5f15-43e8-9868-8f4d6e47bf5f/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-17 at $325
+- **PSA 10**: 16 sales, newest 2026-11-17 at $325
+- **PSA 9**: 10 sales, newest 2026-12-03 at $58
+- **PSA 8**: 2 sales, newest 2026-08-12 at $56
+- **PSA 7**: 2 sales, newest 2026-12-08 at $24
+- **PSA 5**: 1 sale, newest 2026-11-14 at $12
+- **CGC 10**: 5 sales, newest 2026-12-06 at $41
+- **CGC 9**: 2 sales, newest 2025-02-10 at $24
+- **CGC 8.5**: 1 sale, newest 2026-11-29 at $17
+- **CGC 3.5**: 2 sales, newest 2025-09-07 at $7
+- **CGC 4**: 1 sale, newest 2025-05-31 at $6
+- **CGC 6**: 1 sale, newest 2025-07-20 at $7
+- **CGC 6.5**: 2 sales, newest 2026-10-09 at $9
+- **CGC Authentic**: 1 sale, newest 2026-02-20 at $8
 
 ## 2009 Movie Commemoration Random Pack Japanese Cyndaquil M #4
 `cyndaquil-m-japanese-movie-commemoration-random-pack-4` · checked 2026-12-19 · https://alt.xyz/itm/ca7f4394-b85a-439f-9c9a-ad9db2be99ea/sold

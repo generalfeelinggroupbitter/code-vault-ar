@@ -9844,3 +9844,5 @@ tropical-wind-star-promo-staff-dp48 | ONEREAD-DONE | 2026-12-19 | replaced 9 sal
 gabite-platinum-supreme-victors-promo-staff-holo-59b147 | ONEREAD-DONE | 2026-12-19 | replaced 3 sales (last 12 months + Alt's span per grade) with 28 from Alt; pop 15 grades
 zapdos-japanese-advent-of-arceus-1st-edition-holo-33 | ONEREAD-DONE | 2026-12-19 | replaced 11 sales (last 12 months + Alt's span per grade) with 82 from Alt; pop 23 grades
 cyndaquil-m-japanese-movie-commemoration-random-pack-4 | ONEREAD-DONE | 2026-12-19 | replaced 6 sales (last 12 months + Alt's span per grade) with 55 from Alt; pop 21 grades
+chikorita-m-japanese-movie-commemoration-random-pack-1 | ONEREAD-DONE | 2026-12-19 | replaced 2 sales (last 12 months + Alt's span per grade) with 46 from Alt; pop 20 grades
+smoochum-japanese-collection-l1-red-1st-edition-holo-37 | ONEREAD-DONE | 2026-12-19 | replaced 3 sales (last 12 months + Alt's span per grade) with 68 from Alt; pop 22 grades
