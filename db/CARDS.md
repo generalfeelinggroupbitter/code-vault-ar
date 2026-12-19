@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 368373 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 368420 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -56383,9 +56383,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-09-16 at $175
 
 ## 2008 Pokémon Gallade Half Deck Japanese Heracross 4 #002
-`heracross-4-japanese-gallade-half-deck-2` · checked 2026-12-16 · -
+`heracross-4-japanese-gallade-half-deck-2` · checked 2026-12-19 · https://alt.xyz/itm/549f1139-0b53-43b5-8b3d-a4dc348c47b2/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-12 at $215
+- **PSA 10**: 9 sales, newest 2026-11-12 at $215
+- **PSA 9**: 3 sales, newest 2025-10-20 at $49
 
 ## 2008 Pokémon German Diamond & Pearl Secret Wonders Ho-Oh-Holo #10
 `ho-oh-holo-german-secret-wonders-holo-10` · checked 2026-12-17 · https://alt.xyz/itm/03aac654-5370-4e99-8b0b-488b41930e95/sold
@@ -58663,9 +58664,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 4**: 2 sales, newest 2026-10-02 at $10
 
 ## 2008 Unnumbered Promo Japanese Holo Spring Battle Road Buck's Training
-`bucks-training-japanese-unnumbered-promo-holo` · checked 2026-12-16 · -
+`bucks-training-japanese-unnumbered-promo-holo` · checked 2026-12-19 · https://alt.xyz/itm/4e35599b-995a-4732-aff1-249736e6d4af/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-25 at $472
+- **PSA 10**: 15 sales, newest 2026-10-25 at $472
+- **PSA 9**: 13 sales, newest 2026-11-22 at $35
+- **PSA 8**: 5 sales, newest 2026-08-16 at $32
+- **PSA 7**: 4 sales, newest 2025-09-07 at $40
+- **CGC 10**: 1 sale, newest 2025-11-23 at $37
+- **CGC 9**: 1 sale, newest 2026-09-09 at $50
+- **CGC 8**: 2 sales, newest 2025-09-14 at $20
 
 ## 2008 World Championship Decks English Bliss Control Paul Atanassov Chansey
 `chansey-world-championship-decks` · checked 2026-12-16 · -
