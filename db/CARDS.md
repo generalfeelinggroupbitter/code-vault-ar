@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 372826 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 372869 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -60078,9 +60078,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1.5**: 1 sale, newest 2026-05-08 at $230
 
 ## 2009 Pokémon Beat of the Frontier Japanese 1st Edition Holo Staraptor Fb Lv X #081
-`staraptor-fb-lv-x-japanese-beat-of-frontier-1st-edition-holo-81` · checked 2026-12-16 · -
+`staraptor-fb-lv-x-japanese-beat-of-frontier-1st-edition-holo-81` · checked 2026-12-20 · https://alt.xyz/itm/579271c4-6da8-49c4-8581-d82dbfa499d2/sold
 
-- **PSA 10**: 7 sales, newest 2026-11-12 at $760
+- **PSA 10**: 16 sales, newest 2026-11-12 at $760
+- **PSA 9**: 16 sales, newest 2026-12-15 at $70
+- **PSA 8**: 4 sales, newest 2026-10-13 at $108
+- **PSA 7**: 2 sales, newest 2025-09-25 at $30
+- **PSA 5**: 1 sale, newest 2026-09-06 at $18
+- **CGC 10**: 6 sales, newest 2026-01-11 at $52
+- **CGC 9**: 1 sale, newest 2026-07-30 at $70
+- **CGC 8.5**: 2 sales, newest 2025-10-28 at $21
+- **CGC 8**: 1 sale, newest 2024-11-28 at $3
+- **CGC 5**: 2 sales, newest 2026-08-18 at $24
+- **CGC Pristine 10**: 2 sales, newest 2026-03-02 at $230
 
 ## 2009 Pokémon Beat of the Frontier Japanese 1st Edition Milotic #033
 `milotic-japanese-beat-of-frontier-1st-edition-33` · checked 2026-12-17 · https://alt.xyz/itm/5e7794ae-188c-4796-9a9d-d500ceca0cfb/sold
@@ -62141,10 +62151,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-10-24 at $61
 
 ## 2009 Pokémon Legend Soulsilver Collection Reverse Foil 1st Edition Japanese Gyarados #023
-`gyarados-japanese-legend-collection-1st-edition-reverse-holo-23` · checked 2026-12-16 · -
+`gyarados-japanese-legend-collection-1st-edition-reverse-holo-23` · checked 2026-12-20 · https://alt.xyz/itm/a1274563-3d44-4957-b7ac-10d096610ddc/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-22 at $797
-- **BGS 8.5**: 1 sale, newest 2026-09-27 at $871
+- **BGS 9.5**: 1 sale, newest 2026-10-24 at $205
 
 ## 2009 Pokémon Legend Soulsilver Collection Reverse Foil 1st Edition Japanese Ledian #011
 `ledian-japanese-legend-collection-1st-edition-reverse-holo-11` · checked 2026-12-17 · https://alt.xyz/itm/258ffd17-7207-476c-ab42-e6f82dd43246/sold

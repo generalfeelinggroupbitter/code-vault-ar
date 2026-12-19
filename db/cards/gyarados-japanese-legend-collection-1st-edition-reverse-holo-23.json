@@ -15,34 +15,28 @@
  "certs": {},
  "sales": [
   {
-   "d": "2026-11-22",
-   "g": "PSA 10",
-   "usd": 797,
-   "v": "Alt-reported eBay (auction)"
-  },
-  {
-   "d": "2026-11-18",
-   "g": "PSA 10",
-   "usd": 840,
-   "v": "Alt-reported eBay (auction)"
-  },
-  {
-   "d": "2026-10-30",
-   "g": "PSA 10",
-   "usd": 898,
-   "v": "Alt-reported eBay (auction)"
-  },
-  {
-   "d": "2026-09-27",
-   "g": "BGS 8.5",
-   "usd": 871,
+   "d": "2026-10-24",
+   "g": "BGS 9.5",
+   "usd": 205,
    "v": "Alt-reported eBay (auction)"
   }
  ],
  "searched": [
   "Alt"
  ],
- "sources": [],
+ "sources": [
+  "https://alt.xyz/itm/a1274563-3d44-4957-b7ac-10d096610ddc/sold"
+ ],
  "note": "Era sweep 16 Dec 2026 from Alt sold listings (90 days, sales of $50+).",
- "asOf": "2026-12-16"
+ "asOf": "2026-12-20",
+ "pop": [
+  [
+   "BGS 9.5",
+   3
+  ],
+  [
+   "BGS 8.5",
+   1
+  ]
+ ]
 }
