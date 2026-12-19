@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 372869 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 372964 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -59229,9 +59229,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-06-07 at $216
 
 ## 2009 Platinum Promos Japanese Advent of Arceus Tourn. Participation Beginning Door #37
-`beginning-door-japanese-platinum-promo-37` · checked 2026-12-16 · -
+`beginning-door-japanese-platinum-promo-37` · checked 2026-12-20 · https://alt.xyz/itm/8cfea9bb-879b-4826-aeea-1792ce3b7659/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-07 at $850
+- **PSA 10**: 16 sales, newest 2026-11-05 at $1,000
+- **PSA 9**: 16 sales, newest 2026-11-15 at $162
+- **PSA 8**: 4 sales, newest 2025-03-25 at $45
+- **PSA 7**: 4 sales, newest 2026-09-19 at $34
+- **PSA 5**: 1 sale, newest 2023-08-06 at $19
+- **CGC 9.5**: 1 sale, newest 2026-02-01 at $55
 
 ## 2009 Platinum Promos Japanese Challenge Hiroba Participation Prize (August 2009) Jigglypuff #47
 `jigglypuff-japanese-platinum-promo-47` · checked 2026-12-17 · https://alt.xyz/itm/77597935-ea2e-4cab-a202-b1000fbde797/sold
@@ -59520,10 +59525,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 4 sales, newest 2026-09-13 at $700
 
 ## 2009 Pokémon Advent of Arceus Japanese 1st Edition Holo Tangrowth Lv X #4
-`tangrowth-lv-x-japanese-advent-of-arceus-1st-edition-holo-4` · checked 2026-12-16 · -
+`tangrowth-lv-x-japanese-advent-of-arceus-1st-edition-holo-4` · checked 2026-12-20 · https://alt.xyz/itm/67923034-34da-43a9-b8cb-525b3125db63/sold
 
-- **PSA 10**: 12 sales, newest 2026-12-10 at $403
-- **CGC 10**: 3 sales, newest 2026-11-13 at $210
+- **PSA 10**: 16 sales, newest 2026-12-10 at $403
+- **PSA 9**: 16 sales, newest 2026-11-15 at $139
+- **PSA 8**: 10 sales, newest 2026-08-07 at $52
+- **PSA 7**: 1 sale, newest 2023-10-22 at $15
+- **CGC 10**: 10 sales, newest 2026-12-06 at $82
+- **CGC 9.5**: 1 sale, newest 2026-03-17 at $40
+- **CGC 9**: 8 sales, newest 2026-10-08 at $80
+- **CGC 8.5**: 3 sales, newest 2026-11-08 at $36
+- **CGC 8**: 1 sale, newest 2025-05-16 at $10
+- **CGC 4.5**: 2 sales, newest 2026-08-16 at $23
+- **CGC Pristine 10**: 3 sales, newest 2026-04-13 at $250
 
 ## 2009 Pokémon Advent of Arceus Japanese 1st Edition Holo Zapdos #33
 `zapdos-japanese-advent-of-arceus-1st-edition-holo-33` · checked 2026-12-19 · https://alt.xyz/itm/3ec701f1-3c0c-43fa-87b6-946df5459345/sold
