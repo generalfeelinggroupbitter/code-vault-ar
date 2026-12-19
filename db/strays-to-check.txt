@@ -1530,3 +1530,4 @@ pichu-promo-prerelease-holo-28 | CGC 7.5 | $13 | 2025-07-06 | Alt-reported PWCC/
 pichu-promo-prerelease-holo-28 | CGC 7.5 | $15 | 2024-10-20 | Alt-reported eBay (auction) | grade median $98 | OPEN
 pichu-promo-prerelease-holo-28 | CGC 10 | $82 | 2023-12-04 | Alt-reported eBay (auction) | grade median $400 | OPEN
 pichu-promo-prerelease-holo-28 | PSA 10 | $193 | 2022-11-24 | Alt-reported eBay (auction) | grade median $900 | OPEN
+pichu-heart-gold-soul-silver-staff-prerelease-holo-28 | CGC 8.5 | $70 | 2024-07-14 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $526 | OPEN

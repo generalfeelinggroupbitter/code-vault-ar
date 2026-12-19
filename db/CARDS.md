@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 373093 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 373197 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -67541,12 +67541,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2025-12-25 at $36
 
 ## 2010 Pokémon Heart Gold and Soul Silver Prerelease Staff Holo Pichu #28
-`pichu-heart-gold-soul-silver-staff-prerelease-holo-28` · checked 2026-12-17 · https://alt.xyz/itm/b9b3e5b8-c089-4d99-9e1e-cc3ca5f3d896/sold
+`pichu-heart-gold-soul-silver-staff-prerelease-holo-28` · checked 2026-12-20 · https://alt.xyz/itm/b9b3e5b8-c089-4d99-9e1e-cc3ca5f3d896/sold, https://alt.xyz/itm/a38c24e8-a9e0-4aa5-8a63-7b316c0c38d7/sold
 
-- **PSA 9**: 3 sales, newest 2026-11-01 at $3,120
-- **PSA 8**: 7 sales, newest 2026-12-10 at $870
-- **PSA 7**: 2 sales, newest 2026-10-19 at $1,200
-- **CGC 8.5**: 2 sales, newest 2026-10-25 at $750
+- **PSA 9**: 14 sales, newest 2026-12-10 at $1,980
+- **PSA 8**: 14 sales, newest 2026-12-10 at $870
+- **PSA 7**: 11 sales, newest 2026-10-19 at $1,200
+- **PSA 6**: 1 sale, newest 2023-08-21 at $77
+- **CGC 9**: 2 sales, newest 2026-07-23 at $820
+- **CGC 8.5**: 6 sales, newest 2026-10-25 at $750
+- **BGS 9**: 2 sales, newest 2026-03-16 at $408
+- **BGS 8.5**: 1 sale, newest 2026-04-13 at $272
+- **CGC 7.5**: 1 sale, newest 2026-01-01 at $300
 
 ## 2010 Pokémon Heart Gold and Soul Silver Unleashed Holo Ursaring #89
 `ursaring-heart-gold-soul-silver-unleashed-holo-89` · checked 2026-12-18 · https://alt.xyz/itm/98d45313-8e89-4138-bac0-7fa4971fb271/sold, https://alt.xyz/itm/eead0d11-0191-418a-adf0-0f62076151fd/sold
@@ -68603,13 +68608,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 2 sales, newest 2026-09-27 at $44
 
 ## 2010 Pokémon Heartgold and Soulsilver Black Star Promo Triumphant 3 Pack Blister Holo Porygon #HGSS22
-`porygon-star-triumphant-promo-holo-hgss22` · checked 2026-12-17 · https://alt.xyz/itm/7aaa0645-bbea-4ccb-8f5b-99c5b3b94454/sold
+`porygon-star-triumphant-promo-holo-hgss22` · checked 2026-12-20 · https://alt.xyz/itm/7aaa0645-bbea-4ccb-8f5b-99c5b3b94454/sold, https://alt.xyz/itm/c5accc4c-9c8d-40d7-8b56-2fe8bfc973e1/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-13 at $6,300
-- **PSA 9**: 5 sales, newest 2026-12-03 at $138
-- **PSA 8**: 5 sales, newest 2026-12-03 at $73
-- **PSA 7**: 2 sales, newest 2026-11-22 at $73
+- **PSA 10**: 16 sales, newest 2026-12-13 at $6,300
+- **PSA 9**: 16 sales, newest 2026-12-03 at $144
+- **PSA 8**: 15 sales, newest 2026-12-03 at $73
+- **PSA 7**: 15 sales, newest 2026-11-22 at $73
+- **PSA 6**: 9 sales, newest 2026-09-18 at $24
+- **PSA 5**: 1 sale, newest 2023-04-20 at $8
 - **CGC 10**: 1 sale, newest 2026-10-20 at $421
+- **CGC 9.5**: 1 sale, newest 2025-03-17 at $71
+- **CGC 9**: 5 sales, newest 2026-07-25 at $40
+- **CGC 8.5**: 2 sales, newest 2026-04-29 at $30
+- **CGC 8**: 1 sale, newest 2024-05-21 at $16
+- **CGC 7**: 2 sales, newest 2026-11-24 at $49
+- **BGS 9**: 1 sale, newest 2026-01-27 at $33
+- **CGC 7.5**: 1 sale, newest 2026-02-05 at $11
 
 ## 2010 Pokémon Heartgold and Soulsilver Black Star Promos German 2010 World Championships Tropical Tidal Wave #HGSS18
 `tropical-tidal-wave-star-german-promo-hgss18` · checked 2026-12-18 · https://alt.xyz/itm/f2250729-d758-4a13-9dd7-f39a93ad46d4/sold, https://alt.xyz/itm/06ae63f9-4853-433f-b58f-9448d4bfc6ac/sold
