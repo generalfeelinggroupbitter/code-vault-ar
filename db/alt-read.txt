@@ -9781,3 +9781,5 @@ pikachu-star-promo-holo-dp16 | ONEREAD-DONE | 2026-12-19 | replaced 8 sales (las
 darkrai-promo-dp24 | ONEREAD-DONE | 2026-12-19 | replaced 12 sales (last 12 months + Alt's span per grade) with 70 from Alt; pop 21 grades
 munchlax-japanese-promo-91 | ONEREAD-DONE | 2026-12-19 | replaced 10 sales (last 12 months + Alt's span per grade) with 52 from Alt; pop 19 grades
 empoleon-stormfront-holo-2 | ONEREAD-DONE | 2026-12-19 | replaced 11 sales (last 12 months + Alt's span per grade) with 76 from Alt; pop 22 grades
+deoxys-normal-forme-japanese-temple-of-anger-1st-edition-holo | ONEREAD-DONE | 2026-12-19 | replaced 4 sales (last 12 months + Alt's span per grade) with 21 from Alt; pop 15 grades
+delcatty-japanese-galactics-conquest-1st-edition-76 | ONEREAD-DONE | 2026-12-19 | replaced 2 sales (last 12 months + Alt's span per grade) with 49 from Alt; pop 21 grades

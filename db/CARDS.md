@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 368309 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 368373 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -55916,9 +55916,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 5 sales, newest 2026-11-19 at $391
 
 ## 2008 Pokémon Galactics Conquest 1st Edition Japanese Delcatty #76
-`delcatty-japanese-galactics-conquest-1st-edition-76` · checked 2026-12-16 · -
+`delcatty-japanese-galactics-conquest-1st-edition-76` · checked 2026-12-19 · https://alt.xyz/itm/de2dcc88-a86a-4fd0-835e-a3a727c7e10b/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-08 at $500
+- **PSA 10**: 16 sales, newest 2026-10-08 at $500
+- **PSA 9**: 16 sales, newest 2026-08-22 at $51
+- **PSA 8**: 2 sales, newest 2026-08-02 at $34
+- **PSA 7**: 3 sales, newest 2026-11-04 at $37
+- **PSA 5**: 1 sale, newest 2025-06-02 at $6
+- **CGC 10**: 3 sales, newest 2026-11-15 at $36
+- **CGC 9.5**: 1 sale, newest 2026-03-03 at $11
+- **CGC 9**: 1 sale, newest 2026-06-27 at $15
+- **CGC 8.5**: 2 sales, newest 2026-11-03 at $26
+- **BGS 8.5**: 1 sale, newest 2023-11-02 at $11
+- **CGC 7.5**: 2 sales, newest 2026-09-23 at $15
+- **CGC Pristine 10**: 1 sale, newest 2026-03-16 at $69
 
 ## 2008 Pokémon Galactics Conquest 1st Edition Japanese Electabuzz #95
 `electabuzz-japanese-galactics-conquest-1st-edition-95` · checked 2026-12-17 · https://alt.xyz/itm/dc704d44-d2e2-4198-9c85-83e7f64d4183/sold
@@ -58630,11 +58641,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2025-01-23 at $4
 
 ## 2008 Temple of Anger - Dp5 Japanese Holo 1st Edition Deoxys Normal Forme
-`deoxys-normal-forme-japanese-temple-of-anger-1st-edition-holo` · checked 2026-12-16 · -
+`deoxys-normal-forme-japanese-temple-of-anger-1st-edition-holo` · checked 2026-12-19 · https://alt.xyz/itm/ffff170a-2004-4254-9a8c-822427126e57/sold
 
-- **CGC 10**: 1 sale, newest 2026-10-14 at $510
-- **CGC 9**: 1 sale, newest 2026-12-05 at $75
-- **CGC 8.5**: 2 sales, newest 2026-12-10 at $55
+- **CGC 10**: 7 sales, newest 2026-10-14 at $510
+- **CGC 9.5**: 1 sale, newest 2026-04-06 at $50
+- **CGC 9**: 3 sales, newest 2026-12-05 at $75
+- **CGC 8.5**: 4 sales, newest 2026-12-10 at $55
+- **CGC 8**: 1 sale, newest 2026-05-26 at $35
+- **CGC 2.5**: 1 sale, newest 2026-08-02 at $8
+- **CGC 4.5**: 1 sale, newest 2026-08-02 at $7
+- **CGC 5.5**: 1 sale, newest 2026-06-01 at $35
+- **CGC Pristine 10**: 2 sales, newest 2026-05-16 at $1,025
 
 ## 2008 Temple of Anger - Dp5 Japanese Holo 1st Edition Regigigas
 `regigigas-japanese-temple-of-anger-1st-edition-holo` · checked 2026-12-17 · https://alt.xyz/itm/6495fcaa-3933-439e-ac50-c773a3759143/sold
