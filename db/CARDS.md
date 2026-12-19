@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 373839 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 373907 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -66721,10 +66721,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-02-28 at $220
 
 ## 2010 Clash At the Summit - L3 Japanese Holo 1st Edition Porygon Z #67
-`porygon-z-japanese-clash-at-summit-l3-1st-edition-holo-67` · checked 2026-12-17 · https://alt.xyz/itm/e0a96978-ec2d-48ce-af26-d50aaf0028a3/sold
+`porygon-z-japanese-clash-at-summit-l3-1st-edition-holo-67` · checked 2026-12-20 · https://alt.xyz/itm/e0a96978-ec2d-48ce-af26-d50aaf0028a3/sold, https://alt.xyz/itm/f051e928-b8be-43a3-99ea-52775bdae7cf/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-14 at $203
-- **PSA 9**: 1 sale, newest 2026-09-23 at $100
+- **PSA 10**: 16 sales, newest 2026-11-14 at $203
+- **PSA 9**: 13 sales, newest 2026-09-23 at $100
+- **PSA 8**: 3 sales, newest 2026-10-15 at $37
+- **PSA 6**: 1 sale, newest 2025-11-14 at $20
+- **CGC 10**: 11 sales, newest 2026-10-01 at $6
+- **CGC 9**: 2 sales, newest 2026-09-07 at $7
+- **CGC 4**: 1 sale, newest 2026-08-09 at $12
+- **CGC 4.5**: 1 sale, newest 2026-08-09 at $7
+- **CGC Authentic**: 1 sale, newest 2026-05-31 at $8
 
 ## 2010 Clash At the Summit Japanese 1st Edition Reverse Holo Wailmer #22
 `wailmer-japanese-clash-at-summit-1st-edition-reverse-holo-22` · checked 2026-12-17 · https://alt.xyz/itm/9643a612-987b-48be-9c31-95ed0925625d/sold
@@ -70960,10 +70967,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8.5**: 2 sales, newest 2026-04-26 at $120
 
 ## 2010 Pokémon Heartgold Soulsilver Spanish Blissey Prime #106
-`blissey-prime-spanish-106` · checked 2026-12-17 · https://alt.xyz/itm/8d72ef2a-c38b-4c01-9bc2-89f72365bde3/sold
+`blissey-prime-spanish-106` · checked 2026-12-20 · https://alt.xyz/itm/8d72ef2a-c38b-4c01-9bc2-89f72365bde3/sold, https://alt.xyz/itm/a4cde0b1-d286-4178-bed2-5fab7d7159df/sold
 
-- **PSA 9**: 1 sale, newest 2026-09-27 at $206
-- **PSA 8**: 2 sales, newest 2026-11-09 at $121
+- **PSA 9**: 3 sales, newest 2026-09-27 at $206
+- **PSA 8**: 11 sales, newest 2026-11-09 at $121
+- **PSA 7**: 3 sales, newest 2026-08-22 at $40
+- **CGC 9.5**: 1 sale, newest 2024-05-19 at $28
+- **CGC 9**: 2 sales, newest 2026-08-18 at $108
+- **CGC 8.5**: 1 sale, newest 2025-10-03 at $38
+- **BGS 9**: 1 sale, newest 2023-11-12 at $31
+- **BGS 8.5**: 2 sales, newest 2026-07-23 at $88
+- **CGC 7.5**: 3 sales, newest 2026-08-23 at $37
 
 ## 2010 Pokémon Heartgold Soulsilver Spanish Feraligatr #108
 `feraligatr-spanish-108` · checked 2026-12-18 · https://alt.xyz/itm/578264b4-88f5-4995-abea-34ad6d19e16e/sold, https://alt.xyz/itm/42a2c4b7-554a-4ed9-814b-919b7691bac4/sold
