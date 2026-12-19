@@ -9786,3 +9786,5 @@ delcatty-japanese-galactics-conquest-1st-edition-76 | ONEREAD-DONE | 2026-12-19 
 bucks-training-japanese-unnumbered-promo-holo | ONEREAD-DONE | 2026-12-19 | replaced 3 sales (last 12 months + Alt's span per grade) with 41 from Alt; pop 11 grades
 heracross-4-japanese-gallade-half-deck-2 | ONEREAD-DONE | 2026-12-19 | replaced 3 sales (last 12 months + Alt's span per grade) with 12 from Alt; pop 2 grades
 raichu-star-promo-dp21 | ONEREAD-DONE | 2026-12-19 | replaced 4 sales (last 12 months + Alt's span per grade) with 45 from Alt; pop 15 grades
+chansey-world-championship-decks | ONEREAD-DONE | 2026-12-19 | replaced 2 sales (last 12 months + Alt's span per grade) with 11 from Alt; pop 8 grades
+mesprit-lv-x-japanese-cry-from-mysterious-1st-edition | ONEREAD-DONE | 2026-12-19 | replaced 18 sales (last 12 months + Alt's span per grade) with 65 from Alt; pop 23 grades

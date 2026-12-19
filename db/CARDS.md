@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 368461 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 368517 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -51001,12 +51001,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7**: 1 sale, newest 2025-11-02 at $18
 
 ## 2008 Pokémon Cry From the Mysterious 1st Edition Japanese Mesprit Lv X #NoNum
-`mesprit-lv-x-japanese-cry-from-mysterious-1st-edition` · checked 2026-12-16 · -
+`mesprit-lv-x-japanese-cry-from-mysterious-1st-edition` · checked 2026-12-19 · https://alt.xyz/itm/df08b4b3-c90f-4fbf-b07a-644ed5a4684b/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-10 at $838
-- **PSA 9**: 7 sales, newest 2026-10-30 at $200
-- **PSA 8**: 2 sales, newest 2026-10-08 at $110
+- **PSA 10**: 16 sales, newest 2026-12-10 at $838
+- **PSA 9**: 15 sales, newest 2026-12-17 at $125
+- **PSA 8**: 11 sales, newest 2026-10-08 at $200
+- **PSA 7**: 6 sales, newest 2026-12-16 at $92
 - **PSA 6**: 1 sale, newest 2026-10-04 at $61
+- **CGC 10**: 5 sales, newest 2026-06-15 at $160
+- **CGC 9**: 4 sales, newest 2026-02-21 at $50
+- **CGC 8.5**: 1 sale, newest 2026-12-13 at $40
+- **CGC 5**: 1 sale, newest 2026-10-13 at $45
+- **CGC 6.5**: 2 sales, newest 2026-07-11 at $25
+- **CGC Authentic**: 1 sale, newest 2025-08-04 at $14
+- **CGC Pristine 10**: 2 sales, newest 2026-10-14 at $1,100
 
 ## 2008 Pokémon Cry From the Mysterious Japanese 1st Edition Gliscor #264
 `gliscor-japanese-cry-from-mysterious-1st-edition-264` · checked 2026-12-17 · https://alt.xyz/itm/530e193a-8bec-40e6-b398-bb449b79cc0b/sold
@@ -58681,10 +58689,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 2 sales, newest 2025-09-14 at $20
 
 ## 2008 World Championship Decks English Bliss Control Paul Atanassov Chansey
-`chansey-world-championship-decks` · checked 2026-12-16 · -
+`chansey-world-championship-decks` · checked 2026-12-19 · https://alt.xyz/itm/402b2757-4f26-464a-8bc4-d7d8ac9d9a39/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-10 at $1,500
-- **PSA 9**: 1 sale, newest 2026-11-22 at $100
+- **PSA 10**: 4 sales, newest 2026-10-10 at $1,500
+- **PSA 9**: 4 sales, newest 2026-11-22 at $100
+- **CGC 10**: 1 sale, newest 2025-02-09 at $29
+- **CGC 9**: 2 sales, newest 2026-08-11 at $26
 
 ## 2009 Advent of Arceus - Pt4 Japanese Holo Zapdos G #33
 `zapdos-g-japanese-advent-of-arceus-holo-33` · checked 2026-12-17 · https://alt.xyz/itm/8832c95b-8bd6-4c49-b15d-815187b03a42/sold
