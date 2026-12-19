@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 373197 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 373292 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -72429,13 +72429,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2025-11-04 at $70
 
 ## 2010 Pokémon Pikachu World Promo Japanese Pikachu
-`pikachu-japanese-world-promo` · checked 2026-12-17 · https://alt.xyz/itm/823bd112-fed4-4b4a-a5ac-b58106f235f2/sold
+`pikachu-japanese-world-promo` · checked 2026-12-20 · https://alt.xyz/itm/823bd112-fed4-4b4a-a5ac-b58106f235f2/sold, https://alt.xyz/itm/8afcbc02-8688-4ed5-a538-dbfcd4b0b5b7/sold
 
-- **PSA 10**: 9 sales, newest 2026-11-22 at $2,340
-- **PSA 9**: 3 sales, newest 2026-12-12 at $618
-- **PSA 7**: 1 sale, newest 2026-10-11 at $275
-- **BGS 10**: 1 sale, newest 2026-10-11 at $2,274
-- **BGS 9.5**: 2 sales, newest 2026-10-24 at $960
+- **PSA 10**: 14 sales, newest 2026-10-23 at $4,400
+- **PSA 9**: 15 sales, newest 2026-11-11 at $532
+- **PSA 8**: 16 sales, newest 2026-10-11 at $470
+- **PSA 7**: 15 sales, newest 2026-05-26 at $225
+- **PSA 6**: 11 sales, newest 2026-10-06 at $270
+- **PSA 5**: 8 sales, newest 2026-11-05 at $100
+- **PSA 4**: 4 sales, newest 2026-04-10 at $44
+- **PSA 1**: 1 sale, newest 2026-05-27 at $395
+- **CGC 10**: 2 sales, newest 2025-09-14 at $252
+- **CGC 9.5**: 2 sales, newest 2025-09-28 at $91
+- **CGC 9**: 2 sales, newest 2026-11-15 at $305
+- **CGC 8.5**: 7 sales, newest 2026-08-02 at $300
+- **CGC 8**: 1 sale, newest 2025-06-01 at $42
+- **CGC 7**: 1 sale, newest 2026-10-24 at $125
+- **BGS 8.5**: 2 sales, newest 2023-06-05 at $61
+- **CGC 4.5**: 1 sale, newest 2026-08-02 at $26
+- **CGC 5**: 1 sale, newest 2026-11-06 at $82
+- **CGC 6**: 1 sale, newest 2026-09-02 at $180
+- **CGC 7.5**: 5 sales, newest 2026-12-14 at $275
+- **CGC Pristine 10**: 1 sale, newest 2025-10-12 at $1,200
+- **PSA 8.5**: 1 sale, newest 2026-04-16 at $301
 
 ## 2010 Pokémon Promo Challenge Battle Winner Japanese Lapras #058LP
 `lapras-japanese-challenge-battle-winner-promo-58` · checked 2026-12-18 · https://alt.xyz/itm/a6d570c8-6b97-454e-8592-87b3d70f94ba/sold, https://alt.xyz/itm/7c5184d7-9d29-4491-8867-f2716d8f2315/sold

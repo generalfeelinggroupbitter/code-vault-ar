@@ -10211,3 +10211,4 @@ tyranitar-unleashed-holo-88 | MACHINE-FAIL | 2026-12-20 | no exact match in Alt 
 dialga-japanese-legendary-present-campaign-promo-holo-74 | MACHINE-FAIL | 2026-12-20 | no exact match in Alt search; Alt showed: 2010 Pokemon Legendary Promo Japanese Holo Dialga #074 (x3)
 porygon-star-triumphant-promo-holo-hgss22 | ONEREAD-DONE | 2026-12-20 | replaced 20 sales (last 12 months + Alt's span per grade) with 86 from Alt; pop 22 grades
 pichu-heart-gold-soul-silver-staff-prerelease-holo-28 | ONEREAD-DONE | 2026-12-20 | replaced 14 sales (last 12 months + Alt's span per grade) with 52 from Alt; pop 19 grades
+pikachu-japanese-world-promo | ONEREAD-DONE | 2026-12-20 | replaced 16 sales (last 12 months + Alt's span per grade) with 111 from Alt; pop 29 grades
