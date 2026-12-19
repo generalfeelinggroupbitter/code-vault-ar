@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 373628 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 373727 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -69977,13 +69977,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 2 sales, newest 2026-11-25 at $25
 
 ## 2010 Pokémon Heartgold and Soulsilver Undaunted Italian Holo Pikachu
-`pikachu-undaunted-italian-holo` · checked 2026-12-17 · https://alt.xyz/itm/1870c288-135e-4b4f-b1a6-3ed09574ed8e/sold
+`pikachu-undaunted-italian-holo` · checked 2026-12-20 · https://alt.xyz/itm/1870c288-135e-4b4f-b1a6-3ed09574ed8e/sold, https://alt.xyz/itm/5293d582-6e55-4bf7-9eab-334d8ba14517/sold
 
-- **PSA 10**: 12 sales, newest 2026-12-10 at $455
-- **PSA 9**: 1 sale, newest 2026-11-14 at $545
-- **CGC 10**: 2 sales, newest 2026-11-15 at $150
-- **CGC 8**: 1 sale, newest 2026-09-23 at $112
-- **CGC 7.5**: 1 sale, newest 2026-10-11 at $91
+- **PSA 10**: 16 sales, newest 2026-12-10 at $455
+- **PSA 9**: 15 sales, newest 2026-11-14 at $545
+- **PSA 8**: 8 sales, newest 2026-06-21 at $191
+- **PSA 7**: 5 sales, newest 2025-10-30 at $80
+- **PSA 6**: 8 sales, newest 2026-01-31 at $89
+- **PSA 5**: 9 sales, newest 2026-04-12 at $100
+- **PSA 4**: 3 sales, newest 2026-01-24 at $41
+- **CGC 10**: 10 sales, newest 2026-11-15 at $150
+- **CGC 8.5**: 3 sales, newest 2025-06-27 at $32
+- **CGC 8**: 2 sales, newest 2026-09-23 at $112
+- **CGC 6.5**: 1 sale, newest 2025-12-21 at $38
+- **CGC 7.5**: 2 sales, newest 2026-10-11 at $91
+- **CGC Authentic**: 1 sale, newest 2025-08-04 at $55
+- **CGC Pristine 10**: 9 sales, newest 2026-08-25 at $436
+- **PSA Authentic**: 2 sales, newest 2022-11-21 at $525
 
 ## 2010 Pokémon Heartgold and Soulsilver Undaunted Jolteon #28
 `jolteon-undaunted-28` · checked 2026-12-19 · https://alt.xyz/itm/bd63c8b9-370a-46fb-9b45-952858752a19/sold, https://alt.xyz/itm/e2559353-c29f-4727-913f-62dd189989dd/sold
@@ -73746,10 +73756,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 2 sales, newest 2025-09-07 at $16
 
 ## 2010 World Championship Decks English Happy Luck Mychael Bryan Gyarados #19
-`gyarados-world-championship-decks-19` · checked 2026-12-17 · https://alt.xyz/itm/27656feb-0fa9-4194-9c60-0d4134ae7c2b/sold
+`gyarados-world-championship-decks-19` · checked 2026-12-20 · https://alt.xyz/itm/27656feb-0fa9-4194-9c60-0d4134ae7c2b/sold, https://alt.xyz/itm/9a2ea442-b86e-43d8-8f63-21d8cbebdacb/sold
 
-- **PSA 10**: 1 sale, newest 2026-09-20 at $690
-- **PSA 9**: 1 sale, newest 2026-11-01 at $118
+- **PSA 10**: 10 sales, newest 2026-09-20 at $690
+- **PSA 9**: 7 sales, newest 2026-11-01 at $118
+- **PSA 8**: 1 sale, newest 2025-08-08 at $400
+- **PSA 3**: 1 sale, newest 2026-07-19 at $55
+- **CGC 10**: 2 sales, newest 2026-03-08 at $82
+- **CGC 9**: 3 sales, newest 2026-06-21 at $22
 
 ## 2011 Pokémon HeartGold & SoulSilver Call of Legends Raikou #SL9 Holo
 `raikou-call-of-legends-sl9-holo` · checked 2026-12-16 · https://alt.xyz/itm/25c5cee6-ec48-4c90-9c6b-f16d4b0eea59/sold
