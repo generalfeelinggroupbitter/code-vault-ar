@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 372814 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 372826 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -57951,9 +57951,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-02-08 at $50
 
 ## 2008 Pokémon Japanese Infernape Half Deck 1st Edition Rapidash 4 #1
-`rapidash-4-japanese-infernape-half-deck-1st-edition-1` · checked 2026-12-16 · -
+`rapidash-4-japanese-infernape-half-deck-1st-edition-1` · checked 2026-12-20 · https://alt.xyz/itm/456abdb6-bc7f-4128-b770-4dd361fd52f9/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-13 at $99
+- **CGC 10**: 3 sales, newest 2026-12-06 at $30
+- **CGC 9**: 4 sales, newest 2026-11-22 at $17
+- **CGC Pristine 10**: 1 sale, newest 2025-11-30 at $30
 
 ## 2008 Pokémon Japanese Infernape Half Deck Infernape 4 #3
 `infernape-4-japanese-half-deck-3` · checked 2026-12-16 · https://alt.xyz/itm/a09fd10b-0d18-4396-8531-9638056279a5/sold
@@ -60823,10 +60825,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 7 sales, newest 2026-10-08 at $1,050
 
 ## 2009 Pokémon Garchomp Half Deck Japanese Holo Garchomp Lv X #007
-`garchomp-lv-x-japanese-half-deck-holo-7` · checked 2026-12-16 · -
+`garchomp-lv-x-japanese-half-deck-holo-7` · checked 2026-12-20 · https://alt.xyz/itm/a6e80eb6-8649-4450-86d3-e9acf5bc6d76/sold
 
-- **PSA 10**: 5 sales, newest 2026-10-16 at $1,399
-- **PSA 9**: 1 sale, newest 2026-11-25 at $540
+- **CGC 10**: 3 sales, newest 2026-05-20 at $510
+- **CGC 9.5**: 1 sale, newest 2025-06-20 at $38
+- **CGC 9**: 1 sale, newest 2026-04-22 at $65
+- **CGC 8.5**: 4 sales, newest 2026-11-14 at $114
+- **CGC 6.5**: 1 sale, newest 2026-09-19 at $40
+- **CGC 7.5**: 2 sales, newest 2025-11-16 at $31
 
 ## 2009 Pokémon Heart Gold Collection Japanese Darkness Energy
 `darkness-energy-japanese-heart-gold-collection` · checked 2026-12-17 · https://alt.xyz/itm/dac14bdc-15da-4c39-b12e-192e11a9bfa0/sold
