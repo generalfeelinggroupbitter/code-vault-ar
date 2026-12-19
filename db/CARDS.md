@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 370501 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 370639 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -69100,19 +69100,33 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 4 sales, newest 2026-08-12 at $450
 
 ## 2010 Pokémon Heartgold and Soulsilver Triumphant Holo Dialga/Palkia Legend #102
-`dialga-palkia-legend-triumphant-holo-102` · checked 2026-12-17 · https://alt.xyz/itm/52899248-684a-47fa-9d37-58564c0247f9/sold
+`dialga-palkia-legend-triumphant-holo-102` · checked 2026-12-19 · https://alt.xyz/itm/52899248-684a-47fa-9d37-58564c0247f9/sold, https://alt.xyz/itm/69fc4307-eb62-438e-bc6c-e81622b74cea/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-28 at $9,000
-- **PSA 9**: 10 sales, newest 2026-11-29 at $376
-- **PSA 8**: 7 sales, newest 2026-12-14 at $235
-- **PSA 7**: 3 sales, newest 2026-12-16 at $126
-- **PSA 6**: 3 sales, newest 2026-11-13 at $82
-- **PSA 5**: 1 sale, newest 2026-10-06 at $130
-- **CGC 9**: 3 sales, newest 2026-12-14 at $153
-- **CGC 8.5**: 2 sales, newest 2026-10-03 at $199
-- **CGC 8**: 1 sale, newest 2026-11-15 at $78
+- **PSA 10**: 16 sales, newest 2026-10-28 at $9,000
+- **PSA 9**: 15 sales, newest 2026-11-29 at $376
+- **PSA 8**: 14 sales, newest 2026-12-14 at $235
+- **PSA 7**: 16 sales, newest 2026-12-16 at $126
+- **PSA 6**: 11 sales, newest 2026-11-13 at $82
+- **PSA 5**: 5 sales, newest 2026-10-06 at $130
+- **PSA 4**: 2 sales, newest 2026-08-24 at $50
+- **PSA 3**: 1 sale, newest 2024-11-14 at $28
+- **PSA 2**: 1 sale, newest 2026-09-06 at $90
+- **CGC 10**: 1 sale, newest 2025-04-02 at $180
+- **CGC 9.5**: 3 sales, newest 2026-03-12 at $225
+- **CGC 9**: 16 sales, newest 2026-12-14 at $153
+- **CGC 8.5**: 12 sales, newest 2026-10-03 at $199
+- **CGC 8**: 3 sales, newest 2026-11-15 at $78
+- **BGS 9.5**: 1 sale, newest 2024-06-30 at $74
+- **BGS 9**: 1 sale, newest 2024-05-19 at $48
+- **BGS 8.5**: 1 sale, newest 2024-05-19 at $29
+- **BGS 6.5**: 1 sale, newest 2026-09-14 at $90
 - **BGS 7**: 1 sale, newest 2026-10-17 at $62
 - **CGC 5.5**: 1 sale, newest 2026-10-18 at $76
+- **CGC 6**: 1 sale, newest 2025-02-19 at $22
+- **CGC 7.5**: 3 sales, newest 2026-08-30 at $94
+- **CGC Authentic**: 2 sales, newest 2026-09-13 at $180
+- **CGC Pristine 10**: 2 sales, newest 2026-07-19 at $2,100
+- **PSA 8.5**: 2 sales, newest 2026-05-05 at $170
 
 ## 2010 Pokémon Heartgold and Soulsilver Triumphant Holo Nidoking #6
 `nidoking-triumphant-holo-6` · checked 2026-12-18 · https://alt.xyz/itm/b9425b4e-030f-423b-a2c9-9d158a8cbd2a/sold, https://alt.xyz/itm/d02e6dc9-6bbd-4000-8503-21e2d8e211f4/sold, https://alt.xyz/itm/585d65f9-63ee-4d87-b7d1-204417343c29/sold
@@ -70934,12 +70948,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2025-04-06 at $7
 
 ## 2010 Pokémon Hs Unleashed Promos Blastoise #13b95
-`blastoise-hs-unleashed-promo-13b95` · checked 2026-12-17 · https://alt.xyz/itm/ba1f98d0-58b9-4279-adcc-3ab28c97aeef/sold
+`blastoise-hs-unleashed-promo-13b95` · checked 2026-12-19 · https://alt.xyz/itm/ba1f98d0-58b9-4279-adcc-3ab28c97aeef/sold, https://alt.xyz/itm/166b4423-2c19-462e-b824-2f60c904577a/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-29 at $8,540
-- **PSA 9**: 3 sales, newest 2026-10-21 at $2,922
-- **PSA 8**: 1 sale, newest 2026-10-25 at $988
-- **PSA 7**: 2 sales, newest 2026-11-05 at $975
+- **PSA 10**: 4 sales, newest 2026-11-29 at $8,540
+- **PSA 9**: 15 sales, newest 2026-10-21 at $2,922
+- **PSA 8**: 16 sales, newest 2026-10-25 at $988
+- **PSA 7**: 11 sales, newest 2026-11-05 at $975
+- **PSA 6**: 1 sale, newest 2026-07-09 at $439
+- **BGS 9**: 1 sale, newest 2024-10-06 at $210
+- **BGS 8.5**: 1 sale, newest 2022-04-28 at $380
 
 ## 2010 Pokémon Hs Unleashed Promos Crobat #1495
 `crobat-hs-unleashed-promo-1495` · checked 2026-12-18 · https://alt.xyz/itm/8ca775aa-8177-4b95-977e-f8f18f291401/sold, https://alt.xyz/itm/a93e0a0a-098f-4abe-9a62-d5e66286c9df/sold

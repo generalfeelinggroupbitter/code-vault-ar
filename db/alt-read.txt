@@ -9877,3 +9877,5 @@ dialga-japanese-mewtwo-lv-collection-pack-10 | MACHINE-FAIL | 2026-12-19 | no ex
 umbreon-japanese-legend-promo-54 | MACHINE-FAIL | 2026-12-19 | no exact match in Alt search; Alt showed: nothing
 tyranitar-unleashed-holo-88 | MACHINE-FAIL | 2026-12-19 | no exact match in Alt search; Alt showed: nothing
 pichu-promo-prerelease-holo-28 | MACHINE-FAIL | 2026-12-19 | no exact match in Alt search; Alt showed: nothing
+blastoise-hs-unleashed-promo-13b95 | ONEREAD-DONE | 2026-12-19 | replaced 8 sales (last 12 months + Alt's span per grade) with 49 from Alt; pop 11 grades
+dialga-palkia-legend-triumphant-holo-102 | ONEREAD-DONE | 2026-12-19 | replaced 35 sales (last 12 months + Alt's span per grade) with 132 from Alt; pop 34 grades
