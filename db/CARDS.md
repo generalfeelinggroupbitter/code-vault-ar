@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 369796 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 369860 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -58848,9 +58848,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 5 sales, newest 2026-11-18 at $350
 
 ## 2009 Beat of the Frontier - Pt3 Japanese Holo 1st Edition Swampert #29
-`swampert-japanese-beat-of-frontier-1st-edition-holo-29` · checked 2026-12-16 · -
+`swampert-japanese-beat-of-frontier-1st-edition-holo-29` · checked 2026-12-19 · https://alt.xyz/itm/3d6fac70-68b1-43e9-aacf-ae29e7cb74c7/sold
 
-- **PSA 10**: 11 sales, newest 2026-10-29 at $741
+- **PSA 10**: 15 sales, newest 2026-10-29 at $741
+- **PSA 9**: 16 sales, newest 2026-10-11 at $114
+- **PSA 8**: 7 sales, newest 2026-12-05 at $60
+- **PSA 6**: 2 sales, newest 2025-08-29 at $13
+- **PSA 5**: 1 sale, newest 2024-07-07 at $25
+- **PSA 4**: 2 sales, newest 2026-09-09 at $25
+- **PSA 2**: 1 sale, newest 2025-07-04 at $15
+- **CGC 10**: 6 sales, newest 2026-12-13 at $91
+- **CGC 9.5**: 1 sale, newest 2025-04-06 at $19
+- **CGC 9**: 4 sales, newest 2026-12-06 at $29
+- **CGC 8.5**: 1 sale, newest 2025-07-20 at $18
+- **CGC 8**: 2 sales, newest 2026-10-04 at $17
+- **CGC 5.5**: 1 sale, newest 2024-02-05 at $5
+- **CGC 6**: 1 sale, newest 2026-07-19 at $13
+- **CGC 7.5**: 2 sales, newest 2026-08-23 at $11
+- **CGC Pristine 10**: 7 sales, newest 2026-10-17 at $400
 
 ## 2009 Beat of the Frontier - Pt3 Japanese Holo Electivire Fb Lv X #39
 `electivire-fb-lv-x-japanese-beat-of-frontier-holo-39` · checked 2026-12-17 · https://alt.xyz/itm/cfa2d57b-6f44-4eba-807f-c272a1bd12a7/sold
@@ -58980,9 +58995,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 2 sales, newest 2026-10-21 at $200
 
 ## 2009 Platinum Promos Japanese Pokémon Center 10th Anniversary Squirtle #9
-`squirtle-japanese-platinum-promo-9` · checked 2026-12-16 · -
+`squirtle-japanese-platinum-promo-9` · checked 2026-12-19 · https://alt.xyz/itm/a4729f8f-0d72-401b-994b-b1edb4b6125e/sold
 
-- **CGC 10**: 2 sales, newest 2026-11-08 at $1,230
+- **CGC 10**: 3 sales, newest 2026-11-08 at $1,230
+- **CGC 9**: 2 sales, newest 2026-07-19 at $442
+- **CGC 8**: 1 sale, newest 2026-12-18 at $194
+- **CGC 5.5**: 2 sales, newest 2026-11-08 at $189
 
 ## 2009 Pokémon Advent of Arceus Japanese 1st Edition Gengar #42
 `gengar-japanese-advent-of-arceus-1st-edition-42` · checked 2026-12-17 · https://alt.xyz/itm/15b76108-8d28-4f53-88d7-bcb6e983fe92/sold

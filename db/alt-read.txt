@@ -9834,3 +9834,5 @@ pikachu-japanese-collection-1st-edition-reverse-holo-32 | MACHINE-FAIL | 2026-12
 bellossom-japanese-wind-from-the-sea-holo-20 | MACHINE-RETRY | 2026-12-19 | owner 14:51: manager checked by hand on Alt, the Unlimited card is filed as '2002 Pokemon Wind From the Sea Japanese Holo Bellossom #20' (1 sale, CGC 8.5); read again
 ampharos-japanese-legend-collection-1st-edition-reverse-holo-34 | ONEREAD-DONE | 2026-12-19 | replaced 6 sales (last 12 months + Alt's span per grade) with 30 from Alt; pop 14 grades
 blastoise-platinum-holo-2 | ONEREAD-DONE | 2026-12-19 | replaced 11 sales (last 12 months + Alt's span per grade) with 132 from Alt; pop 33 grades
+squirtle-japanese-platinum-promo-9 | ONEREAD-DONE | 2026-12-19 | replaced 2 sales (last 12 months + Alt's span per grade) with 8 from Alt; pop 13 grades
+swampert-japanese-beat-of-frontier-1st-edition-holo-29 | ONEREAD-DONE | 2026-12-19 | replaced 11 sales (last 12 months + Alt's span per grade) with 69 from Alt; pop 22 grades
