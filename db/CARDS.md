@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 368643 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 368718 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -50139,10 +50139,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-10-20 at $500
 
 ## 2008 Galactic's Conquest - Pt1 Japanese Holo Electabuzz #95
-`electabuzz-japanese-galactics-conquest-holo-95` · checked 2026-12-16 · -
+`electabuzz-japanese-galactics-conquest-holo-95` · checked 2026-12-19 · https://alt.xyz/itm/bd30c4cc-601c-4d83-84b3-d5d60a15c67a/sold
 
-- **PSA 9**: 1 sale, newest 2026-11-18 at $140
-- **PSA 8**: 1 sale, newest 2026-11-04 at $65
+- **PSA 10**: 5 sales, newest 2025-09-07 at $252
+- **PSA 9**: 12 sales, newest 2026-11-18 at $140
+- **PSA 8**: 5 sales, newest 2026-11-04 at $65
+- **CGC 9**: 1 sale, newest 2025-03-29 at $18
+- **CGC 7.5**: 1 sale, newest 2025-09-07 at $19
 
 ## 2008 Great Encounters English Reverse Holo Igglybuff #70
 `igglybuff-great-encounters-reverse-holo-70` · checked 2026-12-16 · -
@@ -55276,10 +55279,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-11-01 at $108
 
 ## 2008 Pokémon Diamond and Pearl Stormfront Holo Lumineon #4
-`lumineon-stormfront-holo-4` · checked 2026-12-16 · -
+`lumineon-stormfront-holo-4` · checked 2026-12-19 · https://alt.xyz/itm/8fcaf491-503b-41ea-9061-49d8da8d2757/sold
 
-- **PSA 9**: 1 sale, newest 2026-09-22 at $134
-- **PSA 8**: 2 sales, newest 2026-10-29 at $86
+- **PSA 10**: 1 sale, newest 2022-11-06 at $500
+- **PSA 9**: 15 sales, newest 2026-09-22 at $134
+- **PSA 8**: 16 sales, newest 2026-10-29 at $86
+- **PSA 7**: 5 sales, newest 2026-08-20 at $34
+- **PSA 6**: 2 sales, newest 2026-05-22 at $17
+- **CGC 10**: 3 sales, newest 2026-06-27 at $100
+- **CGC 9.5**: 2 sales, newest 2026-11-26 at $23
+- **CGC 9**: 7 sales, newest 2026-10-10 at $49
+- **CGC 8.5**: 1 sale, newest 2026-10-14 at $40
+- **CGC 6**: 1 sale, newest 2025-05-05 at $8
+- **CGC 7.5**: 1 sale, newest 2026-04-09 at $12
+- **CGC Pristine 10**: 2 sales, newest 2025-09-29 at $325
 
 ## 2008 Pokémon Diamond and Pearl Stormfront Holo Magnezone #5
 `magnezone-stormfront-holo-5` · checked 2026-12-16 · https://alt.xyz/itm/b695df8b-454d-4258-948c-368237a2cb71/sold
