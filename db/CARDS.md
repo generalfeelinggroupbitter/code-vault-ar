@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 373581 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 373628 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -66612,11 +66612,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 4 sales, newest 2026-12-10 at $95
 
 ## 2010 Black Star Promos - Heartgold & Soulsilver English Cracked Ice Holo Call of Legends 3-Pack Blister Hitmonlee #HGSS25
-`hitmonlee-star-promo-cracked-ice-holo-hgss25` · checked 2026-12-17 · https://alt.xyz/itm/e1436f40-4928-4032-ae20-483a1dd2245f/sold
+`hitmonlee-star-promo-cracked-ice-holo-hgss25` · checked 2026-12-20 · https://alt.xyz/itm/e1436f40-4928-4032-ae20-483a1dd2245f/sold, https://alt.xyz/itm/0e7b8d31-ef91-4f4a-962c-bcef7a398e83/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-12 at $750
-- **PSA 8**: 1 sale, newest 2026-09-25 at $160
-- **PSA 7**: 2 sales, newest 2026-10-27 at $250
+- **PSA 9**: 6 sales, newest 2026-10-12 at $750
+- **PSA 8**: 7 sales, newest 2026-09-25 at $160
+- **PSA 7**: 3 sales, newest 2026-10-27 at $250
+- **PSA 6**: 1 sale, newest 2026-12-15 at $27
+- **PSA 5**: 1 sale, newest 2025-06-26 at $12
+- **CGC 8**: 1 sale, newest 2026-02-06 at $7
+- **CGC 4.5**: 2 sales, newest 2026-12-13 at $14
 
 ## 2010 Black Star Promos - Heartgold & Soulsilver English Holo Undaunted Blisters Lapras #HGSS14
 `lapras-star-promo-holo-hgss14` · checked 2026-12-19 · https://alt.xyz/itm/43fd30fe-0902-46e8-9ee3-ac66526c18c9/sold, https://alt.xyz/itm/c9a936f6-2b53-4cd8-b792-7efce2610a8f/sold
@@ -71891,12 +71895,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1**: 1 sale, newest 2026-07-07 at $100
 
 ## 2010 Pokémon Japanese Reviving Legends Reverse Holo 1st Edition Burned Tower #078
-`burned-tower-japanese-reviving-legends-1st-edition-reverse-holo-78` · checked 2026-12-17 · https://alt.xyz/itm/4200271f-d3d6-47cc-be7a-cde5242c62e8/sold
+`burned-tower-japanese-reviving-legends-1st-edition-reverse-holo-78` · checked 2026-12-20 · https://alt.xyz/itm/4200271f-d3d6-47cc-be7a-cde5242c62e8/sold, https://alt.xyz/itm/a9da061c-7afa-4410-9334-2d7b6bea0314/sold
 
-- **PSA 10**: 1 sale, newest 2026-09-30 at $1,000
-- **PSA 9**: 2 sales, newest 2026-11-25 at $71
-- **PSA 8**: 1 sale, newest 2026-11-14 at $108
-- **PSA 7**: 1 sale, newest 2026-11-22 at $99
+- **PSA 10**: 12 sales, newest 2026-09-30 at $1,000
+- **PSA 9**: 13 sales, newest 2026-12-17 at $81
+- **PSA 8**: 5 sales, newest 2026-11-14 at $108
+- **PSA 7**: 2 sales, newest 2026-11-22 at $99
+- **PSA 6**: 1 sale, newest 2025-06-07 at $2
+- **CGC 9**: 2 sales, newest 2026-07-05 at $82
 - **BGS 9.5**: 1 sale, newest 2026-10-01 at $396
 
 ## 2010 Pokémon Japanese Reviving Legends Unlimited Tyranitar #44 Super Rare
