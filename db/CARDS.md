@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 372492 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 372624 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -41803,10 +41803,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 2 sales, newest 2026-11-08 at $6
 
 ## 2005 Pokémon POP Series 2 Pidgeot #2 Holo
-`pidgeot-pop-series-2-holo-2` · checked 2026-12-05 · -
+`pidgeot-pop-series-2-holo-2` · checked 2026-12-19 · https://alt.xyz/itm/893d3b8c-f01c-4703-a76b-3ab86b676604/sold
 
-- **PSA 10**: 1 sale, newest 2026-03-29 at $2,550
-- **PSA 9**: 1 sale, newest 2026-11-02 at $210
+- **PSA 10**: 11 sales, newest 2026-09-10 at $4,000
+- **PSA 9**: 16 sales, newest 2026-10-29 at $350
+- **PSA 8**: 14 sales, newest 2026-07-23 at $40
+- **PSA 7**: 16 sales, newest 2026-08-10 at $40
+- **PSA 6**: 5 sales, newest 2026-10-04 at $52
+- **PSA 4**: 1 sale, newest 2024-03-28 at $6
+- **PSA 1**: 1 sale, newest 2024-09-14 at $10
+- **CGC 10**: 2 sales, newest 2026-11-07 at $305
+- **CGC 9.5**: 2 sales, newest 2025-04-21 at $45
+- **CGC 9**: 2 sales, newest 2026-09-29 at $70
+- **CGC 8.5**: 8 sales, newest 2026-11-08 at $90
+- **CGC 8**: 3 sales, newest 2025-09-09 at $6
+- **CGC 5.5**: 3 sales, newest 2025-12-14 at $8
+- **CGC 6**: 3 sales, newest 2026-06-23 at $16
+- **CGC 6.5**: 1 sale, newest 2025-10-02 at $36
+- **CGC 7.5**: 3 sales, newest 2026-10-02 at $30
+- **CGC Authentic**: 6 sales, newest 2026-11-09 at $25
 
 ## 2005 Pokémon POP Series 2 Raikou #3 Holo
 `raikou-pop-series-2-holo-3` · checked 2026-12-16 · https://alt.xyz/itm/508bce51-9a19-4184-aca6-5232c0113f4b/sold
@@ -47079,14 +47094,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-08-03 at $148
 
 ## 2007 Pokémon Diamond & Pearl #13 Roserade Holo
-`roserade-diamond-pearl-holo-13` · checked 2026-12-08 · -
+`roserade-diamond-pearl-holo-13` · checked 2026-12-19 · https://alt.xyz/itm/a55af28b-0ff6-4eec-8b52-27cd7cdd68b4/sold
 
-- **PSA 9**: 4 sales, newest 2026-10-25 at $576
-- **PSA 8**: 4 sales, newest 2026-10-01 at $65
-- **CGC 9.5**: 1 sale, newest 2026-10-04 at $75
-- **CGC 9**: 1 sale, newest 2026-05-24 at $50
+- **PSA 9**: 16 sales, newest 2026-12-07 at $365
+- **PSA 8**: 7 sales, newest 2026-10-01 at $65
+- **PSA 7**: 6 sales, newest 2026-11-01 at $50
+- **PSA 6**: 1 sale, newest 2024-01-17 at $17
+- **PSA 5**: 1 sale, newest 2026-04-12 at $17
+- **PSA 3**: 1 sale, newest 2025-09-18 at $9
+- **PSA 1**: 1 sale, newest 2026-10-18 at $23
+- **CGC 10**: 1 sale, newest 2025-06-03 at $99
+- **CGC 9.5**: 2 sales, newest 2026-10-04 at $75
+- **CGC 9**: 2 sales, newest 2026-05-24 at $50
 - **CGC 8.5**: 2 sales, newest 2026-10-14 at $35
 - **CGC 8**: 1 sale, newest 2026-01-31 at $1
+- **CGC 7**: 2 sales, newest 2026-09-12 at $18
+- **BGS 8.5**: 1 sale, newest 2025-03-23 at $26
+- **CGC 4.5**: 1 sale, newest 2025-05-04 at $5
+- **CGC 5.5**: 1 sale, newest 2026-09-13 at $8
+- **CGC 6**: 1 sale, newest 2025-08-24 at $6
+- **CGC 6.5**: 1 sale, newest 2026-02-01 at $8
+- **CGC Authentic**: 1 sale, newest 2026-08-02 at $70
+- **CGC Pristine 10**: 1 sale, newest 2026-08-23 at $3,960
 
 ## 2007 Pokémon Diamond & Pearl #14 Shiftry Holo
 `shiftry-diamond-pearl-holo-14` · checked 2026-12-12 · https://alt.xyz/itm/c6d1b36d-6b0c-42d9-8eea-264c84efc01b/sold
