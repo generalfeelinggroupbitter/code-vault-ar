@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 372964 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 373036 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -59046,9 +59046,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8**: 1 sale, newest 2026-04-18 at $118
 
 ## 2009 Beat of the Frontier - Pt3 Japanese Holo 1st Edition Absol G #64
-`absol-g-japanese-beat-of-frontier-1st-edition-holo-64` · checked 2026-12-16 · -
+`absol-g-japanese-beat-of-frontier-1st-edition-holo-64` · checked 2026-12-20 · https://alt.xyz/itm/960e8af0-9613-4d5c-ba99-04e93c501a2f/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-18 at $350
+- **PSA 10**: 15 sales, newest 2026-12-15 at $1,080
+- **PSA 9**: 16 sales, newest 2026-12-17 at $110
+- **PSA 8**: 8 sales, newest 2026-12-03 at $36
+- **PSA 6**: 1 sale, newest 2026-07-07 at $28
+- **CGC 10**: 4 sales, newest 2026-12-14 at $150
+- **CGC 9**: 5 sales, newest 2026-11-06 at $60
+- **CGC 8**: 1 sale, newest 2025-04-12 at $19
+- **CGC Pristine 10**: 3 sales, newest 2025-07-09 at $67
 
 ## 2009 Beat of the Frontier - Pt3 Japanese Holo 1st Edition Swampert #29
 `swampert-japanese-beat-of-frontier-1st-edition-holo-29` · checked 2026-12-19 · https://alt.xyz/itm/3d6fac70-68b1-43e9-aacf-ae29e7cb74c7/sold
@@ -59714,9 +59721,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-11-01 at $16
 
 ## 2009 Pokémon Arceus Lv. X Deck: Grass & Fire Arceus Holo #5
-`arceus-holo-lv-deck-grass-fire-holo-5` · checked 2026-12-16 · -
+`arceus-holo-lv-deck-grass-fire-holo-5` · checked 2026-12-20 · https://alt.xyz/itm/f284bf00-2b05-4273-9d28-b182c84fa800/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-06 at $312
+- **PSA 10**: 15 sales, newest 2026-11-06 at $312
+- **PSA 9**: 7 sales, newest 2026-05-20 at $75
+- **PSA 8**: 2 sales, newest 2026-09-08 at $85
+- **PSA 6**: 1 sale, newest 2024-02-29 at $10
+- **BGS 9.5**: 2 sales, newest 2024-06-02 at $20
 
 ## 2009 Pokémon Arceus Lv. X Light and Psychic Japanese Holo 1st Edition Arceus #3
 `arceus-japanese-lv-light-psychic-1st-edition-holo-3` · checked 2026-12-17 · https://alt.xyz/itm/1620964a-8188-4849-a857-925213f0bf2a/sold
