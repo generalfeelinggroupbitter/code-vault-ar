@@ -10228,3 +10228,5 @@ pikachu-undaunted-italian-holo | ONEREAD-DONE | 2026-12-20 | replaced 17 sales (
 gyarados-world-championship-decks-19 | ONEREAD-DONE | 2026-12-20 | replaced 2 sales (last 12 months + Alt's span per grade) with 24 from Alt; pop 14 grades
 eevee-japanese-card-game-legend-reviving-legends-1st-edition-reverse-holo-58 | ONEREAD-DONE | 2026-12-20 | replaced 2 sales (last 12 months + Alt's span per grade) with 34 from Alt; pop 10 grades
 celebi-zorua-japanese-promo | ONEREAD-DONE | 2026-12-20 | replaced 3 sales (last 12 months + Alt's span per grade) with 40 from Alt; pop 7 grades
+blastoise-unleashed-promo-staff-prerelease-13 | ONEREAD-DONE | 2026-12-20 | replaced 2 sales (last 12 months + Alt's span per grade) with 9 from Alt; pop 7 grades
+porygon-legend-promo-77 | ONEREAD-DONE | 2026-12-20 | replaced 5 sales (last 12 months + Alt's span per grade) with 41 from Alt; pop 10 grades

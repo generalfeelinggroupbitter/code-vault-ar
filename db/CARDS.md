@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 373796 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 373839 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -72158,10 +72158,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-09-06 at $1,000
 
 ## 2010 Pokémon Legend Promos Get In Battle! Summer Vacation Battle Campaign Porygon #077LP
-`porygon-legend-promo-77` · checked 2026-12-17 · https://alt.xyz/itm/30e94807-b334-4bb6-99d5-8e26fe13ca7a/sold
+`porygon-legend-promo-77` · checked 2026-12-20 · https://alt.xyz/itm/30e94807-b334-4bb6-99d5-8e26fe13ca7a/sold, https://alt.xyz/itm/1f6f0626-0ab2-42b9-b391-4c9aceb499b5/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-01 at $386
-- **PSA 9**: 2 sales, newest 2026-11-19 at $155
+- **PSA 10**: 15 sales, newest 2026-11-01 at $386
+- **PSA 9**: 16 sales, newest 2026-11-19 at $155
+- **PSA 8**: 6 sales, newest 2026-12-06 at $42
+- **PSA 7**: 2 sales, newest 2024-06-09 at $8
 - **CGC 10**: 1 sale, newest 2026-12-11 at $130
 - **CGC 9**: 1 sale, newest 2026-11-25 at $70
 
@@ -73739,10 +73741,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 6**: 1 sale, newest 2023-04-05 at $16
 
 ## 2010 Unleashed English Unleashed Prerelease Promo Staff Blastoise #13
-`blastoise-unleashed-promo-staff-prerelease-13` · checked 2026-12-17 · https://alt.xyz/itm/ea70aa6a-f4a1-437e-845b-3216d86fbc49/sold
+`blastoise-unleashed-promo-staff-prerelease-13` · checked 2026-12-20 · https://alt.xyz/itm/ea70aa6a-f4a1-437e-845b-3216d86fbc49/sold, https://alt.xyz/itm/e5a4df31-4816-4232-b737-a9d8118d8b25/sold
 
+- **CGC 9**: 1 sale, newest 2024-08-26 at $200
 - **CGC 8.5**: 1 sale, newest 2026-10-04 at $540
-- **CGC 7.5**: 1 sale, newest 2026-10-18 at $444
+- **CGC 8**: 3 sales, newest 2026-10-25 at $660
+- **CGC 7.5**: 4 sales, newest 2026-10-18 at $444
 
 ## 2010 White Collection - Bw1 (White) Japanese Holo 1st Edition Zoroark Gx #37
 `zoroark-gx-japanese-collection-bw1-1st-edition-holo-37` · checked 2026-12-17 · https://alt.xyz/itm/4fe393c8-b0a5-42bb-9a31-93fdf1056ea8/sold
