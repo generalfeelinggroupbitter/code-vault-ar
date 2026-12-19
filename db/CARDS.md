@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 368420 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 368461 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -52423,11 +52423,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 5 sales, newest 2026-11-15 at $19
 
 ## 2008 Pokémon Diamond and Pearl Black Star Promo Raichu #DP21
-`raichu-star-promo-dp21` · checked 2026-12-16 · -
+`raichu-star-promo-dp21` · checked 2026-12-19 · https://alt.xyz/itm/ae73ec9a-834f-4090-b5cf-9211ba4c073e/sold
 
-- **PSA 8**: 2 sales, newest 2026-10-25 at $295
-- **PSA 7**: 1 sale, newest 2026-10-25 at $305
-- **PSA 5**: 1 sale, newest 2026-10-09 at $63
+- **PSA 10**: 4 sales, newest 2025-07-13 at $900
+- **PSA 9**: 8 sales, newest 2026-07-31 at $500
+- **PSA 8**: 14 sales, newest 2026-10-25 at $295
+- **PSA 7**: 10 sales, newest 2026-10-25 at $305
+- **PSA 6**: 2 sales, newest 2026-03-18 at $17
+- **PSA 5**: 4 sales, newest 2026-12-13 at $37
+- **PSA 3**: 1 sale, newest 2026-05-11 at $31
+- **BGS 8.5**: 1 sale, newest 2023-09-03 at $13
+- **PSA 1.5**: 1 sale, newest 2024-04-16 at $33
 
 ## 2008 Pokémon Diamond and Pearl Black Star Promo World '08 Staff Tropical Wind #DP25
 `tropical-wind-star-promo-staff-dp25` · checked 2026-12-16 · https://alt.xyz/itm/0c78eb99-1a91-4fd0-9ddd-ee027441fe84/sold
