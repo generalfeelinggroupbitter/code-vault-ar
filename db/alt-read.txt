@@ -9831,3 +9831,4 @@ drifblim-fb-supreme-victors-holo-3 | MACHINE-FAIL | 2026-12-19 | no exact match 
 arceus-platinum-holo-ar5 | MACHINE-FAIL | 2026-12-19 | no exact match in Alt search; Alt showed: 1999 Upper Deck Autographs Ken Griffey Jr #251 / 1997 Spx Silver Wayne Gretzky #30 / 2000 Fleer Showcase Ken Griffey Jr. #30
 gengar-arceus-reverse-holo-16 | MACHINE-FAIL | 2026-12-19 | no exact match in Alt search; Alt showed: nothing
 pikachu-japanese-collection-1st-edition-reverse-holo-32 | MACHINE-FAIL | 2026-12-19 | no exact match in Alt search; Alt showed: nothing
+bellossom-japanese-wind-from-the-sea-holo-20 | MACHINE-RETRY | 2026-12-19 | owner 14:51: manager checked by hand on Alt, the Unlimited card is filed as '2002 Pokemon Wind From the Sea Japanese Holo Bellossom #20' (1 sale, CGC 8.5); read again
