@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 371451 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 371458 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -66354,9 +66354,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-12-05 at $50
 
 ## 2010 Card Game Legend Lost Link Enhanced Expansion Pack Japanese Dratini #029
-`dratini-japanese-card-game-legend-lost-link-enhanced-expansion-pack-29` · checked 2026-12-17 · https://alt.xyz/itm/e88293cd-2a5a-4721-936d-43861badb574/sold
+`dratini-japanese-card-game-legend-lost-link-enhanced-expansion-pack-29` · checked 2026-12-19 · https://alt.xyz/itm/e88293cd-2a5a-4721-936d-43861badb574/sold, https://alt.xyz/itm/3b1f0057-91d0-4bb3-91be-9f9b4c6a78dd/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-03 at $175
+- **PSA 10**: 7 sales, newest 2026-12-03 at $175
+- **PSA 9**: 1 sale, newest 2024-04-07 at $10
+- **PSA 8**: 2 sales, newest 2026-09-18 at $14
+- **CGC 10**: 1 sale, newest 2025-03-30 at $19
+- **CGC 9**: 1 sale, newest 2025-02-16 at $7
 
 ## 2010 Card Game Legend Lost Link Enhanced Expansion Pack Japanese Haunter #014
 `haunter-japanese-card-game-legend-lost-link-enhanced-expansion-pack-14` · checked 2026-12-17 · https://alt.xyz/itm/7247e265-3d02-4d47-804f-a1f1d2f66675/sold
