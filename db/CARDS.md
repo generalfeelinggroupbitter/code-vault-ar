@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 372758 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 372814 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -50247,10 +50247,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2025-11-08 at $200
 
 ## 2008 Galactic's Conquest - Pt1 Japanese 1st Edition Gyarados G #28
-`gyarados-g-japanese-galactics-conquest-1st-edition-28` · checked 2026-12-16 · -
+`gyarados-g-japanese-galactics-conquest-1st-edition-28` · checked 2026-12-20 · https://alt.xyz/itm/8f18184b-d84c-4cd0-b534-71e4dfcd1737/sold
 
-- **PSA 9**: 2 sales, newest 2026-10-23 at $101
-- **PSA 8**: 1 sale, newest 2026-11-14 at $54
+- **PSA 10**: 9 sales, newest 2025-06-11 at $68
+- **PSA 9**: 13 sales, newest 2026-11-21 at $48
+- **PSA 8**: 6 sales, newest 2026-11-14 at $54
+- **PSA 7**: 2 sales, newest 2026-08-09 at $21
+- **PSA 5**: 1 sale, newest 2026-10-21 at $23
+- **PSA 3**: 1 sale, newest 2026-10-12 at $19
+- **CGC 9.5**: 1 sale, newest 2026-05-10 at $31
+- **CGC 9**: 3 sales, newest 2026-11-23 at $11
+- **CGC 8.5**: 4 sales, newest 2026-09-14 at $22
+- **CGC 8**: 1 sale, newest 2025-01-21 at $20
+- **CGC 7**: 1 sale, newest 2025-06-22 at $8
+- **CGC 6**: 1 sale, newest 2026-10-09 at $26
 
 ## 2008 Galactic's Conquest - Pt1 Japanese 1st Edition Swablu #78
 `swablu-japanese-galactics-conquest-1st-edition-78` · checked 2026-12-16 · https://alt.xyz/itm/fd108e6f-7a0b-4b9a-9706-81fcac477d95/sold
@@ -50339,10 +50349,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2025-09-07 at $19
 
 ## 2008 Great Encounters English Reverse Holo Igglybuff #70
-`igglybuff-great-encounters-reverse-holo-70` · checked 2026-12-16 · -
+`igglybuff-great-encounters-reverse-holo-70` · checked 2026-12-20 · https://alt.xyz/itm/da605752-8cc2-45a3-a1f9-21f779e9ae75/sold
 
-- **PSA 9**: 1 sale, newest 2026-11-15 at $508
+- **PSA 10**: 2 sales, newest 2025-04-17 at $150
+- **PSA 9**: 6 sales, newest 2026-11-15 at $508
 - **PSA 8**: 1 sale, newest 2026-10-29 at $128
+- **CGC 9.5**: 1 sale, newest 2025-08-24 at $10
+- **CGC 9**: 4 sales, newest 2026-03-17 at $22
+- **CGC Pristine 10**: 4 sales, newest 2026-07-19 at $294
 
 ## 2008 Great Encounters English Reverse Holo Pachirisu #5
 `pachirisu-great-encounters-reverse-holo-5` · checked 2026-12-17 · https://alt.xyz/itm/3fb364a1-567a-446d-bde3-4fbac3b7d660/sold

@@ -10167,3 +10167,5 @@ magmortar-japanese-clash-at-summit-l3-14 | MACHINE-RETRY | 2026-12-19 | owner 23
 politoed-reverse-foil-hs-unleashed-reverse-holo-7 | MACHINE-RETRY | 2026-12-19 | owner 23:10: two Miner bugs fixed (hand-checked Alt names now pass the item-page check; Lv.X / G / Fb / Jr. names searched by the Pokemon's real name); read again
 gliscor-lv-x-japanese-heatran-vs-regigigas-deck-kit-1st-edition-holo | ONEREAD-DONE | 2026-12-20 | replaced 2 sales (last 12 months + Alt's span per grade) with 19 from Alt; pop 16 grades
 gliscor-lv-x-heatran-vs-regigigas-deck-kit | ONEREAD-DONE | 2026-12-20 | replaced 2 sales (last 12 months + Alt's span per grade) with 47 from Alt; pop 20 grades
+igglybuff-great-encounters-reverse-holo-70 | ONEREAD-DONE | 2026-12-20 | replaced 2 sales (last 12 months + Alt's span per grade) with 18 from Alt; pop 11 grades
+gyarados-g-japanese-galactics-conquest-1st-edition-28 | ONEREAD-DONE | 2026-12-20 | replaced 3 sales (last 12 months + Alt's span per grade) with 43 from Alt; pop 18 grades
