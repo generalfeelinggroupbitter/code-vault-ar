@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 371235 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 371289 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -72871,11 +72871,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1**: 1 sale, newest 2026-11-25 at $153
 
 ## 2010 Reviving Legends - L2 Japanese Bottom Half Entei/Raikou Legend #64
-`entei-raikou-legend-japanese-reviving-legends-l2-64` · checked 2026-12-17 · https://alt.xyz/itm/66409e5a-62a9-4701-8216-9005a9b4fcea/sold
+`entei-raikou-legend-japanese-reviving-legends-l2-64` · checked 2026-12-19 · https://alt.xyz/itm/66409e5a-62a9-4701-8216-9005a9b4fcea/sold, https://alt.xyz/itm/a405bb92-86e8-4203-a0dc-fd4f606dce07/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-14 at $500
-- **PSA 9**: 1 sale, newest 2026-09-21 at $328
+- **PSA 10**: 5 sales, newest 2026-12-14 at $500
+- **PSA 9**: 9 sales, newest 2026-09-21 at $328
 - **PSA 8**: 2 sales, newest 2026-10-31 at $153
+- **PSA 1**: 1 sale, newest 2024-07-30 at $50
+- **CGC 9**: 1 sale, newest 2026-03-21 at $98
+- **CGC 7.5**: 2 sales, newest 2026-09-06 at $74
 
 ## 2010 Reviving Legends - L2 Japanese Holo 1st Edition Smeargle #62
 `smeargle-japanese-reviving-legends-l2-1st-edition-holo-62` · checked 2026-12-18 · https://alt.xyz/itm/58c81d43-dd5d-4408-ae17-66c6638da5c7/sold, https://alt.xyz/itm/381389b9-f711-4c27-9cb6-2495ec7fdfb5/sold
@@ -73323,9 +73326,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-11-01 at $72
 
 ## 2010 White Collection - Bw1 (White) Japanese Thundurus #54
-`thundurus-japanese-collection-bw1-54` · checked 2026-12-17 · https://alt.xyz/itm/d38f41e9-0205-4c45-ad7a-4c32053675ad/sold
+`thundurus-japanese-collection-bw1-54` · checked 2026-12-19 · https://alt.xyz/itm/d38f41e9-0205-4c45-ad7a-4c32053675ad/sold, https://alt.xyz/itm/ff87d7a0-516e-4fc2-a7ed-b70c0b414479/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-08 at $823
+- **PSA 10**: 16 sales, newest 2026-12-08 at $823
+- **PSA 9**: 13 sales, newest 2026-09-16 at $123
+- **PSA 8**: 4 sales, newest 2026-06-29 at $30
+- **PSA 7**: 2 sales, newest 2025-05-04 at $17
+- **PSA 6**: 1 sale, newest 2023-06-16 at $17
+- **CGC 9**: 1 sale, newest 2026-04-12 at $37
+- **CGC 5**: 2 sales, newest 2026-11-11 at $9
+- **CGC 6.5**: 2 sales, newest 2025-09-07 at $16
 
 ## 2010 World Championship Decks English Happy Luck Mychael Bryan Gyarados #19
 `gyarados-world-championship-decks-19` · checked 2026-12-17 · https://alt.xyz/itm/27656feb-0fa9-4194-9c60-0d4134ae7c2b/sold

@@ -9889,3 +9889,5 @@ leafeon-undaunted-promo-staff-prerelease-17 | ONEREAD-DONE | 2026-12-19 | replac
 entei-raikou-legend-unleashed-holo-90 | ONEREAD-DONE | 2026-12-19 | replaced 20 sales (last 12 months + Alt's span per grade) with 111 from Alt; pop 37 grades
 pikachu-japanese-world-collection | ONEREAD-DONE | 2026-12-19 | replaced 14 sales (last 12 months + Alt's span per grade) with 46 from Alt; pop 14 grades
 gyarados-italian-123 | ONEREAD-DONE | 2026-12-19 | replaced 6 sales (last 12 months + Alt's span per grade) with 24 from Alt; pop 10 grades
+thundurus-japanese-collection-bw1-54 | ONEREAD-DONE | 2026-12-19 | replaced 3 sales (last 12 months + Alt's span per grade) with 41 from Alt; pop 16 grades
+entei-raikou-legend-japanese-reviving-legends-l2-64 | ONEREAD-DONE | 2026-12-19 | replaced 4 sales (last 12 months + Alt's span per grade) with 20 from Alt; pop 17 grades
