@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 373907 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 373934 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -67316,10 +67316,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 7 sales, newest 2026-11-08 at $16
 
 ## 2010 Pokémon Card Game Legend Reviving Legends Reverse Foil 1st Edition Japanese Kingdra #014
-`kingdra-japanese-card-game-legend-reviving-legends-1st-edition-reverse-holo-14` · checked 2026-12-17 · https://alt.xyz/itm/cf35ff6b-51e3-40f6-9fda-e06b0f216731/sold
+`kingdra-japanese-card-game-legend-reviving-legends-1st-edition-reverse-holo-14` · checked 2026-12-20 · https://alt.xyz/itm/cf35ff6b-51e3-40f6-9fda-e06b0f216731/sold, https://alt.xyz/itm/14011441-c31e-4820-8321-8321e7d35f61/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-21 at $250
-- **PSA 9**: 1 sale, newest 2026-10-03 at $53
+- **PSA 10**: 7 sales, newest 2026-10-21 at $250
+- **PSA 9**: 3 sales, newest 2026-10-03 at $53
+- **PSA 8**: 2 sales, newest 2024-02-17 at $22
+- **CGC 9**: 1 sale, newest 2025-10-19 at $8
+- **CGC 8.5**: 1 sale, newest 2025-09-02 at $40
+- **CGC Pristine 10**: 1 sale, newest 2026-12-04 at $170
 
 ## 2010 Pokémon Card Game Legend Reviving Legends Reverse Foil 1st Edition Japanese Larvitar #033
 `larvitar-japanese-card-game-legend-reviving-legends-1st-edition-reverse-holo-33` · checked 2026-12-18 · https://alt.xyz/itm/f449853a-0083-4c63-bc27-a82bcb5797a4/sold, https://alt.xyz/itm/910def2c-6a4c-4b25-9670-6183a6db623c/sold
@@ -67351,9 +67355,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-12-09 at $330
 
 ## 2010 Pokémon Card Game Legend Reviving Legends Reverse Foil 1st Edition Japanese Togetic #060
-`togetic-japanese-card-game-legend-reviving-legends-1st-edition-reverse-holo-60` · checked 2026-12-17 · https://alt.xyz/itm/3d4ba1ff-6b59-47f9-b3a0-91fcfff229ff/sold
+`togetic-japanese-card-game-legend-reviving-legends-1st-edition-reverse-holo-60` · checked 2026-12-20 · https://alt.xyz/itm/3d4ba1ff-6b59-47f9-b3a0-91fcfff229ff/sold, https://alt.xyz/itm/e245ae41-d290-44f5-bbbe-eae60248679f/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-16 at $226
+- **PSA 10**: 10 sales, newest 2026-10-16 at $226
+- **PSA 9**: 5 sales, newest 2026-08-16 at $51
+- **PSA 8**: 1 sale, newest 2026-07-21 at $23
+- **CGC 9**: 1 sale, newest 2026-08-16 at $16
 
 ## 2010 Pokémon Card Game Pikachu World Set Japanese Pikachu/(German) #NNO
 `pikachu-german-japanese-card-game-world-set` · checked 2026-12-18 · https://alt.xyz/itm/17b8863f-5d67-4861-9ea8-9c610d7775d0/sold, https://alt.xyz/itm/de73574d-c3e8-42eb-b25f-46c2b68bbf78/sold
