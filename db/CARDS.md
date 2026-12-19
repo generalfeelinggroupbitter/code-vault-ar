@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 369992 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 370059 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -58963,9 +58963,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 4 sales, newest 2026-09-05 at $9
 
 ## 2009 Movie Commemoration Random Pack Japanese Totodile M #6
-`totodile-m-japanese-movie-commemoration-random-pack-6` · checked 2026-12-16 · -
+`totodile-m-japanese-movie-commemoration-random-pack-6` · checked 2026-12-19 · https://alt.xyz/itm/8d28eb19-6f47-48db-a96d-7c389ab57ae4/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-13 at $228
+- **PSA 10**: 13 sales, newest 2026-12-13 at $228
+- **PSA 9**: 15 sales, newest 2026-11-15 at $82
+- **PSA 8**: 3 sales, newest 2026-12-08 at $46
+- **PSA 7**: 1 sale, newest 2024-07-07 at $13
+- **PSA 5**: 1 sale, newest 2025-01-07 at $8
+- **CGC 10**: 4 sales, newest 2026-05-18 at $105
+- **CGC 9.5**: 2 sales, newest 2025-09-08 at $35
+- **CGC 9**: 3 sales, newest 2026-11-25 at $42
+- **CGC Pristine 10**: 1 sale, newest 2026-06-07 at $216
 
 ## 2009 Platinum Promos Japanese Advent of Arceus Tourn. Participation Beginning Door #37
 `beginning-door-japanese-platinum-promo-37` · checked 2026-12-16 · -
@@ -61606,10 +61614,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1**: 2 sales, newest 2026-09-14 at $200
 
 ## 2009 Pokémon Legend Promo Japanese Heartgold and Soulsilver Release Campaign Holo Cyndaquil #006LP
-`cyndaquil-japanese-legend-promo-holo-6` · checked 2026-12-16 · -
+`cyndaquil-japanese-legend-promo-holo-6` · checked 2026-12-19 · https://alt.xyz/itm/06deee50-3331-4724-a424-a82c283dc925/sold
 
-- **PSA 10**: 11 sales, newest 2026-12-08 at $522
-- **PSA 1**: 1 sale, newest 2026-10-15 at $200
+- **PSA 10**: 16 sales, newest 2026-12-16 at $530
+- **PSA 9**: 15 sales, newest 2026-12-14 at $103
+- **PSA 8**: 9 sales, newest 2026-12-01 at $100
+- **PSA 7**: 6 sales, newest 2026-11-19 at $150
+- **PSA 6**: 2 sales, newest 2023-09-03 at $11
+- **PSA 5**: 2 sales, newest 2025-01-27 at $10
+- **PSA 1**: 2 sales, newest 2026-10-15 at $200
 
 ## 2009 Pokémon Legend Promo Japanese Heartgold and Soulsilver Release Campaign Holo Totodile #007LP
 `totodile-japanese-legend-promo-holo-7` · checked 2026-12-17 · https://alt.xyz/itm/4a4cea7e-a741-4275-b052-7eee0a0adddc/sold
