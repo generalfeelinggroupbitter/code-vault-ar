@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 372624 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 372696 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -47139,17 +47139,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-11-08 at $1,380
 
 ## 2007 Pokémon Diamond & Pearl #17 Torterra Holo
-`torterra-diamond-pearl-holo-17` · checked 2026-12-08 · -
+`torterra-diamond-pearl-holo-17` · checked 2026-12-19 · https://alt.xyz/itm/a17868e6-fe64-4662-8705-2d0054c9e788/sold
 
-- **PSA 10**: 1 sale, newest 2026-07-26 at $5,760
-- **PSA 9**: 11 sales, newest 2026-11-29 at $580
-- **PSA 8**: 10 sales, newest 2026-11-15 at $87
+- **PSA 10**: 8 sales, newest 2026-07-26 at $5,760
+- **PSA 9**: 16 sales, newest 2026-11-29 at $580
+- **PSA 8**: 16 sales, newest 2026-11-15 at $87
+- **PSA 7**: 16 sales, newest 2026-10-25 at $50
+- **PSA 6**: 10 sales, newest 2026-10-22 at $51
+- **PSA 5**: 7 sales, newest 2026-10-10 at $38
+- **PSA 4**: 1 sale, newest 2025-09-11 at $8
+- **PSA 2**: 1 sale, newest 2024-11-26 at $16
 - **CGC 9.5**: 1 sale, newest 2025-12-25 at $150
-- **CGC 9**: 4 sales, newest 2026-10-14 at $150
-- **CGC 8.5**: 6 sales, newest 2026-11-02 at $70
-- **CGC 8**: 3 sales, newest 2026-10-19 at $46
-- **CGC 5.5**: 1 sale, newest 2026-09-13 at $11
-- **PSA 8.5**: 1 sale, newest 2026-07-19 at $103
+- **CGC 9**: 7 sales, newest 2026-10-14 at $150
+- **CGC 8.5**: 10 sales, newest 2026-11-02 at $70
+- **CGC 8**: 4 sales, newest 2026-10-19 at $46
+- **CGC 5**: 1 sale, newest 2024-11-01 at $15
+- **CGC 5.5**: 2 sales, newest 2026-09-13 at $11
+- **CGC 6.5**: 1 sale, newest 2026-07-29 at $20
+- **CGC 7.5**: 1 sale, newest 2024-08-09 at $16
+- **CGC Authentic**: 3 sales, newest 2026-09-27 at $10
+- **PSA 8.5**: 5 sales, newest 2026-07-19 at $103
 
 ## 2007 Pokémon Diamond & Pearl #6 Lucario Reverse Holo
 `lucario-diamond-pearl-reverse-holo-6` · checked 2026-12-08 · -

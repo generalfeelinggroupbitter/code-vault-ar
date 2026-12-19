@@ -9982,3 +9982,4 @@ rapidash-japanese-base-expansion-pack-1st-edition-holo-105 | ONEREAD-DONE | 2026
 giratina-vstar-japanese-lost-abyss-gold-ur-125 | ONEREAD-DONE | 2026-12-19 | replaced 0 sales (last 12 months + Alt's span per grade) with 98 from Alt; pop 21 grades
 pidgeot-pop-series-2-holo-2 | ONEREAD-DONE | 2026-12-19 | replaced 2 sales (last 12 months + Alt's span per grade) with 97 from Alt; pop 26 grades
 roserade-diamond-pearl-holo-13 | ONEREAD-DONE | 2026-12-19 | replaced 13 sales (last 12 months + Alt's span per grade) with 50 from Alt; pop 27 grades
+torterra-diamond-pearl-holo-17 | ONEREAD-DONE | 2026-12-19 | replaced 38 sales (last 12 months + Alt's span per grade) with 110 from Alt; pop 32 grades
