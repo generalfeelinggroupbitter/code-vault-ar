@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 370059 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 370174 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -60510,13 +60510,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 5 sales, newest 2025-12-14 at $264
 
 ## 2009 Pokémon Diamond and Pearl Black Star Promo World Championship Staff Tropical Wind #DP48
-`tropical-wind-star-promo-staff-dp48` · checked 2026-12-16 · -
+`tropical-wind-star-promo-staff-dp48` · checked 2026-12-19 · https://alt.xyz/itm/deb2d90e-df8f-4b97-84c0-fef50d0ac6cc/sold
 
-- **PSA 8**: 1 sale, newest 2026-11-22 at $429
-- **PSA 6**: 1 sale, newest 2026-11-26 at $343
-- **CGC 9**: 1 sale, newest 2026-11-27 at $356
-- **CGC 8.5**: 3 sales, newest 2026-11-27 at $304
-- **CGC 8**: 3 sales, newest 2026-12-11 at $315
+- **PSA 9**: 16 sales, newest 2026-08-09 at $610
+- **PSA 8**: 16 sales, newest 2026-11-22 at $429
+- **PSA 7**: 4 sales, newest 2026-08-25 at $599
+- **PSA 6**: 3 sales, newest 2026-11-26 at $343
+- **PSA 4**: 1 sale, newest 2024-12-15 at $84
+- **CGC 10**: 1 sale, newest 2023-12-29 at $670
+- **CGC 9.5**: 1 sale, newest 2025-10-17 at $312
+- **CGC 9**: 15 sales, newest 2026-11-27 at $356
+- **CGC 8.5**: 16 sales, newest 2026-11-27 at $304
+- **CGC 8**: 16 sales, newest 2026-12-11 at $315
+- **CGC 7**: 3 sales, newest 2025-01-05 at $198
+- **CGC 7.5**: 7 sales, newest 2026-04-27 at $245
 
 ## 2009 Pokémon Dpt Series Promos Holo Battle Tour Participation Prize Mewtwo #049DPtP
 `mewtwo-dpt-series-promo-holo-49` · checked 2026-12-17 · https://alt.xyz/itm/3bfcbc84-1121-4f85-a2af-9f8bcfc7d6fe/sold
@@ -64925,10 +64932,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 2 sales, newest 2026-11-29 at $175
 
 ## 2009 Pokémon Platinum Supreme Victors Promos Staff Crosshatch Holo State/Province/Territory Championships '09-10 Gabite #59b147
-`gabite-platinum-supreme-victors-promo-staff-holo-59b147` · checked 2026-12-16 · -
+`gabite-platinum-supreme-victors-promo-staff-holo-59b147` · checked 2026-12-19 · https://alt.xyz/itm/3abcdf3b-58dc-4653-b679-c94576fc3b1d/sold
 
-- **PSA 8**: 1 sale, newest 2026-11-07 at $287
-- **CGC 8.5**: 2 sales, newest 2026-11-12 at $421
+- **PSA 9**: 14 sales, newest 2026-04-09 at $201
+- **PSA 8**: 6 sales, newest 2026-11-07 at $287
+- **PSA 7**: 1 sale, newest 2025-02-28 at $70
+- **CGC 9.5**: 1 sale, newest 2026-04-12 at $162
+- **CGC 8.5**: 4 sales, newest 2026-11-12 at $421
+- **CGC 8**: 2 sales, newest 2026-01-16 at $85
 
 ## 2009 Pokémon Platinum Supreme Victors Rayquaza C Lv.X Holo #146
 `rayquaza-c-lv-x-platinum-supreme-victors-146-holo` · checked 2026-12-16 · https://alt.xyz/itm/2846ccc9-52a4-4042-a4bc-a8b99738db01/sold
