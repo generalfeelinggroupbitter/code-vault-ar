@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 374476 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 374901 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -35371,9 +35371,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 2 sales, newest 2026-10-10 at $147
 
 ## 2004 Pokémon EX Hidden Legends Rhydon #46 Reverse Holo
-`rhydon-ex-hidden-legends-reverse-holo-46` · checked 2026-12-06 · Fanatics
+`rhydon-ex-hidden-legends-reverse-holo-46` · checked 2026-12-20 · Fanatics, https://alt.xyz/itm/2e5e7840-9465-4a3b-85f2-fab2c1b3f3b0/sold
 
-- **PSA 9**: 1 sale, newest 2026-11-23 at $222
+- **PSA 10**: 9 sales, newest 2026-02-24 at $625
+- **PSA 9**: 13 sales, newest 2026-11-22 at $222
+- **PSA 8**: 8 sales, newest 2026-11-03 at $305
+- **PSA 7**: 1 sale, newest 2024-09-02 at $28
+- **PSA 6**: 3 sales, newest 2026-10-28 at $33
+- **CGC 10**: 7 sales, newest 2026-10-21 at $500
+- **CGC 9.5**: 4 sales, newest 2026-05-11 at $65
+- **CGC 9**: 2 sales, newest 2026-06-12 at $50
+- **CGC 8.5**: 5 sales, newest 2026-10-14 at $60
+- **CGC 8**: 2 sales, newest 2026-12-15 at $51
+- **PSA Authentic**: 1 sale, newest 2026-07-03 at $140
 
 ## 2004 Pokémon EX Hidden Legends Shiftry #14 Holo
 `shiftry-ex-hidden-legends-holo-14` · checked 2026-12-16 · eBay, https://alt.xyz/itm/c6d1b36d-6b0c-42d9-8eea-264c84efc01b/sold
@@ -82807,10 +82817,46 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **Factory Sealed**: 11 sales, newest 2026-12-08 at $50
 
 ## Pokémon SV Black Star Promo #053 Mew ex
-`mew-ex-sv-black-star-promo-053-holo` · checked 2026-12-07 · -
+`mew-ex-sv-black-star-promo-053-holo` · checked 2026-12-20 · https://alt.xyz/itm/c233d762-9c13-4ad5-9570-7e43e31c62a9/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-03 at $700
-- **PSA 9**: 1 sale, newest 2026-12-05 at $70
+- **PSA 10**: 12 sales, newest 2026-12-17 at $700
+- **PSA 9**: 13 sales, newest 2026-12-18 at $102
+- **PSA 8**: 13 sales, newest 2026-12-18 at $55
+- **PSA 7**: 13 sales, newest 2026-12-17 at $46
+- **PSA 6**: 14 sales, newest 2026-12-04 at $50
+- **PSA 5**: 14 sales, newest 2026-12-07 at $68
+- **PSA 4**: 6 sales, newest 2026-10-16 at $56
+- **PSA 2**: 1 sale, newest 2024-08-14 at $16
+- **PSA 1**: 8 sales, newest 2026-11-12 at $200
+- **CGC 10**: 15 sales, newest 2026-12-19 at $167
+- **CGC 9.5**: 16 sales, newest 2026-12-13 at $67
+- **CGC 9**: 16 sales, newest 2026-12-14 at $51
+- **CGC 8.5**: 16 sales, newest 2026-12-13 at $49
+- **CGC 8**: 16 sales, newest 2026-12-06 at $48
+- **CGC 7**: 11 sales, newest 2026-06-01 at $37
+- **BGS 10**: 3 sales, newest 2026-02-25 at $1,350
+- **BGS 9.5**: 16 sales, newest 2026-09-20 at $192
+- **BGS 9**: 14 sales, newest 2026-11-23 at $75
+- **BGS 8.5**: 15 sales, newest 2026-02-27 at $60
+- **BGS 8**: 3 sales, newest 2025-10-31 at $81
+- **BGS 7.5**: 1 sale, newest 2025-12-25 at $45
+- **BGS Black Label 10**: 1 sale, newest 2025-08-12 at $4,298
+- **CGC 4**: 1 sale, newest 2026-02-06 at $42
+- **CGC 6**: 2 sales, newest 2025-12-12 at $38
+- **CGC 6.5**: 1 sale, newest 2025-01-17 at $25
+- **CGC 7.5**: 16 sales, newest 2026-12-03 at $65
+- **CGC Authentic**: 16 sales, newest 2026-10-04 at $62
+- **CGC Pristine 10**: 14 sales, newest 2026-12-09 at $600
+- **Factory Sealed**: 9 sales, newest 2026-12-18 at $82
+- **PSA 7.5**: 2 sales, newest 2026-04-11 at $100
+- **PSA 8.5**: 16 sales, newest 2026-12-06 at $120
+- **PSA Authentic**: 1 sale, newest 2025-03-08 at $28
+- **SGC 10**: 16 sales, newest 2026-09-22 at $160
+- **SGC 6**: 1 sale, newest 2026-08-19 at $65
+- **SGC 8**: 3 sales, newest 2025-09-05 at $71
+- **SGC 8.5**: 8 sales, newest 2026-03-30 at $65
+- **SGC 9**: 16 sales, newest 2026-12-01 at $57
+- **SGC 9.5**: 15 sales, newest 2026-11-14 at $100
 
 ## Pokémon SV Black Star Promo #056 Charizard ex
 `charizard-ex-sv-black-star-promo-056-holo` · checked 2026-12-16 · https://alt.xyz/itm/0d7d5687-2a5d-419b-9cb8-fbceb3f0ed76/sold
