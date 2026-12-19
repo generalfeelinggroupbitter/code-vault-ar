@@ -9944,3 +9944,4 @@ swalot-ex-crystal-guardians-holo-11 | ONEREAD-DONE | 2026-12-19 | replaced 2 sal
 vigoroth-ex-power-keepers-reverse-holo-41 | ONEREAD-DONE | 2026-12-19 | replaced 1 sales (last 12 months + Alt's span per grade) with 46 from Alt; pop 20 grades
 wartortle-ex-firered-leafgreen-reverse-holo-50 | ONEREAD-DONE | 2026-12-19 | replaced 1 sales (last 12 months + Alt's span per grade) with 97 from Alt; pop 28 grades
 weezing-ex-delta-species-reverse-holo-33 | ONEREAD-DONE | 2026-12-19 | replaced 2 sales (last 12 months + Alt's span per grade) with 75 from Alt; pop 23 grades
+arceus-japanese-platinum-promo-theatrical-release-41 | ONEREAD-DONE | 2026-12-19 | replaced 51 sales (last 12 months + Alt's span per grade) with 86 from Alt; pop 25 grades

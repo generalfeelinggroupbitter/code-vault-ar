@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 372180 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 372215 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -61426,16 +61426,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 6 sales, newest 2026-10-24 at $200
 
 ## 2009 Pokémon Japanese Platinum Promo #41 Arceus: To A Conquering Spacetime Theatrical Release
-`arceus-japanese-platinum-promo-theatrical-release-41` · checked 2026-12-08 · -
+`arceus-japanese-platinum-promo-theatrical-release-41` · checked 2026-12-19 · https://alt.xyz/itm/3aa52498-2cc1-4a5d-89bd-bf3f295993f2/sold
 
-- **PSA 10**: 24 sales, newest 2026-12-06 at $530
-- **PSA 9**: 11 sales, newest 2026-09-23 at $85
-- **PSA 8**: 6 sales, newest 2026-10-25 at $57
+- **PSA 10**: 16 sales, newest 2026-12-06 at $530
+- **PSA 9**: 15 sales, newest 2026-09-23 at $85
+- **PSA 8**: 13 sales, newest 2026-10-25 at $57
+- **PSA 7**: 10 sales, newest 2026-11-21 at $34
+- **PSA 6**: 2 sales, newest 2025-07-12 at $14
+- **PSA 5**: 4 sales, newest 2026-10-03 at $16
+- **PSA 4**: 2 sales, newest 2025-01-26 at $25
+- **PSA 3**: 1 sale, newest 2024-04-25 at $20
+- **PSA 1**: 1 sale, newest 2026-01-29 at $100
 - **CGC 10**: 2 sales, newest 2026-09-02 at $295
 - **CGC 9.5**: 2 sales, newest 2026-04-12 at $48
-- **CGC 9**: 3 sales, newest 2026-11-22 at $29
-- **CGC 8.5**: 2 sales, newest 2026-09-27 at $12
+- **CGC 9**: 5 sales, newest 2026-11-22 at $29
+- **CGC 8.5**: 4 sales, newest 2026-09-27 at $12
 - **CGC 8**: 1 sale, newest 2026-09-27 at $16
+- **CGC 7**: 1 sale, newest 2025-10-07 at $12
+- **CGC Authentic**: 6 sales, newest 2026-11-01 at $21
+- **CGC Pristine 10**: 1 sale, newest 2026-02-21 at $125
 
 ## 2009 Pokémon Japanese Promo Advent of Arceus Porygon Z #35
 `porygon-z-japanese-promo-35` · checked 2026-12-17 · https://alt.xyz/itm/2580bf8b-4bea-44cc-8627-175415409ce2/sold
