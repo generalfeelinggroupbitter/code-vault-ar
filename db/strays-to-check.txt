@@ -1508,3 +1508,5 @@ gyarados-italian-123 | PSA 9 | $48 | 2023-01-17 | Alt-reported eBay (best offer)
 magmortar-unleashed-cracked-ice-2 | PSA 8 | $9 | 2024-06-09 | Alt-reported eBay (auction) | grade median $57 | OPEN
 magmortar-unleashed-cracked-ice-2 | PSA 8 | $8 | 2022-12-18 | Alt-reported eBay (auction) | grade median $57 | OPEN
 lapras-star-promo-holo-hgss14 | CGC 8 | $13 | 2025-02-02 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $57 | OPEN
+shuppet-triumphant-reverse-holo-75 | CGC 9.5 | $13 | 2025-07-27 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $75 | OPEN
+shuppet-triumphant-reverse-holo-75 | PSA 9 | $8 | 2023-03-19 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $84 | OPEN

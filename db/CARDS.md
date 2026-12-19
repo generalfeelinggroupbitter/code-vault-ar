@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 371515 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 371550 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -33033,10 +33033,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-08-26 at $600
 
 ## 2003 Pokémon EX Ruby & Sapphire Carvanha #51 Reverse Holo
-`carvanha-ex-ruby-sapphire-reverse-holo-51` · checked 2026-12-05 · -
+`carvanha-ex-ruby-sapphire-reverse-holo-51` · checked 2026-12-19 · https://alt.xyz/itm/5c5da386-c631-42f2-a37c-5df49acccb3d/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-28 at $1,550
-- **CGC 10**: 1 sale, newest 2026-05-16 at $85
+- **PSA 10**: 6 sales, newest 2026-11-28 at $1,550
+- **PSA 9**: 16 sales, newest 2026-12-17 at $161
+- **PSA 8**: 4 sales, newest 2025-02-10 at $11
+- **PSA 7**: 1 sale, newest 2022-08-27 at $15
+- **CGC 10**: 1 sale, newest 2025-09-07 at $43
+- **CGC 9**: 2 sales, newest 2026-11-15 at $50
+- **CGC 8.5**: 1 sale, newest 2026-07-12 at $43
+- **BGS 5.5**: 1 sale, newest 2023-04-02 at $6
 
 ## 2003 Pokémon EX Ruby & Sapphire Chansey ex #96 Holo
 `chansey-ex-ex-ruby-sapphire-holo-96` · checked 2026-12-16 · https://alt.xyz/itm/b6c927ec-eb5a-40fd-8770-17bec36ed275/sold
@@ -73180,10 +73186,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2023-10-03 at $12
 
 ## 2010 Triumphant English Reverse Holo Shuppet #75
-`shuppet-triumphant-reverse-holo-75` · checked 2026-12-17 · https://alt.xyz/itm/668d784a-b68f-4809-9eaf-62c0a0217662/sold
+`shuppet-triumphant-reverse-holo-75` · checked 2026-12-19 · https://alt.xyz/itm/668d784a-b68f-4809-9eaf-62c0a0217662/sold, https://alt.xyz/itm/e8fb6095-3934-47a5-8771-d9ad0b898f50/sold
 
+- **PSA 9**: 4 sales, newest 2026-09-06 at $162
 - **PSA 7**: 1 sale, newest 2026-11-01 at $97
-- **CGC 9.5**: 2 sales, newest 2026-12-01 at $100
+- **CGC 9.5**: 3 sales, newest 2026-12-01 at $100
 
 ## 2010 Triumphant English Triumphant Prerelease Promo Electivire #20
 `electivire-triumphant-promo-prerelease-20` · checked 2026-12-18 · https://alt.xyz/itm/1d69e4f9-3c80-4f33-81a5-33b79fd0a117/sold, https://alt.xyz/itm/113076a8-821d-4ac6-ac4a-90dd352fe701/sold
