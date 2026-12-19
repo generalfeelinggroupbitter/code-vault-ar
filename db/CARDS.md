@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 371422 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 371442 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -68158,10 +68158,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1**: 1 sale, newest 2026-10-27 at $300
 
 ## 2010 Pokémon Heartgold & Soulsilver Unleashed Cracked Ice Magmortar #2
-`magmortar-unleashed-cracked-ice-2` · checked 2026-12-17 · https://alt.xyz/itm/1f937404-68a3-4a5d-a238-1df2b67059f5/sold
+`magmortar-unleashed-cracked-ice-2` · checked 2026-12-19 · https://alt.xyz/itm/1f937404-68a3-4a5d-a238-1df2b67059f5/sold, https://alt.xyz/itm/79a93006-0c07-49d6-90c6-13606ea5ac91/sold
 
-- **PSA 8**: 2 sales, newest 2026-11-20 at $150
-- **PSA 7**: 2 sales, newest 2026-10-27 at $200
+- **PSA 9**: 2 sales, newest 2026-03-19 at $150
+- **PSA 8**: 9 sales, newest 2026-11-20 at $150
+- **PSA 7**: 2 sales, newest 2026-10-27 at $260
+- **PSA 6**: 1 sale, newest 2023-05-31 at $8
 
 ## 2010 Pokémon Heartgold & Soulsilver Unleashed Cracked Ice Metagross #4
 `metagross-unleashed-cracked-ice-holo-4` · checked 2026-12-19 · https://alt.xyz/itm/2705d998-b81f-41c8-8949-0930c01ca580/sold, https://alt.xyz/itm/56fffaf7-1992-4b3e-80a0-09a24157297e/sold, https://alt.xyz/itm/d7ed6ca7-c16c-452d-b23a-f0b7ee078f5c/sold
@@ -69920,10 +69922,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 4 sales, newest 2026-08-16 at $17
 
 ## 2010 Pokémon Heartgold and Soulsilver Undaunted Reverse Holo Smeargle #8
-`smeargle-undaunted-reverse-holo-8` · checked 2026-12-17 · https://alt.xyz/itm/e4b2ea2f-8365-4bb1-a11f-1316b6b7f211/sold
+`smeargle-undaunted-reverse-holo-8` · checked 2026-12-19 · https://alt.xyz/itm/e4b2ea2f-8365-4bb1-a11f-1316b6b7f211/sold, https://alt.xyz/itm/07cd129d-4595-4531-9510-0e9b5e980319/sold
 
-- **PSA 9**: 1 sale, newest 2026-09-27 at $300
+- **PSA 9**: 3 sales, newest 2026-09-27 at $300
+- **PSA 8**: 1 sale, newest 2026-07-30 at $31
 - **PSA 7**: 1 sale, newest 2026-10-26 at $56
+- **CGC 10**: 1 sale, newest 2025-04-18 at $60
+- **CGC 9**: 1 sale, newest 2026-07-14 at $25
+- **CGC 8**: 4 sales, newest 2026-10-04 at $14
+- **CGC 7**: 1 sale, newest 2024-11-03 at $18
 
 ## 2010 Pokémon Heartgold and Soulsilver Undaunted Reverse Holo Sneasel #68
 `sneasel-undaunted-reverse-holo-68` · checked 2026-12-19 · https://alt.xyz/itm/9c971703-fbfb-429f-aa74-163fba8212df/sold, https://alt.xyz/itm/5915b80c-2923-4219-89c5-cbc5bce8875f/sold
