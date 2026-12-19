@@ -181,7 +181,7 @@
           for (const [url, nm] of cands) { const r = await readUrl(url); if (r && (!best || sales(r) > sales(best))) { best = r; bestUrl = url; bestName = nm; } if (best && sales(best) >= 5) break; await sleep(6000); }
           if (best && bestName) best.title = bestName;   // the frame keeps Alt's default title; the matched search name is the card's name
           if (!best || !best.rows) M.fail.push({ id: c.id, why: "no sales on " + (bestUrl || cands[0][0]) });
-          else if (bestName && !matches(best.title, c, wn)) M.fail.push({ id: c.id, why: "page title does not match: " + best.title });
+          else if (bestName && !matches(best.title, c, wn) && !sameAlt(best.title, c)) M.fail.push({ id: c.id, why: "page title does not match: " + best.title });
           else if (sales(best) < 1) M.fail.push({ id: c.id, why: "no sales in the last 12 months on " + bestUrl });   // 16:32 (owner): every completed sale is saved, even 1 to 4 (the old 5-sale minimum is gone)
           else M.done.push({ id: c.id, url: bestUrl, title: best.title, rows: best.rows });
         } catch (e) { M.fail.push({ id: c.id, why: String(e).slice(0, 80) }); }
