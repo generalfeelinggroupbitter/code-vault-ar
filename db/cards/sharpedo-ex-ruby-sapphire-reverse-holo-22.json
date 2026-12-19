@@ -31,9 +31,15 @@
    "g": "PSA 10",
    "usd": 300,
    "v": "eBay (fixed price)"
+  },
+  {
+   "d": "2024-02-23",
+   "g": "SGC 7",
+   "usd": 8,
+   "v": "Alt-reported eBay (auction)"
   }
  ],
- "asOf": "2026-12-05",
+ "asOf": "2026-12-19",
  "story": [
   [
    "Artwork",
@@ -47,5 +53,8 @@
    "Variant",
    "Reverse Holos were printed in English and five European languages, which means the German and Italian runs carrying the Rough Skin slip got the shiny treatment too."
   ]
+ ],
+ "sources": [
+  "https://alt.xyz/itm/04d48b96-e4e4-41d6-a98e-075968f55ca0/sold"
  ]
 }

@@ -9938,3 +9938,5 @@ shuppet-triumphant-reverse-holo-75 | ONEREAD-DONE | 2026-12-19 | replaced 3 sale
 carvanha-ex-ruby-sapphire-reverse-holo-51 | ONEREAD-DONE | 2026-12-19 | replaced 2 sales (last 12 months + Alt's span per grade) with 32 from Alt; pop 16 grades
 jasmine-s-steelix-japanese-vs-series-holo-32 | ONEREAD-DONE | 2026-12-19 | replaced 0 sales (last 12 months + Alt's span per grade) with 126 from Alt; pop 37 grades
 pidgeot-ex-firered-leafgreen-holo-10 | ONEREAD-DONE | 2026-12-19 | replaced 5 sales (last 12 months + Alt's span per grade) with 173 from Alt; pop 35 grades
+ralts-ex-ruby-sapphire-reverse-holo-68 | ONEREAD-DONE | 2026-12-19 | replaced 1 sales (last 12 months + Alt's span per grade) with 39 from Alt; pop 20 grades
+sharpedo-ex-ruby-sapphire-reverse-holo-22 | ONEREAD-DONE | 2026-12-19 | replaced 0 sales (last 12 months + Alt's span per grade) with 1 from Alt

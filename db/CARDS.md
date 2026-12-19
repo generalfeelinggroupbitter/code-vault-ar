@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 371844 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 371883 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -33454,9 +33454,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-10-09 at $15
 
 ## 2003 Pokémon EX Ruby & Sapphire Ralts #68 Reverse Holo
-`ralts-ex-ruby-sapphire-reverse-holo-68` · checked 2026-12-05 · -
+`ralts-ex-ruby-sapphire-reverse-holo-68` · checked 2026-12-19 · https://alt.xyz/itm/50ae615d-8a47-4415-9c87-9e800bcfa791/sold
 
-- **PSA 9**: 1 sale, newest 2026-05-13 at $130
+- **PSA 10**: 1 sale, newest 2026-07-14 at $4,750
+- **PSA 9**: 9 sales, newest 2026-12-13 at $189
+- **PSA 8**: 7 sales, newest 2026-09-30 at $195
+- **PSA 5**: 1 sale, newest 2026-10-22 at $90
+- **CGC 10**: 5 sales, newest 2026-12-15 at $319
+- **CGC 9**: 8 sales, newest 2026-11-27 at $74
+- **CGC 8.5**: 3 sales, newest 2026-08-09 at $31
+- **CGC 8**: 1 sale, newest 2026-04-13 at $33
+- **CGC 7.5**: 3 sales, newest 2026-07-05 at $50
+- **CGC Authentic**: 1 sale, newest 2025-03-23 at $7
 
 ## 2003 Pokémon EX Ruby & Sapphire Sceptile #11 Holo
 `sceptile-ex-ruby-sapphire-holo-11` · checked 2026-12-16 · https://alt.xyz/itm/e3d4d7e3-b5cb-4cff-bd52-16d06103b99a/sold
@@ -33518,9 +33527,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 3 sales, newest 2026-09-03 at $200
 
 ## 2003 Pokémon EX Ruby & Sapphire Sharpedo #22 Reverse Holo
-`sharpedo-ex-ruby-sapphire-reverse-holo-22` · checked 2026-12-05 · -
+`sharpedo-ex-ruby-sapphire-reverse-holo-22` · checked 2026-12-19 · https://alt.xyz/itm/04d48b96-e4e4-41d6-a98e-075968f55ca0/sold
 
 - **PSA 10**: 1 sale, newest 2025-10-24 at $300
+- **SGC 7**: 1 sale, newest 2024-02-23 at $8
 
 ## 2003 Pokémon EX Ruby & Sapphire Slaking #12 Holo
 `slaking-ex-ruby-sapphire-holo-12` · checked 2026-12-11 · https://alt.xyz/itm/c70e5ffa-dc11-4d11-a796-4bc2ec0c7be4/sold
