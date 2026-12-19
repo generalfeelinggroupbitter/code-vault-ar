@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 373518 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 373581 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -66600,10 +66600,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-12-10 at $1,500
 
 ## 2010 Black Star Promos - Heartgold & Soulsilver English Cr. Ice Holo Call of Legends 3-Pack Blister Hitmonchan #HGSS24
-`hitmonchan-star-promo-holo-hgss24` · checked 2026-12-17 · https://alt.xyz/itm/57ee218d-7042-4caa-addf-f3c0f8c22330/sold
+`hitmonchan-star-promo-holo-hgss24` · checked 2026-12-20 · https://alt.xyz/itm/57ee218d-7042-4caa-addf-f3c0f8c22330/sold, https://alt.xyz/itm/e846c814-f04a-4626-be3b-f4c2e296c5e1/sold
 
-- **PSA 9**: 2 sales, newest 2026-11-09 at $1,185
-- **CGC 7.5**: 1 sale, newest 2026-12-10 at $95
+- **PSA 9**: 5 sales, newest 2026-11-09 at $1,185
+- **PSA 8**: 1 sale, newest 2025-03-14 at $25
+- **PSA 7**: 5 sales, newest 2026-05-05 at $40
+- **PSA 6**: 2 sales, newest 2026-11-22 at $26
+- **CGC 8.5**: 1 sale, newest 2024-08-17 at $28
+- **CGC 4.5**: 1 sale, newest 2025-07-31 at $5
+- **CGC 5**: 1 sale, newest 2026-08-30 at $7
+- **CGC 7.5**: 4 sales, newest 2026-12-10 at $95
 
 ## 2010 Black Star Promos - Heartgold & Soulsilver English Cracked Ice Holo Call of Legends 3-Pack Blister Hitmonlee #HGSS25
 `hitmonlee-star-promo-cracked-ice-holo-hgss25` · checked 2026-12-17 · https://alt.xyz/itm/e1436f40-4928-4032-ae20-483a1dd2245f/sold
@@ -69726,10 +69732,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2026-09-08 at $35
 
 ## 2010 Pokémon Heartgold and Soulsilver Undaunted Eevee #47
-`eevee-undaunted-47` · checked 2026-12-17 · https://alt.xyz/itm/2838dfb6-2d75-4b2f-8f3c-04d6a5bada67/sold
+`eevee-undaunted-47` · checked 2026-12-20 · https://alt.xyz/itm/2838dfb6-2d75-4b2f-8f3c-04d6a5bada67/sold, https://alt.xyz/itm/0e3e11d7-faca-4088-9154-55b8c33facb5/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-18 at $1,020
-- **PSA 8**: 1 sale, newest 2026-10-05 at $53
+- **PSA 10**: 10 sales, newest 2026-10-18 at $1,020
+- **PSA 9**: 12 sales, newest 2026-08-24 at $32
+- **PSA 8**: 6 sales, newest 2026-10-27 at $49
+- **PSA 7**: 1 sale, newest 2022-10-03 at $5
+- **PSA 6**: 1 sale, newest 2026-09-24 at $12
+- **PSA 5**: 1 sale, newest 2026-05-13 at $8
+- **CGC 10**: 2 sales, newest 2026-05-20 at $99
+- **CGC 9.5**: 1 sale, newest 2026-09-11 at $29
+- **CGC 9**: 1 sale, newest 2026-09-10 at $12
+- **CGC 8.5**: 4 sales, newest 2025-06-12 at $10
+- **CGC 8**: 3 sales, newest 2026-09-14 at $14
+- **CGC Authentic**: 6 sales, newest 2026-11-01 at $7
 
 ## 2010 Pokémon Heartgold and Soulsilver Undaunted Eevee #48
 `eevee-undaunted-48` · checked 2026-12-18 · https://alt.xyz/itm/86fd4a75-8cd6-4058-8d6f-f375455816c9/sold, https://alt.xyz/itm/5ed74b99-41a7-419f-8441-f2eff4b5d332/sold

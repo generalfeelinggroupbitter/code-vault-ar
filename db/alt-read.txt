@@ -10220,3 +10220,5 @@ zekrom-japanese-55 | ONEREAD-DONE | 2026-12-20 | replaced 10 sales (last 12 mont
 reshiram-japanese-collection-bw1-1st-edition-55 | ONEREAD-DONE | 2026-12-20 | replaced 3 sales (last 12 months + Alt's span per grade) with 68 from Alt; pop 28 grades
 oshawott-japanese-beginning-set-half-deck-11 | ONEREAD-DONE | 2026-12-20 | replaced 3 sales (last 12 months + Alt's span per grade) with 7 from Alt; pop 8 grades
 pikachu-world-collection-french-holo | ONEREAD-DONE | 2026-12-20 | replaced 44 sales (last 12 months + Alt's span per grade) with 148 from Alt; pop 33 grades
+hitmonchan-star-promo-holo-hgss24 | ONEREAD-DONE | 2026-12-20 | replaced 3 sales (last 12 months + Alt's span per grade) with 20 from Alt; pop 13 grades
+eevee-undaunted-47 | ONEREAD-DONE | 2026-12-20 | replaced 2 sales (last 12 months + Alt's span per grade) with 48 from Alt; pop 22 grades
