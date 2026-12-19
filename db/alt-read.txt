@@ -10178,3 +10178,34 @@ tangrowth-lv-x-japanese-advent-of-arceus-1st-edition-holo-4 | ONEREAD-DONE | 202
 absol-g-japanese-beat-of-frontier-1st-edition-holo-64 | ONEREAD-DONE | 2026-12-20 | replaced 5 sales (last 12 months + Alt's span per grade) with 53 from Alt; pop 24 grades
 arceus-holo-lv-deck-grass-fire-holo-5 | ONEREAD-DONE | 2026-12-20 | replaced 3 sales (last 12 months + Alt's span per grade) with 27 from Alt; pop 8 grades
 pichu-promo-prerelease-holo-28 | ONEREAD-DONE | 2026-12-20 | replaced 30 sales (last 12 months + Alt's span per grade) with 87 from Alt; pop 21 grades
+ampharos-japanese-galactics-conquest-1st-edition-holo-36 | MACHINE-FAIL | 2026-12-20 | no exact match in Alt search; Alt showed: nothing
+gliscor-japanese-promo-108 | MACHINE-FAIL | 2026-12-20 | no exact match in Alt search; Alt showed: nothing
+shaymin-japanese-stormfront-11 | MACHINE-FAIL | 2026-12-20 | no exact match in Alt search; Alt showed: nothing
+croagunk-japanese-promo-122 | MACHINE-FAIL | 2026-12-20 | no exact match in Alt search; Alt showed: nothing
+gardevoir-japanese-galactics-conquest-1st-edition-holo-45 | MACHINE-FAIL | 2026-12-20 | no exact match in Alt search; Alt showed: nothing
+umbroen-japanese-bandai-kids-cards-2008-copyright-207 | MACHINE-FAIL | 2026-12-20 | no exact match in Alt search; Alt showed: nothing
+vespiquen-4-japanese-gallade-half-deck-3 | MACHINE-FAIL | 2026-12-20 | no exact match in Alt search; Alt showed: 2026 30th Celebration Japanese Holo Jirachi Ex #81 / 2023 Pokemon Sword and Shield Crown Zenith Galarian Gallery Riolu #GG26 / 2026 Pokemon Mega Evolution Chaos Rising Illustration Rare Claydol #092
+magnezone-japanese-giratina-vs-dialga-1st-edition-3 | MACHINE-FAIL | 2026-12-20 | no exact match in Alt search; Alt showed: 2008 Pokemon Dp Giratina Vs Dialga Deck Kit Dialga Half Deck Unlimited Japanese Magnezone #003 (x2)
+pikachu-japanese-promo-holo-16 | MACHINE-FAIL | 2026-12-20 | no exact match in Alt search; Alt showed: nothing
+gengar-arceus-reverse-holo-16 | MACHINE-FAIL | 2026-12-20 | no exact match in Alt search; Alt showed: nothing
+pikachu-japanese-collection-1st-edition-reverse-holo-32 | MACHINE-FAIL | 2026-12-20 | no exact match in Alt search; Alt showed: nothing
+arceus-lv-x-japanese-advent-of-holo-77 | MACHINE-FAIL | 2026-12-20 | no exact match in Alt search; Alt showed: nothing
+typhlosion-japanese-legend-collection-1st-edition-reverse-holo-17 | MACHINE-FAIL | 2026-12-20 | no exact match in Alt search; Alt showed: nothing
+garchomp-c-supreme-victors-staff-holo-60 | MACHINE-FAIL | 2026-12-20 | no exact match in Alt search; Alt showed: nothing
+donphan-japanese-legend-collection-1st-edition-reverse-holo-46 | MACHINE-FAIL | 2026-12-20 | no exact match in Alt search; Alt showed: nothing
+professor-elm-japanese-legend-battle-award-promo-holo-23 | MACHINE-FAIL | 2026-12-20 | no exact match in Alt search; Alt showed: nothing
+electabuzz-legend-promo-69 | MACHINE-FAIL | 2026-12-20 | no exact match in Alt search; Alt showed: nothing
+gengar-world-championships-decks-queengar | MACHINE-FAIL | 2026-12-20 | no exact match in Alt search; Alt showed: 1999 SP Authentic Ricky Williams #91 /1999 / 2019 Donruss Optic Purple Shock Luka Doncic #16 / 2022 Panini Obsidian Autograph-Electric Etch Green Jordan Davis #151 /50
+meowth-m-japanese-movie-commemoration-random-pack-17 | MACHINE-FAIL | 2026-12-20 | no exact match in Alt search; Alt showed: nothing
+fisherman-japanese-legend-collection-1st-edition-reverse-holo-67 | MACHINE-FAIL | 2026-12-20 | no exact match in Alt search; Alt showed: nothing
+lucario-japanese-mewtwo-lv-collection-pack-9 | MACHINE-FAIL | 2026-12-20 | no exact match in Alt search; Alt showed: nothing
+charizard-platinum-arceus-promo-cracked-ice-holo-199 | MACHINE-FAIL | 2026-12-20 | no exact match in Alt search; Alt showed: nothing
+raichu-japanese-legend-collection-1st-edition-reverse-holo-33 | MACHINE-FAIL | 2026-12-20 | no exact match in Alt search; Alt showed: 2009 Pokemon Legend Soulsilver Collection Japanese 1st Edition Holo Raichu #33 (x3)
+treecko-japanese-card-game-dpt-arceus-lv-deck-grass-fire-2 | MACHINE-FAIL | 2026-12-20 | no exact match in Alt search; Alt showed: nothing
+magmortar-japanese-legend-battle-starter-deck-4 | MACHINE-FAIL | 2026-12-20 | no exact match in Alt search; Alt showed: nothing
+eevee-japanese-leafeon-vs-metagross-expert-deck-online-leafeon-deck-7 | MACHINE-FAIL | 2026-12-20 | no exact match in Alt search; Alt showed: nothing
+ursaring-japanese-legend-collection-1st-edition-reverse-holo-60 | MACHINE-FAIL | 2026-12-20 | no exact match in Alt search; Alt showed: nothing
+dialga-japanese-mewtwo-lv-collection-pack-10 | MACHINE-FAIL | 2026-12-20 | no exact match in Alt search; Alt showed: nothing
+umbreon-japanese-legend-promo-54 | MACHINE-FAIL | 2026-12-20 | no exact match in Alt search; Alt showed: nothing
+tyranitar-unleashed-holo-88 | MACHINE-FAIL | 2026-12-20 | no exact match in Alt search; Alt showed: 1999 Pokemon Base Set Holo Raichu #14 / 2026 One Piece Card Game Adventures On Kami's Island Alternate Art Gum-Gum Golden Rifle #OP15116 / 1984 Topps Donnie Shell #170
+dialga-japanese-legendary-present-campaign-promo-holo-74 | MACHINE-FAIL | 2026-12-20 | no exact match in Alt search; Alt showed: 2010 Pokemon Legendary Promo Japanese Holo Dialga #074 (x3)
