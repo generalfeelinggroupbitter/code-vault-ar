@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 373993 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 374011 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -66671,9 +66671,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-10-20 at $155
 
 ## 2010 Clash At the Summit - L3 - Japanese Magmortar #014
-`magmortar-japanese-clash-at-summit-l3-14` · checked 2026-12-17 · https://alt.xyz/itm/18ed38b1-3cec-40ab-ad94-ed59909468d2/sold
+`magmortar-japanese-clash-at-summit-l3-14` · checked 2026-12-20 · https://alt.xyz/itm/18ed38b1-3cec-40ab-ad94-ed59909468d2/sold, https://alt.xyz/itm/afddf05c-010b-41df-a130-b47dec0f81c2/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-15 at $70
+- **PSA 10**: 7 sales, newest 2026-10-15 at $70
+- **PSA 6**: 1 sale, newest 2026-11-07 at $2
+- **CGC 9.5**: 1 sale, newest 2026-04-26 at $6
+- **CGC 8.5**: 2 sales, newest 2025-08-11 at $10
 
 ## 2010 Clash At the Summit - L3 Japanese 1st Edition Bottom Half Groudon Legend/Kyogre #71
 `groudon-legend-kyogre-japanese-clash-at-summit-l3-1st-edition-71` · checked 2026-12-19 · https://alt.xyz/itm/237f4e70-039f-4f2b-a601-608c3c4e8706/sold, https://alt.xyz/itm/f6293d9c-ada3-4e21-a723-2679d76be70c/sold
@@ -66892,9 +66895,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-11-16 at $331
 
 ## 2010 Pokemoin Clash At the Summit Japanese 1st Edition Elekid #28
-`elekid-japanese-pokemoin-clash-at-summit-1st-edition-28` · checked 2026-12-17 · https://alt.xyz/itm/5e1339be-28ab-4ff5-9402-5f44305c0878/sold
+`elekid-japanese-pokemoin-clash-at-summit-1st-edition-28` · checked 2026-12-20 · https://alt.xyz/itm/5e1339be-28ab-4ff5-9402-5f44305c0878/sold, https://alt.xyz/itm/093ec201-b768-423c-89a2-23ce8cc1666d/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-05 at $87
+- **PSA 10**: 5 sales, newest 2026-12-05 at $87
+- **PSA 9**: 2 sales, newest 2026-08-23 at $40
+- **CGC 10**: 2 sales, newest 2026-10-11 at $20
+- **CGC 9**: 2 sales, newest 2026-11-29 at $30
+- **CGC 8.5**: 1 sale, newest 2025-08-05 at $9
 
 ## 2010 Pokémon Black and White Collection Japanese 1st Edition Secret Holo Pikachu #56
 `pikachu-japanese-collection-1st-edition-holo-56` · checked 2026-12-18 · https://alt.xyz/itm/9a0807ab-b11c-4133-ac2a-bf1197f0f0d0/sold, https://alt.xyz/itm/ee10ff12-2b60-48c6-9ddd-483eecd7db72/sold
