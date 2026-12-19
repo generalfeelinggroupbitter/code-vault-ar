@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 373934 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 373972 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -66649,10 +66649,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2025-02-16 at $7
 
 ## 2010 Card Game Legend Lost Link Enhanced Expansion Pack Japanese Haunter #014
-`haunter-japanese-card-game-legend-lost-link-enhanced-expansion-pack-14` · checked 2026-12-17 · https://alt.xyz/itm/7247e265-3d02-4d47-804f-a1f1d2f66675/sold
+`haunter-japanese-card-game-legend-lost-link-enhanced-expansion-pack-14` · checked 2026-12-20 · https://alt.xyz/itm/7247e265-3d02-4d47-804f-a1f1d2f66675/sold, https://alt.xyz/itm/7223d0e3-73ae-414a-a248-968525ba3a84/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-30 at $250
-- **PSA 9**: 1 sale, newest 2026-11-08 at $52
+- **PSA 10**: 15 sales, newest 2026-10-30 at $250
+- **PSA 9**: 5 sales, newest 2026-11-08 at $52
+- **PSA 8**: 5 sales, newest 2026-12-13 at $19
+- **PSA 7**: 1 sale, newest 2026-11-29 at $47
+- **CGC 10**: 1 sale, newest 2025-03-02 at $16
+- **CGC 9.5**: 2 sales, newest 2026-05-10 at $60
+- **CGC 7.5**: 1 sale, newest 2026-09-06 at $11
 
 ## 2010 Card Game Legend Lost Link Enhanced Expansion Pack Japanese Zangoose #034
 `zangoose-japanese-card-game-legend-lost-link-enhanced-expansion-pack-34` · checked 2026-12-17 · https://alt.xyz/itm/3dc9e4fb-c1d7-4934-b3da-71f3fec7d787/sold
@@ -67302,9 +67307,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2025-08-11 at $61
 
 ## 2010 Pokémon Card Game Legend Reviving Legends Reverse Foil 1st Edition Japanese Grimer #022
-`grimer-japanese-card-game-legend-reviving-legends-1st-edition-reverse-holo-22` · checked 2026-12-17 · https://alt.xyz/itm/235d5418-39e1-4e1b-b808-305f71be0088/sold
+`grimer-japanese-card-game-legend-reviving-legends-1st-edition-reverse-holo-22` · checked 2026-12-20 · https://alt.xyz/itm/235d5418-39e1-4e1b-b808-305f71be0088/sold, https://alt.xyz/itm/47b2f91a-53cb-4606-8a86-44e007c4991b/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-08 at $189
+- **PSA 10**: 6 sales, newest 2026-12-08 at $189
+- **PSA 9**: 3 sales, newest 2026-04-09 at $22
+- **PSA 8**: 1 sale, newest 2026-10-06 at $28
+- **CGC 10**: 2 sales, newest 2026-09-15 at $48
 
 ## 2010 Pokémon Card Game Legend Reviving Legends Reverse Foil 1st Edition Japanese Houndour #042
 `houndour-japanese-card-game-legend-reviving-legends-1st-edition-reverse-holo-42` · checked 2026-12-18 · https://alt.xyz/itm/45504c9e-83a8-4156-846f-d8d53697c5e4/sold, https://alt.xyz/itm/3f14c41c-7c37-4078-8b30-3e0be4146f95/sold
