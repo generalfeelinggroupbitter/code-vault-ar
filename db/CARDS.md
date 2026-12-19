@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 369258 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 369489 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -60391,12 +60391,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2022-02-27 at $840
 
 ## 2009 Pokémon Diamond and Pearl Black Star Promo Holo Darkrai #DP52
-`darkrai-star-promo-holo-dp52` · checked 2026-12-16 · -
+`darkrai-star-promo-holo-dp52` · checked 2026-12-19 · https://alt.xyz/itm/b50f32c3-2da5-4e43-a68d-3b5800c85d40/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-03 at $9,060
-- **PSA 9**: 4 sales, newest 2026-12-13 at $510
-- **PSA 8**: 1 sale, newest 2026-11-22 at $208
-- **PSA 7**: 1 sale, newest 2026-12-14 at $200
+- **PSA 10**: 15 sales, newest 2026-12-03 at $9,060
+- **PSA 9**: 16 sales, newest 2026-12-13 at $510
+- **PSA 8**: 16 sales, newest 2026-11-22 at $208
+- **PSA 7**: 13 sales, newest 2026-12-14 at $200
+- **PSA 6**: 5 sales, newest 2026-09-25 at $125
+- **PSA 5**: 3 sales, newest 2026-07-26 at $46
+- **PSA 3**: 3 sales, newest 2026-03-12 at $15
+- **PSA 1**: 1 sale, newest 2026-10-13 at $168
+- **CGC 10**: 2 sales, newest 2026-05-07 at $1,200
+- **CGC 9.5**: 2 sales, newest 2025-04-30 at $45
+- **CGC 9**: 4 sales, newest 2026-09-19 at $140
+- **CGC 8.5**: 11 sales, newest 2026-11-27 at $115
+- **CGC 8**: 10 sales, newest 2026-08-23 at $31
+- **CGC 6**: 2 sales, newest 2026-12-13 at $22
+- **CGC 7.5**: 4 sales, newest 2026-09-20 at $55
+- **CGC Authentic**: 2 sales, newest 2026-08-21 at $12
 
 ## 2009 Pokémon Diamond and Pearl Black Star Promo Holo Magnezone #DP44
 `magnezone-star-promo-holo-dp44` · checked 2026-12-17 · https://alt.xyz/itm/92e2cd99-c57a-4cbf-8c00-4c18dd9d88f5/sold
@@ -62442,14 +62454,31 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-11-01 at $234
 
 ## 2009 Pokémon Platinum Arceus Holo Arceus #AR7
-`arceus-platinum-holo-ar7` · checked 2026-12-16 · -
+`arceus-platinum-holo-ar7` · checked 2026-12-19 · https://alt.xyz/itm/3f9d7bf1-6e2d-46b8-afec-4a1e68104a41/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-25 at $7,500
-- **PSA 9**: 6 sales, newest 2026-11-26 at $1,900
-- **PSA 8**: 5 sales, newest 2026-11-13 at $250
-- **CGC 10**: 1 sale, newest 2026-10-20 at $1,726
-- **CGC 9**: 5 sales, newest 2026-11-26 at $275
-- **PSA 8.5**: 1 sale, newest 2026-12-08 at $500
+- **PSA 10**: 11 sales, newest 2026-10-25 at $7,500
+- **PSA 9**: 16 sales, newest 2026-11-26 at $1,900
+- **PSA 8**: 16 sales, newest 2026-11-29 at $198
+- **PSA 7**: 15 sales, newest 2026-10-24 at $185
+- **PSA 6**: 13 sales, newest 2026-11-17 at $56
+- **PSA 5**: 10 sales, newest 2026-06-30 at $40
+- **PSA 4**: 1 sale, newest 2023-02-02 at $8
+- **PSA 3**: 1 sale, newest 2025-09-06 at $25
+- **PSA 1**: 1 sale, newest 2026-10-01 at $140
+- **CGC 10**: 4 sales, newest 2026-10-20 at $1,726
+- **CGC 9.5**: 5 sales, newest 2026-08-31 at $269
+- **CGC 9**: 16 sales, newest 2026-11-26 at $275
+- **CGC 8.5**: 16 sales, newest 2026-12-17 at $140
+- **CGC 8**: 10 sales, newest 2026-11-02 at $115
+- **CGC 7**: 1 sale, newest 2026-08-16 at $30
+- **BGS 9**: 2 sales, newest 2025-02-03 at $14
+- **BGS 8.5**: 2 sales, newest 2024-01-21 at $16
+- **BGS 7.5**: 1 sale, newest 2026-11-19 at $58
+- **CGC 4.5**: 1 sale, newest 2025-07-27 at $13
+- **CGC 6**: 1 sale, newest 2026-11-03 at $49
+- **CGC 6.5**: 3 sales, newest 2026-10-11 at $28
+- **CGC 7.5**: 6 sales, newest 2026-08-01 at $49
+- **PSA 8.5**: 2 sales, newest 2026-12-08 at $500
 
 ## 2009 Pokémon Platinum Arceus Holo Arceus #AR8
 `arceus-platinum-holo-ar8` · checked 2026-12-17 · https://alt.xyz/itm/6d6f43b5-756c-4e6c-b908-b9c1234a8ebe/sold

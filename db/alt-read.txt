@@ -9807,3 +9807,5 @@ flareon-japanese-bonds-to-end-of-time-1st-edition-11 | ONEREAD-DONE | 2026-12-19
 flying-pikachu-platinum-rising-rivals-holo-113 | ONEREAD-DONE | 2026-12-19 | replaced 34 sales (last 12 months + Alt's span per grade) with 130 from Alt; pop 38 grades
 dialga-platinum-holo-6 | ONEREAD-DONE | 2026-12-19 | replaced 6 sales (last 12 months + Alt's span per grade) with 77 from Alt; pop 28 grades
 venusaur-rumble-promo-1 | ONEREAD-DONE | 2026-12-19 | replaced 56 sales (last 12 months + Alt's span per grade) with 150 from Alt; pop 35 grades
+darkrai-star-promo-holo-dp52 | ONEREAD-DONE | 2026-12-19 | replaced 11 sales (last 12 months + Alt's span per grade) with 109 from Alt; pop 28 grades
+arceus-platinum-holo-ar7 | ONEREAD-DONE | 2026-12-19 | replaced 21 sales (last 12 months + Alt's span per grade) with 154 from Alt; pop 33 grades

@@ -1477,3 +1477,9 @@ venusaur-rumble-promo-1 | PSA 5 | $23 | 2023-05-07 | Alt-reported eBay (auction)
 venusaur-rumble-promo-1 | PSA 5 | $45 | 2022-08-04 | Alt-reported eBay (best offer) | grade median $191 | OPEN
 venusaur-rumble-promo-1 | SGC 9 | $49 | 2022-03-13 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $850 | OPEN
 venusaur-rumble-promo-1 | PSA 10 | $455 | 2021-10-04 | Alt-reported eBay (auction) | grade median $2,153 | OPEN
+darkrai-star-promo-holo-dp52 | PSA 10 | $139 | 2024-11-17 | Alt-reported eBay (auction) | grade median $5,520 | OPEN
+darkrai-star-promo-holo-dp52 | PSA 10 | $195 | 2024-10-17 | Alt-reported eBay (auction) | grade median $5,520 | OPEN
+darkrai-star-promo-holo-dp52 | PSA 10 | $174 | 2024-09-01 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $5,520 | OPEN
+darkrai-star-promo-holo-dp52 | PSA 10 | $118 | 2024-05-05 | Alt-reported eBay (auction) | grade median $5,520 | OPEN
+darkrai-star-promo-holo-dp52 | PSA 10 | $143 | 2024-04-28 | Alt-reported eBay (auction) | grade median $5,520 | OPEN
+arceus-platinum-holo-ar7 | PSA 7 | $7 | 2025-11-23 | Alt-reported eBay (auction) | grade median $43 | OPEN
