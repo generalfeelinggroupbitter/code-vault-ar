@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 371442 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 371451 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -71211,10 +71211,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-10-25 at $16
 
 ## 2010 Pokémon Japanese Black & White White Collection-1st Edition Thundurus #19
-`thundurus-japanese-1st-edition-19` · checked 2026-12-17 · https://alt.xyz/itm/c5ca4282-22ec-44c7-a352-729ebf27b288/sold
+`thundurus-japanese-1st-edition-19` · checked 2026-12-19 · https://alt.xyz/itm/c5ca4282-22ec-44c7-a352-729ebf27b288/sold, https://alt.xyz/itm/33bdaaeb-9a26-4d05-9b92-21cd6ccfd4d6/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-25 at $204
-- **PSA 9**: 1 sale, newest 2026-10-05 at $52
+- **CGC 10**: 1 sale, newest 2024-12-01 at $20
+- **CGC 4**: 2 sales, newest 2026-10-02 at $8
+- **CGC 6**: 2 sales, newest 2026-10-04 at $7
+- **CGC Authentic**: 2 sales, newest 2026-11-08 at $6
+- **CGC Pristine 10**: 1 sale, newest 2026-10-11 at $82
 
 ## 2010 Pokémon Japanese Clash At the Summit 1st Edition Ambipom-Reverse Foil #69
 `ambipom-reverse-foil-japanese-clash-at-summit-1st-edition-reverse-holo-69` · checked 2026-12-18 · https://alt.xyz/itm/e549b182-06de-4e82-a75f-0cedc3f879a8/sold, https://alt.xyz/itm/e99defcf-88cf-4a6a-9576-5d89aab17cea/sold
@@ -73194,10 +73197,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 4 sales, newest 2026-09-13 at $151
 
 ## 2010 Tyranitar Constructed Starter Deck Japanese Holo Houndoom #8
-`houndoom-japanese-tyranitar-constructed-starter-deck-holo-8` · checked 2026-12-17 · https://alt.xyz/itm/4f1cd8f2-a5e5-4a7d-b4ab-05eeb2c8342f/sold
+`houndoom-japanese-tyranitar-constructed-starter-deck-holo-8` · checked 2026-12-19 · https://alt.xyz/itm/4f1cd8f2-a5e5-4a7d-b4ab-05eeb2c8342f/sold, https://alt.xyz/itm/9c2fbcaf-82fd-46b9-b9d5-44d3a02565d5/sold
 
 - **CGC 9**: 1 sale, newest 2026-12-03 at $223
-- **CGC 7.5**: 1 sale, newest 2026-11-11 at $200
+- **CGC 8.5**: 1 sale, newest 2026-02-01 at $43
+- **CGC 6.5**: 1 sale, newest 2026-04-01 at $32
+- **CGC 7.5**: 2 sales, newest 2026-11-11 at $200
 
 ## 2010 Undaunted English Undaunted Prerelease Promo Leafeon #17
 `leafeon-undaunted-promo-prerelease-17` · checked 2026-12-18 · https://alt.xyz/itm/e17b14d0-12f6-4e79-b599-85ca98655850/sold, https://alt.xyz/itm/d2f92fd5-4ae8-42a3-b83c-e8ee803605d8/sold
