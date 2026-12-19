@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 372215 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 372287 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -66685,13 +66685,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 2 sales, newest 2025-12-21 at $300
 
 ## 2010 Naruto CCG Promo #PR061 Naruto Uzumaki Gen Con Indy Exclusive
-`naruto-ccg-promo-pr061-gen-con-indy` · checked 2026-12-07 · eBay, Alt
+`naruto-ccg-promo-pr061-gen-con-indy` · checked 2026-12-19 · eBay, Alt, https://alt.xyz/itm/0383a21b-6c0f-4c65-bbcd-7d832bc8fbd6/sold
 
 - **PSA 10**: 1 sale, newest 2026-06-22 at $3,000
 - PSA 9: *none found*
 - PSA 8: *none found*
 - PSA 7: *none found*
-- **PSA 6**: 2 sales, newest 2026-12-02 at $1,510
+- **PSA 6**: 3 sales, newest 2026-12-02 at $1,510
 - PSA 5: *none found*
 - PSA 4: *none found*
 - PSA 3: *none found*
@@ -66702,8 +66702,8 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - CGC 9: *none found*
 - BGS 10: *none found*
 - BGS 9.5: *none found*
-- BGS 9: *none found*
-- **Raw**: 5 sales, newest 2026-10-25 at $1,525
+- **BGS 9**: 1 sale, newest 2023-04-09 at $210
+- **BGS 8.5**: 1 sale, newest 2026-05-31 at $179
 
 ## 2010 Pikachu World Collection - Italian (Non Jp Back) Holo Pikachu
 `pikachu-world-collection-italian-holo` · checked 2026-12-18 · https://alt.xyz/itm/8eafb2fb-e3dc-4dd6-b77a-d6e78b62a6a5/sold, https://alt.xyz/itm/4a59e9f0-2b48-4671-82aa-0d625e56073b/sold
@@ -71628,9 +71628,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-11-15 at $140
 
 ## 2010 Pokémon Japanese Reviving Legends 1st Edition Raikou & Suicune LEGEND (Top) #67 Holo
-`raikou-suicune-legend-japanese-reviving-legends-1st-edition-holo-67` · checked 2026-12-05 · -
+`raikou-suicune-legend-japanese-reviving-legends-1st-edition-holo-67` · checked 2026-12-19 · https://alt.xyz/itm/70955795-36a1-4d36-be7a-194f2f7e1739/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-03 at $580
+- **PSA 10**: 16 sales, newest 2026-12-03 at $580
+- **PSA 9**: 14 sales, newest 2026-09-07 at $200
+- **PSA 8**: 16 sales, newest 2026-11-01 at $183
+- **PSA 7**: 2 sales, newest 2026-09-22 at $26
+- **PSA 6**: 5 sales, newest 2026-07-12 at $61
+- **PSA 5**: 1 sale, newest 2021-09-12 at $21
+- **PSA 4**: 1 sale, newest 2026-09-18 at $65
+- **PSA 2**: 1 sale, newest 2025-04-20 at $60
+- **CGC 10**: 1 sale, newest 2026-10-09 at $900
+- **CGC 8.5**: 2 sales, newest 2026-12-02 at $188
+- **CGC 7**: 1 sale, newest 2023-10-22 at $37
+- **BGS 10**: 6 sales, newest 2025-11-02 at $405
+- **BGS 9.5**: 5 sales, newest 2026-04-21 at $369
+- **CGC Pristine 10**: 4 sales, newest 2026-09-07 at $899
 
 ## 2010 Pokémon Japanese Reviving Legends 1st Edition Rare Candy-Reverse Foil #71
 `rare-candy-reverse-foil-japanese-reviving-legends-1st-edition-reverse-holo-71` · checked 2026-12-18 · https://alt.xyz/itm/aa76f5e1-546f-4622-b869-e650669d7222/sold, https://alt.xyz/itm/a5d3613c-2c8f-4cff-a403-829711ae560e/sold
