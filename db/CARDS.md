@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 374011 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 374255 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -33732,21 +33732,52 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-06-18 at $79,300
 
 ## 2003 Pokémon Skyridge Crystal Charizard #146/144 Reverse Holo
-`charizard-skyridge-crystal-reverse-holo-146` · checked 2026-12-04 · eBay (3-year), Fanatics, Goldin
+`charizard-skyridge-crystal-reverse-holo-146` · checked 2026-12-20 · eBay (3-year), Fanatics, Goldin, https://alt.xyz/itm/1fa82ffe-4221-460e-b866-87ccd9c681a0/sold
 
-- **PSA 10**: 6 sales, newest 2026-09-20 at $30,000
-- **PSA 9**: 3 sales, newest 2026-11-23 at $6,000
-- **PSA 8**: 3 sales, newest 2026-07-27 at $4,500
-- **PSA 7**: 2 sales, newest 2026-11-21 at $3,750
-- **PSA 6**: 4 sales, newest 2026-10-05 at $3,600
-- **PSA 3**: 1 sale, newest 2026-08-04 at $1,950
-- **PSA 1**: 2 sales, newest 2026-11-01 at $1,776
-- **CGC 9**: 1 sale, newest 2026-11-26 at $9,000
-- **BGS 9**: 2 sales, newest 2026-11-09 at $7,076
-- **BGS 8**: 1 sale, newest 2026-11-23 at $2,760
-- **CGC 2.5**: 1 sale, newest 2026-11-30 at $840
-- **CGC Pristine 10**: 1 sale, newest 2026-08-10 at $16,226
-- **PSA 8.5**: 1 sale, newest 2026-07-19 at $4,300
+- **PSA 10**: 18 sales, newest 2026-12-03 at $17,034
+- **PSA 9**: 15 sales, newest 2026-12-13 at $6,200
+- **PSA 8**: 15 sales, newest 2026-12-11 at $4,000
+- **PSA 7**: 13 sales, newest 2026-12-02 at $3,400
+- **PSA 6**: 16 sales, newest 2026-11-18 at $2,075
+- **PSA 5**: 13 sales, newest 2026-12-13 at $2,425
+- **PSA 4**: 13 sales, newest 2026-12-02 at $1,751
+- **PSA 3**: 15 sales, newest 2026-08-24 at $2,050
+- **PSA 2**: 9 sales, newest 2026-11-22 at $1,500
+- **PSA 1**: 16 sales, newest 2026-12-01 at $1,525
+- **CGC 10**: 16 sales, newest 2026-11-01 at $7,500
+- **CGC 9.5**: 2 sales, newest 2026-08-08 at $6,000
+- **CGC 9**: 7 sales, newest 2026-12-06 at $4,800
+- **CGC 8.5**: 1 sale, newest 2026-01-30 at $2,100
+- **CGC 8**: 5 sales, newest 2026-12-09 at $2,750
+- **CGC 7**: 1 sale, newest 2026-05-08 at $3,588
+- **BGS 9.5**: 14 sales, newest 2026-03-20 at $6,000
+- **BGS 9**: 13 sales, newest 2026-11-20 at $4,000
+- **BGS 8.5**: 12 sales, newest 2026-10-03 at $4,500
+- **BGS 8**: 9 sales, newest 2026-11-22 at $2,760
+- **BGS 2**: 1 sale, newest 2024-01-31 at $550
+- **BGS 2.5**: 1 sale, newest 2022-07-27 at $550
+- **BGS 3.5**: 3 sales, newest 2026-02-15 at $1,193
+- **BGS 4**: 1 sale, newest 2026-11-22 at $1,656
+- **BGS 5**: 1 sale, newest 2024-12-14 at $610
+- **BGS 5.5**: 1 sale, newest 2024-10-24 at $431
+- **BGS 6**: 1 sale, newest 2026-06-04 at $2,401
+- **BGS 6.5**: 4 sales, newest 2025-11-03 at $1,500
+- **BGS 7**: 6 sales, newest 2026-02-18 at $2,252
+- **BGS Authentic**: 1 sale, newest 2023-03-15 at $541
+- **CGC 2.5**: 1 sale, newest 2026-11-29 at $840
+- **CGC 3**: 3 sales, newest 2026-01-04 at $780
+- **CGC 3.5**: 1 sale, newest 2025-08-15 at $850
+- **CGC 4**: 1 sale, newest 2026-05-25 at $1,399
+- **CGC 4.5**: 1 sale, newest 2025-05-18 at $720
+- **CGC 5**: 1 sale, newest 2026-10-25 at $1,625
+- **CGC 5.5**: 1 sale, newest 2024-07-04 at $800
+- **CGC 6**: 1 sale, newest 2026-08-02 at $2,850
+- **CGC 6.5**: 2 sales, newest 2026-11-08 at $3,500
+- **CGC 7.5**: 1 sale, newest 2024-11-29 at $1,300
+- **CGC Authentic**: 6 sales, newest 2026-11-22 at $588
+- **CGC Pristine 10**: 2 sales, newest 2026-08-09 at $16,226
+- **PSA 1.5**: 3 sales, newest 2025-11-22 at $1,000
+- **PSA 8.5**: 2 sales, newest 2026-07-19 at $4,300
 
 ## 2004 Pokémon EX FireRed & LeafGreen Articuno ex #114 Holo
 `articuno-ex-ex-firered-leafgreen-holo-114` · checked 2026-12-16 · eBay, Alt, Goldin, Heritage, Fanatics, https://alt.xyz/itm/a9295fbc-8de6-4e4d-9ca0-471521f43366/sold
@@ -71383,10 +71414,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2025-12-10 at $17
 
 ## 2010 Pokémon Hs Unleashed Holo Politoed-Reverse Foil #7
-`politoed-reverse-foil-hs-unleashed-reverse-holo-7` · checked 2026-12-17 · https://alt.xyz/itm/2b2de419-9c70-41a9-8339-f560c34ec267/sold
+`politoed-reverse-foil-hs-unleashed-reverse-holo-7` · checked 2026-12-20 · https://alt.xyz/itm/2b2de419-9c70-41a9-8339-f560c34ec267/sold, https://alt.xyz/itm/74f0d920-4030-4f17-8f7c-b120780504ba/sold
 
-- **PSA 8**: 1 sale, newest 2026-12-04 at $50
-- **PSA 7**: 1 sale, newest 2026-11-15 at $53
+- **CGC 9**: 1 sale, newest 2024-07-21 at $12
+- **CGC 8.5**: 1 sale, newest 2026-04-30 at $34
+- **CGC 7**: 1 sale, newest 2024-12-08 at $6
+- **CGC 6.5**: 1 sale, newest 2024-04-28 at $16
+- **CGC 7.5**: 1 sale, newest 2026-10-04 at $30
 
 ## 2010 Pokémon Hs Unleashed Holo Shaymin #8
 `shaymin-hs-unleashed-holo-8` · checked 2026-12-18 · https://alt.xyz/itm/efef7281-461d-4df1-b963-7114a77ba96c/sold, https://alt.xyz/itm/64aa3caf-e059-483c-88f0-a08a20c31d75/sold

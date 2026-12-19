@@ -10240,3 +10240,5 @@ electabuzz-japanese-legend-clash-at-summit-1st-edition-29 | ONEREAD-DONE | 2026-
 wailmer-japanese-clash-at-summit-1st-edition-reverse-holo-22 | ONEREAD-DONE | 2026-12-20 | replaced 3 sales (last 12 months + Alt's span per grade) with 10 from Alt; pop 8 grades
 elekid-japanese-pokemoin-clash-at-summit-1st-edition-28 | ONEREAD-DONE | 2026-12-20 | replaced 3 sales (last 12 months + Alt's span per grade) with 12 from Alt; pop 12 grades
 magmortar-japanese-clash-at-summit-l3-14 | ONEREAD-DONE | 2026-12-20 | replaced 2 sales (last 12 months + Alt's span per grade) with 11 from Alt; pop 6 grades
+politoed-reverse-foil-hs-unleashed-reverse-holo-7 | ONEREAD-DONE | 2026-12-20 | replaced 2 sales (last 12 months + Alt's span per grade) with 5 from Alt; pop 7 grades
+charizard-skyridge-crystal-reverse-holo-146 | ONEREAD-DONE | 2026-12-20 | replaced 23 sales (last 12 months + Alt's span per grade) with 264 from Alt; pop 51 grades
