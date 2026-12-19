@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 368783 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 368817 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -50194,9 +50194,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-10-01 at $100
 
 ## 2008 Infernape Vs Gallade SP Deck Kit - Pt (Purple) Japanese Gallade Half Deck Gallade 4 Lv X #9
-`gallade-4-lv-x-japanese-infernape-vs-sp-deck-kit-purple-9` · checked 2026-12-16 · -
+`gallade-4-lv-x-japanese-infernape-vs-sp-deck-kit-purple-9` · checked 2026-12-19 · https://alt.xyz/itm/bb57a2f5-e035-4b7f-9b11-dfbef39a766f/sold
 
-- **CGC 10**: 2 sales, newest 2026-12-14 at $169
+- **CGC 10**: 6 sales, newest 2026-12-14 at $169
 
 ## 2008 Intense Fight In the Destroyed Sky - Japanese Holo Drifloon #044
 `drifloon-japanese-intense-fight-in-destroyed-sky-holo-44` · checked 2026-12-17 · https://alt.xyz/itm/04084bd0-0c7f-4372-906a-c38ebc26c6e0/sold
@@ -55953,9 +55953,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2025-09-04 at $65
 
 ## 2008 Pokémon Galactic's Conquest Japanese Holo Palkia G #32
-`palkia-g-japanese-galactics-conquest-holo-32` · checked 2026-12-16 · -
+`palkia-g-japanese-galactics-conquest-holo-32` · checked 2026-12-19 · https://alt.xyz/itm/09cd30d2-db54-4dba-9bc8-2a597f31fd13/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-19 at $391
+- **PSA 10**: 15 sales, newest 2026-11-19 at $391
+- **PSA 9**: 13 sales, newest 2026-05-10 at $41
+- **PSA 8**: 1 sale, newest 2026-05-09 at $46
+- **PSA 7**: 1 sale, newest 2025-07-25 at $8
+- **CGC 10**: 1 sale, newest 2026-08-30 at $59
+- **CGC 9**: 1 sale, newest 2025-05-19 at $4
+- **CGC 8.5**: 1 sale, newest 2026-11-29 at $12
+- **CGC 4.5**: 1 sale, newest 2026-08-02 at $6
+- **CGC Pristine 10**: 1 sale, newest 2026-11-15 at $210
 
 ## 2008 Pokémon Galactics Conquest 1st Edition Japanese Delcatty #76
 `delcatty-japanese-galactics-conquest-1st-edition-76` · checked 2026-12-19 · https://alt.xyz/itm/de2dcc88-a86a-4fd0-835e-a3a727c7e10b/sold

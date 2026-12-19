@@ -9797,3 +9797,5 @@ electabuzz-japanese-galactics-conquest-holo-95 | ONEREAD-DONE | 2026-12-19 | rep
 lumineon-stormfront-holo-4 | ONEREAD-DONE | 2026-12-19 | replaced 3 sales (last 12 months + Alt's span per grade) with 56 from Alt; pop 21 grades
 gardevoir-japanese-galactics-conquest-holo-45 | ONEREAD-DONE | 2026-12-19 | replaced 3 sales (last 12 months + Alt's span per grade) with 34 from Alt; pop 18 grades
 blaziken-japanese-galactics-conquest-holo-22 | ONEREAD-DONE | 2026-12-19 | replaced 5 sales (last 12 months + Alt's span per grade) with 39 from Alt; pop 16 grades
+palkia-g-japanese-galactics-conquest-holo-32 | ONEREAD-DONE | 2026-12-19 | replaced 5 sales (last 12 months + Alt's span per grade) with 35 from Alt; pop 18 grades
+gallade-4-lv-x-japanese-infernape-vs-sp-deck-kit-purple-9 | ONEREAD-DONE | 2026-12-19 | replaced 2 sales (last 12 months + Alt's span per grade) with 6 from Alt; pop 4 grades
