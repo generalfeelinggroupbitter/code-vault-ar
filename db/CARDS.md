@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 369093 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 369258 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -63006,12 +63006,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 2 sales, newest 2026-11-15 at $32
 
 ## 2009 Pokémon Platinum Holo Dialga #6
-`dialga-platinum-holo-6` · checked 2026-12-16 · -
+`dialga-platinum-holo-6` · checked 2026-12-19 · https://alt.xyz/itm/6b518b0f-b836-448b-b9e7-e38276818c55/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-09 at $30,400
-- **PSA 9**: 2 sales, newest 2026-12-06 at $872
-- **PSA 8**: 2 sales, newest 2026-09-27 at $500
-- **CGC 10**: 1 sale, newest 2026-12-10 at $1,380
+- **PSA 10**: 4 sales, newest 2026-10-09 at $30,400
+- **PSA 9**: 16 sales, newest 2026-12-06 at $872
+- **PSA 8**: 15 sales, newest 2026-09-27 at $500
+- **PSA 7**: 12 sales, newest 2026-09-23 at $55
+- **PSA 6**: 6 sales, newest 2026-09-23 at $40
+- **PSA 5**: 1 sale, newest 2026-08-28 at $14
+- **PSA 1**: 2 sales, newest 2026-11-03 at $115
+- **CGC 10**: 3 sales, newest 2026-12-10 at $1,380
+- **CGC 9.5**: 2 sales, newest 2025-11-21 at $70
+- **CGC 9**: 2 sales, newest 2026-02-23 at $54
+- **CGC 8.5**: 5 sales, newest 2026-12-13 at $86
+- **CGC 8**: 5 sales, newest 2026-10-07 at $170
+- **BGS 8.5**: 1 sale, newest 2022-11-16 at $14
+- **BGS 7**: 1 sale, newest 2023-03-26 at $15
+- **CGC Authentic**: 1 sale, newest 2026-08-09 at $8
+- **CGC Pristine 10**: 1 sale, newest 2025-06-18 at $450
 
 ## 2009 Pokémon Platinum Holo Drapion Lv X #123
 `drapion-lv-x-platinum-holo-123` · checked 2026-12-17 · https://alt.xyz/itm/e0745220-56d1-4df9-8a70-634968a85e7a/sold
@@ -65428,25 +65440,35 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 5**: 1 sale, newest 2023-06-07 at $39
 
 ## 2009 Pokémon Rumble Promo Venusaur #1
-`venusaur-rumble-promo-1` · checked 2026-12-16 · -
+`venusaur-rumble-promo-1` · checked 2026-12-19 · https://alt.xyz/itm/844690b5-3da7-4b9d-bd6e-ce2516e19db6/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-04 at $22,200
-- **PSA 9**: 6 sales, newest 2026-12-03 at $2,166
-- **PSA 8**: 8 sales, newest 2026-12-11 at $660
-- **PSA 7**: 9 sales, newest 2026-12-13 at $401
-- **PSA 6**: 5 sales, newest 2026-12-01 at $385
-- **PSA 5**: 5 sales, newest 2026-12-03 at $320
-- **PSA 4**: 3 sales, newest 2026-12-13 at $290
+- **PSA 10**: 13 sales, newest 2026-10-04 at $22,200
+- **PSA 9**: 15 sales, newest 2026-12-03 at $2,390
+- **PSA 8**: 12 sales, newest 2026-12-11 at $660
+- **PSA 7**: 14 sales, newest 2026-12-13 at $401
+- **PSA 6**: 15 sales, newest 2026-12-01 at $385
+- **PSA 5**: 15 sales, newest 2026-12-03 at $320
+- **PSA 4**: 7 sales, newest 2026-12-17 at $206
 - **PSA 3**: 1 sale, newest 2026-11-05 at $258
-- **PSA 1**: 2 sales, newest 2026-10-16 at $550
-- **CGC 9.5**: 2 sales, newest 2026-12-07 at $889
-- **CGC 9**: 2 sales, newest 2026-11-22 at $690
-- **CGC 8.5**: 3 sales, newest 2026-12-13 at $511
-- **CGC 8**: 2 sales, newest 2026-11-19 at $364
+- **PSA 1**: 7 sales, newest 2026-12-17 at $421
+- **CGC 10**: 2 sales, newest 2025-10-19 at $598
+- **CGC 9.5**: 1 sale, newest 2026-12-07 at $889
+- **CGC 9**: 5 sales, newest 2026-11-22 at $690
+- **CGC 8.5**: 9 sales, newest 2026-12-13 at $511
+- **CGC 8**: 5 sales, newest 2026-11-19 at $442
+- **CGC 7**: 1 sale, newest 2024-06-30 at $36
 - **BGS 8.5**: 3 sales, newest 2026-12-03 at $437
+- **BGS 8**: 2 sales, newest 2026-04-19 at $291
 - **BGS 7.5**: 1 sale, newest 2026-09-28 at $1,500
+- **CGC 5.5**: 1 sale, newest 2026-06-05 at $232
+- **CGC 6**: 2 sales, newest 2026-02-03 at $140
+- **CGC 6.5**: 2 sales, newest 2026-04-06 at $214
 - **CGC 7.5**: 2 sales, newest 2026-12-09 at $375
-- **SGC 7**: 1 sale, newest 2026-11-07 at $305
+- **CGC Authentic**: 7 sales, newest 2026-10-30 at $160
+- **PSA 8.5**: 2 sales, newest 2026-07-12 at $565
+- **SGC 7**: 2 sales, newest 2026-11-07 at $305
+- **SGC 8**: 1 sale, newest 2022-02-21 at $35
+- **SGC 9**: 3 sales, newest 2026-09-05 at $1,100
 
 ## 2009 Pokémon Rumble Starmie #5
 `starmie-rumble-5` · checked 2026-12-17 · https://alt.xyz/itm/fcc2b505-9b1f-482d-b57b-42c26af80726/sold
