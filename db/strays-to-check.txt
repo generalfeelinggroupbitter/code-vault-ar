@@ -1517,3 +1517,7 @@ swalot-ex-crystal-guardians-holo-11 | PSA 8 | $6 | 2026-08-17 | Alt-reported eBa
 weezing-ex-delta-species-reverse-holo-33 | PSA 9 | $13 | 2025-03-16 | Alt-reported eBay (auction) | grade median $112 | OPEN
 weezing-ex-delta-species-reverse-holo-33 | PSA 7 | $6 | 2025-01-08 | Alt-reported eBay (auction) | grade median $30 | OPEN
 weezing-ex-delta-species-reverse-holo-33 | PSA 9 | $26 | 2023-06-11 | Alt-reported eBay (auction) | grade median $112 | OPEN
+rapidash-japanese-base-expansion-pack-1st-edition-holo-105 | PSA 10 | $25 | 2026-12-04 | Alt-reported PWCC/Fanatics Collect (best offer) | grade median $600 | OPEN
+rapidash-japanese-base-expansion-pack-1st-edition-holo-105 | PSA 7 | $20 | 2026-02-11 | Alt-reported eBay (auction) | grade median $82 | OPEN
+rapidash-japanese-base-expansion-pack-1st-edition-holo-105 | PSA 8 | $25 | 2025-09-07 | Alt-reported eBay (best offer) | grade median $140 | OPEN
+rapidash-japanese-base-expansion-pack-1st-edition-holo-105 | PSA 8 | $22 | 2024-10-02 | Alt-reported eBay (best offer) | grade median $140 | OPEN

@@ -9978,3 +9978,5 @@ alakazam-lv-x-japanese-bonds-end-of-time-holo-42 | MACHINE-FAIL | 2026-12-19 | n
 cinccino-master-ball-japanese-black-bolt-78 | MACHINE-FAIL | 2026-12-19 | page title does not match: 2025 Pokemon Card Game Scarlet & Violet Black Bolt Japanese Cinccino Master Ball Reverse #078
 naruto-ccg-promo-pr061-gen-con-indy | ONEREAD-DONE | 2026-12-19 | replaced 8 sales (last 12 months + Alt's span per grade) with 6 from Alt; pop 8 grades
 raikou-suicune-legend-japanese-reviving-legends-1st-edition-holo-67 | ONEREAD-DONE | 2026-12-19 | replaced 1 sales (last 12 months + Alt's span per grade) with 75 from Alt; pop 29 grades
+rapidash-japanese-base-expansion-pack-1st-edition-holo-105 | ONEREAD-DONE | 2026-12-19 | replaced 2 sales (last 12 months + Alt's span per grade) with 109 from Alt; pop 27 grades
+giratina-vstar-japanese-lost-abyss-gold-ur-125 | ONEREAD-DONE | 2026-12-19 | replaced 0 sales (last 12 months + Alt's span per grade) with 98 from Alt; pop 21 grades

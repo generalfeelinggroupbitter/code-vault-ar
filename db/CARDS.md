@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 372287 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 372492 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20531,10 +20531,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 4 sales, newest 2026-12-10 at $1,620
 
 ## 2001 Pokémon Japanese Base Expansion Pack (PSA: Expedition) Rapidash #105 Holo 1st Edition
-`rapidash-japanese-base-expansion-pack-1st-edition-holo-105` · checked 2026-12-16 · Fanatics Collect
+`rapidash-japanese-base-expansion-pack-1st-edition-holo-105` · checked 2026-12-19 · Fanatics Collect, https://alt.xyz/itm/66a69acf-8cbe-4b5f-a638-2e46da94efeb/sold
 
-- **PSA 9**: 1 sale, newest 2026-11-16 at $222
-- **CGC 10**: 1 sale, newest 2026-12-13 at $252
+- **PSA 10**: 16 sales, newest 2026-12-04 at $25
+- **PSA 9**: 15 sales, newest 2026-11-19 at $186
+- **PSA 8**: 15 sales, newest 2026-12-06 at $140
+- **PSA 7**: 6 sales, newest 2026-10-24 at $109
+- **PSA 6**: 7 sales, newest 2026-09-27 at $80
+- **PSA 5**: 3 sales, newest 2026-09-10 at $67
+- **PSA 4**: 1 sale, newest 2026-03-16 at $36
+- **CGC 10**: 13 sales, newest 2026-12-13 at $252
+- **CGC 9.5**: 3 sales, newest 2026-06-21 at $156
+- **CGC 9**: 9 sales, newest 2026-11-13 at $151
+- **CGC 8.5**: 2 sales, newest 2026-08-23 at $82
+- **CGC 8**: 5 sales, newest 2026-11-08 at $84
+- **CGC 7**: 1 sale, newest 2025-05-28 at $38
+- **BGS 9.5**: 1 sale, newest 2023-09-12 at $41
+- **BGS 9**: 1 sale, newest 2026-10-07 at $225
+- **CGC 5**: 1 sale, newest 2026-08-14 at $45
+- **CGC 5.5**: 2 sales, newest 2026-11-01 at $47
+- **CGC 6.5**: 1 sale, newest 2026-11-03 at $49
+- **CGC 7.5**: 4 sales, newest 2026-11-01 at $74
+- **CGC Authentic**: 1 sale, newest 2026-08-17 at $50
+- **CGC Pristine 10**: 2 sales, newest 2024-08-21 at $152
 
 ## 2001 Pokémon Japanese Base Expansion Pack (PSA: Expedition) Skarmory #128 Holo 1st Edition
 `skarmory-japanese-base-expansion-pack-1st-edition-holo-128` · checked 2026-12-16 · Fanatics Collect, https://alt.xyz/itm/32296b0e-6d27-4e09-9e62-370df2574c8f/sold
@@ -76503,9 +76522,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 15 sales, newest 2026-11-13 at $100
 
 ## 2022 Pokémon Japanese Lost Abyss Giratina VSTAR #125/100 Gold UR
-`giratina-vstar-japanese-lost-abyss-gold-ur-125` · checked 2026-12-07 · -
+`giratina-vstar-japanese-lost-abyss-gold-ur-125` · checked 2026-12-19 · https://alt.xyz/itm/32abfe6e-7281-4c81-a2b0-bee0ff5ef642/sold
 
-- **PSA 10**: 1 sale, newest 2023-02-10 at $79
+- **PSA 10**: 17 sales, newest 2026-12-11 at $120
+- **PSA 9**: 5 sales, newest 2026-08-21 at $21
+- **PSA 8**: 7 sales, newest 2026-09-23 at $50
+- **PSA 6**: 1 sale, newest 2026-08-01 at $45
+- **PSA 4**: 1 sale, newest 2024-06-09 at $11
+- **CGC 10**: 13 sales, newest 2026-07-16 at $58
+- **CGC 9**: 1 sale, newest 2026-04-03 at $29
+- **BGS 10**: 14 sales, newest 2026-11-08 at $84
+- **BGS 9.5**: 15 sales, newest 2026-09-26 at $120
+- **BGS Black Label 10**: 9 sales, newest 2026-10-18 at $1,376
+- **CGC Pristine 10**: 16 sales, newest 2026-09-29 at $70
 
 ## 2022 Pokémon Japanese Lost Abyss Rotom V #104/100 Full Art
 `rotom-v-japanese-lost-abyss-full-art-104` · checked 2026-12-16 · -
