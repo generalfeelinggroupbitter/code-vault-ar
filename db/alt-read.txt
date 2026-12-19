@@ -9803,3 +9803,5 @@ rampardos-gl-japanese-bonds-to-end-of-time-51 | ONEREAD-DONE | 2026-12-19 | repl
 rampardos-gl-japanese-bonds-to-end-of-time-1st-edition-holo-51 | ONEREAD-DONE | 2026-12-19 | replaced 5 sales (last 12 months + Alt's span per grade) with 69 from Alt; pop 20 grades
 houndoom-japanese-sp-1st-edition-10 | ONEREAD-DONE | 2026-12-19 | replaced 4 sales (last 12 months + Alt's span per grade) with 55 from Alt; pop 17 grades
 chinchou-legends-awakened-reverse-holo-87 | ONEREAD-DONE | 2026-12-19 | replaced 2 sales (last 12 months + Alt's span per grade) with 17 from Alt; pop 7 grades
+flareon-japanese-bonds-to-end-of-time-1st-edition-11 | ONEREAD-DONE | 2026-12-19 | replaced 4 sales (last 12 months + Alt's span per grade) with 41 from Alt; pop 18 grades
+flying-pikachu-platinum-rising-rivals-holo-113 | ONEREAD-DONE | 2026-12-19 | replaced 34 sales (last 12 months + Alt's span per grade) with 130 from Alt; pop 38 grades

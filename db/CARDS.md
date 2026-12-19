@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 368960 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 369093 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -49910,11 +49910,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 2 sales, newest 2026-05-02 at $190
 
 ## 2008 Bonds To the End of Time - Pt2 Japanese 1st Edition Flareon #11
-`flareon-japanese-bonds-to-end-of-time-1st-edition-11` · checked 2026-12-16 · -
+`flareon-japanese-bonds-to-end-of-time-1st-edition-11` · checked 2026-12-19 · https://alt.xyz/itm/31f88ca0-49cf-4066-9e13-acb598d84132/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-06 at $81
-- **PSA 9**: 1 sale, newest 2026-09-18 at $51
-- **PSA 8**: 1 sale, newest 2026-11-06 at $70
+- **PSA 10**: 16 sales, newest 2026-12-06 at $81
+- **PSA 9**: 6 sales, newest 2026-09-18 at $51
+- **PSA 8**: 2 sales, newest 2026-11-06 at $70
+- **PSA 7**: 1 sale, newest 2026-12-12 at $23
+- **PSA 4**: 1 sale, newest 2023-02-19 at $20
+- **CGC 10**: 1 sale, newest 2024-09-22 at $32
+- **CGC 9.5**: 2 sales, newest 2026-06-06 at $16
+- **CGC 9**: 3 sales, newest 2026-04-20 at $14
+- **CGC 8.5**: 1 sale, newest 2026-11-23 at $11
+- **CGC 8**: 1 sale, newest 2026-05-11 at $10
+- **CGC 7.5**: 1 sale, newest 2026-01-31 at $9
+- **CGC Authentic**: 3 sales, newest 2026-12-06 at $11
+- **CGC Pristine 10**: 3 sales, newest 2026-10-12 at $225
 
 ## 2008 Bonds To the End of Time - Pt2 Japanese Holo 1st Edition Rampardos Gl #51
 `rampardos-gl-japanese-bonds-to-end-of-time-1st-edition-holo-51` · checked 2026-12-19 · https://alt.xyz/itm/2ca4c0ea-e1c0-4a1b-a682-4a7985a34435/sold
@@ -63684,17 +63694,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 2 sales, newest 2022-01-11 at $95
 
 ## 2009 Pokémon Platinum Rising Rivals Holo Flying Pikachu #113
-`flying-pikachu-platinum-rising-rivals-holo-113` · checked 2026-12-16 · -
+`flying-pikachu-platinum-rising-rivals-holo-113` · checked 2026-12-19 · https://alt.xyz/itm/47867097-dae3-444c-b642-105bc07000f8/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-29 at $146,400
-- **PSA 9**: 2 sales, newest 2026-12-13 at $2,951
-- **PSA 8**: 11 sales, newest 2026-12-02 at $699
-- **PSA 7**: 12 sales, newest 2026-11-28 at $339
-- **PSA 6**: 2 sales, newest 2026-12-04 at $218
-- **PSA 2**: 1 sale, newest 2026-12-11 at $240
-- **PSA 1**: 1 sale, newest 2026-11-30 at $250
-- **CGC 8.5**: 3 sales, newest 2026-12-12 at $475
-- **CGC 8**: 1 sale, newest 2026-10-11 at $371
+- **PSA 10**: 5 sales, newest 2026-11-29 at $146,400
+- **PSA 9**: 16 sales, newest 2026-12-13 at $2,951
+- **PSA 8**: 14 sales, newest 2026-12-02 at $699
+- **PSA 7**: 16 sales, newest 2026-11-28 at $339
+- **PSA 6**: 15 sales, newest 2026-12-04 at $218
+- **PSA 5**: 6 sales, newest 2026-12-08 at $175
+- **PSA 4**: 5 sales, newest 2026-11-04 at $185
+- **PSA 2**: 3 sales, newest 2026-12-11 at $240
+- **PSA 1**: 4 sales, newest 2026-11-30 at $250
+- **CGC 10**: 2 sales, newest 2025-12-07 at $466
+- **CGC 9.5**: 2 sales, newest 2026-04-12 at $1,041
+- **CGC 9**: 6 sales, newest 2026-07-27 at $699
+- **CGC 8.5**: 14 sales, newest 2026-12-12 at $475
+- **CGC 8**: 9 sales, newest 2026-10-11 at $371
+- **CGC 7**: 3 sales, newest 2025-08-25 at $48
+- **BGS 9**: 1 sale, newest 2026-08-11 at $1,200
+- **BGS 8.5**: 3 sales, newest 2026-08-30 at $531
+- **CGC 5.5**: 1 sale, newest 2025-04-25 at $100
+- **CGC 6.5**: 2 sales, newest 2026-08-23 at $180
+- **CGC 7.5**: 2 sales, newest 2026-02-25 at $100
+- **SGC 7**: 1 sale, newest 2024-03-17 at $25
 
 ## 2009 Pokémon Platinum Rising Rivals Holo Frost Rotom #RT2
 `frost-rotom-platinum-rising-rivals-holo-rt2` · checked 2026-12-17 · https://alt.xyz/itm/43040cb4-125c-46e6-a22a-304a4dbbe138/sold
