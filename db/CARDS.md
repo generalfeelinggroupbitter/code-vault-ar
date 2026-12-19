@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 373972 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 373993 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -66739,9 +66739,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-05-31 at $8
 
 ## 2010 Clash At the Summit Japanese 1st Edition Reverse Holo Wailmer #22
-`wailmer-japanese-clash-at-summit-1st-edition-reverse-holo-22` · checked 2026-12-17 · https://alt.xyz/itm/9643a612-987b-48be-9c31-95ed0925625d/sold
+`wailmer-japanese-clash-at-summit-1st-edition-reverse-holo-22` · checked 2026-12-20 · https://alt.xyz/itm/9643a612-987b-48be-9c31-95ed0925625d/sold, https://alt.xyz/itm/885576c6-f046-4d26-afe8-2330a4819fb0/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-01 at $140
+- **PSA 10**: 8 sales, newest 2026-12-01 at $140
+- **PSA 9**: 1 sale, newest 2023-02-20 at $15
+- **CGC 10**: 1 sale, newest 2025-03-02 at $16
 
 ## 2010 Heartgold & Soulsilver English Cosmos Holo Mind Flood Theme Deck Feraligatr #20
 `feraligatr-cosmos-holo-20` · checked 2026-12-17 · https://alt.xyz/itm/8a91dec8-0b68-4211-8663-3637722288d2/sold
@@ -71992,9 +71994,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-14 at $79
 
 ## 2010 Pokémon Legend Clash At the Summit Japanese 1st Edition Electabuzz #29
-`electabuzz-japanese-legend-clash-at-summit-1st-edition-29` · checked 2026-12-17 · https://alt.xyz/itm/719e3b6f-90c6-41a7-b719-4cff8a129b83/sold
+`electabuzz-japanese-legend-clash-at-summit-1st-edition-29` · checked 2026-12-20 · https://alt.xyz/itm/719e3b6f-90c6-41a7-b719-4cff8a129b83/sold, https://alt.xyz/itm/11c3851d-08d0-470c-9e1e-a79d67e8321f/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-03 at $131
+- **PSA 10**: 6 sales, newest 2026-10-03 at $131
+- **PSA 9**: 2 sales, newest 2025-01-04 at $11
+- **CGC 10**: 4 sales, newest 2026-09-14 at $41
+- **CGC 9**: 3 sales, newest 2026-04-12 at $12
+- **CGC 8.5**: 1 sale, newest 2026-04-12 at $8
 
 ## 2010 Pokémon Legend Clash At the Summit Japanese 1st Edition Holo Electivire #30
 `electivire-japanese-legend-clash-at-summit-1st-edition-holo-30` · checked 2026-12-18 · https://alt.xyz/itm/0ddfe5c0-6105-4029-a029-7deaeba9b53f/sold, https://alt.xyz/itm/b4d1dfcd-702f-4b65-a0e7-d45686c97fab/sold

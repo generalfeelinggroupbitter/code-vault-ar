@@ -10236,3 +10236,5 @@ togetic-japanese-card-game-legend-reviving-legends-1st-edition-reverse-holo-60 |
 kingdra-japanese-card-game-legend-reviving-legends-1st-edition-reverse-holo-14 | ONEREAD-DONE | 2026-12-20 | replaced 3 sales (last 12 months + Alt's span per grade) with 15 from Alt; pop 9 grades
 haunter-japanese-card-game-legend-lost-link-enhanced-expansion-pack-14 | ONEREAD-DONE | 2026-12-20 | replaced 2 sales (last 12 months + Alt's span per grade) with 30 from Alt; pop 11 grades
 grimer-japanese-card-game-legend-reviving-legends-1st-edition-reverse-holo-22 | ONEREAD-DONE | 2026-12-20 | replaced 2 sales (last 12 months + Alt's span per grade) with 12 from Alt; pop 7 grades
+electabuzz-japanese-legend-clash-at-summit-1st-edition-29 | ONEREAD-DONE | 2026-12-20 | replaced 2 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 8 grades
+wailmer-japanese-clash-at-summit-1st-edition-reverse-holo-22 | ONEREAD-DONE | 2026-12-20 | replaced 3 sales (last 12 months + Alt's span per grade) with 10 from Alt; pop 8 grades
