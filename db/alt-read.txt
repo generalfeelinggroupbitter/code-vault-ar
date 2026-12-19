@@ -9891,3 +9891,5 @@ pikachu-japanese-world-collection | ONEREAD-DONE | 2026-12-19 | replaced 14 sale
 gyarados-italian-123 | ONEREAD-DONE | 2026-12-19 | replaced 6 sales (last 12 months + Alt's span per grade) with 24 from Alt; pop 10 grades
 thundurus-japanese-collection-bw1-54 | ONEREAD-DONE | 2026-12-19 | replaced 3 sales (last 12 months + Alt's span per grade) with 41 from Alt; pop 16 grades
 entei-raikou-legend-japanese-reviving-legends-l2-64 | ONEREAD-DONE | 2026-12-19 | replaced 4 sales (last 12 months + Alt's span per grade) with 20 from Alt; pop 17 grades
+meganium-promo-26b123 | ONEREAD-DONE | 2026-12-19 | replaced 10 sales (last 12 months + Alt's span per grade) with 86 from Alt; pop 24 grades
+groudon-legend-kyogre-japanese-clash-at-summit-l3-1st-edition-71 | ONEREAD-DONE | 2026-12-19 | replaced 5 sales (last 12 months + Alt's span per grade) with 62 from Alt; pop 29 grades

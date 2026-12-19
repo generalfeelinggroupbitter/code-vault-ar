@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 371289 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 371422 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -66381,10 +66381,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-15 at $70
 
 ## 2010 Clash At the Summit - L3 Japanese 1st Edition Bottom Half Groudon Legend/Kyogre #71
-`groudon-legend-kyogre-japanese-clash-at-summit-l3-1st-edition-71` · checked 2026-12-17 · https://alt.xyz/itm/237f4e70-039f-4f2b-a601-608c3c4e8706/sold
+`groudon-legend-kyogre-japanese-clash-at-summit-l3-1st-edition-71` · checked 2026-12-19 · https://alt.xyz/itm/237f4e70-039f-4f2b-a601-608c3c4e8706/sold, https://alt.xyz/itm/f6293d9c-ada3-4e21-a723-2679d76be70c/sold
 
-- **PSA 9**: 2 sales, newest 2026-12-07 at $306
-- **PSA 8**: 3 sales, newest 2026-11-28 at $203
+- **PSA 10**: 15 sales, newest 2026-08-16 at $2,100
+- **PSA 9**: 16 sales, newest 2026-12-07 at $306
+- **PSA 8**: 12 sales, newest 2026-11-28 at $203
+- **PSA 7**: 2 sales, newest 2026-04-19 at $115
+- **PSA 6**: 5 sales, newest 2026-08-13 at $114
+- **PSA 3**: 1 sale, newest 2026-06-14 at $81
+- **PSA 1**: 1 sale, newest 2026-08-17 at $111
+- **CGC 9**: 1 sale, newest 2026-05-17 at $156
+- **CGC 8**: 1 sale, newest 2025-12-02 at $90
+- **BGS 10**: 1 sale, newest 2024-04-09 at $228
+- **BGS 9.5**: 1 sale, newest 2024-04-13 at $56
+- **BGS 9**: 1 sale, newest 2022-09-25 at $94
+- **CGC 2.5**: 3 sales, newest 2025-12-22 at $40
+- **CGC 4.5**: 1 sale, newest 2026-08-30 at $132
+- **CGC 6.5**: 1 sale, newest 2024-06-26 at $21
 
 ## 2010 Clash At the Summit - L3 Japanese 1st Edition Bottom Half Rayquaza & Deoxys Legend #75
 `rayquaza-deoxys-legend-japanese-clash-at-summit-l3-1st-edition-75` · checked 2026-12-17 · https://alt.xyz/itm/a7b70475-a5a9-4dbb-9975-1da63fb577b6/sold
@@ -70441,13 +70454,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 5 sales, newest 2026-12-06 at $11
 
 ## 2010 Pokémon Heartgold Soulsilver Promos Meganium #26b123
-`meganium-promo-26b123` · checked 2026-12-17 · https://alt.xyz/itm/7d7a54ba-b463-42a7-aed9-3d6d4746c9a5/sold
+`meganium-promo-26b123` · checked 2026-12-19 · https://alt.xyz/itm/7d7a54ba-b463-42a7-aed9-3d6d4746c9a5/sold, https://alt.xyz/itm/dfb73201-fc61-4f3c-848a-ab54c9086bb5/sold
 
-- **PSA 9**: 2 sales, newest 2026-12-04 at $233
-- **PSA 8**: 4 sales, newest 2026-11-11 at $170
-- **PSA 7**: 1 sale, newest 2026-10-13 at $50
-- **CGC 9**: 2 sales, newest 2026-10-25 at $100
-- **CGC 8**: 1 sale, newest 2026-10-25 at $195
+- **PSA 10**: 14 sales, newest 2026-09-02 at $3,600
+- **PSA 9**: 16 sales, newest 2026-12-04 at $233
+- **PSA 8**: 15 sales, newest 2026-11-11 at $170
+- **PSA 7**: 13 sales, newest 2026-10-13 at $50
+- **PSA 6**: 7 sales, newest 2026-09-30 at $21
+- **PSA 5**: 1 sale, newest 2022-09-25 at $9
+- **PSA 4**: 1 sale, newest 2026-02-27 at $14
+- **PSA 3**: 1 sale, newest 2026-11-13 at $41
+- **CGC 9**: 3 sales, newest 2026-10-25 at $100
+- **CGC 8.5**: 3 sales, newest 2026-06-20 at $30
+- **CGC 8**: 3 sales, newest 2026-10-25 at $195
+- **CGC 7**: 1 sale, newest 2026-10-25 at $23
+- **BGS 8.5**: 1 sale, newest 2025-12-12 at $16
+- **CGC 4.5**: 1 sale, newest 2026-11-15 at $8
+- **CGC 7.5**: 2 sales, newest 2026-10-30 at $20
+- **CGC Authentic**: 4 sales, newest 2026-10-18 at $6
 
 ## 2010 Pokémon Heartgold Soulsilver Promos Pokémon Day Pikachu #78
 `pikachu-promo-78` · checked 2026-12-17 · https://alt.xyz/itm/344a927c-a2aa-4f7f-bd54-bbe753c7d565/sold
