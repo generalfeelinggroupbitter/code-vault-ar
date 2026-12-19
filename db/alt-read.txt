@@ -10246,3 +10246,5 @@ combusken-ex-emerald-reverse-holo-25 | ONEREAD-DONE | 2026-12-20 | replaced 4 sa
 espeon-ex-sv-black-star-promo-175-holo | ONEREAD-DONE | 2026-12-20 | replaced 8 sales (last 12 months + Alt's span per grade) with 195 from Alt; pop 26 grades
 mew-ex-sv-black-star-promo-053-holo | ONEREAD-DONE | 2026-12-20 | replaced 3 sales (last 12 months + Alt's span per grade) with 374 from Alt; pop 36 grades
 rhydon-ex-hidden-legends-reverse-holo-46 | ONEREAD-DONE | 2026-12-20 | replaced 1 sales (last 12 months + Alt's span per grade) with 55 from Alt; pop 19 grades
+sprigatito-sv-black-star-promo-191-holo | ONEREAD-DONE | 2026-12-20 | replaced 1 sales (last 12 months + Alt's span per grade) with 96 from Alt; pop 20 grades
+tentacruel-ex-legend-maker-reverse-holo-45 | ONEREAD-DONE | 2026-12-20 | replaced 3 sales (last 12 months + Alt's span per grade) with 61 from Alt; pop 22 grades

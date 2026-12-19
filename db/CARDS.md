@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 374901 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 375054 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -46407,11 +46407,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-09-18 at $536
 
 ## 2006 Pokémon EX Legend Maker Tentacruel #45 Reverse Holo
-`tentacruel-ex-legend-maker-reverse-holo-45` · checked 2026-12-06 · eBay, Heritage
+`tentacruel-ex-legend-maker-reverse-holo-45` · checked 2026-12-20 · eBay, Heritage, https://alt.xyz/itm/f77f985c-9d47-4edf-ab99-1b46ada55432/sold
 
-- **PSA 9**: 1 sale, newest 2026-11-22 at $809
-- **PSA 8**: 1 sale, newest 2026-02-24 at $58
-- **CGC Pristine 10**: 1 sale, newest 2025-09-21 at $265
+- **PSA 10**: 3 sales, newest 2025-11-29 at $1,150
+- **PSA 9**: 16 sales, newest 2026-12-01 at $1,270
+- **PSA 8**: 16 sales, newest 2026-10-01 at $132
+- **PSA 7**: 1 sale, newest 2026-02-01 at $25
+- **PSA 6**: 2 sales, newest 2025-08-22 at $15
+- **CGC 10**: 4 sales, newest 2026-07-03 at $383
+- **CGC 9.5**: 2 sales, newest 2024-12-01 at $23
+- **CGC 9**: 8 sales, newest 2026-11-15 at $133
+- **CGC 8.5**: 1 sale, newest 2025-01-03 at $30
+- **CGC 8**: 3 sales, newest 2026-09-06 at $36
+- **CGC 4**: 1 sale, newest 2026-04-12 at $11
+- **CGC Authentic**: 2 sales, newest 2025-08-07 at $15
+- **CGC Pristine 10**: 2 sales, newest 2026-04-23 at $950
 
 ## 2006 Pokémon EX Legend Maker Torkoal #27 Reverse Holo
 `torkoal-ex-legend-maker-reverse-holo-27` · checked 2026-12-11 · eBay, Heritage, https://alt.xyz/itm/814986c4-8e14-4b93-adcb-c1c897d3007f/sold
@@ -83389,9 +83399,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-12-01 at $33
 
 ## Pokémon SV Black Star Promo #191 Sprigatito
-`sprigatito-sv-black-star-promo-191-holo` · checked 2026-12-07 · -
+`sprigatito-sv-black-star-promo-191-holo` · checked 2026-12-20 · https://alt.xyz/itm/566b6d35-3fa4-45f7-ba93-9e52daacccc0/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-04 at $750
+- **PSA 10**: 16 sales, newest 2026-12-04 at $750
+- **PSA 9**: 16 sales, newest 2026-12-13 at $7
+- **PSA 8**: 16 sales, newest 2026-12-13 at $17
+- **CGC 10**: 15 sales, newest 2026-11-19 at $31
+- **CGC 9.5**: 4 sales, newest 2025-11-23 at $7
+- **CGC 9**: 15 sales, newest 2026-12-06 at $8
+- **CGC 8.5**: 2 sales, newest 2025-11-23 at $6
+- **CGC 8**: 1 sale, newest 2026-03-10 at $11
+- **BGS 9.5**: 2 sales, newest 2025-08-28 at $7
+- **BGS 9**: 1 sale, newest 2025-07-10 at $7
+- **CGC 5.5**: 2 sales, newest 2026-09-22 at $16
+- **CGC Authentic**: 1 sale, newest 2026-06-21 at $6
+- **CGC Pristine 10**: 4 sales, newest 2026-05-21 at $250
+- **PSA 8.5**: 1 sale, newest 2025-04-19 at $9
 
 ## Pokémon SV Black Star Promo #196 Charizard ex
 `charizard-ex-sv-black-star-promo-196-holo` · checked 2026-12-16 · https://alt.xyz/itm/b639735a-7b44-4db0-b59f-aab3c166ef41/sold
