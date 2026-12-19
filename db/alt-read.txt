@@ -10218,3 +10218,5 @@ tyranitar-japanese-reviving-legends-1st-edition-reverse-holo-44 | MACHINE-FAIL |
 pikachu-world-collection-holo | MACHINE-FAIL | 2026-12-20 | no exact match in Alt search; Alt showed: 2000 Pokemon Pikachu World Collection Dutch Pikachu #4 / 2000 Pokemon Pikachu World Collection Birthday Pikachu #24 / 2010 Pikachu World Collection - Spanish Holo (Non Jp Back) Pikachu
 zekrom-japanese-55 | ONEREAD-DONE | 2026-12-20 | replaced 10 sales (last 12 months + Alt's span per grade) with 63 from Alt; pop 17 grades
 reshiram-japanese-collection-bw1-1st-edition-55 | ONEREAD-DONE | 2026-12-20 | replaced 3 sales (last 12 months + Alt's span per grade) with 68 from Alt; pop 28 grades
+oshawott-japanese-beginning-set-half-deck-11 | ONEREAD-DONE | 2026-12-20 | replaced 3 sales (last 12 months + Alt's span per grade) with 7 from Alt; pop 8 grades
+pikachu-world-collection-french-holo | ONEREAD-DONE | 2026-12-20 | replaced 44 sales (last 12 months + Alt's span per grade) with 148 from Alt; pop 33 grades

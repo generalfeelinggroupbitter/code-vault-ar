@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 373410 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 373518 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -67130,10 +67130,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 6.5**: 1 sale, newest 2022-03-06 at $19
 
 ## 2010 Pokémon Bw Beginning Set Oshawott Half Deck Japanese Oshawott #011
-`oshawott-japanese-beginning-set-half-deck-11` · checked 2026-12-17 · https://alt.xyz/itm/9df344f7-fa20-4f6a-930a-b817deaa8833/sold
+`oshawott-japanese-beginning-set-half-deck-11` · checked 2026-12-20 · https://alt.xyz/itm/9df344f7-fa20-4f6a-930a-b817deaa8833/sold, https://alt.xyz/itm/73a793b8-a6f4-480f-9e4a-f6dedb042f05/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-18 at $1,595
-- **PSA 9**: 1 sale, newest 2026-10-18 at $100
+- **PSA 10**: 3 sales, newest 2026-10-18 at $1,605
+- **PSA 9**: 2 sales, newest 2026-10-18 at $100
+- **PSA 8**: 1 sale, newest 2024-12-27 at $25
+- **CGC 10**: 1 sale, newest 2025-05-09 at $60
 
 ## 2010 Pokémon Bw Beginning Set Oshawott Half Deck Japanese Samurott #013
 `samurott-japanese-beginning-set-oshawott-half-deck-13` · checked 2026-12-19 · https://alt.xyz/itm/a634b2e3-b2ae-45e4-b9e2-786be4457df5/sold, https://alt.xyz/itm/7dd4cd72-bb0b-47e9-afd6-60d1dcdfe60a/sold
@@ -72350,18 +72352,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2025-12-01 at $360
 
 ## 2010 Pokémon Pikachu World Collection French Holo Pikachu
-`pikachu-world-collection-french-holo` · checked 2026-12-17 · https://alt.xyz/itm/4d635b87-a23a-4abe-848e-007d9c6db304/sold
+`pikachu-world-collection-french-holo` · checked 2026-12-20 · https://alt.xyz/itm/4d635b87-a23a-4abe-848e-007d9c6db304/sold, https://alt.xyz/itm/9f98ef3a-7214-4750-aca6-1b568191b416/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-16 at $600
-- **PSA 9**: 13 sales, newest 2026-11-28 at $490
-- **PSA 8**: 3 sales, newest 2026-11-22 at $210
-- **PSA 7**: 1 sale, newest 2026-10-04 at $316
-- **PSA 6**: 4 sales, newest 2026-12-16 at $92
-- **PSA 5**: 2 sales, newest 2026-11-25 at $127
+- **PSA 10**: 16 sales, newest 2026-12-18 at $557
+- **PSA 9**: 16 sales, newest 2026-12-17 at $259
+- **PSA 8**: 14 sales, newest 2026-12-10 at $230
+- **PSA 7**: 15 sales, newest 2026-10-04 at $316
+- **PSA 6**: 16 sales, newest 2026-12-16 at $92
+- **PSA 5**: 14 sales, newest 2026-11-25 at $127
+- **PSA 4**: 4 sales, newest 2026-12-17 at $65
 - **PSA 3**: 1 sale, newest 2026-11-25 at $61
 - **PSA 2**: 2 sales, newest 2026-12-06 at $63
-- **CGC 10**: 1 sale, newest 2026-11-15 at $312
-- **CGC 6.5**: 1 sale, newest 2026-12-06 at $111
+- **PSA 1**: 1 sale, newest 2025-09-11 at $80
+- **CGC 10**: 8 sales, newest 2026-11-15 at $312
+- **CGC 8.5**: 1 sale, newest 2025-04-28 at $50
+- **CGC 7**: 3 sales, newest 2025-11-02 at $71
+- **BGS 10**: 14 sales, newest 2026-08-30 at $985
+- **BGS 9.5**: 5 sales, newest 2025-09-28 at $168
+- **BGS 9**: 1 sale, newest 2023-10-08 at $37
+- **BGS Black Label 10**: 7 sales, newest 2026-07-15 at $3,605
+- **CGC 6.5**: 3 sales, newest 2026-12-06 at $111
+- **CGC Authentic**: 3 sales, newest 2026-01-11 at $56
+- **CGC Pristine 10**: 3 sales, newest 2026-03-28 at $1,500
+- **SGC 9.5**: 1 sale, newest 2022-05-04 at $35
 
 ## 2010 Pokémon Pikachu World Collection German Holo Pikachu
 `pikachu-world-collection-german-holo` · checked 2026-12-18 · https://alt.xyz/itm/dc2a1f90-184f-4d67-81c2-6cf7df6e398b/sold, https://alt.xyz/itm/ee70d06d-6ef6-493d-aed2-0796aa0db96a/sold, https://alt.xyz/itm/19bdbb90-cff8-4c7f-a98a-6008f12fc9de/sold

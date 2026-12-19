@@ -1532,3 +1532,14 @@ pichu-promo-prerelease-holo-28 | CGC 10 | $82 | 2023-12-04 | Alt-reported eBay (
 pichu-promo-prerelease-holo-28 | PSA 10 | $193 | 2022-11-24 | Alt-reported eBay (auction) | grade median $900 | OPEN
 pichu-heart-gold-soul-silver-staff-prerelease-holo-28 | CGC 8.5 | $70 | 2024-07-14 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $526 | OPEN
 pikachu-japanese-world-promo | PSA 5 | $13 | 2021-04-27 | Alt-reported eBay (auction) | grade median $88 | OPEN
+oshawott-japanese-beginning-set-half-deck-11 | PSA 10 | $125 | 2025-01-30 | Alt-reported eBay (auction) | grade median $1,595 | OPEN
+pikachu-world-collection-french-holo | PSA 5 | $24 | 2025-05-27 | Alt-reported eBay (auction) | grade median $145 | OPEN
+pikachu-world-collection-french-holo | PSA 6 | $32 | 2025-03-11 | Alt-reported eBay (auction) | grade median $150 | OPEN
+pikachu-world-collection-french-holo | PSA 6 | $35 | 2025-01-23 | Alt-reported eBay (auction) | grade median $150 | OPEN
+pikachu-world-collection-french-holo | PSA 7 | $18 | 2024-07-30 | Alt-reported eBay (auction) | grade median $90 | OPEN
+pikachu-world-collection-french-holo | PSA 7 | $16 | 2024-07-07 | Alt-reported eBay (auction) | grade median $90 | OPEN
+pikachu-world-collection-french-holo | PSA 8 | $36 | 2024-05-06 | Alt-reported eBay (auction) | grade median $154 | OPEN
+pikachu-world-collection-french-holo | PSA 8 | $17 | 2023-05-28 | Alt-reported eBay (auction) | grade median $154 | OPEN
+pikachu-world-collection-french-holo | PSA 5 | $22 | 2023-04-09 | Alt-reported eBay (auction) | grade median $145 | OPEN
+pikachu-world-collection-french-holo | PSA 8 | $32 | 2023-02-18 | Alt-reported eBay (auction) | grade median $154 | OPEN
+pikachu-world-collection-french-holo | PSA 5 | $26 | 2021-11-28 | Alt-reported eBay (auction) | grade median $145 | OPEN
