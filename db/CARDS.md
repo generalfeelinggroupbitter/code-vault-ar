@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 375296 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 375449 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -20279,11 +20279,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-05-14 at $1,063
 
 ## 2001 Pokémon Japanese Base Expansion Pack (PSA: Expedition) Gengar #085 1st Edition
-`gengar-japanese-base-expansion-pack-1st-edition-85` · checked 2026-12-04 · Fanatics Collect, eBay (3-year)
+`gengar-japanese-base-expansion-pack-1st-edition-85` · checked 2026-12-20 · Fanatics Collect, eBay (3-year), https://alt.xyz/itm/f94f84ce-d361-41d9-bb97-02966293c627/sold
 
-- **PSA 10**: 13 sales, newest 2026-11-19 at $3,500
-- **PSA 9**: 1 sale, newest 2026-11-23 at $312
-- **CGC 7**: 1 sale, newest 2026-11-30 at $180
+- **PSA 10**: 16 sales, newest 2026-11-19 at $3,500
+- **PSA 9**: 15 sales, newest 2026-11-22 at $312
+- **PSA 8**: 16 sales, newest 2026-11-27 at $377
+- **PSA 7**: 2 sales, newest 2026-03-21 at $227
+- **PSA 6**: 6 sales, newest 2026-10-14 at $165
+- **PSA 5**: 2 sales, newest 2026-07-28 at $203
+- **PSA 3**: 1 sale, newest 2026-11-02 at $328
+- **PSA 1**: 1 sale, newest 2026-10-12 at $420
+- **CGC 10**: 9 sales, newest 2026-09-09 at $910
+- **CGC 9.5**: 2 sales, newest 2026-12-03 at $630
+- **CGC 9**: 5 sales, newest 2026-04-19 at $150
+- **CGC 8**: 3 sales, newest 2026-11-21 at $220
+- **CGC 7**: 2 sales, newest 2026-11-29 at $180
+- **BGS 9.5**: 1 sale, newest 2025-09-14 at $251
+- **BGS 8**: 1 sale, newest 2026-07-31 at $328
+- **CGC Authentic**: 1 sale, newest 2026-07-12 at $222
 
 ## 2001 Pokémon Japanese Base Expansion Pack (PSA: Expedition) Gengar #117 Holo 1st Edition
 `gengar-japanese-base-expansion-pack-1st-edition-holo-117` · checked 2026-12-16 · Fanatics Collect, eBay (3-year), https://alt.xyz/itm/a63e7e49-b9b9-43c9-9912-64001f051d69/sold
@@ -51967,13 +51980,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 2 sales, newest 2026-09-06 at $7
 
 ## 2008 Pokémon Diamond & Pearl Legends Awakened Gliscor Lv.X #141 Holo
-`gliscor-lv-x-legends-awakened-141-holo` · checked 2026-12-16 · -
+`gliscor-lv-x-legends-awakened-141-holo` · checked 2026-12-20 · https://alt.xyz/itm/e0b59d25-c717-4539-9121-780e4a827a35/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-18 at $36,000
-- **PSA 9**: 7 sales, newest 2026-11-08 at $3,720
-- **PSA 8**: 14 sales, newest 2026-12-13 at $248
-- **CGC 9**: 1 sale, newest 2026-03-16 at $225
-- **CGC 8.5**: 2 sales, newest 2026-02-09 at $175
+- **PSA 10**: 8 sales, newest 2026-10-18 at $36,000
+- **PSA 9**: 15 sales, newest 2026-12-13 at $1,050
+- **PSA 8**: 16 sales, newest 2026-12-13 at $248
+- **PSA 7**: 15 sales, newest 2026-12-08 at $210
+- **PSA 6**: 15 sales, newest 2026-12-06 at $150
+- **PSA 5**: 8 sales, newest 2026-07-25 at $100
+- **PSA 4**: 2 sales, newest 2026-07-07 at $35
+- **PSA 2**: 1 sale, newest 2026-09-28 at $65
+- **PSA 1**: 2 sales, newest 2026-04-15 at $125
+- **CGC 9.5**: 2 sales, newest 2026-06-21 at $228
+- **CGC 9**: 7 sales, newest 2026-03-16 at $225
+- **CGC 8.5**: 6 sales, newest 2026-02-09 at $175
+- **CGC 8**: 2 sales, newest 2026-09-03 at $140
+- **CGC 7**: 1 sale, newest 2025-11-20 at $70
+- **BGS 9**: 4 sales, newest 2026-10-25 at $355
+- **BGS 8.5**: 2 sales, newest 2024-12-10 at $75
+- **CGC 3.5**: 1 sale, newest 2024-12-28 at $13
+- **CGC 5.5**: 1 sale, newest 2026-02-28 at $50
+- **CGC 7.5**: 2 sales, newest 2026-09-01 at $81
+- **PSA 8.5**: 2 sales, newest 2022-04-30 at $106
 
 ## 2008 Pokémon Diamond & Pearl Legends Awakened Holo Cosmos Heatran #30
 `heatran-legends-awakened-cosmos-holo-30` · checked 2026-12-16 · https://alt.xyz/itm/a94ce6ba-904d-4b1d-a856-386942c7a29a/sold

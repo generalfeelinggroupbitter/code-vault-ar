@@ -10264,3 +10264,5 @@ bianca-devotion-sar-japanese-cyber-judge-97 | MACHINE-FAIL | 2026-12-20 | no exa
 lapras-ex-fa-japanese-stellar-miracle-117 | MACHINE-FAIL | 2026-12-20 | no exact match in Alt search; Alt showed: nothing
 cinccino-master-ball-japanese-black-bolt-78 | ONEREAD-DONE | 2026-12-20 | replaced 1 sales (last 12 months + Alt's span per grade) with 6 from Alt; pop 5 grades
 ducklett-master-ball-japanese-white-flare-22 | ONEREAD-DONE | 2026-12-20 | replaced 1 sales (last 12 months + Alt's span per grade) with 5 from Alt; pop 9 grades
+gengar-japanese-base-expansion-pack-1st-edition-85 | ONEREAD-DONE | 2026-12-20 | replaced 15 sales (last 12 months + Alt's span per grade) with 83 from Alt; pop 27 grades
+gliscor-lv-x-legends-awakened-141-holo | ONEREAD-DONE | 2026-12-20 | replaced 27 sales (last 12 months + Alt's span per grade) with 112 from Alt; pop 29 grades
