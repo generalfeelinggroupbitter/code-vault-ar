@@ -1493,3 +1493,6 @@ blastoise-platinum-holo-2 | PSA 9 | $81 | 2026-01-22 | Alt-reported eBay (auctio
 blastoise-platinum-holo-2 | CGC 9 | $16 | 2024-12-01 | Alt-reported eBay (auction) | grade median $85 | OPEN
 eevee-japanese-shaymin-lv-collection-pack-11 | CGC 9.5 | $10 | 2024-09-14 | Alt-reported eBay (auction) | grade median $74 | OPEN
 gabite-platinum-supreme-victors-promo-staff-holo-59b147 | CGC 8.5 | $31 | 2024-04-13 | Alt-reported eBay (auction) | grade median $249 | OPEN
+zapdos-japanese-advent-of-arceus-1st-edition-holo-33 | CGC 8.5 | $2 | 2026-05-04 | Alt-reported eBay (auction) | grade median $20 | OPEN
+zapdos-japanese-advent-of-arceus-1st-edition-holo-33 | PSA 6 | $3 | 2026-03-01 | Alt-reported eBay (auction) | grade median $24 | OPEN
+zapdos-japanese-advent-of-arceus-1st-edition-holo-33 | CGC 9 | $2 | 2024-07-28 | Alt-reported eBay (auction) | grade median $18 | OPEN

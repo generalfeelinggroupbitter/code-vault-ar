@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 370174 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 370294 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -58945,9 +58945,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-17 at $325
 
 ## 2009 Movie Commemoration Random Pack Japanese Cyndaquil M #4
-`cyndaquil-m-japanese-movie-commemoration-random-pack-4` · checked 2026-12-16 · -
+`cyndaquil-m-japanese-movie-commemoration-random-pack-4` · checked 2026-12-19 · https://alt.xyz/itm/ca7f4394-b85a-439f-9c9a-ad9db2be99ea/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-09 at $219
+- **PSA 10**: 16 sales, newest 2026-12-09 at $219
+- **PSA 9**: 16 sales, newest 2026-12-13 at $53
+- **PSA 8**: 6 sales, newest 2026-11-13 at $66
+- **PSA 6**: 1 sale, newest 2024-07-07 at $8
+- **PSA 5**: 1 sale, newest 2024-09-29 at $20
+- **PSA 1**: 1 sale, newest 2024-01-14 at $17
+- **CGC 10**: 2 sales, newest 2025-09-28 at $31
+- **CGC 9.5**: 1 sale, newest 2026-07-26 at $16
+- **CGC 9**: 1 sale, newest 2026-12-13 at $12
+- **CGC 8.5**: 1 sale, newest 2024-07-14 at $10
+- **CGC 7**: 1 sale, newest 2026-04-19 at $13
+- **CGC 5**: 2 sales, newest 2026-05-17 at $10
+- **CGC Authentic**: 1 sale, newest 2026-03-08 at $16
+- **CGC Pristine 10**: 5 sales, newest 2026-11-01 at $120
 
 ## 2009 Movie Commemoration Random Pack Japanese Palkia M #8
 `palkia-m-japanese-movie-commemoration-random-pack-8` · checked 2026-12-17 · https://alt.xyz/itm/ddb7b3f8-e566-4691-9f2a-05ca07885c4c/sold
@@ -59273,9 +59286,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 3 sales, newest 2026-11-13 at $210
 
 ## 2009 Pokémon Advent of Arceus Japanese 1st Edition Holo Zapdos #33
-`zapdos-japanese-advent-of-arceus-1st-edition-holo-33` · checked 2026-12-16 · -
+`zapdos-japanese-advent-of-arceus-1st-edition-holo-33` · checked 2026-12-19 · https://alt.xyz/itm/3ec701f1-3c0c-43fa-87b6-946df5459345/sold
 
-- **PSA 10**: 11 sales, newest 2026-12-07 at $250
+- **PSA 10**: 16 sales, newest 2026-12-07 at $250
+- **PSA 9**: 16 sales, newest 2026-12-17 at $73
+- **PSA 8**: 14 sales, newest 2026-08-29 at $39
+- **PSA 7**: 7 sales, newest 2026-10-05 at $48
+- **PSA 6**: 4 sales, newest 2026-10-24 at $40
+- **CGC 10**: 6 sales, newest 2026-08-20 at $90
+- **CGC 9.5**: 1 sale, newest 2025-06-15 at $13
+- **CGC 9**: 4 sales, newest 2026-02-22 at $22
+- **CGC 8.5**: 4 sales, newest 2026-11-24 at $24
+- **CGC 8**: 2 sales, newest 2026-12-06 at $25
+- **CGC 7**: 1 sale, newest 2026-02-15 at $20
+- **BGS 10**: 1 sale, newest 2023-07-24 at $90
+- **BGS 8.5**: 1 sale, newest 2026-08-27 at $26
+- **CGC 3.5**: 1 sale, newest 2026-08-02 at $7
+- **CGC 7.5**: 1 sale, newest 2026-09-13 at $15
+- **CGC Pristine 10**: 3 sales, newest 2026-11-01 at $720
 
 ## 2009 Pokémon Advent of Arceus Japanese 1st Edition Pichu #30
 `pichu-japanese-advent-of-arceus-1st-edition-30` · checked 2026-12-17 · https://alt.xyz/itm/0bfb0f3e-477f-413d-972a-663226d9a766/sold

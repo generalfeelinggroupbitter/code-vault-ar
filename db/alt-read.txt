@@ -9842,3 +9842,5 @@ cyndaquil-japanese-legend-promo-holo-6 | ONEREAD-DONE | 2026-12-19 | replaced 12
 totodile-m-japanese-movie-commemoration-random-pack-6 | ONEREAD-DONE | 2026-12-19 | replaced 16 sales (last 12 months + Alt's span per grade) with 43 from Alt; pop 18 grades
 tropical-wind-star-promo-staff-dp48 | ONEREAD-DONE | 2026-12-19 | replaced 9 sales (last 12 months + Alt's span per grade) with 99 from Alt; pop 17 grades
 gabite-platinum-supreme-victors-promo-staff-holo-59b147 | ONEREAD-DONE | 2026-12-19 | replaced 3 sales (last 12 months + Alt's span per grade) with 28 from Alt; pop 15 grades
+zapdos-japanese-advent-of-arceus-1st-edition-holo-33 | ONEREAD-DONE | 2026-12-19 | replaced 11 sales (last 12 months + Alt's span per grade) with 82 from Alt; pop 23 grades
+cyndaquil-m-japanese-movie-commemoration-random-pack-4 | ONEREAD-DONE | 2026-12-19 | replaced 6 sales (last 12 months + Alt's span per grade) with 55 from Alt; pop 21 grades
