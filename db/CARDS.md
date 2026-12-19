@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 368617 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 368643 verified sales. Updated 2026-12-19. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -57626,15 +57626,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2025-03-13 at $40
 
 ## 2008 Pokémon Japanese Gallade Half Deck 1st Edition Vespiquen 4 #3
-`vespiquen-4-japanese-gallade-half-deck-1st-edition-3` · checked 2026-12-16 · -
+`vespiquen-4-japanese-gallade-half-deck-1st-edition-3` · checked 2026-12-19 · https://alt.xyz/itm/df0b7057-8371-4710-80bf-ab5bea3cb6f4/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-25 at $218
-- **PSA 9**: 1 sale, newest 2026-10-07 at $69
+- **CGC 10**: 1 sale, newest 2026-01-11 at $29
+- **CGC 9**: 5 sales, newest 2026-11-22 at $14
+- **CGC 4.5**: 2 sales, newest 2026-10-06 at $10
+- **CGC Authentic**: 1 sale, newest 2026-10-04 at $10
 
 ## 2008 Pokémon Japanese Gallade Half Deck Espeon 4 #6
-`espeon-4-japanese-gallade-half-deck-6` · checked 2026-12-16 · -
+`espeon-4-japanese-gallade-half-deck-6` · checked 2026-12-19 · https://alt.xyz/itm/ddecdbeb-ed3e-4d81-9123-61d4a6c1f9fc/sold
 
-- **PSA 9**: 2 sales, newest 2026-11-14 at $141
+- **PSA 10**: 13 sales, newest 2026-01-17 at $159
+- **PSA 9**: 8 sales, newest 2026-11-14 at $141
+- **PSA 8**: 1 sale, newest 2024-12-08 at $17
 
 ## 2008 Pokémon Japanese Gallade Half Deck Gallade 4 Lv.X Holo
 `gallade-4-lv-x-japanese-half-deck-holo` · checked 2026-12-05 · -

@@ -9791,3 +9791,5 @@ mesprit-lv-x-japanese-cry-from-mysterious-1st-edition | ONEREAD-DONE | 2026-12-1
 treecko-japanese-giratina-vs-dialga-deck-kit-giratina-half-deck-1st-edition-1 | ONEREAD-DONE | 2026-12-19 | replaced 4 sales (last 12 months + Alt's span per grade) with 25 from Alt; pop 4 grades
 kingdra-legends-awakened-reverse-holo-7 | ONEREAD-DONE | 2026-12-19 | replaced 3 sales (last 12 months + Alt's span per grade) with 42 from Alt; pop 18 grades
 wigglytuff-great-encounters-reverse-holo-32 | ONEREAD-DONE | 2026-12-19 | replaced 3 sales (last 12 months + Alt's span per grade) with 43 from Alt; pop 15 grades
+vespiquen-4-japanese-gallade-half-deck-1st-edition-3 | ONEREAD-DONE | 2026-12-19 | replaced 3 sales (last 12 months + Alt's span per grade) with 9 from Alt; pop 11 grades
+espeon-4-japanese-gallade-half-deck-6 | ONEREAD-DONE | 2026-12-19 | replaced 2 sales (last 12 months + Alt's span per grade) with 22 from Alt; pop 4 grades
