@@ -9945,3 +9945,34 @@ vigoroth-ex-power-keepers-reverse-holo-41 | ONEREAD-DONE | 2026-12-19 | replaced
 wartortle-ex-firered-leafgreen-reverse-holo-50 | ONEREAD-DONE | 2026-12-19 | replaced 1 sales (last 12 months + Alt's span per grade) with 97 from Alt; pop 28 grades
 weezing-ex-delta-species-reverse-holo-33 | ONEREAD-DONE | 2026-12-19 | replaced 2 sales (last 12 months + Alt's span per grade) with 75 from Alt; pop 23 grades
 arceus-japanese-platinum-promo-theatrical-release-41 | ONEREAD-DONE | 2026-12-19 | replaced 51 sales (last 12 months + Alt's span per grade) with 86 from Alt; pop 25 grades
+mime-jr-japanese-card-game-legend-lost-link-enhanced-expansion-pack-16 | MACHINE-FAIL | 2026-12-19 | no exact match in Alt search; Alt showed: nothing
+wailmer-japanese-clash-at-summit-1st-edition-reverse-holo-22 | MACHINE-FAIL | 2026-12-19 | no exact match in Alt search; Alt showed: nothing
+elekid-japanese-pokemoin-clash-at-summit-1st-edition-28 | MACHINE-FAIL | 2026-12-19 | no exact match in Alt search; Alt showed: nothing
+zangoose-japanese-card-game-legend-lost-link-enhanced-expansion-pack-34 | MACHINE-FAIL | 2026-12-19 | no exact match in Alt search; Alt showed: nothing
+magmortar-japanese-clash-at-summit-l3-14 | MACHINE-FAIL | 2026-12-19 | no exact match in Alt search; Alt showed: nothing
+politoed-reverse-foil-hs-unleashed-reverse-holo-7 | MACHINE-FAIL | 2026-12-19 | no exact match in Alt search; Alt showed: nothing
+bellossom-japanese-wind-from-the-sea-holo-20 | MACHINE-FAIL | 2026-12-19 | no exact match in Alt search; Alt showed: nothing
+charizard-skyridge-crystal-holo-146 | MACHINE-FAIL | 2026-12-19 | no exact match in Alt search; Alt showed: 2003 Pokemon Skyridge Holo Charizard #146 / 2003 Pokemon Skyridge German Holo Charizard #146 / 2003 Pokemon Skyridge Holo Charizard #146
+charizard-skyridge-crystal-reverse-holo-146 | MACHINE-FAIL | 2026-12-19 | no exact match in Alt search; Alt showed: nothing
+combusken-ex-emerald-reverse-holo-25 | MACHINE-FAIL | 2026-12-19 | no exact match in Alt search; Alt showed: nothing
+dugtrio-3v3-team-battle-extra-rule-japanese-vending-series-3 | MACHINE-FAIL | 2026-12-19 | no exact match in Alt search; Alt showed: nothing
+espeon-ex-sv-black-star-promo-175-holo | MACHINE-FAIL | 2026-12-19 | page title does not match: 2025 Pokemon Scarlet and Violet Prismatic Evolutions Premium Figure Collection Espeon Ex #175
+indeedee-sv-black-star-promo-154-holo | MACHINE-FAIL | 2026-12-19 | no exact match in Alt search; Alt showed: 2024 Pokemon Scarlet and Violet Black Star Promo Stamp Surging Sparks Professor Gift Prerelease Staff Indeedee #154
+ledyba-japanese-southern-islands-165 | MACHINE-FAIL | 2026-12-19 | no exact match in Alt search; Alt showed: 1999 Southern Islands Japanese Reverse Holo Ledyba (x3)
+mew-ex-sv-black-star-promo-053-holo | MACHINE-FAIL | 2026-12-19 | page title does not match: 2023 Pokemon Scarlet and Violet 151 Ultra Premium Collection Mew Ex #053
+pokemon-retransfer-trainer-japanese-vending-series-3 | MACHINE-FAIL | 2026-12-19 | no exact match in Alt search; Alt showed: nothing
+raichu-japanese-diamond-pearl-secret-of-the-lakes-1st-edition-holo-27 | MACHINE-FAIL | 2026-12-19 | no exact match in Alt search; Alt showed: nothing
+raichu-japanese-neo-genesis-holo-26 | MACHINE-FAIL | 2026-12-19 | no exact match in Alt search; Alt showed: 1996 Pokemon Base Set Japanese Holo Raichu #026 / 2000 Pokemon Neo 2 Crossing the Ruins Japanese Holo Dark Raichu #26
+rhydon-ex-hidden-legends-reverse-holo-46 | MACHINE-FAIL | 2026-12-19 | no exact match in Alt search; Alt showed: nothing
+sprigatito-sv-black-star-promo-191-holo | MACHINE-FAIL | 2026-12-19 | no exact match in Alt search; Alt showed: nothing
+tentacruel-ex-legend-maker-reverse-holo-45 | MACHINE-FAIL | 2026-12-19 | no exact match in Alt search; Alt showed: nothing
+wooper-ex-unseen-forces-reverse-holo-79 | MACHINE-FAIL | 2026-12-19 | no exact match in Alt search; Alt showed: nothing
+wooper-japanese-the-town-on-no-map-1st-edition-27 | MACHINE-FAIL | 2026-12-19 | no exact match in Alt search; Alt showed: nothing
+charizard-ex-fa-shiny-japanese-shiny-treasure-331 | MACHINE-FAIL | 2026-12-19 | no exact match in Alt search; Alt showed: nothing
+gallade-4-lv-x-japanese-half-deck-holo | MACHINE-FAIL | 2026-12-19 | page title does not match: 2008 Pokemon Diamond and Pearl Competitive Half Deck Japanese 1st Edition Holo Gallade 4 Lv X #009
+bianca-devotion-sar-japanese-cyber-judge-97 | MACHINE-FAIL | 2026-12-19 | no exact match in Alt search; Alt showed: nothing
+leafeon-lv-x-japanese-collection-pack-holo-2 | MACHINE-FAIL | 2026-12-19 | no exact match in Alt search; Alt showed: nothing
+lucario-diamond-pearl-reverse-holo-6 | MACHINE-FAIL | 2026-12-19 | no exact match in Alt search; Alt showed: 2013 Pokemon Ex Battle Boost 1st Edition Japanese Lucario #64 / 2007 Pokemon Diamond and Pearl Holo Lucario #6 / 2008 Pokemon Burger King Lucario #6
+lapras-ex-fa-japanese-stellar-miracle-117 | MACHINE-FAIL | 2026-12-19 | no exact match in Alt search; Alt showed: nothing
+alakazam-lv-x-japanese-bonds-end-of-time-holo-42 | MACHINE-FAIL | 2026-12-19 | no exact match in Alt search; Alt showed: nothing
+cinccino-master-ball-japanese-black-bolt-78 | MACHINE-FAIL | 2026-12-19 | page title does not match: 2025 Pokemon Card Game Scarlet & Violet Black Bolt Japanese Cinccino Master Ball Reverse #078
