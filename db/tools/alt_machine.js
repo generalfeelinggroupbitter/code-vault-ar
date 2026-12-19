@@ -103,8 +103,13 @@
   // 9 Dec 12:10 (owner: "fix everything"): a steady pace. Alt rests after bursts of searches, so searches are kept at least 20 s apart
   // (sales pages, which don't search, aren't slowed). Steady beats bursts: fewer rests, more cards an hour.
   M.gap = M.gap || 20000; let lastSearch = 0;
+  const nudge = () => { try { const w = frame.contentWindow, d = frame.contentDocument; w.dispatchEvent(new w.Event("resize")); w.scrollBy(0, 1); w.scrollBy(0, -1);
+      d.querySelectorAll("main, main *").forEach((e) => { if (e.scrollHeight > e.clientHeight + 300) { e.scrollTop += 1; e.scrollTop -= 1; e.dispatchEvent(new w.Event("scroll")); } }); } catch (e) {} };
   const load = async (url, test, max = 20000) => { if (/\/browse\?/.test(url)) { const w = lastSearch + M.gap - Date.now(); if (w > 0) await sleep(w); lastSearch = Date.now(); } let fresh = false; frame.onload = () => { fresh = true; }; frame.src = url; const t0 = Date.now(); await sleep(600);   // 9 Dec 00:58: wait for the NEW page's load event instead of a fixed 2.5 s
-    while (Date.now() - t0 < max) { try { if (fresh && test(frame.contentDocument)) return true; } catch (e) {} await sleep(500); } return false; };
+    // 20 Dec 03:40 (owner: "where you search there isn't an issue"): the real cause of "Alt showed: nothing". In a browser nobody is looking at,
+    // Alt shows the result COUNT ("30 items") but never draws the result list until something happens on the page; tested by hand: the list
+    // stayed empty for 7 s, and one resize + scroll nudge drew it within 3 s. So every half second the Miner nudges the page while it waits.
+    while (Date.now() - t0 < max) { try { if (fresh && test(frame.contentDocument)) return true; } catch (e) {} if (fresh) nudge(); await sleep(500); } return false; };
   // Alt's SOLD listings search (soldListings=true): each result links to /itm/<id>/sold, the card's sales-history page (owner's test, 8 Dec 20:05)
   // 9 Dec 07:45: read each result from its LINK, not its picture. In a tab nobody is looking at, Alt never draws the pictures,
   // so night shifts saw "nothing" for cards that are on Alt (Raikou Neo Revelation and more).
@@ -165,7 +170,7 @@
             {   // 9 Dec 02:05: Alt sometimes drops a query with "#" in it, or is slow to answer: search without "#", and try a slow search once more
               url = "/browse?query=" + encodeURIComponent(q.replace(/#/g, " ").replace(/\s+/g, " ").trim()) + "&soldListings=true&sortBy=newest_first";
               if (!(await load(url, (d) => hitsOf(d).length > 0, 25000))) { seen = []; if (q === qs[0]) break; continue; } }   // 19 Dec 13:18 (owner): a blank answer to the FIRST (short) wording means Alt is resting: stop searching, wait once below, instead of firing 3 more searches at it   // 10:40: 1, then 2, then 3 minutes (owner checked: the results do come back)   // 9 Dec 10:40: Alt stops answering searches for a minute or two after ~25 quick ones; an empty page means wait, not "no match"
-            await sleep(2500);   // let every result's name arrive before matching
+            for (let z = 0; z < 5; z++) { nudge(); await sleep(500); }   // let every result's name arrive before matching (20 Dec: nudging, so a page nobody looks at draws the whole list)
             let allHits = hitsOf(frame.contentDocument);
             // 10:55: a resting Alt can also show OTHER results (football cards, the last search's card): none share a word with this card, so wait and search again
             // 14:05 (owner: "once a card isn't found, the machine haywires"): a card Alt simply doesn't have was taken for "Alt resting"
