@@ -9811,3 +9811,23 @@ darkrai-star-promo-holo-dp52 | ONEREAD-DONE | 2026-12-19 | replaced 11 sales (la
 arceus-platinum-holo-ar7 | ONEREAD-DONE | 2026-12-19 | replaced 21 sales (last 12 months + Alt's span per grade) with 154 from Alt; pop 33 grades
 arceus-platinum-holo-ar6 | ONEREAD-DONE | 2026-12-19 | replaced 25 sales (last 12 months + Alt's span per grade) with 158 from Alt; pop 37 grades
 arceus-lv-x-japanese-card-game-dpt-deck-grass-fire-11 | ONEREAD-DONE | 2026-12-19 | replaced 32 sales (last 12 months + Alt's span per grade) with 61 from Alt; pop 21 grades
+ampharos-japanese-galactics-conquest-1st-edition-holo-36 | MACHINE-FAIL | 2026-12-19 | no exact match in Alt search; Alt showed: nothing
+gliscor-japanese-promo-108 | MACHINE-FAIL | 2026-12-19 | no exact match in Alt search; Alt showed: nothing
+shaymin-japanese-stormfront-11 | MACHINE-FAIL | 2026-12-19 | no exact match in Alt search; Alt showed: nothing
+gliscor-lv-x-japanese-heatran-vs-regigigas-deck-kit-1st-edition-holo | MACHINE-FAIL | 2026-12-19 | no exact match in Alt search; Alt showed: nothing
+igglybuff-great-encounters-reverse-holo-70 | MACHINE-FAIL | 2026-12-19 | no exact match in Alt search; Alt showed: nothing
+croagunk-japanese-promo-122 | MACHINE-FAIL | 2026-12-19 | no exact match in Alt search; Alt showed: nothing
+gardevoir-japanese-galactics-conquest-1st-edition-holo-45 | MACHINE-FAIL | 2026-12-19 | no exact match in Alt search; Alt showed: nothing
+umbroen-japanese-bandai-kids-cards-2008-copyright-207 | MACHINE-FAIL | 2026-12-19 | no exact match in Alt search; Alt showed: nothing
+vespiquen-4-japanese-gallade-half-deck-3 | MACHINE-FAIL | 2026-12-19 | no exact match in Alt search; Alt showed: nothing
+gyarados-g-japanese-galactics-conquest-1st-edition-28 | MACHINE-FAIL | 2026-12-19 | no exact match in Alt search; Alt showed: nothing
+rapidash-4-japanese-infernape-half-deck-1st-edition-1 | MACHINE-FAIL | 2026-12-19 | no exact match in Alt search; Alt showed: nothing
+magnezone-japanese-giratina-vs-dialga-1st-edition-3 | MACHINE-FAIL | 2026-12-19 | no exact match in Alt search; Alt showed: nothing
+cherubi-stormfront-reverse-holo-56 | MACHINE-FAIL | 2026-12-19 | no exact match in Alt search; Alt showed: 1999 Upper Deck Autographs Ken Griffey Jr #251 / 1997 Spx Silver Wayne Gretzky #30 / 2000 Fleer Showcase Ken Griffey Jr. #30
+milotic-supreme-victors-staff-prerelease-70 | MACHINE-FAIL | 2026-12-19 | no exact match in Alt search; Alt showed: 1999 Upper Deck Autographs Ken Griffey Jr #251 / 1997 Spx Silver Wayne Gretzky #30 / 2000 Fleer Showcase Ken Griffey Jr. #30
+pikachu-japanese-promo-holo-16 | MACHINE-FAIL | 2026-12-19 | no exact match in Alt search; Alt showed: nothing
+gengar-lv-x-japanese-advent-of-arceus-holo-43 | MACHINE-FAIL | 2026-12-19 | no exact match in Alt search; Alt showed: 1999 Upper Deck Autographs Ken Griffey Jr #251 / 1997 Spx Silver Wayne Gretzky #30 / 2000 Fleer Showcase Ken Griffey Jr. #30
+drifblim-fb-supreme-victors-holo-3 | MACHINE-FAIL | 2026-12-19 | no exact match in Alt search; Alt showed: 1999 Upper Deck Autographs Ken Griffey Jr #251 / 1997 Spx Silver Wayne Gretzky #30 / 2000 Fleer Showcase Ken Griffey Jr. #30
+arceus-platinum-holo-ar5 | MACHINE-FAIL | 2026-12-19 | no exact match in Alt search; Alt showed: 1999 Upper Deck Autographs Ken Griffey Jr #251 / 1997 Spx Silver Wayne Gretzky #30 / 2000 Fleer Showcase Ken Griffey Jr. #30
+gengar-arceus-reverse-holo-16 | MACHINE-FAIL | 2026-12-19 | no exact match in Alt search; Alt showed: nothing
+pikachu-japanese-collection-1st-edition-reverse-holo-32 | MACHINE-FAIL | 2026-12-19 | no exact match in Alt search; Alt showed: nothing
