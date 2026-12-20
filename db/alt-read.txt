@@ -11144,3 +11144,5 @@ flygon-holo-promo-holo-bw53 | ONEREAD-DONE | 2026-12-21 | replaced 5 sales (last
 blastoise-japanese-cold-flare-1st-edition-14 | ONEREAD-DONE | 2026-12-21 | replaced 8 sales (last 12 months + Alt's span per grade) with 57 from Alt; pop 23 grades
 haxorus-japanese-expansion-pack-dragon-selection-1st-edition-16 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 40 from Alt; pop 15 grades
 manaphy-japanese-plasma-gale-1st-edition-20 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 24 from Alt; pop 13 grades
+axew-japanese-expansion-pack-dragon-selection-1st-edition-13 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 29 from Alt; pop 18 grades
+scizor-japanese-cold-flare-39 | ONEREAD-DONE | 2026-12-21 | replaced 4 sales (last 12 months + Alt's span per grade) with 20 from Alt; pop 8 grades

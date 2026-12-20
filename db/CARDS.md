@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 425026 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 425068 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -78763,10 +78763,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-10-19 at $100
 
 ## 2012 Bw Expansion Pack Dragon Selection 1st Edition Japanese Axew #013
-`axew-japanese-expansion-pack-dragon-selection-1st-edition-13` · checked 2026-12-20 · https://alt.xyz/itm/301e080d-5f57-4920-a466-7dd16a8ca67a/sold
+`axew-japanese-expansion-pack-dragon-selection-1st-edition-13` · checked 2026-12-21 · https://alt.xyz/itm/301e080d-5f57-4920-a466-7dd16a8ca67a/sold, https://alt.xyz/itm/98183818-f8a0-464d-b04d-be4997307be3/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-17 at $156
-- **PSA 9**: 1 sale, newest 2026-09-24 at $100
+- **PSA 10**: 15 sales, newest 2026-10-17 at $399
+- **PSA 9**: 4 sales, newest 2026-09-24 at $100
+- **PSA 8**: 1 sale, newest 2026-08-31 at $15
+- **CGC 10**: 2 sales, newest 2026-10-18 at $40
+- **CGC 9**: 1 sale, newest 2026-10-25 at $14
+- **CGC 8.5**: 4 sales, newest 2026-09-16 at $11
+- **CGC 7**: 1 sale, newest 2026-09-06 at $10
+- **CGC 6**: 1 sale, newest 2026-07-25 at $7
 
 ## 2012 Bw Expansion Pack Dragon Selection 1st Edition Japanese Dratini #001
 `dratini-japanese-expansion-pack-dragon-selection-1st-edition-1` · checked 2026-12-20 · https://alt.xyz/itm/ca1b700b-cd45-4cda-865f-4a6016b7346c/sold
@@ -82253,10 +82259,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2022-11-17 at $370
 
 ## 2012 Pokémon Cold Flare Unlimited Japanese Scizor #39
-`scizor-japanese-cold-flare-39` · checked 2026-12-20 · https://alt.xyz/itm/32e88a04-3d74-47ae-8062-c6fba8a09828/sold
+`scizor-japanese-cold-flare-39` · checked 2026-12-21 · https://alt.xyz/itm/32e88a04-3d74-47ae-8062-c6fba8a09828/sold, https://alt.xyz/itm/837314fb-b2c6-4c8c-8cca-20739746a247/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-11 at $381
-- **PSA 9**: 2 sales, newest 2026-11-19 at $64
+- **PSA 10**: 13 sales, newest 2026-10-11 at $381
+- **PSA 9**: 5 sales, newest 2026-11-19 at $64
+- **PSA 7**: 1 sale, newest 2023-09-24 at $19
+- **CGC 8**: 1 sale, newest 2024-05-26 at $3
 
 ## 2012 Pokémon Dragon Blade 1st Edition Japanese Garchomp #40
 `garchomp-japanese-dragon-blade-1st-edition-40` · checked 2026-12-20 · https://alt.xyz/itm/c9c4bd64-04dd-46b9-bef1-7323a0a57702/sold
