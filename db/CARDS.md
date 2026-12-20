@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 416295 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 416432 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -78569,13 +78569,33 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 2 sales, newest 2025-11-02 at $7
 
 ## 2012 Black & White Promos Japanese Card Game Classroom Part. Prize Pikachu #151
-`pikachu-japanese-promo-151` · checked 2026-12-20 · https://alt.xyz/itm/5852d0b8-68f9-4690-bf67-1fdbc717bd71/sold
+`pikachu-japanese-promo-151` · checked 2026-12-21 · https://alt.xyz/itm/5852d0b8-68f9-4690-bf67-1fdbc717bd71/sold, https://alt.xyz/itm/34a5f031-616f-41be-92f0-f26bec3c10ce/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-13 at $10,233
-- **PSA 9**: 2 sales, newest 2026-12-06 at $750
-- **PSA 8**: 2 sales, newest 2026-10-18 at $444
-- **PSA 7**: 1 sale, newest 2026-11-17 at $355
-- **PSA 1**: 3 sales, newest 2026-12-05 at $199
+- **PSA 10**: 16 sales, newest 2026-12-19 at $13,200
+- **PSA 9**: 15 sales, newest 2026-11-08 at $5,040
+- **PSA 8**: 11 sales, newest 2026-12-14 at $5,392
+- **PSA 7**: 6 sales, newest 2026-06-18 at $4,350
+- **PSA 6**: 2 sales, newest 2026-07-30 at $3,026
+- **PSA 5**: 2 sales, newest 2026-06-25 at $3,400
+- **PSA 4**: 4 sales, newest 2026-07-03 at $4,500
+- **PSA 1**: 2 sales, newest 2026-10-18 at $3,806
+- **CGC 10**: 9 sales, newest 2026-09-06 at $6,300
+- **CGC 9.5**: 1 sale, newest 2025-05-08 at $2,325
+- **CGC 8.5**: 1 sale, newest 2024-06-28 at $1,350
+- **CGC 8**: 2 sales, newest 2023-12-16 at $1,716
+- **BGS 10**: 11 sales, newest 2026-10-19 at $13,232
+- **BGS 9.5**: 13 sales, newest 2026-06-04 at $8,564
+- **BGS 9**: 1 sale, newest 2023-11-02 at $1,500
+- **BGS 8.5**: 2 sales, newest 2026-11-14 at $4,120
+- **BGS 7.5**: 1 sale, newest 2022-08-31 at $750
+- **BGS Black Label 10**: 6 sales, newest 2026-07-12 at $120,000
+- **CGC 5.5**: 1 sale, newest 2025-05-25 at $1,680
+- **CGC Authentic**: 2 sales, newest 2025-11-23 at $1,469
+- **CGC Pristine 10**: 15 sales, newest 2026-12-16 at $8,100
+- **PSA 5.5**: 1 sale, newest 2025-12-01 at $2,719
+- **PSA 8.5**: 1 sale, newest 2026-07-07 at $5,320
+- **PSA Authentic**: 6 sales, newest 2026-04-01 at $3,400
+- **SGC 9.5**: 2 sales, newest 2026-06-22 at $3,252
 
 ## 2012 Black & White Promos Japanese Freeze Bolt Cold Flare Booster Box Purchase Flygon #157
 `flygon-japanese-promo-157` · checked 2026-12-20 · https://alt.xyz/itm/93f5e8e2-77e1-472d-b339-98bc975ffb06/sold
@@ -79097,11 +79117,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-10-04 at $90
 
 ## 2012 Pokémon Black & White Next Destinies Reverse Foil Gardevoir #57
-`gardevoir-next-destinies-reverse-holo-57` · checked 2026-12-20 · https://alt.xyz/itm/14fa132d-c5ea-4260-96f0-8ae3f26257c8/sold
+`gardevoir-next-destinies-reverse-holo-57` · checked 2026-12-21 · https://alt.xyz/itm/14fa132d-c5ea-4260-96f0-8ae3f26257c8/sold, https://alt.xyz/itm/7aab8ef7-872d-4653-9f67-b5af7b456e73/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-08 at $10,200
-- **PSA 9**: 1 sale, newest 2026-11-29 at $156
-- **CGC 9**: 1 sale, newest 2026-12-06 at $66
+- **PSA 10**: 2 sales, newest 2026-11-08 at $10,200
+- **PSA 9**: 8 sales, newest 2026-11-29 at $156
+- **PSA 8**: 3 sales, newest 2026-02-17 at $58
+- **PSA 4**: 1 sale, newest 2025-04-11 at $20
+- **CGC 9**: 2 sales, newest 2026-12-06 at $66
 
 ## 2012 Pokémon Black & White Next Destinies Voltage Vortex Theme Deck Zekrom #50
 `zekrom-next-destinies-holo-50` · checked 2026-12-20 · https://alt.xyz/itm/e5eaf50d-55f7-4a78-8d6d-4ca95a214eb8/sold, https://alt.xyz/itm/ee93d88f-884e-4d0e-a3b3-9f9f135824ae/sold, https://alt.xyz/itm/41ee27f0-adf1-4f2d-bb31-8714787d57f9/sold
