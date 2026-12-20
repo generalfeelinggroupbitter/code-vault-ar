@@ -1610,3 +1610,10 @@ umbreon-call-of-legends-holo-22 | BGS 9 | $125 | 2024-02-18 | Alt-reported eBay 
 umbreon-call-of-legends-holo-22 | BGS 8.5 | $51 | 2023-11-20 | Alt-reported eBay (auction) | grade median $343 | OPEN
 umbreon-call-of-legends-holo-22 | BGS 8.5 | $85 | 2023-05-28 | Alt-reported eBay (best offer) | grade median $343 | OPEN
 umbreon-call-of-legends-holo-22 | BGS 8.5 | $78 | 2022-10-29 | Alt-reported eBay (auction) | grade median $343 | OPEN
+gyarados-call-of-legends-holo-7 | PSA 1 | $35 | 2024-12-20 | Alt-reported eBay (best offer) | grade median $200 | OPEN
+gyarados-call-of-legends-holo-7 | PSA 10 | $548 | 2024-10-25 | Alt-reported eBay (auction) | grade median $2,850 | OPEN
+gyarados-call-of-legends-holo-7 | PSA 10 | $452 | 2023-04-30 | Alt-reported eBay (auction) | grade median $2,850 | OPEN
+gyarados-call-of-legends-holo-7 | PSA 10 | $469 | 2022-06-18 | Alt-reported eBay (auction) | grade median $2,850 | OPEN
+gyarados-call-of-legends-holo-7 | PSA 10 | $623 | 2022-04-29 | Alt-reported eBay (best offer) | grade median $2,850 | OPEN
+suicune-call-of-legends-holo-sl11 | PSA 10 | $1,750 | 2025-03-30 | Alt-reported eBay (best offer) | grade median $7,100 | OPEN
+suicune-call-of-legends-holo-sl11 | PSA 10 | $832 | 2024-11-04 | Alt-reported eBay (auction) | grade median $7,100 | OPEN
