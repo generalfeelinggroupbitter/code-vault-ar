@@ -10555,3 +10555,5 @@ entei-call-of-legends-holo-sl3 | ONEREAD-DONE | 2026-12-20 | replaced 54 sales (
 ninetales-call-of-legends-holo-17 | ONEREAD-DONE | 2026-12-20 | replaced 15 sales (last 12 months + Alt's span per grade) with 113 from Alt; pop 26 grades
 palkia-call-of-legends-holo-19 | ONEREAD-DONE | 2026-12-20 | replaced 17 sales (last 12 months + Alt's span per grade) with 90 from Alt; pop 23 grades
 flareon-sylveon-collection-star-promo-bw88 | ONEREAD-DONE | 2026-12-20 | replaced 46 sales (last 12 months + Alt's span per grade) with 124 from Alt; pop 31 grades
+vaporeon-sylveon-collection-star-promo-bw89 | ONEREAD-DONE | 2026-12-20 | replaced 49 sales (last 12 months + Alt's span per grade) with 118 from Alt; pop 32 grades
+leafeon-star-sylveon-collection-promo-holo-bw87 | ONEREAD-DONE | 2026-12-20 | replaced 37 sales (last 12 months + Alt's span per grade) with 88 from Alt; pop 18 grades

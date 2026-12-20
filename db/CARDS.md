@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 403419 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 403539 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -74483,17 +74483,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 1 sale, newest 2026-10-21 at $95
 
 ## 2011 Pokémon Black and White Black Star Promo Sylveon Collection Holo Leafeon #BW87
-`leafeon-star-sylveon-collection-promo-holo-bw87` · checked 2026-12-20 · https://alt.xyz/itm/2b937f2f-6917-4062-b130-407aed296565/sold
+`leafeon-star-sylveon-collection-promo-holo-bw87` · checked 2026-12-20 · https://alt.xyz/itm/2b937f2f-6917-4062-b130-407aed296565/sold, https://alt.xyz/itm/5bcd9578-c4a7-4d0e-992b-a71c814b63bf/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-22 at $38,400
-- **PSA 9**: 8 sales, newest 2026-11-22 at $456
-- **PSA 8**: 12 sales, newest 2026-12-13 at $140
-- **PSA 7**: 4 sales, newest 2026-10-31 at $250
-- **PSA 6**: 4 sales, newest 2026-11-27 at $100
-- **PSA 4**: 1 sale, newest 2026-09-30 at $56
+- **PSA 10**: 6 sales, newest 2026-11-22 at $38,400
+- **PSA 9**: 15 sales, newest 2026-11-22 at $456
+- **PSA 8**: 16 sales, newest 2026-12-13 at $140
+- **PSA 7**: 13 sales, newest 2026-10-31 at $250
+- **PSA 6**: 14 sales, newest 2026-11-27 at $100
+- **PSA 5**: 5 sales, newest 2025-12-27 at $41
+- **PSA 4**: 11 sales, newest 2026-11-27 at $48
+- **PSA 3**: 1 sale, newest 2025-01-30 at $23
 - **PSA 1**: 2 sales, newest 2026-11-13 at $108
-- **BGS 9**: 1 sale, newest 2026-10-14 at $510
-- **BGS 8.5**: 1 sale, newest 2026-10-25 at $335
+- **BGS 9**: 2 sales, newest 2026-10-14 at $510
+- **BGS 8.5**: 2 sales, newest 2026-10-25 at $335
 - **PSA 8.5**: 1 sale, newest 2026-10-03 at $156
 
 ## 2011 Pokémon Black and White Black Star Promos [Semi-Finalist]/(2011 World Championships) P Tropical Beach #BW28
@@ -75139,21 +75141,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7.5**: 1 sale, newest 2026-03-14 at $81
 
 ## 2011 Pokémon Black and White Sylveon Collection Black Star Promo Vaporeon #BW89
-`vaporeon-sylveon-collection-star-promo-bw89` · checked 2026-12-20 · https://alt.xyz/itm/bf3158a3-693b-4fb8-983f-c5afb6012425/sold
+`vaporeon-sylveon-collection-star-promo-bw89` · checked 2026-12-20 · https://alt.xyz/itm/bf3158a3-693b-4fb8-983f-c5afb6012425/sold, https://alt.xyz/itm/52d82693-31ae-41f7-87d4-1138dfda16e1/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-11 at $50,400
-- **PSA 9**: 6 sales, newest 2026-11-22 at $780
+- **PSA 10**: 4 sales, newest 2026-10-11 at $50,400
+- **PSA 9**: 14 sales, newest 2026-11-22 at $780
 - **PSA 8**: 16 sales, newest 2026-12-13 at $190
-- **PSA 7**: 7 sales, newest 2026-12-13 at $90
-- **PSA 6**: 4 sales, newest 2026-12-05 at $55
+- **PSA 7**: 14 sales, newest 2026-12-13 at $90
+- **PSA 6**: 14 sales, newest 2026-12-05 at $55
 - **PSA 5**: 2 sales, newest 2026-11-24 at $50
+- **PSA 3**: 1 sale, newest 2026-11-27 at $34
 - **PSA 1**: 1 sale, newest 2026-10-13 at $112
-- **CGC 9**: 2 sales, newest 2026-10-19 at $399
-- **CGC 8.5**: 2 sales, newest 2026-11-08 at $132
-- **CGC 8**: 2 sales, newest 2026-11-25 at $177
-- **BGS 8.5**: 1 sale, newest 2026-10-14 at $154
-- **CGC 6.5**: 2 sales, newest 2026-12-06 at $60
-- **CGC 7.5**: 2 sales, newest 2026-12-13 at $74
+- **CGC 9**: 5 sales, newest 2026-10-19 at $399
+- **CGC 8.5**: 16 sales, newest 2026-11-08 at $132
+- **CGC 8**: 10 sales, newest 2026-11-25 at $177
+- **CGC 7**: 2 sales, newest 2026-11-08 at $36
+- **BGS 8.5**: 2 sales, newest 2026-10-14 at $154
+- **CGC 6**: 3 sales, newest 2026-05-13 at $37
+- **CGC 6.5**: 7 sales, newest 2026-12-06 at $60
+- **CGC 7.5**: 5 sales, newest 2026-12-13 at $74
+- **CGC Authentic**: 1 sale, newest 2026-07-12 at $65
+- **PSA 8.5**: 1 sale, newest 2025-05-22 at $67
 
 ## 2011 Pokémon Black and White Sylveon Collection Holo Umbreon #BW93
 `umbreon-sylveon-collection-holo-bw93` · checked 2026-12-20 · https://alt.xyz/itm/e7a075e1-41af-4f4d-a34b-f22df0ade1f6/sold, https://alt.xyz/itm/ffaa0c5d-495c-4119-abe7-e1e02489bb60/sold
