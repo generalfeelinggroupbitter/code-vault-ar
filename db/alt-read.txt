@@ -10686,3 +10686,5 @@ professor-elms-training-method-call-of-legends-reverse-holo-82 | ONEREAD-DONE | 
 tropical-beach-star-french-promo-bw28 | ONEREAD-DONE | 2026-12-20 | replaced 2 sales (last 12 months + Alt's span per grade) with 11 from Alt; pop 11 grades
 feraligatr-call-of-legends-reverse-holo-25 | ONEREAD-DONE | 2026-12-20 | replaced 7 sales (last 12 months + Alt's span per grade) with 43 from Alt; pop 17 grades
 victini-japanese-promo-109 | ONEREAD-DONE | 2026-12-20 | replaced 7 sales (last 12 months + Alt's span per grade) with 26 from Alt; pop 11 grades
+umbreon-japanese-dark-rush-1st-edition-42 | ONEREAD-DONE | 2026-12-20 | replaced 9 sales (last 12 months + Alt's span per grade) with 58 from Alt; pop 22 grades
+houndoom-call-of-legends-reverse-holo-10 | ONEREAD-DONE | 2026-12-20 | replaced 6 sales (last 12 months + Alt's span per grade) with 38 from Alt; pop 13 grades

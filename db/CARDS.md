@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 408988 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 409069 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -74863,10 +74863,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-30 at $200
 
 ## 2011 Pokémon Black and White Dark Rush Japanese 1st Edition Umbreon #042
-`umbreon-japanese-dark-rush-1st-edition-42` · checked 2026-12-20 · https://alt.xyz/itm/6c656f61-3c78-4db2-a0ad-f9e14947d686/sold
+`umbreon-japanese-dark-rush-1st-edition-42` · checked 2026-12-20 · https://alt.xyz/itm/6c656f61-3c78-4db2-a0ad-f9e14947d686/sold, https://alt.xyz/itm/4dca2370-6964-493d-af02-29a675729e2c/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-06 at $504
-- **PSA 9**: 3 sales, newest 2026-10-30 at $201
+- **PSA 10**: 16 sales, newest 2026-12-06 at $504
+- **PSA 9**: 15 sales, newest 2026-10-30 at $201
+- **PSA 8**: 11 sales, newest 2026-04-27 at $510
+- **PSA 6**: 1 sale, newest 2024-04-11 at $20
+- **CGC 10**: 3 sales, newest 2026-12-19 at $99
+- **CGC 9.5**: 1 sale, newest 2026-04-26 at $51
+- **CGC 9**: 5 sales, newest 2026-12-13 at $40
+- **CGC 5**: 2 sales, newest 2026-11-11 at $11
+- **CGC Authentic**: 1 sale, newest 2026-02-24 at $25
+- **CGC Pristine 10**: 1 sale, newest 2026-07-30 at $821
+- **PSA Authentic**: 2 sales, newest 2025-12-14 at $228
 
 ## 2011 Pokémon Black and White Emerging Powers Holo Thundurus #97
 `thundurus-emerging-powers-holo-97` · checked 2026-12-20 · https://alt.xyz/itm/0531f8f7-2587-4b54-96cb-f3f1b56d6814/sold, https://alt.xyz/itm/6f4ccc0f-3ef3-42ca-8c7f-89a46179f55b/sold
@@ -76656,13 +76665,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-10-16 at $89
 
 ## 2011 Pokémon Call of Legends Reverse Holo Houndoom #10
-`houndoom-call-of-legends-reverse-holo-10` · checked 2026-12-20 · https://alt.xyz/itm/40a0a4d2-8749-4f9c-b337-3efccd3b31ca/sold
+`houndoom-call-of-legends-reverse-holo-10` · checked 2026-12-20 · https://alt.xyz/itm/40a0a4d2-8749-4f9c-b337-3efccd3b31ca/sold, https://alt.xyz/itm/78723498-3f2d-43ba-81e0-b234b2a3bf14/sold
 
-- **PSA 9**: 2 sales, newest 2026-11-11 at $1,030
-- **PSA 7**: 1 sale, newest 2026-10-18 at $118
+- **PSA 10**: 6 sales, newest 2026-04-02 at $1,464
+- **PSA 9**: 13 sales, newest 2026-11-11 at $1,030
+- **PSA 8**: 9 sales, newest 2026-07-17 at $36
+- **PSA 7**: 3 sales, newest 2026-10-18 at $118
 - **CGC 9.5**: 1 sale, newest 2026-10-05 at $245
-- **CGC 9**: 1 sale, newest 2026-10-16 at $153
+- **CGC 9**: 3 sales, newest 2026-10-16 at $153
 - **CGC 8.5**: 1 sale, newest 2026-11-19 at $100
+- **CGC 8**: 1 sale, newest 2026-07-19 at $13
+- **CGC Authentic**: 1 sale, newest 2026-04-19 at $24
 
 ## 2011 Pokémon Call of Legends Reverse Holo Houndour #59
 `houndour-call-of-legends-reverse-holo-59` · checked 2026-12-20 · https://alt.xyz/itm/b3e83998-a46b-4a73-b4c5-68c5aa3cf0c7/sold, https://alt.xyz/itm/0a835643-988f-49b9-914c-b254dd3aeb66/sold
