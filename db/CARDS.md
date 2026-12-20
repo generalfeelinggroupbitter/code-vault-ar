@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 414679 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 414746 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -78987,13 +78987,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-10-09 at $60
 
 ## 2012 Pokémon Black & White Dragons Exalted Cosmos Gyarados #24
-`gyarados-dragons-exalted-cosmos-24` · checked 2026-12-20 · https://alt.xyz/itm/5d57f70f-8c7e-4e48-a524-9177d26cfefa/sold
+`gyarados-dragons-exalted-cosmos-24` · checked 2026-12-21 · https://alt.xyz/itm/5d57f70f-8c7e-4e48-a524-9177d26cfefa/sold, https://alt.xyz/itm/cba726b0-2f71-410d-b228-b1b80878bc37/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-25 at $30,000
-- **PSA 9**: 3 sales, newest 2026-10-03 at $1,000
-- **PSA 8**: 1 sale, newest 2026-12-17 at $1,100
-- **PSA 6**: 1 sale, newest 2026-10-31 at $275
-- **PSA 1**: 1 sale, newest 2026-10-21 at $84
+- **PSA 10**: 3 sales, newest 2026-10-25 at $1,710
+- **PSA 9**: 6 sales, newest 2025-12-11 at $56
+- **PSA 8**: 8 sales, newest 2026-06-13 at $25
+- **PSA 7**: 2 sales, newest 2026-02-05 at $7
+- **CGC 9.5**: 1 sale, newest 2026-09-11 at $27
+- **CGC 8**: 1 sale, newest 2026-12-06 at $11
+- **CGC Authentic**: 1 sale, newest 2026-04-12 at $7
 
 ## 2012 Pokémon Black & White Dragons Exalted Gyarados #24
 `gyarados-dragons-exalted-24` · checked 2026-12-20 · https://alt.xyz/itm/c3013fcb-ef67-4803-915d-86672cbdddf7/sold, https://alt.xyz/itm/00910cb5-a12a-4096-bb3a-1f4212ad5e8d/sold
@@ -80446,15 +80448,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 1 sale, newest 2026-11-09 at $550
 
 ## 2012 Pokémon Black and White Plasma Gale Japanese Lugia Ex #74
-`lugia-ex-japanese-plasma-gale-74` · checked 2026-12-20 · https://alt.xyz/itm/2223985e-c1c3-4ef0-b7fc-7843d076b5fc/sold
+`lugia-ex-japanese-plasma-gale-74` · checked 2026-12-21 · https://alt.xyz/itm/2223985e-c1c3-4ef0-b7fc-7843d076b5fc/sold, https://alt.xyz/itm/c3725554-01fe-41ed-ab7e-c8d88ad58719/sold
 
-- **PSA 10**: 10 sales, newest 2026-12-04 at $10,100
-- **PSA 9**: 5 sales, newest 2026-12-10 at $2,500
-- **PSA 8**: 1 sale, newest 2026-10-07 at $1,995
-- **PSA 7**: 3 sales, newest 2026-11-15 at $832
-- **PSA 1**: 1 sale, newest 2026-10-07 at $450
-- **CGC 8**: 1 sale, newest 2026-11-13 at $665
+- **PSA 10**: 15 sales, newest 2026-12-04 at $10,100
+- **PSA 9**: 14 sales, newest 2026-12-10 at $2,500
+- **PSA 8**: 11 sales, newest 2026-10-07 at $1,995
+- **PSA 7**: 10 sales, newest 2026-11-15 at $832
+- **PSA 6**: 5 sales, newest 2026-09-02 at $405
+- **PSA 5**: 1 sale, newest 2025-09-22 at $294
+- **PSA 4**: 3 sales, newest 2026-07-23 at $222
+- **PSA 1**: 5 sales, newest 2026-10-07 at $450
+- **CGC 9.5**: 1 sale, newest 2024-07-11 at $400
+- **CGC 8.5**: 2 sales, newest 2025-11-09 at $305
+- **CGC 8**: 3 sales, newest 2026-11-13 at $665
+- **CGC 5**: 2 sales, newest 2026-01-17 at $235
 - **CGC 6.5**: 2 sales, newest 2026-11-02 at $375
+- **CGC 7.5**: 1 sale, newest 2024-04-13 at $86
 
 ## 2012 Pokémon Black and White Plasma Gale Promo Japanese Promos Skarmory #177BWP
 `skarmory-japanese-plasma-gale-promo-177` · checked 2026-12-20 · https://alt.xyz/itm/6741e2dc-e056-4610-b74b-ff8f614b25fb/sold

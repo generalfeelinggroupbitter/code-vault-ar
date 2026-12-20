@@ -1884,3 +1884,6 @@ cresselia-ex-boundaries-crossed-143 | CGC 8 | $14 | 2024-06-16 | Alt-reported eB
 cresselia-ex-boundaries-crossed-143 | PSA 7 | $6 | 2024-02-04 | Alt-reported eBay (auction) | grade median $86 | OPEN
 cresselia-ex-boundaries-crossed-143 | PSA 7 | $16 | 2023-12-09 | Alt-reported eBay (auction) | grade median $86 | OPEN
 cresselia-ex-boundaries-crossed-143 | PSA 5 | $12 | 2023-05-11 | Alt-reported Goldin (auction) | grade median $52 | OPEN
+lugia-ex-japanese-plasma-gale-74 | PSA 8 | $114 | 2024-03-10 | Alt-reported eBay (auction) | grade median $506 | OPEN
+lugia-ex-japanese-plasma-gale-74 | PSA 6 | $27 | 2022-05-08 | Alt-reported eBay (auction) | grade median $233 | OPEN
+lugia-ex-japanese-plasma-gale-74 | PSA 8 | $66 | 2021-11-21 | Alt-reported eBay (auction) | grade median $506 | OPEN
