@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 406446 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 406451 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -74235,10 +74235,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 2 sales, newest 2026-12-13 at $1,300
 
 ## 2011 Call of Legends Shiny German Rayquaza #SL10
-`rayquaza-call-of-legends-shiny-german-sl10` · checked 2026-12-20 · https://alt.xyz/itm/c836de64-eda6-43ec-95c5-bcb0c721bf67/sold
+`rayquaza-call-of-legends-shiny-german-sl10` · checked 2026-12-20 · https://alt.xyz/itm/c836de64-eda6-43ec-95c5-bcb0c721bf67/sold, https://alt.xyz/itm/fe42f586-50e3-4e51-a032-de89b2b8fab7/sold
 
+- **PSA 8**: 1 sale, newest 2026-01-28 at $1,061
+- **PSA 7**: 1 sale, newest 2025-10-26 at $536
+- **PSA 5**: 1 sale, newest 2026-02-01 at $359
+- **CGC 10**: 1 sale, newest 2026-04-20 at $4,500
 - **CGC 8.5**: 1 sale, newest 2026-12-06 at $2,306
 - **BGS 9**: 1 sale, newest 2026-12-13 at $5,716
+- **BGS 8**: 1 sale, newest 2026-02-15 at $676
 
 ## 2011 Dark Rush - Bw4 Japanese 1st Edition Darkrai Ex #72
 `darkrai-ex-japanese-dark-rush-bw4-1st-edition-72` · checked 2026-12-20 · https://alt.xyz/itm/a1c345bb-a447-49ce-beff-354d66a948b8/sold
