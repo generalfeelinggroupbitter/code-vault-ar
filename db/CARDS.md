@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 411604 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 411636 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -77702,10 +77702,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 7**: 1 sale, newest 2026-11-16 at $318
 
 ## 2011 Pokémon Japanese Battle Gift Set Tornadus-Holo #14
-`tornadus-holo-japanese-battle-gift-set-holo-14` · checked 2026-12-20 · https://alt.xyz/itm/dd1c6053-9d4a-4ef6-b42a-a34389ff47ba/sold
+`tornadus-holo-japanese-battle-gift-set-holo-14` · checked 2026-12-21 · https://alt.xyz/itm/dd1c6053-9d4a-4ef6-b42a-a34389ff47ba/sold, https://alt.xyz/itm/30934061-c7ba-452c-926f-ebd0dfe30f97/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-23 at $300
-- **PSA 9**: 1 sale, newest 2026-10-05 at $50
+- **PSA 10**: 3 sales, newest 2026-11-23 at $300
+- **PSA 9**: 4 sales, newest 2026-11-23 at $40
 
 ## 2011 Pokémon Japanese Beginning Set Snivy Half Deck Serperior-Holo #3
 `serperior-holo-japanese-beginning-set-holo-3` · checked 2026-12-20 · https://alt.xyz/itm/6bfbd748-8fa8-4813-aa4d-5361ae077d9e/sold, https://alt.xyz/itm/212f606e-b5c3-416c-aef3-fa6dd9844daf/sold
@@ -77721,9 +77721,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-10-19 at $65
 
 ## 2011 Pokémon Japanese Black & White Hail Blizzard 1st Edition Arcanine #10
-`arcanine-japanese-hail-blizzard-1st-edition-10` · checked 2026-12-20 · https://alt.xyz/itm/9bc59310-02cd-4d81-bb4d-edcee577b9a9/sold
+`arcanine-japanese-hail-blizzard-1st-edition-10` · checked 2026-12-21 · https://alt.xyz/itm/9bc59310-02cd-4d81-bb4d-edcee577b9a9/sold, https://alt.xyz/itm/72b4de66-76cb-418d-b3c5-0382b7b8a22b/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-06 at $251
+- **PSA 10**: 16 sales, newest 2026-12-06 at $251
+- **PSA 9**: 12 sales, newest 2026-07-16 at $28
+- **PSA 8**: 2 sales, newest 2026-01-25 at $12
+- **PSA 7**: 1 sale, newest 2023-04-11 at $22
 
 ## 2011 Pokémon Japanese Black & White Hail Blizzard 1st Edition Bisharp-Holo #42
 `bisharp-holo-japanese-hail-blizzard-1st-edition-holo-42` · checked 2026-12-20 · https://alt.xyz/itm/de29d1b6-fe3c-4fb5-9d2b-1a01c71b0bbd/sold
