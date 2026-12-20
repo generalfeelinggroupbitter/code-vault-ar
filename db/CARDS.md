@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 408385 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 408440 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -76382,9 +76382,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-11-02 at $150
 
 ## 2011 Pokémon Call of Legends Promos Psychic Energy #9295
-`psychic-energy-call-of-legends-promo-9295` · checked 2026-12-20 · https://alt.xyz/itm/6dc3baee-0d81-4461-adb5-c8dec56e9b5e/sold
+`psychic-energy-call-of-legends-promo-9295` · checked 2026-12-20 · https://alt.xyz/itm/6dc3baee-0d81-4461-adb5-c8dec56e9b5e/sold, https://alt.xyz/itm/3a6d5271-9dca-4f79-91bc-8b391523c7bd/sold
 
-- **PSA 10**: 7 sales, newest 2026-11-22 at $750
+- **PSA 10**: 16 sales, newest 2026-11-22 at $750
+- **PSA 9**: 16 sales, newest 2026-09-16 at $235
+- **PSA 8**: 6 sales, newest 2026-08-12 at $325
+- **PSA 7**: 5 sales, newest 2026-07-20 at $135
+- **CGC 10**: 7 sales, newest 2026-08-28 at $143
+- **CGC 9**: 1 sale, newest 2025-01-27 at $99
+- **CGC 8.5**: 1 sale, newest 2026-05-24 at $140
+- **CGC 7.5**: 1 sale, newest 2024-03-24 at $40
+- **PSA Authentic**: 2 sales, newest 2025-08-30 at $400
 
 ## 2011 Pokémon Call of Legends Promos Water Energy #9095
 `water-energy-call-of-legends-promo-9095` · checked 2026-12-20 · https://alt.xyz/itm/a439d0e0-5b51-4853-8376-4cf7f3bf077d/sold, https://alt.xyz/itm/24bd2931-40c9-4eaa-8991-d2a4e40443e4/sold
@@ -77366,9 +77374,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1**: 1 sale, newest 2026-11-11 at $167
 
 ## 2011 Pokémon Japanese Black & White Promo Uniqlo Shirt Campaign Tepig #19
-`tepig-japanese-promo-19` · checked 2026-12-20 · https://alt.xyz/itm/5b731776-16f3-486b-b3c7-993da2655816/sold
+`tepig-japanese-promo-19` · checked 2026-12-20 · https://alt.xyz/itm/5b731776-16f3-486b-b3c7-993da2655816/sold, https://alt.xyz/itm/664170c3-cb62-4920-87f6-929f8543b85c/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-03 at $1,450
+- **PSA 10**: 7 sales, newest 2026-12-03 at $1,450
+- **PSA 8**: 1 sale, newest 2025-11-12 at $31
+- **PSA 1**: 1 sale, newest 2026-11-11 at $31
 
 ## 2011 Pokémon Japanese Black & White Psycho Drive Moltres #9
 `moltres-japanese-psycho-drive-9` · checked 2026-12-20 · https://alt.xyz/itm/0cc5d3c3-e8e6-472c-904d-7688b4807eec/sold
