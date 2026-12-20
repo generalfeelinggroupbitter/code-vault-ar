@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 410399 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 410417 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -74506,9 +74506,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **Factory Sealed**: 1 sale, newest 2026-12-15 at $59
 
 ## 2011 Pokémon Black & White Promo Cracked Ice-Holo Scraggy #BW25
-`scraggy-promo-cracked-ice-holo-bw25` · checked 2026-12-20 · https://alt.xyz/itm/332cff1a-fe51-40ad-a35a-fbcb2ab048a8/sold
+`scraggy-promo-cracked-ice-holo-bw25` · checked 2026-12-20 · https://alt.xyz/itm/332cff1a-fe51-40ad-a35a-fbcb2ab048a8/sold, https://alt.xyz/itm/d446d7e3-3a5a-4ecf-a1a1-7c004019387b/sold
 
-- **PSA 9**: 1 sale, newest 2026-11-14 at $500
+- **PSA 9**: 2 sales, newest 2026-11-14 at $500
 - **PSA 8**: 2 sales, newest 2026-10-21 at $160
 
 ## 2011 Pokémon Black & White Promo Oshawott #BW08
@@ -74768,12 +74768,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2026-10-04 at $276
 
 ## 2011 Pokémon Black and White Black Star Promos Portuguese Victory Cup #BW30
-`victory-cup-star-portuguese-promo-bw30` · checked 2026-12-20 · https://alt.xyz/itm/5454932a-f96f-403e-83e4-6de7e22337b1/sold
+`victory-cup-star-portuguese-promo-bw30` · checked 2026-12-20 · https://alt.xyz/itm/5454932a-f96f-403e-83e4-6de7e22337b1/sold, https://alt.xyz/itm/89bc8dc3-027a-4a34-ab14-808664d3f432/sold
 
-- **PSA 9**: 1 sale, newest 2026-12-16 at $355
-- **PSA 8**: 1 sale, newest 2026-12-17 at $144
-- **PSA 7**: 1 sale, newest 2026-10-05 at $108
+- **PSA 9**: 11 sales, newest 2026-12-16 at $355
+- **PSA 8**: 2 sales, newest 2023-09-07 at $88
+- **PSA 7**: 3 sales, newest 2026-10-05 at $108
+- **PSA 6**: 2 sales, newest 2023-07-25 at $38
+- **PSA 5**: 1 sale, newest 2024-07-02 at $51
 - **CGC 10**: 1 sale, newest 2026-11-08 at $504
+- **CGC 9**: 1 sale, newest 2026-02-18 at $150
 - **CGC 8**: 1 sale, newest 2026-11-15 at $300
 - **CGC 7**: 1 sale, newest 2026-12-10 at $150
 

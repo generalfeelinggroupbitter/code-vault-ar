@@ -10734,3 +10734,5 @@ meowth-japanese-psycho-drive-1st-edition-45 | ONEREAD-DONE | 2026-12-20 | replac
 leafeon-call-of-legends-reverse-holo-13 | ONEREAD-DONE | 2026-12-20 | replaced 10 sales (last 12 months + Alt's span per grade) with 48 from Alt; pop 17 grades
 porygon-z-star-promo-staff-prerelease-holo-bw84 | ONEREAD-DONE | 2026-12-20 | replaced 4 sales (last 12 months + Alt's span per grade) with 28 from Alt; pop 8 grades
 meganium-call-of-legends-reverse-holo-27 | ONEREAD-DONE | 2026-12-20 | replaced 2 sales (last 12 months + Alt's span per grade) with 18 from Alt; pop 11 grades
+victory-cup-star-portuguese-promo-bw30 | ONEREAD-DONE | 2026-12-20 | replaced 6 sales (last 12 months + Alt's span per grade) with 23 from Alt; pop 14 grades
+scraggy-promo-cracked-ice-holo-bw25 | ONEREAD-DONE | 2026-12-20 | replaced 3 sales (last 12 months + Alt's span per grade) with 4 from Alt; pop 4 grades
