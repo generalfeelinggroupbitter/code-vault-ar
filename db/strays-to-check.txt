@@ -1661,3 +1661,12 @@ magikarp-call-of-legends-reverse-holo-61 | PSA 9 | $19 | 2023-02-05 | Alt-report
 magikarp-call-of-legends-reverse-holo-61 | PSA 9 | $24 | 2022-05-24 | Alt-reported eBay (auction) | grade median $110 | OPEN
 kyogre-call-of-legends-holo-12 | CGC 9 | $18 | 2024-07-26 | Alt-reported eBay (auction) | grade median $91 | OPEN
 dialga-call-of-legends-holo-3 | PSA 7 | $10 | 2023-07-30 | Alt-reported eBay (auction) | grade median $42 | OPEN
+leafeon-call-of-legends-holo-13 | PSA 8 | $25 | 2025-12-27 | Alt-reported eBay (auction) | grade median $110 | OPEN
+leafeon-call-of-legends-holo-13 | PSA 8 | $23 | 2025-11-23 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $110 | OPEN
+leafeon-call-of-legends-holo-13 | PSA 8 | $26 | 2025-10-26 | Alt-reported eBay (auction) | grade median $110 | OPEN
+leafeon-call-of-legends-holo-13 | PSA 9 | $45 | 2025-02-12 | Alt-reported eBay (best offer) | grade median $220 | OPEN
+leafeon-call-of-legends-holo-13 | CGC 8 | $3 | 2024-12-07 | Alt-reported eBay (auction) | grade median $28 | OPEN
+slowking-call-of-legends-reverse-holo-32 | PSA 8 | $48 | 2026-01-04 | Alt-reported eBay (auction) | grade median $255 | OPEN
+slowking-call-of-legends-reverse-holo-32 | PSA 9 | $50 | 2025-11-09 | Alt-reported eBay (auction) | grade median $210 | OPEN
+slowking-call-of-legends-reverse-holo-32 | PSA 9 | $30 | 2023-05-18 | Alt-reported eBay (auction) | grade median $210 | OPEN
+slowking-call-of-legends-reverse-holo-32 | PSA 10 | $85 | 2021-06-15 | Alt-reported eBay (auction) | grade median $421 | OPEN

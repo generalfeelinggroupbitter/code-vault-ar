@@ -10565,3 +10565,5 @@ magikarp-call-of-legends-reverse-holo-61 | ONEREAD-DONE | 2026-12-20 | replaced 
 kyogre-call-of-legends-holo-12 | ONEREAD-DONE | 2026-12-20 | replaced 35 sales (last 12 months + Alt's span per grade) with 88 from Alt; pop 30 grades
 hitmontop-call-of-legends-holo-8 | ONEREAD-DONE | 2026-12-20 | replaced 10 sales (last 12 months + Alt's span per grade) with 72 from Alt; pop 21 grades
 dialga-call-of-legends-holo-3 | ONEREAD-DONE | 2026-12-20 | replaced 19 sales (last 12 months + Alt's span per grade) with 61 from Alt; pop 10 grades
+leafeon-call-of-legends-holo-13 | ONEREAD-DONE | 2026-12-20 | replaced 28 sales (last 12 months + Alt's span per grade) with 114 from Alt; pop 29 grades
+slowking-call-of-legends-reverse-holo-32 | ONEREAD-DONE | 2026-12-20 | replaced 7 sales (last 12 months + Alt's span per grade) with 21 from Alt; pop 12 grades
