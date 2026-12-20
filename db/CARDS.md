@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 412924 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 412941 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -74467,9 +74467,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-10-22 at $66
 
 ## 2011 Heartgold & Soulsilver English Crosshatch Holo (Cross. Holo) Professor Program Professor Oak's New Theory #101
-`professor-oaks-new-theory-holo-101` · checked 2026-12-20 · https://alt.xyz/itm/2330faa4-c925-482f-ba15-f9798de38425/sold
+`professor-oaks-new-theory-holo-101` · checked 2026-12-21 · https://alt.xyz/itm/2330faa4-c925-482f-ba15-f9798de38425/sold, https://alt.xyz/itm/3f21d709-bac1-4399-9e51-1517795b948e/sold
 
 - **CGC 10**: 2 sales, newest 2026-10-25 at $100
+- **CGC 9.5**: 1 sale, newest 2024-09-13 at $12
+- **CGC 8.5**: 1 sale, newest 2026-10-26 at $35
 
 ## 2011 Noble Victories English Crosshatch Holo (Cross. Holo) City Championships - Staff Karrablast #8
 `karrablast-noble-victories-staff-holo-8` · checked 2026-12-20 · https://alt.xyz/itm/da652b9a-7192-480c-ba0d-6b6badcc82f3/sold
@@ -74670,10 +74672,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 4 sales, newest 2026-10-04 at $79
 
 ## 2011 Pokémon Black & White Promo Serperior #BW20
-`serperior-promo-bw20` · checked 2026-12-20 · https://alt.xyz/itm/e5a50374-cb2c-48a2-b786-3f3e36675cac/sold
+`serperior-promo-bw20` · checked 2026-12-21 · https://alt.xyz/itm/e5a50374-cb2c-48a2-b786-3f3e36675cac/sold, https://alt.xyz/itm/c71cbab5-3cba-4768-af91-1482610731f5/sold
 
+- **PSA 9**: 3 sales, newest 2026-04-12 at $110
+- **PSA 8**: 3 sales, newest 2026-10-04 at $45
 - **PSA 7**: 1 sale, newest 2026-11-17 at $94
-- **PSA 5**: 1 sale, newest 2026-10-13 at $100
+- **PSA 6**: 3 sales, newest 2026-10-25 at $46
+- **PSA 5**: 3 sales, newest 2026-10-27 at $22
+- **CGC 8**: 1 sale, newest 2024-10-20 at $14
+- **CGC 4.5**: 1 sale, newest 2026-11-15 at $8
+- **CGC Authentic**: 2 sales, newest 2026-10-23 at $5
 
 ## 2011 Pokémon Black & White Promo Snivy #BW06
 `snivy-promo-bw06` · checked 2026-12-20 · https://alt.xyz/itm/26f51434-f33d-4536-a41e-fc33d6a8d9b7/sold, https://alt.xyz/itm/d369a9be-463a-4f8d-b1cc-ef56bc34bd6c/sold
