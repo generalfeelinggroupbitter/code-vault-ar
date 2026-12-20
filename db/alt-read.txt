@@ -10710,3 +10710,5 @@ kyogre-ex-japanese-psycho-drive-54 | ONEREAD-DONE | 2026-12-20 | replaced 3 sale
 zoroark-promo-holo-bw09 | ONEREAD-DONE | 2026-12-20 | replaced 7 sales (last 12 months + Alt's span per grade) with 47 from Alt; pop 21 grades
 reshiram-japanese-promo-holo-51 | ONEREAD-DONE | 2026-12-20 | replaced 3 sales (last 12 months + Alt's span per grade) with 21 from Alt; pop 9 grades
 zapdos-japanese-hail-blizzard-1st-edition-25 | ONEREAD-DONE | 2026-12-20 | replaced 9 sales (last 12 months + Alt's span per grade) with 32 from Alt; pop 7 grades
+axew-japanese-promo-50 | ONEREAD-DONE | 2026-12-20 | replaced 2 sales (last 12 months + Alt's span per grade) with 5 from Alt; pop 4 grades
+tropical-beach-star-promo-staff-bw28 | ONEREAD-DONE | 2026-12-20 | replaced 3 sales (last 12 months + Alt's span per grade) with 25 from Alt; pop 18 grades

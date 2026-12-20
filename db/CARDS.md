@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 409790 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 409815 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -74765,9 +74765,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 4**: 1 sale, newest 2026-09-28 at $150
 
 ## 2011 Pokémon Black and White Black Star Promos Promo Staff Tropical Beach #BW28
-`tropical-beach-star-promo-staff-bw28` · checked 2026-12-20 · https://alt.xyz/itm/efa8982d-6e75-43f6-b699-6b7b3ff0400a/sold
+`tropical-beach-star-promo-staff-bw28` · checked 2026-12-20 · https://alt.xyz/itm/efa8982d-6e75-43f6-b699-6b7b3ff0400a/sold, https://alt.xyz/itm/78c87669-d1c2-48e1-b535-1f81c67e1401/sold
 
-- **CGC 4.5**: 2 sales, newest 2026-11-01 at $610
+- **PSA 9**: 5 sales, newest 2026-03-01 at $1,050
+- **PSA 8**: 4 sales, newest 2026-08-26 at $1,500
+- **PSA 7**: 4 sales, newest 2025-05-11 at $430
+- **PSA 6**: 6 sales, newest 2026-07-09 at $470
+- **PSA 4**: 2 sales, newest 2026-08-04 at $654
+- **CGC 10**: 1 sale, newest 2024-03-13 at $1,025
+- **CGC 4.5**: 2 sales, newest 2026-11-01 at $660
 - **CGC 5.5**: 1 sale, newest 2026-11-01 at $700
 
 ## 2011 Pokémon Black and White Black Star Promos Spanish Tropical Beach #BW28
@@ -77566,9 +77572,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-15 at $86
 
 ## 2011 Pokémon Japanese Black & White Promo Pizza-La Campaign Axew #50
-`axew-japanese-promo-50` · checked 2026-12-20 · https://alt.xyz/itm/012d563f-ef6e-43bd-b749-13593d0f58f3/sold
+`axew-japanese-promo-50` · checked 2026-12-20 · https://alt.xyz/itm/012d563f-ef6e-43bd-b749-13593d0f58f3/sold, https://alt.xyz/itm/01aec72a-5c95-4759-987b-7b379cc5fb01/sold
 
 - **PSA 10**: 2 sales, newest 2026-12-06 at $720
+- **PSA 9**: 3 sales, newest 2026-09-07 at $74
 
 ## 2011 Pokémon Japanese Black & White Promo Pizza-La Campaign Darumaka #48
 `darumaka-japanese-promo-48` · checked 2026-12-20 · https://alt.xyz/itm/f307b79c-6975-4466-9015-9d07d1db6388/sold, https://alt.xyz/itm/5ff4017c-f77e-4a97-ac54-4670fb39100c/sold
