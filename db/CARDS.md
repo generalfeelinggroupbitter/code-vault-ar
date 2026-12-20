@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 424035 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 424064 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -79026,10 +79026,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2025-04-03 at $120
 
 ## 2012 Next Destinies English Cosmos Holo (Cos. Holo) Boundaries Crossed Blister Raichu #40
-`raichu-next-destinies-cosmos-holo-40` · checked 2026-12-20 · https://alt.xyz/itm/00e44f14-1d61-4aab-857b-e4d79e97d295/sold
+`raichu-next-destinies-cosmos-holo-40` · checked 2026-12-21 · https://alt.xyz/itm/00e44f14-1d61-4aab-857b-e4d79e97d295/sold, https://alt.xyz/itm/c15a5079-03ee-4ecd-81f1-b02c96a8a7ec/sold
 
-- **PSA 7**: 1 sale, newest 2026-10-04 at $516
-- **PSA 6**: 1 sale, newest 2026-09-24 at $393
+- **PSA 9**: 1 sale, newest 2023-05-13 at $400
+- **PSA 8**: 9 sales, newest 2026-09-14 at $700
+- **PSA 7**: 13 sales, newest 2026-10-04 at $516
+- **PSA 6**: 2 sales, newest 2026-09-24 at $393
+- **CGC 8**: 1 sale, newest 2026-07-13 at $200
 
 ## 2012 Plasma Gale - Bw7 Japanese 1st Edition Line Holo Weezing #31
 `weezing-japanese-plasma-gale-bw7-1st-edition-holo-31` · checked 2026-12-20 · https://alt.xyz/itm/915a22f9-9605-4dba-85ab-a936a0474fe6/sold
@@ -82610,10 +82613,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 1 sale, newest 2026-02-10 at $27
 
 ## 2012 Pokémon Japanese Black & White Plasma Gale Togekiss #58
-`togekiss-japanese-plasma-gale-58` · checked 2026-12-20 · https://alt.xyz/itm/ead22740-502d-4b40-b421-6a1d471cd36a/sold
+`togekiss-japanese-plasma-gale-58` · checked 2026-12-21 · https://alt.xyz/itm/ead22740-502d-4b40-b421-6a1d471cd36a/sold, https://alt.xyz/itm/94ba67e0-33d2-44a7-8010-bf0a800f16b3/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-25 at $515
+- **PSA 10**: 5 sales, newest 2026-11-25 at $515
 - **PSA 9**: 1 sale, newest 2026-10-07 at $54
+- **PSA 8**: 1 sale, newest 2021-11-21 at $17
 
 ## 2012 Pokémon Japanese Black & White Plasma Gale Victini Ex #12
 `victini-ex-japanese-plasma-gale-12` · checked 2026-12-20 · https://alt.xyz/itm/44eeaa0e-b531-470b-b991-48cde5dfaad3/sold

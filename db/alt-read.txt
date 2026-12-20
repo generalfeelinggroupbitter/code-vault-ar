@@ -11116,3 +11116,5 @@ riolu-next-destinies-reverse-holo-63 | ONEREAD-DONE | 2026-12-21 | replaced 2 sa
 reshiram-next-destinies-holo-21 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 11 from Alt; pop 14 grades
 shelgon-dragon-vault-staff-7 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 46 from Alt; pop 17 grades
 houndoom-japanese-hydreigon-half-deck-6 | ONEREAD-DONE | 2026-12-21 | replaced 6 sales (last 12 months + Alt's span per grade) with 39 from Alt; pop 13 grades
+raichu-next-destinies-cosmos-holo-40 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 26 from Alt; pop 12 grades
+togekiss-japanese-plasma-gale-58 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 7 from Alt; pop 3 grades
