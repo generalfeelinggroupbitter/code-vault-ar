@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 405322 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 405402 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -75776,12 +75776,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 8.5**: 1 sale, newest 2023-03-05 at $300
 
 ## 2011 Pokémon Call of Legends Holo Magmortar #16
-`magmortar-call-of-legends-holo-16` · checked 2026-12-20 · https://alt.xyz/itm/33dcec24-fcca-4239-8f5c-04bd906a54a5/sold
+`magmortar-call-of-legends-holo-16` · checked 2026-12-20 · https://alt.xyz/itm/33dcec24-fcca-4239-8f5c-04bd906a54a5/sold, https://alt.xyz/itm/7e2d4e75-d993-459f-a59d-6928f08067c2/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-22 at $11,100
-- **PSA 9**: 1 sale, newest 2026-10-27 at $500
-- **PSA 8**: 1 sale, newest 2026-11-17 at $150
-- **CGC 9**: 3 sales, newest 2026-10-24 at $80
+- **PSA 10**: 14 sales, newest 2026-11-22 at $11,100
+- **PSA 9**: 16 sales, newest 2026-10-27 at $500
+- **PSA 8**: 14 sales, newest 2026-11-17 at $150
+- **PSA 7**: 6 sales, newest 2026-08-23 at $25
+- **PSA 6**: 3 sales, newest 2026-07-28 at $19
+- **CGC 9**: 8 sales, newest 2026-10-24 at $80
+- **CGC 8.5**: 5 sales, newest 2026-09-16 at $25
+- **CGC 8**: 2 sales, newest 2026-11-22 at $16
+- **CGC 6**: 1 sale, newest 2024-01-14 at $9
+- **PSA 8.5**: 1 sale, newest 2025-08-14 at $28
 
 ## 2011 Pokémon Call of Legends Holo Ninetales #17
 `ninetales-call-of-legends-holo-17` · checked 2026-12-20 · https://alt.xyz/itm/f9771af4-8389-495c-a7fe-567900df2e8c/sold, https://alt.xyz/itm/61eefbb6-e15c-4bf1-a4de-184b129d2376/sold
@@ -76076,9 +76082,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-02 at $1,200
 
 ## 2011 Pokémon Call of Legends Reverse Foil Tangrowth #34
-`tangrowth-call-of-legends-reverse-holo-34` · checked 2026-12-20 · https://alt.xyz/itm/38db7b46-a19e-4a68-b983-93cc4304194e/sold
+`tangrowth-call-of-legends-reverse-holo-34` · checked 2026-12-20 · https://alt.xyz/itm/38db7b46-a19e-4a68-b983-93cc4304194e/sold, https://alt.xyz/itm/d81a246c-38fb-43a9-bf94-11516b0512a4/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-03 at $12,600
+- **PSA 10**: 9 sales, newest 2026-12-03 at $12,600
+- **PSA 9**: 5 sales, newest 2025-07-05 at $30
+- **PSA 8**: 5 sales, newest 2026-09-11 at $16
+- **CGC 9**: 2 sales, newest 2026-10-05 at $40
+- **CGC 7.5**: 1 sale, newest 2024-07-31 at $15
 
 ## 2011 Pokémon Call of Legends Reverse Holo Chikorita #53
 `chikorita-call-of-legends-reverse-holo-53` · checked 2026-12-20 · https://alt.xyz/itm/50ab3aa4-6e61-4a12-872a-15a8898e0328/sold

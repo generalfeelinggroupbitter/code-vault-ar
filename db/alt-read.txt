@@ -10586,3 +10586,5 @@ clefable-call-of-legends-holo-1 | ONEREAD-DONE | 2026-12-20 | replaced 8 sales (
 groudon-call-of-legends-holo-sl4 | ONEREAD-DONE | 2026-12-20 | replaced 72 sales (last 12 months + Alt's span per grade) with 177 from Alt; pop 40 grades
 rayquaza-call-of-legends-sl10 | ONEREAD-DONE | 2026-12-20 | replaced 3 sales (last 12 months + Alt's span per grade) with 239 from Alt; pop 44 grades
 houndoom-call-of-legends-holo-10 | ONEREAD-DONE | 2026-12-20 | replaced 28 sales (last 12 months + Alt's span per grade) with 104 from Alt; pop 25 grades
+magmortar-call-of-legends-holo-16 | ONEREAD-DONE | 2026-12-20 | replaced 9 sales (last 12 months + Alt's span per grade) with 70 from Alt; pop 20 grades
+tangrowth-call-of-legends-reverse-holo-34 | ONEREAD-DONE | 2026-12-20 | replaced 3 sales (last 12 months + Alt's span per grade) with 22 from Alt; pop 9 grades
