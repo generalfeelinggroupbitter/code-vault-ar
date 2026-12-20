@@ -10998,3 +10998,5 @@ black-kyurem-ex-japanese-freeze-bolt-1st-edition-62 | ONEREAD-DONE | 2026-12-21 
 black-kyurem-ex-boundaries-crossed-145 | ONEREAD-DONE | 2026-12-21 | replaced 28 sales (last 12 months + Alt's span per grade) with 102 from Alt; pop 24 grades
 scyther-dark-explorers-promo-4b108 | ONEREAD-DONE | 2026-12-21 | replaced 6 sales (last 12 months + Alt's span per grade) with 52 from Alt; pop 18 grades
 cofagrigus-dark-explorers-cracked-ice-52 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 8 from Alt; pop 11 grades
+umbreon-dark-explorers-reverse-holo-60 | ONEREAD-DONE | 2026-12-21 | replaced 20 sales (last 12 months + Alt's span per grade) with 59 from Alt; pop 20 grades
+rayquaza-ex-japanese-dragon-blade-53 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 17 from Alt; pop 11 grades

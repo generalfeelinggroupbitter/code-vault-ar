@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 420061 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 420115 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -80092,17 +80092,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9.5**: 1 sale, newest 2026-11-07 at $50
 
 ## 2012 Pokémon Black and White Dark Explorers Reverse Holo Umbreon #60
-`umbreon-dark-explorers-reverse-holo-60` · checked 2026-12-20 · https://alt.xyz/itm/f6235d43-5f43-4bb8-a53c-8651c5bb43a3/sold
+`umbreon-dark-explorers-reverse-holo-60` · checked 2026-12-21 · https://alt.xyz/itm/f6235d43-5f43-4bb8-a53c-8651c5bb43a3/sold, https://alt.xyz/itm/dfc20374-c04e-4417-8cbc-a899336c295d/sold
 
-- **PSA 9**: 4 sales, newest 2026-11-30 at $1,000
-- **PSA 8**: 5 sales, newest 2026-11-29 at $360
-- **PSA 7**: 3 sales, newest 2026-12-10 at $250
+- **PSA 10**: 3 sales, newest 2023-01-06 at $1,578
+- **PSA 9**: 15 sales, newest 2026-11-30 at $1,000
+- **PSA 8**: 16 sales, newest 2026-11-29 at $360
+- **PSA 7**: 9 sales, newest 2026-12-10 at $250
+- **PSA 6**: 2 sales, newest 2026-06-03 at $56
 - **PSA 5**: 2 sales, newest 2026-12-06 at $145
 - **CGC 10**: 2 sales, newest 2026-12-06 at $1,710
-- **CGC 9**: 1 sale, newest 2026-10-21 at $699
-- **CGC 8**: 1 sale, newest 2026-11-24 at $335
+- **CGC 9**: 3 sales, newest 2026-10-21 at $699
+- **CGC 8.5**: 2 sales, newest 2026-03-04 at $110
+- **CGC 8**: 2 sales, newest 2026-11-24 at $335
 - **BGS 8**: 1 sale, newest 2026-11-16 at $305
-- **CGC 7.5**: 1 sale, newest 2026-11-15 at $113
+- **CGC 7.5**: 2 sales, newest 2026-11-15 at $113
 
 ## 2012 Pokémon Black and White Dark Explorers Reverse Holo Umbreon #61
 `umbreon-dark-explorers-reverse-holo-61` · checked 2026-12-21 · https://alt.xyz/itm/e535ce62-4807-4fe1-b9d6-78986d7dd310/sold, https://alt.xyz/itm/9b657fb7-d3f7-4680-883a-03fa20f99129/sold
@@ -81957,9 +81960,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 5 sales, newest 2026-11-29 at $185
 
 ## 2012 Pokémon Japanese Black & White Dragon Blade Dragon Blade Rayquaza Ex #53
-`rayquaza-ex-japanese-dragon-blade-53` · checked 2026-12-20 · https://alt.xyz/itm/a8c430a0-db12-401f-83fe-d6bedc0c66fd/sold
+`rayquaza-ex-japanese-dragon-blade-53` · checked 2026-12-21 · https://alt.xyz/itm/a8c430a0-db12-401f-83fe-d6bedc0c66fd/sold, https://alt.xyz/itm/486bf654-6443-4e62-8829-300a1e2a75d8/sold
 
+- **PSA 10**: 4 sales, newest 2025-09-07 at $3,400
+- **PSA 9**: 3 sales, newest 2026-07-13 at $2,125
 - **PSA 8**: 2 sales, newest 2026-11-10 at $2,150
+- **PSA 7**: 5 sales, newest 2026-05-22 at $1,200
+- **PSA 6**: 2 sales, newest 2025-12-28 at $305
+- **PSA 5**: 1 sale, newest 2025-06-02 at $90
 
 ## 2012 Pokémon Japanese Black & White Dragon Blast 1st Edition Aggron #37
 `aggron-japanese-dragon-blast-1st-edition-37` · checked 2026-12-20 · https://alt.xyz/itm/2bd9f3c1-6bfc-40ef-8bca-21cbc1c7013b/sold
