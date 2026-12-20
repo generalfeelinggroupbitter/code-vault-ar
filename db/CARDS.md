@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 410582 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 410592 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -76721,10 +76721,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2024-12-08 at $4
 
 ## 2011 Pokémon Call of Legends Reverse Holo Clefairy #54
-`clefairy-call-of-legends-reverse-holo-54` · checked 2026-12-20 · https://alt.xyz/itm/2cf68a10-f4e7-498b-b388-a5d8c7acfc5e/sold
+`clefairy-call-of-legends-reverse-holo-54` · checked 2026-12-20 · https://alt.xyz/itm/2cf68a10-f4e7-498b-b388-a5d8c7acfc5e/sold, https://alt.xyz/itm/dff8640b-4f20-4747-a89d-054ded572669/sold
 
-- **PSA 9**: 3 sales, newest 2026-11-30 at $230
-- **CGC 9**: 1 sale, newest 2026-10-16 at $79
+- **PSA 10**: 3 sales, newest 2026-06-07 at $565
+- **PSA 9**: 6 sales, newest 2026-11-30 at $230
+- **PSA 8**: 1 sale, newest 2025-09-23 at $10
+- **CGC 9**: 2 sales, newest 2026-11-05 at $44
+- **CGC 8.5**: 1 sale, newest 2026-05-03 at $14
 
 ## 2011 Pokémon Call of Legends Reverse Holo Cleffa #24
 `cleffa-call-of-legends-reverse-holo-24` · checked 2026-12-20 · https://alt.xyz/itm/c1ab25c5-29d4-482d-aaa1-39b7ec29ca0f/sold
@@ -77724,9 +77727,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2026-08-23 at $103
 
 ## 2011 Pokémon Japanese Black & White Promo Summer Carnival Winner Prize Darkness Energy #89
-`darkness-energy-japanese-promo-89` · checked 2026-12-20 · https://alt.xyz/itm/a15033ef-7ce5-4ffb-a361-ef1a0518ca96/sold
+`darkness-energy-japanese-promo-89` · checked 2026-12-20 · https://alt.xyz/itm/a15033ef-7ce5-4ffb-a361-ef1a0518ca96/sold, https://alt.xyz/itm/f3f99174-ccb7-48d5-b51c-e86294c1897c/sold
 
-- **PSA 10**: 3 sales, newest 2026-09-28 at $237
+- **PSA 10**: 4 sales, newest 2026-09-28 at $485
 
 ## 2011 Pokémon Japanese Black & White Promo Uniqlo Shirt Campaign Oshawott #20
 `oshawott-japanese-promo-20` · checked 2026-12-20 · https://alt.xyz/itm/c2eaf26d-0e0d-4a59-a8d5-3f518afbaae8/sold

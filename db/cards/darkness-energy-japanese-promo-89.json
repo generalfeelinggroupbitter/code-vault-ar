@@ -15,7 +15,7 @@
   {
    "d": "2026-09-28",
    "g": "PSA 10",
-   "usd": 237,
+   "usd": 485,
    "v": "Alt-reported eBay (auction)"
   },
   {
@@ -27,7 +27,13 @@
   {
    "d": "2026-09-28",
    "g": "PSA 10",
-   "usd": 485,
+   "usd": 237,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2024-04-18",
+   "g": "PSA 10",
+   "usd": 80,
    "v": "Alt-reported eBay (auction)"
   }
  ],
@@ -35,8 +41,23 @@
   "Alt"
  ],
  "sources": [
-  "https://alt.xyz/itm/a15033ef-7ce5-4ffb-a361-ef1a0518ca96/sold"
+  "https://alt.xyz/itm/a15033ef-7ce5-4ffb-a361-ef1a0518ca96/sold",
+  "https://alt.xyz/itm/f3f99174-ccb7-48d5-b51c-e86294c1897c/sold"
  ],
  "note": "Era sweep 2011 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
- "asOf": "2026-12-20"
+ "asOf": "2026-12-20",
+ "pop": [
+  [
+   "PSA 10",
+   5
+  ],
+  [
+   "PSA 9",
+   1
+  ],
+  [
+   "PSA 8",
+   1
+  ]
+ ]
 }
