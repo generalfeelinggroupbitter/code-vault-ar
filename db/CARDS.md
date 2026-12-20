@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 411679 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 411722 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -74816,11 +74816,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 5**: 2 sales, newest 2026-12-11 at $25
 
 ## 2011 Pokémon Black and White Black Star Promos Italian 2012 World Championships Tropical Beach #BW50
-`tropical-beach-star-italian-promo-bw50` · checked 2026-12-20 · https://alt.xyz/itm/bb868ebf-5a8b-4454-8137-b7019e9c82e8/sold
+`tropical-beach-star-italian-promo-bw50` · checked 2026-12-21 · https://alt.xyz/itm/bb868ebf-5a8b-4454-8137-b7019e9c82e8/sold, https://alt.xyz/itm/e94f9670-189e-4868-80d0-ba2ff1e5c4f4/sold
 
-- **PSA 8**: 1 sale, newest 2026-11-01 at $124
-- **PSA 5**: 1 sale, newest 2026-11-26 at $230
-- **CGC 8.5**: 1 sale, newest 2026-10-25 at $222
+- **PSA 9**: 3 sales, newest 2026-05-02 at $177
+- **PSA 8**: 2 sales, newest 2026-11-01 at $124
+- **PSA 5**: 2 sales, newest 2026-11-26 at $230
+- **PSA 4**: 1 sale, newest 2026-04-05 at $89
+- **CGC 9.5**: 1 sale, newest 2024-08-16 at $124
+- **CGC 9**: 2 sales, newest 2026-08-23 at $378
+- **CGC 8.5**: 3 sales, newest 2026-10-25 at $222
 - **CGC 8**: 1 sale, newest 2026-10-04 at $276
 
 ## 2011 Pokémon Black and White Black Star Promos Portuguese Victory Cup #BW30
@@ -77135,12 +77139,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7**: 1 sale, newest 2026-11-03 at $80
 
 ## 2011 Pokémon Call of Legends Reverse Holo Palkia #19
-`palkia-call-of-legends-reverse-holo-19` · checked 2026-12-20 · https://alt.xyz/itm/6290d24a-ce4c-4169-b0bc-86d25347db39/sold
+`palkia-call-of-legends-reverse-holo-19` · checked 2026-12-21 · https://alt.xyz/itm/6290d24a-ce4c-4169-b0bc-86d25347db39/sold, https://alt.xyz/itm/63b14bfe-4f3c-4790-9538-3106a9fe1652/sold
 
-- **PSA 8**: 1 sale, newest 2026-10-25 at $283
-- **PSA 7**: 1 sale, newest 2026-09-23 at $200
-- **PSA 6**: 3 sales, newest 2026-11-10 at $161
-- **CGC 8**: 1 sale, newest 2026-09-27 at $118
+- **PSA 10**: 2 sales, newest 2025-03-06 at $356
+- **PSA 9**: 5 sales, newest 2026-07-06 at $73
+- **PSA 8**: 8 sales, newest 2026-10-25 at $283
+- **PSA 7**: 4 sales, newest 2026-09-23 at $200
+- **PSA 6**: 6 sales, newest 2026-11-10 at $161
+- **PSA 5**: 1 sale, newest 2024-06-29 at $5
+- **CGC 9**: 3 sales, newest 2026-04-19 at $30
+- **CGC 8.5**: 4 sales, newest 2026-09-19 at $65
+- **CGC 8**: 3 sales, newest 2026-09-27 at $118
+- **CGC 7.5**: 2 sales, newest 2026-09-19 at $35
 
 ## 2011 Pokémon Call of Legends Reverse Holo Pidgeotto #48
 `pidgeotto-call-of-legends-reverse-holo-48` · checked 2026-12-20 · https://alt.xyz/itm/f6c169c0-c613-4085-8731-868433b5406c/sold

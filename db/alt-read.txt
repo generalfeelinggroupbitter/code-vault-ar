@@ -10791,3 +10791,5 @@ arcanine-japanese-hail-blizzard-1st-edition-10 | ONEREAD-DONE | 2026-12-21 | rep
 tornadus-holo-japanese-battle-gift-set-holo-14 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 7 from Alt; pop 5 grades
 entei-ex-japanese-dark-rush-1st-edition-holo-9 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 34 from Alt; pop 9 grades
 emboar-reverse-holo-20 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 13 from Alt; pop 12 grades
+palkia-call-of-legends-reverse-holo-19 | ONEREAD-DONE | 2026-12-21 | replaced 6 sales (last 12 months + Alt's span per grade) with 38 from Alt; pop 18 grades
+tropical-beach-star-italian-promo-bw50 | ONEREAD-DONE | 2026-12-21 | replaced 4 sales (last 12 months + Alt's span per grade) with 15 from Alt; pop 11 grades
