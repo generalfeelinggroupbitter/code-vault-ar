@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 424129 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 424154 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -82713,10 +82713,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-06-16 at $15,010
 
 ## 2012 Pokémon Japanese Black & White Promo V Jump Magazine Bagon #193
-`bagon-japanese-promo-193` · checked 2026-12-20 · https://alt.xyz/itm/be7de1e1-d558-41f2-9eaa-28c2b10a5f75/sold
+`bagon-japanese-promo-193` · checked 2026-12-21 · https://alt.xyz/itm/be7de1e1-d558-41f2-9eaa-28c2b10a5f75/sold, https://alt.xyz/itm/f55f6652-8aed-47b9-aa29-b40c3427e271/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-19 at $124
-- **PSA 9**: 2 sales, newest 2026-11-15 at $52
+- **PSA 10**: 11 sales, newest 2026-12-19 at $124
+- **PSA 9**: 6 sales, newest 2026-12-17 at $29
+- **PSA 8**: 7 sales, newest 2026-12-17 at $36
+- **PSA 7**: 5 sales, newest 2026-12-18 at $22
+- **PSA 6**: 1 sale, newest 2026-12-18 at $17
 
 ## 2012 Pokémon Japanese Black & White Spiral Force 1st Edition Sceptile #5
 `sceptile-japanese-spiral-force-1st-edition-5` · checked 2026-12-20 · https://alt.xyz/itm/296814c5-a2ca-4703-aa30-ddaf4e2b753b/sold
