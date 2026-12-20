@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 421311 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 421461 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -81430,23 +81430,39 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 4 sales, newest 2026-08-09 at $17
 
 ## 2012 Pokémon Black and White Promo Nobunaga's Ambition Japanese Holo Rayquaza #144BWP
-`rayquaza-japanese-nobunagas-ambition-promo-holo-144` · checked 2026-12-20 · https://alt.xyz/itm/6971a100-463e-4332-b270-297437789a25/sold
+`rayquaza-japanese-nobunagas-ambition-promo-holo-144` · checked 2026-12-21 · https://alt.xyz/itm/6971a100-463e-4332-b270-297437789a25/sold, https://alt.xyz/itm/6735a74b-65ac-461e-92fb-8cb36649026a/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-18 at $561
-- **PSA 9**: 16 sales, newest 2026-12-16 at $187
-- **PSA 8**: 13 sales, newest 2026-12-19 at $202
-- **PSA 7**: 9 sales, newest 2026-12-09 at $90
-- **PSA 6**: 11 sales, newest 2026-11-30 at $170
-- **PSA 5**: 5 sales, newest 2026-11-19 at $108
-- **PSA 4**: 4 sales, newest 2026-12-14 at $100
-- **PSA 3**: 1 sale, newest 2026-10-01 at $67
-- **PSA 2**: 1 sale, newest 2026-12-10 at $50
-- **PSA 1**: 13 sales, newest 2026-12-09 at $100
-- **CGC 9**: 1 sale, newest 2026-12-14 at $209
-- **CGC 8**: 1 sale, newest 2026-10-19 at $217
-- **BGS 9.5**: 1 sale, newest 2026-11-24 at $305
-- **BGS 8.5**: 2 sales, newest 2026-12-13 at $270
+- **PSA 10**: 16 sales, newest 2026-12-19 at $570
+- **PSA 9**: 15 sales, newest 2026-12-16 at $193
+- **PSA 8**: 16 sales, newest 2026-12-19 at $202
+- **PSA 7**: 16 sales, newest 2026-12-09 at $90
+- **PSA 6**: 16 sales, newest 2026-11-30 at $170
+- **PSA 5**: 16 sales, newest 2026-11-19 at $108
+- **PSA 4**: 14 sales, newest 2026-12-14 at $100
+- **PSA 3**: 3 sales, newest 2026-10-01 at $67
+- **PSA 2**: 4 sales, newest 2026-12-10 at $50
+- **PSA 1**: 16 sales, newest 2026-12-09 at $100
+- **CGC 10**: 16 sales, newest 2026-08-30 at $432
+- **CGC 9.5**: 2 sales, newest 2025-07-23 at $135
+- **CGC 9**: 10 sales, newest 2026-12-14 at $209
+- **CGC 8.5**: 8 sales, newest 2026-09-06 at $118
+- **CGC 8**: 9 sales, newest 2026-10-19 at $217
+- **CGC 7**: 2 sales, newest 2026-08-23 at $198
+- **BGS 10**: 7 sales, newest 2026-04-21 at $1,000
+- **BGS 9.5**: 7 sales, newest 2026-11-24 at $305
+- **BGS 9**: 4 sales, newest 2026-08-06 at $404
+- **BGS 8.5**: 3 sales, newest 2026-12-13 at $270
+- **BGS 7**: 1 sale, newest 2025-07-23 at $100
+- **CGC 3.5**: 2 sales, newest 2026-11-29 at $43
+- **CGC 5**: 1 sale, newest 2026-07-19 at $74
 - **CGC 5.5**: 1 sale, newest 2026-11-10 at $125
+- **CGC 6**: 5 sales, newest 2026-09-06 at $98
+- **CGC 6.5**: 1 sale, newest 2026-08-23 at $110
+- **CGC 7.5**: 6 sales, newest 2026-06-21 at $173
+- **CGC Authentic**: 2 sales, newest 2026-05-24 at $204
+- **CGC Pristine 10**: 15 sales, newest 2026-12-04 at $1,499
+- **Factory Sealed**: 9 sales, newest 2026-11-30 at $108
+- **SGC 10**: 2 sales, newest 2025-09-28 at $400
 
 ## 2012 Pokémon Black and White Promo Plasma Storm Staff Crobat #BW51
 `crobat-promo-staff-bw51` · checked 2026-12-20 · https://alt.xyz/itm/8beeb716-b065-4749-9a18-11452af3f838/sold
