@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 417430 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 417520 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -81189,16 +81189,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-24 at $180
 
 ## 2012 Pokémon Black and White Thunder Knuckle Japanese Holo Umbreon #31
-`umbreon-japanese-thunder-knuckle-holo-31` · checked 2026-12-20 · https://alt.xyz/itm/a63a83e4-e670-4e75-9cdb-1b0dcf8c0033/sold
+`umbreon-japanese-thunder-knuckle-holo-31` · checked 2026-12-21 · https://alt.xyz/itm/a63a83e4-e670-4e75-9cdb-1b0dcf8c0033/sold, https://alt.xyz/itm/25b86d62-a453-4f61-8759-831de99fea07/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-27 at $5,898
-- **PSA 9**: 3 sales, newest 2026-11-12 at $266
-- **PSA 6**: 1 sale, newest 2026-10-02 at $86
-- **CGC 10**: 1 sale, newest 2026-12-07 at $265
-- **CGC 8.5**: 1 sale, newest 2026-11-11 at $121
-- **CGC 8**: 1 sale, newest 2026-11-15 at $120
+- **PSA 10**: 16 sales, newest 2026-11-27 at $5,898
+- **PSA 9**: 16 sales, newest 2026-11-12 at $266
+- **PSA 8**: 3 sales, newest 2026-08-16 at $138
+- **PSA 7**: 3 sales, newest 2026-03-29 at $48
+- **PSA 6**: 2 sales, newest 2026-10-02 at $86
+- **PSA 5**: 1 sale, newest 2022-05-29 at $20
+- **CGC 10**: 7 sales, newest 2026-12-07 at $265
+- **CGC 9.5**: 2 sales, newest 2026-05-05 at $203
+- **CGC 9**: 6 sales, newest 2026-07-06 at $199
+- **CGC 8.5**: 2 sales, newest 2026-11-11 at $121
+- **CGC 8**: 3 sales, newest 2026-11-15 at $120
+- **CGC 7**: 3 sales, newest 2026-09-20 at $46
+- **CGC 5**: 1 sale, newest 2026-10-06 at $37
+- **CGC 5.5**: 1 sale, newest 2026-08-30 at $29
 - **CGC 6**: 1 sale, newest 2026-10-09 at $120
-- **CGC 7.5**: 1 sale, newest 2026-11-06 at $150
+- **CGC 6.5**: 1 sale, newest 2026-10-06 at $40
+- **CGC 7.5**: 3 sales, newest 2026-11-06 at $150
+- **CGC Pristine 10**: 5 sales, newest 2026-06-02 at $1,500
 
 ## 2012 Pokémon Black and White Thunder Knuckle Japanese Thundurus Ex #52
 `thundurus-ex-japanese-thunder-knuckle-52` · checked 2026-12-20 · https://alt.xyz/itm/93ed5a40-a5d7-4340-b1bc-df3b0b3373ba/sold
@@ -82018,11 +82028,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1**: 2 sales, newest 2026-10-18 at $600
 
 ## 2012 Pokémon Plasma Gale Unlimited Japanese Articuno Ex #72
-`articuno-ex-japanese-plasma-gale-72` · checked 2026-12-20 · https://alt.xyz/itm/ad91fb46-2a2a-443b-b213-7dfc9459f8fe/sold
+`articuno-ex-japanese-plasma-gale-72` · checked 2026-12-21 · https://alt.xyz/itm/ad91fb46-2a2a-443b-b213-7dfc9459f8fe/sold, https://alt.xyz/itm/3592eb1b-b004-4ebb-8afe-25f377861c81/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-08 at $5,900
-- **PSA 9**: 2 sales, newest 2026-11-29 at $552
+- **PSA 10**: 16 sales, newest 2026-10-08 at $5,900
+- **PSA 9**: 10 sales, newest 2026-11-29 at $552
+- **PSA 8**: 2 sales, newest 2025-09-07 at $151
 - **PSA 7**: 1 sale, newest 2026-12-06 at $203
+- **CGC 8.5**: 1 sale, newest 2024-12-15 at $37
+- **BGS 9**: 2 sales, newest 2024-03-02 at $61
 - **BGS 8.5**: 1 sale, newest 2026-12-16 at $280
 
 ## 2012 Pokémon Plasma Gale Unlimited Japanese Crobat #29
