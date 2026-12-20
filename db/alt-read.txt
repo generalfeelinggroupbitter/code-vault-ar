@@ -10692,3 +10692,5 @@ umbreon-japanese-promo-115 | ONEREAD-DONE | 2026-12-20 | replaced 34 sales (last
 shaymin-ex-japanese-psycho-drive-1st-edition-53 | ONEREAD-DONE | 2026-12-20 | replaced 16 sales (last 12 months + Alt's span per grade) with 59 from Alt; pop 23 grades
 groudon-call-of-legends-reverse-holo-6 | ONEREAD-DONE | 2026-12-20 | replaced 10 sales (last 12 months + Alt's span per grade) with 58 from Alt; pop 19 grades
 tropical-beach-promo-bw50 | ONEREAD-DONE | 2026-12-20 | replaced 4 sales (last 12 months + Alt's span per grade) with 26 from Alt; pop 7 grades
+jolteon-call-of-legends-reverse-holo-45 | ONEREAD-DONE | 2026-12-20 | replaced 10 sales (last 12 months + Alt's span per grade) with 58 from Alt; pop 21 grades
+tropical-beach-star-promo-bw50 | ONEREAD-DONE | 2026-12-20 | replaced 6 sales (last 12 months + Alt's span per grade) with 26 from Alt; pop 7 grades

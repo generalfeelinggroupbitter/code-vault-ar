@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 409250 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 409318 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -74795,12 +74795,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-10-18 at $90
 
 ## 2011 Pokémon Black and White Black Star Promos Tropical Beach #BW50
-`tropical-beach-star-promo-bw50` · checked 2026-12-20 · https://alt.xyz/itm/be335bad-97f2-4c4a-a6a3-7269b1b4a192/sold
+`tropical-beach-star-promo-bw50` · checked 2026-12-20 · https://alt.xyz/itm/be335bad-97f2-4c4a-a6a3-7269b1b4a192/sold, https://alt.xyz/itm/ef3b0ef8-4f12-4538-a527-031dd74e1e39/sold
 
-- **PSA 6**: 1 sale, newest 2026-11-06 at $916
-- **PSA 5**: 1 sale, newest 2026-09-23 at $575
-- **CGC 4.5**: 3 sales, newest 2026-11-01 at $610
-- **CGC 6**: 1 sale, newest 2026-11-01 at $685
+- **PSA 10**: 1 sale, newest 2024-11-25 at $2,760
+- **PSA 9**: 3 sales, newest 2025-08-10 at $1,590
+- **PSA 8**: 3 sales, newest 2025-11-16 at $1,385
+- **CGC 9**: 5 sales, newest 2026-09-21 at $5,500
+- **CGC 8.5**: 8 sales, newest 2026-12-11 at $3,383
+- **CGC 8**: 6 sales, newest 2026-12-19 at $3,083
 
 ## 2011 Pokémon Black and White Black Star Promos Victory Cup #BW30
 `victory-cup-star-promo-bw30` · checked 2026-12-20 · https://alt.xyz/itm/d047c6ce-df98-4753-a215-807ade8ce421/sold, https://alt.xyz/itm/f60f4c6a-c2bd-4bf3-8194-960447b25c2a/sold
@@ -76722,12 +76724,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-12-06 at $132
 
 ## 2011 Pokémon Call of Legends Reverse Holo Jolteon #45
-`jolteon-call-of-legends-reverse-holo-45` · checked 2026-12-20 · https://alt.xyz/itm/d2c5975c-0cd5-45ac-93ca-4b253beb7dfa/sold
+`jolteon-call-of-legends-reverse-holo-45` · checked 2026-12-20 · https://alt.xyz/itm/d2c5975c-0cd5-45ac-93ca-4b253beb7dfa/sold, https://alt.xyz/itm/1bd2a64d-7bac-4195-a5c6-f8d309df1be2/sold
 
-- **PSA 9**: 4 sales, newest 2026-11-12 at $664
-- **PSA 8**: 4 sales, newest 2026-10-13 at $300
-- **PSA 7**: 1 sale, newest 2026-10-22 at $190
+- **PSA 10**: 3 sales, newest 2024-11-20 at $810
+- **PSA 9**: 16 sales, newest 2026-11-12 at $664
+- **PSA 8**: 16 sales, newest 2026-10-13 at $300
+- **PSA 7**: 7 sales, newest 2026-10-22 at $190
+- **PSA 6**: 1 sale, newest 2026-11-28 at $38
+- **PSA 5**: 1 sale, newest 2026-06-08 at $30
+- **CGC 10**: 2 sales, newest 2025-10-26 at $400
+- **CGC 9**: 1 sale, newest 2024-09-30 at $30
+- **CGC 8.5**: 3 sales, newest 2026-09-13 at $42
 - **CGC 8**: 1 sale, newest 2026-10-12 at $100
+- **CGC 7**: 1 sale, newest 2024-12-08 at $4
+- **CGC 4.5**: 1 sale, newest 2026-11-29 at $12
+- **CGC 6**: 1 sale, newest 2024-11-10 at $3
+- **CGC 6.5**: 1 sale, newest 2025-12-21 at $8
+- **CGC 7.5**: 1 sale, newest 2025-03-14 at $13
+- **PSA 8.5**: 1 sale, newest 2022-10-04 at $30
+- **PSA Authentic**: 1 sale, newest 2026-04-27 at $200
 
 ## 2011 Pokémon Call of Legends Reverse Holo Leafeon #13
 `leafeon-call-of-legends-reverse-holo-13` · checked 2026-12-20 · https://alt.xyz/itm/80440b1d-cc97-442e-b96e-cd078a5e7be1/sold
