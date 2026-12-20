@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 404294 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 404343 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -76352,15 +76352,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 3 sales, newest 2026-10-25 at $204
 
 ## 2011 Pokémon Call of Legends Reverse Holo Vaporeon #52
-`vaporeon-call-of-legends-reverse-holo-52` · checked 2026-12-20 · https://alt.xyz/itm/0ebd3be1-420b-4754-8ee8-6d2fa821e236/sold
+`vaporeon-call-of-legends-reverse-holo-52` · checked 2026-12-20 · https://alt.xyz/itm/0ebd3be1-420b-4754-8ee8-6d2fa821e236/sold, https://alt.xyz/itm/4391c179-ec70-484f-979a-7e5c14d86070/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-25 at $24,600
-- **PSA 9**: 2 sales, newest 2026-11-08 at $1,230
-- **PSA 8**: 5 sales, newest 2026-12-02 at $255
-- **PSA 7**: 8 sales, newest 2026-10-28 at $120
-- **PSA 6**: 1 sale, newest 2026-10-29 at $90
-- **CGC 10**: 1 sale, newest 2026-09-27 at $1,159
-- **CGC 9**: 2 sales, newest 2026-10-16 at $103
+- **PSA 10**: 5 sales, newest 2026-10-25 at $24,600
+- **PSA 9**: 15 sales, newest 2026-11-08 at $1,230
+- **PSA 8**: 12 sales, newest 2026-12-02 at $269
+- **PSA 7**: 14 sales, newest 2026-10-28 at $120
+- **PSA 6**: 3 sales, newest 2026-10-29 at $90
+- **PSA 5**: 2 sales, newest 2026-07-21 at $15
+- **PSA 1**: 1 sale, newest 2026-02-22 at $47
+- **CGC 10**: 2 sales, newest 2026-09-27 at $1,159
+- **CGC 9.5**: 1 sale, newest 2026-05-12 at $90
+- **CGC 9**: 6 sales, newest 2026-10-16 at $143
+- **CGC 8.5**: 2 sales, newest 2026-08-30 at $36
+- **CGC 8**: 2 sales, newest 2026-09-19 at $40
+- **BGS 8.5**: 1 sale, newest 2026-09-03 at $40
+- **CGC Authentic**: 1 sale, newest 2025-12-21 at $12
+- **PSA 8.5**: 2 sales, newest 2021-07-20 at $91
 
 ## 2011 Pokémon Call of Legends Reverse Holo Vulpix #75
 `vulpix-call-of-legends-reverse-holo-75` · checked 2026-12-20 · https://alt.xyz/itm/6cdf0d91-fb79-4bbe-ab5b-b5190027b03e/sold

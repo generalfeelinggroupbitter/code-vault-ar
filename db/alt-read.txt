@@ -10571,3 +10571,4 @@ forretress-call-of-legends-holo-5 | ONEREAD-DONE | 2026-12-20 | replaced 9 sales
 groudon-call-of-legends-holo-6 | ONEREAD-DONE | 2026-12-20 | replaced 40 sales (last 12 months + Alt's span per grade) with 106 from Alt; pop 29 grades
 victini-noble-victories-promo-prerelease-43 | ONEREAD-DONE | 2026-12-20 | replaced 10 sales (last 12 months + Alt's span per grade) with 57 from Alt; pop 15 grades
 rayquaza-call-of-legends-reverse-holo-20 | ONEREAD-DONE | 2026-12-20 | replaced 26 sales (last 12 months + Alt's span per grade) with 91 from Alt; pop 29 grades
+vaporeon-call-of-legends-reverse-holo-52 | ONEREAD-DONE | 2026-12-20 | replaced 20 sales (last 12 months + Alt's span per grade) with 69 from Alt; pop 22 grades
