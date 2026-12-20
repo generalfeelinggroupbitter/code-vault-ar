@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 411792 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 411846 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -74292,9 +74292,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-12-01 at $89
 
 ## 2011 Call of Legends English Reverse Holo Totodile #74
-`totodile-call-of-legends-reverse-holo-74` · checked 2026-12-20 · https://alt.xyz/itm/cd37b6d4-2692-4de5-8811-0e940cb135ff/sold
+`totodile-call-of-legends-reverse-holo-74` · checked 2026-12-21 · https://alt.xyz/itm/cd37b6d4-2692-4de5-8811-0e940cb135ff/sold, https://alt.xyz/itm/c6fecddd-5ce7-44a2-ad0d-3e7afced4d80/sold
 
-- **PSA 8**: 2 sales, newest 2026-11-29 at $256
+- **PSA 9**: 1 sale, newest 2025-12-25 at $120
+- **PSA 8**: 3 sales, newest 2026-11-29 at $256
+- **PSA 7**: 2 sales, newest 2026-05-08 at $50
+- **CGC 6**: 1 sale, newest 2026-08-23 at $16
+- **CGC 7.5**: 1 sale, newest 2026-01-09 at $21
 
 ## 2011 Call of Legends Shiny German Lugia #SL7
 `lugia-call-of-legends-shiny-german-sl7` · checked 2026-12-20 · https://alt.xyz/itm/f02038b6-e782-4f6c-9bc7-c77ad3d5062f/sold, https://alt.xyz/itm/79a8cb16-bf23-48d6-98c9-1b393a1c7551/sold
@@ -74530,9 +74534,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-11-22 at $10
 
 ## 2011 Pokémon Black & White Promo Battle Road Autumn-2nd Place Victory Cup #BW30
-`victory-cup-promo-bw30` · checked 2026-12-20 · https://alt.xyz/itm/9b2a0988-73d2-42f6-a3a2-9e34077eab80/sold
+`victory-cup-promo-bw30` · checked 2026-12-21 · https://alt.xyz/itm/9b2a0988-73d2-42f6-a3a2-9e34077eab80/sold, https://alt.xyz/itm/1c81cae4-2079-4391-961b-3cbb42e3c95e/sold
 
-- **PSA 8**: 3 sales, newest 2026-12-17 at $109
+- **PSA 10**: 6 sales, newest 2025-07-21 at $680
+- **PSA 9**: 15 sales, newest 2026-09-11 at $240
+- **PSA 8**: 16 sales, newest 2026-11-08 at $103
+- **PSA 7**: 4 sales, newest 2026-02-08 at $76
+- **PSA 6**: 3 sales, newest 2026-02-08 at $69
+- **CGC 10**: 2 sales, newest 2026-06-03 at $1,150
+- **CGC 8.5**: 2 sales, newest 2026-07-14 at $160
+- **CGC 8**: 3 sales, newest 2026-03-04 at $110
 
 ## 2011 Pokémon Black & White Promo Battle Road Autumn-3rd Place Victory Cup #BW29
 `victory-cup-promo-bw29` · checked 2026-12-20 · https://alt.xyz/itm/ba45c8a2-9b5b-4682-b185-7d898689e4c7/sold
