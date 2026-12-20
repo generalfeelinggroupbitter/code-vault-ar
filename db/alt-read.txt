@@ -10268,3 +10268,5 @@ gengar-japanese-base-expansion-pack-1st-edition-85 | ONEREAD-DONE | 2026-12-20 |
 gliscor-lv-x-legends-awakened-141-holo | ONEREAD-DONE | 2026-12-20 | replaced 27 sales (last 12 months + Alt's span per grade) with 112 from Alt; pop 29 grades
 infernape-lv-x-japanese-winter-challenge-promo-holo-71 | ONEREAD-DONE | 2026-12-20 | replaced 1 sales (last 12 months + Alt's span per grade) with 58 from Alt; pop 18 grades
 suicune-hgss-promo-hgss21-holo | ONEREAD-DONE | 2026-12-20 | replaced 53 sales (last 12 months + Alt's span per grade) with 168 from Alt; pop 33 grades
+chimchar-pop-series-8-reverse-holo-12 | ONEREAD-DONE | 2026-12-20 | replaced 2 sales (last 12 months + Alt's span per grade) with 17 from Alt; pop 7 grades
+garchomp-ex-ur-gold-japanese-raging-surf-90 | ONEREAD-DONE | 2026-12-20 | replaced 0 sales (last 12 months + Alt's span per grade) with 74 from Alt; pop 20 grades

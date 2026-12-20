@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 375621 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 375710 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -58597,9 +58597,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2026-10-19 at $15,000
 
 ## 2008 Pokémon POP Series 8 Chimchar #12 Reverse Holo (Cracked Ice)
-`chimchar-pop-series-8-reverse-holo-12` · checked 2026-12-05 · -
+`chimchar-pop-series-8-reverse-holo-12` · checked 2026-12-20 · https://alt.xyz/itm/9f93f606-1c18-4935-a390-4c1221563c3e/sold
 
-- **PSA 9**: 2 sales, newest 2024-06-28 at $60
+- **PSA 9**: 5 sales, newest 2025-06-13 at $175
+- **PSA 8**: 6 sales, newest 2026-10-14 at $550
+- **PSA 7**: 5 sales, newest 2026-10-27 at $350
+- **PSA 5**: 1 sale, newest 2021-09-27 at $10
 
 ## 2008 Pokémon Pop Series 8 Cracked Ice Chimchar #12
 `chimchar-pop-series-8-cracked-ice-12` · checked 2026-12-16 · https://alt.xyz/itm/9f93f606-1c18-4935-a390-4c1221563c3e/sold
@@ -78529,9 +78532,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 6 sales, newest 2026-11-04 at $85
 
 ## 2023 Pokémon Japanese Raging Surf Garchomp ex #90 UR Gold
-`garchomp-ex-ur-gold-japanese-raging-surf-90` · checked 2026-12-07 · -
+`garchomp-ex-ur-gold-japanese-raging-surf-90` · checked 2026-12-20 · https://alt.xyz/itm/ac27da94-2969-484b-b432-212f8ca82c70/sold
 
-- **PSA 10**: 1 sale, newest 2023-11-25 at $92
+- **PSA 10**: 16 sales, newest 2026-11-21 at $55
+- **PSA 9**: 12 sales, newest 2026-05-29 at $32
+- **PSA 4**: 1 sale, newest 2025-03-31 at $21
+- **CGC 10**: 16 sales, newest 2026-12-03 at $20
+- **CGC 9.5**: 2 sales, newest 2025-06-29 at $20
+- **CGC 9**: 6 sales, newest 2026-12-09 at $8
+- **CGC 8.5**: 1 sale, newest 2025-05-30 at $10
+- **BGS 10**: 1 sale, newest 2024-01-26 at $71
+- **BGS 9.5**: 2 sales, newest 2025-09-16 at $21
+- **CGC Authentic**: 2 sales, newest 2026-05-03 at $10
+- **CGC Pristine 10**: 16 sales, newest 2026-12-13 at $21
 
 ## 2023 Pokémon Japanese Raging Surf Gholdengo ex #87 SAR
 `gholdengo-ex-sar-japanese-raging-surf-87` · checked 2026-12-12 · https://alt.xyz/itm/7cfba199-9952-42e0-a640-729b686ee1a3/sold
