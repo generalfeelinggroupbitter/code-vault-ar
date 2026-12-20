@@ -1973,3 +1973,5 @@ regigigas-ex-next-destinies-99 | PSA 8 | $45 | 2024-12-29 | Alt-reported eBay (a
 rayquaza-dragon-vault-promo-11 | PSA 7 | $69 | 2026-01-06 | Alt-reported eBay (auction) | grade median $314 | OPEN
 rayquaza-dragon-vault-promo-11 | PSA 9 | $70 | 2024-12-22 | Alt-reported eBay (auction) | grade median $350 | OPEN
 rayquaza-dragon-vault-promo-11 | PSA 9 | $81 | 2024-06-10 | Alt-reported eBay (auction) | grade median $350 | OPEN
+rayquaza-ex-dragons-exalted-85 | CGC 9.5 | $18 | 2025-07-27 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $128 | OPEN
+rayquaza-ex-dragons-exalted-85 | CGC 10 | $26 | 2024-03-03 | Alt-reported eBay (auction) | grade median $249 | OPEN
