@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 403760 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 403857 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -75517,17 +75517,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8.5**: 1 sale, newest 2026-11-19 at $188
 
 ## 2011 Pokémon Call of Legends Holo Kyogre #12
-`kyogre-call-of-legends-holo-12` · checked 2026-12-20 · https://alt.xyz/itm/9a4d03ec-e7f0-4a44-b904-09fd34c937b5/sold
+`kyogre-call-of-legends-holo-12` · checked 2026-12-20 · https://alt.xyz/itm/9a4d03ec-e7f0-4a44-b904-09fd34c937b5/sold, https://alt.xyz/itm/c5f22526-04d3-47c0-a4fa-af8425ca22d7/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-05 at $36,000
-- **PSA 9**: 9 sales, newest 2026-12-13 at $700
-- **PSA 8**: 6 sales, newest 2026-10-29 at $630
-- **PSA 7**: 8 sales, newest 2026-12-11 at $250
-- **PSA 6**: 1 sale, newest 2026-11-05 at $103
+- **PSA 10**: 14 sales, newest 2026-11-05 at $36,000
+- **PSA 9**: 15 sales, newest 2026-12-13 at $700
+- **PSA 8**: 15 sales, newest 2026-10-29 at $630
+- **PSA 7**: 16 sales, newest 2026-12-11 at $250
+- **PSA 6**: 5 sales, newest 2026-11-05 at $103
+- **PSA 5**: 1 sale, newest 2024-01-07 at $11
 - **PSA 4**: 1 sale, newest 2026-11-15 at $100
 - **PSA 1**: 3 sales, newest 2026-12-13 at $60
-- **CGC 9**: 2 sales, newest 2026-11-29 at $240
-- **CGC 8.5**: 2 sales, newest 2026-12-17 at $155
+- **CGC 10**: 2 sales, newest 2026-07-08 at $1,500
+- **CGC 9**: 6 sales, newest 2026-11-29 at $240
+- **CGC 8.5**: 3 sales, newest 2026-11-15 at $192
+- **CGC 8**: 1 sale, newest 2023-09-30 at $11
+- **BGS 9**: 1 sale, newest 2025-02-18 at $31
+- **BGS 8.5**: 1 sale, newest 2026-09-14 at $225
+- **BGS 8**: 1 sale, newest 2026-07-23 at $76
+- **CGC 4.5**: 1 sale, newest 2026-07-12 at $14
+- **CGC Authentic**: 2 sales, newest 2026-08-09 at $17
 
 ## 2011 Pokémon Call of Legends Holo Kyogre #SL6
 `kyogre-call-of-legends-holo-sl6` · checked 2026-12-20 · https://alt.xyz/itm/2aa618f4-cf85-4978-a21f-a3ae82142b12/sold, https://alt.xyz/itm/8cbad572-69bd-4ce7-b69d-74f6decbdb5d/sold
@@ -76137,15 +76145,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 5 sales, newest 2026-12-07 at $255
 
 ## 2011 Pokémon Call of Legends Reverse Holo Magikarp #61
-`magikarp-call-of-legends-reverse-holo-61` · checked 2026-12-20 · https://alt.xyz/itm/bd9e26b5-d039-49b4-9f9a-9c56fdac6c86/sold
+`magikarp-call-of-legends-reverse-holo-61` · checked 2026-12-20 · https://alt.xyz/itm/bd9e26b5-d039-49b4-9f9a-9c56fdac6c86/sold, https://alt.xyz/itm/ec0241a9-8eb7-4436-8253-06353159d94d/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-05 at $20,400
-- **PSA 9**: 2 sales, newest 2026-11-04 at $679
-- **PSA 8**: 2 sales, newest 2026-11-02 at $173
-- **CGC 8.5**: 2 sales, newest 2026-11-08 at $122
-- **BGS 8.5**: 1 sale, newest 2026-11-15 at $58
+- **PSA 10**: 15 sales, newest 2026-11-05 at $20,400
+- **PSA 9**: 16 sales, newest 2026-11-04 at $679
+- **PSA 8**: 10 sales, newest 2026-11-02 at $173
+- **PSA 7**: 2 sales, newest 2026-04-19 at $50
+- **PSA 6**: 2 sales, newest 2026-08-02 at $17
+- **CGC 8.5**: 3 sales, newest 2026-11-08 at $122
+- **CGC 8**: 2 sales, newest 2026-03-20 at $30
+- **BGS 8.5**: 2 sales, newest 2026-11-15 at $58
 - **BGS 8**: 1 sale, newest 2026-10-06 at $96
-- **CGC 7.5**: 1 sale, newest 2026-10-21 at $80
+- **CGC 7.5**: 2 sales, newest 2026-10-21 at $80
 
 ## 2011 Pokémon Call of Legends Reverse Holo Magmar #62
 `magmar-call-of-legends-reverse-holo-62` · checked 2026-12-20 · https://alt.xyz/itm/e5d7d370-bbaa-42e8-8536-fa7c3af74dd6/sold, https://alt.xyz/itm/2afa50ab-d989-4a84-89b9-35a51971aba8/sold
