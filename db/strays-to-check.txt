@@ -1601,3 +1601,12 @@ dialga-call-of-legends-holo-sl2 | CGC 8.5 | $7 | 2025-01-29 | Alt-reported eBay 
 dialga-call-of-legends-holo-sl2 | PSA 5 | $30 | 2024-06-30 | Alt-reported eBay (auction) | grade median $204 | OPEN
 dialga-call-of-legends-holo-sl2 | PSA 5 | $40 | 2024-06-15 | Alt-reported eBay (best offer) | grade median $204 | OPEN
 dialga-call-of-legends-holo-sl2 | PSA 5 | $40 | 2023-03-22 | Alt-reported eBay (best offer) | grade median $204 | OPEN
+rayquaza-call-of-legends-holo-20 | PSA 6 | $52 | 2026-04-19 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $410 | OPEN
+rayquaza-call-of-legends-holo-20 | CGC 7 | $30 | 2025-03-23 | Alt-reported eBay (best offer) | grade median $162 | OPEN
+rayquaza-call-of-legends-holo-20 | PSA 5 | $16 | 2025-02-04 | Alt-reported eBay (auction) | grade median $116 | OPEN
+rayquaza-call-of-legends-holo-20 | PSA 5 | $19 | 2024-09-23 | Alt-reported eBay (auction) | grade median $116 | OPEN
+rayquaza-call-of-legends-holo-20 | CGC 9.5 | $110 | 2023-12-01 | Alt-reported eBay (best offer) | grade median $500 | OPEN
+umbreon-call-of-legends-holo-22 | BGS 9 | $125 | 2024-02-18 | Alt-reported eBay (auction) | grade median $528 | OPEN
+umbreon-call-of-legends-holo-22 | BGS 8.5 | $51 | 2023-11-20 | Alt-reported eBay (auction) | grade median $343 | OPEN
+umbreon-call-of-legends-holo-22 | BGS 8.5 | $85 | 2023-05-28 | Alt-reported eBay (best offer) | grade median $343 | OPEN
+umbreon-call-of-legends-holo-22 | BGS 8.5 | $78 | 2022-10-29 | Alt-reported eBay (auction) | grade median $343 | OPEN
