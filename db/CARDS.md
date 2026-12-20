@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 408240 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 408321 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -74213,14 +74213,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-10-15 at $109
 
 ## 2011 Call of Legends English Reverse Holo Kyogre #12
-`kyogre-call-of-legends-reverse-holo-12` · checked 2026-12-20 · https://alt.xyz/itm/75abecb4-368b-4ed2-bac1-dc5d86f7c08a/sold
+`kyogre-call-of-legends-reverse-holo-12` · checked 2026-12-20 · https://alt.xyz/itm/75abecb4-368b-4ed2-bac1-dc5d86f7c08a/sold, https://alt.xyz/itm/ec1b7d5b-bcc7-40ea-9cbf-55ac9685a2e4/sold
 
-- **PSA 9**: 1 sale, newest 2026-09-30 at $1,751
-- **PSA 8**: 5 sales, newest 2026-12-11 at $300
-- **PSA 7**: 1 sale, newest 2026-11-29 at $500
+- **PSA 10**: 9 sales, newest 2026-02-12 at $2,052
+- **PSA 9**: 6 sales, newest 2026-09-30 at $1,751
+- **PSA 8**: 16 sales, newest 2026-12-11 at $300
+- **PSA 7**: 2 sales, newest 2026-11-29 at $500
+- **PSA 6**: 1 sale, newest 2022-09-13 at $16
 - **PSA 1**: 1 sale, newest 2026-09-30 at $183
-- **CGC 9**: 1 sale, newest 2026-12-06 at $324
+- **CGC 9**: 4 sales, newest 2026-12-06 at $324
+- **CGC 8**: 2 sales, newest 2026-09-19 at $59
 - **CGC 7**: 1 sale, newest 2026-11-22 at $56
+- **CGC 3.5**: 1 sale, newest 2026-10-06 at $35
+- **CGC Authentic**: 4 sales, newest 2026-10-25 at $138
 
 ## 2011 Call of Legends English Reverse Holo Riolu #50
 `riolu-call-of-legends-reverse-holo-50` · checked 2026-12-20 · https://alt.xyz/itm/742b3dc3-233e-40d1-9cad-cc5bd6f3803c/sold
@@ -76876,17 +76881,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2025-11-16 at $6
 
 ## 2011 Pokémon Call of Legends Snorlax #33
-`snorlax-call-of-legends-33` · checked 2026-12-20 · https://alt.xyz/itm/2b124a4f-0928-4804-ad10-4de607a59787/sold
+`snorlax-call-of-legends-33` · checked 2026-12-20 · https://alt.xyz/itm/2b124a4f-0928-4804-ad10-4de607a59787/sold, https://alt.xyz/itm/c1da3626-dc05-4b0c-bc8f-e9f7ed4b083a/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-29 at $1,710
-- **PSA 9**: 1 sale, newest 2026-10-01 at $499
-- **PSA 8**: 1 sale, newest 2026-10-31 at $172
-- **PSA 7**: 1 sale, newest 2026-10-16 at $225
-- **PSA 6**: 2 sales, newest 2026-12-05 at $66
+- **PSA 10**: 5 sales, newest 2026-11-29 at $1,710
+- **PSA 9**: 11 sales, newest 2026-10-01 at $499
+- **PSA 8**: 12 sales, newest 2026-10-31 at $172
+- **PSA 7**: 6 sales, newest 2026-10-16 at $225
+- **PSA 6**: 3 sales, newest 2026-12-05 at $66
 - **PSA 5**: 1 sale, newest 2026-10-07 at $70
-- **PSA 1**: 1 sale, newest 2026-11-05 at $143
-- **CGC 9**: 1 sale, newest 2026-11-13 at $200
+- **PSA 1**: 2 sales, newest 2026-11-05 at $143
+- **CGC 9.5**: 2 sales, newest 2025-09-06 at $103
+- **CGC 9**: 3 sales, newest 2026-11-13 at $200
+- **CGC 8**: 5 sales, newest 2026-08-16 at $22
+- **CGC 7**: 1 sale, newest 2025-08-27 at $19
 - **BGS 9**: 1 sale, newest 2026-10-11 at $361
+- **BGS 8.5**: 1 sale, newest 2026-03-14 at $85
+- **CGC Authentic**: 1 sale, newest 2026-06-28 at $25
 
 ## 2011 Pokémon Call of Legends Staff Prerelease Holo Snorlax #33
 `snorlax-call-of-legends-staff-prerelease-holo-33` · checked 2026-12-20 · https://alt.xyz/itm/f9fead4e-90ec-4b10-8f01-e2d142b811e5/sold, https://alt.xyz/itm/07506845-09c3-4401-bc5e-f929e9850536/sold
