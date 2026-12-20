@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 420753 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 420796 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -82744,10 +82744,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-31 at $340
 
 ## 2012 Pokémon Thunder Knuckle 1st Edition Japanese Thundurus Ex #52
-`thundurus-ex-japanese-thunder-knuckle-1st-edition-52` · checked 2026-12-20 · https://alt.xyz/itm/5040958b-e4f7-46b1-8abf-6da93cfc27d5/sold
+`thundurus-ex-japanese-thunder-knuckle-1st-edition-52` · checked 2026-12-21 · https://alt.xyz/itm/5040958b-e4f7-46b1-8abf-6da93cfc27d5/sold, https://alt.xyz/itm/0f4ecca0-5920-45a1-8463-7c847f3bf7fb/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-24 at $1,526
-- **PSA 8**: 4 sales, newest 2026-10-27 at $225
+- **PSA 10**: 16 sales, newest 2026-10-24 at $1,526
+- **PSA 9**: 13 sales, newest 2025-10-12 at $66
+- **PSA 8**: 7 sales, newest 2026-10-27 at $225
+- **PSA 7**: 4 sales, newest 2026-08-09 at $43
+- **PSA 6**: 3 sales, newest 2023-10-22 at $11
+- **PSA 4**: 1 sale, newest 2026-03-07 at $25
+- **PSA 1**: 2 sales, newest 2026-06-18 at $150
+- **CGC 10**: 1 sale, newest 2023-10-09 at $52
+- **CGC 5**: 1 sale, newest 2026-12-14 at $13
+- **CGC 6.5**: 1 sale, newest 2026-12-11 at $46
 
 ## 2012 Pokémon Thunder Knuckle 1st Edition Japanese Vaporeon #9
 `vaporeon-japanese-thunder-knuckle-1st-edition-9` · checked 2026-12-20 · https://alt.xyz/itm/8a513e2c-b50d-4742-96b0-8143a521a96b/sold
