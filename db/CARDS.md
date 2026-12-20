@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 425420 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 425466 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -82543,9 +82543,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 4**: 1 sale, newest 2026-02-25 at $35
 
 ## 2012 Pokémon Freeze Bolt 1st Edition Japanese Black Kyurem Ex #45
-`black-kyurem-ex-japanese-freeze-bolt-1st-edition-45` · checked 2026-12-20 · https://alt.xyz/itm/f259f6f6-5766-455f-a886-2c3b634964d9/sold
+`black-kyurem-ex-japanese-freeze-bolt-1st-edition-45` · checked 2026-12-21 · https://alt.xyz/itm/f259f6f6-5766-455f-a886-2c3b634964d9/sold, https://alt.xyz/itm/c16f0236-53ad-4d09-8938-6e166fd7d6d9/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-04 at $180
+- **PSA 10**: 12 sales, newest 2026-12-04 at $180
+- **PSA 9**: 6 sales, newest 2026-10-15 at $21
+- **PSA 8**: 2 sales, newest 2025-03-19 at $21
+- **CGC 9**: 1 sale, newest 2026-09-11 at $22
+- **CGC 8.5**: 1 sale, newest 2025-10-05 at $20
 
 ## 2012 Pokémon Freeze Bolt 1st Edition Japanese Charmander #10
 `charmander-japanese-freeze-bolt-1st-edition-10` · checked 2026-12-21 · https://alt.xyz/itm/7151e250-0302-4ce2-9451-4c1c08d86a18/sold, https://alt.xyz/itm/bfac746e-0925-4afb-a299-052014292865/sold
@@ -82697,10 +82701,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 6 sales, newest 2026-09-01 at $89
 
 ## 2012 Pokémon Japanese Black & White Dragon Blast 1st Edition Hydreigon #42
-`hydreigon-japanese-dragon-blast-1st-edition-42` · checked 2026-12-20 · https://alt.xyz/itm/057ed3cf-4b7e-4332-9b62-541e3582472a/sold
+`hydreigon-japanese-dragon-blast-1st-edition-42` · checked 2026-12-21 · https://alt.xyz/itm/057ed3cf-4b7e-4332-9b62-541e3582472a/sold, https://alt.xyz/itm/664ea7c0-2a4a-4c99-bf45-8df9756ca4eb/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-03 at $321
-- **PSA 9**: 1 sale, newest 2026-12-04 at $60
+- **PSA 10**: 15 sales, newest 2026-11-03 at $321
+- **PSA 9**: 5 sales, newest 2026-12-04 at $60
+- **PSA 8**: 2 sales, newest 2025-06-24 at $18
+- **CGC 10**: 2 sales, newest 2026-06-29 at $75
+- **CGC 9**: 4 sales, newest 2026-06-07 at $10
+- **CGC Pristine 10**: 2 sales, newest 2026-03-30 at $150
 
 ## 2012 Pokémon Japanese Black & White Dragon Blast 1st Edition Wailord #12
 `wailord-japanese-dragon-blast-1st-edition-12` · checked 2026-12-21 · https://alt.xyz/itm/712ea27e-4f4f-41b3-985d-93c37dc93717/sold, https://alt.xyz/itm/40233214-6f27-40c9-985a-f5729a1cd4ae/sold
