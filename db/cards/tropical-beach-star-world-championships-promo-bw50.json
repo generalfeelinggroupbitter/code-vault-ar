@@ -17,14 +17,134 @@
  "sales": [
   {
    "d": "2026-12-11",
+   "g": "CGC 9",
+   "usd": 1275,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-12-11",
    "g": "CGC 8.5",
    "usd": 967,
    "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-12-11",
+   "d": "2026-08-29",
    "g": "CGC 9",
-   "usd": 1275,
+   "usd": 1250,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-07-01",
+   "g": "CGC 9",
+   "usd": 1009,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-04-22",
+   "g": "CGC 8.5",
+   "usd": 1250,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-02-22",
+   "g": "CGC 8.5",
+   "usd": 960,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-02-12",
+   "g": "CGC 9.5",
+   "usd": 810,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2025-08-06",
+   "g": "CGC 9",
+   "usd": 1050,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2025-05-03",
+   "g": "PSA 8",
+   "usd": 526,
+   "v": "Alt-reported Goldin (auction)"
+  },
+  {
+   "d": "2025-03-01",
+   "g": "PSA 9",
+   "usd": 888,
+   "v": "Alt-reported Goldin (auction)"
+  },
+  {
+   "d": "2025-02-02",
+   "g": "CGC 9",
+   "usd": 769,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2025-01-04",
+   "g": "CGC 8.5",
+   "usd": 707,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2024-12-29",
+   "g": "CGC 8.5",
+   "usd": 432,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2024-12-15",
+   "g": "PSA 7",
+   "usd": 408,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2024-11-17",
+   "g": "CGC 8.5",
+   "usd": 516,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2024-10-27",
+   "g": "CGC 8.5",
+   "usd": 564,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2024-10-06",
+   "g": "CGC 8.5",
+   "usd": 780,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2024-08-18",
+   "g": "CGC 9",
+   "usd": 630,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2024-07-20",
+   "g": "CGC 9",
+   "usd": 519,
+   "v": "Alt-reported Goldin (auction)"
+  },
+  {
+   "d": "2024-06-23",
+   "g": "PSA 8",
+   "usd": 566,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2024-06-15",
+   "g": "PSA 9",
+   "usd": 493,
+   "v": "Alt-reported Goldin (auction)"
+  },
+  {
+   "d": "2024-05-19",
+   "g": "CGC 8.5",
+   "usd": 980,
    "v": "Alt-reported eBay (auction)"
   }
  ],
@@ -32,8 +152,47 @@
   "Alt"
  ],
  "sources": [
-  "https://alt.xyz/itm/fb1681e1-1646-4fdf-988f-08e46e2c46f3/sold"
+  "https://alt.xyz/itm/fb1681e1-1646-4fdf-988f-08e46e2c46f3/sold",
+  "https://alt.xyz/itm/4b3eae04-19b5-4882-ae2e-611af9c262aa/sold"
  ],
  "note": "Era sweep 2011 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
- "asOf": "2026-12-20"
+ "asOf": "2026-12-20",
+ "pop": [
+  [
+   "PSA 9",
+   6
+  ],
+  [
+   "PSA 8",
+   3
+  ],
+  [
+   "PSA 7",
+   2
+  ],
+  [
+   "PSA 6",
+   2
+  ],
+  [
+   "BGS 7",
+   1
+  ],
+  [
+   "CGC 9.5",
+   1
+  ],
+  [
+   "CGC 9",
+   9
+  ],
+  [
+   "CGC 8.5",
+   12
+  ],
+  [
+   "CGC 8",
+   1
+  ]
+ ]
 }

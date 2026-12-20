@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 408735 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 408823 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -74390,10 +74390,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 2 sales, newest 2025-07-27 at $25
 
 ## 2011 Pokémon Black & White Crosshatch-2011 Pokémon League Tepig #15
-`tepig-15` · checked 2026-12-20 · https://alt.xyz/itm/e9552c12-240a-462e-9fdf-d0aa4e7fb1b7/sold
+`tepig-15` · checked 2026-12-20 · https://alt.xyz/itm/e9552c12-240a-462e-9fdf-d0aa4e7fb1b7/sold, https://alt.xyz/itm/67c54cb1-e043-44c2-8ff2-0e4195d55567/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-18 at $1,290
-- **PSA 9**: 1 sale, newest 2026-10-08 at $50
+- **PSA 10**: 11 sales, newest 2026-10-18 at $1,290
+- **PSA 9**: 15 sales, newest 2026-12-08 at $28
+- **PSA 8**: 3 sales, newest 2026-09-09 at $35
+- **PSA 7**: 3 sales, newest 2026-10-21 at $30
+- **PSA 6**: 1 sale, newest 2024-10-25 at $5
+- **PSA 5**: 1 sale, newest 2022-06-15 at $6
+- **CGC 10**: 15 sales, newest 2026-10-18 at $35
+- **CGC 9.5**: 8 sales, newest 2026-09-14 at $9
+- **CGC 8**: 3 sales, newest 2026-07-08 at $15
+- **CGC 7.5**: 2 sales, newest 2025-08-04 at $11
+- **CGC Pristine 10**: 6 sales, newest 2026-12-14 at $250
+- **PSA Authentic**: 3 sales, newest 2023-08-26 at $60
 
 ## 2011 Pokémon Black & White Emboar #19
 `emboar-19` · checked 2026-12-20 · https://alt.xyz/itm/42a8cf7e-371f-40d9-b974-9d0170ca7f8a/sold
@@ -74797,10 +74807,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 5**: 1 sale, newest 2026-12-04 at $150
 
 ## 2011 Pokémon Black and White Black Star World Championships Promo Semi-Finalist Tropical Beach #BW50
-`tropical-beach-star-world-championships-promo-bw50` · checked 2026-12-20 · https://alt.xyz/itm/fb1681e1-1646-4fdf-988f-08e46e2c46f3/sold
+`tropical-beach-star-world-championships-promo-bw50` · checked 2026-12-20 · https://alt.xyz/itm/fb1681e1-1646-4fdf-988f-08e46e2c46f3/sold, https://alt.xyz/itm/4b3eae04-19b5-4882-ae2e-611af9c262aa/sold
 
-- **CGC 9**: 1 sale, newest 2026-12-11 at $1,275
-- **CGC 8.5**: 1 sale, newest 2026-12-11 at $967
+- **PSA 9**: 2 sales, newest 2025-03-01 at $888
+- **PSA 8**: 2 sales, newest 2025-05-03 at $526
+- **PSA 7**: 1 sale, newest 2024-12-15 at $408
+- **CGC 9.5**: 1 sale, newest 2026-02-12 at $810
+- **CGC 9**: 7 sales, newest 2026-12-11 at $1,275
+- **CGC 8.5**: 9 sales, newest 2026-12-11 at $967
 
 ## 2011 Pokémon Black and White Cracked Ice Holo Zoroark #71
 `zoroark-cracked-ice-holo-71` · checked 2026-12-20 · https://alt.xyz/itm/3f5b6510-0b6e-4e2a-9ae4-145aec9de7b9/sold, https://alt.xyz/itm/214ff828-d7c2-4779-a78c-1713084274c6/sold

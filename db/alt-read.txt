@@ -10678,3 +10678,5 @@ zekrom-japanese-promo-111 | ONEREAD-DONE | 2026-12-20 | replaced 3 sales (last 1
 gengar-italian-triumphant-94 | ONEREAD-DONE | 2026-12-20 | replaced 3 sales (last 12 months + Alt's span per grade) with 6 from Alt; pop 21 grades
 zoroark-japanese-psycho-drive-1st-edition-56 | ONEREAD-DONE | 2026-12-20 | replaced 17 sales (last 12 months + Alt's span per grade) with 50 from Alt; pop 24 grades
 lugia-call-of-legends-shiny-german-sl7 | ONEREAD-DONE | 2026-12-20 | replaced 2 sales (last 12 months + Alt's span per grade) with 3 from Alt; pop 16 grades
+tepig-15 | ONEREAD-DONE | 2026-12-20 | replaced 3 sales (last 12 months + Alt's span per grade) with 71 from Alt; pop 19 grades
+tropical-beach-star-world-championships-promo-bw50 | ONEREAD-DONE | 2026-12-20 | replaced 2 sales (last 12 months + Alt's span per grade) with 22 from Alt; pop 9 grades
