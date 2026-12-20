@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 424966 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 425026 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -82085,10 +82085,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-10-31 at $97
 
 ## 2012 Pokémon Bw Expansion Pack Dragon Selection 1st Edition Japanese Haxorus #016
-`haxorus-japanese-expansion-pack-dragon-selection-1st-edition-16` · checked 2026-12-20 · https://alt.xyz/itm/2594d1d2-b518-4de7-8b88-2367464a93c4/sold
+`haxorus-japanese-expansion-pack-dragon-selection-1st-edition-16` · checked 2026-12-21 · https://alt.xyz/itm/2594d1d2-b518-4de7-8b88-2367464a93c4/sold, https://alt.xyz/itm/1454e30c-676c-488d-8a99-30740495549c/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-20 at $400
-- **PSA 9**: 1 sale, newest 2026-09-24 at $75
+- **PSA 10**: 16 sales, newest 2026-10-20 at $400
+- **PSA 9**: 10 sales, newest 2026-09-24 at $75
+- **PSA 8**: 1 sale, newest 2026-07-31 at $40
+- **PSA 7**: 1 sale, newest 2023-06-28 at $6
+- **PSA 6**: 1 sale, newest 2024-06-01 at $20
+- **CGC 10**: 4 sales, newest 2026-10-19 at $40
+- **CGC 9.5**: 4 sales, newest 2026-09-02 at $20
+- **BGS 9.5**: 1 sale, newest 2023-08-27 at $19
+- **CGC 5.5**: 1 sale, newest 2026-03-22 at $10
+- **CGC Pristine 10**: 1 sale, newest 2025-03-02 at $29
 
 ## 2012 Pokémon Bw Garchomp Half Deck Japanese Garchomp #007
 `garchomp-japanese-half-deck-7` · checked 2026-12-21 · https://alt.xyz/itm/2a1fd287-85bd-46d3-9f03-a5ff08bf3492/sold, https://alt.xyz/itm/a6e80eb6-8649-4450-86d3-e9acf5bc6d76/sold
@@ -83036,10 +83044,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-11-22 at $511
 
 ## 2012 Pokémon Plasma Gale 1st Edition Japanese Manaphy #20
-`manaphy-japanese-plasma-gale-1st-edition-20` · checked 2026-12-20 · https://alt.xyz/itm/9301d278-db65-4254-ab00-569387d20ce5/sold
+`manaphy-japanese-plasma-gale-1st-edition-20` · checked 2026-12-21 · https://alt.xyz/itm/9301d278-db65-4254-ab00-569387d20ce5/sold, https://alt.xyz/itm/6ec9f016-b0a2-47c3-bd1d-98f9b9e9d7de/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-13 at $400
-- **CGC 10**: 1 sale, newest 2026-10-13 at $60
+- **PSA 10**: 14 sales, newest 2026-10-13 at $400
+- **PSA 9**: 1 sale, newest 2026-04-25 at $84
+- **PSA 7**: 1 sale, newest 2026-08-21 at $8
+- **CGC 10**: 3 sales, newest 2026-10-13 at $60
+- **CGC 9**: 1 sale, newest 2026-09-13 at $10
+- **CGC 8.5**: 2 sales, newest 2026-11-15 at $13
+- **CGC 7.5**: 2 sales, newest 2026-09-12 at $14
 
 ## 2012 Pokémon Plasma Gale 1st Edition Japanese Sr Skyla #76
 `skyla-japanese-plasma-gale-1st-edition-76` · checked 2026-12-21 · https://alt.xyz/itm/f8691313-9452-488d-93c5-11a58c28f174/sold, https://alt.xyz/itm/99409e9e-ad40-45fe-b37d-fb16d38e78f9/sold
