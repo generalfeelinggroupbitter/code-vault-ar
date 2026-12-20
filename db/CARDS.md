@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 403627 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 403760 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -74918,22 +74918,31 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2026-09-30 at $52
 
 ## 2011 Pokémon Black and White Noble Victories Holo Victini #98
-`victini-noble-victories-holo-98` · checked 2026-12-20 · https://alt.xyz/itm/9b2251e6-867a-494c-8967-fe3a87702ef0/sold
+`victini-noble-victories-holo-98` · checked 2026-12-20 · https://alt.xyz/itm/9b2251e6-867a-494c-8967-fe3a87702ef0/sold, https://alt.xyz/itm/b3396236-7420-41d5-a0d7-94a8b49e2592/sold
 
-- **PSA 10**: 6 sales, newest 2026-11-29 at $9,900
-- **PSA 9**: 16 sales, newest 2026-12-17 at $786
-- **PSA 8**: 16 sales, newest 2026-12-03 at $255
-- **PSA 7**: 6 sales, newest 2026-12-18 at $265
-- **PSA 6**: 1 sale, newest 2026-10-21 at $215
-- **PSA 5**: 1 sale, newest 2026-11-04 at $125
-- **PSA 4**: 1 sale, newest 2026-10-07 at $159
-- **PSA 1**: 1 sale, newest 2026-12-03 at $133
-- **CGC 10**: 1 sale, newest 2026-10-10 at $3,200
-- **CGC 9.5**: 2 sales, newest 2026-11-29 at $305
-- **CGC 8.5**: 1 sale, newest 2026-11-08 at $241
-- **CGC 8**: 1 sale, newest 2026-11-07 at $203
-- **CGC 7**: 1 sale, newest 2026-10-04 at $138
-- **BGS 9**: 3 sales, newest 2026-11-22 at $540
+- **PSA 10**: 16 sales, newest 2026-11-29 at $9,900
+- **PSA 9**: 12 sales, newest 2026-12-17 at $786
+- **PSA 8**: 15 sales, newest 2026-12-03 at $255
+- **PSA 7**: 14 sales, newest 2026-12-18 at $265
+- **PSA 6**: 3 sales, newest 2026-10-21 at $215
+- **PSA 5**: 7 sales, newest 2026-11-04 at $125
+- **PSA 4**: 3 sales, newest 2026-10-07 at $159
+- **PSA 3**: 1 sale, newest 2026-04-03 at $100
+- **PSA 2**: 1 sale, newest 2026-07-08 at $100
+- **PSA 1**: 4 sales, newest 2026-12-03 at $133
+- **CGC 10**: 8 sales, newest 2026-10-10 at $3,200
+- **CGC 9.5**: 3 sales, newest 2026-11-29 at $305
+- **CGC 9**: 11 sales, newest 2026-09-16 at $169
+- **CGC 8.5**: 6 sales, newest 2026-11-08 at $241
+- **CGC 8**: 2 sales, newest 2026-11-07 at $203
+- **CGC 7**: 2 sales, newest 2026-10-04 at $138
+- **BGS 9**: 5 sales, newest 2026-11-22 at $540
+- **CGC 4**: 1 sale, newest 2026-06-21 at $49
+- **CGC 5.5**: 1 sale, newest 2025-06-07 at $100
+- **CGC 6.5**: 1 sale, newest 2024-10-05 at $18
+- **CGC 7.5**: 1 sale, newest 2026-08-10 at $108
+- **PSA 8.5**: 1 sale, newest 2026-06-14 at $350
+- **SGC 8.5**: 1 sale, newest 2025-05-22 at $130
 
 ## 2011 Pokémon Black and White Noble Victories Prerelease Staff Holo Victini #43
 `victini-noble-victories-staff-prerelease-holo-43` · checked 2026-12-20 · https://alt.xyz/itm/b1537bfa-4083-499c-acef-2aea2498fc72/sold
@@ -76269,20 +76278,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 2 sales, newest 2026-11-19 at $66
 
 ## 2011 Pokémon Call of Legends Reverse Holo Umbreon #22
-`umbreon-call-of-legends-reverse-holo-22` · checked 2026-12-20 · https://alt.xyz/itm/c430ac47-ff85-4614-b183-19737ab514b1/sold
+`umbreon-call-of-legends-reverse-holo-22` · checked 2026-12-20 · https://alt.xyz/itm/c430ac47-ff85-4614-b183-19737ab514b1/sold, https://alt.xyz/itm/f546817e-7f8c-4b4e-8e92-d75d6646f0b5/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-29 at $18,600
-- **PSA 9**: 5 sales, newest 2026-12-06 at $948
-- **PSA 8**: 16 sales, newest 2026-12-17 at $450
-- **PSA 7**: 7 sales, newest 2026-11-26 at $500
-- **PSA 6**: 1 sale, newest 2026-10-15 at $235
-- **PSA 5**: 1 sale, newest 2026-10-11 at $155
-- **PSA 1**: 1 sale, newest 2026-09-29 at $165
-- **CGC 10**: 1 sale, newest 2026-10-29 at $2,520
-- **CGC 9**: 2 sales, newest 2026-12-13 at $720
-- **CGC 8.5**: 2 sales, newest 2026-12-02 at $365
-- **CGC 8**: 1 sale, newest 2026-10-24 at $400
-- **BGS 9**: 1 sale, newest 2026-11-22 at $510
+- **PSA 10**: 12 sales, newest 2026-10-29 at $18,600
+- **PSA 9**: 16 sales, newest 2026-12-06 at $948
+- **PSA 8**: 15 sales, newest 2026-12-17 at $450
+- **PSA 7**: 12 sales, newest 2026-11-26 at $500
+- **PSA 6**: 9 sales, newest 2026-10-15 at $235
+- **PSA 5**: 3 sales, newest 2026-10-11 at $155
+- **PSA 1**: 3 sales, newest 2026-09-29 at $165
+- **CGC 10**: 6 sales, newest 2026-10-29 at $2,520
+- **CGC 9**: 6 sales, newest 2026-12-13 at $720
+- **CGC 8.5**: 9 sales, newest 2026-12-02 at $365
+- **CGC 8**: 5 sales, newest 2026-10-24 at $400
+- **BGS 9**: 3 sales, newest 2026-11-22 at $510
+- **BGS 6.5**: 1 sale, newest 2026-08-11 at $120
+- **CGC 5.5**: 2 sales, newest 2026-05-12 at $70
+- **CGC 6**: 2 sales, newest 2026-04-17 at $70
+- **CGC 6.5**: 2 sales, newest 2026-06-28 at $60
+- **CGC 7.5**: 3 sales, newest 2026-02-01 at $60
+- **CGC Authentic**: 3 sales, newest 2026-10-25 at $204
 
 ## 2011 Pokémon Call of Legends Reverse Holo Vaporeon #52
 `vaporeon-call-of-legends-reverse-holo-52` · checked 2026-12-20 · https://alt.xyz/itm/0ebd3be1-420b-4754-8ee8-6d2fa821e236/sold
