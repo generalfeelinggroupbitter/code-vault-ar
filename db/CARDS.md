@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 419166 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 419263 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -81277,13 +81277,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-10-05 at $150
 
 ## 2012 Pokémon Black and White Spiral Force Japanese 1st Edition Empoleon #56
-`empoleon-japanese-spiral-force-1st-edition-56` · checked 2026-12-20 · https://alt.xyz/itm/73fd5bf7-7705-48cd-a3ca-d224120b0a8a/sold
+`empoleon-japanese-spiral-force-1st-edition-56` · checked 2026-12-21 · https://alt.xyz/itm/73fd5bf7-7705-48cd-a3ca-d224120b0a8a/sold, https://alt.xyz/itm/30035ee9-293d-4a06-84c1-2fca001fdc57/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-13 at $1,925
-- **PSA 9**: 2 sales, newest 2026-10-28 at $850
-- **PSA 8**: 1 sale, newest 2026-10-18 at $288
-- **PSA 7**: 1 sale, newest 2026-10-27 at $504
+- **PSA 10**: 16 sales, newest 2026-12-13 at $1,925
+- **PSA 9**: 16 sales, newest 2026-10-28 at $850
+- **PSA 8**: 4 sales, newest 2026-10-18 at $288
+- **PSA 7**: 4 sales, newest 2026-10-27 at $504
+- **PSA 6**: 2 sales, newest 2024-02-08 at $56
+- **PSA 3**: 3 sales, newest 2026-09-19 at $265
+- **CGC 10**: 2 sales, newest 2025-10-25 at $480
 - **CGC 9**: 1 sale, newest 2026-11-08 at $444
+- **CGC 8**: 1 sale, newest 2024-10-22 at $150
+- **BGS 9**: 1 sale, newest 2024-02-22 at $270
+- **CGC 6.5**: 1 sale, newest 2025-08-17 at $79
 
 ## 2012 Pokémon Black and White Spiral Force Japanese 1st Edition Latios Ex #54
 `latios-ex-japanese-spiral-force-1st-edition-54` · checked 2026-12-21 · https://alt.xyz/itm/8bf2be36-5e7c-4c63-88d5-9b793f38d7ea/sold, https://alt.xyz/itm/83ac9f6d-a0e2-4a41-8c84-15d21c7ef201/sold
@@ -82190,14 +82196,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-08-06 at $1,325
 
 ## 2012 Pokémon Plasma Gale Japanese 1st Edition Blastoise #78
-`blastoise-japanese-plasma-gale-1st-edition-78` · checked 2026-12-20 · https://alt.xyz/itm/81f4d76a-9c51-4832-88bc-a5d1448de44d/sold
+`blastoise-japanese-plasma-gale-1st-edition-78` · checked 2026-12-21 · https://alt.xyz/itm/81f4d76a-9c51-4832-88bc-a5d1448de44d/sold, https://alt.xyz/itm/0592e2c2-e2db-4908-af08-0f7e51a54d9b/sold
 
-- **PSA 10**: 5 sales, newest 2026-10-25 at $2,010
-- **PSA 9**: 3 sales, newest 2026-11-01 at $1,020
-- **PSA 8**: 2 sales, newest 2026-10-26 at $679
-- **PSA 7**: 1 sale, newest 2026-12-19 at $587
-- **PSA 6**: 1 sale, newest 2026-10-27 at $700
+- **PSA 10**: 15 sales, newest 2026-10-25 at $2,640
+- **PSA 9**: 15 sales, newest 2026-11-01 at $1,020
+- **PSA 8**: 11 sales, newest 2026-10-26 at $679
+- **PSA 7**: 5 sales, newest 2026-12-19 at $587
+- **PSA 6**: 7 sales, newest 2026-10-27 at $700
+- **PSA 5**: 1 sale, newest 2026-06-16 at $309
+- **PSA 4**: 1 sale, newest 2026-09-13 at $156
+- **PSA 3**: 1 sale, newest 2026-01-31 at $124
+- **PSA 1**: 2 sales, newest 2026-07-05 at $99
+- **CGC 9**: 1 sale, newest 2024-06-24 at $144
+- **CGC 8.5**: 1 sale, newest 2025-10-24 at $275
+- **CGC 7**: 1 sale, newest 2025-09-27 at $169
+- **BGS 10**: 1 sale, newest 2025-09-16 at $1,500
+- **BGS 9.5**: 1 sale, newest 2025-07-13 at $306
+- **BGS 8.5**: 1 sale, newest 2026-08-05 at $600
 - **BGS 8**: 1 sale, newest 2026-10-21 at $470
+- **CGC 6**: 3 sales, newest 2026-06-22 at $285
+- **CGC Pristine 10**: 1 sale, newest 2024-09-15 at $780
 
 ## 2012 Pokémon Plasma Gale Japanese 1st Edition Charizard #077
 `charizard-japanese-plasma-gale-1st-edition-77` · checked 2026-12-21 · https://alt.xyz/itm/0d7851c1-1181-4967-844b-15147dbb71d8/sold, https://alt.xyz/itm/5f5ecb99-0149-4d35-86d8-be37b824a99b/sold
