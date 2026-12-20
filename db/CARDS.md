@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 421059 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 421095 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -80122,14 +80122,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-09-06 at $11
 
 ## 2012 Pokémon Black and White Dark Explorers Reverse Holo Groudon Ex #106
-`groudon-ex-dark-explorers-reverse-holo-106` · checked 2026-12-20 · https://alt.xyz/itm/a7b4674a-32b0-4e30-bf8a-ac97bcea8532/sold
+`groudon-ex-dark-explorers-reverse-holo-106` · checked 2026-12-21 · https://alt.xyz/itm/a7b4674a-32b0-4e30-bf8a-ac97bcea8532/sold, https://alt.xyz/itm/eee9b385-73f1-47a5-9ab5-fb8552690e74/sold
 
 - **PSA 9**: 1 sale, newest 2026-10-09 at $800
-- **PSA 7**: 2 sales, newest 2026-11-27 at $156
-- **CGC 8.5**: 1 sale, newest 2026-09-23 at $1,399
-- **CGC 8**: 1 sale, newest 2026-11-22 at $616
-- **CGC 6.5**: 1 sale, newest 2026-12-13 at $480
+- **PSA 8**: 10 sales, newest 2026-09-10 at $191
+- **PSA 7**: 14 sales, newest 2026-11-27 at $156
+- **PSA 6**: 1 sale, newest 2026-05-17 at $62
+- **CGC 9**: 1 sale, newest 2026-05-15 at $1,650
+- **CGC 8.5**: 5 sales, newest 2026-09-23 at $1,399
+- **CGC 8**: 4 sales, newest 2026-11-22 at $616
+- **CGC 7**: 2 sales, newest 2025-07-27 at $430
+- **CGC 6.5**: 2 sales, newest 2026-12-13 at $480
 - **CGC 7.5**: 1 sale, newest 2026-10-11 at $634
+- **CGC Authentic**: 2 sales, newest 2026-05-03 at $228
 
 ## 2012 Pokémon Black and White Dark Explorers Reverse Holo Leafeon #6
 `leafeon-dark-explorers-reverse-holo-6` · checked 2026-12-20 · https://alt.xyz/itm/68e14d1f-35d9-4ea0-ad77-f74aaef0caed/sold
