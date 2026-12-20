@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 411380 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 411469 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -74165,11 +74165,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1**: 1 sale, newest 2026-11-07 at $150
 
 ## 2011 Black Star Promos - Black & White English Holo Sneak-Peek Tins Oshawott #BW03
-`oshawott-star-promo-holo-bw03` · checked 2026-12-20 · https://alt.xyz/itm/346f77c0-f0f0-4147-986c-ed8c6cdb5df4/sold
+`oshawott-star-promo-holo-bw03` · checked 2026-12-20 · https://alt.xyz/itm/346f77c0-f0f0-4147-986c-ed8c6cdb5df4/sold, https://alt.xyz/itm/0d79dc4a-4805-4d76-99dd-00930b8ac310/sold
 
-- **PSA 9**: 3 sales, newest 2026-11-23 at $299
-- **PSA 8**: 2 sales, newest 2026-12-13 at $76
-- **PSA 7**: 2 sales, newest 2026-10-11 at $170
+- **PSA 9**: 8 sales, newest 2026-11-23 at $299
+- **PSA 8**: 5 sales, newest 2026-12-13 at $76
+- **PSA 7**: 6 sales, newest 2026-10-11 at $170
+- **PSA 6**: 2 sales, newest 2026-07-24 at $20
+- **CGC 9**: 4 sales, newest 2026-05-31 at $16
+- **CGC 8.5**: 7 sales, newest 2026-10-28 at $16
+- **CGC 8**: 3 sales, newest 2026-10-28 at $16
+- **CGC 6.5**: 1 sale, newest 2026-10-04 at $11
 
 ## 2011 Black Star Promos - Black & White English New Legends Tins Holo Reshiram #BW004
 `reshiram-star-promo-holo-bw004` · checked 2026-12-20 · https://alt.xyz/itm/ef339af0-d67b-43cb-87ea-4116de404e1d/sold
@@ -76679,11 +76684,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2025-12-18 at $191
 
 ## 2011 Pokémon Call of Legends Promos Metal Energy #9595
-`metal-energy-call-of-legends-promo-9595` · checked 2026-12-20 · https://alt.xyz/itm/4b84ac2f-27d5-45f2-bd13-4588adf852ad/sold
+`metal-energy-call-of-legends-promo-9595` · checked 2026-12-20 · https://alt.xyz/itm/4b84ac2f-27d5-45f2-bd13-4588adf852ad/sold, https://alt.xyz/itm/684431ed-eaa8-4f81-981a-d1f5831dcc6b/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-22 at $311
-- **PSA 9**: 1 sale, newest 2026-11-28 at $109
-- **CGC 10**: 1 sale, newest 2026-11-02 at $150
+- **PSA 10**: 16 sales, newest 2026-11-22 at $311
+- **PSA 9**: 16 sales, newest 2026-11-28 at $109
+- **PSA 8**: 10 sales, newest 2026-10-25 at $53
+- **PSA 7**: 6 sales, newest 2026-05-24 at $39
+- **CGC 10**: 7 sales, newest 2026-11-02 at $150
+- **CGC 9.5**: 2 sales, newest 2026-02-01 at $31
+- **CGC 9**: 1 sale, newest 2026-09-20 at $18
+- **CGC 8.5**: 1 sale, newest 2025-11-17 at $35
+- **CGC 8**: 1 sale, newest 2025-09-28 at $25
+- **CGC 7**: 1 sale, newest 2026-09-13 at $32
+- **CGC Pristine 10**: 1 sale, newest 2023-10-01 at $34
+- **PSA 8.5**: 1 sale, newest 2026-04-30 at $57
 
 ## 2011 Pokémon Call of Legends Promos Psychic Energy #9295
 `psychic-energy-call-of-legends-promo-9295` · checked 2026-12-20 · https://alt.xyz/itm/6dc3baee-0d81-4461-adb5-c8dec56e9b5e/sold, https://alt.xyz/itm/3a6d5271-9dca-4f79-91bc-8b391523c7bd/sold

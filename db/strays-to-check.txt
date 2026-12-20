@@ -1816,3 +1816,5 @@ lilligant-japanese-promo-62 | PSA 10 | $24 | 2024-06-02 | Alt-reported PWCC/Fana
 lilligant-japanese-promo-62 | PSA 9 | $9 | 2023-05-07 | Alt-reported eBay (auction) | grade median $70 | OPEN
 lilligant-japanese-promo-62 | PSA 10 | $16 | 2023-02-12 | Alt-reported eBay (auction) | grade median $138 | OPEN
 emboar-19 | PSA 8 | $3 | 2023-06-25 | Alt-reported eBay (auction) | grade median $14 | OPEN
+oshawott-star-promo-holo-bw03 | PSA 8 | $6 | 2023-07-11 | Alt-reported eBay (auction) | grade median $31 | OPEN
+oshawott-star-promo-holo-bw03 | PSA 9 | $14 | 2021-12-22 | Alt-reported eBay (auction) | grade median $226 | OPEN
