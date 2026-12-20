@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 412340 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 412388 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -74716,10 +74716,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-09-06 at $222
 
 ## 2011 Pokémon Black and White Black Star Promo Holo Zekrom #BW005
-`zekrom-star-promo-holo-bw005` · checked 2026-12-20 · https://alt.xyz/itm/7c66313a-d9ff-4829-98b3-32f2c3800187/sold
+`zekrom-star-promo-holo-bw005` · checked 2026-12-21 · https://alt.xyz/itm/7c66313a-d9ff-4829-98b3-32f2c3800187/sold, https://alt.xyz/itm/f8d1bd9e-2fbb-41a2-b808-ee116c55a900/sold
 
-- **PSA 8**: 2 sales, newest 2026-10-24 at $186
+- **PSA 10**: 1 sale, newest 2026-03-19 at $4,000
+- **PSA 9**: 5 sales, newest 2025-01-06 at $17
+- **PSA 8**: 7 sales, newest 2026-10-24 at $186
+- **PSA 7**: 3 sales, newest 2026-11-23 at $42
+- **PSA 6**: 4 sales, newest 2025-08-20 at $12
+- **PSA 5**: 4 sales, newest 2026-11-24 at $18
+- **PSA 1**: 1 sale, newest 2025-12-04 at $19
+- **CGC 8.5**: 4 sales, newest 2026-12-06 at $24
+- **CGC 8**: 1 sale, newest 2026-08-27 at $10
 - **BGS 9**: 1 sale, newest 2026-09-23 at $91
+- **BGS 8.5**: 1 sale, newest 2024-07-13 at $11
+- **CGC 5.5**: 1 sale, newest 2026-09-13 at $7
+- **CGC 6**: 1 sale, newest 2025-10-26 at $7
+- **CGC 6.5**: 2 sales, newest 2025-04-28 at $9
+- **CGC 7.5**: 2 sales, newest 2026-10-15 at $32
+- **CGC Authentic**: 3 sales, newest 2026-10-28 at $6
+- **PSA Authentic**: 1 sale, newest 2024-06-14 at $110
 
 ## 2011 Pokémon Black and White Black Star Promo Plasma Blast Prerelease Staff Holo Porygon Z #BW84
 `porygon-z-star-promo-staff-prerelease-holo-bw84` · checked 2026-12-20 · https://alt.xyz/itm/63801bd1-adb1-4e47-8d57-8fc2551bede1/sold, https://alt.xyz/itm/903bed8d-abf8-4bd2-9317-3c87a8c584fc/sold
@@ -77251,10 +77266,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 3 sales, newest 2026-11-29 at $51
 
 ## 2011 Pokémon Call of Legends Reverse Holo Pidgey #67
-`pidgey-call-of-legends-reverse-holo-67` · checked 2026-12-20 · https://alt.xyz/itm/3fc0607f-1328-400a-83e2-9ca0b6ab90bc/sold
+`pidgey-call-of-legends-reverse-holo-67` · checked 2026-12-21 · https://alt.xyz/itm/3fc0607f-1328-400a-83e2-9ca0b6ab90bc/sold, https://alt.xyz/itm/dc2d4595-d125-41c0-8902-b3c1de789eda/sold
 
-- **PSA 9**: 1 sale, newest 2026-09-24 at $56
-- **CGC 9.5**: 1 sale, newest 2026-10-16 at $184
+- **PSA 10**: 3 sales, newest 2025-08-11 at $260
+- **PSA 9**: 2 sales, newest 2025-05-05 at $26
+- **PSA 8**: 4 sales, newest 2026-08-02 at $31
+- **PSA 6**: 2 sales, newest 2026-12-06 at $17
 
 ## 2011 Pokémon Call of Legends Reverse Holo Psychic Energy #92
 `psychic-energy-call-of-legends-reverse-holo-92` · checked 2026-12-20 · https://alt.xyz/itm/25d2e938-1dd6-42b0-8bb8-5d7f6af150f0/sold, https://alt.xyz/itm/f5c1e19a-703b-4869-9e6f-b7b520d53281/sold
