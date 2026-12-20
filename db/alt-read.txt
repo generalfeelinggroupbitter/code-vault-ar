@@ -11160,3 +11160,5 @@ zoroark-japanese-everyones-exciting-battle-collection-35 | ONEREAD-DONE | 2026-1
 vileplume-holo-japanese-freeze-bolt-1st-edition-holo-3 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 11 from Alt; pop 4 grades
 reshiram-japanese-thunder-knuckle-1st-edition-8 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 37 from Alt; pop 14 grades
 serperior-japanese-promo-holo-198 | ONEREAD-DONE | 2026-12-21 | replaced 5 sales (last 12 months + Alt's span per grade) with 1 from Alt
+wailord-japanese-dragon-blast-1st-edition-12 | ONEREAD-DONE | 2026-12-21 | replaced 4 sales (last 12 months + Alt's span per grade) with 18 from Alt; pop 8 grades
+raichu-next-destinies-reverse-holo-40 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 23 from Alt; pop 16 grades

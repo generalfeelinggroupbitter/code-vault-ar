@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 425385 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 425420 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -81318,10 +81318,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 2 sales, newest 2026-04-22 at $13
 
 ## 2012 Pokémon Black and White Next Destinies Reverse Holo Raichu #40
-`raichu-next-destinies-reverse-holo-40` · checked 2026-12-20 · https://alt.xyz/itm/8434ade9-fe66-465e-878b-441602cf004c/sold
+`raichu-next-destinies-reverse-holo-40` · checked 2026-12-21 · https://alt.xyz/itm/8434ade9-fe66-465e-878b-441602cf004c/sold, https://alt.xyz/itm/d63ae3b2-d9bd-4f92-adaa-e3640bc82a7d/sold
 
-- **PSA 9**: 1 sale, newest 2026-12-02 at $335
-- **PSA 6**: 1 sale, newest 2026-10-22 at $51
+- **PSA 9**: 7 sales, newest 2026-12-02 at $335
+- **PSA 8**: 6 sales, newest 2026-08-28 at $75
+- **PSA 7**: 1 sale, newest 2026-09-09 at $28
+- **PSA 6**: 3 sales, newest 2026-10-22 at $51
+- **PSA 5**: 1 sale, newest 2026-12-02 at $35
+- **PSA 4**: 1 sale, newest 2026-03-31 at $15
+- **CGC 10**: 1 sale, newest 2026-04-24 at $238
+- **CGC 9**: 1 sale, newest 2026-07-26 at $16
+- **CGC 7**: 1 sale, newest 2024-09-05 at $25
+- **SGC 8**: 1 sale, newest 2025-05-30 at $35
 
 ## 2012 Pokémon Black and White Next Destinies Reverse Holo Riolu #63
 `riolu-next-destinies-reverse-holo-63` · checked 2026-12-21 · https://alt.xyz/itm/37ef30f1-1c04-4e39-a28b-5480f02cf406/sold, https://alt.xyz/itm/da7a680d-3df6-4bc4-9722-5a854f4c8120/sold
@@ -82695,10 +82703,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-12-04 at $60
 
 ## 2012 Pokémon Japanese Black & White Dragon Blast 1st Edition Wailord #12
-`wailord-japanese-dragon-blast-1st-edition-12` · checked 2026-12-20 · https://alt.xyz/itm/712ea27e-4f4f-41b3-985d-93c37dc93717/sold
+`wailord-japanese-dragon-blast-1st-edition-12` · checked 2026-12-21 · https://alt.xyz/itm/712ea27e-4f4f-41b3-985d-93c37dc93717/sold, https://alt.xyz/itm/40233214-6f27-40c9-985a-f5729a1cd4ae/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-09 at $335
-- **PSA 9**: 2 sales, newest 2026-12-03 at $106
+- **CGC 10**: 11 sales, newest 2026-12-17 at $30
+- **CGC 9**: 1 sale, newest 2026-06-11 at $15
+- **CGC 5.5**: 1 sale, newest 2026-01-11 at $6
+- **CGC Pristine 10**: 5 sales, newest 2026-07-23 at $180
 
 ## 2012 Pokémon Japanese Black & White Dragon Blast Mew Ex #22
 `mew-ex-japanese-dragon-blast-22` · checked 2026-12-21 · https://alt.xyz/itm/5649b97a-a2f2-4e17-afb1-3da3fdc4fef8/sold, https://alt.xyz/itm/a8d09cae-5960-470b-9ea4-d0272927a09b/sold
