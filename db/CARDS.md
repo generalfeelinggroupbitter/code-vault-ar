@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 419307 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 419393 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -80659,16 +80659,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 4.5**: 1 sale, newest 2026-01-04 at $7
 
 ## 2012 Pokémon Black and White Next Destinies Holo Zoroark Gx #102
-`zoroark-gx-next-destinies-holo-102` · checked 2026-12-20 · https://alt.xyz/itm/dfda39b7-e2ea-47dd-a1a9-784ba09df493/sold
+`zoroark-gx-next-destinies-holo-102` · checked 2026-12-21 · https://alt.xyz/itm/dfda39b7-e2ea-47dd-a1a9-784ba09df493/sold, https://alt.xyz/itm/0511da1b-3c68-43ae-bc3d-56ac5be7ac61/sold
 
-- **PSA 9**: 7 sales, newest 2026-12-09 at $1,025
-- **PSA 8**: 2 sales, newest 2026-11-15 at $900
-- **PSA 7**: 2 sales, newest 2026-11-22 at $506
-- **PSA 6**: 1 sale, newest 2026-11-03 at $455
-- **PSA 5**: 1 sale, newest 2026-11-09 at $168
-- **CGC 8.5**: 1 sale, newest 2026-10-04 at $360
-- **CGC 8**: 2 sales, newest 2026-11-16 at $360
+- **PSA 10**: 3 sales, newest 2026-03-29 at $13,200
+- **PSA 9**: 16 sales, newest 2026-12-09 at $1,025
+- **PSA 8**: 15 sales, newest 2026-11-15 at $900
+- **PSA 7**: 15 sales, newest 2026-11-22 at $506
+- **PSA 6**: 8 sales, newest 2026-11-03 at $455
+- **PSA 5**: 2 sales, newest 2026-11-09 at $168
+- **PSA 4**: 1 sale, newest 2025-07-31 at $160
+- **PSA 1**: 1 sale, newest 2025-12-21 at $71
+- **CGC 9.5**: 1 sale, newest 2025-11-25 at $215
+- **CGC 8.5**: 2 sales, newest 2026-10-04 at $360
+- **CGC 8**: 4 sales, newest 2026-11-16 at $385
 - **BGS 8.5**: 1 sale, newest 2026-10-18 at $660
+- **BGS 8**: 1 sale, newest 2024-02-01 at $80
+- **BGS 4.5**: 1 sale, newest 2024-02-17 at $13
+- **BGS 7.5**: 1 sale, newest 2026-05-16 at $280
+- **CGC 4**: 1 sale, newest 2025-02-23 at $25
+- **CGC 5.5**: 1 sale, newest 2026-03-01 at $82
 - **CGC 7.5**: 1 sale, newest 2026-11-10 at $300
 
 ## 2012 Pokémon Black and White Next Destinies Kyurem Ex #96
@@ -81123,12 +81132,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 5**: 1 sale, newest 2026-10-08 at $79
 
 ## 2012 Pokémon Black and White Promo Japanese Holo Eevee #189BWP
-`eevee-japanese-promo-holo-189` · checked 2026-12-20 · https://alt.xyz/itm/be53f73d-4124-4155-a06a-2076e9f6af78/sold
+`eevee-japanese-promo-holo-189` · checked 2026-12-21 · https://alt.xyz/itm/be53f73d-4124-4155-a06a-2076e9f6af78/sold, https://alt.xyz/itm/43d0ed95-4390-433d-9d14-a3b0dafb833c/sold
 
-- **PSA 10**: 15 sales, newest 2026-12-10 at $2,100
-- **PSA 9**: 9 sales, newest 2026-12-19 at $563
-- **PSA 8**: 2 sales, newest 2026-12-06 at $504
-- **PSA 6**: 1 sale, newest 2026-09-29 at $200
+- **PSA 10**: 16 sales, newest 2026-12-10 at $2,100
+- **PSA 9**: 16 sales, newest 2026-12-16 at $600
+- **PSA 8**: 4 sales, newest 2026-12-06 at $504
+- **PSA 7**: 3 sales, newest 2025-08-31 at $128
+- **PSA 6**: 5 sales, newest 2026-09-29 at $200
+- **PSA 3**: 1 sale, newest 2026-08-28 at $270
+- **PSA 1**: 2 sales, newest 2026-02-06 at $103
+- **CGC 10**: 2 sales, newest 2026-08-18 at $800
+- **CGC 9**: 2 sales, newest 2026-04-03 at $410
+- **CGC 7**: 1 sale, newest 2026-04-09 at $320
+- **BGS 9.5**: 2 sales, newest 2025-05-24 at $340
+- **CGC 5.5**: 1 sale, newest 2026-07-04 at $91
+- **SGC 10**: 1 sale, newest 2025-10-28 at $325
 
 ## 2012 Pokémon Black and White Promo Japanese Original Keldeo Card Get! Campaign Keldeo #162BWP
 `keldeo-japanese-promo-162` · checked 2026-12-20 · https://alt.xyz/itm/2b47f837-6d14-4091-ab82-7aa727b6dc13/sold
