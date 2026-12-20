@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 419890 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 420009 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -78689,18 +78689,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-10-31 at $51
 
 ## 2012 Boundaries Crossed English Black Kyurem Ex #145
-`black-kyurem-ex-boundaries-crossed-145` · checked 2026-12-20 · https://alt.xyz/itm/d9df8c3f-a9b2-4c55-8d59-b142f23b20e0/sold
+`black-kyurem-ex-boundaries-crossed-145` · checked 2026-12-21 · https://alt.xyz/itm/d9df8c3f-a9b2-4c55-8d59-b142f23b20e0/sold, https://alt.xyz/itm/04cf18a2-23bc-44cb-a32d-f8b496ca4a5e/sold
 
-- **PSA 9**: 3 sales, newest 2026-11-23 at $2,236
-- **PSA 8**: 4 sales, newest 2026-12-13 at $690
-- **PSA 7**: 6 sales, newest 2026-12-16 at $405
-- **PSA 6**: 4 sales, newest 2026-11-09 at $523
-- **PSA 5**: 2 sales, newest 2026-10-30 at $400
+- **PSA 10**: 2 sales, newest 2024-06-12 at $2,100
+- **PSA 9**: 14 sales, newest 2026-11-23 at $2,236
+- **PSA 8**: 16 sales, newest 2026-12-19 at $1,000
+- **PSA 7**: 15 sales, newest 2026-12-16 at $405
+- **PSA 6**: 15 sales, newest 2026-11-09 at $523
+- **PSA 5**: 5 sales, newest 2026-10-30 at $400
+- **PSA 4**: 4 sales, newest 2026-05-22 at $100
 - **PSA 3**: 1 sale, newest 2026-12-09 at $270
-- **PSA 1**: 2 sales, newest 2026-12-15 at $300
-- **CGC 8**: 3 sales, newest 2026-12-13 at $345
+- **PSA 2**: 3 sales, newest 2026-07-23 at $179
+- **PSA 1**: 5 sales, newest 2026-12-15 at $300
+- **CGC 9**: 1 sale, newest 2025-04-11 at $400
+- **CGC 8.5**: 5 sales, newest 2026-09-18 at $700
+- **CGC 8**: 5 sales, newest 2026-12-13 at $345
+- **BGS 9**: 3 sales, newest 2025-08-29 at $825
 - **BGS 8.5**: 1 sale, newest 2026-12-03 at $468
-- **CGC 7.5**: 2 sales, newest 2026-11-16 at $395
+- **BGS 8**: 1 sale, newest 2026-06-07 at $385
+- **BGS 7.5**: 1 sale, newest 2026-06-08 at $350
+- **CGC 7.5**: 4 sales, newest 2026-11-16 at $395
+- **SGC 9**: 1 sale, newest 2025-10-13 at $270
 
 ## 2012 Boundaries Crossed English Cosmos Holo (Cos. Holo) Furious Fists Two Pack Blister Scizor #94
 `scizor-boundaries-crossed-cosmos-holo-94` · checked 2026-12-20 · https://alt.xyz/itm/fbed49b9-19c6-4fef-9b6a-ca94df750492/sold
@@ -81992,12 +82001,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-11-19 at $525
 
 ## 2012 Pokémon Japanese Black & White Freeze Bolt 1st Edition Black Kyurem Ex #62
-`black-kyurem-ex-japanese-freeze-bolt-1st-edition-62` · checked 2026-12-20 · https://alt.xyz/itm/0ce1d9ea-14b7-44b2-a782-e9bb69c22d13/sold
+`black-kyurem-ex-japanese-freeze-bolt-1st-edition-62` · checked 2026-12-21 · https://alt.xyz/itm/0ce1d9ea-14b7-44b2-a782-e9bb69c22d13/sold, https://alt.xyz/itm/c4c558d0-d822-4af2-92f8-1f99de94c562/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-06 at $2,400
-- **PSA 9**: 3 sales, newest 2026-12-10 at $380
-- **PSA 8**: 2 sales, newest 2026-10-06 at $290
-- **PSA 1**: 1 sale, newest 2026-09-23 at $113
+- **PSA 10**: 16 sales, newest 2026-10-06 at $2,600
+- **PSA 9**: 16 sales, newest 2026-12-10 at $380
+- **PSA 8**: 13 sales, newest 2026-12-19 at $330
+- **PSA 7**: 3 sales, newest 2026-07-28 at $200
+- **PSA 5**: 2 sales, newest 2026-07-02 at $78
+- **PSA 1**: 2 sales, newest 2026-09-23 at $113
+- **BGS 7**: 1 sale, newest 2024-04-09 at $16
 
 ## 2012 Pokémon Japanese Black & White Freeze Bolt 1st Edition Flygon #44
 `flygon-japanese-freeze-bolt-1st-edition-44` · checked 2026-12-20 · https://alt.xyz/itm/60fb188d-26ef-447a-9521-b7d3aa305c89/sold
