@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 375710 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 375792 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -12491,16 +12491,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2023-03-13 at $55
 
 ## 1999 Pokémon Japanese CoroCoro Comics Promo Grey Star Jigglypuff #039 Glossy
-`grey-star-jigglypuff-corocoro-comics-promo-glossy-039` · checked 2026-12-07 · -
+`grey-star-jigglypuff-corocoro-comics-promo-glossy-039` · checked 2026-12-20 · https://alt.xyz/itm/4cb1ed89-6244-4657-8553-614519a78a9a/sold
 > ⚠️ PSA 7 sale of $15,000 on 2026-07-21 is far from the usual $2,532 (left out of the price)
 
-- **PSA 10**: 1 sale, newest 2026-10-19 at $228,000
-- **PSA 9**: 2 sales, newest 2026-08-18 at $2,250
-- **PSA 8**: 4 sales, newest 2026-11-01 at $1,325
-- **PSA 7**: 5 sales, newest 2026-04-20 at $4,500
-- **PSA 6**: 2 sales, newest 2026-09-07 at $1,500
-- **PSA 5**: 1 sale, newest 2026-07-08 at $2,660
-- **PSA 1**: 1 sale, newest 2026-11-16 at $108
+- **PSA 10**: 3 sales, newest 2026-10-18 at $228,000
+- **PSA 9**: 14 sales, newest 2026-11-26 at $1,346
+- **PSA 8**: 16 sales, newest 2026-11-01 at $1,325
+- **PSA 7**: 10 sales, newest 2026-11-12 at $841
+- **PSA 6**: 9 sales, newest 2026-09-12 at $855
+- **PSA 5**: 1 sale, newest 2026-09-12 at $340
+- **PSA 4**: 1 sale, newest 2026-03-08 at $45
+- **PSA 3**: 1 sale, newest 2026-01-24 at $35
+- **PSA 2**: 2 sales, newest 2024-09-22 at $20
+- **PSA 1**: 1 sale, newest 2021-05-31 at $9
+- **CGC 8.5**: 1 sale, newest 2026-06-10 at $920
+- **CGC 8**: 2 sales, newest 2026-08-04 at $700
+- **CGC 7**: 3 sales, newest 2026-08-18 at $300
+- **BGS 8**: 1 sale, newest 2026-09-16 at $305
+- **BGS 6**: 1 sale, newest 2026-09-16 at $188
+- **CGC 3**: 1 sale, newest 2026-08-06 at $183
+- **CGC 5**: 2 sales, newest 2026-09-17 at $280
+- **CGC 5.5**: 3 sales, newest 2026-08-06 at $283
+- **CGC 6**: 6 sales, newest 2026-10-15 at $800
+- **CGC 6.5**: 7 sales, newest 2026-10-18 at $220
 
 ## 1999 Pokémon Japanese Neo Genesis Ampharos #181 Holo
 `ampharos-japanese-neo-genesis-holo-181` · checked 2026-12-09 · https://alt.xyz/itm/43c63e4e-1f6d-4b1e-a90f-6f020f56156a/sold
@@ -57656,10 +57669,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-11-14 at $36
 
 ## 2008 Pokémon Japanese Diamond & Pearl Heatran Half Deck Gliscor Lv.X Holo
-`gliscor-lv-x-japanese-diamond-pearl-heatran-half-deck-holo` · checked 2026-12-08 · -
+`gliscor-lv-x-japanese-diamond-pearl-heatran-half-deck-holo` · checked 2026-12-20 · https://alt.xyz/itm/bee126b8-4979-4e54-91a4-a50c798679fe/sold
 
-- **PSA 10**: 24 sales, newest 2026-11-04 at $570
-- **PSA 9**: 8 sales, newest 2026-12-06 at $148
+- **PSA 10**: 16 sales, newest 2026-12-13 at $405
+- **PSA 9**: 15 sales, newest 2026-11-28 at $150
+- **PSA 8**: 6 sales, newest 2026-09-30 at $60
+- **PSA 7**: 2 sales, newest 2025-09-05 at $12
+- **PSA 6**: 2 sales, newest 2025-10-07 at $15
+- **PSA 5**: 3 sales, newest 2026-05-26 at $30
+- **PSA 4**: 1 sale, newest 2025-02-01 at $15
 
 ## 2008 Pokémon Japanese Diamond & Pearl Heatran Half Deck Heatran Holo
 `heatran-japanese-diamond-pearl-heatran-half-deck-holo` · checked 2026-12-12 · https://alt.xyz/itm/48b0dee4-ed13-4936-b0a3-349ca24e66e9/sold

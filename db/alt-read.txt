@@ -10270,3 +10270,5 @@ infernape-lv-x-japanese-winter-challenge-promo-holo-71 | ONEREAD-DONE | 2026-12-
 suicune-hgss-promo-hgss21-holo | ONEREAD-DONE | 2026-12-20 | replaced 53 sales (last 12 months + Alt's span per grade) with 168 from Alt; pop 33 grades
 chimchar-pop-series-8-reverse-holo-12 | ONEREAD-DONE | 2026-12-20 | replaced 2 sales (last 12 months + Alt's span per grade) with 17 from Alt; pop 7 grades
 garchomp-ex-ur-gold-japanese-raging-surf-90 | ONEREAD-DONE | 2026-12-20 | replaced 0 sales (last 12 months + Alt's span per grade) with 74 from Alt; pop 20 grades
+gliscor-lv-x-japanese-diamond-pearl-heatran-half-deck-holo | ONEREAD-DONE | 2026-12-20 | replaced 32 sales (last 12 months + Alt's span per grade) with 45 from Alt; pop 9 grades
+grey-star-jigglypuff-corocoro-comics-promo-glossy-039 | ONEREAD-DONE | 2026-12-20 | replaced 17 sales (last 12 months + Alt's span per grade) with 85 from Alt; pop 23 grades
