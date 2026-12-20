@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 413020 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 413075 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -74857,10 +74857,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2022-02-13 at $135
 
 ## 2011 Pokémon Black and White Black Star Promos Cobalion #BW72
-`cobalion-star-promo-bw72` · checked 2026-12-20 · https://alt.xyz/itm/97bcd997-299f-4bb5-aaf8-b0c3e6d9f71b/sold
+`cobalion-star-promo-bw72` · checked 2026-12-21 · https://alt.xyz/itm/97bcd997-299f-4bb5-aaf8-b0c3e6d9f71b/sold, https://alt.xyz/itm/041b4ead-3b95-42e9-9dcc-3cccc7920934/sold
 
-- **PSA 8**: 1 sale, newest 2026-10-24 at $60
-- **CGC 9**: 1 sale, newest 2026-10-13 at $75
+- **PSA 9**: 3 sales, newest 2026-01-04 at $38
+- **PSA 8**: 9 sales, newest 2026-10-24 at $60
+- **CGC 9**: 4 sales, newest 2026-10-13 at $75
+- **CGC 8**: 1 sale, newest 2026-11-22 at $12
 
 ## 2011 Pokémon Black and White Black Star Promos Cosmos Holo Scraggy #BW25
 `scraggy-star-promo-cosmos-holo-bw25` · checked 2026-12-20 · https://alt.xyz/itm/81b5b88b-425b-4cca-a025-beebbbe52d23/sold, https://alt.xyz/itm/80b9e044-edac-4b26-b561-bf3dfb6e4716/sold
@@ -76800,10 +76802,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 2 sales, newest 2026-12-09 at $103
 
 ## 2011 Pokémon Call of Legends Jolteon #45
-`jolteon-call-of-legends-45` · checked 2026-12-20 · https://alt.xyz/itm/07244af8-95c1-4f46-a4fc-dbd6cc44911e/sold
+`jolteon-call-of-legends-45` · checked 2026-12-21 · https://alt.xyz/itm/07244af8-95c1-4f46-a4fc-dbd6cc44911e/sold, https://alt.xyz/itm/8ba14f10-5794-4c5a-8ab0-409b8b762a11/sold
 
-- **PSA 9**: 1 sale, newest 2026-09-24 at $70
-- **PSA 7**: 1 sale, newest 2026-10-31 at $75
+- **PSA 10**: 4 sales, newest 2026-06-21 at $285
+- **PSA 9**: 6 sales, newest 2026-09-24 at $70
+- **PSA 8**: 9 sales, newest 2026-04-22 at $30
+- **PSA 7**: 6 sales, newest 2026-10-31 at $75
+- **PSA 6**: 1 sale, newest 2026-10-16 at $14
+- **CGC 10**: 2 sales, newest 2026-03-07 at $47
+- **CGC 9**: 2 sales, newest 2026-12-01 at $18
+- **CGC 8.5**: 3 sales, newest 2026-05-03 at $7
+- **CGC 7**: 1 sale, newest 2024-05-30 at $11
+- **CGC 6.5**: 1 sale, newest 2026-04-05 at $8
+- **CGC 7.5**: 3 sales, newest 2026-05-24 at $13
+- **CGC Authentic**: 4 sales, newest 2026-10-25 at $6
 
 ## 2011 Pokémon Call of Legends Mismagius #28
 `mismagius-call-of-legends-28` · checked 2026-12-20 · https://alt.xyz/itm/30d3005e-0bdf-4a42-8e1c-a7234e1daeda/sold, https://alt.xyz/itm/7f7cda50-e013-4fd7-855f-4edae5a99d3b/sold

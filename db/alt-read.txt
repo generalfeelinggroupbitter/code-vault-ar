@@ -10852,3 +10852,5 @@ riolu-call-of-legends-reverse-holo-50 | ONEREAD-DONE | 2026-12-21 | replaced 2 s
 karrablast-noble-victories-staff-holo-8 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 31 from Alt; pop 14 grades
 quilava-call-of-legends-reverse-holo-49 | ONEREAD-DONE | 2026-12-21 | replaced 5 sales (last 12 months + Alt's span per grade) with 19 from Alt; pop 6 grades
 eevee-japanese-zekrom-ex-battle-strength-deck-10 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 24 from Alt; pop 14 grades
+jolteon-call-of-legends-45 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 42 from Alt; pop 22 grades
+cobalion-star-promo-bw72 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 17 from Alt; pop 13 grades
