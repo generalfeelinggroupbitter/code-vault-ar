@@ -10644,3 +10644,5 @@ lucario-japanese-promo-106 | ONEREAD-DONE | 2026-12-20 | replaced 6 sales (last 
 kyurem-ex-japanese-hail-blizzard-1st-edition-53 | ONEREAD-DONE | 2026-12-20 | replaced 7 sales (last 12 months + Alt's span per grade) with 37 from Alt; pop 17 grades
 n-japanese-red-collection-1st-edition-71 | ONEREAD-DONE | 2026-12-20 | replaced 6 sales (last 12 months + Alt's span per grade) with 38 from Alt; pop 16 grades
 cobalion-japanese-promo-37 | ONEREAD-DONE | 2026-12-20 | replaced 9 sales (last 12 months + Alt's span per grade) with 28 from Alt; pop 6 grades
+snorlax-call-of-legends-prerelease-holo-33 | MACHINE-FAIL | 2026-12-20 | no exact match in Alt search; Alt showed: 2011 Pokemon Call of Legends Staff Prerelease Holo Snorlax #33
+gardevoir-japanese-dark-rush-bw4-1st-edition-74 | MACHINE-FAIL | 2026-12-20 | no exact match in Alt search; Alt showed: 2011 Pokemon Black and White Dark Rush Japanese 1st Edition Gardevoir #74
