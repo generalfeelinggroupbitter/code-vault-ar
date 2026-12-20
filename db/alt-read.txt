@@ -10576,3 +10576,5 @@ deoxys-call-of-legends-holo-2 | ONEREAD-DONE | 2026-12-20 | replaced 21 sales (l
 deoxys-call-of-legends-reverse-holo-2 | ONEREAD-DONE | 2026-12-20 | replaced 11 sales (last 12 months + Alt's span per grade) with 62 from Alt; pop 19 grades
 gyarados-call-of-legends-reverse-holo-7 | ONEREAD-DONE | 2026-12-20 | replaced 8 sales (last 12 months + Alt's span per grade) with 50 from Alt; pop 22 grades
 pachirisu-call-of-legends-holo-18 | ONEREAD-DONE | 2026-12-20 | replaced 11 sales (last 12 months + Alt's span per grade) with 70 from Alt; pop 17 grades
+victory-cup-star-promo-bw31 | ONEREAD-DONE | 2026-12-20 | replaced 11 sales (last 12 months + Alt's span per grade) with 47 from Alt; pop 14 grades
+altaria-star-promo-bw48 | ONEREAD-DONE | 2026-12-20 | replaced 5 sales (last 12 months + Alt's span per grade) with 31 from Alt; pop 16 grades

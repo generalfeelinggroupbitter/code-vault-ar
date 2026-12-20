@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 404565 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 404627 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -74515,21 +74515,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6**: 1 sale, newest 2026-11-01 at $610
 
 ## 2011 Pokémon Black and White Black Star Promos Altaria #BW48
-`altaria-star-promo-bw48` · checked 2026-12-20 · https://alt.xyz/itm/57342c69-cecf-4048-8f89-ca696c9a465a/sold
+`altaria-star-promo-bw48` · checked 2026-12-20 · https://alt.xyz/itm/57342c69-cecf-4048-8f89-ca696c9a465a/sold, https://alt.xyz/itm/2303fc89-648d-4adb-ba50-9ae97fde5f48/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-01 at $19,800
-- **PSA 8**: 1 sale, newest 2026-11-21 at $327
-- **PSA 7**: 1 sale, newest 2026-09-24 at $187
-- **CGC 9**: 1 sale, newest 2026-11-15 at $264
-- **CGC 8.5**: 1 sale, newest 2026-10-20 at $350
+- **PSA 10**: 2 sales, newest 2026-11-01 at $19,800
+- **PSA 9**: 8 sales, newest 2024-05-08 at $49
+- **PSA 8**: 8 sales, newest 2026-11-21 at $327
+- **PSA 7**: 2 sales, newest 2026-09-24 at $187
+- **CGC 10**: 2 sales, newest 2026-07-16 at $209
+- **CGC 9**: 4 sales, newest 2026-11-15 at $264
+- **CGC 8.5**: 3 sales, newest 2026-10-20 at $350
+- **CGC 8**: 2 sales, newest 2026-07-12 at $110
 
 ## 2011 Pokémon Black and White Black Star Promos Battle Road Autumn 1st Place Victory Cup #BW31
-`victory-cup-star-promo-bw31` · checked 2026-12-20 · https://alt.xyz/itm/bbbe46a6-0518-4699-b7e7-cd5d44e5fd8b/sold, https://alt.xyz/itm/03775b13-71bc-4281-8848-7757c58b8b79/sold
+`victory-cup-star-promo-bw31` · checked 2026-12-20 · https://alt.xyz/itm/bbbe46a6-0518-4699-b7e7-cd5d44e5fd8b/sold, https://alt.xyz/itm/03775b13-71bc-4281-8848-7757c58b8b79/sold, https://alt.xyz/itm/eff47f05-97df-471c-9fa8-3ff6be656e4a/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-01 at $21,600
-- **PSA 9**: 3 sales, newest 2026-12-11 at $570
-- **PSA 8**: 4 sales, newest 2026-11-08 at $252
-- **PSA 7**: 2 sales, newest 2026-12-17 at $134
+- **PSA 10**: 9 sales, newest 2026-11-01 at $21,600
+- **PSA 9**: 15 sales, newest 2026-12-11 at $570
+- **PSA 8**: 15 sales, newest 2026-11-05 at $414
+- **PSA 7**: 7 sales, newest 2026-12-17 at $186
+- **PSA 8.5**: 1 sale, newest 2022-02-13 at $135
 
 ## 2011 Pokémon Black and White Black Star Promos Cobalion #BW72
 `cobalion-star-promo-bw72` · checked 2026-12-20 · https://alt.xyz/itm/97bcd997-299f-4bb5-aaf8-b0c3e6d9f71b/sold
