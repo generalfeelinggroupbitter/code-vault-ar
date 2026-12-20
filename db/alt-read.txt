@@ -10900,3 +10900,5 @@ rayquaza-dragon-vault-holo-11 | ONEREAD-DONE | 2026-12-21 | replaced 59 sales (l
 mewtwo-ex-promo-bw45 | ONEREAD-DONE | 2026-12-21 | replaced 11 sales (last 12 months + Alt's span per grade) with 105 from Alt; pop 33 grades
 charizard-japanese-plasma-gale-1st-edition-77 | ONEREAD-DONE | 2026-12-21 | replaced 17 sales (last 12 months + Alt's span per grade) with 93 from Alt; pop 21 grades
 reshiram-star-promo-bw36 | ONEREAD-DONE | 2026-12-21 | replaced 10 sales (last 12 months + Alt's span per grade) with 52 from Alt; pop 27 grades
+kyurem-promo-holo-bw44 | ONEREAD-DONE | 2026-12-21 | replaced 6 sales (last 12 months + Alt's span per grade) with 31 from Alt; pop 20 grades
+umbreon-dark-explorers-crosshatch-spring-regional-championships-holo-60 | ONEREAD-DONE | 2026-12-21 | replaced 21 sales (last 12 months + Alt's span per grade) with 68 from Alt; pop 27 grades

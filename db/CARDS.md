@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 415715 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 415787 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -79521,16 +79521,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-11-17 at $86
 
 ## 2012 Pokémon Black and White Dark Explorers Crosshatch Spring Regional Championships Holo Umbreon #60
-`umbreon-dark-explorers-crosshatch-spring-regional-championships-holo-60` · checked 2026-12-20 · https://alt.xyz/itm/70193a7f-abc4-4ce6-88ca-ac821bb9b261/sold
+`umbreon-dark-explorers-crosshatch-spring-regional-championships-holo-60` · checked 2026-12-21 · https://alt.xyz/itm/70193a7f-abc4-4ce6-88ca-ac821bb9b261/sold, https://alt.xyz/itm/bf2d70a7-4b95-47c7-bcda-7fc4d4cdaab7/sold
 
-- **PSA 10**: 7 sales, newest 2026-11-29 at $6,300
-- **PSA 9**: 3 sales, newest 2026-11-23 at $1,025
-- **PSA 8**: 3 sales, newest 2026-12-03 at $840
-- **PSA 7**: 4 sales, newest 2026-11-29 at $234
-- **CGC 10**: 1 sale, newest 2026-11-21 at $2,700
+- **PSA 10**: 15 sales, newest 2026-11-29 at $7,869
+- **PSA 9**: 11 sales, newest 2026-11-23 at $1,025
+- **PSA 8**: 14 sales, newest 2026-12-03 at $840
+- **PSA 7**: 14 sales, newest 2026-11-29 at $252
+- **PSA 6**: 2 sales, newest 2025-07-04 at $151
+- **CGC 10**: 2 sales, newest 2026-11-21 at $2,700
 - **CGC 9.5**: 1 sale, newest 2026-10-04 at $907
-- **CGC 9**: 1 sale, newest 2026-11-08 at $760
+- **CGC 9**: 2 sales, newest 2026-11-08 at $760
+- **BGS 9.5**: 2 sales, newest 2024-07-30 at $191
 - **BGS 8.5**: 1 sale, newest 2026-10-11 at $225
+- **CGC Pristine 10**: 2 sales, newest 2026-08-19 at $3,000
+- **PSA Authentic**: 1 sale, newest 2025-06-08 at $408
+- **SGC 8.5**: 1 sale, newest 2024-02-26 at $145
 
 ## 2012 Pokémon Black and White Dark Explorers Entei Ex #103
 `entei-ex-dark-explorers-103` · checked 2026-12-21 · https://alt.xyz/itm/69fb64be-62d3-4254-bcbf-2d882623a267/sold, https://alt.xyz/itm/7da4c173-8218-4f2b-91f8-c593f2de0255/sold
@@ -80673,13 +80678,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 2 sales, newest 2026-10-18 at $62
 
 ## 2012 Pokémon Black and White Promo Holo Kyurem #BW44
-`kyurem-promo-holo-bw44` · checked 2026-12-20 · https://alt.xyz/itm/9fb47c5e-9afd-4876-8a89-17da8e05e11d/sold
+`kyurem-promo-holo-bw44` · checked 2026-12-21 · https://alt.xyz/itm/9fb47c5e-9afd-4876-8a89-17da8e05e11d/sold, https://alt.xyz/itm/e3bf8e74-fde5-4201-9d2d-9a39eeade471/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-17 at $15,000
-- **PSA 9**: 2 sales, newest 2026-12-11 at $217
-- **PSA 8**: 1 sale, newest 2026-10-18 at $181
-- **PSA 7**: 1 sale, newest 2026-10-09 at $125
-- **CGC 9**: 1 sale, newest 2026-12-13 at $65
+- **PSA 10**: 5 sales, newest 2026-12-17 at $15,000
+- **PSA 9**: 10 sales, newest 2026-12-11 at $217
+- **PSA 8**: 5 sales, newest 2026-10-18 at $181
+- **PSA 7**: 2 sales, newest 2026-10-09 at $180
+- **PSA 2**: 1 sale, newest 2026-10-06 at $19
+- **CGC 9.5**: 3 sales, newest 2026-10-04 at $60
+- **CGC 9**: 2 sales, newest 2026-12-13 at $65
+- **CGC 8**: 2 sales, newest 2026-09-13 at $11
+- **CGC 3.5**: 1 sale, newest 2026-11-10 at $7
 
 ## 2012 Pokémon Black and White Promo Holo Rayquaza Ex #BW47
 `rayquaza-ex-promo-holo-bw47` · checked 2026-12-21 · https://alt.xyz/itm/dab9b07d-5d34-4b4c-a28d-f5d674805029/sold, https://alt.xyz/itm/f58e7e23-44bc-4907-a1ef-10cbbc6b1475/sold
