@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 416199 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 416295 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -79203,13 +79203,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 10**: 3 sales, newest 2025-05-05 at $170
 
 ## 2012 Pokémon Black and White Boundaries Crossed Holo Blastoise #31
-`blastoise-boundaries-crossed-holo-31` · checked 2026-12-20 · https://alt.xyz/itm/a87eaf11-36e2-437c-a570-127e486fa2dd/sold
+`blastoise-boundaries-crossed-holo-31` · checked 2026-12-21 · https://alt.xyz/itm/a87eaf11-36e2-437c-a570-127e486fa2dd/sold, https://alt.xyz/itm/9ee48659-a3d0-433d-9ac2-d89b613fbc7d/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-11 at $10,500
-- **PSA 9**: 5 sales, newest 2026-10-23 at $800
-- **PSA 8**: 1 sale, newest 2026-10-01 at $130
-- **PSA 7**: 3 sales, newest 2026-11-30 at $100
-- **PSA 6**: 1 sale, newest 2026-11-01 at $50
+- **PSA 10**: 12 sales, newest 2026-10-11 at $10,500
+- **PSA 9**: 15 sales, newest 2026-10-23 at $800
+- **PSA 8**: 16 sales, newest 2026-10-01 at $130
+- **PSA 7**: 7 sales, newest 2026-11-30 at $100
+- **PSA 6**: 2 sales, newest 2026-11-01 at $50
+- **PSA 5**: 4 sales, newest 2025-05-09 at $22
+- **PSA 4**: 1 sale, newest 2026-08-30 at $14
+- **CGC 8.5**: 5 sales, newest 2026-04-27 at $41
+- **CGC 8**: 1 sale, newest 2026-04-05 at $19
+- **CGC 4.5**: 1 sale, newest 2025-05-11 at $8
+- **CGC 6**: 1 sale, newest 2026-06-07 at $14
+- **CGC 6.5**: 1 sale, newest 2026-06-16 at $16
+- **CGC 7.5**: 1 sale, newest 2024-09-09 at $18
+- **PSA 8.5**: 2 sales, newest 2026-08-09 at $125
 
 ## 2012 Pokémon Black and White Boundaries Crossed Holo Celebi Ex #141
 `celebi-ex-boundaries-crossed-holo-141` · checked 2026-12-21 · https://alt.xyz/itm/e5fa9408-ce1b-4329-868a-9a692a2663ce/sold, https://alt.xyz/itm/02efeac3-31aa-4b44-b54e-7d7ba699a627/sold
@@ -80368,11 +80377,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-10-08 at $50
 
 ## 2012 Pokémon Black and White Next Destinies Holo Lucario #64
-`lucario-next-destinies-holo-64` · checked 2026-12-20 · https://alt.xyz/itm/d841efc7-64da-4023-b13b-52d08cf13244/sold
+`lucario-next-destinies-holo-64` · checked 2026-12-21 · https://alt.xyz/itm/d841efc7-64da-4023-b13b-52d08cf13244/sold, https://alt.xyz/itm/5d7a736f-4015-40bc-acae-42ab7b737a48/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-19 at $8,700
-- **PSA 9**: 8 sales, newest 2026-12-02 at $325
-- **PSA 8**: 2 sales, newest 2026-11-02 at $61
+- **PSA 10**: 8 sales, newest 2026-11-19 at $8,700
+- **PSA 9**: 13 sales, newest 2026-12-02 at $325
+- **PSA 8**: 16 sales, newest 2026-11-02 at $61
+- **PSA 7**: 1 sale, newest 2023-12-30 at $28
+- **CGC 9**: 3 sales, newest 2026-04-14 at $45
+- **CGC 8.5**: 6 sales, newest 2026-12-04 at $26
+- **CGC 7.5**: 3 sales, newest 2026-03-14 at $3
 
 ## 2012 Pokémon Black and White Next Destinies Holo Shaymin Ex #5
 `shaymin-ex-next-destinies-holo-5` · checked 2026-12-20 · https://alt.xyz/itm/5c06f30e-e99c-4715-b0e0-3651daaf99ca/sold
