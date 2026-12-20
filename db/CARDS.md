@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 421789 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 421844 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -80164,10 +80164,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 2 sales, newest 2026-05-03 at $228
 
 ## 2012 Pokémon Black and White Dark Explorers Reverse Holo Leafeon #6
-`leafeon-dark-explorers-reverse-holo-6` · checked 2026-12-20 · https://alt.xyz/itm/68e14d1f-35d9-4ea0-ad77-f74aaef0caed/sold
+`leafeon-dark-explorers-reverse-holo-6` · checked 2026-12-21 · https://alt.xyz/itm/68e14d1f-35d9-4ea0-ad77-f74aaef0caed/sold, https://alt.xyz/itm/ffb8746d-08e1-4fd1-aedf-ac6288323d6c/sold
 
-- **PSA 8**: 1 sale, newest 2026-10-13 at $120
-- **CGC 10**: 1 sale, newest 2026-10-03 at $1,100
+- **PSA 10**: 4 sales, newest 2026-06-05 at $1,500
+- **PSA 9**: 7 sales, newest 2026-07-15 at $140
+- **PSA 8**: 6 sales, newest 2026-10-13 at $120
+- **PSA 7**: 1 sale, newest 2024-11-17 at $18
+- **CGC 10**: 2 sales, newest 2026-10-03 at $1,100
+- **CGC Authentic**: 1 sale, newest 2026-04-12 at $14
 
 ## 2012 Pokémon Black and White Dark Explorers Reverse Holo Scyther #4
 `scyther-dark-explorers-reverse-holo-4` · checked 2026-12-21 · https://alt.xyz/itm/10bc1461-d73b-4112-8e20-642ff0d3f8a7/sold, https://alt.xyz/itm/be237915-ca24-4923-a43c-aaf7f3502f13/sold
@@ -82356,10 +82360,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-10-27 at $59
 
 ## 2012 Pokémon Japanese Black & White Promo Jolteon #186
-`jolteon-japanese-promo-186` · checked 2026-12-20 · https://alt.xyz/itm/4e736864-9b5a-4858-861d-74938d541f9a/sold
+`jolteon-japanese-promo-186` · checked 2026-12-21 · https://alt.xyz/itm/4e736864-9b5a-4858-861d-74938d541f9a/sold, https://alt.xyz/itm/6c4a107e-3a01-461b-a415-b33b5adf3e92/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-17 at $1,100
-- **PSA 9**: 2 sales, newest 2026-12-17 at $158
+- **PSA 10**: 16 sales, newest 2026-12-17 at $1,100
+- **PSA 9**: 15 sales, newest 2026-12-17 at $158
+- **PSA 8**: 2 sales, newest 2025-04-13 at $43
+- **PSA 7**: 1 sale, newest 2024-11-18 at $30
+- **PSA 6**: 1 sale, newest 2025-05-04 at $31
+- **PSA 5**: 3 sales, newest 2026-07-12 at $82
+- **CGC 10**: 3 sales, newest 2026-04-11 at $190
+- **CGC Authentic**: 1 sale, newest 2025-05-25 at $37
+- **CGC Pristine 10**: 1 sale, newest 2026-07-08 at $510
 
 ## 2012 Pokémon Japanese Black & White Promo Metagross #197
 `metagross-japanese-promo-197` · checked 2026-12-20 · https://alt.xyz/itm/e137ff23-5882-4288-ae7b-9a7006d4a380/sold
