@@ -1844,3 +1844,7 @@ rayquaza-ex-dragons-exalted-123 | BGS 8.5 | $203 | 2022-05-22 | Alt-reported eBa
 mewtwo-ex-next-destinies-98 | BGS 9 | $110 | 2023-11-14 | Alt-reported eBay (best offer) | grade median $2,064 | OPEN
 mewtwo-ex-next-destinies-98 | PSA 5 | $7 | 2022-09-08 | Alt-reported eBay (auction) | grade median $52 | OPEN
 registeel-ex-dragons-exalted-holo-122 | PSA 6 | $12 | 2023-05-31 | Alt-reported eBay (auction) | grade median $50 | OPEN
+mew-ex-dragons-exalted-120 | PSA 10 | $1,860 | 2024-03-10 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $10,000 | OPEN
+mew-ex-dragons-exalted-120 | PSA 5 | $50 | 2024-02-13 | Alt-reported eBay (best offer) | grade median $275 | OPEN
+mew-ex-dragons-exalted-120 | PSA 10 | $1,400 | 2024-02-02 | Alt-reported eBay (auction) | grade median $10,000 | OPEN
+mew-ex-dragons-exalted-120 | PSA 5 | $35 | 2022-08-07 | Alt-reported eBay (auction) | grade median $275 | OPEN

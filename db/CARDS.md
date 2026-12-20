@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 413529 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 413672 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -79434,15 +79434,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8.5**: 1 sale, newest 2026-10-11 at $225
 
 ## 2012 Pokémon Black and White Dark Explorers Entei Ex #103
-`entei-ex-dark-explorers-103` · checked 2026-12-20 · https://alt.xyz/itm/69fb64be-62d3-4254-bcbf-2d882623a267/sold
+`entei-ex-dark-explorers-103` · checked 2026-12-21 · https://alt.xyz/itm/69fb64be-62d3-4254-bcbf-2d882623a267/sold, https://alt.xyz/itm/7da4c173-8218-4f2b-91f8-c593f2de0255/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-22 at $40,894
-- **PSA 9**: 3 sales, newest 2026-11-22 at $1,440
-- **PSA 8**: 11 sales, newest 2026-12-09 at $950
-- **PSA 7**: 2 sales, newest 2026-11-23 at $335
-- **PSA 6**: 2 sales, newest 2026-10-15 at $350
-- **PSA 5**: 1 sale, newest 2026-11-13 at $168
+- **PSA 10**: 8 sales, newest 2026-10-22 at $40,894
+- **PSA 9**: 16 sales, newest 2026-11-22 at $1,440
+- **PSA 8**: 16 sales, newest 2026-12-09 at $950
+- **PSA 7**: 15 sales, newest 2026-11-23 at $335
+- **PSA 6**: 9 sales, newest 2026-10-15 at $350
+- **PSA 5**: 8 sales, newest 2026-11-13 at $168
 - **PSA 3**: 2 sales, newest 2026-10-21 at $190
+- **PSA 1**: 1 sale, newest 2026-07-03 at $250
+- **CGC 9.5**: 1 sale, newest 2025-06-11 at $365
+- **CGC 9**: 1 sale, newest 2026-03-03 at $319
+- **CGC 8.5**: 4 sales, newest 2026-05-30 at $310
+- **BGS 9.5**: 2 sales, newest 2025-02-16 at $458
+- **CGC 6.5**: 1 sale, newest 2024-04-20 at $50
+- **CGC 7.5**: 1 sale, newest 2024-11-10 at $46
+- **CGC Authentic**: 2 sales, newest 2026-12-06 at $186
 
 ## 2012 Pokémon Black and White Dark Explorers Entei Ex #13
 `entei-ex-dark-explorers-13` · checked 2026-12-20 · https://alt.xyz/itm/2c287eae-f89a-4869-a807-39ac54ea3251/sold
@@ -79987,22 +79995,34 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-12-13 at $174
 
 ## 2012 Pokémon Black and White Dragons Exalted Mew Ex #120
-`mew-ex-dragons-exalted-120` · checked 2026-12-20 · https://alt.xyz/itm/3996528e-fb2c-47df-95cd-80e41c6c7076/sold
+`mew-ex-dragons-exalted-120` · checked 2026-12-21 · https://alt.xyz/itm/3996528e-fb2c-47df-95cd-80e41c6c7076/sold, https://alt.xyz/itm/0423c6ff-34f1-4431-a501-439b84918062/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-16 at $87,840
-- **PSA 9**: 16 sales, newest 2026-12-17 at $2,580
-- **PSA 8**: 14 sales, newest 2026-12-13 at $821
-- **PSA 7**: 6 sales, newest 2026-12-04 at $468
-- **PSA 6**: 5 sales, newest 2026-11-03 at $875
-- **PSA 5**: 2 sales, newest 2026-11-03 at $540
-- **PSA 4**: 1 sale, newest 2026-11-04 at $450
-- **PSA 1**: 4 sales, newest 2026-12-03 at $178
-- **CGC 8**: 3 sales, newest 2026-10-13 at $769
+- **PSA 10**: 11 sales, newest 2026-11-19 at $117,000
+- **PSA 9**: 15 sales, newest 2026-12-17 at $2,580
+- **PSA 8**: 12 sales, newest 2026-12-13 at $946
+- **PSA 7**: 14 sales, newest 2026-12-04 at $597
+- **PSA 6**: 16 sales, newest 2026-11-03 at $875
+- **PSA 5**: 6 sales, newest 2026-11-03 at $540
+- **PSA 4**: 6 sales, newest 2026-11-04 at $450
+- **PSA 3**: 2 sales, newest 2026-07-12 at $148
+- **PSA 2**: 3 sales, newest 2026-09-16 at $225
+- **PSA 1**: 15 sales, newest 2026-12-03 at $178
+- **CGC 9**: 4 sales, newest 2026-07-13 at $965
+- **CGC 8.5**: 5 sales, newest 2026-05-20 at $575
+- **CGC 8**: 5 sales, newest 2026-10-13 at $769
 - **CGC 7**: 2 sales, newest 2026-11-26 at $465
-- **BGS 9**: 1 sale, newest 2026-12-13 at $1,380
+- **BGS 9**: 2 sales, newest 2026-12-13 at $1,380
+- **BGS 8.5**: 4 sales, newest 2024-09-24 at $155
 - **BGS 8**: 1 sale, newest 2026-10-05 at $1,125
+- **BGS 7**: 1 sale, newest 2026-03-08 at $359
 - **BGS 7.5**: 1 sale, newest 2026-10-28 at $610
+- **CGC 4.5**: 1 sale, newest 2025-06-26 at $90
+- **CGC 6**: 1 sale, newest 2025-11-16 at $225
+- **CGC 6.5**: 1 sale, newest 2024-09-21 at $69
 - **CGC 7.5**: 2 sales, newest 2026-12-13 at $415
+- **CGC Authentic**: 3 sales, newest 2026-09-11 at $233
+- **PSA 8.5**: 7 sales, newest 2026-01-18 at $460
+- **SGC 8**: 1 sale, newest 2023-09-03 at $52
 
 ## 2012 Pokémon Black and White Dragons Exalted Mew Ex #46
 `mew-ex-dragons-exalted-46` · checked 2026-12-20 · https://alt.xyz/itm/2b5e944c-5ff8-460c-80b7-dd7ec75f7703/sold
