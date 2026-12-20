@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 421465 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 421514 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -80999,12 +80999,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 2 sales, newest 2026-12-03 at $540
 
 ## 2012 Pokémon Black and White Next Destinies Staff Arcanine #12B
-`arcanine-next-destinies-staff-12` · checked 2026-12-20 · https://alt.xyz/itm/cb98b0d4-121b-406f-beef-ebdf8c22b5d7/sold
+`arcanine-next-destinies-staff-12` · checked 2026-12-21 · https://alt.xyz/itm/cb98b0d4-121b-406f-beef-ebdf8c22b5d7/sold, https://alt.xyz/itm/a2f3c28b-1873-445e-a2f5-f2513cd4249c/sold
 
-- **PSA 9**: 2 sales, newest 2026-11-04 at $1,125
-- **PSA 8**: 2 sales, newest 2026-12-17 at $813
-- **CGC 9**: 1 sale, newest 2026-11-05 at $1,225
-- **CGC 8.5**: 1 sale, newest 2026-10-07 at $625
+- **PSA 10**: 4 sales, newest 2026-03-25 at $2,656
+- **PSA 9**: 15 sales, newest 2026-11-04 at $1,125
+- **PSA 8**: 14 sales, newest 2026-09-26 at $739
+- **PSA 7**: 1 sale, newest 2025-06-16 at $110
+- **PSA 6**: 4 sales, newest 2024-11-01 at $55
+- **CGC 10**: 1 sale, newest 2026-06-10 at $1,250
+- **CGC 9.5**: 1 sale, newest 2024-02-26 at $168
+- **CGC 9**: 6 sales, newest 2026-11-05 at $1,225
+- **CGC 8.5**: 6 sales, newest 2026-10-07 at $625
+- **CGC 8**: 2 sales, newest 2026-03-01 at $204
+- **SGC 4**: 1 sale, newest 2023-03-27 at $60
 
 ## 2012 Pokémon Black and White Next Destinies Ultra Rare Shaymin Ex #94
 `shaymin-ex-next-destinies-94` · checked 2026-12-21 · https://alt.xyz/itm/0fc9c515-6d48-418b-b0e4-83152bf7f2b5/sold, https://alt.xyz/itm/9e2688d4-7230-4f8c-bc6b-94fb319f2c95/sold
