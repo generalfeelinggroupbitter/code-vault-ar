@@ -1875,3 +1875,12 @@ rayquaza-ex-promo-holo-bw47 | PSA 6 | $5 | 2022-04-05 | Alt-reported eBay (aucti
 dragonite-dragon-vault-holo-5 | CGC 7.5 | $8 | 2025-03-12 | Alt-reported eBay (auction) | grade median $34 | OPEN
 dragonite-dragon-vault-holo-5 | PSA 7 | $11 | 2024-03-04 | Alt-reported eBay (auction) | grade median $97 | OPEN
 dragonite-dragon-vault-holo-5 | PSA 7 | $16 | 2023-10-01 | Alt-reported eBay (auction) | grade median $97 | OPEN
+shaymin-ex-next-destinies-94 | PSA 7 | $21 | 2025-03-08 | Alt-reported eBay (auction) | grade median $109 | OPEN
+shaymin-ex-next-destinies-94 | PSA 7 | $21 | 2025-02-23 | Alt-reported eBay (auction) | grade median $109 | OPEN
+shaymin-ex-next-destinies-94 | PSA 7 | $18 | 2024-06-03 | Alt-reported eBay (auction) | grade median $109 | OPEN
+cresselia-ex-boundaries-crossed-143 | PSA 7 | $19 | 2024-12-15 | Alt-reported eBay (auction) | grade median $86 | OPEN
+cresselia-ex-boundaries-crossed-143 | PSA 7 | $15 | 2024-09-01 | Alt-reported eBay (auction) | grade median $86 | OPEN
+cresselia-ex-boundaries-crossed-143 | CGC 8 | $14 | 2024-06-16 | Alt-reported eBay (auction) | grade median $122 | OPEN
+cresselia-ex-boundaries-crossed-143 | PSA 7 | $6 | 2024-02-04 | Alt-reported eBay (auction) | grade median $86 | OPEN
+cresselia-ex-boundaries-crossed-143 | PSA 7 | $16 | 2023-12-09 | Alt-reported eBay (auction) | grade median $86 | OPEN
+cresselia-ex-boundaries-crossed-143 | PSA 5 | $12 | 2023-05-11 | Alt-reported Goldin (auction) | grade median $52 | OPEN

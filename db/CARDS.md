@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 414490 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 414630 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -79137,17 +79137,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1**: 1 sale, newest 2026-09-25 at $51
 
 ## 2012 Pokémon Black and White Boundaries Crossed Cresselia Ex #143
-`cresselia-ex-boundaries-crossed-143` · checked 2026-12-20 · https://alt.xyz/itm/6d68957a-5ca7-4243-8535-b270c6a7ac87/sold
+`cresselia-ex-boundaries-crossed-143` · checked 2026-12-21 · https://alt.xyz/itm/6d68957a-5ca7-4243-8535-b270c6a7ac87/sold, https://alt.xyz/itm/2f9ca4ed-f748-41b0-8814-d3d1b26d2bc4/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-16 at $20,000
-- **PSA 9**: 9 sales, newest 2026-11-22 at $516
-- **PSA 8**: 3 sales, newest 2026-12-09 at $222
-- **PSA 7**: 4 sales, newest 2026-11-24 at $130
-- **PSA 6**: 2 sales, newest 2026-12-01 at $125
-- **PSA 5**: 1 sale, newest 2026-09-30 at $90
-- **CGC 8.5**: 2 sales, newest 2026-11-20 at $180
-- **CGC 8**: 2 sales, newest 2026-11-12 at $183
+- **PSA 10**: 14 sales, newest 2026-12-16 at $20,000
+- **PSA 9**: 16 sales, newest 2026-11-22 at $516
+- **PSA 8**: 14 sales, newest 2026-12-09 at $222
+- **PSA 7**: 16 sales, newest 2026-12-19 at $299
+- **PSA 6**: 4 sales, newest 2026-12-01 at $125
+- **PSA 5**: 4 sales, newest 2026-09-30 at $90
+- **PSA 4**: 2 sales, newest 2026-04-16 at $85
+- **PSA 2**: 2 sales, newest 2026-01-08 at $50
+- **PSA 1**: 2 sales, newest 2026-02-14 at $56
+- **CGC 10**: 2 sales, newest 2026-03-25 at $699
+- **CGC 9**: 1 sale, newest 2025-11-06 at $199
+- **CGC 8.5**: 7 sales, newest 2026-11-20 at $180
+- **CGC 8**: 4 sales, newest 2026-11-12 at $183
 - **CGC 7.5**: 2 sales, newest 2026-11-12 at $51
+- **SGC 10**: 3 sales, newest 2025-05-05 at $170
 
 ## 2012 Pokémon Black and White Boundaries Crossed Holo Blastoise #31
 `blastoise-boundaries-crossed-holo-31` · checked 2026-12-20 · https://alt.xyz/itm/a87eaf11-36e2-437c-a570-127e486fa2dd/sold
@@ -80351,17 +80357,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-10-07 at $625
 
 ## 2012 Pokémon Black and White Next Destinies Ultra Rare Shaymin Ex #94
-`shaymin-ex-next-destinies-94` · checked 2026-12-20 · https://alt.xyz/itm/0fc9c515-6d48-418b-b0e4-83152bf7f2b5/sold
+`shaymin-ex-next-destinies-94` · checked 2026-12-21 · https://alt.xyz/itm/0fc9c515-6d48-418b-b0e4-83152bf7f2b5/sold, https://alt.xyz/itm/9e2688d4-7230-4f8c-bc6b-94fb319f2c95/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-04 at $35,400
-- **PSA 9**: 5 sales, newest 2026-12-10 at $940
-- **PSA 8**: 1 sale, newest 2026-12-09 at $480
-- **PSA 7**: 4 sales, newest 2026-11-24 at $115
-- **PSA 6**: 2 sales, newest 2026-11-30 at $100
-- **PSA 3**: 1 sale, newest 2026-10-08 at $70
-- **PSA 1**: 1 sale, newest 2026-11-08 at $53
+- **PSA 10**: 9 sales, newest 2026-10-04 at $35,400
+- **PSA 9**: 16 sales, newest 2026-12-10 at $940
+- **PSA 8**: 16 sales, newest 2026-12-09 at $480
+- **PSA 7**: 15 sales, newest 2026-11-24 at $115
+- **PSA 6**: 6 sales, newest 2026-11-30 at $100
+- **PSA 5**: 2 sales, newest 2026-01-24 at $20
+- **PSA 4**: 1 sale, newest 2022-11-20 at $14
+- **PSA 3**: 2 sales, newest 2026-10-08 at $70
+- **PSA 1**: 3 sales, newest 2026-11-08 at $53
 - **CGC 10**: 1 sale, newest 2026-12-10 at $2,340
-- **CGC 8.5**: 4 sales, newest 2026-12-06 at $93
+- **CGC 9.5**: 1 sale, newest 2025-10-12 at $79
+- **CGC 9**: 4 sales, newest 2026-05-08 at $150
+- **CGC 8.5**: 9 sales, newest 2026-12-06 at $93
+- **CGC 8**: 4 sales, newest 2025-11-02 at $49
+- **CGC 5.5**: 2 sales, newest 2025-07-01 at $23
+- **CGC 6**: 2 sales, newest 2024-12-28 at $21
+- **CGC 6.5**: 2 sales, newest 2026-12-12 at $40
 - **CGC 7.5**: 1 sale, newest 2026-10-18 at $53
 - **SGC 9**: 1 sale, newest 2026-12-01 at $120
 
