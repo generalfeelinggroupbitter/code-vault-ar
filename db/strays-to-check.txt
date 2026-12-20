@@ -1709,3 +1709,6 @@ houndoom-call-of-legends-holo-10 | PSA 9 | $30 | 2025-03-03 | Alt-reported eBay 
 magmortar-call-of-legends-holo-16 | PSA 7 | $3 | 2023-10-24 | Alt-reported eBay (auction) | grade median $17 | OPEN
 pikachu-holo-115 | CGC 9 | $37 | 2024-03-08 | Alt-reported eBay (auction) | grade median $150 | OPEN
 pikachu-holo-115 | BGS 8.5 | $36 | 2023-07-31 | Alt-reported eBay (auction) | grade median $184 | OPEN
+mismagius-call-of-legends-28 | PSA 10 | $84 | 2026-04-17 | Alt-reported eBay (auction) | grade median $1,560 | OPEN
+mismagius-call-of-legends-28 | PSA 10 | $120 | 2025-09-18 | Alt-reported eBay (best offer) | grade median $1,560 | OPEN
+zoroark-cracked-ice-holo-71 | PSA 8 | $2 | 2024-05-04 | Alt-reported eBay (auction) | grade median $24 | OPEN

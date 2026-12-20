@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 405534 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 405561 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -74679,11 +74679,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-12-11 at $967
 
 ## 2011 Pokémon Black and White Cracked Ice Holo Zoroark #71
-`zoroark-cracked-ice-holo-71` · checked 2026-12-20 · https://alt.xyz/itm/3f5b6510-0b6e-4e2a-9ae4-145aec9de7b9/sold
+`zoroark-cracked-ice-holo-71` · checked 2026-12-20 · https://alt.xyz/itm/3f5b6510-0b6e-4e2a-9ae4-145aec9de7b9/sold, https://alt.xyz/itm/214ff828-d7c2-4779-a78c-1713084274c6/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-10 at $7,007
-- **PSA 9**: 6 sales, newest 2026-12-06 at $600
-- **PSA 8**: 3 sales, newest 2026-11-17 at $300
+- **PSA 10**: 11 sales, newest 2026-12-10 at $7,007
+- **PSA 9**: 14 sales, newest 2026-12-06 at $600
+- **PSA 8**: 10 sales, newest 2026-11-17 at $300
+- **PSA 7**: 1 sale, newest 2026-02-26 at $16
+- **CGC 10**: 1 sale, newest 2025-09-24 at $80
 
 ## 2011 Pokémon Black and White Dark Explorers Stage 2 Blister Cracked Ice Holo Krokorok #64
 `krokorok-dark-explorers-stage-2-blister-cracked-ice-holo-64` · checked 2026-12-20 · https://alt.xyz/itm/e37022bc-fc1c-4d13-891b-2c7ce273e707/sold
@@ -76009,9 +76011,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 1 sale, newest 2026-10-31 at $75
 
 ## 2011 Pokémon Call of Legends Mismagius #28
-`mismagius-call-of-legends-28` · checked 2026-12-20 · https://alt.xyz/itm/30d3005e-0bdf-4a42-8e1c-a7234e1daeda/sold
+`mismagius-call-of-legends-28` · checked 2026-12-20 · https://alt.xyz/itm/30d3005e-0bdf-4a42-8e1c-a7234e1daeda/sold, https://alt.xyz/itm/7f7cda50-e013-4fd7-855f-4edae5a99d3b/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-10 at $10,832
+- **PSA 10**: 4 sales, newest 2026-12-10 at $10,832
+- **PSA 9**: 1 sale, newest 2021-07-12 at $89
+- **PSA 8**: 2 sales, newest 2025-09-26 at $12
 
 ## 2011 Pokémon Call of Legends Prerelease Holo Snorlax #33
 `snorlax-call-of-legends-prerelease-holo-33` · checked 2026-12-20 · https://alt.xyz/itm/91850805-f32d-4a29-93f3-1d5e4d0bebf1/sold
