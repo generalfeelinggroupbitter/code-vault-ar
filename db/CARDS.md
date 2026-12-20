@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 421844 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 421887 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -79625,10 +79625,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2025-12-07 at $12
 
 ## 2012 Pokémon Black and White Boundaries Crossed Reverse Holo Psyduck #33
-`psyduck-boundaries-crossed-reverse-holo-33` · checked 2026-12-20 · https://alt.xyz/itm/bcfb97f0-e2f3-4a9e-af34-a002226372fd/sold
+`psyduck-boundaries-crossed-reverse-holo-33` · checked 2026-12-21 · https://alt.xyz/itm/bcfb97f0-e2f3-4a9e-af34-a002226372fd/sold, https://alt.xyz/itm/ee98cbd5-6abc-4975-8c5c-3b7586e7fd99/sold
 
-- **PSA 8**: 2 sales, newest 2026-10-18 at $1,050
+- **PSA 8**: 3 sales, newest 2026-10-18 at $1,050
 - **PSA 7**: 1 sale, newest 2026-10-16 at $260
+- **PSA 5**: 1 sale, newest 2026-04-15 at $80
+- **PSA 4**: 1 sale, newest 2026-08-18 at $150
+- **CGC 5.5**: 1 sale, newest 2026-11-08 at $25
 
 ## 2012 Pokémon Black and White Boundaries Crossed Reverse Holo Snorlax #109
 `snorlax-boundaries-crossed-reverse-holo-109` · checked 2026-12-21 · https://alt.xyz/itm/a810a2fa-f1ab-4692-a66a-a90d012c7e8f/sold, https://alt.xyz/itm/174ec708-6a62-4f1a-80a4-dd0718ca2f68/sold
@@ -80427,13 +80430,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 2 sales, newest 2025-09-03 at $34
 
 ## 2012 Pokémon Black and White Dragon Vault Holo Latios #10
-`latios-dragon-vault-holo-10` · checked 2026-12-20 · https://alt.xyz/itm/8f7a5875-112a-46ae-9871-dd219aebd267/sold
+`latios-dragon-vault-holo-10` · checked 2026-12-21 · https://alt.xyz/itm/8f7a5875-112a-46ae-9871-dd219aebd267/sold, https://alt.xyz/itm/62051529-d0ce-4757-8284-df2653325e54/sold
 
-- **PSA 9**: 3 sales, newest 2026-12-16 at $325
-- **PSA 8**: 2 sales, newest 2026-11-29 at $86
-- **PSA 7**: 2 sales, newest 2026-11-19 at $275
-- **CGC 9**: 1 sale, newest 2026-09-27 at $53
-- **BGS 8**: 1 sale, newest 2026-11-09 at $95
+- **PSA 9**: 11 sales, newest 2026-07-12 at $612
+- **PSA 8**: 14 sales, newest 2026-12-15 at $295
+- **PSA 7**: 4 sales, newest 2026-10-02 at $250
+- **PSA 6**: 4 sales, newest 2026-11-11 at $250
+- **PSA 5**: 2 sales, newest 2024-10-06 at $9
+- **PSA 4**: 1 sale, newest 2025-11-28 at $15
+- **PSA 1**: 1 sale, newest 2026-11-15 at $52
+- **CGC 8.5**: 1 sale, newest 2025-05-02 at $28
+- **CGC 8**: 4 sales, newest 2026-11-10 at $200
+- **CGC 7**: 1 sale, newest 2026-10-29 at $76
+- **BGS 8**: 1 sale, newest 2026-11-22 at $126
+- **CGC 7.5**: 1 sale, newest 2026-04-29 at $50
+- **CGC Authentic**: 2 sales, newest 2026-10-08 at $35
+- **PSA 7.5**: 1 sale, newest 2026-05-29 at $177
 
 ## 2012 Pokémon Black and White Dragon Vault Holo Rayquaza #11
 `rayquaza-dragon-vault-holo-11` · checked 2026-12-21 · https://alt.xyz/itm/bb6ba831-00c8-415c-ab5b-daae3aa125f1/sold, https://alt.xyz/itm/a7ae2136-a150-41c7-ae1a-ff92916bcc26/sold
