@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 421547 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 421569 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -80247,11 +80247,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-10-10 at $7,800
 
 ## 2012 Pokémon Black and White Dragon Blade Japanese 1st Edition Serperior #54
-`serperior-japanese-dragon-blade-1st-edition-54` · checked 2026-12-20 · https://alt.xyz/itm/9e580000-6f3d-43b4-b96c-a38cbb80a30b/sold
+`serperior-japanese-dragon-blade-1st-edition-54` · checked 2026-12-21 · https://alt.xyz/itm/9e580000-6f3d-43b4-b96c-a38cbb80a30b/sold, https://alt.xyz/itm/2d3a9053-053e-45ce-ac84-34fde5d90939/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-17 at $810
-- **PSA 9**: 1 sale, newest 2026-11-29 at $360
+- **PSA 10**: 16 sales, newest 2026-12-17 at $810
+- **PSA 9**: 3 sales, newest 2026-11-29 at $360
+- **PSA 8**: 1 sale, newest 2025-02-07 at $46
+- **PSA 7**: 2 sales, newest 2026-06-03 at $250
+- **PSA 6**: 2 sales, newest 2026-08-13 at $123
+- **PSA 2**: 1 sale, newest 2023-05-14 at $16
+- **CGC 10**: 1 sale, newest 2026-05-18 at $361
+- **CGC 9**: 1 sale, newest 2025-03-23 at $76
 - **BGS 10**: 1 sale, newest 2026-12-10 at $1,110
+- **BGS 9.5**: 1 sale, newest 2023-06-03 at $450
+- **CGC 7.5**: 1 sale, newest 2026-09-16 at $116
+- **CGC Pristine 10**: 2 sales, newest 2026-09-21 at $2,290
 
 ## 2012 Pokémon Black and White Dragon Blast Japanese 1st Edition Mew Ex #051
 `mew-ex-japanese-dragon-blast-1st-edition-51` · checked 2026-12-21 · https://alt.xyz/itm/1522fb2b-a996-4bd1-bab2-b649a48aeafb/sold, https://alt.xyz/itm/ea62a923-8c2c-41c9-bc76-902744914fa3/sold
