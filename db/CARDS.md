@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 421613 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 421683 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -80834,19 +80834,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-11-10 at $300
 
 ## 2012 Pokémon Black and White Next Destinies Kyurem Ex #96
-`kyurem-ex-next-destinies-96` · checked 2026-12-20 · https://alt.xyz/itm/47f8d0a8-50f8-4849-8569-3f20f12eb94f/sold
+`kyurem-ex-next-destinies-96` · checked 2026-12-21 · https://alt.xyz/itm/47f8d0a8-50f8-4849-8569-3f20f12eb94f/sold, https://alt.xyz/itm/d5ca94ad-10c9-40c8-b6c4-586b18de8baf/sold
 
-- **PSA 9**: 4 sales, newest 2026-12-10 at $1,201
-- **PSA 8**: 10 sales, newest 2026-11-26 at $468
-- **PSA 7**: 7 sales, newest 2026-11-29 at $209
-- **PSA 6**: 2 sales, newest 2026-11-08 at $170
-- **PSA 5**: 1 sale, newest 2026-10-07 at $150
-- **PSA 3**: 1 sale, newest 2026-10-25 at $127
-- **PSA 1**: 3 sales, newest 2026-11-13 at $85
-- **CGC 9**: 2 sales, newest 2026-10-12 at $750
-- **CGC 8.5**: 1 sale, newest 2026-11-12 at $183
-- **CGC 8**: 3 sales, newest 2026-11-16 at $168
+- **PSA 10**: 11 sales, newest 2026-08-02 at $18,000
+- **PSA 9**: 16 sales, newest 2026-12-10 at $1,201
+- **PSA 8**: 15 sales, newest 2026-11-26 at $468
+- **PSA 7**: 14 sales, newest 2026-11-29 at $209
+- **PSA 6**: 9 sales, newest 2026-11-08 at $170
+- **PSA 5**: 4 sales, newest 2026-10-07 at $150
+- **PSA 4**: 3 sales, newest 2026-08-30 at $78
+- **PSA 3**: 2 sales, newest 2026-10-25 at $127
+- **PSA 2**: 2 sales, newest 2026-07-05 at $31
+- **PSA 1**: 5 sales, newest 2026-11-13 at $85
+- **CGC 9.5**: 1 sale, newest 2024-09-23 at $70
+- **CGC 9**: 6 sales, newest 2026-10-12 at $750
+- **CGC 8.5**: 4 sales, newest 2026-11-12 at $183
+- **CGC 8**: 4 sales, newest 2026-11-16 at $168
+- **BGS 9**: 1 sale, newest 2025-01-26 at $108
+- **BGS 7**: 1 sale, newest 2026-05-10 at $115
+- **CGC 2.5**: 1 sale, newest 2026-12-13 at $30
+- **CGC 4.5**: 1 sale, newest 2025-10-06 at $25
+- **CGC 5.5**: 1 sale, newest 2024-09-15 at $16
 - **CGC 6.5**: 1 sale, newest 2026-11-11 at $76
+- **CGC 7.5**: 2 sales, newest 2026-09-08 at $130
+- **CGC Authentic**: 1 sale, newest 2025-08-31 at $37
 - **PSA 8.5**: 1 sale, newest 2026-11-29 at $559
 
 ## 2012 Pokémon Black and White Next Destinies Mewtwo Ex #54
