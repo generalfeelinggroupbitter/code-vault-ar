@@ -10615,3 +10615,5 @@ thundurus-emerging-powers-holo-97 | ONEREAD-DONE | 2026-12-20 | replaced 41 sale
 zoroark-holo-71 | ONEREAD-DONE | 2026-12-20 | replaced 18 sales (last 12 months + Alt's span per grade) with 37 from Alt; pop 23 grades
 mewtwo-ex-japanese-psycho-drive-55 | ONEREAD-DONE | 2026-12-20 | replaced 8 sales (last 12 months + Alt's span per grade) with 30 from Alt; pop 15 grades
 magmortar-call-of-legends-reverse-holo-16 | ONEREAD-DONE | 2026-12-20 | replaced 2 sales (last 12 months + Alt's span per grade) with 28 from Alt; pop 13 grades
+pikachu-japanese-promo-holo-108 | ONEREAD-DONE | 2026-12-20 | replaced 13 sales (last 12 months + Alt's span per grade) with 55 from Alt; pop 28 grades
+meowth-noble-victories-holo-102 | ONEREAD-DONE | 2026-12-20 | replaced 25 sales (last 12 months + Alt's span per grade) with 93 from Alt; pop 30 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 406592 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 406702 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -75066,17 +75066,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6**: 1 sale, newest 2025-08-10 at $7
 
 ## 2011 Pokémon Black and White Noble Victories Holo Meowth #102
-`meowth-noble-victories-holo-102` · checked 2026-12-20 · https://alt.xyz/itm/1253e90a-2d15-41af-b2cf-fd773fe3d8e7/sold
+`meowth-noble-victories-holo-102` · checked 2026-12-20 · https://alt.xyz/itm/1253e90a-2d15-41af-b2cf-fd773fe3d8e7/sold, https://alt.xyz/itm/3f23c4ac-35e0-4671-acd9-aa6083566fae/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-15 at $3,960
-- **PSA 9**: 6 sales, newest 2026-11-28 at $455
-- **PSA 8**: 9 sales, newest 2026-10-06 at $189
-- **PSA 7**: 1 sale, newest 2026-10-11 at $224
-- **PSA 5**: 1 sale, newest 2026-11-27 at $66
-- **CGC 8.5**: 1 sale, newest 2026-10-21 at $200
+- **PSA 10**: 15 sales, newest 2026-11-15 at $3,960
+- **PSA 9**: 12 sales, newest 2026-11-28 at $455
+- **PSA 8**: 15 sales, newest 2026-10-06 at $250
+- **PSA 7**: 14 sales, newest 2026-10-11 at $224
+- **PSA 6**: 3 sales, newest 2026-03-14 at $71
+- **PSA 5**: 2 sales, newest 2026-11-27 at $66
+- **PSA 4**: 1 sale, newest 2026-06-25 at $50
+- **CGC 10**: 2 sales, newest 2025-06-10 at $269
+- **CGC 9.5**: 2 sales, newest 2024-12-31 at $110
+- **CGC 9**: 4 sales, newest 2026-06-08 at $250
+- **CGC 8.5**: 7 sales, newest 2026-10-21 at $200
+- **CGC 8**: 1 sale, newest 2025-10-31 at $50
 - **CGC 7**: 1 sale, newest 2026-09-27 at $80
+- **BGS 9**: 2 sales, newest 2022-06-26 at $56
 - **BGS 8.5**: 1 sale, newest 2026-11-29 at $149
-- **CGC 6.5**: 1 sale, newest 2026-09-30 at $52
+- **CGC 4.5**: 1 sale, newest 2023-11-18 at $18
+- **CGC 5**: 1 sale, newest 2026-12-06 at $44
+- **CGC 6.5**: 2 sales, newest 2026-09-30 at $52
+- **CGC 7.5**: 1 sale, newest 2026-07-26 at $53
+- **CGC Authentic**: 1 sale, newest 2026-03-20 at $210
+- **PSA Authentic**: 5 sales, newest 2026-04-10 at $187
 
 ## 2011 Pokémon Black and White Noble Victories Holo Victini #98
 `victini-noble-victories-holo-98` · checked 2026-12-20 · https://alt.xyz/itm/9b2251e6-867a-494c-8967-fe3a87702ef0/sold, https://alt.xyz/itm/b3396236-7420-41d5-a0d7-94a8b49e2592/sold
@@ -75150,12 +75162,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 3 sales, newest 2026-10-11 at $360
 
 ## 2011 Pokémon Black and White Promo Japanese Beginning Set Holo Pikachu #108
-`pikachu-japanese-promo-holo-108` · checked 2026-12-20 · https://alt.xyz/itm/a3198fb5-d6cb-4a0b-8249-ca090185e25b/sold
+`pikachu-japanese-promo-holo-108` · checked 2026-12-20 · https://alt.xyz/itm/a3198fb5-d6cb-4a0b-8249-ca090185e25b/sold, https://alt.xyz/itm/3a9e61f3-d910-413e-8fbd-26d819e75b19/sold
 
-- **PSA 10**: 8 sales, newest 2026-11-16 at $3,160
-- **PSA 8**: 2 sales, newest 2026-10-06 at $338
-- **PSA 7**: 1 sale, newest 2026-12-10 at $176
-- **PSA 6**: 2 sales, newest 2026-12-18 at $151
+- **PSA 10**: 15 sales, newest 2026-11-16 at $3,160
+- **PSA 9**: 13 sales, newest 2026-05-17 at $210
+- **PSA 8**: 7 sales, newest 2026-10-06 at $338
+- **PSA 7**: 3 sales, newest 2026-12-10 at $176
+- **PSA 6**: 6 sales, newest 2026-12-18 at $151
+- **PSA 4**: 2 sales, newest 2026-09-06 at $83
+- **PSA 1**: 2 sales, newest 2026-08-05 at $125
+- **CGC 10**: 1 sale, newest 2025-12-15 at $440
+- **BGS 9**: 1 sale, newest 2024-01-23 at $164
+- **BGS 8.5**: 1 sale, newest 2025-03-27 at $103
+- **CGC 2.5**: 1 sale, newest 2023-12-31 at $17
+- **CGC 5**: 1 sale, newest 2024-09-18 at $12
+- **CGC 6**: 1 sale, newest 2026-03-15 at $58
+- **Factory Sealed**: 1 sale, newest 2026-12-11 at $40
 
 ## 2011 Pokémon Black and White Promo Japanese Corocoro Magazine Battle City #107BWP
 `battle-city-japanese-promo-107` · checked 2026-12-20 · https://alt.xyz/itm/65607d44-2a44-46ee-bb9e-809662f1b0ed/sold
