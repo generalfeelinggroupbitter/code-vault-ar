@@ -10682,3 +10682,5 @@ tepig-15 | ONEREAD-DONE | 2026-12-20 | replaced 3 sales (last 12 months + Alt's 
 tropical-beach-star-world-championships-promo-bw50 | ONEREAD-DONE | 2026-12-20 | replaced 2 sales (last 12 months + Alt's span per grade) with 22 from Alt; pop 9 grades
 emboar-japanese-hail-blizzard-bw3-blue-1st-edition-56 | ONEREAD-DONE | 2026-12-20 | replaced 5 sales (last 12 months + Alt's span per grade) with 35 from Alt; pop 19 grades
 snorlax-call-of-legends-reverse-holo-33 | ONEREAD-DONE | 2026-12-20 | replaced 30 sales (last 12 months + Alt's span per grade) with 86 from Alt; pop 23 grades
+professor-elms-training-method-call-of-legends-reverse-holo-82 | ONEREAD-DONE | 2026-12-20 | replaced 2 sales (last 12 months + Alt's span per grade) with 17 from Alt; pop 11 grades
+tropical-beach-star-french-promo-bw28 | ONEREAD-DONE | 2026-12-20 | replaced 2 sales (last 12 months + Alt's span per grade) with 11 from Alt; pop 11 grades

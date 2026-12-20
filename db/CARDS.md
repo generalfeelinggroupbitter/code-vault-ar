@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 408909 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 408933 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -74702,10 +74702,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG 4**: 1 sale, newest 2026-04-23 at $41
 
 ## 2011 Pokémon Black and White Black Star Promos French Tropical Beach #BW28
-`tropical-beach-star-french-promo-bw28` · checked 2026-12-20 · https://alt.xyz/itm/8dcec6fd-23eb-401a-84e6-7878726645cf/sold
+`tropical-beach-star-french-promo-bw28` · checked 2026-12-20 · https://alt.xyz/itm/8dcec6fd-23eb-401a-84e6-7878726645cf/sold, https://alt.xyz/itm/bc30465b-2af1-4bf4-82f4-b23571a516c7/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-05 at $1,125
-- **CGC 8.5**: 1 sale, newest 2026-12-04 at $249
+- **PSA 9**: 3 sales, newest 2026-10-05 at $1,125
+- **PSA 8**: 2 sales, newest 2025-05-22 at $123
+- **PSA 7**: 1 sale, newest 2026-06-23 at $215
+- **CGC 9**: 1 sale, newest 2025-09-06 at $202
+- **CGC 8.5**: 3 sales, newest 2026-12-04 at $249
+- **CGC 8**: 1 sale, newest 2024-06-30 at $90
 
 ## 2011 Pokémon Black and White Black Star Promos Holo Tepig #BW02
 `tepig-star-promo-holo-bw02` · checked 2026-12-20 · https://alt.xyz/itm/3eeb7a9f-a23c-4bbf-8320-cb9cf9c9a9eb/sold
@@ -76497,9 +76501,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 2 sales, newest 2026-11-01 at $168
 
 ## 2011 Pokémon Call of Legends Reverse Foil Professor Elm's Training Method #82
-`professor-elms-training-method-call-of-legends-reverse-holo-82` · checked 2026-12-20 · https://alt.xyz/itm/517aa283-04ab-45b2-bca3-b929da1b8e9f/sold
+`professor-elms-training-method-call-of-legends-reverse-holo-82` · checked 2026-12-20 · https://alt.xyz/itm/517aa283-04ab-45b2-bca3-b929da1b8e9f/sold, https://alt.xyz/itm/a10022da-227d-4152-b0e5-f34edd1fa919/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-02 at $1,200
+- **PSA 10**: 9 sales, newest 2026-12-02 at $1,200
+- **PSA 9**: 5 sales, newest 2025-12-31 at $40
+- **PSA 7**: 1 sale, newest 2026-01-04 at $10
+- **CGC 9**: 1 sale, newest 2026-03-22 at $8
+- **CGC 8.5**: 1 sale, newest 2024-01-25 at $24
 
 ## 2011 Pokémon Call of Legends Reverse Foil Tangrowth #34
 `tangrowth-call-of-legends-reverse-holo-34` · checked 2026-12-20 · https://alt.xyz/itm/38db7b46-a19e-4a68-b983-93cc4304194e/sold, https://alt.xyz/itm/d81a246c-38fb-43a9-bf94-11516b0512a4/sold
