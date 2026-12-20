@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 416775 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 416871 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -78936,11 +78936,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 1 sale, newest 2026-11-08 at $100
 
 ## 2012 Pokémon Black & White Boundaries Crossed Holo Electivire #54
-`electivire-boundaries-crossed-holo-54` · checked 2026-12-20 · https://alt.xyz/itm/4ceb97c4-e123-4de9-8aa2-0efbfec0d71f/sold
+`electivire-boundaries-crossed-holo-54` · checked 2026-12-21 · https://alt.xyz/itm/4ceb97c4-e123-4de9-8aa2-0efbfec0d71f/sold, https://alt.xyz/itm/81a46057-c706-4bb2-8fbf-ecd11f941075/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-19 at $8,700
-- **PSA 8**: 1 sale, newest 2026-10-30 at $53
-- **CGC 10**: 1 sale, newest 2026-10-09 at $300
+- **PSA 10**: 3 sales, newest 2026-11-19 at $8,700
+- **PSA 9**: 12 sales, newest 2026-07-12 at $69
+- **PSA 8**: 6 sales, newest 2026-11-01 at $36
+- **PSA 6**: 1 sale, newest 2026-11-01 at $4
+- **CGC 10**: 2 sales, newest 2026-10-09 at $300
+- **CGC 9**: 4 sales, newest 2026-04-22 at $18
+- **BGS 8**: 1 sale, newest 2022-07-25 at $13
+- **CGC 7.5**: 1 sale, newest 2025-04-23 at $14
 
 ## 2012 Pokémon Black & White Dark Explorers 3rd Place Pokémon League Scyther-Holo #4
 `scyther-holo-dark-explorers-holo-4` · checked 2026-12-20 · https://alt.xyz/itm/e0085a77-6127-4bf1-af3d-53c5d648704e/sold
@@ -82072,20 +82077,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8**: 1 sale, newest 2026-12-09 at $530
 
 ## 2012 Pokémon Team Plasma Battle Gift Set Japanese Giratina #002
-`giratina-japanese-team-plasma-battle-gift-set-2` · checked 2026-12-20 · https://alt.xyz/itm/e160057e-2715-44c9-936d-9b56c9b17314/sold
+`giratina-japanese-team-plasma-battle-gift-set-2` · checked 2026-12-21 · https://alt.xyz/itm/e160057e-2715-44c9-936d-9b56c9b17314/sold, https://alt.xyz/itm/cbc607ad-98f3-42b8-92bc-702e862a744f/sold
 
 - **PSA 10**: 14 sales, newest 2026-12-16 at $5,000
-- **PSA 9**: 5 sales, newest 2026-11-25 at $748
-- **PSA 8**: 7 sales, newest 2026-12-18 at $406
-- **PSA 7**: 1 sale, newest 2026-11-29 at $320
-- **PSA 5**: 2 sales, newest 2026-10-11 at $210
-- **PSA 4**: 1 sale, newest 2026-10-27 at $250
-- **PSA 3**: 3 sales, newest 2026-11-28 at $152
-- **PSA 1**: 3 sales, newest 2026-10-28 at $140
-- **CGC 10**: 1 sale, newest 2026-11-04 at $1,575
-- **CGC 8.5**: 1 sale, newest 2026-10-24 at $550
+- **PSA 9**: 13 sales, newest 2026-12-19 at $506
+- **PSA 8**: 14 sales, newest 2026-12-18 at $406
+- **PSA 7**: 14 sales, newest 2026-11-29 at $320
+- **PSA 6**: 3 sales, newest 2026-05-25 at $190
+- **PSA 5**: 4 sales, newest 2026-10-11 at $210
+- **PSA 4**: 4 sales, newest 2026-10-27 at $250
+- **PSA 3**: 4 sales, newest 2026-11-28 at $152
+- **PSA 2**: 1 sale, newest 2026-05-30 at $150
+- **PSA 1**: 15 sales, newest 2026-10-28 at $140
+- **CGC 10**: 2 sales, newest 2026-11-04 at $1,575
+- **CGC 9**: 2 sales, newest 2026-07-03 at $350
+- **CGC 8.5**: 3 sales, newest 2026-10-24 at $550
 - **CGC 8**: 1 sale, newest 2026-11-29 at $372
-- **BGS 9.5**: 1 sale, newest 2026-10-18 at $2,225
+- **CGC 7**: 2 sales, newest 2024-07-14 at $25
+- **BGS 9.5**: 3 sales, newest 2026-10-18 at $2,225
+- **BGS 8**: 1 sale, newest 2026-02-02 at $156
+- **CGC 3**: 1 sale, newest 2025-12-02 at $23
+- **CGC 4**: 2 sales, newest 2025-12-02 at $27
+- **CGC 4.5**: 2 sales, newest 2025-12-03 at $31
+- **CGC 5**: 1 sale, newest 2024-10-31 at $9
+- **CGC 6.5**: 1 sale, newest 2024-06-16 at $28
+- **CGC Authentic**: 1 sale, newest 2026-12-06 at $89
+- **CGC Pristine 10**: 1 sale, newest 2026-11-01 at $7,500
 
 ## 2012 Pokémon Thunder Knuckle 1st Edition Japanese Beldum #25
 `beldum-japanese-thunder-knuckle-1st-edition-25` · checked 2026-12-20 · https://alt.xyz/itm/38102cd7-31e6-45e0-82fb-2ccf7e51a7d9/sold
