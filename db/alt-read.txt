@@ -10625,3 +10625,5 @@ houndour-call-of-legends-reverse-holo-59 | ONEREAD-DONE | 2026-12-20 | replaced 
 tropical-beach-star-promo-bw28 | ONEREAD-DONE | 2026-12-20 | replaced 2 sales (last 12 months + Alt's span per grade) with 11 from Alt; pop 7 grades
 zoroark-star-promo-holo-bw19 | ONEREAD-DONE | 2026-12-20 | replaced 4 sales (last 12 months + Alt's span per grade) with 38 from Alt; pop 8 grades
 espeon-star-promo-bw92 | ONEREAD-DONE | 2026-12-20 | replaced 49 sales (last 12 months + Alt's span per grade) with 129 from Alt; pop 32 grades
+reuniclus-57 | ONEREAD-DONE | 2026-12-20 | replaced 9 sales (last 12 months + Alt's span per grade) with 69 from Alt; pop 21 grades
+sandile-cracked-ice-holo-63 | ONEREAD-DONE | 2026-12-20 | replaced 4 sales (last 12 months + Alt's span per grade) with 20 from Alt; pop 13 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 407031 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 407107 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -74472,12 +74472,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-11-18 at $160
 
 ## 2011 Pokémon Black & White Reuniclus #57
-`reuniclus-57` · checked 2026-12-20 · https://alt.xyz/itm/7c4614a1-0c39-4e79-ac9a-797d16851f76/sold
+`reuniclus-57` · checked 2026-12-20 · https://alt.xyz/itm/7c4614a1-0c39-4e79-ac9a-797d16851f76/sold, https://alt.xyz/itm/17f7e0d7-59d4-4640-af2f-30b5e1046cdc/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-29 at $3,960
-- **PSA 9**: 5 sales, newest 2026-11-27 at $440
-- **PSA 8**: 2 sales, newest 2026-11-22 at $108
-- **PSA 7**: 1 sale, newest 2026-11-06 at $50
+- **PSA 10**: 15 sales, newest 2026-11-29 at $3,960
+- **PSA 9**: 15 sales, newest 2026-11-27 at $440
+- **PSA 8**: 14 sales, newest 2026-11-22 at $110
+- **PSA 7**: 2 sales, newest 2026-11-06 at $50
+- **CGC 9.5**: 4 sales, newest 2025-10-05 at $18
+- **CGC 9**: 9 sales, newest 2026-09-02 at $19
+- **CGC 8.5**: 5 sales, newest 2026-09-02 at $19
+- **CGC 8**: 1 sale, newest 2026-02-22 at $7
+- **CGC Authentic**: 2 sales, newest 2026-07-05 at $6
+- **CGC Pristine 10**: 2 sales, newest 2026-10-07 at $1,136
 
 ## 2011 Pokémon Black and White Black Star Promo Holo Glaceon #BW90
 `glaceon-star-promo-holo-bw90` · checked 2026-12-20 · https://alt.xyz/itm/1e3af2b0-36c9-4d93-8a7b-2d166e8c07f5/sold, https://alt.xyz/itm/c8f5c231-2952-4d3c-bdcc-b212390bd276/sold
@@ -74847,11 +74853,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 3 sales, newest 2026-12-03 at $99
 
 ## 2011 Pokémon Black and White Holo Cracked Ice Sandile #63
-`sandile-cracked-ice-holo-63` · checked 2026-12-20 · https://alt.xyz/itm/d366fe76-a5fd-46bf-9cdc-d899cb521bc9/sold
+`sandile-cracked-ice-holo-63` · checked 2026-12-20 · https://alt.xyz/itm/d366fe76-a5fd-46bf-9cdc-d899cb521bc9/sold, https://alt.xyz/itm/1862d495-c54e-4c1b-9121-9b35d4235922/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-29 at $3,930
-- **PSA 9**: 1 sale, newest 2026-10-05 at $175
+- **PSA 10**: 2 sales, newest 2026-11-29 at $3,930
+- **PSA 9**: 5 sales, newest 2026-10-05 at $175
+- **PSA 8**: 4 sales, newest 2026-08-07 at $31
+- **PSA 7**: 2 sales, newest 2026-10-21 at $45
+- **PSA 6**: 2 sales, newest 2025-01-28 at $11
 - **CGC 10**: 2 sales, newest 2026-10-15 at $173
+- **CGC 9.5**: 1 sale, newest 2026-09-20 at $12
+- **CGC 8.5**: 2 sales, newest 2026-11-06 at $14
 
 ## 2011 Pokémon Black and White Holo Emboar #20
 `emboar-holo-20` · checked 2026-12-20 · https://alt.xyz/itm/c997f59a-4532-44c3-9e39-d5d77d350fc8/sold

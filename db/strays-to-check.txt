@@ -1751,3 +1751,5 @@ espeon-star-promo-bw92 | PSA 9 | $186 | 2025-12-18 | Alt-reported eBay (auction)
 espeon-star-promo-bw92 | PSA 9 | $193 | 2025-09-28 | Alt-reported eBay (auction) | grade median $2,382 | OPEN
 espeon-star-promo-bw92 | PSA 9 | $200 | 2025-07-20 | Alt-reported eBay (auction) | grade median $2,382 | OPEN
 espeon-star-promo-bw92 | PSA 10 | $1,125 | 2021-09-03 | Alt-reported eBay (auction) | grade median $24,504 | OPEN
+reuniclus-57 | PSA 8 | $3 | 2026-03-14 | Alt-reported eBay (auction) | grade median $18 | OPEN
+reuniclus-57 | PSA 8 | $2 | 2024-06-23 | Alt-reported eBay (auction) | grade median $18 | OPEN
