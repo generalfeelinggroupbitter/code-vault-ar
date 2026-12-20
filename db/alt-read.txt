@@ -10797,3 +10797,5 @@ darmanitan-promo-staff-prerelease-25 | ONEREAD-DONE | 2026-12-21 | replaced 3 sa
 hydreigon-japanese-1st-edition-52 | ONEREAD-DONE | 2026-12-21 | replaced 4 sales (last 12 months + Alt's span per grade) with 46 from Alt; pop 18 grades
 totodile-call-of-legends-reverse-holo-74 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 8 from Alt; pop 11 grades
 victory-cup-promo-bw30 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 51 from Alt; pop 17 grades
+bisharp-holo-japanese-hail-blizzard-1st-edition-holo-42 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 12 from Alt; pop 4 grades
+torchic-japanese-dark-rush-1st-edition-10 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 30 from Alt; pop 11 grades

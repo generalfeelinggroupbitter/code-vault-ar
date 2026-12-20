@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 411846 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 411884 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -75014,9 +75014,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2026-09-13 at $18
 
 ## 2011 Pokémon Black and White Dark Rush Japanese 1st Edition Torchic #10
-`torchic-japanese-dark-rush-1st-edition-10` · checked 2026-12-20 · https://alt.xyz/itm/422e3e76-8ee6-4fb5-a880-a039725c14eb/sold
+`torchic-japanese-dark-rush-1st-edition-10` · checked 2026-12-21 · https://alt.xyz/itm/422e3e76-8ee6-4fb5-a880-a039725c14eb/sold, https://alt.xyz/itm/8dca087e-cd49-427b-81ed-80456aa4ed2e/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-30 at $200
+- **PSA 10**: 10 sales, newest 2026-10-30 at $200
+- **PSA 9**: 6 sales, newest 2026-10-24 at $40
+- **PSA 8**: 3 sales, newest 2026-11-13 at $16
+- **CGC 10**: 5 sales, newest 2026-04-14 at $20
+- **CGC 9.5**: 1 sale, newest 2024-09-29 at $10
+- **CGC 9**: 2 sales, newest 2025-12-08 at $13
+- **CGC 8.5**: 1 sale, newest 2026-11-01 at $11
+- **CGC Authentic**: 1 sale, newest 2026-03-22 at $7
+- **CGC Pristine 10**: 1 sale, newest 2026-08-17 at $350
 
 ## 2011 Pokémon Black and White Dark Rush Japanese 1st Edition Umbreon #042
 `umbreon-japanese-dark-rush-1st-edition-42` · checked 2026-12-20 · https://alt.xyz/itm/6c656f61-3c78-4db2-a0ad-f9e14947d686/sold, https://alt.xyz/itm/4dca2370-6964-493d-af02-29a675729e2c/sold
@@ -77772,9 +77780,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 1 sale, newest 2023-04-11 at $22
 
 ## 2011 Pokémon Japanese Black & White Hail Blizzard 1st Edition Bisharp-Holo #42
-`bisharp-holo-japanese-hail-blizzard-1st-edition-holo-42` · checked 2026-12-20 · https://alt.xyz/itm/de29d1b6-fe3c-4fb5-9d2b-1a01c71b0bbd/sold
+`bisharp-holo-japanese-hail-blizzard-1st-edition-holo-42` · checked 2026-12-21 · https://alt.xyz/itm/de29d1b6-fe3c-4fb5-9d2b-1a01c71b0bbd/sold, https://alt.xyz/itm/16b6b1c4-4869-49e8-a54f-dbb4c8ec1c01/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-29 at $250
+- **PSA 10**: 10 sales, newest 2026-10-29 at $250
+- **PSA 9**: 2 sales, newest 2026-07-21 at $30
 
 ## 2011 Pokémon Japanese Black & White Hail Blizzard 1st Edition Gardevoir #28
 `gardevoir-japanese-hail-blizzard-1st-edition-28` · checked 2026-12-20 · https://alt.xyz/itm/4c909eb7-c303-42f3-aca2-71b94362e610/sold, https://alt.xyz/itm/9a63c079-3992-4ee2-917b-a5a0049404b7/sold
