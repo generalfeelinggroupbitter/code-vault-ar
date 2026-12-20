@@ -10876,3 +10876,5 @@ ho-oh-ex-dragons-exalted-holo-119 | ONEREAD-DONE | 2026-12-21 | replaced 35 sale
 celebi-ex-boundaries-crossed-holo-141 | ONEREAD-DONE | 2026-12-21 | replaced 32 sales (last 12 months + Alt's span per grade) with 105 from Alt; pop 29 grades
 raikou-ex-dark-explorers-105 | ONEREAD-DONE | 2026-12-21 | replaced 30 sales (last 12 months + Alt's span per grade) with 98 from Alt; pop 28 grades
 bulbasaur-dark-explorers-reverse-holo-1 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 15 from Alt; pop 15 grades
+rayquaza-ex-promo-holo-bw47 | ONEREAD-DONE | 2026-12-21 | replaced 22 sales (last 12 months + Alt's span per grade) with 107 from Alt; pop 36 grades
+dragonite-dragon-vault-holo-5 | ONEREAD-DONE | 2026-12-21 | replaced 41 sales (last 12 months + Alt's span per grade) with 143 from Alt; pop 32 grades
