@@ -1866,3 +1866,5 @@ articuno-ex-plasma-storm-holo-132 | PSA 6 | $30 | 2023-11-21 | Alt-reported eBay
 articuno-ex-plasma-storm-holo-132 | CGC 8.5 | $63 | 2023-09-11 | Alt-reported eBay (auction) | grade median $273 | OPEN
 articuno-ex-plasma-storm-holo-132 | PSA 5 | $26 | 2023-08-16 | Alt-reported eBay (auction) | grade median $215 | OPEN
 darkrai-ex-dark-explorers-holo-107 | PSA 6 | $23 | 2022-01-30 | Alt-reported eBay (auction) | grade median $368 | OPEN
+celebi-ex-boundaries-crossed-holo-141 | CGC 8 | $30 | 2024-11-03 | Alt-reported eBay (auction) | grade median $122 | OPEN
+celebi-ex-boundaries-crossed-holo-141 | PSA 6 | $12 | 2024-09-29 | Alt-reported eBay (auction) | grade median $135 | OPEN

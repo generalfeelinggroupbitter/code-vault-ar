@@ -10872,3 +10872,5 @@ lugia-ex-plasma-storm-holo-108 | ONEREAD-DONE | 2026-12-21 | replaced 27 sales (
 groudon-ex-dark-explorers-106 | ONEREAD-DONE | 2026-12-21 | replaced 36 sales (last 12 months + Alt's span per grade) with 102 from Alt; pop 24 grades
 articuno-ex-plasma-storm-holo-132 | ONEREAD-DONE | 2026-12-21 | replaced 58 sales (last 12 months + Alt's span per grade) with 145 from Alt; pop 31 grades
 darkrai-ex-dark-explorers-holo-107 | ONEREAD-DONE | 2026-12-21 | replaced 29 sales (last 12 months + Alt's span per grade) with 107 from Alt; pop 31 grades
+ho-oh-ex-dragons-exalted-holo-119 | ONEREAD-DONE | 2026-12-21 | replaced 35 sales (last 12 months + Alt's span per grade) with 110 from Alt; pop 30 grades
+celebi-ex-boundaries-crossed-holo-141 | ONEREAD-DONE | 2026-12-21 | replaced 32 sales (last 12 months + Alt's span per grade) with 105 from Alt; pop 29 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 414074 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 414222 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -79159,19 +79159,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 1 sale, newest 2026-11-01 at $50
 
 ## 2012 Pokémon Black and White Boundaries Crossed Holo Celebi Ex #141
-`celebi-ex-boundaries-crossed-holo-141` · checked 2026-12-20 · https://alt.xyz/itm/e5fa9408-ce1b-4329-868a-9a692a2663ce/sold
+`celebi-ex-boundaries-crossed-holo-141` · checked 2026-12-21 · https://alt.xyz/itm/e5fa9408-ce1b-4329-868a-9a692a2663ce/sold, https://alt.xyz/itm/02efeac3-31aa-4b44-b54e-7d7ba699a627/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-29 at $55,500
-- **PSA 9**: 6 sales, newest 2026-12-09 at $1,525
-- **PSA 8**: 3 sales, newest 2026-12-16 at $500
-- **PSA 7**: 6 sales, newest 2026-11-30 at $395
-- **PSA 6**: 5 sales, newest 2026-11-03 at $135
-- **PSA 5**: 2 sales, newest 2026-11-27 at $140
-- **PSA 1**: 1 sale, newest 2026-09-28 at $100
-- **CGC 8.5**: 2 sales, newest 2026-11-12 at $224
+- **PSA 10**: 13 sales, newest 2026-10-29 at $55,500
+- **PSA 9**: 15 sales, newest 2026-12-09 at $1,525
+- **PSA 8**: 15 sales, newest 2026-12-16 at $500
+- **PSA 7**: 14 sales, newest 2026-11-30 at $395
+- **PSA 6**: 11 sales, newest 2026-11-03 at $135
+- **PSA 5**: 7 sales, newest 2026-11-27 at $140
+- **PSA 1**: 6 sales, newest 2026-09-28 at $100
+- **CGC 9**: 4 sales, newest 2026-04-12 at $138
+- **CGC 8.5**: 6 sales, newest 2026-11-12 at $224
+- **CGC 8**: 4 sales, newest 2026-01-19 at $250
 - **BGS 7.5**: 1 sale, newest 2026-12-18 at $99
-- **CGC 7.5**: 4 sales, newest 2026-12-13 at $96
+- **CGC 6.5**: 1 sale, newest 2025-02-07 at $29
+- **CGC 7.5**: 6 sales, newest 2026-12-13 at $96
 - **PSA 8.5**: 1 sale, newest 2026-09-28 at $500
+- **SGC 6**: 1 sale, newest 2025-03-23 at $30
 
 ## 2012 Pokémon Black and White Boundaries Crossed Holo Charizard #20
 `charizard-boundaries-crossed-holo-20` · checked 2026-12-20 · https://alt.xyz/itm/fcad512f-1895-4d4e-b340-7809877d03f4/sold
@@ -79930,17 +79934,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-10-29 at $101
 
 ## 2012 Pokémon Black and White Dragons Exalted Holo Ho-Oh Ex #119
-`ho-oh-ex-dragons-exalted-holo-119` · checked 2026-12-20 · https://alt.xyz/itm/b5d98a95-b45b-45e9-9e2b-0636d59588b9/sold
+`ho-oh-ex-dragons-exalted-holo-119` · checked 2026-12-21 · https://alt.xyz/itm/b5d98a95-b45b-45e9-9e2b-0636d59588b9/sold, https://alt.xyz/itm/cba2a440-77d9-4d71-9bf4-e5324f0ab2ad/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-23 at $35,000
-- **PSA 9**: 7 sales, newest 2026-12-07 at $1,125
-- **PSA 8**: 8 sales, newest 2026-12-03 at $655
-- **PSA 7**: 8 sales, newest 2026-12-06 at $209
-- **PSA 6**: 2 sales, newest 2026-11-28 at $210
-- **PSA 2**: 1 sale, newest 2026-12-10 at $99
-- **PSA 1**: 2 sales, newest 2026-11-08 at $96
-- **CGC 8.5**: 2 sales, newest 2026-11-01 at $265
+- **PSA 10**: 16 sales, newest 2026-11-23 at $35,000
+- **PSA 9**: 14 sales, newest 2026-12-07 at $1,125
+- **PSA 8**: 16 sales, newest 2026-12-03 at $655
+- **PSA 7**: 14 sales, newest 2026-12-06 at $209
+- **PSA 6**: 10 sales, newest 2026-11-28 at $210
+- **PSA 5**: 3 sales, newest 2026-06-24 at $150
+- **PSA 4**: 4 sales, newest 2026-09-19 at $120
+- **PSA 3**: 1 sale, newest 2026-06-21 at $84
+- **PSA 2**: 2 sales, newest 2026-12-10 at $99
+- **PSA 1**: 8 sales, newest 2026-12-19 at $150
+- **CGC 10**: 1 sale, newest 2025-11-29 at $425
+- **CGC 9**: 2 sales, newest 2026-04-23 at $320
+- **CGC 8.5**: 9 sales, newest 2026-11-01 at $265
+- **CGC 8**: 4 sales, newest 2026-09-01 at $275
+- **CGC 7**: 2 sales, newest 2026-02-03 at $95
+- **BGS 9.5**: 1 sale, newest 2026-02-22 at $2,425
 - **BGS 9**: 1 sale, newest 2026-11-07 at $850
+- **CGC 5.5**: 1 sale, newest 2024-11-10 at $26
+- **CGC 7.5**: 1 sale, newest 2023-11-26 at $45
 
 ## 2012 Pokémon Black and White Dragons Exalted Holo Ninetales #19
 `ninetales-dragons-exalted-holo-19` · checked 2026-12-20 · https://alt.xyz/itm/16cd4220-1e01-488e-96b1-15a063adb409/sold
