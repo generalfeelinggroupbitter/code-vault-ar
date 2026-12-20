@@ -11076,3 +11076,5 @@ charmander-japanese-promo-165 | ONEREAD-DONE | 2026-12-21 | replaced 6 sales (la
 keldeo-japanese-cold-flare-bw6-orange-1st-edition-61 | ONEREAD-DONE | 2026-12-21 | replaced 9 sales (last 12 months + Alt's span per grade) with 48 from Alt; pop 16 grades
 bianca-japanese-cold-flare-1st-edition-63 | ONEREAD-DONE | 2026-12-21 | replaced 11 sales (last 12 months + Alt's span per grade) with 52 from Alt; pop 26 grades
 rayquaza-ex-japanese-dragon-blade-1st-edition-37 | ONEREAD-DONE | 2026-12-21 | replaced 18 sales (last 12 months + Alt's span per grade) with 51 from Alt; pop 23 grades
+ditto-japanese-cold-flare-1st-edition-holo-42 | ONEREAD-DONE | 2026-12-21 | replaced 6 sales (last 12 months + Alt's span per grade) with 41 from Alt; pop 20 grades
+landorus-ex-japanese-freeze-bolt-bw6-blue-61 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 18 from Alt; pop 15 grades

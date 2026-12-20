@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 422659 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 422710 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -78934,10 +78934,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-04 at $140
 
 ## 2012 Freeze Bolt - Bw6 (Blue) Japanese Landorus Ex #61
-`landorus-ex-japanese-freeze-bolt-bw6-blue-61` · checked 2026-12-20 · https://alt.xyz/itm/f3d5c04a-3b68-4edd-bcdd-7ca4db1522ee/sold
+`landorus-ex-japanese-freeze-bolt-bw6-blue-61` · checked 2026-12-21 · https://alt.xyz/itm/f3d5c04a-3b68-4edd-bcdd-7ca4db1522ee/sold, https://alt.xyz/itm/44086d43-2548-4b8d-9f40-d17203639358/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-15 at $840
-- **PSA 9**: 1 sale, newest 2026-11-01 at $98
+- **PSA 10**: 7 sales, newest 2026-11-15 at $840
+- **PSA 9**: 2 sales, newest 2026-11-01 at $98
+- **PSA 8**: 3 sales, newest 2026-08-09 at $62
+- **CGC 10**: 2 sales, newest 2023-10-07 at $56
+- **CGC 5**: 1 sale, newest 2026-11-29 at $14
+- **CGC Pristine 10**: 3 sales, newest 2026-03-28 at $375
 
 ## 2012 Freeze Bolt - Bw6 (Blue) Japanese Super Rare Holo Black Kyurem Ex #62
 `black-kyurem-ex-japanese-freeze-bolt-bw6-blue-holo-62` · checked 2026-12-21 · https://alt.xyz/itm/51f9d209-e226-45da-9e4d-e0b91ac12f5b/sold, https://alt.xyz/itm/fee46a79-726a-42cb-bd6c-8129dcab3ed6/sold
@@ -79740,11 +79744,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 1 sale, newest 2022-08-21 at $685
 
 ## 2012 Pokémon Black and White Cold Flare Japanese 1st Edition Holo Ditto #42
-`ditto-japanese-cold-flare-1st-edition-holo-42` · checked 2026-12-20 · https://alt.xyz/itm/fc4a9799-b12c-400b-b2b9-569494a3902a/sold
+`ditto-japanese-cold-flare-1st-edition-holo-42` · checked 2026-12-21 · https://alt.xyz/itm/fc4a9799-b12c-400b-b2b9-569494a3902a/sold, https://alt.xyz/itm/59230f1d-7e60-4ae7-b367-eae6e4a0a46a/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-25 at $600
-- **PSA 9**: 2 sales, newest 2026-10-30 at $180
-- **PSA 8**: 1 sale, newest 2026-10-10 at $60
+- **PSA 10**: 16 sales, newest 2026-10-25 at $600
+- **PSA 9**: 13 sales, newest 2026-10-30 at $180
+- **PSA 8**: 5 sales, newest 2026-10-10 at $60
+- **PSA 7**: 1 sale, newest 2025-04-27 at $16
+- **PSA 4**: 1 sale, newest 2026-10-15 at $35
+- **CGC 10**: 1 sale, newest 2024-02-02 at $18
+- **CGC 8.5**: 3 sales, newest 2026-02-26 at $20
+- **CGC Pristine 10**: 1 sale, newest 2026-12-03 at $450
 
 ## 2012 Pokémon Black and White Cold Flare Japanese 1st Edition White Kyurem Ex #62
 `white-kyurem-ex-japanese-cold-flare-1st-edition-62` · checked 2026-12-21 · https://alt.xyz/itm/e93c4fdc-293a-4076-b78b-d9915581d2ac/sold, https://alt.xyz/itm/997e54e8-d1cd-4c08-bb59-c99a2793184f/sold
