@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 407225 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 407338 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -74994,12 +74994,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 4 sales, newest 2026-06-14 at $153
 
 ## 2011 Pokémon Black and White Holo Serperior #6
-`serperior-holo-6` · checked 2026-12-20 · https://alt.xyz/itm/3de9f5c7-b2df-4efa-9fcc-dcc19be04b46/sold
+`serperior-holo-6` · checked 2026-12-20 · https://alt.xyz/itm/3de9f5c7-b2df-4efa-9fcc-dcc19be04b46/sold, https://alt.xyz/itm/9d5508e6-7848-4380-9410-30c11506795f/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-19 at $3,480
-- **PSA 9**: 9 sales, newest 2026-11-29 at $305
-- **PSA 8**: 2 sales, newest 2026-11-29 at $180
-- **CGC 10**: 3 sales, newest 2026-12-13 at $82
+- **PSA 10**: 11 sales, newest 2026-11-19 at $3,480
+- **PSA 9**: 16 sales, newest 2026-11-29 at $305
+- **PSA 8**: 8 sales, newest 2026-11-29 at $180
+- **PSA 6**: 2 sales, newest 2024-09-23 at $7
+- **PSA 5**: 1 sale, newest 2026-11-03 at $20
+- **CGC 10**: 5 sales, newest 2026-12-13 at $82
+- **CGC 9.5**: 5 sales, newest 2025-10-05 at $17
+- **CGC 9**: 12 sales, newest 2026-11-27 at $32
+- **CGC 8.5**: 2 sales, newest 2026-04-21 at $5
+- **CGC 8**: 3 sales, newest 2026-09-14 at $20
+- **BGS 8**: 1 sale, newest 2025-08-10 at $3
+- **CGC 5**: 1 sale, newest 2024-08-05 at $3
+- **CGC Authentic**: 2 sales, newest 2026-12-06 at $8
+- **CGC Pristine 10**: 3 sales, newest 2026-08-23 at $725
 
 ## 2011 Pokémon Black and White Holo Zekrom #114
 `zekrom-holo-114` · checked 2026-12-20 · https://alt.xyz/itm/bf252c86-db91-43d1-a1ce-d7cc8815bc14/sold, https://alt.xyz/itm/2d47c67e-c7f4-4605-b6e2-97e02ccbde7f/sold
@@ -75821,15 +75831,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 1 sale, newest 2025-07-26 at $80
 
 ## 2011 Pokémon Call of Legends Holo Jirachi #11
-`jirachi-call-of-legends-holo-11` · checked 2026-12-20 · https://alt.xyz/itm/54addc8f-ce39-4c97-8147-1e0c468d7972/sold
+`jirachi-call-of-legends-holo-11` · checked 2026-12-20 · https://alt.xyz/itm/54addc8f-ce39-4c97-8147-1e0c468d7972/sold, https://alt.xyz/itm/71c672be-4258-4115-8c52-a995068ce630/sold
 
-- **PSA 9**: 6 sales, newest 2026-12-13 at $698
-- **PSA 8**: 4 sales, newest 2026-12-13 at $305
-- **PSA 6**: 2 sales, newest 2026-12-07 at $109
+- **PSA 10**: 9 sales, newest 2026-09-09 at $19,520
+- **PSA 9**: 12 sales, newest 2026-12-13 at $698
+- **PSA 8**: 15 sales, newest 2026-12-13 at $305
+- **PSA 7**: 8 sales, newest 2026-05-24 at $45
+- **PSA 6**: 6 sales, newest 2026-12-07 at $109
 - **PSA 1**: 1 sale, newest 2026-10-25 at $121
-- **CGC 8.5**: 1 sale, newest 2026-11-15 at $240
+- **CGC 10**: 4 sales, newest 2026-07-23 at $713
+- **CGC 9.5**: 3 sales, newest 2026-08-09 at $143
+- **CGC 9**: 3 sales, newest 2026-03-21 at $110
+- **CGC 8.5**: 2 sales, newest 2026-11-15 at $240
+- **CGC 8**: 1 sale, newest 2024-12-24 at $19
+- **CGC 7**: 1 sale, newest 2026-02-11 at $30
 - **BGS 9**: 2 sales, newest 2026-10-11 at $820
 - **BGS 8.5**: 1 sale, newest 2026-11-19 at $188
+- **CGC 6.5**: 1 sale, newest 2024-09-16 at $4
+- **CGC 7.5**: 1 sale, newest 2026-09-06 at $48
+- **CGC Authentic**: 3 sales, newest 2026-10-26 at $75
+- **PSA 8.5**: 1 sale, newest 2025-11-27 at $40
 
 ## 2011 Pokémon Call of Legends Holo Kyogre #12
 `kyogre-call-of-legends-holo-12` · checked 2026-12-20 · https://alt.xyz/itm/9a4d03ec-e7f0-4a44-b904-09fd34c937b5/sold, https://alt.xyz/itm/c5f22526-04d3-47c0-a4fa-af8425ca22d7/sold

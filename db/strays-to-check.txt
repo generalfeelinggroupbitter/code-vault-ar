@@ -1755,3 +1755,6 @@ reuniclus-57 | PSA 8 | $3 | 2026-03-14 | Alt-reported eBay (auction) | grade med
 reuniclus-57 | PSA 8 | $2 | 2024-06-23 | Alt-reported eBay (auction) | grade median $18 | OPEN
 groudon-ex-japanese-hail-blizzard-1st-edition-54 | PSA 1 | $29 | 2023-12-10 | Alt-reported eBay (auction) | grade median $156 | OPEN
 serperior-holo-5 | PSA 9 | $6 | 2023-12-31 | Alt-reported eBay (auction) | grade median $41 | OPEN
+jirachi-call-of-legends-holo-11 | PSA 6 | $3 | 2023-05-12 | Alt-reported eBay (auction) | grade median $42 | OPEN
+serperior-holo-6 | PSA 10 | $65 | 2025-02-10 | Alt-reported eBay (best offer) | grade median $600 | OPEN
+serperior-holo-6 | PSA 10 | $67 | 2023-03-26 | Alt-reported eBay (auction) | grade median $600 | OPEN

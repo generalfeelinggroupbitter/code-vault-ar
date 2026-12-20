@@ -10629,3 +10629,5 @@ reuniclus-57 | ONEREAD-DONE | 2026-12-20 | replaced 9 sales (last 12 months + Al
 sandile-cracked-ice-holo-63 | ONEREAD-DONE | 2026-12-20 | replaced 4 sales (last 12 months + Alt's span per grade) with 20 from Alt; pop 13 grades
 groudon-ex-japanese-hail-blizzard-1st-edition-54 | ONEREAD-DONE | 2026-12-20 | replaced 26 sales (last 12 months + Alt's span per grade) with 85 from Alt; pop 25 grades
 serperior-holo-5 | ONEREAD-DONE | 2026-12-20 | replaced 12 sales (last 12 months + Alt's span per grade) with 71 from Alt; pop 19 grades
+jirachi-call-of-legends-holo-11 | ONEREAD-DONE | 2026-12-20 | replaced 17 sales (last 12 months + Alt's span per grade) with 74 from Alt; pop 27 grades
+serperior-holo-6 | ONEREAD-DONE | 2026-12-20 | replaced 16 sales (last 12 months + Alt's span per grade) with 72 from Alt; pop 25 grades
