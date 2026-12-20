@@ -11010,3 +11010,4 @@ pikachu-japanese-everyones-exciting-battle-collection-16 | ONEREAD-DONE | 2026-1
 haxorus-promo-16 | ONEREAD-DONE | 2026-12-21 | replaced 5 sales (last 12 months + Alt's span per grade) with 15 from Alt; pop 7 grades
 celebi-ex-japanese-cold-flare-1st-edition-60 | ONEREAD-DONE | 2026-12-21 | replaced 12 sales (last 12 months + Alt's span per grade) with 67 from Alt; pop 28 grades
 garbodor-japanese-thunder-knuckle-1st-edition-56 | ONEREAD-DONE | 2026-12-21 | replaced 5 sales (last 12 months + Alt's span per grade) with 35 from Alt; pop 9 grades
+thundurus-ex-japanese-thunder-knuckle-52 | ONEREAD-DONE | 2026-12-21 | replaced 7 sales (last 12 months + Alt's span per grade) with 38 from Alt; pop 19 grades

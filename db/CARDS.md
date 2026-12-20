@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 420471 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 420502 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -81524,13 +81524,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 5 sales, newest 2026-06-02 at $1,500
 
 ## 2012 Pokémon Black and White Thunder Knuckle Japanese Thundurus Ex #52
-`thundurus-ex-japanese-thunder-knuckle-52` · checked 2026-12-20 · https://alt.xyz/itm/93ed5a40-a5d7-4340-b1bc-df3b0b3373ba/sold
+`thundurus-ex-japanese-thunder-knuckle-52` · checked 2026-12-21 · https://alt.xyz/itm/93ed5a40-a5d7-4340-b1bc-df3b0b3373ba/sold, https://alt.xyz/itm/a29f308f-3b3d-40ca-b922-f31022365f55/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-29 at $1,740
-- **PSA 8**: 1 sale, newest 2026-10-11 at $112
-- **PSA 7**: 1 sale, newest 2026-10-18 at $81
+- **PSA 10**: 15 sales, newest 2026-10-29 at $1,740
+- **PSA 9**: 7 sales, newest 2026-06-02 at $330
+- **PSA 8**: 7 sales, newest 2026-10-11 at $112
+- **PSA 7**: 2 sales, newest 2026-10-18 at $81
+- **PSA 1**: 1 sale, newest 2026-04-14 at $125
 - **CGC 10**: 2 sales, newest 2026-12-13 at $201
 - **CGC 9**: 1 sale, newest 2026-11-27 at $138
+- **CGC 4.5**: 2 sales, newest 2026-11-29 at $28
+- **CGC Authentic**: 1 sale, newest 2026-03-22 at $13
 
 ## 2012 Pokémon Black and White Thunder Knuckle Unlimited Japanese Latias Ex #053
 `latias-ex-japanese-thunder-knuckle-53` · checked 2026-12-21 · https://alt.xyz/itm/6915660f-48be-4111-9159-0b5cbb29d18f/sold, https://alt.xyz/itm/2b6d0ea7-fe6c-4799-9331-a0da3e7a2ce4/sold
