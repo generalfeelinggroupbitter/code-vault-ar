@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 424698 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 424752 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -78791,10 +78791,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-09-29 at $2,600
 
 ## 2012 Bw Team Plasma Battle Gift Set Japanese Cofagrigus #004
-`cofagrigus-japanese-team-plasma-battle-gift-set-4` · checked 2026-12-20 · https://alt.xyz/itm/f8a6ee86-2760-40d9-9c1b-8bca68498f8f/sold
+`cofagrigus-japanese-team-plasma-battle-gift-set-4` · checked 2026-12-21 · https://alt.xyz/itm/f8a6ee86-2760-40d9-9c1b-8bca68498f8f/sold, https://alt.xyz/itm/a2751a86-4bc5-444d-a243-c13a3d170497/sold
 
 - **PSA 10**: 2 sales, newest 2026-11-25 at $265
 - **PSA 9**: 1 sale, newest 2026-11-21 at $83
+- **PSA 8**: 2 sales, newest 2026-08-07 at $61
+- **CGC 8.5**: 1 sale, newest 2026-05-03 at $11
+- **BGS 8.5**: 1 sale, newest 2026-08-23 at $30
+- **CGC 7.5**: 1 sale, newest 2026-09-20 at $8
+- **CGC Pristine 10**: 1 sale, newest 2025-06-03 at $45
 
 ## 2012 Cold Flare - Bw6 (Orange) Japanese 1st Edition Super Rare Keldeo #61
 `keldeo-japanese-cold-flare-bw6-orange-1st-edition-61` · checked 2026-12-21 · https://alt.xyz/itm/1301c7c5-e19c-4889-97be-be6e2e2c29a2/sold, https://alt.xyz/itm/369f0590-8372-494a-8244-b366b12eeb07/sold
@@ -80530,10 +80535,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-12-13 at $222
 
 ## 2012 Pokémon Black and White Dragon Selection Japanese 1st Edition Salamence #008
-`salamence-japanese-dragon-selection-1st-edition-8` · checked 2026-12-20 · https://alt.xyz/itm/16fb78c4-91c9-45c6-bb65-19587e8fa2cb/sold
+`salamence-japanese-dragon-selection-1st-edition-8` · checked 2026-12-21 · https://alt.xyz/itm/16fb78c4-91c9-45c6-bb65-19587e8fa2cb/sold, https://alt.xyz/itm/8c081ed9-347e-40ec-9c0b-6d66fa1fb4df/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-21 at $430
-- **PSA 9**: 3 sales, newest 2026-12-08 at $70
+- **PSA 10**: 16 sales, newest 2026-10-21 at $430
+- **PSA 9**: 16 sales, newest 2026-12-08 at $70
+- **PSA 8**: 2 sales, newest 2025-11-15 at $30
+- **PSA 6**: 1 sale, newest 2026-08-29 at $9
+- **PSA 5**: 1 sale, newest 2026-07-21 at $16
+- **CGC 10**: 5 sales, newest 2026-07-08 at $65
+- **CGC 8.5**: 2 sales, newest 2026-08-09 at $17
+- **CGC 8**: 1 sale, newest 2026-11-01 at $34
+- **CGC 5.5**: 2 sales, newest 2026-10-18 at $15
+- **CGC 6**: 2 sales, newest 2026-08-13 at $14
+- **CGC 7.5**: 1 sale, newest 2026-09-06 at $13
+- **CGC Pristine 10**: 3 sales, newest 2025-11-07 at $90
 
 ## 2012 Pokémon Black and White Dragon Vault Crosshatch '13 Spring Regional Championships Staff Salamence #8
 `salamence-dragon-vault-staff-holo-8` · checked 2026-12-20 · https://alt.xyz/itm/f5027cae-945d-431e-bc7a-80eabbc282a1/sold, https://alt.xyz/itm/ebfd183c-5d19-43b2-9a26-00aec4d500fe/sold
