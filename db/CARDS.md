@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 425165 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 425206 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -78651,10 +78651,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-12-18 at $51
 
 ## 2012 Black Kyurem-Ex Battle Strength Deck -Bkb Japanese Zapdos Ex #7
-`zapdos-ex-japanese-kyurem-battle-strength-deck-bkb-7` · checked 2026-12-20 · https://alt.xyz/itm/aa20b640-c63b-4765-b523-0c9543229325/sold
+`zapdos-ex-japanese-kyurem-battle-strength-deck-bkb-7` · checked 2026-12-21 · https://alt.xyz/itm/aa20b640-c63b-4765-b523-0c9543229325/sold, https://alt.xyz/itm/27c4f1a8-0fa2-4f4a-b42a-a10cef800e82/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-21 at $357
-- **PSA 8**: 1 sale, newest 2026-11-17 at $57
+- **PSA 10**: 3 sales, newest 2026-11-21 at $357
+- **PSA 9**: 2 sales, newest 2026-06-05 at $100
+- **PSA 8**: 2 sales, newest 2026-11-17 at $57
+- **CGC 7.5**: 1 sale, newest 2025-06-22 at $15
 
 ## 2012 Black Star Promos - Black & White English Ex Tins Reshiram #BW36
 `reshiram-star-promo-bw36` · checked 2026-12-21 · https://alt.xyz/itm/fe6b78df-8ae3-4fab-96ea-a2de1f8aef77/sold, https://alt.xyz/itm/5687bb0d-b18a-4d18-b034-9800576013e3/sold
@@ -79004,9 +79006,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 5.5**: 1 sale, newest 2026-11-29 at $52
 
 ## 2012 Freeze Bolt - Bw6 (Blue) Japanese Super Rare Holo Cheren #63
-`cheren-japanese-freeze-bolt-bw6-blue-holo-63` · checked 2026-12-20 · https://alt.xyz/itm/0b5f565e-f224-4283-a825-0f954f55cdbf/sold
+`cheren-japanese-freeze-bolt-bw6-blue-holo-63` · checked 2026-12-21 · https://alt.xyz/itm/0b5f565e-f224-4283-a825-0f954f55cdbf/sold, https://alt.xyz/itm/b7ccac88-2641-4b04-8164-97b78d813592/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-15 at $171
+- **PSA 10**: 16 sales, newest 2026-11-15 at $171
+- **PSA 9**: 8 sales, newest 2026-08-23 at $80
+- **PSA 8**: 3 sales, newest 2026-09-16 at $111
+- **PSA 7**: 3 sales, newest 2026-04-29 at $45
+- **PSA 6**: 1 sale, newest 2026-06-26 at $18
+- **PSA 5**: 2 sales, newest 2025-10-03 at $35
+- **PSA 4**: 1 sale, newest 2026-12-08 at $24
+- **PSA 1**: 1 sale, newest 2026-08-24 at $30
+- **CGC 8**: 1 sale, newest 2025-10-05 at $50
+- **BGS 10**: 1 sale, newest 2023-05-07 at $347
+- **CGC 7.5**: 1 sale, newest 2025-03-16 at $30
 
 ## 2012 Master Deck Build Box Ex Japanese Mewtwo Ex #14
 `mewtwo-ex-japanese-master-deck-build-box-14` · checked 2026-12-20 · https://alt.xyz/itm/32170f05-9144-41b4-8fde-ee6507f50825/sold

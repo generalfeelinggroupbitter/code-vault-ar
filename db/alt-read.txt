@@ -11150,3 +11150,5 @@ jolteon-dark-explorers-promo-37108 | ONEREAD-DONE | 2026-12-21 | replaced 4 sale
 bagon-holo-dragon-vault-staff-holo-6 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 19 from Alt; pop 6 grades
 crobat-promo-staff-bw51 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 33 from Alt; pop 15 grades
 togepi-japanese-plasma-gale-1st-edition-56 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 8 grades
+cheren-japanese-freeze-bolt-bw6-blue-holo-63 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 38 from Alt; pop 16 grades
+zapdos-ex-japanese-kyurem-battle-strength-deck-bkb-7 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 8 from Alt; pop 10 grades
