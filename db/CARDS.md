@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 419107 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 419166 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -78708,12 +78708,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 5**: 2 sales, newest 2026-11-09 at $150
 
 ## 2012 Boundaries Crossed English Secret Rare Holo Rocky Helmet #153
-`rocky-helmet-boundaries-crossed-holo-153` · checked 2026-12-20 · https://alt.xyz/itm/a54bda70-b3a6-49a8-8acc-96e8299149f6/sold
+`rocky-helmet-boundaries-crossed-holo-153` · checked 2026-12-21 · https://alt.xyz/itm/a54bda70-b3a6-49a8-8acc-96e8299149f6/sold, https://alt.xyz/itm/85734886-0f8b-410c-9de6-d6e7cb1ae1db/sold
 
-- **PSA 10**: 1 sale, newest 2026-09-27 at $3,360
-- **PSA 9**: 1 sale, newest 2026-10-01 at $135
-- **PSA 8**: 1 sale, newest 2026-11-02 at $132
-- **PSA 7**: 1 sale, newest 2026-11-11 at $120
+- **PSA 10**: 8 sales, newest 2026-09-27 at $3,360
+- **PSA 9**: 15 sales, newest 2026-10-01 at $135
+- **PSA 8**: 4 sales, newest 2026-11-02 at $132
+- **PSA 7**: 3 sales, newest 2026-11-11 at $120
+- **PSA 6**: 1 sale, newest 2023-03-08 at $10
+- **CGC 9**: 1 sale, newest 2025-05-11 at $20
+- **CGC 8**: 1 sale, newest 2026-11-16 at $26
+- **CGC 7.5**: 3 sales, newest 2026-10-29 at $32
 
 ## 2012 Bw Expansion Pack Dragon Selection 1st Edition Japanese Axew #012
 `axew-japanese-expansion-pack-dragon-selection-1st-edition-12` · checked 2026-12-20 · https://alt.xyz/itm/7571c9a7-04d2-4569-a84c-109b5a32b669/sold
@@ -78896,10 +78900,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-11-01 at $98
 
 ## 2012 Freeze Bolt - Bw6 (Blue) Japanese Super Rare Holo Black Kyurem Ex #62
-`black-kyurem-ex-japanese-freeze-bolt-bw6-blue-holo-62` · checked 2026-12-20 · https://alt.xyz/itm/51f9d209-e226-45da-9e4d-e0b91ac12f5b/sold
+`black-kyurem-ex-japanese-freeze-bolt-bw6-blue-holo-62` · checked 2026-12-21 · https://alt.xyz/itm/51f9d209-e226-45da-9e4d-e0b91ac12f5b/sold, https://alt.xyz/itm/fee46a79-726a-42cb-bd6c-8129dcab3ed6/sold
 
-- **PSA 10**: 1 sale, newest 2026-09-30 at $3,400
-- **PSA 9**: 3 sales, newest 2026-12-14 at $650
+- **PSA 10**: 6 sales, newest 2026-09-30 at $3,400
+- **PSA 9**: 8 sales, newest 2026-12-14 at $650
+- **PSA 8**: 2 sales, newest 2026-02-08 at $250
+- **PSA 7**: 6 sales, newest 2026-04-13 at $176
+- **PSA 6**: 2 sales, newest 2026-08-29 at $183
+- **PSA 5**: 2 sales, newest 2026-04-13 at $110
+- **CGC 10**: 1 sale, newest 2026-09-06 at $516
+- **CGC 9**: 2 sales, newest 2025-07-13 at $150
+- **CGC 8**: 1 sale, newest 2025-12-22 at $91
+- **CGC 4**: 1 sale, newest 2026-12-13 at $37
 - **CGC 5.5**: 1 sale, newest 2026-11-29 at $52
 
 ## 2012 Freeze Bolt - Bw6 (Blue) Japanese Super Rare Holo Cheren #63
