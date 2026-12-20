@@ -10638,3 +10638,4 @@ thundurus-emerging-powers-35 | ONEREAD-DONE | 2026-12-20 | replaced 4 sales (las
 virizion-emerging-powers-holo-17 | ONEREAD-DONE | 2026-12-20 | replaced 4 sales (last 12 months + Alt's span per grade) with 38 from Alt; pop 14 grades
 kyurem-ex-japanese-hail-blizzard-bw3-blue-1st-edition-53 | ONEREAD-DONE | 2026-12-20 | replaced 4 sales (last 12 months + Alt's span per grade) with 37 from Alt; pop 17 grades
 ninetales-call-of-legends-reverse-holo-17 | ONEREAD-DONE | 2026-12-20 | replaced 6 sales (last 12 months + Alt's span per grade) with 49 from Alt; pop 17 grades
+umbreon-call-of-legends-german-holo-22 | ONEREAD-DONE | 2026-12-20 | replaced 2 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 15 grades

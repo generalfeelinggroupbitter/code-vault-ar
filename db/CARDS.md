@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 407633 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 407647 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -75539,10 +75539,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2026-06-04 at $150
 
 ## 2011 Pokémon Call of Legends German Holo Umbreon #22
-`umbreon-call-of-legends-german-holo-22` · checked 2026-12-20 · https://alt.xyz/itm/d279eae5-d82d-4c7c-9708-6eec48333f0a/sold
+`umbreon-call-of-legends-german-holo-22` · checked 2026-12-20 · https://alt.xyz/itm/d279eae5-d82d-4c7c-9708-6eec48333f0a/sold, https://alt.xyz/itm/ff6b432c-f19b-4c6b-9e0d-934407863750/sold
 
-- **PSA 7**: 1 sale, newest 2026-10-01 at $249
+- **PSA 10**: 1 sale, newest 2023-07-16 at $2,530
+- **PSA 9**: 3 sales, newest 2026-08-27 at $1,080
+- **PSA 8**: 5 sales, newest 2026-06-07 at $351
+- **PSA 7**: 2 sales, newest 2026-10-01 at $249
 - **CGC 10**: 1 sale, newest 2026-10-01 at $2,500
+- **CGC 9**: 2 sales, newest 2025-12-21 at $293
+- **BGS 9**: 1 sale, newest 2025-01-19 at $202
+- **BGS 8.5**: 1 sale, newest 2026-08-02 at $334
 
 ## 2011 Pokémon Call of Legends Holo Clefable #1
 `clefable-call-of-legends-holo-1` · checked 2026-12-20 · https://alt.xyz/itm/69c296f9-cab2-4d1f-9065-2dab44f3a602/sold, https://alt.xyz/itm/b8613b49-35a2-4037-8fae-ddd60244f51e/sold
