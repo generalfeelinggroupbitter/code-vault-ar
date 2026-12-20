@@ -1,0 +1,43 @@
+{
+ "id": "groudon-ex-japanese-hail-blizzard-32",
+ "name": "2011 Pokémon Japanese Black & White Hail Blizzard Groudon Ex #32",
+ "game": "pokemon",
+ "match": [
+  "GROUDON EX",
+  "HAIL BLIZZARD",
+  "32"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-15",
+   "g": "PSA 10",
+   "usd": 312,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-16",
+   "g": "PSA 10",
+   "usd": 802,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-02",
+   "g": "PSA 10",
+   "usd": 765,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/22284c13-08bb-4413-92c9-9233272a0911/sold"
+ ],
+ "note": "Era sweep 2011 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

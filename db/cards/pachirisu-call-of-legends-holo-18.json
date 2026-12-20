@@ -1,0 +1,94 @@
+{
+ "id": "pachirisu-call-of-legends-holo-18",
+ "name": "2011 Pokémon Call of Legends Holo Pachirisu #18",
+ "game": "pokemon",
+ "match": [
+  "PACHIRISU",
+  "CALL OF LEGENDS",
+  "18"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-26",
+   "g": "CGC 9",
+   "usd": 160,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-11-04",
+   "g": "PSA 8",
+   "usd": 211,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-31",
+   "g": "PSA 7",
+   "usd": 400,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-25",
+   "g": "PSA 10",
+   "usd": 15600,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-22",
+   "g": "PSA 10",
+   "usd": 22961,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-10-15",
+   "g": "CGC 9",
+   "usd": 100,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-08",
+   "g": "PSA 7",
+   "usd": 75,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-07",
+   "g": "CGC 9.5",
+   "usd": 275,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-06",
+   "g": "CGC 9",
+   "usd": 150,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-10-05",
+   "g": "PSA 9",
+   "usd": 707,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-26",
+   "g": "PSA 10",
+   "usd": 15211,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/48d2a62a-5b9f-4880-8bb7-9b71da666b2b/sold"
+ ],
+ "note": "Era sweep 2011 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

@@ -1,0 +1,76 @@
+{
+ "id": "clefable-call-of-legends-holo-1",
+ "name": "2011 Pokémon Call of Legends Holo Clefable #1",
+ "game": "pokemon",
+ "match": [
+  "CLEFABLE",
+  "CALL OF LEGENDS",
+  "1"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-29",
+   "g": "CGC 9",
+   "usd": 91,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-22",
+   "g": "CGC 9",
+   "usd": 103,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-05",
+   "g": "PSA 8",
+   "usd": 132,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-10-11",
+   "g": "PSA 10",
+   "usd": 17400,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-06",
+   "g": "PSA 9",
+   "usd": 576,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-05",
+   "g": "PSA 8",
+   "usd": 130,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-10-04",
+   "g": "PSA 8",
+   "usd": 115,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-09-24",
+   "g": "PSA 9",
+   "usd": 475,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/69c296f9-cab2-4d1f-9065-2dab44f3a602/sold"
+ ],
+ "note": "Era sweep 2011 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

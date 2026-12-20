@@ -1,0 +1,52 @@
+{
+ "id": "eevee-legendary-treasure-star-promo-holo-bw97",
+ "name": "2011 Pokémon Black and White Legendary Treasure Black Star Promo Holo Eevee #BW97",
+ "game": "pokemon",
+ "match": [
+  "EEVEE",
+  "LEGENDARY TREASURE STAR",
+  "BW97"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-06",
+   "g": "BGS 8.5",
+   "usd": 745,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "BGS 8.5",
+   "usd": 785,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-28",
+   "g": "BGS 8",
+   "usd": 653,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-25",
+   "g": "PSA 6",
+   "usd": 690,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/6b647942-a77c-4b71-9c7f-0c45744ec103/sold"
+ ],
+ "note": "Era sweep 2011 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

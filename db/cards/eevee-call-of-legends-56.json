@@ -1,0 +1,45 @@
+{
+ "id": "eevee-call-of-legends-56",
+ "name": "2011 Pokémon Call of Legends Eevee #56",
+ "game": "pokemon",
+ "match": [
+  "EEVEE",
+  "CALL OF LEGENDS",
+  "56"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-08",
+   "g": "PSA 10",
+   "usd": 1440,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-06",
+   "g": "PSA 7",
+   "usd": 75,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-09",
+   "g": "PSA 9",
+   "usd": 99,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/41f796e1-52cd-43c9-abc1-361f4855b86a/sold"
+ ],
+ "note": "Era sweep 2011 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

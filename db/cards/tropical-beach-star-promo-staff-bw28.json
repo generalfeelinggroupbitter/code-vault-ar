@@ -1,0 +1,45 @@
+{
+ "id": "tropical-beach-star-promo-staff-bw28",
+ "name": "2011 Pokémon Black and White Black Star Promos Promo Staff Tropical Beach #BW28",
+ "game": "pokemon",
+ "match": [
+  "TROPICAL BEACH",
+  "STAR",
+  "BW28"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-01",
+   "g": "CGC 4.5",
+   "usd": 610,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-01",
+   "g": "CGC 4.5",
+   "usd": 660,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-01",
+   "g": "CGC 5.5",
+   "usd": 700,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/efa8982d-6e75-43f6-b699-6b7b3ff0400a/sold"
+ ],
+ "note": "Era sweep 2011 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

@@ -1,0 +1,62 @@
+{
+ "id": "pidove-promo-bw15",
+ "name": "2011 Pokémon Black & White Promo Pidove #BW15",
+ "game": "pokemon",
+ "match": [
+  "PIDOVE",
+  "BW15"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-25",
+   "g": "PSA 7",
+   "usd": 81,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-11",
+   "g": "PSA 8",
+   "usd": 65,
+   "v": "Alt-reported Goldin (auction)"
+  },
+  {
+   "d": "2026-10-04",
+   "g": "PSA 6",
+   "usd": 79,
+   "v": "Alt-reported Goldin (auction)"
+  },
+  {
+   "d": "2026-10-04",
+   "g": "PSA 8",
+   "usd": 112,
+   "v": "Alt-reported Goldin (auction)"
+  },
+  {
+   "d": "2026-10-02",
+   "g": "PSA 8",
+   "usd": 150,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-09-22",
+   "g": "PSA 7",
+   "usd": 81,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/45d7f4ac-d1ca-48c8-ba9c-792f668ca0ad/sold"
+ ],
+ "note": "Era sweep 2011 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

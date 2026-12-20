@@ -1,0 +1,37 @@
+{
+ "id": "tepig-japanese-ito-yokado-quiz-rally-promo-35",
+ "name": "2011 Pokémon Black and White Ito Yokado Bw Quiz Rally Promo Japanese Tepig #035",
+ "game": "pokemon",
+ "match": [
+  "TEPIG",
+  "ITO YOKADO QUIZ RALLY",
+  "35"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-03",
+   "g": "PSA 10",
+   "usd": 1380,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-10-10",
+   "g": "PSA 10",
+   "usd": 2000,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/d96025a3-e6e0-4c76-9e2c-06d757091a15/sold"
+ ],
+ "note": "Era sweep 2011 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

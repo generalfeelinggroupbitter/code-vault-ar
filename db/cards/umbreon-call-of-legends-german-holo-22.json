@@ -1,0 +1,40 @@
+{
+ "id": "umbreon-call-of-legends-german-holo-22",
+ "name": "2011 Pokémon Call of Legends German Holo Umbreon #22",
+ "game": "pokemon",
+ "match": [
+  "UMBREON",
+  "CALL OF LEGENDS GERMAN",
+  "22"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-01",
+   "g": "PSA 7",
+   "usd": 249,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-01",
+   "g": "CGC 10",
+   "usd": 2500,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/d279eae5-d82d-4c7c-9708-6eec48333f0a/sold"
+ ],
+ "note": "Era sweep 2011 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

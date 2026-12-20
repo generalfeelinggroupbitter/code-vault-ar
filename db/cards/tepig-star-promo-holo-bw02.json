@@ -1,0 +1,40 @@
+{
+ "id": "tepig-star-promo-holo-bw02",
+ "name": "2011 Pokémon Black and White Black Star Promos Holo Tepig #BW02",
+ "game": "pokemon",
+ "match": [
+  "TEPIG",
+  "STAR",
+  "BW02"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-01",
+   "g": "PSA 8",
+   "usd": 200,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-11",
+   "g": "PSA 8",
+   "usd": 100,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/3eeb7a9f-a23c-4bbf-8320-cb9cf9c9a9eb/sold"
+ ],
+ "note": "Era sweep 2011 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

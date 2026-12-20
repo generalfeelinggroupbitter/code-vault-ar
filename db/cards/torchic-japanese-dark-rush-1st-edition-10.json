@@ -1,0 +1,37 @@
+{
+ "id": "torchic-japanese-dark-rush-1st-edition-10",
+ "name": "2011 Pokémon Black and White Dark Rush Japanese 1st Edition Torchic #10",
+ "game": "pokemon",
+ "match": [
+  "TORCHIC",
+  "DARK RUSH",
+  "10"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-30",
+   "g": "PSA 10",
+   "usd": 200,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-09-27",
+   "g": "PSA 10",
+   "usd": 250,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/422e3e76-8ee6-4fb5-a880-a039725c14eb/sold"
+ ],
+ "note": "Era sweep 2011 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

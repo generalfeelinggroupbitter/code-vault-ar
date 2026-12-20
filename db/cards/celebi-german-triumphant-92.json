@@ -1,0 +1,39 @@
+{
+ "id": "celebi-german-triumphant-92",
+ "name": "2011 Pokémon German Heartgold & Soulsilver Triumphant Celebi #92",
+ "game": "pokemon",
+ "match": [
+  "CELEBI",
+  "GERMAN TRIUMPHANT",
+  "92"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-19",
+   "g": "PSA 7",
+   "usd": 162,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-02",
+   "g": "BGS 8.5",
+   "usd": 213,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/f3d264c5-2504-4c49-9921-1f3416ee9271/sold"
+ ],
+ "note": "Era sweep 2011 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

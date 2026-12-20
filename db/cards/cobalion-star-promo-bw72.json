@@ -1,0 +1,39 @@
+{
+ "id": "cobalion-star-promo-bw72",
+ "name": "2011 Pokémon Black and White Black Star Promos Cobalion #BW72",
+ "game": "pokemon",
+ "match": [
+  "COBALION",
+  "STAR",
+  "BW72"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-24",
+   "g": "PSA 8",
+   "usd": 60,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-13",
+   "g": "CGC 9",
+   "usd": 75,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/97bcd997-299f-4bb5-aaf8-b0c3e6d9f71b/sold"
+ ],
+ "note": "Era sweep 2011 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

@@ -1,0 +1,39 @@
+{
+ "id": "feraligatr-call-of-legends-25",
+ "name": "2011 Pokémon Call of Legends Feraligatr #25",
+ "game": "pokemon",
+ "match": [
+  "FERALIGATR",
+  "CALL OF LEGENDS",
+  "25"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-06",
+   "g": "CGC 9",
+   "usd": 70,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-09-29",
+   "g": "PSA 9",
+   "usd": 150,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/98eaf3c8-2a46-4cfa-b5e5-778386f700e1/sold"
+ ],
+ "note": "Era sweep 2011 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

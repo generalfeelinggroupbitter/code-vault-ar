@@ -1,0 +1,39 @@
+{
+ "id": "mismagius-call-of-legends-28",
+ "name": "2011 Pokémon Call of Legends Mismagius #28",
+ "game": "pokemon",
+ "match": [
+  "MISMAGIUS",
+  "CALL OF LEGENDS",
+  "28"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-10",
+   "g": "PSA 10",
+   "usd": 10832,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-10-01",
+   "g": "PSA 10",
+   "usd": 3000,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/30d3005e-0bdf-4a42-8e1c-a7234e1daeda/sold"
+ ],
+ "note": "Era sweep 2011 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

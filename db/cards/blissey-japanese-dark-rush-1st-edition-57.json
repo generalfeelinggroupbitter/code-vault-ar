@@ -1,0 +1,37 @@
+{
+ "id": "blissey-japanese-dark-rush-1st-edition-57",
+ "name": "2011 Pokémon Black and White Dark Rush Japanese 1st Edition Blissey #057",
+ "game": "pokemon",
+ "match": [
+  "BLISSEY",
+  "DARK RUSH",
+  "57"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-06",
+   "g": "PSA 10",
+   "usd": 350,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-31",
+   "g": "PSA 10",
+   "usd": 399,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/543c2a0d-9bd1-4336-8711-07294d99f329/sold"
+ ],
+ "note": "Era sweep 2011 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

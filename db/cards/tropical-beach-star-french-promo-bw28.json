@@ -1,0 +1,39 @@
+{
+ "id": "tropical-beach-star-french-promo-bw28",
+ "name": "2011 Pokémon Black and White Black Star Promos French Tropical Beach #BW28",
+ "game": "pokemon",
+ "match": [
+  "TROPICAL BEACH",
+  "STAR FRENCH",
+  "BW28"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-04",
+   "g": "CGC 8.5",
+   "usd": 249,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-05",
+   "g": "PSA 9",
+   "usd": 1125,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/8dcec6fd-23eb-401a-84e6-7878726645cf/sold"
+ ],
+ "note": "Era sweep 2011 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

@@ -1,0 +1,45 @@
+{
+ "id": "metal-energy-call-of-legends-promo-9595",
+ "name": "2011 Pokémon Call of Legends Promos Metal Energy #9595",
+ "game": "pokemon",
+ "match": [
+  "METAL ENERGY",
+  "CALL OF LEGENDS",
+  "9595"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-28",
+   "g": "PSA 9",
+   "usd": 109,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-22",
+   "g": "PSA 10",
+   "usd": 311,
+   "v": "Alt-reported Goldin (auction)"
+  },
+  {
+   "d": "2026-11-02",
+   "g": "CGC 10",
+   "usd": 150,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/4b84ac2f-27d5-45f2-bd13-4588adf852ad/sold"
+ ],
+ "note": "Era sweep 2011 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

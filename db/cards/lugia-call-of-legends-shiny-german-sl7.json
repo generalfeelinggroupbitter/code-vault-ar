@@ -1,0 +1,39 @@
+{
+ "id": "lugia-call-of-legends-shiny-german-sl7",
+ "name": "2011 Call of Legends Shiny German Lugia #SL7",
+ "game": "pokemon",
+ "match": [
+  "LUGIA",
+  "CALL OF LEGENDS SHINY GERMAN",
+  "SL7"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-13",
+   "g": "CGC 7.5",
+   "usd": 1300,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-11-27",
+   "g": "CGC 7.5",
+   "usd": 1300,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/f02038b6-e782-4f6c-9bc7-c77ad3d5062f/sold"
+ ],
+ "note": "Era sweep 2011 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

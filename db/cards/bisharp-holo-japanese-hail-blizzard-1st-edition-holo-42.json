@@ -1,0 +1,39 @@
+{
+ "id": "bisharp-holo-japanese-hail-blizzard-1st-edition-holo-42",
+ "name": "2011 Pokémon Japanese Black & White Hail Blizzard 1st Edition Bisharp-Holo #42",
+ "game": "pokemon",
+ "match": [
+  "BISHARP HOLO",
+  "HAIL BLIZZARD",
+  "42"
+ ],
+ "not": [
+  "REVERSE"
+ ],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-29",
+   "g": "PSA 10",
+   "usd": 250,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-02",
+   "g": "PSA 10",
+   "usd": 70,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/de29d1b6-fe3c-4fb5-9d2b-1a01c71b0bbd/sold"
+ ],
+ "note": "Era sweep 2011 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

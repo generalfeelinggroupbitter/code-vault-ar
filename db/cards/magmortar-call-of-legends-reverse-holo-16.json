@@ -1,0 +1,39 @@
+{
+ "id": "magmortar-call-of-legends-reverse-holo-16",
+ "name": "2011 Pokémon Call of Legends Reverse Holo Magmortar #16",
+ "game": "pokemon",
+ "match": [
+  "MAGMORTAR",
+  "CALL OF LEGENDS",
+  "16"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-03",
+   "g": "PSA 10",
+   "usd": 5156,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "PSA 9",
+   "usd": 150,
+   "v": "Alt-reported Goldin (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/5303f7fc-de40-403b-8703-63da235a1649/sold"
+ ],
+ "note": "Era sweep 2011 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

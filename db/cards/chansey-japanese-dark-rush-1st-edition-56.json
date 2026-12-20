@@ -1,0 +1,37 @@
+{
+ "id": "chansey-japanese-dark-rush-1st-edition-56",
+ "name": "2011 Pokémon Dark Rush 1st Edition Japanese Chansey #56",
+ "game": "pokemon",
+ "match": [
+  "CHANSEY",
+  "DARK RUSH",
+  "56"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-12",
+   "g": "PSA 9",
+   "usd": 55,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-16",
+   "g": "PSA 10",
+   "usd": 380,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/7436a0dc-11d0-4971-958a-9fe726aaeb33/sold"
+ ],
+ "note": "Era sweep 2011 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

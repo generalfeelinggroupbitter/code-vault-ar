@@ -1,0 +1,39 @@
+{
+ "id": "serperior-holo-japanese-beginning-set-holo-3",
+ "name": "2011 Pokémon Japanese Beginning Set Snivy Half Deck Serperior-Holo #3",
+ "game": "pokemon",
+ "match": [
+  "SERPERIOR HOLO",
+  "BEGINNING SET",
+  "3"
+ ],
+ "not": [
+  "REVERSE"
+ ],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-01",
+   "g": "PSA 9",
+   "usd": 86,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-09-23",
+   "g": "PSA 10",
+   "usd": 565,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/6bfbd748-8fa8-4813-aa4d-5361ae077d9e/sold"
+ ],
+ "note": "Era sweep 2011 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

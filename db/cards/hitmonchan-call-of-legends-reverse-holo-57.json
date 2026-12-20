@@ -1,0 +1,45 @@
+{
+ "id": "hitmonchan-call-of-legends-reverse-holo-57",
+ "name": "2011 Pokémon Call of Legends Reverse Holo Hitmonchan #57",
+ "game": "pokemon",
+ "match": [
+  "HITMONCHAN",
+  "CALL OF LEGENDS",
+  "57"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-16",
+   "g": "CGC 9",
+   "usd": 89,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-08",
+   "g": "PSA 9",
+   "usd": 500,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-09-22",
+   "g": "PSA 9",
+   "usd": 174,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/bd8d8179-2d7e-4265-bae1-52d05ced7b0d/sold"
+ ],
+ "note": "Era sweep 2011 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

@@ -1,0 +1,37 @@
+{
+ "id": "growlithe-japanese-reshiram-ex-battle-strength-deck-1",
+ "name": "2011 Pokémon Japanese Reshiram Ex Battle Strength Deck Growlithe #1",
+ "game": "pokemon",
+ "match": [
+  "GROWLITHE",
+  "RESHIRAM EX BATTLE STRENGTH DECK",
+  "1"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-07",
+   "g": "PSA 10",
+   "usd": 150,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-11",
+   "g": "PSA 10",
+   "usd": 100,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/686f0669-6f19-41ac-99f4-3bdbbbccd8dd/sold"
+ ],
+ "note": "Era sweep 2011 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

@@ -1,0 +1,40 @@
+{
+ "id": "scraggy-star-promo-cosmos-holo-bw25",
+ "name": "2011 Pokémon Black and White Black Star Promos Cosmos Holo Scraggy #BW25",
+ "game": "pokemon",
+ "match": [
+  "SCRAGGY",
+  "STAR",
+  "BW25"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-20",
+   "g": "PSA 8",
+   "usd": 207,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-12",
+   "g": "PSA 9",
+   "usd": 400,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/81b5b88b-425b-4cca-a025-beebbbe52d23/sold"
+ ],
+ "note": "Era sweep 2011 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

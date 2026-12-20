@@ -1,0 +1,40 @@
+{
+ "id": "karrablast-noble-victories-staff-holo-8",
+ "name": "2011 Noble Victories English Crosshatch Holo (Cross. Holo) City Championships - Staff Karrablast #8",
+ "game": "pokemon",
+ "match": [
+  "KARRABLAST",
+  "NOBLE VICTORIES",
+  "8"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-13",
+   "g": "CGC 9",
+   "usd": 85,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-11-08",
+   "g": "PSA 7",
+   "usd": 58,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/da652b9a-7192-480c-ba0d-6b6badcc82f3/sold"
+ ],
+ "note": "Era sweep 2011 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

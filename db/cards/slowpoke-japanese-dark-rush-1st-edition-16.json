@@ -1,0 +1,37 @@
+{
+ "id": "slowpoke-japanese-dark-rush-1st-edition-16",
+ "name": "2011 Pokémon Dark Rush 1st Edition Japanese Slowpoke #16",
+ "game": "pokemon",
+ "match": [
+  "SLOWPOKE",
+  "DARK RUSH",
+  "16"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-08",
+   "g": "PSA 10",
+   "usd": 168,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-27",
+   "g": "PSA 10",
+   "usd": 165,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/6b260a10-ad6c-422a-877e-c35926a03f36/sold"
+ ],
+ "note": "Era sweep 2011 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

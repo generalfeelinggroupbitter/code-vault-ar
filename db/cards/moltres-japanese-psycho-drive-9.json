@@ -1,0 +1,37 @@
+{
+ "id": "moltres-japanese-psycho-drive-9",
+ "name": "2011 Pokémon Japanese Black & White Psycho Drive Moltres #9",
+ "game": "pokemon",
+ "match": [
+  "MOLTRES",
+  "PSYCHO DRIVE",
+  "9"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-19",
+   "g": "PSA 10",
+   "usd": 209,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-04",
+   "g": "PSA 10",
+   "usd": 209,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/0cc5d3c3-e8e6-472c-904d-7688b4807eec/sold"
+ ],
+ "note": "Era sweep 2011 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

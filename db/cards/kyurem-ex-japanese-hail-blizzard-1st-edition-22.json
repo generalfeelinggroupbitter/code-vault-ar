@@ -1,0 +1,37 @@
+{
+ "id": "kyurem-ex-japanese-hail-blizzard-1st-edition-22",
+ "name": "2011 Pokémon Hail Blizzard 1st Edition Japanese Kyurem Ex #22",
+ "game": "pokemon",
+ "match": [
+  "KYUREM EX",
+  "HAIL BLIZZARD",
+  "22"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-07",
+   "g": "PSA 10",
+   "usd": 140,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-04",
+   "g": "PSA 10",
+   "usd": 140,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/e6a03368-36af-45bb-a33e-451cc5a383a2/sold"
+ ],
+ "note": "Era sweep 2011 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

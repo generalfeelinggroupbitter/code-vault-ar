@@ -1,0 +1,39 @@
+{
+ "id": "psychic-energy-call-of-legends-reverse-holo-92",
+ "name": "2011 Pokémon Call of Legends Reverse Holo Psychic Energy #92",
+ "game": "pokemon",
+ "match": [
+  "PSYCHIC ENERGY",
+  "CALL OF LEGENDS",
+  "92"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-28",
+   "g": "CGC 8.5",
+   "usd": 90,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-18",
+   "g": "PSA 10",
+   "usd": 4320,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/25d2e938-1dd6-42b0-8bb8-5d7f6af150f0/sold"
+ ],
+ "note": "Era sweep 2011 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

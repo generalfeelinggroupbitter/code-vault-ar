@@ -1,0 +1,39 @@
+{
+ "id": "tropical-beach-star-world-championships-promo-bw50",
+ "name": "2011 Pokémon Black and White Black Star World Championships Promo Semi-Finalist Tropical Beach #BW50",
+ "game": "pokemon",
+ "match": [
+  "TROPICAL BEACH",
+  "STAR WORLD CHAMPIONSHIPS",
+  "BW50"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-11",
+   "g": "CGC 8.5",
+   "usd": 967,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-12-11",
+   "g": "CGC 9",
+   "usd": 1275,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/fb1681e1-1646-4fdf-988f-08e46e2c46f3/sold"
+ ],
+ "note": "Era sweep 2011 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

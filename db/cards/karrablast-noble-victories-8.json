@@ -1,0 +1,39 @@
+{
+ "id": "karrablast-noble-victories-8",
+ "name": "2011 Pokémon Black & White Noble Victories Crosshatch-2011 City Championships Karrablast #8",
+ "game": "pokemon",
+ "match": [
+  "KARRABLAST",
+  "NOBLE VICTORIES",
+  "8"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-11",
+   "g": "PSA 9",
+   "usd": 70,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-28",
+   "g": "PSA 9",
+   "usd": 60,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/4aba72bd-d99d-4f49-bd8b-5e340509e9e9/sold"
+ ],
+ "note": "Era sweep 2011 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

@@ -1,0 +1,37 @@
+{
+ "id": "hippopotas-japanese-hail-blizzard-1st-edition-35",
+ "name": "2011 Pokémon Hail Blizzard 1st Edition Japanese Hippopotas #35",
+ "game": "pokemon",
+ "match": [
+  "HIPPOPOTAS",
+  "HAIL BLIZZARD",
+  "35"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-25",
+   "g": "PSA 10",
+   "usd": 180,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-25",
+   "g": "PSA 10",
+   "usd": 230,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/51555490-3a15-42c6-b207-9b8721f903c8/sold"
+ ],
+ "note": "Era sweep 2011 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

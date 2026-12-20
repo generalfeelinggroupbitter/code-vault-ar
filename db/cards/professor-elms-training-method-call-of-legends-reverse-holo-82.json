@@ -1,0 +1,39 @@
+{
+ "id": "professor-elms-training-method-call-of-legends-reverse-holo-82",
+ "name": "2011 Pokémon Call of Legends Reverse Foil Professor Elm's Training Method #82",
+ "game": "pokemon",
+ "match": [
+  "PROFESSOR ELMS TRAINING METHOD",
+  "CALL OF LEGENDS",
+  "82"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-02",
+   "g": "PSA 10",
+   "usd": 1200,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-09-26",
+   "g": "PSA 10",
+   "usd": 918,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/517aa283-04ab-45b2-bca3-b929da1b8e9f/sold"
+ ],
+ "note": "Era sweep 2011 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

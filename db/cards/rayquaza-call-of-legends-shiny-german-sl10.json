@@ -1,0 +1,39 @@
+{
+ "id": "rayquaza-call-of-legends-shiny-german-sl10",
+ "name": "2011 Call of Legends Shiny German Rayquaza #SL10",
+ "game": "pokemon",
+ "match": [
+  "RAYQUAZA",
+  "CALL OF LEGENDS SHINY GERMAN",
+  "SL10"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-13",
+   "g": "BGS 9",
+   "usd": 5716,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-12-06",
+   "g": "CGC 8.5",
+   "usd": 2306,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/c836de64-eda6-43ec-95c5-bcb0c721bf67/sold"
+ ],
+ "note": "Era sweep 2011 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

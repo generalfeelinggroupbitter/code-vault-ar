@@ -1,0 +1,37 @@
+{
+ "id": "regigigas-japanese-hail-blizzard-55",
+ "name": "2011 Pokémon Japanese Black & White Hail Blizzard Regigigas #55",
+ "game": "pokemon",
+ "match": [
+  "REGIGIGAS",
+  "HAIL BLIZZARD",
+  "55"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-25",
+   "g": "CGC 9",
+   "usd": 91,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-06",
+   "g": "BGS 8.5",
+   "usd": 150,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/3dba4b91-62f6-48bd-a2cf-aeffde6e6804/sold"
+ ],
+ "note": "Era sweep 2011 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}
