@@ -10641,3 +10641,5 @@ ninetales-call-of-legends-reverse-holo-17 | ONEREAD-DONE | 2026-12-20 | replaced
 umbreon-call-of-legends-german-holo-22 | ONEREAD-DONE | 2026-12-20 | replaced 2 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 15 grades
 espeon-call-of-legends-reverse-holo-4 | ONEREAD-DONE | 2026-12-20 | replaced 18 sales (last 12 months + Alt's span per grade) with 73 from Alt; pop 22 grades
 lucario-japanese-promo-106 | ONEREAD-DONE | 2026-12-20 | replaced 6 sales (last 12 months + Alt's span per grade) with 28 from Alt; pop 10 grades
+kyurem-ex-japanese-hail-blizzard-1st-edition-53 | ONEREAD-DONE | 2026-12-20 | replaced 7 sales (last 12 months + Alt's span per grade) with 37 from Alt; pop 17 grades
+n-japanese-red-collection-1st-edition-71 | ONEREAD-DONE | 2026-12-20 | replaced 6 sales (last 12 months + Alt's span per grade) with 38 from Alt; pop 16 grades

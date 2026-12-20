@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 407724 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 407786 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -77011,11 +77011,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 2 sales, newest 2026-12-13 at $455
 
 ## 2011 Pokémon Hail Blizzard Japanese 1st Edition Kyurem Ex #53
-`kyurem-ex-japanese-hail-blizzard-1st-edition-53` · checked 2026-12-20 · https://alt.xyz/itm/5f32025b-3d35-4764-81f6-df3a90e88d21/sold
+`kyurem-ex-japanese-hail-blizzard-1st-edition-53` · checked 2026-12-20 · https://alt.xyz/itm/5f32025b-3d35-4764-81f6-df3a90e88d21/sold, https://alt.xyz/itm/1f19a401-5462-4b9c-9b29-b0f26b6cd389/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-23 at $2,400
-- **PSA 9**: 2 sales, newest 2026-10-23 at $315
-- **PSA 8**: 3 sales, newest 2026-11-03 at $190
+- **PSA 10**: 12 sales, newest 2026-10-28 at $2,850
+- **PSA 9**: 15 sales, newest 2026-12-01 at $128
+- **PSA 8**: 5 sales, newest 2026-08-09 at $89
+- **CGC 9**: 2 sales, newest 2025-10-29 at $100
+- **CGC 8.5**: 1 sale, newest 2025-06-15 at $42
+- **CGC 4.5**: 1 sale, newest 2025-02-16 at $14
+- **CGC 5.5**: 1 sale, newest 2026-10-11 at $42
 
 ## 2011 Pokémon Hail Blizzard Unlimited Japanese Lucario #34
 `lucario-japanese-hail-blizzard-34` · checked 2026-12-20 · https://alt.xyz/itm/16c2b87b-97db-4a8a-9830-9cdde6d48fd1/sold
@@ -77431,10 +77435,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-11-01 at $65
 
 ## 2011 Pokémon Red Collection 1st Edition Japanese Sr N #71
-`n-japanese-red-collection-1st-edition-71` · checked 2026-12-20 · https://alt.xyz/itm/065a8858-b8ce-4240-97a9-0a4705f6980e/sold
+`n-japanese-red-collection-1st-edition-71` · checked 2026-12-20 · https://alt.xyz/itm/065a8858-b8ce-4240-97a9-0a4705f6980e/sold, https://alt.xyz/itm/4bf10035-8d1e-41d5-8518-dccae776e646/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-28 at $1,000
-- **PSA 9**: 1 sale, newest 2026-12-06 at $168
+- **PSA 10**: 16 sales, newest 2026-11-28 at $1,000
+- **PSA 9**: 9 sales, newest 2026-12-06 at $168
+- **PSA 8**: 6 sales, newest 2026-01-14 at $245
+- **PSA 7**: 3 sales, newest 2026-09-13 at $203
+- **PSA 6**: 3 sales, newest 2026-06-05 at $202
+- **PSA 1**: 1 sale, newest 2026-06-19 at $81
 
 ## 2011 Pokémon Red Collection 1st Edition Japanese Terrakion #68
 `terrakion-japanese-red-collection-1st-edition-68` · checked 2026-12-20 · https://alt.xyz/itm/dfbdc143-a0dc-4678-9186-5cab4885ec91/sold
