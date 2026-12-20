@@ -10607,3 +10607,5 @@ samurott-holo-31 | ONEREAD-DONE | 2026-12-20 | replaced 16 sales (last 12 months
 palkia-call-of-legends-holo-sl8 | ONEREAD-DONE | 2026-12-20 | replaced 46 sales (last 12 months + Alt's span per grade) with 147 from Alt; pop 30 grades
 zekrom-holo-47 | ONEREAD-DONE | 2026-12-20 | replaced 22 sales (last 12 months + Alt's span per grade) with 97 from Alt; pop 24 grades
 reshiram-holo-26 | ONEREAD-DONE | 2026-12-20 | replaced 19 sales (last 12 months + Alt's span per grade) with 92 from Alt; pop 26 grades
+mewtwo-ex-japanese-psycho-drive-1st-edition-55 | ONEREAD-DONE | 2026-12-20 | replaced 30 sales (last 12 months + Alt's span per grade) with 92 from Alt; pop 36 grades
+victini-japanese-red-collection-1st-edition-70 | ONEREAD-DONE | 2026-12-20 | replaced 22 sales (last 12 months + Alt's span per grade) with 61 from Alt; pop 24 grades

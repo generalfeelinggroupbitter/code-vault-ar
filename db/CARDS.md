@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 406315 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 406416 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -75235,14 +75235,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 3**: 1 sale, newest 2026-11-01 at $82
 
 ## 2011 Pokémon Black and White Red Collection Japanese 1st Edition Victini #70
-`victini-japanese-red-collection-1st-edition-70` · checked 2026-12-20 · https://alt.xyz/itm/262e53ca-8468-46de-8c30-27be924b2ebe/sold
+`victini-japanese-red-collection-1st-edition-70` · checked 2026-12-20 · https://alt.xyz/itm/262e53ca-8468-46de-8c30-27be924b2ebe/sold, https://alt.xyz/itm/93c6cba6-4a98-45b2-b680-e871d8ea4b9d/sold
 
-- **PSA 10**: 10 sales, newest 2026-12-03 at $2,820
-- **PSA 9**: 6 sales, newest 2026-12-17 at $611
-- **PSA 8**: 2 sales, newest 2026-12-02 at $325
-- **PSA 7**: 2 sales, newest 2026-12-06 at $210
-- **PSA 1**: 1 sale, newest 2026-09-28 at $250
+- **PSA 10**: 11 sales, newest 2026-12-03 at $2,820
+- **PSA 9**: 16 sales, newest 2026-12-17 at $611
+- **PSA 8**: 5 sales, newest 2026-12-02 at $325
+- **PSA 7**: 3 sales, newest 2026-12-06 at $210
+- **PSA 6**: 4 sales, newest 2026-02-01 at $154
+- **PSA 5**: 1 sale, newest 2025-10-09 at $92
+- **PSA 3**: 2 sales, newest 2026-09-11 at $114
+- **PSA 2**: 1 sale, newest 2024-10-07 at $19
+- **PSA 1**: 6 sales, newest 2026-09-28 at $250
+- **CGC 9.5**: 2 sales, newest 2025-01-04 at $106
 - **CGC 8.5**: 1 sale, newest 2026-11-26 at $264
+- **BGS 10**: 3 sales, newest 2025-10-19 at $1,575
+- **BGS 9**: 1 sale, newest 2026-07-05 at $414
+- **CGC 4**: 4 sales, newest 2026-05-18 at $61
+- **PSA 8.5**: 1 sale, newest 2023-10-29 at $298
 
 ## 2011 Pokémon Black and White Reverse Holo Emboar #19
 `emboar-reverse-holo-19` · checked 2026-12-20 · https://alt.xyz/itm/007a0451-b950-4fa6-88b7-4a85cd6ac450/sold
@@ -77181,14 +77190,31 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-12-13 at $228
 
 ## 2011 Pokémon Psycho Drive Japanese 1st Edition Mewtwo Ex #55
-`mewtwo-ex-japanese-psycho-drive-1st-edition-55` · checked 2026-12-20 · https://alt.xyz/itm/1cbed77f-adb2-4ba4-86de-bb4f89cf66d2/sold
+`mewtwo-ex-japanese-psycho-drive-1st-edition-55` · checked 2026-12-20 · https://alt.xyz/itm/1cbed77f-adb2-4ba4-86de-bb4f89cf66d2/sold, https://alt.xyz/itm/60937554-ecc2-4123-897b-7e5600733096/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-10 at $2,340
-- **PSA 9**: 3 sales, newest 2026-10-19 at $785
-- **PSA 8**: 5 sales, newest 2026-11-01 at $264
-- **PSA 7**: 4 sales, newest 2026-12-13 at $200
-- **CGC 8**: 1 sale, newest 2026-11-20 at $250
-- **CGC 2**: 1 sale, newest 2026-11-27 at $50
+- **PSA 10**: 15 sales, newest 2026-12-10 at $2,340
+- **PSA 9**: 14 sales, newest 2026-10-19 at $785
+- **PSA 8**: 15 sales, newest 2026-11-01 at $264
+- **PSA 7**: 5 sales, newest 2026-12-13 at $200
+- **PSA 6**: 5 sales, newest 2026-09-06 at $86
+- **PSA 5**: 4 sales, newest 2026-09-05 at $62
+- **PSA 4**: 2 sales, newest 2026-05-03 at $60
+- **PSA 3**: 3 sales, newest 2026-09-15 at $52
+- **PSA 1**: 3 sales, newest 2026-08-17 at $100
+- **CGC 10**: 4 sales, newest 2025-09-06 at $279
+- **CGC 9.5**: 5 sales, newest 2026-09-20 at $516
+- **CGC 8**: 3 sales, newest 2026-11-20 at $250
+- **BGS 9.5**: 1 sale, newest 2026-07-10 at $664
+- **BGS 5**: 1 sale, newest 2026-03-21 at $48
+- **CGC 2**: 2 sales, newest 2026-11-27 at $50
+- **CGC 3**: 1 sale, newest 2024-11-19 at $10
+- **CGC 5.5**: 1 sale, newest 2026-05-18 at $66
+- **CGC 6**: 1 sale, newest 2025-03-23 at $45
+- **CGC 6.5**: 1 sale, newest 2024-10-20 at $20
+- **CGC 7.5**: 2 sales, newest 2025-12-28 at $49
+- **CGC Pristine 10**: 1 sale, newest 2024-09-24 at $455
+- **PSA 2.5**: 2 sales, newest 2026-09-14 at $120
+- **PSA 8.5**: 1 sale, newest 2026-05-14 at $275
 
 ## 2011 Pokémon Red Collection 1st Edition Japanese Kyurem #24
 `kyurem-japanese-red-collection-1st-edition-24` · checked 2026-12-20 · https://alt.xyz/itm/55de95a4-81d1-4718-9e15-f48848c9fdbc/sold
