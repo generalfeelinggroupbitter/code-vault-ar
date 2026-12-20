@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 421461 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 421465 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -80164,10 +80164,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-10-03 at $1,100
 
 ## 2012 Pokémon Black and White Dark Explorers Reverse Holo Scyther #4
-`scyther-dark-explorers-reverse-holo-4` · checked 2026-12-20 · https://alt.xyz/itm/10bc1461-d73b-4112-8e20-642ff0d3f8a7/sold
+`scyther-dark-explorers-reverse-holo-4` · checked 2026-12-21 · https://alt.xyz/itm/10bc1461-d73b-4112-8e20-642ff0d3f8a7/sold, https://alt.xyz/itm/be237915-ca24-4923-a43c-aaf7f3502f13/sold
 
 - **PSA 9**: 1 sale, newest 2026-10-13 at $1,250
-- **CGC 9.5**: 1 sale, newest 2026-11-07 at $50
+- **PSA 7**: 1 sale, newest 2025-08-31 at $16
+- **CGC 9.5**: 3 sales, newest 2026-11-07 at $50
+- **CGC 9**: 1 sale, newest 2025-11-02 at $12
 
 ## 2012 Pokémon Black and White Dark Explorers Reverse Holo Umbreon #60
 `umbreon-dark-explorers-reverse-holo-60` · checked 2026-12-21 · https://alt.xyz/itm/f6235d43-5f43-4bb8-a53c-8651c5bb43a3/sold, https://alt.xyz/itm/dfc20374-c04e-4417-8cbc-a899336c295d/sold
