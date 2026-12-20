@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 412280 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 412340 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -77977,9 +77977,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-07-07 at $140
 
 ## 2011 Pokémon Japanese Black & White Promo Gym Challenge Swanna #92
-`swanna-japanese-promo-92` · checked 2026-12-20 · https://alt.xyz/itm/70001fcc-1399-4f95-9b11-d1503882e535/sold
+`swanna-japanese-promo-92` · checked 2026-12-21 · https://alt.xyz/itm/70001fcc-1399-4f95-9b11-d1503882e535/sold, https://alt.xyz/itm/1f2ed54c-5596-4220-a387-9117a8cb4b21/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-15 at $86
+- **PSA 10**: 9 sales, newest 2026-11-15 at $86
+- **PSA 9**: 1 sale, newest 2025-11-02 at $30
+- **PSA 7**: 1 sale, newest 2023-10-29 at $7
+- **CGC 10**: 6 sales, newest 2025-08-05 at $21
+- **CGC 9**: 1 sale, newest 2026-10-18 at $20
+- **CGC 7.5**: 1 sale, newest 2026-09-06 at $12
+- **CGC Pristine 10**: 2 sales, newest 2026-10-18 at $44
 
 ## 2011 Pokémon Japanese Black & White Promo Pizza-La Campaign Axew #50
 `axew-japanese-promo-50` · checked 2026-12-20 · https://alt.xyz/itm/012d563f-ef6e-43bd-b749-13593d0f58f3/sold, https://alt.xyz/itm/01aec72a-5c95-4759-987b-7b379cc5fb01/sold
@@ -78039,11 +78045,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 2 sales, newest 2026-02-01 at $16
 
 ## 2011 Pokémon Japanese Black & White Red Collection 1st Edition Haxorus #58
-`haxorus-japanese-red-collection-1st-edition-58` · checked 2026-12-20 · https://alt.xyz/itm/200c03da-0749-470d-8f0f-47cff08ceb2c/sold
+`haxorus-japanese-red-collection-1st-edition-58` · checked 2026-12-21 · https://alt.xyz/itm/200c03da-0749-470d-8f0f-47cff08ceb2c/sold, https://alt.xyz/itm/7d5fadf6-019b-4229-9ead-bd29acaaea94/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-17 at $153
+- **PSA 10**: 16 sales, newest 2026-10-17 at $153
 - **PSA 9**: 1 sale, newest 2026-12-09 at $60
-- **CGC 10**: 1 sale, newest 2026-10-14 at $80
+- **PSA 8**: 2 sales, newest 2026-10-21 at $32
+- **CGC 10**: 10 sales, newest 2026-10-14 at $80
+- **CGC 9.5**: 1 sale, newest 2024-12-15 at $8
+- **CGC 8.5**: 7 sales, newest 2026-09-11 at $16
+- **CGC 4**: 3 sales, newest 2026-10-11 at $11
+- **CGC 6**: 1 sale, newest 2026-09-20 at $8
+- **CGC Pristine 10**: 4 sales, newest 2026-01-18 at $34
 
 ## 2011 Pokémon Japanese Black & White Red Collection Full Art/Terrakion #68
 `full-art-terrakion-japanese-red-collection-68` · checked 2026-12-20 · https://alt.xyz/itm/2c8795ba-af0d-4674-a886-5b2a7128332a/sold, https://alt.xyz/itm/10e18f2e-7bae-452f-a9a9-e136ba425c8e/sold

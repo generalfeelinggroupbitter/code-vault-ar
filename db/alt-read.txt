@@ -10817,3 +10817,5 @@ landorus-japanese-promo-47 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 
 tepig-star-promo-holo-bw02 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 29 from Alt; pop 17 grades
 reshiram-star-promo-holo-bw004 | ONEREAD-DONE | 2026-12-21 | replaced 5 sales (last 12 months + Alt's span per grade) with 39 from Alt; pop 23 grades
 victini-noble-victories-14 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 25 from Alt; pop 15 grades
+haxorus-japanese-red-collection-1st-edition-58 | ONEREAD-DONE | 2026-12-21 | replaced 4 sales (last 12 months + Alt's span per grade) with 45 from Alt; pop 16 grades
+swanna-japanese-promo-92 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 21 from Alt; pop 11 grades
