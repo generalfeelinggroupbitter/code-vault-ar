@@ -10643,3 +10643,4 @@ espeon-call-of-legends-reverse-holo-4 | ONEREAD-DONE | 2026-12-20 | replaced 18 
 lucario-japanese-promo-106 | ONEREAD-DONE | 2026-12-20 | replaced 6 sales (last 12 months + Alt's span per grade) with 28 from Alt; pop 10 grades
 kyurem-ex-japanese-hail-blizzard-1st-edition-53 | ONEREAD-DONE | 2026-12-20 | replaced 7 sales (last 12 months + Alt's span per grade) with 37 from Alt; pop 17 grades
 n-japanese-red-collection-1st-edition-71 | ONEREAD-DONE | 2026-12-20 | replaced 6 sales (last 12 months + Alt's span per grade) with 38 from Alt; pop 16 grades
+cobalion-japanese-promo-37 | ONEREAD-DONE | 2026-12-20 | replaced 9 sales (last 12 months + Alt's span per grade) with 28 from Alt; pop 6 grades

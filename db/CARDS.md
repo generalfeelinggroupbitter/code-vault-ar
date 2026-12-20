@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 407786 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 407805 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -77217,10 +77217,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-12-16 at $714
 
 ## 2011 Pokémon Japanese Black & White Promo Corocoro Cobalion #37
-`cobalion-japanese-promo-37` · checked 2026-12-20 · https://alt.xyz/itm/0aa9d61f-69cc-41cd-86d8-19958cb774e5/sold
+`cobalion-japanese-promo-37` · checked 2026-12-20 · https://alt.xyz/itm/0aa9d61f-69cc-41cd-86d8-19958cb774e5/sold, https://alt.xyz/itm/d8a5efce-4ef3-42fa-be3b-1feb7fc597b4/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-13 at $2,025
-- **PSA 9**: 1 sale, newest 2026-11-15 at $372
+- **PSA 10**: 16 sales, newest 2026-12-13 at $2,025
+- **PSA 9**: 6 sales, newest 2026-11-15 at $372
+- **PSA 8**: 4 sales, newest 2026-08-18 at $400
+- **PSA 7**: 1 sale, newest 2025-12-27 at $130
+- **PSA 6**: 1 sale, newest 2023-04-10 at $175
 
 ## 2011 Pokémon Japanese Black & White Promo Corocoro Virizion #39
 `virizion-japanese-promo-39` · checked 2026-12-20 · https://alt.xyz/itm/41f78c40-5ff1-47bc-a533-86bd608f8fbf/sold
