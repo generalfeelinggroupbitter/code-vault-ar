@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 418267 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 418347 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -81958,11 +81958,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1**: 1 sale, newest 2026-10-22 at $91
 
 ## 2012 Pokémon Japanese Black and White Promo Zekrom Ex #159
-`zekrom-ex-japanese-promo-159` · checked 2026-12-20 · https://alt.xyz/itm/fabe105f-5a16-4022-9b12-d9ce6435ea4d/sold
+`zekrom-ex-japanese-promo-159` · checked 2026-12-21 · https://alt.xyz/itm/fabe105f-5a16-4022-9b12-d9ce6435ea4d/sold, https://alt.xyz/itm/e4a26eda-9e28-4905-8a2c-bf0bda34ee57/sold
 
 - **PSA 10**: 16 sales, newest 2026-11-22 at $2,880
-- **PSA 9**: 3 sales, newest 2026-11-29 at $322
-- **PSA 8**: 1 sale, newest 2026-11-04 at $424
+- **PSA 9**: 16 sales, newest 2026-11-29 at $322
+- **PSA 8**: 14 sales, newest 2026-11-04 at $424
+- **PSA 7**: 8 sales, newest 2026-08-15 at $150
+- **PSA 6**: 6 sales, newest 2026-12-20 at $135
+- **PSA 5**: 3 sales, newest 2025-10-12 at $54
+- **PSA 4**: 2 sales, newest 2025-08-16 at $34
+- **PSA 3**: 1 sale, newest 2026-09-03 at $90
+- **PSA 1**: 6 sales, newest 2026-12-20 at $100
+- **CGC 9.5**: 1 sale, newest 2024-06-06 at $93
+- **CGC 9**: 3 sales, newest 2026-06-23 at $419
+- **CGC 2.5**: 1 sale, newest 2024-04-21 at $16
+- **CGC 7.5**: 1 sale, newest 2025-12-12 at $60
 
 ## 2012 Pokémon Japanese Black and White Thunder Knuckle 1st Edition Dragonair #39
 `dragonair-japanese-thunder-knuckle-1st-edition-39` · checked 2026-12-20 · https://alt.xyz/itm/01acb518-617b-47f4-9330-188abccd5ee6/sold
@@ -82377,10 +82387,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 1 sale, newest 2026-10-01 at $70
 
 ## 2012 Pokémon World Championships Promo World Championships Staff Tropical Beach #BW50
-`tropical-beach-world-championships-promo-staff-bw50` · checked 2026-12-20 · https://alt.xyz/itm/cd5c9145-f2f8-4f4d-92de-13958399d883/sold
+`tropical-beach-world-championships-promo-staff-bw50` · checked 2026-12-21 · https://alt.xyz/itm/cd5c9145-f2f8-4f4d-92de-13958399d883/sold, https://alt.xyz/itm/dc988c22-7b2d-4ba2-b9e7-00d14e4d5cd2/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-09 at $4,568
+- **PSA 9**: 10 sales, newest 2026-10-09 at $4,568
+- **PSA 8**: 7 sales, newest 2025-05-11 at $516
+- **PSA 7**: 1 sale, newest 2024-04-26 at $587
+- **PSA 6**: 1 sale, newest 2026-07-09 at $563
+- **PSA 5**: 1 sale, newest 2022-10-24 at $361
+- **CGC 9**: 1 sale, newest 2024-02-26 at $333
+- **CGC 8.5**: 1 sale, newest 2026-08-21 at $950
 - **CGC 4**: 1 sale, newest 2026-11-01 at $660
+- **CGC 5**: 1 sale, newest 2025-03-02 at $490
 - **CGC 6**: 1 sale, newest 2026-11-01 at $660
 
 ## 2012 Thunder Knuckle - Bw8 (Blue) Japanese 1st Edition Super Rare Tornadus Ex #54

@@ -10956,3 +10956,5 @@ luxray-next-destinies-46 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12
 eevee-dark-explorers-holo-84 | ONEREAD-DONE | 2026-12-21 | replaced 11 sales (last 12 months + Alt's span per grade) with 134 from Alt; pop 24 grades
 heatran-ex-japanese-spiral-force-1st-edition-52 | ONEREAD-DONE | 2026-12-21 | replaced 16 sales (last 12 months + Alt's span per grade) with 57 from Alt; pop 15 grades
 rayquaza-ex-dragons-exalted-85 | ONEREAD-DONE | 2026-12-21 | replaced 81 sales (last 12 months + Alt's span per grade) with 198 from Alt; pop 36 grades
+tropical-beach-world-championships-promo-staff-bw50 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 25 from Alt; pop 17 grades
+zekrom-ex-japanese-promo-159 | ONEREAD-DONE | 2026-12-21 | replaced 20 sales (last 12 months + Alt's span per grade) with 78 from Alt; pop 27 grades
