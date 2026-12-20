@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 425068 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 425121 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -79195,9 +79195,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 4 sales, newest 2026-12-13 at $54
 
 ## 2012 Pokémon Black & White Dragon Vault Crosshatch-2013 Autumn Region Championships-Staff Bagon-Holo #6
-`bagon-holo-dragon-vault-staff-holo-6` · checked 2026-12-20 · https://alt.xyz/itm/af099dfb-9691-4ce8-a6af-a7dbb5ca5a50/sold
+`bagon-holo-dragon-vault-staff-holo-6` · checked 2026-12-21 · https://alt.xyz/itm/af099dfb-9691-4ce8-a6af-a7dbb5ca5a50/sold, https://alt.xyz/itm/eaa0a586-fa78-4f60-a5f6-55c9978fd3ca/sold
 
-- **PSA 7**: 2 sales, newest 2026-12-18 at $370
+- **PSA 10**: 2 sales, newest 2026-07-05 at $1,304
+- **PSA 9**: 7 sales, newest 2025-01-14 at $71
+- **PSA 8**: 3 sales, newest 2025-10-03 at $71
+- **PSA 7**: 7 sales, newest 2026-12-18 at $370
 
 ## 2012 Pokémon Black & White Dragon Vault Crosshatch-2013 Spring Regional Championships Shelgon #7
 `shelgon-dragon-vault-7` · checked 2026-12-21 · https://alt.xyz/itm/9dc4614c-49b3-4f37-ae02-5d5b907da815/sold, https://alt.xyz/itm/a95d3674-873a-431f-9894-d6de64296f9d/sold, https://alt.xyz/itm/5940b594-b767-4914-8180-2491f8578fc3/sold
@@ -80224,11 +80227,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **Factory Sealed**: 4 sales, newest 2026-11-06 at $75
 
 ## 2012 Pokémon Black and White Dark Explorers Promos Jolteon #37108
-`jolteon-dark-explorers-promo-37108` · checked 2026-12-20 · https://alt.xyz/itm/d8fbe038-199b-4355-901b-e931a8e5f98d/sold
+`jolteon-dark-explorers-promo-37108` · checked 2026-12-21 · https://alt.xyz/itm/d8fbe038-199b-4355-901b-e931a8e5f98d/sold, https://alt.xyz/itm/c244c845-07de-4339-b5bf-63f041f3a443/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-07 at $370
-- **PSA 8**: 2 sales, newest 2026-12-10 at $300
+- **PSA 9**: 9 sales, newest 2026-10-07 at $370
+- **PSA 8**: 9 sales, newest 2026-12-10 at $300
+- **PSA 7**: 6 sales, newest 2026-02-07 at $85
+- **PSA 6**: 3 sales, newest 2024-03-04 at $23
+- **PSA 5**: 3 sales, newest 2025-03-29 at $88
+- **CGC 9.5**: 1 sale, newest 2026-02-04 at $140
+- **CGC 9**: 1 sale, newest 2024-04-09 at $50
+- **CGC 8.5**: 4 sales, newest 2026-03-29 at $108
+- **CGC 7**: 1 sale, newest 2025-10-01 at $100
 - **BGS 8**: 1 sale, newest 2026-12-06 at $191
+- **CGC 6.5**: 1 sale, newest 2026-07-26 at $52
+- **CGC 7.5**: 1 sale, newest 2024-11-10 at $52
 
 ## 2012 Pokémon Black and White Dark Explorers Promos Regional Championship Staff Jolteon #37
 `jolteon-dark-explorers-promo-staff-37` · checked 2026-12-21 · https://alt.xyz/itm/3f5567d5-5065-4372-a064-aa401a42cdf2/sold, https://alt.xyz/itm/97d714cf-8431-4f23-ac2b-463fcc5af5c6/sold
