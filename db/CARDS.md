@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 412102 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 412160 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -74120,10 +74120,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2025-11-30 at $26
 
 ## 2011 Black & White Promos Japanese Psycho Drive Hail Blizzard Booster Pack Promotion Luxio #103
-`luxio-japanese-promo-103` · checked 2026-12-20 · https://alt.xyz/itm/3ce11bb6-53d2-407c-b06b-034b63e31583/sold
+`luxio-japanese-promo-103` · checked 2026-12-21 · https://alt.xyz/itm/3ce11bb6-53d2-407c-b06b-034b63e31583/sold, https://alt.xyz/itm/3e9d3849-0dfa-4d67-a794-7d5c625bf98b/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-09 at $223
-- **PSA 9**: 2 sales, newest 2026-11-19 at $124
+- **PSA 10**: 16 sales, newest 2026-11-09 at $223
+- **PSA 9**: 6 sales, newest 2026-11-19 at $124
+- **PSA 6**: 1 sale, newest 2021-10-28 at $10
+- **PSA 5**: 1 sale, newest 2026-11-08 at $13
+- **CGC 10**: 4 sales, newest 2026-12-14 at $35
+- **CGC 8.5**: 2 sales, newest 2026-06-09 at $10
+- **CGC Authentic**: 1 sale, newest 2025-12-31 at $8
 
 ## 2011 Black & White Promos Japanese Psycho Drive Hail Blizzard Booster Pack Promotion Meowth #105
 `meowth-japanese-promo-105` · checked 2026-12-20 · https://alt.xyz/itm/29348f7d-af3c-4fec-85d1-3f39d4fb2a43/sold, https://alt.xyz/itm/8e0c77aa-6b0a-42ed-8a49-86e722bd4402/sold
@@ -78064,10 +78069,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-02-15 at $45
 
 ## 2011 Pokémon Psycho Drive 1st Edition Japanese Kyogre Ex #15
-`kyogre-ex-japanese-psycho-drive-1st-edition-15` · checked 2026-12-20 · https://alt.xyz/itm/5a9386c6-b47a-46ff-ba2a-aa485c10f20b/sold
+`kyogre-ex-japanese-psycho-drive-1st-edition-15` · checked 2026-12-21 · https://alt.xyz/itm/5a9386c6-b47a-46ff-ba2a-aa485c10f20b/sold, https://alt.xyz/itm/fbbbcb9f-f8b2-499e-9bdb-96e986d15794/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-12 at $131
-- **PSA 9**: 3 sales, newest 2026-12-16 at $52
+- **PSA 10**: 16 sales, newest 2026-12-12 at $131
+- **PSA 9**: 15 sales, newest 2026-12-16 at $52
+- **PSA 8**: 1 sale, newest 2026-04-20 at $33
+- **PSA 4**: 1 sale, newest 2026-03-25 at $25
+- **CGC 10**: 2 sales, newest 2025-06-30 at $57
+- **CGC 8**: 1 sale, newest 2026-11-01 at $25
+- **BGS 9.5**: 1 sale, newest 2023-06-11 at $336
+- **BGS 8.5**: 1 sale, newest 2026-12-07 at $39
+- **CGC Pristine 10**: 2 sales, newest 2026-02-12 at $103
 
 ## 2011 Pokémon Psycho Drive 1st Edition Japanese Meowth #45
 `meowth-japanese-psycho-drive-1st-edition-45` · checked 2026-12-20 · https://alt.xyz/itm/f3a798f3-95d2-4cb7-9f26-ddb02ebeed1c/sold, https://alt.xyz/itm/e4682ba3-ab37-4e99-b50b-9d674e750c8a/sold

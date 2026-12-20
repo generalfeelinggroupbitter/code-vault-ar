@@ -10809,3 +10809,5 @@ zoroark-japanese-dark-rush-bw4-1st-edition-holo-49 | ONEREAD-DONE | 2026-12-21 |
 hippowdon-japanese-hail-blizzard-1st-edition-36 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 3 from Alt; pop 1 grades
 hippopotas-japanese-hail-blizzard-1st-edition-35 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 3 from Alt; pop 3 grades
 vaporeon-japanese-dark-rush-1st-edition-18 | ONEREAD-DONE | 2026-12-21 | replaced 4 sales (last 12 months + Alt's span per grade) with 60 from Alt; pop 14 grades
+luxio-japanese-promo-103 | ONEREAD-DONE | 2026-12-21 | replaced 5 sales (last 12 months + Alt's span per grade) with 31 from Alt; pop 13 grades
+kyogre-ex-japanese-psycho-drive-1st-edition-15 | ONEREAD-DONE | 2026-12-21 | replaced 8 sales (last 12 months + Alt's span per grade) with 40 from Alt; pop 20 grades
