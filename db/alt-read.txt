@@ -10748,3 +10748,5 @@ clefairy-call-of-legends-reverse-holo-54 | ONEREAD-DONE | 2026-12-20 | replaced 
 darkness-energy-japanese-promo-89 | ONEREAD-DONE | 2026-12-20 | replaced 3 sales (last 12 months + Alt's span per grade) with 4 from Alt; pop 3 grades
 cleffa-reverse-foil-call-of-legends-reverse-holo-24 | ONEREAD-DONE | 2026-12-20 | replaced 2 sales (last 12 months + Alt's span per grade) with 11 from Alt; pop 5 grades
 victini-promo-bw32 | ONEREAD-DONE | 2026-12-20 | replaced 3 sales (last 12 months + Alt's span per grade) with 20 from Alt; pop 17 grades
+cyndaquil-call-of-legends-reverse-holo-55 | ONEREAD-DONE | 2026-12-20 | replaced 4 sales (last 12 months + Alt's span per grade) with 19 from Alt; pop 11 grades
+moltres-japanese-psycho-drive-1st-edition-9 | ONEREAD-DONE | 2026-12-20 | replaced 6 sales (last 12 months + Alt's span per grade) with 46 from Alt; pop 20 grades

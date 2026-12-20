@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 410618 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 410673 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -74179,12 +74179,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2026-12-10 at $51
 
 ## 2011 Call of Legends English Reverse Holo Cyndaquil #55
-`cyndaquil-call-of-legends-reverse-holo-55` · checked 2026-12-20 · https://alt.xyz/itm/db105767-846d-4fd5-bc30-f2f43ea3de08/sold
+`cyndaquil-call-of-legends-reverse-holo-55` · checked 2026-12-20 · https://alt.xyz/itm/db105767-846d-4fd5-bc30-f2f43ea3de08/sold, https://alt.xyz/itm/7751a488-740e-4d6c-9938-ee75838a8d8a/sold
 
-- **PSA 9**: 1 sale, newest 2026-09-22 at $475
-- **PSA 8**: 1 sale, newest 2026-11-08 at $103
+- **PSA 10**: 2 sales, newest 2025-07-21 at $243
+- **PSA 9**: 7 sales, newest 2026-09-22 at $475
+- **PSA 8**: 3 sales, newest 2026-11-08 at $103
+- **PSA 7**: 2 sales, newest 2026-06-30 at $16
+- **PSA 6**: 1 sale, newest 2026-08-12 at $22
+- **CGC 8**: 1 sale, newest 2026-08-17 at $50
 - **BGS 9.5**: 1 sale, newest 2026-12-13 at $217
 - **CGC 7.5**: 1 sale, newest 2026-10-05 at $50
+- **CGC Authentic**: 1 sale, newest 2025-09-21 at $12
 
 ## 2011 Call of Legends English Reverse Holo Darkness Energy #94
 `darkness-energy-call-of-legends-reverse-holo-94` · checked 2026-12-20 · https://alt.xyz/itm/9490a523-62c5-4fdd-b51d-6774d94d29ba/sold, https://alt.xyz/itm/3cc54a5e-499d-4fca-ba91-da972940b036/sold
@@ -77843,9 +77848,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-11-22 at $51
 
 ## 2011 Pokémon Psycho Drive 1st Edition Japanese Moltres #9
-`moltres-japanese-psycho-drive-1st-edition-9` · checked 2026-12-20 · https://alt.xyz/itm/499fbe25-fcf4-40eb-acad-310ec03acaeb/sold
+`moltres-japanese-psycho-drive-1st-edition-9` · checked 2026-12-20 · https://alt.xyz/itm/499fbe25-fcf4-40eb-acad-310ec03acaeb/sold, https://alt.xyz/itm/3ef98dc6-5a53-4878-a9f7-68f00fcfddce/sold
 
-- **PSA 10**: 6 sales, newest 2026-11-22 at $150
+- **PSA 10**: 16 sales, newest 2026-11-22 at $153
+- **PSA 9**: 15 sales, newest 2025-11-14 at $31
+- **PSA 8**: 1 sale, newest 2025-08-17 at $16
+- **PSA 7**: 1 sale, newest 2026-10-19 at $19
+- **CGC 10**: 1 sale, newest 2025-10-01 at $24
+- **CGC 9.5**: 1 sale, newest 2025-10-04 at $16
+- **CGC 9**: 2 sales, newest 2026-10-18 at $11
+- **CGC 8.5**: 1 sale, newest 2026-11-01 at $26
+- **CGC 8**: 1 sale, newest 2026-10-25 at $12
+- **CGC 4**: 1 sale, newest 2025-07-14 at $9
+- **CGC 7.5**: 1 sale, newest 2026-10-11 at $8
+- **CGC Pristine 10**: 5 sales, newest 2026-10-31 at $160
 
 ## 2011 Pokémon Psycho Drive 1st Edition Japanese Shaymin #5
 `shaymin-japanese-psycho-drive-1st-edition-5` · checked 2026-12-20 · https://alt.xyz/itm/aef3b6da-63b3-47c2-a46f-3550fae9d2e7/sold
