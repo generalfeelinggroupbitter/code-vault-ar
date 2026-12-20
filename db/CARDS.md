@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 421226 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 421260 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -81262,12 +81262,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 1 sale, newest 2026-11-19 at $50
 
 ## 2012 Pokémon Black and White Promo Japanese Espeon #187BWP
-`espeon-japanese-promo-187` · checked 2026-12-20 · https://alt.xyz/itm/809cdf61-6fd1-4e68-8f47-9012cc42e12d/sold
+`espeon-japanese-promo-187` · checked 2026-12-21 · https://alt.xyz/itm/809cdf61-6fd1-4e68-8f47-9012cc42e12d/sold, https://alt.xyz/itm/1db7f683-7167-4cf6-b5bb-58f75dec73d1/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-17 at $1,325
-- **PSA 9**: 5 sales, newest 2026-12-16 at $198
-- **PSA 6**: 1 sale, newest 2026-12-11 at $140
+- **PSA 10**: 16 sales, newest 2026-12-17 at $1,325
+- **PSA 9**: 16 sales, newest 2026-12-16 at $206
+- **PSA 8**: 2 sales, newest 2026-02-26 at $120
+- **PSA 7**: 1 sale, newest 2024-05-30 at $75
+- **PSA 6**: 3 sales, newest 2026-12-11 at $140
+- **PSA 5**: 4 sales, newest 2026-07-12 at $49
+- **CGC 9**: 1 sale, newest 2023-11-24 at $50
+- **CGC 4.5**: 1 sale, newest 2026-07-13 at $93
 - **CGC 5**: 1 sale, newest 2026-10-08 at $79
+- **CGC Authentic**: 1 sale, newest 2025-05-25 at $46
 
 ## 2012 Pokémon Black and White Promo Japanese Holo Eevee #189BWP
 `eevee-japanese-promo-holo-189` · checked 2026-12-21 · https://alt.xyz/itm/be53f73d-4124-4155-a06a-2076e9f6af78/sold, https://alt.xyz/itm/43d0ed95-4390-433d-9d14-a3b0dafb833c/sold
