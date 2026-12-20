@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 422743 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 422832 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -78854,10 +78854,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 4**: 1 sale, newest 2023-06-05 at $40
 
 ## 2012 Dragon Blade - Bw5 (Orange) Japanese 1st Edition Super Rare Registeel Ex #52
-`registeel-ex-japanese-dragon-blade-bw5-orange-1st-edition-52` · checked 2026-12-20 · https://alt.xyz/itm/6733de77-02df-4edc-b82c-027e80cf7492/sold
+`registeel-ex-japanese-dragon-blade-bw5-orange-1st-edition-52` · checked 2026-12-21 · https://alt.xyz/itm/6733de77-02df-4edc-b82c-027e80cf7492/sold, https://alt.xyz/itm/26532ee9-d2f6-4143-bcbf-bab935bb930e/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-04 at $500
-- **PSA 9**: 1 sale, newest 2026-10-07 at $130
+- **PSA 10**: 16 sales, newest 2026-12-04 at $500
+- **PSA 9**: 15 sales, newest 2026-10-07 at $130
+- **PSA 8**: 5 sales, newest 2026-08-08 at $128
+- **PSA 7**: 3 sales, newest 2026-01-08 at $45
+- **PSA 6**: 1 sale, newest 2026-01-28 at $37
+- **PSA 2**: 1 sale, newest 2026-07-29 at $41
+- **CGC 10**: 2 sales, newest 2026-05-01 at $151
+- **CGC 9.5**: 2 sales, newest 2026-05-31 at $130
+- **CGC 8.5**: 3 sales, newest 2026-08-14 at $100
+- **CGC 7**: 1 sale, newest 2026-01-04 at $30
+- **CGC 5.5**: 1 sale, newest 2026-11-29 at $31
+- **CGC Authentic**: 1 sale, newest 2026-05-17 at $16
+- **CGC Pristine 10**: 3 sales, newest 2025-11-24 at $225
 
 ## 2012 Dragon Blast - Bw5 (Green) Japanese Mew Ex #51
 `mew-ex-japanese-dragon-blast-bw5-green-51` · checked 2026-12-21 · https://alt.xyz/itm/c6492fb5-656a-4cf9-9f6b-8edc0e3edb40/sold, https://alt.xyz/itm/17c62ea2-5002-42d1-9e2f-20c82b4cc96d/sold
@@ -82616,11 +82627,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-10-24 at $55
 
 ## 2012 Pokémon Jpn B & W Holo 1st Edition Giratina #35
-`giratina-jpn-b-w-1st-edition-holo-35` · checked 2026-12-20 · https://alt.xyz/itm/aa7a31c8-dae5-432f-b444-dfcf45e29cf3/sold
+`giratina-jpn-b-w-1st-edition-holo-35` · checked 2026-12-21 · https://alt.xyz/itm/aa7a31c8-dae5-432f-b444-dfcf45e29cf3/sold, https://alt.xyz/itm/e3c3a050-78e3-4c0b-8c8a-3c324586c5e4/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-10 at $750
-- **PSA 9**: 1 sale, newest 2026-09-27 at $100
-- **PSA 8**: 2 sales, newest 2026-10-08 at $60
+- **PSA 10**: 16 sales, newest 2026-10-10 at $750
+- **PSA 9**: 16 sales, newest 2026-09-27 at $100
+- **PSA 8**: 6 sales, newest 2026-10-08 at $60
+- **PSA 7**: 2 sales, newest 2026-09-19 at $36
+- **PSA 6**: 1 sale, newest 2025-07-23 at $20
+- **CGC 10**: 2 sales, newest 2025-08-22 at $41
+- **CGC 9.5**: 1 sale, newest 2024-10-20 at $23
+- **CGC 9**: 2 sales, newest 2026-08-15 at $45
+- **CGC 8.5**: 1 sale, newest 2026-04-21 at $27
+- **CGC 4.5**: 1 sale, newest 2024-10-13 at $6
 
 ## 2012 Pokémon Korean Black & White Freeze Bolt Flygon-Holo #44
 `flygon-holo-korean-freeze-bolt-holo-44` · checked 2026-12-20 · https://alt.xyz/itm/b9824e79-6891-4e77-9b8b-f254ad1a6789/sold
