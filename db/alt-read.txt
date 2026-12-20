@@ -11128,3 +11128,5 @@ pokemon-catcher-dark-explorers-111 | ONEREAD-DONE | 2026-12-21 | replaced 3 sale
 keldeo-ex-boundaries-crossed-49 | ONEREAD-DONE | 2026-12-21 | replaced 18 sales (last 12 months + Alt's span per grade) with 103 from Alt; pop 24 grades
 charizard-boundaries-crossed-reverse-holo-20 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 72 from Alt; pop 22 grades
 flareon-dark-explorers-promo-staff-12 | ONEREAD-DONE | 2026-12-21 | replaced 15 sales (last 12 months + Alt's span per grade) with 83 from Alt; pop 26 grades
+victini-ex-japanese-plasma-gale-12 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 9 from Alt; pop 6 grades
+dragonair-japanese-expansion-pack-dragon-selection-1st-edition-4 | ONEREAD-DONE | 2026-12-21 | replaced 6 sales (last 12 months + Alt's span per grade) with 64 from Alt; pop 17 grades

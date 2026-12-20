@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 424579 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 424644 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -80977,11 +80977,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 2 sales, newest 2026-12-11 at $175
 
 ## 2012 Pokémon Black and White Expansion Pack Dragon Selection Japanese 1st Edition Dragonair #004
-`dragonair-japanese-expansion-pack-dragon-selection-1st-edition-4` · checked 2026-12-20 · https://alt.xyz/itm/734a20dd-e3e9-4141-8b52-81dd13fba3c6/sold
+`dragonair-japanese-expansion-pack-dragon-selection-1st-edition-4` · checked 2026-12-21 · https://alt.xyz/itm/734a20dd-e3e9-4141-8b52-81dd13fba3c6/sold, https://alt.xyz/itm/8125bfe6-af93-449a-9c7e-2518b4369eab/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-08 at $220
-- **PSA 9**: 1 sale, newest 2026-11-09 at $75
-- **CGC 10**: 2 sales, newest 2026-11-10 at $90
+- **PSA 10**: 16 sales, newest 2026-12-19 at $153
+- **PSA 9**: 15 sales, newest 2026-11-09 at $75
+- **PSA 8**: 1 sale, newest 2026-09-23 at $30
+- **PSA 7**: 2 sales, newest 2025-09-04 at $25
+- **CGC 10**: 12 sales, newest 2026-11-10 at $90
+- **CGC 9**: 5 sales, newest 2026-11-26 at $22
+- **CGC 8.5**: 4 sales, newest 2026-11-30 at $23
+- **CGC 8**: 4 sales, newest 2026-12-18 at $34
+- **CGC 5.5**: 1 sale, newest 2026-09-06 at $19
+- **CGC 6**: 1 sale, newest 2026-03-22 at $12
+- **CGC Pristine 10**: 3 sales, newest 2026-10-04 at $156
 
 ## 2012 Pokémon Black and White Next Destinies Holo Articuno #27
 `articuno-next-destinies-holo-27` · checked 2026-12-21 · https://alt.xyz/itm/2e87a65f-d172-4080-839f-b43111f80c66/sold, https://alt.xyz/itm/824cfd37-a6a3-4e9e-9063-b31d5f0777d9/sold
@@ -82681,9 +82689,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2021-11-21 at $17
 
 ## 2012 Pokémon Japanese Black & White Plasma Gale Victini Ex #12
-`victini-ex-japanese-plasma-gale-12` · checked 2026-12-20 · https://alt.xyz/itm/44eeaa0e-b531-470b-b991-48cde5dfaad3/sold
+`victini-ex-japanese-plasma-gale-12` · checked 2026-12-21 · https://alt.xyz/itm/44eeaa0e-b531-470b-b991-48cde5dfaad3/sold, https://alt.xyz/itm/cc505e29-2702-4af6-b5d3-a58c1cf09aa2/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-12 at $399
+- **PSA 10**: 7 sales, newest 2026-11-12 at $399
+- **PSA 9**: 1 sale, newest 2023-11-29 at $28
+- **PSA 8**: 1 sale, newest 2024-10-27 at $11
 
 ## 2012 Pokémon Japanese Black & White Plasma Gale Weezing #31
 `weezing-japanese-plasma-gale-31` · checked 2026-12-20 · https://alt.xyz/itm/a68dd14f-f098-4e04-9c3f-dd732b4e7139/sold
