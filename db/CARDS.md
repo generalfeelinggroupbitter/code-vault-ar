@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 405923 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 406013 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -74319,11 +74319,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 2 sales, newest 2026-10-27 at $300
 
 ## 2011 Pokémon Black & White Crosshatch-2011 Pokémon League Oshawott #27
-`oshawott-27` · checked 2026-12-20 · https://alt.xyz/itm/6ae3ef3c-8cb8-444e-9adf-54e38b323def/sold
+`oshawott-27` · checked 2026-12-20 · https://alt.xyz/itm/6ae3ef3c-8cb8-444e-9adf-54e38b323def/sold, https://alt.xyz/itm/8c64b55a-19cc-41fb-af70-54f41f0a317f/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-18 at $7,500
-- **PSA 9**: 2 sales, newest 2026-10-27 at $200
-- **CGC 10**: 2 sales, newest 2026-12-06 at $80
+- **PSA 10**: 2 sales, newest 2026-10-18 at $7,500
+- **PSA 9**: 5 sales, newest 2026-10-27 at $200
+- **PSA 8**: 2 sales, newest 2026-08-26 at $33
+- **PSA 7**: 1 sale, newest 2026-10-07 at $40
+- **PSA 6**: 1 sale, newest 2026-12-09 at $38
+- **CGC 10**: 16 sales, newest 2026-12-06 at $80
+- **CGC 9.5**: 14 sales, newest 2026-12-01 at $34
+- **CGC 9**: 7 sales, newest 2025-10-09 at $15
+- **CGC 8.5**: 3 sales, newest 2025-05-14 at $12
+- **CGC 8**: 1 sale, newest 2025-02-13 at $17
+- **CGC Pristine 10**: 8 sales, newest 2026-12-19 at $250
 
 ## 2011 Pokémon Black & White Crosshatch-2011 Pokémon League Snivy #1
 `snivy-1` · checked 2026-12-20 · https://alt.xyz/itm/02c0d0f0-24cf-4d69-b142-4b0cc2513a40/sold
@@ -76927,11 +76935,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-11-22 at $398
 
 ## 2011 Pokémon Japanese Black & White Hail Blizzard Full Art/Groudon Ex #54
-`full-art-groudon-ex-japanese-hail-blizzard-54` · checked 2026-12-20 · https://alt.xyz/itm/e977661e-43a8-4b76-9cbf-f459a7463488/sold
+`full-art-groudon-ex-japanese-hail-blizzard-54` · checked 2026-12-20 · https://alt.xyz/itm/e977661e-43a8-4b76-9cbf-f459a7463488/sold, https://alt.xyz/itm/452c25fa-3583-4e8b-b0ac-02502b165769/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-13 at $4,839
-- **PSA 9**: 2 sales, newest 2026-11-22 at $564
-- **PSA 8**: 2 sales, newest 2026-12-11 at $544
+- **PSA 10**: 15 sales, newest 2026-12-13 at $4,839
+- **PSA 9**: 16 sales, newest 2026-11-22 at $564
+- **PSA 8**: 4 sales, newest 2026-12-11 at $544
+- **PSA 7**: 1 sale, newest 2026-08-06 at $343
+- **CGC 8**: 1 sale, newest 2025-11-24 at $195
+- **BGS 9.5**: 1 sale, newest 2026-04-26 at $785
+- **BGS 7**: 1 sale, newest 2026-08-23 at $412
+- **CGC 2**: 2 sales, newest 2024-11-28 at $22
+- **CGC 4**: 1 sale, newest 2026-11-24 at $49
 
 ## 2011 Pokémon Japanese Black & White Hail Blizzard Groudon Ex #32
 `groudon-ex-japanese-hail-blizzard-32` · checked 2026-12-20 · https://alt.xyz/itm/22284c13-08bb-4413-92c9-9233272a0911/sold
