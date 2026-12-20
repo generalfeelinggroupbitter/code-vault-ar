@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 416432 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 416544 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -79097,13 +79097,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1**: 1 sale, newest 2026-12-03 at $162
 
 ## 2012 Pokémon Black & White Next Destinies Holo Moltres #14
-`moltres-next-destinies-holo-14` · checked 2026-12-20 · https://alt.xyz/itm/82197eed-5e71-4278-9191-802ca2c07268/sold, https://alt.xyz/itm/d4ded5a5-c156-47be-b79e-c9b5cc914f77/sold
+`moltres-next-destinies-holo-14` · checked 2026-12-21 · https://alt.xyz/itm/82197eed-5e71-4278-9191-802ca2c07268/sold, https://alt.xyz/itm/d4ded5a5-c156-47be-b79e-c9b5cc914f77/sold, https://alt.xyz/itm/6f138636-44ac-45a3-a99d-fc3657e43a5a/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-25 at $10,200
-- **PSA 9**: 4 sales, newest 2026-12-17 at $300
-- **PSA 8**: 3 sales, newest 2026-12-13 at $120
-- **PSA 7**: 1 sale, newest 2026-11-28 at $215
-- **CGC 9**: 1 sale, newest 2026-10-25 at $55
+- **PSA 10**: 14 sales, newest 2026-10-25 at $10,200
+- **PSA 9**: 16 sales, newest 2026-12-17 at $300
+- **PSA 8**: 12 sales, newest 2026-11-02 at $62
+- **PSA 7**: 7 sales, newest 2026-09-27 at $20
+- **PSA 6**: 4 sales, newest 2026-10-21 at $22
+- **PSA 5**: 2 sales, newest 2022-06-08 at $10
+- **PSA Authentic**: 2 sales, newest 2025-02-19 at $120
 
 ## 2012 Pokémon Black & White Next Destinies Incomplete Holo Error Zapdos-Holo #41
 `zapdos-holo-next-destinies-error-holo-41` · checked 2026-12-20 · https://alt.xyz/itm/91dd95ae-a060-4d16-bb55-d6a29265b806/sold
@@ -80376,10 +80378,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 2 sales, newest 2026-11-10 at $90
 
 ## 2012 Pokémon Black and White Next Destinies Holo Articuno #27
-`articuno-next-destinies-holo-27` · checked 2026-12-20 · https://alt.xyz/itm/2e87a65f-d172-4080-839f-b43111f80c66/sold
+`articuno-next-destinies-holo-27` · checked 2026-12-21 · https://alt.xyz/itm/2e87a65f-d172-4080-839f-b43111f80c66/sold, https://alt.xyz/itm/824cfd37-a6a3-4e9e-9063-b31d5f0777d9/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-24 at $6,000
-- **PSA 9**: 2 sales, newest 2026-11-24 at $500
+- **PSA 10**: 16 sales, newest 2026-11-24 at $6,000
+- **PSA 9**: 16 sales, newest 2026-11-24 at $500
+- **PSA 8**: 13 sales, newest 2026-04-16 at $22
+- **PSA 6**: 3 sales, newest 2022-11-22 at $16
+- **CGC 9.5**: 2 sales, newest 2024-03-02 at $21
+- **CGC 9**: 7 sales, newest 2026-04-23 at $65
+- **CGC 8.5**: 1 sale, newest 2024-07-28 at $13
+- **CGC 8**: 2 sales, newest 2026-11-09 at $38
+- **BGS 8**: 2 sales, newest 2026-04-16 at $17
+- **CGC 5.5**: 4 sales, newest 2026-12-14 at $15
+- **CGC 6.5**: 1 sale, newest 2026-10-21 at $35
+- **CGC 7.5**: 2 sales, newest 2024-03-17 at $11
 
 ## 2012 Pokémon Black and White Next Destinies Holo Chandelure #20
 `chandelure-next-destinies-holo-20` · checked 2026-12-20 · https://alt.xyz/itm/a160effe-e57e-4ec3-9c23-6cd376c30d6e/sold
