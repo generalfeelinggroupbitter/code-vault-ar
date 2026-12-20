@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 409749 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 409790 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -74126,10 +74126,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-19 at $208
 
 ## 2011 Black & White Promos Japanese Special Trunk Set Holo Reshiram #51
-`reshiram-japanese-promo-holo-51` · checked 2026-12-20 · https://alt.xyz/itm/90e81c79-12c5-49dc-a0bb-071445acbf0b/sold
+`reshiram-japanese-promo-holo-51` · checked 2026-12-20 · https://alt.xyz/itm/90e81c79-12c5-49dc-a0bb-071445acbf0b/sold, https://alt.xyz/itm/e49d554e-1255-4c25-aaff-ea51eb211931/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-08 at $720
-- **PSA 9**: 1 sale, newest 2026-11-01 at $61
+- **PSA 10**: 10 sales, newest 2026-11-08 at $720
+- **PSA 9**: 4 sales, newest 2026-11-01 at $61
+- **PSA 8**: 3 sales, newest 2026-03-15 at $20
+- **PSA 7**: 2 sales, newest 2026-02-27 at $40
+- **PSA 6**: 1 sale, newest 2024-04-20 at $4
+- **CGC 9.5**: 1 sale, newest 2025-03-31 at $25
 
 ## 2011 Black Star Promos - Black & White English Black and White Booster Two-Packs Axew #BW16
 `axew-star-promo-bw16` · checked 2026-12-20 · https://alt.xyz/itm/bc2d7746-9367-49ba-95a0-6c008aed9ccb/sold
@@ -77482,10 +77486,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-10-04 at $1,020
 
 ## 2011 Pokémon Japanese Black & White Hail Blizzard 1st Edition Zapdos #25
-`zapdos-japanese-hail-blizzard-1st-edition-25` · checked 2026-12-20 · https://alt.xyz/itm/3a3f6d4e-f3ba-4e47-885c-d3f0d2779dd3/sold
+`zapdos-japanese-hail-blizzard-1st-edition-25` · checked 2026-12-20 · https://alt.xyz/itm/3a3f6d4e-f3ba-4e47-885c-d3f0d2779dd3/sold, https://alt.xyz/itm/11407a54-4863-46bc-b76f-01bb7b61d4af/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-12 at $138
-- **PSA 9**: 2 sales, newest 2026-10-25 at $130
+- **PSA 10**: 16 sales, newest 2026-12-12 at $138
+- **PSA 9**: 14 sales, newest 2026-10-25 at $130
+- **PSA 8**: 1 sale, newest 2023-08-09 at $14
+- **PSA 8.5**: 1 sale, newest 2026-06-13 at $35
 
 ## 2011 Pokémon Japanese Black & White Hail Blizzard Arcanine #10
 `arcanine-japanese-hail-blizzard-10` · checked 2026-12-20 · https://alt.xyz/itm/a7af491f-bb26-4909-a1b7-985edfbdf5c6/sold
