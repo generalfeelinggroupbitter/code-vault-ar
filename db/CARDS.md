@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 412797 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 412876 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -74294,10 +74294,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-06-28 at $20
 
 ## 2011 Call of Legends English Reverse Holo Fire Energy #89
-`fire-energy-call-of-legends-reverse-holo-89` · checked 2026-12-20 · https://alt.xyz/itm/7abce5b9-d658-4162-b927-c5e72f7f3807/sold
+`fire-energy-call-of-legends-reverse-holo-89` · checked 2026-12-21 · https://alt.xyz/itm/7abce5b9-d658-4162-b927-c5e72f7f3807/sold, https://alt.xyz/itm/3e79b77e-cb87-43ba-878f-b9e7ce6abaeb/sold
 
-- **PSA 8**: 1 sale, newest 2026-10-25 at $56
-- **CGC 9**: 1 sale, newest 2026-10-15 at $109
+- **PSA 10**: 11 sales, newest 2026-04-26 at $900
+- **PSA 9**: 16 sales, newest 2026-08-21 at $206
+- **PSA 8**: 16 sales, newest 2026-10-25 at $56
+- **PSA 7**: 9 sales, newest 2026-09-16 at $79
+- **PSA 6**: 2 sales, newest 2026-01-23 at $41
+- **PSA 5**: 1 sale, newest 2022-09-29 at $10
+- **CGC 9**: 4 sales, newest 2026-10-15 at $109
+- **CGC 8.5**: 2 sales, newest 2026-05-05 at $66
+- **CGC 7**: 1 sale, newest 2025-05-21 at $35
+- **CGC 6.5**: 1 sale, newest 2024-07-02 at $20
+- **CGC 7.5**: 1 sale, newest 2026-01-18 at $50
+- **PSA Authentic**: 1 sale, newest 2026-03-08 at $1,375
 
 ## 2011 Call of Legends English Reverse Holo Kyogre #12
 `kyogre-call-of-legends-reverse-holo-12` · checked 2026-12-20 · https://alt.xyz/itm/75abecb4-368b-4ed2-bac1-dc5d86f7c08a/sold, https://alt.xyz/itm/ec1b7d5b-bcc7-40ea-9cbf-55ac9685a2e4/sold
@@ -76959,9 +76969,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2024-07-31 at $15
 
 ## 2011 Pokémon Call of Legends Reverse Holo Chikorita #53
-`chikorita-call-of-legends-reverse-holo-53` · checked 2026-12-20 · https://alt.xyz/itm/50ab3aa4-6e61-4a12-872a-15a8898e0328/sold
+`chikorita-call-of-legends-reverse-holo-53` · checked 2026-12-21 · https://alt.xyz/itm/50ab3aa4-6e61-4a12-872a-15a8898e0328/sold, https://alt.xyz/itm/f8f121d6-8c96-42ee-89d7-ae5592d792c7/sold
 
+- **PSA 10**: 2 sales, newest 2025-07-09 at $208
+- **PSA 9**: 2 sales, newest 2026-09-06 at $228
+- **PSA 8**: 3 sales, newest 2026-06-30 at $51
+- **PSA 7**: 3 sales, newest 2026-08-14 at $38
+- **PSA 6**: 1 sale, newest 2022-09-13 at $12
 - **CGC 9.5**: 1 sale, newest 2026-10-16 at $111
+- **CGC 9**: 5 sales, newest 2026-09-27 at $38
 - **CGC 8.5**: 1 sale, newest 2026-10-05 at $50
 
 ## 2011 Pokémon Call of Legends Reverse Holo Clefable #1

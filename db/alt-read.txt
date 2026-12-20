@@ -10842,3 +10842,5 @@ gigalith-emerging-powers-staff-prerelease-53 | ONEREAD-DONE | 2026-12-21 | repla
 krookodile-emerging-powers-holo-62 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 15 from Alt; pop 15 grades
 victory-cup-promo-bw29 | ONEREAD-DONE | 2026-12-21 | replaced 6 sales (last 12 months + Alt's span per grade) with 46 from Alt; pop 14 grades
 tyrogue-call-of-legends-reverse-holo-36 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 12 from Alt; pop 10 grades
+chikorita-call-of-legends-reverse-holo-53 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 18 from Alt; pop 14 grades
+fire-energy-call-of-legends-reverse-holo-89 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 65 from Alt; pop 17 grades
