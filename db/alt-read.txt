@@ -10858,3 +10858,5 @@ zapdos-japanese-hail-blizzard-bw3-blue-1st-edition-holo-25 | ONEREAD-DONE | 2026
 karrablast-noble-victories-8 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 11 from Alt; pop 6 grades
 emboar-reverse-holo-19 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 11 from Alt; pop 12 grades
 copycat-holo-90 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 83 from Alt; pop 14 grades
+smeargle-call-of-legends-reverse-holo-21 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 17 from Alt; pop 15 grades
+rayquaza-dragons-exalted-holo-128 | ONEREAD-DONE | 2026-12-21 | replaced 76 sales (last 12 months + Alt's span per grade) with 173 from Alt; pop 43 grades

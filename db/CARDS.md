@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 413185 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 413297 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -77461,10 +77461,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 3 sales, newest 2026-11-24 at $295
 
 ## 2011 Pokémon Call of Legends Reverse Holo Smeargle #21
-`smeargle-call-of-legends-reverse-holo-21` · checked 2026-12-20 · https://alt.xyz/itm/e28b6265-ef89-44e8-b782-509cb9a45ec1/sold
+`smeargle-call-of-legends-reverse-holo-21` · checked 2026-12-21 · https://alt.xyz/itm/e28b6265-ef89-44e8-b782-509cb9a45ec1/sold, https://alt.xyz/itm/4bec1494-e34e-4e54-9163-2f1fe82c1699/sold
 
-- **PSA 8**: 1 sale, newest 2026-11-30 at $52
+- **PSA 9**: 4 sales, newest 2025-03-13 at $16
+- **PSA 8**: 5 sales, newest 2026-11-30 at $52
 - **PSA 7**: 1 sale, newest 2026-09-27 at $50
+- **PSA 5**: 1 sale, newest 2022-09-13 at $14
+- **CGC 10**: 2 sales, newest 2026-05-03 at $103
+- **CGC 9**: 1 sale, newest 2026-09-27 at $40
+- **CGC 8.5**: 1 sale, newest 2026-10-21 at $25
+- **CGC Authentic**: 2 sales, newest 2026-11-26 at $14
 
 ## 2011 Pokémon Call of Legends Reverse Holo Snorlax #33
 `snorlax-call-of-legends-reverse-holo-33` · checked 2026-12-20 · https://alt.xyz/itm/16ebb027-b18f-44a4-9152-0c3e06ccb7dd/sold, https://alt.xyz/itm/90093e99-ecb4-4d8f-83ce-08d809048a54/sold
@@ -79920,28 +79926,37 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-10-11 at $86
 
 ## 2012 Pokémon Black and White Dragons Exalted Holo Rayquaza #128
-`rayquaza-dragons-exalted-holo-128` · checked 2026-12-20 · https://alt.xyz/itm/77b97d6e-aede-47ce-bf50-5fad9ac87e69/sold
+`rayquaza-dragons-exalted-holo-128` · checked 2026-12-21 · https://alt.xyz/itm/77b97d6e-aede-47ce-bf50-5fad9ac87e69/sold, https://alt.xyz/itm/0744f757-ba88-443b-a953-c507b39e01a1/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-22 at $120,000
-- **PSA 9**: 16 sales, newest 2026-12-16 at $4,050
-- **PSA 8**: 12 sales, newest 2026-12-18 at $1,810
-- **PSA 7**: 12 sales, newest 2026-12-18 at $1,225
-- **PSA 6**: 7 sales, newest 2026-12-10 at $851
-- **PSA 5**: 3 sales, newest 2026-12-19 at $560
-- **PSA 4**: 3 sales, newest 2026-12-03 at $515
-- **PSA 3**: 2 sales, newest 2026-12-08 at $850
-- **PSA 2**: 1 sale, newest 2026-10-08 at $950
-- **PSA 1**: 3 sales, newest 2026-11-27 at $625
-- **CGC 9**: 1 sale, newest 2026-09-27 at $3,650
-- **CGC 8.5**: 1 sale, newest 2026-11-09 at $2,175
-- **CGC 8**: 3 sales, newest 2026-12-11 at $1,500
-- **CGC 7**: 1 sale, newest 2026-10-31 at $1,900
-- **BGS 8.5**: 1 sale, newest 2026-11-11 at $2,026
-- **BGS 8**: 1 sale, newest 2026-09-24 at $2,457
+- **PSA 10**: 15 sales, newest 2026-11-22 at $120,000
+- **PSA 9**: 13 sales, newest 2026-12-16 at $4,050
+- **PSA 8**: 9 sales, newest 2026-12-19 at $1,525
+- **PSA 7**: 15 sales, newest 2026-12-18 at $1,225
+- **PSA 6**: 14 sales, newest 2026-12-10 at $851
+- **PSA 5**: 10 sales, newest 2026-12-19 at $560
+- **PSA 4**: 7 sales, newest 2026-12-03 at $515
+- **PSA 3**: 6 sales, newest 2026-12-08 at $850
+- **PSA 2**: 4 sales, newest 2026-10-08 at $950
+- **PSA 1**: 11 sales, newest 2026-11-27 at $800
+- **CGC 9.5**: 3 sales, newest 2025-03-21 at $825
+- **CGC 9**: 3 sales, newest 2026-09-27 at $3,650
+- **CGC 8.5**: 7 sales, newest 2026-11-09 at $2,175
+- **CGC 8**: 9 sales, newest 2026-12-11 at $1,500
+- **CGC 7**: 4 sales, newest 2026-10-31 at $1,900
+- **BGS 9**: 5 sales, newest 2026-03-15 at $1,314
+- **BGS 8.5**: 11 sales, newest 2026-11-11 at $2,026
+- **BGS 8**: 9 sales, newest 2026-09-24 at $2,457
+- **BGS 6.5**: 1 sale, newest 2024-12-25 at $200
+- **BGS 7**: 1 sale, newest 2025-01-26 at $191
+- **CGC 2**: 1 sale, newest 2024-11-11 at $75
+- **CGC 4.5**: 1 sale, newest 2026-04-14 at $380
 - **CGC 5**: 1 sale, newest 2026-10-27 at $980
-- **CGC 7.5**: 1 sale, newest 2026-10-07 at $2,600
+- **CGC 6**: 1 sale, newest 2025-03-03 at $240
+- **CGC 7.5**: 6 sales, newest 2026-10-07 at $2,600
+- **PSA 1.5**: 1 sale, newest 2025-11-24 at $320
 - **PSA 6.5**: 1 sale, newest 2026-10-17 at $2,600
-- **PSA 8.5**: 1 sale, newest 2026-10-01 at $13,260
+- **PSA 8.5**: 3 sales, newest 2026-10-01 at $13,260
+- **SGC 3**: 1 sale, newest 2026-07-27 at $60
 
 ## 2012 Pokémon Black and White Dragons Exalted Holo Registeel Ex #122
 `registeel-ex-dragons-exalted-holo-122` · checked 2026-12-20 · https://alt.xyz/itm/81005407-e087-4879-8461-6c548b74af0f/sold
