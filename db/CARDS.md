@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 410312 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 410359 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -76881,13 +76881,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2026-04-27 at $200
 
 ## 2011 Pokémon Call of Legends Reverse Holo Leafeon #13
-`leafeon-call-of-legends-reverse-holo-13` · checked 2026-12-20 · https://alt.xyz/itm/80440b1d-cc97-442e-b96e-cd078a5e7be1/sold
+`leafeon-call-of-legends-reverse-holo-13` · checked 2026-12-20 · https://alt.xyz/itm/80440b1d-cc97-442e-b96e-cd078a5e7be1/sold, https://alt.xyz/itm/1e79ec47-4884-4164-9171-d48ac3983fb4/sold
 
-- **PSA 9**: 1 sale, newest 2026-11-04 at $515
-- **PSA 8**: 2 sales, newest 2026-10-09 at $300
-- **PSA 7**: 3 sales, newest 2026-10-10 at $99
-- **PSA 6**: 1 sale, newest 2026-10-15 at $59
-- **CGC 8.5**: 2 sales, newest 2026-11-25 at $66
+- **PSA 9**: 9 sales, newest 2026-11-04 at $515
+- **PSA 8**: 16 sales, newest 2026-10-09 at $300
+- **PSA 7**: 14 sales, newest 2026-10-10 at $99
+- **PSA 6**: 2 sales, newest 2026-10-15 at $59
+- **CGC 9**: 2 sales, newest 2025-08-27 at $40
+- **CGC 8.5**: 3 sales, newest 2026-11-25 at $66
+- **BGS 9.5**: 1 sale, newest 2023-05-14 at $27
 - **SGC 8.5**: 1 sale, newest 2026-10-10 at $285
 
 ## 2011 Pokémon Call of Legends Reverse Holo Lucario #14
@@ -77763,9 +77765,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 3 sales, newest 2026-12-16 at $52
 
 ## 2011 Pokémon Psycho Drive 1st Edition Japanese Meowth #45
-`meowth-japanese-psycho-drive-1st-edition-45` · checked 2026-12-20 · https://alt.xyz/itm/f3a798f3-95d2-4cb7-9f26-ddb02ebeed1c/sold
+`meowth-japanese-psycho-drive-1st-edition-45` · checked 2026-12-20 · https://alt.xyz/itm/f3a798f3-95d2-4cb7-9f26-ddb02ebeed1c/sold, https://alt.xyz/itm/e4682ba3-ab37-4e99-b50b-9d674e750c8a/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-25 at $500
+- **PSA 10**: 4 sales, newest 2026-11-25 at $500
+- **PSA 9**: 1 sale, newest 2023-06-21 at $12
+- **CGC 10**: 1 sale, newest 2026-05-11 at $88
+- **CGC 9**: 2 sales, newest 2026-01-16 at $12
+- **CGC 8**: 1 sale, newest 2026-09-20 at $8
+- **CGC 7.5**: 1 sale, newest 2026-09-13 at $8
+- **CGC Authentic**: 1 sale, newest 2026-05-10 at $6
 
 ## 2011 Pokémon Psycho Drive 1st Edition Japanese Mewtwo Ex #28
 `mewtwo-ex-japanese-psycho-drive-1st-edition-28` · checked 2026-12-20 · https://alt.xyz/itm/fd111b44-e683-42e8-b26e-0100dc5a559d/sold
