@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 406451 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 406544 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -74769,16 +74769,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 3 sales, newest 2026-10-30 at $201
 
 ## 2011 Pokémon Black and White Emerging Powers Holo Thundurus #97
-`thundurus-emerging-powers-holo-97` · checked 2026-12-20 · https://alt.xyz/itm/0531f8f7-2587-4b54-96cb-f3f1b56d6814/sold
+`thundurus-emerging-powers-holo-97` · checked 2026-12-20 · https://alt.xyz/itm/0531f8f7-2587-4b54-96cb-f3f1b56d6814/sold, https://alt.xyz/itm/6f4ccc0f-3ef3-42ca-8c7f-89a46179f55b/sold
 
-- **PSA 10**: 13 sales, newest 2026-12-19 at $2,025
+- **PSA 10**: 16 sales, newest 2026-12-19 at $2,025
 - **PSA 9**: 14 sales, newest 2026-12-09 at $285
-- **PSA 8**: 5 sales, newest 2026-10-11 at $161
-- **PSA 7**: 1 sale, newest 2026-10-09 at $70
-- **PSA 6**: 1 sale, newest 2026-10-12 at $138
+- **PSA 8**: 15 sales, newest 2026-10-11 at $161
+- **PSA 7**: 14 sales, newest 2026-10-09 at $70
+- **PSA 6**: 10 sales, newest 2026-10-12 at $138
+- **PSA 5**: 1 sale, newest 2026-10-04 at $31
+- **PSA 1**: 1 sale, newest 2026-07-11 at $70
 - **CGC 10**: 2 sales, newest 2026-11-27 at $300
-- **CGC 9.5**: 2 sales, newest 2026-10-04 at $98
-- **CGC 9**: 3 sales, newest 2026-11-27 at $56
+- **CGC 9.5**: 6 sales, newest 2026-10-04 at $98
+- **CGC 9**: 16 sales, newest 2026-12-13 at $53
+- **CGC 8.5**: 7 sales, newest 2026-10-18 at $49
+- **CGC 8**: 5 sales, newest 2026-04-20 at $35
+- **BGS 9.5**: 1 sale, newest 2021-10-25 at $32
+- **CGC 3.5**: 2 sales, newest 2026-12-16 at $25
+- **CGC 6.5**: 1 sale, newest 2026-11-03 at $25
+- **CGC 7.5**: 3 sales, newest 2026-07-11 at $25
+- **PSA Authentic**: 1 sale, newest 2024-08-07 at $100
 
 ## 2011 Pokémon Black and White Emerging Powers Holo Tornadus #89
 `tornadus-emerging-powers-holo-89` · checked 2026-12-20 · https://alt.xyz/itm/e86f43f1-c0c2-4663-b60d-5f3f5158818e/sold
@@ -74991,13 +75000,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 11 sales, newest 2026-12-10 at $1,844
 
 ## 2011 Pokémon Black and White Holo Zoroark #71
-`zoroark-holo-71` · checked 2026-12-20 · https://alt.xyz/itm/48e5c0dd-e3cc-4af7-b85e-ada9fc75ac71/sold
+`zoroark-holo-71` · checked 2026-12-20 · https://alt.xyz/itm/48e5c0dd-e3cc-4af7-b85e-ada9fc75ac71/sold, https://alt.xyz/itm/214ff828-d7c2-4779-a78c-1713084274c6/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-12 at $4,499
-- **PSA 9**: 9 sales, newest 2026-11-29 at $305
-- **PSA 8**: 3 sales, newest 2026-11-29 at $153
-- **CGC 10**: 2 sales, newest 2026-12-14 at $91
-- **CGC 9.5**: 1 sale, newest 2026-11-03 at $120
+- **PSA 10**: 11 sales, newest 2026-12-10 at $7,007
+- **PSA 9**: 14 sales, newest 2026-12-06 at $600
+- **PSA 8**: 10 sales, newest 2026-11-17 at $300
+- **PSA 7**: 1 sale, newest 2026-02-26 at $16
+- **CGC 10**: 1 sale, newest 2025-09-24 at $80
 
 ## 2011 Pokémon Black and White Ito Yokado Bw Quiz Rally Promo Japanese Tepig #035
 `tepig-japanese-ito-yokado-quiz-rally-promo-35` · checked 2026-12-20 · https://alt.xyz/itm/d96025a3-e6e0-4c76-9e2c-06d757091a15/sold
