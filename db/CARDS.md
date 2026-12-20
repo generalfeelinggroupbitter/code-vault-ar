@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 412045 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 412102 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -77572,10 +77572,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-09-27 at $59
 
 ## 2011 Pokémon Dark Rush Japanese 1st Edition Vaporeon #18
-`vaporeon-japanese-dark-rush-1st-edition-18` · checked 2026-12-20 · https://alt.xyz/itm/0ce6ae85-3a93-4992-898f-383666eced7a/sold
+`vaporeon-japanese-dark-rush-1st-edition-18` · checked 2026-12-21 · https://alt.xyz/itm/0ce6ae85-3a93-4992-898f-383666eced7a/sold, https://alt.xyz/itm/e8fa0b4a-bb78-4939-b41c-b2b5bd2ea3c0/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-14 at $173
-- **PSA 9**: 2 sales, newest 2026-10-22 at $49
+- **PSA 10**: 16 sales, newest 2026-10-14 at $173
+- **PSA 9**: 16 sales, newest 2026-11-21 at $40
+- **PSA 8**: 2 sales, newest 2026-08-09 at $12
+- **PSA 6**: 1 sale, newest 2024-10-10 at $16
+- **CGC 10**: 7 sales, newest 2026-09-08 at $40
+- **CGC 9.5**: 5 sales, newest 2026-09-20 at $14
+- **CGC 9**: 4 sales, newest 2026-10-25 at $16
+- **CGC 8.5**: 1 sale, newest 2025-11-11 at $11
+- **CGC 8**: 2 sales, newest 2026-11-08 at $14
+- **CGC 7**: 1 sale, newest 2026-11-15 at $7
+- **CGC Pristine 10**: 5 sales, newest 2025-06-07 at $26
 
 ## 2011 Pokémon German Heartgold & Soulsilver Triumphant Celebi #92
 `celebi-german-triumphant-92` · checked 2026-12-20 · https://alt.xyz/itm/f3d264c5-2504-4c49-9921-1f3416ee9271/sold
@@ -77609,9 +77618,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 4 sales, newest 2026-11-26 at $60
 
 ## 2011 Pokémon Hail Blizzard 1st Edition Japanese Hippopotas #35
-`hippopotas-japanese-hail-blizzard-1st-edition-35` · checked 2026-12-20 · https://alt.xyz/itm/51555490-3a15-42c6-b207-9b8721f903c8/sold
+`hippopotas-japanese-hail-blizzard-1st-edition-35` · checked 2026-12-21 · https://alt.xyz/itm/51555490-3a15-42c6-b207-9b8721f903c8/sold, https://alt.xyz/itm/d779a481-21f6-4a2d-b519-b348c114916d/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-25 at $180
+- **PSA 10**: 2 sales, newest 2026-10-25 at $230
+- **PSA 8**: 1 sale, newest 2026-10-25 at $23
 
 ## 2011 Pokémon Hail Blizzard 1st Edition Japanese Kyurem Ex #22
 `kyurem-ex-japanese-hail-blizzard-1st-edition-22` · checked 2026-12-20 · https://alt.xyz/itm/e6a03368-36af-45bb-a33e-451cc5a383a2/sold
