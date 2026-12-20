@@ -1670,3 +1670,12 @@ slowking-call-of-legends-reverse-holo-32 | PSA 8 | $48 | 2026-01-04 | Alt-report
 slowking-call-of-legends-reverse-holo-32 | PSA 9 | $50 | 2025-11-09 | Alt-reported eBay (auction) | grade median $210 | OPEN
 slowking-call-of-legends-reverse-holo-32 | PSA 9 | $30 | 2023-05-18 | Alt-reported eBay (auction) | grade median $210 | OPEN
 slowking-call-of-legends-reverse-holo-32 | PSA 10 | $85 | 2021-06-15 | Alt-reported eBay (auction) | grade median $421 | OPEN
+forretress-call-of-legends-holo-5 | PSA 9 | $7 | 2025-03-24 | Alt-reported eBay (auction) | grade median $29 | OPEN
+groudon-call-of-legends-holo-6 | PSA 6 | $12 | 2025-10-18 | Alt-reported eBay (best offer) | grade median $50 | OPEN
+groudon-call-of-legends-holo-6 | PSA 10 | $80 | 2025-08-29 | Alt-reported eBay (best offer) | grade median $4,576 | OPEN
+groudon-call-of-legends-holo-6 | PSA 7 | $16 | 2025-06-27 | Alt-reported eBay (auction) | grade median $235 | OPEN
+groudon-call-of-legends-holo-6 | PSA 7 | $21 | 2025-05-25 | Alt-reported eBay (auction) | grade median $235 | OPEN
+groudon-call-of-legends-holo-6 | PSA 6 | $4 | 2025-02-23 | Alt-reported eBay (auction) | grade median $50 | OPEN
+groudon-call-of-legends-holo-6 | PSA 10 | $305 | 2024-07-16 | Alt-reported eBay (best offer) | grade median $4,576 | OPEN
+groudon-call-of-legends-holo-6 | PSA 10 | $259 | 2024-06-20 | Alt-reported Goldin (auction) | grade median $4,576 | OPEN
+groudon-call-of-legends-holo-6 | PSA 6 | $10 | 2023-07-15 | Alt-reported eBay (auction) | grade median $50 | OPEN

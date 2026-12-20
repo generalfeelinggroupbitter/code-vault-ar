@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 404061 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 404182 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -75360,30 +75360,38 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7.5**: 1 sale, newest 2026-12-16 at $1,650
 
 ## 2011 Pokémon Call of Legends Holo Forretress #5
-`forretress-call-of-legends-holo-5` · checked 2026-12-20 · https://alt.xyz/itm/105fc128-26a3-4905-930d-f8e8eb6c10ac/sold
+`forretress-call-of-legends-holo-5` · checked 2026-12-20 · https://alt.xyz/itm/105fc128-26a3-4905-930d-f8e8eb6c10ac/sold, https://alt.xyz/itm/c6915705-adaf-4d7c-b812-0a8c6ba387dd/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-01 at $25,000
-- **PSA 9**: 4 sales, newest 2026-12-13 at $216
-- **PSA 8**: 1 sale, newest 2026-11-04 at $99
-- **PSA 7**: 1 sale, newest 2026-10-31 at $100
+- **PSA 10**: 15 sales, newest 2026-11-01 at $25,000
+- **PSA 9**: 16 sales, newest 2026-12-13 at $216
+- **PSA 8**: 16 sales, newest 2026-11-22 at $46
+- **PSA 7**: 8 sales, newest 2026-12-06 at $18
+- **PSA 3**: 1 sale, newest 2026-10-18 at $37
+- **CGC 9**: 5 sales, newest 2026-11-05 at $26
+- **CGC 6**: 2 sales, newest 2026-11-22 at $14
+- **CGC 7.5**: 1 sale, newest 2025-09-05 at $9
 
 ## 2011 Pokémon Call of Legends Holo Groudon #6
-`groudon-call-of-legends-holo-6` · checked 2026-12-20 · https://alt.xyz/itm/af205f99-174a-4c76-9392-ef181aeb7558/sold, https://alt.xyz/itm/662701d4-9add-442e-b6a6-2448230b48fa/sold
+`groudon-call-of-legends-holo-6` · checked 2026-12-20 · https://alt.xyz/itm/af205f99-174a-4c76-9392-ef181aeb7558/sold, https://alt.xyz/itm/662701d4-9add-442e-b6a6-2448230b48fa/sold, https://alt.xyz/itm/e9333e28-4d2a-48c5-92d0-3f575f3fb3c2/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-29 at $29,280
-- **PSA 9**: 7 sales, newest 2026-12-13 at $1,255
-- **PSA 8**: 7 sales, newest 2026-12-17 at $255
-- **PSA 7**: 9 sales, newest 2026-12-14 at $300
-- **PSA 6**: 2 sales, newest 2026-10-27 at $240
-- **PSA 5**: 1 sale, newest 2026-10-10 at $224
-- **PSA 4**: 2 sales, newest 2026-10-05 at $70
-- **CGC 10**: 1 sale, newest 2026-11-05 at $2,386
-- **CGC 9**: 1 sale, newest 2026-11-05 at $343
-- **CGC 8.5**: 2 sales, newest 2026-12-06 at $134
-- **CGC 8**: 2 sales, newest 2026-11-29 at $250
+- **PSA 10**: 14 sales, newest 2026-11-29 at $29,280
+- **PSA 9**: 14 sales, newest 2026-12-13 at $1,255
+- **PSA 8**: 16 sales, newest 2026-12-17 at $255
+- **PSA 7**: 15 sales, newest 2026-12-14 at $300
+- **PSA 6**: 8 sales, newest 2026-10-27 at $240
+- **PSA 5**: 2 sales, newest 2026-10-10 at $224
+- **PSA 4**: 3 sales, newest 2026-10-05 at $70
+- **CGC 10**: 3 sales, newest 2026-11-05 at $2,386
+- **CGC 9**: 6 sales, newest 2026-11-05 at $343
+- **CGC 8.5**: 4 sales, newest 2026-12-06 at $134
+- **CGC 8**: 8 sales, newest 2026-11-29 at $250
+- **CGC 7**: 2 sales, newest 2026-03-27 at $24
+- **BGS 9.5**: 1 sale, newest 2023-04-20 at $75
+- **BGS 8.5**: 1 sale, newest 2025-02-18 at $29
+- **CGC 6**: 3 sales, newest 2026-04-05 at $15
 - **CGC 6.5**: 1 sale, newest 2026-10-25 at $174
-- **CGC 7.5**: 1 sale, newest 2026-11-22 at $62
-- **PSA 8.5**: 1 sale, newest 2026-10-02 at $1,410
+- **CGC 7.5**: 3 sales, newest 2026-11-22 at $62
+- **PSA 8.5**: 2 sales, newest 2026-10-02 at $1,410
 
 ## 2011 Pokémon Call of Legends Holo Groudon #SL4
 `groudon-call-of-legends-holo-sl4` · checked 2026-12-20 · https://alt.xyz/itm/e58d5d5c-f84c-410e-9904-3ff882fdbce9/sold

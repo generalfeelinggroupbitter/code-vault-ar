@@ -10567,3 +10567,5 @@ hitmontop-call-of-legends-holo-8 | ONEREAD-DONE | 2026-12-20 | replaced 10 sales
 dialga-call-of-legends-holo-3 | ONEREAD-DONE | 2026-12-20 | replaced 19 sales (last 12 months + Alt's span per grade) with 61 from Alt; pop 10 grades
 leafeon-call-of-legends-holo-13 | ONEREAD-DONE | 2026-12-20 | replaced 28 sales (last 12 months + Alt's span per grade) with 114 from Alt; pop 29 grades
 slowking-call-of-legends-reverse-holo-32 | ONEREAD-DONE | 2026-12-20 | replaced 7 sales (last 12 months + Alt's span per grade) with 21 from Alt; pop 12 grades
+forretress-call-of-legends-holo-5 | ONEREAD-DONE | 2026-12-20 | replaced 9 sales (last 12 months + Alt's span per grade) with 64 from Alt; pop 20 grades
+groudon-call-of-legends-holo-6 | ONEREAD-DONE | 2026-12-20 | replaced 40 sales (last 12 months + Alt's span per grade) with 106 from Alt; pop 29 grades
