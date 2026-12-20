@@ -10775,3 +10775,5 @@ emboar-19 | ONEREAD-DONE | 2026-12-20 | replaced 10 sales (last 12 months + Alt'
 yanmega-holo-german-triumphant-holo-98 | ONEREAD-DONE | 2026-12-20 | replaced 2 sales (last 12 months + Alt's span per grade) with 7 from Alt; pop 3 grades
 panpour-reverse-holo-33 | ONEREAD-DONE | 2026-12-20 | replaced 2 sales (last 12 months + Alt's span per grade) with 5 from Alt; pop 5 grades
 kyurem-japanese-red-collection-1st-edition-24 | ONEREAD-DONE | 2026-12-20 | replaced 4 sales (last 12 months + Alt's span per grade) with 38 from Alt; pop 17 grades
+zapdos-holo-japanese-hail-blizzard-holo-25 | ONEREAD-DONE | 2026-12-20 | replaced 2 sales (last 12 months + Alt's span per grade) with 14 from Alt; pop 4 grades
+tepig-star-promo-bw07 | ONEREAD-DONE | 2026-12-20 | replaced 2 sales (last 12 months + Alt's span per grade) with 24 from Alt; pop 19 grades

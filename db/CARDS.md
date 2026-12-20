@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 411304 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 411338 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -74866,10 +74866,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7.5**: 1 sale, newest 2025-10-20 at $512
 
 ## 2011 Pokémon Black and White Black Star Promos Tepig #BW07
-`tepig-star-promo-bw07` · checked 2026-12-20 · https://alt.xyz/itm/fd411410-841c-47ff-a9b4-fd2543e083f4/sold
+`tepig-star-promo-bw07` · checked 2026-12-20 · https://alt.xyz/itm/fd411410-841c-47ff-a9b4-fd2543e083f4/sold, https://alt.xyz/itm/48e63ef4-821d-4630-a5d4-b8afc771a5ad/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-30 at $330
-- **PSA 8**: 1 sale, newest 2026-10-18 at $90
+- **PSA 10**: 3 sales, newest 2025-08-24 at $900
+- **PSA 9**: 4 sales, newest 2026-10-30 at $330
+- **PSA 8**: 3 sales, newest 2026-10-18 at $90
+- **PSA 7**: 5 sales, newest 2026-10-13 at $21
+- **PSA 6**: 1 sale, newest 2022-12-18 at $6
+- **PSA 5**: 1 sale, newest 2026-06-21 at $11
+- **PSA 4**: 1 sale, newest 2026-10-22 at $18
+- **CGC 9**: 3 sales, newest 2026-02-01 at $12
+- **CGC 8.5**: 1 sale, newest 2026-01-09 at $28
+- **BGS 9**: 1 sale, newest 2026-03-31 at $60
+- **PSA Authentic**: 1 sale, newest 2025-02-08 at $90
 
 ## 2011 Pokémon Black and White Black Star Promos Tropical Beach #BW50
 `tropical-beach-star-promo-bw50` · checked 2026-12-20 · https://alt.xyz/itm/be335bad-97f2-4c4a-a6a3-7269b1b4a192/sold, https://alt.xyz/itm/ef3b0ef8-4f12-4538-a527-031dd74e1e39/sold
@@ -77741,10 +77750,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8.5**: 1 sale, newest 2026-10-06 at $150
 
 ## 2011 Pokémon Japanese Black & White Hail Blizzard Zapdos-Holo #25
-`zapdos-holo-japanese-hail-blizzard-holo-25` · checked 2026-12-20 · https://alt.xyz/itm/52cab20f-441e-467e-8417-df8f5d51fece/sold
+`zapdos-holo-japanese-hail-blizzard-holo-25` · checked 2026-12-20 · https://alt.xyz/itm/52cab20f-441e-467e-8417-df8f5d51fece/sold, https://alt.xyz/itm/7cf64ab0-1efd-4231-9161-860048be2769/sold
 
-- **PSA 10**: 1 sale, newest 2026-09-30 at $332
-- **PSA 9**: 1 sale, newest 2026-11-04 at $80
+- **PSA 10**: 11 sales, newest 2026-09-30 at $332
+- **PSA 9**: 3 sales, newest 2026-11-04 at $80
 
 ## 2011 Pokémon Japanese Black & White Promo Can You Name All the Pokémon? Bw Simisage #57
 `simisage-japanese-promo-57` · checked 2026-12-20 · https://alt.xyz/itm/c2507b3d-52e0-4ea8-9347-a287513263ee/sold, https://alt.xyz/itm/48e76167-0ca4-4ca3-b7b1-8be5cdf725e5/sold
