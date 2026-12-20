@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 406013 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 406167 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -74897,12 +74897,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 1 sale, newest 2026-09-23 at $133
 
 ## 2011 Pokémon Black and White Holo Samurott #31
-`samurott-holo-31` · checked 2026-12-20 · https://alt.xyz/itm/51599caa-b1c4-4aaf-bc56-68c6d6e2dfc9/sold, https://alt.xyz/itm/667b68f2-da8e-4f5f-a7d0-aa01f5886d81/sold
+`samurott-holo-31` · checked 2026-12-20 · https://alt.xyz/itm/51599caa-b1c4-4aaf-bc56-68c6d6e2dfc9/sold, https://alt.xyz/itm/667b68f2-da8e-4f5f-a7d0-aa01f5886d81/sold, https://alt.xyz/itm/1cd56a80-77a6-4cf9-a667-4fff98ebc27b/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-10 at $5,520
-- **PSA 9**: 6 sales, newest 2026-11-29 at $305
-- **PSA 8**: 5 sales, newest 2026-12-01 at $400
-- **PSA 7**: 1 sale, newest 2026-10-18 at $56
+- **PSA 10**: 12 sales, newest 2026-12-10 at $5,520
+- **PSA 9**: 15 sales, newest 2026-11-29 at $315
+- **PSA 8**: 9 sales, newest 2026-11-29 at $153
+- **PSA 7**: 1 sale, newest 2026-11-15 at $40
+- **PSA 6**: 1 sale, newest 2023-06-21 at $2
+- **CGC 10**: 2 sales, newest 2026-09-19 at $100
+- **CGC 9.5**: 3 sales, newest 2025-10-05 at $16
+- **CGC 9**: 9 sales, newest 2026-11-01 at $19
+- **CGC 8.5**: 9 sales, newest 2026-12-13 at $10
+- **CGC 8**: 2 sales, newest 2025-09-21 at $8
+- **CGC 7**: 2 sales, newest 2026-09-28 at $17
+- **CGC 7.5**: 2 sales, newest 2026-09-28 at $17
+- **SGC 10**: 2 sales, newest 2026-07-18 at $56
 
 ## 2011 Pokémon Black and White Holo Samurott #32
 `samurott-holo-32` · checked 2026-12-20 · https://alt.xyz/itm/9cb228e8-361b-46c5-a1f5-24adeb779887/sold
@@ -75942,21 +75951,34 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2026-11-22 at $44
 
 ## 2011 Pokémon Call of Legends Holo Palkia #SL8
-`palkia-call-of-legends-holo-sl8` · checked 2026-12-20 · https://alt.xyz/itm/5f8e0860-e294-44af-91ac-a59c6d66076c/sold
+`palkia-call-of-legends-holo-sl8` · checked 2026-12-20 · https://alt.xyz/itm/5f8e0860-e294-44af-91ac-a59c6d66076c/sold, https://alt.xyz/itm/712d558a-c956-4ba6-8065-596b70a0eee9/sold
 
-- **PSA 9**: 9 sales, newest 2026-12-10 at $1,980
-- **PSA 8**: 6 sales, newest 2026-11-20 at $1,900
-- **PSA 7**: 13 sales, newest 2026-12-18 at $1,235
-- **PSA 6**: 3 sales, newest 2026-12-18 at $419
-- **PSA 5**: 4 sales, newest 2026-12-18 at $807
-- **PSA 4**: 1 sale, newest 2026-10-18 at $362
-- **PSA 1**: 2 sales, newest 2026-12-18 at $124
-- **CGC 9.5**: 1 sale, newest 2026-10-18 at $2,052
-- **CGC 9**: 1 sale, newest 2026-11-04 at $1,117
-- **CGC 8**: 3 sales, newest 2026-11-20 at $780
-- **BGS 8.5**: 1 sale, newest 2026-11-18 at $766
-- **BGS 7**: 1 sale, newest 2026-11-12 at $810
-- **CGC 6.5**: 1 sale, newest 2026-11-18 at $455
+- **PSA 10**: 6 sales, newest 2025-09-21 at $3,677
+- **PSA 9**: 16 sales, newest 2026-12-10 at $1,980
+- **PSA 8**: 14 sales, newest 2026-11-20 at $1,900
+- **PSA 7**: 16 sales, newest 2026-12-18 at $1,235
+- **PSA 6**: 15 sales, newest 2026-12-18 at $419
+- **PSA 5**: 15 sales, newest 2026-12-18 at $807
+- **PSA 4**: 5 sales, newest 2026-10-18 at $362
+- **PSA 3**: 2 sales, newest 2026-09-16 at $240
+- **PSA 2**: 1 sale, newest 2025-09-30 at $135
+- **PSA 1**: 7 sales, newest 2026-12-18 at $124
+- **CGC 9.5**: 3 sales, newest 2026-10-18 at $2,052
+- **CGC 9**: 13 sales, newest 2026-11-04 at $1,117
+- **CGC 8.5**: 5 sales, newest 2026-04-26 at $485
+- **CGC 8**: 7 sales, newest 2026-11-20 at $780
+- **CGC 7**: 1 sale, newest 2025-10-20 at $138
+- **BGS 9.5**: 1 sale, newest 2026-05-14 at $1,695
+- **BGS 9**: 2 sales, newest 2026-09-16 at $1,000
+- **BGS 8.5**: 4 sales, newest 2026-11-18 at $766
+- **BGS 7**: 2 sales, newest 2026-11-12 at $810
+- **CGC 4.5**: 1 sale, newest 2024-08-12 at $50
+- **CGC 6.5**: 3 sales, newest 2026-11-18 at $455
+- **CGC 7.5**: 2 sales, newest 2026-09-13 at $279
+- **PSA 8.5**: 2 sales, newest 2023-01-08 at $160
+- **SGC 7**: 2 sales, newest 2025-03-19 at $70
+- **SGC 8**: 1 sale, newest 2026-07-06 at $305
+- **SGC 9**: 1 sale, newest 2025-07-11 at $199
 
 ## 2011 Pokémon Call of Legends Holo Rayquaza #20
 `rayquaza-call-of-legends-holo-20` · checked 2026-12-20 · https://alt.xyz/itm/50c56dec-82ca-4c9a-8384-bc259496f6c1/sold, https://alt.xyz/itm/b7dcf2b0-ce0c-40eb-895d-603d9fa8e16b/sold
