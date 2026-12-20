@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 376785 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 376953 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -76990,9 +76990,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 16 sales, newest 2026-12-06 at $22
 
 ## 2022 Pokémon Japanese Incandescent Arcana Serena #081/068 Full Art
-`serena-fa-japanese-incandescent-arcana-full-art-081` · checked 2026-12-07 · -
+`serena-fa-japanese-incandescent-arcana-full-art-081` · checked 2026-12-20 · https://alt.xyz/itm/0e5be474-4a09-40b9-b5b8-3f5ff6ef2e22/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-04 at $95
+- **PSA 10**: 15 sales, newest 2026-12-13 at $54
+- **PSA 9**: 16 sales, newest 2026-12-16 at $60
+- **PSA 8**: 3 sales, newest 2023-12-02 at $110
+- **CGC 10**: 15 sales, newest 2026-12-13 at $38
+- **CGC 9.5**: 4 sales, newest 2026-08-04 at $37
+- **BGS 10**: 15 sales, newest 2026-10-01 at $155
+- **BGS 9.5**: 13 sales, newest 2026-06-01 at $42
+- **BGS 9**: 6 sales, newest 2026-06-26 at $44
+- **BGS 8.5**: 1 sale, newest 2022-11-26 at $159
+- **BGS Black Label 10**: 5 sales, newest 2026-04-09 at $1,711
+- **CGC Pristine 10**: 13 sales, newest 2026-11-29 at $33
+- **SGC 9.5**: 1 sale, newest 2025-01-11 at $90
 
 ## 2022 Pokémon Japanese Lost Abyss Aerodactyl V #106/100 Alt Art
 `aerodactyl-v-japanese-lost-abyss-alt-art-106` · checked 2026-12-11 · https://alt.xyz/itm/745961d3-ea38-4451-89b7-34d64a8e6d66/sold
@@ -80040,9 +80051,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2026-11-20 at $58
 
 ## 2024 Pokémon Japanese Stellar Miracle Terapagos ex #133 UR Gold
-`terapagos-ex-ur-gold-japanese-stellar-miracle-133` · checked 2026-12-07 · -
+`terapagos-ex-ur-gold-japanese-stellar-miracle-133` · checked 2026-12-20 · https://alt.xyz/itm/53515b88-ff58-4922-98cf-af6b56eb7862/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-20 at $55
+- **PSA 10**: 16 sales, newest 2026-12-16 at $25
+- **PSA 9**: 5 sales, newest 2026-06-03 at $17
+- **CGC 10**: 15 sales, newest 2026-09-14 at $30
+- **CGC 9.5**: 1 sale, newest 2025-06-29 at $11
+- **CGC 9**: 7 sales, newest 2026-12-07 at $4
+- **CGC 8**: 3 sales, newest 2025-07-31 at $18
+- **BGS 9.5**: 2 sales, newest 2024-12-19 at $31
+- **CGC Pristine 10**: 15 sales, newest 2026-09-25 at $41
 
 ## 2024 Pokémon Japanese Stellar Miracle Zeraora #109 AR
 `zeraora-ar-japanese-stellar-miracle-109` · checked 2026-12-16 · https://alt.xyz/itm/ad918c59-13ce-451d-a030-672f7ba8eca1/sold
