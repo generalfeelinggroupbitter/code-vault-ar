@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 421001 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 421027 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -79574,12 +79574,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2026-11-08 at $106
 
 ## 2012 Pokémon Black and White Boundaries Crossed Reverse Holo Charmander #18
-`charmander-boundaries-crossed-reverse-holo-18` · checked 2026-12-20 · https://alt.xyz/itm/70627231-066f-4ef0-a456-9e981708939c/sold
+`charmander-boundaries-crossed-reverse-holo-18` · checked 2026-12-21 · https://alt.xyz/itm/70627231-066f-4ef0-a456-9e981708939c/sold, https://alt.xyz/itm/181f1a91-07c3-4c17-aba1-289a00fc24ac/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-16 at $1,450
+- **PSA 10**: 1 sale, newest 2024-02-23 at $250
+- **PSA 9**: 16 sales, newest 2026-10-16 at $1,450
+- **PSA 8**: 4 sales, newest 2026-05-21 at $44
+- **PSA 7**: 3 sales, newest 2026-08-22 at $23
 - **PSA 6**: 1 sale, newest 2026-11-10 at $75
-- **CGC 10**: 1 sale, newest 2026-09-25 at $350
-- **CGC 9**: 1 sale, newest 2026-11-08 at $54
+- **CGC 10**: 2 sales, newest 2026-09-25 at $350
+- **CGC 9**: 2 sales, newest 2026-11-08 at $54
+- **CGC 8**: 1 sale, newest 2025-11-13 at $1
 
 ## 2012 Pokémon Black and White Boundaries Crossed Reverse Holo Ditto #108
 `ditto-boundaries-crossed-reverse-holo-108` · checked 2026-12-21 · https://alt.xyz/itm/cad53fcf-079c-475d-b6f3-915932abd8ee/sold, https://alt.xyz/itm/0d30a2f4-c5e1-41a0-bc3c-cf549c18bc58/sold
