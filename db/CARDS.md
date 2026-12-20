@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 412467 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 412486 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -74549,10 +74549,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-12-15 at $150
 
 ## 2011 Pokémon Black & White Noble Victories Terrakion #73
-`terrakion-noble-victories-73` · checked 2026-12-20 · https://alt.xyz/itm/f1e6ae6c-5d90-447a-9baa-08dbd8705e8e/sold
+`terrakion-noble-victories-73` · checked 2026-12-21 · https://alt.xyz/itm/f1e6ae6c-5d90-447a-9baa-08dbd8705e8e/sold, https://alt.xyz/itm/26536a23-3cce-47fb-82ba-b9cc404bbba2/sold
 
-- **PSA 9**: 2 sales, newest 2026-10-17 at $123
-- **CGC 10**: 1 sale, newest 2026-09-29 at $150
+- **PSA 10**: 2 sales, newest 2026-09-07 at $1,066
+- **PSA 9**: 4 sales, newest 2026-10-17 at $123
+- **PSA 8**: 2 sales, newest 2026-08-27 at $12
+- **CGC 10**: 2 sales, newest 2026-09-29 at $150
+- **CGC 9**: 2 sales, newest 2026-10-27 at $27
+- **CGC 8.5**: 1 sale, newest 2026-07-26 at $13
+- **CGC Authentic**: 2 sales, newest 2025-06-15 at $6
 
 ## 2011 Pokémon Black & White Noble Victories Victini #14
 `victini-noble-victories-14` · checked 2026-12-21 · https://alt.xyz/itm/e008a126-0439-4cc6-a7c4-a120b3d9bd01/sold, https://alt.xyz/itm/2260bde5-23ea-4be0-9607-8aadc5d6e693/sold
@@ -74635,11 +74640,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-11-30 at $50
 
 ## 2011 Pokémon Black & White Promo Pidove #BW15
-`pidove-promo-bw15` · checked 2026-12-20 · https://alt.xyz/itm/45d7f4ac-d1ca-48c8-ba9c-792f668ca0ad/sold
+`pidove-promo-bw15` · checked 2026-12-21 · https://alt.xyz/itm/45d7f4ac-d1ca-48c8-ba9c-792f668ca0ad/sold, https://alt.xyz/itm/7b6e5dd3-d6fd-464c-a373-514906d07f20/sold
 
-- **PSA 8**: 3 sales, newest 2026-10-11 at $65
-- **PSA 7**: 2 sales, newest 2026-11-25 at $81
-- **PSA 6**: 1 sale, newest 2026-10-04 at $79
+- **PSA 8**: 5 sales, newest 2026-10-11 at $65
+- **PSA 7**: 4 sales, newest 2026-11-25 at $81
+- **PSA 6**: 4 sales, newest 2026-10-04 at $79
 
 ## 2011 Pokémon Black & White Promo Serperior #BW20
 `serperior-promo-bw20` · checked 2026-12-20 · https://alt.xyz/itm/e5a50374-cb2c-48a2-b786-3f3e36675cac/sold
