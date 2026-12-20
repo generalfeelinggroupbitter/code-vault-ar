@@ -10623,3 +10623,5 @@ magmar-call-of-legends-reverse-holo-62 | ONEREAD-DONE | 2026-12-20 | replaced 4 
 psychic-energy-call-of-legends-reverse-holo-92 | ONEREAD-DONE | 2026-12-20 | replaced 2 sales (last 12 months + Alt's span per grade) with 58 from Alt; pop 16 grades
 houndour-call-of-legends-reverse-holo-59 | ONEREAD-DONE | 2026-12-20 | replaced 5 sales (last 12 months + Alt's span per grade) with 18 from Alt; pop 12 grades
 tropical-beach-star-promo-bw28 | ONEREAD-DONE | 2026-12-20 | replaced 2 sales (last 12 months + Alt's span per grade) with 11 from Alt; pop 7 grades
+zoroark-star-promo-holo-bw19 | ONEREAD-DONE | 2026-12-20 | replaced 4 sales (last 12 months + Alt's span per grade) with 38 from Alt; pop 8 grades
+espeon-star-promo-bw92 | ONEREAD-DONE | 2026-12-20 | replaced 49 sales (last 12 months + Alt's span per grade) with 129 from Alt; pop 32 grades

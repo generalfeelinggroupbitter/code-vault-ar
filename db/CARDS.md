@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 406917 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 407031 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -74605,19 +74605,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 3 sales, newest 2026-08-09 at $12
 
 ## 2011 Pokémon Black and White Black Star Promos Espeon #BW92
-`espeon-star-promo-bw92` · checked 2026-12-20 · https://alt.xyz/itm/d367ef7e-e445-4c6d-9b99-193db7683594/sold
+`espeon-star-promo-bw92` · checked 2026-12-20 · https://alt.xyz/itm/d367ef7e-e445-4c6d-9b99-193db7683594/sold, https://alt.xyz/itm/f1d87dc8-ad4c-4e62-b046-c0299c799190/sold
 
-- **PSA 9**: 7 sales, newest 2026-11-22 at $1,950
-- **PSA 8**: 16 sales, newest 2026-12-13 at $179
-- **PSA 7**: 9 sales, newest 2026-12-01 at $180
-- **PSA 6**: 5 sales, newest 2026-11-24 at $111
-- **PSA 5**: 2 sales, newest 2026-10-13 at $70
+- **PSA 10**: 4 sales, newest 2026-12-03 at $47,207
+- **PSA 9**: 16 sales, newest 2026-11-22 at $1,950
+- **PSA 8**: 15 sales, newest 2026-12-13 at $179
+- **PSA 7**: 14 sales, newest 2026-12-01 at $180
+- **PSA 6**: 13 sales, newest 2026-11-24 at $111
+- **PSA 5**: 8 sales, newest 2026-10-13 at $70
+- **PSA 4**: 1 sale, newest 2021-06-10 at $32
+- **PSA 3**: 1 sale, newest 2025-01-18 at $25
 - **PSA 2**: 2 sales, newest 2026-11-17 at $86
-- **CGC 9**: 2 sales, newest 2026-11-15 at $499
-- **CGC 8.5**: 2 sales, newest 2026-12-04 at $331
-- **CGC 8**: 2 sales, newest 2026-11-25 at $250
-- **BGS 8.5**: 1 sale, newest 2026-10-02 at $200
-- **CGC 7.5**: 1 sale, newest 2026-09-26 at $52
+- **CGC 10**: 1 sale, newest 2026-05-01 at $660
+- **CGC 9**: 9 sales, newest 2026-11-15 at $499
+- **CGC 8.5**: 11 sales, newest 2026-12-04 at $331
+- **CGC 8**: 12 sales, newest 2026-11-25 at $250
+- **BGS 9**: 2 sales, newest 2026-11-22 at $750
+- **BGS 8.5**: 2 sales, newest 2026-10-02 at $200
+- **CGC 5.5**: 2 sales, newest 2025-08-17 at $23
+- **CGC 6**: 2 sales, newest 2026-09-06 at $35
+- **CGC 6.5**: 3 sales, newest 2026-05-15 at $31
+- **CGC 7.5**: 7 sales, newest 2026-12-13 at $74
+- **PSA 8.5**: 2 sales, newest 2026-03-14 at $180
+- **SGC 9**: 1 sale, newest 2022-02-13 at $35
+- **TAG 4**: 1 sale, newest 2026-04-23 at $41
 
 ## 2011 Pokémon Black and White Black Star Promos French Tropical Beach #BW28
 `tropical-beach-star-french-promo-bw28` · checked 2026-12-20 · https://alt.xyz/itm/8dcec6fd-23eb-401a-84e6-7878726645cf/sold
@@ -74631,12 +74642,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 2 sales, newest 2026-12-01 at $200
 
 ## 2011 Pokémon Black and White Black Star Promos Holo Zoroark #BW19
-`zoroark-star-promo-holo-bw19` · checked 2026-12-20 · https://alt.xyz/itm/cdceff6c-1063-4da9-ba3b-138f208115a7/sold
+`zoroark-star-promo-holo-bw19` · checked 2026-12-20 · https://alt.xyz/itm/cdceff6c-1063-4da9-ba3b-138f208115a7/sold, https://alt.xyz/itm/098c8201-f047-4c62-962a-a843e1adcec9/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-19 at $4,000
-- **PSA 8**: 1 sale, newest 2026-10-06 at $100
-- **PSA 7**: 1 sale, newest 2026-10-16 at $65
-- **PSA 6**: 1 sale, newest 2026-10-25 at $71
+- **PSA 10**: 16 sales, newest 2026-11-19 at $4,000
+- **PSA 9**: 11 sales, newest 2026-09-05 at $200
+- **PSA 8**: 4 sales, newest 2026-10-06 at $100
+- **PSA 7**: 2 sales, newest 2026-10-16 at $65
+- **PSA 6**: 3 sales, newest 2026-10-25 at $71
+- **PSA 5**: 2 sales, newest 2026-12-11 at $25
 
 ## 2011 Pokémon Black and White Black Star Promos Italian 2012 World Championships Tropical Beach #BW50
 `tropical-beach-star-italian-promo-bw50` · checked 2026-12-20 · https://alt.xyz/itm/bb868ebf-5a8b-4454-8137-b7019e9c82e8/sold
