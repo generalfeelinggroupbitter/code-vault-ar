@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 415929 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 416055 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -79660,12 +79660,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-10-18 at $81
 
 ## 2012 Pokémon Black and White Dark Explorers Holo Venusaur #3
-`venusaur-dark-explorers-holo-3` · checked 2026-12-20 · https://alt.xyz/itm/74962707-b55c-4dfc-9e69-87fb3e2a1162/sold
+`venusaur-dark-explorers-holo-3` · checked 2026-12-21 · https://alt.xyz/itm/74962707-b55c-4dfc-9e69-87fb3e2a1162/sold, https://alt.xyz/itm/50a49d12-2066-48b4-a1bd-3e2a1ca66a16/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-05 at $12,600
-- **PSA 9**: 2 sales, newest 2026-11-15 at $182
-- **PSA 8**: 6 sales, newest 2026-11-15 at $70
-- **CGC 9**: 1 sale, newest 2026-10-02 at $70
+- **PSA 10**: 13 sales, newest 2026-11-05 at $12,600
+- **PSA 9**: 15 sales, newest 2026-11-15 at $182
+- **PSA 8**: 16 sales, newest 2026-11-15 at $70
+- **PSA 7**: 8 sales, newest 2026-12-18 at $41
+- **PSA 6**: 3 sales, newest 2026-07-20 at $20
+- **PSA 5**: 1 sale, newest 2026-10-27 at $20
+- **PSA 2**: 1 sale, newest 2021-09-26 at $12
+- **CGC 10**: 1 sale, newest 2026-02-11 at $150
+- **CGC 9**: 6 sales, newest 2026-10-02 at $70
+- **CGC 8.5**: 2 sales, newest 2026-10-07 at $32
+- **CGC 8**: 1 sale, newest 2025-07-27 at $10
+- **BGS 8.5**: 1 sale, newest 2023-11-12 at $38
+- **CGC 6.5**: 1 sale, newest 2026-10-07 at $23
+- **CGC 7.5**: 1 sale, newest 2024-11-24 at $12
 
 ## 2012 Pokémon Black and White Dark Explorers Kyogre Ex #26
 `kyogre-ex-dark-explorers-26` · checked 2026-12-20 · https://alt.xyz/itm/a9769486-f232-4048-94e8-e697a7e13a29/sold
@@ -80938,16 +80948,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7**: 1 sale, newest 2026-10-25 at $110
 
 ## 2012 Pokémon Black and White Team Plasma Battle Gift Set Japanese Darkrai #005
-`darkrai-japanese-team-plasma-battle-gift-set-5` · checked 2026-12-20 · https://alt.xyz/itm/65fe034c-f923-41cf-aec1-2f9094bbb024/sold
+`darkrai-japanese-team-plasma-battle-gift-set-5` · checked 2026-12-21 · https://alt.xyz/itm/65fe034c-f923-41cf-aec1-2f9094bbb024/sold, https://alt.xyz/itm/4f570d1f-fa38-40c3-9ed7-cdfbf8df8c82/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-17 at $3,850
-- **PSA 9**: 6 sales, newest 2026-11-22 at $554
-- **PSA 8**: 7 sales, newest 2026-11-18 at $280
-- **PSA 7**: 2 sales, newest 2026-12-06 at $181
-- **PSA 5**: 3 sales, newest 2026-12-16 at $199
-- **PSA 3**: 1 sale, newest 2026-10-10 at $74
-- **PSA 1**: 3 sales, newest 2026-11-08 at $86
-- **CGC 10**: 1 sale, newest 2026-10-15 at $2,179
+- **PSA 9**: 15 sales, newest 2026-11-22 at $554
+- **PSA 8**: 16 sales, newest 2026-11-18 at $280
+- **PSA 7**: 13 sales, newest 2026-12-06 at $181
+- **PSA 6**: 3 sales, newest 2026-02-21 at $115
+- **PSA 5**: 5 sales, newest 2026-12-16 at $199
+- **PSA 3**: 2 sales, newest 2026-10-10 at $74
+- **PSA 2**: 3 sales, newest 2026-09-15 at $90
+- **PSA 1**: 16 sales, newest 2026-12-19 at $144
+- **CGC 10**: 7 sales, newest 2026-10-15 at $2,179
+- **CGC 9.5**: 3 sales, newest 2026-06-21 at $510
+- **CGC 8.5**: 2 sales, newest 2024-02-06 at $35
+- **CGC 8**: 1 sale, newest 2025-03-16 at $35
+- **CGC 6**: 1 sale, newest 2025-12-02 at $29
+- **CGC 6.5**: 1 sale, newest 2024-04-28 at $24
+- **CGC Pristine 10**: 1 sale, newest 2026-10-18 at $7,500
 
 ## 2012 Pokémon Black and White Thunder Knuckle Japanese 1st Edition Garbodor #056
 `garbodor-japanese-thunder-knuckle-1st-edition-56` · checked 2026-12-20 · https://alt.xyz/itm/e2c1c8b5-d0e1-4c14-a9ce-45c9cbfe893b/sold
