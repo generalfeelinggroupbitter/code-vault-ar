@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 420548 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 420603 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -81806,12 +81806,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-19 at $130
 
 ## 2012 Pokémon Dragon Blade Japanese 1st Edition Ho-Oh Ex #51
-`ho-oh-ex-japanese-dragon-blade-1st-edition-51` · checked 2026-12-20 · https://alt.xyz/itm/47f67f12-0a33-4d48-bb1f-ed90064bf964/sold
+`ho-oh-ex-japanese-dragon-blade-1st-edition-51` · checked 2026-12-21 · https://alt.xyz/itm/47f67f12-0a33-4d48-bb1f-ed90064bf964/sold, https://alt.xyz/itm/21dc2a6e-3bf3-4594-98f3-8c42960ff371/sold
 
-- **PSA 10**: 9 sales, newest 2026-11-01 at $1,500
-- **PSA 9**: 2 sales, newest 2026-12-14 at $571
-- **PSA 8**: 3 sales, newest 2026-12-13 at $168
-- **BGS 9**: 1 sale, newest 2026-11-22 at $227
+- **PSA 10**: 16 sales, newest 2026-11-01 at $1,500
+- **PSA 9**: 16 sales, newest 2026-12-14 at $571
+- **PSA 8**: 12 sales, newest 2026-12-13 at $168
+- **PSA 7**: 4 sales, newest 2026-03-02 at $125
+- **PSA 6**: 1 sale, newest 2023-07-14 at $30
+- **PSA 1**: 4 sales, newest 2026-08-23 at $100
+- **CGC 8**: 1 sale, newest 2025-11-17 at $80
+- **BGS 10**: 1 sale, newest 2025-07-24 at $696
+- **BGS 9.5**: 2 sales, newest 2026-02-22 at $444
+- **BGS 9**: 3 sales, newest 2026-11-22 at $227
+- **CGC 3.5**: 1 sale, newest 2026-05-18 at $42
+- **CGC 5**: 1 sale, newest 2026-04-19 at $50
+- **CGC Authentic**: 1 sale, newest 2025-03-16 at $35
+- **CGC Pristine 10**: 5 sales, newest 2026-06-16 at $1,109
+- **PSA Authentic**: 2 sales, newest 2024-12-08 at $174
 
 ## 2012 Pokémon Dragon Blade Japanese 1st Edition Hoohex Holo R #9
 `hoohex-holo-r-japanese-dragon-blade-1st-edition-holo-9` · checked 2026-12-20 · https://alt.xyz/itm/caa75f04-3471-4491-98b2-7f2c68f2a813/sold
