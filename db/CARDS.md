@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 421569 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 421613 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -80005,12 +80005,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG 8**: 1 sale, newest 2026-10-15 at $444
 
 ## 2012 Pokémon Black and White Dark Explorers Promos Eevee #84108
-`eevee-dark-explorers-promo-84108` · checked 2026-12-20 · https://alt.xyz/itm/957cdb15-bca9-47d2-bc4d-49095c9db761/sold
+`eevee-dark-explorers-promo-84108` · checked 2026-12-21 · https://alt.xyz/itm/957cdb15-bca9-47d2-bc4d-49095c9db761/sold, https://alt.xyz/itm/9d5ea065-7f23-42a1-a3ec-db06619704a9/sold
 
-- **PSA 9**: 3 sales, newest 2026-11-29 at $798
-- **PSA 8**: 3 sales, newest 2026-10-25 at $380
-- **PSA 7**: 1 sale, newest 2026-10-25 at $315
-- **PSA 6**: 1 sale, newest 2026-11-20 at $327
+- **PSA 10**: 1 sale, newest 2022-09-29 at $2,590
+- **PSA 9**: 16 sales, newest 2026-11-29 at $798
+- **PSA 8**: 16 sales, newest 2026-10-25 at $380
+- **PSA 7**: 12 sales, newest 2026-10-25 at $315
+- **PSA 6**: 4 sales, newest 2026-11-20 at $327
+- **PSA 5**: 2 sales, newest 2026-05-09 at $152
+- **BGS 8.5**: 1 sale, newest 2024-03-04 at $105
 
 ## 2012 Pokémon Black and White Dark Explorers Promos Espeon #48108
 `espeon-dark-explorers-promo-48108` · checked 2026-12-20 · https://alt.xyz/itm/4a03acff-ade7-43d5-b5b4-e9b925d59227/sold
