@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 416898 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 417001 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -79421,11 +79421,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9.5**: 1 sale, newest 2026-10-18 at $53
 
 ## 2012 Pokémon Black and White Boundaries Crossed Reverse Holo Blastoise #31
-`blastoise-boundaries-crossed-reverse-holo-31` · checked 2026-12-20 · https://alt.xyz/itm/e7688135-ad79-42c5-bf0a-4532e8e8af39/sold
+`blastoise-boundaries-crossed-reverse-holo-31` · checked 2026-12-21 · https://alt.xyz/itm/e7688135-ad79-42c5-bf0a-4532e8e8af39/sold, https://alt.xyz/itm/29796920-78ab-4c0e-b8a8-67e6598648aa/sold
 
 - **PSA 10**: 1 sale, newest 2026-10-25 at $7,800
-- **PSA 7**: 2 sales, newest 2026-11-28 at $78
+- **PSA 9**: 15 sales, newest 2026-05-18 at $130
+- **PSA 8**: 12 sales, newest 2026-08-21 at $142
+- **PSA 7**: 4 sales, newest 2026-11-28 at $78
+- **PSA 6**: 2 sales, newest 2024-06-23 at $6
 - **PSA 5**: 1 sale, newest 2026-11-03 at $70
+- **CGC 8.5**: 2 sales, newest 2026-03-01 at $55
+- **CGC 7.5**: 1 sale, newest 2026-04-03 at $60
+- **PSA 8.5**: 1 sale, newest 2026-06-23 at $230
 
 ## 2012 Pokémon Black and White Boundaries Crossed Reverse Holo Charizard #20
 `charizard-boundaries-crossed-reverse-holo-20` · checked 2026-12-20 · https://alt.xyz/itm/df11312a-209b-4e64-8f72-c14e4133008d/sold
@@ -80564,21 +80570,31 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 3 sales, newest 2026-12-13 at $105
 
 ## 2012 Pokémon Black and White Next Destinies Reshiram Ex #95
-`reshiram-ex-next-destinies-95` · checked 2026-12-20 · https://alt.xyz/itm/ad2bcf63-6f2d-475d-9795-ad8716a237f5/sold
+`reshiram-ex-next-destinies-95` · checked 2026-12-21 · https://alt.xyz/itm/ad2bcf63-6f2d-475d-9795-ad8716a237f5/sold, https://alt.xyz/itm/3dfd7569-d9c3-4542-a018-05b8601315a0/sold
 
-- **PSA 9**: 2 sales, newest 2026-12-12 at $2,400
-- **PSA 8**: 9 sales, newest 2026-12-06 at $720
-- **PSA 7**: 10 sales, newest 2026-12-04 at $425
-- **PSA 6**: 4 sales, newest 2026-12-01 at $312
-- **PSA 5**: 3 sales, newest 2026-12-17 at $160
-- **PSA 1**: 1 sale, newest 2026-10-01 at $190
-- **CGC 8.5**: 3 sales, newest 2026-11-12 at $355
+- **PSA 10**: 2 sales, newest 2025-04-04 at $3,495
+- **PSA 9**: 16 sales, newest 2026-12-12 at $2,400
+- **PSA 8**: 15 sales, newest 2026-12-06 at $720
+- **PSA 7**: 14 sales, newest 2026-12-04 at $425
+- **PSA 6**: 13 sales, newest 2026-12-01 at $312
+- **PSA 5**: 9 sales, newest 2026-12-17 at $160
+- **PSA 4**: 4 sales, newest 2026-08-28 at $115
+- **PSA 3**: 1 sale, newest 2026-01-22 at $51
+- **PSA 1**: 8 sales, newest 2026-10-01 at $190
+- **CGC 10**: 1 sale, newest 2026-04-19 at $1,920
+- **CGC 9.5**: 1 sale, newest 2024-12-01 at $186
+- **CGC 9**: 1 sale, newest 2026-09-13 at $325
+- **CGC 8.5**: 6 sales, newest 2026-11-12 at $355
 - **CGC 8**: 2 sales, newest 2026-11-16 at $330
+- **CGC 7**: 1 sale, newest 2026-08-10 at $180
+- **BGS 9**: 3 sales, newest 2026-08-31 at $900
+- **BGS 8.5**: 1 sale, newest 2023-09-24 at $21
 - **CGC 4**: 1 sale, newest 2026-12-13 at $65
 - **CGC 4.5**: 2 sales, newest 2026-11-22 at $86
 - **CGC 5.5**: 1 sale, newest 2026-12-06 at $115
-- **CGC 6.5**: 1 sale, newest 2026-11-30 at $250
-- **PSA 8.5**: 1 sale, newest 2026-09-28 at $1,500
+- **CGC 6.5**: 2 sales, newest 2026-11-30 at $250
+- **CGC 7.5**: 1 sale, newest 2024-11-23 at $63
+- **PSA 8.5**: 3 sales, newest 2026-09-28 at $1,500
 
 ## 2012 Pokémon Black and White Next Destinies Reverse Foil Zapdos #41
 `zapdos-next-destinies-reverse-holo-41` · checked 2026-12-20 · https://alt.xyz/itm/db451eea-816b-4a9b-a3a9-91130db29b97/sold

@@ -10928,3 +10928,5 @@ giratina-japanese-team-plasma-battle-gift-set-2 | ONEREAD-DONE | 2026-12-21 | re
 electivire-boundaries-crossed-holo-54 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 30 from Alt; pop 13 grades
 eevee-dark-explorers-reverse-holo-83 | ONEREAD-DONE | 2026-12-21 | replaced 4 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 5 grades
 eevee-dark-explorers-reverse-holo-84 | ONEREAD-DONE | 2026-12-21 | replaced 4 sales (last 12 months + Alt's span per grade) with 19 from Alt; pop 7 grades
+blastoise-boundaries-crossed-reverse-holo-31 | ONEREAD-DONE | 2026-12-21 | replaced 4 sales (last 12 months + Alt's span per grade) with 39 from Alt; pop 17 grades
+reshiram-ex-next-destinies-95 | ONEREAD-DONE | 2026-12-21 | replaced 40 sales (last 12 months + Alt's span per grade) with 108 from Alt; pop 30 grades
