@@ -1857,3 +1857,12 @@ lugia-ex-plasma-storm-holo-108 | PSA 7 | $13 | 2025-06-09 | Alt-reported eBay (a
 lugia-ex-plasma-storm-holo-108 | PSA 7 | $18 | 2025-04-19 | Alt-reported eBay (auction) | grade median $74 | OPEN
 groudon-ex-dark-explorers-106 | BGS 8.5 | $173 | 2026-08-30 | Alt-reported eBay (auction) | grade median $1,050 | OPEN
 groudon-ex-dark-explorers-106 | PSA 5 | $70 | 2024-10-08 | Alt-reported eBay (auction) | grade median $320 | OPEN
+articuno-ex-plasma-storm-holo-132 | PSA 5 | $41 | 2025-02-25 | Alt-reported eBay (best offer) | grade median $215 | OPEN
+articuno-ex-plasma-storm-holo-132 | PSA 6 | $51 | 2025-01-08 | Alt-reported eBay (auction) | grade median $230 | OPEN
+articuno-ex-plasma-storm-holo-132 | PSA 4 | $16 | 2024-08-06 | Alt-reported eBay (auction) | grade median $200 | OPEN
+articuno-ex-plasma-storm-holo-132 | CGC 8 | $51 | 2024-07-07 | Alt-reported eBay (auction) | grade median $288 | OPEN
+articuno-ex-plasma-storm-holo-132 | CGC 9 | $76 | 2024-05-08 | Alt-reported eBay (auction) | grade median $321 | OPEN
+articuno-ex-plasma-storm-holo-132 | PSA 6 | $30 | 2023-11-21 | Alt-reported eBay (auction) | grade median $230 | OPEN
+articuno-ex-plasma-storm-holo-132 | CGC 8.5 | $63 | 2023-09-11 | Alt-reported eBay (auction) | grade median $273 | OPEN
+articuno-ex-plasma-storm-holo-132 | PSA 5 | $26 | 2023-08-16 | Alt-reported eBay (auction) | grade median $215 | OPEN
+darkrai-ex-dark-explorers-holo-107 | PSA 6 | $23 | 2022-01-30 | Alt-reported eBay (auction) | grade median $368 | OPEN

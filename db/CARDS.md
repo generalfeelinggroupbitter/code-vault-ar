@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 413909 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 414074 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -79497,18 +79497,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-02 at $12,999
 
 ## 2012 Pokémon Black and White Dark Explorers Holo Darkrai Ex #107
-`darkrai-ex-dark-explorers-holo-107` · checked 2026-12-20 · https://alt.xyz/itm/d1242247-2483-459c-ac83-53a4950ca24e/sold
+`darkrai-ex-dark-explorers-holo-107` · checked 2026-12-21 · https://alt.xyz/itm/d1242247-2483-459c-ac83-53a4950ca24e/sold, https://alt.xyz/itm/00185e1a-713c-43e0-ab4a-339954d270b0/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-15 at $67,038
-- **PSA 9**: 4 sales, newest 2026-11-30 at $2,600
-- **PSA 8**: 5 sales, newest 2026-12-06 at $1,275
-- **PSA 7**: 7 sales, newest 2026-11-29 at $468
-- **PSA 6**: 4 sales, newest 2026-11-17 at $545
+- **PSA 10**: 11 sales, newest 2026-10-15 at $67,038
+- **PSA 9**: 15 sales, newest 2026-11-30 at $2,600
+- **PSA 8**: 16 sales, newest 2026-12-06 at $1,275
+- **PSA 7**: 16 sales, newest 2026-11-29 at $468
+- **PSA 6**: 16 sales, newest 2026-11-17 at $545
+- **PSA 5**: 4 sales, newest 2026-03-30 at $280
+- **PSA 4**: 3 sales, newest 2026-06-03 at $300
 - **PSA 3**: 1 sale, newest 2026-10-19 at $385
-- **PSA 2**: 1 sale, newest 2026-10-18 at $202
-- **PSA 1**: 2 sales, newest 2026-12-13 at $181
+- **PSA 2**: 2 sales, newest 2026-10-18 at $202
+- **PSA 1**: 4 sales, newest 2026-12-13 at $181
 - **CGC 9.5**: 1 sale, newest 2026-09-22 at $2,999
-- **CGC 8.5**: 1 sale, newest 2026-10-11 at $938
+- **CGC 8.5**: 3 sales, newest 2026-10-11 at $938
+- **BGS 8.5**: 2 sales, newest 2025-11-02 at $510
+- **BGS 8**: 3 sales, newest 2026-06-08 at $875
+- **CGC 5.5**: 2 sales, newest 2025-03-30 at $194
+- **CGC 6**: 2 sales, newest 2025-11-08 at $350
+- **CGC Authentic**: 2 sales, newest 2026-01-11 at $276
+- **PSA 8.5**: 2 sales, newest 2022-04-30 at $226
+- **SGC 6**: 1 sale, newest 2024-01-30 at $60
+- **SGC 8.5**: 1 sale, newest 2024-07-03 at $225
 
 ## 2012 Pokémon Black and White Dark Explorers Holo Empoleon #29
 `empoleon-dark-explorers-holo-29` · checked 2026-12-20 · https://alt.xyz/itm/e759a6f7-de75-4d46-97b0-a89b3e1f99e3/sold
@@ -80392,21 +80402,31 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-18 at $255
 
 ## 2012 Pokémon Black and White Plasma Storm Holo Articuno Ex #132
-`articuno-ex-plasma-storm-holo-132` · checked 2026-12-20 · https://alt.xyz/itm/a3fae9a6-079e-412b-a979-e60732f6e8f3/sold
+`articuno-ex-plasma-storm-holo-132` · checked 2026-12-21 · https://alt.xyz/itm/a3fae9a6-079e-412b-a979-e60732f6e8f3/sold, https://alt.xyz/itm/978a05e5-8b9c-4c49-b8d0-13c9473846c1/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-19 at $46,800
+- **PSA 10**: 10 sales, newest 2026-11-19 at $46,800
 - **PSA 9**: 15 sales, newest 2026-12-07 at $1,650
-- **PSA 8**: 16 sales, newest 2026-12-17 at $784
-- **PSA 7**: 10 sales, newest 2026-12-18 at $638
-- **PSA 6**: 3 sales, newest 2026-10-20 at $584
-- **PSA 5**: 3 sales, newest 2026-11-18 at $230
-- **PSA 4**: 1 sale, newest 2026-09-29 at $200
-- **CGC 9**: 1 sale, newest 2026-10-02 at $1,050
-- **CGC 8.5**: 1 sale, newest 2026-11-12 at $480
-- **CGC 8**: 2 sales, newest 2026-11-16 at $306
-- **BGS 8.5**: 1 sale, newest 2026-09-30 at $750
-- **BGS 8**: 1 sale, newest 2026-11-11 at $510
-- **PSA 8.5**: 1 sale, newest 2026-11-22 at $750
+- **PSA 8**: 15 sales, newest 2026-12-17 at $784
+- **PSA 7**: 14 sales, newest 2026-12-18 at $638
+- **PSA 6**: 16 sales, newest 2026-10-20 at $584
+- **PSA 5**: 10 sales, newest 2026-11-18 at $230
+- **PSA 4**: 3 sales, newest 2026-09-29 at $200
+- **PSA 2**: 1 sale, newest 2026-04-05 at $103
+- **PSA 1**: 8 sales, newest 2026-07-20 at $150
+- **CGC 9**: 9 sales, newest 2026-10-02 at $1,050
+- **CGC 8.5**: 12 sales, newest 2026-11-12 at $480
+- **CGC 8**: 5 sales, newest 2026-11-16 at $306
+- **CGC 7**: 1 sale, newest 2026-04-12 at $159
+- **BGS 9**: 4 sales, newest 2026-05-18 at $710
+- **BGS 8.5**: 6 sales, newest 2026-09-30 at $750
+- **BGS 8**: 2 sales, newest 2026-11-11 at $510
+- **BGS 5**: 1 sale, newest 2026-05-17 at $175
+- **CGC 4**: 1 sale, newest 2024-12-23 at $16
+- **CGC 6**: 1 sale, newest 2026-03-17 at $180
+- **CGC 7.5**: 1 sale, newest 2026-08-09 at $216
+- **CGC Authentic**: 5 sales, newest 2026-11-01 at $77
+- **PSA 8.5**: 3 sales, newest 2026-11-22 at $750
+- **SGC 9**: 2 sales, newest 2022-09-07 at $103
 
 ## 2012 Pokémon Black and White Plasma Storm Holo Lugia Ex #108
 `lugia-ex-plasma-storm-holo-108` · checked 2026-12-21 · https://alt.xyz/itm/e0ed9af4-3b73-4693-a3b4-40f500621a98/sold, https://alt.xyz/itm/27491a4f-53e4-41a1-a038-b3b239df9c3a/sold

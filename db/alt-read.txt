@@ -10870,3 +10870,5 @@ giratina-ex-japanese-promo-146 | ONEREAD-DONE | 2026-12-21 | replaced 10 sales (
 zekrom-ex-next-destinies-97 | ONEREAD-DONE | 2026-12-21 | replaced 47 sales (last 12 months + Alt's span per grade) with 121 from Alt; pop 35 grades
 lugia-ex-plasma-storm-holo-108 | ONEREAD-DONE | 2026-12-21 | replaced 27 sales (last 12 months + Alt's span per grade) with 94 from Alt; pop 33 grades
 groudon-ex-dark-explorers-106 | ONEREAD-DONE | 2026-12-21 | replaced 36 sales (last 12 months + Alt's span per grade) with 102 from Alt; pop 24 grades
+articuno-ex-plasma-storm-holo-132 | ONEREAD-DONE | 2026-12-21 | replaced 58 sales (last 12 months + Alt's span per grade) with 145 from Alt; pop 31 grades
+darkrai-ex-dark-explorers-holo-107 | ONEREAD-DONE | 2026-12-21 | replaced 29 sales (last 12 months + Alt's span per grade) with 107 from Alt; pop 31 grades
