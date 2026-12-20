@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 412876 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 412924 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -77584,10 +77584,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 2 sales, newest 2026-09-24 at $275
 
 ## 2011 Pokémon Dark Rush 1st Edition Japanese Aerodactyl #39
-`aerodactyl-japanese-dark-rush-1st-edition-39` · checked 2026-12-20 · https://alt.xyz/itm/49ebbe39-8255-47fc-ad97-f1a1264004dd/sold
+`aerodactyl-japanese-dark-rush-1st-edition-39` · checked 2026-12-21 · https://alt.xyz/itm/49ebbe39-8255-47fc-ad97-f1a1264004dd/sold, https://alt.xyz/itm/88525851-9255-4586-8b16-1bc9e8e358b9/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-30 at $100
-- **PSA 9**: 1 sale, newest 2026-09-26 at $99
+- **PSA 10**: 3 sales, newest 2026-11-30 at $100
+- **PSA 9**: 3 sales, newest 2026-09-26 at $99
+- **CGC 9.5**: 1 sale, newest 2025-02-16 at $53
+- **CGC 9**: 2 sales, newest 2026-09-02 at $14
 
 ## 2011 Pokémon Dark Rush 1st Edition Japanese Chansey #56
 `chansey-japanese-dark-rush-1st-edition-56` · checked 2026-12-20 · https://alt.xyz/itm/7436a0dc-11d0-4971-958a-9fe726aaeb33/sold, https://alt.xyz/itm/8828292a-0295-4c1f-85eb-9e6c5324bc59/sold
@@ -77599,10 +77601,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-02-01 at $8
 
 ## 2011 Pokémon Dark Rush 1st Edition Japanese Eevee #58
-`eevee-japanese-dark-rush-1st-edition-58` · checked 2026-12-20 · https://alt.xyz/itm/9a91dd54-0880-4764-a645-9cee3ebe78ad/sold
+`eevee-japanese-dark-rush-1st-edition-58` · checked 2026-12-21 · https://alt.xyz/itm/9a91dd54-0880-4764-a645-9cee3ebe78ad/sold, https://alt.xyz/itm/84704beb-6bf6-48f5-82f9-3c779fb3c20d/sold
 
-- **PSA 10**: 1 sale, newest 2026-09-27 at $104
-- **CGC 10**: 1 sale, newest 2026-10-17 at $65
+- **PSA 10**: 16 sales, newest 2026-09-27 at $104
+- **PSA 9**: 14 sales, newest 2026-12-14 at $20
+- **PSA 8**: 2 sales, newest 2023-10-02 at $12
+- **CGC 10**: 3 sales, newest 2026-10-25 at $30
+- **CGC 9**: 3 sales, newest 2026-07-23 at $15
+- **CGC 8.5**: 1 sale, newest 2025-08-11 at $10
+- **CGC 8**: 2 sales, newest 2025-11-11 at $10
+- **CGC 7**: 1 sale, newest 2026-03-15 at $3
+- **CGC 7.5**: 1 sale, newest 2025-10-05 at $14
 
 ## 2011 Pokémon Dark Rush 1st Edition Japanese Espeon #33
 `espeon-japanese-dark-rush-1st-edition-33` · checked 2026-12-20 · https://alt.xyz/itm/7fa3107f-62cb-47fd-8028-62694728b49a/sold, https://alt.xyz/itm/5a57dcc0-3336-402b-a48b-658887158f98/sold
