@@ -1707,3 +1707,5 @@ rayquaza-call-of-legends-sl10 | PSA 10 | $5,400 | 2023-10-22 | Alt-reported PWCC
 rayquaza-call-of-legends-sl10 | PSA 2 | $56 | 2023-04-21 | Alt-reported eBay (auction) | grade median $732 | OPEN
 houndoom-call-of-legends-holo-10 | PSA 9 | $30 | 2025-03-03 | Alt-reported eBay (best offer) | grade median $300 | OPEN
 magmortar-call-of-legends-holo-16 | PSA 7 | $3 | 2023-10-24 | Alt-reported eBay (auction) | grade median $17 | OPEN
+pikachu-holo-115 | CGC 9 | $37 | 2024-03-08 | Alt-reported eBay (auction) | grade median $150 | OPEN
+pikachu-holo-115 | BGS 8.5 | $36 | 2023-07-31 | Alt-reported eBay (auction) | grade median $184 | OPEN

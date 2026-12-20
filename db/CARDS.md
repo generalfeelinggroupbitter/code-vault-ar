@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 405402 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 405534 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -74744,10 +74744,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 3 sales, newest 2026-10-17 at $61
 
 ## 2011 Pokémon Black and White Emerging Powers Holo Zoroark #67
-`zoroark-emerging-powers-holo-67` · checked 2026-12-20 · https://alt.xyz/itm/6e2c8dbe-3c97-41df-8543-6e02f6bcaa90/sold
+`zoroark-emerging-powers-holo-67` · checked 2026-12-20 · https://alt.xyz/itm/6e2c8dbe-3c97-41df-8543-6e02f6bcaa90/sold, https://alt.xyz/itm/435b1b8b-10b8-4179-aba4-5be3584bde89/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-29 at $11,580
-- **PSA 9**: 1 sale, newest 2026-10-15 at $225
+- **PSA 10**: 8 sales, newest 2026-10-29 at $11,580
+- **PSA 9**: 12 sales, newest 2026-10-15 at $225
+- **PSA 8**: 4 sales, newest 2026-05-14 at $16
+- **PSA 7**: 3 sales, newest 2026-10-18 at $20
+- **CGC 10**: 2 sales, newest 2026-05-09 at $17
+- **CGC 9.5**: 1 sale, newest 2026-09-24 at $23
+- **CGC 9**: 1 sale, newest 2025-11-04 at $11
+- **CGC 8.5**: 1 sale, newest 2025-10-20 at $18
+- **CGC 8**: 1 sale, newest 2026-06-28 at $8
+- **CGC 7**: 1 sale, newest 2026-09-13 at $10
+- **CGC 5.5**: 3 sales, newest 2026-09-22 at $16
+- **SGC 9.5**: 1 sale, newest 2026-11-01 at $22
 
 ## 2011 Pokémon Black and White Emerging Powers Prerelease Staff Gigalith #53
 `gigalith-emerging-powers-staff-prerelease-53` · checked 2026-12-20 · https://alt.xyz/itm/b6393032-4dbb-4dac-a86d-f4e4323dc548/sold
@@ -74794,22 +74804,34 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 1 sale, newest 2026-12-11 at $620
 
 ## 2011 Pokémon Black and White Holo Pikachu #115
-`pikachu-holo-115` · checked 2026-12-20 · https://alt.xyz/itm/00b5eef6-7e91-431a-a3c8-aabb94b65d7f/sold
+`pikachu-holo-115` · checked 2026-12-20 · https://alt.xyz/itm/00b5eef6-7e91-431a-a3c8-aabb94b65d7f/sold, https://alt.xyz/itm/9e8a4cd0-8ad8-461c-b97e-2b925f020506/sold
 
 - **PSA 10**: 16 sales, newest 2026-11-29 at $4,440
-- **PSA 9**: 11 sales, newest 2026-12-13 at $482
-- **PSA 8**: 10 sales, newest 2026-11-22 at $303
-- **PSA 7**: 6 sales, newest 2026-12-06 at $200
-- **PSA 6**: 5 sales, newest 2026-10-30 at $235
-- **PSA 5**: 1 sale, newest 2026-11-13 at $115
-- **PSA 4**: 1 sale, newest 2026-09-27 at $57
-- **CGC 10**: 1 sale, newest 2026-09-29 at $1,200
-- **CGC 9**: 2 sales, newest 2026-12-01 at $400
-- **CGC 8.5**: 2 sales, newest 2026-10-11 at $288
-- **CGC 8**: 1 sale, newest 2026-11-07 at $269
+- **PSA 9**: 16 sales, newest 2026-12-13 at $482
+- **PSA 8**: 16 sales, newest 2026-12-19 at $257
+- **PSA 7**: 15 sales, newest 2026-12-06 at $200
+- **PSA 6**: 16 sales, newest 2026-10-30 at $235
+- **PSA 5**: 10 sales, newest 2026-11-13 at $115
+- **PSA 4**: 2 sales, newest 2026-10-06 at $46
+- **PSA 3**: 2 sales, newest 2023-06-15 at $16
+- **PSA 1**: 3 sales, newest 2026-04-30 at $150
+- **CGC 10**: 4 sales, newest 2026-09-29 at $1,200
+- **CGC 9.5**: 1 sale, newest 2025-05-14 at $144
+- **CGC 9**: 12 sales, newest 2026-12-01 at $400
+- **CGC 8.5**: 16 sales, newest 2026-10-11 at $288
+- **CGC 8**: 5 sales, newest 2026-11-07 at $269
+- **CGC 7**: 3 sales, newest 2025-08-17 at $38
 - **BGS 9**: 1 sale, newest 2026-10-02 at $800
-- **BGS 8.5**: 2 sales, newest 2026-11-29 at $184
+- **BGS 8.5**: 3 sales, newest 2026-11-29 at $184
+- **CGC 1**: 1 sale, newest 2025-08-17 at $99
+- **CGC 3.5**: 1 sale, newest 2023-12-17 at $18
 - **CGC 4.5**: 2 sales, newest 2026-12-15 at $90
+- **CGC 6.5**: 1 sale, newest 2024-11-10 at $31
+- **CGC 7.5**: 2 sales, newest 2026-07-12 at $103
+- **CGC Authentic**: 1 sale, newest 2026-10-10 at $140
+- **PSA 1.5**: 2 sales, newest 2026-07-21 at $178
+- **PSA 8.5**: 1 sale, newest 2021-09-26 at $81
+- **PSA Authentic**: 5 sales, newest 2026-03-02 at $539
 
 ## 2011 Pokémon Black and White Holo Reshiram #26
 `reshiram-holo-26` · checked 2026-12-20 · https://alt.xyz/itm/4b424fd4-eb8b-47c3-95d9-0cee28bba0bd/sold
