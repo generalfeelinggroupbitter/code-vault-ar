@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 409815 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 409891 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -76592,14 +76592,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 5.5**: 1 sale, newest 2024-06-16 at $6
 
 ## 2011 Pokémon Call of Legends Reverse Foil Ho-Oh #9
-`ho-oh-call-of-legends-reverse-holo-9` · checked 2026-12-20 · https://alt.xyz/itm/9103e7f0-058b-406e-bc3c-aa8c8567ce9d/sold
+`ho-oh-call-of-legends-reverse-holo-9` · checked 2026-12-20 · https://alt.xyz/itm/9103e7f0-058b-406e-bc3c-aa8c8567ce9d/sold, https://alt.xyz/itm/3232a682-d3f8-4248-8dde-af544fca2f75/sold
 
-- **PSA 9**: 1 sale, newest 2026-12-09 at $370
-- **PSA 8**: 1 sale, newest 2026-11-24 at $675
-- **PSA 7**: 2 sales, newest 2026-12-06 at $164
-- **PSA 6**: 1 sale, newest 2026-11-15 at $51
+- **PSA 10**: 9 sales, newest 2026-09-10 at $8,500
+- **PSA 9**: 15 sales, newest 2026-12-09 at $370
+- **PSA 8**: 14 sales, newest 2026-11-24 at $675
+- **PSA 7**: 11 sales, newest 2026-12-06 at $164
+- **PSA 6**: 6 sales, newest 2026-11-15 at $51
+- **PSA 5**: 1 sale, newest 2022-09-13 at $14
 - **PSA 1**: 2 sales, newest 2026-12-11 at $130
-- **CGC 9**: 2 sales, newest 2026-11-01 at $168
+- **CGC 10**: 1 sale, newest 2024-11-24 at $150
+- **CGC 9.5**: 2 sales, newest 2025-02-24 at $21
+- **CGC 9**: 7 sales, newest 2026-11-01 at $168
+- **CGC 8**: 1 sale, newest 2025-01-07 at $20
+- **CGC 5.5**: 1 sale, newest 2025-11-09 at $11
+- **CGC Authentic**: 1 sale, newest 2026-08-09 at $18
+- **SGC 8**: 1 sale, newest 2024-08-18 at $11
 
 ## 2011 Pokémon Call of Legends Reverse Foil Professor Elm's Training Method #82
 `professor-elms-training-method-call-of-legends-reverse-holo-82` · checked 2026-12-20 · https://alt.xyz/itm/517aa283-04ab-45b2-bca3-b929da1b8e9f/sold, https://alt.xyz/itm/a10022da-227d-4152-b0e5-f34edd1fa919/sold
@@ -76626,11 +76634,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-10-05 at $50
 
 ## 2011 Pokémon Call of Legends Reverse Holo Clefable #1
-`clefable-call-of-legends-reverse-holo-1` · checked 2026-12-20 · https://alt.xyz/itm/01c5c5a0-4b4f-404c-a7dd-0ffc4d39e3e4/sold
+`clefable-call-of-legends-reverse-holo-1` · checked 2026-12-20 · https://alt.xyz/itm/01c5c5a0-4b4f-404c-a7dd-0ffc4d39e3e4/sold, https://alt.xyz/itm/32e873b9-2499-4327-9aa1-508cd59e4e5e/sold
 
-- **PSA 9**: 1 sale, newest 2026-09-22 at $240
-- **PSA 8**: 1 sale, newest 2026-10-12 at $300
-- **CGC 10**: 1 sale, newest 2026-09-22 at $700
+- **PSA 9**: 4 sales, newest 2026-09-22 at $240
+- **PSA 8**: 5 sales, newest 2026-10-12 at $300
+- **PSA 6**: 2 sales, newest 2026-08-19 at $22
+- **CGC 10**: 4 sales, newest 2026-09-22 at $700
+- **CGC 6.5**: 1 sale, newest 2024-12-08 at $4
 
 ## 2011 Pokémon Call of Legends Reverse Holo Clefairy #54
 `clefairy-call-of-legends-reverse-holo-54` · checked 2026-12-20 · https://alt.xyz/itm/2cf68a10-f4e7-498b-b388-a5d8c7acfc5e/sold
