@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 418347 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 418464 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -78660,13 +78660,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-08-10 at $700
 
 ## 2012 Black Star Promos - Black & White English Ex Tins Zekrom #BW38
-`zekrom-star-promo-bw38` · checked 2026-12-20 · https://alt.xyz/itm/e7a1f35c-3db2-48ed-9116-c38501635e0f/sold
+`zekrom-star-promo-bw38` · checked 2026-12-21 · https://alt.xyz/itm/e7a1f35c-3db2-48ed-9116-c38501635e0f/sold, https://alt.xyz/itm/b2f21d8d-0ea1-4ce8-bbe1-2d0ea5994fc1/sold
 
-- **PSA 10**: 1 sale, newest 2026-09-26 at $4,525
-- **PSA 9**: 1 sale, newest 2026-10-14 at $978
-- **PSA 7**: 1 sale, newest 2026-10-25 at $153
-- **PSA 1**: 1 sale, newest 2026-10-08 at $50
+- **PSA 10**: 8 sales, newest 2026-09-26 at $4,525
+- **PSA 9**: 16 sales, newest 2026-10-14 at $978
+- **PSA 8**: 13 sales, newest 2026-11-08 at $20
+- **PSA 7**: 5 sales, newest 2026-12-13 at $46
+- **PSA 6**: 5 sales, newest 2026-12-17 at $30
+- **PSA 5**: 2 sales, newest 2026-03-17 at $18
+- **PSA 3**: 1 sale, newest 2026-07-08 at $20
+- **PSA 1**: 3 sales, newest 2026-10-08 at $50
+- **CGC 10**: 1 sale, newest 2026-07-10 at $239
+- **CGC 9**: 2 sales, newest 2026-10-06 at $150
+- **CGC 8.5**: 2 sales, newest 2026-08-30 at $11
+- **CGC 8**: 1 sale, newest 2025-08-31 at $12
 - **BGS 9.5**: 1 sale, newest 2026-09-27 at $159
+- **BGS 8.5**: 1 sale, newest 2021-04-19 at $40
+- **CGC 3.5**: 1 sale, newest 2025-09-21 at $7
+- **CGC 5**: 3 sales, newest 2026-10-05 at $15
+- **CGC 7.5**: 2 sales, newest 2026-08-21 at $20
+- **CGC Authentic**: 5 sales, newest 2026-08-23 at $13
 
 ## 2012 Boundaries Crossed English Black Kyurem Ex #101
 `black-kyurem-ex-boundaries-crossed-101` · checked 2026-12-20 · https://alt.xyz/itm/8a907a22-7f48-4cb9-9969-90fec1101ee8/sold
@@ -81197,16 +81210,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-11-08 at $444
 
 ## 2012 Pokémon Black and White Spiral Force Japanese 1st Edition Latios Ex #54
-`latios-ex-japanese-spiral-force-1st-edition-54` · checked 2026-12-20 · https://alt.xyz/itm/8bf2be36-5e7c-4c63-88d5-9b793f38d7ea/sold
+`latios-ex-japanese-spiral-force-1st-edition-54` · checked 2026-12-21 · https://alt.xyz/itm/8bf2be36-5e7c-4c63-88d5-9b793f38d7ea/sold, https://alt.xyz/itm/83ac9f6d-a0e2-4a41-8c84-15d21c7ef201/sold
 
-- **PSA 10**: 9 sales, newest 2026-12-07 at $1,740
-- **PSA 9**: 3 sales, newest 2026-10-23 at $603
-- **PSA 8**: 1 sale, newest 2026-10-07 at $341
-- **PSA 7**: 3 sales, newest 2026-11-30 at $200
+- **PSA 10**: 15 sales, newest 2026-12-07 at $1,740
+- **PSA 9**: 15 sales, newest 2026-10-23 at $603
+- **PSA 8**: 12 sales, newest 2026-10-07 at $341
+- **PSA 7**: 10 sales, newest 2026-11-30 at $200
+- **PSA 6**: 2 sales, newest 2026-08-02 at $106
 - **PSA 3**: 1 sale, newest 2026-10-02 at $80
-- **PSA 1**: 1 sale, newest 2026-11-01 at $86
-- **CGC 8.5**: 1 sale, newest 2026-11-22 at $332
+- **PSA 2**: 2 sales, newest 2026-11-21 at $44
+- **PSA 1**: 6 sales, newest 2026-11-01 at $86
+- **CGC 8.5**: 2 sales, newest 2026-11-22 at $332
 - **CGC 7**: 1 sale, newest 2026-10-25 at $110
+- **BGS 9**: 1 sale, newest 2023-06-11 at $77
+- **BGS 7**: 2 sales, newest 2026-03-25 at $90
+- **CGC Pristine 10**: 1 sale, newest 2024-05-22 at $390
 
 ## 2012 Pokémon Black and White Team Plasma Battle Gift Set Japanese Darkrai #005
 `darkrai-japanese-team-plasma-battle-gift-set-5` · checked 2026-12-21 · https://alt.xyz/itm/65fe034c-f923-41cf-aec1-2f9094bbb024/sold, https://alt.xyz/itm/4f570d1f-fa38-40c3-9ed7-cdfbf8df8c82/sold

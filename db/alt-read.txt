@@ -10958,3 +10958,5 @@ heatran-ex-japanese-spiral-force-1st-edition-52 | ONEREAD-DONE | 2026-12-21 | re
 rayquaza-ex-dragons-exalted-85 | ONEREAD-DONE | 2026-12-21 | replaced 81 sales (last 12 months + Alt's span per grade) with 198 from Alt; pop 36 grades
 tropical-beach-world-championships-promo-staff-bw50 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 25 from Alt; pop 17 grades
 zekrom-ex-japanese-promo-159 | ONEREAD-DONE | 2026-12-21 | replaced 20 sales (last 12 months + Alt's span per grade) with 78 from Alt; pop 27 grades
+zekrom-star-promo-bw38 | ONEREAD-DONE | 2026-12-21 | replaced 5 sales (last 12 months + Alt's span per grade) with 72 from Alt; pop 28 grades
+latios-ex-japanese-spiral-force-1st-edition-54 | ONEREAD-DONE | 2026-12-21 | replaced 20 sales (last 12 months + Alt's span per grade) with 70 from Alt; pop 22 grades
