@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 424154 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 424185 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -78613,11 +78613,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-11-15 at $174
 
 ## 2012 Black & White Promos Japanese March 2012 Gym Challenge Pack Jigglypuff #127
-`jigglypuff-japanese-promo-127` · checked 2026-12-20 · https://alt.xyz/itm/06d12945-c8c6-4623-a5b2-1bd7adf31537/sold
+`jigglypuff-japanese-promo-127` · checked 2026-12-21 · https://alt.xyz/itm/06d12945-c8c6-4623-a5b2-1bd7adf31537/sold, https://alt.xyz/itm/92ef2f3f-5a12-43c8-8200-315bd1a80bb0/sold
 
-- **PSA 10**: 1 sale, newest 2026-09-22 at $500
-- **PSA 9**: 1 sale, newest 2026-12-17 at $102
-- **PSA 8**: 2 sales, newest 2026-12-15 at $62
+- **PSA 10**: 15 sales, newest 2026-09-22 at $500
+- **PSA 9**: 8 sales, newest 2026-12-17 at $102
+- **PSA 8**: 4 sales, newest 2026-12-15 at $62
+- **CGC 10**: 4 sales, newest 2026-05-25 at $200
+- **CGC 9**: 1 sale, newest 2024-08-11 at $13
+- **CGC Pristine 10**: 3 sales, newest 2025-11-14 at $57
 
 ## 2012 Black & White Promos Japanese Mcdonald's Promotion Meloetta #160
 `meloetta-japanese-promo-160` · checked 2026-12-21 · https://alt.xyz/itm/c1406a39-46dd-41d7-b3e9-756757d5cb80/sold, https://alt.xyz/itm/b39281ae-2d19-41a7-90b2-b00d89a9bb97/sold

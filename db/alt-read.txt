@@ -11121,3 +11121,4 @@ togekiss-japanese-plasma-gale-58 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales 
 infernape-japanese-plasma-gale-1st-edition-11 | ONEREAD-DONE | 2026-12-21 | replaced 5 sales (last 12 months + Alt's span per grade) with 31 from Alt; pop 14 grades
 aggron-japanese-dragon-blast-1st-edition-37 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 42 from Alt; pop 10 grades
 bagon-japanese-promo-193 | ONEREAD-DONE | 2026-12-21 | replaced 5 sales (last 12 months + Alt's span per grade) with 30 from Alt; pop 6 grades
+jigglypuff-japanese-promo-127 | ONEREAD-DONE | 2026-12-21 | replaced 4 sales (last 12 months + Alt's span per grade) with 35 from Alt; pop 9 grades
