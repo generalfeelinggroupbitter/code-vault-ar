@@ -10761,3 +10761,5 @@ cleffa-call-of-legends-reverse-holo-24 | ONEREAD-DONE | 2026-12-20 | replaced 6 
 oshawott-japanese-promo-20 | ONEREAD-DONE | 2026-12-20 | replaced 2 sales (last 12 months + Alt's span per grade) with 5 from Alt; pop 6 grades
 scraggy-star-promo-cosmos-holo-bw25 | ONEREAD-DONE | 2026-12-20 | replaced 2 sales (last 12 months + Alt's span per grade) with 13 from Alt; pop 12 grades
 darkrai-ex-japanese-dark-rush-1st-edition-44 | ONEREAD-DONE | 2026-12-20 | replaced 7 sales (last 12 months + Alt's span per grade) with 43 from Alt; pop 18 grades
+blissey-japanese-dark-rush-1st-edition-57 | ONEREAD-DONE | 2026-12-20 | replaced 2 sales (last 12 months + Alt's span per grade) with 45 from Alt; pop 16 grades
+arcanine-japanese-hail-blizzard-10 | ONEREAD-DONE | 2026-12-20 | replaced 3 sales (last 12 months + Alt's span per grade) with 8 from Alt; pop 4 grades

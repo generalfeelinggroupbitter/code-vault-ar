@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 410949 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 410997 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -74920,9 +74920,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-12-17 at $1,691
 
 ## 2011 Pokémon Black and White Dark Rush Japanese 1st Edition Blissey #057
-`blissey-japanese-dark-rush-1st-edition-57` · checked 2026-12-20 · https://alt.xyz/itm/543c2a0d-9bd1-4336-8711-07294d99f329/sold
+`blissey-japanese-dark-rush-1st-edition-57` · checked 2026-12-20 · https://alt.xyz/itm/543c2a0d-9bd1-4336-8711-07294d99f329/sold, https://alt.xyz/itm/82297175-903f-4d07-a0d9-684b0fffc204/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-06 at $350
+- **PSA 10**: 16 sales, newest 2026-12-06 at $350
+- **PSA 9**: 9 sales, newest 2026-11-21 at $44
+- **PSA 8**: 1 sale, newest 2026-01-21 at $5
+- **CGC 10**: 8 sales, newest 2026-11-03 at $45
+- **CGC 9.5**: 1 sale, newest 2026-10-02 at $8
+- **CGC 9**: 6 sales, newest 2026-09-13 at $12
+- **CGC 8.5**: 1 sale, newest 2024-09-08 at $7
+- **BGS 9.5**: 1 sale, newest 2023-11-26 at $6
+- **CGC Pristine 10**: 2 sales, newest 2026-02-14 at $31
 
 ## 2011 Pokémon Black and White Dark Rush Japanese 1st Edition Darkrai Ex #44
 `darkrai-ex-japanese-dark-rush-1st-edition-44` · checked 2026-12-20 · https://alt.xyz/itm/cdf13ac6-ec9d-4f8b-bd44-41ef4fa18626/sold, https://alt.xyz/itm/4be4d97a-db44-46d9-bbd9-6a304a32dbeb/sold
@@ -77660,9 +77668,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-06-13 at $35
 
 ## 2011 Pokémon Japanese Black & White Hail Blizzard Arcanine #10
-`arcanine-japanese-hail-blizzard-10` · checked 2026-12-20 · https://alt.xyz/itm/a7af491f-bb26-4909-a1b7-985edfbdf5c6/sold
+`arcanine-japanese-hail-blizzard-10` · checked 2026-12-20 · https://alt.xyz/itm/a7af491f-bb26-4909-a1b7-985edfbdf5c6/sold, https://alt.xyz/itm/f531cea2-3615-4b32-a95f-fd311b5bd50e/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-22 at $398
+- **PSA 10**: 7 sales, newest 2026-11-22 at $398
+- **PSA 8**: 1 sale, newest 2024-08-01 at $11
 
 ## 2011 Pokémon Japanese Black & White Hail Blizzard Full Art/Groudon Ex #54
 `full-art-groudon-ex-japanese-hail-blizzard-54` · checked 2026-12-20 · https://alt.xyz/itm/e977661e-43a8-4b76-9cbf-f459a7463488/sold, https://alt.xyz/itm/452c25fa-3583-4e8b-b0ac-02502b165769/sold
