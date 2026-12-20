@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 410057 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 410105 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -77601,10 +77601,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 5**: 2 sales, newest 2023-08-28 at $100
 
 ## 2011 Pokémon Japanese Black & White Promo Dark Rush Booster Box Volcarona #119
-`volcarona-japanese-promo-119` · checked 2026-12-20 · https://alt.xyz/itm/746f46ba-be16-40f4-b2aa-19338be2804a/sold
+`volcarona-japanese-promo-119` · checked 2026-12-20 · https://alt.xyz/itm/746f46ba-be16-40f4-b2aa-19338be2804a/sold, https://alt.xyz/itm/469668d4-f00e-47e7-9c44-89e06190a839/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-15 at $499
-- **PSA 8**: 2 sales, newest 2026-11-19 at $89
+- **PSA 10**: 8 sales, newest 2026-11-15 at $499
+- **PSA 9**: 4 sales, newest 2026-10-07 at $45
+- **PSA 8**: 3 sales, newest 2026-11-19 at $89
+- **PSA 7**: 1 sale, newest 2024-12-19 at $20
+- **CGC 10**: 4 sales, newest 2026-03-22 at $24
+- **CGC 9.5**: 1 sale, newest 2025-12-21 at $11
+- **CGC Pristine 10**: 3 sales, newest 2026-07-07 at $140
 
 ## 2011 Pokémon Japanese Black & White Promo Gym Challenge Swanna #92
 `swanna-japanese-promo-92` · checked 2026-12-20 · https://alt.xyz/itm/70001fcc-1399-4f95-9b11-d1503882e535/sold
@@ -77702,9 +77707,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-07 at $150
 
 ## 2011 Pokémon Psycho Drive 1st Edition Japanese Cinccino #48
-`cinccino-japanese-psycho-drive-1st-edition-48` · checked 2026-12-20 · https://alt.xyz/itm/7810d785-bb11-4dfc-9329-87f9bd8858d3/sold
+`cinccino-japanese-psycho-drive-1st-edition-48` · checked 2026-12-20 · https://alt.xyz/itm/7810d785-bb11-4dfc-9329-87f9bd8858d3/sold, https://alt.xyz/itm/116281d2-8d69-46e1-bede-419a784b45fe/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-28 at $590
+- **PSA 10**: 16 sales, newest 2026-11-28 at $590
+- **PSA 9**: 5 sales, newest 2026-10-07 at $39
+- **PSA 8**: 2 sales, newest 2026-09-01 at $12
+- **CGC 10**: 3 sales, newest 2026-10-24 at $30
+- **CGC 8**: 1 sale, newest 2026-11-01 at $13
+- **CGC 5.5**: 1 sale, newest 2026-09-20 at $8
+- **CGC Pristine 10**: 3 sales, newest 2026-02-15 at $45
 
 ## 2011 Pokémon Psycho Drive 1st Edition Japanese Kyogre Ex #15
 `kyogre-ex-japanese-psycho-drive-1st-edition-15` · checked 2026-12-20 · https://alt.xyz/itm/5a9386c6-b47a-46ff-ba2a-aa485c10f20b/sold

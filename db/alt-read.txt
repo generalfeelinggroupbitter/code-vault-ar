@@ -10720,3 +10720,5 @@ lucario-japanese-hail-blizzard-1st-edition-holo-34 | ONEREAD-DONE | 2026-12-20 |
 archeops-japanese-dark-rush-1st-edition-75 | ONEREAD-DONE | 2026-12-20 | replaced 3 sales (last 12 months + Alt's span per grade) with 45 from Alt; pop 20 grades
 full-art-terrakion-japanese-red-collection-68 | ONEREAD-DONE | 2026-12-20 | replaced 3 sales (last 12 months + Alt's span per grade) with 5 from Alt; pop 7 grades
 raichu-japanese-hail-blizzard-1st-edition-24 | ONEREAD-DONE | 2026-12-20 | replaced 3 sales (last 12 months + Alt's span per grade) with 29 from Alt; pop 12 grades
+volcarona-japanese-promo-119 | ONEREAD-DONE | 2026-12-20 | replaced 5 sales (last 12 months + Alt's span per grade) with 24 from Alt; pop 11 grades
+cinccino-japanese-psycho-drive-1st-edition-48 | ONEREAD-DONE | 2026-12-20 | replaced 2 sales (last 12 months + Alt's span per grade) with 31 from Alt; pop 15 grades
