@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 421027 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 421023 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -82150,11 +82150,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-29 at $349
 
 ## 2012 Pokémon Japanese Black & White Freeze Bolt Charizard #12
-`charizard-japanese-freeze-bolt-12` · checked 2026-12-20 · https://alt.xyz/itm/106021b8-5df1-4f31-9370-078c5ce58cef/sold
+`charizard-japanese-freeze-bolt-12` · checked 2026-12-21 · https://alt.xyz/itm/106021b8-5df1-4f31-9370-078c5ce58cef/sold, https://alt.xyz/itm/e4295fea-3a7e-438b-924d-8276d096a5ac/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-18 at $1,000
-- **PSA 9**: 5 sales, newest 2026-11-27 at $103
-- **PSA 8**: 1 sale, newest 2026-11-03 at $99
+- **CGC 10**: 2 sales, newest 2026-11-01 at $312
+- **CGC 9**: 1 sale, newest 2026-01-19 at $37
+- **CGC 7**: 1 sale, newest 2024-12-02 at $14
+- **CGC 7.5**: 1 sale, newest 2026-05-31 at $26
+- **CGC Pristine 10**: 1 sale, newest 2025-05-25 at $240
 
 ## 2012 Pokémon Japanese Black & White Plasma Gale 1st Edition Articuno Ex #16
 `articuno-ex-japanese-plasma-gale-1st-edition-16` · checked 2026-12-21 · https://alt.xyz/itm/492f051a-5788-46df-9c29-ff9da890529d/sold, https://alt.xyz/itm/03e8a4d2-5638-4442-ac80-b1faea443859/sold

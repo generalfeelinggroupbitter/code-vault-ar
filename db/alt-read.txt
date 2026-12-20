@@ -11026,3 +11026,4 @@ charizard-japanese-freeze-bolt-1st-edition-holo-12 | ONEREAD-DONE | 2026-12-21 |
 white-kyurem-ex-japanese-cold-flare-1st-edition-62 | ONEREAD-DONE | 2026-12-21 | replaced 14 sales (last 12 months + Alt's span per grade) with 56 from Alt; pop 20 grades
 articuno-ex-japanese-plasma-gale-1st-edition-16 | ONEREAD-DONE | 2026-12-21 | replaced 8 sales (last 12 months + Alt's span per grade) with 38 from Alt; pop 10 grades
 charmander-boundaries-crossed-reverse-holo-18 | ONEREAD-DONE | 2026-12-21 | replaced 4 sales (last 12 months + Alt's span per grade) with 30 from Alt; pop 13 grades
+charizard-japanese-freeze-bolt-12 | ONEREAD-DONE | 2026-12-21 | replaced 10 sales (last 12 months + Alt's span per grade) with 6 from Alt; pop 15 grades
