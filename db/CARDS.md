@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 410266 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 410312 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -76559,11 +76559,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2025-09-07 at $82
 
 ## 2011 Pokémon Call of Legends Promos Fighting Energy #9395
-`fighting-energy-call-of-legends-promo-9395` · checked 2026-12-20 · https://alt.xyz/itm/9c8c3d84-34a8-45de-af27-7eb317c632a8/sold
+`fighting-energy-call-of-legends-promo-9395` · checked 2026-12-20 · https://alt.xyz/itm/9c8c3d84-34a8-45de-af27-7eb317c632a8/sold, https://alt.xyz/itm/187ab582-75e1-488f-839f-912496b8d621/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-18 at $528
-- **PSA 9**: 1 sale, newest 2026-12-01 at $190
-- **CGC 10**: 1 sale, newest 2026-12-02 at $158
+- **PSA 10**: 16 sales, newest 2026-10-18 at $528
+- **PSA 9**: 15 sales, newest 2026-12-01 at $190
+- **PSA 8**: 3 sales, newest 2026-10-31 at $45
+- **PSA 7**: 4 sales, newest 2025-04-10 at $46
+- **CGC 10**: 3 sales, newest 2026-12-02 at $158
+- **CGC 9.5**: 1 sale, newest 2025-11-23 at $25
+- **CGC 9**: 3 sales, newest 2026-09-20 at $40
+- **CGC 8**: 2 sales, newest 2026-06-16 at $100
+- **CGC 6**: 1 sale, newest 2025-09-28 at $17
+- **CGC Pristine 10**: 1 sale, newest 2023-10-01 at $33
 
 ## 2011 Pokémon Call of Legends Promos Lightning Energy #9195
 `lightning-energy-call-of-legends-promo-9195` · checked 2026-12-20 · https://alt.xyz/itm/e8af79d5-6ddd-4918-b499-004bcd9b2c17/sold, https://alt.xyz/itm/d110db02-5aed-4252-89ed-67796661bf38/sold
