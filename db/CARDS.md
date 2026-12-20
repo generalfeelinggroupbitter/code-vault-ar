@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 410147 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 410218 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -75460,11 +75460,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 2 sales, newest 2026-11-22 at $86
 
 ## 2011 Pokémon Black and White Promo Reshiram Box Reshiram #BW23
-`reshiram-promo-bw23` · checked 2026-12-20 · https://alt.xyz/itm/2eba1716-1abc-4ba9-97a4-3ff27429098c/sold
+`reshiram-promo-bw23` · checked 2026-12-20 · https://alt.xyz/itm/2eba1716-1abc-4ba9-97a4-3ff27429098c/sold, https://alt.xyz/itm/7212b034-5ec5-4361-93c7-26ab29d9e2de/sold
 
-- **PSA 9**: 5 sales, newest 2026-12-12 at $550
-- **PSA 8**: 2 sales, newest 2026-12-09 at $90
-- **PSA 7**: 2 sales, newest 2026-11-16 at $101
+- **PSA 10**: 7 sales, newest 2026-09-13 at $3,720
+- **PSA 9**: 12 sales, newest 2026-12-12 at $550
+- **PSA 8**: 7 sales, newest 2026-12-09 at $90
+- **PSA 7**: 3 sales, newest 2026-11-16 at $101
+- **PSA 6**: 1 sale, newest 2026-07-09 at $25
+- **CGC 9.5**: 1 sale, newest 2024-12-01 at $13
+- **CGC 9**: 2 sales, newest 2026-09-06 at $10
+- **CGC 8.5**: 2 sales, newest 2026-10-08 at $15
+- **CGC 8**: 3 sales, newest 2026-08-29 at $19
+- **CGC 6**: 1 sale, newest 2026-02-01 at $6
+- **CGC 7.5**: 2 sales, newest 2026-09-24 at $18
+- **CGC Authentic**: 1 sale, newest 2026-10-10 at $110
 
 ## 2011 Pokémon Black and White Promos Landorus #BW43
 `landorus-promo-bw43` · checked 2026-12-20 · https://alt.xyz/itm/3b14087c-e511-4ff0-8d65-3d7bd0b2b322/sold, https://alt.xyz/itm/0b5216f9-bf2b-491f-afd8-24480d699e37/sold
@@ -77689,9 +77698,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 5.5**: 1 sale, newest 2024-03-03 at $11
 
 ## 2011 Pokémon Japanese Black and White Red Collection 1st Edition Holo Victini #9
-`victini-japanese-red-collection-1st-edition-holo-9` · checked 2026-12-20 · https://alt.xyz/itm/8ddda7a4-760b-4479-8ae9-fc07021159ba/sold
+`victini-japanese-red-collection-1st-edition-holo-9` · checked 2026-12-20 · https://alt.xyz/itm/8ddda7a4-760b-4479-8ae9-fc07021159ba/sold, https://alt.xyz/itm/38b27ded-888d-4593-94ad-9e6b05dbecaa/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-11 at $552
+- **PSA 10**: 16 sales, newest 2026-10-11 at $552
+- **PSA 9**: 14 sales, newest 2026-08-31 at $74
+- **PSA 8**: 1 sale, newest 2026-03-20 at $31
+- **PSA 7**: 1 sale, newest 2025-12-05 at $24
+- **CGC 10**: 5 sales, newest 2026-03-22 at $49
+- **CGC 9.5**: 1 sale, newest 2026-10-25 at $16
+- **CGC 8**: 1 sale, newest 2023-11-19 at $10
+- **CGC 6**: 1 sale, newest 2026-09-20 at $8
+- **CGC Pristine 10**: 1 sale, newest 2026-01-14 at $125
 
 ## 2011 Pokémon Japanese BW Promo Tohoku Poke Center Grand Opening Pikachu #120
 `tohoku-poke-center-grand-opening-pikachu-120` · checked 2026-12-12 · https://alt.xyz/itm/07b82c47-c177-40f7-b1f7-6864da0b3db3/sold

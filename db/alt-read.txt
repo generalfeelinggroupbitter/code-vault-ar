@@ -10726,3 +10726,5 @@ minccino-promo-cosmos-holo-bw13 | ONEREAD-DONE | 2026-12-20 | replaced 5 sales (
 oshawott-promo-bw08 | ONEREAD-DONE | 2026-12-20 | replaced 6 sales (last 12 months + Alt's span per grade) with 22 from Alt; pop 16 grades
 serperior-holo-japanese-beginning-set-holo-3 | ONEREAD-DONE | 2026-12-20 | replaced 2 sales (last 12 months + Alt's span per grade) with 5 from Alt; pop 5 grades
 cinccino-japanese-promo-69 | ONEREAD-DONE | 2026-12-20 | replaced 3 sales (last 12 months + Alt's span per grade) with 13 from Alt; pop 6 grades
+victini-japanese-red-collection-1st-edition-holo-9 | ONEREAD-DONE | 2026-12-20 | replaced 3 sales (last 12 months + Alt's span per grade) with 41 from Alt; pop 20 grades
+reshiram-promo-bw23 | ONEREAD-DONE | 2026-12-20 | replaced 9 sales (last 12 months + Alt's span per grade) with 42 from Alt; pop 21 grades
