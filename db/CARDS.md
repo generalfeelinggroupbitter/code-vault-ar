@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 421260 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 421290 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -78898,9 +78898,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2023-07-10 at $103
 
 ## 2012 Freeze Bolt - Bw6 (Blue) Japanese Golurk #64
-`golurk-japanese-freeze-bolt-bw6-blue-64` · checked 2026-12-20 · https://alt.xyz/itm/77fecdf9-0dbb-49ef-a9ed-4ecfd9f2c942/sold
+`golurk-japanese-freeze-bolt-bw6-blue-64` · checked 2026-12-21 · https://alt.xyz/itm/77fecdf9-0dbb-49ef-a9ed-4ecfd9f2c942/sold, https://alt.xyz/itm/ce4e5382-62e4-4b0d-a2b6-76875c70328d/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-15 at $1,290
+- **PSA 10**: 15 sales, newest 2026-11-15 at $1,290
+- **PSA 9**: 5 sales, newest 2025-09-18 at $160
+- **PSA 8**: 2 sales, newest 2025-07-17 at $70
+- **PSA 7**: 5 sales, newest 2026-08-02 at $80
+- **PSA 5**: 1 sale, newest 2026-08-17 at $165
+- **PSA 4**: 2 sales, newest 2026-08-26 at $100
+- **CGC 10**: 2 sales, newest 2025-08-22 at $200
 - **CGC 4**: 1 sale, newest 2026-11-01 at $59
 
 ## 2012 Freeze Bolt - Bw6 (Blue) Japanese Landorus Ex #40
