@@ -10982,3 +10982,5 @@ moltres-next-destinies-reverse-holo-14 | ONEREAD-DONE | 2026-12-21 | replaced 2 
 celebi-ex-japanese-cold-flare-60 | ONEREAD-DONE | 2026-12-21 | replaced 11 sales (last 12 months + Alt's span per grade) with 43 from Alt; pop 25 grades
 zoroark-gx-next-destinies-holo-102 | ONEREAD-DONE | 2026-12-21 | replaced 18 sales (last 12 months + Alt's span per grade) with 75 from Alt; pop 28 grades
 eevee-japanese-promo-holo-189 | ONEREAD-DONE | 2026-12-21 | replaced 27 sales (last 12 months + Alt's span per grade) with 56 from Alt; pop 27 grades
+umbreon-japanese-thunder-knuckle-1st-edition-holo-31 | ONEREAD-DONE | 2026-12-21 | replaced 37 sales (last 12 months + Alt's span per grade) with 73 from Alt; pop 24 grades
+victini-ex-japanese-plasma-gale-71 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 23 from Alt; pop 12 grades

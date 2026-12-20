@@ -1983,3 +1983,4 @@ mewtwo-ex-next-destinies-54 | PSA 8 | $4 | 2026-05-03 | Alt-reported eBay (aucti
 blastoise-promo-31 | PSA 10 | $62 | 2022-07-03 | Alt-reported eBay (auction) | grade median $1,050 | OPEN
 blastoise-promo-31 | PSA 10 | $61 | 2022-07-03 | Alt-reported eBay (auction) | grade median $1,050 | OPEN
 blastoise-promo-31 | PSA 10 | $52 | 2022-07-03 | Alt-reported eBay (auction) | grade median $1,050 | OPEN
+victini-ex-japanese-plasma-gale-71 | PSA 9 | $40 | 2023-04-30 | Alt-reported eBay (auction) | grade median $194 | OPEN
