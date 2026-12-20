@@ -1798,3 +1798,6 @@ oshawott-promo-bw08 | PSA 9 | $14 | 2024-04-15 | Alt-reported eBay (auction) | g
 oshawott-promo-bw08 | PSA 8 | $8 | 2023-08-08 | Alt-reported eBay (auction) | grade median $80 | OPEN
 jirachi-call-of-legends-reverse-holo-11 | PSA 7 | $20 | 2024-10-23 | Alt-reported eBay (auction) | grade median $150 | OPEN
 jirachi-call-of-legends-reverse-holo-11 | PSA 7 | $32 | 2022-09-13 | Alt-reported eBay (auction) | grade median $150 | OPEN
+ducklett-japanese-promo-8 | PSA 9 | $11 | 2024-10-13 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $47 | OPEN
+ducklett-japanese-promo-8 | PSA 10 | $13 | 2024-02-10 | Alt-reported eBay (auction) | grade median $80 | OPEN
+zekrom-promo-holo-bw24 | CGC 7.5 | $1 | 2025-10-12 | Alt-reported eBay (auction) | grade median $12 | OPEN

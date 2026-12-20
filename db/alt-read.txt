@@ -10736,3 +10736,5 @@ porygon-z-star-promo-staff-prerelease-holo-bw84 | ONEREAD-DONE | 2026-12-20 | re
 meganium-call-of-legends-reverse-holo-27 | ONEREAD-DONE | 2026-12-20 | replaced 2 sales (last 12 months + Alt's span per grade) with 18 from Alt; pop 11 grades
 victory-cup-star-portuguese-promo-bw30 | ONEREAD-DONE | 2026-12-20 | replaced 6 sales (last 12 months + Alt's span per grade) with 23 from Alt; pop 14 grades
 scraggy-promo-cracked-ice-holo-bw25 | ONEREAD-DONE | 2026-12-20 | replaced 3 sales (last 12 months + Alt's span per grade) with 4 from Alt; pop 4 grades
+ducklett-japanese-promo-8 | ONEREAD-DONE | 2026-12-20 | replaced 2 sales (last 12 months + Alt's span per grade) with 25 from Alt; pop 11 grades
+zekrom-promo-holo-bw24 | ONEREAD-DONE | 2026-12-20 | replaced 3 sales (last 12 months + Alt's span per grade) with 35 from Alt; pop 15 grades

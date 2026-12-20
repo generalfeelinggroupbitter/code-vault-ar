@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 410417 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 410472 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -75414,9 +75414,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2025-06-15 at $7
 
 ## 2011 Pokémon Black and White Promo Holo Zekrom Box Zekrom #BW24
-`zekrom-promo-holo-bw24` · checked 2026-12-20 · https://alt.xyz/itm/59517134-1eb9-41d2-baef-380d509a059a/sold
+`zekrom-promo-holo-bw24` · checked 2026-12-20 · https://alt.xyz/itm/59517134-1eb9-41d2-baef-380d509a059a/sold, https://alt.xyz/itm/3443019c-aaec-4926-b36e-c9bdc2a0a13f/sold
 
-- **PSA 9**: 3 sales, newest 2026-10-11 at $360
+- **PSA 10**: 4 sales, newest 2025-12-28 at $1,525
+- **PSA 9**: 6 sales, newest 2026-10-11 at $360
+- **PSA 8**: 5 sales, newest 2026-05-14 at $30
+- **PSA 7**: 3 sales, newest 2026-06-15 at $40
+- **PSA 6**: 3 sales, newest 2026-08-17 at $45
+- **CGC 10**: 1 sale, newest 2025-09-07 at $70
+- **CGC 8.5**: 2 sales, newest 2026-01-19 at $40
+- **CGC 8**: 3 sales, newest 2026-10-15 at $19
+- **CGC 7**: 2 sales, newest 2026-12-14 at $20
+- **CGC 6.5**: 1 sale, newest 2026-11-27 at $21
+- **CGC 7.5**: 5 sales, newest 2026-10-27 at $19
 
 ## 2011 Pokémon Black and White Promo Japanese Beginning Set Holo Pikachu #108
 `pikachu-japanese-promo-holo-108` · checked 2026-12-20 · https://alt.xyz/itm/a3198fb5-d6cb-4a0b-8249-ca090185e25b/sold, https://alt.xyz/itm/3a9e61f3-d910-413e-8fbd-26d819e75b19/sold
@@ -75454,10 +75464,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-10-05 at $1,800
 
 ## 2011 Pokémon Black and White Promo Japanese February '11 Gym Challenge Pack Ducklett #008BWP
-`ducklett-japanese-promo-8` · checked 2026-12-20 · https://alt.xyz/itm/01dc3c1f-6d5a-4338-9650-186f14cc66fc/sold
+`ducklett-japanese-promo-8` · checked 2026-12-20 · https://alt.xyz/itm/01dc3c1f-6d5a-4338-9650-186f14cc66fc/sold, https://alt.xyz/itm/4a60e25b-131a-4b7a-8a4f-ee7e7894b270/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-01 at $500
-- **PSA 9**: 1 sale, newest 2026-11-06 at $50
+- **PSA 10**: 12 sales, newest 2026-11-01 at $500
+- **PSA 9**: 3 sales, newest 2026-11-26 at $47
+- **CGC 10**: 6 sales, newest 2026-10-21 at $40
+- **CGC 9**: 2 sales, newest 2026-10-14 at $20
+- **CGC 8.5**: 1 sale, newest 2025-05-18 at $8
+- **CGC Pristine 10**: 1 sale, newest 2026-10-18 at $65
 
 ## 2011 Pokémon Black and White Promo Legends of Justice Box Virizion #BW70
 `virizion-legends-of-justice-box-promo-bw70` · checked 2026-12-20 · https://alt.xyz/itm/316faff5-83bf-4e0b-b772-ff40090fa3ab/sold
