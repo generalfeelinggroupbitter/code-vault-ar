@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 376236 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 376497 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -76201,9 +76201,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 6 sales, newest 2026-10-04 at $62
 
 ## 2021 Pokémon Japanese VMAX Climax Pikachu V #222/184 CSR
-`pikachu-v-japanese-vmax-climax-csr-222` · checked 2026-12-07 · -
+`pikachu-v-japanese-vmax-climax-csr-222` · checked 2026-12-20 · https://alt.xyz/itm/0bacfac0-d527-402c-a101-2abe7ae95b70/sold
 
-- **CGC 10 Pristine**: 1 sale, newest 2026-12-02 at $200
+- **PSA 10**: 16 sales, newest 2026-12-17 at $207
+- **PSA 9**: 16 sales, newest 2026-12-18 at $58
+- **PSA 8**: 16 sales, newest 2026-12-14 at $54
+- **PSA 7**: 10 sales, newest 2026-10-20 at $63
+- **PSA 6**: 1 sale, newest 2022-12-10 at $20
+- **PSA 5**: 1 sale, newest 2023-10-29 at $13
+- **PSA 4**: 2 sales, newest 2023-11-27 at $13
+- **PSA 1**: 1 sale, newest 2024-11-08 at $25
+- **CGC 10**: 15 sales, newest 2026-11-24 at $110
+- **CGC 9.5**: 8 sales, newest 2026-05-06 at $115
+- **CGC 9**: 10 sales, newest 2026-11-11 at $66
+- **CGC 8.5**: 2 sales, newest 2026-09-24 at $75
+- **CGC 8**: 1 sale, newest 2025-08-28 at $19
+- **BGS 10**: 1 sale, newest 2023-01-04 at $250
+- **BGS 9.5**: 1 sale, newest 2024-05-19 at $20
+- **BGS 9**: 12 sales, newest 2026-06-07 at $125
+- **BGS 8.5**: 1 sale, newest 2026-04-12 at $57
+- **CGC Authentic**: 1 sale, newest 2025-07-03 at $75
+- **CGC Pristine 10**: 16 sales, newest 2026-12-18 at $140
+- **PSA Authentic**: 1 sale, newest 2026-05-31 at $440
+- **SGC 10**: 1 sale, newest 2024-01-27 at $46
+- **SGC 9.5**: 2 sales, newest 2025-11-30 at $65
 
 ## 2021 Pokémon Japanese VMAX Climax Pikachu VMAX #223/184 CSR
 `pikachu-vmax-japanese-vmax-climax-csr-223` · checked 2026-12-07 · -
@@ -80135,10 +80156,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2026-04-27 at $255
 
 ## 2024 Pokémon Japanese Super Electric Breaker Pikachu ex #136 Gold Rare
-`pikachu-ex-ur-japanese-super-electric-breaker-136` · checked 2026-12-07 · -
+`pikachu-ex-ur-japanese-super-electric-breaker-136` · checked 2026-12-20 · https://alt.xyz/itm/b657c080-2705-4700-ac63-7eca79057758/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-25 at $153
-- **CGC Pristine 10**: 1 sale, newest 2026-11-28 at $142
+- **PSA 10**: 16 sales, newest 2026-12-19 at $112
+- **PSA 9**: 16 sales, newest 2026-12-08 at $43
+- **PSA 8**: 9 sales, newest 2026-12-15 at $28
+- **PSA 6**: 4 sales, newest 2026-11-15 at $21
+- **CGC 10**: 16 sales, newest 2026-10-11 at $69
+- **CGC 9.5**: 2 sales, newest 2025-08-17 at $26
+- **CGC 9**: 16 sales, newest 2026-11-22 at $41
+- **CGC 8.5**: 5 sales, newest 2026-05-14 at $64
+- **CGC 8**: 2 sales, newest 2025-06-21 at $26
+- **CGC 7**: 1 sale, newest 2025-02-02 at $13
+- **BGS 10**: 9 sales, newest 2026-06-10 at $360
+- **BGS 9.5**: 15 sales, newest 2026-09-18 at $115
+- **BGS 9**: 2 sales, newest 2026-05-27 at $100
+- **BGS Black Label 10**: 1 sale, newest 2026-01-04 at $1,410
+- **CGC 7.5**: 1 sale, newest 2026-10-25 at $12
+- **CGC Pristine 10**: 15 sales, newest 2026-12-06 at $125
+- **PSA Authentic**: 1 sale, newest 2026-04-15 at $725
 
 ## 2024 Pokémon Japanese Super Electric Breaker Scovillain ex #120 Full Art
 `scovillain-ex-fa-japanese-super-electric-breaker-120` · checked 2026-12-07 · -

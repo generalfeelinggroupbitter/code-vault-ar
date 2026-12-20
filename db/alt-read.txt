@@ -10276,3 +10276,5 @@ jolteon-pop-series-3-holo-3 | ONEREAD-DONE | 2026-12-20 | replaced 1 sales (last
 kyogre-ex-corocoro-promo-001-adv-p | ONEREAD-DONE | 2026-12-20 | replaced 16 sales (last 12 months + Alt's span per grade) with 56 from Alt; pop 15 grades
 latios-ar-japanese-paradise-dragona-70 | ONEREAD-DONE | 2026-12-20 | replaced 7 sales (last 12 months + Alt's span per grade) with 223 from Alt; pop 31 grades
 pikachu-bandai-carddass-vending-1997-prism-25 | ONEREAD-DONE | 2026-12-20 | replaced 0 sales (last 12 months + Alt's span per grade) with 187 from Alt; pop 37 grades
+pikachu-ex-ur-japanese-super-electric-breaker-136 | ONEREAD-DONE | 2026-12-20 | replaced 4 sales (last 12 months + Alt's span per grade) with 131 from Alt; pop 24 grades
+pikachu-v-japanese-vmax-climax-csr-222 | ONEREAD-DONE | 2026-12-20 | replaced 1 sales (last 12 months + Alt's span per grade) with 135 from Alt; pop 27 grades
