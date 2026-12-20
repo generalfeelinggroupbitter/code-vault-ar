@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 410218 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 410266 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -76839,10 +76839,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-10-16 at $60
 
 ## 2011 Pokémon Call of Legends Reverse Holo Jirachi #11
-`jirachi-call-of-legends-reverse-holo-11` · checked 2026-12-20 · https://alt.xyz/itm/9460b3e2-88e8-4bb7-ac14-cba2ede33844/sold
+`jirachi-call-of-legends-reverse-holo-11` · checked 2026-12-20 · https://alt.xyz/itm/9460b3e2-88e8-4bb7-ac14-cba2ede33844/sold, https://alt.xyz/itm/691ab5a2-52f5-4be0-b9c9-09a4a717c310/sold
 
-- **PSA 7**: 5 sales, newest 2026-12-03 at $500
-- **CGC 9**: 1 sale, newest 2026-12-06 at $132
+- **PSA 10**: 4 sales, newest 2026-09-06 at $7,500
+- **PSA 9**: 13 sales, newest 2026-09-07 at $280
+- **PSA 8**: 16 sales, newest 2026-09-16 at $160
+- **PSA 7**: 7 sales, newest 2026-12-03 at $500
+- **CGC 10**: 3 sales, newest 2026-07-19 at $898
+- **CGC 9.5**: 1 sale, newest 2025-05-05 at $44
+- **CGC 9**: 2 sales, newest 2026-12-06 at $132
+- **CGC 8.5**: 3 sales, newest 2026-09-09 at $50
+- **CGC 8**: 1 sale, newest 2026-05-31 at $32
+- **CGC 7**: 4 sales, newest 2026-08-16 at $25
 
 ## 2011 Pokémon Call of Legends Reverse Holo Jolteon #45
 `jolteon-call-of-legends-reverse-holo-45` · checked 2026-12-20 · https://alt.xyz/itm/d2c5975c-0cd5-45ac-93ca-4b253beb7dfa/sold, https://alt.xyz/itm/1bd2a64d-7bac-4195-a5c6-f8d309df1be2/sold
