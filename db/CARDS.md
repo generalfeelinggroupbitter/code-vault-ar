@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 410134 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 410147 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -74107,9 +74107,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-08-03 at $1,200
 
 ## 2011 Black & White Promos Japanese Pokémon Kids Special Toy Promotion Cinccino #69
-`cinccino-japanese-promo-69` · checked 2026-12-20 · https://alt.xyz/itm/88ab888e-38e6-4dfa-b5e8-b1677b4e46d7/sold
+`cinccino-japanese-promo-69` · checked 2026-12-20 · https://alt.xyz/itm/88ab888e-38e6-4dfa-b5e8-b1677b4e46d7/sold, https://alt.xyz/itm/a80a1152-1528-48f4-a51e-17eed106efbc/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-14 at $330
+- **PSA 10**: 10 sales, newest 2026-11-14 at $330
+- **PSA 9**: 2 sales, newest 2025-04-18 at $11
+- **CGC 8**: 1 sale, newest 2025-11-30 at $26
 
 ## 2011 Black & White Promos Japanese Psycho Drive Hail Blizzard Booster Pack Promotion Luxio #103
 `luxio-japanese-promo-103` · checked 2026-12-20 · https://alt.xyz/itm/3ce11bb6-53d2-407c-b06b-034b63e31583/sold
@@ -77487,10 +77489,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-10-05 at $50
 
 ## 2011 Pokémon Japanese Beginning Set Snivy Half Deck Serperior-Holo #3
-`serperior-holo-japanese-beginning-set-holo-3` · checked 2026-12-20 · https://alt.xyz/itm/6bfbd748-8fa8-4813-aa4d-5361ae077d9e/sold
+`serperior-holo-japanese-beginning-set-holo-3` · checked 2026-12-20 · https://alt.xyz/itm/6bfbd748-8fa8-4813-aa4d-5361ae077d9e/sold, https://alt.xyz/itm/212f606e-b5c3-416c-aef3-fa6dd9844daf/sold
 
-- **PSA 10**: 1 sale, newest 2026-09-23 at $565
-- **PSA 9**: 1 sale, newest 2026-11-01 at $86
+- **PSA 10**: 2 sales, newest 2026-09-23 at $565
+- **PSA 9**: 3 sales, newest 2026-11-01 at $86
 
 ## 2011 Pokémon Japanese Black & White 1st Edition Red Collection Hydreigon #52
 `hydreigon-japanese-1st-edition-52` · checked 2026-12-20 · https://alt.xyz/itm/1bbf7255-6561-48ef-b260-f8f9e511a5b2/sold
