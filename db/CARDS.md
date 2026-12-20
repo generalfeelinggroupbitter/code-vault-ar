@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 418997 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 419107 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -79469,13 +79469,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 2 sales, newest 2026-12-06 at $57
 
 ## 2012 Pokémon Black and White Boundaries Crossed Promo Blastoise #31
-`blastoise-promo-31` · checked 2026-12-20 · https://alt.xyz/itm/de820629-d49a-4d54-899c-ca4b3d11be37/sold
+`blastoise-promo-31` · checked 2026-12-21 · https://alt.xyz/itm/de820629-d49a-4d54-899c-ca4b3d11be37/sold, https://alt.xyz/itm/d94daf7a-ae7d-44f5-a410-1fbdab21a9e5/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-15 at $3,480
-- **PSA 9**: 7 sales, newest 2026-12-05 at $135
-- **PSA 8**: 3 sales, newest 2026-12-14 at $55
-- **PSA 7**: 1 sale, newest 2026-11-01 at $53
-- **CGC 9.5**: 1 sale, newest 2026-10-18 at $53
+- **PSA 10**: 15 sales, newest 2026-11-15 at $3,480
+- **PSA 9**: 15 sales, newest 2026-12-05 at $135
+- **PSA 8**: 16 sales, newest 2026-12-14 at $55
+- **PSA 7**: 14 sales, newest 2026-12-10 at $48
+- **PSA 6**: 4 sales, newest 2026-11-01 at $30
+- **PSA 5**: 2 sales, newest 2026-08-09 at $21
+- **PSA 4**: 3 sales, newest 2025-05-29 at $8
+- **PSA 3**: 1 sale, newest 2026-05-21 at $31
+- **PSA 2**: 1 sale, newest 2024-03-25 at $7
+- **CGC 9.5**: 2 sales, newest 2026-11-15 at $11
+- **CGC 9**: 9 sales, newest 2026-11-29 at $40
+- **CGC 8.5**: 7 sales, newest 2026-12-13 at $19
+- **CGC 8**: 3 sales, newest 2025-11-04 at $16
+- **BGS 8.5**: 1 sale, newest 2026-08-13 at $20
+- **CGC 5**: 1 sale, newest 2025-11-30 at $7
+- **CGC 6.5**: 1 sale, newest 2026-11-08 at $8
+- **CGC 7.5**: 1 sale, newest 2025-12-28 at $8
+- **CGC Authentic**: 6 sales, newest 2026-11-23 at $8
+- **SGC 4**: 2 sales, newest 2026-11-14 at $17
+- **SGC 7**: 2 sales, newest 2026-05-24 at $6
 
 ## 2012 Pokémon Black and White Boundaries Crossed Reverse Holo Blastoise #31
 `blastoise-boundaries-crossed-reverse-holo-31` · checked 2026-12-21 · https://alt.xyz/itm/e7688135-ad79-42c5-bf0a-4532e8e8af39/sold, https://alt.xyz/itm/29796920-78ab-4c0e-b8a8-67e6598648aa/sold
@@ -79603,13 +79618,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2026-11-11 at $71
 
 ## 2012 Pokémon Black and White Cold Flare Japanese Altaria #065
-`altaria-japanese-cold-flare-65` · checked 2026-12-20 · https://alt.xyz/itm/743b526e-328d-4b07-8638-ae7d86caf41a/sold
+`altaria-japanese-cold-flare-65` · checked 2026-12-21 · https://alt.xyz/itm/743b526e-328d-4b07-8638-ae7d86caf41a/sold, https://alt.xyz/itm/7a442f21-0cc4-4bac-ad41-2d9975296a41/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-10 at $3,480
-- **PSA 9**: 1 sale, newest 2026-10-29 at $587
-- **PSA 7**: 1 sale, newest 2026-11-15 at $153
+- **PSA 10**: 11 sales, newest 2026-12-10 at $3,480
+- **PSA 9**: 5 sales, newest 2026-10-29 at $587
+- **PSA 8**: 1 sale, newest 2023-12-06 at $66
+- **PSA 7**: 3 sales, newest 2026-11-15 at $153
 - **CGC 10**: 1 sale, newest 2026-09-23 at $907
+- **CGC 7**: 1 sale, newest 2025-03-23 at $46
 - **CGC 5**: 1 sale, newest 2026-11-01 at $98
+- **CGC 7.5**: 1 sale, newest 2025-12-01 at $46
 
 ## 2012 Pokémon Black and White Cold Flare Japanese Celebi Ex #60
 `celebi-ex-japanese-cold-flare-60` · checked 2026-12-20 · https://alt.xyz/itm/3c0f383d-dd6e-4d88-b4e0-34473c6f70f7/sold
