@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 417080 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 417152 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -79333,12 +79333,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 8.5**: 1 sale, newest 2022-08-07 at $40
 
 ## 2012 Pokémon Black and White Boundaries Crossed Holo Cresselia Ex #67
-`cresselia-ex-boundaries-crossed-holo-67` · checked 2026-12-20 · https://alt.xyz/itm/b87e4637-3188-4a17-b224-c39055441510/sold
+`cresselia-ex-boundaries-crossed-holo-67` · checked 2026-12-21 · https://alt.xyz/itm/b87e4637-3188-4a17-b224-c39055441510/sold, https://alt.xyz/itm/6b689732-fa39-464a-808b-ed0e8a40e81e/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-04 at $6,900
-- **PSA 9**: 4 sales, newest 2026-12-03 at $85
-- **PSA 8**: 2 sales, newest 2026-10-09 at $128
+- **PSA 10**: 7 sales, newest 2026-10-04 at $6,900
+- **PSA 9**: 11 sales, newest 2026-12-03 at $85
+- **PSA 8**: 8 sales, newest 2026-10-09 at $128
+- **PSA 7**: 3 sales, newest 2026-09-30 at $30
+- **CGC 10**: 1 sale, newest 2025-11-12 at $32
+- **CGC 9.5**: 2 sales, newest 2025-11-30 at $10
+- **CGC 8.5**: 1 sale, newest 2026-11-16 at $16
 - **CGC 8**: 1 sale, newest 2026-11-01 at $93
+- **CGC Authentic**: 1 sale, newest 2026-08-02 at $6
 
 ## 2012 Pokémon Black and White Boundaries Crossed Holo Ditto #108
 `ditto-boundaries-crossed-holo-108` · checked 2026-12-21 · https://alt.xyz/itm/cb0dc178-50a5-4f35-a245-2208e1d79189/sold, https://alt.xyz/itm/09fa9e17-f4b6-4e7f-9c12-52fd36d820fc/sold
@@ -80989,12 +80994,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-06-16 at $15,010
 
 ## 2012 Pokémon Black and White Promo Japanese Umbreon #188
-`umbreon-japanese-promo-188` · checked 2026-12-20 · https://alt.xyz/itm/4f06054b-33b1-4e4f-a2d5-786d33e8e1dd/sold
+`umbreon-japanese-promo-188` · checked 2026-12-21 · https://alt.xyz/itm/4f06054b-33b1-4e4f-a2d5-786d33e8e1dd/sold, https://alt.xyz/itm/c0edb50d-ab5a-43e2-b002-579d9f15825c/sold
 
-- **PSA 10**: 10 sales, newest 2026-12-13 at $4,765
-- **PSA 9**: 4 sales, newest 2026-12-18 at $1,293
-- **PSA 8**: 2 sales, newest 2026-12-14 at $435
-- **CGC 10**: 1 sale, newest 2026-09-27 at $1,405
+- **PSA 10**: 15 sales, newest 2026-12-13 at $5,202
+- **PSA 9**: 16 sales, newest 2026-12-18 at $1,293
+- **PSA 8**: 10 sales, newest 2026-12-14 at $435
+- **PSA 7**: 6 sales, newest 2026-05-20 at $200
+- **PSA 6**: 4 sales, newest 2026-01-03 at $260
+- **PSA 5**: 1 sale, newest 2021-03-28 at $48
+- **PSA 3**: 1 sale, newest 2024-01-24 at $31
+- **CGC 10**: 5 sales, newest 2026-09-27 at $1,405
+- **CGC 9**: 2 sales, newest 2026-07-18 at $500
+- **BGS 9.5**: 1 sale, newest 2022-11-07 at $799
+- **CGC 5**: 1 sale, newest 2026-07-04 at $70
+- **CGC 5.5**: 1 sale, newest 2025-10-05 at $139
 
 ## 2012 Pokémon Black and White Promo Mewtwo Ex #BW45
 `mewtwo-ex-promo-bw45` · checked 2026-12-21 · https://alt.xyz/itm/069fc873-b0a1-450c-bb6c-040224fb3a96/sold, https://alt.xyz/itm/bf2fccb6-57ad-4267-b515-6a5d6d9c1b24/sold
