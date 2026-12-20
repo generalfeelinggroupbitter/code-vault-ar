@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 404627 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 404739 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -74846,13 +74846,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 3 sales, newest 2026-12-13 at $82
 
 ## 2011 Pokémon Black and White Holo Zekrom #114
-`zekrom-holo-114` · checked 2026-12-20 · https://alt.xyz/itm/bf252c86-db91-43d1-a1ce-d7cc8815bc14/sold
+`zekrom-holo-114` · checked 2026-12-20 · https://alt.xyz/itm/bf252c86-db91-43d1-a1ce-d7cc8815bc14/sold, https://alt.xyz/itm/2d47c67e-c7f4-4605-b6e2-97e02ccbde7f/sold
 
-- **PSA 10**: 11 sales, newest 2026-12-07 at $6,099
-- **PSA 9**: 7 sales, newest 2026-11-25 at $607
-- **BGS 9.5**: 2 sales, newest 2026-11-22 at $265
-- **BGS 8.5**: 2 sales, newest 2026-12-07 at $158
-- **BGS 8**: 2 sales, newest 2026-10-14 at $105
+- **PSA 10**: 16 sales, newest 2026-12-07 at $6,099
+- **PSA 9**: 13 sales, newest 2026-11-25 at $607
+- **PSA 8**: 16 sales, newest 2025-11-27 at $144
+- **PSA 7**: 6 sales, newest 2023-09-26 at $33
+- **PSA 6**: 1 sale, newest 2025-10-09 at $101
+- **PSA 5**: 8 sales, newest 2025-12-26 at $70
+- **PSA 4**: 5 sales, newest 2025-10-09 at $40
+- **BGS 9.5**: 10 sales, newest 2026-11-22 at $265
+- **BGS 9**: 12 sales, newest 2026-08-29 at $221
+- **BGS 8.5**: 8 sales, newest 2026-12-07 at $158
+- **BGS 8**: 4 sales, newest 2026-10-14 at $105
+- **BGS 7**: 3 sales, newest 2025-01-31 at $42
+- **BGS 7.5**: 1 sale, newest 2026-08-27 at $93
+- **SGC 6**: 3 sales, newest 2025-02-21 at $54
+- **SGC 7.5**: 1 sale, newest 2022-06-15 at $30
+- **SGC 9**: 2 sales, newest 2026-05-22 at $124
+- **SGC 9.5**: 4 sales, newest 2025-05-23 at $400
 
 ## 2011 Pokémon Black and White Holo Zekrom #47
 `zekrom-holo-47` · checked 2026-12-20 · https://alt.xyz/itm/16dee096-ed9c-403a-8e6e-fce5ec7ee2d3/sold
@@ -74909,10 +74921,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-10-04 at $49
 
 ## 2011 Pokémon Black and White Noble Victories Holo Kyurem #34
-`kyurem-noble-victories-holo-34` · checked 2026-12-20 · https://alt.xyz/itm/a6606eb7-3635-4b57-accd-651a4f93c660/sold
+`kyurem-noble-victories-holo-34` · checked 2026-12-20 · https://alt.xyz/itm/a6606eb7-3635-4b57-accd-651a4f93c660/sold, https://alt.xyz/itm/cbe6024f-b153-4ec4-a7fb-8b5a2b02369b/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-25 at $18,600
-- **PSA 9**: 4 sales, newest 2026-11-29 at $156
+- **PSA 10**: 4 sales, newest 2026-10-25 at $18,600
+- **PSA 9**: 16 sales, newest 2026-11-29 at $156
+- **PSA 8**: 3 sales, newest 2026-09-28 at $45
+- **PSA 7**: 3 sales, newest 2026-02-15 at $9
+- **CGC 10**: 1 sale, newest 2025-09-26 at $100
+- **CGC 6**: 1 sale, newest 2025-08-10 at $7
 
 ## 2011 Pokémon Black and White Noble Victories Holo Meowth #102
 `meowth-noble-victories-holo-102` · checked 2026-12-20 · https://alt.xyz/itm/1253e90a-2d15-41af-b2cf-fd773fe3d8e7/sold
