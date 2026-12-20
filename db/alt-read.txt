@@ -10836,3 +10836,5 @@ kyurem-ex-japanese-hail-blizzard-1st-edition-22 | ONEREAD-DONE | 2026-12-21 | re
 flareon-japanese-dark-rush-1st-edition-8 | ONEREAD-DONE | 2026-12-21 | replaced 5 sales (last 12 months + Alt's span per grade) with 57 from Alt; pop 15 grades
 forretress-call-of-legends-reverse-holo-5 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 20 from Alt; pop 13 grades
 shaymin-japanese-psycho-drive-1st-edition-5 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 33 from Alt; pop 16 grades
+tepig-reverse-holo-16 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 11 from Alt; pop 11 grades
+vaporeon-call-of-legends-52 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 54 from Alt; pop 26 grades

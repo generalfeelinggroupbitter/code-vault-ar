@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 412654 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 412715 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -75863,9 +75863,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 2 sales, newest 2026-10-09 at $250
 
 ## 2011 Pokémon Black and White Reverse Holo Tepig #16
-`tepig-reverse-holo-16` · checked 2026-12-20 · https://alt.xyz/itm/686d1777-614e-493f-8c74-ec092dfbf4e6/sold
+`tepig-reverse-holo-16` · checked 2026-12-21 · https://alt.xyz/itm/686d1777-614e-493f-8c74-ec092dfbf4e6/sold, https://alt.xyz/itm/ff3d65e6-acd0-47c3-8147-a051f8ebffe4/sold
 
-- **PSA 8**: 2 sales, newest 2026-12-06 at $61
+- **PSA 9**: 2 sales, newest 2024-03-18 at $35
+- **PSA 8**: 6 sales, newest 2026-12-06 at $61
+- **CGC 9**: 1 sale, newest 2026-10-25 at $31
+- **CGC 8.5**: 1 sale, newest 2026-11-24 at $30
+- **CGC Pristine 10**: 1 sale, newest 2026-01-19 at $160
 
 ## 2011 Pokémon Black and White Reverse Holo Zekrom #47
 `zekrom-reverse-holo-47` · checked 2026-12-21 · https://alt.xyz/itm/19d3bc1f-e824-48e6-bd1b-11b2d4523b97/sold, https://alt.xyz/itm/e2f2cdc2-424d-4d1e-9ca2-69174c552f43/sold
@@ -77509,10 +77513,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 2 sales, newest 2025-07-15 at $699
 
 ## 2011 Pokémon Call of Legends Vaporeon #52
-`vaporeon-call-of-legends-52` · checked 2026-12-20 · https://alt.xyz/itm/7ea049c5-3baf-456d-a7c4-b61d07fd71a7/sold
+`vaporeon-call-of-legends-52` · checked 2026-12-21 · https://alt.xyz/itm/7ea049c5-3baf-456d-a7c4-b61d07fd71a7/sold, https://alt.xyz/itm/d7592306-444c-4f70-8662-0c1fb6a2463d/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-02 at $125
-- **PSA 7**: 1 sale, newest 2026-11-02 at $71
+- **PSA 10**: 5 sales, newest 2026-01-26 at $250
+- **PSA 9**: 8 sales, newest 2026-10-02 at $125
+- **PSA 8**: 15 sales, newest 2026-11-02 at $21
+- **PSA 7**: 5 sales, newest 2026-11-02 at $71
+- **PSA 6**: 1 sale, newest 2026-09-24 at $14
+- **CGC 10**: 2 sales, newest 2026-09-10 at $71
+- **CGC 9**: 4 sales, newest 2026-09-10 at $13
+- **CGC 8.5**: 1 sale, newest 2025-12-23 at $7
+- **CGC 8**: 5 sales, newest 2026-11-05 at $20
+- **CGC 4**: 1 sale, newest 2026-06-21 at $10
+- **CGC 7.5**: 2 sales, newest 2026-10-18 at $14
+- **CGC Authentic**: 3 sales, newest 2025-12-16 at $15
+- **PSA Authentic**: 2 sales, newest 2026-09-15 at $223
 
 ## 2011 Pokémon Call of Legends Water Energy #90
 `water-energy-call-of-legends-90` · checked 2026-12-20 · https://alt.xyz/itm/124de923-714d-450e-9992-5d3b0b4e66d6/sold, https://alt.xyz/itm/6cfb7136-8be6-4745-b67f-d334f0e6da0d/sold
