@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 407454 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 407498 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -77339,13 +77339,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 3**: 1 sale, newest 2026-11-08 at $74
 
 ## 2011 Pokémon Psycho Drive Japanese 1st Edition Kyogre Ex #054
-`kyogre-ex-japanese-psycho-drive-1st-edition-54` · checked 2026-12-20 · https://alt.xyz/itm/229dda94-7413-43b2-a12d-1cfaf55d7253/sold
+`kyogre-ex-japanese-psycho-drive-1st-edition-54` · checked 2026-12-20 · https://alt.xyz/itm/229dda94-7413-43b2-a12d-1cfaf55d7253/sold, https://alt.xyz/itm/ae716a88-23c6-4a19-9fe5-5da1dff9cf92/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-17 at $2,018
-- **PSA 9**: 4 sales, newest 2026-12-18 at $500
-- **PSA 8**: 2 sales, newest 2026-12-03 at $300
-- **PSA 7**: 1 sale, newest 2026-10-01 at $280
-- **CGC 9**: 1 sale, newest 2026-12-13 at $228
+- **PSA 10**: 15 sales, newest 2026-12-17 at $2,018
+- **PSA 9**: 16 sales, newest 2026-12-18 at $500
+- **PSA 8**: 13 sales, newest 2026-12-03 at $300
+- **PSA 7**: 3 sales, newest 2026-10-01 at $280
+- **PSA 6**: 1 sale, newest 2023-07-22 at $30
+- **PSA 4**: 3 sales, newest 2026-06-24 at $150
+- **PSA 3**: 1 sale, newest 2025-06-07 at $99
+- **PSA 2**: 1 sale, newest 2026-06-28 at $92
+- **PSA 1**: 6 sales, newest 2026-06-07 at $128
+- **CGC 10**: 2 sales, newest 2025-12-29 at $525
+- **CGC 9**: 3 sales, newest 2026-12-13 at $228
+- **CGC 7**: 1 sale, newest 2024-10-19 at $60
+- **CGC 4.5**: 1 sale, newest 2024-07-22 at $13
+- **CGC 5.5**: 1 sale, newest 2026-04-15 at $100
+- **CGC Pristine 10**: 1 sale, newest 2026-11-22 at $3,480
 
 ## 2011 Pokémon Psycho Drive Japanese 1st Edition Mewtwo Ex #55
 `mewtwo-ex-japanese-psycho-drive-1st-edition-55` · checked 2026-12-20 · https://alt.xyz/itm/1cbed77f-adb2-4ba4-86de-bb4f89cf66d2/sold, https://alt.xyz/itm/60937554-ecc2-4123-897b-7e5600733096/sold
