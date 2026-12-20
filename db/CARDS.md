@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 403268 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 403419 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -75112,21 +75112,31 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-12-07 at $55
 
 ## 2011 Pokémon Black and White Sylveon Collection Black Star Promo Flareon #BW88
-`flareon-sylveon-collection-star-promo-bw88` · checked 2026-12-20 · https://alt.xyz/itm/4aeab563-aee8-41b1-9fda-8ccbe413ce7c/sold
+`flareon-sylveon-collection-star-promo-bw88` · checked 2026-12-20 · https://alt.xyz/itm/4aeab563-aee8-41b1-9fda-8ccbe413ce7c/sold, https://alt.xyz/itm/f9e6e372-3e57-4493-9ed4-c409ed195152/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-01 at $22,800
-- **PSA 9**: 7 sales, newest 2026-11-22 at $492
-- **PSA 8**: 16 sales, newest 2026-12-15 at $218
-- **PSA 7**: 4 sales, newest 2026-12-07 at $130
-- **PSA 6**: 5 sales, newest 2026-10-14 at $61
-- **PSA 1**: 2 sales, newest 2026-10-07 at $75
-- **CGC 9**: 2 sales, newest 2026-12-12 at $120
-- **CGC 8**: 1 sale, newest 2026-11-25 at $177
-- **CGC 7**: 1 sale, newest 2026-10-15 at $74
-- **BGS 9**: 2 sales, newest 2026-11-22 at $312
+- **PSA 10**: 4 sales, newest 2026-11-01 at $22,800
+- **PSA 9**: 16 sales, newest 2026-11-22 at $492
+- **PSA 8**: 15 sales, newest 2026-12-15 at $218
+- **PSA 7**: 16 sales, newest 2026-12-19 at $5
+- **PSA 6**: 9 sales, newest 2026-10-14 at $80
+- **PSA 5**: 4 sales, newest 2026-08-31 at $46
+- **PSA 4**: 3 sales, newest 2026-11-26 at $36
+- **PSA 3**: 2 sales, newest 2025-11-02 at $17
+- **PSA 2**: 2 sales, newest 2026-11-27 at $40
+- **PSA 1**: 3 sales, newest 2026-10-07 at $75
+- **CGC 9**: 10 sales, newest 2026-12-12 at $120
+- **CGC 8.5**: 11 sales, newest 2026-09-10 at $225
+- **CGC 8**: 8 sales, newest 2026-11-25 at $177
+- **CGC 7**: 3 sales, newest 2026-10-15 at $74
+- **BGS 9**: 4 sales, newest 2026-11-22 at $312
 - **BGS 8.5**: 1 sale, newest 2026-10-25 at $330
-- **BGS 8**: 2 sales, newest 2026-11-29 at $133
+- **BGS 8**: 3 sales, newest 2026-11-29 at $133
+- **CGC 5.5**: 1 sale, newest 2025-11-30 at $36
+- **CGC 6**: 1 sale, newest 2025-05-24 at $31
 - **CGC 6.5**: 1 sale, newest 2026-09-27 at $55
+- **CGC 7.5**: 4 sales, newest 2026-11-15 at $48
+- **CGC Authentic**: 2 sales, newest 2026-07-12 at $38
+- **PSA 7.5**: 1 sale, newest 2026-03-14 at $81
 
 ## 2011 Pokémon Black and White Sylveon Collection Black Star Promo Vaporeon #BW89
 `vaporeon-sylveon-collection-star-promo-bw89` · checked 2026-12-20 · https://alt.xyz/itm/bf3158a3-693b-4fb8-983f-c5afb6012425/sold
@@ -75679,15 +75689,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 3 sales, newest 2026-11-26 at $160
 
 ## 2011 Pokémon Call of Legends Holo Palkia #19
-`palkia-call-of-legends-holo-19` · checked 2026-12-20 · https://alt.xyz/itm/81de9193-5247-4fb4-97b5-9b1d3e8e93a9/sold
+`palkia-call-of-legends-holo-19` · checked 2026-12-20 · https://alt.xyz/itm/81de9193-5247-4fb4-97b5-9b1d3e8e93a9/sold, https://alt.xyz/itm/d3b5ccb6-b96c-456b-83f4-82ccf30dce94/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-01 at $50,400
-- **PSA 9**: 5 sales, newest 2026-11-19 at $1,086
-- **PSA 8**: 4 sales, newest 2026-11-05 at $365
-- **PSA 7**: 1 sale, newest 2026-10-27 at $400
+- **PSA 10**: 16 sales, newest 2026-11-01 at $50,400
+- **PSA 9**: 16 sales, newest 2026-11-19 at $1,086
+- **PSA 8**: 15 sales, newest 2026-11-05 at $365
+- **PSA 7**: 11 sales, newest 2026-10-27 at $400
+- **PSA 6**: 3 sales, newest 2026-08-14 at $35
 - **PSA 1**: 1 sale, newest 2026-12-18 at $100
-- **CGC 9**: 1 sale, newest 2026-12-06 at $156
-- **CGC 8.5**: 2 sales, newest 2026-10-29 at $225
+- **CGC 10**: 5 sales, newest 2026-09-15 at $900
+- **CGC 9.5**: 1 sale, newest 2024-10-28 at $50
+- **CGC 9**: 12 sales, newest 2026-12-06 at $156
+- **CGC 8.5**: 6 sales, newest 2026-10-29 at $225
+- **CGC 8**: 3 sales, newest 2026-09-19 at $75
+- **CGC 6.5**: 1 sale, newest 2026-11-22 at $44
 
 ## 2011 Pokémon Call of Legends Holo Palkia #SL8
 `palkia-call-of-legends-holo-sl8` · checked 2026-12-20 · https://alt.xyz/itm/5f8e0860-e294-44af-91ac-a59c6d66076c/sold
