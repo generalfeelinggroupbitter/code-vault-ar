@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 411161 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 411201 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -74120,10 +74120,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-11-19 at $124
 
 ## 2011 Black & White Promos Japanese Psycho Drive Hail Blizzard Booster Pack Promotion Meowth #105
-`meowth-japanese-promo-105` · checked 2026-12-20 · https://alt.xyz/itm/29348f7d-af3c-4fec-85d1-3f39d4fb2a43/sold
+`meowth-japanese-promo-105` · checked 2026-12-20 · https://alt.xyz/itm/29348f7d-af3c-4fec-85d1-3f39d4fb2a43/sold, https://alt.xyz/itm/8e0c77aa-6b0a-42ed-8a49-86e722bd4402/sold
 
-- **PSA 10**: 7 sales, newest 2026-11-01 at $330
-- **PSA 9**: 1 sale, newest 2026-09-30 at $80
+- **PSA 10**: 16 sales, newest 2026-11-01 at $330
+- **PSA 9**: 10 sales, newest 2026-09-30 at $80
+- **PSA 3**: 1 sale, newest 2026-11-04 at $20
+- **CGC 10**: 4 sales, newest 2025-09-19 at $40
+- **CGC 7.5**: 1 sale, newest 2026-05-21 at $36
+- **CGC Authentic**: 1 sale, newest 2026-11-01 at $23
+- **CGC Pristine 10**: 3 sales, newest 2025-07-20 at $74
 
 ## 2011 Black & White Promos Japanese Psycho Drive Hail Blizzard Booster Pack Promotion Riolu #104
 `riolu-japanese-promo-104` · checked 2026-12-20 · https://alt.xyz/itm/6de7c494-caa5-41a8-afbc-f8dcb6eae2ea/sold
@@ -77787,9 +77792,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 4 sales, newest 2026-09-25 at $325
 
 ## 2011 Pokémon Japanese Black & White Promo Pokémon Kids Special Lilligant #62
-`lilligant-japanese-promo-62` · checked 2026-12-20 · https://alt.xyz/itm/49457836-3bea-40ab-a056-f128d97db24a/sold
+`lilligant-japanese-promo-62` · checked 2026-12-20 · https://alt.xyz/itm/49457836-3bea-40ab-a056-f128d97db24a/sold, https://alt.xyz/itm/6ed9d491-6b65-47a9-9073-fb5b035713d6/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-06 at $372
+- **PSA 10**: 9 sales, newest 2026-12-06 at $372
+- **PSA 9**: 3 sales, newest 2023-05-07 at $9
+- **PSA 6**: 1 sale, newest 2024-05-26 at $11
+- **CGC 10**: 1 sale, newest 2026-10-21 at $46
 
 ## 2011 Pokémon Japanese Black & White Promo Psycho Drive/Hail Blizzard Lucario #106
 `lucario-japanese-promo-106` · checked 2026-12-20 · https://alt.xyz/itm/13793121-0a80-4653-94e8-43db6ab651fb/sold, https://alt.xyz/itm/fe5b76ea-61e1-458d-bf46-998f02ef52fe/sold

@@ -10769,3 +10769,5 @@ growlithe-japanese-hail-blizzard-1st-edition-9 | ONEREAD-DONE | 2026-12-20 | rep
 venusaur-japanese-dark-rush-1st-edition-3 | ONEREAD-DONE | 2026-12-20 | replaced 14 sales (last 12 months + Alt's span per grade) with 71 from Alt; pop 24 grades
 tropical-beach-star-spanish-promo-bw28 | ONEREAD-DONE | 2026-12-20 | replaced 2 sales (last 12 months + Alt's span per grade) with 10 from Alt; pop 6 grades
 tornadus-ex-japanese-dark-rush-1st-edition-73 | ONEREAD-DONE | 2026-12-20 | replaced 9 sales (last 12 months + Alt's span per grade) with 43 from Alt; pop 22 grades
+lilligant-japanese-promo-62 | ONEREAD-DONE | 2026-12-20 | replaced 2 sales (last 12 months + Alt's span per grade) with 14 from Alt; pop 9 grades
+meowth-japanese-promo-105 | ONEREAD-DONE | 2026-12-20 | replaced 8 sales (last 12 months + Alt's span per grade) with 36 from Alt; pop 16 grades

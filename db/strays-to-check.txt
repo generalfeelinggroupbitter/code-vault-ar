@@ -1812,3 +1812,6 @@ fraxure-noble-victories-promo-87101 | CGC 9 | $1 | 2026-01-08 | Alt-reported eBa
 fraxure-noble-victories-promo-87101 | PSA 9 | $4 | 2025-01-19 | Alt-reported eBay (auction) | grade median $40 | OPEN
 fraxure-noble-victories-promo-87101 | CGC 9.5 | $2 | 2024-10-22 | Alt-reported eBay (auction) | grade median $9 | OPEN
 fraxure-noble-victories-promo-87101 | PSA 9 | $9 | 2024-01-19 | Alt-reported eBay (auction) | grade median $40 | OPEN
+lilligant-japanese-promo-62 | PSA 10 | $24 | 2024-06-02 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $138 | OPEN
+lilligant-japanese-promo-62 | PSA 9 | $9 | 2023-05-07 | Alt-reported eBay (auction) | grade median $70 | OPEN
+lilligant-japanese-promo-62 | PSA 10 | $16 | 2023-02-12 | Alt-reported eBay (auction) | grade median $138 | OPEN
