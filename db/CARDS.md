@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 422321 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 422357 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -78621,10 +78621,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-14 at $800
 
 ## 2012 Black & White Promos Japanese Pokémon Card Game Bw National Illustrated Encyclopedia Prom Pikachu #163
-`pikachu-japanese-promo-163` · checked 2026-12-20 · https://alt.xyz/itm/02b6ff7d-d2e8-4ce3-ae3a-626d3e872760/sold
+`pikachu-japanese-promo-163` · checked 2026-12-21 · https://alt.xyz/itm/02b6ff7d-d2e8-4ce3-ae3a-626d3e872760/sold, https://alt.xyz/itm/6612edfe-57b2-4f52-a9c7-7ab37037d86a/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-01 at $999
-- **PSA 8**: 2 sales, newest 2026-11-15 at $396
+- **PSA 9**: 4 sales, newest 2026-10-01 at $999
+- **PSA 8**: 5 sales, newest 2026-11-15 at $396
+- **PSA 5**: 2 sales, newest 2026-08-31 at $110
+- **PSA 2**: 1 sale, newest 2026-07-14 at $103
+- **PSA 1**: 1 sale, newest 2026-08-17 at $100
+- **CGC 10**: 1 sale, newest 2024-03-29 at $343
+- **CGC 8.5**: 1 sale, newest 2025-12-11 at $163
 
 ## 2012 Black & White Promos Japanese September 2012 Gym Challenge Pack Wartortle #166
 `wartortle-japanese-promo-166` · checked 2026-12-20 · https://alt.xyz/itm/b1a612a0-5827-4e18-b42c-0fe6761735d8/sold
@@ -80091,10 +80096,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-04-08 at $809
 
 ## 2012 Pokémon Black and White Dark Explorers Promos Vaporeon #25108
-`vaporeon-dark-explorers-promo-25108` · checked 2026-12-20 · https://alt.xyz/itm/193ace5f-9d78-4b1a-b7b5-b2dc11ef4db7/sold
+`vaporeon-dark-explorers-promo-25108` · checked 2026-12-21 · https://alt.xyz/itm/193ace5f-9d78-4b1a-b7b5-b2dc11ef4db7/sold, https://alt.xyz/itm/9bda379c-c30e-4431-aaab-2e6099f7b1f9/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-13 at $975
+- **PSA 9**: 15 sales, newest 2026-10-13 at $975
+- **PSA 8**: 6 sales, newest 2024-08-20 at $67
+- **PSA 7**: 2 sales, newest 2025-02-25 at $36
+- **PSA 6**: 1 sale, newest 2021-06-12 at $450
 - **BGS 8.5**: 1 sale, newest 2026-12-06 at $253
+- **SGC 8**: 1 sale, newest 2025-11-23 at $11
 
 ## 2012 Pokémon Black and White Dark Explorers Raikou Ex #105
 `raikou-ex-dark-explorers-105` · checked 2026-12-21 · https://alt.xyz/itm/c32f3dca-22db-4217-8886-055c7b8085c1/sold, https://alt.xyz/itm/34fc6e70-a140-4d13-941f-986ee168417c/sold

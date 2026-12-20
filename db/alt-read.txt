@@ -11066,3 +11066,5 @@ eevee-dark-explorers-staff-holo-84 | ONEREAD-DONE | 2026-12-21 | replaced 4 sale
 skarmory-japanese-plasma-gale-promo-177 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 29 from Alt; pop 5 grades
 articuno-ex-japanese-plasma-gale-16 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 22 from Alt; pop 6 grades
 landorus-ex-boundaries-crossed-144 | ONEREAD-DONE | 2026-12-21 | replaced 17 sales (last 12 months + Alt's span per grade) with 61 from Alt; pop 24 grades
+pikachu-japanese-promo-163 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 15 from Alt; pop 12 grades
+vaporeon-dark-explorers-promo-25108 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 26 from Alt; pop 8 grades
