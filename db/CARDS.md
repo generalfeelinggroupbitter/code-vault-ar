@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 376684 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 376785 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -65748,9 +65748,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 11 sales, newest 2026-11-29 at $25
 
 ## 2009 Pokémon POP Series 9 Rotom #5 Cracked Ice Reverse Holo
-`rotom-pop-series-9-cracked-ice-reverse-holo-5` · checked 2026-12-05 · -
+`rotom-pop-series-9-cracked-ice-reverse-holo-5` · checked 2026-12-20 · https://alt.xyz/itm/e3ee0782-26e2-44d2-bccc-49e980d90c96/sold
 
-- **PSA 9**: 1 sale, newest 2026-08-02 at $93
+- **PSA 9**: 4 sales, newest 2026-09-29 at $750
+- **PSA 8**: 4 sales, newest 2025-05-06 at $20
+- **PSA 7**: 4 sales, newest 2026-04-04 at $13
+- **PSA 6**: 1 sale, newest 2023-07-17 at $14
+- **PSA 5**: 1 sale, newest 2025-02-16 at $3
+- **CGC 8**: 4 sales, newest 2026-09-04 at $12
+- **CGC 5**: 2 sales, newest 2026-10-11 at $18
+- **CGC 7.5**: 1 sale, newest 2026-10-11 at $37
 
 ## 2009 Pokémon Promo Advent of Arceus Japanese Holo Michina Temple #044DPtP
 `michina-temple-japanese-advent-of-arceus-promo-holo-44` · checked 2026-12-17 · https://alt.xyz/itm/ba201cee-4472-4063-8983-cd35922aa494/sold
@@ -77058,10 +77065,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 16 sales, newest 2026-09-29 at $70
 
 ## 2022 Pokémon Japanese Lost Abyss Rotom V #104/100 Full Art
-`rotom-v-japanese-lost-abyss-full-art-104` · checked 2026-12-16 · -
+`rotom-v-japanese-lost-abyss-full-art-104` · checked 2026-12-20 · https://alt.xyz/itm/a32a6496-6bb8-4cc0-9eb0-00633e8bb7eb/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-14 at $31
-- **CGC 10**: 1 sale, newest 2026-12-03 at $50
+- **PSA 10**: 15 sales, newest 2026-12-14 at $31
+- **PSA 9**: 16 sales, newest 2026-12-15 at $25
+- **PSA 8**: 5 sales, newest 2026-11-04 at $63
+- **PSA 7**: 1 sale, newest 2023-02-09 at $20
+- **CGC 10**: 13 sales, newest 2026-12-03 at $50
+- **CGC 9**: 2 sales, newest 2025-11-07 at $5
+- **CGC 7**: 1 sale, newest 2024-05-16 at $13
+- **BGS 10**: 8 sales, newest 2026-05-17 at $54
+- **BGS 9.5**: 7 sales, newest 2026-10-20 at $30
+- **BGS 9**: 2 sales, newest 2023-12-12 at $30
+- **CGC Authentic**: 1 sale, newest 2026-10-04 at $17
+- **CGC Pristine 10**: 12 sales, newest 2026-11-08 at $30
 
 ## 2022 Pokémon Japanese Paradigm Trigger Lugia V #079/098 Holo
 `lugia-v-japanese-paradigm-trigger-holo-079` · checked 2026-12-16 · https://alt.xyz/itm/5add1d00-23b8-41ee-ad16-775d57d22de6/sold
