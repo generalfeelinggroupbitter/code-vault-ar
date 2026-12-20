@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 411584 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 411604 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -75730,10 +75730,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-12-07 at $33
 
 ## 2011 Pokémon Black and White Reverse Holo Reuniclus #57
-`reuniclus-reverse-holo-57` · checked 2026-12-20 · https://alt.xyz/itm/1ccc07a3-5760-4741-adf9-8fb69d8d069e/sold
+`reuniclus-reverse-holo-57` · checked 2026-12-21 · https://alt.xyz/itm/1ccc07a3-5760-4741-adf9-8fb69d8d069e/sold, https://alt.xyz/itm/1a22bc86-f370-4626-bf86-dc4c94f3feb8/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-28 at $300
-- **CGC 10**: 1 sale, newest 2026-10-09 at $250
+- **PSA 9**: 3 sales, newest 2026-10-28 at $300
+- **PSA 8**: 3 sales, newest 2026-10-08 at $30
+- **CGC 10**: 2 sales, newest 2026-10-09 at $250
 
 ## 2011 Pokémon Black and White Reverse Holo Tepig #16
 `tepig-reverse-holo-16` · checked 2026-12-20 · https://alt.xyz/itm/686d1777-614e-493f-8c74-ec092dfbf4e6/sold
@@ -75741,10 +75742,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 2 sales, newest 2026-12-06 at $61
 
 ## 2011 Pokémon Black and White Reverse Holo Zekrom #47
-`zekrom-reverse-holo-47` · checked 2026-12-20 · https://alt.xyz/itm/19d3bc1f-e824-48e6-bd1b-11b2d4523b97/sold
+`zekrom-reverse-holo-47` · checked 2026-12-21 · https://alt.xyz/itm/19d3bc1f-e824-48e6-bd1b-11b2d4523b97/sold, https://alt.xyz/itm/e2f2cdc2-424d-4d1e-9ca2-69174c552f43/sold
 
-- **PSA 9**: 1 sale, newest 2026-09-29 at $300
+- **PSA 9**: 6 sales, newest 2026-09-29 at $300
+- **PSA 8**: 3 sales, newest 2026-02-05 at $20
+- **PSA 7**: 3 sales, newest 2026-10-11 at $43
+- **CGC 9.5**: 1 sale, newest 2026-08-08 at $43
+- **CGC 9**: 1 sale, newest 2026-01-11 at $35
 - **CGC 8.5**: 1 sale, newest 2026-12-07 at $55
+- **BGS 8.5**: 1 sale, newest 2026-09-23 at $41
 
 ## 2011 Pokémon Black and White Sylveon Collection Black Star Promo Flareon #BW88
 `flareon-sylveon-collection-star-promo-bw88` · checked 2026-12-20 · https://alt.xyz/itm/4aeab563-aee8-41b1-9fda-8ccbe413ce7c/sold, https://alt.xyz/itm/f9e6e372-3e57-4493-9ed4-c409ed195152/sold

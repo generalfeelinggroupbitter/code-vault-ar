@@ -10785,3 +10785,5 @@ zorua-star-promo-bw12 | ONEREAD-DONE | 2026-12-20 | replaced 4 sales (last 12 mo
 espeon-japanese-dark-rush-1st-edition-33 | ONEREAD-DONE | 2026-12-20 | replaced 4 sales (last 12 months + Alt's span per grade) with 48 from Alt; pop 13 grades
 klinklang-holo-cracked-ice-holo-76 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 35 from Alt; pop 17 grades
 darmanitan-prerelease-25 | ONEREAD-DONE | 2026-12-21 | replaced 5 sales (last 12 months + Alt's span per grade) with 27 from Alt; pop 11 grades
+reuniclus-reverse-holo-57 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 8 from Alt; pop 9 grades
+zekrom-reverse-holo-47 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 14 grades
