@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 411469 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 411529 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -74158,11 +74158,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 4 sales, newest 2026-10-30 at $170
 
 ## 2011 Black Star Promos - Black & White English Emerging Powers Three Pack Blisters Zorua #BW12
-`zorua-star-promo-bw12` · checked 2026-12-20 · https://alt.xyz/itm/c00287d4-bb0a-4106-841e-b68944e51196/sold
+`zorua-star-promo-bw12` · checked 2026-12-20 · https://alt.xyz/itm/c00287d4-bb0a-4106-841e-b68944e51196/sold, https://alt.xyz/itm/3dc67dda-388e-4cf4-81c4-b9fed15f1464/sold
 
-- **PSA 8**: 2 sales, newest 2026-10-15 at $310
+- **PSA 10**: 1 sale, newest 2022-10-11 at $255
+- **PSA 9**: 10 sales, newest 2026-07-05 at $339
+- **PSA 8**: 4 sales, newest 2026-10-15 at $310
 - **PSA 7**: 1 sale, newest 2026-12-16 at $300
+- **PSA 6**: 1 sale, newest 2025-11-22 at $44
+- **PSA 5**: 1 sale, newest 2026-06-07 at $51
 - **PSA 1**: 1 sale, newest 2026-11-07 at $150
+- **CGC 7**: 1 sale, newest 2026-10-04 at $42
 
 ## 2011 Black Star Promos - Black & White English Holo Sneak-Peek Tins Oshawott #BW03
 `oshawott-star-promo-holo-bw03` · checked 2026-12-20 · https://alt.xyz/itm/346f77c0-f0f0-4147-986c-ed8c6cdb5df4/sold, https://alt.xyz/itm/0d79dc4a-4805-4d76-99dd-00930b8ac310/sold
@@ -77380,12 +77385,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-10-17 at $65
 
 ## 2011 Pokémon Dark Rush 1st Edition Japanese Espeon #33
-`espeon-japanese-dark-rush-1st-edition-33` · checked 2026-12-20 · https://alt.xyz/itm/7fa3107f-62cb-47fd-8028-62694728b49a/sold
+`espeon-japanese-dark-rush-1st-edition-33` · checked 2026-12-20 · https://alt.xyz/itm/7fa3107f-62cb-47fd-8028-62694728b49a/sold, https://alt.xyz/itm/5a57dcc0-3336-402b-a48b-658887158f98/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-30 at $305
-- **PSA 9**: 1 sale, newest 2026-09-27 at $96
-- **PSA 8**: 1 sale, newest 2026-12-08 at $70
+- **PSA 10**: 16 sales, newest 2026-10-30 at $305
+- **PSA 9**: 16 sales, newest 2026-10-17 at $54
+- **PSA 8**: 3 sales, newest 2026-12-08 at $70
+- **PSA 7**: 2 sales, newest 2026-09-04 at $19
+- **CGC 10**: 3 sales, newest 2026-04-26 at $62
+- **CGC 9.5**: 4 sales, newest 2026-05-03 at $18
 - **CGC 9**: 1 sale, newest 2026-12-14 at $50
+- **CGC 5.5**: 3 sales, newest 2026-05-09 at $13
 
 ## 2011 Pokémon Dark Rush 1st Edition Japanese Holo Entei Ex #9
 `entei-ex-japanese-dark-rush-1st-edition-holo-9` · checked 2026-12-20 · https://alt.xyz/itm/6c5bad8a-5bf1-4913-9276-68207eed2797/sold

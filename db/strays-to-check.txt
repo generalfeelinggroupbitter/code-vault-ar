@@ -1818,3 +1818,5 @@ lilligant-japanese-promo-62 | PSA 10 | $16 | 2023-02-12 | Alt-reported eBay (auc
 emboar-19 | PSA 8 | $3 | 2023-06-25 | Alt-reported eBay (auction) | grade median $14 | OPEN
 oshawott-star-promo-holo-bw03 | PSA 8 | $6 | 2023-07-11 | Alt-reported eBay (auction) | grade median $31 | OPEN
 oshawott-star-promo-holo-bw03 | PSA 9 | $14 | 2021-12-22 | Alt-reported eBay (auction) | grade median $226 | OPEN
+zorua-star-promo-bw12 | PSA 8 | $8 | 2024-01-20 | Alt-reported eBay (auction) | grade median $86 | OPEN
+zorua-star-promo-bw12 | PSA 8 | $20 | 2023-05-21 | Alt-reported eBay (best offer) | grade median $86 | OPEN
