@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 423073 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 423160 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -78694,11 +78694,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 5 sales, newest 2026-08-23 at $13
 
 ## 2012 Boundaries Crossed English Black Kyurem Ex #101
-`black-kyurem-ex-boundaries-crossed-101` · checked 2026-12-20 · https://alt.xyz/itm/8a907a22-7f48-4cb9-9969-90fec1101ee8/sold
+`black-kyurem-ex-boundaries-crossed-101` · checked 2026-12-21 · https://alt.xyz/itm/8a907a22-7f48-4cb9-9969-90fec1101ee8/sold, https://alt.xyz/itm/ffb45606-ab7d-4c19-a07d-b139c0bcf4ca/sold
 
-- **PSA 10**: 9 sales, newest 2026-12-16 at $700
-- **PSA 9**: 3 sales, newest 2026-10-16 at $50
-- **PSA 8**: 1 sale, newest 2026-10-31 at $51
+- **PSA 10**: 16 sales, newest 2026-12-16 at $700
+- **PSA 9**: 15 sales, newest 2026-10-25 at $250
+- **PSA 8**: 15 sales, newest 2026-10-31 at $51
+- **PSA 7**: 13 sales, newest 2026-11-07 at $25
+- **PSA 6**: 2 sales, newest 2025-11-29 at $20
+- **PSA 5**: 1 sale, newest 2026-05-03 at $14
+- **CGC 10**: 1 sale, newest 2025-11-23 at $34
+- **CGC 9**: 5 sales, newest 2026-12-09 at $20
+- **CGC 8.5**: 2 sales, newest 2026-11-16 at $11
+- **CGC 8**: 1 sale, newest 2025-09-06 at $20
+- **CGC 3.5**: 1 sale, newest 2026-10-25 at $10
+- **CGC Authentic**: 1 sale, newest 2026-04-12 at $7
 
 ## 2012 Boundaries Crossed English Black Kyurem Ex #145
 `black-kyurem-ex-boundaries-crossed-145` · checked 2026-12-21 · https://alt.xyz/itm/d9df8c3f-a9b2-4c55-8d59-b142f23b20e0/sold, https://alt.xyz/itm/04cf18a2-23bc-44cb-a32d-f8b496ca4a5e/sold
@@ -81936,11 +81945,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-09-23 at $100
 
 ## 2012 Pokémon Bw Keldeo Battle Strength Deck Japanese Psyduck #001
-`psyduck-japanese-keldeo-battle-strength-deck-1` · checked 2026-12-20 · https://alt.xyz/itm/229b9507-5e60-4df5-a3b4-f26ad2ddaff7/sold
+`psyduck-japanese-keldeo-battle-strength-deck-1` · checked 2026-12-21 · https://alt.xyz/itm/229b9507-5e60-4df5-a3b4-f26ad2ddaff7/sold, https://alt.xyz/itm/45a8c1f7-e1c8-40c5-85ba-d82384c748d1/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-24 at $700
-- **PSA 9**: 3 sales, newest 2026-12-10 at $60
-- **PSA 8**: 1 sale, newest 2026-12-03 at $79
+- **PSA 10**: 15 sales, newest 2026-11-24 at $700
+- **PSA 9**: 8 sales, newest 2026-12-10 at $60
+- **PSA 8**: 2 sales, newest 2026-12-03 at $79
+- **PSA 7**: 1 sale, newest 2024-01-22 at $44
+- **CGC 9**: 2 sales, newest 2026-06-27 at $10
+- **CGC 8.5**: 2 sales, newest 2026-07-10 at $9
+- **CGC Pristine 10**: 2 sales, newest 2026-05-09 at $225
 
 ## 2012 Pokémon Bw National Pokedex Beginning Tepig Half Deck Japanese Snorlax #027
 `snorlax-japanese-national-pokedex-beginning-tepig-half-deck-27` · checked 2026-12-21 · https://alt.xyz/itm/23325512-be9a-44c9-b700-054a66f26613/sold, https://alt.xyz/itm/d9dafa00-b837-462a-858a-7362bee54c05/sold

@@ -11090,3 +11090,5 @@ deoxys-ex-japanese-spiral-force-1st-edition-25 | ONEREAD-DONE | 2026-12-21 | rep
 garchomp-japanese-half-deck-7 | ONEREAD-DONE | 2026-12-21 | replaced 11 sales (last 12 months + Alt's span per grade) with 12 from Alt; pop 10 grades
 pikachu-boundaries-crossed-reverse-holo-50 | ONEREAD-DONE | 2026-12-21 | replaced 5 sales (last 12 months + Alt's span per grade) with 28 from Alt; pop 16 grades
 scizor-boundaries-crossed-holo-94 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 10 from Alt; pop 12 grades
+psyduck-japanese-keldeo-battle-strength-deck-1 | ONEREAD-DONE | 2026-12-21 | replaced 5 sales (last 12 months + Alt's span per grade) with 32 from Alt; pop 11 grades
+black-kyurem-ex-boundaries-crossed-101 | ONEREAD-DONE | 2026-12-21 | replaced 13 sales (last 12 months + Alt's span per grade) with 73 from Alt; pop 25 grades
