@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 423840 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 423893 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -82351,11 +82351,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-09-30 at $69
 
 ## 2012 Pokémon Freeze Bolt 1st Edition Japanese Landorus Ex #61
-`landorus-ex-japanese-freeze-bolt-1st-edition-61` · checked 2026-12-20 · https://alt.xyz/itm/dd30b4a2-a86e-4d2d-85f9-963bedda2db0/sold
+`landorus-ex-japanese-freeze-bolt-1st-edition-61` · checked 2026-12-21 · https://alt.xyz/itm/dd30b4a2-a86e-4d2d-85f9-963bedda2db0/sold, https://alt.xyz/itm/56f3606c-5882-4273-a14d-bb7c484e7031/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-15 at $352
-- **PSA 9**: 4 sales, newest 2026-12-10 at $143
-- **PSA 8**: 1 sale, newest 2026-11-08 at $111
+- **PSA 10**: 14 sales, newest 2026-11-15 at $352
+- **PSA 9**: 10 sales, newest 2026-12-10 at $143
+- **PSA 8**: 4 sales, newest 2026-11-08 at $111
+- **PSA 7**: 2 sales, newest 2026-09-01 at $60
+- **PSA 6**: 1 sale, newest 2023-06-25 at $20
+- **CGC 9.5**: 1 sale, newest 2025-05-23 at $65
+- **CGC 9**: 2 sales, newest 2026-08-18 at $95
+- **CGC 8**: 1 sale, newest 2024-10-01 at $30
+- **CGC Pristine 10**: 1 sale, newest 2025-08-04 at $186
 
 ## 2012 Pokémon Freeze Bolt 1st Edition Japanese Rocky Helmet #65
 `rocky-helmet-japanese-freeze-bolt-1st-edition-65` · checked 2026-12-20 · https://alt.xyz/itm/7f211456-f633-4c75-b3e4-e0e7378d5f5e/sold
@@ -82827,9 +82833,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-02-20 at $12
 
 ## 2012 Pokémon Plasma Gale 1st Edition Japanese Holo Crobat #29
-`crobat-japanese-plasma-gale-1st-edition-holo-29` · checked 2026-12-20 · https://alt.xyz/itm/f705a2a0-b089-40ec-9691-4381db9cf3ad/sold
+`crobat-japanese-plasma-gale-1st-edition-holo-29` · checked 2026-12-21 · https://alt.xyz/itm/f705a2a0-b089-40ec-9691-4381db9cf3ad/sold, https://alt.xyz/itm/ff08418c-bb98-4990-84f5-5c5c2b850866/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-17 at $214
+- **PSA 10**: 16 sales, newest 2026-12-17 at $223
+- **PSA 9**: 6 sales, newest 2026-09-20 at $51
+- **PSA 8**: 3 sales, newest 2024-07-08 at $9
+- **PSA 6**: 2 sales, newest 2023-12-03 at $11
+- **CGC 10**: 1 sale, newest 2026-08-10 at $54
+- **CGC Pristine 10**: 1 sale, newest 2025-12-09 at $76
 
 ## 2012 Pokémon Plasma Gale 1st Edition Japanese Infernape #11
 `infernape-japanese-plasma-gale-1st-edition-11` · checked 2026-12-20 · https://alt.xyz/itm/0488efeb-ba26-4aef-96a1-8d04b69ee571/sold
