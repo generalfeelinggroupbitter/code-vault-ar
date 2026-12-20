@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 408086 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 408150 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -74747,10 +74747,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6**: 1 sale, newest 2026-11-01 at $685
 
 ## 2011 Pokémon Black and White Black Star Promos Victory Cup #BW30
-`victory-cup-star-promo-bw30` · checked 2026-12-20 · https://alt.xyz/itm/d047c6ce-df98-4753-a215-807ade8ce421/sold
+`victory-cup-star-promo-bw30` · checked 2026-12-20 · https://alt.xyz/itm/d047c6ce-df98-4753-a215-807ade8ce421/sold, https://alt.xyz/itm/f60f4c6a-c2bd-4bf3-8194-960447b25c2a/sold
 
-- **PSA 10**: 1 sale, newest 2026-09-29 at $1,988
-- **CGC 10**: 1 sale, newest 2026-11-08 at $408
+- **PSA 10**: 8 sales, newest 2026-09-29 at $1,988
+- **PSA 9**: 10 sales, newest 2024-11-21 at $55
+- **PSA 8**: 3 sales, newest 2023-04-30 at $65
+- **PSA 7**: 2 sales, newest 2023-01-30 at $69
+- **PSA 6**: 1 sale, newest 2022-03-20 at $89
+- **PSA 5**: 1 sale, newest 2024-05-28 at $38
+- **CGC 10**: 3 sales, newest 2026-11-08 at $408
 - **CGC 9**: 1 sale, newest 2026-10-28 at $399
 - **CGC 5**: 1 sale, newest 2026-12-04 at $150
 
@@ -75203,13 +75208,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 8.5**: 1 sale, newest 2025-05-22 at $130
 
 ## 2011 Pokémon Black and White Noble Victories Prerelease Staff Holo Victini #43
-`victini-noble-victories-staff-prerelease-holo-43` · checked 2026-12-20 · https://alt.xyz/itm/b1537bfa-4083-499c-acef-2aea2498fc72/sold
+`victini-noble-victories-staff-prerelease-holo-43` · checked 2026-12-20 · https://alt.xyz/itm/b1537bfa-4083-499c-acef-2aea2498fc72/sold, https://alt.xyz/itm/1c3e606d-ad5c-48f2-a586-b1c18b1b1973/sold
 
-- **PSA 9**: 1 sale, newest 2026-11-19 at $1,850
-- **PSA 8**: 2 sales, newest 2026-10-21 at $933
-- **PSA 7**: 4 sales, newest 2026-12-17 at $350
-- **PSA 6**: 2 sales, newest 2026-12-02 at $550
-- **CGC 9**: 1 sale, newest 2026-10-17 at $820
+- **PSA 10**: 1 sale, newest 2024-04-21 at $588
+- **PSA 9**: 10 sales, newest 2026-11-19 at $1,850
+- **PSA 8**: 15 sales, newest 2026-10-21 at $933
+- **PSA 7**: 10 sales, newest 2026-11-11 at $600
+- **PSA 6**: 3 sales, newest 2026-12-02 at $550
+- **CGC 9**: 2 sales, newest 2026-10-17 at $820
+- **CGC 8.5**: 3 sales, newest 2026-07-05 at $550
+- **CGC 8**: 2 sales, newest 2026-04-19 at $186
+- **CGC 7**: 1 sale, newest 2026-09-13 at $420
+- **CGC 7.5**: 1 sale, newest 2025-08-24 at $120
 
 ## 2011 Pokémon Black and White Noble Victories Promo Prerelease Victini #43
 `victini-noble-victories-promo-prerelease-43` · checked 2026-12-20 · https://alt.xyz/itm/c43eb5db-bfe2-498f-bb59-615d51cde5b6/sold, https://alt.xyz/itm/d43786af-7dd0-49da-91a9-43fe67746304/sold
