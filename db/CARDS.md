@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 409570 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 409582 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -77478,9 +77478,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 4**: 1 sale, newest 2026-11-24 at $49
 
 ## 2011 Pokémon Japanese Black & White Hail Blizzard Groudon Ex #32
-`groudon-ex-japanese-hail-blizzard-32` · checked 2026-12-20 · https://alt.xyz/itm/22284c13-08bb-4413-92c9-9233272a0911/sold
+`groudon-ex-japanese-hail-blizzard-32` · checked 2026-12-20 · https://alt.xyz/itm/22284c13-08bb-4413-92c9-9233272a0911/sold, https://alt.xyz/itm/cb0c30ba-bd9a-49ff-ba42-94015a720469/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-15 at $312
+- **PSA 10**: 11 sales, newest 2026-11-15 at $312
+- **PSA 9**: 1 sale, newest 2023-02-02 at $100
 
 ## 2011 Pokémon Japanese Black & White Hail Blizzard Regigigas #55
 `regigigas-japanese-hail-blizzard-55` · checked 2026-12-20 · https://alt.xyz/itm/3dba4b91-62f6-48bd-a2cf-aeffde6e6804/sold
@@ -77495,9 +77496,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-11-04 at $80
 
 ## 2011 Pokémon Japanese Black & White Promo Can You Name All the Pokémon? Bw Simisage #57
-`simisage-japanese-promo-57` · checked 2026-12-20 · https://alt.xyz/itm/c2507b3d-52e0-4ea8-9347-a287513263ee/sold
+`simisage-japanese-promo-57` · checked 2026-12-20 · https://alt.xyz/itm/c2507b3d-52e0-4ea8-9347-a287513263ee/sold, https://alt.xyz/itm/48e76167-0ca4-4ca3-b7b1-8be5cdf725e5/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-16 at $714
+- **PSA 10**: 5 sales, newest 2026-12-16 at $714
+- **PSA 9**: 1 sale, newest 2026-05-24 at $50
 
 ## 2011 Pokémon Japanese Black & White Promo Corocoro Cobalion #37
 `cobalion-japanese-promo-37` · checked 2026-12-20 · https://alt.xyz/itm/0aa9d61f-69cc-41cd-86d8-19958cb774e5/sold, https://alt.xyz/itm/d8a5efce-4ef3-42fa-be3b-1feb7fc597b4/sold
