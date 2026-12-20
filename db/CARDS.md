@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 422986 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 423043 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -81642,13 +81642,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-12-04 at $62
 
 ## 2012 Pokémon Black and White Spiral Force Japanese 1st Edition Deoxys Ex #25
-`deoxys-ex-japanese-spiral-force-1st-edition-25` · checked 2026-12-20 · https://alt.xyz/itm/84b95580-daa1-4176-b7e4-077fdafa0fa7/sold
+`deoxys-ex-japanese-spiral-force-1st-edition-25` · checked 2026-12-21 · https://alt.xyz/itm/84b95580-daa1-4176-b7e4-077fdafa0fa7/sold, https://alt.xyz/itm/da66167a-248b-49ca-b057-16079d59bdf2/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-08 at $588
-- **PSA 9**: 2 sales, newest 2026-12-02 at $150
-- **PSA 8**: 1 sale, newest 2026-10-16 at $60
+- **PSA 10**: 15 sales, newest 2026-11-08 at $650
+- **PSA 9**: 16 sales, newest 2026-12-02 at $150
+- **PSA 8**: 9 sales, newest 2026-12-14 at $48
+- **PSA 7**: 4 sales, newest 2026-08-29 at $36
+- **PSA 6**: 2 sales, newest 2026-06-28 at $23
+- **PSA 5**: 1 sale, newest 2026-06-21 at $70
 - **CGC 10**: 1 sale, newest 2026-12-06 at $56
-- **CGC 9**: 1 sale, newest 2026-10-05 at $150
+- **CGC 9.5**: 2 sales, newest 2026-09-07 at $75
+- **CGC 9**: 5 sales, newest 2026-10-05 at $150
+- **CGC 8.5**: 2 sales, newest 2026-05-26 at $16
+- **CGC 8**: 1 sale, newest 2025-05-18 at $28
+- **CGC 7**: 2 sales, newest 2026-07-26 at $35
+- **BGS 9.5**: 1 sale, newest 2025-11-15 at $23
+- **CGC 5**: 1 sale, newest 2026-12-04 at $11
+- **CGC 5.5**: 1 sale, newest 2026-09-20 at $16
+- **CGC Authentic**: 2 sales, newest 2026-08-16 at $7
+- **CGC Pristine 10**: 1 sale, newest 2026-09-28 at $700
 
 ## 2012 Pokémon Black and White Spiral Force Japanese 1st Edition Empoleon #56
 `empoleon-japanese-spiral-force-1st-edition-56` · checked 2026-12-21 · https://alt.xyz/itm/73fd5bf7-7705-48cd-a3ca-d224120b0a8a/sold, https://alt.xyz/itm/30035ee9-293d-4a06-84c1-2fca001fdc57/sold
@@ -81897,10 +81909,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-09-24 at $75
 
 ## 2012 Pokémon Bw Garchomp Half Deck Japanese Garchomp #007
-`garchomp-japanese-half-deck-7` · checked 2026-12-20 · https://alt.xyz/itm/2a1fd287-85bd-46d3-9f03-a5ff08bf3492/sold
+`garchomp-japanese-half-deck-7` · checked 2026-12-21 · https://alt.xyz/itm/2a1fd287-85bd-46d3-9f03-a5ff08bf3492/sold, https://alt.xyz/itm/a6e80eb6-8649-4450-86d3-e9acf5bc6d76/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-21 at $421
-- **PSA 9**: 6 sales, newest 2026-11-28 at $125
+- **CGC 10**: 3 sales, newest 2026-05-20 at $510
+- **CGC 9.5**: 1 sale, newest 2025-06-20 at $38
+- **CGC 9**: 1 sale, newest 2026-04-22 at $65
+- **CGC 8.5**: 4 sales, newest 2026-11-14 at $114
+- **CGC 6.5**: 1 sale, newest 2026-09-19 at $40
+- **CGC 7.5**: 2 sales, newest 2025-11-16 at $31
 
 ## 2012 Pokémon Bw Hydreigon Half Deck Japanese Houndoom #006
 `houndoom-japanese-hydreigon-half-deck-6` · checked 2026-12-20 · https://alt.xyz/itm/176852d9-abda-45fb-8389-00b5b43277c2/sold

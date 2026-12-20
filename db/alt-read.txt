@@ -11086,3 +11086,5 @@ squirtle-boundaries-crossed-reverse-holo-29 | ONEREAD-DONE | 2026-12-21 | replac
 terrakion-ex-dragons-exalted-121 | ONEREAD-DONE | 2026-12-21 | replaced 10 sales (last 12 months + Alt's span per grade) with 62 from Alt; pop 21 grades
 latias-dragon-vault-promo-9 | ONEREAD-DONE | 2026-12-21 | replaced 15 sales (last 12 months + Alt's span per grade) with 48 from Alt; pop 22 grades
 altaria-promo-prerelease-bw48 | ONEREAD-DONE | 2026-12-21 | replaced 4 sales (last 12 months + Alt's span per grade) with 46 from Alt; pop 18 grades
+deoxys-ex-japanese-spiral-force-1st-edition-25 | ONEREAD-DONE | 2026-12-21 | replaced 10 sales (last 12 months + Alt's span per grade) with 66 from Alt; pop 31 grades
+garchomp-japanese-half-deck-7 | ONEREAD-DONE | 2026-12-21 | replaced 11 sales (last 12 months + Alt's span per grade) with 12 from Alt; pop 10 grades
