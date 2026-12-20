@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 420821 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 420833 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -79613,11 +79613,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 1 sale, newest 2026-10-16 at $260
 
 ## 2012 Pokémon Black and White Boundaries Crossed Reverse Holo Snorlax #109
-`snorlax-boundaries-crossed-reverse-holo-109` · checked 2026-12-20 · https://alt.xyz/itm/a810a2fa-f1ab-4692-a66a-a90d012c7e8f/sold
+`snorlax-boundaries-crossed-reverse-holo-109` · checked 2026-12-21 · https://alt.xyz/itm/a810a2fa-f1ab-4692-a66a-a90d012c7e8f/sold, https://alt.xyz/itm/174ec708-6a62-4f1a-80a4-dd0718ca2f68/sold
 
-- **PSA 9**: 1 sale, newest 2026-09-27 at $1,500
-- **PSA 7**: 1 sale, newest 2026-11-01 at $123
-- **CGC 8.5**: 2 sales, newest 2026-11-12 at $51
+- **PSA 10**: 2 sales, newest 2025-01-06 at $475
+- **PSA 9**: 3 sales, newest 2026-09-27 at $1,500
+- **PSA 8**: 3 sales, newest 2026-07-07 at $210
+- **PSA 7**: 2 sales, newest 2026-11-01 at $123
+- **CGC 8.5**: 3 sales, newest 2026-11-12 at $51
+- **BGS 9.5**: 1 sale, newest 2023-04-03 at $37
+- **BGS 9**: 1 sale, newest 2023-04-03 at $19
+- **CGC 6.5**: 1 sale, newest 2026-11-16 at $25
 
 ## 2012 Pokémon Black and White Boundaries Crossed Reverse Holo Squirtle #29
 `squirtle-boundaries-crossed-reverse-holo-29` · checked 2026-12-20 · https://alt.xyz/itm/77a8ee1b-c838-4cd5-8a28-b023884e4ec6/sold
