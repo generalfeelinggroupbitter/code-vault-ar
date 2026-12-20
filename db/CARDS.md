@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 421514 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 421547 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -82071,9 +82071,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-03-29 at $396
 
 ## 2012 Pokémon Freeze Bolt Japanese 1st Edition Golurk #64
-`golurk-japanese-freeze-bolt-1st-edition-64` · checked 2026-12-20 · https://alt.xyz/itm/0affc8f0-4162-4dae-810a-5244c32857b1/sold
+`golurk-japanese-freeze-bolt-1st-edition-64` · checked 2026-12-21 · https://alt.xyz/itm/0affc8f0-4162-4dae-810a-5244c32857b1/sold, https://alt.xyz/itm/6ff7978d-773f-4f48-9642-3b8aca980f61/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-19 at $1,103
+- **PSA 10**: 16 sales, newest 2026-11-19 at $1,103
+- **PSA 9**: 12 sales, newest 2026-04-29 at $290
+- **PSA 8**: 3 sales, newest 2025-01-07 at $50
+- **PSA 7**: 4 sales, newest 2026-08-13 at $77
 - **PSA 1**: 1 sale, newest 2026-10-15 at $113
 
 ## 2012 Pokémon Freeze Bolt Japanese 1st Edition Holo Charizard #12
