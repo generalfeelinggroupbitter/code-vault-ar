@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 417911 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 417964 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -79233,12 +79233,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-11-08 at $56
 
 ## 2012 Pokémon Black and White Boundaries Crossed Celebi Ex #9
-`celebi-ex-boundaries-crossed-9` · checked 2026-12-20 · https://alt.xyz/itm/4273ccba-2110-47b4-906d-4276af707191/sold
+`celebi-ex-boundaries-crossed-9` · checked 2026-12-21 · https://alt.xyz/itm/4273ccba-2110-47b4-906d-4276af707191/sold, https://alt.xyz/itm/c14e606c-0b55-4511-b2b0-a185c9c56d5b/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-22 at $5,100
-- **PSA 9**: 1 sale, newest 2026-11-28 at $220
-- **PSA 8**: 1 sale, newest 2026-11-12 at $154
+- **PSA 10**: 7 sales, newest 2026-10-22 at $5,100
+- **PSA 9**: 15 sales, newest 2026-11-28 at $220
+- **PSA 8**: 13 sales, newest 2026-11-12 at $154
+- **PSA 7**: 1 sale, newest 2024-09-01 at $14
+- **PSA 6**: 1 sale, newest 2026-04-07 at $17
 - **PSA 1**: 1 sale, newest 2026-09-25 at $51
+- **CGC 9**: 2 sales, newest 2026-03-11 at $27
+- **CGC 8.5**: 3 sales, newest 2026-11-16 at $11
+- **CGC 8**: 2 sales, newest 2026-09-27 at $24
+- **CGC 7**: 2 sales, newest 2026-11-08 at $24
 
 ## 2012 Pokémon Black and White Boundaries Crossed Cresselia Ex #143
 `cresselia-ex-boundaries-crossed-143` · checked 2026-12-21 · https://alt.xyz/itm/6d68957a-5ca7-4243-8535-b270c6a7ac87/sold, https://alt.xyz/itm/2f9ca4ed-f748-41b0-8814-d3d1b26d2bc4/sold
@@ -81252,11 +81258,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-11-27 at $138
 
 ## 2012 Pokémon Black and White Thunder Knuckle Unlimited Japanese Latias Ex #053
-`latias-ex-japanese-thunder-knuckle-53` · checked 2026-12-20 · https://alt.xyz/itm/6915660f-48be-4111-9159-0b5cbb29d18f/sold
+`latias-ex-japanese-thunder-knuckle-53` · checked 2026-12-21 · https://alt.xyz/itm/6915660f-48be-4111-9159-0b5cbb29d18f/sold, https://alt.xyz/itm/2b6d0ea7-fe6c-4799-9331-a0da3e7a2ce4/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-21 at $3,500
-- **PSA 9**: 2 sales, newest 2026-12-14 at $1,800
-- **PSA 8**: 1 sale, newest 2026-11-14 at $300
+- **PSA 10**: 5 sales, newest 2026-11-21 at $3,500
+- **PSA 9**: 4 sales, newest 2026-12-14 at $1,800
+- **PSA 8**: 5 sales, newest 2026-11-14 at $300
+- **CGC 7.5**: 1 sale, newest 2026-03-26 at $62
 
 ## 2012 Pokémon Black Nad White Thunder Knuckle Japanese 1st Edition Garchomp #57
 `garchomp-japanese-nad-thunder-knuckle-1st-edition-57` · checked 2026-12-21 · https://alt.xyz/itm/3c4db260-e8bd-453a-b8e2-78ea25d5fad7/sold, https://alt.xyz/itm/dcbc8ce7-7573-41bd-a8af-eafcfd921232/sold

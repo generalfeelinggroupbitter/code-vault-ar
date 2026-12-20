@@ -10950,3 +10950,5 @@ mew-ex-japanese-dragon-blast-1st-edition-51 | ONEREAD-DONE | 2026-12-21 | replac
 dratini-dragon-vault-holo-2 | ONEREAD-DONE | 2026-12-21 | replaced 11 sales (last 12 months + Alt's span per grade) with 82 from Alt; pop 25 grades
 regigigas-ex-next-destinies-99 | ONEREAD-DONE | 2026-12-21 | replaced 16 sales (last 12 months + Alt's span per grade) with 80 from Alt; pop 29 grades
 rayquaza-dragon-vault-promo-11 | ONEREAD-DONE | 2026-12-21 | replaced 36 sales (last 12 months + Alt's span per grade) with 98 from Alt; pop 28 grades
+latias-ex-japanese-thunder-knuckle-53 | ONEREAD-DONE | 2026-12-21 | replaced 5 sales (last 12 months + Alt's span per grade) with 15 from Alt; pop 11 grades
+celebi-ex-boundaries-crossed-9 | ONEREAD-DONE | 2026-12-21 | replaced 4 sales (last 12 months + Alt's span per grade) with 47 from Alt; pop 21 grades
