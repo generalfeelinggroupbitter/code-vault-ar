@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 410472 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 410490 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -74625,11 +74625,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 2 sales, newest 2026-03-05 at $145
 
 ## 2011 Pokémon Black and White Black Star Promo Plasma Storm Rerelease Smooth Cosmo Holo Ninetales #BW66
-`ninetales-star-plasma-storm-rerelease-promo-holo-bw66` · checked 2026-12-20 · https://alt.xyz/itm/69e1f237-f71c-45c4-8448-23add943e5f7/sold
+`ninetales-star-plasma-storm-rerelease-promo-holo-bw66` · checked 2026-12-20 · https://alt.xyz/itm/69e1f237-f71c-45c4-8448-23add943e5f7/sold, https://alt.xyz/itm/7d5562aa-7417-4859-b830-af308d3f1462/sold
 
-- **PSA 8**: 2 sales, newest 2026-11-05 at $500
-- **PSA 7**: 4 sales, newest 2026-12-18 at $500
+- **PSA 8**: 3 sales, newest 2026-11-05 at $500
+- **PSA 7**: 5 sales, newest 2026-12-18 at $500
 - **PSA 6**: 1 sale, newest 2026-10-21 at $95
+- **PSA 4**: 1 sale, newest 2026-11-01 at $26
+- **CGC 8.5**: 3 sales, newest 2026-05-24 at $31
+- **CGC 8**: 3 sales, newest 2026-03-24 at $14
+- **CGC 7**: 1 sale, newest 2026-03-19 at $21
 
 ## 2011 Pokémon Black and White Black Star Promo Sylveon Collection Holo Leafeon #BW87
 `leafeon-star-sylveon-collection-promo-holo-bw87` · checked 2026-12-20 · https://alt.xyz/itm/2b937f2f-6917-4062-b130-407aed296565/sold, https://alt.xyz/itm/5bcd9578-c4a7-4d0e-992b-a71c814b63bf/sold
@@ -76837,10 +76841,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 5.5**: 1 sale, newest 2026-12-13 at $32
 
 ## 2011 Pokémon Call of Legends Reverse Holo Hitmonchan #57
-`hitmonchan-call-of-legends-reverse-holo-57` · checked 2026-12-20 · https://alt.xyz/itm/bd8d8179-2d7e-4265-bae1-52d05ced7b0d/sold
+`hitmonchan-call-of-legends-reverse-holo-57` · checked 2026-12-20 · https://alt.xyz/itm/bd8d8179-2d7e-4265-bae1-52d05ced7b0d/sold, https://alt.xyz/itm/6bc77a53-85a8-4d15-a05a-7b6014e946da/sold
 
-- **PSA 9**: 2 sales, newest 2026-10-08 at $500
+- **PSA 10**: 2 sales, newest 2026-09-20 at $4,200
+- **PSA 9**: 6 sales, newest 2026-10-08 at $500
 - **CGC 9**: 1 sale, newest 2026-10-16 at $89
+- **CGC 8.5**: 1 sale, newest 2026-05-03 at $28
+- **CGC 7.5**: 1 sale, newest 2026-05-07 at $12
 
 ## 2011 Pokémon Call of Legends Reverse Holo Houndoom #10
 `houndoom-call-of-legends-reverse-holo-10` · checked 2026-12-20 · https://alt.xyz/itm/40a0a4d2-8749-4f9c-b337-3efccd3b31ca/sold, https://alt.xyz/itm/78723498-3f2d-43ba-81e0-b234b2a3bf14/sold

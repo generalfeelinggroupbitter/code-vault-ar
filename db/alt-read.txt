@@ -10740,3 +10740,5 @@ ducklett-japanese-promo-8 | ONEREAD-DONE | 2026-12-20 | replaced 2 sales (last 1
 zekrom-promo-holo-bw24 | ONEREAD-DONE | 2026-12-20 | replaced 3 sales (last 12 months + Alt's span per grade) with 35 from Alt; pop 15 grades
 tepig-japanese-ito-yokado-quiz-rally-promo-35 | MACHINE-FAIL | 2026-12-20 | no exact match in Alt search; Alt showed: nothing
 lucario-call-of-legends-reverse-holo-14 | MACHINE-FAIL | 2026-12-20 | no exact match in Alt search; Alt showed: 2023 Pokemon Scarlet and Violet Strength Expansion Pack 151 Illustration Rare Pikachu #173
+hitmonchan-call-of-legends-reverse-holo-57 | ONEREAD-DONE | 2026-12-20 | replaced 3 sales (last 12 months + Alt's span per grade) with 11 from Alt; pop 14 grades
+ninetales-star-plasma-storm-rerelease-promo-holo-bw66 | ONEREAD-DONE | 2026-12-20 | replaced 7 sales (last 12 months + Alt's span per grade) with 17 from Alt; pop 10 grades
