@@ -10777,3 +10777,5 @@ panpour-reverse-holo-33 | ONEREAD-DONE | 2026-12-20 | replaced 2 sales (last 12 
 kyurem-japanese-red-collection-1st-edition-24 | ONEREAD-DONE | 2026-12-20 | replaced 4 sales (last 12 months + Alt's span per grade) with 38 from Alt; pop 17 grades
 zapdos-holo-japanese-hail-blizzard-holo-25 | ONEREAD-DONE | 2026-12-20 | replaced 2 sales (last 12 months + Alt's span per grade) with 14 from Alt; pop 4 grades
 tepig-star-promo-bw07 | ONEREAD-DONE | 2026-12-20 | replaced 2 sales (last 12 months + Alt's span per grade) with 24 from Alt; pop 19 grades
+mismagius-call-of-legends-reverse-holo-28 | ONEREAD-DONE | 2026-12-20 | replaced 2 sales (last 12 months + Alt's span per grade) with 17 from Alt; pop 13 grades
+gardevoir-japanese-hail-blizzard-1st-edition-28 | ONEREAD-DONE | 2026-12-20 | replaced 5 sales (last 12 months + Alt's span per grade) with 32 from Alt; pop 7 grades

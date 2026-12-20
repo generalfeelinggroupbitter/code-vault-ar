@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 411338 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 411380 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -77068,10 +77068,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 2 sales, newest 2026-10-21 at $16
 
 ## 2011 Pokémon Call of Legends Reverse Holo Mismagius #28
-`mismagius-call-of-legends-reverse-holo-28` · checked 2026-12-20 · https://alt.xyz/itm/c1d9c26d-a240-486c-b47d-fb901bb6db9e/sold
+`mismagius-call-of-legends-reverse-holo-28` · checked 2026-12-20 · https://alt.xyz/itm/c1d9c26d-a240-486c-b47d-fb901bb6db9e/sold, https://alt.xyz/itm/03231547-7cfc-4373-a773-f50fc42ed30a/sold
 
-- **PSA 9**: 1 sale, newest 2026-12-09 at $328
+- **PSA 10**: 3 sales, newest 2025-07-09 at $255
+- **PSA 9**: 8 sales, newest 2026-12-09 at $328
+- **PSA 8**: 1 sale, newest 2021-11-19 at $18
 - **CGC 10**: 1 sale, newest 2026-10-20 at $159
+- **CGC 8.5**: 1 sale, newest 2026-05-24 at $10
+- **CGC 8**: 2 sales, newest 2026-10-12 at $14
+- **CGC 6.5**: 1 sale, newest 2026-12-01 at $6
 
 ## 2011 Pokémon Call of Legends Reverse Holo Ninetales #17
 `ninetales-call-of-legends-reverse-holo-17` · checked 2026-12-20 · https://alt.xyz/itm/18999bd3-155b-42a5-8951-1a895ecf7fe8/sold, https://alt.xyz/itm/eb04ccb1-5c55-45ad-8e17-32ce2c0a38f8/sold
@@ -77684,9 +77689,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-29 at $250
 
 ## 2011 Pokémon Japanese Black & White Hail Blizzard 1st Edition Gardevoir #28
-`gardevoir-japanese-hail-blizzard-1st-edition-28` · checked 2026-12-20 · https://alt.xyz/itm/4c909eb7-c303-42f3-aca2-71b94362e610/sold
+`gardevoir-japanese-hail-blizzard-1st-edition-28` · checked 2026-12-20 · https://alt.xyz/itm/4c909eb7-c303-42f3-aca2-71b94362e610/sold, https://alt.xyz/itm/9a63c079-3992-4ee2-917b-a5a0049404b7/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-19 at $241
+- **PSA 10**: 15 sales, newest 2026-11-19 at $241
+- **PSA 9**: 12 sales, newest 2026-12-04 at $45
+- **PSA 8**: 5 sales, newest 2026-07-18 at $31
 
 ## 2011 Pokémon Japanese Black & White Hail Blizzard 1st Edition Hippowdon #36
 `hippowdon-japanese-hail-blizzard-1st-edition-36` · checked 2026-12-20 · https://alt.xyz/itm/da634f55-7147-46c7-aa01-51cc23ec92f6/sold
