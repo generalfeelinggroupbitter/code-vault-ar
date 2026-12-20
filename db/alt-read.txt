@@ -10545,3 +10545,4 @@ rayquaza-call-of-legends-holo-20 | ONEREAD-DONE | 2026-12-20 | replaced 70 sales
 umbreon-call-of-legends-holo-22 | ONEREAD-DONE | 2026-12-20 | replaced 90 sales (last 12 months + Alt's span per grade) with 218 from Alt; pop 36 grades
 suicune-call-of-legends-holo-sl11 | ONEREAD-DONE | 2026-12-20 | replaced 57 sales (last 12 months + Alt's span per grade) with 146 from Alt; pop 33 grades
 lucario-call-of-legends-holo-14 | ONEREAD-DONE | 2026-12-20 | replaced 12 sales (last 12 months + Alt's span per grade) with 73 from Alt; pop 21 grades
+deoxys-call-of-legends-holo-sl1 | ONEREAD-DONE | 2026-12-20 | replaced 77 sales (last 12 months + Alt's span per grade) with 195 from Alt; pop 40 grades

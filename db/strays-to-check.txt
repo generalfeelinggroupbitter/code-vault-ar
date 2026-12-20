@@ -1612,3 +1612,6 @@ umbreon-call-of-legends-holo-22 | BGS 8.5 | $85 | 2023-05-28 | Alt-reported eBay
 umbreon-call-of-legends-holo-22 | BGS 8.5 | $78 | 2022-10-29 | Alt-reported eBay (auction) | grade median $343 | OPEN
 suicune-call-of-legends-holo-sl11 | PSA 10 | $1,750 | 2025-03-30 | Alt-reported eBay (best offer) | grade median $7,100 | OPEN
 suicune-call-of-legends-holo-sl11 | PSA 10 | $832 | 2024-11-04 | Alt-reported eBay (auction) | grade median $7,100 | OPEN
+deoxys-call-of-legends-holo-sl1 | CGC 6 | $70 | 2025-04-02 | Alt-reported eBay (auction) | grade median $300 | OPEN
+deoxys-call-of-legends-holo-sl1 | BGS 8 | $165 | 2024-11-25 | Alt-reported eBay (auction) | grade median $1,800 | OPEN
+deoxys-call-of-legends-holo-sl1 | BGS 8 | $175 | 2022-05-21 | Alt-reported eBay (best offer) | grade median $1,800 | OPEN
