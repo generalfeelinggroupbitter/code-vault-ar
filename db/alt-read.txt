@@ -10594,3 +10594,5 @@ mismagius-call-of-legends-28 | ONEREAD-DONE | 2026-12-20 | replaced 2 sales (las
 zoroark-cracked-ice-holo-71 | ONEREAD-DONE | 2026-12-20 | replaced 15 sales (last 12 months + Alt's span per grade) with 37 from Alt; pop 23 grades
 giratina-star-promo-holo-bw74 | ONEREAD-DONE | 2026-12-20 | replaced 64 sales (last 12 months + Alt's span per grade) with 135 from Alt; pop 38 grades
 mew-star-promo-holo-bw98 | ONEREAD-DONE | 2026-12-20 | replaced 6 sales (last 12 months + Alt's span per grade) with 8 from Alt; pop 10 grades
+darkness-energy-call-of-legends-reverse-holo-94 | ONEREAD-DONE | 2026-12-20 | replaced 11 sales (last 12 months + Alt's span per grade) with 71 from Alt; pop 24 grades
+zangoose-call-of-legends-reverse-holo-39 | ONEREAD-DONE | 2026-12-20 | replaced 3 sales (last 12 months + Alt's span per grade) with 14 from Alt; pop 13 grades
