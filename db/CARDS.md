@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 412984 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 413020 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -77375,12 +77375,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2026-02-24 at $35
 
 ## 2011 Pokémon Call of Legends Reverse Holo Quilava #49
-`quilava-call-of-legends-reverse-holo-49` · checked 2026-12-20 · https://alt.xyz/itm/c2981c10-7fdf-462b-bba4-d163ec45b69e/sold, https://alt.xyz/itm/34a504ed-c35b-4de6-bf59-004803edd2ff/sold
+`quilava-call-of-legends-reverse-holo-49` · checked 2026-12-21 · https://alt.xyz/itm/c2981c10-7fdf-462b-bba4-d163ec45b69e/sold, https://alt.xyz/itm/34a504ed-c35b-4de6-bf59-004803edd2ff/sold, https://alt.xyz/itm/be6954c1-ca94-4e83-a76b-ff15b4e70c3e/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-12 at $66
-- **PSA 7**: 1 sale, newest 2026-10-11 at $80
-- **CGC 9**: 1 sale, newest 2026-12-13 at $56
-- **CGC 8**: 1 sale, newest 2026-10-16 at $52
+- **PSA 10**: 7 sales, newest 2025-07-21 at $104
+- **PSA 9**: 2 sales, newest 2025-03-10 at $21
+- **PSA 8**: 5 sales, newest 2026-05-03 at $30
+- **PSA 7**: 3 sales, newest 2026-12-14 at $38
+- **PSA 6**: 1 sale, newest 2022-09-13 at $13
 - **BGS 9**: 1 sale, newest 2026-12-13 at $49
 
 ## 2011 Pokémon Call of Legends Reverse Holo Rayquaza #20
@@ -78520,9 +78521,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-10-25 at $118
 
 ## 2011 Zekrom-Ex Battle Strength Deck Japanese Eevee #10
-`eevee-japanese-zekrom-ex-battle-strength-deck-10` · checked 2026-12-20 · https://alt.xyz/itm/90196d2c-b716-46e3-af38-170a26422ba7/sold
+`eevee-japanese-zekrom-ex-battle-strength-deck-10` · checked 2026-12-21 · https://alt.xyz/itm/90196d2c-b716-46e3-af38-170a26422ba7/sold, https://alt.xyz/itm/558dbb53-e9b8-4758-a8ff-5ac868e17fd7/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-22 at $73
+- **PSA 10**: 11 sales, newest 2026-11-22 at $73
+- **PSA 9**: 8 sales, newest 2026-12-14 at $20
+- **CGC 9.5**: 2 sales, newest 2026-02-01 at $12
+- **CGC 9**: 1 sale, newest 2026-11-29 at $5
+- **CGC 8**: 2 sales, newest 2025-11-02 at $7
 
 ## 2012 Black & White Promos Japanese Card Game Classroom Part. Prize Pikachu #151
 `pikachu-japanese-promo-151` · checked 2026-12-20 · https://alt.xyz/itm/5852d0b8-68f9-4690-bf67-1fdbc717bd71/sold
