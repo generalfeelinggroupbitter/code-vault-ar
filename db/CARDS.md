@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 421683 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 421741 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -78837,10 +78837,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-10-07 at $130
 
 ## 2012 Dragon Blast - Bw5 (Green) Japanese Mew Ex #51
-`mew-ex-japanese-dragon-blast-bw5-green-51` · checked 2026-12-20 · https://alt.xyz/itm/c6492fb5-656a-4cf9-9f6b-8edc0e3edb40/sold
+`mew-ex-japanese-dragon-blast-bw5-green-51` · checked 2026-12-21 · https://alt.xyz/itm/c6492fb5-656a-4cf9-9f6b-8edc0e3edb40/sold, https://alt.xyz/itm/17c62ea2-5002-42d1-9e2f-20c82b4cc96d/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-18 at $1,151
+- **PSA 10**: 3 sales, newest 2026-01-12 at $3,000
+- **PSA 9**: 5 sales, newest 2026-10-18 at $1,151
 - **PSA 6**: 1 sale, newest 2026-10-03 at $410
+- **PSA 1**: 1 sale, newest 2026-03-06 at $275
+- **CGC 6.5**: 1 sale, newest 2025-01-31 at $300
 
 ## 2012 Dragon Vault English Crosshatch Holo (Cross. Holo) Regional Championships - Staff Bagon #6
 `bagon-dragon-vault-staff-holo-6` · checked 2026-12-20 · https://alt.xyz/itm/7a92100c-8e44-47af-86dc-6f4e728236e9/sold
@@ -80400,12 +80403,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2023-04-16 at $13
 
 ## 2012 Pokémon Black and White Dragon Vault Holo Kyurem #21
-`kyurem-dragon-vault-holo-21` · checked 2026-12-20 · https://alt.xyz/itm/0f325898-2c1b-4310-9a63-d87c35d26996/sold
+`kyurem-dragon-vault-holo-21` · checked 2026-12-21 · https://alt.xyz/itm/0f325898-2c1b-4310-9a63-d87c35d26996/sold, https://alt.xyz/itm/9fbadf32-c83a-4fd4-bbd1-3bd7a2ffb3c9/sold
 
-- **PSA 9**: 6 sales, newest 2026-12-06 at $441
-- **PSA 8**: 2 sales, newest 2026-11-15 at $320
-- **PSA 7**: 1 sale, newest 2026-10-20 at $300
+- **PSA 10**: 4 sales, newest 2026-09-20 at $15,000
+- **PSA 9**: 15 sales, newest 2026-12-06 at $441
+- **PSA 8**: 15 sales, newest 2026-11-15 at $320
+- **PSA 7**: 10 sales, newest 2026-10-20 at $300
+- **PSA 6**: 2 sales, newest 2026-04-06 at $55
+- **PSA 4**: 1 sale, newest 2026-03-20 at $30
+- **CGC 10**: 1 sale, newest 2025-07-04 at $923
 - **CGC 9**: 1 sale, newest 2026-10-11 at $375
+- **CGC 8**: 1 sale, newest 2025-11-20 at $76
+- **CGC 7**: 2 sales, newest 2026-09-13 at $52
+- **BGS 9**: 1 sale, newest 2025-01-26 at $61
+- **BGS 8.5**: 1 sale, newest 2026-09-09 at $122
+- **CGC 5**: 1 sale, newest 2025-08-24 at $14
+- **CGC 5.5**: 1 sale, newest 2024-02-18 at $7
+- **CGC 6**: 1 sale, newest 2026-10-13 at $49
+- **CGC 7.5**: 2 sales, newest 2025-09-03 at $34
 
 ## 2012 Pokémon Black and White Dragon Vault Holo Latios #10
 `latios-dragon-vault-holo-10` · checked 2026-12-20 · https://alt.xyz/itm/8f7a5875-112a-46ae-9871-dd219aebd267/sold
