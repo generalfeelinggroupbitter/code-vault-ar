@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 418550 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 418649 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -78773,15 +78773,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2026-10-11 at $252
 
 ## 2012 Dark Explorers English Crosshatch Holo (Cross. Holo) State/Province/Territory Championships Vaporeon #25
-`vaporeon-dark-explorers-holo-25` · checked 2026-12-20 · https://alt.xyz/itm/5b55cd2f-b20d-43a6-a146-2dae7eb38ddd/sold
+`vaporeon-dark-explorers-holo-25` · checked 2026-12-21 · https://alt.xyz/itm/5b55cd2f-b20d-43a6-a146-2dae7eb38ddd/sold, https://alt.xyz/itm/c57ce91a-1805-4edc-91fe-2006aeb364ab/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-09 at $4,000
-- **PSA 9**: 3 sales, newest 2026-11-08 at $203
-- **PSA 8**: 2 sales, newest 2026-10-10 at $130
-- **PSA 7**: 3 sales, newest 2026-11-30 at $132
-- **CGC 10**: 1 sale, newest 2026-11-08 at $588
-- **CGC 9**: 4 sales, newest 2026-12-13 at $77
-- **CGC 7**: 1 sale, newest 2026-12-06 at $52
+- **PSA 10**: 16 sales, newest 2026-10-09 at $4,000
+- **PSA 9**: 16 sales, newest 2026-11-08 at $203
+- **PSA 8**: 15 sales, newest 2026-10-28 at $125
+- **PSA 7**: 9 sales, newest 2026-11-30 at $132
+- **PSA 6**: 2 sales, newest 2026-05-15 at $62
+- **PSA 5**: 1 sale, newest 2026-04-29 at $36
+- **CGC 10**: 3 sales, newest 2026-11-08 at $588
+- **CGC 9**: 5 sales, newest 2026-12-13 at $79
+- **CGC 8.5**: 2 sales, newest 2026-06-14 at $61
+- **CGC 7**: 2 sales, newest 2026-12-06 at $52
+- **CGC 7.5**: 1 sale, newest 2026-04-19 at $46
+- **CGC Authentic**: 2 sales, newest 2026-10-04 at $48
 
 ## 2012 Dark Explorers English Kyogre Ex #104
 `kyogre-ex-dark-explorers-104` · checked 2026-12-21 · https://alt.xyz/itm/25d51ed6-bb54-4ba6-8d0b-bd717a219a3a/sold, https://alt.xyz/itm/0d6fdc99-52d7-48bb-bd3b-4bcf9a02a286/sold
@@ -80349,12 +80354,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2023-11-26 at $45
 
 ## 2012 Pokémon Black and White Dragons Exalted Holo Ninetales #19
-`ninetales-dragons-exalted-holo-19` · checked 2026-12-20 · https://alt.xyz/itm/16cd4220-1e01-488e-96b1-15a063adb409/sold
+`ninetales-dragons-exalted-holo-19` · checked 2026-12-21 · https://alt.xyz/itm/16cd4220-1e01-488e-96b1-15a063adb409/sold, https://alt.xyz/itm/b2af1039-defc-4272-b3c3-45a9f121b004/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-22 at $4,000
-- **PSA 9**: 2 sales, newest 2026-12-13 at $179
-- **CGC 10**: 3 sales, newest 2026-11-27 at $305
-- **CGC 9**: 1 sale, newest 2026-10-11 at $86
+- **PSA 10**: 11 sales, newest 2026-10-22 at $4,000
+- **PSA 9**: 16 sales, newest 2026-12-13 at $179
+- **PSA 8**: 3 sales, newest 2026-08-02 at $34
+- **PSA 7**: 3 sales, newest 2026-02-24 at $16
+- **PSA 5**: 1 sale, newest 2026-04-13 at $12
+- **CGC 10**: 5 sales, newest 2026-11-27 at $305
+- **CGC 9.5**: 2 sales, newest 2025-11-28 at $40
+- **CGC 9**: 4 sales, newest 2026-10-11 at $86
+- **CGC 8.5**: 2 sales, newest 2025-10-05 at $14
+- **CGC 5**: 1 sale, newest 2023-10-01 at $1
 
 ## 2012 Pokémon Black and White Dragons Exalted Holo Rayquaza #128
 `rayquaza-dragons-exalted-holo-128` · checked 2026-12-21 · https://alt.xyz/itm/77b97d6e-aede-47ce-bf50-5fad9ac87e69/sold, https://alt.xyz/itm/0744f757-ba88-443b-a953-c507b39e01a1/sold
