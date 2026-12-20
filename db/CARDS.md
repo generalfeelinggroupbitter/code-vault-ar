@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 410490 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 410582 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -75574,11 +75574,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2025-08-04 at $49
 
 ## 2011 Pokémon Black and White Red Collection Japanese 1st Edition Cobalion #69
-`cobalion-japanese-red-collection-1st-edition-69` · checked 2026-12-20 · https://alt.xyz/itm/8020fcb7-e8d9-40f9-8fff-47e35839d873/sold
+`cobalion-japanese-red-collection-1st-edition-69` · checked 2026-12-20 · https://alt.xyz/itm/8020fcb7-e8d9-40f9-8fff-47e35839d873/sold, https://alt.xyz/itm/9f7c7e2d-3f62-4bfb-b08c-b7d0d3a6edf2/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-01 at $400
-- **PSA 9**: 6 sales, newest 2026-12-07 at $80
-- **PSA 8**: 1 sale, newest 2026-10-31 at $80
+- **PSA 10**: 16 sales, newest 2026-12-01 at $400
+- **PSA 9**: 16 sales, newest 2026-12-07 at $80
+- **PSA 8**: 7 sales, newest 2026-10-31 at $80
+- **PSA 4**: 1 sale, newest 2025-03-25 at $39
+- **CGC 8**: 1 sale, newest 2026-03-11 at $36
+- **CGC 6**: 3 sales, newest 2026-11-11 at $7
+- **CGC Pristine 10**: 3 sales, newest 2026-03-29 at $396
 
 ## 2011 Pokémon Black and White Red Collection Japanese 1st Edition Meowth #72
 `meowth-japanese-red-collection-1st-edition-72` · checked 2026-12-20 · https://alt.xyz/itm/3d48b894-7b54-46b9-ad3f-42014dc09d54/sold, https://alt.xyz/itm/3db13298-9147-42ef-9204-841994766d0c/sold
@@ -77303,9 +77307,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-12-08 at $55
 
 ## 2011 Pokémon Dark Rush 1st Edition Japanese Jolteon #24
-`jolteon-japanese-dark-rush-1st-edition-24` · checked 2026-12-20 · https://alt.xyz/itm/394d805b-6054-49c1-96db-20764cda9342/sold
+`jolteon-japanese-dark-rush-1st-edition-24` · checked 2026-12-20 · https://alt.xyz/itm/394d805b-6054-49c1-96db-20764cda9342/sold, https://alt.xyz/itm/d0467e91-a74c-49f0-ae9f-897f4bb9159e/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-07 at $183
+- **PSA 10**: 16 sales, newest 2026-11-07 at $183
+- **PSA 9**: 16 sales, newest 2026-12-09 at $30
+- **PSA 8**: 10 sales, newest 2026-10-08 at $20
+- **PSA 7**: 2 sales, newest 2026-08-05 at $25
+- **CGC 10**: 4 sales, newest 2026-09-08 at $60
+- **CGC 9.5**: 2 sales, newest 2025-01-26 at $18
+- **CGC 9**: 3 sales, newest 2026-10-25 at $17
+- **CGC 8.5**: 4 sales, newest 2026-04-26 at $12
+- **CGC 8**: 1 sale, newest 2026-03-16 at $26
+- **CGC 7**: 1 sale, newest 2026-03-15 at $12
+- **CGC Authentic**: 1 sale, newest 2026-02-02 at $9
+- **CGC Pristine 10**: 1 sale, newest 2026-06-02 at $75
 
 ## 2011 Pokémon Dark Rush 1st Edition Japanese Slowpoke #16
 `slowpoke-japanese-dark-rush-1st-edition-16` · checked 2026-12-20 · https://alt.xyz/itm/6b260a10-ad6c-422a-877e-c35926a03f36/sold
