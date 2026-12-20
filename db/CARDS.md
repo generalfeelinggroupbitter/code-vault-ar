@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 417001 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 417080 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -78771,19 +78771,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7**: 1 sale, newest 2026-12-06 at $52
 
 ## 2012 Dark Explorers English Kyogre Ex #104
-`kyogre-ex-dark-explorers-104` · checked 2026-12-20 · https://alt.xyz/itm/25d51ed6-bb54-4ba6-8d0b-bd717a219a3a/sold
+`kyogre-ex-dark-explorers-104` · checked 2026-12-21 · https://alt.xyz/itm/25d51ed6-bb54-4ba6-8d0b-bd717a219a3a/sold, https://alt.xyz/itm/0d6fdc99-52d7-48bb-bd3b-4bcf9a02a286/sold
 
-- **PSA 9**: 6 sales, newest 2026-11-30 at $3,010
-- **PSA 8**: 11 sales, newest 2026-11-19 at $870
-- **PSA 7**: 4 sales, newest 2026-10-24 at $850
-- **PSA 6**: 3 sales, newest 2026-11-27 at $500
-- **PSA 5**: 2 sales, newest 2026-10-10 at $500
-- **PSA 4**: 1 sale, newest 2026-10-28 at $129
-- **PSA 1**: 1 sale, newest 2026-10-04 at $136
-- **CGC 9**: 1 sale, newest 2026-09-22 at $1,200
-- **CGC 8.5**: 1 sale, newest 2026-10-07 at $999
-- **BGS 8.5**: 2 sales, newest 2026-10-27 at $1,375
-- **CGC 7.5**: 1 sale, newest 2026-10-11 at $431
+- **PSA 10**: 1 sale, newest 2026-05-01 at $20,000
+- **PSA 9**: 12 sales, newest 2026-11-30 at $3,010
+- **PSA 8**: 15 sales, newest 2026-11-19 at $870
+- **PSA 7**: 16 sales, newest 2026-12-07 at $625
+- **PSA 6**: 12 sales, newest 2026-11-27 at $500
+- **PSA 5**: 7 sales, newest 2026-10-10 at $500
+- **PSA 4**: 7 sales, newest 2026-10-28 at $129
+- **PSA 3**: 1 sale, newest 2024-11-03 at $20
+- **PSA 2**: 2 sales, newest 2026-08-16 at $144
+- **PSA 1**: 2 sales, newest 2026-10-04 at $136
+- **CGC 10**: 1 sale, newest 2024-04-17 at $1,090
+- **CGC 9**: 9 sales, newest 2026-09-22 at $1,200
+- **CGC 8.5**: 4 sales, newest 2026-10-07 at $999
+- **CGC 8**: 1 sale, newest 2026-09-15 at $629
+- **BGS 8.5**: 3 sales, newest 2026-10-27 at $1,375
+- **BGS 7.5**: 1 sale, newest 2024-11-05 at $63
+- **CGC 7.5**: 4 sales, newest 2026-10-11 at $431
+- **CGC Authentic**: 2 sales, newest 2026-05-03 at $168
+- **SGC 4**: 1 sale, newest 2023-06-05 at $40
 
 ## 2012 Dragon Blade - Bw5 (Orange) Japanese 1st Edition Super Rare Registeel Ex #52
 `registeel-ex-japanese-dragon-blade-bw5-orange-1st-edition-52` · checked 2026-12-20 · https://alt.xyz/itm/6733de77-02df-4edc-b82c-027e80cf7492/sold
@@ -79964,10 +79972,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2026-10-11 at $145
 
 ## 2012 Pokémon Black and White Dark Explorers Reverse Holo Venusaur #3
-`venusaur-dark-explorers-reverse-holo-3` · checked 2026-12-20 · https://alt.xyz/itm/3cdc428b-2df2-4422-9188-d1abd4179217/sold
+`venusaur-dark-explorers-reverse-holo-3` · checked 2026-12-21 · https://alt.xyz/itm/3cdc428b-2df2-4422-9188-d1abd4179217/sold, https://alt.xyz/itm/a141ba0c-7810-4e26-be53-ab17957b18bd/sold
 
 - **PSA 10**: 1 sale, newest 2026-10-25 at $7,200
-- **PSA 9**: 1 sale, newest 2026-12-16 at $154
+- **PSA 9**: 6 sales, newest 2026-09-06 at $162
+- **PSA 8**: 5 sales, newest 2026-08-09 at $48
+- **PSA 4**: 1 sale, newest 2026-12-06 at $26
 
 ## 2012 Pokémon Black and White Dark Explorers Tornadus Ex #90
 `tornadus-ex-dark-explorers-90` · checked 2026-12-20 · https://alt.xyz/itm/4839dff5-b630-4828-be38-7bf6e3457b29/sold
