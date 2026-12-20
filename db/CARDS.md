@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 422172 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 422217 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -81157,10 +81157,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-12-10 at $7,889
 
 ## 2012 Pokémon Black and White Plasma Gale Japanese Cobalion Ex #73
-`cobalion-ex-japanese-plasma-gale-73` · checked 2026-12-20 · https://alt.xyz/itm/20aa504b-32d1-45e5-b682-43405ba8f001/sold
+`cobalion-ex-japanese-plasma-gale-73` · checked 2026-12-21 · https://alt.xyz/itm/20aa504b-32d1-45e5-b682-43405ba8f001/sold, https://alt.xyz/itm/eed887b0-c267-44ed-8dd7-7267581e6a0e/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-03 at $1,000
+- **PSA 10**: 12 sales, newest 2026-10-03 at $1,000
+- **PSA 9**: 3 sales, newest 2025-04-02 at $53
 - **PSA 8**: 1 sale, newest 2026-10-04 at $57
+- **PSA 7**: 2 sales, newest 2026-03-22 at $26
+- **PSA 5**: 1 sale, newest 2023-09-03 at $20
 - **CGC 9**: 1 sale, newest 2026-11-27 at $95
 
 ## 2012 Pokémon Black and White Plasma Gale Japanese Lugia Ex #59
@@ -82341,11 +82344,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-31 at $1,000
 
 ## 2012 Pokémon Japanese Black & White Plasma Gale Giratina #35
-`giratina-japanese-plasma-gale-35` · checked 2026-12-20 · https://alt.xyz/itm/2cd96c7e-3811-4d3d-8a21-ef70958ab38a/sold
+`giratina-japanese-plasma-gale-35` · checked 2026-12-21 · https://alt.xyz/itm/2cd96c7e-3811-4d3d-8a21-ef70958ab38a/sold, https://alt.xyz/itm/3b0bbe91-4556-4e01-bcc3-60537ba38519/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-20 at $912
-- **PSA 9**: 1 sale, newest 2026-11-08 at $378
+- **PSA 10**: 16 sales, newest 2026-11-20 at $912
+- **PSA 9**: 15 sales, newest 2026-11-08 at $378
 - **PSA 8**: 1 sale, newest 2026-11-28 at $138
+- **PSA 7**: 1 sale, newest 2023-10-08 at $13
+- **BGS 9**: 1 sale, newest 2026-02-10 at $27
 
 ## 2012 Pokémon Japanese Black & White Plasma Gale Togekiss #58
 `togekiss-japanese-plasma-gale-58` · checked 2026-12-20 · https://alt.xyz/itm/ead22740-502d-4b40-b421-6a1d471cd36a/sold
