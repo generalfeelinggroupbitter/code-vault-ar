@@ -11124,3 +11124,5 @@ bagon-japanese-promo-193 | ONEREAD-DONE | 2026-12-21 | replaced 5 sales (last 12
 jigglypuff-japanese-promo-127 | ONEREAD-DONE | 2026-12-21 | replaced 4 sales (last 12 months + Alt's span per grade) with 35 from Alt; pop 9 grades
 salamence-dragon-vault-cosmos-holo-8 | ONEREAD-DONE | 2026-12-21 | replaced 4 sales (last 12 months + Alt's span per grade) with 85 from Alt; pop 28 grades
 absol-japanese-spiral-force-1st-edition-33 | ONEREAD-DONE | 2026-12-21 | replaced 5 sales (last 12 months + Alt's span per grade) with 58 from Alt; pop 17 grades
+pokemon-catcher-dark-explorers-111 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 41 from Alt; pop 9 grades
+keldeo-ex-boundaries-crossed-49 | ONEREAD-DONE | 2026-12-21 | replaced 18 sales (last 12 months + Alt's span per grade) with 103 from Alt; pop 24 grades

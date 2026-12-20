@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 424319 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 424442 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -79134,10 +79134,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-10-20 at $800
 
 ## 2012 Pokémon Black & White Dark Explorers Pokémon Catcher #111
-`pokemon-catcher-dark-explorers-111` · checked 2026-12-20 · https://alt.xyz/itm/e48279ee-ec4c-4add-bc9b-60fc74801ef5/sold
+`pokemon-catcher-dark-explorers-111` · checked 2026-12-21 · https://alt.xyz/itm/e48279ee-ec4c-4add-bc9b-60fc74801ef5/sold, https://alt.xyz/itm/d802f790-295c-45a0-b02b-8894b9a92b80/sold
 
-- **PSA 9**: 2 sales, newest 2026-11-19 at $350
-- **PSA 6**: 1 sale, newest 2026-11-10 at $67
+- **PSA 10**: 4 sales, newest 2026-04-26 at $1,230
+- **PSA 9**: 15 sales, newest 2026-11-19 at $350
+- **PSA 8**: 13 sales, newest 2026-08-30 at $117
+- **PSA 7**: 4 sales, newest 2026-08-30 at $75
+- **PSA 6**: 3 sales, newest 2026-11-10 at $67
+- **PSA 5**: 1 sale, newest 2023-07-09 at $21
+- **PSA 4**: 1 sale, newest 2022-11-21 at $7
 
 ## 2012 Pokémon Black & White Dark Explorers Professor Program Professor Juniper #98
 `professor-juniper-dark-explorers-98` · checked 2026-12-20 · https://alt.xyz/itm/bf5f3960-e2e0-4aec-a54a-e7d0cad07674/sold
@@ -79623,10 +79628,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-10-29 at $200
 
 ## 2012 Pokémon Black and White Boundaries Crossed Keldeo Ex #49
-`keldeo-ex-boundaries-crossed-49` · checked 2026-12-20 · https://alt.xyz/itm/2ea09bf7-a6e5-40fe-b329-b672abff78ab/sold
+`keldeo-ex-boundaries-crossed-49` · checked 2026-12-21 · https://alt.xyz/itm/2ea09bf7-a6e5-40fe-b329-b672abff78ab/sold, https://alt.xyz/itm/e8fe818c-cba7-4c3e-9b7d-a46c84e8d222/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-12 at $233
-- **CGC 10**: 2 sales, newest 2026-10-26 at $55
+- **PSA 10**: 15 sales, newest 2026-12-12 at $233
+- **PSA 9**: 15 sales, newest 2026-11-22 at $32
+- **PSA 8**: 13 sales, newest 2026-10-18 at $29
+- **PSA 6**: 1 sale, newest 2025-10-21 at $11
+- **PSA 5**: 1 sale, newest 2026-03-14 at $8
+- **CGC 10**: 10 sales, newest 2026-12-13 at $18
+- **CGC 9.5**: 2 sales, newest 2024-05-10 at $10
+- **CGC 9**: 11 sales, newest 2026-12-14 at $11
+- **CGC 8.5**: 7 sales, newest 2026-12-02 at $7
+- **CGC 8**: 4 sales, newest 2026-11-16 at $8
+- **CGC 7**: 2 sales, newest 2026-06-17 at $14
+- **BGS 9.5**: 2 sales, newest 2025-05-04 at $28
+- **BGS 7**: 1 sale, newest 2022-07-25 at $12
+- **CGC 5**: 4 sales, newest 2025-02-16 at $76
+- **CGC 6**: 3 sales, newest 2026-09-13 at $8
+- **CGC 7.5**: 5 sales, newest 2026-10-11 at $11
+- **CGC Authentic**: 7 sales, newest 2026-09-01 at $13
 
 ## 2012 Pokémon Black and White Boundaries Crossed Landorus Ex #144
 `landorus-ex-boundaries-crossed-144` · checked 2026-12-21 · https://alt.xyz/itm/99b552da-7ae1-48c3-a899-1c84d68c97ed/sold, https://alt.xyz/itm/d29d9af1-2bc1-4cf4-961b-c36cfc8083c1/sold
