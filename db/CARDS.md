@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 411884 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 411937 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -74194,9 +74194,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-11-27 at $92
 
 ## 2011 Bw Battle Theme Deck Victini Coin Flip Deck Japanese Victini #009
-`victini-japanese-battle-theme-deck-coin-flip-deck-9` · checked 2026-12-20 · https://alt.xyz/itm/2c49aa77-4a3f-444b-bc9e-660c68efcb9e/sold
+`victini-japanese-battle-theme-deck-coin-flip-deck-9` · checked 2026-12-21 · https://alt.xyz/itm/2c49aa77-4a3f-444b-bc9e-660c68efcb9e/sold, https://alt.xyz/itm/aacb0bb6-be49-40a5-89cb-8066fafe8dfe/sold
 
+- **PSA 10**: 9 sales, newest 2026-04-01 at $300
+- **PSA 9**: 4 sales, newest 2026-07-20 at $115
+- **PSA 8**: 6 sales, newest 2026-05-30 at $99
+- **PSA 7**: 2 sales, newest 2023-08-15 at $50
+- **PSA 1**: 1 sale, newest 2026-02-26 at $36
 - **CGC 10**: 1 sale, newest 2026-11-11 at $250
+- **CGC 8.5**: 1 sale, newest 2026-12-13 at $29
 - **CGC 8**: 1 sale, newest 2026-12-10 at $51
 
 ## 2011 Call of Legends English Reverse Holo Cyndaquil #55
@@ -75063,10 +75069,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2024-08-07 at $100
 
 ## 2011 Pokémon Black and White Emerging Powers Holo Tornadus #89
-`tornadus-emerging-powers-holo-89` · checked 2026-12-20 · https://alt.xyz/itm/e86f43f1-c0c2-4663-b60d-5f3f5158818e/sold
+`tornadus-emerging-powers-holo-89` · checked 2026-12-21 · https://alt.xyz/itm/e86f43f1-c0c2-4663-b60d-5f3f5158818e/sold, https://alt.xyz/itm/de16d439-55d5-4d0a-afb8-562527fe1c86/sold
 
-- **PSA 9**: 1 sale, newest 2026-12-06 at $150
-- **CGC 10**: 1 sale, newest 2026-11-22 at $250
+- **PSA 10**: 3 sales, newest 2026-04-12 at $540
+- **PSA 9**: 12 sales, newest 2026-12-06 at $150
+- **PSA 8**: 9 sales, newest 2026-03-21 at $11
+- **PSA 7**: 1 sale, newest 2026-05-21 at $10
+- **PSA 6**: 1 sale, newest 2026-10-11 at $20
+- **CGC 10**: 3 sales, newest 2026-11-22 at $250
+- **CGC 9**: 1 sale, newest 2026-12-13 at $10
+- **CGC 8.5**: 1 sale, newest 2026-09-26 at $12
+- **PSA 8.5**: 1 sale, newest 2025-10-18 at $12
 
 ## 2011 Pokémon Black and White Emerging Powers Holo Virizion #17
 `virizion-emerging-powers-holo-17` · checked 2026-12-20 · https://alt.xyz/itm/3b8aff26-0077-4ec0-b8a3-84398e9938d5/sold, https://alt.xyz/itm/978072a8-75b1-4bcb-b019-0b8655224452/sold
