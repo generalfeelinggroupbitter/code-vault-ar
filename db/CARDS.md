@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 404739 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 404850 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -74548,13 +74548,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-10-20 at $207
 
 ## 2011 Pokémon Black and White Black Star Promos Darkrai Ex #BW46
-`darkrai-ex-star-promo-bw46` · checked 2026-12-20 · https://alt.xyz/itm/1df55020-5d26-4065-b6ec-f179e4a07207/sold
+`darkrai-ex-star-promo-bw46` · checked 2026-12-20 · https://alt.xyz/itm/1df55020-5d26-4065-b6ec-f179e4a07207/sold, https://alt.xyz/itm/e29c6ed9-4b80-4d79-8cfa-251f276974d1/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-01 at $18,000
-- **PSA 9**: 1 sale, newest 2026-11-22 at $385
-- **PSA 8**: 3 sales, newest 2026-11-13 at $250
-- **PSA 7**: 1 sale, newest 2026-10-11 at $110
-- **PSA 6**: 2 sales, newest 2026-10-18 at $87
+- **PSA 10**: 4 sales, newest 2026-11-01 at $18,000
+- **PSA 9**: 2 sales, newest 2026-11-22 at $385
+- **PSA 8**: 13 sales, newest 2026-11-13 at $250
+- **PSA 7**: 11 sales, newest 2026-10-11 at $110
+- **PSA 6**: 9 sales, newest 2026-10-18 at $87
+- **PSA 4**: 1 sale, newest 2026-12-18 at $54
+- **PSA 3**: 1 sale, newest 2025-04-16 at $26
+- **CGC 9**: 1 sale, newest 2026-04-28 at $75
+- **CGC 8.5**: 1 sale, newest 2026-12-13 at $42
+- **CGC 8**: 2 sales, newest 2025-12-06 at $36
+- **CGC 7**: 1 sale, newest 2026-10-11 at $25
+- **CGC 4**: 2 sales, newest 2026-10-26 at $25
+- **CGC 5.5**: 1 sale, newest 2026-11-03 at $30
+- **CGC 6.5**: 2 sales, newest 2026-10-04 at $19
+- **CGC Authentic**: 3 sales, newest 2026-08-09 at $12
 
 ## 2011 Pokémon Black and White Black Star Promos Espeon #BW92
 `espeon-star-promo-bw92` · checked 2026-12-20 · https://alt.xyz/itm/d367ef7e-e445-4c6d-9b99-193db7683594/sold
@@ -75858,12 +75868,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 3 sales, newest 2026-08-27 at $2,300
 
 ## 2011 Pokémon Call of Legends Holo Smeargle #21
-`smeargle-call-of-legends-holo-21` · checked 2026-12-20 · https://alt.xyz/itm/7a5345f8-2605-461c-a4d8-3a51c1377ae1/sold
+`smeargle-call-of-legends-holo-21` · checked 2026-12-20 · https://alt.xyz/itm/7a5345f8-2605-461c-a4d8-3a51c1377ae1/sold, https://alt.xyz/itm/d6f24eaf-78f5-4c52-9b19-a20726dbb630/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-03 at $10,200
-- **PSA 9**: 2 sales, newest 2026-12-06 at $196
-- **PSA 8**: 2 sales, newest 2026-12-01 at $102
+- **PSA 10**: 15 sales, newest 2026-12-03 at $10,200
+- **PSA 9**: 15 sales, newest 2026-12-06 at $196
+- **PSA 8**: 15 sales, newest 2026-12-01 at $102
+- **PSA 7**: 6 sales, newest 2026-07-12 at $25
+- **PSA 6**: 1 sale, newest 2026-03-28 at $17
+- **PSA 5**: 2 sales, newest 2026-09-15 at $25
+- **CGC 10**: 1 sale, newest 2025-02-06 at $70
 - **CGC 9.5**: 1 sale, newest 2026-10-15 at $188
+- **CGC 9**: 7 sales, newest 2026-12-13 at $43
+- **CGC 8**: 1 sale, newest 2026-04-07 at $19
+- **CGC 7**: 3 sales, newest 2026-07-17 at $8
+- **CGC 7.5**: 2 sales, newest 2026-06-09 at $30
+- **CGC Authentic**: 1 sale, newest 2026-08-16 at $11
+- **PSA 6.5**: 1 sale, newest 2023-05-11 at $12
+- **PSA Authentic**: 2 sales, newest 2023-08-28 at $325
 
 ## 2011 Pokémon Call of Legends Holo Suicune #SL11
 `suicune-call-of-legends-holo-sl11` · checked 2026-12-20 · https://alt.xyz/itm/574dee28-23a4-479d-af07-074907c1823c/sold, https://alt.xyz/itm/403fa9bb-7635-441b-add1-f7b84dfa5155/sold
