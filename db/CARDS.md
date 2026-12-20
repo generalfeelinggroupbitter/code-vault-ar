@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 420345 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 420376 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -81871,10 +81871,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-12-16 at $145
 
 ## 2012 Pokémon Everyone's Exciting Battle Collection Japanese Pikachu #016
-`pikachu-japanese-everyones-exciting-battle-collection-16` · checked 2026-12-20 · https://alt.xyz/itm/aceafc0b-075b-4418-a5eb-6cd762bd8fed/sold
+`pikachu-japanese-everyones-exciting-battle-collection-16` · checked 2026-12-21 · https://alt.xyz/itm/aceafc0b-075b-4418-a5eb-6cd762bd8fed/sold, https://alt.xyz/itm/19bf014c-f2e9-41d8-957f-d5d8e763aaf8/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-17 at $1,426
-- **PSA 9**: 1 sale, newest 2026-10-04 at $332
+- **PSA 10**: 13 sales, newest 2026-11-17 at $1,426
+- **PSA 9**: 16 sales, newest 2026-10-04 at $332
+- **PSA 8**: 1 sale, newest 2026-04-20 at $113
+- **PSA 7**: 1 sale, newest 2024-07-08 at $22
+- **PSA 4**: 1 sale, newest 2026-03-02 at $57
+- **PSA 2**: 1 sale, newest 2026-05-09 at $40
+- **BGS 9.5**: 1 sale, newest 2025-05-03 at $185
+- **CGC 5**: 1 sale, newest 2025-04-09 at $40
 
 ## 2012 Pokémon Everyone's Exciting Battle Collection Japanese Terrakion #030
 `terrakion-japanese-everyones-exciting-battle-collection-30` · checked 2026-12-20 · https://alt.xyz/itm/c118f6da-898c-4262-a86b-48874bf1ce1e/sold
