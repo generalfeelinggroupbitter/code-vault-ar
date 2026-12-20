@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 416601 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 416729 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -79481,19 +79481,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-10-11 at $100
 
 ## 2012 Pokémon Black and White Boundaries Crossed White Kyurem Ex #146
-`white-kyurem-ex-boundaries-crossed-146` · checked 2026-12-20 · https://alt.xyz/itm/fec626c9-e163-44b8-95e0-eb719b472143/sold
+`white-kyurem-ex-boundaries-crossed-146` · checked 2026-12-21 · https://alt.xyz/itm/fec626c9-e163-44b8-95e0-eb719b472143/sold, https://alt.xyz/itm/d25c8b89-3c2b-49cb-8ea8-179d66c12de9/sold
 
-- **PSA 9**: 4 sales, newest 2026-11-13 at $9,000
-- **PSA 8**: 6 sales, newest 2026-11-22 at $870
-- **PSA 7**: 6 sales, newest 2026-11-28 at $625
-- **PSA 6**: 3 sales, newest 2026-11-19 at $450
-- **PSA 5**: 2 sales, newest 2026-11-25 at $200
-- **PSA 3**: 1 sale, newest 2026-10-07 at $153
-- **PSA 1**: 1 sale, newest 2026-10-08 at $140
-- **CGC 8.5**: 2 sales, newest 2026-11-16 at $445
+- **PSA 10**: 9 sales, newest 2024-06-12 at $1,000
+- **PSA 9**: 14 sales, newest 2026-11-13 at $9,000
+- **PSA 8**: 16 sales, newest 2026-11-22 at $870
+- **PSA 7**: 14 sales, newest 2026-11-28 at $625
+- **PSA 6**: 10 sales, newest 2026-11-19 at $450
+- **PSA 5**: 4 sales, newest 2026-11-25 at $200
+- **PSA 4**: 2 sales, newest 2026-05-05 at $188
+- **PSA 3**: 3 sales, newest 2026-10-07 at $153
+- **PSA 1**: 3 sales, newest 2026-10-08 at $140
+- **CGC 9.5**: 1 sale, newest 2026-08-29 at $788
+- **CGC 8.5**: 4 sales, newest 2026-11-16 at $445
+- **CGC 7**: 1 sale, newest 2026-06-29 at $270
+- **BGS 9.5**: 1 sale, newest 2025-05-09 at $1,150
+- **BGS 8**: 1 sale, newest 2025-11-27 at $500
+- **BGS 4.5**: 1 sale, newest 2025-05-06 at $100
 - **CGC 4.5**: 1 sale, newest 2026-12-13 at $65
 - **CGC 6**: 1 sale, newest 2026-10-04 at $168
 - **CGC 7.5**: 1 sale, newest 2026-11-09 at $259
+- **PSA 6.5**: 1 sale, newest 2026-07-26 at $295
+- **SGC 9**: 1 sale, newest 2025-09-07 at $416
 
 ## 2012 Pokémon Black and White Cold Flare Japanese 1st Edition Bianca #63
 `bianca-japanese-cold-flare-1st-edition-63` · checked 2026-12-20 · https://alt.xyz/itm/bf198c20-a32e-4f43-b8a2-950d6a644181/sold
@@ -80132,17 +80141,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2021-05-02 at $74
 
 ## 2012 Pokémon Black and White Dragon Vault Holo Salamence #8
-`salamence-dragon-vault-holo-8` · checked 2026-12-20 · https://alt.xyz/itm/81cab5a3-4968-46f2-8c10-e5f9c847e0df/sold, https://alt.xyz/itm/f6f1c18c-9805-4d03-a8b4-2afc1e66e37d/sold, https://alt.xyz/itm/974e4b60-1d1c-424a-bca3-6f1e7db8b678/sold
+`salamence-dragon-vault-holo-8` · checked 2026-12-21 · https://alt.xyz/itm/81cab5a3-4968-46f2-8c10-e5f9c847e0df/sold, https://alt.xyz/itm/f6f1c18c-9805-4d03-a8b4-2afc1e66e37d/sold, https://alt.xyz/itm/974e4b60-1d1c-424a-bca3-6f1e7db8b678/sold, https://alt.xyz/itm/8486e59b-a1ec-408f-845d-0bbaf2680941/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-22 at $9,660
-- **PSA 9**: 6 sales, newest 2026-11-03 at $650
-- **PSA 8**: 2 sales, newest 2026-11-01 at $54
-- **CGC 10**: 2 sales, newest 2026-11-08 at $276
-- **CGC 9.5**: 2 sales, newest 2026-12-04 at $67
-- **CGC 9**: 1 sale, newest 2026-10-27 at $195
-- **CGC 8.5**: 1 sale, newest 2026-12-06 at $61
+- **PSA 10**: 11 sales, newest 2026-10-22 at $9,660
+- **PSA 9**: 14 sales, newest 2026-11-03 at $650
+- **PSA 8**: 16 sales, newest 2026-11-01 at $54
+- **PSA 7**: 7 sales, newest 2026-09-28 at $39
+- **PSA 6**: 6 sales, newest 2026-10-25 at $31
+- **PSA 5**: 2 sales, newest 2025-05-13 at $7
+- **PSA 4**: 3 sales, newest 2026-05-11 at $8
+- **CGC 10**: 2 sales, newest 2026-09-24 at $150
+- **CGC 9.5**: 5 sales, newest 2026-12-04 at $67
+- **CGC 9**: 4 sales, newest 2026-09-02 at $20
+- **CGC 8.5**: 4 sales, newest 2026-12-06 at $61
 - **CGC 8**: 1 sale, newest 2026-10-18 at $80
-- **BGS 8.5**: 1 sale, newest 2026-11-29 at $76
+- **BGS 8.5**: 3 sales, newest 2026-11-29 at $76
+- **CGC 4.5**: 1 sale, newest 2025-07-27 at $11
+- **CGC 5.5**: 1 sale, newest 2026-07-26 at $6
+- **CGC 7.5**: 1 sale, newest 2025-08-04 at $14
+- **CGC Authentic**: 4 sales, newest 2026-12-13 at $54
 
 ## 2012 Pokémon Black and White Dragon Vault Regional Championships Staff Shelgon #7
 `shelgon-dragon-vault-staff-7` · checked 2026-12-20 · https://alt.xyz/itm/aada087a-46a1-4e12-9c9c-fe2406208172/sold
