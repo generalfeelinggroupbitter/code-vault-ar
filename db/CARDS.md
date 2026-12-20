@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 422585 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 422659 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -79724,12 +79724,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 1 sale, newest 2025-09-07 at $416
 
 ## 2012 Pokémon Black and White Cold Flare Japanese 1st Edition Bianca #63
-`bianca-japanese-cold-flare-1st-edition-63` · checked 2026-12-20 · https://alt.xyz/itm/bf198c20-a32e-4f43-b8a2-950d6a644181/sold
+`bianca-japanese-cold-flare-1st-edition-63` · checked 2026-12-21 · https://alt.xyz/itm/bf198c20-a32e-4f43-b8a2-950d6a644181/sold, https://alt.xyz/itm/1e492db8-00e3-4cc0-a98f-b38f8c818aac/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-15 at $866
-- **PSA 9**: 3 sales, newest 2026-11-29 at $397
-- **PSA 8**: 1 sale, newest 2026-11-04 at $123
-- **PSA 6**: 2 sales, newest 2026-12-09 at $71
+- **PSA 10**: 16 sales, newest 2026-11-15 at $866
+- **PSA 9**: 12 sales, newest 2026-11-29 at $397
+- **PSA 8**: 4 sales, newest 2026-11-04 at $123
+- **PSA 7**: 5 sales, newest 2026-06-26 at $100
+- **PSA 6**: 4 sales, newest 2026-12-09 at $71
+- **PSA 5**: 2 sales, newest 2024-10-01 at $43
+- **PSA 4**: 1 sale, newest 2024-11-06 at $70
+- **PSA 3**: 2 sales, newest 2026-08-12 at $100
+- **PSA 2**: 1 sale, newest 2025-05-18 at $37
+- **PSA 1**: 2 sales, newest 2025-02-01 at $100
+- **CGC 8.5**: 2 sales, newest 2026-06-20 at $175
+- **BGS 9.5**: 1 sale, newest 2022-08-21 at $685
 
 ## 2012 Pokémon Black and White Cold Flare Japanese 1st Edition Holo Ditto #42
 `ditto-japanese-cold-flare-1st-edition-holo-42` · checked 2026-12-20 · https://alt.xyz/itm/fc4a9799-b12c-400b-b2b9-569494a3902a/sold
@@ -82011,11 +82019,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2025-06-22 at $106
 
 ## 2012 Pokémon Dragon Blade 1st Edition Japanese Rayquaza Ex #37
-`rayquaza-ex-japanese-dragon-blade-1st-edition-37` · checked 2026-12-20 · https://alt.xyz/itm/c63e27e2-bece-47c0-96f7-f055acdce2c7/sold
+`rayquaza-ex-japanese-dragon-blade-1st-edition-37` · checked 2026-12-21 · https://alt.xyz/itm/c63e27e2-bece-47c0-96f7-f055acdce2c7/sold, https://alt.xyz/itm/5ef5aa65-45bf-413d-ba81-f7118fa66b31/sold
 
-- **PSA 10**: 13 sales, newest 2026-12-06 at $408
-- **PSA 9**: 4 sales, newest 2026-12-14 at $82
-- **CGC 10**: 1 sale, newest 2026-11-06 at $136
+- **PSA 10**: 16 sales, newest 2026-12-06 at $408
+- **PSA 9**: 16 sales, newest 2026-12-14 at $82
+- **PSA 8**: 3 sales, newest 2026-08-09 at $52
+- **PSA 7**: 1 sale, newest 2025-03-15 at $30
+- **PSA 6**: 5 sales, newest 2026-09-02 at $51
+- **PSA 4**: 1 sale, newest 2026-07-01 at $75
+- **PSA 3**: 1 sale, newest 2025-03-21 at $12
+- **CGC 10**: 3 sales, newest 2026-11-06 at $136
+- **CGC 9**: 2 sales, newest 2026-09-13 at $40
+- **CGC 8**: 1 sale, newest 2026-05-31 at $28
+- **CGC Pristine 10**: 2 sales, newest 2026-06-26 at $705
 
 ## 2012 Pokémon Dragon Blade 1st Edition Japanese Registeel Ex #34
 `registeel-ex-japanese-dragon-blade-1st-edition-34` · checked 2026-12-20 · https://alt.xyz/itm/2cc380b4-5ece-4c02-b30a-2360af43903c/sold
