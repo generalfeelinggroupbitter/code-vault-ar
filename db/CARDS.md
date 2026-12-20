@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 421023 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 421059 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -80945,12 +80945,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2024-08-11 at $10
 
 ## 2012 Pokémon Black and White Next Destinies Reverse Holo Pikachu #39
-`pikachu-next-destinies-reverse-holo-39` · checked 2026-12-20 · https://alt.xyz/itm/92102f4b-dadf-4345-96f9-abd30f242bef/sold
+`pikachu-next-destinies-reverse-holo-39` · checked 2026-12-21 · https://alt.xyz/itm/92102f4b-dadf-4345-96f9-abd30f242bef/sold, https://alt.xyz/itm/7f0cca4e-dece-4772-9172-edc44bad2c3e/sold
 
-- **PSA 9**: 3 sales, newest 2026-12-07 at $730
-- **CGC 9**: 1 sale, newest 2026-10-17 at $450
-- **BGS 8.5**: 3 sales, newest 2026-11-24 at $185
+- **PSA 10**: 1 sale, newest 2023-06-15 at $160
+- **PSA 9**: 16 sales, newest 2026-12-07 at $730
+- **PSA 8**: 11 sales, newest 2026-09-13 at $63
+- **PSA 7**: 1 sale, newest 2024-08-04 at $8
+- **PSA 6**: 2 sales, newest 2026-08-02 at $25
+- **CGC 9.5**: 1 sale, newest 2026-03-22 at $150
+- **CGC 9**: 2 sales, newest 2026-10-17 at $450
+- **CGC 8.5**: 3 sales, newest 2026-03-07 at $48
+- **BGS 8.5**: 4 sales, newest 2026-11-24 at $185
 - **BGS 8**: 1 sale, newest 2026-10-25 at $153
+- **CGC Authentic**: 2 sales, newest 2026-04-22 at $13
 
 ## 2012 Pokémon Black and White Next Destinies Reverse Holo Raichu #40
 `raichu-next-destinies-reverse-holo-40` · checked 2026-12-20 · https://alt.xyz/itm/8434ade9-fe66-465e-878b-441602cf004c/sold
