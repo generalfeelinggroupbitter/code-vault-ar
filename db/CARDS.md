@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 407338 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 407454 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -74865,12 +74865,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 2 sales, newest 2026-11-06 at $14
 
 ## 2011 Pokémon Black and White Holo Emboar #20
-`emboar-holo-20` · checked 2026-12-20 · https://alt.xyz/itm/c997f59a-4532-44c3-9e39-d5d77d350fc8/sold
+`emboar-holo-20` · checked 2026-12-20 · https://alt.xyz/itm/c997f59a-4532-44c3-9e39-d5d77d350fc8/sold, https://alt.xyz/itm/df041327-814b-4370-ba80-6f3308a6401c/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-01 at $2,400
-- **PSA 9**: 8 sales, newest 2026-12-13 at $152
-- **PSA 8**: 3 sales, newest 2026-11-29 at $143
-- **CGC 10**: 1 sale, newest 2026-11-15 at $63
+- **PSA 10**: 15 sales, newest 2026-11-01 at $2,400
+- **PSA 9**: 16 sales, newest 2026-12-13 at $152
+- **PSA 8**: 10 sales, newest 2026-11-29 at $153
+- **PSA 7**: 5 sales, newest 2026-05-12 at $10
+- **PSA 6**: 1 sale, newest 2025-03-13 at $9
+- **CGC 10**: 3 sales, newest 2026-11-15 at $63
+- **CGC 9.5**: 3 sales, newest 2025-10-05 at $16
+- **CGC 9**: 13 sales, newest 2026-11-01 at $31
+- **CGC 8.5**: 9 sales, newest 2026-11-08 at $26
+- **CGC 8**: 2 sales, newest 2026-02-20 at $15
+- **CGC 7.5**: 1 sale, newest 2026-11-29 at $10
+- **CGC Pristine 10**: 1 sale, newest 2026-02-22 at $326
 
 ## 2011 Pokémon Black and White Holo Klinklang #76
 `klinklang-holo-76` · checked 2026-12-20 · https://alt.xyz/itm/27e6b3dd-5535-422c-89a2-06729a8717e3/sold
@@ -75232,13 +75240,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **Factory Sealed**: 1 sale, newest 2026-12-11 at $40
 
 ## 2011 Pokémon Black and White Promo Japanese Corocoro Magazine Battle City #107BWP
-`battle-city-japanese-promo-107` · checked 2026-12-20 · https://alt.xyz/itm/65607d44-2a44-46ee-bb9e-809662f1b0ed/sold
+`battle-city-japanese-promo-107` · checked 2026-12-20 · https://alt.xyz/itm/65607d44-2a44-46ee-bb9e-809662f1b0ed/sold, https://alt.xyz/itm/5941668e-5853-432f-a07a-8da90e83ae43/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-02 at $2,430
-- **PSA 9**: 3 sales, newest 2026-12-17 at $229
-- **PSA 8**: 1 sale, newest 2026-10-18 at $288
-- **CGC 10**: 2 sales, newest 2026-10-05 at $350
-- **CGC 6**: 1 sale, newest 2026-10-18 at $71
+- **PSA 10**: 15 sales, newest 2026-11-02 at $2,430
+- **PSA 9**: 16 sales, newest 2026-12-17 at $229
+- **PSA 8**: 8 sales, newest 2026-10-18 at $288
+- **PSA 7**: 2 sales, newest 2026-08-27 at $46
+- **PSA 6**: 2 sales, newest 2024-06-18 at $22
+- **PSA 4**: 1 sale, newest 2022-12-25 at $8
+- **PSA 1**: 1 sale, newest 2026-05-21 at $76
+- **CGC 10**: 7 sales, newest 2026-10-05 at $350
+- **CGC 9**: 1 sale, newest 2023-09-10 at $29
+- **CGC 7**: 1 sale, newest 2026-04-19 at $20
+- **CGC 5.5**: 3 sales, newest 2026-11-29 at $23
+- **CGC 6**: 2 sales, newest 2026-10-18 at $71
+- **CGC Pristine 10**: 1 sale, newest 2026-10-05 at $1,800
 
 ## 2011 Pokémon Black and White Promo Japanese February '11 Gym Challenge Pack Ducklett #008BWP
 `ducklett-japanese-promo-8` · checked 2026-12-20 · https://alt.xyz/itm/01dc3c1f-6d5a-4338-9650-186f14cc66fc/sold

@@ -10631,3 +10631,5 @@ groudon-ex-japanese-hail-blizzard-1st-edition-54 | ONEREAD-DONE | 2026-12-20 | r
 serperior-holo-5 | ONEREAD-DONE | 2026-12-20 | replaced 12 sales (last 12 months + Alt's span per grade) with 71 from Alt; pop 19 grades
 jirachi-call-of-legends-holo-11 | ONEREAD-DONE | 2026-12-20 | replaced 17 sales (last 12 months + Alt's span per grade) with 74 from Alt; pop 27 grades
 serperior-holo-6 | ONEREAD-DONE | 2026-12-20 | replaced 16 sales (last 12 months + Alt's span per grade) with 72 from Alt; pop 25 grades
+battle-city-japanese-promo-107 | ONEREAD-DONE | 2026-12-20 | replaced 9 sales (last 12 months + Alt's span per grade) with 60 from Alt; pop 26 grades
+emboar-holo-20 | ONEREAD-DONE | 2026-12-20 | replaced 14 sales (last 12 months + Alt's span per grade) with 79 from Alt; pop 20 grades
