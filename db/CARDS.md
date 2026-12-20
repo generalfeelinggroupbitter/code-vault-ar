@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 412388 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 412417 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -74169,9 +74169,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9.5**: 1 sale, newest 2025-03-31 at $25
 
 ## 2011 Black Star Promos - Black & White English Black and White Booster Two-Packs Axew #BW16
-`axew-star-promo-bw16` · checked 2026-12-20 · https://alt.xyz/itm/bc2d7746-9367-49ba-95a0-6c008aed9ccb/sold
+`axew-star-promo-bw16` · checked 2026-12-21 · https://alt.xyz/itm/bc2d7746-9367-49ba-95a0-6c008aed9ccb/sold, https://alt.xyz/itm/129eadef-44d9-4e8f-96f7-6b665c205cb3/sold
 
-- **PSA 8**: 4 sales, newest 2026-10-30 at $170
+- **PSA 9**: 2 sales, newest 2023-01-24 at $250
+- **PSA 8**: 15 sales, newest 2026-10-30 at $170
+- **PSA 7**: 2 sales, newest 2026-09-27 at $39
+- **CGC 10**: 1 sale, newest 2026-06-13 at $235
+- **CGC 9**: 2 sales, newest 2026-07-27 at $125
+- **CGC 8**: 1 sale, newest 2025-06-05 at $71
 
 ## 2011 Black Star Promos - Black & White English Emerging Powers Three Pack Blisters Zorua #BW12
 `zorua-star-promo-bw12` · checked 2026-12-20 · https://alt.xyz/itm/c00287d4-bb0a-4106-841e-b68944e51196/sold, https://alt.xyz/itm/3dc67dda-388e-4cf4-81c4-b9fed15f1464/sold
@@ -78372,9 +78377,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 1 sale, newest 2026-08-04 at $38
 
 ## 2011 Reshiram-Ex Battle Strength Deck - Japanese Glaceon #006
-`glaceon-japanese-reshiram-ex-battle-strength-deck-6` · checked 2026-12-20 · https://alt.xyz/itm/e8019931-f24d-4a94-aa47-8476d1169bd0/sold
+`glaceon-japanese-reshiram-ex-battle-strength-deck-6` · checked 2026-12-21 · https://alt.xyz/itm/e8019931-f24d-4a94-aa47-8476d1169bd0/sold, https://alt.xyz/itm/ca658906-6cc8-42dd-8ea4-6d157e794e22/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-12 at $110
+- **PSA 10**: 5 sales, newest 2026-12-12 at $110
+- **PSA 9**: 2 sales, newest 2026-10-17 at $40
+- **CGC 10**: 2 sales, newest 2026-12-13 at $7
+- **CGC 5.5**: 2 sales, newest 2025-10-12 at $6
+- **CGC Authentic**: 1 sale, newest 2026-10-25 at $118
 
 ## 2011 Zekrom-Ex Battle Strength Deck Japanese Eevee #10
 `eevee-japanese-zekrom-ex-battle-strength-deck-10` · checked 2026-12-20 · https://alt.xyz/itm/90196d2c-b716-46e3-af38-170a26422ba7/sold
