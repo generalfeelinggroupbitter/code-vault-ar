@@ -15,24 +15,109 @@
  "certs": {},
  "sales": [
   {
-   "d": "2026-11-06",
-   "g": "PSA 4",
-   "usd": 760,
+   "d": "2026-11-29",
+   "g": "PSA 1",
+   "usd": 550,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-09-13",
+   "g": "PSA 1",
+   "usd": 432,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-08-15",
+   "g": "PSA 5",
+   "usd": 776,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-03-06",
+   "g": "PSA 6",
+   "usd": 800,
    "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-11-01",
-   "g": "CGC 6",
-   "usd": 760,
+   "d": "2026-02-20",
+   "g": "PSA 8",
+   "usd": 1901,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2025-12-07",
+   "g": "PSA 8",
+   "usd": 480,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2025-10-26",
+   "g": "PSA 8",
+   "usd": 564,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2023-03-12",
+   "g": "PSA 7",
+   "usd": 840,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2023-03-09",
+   "g": "PSA 1",
+   "usd": 324,
+   "v": "Alt-reported Goldin (auction)"
+  },
+  {
+   "d": "2022-07-30",
+   "g": "PSA 7",
+   "usd": 425,
    "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2022-05-15",
+   "g": "PSA 8",
+   "usd": 960,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
   }
  ],
  "searched": [
   "Alt"
  ],
  "sources": [
-  "https://alt.xyz/itm/394d21f6-7ee2-456f-943f-1c3f323e9ff7/sold"
+  "https://alt.xyz/itm/394d21f6-7ee2-456f-943f-1c3f323e9ff7/sold",
+  "https://alt.xyz/itm/40f940e1-f354-4a77-8dc1-a49900fda1cc/sold"
  ],
  "note": "Era sweep 2011 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
- "asOf": "2026-12-20"
+ "asOf": "2026-12-20",
+ "pop": [
+  [
+   "PSA 10",
+   1
+  ],
+  [
+   "PSA 9",
+   1
+  ],
+  [
+   "PSA 8",
+   8
+  ],
+  [
+   "PSA 7",
+   5
+  ],
+  [
+   "PSA 6",
+   6
+  ],
+  [
+   "PSA 5",
+   1
+  ],
+  [
+   "PSA 1",
+   1
+  ]
+ ]
 }

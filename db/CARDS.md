@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 409672 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 409697 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -75434,10 +75434,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-05-24 at $16
 
 ## 2011 Pokémon Black and White Promos Tropical Beach #BW28
-`tropical-beach-promo-bw28` · checked 2026-12-20 · https://alt.xyz/itm/394d21f6-7ee2-456f-943f-1c3f323e9ff7/sold
+`tropical-beach-promo-bw28` · checked 2026-12-20 · https://alt.xyz/itm/394d21f6-7ee2-456f-943f-1c3f323e9ff7/sold, https://alt.xyz/itm/40f940e1-f354-4a77-8dc1-a49900fda1cc/sold
 
-- **PSA 4**: 1 sale, newest 2026-11-06 at $760
-- **CGC 6**: 1 sale, newest 2026-11-01 at $760
+- **PSA 8**: 4 sales, newest 2026-02-20 at $1,901
+- **PSA 7**: 2 sales, newest 2023-03-12 at $840
+- **PSA 6**: 1 sale, newest 2026-03-06 at $800
+- **PSA 5**: 1 sale, newest 2026-08-15 at $776
+- **PSA 1**: 3 sales, newest 2026-11-29 at $550
 
 ## 2011 Pokémon Black and White Promos Tropical Beach #BW50
 `tropical-beach-promo-bw50` · checked 2026-12-20 · https://alt.xyz/itm/4006760b-d6cc-4bb6-943d-cd8248736c39/sold, https://alt.xyz/itm/ef3b0ef8-4f12-4538-a527-031dd74e1e39/sold
@@ -77307,9 +77310,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 5.5**: 1 sale, newest 2026-10-11 at $42
 
 ## 2011 Pokémon Hail Blizzard Unlimited Japanese Lucario #34
-`lucario-japanese-hail-blizzard-34` · checked 2026-12-20 · https://alt.xyz/itm/16c2b87b-97db-4a8a-9830-9cdde6d48fd1/sold
+`lucario-japanese-hail-blizzard-34` · checked 2026-12-20 · https://alt.xyz/itm/16c2b87b-97db-4a8a-9830-9cdde6d48fd1/sold, https://alt.xyz/itm/d68f22f9-f3cb-40c8-b8f9-1dffb7f2ec02/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-08 at $780
+- **PSA 10**: 15 sales, newest 2026-10-08 at $780
+- **PSA 9**: 2 sales, newest 2026-06-09 at $70
+- **CGC 8**: 1 sale, newest 2026-08-07 at $11
 
 ## 2011 Pokémon HeartGold & SoulSilver Call of Legends Raikou #SL9 Holo
 `raikou-call-of-legends-sl9-holo` · checked 2026-12-16 · https://alt.xyz/itm/25c5cee6-ec48-4c90-9c6b-f16d4b0eea59/sold

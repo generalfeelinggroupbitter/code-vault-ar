@@ -10704,3 +10704,5 @@ groudon-ex-japanese-hail-blizzard-32 | ONEREAD-DONE | 2026-12-20 | replaced 3 sa
 simisage-japanese-promo-57 | ONEREAD-DONE | 2026-12-20 | replaced 3 sales (last 12 months + Alt's span per grade) with 6 from Alt; pop 3 grades
 terrakion-japanese-red-collection-1st-edition-68 | ONEREAD-DONE | 2026-12-20 | replaced 11 sales (last 12 months + Alt's span per grade) with 50 from Alt; pop 19 grades
 eevee-legendary-treasure-star-promo-holo-bw97 | ONEREAD-DONE | 2026-12-20 | replaced 4 sales (last 12 months + Alt's span per grade) with 55 from Alt; pop 26 grades
+lucario-japanese-hail-blizzard-34 | ONEREAD-DONE | 2026-12-20 | replaced 2 sales (last 12 months + Alt's span per grade) with 18 from Alt; pop 7 grades
+tropical-beach-promo-bw28 | ONEREAD-DONE | 2026-12-20 | replaced 2 sales (last 12 months + Alt's span per grade) with 11 from Alt; pop 7 grades
