@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 415787 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 415901 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -79639,16 +79639,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-12-13 at $163
 
 ## 2012 Pokémon Black and White Dark Explorers Holo Tornadus Ex #108
-`tornadus-ex-dark-explorers-holo-108` · checked 2026-12-20 · https://alt.xyz/itm/43e1bd5c-69db-41f5-8ff5-7ada65bed044/sold
+`tornadus-ex-dark-explorers-holo-108` · checked 2026-12-21 · https://alt.xyz/itm/43e1bd5c-69db-41f5-8ff5-7ada65bed044/sold, https://alt.xyz/itm/636955fc-f8c6-409d-b5e7-271ba9df72cf/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-15 at $11,500
-- **PSA 9**: 4 sales, newest 2026-11-22 at $384
-- **PSA 8**: 2 sales, newest 2026-10-10 at $250
-- **PSA 7**: 2 sales, newest 2026-11-19 at $67
+- **PSA 10**: 10 sales, newest 2026-12-15 at $11,500
+- **PSA 9**: 16 sales, newest 2026-11-22 at $384
+- **PSA 8**: 15 sales, newest 2026-10-10 at $250
+- **PSA 7**: 5 sales, newest 2026-11-19 at $67
 - **PSA 6**: 1 sale, newest 2026-11-06 at $149
 - **PSA 5**: 1 sale, newest 2026-10-12 at $80
 - **CGC 9**: 1 sale, newest 2026-11-01 at $70
-- **CGC 8**: 2 sales, newest 2026-10-18 at $63
+- **CGC 8**: 3 sales, newest 2026-10-18 at $68
 - **CGC 7.5**: 1 sale, newest 2026-10-18 at $81
 
 ## 2012 Pokémon Black and White Dark Explorers Holo Venusaur #3
@@ -79919,13 +79919,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 3.5**: 1 sale, newest 2026-11-11 at $180
 
 ## 2012 Pokémon Black and White Dragon Blast Japanese 1st Edition Rayquaza #55
-`rayquaza-japanese-dragon-blast-1st-edition-55` · checked 2026-12-20 · https://alt.xyz/itm/de2b36b4-03cc-440d-bb1f-43287f198d75/sold
+`rayquaza-japanese-dragon-blast-1st-edition-55` · checked 2026-12-21 · https://alt.xyz/itm/de2b36b4-03cc-440d-bb1f-43287f198d75/sold, https://alt.xyz/itm/c01f07e4-6bda-4a07-b33e-947d34707c01/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-19 at $10,426
-- **PSA 9**: 3 sales, newest 2026-12-05 at $3,500
-- **PSA 7**: 4 sales, newest 2026-12-06 at $540
-- **BGS 9**: 1 sale, newest 2026-10-18 at $1,260
+- **PSA 10**: 15 sales, newest 2026-11-19 at $10,426
+- **PSA 9**: 13 sales, newest 2026-12-05 at $3,500
+- **PSA 8**: 5 sales, newest 2026-08-05 at $1,375
+- **PSA 7**: 12 sales, newest 2026-12-06 at $540
+- **PSA 6**: 7 sales, newest 2026-08-16 at $660
+- **PSA 5**: 4 sales, newest 2026-07-02 at $420
+- **PSA 4**: 6 sales, newest 2026-09-20 at $620
+- **PSA 3**: 4 sales, newest 2025-11-12 at $280
+- **PSA 2**: 1 sale, newest 2025-01-08 at $115
+- **PSA 1**: 5 sales, newest 2026-07-05 at $721
+- **CGC 10**: 1 sale, newest 2025-03-16 at $672
+- **CGC 8**: 1 sale, newest 2025-04-27 at $300
+- **BGS 9**: 7 sales, newest 2026-10-18 at $1,260
+- **BGS 8**: 3 sales, newest 2026-03-21 at $566
+- **BGS 5**: 1 sale, newest 2025-07-21 at $200
+- **BGS 7.5**: 1 sale, newest 2026-04-22 at $660
 - **CGC 3.5**: 1 sale, newest 2026-11-01 at $174
+- **CGC 4**: 1 sale, newest 2026-07-13 at $420
+- **CGC 5.5**: 1 sale, newest 2026-02-15 at $252
+- **CGC 6.5**: 1 sale, newest 2024-03-18 at $123
+- **CGC Pristine 10**: 1 sale, newest 2026-12-10 at $11,888
 
 ## 2012 Pokémon Black and White Dragon Selection Japanese 1st Edition Latios #010
 `latios-japanese-dragon-selection-1st-edition-10` · checked 2026-12-20 · https://alt.xyz/itm/eb9d6b65-cfe0-440b-ac89-de838749f57f/sold
