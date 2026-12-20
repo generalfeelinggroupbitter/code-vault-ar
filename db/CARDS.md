@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 423667 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 423771 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -82707,12 +82707,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-11-04 at $65
 
 ## 2012 Pokémon Japanese Black and White Dragon Selection 1st Edition Holo Latias #009
-`latias-japanese-dragon-selection-1st-edition-holo-9` · checked 2026-12-20 · https://alt.xyz/itm/9283974f-30b3-43d3-9b8c-6c19dea3dd51/sold
+`latias-japanese-dragon-selection-1st-edition-holo-9` · checked 2026-12-21 · https://alt.xyz/itm/9283974f-30b3-43d3-9b8c-6c19dea3dd51/sold, https://alt.xyz/itm/208665ea-1af7-4d0a-8279-a822348100c5/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-09 at $500
-- **PSA 9**: 1 sale, newest 2026-11-19 at $54
-- **PSA 7**: 1 sale, newest 2026-10-26 at $50
+- **PSA 10**: 15 sales, newest 2026-12-09 at $500
+- **PSA 9**: 16 sales, newest 2026-11-19 at $54
+- **PSA 8**: 7 sales, newest 2026-08-17 at $49
+- **PSA 7**: 5 sales, newest 2026-10-26 at $50
 - **PSA 1**: 1 sale, newest 2026-10-22 at $91
+- **CGC 10**: 6 sales, newest 2026-07-30 at $20
+- **CGC 9.5**: 1 sale, newest 2025-05-18 at $11
+- **CGC 9**: 4 sales, newest 2026-10-04 at $41
+- **CGC 8.5**: 1 sale, newest 2025-05-09 at $20
+- **CGC 8**: 1 sale, newest 2026-08-23 at $15
+- **BGS 9.5**: 1 sale, newest 2025-01-26 at $30
+- **CGC 6.5**: 3 sales, newest 2026-11-01 at $24
+- **CGC Pristine 10**: 2 sales, newest 2026-07-31 at $82
 
 ## 2012 Pokémon Japanese Black and White Promo Zekrom Ex #159
 `zekrom-ex-japanese-promo-159` · checked 2026-12-21 · https://alt.xyz/itm/fabe105f-5a16-4022-9b12-d9ce6435ea4d/sold, https://alt.xyz/itm/e4a26eda-9e28-4905-8a2c-bf0bda34ee57/sold
@@ -83215,11 +83224,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-16 at $55
 
 ## 2012 Pokémon Thunder Knuckle 1st Edition Japanese Dragonite #40
-`dragonite-japanese-thunder-knuckle-1st-edition-40` · checked 2026-12-20 · https://alt.xyz/itm/bbd54e55-2bc5-46c5-aa6c-1410a0a4413e/sold
+`dragonite-japanese-thunder-knuckle-1st-edition-40` · checked 2026-12-21 · https://alt.xyz/itm/bbd54e55-2bc5-46c5-aa6c-1410a0a4413e/sold, https://alt.xyz/itm/4588ed39-843b-4d64-99d7-e3fbdf31d435/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-17 at $560
-- **PSA 9**: 2 sales, newest 2026-12-14 at $97
-- **CGC 10**: 2 sales, newest 2026-10-10 at $210
+- **PSA 10**: 15 sales, newest 2026-10-17 at $560
+- **PSA 9**: 16 sales, newest 2026-12-14 at $97
+- **PSA 7**: 1 sale, newest 2026-03-10 at $19
+- **PSA 4**: 1 sale, newest 2026-10-17 at $35
+- **CGC 10**: 8 sales, newest 2026-10-10 at $210
+- **CGC 9**: 1 sale, newest 2026-12-13 at $19
+- **CGC 8.5**: 3 sales, newest 2026-10-04 at $19
+- **CGC 8**: 2 sales, newest 2026-08-15 at $45
+- **BGS 9.5**: 2 sales, newest 2023-09-09 at $20
+- **CGC 7.5**: 2 sales, newest 2023-11-19 at $16
+- **CGC Pristine 10**: 6 sales, newest 2026-07-07 at $250
 
 ## 2012 Pokémon Thunder Knuckle 1st Edition Japanese Electrode #18
 `electrode-japanese-thunder-knuckle-1st-edition-18` · checked 2026-12-20 · https://alt.xyz/itm/032650b9-9e49-464a-958c-d6be98c23769/sold
