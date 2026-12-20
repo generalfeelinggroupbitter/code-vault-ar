@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 420833 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 420860 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -80463,10 +80463,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 2 sales, newest 2026-04-12 at $12
 
 ## 2012 Pokémon Black and White Dragons Exalted Holo Golurk #59
-`golurk-dragons-exalted-holo-59` · checked 2026-12-20 · https://alt.xyz/itm/756c2ad4-b304-41bc-a1ab-f39330bb3290/sold
+`golurk-dragons-exalted-holo-59` · checked 2026-12-21 · https://alt.xyz/itm/756c2ad4-b304-41bc-a1ab-f39330bb3290/sold, https://alt.xyz/itm/a68d305c-d7aa-443d-8477-b9100510827d/sold
 
-- **PSA 10**: 1 sale, newest 2026-09-28 at $1,500
-- **PSA 9**: 1 sale, newest 2026-10-29 at $101
+- **PSA 10**: 15 sales, newest 2026-09-28 at $1,500
+- **PSA 9**: 7 sales, newest 2026-10-29 at $101
+- **PSA 7**: 2 sales, newest 2024-12-28 at $16
+- **PSA 6**: 1 sale, newest 2022-04-22 at $8
+- **CGC 9**: 2 sales, newest 2026-12-06 at $19
+- **CGC Authentic**: 1 sale, newest 2026-04-19 at $6
+- **CGC Pristine 10**: 1 sale, newest 2026-08-25 at $500
 
 ## 2012 Pokémon Black and White Dragons Exalted Holo Ho-Oh Ex #119
 `ho-oh-ex-dragons-exalted-holo-119` · checked 2026-12-21 · https://alt.xyz/itm/b5d98a95-b45b-45e9-9e2b-0636d59588b9/sold, https://alt.xyz/itm/cba2a440-77d9-4d71-9bf4-e5324f0ab2ad/sold
