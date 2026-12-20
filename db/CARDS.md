@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 409180 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 409250 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -75415,11 +75415,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6**: 1 sale, newest 2026-11-01 at $760
 
 ## 2011 Pokémon Black and White Promos Tropical Beach #BW50
-`tropical-beach-promo-bw50` · checked 2026-12-20 · https://alt.xyz/itm/4006760b-d6cc-4bb6-943d-cd8248736c39/sold
+`tropical-beach-promo-bw50` · checked 2026-12-20 · https://alt.xyz/itm/4006760b-d6cc-4bb6-943d-cd8248736c39/sold, https://alt.xyz/itm/ef3b0ef8-4f12-4538-a527-031dd74e1e39/sold
 
-- **PSA 8**: 2 sales, newest 2026-11-24 at $1,000
-- **CGC 6**: 1 sale, newest 2026-11-01 at $982
-- **CGC 6.5**: 1 sale, newest 2026-11-01 at $710
+- **PSA 10**: 1 sale, newest 2024-11-25 at $2,760
+- **PSA 9**: 3 sales, newest 2025-08-10 at $1,590
+- **PSA 8**: 3 sales, newest 2025-11-16 at $1,385
+- **CGC 9**: 5 sales, newest 2026-09-21 at $5,500
+- **CGC 8.5**: 8 sales, newest 2026-12-11 at $3,383
+- **CGC 8**: 6 sales, newest 2026-12-19 at $3,083
 
 ## 2011 Pokémon Black and White Psycho Drive Japanese 1st Edition Shaymin Ex #53
 `shaymin-ex-japanese-psycho-drive-1st-edition-53` · checked 2026-12-20 · https://alt.xyz/itm/594b2e83-f4ef-404e-8f80-a3395050ed38/sold, https://alt.xyz/itm/64dd3562-4f4c-488b-ad8a-9f3fe7a673c0/sold
@@ -76654,12 +76657,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 1 sale, newest 2026-11-04 at $51
 
 ## 2011 Pokémon Call of Legends Reverse Holo Groudon #6
-`groudon-call-of-legends-reverse-holo-6` · checked 2026-12-20 · https://alt.xyz/itm/ab93164f-150e-4d67-9c36-4ce52ca6e307/sold
+`groudon-call-of-legends-reverse-holo-6` · checked 2026-12-20 · https://alt.xyz/itm/ab93164f-150e-4d67-9c36-4ce52ca6e307/sold, https://alt.xyz/itm/4c8d7e82-7d7c-4bc1-b3b1-31f93b29477a/sold
 
-- **PSA 8**: 5 sales, newest 2026-11-25 at $350
-- **PSA 7**: 3 sales, newest 2026-12-11 at $245
-- **CGC 9.5**: 1 sale, newest 2026-10-16 at $281
-- **CGC 8.5**: 1 sale, newest 2026-11-05 at $64
+- **PSA 9**: 13 sales, newest 2026-09-21 at $806
+- **PSA 8**: 16 sales, newest 2026-11-25 at $350
+- **PSA 7**: 6 sales, newest 2026-12-11 at $263
+- **PSA 6**: 6 sales, newest 2026-04-05 at $17
+- **CGC 9.5**: 2 sales, newest 2026-10-16 at $281
+- **CGC 9**: 2 sales, newest 2026-08-30 at $60
+- **CGC 8.5**: 4 sales, newest 2026-11-05 at $64
+- **CGC 8**: 7 sales, newest 2026-09-14 at $26
+- **CGC 6**: 1 sale, newest 2025-05-05 at $7
+- **CGC 7.5**: 1 sale, newest 2026-09-28 at $41
 
 ## 2011 Pokémon Call of Legends Reverse Holo Gyarados #7
 `gyarados-call-of-legends-reverse-holo-7` · checked 2026-12-20 · https://alt.xyz/itm/c616a2b3-16f9-4dd5-9df2-e75fe5d170f0/sold, https://alt.xyz/itm/f2fc8c5b-c0ee-4cd5-ac11-1c9403163219/sold
