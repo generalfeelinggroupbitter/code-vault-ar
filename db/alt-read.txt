@@ -10892,3 +10892,5 @@ umbreon-dark-explorers-promo-staff-holo-60 | ONEREAD-DONE | 2026-12-21 | replace
 charizard-boundaries-crossed-holo-20 | ONEREAD-DONE | 2026-12-21 | replaced 68 sales (last 12 months + Alt's span per grade) with 268 from Alt; pop 44 grades
 krookodile-dragons-exalted-holo-127 | ONEREAD-DONE | 2026-12-21 | replaced 20 sales (last 12 months + Alt's span per grade) with 81 from Alt; pop 25 grades
 blaziken-dark-explorers-holo-17 | ONEREAD-DONE | 2026-12-21 | replaced 9 sales (last 12 months + Alt's span per grade) with 68 from Alt; pop 22 grades
+ditto-boundaries-crossed-holo-108 | ONEREAD-DONE | 2026-12-21 | replaced 7 sales (last 12 months + Alt's span per grade) with 46 from Alt; pop 20 grades
+zapdos-next-destinies-41 | ONEREAD-DONE | 2026-12-21 | replaced 7 sales (last 12 months + Alt's span per grade) with 73 from Alt; pop 27 grades

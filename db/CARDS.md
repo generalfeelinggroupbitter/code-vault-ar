@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 415243 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 415348 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -79092,12 +79092,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-11-12 at $153
 
 ## 2012 Pokémon Black & White Next Destinies Zapdos #41
-`zapdos-next-destinies-41` · checked 2026-12-20 · https://alt.xyz/itm/7f91097f-f3ce-4cb2-bcde-2b95e9dd6bc4/sold
+`zapdos-next-destinies-41` · checked 2026-12-21 · https://alt.xyz/itm/7f91097f-f3ce-4cb2-bcde-2b95e9dd6bc4/sold, https://alt.xyz/itm/e7769395-7f00-447a-88de-eb18a337afba/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-29 at $7,989
-- **PSA 9**: 2 sales, newest 2026-12-02 at $203
-- **PSA 8**: 1 sale, newest 2026-11-23 at $103
-- **CGC 9**: 1 sale, newest 2026-10-25 at $58
+- **PSA 10**: 15 sales, newest 2026-11-29 at $7,989
+- **PSA 9**: 16 sales, newest 2026-12-02 at $203
+- **PSA 8**: 11 sales, newest 2026-11-23 at $103
+- **PSA 7**: 2 sales, newest 2022-04-24 at $18
+- **PSA 6**: 6 sales, newest 2026-08-20 at $28
+- **PSA 5**: 2 sales, newest 2023-04-23 at $13
+- **PSA 4**: 1 sale, newest 2026-10-24 at $41
+- **CGC 10**: 3 sales, newest 2026-04-19 at $198
+- **CGC 9.5**: 1 sale, newest 2025-03-08 at $13
+- **CGC 9**: 8 sales, newest 2026-12-06 at $29
+- **CGC 8.5**: 3 sales, newest 2025-11-28 at $29
+- **CGC 5.5**: 2 sales, newest 2026-08-11 at $25
+- **CGC Authentic**: 2 sales, newest 2026-05-24 at $10
+- **PSA 8.5**: 1 sale, newest 2025-02-19 at $22
 
 ## 2012 Pokémon Black & White Promo Boundaries Crossed Flygon-Holo #BW53
 `flygon-holo-promo-holo-bw53` · checked 2026-12-20 · https://alt.xyz/itm/1c3b567d-fb8a-4fdf-b2be-246381840d04/sold
@@ -79257,13 +79267,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2026-11-01 at $93
 
 ## 2012 Pokémon Black and White Boundaries Crossed Holo Ditto #108
-`ditto-boundaries-crossed-holo-108` · checked 2026-12-20 · https://alt.xyz/itm/cb0dc178-50a5-4f35-a245-2208e1d79189/sold
+`ditto-boundaries-crossed-holo-108` · checked 2026-12-21 · https://alt.xyz/itm/cb0dc178-50a5-4f35-a245-2208e1d79189/sold, https://alt.xyz/itm/09fa9e17-f4b6-4e7f-9c12-52fd36d820fc/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-11 at $20,400
-- **PSA 9**: 2 sales, newest 2026-10-11 at $810
-- **PSA 8**: 1 sale, newest 2026-11-01 at $123
-- **PSA 6**: 1 sale, newest 2026-11-01 at $61
+- **PSA 10**: 12 sales, newest 2026-10-11 at $20,400
+- **PSA 9**: 7 sales, newest 2026-10-11 at $810
+- **PSA 8**: 8 sales, newest 2026-11-01 at $123
+- **PSA 7**: 2 sales, newest 2024-08-25 at $6
+- **PSA 6**: 3 sales, newest 2026-11-01 at $61
+- **PSA 5**: 1 sale, newest 2025-04-24 at $18
+- **CGC 10**: 2 sales, newest 2025-06-04 at $115
+- **CGC 9**: 2 sales, newest 2026-07-27 at $110
+- **CGC 8.5**: 2 sales, newest 2026-07-19 at $34
+- **CGC 8**: 3 sales, newest 2026-05-25 at $32
+- **BGS 9**: 1 sale, newest 2023-04-03 at $26
 - **BGS 8**: 1 sale, newest 2026-12-01 at $123
+- **CGC 6**: 1 sale, newest 2025-10-01 at $36
+- **PSA 8.5**: 1 sale, newest 2021-09-04 at $45
 
 ## 2012 Pokémon Black and White Boundaries Crossed Holo Keldeo Ex #142
 `keldeo-ex-boundaries-crossed-holo-142` · checked 2026-12-21 · https://alt.xyz/itm/7afd8170-007a-4bee-bf3a-48a522a4ee0b/sold, https://alt.xyz/itm/a4ff520c-8756-4908-9f90-037294f80133/sold
