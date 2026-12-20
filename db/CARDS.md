@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 401887 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 402034 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -75146,21 +75146,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 2 sales, newest 2026-12-13 at $74
 
 ## 2011 Pokémon Black and White Sylveon Collection Holo Umbreon #BW93
-`umbreon-sylveon-collection-holo-bw93` · checked 2026-12-20 · https://alt.xyz/itm/e7a075e1-41af-4f4d-a34b-f22df0ade1f6/sold
+`umbreon-sylveon-collection-holo-bw93` · checked 2026-12-20 · https://alt.xyz/itm/e7a075e1-41af-4f4d-a34b-f22df0ade1f6/sold, https://alt.xyz/itm/ffaa0c5d-495c-4119-abe7-e1e02489bb60/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-22 at $216,000
+- **PSA 10**: 6 sales, newest 2026-11-22 at $216,000
 - **PSA 9**: 16 sales, newest 2026-12-13 at $2,600
-- **PSA 8**: 16 sales, newest 2026-12-15 at $720
-- **PSA 7**: 16 sales, newest 2026-12-17 at $380
+- **PSA 8**: 15 sales, newest 2026-12-15 at $720
+- **PSA 7**: 14 sales, newest 2026-12-17 at $475
 - **PSA 6**: 16 sales, newest 2026-12-19 at $275
-- **PSA 5**: 9 sales, newest 2026-12-16 at $250
-- **PSA 4**: 1 sale, newest 2026-11-22 at $165
-- **PSA 3**: 2 sales, newest 2026-12-03 at $128
-- **PSA 1**: 3 sales, newest 2026-12-13 at $191
-- **BGS 9.5**: 2 sales, newest 2026-10-11 at $11,400
-- **BGS 9**: 5 sales, newest 2026-11-29 at $910
-- **BGS 8.5**: 6 sales, newest 2026-12-11 at $474
-- **BGS 8**: 2 sales, newest 2026-11-22 at $360
+- **PSA 5**: 15 sales, newest 2026-12-16 at $250
+- **PSA 4**: 7 sales, newest 2026-11-22 at $165
+- **PSA 3**: 4 sales, newest 2026-12-03 at $128
+- **PSA 2**: 1 sale, newest 2025-11-20 at $92
+- **PSA 1**: 6 sales, newest 2026-12-13 at $191
+- **BGS 9.5**: 3 sales, newest 2026-10-11 at $11,400
+- **BGS 9**: 14 sales, newest 2026-11-29 at $1,800
+- **BGS 8.5**: 10 sales, newest 2026-12-11 at $474
+- **BGS 8**: 3 sales, newest 2026-11-22 at $360
+- **PSA 8.5**: 2 sales, newest 2025-11-08 at $388
+- **PSA Authentic**: 2 sales, newest 2024-12-09 at $200
+- **SGC 6**: 1 sale, newest 2024-01-27 at $28
+- **SGC 7**: 1 sale, newest 2024-05-14 at $66
+- **SGC 8**: 1 sale, newest 2024-03-13 at $67
+- **SGC 8.5**: 1 sale, newest 2022-09-04 at $44
+- **SGC 9**: 1 sale, newest 2025-07-05 at $404
 
 ## 2011 Pokémon Bw Battle Gift Set: Thundurus Vs Tornadus Thundurus Half Deck Japanese Thundurus #006
 `thundurus-japanese-battle-gift-set-vs-tornadus-half-deck-6` · checked 2026-12-20 · https://alt.xyz/itm/78604867-360c-44f6-9c68-d314bc95d3fc/sold
@@ -75435,20 +75443,34 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 2 sales, newest 2026-12-17 at $155
 
 ## 2011 Pokémon Call of Legends Holo Kyogre #SL6
-`kyogre-call-of-legends-holo-sl6` · checked 2026-12-20 · https://alt.xyz/itm/2aa618f4-cf85-4978-a21f-a3ae82142b12/sold
+`kyogre-call-of-legends-holo-sl6` · checked 2026-12-20 · https://alt.xyz/itm/2aa618f4-cf85-4978-a21f-a3ae82142b12/sold, https://alt.xyz/itm/8cbad572-69bd-4ce7-b69d-74f6decbdb5d/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-18 at $210,000
-- **PSA 9**: 16 sales, newest 2026-12-13 at $3,240
-- **PSA 8**: 4 sales, newest 2026-11-17 at $1,499
-- **PSA 7**: 7 sales, newest 2026-12-08 at $950
-- **PSA 6**: 11 sales, newest 2026-12-02 at $809
-- **PSA 5**: 5 sales, newest 2026-12-13 at $455
-- **PSA 4**: 5 sales, newest 2026-10-19 at $630
-- **PSA 3**: 1 sale, newest 2026-11-29 at $232
-- **PSA 2**: 1 sale, newest 2026-11-19 at $470
-- **PSA 1**: 3 sales, newest 2026-12-17 at $550
-- **CGC 8.5**: 1 sale, newest 2026-11-11 at $1,415
-- **CGC 8**: 2 sales, newest 2026-11-07 at $1,869
+- **PSA 10**: 12 sales, newest 2026-11-26 at $280,500
+- **PSA 9**: 16 sales, newest 2026-12-13 at $3,720
+- **PSA 8**: 16 sales, newest 2026-11-17 at $1,499
+- **PSA 7**: 15 sales, newest 2026-12-08 at $950
+- **PSA 6**: 16 sales, newest 2026-12-02 at $809
+- **PSA 5**: 16 sales, newest 2026-12-13 at $455
+- **PSA 4**: 12 sales, newest 2026-10-19 at $750
+- **PSA 3**: 3 sales, newest 2026-11-29 at $232
+- **PSA 2**: 2 sales, newest 2026-11-19 at $470
+- **PSA 1**: 12 sales, newest 2026-12-17 at $550
+- **CGC 9.5**: 1 sale, newest 2026-02-20 at $1,000
+- **CGC 9**: 2 sales, newest 2026-09-20 at $1,440
+- **CGC 8.5**: 8 sales, newest 2026-11-11 at $1,415
+- **CGC 8**: 6 sales, newest 2026-11-07 at $1,869
+- **CGC 7**: 2 sales, newest 2024-07-14 at $100
+- **BGS 9**: 1 sale, newest 2025-04-28 at $350
+- **BGS 8.5**: 4 sales, newest 2026-08-26 at $1,103
+- **BGS 8**: 4 sales, newest 2024-02-16 at $145
+- **BGS 3.5**: 1 sale, newest 2026-08-19 at $257
+- **BGS 7**: 1 sale, newest 2026-08-10 at $840
+- **CGC 5.5**: 1 sale, newest 2025-02-02 at $66
+- **CGC 6**: 1 sale, newest 2024-11-18 at $95
+- **CGC 6.5**: 2 sales, newest 2025-03-27 at $125
+- **CGC 7.5**: 7 sales, newest 2026-09-06 at $696
+- **PSA 1.5**: 1 sale, newest 2026-05-27 at $400
+- **SGC 8**: 1 sale, newest 2023-03-02 at $90
 
 ## 2011 Pokémon Call of Legends Holo Leafeon #13
 `leafeon-call-of-legends-holo-13` · checked 2026-12-20 · https://alt.xyz/itm/13087c84-cd6d-44b8-bbbd-35e27fb6ea47/sold

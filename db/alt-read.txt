@@ -10537,3 +10537,5 @@ mime-jr-japanese-card-game-legend-lost-link-enhanced-expansion-pack-16 | MACHINE
 zangoose-japanese-card-game-legend-lost-link-enhanced-expansion-pack-34 | MACHINE-FAIL | 2026-12-20 | held back (owner 13:05): new-card search for 2011 first, this card's retry comes after
 lugia-call-of-legends-holo-sl7 | ONEREAD-DONE | 2026-12-20 | replaced 127 sales (last 12 months + Alt's span per grade) with 241 from Alt; pop 42 grades
 lugia-call-of-legends-holo-15 | ONEREAD-DONE | 2026-12-20 | replaced 94 sales (last 12 months + Alt's span per grade) with 186 from Alt; pop 38 grades
+kyogre-call-of-legends-holo-sl6 | ONEREAD-DONE | 2026-12-20 | replaced 59 sales (last 12 months + Alt's span per grade) with 163 from Alt; pop 40 grades
+umbreon-sylveon-collection-holo-bw93 | ONEREAD-DONE | 2026-12-20 | replaced 96 sales (last 12 months + Alt's span per grade) with 139 from Alt; pop 26 grades
