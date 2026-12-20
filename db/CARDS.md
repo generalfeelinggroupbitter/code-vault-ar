@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 412223 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 412280 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -74198,10 +74198,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2026-10-04 at $11
 
 ## 2011 Black Star Promos - Black & White English New Legends Tins Holo Reshiram #BW004
-`reshiram-star-promo-holo-bw004` · checked 2026-12-20 · https://alt.xyz/itm/ef339af0-d67b-43cb-87ea-4116de404e1d/sold
+`reshiram-star-promo-holo-bw004` · checked 2026-12-21 · https://alt.xyz/itm/ef339af0-d67b-43cb-87ea-4116de404e1d/sold, https://alt.xyz/itm/99f47a8f-82a8-4164-b340-b2a85db31930/sold
 
-- **PSA 8**: 4 sales, newest 2026-12-12 at $200
-- **CGC 8.5**: 1 sale, newest 2026-11-27 at $92
+- **PSA 9**: 9 sales, newest 2026-07-04 at $150
+- **PSA 8**: 13 sales, newest 2026-12-12 at $200
+- **PSA 7**: 4 sales, newest 2026-08-23 at $7
+- **PSA 6**: 5 sales, newest 2026-05-14 at $40
+- **PSA 4**: 1 sale, newest 2026-08-04 at $4
+- **PSA 3**: 1 sale, newest 2021-06-28 at $27
+- **CGC 8.5**: 3 sales, newest 2026-11-27 at $92
+- **CGC 7**: 1 sale, newest 2025-02-17 at $17
+- **CGC 3.5**: 1 sale, newest 2025-10-05 at $12
+- **CGC Authentic**: 1 sale, newest 2026-01-19 at $115
 
 ## 2011 Bw Battle Theme Deck Victini Coin Flip Deck Japanese Victini #009
 `victini-japanese-battle-theme-deck-coin-flip-deck-9` · checked 2026-12-21 · https://alt.xyz/itm/2c49aa77-4a3f-444b-bc9e-660c68efcb9e/sold, https://alt.xyz/itm/aacb0bb6-be49-40a5-89cb-8066fafe8dfe/sold
@@ -74542,10 +74550,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-09-29 at $150
 
 ## 2011 Pokémon Black & White Noble Victories Victini #14
-`victini-noble-victories-14` · checked 2026-12-20 · https://alt.xyz/itm/e008a126-0439-4cc6-a7c4-a120b3d9bd01/sold
+`victini-noble-victories-14` · checked 2026-12-21 · https://alt.xyz/itm/e008a126-0439-4cc6-a7c4-a120b3d9bd01/sold, https://alt.xyz/itm/2260bde5-23ea-4be0-9607-8aadc5d6e693/sold
 
-- **PSA 9**: 1 sale, newest 2026-11-18 at $200
-- **PSA 8**: 1 sale, newest 2026-11-15 at $103
+- **PSA 10**: 1 sale, newest 2024-05-26 at $375
+- **PSA 9**: 8 sales, newest 2026-11-18 at $200
+- **PSA 8**: 9 sales, newest 2026-11-15 at $103
+- **PSA 7**: 1 sale, newest 2023-12-31 at $7
+- **CGC 8.5**: 2 sales, newest 2026-11-10 at $8
+- **CGC 8**: 2 sales, newest 2026-09-29 at $17
+- **BGS 8**: 1 sale, newest 2025-08-22 at $6
+- **CGC 6.5**: 1 sale, newest 2025-07-04 at $100
 
 ## 2011 Pokémon Black & White Prerelease Darmanitan #25
 `darmanitan-prerelease-25` · checked 2026-12-21 · https://alt.xyz/itm/8f084817-8235-4561-9d04-73278aaf9050/sold, https://alt.xyz/itm/70d8a0b5-739d-4838-90c3-55c1acb8e1a5/sold
