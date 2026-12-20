@@ -88286,12 +88286,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8**: 1 sale, newest 2026-12-06 at $115
 
 ## 2015 Pokémon XY Concept Pack Magma Team Vs Aqua Team Double Crisis 1st Edition Japanese Team Aqua's Grimer #007
-`team-aquas-grimer-japanese-concept-pack-magma-vs-aqua-double-crisis-1st-edition-7` · checked 2026-12-20 · https://alt.xyz/itm/f611fa79-d8e5-4447-8267-6b8b22acb53f/sold
+`team-aquas-grimer-japanese-double-crisis-1st-edition-7` · checked 2026-12-20 · https://alt.xyz/itm/f611fa79-d8e5-4447-8267-6b8b22acb53f/sold
 
 - **PSA 10**: 4 sales, newest 2026-10-15 at $128
 
 ## 2015 Pokémon XY Concept Pack Magma Team Vs Aqua Team Double Crisis 1st Edition Japanese Team Aqua's Mightyena #018
-`team-aquas-mightyena-japanese-concept-pack-magma-vs-aqua-double-crisis-1st-edition-18` · checked 2026-12-20 · https://alt.xyz/itm/159ea64e-0fbf-4737-b6ec-b2def7877013/sold
+`team-aquas-mightyena-japanese-double-crisis-1st-edition-18` · checked 2026-12-20 · https://alt.xyz/itm/159ea64e-0fbf-4737-b6ec-b2def7877013/sold
 
 - **PSA 10**: 3 sales, newest 2026-12-13 at $94
 
@@ -88302,52 +88302,52 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-10-18 at $84
 
 ## 2015 Pokémon XY Concept Pack Magma Team Vs Aqua Team Double Crisis 1st Edition Japanese Team Aqua's Poochyena #016
-`team-aquas-poochyena-japanese-concept-pack-magma-vs-aqua-double-crisis-1st-edition-16` · checked 2026-12-20 · https://alt.xyz/itm/b4a5f5da-9af8-4008-93a6-4f76b15f36bd/sold
+`team-aquas-poochyena-japanese-double-crisis-1st-edition-16` · checked 2026-12-20 · https://alt.xyz/itm/b4a5f5da-9af8-4008-93a6-4f76b15f36bd/sold
 
 - **PSA 10**: 4 sales, newest 2026-12-08 at $99
 
 ## 2015 Pokémon XY Concept Pack Magma Team Vs Aqua Team Double Crisis 1st Edition Japanese Team Magma's Aron #012
-`team-magmas-aron-japanese-concept-pack-magma-vs-aqua-double-crisis-1st-edition-12` · checked 2026-12-20 · https://alt.xyz/itm/abe7b953-536c-4e0a-88f4-0fba4b8c4309/sold
+`team-magmas-aron-japanese-double-crisis-1st-edition-12` · checked 2026-12-20 · https://alt.xyz/itm/abe7b953-536c-4e0a-88f4-0fba4b8c4309/sold
 
 - **PSA 10**: 3 sales, newest 2026-10-18 at $81
 
 ## 2015 Pokémon XY Concept Pack Magma Team Vs Aqua Team Double Crisis 1st Edition Japanese Team Magma's Camerupt #002
-`team-magmas-camerupt-japanese-concept-pack-magma-vs-aqua-double-crisis-1st-edition-2` · checked 2026-12-20 · https://alt.xyz/itm/dc4ee334-1de1-4e84-9bd5-ba9cc3536713/sold
+`team-magmas-camerupt-japanese-double-crisis-1st-edition-2` · checked 2026-12-20 · https://alt.xyz/itm/dc4ee334-1de1-4e84-9bd5-ba9cc3536713/sold
 
 - **PSA 10**: 3 sales, newest 2026-10-16 at $65
 
 ## 2015 Pokémon XY Concept Pack Magma Team Vs Aqua Team Double Crisis 1st Edition Japanese Team Magma's Claydol #011
-`team-magmas-claydol-japanese-concept-pack-magma-vs-aqua-double-crisis-1st-edition-11` · checked 2026-12-20 · https://alt.xyz/itm/8c0a8b2c-87f1-46f0-87f7-85e3fb6b9c3a/sold
+`team-magmas-claydol-japanese-double-crisis-1st-edition-11` · checked 2026-12-20 · https://alt.xyz/itm/8c0a8b2c-87f1-46f0-87f7-85e3fb6b9c3a/sold
 
 - **PSA 10**: 4 sales, newest 2026-12-13 at $103
 
 ## 2015 Pokémon XY Concept Pack Magma Team Vs Aqua Team Double Crisis 1st Edition Japanese Team Magma's Lairon #013
-`team-magmas-lairon-japanese-concept-pack-magma-vs-aqua-double-crisis-1st-edition-13` · checked 2026-12-20 · https://alt.xyz/itm/50cf9f69-d6cd-4207-b2f5-6d09243dcaf8/sold
+`team-magmas-lairon-japanese-double-crisis-1st-edition-13` · checked 2026-12-20 · https://alt.xyz/itm/50cf9f69-d6cd-4207-b2f5-6d09243dcaf8/sold
 
 - **PSA 10**: 2 sales, newest 2026-10-18 at $76
 
 ## 2015 Pokémon XY Concept Pack Magma Team Vs Aqua Team Double Crisis 1st Edition Japanese Team Magma's Mightyena #019
-`team-magmas-mightyena-japanese-concept-pack-magma-vs-aqua-double-crisis-1st-edition-19` · checked 2026-12-20 · https://alt.xyz/itm/404df949-5521-4690-bba2-2f4799de1f76/sold
+`team-magmas-mightyena-japanese-double-crisis-1st-edition-19` · checked 2026-12-20 · https://alt.xyz/itm/404df949-5521-4690-bba2-2f4799de1f76/sold
 
 - **PSA 10**: 6 sales, newest 2026-12-10 at $114
 
 ## 2015 Pokémon XY Concept Pack Magma Team Vs Aqua Team Double Crisis 1st Edition Japanese Team Magma's Poochyena #017
-`team-magmas-poochyena-japanese-concept-pack-magma-vs-aqua-double-crisis-1st-edition-17` · checked 2026-12-20 · https://alt.xyz/itm/93ccb058-e168-47d9-a026-817c5694a77d/sold
+`team-magmas-poochyena-japanese-double-crisis-1st-edition-17` · checked 2026-12-20 · https://alt.xyz/itm/93ccb058-e168-47d9-a026-817c5694a77d/sold
 
 - **PSA 10**: 3 sales, newest 2026-10-28 at $136
 
 ## 2015 Pokémon XY Concept Pack Magma Team Vs Aqua Team Double Crisis 1st Edition Japanese Team Magma's Secret Base #032
-`team-magmas-secret-base-japanese-concept-pack-magma-vs-aqua-double-crisis-1st-edition-32` · checked 2026-12-20 · https://alt.xyz/itm/80c49b90-0a1a-443b-849e-abb86ce2ea9a/sold
+`team-magmas-secret-base-japanese-double-crisis-1st-edition-32` · checked 2026-12-20 · https://alt.xyz/itm/80c49b90-0a1a-443b-849e-abb86ce2ea9a/sold
 
 - **PSA 10**: 2 sales, newest 2026-10-12 at $77
 
 ## 2015 Pokémon XY Concept Pack Magma Team Vs Aqua Team Double Crisis 1st Edition Japanese Team Magma's Zangoose #022
-`team-magmas-zangoose-japanese-concept-pack-magma-vs-aqua-double-crisis-1st-edition-22` · checked 2026-12-20 · https://alt.xyz/itm/4454d198-ece9-4a89-9c53-eeb8848408af/sold
+`team-magmas-zangoose-japanese-double-crisis-1st-edition-22` · checked 2026-12-20 · https://alt.xyz/itm/4454d198-ece9-4a89-9c53-eeb8848408af/sold
 
 - **PSA 10**: 3 sales, newest 2026-11-10 at $133
 
 ## 2015 Pokémon XY Concept Pack Magma Team Vs Aqua Team Double Crisis Japanese 1st Edition Holo Team Magma's Aggron #014
-`team-magmas-aggron-japanese-concept-pack-magma-vs-aqua-double-crisis-1st-edition-holo-14` · checked 2026-12-20 · https://alt.xyz/itm/5ee2f2dc-80e2-4ef1-8d87-7844f886f053/sold
+`team-magmas-aggron-japanese-double-crisis-1st-edition-holo-14` · checked 2026-12-20 · https://alt.xyz/itm/5ee2f2dc-80e2-4ef1-8d87-7844f886f053/sold
 
 - **PSA 10**: 4 sales, newest 2026-12-18 at $150
 - **PSA 9**: 2 sales, newest 2026-11-21 at $60

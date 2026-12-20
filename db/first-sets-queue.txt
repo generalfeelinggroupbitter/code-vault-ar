@@ -3260,7 +3260,7 @@ rayquaza-ex-japanese-m-mega-battle-deck-5 | ERA SWEEP 2015
 flygon-ex-japanese-break-promo-114 | ERA SWEEP 2015
 mewtwo-ex-japanese-red-flash-1st-edition-27 | ERA SWEEP 2015
 tyranitar-ex-japanese-bandit-ring-42 | ERA SWEEP 2015
-team-magmas-claydol-japanese-concept-pack-magma-vs-aqua-double-crisis-1st-edition-11 | ERA SWEEP 2015
+team-magmas-claydol-japanese-double-crisis-1st-edition-11 | ERA SWEEP 2015
 lugia-ex-japanese-bandit-ring-1st-edition-68 | ERA SWEEP 2015
 pikachu-card-game-raichu-break-evolution-pack-1 | ERA SWEEP 2015
 m-tyranitar-ex-japanese-bandit-ring-1st-edition-43 | ERA SWEEP 2015
@@ -3299,7 +3299,7 @@ swampert-ex-rayquaza-mega-battle-participation-prize-137 | ERA SWEEP 2015
 electrode-reverse-foil-roaring-skies-reverse-holo-22 | ERA SWEEP 2015
 golduck-break-japanese-card-game-palkia-ex-combo-deck-3 | ERA SWEEP 2015
 hoopa-ex-japanese-bandit-ring-xy7-36 | ERA SWEEP 2015
-team-magmas-zangoose-japanese-concept-pack-magma-vs-aqua-double-crisis-1st-edition-22 | ERA SWEEP 2015
+team-magmas-zangoose-japanese-double-crisis-1st-edition-22 | ERA SWEEP 2015
 m-mewtwo-ex-japanese-blue-shock-1st-edition-26 | ERA SWEEP 2015
 clefairy-japanese-rage-of-broken-heavens-1st-edition-61 | ERA SWEEP 2015
 slowpoke-japanese-rage-of-broken-heavens-1st-edition-13 | ERA SWEEP 2015
@@ -3311,7 +3311,7 @@ machamp-japanese-bandit-ring-1st-edition-37 | ERA SWEEP 2015
 zoroark-break-japanese-1st-edition-37 | ERA SWEEP 2015
 latios-ex-japanese-emerald-break-1st-edition-48 | ERA SWEEP 2015
 eevee-origins-reverse-holo-63 | ERA SWEEP 2015
-team-magmas-mightyena-japanese-concept-pack-magma-vs-aqua-double-crisis-1st-edition-19 | ERA SWEEP 2015
+team-magmas-mightyena-japanese-double-crisis-1st-edition-19 | ERA SWEEP 2015
 groudon-ex-japanese-power-16 | ERA SWEEP 2015
 altaria-japanese-emerald-break-1st-edition-60 | ERA SWEEP 2015
 dratini-japanese-emerald-break-1st-edition-40 | ERA SWEEP 2015
@@ -3347,7 +3347,7 @@ rayquaza-spirit-link-roaring-skies-reverse-holo-87 | ERA SWEEP 2015
 kyogre-double-mega-break-set-177 | ERA SWEEP 2015
 reshiram-japanese-emerald-break-1st-edition-51 | ERA SWEEP 2015
 aurorus-ex-japanese-promo-168 | ERA SWEEP 2015
-team-magmas-aggron-japanese-concept-pack-magma-vs-aqua-double-crisis-1st-edition-holo-14 | ERA SWEEP 2015
+team-magmas-aggron-japanese-double-crisis-1st-edition-holo-14 | ERA SWEEP 2015
 groudon-ex-star-promo-xy42 | ERA SWEEP 2015
 zekrom-japanese-card-game-mega-battle-deck-60-m-rayquaza-ex-7 | ERA SWEEP 2015
 meowth-japanese-bandit-ring-1st-edition-61 | ERA SWEEP 2015
@@ -3359,7 +3359,7 @@ sableye-japanese-bandit-ring-1st-edition-44 | ERA SWEEP 2015
 sceptile-ex-japanese-bandit-ring-1st-edition-8 | ERA SWEEP 2015
 vulpix-japanese-promo-110 | ERA SWEEP 2015
 togekiss-japanese-6-emerald-break-39 | ERA SWEEP 2015
-team-magmas-poochyena-japanese-concept-pack-magma-vs-aqua-double-crisis-1st-edition-17 | ERA SWEEP 2015
+team-magmas-poochyena-japanese-double-crisis-1st-edition-17 | ERA SWEEP 2015
 mudkip-primal-clash-reverse-holo-33 | ERA SWEEP 2015
 gastly-japanese-blue-shock-1st-edition-22 | ERA SWEEP 2015
 luxray-break-double-mega-set-181 | ERA SWEEP 2015
@@ -3376,7 +3376,7 @@ mega-gallade-ex-japanese-emerald-break-1st-edition-31 | ERA SWEEP 2015
 jolteon-japanese-bandit-ring-1st-edition-26 | ERA SWEEP 2015
 ninetales-ex-fire-lightning-battle-strength-set-193 | ERA SWEEP 2015
 lapras-japanese-card-game-break-golduck-break-palkia-ex-combo-deck-6 | ERA SWEEP 2015
-team-aquas-grimer-japanese-concept-pack-magma-vs-aqua-double-crisis-1st-edition-7 | ERA SWEEP 2015
+team-aquas-grimer-japanese-double-crisis-1st-edition-7 | ERA SWEEP 2015
 magikarp-japanese-bandit-ring-1st-edition-19 | ERA SWEEP 2015
 wobbuffet-japanese-concept-pack-legendary-shine-collection-1st-edition-11 | ERA SWEEP 2015
 team-aquas-poochyena-double-crisis-reverse-holo-16 | ERA SWEEP 2015
@@ -3397,7 +3397,7 @@ dustox-japanese-emerald-break-1st-edition-8 | ERA SWEEP 2015
 trevenant-ex-primal-clash-145 | ERA SWEEP 2015
 swellow-japanese-emerald-break-1st-edition-58 | ERA SWEEP 2015
 treecko-japanese-card-game-m-master-deck-speed-style-build-box-1 | ERA SWEEP 2015
-team-aquas-poochyena-japanese-concept-pack-magma-vs-aqua-double-crisis-1st-edition-16 | ERA SWEEP 2015
+team-aquas-poochyena-japanese-double-crisis-1st-edition-16 | ERA SWEEP 2015
 chesnaught-break-japanese-red-flash-1st-edition-6 | ERA SWEEP 2015
 togekiss-roaring-skies-holo-46 | ERA SWEEP 2015
 rhydon-japanese-break-promo-113 | ERA SWEEP 2015
@@ -3424,8 +3424,8 @@ togepi-japanese-emerald-break-36 | ERA SWEEP 2015
 mewtwo-ex-battle-arena-decks-vs-darkrai-54 | ERA SWEEP 2015
 m-glalie-ex-japanese-blue-shock-1st-edition-15 | ERA SWEEP 2015
 xerneas-japanese-8-blue-shock-first-44 | ERA SWEEP 2015
-team-magmas-aron-japanese-concept-pack-magma-vs-aqua-double-crisis-1st-edition-12 | ERA SWEEP 2015
-team-aquas-mightyena-japanese-concept-pack-magma-vs-aqua-double-crisis-1st-edition-18 | ERA SWEEP 2015
+team-magmas-aron-japanese-double-crisis-1st-edition-12 | ERA SWEEP 2015
+team-aquas-mightyena-japanese-double-crisis-1st-edition-18 | ERA SWEEP 2015
 palkia-ex-japanese-golduck-break-combo-deck-7 | ERA SWEEP 2015
 unfezant-japanese-emerald-break-1st-edition-67 | ERA SWEEP 2015
 hoopa-ex-japanese-bandit-ring-1st-edition-36 | ERA SWEEP 2015
@@ -3438,11 +3438,11 @@ vivillon-breakthrough-cosmos-15 | ERA SWEEP 2015
 braixen-japanese-concept-pack-legendary-shine-collection-1st-edition-4 | ERA SWEEP 2015
 pikachu-breakthrough-48 | ERA SWEEP 2015
 marowak-break-japanese-red-flash-1st-edition-36 | ERA SWEEP 2015
-team-magmas-camerupt-japanese-concept-pack-magma-vs-aqua-double-crisis-1st-edition-2 | ERA SWEEP 2015
+team-magmas-camerupt-japanese-double-crisis-1st-edition-2 | ERA SWEEP 2015
 zapdos-japanese-emerald-break-21 | ERA SWEEP 2015
 bellossom-japanese-bandit-ring-1st-edition-4 | ERA SWEEP 2015
 aegislash-japanese-rage-of-broken-heavens-1st-edition-43 | ERA SWEEP 2015
-team-magmas-lairon-japanese-concept-pack-magma-vs-aqua-double-crisis-1st-edition-13 | ERA SWEEP 2015
+team-magmas-lairon-japanese-double-crisis-1st-edition-13 | ERA SWEEP 2015
 5-of-clubs-playing-cards | ERA SWEEP 2015
 teddiursa-japanese-blue-shock-1st-edition-51 | ERA SWEEP 2015
 porygon-japanese-bandit-ring-xy7-1st-edition-64 | ERA SWEEP 2015
@@ -3452,7 +3452,7 @@ vespiquen-ex-ancient-origins-11 | ERA SWEEP 2015
 tyranitar-spirit-link-japanese-bandit-ring-1st-edition-75 | ERA SWEEP 2015
 raticate-break-japanese-rage-of-broken-heavens-xy9-1st-edition-66 | ERA SWEEP 2015
 hippopotas-japanese-concept-pack-legendary-shine-collection-1st-edition-13 | ERA SWEEP 2015
-team-magmas-secret-base-japanese-concept-pack-magma-vs-aqua-double-crisis-1st-edition-32 | ERA SWEEP 2015
+team-magmas-secret-base-japanese-double-crisis-1st-edition-32 | ERA SWEEP 2015
 eevee-japanese-bandit-ring-1st-edition-63 | ERA SWEEP 2015
 mawile-ex-double-mega-break-set-185 | ERA SWEEP 2015
 meganium-japanese-rage-of-broken-heavens-1st-edition-holo-3 | ERA SWEEP 2015

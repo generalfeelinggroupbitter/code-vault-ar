@@ -1,11 +1,11 @@
 {
- "id": "team-magmas-poochyena-japanese-concept-pack-magma-vs-aqua-double-crisis-1st-edition-17",
- "name": "2015 Pokémon XY Concept Pack Magma Team Vs Aqua Team Double Crisis 1st Edition Japanese Team Magma's Poochyena #017",
+ "id": "team-magmas-zangoose-japanese-double-crisis-1st-edition-22",
+ "name": "2015 Pokémon XY Concept Pack Magma Team Vs Aqua Team Double Crisis 1st Edition Japanese Team Magma's Zangoose #022",
  "game": "pokemon",
  "match": [
-  "TEAM MAGMAS POOCHYENA",
+  "TEAM MAGMAS ZANGOOSE",
   "CONCEPT PACK MAGMA VS AQUA DOUBLE CRISIS",
-  "17"
+  "22"
  ],
  "not": [],
  "lang": "ja",
@@ -14,29 +14,29 @@
  "certs": {},
  "sales": [
   {
-   "d": "2026-10-28",
+   "d": "2026-11-10",
    "g": "PSA 10",
-   "usd": 136,
+   "usd": 133,
    "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-10-12",
+   "d": "2026-10-08",
    "g": "PSA 10",
-   "usd": 115,
+   "usd": 199,
    "v": "Alt-reported eBay (best offer)"
   },
   {
-   "d": "2026-10-12",
+   "d": "2026-10-06",
    "g": "PSA 10",
-   "usd": 143,
-   "v": "Alt-reported eBay (auction)"
+   "usd": 120,
+   "v": "Alt-reported eBay (best offer)"
   }
  ],
  "searched": [
   "Alt"
  ],
  "sources": [
-  "https://alt.xyz/itm/93ccb058-e168-47d9-a026-817c5694a77d/sold"
+  "https://alt.xyz/itm/4454d198-ece9-4a89-9c53-eeb8848408af/sold"
  ],
  "note": "Era sweep 2015 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
  "asOf": "2026-12-20"

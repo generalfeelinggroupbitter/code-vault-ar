@@ -1,11 +1,11 @@
 {
- "id": "team-magmas-secret-base-japanese-concept-pack-magma-vs-aqua-double-crisis-1st-edition-32",
- "name": "2015 Pokémon XY Concept Pack Magma Team Vs Aqua Team Double Crisis 1st Edition Japanese Team Magma's Secret Base #032",
+ "id": "team-magmas-lairon-japanese-double-crisis-1st-edition-13",
+ "name": "2015 Pokémon XY Concept Pack Magma Team Vs Aqua Team Double Crisis 1st Edition Japanese Team Magma's Lairon #013",
  "game": "pokemon",
  "match": [
-  "TEAM MAGMAS SECRET BASE",
+  "TEAM MAGMAS LAIRON",
   "CONCEPT PACK MAGMA VS AQUA DOUBLE CRISIS",
-  "32"
+  "13"
  ],
  "not": [],
  "lang": "ja",
@@ -14,15 +14,15 @@
  "certs": {},
  "sales": [
   {
-   "d": "2026-10-12",
+   "d": "2026-10-18",
    "g": "PSA 10",
-   "usd": 77,
+   "usd": 76,
    "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-10-12",
+   "d": "2026-10-04",
    "g": "PSA 10",
-   "usd": 77,
+   "usd": 84,
    "v": "Alt-reported eBay (auction)"
   }
  ],
@@ -30,7 +30,7 @@
   "Alt"
  ],
  "sources": [
-  "https://alt.xyz/itm/80c49b90-0a1a-443b-849e-abb86ce2ea9a/sold"
+  "https://alt.xyz/itm/50cf9f69-d6cd-4207-b2f5-6d09243dcaf8/sold"
  ],
  "note": "Era sweep 2015 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
  "asOf": "2026-12-20"
