@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 411201 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 411267 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -74446,12 +74446,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 3 sales, newest 2023-08-26 at $60
 
 ## 2011 Pokémon Black & White Emboar #19
-`emboar-19` · checked 2026-12-20 · https://alt.xyz/itm/42a8cf7e-371f-40d9-b974-9d0170ca7f8a/sold
+`emboar-19` · checked 2026-12-20 · https://alt.xyz/itm/42a8cf7e-371f-40d9-b974-9d0170ca7f8a/sold, https://alt.xyz/itm/a4bebcdf-13b6-42c1-b59e-dac228f89c40/sold
 
-- **PSA 9**: 5 sales, newest 2026-11-01 at $355
-- **PSA 8**: 2 sales, newest 2026-11-29 at $150
+- **PSA 10**: 15 sales, newest 2026-08-01 at $1,426
+- **PSA 9**: 16 sales, newest 2026-11-01 at $359
+- **PSA 8**: 6 sales, newest 2026-11-29 at $150
 - **PSA 7**: 1 sale, newest 2026-11-15 at $65
-- **CGC 10**: 2 sales, newest 2026-11-01 at $151
+- **CGC 10**: 3 sales, newest 2026-11-01 at $208
+- **CGC 9.5**: 1 sale, newest 2025-10-05 at $14
+- **CGC 9**: 16 sales, newest 2026-12-13 at $23
+- **CGC 8.5**: 4 sales, newest 2026-11-01 at $4
+- **CGC 8**: 3 sales, newest 2026-11-08 at $33
+- **CGC Authentic**: 1 sale, newest 2026-05-27 at $5
+- **CGC Pristine 10**: 5 sales, newest 2026-06-14 at $119
 
 ## 2011 Pokémon Black & White Emerging Powers Thundurus #35
 `thundurus-emerging-powers-35` · checked 2026-12-20 · https://alt.xyz/itm/f23fa762-5790-4744-8c5f-3ccf6fbf4d35/sold, https://alt.xyz/itm/0d2c65bb-75ce-4207-adf9-b6ad42a2a215/sold
@@ -77440,10 +77447,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8.5**: 1 sale, newest 2026-11-02 at $213
 
 ## 2011 Pokémon German Heartgold & Soulsilver Triumphant Yanmega-Holo #98
-`yanmega-holo-german-triumphant-holo-98` · checked 2026-12-20 · https://alt.xyz/itm/6e391a2c-de7c-43d8-a1b2-e126a28536fe/sold
+`yanmega-holo-german-triumphant-holo-98` · checked 2026-12-20 · https://alt.xyz/itm/6e391a2c-de7c-43d8-a1b2-e126a28536fe/sold, https://alt.xyz/itm/7cbb6f2b-b62c-4e96-b9e5-eebe1f683b65/sold
 
-- **PSA 9**: 1 sale, newest 2026-11-01 at $356
-- **PSA 8**: 1 sale, newest 2026-10-25 at $169
+- **PSA 9**: 4 sales, newest 2026-11-01 at $356
+- **PSA 8**: 3 sales, newest 2026-10-25 at $169
 
 ## 2011 Pokémon Hail Blizzard 1st Edition Japanese Chandelure #57
 `chandelure-japanese-hail-blizzard-1st-edition-57` · checked 2026-12-20 · https://alt.xyz/itm/9dbbc492-1a26-4558-b84d-b1ade3412773/sold, https://alt.xyz/itm/33079d10-82cf-404a-b589-5b9bef91c5fc/sold

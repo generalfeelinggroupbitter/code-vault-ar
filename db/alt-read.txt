@@ -10771,3 +10771,5 @@ tropical-beach-star-spanish-promo-bw28 | ONEREAD-DONE | 2026-12-20 | replaced 2 
 tornadus-ex-japanese-dark-rush-1st-edition-73 | ONEREAD-DONE | 2026-12-20 | replaced 9 sales (last 12 months + Alt's span per grade) with 43 from Alt; pop 22 grades
 lilligant-japanese-promo-62 | ONEREAD-DONE | 2026-12-20 | replaced 2 sales (last 12 months + Alt's span per grade) with 14 from Alt; pop 9 grades
 meowth-japanese-promo-105 | ONEREAD-DONE | 2026-12-20 | replaced 8 sales (last 12 months + Alt's span per grade) with 36 from Alt; pop 16 grades
+emboar-19 | ONEREAD-DONE | 2026-12-20 | replaced 10 sales (last 12 months + Alt's span per grade) with 71 from Alt; pop 15 grades
+yanmega-holo-german-triumphant-holo-98 | ONEREAD-DONE | 2026-12-20 | replaced 2 sales (last 12 months + Alt's span per grade) with 7 from Alt; pop 3 grades
