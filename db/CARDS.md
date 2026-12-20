@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 408673 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 408701 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -74073,10 +74073,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 2 sales, newest 2026-12-05 at $123
 
 ## 2011 Black & White Promos Japanese Battle Gift Set: Thundurus Vs Tornadus Zekrom #111
-`zekrom-japanese-promo-111` · checked 2026-12-20 · https://alt.xyz/itm/7022fa6f-fcea-49fe-a08e-8c1c38b116f6/sold
+`zekrom-japanese-promo-111` · checked 2026-12-20 · https://alt.xyz/itm/7022fa6f-fcea-49fe-a08e-8c1c38b116f6/sold, https://alt.xyz/itm/dd9e3692-b6c0-4cc4-a0c0-508ba07f89e9/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-18 at $915
-- **CGC 10**: 1 sale, newest 2026-12-05 at $120
+- **PSA 10**: 10 sales, newest 2026-10-18 at $915
+- **PSA 9**: 7 sales, newest 2026-04-09 at $100
+- **PSA 8**: 1 sale, newest 2026-08-09 at $33
+- **PSA 7**: 2 sales, newest 2026-06-21 at $28
+- **PSA 5**: 1 sale, newest 2026-04-14 at $13
+- **CGC 10**: 3 sales, newest 2026-12-05 at $120
+- **CGC 9.5**: 2 sales, newest 2026-01-11 at $50
+- **CGC 9**: 1 sale, newest 2025-12-03 at $6
+- **CGC 7**: 1 sale, newest 2026-12-13 at $19
 
 ## 2011 Black & White Promos Japanese Battle Strength Campaign Lottery Terrakion #38
 `terrakion-japanese-promo-38` · checked 2026-12-20 · https://alt.xyz/itm/3fbd6de9-73e3-4b7e-bc6c-72134947b55b/sold, https://alt.xyz/itm/a867ff2d-0bd3-45a5-b4dc-2228da24f6ae/sold
@@ -77250,8 +77257,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-08-09 at $53
 
 ## 2011 Pokémon Italian Heartgold & Soulsilver Triumphant Gengar #94
-`gengar-italian-triumphant-94` · checked 2026-12-20 · https://alt.xyz/itm/b073b740-45a3-478d-bbb6-0a8cae2fdfcb/sold
+`gengar-italian-triumphant-94` · checked 2026-12-20 · https://alt.xyz/itm/b073b740-45a3-478d-bbb6-0a8cae2fdfcb/sold, https://alt.xyz/itm/345a5fe8-c0f4-4b55-a625-0fddd6bc4b9c/sold
 
+- **PSA 8**: 1 sale, newest 2026-07-04 at $720
+- **CGC 8.5**: 2 sales, newest 2024-05-23 at $106
 - **BGS 9**: 1 sale, newest 2026-11-01 at $1,306
 - **BGS 6**: 1 sale, newest 2026-11-16 at $142
 - **BGS 7**: 1 sale, newest 2026-11-16 at $318

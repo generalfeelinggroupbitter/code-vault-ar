@@ -10674,3 +10674,5 @@ fire-energy-call-of-legends-89 | ONEREAD-DONE | 2026-12-20 | replaced 3 sales (l
 landorus-promo-bw43 | ONEREAD-DONE | 2026-12-20 | replaced 7 sales (last 12 months + Alt's span per grade) with 44 from Alt; pop 24 grades
 chandelure-japanese-hail-blizzard-1st-edition-57 | ONEREAD-DONE | 2026-12-20 | replaced 5 sales (last 12 months + Alt's span per grade) with 34 from Alt; pop 15 grades
 eevee-call-of-legends-56 | ONEREAD-DONE | 2026-12-20 | replaced 3 sales (last 12 months + Alt's span per grade) with 44 from Alt; pop 26 grades
+zekrom-japanese-promo-111 | ONEREAD-DONE | 2026-12-20 | replaced 3 sales (last 12 months + Alt's span per grade) with 28 from Alt; pop 14 grades
+gengar-italian-triumphant-94 | ONEREAD-DONE | 2026-12-20 | replaced 3 sales (last 12 months + Alt's span per grade) with 6 from Alt; pop 21 grades
