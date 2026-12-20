@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 412454 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 412467 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -75040,10 +75040,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2025-09-24 at $80
 
 ## 2011 Pokémon Black and White Dark Explorers Stage 2 Blister Cracked Ice Holo Krokorok #64
-`krokorok-dark-explorers-stage-2-blister-cracked-ice-holo-64` · checked 2026-12-20 · https://alt.xyz/itm/e37022bc-fc1c-4d13-891b-2c7ce273e707/sold
+`krokorok-dark-explorers-stage-2-blister-cracked-ice-holo-64` · checked 2026-12-21 · https://alt.xyz/itm/e37022bc-fc1c-4d13-891b-2c7ce273e707/sold, https://alt.xyz/itm/9c4a5cd3-f665-452e-a0ea-ad37e5e074ab/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-05 at $150
-- **PSA 8**: 1 sale, newest 2026-10-18 at $50
+- **PSA 10**: 3 sales, newest 2026-09-06 at $1,170
+- **PSA 9**: 8 sales, newest 2026-10-29 at $99
+- **PSA 8**: 2 sales, newest 2026-10-18 at $50
+- **PSA 6**: 1 sale, newest 2026-08-26 at $35
+- **CGC 10**: 1 sale, newest 2026-09-13 at $120
 
 ## 2011 Pokémon Black and White Dark Rush Japanese 1st Edition Archeops #75
 `archeops-japanese-dark-rush-1st-edition-75` · checked 2026-12-20 · https://alt.xyz/itm/261aa409-dfa1-4404-937f-1ef6659d4961/sold, https://alt.xyz/itm/416246ab-f7a0-4755-a25d-20cfcf4083c0/sold

@@ -10825,3 +10825,4 @@ glaceon-japanese-reshiram-ex-battle-strength-deck-6 | ONEREAD-DONE | 2026-12-21 
 axew-star-promo-bw16 | ONEREAD-DONE | 2026-12-21 | replaced 4 sales (last 12 months + Alt's span per grade) with 23 from Alt; pop 13 grades
 slowpoke-japanese-dark-rush-1st-edition-16 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 21 from Alt; pop 5 grades
 virizion-legends-of-justice-box-promo-bw70 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 21 from Alt; pop 16 grades
+krokorok-dark-explorers-stage-2-blister-cracked-ice-holo-64 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 15 from Alt; pop 10 grades
