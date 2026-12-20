@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 403539 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 403627 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -74443,17 +74443,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 1 sale, newest 2026-11-06 at $50
 
 ## 2011 Pokémon Black and White Black Star Promo Holo Glaceon #BW90
-`glaceon-star-promo-holo-bw90` · checked 2026-12-20 · https://alt.xyz/itm/1e3af2b0-36c9-4d93-8a7b-2d166e8c07f5/sold
+`glaceon-star-promo-holo-bw90` · checked 2026-12-20 · https://alt.xyz/itm/1e3af2b0-36c9-4d93-8a7b-2d166e8c07f5/sold, https://alt.xyz/itm/c8f5c231-2952-4d3c-bdcc-b212390bd276/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-11 at $48,000
-- **PSA 9**: 8 sales, newest 2026-11-22 at $324
-- **PSA 8**: 7 sales, newest 2026-12-14 at $300
-- **PSA 7**: 8 sales, newest 2026-12-05 at $122
-- **PSA 6**: 7 sales, newest 2026-11-23 at $122
-- **PSA 5**: 2 sales, newest 2026-12-16 at $57
-- **PSA 4**: 1 sale, newest 2026-10-21 at $80
+- **PSA 10**: 7 sales, newest 2026-10-11 at $48,000
+- **PSA 9**: 16 sales, newest 2026-11-22 at $750
+- **PSA 8**: 16 sales, newest 2026-12-14 at $300
+- **PSA 7**: 15 sales, newest 2026-12-05 at $122
+- **PSA 6**: 14 sales, newest 2026-11-23 at $122
+- **PSA 5**: 7 sales, newest 2026-12-16 at $57
+- **PSA 4**: 3 sales, newest 2026-10-21 at $80
+- **PSA 3**: 3 sales, newest 2025-01-30 at $27
+- **PSA 2**: 2 sales, newest 2026-11-29 at $47
 - **PSA 1**: 1 sale, newest 2026-11-27 at $118
-- **BGS 8.5**: 1 sale, newest 2026-10-05 at $320
+- **BGS 9**: 3 sales, newest 2026-08-09 at $184
+- **BGS 8.5**: 3 sales, newest 2026-10-05 at $320
+- **BGS 8**: 1 sale, newest 2026-05-06 at $60
 - **PSA 8.5**: 1 sale, newest 2026-10-03 at $127
 
 ## 2011 Pokémon Black and White Black Star Promo Holo Mew #BW98
@@ -75972,12 +75976,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-12-09 at $457
 
 ## 2011 Pokémon Call of Legends Reverse Holo Dialga #3
-`dialga-call-of-legends-reverse-holo-3` · checked 2026-12-20 · https://alt.xyz/itm/9a123a12-029d-4e3b-aebb-7dd8f0a620fd/sold
+`dialga-call-of-legends-reverse-holo-3` · checked 2026-12-20 · https://alt.xyz/itm/9a123a12-029d-4e3b-aebb-7dd8f0a620fd/sold, https://alt.xyz/itm/7efbee50-2dfa-466c-af7a-b1f81a2bc6f2/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-11 at $43,200
-- **PSA 9**: 2 sales, newest 2026-11-04 at $529
+- **PSA 10**: 6 sales, newest 2026-10-11 at $43,200
+- **PSA 9**: 10 sales, newest 2026-11-04 at $529
+- **PSA 8**: 9 sales, newest 2026-08-26 at $60
+- **PSA 7**: 2 sales, newest 2026-09-02 at $35
 - **PSA 1**: 1 sale, newest 2026-10-23 at $85
+- **CGC 10**: 1 sale, newest 2026-02-16 at $189
 - **CGC 9.5**: 1 sale, newest 2026-11-19 at $425
+- **CGC 9**: 2 sales, newest 2026-08-30 at $59
+- **CGC 8.5**: 1 sale, newest 2026-08-30 at $49
+- **CGC 8**: 4 sales, newest 2026-09-19 at $65
+- **CGC 7.5**: 1 sale, newest 2024-08-04 at $10
 
 ## 2011 Pokémon Call of Legends Reverse Holo Donphan #42
 `donphan-call-of-legends-reverse-holo-42` · checked 2026-12-20 · https://alt.xyz/itm/ee46f9db-b18a-497f-8bbc-2d900808e058/sold

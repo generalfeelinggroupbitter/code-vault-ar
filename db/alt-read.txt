@@ -10557,3 +10557,5 @@ palkia-call-of-legends-holo-19 | ONEREAD-DONE | 2026-12-20 | replaced 17 sales (
 flareon-sylveon-collection-star-promo-bw88 | ONEREAD-DONE | 2026-12-20 | replaced 46 sales (last 12 months + Alt's span per grade) with 124 from Alt; pop 31 grades
 vaporeon-sylveon-collection-star-promo-bw89 | ONEREAD-DONE | 2026-12-20 | replaced 49 sales (last 12 months + Alt's span per grade) with 118 from Alt; pop 32 grades
 leafeon-star-sylveon-collection-promo-holo-bw87 | ONEREAD-DONE | 2026-12-20 | replaced 37 sales (last 12 months + Alt's span per grade) with 88 from Alt; pop 18 grades
+glaceon-star-promo-holo-bw90 | ONEREAD-DONE | 2026-12-20 | replaced 37 sales (last 12 months + Alt's span per grade) with 92 from Alt; pop 20 grades
+dialga-call-of-legends-reverse-holo-3 | ONEREAD-DONE | 2026-12-20 | replaced 5 sales (last 12 months + Alt's span per grade) with 38 from Alt; pop 16 grades
