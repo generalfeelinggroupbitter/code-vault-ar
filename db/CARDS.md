@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 409951 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 410029 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -74872,9 +74872,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-10-18 at $50
 
 ## 2011 Pokémon Black and White Dark Rush Japanese 1st Edition Archeops #75
-`archeops-japanese-dark-rush-1st-edition-75` · checked 2026-12-20 · https://alt.xyz/itm/261aa409-dfa1-4404-937f-1ef6659d4961/sold
+`archeops-japanese-dark-rush-1st-edition-75` · checked 2026-12-20 · https://alt.xyz/itm/261aa409-dfa1-4404-937f-1ef6659d4961/sold, https://alt.xyz/itm/416246ab-f7a0-4755-a25d-20cfcf4083c0/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-17 at $535
+- **PSA 10**: 16 sales, newest 2026-12-17 at $535
+- **PSA 9**: 11 sales, newest 2026-09-11 at $280
+- **PSA 8**: 3 sales, newest 2024-09-29 at $80
+- **PSA 7**: 6 sales, newest 2026-05-24 at $125
+- **PSA 3**: 2 sales, newest 2026-06-18 at $81
+- **PSA 1**: 1 sale, newest 2026-09-04 at $127
+- **CGC 10**: 1 sale, newest 2025-10-23 at $250
+- **CGC 9**: 2 sales, newest 2026-07-12 at $138
+- **CGC 1**: 1 sale, newest 2026-11-01 at $34
+- **CGC Pristine 10**: 2 sales, newest 2026-12-17 at $1,691
 
 ## 2011 Pokémon Black and White Dark Rush Japanese 1st Edition Blissey #057
 `blissey-japanese-dark-rush-1st-edition-57` · checked 2026-12-20 · https://alt.xyz/itm/543c2a0d-9bd1-4336-8711-07294d99f329/sold
@@ -74969,11 +74978,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 2 sales, newest 2026-12-03 at $112
 
 ## 2011 Pokémon Black and White Hail Blizzard Japanese 1st Edition Holo Lucario #034
-`lucario-japanese-hail-blizzard-1st-edition-holo-34` · checked 2026-12-20 · https://alt.xyz/itm/2aabcee8-6b70-4ec5-84b8-a7589d0ce2a6/sold
+`lucario-japanese-hail-blizzard-1st-edition-holo-34` · checked 2026-12-20 · https://alt.xyz/itm/2aabcee8-6b70-4ec5-84b8-a7589d0ce2a6/sold, https://alt.xyz/itm/2046e907-77e2-4fe2-9745-fc23d069e6c1/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-22 at $630
-- **PSA 9**: 4 sales, newest 2026-12-07 at $99
-- **CGC 10**: 3 sales, newest 2026-12-03 at $99
+- **PSA 10**: 16 sales, newest 2026-11-22 at $630
+- **PSA 9**: 14 sales, newest 2026-12-07 at $99
+- **PSA 8**: 1 sale, newest 2023-07-11 at $21
+- **PSA 7**: 1 sale, newest 2025-08-26 at $35
+- **PSA 6**: 1 sale, newest 2026-08-12 at $14
+- **CGC 10**: 7 sales, newest 2026-12-03 at $99
+- **CGC 8**: 1 sale, newest 2026-10-25 at $13
+- **CGC 6**: 1 sale, newest 2026-09-20 at $10
+- **CGC 7.5**: 1 sale, newest 2026-09-20 at $10
+- **CGC Authentic**: 1 sale, newest 2026-11-25 at $14
+- **CGC Pristine 10**: 2 sales, newest 2026-12-15 at $250
 
 ## 2011 Pokémon Black and White Holo Cracked Ice Sandile #63
 `sandile-cracked-ice-holo-63` · checked 2026-12-20 · https://alt.xyz/itm/d366fe76-a5fd-46bf-9cdc-d899cb521bc9/sold, https://alt.xyz/itm/1862d495-c54e-4c1b-9121-9b35d4235922/sold

@@ -10716,3 +10716,5 @@ clefable-call-of-legends-reverse-holo-1 | ONEREAD-DONE | 2026-12-20 | replaced 3
 ho-oh-call-of-legends-reverse-holo-9 | ONEREAD-DONE | 2026-12-20 | replaced 9 sales (last 12 months + Alt's span per grade) with 72 from Alt; pop 26 grades
 landorus-japanese-promo-112 | ONEREAD-DONE | 2026-12-20 | replaced 7 sales (last 12 months + Alt's span per grade) with 40 from Alt; pop 20 grades
 reshiram-japanese-promo-110 | ONEREAD-DONE | 2026-12-20 | replaced 4 sales (last 12 months + Alt's span per grade) with 31 from Alt; pop 14 grades
+lucario-japanese-hail-blizzard-1st-edition-holo-34 | ONEREAD-DONE | 2026-12-20 | replaced 10 sales (last 12 months + Alt's span per grade) with 46 from Alt; pop 19 grades
+archeops-japanese-dark-rush-1st-edition-75 | ONEREAD-DONE | 2026-12-20 | replaced 3 sales (last 12 months + Alt's span per grade) with 45 from Alt; pop 20 grades
