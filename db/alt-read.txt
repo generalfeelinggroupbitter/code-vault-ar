@@ -10934,3 +10934,5 @@ venusaur-dark-explorers-reverse-holo-3 | ONEREAD-DONE | 2026-12-21 | replaced 2 
 kyogre-ex-dark-explorers-104 | ONEREAD-DONE | 2026-12-21 | replaced 33 sales (last 12 months + Alt's span per grade) with 101 from Alt; pop 28 grades
 cresselia-ex-boundaries-crossed-holo-67 | ONEREAD-DONE | 2026-12-21 | replaced 9 sales (last 12 months + Alt's span per grade) with 35 from Alt; pop 18 grades
 umbreon-japanese-promo-188 | ONEREAD-DONE | 2026-12-21 | replaced 17 sales (last 12 months + Alt's span per grade) with 63 from Alt; pop 27 grades
+rayquaza-ex-japanese-dragon-blade-1st-edition-53 | ONEREAD-DONE | 2026-12-21 | replaced 42 sales (last 12 months + Alt's span per grade) with 112 from Alt; pop 31 grades
+victini-ex-plasma-storm-holo-131 | ONEREAD-DONE | 2026-12-21 | replaced 32 sales (last 12 months + Alt's span per grade) with 80 from Alt; pop 29 grades

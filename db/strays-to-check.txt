@@ -1944,3 +1944,10 @@ kyogre-ex-dark-explorers-104 | PSA 6 | $47 | 2023-09-03 | Alt-reported PWCC/Fana
 kyogre-ex-dark-explorers-104 | PSA 5 | $20 | 2022-11-21 | Alt-reported eBay (auction) | grade median $250 | OPEN
 kyogre-ex-dark-explorers-104 | PSA 6 | $70 | 2021-09-28 | Alt-reported eBay (best offer) | grade median $288 | OPEN
 cresselia-ex-boundaries-crossed-holo-67 | PSA 9 | $10 | 2021-11-21 | Alt-reported eBay (auction) | grade median $57 | OPEN
+rayquaza-ex-japanese-dragon-blade-1st-edition-53 | PSA 6 | $100 | 2025-12-21 | Alt-reported eBay (auction) | grade median $480 | OPEN
+rayquaza-ex-japanese-dragon-blade-1st-edition-53 | PSA 5 | $50 | 2025-03-16 | Alt-reported eBay (best offer) | grade median $340 | OPEN
+rayquaza-ex-japanese-dragon-blade-1st-edition-53 | PSA 6 | $95 | 2024-12-29 | Alt-reported eBay (auction) | grade median $480 | OPEN
+victini-ex-plasma-storm-holo-131 | PSA 1 | $50 | 2025-11-06 | Alt-reported eBay (auction) | grade median $204 | OPEN
+victini-ex-plasma-storm-holo-131 | PSA 6 | $7 | 2024-08-30 | Alt-reported eBay (auction) | grade median $130 | OPEN
+victini-ex-plasma-storm-holo-131 | CGC 9 | $43 | 2024-07-28 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $305 | OPEN
+victini-ex-plasma-storm-holo-131 | CGC 9 | $21 | 2024-07-07 | Alt-reported eBay (auction) | grade median $305 | OPEN

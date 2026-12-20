@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 417152 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 417270 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -79991,19 +79991,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-11-28 at $55
 
 ## 2012 Pokémon Black and White Dragon Blade Japanese 1st Edition Rayquaza Ex #53
-`rayquaza-ex-japanese-dragon-blade-1st-edition-53` · checked 2026-12-20 · https://alt.xyz/itm/058ec227-83b7-4d47-bc7e-25dd16fb03d9/sold
+`rayquaza-ex-japanese-dragon-blade-1st-edition-53` · checked 2026-12-21 · https://alt.xyz/itm/058ec227-83b7-4d47-bc7e-25dd16fb03d9/sold, https://alt.xyz/itm/5833bae6-f17c-4be5-ad1d-5796dcb606e1/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-06 at $3,728
-- **PSA 9**: 6 sales, newest 2026-12-10 at $900
-- **PSA 8**: 4 sales, newest 2026-12-17 at $605
-- **PSA 7**: 3 sales, newest 2026-12-03 at $510
-- **PSA 6**: 1 sale, newest 2026-10-28 at $450
-- **PSA 5**: 1 sale, newest 2026-10-09 at $350
+- **PSA 10**: 15 sales, newest 2026-12-06 at $3,728
+- **PSA 9**: 11 sales, newest 2026-12-10 at $900
+- **PSA 8**: 16 sales, newest 2026-12-17 at $605
+- **PSA 7**: 12 sales, newest 2026-12-03 at $510
+- **PSA 6**: 8 sales, newest 2026-10-28 at $450
+- **PSA 5**: 5 sales, newest 2026-10-09 at $350
+- **PSA 4**: 5 sales, newest 2026-07-26 at $380
 - **PSA 3**: 3 sales, newest 2026-11-08 at $132
-- **PSA 1**: 5 sales, newest 2026-12-06 at $268
-- **CGC 10**: 1 sale, newest 2026-09-27 at $1,680
-- **BGS 9**: 1 sale, newest 2026-11-07 at $738
+- **PSA 2**: 2 sales, newest 2026-05-28 at $180
+- **PSA 1**: 16 sales, newest 2026-12-06 at $268
+- **CGC 10**: 3 sales, newest 2026-09-27 at $1,680
+- **CGC 9.5**: 1 sale, newest 2026-12-19 at $1,200
+- **CGC 8.5**: 2 sales, newest 2026-04-14 at $260
+- **CGC 8**: 1 sale, newest 2026-04-12 at $189
+- **BGS 9.5**: 1 sale, newest 2024-06-16 at $300
+- **BGS 9**: 2 sales, newest 2026-11-07 at $738
+- **BGS 8.5**: 1 sale, newest 2026-07-29 at $860
+- **BGS 8**: 2 sales, newest 2026-04-27 at $485
+- **CGC 3.5**: 1 sale, newest 2026-05-28 at $170
 - **CGC 4**: 1 sale, newest 2026-11-29 at $113
+- **CGC 5.5**: 1 sale, newest 2026-01-18 at $86
+- **CGC Pristine 10**: 3 sales, newest 2026-10-10 at $7,800
 
 ## 2012 Pokémon Black and White Dragon Blade Japanese 1st Edition Serperior #54
 `serperior-japanese-dragon-blade-1st-edition-54` · checked 2026-12-20 · https://alt.xyz/itm/9e580000-6f3d-43b4-b96c-a38cbb80a30b/sold
@@ -80822,18 +80833,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 4 sales, newest 2026-12-01 at $199
 
 ## 2012 Pokémon Black and White Plasma Storm Holo Victini Ex #131
-`victini-ex-plasma-storm-holo-131` · checked 2026-12-20 · https://alt.xyz/itm/1f212683-43c4-4296-8c72-b6ef92c36091/sold
+`victini-ex-plasma-storm-holo-131` · checked 2026-12-21 · https://alt.xyz/itm/1f212683-43c4-4296-8c72-b6ef92c36091/sold, https://alt.xyz/itm/5ee848a1-e231-4367-ab0f-7111c89da315/sold
 
-- **PSA 9**: 6 sales, newest 2026-11-19 at $1,620
-- **PSA 8**: 9 sales, newest 2026-12-04 at $330
-- **PSA 7**: 4 sales, newest 2026-10-25 at $680
-- **PSA 6**: 1 sale, newest 2026-10-02 at $200
+- **PSA 9**: 13 sales, newest 2026-11-19 at $1,620
+- **PSA 8**: 16 sales, newest 2026-12-04 at $330
+- **PSA 7**: 15 sales, newest 2026-10-25 at $680
+- **PSA 6**: 9 sales, newest 2026-10-02 at $200
+- **PSA 5**: 1 sale, newest 2026-01-18 at $47
 - **PSA 2**: 1 sale, newest 2026-10-14 at $71
-- **PSA 1**: 2 sales, newest 2026-10-31 at $206
-- **CGC 9**: 3 sales, newest 2026-12-16 at $400
+- **PSA 1**: 7 sales, newest 2026-10-31 at $206
+- **CGC 9**: 5 sales, newest 2026-12-16 at $400
 - **CGC 8.5**: 2 sales, newest 2026-11-12 at $203
-- **CGC 8**: 3 sales, newest 2026-11-16 at $158
+- **CGC 8**: 6 sales, newest 2026-11-16 at $158
+- **CGC 7**: 1 sale, newest 2026-10-04 at $360
 - **BGS 8**: 1 sale, newest 2026-09-28 at $265
+- **CGC 7.5**: 2 sales, newest 2025-10-24 at $95
+- **CGC Authentic**: 1 sale, newest 2026-09-06 at $41
 
 ## 2012 Pokémon Black and White Promo Dragon Vault Stamp Haxorus #16
 `haxorus-promo-16` · checked 2026-12-20 · https://alt.xyz/itm/66de4bd9-ac32-4e1e-9316-2c3ca9ac3c16/sold
