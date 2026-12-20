@@ -1753,3 +1753,5 @@ espeon-star-promo-bw92 | PSA 9 | $200 | 2025-07-20 | Alt-reported eBay (auction)
 espeon-star-promo-bw92 | PSA 10 | $1,125 | 2021-09-03 | Alt-reported eBay (auction) | grade median $24,504 | OPEN
 reuniclus-57 | PSA 8 | $3 | 2026-03-14 | Alt-reported eBay (auction) | grade median $18 | OPEN
 reuniclus-57 | PSA 8 | $2 | 2024-06-23 | Alt-reported eBay (auction) | grade median $18 | OPEN
+groudon-ex-japanese-hail-blizzard-1st-edition-54 | PSA 1 | $29 | 2023-12-10 | Alt-reported eBay (auction) | grade median $156 | OPEN
+serperior-holo-5 | PSA 9 | $6 | 2023-12-31 | Alt-reported eBay (auction) | grade median $41 | OPEN

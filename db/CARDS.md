@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 407107 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 407225 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -74978,12 +74978,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2025-12-21 at $154
 
 ## 2011 Pokémon Black and White Holo Serperior #5
-`serperior-holo-5` · checked 2026-12-20 · https://alt.xyz/itm/3dcf6453-2ba5-40d6-994a-271e3a72d7f7/sold
+`serperior-holo-5` · checked 2026-12-20 · https://alt.xyz/itm/3dcf6453-2ba5-40d6-994a-271e3a72d7f7/sold, https://alt.xyz/itm/81d7afb5-cd97-407c-be66-07749e8bb106/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-29 at $2,640
-- **PSA 9**: 4 sales, newest 2026-11-29 at $315
-- **PSA 8**: 4 sales, newest 2026-11-29 at $120
+- **PSA 10**: 14 sales, newest 2026-10-29 at $2,640
+- **PSA 9**: 16 sales, newest 2026-11-29 at $315
+- **PSA 8**: 10 sales, newest 2026-11-29 at $123
+- **PSA 7**: 1 sale, newest 2026-08-27 at $22
+- **PSA 6**: 2 sales, newest 2023-12-04 at $6
 - **CGC 10**: 1 sale, newest 2026-11-01 at $151
+- **CGC 9.5**: 1 sale, newest 2025-10-05 at $16
+- **CGC 9**: 14 sales, newest 2026-11-01 at $22
+- **CGC 8.5**: 5 sales, newest 2026-10-08 at $15
+- **BGS 9.5**: 1 sale, newest 2021-04-16 at $95
+- **CGC 5**: 2 sales, newest 2026-09-22 at $16
+- **CGC Pristine 10**: 4 sales, newest 2026-06-14 at $153
 
 ## 2011 Pokémon Black and White Holo Serperior #6
 `serperior-holo-6` · checked 2026-12-20 · https://alt.xyz/itm/3de9f5c7-b2df-4efa-9fcc-dcc19be04b46/sold
@@ -76909,17 +76917,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9.5**: 1 sale, newest 2026-09-22 at $80
 
 ## 2011 Pokémon Hail Blizzard Japanese 1st Edition Groudon Ex #054
-`groudon-ex-japanese-hail-blizzard-1st-edition-54` · checked 2026-12-20 · https://alt.xyz/itm/2f58acfe-ea5a-4a0d-bfb9-84312e3b5430/sold
+`groudon-ex-japanese-hail-blizzard-1st-edition-54` · checked 2026-12-20 · https://alt.xyz/itm/2f58acfe-ea5a-4a0d-bfb9-84312e3b5430/sold, https://alt.xyz/itm/80914f33-db6d-47cc-8fbb-0d19bd03d58b/sold
 
-- **PSA 10**: 13 sales, newest 2026-12-13 at $2,370
-- **PSA 9**: 3 sales, newest 2026-11-27 at $725
-- **PSA 8**: 1 sale, newest 2026-10-20 at $475
-- **PSA 6**: 2 sales, newest 2026-12-06 at $215
-- **PSA 4**: 1 sale, newest 2026-11-08 at $195
-- **PSA 3**: 1 sale, newest 2026-10-31 at $199
-- **PSA 2**: 1 sale, newest 2026-12-08 at $72
-- **PSA 1**: 1 sale, newest 2026-10-30 at $250
+- **PSA 10**: 16 sales, newest 2026-12-13 at $2,370
+- **PSA 9**: 14 sales, newest 2026-11-27 at $725
+- **PSA 8**: 13 sales, newest 2026-10-20 at $475
+- **PSA 7**: 4 sales, newest 2026-07-11 at $200
+- **PSA 6**: 5 sales, newest 2026-12-06 at $215
+- **PSA 4**: 3 sales, newest 2026-11-08 at $195
+- **PSA 3**: 4 sales, newest 2026-10-31 at $199
+- **PSA 2**: 4 sales, newest 2026-12-08 at $72
+- **PSA 1**: 6 sales, newest 2026-10-30 at $250
+- **CGC 10**: 2 sales, newest 2025-06-24 at $600
+- **CGC 9**: 3 sales, newest 2026-09-13 at $468
+- **CGC 8**: 1 sale, newest 2025-10-05 at $204
+- **BGS 9.5**: 5 sales, newest 2025-02-08 at $476
 - **BGS 8.5**: 1 sale, newest 2026-11-03 at $184
+- **CGC 6**: 1 sale, newest 2026-08-24 at $175
+- **CGC 6.5**: 1 sale, newest 2025-07-27 at $160
 - **PSA 8.5**: 2 sales, newest 2026-12-13 at $455
 
 ## 2011 Pokémon Hail Blizzard Japanese 1st Edition Kyurem Ex #53
