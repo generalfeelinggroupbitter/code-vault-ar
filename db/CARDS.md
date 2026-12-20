@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 420376 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 420386 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -81128,12 +81128,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-09-06 at $41
 
 ## 2012 Pokémon Black and White Promo Dragon Vault Stamp Haxorus #16
-`haxorus-promo-16` · checked 2026-12-20 · https://alt.xyz/itm/66de4bd9-ac32-4e1e-9316-2c3ca9ac3c16/sold
+`haxorus-promo-16` · checked 2026-12-21 · https://alt.xyz/itm/66de4bd9-ac32-4e1e-9316-2c3ca9ac3c16/sold, https://alt.xyz/itm/f0c8f8e8-87a3-457f-9294-3af9931785e2/sold
 
-- **PSA 9**: 1 sale, newest 2026-09-29 at $1,950
-- **PSA 8**: 1 sale, newest 2026-11-07 at $172
-- **PSA 7**: 2 sales, newest 2026-11-04 at $204
-- **PSA 6**: 1 sale, newest 2026-10-08 at $53
+- **PSA 9**: 5 sales, newest 2026-09-29 at $1,950
+- **PSA 8**: 3 sales, newest 2026-11-07 at $172
+- **PSA 7**: 5 sales, newest 2026-11-04 at $204
+- **PSA 6**: 2 sales, newest 2026-10-08 at $53
 
 ## 2012 Pokémon Black and White Promo Dragons Exalted Prerelease Altaria #BW48
 `altaria-promo-prerelease-bw48` · checked 2026-12-20 · https://alt.xyz/itm/fb582e6a-505e-423d-8767-f15e0c619ef0/sold
