@@ -2049,3 +2049,6 @@ squirtle-boundaries-crossed-reverse-holo-29 | PSA 9 | $23 | 2025-04-19 | Alt-rep
 squirtle-boundaries-crossed-reverse-holo-29 | PSA 8 | $11 | 2024-10-04 | Alt-reported eBay (auction) | grade median $147 | OPEN
 squirtle-boundaries-crossed-reverse-holo-29 | PSA 8 | $23 | 2024-08-13 | Alt-reported eBay (auction) | grade median $147 | OPEN
 squirtle-boundaries-crossed-reverse-holo-29 | PSA 8 | $20 | 2024-02-12 | Alt-reported eBay (best offer) | grade median $147 | OPEN
+latias-dragon-vault-promo-9 | PSA 8 | $43 | 2025-09-09 | Alt-reported eBay (auction) | grade median $185 | OPEN
+latias-dragon-vault-promo-9 | PSA 7 | $30 | 2025-02-06 | Alt-reported eBay (auction) | grade median $149 | OPEN
+latias-dragon-vault-promo-9 | PSA 6 | $2 | 2022-01-29 | Alt-reported eBay (auction) | grade median $73 | OPEN

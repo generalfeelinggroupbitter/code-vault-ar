@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 422911 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 422986 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -81355,11 +81355,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 2 sales, newest 2026-10-08 at $53
 
 ## 2012 Pokémon Black and White Promo Dragons Exalted Prerelease Altaria #BW48
-`altaria-promo-prerelease-bw48` · checked 2026-12-20 · https://alt.xyz/itm/fb582e6a-505e-423d-8767-f15e0c619ef0/sold
+`altaria-promo-prerelease-bw48` · checked 2026-12-21 · https://alt.xyz/itm/fb582e6a-505e-423d-8767-f15e0c619ef0/sold, https://alt.xyz/itm/924a76fd-e201-4398-a544-e46c273e1fbd/sold
 
-- **PSA 9**: 1 sale, newest 2026-12-10 at $733
-- **PSA 8**: 1 sale, newest 2026-10-15 at $335
-- **CGC 8.5**: 2 sales, newest 2026-10-18 at $62
+- **PSA 10**: 7 sales, newest 2026-09-20 at $7,800
+- **PSA 9**: 8 sales, newest 2026-12-10 at $733
+- **PSA 8**: 8 sales, newest 2026-10-15 at $335
+- **PSA 7**: 5 sales, newest 2026-06-15 at $57
+- **CGC 10**: 3 sales, newest 2025-09-22 at $215
+- **CGC 9**: 5 sales, newest 2025-12-10 at $38
+- **CGC 8.5**: 4 sales, newest 2026-10-18 at $62
+- **CGC 8**: 2 sales, newest 2026-07-12 at $20
+- **CGC 7**: 1 sale, newest 2026-07-12 at $23
+- **CGC 6**: 1 sale, newest 2024-11-11 at $4
+- **CGC 6.5**: 2 sales, newest 2026-06-22 at $16
 
 ## 2012 Pokémon Black and White Promo Holo Kyurem #BW44
 `kyurem-promo-holo-bw44` · checked 2026-12-21 · https://alt.xyz/itm/9fb47c5e-9afd-4876-8a89-17da8e05e11d/sold, https://alt.xyz/itm/e3bf8e74-fde5-4201-9d2d-9a39eeade471/sold
@@ -83005,15 +83013,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 3 sales, newest 2026-11-29 at $25
 
 ## 2012 Pokémon TCG Black & White Dragon Vault Promos Latias #9
-`latias-dragon-vault-promo-9` · checked 2026-12-20 · https://alt.xyz/itm/95bcbf19-6632-4d57-82b7-b7e1bbb64179/sold
+`latias-dragon-vault-promo-9` · checked 2026-12-21 · https://alt.xyz/itm/95bcbf19-6632-4d57-82b7-b7e1bbb64179/sold, https://alt.xyz/itm/32b64aaa-d919-4cf3-b892-8473c398ae1a/sold
 
-- **PSA 8**: 6 sales, newest 2026-11-07 at $361
-- **PSA 7**: 3 sales, newest 2026-11-29 at $149
-- **PSA 6**: 1 sale, newest 2026-10-03 at $100
-- **PSA 1**: 1 sale, newest 2026-10-05 at $80
-- **CGC 8.5**: 1 sale, newest 2026-11-12 at $150
-- **CGC 8**: 2 sales, newest 2026-11-29 at $104
-- **CGC 7.5**: 1 sale, newest 2026-11-16 at $135
+- **PSA 9**: 9 sales, newest 2026-04-14 at $1,500
+- **PSA 8**: 15 sales, newest 2026-11-07 at $361
+- **PSA 7**: 7 sales, newest 2026-11-29 at $149
+- **PSA 6**: 3 sales, newest 2026-10-03 at $100
+- **PSA 5**: 2 sales, newest 2024-10-06 at $9
+- **PSA 1**: 2 sales, newest 2026-10-05 at $80
+- **CGC 8.5**: 3 sales, newest 2026-11-12 at $150
+- **CGC 8**: 3 sales, newest 2026-11-29 at $104
+- **CGC 7.5**: 3 sales, newest 2026-11-16 at $135
+- **CGC Authentic**: 1 sale, newest 2026-05-24 at $37
 
 ## 2012 Pokémon TCG Black & White Dragon Vault Promos Latios #10
 `latios-dragon-vault-promo-10` · checked 2026-12-20 · https://alt.xyz/itm/fa7dfeab-d93a-4633-a881-e4ed3c33fb0c/sold
