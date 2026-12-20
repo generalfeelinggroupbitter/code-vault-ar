@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 423948 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 423958 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -80948,10 +80948,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 6 sales, newest 2026-03-08 at $22
 
 ## 2012 Pokémon Black and White Next Destinies Holo Explosive Edge Theme Deck Reshiram #21
-`reshiram-next-destinies-holo-21` · checked 2026-12-20 · https://alt.xyz/itm/ca49e3d5-5b39-47c3-8029-e10b3a6006b8/sold
+`reshiram-next-destinies-holo-21` · checked 2026-12-21 · https://alt.xyz/itm/ca49e3d5-5b39-47c3-8029-e10b3a6006b8/sold, https://alt.xyz/itm/d068c889-c602-48e4-a9e1-0246beecd188/sold
 
-- **PSA 9**: 1 sale, newest 2026-12-07 at $520
-- **PSA 8**: 1 sale, newest 2026-10-08 at $50
+- **PSA 9**: 2 sales, newest 2026-12-07 at $520
+- **PSA 8**: 2 sales, newest 2026-10-08 at $50
+- **PSA 6**: 1 sale, newest 2026-09-11 at $16
+- **PSA 5**: 1 sale, newest 2024-06-29 at $7
+- **CGC 9**: 1 sale, newest 2026-12-13 at $23
+- **CGC 8**: 2 sales, newest 2026-10-14 at $26
+- **CGC Authentic**: 2 sales, newest 2026-09-17 at $5
 
 ## 2012 Pokémon Black and White Next Destinies Holo Lucario #64
 `lucario-next-destinies-holo-64` · checked 2026-12-21 · https://alt.xyz/itm/d841efc7-64da-4023-b13b-52d08cf13244/sold, https://alt.xyz/itm/5d7a736f-4015-40bc-acae-42ab7b737a48/sold
@@ -81187,9 +81192,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 1 sale, newest 2026-10-22 at $51
 
 ## 2012 Pokémon Black and White Next Destinies Reverse Holo Riolu #63
-`riolu-next-destinies-reverse-holo-63` · checked 2026-12-20 · https://alt.xyz/itm/37ef30f1-1c04-4e39-a28b-5480f02cf406/sold
+`riolu-next-destinies-reverse-holo-63` · checked 2026-12-21 · https://alt.xyz/itm/37ef30f1-1c04-4e39-a28b-5480f02cf406/sold, https://alt.xyz/itm/da7a680d-3df6-4bc4-9722-5a854f4c8120/sold
 
 - **CGC 10**: 2 sales, newest 2026-12-03 at $540
+- **CGC Authentic**: 1 sale, newest 2026-05-10 at $6
 
 ## 2012 Pokémon Black and White Next Destinies Staff Arcanine #12B
 `arcanine-next-destinies-staff-12` · checked 2026-12-21 · https://alt.xyz/itm/cb98b0d4-121b-406f-beef-ebdf8c22b5d7/sold, https://alt.xyz/itm/a2f3c28b-1873-445e-a2f5-f2513cd4249c/sold
