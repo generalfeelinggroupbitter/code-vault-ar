@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 415123 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 415243 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -78787,16 +78787,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 2 sales, newest 2026-12-13 at $405
 
 ## 2012 Dragons Exalted English Holo Krookodile #127
-`krookodile-dragons-exalted-holo-127` · checked 2026-12-20 · https://alt.xyz/itm/af290176-b856-4afe-bbae-322175fa2996/sold
+`krookodile-dragons-exalted-holo-127` · checked 2026-12-21 · https://alt.xyz/itm/af290176-b856-4afe-bbae-322175fa2996/sold, https://alt.xyz/itm/3794f9e8-ce34-476f-95f6-06df1d511f85/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-01 at $21,600
-- **PSA 9**: 5 sales, newest 2026-12-13 at $756
-- **PSA 8**: 5 sales, newest 2026-12-18 at $500
-- **PSA 7**: 3 sales, newest 2026-11-16 at $500
-- **PSA 6**: 3 sales, newest 2026-10-21 at $244
-- **CGC 9**: 1 sale, newest 2026-11-01 at $456
+- **PSA 10**: 6 sales, newest 2026-11-01 at $21,600
+- **PSA 9**: 15 sales, newest 2026-12-13 at $756
+- **PSA 8**: 16 sales, newest 2026-12-18 at $500
+- **PSA 7**: 15 sales, newest 2026-11-16 at $500
+- **PSA 6**: 10 sales, newest 2026-11-23 at $233
+- **PSA 5**: 2 sales, newest 2025-09-13 at $86
+- **PSA 4**: 2 sales, newest 2026-11-19 at $100
+- **PSA 3**: 1 sale, newest 2022-07-09 at $25
+- **PSA 2**: 1 sale, newest 2022-02-20 at $30
+- **CGC 9**: 3 sales, newest 2026-11-01 at $456
+- **CGC 8.5**: 2 sales, newest 2026-01-12 at $160
+- **CGC 8**: 1 sale, newest 2026-02-16 at $143
+- **BGS 8.5**: 1 sale, newest 2023-11-13 at $70
+- **BGS 8**: 1 sale, newest 2025-08-15 at $160
+- **BGS 4.5**: 1 sale, newest 2025-04-21 at $31
 - **CGC 2**: 1 sale, newest 2026-10-24 at $70
+- **CGC 6.5**: 1 sale, newest 2024-10-28 at $63
 - **CGC 7.5**: 1 sale, newest 2026-10-18 at $198
+- **PSA Authentic**: 1 sale, newest 2023-07-10 at $103
 
 ## 2012 Freeze Bolt - Bw6 (Blue) Japanese Golurk #64
 `golurk-japanese-freeze-bolt-bw6-blue-64` · checked 2026-12-20 · https://alt.xyz/itm/77fecdf9-0dbb-49ef-a9ed-4ecfd9f2c942/sold
@@ -79540,12 +79551,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 2 sales, newest 2026-10-05 at $148
 
 ## 2012 Pokémon Black and White Dark Explorers Holo Blaziken #17
-`blaziken-dark-explorers-holo-17` · checked 2026-12-20 · https://alt.xyz/itm/126ed95d-c2d0-46d9-9a79-02c884dd7bd1/sold
+`blaziken-dark-explorers-holo-17` · checked 2026-12-21 · https://alt.xyz/itm/126ed95d-c2d0-46d9-9a79-02c884dd7bd1/sold, https://alt.xyz/itm/8f5f78ff-6810-4c11-be46-5aedfe3227fe/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-15 at $17,400
-- **PSA 9**: 2 sales, newest 2026-10-11 at $248
-- **CGC 10**: 2 sales, newest 2026-12-13 at $200
-- **CGC 9**: 3 sales, newest 2026-11-01 at $150
+- **PSA 10**: 10 sales, newest 2026-11-15 at $17,400
+- **PSA 9**: 16 sales, newest 2026-10-11 at $248
+- **PSA 8**: 9 sales, newest 2026-11-29 at $46
+- **PSA 7**: 3 sales, newest 2026-07-12 at $14
+- **CGC 10**: 4 sales, newest 2026-12-13 at $200
+- **CGC 9.5**: 4 sales, newest 2026-08-19 at $60
+- **CGC 9**: 12 sales, newest 2026-11-01 at $150
+- **CGC 8.5**: 4 sales, newest 2026-12-13 at $23
+- **CGC 8**: 2 sales, newest 2025-05-14 at $10
+- **BGS 8.5**: 1 sale, newest 2024-07-04 at $17
+- **CGC 7.5**: 2 sales, newest 2025-11-24 at $25
+- **SGC 8.5**: 1 sale, newest 2026-12-15 at $20
 
 ## 2012 Pokémon Black and White Dark Explorers Holo Blissey #82
 `blissey-dark-explorers-holo-82` · checked 2026-12-20 · https://alt.xyz/itm/0a4fc967-8d78-4bb6-9b96-298822b3544e/sold

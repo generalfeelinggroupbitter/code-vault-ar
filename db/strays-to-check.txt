@@ -1898,3 +1898,6 @@ keldeo-ex-boundaries-crossed-holo-142 | PSA 6 | $18 | 2023-09-17 | Alt-reported 
 keldeo-ex-boundaries-crossed-holo-142 | PSA 6 | $16 | 2023-06-15 | Alt-reported eBay (auction) | grade median $86 | OPEN
 charizard-boundaries-crossed-holo-20 | PSA 3 | $5 | 2023-12-14 | Alt-reported eBay (auction) | grade median $20 | OPEN
 charizard-boundaries-crossed-holo-20 | CGC 8 | $11 | 2023-09-30 | Alt-reported eBay (auction) | grade median $50 | OPEN
+krookodile-dragons-exalted-holo-127 | PSA 6 | $31 | 2023-01-12 | Alt-reported eBay (auction) | grade median $141 | OPEN
+blaziken-dark-explorers-holo-17 | CGC 9 | $8 | 2025-10-16 | Alt-reported Alt (auction) | grade median $35 | OPEN
+blaziken-dark-explorers-holo-17 | PSA 9 | $16 | 2024-08-27 | Alt-reported eBay (auction) | grade median $80 | OPEN
