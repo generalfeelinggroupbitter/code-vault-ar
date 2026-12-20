@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 423958 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 424035 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -80634,9 +80634,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 4 sales, newest 2026-12-13 at $54
 
 ## 2012 Pokémon Black and White Dragon Vault Regional Championships Staff Shelgon #7
-`shelgon-dragon-vault-staff-7` · checked 2026-12-20 · https://alt.xyz/itm/aada087a-46a1-4e12-9c9c-fe2406208172/sold
+`shelgon-dragon-vault-staff-7` · checked 2026-12-21 · https://alt.xyz/itm/aada087a-46a1-4e12-9c9c-fe2406208172/sold, https://alt.xyz/itm/f797c53d-2bfa-4f95-876d-84cb30536254/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-24 at $520
+- **PSA 10**: 8 sales, newest 2026-02-16 at $1,500
+- **PSA 9**: 16 sales, newest 2026-10-24 at $520
+- **PSA 8**: 7 sales, newest 2026-09-06 at $20
+- **PSA 7**: 4 sales, newest 2026-08-15 at $19
+- **CGC 10**: 3 sales, newest 2026-06-25 at $210
+- **CGC 9**: 7 sales, newest 2026-09-07 at $150
 - **CGC 7.5**: 1 sale, newest 2026-10-25 at $86
 
 ## 2012 Pokémon Black and White Dragons Exalted Giratina Ex #92
@@ -81992,11 +81997,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 2 sales, newest 2025-11-16 at $31
 
 ## 2012 Pokémon Bw Hydreigon Half Deck Japanese Houndoom #006
-`houndoom-japanese-hydreigon-half-deck-6` · checked 2026-12-20 · https://alt.xyz/itm/176852d9-abda-45fb-8389-00b5b43277c2/sold
+`houndoom-japanese-hydreigon-half-deck-6` · checked 2026-12-21 · https://alt.xyz/itm/176852d9-abda-45fb-8389-00b5b43277c2/sold, https://alt.xyz/itm/9533a261-808c-461b-9a2d-3fbe86e8e674/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-05 at $341
-- **PSA 9**: 1 sale, newest 2026-10-11 at $104
+- **PSA 10**: 16 sales, newest 2026-12-05 at $341
+- **PSA 9**: 14 sales, newest 2026-10-11 at $104
+- **PSA 8**: 1 sale, newest 2024-06-09 at $13
+- **PSA 5**: 2 sales, newest 2026-10-11 at $49
 - **CGC 10**: 1 sale, newest 2026-09-25 at $180
+- **CGC 9**: 2 sales, newest 2026-10-18 at $30
+- **CGC 8**: 1 sale, newest 2026-03-22 at $10
+- **CGC 6**: 1 sale, newest 2025-02-13 at $12
+- **CGC 7.5**: 1 sale, newest 2026-03-22 at $10
 
 ## 2012 Pokémon Bw Hydreigon Half Deck Japanese Hydreigon #009
 `hydreigon-japanese-half-deck-9` · checked 2026-12-20 · https://alt.xyz/itm/d2a7407b-c239-4291-8d70-2d89dff7ef3d/sold

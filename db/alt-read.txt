@@ -11114,3 +11114,5 @@ flygon-japanese-freeze-bolt-1st-edition-44 | ONEREAD-DONE | 2026-12-21 | replace
 psyduck-japanese-cold-flare-1st-edition-15 | ONEREAD-DONE | 2026-12-21 | replaced 4 sales (last 12 months + Alt's span per grade) with 34 from Alt; pop 14 grades
 riolu-next-destinies-reverse-holo-63 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 3 from Alt; pop 4 grades
 reshiram-next-destinies-holo-21 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 11 from Alt; pop 14 grades
+shelgon-dragon-vault-staff-7 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 46 from Alt; pop 17 grades
+houndoom-japanese-hydreigon-half-deck-6 | ONEREAD-DONE | 2026-12-21 | replaced 6 sales (last 12 months + Alt's span per grade) with 39 from Alt; pop 13 grades
