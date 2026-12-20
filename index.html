@@ -437,7 +437,7 @@ img[src*="disco-"][src*="front"], img[src*="venusaur-8bit"][src*="front"] { filt
 /* no alignment pop-up while scanning: the bar only shows real results (the light button stays) */
 .realbar.guide { background: none !important; box-shadow: none !important; border-color: transparent !important; backdrop-filter: none !important; -webkit-backdrop-filter: none !important; pointer-events: none; }
 .realbar.guide .dot, .realbar.guide #realText { display: none; }
-.realbar.guide #torchBtn { pointer-events: auto; }
+.realbar.guide #torchBtn { pointer-events: auto; } .realbar.guide button { pointer-events: auto; }   /* 21 Dec 2026 (owner: "I can't click on the upload button for scans"): the see-through guide bar let taps fall through to the camera behind its Photo and Upload buttons */
 .rframe .lz { display: none; }
 
 /* home button on the camera views */
