@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 425206 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 425247 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -82391,10 +82391,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 5**: 1 sale, newest 2023-04-26 at $12
 
 ## 2012 Pokémon Dragon Blast 1st Edition Japanese Ampharos #21
-`ampharos-japanese-dragon-blast-1st-edition-21` · checked 2026-12-20 · https://alt.xyz/itm/179f4220-4cd9-43c7-a58e-6256c454744b/sold
+`ampharos-japanese-dragon-blast-1st-edition-21` · checked 2026-12-21 · https://alt.xyz/itm/179f4220-4cd9-43c7-a58e-6256c454744b/sold, https://alt.xyz/itm/6692234e-e49f-4495-a7b7-98e2f2b19be4/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-04 at $355
-- **PSA 9**: 1 sale, newest 2026-11-17 at $66
+- **PSA 10**: 15 sales, newest 2026-10-04 at $355
+- **PSA 9**: 11 sales, newest 2026-11-17 at $66
+- **PSA 8**: 2 sales, newest 2026-10-10 at $22
+- **CGC 9**: 3 sales, newest 2026-09-20 at $10
+- **CGC 6.5**: 1 sale, newest 2026-09-20 at $7
+- **CGC 7.5**: 1 sale, newest 2026-09-20 at $8
+- **CGC Pristine 10**: 1 sale, newest 2025-08-06 at $95
 
 ## 2012 Pokémon Dragon Blast 1st Edition Japanese Ninetales #10
 `ninetales-japanese-dragon-blast-1st-edition-10` · checked 2026-12-20 · https://alt.xyz/itm/0dd156df-83b5-410c-b7a9-19546f82e2ac/sold
@@ -83509,9 +83514,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-06-18 at $150
 
 ## 2012 Pokémon Thunder Knuckle 1st Edition Japanese Pachirisu #19
-`pachirisu-japanese-thunder-knuckle-1st-edition-19` · checked 2026-12-20 · https://alt.xyz/itm/0ff9e745-e73a-4dc9-bf64-324c2d700748/sold
+`pachirisu-japanese-thunder-knuckle-1st-edition-19` · checked 2026-12-21 · https://alt.xyz/itm/0ff9e745-e73a-4dc9-bf64-324c2d700748/sold, https://alt.xyz/itm/349d9846-9eb1-4aad-872e-ea738b30dca0/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-19 at $130
+- **PSA 10**: 5 sales, newest 2026-10-19 at $350
+- **PSA 9**: 3 sales, newest 2025-12-18 at $17
+- **CGC 10**: 3 sales, newest 2026-09-27 at $24
+- **CGC Authentic**: 1 sale, newest 2026-11-04 at $60
 
 ## 2012 Pokémon Thunder Knuckle 1st Edition Japanese Reshiram #8
 `reshiram-japanese-thunder-knuckle-1st-edition-8` · checked 2026-12-20 · https://alt.xyz/itm/10f8f41c-e70b-4fe1-b380-1971d034da2b/sold
