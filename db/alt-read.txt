@@ -10908,3 +10908,5 @@ full-art-rayquaza-ex-korean-star-promo-51 | ONEREAD-DONE | 2026-12-21 | replaced
 blissey-dark-explorers-holo-82 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 26 from Alt; pop 12 grades
 venusaur-dark-explorers-holo-3 | ONEREAD-DONE | 2026-12-21 | replaced 10 sales (last 12 months + Alt's span per grade) with 70 from Alt; pop 26 grades
 darkrai-japanese-team-plasma-battle-gift-set-5 | ONEREAD-DONE | 2026-12-21 | replaced 39 sales (last 12 months + Alt's span per grade) with 105 from Alt; pop 25 grades
+aggron-dragons-exalted-80 | ONEREAD-DONE | 2026-12-21 | replaced 4 sales (last 12 months + Alt's span per grade) with 37 from Alt; pop 15 grades
+empoleon-dark-explorers-holo-29 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 34 from Alt; pop 18 grades

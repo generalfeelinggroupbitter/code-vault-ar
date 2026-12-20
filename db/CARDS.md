@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 416055 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 416119 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -78998,10 +78998,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-12-08 at $180
 
 ## 2012 Pokémon Black & White Dragons Exalted Aggron #80
-`aggron-dragons-exalted-80` · checked 2026-12-20 · https://alt.xyz/itm/dc8ef970-2a8c-475a-99f1-ef6ff1babfb4/sold
+`aggron-dragons-exalted-80` · checked 2026-12-21 · https://alt.xyz/itm/dc8ef970-2a8c-475a-99f1-ef6ff1babfb4/sold, https://alt.xyz/itm/7cdaf179-313a-4551-ae46-18583f42055d/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-08 at $11,400
-- **PSA 9**: 3 sales, newest 2026-12-06 at $58
+- **PSA 10**: 13 sales, newest 2026-11-08 at $11,400
+- **PSA 9**: 11 sales, newest 2026-12-06 at $58
+- **PSA 8**: 3 sales, newest 2026-08-27 at $27
+- **CGC 10**: 2 sales, newest 2026-05-31 at $113
+- **CGC 8**: 1 sale, newest 2026-05-24 at $8
+- **BGS 9**: 3 sales, newest 2026-06-07 at $24
+- **CGC 7.5**: 2 sales, newest 2026-09-22 at $15
+- **CGC Authentic**: 2 sales, newest 2026-10-02 at $16
 
 ## 2012 Pokémon Black & White Dragons Exalted Altaria #84
 `altaria-dragons-exalted-84` · checked 2026-12-20 · https://alt.xyz/itm/0e37a531-8ce5-48f3-9870-1dd0aae38c00/sold
@@ -79641,10 +79647,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 8.5**: 1 sale, newest 2024-07-03 at $225
 
 ## 2012 Pokémon Black and White Dark Explorers Holo Empoleon #29
-`empoleon-dark-explorers-holo-29` · checked 2026-12-20 · https://alt.xyz/itm/e759a6f7-de75-4d46-97b0-a89b3e1f99e3/sold
+`empoleon-dark-explorers-holo-29` · checked 2026-12-21 · https://alt.xyz/itm/e759a6f7-de75-4d46-97b0-a89b3e1f99e3/sold, https://alt.xyz/itm/aaa0b9a0-3e3e-4b82-830b-8e762b534eb6/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-18 at $11,400
-- **PSA 9**: 2 sales, newest 2026-12-13 at $163
+- **PSA 10**: 5 sales, newest 2026-10-18 at $11,400
+- **PSA 9**: 9 sales, newest 2026-12-13 at $163
+- **PSA 8**: 8 sales, newest 2026-06-24 at $25
+- **PSA 7**: 4 sales, newest 2024-12-09 at $7
+- **PSA 6**: 2 sales, newest 2026-11-10 at $31
+- **CGC 9**: 3 sales, newest 2026-10-12 at $42
+- **CGC 8.5**: 2 sales, newest 2026-10-05 at $13
+- **CGC 8**: 1 sale, newest 2026-08-23 at $10
 
 ## 2012 Pokémon Black and White Dark Explorers Holo Tornadus Ex #108
 `tornadus-ex-dark-explorers-holo-108` · checked 2026-12-21 · https://alt.xyz/itm/43e1bd5c-69db-41f5-8ff5-7ada65bed044/sold, https://alt.xyz/itm/636955fc-f8c6-409d-b5e7-271ba9df72cf/sold
