@@ -10984,3 +10984,5 @@ zoroark-gx-next-destinies-holo-102 | ONEREAD-DONE | 2026-12-21 | replaced 18 sal
 eevee-japanese-promo-holo-189 | ONEREAD-DONE | 2026-12-21 | replaced 27 sales (last 12 months + Alt's span per grade) with 56 from Alt; pop 27 grades
 umbreon-japanese-thunder-knuckle-1st-edition-holo-31 | ONEREAD-DONE | 2026-12-21 | replaced 37 sales (last 12 months + Alt's span per grade) with 73 from Alt; pop 24 grades
 victini-ex-japanese-plasma-gale-71 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 23 from Alt; pop 12 grades
+snorlax-japanese-plasma-gale-bw7-55 | ONEREAD-DONE | 2026-12-21 | replaced 5 sales (last 12 months + Alt's span per grade) with 28 from Alt; pop 13 grades
+pikachu-japanese-national-pokedex-beginning-oshawott-half-deck-13 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 11 from Alt; pop 16 grades

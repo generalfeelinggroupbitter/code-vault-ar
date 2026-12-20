@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 419449 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 419480 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -78742,10 +78742,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-11-09 at $140
 
 ## 2012 Bw National Pokedex Beginning Oshawott Half Deck Japanese Pikachu #013
-`pikachu-japanese-national-pokedex-beginning-oshawott-half-deck-13` · checked 2026-12-20 · https://alt.xyz/itm/39220518-0286-4950-86f3-96cdfa14a64a/sold
+`pikachu-japanese-national-pokedex-beginning-oshawott-half-deck-13` · checked 2026-12-21 · https://alt.xyz/itm/39220518-0286-4950-86f3-96cdfa14a64a/sold, https://alt.xyz/itm/b1d6d712-c0f0-4669-8c1a-735ba265b90d/sold
 
 - **PSA 10**: 1 sale, newest 2026-10-04 at $2,905
+- **PSA 9**: 2 sales, newest 2025-06-20 at $90
 - **PSA 8**: 2 sales, newest 2026-12-06 at $89
+- **PSA 5**: 1 sale, newest 2026-09-20 at $20
+- **PSA 1**: 1 sale, newest 2026-08-23 at $150
+- **CGC 8**: 1 sale, newest 2026-09-13 at $26
+- **BGS 8**: 1 sale, newest 2026-04-20 at $147
+- **CGC Pristine 10**: 2 sales, newest 2026-09-29 at $2,600
 
 ## 2012 Bw Team Plasma Battle Gift Set Japanese Cofagrigus #004
 `cofagrigus-japanese-team-plasma-battle-gift-set-4` · checked 2026-12-20 · https://alt.xyz/itm/f8a6ee86-2760-40d9-9c1b-8bca68498f8f/sold
@@ -78956,12 +78962,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 5**: 1 sale, newest 2026-12-12 at $158
 
 ## 2012 Plasma Gale - Bw7 Japanese Snorlax #55
-`snorlax-japanese-plasma-gale-bw7-55` · checked 2026-12-20 · https://alt.xyz/itm/c895c795-7dd4-4356-9344-5b7d2e725df5/sold
+`snorlax-japanese-plasma-gale-bw7-55` · checked 2026-12-21 · https://alt.xyz/itm/c895c795-7dd4-4356-9344-5b7d2e725df5/sold, https://alt.xyz/itm/23908785-3b9c-4e16-90dc-18ec1515a005/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-14 at $2,150
-- **PSA 9**: 1 sale, newest 2026-10-26 at $338
-- **PSA 8**: 1 sale, newest 2026-09-30 at $149
-- **PSA 7**: 1 sale, newest 2026-12-18 at $50
+- **PSA 10**: 5 sales, newest 2026-11-14 at $2,150
+- **PSA 9**: 3 sales, newest 2026-10-26 at $338
+- **PSA 8**: 8 sales, newest 2026-09-30 at $149
+- **PSA 7**: 2 sales, newest 2026-12-18 at $50
+- **PSA 6**: 1 sale, newest 2026-11-27 at $44
+- **PSA 1**: 3 sales, newest 2026-06-23 at $200
+- **CGC 9**: 1 sale, newest 2025-11-25 at $64
+- **CGC 8.5**: 1 sale, newest 2026-11-01 at $36
+- **CGC 8**: 1 sale, newest 2025-12-07 at $19
+- **CGC 4.5**: 1 sale, newest 2026-01-25 at $11
+- **CGC 7.5**: 1 sale, newest 2026-01-25 at $19
+- **CGC Pristine 10**: 1 sale, newest 2026-09-27 at $1,830
 
 ## 2012 Pokémon Black & White Boundaries Crossed Bcr-Cosmos Emboar-Holo #26
 `emboar-holo-boundaries-crossed-cosmos-holo-26` · checked 2026-12-20 · https://alt.xyz/itm/7a6c9f56-c29a-421d-b765-c7d7b9abde90/sold
