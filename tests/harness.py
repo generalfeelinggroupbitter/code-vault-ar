@@ -206,6 +206,7 @@ class FakeWorker:
         path = urlparse(req.url).path; self.calls.append(path)
         h = {"access-control-allow-origin": "*"}
         if path == "/read":
+            if getattr(self, "read_labels", None): return route.fulfill(status=200, body=json.dumps(self.read_labels[(self.calls.count("/read") - 1) % len(self.read_labels)]), content_type="application/json", headers=h)   # 21 Dec: one label per call, in turn
             if self.read_label: return route.fulfill(status=200, body=json.dumps(self.read_label), content_type="application/json", headers=h)
             return route.fulfill(status=200, body=json.dumps({"text": ""}), content_type="application/json", headers=h)
         if path == "/usage": return route.fulfill(status=200, body='{"used":0}', content_type="application/json", headers=h)
