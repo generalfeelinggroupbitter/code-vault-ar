@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 416119 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 416199 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -79993,13 +79993,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-12-06 at $372
 
 ## 2012 Pokémon Black and White Dragon Vault Holo Dragonair #4
-`dragonair-dragon-vault-holo-4` · checked 2026-12-20 · https://alt.xyz/itm/bd7b10f4-cb81-4ac3-ba4d-6cad04e671e4/sold
+`dragonair-dragon-vault-holo-4` · checked 2026-12-21 · https://alt.xyz/itm/bd7b10f4-cb81-4ac3-ba4d-6cad04e671e4/sold, https://alt.xyz/itm/8ee753e8-0069-458e-b353-a6169b549927/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-08 at $11,101
-- **PSA 9**: 2 sales, newest 2026-11-17 at $355
-- **PSA 8**: 1 sale, newest 2026-10-01 at $52
+- **PSA 10**: 10 sales, newest 2026-11-08 at $11,101
+- **PSA 9**: 15 sales, newest 2026-11-17 at $355
+- **PSA 8**: 15 sales, newest 2026-10-01 at $52
+- **PSA 7**: 7 sales, newest 2026-06-07 at $20
+- **PSA 6**: 3 sales, newest 2026-10-27 at $31
+- **PSA 5**: 1 sale, newest 2026-11-03 at $41
 - **CGC 10**: 2 sales, newest 2026-10-29 at $186
+- **CGC 9**: 3 sales, newest 2026-06-30 at $65
+- **CGC 8.5**: 2 sales, newest 2026-05-29 at $26
+- **CGC 8**: 2 sales, newest 2026-08-30 at $25
+- **CGC 7**: 1 sale, newest 2026-09-13 at $16
 - **BGS 9**: 1 sale, newest 2026-11-17 at $154
+- **CGC 5.5**: 2 sales, newest 2026-08-30 at $18
+- **CGC 6**: 1 sale, newest 2026-11-11 at $7
+- **CGC 7.5**: 3 sales, newest 2026-10-13 at $26
+- **CGC Authentic**: 6 sales, newest 2026-12-13 at $13
+- **SGC 10**: 1 sale, newest 2023-03-25 at $25
 
 ## 2012 Pokémon Black and White Dragon Vault Holo Dragonite #5
 `dragonite-dragon-vault-holo-5` · checked 2026-12-21 · https://alt.xyz/itm/71927cfb-bd4b-472d-b707-b932f033405f/sold, https://alt.xyz/itm/3f0088e0-0ee1-47bf-9139-5d374565f61b/sold
@@ -80766,12 +80778,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 2 sales, newest 2026-10-21 at $39
 
 ## 2012 Pokémon Black and White Promo Japanese Classroom Prize Raichu #152BWP
-`raichu-japanese-promo-152` · checked 2026-12-20 · https://alt.xyz/itm/f5269d89-66db-4f9a-ab50-0d76b35eeb86/sold
+`raichu-japanese-promo-152` · checked 2026-12-21 · https://alt.xyz/itm/f5269d89-66db-4f9a-ab50-0d76b35eeb86/sold, https://alt.xyz/itm/ce4d5749-9a00-4f96-931f-9323fb8e0d17/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-29 at $11,400
-- **PSA 9**: 1 sale, newest 2026-10-18 at $1,140
-- **PSA 8**: 2 sales, newest 2026-12-06 at $492
+- **PSA 10**: 7 sales, newest 2026-10-29 at $11,400
+- **PSA 9**: 3 sales, newest 2026-10-18 at $1,140
+- **PSA 8**: 3 sales, newest 2026-12-06 at $492
+- **PSA 7**: 2 sales, newest 2026-03-02 at $222
 - **PSA 6**: 1 sale, newest 2026-12-06 at $272
+- **CGC 8.5**: 1 sale, newest 2024-11-16 at $27
 
 ## 2012 Pokémon Black and White Promo Japanese Eevee Collection Vaporeon #184BWP
 `vaporeon-japanese-promo-184` · checked 2026-12-20 · https://alt.xyz/itm/9a32ea00-fd56-4d29-9036-20846a6bfefc/sold
