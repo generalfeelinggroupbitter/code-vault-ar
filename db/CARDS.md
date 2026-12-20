@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 423160 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 423249 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -82786,10 +82786,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-10-13 at $60
 
 ## 2012 Pokémon Plasma Gale 1st Edition Japanese Sr Skyla #76
-`skyla-japanese-plasma-gale-1st-edition-76` · checked 2026-12-20 · https://alt.xyz/itm/f8691313-9452-488d-93c5-11a58c28f174/sold
+`skyla-japanese-plasma-gale-1st-edition-76` · checked 2026-12-21 · https://alt.xyz/itm/f8691313-9452-488d-93c5-11a58c28f174/sold, https://alt.xyz/itm/99409e9e-ad40-45fe-b37d-fb16d38e78f9/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-11 at $675
-- **PSA 8**: 1 sale, newest 2026-11-12 at $255
+- **PSA 10**: 14 sales, newest 2025-12-28 at $1,500
+- **PSA 9**: 10 sales, newest 2026-10-11 at $675
+- **PSA 8**: 4 sales, newest 2026-11-12 at $255
+- **PSA 7**: 6 sales, newest 2026-08-25 at $600
+- **PSA 6**: 4 sales, newest 2026-09-13 at $113
+- **PSA 5**: 1 sale, newest 2023-07-08 at $112
+- **PSA 4**: 1 sale, newest 2024-11-30 at $41
+- **PSA 2**: 3 sales, newest 2025-10-24 at $120
+- **PSA 1**: 1 sale, newest 2025-10-28 at $167
+- **CGC 10**: 3 sales, newest 2026-01-05 at $1,100
+- **CGC 8**: 1 sale, newest 2024-08-29 at $185
+- **BGS 9.5**: 1 sale, newest 2024-07-25 at $545
+- **BGS 7**: 2 sales, newest 2025-09-28 at $250
+- **CGC 7.5**: 1 sale, newest 2026-08-26 at $188
 
 ## 2012 Pokémon Plasma Gale 1st Edition Japanese Victini Ex #12
 `victini-ex-japanese-plasma-gale-1st-edition-12` · checked 2026-12-20 · https://alt.xyz/itm/5950acfa-8495-492b-b8b0-0a8d50f5e28d/sold
@@ -82989,9 +83001,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-10-12 at $225
 
 ## 2012 Pokémon Spiral Force 1st Edition Japanese Zekrom #19
-`zekrom-japanese-spiral-force-1st-edition-19` · checked 2026-12-20 · https://alt.xyz/itm/44696dff-d78b-48ea-bcb6-095b30218744/sold
+`zekrom-japanese-spiral-force-1st-edition-19` · checked 2026-12-21 · https://alt.xyz/itm/44696dff-d78b-48ea-bcb6-095b30218744/sold, https://alt.xyz/itm/a478e7ac-c71e-4ef1-ab75-97efaa345da9/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-19 at $500
+- **PSA 10**: 15 sales, newest 2026-11-19 at $500
+- **PSA 9**: 10 sales, newest 2026-09-24 at $20
+- **PSA 8**: 3 sales, newest 2026-11-29 at $10
+- **CGC 10**: 4 sales, newest 2026-08-30 at $30
+- **CGC 9**: 5 sales, newest 2026-10-11 at $16
+- **CGC 5.5**: 2 sales, newest 2026-09-16 at $25
+- **CGC 7.5**: 3 sales, newest 2026-11-15 at $20
 
 ## 2012 Pokémon Spiral Force Japanese 1st Edition Deoxys Ex #053
 `deoxys-ex-japanese-spiral-force-1st-edition-53` · checked 2026-12-21 · https://alt.xyz/itm/05d5cd41-1c51-4a4f-82e1-d81d59fed186/sold, https://alt.xyz/itm/4a5ebca7-77c0-4920-bac5-e3efec908ddf/sold
