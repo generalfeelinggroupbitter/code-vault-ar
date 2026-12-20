@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 414630 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 414679 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -79613,12 +79613,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8**: 1 sale, newest 2026-12-06 at $191
 
 ## 2012 Pokémon Black and White Dark Explorers Promos Regional Championship Staff Jolteon #37
-`jolteon-dark-explorers-promo-staff-37` · checked 2026-12-20 · https://alt.xyz/itm/3f5567d5-5065-4372-a064-aa401a42cdf2/sold
+`jolteon-dark-explorers-promo-staff-37` · checked 2026-12-21 · https://alt.xyz/itm/3f5567d5-5065-4372-a064-aa401a42cdf2/sold, https://alt.xyz/itm/97d714cf-8431-4f23-ac2b-463fcc5af5c6/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-01 at $33,388
-- **PSA 8**: 3 sales, newest 2026-12-02 at $4,000
-- **PSA 6**: 1 sale, newest 2026-12-17 at $1,000
+- **PSA 10**: 6 sales, newest 2026-10-01 at $33,388
+- **PSA 9**: 16 sales, newest 2026-08-18 at $1,350
+- **PSA 8**: 16 sales, newest 2026-12-02 at $4,000
+- **PSA 7**: 6 sales, newest 2026-08-23 at $250
+- **PSA 6**: 1 sale, newest 2025-02-08 at $150
 - **CGC 10**: 1 sale, newest 2026-12-14 at $2,025
+- **CGC 9**: 1 sale, newest 2026-08-29 at $975
+- **TAG 7**: 1 sale, newest 2026-10-15 at $389
 
 ## 2012 Pokémon Black and White Dark Explorers Promos Regional Championships Staff Flareon #12
 `flareon-dark-explorers-promo-staff-12` · checked 2026-12-20 · https://alt.xyz/itm/f5515f80-048f-4198-bab0-019274534d19/sold
@@ -81370,10 +81374,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-10-03 at $60
 
 ## 2012 Pokémon Japanese Black & White Promo Corocoro Ichiban! Snorlax #207
-`snorlax-japanese-promo-207` · checked 2026-12-20 · https://alt.xyz/itm/16cac455-f768-4f1f-af15-29c056549535/sold
+`snorlax-japanese-promo-207` · checked 2026-12-21 · https://alt.xyz/itm/16cac455-f768-4f1f-af15-29c056549535/sold, https://alt.xyz/itm/0983fe57-1ab8-4e2e-bd39-bf99fc204890/sold
 
 - **PSA 10**: 2 sales, newest 2026-10-25 at $28,200
+- **PSA 9**: 1 sale, newest 2026-09-02 at $3,300
+- **PSA 7**: 1 sale, newest 2026-08-01 at $250
+- **PSA 5**: 1 sale, newest 2024-09-21 at $38
+- **PSA 4**: 2 sales, newest 2026-08-08 at $100
 - **PSA 1**: 1 sale, newest 2026-12-15 at $126
+- **CGC 8.5**: 1 sale, newest 2025-10-02 at $46
+- **CGC 3.5**: 1 sale, newest 2025-03-23 at $19
 
 ## 2012 Pokémon Japanese Black & White Promo Gym Challenge Charmander #165
 `charmander-japanese-promo-165` · checked 2026-12-20 · https://alt.xyz/itm/5ec7dc76-12a0-49d8-b000-bc66b0b7e8f1/sold
