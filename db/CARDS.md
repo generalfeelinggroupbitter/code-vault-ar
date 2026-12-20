@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 413075 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 413096 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -74461,10 +74461,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 5.5**: 1 sale, newest 2026-10-11 at $42
 
 ## 2011 Hail Blizzard - Bw3 (Blue) Japanese Holo 1st Edition Zapdos #25
-`zapdos-japanese-hail-blizzard-bw3-blue-1st-edition-holo-25` · checked 2026-12-20 · https://alt.xyz/itm/ce04f46e-a98d-4777-9a20-1107b9661cf2/sold
+`zapdos-japanese-hail-blizzard-bw3-blue-1st-edition-holo-25` · checked 2026-12-21 · https://alt.xyz/itm/ce04f46e-a98d-4777-9a20-1107b9661cf2/sold, https://alt.xyz/itm/e78b15d3-bb29-4364-809d-b30fb9a7d712/sold
 
 - **CGC 10**: 1 sale, newest 2026-11-01 at $72
-- **CGC 9**: 1 sale, newest 2026-10-26 at $59
+- **CGC 9**: 4 sales, newest 2026-10-31 at $38
+- **CGC 8.5**: 3 sales, newest 2026-08-22 at $13
+- **CGC 7**: 1 sale, newest 2025-02-15 at $14
+- **CGC 5.5**: 1 sale, newest 2026-09-20 at $8
+- **CGC 6**: 1 sale, newest 2026-09-20 at $8
+- **CGC Pristine 10**: 3 sales, newest 2026-10-02 at $245
 
 ## 2011 Heartgold & Soulsilver English Crosshatch Holo (Cross. Holo) Pokémon League Copycat #90
 `copycat-holo-90` · checked 2026-12-20 · https://alt.xyz/itm/f0952dd9-7638-47b8-b65e-1087abfa8566/sold
@@ -74570,9 +74575,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-10-23 at $5
 
 ## 2011 Pokémon Black & White Noble Victories Crosshatch-2011 City Championships Karrablast #8
-`karrablast-noble-victories-8` · checked 2026-12-20 · https://alt.xyz/itm/4aba72bd-d99d-4f49-bd8b-5e340509e9e9/sold
+`karrablast-noble-victories-8` · checked 2026-12-21 · https://alt.xyz/itm/4aba72bd-d99d-4f49-bd8b-5e340509e9e9/sold, https://alt.xyz/itm/8f32af5f-1587-4a2a-b392-615c5fc877e7/sold
 
-- **PSA 9**: 2 sales, newest 2026-10-11 at $70
+- **PSA 10**: 5 sales, newest 2026-04-12 at $228
+- **PSA 9**: 4 sales, newest 2026-10-11 at $70
+- **PSA 8**: 1 sale, newest 2024-12-10 at $5
+- **PSA 6**: 1 sale, newest 2024-06-16 at $7
 
 ## 2011 Pokémon Black & White Noble Victories Nbl.Vict.-City Champs.-Staff Shelmet-Crshtch-Holo #11
 `shelmet-crshtch-holo-noble-victories-staff-holo-11` · checked 2026-12-21 · https://alt.xyz/itm/e653f86b-a23a-4619-8fc1-a238316eac03/sold, https://alt.xyz/itm/018273e5-95f5-41b4-a728-632ac21520c7/sold
