@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 405010 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 405322 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -75577,18 +75577,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 4.5**: 1 sale, newest 2022-04-24 at $43
 
 ## 2011 Pokémon Call of Legends Holo Houndoom #10
-`houndoom-call-of-legends-holo-10` · checked 2026-12-20 · https://alt.xyz/itm/c4c65b13-bb6a-48bb-bea2-bfa79b8d551e/sold
+`houndoom-call-of-legends-holo-10` · checked 2026-12-20 · https://alt.xyz/itm/c4c65b13-bb6a-48bb-bea2-bfa79b8d551e/sold, https://alt.xyz/itm/b7f48a6d-4440-4827-9c08-4975f7bb3d6b/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-26 at $11,300
-- **PSA 9**: 5 sales, newest 2026-12-13 at $430
-- **PSA 8**: 8 sales, newest 2026-10-29 at $299
-- **PSA 7**: 4 sales, newest 2026-12-10 at $95
-- **PSA 6**: 1 sale, newest 2026-11-10 at $51
-- **CGC 9**: 2 sales, newest 2026-10-06 at $265
-- **CGC 8**: 2 sales, newest 2026-12-06 at $56
-- **BGS 9**: 1 sale, newest 2026-11-29 at $176
+- **PSA 10**: 15 sales, newest 2026-11-26 at $11,300
+- **PSA 9**: 16 sales, newest 2026-12-13 at $430
+- **PSA 8**: 16 sales, newest 2026-10-29 at $299
+- **PSA 7**: 12 sales, newest 2026-12-10 at $95
+- **PSA 6**: 8 sales, newest 2026-12-16 at $31
+- **PSA 5**: 2 sales, newest 2026-09-16 at $40
+- **PSA 4**: 1 sale, newest 2023-05-18 at $8
+- **PSA 1**: 1 sale, newest 2026-08-26 at $75
+- **CGC 10**: 1 sale, newest 2025-05-19 at $165
+- **CGC 9.5**: 2 sales, newest 2026-09-16 at $238
+- **CGC 9**: 6 sales, newest 2026-10-06 at $265
+- **CGC 8.5**: 8 sales, newest 2026-07-23 at $70
+- **CGC 8**: 3 sales, newest 2026-12-06 at $56
+- **BGS 9**: 3 sales, newest 2026-11-29 at $176
 - **BGS 8.5**: 1 sale, newest 2026-11-25 at $56
-- **SGC 8.5**: 1 sale, newest 2026-10-09 at $500
+- **CGC 5.5**: 1 sale, newest 2026-10-16 at $40
+- **CGC 6.5**: 3 sales, newest 2026-11-22 at $26
+- **CGC Authentic**: 2 sales, newest 2026-09-06 at $25
+- **SGC 8.5**: 2 sales, newest 2026-10-09 at $500
+- **SGC 9**: 1 sale, newest 2025-07-26 at $80
 
 ## 2011 Pokémon Call of Legends Holo Jirachi #11
 `jirachi-call-of-legends-holo-11` · checked 2026-12-20 · https://alt.xyz/itm/54addc8f-ce39-4c97-8147-1e0c468d7972/sold
@@ -77052,10 +77062,41 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-11-07 at $113
 
 ## 2011 Pokémon TCG Heartgold & Soulsilver Call of Legends Rayquaza #SL10
-`rayquaza-call-of-legends-sl10` · checked 2026-12-20 · https://alt.xyz/itm/bb312644-e474-4712-a248-d515f1b0b8e2/sold
+`rayquaza-call-of-legends-sl10` · checked 2026-12-20 · https://alt.xyz/itm/bb312644-e474-4712-a248-d515f1b0b8e2/sold, https://alt.xyz/itm/471e9b2d-0176-45f8-a677-4cd6bb51c48c/sold
 
-- **BGS 8.5**: 2 sales, newest 2026-12-06 at $2,900
-- **BGS 7**: 1 sale, newest 2026-11-08 at $1,775
+- **PSA 10**: 7 sales, newest 2026-12-10 at $405,192
+- **PSA 9**: 14 sales, newest 2026-12-06 at $12,600
+- **PSA 8**: 16 sales, newest 2026-12-19 at $4,800
+- **PSA 7**: 13 sales, newest 2026-12-18 at $2,600
+- **PSA 6**: 10 sales, newest 2026-12-19 at $1,725
+- **PSA 5**: 15 sales, newest 2026-12-15 at $850
+- **PSA 4**: 16 sales, newest 2026-12-10 at $864
+- **PSA 3**: 10 sales, newest 2026-12-19 at $409
+- **PSA 2**: 12 sales, newest 2026-11-23 at $765
+- **PSA 1**: 15 sales, newest 2026-12-19 at $539
+- **CGC 9**: 7 sales, newest 2026-11-20 at $4,973
+- **CGC 8.5**: 10 sales, newest 2026-12-05 at $2,670
+- **CGC 8**: 10 sales, newest 2026-12-09 at $1,890
+- **CGC 7**: 4 sales, newest 2026-11-18 at $2,999
+- **BGS 9.5**: 1 sale, newest 2025-05-04 at $1,825
+- **BGS 9**: 10 sales, newest 2026-10-25 at $9,900
+- **BGS 8.5**: 10 sales, newest 2026-11-30 at $4,002
+- **BGS 8**: 12 sales, newest 2026-12-03 at $3,000
+- **BGS 4**: 2 sales, newest 2026-12-13 at $492
+- **BGS 4.5**: 2 sales, newest 2026-09-15 at $800
+- **BGS 7**: 2 sales, newest 2026-11-15 at $1,530
+- **BGS 7.5**: 6 sales, newest 2026-11-01 at $3,050
+- **CGC 2.5**: 2 sales, newest 2026-06-21 at $312
+- **CGC 4.5**: 7 sales, newest 2026-12-10 at $900
+- **CGC 5.5**: 4 sales, newest 2026-12-18 at $960
+- **CGC 6**: 3 sales, newest 2024-11-20 at $165
+- **CGC 6.5**: 5 sales, newest 2026-11-22 at $960
+- **CGC 7.5**: 5 sales, newest 2026-07-01 at $1,600
+- **PSA 1.5**: 1 sale, newest 2026-01-15 at $300
+- **PSA 8.5**: 3 sales, newest 2026-11-08 at $6,322
+- **PSA Authentic**: 1 sale, newest 2024-04-02 at $250
+- **SGC 6**: 1 sale, newest 2026-11-08 at $2,326
+- **SGC 9**: 3 sales, newest 2025-11-07 at $510
 
 ## 2011 Pokémon World Championships Promo Twinboar Magnezone #96
 `magnezone-world-championships-promo-96` · checked 2026-12-20 · https://alt.xyz/itm/7b75981e-3b51-4603-8ae0-b60af6d3a543/sold
