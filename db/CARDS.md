@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 419480 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 419604 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -81190,14 +81190,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2025-05-25 at $156
 
 ## 2012 Pokémon Black and White Promo Japanese Reshiram Ex #158
-`reshiram-ex-japanese-promo-158` · checked 2026-12-20 · https://alt.xyz/itm/1ee4180f-199f-4e56-ba6e-3fe95d45fe64/sold
+`reshiram-ex-japanese-promo-158` · checked 2026-12-21 · https://alt.xyz/itm/1ee4180f-199f-4e56-ba6e-3fe95d45fe64/sold, https://alt.xyz/itm/ca6ed884-7efe-4831-8c58-d79fe40004d8/sold
 
-- **PSA 10**: 6 sales, newest 2026-11-30 at $2,800
-- **PSA 9**: 1 sale, newest 2026-11-24 at $459
-- **PSA 8**: 1 sale, newest 2026-11-04 at $287
-- **PSA 7**: 1 sale, newest 2026-12-19 at $177
-- **PSA 6**: 1 sale, newest 2026-12-03 at $199
-- **PSA 3**: 1 sale, newest 2026-09-27 at $57
+- **PSA 10**: 16 sales, newest 2026-11-30 at $2,800
+- **PSA 9**: 13 sales, newest 2026-11-24 at $459
+- **PSA 8**: 13 sales, newest 2026-11-04 at $287
+- **PSA 7**: 13 sales, newest 2026-12-19 at $177
+- **PSA 6**: 9 sales, newest 2026-12-03 at $199
+- **PSA 5**: 3 sales, newest 2025-11-19 at $79
+- **PSA 3**: 2 sales, newest 2026-09-27 at $57
+- **PSA 2**: 1 sale, newest 2026-09-03 at $84
+- **PSA 1**: 1 sale, newest 2025-12-25 at $98
+- **CGC 9.5**: 2 sales, newest 2025-09-11 at $315
+- **CGC 9**: 3 sales, newest 2025-06-09 at $177
+- **CGC 8.5**: 3 sales, newest 2025-06-30 at $92
+- **CGC 1.5**: 2 sales, newest 2026-05-30 at $40
 
 ## 2012 Pokémon Black and White Promo Japanese Spring Autumn Battle Carnival Holo Palace Belt #153
 `palace-belt-japanese-promo-holo-153` · checked 2026-12-20 · https://alt.xyz/itm/9b986bfb-3a4e-4e40-9890-43de939c5ba1/sold
@@ -81756,14 +81763,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-11-15 at $236
 
 ## 2012 Pokémon Dragon Blast Japanese 1st Edition Giratina Ex #53
-`giratina-ex-japanese-dragon-blast-1st-edition-53` · checked 2026-12-20 · https://alt.xyz/itm/58f57d45-172a-4951-a845-df1b01a8f6cb/sold
+`giratina-ex-japanese-dragon-blast-1st-edition-53` · checked 2026-12-21 · https://alt.xyz/itm/58f57d45-172a-4951-a845-df1b01a8f6cb/sold, https://alt.xyz/itm/4573e7a7-5b9e-4838-b638-b4bc9b8b9eea/sold
 
 - **PSA 10**: 15 sales, newest 2026-12-13 at $2,075
-- **PSA 9**: 1 sale, newest 2026-10-24 at $980
-- **PSA 8**: 2 sales, newest 2026-12-13 at $440
-- **PSA 7**: 1 sale, newest 2026-11-27 at $400
+- **PSA 9**: 14 sales, newest 2026-10-24 at $980
+- **PSA 8**: 16 sales, newest 2026-12-13 at $440
+- **PSA 7**: 9 sales, newest 2026-11-27 at $400
+- **PSA 5**: 2 sales, newest 2026-09-05 at $122
+- **PSA 3**: 2 sales, newest 2024-03-01 at $13
 - **PSA 2**: 3 sales, newest 2026-10-27 at $176
+- **PSA 1**: 1 sale, newest 2026-07-10 at $236
+- **CGC 8.5**: 2 sales, newest 2026-09-06 at $468
+- **CGC 8**: 1 sale, newest 2024-02-10 at $51
+- **CGC 7**: 1 sale, newest 2026-03-08 at $120
+- **BGS 9.5**: 2 sales, newest 2024-11-10 at $276
 - **BGS 9**: 1 sale, newest 2026-10-17 at $1,200
+- **BGS 8.5**: 2 sales, newest 2026-03-16 at $280
+- **CGC 4**: 1 sale, newest 2024-04-28 at $19
+- **CGC 7.5**: 1 sale, newest 2026-03-08 at $147
+- **CGC Pristine 10**: 3 sales, newest 2026-04-30 at $3,055
+- **SGC 7**: 1 sale, newest 2023-11-11 at $31
 
 ## 2012 Pokémon Everyone's Exciting Battle Collection Japanese Aron #036
 `aron-japanese-everyones-exciting-battle-collection-36` · checked 2026-12-20 · https://alt.xyz/itm/8ea9ce9e-a3dd-44c4-b1fd-2e56784947a9/sold
