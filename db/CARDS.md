@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 404850 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 405010 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -75285,12 +75285,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-10-01 at $2,500
 
 ## 2011 Pokémon Call of Legends Holo Clefable #1
-`clefable-call-of-legends-holo-1` · checked 2026-12-20 · https://alt.xyz/itm/69c296f9-cab2-4d1f-9065-2dab44f3a602/sold
+`clefable-call-of-legends-holo-1` · checked 2026-12-20 · https://alt.xyz/itm/69c296f9-cab2-4d1f-9065-2dab44f3a602/sold, https://alt.xyz/itm/b8613b49-35a2-4037-8fae-ddd60244f51e/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-11 at $17,400
-- **PSA 9**: 2 sales, newest 2026-10-06 at $576
-- **PSA 8**: 3 sales, newest 2026-11-05 at $132
-- **CGC 9**: 2 sales, newest 2026-11-29 at $91
+- **PSA 10**: 10 sales, newest 2026-10-11 at $17,400
+- **PSA 9**: 16 sales, newest 2026-10-06 at $576
+- **PSA 8**: 16 sales, newest 2026-12-18 at $32
+- **PSA 7**: 8 sales, newest 2026-09-24 at $35
+- **PSA 5**: 1 sale, newest 2022-09-12 at $15
+- **CGC 10**: 2 sales, newest 2026-03-16 at $150
+- **CGC 9.5**: 1 sale, newest 2026-01-09 at $38
+- **CGC 9**: 4 sales, newest 2026-11-29 at $91
+- **CGC 8.5**: 1 sale, newest 2024-01-14 at $16
+- **CGC 8**: 1 sale, newest 2026-09-27 at $42
+- **CGC 4.5**: 1 sale, newest 2026-11-15 at $13
+- **CGC 6.5**: 1 sale, newest 2026-04-01 at $13
+- **PSA 8.5**: 1 sale, newest 2021-07-12 at $60
 
 ## 2011 Pokémon Call of Legends Holo Deoxys #2
 `deoxys-call-of-legends-holo-2` · checked 2026-12-20 · https://alt.xyz/itm/fde39984-c9d2-4607-929e-5cc96325067d/sold, https://alt.xyz/itm/0d3e7f39-50ea-4386-bb39-d342c5eedf88/sold
@@ -75444,24 +75453,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 2 sales, newest 2026-10-02 at $1,410
 
 ## 2011 Pokémon Call of Legends Holo Groudon #SL4
-`groudon-call-of-legends-holo-sl4` · checked 2026-12-20 · https://alt.xyz/itm/e58d5d5c-f84c-410e-9904-3ff882fdbce9/sold
+`groudon-call-of-legends-holo-sl4` · checked 2026-12-20 · https://alt.xyz/itm/e58d5d5c-f84c-410e-9904-3ff882fdbce9/sold, https://alt.xyz/itm/47e6b887-03b3-4ffb-af4b-ed77756423a5/sold
 
-- **PSA 9**: 10 sales, newest 2026-12-13 at $2,220
-- **PSA 8**: 7 sales, newest 2026-11-15 at $1,625
-- **PSA 7**: 15 sales, newest 2026-12-16 at $1,550
-- **PSA 6**: 9 sales, newest 2026-12-18 at $1,000
-- **PSA 5**: 10 sales, newest 2026-12-13 at $450
-- **PSA 4**: 2 sales, newest 2026-10-24 at $750
-- **PSA 3**: 2 sales, newest 2026-10-16 at $620
-- **PSA 1**: 2 sales, newest 2026-12-13 at $450
-- **CGC 9**: 4 sales, newest 2026-12-19 at $1,345
-- **CGC 8.5**: 1 sale, newest 2026-09-24 at $1,499
-- **CGC 8**: 2 sales, newest 2026-11-08 at $1,380
-- **CGC 7**: 1 sale, newest 2026-11-15 at $699
-- **BGS 8.5**: 3 sales, newest 2026-11-19 at $1,336
+- **PSA 10**: 9 sales, newest 2025-07-27 at $9,600
+- **PSA 9**: 16 sales, newest 2026-12-13 at $2,220
+- **PSA 8**: 15 sales, newest 2026-11-15 at $2,025
+- **PSA 7**: 13 sales, newest 2026-12-16 at $1,550
+- **PSA 6**: 14 sales, newest 2026-12-18 at $1,000
+- **PSA 5**: 16 sales, newest 2026-12-13 at $450
+- **PSA 4**: 7 sales, newest 2026-10-24 at $750
+- **PSA 3**: 9 sales, newest 2026-10-16 at $620
+- **PSA 2**: 1 sale, newest 2026-04-27 at $180
+- **PSA 1**: 14 sales, newest 2026-12-13 at $450
+- **CGC 9**: 7 sales, newest 2026-12-19 at $1,345
+- **CGC 8.5**: 9 sales, newest 2026-09-24 at $1,499
+- **CGC 8**: 10 sales, newest 2026-11-08 at $1,380
+- **CGC 7**: 3 sales, newest 2026-11-15 at $699
+- **BGS 9**: 1 sale, newest 2026-01-28 at $1,200
+- **BGS 8.5**: 9 sales, newest 2026-11-19 at $1,336
+- **BGS 8**: 4 sales, newest 2026-09-15 at $950
+- **BGS 7.5**: 1 sale, newest 2025-10-21 at $375
 - **CGC 3.5**: 2 sales, newest 2026-12-06 at $222
+- **CGC 6**: 1 sale, newest 2026-08-12 at $450
 - **CGC 6.5**: 1 sale, newest 2026-12-06 at $550
-- **CGC 7.5**: 1 sale, newest 2026-11-04 at $1,424
+- **CGC 7.5**: 4 sales, newest 2026-11-04 at $1,424
+- **PSA 2.5**: 1 sale, newest 2026-05-07 at $190
+- **PSA 8.5**: 10 sales, newest 2024-12-10 at $310
 
 ## 2011 Pokémon Call of Legends Holo Gyarados #7
 `gyarados-call-of-legends-holo-7` · checked 2026-12-20 · https://alt.xyz/itm/e9e33455-8c99-4f34-93a2-1de9d6a28ca4/sold, https://alt.xyz/itm/6a389f5b-956f-4f8e-b267-1bc7787e0315/sold
