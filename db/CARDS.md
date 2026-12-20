@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 417964 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 418109 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -79146,10 +79146,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-10-07 at $244
 
 ## 2012 Pokémon Black & White Next Destinies Luxray #46
-`luxray-next-destinies-46` · checked 2026-12-20 · https://alt.xyz/itm/52df07d0-0dc8-4ed1-9b6d-14e7e0052736/sold
+`luxray-next-destinies-46` · checked 2026-12-21 · https://alt.xyz/itm/52df07d0-0dc8-4ed1-9b6d-14e7e0052736/sold, https://alt.xyz/itm/6f03a2ac-1470-46d4-8ad9-4f7fca3433de/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-29 at $5,040
-- **PSA 9**: 1 sale, newest 2026-10-04 at $90
+- **PSA 10**: 5 sales, newest 2026-11-29 at $5,040
+- **PSA 9**: 5 sales, newest 2026-10-04 at $90
+- **PSA 8**: 4 sales, newest 2025-04-26 at $20
+- **PSA 7**: 1 sale, newest 2022-05-24 at $50
+- **PSA 6**: 2 sales, newest 2026-11-02 at $21
+- **CGC 9.5**: 1 sale, newest 2024-08-05 at $10
+- **CGC 9**: 1 sale, newest 2026-01-13 at $7
+- **CGC 8.5**: 2 sales, newest 2026-12-07 at $23
+- **CGC 3**: 1 sale, newest 2024-06-09 at $7
+- **CGC Authentic**: 2 sales, newest 2026-10-04 at $7
 
 ## 2012 Pokémon Black & White Next Destinies Reverse Foil Gardevoir #57
 `gardevoir-next-destinies-reverse-holo-57` · checked 2026-12-21 · https://alt.xyz/itm/14fa132d-c5ea-4260-96f0-8ae3f26257c8/sold, https://alt.xyz/itm/7aab8ef7-872d-4653-9f67-b5af7b456e73/sold
@@ -79610,15 +79618,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-11-18 at $280
 
 ## 2012 Pokémon Black and White Dark Explorers Crosshatch Holo City Championships Eevee #84
-`eevee-dark-explorers-holo-84` · checked 2026-12-20 · https://alt.xyz/itm/507ba69e-f482-4a76-ad29-44e51ae1240d/sold
+`eevee-dark-explorers-holo-84` · checked 2026-12-21 · https://alt.xyz/itm/507ba69e-f482-4a76-ad29-44e51ae1240d/sold, https://alt.xyz/itm/50685a11-3cc6-4d51-a9f0-1cb0239588a9/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-05 at $5,000
-- **PSA 9**: 2 sales, newest 2026-10-24 at $640
-- **PSA 8**: 2 sales, newest 2026-11-30 at $126
-- **PSA 7**: 2 sales, newest 2026-11-08 at $54
+- **PSA 10**: 16 sales, newest 2026-10-05 at $5,000
+- **PSA 9**: 16 sales, newest 2026-10-24 at $640
+- **PSA 8**: 13 sales, newest 2026-11-30 at $126
+- **PSA 7**: 15 sales, newest 2026-11-08 at $54
+- **PSA 6**: 11 sales, newest 2026-04-10 at $31
+- **PSA 5**: 3 sales, newest 2025-07-29 at $14
+- **PSA 4**: 1 sale, newest 2025-05-20 at $13
+- **CGC 10**: 8 sales, newest 2026-08-23 at $180
 - **CGC 9.5**: 1 sale, newest 2026-10-18 at $198
-- **CGC 9**: 2 sales, newest 2026-11-30 at $120
-- **CGC 8.5**: 1 sale, newest 2026-11-17 at $86
+- **CGC 9**: 13 sales, newest 2026-11-30 at $120
+- **CGC 8.5**: 2 sales, newest 2026-11-17 at $86
+- **CGC 8**: 6 sales, newest 2026-08-07 at $100
+- **CGC 7**: 5 sales, newest 2026-11-08 at $24
+- **CGC 4**: 1 sale, newest 2025-01-09 at $7
+- **CGC 4.5**: 1 sale, newest 2025-01-13 at $8
+- **CGC 5**: 2 sales, newest 2026-06-19 at $25
+- **CGC 5.5**: 2 sales, newest 2025-02-03 at $10
+- **CGC 6**: 4 sales, newest 2026-11-29 at $25
+- **CGC 6.5**: 4 sales, newest 2026-05-23 at $25
+- **CGC 7.5**: 4 sales, newest 2025-11-21 at $19
+- **CGC Authentic**: 6 sales, newest 2026-12-06 at $49
 
 ## 2012 Pokémon Black and White Dark Explorers Crosshatch Spring Regional Championships Holo Umbreon #60
 `umbreon-dark-explorers-crosshatch-spring-regional-championships-holo-60` · checked 2026-12-21 · https://alt.xyz/itm/70193a7f-abc4-4ce6-88ca-ac821bb9b261/sold, https://alt.xyz/itm/bf2d70a7-4b95-47c7-bcda-7fc4d4cdaab7/sold
