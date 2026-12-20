@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 410849 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 410894 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -77854,10 +77854,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-05-10 at $6
 
 ## 2011 Pokémon Psycho Drive 1st Edition Japanese Mewtwo Ex #28
-`mewtwo-ex-japanese-psycho-drive-1st-edition-28` · checked 2026-12-20 · https://alt.xyz/itm/fd111b44-e683-42e8-b26e-0100dc5a559d/sold
+`mewtwo-ex-japanese-psycho-drive-1st-edition-28` · checked 2026-12-20 · https://alt.xyz/itm/fd111b44-e683-42e8-b26e-0100dc5a559d/sold, https://alt.xyz/itm/454bd40c-20d8-40f7-b165-5682a5958055/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-21 at $368
-- **PSA 8**: 1 sale, newest 2026-11-22 at $51
+- **PSA 10**: 14 sales, newest 2026-10-21 at $368
+- **PSA 9**: 16 sales, newest 2026-09-02 at $45
+- **PSA 8**: 5 sales, newest 2026-11-22 at $51
+- **CGC 10**: 1 sale, newest 2026-10-25 at $54
+- **CGC 9.5**: 1 sale, newest 2026-04-13 at $36
+- **CGC 9**: 1 sale, newest 2024-08-29 at $20
+- **CGC 8.5**: 1 sale, newest 2026-11-01 at $12
+- **CGC 7**: 1 sale, newest 2026-05-16 at $9
+- **BGS 9**: 1 sale, newest 2022-01-17 at $23
 
 ## 2011 Pokémon Psycho Drive 1st Edition Japanese Moltres #9
 `moltres-japanese-psycho-drive-1st-edition-9` · checked 2026-12-20 · https://alt.xyz/itm/499fbe25-fcf4-40eb-acad-310ec03acaeb/sold, https://alt.xyz/itm/3ef98dc6-5a53-4878-a9f7-68f00fcfddce/sold
@@ -78053,9 +78060,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 3 sales, newest 2025-11-07 at $510
 
 ## 2011 Pokémon World Championships Promo Twinboar Magnezone #96
-`magnezone-world-championships-promo-96` · checked 2026-12-20 · https://alt.xyz/itm/7b75981e-3b51-4603-8ae0-b60af6d3a543/sold
+`magnezone-world-championships-promo-96` · checked 2026-12-20 · https://alt.xyz/itm/7b75981e-3b51-4603-8ae0-b60af6d3a543/sold, https://alt.xyz/itm/a2e338d4-f312-4af4-bb9c-7623bc0546a1/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-26 at $415
+- **PSA 10**: 3 sales, newest 2026-10-26 at $415
+- **PSA 9**: 2 sales, newest 2026-07-26 at $43
+- **PSA 8**: 3 sales, newest 2026-07-02 at $30
+- **PSA 6**: 1 sale, newest 2026-08-04 at $38
 
 ## 2011 Reshiram-Ex Battle Strength Deck - Japanese Glaceon #006
 `glaceon-japanese-reshiram-ex-battle-strength-deck-6` · checked 2026-12-20 · https://alt.xyz/itm/e8019931-f24d-4a94-aa47-8476d1169bd0/sold

@@ -10755,3 +10755,5 @@ thundurus-japanese-battle-gift-set-vs-tornadus-half-deck-6 | ONEREAD-DONE | 2026
 fraxure-noble-victories-promo-87101 | ONEREAD-DONE | 2026-12-20 | replaced 4 sales (last 12 months + Alt's span per grade) with 67 from Alt; pop 18 grades
 typhlosion-call-of-legends-reverse-holo-35 | ONEREAD-DONE | 2026-12-20 | replaced 10 sales (last 12 months + Alt's span per grade) with 40 from Alt; pop 19 grades
 virizion-japanese-red-collection-1st-edition-67 | ONEREAD-DONE | 2026-12-20 | replaced 3 sales (last 12 months + Alt's span per grade) with 42 from Alt; pop 15 grades
+mewtwo-ex-japanese-psycho-drive-1st-edition-28 | ONEREAD-DONE | 2026-12-20 | replaced 3 sales (last 12 months + Alt's span per grade) with 41 from Alt; pop 25 grades
+magnezone-world-championships-promo-96 | ONEREAD-DONE | 2026-12-20 | replaced 2 sales (last 12 months + Alt's span per grade) with 9 from Alt; pop 5 grades
