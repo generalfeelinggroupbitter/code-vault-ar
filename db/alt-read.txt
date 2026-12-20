@@ -11088,3 +11088,5 @@ latias-dragon-vault-promo-9 | ONEREAD-DONE | 2026-12-21 | replaced 15 sales (las
 altaria-promo-prerelease-bw48 | ONEREAD-DONE | 2026-12-21 | replaced 4 sales (last 12 months + Alt's span per grade) with 46 from Alt; pop 18 grades
 deoxys-ex-japanese-spiral-force-1st-edition-25 | ONEREAD-DONE | 2026-12-21 | replaced 10 sales (last 12 months + Alt's span per grade) with 66 from Alt; pop 31 grades
 garchomp-japanese-half-deck-7 | ONEREAD-DONE | 2026-12-21 | replaced 11 sales (last 12 months + Alt's span per grade) with 12 from Alt; pop 10 grades
+pikachu-boundaries-crossed-reverse-holo-50 | ONEREAD-DONE | 2026-12-21 | replaced 5 sales (last 12 months + Alt's span per grade) with 28 from Alt; pop 16 grades
+scizor-boundaries-crossed-holo-94 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 10 from Alt; pop 12 grades
