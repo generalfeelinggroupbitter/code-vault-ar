@@ -1,0 +1,73 @@
+{
+ "id": "m-gardevoir-ex-japanese-tidal-storm-1st-edition-51",
+ "name": "2014 Pokémon Tidal Storm Japanese 1st Edition M Gardevoir Ex #51",
+ "game": "pokemon",
+ "match": [
+  "M GARDEVOIR EX",
+  "TIDAL STORM",
+  "51"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-13",
+   "g": "PSA 10",
+   "usd": 97,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "PSA 10",
+   "usd": 110,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-10",
+   "g": "PSA 10",
+   "usd": 150,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-11-01",
+   "g": "PSA 10",
+   "usd": 91,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-15",
+   "g": "PSA 10",
+   "usd": 120,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-09",
+   "g": "PSA 10",
+   "usd": 120,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-08",
+   "g": "PSA 10",
+   "usd": 110,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-29",
+   "g": "PSA 10",
+   "usd": 130,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/adafe3f4-4906-42f6-a43a-a11b2111a7ea/sold"
+ ],
+ "note": "Era sweep 2014 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

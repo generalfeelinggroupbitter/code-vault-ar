@@ -1,0 +1,91 @@
+{
+ "id": "m-charizard-ex-japanese-wild-blaze-1st-edition-88",
+ "name": "2014 Pokémon XY Wild Blaze Japanese 1st Edition M Charizard Ex #88",
+ "game": "pokemon",
+ "match": [
+  "M CHARIZARD EX",
+  "WILD BLAZE",
+  "88"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-06",
+   "g": "PSA 8",
+   "usd": 153,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-26",
+   "g": "PSA 10",
+   "usd": 815,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-11-26",
+   "g": "PSA 10",
+   "usd": 1124,
+   "v": "Alt-reported CardHobby (auction)"
+  },
+  {
+   "d": "2026-10-30",
+   "g": "PSA 10",
+   "usd": 1657,
+   "v": "Alt-reported CardHobby (auction)"
+  },
+  {
+   "d": "2026-10-29",
+   "g": "PSA 10",
+   "usd": 970,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-10-25",
+   "g": "CGC 8",
+   "usd": 53,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-24",
+   "g": "PSA 9",
+   "usd": 280,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-19",
+   "g": "PSA 10",
+   "usd": 1507,
+   "v": "Alt-reported CardHobby (auction)"
+  },
+  {
+   "d": "2026-10-13",
+   "g": "PSA 10",
+   "usd": 1300,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-07",
+   "g": "PSA 10",
+   "usd": 1500,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-24",
+   "g": "PSA 10",
+   "usd": 1246,
+   "v": "Alt-reported CardHobby (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/4a8cdbe2-fd9b-410d-af16-14246a413063/sold"
+ ],
+ "note": "Era sweep 2014 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

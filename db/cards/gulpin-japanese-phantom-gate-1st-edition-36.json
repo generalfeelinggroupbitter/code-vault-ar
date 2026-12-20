@@ -1,0 +1,37 @@
+{
+ "id": "gulpin-japanese-phantom-gate-1st-edition-36",
+ "name": "2014 Pokémon Phantom Gate 1st Edition Japanese Gulpin #36",
+ "game": "pokemon",
+ "match": [
+  "GULPIN",
+  "PHANTOM GATE",
+  "36"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-01",
+   "g": "PSA 10",
+   "usd": 98,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-01",
+   "g": "PSA 10",
+   "usd": 98,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/b0a44cc5-c3eb-416a-aee4-34ab1e05ede8/sold"
+ ],
+ "note": "Era sweep 2014 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

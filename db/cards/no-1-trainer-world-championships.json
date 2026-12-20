@@ -1,0 +1,38 @@
+{
+ "id": "no-1-trainer-world-championships",
+ "name": "2014 Pokémon World Championships Punch Cancelled No. 1 Trainer",
+ "game": "pokemon",
+ "match": [
+  "NO 1 TRAINER",
+  "WORLD CHAMPIONSHIPS"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-29",
+   "g": "CGC 9",
+   "usd": 26400,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-10-04",
+   "g": "CGC 9",
+   "usd": 292800,
+   "v": "Alt-reported Goldin (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/77bf6fa6-c3bc-4d58-a6fa-24e20ea04c47/sold"
+ ],
+ "note": "Era sweep 2014 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

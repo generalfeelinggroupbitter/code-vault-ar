@@ -1,0 +1,43 @@
+{
+ "id": "clefairy-japanese-rising-fist-1st-edition-65",
+ "name": "2014 Pokémon Rising Fist 1st Edition Japanese Clefairy #65",
+ "game": "pokemon",
+ "match": [
+  "CLEFAIRY",
+  "RISING FIST",
+  "65"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-11",
+   "g": "PSA 10",
+   "usd": 69,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-04",
+   "g": "PSA 10",
+   "usd": 69,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-29",
+   "g": "PSA 10",
+   "usd": 100,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/f96e2a41-62c1-4c10-a9ed-5773130e5947/sold"
+ ],
+ "note": "Era sweep 2014 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

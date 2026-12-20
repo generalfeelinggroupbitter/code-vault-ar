@@ -1,0 +1,37 @@
+{
+ "id": "flygon-japanese-gaia-volcano-1st-edition-54",
+ "name": "2014 Pokémon Gaia Volcano 1st Edition Japanese Flygon #54",
+ "game": "pokemon",
+ "match": [
+  "FLYGON",
+  "GAIA VOLCANO",
+  "54"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-10",
+   "g": "PSA 10",
+   "usd": 228,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-26",
+   "g": "PSA 10",
+   "usd": 225,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/6aa87860-3b00-465c-aab9-3ecfda7a1d4a/sold"
+ ],
+ "note": "Era sweep 2014 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

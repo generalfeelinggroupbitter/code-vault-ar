@@ -1,0 +1,42 @@
+{
+ "id": "diancie-ex-japanese-promo-92",
+ "name": "2014 Pokémon XY Japanese Special Pack Promo Diancie Ex #092XYP",
+ "game": "pokemon",
+ "match": [
+  "DIANCIE EX",
+  "92XYP"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-17",
+   "g": "PSA 10",
+   "usd": 61,
+   "v": "Alt-reported CardHobby (auction)"
+  },
+  {
+   "d": "2026-12-10",
+   "g": "PSA 10",
+   "usd": 78,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-11-14",
+   "g": "PSA 10",
+   "usd": 62,
+   "v": "Alt-reported CardHobby (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/e45e36e0-a34f-40ad-8809-c9ea0e8cfa93/sold"
+ ],
+ "note": "Era sweep 2014 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

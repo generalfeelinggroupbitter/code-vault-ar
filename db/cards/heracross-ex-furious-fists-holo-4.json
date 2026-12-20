@@ -1,0 +1,40 @@
+{
+ "id": "heracross-ex-furious-fists-holo-4",
+ "name": "2014 Pokémon XY Furious Fists Holo Heracross Ex #4",
+ "game": "pokemon",
+ "match": [
+  "HERACROSS EX",
+  "FURIOUS FISTS",
+  "4"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-26",
+   "g": "PSA 9",
+   "usd": 50,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-18",
+   "g": "PSA 10",
+   "usd": 3240,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/b61ab37a-3a1b-4863-ba3b-eadcbba581db/sold"
+ ],
+ "note": "Era sweep 2014 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

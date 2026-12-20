@@ -1,0 +1,37 @@
+{
+ "id": "victreebel-r-japanese-rising-fist-1st-edition-3",
+ "name": "2014 Pokémon Rising Fist 1st Edition Japanese Victreebel R #3",
+ "game": "pokemon",
+ "match": [
+  "VICTREEBEL R",
+  "RISING FIST",
+  "3"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-30",
+   "g": "PSA 10",
+   "usd": 79,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-02",
+   "g": "PSA 10",
+   "usd": 212,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/f744e977-08f0-4625-8e2e-85385bc88671/sold"
+ ],
+ "note": "Era sweep 2014 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

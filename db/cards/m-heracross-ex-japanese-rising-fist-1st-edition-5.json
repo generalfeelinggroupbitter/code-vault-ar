@@ -1,0 +1,37 @@
+{
+ "id": "m-heracross-ex-japanese-rising-fist-1st-edition-5",
+ "name": "2014 Pokémon XY Rising Fist Japanese 1st Edition M Heracross Ex #5",
+ "game": "pokemon",
+ "match": [
+  "M HERACROSS EX",
+  "RISING FIST",
+  "5"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-10",
+   "g": "PSA 10",
+   "usd": 155,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-31",
+   "g": "PSA 10",
+   "usd": 155,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/7c224696-35da-4132-88cc-a49409d4696a/sold"
+ ],
+ "note": "Era sweep 2014 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

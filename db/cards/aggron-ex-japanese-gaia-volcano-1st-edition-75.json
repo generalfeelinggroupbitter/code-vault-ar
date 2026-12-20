@@ -1,0 +1,37 @@
+{
+ "id": "aggron-ex-japanese-gaia-volcano-1st-edition-75",
+ "name": "2014 Pokémon XY Gaia Volcano Japanese 1st Edition Aggron Ex #75",
+ "game": "pokemon",
+ "match": [
+  "AGGRON EX",
+  "GAIA VOLCANO",
+  "75"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-17",
+   "g": "PSA 10",
+   "usd": 203,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-04",
+   "g": "PSA 10",
+   "usd": 456,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/8dac02bb-1236-4601-93cb-3299dcdffa2f/sold"
+ ],
+ "note": "Era sweep 2014 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

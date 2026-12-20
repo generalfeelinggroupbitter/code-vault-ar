@@ -1,0 +1,37 @@
+{
+ "id": "torchic-japanese-gaia-volcano-18",
+ "name": "2014 Pokémon XY Gaia Volcano Japanese Torchic #18",
+ "game": "pokemon",
+ "match": [
+  "TORCHIC",
+  "GAIA VOLCANO",
+  "18"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-01",
+   "g": "PSA 10",
+   "usd": 445,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-01",
+   "g": "PSA 9",
+   "usd": 91,
+   "v": "Alt-reported Alt (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/4387b26e-1990-4149-aa30-1092a826af4b/sold"
+ ],
+ "note": "Era sweep 2014 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

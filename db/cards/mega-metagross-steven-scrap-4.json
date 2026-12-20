@@ -1,0 +1,39 @@
+{
+ "id": "mega-metagross-steven-scrap-4",
+ "name": "2014 Pokémon Scrap Special Illustration Mega Metagross/Steven #4",
+ "game": "pokemon",
+ "match": [
+  "MEGA METAGROSS STEVEN",
+  "SCRAP",
+  "4"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-12",
+   "g": "PSA 10",
+   "usd": 275,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-15",
+   "g": "PSA 10",
+   "usd": 264,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/2e3fa690-d155-47f2-9a5f-f33989aaf0c4/sold"
+ ],
+ "note": "Era sweep 2014 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

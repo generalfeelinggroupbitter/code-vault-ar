@@ -1,0 +1,37 @@
+{
+ "id": "milotic-japanese-tidal-storm-1st-edition-23",
+ "name": "2014 Pokémon Tidal Storm 1st Edition Japanese Milotic #23",
+ "game": "pokemon",
+ "match": [
+  "MILOTIC",
+  "TIDAL STORM",
+  "23"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-06",
+   "g": "PSA 10",
+   "usd": 71,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-16",
+   "g": "PSA 10",
+   "usd": 65,
+   "v": "Alt-reported CardHobby (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/c349b05e-8aa5-4378-b5c3-2a22b8f23d62/sold"
+ ],
+ "note": "Era sweep 2014 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

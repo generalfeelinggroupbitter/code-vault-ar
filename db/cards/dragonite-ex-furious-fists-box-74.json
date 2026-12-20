@@ -1,0 +1,39 @@
+{
+ "id": "dragonite-ex-furious-fists-box-74",
+ "name": "2014 Pokémon XY Furious Fists Box Jumbo Dragonite Ex #74",
+ "game": "pokemon",
+ "match": [
+  "DRAGONITE EX",
+  "FURIOUS FISTS BOX",
+  "74"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-06",
+   "g": "PSA 9",
+   "usd": 128,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-22",
+   "g": "PSA 9",
+   "usd": 71,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/0c79907e-b479-4c14-81ec-c1c416fc4e7a/sold"
+ ],
+ "note": "Era sweep 2014 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

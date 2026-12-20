@@ -1,0 +1,37 @@
+{
+ "id": "yveltal-ex-japanese-super-legend-set-xerneas-5",
+ "name": "2014 Pokémon TCG XY Super Legend Set Xerneas Ex & Yveltal Ex Japanese Yveltal Ex #005",
+ "game": "pokemon",
+ "match": [
+  "YVELTAL EX",
+  "SUPER LEGEND SET XERNEAS",
+  "5"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-16",
+   "g": "PSA 10",
+   "usd": 90,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-12-10",
+   "g": "PSA 10",
+   "usd": 51,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/e884e9ef-d274-4413-b83e-258e38dad766/sold"
+ ],
+ "note": "Era sweep 2014 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

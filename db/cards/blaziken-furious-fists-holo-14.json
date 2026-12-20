@@ -1,0 +1,41 @@
+{
+ "id": "blaziken-furious-fists-holo-14",
+ "name": "2014 Pokémon XY Furious Fists Holo Blaziken #14",
+ "game": "pokemon",
+ "match": [
+  "BLAZIKEN",
+  "FURIOUS FISTS",
+  "14"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-25",
+   "g": "PSA 9",
+   "usd": 760,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-11-19",
+   "g": "PSA 10",
+   "usd": 10278,
+   "v": "Alt-reported Alt (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/32726fa9-993b-40b1-8b30-11323e712a29/sold",
+  "https://alt.xyz/itm/e2ba987d-a34b-4488-8946-88d0c2c5c3da/sold"
+ ],
+ "note": "Era sweep 2014 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

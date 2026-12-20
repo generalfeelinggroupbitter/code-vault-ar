@@ -1,0 +1,39 @@
+{
+ "id": "charizard-ex-star-promo-xy28",
+ "name": "2014 Black Star Promos - XY Russian Charizard Ex #XY28",
+ "game": "pokemon",
+ "match": [
+  "CHARIZARD EX",
+  "STAR",
+  "XY28"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-13",
+   "g": "CGC 5",
+   "usd": 62,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-13",
+   "g": "CGC 8",
+   "usd": 151,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/b0d97fa8-1a6b-4968-9d88-e2580e8ea28f/sold"
+ ],
+ "note": "Era sweep 2014 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

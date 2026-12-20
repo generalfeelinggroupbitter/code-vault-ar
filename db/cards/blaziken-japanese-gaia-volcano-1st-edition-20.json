@@ -1,0 +1,37 @@
+{
+ "id": "blaziken-japanese-gaia-volcano-1st-edition-20",
+ "name": "2014 Pokémon Gaia Volcano 1st Edition Japanese Blaziken #20",
+ "game": "pokemon",
+ "match": [
+  "BLAZIKEN",
+  "GAIA VOLCANO",
+  "20"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-11",
+   "g": "PSA 10",
+   "usd": 115,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-03",
+   "g": "PSA 10",
+   "usd": 179,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/fdd2639e-f8a9-477d-9bb3-cae721f520e3/sold"
+ ],
+ "note": "Era sweep 2014 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

@@ -1,0 +1,39 @@
+{
+ "id": "rhyperior-japanese-gaia-volcano-1st-edition-holo-32",
+ "name": "2014 Pokémon Gaia Volcano Japanese 1st Edition Holo Rhyperior #32",
+ "game": "pokemon",
+ "match": [
+  "RHYPERIOR",
+  "GAIA VOLCANO",
+  "32"
+ ],
+ "not": [
+  "REVERSE"
+ ],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-21",
+   "g": "CGC 10",
+   "usd": 98,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-09-28",
+   "g": "PSA 10",
+   "usd": 139,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/e7c43ba1-76b1-4883-8dd8-f9a673c977c5/sold"
+ ],
+ "note": "Era sweep 2014 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

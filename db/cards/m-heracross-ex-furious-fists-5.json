@@ -1,0 +1,39 @@
+{
+ "id": "m-heracross-ex-furious-fists-5",
+ "name": "2014 Pokémon XY Furious Fists M Heracross Ex #5",
+ "game": "pokemon",
+ "match": [
+  "M HERACROSS EX",
+  "FURIOUS FISTS",
+  "5"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-17",
+   "g": "PSA 9",
+   "usd": 90,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-09",
+   "g": "PSA 9",
+   "usd": 85,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/3f184cd1-7a29-4c9b-bce1-43fb218437e9/sold"
+ ],
+ "note": "Era sweep 2014 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

@@ -1,0 +1,37 @@
+{
+ "id": "fossil-researcher-japanese-rising-fist-1st-edition-101",
+ "name": "2014 Pokémon Rising Fist Japanese 1st Edition Fossil Researcher #101",
+ "game": "pokemon",
+ "match": [
+  "FOSSIL RESEARCHER",
+  "RISING FIST",
+  "101"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-07",
+   "g": "PSA 10",
+   "usd": 251,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-05",
+   "g": "PSA 10",
+   "usd": 104,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/cf55b40c-4412-4e84-93c3-7fef0a0f1041/sold"
+ ],
+ "note": "Era sweep 2014 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

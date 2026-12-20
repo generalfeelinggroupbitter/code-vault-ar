@@ -1,0 +1,77 @@
+{
+ "id": "champions-festival-star-promo-xy27",
+ "name": "2014 Pokémon XY Black Star Promo Worlds 14-Quarter Finalist Champions Festival #XY27",
+ "game": "pokemon",
+ "match": [
+  "CHAMPIONS FESTIVAL",
+  "STAR",
+  "XY27"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-17",
+   "g": "PSA 8",
+   "usd": 425,
+   "v": "Alt-reported Heritage (auction)"
+  },
+  {
+   "d": "2026-11-28",
+   "g": "CGC 8",
+   "usd": 1125,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-22",
+   "g": "CGC 9",
+   "usd": 5520,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-20",
+   "g": "CGC 8",
+   "usd": 31100,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-07",
+   "g": "PSA 8",
+   "usd": 1250,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-25",
+   "g": "PSA 8",
+   "usd": 7500,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-13",
+   "g": "PSA 9",
+   "usd": 1305,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-13",
+   "g": "PSA 8",
+   "usd": 2029,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/a0cea250-1301-432b-925a-5fbfc6afaddf/sold",
+  "https://alt.xyz/itm/e4b45f99-321e-4ce4-8417-0e9477fc7585/sold",
+  "https://alt.xyz/itm/7290b775-beaf-47aa-8945-7a77bfa0fab1/sold"
+ ],
+ "note": "Era sweep 2014 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

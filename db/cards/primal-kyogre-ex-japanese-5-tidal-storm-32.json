@@ -1,0 +1,37 @@
+{
+ "id": "primal-kyogre-ex-japanese-5-tidal-storm-32",
+ "name": "2014 Pokémon XY 5 Tidal Storm Unlimited Japanese Primal Kyogre Ex #32",
+ "game": "pokemon",
+ "match": [
+  "PRIMAL KYOGRE EX",
+  "5 TIDAL STORM",
+  "32"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-14",
+   "g": "PSA 10",
+   "usd": 289,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-01",
+   "g": "CGC 10",
+   "usd": 100,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/617bafad-5b1b-4b95-868b-a5594413c200/sold"
+ ],
+ "note": "Era sweep 2014 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

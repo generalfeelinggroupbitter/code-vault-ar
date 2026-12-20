@@ -1,0 +1,43 @@
+{
+ "id": "camerupt-ex-japanese-gaia-volcano-1st-edition-21",
+ "name": "2014 Pokémon Gaia Volcano 1st Edition Japanese Camerupt Ex #21",
+ "game": "pokemon",
+ "match": [
+  "CAMERUPT EX",
+  "GAIA VOLCANO",
+  "21"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-14",
+   "g": "PSA 10",
+   "usd": 89,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-14",
+   "g": "PSA 10",
+   "usd": 90,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-09",
+   "g": "PSA 10",
+   "usd": 93,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/2e8243cf-5962-4b76-a9e0-3bf45143d745/sold"
+ ],
+ "note": "Era sweep 2014 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

@@ -1,0 +1,39 @@
+{
+ "id": "jolteon-korean-promo-69",
+ "name": "2014 Pokémon Black and White Promo Korean Eevee 2080 Toothbrush Set Jolteon #69",
+ "game": "pokemon",
+ "match": [
+  "JOLTEON",
+  "KOREAN",
+  "69"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-15",
+   "g": "PSA 9",
+   "usd": 311,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-10-15",
+   "g": "PSA 10",
+   "usd": 935,
+   "v": "Alt-reported Alt (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/d1c94795-2159-47ce-88a1-df06c9e85cc1/sold"
+ ],
+ "note": "Era sweep 2014 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

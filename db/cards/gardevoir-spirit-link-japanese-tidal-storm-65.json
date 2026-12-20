@@ -1,0 +1,43 @@
+{
+ "id": "gardevoir-spirit-link-japanese-tidal-storm-65",
+ "name": "2014 Pokémon Japanese XY Tidal Storm Tidal Storm Gardevoir Spirit Link #65",
+ "game": "pokemon",
+ "match": [
+  "GARDEVOIR SPIRIT LINK",
+  "TIDAL STORM",
+  "65"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-19",
+   "g": "PSA 10",
+   "usd": 160,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-30",
+   "g": "PSA 10",
+   "usd": 150,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-11",
+   "g": "PSA 10",
+   "usd": 158,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/5e2646bb-495f-4fa6-a111-05eae0a0e894/sold"
+ ],
+ "note": "Era sweep 2014 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

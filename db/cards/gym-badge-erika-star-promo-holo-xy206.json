@@ -1,0 +1,40 @@
+{
+ "id": "gym-badge-erika-star-promo-holo-xy206",
+ "name": "2014 Pokémon XY Black Star Promo Pokémon League Holo Gym Badge Erika #XY206",
+ "game": "pokemon",
+ "match": [
+  "GYM BADGE ERIKA",
+  "STAR",
+  "XY206"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-07",
+   "g": "PSA 9",
+   "usd": 60,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-05",
+   "g": "BGS 9",
+   "usd": 55,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/6b9a54f0-3d8c-44c7-abe5-144d0770362c/sold"
+ ],
+ "note": "Era sweep 2014 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

@@ -1,0 +1,37 @@
+{
+ "id": "espurr-japanese-wild-blaze-1st-edition-37",
+ "name": "2014 Pokémon Wild Blaze 1st Edition Japanese Espurr #37",
+ "game": "pokemon",
+ "match": [
+  "ESPURR",
+  "WILD BLAZE",
+  "37"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-18",
+   "g": "PSA 10",
+   "usd": 81,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-04",
+   "g": "PSA 10",
+   "usd": 90,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/c2c5c579-5b75-42ce-a8ff-e4cdde7e9aa7/sold"
+ ],
+ "note": "Era sweep 2014 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

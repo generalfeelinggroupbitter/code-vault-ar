@@ -1,0 +1,45 @@
+{
+ "id": "feraligatr-reverse-foil-phantom-forces-reverse-holo-17",
+ "name": "2014 Pokémon XY Phantom Forces Holo Feraligatr-Reverse Foil #17",
+ "game": "pokemon",
+ "match": [
+  "FERALIGATR REVERSE FOIL",
+  "PHANTOM FORCES",
+  "17"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-09",
+   "g": "PSA 7",
+   "usd": 54,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-18",
+   "g": "PSA 9",
+   "usd": 417,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-10",
+   "g": "PSA 8",
+   "usd": 53,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/a93a626a-7825-4cfe-9131-6049ad35873f/sold"
+ ],
+ "note": "Era sweep 2014 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

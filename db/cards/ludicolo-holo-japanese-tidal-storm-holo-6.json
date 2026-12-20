@@ -1,0 +1,39 @@
+{
+ "id": "ludicolo-holo-japanese-tidal-storm-holo-6",
+ "name": "2014 Pokémon Japanese XY Tidal Storm Ludicolo Holo #006",
+ "game": "pokemon",
+ "match": [
+  "LUDICOLO HOLO",
+  "TIDAL STORM",
+  "6"
+ ],
+ "not": [
+  "REVERSE"
+ ],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-19",
+   "g": "PSA 10",
+   "usd": 225,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-04",
+   "g": "PSA 10",
+   "usd": 72,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/f23add4e-c760-4506-a941-37fd1b06176f/sold"
+ ],
+ "note": "Era sweep 2014 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

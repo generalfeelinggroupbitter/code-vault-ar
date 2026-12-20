@@ -1,0 +1,37 @@
+{
+ "id": "primal-kyogre-ex-japanese-tidal-storm-73",
+ "name": "2014 Pokémon XY Tidal Storm Japanese Primal Kyogre Ex #73",
+ "game": "pokemon",
+ "match": [
+  "PRIMAL KYOGRE EX",
+  "TIDAL STORM",
+  "73"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-03",
+   "g": "PSA 10",
+   "usd": 1661,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-11-17",
+   "g": "PSA 9",
+   "usd": 449,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/5401cb18-c320-417d-8fbc-cefd76b34e73/sold"
+ ],
+ "note": "Era sweep 2014 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

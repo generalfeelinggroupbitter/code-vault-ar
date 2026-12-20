@@ -1,0 +1,37 @@
+{
+ "id": "kingdra-japanese-tidal-storm-1st-edition-52",
+ "name": "2014 Pokémon Tidal Storm 1st Edition Japanese Kingdra #52",
+ "game": "pokemon",
+ "match": [
+  "KINGDRA",
+  "TIDAL STORM",
+  "52"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-21",
+   "g": "PSA 10",
+   "usd": 100,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-03",
+   "g": "PSA 10",
+   "usd": 95,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/4405a5a3-6ef6-4559-98d1-52d2f104c64d/sold"
+ ],
+ "note": "Era sweep 2014 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

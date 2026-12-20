@@ -1,0 +1,37 @@
+{
+ "id": "sceptile-japanese-gaia-volcano-1st-edition-6",
+ "name": "2014 Pokémon Gaia Volcano 1st Edition Japanese Sceptile #6",
+ "game": "pokemon",
+ "match": [
+  "SCEPTILE",
+  "GAIA VOLCANO",
+  "6"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-29",
+   "g": "CGC 10",
+   "usd": 110,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-04",
+   "g": "PSA 10",
+   "usd": 150,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/fba651d6-f1cf-435f-877d-6cf25d88e912/sold"
+ ],
+ "note": "Era sweep 2014 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

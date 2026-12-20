@@ -1,0 +1,43 @@
+{
+ "id": "manaphy-japanese-tidal-storm-xy5-green-1st-edition-33",
+ "name": "2014 Tidal Storm - Xy5 (Green) Japanese 1st Edition Manaphy #33",
+ "game": "pokemon",
+ "match": [
+  "MANAPHY",
+  "TIDAL STORM XY5 GREEN",
+  "33"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-09",
+   "g": "PSA 10",
+   "usd": 115,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-22",
+   "g": "PSA 10",
+   "usd": 100,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-21",
+   "g": "PSA 10",
+   "usd": 109,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/008322b4-8673-4145-8f5e-a2f18c787349/sold"
+ ],
+ "note": "Era sweep 2014 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

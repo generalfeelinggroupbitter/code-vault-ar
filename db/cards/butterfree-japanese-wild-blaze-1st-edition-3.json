@@ -1,0 +1,37 @@
+{
+ "id": "butterfree-japanese-wild-blaze-1st-edition-3",
+ "name": "2014 Pokémon Wild Blaze 1st Edition Japanese Butterfree #3",
+ "game": "pokemon",
+ "match": [
+  "BUTTERFREE",
+  "WILD BLAZE",
+  "3"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-02",
+   "g": "PSA 10",
+   "usd": 51,
+   "v": "Alt-reported CardHobby (auction)"
+  },
+  {
+   "d": "2026-10-03",
+   "g": "PSA 10",
+   "usd": 66,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/7220ed6e-f989-4e54-889c-c96ac3b9a840/sold"
+ ],
+ "note": "Era sweep 2014 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

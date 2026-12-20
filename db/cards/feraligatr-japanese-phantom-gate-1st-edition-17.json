@@ -1,0 +1,37 @@
+{
+ "id": "feraligatr-japanese-phantom-gate-1st-edition-17",
+ "name": "2014 Pokémon Phantom Gate 1st Edition Japanese Feraligatr #17",
+ "game": "pokemon",
+ "match": [
+  "FERALIGATR",
+  "PHANTOM GATE",
+  "17"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-21",
+   "g": "PSA 10",
+   "usd": 232,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-05",
+   "g": "PSA 10",
+   "usd": 200,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/83810f04-5134-4656-9854-297a0a400b33/sold"
+ ],
+ "note": "Era sweep 2014 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

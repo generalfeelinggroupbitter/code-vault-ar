@@ -1,0 +1,37 @@
+{
+ "id": "jynx-japanese-rising-fist-1st-edition-35",
+ "name": "2014 Pokémon Rising Fist 1st Edition Japanese Jynx #35",
+ "game": "pokemon",
+ "match": [
+  "JYNX",
+  "RISING FIST",
+  "35"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-29",
+   "g": "PSA 10",
+   "usd": 188,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-28",
+   "g": "PSA 10",
+   "usd": 225,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/e97d8316-ab1c-42c5-8a76-0fe8a00e3852/sold"
+ ],
+ "note": "Era sweep 2014 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

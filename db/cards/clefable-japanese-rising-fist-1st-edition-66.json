@@ -1,0 +1,37 @@
+{
+ "id": "clefable-japanese-rising-fist-1st-edition-66",
+ "name": "2014 Pokémon Rising Fist 1st Edition Japanese Clefable #66",
+ "game": "pokemon",
+ "match": [
+  "CLEFABLE",
+  "RISING FIST",
+  "66"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-05",
+   "g": "PSA 10",
+   "usd": 81,
+   "v": "Alt-reported CardHobby (auction)"
+  },
+  {
+   "d": "2026-10-10",
+   "g": "PSA 10",
+   "usd": 80,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/a1f778bc-1baf-4594-816e-a089d45c03df/sold"
+ ],
+ "note": "Era sweep 2014 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

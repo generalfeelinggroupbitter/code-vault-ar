@@ -1,0 +1,38 @@
+{
+ "id": "champions-festival-promo-xy27",
+ "name": "2014 Pokémon XY Promo Champions Festival #XY27",
+ "game": "pokemon",
+ "match": [
+  "CHAMPIONS FESTIVAL",
+  "XY27"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-15",
+   "g": "CGC 8",
+   "usd": 322,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-16",
+   "g": "CGC 7",
+   "usd": 326,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/7d8ea6b5-dc9a-4f17-a0da-e27170822c2a/sold"
+ ],
+ "note": "Era sweep 2014 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

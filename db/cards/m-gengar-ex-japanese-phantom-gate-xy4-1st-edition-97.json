@@ -1,0 +1,37 @@
+{
+ "id": "m-gengar-ex-japanese-phantom-gate-xy4-1st-edition-97",
+ "name": "2014 Phantom Gate - Xy4 Japanese 1st Edition M Gengar Ex #97",
+ "game": "pokemon",
+ "match": [
+  "M GENGAR EX",
+  "PHANTOM GATE XY4",
+  "97"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-25",
+   "g": "CGC 9",
+   "usd": 500,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-10-11",
+   "g": "CGC 9",
+   "usd": 348,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/9f4831d5-c383-4dec-9598-1632631c9669/sold"
+ ],
+ "note": "Era sweep 2014 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

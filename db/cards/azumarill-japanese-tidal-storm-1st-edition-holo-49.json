@@ -1,0 +1,39 @@
+{
+ "id": "azumarill-japanese-tidal-storm-1st-edition-holo-49",
+ "name": "2014 Pokémon Tidal Storm Japanese 1st Edition Holo Azumarill #49",
+ "game": "pokemon",
+ "match": [
+  "AZUMARILL",
+  "TIDAL STORM",
+  "49"
+ ],
+ "not": [
+  "REVERSE"
+ ],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-17",
+   "g": "PSA 10",
+   "usd": 270,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-18",
+   "g": "PSA 10",
+   "usd": 205,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/ace888e2-0cbc-4ad1-b44e-9012e70fb279/sold"
+ ],
+ "note": "Era sweep 2014 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

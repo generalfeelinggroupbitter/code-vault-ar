@@ -1,0 +1,37 @@
+{
+ "id": "leafeon-japanese-rising-fist-1st-edition-7",
+ "name": "2014 Pokémon Japanese XY Rising Fist 1st Edition Leafeon #7",
+ "game": "pokemon",
+ "match": [
+  "LEAFEON",
+  "RISING FIST",
+  "7"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-01",
+   "g": "PSA 10",
+   "usd": 61,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-27",
+   "g": "PSA 10",
+   "usd": 61,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/f5118e94-6cc1-4f72-9f20-1449b8f6717c/sold"
+ ],
+ "note": "Era sweep 2014 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

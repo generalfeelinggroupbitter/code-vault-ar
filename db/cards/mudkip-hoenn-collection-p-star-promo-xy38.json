@@ -1,0 +1,39 @@
+{
+ "id": "mudkip-hoenn-collection-p-star-promo-xy38",
+ "name": "2014 Star Pokémon XY Black Promos Mudkip/(Hoenn Collection) P #XY38",
+ "game": "pokemon",
+ "match": [
+  "MUDKIP HOENN COLLECTION P",
+  "STAR",
+  "XY38"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-18",
+   "g": "BGS 8.5",
+   "usd": 680,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-22",
+   "g": "BGS 8.5",
+   "usd": 449,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/a6681244-4939-4bd9-ae94-5d6124613472/sold"
+ ],
+ "note": "Era sweep 2014 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

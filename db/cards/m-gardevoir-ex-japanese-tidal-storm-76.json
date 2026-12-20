@@ -1,0 +1,37 @@
+{
+ "id": "m-gardevoir-ex-japanese-tidal-storm-76",
+ "name": "2014 Pokémon Japanese XY Tidal Storm M Gardevoir Ex #76",
+ "game": "pokemon",
+ "match": [
+  "M GARDEVOIR EX",
+  "TIDAL STORM",
+  "76"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-11",
+   "g": "PSA 9",
+   "usd": 180,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-23",
+   "g": "PSA 10",
+   "usd": 634,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/cc7d2e4a-0a96-44ce-9765-65e66a7ac3a3/sold"
+ ],
+ "note": "Era sweep 2014 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

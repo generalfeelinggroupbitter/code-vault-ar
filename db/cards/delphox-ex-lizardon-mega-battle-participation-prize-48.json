@@ -1,0 +1,45 @@
+{
+ "id": "delphox-ex-lizardon-mega-battle-participation-prize-48",
+ "name": "2014 Pokémon XY Lizardon Mega Battle Participation Prize Delphox Ex #048XYP",
+ "game": "pokemon",
+ "match": [
+  "DELPHOX EX",
+  "LIZARDON MEGA BATTLE PARTICIPATION PRIZE",
+  "48XYP"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-16",
+   "g": "PSA 10",
+   "usd": 165,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-11-15",
+   "g": "PSA 10",
+   "usd": 200,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-13",
+   "g": "PSA 10",
+   "usd": 131,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/31476d5e-9a76-49df-81ea-53f7f0117cce/sold"
+ ],
+ "note": "Era sweep 2014 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

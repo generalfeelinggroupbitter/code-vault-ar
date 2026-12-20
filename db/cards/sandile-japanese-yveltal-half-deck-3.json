@@ -1,0 +1,37 @@
+{
+ "id": "sandile-japanese-yveltal-half-deck-3",
+ "name": "2014 Pokémon XY Yveltal Half Deck Japanese Sandile #003",
+ "game": "pokemon",
+ "match": [
+  "SANDILE",
+  "YVELTAL HALF DECK",
+  "3"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-14",
+   "g": "PSA 10",
+   "usd": 75,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-30",
+   "g": "PSA 10",
+   "usd": 80,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/f9b2c1cc-d5b2-45de-8918-667f8d705dfa/sold"
+ ],
+ "note": "Era sweep 2014 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

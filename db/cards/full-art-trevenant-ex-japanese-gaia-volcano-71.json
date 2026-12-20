@@ -1,0 +1,37 @@
+{
+ "id": "full-art-trevenant-ex-japanese-gaia-volcano-71",
+ "name": "2014 Pokémon Japanese XY Gaia Volcano Full Art/Trevenant Ex #71",
+ "game": "pokemon",
+ "match": [
+  "FULL ART TREVENANT EX",
+  "GAIA VOLCANO",
+  "71"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-06",
+   "g": "PSA 10",
+   "usd": 264,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-27",
+   "g": "PSA 10",
+   "usd": 1200,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/5fc9b769-eae0-497f-9a8d-0e3975957262/sold"
+ ],
+ "note": "Era sweep 2014 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}
