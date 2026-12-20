@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 420254 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 420345 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -79034,11 +79034,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-06-28 at $8
 
 ## 2012 Pokémon Black & White Dark Explorers Crosshatch-2012 Winter Regional Championships-Staff Flareon #12
-`flareon-dark-explorers-staff-12` · checked 2026-12-20 · https://alt.xyz/itm/e29c47ad-ff7c-4d6e-b233-ab7fd355ecd4/sold
+`flareon-dark-explorers-staff-12` · checked 2026-12-21 · https://alt.xyz/itm/e29c47ad-ff7c-4d6e-b233-ab7fd355ecd4/sold, https://alt.xyz/itm/23f5c208-daf9-4377-8f29-2a909938c090/sold
 
-- **PSA 9**: 3 sales, newest 2026-12-17 at $1,250
-- **CGC 10**: 3 sales, newest 2026-10-06 at $1,800
-- **CGC 8.5**: 1 sale, newest 2026-12-05 at $750
+- **PSA 10**: 2 sales, newest 2025-04-16 at $270
+- **PSA 9**: 16 sales, newest 2026-10-25 at $1,286
+- **PSA 8**: 10 sales, newest 2026-05-30 at $1,029
+- **PSA 7**: 4 sales, newest 2026-04-26 at $485
+- **PSA 6**: 3 sales, newest 2026-03-25 at $375
+- **CGC 10**: 14 sales, newest 2026-10-06 at $1,800
+- **CGC 9.5**: 1 sale, newest 2026-09-07 at $610
+- **CGC 9**: 6 sales, newest 2026-04-12 at $618
+- **CGC 8.5**: 3 sales, newest 2026-12-05 at $750
+- **CGC 8**: 1 sale, newest 2024-07-18 at $190
 - **CGC 6**: 1 sale, newest 2026-09-26 at $600
 - **CGC 7.5**: 1 sale, newest 2026-10-20 at $800
 
@@ -79156,11 +79163,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-12-15 at $100
 
 ## 2012 Pokémon Black & White Dragons Exalted Slaking #103
-`slaking-dragons-exalted-103` · checked 2026-12-20 · https://alt.xyz/itm/de2ec9d9-31f8-40eb-83f0-2bb62b87666d/sold
+`slaking-dragons-exalted-103` · checked 2026-12-21 · https://alt.xyz/itm/de2ec9d9-31f8-40eb-83f0-2bb62b87666d/sold, https://alt.xyz/itm/2743cf36-5c56-41cf-96e8-eb50cd620384/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-23 at $1,701
-- **PSA 9**: 3 sales, newest 2026-10-10 at $145
+- **PSA 10**: 16 sales, newest 2026-11-23 at $1,701
+- **PSA 9**: 16 sales, newest 2026-10-10 at $145
+- **PSA 8**: 6 sales, newest 2026-11-20 at $30
 - **CGC 10**: 1 sale, newest 2026-10-25 at $126
+- **CGC 8.5**: 2 sales, newest 2026-06-19 at $15
+- **CGC 6**: 1 sale, newest 2025-03-14 at $2
+- **CGC Authentic**: 2 sales, newest 2026-09-02 at $5
 
 ## 2012 Pokémon Black & White Dragons Exalted Terrakion Ex #121
 `terrakion-ex-dragons-exalted-121` · checked 2026-12-20 · https://alt.xyz/itm/cf3822af-0168-4e00-976c-266b6382153a/sold
