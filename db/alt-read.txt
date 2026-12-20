@@ -10654,3 +10654,5 @@ terrakion-japanese-promo-38 | ONEREAD-DONE | 2026-12-20 | replaced 8 sales (last
 regigigas-ex-japanese-hail-blizzard-1st-edition-55 | ONEREAD-DONE | 2026-12-20 | replaced 5 sales (last 12 months + Alt's span per grade) with 50 from Alt; pop 22 grades
 klinklang-holo-76 | ONEREAD-DONE | 2026-12-20 | replaced 6 sales (last 12 months + Alt's span per grade) with 35 from Alt; pop 17 grades
 water-energy-call-of-legends-promo-9095 | ONEREAD-DONE | 2026-12-20 | replaced 8 sales (last 12 months + Alt's span per grade) with 72 from Alt; pop 22 grades
+darkness-energy-call-of-legends-promo-holo-94 | ONEREAD-DONE | 2026-12-20 | replaced 11 sales (last 12 months + Alt's span per grade) with 77 from Alt; pop 26 grades
+water-energy-call-of-legends-90 | ONEREAD-DONE | 2026-12-20 | replaced 7 sales (last 12 months + Alt's span per grade) with 61 from Alt; pop 22 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 407966 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 408086 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -76320,13 +76320,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 2 sales, newest 2026-12-08 at $150
 
 ## 2011 Pokémon Call of Legends Promos Crosshatch Play Holo Darkness Energy #94
-`darkness-energy-call-of-legends-promo-holo-94` · checked 2026-12-20 · https://alt.xyz/itm/94620142-5de6-4f70-9e83-f4bccc115548/sold
+`darkness-energy-call-of-legends-promo-holo-94` · checked 2026-12-20 · https://alt.xyz/itm/94620142-5de6-4f70-9e83-f4bccc115548/sold, https://alt.xyz/itm/48ecf169-0b4b-4366-807c-a2531c3cbb13/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-10 at $1,282
-- **PSA 9**: 3 sales, newest 2026-11-28 at $300
-- **PSA 8**: 2 sales, newest 2026-12-09 at $193
-- **CGC 9**: 1 sale, newest 2026-10-25 at $155
-- **CGC 8.5**: 1 sale, newest 2026-12-02 at $143
+- **PSA 10**: 16 sales, newest 2026-12-10 at $1,282
+- **PSA 9**: 16 sales, newest 2026-11-28 at $300
+- **PSA 8**: 15 sales, newest 2026-12-09 at $193
+- **PSA 7**: 7 sales, newest 2026-09-06 at $195
+- **PSA 6**: 4 sales, newest 2026-07-26 at $74
+- **PSA 3**: 1 sale, newest 2026-12-01 at $30
+- **CGC 10**: 4 sales, newest 2026-08-28 at $406
+- **CGC 9**: 4 sales, newest 2026-10-25 at $155
+- **CGC 8.5**: 4 sales, newest 2026-12-02 at $143
+- **CGC 8**: 3 sales, newest 2026-09-13 at $138
+- **CGC 5**: 1 sale, newest 2025-03-02 at $70
+- **CGC 6.5**: 1 sale, newest 2025-05-03 at $80
+- **CGC 7.5**: 1 sale, newest 2025-09-07 at $82
 
 ## 2011 Pokémon Call of Legends Promos Fighting Energy #9395
 `fighting-energy-call-of-legends-promo-9395` · checked 2026-12-20 · https://alt.xyz/itm/9c8c3d84-34a8-45de-af27-7eb317c632a8/sold
@@ -76882,13 +76890,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 1 sale, newest 2026-11-02 at $71
 
 ## 2011 Pokémon Call of Legends Water Energy #90
-`water-energy-call-of-legends-90` · checked 2026-12-20 · https://alt.xyz/itm/124de923-714d-450e-9992-5d3b0b4e66d6/sold
+`water-energy-call-of-legends-90` · checked 2026-12-20 · https://alt.xyz/itm/124de923-714d-450e-9992-5d3b0b4e66d6/sold, https://alt.xyz/itm/6cfb7136-8be6-4745-b67f-d334f0e6da0d/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-30 at $2,026
-- **PSA 9**: 3 sales, newest 2026-11-22 at $153
-- **PSA 8**: 1 sale, newest 2026-09-26 at $126
-- **PSA 7**: 1 sale, newest 2026-11-20 at $60
-- **BGS 9**: 1 sale, newest 2026-10-01 at $108
+- **PSA 10**: 10 sales, newest 2026-10-30 at $2,026
+- **PSA 9**: 15 sales, newest 2026-11-22 at $153
+- **PSA 8**: 14 sales, newest 2026-09-26 at $126
+- **PSA 7**: 6 sales, newest 2026-11-20 at $60
+- **PSA 6**: 2 sales, newest 2026-05-24 at $80
+- **PSA 5**: 1 sale, newest 2022-09-29 at $13
+- **CGC 9**: 3 sales, newest 2026-06-15 at $119
+- **CGC 8.5**: 2 sales, newest 2024-11-18 at $18
+- **BGS 9.5**: 1 sale, newest 2025-08-20 at $350
+- **BGS 9**: 3 sales, newest 2026-10-01 at $108
+- **BGS 8.5**: 1 sale, newest 2025-04-14 at $49
+- **CGC 7.5**: 1 sale, newest 2024-03-28 at $42
+- **PSA Authentic**: 2 sales, newest 2026-09-24 at $275
 
 ## 2011 Pokémon Dark Rush 1st Edition Japanese Aerodactyl #39
 `aerodactyl-japanese-dark-rush-1st-edition-39` · checked 2026-12-20 · https://alt.xyz/itm/49ebbe39-8255-47fc-ad97-f1a1264004dd/sold
