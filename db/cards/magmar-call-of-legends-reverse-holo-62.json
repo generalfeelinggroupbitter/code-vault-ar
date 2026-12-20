@@ -22,10 +22,10 @@
    "v": "Alt-reported PWCC/Fanatics Collect (auction)"
   },
   {
-   "d": "2026-10-31",
-   "g": "PSA 8",
-   "usd": 300,
-   "v": "Alt-reported eBay (best offer)"
+   "d": "2026-10-24",
+   "g": "PSA 6",
+   "usd": 46,
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-10-04",
@@ -34,10 +34,22 @@
    "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-09-27",
+   "d": "2026-07-12",
+   "g": "PSA 7",
+   "usd": 40,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2024-09-22",
    "g": "PSA 10",
-   "usd": 4680,
-   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+   "usd": 13,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2023-11-26",
+   "g": "PSA 10",
+   "usd": 26,
+   "v": "Alt-reported eBay (auction)"
   }
  ],
  "searched": [
@@ -45,8 +57,31 @@
  ],
  "sources": [
   "https://alt.xyz/itm/e5d7d370-bbaa-42e8-8536-fa7c3af74dd6/sold",
-  "https://alt.xyz/itm/2afa50ab-d989-4a84-89b9-35a51971aba8/sold"
+  "https://alt.xyz/itm/2afa50ab-d989-4a84-89b9-35a51971aba8/sold",
+  "https://alt.xyz/itm/c6c83af4-45d8-4a61-b6eb-2f80f423be59/sold"
  ],
  "note": "Era sweep 2011 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
- "asOf": "2026-12-20"
+ "asOf": "2026-12-20",
+ "pop": [
+  [
+   "PSA 10",
+   2
+  ],
+  [
+   "PSA 9",
+   5
+  ],
+  [
+   "PSA 8",
+   2
+  ],
+  [
+   "PSA 7",
+   1
+  ],
+  [
+   "PSA 6",
+   1
+  ]
+ ]
 }

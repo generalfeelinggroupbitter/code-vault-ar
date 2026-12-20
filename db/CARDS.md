@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 406837 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 406895 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -76500,10 +76500,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 2 sales, newest 2026-10-21 at $80
 
 ## 2011 Pokémon Call of Legends Reverse Holo Magmar #62
-`magmar-call-of-legends-reverse-holo-62` · checked 2026-12-20 · https://alt.xyz/itm/e5d7d370-bbaa-42e8-8536-fa7c3af74dd6/sold, https://alt.xyz/itm/2afa50ab-d989-4a84-89b9-35a51971aba8/sold
+`magmar-call-of-legends-reverse-holo-62` · checked 2026-12-20 · https://alt.xyz/itm/e5d7d370-bbaa-42e8-8536-fa7c3af74dd6/sold, https://alt.xyz/itm/2afa50ab-d989-4a84-89b9-35a51971aba8/sold, https://alt.xyz/itm/c6c83af4-45d8-4a61-b6eb-2f80f423be59/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-01 at $1,350
-- **PSA 8**: 1 sale, newest 2026-10-31 at $300
+- **PSA 10**: 4 sales, newest 2026-11-01 at $1,350
+- **PSA 7**: 1 sale, newest 2026-07-12 at $40
+- **PSA 6**: 1 sale, newest 2026-10-24 at $46
 
 ## 2011 Pokémon Call of Legends Reverse Holo Magmortar #16
 `magmortar-call-of-legends-reverse-holo-16` · checked 2026-12-20 · https://alt.xyz/itm/5303f7fc-de40-403b-8703-63da235a1649/sold, https://alt.xyz/itm/87b8ba8b-82e2-4d66-a4a0-2a352bebd52a/sold
@@ -76558,10 +76559,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9.5**: 1 sale, newest 2026-10-16 at $184
 
 ## 2011 Pokémon Call of Legends Reverse Holo Psychic Energy #92
-`psychic-energy-call-of-legends-reverse-holo-92` · checked 2026-12-20 · https://alt.xyz/itm/25d2e938-1dd6-42b0-8bb8-5d7f6af150f0/sold
+`psychic-energy-call-of-legends-reverse-holo-92` · checked 2026-12-20 · https://alt.xyz/itm/25d2e938-1dd6-42b0-8bb8-5d7f6af150f0/sold, https://alt.xyz/itm/f5c1e19a-703b-4869-9e6f-b7b520d53281/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-18 at $4,320
-- **CGC 8.5**: 1 sale, newest 2026-11-28 at $90
+- **PSA 10**: 3 sales, newest 2026-10-18 at $4,320
+- **PSA 9**: 16 sales, newest 2026-03-07 at $200
+- **PSA 8**: 16 sales, newest 2026-07-26 at $86
+- **PSA 7**: 11 sales, newest 2026-11-08 at $53
+- **PSA 6**: 5 sales, newest 2025-03-07 at $40
+- **CGC 10**: 1 sale, newest 2025-02-03 at $200
+- **CGC 9**: 1 sale, newest 2025-03-25 at $90
+- **CGC 8.5**: 2 sales, newest 2026-11-28 at $90
+- **CGC 8**: 1 sale, newest 2023-10-02 at $19
+- **CGC 7**: 1 sale, newest 2025-10-21 at $2
+- **CGC 6.5**: 1 sale, newest 2026-02-24 at $35
 
 ## 2011 Pokémon Call of Legends Reverse Holo Quilava #49
 `quilava-call-of-legends-reverse-holo-49` · checked 2026-12-20 · https://alt.xyz/itm/c2981c10-7fdf-462b-bba4-d163ec45b69e/sold, https://alt.xyz/itm/34a504ed-c35b-4de6-bf59-004803edd2ff/sold
