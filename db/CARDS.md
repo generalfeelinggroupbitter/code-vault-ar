@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 425316 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 425354 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -82528,9 +82528,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-11-23 at $101
 
 ## 2012 Pokémon Everyone's Exciting Battle Collection Japanese Zoroark #035
-`zoroark-japanese-everyones-exciting-battle-collection-35` · checked 2026-12-20 · https://alt.xyz/itm/fce89a99-81ad-4ca3-b2bd-b8a9e512d237/sold
+`zoroark-japanese-everyones-exciting-battle-collection-35` · checked 2026-12-21 · https://alt.xyz/itm/fce89a99-81ad-4ca3-b2bd-b8a9e512d237/sold, https://alt.xyz/itm/3a1dd40b-ecd8-463c-a3de-f86c4d3047ea/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-12 at $350
+- **PSA 10**: 16 sales, newest 2026-11-12 at $350
+- **PSA 9**: 12 sales, newest 2026-11-15 at $32
+- **PSA 8**: 1 sale, newest 2023-11-15 at $11
+- **PSA 7**: 1 sale, newest 2026-12-03 at $41
+- **PSA 4**: 1 sale, newest 2026-02-25 at $35
 
 ## 2012 Pokémon Freeze Bolt 1st Edition Japanese Black Kyurem Ex #45
 `black-kyurem-ex-japanese-freeze-bolt-1st-edition-45` · checked 2026-12-20 · https://alt.xyz/itm/f259f6f6-5766-455f-a886-2c3b634964d9/sold
@@ -82744,9 +82748,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-11-02 at $42
 
 ## 2012 Pokémon Japanese Black & White Freeze Bolt 1st Edition Vileplume-Holo #3
-`vileplume-holo-japanese-freeze-bolt-1st-edition-holo-3` · checked 2026-12-20 · https://alt.xyz/itm/de3f8c55-3a88-40ae-a367-07baa29dc952/sold
+`vileplume-holo-japanese-freeze-bolt-1st-edition-holo-3` · checked 2026-12-21 · https://alt.xyz/itm/de3f8c55-3a88-40ae-a367-07baa29dc952/sold, https://alt.xyz/itm/8b6bd38c-cbec-4fd7-8b18-a349f6a455a6/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-29 at $349
+- **PSA 10**: 8 sales, newest 2026-11-29 at $349
+- **PSA 9**: 1 sale, newest 2026-08-02 at $16
+- **PSA 8**: 1 sale, newest 2025-10-12 at $26
+- **PSA 7**: 1 sale, newest 2025-10-19 at $35
 
 ## 2012 Pokémon Japanese Black & White Freeze Bolt Charizard #12
 `charizard-japanese-freeze-bolt-12` · checked 2026-12-21 · https://alt.xyz/itm/106021b8-5df1-4f31-9370-078c5ce58cef/sold, https://alt.xyz/itm/e4295fea-3a7e-438b-924d-8276d096a5ac/sold
