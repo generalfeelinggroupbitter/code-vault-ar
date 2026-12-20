@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 421181 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 421226 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -82558,11 +82558,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-10 at $360
 
 ## 2012 Pokémon Plasma Gale Japanese Charizard #77
-`charizard-japanese-plasma-gale-77` · checked 2026-12-20 · https://alt.xyz/itm/67684f7f-9ad0-434a-a2ad-bd42a7ae8d76/sold
+`charizard-japanese-plasma-gale-77` · checked 2026-12-21 · https://alt.xyz/itm/67684f7f-9ad0-434a-a2ad-bd42a7ae8d76/sold, https://alt.xyz/itm/72c4fd6b-ead5-4e59-a3bc-ce052ce40d20/sold
 
-- **PSA 8**: 1 sale, newest 2026-11-15 at $1,350
-- **PSA 4**: 1 sale, newest 2026-10-09 at $700
-- **PSA 1**: 2 sales, newest 2026-10-18 at $600
+- **PSA 10**: 11 sales, newest 2026-09-20 at $18,000
+- **PSA 9**: 5 sales, newest 2026-07-06 at $2,425
+- **PSA 8**: 3 sales, newest 2026-11-15 at $1,350
+- **PSA 7**: 2 sales, newest 2024-11-10 at $375
+- **PSA 6**: 1 sale, newest 2024-04-14 at $400
+- **PSA 5**: 2 sales, newest 2026-08-19 at $521
+- **PSA 4**: 2 sales, newest 2026-10-09 at $700
+- **PSA 3**: 1 sale, newest 2023-06-18 at $127
+- **PSA 2**: 1 sale, newest 2025-12-16 at $400
+- **PSA 1**: 6 sales, newest 2026-10-18 at $600
+- **CGC 8.5**: 2 sales, newest 2026-07-08 at $808
+- **CGC 7**: 2 sales, newest 2026-09-12 at $737
+- **BGS 9.5**: 2 sales, newest 2021-10-13 at $1,525
+- **BGS 8**: 2 sales, newest 2025-10-05 at $685
+- **BGS 5.5**: 1 sale, newest 2024-05-26 at $320
+- **CGC 5.5**: 2 sales, newest 2024-12-03 at $260
+- **CGC 6**: 2 sales, newest 2025-06-22 at $396
+- **CGC Pristine 10**: 2 sales, newest 2024-11-29 at $2,851
 
 ## 2012 Pokémon Plasma Gale Unlimited Japanese Articuno Ex #72
 `articuno-ex-japanese-plasma-gale-72` · checked 2026-12-21 · https://alt.xyz/itm/ad91fb46-2a2a-443b-b213-7dfc9459f8fe/sold, https://alt.xyz/itm/3592eb1b-b004-4ebb-8afe-25f377861c81/sold
