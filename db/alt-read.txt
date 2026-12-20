@@ -11158,3 +11158,5 @@ charmander-japanese-freeze-bolt-1st-edition-10 | ONEREAD-DONE | 2026-12-21 | rep
 celebi-ex-japanese-cold-flare-1st-edition-4 | ONEREAD-DONE | 2026-12-21 | replaced 5 sales (last 12 months + Alt's span per grade) with 42 from Alt; pop 18 grades
 zoroark-japanese-everyones-exciting-battle-collection-35 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 31 from Alt; pop 7 grades
 vileplume-holo-japanese-freeze-bolt-1st-edition-holo-3 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 11 from Alt; pop 4 grades
+reshiram-japanese-thunder-knuckle-1st-edition-8 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 37 from Alt; pop 14 grades
+serperior-japanese-promo-holo-198 | ONEREAD-DONE | 2026-12-21 | replaced 5 sales (last 12 months + Alt's span per grade) with 1 from Alt
