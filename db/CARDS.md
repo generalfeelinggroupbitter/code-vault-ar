@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 401681 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 401887 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -75477,54 +75477,77 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8.5**: 1 sale, newest 2026-11-04 at $335
 
 ## 2011 Pokémon Call of Legends Holo Lugia #15
-`lugia-call-of-legends-holo-15` · checked 2026-12-20 · https://alt.xyz/itm/47daae86-3779-49ab-9123-52f651b4c7c1/sold
+`lugia-call-of-legends-holo-15` · checked 2026-12-20 · https://alt.xyz/itm/47daae86-3779-49ab-9123-52f651b4c7c1/sold, https://alt.xyz/itm/57297e12-f972-4e2b-a641-256053c32afa/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-29 at $214,648
-- **PSA 9**: 14 sales, newest 2026-12-16 at $3,350
-- **PSA 8**: 16 sales, newest 2026-12-13 at $860
-- **PSA 7**: 16 sales, newest 2026-12-14 at $520
-- **PSA 6**: 10 sales, newest 2026-12-17 at $310
-- **PSA 5**: 9 sales, newest 2026-12-06 at $488
-- **CGC 9.5**: 1 sale, newest 2026-11-04 at $3,000
-- **CGC 9**: 5 sales, newest 2026-11-30 at $1,325
-- **CGC 8.5**: 2 sales, newest 2026-10-27 at $1,400
-- **CGC 8**: 1 sale, newest 2026-10-15 at $1,884
-- **BGS 9**: 3 sales, newest 2026-11-12 at $2,381
-- **BGS 8.5**: 3 sales, newest 2026-12-06 at $710
+- **PSA 10**: 7 sales, newest 2026-10-29 at $214,648
+- **PSA 9**: 11 sales, newest 2026-12-16 at $3,350
+- **PSA 8**: 15 sales, newest 2026-12-13 at $968
+- **PSA 7**: 15 sales, newest 2026-12-14 at $520
+- **PSA 6**: 14 sales, newest 2026-12-17 at $310
+- **PSA 5**: 16 sales, newest 2026-12-19 at $277
+- **PSA 4**: 2 sales, newest 2026-09-19 at $405
+- **PSA 3**: 2 sales, newest 2026-06-23 at $41
+- **PSA 2**: 2 sales, newest 2026-04-21 at $100
+- **PSA 1**: 6 sales, newest 2026-08-29 at $230
+- **CGC 10**: 6 sales, newest 2026-08-04 at $3,000
+- **CGC 9.5**: 3 sales, newest 2026-11-04 at $3,000
+- **CGC 9**: 15 sales, newest 2026-11-30 at $1,325
+- **CGC 8.5**: 16 sales, newest 2026-10-27 at $1,400
+- **CGC 8**: 16 sales, newest 2026-10-15 at $1,884
+- **CGC 7**: 1 sale, newest 2026-09-14 at $600
+- **BGS 9**: 6 sales, newest 2026-11-12 at $2,381
+- **BGS 8.5**: 8 sales, newest 2026-12-06 at $710
+- **BGS 8**: 2 sales, newest 2026-08-10 at $255
 - **CGC 3**: 1 sale, newest 2026-11-22 at $70
 - **CGC 4**: 1 sale, newest 2026-12-16 at $200
-- **CGC 5.5**: 1 sale, newest 2026-12-10 at $339
-- **CGC 6**: 3 sales, newest 2026-11-18 at $223
-- **CGC 7.5**: 3 sales, newest 2026-11-22 at $444
+- **CGC 5.5**: 2 sales, newest 2026-12-10 at $339
+- **CGC 6**: 5 sales, newest 2026-11-18 at $223
+- **CGC 6.5**: 2 sales, newest 2026-04-15 at $41
+- **CGC 7.5**: 7 sales, newest 2026-11-22 at $444
 - **PSA 8.5**: 2 sales, newest 2026-12-03 at $2,688
+- **SGC 5**: 1 sale, newest 2023-07-12 at $18
 - **SGC 9**: 1 sale, newest 2026-10-02 at $2,800
+- **SGC 9.5**: 1 sale, newest 2023-04-27 at $125
 
 ## 2011 Pokémon Call of Legends Holo Lugia #SL7
-`lugia-call-of-legends-holo-sl7` · checked 2026-12-20 · https://alt.xyz/itm/d2468187-37e0-488e-8c28-33cb473f70ed/sold
+`lugia-call-of-legends-holo-sl7` · checked 2026-12-20 · https://alt.xyz/itm/d2468187-37e0-488e-8c28-33cb473f70ed/sold, https://alt.xyz/itm/9f4bd764-acbe-41d4-8ee5-d2a397798924/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-12 at $750,000
-- **PSA 9**: 16 sales, newest 2026-12-15 at $13,600
+- **PSA 10**: 8 sales, newest 2026-11-12 at $750,000
+- **PSA 9**: 14 sales, newest 2026-12-15 at $13,600
 - **PSA 8**: 16 sales, newest 2026-12-10 at $4,506
-- **PSA 7**: 16 sales, newest 2026-12-17 at $3,289
-- **PSA 6**: 16 sales, newest 2026-12-16 at $1,400
+- **PSA 7**: 13 sales, newest 2026-12-17 at $3,289
+- **PSA 6**: 14 sales, newest 2026-12-16 at $1,400
 - **PSA 5**: 16 sales, newest 2026-12-19 at $1,156
-- **PSA 4**: 8 sales, newest 2026-12-06 at $671
-- **PSA 3**: 6 sales, newest 2026-12-17 at $720
-- **PSA 2**: 3 sales, newest 2026-11-29 at $620
-- **PSA 1**: 4 sales, newest 2026-11-06 at $970
-- **CGC 9**: 1 sale, newest 2026-10-18 at $8,988
-- **CGC 8.5**: 1 sale, newest 2026-12-03 at $2,642
-- **CGC 8**: 2 sales, newest 2026-11-08 at $3,700
-- **CGC 7**: 1 sale, newest 2026-11-10 at $2,800
-- **BGS 9**: 2 sales, newest 2026-10-29 at $10,200
-- **BGS 8.5**: 6 sales, newest 2026-12-03 at $2,828
-- **BGS 8**: 4 sales, newest 2026-12-13 at $2,815
-- **BGS 6.5**: 1 sale, newest 2026-10-25 at $1,800
-- **CGC 4.5**: 2 sales, newest 2026-11-14 at $869
-- **CGC 6**: 1 sale, newest 2026-10-27 at $2,500
-- **CGC 6.5**: 2 sales, newest 2026-11-10 at $2,500
-- **CGC 7.5**: 1 sale, newest 2026-11-01 at $3,000
+- **PSA 4**: 14 sales, newest 2026-12-06 at $716
+- **PSA 3**: 12 sales, newest 2026-12-17 at $720
+- **PSA 2**: 4 sales, newest 2026-11-29 at $620
+- **PSA 1**: 15 sales, newest 2026-11-06 at $970
+- **CGC 9.5**: 3 sales, newest 2025-05-15 at $1,010
+- **CGC 9**: 4 sales, newest 2026-10-18 at $8,988
+- **CGC 8.5**: 12 sales, newest 2026-12-03 at $2,642
+- **CGC 8**: 13 sales, newest 2026-11-08 at $3,700
+- **CGC 7**: 2 sales, newest 2026-11-10 at $2,800
+- **BGS 9.5**: 1 sale, newest 2025-05-04 at $2,180
+- **BGS 9**: 16 sales, newest 2026-10-29 at $10,200
+- **BGS 8.5**: 15 sales, newest 2026-12-03 at $2,828
+- **BGS 8**: 8 sales, newest 2026-12-13 at $2,815
+- **BGS 6**: 1 sale, newest 2026-06-06 at $750
+- **BGS 6.5**: 2 sales, newest 2026-10-25 at $1,800
+- **BGS 7**: 1 sale, newest 2024-03-28 at $193
+- **BGS 7.5**: 7 sales, newest 2026-09-10 at $2,200
+- **CGC 3.5**: 1 sale, newest 2026-08-21 at $474
+- **CGC 4**: 1 sale, newest 2026-07-04 at $400
+- **CGC 4.5**: 3 sales, newest 2026-11-14 at $869
+- **CGC 5**: 3 sales, newest 2026-09-08 at $580
+- **CGC 5.5**: 4 sales, newest 2025-11-10 at $285
+- **CGC 6**: 4 sales, newest 2026-10-27 at $2,500
+- **CGC 6.5**: 5 sales, newest 2026-11-10 at $2,500
+- **CGC 7.5**: 3 sales, newest 2026-11-01 at $3,000
+- **CGC Authentic**: 2 sales, newest 2026-07-19 at $216
 - **PSA 1.5**: 1 sale, newest 2026-10-10 at $2,000
+- **PSA 8.5**: 1 sale, newest 2026-02-27 at $1,281
+- **SGC 3**: 1 sale, newest 2024-03-13 at $50
+- **SGC 8.5**: 1 sale, newest 2023-03-05 at $300
 
 ## 2011 Pokémon Call of Legends Holo Magmortar #16
 `magmortar-call-of-legends-holo-16` · checked 2026-12-20 · https://alt.xyz/itm/33dcec24-fcca-4239-8f5c-04bd906a54a5/sold
