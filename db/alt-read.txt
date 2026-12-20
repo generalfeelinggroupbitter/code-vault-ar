@@ -10746,3 +10746,5 @@ jolteon-japanese-dark-rush-1st-edition-24 | ONEREAD-DONE | 2026-12-20 | replaced
 cobalion-japanese-red-collection-1st-edition-69 | ONEREAD-DONE | 2026-12-20 | replaced 11 sales (last 12 months + Alt's span per grade) with 47 from Alt; pop 18 grades
 clefairy-call-of-legends-reverse-holo-54 | ONEREAD-DONE | 2026-12-20 | replaced 4 sales (last 12 months + Alt's span per grade) with 13 from Alt; pop 13 grades
 darkness-energy-japanese-promo-89 | ONEREAD-DONE | 2026-12-20 | replaced 3 sales (last 12 months + Alt's span per grade) with 4 from Alt; pop 3 grades
+cleffa-reverse-foil-call-of-legends-reverse-holo-24 | ONEREAD-DONE | 2026-12-20 | replaced 2 sales (last 12 months + Alt's span per grade) with 11 from Alt; pop 5 grades
+victini-promo-bw32 | ONEREAD-DONE | 2026-12-20 | replaced 3 sales (last 12 months + Alt's span per grade) with 20 from Alt; pop 17 grades

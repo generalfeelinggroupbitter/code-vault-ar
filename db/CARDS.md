@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 410592 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 410618 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -74560,11 +74560,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2026-06-28 at $16
 
 ## 2011 Pokémon Black & White Promo Victini #BW32
-`victini-promo-bw32` · checked 2026-12-20 · https://alt.xyz/itm/e6dc3828-dc77-4fae-b28d-a23965f7d975/sold
+`victini-promo-bw32` · checked 2026-12-20 · https://alt.xyz/itm/e6dc3828-dc77-4fae-b28d-a23965f7d975/sold, https://alt.xyz/itm/bff6a3f0-d1d6-4d4c-94f8-0c2517cf81e1/sold
 
-- **PSA 8**: 1 sale, newest 2026-10-03 at $475
-- **PSA 7**: 1 sale, newest 2026-10-06 at $125
-- **CGC 9**: 1 sale, newest 2026-11-18 at $160
+- **PSA 9**: 3 sales, newest 2026-05-19 at $149
+- **PSA 8**: 4 sales, newest 2026-10-03 at $475
+- **PSA 7**: 3 sales, newest 2026-10-06 at $125
+- **PSA 6**: 1 sale, newest 2026-10-18 at $31
+- **PSA 5**: 1 sale, newest 2026-02-06 at $11
+- **CGC 9**: 2 sales, newest 2026-11-18 at $160
+- **CGC 8.5**: 1 sale, newest 2024-10-20 at $10
+- **CGC 4.5**: 1 sale, newest 2024-12-28 at $2
+- **CGC 5.5**: 1 sale, newest 2026-01-18 at $12
+- **CGC 6.5**: 1 sale, newest 2026-04-05 at $12
+- **CGC 7.5**: 2 sales, newest 2026-10-17 at $25
 
 ## 2011 Pokémon Black & White Reuniclus #57
 `reuniclus-57` · checked 2026-12-20 · https://alt.xyz/itm/7c4614a1-0c39-4e79-ac9a-797d16851f76/sold, https://alt.xyz/itm/17f7e0d7-59d4-4640-af2f-30b5e1046cdc/sold
@@ -76739,9 +76747,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-11-22 at $175
 
 ## 2011 Pokémon Call of Legends Reverse Holo Cleffa-Reverse Foil #24
-`cleffa-reverse-foil-call-of-legends-reverse-holo-24` · checked 2026-12-20 · https://alt.xyz/itm/41224d83-18e7-4ade-9164-40a13380de39/sold
+`cleffa-reverse-foil-call-of-legends-reverse-holo-24` · checked 2026-12-20 · https://alt.xyz/itm/41224d83-18e7-4ade-9164-40a13380de39/sold, https://alt.xyz/itm/de569215-19bf-410f-9d3d-ee054f481d72/sold
 
-- **PSA 9**: 2 sales, newest 2026-12-09 at $457
+- **PSA 9**: 7 sales, newest 2026-12-09 at $457
+- **PSA 8**: 3 sales, newest 2025-03-13 at $7
+- **PSA 5**: 1 sale, newest 2023-07-15 at $4
 
 ## 2011 Pokémon Call of Legends Reverse Holo Dialga #3
 `dialga-call-of-legends-reverse-holo-3` · checked 2026-12-20 · https://alt.xyz/itm/9a123a12-029d-4e3b-aebb-7dd8f0a620fd/sold, https://alt.xyz/itm/7efbee50-2dfa-466c-af7a-b1f81a2bc6f2/sold
