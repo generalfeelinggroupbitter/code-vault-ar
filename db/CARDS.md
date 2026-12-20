@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 418464 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 418503 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -79225,11 +79225,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7**: 1 sale, newest 2025-09-28 at $79
 
 ## 2012 Pokémon Black & White Promo Cracked Ice-Dark Explorers Luxio #BW34
-`luxio-promo-cracked-ice-bw34` · checked 2026-12-20 · https://alt.xyz/itm/297b7253-3365-4eed-8310-f457d7fa3b4f/sold
+`luxio-promo-cracked-ice-bw34` · checked 2026-12-21 · https://alt.xyz/itm/297b7253-3365-4eed-8310-f457d7fa3b4f/sold, https://alt.xyz/itm/db76d6a8-ce5d-4c81-ad74-853d49ec24cf/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-01 at $4,440
-- **PSA 9**: 2 sales, newest 2026-10-19 at $625
-- **PSA 8**: 1 sale, newest 2026-10-08 at $250
+- **PSA 10**: 8 sales, newest 2026-11-01 at $4,440
+- **PSA 9**: 11 sales, newest 2026-10-19 at $625
+- **PSA 8**: 4 sales, newest 2026-10-08 at $250
 - **CGC 9**: 1 sale, newest 2026-10-25 at $62
 
 ## 2012 Pokémon Black & White Promo Crobat #BW51
@@ -80566,10 +80566,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-10-03 at $149
 
 ## 2012 Pokémon Black and White Next Destinies Holo Cracked Ice Luxray #46
-`luxray-next-destinies-cracked-ice-holo-46` · checked 2026-12-20 · https://alt.xyz/itm/628295fa-d1c1-490f-b654-0d33f121af36/sold
+`luxray-next-destinies-cracked-ice-holo-46` · checked 2026-12-21 · https://alt.xyz/itm/628295fa-d1c1-490f-b654-0d33f121af36/sold, https://alt.xyz/itm/44a4296d-00e1-4635-a16a-29d1fa2dd535/sold
 
-- **PSA 10**: 1 sale, newest 2026-09-27 at $4,440
-- **PSA 9**: 1 sale, newest 2026-10-04 at $145
+- **PSA 10**: 5 sales, newest 2026-09-27 at $4,440
+- **PSA 9**: 12 sales, newest 2026-10-04 at $145
+- **PSA 8**: 6 sales, newest 2026-03-08 at $22
 
 ## 2012 Pokémon Black and White Next Destinies Holo Explosive Edge Theme Deck Reshiram #21
 `reshiram-next-destinies-holo-21` · checked 2026-12-20 · https://alt.xyz/itm/ca49e3d5-5b39-47c3-8029-e10b3a6006b8/sold

@@ -10960,3 +10960,5 @@ tropical-beach-world-championships-promo-staff-bw50 | ONEREAD-DONE | 2026-12-21 
 zekrom-ex-japanese-promo-159 | ONEREAD-DONE | 2026-12-21 | replaced 20 sales (last 12 months + Alt's span per grade) with 78 from Alt; pop 27 grades
 zekrom-star-promo-bw38 | ONEREAD-DONE | 2026-12-21 | replaced 5 sales (last 12 months + Alt's span per grade) with 72 from Alt; pop 28 grades
 latios-ex-japanese-spiral-force-1st-edition-54 | ONEREAD-DONE | 2026-12-21 | replaced 20 sales (last 12 months + Alt's span per grade) with 70 from Alt; pop 22 grades
+luxio-promo-cracked-ice-bw34 | ONEREAD-DONE | 2026-12-21 | replaced 6 sales (last 12 months + Alt's span per grade) with 24 from Alt; pop 14 grades
+luxray-next-destinies-cracked-ice-holo-46 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 23 from Alt; pop 5 grades
