@@ -10541,3 +10541,5 @@ kyogre-call-of-legends-holo-sl6 | ONEREAD-DONE | 2026-12-20 | replaced 59 sales 
 umbreon-sylveon-collection-holo-bw93 | ONEREAD-DONE | 2026-12-20 | replaced 96 sales (last 12 months + Alt's span per grade) with 139 from Alt; pop 26 grades
 ho-oh-call-of-legends-holo-sl5 | ONEREAD-DONE | 2026-12-20 | replaced 59 sales (last 12 months + Alt's span per grade) with 179 from Alt; pop 39 grades
 dialga-call-of-legends-holo-sl2 | ONEREAD-DONE | 2026-12-20 | replaced 60 sales (last 12 months + Alt's span per grade) with 118 from Alt; pop 29 grades
+rayquaza-call-of-legends-holo-20 | ONEREAD-DONE | 2026-12-20 | replaced 70 sales (last 12 months + Alt's span per grade) with 169 from Alt; pop 37 grades
+umbreon-call-of-legends-holo-22 | ONEREAD-DONE | 2026-12-20 | replaced 90 sales (last 12 months + Alt's span per grade) with 218 from Alt; pop 36 grades

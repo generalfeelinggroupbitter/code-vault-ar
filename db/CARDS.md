@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 402212 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 402439 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -75648,26 +75648,39 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2026-11-18 at $455
 
 ## 2011 Pokémon Call of Legends Holo Rayquaza #20
-`rayquaza-call-of-legends-holo-20` · checked 2026-12-20 · https://alt.xyz/itm/50c56dec-82ca-4c9a-8384-bc259496f6c1/sold
+`rayquaza-call-of-legends-holo-20` · checked 2026-12-20 · https://alt.xyz/itm/50c56dec-82ca-4c9a-8384-bc259496f6c1/sold, https://alt.xyz/itm/b7dcf2b0-ce0c-40eb-895d-603d9fa8e16b/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-08 at $139,200
-- **PSA 9**: 9 sales, newest 2026-12-11 at $8,196
-- **PSA 8**: 16 sales, newest 2026-12-03 at $1,100
-- **PSA 7**: 16 sales, newest 2026-12-15 at $525
-- **PSA 6**: 7 sales, newest 2026-12-05 at $327
-- **PSA 5**: 5 sales, newest 2026-12-08 at $425
+- **PSA 10**: 14 sales, newest 2026-10-08 at $139,200
+- **PSA 9**: 15 sales, newest 2026-12-11 at $8,196
+- **PSA 8**: 14 sales, newest 2026-12-03 at $1,100
+- **PSA 7**: 15 sales, newest 2026-12-15 at $525
+- **PSA 6**: 14 sales, newest 2026-12-05 at $327
+- **PSA 5**: 16 sales, newest 2026-12-08 at $425
+- **PSA 4**: 5 sales, newest 2026-08-30 at $158
+- **PSA 3**: 1 sale, newest 2026-08-24 at $218
 - **PSA 2**: 2 sales, newest 2026-10-03 at $200
-- **CGC 9**: 1 sale, newest 2026-11-21 at $1,700
-- **CGC 8.5**: 3 sales, newest 2026-11-29 at $750
-- **CGC 8**: 1 sale, newest 2026-10-11 at $1,525
-- **CGC 7**: 1 sale, newest 2026-12-05 at $610
+- **PSA 1**: 2 sales, newest 2026-09-03 at $220
+- **CGC 10**: 5 sales, newest 2026-09-09 at $7,438
+- **CGC 9.5**: 3 sales, newest 2026-09-09 at $4,494
+- **CGC 9**: 11 sales, newest 2026-11-21 at $1,700
+- **CGC 8.5**: 12 sales, newest 2026-11-29 at $750
+- **CGC 8**: 11 sales, newest 2026-10-11 at $1,525
+- **CGC 7**: 4 sales, newest 2026-12-05 at $610
 - **BGS 9.5**: 2 sales, newest 2026-11-19 at $7,208
-- **BGS 9**: 1 sale, newest 2026-11-25 at $1,875
+- **BGS 9**: 2 sales, newest 2026-11-25 at $1,875
+- **BGS 8.5**: 3 sales, newest 2026-06-04 at $540
+- **BGS 8**: 1 sale, newest 2023-12-24 at $36
 - **BGS 3.5**: 1 sale, newest 2026-11-19 at $81
+- **BGS 6.5**: 1 sale, newest 2026-08-26 at $148
+- **BGS 7**: 3 sales, newest 2026-09-03 at $487
 - **CGC 3**: 1 sale, newest 2026-10-02 at $190
+- **CGC 4.5**: 1 sale, newest 2025-07-13 at $7
+- **CGC 5**: 1 sale, newest 2026-09-05 at $250
 - **CGC 6**: 1 sale, newest 2026-12-14 at $400
 - **CGC 6.5**: 1 sale, newest 2026-11-22 at $192
-- **CGC 7.5**: 1 sale, newest 2026-11-10 at $1,250
+- **CGC 7.5**: 2 sales, newest 2026-11-10 at $1,250
+- **CGC Authentic**: 2 sales, newest 2026-12-12 at $300
+- **PSA 8.5**: 3 sales, newest 2026-08-27 at $2,300
 
 ## 2011 Pokémon Call of Legends Holo Smeargle #21
 `smeargle-call-of-legends-holo-21` · checked 2026-12-20 · https://alt.xyz/itm/7a5345f8-2605-461c-a4d8-3a51c1377ae1/sold
@@ -75694,31 +75707,37 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-12-09 at $1,000
 
 ## 2011 Pokémon Call of Legends Holo Umbreon #22
-`umbreon-call-of-legends-holo-22` · checked 2026-12-20 · https://alt.xyz/itm/3f6e0e12-efb1-426f-8105-c9cd95288a00/sold
+`umbreon-call-of-legends-holo-22` · checked 2026-12-20 · https://alt.xyz/itm/3f6e0e12-efb1-426f-8105-c9cd95288a00/sold, https://alt.xyz/itm/a92cb963-539c-411d-8fd8-eb1aec12437e/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-18 at $90,000
-- **PSA 9**: 13 sales, newest 2026-12-15 at $2,800
+- **PSA 10**: 15 sales, newest 2026-10-18 at $90,000
+- **PSA 9**: 14 sales, newest 2026-12-15 at $2,800
 - **PSA 8**: 16 sales, newest 2026-12-18 at $723
-- **PSA 7**: 16 sales, newest 2026-12-01 at $396
-- **PSA 6**: 10 sales, newest 2026-12-12 at $299
-- **PSA 5**: 3 sales, newest 2026-11-03 at $450
-- **PSA 4**: 1 sale, newest 2026-09-27 at $136
-- **PSA 3**: 2 sales, newest 2026-12-17 at $225
-- **PSA 2**: 2 sales, newest 2026-11-15 at $87
-- **PSA 1**: 1 sale, newest 2026-11-20 at $203
-- **CGC 10**: 3 sales, newest 2026-12-06 at $9,000
-- **CGC 9.5**: 1 sale, newest 2026-12-06 at $990
-- **CGC 9**: 3 sales, newest 2026-11-29 at $384
-- **CGC 8.5**: 1 sale, newest 2026-12-06 at $336
-- **CGC 8**: 5 sales, newest 2026-11-06 at $577
-- **CGC 7**: 2 sales, newest 2026-12-08 at $258
-- **BGS 9.5**: 1 sale, newest 2026-10-29 at $8,326
-- **BGS 9**: 2 sales, newest 2026-11-08 at $1,800
-- **BGS 8.5**: 1 sale, newest 2026-11-22 at $435
-- **BGS 8**: 1 sale, newest 2026-12-03 at $496
-- **CGC 5.5**: 1 sale, newest 2026-12-07 at $238
+- **PSA 7**: 13 sales, newest 2026-12-01 at $396
+- **PSA 6**: 13 sales, newest 2026-12-12 at $299
+- **PSA 5**: 13 sales, newest 2026-11-03 at $450
+- **PSA 4**: 3 sales, newest 2026-09-27 at $136
+- **PSA 3**: 3 sales, newest 2026-12-17 at $225
+- **PSA 2**: 3 sales, newest 2026-11-15 at $87
+- **PSA 1**: 8 sales, newest 2026-11-20 at $203
+- **CGC 10**: 8 sales, newest 2026-12-06 at $9,000
+- **CGC 9.5**: 5 sales, newest 2026-12-06 at $990
+- **CGC 9**: 16 sales, newest 2026-11-29 at $384
+- **CGC 8.5**: 16 sales, newest 2026-12-06 at $336
+- **CGC 8**: 15 sales, newest 2026-11-06 at $577
+- **CGC 7**: 3 sales, newest 2026-12-08 at $258
+- **BGS 9.5**: 10 sales, newest 2026-10-29 at $8,326
+- **BGS 9**: 10 sales, newest 2026-11-08 at $1,800
+- **BGS 8.5**: 9 sales, newest 2026-11-22 at $435
+- **BGS 8**: 3 sales, newest 2026-12-03 at $496
+- **BGS 7.5**: 1 sale, newest 2026-07-26 at $212
+- **CGC 4**: 1 sale, newest 2026-08-12 at $145
+- **CGC 4.5**: 1 sale, newest 2026-08-16 at $89
+- **CGC 5.5**: 2 sales, newest 2026-12-07 at $238
 - **CGC 6**: 2 sales, newest 2026-10-05 at $149
-- **CGC 7.5**: 1 sale, newest 2026-11-18 at $399
+- **CGC 6.5**: 3 sales, newest 2026-05-07 at $141
+- **CGC 7.5**: 9 sales, newest 2026-11-18 at $399
+- **PSA 7.5**: 1 sale, newest 2021-07-09 at $140
+- **PSA Authentic**: 2 sales, newest 2026-12-09 at $103
 
 ## 2011 Pokémon Call of Legends Jolteon #45
 `jolteon-call-of-legends-45` · checked 2026-12-20 · https://alt.xyz/itm/07244af8-95c1-4f46-a4fc-dbd6cc44911e/sold
