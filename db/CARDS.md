@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 410105 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 410134 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -74494,13 +74494,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 3 sales, newest 2026-12-04 at $76
 
 ## 2011 Pokémon Black & White Promo Cosmos-Holo Minccino #BW13
-`minccino-promo-cosmos-holo-bw13` · checked 2026-12-20 · https://alt.xyz/itm/1736ac3d-b213-4298-a33e-2852d2253d74/sold
+`minccino-promo-cosmos-holo-bw13` · checked 2026-12-20 · https://alt.xyz/itm/1736ac3d-b213-4298-a33e-2852d2253d74/sold, https://alt.xyz/itm/9982b778-c838-46a6-9a1e-251898f86b02/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-02 at $585
-- **PSA 5**: 1 sale, newest 2026-10-10 at $150
-- **CGC 9**: 1 sale, newest 2026-12-05 at $500
-- **CGC 8.5**: 1 sale, newest 2026-11-01 at $203
-- **CGC 7.5**: 1 sale, newest 2026-10-26 at $110
+- **PSA 9**: 8 sales, newest 2026-09-21 at $449
+- **PSA 8**: 4 sales, newest 2026-07-23 at $103
+- **PSA 7**: 3 sales, newest 2026-07-06 at $200
+- **PSA 6**: 1 sale, newest 2026-01-07 at $20
+- **PSA 5**: 1 sale, newest 2026-07-09 at $59
+- **Factory Sealed**: 1 sale, newest 2026-12-15 at $59
 
 ## 2011 Pokémon Black & White Promo Cracked Ice-Holo Scraggy #BW25
 `scraggy-promo-cracked-ice-holo-bw25` · checked 2026-12-20 · https://alt.xyz/itm/332cff1a-fe51-40ad-a35a-fbcb2ab048a8/sold
@@ -74509,12 +74510,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 2 sales, newest 2026-10-21 at $160
 
 ## 2011 Pokémon Black & White Promo Oshawott #BW08
-`oshawott-promo-bw08` · checked 2026-12-20 · https://alt.xyz/itm/6bf4941e-3910-4421-9a7a-942159ae2baa/sold
+`oshawott-promo-bw08` · checked 2026-12-20 · https://alt.xyz/itm/6bf4941e-3910-4421-9a7a-942159ae2baa/sold, https://alt.xyz/itm/36f7d18c-e295-4b76-87fd-f517cd33db98/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-04 at $576
-- **PSA 8**: 3 sales, newest 2026-11-01 at $225
+- **PSA 9**: 6 sales, newest 2026-10-04 at $576
+- **PSA 8**: 7 sales, newest 2026-11-01 at $225
 - **PSA 7**: 1 sale, newest 2026-10-16 at $76
 - **PSA 6**: 1 sale, newest 2026-10-07 at $50
+- **PSA 5**: 1 sale, newest 2026-10-23 at $39
+- **CGC 10**: 1 sale, newest 2026-05-13 at $200
+- **CGC 9**: 3 sales, newest 2026-08-12 at $35
+- **CGC 8.5**: 2 sales, newest 2026-09-22 at $27
 
 ## 2011 Pokémon Black & White Promo Pansage #BW14
 `pansage-promo-bw14` · checked 2026-12-20 · https://alt.xyz/itm/bc5e4a5d-f20f-4d86-a240-80c45ed47932/sold, https://alt.xyz/itm/1345a067-8371-413b-888c-975317fdac7e/sold
