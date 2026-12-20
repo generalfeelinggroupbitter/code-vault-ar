@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 421095 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 421142 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -79636,11 +79636,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-12-13 at $64
 
 ## 2012 Pokémon Black and White Boundaries Crossed White Kyurem Ex #103
-`white-kyurem-ex-boundaries-crossed-103` · checked 2026-12-20 · https://alt.xyz/itm/3777eb5c-bc00-4005-9102-1bcc1e49de04/sold
+`white-kyurem-ex-boundaries-crossed-103` · checked 2026-12-21 · https://alt.xyz/itm/3777eb5c-bc00-4005-9102-1bcc1e49de04/sold, https://alt.xyz/itm/e6af39dd-0b8d-4f68-a4e9-4997bf46fe49/sold
 
-- **PSA 10**: 12 sales, newest 2026-12-13 at $336
-- **PSA 9**: 4 sales, newest 2026-11-10 at $69
-- **CGC 10**: 1 sale, newest 2026-10-11 at $100
+- **PSA 10**: 13 sales, newest 2026-12-13 at $336
+- **PSA 9**: 13 sales, newest 2026-11-10 at $69
+- **PSA 8**: 16 sales, newest 2026-12-02 at $17
+- **PSA 7**: 3 sales, newest 2026-10-09 at $15
+- **PSA 5**: 5 sales, newest 2026-05-16 at $8
+- **CGC 10**: 2 sales, newest 2026-10-11 at $100
+- **CGC 9.5**: 1 sale, newest 2026-11-20 at $34
+- **CGC 9**: 1 sale, newest 2026-02-01 at $13
+- **CGC 8.5**: 4 sales, newest 2026-12-06 at $19
+- **CGC 7**: 1 sale, newest 2026-10-11 at $11
+- **BGS 9**: 2 sales, newest 2023-12-17 at $10
+- **BGS 8.5**: 1 sale, newest 2025-04-22 at $25
+- **CGC Authentic**: 2 sales, newest 2025-12-07 at $7
 
 ## 2012 Pokémon Black and White Boundaries Crossed White Kyurem Ex #146
 `white-kyurem-ex-boundaries-crossed-146` · checked 2026-12-21 · https://alt.xyz/itm/fec626c9-e163-44b8-95e0-eb719b472143/sold, https://alt.xyz/itm/d25c8b89-3c2b-49cb-8ea8-179d66c12de9/sold
