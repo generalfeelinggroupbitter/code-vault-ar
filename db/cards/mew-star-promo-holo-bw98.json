@@ -18,47 +18,102 @@
  "sales": [
   {
    "d": "2026-12-13",
-   "g": "BGS 8.5",
-   "usd": 660,
+   "g": "CGC 7",
+   "usd": 359,
    "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-12-06",
-   "g": "BGS 7.5",
-   "usd": 510,
+   "d": "2026-09-06",
+   "g": "CGC Authentic",
+   "usd": 222,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-07-28",
+   "g": "CGC 7.5",
+   "usd": 925,
    "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-12-06",
-   "g": "BGS 8.5",
-   "usd": 940,
+   "d": "2026-04-16",
+   "g": "CGC 6.5",
+   "usd": 250,
    "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-11-29",
-   "g": "BGS 8",
-   "usd": 810,
+   "d": "2025-10-07",
+   "g": "CGC 9",
+   "usd": 485,
    "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-11-29",
-   "g": "BGS 8.5",
-   "usd": 2025,
-   "v": "Alt-reported eBay (auction)"
+   "d": "2025-06-28",
+   "g": "CGC 8",
+   "usd": 199,
+   "v": "Alt-reported eBay (best offer)"
   },
   {
-   "d": "2026-10-25",
-   "g": "PSA 9",
-   "usd": 9760,
-   "v": "Alt-reported Goldin (auction)"
+   "d": "2024-08-07",
+   "g": "CGC 8.5",
+   "usd": 150,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2023-12-17",
+   "g": "CGC 6",
+   "usd": 43,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
   }
  ],
  "searched": [
   "Alt"
  ],
  "sources": [
-  "https://alt.xyz/itm/e7bba165-753a-423e-b1e6-f09d676cf1dd/sold"
+  "https://alt.xyz/itm/e7bba165-753a-423e-b1e6-f09d676cf1dd/sold",
+  "https://alt.xyz/itm/6f7bf226-cb05-47a2-9c0a-29d45b1dfc2a/sold"
  ],
  "note": "Era sweep 2011 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
- "asOf": "2026-12-20"
+ "asOf": "2026-12-20",
+ "pop": [
+  [
+   "CGC 9.5",
+   1
+  ],
+  [
+   "CGC 9",
+   2
+  ],
+  [
+   "CGC 8.5",
+   2
+  ],
+  [
+   "CGC 8",
+   11
+  ],
+  [
+   "CGC 7.5",
+   11
+  ],
+  [
+   "CGC 7",
+   7
+  ],
+  [
+   "CGC 6.5",
+   4
+  ],
+  [
+   "CGC 6",
+   7
+  ],
+  [
+   "CGC 5.5",
+   2
+  ],
+  [
+   "CGC 5",
+   1
+  ]
+ ]
 }

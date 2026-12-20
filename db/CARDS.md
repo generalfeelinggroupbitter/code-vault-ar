@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 405632 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 405634 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -74467,12 +74467,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-10-03 at $127
 
 ## 2011 Pokémon Black and White Black Star Promo Holo Mew #BW98
-`mew-star-promo-holo-bw98` · checked 2026-12-20 · https://alt.xyz/itm/e7bba165-753a-423e-b1e6-f09d676cf1dd/sold
+`mew-star-promo-holo-bw98` · checked 2026-12-20 · https://alt.xyz/itm/e7bba165-753a-423e-b1e6-f09d676cf1dd/sold, https://alt.xyz/itm/6f7bf226-cb05-47a2-9c0a-29d45b1dfc2a/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-25 at $9,760
-- **BGS 8.5**: 3 sales, newest 2026-12-13 at $660
-- **BGS 8**: 1 sale, newest 2026-11-29 at $810
-- **BGS 7.5**: 1 sale, newest 2026-12-06 at $510
+- **CGC 9**: 1 sale, newest 2025-10-07 at $485
+- **CGC 8.5**: 1 sale, newest 2024-08-07 at $150
+- **CGC 8**: 1 sale, newest 2025-06-28 at $199
+- **CGC 7**: 1 sale, newest 2026-12-13 at $359
+- **CGC 6**: 1 sale, newest 2023-12-17 at $43
+- **CGC 6.5**: 1 sale, newest 2026-04-16 at $250
+- **CGC 7.5**: 1 sale, newest 2026-07-28 at $925
+- **CGC Authentic**: 1 sale, newest 2026-09-06 at $222
 
 ## 2011 Pokémon Black and White Black Star Promo Holo Zekrom #BW005
 `zekrom-star-promo-holo-bw005` · checked 2026-12-20 · https://alt.xyz/itm/7c66313a-d9ff-4829-98b3-32f2c3800187/sold
