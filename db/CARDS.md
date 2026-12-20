@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 404182 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 404294 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -74954,15 +74954,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-10-17 at $820
 
 ## 2011 Pokémon Black and White Noble Victories Promo Prerelease Victini #43
-`victini-noble-victories-promo-prerelease-43` · checked 2026-12-20 · https://alt.xyz/itm/c43eb5db-bfe2-498f-bb59-615d51cde5b6/sold
+`victini-noble-victories-promo-prerelease-43` · checked 2026-12-20 · https://alt.xyz/itm/c43eb5db-bfe2-498f-bb59-615d51cde5b6/sold, https://alt.xyz/itm/d43786af-7dd0-49da-91a9-43fe67746304/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-01 at $27,600
-- **PSA 9**: 2 sales, newest 2026-10-09 at $728
-- **PSA 6**: 1 sale, newest 2026-10-31 at $199
-- **CGC 10**: 1 sale, newest 2026-10-12 at $1,400
-- **CGC 8.5**: 3 sales, newest 2026-11-22 at $87
+- **PSA 10**: 5 sales, newest 2026-11-01 at $27,600
+- **PSA 9**: 16 sales, newest 2026-10-09 at $728
+- **PSA 8**: 7 sales, newest 2026-05-17 at $138
+- **PSA 7**: 5 sales, newest 2026-07-28 at $160
+- **PSA 6**: 2 sales, newest 2026-10-31 at $199
+- **CGC 10**: 3 sales, newest 2026-10-12 at $1,400
+- **CGC 9.5**: 2 sales, newest 2026-05-31 at $160
+- **CGC 9**: 2 sales, newest 2026-02-01 at $37
+- **CGC 8.5**: 10 sales, newest 2026-11-22 at $87
+- **CGC 8**: 1 sale, newest 2026-01-25 at $31
 - **BGS 8.5**: 1 sale, newest 2026-10-25 at $192
-- **CGC 6**: 1 sale, newest 2026-11-04 at $66
+- **CGC 6**: 2 sales, newest 2026-11-04 at $66
+- **CGC 7.5**: 1 sale, newest 2026-04-20 at $60
 
 ## 2011 Pokémon Black and White Noble Victories Promos Fraxure #87101
 `fraxure-noble-victories-promo-87101` · checked 2026-12-20 · https://alt.xyz/itm/4261cc47-dcb8-4b17-a0fa-a56cb8b40627/sold
@@ -76252,17 +76258,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 1 sale, newest 2026-12-13 at $49
 
 ## 2011 Pokémon Call of Legends Reverse Holo Rayquaza #20
-`rayquaza-call-of-legends-reverse-holo-20` · checked 2026-12-20 · https://alt.xyz/itm/d5c37276-e52f-435e-a655-13534cf86823/sold
+`rayquaza-call-of-legends-reverse-holo-20` · checked 2026-12-20 · https://alt.xyz/itm/d5c37276-e52f-435e-a655-13534cf86823/sold, https://alt.xyz/itm/48b3cca7-8842-47c8-a471-f4a6f6f775a6/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-22 at $25,800
-- **PSA 9**: 3 sales, newest 2026-11-16 at $2,000
-- **PSA 8**: 7 sales, newest 2026-11-19 at $870
-- **PSA 7**: 7 sales, newest 2026-11-29 at $405
-- **PSA 6**: 4 sales, newest 2026-12-13 at $229
-- **PSA 5**: 1 sale, newest 2026-12-18 at $400
-- **PSA 1**: 1 sale, newest 2026-11-20 at $203
-- **CGC 9**: 1 sale, newest 2026-10-04 at $1,000
-- **BGS 8**: 1 sale, newest 2026-11-08 at $650
+- **PSA 10**: 9 sales, newest 2026-11-22 at $25,800
+- **PSA 9**: 15 sales, newest 2026-11-16 at $2,000
+- **PSA 8**: 15 sales, newest 2026-11-19 at $870
+- **PSA 7**: 15 sales, newest 2026-11-29 at $405
+- **PSA 6**: 8 sales, newest 2026-12-13 at $229
+- **PSA 5**: 6 sales, newest 2026-12-18 at $400
+- **PSA 4**: 1 sale, newest 2026-05-03 at $41
+- **PSA 1**: 4 sales, newest 2026-11-20 at $203
+- **CGC 9**: 2 sales, newest 2026-10-04 at $1,000
+- **CGC 8.5**: 2 sales, newest 2026-08-01 at $199
+- **CGC 8**: 4 sales, newest 2026-08-30 at $204
+- **CGC 7**: 2 sales, newest 2026-08-26 at $280
+- **BGS 9**: 2 sales, newest 2026-05-04 at $525
+- **BGS 8**: 2 sales, newest 2026-11-08 at $650
+- **CGC 6**: 1 sale, newest 2025-07-14 at $25
+- **CGC 7.5**: 1 sale, newest 2026-02-04 at $60
+- **CGC Authentic**: 2 sales, newest 2026-07-29 at $52
 
 ## 2011 Pokémon Call of Legends Reverse Holo Seviper #51
 `seviper-call-of-legends-reverse-holo-51` · checked 2026-12-20 · https://alt.xyz/itm/727eaa9d-89cf-4ae9-9605-169f166316df/sold

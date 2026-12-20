@@ -1679,3 +1679,7 @@ groudon-call-of-legends-holo-6 | PSA 6 | $4 | 2025-02-23 | Alt-reported eBay (au
 groudon-call-of-legends-holo-6 | PSA 10 | $305 | 2024-07-16 | Alt-reported eBay (best offer) | grade median $4,576 | OPEN
 groudon-call-of-legends-holo-6 | PSA 10 | $259 | 2024-06-20 | Alt-reported Goldin (auction) | grade median $4,576 | OPEN
 groudon-call-of-legends-holo-6 | PSA 6 | $10 | 2023-07-15 | Alt-reported eBay (auction) | grade median $50 | OPEN
+rayquaza-call-of-legends-reverse-holo-20 | PSA 7 | $51 | 2026-03-29 | Alt-reported eBay (auction) | grade median $405 | OPEN
+rayquaza-call-of-legends-reverse-holo-20 | PSA 8 | $105 | 2026-03-29 | Alt-reported eBay (auction) | grade median $820 | OPEN
+rayquaza-call-of-legends-reverse-holo-20 | PSA 8 | $110 | 2026-03-25 | Alt-reported eBay (auction) | grade median $820 | OPEN
+rayquaza-call-of-legends-reverse-holo-20 | PSA 8 | $81 | 2026-03-15 | Alt-reported eBay (auction) | grade median $820 | OPEN
