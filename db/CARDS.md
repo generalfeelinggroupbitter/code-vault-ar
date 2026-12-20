@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 421967 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 422042 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -81746,13 +81746,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-11-08 at $135
 
 ## 2012 Pokémon Bw Everyone's Exciting Battle Japanese Victini #008
-`victini-japanese-everyones-exciting-battle-8` · checked 2026-12-20 · https://alt.xyz/itm/7924a650-61f8-47b6-a8b0-ffdd931e1d86/sold
+`victini-japanese-everyones-exciting-battle-8` · checked 2026-12-21 · https://alt.xyz/itm/7924a650-61f8-47b6-a8b0-ffdd931e1d86/sold, https://alt.xyz/itm/e76b8970-2c0f-4958-8435-b1782ee9f4e0/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-19 at $225
-- **PSA 9**: 1 sale, newest 2026-11-15 at $62
-- **PSA 8**: 1 sale, newest 2026-09-30 at $70
+- **PSA 10**: 16 sales, newest 2026-12-19 at $225
+- **PSA 9**: 12 sales, newest 2026-11-15 at $62
+- **PSA 8**: 3 sales, newest 2026-09-30 at $70
 - **CGC 10**: 2 sales, newest 2026-11-28 at $200
-- **CGC 9**: 1 sale, newest 2026-10-24 at $53
+- **CGC 9**: 2 sales, newest 2026-11-14 at $30
+- **CGC 8.5**: 1 sale, newest 2026-11-19 at $18
 
 ## 2012 Pokémon Bw Expansion Pack Dragon Selection 1st Edition Japanese Bagon #006
 `bagon-japanese-expansion-pack-dragon-selection-1st-edition-6` · checked 2026-12-20 · https://alt.xyz/itm/66cb6330-28e1-4760-8334-105f4878df48/sold
@@ -81936,15 +81937,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 4 sales, newest 2026-12-17 at $1,572
 
 ## 2012 Pokémon Dragon Blade 1st Edition Japanese Magmortar #8
-`magmortar-japanese-dragon-blade-1st-edition-8` · checked 2026-12-20 · https://alt.xyz/itm/b63bcc79-ef1c-496d-8b57-9b7333b34b40/sold
+`magmortar-japanese-dragon-blade-1st-edition-8` · checked 2026-12-21 · https://alt.xyz/itm/b63bcc79-ef1c-496d-8b57-9b7333b34b40/sold, https://alt.xyz/itm/5a274d2f-0d12-4849-85b6-32ccf6aa5c55/sold
 
-- **PSA 10**: 9 sales, newest 2026-11-15 at $1,010
-- **PSA 9**: 6 sales, newest 2026-12-13 at $255
-- **PSA 8**: 1 sale, newest 2026-10-01 at $200
-- **PSA 7**: 2 sales, newest 2026-11-15 at $107
+- **PSA 10**: 16 sales, newest 2026-11-15 at $1,010
+- **PSA 9**: 16 sales, newest 2026-12-13 at $255
+- **PSA 8**: 9 sales, newest 2026-10-01 at $200
+- **PSA 7**: 8 sales, newest 2026-11-15 at $107
 - **PSA 6**: 1 sale, newest 2026-11-25 at $62
-- **CGC 10**: 1 sale, newest 2026-10-05 at $351
-- **CGC 5**: 1 sale, newest 2026-11-26 at $85
+- **PSA 5**: 2 sales, newest 2025-05-10 at $35
+- **PSA 1**: 12 sales, newest 2026-09-15 at $115
+- **CGC 10**: 2 sales, newest 2026-10-05 at $351
+- **CGC 9.5**: 1 sale, newest 2023-09-22 at $61
+- **CGC 9**: 1 sale, newest 2024-09-26 at $13
+- **CGC 8**: 1 sale, newest 2025-05-16 at $45
+- **BGS 9.5**: 1 sale, newest 2024-11-25 at $82
+- **CGC 5**: 2 sales, newest 2026-11-26 at $85
+- **CGC Pristine 10**: 1 sale, newest 2025-06-22 at $106
 
 ## 2012 Pokémon Dragon Blade 1st Edition Japanese Rayquaza Ex #37
 `rayquaza-ex-japanese-dragon-blade-1st-edition-37` · checked 2026-12-20 · https://alt.xyz/itm/c63e27e2-bece-47c0-96f7-f055acdce2c7/sold

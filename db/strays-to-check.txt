@@ -2029,3 +2029,5 @@ kyurem-ex-next-destinies-96 | PSA 9 | $100 | 2024-11-24 | Alt-reported eBay (auc
 latios-dragon-vault-holo-10 | CGC 8 | $19 | 2025-11-16 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $78 | OPEN
 latios-dragon-vault-holo-10 | PSA 7 | $24 | 2024-06-04 | Alt-reported eBay (auction) | grade median $100 | OPEN
 vaporeon-japanese-promo-184 | PSA 8 | $19 | 2024-07-28 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $113 | OPEN
+magmortar-japanese-dragon-blade-1st-edition-8 | PSA 7 | $15 | 2025-04-20 | Alt-reported eBay (auction) | grade median $74 | OPEN
+magmortar-japanese-dragon-blade-1st-edition-8 | PSA 7 | $10 | 2024-11-26 | Alt-reported eBay (auction) | grade median $74 | OPEN

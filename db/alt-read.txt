@@ -11054,3 +11054,5 @@ latios-dragon-vault-holo-10 | ONEREAD-DONE | 2026-12-21 | replaced 9 sales (last
 psyduck-boundaries-crossed-reverse-holo-33 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 7 from Alt; pop 11 grades
 vaporeon-japanese-promo-184 | ONEREAD-DONE | 2026-12-21 | replaced 13 sales (last 12 months + Alt's span per grade) with 65 from Alt; pop 22 grades
 druddigon-dragon-vault-promo-17 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 30 from Alt; pop 18 grades
+victini-japanese-everyones-exciting-battle-8 | ONEREAD-DONE | 2026-12-21 | replaced 13 sales (last 12 months + Alt's span per grade) with 36 from Alt; pop 8 grades
+magmortar-japanese-dragon-blade-1st-edition-8 | ONEREAD-DONE | 2026-12-21 | replaced 21 sales (last 12 months + Alt's span per grade) with 73 from Alt; pop 27 grades
