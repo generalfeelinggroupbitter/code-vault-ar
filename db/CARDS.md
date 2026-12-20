@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 410902 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 410949 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -74701,10 +74701,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-10-13 at $75
 
 ## 2011 Pokémon Black and White Black Star Promos Cosmos Holo Scraggy #BW25
-`scraggy-star-promo-cosmos-holo-bw25` · checked 2026-12-20 · https://alt.xyz/itm/81b5b88b-425b-4cca-a025-beebbbe52d23/sold
+`scraggy-star-promo-cosmos-holo-bw25` · checked 2026-12-20 · https://alt.xyz/itm/81b5b88b-425b-4cca-a025-beebbbe52d23/sold, https://alt.xyz/itm/80b9e044-edac-4b26-b561-bf3dfb6e4716/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-12 at $400
-- **PSA 8**: 1 sale, newest 2026-10-20 at $207
+- **PSA 10**: 4 sales, newest 2026-09-01 at $1,400
+- **PSA 9**: 2 sales, newest 2026-10-12 at $400
+- **PSA 8**: 2 sales, newest 2026-10-20 at $207
+- **PSA 7**: 1 sale, newest 2026-01-28 at $5
+- **PSA 6**: 3 sales, newest 2026-03-30 at $25
+- **CGC 9**: 1 sale, newest 2026-02-07 at $50
 
 ## 2011 Pokémon Black and White Black Star Promos Darkrai Ex #BW46
 `darkrai-ex-star-promo-bw46` · checked 2026-12-20 · https://alt.xyz/itm/1df55020-5d26-4065-b6ec-f179e4a07207/sold, https://alt.xyz/itm/e29c6ed9-4b80-4d79-8cfa-251f276974d1/sold
@@ -74921,11 +74925,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-06 at $350
 
 ## 2011 Pokémon Black and White Dark Rush Japanese 1st Edition Darkrai Ex #44
-`darkrai-ex-japanese-dark-rush-1st-edition-44` · checked 2026-12-20 · https://alt.xyz/itm/cdf13ac6-ec9d-4f8b-bd44-41ef4fa18626/sold
+`darkrai-ex-japanese-dark-rush-1st-edition-44` · checked 2026-12-20 · https://alt.xyz/itm/cdf13ac6-ec9d-4f8b-bd44-41ef4fa18626/sold, https://alt.xyz/itm/4be4d97a-db44-46d9-bbd9-6a304a32dbeb/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-17 at $172
-- **PSA 8**: 1 sale, newest 2026-10-19 at $75
+- **PSA 10**: 16 sales, newest 2026-12-17 at $172
+- **PSA 9**: 14 sales, newest 2026-09-20 at $51
+- **PSA 8**: 5 sales, newest 2026-10-19 at $75
+- **PSA 7**: 1 sale, newest 2023-10-30 at $7
+- **PSA 5**: 1 sale, newest 2022-12-14 at $15
 - **CGC 10**: 1 sale, newest 2026-12-13 at $65
+- **CGC 9.5**: 1 sale, newest 2026-01-26 at $24
+- **CGC 9**: 2 sales, newest 2026-09-20 at $60
+- **CGC 8.5**: 1 sale, newest 2026-11-01 at $19
+- **CGC 8**: 1 sale, newest 2026-09-13 at $18
 
 ## 2011 Pokémon Black and White Dark Rush Japanese 1st Edition Torchic #10
 `torchic-japanese-dark-rush-1st-edition-10` · checked 2026-12-20 · https://alt.xyz/itm/422e3e76-8ee6-4fb5-a880-a039725c14eb/sold
