@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 376953 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 377380 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -79687,9 +79687,43 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 5 sales, newest 2026-10-06 at $85
 
 ## 2023 Pokémon Scarlet & Violet 151 Zapdos ex #202/165 Special Illustration Rare
-`zapdos-ex-scarlet-violet-151-special-illustration-rare-202` · checked 2026-12-06 · eBay sold
+`zapdos-ex-scarlet-violet-151-special-illustration-rare-202` · checked 2026-12-20 · eBay sold, https://alt.xyz/itm/d29c34aa-fe6d-49aa-844a-1cad5804d84c/sold
 
-- **PSA 10**: 20 sales, newest 2025-08-02 at $280
+- **PSA 10**: 34 sales, newest 2026-12-17 at $290
+- **PSA 9**: 11 sales, newest 2026-12-19 at $80
+- **PSA 8**: 13 sales, newest 2026-12-17 at $70
+- **PSA 7**: 15 sales, newest 2026-12-13 at $59
+- **PSA 6**: 16 sales, newest 2026-12-06 at $51
+- **PSA 5**: 1 sale, newest 2025-01-10 at $22
+- **PSA 1**: 3 sales, newest 2026-03-26 at $104
+- **CGC 10**: 16 sales, newest 2026-12-19 at $100
+- **CGC 9.5**: 16 sales, newest 2026-11-01 at $66
+- **CGC 9**: 16 sales, newest 2026-12-13 at $55
+- **CGC 8.5**: 15 sales, newest 2026-11-23 at $53
+- **CGC 8**: 16 sales, newest 2026-11-11 at $61
+- **BGS 10**: 1 sale, newest 2025-10-24 at $700
+- **BGS 9.5**: 15 sales, newest 2026-12-14 at $100
+- **BGS 9**: 16 sales, newest 2026-12-08 at $60
+- **BGS 8.5**: 12 sales, newest 2026-11-17 at $70
+- **BGS 8**: 1 sale, newest 2026-07-23 at $75
+- **BGS 7**: 1 sale, newest 2024-10-19 at $45
+- **CGC 4.5**: 1 sale, newest 2026-09-20 at $58
+- **CGC 5**: 1 sale, newest 2026-07-19 at $74
+- **CGC 6**: 2 sales, newest 2025-08-31 at $47
+- **CGC 6.5**: 1 sale, newest 2026-06-07 at $94
+- **CGC 7.5**: 1 sale, newest 2025-01-11 at $36
+- **CGC Authentic**: 8 sales, newest 2026-05-17 at $89
+- **CGC Pristine 10**: 15 sales, newest 2026-12-13 at $300
+- **PSA 7.5**: 2 sales, newest 2026-02-23 at $50
+- **PSA 8.5**: 16 sales, newest 2026-12-14 at $62
+- **PSA Authentic**: 2 sales, newest 2025-10-23 at $66
+- **SGC 10**: 16 sales, newest 2026-11-29 at $72
+- **SGC 7**: 2 sales, newest 2026-04-27 at $81
+- **SGC 8**: 3 sales, newest 2026-10-18 at $58
+- **SGC 8.5**: 4 sales, newest 2026-10-22 at $275
+- **SGC 9**: 10 sales, newest 2026-08-09 at $74
+- **SGC 9.5**: 16 sales, newest 2026-11-01 at $62
+- **TAG 10**: 1 sale, newest 2026-09-10 at $310
 
 ## 2023-24 Panini Select La Liga Sergio Ramos #183 Mezzanine White Sparkle
 `ramos-select-la-liga-2023-white-sparkle-183` · checked 2026-12-07 · eBay (3-year), Fanatics
@@ -81798,10 +81832,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 16 sales, newest 2026-12-07 at $109
 
 ## 2025 Pokémon Japanese Black Bolt Zekrom ex #174 BWR
-`zekrom-ex-bwr-japanese-black-bolt-174` · checked 2026-12-07 · -
+`zekrom-ex-bwr-japanese-black-bolt-174` · checked 2026-12-20 · https://alt.xyz/itm/41b0551a-07f3-4c2f-bfaf-db282e2e4f11/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-06 at $570
-- **PSA 9**: 1 sale, newest 2025-08-13 at $310
+- **PSA 10**: 14 sales, newest 2026-12-19 at $510
+- **PSA 9**: 17 sales, newest 2026-12-19 at $269
+- **PSA 8**: 7 sales, newest 2026-12-08 at $160
+- **PSA 7**: 3 sales, newest 2026-11-30 at $280
+- **PSA 6**: 1 sale, newest 2026-05-22 at $209
+- **PSA 4**: 1 sale, newest 2026-01-24 at $118
+- **CGC 10**: 16 sales, newest 2026-12-11 at $293
+- **CGC 9.5**: 2 sales, newest 2025-10-02 at $299
+- **CGC 9**: 6 sales, newest 2026-08-19 at $284
+- **CGC 8**: 2 sales, newest 2026-03-01 at $106
+- **BGS 10**: 15 sales, newest 2026-10-04 at $821
+- **BGS 9.5**: 15 sales, newest 2026-10-23 at $395
+- **BGS 9**: 9 sales, newest 2026-11-03 at $400
+- **BGS Black Label 10**: 3 sales, newest 2026-01-18 at $11,700
+- **CGC 6**: 3 sales, newest 2026-04-16 at $220
+- **CGC Authentic**: 2 sales, newest 2026-11-15 at $210
+- **CGC Pristine 10**: 15 sales, newest 2026-11-30 at $629
 
 ## 2025 Pokémon Japanese Glory of Team Rocket Team Rocket's Meowth #109 AR
 `meowth-ar-japanese-glory-of-team-rocket-109` · checked 2026-12-16 · https://alt.xyz/itm/822bab31-853d-406e-ab73-72a70e5f3b35/sold
