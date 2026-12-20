@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 409582 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 409672 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -75209,11 +75209,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 1 sale, newest 2025-09-30 at $39
 
 ## 2011 Pokémon Black and White Legendary Treasure Black Star Promo Holo Eevee #BW97
-`eevee-legendary-treasure-star-promo-holo-bw97` · checked 2026-12-20 · https://alt.xyz/itm/6b647942-a77c-4b71-9c7f-0c45744ec103/sold
+`eevee-legendary-treasure-star-promo-holo-bw97` · checked 2026-12-20 · https://alt.xyz/itm/6b647942-a77c-4b71-9c7f-0c45744ec103/sold, https://alt.xyz/itm/1f77eef1-84c4-401c-af0f-9f193d83be92/sold
 
-- **PSA 6**: 1 sale, newest 2026-10-25 at $690
-- **BGS 8.5**: 2 sales, newest 2026-12-06 at $745
-- **BGS 8**: 1 sale, newest 2026-10-28 at $653
+- **PSA 10**: 1 sale, newest 2026-11-29 at $209,840
+- **PSA 9**: 4 sales, newest 2026-12-03 at $5,760
+- **PSA 8**: 10 sales, newest 2026-07-26 at $1,200
+- **PSA 7**: 6 sales, newest 2026-11-01 at $810
+- **PSA 6**: 7 sales, newest 2026-10-25 at $690
+- **PSA 5**: 5 sales, newest 2026-04-19 at $324
+- **PSA 4**: 2 sales, newest 2026-04-19 at $174
+- **PSA 1**: 1 sale, newest 2025-06-03 at $230
+- **CGC 9**: 1 sale, newest 2026-12-02 at $1,500
+- **CGC 8.5**: 2 sales, newest 2024-02-14 at $220
+- **BGS 8.5**: 3 sales, newest 2026-12-06 at $745
+- **BGS 8**: 2 sales, newest 2026-10-28 at $653
+- **BGS 7**: 1 sale, newest 2026-04-16 at $480
+- **CGC 6**: 3 sales, newest 2026-12-13 at $186
+- **CGC 6.5**: 1 sale, newest 2026-04-18 at $350
+- **CGC 7.5**: 4 sales, newest 2026-03-18 at $300
+- **CGC Authentic**: 2 sales, newest 2026-09-27 at $186
 
 ## 2011 Pokémon Black and White Noble Victories Holo Cobalion #100
 `cobalion-noble-victories-holo-100` · checked 2026-12-20 · https://alt.xyz/itm/92b87478-9f74-4567-bb38-aa28978eec6d/sold, https://alt.xyz/itm/8926b8d7-29ff-454a-97b3-eae8675039e2/sold
@@ -77751,11 +77765,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1**: 1 sale, newest 2026-06-19 at $81
 
 ## 2011 Pokémon Red Collection 1st Edition Japanese Terrakion #68
-`terrakion-japanese-red-collection-1st-edition-68` · checked 2026-12-20 · https://alt.xyz/itm/dfbdc143-a0dc-4678-9186-5cab4885ec91/sold
+`terrakion-japanese-red-collection-1st-edition-68` · checked 2026-12-20 · https://alt.xyz/itm/dfbdc143-a0dc-4678-9186-5cab4885ec91/sold, https://alt.xyz/itm/93e633c3-1da1-472c-8a31-61e0baa0431c/sold
 
-- **PSA 10**: 7 sales, newest 2026-11-15 at $356
-- **PSA 9**: 3 sales, newest 2026-11-12 at $160
-- **CGC 10**: 1 sale, newest 2026-11-25 at $71
+- **PSA 10**: 16 sales, newest 2026-11-15 at $456
+- **PSA 9**: 15 sales, newest 2026-11-12 at $160
+- **PSA 8**: 8 sales, newest 2026-12-06 at $38
+- **PSA 7**: 1 sale, newest 2026-09-20 at $34
+- **CGC 10**: 4 sales, newest 2026-11-25 at $71
+- **CGC 9.5**: 1 sale, newest 2026-07-13 at $91
+- **CGC 8.5**: 1 sale, newest 2025-12-03 at $23
+- **CGC 4.5**: 1 sale, newest 2025-02-16 at $8
+- **CGC 6**: 2 sales, newest 2024-12-07 at $18
+- **CGC Pristine 10**: 1 sale, newest 2026-03-29 at $396
 
 ## 2011 Pokémon Red Collection 1st Edition Japanese Virizion #67
 `virizion-japanese-red-collection-1st-edition-67` · checked 2026-12-20 · https://alt.xyz/itm/1716892e-d6fa-4c2c-941f-d8af0a7b02df/sold
