@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 420386 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 420441 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -81712,12 +81712,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-06-28 at $46
 
 ## 2012 Pokémon Cold Flare Japanese 1st Edition Celebi Ex #60
-`celebi-ex-japanese-cold-flare-1st-edition-60` · checked 2026-12-20 · https://alt.xyz/itm/a6aa9243-1381-4ab3-a145-f98e5cc5f9c5/sold
+`celebi-ex-japanese-cold-flare-1st-edition-60` · checked 2026-12-21 · https://alt.xyz/itm/a6aa9243-1381-4ab3-a145-f98e5cc5f9c5/sold, https://alt.xyz/itm/9bc64cff-d8d0-456f-ade0-7b3d68a26aca/sold
 
-- **PSA 10**: 6 sales, newest 2026-11-01 at $1,609
-- **PSA 9**: 4 sales, newest 2026-10-25 at $222
-- **PSA 8**: 1 sale, newest 2026-12-12 at $160
+- **PSA 10**: 16 sales, newest 2026-11-01 at $1,609
+- **PSA 9**: 16 sales, newest 2026-10-25 at $222
+- **PSA 8**: 12 sales, newest 2026-12-12 at $160
+- **PSA 7**: 7 sales, newest 2026-08-30 at $55
 - **PSA 5**: 1 sale, newest 2026-11-08 at $68
+- **PSA 3**: 3 sales, newest 2026-03-29 at $22
+- **CGC 10**: 1 sale, newest 2025-06-15 at $113
+- **CGC 9.5**: 3 sales, newest 2026-01-11 at $132
+- **CGC 9**: 1 sale, newest 2025-11-17 at $77
+- **CGC 8**: 1 sale, newest 2026-03-21 at $43
+- **CGC 7**: 1 sale, newest 2025-03-16 at $23
+- **CGC 4**: 1 sale, newest 2026-07-26 at $22
+- **CGC Pristine 10**: 4 sales, newest 2026-08-02 at $453
 
 ## 2012 Pokémon Cold Flare Unlimited Japanese Bianca #63
 `bianca-japanese-cold-flare-63` · checked 2026-12-20 · https://alt.xyz/itm/ecb67304-4b90-49ba-a473-94bc09faa09b/sold
