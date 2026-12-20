@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 420603 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 420634 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -82544,10 +82544,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-11-03 at $130
 
 ## 2012 Pokémon Spiral Force 1st Edition Japanese Sigilyph #57
-`sigilyph-japanese-spiral-force-1st-edition-57` · checked 2026-12-20 · https://alt.xyz/itm/39518681-212d-48f3-b84e-7fbcdd1fdb45/sold
+`sigilyph-japanese-spiral-force-1st-edition-57` · checked 2026-12-21 · https://alt.xyz/itm/39518681-212d-48f3-b84e-7fbcdd1fdb45/sold, https://alt.xyz/itm/f5396d46-970a-4c4d-934f-aeb007cde0e8/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-25 at $761
-- **PSA 9**: 1 sale, newest 2026-11-01 at $436
+- **PSA 10**: 16 sales, newest 2026-11-25 at $761
+- **PSA 9**: 6 sales, newest 2026-11-01 at $436
+- **PSA 8**: 4 sales, newest 2026-04-14 at $155
+- **PSA 7**: 4 sales, newest 2026-09-04 at $120
+- **PSA 6**: 1 sale, newest 2024-09-30 at $68
+- **PSA 5**: 3 sales, newest 2026-08-07 at $85
+- **CGC 5.5**: 1 sale, newest 2026-11-01 at $44
 
 ## 2012 Pokémon Spiral Force 1st Edition Japanese Treecko #3
 `treecko-japanese-spiral-force-1st-edition-3` · checked 2026-12-20 · https://alt.xyz/itm/94f5718e-f704-4e0c-91f1-9e3e46d2a3b8/sold
