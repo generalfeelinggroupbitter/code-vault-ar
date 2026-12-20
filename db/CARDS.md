@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 417520 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 417661 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -78812,20 +78812,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-11-29 at $238
 
 ## 2012 Dragons Exalted English Giratina Ex #124
-`giratina-ex-dragons-exalted-124` · checked 2026-12-20 · https://alt.xyz/itm/31213b3a-2ad2-4639-9531-a6ea26713b0d/sold
+`giratina-ex-dragons-exalted-124` · checked 2026-12-21 · https://alt.xyz/itm/31213b3a-2ad2-4639-9531-a6ea26713b0d/sold, https://alt.xyz/itm/a44aae0e-0467-439b-a36b-4d099fc346f5/sold
 
-- **PSA 9**: 1 sale, newest 2026-11-19 at $5,700
-- **PSA 8**: 16 sales, newest 2026-12-15 at $1,000
-- **PSA 7**: 8 sales, newest 2026-11-29 at $749
-- **PSA 6**: 5 sales, newest 2026-12-07 at $600
-- **PSA 5**: 4 sales, newest 2026-12-03 at $300
-- **PSA 4**: 1 sale, newest 2026-12-07 at $200
-- **PSA 2**: 1 sale, newest 2026-12-07 at $89
-- **PSA 1**: 2 sales, newest 2026-11-22 at $169
-- **BGS 8**: 2 sales, newest 2026-11-01 at $940
+- **PSA 10**: 1 sale, newest 2023-11-05 at $2,340
+- **PSA 9**: 15 sales, newest 2026-11-19 at $5,700
+- **PSA 8**: 15 sales, newest 2026-12-15 at $1,000
+- **PSA 7**: 16 sales, newest 2026-11-29 at $749
+- **PSA 6**: 15 sales, newest 2026-12-07 at $600
+- **PSA 5**: 8 sales, newest 2026-12-03 at $300
+- **PSA 4**: 5 sales, newest 2026-12-07 at $200
+- **PSA 3**: 1 sale, newest 2026-09-11 at $217
+- **PSA 2**: 3 sales, newest 2026-12-07 at $89
+- **PSA 1**: 5 sales, newest 2026-11-22 at $169
+- **CGC 8.5**: 1 sale, newest 2026-04-07 at $540
+- **CGC 8**: 5 sales, newest 2026-07-12 at $500
+- **CGC 7**: 3 sales, newest 2026-04-29 at $155
+- **BGS 9.5**: 1 sale, newest 2025-02-23 at $812
+- **BGS 8.5**: 2 sales, newest 2025-08-10 at $372
+- **BGS 8**: 4 sales, newest 2026-11-01 at $940
+- **BGS 7**: 2 sales, newest 2025-10-06 at $345
+- **CGC 3**: 1 sale, newest 2026-05-09 at $160
 - **CGC 6**: 1 sale, newest 2026-10-04 at $204
-- **CGC 6.5**: 1 sale, newest 2026-12-13 at $300
-- **CGC 7.5**: 2 sales, newest 2026-12-13 at $405
+- **CGC 6.5**: 2 sales, newest 2026-12-13 at $300
+- **CGC 7.5**: 7 sales, newest 2026-12-13 at $405
+- **CGC Authentic**: 2 sales, newest 2026-01-11 at $264
 
 ## 2012 Dragons Exalted English Holo Krookodile #127
 `krookodile-dragons-exalted-holo-127` · checked 2026-12-21 · https://alt.xyz/itm/af290176-b856-4afe-bbae-322175fa2996/sold, https://alt.xyz/itm/3794f9e8-ce34-476f-95f6-06df1d511f85/sold
@@ -82108,15 +82118,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-11-19 at $500
 
 ## 2012 Pokémon Spiral Force Japanese 1st Edition Deoxys Ex #053
-`deoxys-ex-japanese-spiral-force-1st-edition-53` · checked 2026-12-20 · https://alt.xyz/itm/05d5cd41-1c51-4a4f-82e1-d81d59fed186/sold
+`deoxys-ex-japanese-spiral-force-1st-edition-53` · checked 2026-12-21 · https://alt.xyz/itm/05d5cd41-1c51-4a4f-82e1-d81d59fed186/sold, https://alt.xyz/itm/4a5ebca7-77c0-4920-bac5-e3efec908ddf/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-02 at $3,527
-- **PSA 9**: 3 sales, newest 2026-11-25 at $1,200
-- **PSA 8**: 2 sales, newest 2026-11-29 at $630
-- **PSA 7**: 3 sales, newest 2026-12-01 at $500
-- **PSA 6**: 1 sale, newest 2026-09-30 at $213
-- **PSA 4**: 1 sale, newest 2026-11-06 at $219
-- **CGC 9**: 1 sale, newest 2026-11-18 at $383
+- **PSA 10**: 12 sales, newest 2026-12-02 at $3,527
+- **PSA 9**: 15 sales, newest 2026-12-19 at $860
+- **PSA 8**: 16 sales, newest 2026-11-29 at $630
+- **PSA 7**: 6 sales, newest 2026-12-01 at $500
+- **PSA 6**: 5 sales, newest 2026-12-19 at $305
+- **PSA 5**: 1 sale, newest 2025-04-27 at $52
+- **PSA 4**: 2 sales, newest 2026-11-06 at $219
+- **PSA 3**: 2 sales, newest 2026-03-20 at $71
+- **PSA 2**: 1 sale, newest 2026-07-23 at $150
+- **PSA 1**: 4 sales, newest 2026-08-08 at $165
+- **CGC 10**: 5 sales, newest 2026-09-06 at $990
+- **CGC 9**: 3 sales, newest 2026-11-18 at $383
+- **CGC 8.5**: 2 sales, newest 2025-10-28 at $160
+- **CGC 8**: 7 sales, newest 2026-04-20 at $299
+- **BGS 9**: 1 sale, newest 2022-07-01 at $65
+- **BGS 8.5**: 2 sales, newest 2026-08-23 at $408
+- **CGC Pristine 10**: 3 sales, newest 2026-11-12 at $3,960
+- **PSA 8.5**: 2 sales, newest 2024-12-05 at $50
 
 ## 2012 Pokémon Spiral Force Japanese 1st Edition Latios #39
 `latios-japanese-spiral-force-1st-edition-39` · checked 2026-12-20 · https://alt.xyz/itm/5732cb58-079f-448b-82c7-75993c7fa086/sold
