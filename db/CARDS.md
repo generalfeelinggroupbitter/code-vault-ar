@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 403857 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 403961 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -75295,12 +75295,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 1 sale, newest 2022-12-11 at $150
 
 ## 2011 Pokémon Call of Legends Holo Dialga #3
-`dialga-call-of-legends-holo-3` · checked 2026-12-20 · https://alt.xyz/itm/db54bbac-421c-4fd9-bcda-e9c7e9dc2dea/sold
+`dialga-call-of-legends-holo-3` · checked 2026-12-20 · https://alt.xyz/itm/db54bbac-421c-4fd9-bcda-e9c7e9dc2dea/sold, https://alt.xyz/itm/d6a2452c-949e-4040-860a-81d28bf5ee26/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-10 at $31,800
-- **PSA 9**: 4 sales, newest 2026-11-21 at $400
-- **PSA 8**: 5 sales, newest 2026-11-24 at $350
-- **PSA 7**: 4 sales, newest 2026-12-09 at $460
+- **PSA 10**: 16 sales, newest 2026-12-10 at $31,800
+- **PSA 9**: 14 sales, newest 2026-11-21 at $400
+- **PSA 8**: 16 sales, newest 2026-11-24 at $350
+- **PSA 7**: 13 sales, newest 2026-12-09 at $460
+- **PSA 6**: 1 sale, newest 2024-09-01 at $8
+- **PSA 1**: 1 sale, newest 2025-05-17 at $43
 
 ## 2011 Pokémon Call of Legends Holo Dialga #SL2
 `dialga-call-of-legends-holo-sl2` · checked 2026-12-20 · https://alt.xyz/itm/a66afe9e-d89d-43f4-95c0-7c15abc38053/sold, https://alt.xyz/itm/a1b1371d-134f-4899-beb7-f3fee0e5fb66/sold, https://alt.xyz/itm/6bd461ad-85b9-4a83-be38-9ab20e27dbae/sold
@@ -75427,13 +75429,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2026-05-26 at $120
 
 ## 2011 Pokémon Call of Legends Holo Hitmontop #8
-`hitmontop-call-of-legends-holo-8` · checked 2026-12-20 · https://alt.xyz/itm/6202865b-3298-4fe2-a93b-2d45f30831bf/sold
+`hitmontop-call-of-legends-holo-8` · checked 2026-12-20 · https://alt.xyz/itm/6202865b-3298-4fe2-a93b-2d45f30831bf/sold, https://alt.xyz/itm/6790662b-739a-469f-9fb7-7daecd3e53ce/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-01 at $30,000
-- **PSA 9**: 3 sales, newest 2026-11-02 at $950
-- **PSA 8**: 2 sales, newest 2026-12-10 at $85
-- **PSA 7**: 1 sale, newest 2026-10-15 at $50
-- **CGC 9**: 1 sale, newest 2026-10-04 at $75
+- **PSA 10**: 15 sales, newest 2026-11-01 at $33,000
+- **PSA 9**: 16 sales, newest 2026-11-02 at $950
+- **PSA 8**: 15 sales, newest 2026-12-10 at $85
+- **PSA 7**: 5 sales, newest 2026-10-15 at $50
+- **PSA 6**: 1 sale, newest 2026-03-22 at $17
+- **CGC 10**: 1 sale, newest 2025-10-23 at $100
+- **CGC 9**: 6 sales, newest 2026-10-04 at $75
+- **CGC 8.5**: 1 sale, newest 2026-04-05 at $12
+- **CGC 8**: 6 sales, newest 2026-11-22 at $13
+- **CGC 6**: 2 sales, newest 2026-11-22 at $14
+- **CGC 7.5**: 1 sale, newest 2026-12-13 at $11
+- **CGC Authentic**: 2 sales, newest 2026-09-24 at $15
+- **PSA 8.5**: 1 sale, newest 2024-12-11 at $26
 
 ## 2011 Pokémon Call of Legends Holo Ho-Oh #9
 `ho-oh-call-of-legends-holo-9` · checked 2026-12-20 · https://alt.xyz/itm/c7c882a1-7585-4c65-a1cd-0e611cdf4916/sold, https://alt.xyz/itm/7f2aa838-73b3-45d0-a7b0-72093585fb84/sold

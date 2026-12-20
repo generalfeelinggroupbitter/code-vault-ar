@@ -10563,3 +10563,5 @@ victini-noble-victories-holo-98 | ONEREAD-DONE | 2026-12-20 | replaced 57 sales 
 umbreon-call-of-legends-reverse-holo-22 | ONEREAD-DONE | 2026-12-20 | replaced 41 sales (last 12 months + Alt's span per grade) with 112 from Alt; pop 28 grades
 magikarp-call-of-legends-reverse-holo-61 | ONEREAD-DONE | 2026-12-20 | replaced 11 sales (last 12 months + Alt's span per grade) with 55 from Alt; pop 20 grades
 kyogre-call-of-legends-holo-12 | ONEREAD-DONE | 2026-12-20 | replaced 35 sales (last 12 months + Alt's span per grade) with 88 from Alt; pop 30 grades
+hitmontop-call-of-legends-holo-8 | ONEREAD-DONE | 2026-12-20 | replaced 10 sales (last 12 months + Alt's span per grade) with 72 from Alt; pop 21 grades
+dialga-call-of-legends-holo-3 | ONEREAD-DONE | 2026-12-20 | replaced 19 sales (last 12 months + Alt's span per grade) with 61 from Alt; pop 10 grades
