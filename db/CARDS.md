@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 424644 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 424698 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -79077,11 +79077,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 1 sale, newest 2026-10-06 at $55
 
 ## 2012 Pokémon Black & White Boundaries Crossed Cracked Ice Black Kyurem #100
-`black-kyurem-boundaries-crossed-cracked-ice-100` · checked 2026-12-20 · https://alt.xyz/itm/f9737c20-b7c8-4f57-b27b-56751f5a1cf5/sold
+`black-kyurem-boundaries-crossed-cracked-ice-100` · checked 2026-12-21 · https://alt.xyz/itm/f9737c20-b7c8-4f57-b27b-56751f5a1cf5/sold, https://alt.xyz/itm/8cec9aab-07e7-42dc-953c-02cfd4e7e6fb/sold
 
-- **PSA 8**: 1 sale, newest 2026-11-08 at $450
-- **PSA 7**: 1 sale, newest 2026-11-01 at $103
-- **CGC 9**: 1 sale, newest 2026-09-24 at $70
+- **PSA 10**: 1 sale, newest 2023-11-14 at $26
+- **PSA 9**: 3 sales, newest 2025-12-16 at $56
+- **PSA 8**: 2 sales, newest 2026-10-11 at $66
+- **PSA 6**: 1 sale, newest 2026-08-07 at $12
+- **CGC 6**: 1 sale, newest 2026-11-22 at $10
+- **CGC 7.5**: 1 sale, newest 2026-09-13 at $10
 
 ## 2012 Pokémon Black & White Boundaries Crossed Cracked Ice White Kyurem #102
 `white-kyurem-boundaries-crossed-cracked-ice-102` · checked 2026-12-20 · https://alt.xyz/itm/0b625b16-d40c-42f6-9873-00ddec25b352/sold
@@ -82353,9 +82356,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-10-28 at $80
 
 ## 2012 Pokémon Dragon Blast Japanese 1st Edition Giratina Ex #39
-`giratina-ex-japanese-dragon-blast-1st-edition-39` · checked 2026-12-20 · https://alt.xyz/itm/341e2723-5cb8-490d-9dd4-bdc8eb70feb0/sold
+`giratina-ex-japanese-dragon-blast-1st-edition-39` · checked 2026-12-21 · https://alt.xyz/itm/341e2723-5cb8-490d-9dd4-bdc8eb70feb0/sold, https://alt.xyz/itm/7c29cc06-80fc-4f36-a32e-5f591906376a/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-15 at $236
+- **PSA 10**: 16 sales, newest 2026-11-15 at $236
+- **PSA 9**: 16 sales, newest 2026-11-10 at $39
+- **PSA 8**: 7 sales, newest 2026-09-06 at $27
+- **PSA 7**: 3 sales, newest 2025-07-04 at $41
+- **CGC 10**: 4 sales, newest 2026-10-15 at $40
+- **CGC 9**: 2 sales, newest 2026-11-01 at $23
+- **CGC 7**: 1 sale, newest 2026-01-11 at $12
+- **BGS 9.5**: 1 sale, newest 2023-09-17 at $53
+- **CGC Pristine 10**: 1 sale, newest 2025-11-09 at $120
 
 ## 2012 Pokémon Dragon Blast Japanese 1st Edition Giratina Ex #53
 `giratina-ex-japanese-dragon-blast-1st-edition-53` · checked 2026-12-21 · https://alt.xyz/itm/58f57d45-172a-4951-a845-df1b01a8f6cb/sold, https://alt.xyz/itm/4573e7a7-5b9e-4838-b638-b4bc9b8b9eea/sold
