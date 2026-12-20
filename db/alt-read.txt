@@ -11118,3 +11118,5 @@ shelgon-dragon-vault-staff-7 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (las
 houndoom-japanese-hydreigon-half-deck-6 | ONEREAD-DONE | 2026-12-21 | replaced 6 sales (last 12 months + Alt's span per grade) with 39 from Alt; pop 13 grades
 raichu-next-destinies-cosmos-holo-40 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 26 from Alt; pop 12 grades
 togekiss-japanese-plasma-gale-58 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 7 from Alt; pop 3 grades
+infernape-japanese-plasma-gale-1st-edition-11 | ONEREAD-DONE | 2026-12-21 | replaced 5 sales (last 12 months + Alt's span per grade) with 31 from Alt; pop 14 grades
+aggron-japanese-dragon-blast-1st-edition-37 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 42 from Alt; pop 10 grades

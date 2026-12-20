@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 424064 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 424129 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -82494,10 +82494,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 5**: 1 sale, newest 2025-06-02 at $90
 
 ## 2012 Pokémon Japanese Black & White Dragon Blast 1st Edition Aggron #37
-`aggron-japanese-dragon-blast-1st-edition-37` · checked 2026-12-20 · https://alt.xyz/itm/2bd9f3c1-6bfc-40ef-8bca-21cbc1c7013b/sold
+`aggron-japanese-dragon-blast-1st-edition-37` · checked 2026-12-21 · https://alt.xyz/itm/2bd9f3c1-6bfc-40ef-8bca-21cbc1c7013b/sold, https://alt.xyz/itm/d9ec8803-1f22-4c76-9dc3-3b6852dc3a0b/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-02 at $350
-- **PSA 9**: 1 sale, newest 2026-10-23 at $52
+- **PSA 10**: 16 sales, newest 2026-12-02 at $350
+- **PSA 9**: 4 sales, newest 2026-10-23 at $52
+- **CGC 10**: 11 sales, newest 2026-10-26 at $37
+- **CGC 9**: 1 sale, newest 2025-01-19 at $8
+- **CGC 8.5**: 3 sales, newest 2026-11-01 at $11
+- **CGC 8**: 1 sale, newest 2026-07-19 at $11
+- **CGC Pristine 10**: 6 sales, newest 2026-09-01 at $89
 
 ## 2012 Pokémon Japanese Black & White Dragon Blast 1st Edition Hydreigon #42
 `hydreigon-japanese-dragon-blast-1st-edition-42` · checked 2026-12-20 · https://alt.xyz/itm/057ed3cf-4b7e-4332-9b62-541e3582472a/sold
@@ -82870,10 +82875,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2025-12-09 at $76
 
 ## 2012 Pokémon Plasma Gale 1st Edition Japanese Infernape #11
-`infernape-japanese-plasma-gale-1st-edition-11` · checked 2026-12-20 · https://alt.xyz/itm/0488efeb-ba26-4aef-96a1-8d04b69ee571/sold
+`infernape-japanese-plasma-gale-1st-edition-11` · checked 2026-12-21 · https://alt.xyz/itm/0488efeb-ba26-4aef-96a1-8d04b69ee571/sold, https://alt.xyz/itm/90a402c9-cfa6-4ca0-8c09-2338b810766e/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-23 at $415
-- **PSA 9**: 1 sale, newest 2026-12-14 at $51
+- **PSA 10**: 16 sales, newest 2026-11-23 at $415
+- **PSA 9**: 9 sales, newest 2026-12-14 at $51
+- **PSA 8**: 1 sale, newest 2024-12-01 at $9
+- **CGC 10**: 1 sale, newest 2026-04-12 at $49
+- **CGC 9.5**: 1 sale, newest 2025-09-26 at $12
+- **CGC 8.5**: 1 sale, newest 2025-01-19 at $11
+- **CGC 8**: 1 sale, newest 2023-11-19 at $9
+- **CGC 7.5**: 1 sale, newest 2026-11-01 at $13
 
 ## 2012 Pokémon Plasma Gale 1st Edition Japanese Lucario #43
 `lucario-japanese-plasma-gale-1st-edition-43` · checked 2026-12-21 · https://alt.xyz/itm/c00c0f5c-35ea-464d-a3b4-d2a72752afe0/sold, https://alt.xyz/itm/e8d394c9-0a68-4af9-ada3-e817f62bec73/sold
