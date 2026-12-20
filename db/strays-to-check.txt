@@ -1627,3 +1627,6 @@ lugia-call-of-legends-reverse-holo-15 | PSA 5 | $15 | 2021-12-06 | Alt-reported 
 ho-oh-call-of-legends-holo-9 | PSA 7 | $7 | 2024-12-08 | Alt-reported eBay (auction) | grade median $37 | OPEN
 ho-oh-call-of-legends-holo-9 | CGC 8.5 | $9 | 2024-06-17 | Alt-reported eBay (auction) | grade median $45 | OPEN
 ho-oh-call-of-legends-holo-9 | PSA 6 | $7 | 2023-10-01 | Alt-reported eBay (auction) | grade median $48 | OPEN
+snorlax-call-of-legends-staff-prerelease-holo-33 | PSA 9 | $455 | 2025-01-19 | Alt-reported eBay (auction) | grade median $3,250 | OPEN
+snorlax-call-of-legends-staff-prerelease-holo-33 | PSA 10 | $1,550 | 2024-04-10 | Alt-reported eBay (auction) | grade median $12,322 | OPEN
+snorlax-call-of-legends-staff-prerelease-holo-33 | PSA 10 | $1,530 | 2023-10-29 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $12,322 | OPEN

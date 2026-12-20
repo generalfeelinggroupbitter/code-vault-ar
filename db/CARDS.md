@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 402946 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 403074 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -76268,15 +76268,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 1 sale, newest 2026-10-11 at $361
 
 ## 2011 Pokémon Call of Legends Staff Prerelease Holo Snorlax #33
-`snorlax-call-of-legends-staff-prerelease-holo-33` · checked 2026-12-20 · https://alt.xyz/itm/f9fead4e-90ec-4b10-8f01-e2d142b811e5/sold
+`snorlax-call-of-legends-staff-prerelease-holo-33` · checked 2026-12-20 · https://alt.xyz/itm/f9fead4e-90ec-4b10-8f01-e2d142b811e5/sold, https://alt.xyz/itm/07506845-09c3-4401-bc5e-f929e9850536/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-22 at $23,400
-- **PSA 9**: 4 sales, newest 2026-11-15 at $4,295
-- **PSA 8**: 2 sales, newest 2026-12-19 at $3,706
-- **PSA 6**: 1 sale, newest 2026-10-25 at $734
-- **CGC 9**: 2 sales, newest 2026-11-29 at $2,880
-- **CGC 8.5**: 3 sales, newest 2026-12-01 at $3,300
+- **PSA 10**: 13 sales, newest 2026-11-22 at $23,400
+- **PSA 9**: 14 sales, newest 2026-11-15 at $4,295
+- **PSA 8**: 16 sales, newest 2026-12-19 at $3,706
+- **PSA 7**: 9 sales, newest 2026-06-22 at $1,500
+- **PSA 6**: 5 sales, newest 2026-10-25 at $734
+- **CGC 9**: 3 sales, newest 2026-11-29 at $2,880
+- **CGC 8.5**: 4 sales, newest 2026-12-01 at $3,300
+- **CGC 8**: 1 sale, newest 2024-10-11 at $321
 - **CGC 7**: 2 sales, newest 2026-11-29 at $1,900
+- **BGS 9**: 1 sale, newest 2021-11-29 at $850
+- **BGS 8.5**: 1 sale, newest 2026-08-19 at $189
+- **CGC 7.5**: 3 sales, newest 2026-05-27 at $1,700
+- **PSA 8.5**: 2 sales, newest 2025-07-15 at $699
 
 ## 2011 Pokémon Call of Legends Vaporeon #52
 `vaporeon-call-of-legends-52` · checked 2026-12-20 · https://alt.xyz/itm/7ea049c5-3baf-456d-a7c4-b61d07fd71a7/sold
@@ -76506,19 +76512,31 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 3 sales, newest 2025-11-07 at $510
 
 ## 2011 Pokémon Heartgold and Soulsilver Call of Legends Holo Espeon #4
-`espeon-call-of-legends-holo-4` · checked 2026-12-20 · https://alt.xyz/itm/4f2bc10a-d389-4a6f-8dd0-fc7098fa1a2b/sold
+`espeon-call-of-legends-holo-4` · checked 2026-12-20 · https://alt.xyz/itm/4f2bc10a-d389-4a6f-8dd0-fc7098fa1a2b/sold, https://alt.xyz/itm/123b67da-5d8a-4aca-b917-6090a62b9cb1/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-18 at $17,100
-- **PSA 9**: 16 sales, newest 2026-12-02 at $1,225
-- **PSA 8**: 16 sales, newest 2026-11-30 at $435
-- **PSA 7**: 7 sales, newest 2026-12-14 at $205
-- **PSA 6**: 2 sales, newest 2026-11-15 at $153
-- **PSA 5**: 1 sale, newest 2026-12-01 at $69
-- **PSA 4**: 1 sale, newest 2026-12-08 at $95
-- **CGC 10**: 1 sale, newest 2026-10-26 at $4,050
-- **CGC 9**: 2 sales, newest 2026-11-19 at $500
-- **CGC 8**: 1 sale, newest 2026-12-18 at $250
-- **BGS 9**: 1 sale, newest 2026-11-28 at $555
+- **PSA 10**: 15 sales, newest 2026-11-15 at $27,000
+- **PSA 9**: 15 sales, newest 2026-12-02 at $1,225
+- **PSA 8**: 15 sales, newest 2026-11-30 at $435
+- **PSA 7**: 12 sales, newest 2026-12-14 at $205
+- **PSA 6**: 11 sales, newest 2026-11-15 at $153
+- **PSA 5**: 2 sales, newest 2026-12-01 at $69
+- **PSA 4**: 3 sales, newest 2026-12-08 at $95
+- **PSA 3**: 1 sale, newest 2026-01-31 at $35
+- **PSA 1**: 1 sale, newest 2026-08-23 at $63
+- **CGC 10**: 2 sales, newest 2026-10-26 at $4,050
+- **CGC 9.5**: 2 sales, newest 2026-04-30 at $199
+- **CGC 9**: 14 sales, newest 2026-11-19 at $500
+- **CGC 8.5**: 10 sales, newest 2026-09-13 at $186
+- **CGC 8**: 3 sales, newest 2026-12-18 at $250
+- **CGC 7**: 2 sales, newest 2025-11-26 at $39
+- **BGS 10**: 5 sales, newest 2026-09-16 at $17,120
+- **BGS 9.5**: 1 sale, newest 2022-08-14 at $200
+- **BGS 9**: 6 sales, newest 2026-11-28 at $555
+- **BGS 8.5**: 1 sale, newest 2025-08-30 at $88
+- **CGC 5.5**: 1 sale, newest 2026-12-13 at $43
+- **CGC 6.5**: 2 sales, newest 2026-03-02 at $40
+- **CGC 7.5**: 1 sale, newest 2025-02-09 at $20
+- **CGC Authentic**: 1 sale, newest 2026-08-09 at $53
 
 ## 2011 Pokémon Italian Heartgold & Soulsilver Triumphant Gengar #94
 `gengar-italian-triumphant-94` · checked 2026-12-20 · https://alt.xyz/itm/b073b740-45a3-478d-bbb6-0a8cae2fdfcb/sold
