@@ -10996,3 +10996,5 @@ cresselia-ex-japanese-freeze-bolt-1st-edition-60 | ONEREAD-DONE | 2026-12-21 | r
 umbreon-dark-explorers-reverse-holo-61 | ONEREAD-DONE | 2026-12-21 | replaced 13 sales (last 12 months + Alt's span per grade) with 61 from Alt; pop 25 grades
 black-kyurem-ex-japanese-freeze-bolt-1st-edition-62 | ONEREAD-DONE | 2026-12-21 | replaced 8 sales (last 12 months + Alt's span per grade) with 53 from Alt; pop 13 grades
 black-kyurem-ex-boundaries-crossed-145 | ONEREAD-DONE | 2026-12-21 | replaced 28 sales (last 12 months + Alt's span per grade) with 102 from Alt; pop 24 grades
+scyther-dark-explorers-promo-4b108 | ONEREAD-DONE | 2026-12-21 | replaced 6 sales (last 12 months + Alt's span per grade) with 52 from Alt; pop 18 grades
+cofagrigus-dark-explorers-cracked-ice-52 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 8 from Alt; pop 11 grades

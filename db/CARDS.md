@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 420009 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 420061 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -79025,10 +79025,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-11-30 at $91
 
 ## 2012 Pokémon Black & White Dark Explorers Cracked Ice Cofagrigus #52
-`cofagrigus-dark-explorers-cracked-ice-52` · checked 2026-12-20 · https://alt.xyz/itm/cde59151-2cf1-4ec0-9072-4d78aba27103/sold
+`cofagrigus-dark-explorers-cracked-ice-52` · checked 2026-12-21 · https://alt.xyz/itm/cde59151-2cf1-4ec0-9072-4d78aba27103/sold, https://alt.xyz/itm/bf9b40d2-7401-4bb0-88ba-92593998fb4a/sold
 
-- **PSA 10**: 1 sale, newest 2026-09-27 at $2,200
-- **PSA 9**: 1 sale, newest 2026-09-23 at $85
+- **PSA 10**: 3 sales, newest 2026-09-27 at $2,200
+- **PSA 9**: 2 sales, newest 2026-09-23 at $85
+- **PSA 6**: 1 sale, newest 2025-09-08 at $20
+- **PSA 5**: 1 sale, newest 2021-09-27 at $10
+- **CGC 8.5**: 1 sale, newest 2026-06-28 at $8
 
 ## 2012 Pokémon Black & White Dark Explorers Crosshatch-2012 Winter Regional Championships-Staff Flareon #12
 `flareon-dark-explorers-staff-12` · checked 2026-12-20 · https://alt.xyz/itm/e29c47ad-ff7c-4d6e-b233-ab7fd355ecd4/sold
@@ -79974,14 +79977,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 7**: 1 sale, newest 2026-12-06 at $97
 
 ## 2012 Pokémon Black and White Dark Explorers Promos Scyther #4b108
-`scyther-dark-explorers-promo-4b108` · checked 2026-12-20 · https://alt.xyz/itm/d2ef40a6-3973-44ab-855e-6fac50497be2/sold
+`scyther-dark-explorers-promo-4b108` · checked 2026-12-21 · https://alt.xyz/itm/d2ef40a6-3973-44ab-855e-6fac50497be2/sold, https://alt.xyz/itm/8b04e5be-73ef-4f45-a61b-56ce53d56810/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-11 at $2,247
-- **PSA 9**: 1 sale, newest 2026-10-18 at $480
-- **PSA 8**: 1 sale, newest 2026-09-27 at $290
-- **PSA 7**: 1 sale, newest 2026-10-21 at $267
-- **PSA 6**: 1 sale, newest 2026-10-08 at $156
-- **CGC 9.5**: 1 sale, newest 2026-10-25 at $396
+- **PSA 10**: 2 sales, newest 2026-11-11 at $2,247
+- **PSA 9**: 14 sales, newest 2026-10-18 at $480
+- **PSA 8**: 15 sales, newest 2026-09-27 at $290
+- **PSA 7**: 9 sales, newest 2026-10-21 at $267
+- **PSA 6**: 3 sales, newest 2026-10-08 at $156
+- **CGC 9.5**: 3 sales, newest 2026-10-25 at $396
+- **CGC 9**: 3 sales, newest 2026-02-08 at $94
+- **CGC 8.5**: 2 sales, newest 2025-10-28 at $81
+- **CGC Pristine 10**: 1 sale, newest 2026-04-08 at $809
 
 ## 2012 Pokémon Black and White Dark Explorers Promos Vaporeon #25108
 `vaporeon-dark-explorers-promo-25108` · checked 2026-12-20 · https://alt.xyz/itm/193ace5f-9d78-4b1a-b7b5-b2dc11ef4db7/sold
