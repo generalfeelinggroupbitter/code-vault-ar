@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 408440 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 408517 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -74279,12 +74279,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-11-13 at $50
 
 ## 2011 Dark Rush - Bw4 Japanese 1st Edition Raikou Ex #71
-`raikou-ex-japanese-dark-rush-bw4-1st-edition-71` · checked 2026-12-20 · https://alt.xyz/itm/66a54617-48f5-4985-8e6a-4260fca695f5/sold
+`raikou-ex-japanese-dark-rush-bw4-1st-edition-71` · checked 2026-12-20 · https://alt.xyz/itm/66a54617-48f5-4985-8e6a-4260fca695f5/sold, https://alt.xyz/itm/33437022-5c93-401c-9fa9-4ec69f28234c/sold
 
-- **PSA 10**: 14 sales, newest 2026-12-02 at $885
-- **PSA 9**: 5 sales, newest 2026-12-17 at $315
-- **PSA 7**: 1 sale, newest 2026-09-23 at $114
-- **CGC 6**: 1 sale, newest 2026-11-29 at $49
+- **PSA 10**: 16 sales, newest 2026-12-02 at $885
+- **PSA 9**: 15 sales, newest 2026-12-17 at $315
+- **PSA 8**: 8 sales, newest 2025-09-30 at $135
+- **PSA 7**: 9 sales, newest 2026-09-23 at $114
+- **PSA 6**: 3 sales, newest 2025-07-06 at $62
+- **PSA 5**: 2 sales, newest 2026-09-02 at $113
+- **PSA 4**: 1 sale, newest 2025-11-27 at $43
+- **PSA 2**: 1 sale, newest 2025-09-18 at $41
+- **PSA 1**: 1 sale, newest 2026-08-17 at $100
+- **CGC 10**: 5 sales, newest 2026-09-06 at $338
+- **CGC 9**: 6 sales, newest 2026-04-12 at $108
+- **CGC 8.5**: 1 sale, newest 2026-05-24 at $82
+- **CGC 7**: 3 sales, newest 2025-04-30 at $39
+- **BGS 9**: 1 sale, newest 2023-09-16 at $60
+- **BGS 8.5**: 1 sale, newest 2025-09-18 at $100
+- **CGC 5**: 1 sale, newest 2025-06-01 at $22
+- **CGC 6**: 2 sales, newest 2026-11-29 at $49
+- **CGC Authentic**: 1 sale, newest 2026-10-04 at $19
+- **CGC Pristine 10**: 1 sale, newest 2026-12-10 at $2,101
 
 ## 2011 Dark Rush - Bw4 Japanese 1st Edition Ultra Rare Gardevoir #74
 `gardevoir-japanese-dark-rush-bw4-1st-edition-74` · checked 2026-12-20 · https://alt.xyz/itm/2be4f86e-0208-406f-8016-7522abbffab2/sold
@@ -76874,10 +76889,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 2 sales, newest 2021-07-20 at $91
 
 ## 2011 Pokémon Call of Legends Reverse Holo Vulpix #75
-`vulpix-call-of-legends-reverse-holo-75` · checked 2026-12-20 · https://alt.xyz/itm/6cdf0d91-fb79-4bbe-ab5b-b5190027b03e/sold
+`vulpix-call-of-legends-reverse-holo-75` · checked 2026-12-20 · https://alt.xyz/itm/6cdf0d91-fb79-4bbe-ab5b-b5190027b03e/sold, https://alt.xyz/itm/2477ac01-faec-491f-82a2-61e5d4ce9502/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-16 at $1,500
+- **PSA 10**: 3 sales, newest 2026-01-06 at $1,350
+- **PSA 9**: 10 sales, newest 2026-10-16 at $1,500
+- **PSA 8**: 2 sales, newest 2025-05-08 at $53
+- **PSA 6**: 1 sale, newest 2026-01-04 at $20
+- **PSA 5**: 1 sale, newest 2022-09-14 at $14
+- **CGC 8**: 1 sale, newest 2026-06-15 at $65
+- **CGC 7**: 2 sales, newest 2026-07-17 at $14
 - **BGS 9**: 1 sale, newest 2026-09-23 at $76
+- **PSA Authentic**: 1 sale, newest 2023-07-23 at $222
 
 ## 2011 Pokémon Call of Legends Reverse Holo Zangoose #39
 `zangoose-call-of-legends-reverse-holo-39` · checked 2026-12-20 · https://alt.xyz/itm/b662ea8b-9b00-4ea3-b485-6b86c905aaf2/sold, https://alt.xyz/itm/721a064a-1eea-4924-8ce3-8c3c0594f831/sold
