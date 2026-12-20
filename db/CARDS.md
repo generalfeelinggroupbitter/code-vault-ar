@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 420798 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 420821 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -81506,10 +81506,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-12-10 at $1,876
 
 ## 2012 Pokémon Black and White Thunder Knuckle Japanese 1st Edition Leafeon #6
-`leafeon-japanese-thunder-knuckle-1st-edition-6` · checked 2026-12-20 · https://alt.xyz/itm/bab3baad-8d20-4a5b-9a85-23455ee3d32c/sold
+`leafeon-japanese-thunder-knuckle-1st-edition-6` · checked 2026-12-21 · https://alt.xyz/itm/bab3baad-8d20-4a5b-9a85-23455ee3d32c/sold, https://alt.xyz/itm/2379cbdf-121b-47c6-9a07-209a5b9eae65/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-14 at $1,500
-- **PSA 9**: 2 sales, newest 2026-10-15 at $79
+- **PSA 10**: 6 sales, newest 2026-10-14 at $1,500
+- **PSA 9**: 16 sales, newest 2026-10-15 at $79
+- **PSA 8**: 2 sales, newest 2026-06-05 at $45
+- **PSA 7**: 1 sale, newest 2023-11-26 at $12
+- **PSA 6**: 1 sale, newest 2023-12-03 at $12
 
 ## 2012 Pokémon Black and White Thunder Knuckle Japanese 1st Edition Voltorb #17
 `voltorb-japanese-thunder-knuckle-1st-edition-17` · checked 2026-12-20 · https://alt.xyz/itm/aed1cb92-87cb-4593-afbe-e8fb535fd4b0/sold
