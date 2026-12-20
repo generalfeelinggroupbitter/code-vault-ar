@@ -10834,3 +10834,5 @@ shelmet-crshtch-holo-noble-victories-staff-holo-11 | ONEREAD-DONE | 2026-12-21 |
 feraligatr-call-of-legends-25 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 14 from Alt; pop 15 grades
 kyurem-ex-japanese-hail-blizzard-1st-edition-22 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 23 from Alt; pop 13 grades
 flareon-japanese-dark-rush-1st-edition-8 | ONEREAD-DONE | 2026-12-21 | replaced 5 sales (last 12 months + Alt's span per grade) with 57 from Alt; pop 15 grades
+forretress-call-of-legends-reverse-holo-5 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 20 from Alt; pop 13 grades
+shaymin-japanese-psycho-drive-1st-edition-5 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 33 from Alt; pop 16 grades

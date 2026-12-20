@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 412607 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 412654 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -77047,10 +77047,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 2 sales, newest 2025-12-28 at $25
 
 ## 2011 Pokémon Call of Legends Reverse Holo Forretress #5
-`forretress-call-of-legends-reverse-holo-5` · checked 2026-12-20 · https://alt.xyz/itm/e1cca343-280b-4e3c-b4c5-5073b937c730/sold
+`forretress-call-of-legends-reverse-holo-5` · checked 2026-12-21 · https://alt.xyz/itm/e1cca343-280b-4e3c-b4c5-5073b937c730/sold, https://alt.xyz/itm/0bbe73c3-ce98-4b08-a0d5-0a4404b8ce0f/sold
 
-- **PSA 9**: 1 sale, newest 2026-12-09 at $131
+- **PSA 10**: 6 sales, newest 2026-01-13 at $200
+- **PSA 9**: 6 sales, newest 2026-12-09 at $131
+- **PSA 8**: 1 sale, newest 2023-01-12 at $12
+- **PSA 7**: 1 sale, newest 2025-03-28 at $2
+- **PSA 6**: 1 sale, newest 2022-09-13 at $11
 - **CGC 9.5**: 1 sale, newest 2026-10-16 at $76
+- **CGC 8.5**: 3 sales, newest 2026-10-16 at $11
 - **BGS 9**: 1 sale, newest 2026-11-04 at $51
 
 ## 2011 Pokémon Call of Legends Reverse Holo Groudon #6
@@ -78225,9 +78230,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 5 sales, newest 2026-10-31 at $160
 
 ## 2011 Pokémon Psycho Drive 1st Edition Japanese Shaymin #5
-`shaymin-japanese-psycho-drive-1st-edition-5` · checked 2026-12-20 · https://alt.xyz/itm/aef3b6da-63b3-47c2-a46f-3550fae9d2e7/sold
+`shaymin-japanese-psycho-drive-1st-edition-5` · checked 2026-12-21 · https://alt.xyz/itm/aef3b6da-63b3-47c2-a46f-3550fae9d2e7/sold, https://alt.xyz/itm/d52d7abb-9889-4880-a73d-fa44775d6efc/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-17 at $125
+- **PSA 10**: 16 sales, newest 2026-10-17 at $125
+- **PSA 9**: 9 sales, newest 2026-10-09 at $26
+- **PSA 6**: 3 sales, newest 2022-10-24 at $6
+- **CGC 10**: 1 sale, newest 2026-08-16 at $23
+- **CGC 9**: 1 sale, newest 2024-01-25 at $4
+- **CGC 8**: 1 sale, newest 2026-11-01 at $17
+- **CGC Authentic**: 1 sale, newest 2026-07-12 at $7
+- **CGC Pristine 10**: 1 sale, newest 2026-09-01 at $125
 
 ## 2011 Pokémon Psycho Drive 1st Edition Japanese Zoroark #56
 `zoroark-japanese-psycho-drive-1st-edition-56` · checked 2026-12-20 · https://alt.xyz/itm/f5669404-163a-46af-8aca-5d1497bcc433/sold, https://alt.xyz/itm/0626e116-8009-4ada-86bf-4b934938af88/sold
