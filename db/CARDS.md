@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 420929 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 420971 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -79678,13 +79678,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-10-10 at $60
 
 ## 2012 Pokémon Black and White Cold Flare Japanese 1st Edition White Kyurem Ex #62
-`white-kyurem-ex-japanese-cold-flare-1st-edition-62` · checked 2026-12-20 · https://alt.xyz/itm/e93c4fdc-293a-4076-b78b-d9915581d2ac/sold
+`white-kyurem-ex-japanese-cold-flare-1st-edition-62` · checked 2026-12-21 · https://alt.xyz/itm/e93c4fdc-293a-4076-b78b-d9915581d2ac/sold, https://alt.xyz/itm/997e54e8-d1cd-4c08-bb59-c99a2793184f/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-08 at $990
-- **PSA 9**: 1 sale, newest 2026-10-02 at $325
-- **PSA 8**: 4 sales, newest 2026-12-17 at $240
+- **PSA 10**: 15 sales, newest 2026-12-08 at $990
+- **PSA 9**: 13 sales, newest 2026-10-02 at $325
+- **PSA 8**: 16 sales, newest 2026-12-17 at $240
+- **PSA 7**: 3 sales, newest 2025-08-29 at $146
+- **PSA 6**: 1 sale, newest 2026-05-19 at $115
+- **PSA 4**: 2 sales, newest 2026-07-12 at $56
 - **PSA 1**: 1 sale, newest 2026-10-31 at $125
+- **CGC 10**: 1 sale, newest 2024-06-06 at $118
+- **CGC 8.5**: 1 sale, newest 2025-11-17 at $38
+- **BGS 9**: 1 sale, newest 2025-07-20 at $135
 - **CGC 6.5**: 1 sale, newest 2026-11-11 at $71
+- **CGC Pristine 10**: 1 sale, newest 2026-07-29 at $888
 
 ## 2012 Pokémon Black and White Cold Flare Japanese Altaria #065
 `altaria-japanese-cold-flare-65` · checked 2026-12-21 · https://alt.xyz/itm/743b526e-328d-4b07-8638-ae7d86caf41a/sold, https://alt.xyz/itm/7a442f21-0cc4-4bac-ad41-2d9975296a41/sold
