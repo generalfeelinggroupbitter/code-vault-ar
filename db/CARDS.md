@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 413297 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 413439 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -80010,26 +80010,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 1 sale, newest 2026-11-25 at $330
 
 ## 2012 Pokémon Black and White Dragons Exalted Rayquaza Ex #123
-`rayquaza-ex-dragons-exalted-123` · checked 2026-12-20 · https://alt.xyz/itm/f86d54b0-d1ea-4885-9b72-82b367b17cd7/sold
+`rayquaza-ex-dragons-exalted-123` · checked 2026-12-21 · https://alt.xyz/itm/f86d54b0-d1ea-4885-9b72-82b367b17cd7/sold, https://alt.xyz/itm/c99ef249-2f40-4470-b554-1e68435add6f/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-29 at $308,669
-- **PSA 9**: 11 sales, newest 2026-12-09 at $5,100
-- **PSA 8**: 10 sales, newest 2026-12-16 at $2,175
-- **PSA 7**: 16 sales, newest 2026-12-17 at $1,400
+- **PSA 10**: 3 sales, newest 2026-10-29 at $308,669
+- **PSA 9**: 13 sales, newest 2026-12-09 at $5,100
+- **PSA 8**: 14 sales, newest 2026-12-16 at $2,175
+- **PSA 7**: 13 sales, newest 2026-12-17 at $1,400
 - **PSA 6**: 16 sales, newest 2026-12-17 at $910
-- **PSA 5**: 6 sales, newest 2026-11-14 at $529
-- **PSA 4**: 3 sales, newest 2026-12-16 at $444
-- **PSA 2**: 1 sale, newest 2026-12-18 at $250
-- **PSA 1**: 3 sales, newest 2026-12-15 at $400
-- **CGC 8.5**: 1 sale, newest 2026-12-03 at $870
-- **CGC 8**: 6 sales, newest 2026-12-06 at $1,200
-- **BGS 8**: 3 sales, newest 2026-11-29 at $1,440
+- **PSA 5**: 14 sales, newest 2026-11-14 at $529
+- **PSA 4**: 3 sales, newest 2026-10-14 at $400
+- **PSA 3**: 7 sales, newest 2026-07-21 at $290
+- **PSA 2**: 7 sales, newest 2026-12-18 at $250
+- **PSA 1**: 12 sales, newest 2026-12-15 at $400
+- **CGC 8.5**: 3 sales, newest 2026-12-03 at $870
+- **CGC 8**: 10 sales, newest 2026-12-06 at $1,200
+- **CGC 7**: 3 sales, newest 2026-07-30 at $699
+- **BGS 9**: 3 sales, newest 2026-06-21 at $2,900
+- **BGS 8.5**: 3 sales, newest 2026-09-20 at $1,182
+- **BGS 8**: 9 sales, newest 2026-11-29 at $1,440
 - **CGC 5**: 2 sales, newest 2026-11-02 at $380
-- **CGC 5.5**: 1 sale, newest 2026-10-05 at $499
-- **CGC 6**: 1 sale, newest 2026-11-15 at $356
-- **CGC 6.5**: 1 sale, newest 2026-11-20 at $600
-- **CGC 7.5**: 1 sale, newest 2026-10-04 at $999
-- **PSA 8.5**: 1 sale, newest 2026-12-03 at $6,796
+- **CGC 5.5**: 2 sales, newest 2026-10-05 at $499
+- **CGC 6**: 2 sales, newest 2026-11-15 at $356
+- **CGC 6.5**: 3 sales, newest 2026-11-20 at $600
+- **CGC 7.5**: 6 sales, newest 2026-10-04 at $999
+- **CGC Authentic**: 2 sales, newest 2026-11-01 at $252
+- **PSA 7.5**: 1 sale, newest 2025-07-07 at $449
+- **PSA 8.5**: 3 sales, newest 2026-12-03 at $6,796
 
 ## 2012 Pokémon Black and White Dragons Exalted Rayquaza Ex #85
 `rayquaza-ex-dragons-exalted-85` · checked 2026-12-20 · https://alt.xyz/itm/cda49836-36c2-40ad-89f2-b0059c405c4a/sold
@@ -80139,18 +80145,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1**: 1 sale, newest 2026-10-30 at $125
 
 ## 2012 Pokémon Black and White Next Destinies Mewtwo Ex #98
-`mewtwo-ex-next-destinies-98` · checked 2026-12-20 · https://alt.xyz/itm/40d38a34-35ae-49c5-bec3-1e2103302202/sold
+`mewtwo-ex-next-destinies-98` · checked 2026-12-21 · https://alt.xyz/itm/40d38a34-35ae-49c5-bec3-1e2103302202/sold, https://alt.xyz/itm/9ccb017d-ad24-40b2-bdad-af23cd13db29/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-28 at $205,000
-- **PSA 9**: 11 sales, newest 2026-12-17 at $2,040
-- **PSA 8**: 16 sales, newest 2026-11-29 at $660
-- **PSA 7**: 9 sales, newest 2026-12-06 at $487
-- **PSA 6**: 1 sale, newest 2026-11-11 at $280
-- **PSA 1**: 3 sales, newest 2026-10-30 at $165
-- **CGC 8**: 2 sales, newest 2026-11-16 at $350
-- **BGS 7.5**: 1 sale, newest 2026-11-30 at $225
+- **PSA 10**: 4 sales, newest 2026-11-28 at $205,000
+- **PSA 9**: 12 sales, newest 2026-12-17 at $2,040
+- **PSA 8**: 9 sales, newest 2026-11-29 at $862
+- **PSA 7**: 16 sales, newest 2026-12-06 at $487
+- **PSA 6**: 16 sales, newest 2026-11-11 at $280
+- **PSA 5**: 9 sales, newest 2026-08-15 at $175
+- **PSA 4**: 3 sales, newest 2025-10-25 at $61
+- **PSA 3**: 3 sales, newest 2026-04-10 at $98
+- **PSA 2**: 1 sale, newest 2024-07-15 at $35
+- **PSA 1**: 7 sales, newest 2026-10-30 at $165
+- **CGC 9**: 15 sales, newest 2026-08-30 at $1,020
+- **CGC 8.5**: 5 sales, newest 2026-08-05 at $250
+- **CGC 8**: 3 sales, newest 2026-11-16 at $350
+- **BGS 9**: 3 sales, newest 2026-08-20 at $2,064
+- **BGS 8.5**: 1 sale, newest 2022-04-08 at $51
+- **BGS 8**: 2 sales, newest 2025-08-17 at $144
+- **BGS 7.5**: 2 sales, newest 2026-12-19 at $320
+- **CGC 4.5**: 1 sale, newest 2026-02-02 at $90
 - **CGC 5**: 1 sale, newest 2026-12-06 at $110
-- **CGC 7.5**: 1 sale, newest 2026-11-12 at $510
+- **CGC 6**: 1 sale, newest 2024-07-03 at $75
+- **CGC 6.5**: 1 sale, newest 2024-12-29 at $31
+- **CGC 7.5**: 2 sales, newest 2026-11-12 at $510
+- **SGC 5**: 1 sale, newest 2024-06-01 at $16
+- **SGC 9**: 1 sale, newest 2022-03-29 at $100
 
 ## 2012 Pokémon Black and White Next Destinies Prerelease Arcanine #12
 `arcanine-next-destinies-prerelease-12` · checked 2026-12-20 · https://alt.xyz/itm/e38ce390-e474-4d71-977e-5ca39dd080fc/sold
