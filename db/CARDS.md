@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 411267 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 411304 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -75692,9 +75692,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-10-12 at $65
 
 ## 2011 Pokémon Black and White Reverse Holo Panpour #33
-`panpour-reverse-holo-33` · checked 2026-12-20 · https://alt.xyz/itm/c680e509-feee-4fdb-8eee-1d3daac2f9e1/sold
+`panpour-reverse-holo-33` · checked 2026-12-20 · https://alt.xyz/itm/c680e509-feee-4fdb-8eee-1d3daac2f9e1/sold, https://alt.xyz/itm/e3864b09-f417-41e5-a5d5-cdcfe35ca010/sold
 
-- **PSA 9**: 2 sales, newest 2026-10-04 at $350
+- **PSA 9**: 4 sales, newest 2026-10-04 at $350
+- **CGC 8.5**: 1 sale, newest 2026-12-07 at $33
 
 ## 2011 Pokémon Black and White Reverse Holo Reuniclus #57
 `reuniclus-reverse-holo-57` · checked 2026-12-20 · https://alt.xyz/itm/1ccc07a3-5760-4741-adf9-8fb69d8d069e/sold
@@ -78045,11 +78046,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-05-14 at $275
 
 ## 2011 Pokémon Red Collection 1st Edition Japanese Kyurem #24
-`kyurem-japanese-red-collection-1st-edition-24` · checked 2026-12-20 · https://alt.xyz/itm/55de95a4-81d1-4718-9e15-f48848c9fdbc/sold
+`kyurem-japanese-red-collection-1st-edition-24` · checked 2026-12-20 · https://alt.xyz/itm/55de95a4-81d1-4718-9e15-f48848c9fdbc/sold, https://alt.xyz/itm/d0a6f84b-7ad8-4392-85f1-a4e6846027e9/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-06 at $305
-- **PSA 9**: 1 sale, newest 2026-10-05 at $50
-- **CGC 10**: 1 sale, newest 2026-11-01 at $65
+- **PSA 10**: 15 sales, newest 2026-10-06 at $336
+- **PSA 9**: 7 sales, newest 2026-10-05 at $50
+- **PSA 7**: 1 sale, newest 2023-07-12 at $8
+- **CGC 10**: 2 sales, newest 2026-11-01 at $65
+- **CGC 9.5**: 1 sale, newest 2025-03-16 at $17
+- **CGC 9**: 1 sale, newest 2026-04-28 at $12
+- **CGC 8**: 2 sales, newest 2026-10-23 at $25
+- **CGC 7**: 1 sale, newest 2026-09-20 at $8
+- **CGC Pristine 10**: 8 sales, newest 2026-12-13 at $110
 
 ## 2011 Pokémon Red Collection 1st Edition Japanese Sr N #71
 `n-japanese-red-collection-1st-edition-71` · checked 2026-12-20 · https://alt.xyz/itm/065a8858-b8ce-4240-97a9-0a4705f6980e/sold, https://alt.xyz/itm/4bf10035-8d1e-41d5-8518-dccae776e646/sold
