@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 418503 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 418550 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -81772,10 +81772,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-12-03 at $106
 
 ## 2012 Pokémon Japanese Black & White Dragon Blast Mew Ex #22
-`mew-ex-japanese-dragon-blast-22` · checked 2026-12-20 · https://alt.xyz/itm/5649b97a-a2f2-4e17-afb1-3da3fdc4fef8/sold
+`mew-ex-japanese-dragon-blast-22` · checked 2026-12-21 · https://alt.xyz/itm/5649b97a-a2f2-4e17-afb1-3da3fdc4fef8/sold, https://alt.xyz/itm/a8d09cae-5960-470b-9ea4-d0272927a09b/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-08 at $4,200
-- **PSA 9**: 1 sale, newest 2026-12-07 at $285
+- **PSA 10**: 4 sales, newest 2026-11-08 at $4,200
+- **PSA 9**: 8 sales, newest 2026-12-07 at $285
+- **BGS 9.5**: 2 sales, newest 2026-04-04 at $175
 
 ## 2012 Pokémon Japanese Black & White Dragon Selection 1st Edition Rayquaza #011 Holo
 `rayquaza-dragon-selection-1st-edition-011-jp` · checked 2026-12-12 · Alt, eBay (3-year), Fanatics, Heritage, https://alt.xyz/itm/6baea3f3-d091-4ce6-bd96-ab297a2f572a/sold
@@ -82078,13 +82079,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-06 at $253
 
 ## 2012 Pokémon Plasma Gale 1st Edition Japanese Victini Ex #71
-`victini-ex-japanese-plasma-gale-1st-edition-71` · checked 2026-12-20 · https://alt.xyz/itm/7eb1e27f-da2c-4b86-8c5c-d251c775b3c7/sold
+`victini-ex-japanese-plasma-gale-1st-edition-71` · checked 2026-12-21 · https://alt.xyz/itm/7eb1e27f-da2c-4b86-8c5c-d251c775b3c7/sold, https://alt.xyz/itm/737fdca6-ede0-48e7-8b49-e97e9f6fd81c/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-14 at $4,000
-- **PSA 9**: 4 sales, newest 2026-11-14 at $208
-- **PSA 8**: 2 sales, newest 2026-11-18 at $203
-- **PSA 7**: 1 sale, newest 2026-11-20 at $76
-- **CGC 6**: 1 sale, newest 2026-11-11 at $61
+- **PSA 10**: 13 sales, newest 2026-10-14 at $4,000
+- **PSA 9**: 15 sales, newest 2026-11-14 at $208
+- **PSA 8**: 6 sales, newest 2026-11-18 at $203
+- **PSA 7**: 6 sales, newest 2026-11-20 at $76
+- **PSA 6**: 1 sale, newest 2025-01-19 at $24
+- **PSA 5**: 1 sale, newest 2026-07-01 at $86
+- **PSA 1**: 1 sale, newest 2026-04-05 at $200
+- **CGC 7**: 1 sale, newest 2025-11-30 at $34
+- **CGC 6**: 2 sales, newest 2026-11-11 at $61
 
 ## 2012 Pokémon Plasma Gale Japanese 1st Edition Articuno #072
 `articuno-japanese-plasma-gale-1st-edition-72` · checked 2026-12-20 · https://alt.xyz/itm/b89d947b-ccda-4f0f-855c-14bb2d2ee823/sold
