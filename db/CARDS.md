@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 423596 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 423667 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -82233,10 +82233,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-10-19 at $50
 
 ## 2012 Pokémon Dragon Blast 1st Edition Japanese Terrakion Ex #52
-`terrakion-ex-japanese-dragon-blast-1st-edition-52` · checked 2026-12-20 · https://alt.xyz/itm/fbcea8ad-8de2-495e-a38a-b068d5e5ed4f/sold
+`terrakion-ex-japanese-dragon-blast-1st-edition-52` · checked 2026-12-21 · https://alt.xyz/itm/fbcea8ad-8de2-495e-a38a-b068d5e5ed4f/sold, https://alt.xyz/itm/5fd684fb-f4af-405d-a941-c4a3b2ed1d86/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-21 at $268
-- **PSA 9**: 1 sale, newest 2026-10-29 at $108
+- **PSA 10**: 16 sales, newest 2026-11-21 at $268
+- **PSA 9**: 14 sales, newest 2026-10-29 at $108
+- **PSA 8**: 2 sales, newest 2026-04-21 at $50
+- **PSA 7**: 1 sale, newest 2023-06-25 at $19
+- **PSA 6**: 1 sale, newest 2026-03-22 at $45
+- **CGC 10**: 2 sales, newest 2025-07-29 at $71
+- **CGC 9.5**: 2 sales, newest 2026-05-13 at $100
+- **CGC 9**: 4 sales, newest 2026-12-05 at $27
+- **CGC 8.5**: 2 sales, newest 2026-12-11 at $42
+- **BGS 9.5**: 1 sale, newest 2025-06-22 at $49
+- **BGS 8.5**: 1 sale, newest 2026-12-08 at $30
+- **CGC 6**: 1 sale, newest 2026-11-29 at $19
+- **CGC Pristine 10**: 2 sales, newest 2025-11-02 at $150
 
 ## 2012 Pokémon Dragon Blast Japanese 1st Edition Garbodor #28
 `garbodor-japanese-dragon-blast-1st-edition-28` · checked 2026-12-20 · https://alt.xyz/itm/8c11cf83-2c9f-413a-9c33-665bac11a8f4/sold
@@ -83223,10 +83234,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-10-27 at $100
 
 ## 2012 Pokémon Thunder Knuckle 1st Edition Japanese Kyurem #16
-`kyurem-japanese-thunder-knuckle-1st-edition-16` · checked 2026-12-20 · https://alt.xyz/itm/114c2cff-1713-47a4-b3bf-699bb79742c0/sold
+`kyurem-japanese-thunder-knuckle-1st-edition-16` · checked 2026-12-21 · https://alt.xyz/itm/114c2cff-1713-47a4-b3bf-699bb79742c0/sold, https://alt.xyz/itm/d73b2ad0-7c9e-42c6-854d-c81e3e5f5c58/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-11 at $395
-- **PSA 8**: 1 sale, newest 2026-12-17 at $590
+- **PSA 10**: 16 sales, newest 2026-10-11 at $395
+- **PSA 9**: 4 sales, newest 2026-04-12 at $47
+- **PSA 8**: 4 sales, newest 2026-12-17 at $590
+- **CGC 10**: 1 sale, newest 2025-08-24 at $17
+- **CGC 9**: 3 sales, newest 2026-10-21 at $30
+- **CGC Pristine 10**: 2 sales, newest 2026-06-18 at $150
 
 ## 2012 Pokémon Thunder Knuckle 1st Edition Japanese Pachirisu #19
 `pachirisu-japanese-thunder-knuckle-1st-edition-19` · checked 2026-12-20 · https://alt.xyz/itm/0ff9e745-e73a-4dc9-bf64-324c2d700748/sold
