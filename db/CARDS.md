@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 420971 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 421001 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -82153,9 +82153,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-11-03 at $99
 
 ## 2012 Pokémon Japanese Black & White Plasma Gale 1st Edition Articuno Ex #16
-`articuno-ex-japanese-plasma-gale-1st-edition-16` · checked 2026-12-20 · https://alt.xyz/itm/492f051a-5788-46df-9c29-ff9da890529d/sold
+`articuno-ex-japanese-plasma-gale-1st-edition-16` · checked 2026-12-21 · https://alt.xyz/itm/492f051a-5788-46df-9c29-ff9da890529d/sold, https://alt.xyz/itm/03e8a4d2-5638-4442-ac80-b1faea443859/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-03 at $300
+- **PSA 10**: 16 sales, newest 2026-12-03 at $300
+- **PSA 9**: 12 sales, newest 2026-07-24 at $53
+- **PSA 8**: 8 sales, newest 2026-09-13 at $30
+- **PSA 7**: 1 sale, newest 2026-06-21 at $30
+- **PSA 5**: 1 sale, newest 2023-04-26 at $10
 
 ## 2012 Pokémon Japanese Black & White Plasma Gale 1st Edition Snorlax #55
 `snorlax-japanese-plasma-gale-1st-edition-55` · checked 2026-12-21 · https://alt.xyz/itm/af031640-c0f5-45fc-b935-4653261be077/sold, https://alt.xyz/itm/311a065f-0fb4-4f2c-8f58-408cead143f2/sold
