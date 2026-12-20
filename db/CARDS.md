@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 422832 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 422911 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -79243,13 +79243,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 2 sales, newest 2026-09-02 at $5
 
 ## 2012 Pokémon Black & White Dragons Exalted Terrakion Ex #121
-`terrakion-ex-dragons-exalted-121` · checked 2026-12-20 · https://alt.xyz/itm/cf3822af-0168-4e00-976c-266b6382153a/sold
+`terrakion-ex-dragons-exalted-121` · checked 2026-12-21 · https://alt.xyz/itm/cf3822af-0168-4e00-976c-266b6382153a/sold, https://alt.xyz/itm/812100f5-8720-4e7c-a135-0a1692bef12a/sold
 
-- **PSA 9**: 1 sale, newest 2026-09-30 at $748
-- **PSA 8**: 6 sales, newest 2026-12-01 at $200
-- **CGC 9**: 1 sale, newest 2026-09-24 at $150
-- **CGC 8.5**: 1 sale, newest 2026-11-01 at $67
-- **CGC 8**: 1 sale, newest 2026-11-07 at $63
+- **PSA 10**: 1 sale, newest 2021-06-09 at $500
+- **PSA 9**: 14 sales, newest 2026-09-30 at $748
+- **PSA 8**: 16 sales, newest 2026-12-01 at $200
+- **PSA 7**: 10 sales, newest 2026-07-08 at $54
+- **PSA 6**: 4 sales, newest 2026-11-01 at $46
+- **PSA 5**: 2 sales, newest 2025-10-15 at $30
+- **CGC 9**: 5 sales, newest 2026-09-24 at $150
+- **CGC 8.5**: 3 sales, newest 2026-11-01 at $67
+- **CGC 8**: 3 sales, newest 2026-11-07 at $63
+- **CGC 6.5**: 3 sales, newest 2026-12-13 at $40
+- **CGC 7.5**: 1 sale, newest 2026-11-01 at $26
 
 ## 2012 Pokémon Black & White Next Destinies Cosmos Lucario #64
 `lucario-next-destinies-cosmos-64` · checked 2026-12-20 · https://alt.xyz/itm/0e9770d7-92a8-484a-9aad-af6ae3335c10/sold
@@ -79698,11 +79704,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2026-11-16 at $25
 
 ## 2012 Pokémon Black and White Boundaries Crossed Reverse Holo Squirtle #29
-`squirtle-boundaries-crossed-reverse-holo-29` · checked 2026-12-20 · https://alt.xyz/itm/77a8ee1b-c838-4cd5-8a28-b023884e4ec6/sold
+`squirtle-boundaries-crossed-reverse-holo-29` · checked 2026-12-21 · https://alt.xyz/itm/77a8ee1b-c838-4cd5-8a28-b023884e4ec6/sold, https://alt.xyz/itm/9d9b5c57-a875-4ffc-9d39-3ef53414f3bc/sold
 
-- **PSA 8**: 5 sales, newest 2026-12-11 at $243
+- **PSA 10**: 2 sales, newest 2026-03-16 at $15,000
+- **PSA 9**: 10 sales, newest 2026-09-03 at $1,500
+- **PSA 8**: 14 sales, newest 2026-12-11 at $243
+- **PSA 7**: 2 sales, newest 2025-01-11 at $9
 - **CGC 9**: 1 sale, newest 2026-09-30 at $750
-- **CGC 8.5**: 1 sale, newest 2026-12-13 at $64
+- **CGC 8.5**: 2 sales, newest 2026-12-13 at $64
+- **CGC 8**: 1 sale, newest 2026-03-20 at $100
+- **CGC 5.5**: 1 sale, newest 2026-02-12 at $36
+- **CGC Authentic**: 1 sale, newest 2026-06-07 at $13
 
 ## 2012 Pokémon Black and White Boundaries Crossed White Kyurem Ex #103
 `white-kyurem-ex-boundaries-crossed-103` · checked 2026-12-21 · https://alt.xyz/itm/3777eb5c-bc00-4005-9102-1bcc1e49de04/sold, https://alt.xyz/itm/e6af39dd-0b8d-4f68-a4e9-4997bf46fe49/sold
