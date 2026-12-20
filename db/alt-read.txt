@@ -10757,3 +10757,5 @@ typhlosion-call-of-legends-reverse-holo-35 | ONEREAD-DONE | 2026-12-20 | replace
 virizion-japanese-red-collection-1st-edition-67 | ONEREAD-DONE | 2026-12-20 | replaced 3 sales (last 12 months + Alt's span per grade) with 42 from Alt; pop 15 grades
 mewtwo-ex-japanese-psycho-drive-1st-edition-28 | ONEREAD-DONE | 2026-12-20 | replaced 3 sales (last 12 months + Alt's span per grade) with 41 from Alt; pop 25 grades
 magnezone-world-championships-promo-96 | ONEREAD-DONE | 2026-12-20 | replaced 2 sales (last 12 months + Alt's span per grade) with 9 from Alt; pop 5 grades
+cleffa-call-of-legends-reverse-holo-24 | ONEREAD-DONE | 2026-12-20 | replaced 6 sales (last 12 months + Alt's span per grade) with 11 from Alt; pop 5 grades
+oshawott-japanese-promo-20 | ONEREAD-DONE | 2026-12-20 | replaced 2 sales (last 12 months + Alt's span per grade) with 5 from Alt; pop 6 grades

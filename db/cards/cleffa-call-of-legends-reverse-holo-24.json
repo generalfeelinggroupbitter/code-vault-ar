@@ -16,48 +16,101 @@
  "certs": {},
  "sales": [
   {
-   "d": "2026-11-22",
-   "g": "CGC 8.5",
-   "usd": 175,
-   "v": "Alt-reported eBay (best offer)"
-  },
-  {
-   "d": "2026-11-04",
-   "g": "PSA 8",
-   "usd": 400,
-   "v": "Alt-reported eBay (best offer)"
-  },
-  {
-   "d": "2026-11-04",
+   "d": "2026-12-09",
    "g": "PSA 9",
-   "usd": 405,
+   "usd": 457,
    "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-10-13",
+   "d": "2026-09-24",
+   "g": "PSA 9",
+   "usd": 475,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-03-03",
+   "g": "PSA 9",
+   "usd": 89,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2025-04-28",
+   "g": "PSA 9",
+   "usd": 29,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2025-03-13",
    "g": "PSA 8",
-   "usd": 300,
+   "usd": 7,
    "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-10-12",
-   "g": "PSA 6",
-   "usd": 69,
-   "v": "Alt-reported eBay (best offer)"
+   "d": "2023-07-15",
+   "g": "PSA 5",
+   "usd": 4,
+   "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-09-29",
-   "g": "PSA 7",
-   "usd": 140,
-   "v": "Alt-reported eBay (best offer)"
+   "d": "2023-01-12",
+   "g": "PSA 8",
+   "usd": 14,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2022-07-24",
+   "g": "PSA 8",
+   "usd": 3,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2022-07-10",
+   "g": "PSA 9",
+   "usd": 21,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2022-06-19",
+   "g": "PSA 9",
+   "usd": 28,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2022-04-10",
+   "g": "PSA 9",
+   "usd": 23,
+   "v": "Alt-reported eBay (auction)"
   }
  ],
  "searched": [
   "Alt"
  ],
  "sources": [
-  "https://alt.xyz/itm/c1ab25c5-29d4-482d-aaa1-39b7ec29ca0f/sold"
+  "https://alt.xyz/itm/c1ab25c5-29d4-482d-aaa1-39b7ec29ca0f/sold",
+  "https://alt.xyz/itm/de569215-19bf-410f-9d3d-ee054f481d72/sold"
  ],
  "note": "Era sweep 2011 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
- "asOf": "2026-12-20"
+ "asOf": "2026-12-20",
+ "pop": [
+  [
+   "PSA 9",
+   6
+  ],
+  [
+   "PSA 8",
+   10
+  ],
+  [
+   "PSA 7",
+   1
+  ],
+  [
+   "PSA 6",
+   1
+  ],
+  [
+   "PSA 5",
+   1
+  ]
+ ]
 }

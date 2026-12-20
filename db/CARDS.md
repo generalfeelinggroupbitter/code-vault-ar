@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 410894 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 410902 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -76752,13 +76752,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-05-03 at $14
 
 ## 2011 Pokémon Call of Legends Reverse Holo Cleffa #24
-`cleffa-call-of-legends-reverse-holo-24` · checked 2026-12-20 · https://alt.xyz/itm/c1ab25c5-29d4-482d-aaa1-39b7ec29ca0f/sold
+`cleffa-call-of-legends-reverse-holo-24` · checked 2026-12-20 · https://alt.xyz/itm/c1ab25c5-29d4-482d-aaa1-39b7ec29ca0f/sold, https://alt.xyz/itm/de569215-19bf-410f-9d3d-ee054f481d72/sold
 
-- **PSA 9**: 1 sale, newest 2026-11-04 at $405
-- **PSA 8**: 2 sales, newest 2026-11-04 at $400
-- **PSA 7**: 1 sale, newest 2026-09-29 at $140
-- **PSA 6**: 1 sale, newest 2026-10-12 at $69
-- **CGC 8.5**: 1 sale, newest 2026-11-22 at $175
+- **PSA 9**: 7 sales, newest 2026-12-09 at $457
+- **PSA 8**: 3 sales, newest 2025-03-13 at $7
+- **PSA 5**: 1 sale, newest 2023-07-15 at $4
 
 ## 2011 Pokémon Call of Legends Reverse Holo Cleffa-Reverse Foil #24
 `cleffa-reverse-foil-call-of-legends-reverse-holo-24` · checked 2026-12-20 · https://alt.xyz/itm/41224d83-18e7-4ade-9164-40a13380de39/sold, https://alt.xyz/itm/de569215-19bf-410f-9d3d-ee054f481d72/sold
@@ -77759,9 +77757,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-09-28 at $485
 
 ## 2011 Pokémon Japanese Black & White Promo Uniqlo Shirt Campaign Oshawott #20
-`oshawott-japanese-promo-20` · checked 2026-12-20 · https://alt.xyz/itm/c2eaf26d-0e0d-4a59-a8d5-3f518afbaae8/sold
+`oshawott-japanese-promo-20` · checked 2026-12-20 · https://alt.xyz/itm/c2eaf26d-0e0d-4a59-a8d5-3f518afbaae8/sold, https://alt.xyz/itm/24d0b402-c3d2-41d9-90e9-fc2ca214aadb/sold
 
+- **PSA 10**: 1 sale, newest 2025-09-13 at $600
 - **PSA 9**: 1 sale, newest 2026-10-21 at $400
+- **PSA 8**: 1 sale, newest 2026-08-14 at $150
+- **PSA 6**: 1 sale, newest 2023-12-26 at $40
 - **PSA 1**: 1 sale, newest 2026-11-11 at $167
 
 ## 2011 Pokémon Japanese Black & White Promo Uniqlo Shirt Campaign Tepig #19
