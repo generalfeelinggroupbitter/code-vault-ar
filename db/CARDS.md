@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 415901 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 415929 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -79604,9 +79604,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 8.5**: 1 sale, newest 2026-12-15 at $20
 
 ## 2012 Pokémon Black and White Dark Explorers Holo Blissey #82
-`blissey-dark-explorers-holo-82` · checked 2026-12-20 · https://alt.xyz/itm/0a4fc967-8d78-4bb6-9b96-298822b3544e/sold
+`blissey-dark-explorers-holo-82` · checked 2026-12-21 · https://alt.xyz/itm/0a4fc967-8d78-4bb6-9b96-298822b3544e/sold, https://alt.xyz/itm/9aab8228-be77-4348-979c-4c7c5acb3f6e/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-02 at $12,999
+- **PSA 10**: 7 sales, newest 2026-12-02 at $12,999
+- **PSA 9**: 9 sales, newest 2026-07-15 at $53
+- **PSA 8**: 2 sales, newest 2026-08-22 at $35
+- **PSA 5**: 1 sale, newest 2025-11-19 at $8
+- **CGC 9**: 2 sales, newest 2025-07-27 at $11
+- **CGC 8.5**: 1 sale, newest 2026-12-13 at $10
+- **CGC 8**: 1 sale, newest 2026-10-25 at $16
+- **CGC 7**: 2 sales, newest 2026-09-30 at $15
+- **CGC Authentic**: 1 sale, newest 2026-03-01 at $6
 
 ## 2012 Pokémon Black and White Dark Explorers Holo Darkrai Ex #107
 `darkrai-ex-dark-explorers-holo-107` · checked 2026-12-21 · https://alt.xyz/itm/d1242247-2483-459c-ac83-53a4950ca24e/sold, https://alt.xyz/itm/00185e1a-713c-43e0-ab4a-339954d270b0/sold
@@ -81678,9 +81686,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-11-25 at $71
 
 ## 2012 Pokémon Korean Black Star Promo Bw Expansion Pack 6th Release Commemorative Event Full Art/Rayquaza Ex #51
-`full-art-rayquaza-ex-korean-star-promo-51` · checked 2026-12-20 · https://alt.xyz/itm/68a96116-cbd3-4196-8bec-176ee303f47a/sold
+`full-art-rayquaza-ex-korean-star-promo-51` · checked 2026-12-21 · https://alt.xyz/itm/68a96116-cbd3-4196-8bec-176ee303f47a/sold, https://alt.xyz/itm/8e9faef2-b4a2-46b5-bbf5-e4b7a8918ea6/sold
 
-- **PSA 7**: 1 sale, newest 2026-10-13 at $13,500
+- **PSA 10**: 1 sale, newest 2025-10-03 at $15,000
+- **PSA 8**: 1 sale, newest 2025-10-03 at $3,500
+- **PSA 7**: 2 sales, newest 2026-10-13 at $13,500
+- **CGC 6**: 1 sale, newest 2026-03-13 at $2,775
 - **CGC 7.5**: 1 sale, newest 2026-10-04 at $5,500
 
 ## 2012 Pokémon Next Destinies Test Print Without Text Mewtwo Ex
