@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 416729 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 416775 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -79002,14 +79002,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-11-29 at $80
 
 ## 2012 Pokémon Black & White Dragon Vault Dragonair #3
-`dragonair-dragon-vault-3` · checked 2026-12-20 · https://alt.xyz/itm/a104cc40-046c-48c4-93a0-b210a00832b0/sold
+`dragonair-dragon-vault-3` · checked 2026-12-21 · https://alt.xyz/itm/a104cc40-046c-48c4-93a0-b210a00832b0/sold, https://alt.xyz/itm/9081de11-7d0a-4b27-b093-d4673860b72c/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-08 at $4,050
-- **PSA 9**: 2 sales, newest 2026-11-29 at $163
-- **PSA 8**: 1 sale, newest 2026-10-03 at $75
-- **CGC 10**: 2 sales, newest 2026-11-23 at $270
-- **CGC 9.5**: 1 sale, newest 2026-12-06 at $111
-- **CGC 9**: 2 sales, newest 2026-12-06 at $57
+- **PSA 10**: 10 sales, newest 2026-11-08 at $4,050
+- **PSA 9**: 16 sales, newest 2026-11-29 at $163
+- **PSA 8**: 15 sales, newest 2026-10-03 at $75
+- **PSA 7**: 3 sales, newest 2026-12-13 at $40
+- **CGC 10**: 3 sales, newest 2026-11-23 at $270
+- **CGC 9.5**: 2 sales, newest 2026-12-06 at $111
+- **CGC 9**: 4 sales, newest 2026-12-06 at $57
+- **CGC 8.5**: 1 sale, newest 2025-03-24 at $17
+- **CGC 8**: 2 sales, newest 2026-12-14 at $4
+- **CGC 7.5**: 1 sale, newest 2025-02-02 at $3
 
 ## 2012 Pokémon Black & White Dragon Vault Dratini #1
 `dratini-dragon-vault-1` · checked 2026-12-20 · https://alt.xyz/itm/5f4a755f-2a1f-4946-a6bc-cf53ea08cc48/sold

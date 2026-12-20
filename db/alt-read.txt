@@ -10922,3 +10922,4 @@ altaria-dragons-exalted-84 | ONEREAD-DONE | 2026-12-21 | replaced 5 sales (last 
 wailord-dragons-exalted-holo-26 | ONEREAD-DONE | 2026-12-21 | replaced 8 sales (last 12 months + Alt's span per grade) with 36 from Alt; pop 18 grades
 salamence-dragon-vault-holo-8 | ONEREAD-DONE | 2026-12-21 | replaced 18 sales (last 12 months + Alt's span per grade) with 85 from Alt; pop 28 grades
 white-kyurem-ex-boundaries-crossed-146 | ONEREAD-DONE | 2026-12-21 | replaced 28 sales (last 12 months + Alt's span per grade) with 89 from Alt; pop 36 grades
+dragonair-dragon-vault-3 | ONEREAD-DONE | 2026-12-21 | replaced 11 sales (last 12 months + Alt's span per grade) with 57 from Alt; pop 19 grades
