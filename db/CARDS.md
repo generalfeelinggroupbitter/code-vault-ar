@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 412000 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 412045 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -74345,10 +74345,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6**: 1 sale, newest 2026-08-23 at $44
 
 ## 2011 Dark Rush - Bw4 Japanese 1st Edition Holo Zoroark #49
-`zoroark-japanese-dark-rush-bw4-1st-edition-holo-49` · checked 2026-12-20 · https://alt.xyz/itm/cb9db97f-7edd-4ce0-87cd-987607e21539/sold
+`zoroark-japanese-dark-rush-bw4-1st-edition-holo-49` · checked 2026-12-21 · https://alt.xyz/itm/cb9db97f-7edd-4ce0-87cd-987607e21539/sold, https://alt.xyz/itm/5743150b-d7a7-47ec-87d3-7a1101facd72/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-07 at $200
-- **PSA 9**: 2 sales, newest 2026-11-13 at $50
+- **PSA 10**: 16 sales, newest 2026-12-07 at $200
+- **PSA 9**: 16 sales, newest 2026-11-13 at $50
+- **CGC 10**: 3 sales, newest 2026-09-06 at $29
+- **CGC 9.5**: 1 sale, newest 2025-02-16 at $12
+- **CGC 9**: 1 sale, newest 2025-02-23 at $13
+- **CGC 8**: 1 sale, newest 2026-03-30 at $16
+- **CGC 7**: 2 sales, newest 2026-11-01 at $10
+- **CGC 1.5**: 1 sale, newest 2026-03-22 at $12
+- **CGC 6**: 2 sales, newest 2026-10-17 at $17
+- **CGC 7.5**: 1 sale, newest 2026-09-20 at $8
+- **CGC Pristine 10**: 3 sales, newest 2026-08-30 at $79
+- **PSA 8.5**: 1 sale, newest 2026-08-24 at $40
 
 ## 2011 Dark Rush - Bw4 Japanese 1st Edition Raikou Ex #71
 `raikou-ex-japanese-dark-rush-bw4-1st-edition-71` · checked 2026-12-20 · https://alt.xyz/itm/66a54617-48f5-4985-8e6a-4260fca695f5/sold, https://alt.xyz/itm/33437022-5c93-401c-9fa9-4ec69f28234c/sold
@@ -77821,9 +77831,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 5 sales, newest 2026-07-18 at $31
 
 ## 2011 Pokémon Japanese Black & White Hail Blizzard 1st Edition Hippowdon #36
-`hippowdon-japanese-hail-blizzard-1st-edition-36` · checked 2026-12-20 · https://alt.xyz/itm/da634f55-7147-46c7-aa01-51cc23ec92f6/sold
+`hippowdon-japanese-hail-blizzard-1st-edition-36` · checked 2026-12-21 · https://alt.xyz/itm/da634f55-7147-46c7-aa01-51cc23ec92f6/sold, https://alt.xyz/itm/5c7dd212-9132-4a72-8be4-4147d16b999c/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-25 at $230
+- **PSA 10**: 3 sales, newest 2026-10-25 at $230
 
 ## 2011 Pokémon Japanese Black & White Hail Blizzard 1st Edition Regigigas Ex #55
 `regigigas-ex-japanese-hail-blizzard-1st-edition-55` · checked 2026-12-20 · https://alt.xyz/itm/820018c0-a74c-4091-9f69-1084488e644e/sold, https://alt.xyz/itm/fff655af-6cb9-4edb-9b0d-932ece4c773d/sold
