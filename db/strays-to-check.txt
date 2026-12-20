@@ -1953,3 +1953,5 @@ victini-ex-plasma-storm-holo-131 | CGC 9 | $43 | 2024-07-28 | Alt-reported PWCC/
 victini-ex-plasma-storm-holo-131 | CGC 9 | $21 | 2024-07-07 | Alt-reported eBay (auction) | grade median $305 | OPEN
 garchomp-japanese-nad-thunder-knuckle-1st-edition-57 | PSA 6 | $56 | 2024-11-10 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $280 | OPEN
 glaceon-dark-explorers-reverse-holo-30 | PSA 9 | $17 | 2022-11-20 | Alt-reported eBay (auction) | grade median $94 | OPEN
+kyogre-ex-dark-explorers-26 | PSA 9 | $13 | 2024-11-25 | Alt-reported eBay (auction) | grade median $80 | OPEN
+kyogre-ex-dark-explorers-26 | PSA 7 | $6 | 2023-07-09 | Alt-reported eBay (auction) | grade median $31 | OPEN

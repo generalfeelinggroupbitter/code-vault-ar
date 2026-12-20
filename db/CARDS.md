@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 417351 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 417430 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -79768,11 +79768,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2024-11-24 at $12
 
 ## 2012 Pokémon Black and White Dark Explorers Kyogre Ex #26
-`kyogre-ex-dark-explorers-26` · checked 2026-12-20 · https://alt.xyz/itm/a9769486-f232-4048-94e8-e697a7e13a29/sold
+`kyogre-ex-dark-explorers-26` · checked 2026-12-21 · https://alt.xyz/itm/a9769486-f232-4048-94e8-e697a7e13a29/sold, https://alt.xyz/itm/295a17e3-9e0c-47e4-9709-39efe83b333c/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-29 at $2,477
-- **PSA 7**: 2 sales, newest 2026-10-29 at $85
-- **CGC 8**: 1 sale, newest 2026-10-30 at $90
+- **PSA 10**: 10 sales, newest 2026-11-29 at $2,477
+- **PSA 9**: 16 sales, newest 2026-09-14 at $320
+- **PSA 8**: 9 sales, newest 2026-08-17 at $60
+- **PSA 7**: 8 sales, newest 2026-10-29 at $85
+- **PSA 6**: 2 sales, newest 2025-01-26 at $17
+- **CGC 8.5**: 1 sale, newest 2026-07-12 at $61
+- **CGC 8**: 2 sales, newest 2026-10-30 at $90
+- **CGC 6**: 2 sales, newest 2025-12-11 at $28
 
 ## 2012 Pokémon Black and White Dark Explorers Promo Cosmos Holo Venusaur #3
 `venusaur-dark-explorers-promo-cosmos-holo-3` · checked 2026-12-20 · https://alt.xyz/itm/9ebde93e-b44e-4564-8689-f1fd4bb6ca41/sold
@@ -80748,10 +80753,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 2 sales, newest 2026-01-18 at $315
 
 ## 2012 Pokémon Black and White Plasma Gale Japanese Blastoise #78
-`blastoise-japanese-plasma-gale-78` · checked 2026-12-20 · https://alt.xyz/itm/eb665de0-c01c-4f01-ac5f-ddcab8a7afbb/sold
+`blastoise-japanese-plasma-gale-78` · checked 2026-12-21 · https://alt.xyz/itm/eb665de0-c01c-4f01-ac5f-ddcab8a7afbb/sold, https://alt.xyz/itm/ba285942-916c-4e2f-abfd-69afb6b7d3c0/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-25 at $3,240
-- **PSA 9**: 1 sale, newest 2026-11-08 at $1,375
+- **PSA 10**: 15 sales, newest 2026-10-25 at $3,240
+- **PSA 9**: 7 sales, newest 2026-11-08 at $1,375
+- **PSA 8**: 5 sales, newest 2026-08-15 at $365
+- **PSA 6**: 3 sales, newest 2026-07-20 at $292
+- **PSA 1**: 2 sales, newest 2025-05-18 at $105
+- **CGC 7**: 1 sale, newest 2023-12-08 at $121
+- **BGS 9.5**: 1 sale, newest 2024-12-15 at $355
+- **BGS 9**: 2 sales, newest 2026-03-16 at $428
+- **CGC Pristine 10**: 1 sale, newest 2026-12-10 at $7,889
 
 ## 2012 Pokémon Black and White Plasma Gale Japanese Cobalion Ex #73
 `cobalion-ex-japanese-plasma-gale-73` · checked 2026-12-20 · https://alt.xyz/itm/20aa504b-32d1-45e5-b682-43405ba8f001/sold
