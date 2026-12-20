@@ -10828,3 +10828,5 @@ virizion-legends-of-justice-box-promo-bw70 | ONEREAD-DONE | 2026-12-21 | replace
 krokorok-dark-explorers-stage-2-blister-cracked-ice-holo-64 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 15 from Alt; pop 10 grades
 pidove-promo-bw15 | ONEREAD-DONE | 2026-12-21 | replaced 6 sales (last 12 months + Alt's span per grade) with 13 from Alt; pop 4 grades
 terrakion-noble-victories-73 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 15 from Alt; pop 15 grades
+regigigas-japanese-hail-blizzard-55 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 25 from Alt; pop 11 grades
+growlithe-japanese-reshiram-ex-battle-strength-deck-1 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 5 from Alt; pop 3 grades

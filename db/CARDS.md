@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 412486 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 412512 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -77965,9 +77965,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2023-02-02 at $100
 
 ## 2011 Pokémon Japanese Black & White Hail Blizzard Regigigas #55
-`regigigas-japanese-hail-blizzard-55` · checked 2026-12-20 · https://alt.xyz/itm/3dba4b91-62f6-48bd-a2cf-aeffde6e6804/sold
+`regigigas-japanese-hail-blizzard-55` · checked 2026-12-21 · https://alt.xyz/itm/3dba4b91-62f6-48bd-a2cf-aeffde6e6804/sold, https://alt.xyz/itm/5de5ef55-48e5-43c9-b07c-63e528803edd/sold
 
-- **CGC 9**: 1 sale, newest 2026-10-25 at $91
+- **PSA 10**: 10 sales, newest 2026-04-09 at $280
+- **PSA 9**: 6 sales, newest 2026-05-02 at $72
+- **PSA 8**: 2 sales, newest 2025-08-21 at $65
+- **PSA 7**: 1 sale, newest 2023-09-04 at $22
+- **CGC 9.5**: 2 sales, newest 2026-03-30 at $185
+- **CGC 9**: 2 sales, newest 2026-10-25 at $91
+- **CGC 8**: 1 sale, newest 2026-05-31 at $37
 - **BGS 8.5**: 1 sale, newest 2026-10-06 at $150
 
 ## 2011 Pokémon Japanese Black & White Hail Blizzard Zapdos-Holo #25
@@ -78131,9 +78137,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 4.5**: 1 sale, newest 2026-11-29 at $72
 
 ## 2011 Pokémon Japanese Reshiram Ex Battle Strength Deck Growlithe #1
-`growlithe-japanese-reshiram-ex-battle-strength-deck-1` · checked 2026-12-20 · https://alt.xyz/itm/686f0669-6f19-41ac-99f4-3bdbbbccd8dd/sold
+`growlithe-japanese-reshiram-ex-battle-strength-deck-1` · checked 2026-12-21 · https://alt.xyz/itm/686f0669-6f19-41ac-99f4-3bdbbbccd8dd/sold, https://alt.xyz/itm/e86bd175-182f-48c1-96b3-9a93d25f14fc/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-07 at $150
+- **PSA 10**: 4 sales, newest 2026-11-07 at $150
+- **PSA 8**: 1 sale, newest 2026-03-02 at $6
 
 ## 2011 Pokémon Psycho Drive 1st Edition Japanese Cinccino #48
 `cinccino-japanese-psycho-drive-1st-edition-48` · checked 2026-12-20 · https://alt.xyz/itm/7810d785-bb11-4dfc-9329-87f9bd8858d3/sold, https://alt.xyz/itm/116281d2-8d69-46e1-bede-419a784b45fe/sold
