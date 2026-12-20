@@ -10714,3 +10714,5 @@ axew-japanese-promo-50 | ONEREAD-DONE | 2026-12-20 | replaced 2 sales (last 12 m
 tropical-beach-star-promo-staff-bw28 | ONEREAD-DONE | 2026-12-20 | replaced 3 sales (last 12 months + Alt's span per grade) with 25 from Alt; pop 18 grades
 clefable-call-of-legends-reverse-holo-1 | ONEREAD-DONE | 2026-12-20 | replaced 3 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 13 grades
 ho-oh-call-of-legends-reverse-holo-9 | ONEREAD-DONE | 2026-12-20 | replaced 9 sales (last 12 months + Alt's span per grade) with 72 from Alt; pop 26 grades
+landorus-japanese-promo-112 | ONEREAD-DONE | 2026-12-20 | replaced 7 sales (last 12 months + Alt's span per grade) with 40 from Alt; pop 20 grades
+reshiram-japanese-promo-110 | ONEREAD-DONE | 2026-12-20 | replaced 4 sales (last 12 months + Alt's span per grade) with 31 from Alt; pop 14 grades

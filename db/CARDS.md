@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 409891 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 409951 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -74053,17 +74053,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 1 sale, newest 2025-05-26 at $3,700
 
 ## 2011 Black & White Promos Japanese Battle Gift Set: Thundurus Vs Tornadus Landorus #112
-`landorus-japanese-promo-112` · checked 2026-12-20 · https://alt.xyz/itm/d8d25f3e-a159-4672-b9c6-d698d02b9029/sold
+`landorus-japanese-promo-112` · checked 2026-12-20 · https://alt.xyz/itm/d8d25f3e-a159-4672-b9c6-d698d02b9029/sold, https://alt.xyz/itm/d904c720-bcaa-4a26-b8a7-d5b91192b6d3/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-09 at $374
-- **PSA 9**: 3 sales, newest 2026-11-22 at $57
+- **PSA 10**: 16 sales, newest 2026-11-09 at $374
+- **PSA 9**: 16 sales, newest 2026-11-22 at $57
+- **PSA 8**: 4 sales, newest 2026-05-22 at $55
+- **PSA 6**: 1 sale, newest 2026-01-18 at $3
+- **CGC 2.5**: 2 sales, newest 2024-02-07 at $17
+- **CGC 6.5**: 1 sale, newest 2026-11-11 at $19
 
 ## 2011 Black & White Promos Japanese Battle Gift Set: Thundurus Vs Tornadus Reshiram #110
-`reshiram-japanese-promo-110` · checked 2026-12-20 · https://alt.xyz/itm/85810e60-c8b2-4145-91b2-682322553010/sold
+`reshiram-japanese-promo-110` · checked 2026-12-20 · https://alt.xyz/itm/85810e60-c8b2-4145-91b2-682322553010/sold, https://alt.xyz/itm/d8cf1068-3142-4ffc-bbe3-b6940dbf0719/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-02 at $660
-- **PSA 9**: 2 sales, newest 2026-11-01 at $49
+- **PSA 10**: 14 sales, newest 2026-10-02 at $660
+- **PSA 9**: 9 sales, newest 2026-11-01 at $49
+- **PSA 8**: 2 sales, newest 2025-07-13 at $42
+- **PSA 2**: 1 sale, newest 2026-11-04 at $19
 - **CGC 10**: 1 sale, newest 2026-12-18 at $128
+- **CGC 9.5**: 1 sale, newest 2026-09-20 at $16
+- **CGC 8.5**: 1 sale, newest 2025-12-30 at $35
+- **CGC 8**: 1 sale, newest 2026-07-16 at $12
+- **CGC Pristine 10**: 1 sale, newest 2026-04-26 at $264
 
 ## 2011 Black & White Promos Japanese Battle Gift Set: Thundurus Vs Tornadus Victini #109
 `victini-japanese-promo-109` · checked 2026-12-20 · https://alt.xyz/itm/f99c3ba2-439a-4d8c-be69-5f147863175b/sold, https://alt.xyz/itm/ffde127b-fc2d-476b-acc4-eb0029f1bd28/sold
