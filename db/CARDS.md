@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 422710 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 422743 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -78616,9 +78616,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 2 sales, newest 2026-12-15 at $62
 
 ## 2012 Black & White Promos Japanese Mcdonald's Promotion Meloetta #160
-`meloetta-japanese-promo-160` · checked 2026-12-20 · https://alt.xyz/itm/c1406a39-46dd-41d7-b3e9-756757d5cb80/sold
+`meloetta-japanese-promo-160` · checked 2026-12-21 · https://alt.xyz/itm/c1406a39-46dd-41d7-b3e9-756757d5cb80/sold, https://alt.xyz/itm/b39281ae-2d19-41a7-90b2-b00d89a9bb97/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-14 at $800
+- **PSA 10**: 4 sales, newest 2026-11-14 at $800
+- **PSA 9**: 4 sales, newest 2026-08-23 at $110
+- **PSA 8**: 3 sales, newest 2023-12-04 at $1
+- **PSA 7**: 2 sales, newest 2026-09-13 at $29
+- **PSA 6**: 1 sale, newest 2026-04-15 at $8
+- **PSA 4**: 1 sale, newest 2026-07-03 at $8
+- **CGC 5.5**: 1 sale, newest 2024-04-28 at $7
+- **CGC Authentic**: 1 sale, newest 2026-09-13 at $8
 
 ## 2012 Black & White Promos Japanese Pokémon Card Game Bw National Illustrated Encyclopedia Prom Pikachu #163
 `pikachu-japanese-promo-163` · checked 2026-12-21 · https://alt.xyz/itm/02b6ff7d-d2e8-4ce3-ae3a-626d3e872760/sold, https://alt.xyz/itm/6612edfe-57b2-4f52-a9c7-7ab37037d86a/sold
@@ -81974,10 +81981,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 4 sales, newest 2026-08-02 at $453
 
 ## 2012 Pokémon Cold Flare Unlimited Japanese Bianca #63
-`bianca-japanese-cold-flare-63` · checked 2026-12-20 · https://alt.xyz/itm/ecb67304-4b90-49ba-a473-94bc09faa09b/sold
+`bianca-japanese-cold-flare-63` · checked 2026-12-21 · https://alt.xyz/itm/ecb67304-4b90-49ba-a473-94bc09faa09b/sold, https://alt.xyz/itm/9bdc86da-a089-4411-9c8d-e46fe50d2328/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-13 at $800
+- **PSA 10**: 6 sales, newest 2026-12-13 at $800
+- **PSA 9**: 7 sales, newest 2026-09-10 at $163
+- **PSA 7**: 1 sale, newest 2025-05-27 at $150
+- **PSA 6**: 2 sales, newest 2025-02-17 at $130
+- **PSA 5**: 1 sale, newest 2024-12-07 at $56
+- **BGS 9.5**: 1 sale, newest 2025-08-24 at $700
 - **CGC 4.5**: 1 sale, newest 2026-11-29 at $62
+- **PSA Authentic**: 1 sale, newest 2022-11-17 at $370
 
 ## 2012 Pokémon Cold Flare Unlimited Japanese Scizor #39
 `scizor-japanese-cold-flare-39` · checked 2026-12-20 · https://alt.xyz/itm/32e88a04-3d74-47ae-8062-c6fba8a09828/sold
