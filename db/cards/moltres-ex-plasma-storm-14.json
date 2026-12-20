@@ -1,0 +1,105 @@
+{
+ "id": "moltres-ex-plasma-storm-14",
+ "name": "2013 Pokémon Black and White Plasma Storm Moltres Ex #14",
+ "game": "pokemon",
+ "match": [
+  "MOLTRES EX",
+  "PLASMA STORM",
+  "14"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-06",
+   "g": "PSA 8",
+   "usd": 76,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-12-05",
+   "g": "PSA 9",
+   "usd": 270,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-12-01",
+   "g": "PSA 8",
+   "usd": 200,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-12-01",
+   "g": "PSA 10",
+   "usd": 4500,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-11-29",
+   "g": "PSA 8",
+   "usd": 50,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-17",
+   "g": "PSA 10",
+   "usd": 2749,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-08",
+   "g": "PSA 8",
+   "usd": 60,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-07",
+   "g": "PSA 7",
+   "usd": 70,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-19",
+   "g": "CGC 9",
+   "usd": 200,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-09-29",
+   "g": "PSA 8",
+   "usd": 66,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-29",
+   "g": "PSA 9",
+   "usd": 293,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-09-29",
+   "g": "PSA 10",
+   "usd": 4878,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-25",
+   "g": "PSA 1",
+   "usd": 50,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/833064db-6667-4af2-a29b-4d3a75479e6e/sold"
+ ],
+ "note": "Era sweep 2013 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

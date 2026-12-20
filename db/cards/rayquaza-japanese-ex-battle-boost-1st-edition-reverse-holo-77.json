@@ -1,0 +1,49 @@
+{
+ "id": "rayquaza-japanese-ex-battle-boost-1st-edition-reverse-holo-77",
+ "name": "2013 Pokémon Ex Battle Boost Japanese 1st Edition Reverse Foil Rayquaza #077",
+ "game": "pokemon",
+ "match": [
+  "RAYQUAZA",
+  "EX BATTLE BOOST",
+  "77"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-19",
+   "g": "PSA 9",
+   "usd": 254,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-11-05",
+   "g": "CGC 9",
+   "usd": 106,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-10-15",
+   "g": "CGC 9",
+   "usd": 64,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-09-22",
+   "g": "PSA 8",
+   "usd": 224,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/132eea53-ff46-4093-8ec3-9902d5a3e3e4/sold"
+ ],
+ "note": "Era sweep 2013 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

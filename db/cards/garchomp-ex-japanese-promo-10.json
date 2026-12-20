@@ -1,0 +1,72 @@
+{
+ "id": "garchomp-ex-japanese-promo-10",
+ "name": "2013 Pokémon Japanese XY Promo Corocoro Super Hot Start-Up Garchomp Ex #10",
+ "game": "pokemon",
+ "match": [
+  "GARCHOMP EX",
+  "10"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-08",
+   "g": "PSA 10",
+   "usd": 205,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-22",
+   "g": "PSA 10",
+   "usd": 166,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-21",
+   "g": "PSA 9",
+   "usd": 66,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-11-15",
+   "g": "PSA 8",
+   "usd": 69,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-15",
+   "g": "CGC 10",
+   "usd": 80,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-15",
+   "g": "PSA 10",
+   "usd": 288,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-07",
+   "g": "PSA 10",
+   "usd": 280,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-09-22",
+   "g": "PSA 9",
+   "usd": 66,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/5e9761d7-b3cb-4f9e-8c1e-b05401155a49/sold"
+ ],
+ "note": "Era sweep 2013 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

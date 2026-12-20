@@ -1,0 +1,37 @@
+{
+ "id": "skarmory-ex-japanese-collection-1st-edition-62",
+ "name": "2013 Pokémon Collection X 1st Edition Japanese Skarmory Ex #62",
+ "game": "pokemon",
+ "match": [
+  "SKARMORY EX",
+  "COLLECTION",
+  "62"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-25",
+   "g": "PSA 10",
+   "usd": 325,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-07",
+   "g": "PSA 9",
+   "usd": 70,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/a05275bd-caef-422c-9f1c-8003c97575e9/sold"
+ ],
+ "note": "Era sweep 2013 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

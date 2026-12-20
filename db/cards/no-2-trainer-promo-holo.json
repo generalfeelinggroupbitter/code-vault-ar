@@ -1,0 +1,38 @@
+{
+ "id": "no-2-trainer-promo-holo",
+ "name": "2013 Pokémon Promo Holo-World Championships No. 2 Trainer",
+ "game": "pokemon",
+ "match": [
+  "NO 2 TRAINER"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-01",
+   "g": "CGC 8.5",
+   "usd": 30000,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-11-01",
+   "g": "CGC 10",
+   "usd": 144000,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/a7d54b39-6c2c-4841-ae1c-74c2907475f8/sold"
+ ],
+ "note": "Era sweep 2013 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

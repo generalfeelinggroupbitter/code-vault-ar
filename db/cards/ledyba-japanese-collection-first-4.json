@@ -1,0 +1,37 @@
+{
+ "id": "ledyba-japanese-collection-first-4",
+ "name": "2013 Pokémon Collection Y First Edition Japanese Ledyba #4",
+ "game": "pokemon",
+ "match": [
+  "LEDYBA",
+  "COLLECTION FIRST",
+  "4"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-15",
+   "g": "PSA 10",
+   "usd": 55,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-26",
+   "g": "PSA 10",
+   "usd": 50,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/c94ab307-9116-4670-968a-23724b28d1ee/sold"
+ ],
+ "note": "Era sweep 2013 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

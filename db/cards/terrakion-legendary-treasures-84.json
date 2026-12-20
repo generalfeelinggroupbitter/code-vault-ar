@@ -1,0 +1,39 @@
+{
+ "id": "terrakion-legendary-treasures-84",
+ "name": "2013 Pokémon Black and White Legendary Treasures Terrakion #84",
+ "game": "pokemon",
+ "match": [
+  "TERRAKION",
+  "LEGENDARY TREASURES",
+  "84"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-25",
+   "g": "PSA 7",
+   "usd": 52,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-20",
+   "g": "PSA 8",
+   "usd": 57,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/fda15a50-59db-404a-be82-fe0a724a267b/sold"
+ ],
+ "note": "Era sweep 2013 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

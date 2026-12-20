@@ -1,0 +1,40 @@
+{
+ "id": "tornadus-legendary-treasures-holo-108",
+ "name": "2013 Pokémon Black and White Legendary Treasures Holo Tornadus #108",
+ "game": "pokemon",
+ "match": [
+  "TORNADUS",
+  "LEGENDARY TREASURES",
+  "108"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-07",
+   "g": "PSA 9",
+   "usd": 124,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-04",
+   "g": "CGC 10",
+   "usd": 300,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/9f34c05f-0a2d-4dc0-9a82-c2ac6670d613/sold"
+ ],
+ "note": "Era sweep 2013 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

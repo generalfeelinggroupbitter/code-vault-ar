@@ -1,0 +1,49 @@
+{
+ "id": "hoopa-japanese-clash-of-ages-promo-155",
+ "name": "2013 Pokémon XY Promo Clash of Ages Japanese Hoopa and the Clash of Ages Ticket Giveaway '15 July Hoopa #155XYP",
+ "game": "pokemon",
+ "match": [
+  "HOOPA",
+  "CLASH OF AGES",
+  "155XYP"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-13",
+   "g": "BGS 9",
+   "usd": 357,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-15",
+   "g": "BGS 9",
+   "usd": 275,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-11",
+   "g": "BGS 9",
+   "usd": 356,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-22",
+   "g": "BGS 10",
+   "usd": 1923,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/475c49d7-5661-421f-9906-35d7cf5e8784/sold"
+ ],
+ "note": "Era sweep 2013 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

@@ -1,0 +1,40 @@
+{
+ "id": "hypnotoxic-laser-holo-plasma-storm-holo-123",
+ "name": "2013 Pokémon Black & White Plasma Storm Player Rewards Hypnotoxic Laser-Holo #123",
+ "game": "pokemon",
+ "match": [
+  "HYPNOTOXIC LASER HOLO",
+  "PLASMA STORM",
+  "123"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-15",
+   "g": "PSA 8",
+   "usd": 300,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-15",
+   "g": "PSA 8",
+   "usd": 300,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/046ee98a-f30d-42bc-a7a5-a8d08589ce4f/sold"
+ ],
+ "note": "Era sweep 2013 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

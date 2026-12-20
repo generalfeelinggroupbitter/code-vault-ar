@@ -1,0 +1,39 @@
+{
+ "id": "moltres-reverse-foil-legendary-treasures-reverse-holo-22",
+ "name": "2013 Pokémon Black and White Legendary Treasures Moltres-Reverse Foil #22",
+ "game": "pokemon",
+ "match": [
+  "MOLTRES REVERSE FOIL",
+  "LEGENDARY TREASURES",
+  "22"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-22",
+   "g": "PSA 8",
+   "usd": 100,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-16",
+   "g": "PSA 9",
+   "usd": 550,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/9af83ea9-6890-49cd-98f3-aa411ae75788/sold"
+ ],
+ "note": "Era sweep 2013 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

@@ -1,0 +1,39 @@
+{
+ "id": "ralts-legendary-treasures-rc8",
+ "name": "2013 Pokémon Black and White Legendary Treasures Radiant Collection Ralts #RC8",
+ "game": "pokemon",
+ "match": [
+  "RALTS",
+  "LEGENDARY TREASURES",
+  "RC8"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-13",
+   "g": "PSA 10",
+   "usd": 6400,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-11",
+   "g": "PSA 9",
+   "usd": 450,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/be0fbd8d-691b-413a-9b01-67ffdcaf317f/sold"
+ ],
+ "note": "Era sweep 2013 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

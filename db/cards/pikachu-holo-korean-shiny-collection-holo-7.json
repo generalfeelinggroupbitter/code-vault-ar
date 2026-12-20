@@ -1,0 +1,40 @@
+{
+ "id": "pikachu-holo-korean-shiny-collection-holo-7",
+ "name": "2013 Pokémon Korean Black & White Shiny Collection Pikachu-Holo #7",
+ "game": "pokemon",
+ "match": [
+  "PIKACHU HOLO",
+  "KOREAN SHINY COLLECTION",
+  "7"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-28",
+   "g": "PSA 8",
+   "usd": 225,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-04",
+   "g": "PSA 9",
+   "usd": 189,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/5758e818-d374-45df-baf3-d2bbae82a1c2/sold"
+ ],
+ "note": "Era sweep 2013 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

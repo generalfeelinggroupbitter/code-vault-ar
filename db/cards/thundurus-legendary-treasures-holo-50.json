@@ -1,0 +1,40 @@
+{
+ "id": "thundurus-legendary-treasures-holo-50",
+ "name": "2013 Pokémon Black and White Legendary Treasures Holo Thundurus #50",
+ "game": "pokemon",
+ "match": [
+  "THUNDURUS",
+  "LEGENDARY TREASURES",
+  "50"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-11",
+   "g": "PSA 9",
+   "usd": 115,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-11-26",
+   "g": "PSA 9",
+   "usd": 69,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/dc2312d0-0080-499b-9810-29f97345583a/sold"
+ ],
+ "note": "Era sweep 2013 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

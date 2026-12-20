@@ -1,0 +1,37 @@
+{
+ "id": "reshiram-japanese-ex-battle-boost-ebb-94",
+ "name": "2013 Ex Battle Boost - Ebb Japanese Reshiram #94",
+ "game": "pokemon",
+ "match": [
+  "RESHIRAM",
+  "EX BATTLE BOOST EBB",
+  "94"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-22",
+   "g": "PSA 8",
+   "usd": 460,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-05",
+   "g": "PSA 5",
+   "usd": 180,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/e5eff0b5-aad2-41fc-b11e-e224bf7ea4cf/sold"
+ ],
+ "note": "Era sweep 2013 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

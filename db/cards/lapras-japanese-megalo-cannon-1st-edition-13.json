@@ -1,0 +1,37 @@
+{
+ "id": "lapras-japanese-megalo-cannon-1st-edition-13",
+ "name": "2013 Pokémon Megalo Cannon Japanese 1st Edition Lapras #13",
+ "game": "pokemon",
+ "match": [
+  "LAPRAS",
+  "MEGALO CANNON",
+  "13"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-11",
+   "g": "PSA 10",
+   "usd": 97,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-24",
+   "g": "PSA 10",
+   "usd": 132,
+   "v": "Alt-reported Alt (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/302fe0c3-72f1-4270-9d27-c333904ea71d/sold"
+ ],
+ "note": "Era sweep 2013 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

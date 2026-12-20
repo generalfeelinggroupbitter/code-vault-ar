@@ -1,0 +1,37 @@
+{
+ "id": "gyarados-japanese-ex-battle-boost-1st-edition-23",
+ "name": "2013 Pokémon Ex Battle Boost Japanese 1st Edition Gyarados #23",
+ "game": "pokemon",
+ "match": [
+  "GYARADOS",
+  "EX BATTLE BOOST",
+  "23"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-29",
+   "g": "PSA 10",
+   "usd": 138,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-10-07",
+   "g": "PSA 10",
+   "usd": 243,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/56bc3211-bae4-405b-81ce-aca4230a903d/sold"
+ ],
+ "note": "Era sweep 2013 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

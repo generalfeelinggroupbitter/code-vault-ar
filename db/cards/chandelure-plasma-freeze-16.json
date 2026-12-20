@@ -1,0 +1,39 @@
+{
+ "id": "chandelure-plasma-freeze-16",
+ "name": "2013 Pokémon Black & White Plasma Freeze Plf-Battle Arena Chandelure #16",
+ "game": "pokemon",
+ "match": [
+  "CHANDELURE",
+  "PLASMA FREEZE",
+  "16"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-11",
+   "g": "PSA 8",
+   "usd": 60,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-09-26",
+   "g": "PSA 9",
+   "usd": 150,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/d8e6dd73-5682-4fbd-a10d-3e96e6eb47d1/sold"
+ ],
+ "note": "Era sweep 2013 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

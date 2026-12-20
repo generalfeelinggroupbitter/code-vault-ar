@@ -1,0 +1,39 @@
+{
+ "id": "genesect-star-promo-bw101",
+ "name": "2013 Pokémon Black and White Black Star Promo Genesect and the Legend Awakened Dvd Release Genesect #BW101",
+ "game": "pokemon",
+ "match": [
+  "GENESECT",
+  "STAR",
+  "BW101"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-01",
+   "g": "PSA 7",
+   "usd": 320,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-23",
+   "g": "PSA 7",
+   "usd": 375,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/cbaa11ec-3a42-4880-842d-bbfadc91545f/sold"
+ ],
+ "note": "Era sweep 2013 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

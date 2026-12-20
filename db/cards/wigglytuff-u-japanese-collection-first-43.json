@@ -1,0 +1,37 @@
+{
+ "id": "wigglytuff-u-japanese-collection-first-43",
+ "name": "2013 Pokémon Collection Y First Edition Japanese Wigglytuff U #43",
+ "game": "pokemon",
+ "match": [
+  "WIGGLYTUFF U",
+  "COLLECTION FIRST",
+  "43"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-05",
+   "g": "PSA 9",
+   "usd": 51,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-05",
+   "g": "PSA 10",
+   "usd": 75,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/80017736-d7c5-418f-bb63-05e8f2cb7e9a/sold"
+ ],
+ "note": "Era sweep 2013 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

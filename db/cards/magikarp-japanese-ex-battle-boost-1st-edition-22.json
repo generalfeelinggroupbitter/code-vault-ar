@@ -1,0 +1,37 @@
+{
+ "id": "magikarp-japanese-ex-battle-boost-1st-edition-22",
+ "name": "2013 Pokémon Ex Battle Boost 1st Edition Japanese Magikarp #22",
+ "game": "pokemon",
+ "match": [
+  "MAGIKARP",
+  "EX BATTLE BOOST",
+  "22"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-18",
+   "g": "PSA 10",
+   "usd": 193,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-01",
+   "g": "PSA 10",
+   "usd": 243,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/b13c7e6f-7dc2-47ba-95ea-9b7e4fc85bf3/sold"
+ ],
+ "note": "Era sweep 2013 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

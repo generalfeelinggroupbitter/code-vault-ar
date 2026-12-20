@@ -1,0 +1,37 @@
+{
+ "id": "white-kyurem-ex-japanese-battle-boost-ebb-1st-edition-85",
+ "name": "2013 Ex Battle Boost - Ebb Japanese 1st Edition White Kyurem Ex #85",
+ "game": "pokemon",
+ "match": [
+  "WHITE KYUREM EX",
+  "BATTLE BOOST EBB",
+  "85"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-17",
+   "g": "CGC 10",
+   "usd": 70,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-06",
+   "g": "PSA 10",
+   "usd": 180,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/054a942f-1d25-4fbc-8f88-f0fde8683dbb/sold"
+ ],
+ "note": "Era sweep 2013 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

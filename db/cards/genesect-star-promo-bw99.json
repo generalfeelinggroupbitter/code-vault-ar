@@ -1,0 +1,39 @@
+{
+ "id": "genesect-star-promo-bw99",
+ "name": "2013 Black Star Promos - Black & White English Red Genesect Collection Genesect #BW99",
+ "game": "pokemon",
+ "match": [
+  "GENESECT",
+  "STAR",
+  "BW99"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-09-28",
+   "g": "PSA 8",
+   "usd": 55,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-28",
+   "g": "PSA 8",
+   "usd": 55,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/93ee94e2-0985-4cbb-8dbe-38f9009796a0/sold"
+ ],
+ "note": "Era sweep 2013 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

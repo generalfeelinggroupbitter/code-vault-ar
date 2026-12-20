@@ -1,0 +1,37 @@
+{
+ "id": "skarmory-ex-japanese-collection-xy1-blue-62",
+ "name": "2013 Collection X - Xy1 (Blue) Japanese Skarmory Ex #62",
+ "game": "pokemon",
+ "match": [
+  "SKARMORY EX",
+  "COLLECTION XY1 BLUE",
+  "62"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-09",
+   "g": "PSA 10",
+   "usd": 417,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-23",
+   "g": "PSA 10",
+   "usd": 295,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/83095c90-e585-4ff4-b182-e73d02c833bb/sold"
+ ],
+ "note": "Era sweep 2013 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

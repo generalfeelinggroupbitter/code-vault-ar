@@ -1,0 +1,38 @@
+{
+ "id": "dedenne-japanese-break-promo-13",
+ "name": "2013 XY & XY Break Promo Japanese Daiichi Pan September 2016 Pokémon Promotion Dedenne #13",
+ "game": "pokemon",
+ "match": [
+  "DEDENNE",
+  "BREAK",
+  "13"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-04",
+   "g": "CGC 10",
+   "usd": 60,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-04",
+   "g": "CGC 10",
+   "usd": 99,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/9bff5c3c-4737-447b-9af4-5a572d7d53bc/sold",
+  "https://alt.xyz/itm/0a5fb663-53cd-43ca-83b7-f5ddea515210/sold"
+ ],
+ "note": "Era sweep 2013 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

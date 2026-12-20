@@ -1,0 +1,43 @@
+{
+ "id": "palkia-ex-japanese-megalo-cannon-1st-edition-54",
+ "name": "2013 Pokémon Megalo Cannon 1st Edition Japanese Palkia Ex #54",
+ "game": "pokemon",
+ "match": [
+  "PALKIA EX",
+  "MEGALO CANNON",
+  "54"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-28",
+   "g": "CGC 10",
+   "usd": 139,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-07",
+   "g": "PSA 10",
+   "usd": 280,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-01",
+   "g": "PSA 10",
+   "usd": 202,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/2a8606d6-6003-4524-b600-c92492ddedf0/sold"
+ ],
+ "note": "Era sweep 2013 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

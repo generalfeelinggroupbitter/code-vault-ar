@@ -1,0 +1,37 @@
+{
+ "id": "reshiram-japanese-ex-battle-boost-20",
+ "name": "2013 Pokémon Ex Battle Boost Unlimited Japanese Reshiram #20",
+ "game": "pokemon",
+ "match": [
+  "RESHIRAM",
+  "EX BATTLE BOOST",
+  "20"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-11",
+   "g": "PSA 10",
+   "usd": 500,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-02",
+   "g": "PSA 10",
+   "usd": 550,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/94d47739-bfb4-45b3-b0da-f0cc197324c4/sold"
+ ],
+ "note": "Era sweep 2013 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

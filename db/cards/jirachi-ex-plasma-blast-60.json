@@ -1,0 +1,39 @@
+{
+ "id": "jirachi-ex-plasma-blast-60",
+ "name": "2013 Pokémon Black and White Plasma Blast Jirachi Ex #60",
+ "game": "pokemon",
+ "match": [
+  "JIRACHI EX",
+  "PLASMA BLAST",
+  "60"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-05",
+   "g": "PSA 9",
+   "usd": 800,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-09-29",
+   "g": "PSA 9",
+   "usd": 265,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/99570c9c-431f-4324-a0ee-a7d88bdf075a/sold"
+ ],
+ "note": "Era sweep 2013 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

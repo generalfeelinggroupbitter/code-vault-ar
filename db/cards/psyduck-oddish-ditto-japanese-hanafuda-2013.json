@@ -1,0 +1,36 @@
+{
+ "id": "psyduck-oddish-ditto-japanese-hanafuda-2013",
+ "name": "2013 Pokémon Hanafuda (2013) Japanese May Psyduck/Oddish/Ditto",
+ "game": "pokemon",
+ "match": [
+  "PSYDUCK ODDISH DITTO",
+  "HANAFUDA 2013"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-09",
+   "g": "CGC 9.5",
+   "usd": 150,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-04",
+   "g": "CGC 9.5",
+   "usd": 67,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/327f0535-de15-4668-84a8-0a71f18c2ed9/sold"
+ ],
+ "note": "Era sweep 2013 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

@@ -1,0 +1,37 @@
+{
+ "id": "emolga-ex-japanese-collection-first-23",
+ "name": "2013 Pokémon Collection Y First Edition Japanese Emolga Ex #23",
+ "game": "pokemon",
+ "match": [
+  "EMOLGA EX",
+  "COLLECTION FIRST",
+  "23"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-06",
+   "g": "PSA 10",
+   "usd": 180,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-06",
+   "g": "PSA 10",
+   "usd": 180,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/3cf59f92-4aea-465b-9939-0c99c1ecb6a4/sold"
+ ],
+ "note": "Era sweep 2013 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

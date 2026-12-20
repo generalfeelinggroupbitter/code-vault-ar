@@ -1,0 +1,39 @@
+{
+ "id": "crustle-carddass-movie-genesect-legend-awakened-placard-vpc11",
+ "name": "2013 Carddass Pokémon the Movie: Genesect and the Legend Awakened Placard Crustle #VPC11",
+ "game": "pokemon",
+ "match": [
+  "CRUSTLE",
+  "CARDDASS MOVIE GENESECT LEGEND AWAKENED PLACARD",
+  "VPC11"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-14",
+   "g": "PSA 10",
+   "usd": 250,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-13",
+   "g": "PSA 10",
+   "usd": 255,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/c5a4f1da-436c-4383-af71-d45ba605ec29/sold"
+ ],
+ "note": "Era sweep 2013 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

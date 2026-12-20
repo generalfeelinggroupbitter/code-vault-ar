@@ -1,0 +1,39 @@
+{
+ "id": "torterra-plasma-storm-reverse-holo-3",
+ "name": "2013 Pokémon Black and White Plasma Storm Reverse Holo Torterra #3",
+ "game": "pokemon",
+ "match": [
+  "TORTERRA",
+  "PLASMA STORM",
+  "3"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-18",
+   "g": "PSA 7",
+   "usd": 125,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-11-08",
+   "g": "PSA 7",
+   "usd": 71,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/e6753f1a-bc22-4728-bfbf-ab427b1b08da/sold"
+ ],
+ "note": "Era sweep 2013 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

@@ -1,0 +1,39 @@
+{
+ "id": "virizion-japanese-megalo-cannon-1st-edition-holo-84",
+ "name": "2013 Pokémon Megalo Cannon Japanese 1st Edition Holo Virizion #84",
+ "game": "pokemon",
+ "match": [
+  "VIRIZION",
+  "MEGALO CANNON",
+  "84"
+ ],
+ "not": [
+  "REVERSE"
+ ],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-12",
+   "g": "PSA 10",
+   "usd": 713,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-28",
+   "g": "PSA 8",
+   "usd": 225,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/b9029bf2-b08b-47eb-bdb4-3dfa13c1988e/sold"
+ ],
+ "note": "Era sweep 2013 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

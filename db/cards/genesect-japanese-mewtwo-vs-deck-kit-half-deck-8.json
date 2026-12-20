@@ -1,0 +1,37 @@
+{
+ "id": "genesect-japanese-mewtwo-vs-deck-kit-half-deck-8",
+ "name": "2013 Bw Mewtwo Vs Genesect Deck Kit Genesect Half Deck Japanese Genesect #008",
+ "game": "pokemon",
+ "match": [
+  "GENESECT",
+  "MEWTWO VS DECK KIT HALF DECK",
+  "8"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-27",
+   "g": "PSA 10",
+   "usd": 315,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-07",
+   "g": "PSA 10",
+   "usd": 510,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/bcf69e80-39b5-476d-a7f0-5c11a21fcc25/sold"
+ ],
+ "note": "Era sweep 2013 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

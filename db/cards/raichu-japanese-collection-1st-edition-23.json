@@ -1,0 +1,37 @@
+{
+ "id": "raichu-japanese-collection-1st-edition-23",
+ "name": "2013 Pokémon Collection X 1st Edition Japanese Raichu #23",
+ "game": "pokemon",
+ "match": [
+  "RAICHU",
+  "COLLECTION",
+  "23"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-13",
+   "g": "PSA 10",
+   "usd": 91,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-14",
+   "g": "PSA 9",
+   "usd": 50,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/3939ddc7-c7af-487f-8429-c7b5e41352d0/sold"
+ ],
+ "note": "Era sweep 2013 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

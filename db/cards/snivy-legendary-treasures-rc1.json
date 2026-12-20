@@ -1,0 +1,39 @@
+{
+ "id": "snivy-legendary-treasures-rc1",
+ "name": "2013 Pokémon Black and White Legendary Treasures Radiant Collection Snivy #RC1",
+ "game": "pokemon",
+ "match": [
+  "SNIVY",
+  "LEGENDARY TREASURES",
+  "RC1"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-13",
+   "g": "PSA 9",
+   "usd": 100,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-05",
+   "g": "PSA 9",
+   "usd": 100,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/fadb9706-935e-40a9-93d0-9594254a4d80/sold"
+ ],
+ "note": "Era sweep 2013 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

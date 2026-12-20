@@ -1,0 +1,39 @@
+{
+ "id": "purrloin-legendary-treasures-rc13",
+ "name": "2013 Pokémon Black and White Legendary Treasures Radiant Collection Purrloin #RC13",
+ "game": "pokemon",
+ "match": [
+  "PURRLOIN",
+  "LEGENDARY TREASURES",
+  "RC13"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-12",
+   "g": "PSA 10",
+   "usd": 2150,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-12",
+   "g": "PSA 8",
+   "usd": 70,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/83153559-7bc4-44f8-8e21-2c64a9812fe8/sold"
+ ],
+ "note": "Era sweep 2013 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

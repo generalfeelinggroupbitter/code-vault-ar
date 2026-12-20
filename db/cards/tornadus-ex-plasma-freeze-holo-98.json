@@ -1,0 +1,40 @@
+{
+ "id": "tornadus-ex-plasma-freeze-holo-98",
+ "name": "2013 Pokémon Black and White Plasma Freeze Holo Tornadus Ex #98",
+ "game": "pokemon",
+ "match": [
+  "TORNADUS EX",
+  "PLASMA FREEZE",
+  "98"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-11",
+   "g": "PSA 8",
+   "usd": 60,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-12",
+   "g": "PSA 8",
+   "usd": 60,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/bd644a85-fe66-407c-ad54-fa42762b4470/sold"
+ ],
+ "note": "Era sweep 2013 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

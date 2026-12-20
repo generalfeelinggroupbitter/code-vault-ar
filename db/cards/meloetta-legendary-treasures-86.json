@@ -1,0 +1,39 @@
+{
+ "id": "meloetta-legendary-treasures-86",
+ "name": "2013 Pokémon Black and White Legendary Treasures Meloetta #86",
+ "game": "pokemon",
+ "match": [
+  "MELOETTA",
+  "LEGENDARY TREASURES",
+  "86"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-05",
+   "g": "PSA 10",
+   "usd": 660,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-10-02",
+   "g": "PSA 10",
+   "usd": 675,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/0efb357c-c8b3-4b5d-ad57-25e7b4e235c0/sold"
+ ],
+ "note": "Era sweep 2013 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

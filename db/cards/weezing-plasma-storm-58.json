@@ -1,0 +1,59 @@
+{
+ "id": "weezing-plasma-storm-58",
+ "name": "2013 Pokémon Black and White Plasma Storm Weezing #58",
+ "game": "pokemon",
+ "match": [
+  "WEEZING",
+  "PLASMA STORM",
+  "58"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-10",
+   "g": "CGC 10",
+   "usd": 264,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-08",
+   "g": "PSA 9",
+   "usd": 270,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-15",
+   "g": "PSA 9",
+   "usd": 302,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-03",
+   "g": "PSA 9",
+   "usd": 250,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-29",
+   "g": "PSA 9",
+   "usd": 100,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/aba9fc45-c8db-4229-a2c4-1844be671754/sold",
+  "https://alt.xyz/itm/ec400cff-bc3c-4c3d-afb5-bb309049867e/sold",
+  "https://alt.xyz/itm/abe92f1a-2a35-4b80-9dd1-5d5ee24b0e8f/sold"
+ ],
+ "note": "Era sweep 2013 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

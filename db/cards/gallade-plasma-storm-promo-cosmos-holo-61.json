@@ -1,0 +1,40 @@
+{
+ "id": "gallade-plasma-storm-promo-cosmos-holo-61",
+ "name": "2013 Pokémon Black and White Plasma Storm Promo Cosmos Holo Gallade #61",
+ "game": "pokemon",
+ "match": [
+  "GALLADE",
+  "PLASMA STORM",
+  "61"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-12",
+   "g": "PSA 9",
+   "usd": 1044,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-10-09",
+   "g": "CGC 10",
+   "usd": 1650,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/56e2dbe1-762f-479a-b155-dd03b227ff5b/sold"
+ ],
+ "note": "Era sweep 2013 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

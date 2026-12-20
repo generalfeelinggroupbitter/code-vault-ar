@@ -1,0 +1,44 @@
+{
+ "id": "golden-magikarp-center-nagoya-celebration-campaign-lottery-sticker",
+ "name": "2013 Pokémon Center Nagoya Celebration Campaign Golden Magikarp Lottery Sticker Golden Magikarp",
+ "game": "pokemon",
+ "match": [
+  "GOLDEN MAGIKARP",
+  "CENTER NAGOYA CELEBRATION CAMPAIGN LOTTERY STICKER"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-11",
+   "g": "PSA 4",
+   "usd": 51,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-14",
+   "g": "PSA 10",
+   "usd": 2500,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-27",
+   "g": "PSA 10",
+   "usd": 1800,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/1feefd77-ae15-4dab-8bd9-72f91dd865f2/sold"
+ ],
+ "note": "Era sweep 2013 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

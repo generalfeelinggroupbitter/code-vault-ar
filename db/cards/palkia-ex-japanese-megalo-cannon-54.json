@@ -1,0 +1,37 @@
+{
+ "id": "palkia-ex-japanese-megalo-cannon-54",
+ "name": "2013 Pokémon Black and White Megalo Cannon Japanese Palkia Ex #54",
+ "game": "pokemon",
+ "match": [
+  "PALKIA EX",
+  "MEGALO CANNON",
+  "54"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-02",
+   "g": "CGC 10",
+   "usd": 100,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-09-25",
+   "g": "PSA 9",
+   "usd": 75,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/eb4957aa-cb7f-4283-b524-dbc0ba11e095/sold"
+ ],
+ "note": "Era sweep 2013 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

@@ -1,0 +1,39 @@
+{
+ "id": "virizion-ex-plasma-blast-9",
+ "name": "2013 Pokémon Black and White Plasma Blast Virizion Ex #9",
+ "game": "pokemon",
+ "match": [
+  "VIRIZION EX",
+  "PLASMA BLAST",
+  "9"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-16",
+   "g": "PSA 8",
+   "usd": 70,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-28",
+   "g": "PSA 9",
+   "usd": 75,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/17ac73bd-20b3-4279-95d5-fde80d36c5bc/sold"
+ ],
+ "note": "Era sweep 2013 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}
