@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 425247 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 425316 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -82201,11 +82201,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-05-23 at $616
 
 ## 2012 Pokémon Cold Flare 1st Edition Japanese Celebi Ex #4
-`celebi-ex-japanese-cold-flare-1st-edition-4` · checked 2026-12-20 · https://alt.xyz/itm/762de6fb-90e4-488b-a3dc-463a9dc03fac/sold
+`celebi-ex-japanese-cold-flare-1st-edition-4` · checked 2026-12-21 · https://alt.xyz/itm/762de6fb-90e4-488b-a3dc-463a9dc03fac/sold, https://alt.xyz/itm/8e1d44dd-7cd8-4f45-9431-0c95f52b5558/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-09 at $204
-- **PSA 6**: 1 sale, newest 2026-10-13 at $55
-- **CGC 10**: 1 sale, newest 2026-09-28 at $115
+- **PSA 10**: 16 sales, newest 2026-12-09 at $204
+- **PSA 9**: 12 sales, newest 2026-07-26 at $41
+- **PSA 8**: 4 sales, newest 2026-03-02 at $12
+- **PSA 7**: 1 sale, newest 2026-08-01 at $19
+- **PSA 6**: 2 sales, newest 2026-10-13 at $55
+- **CGC 10**: 2 sales, newest 2026-09-28 at $115
+- **CGC 9**: 1 sale, newest 2026-05-27 at $33
+- **CGC 8.5**: 2 sales, newest 2026-12-04 at $17
+- **CGC Authentic**: 2 sales, newest 2026-10-15 at $10
 
 ## 2012 Pokémon Cold Flare 1st Edition Japanese Keldeo #19
 `keldeo-japanese-cold-flare-1st-edition-19` · checked 2026-12-20 · https://alt.xyz/itm/86809338-2098-4224-92ea-37198101e45b/sold
@@ -82532,9 +82538,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-12-04 at $180
 
 ## 2012 Pokémon Freeze Bolt 1st Edition Japanese Charmander #10
-`charmander-japanese-freeze-bolt-1st-edition-10` · checked 2026-12-20 · https://alt.xyz/itm/7151e250-0302-4ce2-9451-4c1c08d86a18/sold
+`charmander-japanese-freeze-bolt-1st-edition-10` · checked 2026-12-21 · https://alt.xyz/itm/7151e250-0302-4ce2-9451-4c1c08d86a18/sold, https://alt.xyz/itm/bfac746e-0925-4afb-a299-052014292865/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-16 at $250
+- **PSA 10**: 15 sales, newest 2026-11-16 at $250
+- **PSA 9**: 12 sales, newest 2026-12-06 at $28
+- **PSA 8**: 1 sale, newest 2026-10-12 at $28
+- **CGC 10**: 1 sale, newest 2026-08-30 at $31
+- **CGC 8.5**: 1 sale, newest 2025-03-26 at $17
+- **CGC 6**: 3 sales, newest 2026-04-19 at $8
+- **CGC 7.5**: 1 sale, newest 2025-11-11 at $11
+- **CGC Pristine 10**: 1 sale, newest 2025-07-09 at $90
+- **PSA 8.5**: 1 sale, newest 2025-06-28 at $15
 
 ## 2012 Pokémon Freeze Bolt 1st Edition Japanese Cresselia Ex #27
 `cresselia-ex-japanese-freeze-bolt-1st-edition-27` · checked 2026-12-20 · https://alt.xyz/itm/459de4e5-5bef-473b-862f-31f075488505/sold
