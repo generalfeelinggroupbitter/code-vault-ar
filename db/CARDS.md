@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 416544 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 416601 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -79030,11 +79030,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 2 sales, newest 2026-10-02 at $16
 
 ## 2012 Pokémon Black & White Dragons Exalted Altaria #84
-`altaria-dragons-exalted-84` · checked 2026-12-20 · https://alt.xyz/itm/0e37a531-8ce5-48f3-9870-1dd0aae38c00/sold
+`altaria-dragons-exalted-84` · checked 2026-12-21 · https://alt.xyz/itm/0e37a531-8ce5-48f3-9870-1dd0aae38c00/sold, https://alt.xyz/itm/6b8d1700-5a50-4e8b-a025-70b6c40863ca/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-10 at $6,300
-- **PSA 9**: 1 sale, newest 2026-10-02 at $99
-- **PSA 8**: 1 sale, newest 2026-10-09 at $60
+- **PSA 10**: 11 sales, newest 2026-12-10 at $6,300
+- **PSA 9**: 15 sales, newest 2026-11-22 at $42
+- **PSA 8**: 2 sales, newest 2026-10-09 at $60
+- **PSA 7**: 1 sale, newest 2025-12-02 at $11
+- **PSA 5**: 2 sales, newest 2021-10-22 at $10
+- **CGC 9.5**: 1 sale, newest 2026-10-04 at $40
+- **CGC 8.5**: 1 sale, newest 2026-05-24 at $11
+- **CGC 7**: 1 sale, newest 2026-02-22 at $8
 
 ## 2012 Pokémon Black & White Dragons Exalted Cosmos Gyarados #24
 `gyarados-dragons-exalted-cosmos-24` · checked 2026-12-21 · https://alt.xyz/itm/5d57f70f-8c7e-4e48-a524-9177d26cfefa/sold, https://alt.xyz/itm/cba726b0-2f71-410d-b228-b1b80878bc37/sold
@@ -80265,11 +80270,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 7**: 1 sale, newest 2026-04-09 at $40
 
 ## 2012 Pokémon Black and White Dragons Exalted Holo Wailord #26
-`wailord-dragons-exalted-holo-26` · checked 2026-12-20 · https://alt.xyz/itm/8c0dd19a-6174-4abe-8369-e0a3486bc4e8/sold
+`wailord-dragons-exalted-holo-26` · checked 2026-12-21 · https://alt.xyz/itm/8c0dd19a-6174-4abe-8369-e0a3486bc4e8/sold, https://alt.xyz/itm/5315fced-7d52-4675-895f-f67522709781/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-11 at $6,000
-- **PSA 9**: 3 sales, newest 2026-11-01 at $144
-- **CGC 10**: 1 sale, newest 2026-12-13 at $174
+- **PSA 10**: 16 sales, newest 2026-12-11 at $6,000
+- **PSA 9**: 9 sales, newest 2026-11-01 at $144
+- **PSA 8**: 5 sales, newest 2026-07-24 at $33
+- **PSA 3**: 1 sale, newest 2026-12-13 at $20
+- **CGC 10**: 3 sales, newest 2026-12-13 at $174
+- **CGC 9.5**: 1 sale, newest 2026-12-13 at $36
+- **CGC Pristine 10**: 1 sale, newest 2026-04-05 at $698
 
 ## 2012 Pokémon Black and White Dragons Exalted Mew Ex #120
 `mew-ex-dragons-exalted-120` · checked 2026-12-21 · https://alt.xyz/itm/3996528e-fb2c-47df-95cd-80e41c6c7076/sold, https://alt.xyz/itm/0423c6ff-34f1-4431-a501-439b84918062/sold

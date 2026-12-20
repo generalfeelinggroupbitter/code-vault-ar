@@ -10918,3 +10918,5 @@ pikachu-japanese-promo-151 | ONEREAD-DONE | 2026-12-21 | replaced 9 sales (last 
 gardevoir-next-destinies-reverse-holo-57 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 13 grades
 moltres-next-destinies-holo-14 | ONEREAD-DONE | 2026-12-21 | replaced 10 sales (last 12 months + Alt's span per grade) with 57 from Alt; pop 9 grades
 articuno-next-destinies-holo-27 | ONEREAD-DONE | 2026-12-21 | replaced 4 sales (last 12 months + Alt's span per grade) with 69 from Alt; pop 24 grades
+altaria-dragons-exalted-84 | ONEREAD-DONE | 2026-12-21 | replaced 5 sales (last 12 months + Alt's span per grade) with 34 from Alt; pop 19 grades
+wailord-dragons-exalted-holo-26 | ONEREAD-DONE | 2026-12-21 | replaced 8 sales (last 12 months + Alt's span per grade) with 36 from Alt; pop 18 grades
