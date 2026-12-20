@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 375449 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 375621 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -49415,9 +49415,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 1 sale, newest 2026-12-02 at $1,695
 
 ## 2007 Pokémon Japanese Diamond & Pearl Promo Winter Challenge Infernape Lv.X #71 Holo
-`infernape-lv-x-japanese-winter-challenge-promo-holo-71` · checked 2026-12-05 · -
+`infernape-lv-x-japanese-winter-challenge-promo-holo-71` · checked 2026-12-20 · https://alt.xyz/itm/f3da58a3-a239-48ad-bd74-8a317061764e/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-02 at $1,695
+- **PSA 10**: 16 sales, newest 2026-12-01 at $1,695
+- **PSA 9**: 15 sales, newest 2026-11-19 at $333
+- **PSA 8**: 6 sales, newest 2026-10-06 at $218
+- **PSA 7**: 7 sales, newest 2026-06-17 at $150
+- **PSA 6**: 4 sales, newest 2025-09-21 at $21
+- **CGC 10**: 1 sale, newest 2025-03-25 at $51
+- **CGC 9.5**: 1 sale, newest 2026-10-07 at $348
+- **BGS 9.5**: 1 sale, newest 2023-11-06 at $21
+- **CGC 6**: 1 sale, newest 2026-02-15 at $19
+- **CGC Pristine 10**: 6 sales, newest 2026-10-01 at $2,500
 
 ## 2007 Pokémon Japanese Diamond & Pearl Secret of the Lakes Alakazam #71 1st Edition Holo
 `alakazam-japanese-diamond-pearl-secret-of-the-lakes-1st-edition-holo` · checked 2026-12-09 · https://alt.xyz/itm/17d1bcf0-48cb-44f1-be10-6caf56fcb141/sold
@@ -68055,13 +68064,33 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-07-16 at $17
 
 ## 2010 Pokémon HeartGold & SoulSilver Promo Suicune #HGSS21 Holo
-`suicune-hgss-promo-hgss21-holo` · checked 2026-12-07 · -
+`suicune-hgss-promo-hgss21-holo` · checked 2026-12-20 · https://alt.xyz/itm/4529fb4e-02c1-48e4-ac15-de2e3d1535c8/sold
 
-- **PSA 9**: 11 sales, newest 2026-11-19 at $3,247
-- **PSA 8**: 26 sales, newest 2026-10-28 at $920
-- **CGC 9**: 1 sale, newest 2026-04-26 at $250
-- **CGC 8.5**: 8 sales, newest 2026-09-21 at $100
-- **CGC 8**: 8 sales, newest 2026-11-19 at $189
+- **PSA 9**: 16 sales, newest 2026-12-10 at $3,360
+- **PSA 8**: 17 sales, newest 2026-12-13 at $630
+- **PSA 7**: 15 sales, newest 2026-12-13 at $223
+- **PSA 6**: 15 sales, newest 2026-12-16 at $145
+- **PSA 5**: 15 sales, newest 2026-12-08 at $81
+- **PSA 4**: 1 sale, newest 2025-02-16 at $16
+- **PSA 3**: 1 sale, newest 2025-09-03 at $33
+- **PSA 2**: 3 sales, newest 2026-12-11 at $41
+- **PSA 1**: 15 sales, newest 2026-12-06 at $108
+- **CGC 9**: 2 sales, newest 2026-04-26 at $250
+- **CGC 8.5**: 16 sales, newest 2026-09-21 at $100
+- **CGC 8**: 13 sales, newest 2026-11-19 at $189
+- **CGC 7**: 9 sales, newest 2026-11-18 at $150
+- **BGS 8.5**: 2 sales, newest 2025-06-29 at $56
+- **BGS 8**: 3 sales, newest 2025-11-24 at $100
+- **CGC 4.5**: 1 sale, newest 2026-11-25 at $21
+- **CGC 5**: 3 sales, newest 2026-11-24 at $130
+- **CGC 5.5**: 3 sales, newest 2026-08-09 at $24
+- **CGC 6**: 3 sales, newest 2026-11-15 at $62
+- **CGC 6.5**: 6 sales, newest 2026-12-07 at $139
+- **CGC 7.5**: 5 sales, newest 2026-10-05 at $161
+- **CGC Authentic**: 1 sale, newest 2026-02-03 at $25
+- **PSA 8.5**: 1 sale, newest 2022-02-21 at $125
+- **SGC 7**: 1 sale, newest 2023-07-12 at $20
+- **SGC 8.5**: 2 sales, newest 2023-08-14 at $45
 
 ## 2010 Pokémon Heartgold & Soulsilver Slowking #12
 `slowking-12` · checked 2026-12-18 · https://alt.xyz/itm/4913814c-5a68-4b0d-8891-3fb8f6b73242/sold, https://alt.xyz/itm/f65e7e61-101f-4781-a784-a966926dd751/sold

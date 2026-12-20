@@ -10266,3 +10266,5 @@ cinccino-master-ball-japanese-black-bolt-78 | ONEREAD-DONE | 2026-12-20 | replac
 ducklett-master-ball-japanese-white-flare-22 | ONEREAD-DONE | 2026-12-20 | replaced 1 sales (last 12 months + Alt's span per grade) with 5 from Alt; pop 9 grades
 gengar-japanese-base-expansion-pack-1st-edition-85 | ONEREAD-DONE | 2026-12-20 | replaced 15 sales (last 12 months + Alt's span per grade) with 83 from Alt; pop 27 grades
 gliscor-lv-x-legends-awakened-141-holo | ONEREAD-DONE | 2026-12-20 | replaced 27 sales (last 12 months + Alt's span per grade) with 112 from Alt; pop 29 grades
+infernape-lv-x-japanese-winter-challenge-promo-holo-71 | ONEREAD-DONE | 2026-12-20 | replaced 1 sales (last 12 months + Alt's span per grade) with 58 from Alt; pop 18 grades
+suicune-hgss-promo-hgss21-holo | ONEREAD-DONE | 2026-12-20 | replaced 53 sales (last 12 months + Alt's span per grade) with 168 from Alt; pop 33 grades
