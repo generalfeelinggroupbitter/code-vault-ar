@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 407647 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 407724 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -76442,14 +76442,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2025-02-09 at $13
 
 ## 2011 Pokémon Call of Legends Reverse Holo Espeon #4
-`espeon-call-of-legends-reverse-holo-4` · checked 2026-12-20 · https://alt.xyz/itm/db006ab9-e74e-4b57-9b7f-b358f9f0fe91/sold
+`espeon-call-of-legends-reverse-holo-4` · checked 2026-12-20 · https://alt.xyz/itm/db006ab9-e74e-4b57-9b7f-b358f9f0fe91/sold, https://alt.xyz/itm/c44942c7-f077-4d00-bb82-d2bdf07e28e0/sold
 
-- **PSA 9**: 5 sales, newest 2026-11-22 at $600
-- **PSA 8**: 8 sales, newest 2026-12-14 at $226
-- **PSA 6**: 2 sales, newest 2026-10-12 at $122
-- **PSA 1**: 1 sale, newest 2026-10-14 at $165
-- **CGC 8.5**: 1 sale, newest 2026-12-06 at $110
-- **CGC 6.5**: 1 sale, newest 2026-11-12 at $85
+- **PSA 10**: 7 sales, newest 2025-05-28 at $560
+- **PSA 9**: 16 sales, newest 2026-11-22 at $600
+- **PSA 8**: 13 sales, newest 2026-12-14 at $226
+- **PSA 7**: 9 sales, newest 2026-09-15 at $150
+- **PSA 6**: 9 sales, newest 2026-10-12 at $122
+- **PSA 5**: 1 sale, newest 2026-08-18 at $36
+- **PSA 1**: 2 sales, newest 2026-10-14 at $165
+- **CGC 10**: 1 sale, newest 2024-01-20 at $150
+- **CGC 9**: 3 sales, newest 2026-05-13 at $97
+- **CGC 8.5**: 3 sales, newest 2026-12-06 at $110
+- **CGC 7**: 1 sale, newest 2026-09-20 at $37
+- **BGS 9.5**: 1 sale, newest 2024-12-07 at $76
+- **BGS 9**: 1 sale, newest 2025-10-29 at $70
+- **CGC 6.5**: 2 sales, newest 2026-11-12 at $85
+- **CGC 7.5**: 3 sales, newest 2026-06-16 at $35
+- **PSA Authentic**: 1 sale, newest 2026-09-24 at $750
 
 ## 2011 Pokémon Call of Legends Reverse Holo Feraligatr #25
 `feraligatr-call-of-legends-reverse-holo-25` · checked 2026-12-20 · https://alt.xyz/itm/2d949a7a-6adc-4f87-b90f-9a7fa5b0e232/sold
@@ -77242,10 +77252,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-06 at $372
 
 ## 2011 Pokémon Japanese Black & White Promo Psycho Drive/Hail Blizzard Lucario #106
-`lucario-japanese-promo-106` · checked 2026-12-20 · https://alt.xyz/itm/13793121-0a80-4653-94e8-43db6ab651fb/sold
+`lucario-japanese-promo-106` · checked 2026-12-20 · https://alt.xyz/itm/13793121-0a80-4653-94e8-43db6ab651fb/sold, https://alt.xyz/itm/fe5b76ea-61e1-458d-bf46-998f02ef52fe/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-18 at $2,450
-- **PSA 9**: 1 sale, newest 2026-10-21 at $450
+- **PSA 10**: 16 sales, newest 2026-12-19 at $940
+- **PSA 9**: 8 sales, newest 2026-10-21 at $450
+- **CGC 10**: 2 sales, newest 2026-08-01 at $430
+- **CGC 8**: 1 sale, newest 2023-12-17 at $8
+- **CGC 6.5**: 1 sale, newest 2026-08-23 at $103
 
 ## 2011 Pokémon Japanese Black & White Promo Summer Carnival Winner Prize Darkness Energy #89
 `darkness-energy-japanese-promo-89` · checked 2026-12-20 · https://alt.xyz/itm/a15033ef-7ce5-4ffb-a361-ef1a0518ca96/sold
