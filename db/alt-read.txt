@@ -10876,3 +10876,17 @@ ho-oh-ex-dragons-exalted-holo-119 | ONEREAD-DONE | 2026-12-21 | replaced 35 sale
 celebi-ex-boundaries-crossed-holo-141 | ONEREAD-DONE | 2026-12-21 | replaced 32 sales (last 12 months + Alt's span per grade) with 105 from Alt; pop 29 grades
 raikou-ex-dark-explorers-105 | ONEREAD-DONE | 2026-12-21 | replaced 30 sales (last 12 months + Alt's span per grade) with 98 from Alt; pop 28 grades
 bulbasaur-dark-explorers-reverse-holo-1 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 15 from Alt; pop 15 grades
+rayquaza-ex-promo-holo-bw47 | ONEREAD-DONE | 2026-12-21 | replaced 22 sales (last 12 months + Alt's span per grade) with 107 from Alt; pop 36 grades
+dragonite-dragon-vault-holo-5 | ONEREAD-DONE | 2026-12-21 | replaced 41 sales (last 12 months + Alt's span per grade) with 143 from Alt; pop 32 grades
+shaymin-ex-next-destinies-94 | ONEREAD-DONE | 2026-12-21 | replaced 22 sales (last 12 months + Alt's span per grade) with 97 from Alt; pop 28 grades
+cresselia-ex-boundaries-crossed-143 | ONEREAD-DONE | 2026-12-21 | replaced 28 sales (last 12 months + Alt's span per grade) with 93 from Alt; pop 25 grades
+jolteon-dark-explorers-promo-staff-37 | ONEREAD-DONE | 2026-12-21 | replaced 6 sales (last 12 months + Alt's span per grade) with 48 from Alt; pop 19 grades
+snorlax-japanese-promo-207 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 10 from Alt; pop 14 grades
+gyarados-dragons-exalted-cosmos-24 | ONEREAD-DONE | 2026-12-21 | replaced 7 sales (last 12 months + Alt's span per grade) with 22 from Alt; pop 16 grades
+lugia-ex-japanese-plasma-gale-74 | ONEREAD-DONE | 2026-12-21 | replaced 23 sales (last 12 months + Alt's span per grade) with 75 from Alt; pop 28 grades
+mew-ex-dragons-exalted-46 | ONEREAD-DONE | 2026-12-21 | replaced 37 sales (last 12 months + Alt's span per grade) with 96 from Alt; pop 31 grades
+vaporeon-dark-explorers-promo-staff-holo-25 | ONEREAD-DONE | 2026-12-21 | replaced 15 sales (last 12 months + Alt's span per grade) with 9 from Alt; pop 9 grades
+keldeo-ex-boundaries-crossed-holo-142 | ONEREAD-DONE | 2026-12-21 | replaced 23 sales (last 12 months + Alt's span per grade) with 76 from Alt; pop 26 grades
+flygon-promo-staff-bw53 | ONEREAD-DONE | 2026-12-21 | replaced 4 sales (last 12 months + Alt's span per grade) with 38 from Alt; pop 14 grades
+umbreon-dark-explorers-promo-staff-holo-60 | ONEREAD-DONE | 2026-12-21 | replaced 14 sales (last 12 months + Alt's span per grade) with 51 from Alt; pop 18 grades
+charizard-boundaries-crossed-holo-20 | ONEREAD-DONE | 2026-12-21 | replaced 68 sales (last 12 months + Alt's span per grade) with 268 from Alt; pop 44 grades

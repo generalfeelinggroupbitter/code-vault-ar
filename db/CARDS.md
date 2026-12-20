@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 414303 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 415123 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -78987,13 +78987,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-10-09 at $60
 
 ## 2012 Pokémon Black & White Dragons Exalted Cosmos Gyarados #24
-`gyarados-dragons-exalted-cosmos-24` · checked 2026-12-20 · https://alt.xyz/itm/5d57f70f-8c7e-4e48-a524-9177d26cfefa/sold
+`gyarados-dragons-exalted-cosmos-24` · checked 2026-12-21 · https://alt.xyz/itm/5d57f70f-8c7e-4e48-a524-9177d26cfefa/sold, https://alt.xyz/itm/cba726b0-2f71-410d-b228-b1b80878bc37/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-25 at $30,000
-- **PSA 9**: 3 sales, newest 2026-10-03 at $1,000
-- **PSA 8**: 1 sale, newest 2026-12-17 at $1,100
-- **PSA 6**: 1 sale, newest 2026-10-31 at $275
-- **PSA 1**: 1 sale, newest 2026-10-21 at $84
+- **PSA 10**: 3 sales, newest 2026-10-25 at $1,710
+- **PSA 9**: 6 sales, newest 2025-12-11 at $56
+- **PSA 8**: 8 sales, newest 2026-06-13 at $25
+- **PSA 7**: 2 sales, newest 2026-02-05 at $7
+- **CGC 9.5**: 1 sale, newest 2026-09-11 at $27
+- **CGC 8**: 1 sale, newest 2026-12-06 at $11
+- **CGC Authentic**: 1 sale, newest 2026-04-12 at $7
 
 ## 2012 Pokémon Black & White Dragons Exalted Gyarados #24
 `gyarados-dragons-exalted-24` · checked 2026-12-20 · https://alt.xyz/itm/c3013fcb-ef67-4803-915d-86672cbdddf7/sold, https://alt.xyz/itm/00910cb5-a12a-4096-bb3a-1f4212ad5e8d/sold
@@ -79093,11 +79095,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 2 sales, newest 2026-11-03 at $80
 
 ## 2012 Pokémon Black & White Promo Boundaries Crossed-Staff Flygon #BW53
-`flygon-promo-staff-bw53` · checked 2026-12-20 · https://alt.xyz/itm/83a6fd71-1e34-4b19-83b1-52dae54a139c/sold
+`flygon-promo-staff-bw53` · checked 2026-12-21 · https://alt.xyz/itm/83a6fd71-1e34-4b19-83b1-52dae54a139c/sold, https://alt.xyz/itm/0c817f92-dd4d-43d3-8c56-99eb07be32b0/sold
 
 - **PSA 10**: 1 sale, newest 2026-12-12 at $23,750
-- **PSA 8**: 2 sales, newest 2026-11-03 at $355
-- **PSA 7**: 1 sale, newest 2026-09-29 at $250
+- **PSA 9**: 14 sales, newest 2026-08-30 at $500
+- **PSA 8**: 14 sales, newest 2026-11-03 at $355
+- **PSA 7**: 3 sales, newest 2026-12-19 at $305
+- **CGC 9**: 1 sale, newest 2024-09-27 at $80
+- **CGC 8.5**: 3 sales, newest 2026-06-03 at $280
+- **CGC 8**: 1 sale, newest 2026-07-12 at $186
+- **CGC 7**: 1 sale, newest 2025-09-28 at $79
 
 ## 2012 Pokémon Black & White Promo Cracked Ice-Dark Explorers Luxio #BW34
 `luxio-promo-cracked-ice-bw34` · checked 2026-12-20 · https://alt.xyz/itm/297b7253-3365-4eed-8310-f457d7fa3b4f/sold
@@ -79137,17 +79144,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1**: 1 sale, newest 2026-09-25 at $51
 
 ## 2012 Pokémon Black and White Boundaries Crossed Cresselia Ex #143
-`cresselia-ex-boundaries-crossed-143` · checked 2026-12-20 · https://alt.xyz/itm/6d68957a-5ca7-4243-8535-b270c6a7ac87/sold
+`cresselia-ex-boundaries-crossed-143` · checked 2026-12-21 · https://alt.xyz/itm/6d68957a-5ca7-4243-8535-b270c6a7ac87/sold, https://alt.xyz/itm/2f9ca4ed-f748-41b0-8814-d3d1b26d2bc4/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-16 at $20,000
-- **PSA 9**: 9 sales, newest 2026-11-22 at $516
-- **PSA 8**: 3 sales, newest 2026-12-09 at $222
-- **PSA 7**: 4 sales, newest 2026-11-24 at $130
-- **PSA 6**: 2 sales, newest 2026-12-01 at $125
-- **PSA 5**: 1 sale, newest 2026-09-30 at $90
-- **CGC 8.5**: 2 sales, newest 2026-11-20 at $180
-- **CGC 8**: 2 sales, newest 2026-11-12 at $183
+- **PSA 10**: 14 sales, newest 2026-12-16 at $20,000
+- **PSA 9**: 16 sales, newest 2026-11-22 at $516
+- **PSA 8**: 14 sales, newest 2026-12-09 at $222
+- **PSA 7**: 16 sales, newest 2026-12-19 at $299
+- **PSA 6**: 4 sales, newest 2026-12-01 at $125
+- **PSA 5**: 4 sales, newest 2026-09-30 at $90
+- **PSA 4**: 2 sales, newest 2026-04-16 at $85
+- **PSA 2**: 2 sales, newest 2026-01-08 at $50
+- **PSA 1**: 2 sales, newest 2026-02-14 at $56
+- **CGC 10**: 2 sales, newest 2026-03-25 at $699
+- **CGC 9**: 1 sale, newest 2025-11-06 at $199
+- **CGC 8.5**: 7 sales, newest 2026-11-20 at $180
+- **CGC 8**: 4 sales, newest 2026-11-12 at $183
 - **CGC 7.5**: 2 sales, newest 2026-11-12 at $51
+- **SGC 10**: 3 sales, newest 2025-05-05 at $170
 
 ## 2012 Pokémon Black and White Boundaries Crossed Holo Blastoise #31
 `blastoise-boundaries-crossed-holo-31` · checked 2026-12-20 · https://alt.xyz/itm/a87eaf11-36e2-437c-a570-127e486fa2dd/sold
@@ -79178,21 +79191,51 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 6**: 1 sale, newest 2025-03-23 at $30
 
 ## 2012 Pokémon Black and White Boundaries Crossed Holo Charizard #20
-`charizard-boundaries-crossed-holo-20` · checked 2026-12-20 · https://alt.xyz/itm/fcad512f-1895-4d4e-b340-7809877d03f4/sold
+`charizard-boundaries-crossed-holo-20` · checked 2026-12-21 · https://alt.xyz/itm/fcad512f-1895-4d4e-b340-7809877d03f4/sold, https://alt.xyz/itm/72edbca5-da9e-4c60-b7eb-3aa17db55d08/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-22 at $22,260
-- **PSA 9**: 16 sales, newest 2026-12-04 at $565
-- **PSA 8**: 15 sales, newest 2026-12-10 at $184
+- **PSA 10**: 15 sales, newest 2026-10-22 at $22,260
+- **PSA 9**: 14 sales, newest 2026-12-04 at $565
+- **PSA 8**: 13 sales, newest 2026-12-10 at $184
 - **PSA 7**: 16 sales, newest 2026-12-16 at $103
-- **PSA 6**: 5 sales, newest 2026-12-02 at $57
-- **PSA 5**: 6 sales, newest 2026-11-14 at $75
+- **PSA 6**: 14 sales, newest 2026-12-02 at $57
+- **PSA 5**: 16 sales, newest 2026-11-14 at $75
+- **PSA 4**: 12 sales, newest 2026-08-13 at $50
+- **PSA 3**: 14 sales, newest 2026-11-19 at $26
+- **PSA 2**: 4 sales, newest 2026-09-30 at $43
+- **PSA 1**: 16 sales, newest 2026-09-12 at $140
+- **CGC 10**: 4 sales, newest 2026-03-20 at $2,000
 - **CGC 9.5**: 2 sales, newest 2026-12-11 at $225
-- **CGC 8**: 2 sales, newest 2026-10-13 at $199
-- **CGC 7**: 1 sale, newest 2026-10-23 at $125
-- **BGS 8.5**: 1 sale, newest 2026-12-01 at $161
-- **BGS 8**: 1 sale, newest 2026-12-14 at $140
-- **BGS 7.5**: 1 sale, newest 2026-10-05 at $200
-- **CGC 7.5**: 1 sale, newest 2026-10-01 at $75
+- **CGC 9**: 13 sales, newest 2026-08-14 at $200
+- **CGC 8.5**: 9 sales, newest 2026-08-22 at $73
+- **CGC 8**: 16 sales, newest 2026-10-13 at $199
+- **CGC 7**: 7 sales, newest 2026-10-23 at $125
+- **BGS 9**: 1 sale, newest 2021-07-03 at $61
+- **BGS 8.5**: 5 sales, newest 2026-12-01 at $161
+- **BGS 8**: 5 sales, newest 2026-12-14 at $140
+- **BGS 5**: 1 sale, newest 2022-01-15 at $11
+- **BGS 5.5**: 1 sale, newest 2025-12-09 at $14
+- **BGS 7**: 1 sale, newest 2026-03-11 at $46
+- **BGS 7.5**: 2 sales, newest 2026-10-05 at $200
+- **CGC 2**: 1 sale, newest 2024-06-16 at $13
+- **CGC 3**: 1 sale, newest 2025-06-01 at $18
+- **CGC 3.5**: 1 sale, newest 2025-09-02 at $23
+- **CGC 4**: 2 sales, newest 2026-11-08 at $23
+- **CGC 4.5**: 3 sales, newest 2026-10-18 at $19
+- **CGC 5**: 1 sale, newest 2026-05-26 at $20
+- **CGC 5.5**: 6 sales, newest 2026-08-09 at $18
+- **CGC 6**: 4 sales, newest 2026-12-08 at $20
+- **CGC 6.5**: 11 sales, newest 2026-11-27 at $49
+- **CGC 7.5**: 15 sales, newest 2026-10-01 at $75
+- **CGC Authentic**: 3 sales, newest 2026-05-27 at $25
+- **CGC Pristine 10**: 2 sales, newest 2026-03-18 at $4,500
+- **PSA 8.5**: 4 sales, newest 2022-08-14 at $53
+- **PSA Authentic**: 3 sales, newest 2026-06-07 at $800
+- **SGC 4**: 1 sale, newest 2024-04-07 at $7
+- **SGC 4.5**: 1 sale, newest 2022-02-08 at $9
+- **SGC 6**: 1 sale, newest 2025-08-24 at $13
+- **SGC 7**: 2 sales, newest 2024-06-27 at $27
+- **SGC 8**: 4 sales, newest 2026-03-06 at $55
+- **SGC 8.5**: 1 sale, newest 2022-08-07 at $40
 
 ## 2012 Pokémon Black and White Boundaries Crossed Holo Cresselia Ex #67
 `cresselia-ex-boundaries-crossed-holo-67` · checked 2026-12-20 · https://alt.xyz/itm/b87e4637-3188-4a17-b224-c39055441510/sold
@@ -79212,15 +79255,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8**: 1 sale, newest 2026-12-01 at $123
 
 ## 2012 Pokémon Black and White Boundaries Crossed Holo Keldeo Ex #142
-`keldeo-ex-boundaries-crossed-holo-142` · checked 2026-12-20 · https://alt.xyz/itm/7afd8170-007a-4bee-bf3a-48a522a4ee0b/sold
+`keldeo-ex-boundaries-crossed-holo-142` · checked 2026-12-21 · https://alt.xyz/itm/7afd8170-007a-4bee-bf3a-48a522a4ee0b/sold, https://alt.xyz/itm/a4ff520c-8756-4908-9f90-037294f80133/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-04 at $27,600
-- **PSA 9**: 8 sales, newest 2026-12-07 at $1,000
-- **PSA 8**: 4 sales, newest 2026-12-07 at $350
-- **PSA 7**: 4 sales, newest 2026-11-01 at $252
+- **PSA 10**: 11 sales, newest 2026-10-04 at $27,600
+- **PSA 9**: 12 sales, newest 2026-12-07 at $1,000
+- **PSA 8**: 16 sales, newest 2026-12-07 at $350
+- **PSA 7**: 15 sales, newest 2026-11-01 at $252
+- **PSA 6**: 5 sales, newest 2026-09-20 at $104
+- **PSA 5**: 1 sale, newest 2026-05-29 at $125
+- **PSA 4**: 1 sale, newest 2026-05-29 at $115
+- **PSA 2**: 1 sale, newest 2026-01-01 at $50
 - **PSA 1**: 1 sale, newest 2026-12-06 at $157
-- **CGC 8.5**: 2 sales, newest 2026-10-11 at $156
-- **CGC 8**: 1 sale, newest 2026-11-12 at $220
+- **CGC 9**: 1 sale, newest 2026-04-05 at $188
+- **CGC 8.5**: 3 sales, newest 2026-10-11 at $156
+- **CGC 8**: 3 sales, newest 2026-11-12 at $220
+- **BGS 9**: 1 sale, newest 2021-03-17 at $125
+- **BGS 8.5**: 1 sale, newest 2024-12-24 at $60
+- **CGC 6**: 1 sale, newest 2025-02-12 at $23
+- **CGC 6.5**: 1 sale, newest 2026-11-15 at $31
 - **CGC 7.5**: 2 sales, newest 2026-10-11 at $86
 
 ## 2012 Pokémon Black and White Boundaries Crossed Holo Meloetta #77
@@ -79565,24 +79617,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 6 sales, newest 2026-11-09 at $150
 
 ## 2012 Pokémon Black and White Dark Explorers Promo Holo Crosshatch Spring Regional Championships Staff Umbreon #60
-`umbreon-dark-explorers-promo-staff-holo-60` · checked 2026-12-20 · https://alt.xyz/itm/4e346cc4-2c33-45ba-9aaf-5bef7bd38761/sold
+`umbreon-dark-explorers-promo-staff-holo-60` · checked 2026-12-21 · https://alt.xyz/itm/4e346cc4-2c33-45ba-9aaf-5bef7bd38761/sold, https://alt.xyz/itm/43661003-9dff-4c3f-8f24-60666ad9dce2/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-12 at $22,800
-- **PSA 9**: 4 sales, newest 2026-12-17 at $1,875
-- **PSA 8**: 2 sales, newest 2026-11-28 at $2,800
-- **CGC 10**: 3 sales, newest 2026-12-14 at $2,605
+- **PSA 10**: 5 sales, newest 2026-11-12 at $22,800
+- **PSA 9**: 16 sales, newest 2026-12-13 at $2,075
+- **PSA 8**: 15 sales, newest 2026-11-28 at $2,800
+- **PSA 7**: 6 sales, newest 2026-07-09 at $1,012
+- **PSA 6**: 1 sale, newest 2025-02-12 at $500
+- **CGC 10**: 4 sales, newest 2026-12-14 at $2,605
 - **CGC 9.5**: 1 sale, newest 2026-11-22 at $1,650
 - **BGS 8.5**: 1 sale, newest 2026-12-06 at $817
 - **BGS 8**: 1 sale, newest 2026-09-30 at $243
+- **CGC 6.5**: 1 sale, newest 2025-05-29 at $421
 
 ## 2012 Pokémon Black and White Dark Explorers Promo Staff Crosshatch Holo European Spring Regional Championships Vaporeon #25
-`vaporeon-dark-explorers-promo-staff-holo-25` · checked 2026-12-20 · https://alt.xyz/itm/925ba589-074c-44e4-bd56-077109db9662/sold, https://alt.xyz/itm/d48b3e7a-5196-4929-bccc-7e5429adaded/sold
+`vaporeon-dark-explorers-promo-staff-holo-25` · checked 2026-12-21 · https://alt.xyz/itm/925ba589-074c-44e4-bd56-077109db9662/sold, https://alt.xyz/itm/d48b3e7a-5196-4929-bccc-7e5429adaded/sold, https://alt.xyz/itm/cd6a8efc-0cd6-4fc7-af77-af47675309af/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-19 at $12,300
-- **PSA 9**: 4 sales, newest 2026-12-17 at $1,313
-- **PSA 8**: 7 sales, newest 2026-10-29 at $540
-- **PSA 7**: 1 sale, newest 2026-11-02 at $588
-- **CGC 7.5**: 1 sale, newest 2026-10-07 at $375
+- **PSA 9**: 1 sale, newest 2023-06-26 at $843
+- **PSA 8**: 3 sales, newest 2026-10-04 at $500
+- **PSA 7**: 2 sales, newest 2026-11-02 at $588
+- **PSA 6**: 2 sales, newest 2026-08-17 at $129
+- **TAG 8**: 1 sale, newest 2026-10-15 at $444
 
 ## 2012 Pokémon Black and White Dark Explorers Promos Eevee #84108
 `eevee-dark-explorers-promo-84108` · checked 2026-12-20 · https://alt.xyz/itm/957cdb15-bca9-47d2-bc4d-49095c9db761/sold
@@ -79607,12 +79662,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8**: 1 sale, newest 2026-12-06 at $191
 
 ## 2012 Pokémon Black and White Dark Explorers Promos Regional Championship Staff Jolteon #37
-`jolteon-dark-explorers-promo-staff-37` · checked 2026-12-20 · https://alt.xyz/itm/3f5567d5-5065-4372-a064-aa401a42cdf2/sold
+`jolteon-dark-explorers-promo-staff-37` · checked 2026-12-21 · https://alt.xyz/itm/3f5567d5-5065-4372-a064-aa401a42cdf2/sold, https://alt.xyz/itm/97d714cf-8431-4f23-ac2b-463fcc5af5c6/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-01 at $33,388
-- **PSA 8**: 3 sales, newest 2026-12-02 at $4,000
-- **PSA 6**: 1 sale, newest 2026-12-17 at $1,000
+- **PSA 10**: 6 sales, newest 2026-10-01 at $33,388
+- **PSA 9**: 16 sales, newest 2026-08-18 at $1,350
+- **PSA 8**: 16 sales, newest 2026-12-02 at $4,000
+- **PSA 7**: 6 sales, newest 2026-08-23 at $250
+- **PSA 6**: 1 sale, newest 2025-02-08 at $150
 - **CGC 10**: 1 sale, newest 2026-12-14 at $2,025
+- **CGC 9**: 1 sale, newest 2026-08-29 at $975
+- **TAG 7**: 1 sale, newest 2026-10-15 at $389
 
 ## 2012 Pokémon Black and White Dark Explorers Promos Regional Championships Staff Flareon #12
 `flareon-dark-explorers-promo-staff-12` · checked 2026-12-20 · https://alt.xyz/itm/f5515f80-048f-4198-bab0-019274534d19/sold
@@ -79841,19 +79900,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 1 sale, newest 2026-11-17 at $154
 
 ## 2012 Pokémon Black and White Dragon Vault Holo Dragonite #5
-`dragonite-dragon-vault-holo-5` · checked 2026-12-20 · https://alt.xyz/itm/71927cfb-bd4b-472d-b707-b932f033405f/sold
+`dragonite-dragon-vault-holo-5` · checked 2026-12-21 · https://alt.xyz/itm/71927cfb-bd4b-472d-b707-b932f033405f/sold, https://alt.xyz/itm/3f0088e0-0ee1-47bf-9139-5d374565f61b/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-29 at $23,273
-- **PSA 9**: 11 sales, newest 2026-12-01 at $754
-- **PSA 8**: 7 sales, newest 2026-12-07 at $339
-- **PSA 7**: 6 sales, newest 2026-11-29 at $84
-- **PSA 6**: 6 sales, newest 2026-12-08 at $220
-- **PSA 5**: 1 sale, newest 2026-11-09 at $350
+- **PSA 10**: 16 sales, newest 2026-10-29 at $23,273
+- **PSA 9**: 16 sales, newest 2026-12-01 at $754
+- **PSA 8**: 16 sales, newest 2026-12-07 at $339
+- **PSA 7**: 14 sales, newest 2026-11-29 at $84
+- **PSA 6**: 15 sales, newest 2026-12-08 at $220
+- **PSA 5**: 6 sales, newest 2026-11-09 at $350
+- **PSA 4**: 2 sales, newest 2025-04-24 at $22
 - **PSA 1**: 3 sales, newest 2026-11-11 at $136
-- **CGC 9**: 1 sale, newest 2026-10-26 at $225
-- **CGC 7**: 1 sale, newest 2026-11-15 at $51
-- **BGS 8.5**: 1 sale, newest 2026-10-10 at $125
-- **CGC 6.5**: 1 sale, newest 2026-11-17 at $59
+- **CGC 10**: 3 sales, newest 2026-05-28 at $530
+- **CGC 9.5**: 3 sales, newest 2025-07-25 at $51
+- **CGC 9**: 5 sales, newest 2026-10-26 at $225
+- **CGC 8.5**: 7 sales, newest 2026-08-27 at $44
+- **CGC 8**: 2 sales, newest 2026-08-30 at $33
+- **CGC 7**: 3 sales, newest 2026-11-15 at $51
+- **BGS 9**: 1 sale, newest 2025-08-18 at $35
+- **BGS 8.5**: 2 sales, newest 2026-10-10 at $125
+- **CGC 5**: 2 sales, newest 2025-05-25 at $11
+- **CGC 5.5**: 3 sales, newest 2026-03-08 at $12
+- **CGC 6.5**: 6 sales, newest 2026-11-17 at $59
+- **CGC 7.5**: 3 sales, newest 2026-09-13 at $43
+- **CGC Authentic**: 12 sales, newest 2026-10-06 at $50
+- **CGC Pristine 10**: 1 sale, newest 2025-11-30 at $1,020
+- **PSA 8.5**: 1 sale, newest 2026-05-12 at $73
+- **SGC 10**: 1 sale, newest 2023-03-25 at $25
 
 ## 2012 Pokémon Black and White Dragon Vault Holo Dratini #2
 `dratini-dragon-vault-holo-2` · checked 2026-12-20 · https://alt.xyz/itm/0d4f1312-08fa-40ff-8cbd-0e550431d520/sold
@@ -80071,17 +80143,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 8**: 1 sale, newest 2023-09-03 at $52
 
 ## 2012 Pokémon Black and White Dragons Exalted Mew Ex #46
-`mew-ex-dragons-exalted-46` · checked 2026-12-20 · https://alt.xyz/itm/2b5e944c-5ff8-460c-80b7-dd7ec75f7703/sold
+`mew-ex-dragons-exalted-46` · checked 2026-12-21 · https://alt.xyz/itm/2b5e944c-5ff8-460c-80b7-dd7ec75f7703/sold, https://alt.xyz/itm/a8acbc1e-58b5-4288-8efd-89c07006cf86/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-19 at $30,000
-- **PSA 9**: 10 sales, newest 2026-11-29 at $585
-- **PSA 8**: 10 sales, newest 2026-12-18 at $280
-- **PSA 7**: 7 sales, newest 2026-12-01 at $250
-- **PSA 5**: 2 sales, newest 2026-12-03 at $92
-- **PSA 1**: 3 sales, newest 2026-12-15 at $150
-- **CGC 9**: 1 sale, newest 2026-11-05 at $355
-- **CGC 8.5**: 1 sale, newest 2026-11-04 at $359
-- **BGS 9**: 1 sale, newest 2026-11-25 at $330
+- **PSA 10**: 11 sales, newest 2026-11-19 at $30,000
+- **PSA 9**: 16 sales, newest 2026-11-29 at $585
+- **PSA 8**: 16 sales, newest 2026-12-18 at $280
+- **PSA 7**: 15 sales, newest 2026-12-01 at $250
+- **PSA 6**: 6 sales, newest 2026-06-03 at $110
+- **PSA 5**: 3 sales, newest 2026-12-03 at $92
+- **PSA 4**: 1 sale, newest 2026-04-05 at $38
+- **PSA 3**: 1 sale, newest 2022-04-02 at $20
+- **PSA 1**: 6 sales, newest 2026-12-15 at $150
+- **CGC 9**: 5 sales, newest 2026-11-05 at $355
+- **CGC 8.5**: 5 sales, newest 2026-11-04 at $359
+- **CGC 8**: 4 sales, newest 2026-07-16 at $125
+- **BGS 9**: 3 sales, newest 2026-11-25 at $330
+- **CGC 6**: 2 sales, newest 2026-09-16 at $43
+- **PSA 8.5**: 1 sale, newest 2025-09-23 at $150
+- **SGC 9**: 1 sale, newest 2023-06-07 at $22
 
 ## 2012 Pokémon Black and White Dragons Exalted Rayquaza Ex #123
 `rayquaza-ex-dragons-exalted-123` · checked 2026-12-21 · https://alt.xyz/itm/f86d54b0-d1ea-4885-9b72-82b367b17cd7/sold, https://alt.xyz/itm/c99ef249-2f40-4470-b554-1e68435add6f/sold
@@ -80338,17 +80417,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-10-07 at $625
 
 ## 2012 Pokémon Black and White Next Destinies Ultra Rare Shaymin Ex #94
-`shaymin-ex-next-destinies-94` · checked 2026-12-20 · https://alt.xyz/itm/0fc9c515-6d48-418b-b0e4-83152bf7f2b5/sold
+`shaymin-ex-next-destinies-94` · checked 2026-12-21 · https://alt.xyz/itm/0fc9c515-6d48-418b-b0e4-83152bf7f2b5/sold, https://alt.xyz/itm/9e2688d4-7230-4f8c-bc6b-94fb319f2c95/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-04 at $35,400
-- **PSA 9**: 5 sales, newest 2026-12-10 at $940
-- **PSA 8**: 1 sale, newest 2026-12-09 at $480
-- **PSA 7**: 4 sales, newest 2026-11-24 at $115
-- **PSA 6**: 2 sales, newest 2026-11-30 at $100
-- **PSA 3**: 1 sale, newest 2026-10-08 at $70
-- **PSA 1**: 1 sale, newest 2026-11-08 at $53
+- **PSA 10**: 9 sales, newest 2026-10-04 at $35,400
+- **PSA 9**: 16 sales, newest 2026-12-10 at $940
+- **PSA 8**: 16 sales, newest 2026-12-09 at $480
+- **PSA 7**: 15 sales, newest 2026-11-24 at $115
+- **PSA 6**: 6 sales, newest 2026-11-30 at $100
+- **PSA 5**: 2 sales, newest 2026-01-24 at $20
+- **PSA 4**: 1 sale, newest 2022-11-20 at $14
+- **PSA 3**: 2 sales, newest 2026-10-08 at $70
+- **PSA 1**: 3 sales, newest 2026-11-08 at $53
 - **CGC 10**: 1 sale, newest 2026-12-10 at $2,340
-- **CGC 8.5**: 4 sales, newest 2026-12-06 at $93
+- **CGC 9.5**: 1 sale, newest 2025-10-12 at $79
+- **CGC 9**: 4 sales, newest 2026-05-08 at $150
+- **CGC 8.5**: 9 sales, newest 2026-12-06 at $93
+- **CGC 8**: 4 sales, newest 2025-11-02 at $49
+- **CGC 5.5**: 2 sales, newest 2025-07-01 at $23
+- **CGC 6**: 2 sales, newest 2024-12-28 at $21
+- **CGC 6.5**: 2 sales, newest 2026-12-12 at $40
 - **CGC 7.5**: 1 sale, newest 2026-10-18 at $53
 - **SGC 9**: 1 sale, newest 2026-12-01 at $120
 
@@ -80415,15 +80502,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 1 sale, newest 2026-11-09 at $550
 
 ## 2012 Pokémon Black and White Plasma Gale Japanese Lugia Ex #74
-`lugia-ex-japanese-plasma-gale-74` · checked 2026-12-20 · https://alt.xyz/itm/2223985e-c1c3-4ef0-b7fc-7843d076b5fc/sold
+`lugia-ex-japanese-plasma-gale-74` · checked 2026-12-21 · https://alt.xyz/itm/2223985e-c1c3-4ef0-b7fc-7843d076b5fc/sold, https://alt.xyz/itm/c3725554-01fe-41ed-ab7e-c8d88ad58719/sold
 
-- **PSA 10**: 10 sales, newest 2026-12-04 at $10,100
-- **PSA 9**: 5 sales, newest 2026-12-10 at $2,500
-- **PSA 8**: 1 sale, newest 2026-10-07 at $1,995
-- **PSA 7**: 3 sales, newest 2026-11-15 at $832
-- **PSA 1**: 1 sale, newest 2026-10-07 at $450
-- **CGC 8**: 1 sale, newest 2026-11-13 at $665
+- **PSA 10**: 15 sales, newest 2026-12-04 at $10,100
+- **PSA 9**: 14 sales, newest 2026-12-10 at $2,500
+- **PSA 8**: 11 sales, newest 2026-10-07 at $1,995
+- **PSA 7**: 10 sales, newest 2026-11-15 at $832
+- **PSA 6**: 5 sales, newest 2026-09-02 at $405
+- **PSA 5**: 1 sale, newest 2025-09-22 at $294
+- **PSA 4**: 3 sales, newest 2026-07-23 at $222
+- **PSA 1**: 5 sales, newest 2026-10-07 at $450
+- **CGC 9.5**: 1 sale, newest 2024-07-11 at $400
+- **CGC 8.5**: 2 sales, newest 2025-11-09 at $305
+- **CGC 8**: 3 sales, newest 2026-11-13 at $665
+- **CGC 5**: 2 sales, newest 2026-01-17 at $235
 - **CGC 6.5**: 2 sales, newest 2026-11-02 at $375
+- **CGC 7.5**: 1 sale, newest 2024-04-13 at $86
 
 ## 2012 Pokémon Black and White Plasma Gale Promo Japanese Promos Skarmory #177BWP
 `skarmory-japanese-plasma-gale-promo-177` · checked 2026-12-20 · https://alt.xyz/itm/6741e2dc-e056-4610-b74b-ff8f614b25fb/sold
@@ -80517,18 +80611,33 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-12-13 at $65
 
 ## 2012 Pokémon Black and White Promo Holo Rayquaza Ex #BW47
-`rayquaza-ex-promo-holo-bw47` · checked 2026-12-20 · https://alt.xyz/itm/dab9b07d-5d34-4b4c-a28d-f5d674805029/sold
+`rayquaza-ex-promo-holo-bw47` · checked 2026-12-21 · https://alt.xyz/itm/dab9b07d-5d34-4b4c-a28d-f5d674805029/sold, https://alt.xyz/itm/f58e7e23-44bc-4907-a1ef-10cbbc6b1475/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-29 at $40,500
-- **PSA 9**: 3 sales, newest 2026-11-29 at $990
-- **PSA 7**: 9 sales, newest 2026-11-22 at $115
-- **PSA 6**: 2 sales, newest 2026-10-25 at $123
-- **PSA 1**: 1 sale, newest 2026-10-25 at $113
-- **CGC 9**: 1 sale, newest 2026-11-19 at $600
-- **CGC 8.5**: 1 sale, newest 2026-10-05 at $428
-- **CGC 8**: 2 sales, newest 2026-12-14 at $75
+- **PSA 10**: 4 sales, newest 2026-10-29 at $40,500
+- **PSA 9**: 14 sales, newest 2026-11-29 at $990
+- **PSA 8**: 16 sales, newest 2026-08-03 at $183
+- **PSA 7**: 15 sales, newest 2026-11-22 at $115
+- **PSA 6**: 11 sales, newest 2026-10-25 at $123
+- **PSA 5**: 3 sales, newest 2026-10-23 at $49
+- **PSA 4**: 2 sales, newest 2026-08-10 at $30
+- **PSA 3**: 2 sales, newest 2026-05-15 at $50
+- **PSA 2**: 1 sale, newest 2026-12-15 at $20
+- **PSA 1**: 3 sales, newest 2026-10-25 at $113
+- **CGC 9.5**: 1 sale, newest 2025-09-13 at $95
+- **CGC 9**: 3 sales, newest 2026-11-19 at $600
+- **CGC 8.5**: 7 sales, newest 2026-10-05 at $428
+- **CGC 8**: 5 sales, newest 2026-12-14 at $75
+- **CGC 7**: 2 sales, newest 2026-11-03 at $46
+- **BGS 9**: 1 sale, newest 2023-07-26 at $45
 - **BGS 7.5**: 1 sale, newest 2026-11-04 at $168
-- **CGC 7.5**: 1 sale, newest 2026-10-01 at $75
+- **CGC 3**: 2 sales, newest 2026-09-03 at $23
+- **CGC 4**: 1 sale, newest 2026-11-01 at $26
+- **CGC 4.5**: 1 sale, newest 2026-10-04 at $20
+- **CGC 5.5**: 3 sales, newest 2025-10-04 at $15
+- **CGC 6**: 1 sale, newest 2026-06-15 at $26
+- **CGC 6.5**: 3 sales, newest 2025-11-21 at $14
+- **CGC 7.5**: 3 sales, newest 2026-10-01 at $75
+- **CGC Authentic**: 2 sales, newest 2026-10-21 at $39
 
 ## 2012 Pokémon Black and White Promo Japanese Classroom Prize Raichu #152BWP
 `raichu-japanese-promo-152` · checked 2026-12-20 · https://alt.xyz/itm/f5269d89-66db-4f9a-ab50-0d76b35eeb86/sold
@@ -81328,10 +81437,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-10-03 at $60
 
 ## 2012 Pokémon Japanese Black & White Promo Corocoro Ichiban! Snorlax #207
-`snorlax-japanese-promo-207` · checked 2026-12-20 · https://alt.xyz/itm/16cac455-f768-4f1f-af15-29c056549535/sold
+`snorlax-japanese-promo-207` · checked 2026-12-21 · https://alt.xyz/itm/16cac455-f768-4f1f-af15-29c056549535/sold, https://alt.xyz/itm/0983fe57-1ab8-4e2e-bd39-bf99fc204890/sold
 
 - **PSA 10**: 2 sales, newest 2026-10-25 at $28,200
+- **PSA 9**: 1 sale, newest 2026-09-02 at $3,300
+- **PSA 7**: 1 sale, newest 2026-08-01 at $250
+- **PSA 5**: 1 sale, newest 2024-09-21 at $38
+- **PSA 4**: 2 sales, newest 2026-08-08 at $100
 - **PSA 1**: 1 sale, newest 2026-12-15 at $126
+- **CGC 8.5**: 1 sale, newest 2025-10-02 at $46
+- **CGC 3.5**: 1 sale, newest 2025-03-23 at $19
 
 ## 2012 Pokémon Japanese Black & White Promo Gym Challenge Charmander #165
 `charmander-japanese-promo-165` · checked 2026-12-20 · https://alt.xyz/itm/5ec7dc76-12a0-49d8-b000-bc66b0b7e8f1/sold
