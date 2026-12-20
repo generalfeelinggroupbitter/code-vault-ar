@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 419668 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 419796 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -80361,11 +80361,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 2 sales, newest 2026-11-07 at $55
 
 ## 2012 Pokémon Black and White Dragons Exalted Ho-Oh Ex #22
-`ho-oh-ex-dragons-exalted-22` · checked 2026-12-20 · https://alt.xyz/itm/7c17b0af-38a0-48e2-b490-37c99ad74e60/sold
+`ho-oh-ex-dragons-exalted-22` · checked 2026-12-21 · https://alt.xyz/itm/7c17b0af-38a0-48e2-b490-37c99ad74e60/sold, https://alt.xyz/itm/586b5dbd-08a6-4c6d-9b3f-a030ae2a5362/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-04 at $1,769
-- **PSA 9**: 4 sales, newest 2026-10-31 at $375
-- **PSA 8.5**: 1 sale, newest 2026-10-12 at $120
+- **PSA 10**: 16 sales, newest 2026-11-04 at $1,769
+- **PSA 9**: 15 sales, newest 2026-10-31 at $375
+- **PSA 8**: 16 sales, newest 2026-09-29 at $28
+- **PSA 7**: 16 sales, newest 2026-11-14 at $35
+- **PSA 6**: 15 sales, newest 2026-12-17 at $29
+- **PSA 5**: 3 sales, newest 2026-05-07 at $15
+- **PSA 4**: 1 sale, newest 2025-10-19 at $8
+- **PSA 1**: 5 sales, newest 2026-11-04 at $49
+- **CGC 10**: 1 sale, newest 2026-03-12 at $26
+- **CGC 9**: 5 sales, newest 2026-11-29 at $20
+- **CGC 8.5**: 1 sale, newest 2025-10-01 at $18
+- **CGC 8**: 2 sales, newest 2026-02-01 at $14
+- **CGC 7**: 2 sales, newest 2026-05-31 at $5
+- **BGS 9.5**: 2 sales, newest 2023-11-19 at $30
+- **BGS 9**: 1 sale, newest 2022-06-05 at $21
+- **BGS 7.5**: 1 sale, newest 2022-06-20 at $15
+- **CGC 7.5**: 1 sale, newest 2026-05-26 at $11
+- **CGC Authentic**: 2 sales, newest 2026-12-02 at $15
+- **PSA 8.5**: 2 sales, newest 2026-10-12 at $120
 
 ## 2012 Pokémon Black and White Dragons Exalted Holo Garchomp #90
 `garchomp-dragons-exalted-holo-90` · checked 2026-12-21 · https://alt.xyz/itm/2ce8addc-31cf-4bca-9c27-32871e410055/sold, https://alt.xyz/itm/94c41f95-193e-46ae-959f-339351526308/sold
@@ -80964,13 +80980,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-11-27 at $95
 
 ## 2012 Pokémon Black and White Plasma Gale Japanese Lugia Ex #59
-`lugia-ex-japanese-plasma-gale-59` · checked 2026-12-20 · https://alt.xyz/itm/78a9cf45-ef18-4654-a43f-db0c1cab694f/sold
+`lugia-ex-japanese-plasma-gale-59` · checked 2026-12-21 · https://alt.xyz/itm/78a9cf45-ef18-4654-a43f-db0c1cab694f/sold, https://alt.xyz/itm/47520dff-12e2-49eb-bac2-0034cec34ed2/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-05 at $764
-- **PSA 9**: 1 sale, newest 2026-10-19 at $317
-- **PSA 8**: 1 sale, newest 2026-11-15 at $203
-- **CGC 10**: 1 sale, newest 2026-11-27 at $261
+- **PSA 10**: 16 sales, newest 2026-11-05 at $764
+- **PSA 9**: 10 sales, newest 2026-10-19 at $317
+- **PSA 8**: 2 sales, newest 2026-11-15 at $203
+- **PSA 7**: 3 sales, newest 2026-02-09 at $19
+- **CGC 10**: 3 sales, newest 2026-11-27 at $261
+- **CGC 8**: 1 sale, newest 2025-07-17 at $22
 - **BGS 9.5**: 1 sale, newest 2026-11-09 at $550
+- **CGC Pristine 10**: 2 sales, newest 2026-05-12 at $288
 
 ## 2012 Pokémon Black and White Plasma Gale Japanese Lugia Ex #74
 `lugia-ex-japanese-plasma-gale-74` · checked 2026-12-21 · https://alt.xyz/itm/2223985e-c1c3-4ef0-b7fc-7843d076b5fc/sold, https://alt.xyz/itm/c3725554-01fe-41ed-ab7e-c8d88ad58719/sold

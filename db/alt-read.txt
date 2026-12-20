@@ -10990,3 +10990,5 @@ giratina-ex-japanese-dragon-blast-1st-edition-53 | ONEREAD-DONE | 2026-12-21 | r
 reshiram-ex-japanese-promo-158 | ONEREAD-DONE | 2026-12-21 | replaced 11 sales (last 12 months + Alt's span per grade) with 81 from Alt; pop 28 grades
 snorlax-japanese-plasma-gale-1st-edition-55 | ONEREAD-DONE | 2026-12-21 | replaced 14 sales (last 12 months + Alt's span per grade) with 67 from Alt; pop 22 grades
 heatran-ex-japanese-spiral-force-52 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 14 from Alt; pop 17 grades
+ho-oh-ex-dragons-exalted-22 | ONEREAD-DONE | 2026-12-21 | replaced 9 sales (last 12 months + Alt's span per grade) with 107 from Alt; pop 33 grades
+lugia-ex-japanese-plasma-gale-59 | ONEREAD-DONE | 2026-12-21 | replaced 8 sales (last 12 months + Alt's span per grade) with 38 from Alt; pop 13 grades
