@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 405740 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 405812 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -74043,10 +74043,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 2 sales, newest 2026-11-27 at $121
 
 ## 2011 Black & White Promos Japanese 15th Anniversary Premium Set Reshiram #55
-`reshiram-japanese-promo-55` · checked 2026-12-20 · https://alt.xyz/itm/c3d2c79f-5541-4055-8ee0-ada03783e53b/sold
+`reshiram-japanese-promo-55` · checked 2026-12-20 · https://alt.xyz/itm/c3d2c79f-5541-4055-8ee0-ada03783e53b/sold, https://alt.xyz/itm/436272e3-6239-4759-a2c1-220cdf591ec7/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-25 at $9,000
-- **PSA 9**: 1 sale, newest 2026-09-27 at $3,240
+- **PSA 10**: 16 sales, newest 2026-12-10 at $11,460
+- **PSA 9**: 3 sales, newest 2026-09-27 at $3,240
+- **CGC 10**: 2 sales, newest 2025-05-18 at $2,190
+- **BGS 10**: 1 sale, newest 2026-06-04 at $10,140
+- **BGS 9.5**: 3 sales, newest 2026-07-06 at $3,550
+- **BGS 9**: 1 sale, newest 2025-05-26 at $3,700
 
 ## 2011 Black & White Promos Japanese Battle Gift Set: Thundurus Vs Tornadus Landorus #112
 `landorus-japanese-promo-112` · checked 2026-12-20 · https://alt.xyz/itm/d8d25f3e-a159-4672-b9c6-d698d02b9029/sold
@@ -74827,13 +74831,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 2 sales, newest 2026-11-22 at $98
 
 ## 2011 Pokémon Black and White Holo Krookodile #65
-`krookodile-holo-65` · checked 2026-12-20 · https://alt.xyz/itm/43741d76-f858-45db-ace4-70b715acd046/sold
+`krookodile-holo-65` · checked 2026-12-20 · https://alt.xyz/itm/43741d76-f858-45db-ace4-70b715acd046/sold, https://alt.xyz/itm/c44ce931-ad95-4fd8-b6fe-81985b57fe01/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-15 at $7,500
-- **PSA 9**: 2 sales, newest 2026-10-13 at $199
-- **PSA 8**: 1 sale, newest 2026-11-22 at $98
-- **CGC 9**: 1 sale, newest 2026-10-05 at $60
-- **BGS 9.5**: 1 sale, newest 2026-12-11 at $620
+- **PSA 10**: 13 sales, newest 2026-11-15 at $7,500
+- **PSA 9**: 16 sales, newest 2026-10-13 at $199
+- **PSA 8**: 13 sales, newest 2026-11-22 at $98
+- **PSA 7**: 4 sales, newest 2026-04-04 at $15
+- **CGC 10**: 1 sale, newest 2026-01-08 at $35
+- **CGC 9.5**: 1 sale, newest 2026-11-08 at $37
+- **CGC 9**: 2 sales, newest 2026-10-05 at $60
+- **CGC 8**: 1 sale, newest 2026-04-26 at $10
+- **BGS 9.5**: 2 sales, newest 2026-12-11 at $620
+- **BGS 9**: 1 sale, newest 2025-04-21 at $22
+- **CGC 5.5**: 1 sale, newest 2026-01-04 at $8
+- **CGC Authentic**: 1 sale, newest 2026-08-05 at $7
 
 ## 2011 Pokémon Black and White Holo Pikachu #115
 `pikachu-holo-115` · checked 2026-12-20 · https://alt.xyz/itm/00b5eef6-7e91-431a-a3c8-aabb94b65d7f/sold, https://alt.xyz/itm/9e8a4cd0-8ad8-461c-b97e-2b925f020506/sold
