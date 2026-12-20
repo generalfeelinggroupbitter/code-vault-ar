@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 420502 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 420519 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -79144,11 +79144,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-04-12 at $7
 
 ## 2012 Pokémon Black & White Dragons Exalted Gyarados #24
-`gyarados-dragons-exalted-24` · checked 2026-12-20 · https://alt.xyz/itm/c3013fcb-ef67-4803-915d-86672cbdddf7/sold, https://alt.xyz/itm/00910cb5-a12a-4096-bb3a-1f4212ad5e8d/sold
+`gyarados-dragons-exalted-24` · checked 2026-12-21 · https://alt.xyz/itm/c3013fcb-ef67-4803-915d-86672cbdddf7/sold, https://alt.xyz/itm/00910cb5-a12a-4096-bb3a-1f4212ad5e8d/sold, https://alt.xyz/itm/cba726b0-2f71-410d-b228-b1b80878bc37/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-25 at $1,710
-- **PSA 9**: 2 sales, newest 2026-10-08 at $650
-- **PSA 8**: 2 sales, newest 2026-11-03 at $185
+- **PSA 10**: 3 sales, newest 2026-10-25 at $1,710
+- **PSA 9**: 6 sales, newest 2025-12-11 at $56
+- **PSA 8**: 8 sales, newest 2026-06-13 at $25
+- **PSA 7**: 2 sales, newest 2026-02-05 at $7
+- **CGC 9.5**: 1 sale, newest 2026-09-11 at $27
+- **CGC 8**: 1 sale, newest 2026-12-06 at $11
+- **CGC Authentic**: 1 sale, newest 2026-04-12 at $7
 
 ## 2012 Pokémon Black & White Dragons Exalted Hydreigon #97
 `hydreigon-dragons-exalted-97` · checked 2026-12-20 · https://alt.xyz/itm/7a330685-6d96-47e4-97ca-1f0e9f5a53bb/sold
