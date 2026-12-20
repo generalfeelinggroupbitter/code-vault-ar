@@ -10676,3 +10676,5 @@ chandelure-japanese-hail-blizzard-1st-edition-57 | ONEREAD-DONE | 2026-12-20 | r
 eevee-call-of-legends-56 | ONEREAD-DONE | 2026-12-20 | replaced 3 sales (last 12 months + Alt's span per grade) with 44 from Alt; pop 26 grades
 zekrom-japanese-promo-111 | ONEREAD-DONE | 2026-12-20 | replaced 3 sales (last 12 months + Alt's span per grade) with 28 from Alt; pop 14 grades
 gengar-italian-triumphant-94 | ONEREAD-DONE | 2026-12-20 | replaced 3 sales (last 12 months + Alt's span per grade) with 6 from Alt; pop 21 grades
+zoroark-japanese-psycho-drive-1st-edition-56 | ONEREAD-DONE | 2026-12-20 | replaced 17 sales (last 12 months + Alt's span per grade) with 50 from Alt; pop 24 grades
+lugia-call-of-legends-shiny-german-sl7 | ONEREAD-DONE | 2026-12-20 | replaced 2 sales (last 12 months + Alt's span per grade) with 3 from Alt; pop 16 grades

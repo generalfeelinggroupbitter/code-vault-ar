@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 408701 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 408735 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -74246,8 +74246,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 2 sales, newest 2026-11-29 at $256
 
 ## 2011 Call of Legends Shiny German Lugia #SL7
-`lugia-call-of-legends-shiny-german-sl7` · checked 2026-12-20 · https://alt.xyz/itm/f02038b6-e782-4f6c-9bc7-c77ad3d5062f/sold
+`lugia-call-of-legends-shiny-german-sl7` · checked 2026-12-20 · https://alt.xyz/itm/f02038b6-e782-4f6c-9bc7-c77ad3d5062f/sold, https://alt.xyz/itm/79a8cb16-bf23-48d6-98c9-1b393a1c7551/sold
 
+- **BGS 8.5**: 1 sale, newest 2025-12-07 at $1,168
 - **CGC 7.5**: 2 sales, newest 2026-12-13 at $1,300
 
 ## 2011 Call of Legends Shiny German Rayquaza #SL10
@@ -77517,13 +77518,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-10-17 at $125
 
 ## 2011 Pokémon Psycho Drive 1st Edition Japanese Zoroark #56
-`zoroark-japanese-psycho-drive-1st-edition-56` · checked 2026-12-20 · https://alt.xyz/itm/f5669404-163a-46af-8aca-5d1497bcc433/sold
+`zoroark-japanese-psycho-drive-1st-edition-56` · checked 2026-12-20 · https://alt.xyz/itm/f5669404-163a-46af-8aca-5d1497bcc433/sold, https://alt.xyz/itm/0626e116-8009-4ada-86bf-4b934938af88/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-17 at $1,212
-- **PSA 9**: 5 sales, newest 2026-12-19 at $390
-- **PSA 8**: 3 sales, newest 2026-12-11 at $270
-- **PSA 6**: 1 sale, newest 2026-10-18 at $150
+- **PSA 10**: 16 sales, newest 2026-12-17 at $1,212
+- **PSA 9**: 14 sales, newest 2026-12-19 at $390
+- **PSA 8**: 7 sales, newest 2026-12-11 at $270
+- **PSA 7**: 1 sale, newest 2026-06-11 at $296
+- **PSA 6**: 6 sales, newest 2026-10-18 at $150
+- **PSA 5**: 1 sale, newest 2026-01-24 at $88
 - **PSA 3**: 1 sale, newest 2026-09-28 at $100
+- **PSA 2**: 2 sales, newest 2024-03-12 at $34
+- **CGC 8**: 1 sale, newest 2026-09-18 at $150
 - **CGC 4**: 1 sale, newest 2026-11-01 at $62
 
 ## 2011 Pokémon Psycho Drive Japanese 1st Edition Holo Articuno #14
