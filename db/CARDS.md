@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 419263 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 419307 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -79642,10 +79642,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2025-12-01 at $46
 
 ## 2012 Pokémon Black and White Cold Flare Japanese Celebi Ex #60
-`celebi-ex-japanese-cold-flare-60` · checked 2026-12-20 · https://alt.xyz/itm/3c0f383d-dd6e-4d88-b4e0-34473c6f70f7/sold
+`celebi-ex-japanese-cold-flare-60` · checked 2026-12-21 · https://alt.xyz/itm/3c0f383d-dd6e-4d88-b4e0-34473c6f70f7/sold, https://alt.xyz/itm/97e60fb7-3c79-45f2-a891-a21cfc0a3110/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-16 at $1,225
-- **PSA 9**: 3 sales, newest 2026-10-19 at $318
+- **PSA 10**: 16 sales, newest 2026-12-16 at $1,225
+- **PSA 9**: 13 sales, newest 2026-10-19 at $318
+- **PSA 8**: 4 sales, newest 2025-02-11 at $40
+- **PSA 7**: 2 sales, newest 2026-09-17 at $141
+- **PSA 6**: 1 sale, newest 2026-07-24 at $120
+- **PSA 5**: 1 sale, newest 2026-06-14 at $100
+- **CGC 8.5**: 1 sale, newest 2026-03-08 at $70
+- **BGS 9.5**: 1 sale, newest 2026-03-31 at $426
+- **CGC 4.5**: 1 sale, newest 2024-07-07 at $11
+- **CGC 6**: 1 sale, newest 2023-09-25 at $18
+- **CGC 6.5**: 1 sale, newest 2024-01-23 at $12
+- **CGC 7.5**: 1 sale, newest 2026-03-15 at $95
 
 ## 2012 Pokémon Black and White Cold Flare Japanese Cold Rare White Kyurem Ex #062
 `white-kyurem-ex-japanese-cold-flare-62` · checked 2026-12-20 · https://alt.xyz/itm/7d6f4ec5-cdb8-4542-bec7-46b9b1cc4c3b/sold
@@ -80803,10 +80813,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-12-17 at $330
 
 ## 2012 Pokémon Black and White Next Destinies Reverse Holo Moltres #14
-`moltres-next-destinies-reverse-holo-14` · checked 2026-12-20 · https://alt.xyz/itm/3c27a560-a939-47b7-95c4-3c2ee85a89a6/sold
+`moltres-next-destinies-reverse-holo-14` · checked 2026-12-21 · https://alt.xyz/itm/3c27a560-a939-47b7-95c4-3c2ee85a89a6/sold, https://alt.xyz/itm/664b365c-fcc1-4a95-b39c-e60656067e3d/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-29 at $3,290
-- **PSA 9**: 1 sale, newest 2026-10-04 at $74
+- **PSA 10**: 3 sales, newest 2026-11-29 at $3,290
+- **PSA 9**: 6 sales, newest 2026-10-04 at $74
+- **PSA 8**: 1 sale, newest 2024-03-16 at $8
+- **PSA 7**: 1 sale, newest 2021-12-26 at $10
+- **CGC 9**: 2 sales, newest 2026-09-17 at $35
+- **CGC 8.5**: 1 sale, newest 2024-08-11 at $10
 
 ## 2012 Pokémon Black and White Next Destinies Reverse Holo Pikachu #39
 `pikachu-next-destinies-reverse-holo-39` · checked 2026-12-20 · https://alt.xyz/itm/92102f4b-dadf-4345-96f9-abd30f242bef/sold
