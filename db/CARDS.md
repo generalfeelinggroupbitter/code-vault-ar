@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 410029 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 410057 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -77327,11 +77327,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 2 sales, newest 2026-09-20 at $19
 
 ## 2011 Pokémon Hail Blizzard 1st Edition Japanese Raichu #24
-`raichu-japanese-hail-blizzard-1st-edition-24` · checked 2026-12-20 · https://alt.xyz/itm/5b7838a6-711b-4117-a085-6b30aae5b115/sold
+`raichu-japanese-hail-blizzard-1st-edition-24` · checked 2026-12-20 · https://alt.xyz/itm/5b7838a6-711b-4117-a085-6b30aae5b115/sold, https://alt.xyz/itm/d5fca5e3-94b7-4834-836b-d9115a632a40/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-01 at $600
-- **PSA 9**: 1 sale, newest 2026-11-17 at $69
+- **PSA 10**: 12 sales, newest 2026-10-01 at $600
+- **PSA 9**: 12 sales, newest 2026-11-17 at $69
+- **PSA 5**: 1 sale, newest 2025-10-09 at $15
+- **PSA 3**: 1 sale, newest 2026-09-20 at $11
 - **CGC 9.5**: 1 sale, newest 2026-09-22 at $80
+- **CGC Authentic**: 2 sales, newest 2026-09-20 at $13
 
 ## 2011 Pokémon Hail Blizzard Japanese 1st Edition Groudon Ex #054
 `groudon-ex-japanese-hail-blizzard-1st-edition-54` · checked 2026-12-20 · https://alt.xyz/itm/2f58acfe-ea5a-4a0d-bfb9-84312e3b5430/sold, https://alt.xyz/itm/80914f33-db6d-47cc-8fbb-0d19bd03d58b/sold
@@ -77665,11 +77668,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-10-14 at $80
 
 ## 2011 Pokémon Japanese Black & White Red Collection Full Art/Terrakion #68
-`full-art-terrakion-japanese-red-collection-68` · checked 2026-12-20 · https://alt.xyz/itm/2c8795ba-af0d-4674-a886-5b2a7128332a/sold
+`full-art-terrakion-japanese-red-collection-68` · checked 2026-12-20 · https://alt.xyz/itm/2c8795ba-af0d-4674-a886-5b2a7128332a/sold, https://alt.xyz/itm/10e18f2e-7bae-452f-a9a9-e136ba425c8e/sold
 
 - **PSA 10**: 1 sale, newest 2026-11-28 at $600
+- **PSA 9**: 1 sale, newest 2024-06-02 at $33
 - **PSA 8**: 1 sale, newest 2026-10-30 at $123
 - **CGC 9**: 1 sale, newest 2026-10-30 at $70
+- **CGC 5.5**: 1 sale, newest 2024-03-03 at $11
 
 ## 2011 Pokémon Japanese Black and White Red Collection 1st Edition Holo Victini #9
 `victini-japanese-red-collection-1st-edition-holo-9` · checked 2026-12-20 · https://alt.xyz/itm/8ddda7a4-760b-4479-8ae9-fc07021159ba/sold
