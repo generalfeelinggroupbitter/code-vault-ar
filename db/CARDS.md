@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 422432 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 422521 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -81757,11 +81757,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-08-29 at $250
 
 ## 2012 Pokémon Bw Dragon Blast Japanese 1st Edition Mew Ex #22
-`mew-ex-japanese-dragon-blast-1st-edition-22` · checked 2026-12-20 · https://alt.xyz/itm/a1c3605c-4554-48e0-bfbe-bc78754987c4/sold
+`mew-ex-japanese-dragon-blast-1st-edition-22` · checked 2026-12-21 · https://alt.xyz/itm/a1c3605c-4554-48e0-bfbe-bc78754987c4/sold, https://alt.xyz/itm/726acfb7-d499-4d9c-85b9-68ee8ad12d8e/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-13 at $550
-- **PSA 9**: 3 sales, newest 2026-11-29 at $100
-- **PSA 8**: 2 sales, newest 2026-12-09 at $114
+- **PSA 10**: 15 sales, newest 2026-12-13 at $550
+- **PSA 9**: 15 sales, newest 2026-11-29 at $100
+- **PSA 8**: 11 sales, newest 2026-12-09 at $114
+- **PSA 7**: 5 sales, newest 2026-08-22 at $86
+- **PSA 6**: 2 sales, newest 2026-09-20 at $44
+- **PSA 5**: 1 sale, newest 2023-10-06 at $18
+- **PSA 3**: 1 sale, newest 2026-11-10 at $35
+- **PSA 1**: 1 sale, newest 2026-10-25 at $34
+- **CGC 10**: 10 sales, newest 2026-05-06 at $213
+- **CGC 9.5**: 1 sale, newest 2025-08-08 at $41
+- **CGC 9**: 4 sales, newest 2026-07-03 at $49
+- **CGC 8**: 1 sale, newest 2026-11-27 at $43
+- **BGS 9**: 1 sale, newest 2024-05-13 at $30
+- **CGC 7.5**: 1 sale, newest 2024-10-15 at $19
+- **CGC Pristine 10**: 4 sales, newest 2026-03-06 at $375
 
 ## 2012 Pokémon Bw Everyone's Exciting Battle Japanese Cobalion #040
 `cobalion-japanese-everyones-exciting-battle-40` · checked 2026-12-20 · https://alt.xyz/itm/1a71c548-2833-4e0c-9743-77e44dda7544/sold
@@ -81891,11 +81903,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-21 at $125
 
 ## 2012 Pokémon Cold Flare 1st Edition Japanese Terrakion #64
-`terrakion-japanese-cold-flare-1st-edition-64` · checked 2026-12-20 · https://alt.xyz/itm/f59e71db-5c24-4ecb-ab7b-64ecc2180d2b/sold
+`terrakion-japanese-cold-flare-1st-edition-64` · checked 2026-12-21 · https://alt.xyz/itm/f59e71db-5c24-4ecb-ab7b-64ecc2180d2b/sold, https://alt.xyz/itm/2bd2d5c2-624b-44bc-9f6b-b35c4a9d27d1/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-08 at $635
-- **PSA 9**: 1 sale, newest 2026-12-06 at $384
+- **PSA 10**: 15 sales, newest 2026-11-08 at $635
+- **PSA 9**: 10 sales, newest 2026-12-06 at $384
+- **PSA 8**: 3 sales, newest 2025-06-24 at $93
+- **PSA 7**: 2 sales, newest 2026-08-17 at $140
+- **PSA 6**: 1 sale, newest 2023-09-24 at $34
 - **CGC 10**: 1 sale, newest 2026-12-13 at $300
+- **CGC 9**: 1 sale, newest 2024-05-03 at $105
 - **CGC 4**: 1 sale, newest 2026-11-01 at $52
 
 ## 2012 Pokémon Cold Flare 1st Edition Japanese White Kyurem Ex #41
