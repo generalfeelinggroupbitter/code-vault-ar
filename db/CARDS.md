@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 422101 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 422172 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -82579,10 +82579,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-12-14 at $51
 
 ## 2012 Pokémon Plasma Gale 1st Edition Japanese Lucario #43
-`lucario-japanese-plasma-gale-1st-edition-43` · checked 2026-12-20 · https://alt.xyz/itm/c00c0f5c-35ea-464d-a3b4-d2a72752afe0/sold
+`lucario-japanese-plasma-gale-1st-edition-43` · checked 2026-12-21 · https://alt.xyz/itm/c00c0f5c-35ea-464d-a3b4-d2a72752afe0/sold, https://alt.xyz/itm/e8d394c9-0a68-4af9-ada3-e817f62bec73/sold
 
-- **PSA 10**: 6 sales, newest 2026-11-21 at $443
-- **PSA 9**: 2 sales, newest 2026-11-03 at $136
+- **PSA 10**: 16 sales, newest 2026-11-21 at $443
+- **PSA 9**: 10 sales, newest 2026-11-03 at $136
+- **PSA 8**: 2 sales, newest 2026-06-21 at $14
+- **CGC 10**: 1 sale, newest 2026-04-22 at $54
+- **CGC 9**: 4 sales, newest 2026-11-03 at $25
+- **CGC Pristine 10**: 3 sales, newest 2026-10-20 at $300
 
 ## 2012 Pokémon Plasma Gale 1st Edition Japanese Lugia Ex #59
 `lugia-ex-japanese-plasma-gale-1st-edition-59` · checked 2026-12-21 · https://alt.xyz/itm/2d4157a1-575e-4e2d-b63c-216086f83998/sold, https://alt.xyz/itm/a17cd196-2116-487a-8d7d-4d6394e1883d/sold
@@ -82758,14 +82762,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1**: 1 sale, newest 2026-10-25 at $51
 
 ## 2012 Pokémon Spiral Force 1st Edition Japanese Glaceon #12
-`glaceon-japanese-spiral-force-1st-edition-12` · checked 2026-12-20 · https://alt.xyz/itm/3271e7a2-2866-48fb-9e27-9e436a763e20/sold
+`glaceon-japanese-spiral-force-1st-edition-12` · checked 2026-12-21 · https://alt.xyz/itm/3271e7a2-2866-48fb-9e27-9e436a763e20/sold, https://alt.xyz/itm/2d3a8e2e-17bd-4648-a3d5-51bb0411328e/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-03 at $543
-- **PSA 9**: 3 sales, newest 2026-10-25 at $125
-- **PSA 8**: 1 sale, newest 2026-10-22 at $67
-- **CGC 10**: 1 sale, newest 2026-10-14 at $165
+- **PSA 10**: 14 sales, newest 2026-12-03 at $543
+- **PSA 9**: 15 sales, newest 2026-10-25 at $125
+- **PSA 8**: 5 sales, newest 2026-10-22 at $67
+- **PSA 7**: 1 sale, newest 2023-08-13 at $10
+- **PSA 5**: 1 sale, newest 2026-05-01 at $14
+- **CGC 10**: 5 sales, newest 2026-10-14 at $165
 - **CGC 9.5**: 2 sales, newest 2026-11-07 at $50
-- **BGS 8.5**: 1 sale, newest 2026-10-22 at $69
+- **CGC 9**: 1 sale, newest 2026-01-02 at $31
+- **CGC 8.5**: 1 sale, newest 2024-11-15 at $20
+- **CGC 8**: 2 sales, newest 2025-10-19 at $14
+- **BGS 8.5**: 2 sales, newest 2026-10-22 at $69
+- **BGS 6**: 1 sale, newest 2024-07-28 at $8
+- **CGC 7.5**: 4 sales, newest 2026-11-22 at $13
+- **CGC Pristine 10**: 4 sales, newest 2026-12-03 at $375
 
 ## 2012 Pokémon Spiral Force 1st Edition Japanese Heatran Ex #52
 `heatran-ex-japanese-spiral-force-1st-edition-52` · checked 2026-12-21 · https://alt.xyz/itm/46a4b871-2b25-4778-a752-50d45cd69948/sold, https://alt.xyz/itm/ec23cc71-fb83-467f-a455-fd559b6bc7cb/sold
