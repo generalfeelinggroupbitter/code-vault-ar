@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 412160 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 412187 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -77592,10 +77592,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 5 sales, newest 2025-06-07 at $26
 
 ## 2011 Pokémon German Heartgold & Soulsilver Triumphant Celebi #92
-`celebi-german-triumphant-92` · checked 2026-12-20 · https://alt.xyz/itm/f3d264c5-2504-4c49-9921-1f3416ee9271/sold
+`celebi-german-triumphant-92` · checked 2026-12-21 · https://alt.xyz/itm/f3d264c5-2504-4c49-9921-1f3416ee9271/sold, https://alt.xyz/itm/cc481e7d-9eb6-4877-bfc9-6a5e2c26cfdd/sold
 
-- **PSA 7**: 1 sale, newest 2026-11-19 at $162
-- **BGS 8.5**: 1 sale, newest 2026-11-02 at $213
+- **PSA 9**: 4 sales, newest 2026-09-13 at $462
+- **PSA 8**: 1 sale, newest 2026-08-09 at $289
+- **PSA 7**: 2 sales, newest 2026-11-19 at $162
+- **CGC 8**: 1 sale, newest 2026-08-30 at $156
+- **BGS 9**: 2 sales, newest 2025-10-05 at $132
+- **BGS 8.5**: 2 sales, newest 2026-11-02 at $213
 
 ## 2011 Pokémon German Heartgold & Soulsilver Triumphant Yanmega-Holo #98
 `yanmega-holo-german-triumphant-holo-98` · checked 2026-12-20 · https://alt.xyz/itm/6e391a2c-de7c-43d8-a1b2-e126a28536fe/sold, https://alt.xyz/itm/7cbb6f2b-b62c-4e96-b9e5-eebe1f683b65/sold
@@ -78004,9 +78008,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1**: 1 sale, newest 2026-11-11 at $31
 
 ## 2011 Pokémon Japanese Black & White Psycho Drive Moltres #9
-`moltres-japanese-psycho-drive-9` · checked 2026-12-20 · https://alt.xyz/itm/0cc5d3c3-e8e6-472c-904d-7688b4807eec/sold
+`moltres-japanese-psycho-drive-9` · checked 2026-12-21 · https://alt.xyz/itm/0cc5d3c3-e8e6-472c-904d-7688b4807eec/sold, https://alt.xyz/itm/92df1f77-35ae-4224-bdc4-2536fd2b67e2/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-19 at $209
+- **PSA 10**: 7 sales, newest 2026-11-19 at $209
+- **PSA 9**: 10 sales, newest 2026-04-12 at $14
+- **PSA 8**: 2 sales, newest 2026-02-01 at $16
 
 ## 2011 Pokémon Japanese Black & White Red Collection 1st Edition Haxorus #58
 `haxorus-japanese-red-collection-1st-edition-58` · checked 2026-12-20 · https://alt.xyz/itm/200c03da-0749-470d-8f0f-47cff08ceb2c/sold
