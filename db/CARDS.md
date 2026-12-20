@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 423771 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 423840 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -81570,11 +81570,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 1.5**: 2 sales, newest 2026-05-30 at $40
 
 ## 2012 Pokémon Black and White Promo Japanese Spring Autumn Battle Carnival Holo Palace Belt #153
-`palace-belt-japanese-promo-holo-153` · checked 2026-12-20 · https://alt.xyz/itm/9b986bfb-3a4e-4e40-9890-43de939c5ba1/sold
+`palace-belt-japanese-promo-holo-153` · checked 2026-12-21 · https://alt.xyz/itm/9b986bfb-3a4e-4e40-9890-43de939c5ba1/sold, https://alt.xyz/itm/43f1f9b6-0ac1-49bb-a6d2-0b332d49ea9d/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-14 at $480
-- **PSA 8**: 1 sale, newest 2026-10-18 at $108
+- **PSA 10**: 16 sales, newest 2026-12-14 at $480
+- **PSA 9**: 16 sales, newest 2026-09-10 at $148
+- **PSA 8**: 11 sales, newest 2026-10-18 at $108
+- **PSA 7**: 2 sales, newest 2025-12-13 at $18
+- **PSA 6**: 5 sales, newest 2025-09-23 at $120
+- **PSA 5**: 1 sale, newest 2026-10-04 at $29
 - **CGC 10**: 1 sale, newest 2026-10-01 at $250
+- **CGC 9**: 2 sales, newest 2025-11-26 at $102
+- **CGC 8.5**: 1 sale, newest 2026-04-05 at $74
+- **CGC 8**: 2 sales, newest 2024-11-23 at $23
+- **CGC 6**: 1 sale, newest 2026-04-26 at $25
+- **CGC 7.5**: 1 sale, newest 2025-12-10 at $72
 
 ## 2012 Pokémon Black and White Promo Japanese Super Rare Card Set Get Giratina Ex #146
 `giratina-ex-japanese-promo-146` · checked 2026-12-21 · https://alt.xyz/itm/32f936a8-a537-4c37-afbb-23d368955edf/sold, https://alt.xyz/itm/3d9424d2-5550-497e-a790-9f13d790ac7e/sold
@@ -82992,9 +83001,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8.5**: 1 sale, newest 2026-12-16 at $280
 
 ## 2012 Pokémon Plasma Gale Unlimited Japanese Crobat #29
-`crobat-japanese-plasma-gale-29` · checked 2026-12-20 · https://alt.xyz/itm/a0c9b6c1-239c-47e4-accf-7d3d1c68f35d/sold
+`crobat-japanese-plasma-gale-29` · checked 2026-12-21 · https://alt.xyz/itm/a0c9b6c1-239c-47e4-accf-7d3d1c68f35d/sold, https://alt.xyz/itm/aabe379b-ca5b-4514-862c-80c08a74f2d1/sold
 
-- **PSA 10**: 2 sales, newest 2026-09-27 at $500
+- **PSA 10**: 11 sales, newest 2026-09-27 at $560
+- **PSA 9**: 3 sales, newest 2025-02-16 at $7
+- **PSA 8**: 1 sale, newest 2021-11-21 at $21
+- **BGS 9.5**: 1 sale, newest 2023-12-26 at $20
 
 ## 2012 Pokémon Plasma Gale Unlimited Japanese Victini Ex #71
 `victini-ex-japanese-plasma-gale-71` · checked 2026-12-21 · https://alt.xyz/itm/7f682402-f8c6-45da-8b37-2974d4633efe/sold, https://alt.xyz/itm/c6da3e12-6b94-4cb3-abff-00f5d1a935c7/sold
