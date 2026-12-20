@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 413439 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 413529 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -79959,17 +79959,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 3**: 1 sale, newest 2026-07-27 at $60
 
 ## 2012 Pokémon Black and White Dragons Exalted Holo Registeel Ex #122
-`registeel-ex-dragons-exalted-holo-122` · checked 2026-12-20 · https://alt.xyz/itm/81005407-e087-4879-8461-6c548b74af0f/sold
+`registeel-ex-dragons-exalted-holo-122` · checked 2026-12-21 · https://alt.xyz/itm/81005407-e087-4879-8461-6c548b74af0f/sold, https://alt.xyz/itm/4f608761-7196-425a-b2e1-a15fdf52b395/sold
 
 - **PSA 10**: 3 sales, newest 2026-11-08 at $204,000
-- **PSA 9**: 7 sales, newest 2026-11-22 at $420
-- **PSA 8**: 11 sales, newest 2026-11-30 at $360
-- **PSA 7**: 6 sales, newest 2026-12-13 at $158
-- **PSA 6**: 1 sale, newest 2026-12-08 at $151
+- **PSA 9**: 15 sales, newest 2026-11-22 at $420
+- **PSA 8**: 15 sales, newest 2026-11-30 at $360
+- **PSA 7**: 16 sales, newest 2026-12-13 at $158
+- **PSA 6**: 8 sales, newest 2026-12-08 at $151
 - **PSA 5**: 1 sale, newest 2026-11-27 at $125
-- **PSA 1**: 1 sale, newest 2026-11-29 at $77
-- **CGC 8.5**: 1 sale, newest 2026-11-01 at $138
-- **CGC 8**: 2 sales, newest 2026-10-24 at $300
+- **PSA 4**: 2 sales, newest 2026-08-19 at $101
+- **PSA 1**: 5 sales, newest 2026-11-29 at $77
+- **CGC 9**: 1 sale, newest 2026-07-05 at $220
+- **CGC 8.5**: 6 sales, newest 2026-11-01 at $138
+- **CGC 8**: 3 sales, newest 2026-10-24 at $300
+- **BGS 8.5**: 1 sale, newest 2025-06-28 at $92
+- **CGC 6.5**: 1 sale, newest 2025-02-01 at $30
+- **CGC 7.5**: 1 sale, newest 2025-05-12 at $59
+- **CGC Authentic**: 1 sale, newest 2026-01-11 at $22
+- **PSA 8.5**: 2 sales, newest 2024-03-18 at $50
+- **SGC 7**: 1 sale, newest 2026-04-09 at $40
 
 ## 2012 Pokémon Black and White Dragons Exalted Holo Wailord #26
 `wailord-dragons-exalted-holo-26` · checked 2026-12-20 · https://alt.xyz/itm/8c0dd19a-6174-4abe-8369-e0a3486bc4e8/sold
@@ -80502,12 +80510,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 4**: 3 sales, newest 2026-12-07 at $6,150
 
 ## 2012 Pokémon Black and White Promo Japanese Super Rare Card Set Get Rayquaza Ex #145BWP
-`rayquaza-ex-japanese-promo-145` · checked 2026-12-20 · https://alt.xyz/itm/51991647-9acb-4139-b39c-91979fc02bf9/sold
+`rayquaza-ex-japanese-promo-145` · checked 2026-12-21 · https://alt.xyz/itm/51991647-9acb-4139-b39c-91979fc02bf9/sold, https://alt.xyz/itm/8c44655e-a65b-4510-8a15-49ac72bb96f8/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-09 at $151,100
-- **PSA 9**: 1 sale, newest 2026-09-26 at $39,999
-- **PSA 4**: 4 sales, newest 2026-11-06 at $12,250
+- **PSA 10**: 15 sales, newest 2026-12-09 at $151,100
+- **PSA 9**: 13 sales, newest 2026-09-26 at $39,999
+- **PSA 7**: 4 sales, newest 2026-08-30 at $11,400
+- **PSA 6**: 1 sale, newest 2024-06-30 at $900
+- **PSA 5**: 4 sales, newest 2025-11-30 at $2,190
+- **PSA 4**: 6 sales, newest 2026-11-06 at $12,250
+- **PSA 2**: 1 sale, newest 2026-02-28 at $3,000
+- **CGC 9**: 1 sale, newest 2024-07-01 at $2,650
+- **BGS 9**: 1 sale, newest 2026-08-20 at $17,400
 - **BGS 5**: 1 sale, newest 2026-11-22 at $6,300
+- **BGS 6**: 1 sale, newest 2024-04-12 at $1,172
+- **CGC 2.5**: 1 sale, newest 2025-02-02 at $720
+- **CGC 3.5**: 1 sale, newest 2025-01-06 at $1,199
+- **PSA 8.5**: 1 sale, newest 2026-06-16 at $15,010
 
 ## 2012 Pokémon Black and White Promo Japanese Umbreon #188
 `umbreon-japanese-promo-188` · checked 2026-12-20 · https://alt.xyz/itm/4f06054b-33b1-4e4f-a2d5-786d33e8e1dd/sold
