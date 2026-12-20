@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 410810 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 410849 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -78004,10 +78004,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-03-29 at $396
 
 ## 2011 Pokémon Red Collection 1st Edition Japanese Virizion #67
-`virizion-japanese-red-collection-1st-edition-67` · checked 2026-12-20 · https://alt.xyz/itm/1716892e-d6fa-4c2c-941f-d8af0a7b02df/sold
+`virizion-japanese-red-collection-1st-edition-67` · checked 2026-12-20 · https://alt.xyz/itm/1716892e-d6fa-4c2c-941f-d8af0a7b02df/sold, https://alt.xyz/itm/a1c75c69-38a2-4584-a434-93a806d306a0/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-15 at $425
-- **PSA 9**: 2 sales, newest 2026-11-07 at $113
+- **PSA 10**: 16 sales, newest 2026-11-15 at $425
+- **PSA 9**: 16 sales, newest 2026-11-07 at $113
+- **PSA 8**: 3 sales, newest 2026-08-04 at $60
+- **PSA 7**: 1 sale, newest 2025-10-08 at $36
+- **PSA 4**: 1 sale, newest 2026-04-01 at $18
+- **CGC 10**: 2 sales, newest 2025-09-11 at $165
+- **CGC 8**: 2 sales, newest 2025-11-16 at $21
+- **CGC Pristine 10**: 1 sale, newest 2026-03-29 at $222
 
 ## 2011 Pokémon TCG Heartgold & Soulsilver Call of Legends Rayquaza #SL10
 `rayquaza-call-of-legends-sl10` · checked 2026-12-20 · https://alt.xyz/itm/bb312644-e474-4712-a248-d515f1b0b8e2/sold, https://alt.xyz/itm/471e9b2d-0176-45f8-a677-4cd6bb51c48c/sold
