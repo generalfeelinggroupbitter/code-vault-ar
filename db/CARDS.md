@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 409697 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 409749 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -75350,11 +75350,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 3 sales, newest 2026-11-28 at $95
 
 ## 2011 Pokémon Black and White Promo Holo Victini Box Zoroark #BW09
-`zoroark-promo-holo-bw09` · checked 2026-12-20 · https://alt.xyz/itm/cd6992e8-e847-484d-919e-1dd4a9988a0c/sold
+`zoroark-promo-holo-bw09` · checked 2026-12-20 · https://alt.xyz/itm/cd6992e8-e847-484d-919e-1dd4a9988a0c/sold, https://alt.xyz/itm/63919b52-1c0c-4a2c-87a3-410c382f5e2a/sold
 
-- **PSA 9**: 4 sales, newest 2026-11-08 at $330
-- **PSA 8**: 1 sale, newest 2026-10-22 at $250
-- **CGC 9**: 2 sales, newest 2026-10-25 at $59
+- **PSA 10**: 1 sale, newest 2023-09-17 at $168
+- **PSA 9**: 16 sales, newest 2026-11-08 at $330
+- **PSA 8**: 11 sales, newest 2026-10-22 at $250
+- **PSA 7**: 8 sales, newest 2026-09-29 at $40
+- **PSA 6**: 2 sales, newest 2026-04-18 at $8
+- **CGC 10**: 1 sale, newest 2026-09-04 at $500
+- **CGC 9.5**: 1 sale, newest 2026-01-08 at $21
+- **CGC 9**: 3 sales, newest 2026-10-25 at $59
+- **CGC 8.5**: 3 sales, newest 2026-09-17 at $23
+- **CGC Authentic**: 1 sale, newest 2025-06-15 at $7
 
 ## 2011 Pokémon Black and White Promo Holo Zekrom Box Zekrom #BW24
 `zekrom-promo-holo-bw24` · checked 2026-12-20 · https://alt.xyz/itm/59517134-1eb9-41d2-baef-380d509a059a/sold
@@ -75470,11 +75477,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2025-02-24 at $9
 
 ## 2011 Pokémon Black and White Psycho Drive Japanese Kyogre Ex #54
-`kyogre-ex-japanese-psycho-drive-54` · checked 2026-12-20 · https://alt.xyz/itm/99d8a189-316f-4ac4-8bad-68c9621d985e/sold
+`kyogre-ex-japanese-psycho-drive-54` · checked 2026-12-20 · https://alt.xyz/itm/99d8a189-316f-4ac4-8bad-68c9621d985e/sold, https://alt.xyz/itm/92686fd9-76e7-44c9-a0fe-f5b46c3e4627/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-01 at $755
+- **PSA 10**: 10 sales, newest 2026-07-26 at $3,750
+- **PSA 9**: 2 sales, newest 2026-10-01 at $755
 - **PSA 8**: 1 sale, newest 2026-12-13 at $614
 - **PSA 1**: 1 sale, newest 2026-12-02 at $150
+- **CGC 7**: 1 sale, newest 2024-09-13 at $41
 
 ## 2011 Pokémon Black and White Psycho Drive Japanese Mewtwo Ex #55
 `mewtwo-ex-japanese-psycho-drive-55` · checked 2026-12-20 · https://alt.xyz/itm/04358669-e100-48ef-97fa-fdc873889e78/sold, https://alt.xyz/itm/78caf323-fed1-4a6c-bf61-c93d19780068/sold
