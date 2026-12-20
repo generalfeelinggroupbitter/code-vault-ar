@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 411636 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 411679 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -75718,10 +75718,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-12-13 at $62
 
 ## 2011 Pokémon Black and White Reverse Holo Emboar #20
-`emboar-reverse-holo-20` · checked 2026-12-20 · https://alt.xyz/itm/17da9ee1-1006-4a18-aaca-b1e575406f12/sold
+`emboar-reverse-holo-20` · checked 2026-12-21 · https://alt.xyz/itm/17da9ee1-1006-4a18-aaca-b1e575406f12/sold, https://alt.xyz/itm/fb71b9c9-8f62-47f1-8261-066396f80bc2/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-15 at $284
-- **PSA 8**: 1 sale, newest 2026-10-12 at $65
+- **PSA 10**: 4 sales, newest 2026-02-24 at $540
+- **PSA 9**: 3 sales, newest 2026-10-15 at $284
+- **PSA 8**: 4 sales, newest 2026-10-12 at $65
+- **CGC 10**: 1 sale, newest 2025-03-23 at $290
+- **CGC 9.5**: 1 sale, newest 2025-08-17 at $11
 
 ## 2011 Pokémon Black and White Reverse Holo Panpour #33
 `panpour-reverse-holo-33` · checked 2026-12-20 · https://alt.xyz/itm/c680e509-feee-4fdb-8eee-1d3daac2f9e1/sold, https://alt.xyz/itm/e3864b09-f417-41e5-a5d5-cdcfe35ca010/sold
@@ -77416,9 +77419,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 5.5**: 3 sales, newest 2026-05-09 at $13
 
 ## 2011 Pokémon Dark Rush 1st Edition Japanese Holo Entei Ex #9
-`entei-ex-japanese-dark-rush-1st-edition-holo-9` · checked 2026-12-20 · https://alt.xyz/itm/6c5bad8a-5bf1-4913-9276-68207eed2797/sold
+`entei-ex-japanese-dark-rush-1st-edition-holo-9` · checked 2026-12-21 · https://alt.xyz/itm/6c5bad8a-5bf1-4913-9276-68207eed2797/sold, https://alt.xyz/itm/6910ba3d-7922-4e7e-ae39-350de547d4c7/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-09 at $178
+- **PSA 10**: 16 sales, newest 2026-12-19 at $168
+- **PSA 9**: 15 sales, newest 2026-07-15 at $69
+- **PSA 8**: 1 sale, newest 2024-02-16 at $16
+- **PSA 7**: 1 sale, newest 2024-06-26 at $20
+- **PSA 4**: 1 sale, newest 2025-03-10 at $17
 
 ## 2011 Pokémon Dark Rush 1st Edition Japanese Holo Raikou Ex #25
 `raikou-ex-japanese-dark-rush-1st-edition-holo-25` · checked 2026-12-20 · https://alt.xyz/itm/49d5efe3-3e58-4045-b3d2-729c93462a4a/sold, https://alt.xyz/itm/06940520-aeab-4a51-aac4-2caae5673a1a/sold
