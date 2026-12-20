@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 408321 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 408385 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -74456,10 +74456,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 1 sale, newest 2026-10-07 at $50
 
 ## 2011 Pokémon Black & White Promo Pansage #BW14
-`pansage-promo-bw14` · checked 2026-12-20 · https://alt.xyz/itm/bc5e4a5d-f20f-4d86-a240-80c45ed47932/sold
+`pansage-promo-bw14` · checked 2026-12-20 · https://alt.xyz/itm/bc5e4a5d-f20f-4d86-a240-80c45ed47932/sold, https://alt.xyz/itm/1345a067-8371-413b-888c-975317fdac7e/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-29 at $1,708
-- **PSA 8**: 1 sale, newest 2026-10-04 at $50
+- **PSA 10**: 2 sales, newest 2026-11-29 at $1,708
+- **PSA 9**: 1 sale, newest 2022-03-02 at $80
+- **PSA 8**: 12 sales, newest 2026-10-18 at $29
+- **PSA 7**: 1 sale, newest 2025-11-02 at $28
 - **CGC 9**: 1 sale, newest 2026-11-30 at $50
 
 ## 2011 Pokémon Black & White Promo Pidove #BW15
@@ -77461,13 +77463,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-12-18 at $57
 
 ## 2011 Pokémon Psycho Drive Japanese 1st Edition Hydreigon #57
-`hydreigon-japanese-psycho-drive-1st-edition-57` · checked 2026-12-20 · https://alt.xyz/itm/1919ab1a-2eb5-4f2d-8f31-207066768618/sold
+`hydreigon-japanese-psycho-drive-1st-edition-57` · checked 2026-12-20 · https://alt.xyz/itm/1919ab1a-2eb5-4f2d-8f31-207066768618/sold, https://alt.xyz/itm/8a0549c8-1d94-4e1f-9915-fbcbfad3a555/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-16 at $1,625
-- **PSA 9**: 2 sales, newest 2026-12-12 at $646
-- **PSA 8**: 1 sale, newest 2026-10-02 at $350
-- **PSA 7**: 2 sales, newest 2026-12-10 at $150
-- **PSA 3**: 1 sale, newest 2026-11-08 at $74
+- **PSA 10**: 15 sales, newest 2026-10-16 at $1,625
+- **PSA 9**: 13 sales, newest 2026-12-12 at $646
+- **PSA 8**: 10 sales, newest 2026-10-02 at $350
+- **PSA 7**: 8 sales, newest 2026-12-10 at $150
+- **PSA 6**: 2 sales, newest 2023-05-28 at $46
+- **PSA 5**: 1 sale, newest 2025-10-02 at $130
+- **PSA 4**: 1 sale, newest 2025-10-18 at $32
+- **PSA 3**: 2 sales, newest 2026-11-08 at $74
+- **PSA 2**: 1 sale, newest 2026-01-17 at $57
+- **CGC 10**: 3 sales, newest 2025-12-27 at $265
+- **BGS 10**: 1 sale, newest 2024-02-05 at $161
+- **CGC 3**: 1 sale, newest 2026-11-01 at $54
+- **CGC Pristine 10**: 1 sale, newest 2026-12-10 at $4,315
 
 ## 2011 Pokémon Psycho Drive Japanese 1st Edition Kyogre Ex #054
 `kyogre-ex-japanese-psycho-drive-1st-edition-54` · checked 2026-12-20 · https://alt.xyz/itm/229dda94-7413-43b2-a12d-1cfaf55d7253/sold, https://alt.xyz/itm/ae716a88-23c6-4a19-9fe5-5da1dff9cf92/sold
