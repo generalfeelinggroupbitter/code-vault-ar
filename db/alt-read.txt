@@ -10636,3 +10636,5 @@ emboar-holo-20 | ONEREAD-DONE | 2026-12-20 | replaced 14 sales (last 12 months +
 kyogre-ex-japanese-psycho-drive-1st-edition-54 | ONEREAD-DONE | 2026-12-20 | replaced 24 sales (last 12 months + Alt's span per grade) with 68 from Alt; pop 28 grades
 thundurus-emerging-powers-35 | ONEREAD-DONE | 2026-12-20 | replaced 4 sales (last 12 months + Alt's span per grade) with 29 from Alt; pop 15 grades
 virizion-emerging-powers-holo-17 | ONEREAD-DONE | 2026-12-20 | replaced 4 sales (last 12 months + Alt's span per grade) with 38 from Alt; pop 14 grades
+kyurem-ex-japanese-hail-blizzard-bw3-blue-1st-edition-53 | ONEREAD-DONE | 2026-12-20 | replaced 4 sales (last 12 months + Alt's span per grade) with 37 from Alt; pop 17 grades
+ninetales-call-of-legends-reverse-holo-17 | ONEREAD-DONE | 2026-12-20 | replaced 6 sales (last 12 months + Alt's span per grade) with 49 from Alt; pop 17 grades

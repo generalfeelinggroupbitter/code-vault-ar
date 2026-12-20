@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 407557 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 407633 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -74291,10 +74291,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 4**: 1 sale, newest 2026-11-01 at $56
 
 ## 2011 Hail Blizzard - Bw3 (Blue) Japanese 1st Edition Super Rare Kyurem Ex #53
-`kyurem-ex-japanese-hail-blizzard-bw3-blue-1st-edition-53` · checked 2026-12-20 · https://alt.xyz/itm/a2ef1282-de1f-4fbd-8c12-dce6e8722325/sold
+`kyurem-ex-japanese-hail-blizzard-bw3-blue-1st-edition-53` · checked 2026-12-20 · https://alt.xyz/itm/a2ef1282-de1f-4fbd-8c12-dce6e8722325/sold, https://alt.xyz/itm/1f19a401-5462-4b9c-9b29-b0f26b6cd389/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-28 at $2,850
-- **PSA 9**: 3 sales, newest 2026-12-01 at $128
+- **PSA 10**: 12 sales, newest 2026-10-28 at $2,850
+- **PSA 9**: 15 sales, newest 2026-12-01 at $128
+- **PSA 8**: 5 sales, newest 2026-08-09 at $89
+- **CGC 9**: 2 sales, newest 2025-10-29 at $100
+- **CGC 8.5**: 1 sale, newest 2025-06-15 at $42
+- **CGC 4.5**: 1 sale, newest 2025-02-16 at $14
+- **CGC 5.5**: 1 sale, newest 2026-10-11 at $42
 
 ## 2011 Hail Blizzard - Bw3 (Blue) Japanese Holo 1st Edition Zapdos #25
 `zapdos-japanese-hail-blizzard-bw3-blue-1st-edition-holo-25` · checked 2026-12-20 · https://alt.xyz/itm/ce04f46e-a98d-4777-9a20-1107b9661cf2/sold
@@ -76613,12 +76618,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-10-20 at $159
 
 ## 2011 Pokémon Call of Legends Reverse Holo Ninetales #17
-`ninetales-call-of-legends-reverse-holo-17` · checked 2026-12-20 · https://alt.xyz/itm/18999bd3-155b-42a5-8951-1a895ecf7fe8/sold
+`ninetales-call-of-legends-reverse-holo-17` · checked 2026-12-20 · https://alt.xyz/itm/18999bd3-155b-42a5-8951-1a895ecf7fe8/sold, https://alt.xyz/itm/eb04ccb1-5c55-45ad-8e17-32ce2c0a38f8/sold
 
-- **PSA 9**: 1 sale, newest 2026-11-04 at $555
-- **PSA 7**: 2 sales, newest 2026-11-24 at $138
-- **CGC 10**: 1 sale, newest 2026-11-08 at $2,640
+- **PSA 10**: 1 sale, newest 2024-10-02 at $600
+- **PSA 9**: 15 sales, newest 2026-11-04 at $555
+- **PSA 8**: 10 sales, newest 2026-09-08 at $153
+- **PSA 7**: 9 sales, newest 2026-11-24 at $138
+- **PSA 6**: 1 sale, newest 2022-09-13 at $13
+- **PSA 5**: 1 sale, newest 2022-02-06 at $18
+- **CGC 10**: 4 sales, newest 2026-11-08 at $2,640
+- **CGC 9**: 3 sales, newest 2026-05-10 at $75
 - **CGC 8.5**: 1 sale, newest 2026-10-12 at $125
+- **CGC 8**: 3 sales, newest 2026-09-20 at $50
 - **CGC 7**: 1 sale, newest 2026-11-03 at $80
 
 ## 2011 Pokémon Call of Legends Reverse Holo Palkia #19
