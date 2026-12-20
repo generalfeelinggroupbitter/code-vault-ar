@@ -10765,3 +10765,5 @@ blissey-japanese-dark-rush-1st-edition-57 | ONEREAD-DONE | 2026-12-20 | replaced
 arcanine-japanese-hail-blizzard-10 | ONEREAD-DONE | 2026-12-20 | replaced 3 sales (last 12 months + Alt's span per grade) with 8 from Alt; pop 4 grades
 raikou-ex-japanese-dark-rush-1st-edition-holo-25 | ONEREAD-DONE | 2026-12-20 | replaced 5 sales (last 12 months + Alt's span per grade) with 48 from Alt; pop 19 grades
 chansey-japanese-dark-rush-1st-edition-56 | ONEREAD-DONE | 2026-12-20 | replaced 2 sales (last 12 months + Alt's span per grade) with 17 from Alt; pop 8 grades
+growlithe-japanese-hail-blizzard-1st-edition-9 | ONEREAD-DONE | 2026-12-20 | replaced 2 sales (last 12 months + Alt's span per grade) with 9 from Alt; pop 4 grades
+venusaur-japanese-dark-rush-1st-edition-3 | ONEREAD-DONE | 2026-12-20 | replaced 14 sales (last 12 months + Alt's span per grade) with 71 from Alt; pop 24 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 411055 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 411119 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -77390,11 +77390,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-12-06 at $50
 
 ## 2011 Pokémon Dark Rush 1st Edition Japanese Venusaur #3
-`venusaur-japanese-dark-rush-1st-edition-3` · checked 2026-12-20 · https://alt.xyz/itm/296b3a1b-a787-4df7-96ad-0d210e2b74db/sold
+`venusaur-japanese-dark-rush-1st-edition-3` · checked 2026-12-20 · https://alt.xyz/itm/296b3a1b-a787-4df7-96ad-0d210e2b74db/sold, https://alt.xyz/itm/cd407a82-0174-473e-a640-ed90660d8863/sold
 
-- **PSA 10**: 11 sales, newest 2026-11-30 at $254
-- **PSA 9**: 2 sales, newest 2026-11-30 at $50
-- **CGC 10**: 1 sale, newest 2026-11-01 at $69
+- **PSA 10**: 15 sales, newest 2026-11-30 at $254
+- **PSA 9**: 16 sales, newest 2026-11-30 at $50
+- **PSA 8**: 8 sales, newest 2026-12-18 at $26
+- **PSA 7**: 2 sales, newest 2026-06-30 at $14
+- **PSA 6**: 1 sale, newest 2023-05-21 at $13
+- **PSA 5**: 1 sale, newest 2021-12-16 at $26
+- **CGC 10**: 11 sales, newest 2026-11-01 at $69
+- **CGC 9.5**: 1 sale, newest 2024-02-03 at $21
+- **CGC 9**: 2 sales, newest 2026-09-27 at $16
+- **CGC 8.5**: 1 sale, newest 2026-10-25 at $23
+- **BGS 10**: 6 sales, newest 2025-11-02 at $56
+- **CGC 7.5**: 1 sale, newest 2026-11-01 at $16
+- **CGC Authentic**: 1 sale, newest 2026-10-18 at $13
+- **CGC Pristine 10**: 5 sales, newest 2026-12-11 at $103
 
 ## 2011 Pokémon Dark Rush Japanese 1st Edition Flareon #8
 `flareon-japanese-dark-rush-1st-edition-8` · checked 2026-12-20 · https://alt.xyz/itm/e66fe399-dd4c-452a-9ba1-17a8e14eafcf/sold
@@ -77434,10 +77445,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6**: 1 sale, newest 2026-11-01 at $67
 
 ## 2011 Pokémon Hail Blizzard 1st Edition Japanese Growlithe #9
-`growlithe-japanese-hail-blizzard-1st-edition-9` · checked 2026-12-20 · https://alt.xyz/itm/d1a82900-eec6-4e8f-9413-06dc8a850f9a/sold
+`growlithe-japanese-hail-blizzard-1st-edition-9` · checked 2026-12-20 · https://alt.xyz/itm/d1a82900-eec6-4e8f-9413-06dc8a850f9a/sold, https://alt.xyz/itm/ab69619a-443c-47bd-a270-90695ce488e5/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-14 at $380
-- **PSA 9**: 1 sale, newest 2026-11-26 at $60
+- **PSA 10**: 5 sales, newest 2026-11-14 at $380
+- **PSA 9**: 4 sales, newest 2026-11-26 at $60
 
 ## 2011 Pokémon Hail Blizzard 1st Edition Japanese Hippopotas #35
 `hippopotas-japanese-hail-blizzard-1st-edition-35` · checked 2026-12-20 · https://alt.xyz/itm/51555490-3a15-42c6-b207-9b8721f903c8/sold
