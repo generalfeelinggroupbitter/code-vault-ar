@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 410717 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 410810 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -75411,10 +75411,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-04-20 at $60
 
 ## 2011 Pokémon Black and White Noble Victories Promos Fraxure #87101
-`fraxure-noble-victories-promo-87101` · checked 2026-12-20 · https://alt.xyz/itm/4261cc47-dcb8-4b17-a0fa-a56cb8b40627/sold
+`fraxure-noble-victories-promo-87101` · checked 2026-12-20 · https://alt.xyz/itm/4261cc47-dcb8-4b17-a0fa-a56cb8b40627/sold, https://alt.xyz/itm/ae5797a5-46af-4ef2-9da8-8da5db142761/sold
 
-- **PSA 10**: 1 sale, newest 2026-09-23 at $429
-- **PSA 9**: 3 sales, newest 2026-11-28 at $95
+- **PSA 10**: 5 sales, newest 2026-09-23 at $429
+- **PSA 9**: 8 sales, newest 2026-11-28 at $95
+- **PSA 8**: 1 sale, newest 2026-10-25 at $26
+- **CGC 10**: 16 sales, newest 2026-11-06 at $25
+- **CGC 9.5**: 10 sales, newest 2026-11-05 at $20
+- **CGC 9**: 8 sales, newest 2026-06-11 at $6
+- **CGC 8.5**: 2 sales, newest 2026-09-03 at $6
+- **CGC 8**: 1 sale, newest 2024-05-29 at $6
+- **BGS 8.5**: 2 sales, newest 2025-03-28 at $8
+- **CGC Pristine 10**: 13 sales, newest 2026-11-19 at $130
+- **Factory Sealed**: 1 sale, newest 2026-11-20 at $86
 
 ## 2011 Pokémon Black and White Promo Holo Victini Box Zoroark #BW09
 `zoroark-promo-holo-bw09` · checked 2026-12-20 · https://alt.xyz/itm/cd6992e8-e847-484d-919e-1dd4a9988a0c/sold, https://alt.xyz/itm/63919b52-1c0c-4a2c-87a3-410c382f5e2a/sold
@@ -77150,12 +77159,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2025-05-18 at $86
 
 ## 2011 Pokémon Call of Legends Reverse Holo Typhlosion #35
-`typhlosion-call-of-legends-reverse-holo-35` · checked 2026-12-20 · https://alt.xyz/itm/796b8291-d5a8-447b-bd28-5388b02b156f/sold
+`typhlosion-call-of-legends-reverse-holo-35` · checked 2026-12-20 · https://alt.xyz/itm/796b8291-d5a8-447b-bd28-5388b02b156f/sold, https://alt.xyz/itm/c077947f-3705-4edb-9992-a4f403eae7df/sold
 
-- **PSA 9**: 3 sales, newest 2026-12-09 at $355
-- **PSA 8**: 2 sales, newest 2026-12-05 at $200
-- **CGC 9**: 3 sales, newest 2026-11-28 at $150
-- **CGC 8.5**: 1 sale, newest 2026-10-10 at $103
+- **PSA 10**: 6 sales, newest 2025-08-19 at $865
+- **PSA 9**: 11 sales, newest 2026-12-09 at $355
+- **PSA 8**: 9 sales, newest 2026-12-05 at $200
+- **PSA 7**: 4 sales, newest 2024-03-03 at $11
+- **CGC 9**: 5 sales, newest 2026-11-28 at $150
+- **CGC 8.5**: 2 sales, newest 2026-10-10 at $103
+- **CGC 8**: 2 sales, newest 2026-03-26 at $38
 - **BGS 9**: 1 sale, newest 2026-12-13 at $201
 
 ## 2011 Pokémon Call of Legends Reverse Holo Tyrogue #36

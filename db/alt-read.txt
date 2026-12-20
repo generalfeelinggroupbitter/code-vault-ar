@@ -10752,3 +10752,5 @@ cyndaquil-call-of-legends-reverse-holo-55 | ONEREAD-DONE | 2026-12-20 | replaced
 moltres-japanese-psycho-drive-1st-edition-9 | ONEREAD-DONE | 2026-12-20 | replaced 6 sales (last 12 months + Alt's span per grade) with 46 from Alt; pop 20 grades
 articuno-japanese-psycho-drive-1st-edition-holo-14 | ONEREAD-DONE | 2026-12-20 | replaced 10 sales (last 12 months + Alt's span per grade) with 52 from Alt; pop 20 grades
 thundurus-japanese-battle-gift-set-vs-tornadus-half-deck-6 | ONEREAD-DONE | 2026-12-20 | replaced 3 sales (last 12 months + Alt's span per grade) with 5 from Alt; pop 5 grades
+fraxure-noble-victories-promo-87101 | ONEREAD-DONE | 2026-12-20 | replaced 4 sales (last 12 months + Alt's span per grade) with 67 from Alt; pop 18 grades
+typhlosion-call-of-legends-reverse-holo-35 | ONEREAD-DONE | 2026-12-20 | replaced 10 sales (last 12 months + Alt's span per grade) with 40 from Alt; pop 19 grades
