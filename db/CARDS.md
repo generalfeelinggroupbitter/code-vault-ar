@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 424827 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 424888 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -81244,11 +81244,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-12-06 at $54
 
 ## 2012 Pokémon Black and White Next Destinies Reverse Holo Lucario #64
-`lucario-next-destinies-reverse-holo-64` · checked 2026-12-20 · https://alt.xyz/itm/2e89899d-da07-4d9a-8557-46c673f50388/sold
+`lucario-next-destinies-reverse-holo-64` · checked 2026-12-21 · https://alt.xyz/itm/2e89899d-da07-4d9a-8557-46c673f50388/sold, https://alt.xyz/itm/00d66a52-95bf-497b-91a2-c7b3977e3baf/sold
 
-- **PSA 9**: 1 sale, newest 2026-11-04 at $400
-- **PSA 7**: 2 sales, newest 2026-10-20 at $110
-- **CGC 10**: 1 sale, newest 2026-12-17 at $330
+- **PSA 9**: 8 sales, newest 2026-11-04 at $400
+- **PSA 7**: 3 sales, newest 2026-10-20 at $110
+- **PSA 4**: 1 sale, newest 2024-06-13 at $9
+- **CGC 10**: 2 sales, newest 2026-12-17 at $330
+- **CGC 9.5**: 1 sale, newest 2026-03-29 at $25
+- **CGC 7.5**: 1 sale, newest 2026-06-19 at $35
+- **CGC Authentic**: 1 sale, newest 2025-06-15 at $10
 
 ## 2012 Pokémon Black and White Next Destinies Reverse Holo Moltres #14
 `moltres-next-destinies-reverse-holo-14` · checked 2026-12-21 · https://alt.xyz/itm/3c27a560-a939-47b7-95c4-3c2ee85a89a6/sold, https://alt.xyz/itm/664b365c-fcc1-4a95-b39c-e60656067e3d/sold
@@ -82048,11 +82052,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-10-01 at $180
 
 ## 2012 Pokémon Bw Expansion Pack Dragon Selection 1st Edition Japanese Dragonite #005
-`dragonite-japanese-expansion-pack-dragon-selection-1st-edition-5` · checked 2026-12-20 · https://alt.xyz/itm/ca9dba0f-e0c4-4be1-869a-4aac91155448/sold
+`dragonite-japanese-expansion-pack-dragon-selection-1st-edition-5` · checked 2026-12-21 · https://alt.xyz/itm/ca9dba0f-e0c4-4be1-869a-4aac91155448/sold, https://alt.xyz/itm/b586e8f2-036d-459b-9b95-7aee415cdfea/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-17 at $415
-- **PSA 8**: 1 sale, newest 2026-10-25 at $68
-- **CGC 9**: 2 sales, newest 2026-11-20 at $55
+- **PSA 10**: 16 sales, newest 2026-12-17 at $415
+- **PSA 9**: 12 sales, newest 2026-09-20 at $70
+- **PSA 8**: 3 sales, newest 2026-10-25 at $68
+- **PSA 6**: 2 sales, newest 2024-12-28 at $16
+- **CGC 10**: 6 sales, newest 2026-08-21 at $142
+- **CGC 9**: 7 sales, newest 2026-11-20 at $55
+- **CGC 8.5**: 3 sales, newest 2026-05-09 at $59
+- **CGC 8**: 1 sale, newest 2026-11-25 at $31
+- **CGC Authentic**: 1 sale, newest 2026-08-06 at $5
+- **CGC Pristine 10**: 1 sale, newest 2025-12-28 at $84
 
 ## 2012 Pokémon Bw Expansion Pack Dragon Selection 1st Edition Japanese Dratini #002
 `dratini-japanese-expansion-pack-dragon-selection-1st-edition-2` · checked 2026-12-20 · https://alt.xyz/itm/af4614cb-4649-4b11-bf21-0012771c5985/sold

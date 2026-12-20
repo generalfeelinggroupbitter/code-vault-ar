@@ -11138,3 +11138,5 @@ cofagrigus-japanese-team-plasma-battle-gift-set-4 | ONEREAD-DONE | 2026-12-21 | 
 salamence-japanese-dragon-selection-1st-edition-8 | ONEREAD-DONE | 2026-12-21 | replaced 4 sales (last 12 months + Alt's span per grade) with 52 from Alt; pop 20 grades
 hydreigon-japanese-thunder-knuckle-36 | ONEREAD-DONE | 2026-12-21 | replaced 4 sales (last 12 months + Alt's span per grade) with 38 from Alt; pop 9 grades
 metagross-japanese-thunder-knuckle-1st-edition-27 | ONEREAD-DONE | 2026-12-21 | replaced 5 sales (last 12 months + Alt's span per grade) with 46 from Alt; pop 21 grades
+dragonite-japanese-expansion-pack-dragon-selection-1st-edition-5 | ONEREAD-DONE | 2026-12-21 | replaced 4 sales (last 12 months + Alt's span per grade) with 52 from Alt; pop 25 grades
+lucario-next-destinies-reverse-holo-64 | ONEREAD-DONE | 2026-12-21 | replaced 4 sales (last 12 months + Alt's span per grade) with 17 from Alt; pop 11 grades
