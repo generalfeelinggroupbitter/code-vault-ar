@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 425466 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 425576 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -81216,13 +81216,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 1 sale, newest 2022-03-29 at $100
 
 ## 2012 Pokémon Black and White Next Destinies Prerelease Arcanine #12
-`arcanine-next-destinies-prerelease-12` · checked 2026-12-20 · https://alt.xyz/itm/e38ce390-e474-4d71-977e-5ca39dd080fc/sold
+`arcanine-next-destinies-prerelease-12` · checked 2026-12-21 · https://alt.xyz/itm/e38ce390-e474-4d71-977e-5ca39dd080fc/sold, https://alt.xyz/itm/4b774059-a445-46cc-b779-911502d6b2f4/sold
 
-- **PSA 9**: 1 sale, newest 2026-12-12 at $270
-- **PSA 8**: 3 sales, newest 2026-10-18 at $275
-- **PSA 7**: 1 sale, newest 2026-11-05 at $145
-- **CGC 10**: 6 sales, newest 2026-11-29 at $125
-- **CGC 9.5**: 1 sale, newest 2026-12-13 at $160
+- **PSA 10**: 8 sales, newest 2025-05-11 at $312
+- **PSA 9**: 15 sales, newest 2026-12-12 at $270
+- **PSA 8**: 12 sales, newest 2026-10-18 at $275
+- **PSA 7**: 3 sales, newest 2026-11-05 at $145
+- **PSA 6**: 1 sale, newest 2026-03-29 at $22
+- **CGC 10**: 16 sales, newest 2026-11-29 at $125
+- **CGC 9.5**: 2 sales, newest 2026-12-13 at $160
+- **CGC 8.5**: 1 sale, newest 2024-10-08 at $30
+- **CGC 8**: 7 sales, newest 2026-08-04 at $70
+- **BGS 9**: 1 sale, newest 2025-09-18 at $74
+- **BGS 8.5**: 1 sale, newest 2026-07-13 at $100
+- **CGC 5**: 1 sale, newest 2025-10-28 at $20
+- **CGC 6**: 1 sale, newest 2024-11-10 at $16
+- **CGC 6.5**: 2 sales, newest 2026-04-06 at $40
+- **CGC Authentic**: 1 sale, newest 2026-11-14 at $65
+- **CGC Pristine 10**: 12 sales, newest 2026-12-10 at $900
 
 ## 2012 Pokémon Black and White Next Destinies Regigigas Ex #99
 `regigigas-ex-next-destinies-99` · checked 2026-12-21 · https://alt.xyz/itm/0aef3ca3-38c5-4590-af56-c0f587bf1aa6/sold, https://alt.xyz/itm/b94d9232-7e66-4446-9b2d-7ccd1f20aed8/sold
@@ -82308,11 +82319,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2024-05-26 at $3
 
 ## 2012 Pokémon Dragon Blade 1st Edition Japanese Garchomp #40
-`garchomp-japanese-dragon-blade-1st-edition-40` · checked 2026-12-20 · https://alt.xyz/itm/c9c4bd64-04dd-46b9-bef1-7323a0a57702/sold
+`garchomp-japanese-dragon-blade-1st-edition-40` · checked 2026-12-21 · https://alt.xyz/itm/c9c4bd64-04dd-46b9-bef1-7323a0a57702/sold, https://alt.xyz/itm/e00f6b2a-d777-41be-855e-21b6ef5400d0/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-24 at $309
-- **PSA 9**: 2 sales, newest 2026-12-03 at $100
-- **CGC 10**: 1 sale, newest 2026-11-20 at $113
+- **PSA 10**: 14 sales, newest 2026-10-24 at $309
+- **PSA 9**: 10 sales, newest 2026-12-03 at $100
+- **PSA 8**: 4 sales, newest 2026-12-13 at $30
+- **PSA 5**: 1 sale, newest 2025-11-29 at $30
+- **CGC 10**: 2 sales, newest 2026-11-20 at $113
+- **CGC 9**: 2 sales, newest 2026-10-18 at $17
+- **BGS 9.5**: 1 sale, newest 2024-10-27 at $26
+- **CGC 7.5**: 2 sales, newest 2026-11-07 at $14
+- **CGC Pristine 10**: 6 sales, newest 2026-09-21 at $250
 
 ## 2012 Pokémon Dragon Blade 1st Edition Japanese Hoppip #1
 `hoppip-japanese-dragon-blade-1st-edition-1` · checked 2026-12-20 · https://alt.xyz/itm/34ea5da8-4098-4d63-89a3-6440fdca7cc1/sold
