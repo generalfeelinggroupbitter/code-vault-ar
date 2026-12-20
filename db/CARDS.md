@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 424185 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 424319 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -79155,9 +79155,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2026-11-29 at $80
 
 ## 2012 Pokémon Black & White Dragon Vault Cosmos Holo Salamence #8
-`salamence-dragon-vault-cosmos-holo-8` · checked 2026-12-20 · https://alt.xyz/itm/2a579df0-9b81-4cb2-a38f-d55582bd0a4e/sold
+`salamence-dragon-vault-cosmos-holo-8` · checked 2026-12-21 · https://alt.xyz/itm/2a579df0-9b81-4cb2-a38f-d55582bd0a4e/sold, https://alt.xyz/itm/8486e59b-a1ec-408f-845d-0bbaf2680941/sold
 
-- **PSA 8**: 4 sales, newest 2026-12-06 at $285
+- **PSA 10**: 11 sales, newest 2026-10-22 at $9,660
+- **PSA 9**: 14 sales, newest 2026-11-03 at $650
+- **PSA 8**: 16 sales, newest 2026-11-01 at $54
+- **PSA 7**: 7 sales, newest 2026-09-28 at $39
+- **PSA 6**: 6 sales, newest 2026-10-25 at $31
+- **PSA 5**: 2 sales, newest 2025-05-13 at $7
+- **PSA 4**: 3 sales, newest 2026-05-11 at $8
+- **CGC 10**: 2 sales, newest 2026-09-24 at $150
+- **CGC 9.5**: 5 sales, newest 2026-12-04 at $67
+- **CGC 9**: 4 sales, newest 2026-09-02 at $20
+- **CGC 8.5**: 4 sales, newest 2026-12-06 at $61
+- **CGC 8**: 1 sale, newest 2026-10-18 at $80
+- **BGS 8.5**: 3 sales, newest 2026-11-29 at $76
+- **CGC 4.5**: 1 sale, newest 2025-07-27 at $11
+- **CGC 5.5**: 1 sale, newest 2026-07-26 at $6
+- **CGC 7.5**: 1 sale, newest 2025-08-04 at $14
+- **CGC Authentic**: 4 sales, newest 2026-12-13 at $54
 
 ## 2012 Pokémon Black & White Dragon Vault Crosshatch-2013 Autumn Region Championships-Staff Bagon-Holo #6
 `bagon-holo-dragon-vault-staff-holo-6` · checked 2026-12-20 · https://alt.xyz/itm/af099dfb-9691-4ce8-a6af-a7dbb5ca5a50/sold
@@ -83078,11 +83094,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2026-10-15 at $55
 
 ## 2012 Pokémon Spiral Force 1st Edition Japanese Absol #33
-`absol-japanese-spiral-force-1st-edition-33` · checked 2026-12-20 · https://alt.xyz/itm/15cfb0da-17f9-47bc-84bc-eadc067f5ede/sold
+`absol-japanese-spiral-force-1st-edition-33` · checked 2026-12-21 · https://alt.xyz/itm/15cfb0da-17f9-47bc-84bc-eadc067f5ede/sold, https://alt.xyz/itm/79da3778-cdbb-4aee-8df1-12a38e611bcb/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-25 at $450
-- **PSA 9**: 1 sale, newest 2026-10-21 at $65
-- **PSA 8**: 1 sale, newest 2026-12-06 at $57
+- **PSA 10**: 16 sales, newest 2026-11-25 at $450
+- **PSA 9**: 16 sales, newest 2026-10-21 at $65
+- **PSA 8**: 7 sales, newest 2026-12-06 at $57
+- **PSA 7**: 4 sales, newest 2026-08-11 at $110
+- **PSA 5**: 1 sale, newest 2026-06-17 at $54
+- **CGC 10**: 1 sale, newest 2025-09-05 at $22
+- **CGC 9**: 6 sales, newest 2026-12-16 at $40
+- **CGC 8.5**: 2 sales, newest 2026-11-08 at $17
+- **CGC 8**: 1 sale, newest 2026-09-13 at $11
+- **CGC 6.5**: 2 sales, newest 2026-10-28 at $20
+- **CGC Authentic**: 1 sale, newest 2026-12-12 at $10
+- **CGC Pristine 10**: 1 sale, newest 2025-03-17 at $200
 
 ## 2012 Pokémon Spiral Force 1st Edition Japanese Eevee #42
 `eevee-japanese-spiral-force-1st-edition-42` · checked 2026-12-20 · https://alt.xyz/itm/ac3e5f93-b020-44f5-ba83-b79ddd70e83e/sold
