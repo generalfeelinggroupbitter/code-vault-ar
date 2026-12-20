@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 405705 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 405740 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -74434,12 +74434,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 5**: 1 sale, newest 2026-10-13 at $100
 
 ## 2011 Pokémon Black & White Promo Snivy #BW06
-`snivy-promo-bw06` · checked 2026-12-20 · https://alt.xyz/itm/26f51434-f33d-4536-a41e-fc33d6a8d9b7/sold
+`snivy-promo-bw06` · checked 2026-12-20 · https://alt.xyz/itm/26f51434-f33d-4536-a41e-fc33d6a8d9b7/sold, https://alt.xyz/itm/d369a9be-463a-4f8d-b1cc-ef56bc34bd6c/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-14 at $8,000
-- **PSA 9**: 3 sales, newest 2026-12-09 at $350
-- **PSA 8**: 1 sale, newest 2026-10-10 at $150
-- **CGC 9.5**: 1 sale, newest 2026-10-17 at $70
+- **PSA 10**: 6 sales, newest 2026-12-14 at $8,000
+- **PSA 9**: 13 sales, newest 2026-12-09 at $350
+- **PSA 8**: 6 sales, newest 2026-10-10 at $150
+- **PSA 7**: 4 sales, newest 2026-11-10 at $41
+- **CGC 10**: 2 sales, newest 2026-05-28 at $100
+- **CGC 9.5**: 2 sales, newest 2026-10-17 at $70
+- **CGC 9**: 2 sales, newest 2026-07-05 at $40
+- **CGC 8.5**: 2 sales, newest 2026-04-26 at $10
+- **CGC 8**: 4 sales, newest 2026-12-15 at $30
+- **CGC 6.5**: 1 sale, newest 2026-06-28 at $16
 
 ## 2011 Pokémon Black & White Promo Victini #BW32
 `victini-promo-bw32` · checked 2026-12-20 · https://alt.xyz/itm/e6dc3828-dc77-4fae-b28d-a23965f7d975/sold

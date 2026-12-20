@@ -1719,3 +1719,6 @@ giratina-star-promo-holo-bw74 | CGC 8 | $31 | 2024-05-05 | Alt-reported eBay (au
 giratina-star-promo-holo-bw74 | CGC 8 | $40 | 2023-12-20 | Alt-reported eBay (auction) | grade median $166 | OPEN
 giratina-star-promo-holo-bw74 | PSA 10 | $500 | 2023-02-26 | Alt-reported eBay (best offer) | grade median $15,860 | OPEN
 giratina-star-promo-holo-bw74 | PSA 10 | $1,200 | 2022-02-21 | Alt-reported eBay (best offer) | grade median $15,860 | OPEN
+snivy-promo-bw06 | PSA 9 | $10 | 2024-06-02 | Alt-reported eBay (auction) | grade median $65 | OPEN
+snivy-promo-bw06 | PSA 9 | $8 | 2023-08-28 | Alt-reported eBay (auction) | grade median $65 | OPEN
+snivy-promo-bw06 | PSA 7 | $2 | 2023-03-24 | Alt-reported eBay (auction) | grade median $12 | OPEN

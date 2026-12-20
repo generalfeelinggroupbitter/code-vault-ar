@@ -10596,3 +10596,4 @@ giratina-star-promo-holo-bw74 | ONEREAD-DONE | 2026-12-20 | replaced 64 sales (l
 mew-star-promo-holo-bw98 | ONEREAD-DONE | 2026-12-20 | replaced 6 sales (last 12 months + Alt's span per grade) with 8 from Alt; pop 10 grades
 darkness-energy-call-of-legends-reverse-holo-94 | ONEREAD-DONE | 2026-12-20 | replaced 11 sales (last 12 months + Alt's span per grade) with 71 from Alt; pop 24 grades
 zangoose-call-of-legends-reverse-holo-39 | ONEREAD-DONE | 2026-12-20 | replaced 3 sales (last 12 months + Alt's span per grade) with 14 from Alt; pop 13 grades
+snivy-promo-bw06 | ONEREAD-DONE | 2026-12-20 | replaced 7 sales (last 12 months + Alt's span per grade) with 42 from Alt; pop 20 grades
