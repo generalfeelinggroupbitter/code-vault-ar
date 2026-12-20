@@ -10866,3 +10866,5 @@ registeel-ex-dragons-exalted-holo-122 | ONEREAD-DONE | 2026-12-21 | replaced 33 
 rayquaza-ex-japanese-promo-145 | ONEREAD-DONE | 2026-12-21 | replaced 10 sales (last 12 months + Alt's span per grade) with 51 from Alt; pop 32 grades
 entei-ex-dark-explorers-103 | ONEREAD-DONE | 2026-12-21 | replaced 24 sales (last 12 months + Alt's span per grade) with 87 from Alt; pop 26 grades
 mew-ex-dragons-exalted-120 | ONEREAD-DONE | 2026-12-21 | replaced 61 sales (last 12 months + Alt's span per grade) with 141 from Alt; pop 35 grades
+giratina-ex-japanese-promo-146 | ONEREAD-DONE | 2026-12-21 | replaced 10 sales (last 12 months + Alt's span per grade) with 40 from Alt; pop 26 grades
+zekrom-ex-next-destinies-97 | ONEREAD-DONE | 2026-12-21 | replaced 47 sales (last 12 months + Alt's span per grade) with 121 from Alt; pop 35 grades

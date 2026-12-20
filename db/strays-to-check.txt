@@ -1848,3 +1848,7 @@ mew-ex-dragons-exalted-120 | PSA 10 | $1,860 | 2024-03-10 | Alt-reported PWCC/Fa
 mew-ex-dragons-exalted-120 | PSA 5 | $50 | 2024-02-13 | Alt-reported eBay (best offer) | grade median $275 | OPEN
 mew-ex-dragons-exalted-120 | PSA 10 | $1,400 | 2024-02-02 | Alt-reported eBay (auction) | grade median $10,000 | OPEN
 mew-ex-dragons-exalted-120 | PSA 5 | $35 | 2022-08-07 | Alt-reported eBay (auction) | grade median $275 | OPEN
+zekrom-ex-next-destinies-97 | PSA 4 | $16 | 2024-03-21 | Alt-reported eBay (auction) | grade median $86 | OPEN
+zekrom-ex-next-destinies-97 | PSA 3 | $16 | 2023-12-17 | Alt-reported eBay (auction) | grade median $138 | OPEN
+zekrom-ex-next-destinies-97 | PSA 1 | $38 | 2022-11-20 | Alt-reported eBay (auction) | grade median $226 | OPEN
+zekrom-ex-next-destinies-97 | PSA 5 | $17 | 2021-10-28 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $102 | OPEN

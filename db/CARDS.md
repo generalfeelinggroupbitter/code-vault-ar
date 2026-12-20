@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 413672 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 413776 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -80307,20 +80307,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 1 sale, newest 2026-12-01 at $120
 
 ## 2012 Pokémon Black and White Next Destinies Zekrom Ex #97
-`zekrom-ex-next-destinies-97` · checked 2026-12-20 · https://alt.xyz/itm/004bd9c1-40ad-459f-9aaf-9f4c5e343bd5/sold
+`zekrom-ex-next-destinies-97` · checked 2026-12-21 · https://alt.xyz/itm/004bd9c1-40ad-459f-9aaf-9f4c5e343bd5/sold, https://alt.xyz/itm/73841d9a-4835-46fc-a08b-443b03a0f348/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-04 at $102,000
-- **PSA 9**: 1 sale, newest 2026-11-29 at $2,022
+- **PSA 10**: 5 sales, newest 2026-10-04 at $102,000
+- **PSA 9**: 13 sales, newest 2026-11-29 at $2,022
 - **PSA 8**: 14 sales, newest 2026-12-02 at $900
-- **PSA 7**: 10 sales, newest 2026-12-17 at $360
-- **PSA 6**: 9 sales, newest 2026-12-12 at $300
-- **PSA 4**: 1 sale, newest 2026-10-03 at $215
-- **PSA 3**: 1 sale, newest 2026-10-09 at $136
-- **PSA 1**: 3 sales, newest 2026-12-19 at $121
-- **CGC 8.5**: 1 sale, newest 2026-11-08 at $550
-- **CGC 8**: 4 sales, newest 2026-12-14 at $407
+- **PSA 7**: 13 sales, newest 2026-12-17 at $360
+- **PSA 6**: 14 sales, newest 2026-12-12 at $300
+- **PSA 5**: 8 sales, newest 2026-09-19 at $165
+- **PSA 4**: 4 sales, newest 2026-10-03 at $215
+- **PSA 3**: 4 sales, newest 2026-10-09 at $136
+- **PSA 2**: 1 sale, newest 2026-02-19 at $125
+- **PSA 1**: 12 sales, newest 2026-12-19 at $121
+- **CGC 9**: 3 sales, newest 2025-04-16 at $200
+- **CGC 8.5**: 10 sales, newest 2026-11-08 at $550
+- **CGC 8**: 10 sales, newest 2026-12-14 at $407
 - **CGC 7**: 1 sale, newest 2026-10-11 at $300
+- **BGS 9**: 3 sales, newest 2026-08-09 at $588
 - **BGS 8.5**: 1 sale, newest 2026-11-12 at $946
+- **BGS 6**: 1 sale, newest 2025-08-19 at $73
+- **CGC 5.5**: 1 sale, newest 2025-11-29 at $120
+- **CGC Authentic**: 1 sale, newest 2026-05-10 at $162
+- **PSA 8.5**: 2 sales, newest 2026-04-09 at $539
 
 ## 2012 Pokémon Black and White Plasma Gale Japanese 1st Edition Lugia Ex #074
 `lugia-ex-japanese-plasma-gale-1st-edition-74` · checked 2026-12-20 · https://alt.xyz/itm/cd76a344-441a-40e2-bc40-94dac727c646/sold
@@ -80523,11 +80531,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-10-01 at $250
 
 ## 2012 Pokémon Black and White Promo Japanese Super Rare Card Set Get Giratina Ex #146
-`giratina-ex-japanese-promo-146` · checked 2026-12-20 · https://alt.xyz/itm/32f936a8-a537-4c37-afbb-23d368955edf/sold
+`giratina-ex-japanese-promo-146` · checked 2026-12-21 · https://alt.xyz/itm/32f936a8-a537-4c37-afbb-23d368955edf/sold, https://alt.xyz/itm/3d9424d2-5550-497e-a790-9f13d790ac7e/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-26 at $86,532
-- **PSA 9**: 2 sales, newest 2026-10-06 at $15,166
+- **PSA 10**: 16 sales, newest 2026-11-26 at $86,532
+- **PSA 9**: 5 sales, newest 2026-10-06 at $15,166
+- **PSA 8**: 1 sale, newest 2024-08-27 at $1,759
+- **PSA 7**: 2 sales, newest 2025-12-16 at $3,800
+- **PSA 6**: 4 sales, newest 2026-08-19 at $7,800
 - **PSA 4**: 3 sales, newest 2026-12-07 at $6,150
+- **PSA 3**: 1 sale, newest 2025-09-20 at $1,499
+- **PSA 2**: 2 sales, newest 2024-10-20 at $528
+- **PSA 1**: 1 sale, newest 2026-06-11 at $1,475
+- **CGC 8.5**: 2 sales, newest 2026-08-23 at $6,600
+- **BGS 8.5**: 2 sales, newest 2024-09-15 at $1,440
+- **CGC 6.5**: 1 sale, newest 2025-11-04 at $2,142
 
 ## 2012 Pokémon Black and White Promo Japanese Super Rare Card Set Get Rayquaza Ex #145BWP
 `rayquaza-ex-japanese-promo-145` · checked 2026-12-21 · https://alt.xyz/itm/51991647-9acb-4139-b39c-91979fc02bf9/sold, https://alt.xyz/itm/8c44655e-a65b-4510-8a15-49ac72bb96f8/sold
