@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 404343 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 404464 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -74168,13 +74168,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2026-10-04 at $62
 
 ## 2011 Call of Legends English Reverse Holo Deoxys #2
-`deoxys-call-of-legends-reverse-holo-2` · checked 2026-12-20 · https://alt.xyz/itm/9e2bf692-403f-4e88-bf70-3a0113a8dd30/sold
+`deoxys-call-of-legends-reverse-holo-2` · checked 2026-12-20 · https://alt.xyz/itm/9e2bf692-403f-4e88-bf70-3a0113a8dd30/sold, https://alt.xyz/itm/efff484f-14f8-4483-963b-4e2ec0aaf87a/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-25 at $24,600
-- **PSA 9**: 3 sales, newest 2026-11-04 at $899
-- **PSA 7**: 3 sales, newest 2026-11-29 at $178
-- **CGC 9**: 2 sales, newest 2026-10-06 at $325
-- **CGC 8.5**: 2 sales, newest 2026-11-22 at $168
+- **PSA 10**: 7 sales, newest 2026-10-25 at $24,600
+- **PSA 9**: 16 sales, newest 2026-11-04 at $899
+- **PSA 8**: 16 sales, newest 2026-09-12 at $245
+- **PSA 7**: 6 sales, newest 2026-11-29 at $178
+- **PSA 6**: 3 sales, newest 2025-03-25 at $10
+- **PSA 1**: 1 sale, newest 2026-07-05 at $171
+- **CGC 9.5**: 2 sales, newest 2026-08-16 at $126
+- **CGC 9**: 5 sales, newest 2026-10-06 at $325
+- **CGC 8.5**: 4 sales, newest 2026-11-22 at $168
+- **BGS 8.5**: 1 sale, newest 2026-09-03 at $82
+- **CGC 7.5**: 1 sale, newest 2025-12-14 at $33
 
 ## 2011 Call of Legends English Reverse Holo Eevee #56
 `eevee-call-of-legends-reverse-holo-56` · checked 2026-12-20 · https://alt.xyz/itm/9d5aa9d1-9af1-45bd-966f-a2e5d1b6ab43/sold
@@ -75257,15 +75263,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 2 sales, newest 2026-11-29 at $91
 
 ## 2011 Pokémon Call of Legends Holo Deoxys #2
-`deoxys-call-of-legends-holo-2` · checked 2026-12-20 · https://alt.xyz/itm/fde39984-c9d2-4607-929e-5cc96325067d/sold
+`deoxys-call-of-legends-holo-2` · checked 2026-12-20 · https://alt.xyz/itm/fde39984-c9d2-4607-929e-5cc96325067d/sold, https://alt.xyz/itm/0d3e7f39-50ea-4386-bb39-d342c5eedf88/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-25 at $24,600
-- **PSA 9**: 2 sales, newest 2026-10-06 at $2,800
-- **PSA 8**: 7 sales, newest 2026-11-24 at $355
-- **PSA 7**: 4 sales, newest 2026-12-16 at $173
+- **PSA 10**: 14 sales, newest 2026-10-25 at $24,600
+- **PSA 9**: 15 sales, newest 2026-10-06 at $2,800
+- **PSA 8**: 11 sales, newest 2026-11-24 at $355
+- **PSA 7**: 14 sales, newest 2026-12-16 at $173
+- **PSA 6**: 2 sales, newest 2024-12-28 at $21
+- **PSA 5**: 2 sales, newest 2026-07-10 at $30
 - **PSA 1**: 2 sales, newest 2026-10-25 at $108
-- **CGC 8.5**: 2 sales, newest 2026-11-15 at $257
-- **CGC 8**: 3 sales, newest 2026-12-15 at $97
+- **CGC 9**: 8 sales, newest 2026-03-12 at $77
+- **CGC 8.5**: 6 sales, newest 2026-11-15 at $257
+- **CGC 8**: 4 sales, newest 2026-12-15 at $97
+- **CGC 7**: 1 sale, newest 2025-01-08 at $10
+- **BGS 9.5**: 3 sales, newest 2026-09-10 at $1,100
+- **BGS 8.5**: 1 sale, newest 2026-08-16 at $116
+- **BGS 8**: 1 sale, newest 2022-12-11 at $16
+- **CGC 7.5**: 7 sales, newest 2026-06-28 at $34
 
 ## 2011 Pokémon Call of Legends Holo Deoxys #SL1
 `deoxys-call-of-legends-holo-sl1` · checked 2026-12-20 · https://alt.xyz/itm/aa996bfd-66bf-4c1a-8e80-ee78a2ab576c/sold, https://alt.xyz/itm/5376976c-f801-4dea-bf10-fabd03ad3406/sold
