@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 421741 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 421789 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -81902,10 +81902,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-14 at $150
 
 ## 2012 Pokémon Dragon Blade 1st Edition Japanese Krookodile #55
-`krookodile-japanese-dragon-blade-1st-edition-55` · checked 2026-12-20 · https://alt.xyz/itm/f863c10c-90e9-462c-96a9-d0d03f31f439/sold
+`krookodile-japanese-dragon-blade-1st-edition-55` · checked 2026-12-21 · https://alt.xyz/itm/f863c10c-90e9-462c-96a9-d0d03f31f439/sold, https://alt.xyz/itm/6dedee67-f31d-4ac4-8133-a792cd028c42/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-17 at $750
-- **PSA 9**: 3 sales, newest 2026-12-14 at $355
+- **PSA 10**: 13 sales, newest 2026-12-17 at $750
+- **PSA 9**: 10 sales, newest 2026-12-14 at $355
+- **PSA 8**: 4 sales, newest 2025-12-24 at $120
+- **PSA 7**: 3 sales, newest 2026-06-10 at $214
+- **PSA 6**: 1 sale, newest 2026-08-13 at $74
+- **PSA 5**: 1 sale, newest 2026-03-06 at $70
+- **CGC 4**: 1 sale, newest 2026-11-01 at $49
+- **CGC Pristine 10**: 4 sales, newest 2026-12-17 at $1,572
 
 ## 2012 Pokémon Dragon Blade 1st Edition Japanese Magmortar #8
 `magmortar-japanese-dragon-blade-1st-edition-8` · checked 2026-12-20 · https://alt.xyz/itm/b63bcc79-ef1c-496d-8b57-9b7333b34b40/sold
@@ -82168,10 +82174,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-11-10 at $69
 
 ## 2012 Pokémon Japanese Black & White Cold Flare Keldeo Ex #61
-`keldeo-ex-japanese-cold-flare-61` · checked 2026-12-20 · https://alt.xyz/itm/2d4529ed-3ab7-4bad-b1a6-dff2f143b3e8/sold
+`keldeo-ex-japanese-cold-flare-61` · checked 2026-12-21 · https://alt.xyz/itm/2d4529ed-3ab7-4bad-b1a6-dff2f143b3e8/sold, https://alt.xyz/itm/565efc0e-e750-405b-9fad-03db3a2dca55/sold
 
-- **PSA 10**: 10 sales, newest 2026-12-13 at $473
-- **PSA 9**: 2 sales, newest 2026-10-04 at $59
+- **PSA 10**: 15 sales, newest 2026-12-13 at $473
+- **PSA 9**: 5 sales, newest 2026-10-04 at $70
+- **PSA 8**: 6 sales, newest 2026-12-19 at $133
+- **PSA 7**: 4 sales, newest 2026-09-27 at $37
+- **PSA 6**: 1 sale, newest 2026-02-04 at $37
+- **PSA 5**: 1 sale, newest 2026-09-13 at $61
 
 ## 2012 Pokémon Japanese Black & White Dragon Blade 1st Edition Milotic #11
 `milotic-japanese-dragon-blade-1st-edition-11` · checked 2026-12-20 · https://alt.xyz/itm/8618930a-0bcf-409f-b8f9-eba01cfc2efe/sold

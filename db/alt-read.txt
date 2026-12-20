@@ -11046,3 +11046,5 @@ samurott-boundaries-crossed-holo-41 | MACHINE-FAIL | 2026-12-21 | no exact match
 ditto-japanese-cold-flare-bw6-orange-holo-42 | MACHINE-FAIL | 2026-12-21 | machine error reading Alt page: TypeError: Cannot read properties of null (reading 'querySelectorAll')
 kyurem-dragon-vault-holo-21 | ONEREAD-DONE | 2026-12-21 | replaced 10 sales (last 12 months + Alt's span per grade) with 59 from Alt; pop 23 grades
 mew-ex-japanese-dragon-blast-bw5-green-51 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 11 from Alt; pop 14 grades
+keldeo-ex-japanese-cold-flare-61 | ONEREAD-DONE | 2026-12-21 | replaced 12 sales (last 12 months + Alt's span per grade) with 32 from Alt; pop 7 grades
+krookodile-japanese-dragon-blade-1st-edition-55 | ONEREAD-DONE | 2026-12-21 | replaced 9 sales (last 12 months + Alt's span per grade) with 37 from Alt; pop 18 grades
