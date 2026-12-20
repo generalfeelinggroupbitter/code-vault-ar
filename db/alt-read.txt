@@ -10696,3 +10696,5 @@ jolteon-call-of-legends-reverse-holo-45 | ONEREAD-DONE | 2026-12-20 | replaced 1
 tropical-beach-star-promo-bw50 | ONEREAD-DONE | 2026-12-20 | replaced 6 sales (last 12 months + Alt's span per grade) with 26 from Alt; pop 7 grades
 lightning-energy-call-of-legends-promo-9195 | ONEREAD-DONE | 2026-12-20 | replaced 7 sales (last 12 months + Alt's span per grade) with 48 from Alt; pop 19 grades
 darumaka-japanese-promo-48 | ONEREAD-DONE | 2026-12-20 | replaced 2 sales (last 12 months + Alt's span per grade) with 7 from Alt; pop 4 grades
+grass-energy-call-of-legends-promo-holo-8895 | ONEREAD-DONE | 2026-12-20 | replaced 6 sales (last 12 months + Alt's span per grade) with 63 from Alt; pop 23 grades
+pikachu-japanese-hail-blizzard-1st-edition-23 | ONEREAD-DONE | 2026-12-20 | replaced 12 sales (last 12 months + Alt's span per grade) with 51 from Alt; pop 23 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 409364 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 409460 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -76439,11 +76439,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-10-29 at $999
 
 ## 2011 Pokémon Call of Legends Promo Crosshatch Play! Holo Grass Energy #8895
-`grass-energy-call-of-legends-promo-holo-8895` · checked 2026-12-20 · https://alt.xyz/itm/9529c6be-4b65-442e-89e9-8888897ee82c/sold
+`grass-energy-call-of-legends-promo-holo-8895` · checked 2026-12-20 · https://alt.xyz/itm/9529c6be-4b65-442e-89e9-8888897ee82c/sold, https://alt.xyz/itm/97a362fc-d002-4dae-88f8-13311513e7af/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-18 at $810
-- **PSA 9**: 1 sale, newest 2026-10-30 at $226
-- **PSA 8**: 2 sales, newest 2026-12-08 at $150
+- **PSA 10**: 16 sales, newest 2026-10-18 at $810
+- **PSA 9**: 16 sales, newest 2026-10-30 at $226
+- **PSA 8**: 14 sales, newest 2026-12-08 at $150
+- **PSA 7**: 3 sales, newest 2026-10-25 at $53
+- **PSA 6**: 2 sales, newest 2025-12-29 at $37
+- **CGC 10**: 1 sale, newest 2023-10-15 at $48
+- **CGC 9**: 3 sales, newest 2026-03-22 at $31
+- **CGC 8.5**: 1 sale, newest 2026-06-11 at $47
+- **CGC 8**: 2 sales, newest 2025-09-07 at $18
+- **CGC 7**: 3 sales, newest 2026-09-27 at $26
+- **CGC 7.5**: 2 sales, newest 2025-08-30 at $50
 
 ## 2011 Pokémon Call of Legends Promos Crosshatch Play Holo Darkness Energy #94
 `darkness-energy-call-of-legends-promo-holo-94` · checked 2026-12-20 · https://alt.xyz/itm/94620142-5de6-4f70-9e83-f4bccc115548/sold, https://alt.xyz/itm/48ecf169-0b4b-4366-807c-a2531c3cbb13/sold
@@ -77214,11 +77222,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-07 at $140
 
 ## 2011 Pokémon Hail Blizzard 1st Edition Japanese Pikachu #23
-`pikachu-japanese-hail-blizzard-1st-edition-23` · checked 2026-12-20 · https://alt.xyz/itm/c225e027-9617-4638-b443-78c4224d1ffb/sold
+`pikachu-japanese-hail-blizzard-1st-edition-23` · checked 2026-12-20 · https://alt.xyz/itm/c225e027-9617-4638-b443-78c4224d1ffb/sold, https://alt.xyz/itm/1b92badf-b061-480e-be3c-829820ce2c15/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-25 at $753
-- **PSA 9**: 8 sales, newest 2026-12-06 at $102
-- **PSA 8**: 1 sale, newest 2026-09-30 at $60
+- **PSA 10**: 15 sales, newest 2026-11-25 at $753
+- **PSA 9**: 16 sales, newest 2026-12-06 at $102
+- **PSA 8**: 8 sales, newest 2026-09-30 at $60
+- **PSA 7**: 3 sales, newest 2025-10-27 at $36
+- **PSA 6**: 1 sale, newest 2026-10-10 at $29
+- **CGC 10**: 3 sales, newest 2026-08-14 at $182
+- **CGC 9.5**: 1 sale, newest 2025-11-09 at $13
+- **CGC 4.5**: 1 sale, newest 2026-01-23 at $5
+- **CGC 5.5**: 1 sale, newest 2026-03-01 at $8
+- **CGC Authentic**: 2 sales, newest 2026-09-20 at $19
 
 ## 2011 Pokémon Hail Blizzard 1st Edition Japanese Raichu #24
 `raichu-japanese-hail-blizzard-1st-edition-24` · checked 2026-12-20 · https://alt.xyz/itm/5b7838a6-711b-4117-a085-6b30aae5b115/sold
