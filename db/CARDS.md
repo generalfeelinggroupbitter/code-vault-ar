@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 424752 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 424827 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -83457,16 +83457,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9.5**: 1 sale, newest 2026-10-10 at $55
 
 ## 2012 Pokémon Thunder Knuckle Japanese 1st Edition Metagross #27
-`metagross-japanese-thunder-knuckle-1st-edition-27` · checked 2026-12-20 · https://alt.xyz/itm/421693ed-e183-43e1-84d1-4bfab3307157/sold
+`metagross-japanese-thunder-knuckle-1st-edition-27` · checked 2026-12-21 · https://alt.xyz/itm/421693ed-e183-43e1-84d1-4bfab3307157/sold, https://alt.xyz/itm/47fc5b4e-0eb1-47e2-9427-c0a918562fc0/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-03 at $311
-- **PSA 9**: 2 sales, newest 2026-10-12 at $79
+- **PSA 10**: 15 sales, newest 2026-12-03 at $311
+- **PSA 9**: 16 sales, newest 2026-12-10 at $46
+- **PSA 8**: 3 sales, newest 2026-06-26 at $32
+- **PSA 7**: 1 sale, newest 2026-06-17 at $32
+- **CGC 10**: 2 sales, newest 2026-07-02 at $50
+- **CGC 9**: 2 sales, newest 2026-09-20 at $10
+- **CGC 8.5**: 3 sales, newest 2026-09-25 at $9
+- **CGC 6**: 3 sales, newest 2026-09-28 at $16
+- **CGC Authentic**: 1 sale, newest 2026-09-13 at $12
 
 ## 2012 Pokémon Thunder Knuckle Unlimited Japanese Hydreigon #36
-`hydreigon-japanese-thunder-knuckle-36` · checked 2026-12-20 · https://alt.xyz/itm/3bda94bb-5aaf-405d-803b-3219fc0c6474/sold
+`hydreigon-japanese-thunder-knuckle-36` · checked 2026-12-21 · https://alt.xyz/itm/3bda94bb-5aaf-405d-803b-3219fc0c6474/sold, https://alt.xyz/itm/e2b1ad70-af42-4d3f-b7ca-a9705617f64d/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-13 at $324
-- **PSA 9**: 1 sale, newest 2026-12-08 at $57
+- **PSA 10**: 16 sales, newest 2026-12-13 at $324
+- **PSA 9**: 15 sales, newest 2026-12-08 at $57
+- **PSA 8**: 4 sales, newest 2025-03-15 at $9
+- **PSA 7**: 1 sale, newest 2025-10-04 at $19
+- **CGC 10**: 2 sales, newest 2026-05-31 at $37
 
 ## 2012 Pokémon World Championships Promo Pesadelo Prism Darkrai Ex #63
 `darkrai-ex-world-championships-promo-63` · checked 2026-12-20 · https://alt.xyz/itm/2238b176-6532-417b-8436-35d6e9f4fe05/sold
