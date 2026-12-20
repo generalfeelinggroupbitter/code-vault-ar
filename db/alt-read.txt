@@ -10868,3 +10868,5 @@ entei-ex-dark-explorers-103 | ONEREAD-DONE | 2026-12-21 | replaced 24 sales (las
 mew-ex-dragons-exalted-120 | ONEREAD-DONE | 2026-12-21 | replaced 61 sales (last 12 months + Alt's span per grade) with 141 from Alt; pop 35 grades
 giratina-ex-japanese-promo-146 | ONEREAD-DONE | 2026-12-21 | replaced 10 sales (last 12 months + Alt's span per grade) with 40 from Alt; pop 26 grades
 zekrom-ex-next-destinies-97 | ONEREAD-DONE | 2026-12-21 | replaced 47 sales (last 12 months + Alt's span per grade) with 121 from Alt; pop 35 grades
+lugia-ex-plasma-storm-holo-108 | ONEREAD-DONE | 2026-12-21 | replaced 27 sales (last 12 months + Alt's span per grade) with 94 from Alt; pop 33 grades
+groudon-ex-dark-explorers-106 | ONEREAD-DONE | 2026-12-21 | replaced 36 sales (last 12 months + Alt's span per grade) with 102 from Alt; pop 24 grades

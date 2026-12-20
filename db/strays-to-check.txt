@@ -1852,3 +1852,8 @@ zekrom-ex-next-destinies-97 | PSA 4 | $16 | 2024-03-21 | Alt-reported eBay (auct
 zekrom-ex-next-destinies-97 | PSA 3 | $16 | 2023-12-17 | Alt-reported eBay (auction) | grade median $138 | OPEN
 zekrom-ex-next-destinies-97 | PSA 1 | $38 | 2022-11-20 | Alt-reported eBay (auction) | grade median $226 | OPEN
 zekrom-ex-next-destinies-97 | PSA 5 | $17 | 2021-10-28 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $102 | OPEN
+lugia-ex-plasma-storm-holo-108 | PSA 7 | $15 | 2025-07-02 | Alt-reported eBay (auction) | grade median $74 | OPEN
+lugia-ex-plasma-storm-holo-108 | PSA 7 | $13 | 2025-06-09 | Alt-reported eBay (auction) | grade median $74 | OPEN
+lugia-ex-plasma-storm-holo-108 | PSA 7 | $18 | 2025-04-19 | Alt-reported eBay (auction) | grade median $74 | OPEN
+groudon-ex-dark-explorers-106 | BGS 8.5 | $173 | 2026-08-30 | Alt-reported eBay (auction) | grade median $1,050 | OPEN
+groudon-ex-dark-explorers-106 | PSA 5 | $70 | 2024-10-08 | Alt-reported eBay (auction) | grade median $320 | OPEN

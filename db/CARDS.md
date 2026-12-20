@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 413776 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 413909 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -79460,16 +79460,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-11-01 at $105
 
 ## 2012 Pokémon Black and White Dark Explorers Groudon Ex #106
-`groudon-ex-dark-explorers-106` · checked 2026-12-20 · https://alt.xyz/itm/cd370e26-3861-40c9-a808-0cc55fa53c07/sold
+`groudon-ex-dark-explorers-106` · checked 2026-12-21 · https://alt.xyz/itm/cd370e26-3861-40c9-a808-0cc55fa53c07/sold, https://alt.xyz/itm/170d6747-ed49-4fcd-afd3-3da582560b52/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-01 at $84,000
-- **PSA 9**: 6 sales, newest 2026-12-09 at $6,600
-- **PSA 8**: 8 sales, newest 2026-12-13 at $2,200
-- **PSA 7**: 11 sales, newest 2026-12-13 at $576
-- **PSA 6**: 5 sales, newest 2026-12-14 at $652
-- **PSA 5**: 1 sale, newest 2026-10-09 at $550
-- **PSA 1**: 1 sale, newest 2026-11-28 at $390
+- **PSA 10**: 9 sales, newest 2026-11-01 at $84,000
+- **PSA 9**: 14 sales, newest 2026-12-09 at $6,600
+- **PSA 8**: 13 sales, newest 2026-12-13 at $2,200
+- **PSA 7**: 14 sales, newest 2026-12-13 at $576
+- **PSA 6**: 16 sales, newest 2026-12-14 at $652
+- **PSA 5**: 13 sales, newest 2026-10-09 at $550
+- **PSA 4**: 3 sales, newest 2026-07-05 at $432
+- **PSA 2**: 3 sales, newest 2026-05-16 at $220
+- **PSA 1**: 5 sales, newest 2026-11-28 at $390
+- **CGC 8.5**: 1 sale, newest 2025-06-13 at $140
+- **CGC 8**: 1 sale, newest 2025-06-14 at $300
+- **BGS 9**: 4 sales, newest 2026-04-12 at $1,900
+- **BGS 8.5**: 3 sales, newest 2026-09-04 at $1,050
 - **BGS 8**: 1 sale, newest 2026-10-17 at $947
+- **SGC 8.5**: 2 sales, newest 2024-09-01 at $226
 
 ## 2012 Pokémon Black and White Dark Explorers Groudon Ex #54
 `groudon-ex-dark-explorers-54` · checked 2026-12-20 · https://alt.xyz/itm/c5f41a6e-c873-4d00-af39-594256bb13c6/sold
@@ -80402,16 +80409,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-11-22 at $750
 
 ## 2012 Pokémon Black and White Plasma Storm Holo Lugia Ex #108
-`lugia-ex-plasma-storm-holo-108` · checked 2026-12-20 · https://alt.xyz/itm/e0ed9af4-3b73-4693-a3b4-40f500621a98/sold
+`lugia-ex-plasma-storm-holo-108` · checked 2026-12-21 · https://alt.xyz/itm/e0ed9af4-3b73-4693-a3b4-40f500621a98/sold, https://alt.xyz/itm/27491a4f-53e4-41a1-a038-b3b239df9c3a/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-01 at $18,600
-- **PSA 9**: 8 sales, newest 2026-12-13 at $860
-- **PSA 8**: 4 sales, newest 2026-12-09 at $375
-- **PSA 7**: 5 sales, newest 2026-12-12 at $153
-- **PSA 6**: 2 sales, newest 2026-12-18 at $90
-- **PSA 5**: 1 sale, newest 2026-12-13 at $76
-- **CGC 8.5**: 2 sales, newest 2026-11-12 at $173
-- **CGC 7.5**: 2 sales, newest 2026-12-01 at $199
+- **PSA 10**: 14 sales, newest 2026-11-01 at $18,600
+- **PSA 9**: 15 sales, newest 2026-12-13 at $1,002
+- **PSA 8**: 14 sales, newest 2026-12-20 at $350
+- **PSA 7**: 13 sales, newest 2026-12-12 at $153
+- **PSA 6**: 9 sales, newest 2026-12-18 at $90
+- **PSA 5**: 3 sales, newest 2026-12-13 at $76
+- **PSA 3**: 1 sale, newest 2026-08-01 at $30
+- **PSA 1**: 3 sales, newest 2026-10-06 at $200
+- **CGC 10**: 1 sale, newest 2023-11-13 at $85
+- **CGC 8.5**: 8 sales, newest 2026-11-12 at $173
+- **CGC 8**: 1 sale, newest 2026-09-02 at $65
+- **CGC 7**: 3 sales, newest 2025-08-07 at $40
+- **BGS 8**: 1 sale, newest 2026-08-20 at $41
+- **CGC 4.5**: 1 sale, newest 2026-10-12 at $40
+- **CGC 6**: 1 sale, newest 2024-10-20 at $10
+- **CGC 6.5**: 2 sales, newest 2026-08-30 at $25
+- **CGC 7.5**: 4 sales, newest 2026-12-01 at $199
 
 ## 2012 Pokémon Black and White Plasma Storm Holo Victini Ex #131
 `victini-ex-plasma-storm-holo-131` · checked 2026-12-20 · https://alt.xyz/itm/1f212683-43c4-4296-8c72-b6ef92c36091/sold
