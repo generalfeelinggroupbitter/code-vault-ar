@@ -10832,3 +10832,5 @@ regigigas-japanese-hail-blizzard-55 | ONEREAD-DONE | 2026-12-21 | replaced 2 sal
 growlithe-japanese-reshiram-ex-battle-strength-deck-1 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 5 from Alt; pop 3 grades
 shelmet-crshtch-holo-noble-victories-staff-holo-11 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 12 from Alt; pop 5 grades
 feraligatr-call-of-legends-25 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 14 from Alt; pop 15 grades
+kyurem-ex-japanese-hail-blizzard-1st-edition-22 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 23 from Alt; pop 13 grades
+flareon-japanese-dark-rush-1st-edition-8 | ONEREAD-DONE | 2026-12-21 | replaced 5 sales (last 12 months + Alt's span per grade) with 57 from Alt; pop 15 grades
