@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 423482 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 423547 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -82187,10 +82187,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 2 sales, newest 2024-12-08 at $174
 
 ## 2012 Pokémon Dragon Blade Japanese 1st Edition Hoohex Holo R #9
-`hoohex-holo-r-japanese-dragon-blade-1st-edition-holo-9` · checked 2026-12-20 · https://alt.xyz/itm/caa75f04-3471-4491-98b2-7f2c68f2a813/sold
+`hoohex-holo-r-japanese-dragon-blade-1st-edition-holo-9` · checked 2026-12-21 · https://alt.xyz/itm/caa75f04-3471-4491-98b2-7f2c68f2a813/sold, https://alt.xyz/itm/1ab93fc6-bb07-4f87-ac80-b5f5db3243ed/sold
 
-- **PSA 10**: 7 sales, newest 2026-11-05 at $200
-- **PSA 9**: 1 sale, newest 2026-10-10 at $60
+- **PSA 10**: 16 sales, newest 2026-11-05 at $200
+- **PSA 9**: 13 sales, newest 2026-10-11 at $50
+- **PSA 8**: 4 sales, newest 2026-09-08 at $21
+- **PSA 7**: 1 sale, newest 2023-11-30 at $13
+- **PSA 5**: 1 sale, newest 2023-04-26 at $12
 
 ## 2012 Pokémon Dragon Blast 1st Edition Japanese Ampharos #21
 `ampharos-japanese-dragon-blast-1st-edition-21` · checked 2026-12-20 · https://alt.xyz/itm/179f4220-4cd9-43c7-a58e-6256c454744b/sold
@@ -82774,10 +82777,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 1 sale, newest 2022-03-29 at $100
 
 ## 2012 Pokémon Plasma Gale 1st Edition Japanese Cobalion Ex #73
-`cobalion-ex-japanese-plasma-gale-1st-edition-73` · checked 2026-12-20 · https://alt.xyz/itm/f651a6f8-7f45-4012-9306-397e7aa9b97f/sold
+`cobalion-ex-japanese-plasma-gale-1st-edition-73` · checked 2026-12-21 · https://alt.xyz/itm/f651a6f8-7f45-4012-9306-397e7aa9b97f/sold, https://alt.xyz/itm/4f8e1728-5044-4d8b-bb57-da3d7360ba7c/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-06 at $330
-- **PSA 8**: 1 sale, newest 2026-10-11 at $68
+- **PSA 10**: 16 sales, newest 2026-12-06 at $330
+- **PSA 9**: 15 sales, newest 2026-09-09 at $71
+- **PSA 8**: 2 sales, newest 2026-10-11 at $68
+- **PSA 7**: 1 sale, newest 2025-04-11 at $30
+- **PSA 6**: 2 sales, newest 2025-10-11 at $25
+- **PSA 3**: 1 sale, newest 2025-01-19 at $16
+- **CGC 9**: 2 sales, newest 2026-11-24 at $46
+- **CGC 4.5**: 1 sale, newest 2026-11-10 at $25
+- **CGC 7.5**: 1 sale, newest 2026-04-26 at $29
+- **CGC Authentic**: 1 sale, newest 2026-02-20 at $12
 
 ## 2012 Pokémon Plasma Gale 1st Edition Japanese Holo Crobat #29
 `crobat-japanese-plasma-gale-1st-edition-holo-29` · checked 2026-12-20 · https://alt.xyz/itm/f705a2a0-b089-40ec-9691-4381db9cf3ad/sold
