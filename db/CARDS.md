@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 408173 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 408240 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -74250,14 +74250,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8**: 1 sale, newest 2026-02-15 at $676
 
 ## 2011 Dark Rush - Bw4 Japanese 1st Edition Darkrai Ex #72
-`darkrai-ex-japanese-dark-rush-bw4-1st-edition-72` · checked 2026-12-20 · https://alt.xyz/itm/a1c345bb-a447-49ce-beff-354d66a948b8/sold
+`darkrai-ex-japanese-dark-rush-bw4-1st-edition-72` · checked 2026-12-20 · https://alt.xyz/itm/a1c345bb-a447-49ce-beff-354d66a948b8/sold, https://alt.xyz/itm/760c71b9-6542-4527-ac0e-5e4937112332/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-15 at $1,400
-- **PSA 9**: 5 sales, newest 2026-11-24 at $400
-- **PSA 8**: 2 sales, newest 2026-10-15 at $248
-- **PSA 7**: 1 sale, newest 2026-10-05 at $156
-- **PSA 1**: 1 sale, newest 2026-12-08 at $176
-- **CGC 8.5**: 1 sale, newest 2026-11-03 at $193
+- **PSA 9**: 16 sales, newest 2026-11-24 at $400
+- **PSA 8**: 10 sales, newest 2026-10-15 at $248
+- **PSA 7**: 4 sales, newest 2026-10-05 at $156
+- **PSA 5**: 4 sales, newest 2026-02-04 at $72
+- **PSA 4**: 2 sales, newest 2025-03-30 at $54
+- **PSA 3**: 1 sale, newest 2026-03-19 at $100
+- **PSA 1**: 2 sales, newest 2026-12-08 at $176
+- **CGC 10**: 4 sales, newest 2025-06-15 at $216
+- **CGC 9**: 3 sales, newest 2026-03-08 at $182
+- **CGC 8.5**: 2 sales, newest 2026-11-03 at $193
+- **BGS 9.5**: 1 sale, newest 2023-06-06 at $215
+- **BGS 9**: 1 sale, newest 2025-07-21 at $175
+- **CGC 6**: 1 sale, newest 2026-08-23 at $44
 
 ## 2011 Dark Rush - Bw4 Japanese 1st Edition Holo Zoroark #49
 `zoroark-japanese-dark-rush-bw4-1st-edition-holo-49` · checked 2026-12-20 · https://alt.xyz/itm/cb9db97f-7edd-4ce0-87cd-987607e21539/sold
@@ -76754,12 +76762,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 2 sales, newest 2026-07-29 at $52
 
 ## 2011 Pokémon Call of Legends Reverse Holo Seviper #51
-`seviper-call-of-legends-reverse-holo-51` · checked 2026-12-20 · https://alt.xyz/itm/727eaa9d-89cf-4ae9-9605-169f166316df/sold
+`seviper-call-of-legends-reverse-holo-51` · checked 2026-12-20 · https://alt.xyz/itm/727eaa9d-89cf-4ae9-9605-169f166316df/sold, https://alt.xyz/itm/91eb7b01-6729-4c18-aa97-f79a6dbf8491/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-15 at $1,770
-- **PSA 9**: 1 sale, newest 2026-10-07 at $350
-- **PSA 8**: 1 sale, newest 2026-10-22 at $51
+- **PSA 10**: 8 sales, newest 2026-11-15 at $1,770
+- **PSA 9**: 11 sales, newest 2026-10-07 at $350
+- **PSA 8**: 2 sales, newest 2026-10-22 at $51
+- **PSA 7**: 1 sale, newest 2026-11-13 at $41
+- **PSA 5**: 1 sale, newest 2026-09-24 at $8
 - **CGC 10**: 1 sale, newest 2026-10-04 at $190
+- **CGC 9**: 2 sales, newest 2026-11-05 at $30
+- **CGC 8.5**: 3 sales, newest 2026-11-30 at $30
+- **CGC Authentic**: 1 sale, newest 2025-02-09 at $8
 
 ## 2011 Pokémon Call of Legends Reverse Holo Slowking #32
 `slowking-call-of-legends-reverse-holo-32` · checked 2026-12-20 · https://alt.xyz/itm/e7780133-1ee9-468a-ae52-84defa44f0f4/sold, https://alt.xyz/itm/c278bb20-91fe-4083-bec8-f0d72054064e/sold

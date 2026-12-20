@@ -10660,3 +10660,5 @@ victory-cup-star-promo-bw30 | ONEREAD-DONE | 2026-12-20 | replaced 4 sales (last
 victini-noble-victories-staff-prerelease-holo-43 | ONEREAD-DONE | 2026-12-20 | replaced 10 sales (last 12 months + Alt's span per grade) with 48 from Alt; pop 15 grades
 virizion-japanese-promo-39 | ONEREAD-DONE | 2026-12-20 | replaced 2 sales (last 12 months + Alt's span per grade) with 26 from Alt; pop 7 grades
 snivy-1 | ONEREAD-DONE | 2026-12-20 | replaced 4 sales (last 12 months + Alt's span per grade) with 3 from Alt
+darkrai-ex-japanese-dark-rush-bw4-1st-edition-72 | ONEREAD-DONE | 2026-12-20 | replaced 26 sales (last 12 months + Alt's span per grade) with 67 from Alt; pop 23 grades
+seviper-call-of-legends-reverse-holo-51 | ONEREAD-DONE | 2026-12-20 | replaced 4 sales (last 12 months + Alt's span per grade) with 30 from Alt; pop 13 grades
