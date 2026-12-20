@@ -10988,3 +10988,5 @@ snorlax-japanese-plasma-gale-bw7-55 | ONEREAD-DONE | 2026-12-21 | replaced 5 sal
 pikachu-japanese-national-pokedex-beginning-oshawott-half-deck-13 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 11 from Alt; pop 16 grades
 giratina-ex-japanese-dragon-blast-1st-edition-53 | ONEREAD-DONE | 2026-12-21 | replaced 23 sales (last 12 months + Alt's span per grade) with 77 from Alt; pop 28 grades
 reshiram-ex-japanese-promo-158 | ONEREAD-DONE | 2026-12-21 | replaced 11 sales (last 12 months + Alt's span per grade) with 81 from Alt; pop 28 grades
+snorlax-japanese-plasma-gale-1st-edition-55 | ONEREAD-DONE | 2026-12-21 | replaced 14 sales (last 12 months + Alt's span per grade) with 67 from Alt; pop 22 grades
+heatran-ex-japanese-spiral-force-52 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 14 from Alt; pop 17 grades

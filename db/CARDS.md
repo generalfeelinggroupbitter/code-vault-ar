@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 419604 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 419668 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -81989,13 +81989,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 8 sales, newest 2026-12-03 at $300
 
 ## 2012 Pokémon Japanese Black & White Plasma Gale 1st Edition Snorlax #55
-`snorlax-japanese-plasma-gale-1st-edition-55` · checked 2026-12-20 · https://alt.xyz/itm/af031640-c0f5-45fc-b935-4653261be077/sold
+`snorlax-japanese-plasma-gale-1st-edition-55` · checked 2026-12-21 · https://alt.xyz/itm/af031640-c0f5-45fc-b935-4653261be077/sold, https://alt.xyz/itm/311a065f-0fb4-4f2c-8f58-408cead143f2/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-14 at $1,581
-- **PSA 9**: 3 sales, newest 2026-10-13 at $250
-- **PSA 8**: 4 sales, newest 2026-12-11 at $65
-- **PSA 7**: 3 sales, newest 2026-12-09 at $50
-- **CGC 9**: 1 sale, newest 2026-10-20 at $100
+- **PSA 10**: 11 sales, newest 2026-11-14 at $1,606
+- **PSA 9**: 15 sales, newest 2026-10-13 at $250
+- **PSA 8**: 16 sales, newest 2026-12-11 at $65
+- **PSA 7**: 8 sales, newest 2026-12-09 at $50
+- **PSA 6**: 3 sales, newest 2026-12-13 at $36
+- **PSA 4**: 1 sale, newest 2026-10-08 at $47
+- **PSA 1**: 1 sale, newest 2026-08-22 at $100
+- **CGC 10**: 2 sales, newest 2025-10-26 at $180
+- **CGC 9.5**: 1 sale, newest 2026-03-13 at $92
+- **CGC 9**: 2 sales, newest 2026-10-20 at $100
+- **CGC 8.5**: 2 sales, newest 2025-11-02 at $24
+- **CGC 8**: 2 sales, newest 2025-12-07 at $16
+- **CGC 7**: 1 sale, newest 2025-03-16 at $11
+- **CGC 5**: 2 sales, newest 2026-02-22 at $12
 
 ## 2012 Pokémon Japanese Black & White Plasma Gale Articuno Ex #16
 `articuno-ex-japanese-plasma-gale-16` · checked 2026-12-20 · https://alt.xyz/itm/e119ea0d-1899-4d4a-b191-3e68432935f6/sold
@@ -82112,11 +82121,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-11-07 at $55
 
 ## 2012 Pokémon Japanese Black & White Spiral Force Heatran Ex #52
-`heatran-ex-japanese-spiral-force-52` · checked 2026-12-20 · https://alt.xyz/itm/21b2bf26-54f1-4765-855a-a4b9e9c48a2b/sold
+`heatran-ex-japanese-spiral-force-52` · checked 2026-12-21 · https://alt.xyz/itm/21b2bf26-54f1-4765-855a-a4b9e9c48a2b/sold, https://alt.xyz/itm/ea32b6e7-ca3b-4a23-ab02-ce0f474e0b2d/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-28 at $2,750
-- **CGC 10**: 1 sale, newest 2026-12-04 at $199
-- **CGC 9**: 1 sale, newest 2026-11-22 at $113
+- **PSA 10**: 2 sales, newest 2026-11-28 at $2,750
+- **PSA 9**: 1 sale, newest 2025-04-27 at $70
+- **CGC 10**: 3 sales, newest 2026-12-04 at $199
+- **CGC 9.5**: 1 sale, newest 2024-06-06 at $19
+- **CGC 9**: 3 sales, newest 2026-11-22 at $113
+- **CGC 8.5**: 1 sale, newest 2026-09-06 at $31
+- **CGC 7.5**: 1 sale, newest 2026-11-14 at $40
+- **CGC Authentic**: 1 sale, newest 2026-06-28 at $26
+- **CGC Pristine 10**: 1 sale, newest 2025-03-25 at $83
 
 ## 2012 Pokémon Japanese Black & White Thunder Knuckle 1st Edition Dratini #38
 `dratini-japanese-thunder-knuckle-1st-edition-38` · checked 2026-12-20 · https://alt.xyz/itm/509b4b73-d933-4cc9-91c2-052855c0687e/sold
