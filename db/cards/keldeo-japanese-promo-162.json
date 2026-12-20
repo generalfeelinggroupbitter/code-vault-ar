@@ -1,0 +1,48 @@
+{
+ "id": "keldeo-japanese-promo-162",
+ "name": "2012 Pokémon Black and White Promo Japanese Original Keldeo Card Get! Campaign Keldeo #162BWP",
+ "game": "pokemon",
+ "match": [
+  "KELDEO",
+  "162BWP"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-08",
+   "g": "PSA 10",
+   "usd": 200,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-03",
+   "g": "PSA 10",
+   "usd": 200,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-02",
+   "g": "PSA 10",
+   "usd": 200,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-24",
+   "g": "PSA 10",
+   "usd": 160,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/2b47f837-6d14-4091-ab82-7aa727b6dc13/sold"
+ ],
+ "note": "Era sweep 2012 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4821 cards, 381005 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+5216 cards, 384834 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -76701,6 +76701,2522 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 
 - **PSA 10**: 2 sales, newest 2026-11-22 at $73
 
+## 2012 Black & White Promos Japanese Card Game Classroom Part. Prize Pikachu #151
+`pikachu-japanese-promo-151` · checked 2026-12-20 · https://alt.xyz/itm/5852d0b8-68f9-4690-bf67-1fdbc717bd71/sold
+
+- **PSA 10**: 1 sale, newest 2026-12-13 at $10,233
+- **PSA 9**: 2 sales, newest 2026-12-06 at $750
+- **PSA 8**: 2 sales, newest 2026-10-18 at $444
+- **PSA 7**: 1 sale, newest 2026-11-17 at $355
+- **PSA 1**: 3 sales, newest 2026-12-05 at $199
+
+## 2012 Black & White Promos Japanese Freeze Bolt Cold Flare Booster Box Purchase Flygon #157
+`flygon-japanese-promo-157` · checked 2026-12-20 · https://alt.xyz/itm/93f5e8e2-77e1-472d-b339-98bc975ffb06/sold
+
+- **PSA 10**: 1 sale, newest 2026-11-05 at $600
+- **PSA 9**: 1 sale, newest 2026-11-05 at $140
+
+## 2012 Black & White Promos Japanese March 2012 Gym Challenge Pack Bulbasaur #124
+`bulbasaur-japanese-promo-124` · checked 2026-12-20 · https://alt.xyz/itm/d5cde846-2ab7-4aca-898b-d51b0818b967/sold
+
+- **PSA 9**: 2 sales, newest 2026-11-15 at $174
+
+## 2012 Black & White Promos Japanese March 2012 Gym Challenge Pack Jigglypuff #127
+`jigglypuff-japanese-promo-127` · checked 2026-12-20 · https://alt.xyz/itm/06d12945-c8c6-4623-a5b2-1bd7adf31537/sold
+
+- **PSA 10**: 1 sale, newest 2026-09-22 at $500
+- **PSA 9**: 1 sale, newest 2026-12-17 at $102
+- **PSA 8**: 2 sales, newest 2026-12-15 at $62
+
+## 2012 Black & White Promos Japanese Mcdonald's Promotion Meloetta #160
+`meloetta-japanese-promo-160` · checked 2026-12-20 · https://alt.xyz/itm/c1406a39-46dd-41d7-b3e9-756757d5cb80/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-14 at $800
+
+## 2012 Black & White Promos Japanese Pokémon Card Game Bw National Illustrated Encyclopedia Prom Pikachu #163
+`pikachu-japanese-promo-163` · checked 2026-12-20 · https://alt.xyz/itm/02b6ff7d-d2e8-4ce3-ae3a-626d3e872760/sold
+
+- **PSA 9**: 1 sale, newest 2026-10-01 at $999
+- **PSA 8**: 2 sales, newest 2026-11-15 at $396
+
+## 2012 Black & White Promos Japanese September 2012 Gym Challenge Pack Wartortle #166
+`wartortle-japanese-promo-166` · checked 2026-12-20 · https://alt.xyz/itm/b1a612a0-5827-4e18-b42c-0fe6761735d8/sold
+
+- **PSA 9**: 2 sales, newest 2026-12-18 at $51
+
+## 2012 Black Kyurem-Ex Battle Strength Deck -Bkb Japanese Zapdos Ex #7
+`zapdos-ex-japanese-kyurem-battle-strength-deck-bkb-7` · checked 2026-12-20 · https://alt.xyz/itm/aa20b640-c63b-4765-b523-0c9543229325/sold
+
+- **PSA 10**: 1 sale, newest 2026-11-21 at $357
+- **PSA 8**: 1 sale, newest 2026-11-17 at $57
+
+## 2012 Black Star Promos - Black & White English Ex Tins Reshiram #BW36
+`reshiram-star-promo-bw36` · checked 2026-12-20 · https://alt.xyz/itm/fe6b78df-8ae3-4fab-96ea-a2de1f8aef77/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-10 at $15,363
+- **PSA 9**: 4 sales, newest 2026-12-12 at $600
+- **PSA 8**: 3 sales, newest 2026-10-11 at $153
+- **PSA 7**: 1 sale, newest 2026-10-11 at $180
+- **PSA 6**: 1 sale, newest 2026-10-25 at $81
+
+## 2012 Black Star Promos - Black & White English Ex Tins Zekrom #BW38
+`zekrom-star-promo-bw38` · checked 2026-12-20 · https://alt.xyz/itm/e7a1f35c-3db2-48ed-9116-c38501635e0f/sold
+
+- **PSA 10**: 1 sale, newest 2026-09-26 at $4,525
+- **PSA 9**: 1 sale, newest 2026-10-14 at $978
+- **PSA 7**: 1 sale, newest 2026-10-25 at $153
+- **PSA 1**: 1 sale, newest 2026-10-08 at $50
+- **BGS 9.5**: 1 sale, newest 2026-09-27 at $159
+
+## 2012 Boundaries Crossed English Black Kyurem Ex #101
+`black-kyurem-ex-boundaries-crossed-101` · checked 2026-12-20 · https://alt.xyz/itm/8a907a22-7f48-4cb9-9969-90fec1101ee8/sold
+
+- **PSA 10**: 9 sales, newest 2026-12-16 at $700
+- **PSA 9**: 3 sales, newest 2026-10-16 at $50
+- **PSA 8**: 1 sale, newest 2026-10-31 at $51
+
+## 2012 Boundaries Crossed English Black Kyurem Ex #145
+`black-kyurem-ex-boundaries-crossed-145` · checked 2026-12-20 · https://alt.xyz/itm/d9df8c3f-a9b2-4c55-8d59-b142f23b20e0/sold
+
+- **PSA 9**: 3 sales, newest 2026-11-23 at $2,236
+- **PSA 8**: 4 sales, newest 2026-12-13 at $690
+- **PSA 7**: 6 sales, newest 2026-12-16 at $405
+- **PSA 6**: 4 sales, newest 2026-11-09 at $523
+- **PSA 5**: 2 sales, newest 2026-10-30 at $400
+- **PSA 3**: 1 sale, newest 2026-12-09 at $270
+- **PSA 1**: 2 sales, newest 2026-12-15 at $300
+- **CGC 8**: 3 sales, newest 2026-12-13 at $345
+- **BGS 8.5**: 1 sale, newest 2026-12-03 at $468
+- **CGC 7.5**: 2 sales, newest 2026-11-16 at $395
+
+## 2012 Boundaries Crossed English Cosmos Holo (Cos. Holo) Furious Fists Two Pack Blister Scizor #94
+`scizor-boundaries-crossed-cosmos-holo-94` · checked 2026-12-20 · https://alt.xyz/itm/fbed49b9-19c6-4fef-9b6a-ca94df750492/sold
+
+- **PSA 5**: 2 sales, newest 2026-11-09 at $150
+
+## 2012 Boundaries Crossed English Secret Rare Holo Rocky Helmet #153
+`rocky-helmet-boundaries-crossed-holo-153` · checked 2026-12-20 · https://alt.xyz/itm/a54bda70-b3a6-49a8-8acc-96e8299149f6/sold
+
+- **PSA 10**: 1 sale, newest 2026-09-27 at $3,360
+- **PSA 9**: 1 sale, newest 2026-10-01 at $135
+- **PSA 8**: 1 sale, newest 2026-11-02 at $132
+- **PSA 7**: 1 sale, newest 2026-11-11 at $120
+
+## 2012 Bw Expansion Pack Dragon Selection 1st Edition Japanese Axew #012
+`axew-japanese-expansion-pack-dragon-selection-1st-edition-12` · checked 2026-12-20 · https://alt.xyz/itm/7571c9a7-04d2-4569-a84c-109b5a32b669/sold
+
+- **PSA 10**: 1 sale, newest 2026-09-27 at $203
+- **PSA 9**: 1 sale, newest 2026-10-19 at $100
+
+## 2012 Bw Expansion Pack Dragon Selection 1st Edition Japanese Axew #013
+`axew-japanese-expansion-pack-dragon-selection-1st-edition-13` · checked 2026-12-20 · https://alt.xyz/itm/301e080d-5f57-4920-a466-7dd16a8ca67a/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-17 at $156
+- **PSA 9**: 1 sale, newest 2026-09-24 at $100
+
+## 2012 Bw Expansion Pack Dragon Selection 1st Edition Japanese Dratini #001
+`dratini-japanese-expansion-pack-dragon-selection-1st-edition-1` · checked 2026-12-20 · https://alt.xyz/itm/ca1b700b-cd45-4cda-865f-4a6016b7346c/sold
+
+- **PSA 10**: 3 sales, newest 2026-12-11 at $175
+
+## 2012 Bw Expansion Pack Dragon Selection 1st Edition Japanese Fraxure #015
+`fraxure-japanese-expansion-pack-dragon-selection-1st-edition-15` · checked 2026-12-20 · https://alt.xyz/itm/01a4962b-9f3f-40b1-99bb-e52c0b58fdf8/sold
+
+- **PSA 10**: 3 sales, newest 2026-11-09 at $140
+
+## 2012 Bw National Pokedex Beginning Oshawott Half Deck Japanese Pikachu #013
+`pikachu-japanese-national-pokedex-beginning-oshawott-half-deck-13` · checked 2026-12-20 · https://alt.xyz/itm/39220518-0286-4950-86f3-96cdfa14a64a/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-04 at $2,905
+- **PSA 8**: 2 sales, newest 2026-12-06 at $89
+
+## 2012 Bw Team Plasma Battle Gift Set Japanese Cofagrigus #004
+`cofagrigus-japanese-team-plasma-battle-gift-set-4` · checked 2026-12-20 · https://alt.xyz/itm/f8a6ee86-2760-40d9-9c1b-8bca68498f8f/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-25 at $265
+- **PSA 9**: 1 sale, newest 2026-11-21 at $83
+
+## 2012 Cold Flare - Bw6 (Orange) Japanese 1st Edition Super Rare Keldeo #61
+`keldeo-japanese-cold-flare-bw6-orange-1st-edition-61` · checked 2026-12-20 · https://alt.xyz/itm/1301c7c5-e19c-4889-97be-be6e2e2c29a2/sold
+
+- **PSA 10**: 6 sales, newest 2026-12-06 at $492
+- **PSA 9**: 1 sale, newest 2026-11-29 at $120
+- **PSA 4**: 1 sale, newest 2026-10-13 at $54
+- **PSA 1**: 1 sale, newest 2026-10-02 at $60
+
+## 2012 Cold Flare - Bw6 (Orange) Japanese Holo Ditto #42
+`ditto-japanese-cold-flare-bw6-orange-holo-42` · checked 2026-12-20 · https://alt.xyz/itm/c2464742-8c9a-47d4-98cf-e2c3a7135bad/sold
+
+- **PSA 10**: 9 sales, newest 2026-10-31 at $1,303
+- **PSA 9**: 1 sale, newest 2026-11-28 at $120
+- **CGC 10**: 1 sale, newest 2026-10-11 at $250
+
+## 2012 Dark Explorers English Crosshatch Holo (Cross. Holo) City Championships - Staff Eevee #84
+`eevee-dark-explorers-staff-holo-84` · checked 2026-12-20 · https://alt.xyz/itm/be49ff0f-8d0a-417a-8e6f-f7deb917f117/sold
+
+- **CGC 9.5**: 1 sale, newest 2026-10-14 at $1,000
+- **CGC 9**: 1 sale, newest 2026-10-07 at $425
+- **CGC 6**: 1 sale, newest 2026-11-01 at $204
+- **CGC 6.5**: 1 sale, newest 2026-10-11 at $252
+
+## 2012 Dark Explorers English Crosshatch Holo (Cross. Holo) State/Province/Territory Championships Vaporeon #25
+`vaporeon-dark-explorers-holo-25` · checked 2026-12-20 · https://alt.xyz/itm/5b55cd2f-b20d-43a6-a146-2dae7eb38ddd/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-09 at $4,000
+- **PSA 9**: 3 sales, newest 2026-11-08 at $203
+- **PSA 8**: 2 sales, newest 2026-10-10 at $130
+- **PSA 7**: 3 sales, newest 2026-11-30 at $132
+- **CGC 10**: 1 sale, newest 2026-11-08 at $588
+- **CGC 9**: 4 sales, newest 2026-12-13 at $77
+- **CGC 7**: 1 sale, newest 2026-12-06 at $52
+
+## 2012 Dark Explorers English Kyogre Ex #104
+`kyogre-ex-dark-explorers-104` · checked 2026-12-20 · https://alt.xyz/itm/25d51ed6-bb54-4ba6-8d0b-bd717a219a3a/sold
+
+- **PSA 9**: 6 sales, newest 2026-11-30 at $3,010
+- **PSA 8**: 11 sales, newest 2026-11-19 at $870
+- **PSA 7**: 4 sales, newest 2026-10-24 at $850
+- **PSA 6**: 3 sales, newest 2026-11-27 at $500
+- **PSA 5**: 2 sales, newest 2026-10-10 at $500
+- **PSA 4**: 1 sale, newest 2026-10-28 at $129
+- **PSA 1**: 1 sale, newest 2026-10-04 at $136
+- **CGC 9**: 1 sale, newest 2026-09-22 at $1,200
+- **CGC 8.5**: 1 sale, newest 2026-10-07 at $999
+- **BGS 8.5**: 2 sales, newest 2026-10-27 at $1,375
+- **CGC 7.5**: 1 sale, newest 2026-10-11 at $431
+
+## 2012 Dragon Blade - Bw5 (Orange) Japanese 1st Edition Super Rare Registeel Ex #52
+`registeel-ex-japanese-dragon-blade-bw5-orange-1st-edition-52` · checked 2026-12-20 · https://alt.xyz/itm/6733de77-02df-4edc-b82c-027e80cf7492/sold
+
+- **PSA 10**: 6 sales, newest 2026-12-04 at $500
+- **PSA 9**: 1 sale, newest 2026-10-07 at $130
+
+## 2012 Dragon Blast - Bw5 (Green) Japanese Mew Ex #51
+`mew-ex-japanese-dragon-blast-bw5-green-51` · checked 2026-12-20 · https://alt.xyz/itm/c6492fb5-656a-4cf9-9f6b-8edc0e3edb40/sold
+
+- **PSA 9**: 1 sale, newest 2026-10-18 at $1,151
+- **PSA 6**: 1 sale, newest 2026-10-03 at $410
+
+## 2012 Dragon Vault English Crosshatch Holo (Cross. Holo) Regional Championships - Staff Bagon #6
+`bagon-dragon-vault-staff-holo-6` · checked 2026-12-20 · https://alt.xyz/itm/7a92100c-8e44-47af-86dc-6f4e728236e9/sold
+
+- **CGC 8.5**: 1 sale, newest 2026-11-13 at $260
+- **CGC 7.5**: 1 sale, newest 2026-11-29 at $238
+
+## 2012 Dragons Exalted English Giratina Ex #124
+`giratina-ex-dragons-exalted-124` · checked 2026-12-20 · https://alt.xyz/itm/31213b3a-2ad2-4639-9531-a6ea26713b0d/sold
+
+- **PSA 9**: 1 sale, newest 2026-11-19 at $5,700
+- **PSA 8**: 16 sales, newest 2026-12-15 at $1,000
+- **PSA 7**: 8 sales, newest 2026-11-29 at $749
+- **PSA 6**: 5 sales, newest 2026-12-07 at $600
+- **PSA 5**: 4 sales, newest 2026-12-03 at $300
+- **PSA 4**: 1 sale, newest 2026-12-07 at $200
+- **PSA 2**: 1 sale, newest 2026-12-07 at $89
+- **PSA 1**: 2 sales, newest 2026-11-22 at $169
+- **BGS 8**: 2 sales, newest 2026-11-01 at $940
+- **CGC 6**: 1 sale, newest 2026-10-04 at $204
+- **CGC 6.5**: 1 sale, newest 2026-12-13 at $300
+- **CGC 7.5**: 2 sales, newest 2026-12-13 at $405
+
+## 2012 Dragons Exalted English Holo Krookodile #127
+`krookodile-dragons-exalted-holo-127` · checked 2026-12-20 · https://alt.xyz/itm/af290176-b856-4afe-bbae-322175fa2996/sold
+
+- **PSA 10**: 1 sale, newest 2026-11-01 at $21,600
+- **PSA 9**: 5 sales, newest 2026-12-13 at $756
+- **PSA 8**: 5 sales, newest 2026-12-18 at $500
+- **PSA 7**: 3 sales, newest 2026-11-16 at $500
+- **PSA 6**: 3 sales, newest 2026-10-21 at $244
+- **CGC 9**: 1 sale, newest 2026-11-01 at $456
+- **CGC 2**: 1 sale, newest 2026-10-24 at $70
+- **CGC 7.5**: 1 sale, newest 2026-10-18 at $198
+
+## 2012 Freeze Bolt - Bw6 (Blue) Japanese Golurk #64
+`golurk-japanese-freeze-bolt-bw6-blue-64` · checked 2026-12-20 · https://alt.xyz/itm/77fecdf9-0dbb-49ef-a9ed-4ecfd9f2c942/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-15 at $1,290
+- **CGC 4**: 1 sale, newest 2026-11-01 at $59
+
+## 2012 Freeze Bolt - Bw6 (Blue) Japanese Landorus Ex #40
+`landorus-ex-japanese-freeze-bolt-bw6-blue-40` · checked 2026-12-20 · https://alt.xyz/itm/e314fd40-0ad5-4b41-9bd8-4dfdd2374edc/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-04 at $140
+
+## 2012 Freeze Bolt - Bw6 (Blue) Japanese Landorus Ex #61
+`landorus-ex-japanese-freeze-bolt-bw6-blue-61` · checked 2026-12-20 · https://alt.xyz/itm/f3d5c04a-3b68-4edd-bcdd-7ca4db1522ee/sold
+
+- **PSA 10**: 1 sale, newest 2026-11-15 at $840
+- **PSA 9**: 1 sale, newest 2026-11-01 at $98
+
+## 2012 Freeze Bolt - Bw6 (Blue) Japanese Super Rare Holo Black Kyurem Ex #62
+`black-kyurem-ex-japanese-freeze-bolt-bw6-blue-holo-62` · checked 2026-12-20 · https://alt.xyz/itm/51f9d209-e226-45da-9e4d-e0b91ac12f5b/sold
+
+- **PSA 10**: 1 sale, newest 2026-09-30 at $3,400
+- **PSA 9**: 3 sales, newest 2026-12-14 at $650
+- **CGC 5.5**: 1 sale, newest 2026-11-29 at $52
+
+## 2012 Freeze Bolt - Bw6 (Blue) Japanese Super Rare Holo Cheren #63
+`cheren-japanese-freeze-bolt-bw6-blue-holo-63` · checked 2026-12-20 · https://alt.xyz/itm/0b5f565e-f224-4283-a825-0f954f55cdbf/sold
+
+- **PSA 10**: 3 sales, newest 2026-11-15 at $171
+
+## 2012 Master Deck Build Box Ex Japanese Mewtwo Ex #14
+`mewtwo-ex-japanese-master-deck-build-box-14` · checked 2026-12-20 · https://alt.xyz/itm/32170f05-9144-41b4-8fde-ee6507f50825/sold
+
+- **PSA 10**: 1 sale, newest 2026-12-15 at $180
+- **CGC 10**: 1 sale, newest 2026-11-02 at $100
+
+## 2012 Master Deck Build Box Ex Japanese Rayquaza Ex #25
+`rayquaza-ex-japanese-master-deck-build-box-25` · checked 2026-12-20 · https://alt.xyz/itm/04e4b08c-cc3f-4ca1-86e0-8ecee2dc4350/sold
+
+- **PSA 10**: 2 sales, newest 2026-12-06 at $760
+
+## 2012 Next Destinies English 2 White Bars To Left of Hp Holo Zoroark #102
+`zoroark-next-destinies-holo-102` · checked 2026-12-20 · https://alt.xyz/itm/df508555-8bda-43c3-8381-be12b84ddbfa/sold
+
+- **PSA 7**: 3 sales, newest 2026-10-25 at $1,006
+- **PSA 6**: 3 sales, newest 2026-11-25 at $354
+- **CGC 8**: 1 sale, newest 2026-11-28 at $499
+
+## 2012 Next Destinies English Cosmos Holo (Cos. Holo) Boundaries Crossed Blister Raichu #40
+`raichu-next-destinies-cosmos-holo-40` · checked 2026-12-20 · https://alt.xyz/itm/00e44f14-1d61-4aab-857b-e4d79e97d295/sold
+
+- **PSA 7**: 1 sale, newest 2026-10-04 at $516
+- **PSA 6**: 1 sale, newest 2026-09-24 at $393
+
+## 2012 Plasma Gale - Bw7 Japanese 1st Edition Line Holo Weezing #31
+`weezing-japanese-plasma-gale-bw7-1st-edition-holo-31` · checked 2026-12-20 · https://alt.xyz/itm/915a22f9-9605-4dba-85ab-a936a0474fe6/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-07 at $275
+- **CGC 10**: 1 sale, newest 2026-11-05 at $75
+
+## 2012 Plasma Gale - Bw7 Japanese Skyla #76
+`skyla-japanese-plasma-gale-bw7-76` · checked 2026-12-20 · https://alt.xyz/itm/c8858baa-2995-4b17-b692-6d77467e84a2/sold
+
+- **PSA 10**: 1 sale, newest 2026-12-06 at $1,283
+- **PSA 5**: 1 sale, newest 2026-12-12 at $158
+
+## 2012 Plasma Gale - Bw7 Japanese Snorlax #55
+`snorlax-japanese-plasma-gale-bw7-55` · checked 2026-12-20 · https://alt.xyz/itm/c895c795-7dd4-4356-9344-5b7d2e725df5/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-14 at $2,150
+- **PSA 9**: 1 sale, newest 2026-10-26 at $338
+- **PSA 8**: 1 sale, newest 2026-09-30 at $149
+- **PSA 7**: 1 sale, newest 2026-12-18 at $50
+
+## 2012 Pokémon Black & White Boundaries Crossed Bcr-Cosmos Emboar-Holo #26
+`emboar-holo-boundaries-crossed-cosmos-holo-26` · checked 2026-12-20 · https://alt.xyz/itm/7a6c9f56-c29a-421d-b765-c7d7b9abde90/sold
+
+- **PSA 8**: 1 sale, newest 2026-10-25 at $80
+- **PSA 7**: 1 sale, newest 2026-10-06 at $55
+
+## 2012 Pokémon Black & White Boundaries Crossed Cracked Ice Black Kyurem #100
+`black-kyurem-boundaries-crossed-cracked-ice-100` · checked 2026-12-20 · https://alt.xyz/itm/f9737c20-b7c8-4f57-b27b-56751f5a1cf5/sold
+
+- **PSA 8**: 1 sale, newest 2026-11-08 at $450
+- **PSA 7**: 1 sale, newest 2026-11-01 at $103
+- **CGC 9**: 1 sale, newest 2026-09-24 at $70
+
+## 2012 Pokémon Black & White Boundaries Crossed Cracked Ice White Kyurem #102
+`white-kyurem-boundaries-crossed-cracked-ice-102` · checked 2026-12-20 · https://alt.xyz/itm/0b625b16-d40c-42f6-9873-00ddec25b352/sold
+
+- **PSA 8**: 1 sale, newest 2026-11-28 at $153
+- **PSA 7**: 2 sales, newest 2026-11-01 at $108
+- **BGS 9**: 1 sale, newest 2026-11-08 at $100
+
+## 2012 Pokémon Black & White Boundaries Crossed Holo Electivire #54
+`electivire-boundaries-crossed-holo-54` · checked 2026-12-20 · https://alt.xyz/itm/4ceb97c4-e123-4de9-8aa2-0efbfec0d71f/sold
+
+- **PSA 10**: 1 sale, newest 2026-11-19 at $8,700
+- **PSA 8**: 1 sale, newest 2026-10-30 at $53
+- **CGC 10**: 1 sale, newest 2026-10-09 at $300
+
+## 2012 Pokémon Black & White Dark Explorers 3rd Place Pokémon League Scyther-Holo #4
+`scyther-holo-dark-explorers-holo-4` · checked 2026-12-20 · https://alt.xyz/itm/e0085a77-6127-4bf1-af3d-53c5d648704e/sold
+
+- **PSA 9**: 1 sale, newest 2026-11-11 at $218
+- **PSA 8**: 1 sale, newest 2026-11-30 at $91
+
+## 2012 Pokémon Black & White Dark Explorers Cracked Ice Cofagrigus #52
+`cofagrigus-dark-explorers-cracked-ice-52` · checked 2026-12-20 · https://alt.xyz/itm/cde59151-2cf1-4ec0-9072-4d78aba27103/sold
+
+- **PSA 10**: 1 sale, newest 2026-09-27 at $2,200
+- **PSA 9**: 1 sale, newest 2026-09-23 at $85
+
+## 2012 Pokémon Black & White Dark Explorers Crosshatch-2012 Winter Regional Championships-Staff Flareon #12
+`flareon-dark-explorers-staff-12` · checked 2026-12-20 · https://alt.xyz/itm/e29c47ad-ff7c-4d6e-b233-ab7fd355ecd4/sold
+
+- **PSA 9**: 3 sales, newest 2026-12-17 at $1,250
+- **CGC 10**: 3 sales, newest 2026-10-06 at $1,800
+- **CGC 8.5**: 1 sale, newest 2026-12-05 at $750
+- **CGC 6**: 1 sale, newest 2026-09-26 at $600
+- **CGC 7.5**: 1 sale, newest 2026-10-20 at $800
+
+## 2012 Pokémon Black & White Dark Explorers Pokémon Catcher #111
+`pokemon-catcher-dark-explorers-111` · checked 2026-12-20 · https://alt.xyz/itm/e48279ee-ec4c-4add-bc9b-60fc74801ef5/sold
+
+- **PSA 9**: 2 sales, newest 2026-11-19 at $350
+- **PSA 6**: 1 sale, newest 2026-11-10 at $67
+
+## 2012 Pokémon Black & White Dark Explorers Professor Program Professor Juniper #98
+`professor-juniper-dark-explorers-98` · checked 2026-12-20 · https://alt.xyz/itm/bf5f3960-e2e0-4aec-a54a-e7d0cad07674/sold
+
+- **PSA 9**: 1 sale, newest 2026-10-04 at $186
+- **CGC 10**: 1 sale, newest 2026-12-13 at $183
+
+## 2012 Pokémon Black & White Dragon Vault Bagon #6
+`bagon-dragon-vault-holo-6` · checked 2026-12-20 · https://alt.xyz/itm/0514cd1d-30e7-4d53-b386-7bab3ba81c40/sold, https://alt.xyz/itm/debe4b43-9e4f-47b2-ab5d-1c916d384685/sold, https://alt.xyz/itm/4b9c77dd-4364-4b03-a35f-f965380c9ed5/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-19 at $1,860
+- **PSA 9**: 3 sales, newest 2026-11-10 at $199
+- **PSA 8**: 1 sale, newest 2026-12-01 at $70
+- **CGC 10**: 2 sales, newest 2026-11-10 at $130
+- **CGC 8**: 1 sale, newest 2026-11-29 at $80
+
+## 2012 Pokémon Black & White Dragon Vault Cosmos Holo Salamence #8
+`salamence-dragon-vault-cosmos-holo-8` · checked 2026-12-20 · https://alt.xyz/itm/2a579df0-9b81-4cb2-a38f-d55582bd0a4e/sold
+
+- **PSA 8**: 4 sales, newest 2026-12-06 at $285
+
+## 2012 Pokémon Black & White Dragon Vault Crosshatch-2013 Autumn Region Championships-Staff Bagon-Holo #6
+`bagon-holo-dragon-vault-staff-holo-6` · checked 2026-12-20 · https://alt.xyz/itm/af099dfb-9691-4ce8-a6af-a7dbb5ca5a50/sold
+
+- **PSA 7**: 2 sales, newest 2026-12-18 at $370
+
+## 2012 Pokémon Black & White Dragon Vault Crosshatch-2013 Spring Regional Championships Shelgon #7
+`shelgon-dragon-vault-7` · checked 2026-12-20 · https://alt.xyz/itm/9dc4614c-49b3-4f37-ae02-5d5b907da815/sold, https://alt.xyz/itm/a95d3674-873a-431f-9894-d6de64296f9d/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-01 at $4,000
+- **CGC 10**: 1 sale, newest 2026-10-16 at $135
+- **CGC 8.5**: 1 sale, newest 2026-11-29 at $80
+
+## 2012 Pokémon Black & White Dragon Vault Dragonair #3
+`dragonair-dragon-vault-3` · checked 2026-12-20 · https://alt.xyz/itm/a104cc40-046c-48c4-93a0-b210a00832b0/sold
+
+- **PSA 10**: 3 sales, newest 2026-11-08 at $4,050
+- **PSA 9**: 2 sales, newest 2026-11-29 at $163
+- **PSA 8**: 1 sale, newest 2026-10-03 at $75
+- **CGC 10**: 2 sales, newest 2026-11-23 at $270
+- **CGC 9.5**: 1 sale, newest 2026-12-06 at $111
+- **CGC 9**: 2 sales, newest 2026-12-06 at $57
+
+## 2012 Pokémon Black & White Dragon Vault Dratini #1
+`dratini-dragon-vault-1` · checked 2026-12-20 · https://alt.xyz/itm/5f4a755f-2a1f-4946-a6bc-cf53ea08cc48/sold
+
+- **PSA 9**: 2 sales, newest 2026-10-21 at $640
+- **PSA 8**: 1 sale, newest 2026-12-08 at $180
+
+## 2012 Pokémon Black & White Dragons Exalted Aggron #80
+`aggron-dragons-exalted-80` · checked 2026-12-20 · https://alt.xyz/itm/dc8ef970-2a8c-475a-99f1-ef6ff1babfb4/sold
+
+- **PSA 10**: 1 sale, newest 2026-11-08 at $11,400
+- **PSA 9**: 3 sales, newest 2026-12-06 at $58
+
+## 2012 Pokémon Black & White Dragons Exalted Altaria #84
+`altaria-dragons-exalted-84` · checked 2026-12-20 · https://alt.xyz/itm/0e37a531-8ce5-48f3-9870-1dd0aae38c00/sold
+
+- **PSA 10**: 3 sales, newest 2026-12-10 at $6,300
+- **PSA 9**: 1 sale, newest 2026-10-02 at $99
+- **PSA 8**: 1 sale, newest 2026-10-09 at $60
+
+## 2012 Pokémon Black & White Dragons Exalted Cosmos Gyarados #24
+`gyarados-dragons-exalted-cosmos-24` · checked 2026-12-20 · https://alt.xyz/itm/5d57f70f-8c7e-4e48-a524-9177d26cfefa/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-25 at $30,000
+- **PSA 9**: 3 sales, newest 2026-10-03 at $1,000
+- **PSA 8**: 1 sale, newest 2026-12-17 at $1,100
+- **PSA 6**: 1 sale, newest 2026-10-31 at $275
+- **PSA 1**: 1 sale, newest 2026-10-21 at $84
+
+## 2012 Pokémon Black & White Dragons Exalted Gyarados #24
+`gyarados-dragons-exalted-24` · checked 2026-12-20 · https://alt.xyz/itm/c3013fcb-ef67-4803-915d-86672cbdddf7/sold, https://alt.xyz/itm/00910cb5-a12a-4096-bb3a-1f4212ad5e8d/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-25 at $1,710
+- **PSA 9**: 2 sales, newest 2026-10-08 at $650
+- **PSA 8**: 2 sales, newest 2026-11-03 at $185
+
+## 2012 Pokémon Black & White Dragons Exalted Hydreigon #97
+`hydreigon-dragons-exalted-97` · checked 2026-12-20 · https://alt.xyz/itm/7a330685-6d96-47e4-97ca-1f0e9f5a53bb/sold
+
+- **PSA 9**: 2 sales, newest 2026-11-08 at $282
+- **PSA 8**: 1 sale, newest 2026-11-13 at $100
+- **CGC 10**: 1 sale, newest 2026-10-05 at $211
+
+## 2012 Pokémon Black & White Dragons Exalted Sigilyph #52
+`sigilyph-dragons-exalted-52` · checked 2026-12-20 · https://alt.xyz/itm/f4697e2e-9f59-4bdf-aca2-d410034709f3/sold
+
+- **PSA 9**: 2 sales, newest 2026-12-15 at $100
+
+## 2012 Pokémon Black & White Dragons Exalted Slaking #103
+`slaking-dragons-exalted-103` · checked 2026-12-20 · https://alt.xyz/itm/de2ec9d9-31f8-40eb-83f0-2bb62b87666d/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-23 at $1,701
+- **PSA 9**: 3 sales, newest 2026-10-10 at $145
+- **CGC 10**: 1 sale, newest 2026-10-25 at $126
+
+## 2012 Pokémon Black & White Dragons Exalted Terrakion Ex #121
+`terrakion-ex-dragons-exalted-121` · checked 2026-12-20 · https://alt.xyz/itm/cf3822af-0168-4e00-976c-266b6382153a/sold
+
+- **PSA 9**: 1 sale, newest 2026-09-30 at $748
+- **PSA 8**: 6 sales, newest 2026-12-01 at $200
+- **CGC 9**: 1 sale, newest 2026-09-24 at $150
+- **CGC 8.5**: 1 sale, newest 2026-11-01 at $67
+- **CGC 8**: 1 sale, newest 2026-11-07 at $63
+
+## 2012 Pokémon Black & White Next Destinies Cosmos Lucario #64
+`lucario-next-destinies-cosmos-64` · checked 2026-12-20 · https://alt.xyz/itm/0e9770d7-92a8-484a-9aad-af6ae3335c10/sold
+
+- **PSA 8**: 2 sales, newest 2026-10-25 at $150
+- **CGC 9**: 1 sale, newest 2026-10-07 at $150
+
+## 2012 Pokémon Black & White Next Destinies Cracked Ice Shinx #43
+`shinx-next-destinies-cracked-ice-43` · checked 2026-12-20 · https://alt.xyz/itm/77bfe0dd-825d-400c-8827-2a14c4b4839c/sold
+
+- **PSA 10**: 1 sale, newest 2026-09-27 at $6,600
+- **PSA 9**: 1 sale, newest 2026-10-16 at $597
+- **PSA 7**: 3 sales, newest 2026-11-09 at $81
+- **PSA 1**: 1 sale, newest 2026-12-03 at $162
+
+## 2012 Pokémon Black & White Next Destinies Holo Moltres #14
+`moltres-next-destinies-holo-14` · checked 2026-12-20 · https://alt.xyz/itm/82197eed-5e71-4278-9191-802ca2c07268/sold, https://alt.xyz/itm/d4ded5a5-c156-47be-b79e-c9b5cc914f77/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-25 at $10,200
+- **PSA 9**: 4 sales, newest 2026-12-17 at $300
+- **PSA 8**: 3 sales, newest 2026-12-13 at $120
+- **PSA 7**: 1 sale, newest 2026-11-28 at $215
+- **CGC 9**: 1 sale, newest 2026-10-25 at $55
+
+## 2012 Pokémon Black & White Next Destinies Incomplete Holo Error Zapdos-Holo #41
+`zapdos-holo-next-destinies-error-holo-41` · checked 2026-12-20 · https://alt.xyz/itm/91dd95ae-a060-4d16-bb55-d6a29265b806/sold
+
+- **PSA 9**: 2 sales, newest 2026-10-07 at $244
+
+## 2012 Pokémon Black & White Next Destinies Luxray #46
+`luxray-next-destinies-46` · checked 2026-12-20 · https://alt.xyz/itm/52df07d0-0dc8-4ed1-9b6d-14e7e0052736/sold
+
+- **PSA 10**: 1 sale, newest 2026-11-29 at $5,040
+- **PSA 9**: 1 sale, newest 2026-10-04 at $90
+
+## 2012 Pokémon Black & White Next Destinies Reverse Foil Gardevoir #57
+`gardevoir-next-destinies-reverse-holo-57` · checked 2026-12-20 · https://alt.xyz/itm/14fa132d-c5ea-4260-96f0-8ae3f26257c8/sold
+
+- **PSA 10**: 1 sale, newest 2026-11-08 at $10,200
+- **PSA 9**: 1 sale, newest 2026-11-29 at $156
+- **CGC 9**: 1 sale, newest 2026-12-06 at $66
+
+## 2012 Pokémon Black & White Next Destinies Voltage Vortex Theme Deck Zekrom #50
+`zekrom-next-destinies-holo-50` · checked 2026-12-20 · https://alt.xyz/itm/e5eaf50d-55f7-4a78-8d6d-4ca95a214eb8/sold, https://alt.xyz/itm/ee93d88f-884e-4d0e-a3b3-9f9f135824ae/sold, https://alt.xyz/itm/41ee27f0-adf1-4f2d-bb31-8714787d57f9/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-07 at $8,877
+- **PSA 9**: 1 sale, newest 2026-10-26 at $147
+- **CGC 9**: 1 sale, newest 2026-11-12 at $153
+
+## 2012 Pokémon Black & White Next Destinies Zapdos #41
+`zapdos-next-destinies-41` · checked 2026-12-20 · https://alt.xyz/itm/7f91097f-f3ce-4cb2-bcde-2b95e9dd6bc4/sold
+
+- **PSA 10**: 3 sales, newest 2026-11-29 at $7,989
+- **PSA 9**: 2 sales, newest 2026-12-02 at $203
+- **PSA 8**: 1 sale, newest 2026-11-23 at $103
+- **CGC 9**: 1 sale, newest 2026-10-25 at $58
+
+## 2012 Pokémon Black & White Promo Boundaries Crossed Flygon-Holo #BW53
+`flygon-holo-promo-holo-bw53` · checked 2026-12-20 · https://alt.xyz/itm/1c3b567d-fb8a-4fdf-b2be-246381840d04/sold
+
+- **PSA 9**: 3 sales, newest 2026-10-05 at $400
+- **CGC 9**: 2 sales, newest 2026-11-03 at $80
+
+## 2012 Pokémon Black & White Promo Boundaries Crossed-Staff Flygon #BW53
+`flygon-promo-staff-bw53` · checked 2026-12-20 · https://alt.xyz/itm/83a6fd71-1e34-4b19-83b1-52dae54a139c/sold
+
+- **PSA 10**: 1 sale, newest 2026-12-12 at $23,750
+- **PSA 8**: 2 sales, newest 2026-11-03 at $355
+- **PSA 7**: 1 sale, newest 2026-09-29 at $250
+
+## 2012 Pokémon Black & White Promo Cracked Ice-Dark Explorers Luxio #BW34
+`luxio-promo-cracked-ice-bw34` · checked 2026-12-20 · https://alt.xyz/itm/297b7253-3365-4eed-8310-f457d7fa3b4f/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-01 at $4,440
+- **PSA 9**: 2 sales, newest 2026-10-19 at $625
+- **PSA 8**: 1 sale, newest 2026-10-08 at $250
+- **CGC 9**: 1 sale, newest 2026-10-25 at $62
+
+## 2012 Pokémon Black & White Promo Crobat #BW51
+`crobat-promo-bw51` · checked 2026-12-20 · https://alt.xyz/itm/e1c65ccd-4a9e-42d1-8ce2-af0e6029a8b3/sold
+
+- **PSA 8**: 1 sale, newest 2026-10-10 at $200
+- **CGC 9**: 1 sale, newest 2026-10-07 at $88
+- **CGC 8**: 1 sale, newest 2026-11-22 at $66
+
+## 2012 Pokémon Black & White Promo Kyurem Ex #BW37
+`kyurem-ex-promo-bw37` · checked 2026-12-20 · https://alt.xyz/itm/82b4a018-309b-46eb-8560-7cc96cf0231c/sold
+
+- **PSA 9**: 1 sale, newest 2026-12-08 at $170
+- **PSA 8**: 1 sale, newest 2026-10-06 at $100
+- **PSA 7**: 1 sale, newest 2026-10-25 at $62
+
+## 2012 Pokémon Black & White Promo Mewtwo Collection Box Battle City #BW39
+`battle-city-promo-bw39` · checked 2026-12-20 · https://alt.xyz/itm/e619be24-bc7c-4a55-ba80-e16b790c53da/sold
+
+- **PSA 8**: 1 sale, newest 2026-11-06 at $150
+- **PSA 6**: 1 sale, newest 2026-10-02 at $125
+- **CGC 8.5**: 1 sale, newest 2026-11-08 at $56
+
+## 2012 Pokémon Black and White Boundaries Crossed Celebi Ex #9
+`celebi-ex-boundaries-crossed-9` · checked 2026-12-20 · https://alt.xyz/itm/4273ccba-2110-47b4-906d-4276af707191/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-22 at $5,100
+- **PSA 9**: 1 sale, newest 2026-11-28 at $220
+- **PSA 8**: 1 sale, newest 2026-11-12 at $154
+- **PSA 1**: 1 sale, newest 2026-09-25 at $51
+
+## 2012 Pokémon Black and White Boundaries Crossed Cresselia Ex #143
+`cresselia-ex-boundaries-crossed-143` · checked 2026-12-20 · https://alt.xyz/itm/6d68957a-5ca7-4243-8535-b270c6a7ac87/sold
+
+- **PSA 10**: 3 sales, newest 2026-12-16 at $20,000
+- **PSA 9**: 9 sales, newest 2026-11-22 at $516
+- **PSA 8**: 3 sales, newest 2026-12-09 at $222
+- **PSA 7**: 4 sales, newest 2026-11-24 at $130
+- **PSA 6**: 2 sales, newest 2026-12-01 at $125
+- **PSA 5**: 1 sale, newest 2026-09-30 at $90
+- **CGC 8.5**: 2 sales, newest 2026-11-20 at $180
+- **CGC 8**: 2 sales, newest 2026-11-12 at $183
+- **CGC 7.5**: 2 sales, newest 2026-11-12 at $51
+
+## 2012 Pokémon Black and White Boundaries Crossed Holo Blastoise #31
+`blastoise-boundaries-crossed-holo-31` · checked 2026-12-20 · https://alt.xyz/itm/a87eaf11-36e2-437c-a570-127e486fa2dd/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-11 at $10,500
+- **PSA 9**: 5 sales, newest 2026-10-23 at $800
+- **PSA 8**: 1 sale, newest 2026-10-01 at $130
+- **PSA 7**: 3 sales, newest 2026-11-30 at $100
+- **PSA 6**: 1 sale, newest 2026-11-01 at $50
+
+## 2012 Pokémon Black and White Boundaries Crossed Holo Celebi Ex #141
+`celebi-ex-boundaries-crossed-holo-141` · checked 2026-12-20 · https://alt.xyz/itm/e5fa9408-ce1b-4329-868a-9a692a2663ce/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-29 at $55,500
+- **PSA 9**: 6 sales, newest 2026-12-09 at $1,525
+- **PSA 8**: 3 sales, newest 2026-12-16 at $500
+- **PSA 7**: 6 sales, newest 2026-11-30 at $395
+- **PSA 6**: 5 sales, newest 2026-11-03 at $135
+- **PSA 5**: 2 sales, newest 2026-11-27 at $140
+- **PSA 1**: 1 sale, newest 2026-09-28 at $100
+- **CGC 8.5**: 2 sales, newest 2026-11-12 at $224
+- **BGS 7.5**: 1 sale, newest 2026-12-18 at $99
+- **CGC 7.5**: 4 sales, newest 2026-12-13 at $96
+- **PSA 8.5**: 1 sale, newest 2026-09-28 at $500
+
+## 2012 Pokémon Black and White Boundaries Crossed Holo Charizard #20
+`charizard-boundaries-crossed-holo-20` · checked 2026-12-20 · https://alt.xyz/itm/fcad512f-1895-4d4e-b340-7809877d03f4/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-22 at $22,260
+- **PSA 9**: 16 sales, newest 2026-12-04 at $565
+- **PSA 8**: 15 sales, newest 2026-12-10 at $184
+- **PSA 7**: 16 sales, newest 2026-12-16 at $103
+- **PSA 6**: 5 sales, newest 2026-12-02 at $57
+- **PSA 5**: 6 sales, newest 2026-11-14 at $75
+- **CGC 9.5**: 2 sales, newest 2026-12-11 at $225
+- **CGC 8**: 2 sales, newest 2026-10-13 at $199
+- **CGC 7**: 1 sale, newest 2026-10-23 at $125
+- **BGS 8.5**: 1 sale, newest 2026-12-01 at $161
+- **BGS 8**: 1 sale, newest 2026-12-14 at $140
+- **BGS 7.5**: 1 sale, newest 2026-10-05 at $200
+- **CGC 7.5**: 1 sale, newest 2026-10-01 at $75
+
+## 2012 Pokémon Black and White Boundaries Crossed Holo Cresselia Ex #67
+`cresselia-ex-boundaries-crossed-holo-67` · checked 2026-12-20 · https://alt.xyz/itm/b87e4637-3188-4a17-b224-c39055441510/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-04 at $6,900
+- **PSA 9**: 4 sales, newest 2026-12-03 at $85
+- **PSA 8**: 2 sales, newest 2026-10-09 at $128
+- **CGC 8**: 1 sale, newest 2026-11-01 at $93
+
+## 2012 Pokémon Black and White Boundaries Crossed Holo Ditto #108
+`ditto-boundaries-crossed-holo-108` · checked 2026-12-20 · https://alt.xyz/itm/cb0dc178-50a5-4f35-a245-2208e1d79189/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-11 at $20,400
+- **PSA 9**: 2 sales, newest 2026-10-11 at $810
+- **PSA 8**: 1 sale, newest 2026-11-01 at $123
+- **PSA 6**: 1 sale, newest 2026-11-01 at $61
+- **BGS 8**: 1 sale, newest 2026-12-01 at $123
+
+## 2012 Pokémon Black and White Boundaries Crossed Holo Keldeo Ex #142
+`keldeo-ex-boundaries-crossed-holo-142` · checked 2026-12-20 · https://alt.xyz/itm/7afd8170-007a-4bee-bf3a-48a522a4ee0b/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-04 at $27,600
+- **PSA 9**: 8 sales, newest 2026-12-07 at $1,000
+- **PSA 8**: 4 sales, newest 2026-12-07 at $350
+- **PSA 7**: 4 sales, newest 2026-11-01 at $252
+- **PSA 1**: 1 sale, newest 2026-12-06 at $157
+- **CGC 8.5**: 2 sales, newest 2026-10-11 at $156
+- **CGC 8**: 1 sale, newest 2026-11-12 at $220
+- **CGC 7.5**: 2 sales, newest 2026-10-11 at $86
+
+## 2012 Pokémon Black and White Boundaries Crossed Holo Meloetta #77
+`meloetta-boundaries-crossed-holo-77` · checked 2026-12-20 · https://alt.xyz/itm/6818a2e5-8149-47a5-928e-43459db433f9/sold
+
+- **PSA 9**: 1 sale, newest 2026-11-29 at $103
+- **CGC 9**: 1 sale, newest 2026-10-09 at $50
+
+## 2012 Pokémon Black and White Boundaries Crossed Holo Samurott #41
+`samurott-boundaries-crossed-holo-41` · checked 2026-12-20 · https://alt.xyz/itm/bf8d5f44-4e24-4536-b3f1-c5df82c8bb96/sold
+
+- **PSA 10**: 1 sale, newest 2026-09-24 at $3,000
+- **PSA 9**: 1 sale, newest 2026-10-15 at $325
+
+## 2012 Pokémon Black and White Boundaries Crossed Holo Scizor #94
+`scizor-boundaries-crossed-holo-94` · checked 2026-12-20 · https://alt.xyz/itm/13ad9b35-ed28-4880-923e-0eddb8b4c1d6/sold
+
+- **PSA 9**: 1 sale, newest 2026-10-03 at $350
+- **CGC 10**: 1 sale, newest 2026-09-25 at $700
+- **CGC 9**: 1 sale, newest 2026-11-16 at $61
+
+## 2012 Pokémon Black and White Boundaries Crossed Holo Vileplume #3
+`vileplume-boundaries-crossed-holo-3` · checked 2026-12-20 · https://alt.xyz/itm/0fe7391b-e46a-4a67-8a03-4b73801a15b7/sold
+
+- **PSA 10**: 3 sales, newest 2026-10-06 at $100
+- **PSA 9**: 1 sale, newest 2026-10-29 at $200
+
+## 2012 Pokémon Black and White Boundaries Crossed Keldeo Ex #49
+`keldeo-ex-boundaries-crossed-49` · checked 2026-12-20 · https://alt.xyz/itm/2ea09bf7-a6e5-40fe-b329-b672abff78ab/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-12 at $233
+- **CGC 10**: 2 sales, newest 2026-10-26 at $55
+
+## 2012 Pokémon Black and White Boundaries Crossed Landorus Ex #144
+`landorus-ex-boundaries-crossed-144` · checked 2026-12-20 · https://alt.xyz/itm/99b552da-7ae1-48c3-a899-1c84d68c97ed/sold
+
+- **PSA 9**: 8 sales, newest 2026-12-13 at $360
+- **PSA 8**: 4 sales, newest 2026-11-18 at $118
+- **PSA 7**: 2 sales, newest 2026-12-07 at $110
+- **PSA 6**: 1 sale, newest 2026-10-25 at $67
+- **CGC 8**: 2 sales, newest 2026-12-06 at $57
+
+## 2012 Pokémon Black and White Boundaries Crossed Promo Blastoise #31
+`blastoise-promo-31` · checked 2026-12-20 · https://alt.xyz/itm/de820629-d49a-4d54-899c-ca4b3d11be37/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-15 at $3,480
+- **PSA 9**: 7 sales, newest 2026-12-05 at $135
+- **PSA 8**: 3 sales, newest 2026-12-14 at $55
+- **PSA 7**: 1 sale, newest 2026-11-01 at $53
+- **CGC 9.5**: 1 sale, newest 2026-10-18 at $53
+
+## 2012 Pokémon Black and White Boundaries Crossed Reverse Holo Blastoise #31
+`blastoise-boundaries-crossed-reverse-holo-31` · checked 2026-12-20 · https://alt.xyz/itm/e7688135-ad79-42c5-bf0a-4532e8e8af39/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-25 at $7,800
+- **PSA 7**: 2 sales, newest 2026-11-28 at $78
+- **PSA 5**: 1 sale, newest 2026-11-03 at $70
+
+## 2012 Pokémon Black and White Boundaries Crossed Reverse Holo Charizard #20
+`charizard-boundaries-crossed-reverse-holo-20` · checked 2026-12-20 · https://alt.xyz/itm/df11312a-209b-4e64-8f72-c14e4133008d/sold
+
+- **PSA 9**: 1 sale, newest 2026-12-13 at $495
+- **PSA 7**: 1 sale, newest 2026-11-21 at $106
+- **CGC 8**: 1 sale, newest 2026-11-08 at $106
+
+## 2012 Pokémon Black and White Boundaries Crossed Reverse Holo Charmander #18
+`charmander-boundaries-crossed-reverse-holo-18` · checked 2026-12-20 · https://alt.xyz/itm/70627231-066f-4ef0-a456-9e981708939c/sold
+
+- **PSA 9**: 1 sale, newest 2026-10-16 at $1,450
+- **PSA 6**: 1 sale, newest 2026-11-10 at $75
+- **CGC 10**: 1 sale, newest 2026-09-25 at $350
+- **CGC 9**: 1 sale, newest 2026-11-08 at $54
+
+## 2012 Pokémon Black and White Boundaries Crossed Reverse Holo Ditto #108
+`ditto-boundaries-crossed-reverse-holo-108` · checked 2026-12-20 · https://alt.xyz/itm/cad53fcf-079c-475d-b6f3-915932abd8ee/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-25 at $6,000
+- **PSA 8**: 1 sale, newest 2026-12-06 at $153
+- **PSA 7**: 1 sale, newest 2026-11-18 at $87
+
+## 2012 Pokémon Black and White Boundaries Crossed Reverse Holo Pikachu #50
+`pikachu-boundaries-crossed-reverse-holo-50` · checked 2026-12-20 · https://alt.xyz/itm/abee4039-ceb4-40dd-a881-d81a96cb3296/sold
+
+- **PSA 9**: 1 sale, newest 2026-11-27 at $715
+- **PSA 8**: 2 sales, newest 2026-11-30 at $250
+- **PSA 7**: 2 sales, newest 2026-12-16 at $160
+
+## 2012 Pokémon Black and White Boundaries Crossed Reverse Holo Psyduck #32
+`psyduck-boundaries-crossed-reverse-holo-32` · checked 2026-12-20 · https://alt.xyz/itm/5d8356ce-c4f9-4563-bf9a-2cf3c7e12897/sold
+
+- **PSA 9**: 1 sale, newest 2026-12-13 at $1,591
+- **CGC 7.5**: 1 sale, newest 2026-10-16 at $125
+
+## 2012 Pokémon Black and White Boundaries Crossed Reverse Holo Psyduck #33
+`psyduck-boundaries-crossed-reverse-holo-33` · checked 2026-12-20 · https://alt.xyz/itm/bcfb97f0-e2f3-4a9e-af34-a002226372fd/sold
+
+- **PSA 8**: 2 sales, newest 2026-10-18 at $1,050
+- **PSA 7**: 1 sale, newest 2026-10-16 at $260
+
+## 2012 Pokémon Black and White Boundaries Crossed Reverse Holo Snorlax #109
+`snorlax-boundaries-crossed-reverse-holo-109` · checked 2026-12-20 · https://alt.xyz/itm/a810a2fa-f1ab-4692-a66a-a90d012c7e8f/sold
+
+- **PSA 9**: 1 sale, newest 2026-09-27 at $1,500
+- **PSA 7**: 1 sale, newest 2026-11-01 at $123
+- **CGC 8.5**: 2 sales, newest 2026-11-12 at $51
+
+## 2012 Pokémon Black and White Boundaries Crossed Reverse Holo Squirtle #29
+`squirtle-boundaries-crossed-reverse-holo-29` · checked 2026-12-20 · https://alt.xyz/itm/77a8ee1b-c838-4cd5-8a28-b023884e4ec6/sold
+
+- **PSA 8**: 5 sales, newest 2026-12-11 at $243
+- **CGC 9**: 1 sale, newest 2026-09-30 at $750
+- **CGC 8.5**: 1 sale, newest 2026-12-13 at $64
+
+## 2012 Pokémon Black and White Boundaries Crossed White Kyurem Ex #103
+`white-kyurem-ex-boundaries-crossed-103` · checked 2026-12-20 · https://alt.xyz/itm/3777eb5c-bc00-4005-9102-1bcc1e49de04/sold
+
+- **PSA 10**: 12 sales, newest 2026-12-13 at $336
+- **PSA 9**: 4 sales, newest 2026-11-10 at $69
+- **CGC 10**: 1 sale, newest 2026-10-11 at $100
+
+## 2012 Pokémon Black and White Boundaries Crossed White Kyurem Ex #146
+`white-kyurem-ex-boundaries-crossed-146` · checked 2026-12-20 · https://alt.xyz/itm/fec626c9-e163-44b8-95e0-eb719b472143/sold
+
+- **PSA 9**: 4 sales, newest 2026-11-13 at $9,000
+- **PSA 8**: 6 sales, newest 2026-11-22 at $870
+- **PSA 7**: 6 sales, newest 2026-11-28 at $625
+- **PSA 6**: 3 sales, newest 2026-11-19 at $450
+- **PSA 5**: 2 sales, newest 2026-11-25 at $200
+- **PSA 3**: 1 sale, newest 2026-10-07 at $153
+- **PSA 1**: 1 sale, newest 2026-10-08 at $140
+- **CGC 8.5**: 2 sales, newest 2026-11-16 at $445
+- **CGC 4.5**: 1 sale, newest 2026-12-13 at $65
+- **CGC 6**: 1 sale, newest 2026-10-04 at $168
+- **CGC 7.5**: 1 sale, newest 2026-11-09 at $259
+
+## 2012 Pokémon Black and White Cold Flare Japanese 1st Edition Bianca #63
+`bianca-japanese-cold-flare-1st-edition-63` · checked 2026-12-20 · https://alt.xyz/itm/bf198c20-a32e-4f43-b8a2-950d6a644181/sold
+
+- **PSA 10**: 5 sales, newest 2026-11-15 at $866
+- **PSA 9**: 3 sales, newest 2026-11-29 at $397
+- **PSA 8**: 1 sale, newest 2026-11-04 at $123
+- **PSA 6**: 2 sales, newest 2026-12-09 at $71
+
+## 2012 Pokémon Black and White Cold Flare Japanese 1st Edition Holo Ditto #42
+`ditto-japanese-cold-flare-1st-edition-holo-42` · checked 2026-12-20 · https://alt.xyz/itm/fc4a9799-b12c-400b-b2b9-569494a3902a/sold
+
+- **PSA 10**: 3 sales, newest 2026-10-25 at $600
+- **PSA 9**: 2 sales, newest 2026-10-30 at $180
+- **PSA 8**: 1 sale, newest 2026-10-10 at $60
+
+## 2012 Pokémon Black and White Cold Flare Japanese 1st Edition White Kyurem Ex #62
+`white-kyurem-ex-japanese-cold-flare-1st-edition-62` · checked 2026-12-20 · https://alt.xyz/itm/e93c4fdc-293a-4076-b78b-d9915581d2ac/sold
+
+- **PSA 10**: 7 sales, newest 2026-12-08 at $990
+- **PSA 9**: 1 sale, newest 2026-10-02 at $325
+- **PSA 8**: 4 sales, newest 2026-12-17 at $240
+- **PSA 1**: 1 sale, newest 2026-10-31 at $125
+- **CGC 6.5**: 1 sale, newest 2026-11-11 at $71
+
+## 2012 Pokémon Black and White Cold Flare Japanese Altaria #065
+`altaria-japanese-cold-flare-65` · checked 2026-12-20 · https://alt.xyz/itm/743b526e-328d-4b07-8638-ae7d86caf41a/sold
+
+- **PSA 10**: 2 sales, newest 2026-12-10 at $3,480
+- **PSA 9**: 1 sale, newest 2026-10-29 at $587
+- **PSA 7**: 1 sale, newest 2026-11-15 at $153
+- **CGC 10**: 1 sale, newest 2026-09-23 at $907
+- **CGC 5**: 1 sale, newest 2026-11-01 at $98
+
+## 2012 Pokémon Black and White Cold Flare Japanese Celebi Ex #60
+`celebi-ex-japanese-cold-flare-60` · checked 2026-12-20 · https://alt.xyz/itm/3c0f383d-dd6e-4d88-b4e0-34473c6f70f7/sold
+
+- **PSA 10**: 8 sales, newest 2026-12-16 at $1,225
+- **PSA 9**: 3 sales, newest 2026-10-19 at $318
+
+## 2012 Pokémon Black and White Cold Flare Japanese Cold Rare White Kyurem Ex #062
+`white-kyurem-ex-japanese-cold-flare-62` · checked 2026-12-20 · https://alt.xyz/itm/7d6f4ec5-cdb8-4542-bec7-46b9b1cc4c3b/sold
+
+- **PSA 10**: 6 sales, newest 2026-11-16 at $2,100
+- **PSA 9**: 2 sales, newest 2026-12-03 at $410
+- **PSA 8**: 1 sale, newest 2026-10-20 at $315
+
+## 2012 Pokémon Black and White Cold Flare Japanese Holo Terrakion #64
+`terrakion-japanese-cold-flare-holo-64` · checked 2026-12-20 · https://alt.xyz/itm/61864839-67cb-4b29-be62-9061a730f3d6/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-06 at $2,000
+- **PSA 8**: 1 sale, newest 2026-10-16 at $190
+- **CGC 10**: 1 sale, newest 2026-10-08 at $500
+
+## 2012 Pokémon Black and White Dark Explorers Cracked Ice Holo Zoroark #71
+`zoroark-dark-explorers-cracked-ice-holo-71` · checked 2026-12-20 · https://alt.xyz/itm/51ad442f-f5ed-4589-99ef-72d874ca5aba/sold
+
+- **PSA 9**: 2 sales, newest 2026-11-18 at $280
+
+## 2012 Pokémon Black and White Dark Explorers Crosshatch Holo City Championships Eevee #84
+`eevee-dark-explorers-holo-84` · checked 2026-12-20 · https://alt.xyz/itm/507ba69e-f482-4a76-ad29-44e51ae1240d/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-05 at $5,000
+- **PSA 9**: 2 sales, newest 2026-10-24 at $640
+- **PSA 8**: 2 sales, newest 2026-11-30 at $126
+- **PSA 7**: 2 sales, newest 2026-11-08 at $54
+- **CGC 9.5**: 1 sale, newest 2026-10-18 at $198
+- **CGC 9**: 2 sales, newest 2026-11-30 at $120
+- **CGC 8.5**: 1 sale, newest 2026-11-17 at $86
+
+## 2012 Pokémon Black and White Dark Explorers Crosshatch Spring Regional Championships Holo Umbreon #60
+`umbreon-dark-explorers-crosshatch-spring-regional-championships-holo-60` · checked 2026-12-20 · https://alt.xyz/itm/70193a7f-abc4-4ce6-88ca-ac821bb9b261/sold
+
+- **PSA 10**: 7 sales, newest 2026-11-29 at $6,300
+- **PSA 9**: 3 sales, newest 2026-11-23 at $1,025
+- **PSA 8**: 3 sales, newest 2026-12-03 at $840
+- **PSA 7**: 4 sales, newest 2026-11-29 at $234
+- **CGC 10**: 1 sale, newest 2026-11-21 at $2,700
+- **CGC 9.5**: 1 sale, newest 2026-10-04 at $907
+- **CGC 9**: 1 sale, newest 2026-11-08 at $760
+- **BGS 8.5**: 1 sale, newest 2026-10-11 at $225
+
+## 2012 Pokémon Black and White Dark Explorers Entei Ex #103
+`entei-ex-dark-explorers-103` · checked 2026-12-20 · https://alt.xyz/itm/69fb64be-62d3-4254-bcbf-2d882623a267/sold
+
+- **PSA 10**: 3 sales, newest 2026-10-22 at $40,894
+- **PSA 9**: 3 sales, newest 2026-11-22 at $1,440
+- **PSA 8**: 11 sales, newest 2026-12-09 at $950
+- **PSA 7**: 2 sales, newest 2026-11-23 at $335
+- **PSA 6**: 2 sales, newest 2026-10-15 at $350
+- **PSA 5**: 1 sale, newest 2026-11-13 at $168
+- **PSA 3**: 2 sales, newest 2026-10-21 at $190
+
+## 2012 Pokémon Black and White Dark Explorers Entei Ex #13
+`entei-ex-dark-explorers-13` · checked 2026-12-20 · https://alt.xyz/itm/2c287eae-f89a-4869-a807-39ac54ea3251/sold
+
+- **PSA 8**: 1 sale, newest 2026-11-19 at $126
+- **PSA 7**: 1 sale, newest 2026-10-06 at $81
+- **CGC 8.5**: 1 sale, newest 2026-11-01 at $105
+
+## 2012 Pokémon Black and White Dark Explorers Groudon Ex #106
+`groudon-ex-dark-explorers-106` · checked 2026-12-20 · https://alt.xyz/itm/cd370e26-3861-40c9-a808-0cc55fa53c07/sold
+
+- **PSA 10**: 3 sales, newest 2026-11-01 at $84,000
+- **PSA 9**: 6 sales, newest 2026-12-09 at $6,600
+- **PSA 8**: 8 sales, newest 2026-12-13 at $2,200
+- **PSA 7**: 11 sales, newest 2026-12-13 at $576
+- **PSA 6**: 5 sales, newest 2026-12-14 at $652
+- **PSA 5**: 1 sale, newest 2026-10-09 at $550
+- **PSA 1**: 1 sale, newest 2026-11-28 at $390
+- **BGS 8**: 1 sale, newest 2026-10-17 at $947
+
+## 2012 Pokémon Black and White Dark Explorers Groudon Ex #54
+`groudon-ex-dark-explorers-54` · checked 2026-12-20 · https://alt.xyz/itm/c5f41a6e-c873-4d00-af39-594256bb13c6/sold
+
+- **PSA 8**: 2 sales, newest 2026-10-05 at $148
+
+## 2012 Pokémon Black and White Dark Explorers Holo Blaziken #17
+`blaziken-dark-explorers-holo-17` · checked 2026-12-20 · https://alt.xyz/itm/126ed95d-c2d0-46d9-9a79-02c884dd7bd1/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-15 at $17,400
+- **PSA 9**: 2 sales, newest 2026-10-11 at $248
+- **CGC 10**: 2 sales, newest 2026-12-13 at $200
+- **CGC 9**: 3 sales, newest 2026-11-01 at $150
+
+## 2012 Pokémon Black and White Dark Explorers Holo Blissey #82
+`blissey-dark-explorers-holo-82` · checked 2026-12-20 · https://alt.xyz/itm/0a4fc967-8d78-4bb6-9b96-298822b3544e/sold
+
+- **PSA 10**: 2 sales, newest 2026-12-02 at $12,999
+
+## 2012 Pokémon Black and White Dark Explorers Holo Darkrai Ex #107
+`darkrai-ex-dark-explorers-holo-107` · checked 2026-12-20 · https://alt.xyz/itm/d1242247-2483-459c-ac83-53a4950ca24e/sold
+
+- **PSA 10**: 3 sales, newest 2026-10-15 at $67,038
+- **PSA 9**: 4 sales, newest 2026-11-30 at $2,600
+- **PSA 8**: 5 sales, newest 2026-12-06 at $1,275
+- **PSA 7**: 7 sales, newest 2026-11-29 at $468
+- **PSA 6**: 4 sales, newest 2026-11-17 at $545
+- **PSA 3**: 1 sale, newest 2026-10-19 at $385
+- **PSA 2**: 1 sale, newest 2026-10-18 at $202
+- **PSA 1**: 2 sales, newest 2026-12-13 at $181
+- **CGC 9.5**: 1 sale, newest 2026-09-22 at $2,999
+- **CGC 8.5**: 1 sale, newest 2026-10-11 at $938
+
+## 2012 Pokémon Black and White Dark Explorers Holo Empoleon #29
+`empoleon-dark-explorers-holo-29` · checked 2026-12-20 · https://alt.xyz/itm/e759a6f7-de75-4d46-97b0-a89b3e1f99e3/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-18 at $11,400
+- **PSA 9**: 2 sales, newest 2026-12-13 at $163
+
+## 2012 Pokémon Black and White Dark Explorers Holo Tornadus Ex #108
+`tornadus-ex-dark-explorers-holo-108` · checked 2026-12-20 · https://alt.xyz/itm/43e1bd5c-69db-41f5-8ff5-7ada65bed044/sold
+
+- **PSA 10**: 4 sales, newest 2026-12-15 at $11,500
+- **PSA 9**: 4 sales, newest 2026-11-22 at $384
+- **PSA 8**: 2 sales, newest 2026-10-10 at $250
+- **PSA 7**: 2 sales, newest 2026-11-19 at $67
+- **PSA 6**: 1 sale, newest 2026-11-06 at $149
+- **PSA 5**: 1 sale, newest 2026-10-12 at $80
+- **CGC 9**: 1 sale, newest 2026-11-01 at $70
+- **CGC 8**: 2 sales, newest 2026-10-18 at $63
+- **CGC 7.5**: 1 sale, newest 2026-10-18 at $81
+
+## 2012 Pokémon Black and White Dark Explorers Holo Venusaur #3
+`venusaur-dark-explorers-holo-3` · checked 2026-12-20 · https://alt.xyz/itm/74962707-b55c-4dfc-9e69-87fb3e2a1162/sold
+
+- **PSA 10**: 1 sale, newest 2026-11-05 at $12,600
+- **PSA 9**: 2 sales, newest 2026-11-15 at $182
+- **PSA 8**: 6 sales, newest 2026-11-15 at $70
+- **CGC 9**: 1 sale, newest 2026-10-02 at $70
+
+## 2012 Pokémon Black and White Dark Explorers Kyogre Ex #26
+`kyogre-ex-dark-explorers-26` · checked 2026-12-20 · https://alt.xyz/itm/a9769486-f232-4048-94e8-e697a7e13a29/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-29 at $2,477
+- **PSA 7**: 2 sales, newest 2026-10-29 at $85
+- **CGC 8**: 1 sale, newest 2026-10-30 at $90
+
+## 2012 Pokémon Black and White Dark Explorers Promo Cosmos Holo Venusaur #3
+`venusaur-dark-explorers-promo-cosmos-holo-3` · checked 2026-12-20 · https://alt.xyz/itm/9ebde93e-b44e-4564-8689-f1fd4bb6ca41/sold
+
+- **PSA 9**: 2 sales, newest 2026-11-18 at $340
+- **PSA 8**: 6 sales, newest 2026-11-09 at $150
+
+## 2012 Pokémon Black and White Dark Explorers Promo Holo Crosshatch Spring Regional Championships Staff Umbreon #60
+`umbreon-dark-explorers-promo-staff-holo-60` · checked 2026-12-20 · https://alt.xyz/itm/4e346cc4-2c33-45ba-9aaf-5bef7bd38761/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-12 at $22,800
+- **PSA 9**: 4 sales, newest 2026-12-17 at $1,875
+- **PSA 8**: 2 sales, newest 2026-11-28 at $2,800
+- **CGC 10**: 3 sales, newest 2026-12-14 at $2,605
+- **CGC 9.5**: 1 sale, newest 2026-11-22 at $1,650
+- **BGS 8.5**: 1 sale, newest 2026-12-06 at $817
+- **BGS 8**: 1 sale, newest 2026-09-30 at $243
+
+## 2012 Pokémon Black and White Dark Explorers Promo Staff Crosshatch Holo European Spring Regional Championships Vaporeon #25
+`vaporeon-dark-explorers-promo-staff-holo-25` · checked 2026-12-20 · https://alt.xyz/itm/925ba589-074c-44e4-bd56-077109db9662/sold, https://alt.xyz/itm/d48b3e7a-5196-4929-bccc-7e5429adaded/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-19 at $12,300
+- **PSA 9**: 4 sales, newest 2026-12-17 at $1,313
+- **PSA 8**: 7 sales, newest 2026-10-29 at $540
+- **PSA 7**: 1 sale, newest 2026-11-02 at $588
+- **CGC 7.5**: 1 sale, newest 2026-10-07 at $375
+
+## 2012 Pokémon Black and White Dark Explorers Promos Eevee #84108
+`eevee-dark-explorers-promo-84108` · checked 2026-12-20 · https://alt.xyz/itm/957cdb15-bca9-47d2-bc4d-49095c9db761/sold
+
+- **PSA 9**: 3 sales, newest 2026-11-29 at $798
+- **PSA 8**: 3 sales, newest 2026-10-25 at $380
+- **PSA 7**: 1 sale, newest 2026-10-25 at $315
+- **PSA 6**: 1 sale, newest 2026-11-20 at $327
+
+## 2012 Pokémon Black and White Dark Explorers Promos Espeon #48108
+`espeon-dark-explorers-promo-48108` · checked 2026-12-20 · https://alt.xyz/itm/4a03acff-ade7-43d5-b5b4-e9b925d59227/sold
+
+- **PSA 8**: 1 sale, newest 2026-10-14 at $327
+- **PSA 7**: 2 sales, newest 2026-12-18 at $130
+- **BGS 9**: 1 sale, newest 2026-10-01 at $650
+
+## 2012 Pokémon Black and White Dark Explorers Promos Jolteon #37108
+`jolteon-dark-explorers-promo-37108` · checked 2026-12-20 · https://alt.xyz/itm/d8fbe038-199b-4355-901b-e931a8e5f98d/sold
+
+- **PSA 9**: 1 sale, newest 2026-10-07 at $370
+- **PSA 8**: 2 sales, newest 2026-12-10 at $300
+- **BGS 8**: 1 sale, newest 2026-12-06 at $191
+
+## 2012 Pokémon Black and White Dark Explorers Promos Regional Championship Staff Jolteon #37
+`jolteon-dark-explorers-promo-staff-37` · checked 2026-12-20 · https://alt.xyz/itm/3f5567d5-5065-4372-a064-aa401a42cdf2/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-01 at $33,388
+- **PSA 8**: 3 sales, newest 2026-12-02 at $4,000
+- **PSA 6**: 1 sale, newest 2026-12-17 at $1,000
+- **CGC 10**: 1 sale, newest 2026-12-14 at $2,025
+
+## 2012 Pokémon Black and White Dark Explorers Promos Regional Championships Staff Flareon #12
+`flareon-dark-explorers-promo-staff-12` · checked 2026-12-20 · https://alt.xyz/itm/f5515f80-048f-4198-bab0-019274534d19/sold
+
+- **PSA 9**: 8 sales, newest 2026-11-15 at $271
+- **PSA 6**: 1 sale, newest 2026-11-01 at $115
+- **PSA 1**: 1 sale, newest 2026-11-01 at $236
+- **CGC 10**: 1 sale, newest 2026-11-08 at $300
+- **CGC 9**: 2 sales, newest 2026-11-29 at $348
+- **CGC 8**: 1 sale, newest 2026-10-26 at $296
+- **BGS 7**: 1 sale, newest 2026-12-06 at $97
+
+## 2012 Pokémon Black and White Dark Explorers Promos Scyther #4b108
+`scyther-dark-explorers-promo-4b108` · checked 2026-12-20 · https://alt.xyz/itm/d2ef40a6-3973-44ab-855e-6fac50497be2/sold
+
+- **PSA 10**: 1 sale, newest 2026-11-11 at $2,247
+- **PSA 9**: 1 sale, newest 2026-10-18 at $480
+- **PSA 8**: 1 sale, newest 2026-09-27 at $290
+- **PSA 7**: 1 sale, newest 2026-10-21 at $267
+- **PSA 6**: 1 sale, newest 2026-10-08 at $156
+- **CGC 9.5**: 1 sale, newest 2026-10-25 at $396
+
+## 2012 Pokémon Black and White Dark Explorers Promos Vaporeon #25108
+`vaporeon-dark-explorers-promo-25108` · checked 2026-12-20 · https://alt.xyz/itm/193ace5f-9d78-4b1a-b7b5-b2dc11ef4db7/sold
+
+- **PSA 9**: 1 sale, newest 2026-10-13 at $975
+- **BGS 8.5**: 1 sale, newest 2026-12-06 at $253
+
+## 2012 Pokémon Black and White Dark Explorers Raikou Ex #105
+`raikou-ex-dark-explorers-105` · checked 2026-12-20 · https://alt.xyz/itm/c32f3dca-22db-4217-8886-055c7b8085c1/sold
+
+- **PSA 10**: 4 sales, newest 2026-12-03 at $37,500
+- **PSA 9**: 9 sales, newest 2026-12-08 at $1,350
+- **PSA 8**: 8 sales, newest 2026-11-22 at $611
+- **PSA 7**: 3 sales, newest 2026-10-14 at $749
+- **PSA 6**: 1 sale, newest 2026-11-27 at $295
+- **PSA 3**: 1 sale, newest 2026-11-09 at $150
+- **PSA 2**: 1 sale, newest 2026-10-28 at $175
+- **CGC 8**: 1 sale, newest 2026-10-03 at $400
+- **CGC 7**: 1 sale, newest 2026-10-11 at $290
+- **BGS 9**: 1 sale, newest 2026-09-25 at $1,000
+
+## 2012 Pokémon Black and White Dark Explorers Reverse Holo Bulbasaur #1
+`bulbasaur-dark-explorers-reverse-holo-1` · checked 2026-12-20 · https://alt.xyz/itm/ebfbe1a2-7db0-434b-872c-bde123ad2eb5/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-11 at $43,200
+- **CGC 8.5**: 1 sale, newest 2026-11-11 at $59
+
+## 2012 Pokémon Black and White Dark Explorers Reverse Holo Eevee #83
+`eevee-dark-explorers-reverse-holo-83` · checked 2026-12-20 · https://alt.xyz/itm/c637986a-2161-4ea7-b981-c6bc0c0341ac/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-29 at $8,700
+- **PSA 9**: 2 sales, newest 2026-10-19 at $255
+
+## 2012 Pokémon Black and White Dark Explorers Reverse Holo Eevee #84
+`eevee-dark-explorers-reverse-holo-84` · checked 2026-12-20 · https://alt.xyz/itm/8ffed96a-d61d-4833-a736-b5d7b26bef73/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-29 at $8,550
+- **PSA 9**: 1 sale, newest 2026-10-01 at $302
+- **PSA 6**: 1 sale, newest 2026-10-01 at $80
+
+## 2012 Pokémon Black and White Dark Explorers Reverse Holo Espeon #48
+`espeon-dark-explorers-reverse-holo-48` · checked 2026-12-20 · https://alt.xyz/itm/7aa22bfa-f228-4380-bc7c-c515fc3a8a46/sold
+
+- **PSA 9**: 2 sales, newest 2026-10-04 at $408
+- **PSA 8**: 1 sale, newest 2026-09-27 at $305
+- **CGC 8.5**: 1 sale, newest 2026-10-25 at $250
+- **BGS 9**: 1 sale, newest 2026-10-19 at $191
+
+## 2012 Pokémon Black and White Dark Explorers Reverse Holo Flareon #12
+`flareon-dark-explorers-reverse-holo-12` · checked 2026-12-20 · https://alt.xyz/itm/934979b2-ccdb-4978-96c9-9a0b1671168f/sold
+
+- **PSA 8**: 1 sale, newest 2026-10-13 at $160
+- **CGC 8.5**: 2 sales, newest 2026-12-03 at $125
+
+## 2012 Pokémon Black and White Dark Explorers Reverse Holo Glaceon #30
+`glaceon-dark-explorers-reverse-holo-30` · checked 2026-12-20 · https://alt.xyz/itm/153604a3-155b-4f6a-a417-4d86a59de851/sold
+
+- **PSA 10**: 3 sales, newest 2026-12-13 at $4,080
+
+## 2012 Pokémon Black and White Dark Explorers Reverse Holo Groudon Ex #106
+`groudon-ex-dark-explorers-reverse-holo-106` · checked 2026-12-20 · https://alt.xyz/itm/a7b4674a-32b0-4e30-bf8a-ac97bcea8532/sold
+
+- **PSA 9**: 1 sale, newest 2026-10-09 at $800
+- **PSA 7**: 2 sales, newest 2026-11-27 at $156
+- **CGC 8.5**: 1 sale, newest 2026-09-23 at $1,399
+- **CGC 8**: 1 sale, newest 2026-11-22 at $616
+- **CGC 6.5**: 1 sale, newest 2026-12-13 at $480
+- **CGC 7.5**: 1 sale, newest 2026-10-11 at $634
+
+## 2012 Pokémon Black and White Dark Explorers Reverse Holo Leafeon #6
+`leafeon-dark-explorers-reverse-holo-6` · checked 2026-12-20 · https://alt.xyz/itm/68e14d1f-35d9-4ea0-ad77-f74aaef0caed/sold
+
+- **PSA 8**: 1 sale, newest 2026-10-13 at $120
+- **CGC 10**: 1 sale, newest 2026-10-03 at $1,100
+
+## 2012 Pokémon Black and White Dark Explorers Reverse Holo Scyther #4
+`scyther-dark-explorers-reverse-holo-4` · checked 2026-12-20 · https://alt.xyz/itm/10bc1461-d73b-4112-8e20-642ff0d3f8a7/sold
+
+- **PSA 9**: 1 sale, newest 2026-10-13 at $1,250
+- **CGC 9.5**: 1 sale, newest 2026-11-07 at $50
+
+## 2012 Pokémon Black and White Dark Explorers Reverse Holo Umbreon #60
+`umbreon-dark-explorers-reverse-holo-60` · checked 2026-12-20 · https://alt.xyz/itm/f6235d43-5f43-4bb8-a53c-8651c5bb43a3/sold
+
+- **PSA 9**: 4 sales, newest 2026-11-30 at $1,000
+- **PSA 8**: 5 sales, newest 2026-11-29 at $360
+- **PSA 7**: 3 sales, newest 2026-12-10 at $250
+- **PSA 5**: 2 sales, newest 2026-12-06 at $145
+- **CGC 10**: 2 sales, newest 2026-12-06 at $1,710
+- **CGC 9**: 1 sale, newest 2026-10-21 at $699
+- **CGC 8**: 1 sale, newest 2026-11-24 at $335
+- **BGS 8**: 1 sale, newest 2026-11-16 at $305
+- **CGC 7.5**: 1 sale, newest 2026-11-15 at $113
+
+## 2012 Pokémon Black and White Dark Explorers Reverse Holo Umbreon #61
+`umbreon-dark-explorers-reverse-holo-61` · checked 2026-12-20 · https://alt.xyz/itm/e535ce62-4807-4fe1-b9d6-78986d7dd310/sold
+
+- **PSA 9**: 4 sales, newest 2026-11-08 at $1,325
+- **PSA 8**: 2 sales, newest 2026-12-18 at $503
+- **PSA 7**: 2 sales, newest 2026-12-06 at $450
+- **PSA 3**: 1 sale, newest 2026-12-02 at $110
+- **CGC 10**: 1 sale, newest 2026-12-06 at $1,440
+- **CGC 8.5**: 2 sales, newest 2026-11-04 at $480
+- **CGC 6.5**: 1 sale, newest 2026-10-11 at $145
+
+## 2012 Pokémon Black and White Dark Explorers Reverse Holo Venusaur #3
+`venusaur-dark-explorers-reverse-holo-3` · checked 2026-12-20 · https://alt.xyz/itm/3cdc428b-2df2-4422-9188-d1abd4179217/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-25 at $7,200
+- **PSA 9**: 1 sale, newest 2026-12-16 at $154
+
+## 2012 Pokémon Black and White Dark Explorers Tornadus Ex #90
+`tornadus-ex-dark-explorers-90` · checked 2026-12-20 · https://alt.xyz/itm/4839dff5-b630-4828-be38-7bf6e3457b29/sold
+
+- **PSA 9**: 3 sales, newest 2026-10-13 at $200
+- **PSA 8**: 1 sale, newest 2026-11-28 at $55
+
+## 2012 Pokémon Black and White Dragon Blade Japanese 1st Edition Rayquaza Ex #53
+`rayquaza-ex-japanese-dragon-blade-1st-edition-53` · checked 2026-12-20 · https://alt.xyz/itm/058ec227-83b7-4d47-bc7e-25dd16fb03d9/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-06 at $3,728
+- **PSA 9**: 6 sales, newest 2026-12-10 at $900
+- **PSA 8**: 4 sales, newest 2026-12-17 at $605
+- **PSA 7**: 3 sales, newest 2026-12-03 at $510
+- **PSA 6**: 1 sale, newest 2026-10-28 at $450
+- **PSA 5**: 1 sale, newest 2026-10-09 at $350
+- **PSA 3**: 3 sales, newest 2026-11-08 at $132
+- **PSA 1**: 5 sales, newest 2026-12-06 at $268
+- **CGC 10**: 1 sale, newest 2026-09-27 at $1,680
+- **BGS 9**: 1 sale, newest 2026-11-07 at $738
+- **CGC 4**: 1 sale, newest 2026-11-29 at $113
+
+## 2012 Pokémon Black and White Dragon Blade Japanese 1st Edition Serperior #54
+`serperior-japanese-dragon-blade-1st-edition-54` · checked 2026-12-20 · https://alt.xyz/itm/9e580000-6f3d-43b4-b96c-a38cbb80a30b/sold
+
+- **PSA 10**: 8 sales, newest 2026-12-17 at $810
+- **PSA 9**: 1 sale, newest 2026-11-29 at $360
+- **BGS 10**: 1 sale, newest 2026-12-10 at $1,110
+
+## 2012 Pokémon Black and White Dragon Blast Japanese 1st Edition Mew Ex #051
+`mew-ex-japanese-dragon-blast-1st-edition-51` · checked 2026-12-20 · https://alt.xyz/itm/1522fb2b-a996-4bd1-bab2-b649a48aeafb/sold
+
+- **PSA 10**: 10 sales, newest 2026-12-09 at $3,061
+- **PSA 9**: 5 sales, newest 2026-11-09 at $1,200
+- **PSA 8**: 2 sales, newest 2026-11-20 at $750
+- **PSA 7**: 3 sales, newest 2026-12-07 at $265
+- **PSA 6**: 1 sale, newest 2026-11-26 at $200
+- **PSA 5**: 4 sales, newest 2026-12-15 at $257
+- **PSA 2**: 1 sale, newest 2026-12-05 at $66
+- **PSA 1**: 1 sale, newest 2026-10-25 at $250
+- **BGS 10**: 1 sale, newest 2026-10-10 at $2,181
+- **BGS 8.5**: 1 sale, newest 2026-10-12 at $795
+- **CGC 3.5**: 1 sale, newest 2026-11-11 at $180
+
+## 2012 Pokémon Black and White Dragon Blast Japanese 1st Edition Rayquaza #55
+`rayquaza-japanese-dragon-blast-1st-edition-55` · checked 2026-12-20 · https://alt.xyz/itm/de2b36b4-03cc-440d-bb1f-43287f198d75/sold
+
+- **PSA 10**: 3 sales, newest 2026-11-19 at $10,426
+- **PSA 9**: 3 sales, newest 2026-12-05 at $3,500
+- **PSA 7**: 4 sales, newest 2026-12-06 at $540
+- **BGS 9**: 1 sale, newest 2026-10-18 at $1,260
+- **CGC 3.5**: 1 sale, newest 2026-11-01 at $174
+
+## 2012 Pokémon Black and White Dragon Selection Japanese 1st Edition Latios #010
+`latios-japanese-dragon-selection-1st-edition-10` · checked 2026-12-20 · https://alt.xyz/itm/eb9d6b65-cfe0-440b-ac89-de838749f57f/sold
+
+- **PSA 10**: 8 sales, newest 2026-12-08 at $234
+- **PSA 9**: 2 sales, newest 2026-10-18 at $100
+
+## 2012 Pokémon Black and White Dragon Selection Japanese 1st Edition Salamence #008
+`salamence-japanese-dragon-selection-1st-edition-8` · checked 2026-12-20 · https://alt.xyz/itm/16fb78c4-91c9-45c6-bb65-19587e8fa2cb/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-21 at $430
+- **PSA 9**: 3 sales, newest 2026-12-08 at $70
+
+## 2012 Pokémon Black and White Dragon Vault Crosshatch '13 Spring Regional Championships Staff Salamence #8
+`salamence-dragon-vault-staff-holo-8` · checked 2026-12-20 · https://alt.xyz/itm/f5027cae-945d-431e-bc7a-80eabbc282a1/sold, https://alt.xyz/itm/ebfd183c-5d19-43b2-9a26-00aec4d500fe/sold
+
+- **PSA 8**: 5 sales, newest 2026-12-02 at $347
+- **CGC 9.5**: 1 sale, newest 2026-10-25 at $930
+- **CGC 9**: 1 sale, newest 2026-12-06 at $372
+
+## 2012 Pokémon Black and White Dragon Vault Holo Dragonair #4
+`dragonair-dragon-vault-holo-4` · checked 2026-12-20 · https://alt.xyz/itm/bd7b10f4-cb81-4ac3-ba4d-6cad04e671e4/sold
+
+- **PSA 10**: 1 sale, newest 2026-11-08 at $11,101
+- **PSA 9**: 2 sales, newest 2026-11-17 at $355
+- **PSA 8**: 1 sale, newest 2026-10-01 at $52
+- **CGC 10**: 2 sales, newest 2026-10-29 at $186
+- **BGS 9**: 1 sale, newest 2026-11-17 at $154
+
+## 2012 Pokémon Black and White Dragon Vault Holo Dragonite #5
+`dragonite-dragon-vault-holo-5` · checked 2026-12-20 · https://alt.xyz/itm/71927cfb-bd4b-472d-b707-b932f033405f/sold
+
+- **PSA 10**: 3 sales, newest 2026-10-29 at $23,273
+- **PSA 9**: 11 sales, newest 2026-12-01 at $754
+- **PSA 8**: 7 sales, newest 2026-12-07 at $339
+- **PSA 7**: 6 sales, newest 2026-11-29 at $84
+- **PSA 6**: 6 sales, newest 2026-12-08 at $220
+- **PSA 5**: 1 sale, newest 2026-11-09 at $350
+- **PSA 1**: 3 sales, newest 2026-11-11 at $136
+- **CGC 9**: 1 sale, newest 2026-10-26 at $225
+- **CGC 7**: 1 sale, newest 2026-11-15 at $51
+- **BGS 8.5**: 1 sale, newest 2026-10-10 at $125
+- **CGC 6.5**: 1 sale, newest 2026-11-17 at $59
+
+## 2012 Pokémon Black and White Dragon Vault Holo Dratini #2
+`dratini-dragon-vault-holo-2` · checked 2026-12-20 · https://alt.xyz/itm/0d4f1312-08fa-40ff-8cbd-0e550431d520/sold
+
+- **PSA 10**: 2 sales, newest 2026-12-17 at $5,015
+- **PSA 9**: 5 sales, newest 2026-12-03 at $265
+- **PSA 8**: 2 sales, newest 2026-11-10 at $140
+- **CGC 10**: 1 sale, newest 2026-09-28 at $400
+- **BGS 9**: 1 sale, newest 2026-11-05 at $264
+
+## 2012 Pokémon Black and White Dragon Vault Holo Kyurem #21
+`kyurem-dragon-vault-holo-21` · checked 2026-12-20 · https://alt.xyz/itm/0f325898-2c1b-4310-9a63-d87c35d26996/sold
+
+- **PSA 9**: 6 sales, newest 2026-12-06 at $441
+- **PSA 8**: 2 sales, newest 2026-11-15 at $320
+- **PSA 7**: 1 sale, newest 2026-10-20 at $300
+- **CGC 9**: 1 sale, newest 2026-10-11 at $375
+
+## 2012 Pokémon Black and White Dragon Vault Holo Latios #10
+`latios-dragon-vault-holo-10` · checked 2026-12-20 · https://alt.xyz/itm/8f7a5875-112a-46ae-9871-dd219aebd267/sold
+
+- **PSA 9**: 3 sales, newest 2026-12-16 at $325
+- **PSA 8**: 2 sales, newest 2026-11-29 at $86
+- **PSA 7**: 2 sales, newest 2026-11-19 at $275
+- **CGC 9**: 1 sale, newest 2026-09-27 at $53
+- **BGS 8**: 1 sale, newest 2026-11-09 at $95
+
+## 2012 Pokémon Black and White Dragon Vault Holo Rayquaza #11
+`rayquaza-dragon-vault-holo-11` · checked 2026-12-20 · https://alt.xyz/itm/bb6ba831-00c8-415c-ab5b-daae3aa125f1/sold
+
+- **PSA 10**: 1 sale, newest 2026-11-22 at $19,800
+- **PSA 9**: 13 sales, newest 2026-12-17 at $940
+- **PSA 8**: 16 sales, newest 2026-12-13 at $148
+- **PSA 7**: 7 sales, newest 2026-12-07 at $199
+- **PSA 6**: 3 sales, newest 2026-12-10 at $77
+- **PSA 1**: 4 sales, newest 2026-11-27 at $89
+- **CGC 10**: 1 sale, newest 2026-09-22 at $2,550
+- **CGC 9**: 3 sales, newest 2026-12-07 at $271
+- **CGC 8.5**: 5 sales, newest 2026-12-06 at $120
+- **CGC 8**: 2 sales, newest 2026-12-13 at $58
+- **BGS 8.5**: 1 sale, newest 2026-10-26 at $482
+- **BGS 7.5**: 1 sale, newest 2026-11-29 at $199
+- **CGC 6**: 2 sales, newest 2026-10-25 at $99
+
+## 2012 Pokémon Black and White Dragon Vault Holo Salamence #8
+`salamence-dragon-vault-holo-8` · checked 2026-12-20 · https://alt.xyz/itm/81cab5a3-4968-46f2-8c10-e5f9c847e0df/sold, https://alt.xyz/itm/f6f1c18c-9805-4d03-a8b4-2afc1e66e37d/sold, https://alt.xyz/itm/974e4b60-1d1c-424a-bca3-6f1e7db8b678/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-22 at $9,660
+- **PSA 9**: 6 sales, newest 2026-11-03 at $650
+- **PSA 8**: 2 sales, newest 2026-11-01 at $54
+- **CGC 10**: 2 sales, newest 2026-11-08 at $276
+- **CGC 9.5**: 2 sales, newest 2026-12-04 at $67
+- **CGC 9**: 1 sale, newest 2026-10-27 at $195
+- **CGC 8.5**: 1 sale, newest 2026-12-06 at $61
+- **CGC 8**: 1 sale, newest 2026-10-18 at $80
+- **BGS 8.5**: 1 sale, newest 2026-11-29 at $76
+
+## 2012 Pokémon Black and White Dragon Vault Regional Championships Staff Shelgon #7
+`shelgon-dragon-vault-staff-7` · checked 2026-12-20 · https://alt.xyz/itm/aada087a-46a1-4e12-9c9c-fe2406208172/sold
+
+- **PSA 9**: 1 sale, newest 2026-10-24 at $520
+- **CGC 7.5**: 1 sale, newest 2026-10-25 at $86
+
+## 2012 Pokémon Black and White Dragons Exalted Giratina Ex #92
+`giratina-ex-dragons-exalted-92` · checked 2026-12-20 · https://alt.xyz/itm/e4ccd333-056d-408b-8344-0e34361cd9be/sold
+
+- **PSA 8**: 2 sales, newest 2026-11-15 at $77
+- **PSA 7**: 4 sales, newest 2026-11-15 at $60
+- **PSA 6**: 1 sale, newest 2026-10-14 at $57
+- **PSA 1**: 1 sale, newest 2026-10-12 at $112
+- **CGC 8.5**: 2 sales, newest 2026-11-07 at $55
+
+## 2012 Pokémon Black and White Dragons Exalted Ho-Oh Ex #22
+`ho-oh-ex-dragons-exalted-22` · checked 2026-12-20 · https://alt.xyz/itm/7c17b0af-38a0-48e2-b490-37c99ad74e60/sold
+
+- **PSA 10**: 4 sales, newest 2026-11-04 at $1,769
+- **PSA 9**: 4 sales, newest 2026-10-31 at $375
+- **PSA 8.5**: 1 sale, newest 2026-10-12 at $120
+
+## 2012 Pokémon Black and White Dragons Exalted Holo Garchomp #90
+`garchomp-dragons-exalted-holo-90` · checked 2026-12-20 · https://alt.xyz/itm/2ce8addc-31cf-4bca-9c27-32871e410055/sold
+
+- **PSA 10**: 5 sales, newest 2026-12-13 at $10,200
+- **PSA 9**: 7 sales, newest 2026-11-14 at $406
+- **PSA 7**: 1 sale, newest 2026-11-18 at $81
+- **CGC 10**: 1 sale, newest 2026-09-26 at $500
+- **CGC 9**: 1 sale, newest 2026-12-13 at $67
+
+## 2012 Pokémon Black and White Dragons Exalted Holo Golurk #59
+`golurk-dragons-exalted-holo-59` · checked 2026-12-20 · https://alt.xyz/itm/756c2ad4-b304-41bc-a1ab-f39330bb3290/sold
+
+- **PSA 10**: 1 sale, newest 2026-09-28 at $1,500
+- **PSA 9**: 1 sale, newest 2026-10-29 at $101
+
+## 2012 Pokémon Black and White Dragons Exalted Holo Ho-Oh Ex #119
+`ho-oh-ex-dragons-exalted-holo-119` · checked 2026-12-20 · https://alt.xyz/itm/b5d98a95-b45b-45e9-9e2b-0636d59588b9/sold
+
+- **PSA 10**: 4 sales, newest 2026-11-23 at $35,000
+- **PSA 9**: 7 sales, newest 2026-12-07 at $1,125
+- **PSA 8**: 8 sales, newest 2026-12-03 at $655
+- **PSA 7**: 8 sales, newest 2026-12-06 at $209
+- **PSA 6**: 2 sales, newest 2026-11-28 at $210
+- **PSA 2**: 1 sale, newest 2026-12-10 at $99
+- **PSA 1**: 2 sales, newest 2026-11-08 at $96
+- **CGC 8.5**: 2 sales, newest 2026-11-01 at $265
+- **BGS 9**: 1 sale, newest 2026-11-07 at $850
+
+## 2012 Pokémon Black and White Dragons Exalted Holo Ninetales #19
+`ninetales-dragons-exalted-holo-19` · checked 2026-12-20 · https://alt.xyz/itm/16cd4220-1e01-488e-96b1-15a063adb409/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-22 at $4,000
+- **PSA 9**: 2 sales, newest 2026-12-13 at $179
+- **CGC 10**: 3 sales, newest 2026-11-27 at $305
+- **CGC 9**: 1 sale, newest 2026-10-11 at $86
+
+## 2012 Pokémon Black and White Dragons Exalted Holo Rayquaza #128
+`rayquaza-dragons-exalted-holo-128` · checked 2026-12-20 · https://alt.xyz/itm/77b97d6e-aede-47ce-bf50-5fad9ac87e69/sold
+
+- **PSA 10**: 5 sales, newest 2026-11-22 at $120,000
+- **PSA 9**: 16 sales, newest 2026-12-16 at $4,050
+- **PSA 8**: 12 sales, newest 2026-12-18 at $1,810
+- **PSA 7**: 12 sales, newest 2026-12-18 at $1,225
+- **PSA 6**: 7 sales, newest 2026-12-10 at $851
+- **PSA 5**: 3 sales, newest 2026-12-19 at $560
+- **PSA 4**: 3 sales, newest 2026-12-03 at $515
+- **PSA 3**: 2 sales, newest 2026-12-08 at $850
+- **PSA 2**: 1 sale, newest 2026-10-08 at $950
+- **PSA 1**: 3 sales, newest 2026-11-27 at $625
+- **CGC 9**: 1 sale, newest 2026-09-27 at $3,650
+- **CGC 8.5**: 1 sale, newest 2026-11-09 at $2,175
+- **CGC 8**: 3 sales, newest 2026-12-11 at $1,500
+- **CGC 7**: 1 sale, newest 2026-10-31 at $1,900
+- **BGS 8.5**: 1 sale, newest 2026-11-11 at $2,026
+- **BGS 8**: 1 sale, newest 2026-09-24 at $2,457
+- **CGC 5**: 1 sale, newest 2026-10-27 at $980
+- **CGC 7.5**: 1 sale, newest 2026-10-07 at $2,600
+- **PSA 6.5**: 1 sale, newest 2026-10-17 at $2,600
+- **PSA 8.5**: 1 sale, newest 2026-10-01 at $13,260
+
+## 2012 Pokémon Black and White Dragons Exalted Holo Registeel Ex #122
+`registeel-ex-dragons-exalted-holo-122` · checked 2026-12-20 · https://alt.xyz/itm/81005407-e087-4879-8461-6c548b74af0f/sold
+
+- **PSA 10**: 3 sales, newest 2026-11-08 at $204,000
+- **PSA 9**: 7 sales, newest 2026-11-22 at $420
+- **PSA 8**: 11 sales, newest 2026-11-30 at $360
+- **PSA 7**: 6 sales, newest 2026-12-13 at $158
+- **PSA 6**: 1 sale, newest 2026-12-08 at $151
+- **PSA 5**: 1 sale, newest 2026-11-27 at $125
+- **PSA 1**: 1 sale, newest 2026-11-29 at $77
+- **CGC 8.5**: 1 sale, newest 2026-11-01 at $138
+- **CGC 8**: 2 sales, newest 2026-10-24 at $300
+
+## 2012 Pokémon Black and White Dragons Exalted Holo Wailord #26
+`wailord-dragons-exalted-holo-26` · checked 2026-12-20 · https://alt.xyz/itm/8c0dd19a-6174-4abe-8369-e0a3486bc4e8/sold
+
+- **PSA 10**: 4 sales, newest 2026-12-11 at $6,000
+- **PSA 9**: 3 sales, newest 2026-11-01 at $144
+- **CGC 10**: 1 sale, newest 2026-12-13 at $174
+
+## 2012 Pokémon Black and White Dragons Exalted Mew Ex #120
+`mew-ex-dragons-exalted-120` · checked 2026-12-20 · https://alt.xyz/itm/3996528e-fb2c-47df-95cd-80e41c6c7076/sold
+
+- **PSA 10**: 3 sales, newest 2026-12-16 at $87,840
+- **PSA 9**: 16 sales, newest 2026-12-17 at $2,580
+- **PSA 8**: 14 sales, newest 2026-12-13 at $821
+- **PSA 7**: 6 sales, newest 2026-12-04 at $468
+- **PSA 6**: 5 sales, newest 2026-11-03 at $875
+- **PSA 5**: 2 sales, newest 2026-11-03 at $540
+- **PSA 4**: 1 sale, newest 2026-11-04 at $450
+- **PSA 1**: 4 sales, newest 2026-12-03 at $178
+- **CGC 8**: 3 sales, newest 2026-10-13 at $769
+- **CGC 7**: 2 sales, newest 2026-11-26 at $465
+- **BGS 9**: 1 sale, newest 2026-12-13 at $1,380
+- **BGS 8**: 1 sale, newest 2026-10-05 at $1,125
+- **BGS 7.5**: 1 sale, newest 2026-10-28 at $610
+- **CGC 7.5**: 2 sales, newest 2026-12-13 at $415
+
+## 2012 Pokémon Black and White Dragons Exalted Mew Ex #46
+`mew-ex-dragons-exalted-46` · checked 2026-12-20 · https://alt.xyz/itm/2b5e944c-5ff8-460c-80b7-dd7ec75f7703/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-19 at $30,000
+- **PSA 9**: 10 sales, newest 2026-11-29 at $585
+- **PSA 8**: 10 sales, newest 2026-12-18 at $280
+- **PSA 7**: 7 sales, newest 2026-12-01 at $250
+- **PSA 5**: 2 sales, newest 2026-12-03 at $92
+- **PSA 1**: 3 sales, newest 2026-12-15 at $150
+- **CGC 9**: 1 sale, newest 2026-11-05 at $355
+- **CGC 8.5**: 1 sale, newest 2026-11-04 at $359
+- **BGS 9**: 1 sale, newest 2026-11-25 at $330
+
+## 2012 Pokémon Black and White Dragons Exalted Rayquaza Ex #123
+`rayquaza-ex-dragons-exalted-123` · checked 2026-12-20 · https://alt.xyz/itm/f86d54b0-d1ea-4885-9b72-82b367b17cd7/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-29 at $308,669
+- **PSA 9**: 11 sales, newest 2026-12-09 at $5,100
+- **PSA 8**: 10 sales, newest 2026-12-16 at $2,175
+- **PSA 7**: 16 sales, newest 2026-12-17 at $1,400
+- **PSA 6**: 16 sales, newest 2026-12-17 at $910
+- **PSA 5**: 6 sales, newest 2026-11-14 at $529
+- **PSA 4**: 3 sales, newest 2026-12-16 at $444
+- **PSA 2**: 1 sale, newest 2026-12-18 at $250
+- **PSA 1**: 3 sales, newest 2026-12-15 at $400
+- **CGC 8.5**: 1 sale, newest 2026-12-03 at $870
+- **CGC 8**: 6 sales, newest 2026-12-06 at $1,200
+- **BGS 8**: 3 sales, newest 2026-11-29 at $1,440
+- **CGC 5**: 2 sales, newest 2026-11-02 at $380
+- **CGC 5.5**: 1 sale, newest 2026-10-05 at $499
+- **CGC 6**: 1 sale, newest 2026-11-15 at $356
+- **CGC 6.5**: 1 sale, newest 2026-11-20 at $600
+- **CGC 7.5**: 1 sale, newest 2026-10-04 at $999
+- **PSA 8.5**: 1 sale, newest 2026-12-03 at $6,796
+
+## 2012 Pokémon Black and White Dragons Exalted Rayquaza Ex #85
+`rayquaza-ex-dragons-exalted-85` · checked 2026-12-20 · https://alt.xyz/itm/cda49836-36c2-40ad-89f2-b0059c405c4a/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-17 at $1,240
+- **PSA 9**: 16 sales, newest 2026-12-19 at $180
+- **PSA 8**: 16 sales, newest 2026-12-15 at $70
+- **PSA 7**: 4 sales, newest 2026-12-06 at $75
+- **PSA 6**: 3 sales, newest 2026-12-06 at $60
+- **CGC 10**: 5 sales, newest 2026-12-14 at $162
+- **CGC 9.5**: 3 sales, newest 2026-11-27 at $79
+- **CGC 9**: 10 sales, newest 2026-12-13 at $52
+- **CGC 8.5**: 5 sales, newest 2026-12-06 at $65
+- **CGC 8**: 2 sales, newest 2026-11-19 at $61
+- **BGS 9**: 1 sale, newest 2026-12-12 at $118
+
+## 2012 Pokémon Black and White Dragons Exalted Reverse Holo Houndoom #75
+`houndoom-dragons-exalted-reverse-holo-75` · checked 2026-12-20 · https://alt.xyz/itm/50ca9857-354c-47cc-bba1-d607edfb751b/sold
+
+- **PSA 8**: 1 sale, newest 2026-10-11 at $204
+- **CGC 9**: 2 sales, newest 2026-12-11 at $175
+
+## 2012 Pokémon Black and White Expansion Pack Dragon Selection Japanese 1st Edition Dragonair #004
+`dragonair-japanese-expansion-pack-dragon-selection-1st-edition-4` · checked 2026-12-20 · https://alt.xyz/itm/734a20dd-e3e9-4141-8b52-81dd13fba3c6/sold
+
+- **PSA 10**: 3 sales, newest 2026-12-08 at $220
+- **PSA 9**: 1 sale, newest 2026-11-09 at $75
+- **CGC 10**: 2 sales, newest 2026-11-10 at $90
+
+## 2012 Pokémon Black and White Next Destinies Holo Articuno #27
+`articuno-next-destinies-holo-27` · checked 2026-12-20 · https://alt.xyz/itm/2e87a65f-d172-4080-839f-b43111f80c66/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-24 at $6,000
+- **PSA 9**: 2 sales, newest 2026-11-24 at $500
+
+## 2012 Pokémon Black and White Next Destinies Holo Chandelure #20
+`chandelure-next-destinies-holo-20` · checked 2026-12-20 · https://alt.xyz/itm/a160effe-e57e-4ec3-9c23-6cd376c30d6e/sold
+
+- **PSA 9**: 2 sales, newest 2026-10-03 at $149
+
+## 2012 Pokémon Black and White Next Destinies Holo Cracked Ice Luxray #46
+`luxray-next-destinies-cracked-ice-holo-46` · checked 2026-12-20 · https://alt.xyz/itm/628295fa-d1c1-490f-b654-0d33f121af36/sold
+
+- **PSA 10**: 1 sale, newest 2026-09-27 at $4,440
+- **PSA 9**: 1 sale, newest 2026-10-04 at $145
+
+## 2012 Pokémon Black and White Next Destinies Holo Explosive Edge Theme Deck Reshiram #21
+`reshiram-next-destinies-holo-21` · checked 2026-12-20 · https://alt.xyz/itm/ca49e3d5-5b39-47c3-8029-e10b3a6006b8/sold
+
+- **PSA 9**: 1 sale, newest 2026-12-07 at $520
+- **PSA 8**: 1 sale, newest 2026-10-08 at $50
+
+## 2012 Pokémon Black and White Next Destinies Holo Lucario #64
+`lucario-next-destinies-holo-64` · checked 2026-12-20 · https://alt.xyz/itm/d841efc7-64da-4023-b13b-52d08cf13244/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-19 at $8,700
+- **PSA 9**: 8 sales, newest 2026-12-02 at $325
+- **PSA 8**: 2 sales, newest 2026-11-02 at $61
+
+## 2012 Pokémon Black and White Next Destinies Holo Shaymin Ex #5
+`shaymin-ex-next-destinies-holo-5` · checked 2026-12-20 · https://alt.xyz/itm/5c06f30e-e99c-4715-b0e0-3651daaf99ca/sold
+
+- **PSA 9**: 1 sale, newest 2026-10-01 at $99
+- **CGC 9**: 1 sale, newest 2026-11-26 at $50
+
+## 2012 Pokémon Black and White Next Destinies Holo Vanilluxe #33
+`vanilluxe-next-destinies-holo-33` · checked 2026-12-20 · https://alt.xyz/itm/22dee444-a469-4383-a16d-9b4bd8c4e2af/sold
+
+- **PSA 10**: 1 sale, newest 2026-11-01 at $3,600
+- **PSA 9**: 1 sale, newest 2026-12-06 at $162
+
+## 2012 Pokémon Black and White Next Destinies Holo Zoroark Gx #102
+`zoroark-gx-next-destinies-holo-102` · checked 2026-12-20 · https://alt.xyz/itm/dfda39b7-e2ea-47dd-a1a9-784ba09df493/sold
+
+- **PSA 9**: 7 sales, newest 2026-12-09 at $1,025
+- **PSA 8**: 2 sales, newest 2026-11-15 at $900
+- **PSA 7**: 2 sales, newest 2026-11-22 at $506
+- **PSA 6**: 1 sale, newest 2026-11-03 at $455
+- **PSA 5**: 1 sale, newest 2026-11-09 at $168
+- **CGC 8.5**: 1 sale, newest 2026-10-04 at $360
+- **CGC 8**: 2 sales, newest 2026-11-16 at $360
+- **BGS 8.5**: 1 sale, newest 2026-10-18 at $660
+- **CGC 7.5**: 1 sale, newest 2026-11-10 at $300
+
+## 2012 Pokémon Black and White Next Destinies Kyurem Ex #96
+`kyurem-ex-next-destinies-96` · checked 2026-12-20 · https://alt.xyz/itm/47f8d0a8-50f8-4849-8569-3f20f12eb94f/sold
+
+- **PSA 9**: 4 sales, newest 2026-12-10 at $1,201
+- **PSA 8**: 10 sales, newest 2026-11-26 at $468
+- **PSA 7**: 7 sales, newest 2026-11-29 at $209
+- **PSA 6**: 2 sales, newest 2026-11-08 at $170
+- **PSA 5**: 1 sale, newest 2026-10-07 at $150
+- **PSA 3**: 1 sale, newest 2026-10-25 at $127
+- **PSA 1**: 3 sales, newest 2026-11-13 at $85
+- **CGC 9**: 2 sales, newest 2026-10-12 at $750
+- **CGC 8.5**: 1 sale, newest 2026-11-12 at $183
+- **CGC 8**: 3 sales, newest 2026-11-16 at $168
+- **CGC 6.5**: 1 sale, newest 2026-11-11 at $76
+- **PSA 8.5**: 1 sale, newest 2026-11-29 at $559
+
+## 2012 Pokémon Black and White Next Destinies Mewtwo Ex #54
+`mewtwo-ex-next-destinies-54` · checked 2026-12-20 · https://alt.xyz/itm/439de20f-2c3e-405d-84cf-3304568516e5/sold
+
+- **PSA 10**: 2 sales, newest 2026-12-10 at $3,120
+- **PSA 9**: 4 sales, newest 2026-12-03 at $307
+- **PSA 7**: 2 sales, newest 2026-10-08 at $85
+- **PSA 1**: 1 sale, newest 2026-10-30 at $125
+
+## 2012 Pokémon Black and White Next Destinies Mewtwo Ex #98
+`mewtwo-ex-next-destinies-98` · checked 2026-12-20 · https://alt.xyz/itm/40d38a34-35ae-49c5-bec3-1e2103302202/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-28 at $205,000
+- **PSA 9**: 11 sales, newest 2026-12-17 at $2,040
+- **PSA 8**: 16 sales, newest 2026-11-29 at $660
+- **PSA 7**: 9 sales, newest 2026-12-06 at $487
+- **PSA 6**: 1 sale, newest 2026-11-11 at $280
+- **PSA 1**: 3 sales, newest 2026-10-30 at $165
+- **CGC 8**: 2 sales, newest 2026-11-16 at $350
+- **BGS 7.5**: 1 sale, newest 2026-11-30 at $225
+- **CGC 5**: 1 sale, newest 2026-12-06 at $110
+- **CGC 7.5**: 1 sale, newest 2026-11-12 at $510
+
+## 2012 Pokémon Black and White Next Destinies Prerelease Arcanine #12
+`arcanine-next-destinies-prerelease-12` · checked 2026-12-20 · https://alt.xyz/itm/e38ce390-e474-4d71-977e-5ca39dd080fc/sold
+
+- **PSA 9**: 1 sale, newest 2026-12-12 at $270
+- **PSA 8**: 3 sales, newest 2026-10-18 at $275
+- **PSA 7**: 1 sale, newest 2026-11-05 at $145
+- **CGC 10**: 6 sales, newest 2026-11-29 at $125
+- **CGC 9.5**: 1 sale, newest 2026-12-13 at $160
+
+## 2012 Pokémon Black and White Next Destinies Regigigas Ex #99
+`regigigas-ex-next-destinies-99` · checked 2026-12-20 · https://alt.xyz/itm/0aef3ca3-38c5-4590-af56-c0f587bf1aa6/sold
+
+- **PSA 9**: 1 sale, newest 2026-10-17 at $5,413
+- **PSA 8**: 2 sales, newest 2026-12-16 at $400
+- **PSA 7**: 2 sales, newest 2026-10-28 at $336
+- **PSA 6**: 2 sales, newest 2026-11-15 at $175
+- **PSA 4**: 1 sale, newest 2026-11-18 at $72
+- **PSA 1**: 2 sales, newest 2026-10-10 at $80
+- **CGC 9**: 1 sale, newest 2026-12-10 at $302
+- **CGC 8.5**: 3 sales, newest 2026-11-16 at $280
+- **CGC 6**: 1 sale, newest 2026-12-04 at $77
+- **CGC 6.5**: 1 sale, newest 2026-12-17 at $160
+
+## 2012 Pokémon Black and White Next Destinies Reshiram Ex #22
+`reshiram-ex-next-destinies-22` · checked 2026-12-20 · https://alt.xyz/itm/8e52bb8d-72af-4c8d-a16e-d0251e998507/sold
+
+- **PSA 8**: 3 sales, newest 2026-12-13 at $105
+
+## 2012 Pokémon Black and White Next Destinies Reshiram Ex #95
+`reshiram-ex-next-destinies-95` · checked 2026-12-20 · https://alt.xyz/itm/ad2bcf63-6f2d-475d-9795-ad8716a237f5/sold
+
+- **PSA 9**: 2 sales, newest 2026-12-12 at $2,400
+- **PSA 8**: 9 sales, newest 2026-12-06 at $720
+- **PSA 7**: 10 sales, newest 2026-12-04 at $425
+- **PSA 6**: 4 sales, newest 2026-12-01 at $312
+- **PSA 5**: 3 sales, newest 2026-12-17 at $160
+- **PSA 1**: 1 sale, newest 2026-10-01 at $190
+- **CGC 8.5**: 3 sales, newest 2026-11-12 at $355
+- **CGC 8**: 2 sales, newest 2026-11-16 at $330
+- **CGC 4**: 1 sale, newest 2026-12-13 at $65
+- **CGC 4.5**: 2 sales, newest 2026-11-22 at $86
+- **CGC 5.5**: 1 sale, newest 2026-12-06 at $115
+- **CGC 6.5**: 1 sale, newest 2026-11-30 at $250
+- **PSA 8.5**: 1 sale, newest 2026-09-28 at $1,500
+
+## 2012 Pokémon Black and White Next Destinies Reverse Foil Zapdos #41
+`zapdos-next-destinies-reverse-holo-41` · checked 2026-12-20 · https://alt.xyz/itm/db451eea-816b-4a9b-a3a9-91130db29b97/sold
+
+- **PSA 7**: 1 sale, newest 2026-11-08 at $60
+- **CGC 9**: 1 sale, newest 2026-12-06 at $54
+
+## 2012 Pokémon Black and White Next Destinies Reverse Holo Lucario #64
+`lucario-next-destinies-reverse-holo-64` · checked 2026-12-20 · https://alt.xyz/itm/2e89899d-da07-4d9a-8557-46c673f50388/sold
+
+- **PSA 9**: 1 sale, newest 2026-11-04 at $400
+- **PSA 7**: 2 sales, newest 2026-10-20 at $110
+- **CGC 10**: 1 sale, newest 2026-12-17 at $330
+
+## 2012 Pokémon Black and White Next Destinies Reverse Holo Moltres #14
+`moltres-next-destinies-reverse-holo-14` · checked 2026-12-20 · https://alt.xyz/itm/3c27a560-a939-47b7-95c4-3c2ee85a89a6/sold
+
+- **PSA 10**: 1 sale, newest 2026-11-29 at $3,290
+- **PSA 9**: 1 sale, newest 2026-10-04 at $74
+
+## 2012 Pokémon Black and White Next Destinies Reverse Holo Pikachu #39
+`pikachu-next-destinies-reverse-holo-39` · checked 2026-12-20 · https://alt.xyz/itm/92102f4b-dadf-4345-96f9-abd30f242bef/sold
+
+- **PSA 9**: 3 sales, newest 2026-12-07 at $730
+- **CGC 9**: 1 sale, newest 2026-10-17 at $450
+- **BGS 8.5**: 3 sales, newest 2026-11-24 at $185
+- **BGS 8**: 1 sale, newest 2026-10-25 at $153
+
+## 2012 Pokémon Black and White Next Destinies Reverse Holo Raichu #40
+`raichu-next-destinies-reverse-holo-40` · checked 2026-12-20 · https://alt.xyz/itm/8434ade9-fe66-465e-878b-441602cf004c/sold
+
+- **PSA 9**: 1 sale, newest 2026-12-02 at $335
+- **PSA 6**: 1 sale, newest 2026-10-22 at $51
+
+## 2012 Pokémon Black and White Next Destinies Reverse Holo Riolu #63
+`riolu-next-destinies-reverse-holo-63` · checked 2026-12-20 · https://alt.xyz/itm/37ef30f1-1c04-4e39-a28b-5480f02cf406/sold
+
+- **CGC 10**: 2 sales, newest 2026-12-03 at $540
+
+## 2012 Pokémon Black and White Next Destinies Staff Arcanine #12B
+`arcanine-next-destinies-staff-12` · checked 2026-12-20 · https://alt.xyz/itm/cb98b0d4-121b-406f-beef-ebdf8c22b5d7/sold
+
+- **PSA 9**: 2 sales, newest 2026-11-04 at $1,125
+- **PSA 8**: 2 sales, newest 2026-12-17 at $813
+- **CGC 9**: 1 sale, newest 2026-11-05 at $1,225
+- **CGC 8.5**: 1 sale, newest 2026-10-07 at $625
+
+## 2012 Pokémon Black and White Next Destinies Ultra Rare Shaymin Ex #94
+`shaymin-ex-next-destinies-94` · checked 2026-12-20 · https://alt.xyz/itm/0fc9c515-6d48-418b-b0e4-83152bf7f2b5/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-04 at $35,400
+- **PSA 9**: 5 sales, newest 2026-12-10 at $940
+- **PSA 8**: 1 sale, newest 2026-12-09 at $480
+- **PSA 7**: 4 sales, newest 2026-11-24 at $115
+- **PSA 6**: 2 sales, newest 2026-11-30 at $100
+- **PSA 3**: 1 sale, newest 2026-10-08 at $70
+- **PSA 1**: 1 sale, newest 2026-11-08 at $53
+- **CGC 10**: 1 sale, newest 2026-12-10 at $2,340
+- **CGC 8.5**: 4 sales, newest 2026-12-06 at $93
+- **CGC 7.5**: 1 sale, newest 2026-10-18 at $53
+- **SGC 9**: 1 sale, newest 2026-12-01 at $120
+
+## 2012 Pokémon Black and White Next Destinies Zekrom Ex #97
+`zekrom-ex-next-destinies-97` · checked 2026-12-20 · https://alt.xyz/itm/004bd9c1-40ad-459f-9aaf-9f4c5e343bd5/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-04 at $102,000
+- **PSA 9**: 1 sale, newest 2026-11-29 at $2,022
+- **PSA 8**: 14 sales, newest 2026-12-02 at $900
+- **PSA 7**: 10 sales, newest 2026-12-17 at $360
+- **PSA 6**: 9 sales, newest 2026-12-12 at $300
+- **PSA 4**: 1 sale, newest 2026-10-03 at $215
+- **PSA 3**: 1 sale, newest 2026-10-09 at $136
+- **PSA 1**: 3 sales, newest 2026-12-19 at $121
+- **CGC 8.5**: 1 sale, newest 2026-11-08 at $550
+- **CGC 8**: 4 sales, newest 2026-12-14 at $407
+- **CGC 7**: 1 sale, newest 2026-10-11 at $300
+- **BGS 8.5**: 1 sale, newest 2026-11-12 at $946
+
+## 2012 Pokémon Black and White Plasma Gale Japanese 1st Edition Lugia Ex #074
+`lugia-ex-japanese-plasma-gale-1st-edition-74` · checked 2026-12-20 · https://alt.xyz/itm/cd76a344-441a-40e2-bc40-94dac727c646/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-03 at $8,500
+- **PSA 9**: 5 sales, newest 2026-12-06 at $2,160
+- **PSA 8**: 1 sale, newest 2026-12-07 at $1,200
+- **PSA 7**: 3 sales, newest 2026-11-15 at $740
+- **PSA 6**: 1 sale, newest 2026-10-04 at $555
+- **PSA 5**: 3 sales, newest 2026-11-21 at $356
+- **PSA 4**: 1 sale, newest 2026-11-08 at $380
+- **PSA 3**: 3 sales, newest 2026-12-06 at $250
+- **PSA 2**: 1 sale, newest 2026-10-29 at $180
+- **PSA 1**: 4 sales, newest 2026-12-17 at $400
+- **CGC 3**: 1 sale, newest 2026-10-07 at $379
+- **CGC 5.5**: 1 sale, newest 2026-10-09 at $355
+
+## 2012 Pokémon Black and White Plasma Gale Japanese Blastoise #78
+`blastoise-japanese-plasma-gale-78` · checked 2026-12-20 · https://alt.xyz/itm/eb665de0-c01c-4f01-ac5f-ddcab8a7afbb/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-25 at $3,240
+- **PSA 9**: 1 sale, newest 2026-11-08 at $1,375
+
+## 2012 Pokémon Black and White Plasma Gale Japanese Cobalion Ex #73
+`cobalion-ex-japanese-plasma-gale-73` · checked 2026-12-20 · https://alt.xyz/itm/20aa504b-32d1-45e5-b682-43405ba8f001/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-03 at $1,000
+- **PSA 8**: 1 sale, newest 2026-10-04 at $57
+- **CGC 9**: 1 sale, newest 2026-11-27 at $95
+
+## 2012 Pokémon Black and White Plasma Gale Japanese Lugia Ex #59
+`lugia-ex-japanese-plasma-gale-59` · checked 2026-12-20 · https://alt.xyz/itm/78a9cf45-ef18-4654-a43f-db0c1cab694f/sold
+
+- **PSA 10**: 4 sales, newest 2026-11-05 at $764
+- **PSA 9**: 1 sale, newest 2026-10-19 at $317
+- **PSA 8**: 1 sale, newest 2026-11-15 at $203
+- **CGC 10**: 1 sale, newest 2026-11-27 at $261
+- **BGS 9.5**: 1 sale, newest 2026-11-09 at $550
+
+## 2012 Pokémon Black and White Plasma Gale Japanese Lugia Ex #74
+`lugia-ex-japanese-plasma-gale-74` · checked 2026-12-20 · https://alt.xyz/itm/2223985e-c1c3-4ef0-b7fc-7843d076b5fc/sold
+
+- **PSA 10**: 10 sales, newest 2026-12-04 at $10,100
+- **PSA 9**: 5 sales, newest 2026-12-10 at $2,500
+- **PSA 8**: 1 sale, newest 2026-10-07 at $1,995
+- **PSA 7**: 3 sales, newest 2026-11-15 at $832
+- **PSA 1**: 1 sale, newest 2026-10-07 at $450
+- **CGC 8**: 1 sale, newest 2026-11-13 at $665
+- **CGC 6.5**: 2 sales, newest 2026-11-02 at $375
+
+## 2012 Pokémon Black and White Plasma Gale Promo Japanese Promos Skarmory #177BWP
+`skarmory-japanese-plasma-gale-promo-177` · checked 2026-12-20 · https://alt.xyz/itm/6741e2dc-e056-4610-b74b-ff8f614b25fb/sold
+
+- **PSA 10**: 2 sales, newest 2026-12-18 at $255
+
+## 2012 Pokémon Black and White Plasma Storm Holo Articuno Ex #132
+`articuno-ex-plasma-storm-holo-132` · checked 2026-12-20 · https://alt.xyz/itm/a3fae9a6-079e-412b-a979-e60732f6e8f3/sold
+
+- **PSA 10**: 3 sales, newest 2026-11-19 at $46,800
+- **PSA 9**: 15 sales, newest 2026-12-07 at $1,650
+- **PSA 8**: 16 sales, newest 2026-12-17 at $784
+- **PSA 7**: 10 sales, newest 2026-12-18 at $638
+- **PSA 6**: 3 sales, newest 2026-10-20 at $584
+- **PSA 5**: 3 sales, newest 2026-11-18 at $230
+- **PSA 4**: 1 sale, newest 2026-09-29 at $200
+- **CGC 9**: 1 sale, newest 2026-10-02 at $1,050
+- **CGC 8.5**: 1 sale, newest 2026-11-12 at $480
+- **CGC 8**: 2 sales, newest 2026-11-16 at $306
+- **BGS 8.5**: 1 sale, newest 2026-09-30 at $750
+- **BGS 8**: 1 sale, newest 2026-11-11 at $510
+- **PSA 8.5**: 1 sale, newest 2026-11-22 at $750
+
+## 2012 Pokémon Black and White Plasma Storm Holo Lugia Ex #108
+`lugia-ex-plasma-storm-holo-108` · checked 2026-12-20 · https://alt.xyz/itm/e0ed9af4-3b73-4693-a3b4-40f500621a98/sold
+
+- **PSA 10**: 3 sales, newest 2026-11-01 at $18,600
+- **PSA 9**: 8 sales, newest 2026-12-13 at $860
+- **PSA 8**: 4 sales, newest 2026-12-09 at $375
+- **PSA 7**: 5 sales, newest 2026-12-12 at $153
+- **PSA 6**: 2 sales, newest 2026-12-18 at $90
+- **PSA 5**: 1 sale, newest 2026-12-13 at $76
+- **CGC 8.5**: 2 sales, newest 2026-11-12 at $173
+- **CGC 7.5**: 2 sales, newest 2026-12-01 at $199
+
+## 2012 Pokémon Black and White Plasma Storm Holo Victini Ex #131
+`victini-ex-plasma-storm-holo-131` · checked 2026-12-20 · https://alt.xyz/itm/1f212683-43c4-4296-8c72-b6ef92c36091/sold
+
+- **PSA 9**: 6 sales, newest 2026-11-19 at $1,620
+- **PSA 8**: 9 sales, newest 2026-12-04 at $330
+- **PSA 7**: 4 sales, newest 2026-10-25 at $680
+- **PSA 6**: 1 sale, newest 2026-10-02 at $200
+- **PSA 2**: 1 sale, newest 2026-10-14 at $71
+- **PSA 1**: 2 sales, newest 2026-10-31 at $206
+- **CGC 9**: 3 sales, newest 2026-12-16 at $400
+- **CGC 8.5**: 2 sales, newest 2026-11-12 at $203
+- **CGC 8**: 3 sales, newest 2026-11-16 at $158
+- **BGS 8**: 1 sale, newest 2026-09-28 at $265
+
+## 2012 Pokémon Black and White Promo Dragon Vault Stamp Haxorus #16
+`haxorus-promo-16` · checked 2026-12-20 · https://alt.xyz/itm/66de4bd9-ac32-4e1e-9316-2c3ca9ac3c16/sold
+
+- **PSA 9**: 1 sale, newest 2026-09-29 at $1,950
+- **PSA 8**: 1 sale, newest 2026-11-07 at $172
+- **PSA 7**: 2 sales, newest 2026-11-04 at $204
+- **PSA 6**: 1 sale, newest 2026-10-08 at $53
+
+## 2012 Pokémon Black and White Promo Dragons Exalted Prerelease Altaria #BW48
+`altaria-promo-prerelease-bw48` · checked 2026-12-20 · https://alt.xyz/itm/fb582e6a-505e-423d-8767-f15e0c619ef0/sold
+
+- **PSA 9**: 1 sale, newest 2026-12-10 at $733
+- **PSA 8**: 1 sale, newest 2026-10-15 at $335
+- **CGC 8.5**: 2 sales, newest 2026-10-18 at $62
+
+## 2012 Pokémon Black and White Promo Holo Kyurem #BW44
+`kyurem-promo-holo-bw44` · checked 2026-12-20 · https://alt.xyz/itm/9fb47c5e-9afd-4876-8a89-17da8e05e11d/sold
+
+- **PSA 10**: 1 sale, newest 2026-12-17 at $15,000
+- **PSA 9**: 2 sales, newest 2026-12-11 at $217
+- **PSA 8**: 1 sale, newest 2026-10-18 at $181
+- **PSA 7**: 1 sale, newest 2026-10-09 at $125
+- **CGC 9**: 1 sale, newest 2026-12-13 at $65
+
+## 2012 Pokémon Black and White Promo Holo Rayquaza Ex #BW47
+`rayquaza-ex-promo-holo-bw47` · checked 2026-12-20 · https://alt.xyz/itm/dab9b07d-5d34-4b4c-a28d-f5d674805029/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-29 at $40,500
+- **PSA 9**: 3 sales, newest 2026-11-29 at $990
+- **PSA 7**: 9 sales, newest 2026-11-22 at $115
+- **PSA 6**: 2 sales, newest 2026-10-25 at $123
+- **PSA 1**: 1 sale, newest 2026-10-25 at $113
+- **CGC 9**: 1 sale, newest 2026-11-19 at $600
+- **CGC 8.5**: 1 sale, newest 2026-10-05 at $428
+- **CGC 8**: 2 sales, newest 2026-12-14 at $75
+- **BGS 7.5**: 1 sale, newest 2026-11-04 at $168
+- **CGC 7.5**: 1 sale, newest 2026-10-01 at $75
+
+## 2012 Pokémon Black and White Promo Japanese Classroom Prize Raichu #152BWP
+`raichu-japanese-promo-152` · checked 2026-12-20 · https://alt.xyz/itm/f5269d89-66db-4f9a-ab50-0d76b35eeb86/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-29 at $11,400
+- **PSA 9**: 1 sale, newest 2026-10-18 at $1,140
+- **PSA 8**: 2 sales, newest 2026-12-06 at $492
+- **PSA 6**: 1 sale, newest 2026-12-06 at $272
+
+## 2012 Pokémon Black and White Promo Japanese Eevee Collection Vaporeon #184BWP
+`vaporeon-japanese-promo-184` · checked 2026-12-20 · https://alt.xyz/itm/9a32ea00-fd56-4d29-9036-20846a6bfefc/sold
+
+- **PSA 10**: 5 sales, newest 2026-11-23 at $910
+- **PSA 9**: 3 sales, newest 2026-10-18 at $330
+- **PSA 8**: 3 sales, newest 2026-12-13 at $113
+- **PSA 7**: 1 sale, newest 2026-11-12 at $90
+- **PSA 6**: 1 sale, newest 2026-11-19 at $50
+
+## 2012 Pokémon Black and White Promo Japanese Espeon #187BWP
+`espeon-japanese-promo-187` · checked 2026-12-20 · https://alt.xyz/itm/809cdf61-6fd1-4e68-8f47-9012cc42e12d/sold
+
+- **PSA 10**: 5 sales, newest 2026-12-17 at $1,325
+- **PSA 9**: 5 sales, newest 2026-12-16 at $198
+- **PSA 6**: 1 sale, newest 2026-12-11 at $140
+- **CGC 5**: 1 sale, newest 2026-10-08 at $79
+
+## 2012 Pokémon Black and White Promo Japanese Holo Eevee #189BWP
+`eevee-japanese-promo-holo-189` · checked 2026-12-20 · https://alt.xyz/itm/be53f73d-4124-4155-a06a-2076e9f6af78/sold
+
+- **PSA 10**: 15 sales, newest 2026-12-10 at $2,100
+- **PSA 9**: 9 sales, newest 2026-12-19 at $563
+- **PSA 8**: 2 sales, newest 2026-12-06 at $504
+- **PSA 6**: 1 sale, newest 2026-09-29 at $200
+
+## 2012 Pokémon Black and White Promo Japanese Original Keldeo Card Get! Campaign Keldeo #162BWP
+`keldeo-japanese-promo-162` · checked 2026-12-20 · https://alt.xyz/itm/2b47f837-6d14-4091-ab82-7aa727b6dc13/sold
+
+- **PSA 10**: 4 sales, newest 2026-10-08 at $200
+
+## 2012 Pokémon Black and White Promo Japanese Pokémon Center #190
+`pokemon-center-japanese-promo-190` · checked 2026-12-20 · https://alt.xyz/itm/7adb3791-f3db-4293-9811-128c68750506/sold
+
+- **PSA 10**: 13 sales, newest 2026-12-04 at $3,205
+- **PSA 9**: 8 sales, newest 2026-12-02 at $1,250
+- **PSA 8**: 4 sales, newest 2026-12-05 at $650
+- **PSA 6**: 1 sale, newest 2026-12-08 at $514
+- **PSA 5**: 2 sales, newest 2026-12-16 at $445
+- **PSA 1**: 1 sale, newest 2026-11-21 at $305
+
+## 2012 Pokémon Black and White Promo Japanese Reshiram Ex #158
+`reshiram-ex-japanese-promo-158` · checked 2026-12-20 · https://alt.xyz/itm/1ee4180f-199f-4e56-ba6e-3fe95d45fe64/sold
+
+- **PSA 10**: 6 sales, newest 2026-11-30 at $2,800
+- **PSA 9**: 1 sale, newest 2026-11-24 at $459
+- **PSA 8**: 1 sale, newest 2026-11-04 at $287
+- **PSA 7**: 1 sale, newest 2026-12-19 at $177
+- **PSA 6**: 1 sale, newest 2026-12-03 at $199
+- **PSA 3**: 1 sale, newest 2026-09-27 at $57
+
+## 2012 Pokémon Black and White Promo Japanese Spring Autumn Battle Carnival Holo Palace Belt #153
+`palace-belt-japanese-promo-holo-153` · checked 2026-12-20 · https://alt.xyz/itm/9b986bfb-3a4e-4e40-9890-43de939c5ba1/sold
+
+- **PSA 10**: 2 sales, newest 2026-12-14 at $480
+- **PSA 8**: 1 sale, newest 2026-10-18 at $108
+- **CGC 10**: 1 sale, newest 2026-10-01 at $250
+
+## 2012 Pokémon Black and White Promo Japanese Super Rare Card Set Get Giratina Ex #146
+`giratina-ex-japanese-promo-146` · checked 2026-12-20 · https://alt.xyz/itm/32f936a8-a537-4c37-afbb-23d368955edf/sold
+
+- **PSA 10**: 5 sales, newest 2026-11-26 at $86,532
+- **PSA 9**: 2 sales, newest 2026-10-06 at $15,166
+- **PSA 4**: 3 sales, newest 2026-12-07 at $6,150
+
+## 2012 Pokémon Black and White Promo Japanese Super Rare Card Set Get Rayquaza Ex #145BWP
+`rayquaza-ex-japanese-promo-145` · checked 2026-12-20 · https://alt.xyz/itm/51991647-9acb-4139-b39c-91979fc02bf9/sold
+
+- **PSA 10**: 4 sales, newest 2026-12-09 at $151,100
+- **PSA 9**: 1 sale, newest 2026-09-26 at $39,999
+- **PSA 4**: 4 sales, newest 2026-11-06 at $12,250
+- **BGS 5**: 1 sale, newest 2026-11-22 at $6,300
+
+## 2012 Pokémon Black and White Promo Japanese Umbreon #188
+`umbreon-japanese-promo-188` · checked 2026-12-20 · https://alt.xyz/itm/4f06054b-33b1-4e4f-a2d5-786d33e8e1dd/sold
+
+- **PSA 10**: 10 sales, newest 2026-12-13 at $4,765
+- **PSA 9**: 4 sales, newest 2026-12-18 at $1,293
+- **PSA 8**: 2 sales, newest 2026-12-14 at $435
+- **CGC 10**: 1 sale, newest 2026-09-27 at $1,405
+
+## 2012 Pokémon Black and White Promo Mewtwo Ex #BW45
+`mewtwo-ex-promo-bw45` · checked 2026-12-20 · https://alt.xyz/itm/069fc873-b0a1-450c-bb6c-040224fb3a96/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-15 at $15,000
+- **PSA 9**: 2 sales, newest 2026-12-18 at $490
+- **PSA 8**: 3 sales, newest 2026-12-12 at $188
+- **PSA 7**: 1 sale, newest 2026-12-13 at $65
+- **PSA 5**: 1 sale, newest 2026-11-15 at $60
+- **CGC 6.5**: 1 sale, newest 2026-11-04 at $50
+- **CGC 7.5**: 1 sale, newest 2026-11-04 at $50
+
+## 2012 Pokémon Black and White Promo Nobunaga's Ambition Japanese Holo Rayquaza #144BWP
+`rayquaza-japanese-nobunagas-ambition-promo-holo-144` · checked 2026-12-20 · https://alt.xyz/itm/6971a100-463e-4332-b270-297437789a25/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-18 at $561
+- **PSA 9**: 16 sales, newest 2026-12-16 at $187
+- **PSA 8**: 13 sales, newest 2026-12-19 at $202
+- **PSA 7**: 9 sales, newest 2026-12-09 at $90
+- **PSA 6**: 11 sales, newest 2026-11-30 at $170
+- **PSA 5**: 5 sales, newest 2026-11-19 at $108
+- **PSA 4**: 4 sales, newest 2026-12-14 at $100
+- **PSA 3**: 1 sale, newest 2026-10-01 at $67
+- **PSA 2**: 1 sale, newest 2026-12-10 at $50
+- **PSA 1**: 13 sales, newest 2026-12-09 at $100
+- **CGC 9**: 1 sale, newest 2026-12-14 at $209
+- **CGC 8**: 1 sale, newest 2026-10-19 at $217
+- **BGS 9.5**: 1 sale, newest 2026-11-24 at $305
+- **BGS 8.5**: 2 sales, newest 2026-12-13 at $270
+- **CGC 5.5**: 1 sale, newest 2026-11-10 at $125
+
+## 2012 Pokémon Black and White Promo Plasma Storm Staff Crobat #BW51
+`crobat-promo-staff-bw51` · checked 2026-12-20 · https://alt.xyz/itm/8beeb716-b065-4749-9a18-11452af3f838/sold
+
+- **PSA 8**: 2 sales, newest 2026-12-07 at $284
+- **CGC 8**: 1 sale, newest 2026-10-11 at $203
+
+## 2012 Pokémon Black and White Promos Japanese Holo Serperior #198
+`serperior-japanese-promo-holo-198` · checked 2026-12-20 · https://alt.xyz/itm/5d7a918e-089a-4d50-af02-d72a6a265156/sold
+
+- **PSA 10**: 3 sales, newest 2026-12-03 at $260
+- **PSA 9**: 1 sale, newest 2026-12-07 at $59
+- **CGC 10**: 1 sale, newest 2026-12-04 at $62
+
+## 2012 Pokémon Black and White Spiral Force Japanese 1st Edition Deoxys Ex #25
+`deoxys-ex-japanese-spiral-force-1st-edition-25` · checked 2026-12-20 · https://alt.xyz/itm/84b95580-daa1-4176-b7e4-077fdafa0fa7/sold
+
+- **PSA 10**: 5 sales, newest 2026-11-08 at $588
+- **PSA 9**: 2 sales, newest 2026-12-02 at $150
+- **PSA 8**: 1 sale, newest 2026-10-16 at $60
+- **CGC 10**: 1 sale, newest 2026-12-06 at $56
+- **CGC 9**: 1 sale, newest 2026-10-05 at $150
+
+## 2012 Pokémon Black and White Spiral Force Japanese 1st Edition Empoleon #56
+`empoleon-japanese-spiral-force-1st-edition-56` · checked 2026-12-20 · https://alt.xyz/itm/73fd5bf7-7705-48cd-a3ca-d224120b0a8a/sold
+
+- **PSA 10**: 5 sales, newest 2026-12-13 at $1,925
+- **PSA 9**: 2 sales, newest 2026-10-28 at $850
+- **PSA 8**: 1 sale, newest 2026-10-18 at $288
+- **PSA 7**: 1 sale, newest 2026-10-27 at $504
+- **CGC 9**: 1 sale, newest 2026-11-08 at $444
+
+## 2012 Pokémon Black and White Spiral Force Japanese 1st Edition Latios Ex #54
+`latios-ex-japanese-spiral-force-1st-edition-54` · checked 2026-12-20 · https://alt.xyz/itm/8bf2be36-5e7c-4c63-88d5-9b793f38d7ea/sold
+
+- **PSA 10**: 9 sales, newest 2026-12-07 at $1,740
+- **PSA 9**: 3 sales, newest 2026-10-23 at $603
+- **PSA 8**: 1 sale, newest 2026-10-07 at $341
+- **PSA 7**: 3 sales, newest 2026-11-30 at $200
+- **PSA 3**: 1 sale, newest 2026-10-02 at $80
+- **PSA 1**: 1 sale, newest 2026-11-01 at $86
+- **CGC 8.5**: 1 sale, newest 2026-11-22 at $332
+- **CGC 7**: 1 sale, newest 2026-10-25 at $110
+
+## 2012 Pokémon Black and White Team Plasma Battle Gift Set Japanese Darkrai #005
+`darkrai-japanese-team-plasma-battle-gift-set-5` · checked 2026-12-20 · https://alt.xyz/itm/65fe034c-f923-41cf-aec1-2f9094bbb024/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-17 at $3,850
+- **PSA 9**: 6 sales, newest 2026-11-22 at $554
+- **PSA 8**: 7 sales, newest 2026-11-18 at $280
+- **PSA 7**: 2 sales, newest 2026-12-06 at $181
+- **PSA 5**: 3 sales, newest 2026-12-16 at $199
+- **PSA 3**: 1 sale, newest 2026-10-10 at $74
+- **PSA 1**: 3 sales, newest 2026-11-08 at $86
+- **CGC 10**: 1 sale, newest 2026-10-15 at $2,179
+
+## 2012 Pokémon Black and White Thunder Knuckle Japanese 1st Edition Garbodor #056
+`garbodor-japanese-thunder-knuckle-1st-edition-56` · checked 2026-12-20 · https://alt.xyz/itm/e2c1c8b5-d0e1-4c14-a9ce-45c9cbfe893b/sold
+
+- **PSA 10**: 3 sales, newest 2026-12-10 at $1,740
+- **PSA 9**: 1 sale, newest 2026-10-18 at $432
+- **PSA 6**: 1 sale, newest 2026-10-25 at $106
+
+## 2012 Pokémon Black and White Thunder Knuckle Japanese 1st Edition Holo Umbreon #031
+`umbreon-japanese-thunder-knuckle-1st-edition-holo-31` · checked 2026-12-20 · https://alt.xyz/itm/43bf0967-8247-4553-9dbf-f19c3e3eb490/sold
+
+- **PSA 10**: 16 sales, newest 2026-12-17 at $810
+- **PSA 9**: 12 sales, newest 2026-12-18 at $238
+- **PSA 8**: 5 sales, newest 2026-11-06 at $250
+- **PSA 7**: 1 sale, newest 2026-10-12 at $190
+- **PSA 4**: 1 sale, newest 2026-10-04 at $100
+- **PSA 1**: 2 sales, newest 2026-12-10 at $140
+
+## 2012 Pokémon Black and White Thunder Knuckle Japanese 1st Edition Latias Ex #53
+`latias-ex-japanese-thunder-knuckle-1st-edition-53` · checked 2026-12-20 · https://alt.xyz/itm/0f9247f4-e031-4268-9751-2dc6891bde18/sold
+
+- **PSA 10**: 12 sales, newest 2026-11-25 at $2,051
+- **PSA 9**: 8 sales, newest 2026-12-04 at $622
+- **PSA 8**: 3 sales, newest 2026-12-02 at $326
+- **PSA 7**: 2 sales, newest 2026-11-29 at $245
+- **PSA 5**: 1 sale, newest 2026-10-02 at $125
+
+## 2012 Pokémon Black and White Thunder Knuckle Japanese 1st Edition Leafeon #6
+`leafeon-japanese-thunder-knuckle-1st-edition-6` · checked 2026-12-20 · https://alt.xyz/itm/bab3baad-8d20-4a5b-9a85-23455ee3d32c/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-14 at $1,500
+- **PSA 9**: 2 sales, newest 2026-10-15 at $79
+
+## 2012 Pokémon Black and White Thunder Knuckle Japanese 1st Edition Voltorb #17
+`voltorb-japanese-thunder-knuckle-1st-edition-17` · checked 2026-12-20 · https://alt.xyz/itm/aed1cb92-87cb-4593-afbe-e8fb535fd4b0/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-24 at $180
+
+## 2012 Pokémon Black and White Thunder Knuckle Japanese Holo Umbreon #31
+`umbreon-japanese-thunder-knuckle-holo-31` · checked 2026-12-20 · https://alt.xyz/itm/a63a83e4-e670-4e75-9cdb-1b0dcf8c0033/sold
+
+- **PSA 10**: 3 sales, newest 2026-11-27 at $5,898
+- **PSA 9**: 3 sales, newest 2026-11-12 at $266
+- **PSA 6**: 1 sale, newest 2026-10-02 at $86
+- **CGC 10**: 1 sale, newest 2026-12-07 at $265
+- **CGC 8.5**: 1 sale, newest 2026-11-11 at $121
+- **CGC 8**: 1 sale, newest 2026-11-15 at $120
+- **CGC 6**: 1 sale, newest 2026-10-09 at $120
+- **CGC 7.5**: 1 sale, newest 2026-11-06 at $150
+
+## 2012 Pokémon Black and White Thunder Knuckle Japanese Thundurus Ex #52
+`thundurus-ex-japanese-thunder-knuckle-52` · checked 2026-12-20 · https://alt.xyz/itm/93ed5a40-a5d7-4340-b1bc-df3b0b3373ba/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-29 at $1,740
+- **PSA 8**: 1 sale, newest 2026-10-11 at $112
+- **PSA 7**: 1 sale, newest 2026-10-18 at $81
+- **CGC 10**: 2 sales, newest 2026-12-13 at $201
+- **CGC 9**: 1 sale, newest 2026-11-27 at $138
+
+## 2012 Pokémon Black and White Thunder Knuckle Unlimited Japanese Latias Ex #053
+`latias-ex-japanese-thunder-knuckle-53` · checked 2026-12-20 · https://alt.xyz/itm/6915660f-48be-4111-9159-0b5cbb29d18f/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-21 at $3,500
+- **PSA 9**: 2 sales, newest 2026-12-14 at $1,800
+- **PSA 8**: 1 sale, newest 2026-11-14 at $300
+
+## 2012 Pokémon Black Nad White Thunder Knuckle Japanese 1st Edition Garchomp #57
+`garchomp-japanese-nad-thunder-knuckle-1st-edition-57` · checked 2026-12-20 · https://alt.xyz/itm/3c4db260-e8bd-453a-b8e2-78ea25d5fad7/sold
+
+- **PSA 10**: 3 sales, newest 2026-12-10 at $5,110
+- **PSA 7**: 2 sales, newest 2026-11-22 at $360
+- **CGC 3**: 1 sale, newest 2026-11-01 at $94
+
+## 2012 Pokémon Bw Dragon Blast Japanese 1st Edition Mew Ex #22
+`mew-ex-japanese-dragon-blast-1st-edition-22` · checked 2026-12-20 · https://alt.xyz/itm/a1c3605c-4554-48e0-bfbe-bc78754987c4/sold
+
+- **PSA 10**: 6 sales, newest 2026-12-13 at $550
+- **PSA 9**: 3 sales, newest 2026-11-29 at $100
+- **PSA 8**: 2 sales, newest 2026-12-09 at $114
+
+## 2012 Pokémon Bw Everyone's Exciting Battle Japanese Cobalion #040
+`cobalion-japanese-everyones-exciting-battle-40` · checked 2026-12-20 · https://alt.xyz/itm/1a71c548-2833-4e0c-9743-77e44dda7544/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-12 at $171
+
+## 2012 Pokémon Bw Everyone's Exciting Battle Japanese Meloetta #025
+`meloetta-japanese-everyones-exciting-battle-25` · checked 2026-12-20 · https://alt.xyz/itm/a6aa4acb-daad-4947-aaad-8b9a14182fe0/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-18 at $163
+- **PSA 9**: 1 sale, newest 2026-10-11 at $52
+
+## 2012 Pokémon Bw Everyone's Exciting Battle Japanese Riolu #026
+`riolu-japanese-everyones-exciting-battle-26` · checked 2026-12-20 · https://alt.xyz/itm/7aa13af5-b223-4659-b9a5-3bd135e25503/sold
+
+- **PSA 10**: 3 sales, newest 2026-11-08 at $135
+
+## 2012 Pokémon Bw Everyone's Exciting Battle Japanese Victini #008
+`victini-japanese-everyones-exciting-battle-8` · checked 2026-12-20 · https://alt.xyz/itm/7924a650-61f8-47b6-a8b0-ffdd931e1d86/sold
+
+- **PSA 10**: 8 sales, newest 2026-12-19 at $225
+- **PSA 9**: 1 sale, newest 2026-11-15 at $62
+- **PSA 8**: 1 sale, newest 2026-09-30 at $70
+- **CGC 10**: 2 sales, newest 2026-11-28 at $200
+- **CGC 9**: 1 sale, newest 2026-10-24 at $53
+
+## 2012 Pokémon Bw Expansion Pack Dragon Selection 1st Edition Japanese Bagon #006
+`bagon-japanese-expansion-pack-dragon-selection-1st-edition-6` · checked 2026-12-20 · https://alt.xyz/itm/66cb6330-28e1-4760-8334-105f4878df48/sold
+
+- **PSA 9**: 3 sales, newest 2026-12-10 at $65
+
+## 2012 Pokémon Bw Expansion Pack Dragon Selection 1st Edition Japanese Dragonair #003
+`dragonair-japanese-expansion-pack-dragon-selection-1st-edition-3` · checked 2026-12-20 · https://alt.xyz/itm/32a6fddd-6854-4919-b245-3de3f21b4141/sold
+
+- **PSA 10**: 4 sales, newest 2026-10-01 at $180
+
+## 2012 Pokémon Bw Expansion Pack Dragon Selection 1st Edition Japanese Dragonite #005
+`dragonite-japanese-expansion-pack-dragon-selection-1st-edition-5` · checked 2026-12-20 · https://alt.xyz/itm/ca9dba0f-e0c4-4be1-869a-4aac91155448/sold
+
+- **PSA 10**: 1 sale, newest 2026-12-17 at $415
+- **PSA 8**: 1 sale, newest 2026-10-25 at $68
+- **CGC 9**: 2 sales, newest 2026-11-20 at $55
+
+## 2012 Pokémon Bw Expansion Pack Dragon Selection 1st Edition Japanese Dratini #002
+`dratini-japanese-expansion-pack-dragon-selection-1st-edition-2` · checked 2026-12-20 · https://alt.xyz/itm/af4614cb-4649-4b11-bf21-0012771c5985/sold
+
+- **PSA 10**: 4 sales, newest 2026-12-17 at $225
+- **CGC 10**: 1 sale, newest 2026-11-06 at $120
+
+## 2012 Pokémon Bw Expansion Pack Dragon Selection 1st Edition Japanese Fraxure #014
+`fraxure-japanese-expansion-pack-dragon-selection-1st-edition-14` · checked 2026-12-20 · https://alt.xyz/itm/6c2381c4-e509-4d10-976c-e74d08669473/sold
+
+- **PSA 10**: 3 sales, newest 2026-10-31 at $97
+
+## 2012 Pokémon Bw Expansion Pack Dragon Selection 1st Edition Japanese Haxorus #016
+`haxorus-japanese-expansion-pack-dragon-selection-1st-edition-16` · checked 2026-12-20 · https://alt.xyz/itm/2594d1d2-b518-4de7-8b88-2367464a93c4/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-20 at $400
+- **PSA 9**: 1 sale, newest 2026-09-24 at $75
+
+## 2012 Pokémon Bw Garchomp Half Deck Japanese Garchomp #007
+`garchomp-japanese-half-deck-7` · checked 2026-12-20 · https://alt.xyz/itm/2a1fd287-85bd-46d3-9f03-a5ff08bf3492/sold
+
+- **PSA 10**: 5 sales, newest 2026-11-21 at $421
+- **PSA 9**: 6 sales, newest 2026-11-28 at $125
+
+## 2012 Pokémon Bw Hydreigon Half Deck Japanese Houndoom #006
+`houndoom-japanese-hydreigon-half-deck-6` · checked 2026-12-20 · https://alt.xyz/itm/176852d9-abda-45fb-8389-00b5b43277c2/sold
+
+- **PSA 10**: 4 sales, newest 2026-12-05 at $341
+- **PSA 9**: 1 sale, newest 2026-10-11 at $104
+- **CGC 10**: 1 sale, newest 2026-09-25 at $180
+
+## 2012 Pokémon Bw Hydreigon Half Deck Japanese Hydreigon #009
+`hydreigon-japanese-half-deck-9` · checked 2026-12-20 · https://alt.xyz/itm/d2a7407b-c239-4291-8d70-2d89dff7ef3d/sold
+
+- **PSA 9**: 2 sales, newest 2026-09-23 at $100
+
+## 2012 Pokémon Bw Keldeo Battle Strength Deck Japanese Psyduck #001
+`psyduck-japanese-keldeo-battle-strength-deck-1` · checked 2026-12-20 · https://alt.xyz/itm/229b9507-5e60-4df5-a3b4-f26ad2ddaff7/sold
+
+- **PSA 10**: 1 sale, newest 2026-11-24 at $700
+- **PSA 9**: 3 sales, newest 2026-12-10 at $60
+- **PSA 8**: 1 sale, newest 2026-12-03 at $79
+
+## 2012 Pokémon Bw National Pokedex Beginning Tepig Half Deck Japanese Snorlax #027
+`snorlax-japanese-national-pokedex-beginning-tepig-half-deck-27` · checked 2026-12-20 · https://alt.xyz/itm/23325512-be9a-44c9-b700-054a66f26613/sold
+
+- **PSA 10**: 4 sales, newest 2026-11-16 at $560
+
+## 2012 Pokémon Center Postcard Eievui Collection Eevee/Eeveelutions
+`eevee-eeveelutions-center-postcard-eievui-collection` · checked 2026-12-20 · https://alt.xyz/itm/8a41d7d5-2748-4163-9f0a-5e7bdf029ff2/sold
+
+- **PSA 9**: 2 sales, newest 2026-12-13 at $76
+
+## 2012 Pokémon Cold Flare 1st Edition Japanese Blastoise #14
+`blastoise-japanese-cold-flare-1st-edition-14` · checked 2026-12-20 · https://alt.xyz/itm/20ce7eee-d743-46cb-9a8d-d295c51160e7/sold
+
+- **PSA 10**: 5 sales, newest 2026-10-31 at $399
+- **CGC 8.5**: 1 sale, newest 2026-10-21 at $55
+- **BGS 9**: 1 sale, newest 2026-10-21 at $64
+- **BGS 8.5**: 1 sale, newest 2026-10-09 at $58
+
+## 2012 Pokémon Cold Flare 1st Edition Japanese Celebi Ex #4
+`celebi-ex-japanese-cold-flare-1st-edition-4` · checked 2026-12-20 · https://alt.xyz/itm/762de6fb-90e4-488b-a3dc-463a9dc03fac/sold
+
+- **PSA 10**: 3 sales, newest 2026-12-09 at $204
+- **PSA 6**: 1 sale, newest 2026-10-13 at $55
+- **CGC 10**: 1 sale, newest 2026-09-28 at $115
+
+## 2012 Pokémon Cold Flare 1st Edition Japanese Keldeo #19
+`keldeo-japanese-cold-flare-1st-edition-19` · checked 2026-12-20 · https://alt.xyz/itm/86809338-2098-4224-92ea-37198101e45b/sold
+
+- **PSA 10**: 2 sales, newest 2026-12-03 at $67
+
+## 2012 Pokémon Cold Flare 1st Edition Japanese Psyduck #15
+`psyduck-japanese-cold-flare-1st-edition-15` · checked 2026-12-20 · https://alt.xyz/itm/8056016a-55b6-44b0-9a1c-86886ca86ccc/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-14 at $540
+- **PSA 9**: 2 sales, newest 2026-12-06 at $70
+
+## 2012 Pokémon Cold Flare 1st Edition Japanese Sandshrew #31
+`sandshrew-japanese-cold-flare-1st-edition-31` · checked 2026-12-20 · https://alt.xyz/itm/4901d272-cae2-462b-92cf-49b17cb7fa20/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-21 at $125
+
+## 2012 Pokémon Cold Flare 1st Edition Japanese Terrakion #64
+`terrakion-japanese-cold-flare-1st-edition-64` · checked 2026-12-20 · https://alt.xyz/itm/f59e71db-5c24-4ecb-ab7b-64ecc2180d2b/sold
+
+- **PSA 10**: 4 sales, newest 2026-11-08 at $635
+- **PSA 9**: 1 sale, newest 2026-12-06 at $384
+- **CGC 10**: 1 sale, newest 2026-12-13 at $300
+- **CGC 4**: 1 sale, newest 2026-11-01 at $52
+
+## 2012 Pokémon Cold Flare 1st Edition Japanese White Kyurem Ex #41
+`white-kyurem-ex-japanese-cold-flare-1st-edition-41` · checked 2026-12-20 · https://alt.xyz/itm/b5a1cf33-d2cb-4f1c-9417-f406ec210193/sold
+
+- **PSA 10**: 2 sales, newest 2026-12-14 at $125
+
+## 2012 Pokémon Cold Flare Japanese 1st Edition Altaria #065
+`altaria-japanese-cold-flare-1st-edition-65` · checked 2026-12-20 · https://alt.xyz/itm/f68821eb-eaa1-4afa-95e8-bbe8f3ef55c8/sold
+
+- **PSA 10**: 6 sales, newest 2026-12-10 at $1,380
+- **PSA 9**: 3 sales, newest 2026-12-06 at $432
+- **PSA 8**: 2 sales, newest 2026-11-14 at $355
+- **PSA 7**: 3 sales, newest 2026-12-16 at $201
+- **PSA 1**: 1 sale, newest 2026-10-01 at $150
+
+## 2012 Pokémon Cold Flare Japanese 1st Edition Celebi Ex #60
+`celebi-ex-japanese-cold-flare-1st-edition-60` · checked 2026-12-20 · https://alt.xyz/itm/a6aa9243-1381-4ab3-a145-f98e5cc5f9c5/sold
+
+- **PSA 10**: 6 sales, newest 2026-11-01 at $1,609
+- **PSA 9**: 4 sales, newest 2026-10-25 at $222
+- **PSA 8**: 1 sale, newest 2026-12-12 at $160
+- **PSA 5**: 1 sale, newest 2026-11-08 at $68
+
+## 2012 Pokémon Cold Flare Unlimited Japanese Bianca #63
+`bianca-japanese-cold-flare-63` · checked 2026-12-20 · https://alt.xyz/itm/ecb67304-4b90-49ba-a473-94bc09faa09b/sold
+
+- **PSA 10**: 1 sale, newest 2026-12-13 at $800
+- **CGC 4.5**: 1 sale, newest 2026-11-29 at $62
+
+## 2012 Pokémon Cold Flare Unlimited Japanese Scizor #39
+`scizor-japanese-cold-flare-39` · checked 2026-12-20 · https://alt.xyz/itm/32e88a04-3d74-47ae-8062-c6fba8a09828/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-11 at $381
+- **PSA 9**: 2 sales, newest 2026-11-19 at $64
+
+## 2012 Pokémon Dragon Blade 1st Edition Japanese Garchomp #40
+`garchomp-japanese-dragon-blade-1st-edition-40` · checked 2026-12-20 · https://alt.xyz/itm/c9c4bd64-04dd-46b9-bef1-7323a0a57702/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-24 at $309
+- **PSA 9**: 2 sales, newest 2026-12-03 at $100
+- **CGC 10**: 1 sale, newest 2026-11-20 at $113
+
+## 2012 Pokémon Dragon Blade 1st Edition Japanese Hoppip #1
+`hoppip-japanese-dragon-blade-1st-edition-1` · checked 2026-12-20 · https://alt.xyz/itm/34ea5da8-4098-4d63-89a3-6440fdca7cc1/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-14 at $150
+
+## 2012 Pokémon Dragon Blade 1st Edition Japanese Krookodile #55
+`krookodile-japanese-dragon-blade-1st-edition-55` · checked 2026-12-20 · https://alt.xyz/itm/f863c10c-90e9-462c-96a9-d0d03f31f439/sold
+
+- **PSA 10**: 6 sales, newest 2026-12-17 at $750
+- **PSA 9**: 3 sales, newest 2026-12-14 at $355
+
+## 2012 Pokémon Dragon Blade 1st Edition Japanese Magmortar #8
+`magmortar-japanese-dragon-blade-1st-edition-8` · checked 2026-12-20 · https://alt.xyz/itm/b63bcc79-ef1c-496d-8b57-9b7333b34b40/sold
+
+- **PSA 10**: 9 sales, newest 2026-11-15 at $1,010
+- **PSA 9**: 6 sales, newest 2026-12-13 at $255
+- **PSA 8**: 1 sale, newest 2026-10-01 at $200
+- **PSA 7**: 2 sales, newest 2026-11-15 at $107
+- **PSA 6**: 1 sale, newest 2026-11-25 at $62
+- **CGC 10**: 1 sale, newest 2026-10-05 at $351
+- **CGC 5**: 1 sale, newest 2026-11-26 at $85
+
+## 2012 Pokémon Dragon Blade 1st Edition Japanese Rayquaza Ex #37
+`rayquaza-ex-japanese-dragon-blade-1st-edition-37` · checked 2026-12-20 · https://alt.xyz/itm/c63e27e2-bece-47c0-96f7-f055acdce2c7/sold
+
+- **PSA 10**: 13 sales, newest 2026-12-06 at $408
+- **PSA 9**: 4 sales, newest 2026-12-14 at $82
+- **CGC 10**: 1 sale, newest 2026-11-06 at $136
+
+## 2012 Pokémon Dragon Blade 1st Edition Japanese Registeel Ex #34
+`registeel-ex-japanese-dragon-blade-1st-edition-34` · checked 2026-12-20 · https://alt.xyz/itm/2cc380b4-5ece-4c02-b30a-2360af43903c/sold
+
+- **PSA 10**: 3 sales, newest 2026-11-30 at $68
+
+## 2012 Pokémon Dragon Blade 1st Edition Japanese Slaking #43
+`slaking-japanese-dragon-blade-1st-edition-43` · checked 2026-12-20 · https://alt.xyz/itm/9de8b0af-e6dc-4f45-b2f2-42841895b087/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-19 at $130
+
+## 2012 Pokémon Dragon Blade Japanese 1st Edition Ho-Oh Ex #51
+`ho-oh-ex-japanese-dragon-blade-1st-edition-51` · checked 2026-12-20 · https://alt.xyz/itm/47f67f12-0a33-4d48-bb1f-ed90064bf964/sold
+
+- **PSA 10**: 9 sales, newest 2026-11-01 at $1,500
+- **PSA 9**: 2 sales, newest 2026-12-14 at $571
+- **PSA 8**: 3 sales, newest 2026-12-13 at $168
+- **BGS 9**: 1 sale, newest 2026-11-22 at $227
+
+## 2012 Pokémon Dragon Blade Japanese 1st Edition Hoohex Holo R #9
+`hoohex-holo-r-japanese-dragon-blade-1st-edition-holo-9` · checked 2026-12-20 · https://alt.xyz/itm/caa75f04-3471-4491-98b2-7f2c68f2a813/sold
+
+- **PSA 10**: 7 sales, newest 2026-11-05 at $200
+- **PSA 9**: 1 sale, newest 2026-10-10 at $60
+
+## 2012 Pokémon Dragon Blast 1st Edition Japanese Ampharos #21
+`ampharos-japanese-dragon-blast-1st-edition-21` · checked 2026-12-20 · https://alt.xyz/itm/179f4220-4cd9-43c7-a58e-6256c454744b/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-04 at $355
+- **PSA 9**: 1 sale, newest 2026-11-17 at $66
+
+## 2012 Pokémon Dragon Blast 1st Edition Japanese Ninetales #10
+`ninetales-japanese-dragon-blast-1st-edition-10` · checked 2026-12-20 · https://alt.xyz/itm/0dd156df-83b5-410c-b7a9-19546f82e2ac/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-25 at $293
+- **PSA 9**: 2 sales, newest 2026-12-05 at $111
+
+## 2012 Pokémon Dragon Blast 1st Edition Japanese Reuniclus #54
+`reuniclus-japanese-dragon-blast-1st-edition-54` · checked 2026-12-20 · https://alt.xyz/itm/a676bef0-31e0-47f7-9d09-1c30da585dac/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-15 at $960
+- **PSA 9**: 1 sale, newest 2026-10-31 at $349
+- **PSA 8**: 1 sale, newest 2026-10-30 at $300
+
+## 2012 Pokémon Dragon Blast 1st Edition Japanese Sigilyph #26
+`sigilyph-japanese-dragon-blast-1st-edition-26` · checked 2026-12-20 · https://alt.xyz/itm/0d179964-d361-475c-aef4-d358cb562fea/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-29 at $175
+- **CGC 10**: 1 sale, newest 2026-10-19 at $50
+
+## 2012 Pokémon Dragon Blast 1st Edition Japanese Terrakion Ex #52
+`terrakion-ex-japanese-dragon-blast-1st-edition-52` · checked 2026-12-20 · https://alt.xyz/itm/fbcea8ad-8de2-495e-a38a-b068d5e5ed4f/sold
+
+- **PSA 10**: 4 sales, newest 2026-11-21 at $268
+- **PSA 9**: 1 sale, newest 2026-10-29 at $108
+
+## 2012 Pokémon Dragon Blast Japanese 1st Edition Garbodor #28
+`garbodor-japanese-dragon-blast-1st-edition-28` · checked 2026-12-20 · https://alt.xyz/itm/8c11cf83-2c9f-413a-9c33-665bac11a8f4/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-21 at $60
+- **CGC 10**: 1 sale, newest 2026-10-28 at $80
+
+## 2012 Pokémon Dragon Blast Japanese 1st Edition Giratina Ex #39
+`giratina-ex-japanese-dragon-blast-1st-edition-39` · checked 2026-12-20 · https://alt.xyz/itm/341e2723-5cb8-490d-9dd4-bdc8eb70feb0/sold
+
+- **PSA 10**: 3 sales, newest 2026-11-15 at $236
+
+## 2012 Pokémon Dragon Blast Japanese 1st Edition Giratina Ex #53
+`giratina-ex-japanese-dragon-blast-1st-edition-53` · checked 2026-12-20 · https://alt.xyz/itm/58f57d45-172a-4951-a845-df1b01a8f6cb/sold
+
+- **PSA 10**: 15 sales, newest 2026-12-13 at $2,075
+- **PSA 9**: 1 sale, newest 2026-10-24 at $980
+- **PSA 8**: 2 sales, newest 2026-12-13 at $440
+- **PSA 7**: 1 sale, newest 2026-11-27 at $400
+- **PSA 2**: 3 sales, newest 2026-10-27 at $176
+- **BGS 9**: 1 sale, newest 2026-10-17 at $1,200
+
+## 2012 Pokémon Everyone's Exciting Battle Collection Japanese Aron #036
+`aron-japanese-everyones-exciting-battle-collection-36` · checked 2026-12-20 · https://alt.xyz/itm/8ea9ce9e-a3dd-44c4-b1fd-2e56784947a9/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-27 at $86
+
+## 2012 Pokémon Everyone's Exciting Battle Collection Japanese Keldeo #015
+`keldeo-japanese-everyones-exciting-battle-collection-15` · checked 2026-12-20 · https://alt.xyz/itm/e6064eb6-1ae0-45a8-a63a-c98cb73cda6c/sold
+
+- **PSA 10**: 4 sales, newest 2026-12-03 at $161
+
+## 2012 Pokémon Everyone's Exciting Battle Collection Japanese Marill #011
+`marill-japanese-everyones-exciting-battle-collection-11` · checked 2026-12-20 · https://alt.xyz/itm/701a3ba2-ad90-460c-b252-b43f477175d8/sold
+
+- **PSA 10**: 3 sales, newest 2026-12-16 at $145
+
+## 2012 Pokémon Everyone's Exciting Battle Collection Japanese Pikachu #016
+`pikachu-japanese-everyones-exciting-battle-collection-16` · checked 2026-12-20 · https://alt.xyz/itm/aceafc0b-075b-4418-a5eb-6cd762bd8fed/sold
+
+- **PSA 10**: 3 sales, newest 2026-11-17 at $1,426
+- **PSA 9**: 1 sale, newest 2026-10-04 at $332
+
+## 2012 Pokémon Everyone's Exciting Battle Collection Japanese Terrakion #030
+`terrakion-japanese-everyones-exciting-battle-collection-30` · checked 2026-12-20 · https://alt.xyz/itm/c118f6da-898c-4262-a86b-48874bf1ce1e/sold
+
+- **PSA 10**: 3 sales, newest 2026-12-10 at $67
+
+## 2012 Pokémon Everyone's Exciting Battle Collection Japanese Virizion #005
+`virizion-japanese-everyones-exciting-battle-collection-5` · checked 2026-12-20 · https://alt.xyz/itm/2840629d-6586-44ed-8e83-af4f492e751e/sold
+
+- **PSA 10**: 3 sales, newest 2026-10-21 at $150
+- **PSA 9**: 1 sale, newest 2026-11-23 at $101
+
+## 2012 Pokémon Everyone's Exciting Battle Collection Japanese Zoroark #035
+`zoroark-japanese-everyones-exciting-battle-collection-35` · checked 2026-12-20 · https://alt.xyz/itm/fce89a99-81ad-4ca3-b2bd-b8a9e512d237/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-12 at $350
+
+## 2012 Pokémon Freeze Bolt 1st Edition Japanese Black Kyurem Ex #45
+`black-kyurem-ex-japanese-freeze-bolt-1st-edition-45` · checked 2026-12-20 · https://alt.xyz/itm/f259f6f6-5766-455f-a886-2c3b634964d9/sold
+
+- **PSA 10**: 3 sales, newest 2026-12-04 at $180
+
+## 2012 Pokémon Freeze Bolt 1st Edition Japanese Charmander #10
+`charmander-japanese-freeze-bolt-1st-edition-10` · checked 2026-12-20 · https://alt.xyz/itm/7151e250-0302-4ce2-9451-4c1c08d86a18/sold
+
+- **PSA 10**: 4 sales, newest 2026-11-16 at $250
+
+## 2012 Pokémon Freeze Bolt 1st Edition Japanese Cresselia Ex #27
+`cresselia-ex-japanese-freeze-bolt-1st-edition-27` · checked 2026-12-20 · https://alt.xyz/itm/459de4e5-5bef-473b-862f-31f075488505/sold
+
+- **PSA 10**: 3 sales, newest 2026-10-18 at $240
+- **CGC 10**: 1 sale, newest 2026-09-30 at $69
+
+## 2012 Pokémon Freeze Bolt 1st Edition Japanese Landorus Ex #61
+`landorus-ex-japanese-freeze-bolt-1st-edition-61` · checked 2026-12-20 · https://alt.xyz/itm/dd30b4a2-a86e-4d2d-85f9-963bedda2db0/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-15 at $352
+- **PSA 9**: 4 sales, newest 2026-12-10 at $143
+- **PSA 8**: 1 sale, newest 2026-11-08 at $111
+
+## 2012 Pokémon Freeze Bolt 1st Edition Japanese Rocky Helmet #65
+`rocky-helmet-japanese-freeze-bolt-1st-edition-65` · checked 2026-12-20 · https://alt.xyz/itm/7f211456-f633-4c75-b3e4-e0e7378d5f5e/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-07 at $250
+
+## 2012 Pokémon Freeze Bolt Japanese 1st Edition Cresselia Ex #60
+`cresselia-ex-japanese-freeze-bolt-1st-edition-60` · checked 2026-12-20 · https://alt.xyz/itm/f78ee500-8f0a-4d50-999b-2384d39f036b/sold
+
+- **PSA 10**: 3 sales, newest 2026-11-19 at $1,100
+- **PSA 9**: 2 sales, newest 2026-10-12 at $198
+- **PSA 8**: 1 sale, newest 2026-09-27 at $67
+
+## 2012 Pokémon Freeze Bolt Japanese 1st Edition Golurk #64
+`golurk-japanese-freeze-bolt-1st-edition-64` · checked 2026-12-20 · https://alt.xyz/itm/0affc8f0-4162-4dae-810a-5244c32857b1/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-19 at $1,103
+- **PSA 1**: 1 sale, newest 2026-10-15 at $113
+
+## 2012 Pokémon Freeze Bolt Japanese 1st Edition Holo Charizard #12
+`charizard-japanese-freeze-bolt-1st-edition-holo-12` · checked 2026-12-20 · https://alt.xyz/itm/f6463bb2-91bb-4234-9b54-38933bdd3575/sold
+
+- **PSA 10**: 10 sales, newest 2026-11-06 at $1,125
+- **PSA 9**: 3 sales, newest 2026-12-13 at $113
+- **PSA 8**: 5 sales, newest 2026-11-14 at $125
+- **CGC 8**: 1 sale, newest 2026-11-27 at $70
+
+## 2012 Pokémon Garchomp Half Deck Japanese Magikarp #001
+`magikarp-japanese-garchomp-half-deck-1` · checked 2026-12-20 · https://alt.xyz/itm/66d985fc-ff8f-4be2-b151-40e142343207/sold
+
+- **PSA 9**: 2 sales, newest 2026-12-03 at $64
+- **PSA 8**: 1 sale, newest 2026-11-06 at $65
+
+## 2012 Pokémon Half Deck Japanese Cracked Ice Holo Gyarados #2
+`gyarados-japanese-half-deck-cracked-ice-holo-2` · checked 2026-12-20 · https://alt.xyz/itm/6fd31e1e-b371-44c1-9f3d-5a4914b5ec2d/sold
+
+- **PSA 10**: 4 sales, newest 2026-11-21 at $960
+- **PSA 9**: 7 sales, newest 2026-12-14 at $80
+- **PSA 8**: 1 sale, newest 2026-10-23 at $75
+- **PSA 7**: 2 sales, newest 2026-11-26 at $50
+- **PSA 1**: 2 sales, newest 2026-10-23 at $197
+- **CGC 10**: 1 sale, newest 2026-11-13 at $333
+
+## 2012 Pokémon Japanese Black & White Cold Flare Blastoise #14
+`blastoise-japanese-cold-flare-14` · checked 2026-12-20 · https://alt.xyz/itm/13c9a53b-b1a8-4abf-bdc7-cbc5ea2fb00a/sold
+
+- **PSA 10**: 5 sales, newest 2026-12-03 at $405
+
+## 2012 Pokémon Japanese Black & White Cold Flare Celebi Ex #4
+`celebi-ex-japanese-cold-flare-4` · checked 2026-12-20 · https://alt.xyz/itm/6e56a771-3b82-445e-a171-e958a270f6c8/sold
+
+- **PSA 10**: 1 sale, newest 2026-09-29 at $255
+- **PSA 8**: 1 sale, newest 2026-11-10 at $69
+
+## 2012 Pokémon Japanese Black & White Cold Flare Keldeo Ex #61
+`keldeo-ex-japanese-cold-flare-61` · checked 2026-12-20 · https://alt.xyz/itm/2d4529ed-3ab7-4bad-b1a6-dff2f143b3e8/sold
+
+- **PSA 10**: 10 sales, newest 2026-12-13 at $473
+- **PSA 9**: 2 sales, newest 2026-10-04 at $59
+
+## 2012 Pokémon Japanese Black & White Dragon Blade 1st Edition Milotic #11
+`milotic-japanese-dragon-blade-1st-edition-11` · checked 2026-12-20 · https://alt.xyz/itm/8618930a-0bcf-409f-b8f9-eba01cfc2efe/sold
+
+- **PSA 10**: 5 sales, newest 2026-11-29 at $185
+
+## 2012 Pokémon Japanese Black & White Dragon Blade Dragon Blade Rayquaza Ex #53
+`rayquaza-ex-japanese-dragon-blade-53` · checked 2026-12-20 · https://alt.xyz/itm/a8c430a0-db12-401f-83fe-d6bedc0c66fd/sold
+
+- **PSA 8**: 2 sales, newest 2026-11-10 at $2,150
+
+## 2012 Pokémon Japanese Black & White Dragon Blast 1st Edition Aggron #37
+`aggron-japanese-dragon-blast-1st-edition-37` · checked 2026-12-20 · https://alt.xyz/itm/2bd9f3c1-6bfc-40ef-8bca-21cbc1c7013b/sold
+
+- **PSA 10**: 2 sales, newest 2026-12-02 at $350
+- **PSA 9**: 1 sale, newest 2026-10-23 at $52
+
+## 2012 Pokémon Japanese Black & White Dragon Blast 1st Edition Hydreigon #42
+`hydreigon-japanese-dragon-blast-1st-edition-42` · checked 2026-12-20 · https://alt.xyz/itm/057ed3cf-4b7e-4332-9b62-541e3582472a/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-03 at $321
+- **PSA 9**: 1 sale, newest 2026-12-04 at $60
+
+## 2012 Pokémon Japanese Black & White Dragon Blast 1st Edition Wailord #12
+`wailord-japanese-dragon-blast-1st-edition-12` · checked 2026-12-20 · https://alt.xyz/itm/712ea27e-4f4f-41b3-985d-93c37dc93717/sold
+
+- **PSA 10**: 2 sales, newest 2026-12-09 at $335
+- **PSA 9**: 2 sales, newest 2026-12-03 at $106
+
+## 2012 Pokémon Japanese Black & White Dragon Blast Mew Ex #22
+`mew-ex-japanese-dragon-blast-22` · checked 2026-12-20 · https://alt.xyz/itm/5649b97a-a2f2-4e17-afb1-3da3fdc4fef8/sold
+
+- **PSA 10**: 1 sale, newest 2026-11-08 at $4,200
+- **PSA 9**: 1 sale, newest 2026-12-07 at $285
+
 ## 2012 Pokémon Japanese Black & White Dragon Selection 1st Edition Rayquaza #011 Holo
 `rayquaza-dragon-selection-1st-edition-011-jp` · checked 2026-12-12 · Alt, eBay (3-year), Fanatics, Heritage, https://alt.xyz/itm/6baea3f3-d091-4ce6-bd96-ab297a2f572a/sold
 
@@ -76721,6 +79237,117 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 2 sales, newest 2026-10-31 at $21
 - **CGC Pristine 10**: 1 sale, newest 2026-11-19 at $525
 
+## 2012 Pokémon Japanese Black & White Freeze Bolt 1st Edition Black Kyurem Ex #62
+`black-kyurem-ex-japanese-freeze-bolt-1st-edition-62` · checked 2026-12-20 · https://alt.xyz/itm/0ce1d9ea-14b7-44b2-a782-e9bb69c22d13/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-06 at $2,400
+- **PSA 9**: 3 sales, newest 2026-12-10 at $380
+- **PSA 8**: 2 sales, newest 2026-10-06 at $290
+- **PSA 1**: 1 sale, newest 2026-09-23 at $113
+
+## 2012 Pokémon Japanese Black & White Freeze Bolt 1st Edition Flygon #44
+`flygon-japanese-freeze-bolt-1st-edition-44` · checked 2026-12-20 · https://alt.xyz/itm/60fb188d-26ef-447a-9521-b7d3aa305c89/sold
+
+- **PSA 10**: 4 sales, newest 2026-11-10 at $540
+
+## 2012 Pokémon Japanese Black & White Freeze Bolt 1st Edition Vileplume-Holo #3
+`vileplume-holo-japanese-freeze-bolt-1st-edition-holo-3` · checked 2026-12-20 · https://alt.xyz/itm/de3f8c55-3a88-40ae-a367-07baa29dc952/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-29 at $349
+
+## 2012 Pokémon Japanese Black & White Freeze Bolt Charizard #12
+`charizard-japanese-freeze-bolt-12` · checked 2026-12-20 · https://alt.xyz/itm/106021b8-5df1-4f31-9370-078c5ce58cef/sold
+
+- **PSA 10**: 4 sales, newest 2026-11-18 at $1,000
+- **PSA 9**: 5 sales, newest 2026-11-27 at $103
+- **PSA 8**: 1 sale, newest 2026-11-03 at $99
+
+## 2012 Pokémon Japanese Black & White Plasma Gale 1st Edition Articuno Ex #16
+`articuno-ex-japanese-plasma-gale-1st-edition-16` · checked 2026-12-20 · https://alt.xyz/itm/492f051a-5788-46df-9c29-ff9da890529d/sold
+
+- **PSA 10**: 8 sales, newest 2026-12-03 at $300
+
+## 2012 Pokémon Japanese Black & White Plasma Gale 1st Edition Snorlax #55
+`snorlax-japanese-plasma-gale-1st-edition-55` · checked 2026-12-20 · https://alt.xyz/itm/af031640-c0f5-45fc-b935-4653261be077/sold
+
+- **PSA 10**: 3 sales, newest 2026-11-14 at $1,581
+- **PSA 9**: 3 sales, newest 2026-10-13 at $250
+- **PSA 8**: 4 sales, newest 2026-12-11 at $65
+- **PSA 7**: 3 sales, newest 2026-12-09 at $50
+- **CGC 9**: 1 sale, newest 2026-10-20 at $100
+
+## 2012 Pokémon Japanese Black & White Plasma Gale Articuno Ex #16
+`articuno-ex-japanese-plasma-gale-16` · checked 2026-12-20 · https://alt.xyz/itm/e119ea0d-1899-4d4a-b191-3e68432935f6/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-31 at $1,000
+
+## 2012 Pokémon Japanese Black & White Plasma Gale Giratina #35
+`giratina-japanese-plasma-gale-35` · checked 2026-12-20 · https://alt.xyz/itm/2cd96c7e-3811-4d3d-8a21-ef70958ab38a/sold
+
+- **PSA 10**: 3 sales, newest 2026-11-20 at $912
+- **PSA 9**: 1 sale, newest 2026-11-08 at $378
+- **PSA 8**: 1 sale, newest 2026-11-28 at $138
+
+## 2012 Pokémon Japanese Black & White Plasma Gale Togekiss #58
+`togekiss-japanese-plasma-gale-58` · checked 2026-12-20 · https://alt.xyz/itm/ead22740-502d-4b40-b421-6a1d471cd36a/sold
+
+- **PSA 10**: 1 sale, newest 2026-11-25 at $515
+- **PSA 9**: 1 sale, newest 2026-10-07 at $54
+
+## 2012 Pokémon Japanese Black & White Plasma Gale Victini Ex #12
+`victini-ex-japanese-plasma-gale-12` · checked 2026-12-20 · https://alt.xyz/itm/44eeaa0e-b531-470b-b991-48cde5dfaad3/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-12 at $399
+
+## 2012 Pokémon Japanese Black & White Plasma Gale Weezing #31
+`weezing-japanese-plasma-gale-31` · checked 2026-12-20 · https://alt.xyz/itm/a68dd14f-f098-4e04-9c3f-dd732b4e7139/sold
+
+- **PSA 10**: 1 sale, newest 2026-11-05 at $299
+- **PSA 9**: 1 sale, newest 2026-10-25 at $65
+
+## 2012 Pokémon Japanese Black & White Promo Battle Carnival/Spring Tournament Altaria #148
+`altaria-japanese-promo-148` · checked 2026-12-20 · https://alt.xyz/itm/01957428-4c7b-401a-bb40-e0fd6b2d6267/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-14 at $250
+- **PSA 9**: 1 sale, newest 2026-10-03 at $60
+
+## 2012 Pokémon Japanese Black & White Promo Corocoro Ichiban! Snorlax #207
+`snorlax-japanese-promo-207` · checked 2026-12-20 · https://alt.xyz/itm/16cac455-f768-4f1f-af15-29c056549535/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-25 at $28,200
+- **PSA 1**: 1 sale, newest 2026-12-15 at $126
+
+## 2012 Pokémon Japanese Black & White Promo Gym Challenge Charmander #165
+`charmander-japanese-promo-165` · checked 2026-12-20 · https://alt.xyz/itm/5ec7dc76-12a0-49d8-b000-bc66b0b7e8f1/sold
+
+- **PSA 10**: 2 sales, newest 2026-12-06 at $900
+- **PSA 9**: 2 sales, newest 2026-10-18 at $100
+- **PSA 8**: 1 sale, newest 2026-10-09 at $75
+- **CGC 9**: 1 sale, newest 2026-10-27 at $59
+
+## 2012 Pokémon Japanese Black & White Promo Jolteon #186
+`jolteon-japanese-promo-186` · checked 2026-12-20 · https://alt.xyz/itm/4e736864-9b5a-4858-861d-74938d541f9a/sold
+
+- **PSA 10**: 5 sales, newest 2026-12-17 at $1,100
+- **PSA 9**: 2 sales, newest 2026-12-17 at $158
+
+## 2012 Pokémon Japanese Black & White Promo Metagross #197
+`metagross-japanese-promo-197` · checked 2026-12-20 · https://alt.xyz/itm/e137ff23-5882-4288-ae7b-9a7006d4a380/sold
+
+- **PSA 9**: 4 sales, newest 2026-11-24 at $200
+- **PSA 8**: 1 sale, newest 2026-12-06 at $70
+
+## 2012 Pokémon Japanese Black & White Promo Plasma Gale Booster Pack N #180
+`n-japanese-promo-180` · checked 2026-12-20 · https://alt.xyz/itm/957658b8-fc19-4f03-97c1-caf4e1508cd0/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-25 at $63
+
+## 2012 Pokémon Japanese Black & White Promo Pokémon Center Keldeo #164
+`keldeo-japanese-promo-164` · checked 2026-12-20 · https://alt.xyz/itm/0cb01b34-94ab-41b5-9855-8531d60813b2/sold
+
+- **PSA 9**: 1 sale, newest 2026-10-08 at $150
+- **PSA 8**: 1 sale, newest 2026-11-23 at $120
+
 ## 2012 Pokémon Japanese Black & White Promo Rayquaza EX #145 Holo (Super Rare Card Set Get!)
 `rayquaza-ex-bw-promo-145-jp` · checked 2026-12-12 · Alt, Card Ladder, Fanatics, Heritage, PokeInvest, eBay (3-year), https://alt.xyz/itm/38595218-bd4a-4e3e-9a9e-824f2b490e3c/sold
 
@@ -76739,6 +79366,434 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 5**: 1 sale, newest 2026-11-22 at $6,300
 - **CGC 2.5**: 2 sales, newest 2025-02-03 at $720
 - **PSA 8.5**: 1 sale, newest 2026-06-16 at $15,010
+
+## 2012 Pokémon Japanese Black & White Promo V Jump Magazine Bagon #193
+`bagon-japanese-promo-193` · checked 2026-12-20 · https://alt.xyz/itm/be7de1e1-d558-41f2-9eaa-28c2b10a5f75/sold
+
+- **PSA 10**: 3 sales, newest 2026-12-19 at $124
+- **PSA 9**: 2 sales, newest 2026-11-15 at $52
+
+## 2012 Pokémon Japanese Black & White Spiral Force 1st Edition Sceptile #5
+`sceptile-japanese-spiral-force-1st-edition-5` · checked 2026-12-20 · https://alt.xyz/itm/296814c5-a2ca-4703-aa30-ddaf4e2b753b/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-26 at $259
+- **PSA 9**: 2 sales, newest 2026-12-07 at $50
+
+## 2012 Pokémon Japanese Black & White Spiral Force 1st Edition Seismitoad #15
+`seismitoad-japanese-spiral-force-1st-edition-15` · checked 2026-12-20 · https://alt.xyz/itm/851c997f-503e-449a-a9b5-65b03f920d15/sold
+
+- **PSA 9**: 2 sales, newest 2026-11-07 at $55
+
+## 2012 Pokémon Japanese Black & White Spiral Force Heatran Ex #52
+`heatran-ex-japanese-spiral-force-52` · checked 2026-12-20 · https://alt.xyz/itm/21b2bf26-54f1-4765-855a-a4b9e9c48a2b/sold
+
+- **PSA 10**: 1 sale, newest 2026-11-28 at $2,750
+- **CGC 10**: 1 sale, newest 2026-12-04 at $199
+- **CGC 9**: 1 sale, newest 2026-11-22 at $113
+
+## 2012 Pokémon Japanese Black & White Thunder Knuckle 1st Edition Dratini #38
+`dratini-japanese-thunder-knuckle-1st-edition-38` · checked 2026-12-20 · https://alt.xyz/itm/509b4b73-d933-4cc9-91c2-052855c0687e/sold
+
+- **PSA 10**: 4 sales, newest 2026-12-02 at $71
+
+## 2012 Pokémon Japanese Black & White Thunder Knuckle Thundurus Ex #20
+`thundurus-ex-japanese-thunder-knuckle-20` · checked 2026-12-20 · https://alt.xyz/itm/5a746536-7ae0-4869-b48d-9139613142e3/sold
+
+- **PSA 10**: 1 sale, newest 2026-12-12 at $150
+- **PSA 9**: 1 sale, newest 2026-11-04 at $65
+
+## 2012 Pokémon Japanese Black and White Dragon Selection 1st Edition Holo Latias #009
+`latias-japanese-dragon-selection-1st-edition-holo-9` · checked 2026-12-20 · https://alt.xyz/itm/9283974f-30b3-43d3-9b8c-6c19dea3dd51/sold
+
+- **PSA 10**: 8 sales, newest 2026-12-09 at $500
+- **PSA 9**: 1 sale, newest 2026-11-19 at $54
+- **PSA 7**: 1 sale, newest 2026-10-26 at $50
+- **PSA 1**: 1 sale, newest 2026-10-22 at $91
+
+## 2012 Pokémon Japanese Black and White Promo Zekrom Ex #159
+`zekrom-ex-japanese-promo-159` · checked 2026-12-20 · https://alt.xyz/itm/fabe105f-5a16-4022-9b12-d9ce6435ea4d/sold
+
+- **PSA 10**: 16 sales, newest 2026-11-22 at $2,880
+- **PSA 9**: 3 sales, newest 2026-11-29 at $322
+- **PSA 8**: 1 sale, newest 2026-11-04 at $424
+
+## 2012 Pokémon Japanese Black and White Thunder Knuckle 1st Edition Dragonair #39
+`dragonair-japanese-thunder-knuckle-1st-edition-39` · checked 2026-12-20 · https://alt.xyz/itm/01acb518-617b-47f4-9330-188abccd5ee6/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-08 at $75
+- **PSA 9**: 2 sales, newest 2026-10-24 at $80
+- **CGC 10**: 1 sale, newest 2026-10-24 at $55
+
+## 2012 Pokémon Jpn B & W Holo 1st Edition Giratina #35
+`giratina-jpn-b-w-1st-edition-holo-35` · checked 2026-12-20 · https://alt.xyz/itm/aa7a31c8-dae5-432f-b444-dfcf45e29cf3/sold
+
+- **PSA 10**: 3 sales, newest 2026-10-10 at $750
+- **PSA 9**: 1 sale, newest 2026-09-27 at $100
+- **PSA 8**: 2 sales, newest 2026-10-08 at $60
+
+## 2012 Pokémon Korean Black & White Freeze Bolt Flygon-Holo #44
+`flygon-holo-korean-freeze-bolt-holo-44` · checked 2026-12-20 · https://alt.xyz/itm/b9824e79-6891-4e77-9b8b-f254ad1a6789/sold
+
+- **PSA 9**: 2 sales, newest 2026-11-25 at $71
+
+## 2012 Pokémon Korean Black Star Promo Bw Expansion Pack 6th Release Commemorative Event Full Art/Rayquaza Ex #51
+`full-art-rayquaza-ex-korean-star-promo-51` · checked 2026-12-20 · https://alt.xyz/itm/68a96116-cbd3-4196-8bec-176ee303f47a/sold
+
+- **PSA 7**: 1 sale, newest 2026-10-13 at $13,500
+- **CGC 7.5**: 1 sale, newest 2026-10-04 at $5,500
+
+## 2012 Pokémon Next Destinies Test Print Without Text Mewtwo Ex
+`mewtwo-ex-next-destinies-test-print` · checked 2026-12-20 · https://alt.xyz/itm/01d16bf5-e92c-49c5-8e6a-08c240171303/sold
+
+- **CGC 8.5**: 2 sales, newest 2026-10-11 at $1,600
+- **CGC 8**: 2 sales, newest 2026-11-29 at $976
+- **CGC 7**: 1 sale, newest 2026-10-14 at $1,150
+
+## 2012 Pokémon Plasma Gale 1st Edition Japanese Cobalion Ex #73
+`cobalion-ex-japanese-plasma-gale-1st-edition-73` · checked 2026-12-20 · https://alt.xyz/itm/f651a6f8-7f45-4012-9306-397e7aa9b97f/sold
+
+- **PSA 10**: 3 sales, newest 2026-12-06 at $330
+- **PSA 8**: 1 sale, newest 2026-10-11 at $68
+
+## 2012 Pokémon Plasma Gale 1st Edition Japanese Holo Crobat #29
+`crobat-japanese-plasma-gale-1st-edition-holo-29` · checked 2026-12-20 · https://alt.xyz/itm/f705a2a0-b089-40ec-9691-4381db9cf3ad/sold
+
+- **PSA 10**: 5 sales, newest 2026-12-17 at $214
+
+## 2012 Pokémon Plasma Gale 1st Edition Japanese Infernape #11
+`infernape-japanese-plasma-gale-1st-edition-11` · checked 2026-12-20 · https://alt.xyz/itm/0488efeb-ba26-4aef-96a1-8d04b69ee571/sold
+
+- **PSA 10**: 4 sales, newest 2026-11-23 at $415
+- **PSA 9**: 1 sale, newest 2026-12-14 at $51
+
+## 2012 Pokémon Plasma Gale 1st Edition Japanese Lucario #43
+`lucario-japanese-plasma-gale-1st-edition-43` · checked 2026-12-20 · https://alt.xyz/itm/c00c0f5c-35ea-464d-a3b4-d2a72752afe0/sold
+
+- **PSA 10**: 6 sales, newest 2026-11-21 at $443
+- **PSA 9**: 2 sales, newest 2026-11-03 at $136
+
+## 2012 Pokémon Plasma Gale 1st Edition Japanese Lugia Ex #59
+`lugia-ex-japanese-plasma-gale-1st-edition-59` · checked 2026-12-20 · https://alt.xyz/itm/2d4157a1-575e-4e2d-b63c-216086f83998/sold
+
+- **PSA 10**: 5 sales, newest 2026-12-17 at $630
+- **PSA 9**: 3 sales, newest 2026-11-10 at $250
+- **PSA 8**: 2 sales, newest 2026-12-16 at $113
+- **PSA 7**: 1 sale, newest 2026-11-01 at $99
+- **CGC 10**: 2 sales, newest 2026-11-01 at $389
+
+## 2012 Pokémon Plasma Gale 1st Edition Japanese Manaphy #20
+`manaphy-japanese-plasma-gale-1st-edition-20` · checked 2026-12-20 · https://alt.xyz/itm/9301d278-db65-4254-ab00-569387d20ce5/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-13 at $400
+- **CGC 10**: 1 sale, newest 2026-10-13 at $60
+
+## 2012 Pokémon Plasma Gale 1st Edition Japanese Sr Skyla #76
+`skyla-japanese-plasma-gale-1st-edition-76` · checked 2026-12-20 · https://alt.xyz/itm/f8691313-9452-488d-93c5-11a58c28f174/sold
+
+- **PSA 9**: 1 sale, newest 2026-10-11 at $675
+- **PSA 8**: 1 sale, newest 2026-11-12 at $255
+
+## 2012 Pokémon Plasma Gale 1st Edition Japanese Victini Ex #12
+`victini-ex-japanese-plasma-gale-1st-edition-12` · checked 2026-12-20 · https://alt.xyz/itm/5950acfa-8495-492b-b8b0-0a8d50f5e28d/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-06 at $253
+
+## 2012 Pokémon Plasma Gale 1st Edition Japanese Victini Ex #71
+`victini-ex-japanese-plasma-gale-1st-edition-71` · checked 2026-12-20 · https://alt.xyz/itm/7eb1e27f-da2c-4b86-8c5c-d251c775b3c7/sold
+
+- **PSA 10**: 3 sales, newest 2026-10-14 at $4,000
+- **PSA 9**: 4 sales, newest 2026-11-14 at $208
+- **PSA 8**: 2 sales, newest 2026-11-18 at $203
+- **PSA 7**: 1 sale, newest 2026-11-20 at $76
+- **CGC 6**: 1 sale, newest 2026-11-11 at $61
+
+## 2012 Pokémon Plasma Gale Japanese 1st Edition Articuno #072
+`articuno-japanese-plasma-gale-1st-edition-72` · checked 2026-12-20 · https://alt.xyz/itm/b89d947b-ccda-4f0f-855c-14bb2d2ee823/sold
+
+- **PSA 10**: 6 sales, newest 2026-10-28 at $3,938
+- **PSA 9**: 3 sales, newest 2026-11-29 at $588
+- **PSA 8**: 3 sales, newest 2026-12-12 at $390
+- **PSA 7**: 3 sales, newest 2026-11-06 at $250
+- **PSA 1**: 2 sales, newest 2026-11-30 at $130
+
+## 2012 Pokémon Plasma Gale Japanese 1st Edition Blastoise #78
+`blastoise-japanese-plasma-gale-1st-edition-78` · checked 2026-12-20 · https://alt.xyz/itm/81f4d76a-9c51-4832-88bc-a5d1448de44d/sold
+
+- **PSA 10**: 5 sales, newest 2026-10-25 at $2,010
+- **PSA 9**: 3 sales, newest 2026-11-01 at $1,020
+- **PSA 8**: 2 sales, newest 2026-10-26 at $679
+- **PSA 7**: 1 sale, newest 2026-12-19 at $587
+- **PSA 6**: 1 sale, newest 2026-10-27 at $700
+- **BGS 8**: 1 sale, newest 2026-10-21 at $470
+
+## 2012 Pokémon Plasma Gale Japanese 1st Edition Charizard #077
+`charizard-japanese-plasma-gale-1st-edition-77` · checked 2026-12-20 · https://alt.xyz/itm/0d7851c1-1181-4967-844b-15147dbb71d8/sold
+
+- **PSA 10**: 5 sales, newest 2026-12-03 at $12,001
+- **PSA 9**: 1 sale, newest 2026-11-26 at $3,500
+- **PSA 8**: 3 sales, newest 2026-12-10 at $1,260
+- **PSA 7**: 2 sales, newest 2026-10-25 at $2,190
+- **PSA 6**: 1 sale, newest 2026-12-06 at $870
+- **PSA 5**: 1 sale, newest 2026-11-27 at $1,100
+- **PSA 2**: 1 sale, newest 2026-12-03 at $276
+- **PSA 1**: 3 sales, newest 2026-10-23 at $541
+
+## 2012 Pokémon Plasma Gale Japanese 1st Edition Togepi #56
+`togepi-japanese-plasma-gale-1st-edition-56` · checked 2026-12-20 · https://alt.xyz/itm/e32289e4-f57e-4603-aa04-cb259162075e/sold
+
+- **PSA 10**: 2 sales, newest 2026-11-10 at $360
+
+## 2012 Pokémon Plasma Gale Japanese Charizard #77
+`charizard-japanese-plasma-gale-77` · checked 2026-12-20 · https://alt.xyz/itm/67684f7f-9ad0-434a-a2ad-bd42a7ae8d76/sold
+
+- **PSA 8**: 1 sale, newest 2026-11-15 at $1,350
+- **PSA 4**: 1 sale, newest 2026-10-09 at $700
+- **PSA 1**: 2 sales, newest 2026-10-18 at $600
+
+## 2012 Pokémon Plasma Gale Unlimited Japanese Articuno Ex #72
+`articuno-ex-japanese-plasma-gale-72` · checked 2026-12-20 · https://alt.xyz/itm/ad91fb46-2a2a-443b-b213-7dfc9459f8fe/sold
+
+- **PSA 10**: 3 sales, newest 2026-10-08 at $5,900
+- **PSA 9**: 2 sales, newest 2026-11-29 at $552
+- **PSA 7**: 1 sale, newest 2026-12-06 at $203
+- **BGS 8.5**: 1 sale, newest 2026-12-16 at $280
+
+## 2012 Pokémon Plasma Gale Unlimited Japanese Crobat #29
+`crobat-japanese-plasma-gale-29` · checked 2026-12-20 · https://alt.xyz/itm/a0c9b6c1-239c-47e4-accf-7d3d1c68f35d/sold
+
+- **PSA 10**: 2 sales, newest 2026-09-27 at $500
+
+## 2012 Pokémon Plasma Gale Unlimited Japanese Victini Ex #71
+`victini-ex-japanese-plasma-gale-71` · checked 2026-12-20 · https://alt.xyz/itm/7f682402-f8c6-45da-8b37-2974d4633efe/sold
+
+- **PSA 10**: 1 sale, newest 2026-09-22 at $3,000
+- **PSA 8**: 2 sales, newest 2026-10-25 at $314
+
+## 2012 Pokémon Promo Tretta Japanese Pokémon Center Mega Tokyo Pikachu #P
+`pikachu-japanese-tretta-promo-p` · checked 2026-12-20 · https://alt.xyz/itm/e5096727-9d67-4b00-8fb3-63fe341d2336/sold
+
+- **CGC 9**: 1 sale, newest 2026-10-15 at $59
+- **CGC 8**: 1 sale, newest 2026-10-15 at $55
+
+## 2012 Pokémon Spiral Force 1st Edition Japanese Absol #33
+`absol-japanese-spiral-force-1st-edition-33` · checked 2026-12-20 · https://alt.xyz/itm/15cfb0da-17f9-47bc-84bc-eadc067f5ede/sold
+
+- **PSA 10**: 3 sales, newest 2026-11-25 at $450
+- **PSA 9**: 1 sale, newest 2026-10-21 at $65
+- **PSA 8**: 1 sale, newest 2026-12-06 at $57
+
+## 2012 Pokémon Spiral Force 1st Edition Japanese Eevee #42
+`eevee-japanese-spiral-force-1st-edition-42` · checked 2026-12-20 · https://alt.xyz/itm/ac3e5f93-b020-44f5-ba83-b79ddd70e83e/sold
+
+- **PSA 10**: 5 sales, newest 2026-10-06 at $203
+- **PSA 1**: 1 sale, newest 2026-10-25 at $51
+
+## 2012 Pokémon Spiral Force 1st Edition Japanese Glaceon #12
+`glaceon-japanese-spiral-force-1st-edition-12` · checked 2026-12-20 · https://alt.xyz/itm/3271e7a2-2866-48fb-9e27-9e436a763e20/sold
+
+- **PSA 10**: 7 sales, newest 2026-12-03 at $543
+- **PSA 9**: 3 sales, newest 2026-10-25 at $125
+- **PSA 8**: 1 sale, newest 2026-10-22 at $67
+- **CGC 10**: 1 sale, newest 2026-10-14 at $165
+- **CGC 9.5**: 2 sales, newest 2026-11-07 at $50
+- **BGS 8.5**: 1 sale, newest 2026-10-22 at $69
+
+## 2012 Pokémon Spiral Force 1st Edition Japanese Heatran Ex #52
+`heatran-ex-japanese-spiral-force-1st-edition-52` · checked 2026-12-20 · https://alt.xyz/itm/46a4b871-2b25-4778-a752-50d45cd69948/sold
+
+- **PSA 10**: 9 sales, newest 2026-12-13 at $1,900
+- **PSA 9**: 3 sales, newest 2026-11-01 at $169
+- **PSA 8**: 3 sales, newest 2026-11-22 at $98
+- **PSA 5**: 1 sale, newest 2026-10-11 at $125
+
+## 2012 Pokémon Spiral Force 1st Edition Japanese Jolteon #16
+`jolteon-japanese-spiral-force-1st-edition-16` · checked 2026-12-20 · https://alt.xyz/itm/c1640863-a39e-4d70-a766-4477f2084a56/sold
+
+- **PSA 9**: 2 sales, newest 2026-11-03 at $130
+
+## 2012 Pokémon Spiral Force 1st Edition Japanese Sigilyph #57
+`sigilyph-japanese-spiral-force-1st-edition-57` · checked 2026-12-20 · https://alt.xyz/itm/39518681-212d-48f3-b84e-7fbcdd1fdb45/sold
+
+- **PSA 10**: 3 sales, newest 2026-11-25 at $761
+- **PSA 9**: 1 sale, newest 2026-11-01 at $436
+
+## 2012 Pokémon Spiral Force 1st Edition Japanese Treecko #3
+`treecko-japanese-spiral-force-1st-edition-3` · checked 2026-12-20 · https://alt.xyz/itm/94f5718e-f704-4e0c-91f1-9e3e46d2a3b8/sold
+
+- **PSA 10**: 3 sales, newest 2026-10-12 at $225
+
+## 2012 Pokémon Spiral Force 1st Edition Japanese Zekrom #19
+`zekrom-japanese-spiral-force-1st-edition-19` · checked 2026-12-20 · https://alt.xyz/itm/44696dff-d78b-48ea-bcb6-095b30218744/sold
+
+- **PSA 10**: 3 sales, newest 2026-11-19 at $500
+
+## 2012 Pokémon Spiral Force Japanese 1st Edition Deoxys Ex #053
+`deoxys-ex-japanese-spiral-force-1st-edition-53` · checked 2026-12-20 · https://alt.xyz/itm/05d5cd41-1c51-4a4f-82e1-d81d59fed186/sold
+
+- **PSA 10**: 8 sales, newest 2026-12-02 at $3,527
+- **PSA 9**: 3 sales, newest 2026-11-25 at $1,200
+- **PSA 8**: 2 sales, newest 2026-11-29 at $630
+- **PSA 7**: 3 sales, newest 2026-12-01 at $500
+- **PSA 6**: 1 sale, newest 2026-09-30 at $213
+- **PSA 4**: 1 sale, newest 2026-11-06 at $219
+- **CGC 9**: 1 sale, newest 2026-11-18 at $383
+
+## 2012 Pokémon Spiral Force Japanese 1st Edition Latios #39
+`latios-japanese-spiral-force-1st-edition-39` · checked 2026-12-20 · https://alt.xyz/itm/5732cb58-079f-448b-82c7-75993c7fa086/sold
+
+- **PSA 10**: 3 sales, newest 2026-11-29 at $1,000
+
+## 2012 Pokémon Spiral Force Japanese Holo 1st Edition Kingdra #38
+`kingdra-japanese-spiral-force-1st-edition-holo-38` · checked 2026-12-20 · https://alt.xyz/itm/ba213cd0-fa4c-41ec-9180-6a2766a45a85/sold
+
+- **PSA 10**: 1 sale, newest 2026-09-24 at $190
+- **CGC 10**: 2 sales, newest 2026-11-05 at $52
+
+## 2012 Pokémon TCG Black & White Dragon Vault Promos Druddigon #17
+`druddigon-dragon-vault-promo-17` · checked 2026-12-20 · https://alt.xyz/itm/ea98618d-99a1-40d2-a931-4624946836e5/sold
+
+- **PSA 9**: 1 sale, newest 2026-11-04 at $1,025
+- **PSA 8**: 1 sale, newest 2026-11-18 at $203
+
+## 2012 Pokémon TCG Black & White Dragon Vault Promos Latias #9
+`latias-dragon-vault-promo-9` · checked 2026-12-20 · https://alt.xyz/itm/95bcbf19-6632-4d57-82b7-b7e1bbb64179/sold
+
+- **PSA 8**: 6 sales, newest 2026-11-07 at $361
+- **PSA 7**: 3 sales, newest 2026-11-29 at $149
+- **PSA 6**: 1 sale, newest 2026-10-03 at $100
+- **PSA 1**: 1 sale, newest 2026-10-05 at $80
+- **CGC 8.5**: 1 sale, newest 2026-11-12 at $150
+- **CGC 8**: 2 sales, newest 2026-11-29 at $104
+- **CGC 7.5**: 1 sale, newest 2026-11-16 at $135
+
+## 2012 Pokémon TCG Black & White Dragon Vault Promos Latios #10
+`latios-dragon-vault-promo-10` · checked 2026-12-20 · https://alt.xyz/itm/fa7dfeab-d93a-4633-a881-e4ed3c33fb0c/sold
+
+- **PSA 8**: 1 sale, newest 2026-12-15 at $295
+- **PSA 7**: 1 sale, newest 2026-10-02 at $250
+- **PSA 6**: 3 sales, newest 2026-11-11 at $250
+- **PSA 1**: 1 sale, newest 2026-11-15 at $52
+- **CGC 8**: 2 sales, newest 2026-11-10 at $200
+- **CGC 7**: 1 sale, newest 2026-10-29 at $76
+- **BGS 8**: 1 sale, newest 2026-11-22 at $126
+
+## 2012 Pokémon TCG Black & White Dragon Vault Promos Rayquaza #11
+`rayquaza-dragon-vault-promo-11` · checked 2026-12-20 · https://alt.xyz/itm/ea286638-23dd-4d11-9c57-c706fb674204/sold
+
+- **PSA 9**: 1 sale, newest 2026-10-25 at $5,350
+- **PSA 8**: 13 sales, newest 2026-12-09 at $850
+- **PSA 7**: 6 sales, newest 2026-12-02 at $475
+- **PSA 6**: 7 sales, newest 2026-12-14 at $219
+- **PSA 4**: 2 sales, newest 2026-12-10 at $104
+- **PSA 3**: 1 sale, newest 2026-11-11 at $113
+- **PSA 1**: 1 sale, newest 2026-10-12 at $179
+- **CGC 8.5**: 1 sale, newest 2026-10-05 at $1,300
+- **CGC 8**: 1 sale, newest 2026-10-25 at $576
+- **CGC 7**: 1 sale, newest 2026-10-02 at $225
+- **BGS 8.5**: 1 sale, newest 2026-10-10 at $760
+- **BGS 8**: 1 sale, newest 2026-12-09 at $530
+
+## 2012 Pokémon Team Plasma Battle Gift Set Japanese Giratina #002
+`giratina-japanese-team-plasma-battle-gift-set-2` · checked 2026-12-20 · https://alt.xyz/itm/e160057e-2715-44c9-936d-9b56c9b17314/sold
+
+- **PSA 10**: 14 sales, newest 2026-12-16 at $5,000
+- **PSA 9**: 5 sales, newest 2026-11-25 at $748
+- **PSA 8**: 7 sales, newest 2026-12-18 at $406
+- **PSA 7**: 1 sale, newest 2026-11-29 at $320
+- **PSA 5**: 2 sales, newest 2026-10-11 at $210
+- **PSA 4**: 1 sale, newest 2026-10-27 at $250
+- **PSA 3**: 3 sales, newest 2026-11-28 at $152
+- **PSA 1**: 3 sales, newest 2026-10-28 at $140
+- **CGC 10**: 1 sale, newest 2026-11-04 at $1,575
+- **CGC 8.5**: 1 sale, newest 2026-10-24 at $550
+- **CGC 8**: 1 sale, newest 2026-11-29 at $372
+- **BGS 9.5**: 1 sale, newest 2026-10-18 at $2,225
+
+## 2012 Pokémon Thunder Knuckle 1st Edition Japanese Beldum #25
+`beldum-japanese-thunder-knuckle-1st-edition-25` · checked 2026-12-20 · https://alt.xyz/itm/38102cd7-31e6-45e0-82fb-2ccf7e51a7d9/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-16 at $55
+
+## 2012 Pokémon Thunder Knuckle 1st Edition Japanese Dragonite #40
+`dragonite-japanese-thunder-knuckle-1st-edition-40` · checked 2026-12-20 · https://alt.xyz/itm/bbd54e55-2bc5-46c5-aa6c-1410a0a4413e/sold
+
+- **PSA 10**: 1 sale, newest 2026-10-17 at $560
+- **PSA 9**: 2 sales, newest 2026-12-14 at $97
+- **CGC 10**: 2 sales, newest 2026-10-10 at $210
+
+## 2012 Pokémon Thunder Knuckle 1st Edition Japanese Electrode #18
+`electrode-japanese-thunder-knuckle-1st-edition-18` · checked 2026-12-20 · https://alt.xyz/itm/032650b9-9e49-464a-958c-d6be98c23769/sold
+
+- **PSA 9**: 2 sales, newest 2026-11-30 at $55
+- **CGC 10**: 1 sale, newest 2026-10-24 at $100
+
+## 2012 Pokémon Thunder Knuckle 1st Edition Japanese Flareon #7
+`flareon-japanese-thunder-knuckle-1st-edition-7` · checked 2026-12-20 · https://alt.xyz/itm/cb937352-b467-420a-9beb-1fc52d6d3810/sold, https://alt.xyz/itm/c837eecc-750e-43ce-932b-984365e53633/sold
+
+- **PSA 8**: 1 sale, newest 2026-09-27 at $59
+- **CGC 10**: 1 sale, newest 2026-10-27 at $100
+
+## 2012 Pokémon Thunder Knuckle 1st Edition Japanese Kyurem #16
+`kyurem-japanese-thunder-knuckle-1st-edition-16` · checked 2026-12-20 · https://alt.xyz/itm/114c2cff-1713-47a4-b3bf-699bb79742c0/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-11 at $395
+- **PSA 8**: 1 sale, newest 2026-12-17 at $590
+
+## 2012 Pokémon Thunder Knuckle 1st Edition Japanese Pachirisu #19
+`pachirisu-japanese-thunder-knuckle-1st-edition-19` · checked 2026-12-20 · https://alt.xyz/itm/0ff9e745-e73a-4dc9-bf64-324c2d700748/sold
+
+- **PSA 10**: 3 sales, newest 2026-10-19 at $130
+
+## 2012 Pokémon Thunder Knuckle 1st Edition Japanese Reshiram #8
+`reshiram-japanese-thunder-knuckle-1st-edition-8` · checked 2026-12-20 · https://alt.xyz/itm/10f8f41c-e70b-4fe1-b380-1971d034da2b/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-31 at $340
+
+## 2012 Pokémon Thunder Knuckle 1st Edition Japanese Thundurus Ex #52
+`thundurus-ex-japanese-thunder-knuckle-1st-edition-52` · checked 2026-12-20 · https://alt.xyz/itm/5040958b-e4f7-46b1-8abf-6da93cfc27d5/sold
+
+- **PSA 10**: 2 sales, newest 2026-10-24 at $1,526
+- **PSA 8**: 4 sales, newest 2026-10-27 at $225
+
+## 2012 Pokémon Thunder Knuckle 1st Edition Japanese Vaporeon #9
+`vaporeon-japanese-thunder-knuckle-1st-edition-9` · checked 2026-12-20 · https://alt.xyz/itm/8a513e2c-b50d-4742-96b0-8143a521a96b/sold
+
+- **PSA 9**: 1 sale, newest 2026-11-17 at $140
+- **CGC 10**: 1 sale, newest 2026-10-29 at $135
+- **CGC 9.5**: 1 sale, newest 2026-10-10 at $55
+
+## 2012 Pokémon Thunder Knuckle Japanese 1st Edition Metagross #27
+`metagross-japanese-thunder-knuckle-1st-edition-27` · checked 2026-12-20 · https://alt.xyz/itm/421693ed-e183-43e1-84d1-4bfab3307157/sold
+
+- **PSA 10**: 3 sales, newest 2026-12-03 at $311
+- **PSA 9**: 2 sales, newest 2026-10-12 at $79
+
+## 2012 Pokémon Thunder Knuckle Unlimited Japanese Hydreigon #36
+`hydreigon-japanese-thunder-knuckle-36` · checked 2026-12-20 · https://alt.xyz/itm/3bda94bb-5aaf-405d-803b-3219fc0c6474/sold
+
+- **PSA 10**: 3 sales, newest 2026-12-13 at $324
+- **PSA 9**: 1 sale, newest 2026-12-08 at $57
+
+## 2012 Pokémon World Championships Promo Pesadelo Prism Darkrai Ex #63
+`darkrai-ex-world-championships-promo-63` · checked 2026-12-20 · https://alt.xyz/itm/2238b176-6532-417b-8436-35d6e9f4fe05/sold
+
+- **PSA 8**: 1 sale, newest 2026-10-04 at $142
+- **PSA 7**: 1 sale, newest 2026-10-01 at $70
+
+## 2012 Pokémon World Championships Promo World Championships Staff Tropical Beach #BW50
+`tropical-beach-world-championships-promo-staff-bw50` · checked 2026-12-20 · https://alt.xyz/itm/cd5c9145-f2f8-4f4d-92de-13958399d883/sold
+
+- **PSA 9**: 1 sale, newest 2026-10-09 at $4,568
+- **CGC 4**: 1 sale, newest 2026-11-01 at $660
+- **CGC 6**: 1 sale, newest 2026-11-01 at $660
+
+## 2012 Thunder Knuckle - Bw8 (Blue) Japanese 1st Edition Super Rare Tornadus Ex #54
+`tornadus-ex-japanese-thunder-knuckle-bw8-blue-1st-edition-54` · checked 2026-12-20 · https://alt.xyz/itm/19db6ce1-943c-4359-b38b-ccfc895fe7b6/sold
+
+- **PSA 10**: 8 sales, newest 2026-12-07 at $805
+- **PSA 9**: 4 sales, newest 2026-10-15 at $225
+- **PSA 8**: 3 sales, newest 2026-12-10 at $76
+- **PSA 1**: 2 sales, newest 2026-10-11 at $95
 
 ## 2014 Pokémon Japanese XY Promo Center Battle Charizard EX #75
 `battle-charizard-ex-xy-promo-center-75` · checked 2026-12-11 · https://alt.xyz/itm/a61fdea2-0ee2-4a87-a1d6-724f672e1a62/sold

@@ -1,0 +1,48 @@
+{
+ "id": "jigglypuff-japanese-promo-127",
+ "name": "2012 Black & White Promos Japanese March 2012 Gym Challenge Pack Jigglypuff #127",
+ "game": "pokemon",
+ "match": [
+  "JIGGLYPUFF",
+  "127"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-17",
+   "g": "PSA 9",
+   "usd": 102,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-12-15",
+   "g": "PSA 8",
+   "usd": 62,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-12-15",
+   "g": "PSA 8",
+   "usd": 62,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-09-22",
+   "g": "PSA 10",
+   "usd": 500,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/06d12945-c8c6-4623-a5b2-1bd7adf31537/sold"
+ ],
+ "note": "Era sweep 2012 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

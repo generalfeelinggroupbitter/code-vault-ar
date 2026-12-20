@@ -1,0 +1,42 @@
+{
+ "id": "snorlax-japanese-promo-207",
+ "name": "2012 Pokémon Japanese Black & White Promo Corocoro Ichiban! Snorlax #207",
+ "game": "pokemon",
+ "match": [
+  "SNORLAX",
+  "207"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-15",
+   "g": "PSA 1",
+   "usd": 126,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-25",
+   "g": "PSA 10",
+   "usd": 28200,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-09-22",
+   "g": "PSA 10",
+   "usd": 30200,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/16cac455-f768-4f1f-af15-29c056549535/sold"
+ ],
+ "note": "Era sweep 2012 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

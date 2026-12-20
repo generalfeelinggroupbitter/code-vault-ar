@@ -1,0 +1,43 @@
+{
+ "id": "heatran-ex-japanese-spiral-force-52",
+ "name": "2012 Pokémon Japanese Black & White Spiral Force Heatran Ex #52",
+ "game": "pokemon",
+ "match": [
+  "HEATRAN EX",
+  "SPIRAL FORCE",
+  "52"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-04",
+   "g": "CGC 10",
+   "usd": 199,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-28",
+   "g": "PSA 10",
+   "usd": 2750,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-11-22",
+   "g": "CGC 9",
+   "usd": 113,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/21b2bf26-54f1-4765-855a-a4b9e9c48a2b/sold"
+ ],
+ "note": "Era sweep 2012 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

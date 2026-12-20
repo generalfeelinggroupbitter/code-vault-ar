@@ -1,0 +1,37 @@
+{
+ "id": "mew-ex-japanese-dragon-blast-22",
+ "name": "2012 Pokémon Japanese Black & White Dragon Blast Mew Ex #22",
+ "game": "pokemon",
+ "match": [
+  "MEW EX",
+  "DRAGON BLAST",
+  "22"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-07",
+   "g": "PSA 9",
+   "usd": 285,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-11-08",
+   "g": "PSA 10",
+   "usd": 4200,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/5649b97a-a2f2-4e17-afb1-3da3fdc4fef8/sold"
+ ],
+ "note": "Era sweep 2012 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

@@ -1,0 +1,43 @@
+{
+ "id": "hydreigon-japanese-dragon-blast-1st-edition-42",
+ "name": "2012 Pokémon Japanese Black & White Dragon Blast 1st Edition Hydreigon #42",
+ "game": "pokemon",
+ "match": [
+  "HYDREIGON",
+  "DRAGON BLAST",
+  "42"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-04",
+   "g": "PSA 9",
+   "usd": 60,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-11-03",
+   "g": "PSA 10",
+   "usd": 321,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-09",
+   "g": "PSA 10",
+   "usd": 250,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/057ed3cf-4b7e-4332-9b62-541e3582472a/sold"
+ ],
+ "note": "Era sweep 2012 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

@@ -1,0 +1,37 @@
+{
+ "id": "togepi-japanese-plasma-gale-1st-edition-56",
+ "name": "2012 Pokémon Plasma Gale Japanese 1st Edition Togepi #56",
+ "game": "pokemon",
+ "match": [
+  "TOGEPI",
+  "PLASMA GALE",
+  "56"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-10",
+   "g": "PSA 10",
+   "usd": 360,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-22",
+   "g": "PSA 10",
+   "usd": 215,
+   "v": "Alt-reported Alt (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/e32289e4-f57e-4603-aa04-cb259162075e/sold"
+ ],
+ "note": "Era sweep 2012 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

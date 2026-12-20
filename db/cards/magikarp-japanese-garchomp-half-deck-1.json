@@ -1,0 +1,43 @@
+{
+ "id": "magikarp-japanese-garchomp-half-deck-1",
+ "name": "2012 Pokémon Garchomp Half Deck Japanese Magikarp #001",
+ "game": "pokemon",
+ "match": [
+  "MAGIKARP",
+  "GARCHOMP HALF DECK",
+  "1"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-03",
+   "g": "PSA 9",
+   "usd": 64,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-11-11",
+   "g": "PSA 9",
+   "usd": 70,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-11-06",
+   "g": "PSA 8",
+   "usd": 65,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/66d985fc-ff8f-4be2-b151-40e142343207/sold"
+ ],
+ "note": "Era sweep 2012 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

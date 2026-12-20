@@ -1,0 +1,43 @@
+{
+ "id": "blastoise-japanese-plasma-gale-78",
+ "name": "2012 Pokémon Black and White Plasma Gale Japanese Blastoise #78",
+ "game": "pokemon",
+ "match": [
+  "BLASTOISE",
+  "PLASMA GALE",
+  "78"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-08",
+   "g": "PSA 9",
+   "usd": 1375,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-25",
+   "g": "PSA 10",
+   "usd": 3240,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-09-27",
+   "g": "PSA 10",
+   "usd": 6000,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/eb665de0-c01c-4f01-ac5f-ddcab8a7afbb/sold"
+ ],
+ "note": "Era sweep 2012 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

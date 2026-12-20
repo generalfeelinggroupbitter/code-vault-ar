@@ -1,0 +1,40 @@
+{
+ "id": "raichu-next-destinies-cosmos-holo-40",
+ "name": "2012 Next Destinies English Cosmos Holo (Cos. Holo) Boundaries Crossed Blister Raichu #40",
+ "game": "pokemon",
+ "match": [
+  "RAICHU",
+  "NEXT DESTINIES",
+  "40"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-04",
+   "g": "PSA 7",
+   "usd": 516,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-09-24",
+   "g": "PSA 6",
+   "usd": 393,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/00e44f14-1d61-4aab-857b-e4d79e97d295/sold"
+ ],
+ "note": "Era sweep 2012 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

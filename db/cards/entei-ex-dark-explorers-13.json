@@ -1,0 +1,45 @@
+{
+ "id": "entei-ex-dark-explorers-13",
+ "name": "2012 Pokémon Black and White Dark Explorers Entei Ex #13",
+ "game": "pokemon",
+ "match": [
+  "ENTEI EX",
+  "DARK EXPLORERS",
+  "13"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-19",
+   "g": "PSA 8",
+   "usd": 126,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-11-01",
+   "g": "CGC 8.5",
+   "usd": 105,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-06",
+   "g": "PSA 7",
+   "usd": 81,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/2c287eae-f89a-4869-a807-39ac54ea3251/sold"
+ ],
+ "note": "Era sweep 2012 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

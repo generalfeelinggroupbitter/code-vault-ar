@@ -1,0 +1,37 @@
+{
+ "id": "landorus-ex-japanese-freeze-bolt-bw6-blue-40",
+ "name": "2012 Freeze Bolt - Bw6 (Blue) Japanese Landorus Ex #40",
+ "game": "pokemon",
+ "match": [
+  "LANDORUS EX",
+  "FREEZE BOLT BW6 BLUE",
+  "40"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-04",
+   "g": "PSA 10",
+   "usd": 140,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-11-04",
+   "g": "PSA 10",
+   "usd": 150,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/e314fd40-0ad5-4b41-9bd8-4dfdd2374edc/sold"
+ ],
+ "note": "Era sweep 2012 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

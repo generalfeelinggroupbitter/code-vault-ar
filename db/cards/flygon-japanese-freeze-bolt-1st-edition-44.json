@@ -1,0 +1,49 @@
+{
+ "id": "flygon-japanese-freeze-bolt-1st-edition-44",
+ "name": "2012 Pokémon Japanese Black & White Freeze Bolt 1st Edition Flygon #44",
+ "game": "pokemon",
+ "match": [
+  "FLYGON",
+  "FREEZE BOLT",
+  "44"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-10",
+   "g": "PSA 10",
+   "usd": 540,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-18",
+   "g": "PSA 10",
+   "usd": 375,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-10-18",
+   "g": "PSA 10",
+   "usd": 490,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-24",
+   "g": "PSA 10",
+   "usd": 390,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/60fb188d-26ef-447a-9521-b7d3aa305c89/sold"
+ ],
+ "note": "Era sweep 2012 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

@@ -1,0 +1,43 @@
+{
+ "id": "fraxure-japanese-expansion-pack-dragon-selection-1st-edition-14",
+ "name": "2012 Pokémon Bw Expansion Pack Dragon Selection 1st Edition Japanese Fraxure #014",
+ "game": "pokemon",
+ "match": [
+  "FRAXURE",
+  "EXPANSION PACK DRAGON SELECTION",
+  "14"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-31",
+   "g": "PSA 10",
+   "usd": 97,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-25",
+   "g": "PSA 10",
+   "usd": 106,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-03",
+   "g": "PSA 10",
+   "usd": 140,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/6c2381c4-e509-4d10-976c-e74d08669473/sold"
+ ],
+ "note": "Era sweep 2012 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

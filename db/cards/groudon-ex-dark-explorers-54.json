@@ -1,0 +1,39 @@
+{
+ "id": "groudon-ex-dark-explorers-54",
+ "name": "2012 Pokémon Black and White Dark Explorers Groudon Ex #54",
+ "game": "pokemon",
+ "match": [
+  "GROUDON EX",
+  "DARK EXPLORERS",
+  "54"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-05",
+   "g": "PSA 8",
+   "usd": 148,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-27",
+   "g": "PSA 8",
+   "usd": 120,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/c5f41a6e-c873-4d00-af39-594256bb13c6/sold"
+ ],
+ "note": "Era sweep 2012 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

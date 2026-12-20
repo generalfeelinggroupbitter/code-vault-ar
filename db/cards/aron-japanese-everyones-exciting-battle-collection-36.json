@@ -1,0 +1,37 @@
+{
+ "id": "aron-japanese-everyones-exciting-battle-collection-36",
+ "name": "2012 Pokémon Everyone's Exciting Battle Collection Japanese Aron #036",
+ "game": "pokemon",
+ "match": [
+  "ARON",
+  "EVERYONES EXCITING BATTLE COLLECTION",
+  "36"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-27",
+   "g": "PSA 10",
+   "usd": 86,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-01",
+   "g": "PSA 10",
+   "usd": 51,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/8ea9ce9e-a3dd-44c4-b1fd-2e56784947a9/sold"
+ ],
+ "note": "Era sweep 2012 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

@@ -1,0 +1,37 @@
+{
+ "id": "slaking-japanese-dragon-blade-1st-edition-43",
+ "name": "2012 Pokémon Dragon Blade 1st Edition Japanese Slaking #43",
+ "game": "pokemon",
+ "match": [
+  "SLAKING",
+  "DRAGON BLADE",
+  "43"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-19",
+   "g": "PSA 10",
+   "usd": 130,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-02",
+   "g": "PSA 10",
+   "usd": 105,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/9de8b0af-e6dc-4f45-b2f2-42841895b087/sold"
+ ],
+ "note": "Era sweep 2012 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

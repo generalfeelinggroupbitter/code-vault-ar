@@ -1,0 +1,37 @@
+{
+ "id": "voltorb-japanese-thunder-knuckle-1st-edition-17",
+ "name": "2012 Pokémon Black and White Thunder Knuckle Japanese 1st Edition Voltorb #17",
+ "game": "pokemon",
+ "match": [
+  "VOLTORB",
+  "THUNDER KNUCKLE",
+  "17"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-24",
+   "g": "PSA 10",
+   "usd": 180,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-24",
+   "g": "PSA 10",
+   "usd": 118,
+   "v": "Alt-reported Alt (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/aed1cb92-87cb-4593-afbe-e8fb535fd4b0/sold"
+ ],
+ "note": "Era sweep 2012 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

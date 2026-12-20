@@ -1,0 +1,46 @@
+{
+ "id": "shelgon-dragon-vault-7",
+ "name": "2012 Pokémon Black & White Dragon Vault Crosshatch-2013 Spring Regional Championships Shelgon #7",
+ "game": "pokemon",
+ "match": [
+  "SHELGON",
+  "DRAGON VAULT",
+  "7"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-29",
+   "g": "CGC 8.5",
+   "usd": 80,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-10-16",
+   "g": "CGC 10",
+   "usd": 135,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-01",
+   "g": "PSA 10",
+   "usd": 4000,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/9dc4614c-49b3-4f37-ae02-5d5b907da815/sold",
+  "https://alt.xyz/itm/a95d3674-873a-431f-9894-d6de64296f9d/sold"
+ ],
+ "note": "Era sweep 2012 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

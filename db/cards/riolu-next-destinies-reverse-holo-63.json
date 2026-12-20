@@ -1,0 +1,39 @@
+{
+ "id": "riolu-next-destinies-reverse-holo-63",
+ "name": "2012 Pokémon Black and White Next Destinies Reverse Holo Riolu #63",
+ "game": "pokemon",
+ "match": [
+  "RIOLU",
+  "NEXT DESTINIES",
+  "63"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-03",
+   "g": "CGC 10",
+   "usd": 540,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-09-27",
+   "g": "CGC 10",
+   "usd": 119,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/37ef30f1-1c04-4e39-a28b-5480f02cf406/sold"
+ ],
+ "note": "Era sweep 2012 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

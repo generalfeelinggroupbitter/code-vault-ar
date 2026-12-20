@@ -1,0 +1,49 @@
+{
+ "id": "snorlax-japanese-national-pokedex-beginning-tepig-half-deck-27",
+ "name": "2012 Pokémon Bw National Pokedex Beginning Tepig Half Deck Japanese Snorlax #027",
+ "game": "pokemon",
+ "match": [
+  "SNORLAX",
+  "NATIONAL POKEDEX BEGINNING TEPIG HALF DECK",
+  "27"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-16",
+   "g": "PSA 10",
+   "usd": 560,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-15",
+   "g": "PSA 10",
+   "usd": 588,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-22",
+   "g": "PSA 10",
+   "usd": 1110,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-10-13",
+   "g": "PSA 10",
+   "usd": 1526,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/23325512-be9a-44c9-b700-054a66f26613/sold"
+ ],
+ "note": "Era sweep 2012 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

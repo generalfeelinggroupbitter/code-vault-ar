@@ -1,0 +1,43 @@
+{
+ "id": "black-kyurem-ex-japanese-freeze-bolt-1st-edition-45",
+ "name": "2012 Pokémon Freeze Bolt 1st Edition Japanese Black Kyurem Ex #45",
+ "game": "pokemon",
+ "match": [
+  "BLACK KYUREM EX",
+  "FREEZE BOLT",
+  "45"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-04",
+   "g": "PSA 10",
+   "usd": 180,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-17",
+   "g": "PSA 10",
+   "usd": 108,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-11",
+   "g": "PSA 10",
+   "usd": 321,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/f259f6f6-5766-455f-a886-2c3b634964d9/sold"
+ ],
+ "note": "Era sweep 2012 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

@@ -1,0 +1,37 @@
+{
+ "id": "axew-japanese-expansion-pack-dragon-selection-1st-edition-12",
+ "name": "2012 Bw Expansion Pack Dragon Selection 1st Edition Japanese Axew #012",
+ "game": "pokemon",
+ "match": [
+  "AXEW",
+  "EXPANSION PACK DRAGON SELECTION",
+  "12"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-19",
+   "g": "PSA 9",
+   "usd": 100,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-27",
+   "g": "PSA 10",
+   "usd": 203,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/7571c9a7-04d2-4569-a84c-109b5a32b669/sold"
+ ],
+ "note": "Era sweep 2012 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

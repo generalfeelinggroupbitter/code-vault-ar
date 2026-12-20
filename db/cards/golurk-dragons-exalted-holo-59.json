@@ -1,0 +1,40 @@
+{
+ "id": "golurk-dragons-exalted-holo-59",
+ "name": "2012 Pokémon Black and White Dragons Exalted Holo Golurk #59",
+ "game": "pokemon",
+ "match": [
+  "GOLURK",
+  "DRAGONS EXALTED",
+  "59"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-29",
+   "g": "PSA 9",
+   "usd": 101,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-28",
+   "g": "PSA 10",
+   "usd": 1500,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/756c2ad4-b304-41bc-a1ab-f39330bb3290/sold"
+ ],
+ "note": "Era sweep 2012 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

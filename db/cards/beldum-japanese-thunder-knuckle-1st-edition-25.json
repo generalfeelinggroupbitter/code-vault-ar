@@ -1,0 +1,37 @@
+{
+ "id": "beldum-japanese-thunder-knuckle-1st-edition-25",
+ "name": "2012 Pokémon Thunder Knuckle 1st Edition Japanese Beldum #25",
+ "game": "pokemon",
+ "match": [
+  "BELDUM",
+  "THUNDER KNUCKLE",
+  "25"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-16",
+   "g": "PSA 10",
+   "usd": 55,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-15",
+   "g": "PSA 10",
+   "usd": 50,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/38102cd7-31e6-45e0-82fb-2ccf7e51a7d9/sold"
+ ],
+ "note": "Era sweep 2012 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

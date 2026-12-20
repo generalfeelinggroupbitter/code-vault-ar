@@ -1,0 +1,43 @@
+{
+ "id": "pikachu-japanese-national-pokedex-beginning-oshawott-half-deck-13",
+ "name": "2012 Bw National Pokedex Beginning Oshawott Half Deck Japanese Pikachu #013",
+ "game": "pokemon",
+ "match": [
+  "PIKACHU",
+  "NATIONAL POKEDEX BEGINNING OSHAWOTT HALF DECK",
+  "13"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-06",
+   "g": "PSA 8",
+   "usd": 89,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-12-05",
+   "g": "PSA 8",
+   "usd": 91,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-04",
+   "g": "PSA 10",
+   "usd": 2905,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/39220518-0286-4950-86f3-96cdfa14a64a/sold"
+ ],
+ "note": "Era sweep 2012 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

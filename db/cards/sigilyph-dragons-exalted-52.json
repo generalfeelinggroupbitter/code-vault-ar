@@ -1,0 +1,39 @@
+{
+ "id": "sigilyph-dragons-exalted-52",
+ "name": "2012 Pokémon Black & White Dragons Exalted Sigilyph #52",
+ "game": "pokemon",
+ "match": [
+  "SIGILYPH",
+  "DRAGONS EXALTED",
+  "52"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-15",
+   "g": "PSA 9",
+   "usd": 100,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-30",
+   "g": "PSA 9",
+   "usd": 147,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/f4697e2e-9f59-4bdf-aca2-d410034709f3/sold"
+ ],
+ "note": "Era sweep 2012 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

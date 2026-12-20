@@ -1,0 +1,37 @@
+{
+ "id": "sigilyph-japanese-dragon-blast-1st-edition-26",
+ "name": "2012 Pokémon Dragon Blast 1st Edition Japanese Sigilyph #26",
+ "game": "pokemon",
+ "match": [
+  "SIGILYPH",
+  "DRAGON BLAST",
+  "26"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-29",
+   "g": "PSA 10",
+   "usd": 175,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-19",
+   "g": "CGC 10",
+   "usd": 50,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/0d179964-d361-475c-aef4-d358cb562fea/sold"
+ ],
+ "note": "Era sweep 2012 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

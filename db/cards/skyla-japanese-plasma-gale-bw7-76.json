@@ -1,0 +1,37 @@
+{
+ "id": "skyla-japanese-plasma-gale-bw7-76",
+ "name": "2012 Plasma Gale - Bw7 Japanese Skyla #76",
+ "game": "pokemon",
+ "match": [
+  "SKYLA",
+  "PLASMA GALE BW7",
+  "76"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-12",
+   "g": "PSA 5",
+   "usd": 158,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-12-06",
+   "g": "PSA 10",
+   "usd": 1283,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/c8858baa-2995-4b17-b692-6d77467e84a2/sold"
+ ],
+ "note": "Era sweep 2012 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

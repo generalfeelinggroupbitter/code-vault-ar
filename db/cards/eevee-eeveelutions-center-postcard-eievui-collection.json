@@ -1,0 +1,38 @@
+{
+ "id": "eevee-eeveelutions-center-postcard-eievui-collection",
+ "name": "2012 Pokémon Center Postcard Eievui Collection Eevee/Eeveelutions",
+ "game": "pokemon",
+ "match": [
+  "EEVEE EEVEELUTIONS",
+  "CENTER POSTCARD EIEVUI COLLECTION"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-13",
+   "g": "PSA 9",
+   "usd": 76,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-12-06",
+   "g": "PSA 9",
+   "usd": 118,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/8a41d7d5-2748-4163-9f0a-5e7bdf029ff2/sold"
+ ],
+ "note": "Era sweep 2012 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

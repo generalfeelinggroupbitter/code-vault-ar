@@ -1,0 +1,37 @@
+{
+ "id": "mew-ex-japanese-dragon-blast-bw5-green-51",
+ "name": "2012 Dragon Blast - Bw5 (Green) Japanese Mew Ex #51",
+ "game": "pokemon",
+ "match": [
+  "MEW EX",
+  "DRAGON BLAST BW5 GREEN",
+  "51"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-18",
+   "g": "PSA 9",
+   "usd": 1151,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-03",
+   "g": "PSA 6",
+   "usd": 410,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/c6492fb5-656a-4cf9-9f6b-8edc0e3edb40/sold"
+ ],
+ "note": "Era sweep 2012 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

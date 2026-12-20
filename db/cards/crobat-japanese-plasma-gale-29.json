@@ -1,0 +1,37 @@
+{
+ "id": "crobat-japanese-plasma-gale-29",
+ "name": "2012 Pokémon Plasma Gale Unlimited Japanese Crobat #29",
+ "game": "pokemon",
+ "match": [
+  "CROBAT",
+  "PLASMA GALE",
+  "29"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-09-27",
+   "g": "PSA 10",
+   "usd": 500,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-09-27",
+   "g": "PSA 10",
+   "usd": 560,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/a0c9b6c1-239c-47e4-accf-7d3d1c68f35d/sold"
+ ],
+ "note": "Era sweep 2012 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

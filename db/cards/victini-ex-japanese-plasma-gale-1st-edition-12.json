@@ -1,0 +1,37 @@
+{
+ "id": "victini-ex-japanese-plasma-gale-1st-edition-12",
+ "name": "2012 Pokémon Plasma Gale 1st Edition Japanese Victini Ex #12",
+ "game": "pokemon",
+ "match": [
+  "VICTINI EX",
+  "PLASMA GALE",
+  "12"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-06",
+   "g": "PSA 10",
+   "usd": 253,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-09-22",
+   "g": "PSA 10",
+   "usd": 160,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/5950acfa-8495-492b-b8b0-0a8d50f5e28d/sold"
+ ],
+ "note": "Era sweep 2012 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

@@ -1,0 +1,43 @@
+{
+ "id": "terrakion-japanese-everyones-exciting-battle-collection-30",
+ "name": "2012 Pokémon Everyone's Exciting Battle Collection Japanese Terrakion #030",
+ "game": "pokemon",
+ "match": [
+  "TERRAKION",
+  "EVERYONES EXCITING BATTLE COLLECTION",
+  "30"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-10",
+   "g": "PSA 10",
+   "usd": 67,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-12",
+   "g": "PSA 10",
+   "usd": 250,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-16",
+   "g": "PSA 10",
+   "usd": 150,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/c118f6da-898c-4262-a86b-48874bf1ce1e/sold"
+ ],
+ "note": "Era sweep 2012 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

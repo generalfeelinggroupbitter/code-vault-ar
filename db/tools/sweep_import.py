@@ -8,7 +8,7 @@ import sys, json, gzip, base64, os, re, datetime as dt
 txt = open(sys.argv[1]).read()
 note = sys.argv[2] if len(sys.argv) > 2 else "Sweep from Alt sold listings."
 tag = sys.argv[3] if len(sys.argv) > 3 else "SWEEP"
-raw = txt[txt.index("BEGIN") + 5:txt.index("END")]
+raw = txt[txt.index("BEGIN") + 5:txt.rstrip("#").rindex("END")]   # rindex: "END" can also appear inside the base64
 rows = json.loads(gzip.decompress(base64.b64decode(raw)))
 H = {"E": "eBay", "P": "PWCC/Fanatics Collect", "G": "Goldin", "H": "Heritage", "C": "CardHobby", "A": "Alt"}
 T = {"a": "auction", "b": "best offer", "n": "buy now", "f": "fixed price"}

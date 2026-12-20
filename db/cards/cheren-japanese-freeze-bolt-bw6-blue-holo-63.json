@@ -1,0 +1,45 @@
+{
+ "id": "cheren-japanese-freeze-bolt-bw6-blue-holo-63",
+ "name": "2012 Freeze Bolt - Bw6 (Blue) Japanese Super Rare Holo Cheren #63",
+ "game": "pokemon",
+ "match": [
+  "CHEREN",
+  "FREEZE BOLT BW6 BLUE",
+  "63"
+ ],
+ "not": [
+  "REVERSE"
+ ],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-15",
+   "g": "PSA 10",
+   "usd": 171,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-17",
+   "g": "PSA 10",
+   "usd": 360,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-27",
+   "g": "PSA 10",
+   "usd": 218,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/0b5f565e-f224-4283-a825-0f954f55cdbf/sold"
+ ],
+ "note": "Era sweep 2012 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

@@ -1,0 +1,37 @@
+{
+ "id": "skarmory-japanese-plasma-gale-promo-177",
+ "name": "2012 Pokémon Black and White Plasma Gale Promo Japanese Promos Skarmory #177BWP",
+ "game": "pokemon",
+ "match": [
+  "SKARMORY",
+  "PLASMA GALE",
+  "177BWP"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-18",
+   "g": "PSA 10",
+   "usd": 255,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-04",
+   "g": "PSA 10",
+   "usd": 1000,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/6741e2dc-e056-4610-b74b-ff8f614b25fb/sold"
+ ],
+ "note": "Era sweep 2012 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

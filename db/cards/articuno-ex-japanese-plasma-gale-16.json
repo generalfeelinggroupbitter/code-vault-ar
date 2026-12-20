@@ -1,0 +1,37 @@
+{
+ "id": "articuno-ex-japanese-plasma-gale-16",
+ "name": "2012 Pokémon Japanese Black & White Plasma Gale Articuno Ex #16",
+ "game": "pokemon",
+ "match": [
+  "ARTICUNO EX",
+  "PLASMA GALE",
+  "16"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-31",
+   "g": "PSA 10",
+   "usd": 1000,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-22",
+   "g": "PSA 10",
+   "usd": 400,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/e119ea0d-1899-4d4a-b191-3e68432935f6/sold"
+ ],
+ "note": "Era sweep 2012 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

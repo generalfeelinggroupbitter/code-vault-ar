@@ -1,0 +1,39 @@
+{
+ "id": "vaporeon-dark-explorers-promo-25108",
+ "name": "2012 Pokémon Black and White Dark Explorers Promos Vaporeon #25108",
+ "game": "pokemon",
+ "match": [
+  "VAPOREON",
+  "DARK EXPLORERS",
+  "25108"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-06",
+   "g": "BGS 8.5",
+   "usd": 253,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-13",
+   "g": "PSA 9",
+   "usd": 975,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/193ace5f-9d78-4b1a-b7b5-b2dc11ef4db7/sold"
+ ],
+ "note": "Era sweep 2012 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

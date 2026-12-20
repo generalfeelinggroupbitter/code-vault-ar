@@ -1,0 +1,39 @@
+{
+ "id": "psyduck-boundaries-crossed-reverse-holo-32",
+ "name": "2012 Pokémon Black and White Boundaries Crossed Reverse Holo Psyduck #32",
+ "game": "pokemon",
+ "match": [
+  "PSYDUCK",
+  "BOUNDARIES CROSSED",
+  "32"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-13",
+   "g": "PSA 9",
+   "usd": 1591,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-16",
+   "g": "CGC 7.5",
+   "usd": 125,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/5d8356ce-c4f9-4563-bf9a-2cf3c7e12897/sold"
+ ],
+ "note": "Era sweep 2012 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

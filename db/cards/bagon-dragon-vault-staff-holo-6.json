@@ -1,0 +1,40 @@
+{
+ "id": "bagon-dragon-vault-staff-holo-6",
+ "name": "2012 Dragon Vault English Crosshatch Holo (Cross. Holo) Regional Championships - Staff Bagon #6",
+ "game": "pokemon",
+ "match": [
+  "BAGON",
+  "DRAGON VAULT",
+  "6"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-29",
+   "g": "CGC 7.5",
+   "usd": 238,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-11-13",
+   "g": "CGC 8.5",
+   "usd": 260,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/7a92100c-8e44-47af-86dc-6f4e728236e9/sold"
+ ],
+ "note": "Era sweep 2012 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

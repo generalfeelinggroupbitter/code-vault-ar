@@ -1,0 +1,40 @@
+{
+ "id": "shaymin-ex-next-destinies-holo-5",
+ "name": "2012 Pokémon Black and White Next Destinies Holo Shaymin Ex #5",
+ "game": "pokemon",
+ "match": [
+  "SHAYMIN EX",
+  "NEXT DESTINIES",
+  "5"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-26",
+   "g": "CGC 9",
+   "usd": 50,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-10-01",
+   "g": "PSA 9",
+   "usd": 99,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/5c06f30e-e99c-4715-b0e0-3651daaf99ca/sold"
+ ],
+ "note": "Era sweep 2012 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

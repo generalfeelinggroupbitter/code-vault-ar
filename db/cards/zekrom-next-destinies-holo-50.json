@@ -1,0 +1,54 @@
+{
+ "id": "zekrom-next-destinies-holo-50",
+ "name": "2012 Pokémon Black & White Next Destinies Voltage Vortex Theme Deck Zekrom #50",
+ "game": "pokemon",
+ "match": [
+  "ZEKROM",
+  "NEXT DESTINIES",
+  "50"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-12",
+   "g": "CGC 9",
+   "usd": 153,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-26",
+   "g": "PSA 9",
+   "usd": 147,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-07",
+   "g": "PSA 10",
+   "usd": 8877,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-25",
+   "g": "PSA 10",
+   "usd": 7500,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/e5eaf50d-55f7-4a78-8d6d-4ca95a214eb8/sold",
+  "https://alt.xyz/itm/ee93d88f-884e-4d0e-a3b3-9f9f135824ae/sold",
+  "https://alt.xyz/itm/41ee27f0-adf1-4f2d-bb31-8714787d57f9/sold"
+ ],
+ "note": "Era sweep 2012 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

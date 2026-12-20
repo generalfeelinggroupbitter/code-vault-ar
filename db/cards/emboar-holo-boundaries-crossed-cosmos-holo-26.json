@@ -1,0 +1,40 @@
+{
+ "id": "emboar-holo-boundaries-crossed-cosmos-holo-26",
+ "name": "2012 Pokémon Black & White Boundaries Crossed Bcr-Cosmos Emboar-Holo #26",
+ "game": "pokemon",
+ "match": [
+  "EMBOAR HOLO",
+  "BOUNDARIES CROSSED",
+  "26"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-25",
+   "g": "PSA 8",
+   "usd": 80,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-06",
+   "g": "PSA 7",
+   "usd": 55,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/7a6c9f56-c29a-421d-b765-c7d7b9abde90/sold"
+ ],
+ "note": "Era sweep 2012 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

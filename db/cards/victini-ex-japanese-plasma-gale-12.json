@@ -1,0 +1,37 @@
+{
+ "id": "victini-ex-japanese-plasma-gale-12",
+ "name": "2012 Pokémon Japanese Black & White Plasma Gale Victini Ex #12",
+ "game": "pokemon",
+ "match": [
+  "VICTINI EX",
+  "PLASMA GALE",
+  "12"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-12",
+   "g": "PSA 10",
+   "usd": 399,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-18",
+   "g": "PSA 10",
+   "usd": 480,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/44eeaa0e-b531-470b-b991-48cde5dfaad3/sold"
+ ],
+ "note": "Era sweep 2012 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}
