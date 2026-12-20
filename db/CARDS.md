@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 406895 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 406917 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -74544,10 +74544,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-10-03 at $156
 
 ## 2011 Pokémon Black and White Black Star Promos [Semi-Finalist]/(2011 World Championships) P Tropical Beach #BW28
-`tropical-beach-star-promo-bw28` · checked 2026-12-20 · https://alt.xyz/itm/563b8383-4b37-41b9-8604-ae0002d2a78d/sold, https://alt.xyz/itm/35cab579-3259-4c1b-82db-3cc585a397c2/sold
+`tropical-beach-star-promo-bw28` · checked 2026-12-20 · https://alt.xyz/itm/563b8383-4b37-41b9-8604-ae0002d2a78d/sold, https://alt.xyz/itm/35cab579-3259-4c1b-82db-3cc585a397c2/sold, https://alt.xyz/itm/40f940e1-f354-4a77-8dc1-a49900fda1cc/sold
 
-- **PSA 9**: 1 sale, newest 2026-11-05 at $4,120
-- **CGC 6**: 1 sale, newest 2026-11-01 at $610
+- **PSA 8**: 4 sales, newest 2026-02-20 at $1,901
+- **PSA 7**: 2 sales, newest 2023-03-12 at $840
+- **PSA 6**: 1 sale, newest 2026-03-06 at $800
+- **PSA 5**: 1 sale, newest 2026-08-15 at $776
+- **PSA 1**: 3 sales, newest 2026-11-29 at $550
 
 ## 2011 Pokémon Black and White Black Star Promos Altaria #BW48
 `altaria-star-promo-bw48` · checked 2026-12-20 · https://alt.xyz/itm/57342c69-cecf-4048-8f89-ca696c9a465a/sold, https://alt.xyz/itm/2303fc89-648d-4adb-ba50-9ae97fde5f48/sold
@@ -76422,11 +76425,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-11-19 at $100
 
 ## 2011 Pokémon Call of Legends Reverse Holo Houndour #59
-`houndour-call-of-legends-reverse-holo-59` · checked 2026-12-20 · https://alt.xyz/itm/b3e83998-a46b-4a73-b4c5-68c5aa3cf0c7/sold
+`houndour-call-of-legends-reverse-holo-59` · checked 2026-12-20 · https://alt.xyz/itm/b3e83998-a46b-4a73-b4c5-68c5aa3cf0c7/sold, https://alt.xyz/itm/0a835643-988f-49b9-914c-b254dd3aeb66/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-25 at $4,200
+- **PSA 10**: 8 sales, newest 2026-10-25 at $4,200
 - **PSA 9**: 1 sale, newest 2026-12-06 at $408
-- **PSA 7**: 1 sale, newest 2026-10-06 at $50
+- **PSA 8**: 5 sales, newest 2026-05-31 at $37
+- **PSA 7**: 2 sales, newest 2026-10-06 at $50
+- **CGC 9.5**: 1 sale, newest 2026-05-03 at $62
 - **CGC 9**: 1 sale, newest 2026-10-16 at $60
 
 ## 2011 Pokémon Call of Legends Reverse Holo Jirachi #11
