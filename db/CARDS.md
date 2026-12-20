@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 421142 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 421181 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -82865,12 +82865,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6**: 1 sale, newest 2026-11-01 at $660
 
 ## 2012 Thunder Knuckle - Bw8 (Blue) Japanese 1st Edition Super Rare Tornadus Ex #54
-`tornadus-ex-japanese-thunder-knuckle-bw8-blue-1st-edition-54` · checked 2026-12-20 · https://alt.xyz/itm/19db6ce1-943c-4359-b38b-ccfc895fe7b6/sold
+`tornadus-ex-japanese-thunder-knuckle-bw8-blue-1st-edition-54` · checked 2026-12-21 · https://alt.xyz/itm/19db6ce1-943c-4359-b38b-ccfc895fe7b6/sold, https://alt.xyz/itm/4bc5783e-97fb-4a97-97d9-54025a405793/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-07 at $805
-- **PSA 9**: 4 sales, newest 2026-10-15 at $225
-- **PSA 8**: 3 sales, newest 2026-12-10 at $76
+- **PSA 10**: 14 sales, newest 2026-12-07 at $805
+- **PSA 9**: 15 sales, newest 2026-10-15 at $225
+- **PSA 8**: 7 sales, newest 2026-12-10 at $76
+- **PSA 7**: 3 sales, newest 2026-12-16 at $100
+- **PSA 6**: 1 sale, newest 2026-05-03 at $25
+- **PSA 2**: 1 sale, newest 2026-06-30 at $55
 - **PSA 1**: 2 sales, newest 2026-10-11 at $95
+- **CGC 10**: 6 sales, newest 2025-09-18 at $109
+- **CGC 7**: 2 sales, newest 2026-10-25 at $44
+- **CGC 5.5**: 2 sales, newest 2026-11-29 at $25
+- **CGC Pristine 10**: 2 sales, newest 2026-06-21 at $492
+- **PSA 8.5**: 1 sale, newest 2026-07-23 at $44
 
 ## 2013 Black & White Promos Japanese April 2013 Genesect Original Card Campaign Genesect #219
 `genesect-japanese-promo-219` · checked 2026-12-20 · https://alt.xyz/itm/af0ae09f-44a5-49ca-8401-2289e685eb5e/sold
