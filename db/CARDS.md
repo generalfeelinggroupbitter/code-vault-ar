@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 420441 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 420471 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -81448,11 +81448,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-10-18 at $7,500
 
 ## 2012 Pokémon Black and White Thunder Knuckle Japanese 1st Edition Garbodor #056
-`garbodor-japanese-thunder-knuckle-1st-edition-56` · checked 2026-12-20 · https://alt.xyz/itm/e2c1c8b5-d0e1-4c14-a9ce-45c9cbfe893b/sold
+`garbodor-japanese-thunder-knuckle-1st-edition-56` · checked 2026-12-21 · https://alt.xyz/itm/e2c1c8b5-d0e1-4c14-a9ce-45c9cbfe893b/sold, https://alt.xyz/itm/eff335f4-13cc-4e47-aafc-43d0256b0987/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-10 at $1,740
-- **PSA 9**: 1 sale, newest 2026-10-18 at $432
-- **PSA 6**: 1 sale, newest 2026-10-25 at $106
+- **PSA 10**: 16 sales, newest 2026-12-10 at $1,740
+- **PSA 9**: 13 sales, newest 2026-10-18 at $432
+- **PSA 8**: 1 sale, newest 2025-01-05 at $56
+- **PSA 7**: 1 sale, newest 2026-09-19 at $173
+- **PSA 6**: 3 sales, newest 2026-10-25 at $106
+- **BGS 9**: 1 sale, newest 2026-01-31 at $180
 
 ## 2012 Pokémon Black and White Thunder Knuckle Japanese 1st Edition Holo Umbreon #031
 `umbreon-japanese-thunder-knuckle-1st-edition-holo-31` · checked 2026-12-21 · https://alt.xyz/itm/43bf0967-8247-4553-9dbf-f19c3e3eb490/sold, https://alt.xyz/itm/c1cb5392-e747-4be3-b139-3554be7b9ca4/sold
