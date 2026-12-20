@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 419796 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 419890 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -80090,15 +80090,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-11-15 at $113
 
 ## 2012 Pokémon Black and White Dark Explorers Reverse Holo Umbreon #61
-`umbreon-dark-explorers-reverse-holo-61` · checked 2026-12-20 · https://alt.xyz/itm/e535ce62-4807-4fe1-b9d6-78986d7dd310/sold
+`umbreon-dark-explorers-reverse-holo-61` · checked 2026-12-21 · https://alt.xyz/itm/e535ce62-4807-4fe1-b9d6-78986d7dd310/sold, https://alt.xyz/itm/9b657fb7-d3f7-4680-883a-03fa20f99129/sold
 
-- **PSA 9**: 4 sales, newest 2026-11-08 at $1,325
-- **PSA 8**: 2 sales, newest 2026-12-18 at $503
-- **PSA 7**: 2 sales, newest 2026-12-06 at $450
+- **PSA 10**: 2 sales, newest 2022-03-17 at $1,300
+- **PSA 9**: 16 sales, newest 2026-11-08 at $1,325
+- **PSA 8**: 13 sales, newest 2026-12-18 at $503
+- **PSA 7**: 6 sales, newest 2026-12-06 at $450
+- **PSA 6**: 5 sales, newest 2026-09-18 at $180
 - **PSA 3**: 1 sale, newest 2026-12-02 at $110
-- **CGC 10**: 1 sale, newest 2026-12-06 at $1,440
-- **CGC 8.5**: 2 sales, newest 2026-11-04 at $480
+- **CGC 10**: 4 sales, newest 2026-12-06 at $1,440
+- **CGC 9.5**: 3 sales, newest 2025-07-06 at $216
+- **CGC 9**: 1 sale, newest 2025-01-14 at $100
+- **CGC 8.5**: 3 sales, newest 2026-11-04 at $480
+- **BGS 8.5**: 1 sale, newest 2026-09-20 at $108
+- **CGC 6**: 2 sales, newest 2025-08-27 at $50
 - **CGC 6.5**: 1 sale, newest 2026-10-11 at $145
+- **CGC Authentic**: 2 sales, newest 2026-08-16 at $60
+- **PSA Authentic**: 1 sale, newest 2023-03-13 at $1,041
 
 ## 2012 Pokémon Black and White Dark Explorers Reverse Holo Venusaur #3
 `venusaur-dark-explorers-reverse-holo-3` · checked 2026-12-21 · https://alt.xyz/itm/3cdc428b-2df2-4422-9188-d1abd4179217/sold, https://alt.xyz/itm/a141ba0c-7810-4e26-be53-ab17957b18bd/sold
@@ -81869,11 +81877,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-07 at $250
 
 ## 2012 Pokémon Freeze Bolt Japanese 1st Edition Cresselia Ex #60
-`cresselia-ex-japanese-freeze-bolt-1st-edition-60` · checked 2026-12-20 · https://alt.xyz/itm/f78ee500-8f0a-4d50-999b-2384d39f036b/sold
+`cresselia-ex-japanese-freeze-bolt-1st-edition-60` · checked 2026-12-21 · https://alt.xyz/itm/f78ee500-8f0a-4d50-999b-2384d39f036b/sold, https://alt.xyz/itm/fcd7893c-59e1-40d9-9668-c1934b9991c0/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-19 at $1,100
-- **PSA 9**: 2 sales, newest 2026-10-12 at $198
-- **PSA 8**: 1 sale, newest 2026-09-27 at $67
+- **PSA 10**: 16 sales, newest 2026-11-19 at $1,100
+- **PSA 9**: 16 sales, newest 2026-10-12 at $198
+- **PSA 8**: 10 sales, newest 2026-09-27 at $67
+- **PSA 7**: 2 sales, newest 2025-08-26 at $55
+- **PSA 6**: 3 sales, newest 2025-07-12 at $44
+- **PSA 2**: 1 sale, newest 2026-08-05 at $65
+- **CGC 10**: 1 sale, newest 2025-03-26 at $73
+- **BGS 9**: 2 sales, newest 2024-03-11 at $32
+- **CGC Pristine 10**: 1 sale, newest 2026-03-29 at $396
 
 ## 2012 Pokémon Freeze Bolt Japanese 1st Edition Golurk #64
 `golurk-japanese-freeze-bolt-1st-edition-64` · checked 2026-12-20 · https://alt.xyz/itm/0affc8f0-4162-4dae-810a-5244c32857b1/sold
