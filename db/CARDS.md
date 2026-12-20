@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 408150 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 408173 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -74348,11 +74348,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 8 sales, newest 2026-12-19 at $250
 
 ## 2011 Pokémon Black & White Crosshatch-2011 Pokémon League Snivy #1
-`snivy-1` · checked 2026-12-20 · https://alt.xyz/itm/02c0d0f0-24cf-4d69-b142-4b0cc2513a40/sold
+`snivy-1` · checked 2026-12-20 · https://alt.xyz/itm/02c0d0f0-24cf-4d69-b142-4b0cc2513a40/sold, https://alt.xyz/itm/ceebbea8-6c34-4d0c-b464-b13a1cc3db52/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-08 at $1,800
-- **PSA 9**: 2 sales, newest 2026-10-11 at $100
-- **CGC 10**: 1 sale, newest 2026-10-19 at $50
+- **SGC 10**: 1 sale, newest 2025-09-04 at $71
+- **SGC 9.5**: 2 sales, newest 2025-07-27 at $25
 
 ## 2011 Pokémon Black & White Crosshatch-2011 Pokémon League Tepig #15
 `tepig-15` · checked 2026-12-20 · https://alt.xyz/itm/e9552c12-240a-462e-9fdf-d0aa4e7fb1b7/sold
@@ -77285,10 +77284,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 1 sale, newest 2023-04-10 at $175
 
 ## 2011 Pokémon Japanese Black & White Promo Corocoro Virizion #39
-`virizion-japanese-promo-39` · checked 2026-12-20 · https://alt.xyz/itm/41f78c40-5ff1-47bc-a533-86bd608f8fbf/sold
+`virizion-japanese-promo-39` · checked 2026-12-20 · https://alt.xyz/itm/41f78c40-5ff1-47bc-a533-86bd608f8fbf/sold, https://alt.xyz/itm/a3c9f265-76c1-461a-8cbc-237ee1af6a81/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-06 at $1,830
-- **PSA 8**: 1 sale, newest 2026-12-01 at $250
+- **PSA 10**: 8 sales, newest 2026-12-06 at $1,830
+- **PSA 9**: 6 sales, newest 2026-07-03 at $334
+- **PSA 8**: 3 sales, newest 2026-12-01 at $250
+- **PSA 7**: 5 sales, newest 2026-08-09 at $225
+- **PSA 6**: 2 sales, newest 2026-08-31 at $200
+- **PSA 5**: 2 sales, newest 2023-08-28 at $100
 
 ## 2011 Pokémon Japanese Black & White Promo Dark Rush Booster Box Volcarona #119
 `volcarona-japanese-promo-119` · checked 2026-12-20 · https://alt.xyz/itm/746f46ba-be16-40f4-b2aa-19338be2804a/sold

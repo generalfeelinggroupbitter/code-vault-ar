@@ -15,27 +15,21 @@
  "certs": {},
  "sales": [
   {
-   "d": "2026-11-08",
-   "g": "PSA 10",
-   "usd": 1800,
-   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
-  },
-  {
-   "d": "2026-10-19",
-   "g": "CGC 10",
-   "usd": 50,
+   "d": "2025-09-04",
+   "g": "SGC 10",
+   "usd": 71,
    "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-10-11",
-   "g": "PSA 9",
-   "usd": 100,
+   "d": "2025-07-27",
+   "g": "SGC 9.5",
+   "usd": 25,
    "v": "Alt-reported eBay (best offer)"
   },
   {
-   "d": "2026-10-08",
-   "g": "PSA 9",
-   "usd": 75,
+   "d": "2025-04-21",
+   "g": "SGC 9.5",
+   "usd": 26,
    "v": "Alt-reported eBay (best offer)"
   }
  ],
@@ -43,7 +37,8 @@
   "Alt"
  ],
  "sources": [
-  "https://alt.xyz/itm/02c0d0f0-24cf-4d69-b142-4b0cc2513a40/sold"
+  "https://alt.xyz/itm/02c0d0f0-24cf-4d69-b142-4b0cc2513a40/sold",
+  "https://alt.xyz/itm/ceebbea8-6c34-4d0c-b464-b13a1cc3db52/sold"
  ],
  "note": "Era sweep 2011 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
  "asOf": "2026-12-20"
