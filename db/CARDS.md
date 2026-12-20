@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 420860 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 420929 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -82002,12 +82002,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1**: 1 sale, newest 2026-10-15 at $113
 
 ## 2012 Pokémon Freeze Bolt Japanese 1st Edition Holo Charizard #12
-`charizard-japanese-freeze-bolt-1st-edition-holo-12` · checked 2026-12-20 · https://alt.xyz/itm/f6463bb2-91bb-4234-9b54-38933bdd3575/sold
+`charizard-japanese-freeze-bolt-1st-edition-holo-12` · checked 2026-12-21 · https://alt.xyz/itm/f6463bb2-91bb-4234-9b54-38933bdd3575/sold, https://alt.xyz/itm/6f7bdce8-8adc-4993-b818-48cc8c48eaac/sold
 
-- **PSA 10**: 10 sales, newest 2026-11-06 at $1,125
-- **PSA 9**: 3 sales, newest 2026-12-13 at $113
-- **PSA 8**: 5 sales, newest 2026-11-14 at $125
-- **CGC 8**: 1 sale, newest 2026-11-27 at $70
+- **PSA 10**: 13 sales, newest 2026-11-06 at $1,125
+- **PSA 9**: 14 sales, newest 2026-12-13 at $113
+- **PSA 8**: 16 sales, newest 2026-11-14 at $125
+- **PSA 7**: 6 sales, newest 2026-04-05 at $45
+- **PSA 6**: 6 sales, newest 2026-11-24 at $33
+- **PSA 5**: 1 sale, newest 2023-05-17 at $5
+- **PSA 4**: 2 sales, newest 2025-02-17 at $10
+- **CGC 10**: 6 sales, newest 2026-03-11 at $140
+- **CGC 9.5**: 1 sale, newest 2024-04-14 at $31
+- **CGC 9**: 6 sales, newest 2026-04-01 at $29
+- **CGC 8.5**: 1 sale, newest 2026-11-25 at $31
+- **CGC 8**: 4 sales, newest 2026-11-27 at $70
+- **BGS 9.5**: 2 sales, newest 2025-08-09 at $200
+- **BGS 9**: 1 sale, newest 2023-04-30 at $103
+- **BGS 8**: 1 sale, newest 2024-03-27 at $39
+- **BGS 3.5**: 2 sales, newest 2024-07-12 at $27
+- **BGS 5**: 3 sales, newest 2025-07-31 at $7
+- **CGC 1.5**: 1 sale, newest 2025-04-17 at $30
+- **CGC Pristine 10**: 2 sales, newest 2025-11-23 at $204
 
 ## 2012 Pokémon Garchomp Half Deck Japanese Magikarp #001
 `magikarp-japanese-garchomp-half-deck-1` · checked 2026-12-20 · https://alt.xyz/itm/66d985fc-ff8f-4be2-b151-40e142343207/sold

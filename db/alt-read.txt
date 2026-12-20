@@ -11022,3 +11022,4 @@ snorlax-japanese-national-pokedex-beginning-tepig-half-deck-27 | ONEREAD-DONE | 
 leafeon-japanese-thunder-knuckle-1st-edition-6 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 26 from Alt; pop 6 grades
 snorlax-boundaries-crossed-reverse-holo-109 | ONEREAD-DONE | 2026-12-21 | replaced 4 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 17 grades
 golurk-dragons-exalted-holo-59 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 29 from Alt; pop 15 grades
+charizard-japanese-freeze-bolt-1st-edition-holo-12 | ONEREAD-DONE | 2026-12-21 | replaced 19 sales (last 12 months + Alt's span per grade) with 88 from Alt; pop 30 grades
