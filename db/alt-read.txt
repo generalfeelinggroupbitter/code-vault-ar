@@ -10646,3 +10646,7 @@ n-japanese-red-collection-1st-edition-71 | ONEREAD-DONE | 2026-12-20 | replaced 
 cobalion-japanese-promo-37 | ONEREAD-DONE | 2026-12-20 | replaced 9 sales (last 12 months + Alt's span per grade) with 28 from Alt; pop 6 grades
 snorlax-call-of-legends-prerelease-holo-33 | MACHINE-FAIL | 2026-12-20 | no exact match in Alt search; Alt showed: 2011 Pokemon Call of Legends Staff Prerelease Holo Snorlax #33
 gardevoir-japanese-dark-rush-bw4-1st-edition-74 | MACHINE-FAIL | 2026-12-20 | no exact match in Alt search; Alt showed: 2011 Pokemon Black and White Dark Rush Japanese 1st Edition Gardevoir #74
+suicune-call-of-legends-holo-sl11 | ONEREAD-DONE | 2026-12-20 | replaced 57 sales (last 12 months + Alt's span per grade) with 146 from Alt; pop 33 grades
+lucario-call-of-legends-holo-14 | ONEREAD-DONE | 2026-12-20 | replaced 12 sales (last 12 months + Alt's span per grade) with 73 from Alt; pop 21 grades
+deoxys-call-of-legends-holo-sl1 | ONEREAD-DONE | 2026-12-20 | replaced 77 sales (last 12 months + Alt's span per grade) with 195 from Alt; pop 40 grades
+gyarados-call-of-legends-holo-7 | MACHINE-FAIL | 2026-12-20 | no exact match in Alt search; Alt showed: 2011 Pokemon Call of Legends Reverse Holo Gyarados #7
