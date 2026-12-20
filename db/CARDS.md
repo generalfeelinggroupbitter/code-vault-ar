@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 405561 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 405632 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -74638,17 +74638,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 1 sale, newest 2026-10-20 at $375
 
 ## 2011 Pokémon Black and White Black Star Promos Team Plasma Box Holo Giratina #BW74
-`giratina-star-promo-holo-bw74` · checked 2026-12-20 · https://alt.xyz/itm/b80f0fe6-3282-4b18-961c-cc7db57eabd1/sold
+`giratina-star-promo-holo-bw74` · checked 2026-12-20 · https://alt.xyz/itm/b80f0fe6-3282-4b18-961c-cc7db57eabd1/sold, https://alt.xyz/itm/f0b644c5-4445-45bd-94a4-97496cc03e2b/sold
 
-- **PSA 9**: 7 sales, newest 2026-12-07 at $2,938
-- **PSA 8**: 16 sales, newest 2026-11-29 at $630
-- **PSA 7**: 13 sales, newest 2026-12-05 at $460
-- **PSA 6**: 10 sales, newest 2026-12-05 at $194
-- **PSA 5**: 6 sales, newest 2026-11-17 at $350
-- **PSA 4**: 6 sales, newest 2026-11-23 at $315
-- **PSA 3**: 1 sale, newest 2026-09-27 at $82
-- **PSA 1**: 3 sales, newest 2026-12-06 at $235
+- **PSA 10**: 9 sales, newest 2026-11-08 at $120,000
+- **PSA 9**: 14 sales, newest 2026-12-17 at $2,700
+- **PSA 8**: 15 sales, newest 2026-12-10 at $677
+- **PSA 7**: 12 sales, newest 2026-12-19 at $378
+- **PSA 6**: 15 sales, newest 2026-12-15 at $271
+- **PSA 5**: 15 sales, newest 2026-12-18 at $203
+- **PSA 4**: 8 sales, newest 2026-12-18 at $158
+- **PSA 3**: 3 sales, newest 2026-09-27 at $82
+- **PSA 1**: 5 sales, newest 2026-12-14 at $258
+- **CGC 9.5**: 1 sale, newest 2024-05-28 at $85
+- **CGC 9**: 5 sales, newest 2026-10-24 at $2,600
+- **CGC 8.5**: 8 sales, newest 2026-12-01 at $1,530
+- **CGC 8**: 7 sales, newest 2026-01-16 at $332
+- **CGC 7**: 6 sales, newest 2026-12-13 at $324
 - **BGS 8.5**: 2 sales, newest 2026-11-19 at $832
+- **BGS 8**: 1 sale, newest 2026-08-06 at $500
+- **BGS 5**: 1 sale, newest 2025-10-31 at $54
+- **BGS 7.5**: 1 sale, newest 2025-05-11 at $105
+- **CGC 6**: 3 sales, newest 2026-09-22 at $300
+- **CGC 7.5**: 3 sales, newest 2026-12-04 at $465
+- **PSA 7.5**: 1 sale, newest 2025-10-20 at $512
 
 ## 2011 Pokémon Black and White Black Star Promos Tepig #BW07
 `tepig-star-promo-bw07` · checked 2026-12-20 · https://alt.xyz/itm/fd411410-841c-47ff-a9b4-fd2543e083f4/sold

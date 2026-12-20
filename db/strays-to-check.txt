@@ -1712,3 +1712,10 @@ pikachu-holo-115 | BGS 8.5 | $36 | 2023-07-31 | Alt-reported eBay (auction) | gr
 mismagius-call-of-legends-28 | PSA 10 | $84 | 2026-04-17 | Alt-reported eBay (auction) | grade median $1,560 | OPEN
 mismagius-call-of-legends-28 | PSA 10 | $120 | 2025-09-18 | Alt-reported eBay (best offer) | grade median $1,560 | OPEN
 zoroark-cracked-ice-holo-71 | PSA 8 | $2 | 2024-05-04 | Alt-reported eBay (auction) | grade median $24 | OPEN
+giratina-star-promo-holo-bw74 | PSA 5 | $32 | 2025-04-13 | Alt-reported eBay (auction) | grade median $225 | OPEN
+giratina-star-promo-holo-bw74 | CGC 9 | $170 | 2025-02-17 | Alt-reported eBay (auction) | grade median $825 | OPEN
+giratina-star-promo-holo-bw74 | CGC 7 | $70 | 2025-01-31 | Alt-reported eBay (best offer) | grade median $291 | OPEN
+giratina-star-promo-holo-bw74 | CGC 8 | $31 | 2024-05-05 | Alt-reported eBay (auction) | grade median $166 | OPEN
+giratina-star-promo-holo-bw74 | CGC 8 | $40 | 2023-12-20 | Alt-reported eBay (auction) | grade median $166 | OPEN
+giratina-star-promo-holo-bw74 | PSA 10 | $500 | 2023-02-26 | Alt-reported eBay (best offer) | grade median $15,860 | OPEN
+giratina-star-promo-holo-bw74 | PSA 10 | $1,200 | 2022-02-21 | Alt-reported eBay (best offer) | grade median $15,860 | OPEN
