@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 412512 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 412534 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -74544,9 +74544,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-10-11 at $70
 
 ## 2011 Pokémon Black & White Noble Victories Nbl.Vict.-City Champs.-Staff Shelmet-Crshtch-Holo #11
-`shelmet-crshtch-holo-noble-victories-staff-holo-11` · checked 2026-12-20 · https://alt.xyz/itm/e653f86b-a23a-4619-8fc1-a238316eac03/sold
+`shelmet-crshtch-holo-noble-victories-staff-holo-11` · checked 2026-12-21 · https://alt.xyz/itm/e653f86b-a23a-4619-8fc1-a238316eac03/sold, https://alt.xyz/itm/018273e5-95f5-41b4-a728-632ac21520c7/sold
 
-- **PSA 9**: 2 sales, newest 2026-12-15 at $150
+- **PSA 9**: 9 sales, newest 2026-12-15 at $150
+- **PSA 8**: 2 sales, newest 2026-06-16 at $40
+- **PSA 6**: 1 sale, newest 2026-10-04 at $45
 
 ## 2011 Pokémon Black & White Noble Victories Terrakion #73
 `terrakion-noble-victories-73` · checked 2026-12-21 · https://alt.xyz/itm/f1e6ae6c-5d90-447a-9baa-08dbd8705e8e/sold, https://alt.xyz/itm/26536a23-3cce-47fb-82ba-b9cc404bbba2/sold
@@ -75989,10 +75991,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 6 sales, newest 2026-08-09 at $7
 
 ## 2011 Pokémon Call of Legends Feraligatr #25
-`feraligatr-call-of-legends-25` · checked 2026-12-20 · https://alt.xyz/itm/98eaf3c8-2a46-4cfa-b5e5-778386f700e1/sold
+`feraligatr-call-of-legends-25` · checked 2026-12-21 · https://alt.xyz/itm/98eaf3c8-2a46-4cfa-b5e5-778386f700e1/sold, https://alt.xyz/itm/b5142184-713d-491e-b14a-73eea45bcaad/sold
 
-- **PSA 9**: 1 sale, newest 2026-09-29 at $150
-- **CGC 9**: 1 sale, newest 2026-10-06 at $70
+- **PSA 9**: 6 sales, newest 2026-09-29 at $150
+- **PSA 8**: 3 sales, newest 2023-06-08 at $35
+- **PSA 7**: 1 sale, newest 2022-07-27 at $12
+- **PSA 6**: 1 sale, newest 2026-07-13 at $19
+- **CGC 9**: 3 sales, newest 2026-10-06 at $70
 
 ## 2011 Pokémon Call of Legends Flareon #44
 `flareon-call-of-legends-44` · checked 2026-12-20 · https://alt.xyz/itm/9c185568-c7fc-4134-aa4b-777d0e441c8b/sold, https://alt.xyz/itm/7cd68031-e286-442a-9753-d86b987558c6/sold
