@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 420519 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 420548 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -78941,9 +78941,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-11-02 at $100
 
 ## 2012 Master Deck Build Box Ex Japanese Rayquaza Ex #25
-`rayquaza-ex-japanese-master-deck-build-box-25` · checked 2026-12-20 · https://alt.xyz/itm/04e4b08c-cc3f-4ca1-86e0-8ecee2dc4350/sold
+`rayquaza-ex-japanese-master-deck-build-box-25` · checked 2026-12-21 · https://alt.xyz/itm/04e4b08c-cc3f-4ca1-86e0-8ecee2dc4350/sold, https://alt.xyz/itm/be253f80-f1e5-4907-9cfa-c461479ee96e/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-06 at $760
+- **PSA 10**: 9 sales, newest 2026-12-06 at $760
+- **PSA 9**: 7 sales, newest 2026-09-14 at $301
+- **PSA 8**: 4 sales, newest 2026-07-07 at $110
+- **PSA 1**: 1 sale, newest 2026-09-10 at $55
+- **CGC 10**: 3 sales, newest 2026-04-05 at $62
+- **CGC 9**: 1 sale, newest 2025-06-22 at $17
+- **CGC 8.5**: 2 sales, newest 2026-05-10 at $31
+- **CGC 8**: 3 sales, newest 2026-04-24 at $18
+- **CGC 6**: 1 sale, newest 2025-02-13 at $19
 
 ## 2012 Next Destinies English 2 White Bars To Left of Hp Holo Zoroark #102
 `zoroark-next-destinies-holo-102` · checked 2026-12-20 · https://alt.xyz/itm/df508555-8bda-43c3-8381-be12b84ddbfa/sold
