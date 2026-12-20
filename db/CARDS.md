@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 425121 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 425165 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -81822,10 +81822,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 10**: 2 sales, newest 2025-09-28 at $400
 
 ## 2012 Pokémon Black and White Promo Plasma Storm Staff Crobat #BW51
-`crobat-promo-staff-bw51` · checked 2026-12-20 · https://alt.xyz/itm/8beeb716-b065-4749-9a18-11452af3f838/sold
+`crobat-promo-staff-bw51` · checked 2026-12-21 · https://alt.xyz/itm/8beeb716-b065-4749-9a18-11452af3f838/sold, https://alt.xyz/itm/4fe7ec4a-cd9c-4f05-9e09-04d8d3643d64/sold
 
-- **PSA 8**: 2 sales, newest 2026-12-07 at $284
-- **CGC 8**: 1 sale, newest 2026-10-11 at $203
+- **PSA 9**: 2 sales, newest 2024-03-07 at $71
+- **PSA 8**: 14 sales, newest 2026-12-07 at $284
+- **PSA 7**: 8 sales, newest 2026-03-23 at $273
+- **PSA 6**: 1 sale, newest 2026-08-26 at $230
+- **CGC 8.5**: 3 sales, newest 2026-07-12 at $156
+- **CGC 8**: 3 sales, newest 2026-10-11 at $203
+- **CGC 7.5**: 2 sales, newest 2026-09-20 at $110
 
 ## 2012 Pokémon Black and White Promos Japanese Holo Serperior #198
 `serperior-japanese-promo-holo-198` · checked 2026-12-20 · https://alt.xyz/itm/5d7a918e-089a-4d50-af02-d72a6a265156/sold
@@ -83168,9 +83173,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-12-10 at $18,600
 
 ## 2012 Pokémon Plasma Gale Japanese 1st Edition Togepi #56
-`togepi-japanese-plasma-gale-1st-edition-56` · checked 2026-12-20 · https://alt.xyz/itm/e32289e4-f57e-4603-aa04-cb259162075e/sold
+`togepi-japanese-plasma-gale-1st-edition-56` · checked 2026-12-21 · https://alt.xyz/itm/e32289e4-f57e-4603-aa04-cb259162075e/sold, https://alt.xyz/itm/ed3d440a-b68b-4c0b-9aa8-dd16ddbaf14b/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-10 at $360
+- **PSA 10**: 6 sales, newest 2026-11-10 at $360
+- **PSA 9**: 3 sales, newest 2026-03-02 at $21
+- **CGC 10**: 4 sales, newest 2026-09-14 at $45
+- **CGC 9.5**: 1 sale, newest 2026-11-01 at $8
+- **CGC 7**: 1 sale, newest 2026-10-25 at $13
+- **CGC Pristine 10**: 1 sale, newest 2025-07-09 at $82
 
 ## 2012 Pokémon Plasma Gale Japanese Charizard #77
 `charizard-japanese-plasma-gale-77` · checked 2026-12-21 · https://alt.xyz/itm/67684f7f-9ad0-434a-a2ad-bd42a7ae8d76/sold, https://alt.xyz/itm/72c4fd6b-ead5-4e59-a3bc-ce052ce40d20/sold
