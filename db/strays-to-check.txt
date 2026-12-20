@@ -1887,3 +1887,6 @@ cresselia-ex-boundaries-crossed-143 | PSA 5 | $12 | 2023-05-11 | Alt-reported Go
 lugia-ex-japanese-plasma-gale-74 | PSA 8 | $114 | 2024-03-10 | Alt-reported eBay (auction) | grade median $506 | OPEN
 lugia-ex-japanese-plasma-gale-74 | PSA 6 | $27 | 2022-05-08 | Alt-reported eBay (auction) | grade median $233 | OPEN
 lugia-ex-japanese-plasma-gale-74 | PSA 8 | $66 | 2021-11-21 | Alt-reported eBay (auction) | grade median $506 | OPEN
+mew-ex-dragons-exalted-46 | PSA 6 | $10 | 2023-10-08 | Alt-reported eBay (auction) | grade median $51 | OPEN
+mew-ex-dragons-exalted-46 | PSA 5 | $11 | 2023-10-06 | Alt-reported eBay (auction) | grade median $92 | OPEN
+mew-ex-dragons-exalted-46 | PSA 6 | $10 | 2022-09-03 | Alt-reported eBay (auction) | grade median $51 | OPEN
