@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 422257 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 422321 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -79545,13 +79545,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 2 sales, newest 2026-10-26 at $55
 
 ## 2012 Pokémon Black and White Boundaries Crossed Landorus Ex #144
-`landorus-ex-boundaries-crossed-144` · checked 2026-12-20 · https://alt.xyz/itm/99b552da-7ae1-48c3-a899-1c84d68c97ed/sold
+`landorus-ex-boundaries-crossed-144` · checked 2026-12-21 · https://alt.xyz/itm/99b552da-7ae1-48c3-a899-1c84d68c97ed/sold, https://alt.xyz/itm/d29d9af1-2bc1-4cf4-961b-c36cfc8083c1/sold
 
-- **PSA 9**: 8 sales, newest 2026-12-13 at $360
-- **PSA 8**: 4 sales, newest 2026-11-18 at $118
-- **PSA 7**: 2 sales, newest 2026-12-07 at $110
-- **PSA 6**: 1 sale, newest 2026-10-25 at $67
-- **CGC 8**: 2 sales, newest 2026-12-06 at $57
+- **PSA 10**: 4 sales, newest 2024-06-02 at $660
+- **PSA 9**: 15 sales, newest 2026-12-13 at $360
+- **PSA 8**: 15 sales, newest 2026-11-18 at $118
+- **PSA 7**: 10 sales, newest 2026-12-07 at $110
+- **PSA 6**: 2 sales, newest 2026-10-25 at $67
+- **PSA 5**: 1 sale, newest 2023-11-21 at $13
+- **PSA 1**: 4 sales, newest 2026-06-20 at $100
+- **CGC 10**: 1 sale, newest 2024-08-25 at $81
+- **CGC 9**: 2 sales, newest 2026-04-09 at $32
+- **CGC 8.5**: 1 sale, newest 2026-08-24 at $95
+- **CGC 8**: 3 sales, newest 2026-12-06 at $57
+- **CGC 7**: 1 sale, newest 2025-06-10 at $50
+- **CGC 7.5**: 1 sale, newest 2026-11-12 at $48
+- **PSA 8.5**: 1 sale, newest 2023-08-06 at $90
 
 ## 2012 Pokémon Black and White Boundaries Crossed Promo Blastoise #31
 `blastoise-promo-31` · checked 2026-12-21 · https://alt.xyz/itm/de820629-d49a-4d54-899c-ca4b3d11be37/sold, https://alt.xyz/itm/d94daf7a-ae7d-44f5-a410-1fbdab21a9e5/sold
@@ -82347,9 +82356,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 5**: 2 sales, newest 2026-02-22 at $12
 
 ## 2012 Pokémon Japanese Black & White Plasma Gale Articuno Ex #16
-`articuno-ex-japanese-plasma-gale-16` · checked 2026-12-20 · https://alt.xyz/itm/e119ea0d-1899-4d4a-b191-3e68432935f6/sold
+`articuno-ex-japanese-plasma-gale-16` · checked 2026-12-21 · https://alt.xyz/itm/e119ea0d-1899-4d4a-b191-3e68432935f6/sold, https://alt.xyz/itm/085306cb-dce4-402f-b55d-d91437c2b48c/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-31 at $1,000
+- **PSA 10**: 14 sales, newest 2026-10-31 at $1,000
+- **PSA 9**: 8 sales, newest 2026-09-05 at $33
 
 ## 2012 Pokémon Japanese Black & White Plasma Gale Giratina #35
 `giratina-japanese-plasma-gale-35` · checked 2026-12-21 · https://alt.xyz/itm/2cd96c7e-3811-4d3d-8a21-ef70958ab38a/sold, https://alt.xyz/itm/3b0bbe91-4556-4e01-bcc3-60537ba38519/sold

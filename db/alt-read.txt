@@ -11064,3 +11064,5 @@ cobalion-ex-japanese-plasma-gale-73 | ONEREAD-DONE | 2026-12-21 | replaced 4 sal
 giratina-japanese-plasma-gale-35 | ONEREAD-DONE | 2026-12-21 | replaced 5 sales (last 12 months + Alt's span per grade) with 34 from Alt; pop 8 grades
 eevee-dark-explorers-staff-holo-84 | ONEREAD-DONE | 2026-12-21 | replaced 4 sales (last 12 months + Alt's span per grade) with 17 from Alt; pop 10 grades
 skarmory-japanese-plasma-gale-promo-177 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 29 from Alt; pop 5 grades
+articuno-ex-japanese-plasma-gale-16 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 22 from Alt; pop 6 grades
+landorus-ex-boundaries-crossed-144 | ONEREAD-DONE | 2026-12-21 | replaced 17 sales (last 12 months + Alt's span per grade) with 61 from Alt; pop 24 grades
