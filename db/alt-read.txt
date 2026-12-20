@@ -10968,3 +10968,5 @@ vaporeon-dark-explorers-holo-25 | ONEREAD-DONE | 2026-12-21 | replaced 16 sales 
 ninetales-dragons-exalted-holo-19 | ONEREAD-DONE | 2026-12-21 | replaced 7 sales (last 12 months + Alt's span per grade) with 48 from Alt; pop 20 grades
 shelgon-dragon-vault-7 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 8 from Alt; pop 8 grades
 articuno-japanese-plasma-gale-1st-edition-72 | ONEREAD-DONE | 2026-12-21 | replaced 17 sales (last 12 months + Alt's span per grade) with 71 from Alt; pop 25 grades
+pokemon-center-japanese-promo-190 | ONEREAD-DONE | 2026-12-21 | replaced 29 sales (last 12 months + Alt's span per grade) with 79 from Alt; pop 28 grades
+mewtwo-ex-next-destinies-54 | ONEREAD-DONE | 2026-12-21 | replaced 9 sales (last 12 months + Alt's span per grade) with 182 from Alt; pop 32 grades

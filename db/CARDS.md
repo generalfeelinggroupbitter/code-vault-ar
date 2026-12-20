@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 418708 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 418931 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -80643,12 +80643,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-11-29 at $559
 
 ## 2012 Pokémon Black and White Next Destinies Mewtwo Ex #54
-`mewtwo-ex-next-destinies-54` · checked 2026-12-20 · https://alt.xyz/itm/439de20f-2c3e-405d-84cf-3304568516e5/sold
+`mewtwo-ex-next-destinies-54` · checked 2026-12-21 · https://alt.xyz/itm/439de20f-2c3e-405d-84cf-3304568516e5/sold, https://alt.xyz/itm/26034115-7ca6-4ee0-9e5f-337c30f259e2/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-10 at $3,120
-- **PSA 9**: 4 sales, newest 2026-12-03 at $307
-- **PSA 7**: 2 sales, newest 2026-10-08 at $85
-- **PSA 1**: 1 sale, newest 2026-10-30 at $125
+- **PSA 10**: 16 sales, newest 2026-12-19 at $81
+- **PSA 9**: 16 sales, newest 2026-12-14 at $39
+- **PSA 8**: 15 sales, newest 2026-12-12 at $26
+- **PSA 7**: 4 sales, newest 2026-12-16 at $25
+- **PSA 4**: 2 sales, newest 2026-02-20 at $15
+- **PSA 1**: 1 sale, newest 2026-11-22 at $31
+- **CGC 10**: 15 sales, newest 2026-12-10 at $32
+- **CGC 9.5**: 14 sales, newest 2026-11-03 at $16
+- **CGC 9**: 16 sales, newest 2026-12-04 at $9
+- **CGC 8.5**: 7 sales, newest 2026-11-08 at $7
+- **CGC 8**: 1 sale, newest 2025-03-29 at $6
+- **BGS 10**: 9 sales, newest 2026-10-18 at $81
+- **BGS 9.5**: 14 sales, newest 2025-12-12 at $50
+- **BGS 9**: 6 sales, newest 2026-05-28 at $40
+- **CGC Authentic**: 2 sales, newest 2026-12-14 at $110
+- **CGC Pristine 10**: 16 sales, newest 2026-12-13 at $66
+- **PSA Authentic**: 2 sales, newest 2026-06-30 at $150
+- **SGC 10**: 14 sales, newest 2026-07-15 at $34
+- **SGC 9**: 3 sales, newest 2023-04-16 at $35
+- **SGC 9.5**: 9 sales, newest 2023-01-28 at $15
 
 ## 2012 Pokémon Black and White Next Destinies Mewtwo Ex #98
 `mewtwo-ex-next-destinies-98` · checked 2026-12-21 · https://alt.xyz/itm/40d38a34-35ae-49c5-bec3-1e2103302202/sold, https://alt.xyz/itm/9ccb017d-ad24-40b2-bdad-af23cd13db29/sold
@@ -81071,14 +81087,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-10-08 at $200
 
 ## 2012 Pokémon Black and White Promo Japanese Pokémon Center #190
-`pokemon-center-japanese-promo-190` · checked 2026-12-20 · https://alt.xyz/itm/7adb3791-f3db-4293-9811-128c68750506/sold
+`pokemon-center-japanese-promo-190` · checked 2026-12-21 · https://alt.xyz/itm/7adb3791-f3db-4293-9811-128c68750506/sold, https://alt.xyz/itm/c62cde31-fab8-4fcc-9f97-348fc9acc4e8/sold
 
-- **PSA 10**: 13 sales, newest 2026-12-04 at $3,205
-- **PSA 9**: 8 sales, newest 2026-12-02 at $1,250
-- **PSA 8**: 4 sales, newest 2026-12-05 at $650
-- **PSA 6**: 1 sale, newest 2026-12-08 at $514
-- **PSA 5**: 2 sales, newest 2026-12-16 at $445
-- **PSA 1**: 1 sale, newest 2026-11-21 at $305
+- **PSA 10**: 16 sales, newest 2026-12-19 at $3,050
+- **PSA 9**: 14 sales, newest 2026-12-02 at $1,250
+- **PSA 8**: 16 sales, newest 2026-12-05 at $650
+- **PSA 7**: 5 sales, newest 2025-03-16 at $132
+- **PSA 6**: 6 sales, newest 2026-12-08 at $514
+- **PSA 5**: 7 sales, newest 2026-12-16 at $445
+- **PSA 4**: 2 sales, newest 2026-03-31 at $300
+- **PSA 3**: 1 sale, newest 2024-05-09 at $140
+- **PSA 1**: 2 sales, newest 2026-11-21 at $305
+- **CGC 10**: 1 sale, newest 2026-08-05 at $1,178
+- **CGC 9**: 2 sales, newest 2026-02-28 at $524
+- **CGC 8**: 1 sale, newest 2024-01-19 at $300
+- **CGC 7**: 1 sale, newest 2024-11-13 at $169
+- **BGS 9**: 1 sale, newest 2023-05-15 at $300
+- **CGC 4**: 1 sale, newest 2026-08-05 at $379
+- **CGC 6.5**: 1 sale, newest 2025-10-05 at $216
+- **CGC 7.5**: 1 sale, newest 2024-04-25 at $160
+- **CGC Authentic**: 1 sale, newest 2025-05-25 at $156
 
 ## 2012 Pokémon Black and White Promo Japanese Reshiram Ex #158
 `reshiram-ex-japanese-promo-158` · checked 2026-12-20 · https://alt.xyz/itm/1ee4180f-199f-4e56-ba6e-3fe95d45fe64/sold
