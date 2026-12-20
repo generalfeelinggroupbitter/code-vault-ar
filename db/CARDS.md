@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 410359 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 410399 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -74617,9 +74617,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 1 sale, newest 2026-09-23 at $91
 
 ## 2011 Pokémon Black and White Black Star Promo Plasma Blast Prerelease Staff Holo Porygon Z #BW84
-`porygon-z-star-promo-staff-prerelease-holo-bw84` · checked 2026-12-20 · https://alt.xyz/itm/63801bd1-adb1-4e47-8d57-8fc2551bede1/sold
+`porygon-z-star-promo-staff-prerelease-holo-bw84` · checked 2026-12-20 · https://alt.xyz/itm/63801bd1-adb1-4e47-8d57-8fc2551bede1/sold, https://alt.xyz/itm/903bed8d-abf8-4bd2-9317-3c87a8c584fc/sold
 
-- **PSA 8**: 4 sales, newest 2026-12-18 at $510
+- **PSA 10**: 1 sale, newest 2024-07-24 at $550
+- **PSA 9**: 13 sales, newest 2025-06-01 at $100
+- **PSA 8**: 12 sales, newest 2026-12-18 at $510
+- **PSA 7**: 2 sales, newest 2026-03-05 at $145
 
 ## 2011 Pokémon Black and White Black Star Promo Plasma Storm Rerelease Smooth Cosmo Holo Ninetales #BW66
 `ninetales-star-plasma-storm-rerelease-promo-holo-bw66` · checked 2026-12-20 · https://alt.xyz/itm/69e1f237-f71c-45c4-8448-23add943e5f7/sold
@@ -76958,9 +76961,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2026-10-04 at $25
 
 ## 2011 Pokémon Call of Legends Reverse Holo Meganium #27
-`meganium-call-of-legends-reverse-holo-27` · checked 2026-12-20 · https://alt.xyz/itm/c7dc9b13-a0c7-4e06-bbe9-bfde224e7e61/sold
+`meganium-call-of-legends-reverse-holo-27` · checked 2026-12-20 · https://alt.xyz/itm/c7dc9b13-a0c7-4e06-bbe9-bfde224e7e61/sold, https://alt.xyz/itm/7b33adec-5996-4dd6-aed8-675e88ff82b1/sold
 
-- **PSA 9**: 2 sales, newest 2026-12-09 at $384
+- **PSA 10**: 6 sales, newest 2026-08-09 at $1,140
+- **PSA 9**: 4 sales, newest 2026-12-09 at $384
+- **PSA 8**: 3 sales, newest 2026-07-14 at $41
+- **PSA 7**: 1 sale, newest 2026-01-04 at $56
+- **PSA 6**: 1 sale, newest 2022-09-13 at $17
+- **CGC 8.5**: 1 sale, newest 2026-05-13 at $30
+- **CGC 7.5**: 2 sales, newest 2026-10-21 at $16
 
 ## 2011 Pokémon Call of Legends Reverse Holo Mismagius #28
 `mismagius-call-of-legends-reverse-holo-28` · checked 2026-12-20 · https://alt.xyz/itm/c1d9c26d-a240-486c-b47d-fb901bb6db9e/sold
