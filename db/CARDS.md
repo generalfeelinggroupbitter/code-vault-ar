@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 406702 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 406837 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -74936,12 +74936,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 10**: 2 sales, newest 2026-07-18 at $56
 
 ## 2011 Pokémon Black and White Holo Samurott #32
-`samurott-holo-32` · checked 2026-12-20 · https://alt.xyz/itm/9cb228e8-361b-46c5-a1f5-24adeb779887/sold
+`samurott-holo-32` · checked 2026-12-20 · https://alt.xyz/itm/9cb228e8-361b-46c5-a1f5-24adeb779887/sold, https://alt.xyz/itm/ccafdee4-e4e5-4ea4-80e4-0b9a3201d0ca/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-26 at $3,120
-- **PSA 9**: 4 sales, newest 2026-11-29 at $305
-- **PSA 8**: 5 sales, newest 2026-12-06 at $151
-- **CGC 10**: 2 sales, newest 2026-11-01 at $213
+- **PSA 10**: 15 sales, newest 2026-11-26 at $3,120
+- **PSA 9**: 16 sales, newest 2026-11-29 at $305
+- **PSA 8**: 15 sales, newest 2026-12-06 at $151
+- **PSA 7**: 2 sales, newest 2024-12-28 at $7
+- **PSA 6**: 1 sale, newest 2022-04-22 at $8
+- **CGC 10**: 6 sales, newest 2026-11-01 at $213
+- **CGC 9.5**: 11 sales, newest 2026-11-15 at $29
+- **CGC 9**: 15 sales, newest 2026-11-15 at $29
+- **CGC 8.5**: 4 sales, newest 2026-09-02 at $17
+- **CGC Authentic**: 2 sales, newest 2026-10-25 at $6
+- **CGC Pristine 10**: 1 sale, newest 2025-12-21 at $154
 
 ## 2011 Pokémon Black and White Holo Serperior #5
 `serperior-holo-5` · checked 2026-12-20 · https://alt.xyz/itm/3dcf6453-2ba5-40d6-994a-271e3a72d7f7/sold
@@ -75264,14 +75271,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-10-31 at $80
 
 ## 2011 Pokémon Black and White Red Collection Japanese 1st Edition Meowth #72
-`meowth-japanese-red-collection-1st-edition-72` · checked 2026-12-20 · https://alt.xyz/itm/3d48b894-7b54-46b9-ad3f-42014dc09d54/sold
+`meowth-japanese-red-collection-1st-edition-72` · checked 2026-12-20 · https://alt.xyz/itm/3d48b894-7b54-46b9-ad3f-42014dc09d54/sold, https://alt.xyz/itm/3db13298-9147-42ef-9204-841994766d0c/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-09 at $2,150
-- **PSA 9**: 5 sales, newest 2026-12-06 at $525
-- **PSA 7**: 1 sale, newest 2026-09-24 at $168
-- **PSA 5**: 2 sales, newest 2026-12-07 at $140
+- **PSA 10**: 15 sales, newest 2026-12-09 at $2,150
+- **PSA 9**: 15 sales, newest 2026-12-06 at $525
+- **PSA 8**: 12 sales, newest 2026-09-10 at $200
+- **PSA 7**: 6 sales, newest 2026-09-24 at $168
+- **PSA 6**: 3 sales, newest 2026-07-01 at $200
+- **PSA 5**: 4 sales, newest 2026-12-07 at $140
+- **PSA 4**: 1 sale, newest 2024-03-24 at $19
+- **PSA 2**: 2 sales, newest 2026-11-22 at $29
 - **CGC 10**: 1 sale, newest 2026-11-29 at $800
+- **CGC 9**: 5 sales, newest 2026-09-14 at $350
+- **CGC 8**: 2 sales, newest 2026-06-15 at $215
+- **BGS Authentic**: 4 sales, newest 2025-03-25 at $411
 - **CGC 3**: 1 sale, newest 2026-11-01 at $82
+- **CGC 3.5**: 1 sale, newest 2024-04-21 at $16
+- **CGC 5.5**: 1 sale, newest 2026-05-08 at $90
+- **CGC Pristine 10**: 3 sales, newest 2026-12-17 at $1,934
 
 ## 2011 Pokémon Black and White Red Collection Japanese 1st Edition Victini #70
 `victini-japanese-red-collection-1st-edition-70` · checked 2026-12-20 · https://alt.xyz/itm/262e53ca-8468-46de-8c30-27be924b2ebe/sold, https://alt.xyz/itm/93c6cba6-4a98-45b2-b680-e871d8ea4b9d/sold
