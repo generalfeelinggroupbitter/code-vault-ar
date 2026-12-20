@@ -10634,3 +10634,5 @@ serperior-holo-6 | ONEREAD-DONE | 2026-12-20 | replaced 16 sales (last 12 months
 battle-city-japanese-promo-107 | ONEREAD-DONE | 2026-12-20 | replaced 9 sales (last 12 months + Alt's span per grade) with 60 from Alt; pop 26 grades
 emboar-holo-20 | ONEREAD-DONE | 2026-12-20 | replaced 14 sales (last 12 months + Alt's span per grade) with 79 from Alt; pop 20 grades
 kyogre-ex-japanese-psycho-drive-1st-edition-54 | ONEREAD-DONE | 2026-12-20 | replaced 24 sales (last 12 months + Alt's span per grade) with 68 from Alt; pop 28 grades
+thundurus-emerging-powers-35 | ONEREAD-DONE | 2026-12-20 | replaced 4 sales (last 12 months + Alt's span per grade) with 29 from Alt; pop 15 grades
+virizion-emerging-powers-holo-17 | ONEREAD-DONE | 2026-12-20 | replaced 4 sales (last 12 months + Alt's span per grade) with 38 from Alt; pop 14 grades

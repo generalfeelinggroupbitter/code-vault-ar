@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 407498 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 407557 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -74360,10 +74360,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 2 sales, newest 2026-11-01 at $151
 
 ## 2011 Pokémon Black & White Emerging Powers Thundurus #35
-`thundurus-emerging-powers-35` · checked 2026-12-20 · https://alt.xyz/itm/f23fa762-5790-4744-8c5f-3ccf6fbf4d35/sold
+`thundurus-emerging-powers-35` · checked 2026-12-20 · https://alt.xyz/itm/f23fa762-5790-4744-8c5f-3ccf6fbf4d35/sold, https://alt.xyz/itm/0d2c65bb-75ce-4207-adf9-b6ad42a2a215/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-08 at $2,310
-- **PSA 9**: 2 sales, newest 2026-12-06 at $115
+- **PSA 10**: 7 sales, newest 2026-11-08 at $2,310
+- **PSA 9**: 16 sales, newest 2026-12-06 at $115
+- **PSA 8**: 2 sales, newest 2026-07-22 at $18
+- **PSA 7**: 2 sales, newest 2025-03-22 at $5
+- **BGS 9**: 1 sale, newest 2026-10-18 at $46
+- **CGC Authentic**: 1 sale, newest 2026-10-23 at $5
 
 ## 2011 Pokémon Black & White Noble Victories Crosshatch-2011 City Championships Karrablast #8
 `karrablast-noble-victories-8` · checked 2026-12-20 · https://alt.xyz/itm/4aba72bd-d99d-4f49-bd8b-5e340509e9e9/sold
@@ -74818,10 +74822,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-11-22 at $250
 
 ## 2011 Pokémon Black and White Emerging Powers Holo Virizion #17
-`virizion-emerging-powers-holo-17` · checked 2026-12-20 · https://alt.xyz/itm/3b8aff26-0077-4ec0-b8a3-84398e9938d5/sold
+`virizion-emerging-powers-holo-17` · checked 2026-12-20 · https://alt.xyz/itm/3b8aff26-0077-4ec0-b8a3-84398e9938d5/sold, https://alt.xyz/itm/978072a8-75b1-4bcb-b019-0b8655224452/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-04 at $3,000
-- **PSA 9**: 3 sales, newest 2026-10-17 at $61
+- **PSA 10**: 10 sales, newest 2026-10-04 at $3,000
+- **PSA 9**: 16 sales, newest 2026-10-17 at $61
+- **PSA 8**: 5 sales, newest 2026-07-12 at $30
+- **PSA 7**: 2 sales, newest 2025-02-23 at $5
+- **CGC 8.5**: 2 sales, newest 2026-07-26 at $11
+- **CGC 8**: 2 sales, newest 2026-09-06 at $4
+- **CGC 6**: 1 sale, newest 2026-09-13 at $11
 
 ## 2011 Pokémon Black and White Emerging Powers Holo Zoroark #67
 `zoroark-emerging-powers-holo-67` · checked 2026-12-20 · https://alt.xyz/itm/6e2c8dbe-3c97-41df-8543-6e02f6bcaa90/sold, https://alt.xyz/itm/435b1b8b-10b8-4179-aba4-5be3584bde89/sold
