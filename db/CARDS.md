@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 411937 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 411971 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -74137,11 +74137,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2025-07-20 at $74
 
 ## 2011 Black & White Promos Japanese Psycho Drive Hail Blizzard Booster Pack Promotion Riolu #104
-`riolu-japanese-promo-104` · checked 2026-12-20 · https://alt.xyz/itm/6de7c494-caa5-41a8-afbc-f8dcb6eae2ea/sold
+`riolu-japanese-promo-104` · checked 2026-12-21 · https://alt.xyz/itm/6de7c494-caa5-41a8-afbc-f8dcb6eae2ea/sold, https://alt.xyz/itm/993926d6-0088-4574-b2ec-e9fd71175df4/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-19 at $161
-- **CGC 10**: 1 sale, newest 2026-12-11 at $95
-- **CGC 9**: 1 sale, newest 2026-11-25 at $60
+- **PSA 10**: 16 sales, newest 2026-12-19 at $200
+- **PSA 9**: 5 sales, newest 2026-07-21 at $48
+- **PSA 8**: 2 sales, newest 2026-09-22 at $28
+- **CGC 10**: 2 sales, newest 2026-12-11 at $95
+- **CGC 9**: 2 sales, newest 2026-11-25 at $60
+- **CGC 8**: 2 sales, newest 2025-04-06 at $8
 
 ## 2011 Black & White Promos Japanese Red Collection Booster Box Purchase Landorus #47
 `landorus-japanese-promo-47` · checked 2026-12-20 · https://alt.xyz/itm/6c10216d-c936-49d2-a2f9-1b0bad6bd0e0/sold
@@ -74864,11 +74867,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7**: 1 sale, newest 2026-12-10 at $150
 
 ## 2011 Pokémon Black and White Black Star Promos Portuguese World Championships Tropical Beach #BW50
-`tropical-beach-star-portuguese-promo-bw50` · checked 2026-12-20 · https://alt.xyz/itm/83326afe-8980-4661-91e9-7c0017bac3cd/sold
+`tropical-beach-star-portuguese-promo-bw50` · checked 2026-12-21 · https://alt.xyz/itm/83326afe-8980-4661-91e9-7c0017bac3cd/sold, https://alt.xyz/itm/732d0c7e-b306-4ec7-bb73-85cf6c4cb860/sold
 
+- **PSA 9**: 2 sales, newest 2025-09-03 at $165
 - **PSA 8**: 1 sale, newest 2026-11-15 at $103
-- **PSA 5**: 1 sale, newest 2026-10-06 at $250
-- **PSA 4**: 1 sale, newest 2026-09-28 at $150
+- **PSA 5**: 3 sales, newest 2026-10-06 at $250
+- **PSA 4**: 2 sales, newest 2026-09-28 at $150
+- **CGC 8.5**: 3 sales, newest 2026-08-21 at $356
+- **CGC 8**: 1 sale, newest 2026-08-21 at $375
+- **CGC 6.5**: 1 sale, newest 2024-05-17 at $75
+- **CGC 7.5**: 1 sale, newest 2023-12-06 at $64
 
 ## 2011 Pokémon Black and White Black Star Promos Promo Staff Tropical Beach #BW28
 `tropical-beach-star-promo-staff-bw28` · checked 2026-12-20 · https://alt.xyz/itm/efa8982d-6e75-43f6-b699-6b7b3ff0400a/sold, https://alt.xyz/itm/78c87669-d1c2-48e1-b535-1f81c67e1401/sold

@@ -10801,3 +10801,5 @@ bisharp-holo-japanese-hail-blizzard-1st-edition-holo-42 | ONEREAD-DONE | 2026-12
 torchic-japanese-dark-rush-1st-edition-10 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 30 from Alt; pop 11 grades
 victini-japanese-battle-theme-deck-coin-flip-deck-9 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 25 from Alt; pop 17 grades
 tornadus-emerging-powers-holo-89 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 32 from Alt; pop 18 grades
+tropical-beach-star-portuguese-promo-bw50 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 14 from Alt; pop 13 grades
+riolu-japanese-promo-104 | ONEREAD-DONE | 2026-12-21 | replaced 6 sales (last 12 months + Alt's span per grade) with 29 from Alt; pop 12 grades
