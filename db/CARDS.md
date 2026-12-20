@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 423893 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 423948 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -82040,10 +82040,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-03 at $67
 
 ## 2012 Pokémon Cold Flare 1st Edition Japanese Psyduck #15
-`psyduck-japanese-cold-flare-1st-edition-15` · checked 2026-12-20 · https://alt.xyz/itm/8056016a-55b6-44b0-9a1c-86886ca86ccc/sold
+`psyduck-japanese-cold-flare-1st-edition-15` · checked 2026-12-21 · https://alt.xyz/itm/8056016a-55b6-44b0-9a1c-86886ca86ccc/sold, https://alt.xyz/itm/c3c37536-5710-4b51-a667-19a444da481e/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-14 at $540
-- **PSA 9**: 2 sales, newest 2026-12-06 at $70
+- **PSA 10**: 16 sales, newest 2026-10-14 at $540
+- **PSA 9**: 9 sales, newest 2026-12-06 at $70
+- **PSA 8**: 4 sales, newest 2026-12-10 at $38
+- **CGC 9.5**: 1 sale, newest 2026-02-01 at $18
+- **CGC 9**: 1 sale, newest 2025-06-22 at $6
+- **CGC 8**: 3 sales, newest 2026-04-12 at $10
 
 ## 2012 Pokémon Cold Flare 1st Edition Japanese Sandshrew #31
 `sandshrew-japanese-cold-flare-1st-edition-31` · checked 2026-12-20 · https://alt.xyz/itm/4901d272-cae2-462b-92cf-49b17cb7fa20/sold
@@ -82526,9 +82530,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 7**: 1 sale, newest 2024-04-09 at $16
 
 ## 2012 Pokémon Japanese Black & White Freeze Bolt 1st Edition Flygon #44
-`flygon-japanese-freeze-bolt-1st-edition-44` · checked 2026-12-20 · https://alt.xyz/itm/60fb188d-26ef-447a-9521-b7d3aa305c89/sold
+`flygon-japanese-freeze-bolt-1st-edition-44` · checked 2026-12-21 · https://alt.xyz/itm/60fb188d-26ef-447a-9521-b7d3aa305c89/sold, https://alt.xyz/itm/5f2dd305-8736-4e90-871d-ea5039dae59e/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-10 at $540
+- **PSA 10**: 16 sales, newest 2026-11-10 at $540
+- **PSA 9**: 12 sales, newest 2026-07-19 at $28
+- **PSA 8**: 1 sale, newest 2026-11-02 at $42
 
 ## 2012 Pokémon Japanese Black & White Freeze Bolt 1st Edition Vileplume-Holo #3
 `vileplume-holo-japanese-freeze-bolt-1st-edition-holo-3` · checked 2026-12-20 · https://alt.xyz/itm/de3f8c55-3a88-40ae-a367-07baa29dc952/sold
