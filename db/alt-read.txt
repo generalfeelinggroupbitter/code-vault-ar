@@ -10856,3 +10856,5 @@ jolteon-call-of-legends-45 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 
 cobalion-star-promo-bw72 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 17 from Alt; pop 13 grades
 zapdos-japanese-hail-blizzard-bw3-blue-1st-edition-holo-25 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 14 from Alt; pop 10 grades
 karrablast-noble-victories-8 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 11 from Alt; pop 6 grades
+emboar-reverse-holo-19 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 11 from Alt; pop 12 grades
+copycat-holo-90 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 83 from Alt; pop 14 grades
