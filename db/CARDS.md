@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 412417 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 412454 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -75674,10 +75674,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-10-18 at $65
 
 ## 2011 Pokémon Black and White Promo Legends of Justice Box Virizion #BW70
-`virizion-legends-of-justice-box-promo-bw70` · checked 2026-12-20 · https://alt.xyz/itm/316faff5-83bf-4e0b-b772-ff40090fa3ab/sold
+`virizion-legends-of-justice-box-promo-bw70` · checked 2026-12-21 · https://alt.xyz/itm/316faff5-83bf-4e0b-b772-ff40090fa3ab/sold, https://alt.xyz/itm/5c42240b-97d6-48c5-bb76-46863131e6c8/sold
 
-- **PSA 9**: 1 sale, newest 2026-11-17 at $160
-- **PSA 8**: 2 sales, newest 2026-11-22 at $86
+- **PSA 10**: 3 sales, newest 2026-07-19 at $1,410
+- **PSA 9**: 3 sales, newest 2026-11-17 at $160
+- **PSA 8**: 9 sales, newest 2026-11-22 at $86
+- **PSA 7**: 1 sale, newest 2026-02-28 at $3
+- **CGC 9**: 4 sales, newest 2026-10-11 at $35
+- **CGC 7**: 1 sale, newest 2026-08-30 at $6
 
 ## 2011 Pokémon Black and White Promo Reshiram Box Reshiram #BW23
 `reshiram-promo-bw23` · checked 2026-12-20 · https://alt.xyz/itm/2eba1716-1abc-4ba9-97a4-3ff27429098c/sold, https://alt.xyz/itm/7212b034-5ec5-4361-93c7-26ab29d9e2de/sold
@@ -77581,9 +77585,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-06-02 at $75
 
 ## 2011 Pokémon Dark Rush 1st Edition Japanese Slowpoke #16
-`slowpoke-japanese-dark-rush-1st-edition-16` · checked 2026-12-20 · https://alt.xyz/itm/6b260a10-ad6c-422a-877e-c35926a03f36/sold
+`slowpoke-japanese-dark-rush-1st-edition-16` · checked 2026-12-21 · https://alt.xyz/itm/6b260a10-ad6c-422a-877e-c35926a03f36/sold, https://alt.xyz/itm/8280b057-9608-4fb7-927d-1a757ca512df/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-08 at $168
+- **PSA 10**: 14 sales, newest 2026-12-08 at $168
+- **PSA 9**: 5 sales, newest 2026-12-03 at $44
+- **PSA 8**: 2 sales, newest 2026-03-25 at $12
 
 ## 2011 Pokémon Dark Rush 1st Edition Japanese Tornadus Ex #73
 `tornadus-ex-japanese-dark-rush-1st-edition-73` · checked 2026-12-20 · https://alt.xyz/itm/83b823b1-893d-48be-8a65-1df3cd061803/sold, https://alt.xyz/itm/f59832bf-a5ff-4c2f-98a7-661e6e75692a/sold
