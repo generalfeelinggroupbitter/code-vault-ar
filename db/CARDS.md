@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 420796 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 420798 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -81666,9 +81666,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-12-03 at $79
 
 ## 2012 Pokémon Bw National Pokedex Beginning Tepig Half Deck Japanese Snorlax #027
-`snorlax-japanese-national-pokedex-beginning-tepig-half-deck-27` · checked 2026-12-20 · https://alt.xyz/itm/23325512-be9a-44c9-b700-054a66f26613/sold
+`snorlax-japanese-national-pokedex-beginning-tepig-half-deck-27` · checked 2026-12-21 · https://alt.xyz/itm/23325512-be9a-44c9-b700-054a66f26613/sold, https://alt.xyz/itm/d9dafa00-b837-462a-858a-7362bee54c05/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-16 at $560
+- **PSA 10**: 5 sales, newest 2026-11-16 at $560
+- **PSA 8**: 1 sale, newest 2025-09-07 at $26
 
 ## 2012 Pokémon Center Postcard Eievui Collection Eevee/Eeveelutions
 `eevee-eeveelutions-center-postcard-eievui-collection` · checked 2026-12-20 · https://alt.xyz/itm/8a41d7d5-2748-4163-9f0a-5e7bdf029ff2/sold

@@ -11018,3 +11018,4 @@ sigilyph-japanese-spiral-force-1st-edition-57 | ONEREAD-DONE | 2026-12-21 | repl
 mewtwo-ex-next-destinies-test-print | ONEREAD-DONE | 2026-12-21 | replaced 5 sales (last 12 months + Alt's span per grade) with 119 from Alt; pop 32 grades
 psyduck-boundaries-crossed-reverse-holo-32 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 7 from Alt; pop 11 grades
 thundurus-ex-japanese-thunder-knuckle-1st-edition-52 | ONEREAD-DONE | 2026-12-21 | replaced 6 sales (last 12 months + Alt's span per grade) with 49 from Alt; pop 17 grades
+snorlax-japanese-national-pokedex-beginning-tepig-half-deck-27 | ONEREAD-DONE | 2026-12-21 | replaced 4 sales (last 12 months + Alt's span per grade) with 6 from Alt; pop 5 grades
