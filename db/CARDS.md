@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 405812 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 405923 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -74986,14 +74986,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8**: 1 sale, newest 2026-10-28 at $653
 
 ## 2011 Pokémon Black and White Noble Victories Holo Cobalion #100
-`cobalion-noble-victories-holo-100` · checked 2026-12-20 · https://alt.xyz/itm/92b87478-9f74-4567-bb38-aa28978eec6d/sold
+`cobalion-noble-victories-holo-100` · checked 2026-12-20 · https://alt.xyz/itm/92b87478-9f74-4567-bb38-aa28978eec6d/sold, https://alt.xyz/itm/8926b8d7-29ff-454a-97b3-eae8675039e2/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-06 at $4,173
-- **PSA 9**: 9 sales, newest 2026-12-13 at $312
-- **PSA 8**: 1 sale, newest 2026-10-29 at $103
-- **CGC 9**: 3 sales, newest 2026-11-27 at $173
-- **CGC 8**: 2 sales, newest 2026-11-15 at $52
+- **PSA 10**: 15 sales, newest 2026-12-06 at $4,173
+- **PSA 9**: 16 sales, newest 2026-12-13 at $312
+- **PSA 8**: 16 sales, newest 2026-10-29 at $103
+- **PSA 7**: 1 sale, newest 2024-10-25 at $15
+- **PSA 6**: 3 sales, newest 2026-08-16 at $29
+- **PSA 5**: 1 sale, newest 2026-08-17 at $21
+- **PSA 4**: 1 sale, newest 2026-10-09 at $43
+- **CGC 10**: 2 sales, newest 2026-04-16 at $397
+- **CGC 9.5**: 3 sales, newest 2026-06-21 at $84
+- **CGC 9**: 6 sales, newest 2026-11-27 at $173
+- **CGC 8.5**: 5 sales, newest 2026-01-01 at $44
+- **CGC 8**: 4 sales, newest 2026-11-15 at $52
+- **BGS 9**: 2 sales, newest 2025-07-07 at $89
+- **CGC 6**: 1 sale, newest 2025-03-26 at $5
 - **CGC 7.5**: 1 sale, newest 2026-10-04 at $49
+- **CGC Authentic**: 1 sale, newest 2025-10-12 at $31
+- **CGC Pristine 10**: 1 sale, newest 2026-04-08 at $1,200
 
 ## 2011 Pokémon Black and White Noble Victories Holo Kyurem #34
 `kyurem-noble-victories-holo-34` · checked 2026-12-20 · https://alt.xyz/itm/a6606eb7-3635-4b57-accd-651a4f93c660/sold, https://alt.xyz/itm/cbe6024f-b153-4ec4-a7fb-8b5a2b02369b/sold
@@ -75338,10 +75349,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-10-06 at $70
 
 ## 2011 Pokémon Call of Legends Flareon #44
-`flareon-call-of-legends-44` · checked 2026-12-20 · https://alt.xyz/itm/9c185568-c7fc-4134-aa4b-777d0e441c8b/sold
+`flareon-call-of-legends-44` · checked 2026-12-20 · https://alt.xyz/itm/9c185568-c7fc-4134-aa4b-777d0e441c8b/sold, https://alt.xyz/itm/7cd68031-e286-442a-9753-d86b987558c6/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-27 at $1,325
-- **PSA 9**: 1 sale, newest 2026-11-10 at $86
+- **PSA 10**: 15 sales, newest 2026-10-27 at $1,325
+- **PSA 9**: 7 sales, newest 2026-11-10 at $86
+- **PSA 8**: 12 sales, newest 2026-12-17 at $32
+- **PSA 7**: 5 sales, newest 2026-12-19 at $22
+- **PSA 5**: 3 sales, newest 2026-11-12 at $31
+- **CGC 9.5**: 1 sale, newest 2026-02-15 at $21
+- **CGC 9**: 6 sales, newest 2026-11-03 at $40
+- **CGC 8.5**: 2 sales, newest 2026-11-08 at $17
+- **CGC 8**: 3 sales, newest 2026-04-19 at $13
+- **CGC Authentic**: 2 sales, newest 2026-08-09 at $10
+- **PSA Authentic**: 1 sale, newest 2026-06-04 at $150
 
 ## 2011 Pokémon Call of Legends German Holo Umbreon #22
 `umbreon-call-of-legends-german-holo-22` · checked 2026-12-20 · https://alt.xyz/itm/d279eae5-d82d-4c7c-9708-6eec48333f0a/sold

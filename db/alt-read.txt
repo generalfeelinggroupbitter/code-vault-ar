@@ -10599,3 +10599,5 @@ zangoose-call-of-legends-reverse-holo-39 | ONEREAD-DONE | 2026-12-20 | replaced 
 snivy-promo-bw06 | ONEREAD-DONE | 2026-12-20 | replaced 7 sales (last 12 months + Alt's span per grade) with 42 from Alt; pop 20 grades
 reshiram-japanese-promo-55 | ONEREAD-DONE | 2026-12-20 | replaced 3 sales (last 12 months + Alt's span per grade) with 26 from Alt; pop 14 grades
 krookodile-holo-65 | ONEREAD-DONE | 2026-12-20 | replaced 7 sales (last 12 months + Alt's span per grade) with 56 from Alt; pop 18 grades
+cobalion-noble-victories-holo-100 | ONEREAD-DONE | 2026-12-20 | replaced 21 sales (last 12 months + Alt's span per grade) with 79 from Alt; pop 31 grades
+flareon-call-of-legends-44 | ONEREAD-DONE | 2026-12-20 | replaced 4 sales (last 12 months + Alt's span per grade) with 57 from Alt; pop 25 grades
