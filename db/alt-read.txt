@@ -10946,3 +10946,5 @@ articuno-ex-japanese-plasma-gale-72 | ONEREAD-DONE | 2026-12-21 | replaced 7 sal
 umbreon-japanese-thunder-knuckle-holo-31 | ONEREAD-DONE | 2026-12-21 | replaced 12 sales (last 12 months + Alt's span per grade) with 76 from Alt; pop 24 grades
 giratina-ex-dragons-exalted-124 | ONEREAD-DONE | 2026-12-21 | replaced 44 sales (last 12 months + Alt's span per grade) with 115 from Alt; pop 35 grades
 deoxys-ex-japanese-spiral-force-1st-edition-53 | ONEREAD-DONE | 2026-12-21 | replaced 19 sales (last 12 months + Alt's span per grade) with 89 from Alt; pop 28 grades
+mew-ex-japanese-dragon-blast-1st-edition-51 | ONEREAD-DONE | 2026-12-21 | replaced 30 sales (last 12 months + Alt's span per grade) with 83 from Alt; pop 32 grades
+dratini-dragon-vault-holo-2 | ONEREAD-DONE | 2026-12-21 | replaced 11 sales (last 12 months + Alt's span per grade) with 82 from Alt; pop 25 grades

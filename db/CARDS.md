@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 417661 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 417785 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -80047,19 +80047,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 10**: 1 sale, newest 2026-12-10 at $1,110
 
 ## 2012 Pokémon Black and White Dragon Blast Japanese 1st Edition Mew Ex #051
-`mew-ex-japanese-dragon-blast-1st-edition-51` · checked 2026-12-20 · https://alt.xyz/itm/1522fb2b-a996-4bd1-bab2-b649a48aeafb/sold
+`mew-ex-japanese-dragon-blast-1st-edition-51` · checked 2026-12-21 · https://alt.xyz/itm/1522fb2b-a996-4bd1-bab2-b649a48aeafb/sold, https://alt.xyz/itm/ea62a923-8c2c-41c9-bc76-902744914fa3/sold
 
-- **PSA 10**: 10 sales, newest 2026-12-09 at $3,061
-- **PSA 9**: 5 sales, newest 2026-11-09 at $1,200
-- **PSA 8**: 2 sales, newest 2026-11-20 at $750
-- **PSA 7**: 3 sales, newest 2026-12-07 at $265
-- **PSA 6**: 1 sale, newest 2026-11-26 at $200
-- **PSA 5**: 4 sales, newest 2026-12-15 at $257
-- **PSA 2**: 1 sale, newest 2026-12-05 at $66
-- **PSA 1**: 1 sale, newest 2026-10-25 at $250
+- **PSA 10**: 16 sales, newest 2026-12-09 at $3,061
+- **PSA 9**: 15 sales, newest 2026-11-09 at $1,200
+- **PSA 8**: 7 sales, newest 2026-11-20 at $750
+- **PSA 7**: 11 sales, newest 2026-12-07 at $265
+- **PSA 6**: 5 sales, newest 2026-11-26 at $200
+- **PSA 5**: 7 sales, newest 2026-12-15 at $257
+- **PSA 4**: 1 sale, newest 2026-04-13 at $161
+- **PSA 3**: 1 sale, newest 2026-07-21 at $136
+- **PSA 2**: 2 sales, newest 2026-12-05 at $66
+- **PSA 1**: 4 sales, newest 2026-10-25 at $250
+- **CGC 10**: 2 sales, newest 2026-02-24 at $1,100
+- **CGC 8**: 3 sales, newest 2026-06-28 at $365
 - **BGS 10**: 1 sale, newest 2026-10-10 at $2,181
-- **BGS 8.5**: 1 sale, newest 2026-10-12 at $795
+- **BGS 9**: 2 sales, newest 2026-08-26 at $1,120
+- **BGS 8.5**: 3 sales, newest 2026-10-12 at $795
 - **CGC 3.5**: 1 sale, newest 2026-11-11 at $180
+- **CGC 6**: 1 sale, newest 2024-10-13 at $60
+- **CGC 7.5**: 1 sale, newest 2025-03-23 at $126
 
 ## 2012 Pokémon Black and White Dragon Blast Japanese 1st Edition Rayquaza #55
 `rayquaza-japanese-dragon-blast-1st-edition-55` · checked 2026-12-21 · https://alt.xyz/itm/de2b36b4-03cc-440d-bb1f-43287f198d75/sold, https://alt.xyz/itm/c01f07e4-6bda-4a07-b33e-947d34707c01/sold
@@ -80155,13 +80162,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 10**: 1 sale, newest 2023-03-25 at $25
 
 ## 2012 Pokémon Black and White Dragon Vault Holo Dratini #2
-`dratini-dragon-vault-holo-2` · checked 2026-12-20 · https://alt.xyz/itm/0d4f1312-08fa-40ff-8cbd-0e550431d520/sold
+`dratini-dragon-vault-holo-2` · checked 2026-12-21 · https://alt.xyz/itm/0d4f1312-08fa-40ff-8cbd-0e550431d520/sold, https://alt.xyz/itm/d280c1dc-97d4-4b7e-9050-ca3d4be45837/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-17 at $5,015
-- **PSA 9**: 5 sales, newest 2026-12-03 at $265
-- **PSA 8**: 2 sales, newest 2026-11-10 at $140
-- **CGC 10**: 1 sale, newest 2026-09-28 at $400
-- **BGS 9**: 1 sale, newest 2026-11-05 at $264
+- **PSA 10**: 16 sales, newest 2026-12-17 at $5,015
+- **PSA 9**: 15 sales, newest 2026-12-03 at $265
+- **PSA 8**: 16 sales, newest 2026-11-10 at $140
+- **PSA 7**: 8 sales, newest 2026-04-15 at $25
+- **PSA 6**: 4 sales, newest 2026-03-28 at $3
+- **PSA 5**: 2 sales, newest 2025-11-12 at $10
+- **CGC 10**: 2 sales, newest 2026-09-28 at $400
+- **CGC 9**: 2 sales, newest 2026-09-08 at $19
+- **CGC 8.5**: 5 sales, newest 2026-12-13 at $11
+- **CGC 7**: 1 sale, newest 2026-07-31 at $17
+- **BGS 9**: 2 sales, newest 2026-11-05 at $264
+- **CGC 6**: 2 sales, newest 2026-12-13 at $17
+- **CGC 6.5**: 3 sales, newest 2026-12-02 at $15
+- **CGC 7.5**: 3 sales, newest 2026-07-01 at $17
+- **SGC 9.5**: 1 sale, newest 2023-04-16 at $13
 
 ## 2012 Pokémon Black and White Dragon Vault Holo Kyurem #21
 `kyurem-dragon-vault-holo-21` · checked 2026-12-20 · https://alt.xyz/itm/0f325898-2c1b-4310-9a63-d87c35d26996/sold
