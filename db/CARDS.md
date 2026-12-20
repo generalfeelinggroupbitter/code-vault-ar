@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 409318 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 409364 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -76470,11 +76470,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-12-02 at $158
 
 ## 2011 Pokémon Call of Legends Promos Lightning Energy #9195
-`lightning-energy-call-of-legends-promo-9195` · checked 2026-12-20 · https://alt.xyz/itm/e8af79d5-6ddd-4918-b499-004bcd9b2c17/sold
+`lightning-energy-call-of-legends-promo-9195` · checked 2026-12-20 · https://alt.xyz/itm/e8af79d5-6ddd-4918-b499-004bcd9b2c17/sold, https://alt.xyz/itm/d110db02-5aed-4252-89ed-67796661bf38/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-30 at $383
-- **PSA 9**: 1 sale, newest 2026-10-01 at $160
-- **PSA 8**: 1 sale, newest 2026-10-31 at $55
+- **PSA 10**: 15 sales, newest 2026-11-30 at $383
+- **PSA 9**: 16 sales, newest 2026-10-01 at $160
+- **PSA 8**: 6 sales, newest 2026-10-31 at $55
+- **PSA 7**: 2 sales, newest 2026-06-23 at $46
+- **CGC 10**: 4 sales, newest 2026-08-28 at $103
+- **CGC 9**: 2 sales, newest 2026-09-20 at $35
+- **CGC 8.5**: 1 sale, newest 2026-05-03 at $104
+- **CGC 7**: 1 sale, newest 2025-07-20 at $36
+- **PSA Authentic**: 1 sale, newest 2025-12-18 at $191
 
 ## 2011 Pokémon Call of Legends Promos Metal Energy #9595
 `metal-energy-call-of-legends-promo-9595` · checked 2026-12-20 · https://alt.xyz/itm/4b84ac2f-27d5-45f2-bd13-4588adf852ad/sold
@@ -77496,10 +77502,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-06 at $720
 
 ## 2011 Pokémon Japanese Black & White Promo Pizza-La Campaign Darumaka #48
-`darumaka-japanese-promo-48` · checked 2026-12-20 · https://alt.xyz/itm/f307b79c-6975-4466-9015-9d07d1db6388/sold
+`darumaka-japanese-promo-48` · checked 2026-12-20 · https://alt.xyz/itm/f307b79c-6975-4466-9015-9d07d1db6388/sold, https://alt.xyz/itm/5ff4017c-f77e-4a97-ac54-4670fb39100c/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-06 at $870
-- **PSA 9**: 1 sale, newest 2026-09-25 at $325
+- **PSA 10**: 3 sales, newest 2026-12-06 at $870
+- **PSA 9**: 4 sales, newest 2026-09-25 at $325
 
 ## 2011 Pokémon Japanese Black & White Promo Pokémon Kids Special Lilligant #62
 `lilligant-japanese-promo-62` · checked 2026-12-20 · https://alt.xyz/itm/49457836-3bea-40ab-a056-f128d97db24a/sold
