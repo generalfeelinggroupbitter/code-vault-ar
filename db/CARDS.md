@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 420182 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 420254 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -79696,11 +79696,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-01-10 at $600
 
 ## 2012 Pokémon Black and White Cold Flare Japanese Holo Terrakion #64
-`terrakion-japanese-cold-flare-holo-64` · checked 2026-12-20 · https://alt.xyz/itm/61864839-67cb-4b29-be62-9061a730f3d6/sold
+`terrakion-japanese-cold-flare-holo-64` · checked 2026-12-21 · https://alt.xyz/itm/61864839-67cb-4b29-be62-9061a730f3d6/sold, https://alt.xyz/itm/1977f788-1a36-40a2-8d59-1619c2fbd5af/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-06 at $2,000
-- **PSA 8**: 1 sale, newest 2026-10-16 at $190
+- **PSA 10**: 13 sales, newest 2026-10-06 at $2,000
+- **PSA 9**: 9 sales, newest 2026-05-02 at $172
+- **PSA 8**: 5 sales, newest 2026-10-16 at $190
+- **PSA 7**: 1 sale, newest 2026-06-21 at $51
+- **PSA 6**: 1 sale, newest 2023-11-23 at $45
 - **CGC 10**: 1 sale, newest 2026-10-08 at $500
+- **CGC Authentic**: 1 sale, newest 2025-09-28 at $36
+- **CGC Pristine 10**: 1 sale, newest 2026-12-10 at $1,920
 
 ## 2012 Pokémon Black and White Dark Explorers Cracked Ice Holo Zoroark #71
 `zoroark-dark-explorers-cracked-ice-holo-71` · checked 2026-12-20 · https://alt.xyz/itm/51ad442f-f5ed-4589-99ef-72d874ca5aba/sold
@@ -82297,13 +82302,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-11-03 at $136
 
 ## 2012 Pokémon Plasma Gale 1st Edition Japanese Lugia Ex #59
-`lugia-ex-japanese-plasma-gale-1st-edition-59` · checked 2026-12-20 · https://alt.xyz/itm/2d4157a1-575e-4e2d-b63c-216086f83998/sold
+`lugia-ex-japanese-plasma-gale-1st-edition-59` · checked 2026-12-21 · https://alt.xyz/itm/2d4157a1-575e-4e2d-b63c-216086f83998/sold, https://alt.xyz/itm/a17cd196-2116-487a-8d7d-4d6394e1883d/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-17 at $630
-- **PSA 9**: 3 sales, newest 2026-11-10 at $250
-- **PSA 8**: 2 sales, newest 2026-12-16 at $113
+- **PSA 10**: 16 sales, newest 2026-12-19 at $560
+- **PSA 9**: 15 sales, newest 2026-11-10 at $250
+- **PSA 8**: 10 sales, newest 2026-12-16 at $113
 - **PSA 7**: 1 sale, newest 2026-11-01 at $99
+- **PSA 6**: 1 sale, newest 2025-04-27 at $29
+- **PSA 1**: 3 sales, newest 2026-02-06 at $29
 - **CGC 10**: 2 sales, newest 2026-11-01 at $389
+- **CGC 9**: 1 sale, newest 2026-05-23 at $75
+- **CGC 8.5**: 1 sale, newest 2026-09-13 at $43
+- **CGC 8**: 2 sales, newest 2024-07-14 at $8
+- **CGC 6**: 1 sale, newest 2026-01-11 at $10
+- **CGC Pristine 10**: 3 sales, newest 2026-11-22 at $511
 
 ## 2012 Pokémon Plasma Gale 1st Edition Japanese Manaphy #20
 `manaphy-japanese-plasma-gale-1st-edition-20` · checked 2026-12-20 · https://alt.xyz/itm/9301d278-db65-4254-ab00-569387d20ce5/sold

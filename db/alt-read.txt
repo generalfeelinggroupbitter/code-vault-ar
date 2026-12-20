@@ -11002,3 +11002,5 @@ umbreon-dark-explorers-reverse-holo-60 | ONEREAD-DONE | 2026-12-21 | replaced 20
 rayquaza-ex-japanese-dragon-blade-53 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 17 from Alt; pop 11 grades
 white-kyurem-ex-japanese-cold-flare-62 | ONEREAD-DONE | 2026-12-21 | replaced 9 sales (last 12 months + Alt's span per grade) with 47 from Alt; pop 15 grades
 altaria-japanese-cold-flare-1st-edition-65 | ONEREAD-DONE | 2026-12-21 | replaced 15 sales (last 12 months + Alt's span per grade) with 44 from Alt; pop 24 grades
+terrakion-japanese-cold-flare-holo-64 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 32 from Alt; pop 12 grades
+lugia-ex-japanese-plasma-gale-1st-edition-59 | ONEREAD-DONE | 2026-12-21 | replaced 13 sales (last 12 months + Alt's span per grade) with 56 from Alt; pop 22 grades
