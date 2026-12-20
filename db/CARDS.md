@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 411722 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 411792 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -74037,10 +74037,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 3 sales, newest 2026-06-21 at $22
 
 ## 2011 Black & White English Black and White Prerelease Promo Staff Darmanitan #25
-`darmanitan-promo-staff-prerelease-25` · checked 2026-12-20 · https://alt.xyz/itm/62469d03-a9c0-4ba3-957c-370269292191/sold
+`darmanitan-promo-staff-prerelease-25` · checked 2026-12-21 · https://alt.xyz/itm/62469d03-a9c0-4ba3-957c-370269292191/sold, https://alt.xyz/itm/b9b1a5f7-1573-4ee2-8a1a-1d43b80562d9/sold
 
-- **PSA 9**: 1 sale, newest 2026-09-27 at $274
-- **PSA 8**: 2 sales, newest 2026-11-27 at $121
+- **PSA 9**: 13 sales, newest 2026-09-27 at $274
+- **PSA 8**: 8 sales, newest 2026-11-27 at $121
+- **PSA 7**: 5 sales, newest 2026-04-26 at $58
+- **PSA 6**: 1 sale, newest 2025-05-04 at $21
+- **PSA 5**: 1 sale, newest 2024-04-21 at $12
+- **CGC 10**: 1 sale, newest 2025-09-28 at $101
+- **CGC 9**: 1 sale, newest 2026-04-19 at $42
+- **CGC 8.5**: 1 sale, newest 2025-09-28 at $42
 
 ## 2011 Black & White Promos Japanese 15th Anniversary Premium Set Reshiram #55
 `reshiram-japanese-promo-55` · checked 2026-12-20 · https://alt.xyz/itm/c3d2c79f-5541-4055-8ee0-ada03783e53b/sold, https://alt.xyz/itm/436272e3-6239-4759-a2c1-220cdf591ec7/sold
@@ -77731,11 +77737,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 3 sales, newest 2026-11-01 at $86
 
 ## 2011 Pokémon Japanese Black & White 1st Edition Red Collection Hydreigon #52
-`hydreigon-japanese-1st-edition-52` · checked 2026-12-20 · https://alt.xyz/itm/1bbf7255-6561-48ef-b260-f8f9e511a5b2/sold
+`hydreigon-japanese-1st-edition-52` · checked 2026-12-21 · https://alt.xyz/itm/1bbf7255-6561-48ef-b260-f8f9e511a5b2/sold, https://alt.xyz/itm/d0f09356-7b42-4d10-a584-ad42256c08e4/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-21 at $265
-- **PSA 9**: 2 sales, newest 2026-10-26 at $60
-- **CGC 10**: 1 sale, newest 2026-10-19 at $65
+- **PSA 10**: 16 sales, newest 2026-10-21 at $265
+- **PSA 9**: 11 sales, newest 2026-10-26 at $60
+- **PSA 8**: 5 sales, newest 2026-09-29 at $40
+- **PSA 7**: 1 sale, newest 2025-08-07 at $27
+- **CGC 10**: 4 sales, newest 2026-10-19 at $65
+- **CGC 9**: 1 sale, newest 2025-11-13 at $15
+- **CGC 8.5**: 1 sale, newest 2025-02-09 at $12
+- **CGC 8**: 1 sale, newest 2026-08-09 at $10
+- **CGC 7**: 1 sale, newest 2026-10-18 at $8
+- **BGS 10**: 2 sales, newest 2026-08-09 at $186
+- **CGC 7.5**: 1 sale, newest 2025-02-16 at $8
+- **CGC Pristine 10**: 2 sales, newest 2026-05-21 at $43
 
 ## 2011 Pokémon Japanese Black & White Hail Blizzard 1st Edition Arcanine #10
 `arcanine-japanese-hail-blizzard-1st-edition-10` · checked 2026-12-21 · https://alt.xyz/itm/9bc59310-02cd-4d81-bb4d-edcee577b9a9/sold, https://alt.xyz/itm/72b4de66-76cb-418d-b3c5-0382b7b8a22b/sold

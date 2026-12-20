@@ -10793,3 +10793,5 @@ entei-ex-japanese-dark-rush-1st-edition-holo-9 | ONEREAD-DONE | 2026-12-21 | rep
 emboar-reverse-holo-20 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 13 from Alt; pop 12 grades
 palkia-call-of-legends-reverse-holo-19 | ONEREAD-DONE | 2026-12-21 | replaced 6 sales (last 12 months + Alt's span per grade) with 38 from Alt; pop 18 grades
 tropical-beach-star-italian-promo-bw50 | ONEREAD-DONE | 2026-12-21 | replaced 4 sales (last 12 months + Alt's span per grade) with 15 from Alt; pop 11 grades
+darmanitan-promo-staff-prerelease-25 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 31 from Alt; pop 14 grades
+hydreigon-japanese-1st-edition-52 | ONEREAD-DONE | 2026-12-21 | replaced 4 sales (last 12 months + Alt's span per grade) with 46 from Alt; pop 18 grades
