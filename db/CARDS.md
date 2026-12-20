@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 410673 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 410717 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -75746,10 +75746,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 1 sale, newest 2025-07-05 at $404
 
 ## 2011 Pokémon Bw Battle Gift Set: Thundurus Vs Tornadus Thundurus Half Deck Japanese Thundurus #006
-`thundurus-japanese-battle-gift-set-vs-tornadus-half-deck-6` · checked 2026-12-20 · https://alt.xyz/itm/78604867-360c-44f6-9c68-d314bc95d3fc/sold
+`thundurus-japanese-battle-gift-set-vs-tornadus-half-deck-6` · checked 2026-12-20 · https://alt.xyz/itm/78604867-360c-44f6-9c68-d314bc95d3fc/sold, https://alt.xyz/itm/6cc6b506-ea0e-4e9b-a749-5dda560bde65/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-15 at $295
-- **PSA 9**: 1 sale, newest 2026-11-01 at $62
+- **PSA 10**: 3 sales, newest 2026-10-15 at $295
+- **PSA 9**: 2 sales, newest 2026-11-01 at $62
 
 ## 2011 Pokémon Bw Beginning Set Plus Oshawott Half Deck Japanese Lillipup #026
 `lillipup-japanese-beginning-set-plus-oshawott-half-deck-26` · checked 2026-12-20 · https://alt.xyz/itm/6da7a03e-1abc-4ed0-8937-454b23540372/sold
@@ -77883,10 +77883,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 4**: 1 sale, newest 2026-11-01 at $62
 
 ## 2011 Pokémon Psycho Drive Japanese 1st Edition Holo Articuno #14
-`articuno-japanese-psycho-drive-1st-edition-holo-14` · checked 2026-12-20 · https://alt.xyz/itm/56033115-f4a6-4921-a8e4-6f949aeddcef/sold
+`articuno-japanese-psycho-drive-1st-edition-holo-14` · checked 2026-12-20 · https://alt.xyz/itm/56033115-f4a6-4921-a8e4-6f949aeddcef/sold, https://alt.xyz/itm/57124107-2bd8-40e8-84d8-1fe3bcfbf188/sold
 
-- **PSA 10**: 8 sales, newest 2026-10-26 at $400
-- **PSA 9**: 2 sales, newest 2026-12-18 at $57
+- **PSA 10**: 16 sales, newest 2026-10-26 at $400
+- **PSA 9**: 14 sales, newest 2026-12-18 at $57
+- **PSA 8**: 3 sales, newest 2026-06-22 at $45
+- **PSA 6**: 2 sales, newest 2026-06-21 at $23
+- **PSA 4**: 1 sale, newest 2026-08-28 at $32
+- **CGC 10**: 1 sale, newest 2025-10-01 at $16
+- **CGC 9**: 5 sales, newest 2025-07-06 at $11
+- **CGC 8**: 2 sales, newest 2026-10-25 at $12
+- **CGC 5.5**: 2 sales, newest 2026-11-13 at $17
+- **CGC 7.5**: 1 sale, newest 2024-04-21 at $12
+- **CGC Pristine 10**: 5 sales, newest 2026-01-03 at $30
 
 ## 2011 Pokémon Psycho Drive Japanese 1st Edition Hydreigon #57
 `hydreigon-japanese-psycho-drive-1st-edition-57` · checked 2026-12-20 · https://alt.xyz/itm/1919ab1a-2eb5-4f2d-8f31-207066768618/sold, https://alt.xyz/itm/8a0549c8-1d94-4e1f-9915-fbcbfad3a555/sold
