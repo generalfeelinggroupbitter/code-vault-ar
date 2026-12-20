@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 421290 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 421311 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -78979,10 +78979,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-11-05 at $75
 
 ## 2012 Plasma Gale - Bw7 Japanese Skyla #76
-`skyla-japanese-plasma-gale-bw7-76` · checked 2026-12-20 · https://alt.xyz/itm/c8858baa-2995-4b17-b692-6d77467e84a2/sold
+`skyla-japanese-plasma-gale-bw7-76` · checked 2026-12-21 · https://alt.xyz/itm/c8858baa-2995-4b17-b692-6d77467e84a2/sold, https://alt.xyz/itm/328fb447-5cbc-4941-8d68-c6724f5b8e29/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-06 at $1,283
-- **PSA 5**: 1 sale, newest 2026-12-12 at $158
+- **PSA 10**: 10 sales, newest 2026-12-06 at $1,283
+- **PSA 7**: 3 sales, newest 2026-01-04 at $223
+- **PSA 6**: 3 sales, newest 2026-05-03 at $91
+- **PSA 5**: 2 sales, newest 2026-12-12 at $158
+- **BGS 9.5**: 2 sales, newest 2021-10-28 at $400
+- **CGC 4**: 1 sale, newest 2025-03-23 at $45
+- **CGC 5.5**: 2 sales, newest 2026-01-17 at $180
 
 ## 2012 Plasma Gale - Bw7 Japanese Snorlax #55
 `snorlax-japanese-plasma-gale-bw7-55` · checked 2026-12-21 · https://alt.xyz/itm/c895c795-7dd4-4356-9344-5b7d2e725df5/sold, https://alt.xyz/itm/23908785-3b9c-4e16-90dc-18ec1515a005/sold
