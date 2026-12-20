@@ -10813,3 +10813,5 @@ luxio-japanese-promo-103 | ONEREAD-DONE | 2026-12-21 | replaced 5 sales (last 12
 kyogre-ex-japanese-psycho-drive-1st-edition-15 | ONEREAD-DONE | 2026-12-21 | replaced 8 sales (last 12 months + Alt's span per grade) with 40 from Alt; pop 20 grades
 celebi-german-triumphant-92 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 12 from Alt; pop 18 grades
 moltres-japanese-psycho-drive-9 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 19 from Alt; pop 3 grades
+landorus-japanese-promo-47 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 11 from Alt; pop 5 grades
+tepig-star-promo-holo-bw02 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 29 from Alt; pop 17 grades

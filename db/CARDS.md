@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 412187 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 412223 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -74152,9 +74152,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 2 sales, newest 2025-04-06 at $8
 
 ## 2011 Black & White Promos Japanese Red Collection Booster Box Purchase Landorus #47
-`landorus-japanese-promo-47` · checked 2026-12-20 · https://alt.xyz/itm/6c10216d-c936-49d2-a2f9-1b0bad6bd0e0/sold
+`landorus-japanese-promo-47` · checked 2026-12-21 · https://alt.xyz/itm/6c10216d-c936-49d2-a2f9-1b0bad6bd0e0/sold, https://alt.xyz/itm/3079fdf2-3ffc-4dfb-a9e3-23f5efe21833/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-19 at $208
+- **PSA 10**: 8 sales, newest 2026-12-19 at $208
+- **PSA 9**: 2 sales, newest 2026-07-21 at $40
+- **CGC 10**: 1 sale, newest 2026-01-09 at $33
 
 ## 2011 Black & White Promos Japanese Special Trunk Set Holo Reshiram #51
 `reshiram-japanese-promo-holo-51` · checked 2026-12-20 · https://alt.xyz/itm/90e81c79-12c5-49dc-a0bb-071445acbf0b/sold, https://alt.xyz/itm/e49d554e-1255-4c25-aaff-ea51eb211931/sold
@@ -74842,9 +74844,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2024-06-30 at $90
 
 ## 2011 Pokémon Black and White Black Star Promos Holo Tepig #BW02
-`tepig-star-promo-holo-bw02` · checked 2026-12-20 · https://alt.xyz/itm/3eeb7a9f-a23c-4bbf-8320-cb9cf9c9a9eb/sold
+`tepig-star-promo-holo-bw02` · checked 2026-12-21 · https://alt.xyz/itm/3eeb7a9f-a23c-4bbf-8320-cb9cf9c9a9eb/sold, https://alt.xyz/itm/ec158dcd-d4a1-4ca9-af1b-c7b7c24b39ae/sold
 
-- **PSA 8**: 2 sales, newest 2026-12-01 at $200
+- **PSA 10**: 1 sale, newest 2024-01-19 at $100
+- **PSA 9**: 11 sales, newest 2026-09-21 at $250
+- **PSA 8**: 5 sales, newest 2026-12-01 at $200
+- **PSA 7**: 2 sales, newest 2025-02-01 at $8
+- **PSA 6**: 2 sales, newest 2026-11-20 at $24
+- **CGC 9**: 1 sale, newest 2026-03-15 at $10
+- **CGC 8.5**: 3 sales, newest 2026-09-24 at $15
+- **CGC 8**: 1 sale, newest 2025-03-14 at $12
+- **CGC 7**: 3 sales, newest 2026-12-11 at $13
 
 ## 2011 Pokémon Black and White Black Star Promos Holo Zoroark #BW19
 `zoroark-star-promo-holo-bw19` · checked 2026-12-20 · https://alt.xyz/itm/cdceff6c-1063-4da9-ba3b-138f208115a7/sold, https://alt.xyz/itm/098c8201-f047-4c62-962a-a843e1adcec9/sold
