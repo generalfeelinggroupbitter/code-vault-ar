@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 418649 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 418708 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -79036,11 +79036,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 2 sales, newest 2026-12-18 at $370
 
 ## 2012 Pokémon Black & White Dragon Vault Crosshatch-2013 Spring Regional Championships Shelgon #7
-`shelgon-dragon-vault-7` · checked 2026-12-20 · https://alt.xyz/itm/9dc4614c-49b3-4f37-ae02-5d5b907da815/sold, https://alt.xyz/itm/a95d3674-873a-431f-9894-d6de64296f9d/sold
+`shelgon-dragon-vault-7` · checked 2026-12-21 · https://alt.xyz/itm/9dc4614c-49b3-4f37-ae02-5d5b907da815/sold, https://alt.xyz/itm/a95d3674-873a-431f-9894-d6de64296f9d/sold, https://alt.xyz/itm/5940b594-b767-4914-8180-2491f8578fc3/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-01 at $4,000
-- **CGC 10**: 1 sale, newest 2026-10-16 at $135
-- **CGC 8.5**: 1 sale, newest 2026-11-29 at $80
+- **CGC 9**: 1 sale, newest 2026-12-17 at $31
+- **CGC 8.5**: 2 sales, newest 2026-10-21 at $14
+- **CGC 7.5**: 1 sale, newest 2025-10-16 at $6
+- **CGC Authentic**: 4 sales, newest 2026-11-03 at $5
 
 ## 2012 Pokémon Black & White Dragon Vault Dragonair #3
 `dragonair-dragon-vault-3` · checked 2026-12-21 · https://alt.xyz/itm/a104cc40-046c-48c4-93a0-b210a00832b0/sold, https://alt.xyz/itm/9081de11-7d0a-4b27-b093-d4673860b72c/sold
@@ -82103,13 +82104,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6**: 2 sales, newest 2026-11-11 at $61
 
 ## 2012 Pokémon Plasma Gale Japanese 1st Edition Articuno #072
-`articuno-japanese-plasma-gale-1st-edition-72` · checked 2026-12-20 · https://alt.xyz/itm/b89d947b-ccda-4f0f-855c-14bb2d2ee823/sold
+`articuno-japanese-plasma-gale-1st-edition-72` · checked 2026-12-21 · https://alt.xyz/itm/b89d947b-ccda-4f0f-855c-14bb2d2ee823/sold, https://alt.xyz/itm/8d8ae5b3-69f2-4422-9a05-6e106e270267/sold
 
-- **PSA 10**: 6 sales, newest 2026-10-28 at $3,938
-- **PSA 9**: 3 sales, newest 2026-11-29 at $588
-- **PSA 8**: 3 sales, newest 2026-12-12 at $390
-- **PSA 7**: 3 sales, newest 2026-11-06 at $250
-- **PSA 1**: 2 sales, newest 2026-11-30 at $130
+- **PSA 10**: 16 sales, newest 2026-10-28 at $3,938
+- **PSA 9**: 16 sales, newest 2026-11-29 at $588
+- **PSA 8**: 13 sales, newest 2026-12-12 at $390
+- **PSA 7**: 7 sales, newest 2026-11-06 at $250
+- **PSA 6**: 2 sales, newest 2026-02-13 at $95
+- **PSA 5**: 1 sale, newest 2026-09-13 at $150
+- **PSA 3**: 2 sales, newest 2025-05-22 at $53
+- **PSA 1**: 5 sales, newest 2026-11-30 at $130
+- **CGC 10**: 2 sales, newest 2026-03-26 at $795
+- **CGC 9.5**: 1 sale, newest 2024-08-25 at $103
+- **CGC 8.5**: 1 sale, newest 2025-07-22 at $100
+- **CGC 8**: 1 sale, newest 2026-09-06 at $150
+- **BGS 9.5**: 1 sale, newest 2024-06-23 at $89
+- **CGC Pristine 10**: 3 sales, newest 2026-08-06 at $1,325
 
 ## 2012 Pokémon Plasma Gale Japanese 1st Edition Blastoise #78
 `blastoise-japanese-plasma-gale-1st-edition-78` · checked 2026-12-20 · https://alt.xyz/itm/81f4d76a-9c51-4832-88bc-a5d1448de44d/sold
