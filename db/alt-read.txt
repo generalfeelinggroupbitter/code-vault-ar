@@ -11100,3 +11100,5 @@ espeon-dark-explorers-promo-48108 | ONEREAD-DONE | 2026-12-21 | replaced 4 sales
 dratini-dragon-vault-1 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 56 from Alt; pop 22 grades
 cobalion-ex-japanese-plasma-gale-1st-edition-73 | ONEREAD-DONE | 2026-12-21 | replaced 4 sales (last 12 months + Alt's span per grade) with 42 from Alt; pop 18 grades
 hoohex-holo-r-japanese-dragon-blade-1st-edition-holo-9 | ONEREAD-DONE | 2026-12-21 | replaced 8 sales (last 12 months + Alt's span per grade) with 35 from Alt; pop 8 grades
+espeon-dark-explorers-reverse-holo-48 | ONEREAD-DONE | 2026-12-21 | replaced 5 sales (last 12 months + Alt's span per grade) with 23 from Alt; pop 17 grades
+flygon-japanese-promo-157 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 33 from Alt; pop 12 grades

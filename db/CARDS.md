@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 423547 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 423596 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -78598,10 +78598,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 2 sales, newest 2026-06-22 at $3,252
 
 ## 2012 Black & White Promos Japanese Freeze Bolt Cold Flare Booster Box Purchase Flygon #157
-`flygon-japanese-promo-157` · checked 2026-12-20 · https://alt.xyz/itm/93f5e8e2-77e1-472d-b339-98bc975ffb06/sold
+`flygon-japanese-promo-157` · checked 2026-12-21 · https://alt.xyz/itm/93f5e8e2-77e1-472d-b339-98bc975ffb06/sold, https://alt.xyz/itm/63662052-3089-4c29-aee3-a078ff1e38cb/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-05 at $600
-- **PSA 9**: 1 sale, newest 2026-11-05 at $140
+- **PSA 10**: 16 sales, newest 2026-12-20 at $608
+- **PSA 9**: 9 sales, newest 2026-11-05 at $140
+- **PSA 8**: 2 sales, newest 2025-07-17 at $22
+- **PSA 7**: 2 sales, newest 2026-09-27 at $26
+- **CGC 10**: 3 sales, newest 2026-09-08 at $100
+- **CGC Pristine 10**: 1 sale, newest 2026-09-06 at $312
 
 ## 2012 Black & White Promos Japanese March 2012 Gym Challenge Pack Bulbasaur #124
 `bulbasaur-japanese-promo-124` · checked 2026-12-20 · https://alt.xyz/itm/d5cde846-2ab7-4aca-898b-d51b0818b967/sold
@@ -80249,12 +80253,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 1 sale, newest 2026-10-01 at $80
 
 ## 2012 Pokémon Black and White Dark Explorers Reverse Holo Espeon #48
-`espeon-dark-explorers-reverse-holo-48` · checked 2026-12-20 · https://alt.xyz/itm/7aa22bfa-f228-4380-bc7c-c515fc3a8a46/sold
+`espeon-dark-explorers-reverse-holo-48` · checked 2026-12-21 · https://alt.xyz/itm/7aa22bfa-f228-4380-bc7c-c515fc3a8a46/sold, https://alt.xyz/itm/188786fa-0a66-4817-8677-e7f9970654bd/sold
 
-- **PSA 9**: 2 sales, newest 2026-10-04 at $408
-- **PSA 8**: 1 sale, newest 2026-09-27 at $305
+- **PSA 9**: 13 sales, newest 2026-10-04 at $408
+- **PSA 8**: 2 sales, newest 2026-09-27 at $305
+- **PSA 7**: 4 sales, newest 2026-05-16 at $65
+- **CGC 9**: 1 sale, newest 2026-05-01 at $82
 - **CGC 8.5**: 1 sale, newest 2026-10-25 at $250
 - **BGS 9**: 1 sale, newest 2026-10-19 at $191
+- **CGC 6**: 1 sale, newest 2026-07-23 at $27
 
 ## 2012 Pokémon Black and White Dark Explorers Reverse Holo Flareon #12
 `flareon-dark-explorers-reverse-holo-12` · checked 2026-12-20 · https://alt.xyz/itm/934979b2-ccdb-4978-96c9-9a0b1671168f/sold
