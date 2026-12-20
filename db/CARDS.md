@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 407873 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 407966 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -74899,11 +74899,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-02-22 at $326
 
 ## 2011 Pokémon Black and White Holo Klinklang #76
-`klinklang-holo-76` · checked 2026-12-20 · https://alt.xyz/itm/27e6b3dd-5535-422c-89a2-06729a8717e3/sold
+`klinklang-holo-76` · checked 2026-12-20 · https://alt.xyz/itm/27e6b3dd-5535-422c-89a2-06729a8717e3/sold, https://alt.xyz/itm/8612134a-a68f-49fb-94ed-03083f4b001b/sold
 
 - **PSA 10**: 1 sale, newest 2026-11-29 at $2,190
-- **PSA 9**: 3 sales, newest 2026-11-29 at $228
-- **PSA 8**: 2 sales, newest 2026-11-22 at $98
+- **PSA 9**: 11 sales, newest 2026-11-29 at $228
+- **PSA 8**: 14 sales, newest 2026-11-22 at $98
+- **PSA 7**: 1 sale, newest 2022-08-22 at $8
+- **PSA 6**: 1 sale, newest 2023-07-30 at $15
+- **CGC 9**: 1 sale, newest 2026-02-08 at $7
+- **CGC 8**: 2 sales, newest 2026-12-15 at $5
+- **BGS 9.5**: 1 sale, newest 2021-04-16 at $75
+- **CGC 6.5**: 2 sales, newest 2025-09-28 at $7
+- **CGC Authentic**: 1 sale, newest 2025-08-24 at $6
 
 ## 2011 Pokémon Black and White Holo Krookodile #65
 `krookodile-holo-65` · checked 2026-12-20 · https://alt.xyz/itm/43741d76-f858-45db-ace4-70b715acd046/sold, https://alt.xyz/itm/c44ce931-ad95-4fd8-b6fe-81985b57fe01/sold
@@ -76348,11 +76355,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 7 sales, newest 2026-11-22 at $750
 
 ## 2011 Pokémon Call of Legends Promos Water Energy #9095
-`water-energy-call-of-legends-promo-9095` · checked 2026-12-20 · https://alt.xyz/itm/a439d0e0-5b51-4853-8376-4cf7f3bf077d/sold
+`water-energy-call-of-legends-promo-9095` · checked 2026-12-20 · https://alt.xyz/itm/a439d0e0-5b51-4853-8376-4cf7f3bf077d/sold, https://alt.xyz/itm/24bd2931-40c9-4eaa-8991-d2a4e40443e4/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-22 at $763
-- **PSA 9**: 2 sales, newest 2026-10-25 at $128
-- **PSA 8**: 2 sales, newest 2026-12-17 at $91
+- **PSA 10**: 15 sales, newest 2026-11-22 at $763
+- **PSA 9**: 15 sales, newest 2026-10-25 at $128
+- **PSA 8**: 16 sales, newest 2026-12-17 at $91
+- **PSA 7**: 6 sales, newest 2026-08-21 at $123
+- **PSA 5**: 1 sale, newest 2025-10-12 at $15
+- **CGC 10**: 1 sale, newest 2026-07-15 at $185
+- **CGC 9.5**: 4 sales, newest 2026-02-19 at $85
+- **CGC 9**: 1 sale, newest 2025-12-30 at $80
+- **CGC 8.5**: 2 sales, newest 2026-03-10 at $51
+- **CGC 8**: 5 sales, newest 2025-09-06 at $50
+- **BGS 9.5**: 1 sale, newest 2026-02-18 at $132
+- **CGC 6**: 1 sale, newest 2026-09-13 at $32
+- **CGC 6.5**: 2 sales, newest 2026-09-13 at $32
+- **CGC 7.5**: 1 sale, newest 2025-09-11 at $70
+- **CGC Pristine 10**: 1 sale, newest 2025-11-16 at $312
 
 ## 2011 Pokémon Call of Legends Retort Theme Deck Cracked Ice Holo Lucario #14
 `lucario-call-of-legends-cracked-ice-holo-14` · checked 2026-12-20 · https://alt.xyz/itm/490bb914-bd60-4a83-bd70-9545d4164667/sold

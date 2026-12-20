@@ -10652,3 +10652,5 @@ deoxys-call-of-legends-holo-sl1 | ONEREAD-DONE | 2026-12-20 | replaced 77 sales 
 gyarados-call-of-legends-holo-7 | MACHINE-FAIL | 2026-12-20 | no exact match in Alt search; Alt showed: 2011 Pokemon Call of Legends Reverse Holo Gyarados #7
 terrakion-japanese-promo-38 | ONEREAD-DONE | 2026-12-20 | replaced 8 sales (last 12 months + Alt's span per grade) with 31 from Alt; pop 13 grades
 regigigas-ex-japanese-hail-blizzard-1st-edition-55 | ONEREAD-DONE | 2026-12-20 | replaced 5 sales (last 12 months + Alt's span per grade) with 50 from Alt; pop 22 grades
+klinklang-holo-76 | ONEREAD-DONE | 2026-12-20 | replaced 6 sales (last 12 months + Alt's span per grade) with 35 from Alt; pop 17 grades
+water-energy-call-of-legends-promo-9095 | ONEREAD-DONE | 2026-12-20 | replaced 8 sales (last 12 months + Alt's span per grade) with 72 from Alt; pop 22 grades
