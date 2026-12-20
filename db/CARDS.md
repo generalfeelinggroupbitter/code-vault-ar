@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 406544 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 406592 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -75224,12 +75224,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1**: 1 sale, newest 2026-12-02 at $150
 
 ## 2011 Pokémon Black and White Psycho Drive Japanese Mewtwo Ex #55
-`mewtwo-ex-japanese-psycho-drive-55` · checked 2026-12-20 · https://alt.xyz/itm/04358669-e100-48ef-97fa-fdc873889e78/sold
+`mewtwo-ex-japanese-psycho-drive-55` · checked 2026-12-20 · https://alt.xyz/itm/04358669-e100-48ef-97fa-fdc873889e78/sold, https://alt.xyz/itm/78caf323-fed1-4a6c-bf61-c93d19780068/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-10 at $5,280
-- **PSA 9**: 3 sales, newest 2026-11-08 at $958
-- **PSA 7**: 1 sale, newest 2026-12-19 at $303
-- **PSA 5**: 3 sales, newest 2026-11-20 at $94
+- **PSA 10**: 7 sales, newest 2026-12-10 at $5,280
+- **PSA 9**: 10 sales, newest 2026-11-08 at $958
+- **PSA 8**: 4 sales, newest 2026-08-30 at $240
+- **PSA 7**: 3 sales, newest 2026-12-19 at $303
+- **PSA 5**: 4 sales, newest 2026-11-20 at $94
+- **CGC 9**: 1 sale, newest 2026-09-06 at $324
+- **CGC Authentic**: 1 sale, newest 2025-08-04 at $49
 
 ## 2011 Pokémon Black and White Red Collection Japanese 1st Edition Cobalion #69
 `cobalion-japanese-red-collection-1st-edition-69` · checked 2026-12-20 · https://alt.xyz/itm/8020fcb7-e8d9-40f9-8fff-47e35839d873/sold
@@ -76464,10 +76467,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-10-31 at $300
 
 ## 2011 Pokémon Call of Legends Reverse Holo Magmortar #16
-`magmortar-call-of-legends-reverse-holo-16` · checked 2026-12-20 · https://alt.xyz/itm/5303f7fc-de40-403b-8703-63da235a1649/sold
+`magmortar-call-of-legends-reverse-holo-16` · checked 2026-12-20 · https://alt.xyz/itm/5303f7fc-de40-403b-8703-63da235a1649/sold, https://alt.xyz/itm/87b8ba8b-82e2-4d66-a4a0-2a352bebd52a/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-03 at $5,156
-- **PSA 9**: 1 sale, newest 2026-11-29 at $150
+- **PSA 10**: 10 sales, newest 2026-12-03 at $5,156
+- **PSA 9**: 10 sales, newest 2026-11-29 at $150
+- **PSA 8**: 1 sale, newest 2025-09-14 at $8
+- **PSA 6**: 1 sale, newest 2026-10-22 at $12
+- **PSA 5**: 1 sale, newest 2022-09-13 at $9
+- **CGC 9**: 2 sales, newest 2026-05-23 at $30
+- **CGC 8.5**: 2 sales, newest 2026-05-23 at $41
+- **CGC 8**: 1 sale, newest 2026-10-04 at $25
 
 ## 2011 Pokémon Call of Legends Reverse Holo Meganium #27
 `meganium-call-of-legends-reverse-holo-27` · checked 2026-12-20 · https://alt.xyz/itm/c7dc9b13-a0c7-4e06-bbe9-bfde224e7e61/sold

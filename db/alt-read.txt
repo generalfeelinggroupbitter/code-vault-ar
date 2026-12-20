@@ -10613,3 +10613,5 @@ donphan-call-of-legends-reverse-holo-42 | ONEREAD-DONE | 2026-12-20 | replaced 5
 rayquaza-call-of-legends-shiny-german-sl10 | ONEREAD-DONE | 2026-12-20 | replaced 2 sales (last 12 months + Alt's span per grade) with 7 from Alt; pop 18 grades
 thundurus-emerging-powers-holo-97 | ONEREAD-DONE | 2026-12-20 | replaced 41 sales (last 12 months + Alt's span per grade) with 115 from Alt; pop 32 grades
 zoroark-holo-71 | ONEREAD-DONE | 2026-12-20 | replaced 18 sales (last 12 months + Alt's span per grade) with 37 from Alt; pop 23 grades
+mewtwo-ex-japanese-psycho-drive-55 | ONEREAD-DONE | 2026-12-20 | replaced 8 sales (last 12 months + Alt's span per grade) with 30 from Alt; pop 15 grades
+magmortar-call-of-legends-reverse-holo-16 | ONEREAD-DONE | 2026-12-20 | replaced 2 sales (last 12 months + Alt's span per grade) with 28 from Alt; pop 13 grades
