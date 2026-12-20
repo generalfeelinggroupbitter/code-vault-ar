@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 422521 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 422585 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -78774,12 +78774,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-11-21 at $83
 
 ## 2012 Cold Flare - Bw6 (Orange) Japanese 1st Edition Super Rare Keldeo #61
-`keldeo-japanese-cold-flare-bw6-orange-1st-edition-61` · checked 2026-12-20 · https://alt.xyz/itm/1301c7c5-e19c-4889-97be-be6e2e2c29a2/sold
+`keldeo-japanese-cold-flare-bw6-orange-1st-edition-61` · checked 2026-12-21 · https://alt.xyz/itm/1301c7c5-e19c-4889-97be-be6e2e2c29a2/sold, https://alt.xyz/itm/369f0590-8372-494a-8244-b366b12eeb07/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-06 at $492
-- **PSA 9**: 1 sale, newest 2026-11-29 at $120
+- **PSA 10**: 15 sales, newest 2026-12-06 at $492
+- **PSA 9**: 16 sales, newest 2026-11-29 at $120
+- **PSA 8**: 8 sales, newest 2026-05-01 at $74
+- **PSA 7**: 1 sale, newest 2026-05-12 at $70
+- **PSA 6**: 2 sales, newest 2026-07-11 at $60
 - **PSA 4**: 1 sale, newest 2026-10-13 at $54
 - **PSA 1**: 1 sale, newest 2026-10-02 at $60
+- **CGC 10**: 1 sale, newest 2025-08-08 at $99
+- **CGC 8**: 2 sales, newest 2026-06-18 at $50
+- **CGC 7.5**: 1 sale, newest 2026-11-10 at $35
 
 ## 2012 Cold Flare - Bw6 (Orange) Japanese Holo Ditto #42
 `ditto-japanese-cold-flare-bw6-orange-holo-42` · checked 2026-12-20 · https://alt.xyz/itm/c2464742-8c9a-47d4-98cf-e2c3a7135bad/sold
@@ -82440,12 +82446,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 3.5**: 1 sale, newest 2025-03-23 at $19
 
 ## 2012 Pokémon Japanese Black & White Promo Gym Challenge Charmander #165
-`charmander-japanese-promo-165` · checked 2026-12-20 · https://alt.xyz/itm/5ec7dc76-12a0-49d8-b000-bc66b0b7e8f1/sold
+`charmander-japanese-promo-165` · checked 2026-12-21 · https://alt.xyz/itm/5ec7dc76-12a0-49d8-b000-bc66b0b7e8f1/sold, https://alt.xyz/itm/55347526-3de8-4954-b919-3963d0cc1273/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-06 at $900
-- **PSA 9**: 2 sales, newest 2026-10-18 at $100
-- **PSA 8**: 1 sale, newest 2026-10-09 at $75
-- **CGC 9**: 1 sale, newest 2026-10-27 at $59
+- **PSA 10**: 15 sales, newest 2026-12-06 at $900
+- **PSA 9**: 7 sales, newest 2026-10-18 at $100
+- **PSA 8**: 4 sales, newest 2026-10-09 at $75
+- **CGC 10**: 1 sale, newest 2025-06-08 at $30
+- **CGC 9**: 3 sales, newest 2026-10-27 at $59
+- **CGC Pristine 10**: 1 sale, newest 2026-07-11 at $291
 
 ## 2012 Pokémon Japanese Black & White Promo Jolteon #186
 `jolteon-japanese-promo-186` · checked 2026-12-21 · https://alt.xyz/itm/4e736864-9b5a-4858-861d-74938d541f9a/sold, https://alt.xyz/itm/6c4a107e-3a01-461b-a415-b33b5adf3e92/sold
