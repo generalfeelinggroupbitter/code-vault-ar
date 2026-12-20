@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 418931 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 418997 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -80608,10 +80608,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-11-26 at $50
 
 ## 2012 Pokémon Black and White Next Destinies Holo Vanilluxe #33
-`vanilluxe-next-destinies-holo-33` · checked 2026-12-20 · https://alt.xyz/itm/22dee444-a469-4383-a16d-9b4bd8c4e2af/sold
+`vanilluxe-next-destinies-holo-33` · checked 2026-12-21 · https://alt.xyz/itm/22dee444-a469-4383-a16d-9b4bd8c4e2af/sold, https://alt.xyz/itm/c6b9b664-f7df-490d-a6c1-0bfc8e14274e/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-01 at $3,600
-- **PSA 9**: 1 sale, newest 2026-12-06 at $162
+- **PSA 10**: 4 sales, newest 2026-11-01 at $3,600
+- **PSA 9**: 12 sales, newest 2026-12-06 at $162
+- **PSA 8**: 6 sales, newest 2026-10-18 at $20
+- **PSA 7**: 2 sales, newest 2026-11-08 at $15
+- **CGC 9.5**: 1 sale, newest 2026-09-27 at $7
+- **CGC 9**: 1 sale, newest 2026-05-31 at $17
+- **CGC 4.5**: 1 sale, newest 2026-01-04 at $7
 
 ## 2012 Pokémon Black and White Next Destinies Holo Zoroark Gx #102
 `zoroark-gx-next-destinies-holo-102` · checked 2026-12-20 · https://alt.xyz/itm/dfda39b7-e2ea-47dd-a1a9-784ba09df493/sold
@@ -81305,13 +81310,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1**: 2 sales, newest 2026-12-10 at $140
 
 ## 2012 Pokémon Black and White Thunder Knuckle Japanese 1st Edition Latias Ex #53
-`latias-ex-japanese-thunder-knuckle-1st-edition-53` · checked 2026-12-20 · https://alt.xyz/itm/0f9247f4-e031-4268-9751-2dc6891bde18/sold
+`latias-ex-japanese-thunder-knuckle-1st-edition-53` · checked 2026-12-21 · https://alt.xyz/itm/0f9247f4-e031-4268-9751-2dc6891bde18/sold, https://alt.xyz/itm/27737e17-0ae6-4b1b-8b21-bbc8d0e96b48/sold
 
-- **PSA 10**: 12 sales, newest 2026-11-25 at $2,051
-- **PSA 9**: 8 sales, newest 2026-12-04 at $622
-- **PSA 8**: 3 sales, newest 2026-12-02 at $326
-- **PSA 7**: 2 sales, newest 2026-11-29 at $245
-- **PSA 5**: 1 sale, newest 2026-10-02 at $125
+- **PSA 10**: 15 sales, newest 2026-11-25 at $2,051
+- **PSA 9**: 16 sales, newest 2026-12-04 at $622
+- **PSA 8**: 16 sales, newest 2026-12-02 at $326
+- **PSA 7**: 6 sales, newest 2026-11-29 at $245
+- **PSA 6**: 2 sales, newest 2026-05-20 at $103
+- **PSA 5**: 3 sales, newest 2026-10-02 at $125
+- **PSA 1**: 3 sales, newest 2026-04-05 at $82
+- **CGC 9**: 4 sales, newest 2026-07-04 at $360
+- **CGC 8.5**: 1 sale, newest 2025-12-24 at $70
+- **CGC Pristine 10**: 1 sale, newest 2026-12-10 at $1,876
 
 ## 2012 Pokémon Black and White Thunder Knuckle Japanese 1st Edition Leafeon #6
 `leafeon-japanese-thunder-knuckle-1st-edition-6` · checked 2026-12-20 · https://alt.xyz/itm/bab3baad-8d20-4a5b-9a85-23455ee3d32c/sold
