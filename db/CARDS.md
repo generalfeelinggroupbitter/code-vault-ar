@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 406416 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 406446 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -76283,10 +76283,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2024-08-04 at $10
 
 ## 2011 Pokémon Call of Legends Reverse Holo Donphan #42
-`donphan-call-of-legends-reverse-holo-42` · checked 2026-12-20 · https://alt.xyz/itm/ee46f9db-b18a-497f-8bbc-2d900808e058/sold
+`donphan-call-of-legends-reverse-holo-42` · checked 2026-12-20 · https://alt.xyz/itm/ee46f9db-b18a-497f-8bbc-2d900808e058/sold, https://alt.xyz/itm/f40a5029-2249-4658-98be-cbb5d7adb7eb/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-05 at $5,800
-- **PSA 9**: 3 sales, newest 2026-11-08 at $250
+- **PSA 10**: 13 sales, newest 2026-12-05 at $5,800
+- **PSA 9**: 14 sales, newest 2026-11-08 at $250
+- **PSA 6**: 1 sale, newest 2022-07-01 at $8
+- **CGC 9.5**: 1 sale, newest 2026-11-19 at $40
+- **CGC 8**: 2 sales, newest 2026-10-12 at $14
+- **CGC 6.5**: 3 sales, newest 2026-12-10 at $1
+- **CGC Authentic**: 1 sale, newest 2025-02-09 at $13
 
 ## 2011 Pokémon Call of Legends Reverse Holo Espeon #4
 `espeon-call-of-legends-reverse-holo-4` · checked 2026-12-20 · https://alt.xyz/itm/db006ab9-e74e-4b57-9b7f-b358f9f0fe91/sold
