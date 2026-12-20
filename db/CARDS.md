@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 417270 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 417327 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -79111,11 +79111,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-10-07 at $150
 
 ## 2012 Pokémon Black & White Next Destinies Cracked Ice Shinx #43
-`shinx-next-destinies-cracked-ice-43` · checked 2026-12-20 · https://alt.xyz/itm/77bfe0dd-825d-400c-8827-2a14c4b4839c/sold
+`shinx-next-destinies-cracked-ice-43` · checked 2026-12-21 · https://alt.xyz/itm/77bfe0dd-825d-400c-8827-2a14c4b4839c/sold, https://alt.xyz/itm/bec639cf-38ed-429a-acb7-062986d3cc96/sold
 
-- **PSA 10**: 1 sale, newest 2026-09-27 at $6,600
-- **PSA 9**: 1 sale, newest 2026-10-16 at $597
-- **PSA 7**: 3 sales, newest 2026-11-09 at $81
+- **PSA 10**: 2 sales, newest 2026-09-27 at $6,600
+- **PSA 9**: 8 sales, newest 2026-10-16 at $597
+- **PSA 8**: 7 sales, newest 2026-08-12 at $112
+- **PSA 7**: 6 sales, newest 2026-11-09 at $81
 - **PSA 1**: 1 sale, newest 2026-12-03 at $162
 
 ## 2012 Pokémon Black & White Next Destinies Holo Moltres #14
@@ -81197,11 +81198,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-11-14 at $300
 
 ## 2012 Pokémon Black Nad White Thunder Knuckle Japanese 1st Edition Garchomp #57
-`garchomp-japanese-nad-thunder-knuckle-1st-edition-57` · checked 2026-12-20 · https://alt.xyz/itm/3c4db260-e8bd-453a-b8e2-78ea25d5fad7/sold
+`garchomp-japanese-nad-thunder-knuckle-1st-edition-57` · checked 2026-12-21 · https://alt.xyz/itm/3c4db260-e8bd-453a-b8e2-78ea25d5fad7/sold, https://alt.xyz/itm/dcbc8ce7-7573-41bd-a8af-eafcfd921232/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-10 at $5,110
-- **PSA 7**: 2 sales, newest 2026-11-22 at $360
+- **PSA 10**: 15 sales, newest 2026-12-10 at $5,110
+- **PSA 9**: 10 sales, newest 2026-09-13 at $1,005
+- **PSA 8**: 3 sales, newest 2025-05-11 at $168
+- **PSA 7**: 3 sales, newest 2026-11-22 at $360
+- **PSA 6**: 5 sales, newest 2026-08-13 at $280
+- **PSA 5**: 2 sales, newest 2024-10-04 at $120
+- **PSA 4**: 1 sale, newest 2026-08-12 at $200
+- **CGC 8.5**: 3 sales, newest 2025-11-07 at $425
 - **CGC 3**: 1 sale, newest 2026-11-01 at $94
+- **CGC 6**: 1 sale, newest 2025-10-17 at $100
+- **CGC 7.5**: 1 sale, newest 2026-08-29 at $250
 
 ## 2012 Pokémon Bw Dragon Blast Japanese 1st Edition Mew Ex #22
 `mew-ex-japanese-dragon-blast-1st-edition-22` · checked 2026-12-20 · https://alt.xyz/itm/a1c3605c-4554-48e0-bfbe-bc78754987c4/sold
