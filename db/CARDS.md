@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 375833 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 376236 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -3743,10 +3743,41 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-04-23 at $1,287
 
 ## 1997 Pokémon Japanese Bandai Carddass Vending Prism Pikachu #025
-`pikachu-bandai-carddass-vending-1997-prism-25` · checked 2026-12-05 · -
+`pikachu-bandai-carddass-vending-1997-prism-25` · checked 2026-12-20 · https://alt.xyz/itm/572fb170-0080-46be-adf5-234e2c3ffb9c/sold
 
-- **PSA 10**: 2 sales, newest 2025-05-14 at $1,000
-- **PSA 9**: 1 sale, newest 2025-08-29 at $260
+- **PSA 10**: 18 sales, newest 2026-12-12 at $32,500
+- **PSA 9**: 16 sales, newest 2026-12-18 at $2,500
+- **PSA 8**: 13 sales, newest 2026-12-13 at $795
+- **PSA 7**: 15 sales, newest 2026-12-18 at $409
+- **PSA 6**: 16 sales, newest 2026-12-17 at $330
+- **PSA 5**: 15 sales, newest 2026-12-18 at $330
+- **PSA 4**: 6 sales, newest 2026-10-03 at $375
+- **PSA 3**: 6 sales, newest 2026-11-30 at $250
+- **PSA 2**: 1 sale, newest 2023-01-29 at $31
+- **PSA 1**: 5 sales, newest 2024-12-04 at $70
+- **CGC 10**: 8 sales, newest 2026-07-08 at $2,500
+- **CGC 9**: 4 sales, newest 2026-12-13 at $1,110
+- **CGC 8.5**: 1 sale, newest 2026-05-08 at $355
+- **CGC 8**: 9 sales, newest 2026-11-18 at $710
+- **CGC 7**: 5 sales, newest 2025-09-13 at $52
+- **BGS 9.5**: 5 sales, newest 2023-11-12 at $203
+- **BGS 9**: 10 sales, newest 2026-11-01 at $1,200
+- **BGS 8.5**: 8 sales, newest 2026-10-13 at $1,350
+- **BGS 8**: 2 sales, newest 2025-11-23 at $98
+- **BGS 5**: 1 sale, newest 2021-12-02 at $45
+- **BGS 6**: 1 sale, newest 2023-12-01 at $76
+- **BGS 6.5**: 1 sale, newest 2021-08-08 at $81
+- **BGS 7**: 1 sale, newest 2024-01-21 at $37
+- **CGC 4.5**: 1 sale, newest 2024-07-02 at $23
+- **CGC 5**: 5 sales, newest 2026-11-18 at $410
+- **CGC 5.5**: 1 sale, newest 2024-08-08 at $22
+- **CGC 6**: 5 sales, newest 2026-11-26 at $630
+- **CGC 6.5**: 2 sales, newest 2026-03-26 at $175
+- **CGC 7.5**: 3 sales, newest 2026-07-01 at $310
+- **CGC Authentic**: 1 sale, newest 2026-04-19 at $115
+- **CGC Pristine 10**: 3 sales, newest 2026-10-25 at $27,328
+- **PSA 1.5**: 1 sale, newest 2024-05-26 at $112
+- **SGC 7.5**: 1 sale, newest 2022-04-17 at $54
 
 ## 1997 Pokémon Japanese Bandai Carddass Vending Prism Zapdos #145
 `zapdos-bandai-carddass-vending-1997-prism-145` · checked 2026-12-16 · https://alt.xyz/itm/cca19b3a-554f-4a37-ae9c-1297dfda4a8f/sold
@@ -79907,12 +79938,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 17 sales, newest 2026-09-28 at $240
 
 ## 2024 Pokémon Japanese Paradise Dragona Latios #70 AR
-`latios-ar-japanese-paradise-dragona-70` · checked 2026-12-16 · -
+`latios-ar-japanese-paradise-dragona-70` · checked 2026-12-20 · https://alt.xyz/itm/731b3aea-5987-470f-af03-c1d9a8b6db37/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-13 at $50
-- **PSA 9**: 1 sale, newest 2026-12-14 at $25
-- **PSA 8**: 1 sale, newest 2026-12-13 at $16
-- **CGC 9.5**: 1 sale, newest 2026-12-13 at $32
+- **PSA 10**: 13 sales, newest 2026-12-18 at $71
+- **PSA 9**: 13 sales, newest 2026-12-16 at $13
+- **PSA 8**: 15 sales, newest 2026-12-13 at $16
+- **PSA 7**: 14 sales, newest 2026-11-08 at $17
+- **PSA 6**: 11 sales, newest 2026-09-27 at $11
+- **PSA 5**: 3 sales, newest 2026-06-23 at $14
+- **CGC 10**: 16 sales, newest 2026-12-17 at $14
+- **CGC 9.5**: 16 sales, newest 2026-12-13 at $32
+- **CGC 9**: 14 sales, newest 2026-12-02 at $14
+- **CGC 8.5**: 14 sales, newest 2026-12-02 at $7
+- **CGC 8**: 10 sales, newest 2026-09-23 at $22
+- **CGC 7**: 3 sales, newest 2026-05-25 at $11
+- **BGS 10**: 13 sales, newest 2026-11-30 at $75
+- **BGS 9.5**: 16 sales, newest 2026-11-17 at $20
+- **BGS 9**: 3 sales, newest 2026-10-25 at $25
+- **BGS 8**: 1 sale, newest 2026-11-14 at $19
+- **BGS Black Label 10**: 13 sales, newest 2026-11-19 at $588
+- **CGC 5**: 2 sales, newest 2025-04-20 at $10
+- **CGC 6.5**: 1 sale, newest 2025-11-07 at $11
+- **CGC 7.5**: 4 sales, newest 2026-09-01 at $15
+- **CGC Authentic**: 14 sales, newest 2025-12-22 at $11
+- **CGC Pristine 10**: 14 sales, newest 2026-12-19 at $24
 
 ## 2024 Pokémon Japanese Paradise Dragona Lisia's Appeal #91 SAR
 `lisias-appeal-sar-japanese-paradise-dragona-91` · checked 2026-12-16 · https://alt.xyz/itm/dba8a4c4-268e-4551-a275-ea521653c7eb/sold
