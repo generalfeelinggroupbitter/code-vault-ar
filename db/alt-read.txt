@@ -11094,3 +11094,5 @@ psyduck-japanese-keldeo-battle-strength-deck-1 | ONEREAD-DONE | 2026-12-21 | rep
 black-kyurem-ex-boundaries-crossed-101 | ONEREAD-DONE | 2026-12-21 | replaced 13 sales (last 12 months + Alt's span per grade) with 73 from Alt; pop 25 grades
 skyla-japanese-plasma-gale-1st-edition-76 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 52 from Alt; pop 23 grades
 zekrom-japanese-spiral-force-1st-edition-19 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 42 from Alt; pop 16 grades
+latios-japanese-dragon-selection-1st-edition-10 | ONEREAD-DONE | 2026-12-21 | replaced 10 sales (last 12 months + Alt's span per grade) with 62 from Alt; pop 23 grades
+venusaur-dark-explorers-promo-cosmos-holo-3 | ONEREAD-DONE | 2026-12-21 | replaced 8 sales (last 12 months + Alt's span per grade) with 71 from Alt; pop 25 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 423249 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 423364 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -80073,10 +80073,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6**: 2 sales, newest 2025-12-11 at $28
 
 ## 2012 Pokémon Black and White Dark Explorers Promo Cosmos Holo Venusaur #3
-`venusaur-dark-explorers-promo-cosmos-holo-3` · checked 2026-12-20 · https://alt.xyz/itm/9ebde93e-b44e-4564-8689-f1fd4bb6ca41/sold
+`venusaur-dark-explorers-promo-cosmos-holo-3` · checked 2026-12-21 · https://alt.xyz/itm/9ebde93e-b44e-4564-8689-f1fd4bb6ca41/sold, https://alt.xyz/itm/b12c105c-3267-405a-88c3-687135356c6e/sold
 
-- **PSA 9**: 2 sales, newest 2026-11-18 at $340
-- **PSA 8**: 6 sales, newest 2026-11-09 at $150
+- **PSA 9**: 15 sales, newest 2026-11-18 at $340
+- **PSA 8**: 16 sales, newest 2026-11-09 at $150
+- **PSA 7**: 15 sales, newest 2026-09-01 at $45
+- **PSA 6**: 3 sales, newest 2026-10-26 at $45
+- **PSA 5**: 6 sales, newest 2026-10-13 at $20
+- **PSA 4**: 2 sales, newest 2025-01-24 at $6
+- **PSA 3**: 1 sale, newest 2026-04-08 at $14
+- **CGC 8**: 2 sales, newest 2025-08-21 at $20
+- **CGC 7**: 2 sales, newest 2026-08-16 at $12
+- **CGC 2.5**: 1 sale, newest 2026-08-02 at $8
+- **CGC 5**: 1 sale, newest 2025-05-11 at $10
+- **CGC 6**: 1 sale, newest 2026-10-31 at $19
+- **CGC 7.5**: 3 sales, newest 2026-10-07 at $30
+- **CGC Authentic**: 3 sales, newest 2026-09-10 at $15
 
 ## 2012 Pokémon Black and White Dark Explorers Promo Holo Crosshatch Spring Regional Championships Staff Umbreon #60
 `umbreon-dark-explorers-promo-staff-holo-60` · checked 2026-12-21 · https://alt.xyz/itm/4e346cc4-2c33-45ba-9aaf-5bef7bd38761/sold, https://alt.xyz/itm/43661003-9dff-4c3f-8f24-60666ad9dce2/sold
@@ -80418,10 +80430,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-12-10 at $11,888
 
 ## 2012 Pokémon Black and White Dragon Selection Japanese 1st Edition Latios #010
-`latios-japanese-dragon-selection-1st-edition-10` · checked 2026-12-20 · https://alt.xyz/itm/eb9d6b65-cfe0-440b-ac89-de838749f57f/sold
+`latios-japanese-dragon-selection-1st-edition-10` · checked 2026-12-21 · https://alt.xyz/itm/eb9d6b65-cfe0-440b-ac89-de838749f57f/sold, https://alt.xyz/itm/345c28a9-e4b6-4a9c-9b2c-d6fa9381ff58/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-08 at $234
-- **PSA 9**: 2 sales, newest 2026-10-18 at $100
+- **PSA 10**: 15 sales, newest 2026-12-08 at $234
+- **PSA 9**: 13 sales, newest 2026-10-18 at $100
+- **PSA 8**: 8 sales, newest 2026-12-07 at $35
+- **PSA 7**: 4 sales, newest 2026-05-14 at $37
+- **PSA 6**: 1 sale, newest 2026-10-28 at $40
+- **CGC 10**: 6 sales, newest 2026-09-15 at $67
+- **CGC 9.5**: 4 sales, newest 2026-05-14 at $110
+- **CGC 9**: 2 sales, newest 2026-07-30 at $53
+- **CGC 8.5**: 1 sale, newest 2026-10-11 at $13
+- **CGC 8**: 3 sales, newest 2026-11-08 at $18
+- **BGS 10**: 2 sales, newest 2025-07-13 at $174
+- **CGC 7.5**: 2 sales, newest 2026-08-06 at $25
+- **CGC Pristine 10**: 1 sale, newest 2026-12-13 at $222
 
 ## 2012 Pokémon Black and White Dragon Selection Japanese 1st Edition Salamence #008
 `salamence-japanese-dragon-selection-1st-edition-8` · checked 2026-12-20 · https://alt.xyz/itm/16fb78c4-91c9-45c6-bb65-19587e8fa2cb/sold
