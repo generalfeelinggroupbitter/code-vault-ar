@@ -11062,3 +11062,5 @@ glaceon-japanese-spiral-force-1st-edition-12 | ONEREAD-DONE | 2026-12-21 | repla
 lucario-japanese-plasma-gale-1st-edition-43 | ONEREAD-DONE | 2026-12-21 | replaced 8 sales (last 12 months + Alt's span per grade) with 36 from Alt; pop 11 grades
 cobalion-ex-japanese-plasma-gale-73 | ONEREAD-DONE | 2026-12-21 | replaced 4 sales (last 12 months + Alt's span per grade) with 20 from Alt; pop 7 grades
 giratina-japanese-plasma-gale-35 | ONEREAD-DONE | 2026-12-21 | replaced 5 sales (last 12 months + Alt's span per grade) with 34 from Alt; pop 8 grades
+eevee-dark-explorers-staff-holo-84 | ONEREAD-DONE | 2026-12-21 | replaced 4 sales (last 12 months + Alt's span per grade) with 17 from Alt; pop 10 grades
+skarmory-japanese-plasma-gale-promo-177 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 29 from Alt; pop 5 grades

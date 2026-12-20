@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 422217 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 422257 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -78784,12 +78784,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-10-11 at $250
 
 ## 2012 Dark Explorers English Crosshatch Holo (Cross. Holo) City Championships - Staff Eevee #84
-`eevee-dark-explorers-staff-holo-84` · checked 2026-12-20 · https://alt.xyz/itm/be49ff0f-8d0a-417a-8e6f-f7deb917f117/sold
+`eevee-dark-explorers-staff-holo-84` · checked 2026-12-21 · https://alt.xyz/itm/be49ff0f-8d0a-417a-8e6f-f7deb917f117/sold, https://alt.xyz/itm/dc3e0b3a-e1f6-4c8f-8cdb-041b0507f272/sold
 
-- **CGC 9.5**: 1 sale, newest 2026-10-14 at $1,000
+- **CGC 10**: 1 sale, newest 2026-05-10 at $300
+- **CGC 9.5**: 2 sales, newest 2026-10-14 at $1,000
 - **CGC 9**: 1 sale, newest 2026-10-07 at $425
+- **CGC 8.5**: 2 sales, newest 2026-07-12 at $198
+- **CGC 8**: 2 sales, newest 2026-07-12 at $300
+- **CGC 3**: 2 sales, newest 2026-06-17 at $150
 - **CGC 6**: 1 sale, newest 2026-11-01 at $204
-- **CGC 6.5**: 1 sale, newest 2026-10-11 at $252
+- **CGC 6.5**: 4 sales, newest 2026-10-11 at $252
+- **CGC 7.5**: 2 sales, newest 2026-07-12 at $252
 
 ## 2012 Dark Explorers English Crosshatch Holo (Cross. Holo) State/Province/Territory Championships Vaporeon #25
 `vaporeon-dark-explorers-holo-25` · checked 2026-12-21 · https://alt.xyz/itm/5b55cd2f-b20d-43a6-a146-2dae7eb38ddd/sold, https://alt.xyz/itm/c57ce91a-1805-4edc-91fe-2006aeb364ab/sold
@@ -81197,9 +81202,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2024-04-13 at $86
 
 ## 2012 Pokémon Black and White Plasma Gale Promo Japanese Promos Skarmory #177BWP
-`skarmory-japanese-plasma-gale-promo-177` · checked 2026-12-20 · https://alt.xyz/itm/6741e2dc-e056-4610-b74b-ff8f614b25fb/sold
+`skarmory-japanese-plasma-gale-promo-177` · checked 2026-12-21 · https://alt.xyz/itm/6741e2dc-e056-4610-b74b-ff8f614b25fb/sold, https://alt.xyz/itm/31c6fd17-5dc8-4244-bb32-e173b78a623c/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-18 at $255
+- **PSA 10**: 16 sales, newest 2026-12-18 at $255
+- **PSA 9**: 5 sales, newest 2024-06-02 at $22
+- **PSA 8**: 6 sales, newest 2026-03-15 at $33
+- **PSA 6**: 2 sales, newest 2026-10-14 at $38
 
 ## 2012 Pokémon Black and White Plasma Storm Holo Articuno Ex #132
 `articuno-ex-plasma-storm-holo-132` · checked 2026-12-21 · https://alt.xyz/itm/a3fae9a6-079e-412b-a979-e60732f6e8f3/sold, https://alt.xyz/itm/978a05e5-8b9c-4c49-b8d0-13c9473846c1/sold
