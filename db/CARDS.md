@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 420748 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 420753 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -79598,10 +79598,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 2 sales, newest 2026-12-16 at $160
 
 ## 2012 Pokémon Black and White Boundaries Crossed Reverse Holo Psyduck #32
-`psyduck-boundaries-crossed-reverse-holo-32` · checked 2026-12-20 · https://alt.xyz/itm/5d8356ce-c4f9-4563-bf9a-2cf3c7e12897/sold
+`psyduck-boundaries-crossed-reverse-holo-32` · checked 2026-12-21 · https://alt.xyz/itm/5d8356ce-c4f9-4563-bf9a-2cf3c7e12897/sold, https://alt.xyz/itm/e81be302-0142-4d3c-abb7-67ebf5ade3b7/sold
 
-- **PSA 9**: 1 sale, newest 2026-12-13 at $1,591
-- **CGC 7.5**: 1 sale, newest 2026-10-16 at $125
+- **PSA 9**: 2 sales, newest 2026-12-13 at $1,591
+- **PSA 8**: 1 sale, newest 2024-07-06 at $6
+- **PSA 7**: 1 sale, newest 2026-09-11 at $75
+- **CGC 7.5**: 2 sales, newest 2026-10-16 at $125
+- **CGC Authentic**: 1 sale, newest 2025-12-07 at $12
 
 ## 2012 Pokémon Black and White Boundaries Crossed Reverse Holo Psyduck #33
 `psyduck-boundaries-crossed-reverse-holo-33` · checked 2026-12-20 · https://alt.xyz/itm/bcfb97f0-e2f3-4a9e-af34-a002226372fd/sold
