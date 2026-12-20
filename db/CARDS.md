@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 424888 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 424966 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -79394,10 +79394,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2025-02-19 at $22
 
 ## 2012 Pokémon Black & White Promo Boundaries Crossed Flygon-Holo #BW53
-`flygon-holo-promo-holo-bw53` · checked 2026-12-20 · https://alt.xyz/itm/1c3b567d-fb8a-4fdf-b2be-246381840d04/sold
+`flygon-holo-promo-holo-bw53` · checked 2026-12-21 · https://alt.xyz/itm/1c3b567d-fb8a-4fdf-b2be-246381840d04/sold, https://alt.xyz/itm/e8a2d681-ab05-492c-84eb-ff06c5d03471/sold
 
-- **PSA 9**: 3 sales, newest 2026-10-05 at $400
+- **PSA 10**: 3 sales, newest 2026-05-17 at $1,575
+- **PSA 9**: 10 sales, newest 2026-10-05 at $400
+- **PSA 8**: 8 sales, newest 2026-08-02 at $75
+- **CGC 10**: 1 sale, newest 2024-12-15 at $35
+- **CGC 9.5**: 1 sale, newest 2025-02-05 at $17
 - **CGC 9**: 2 sales, newest 2026-11-03 at $80
+- **CGC 8.5**: 6 sales, newest 2026-08-27 at $65
+- **CGC 8**: 1 sale, newest 2024-06-06 at $8
+- **CGC 7.5**: 1 sale, newest 2026-05-31 at $41
+- **CGC Authentic**: 1 sale, newest 2026-08-23 at $36
 
 ## 2012 Pokémon Black & White Promo Boundaries Crossed-Staff Flygon #BW53
 `flygon-promo-staff-bw53` · checked 2026-12-21 · https://alt.xyz/itm/83a6fd71-1e34-4b19-83b1-52dae54a139c/sold, https://alt.xyz/itm/0c817f92-dd4d-43d3-8c56-99eb07be32b0/sold
@@ -82133,12 +82141,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-12-13 at $76
 
 ## 2012 Pokémon Cold Flare 1st Edition Japanese Blastoise #14
-`blastoise-japanese-cold-flare-1st-edition-14` · checked 2026-12-20 · https://alt.xyz/itm/20ce7eee-d743-46cb-9a8d-d295c51160e7/sold
+`blastoise-japanese-cold-flare-1st-edition-14` · checked 2026-12-21 · https://alt.xyz/itm/20ce7eee-d743-46cb-9a8d-d295c51160e7/sold, https://alt.xyz/itm/2df58d9a-52d0-491e-b833-24e065f76207/sold
 
-- **PSA 10**: 5 sales, newest 2026-10-31 at $399
-- **CGC 8.5**: 1 sale, newest 2026-10-21 at $55
+- **PSA 10**: 15 sales, newest 2026-10-31 at $399
+- **PSA 9**: 15 sales, newest 2026-07-30 at $77
+- **PSA 8**: 8 sales, newest 2026-08-28 at $100
+- **PSA 7**: 1 sale, newest 2026-12-19 at $31
+- **CGC 10**: 1 sale, newest 2026-12-13 at $21
+- **CGC 9**: 4 sales, newest 2025-04-06 at $32
+- **CGC 8.5**: 4 sales, newest 2026-12-03 at $32
+- **BGS 9.5**: 3 sales, newest 2023-11-30 at $26
 - **BGS 9**: 1 sale, newest 2026-10-21 at $64
 - **BGS 8.5**: 1 sale, newest 2026-10-09 at $58
+- **CGC 7.5**: 1 sale, newest 2024-09-29 at $11
+- **CGC Authentic**: 1 sale, newest 2026-02-14 at $19
+- **CGC Pristine 10**: 2 sales, newest 2026-05-23 at $616
 
 ## 2012 Pokémon Cold Flare 1st Edition Japanese Celebi Ex #4
 `celebi-ex-japanese-cold-flare-1st-edition-4` · checked 2026-12-20 · https://alt.xyz/itm/762de6fb-90e4-488b-a3dc-463a9dc03fac/sold

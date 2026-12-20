@@ -11140,3 +11140,5 @@ hydreigon-japanese-thunder-knuckle-36 | ONEREAD-DONE | 2026-12-21 | replaced 4 s
 metagross-japanese-thunder-knuckle-1st-edition-27 | ONEREAD-DONE | 2026-12-21 | replaced 5 sales (last 12 months + Alt's span per grade) with 46 from Alt; pop 21 grades
 dragonite-japanese-expansion-pack-dragon-selection-1st-edition-5 | ONEREAD-DONE | 2026-12-21 | replaced 4 sales (last 12 months + Alt's span per grade) with 52 from Alt; pop 25 grades
 lucario-next-destinies-reverse-holo-64 | ONEREAD-DONE | 2026-12-21 | replaced 4 sales (last 12 months + Alt's span per grade) with 17 from Alt; pop 11 grades
+flygon-holo-promo-holo-bw53 | ONEREAD-DONE | 2026-12-21 | replaced 5 sales (last 12 months + Alt's span per grade) with 34 from Alt; pop 15 grades
+blastoise-japanese-cold-flare-1st-edition-14 | ONEREAD-DONE | 2026-12-21 | replaced 8 sales (last 12 months + Alt's span per grade) with 57 from Alt; pop 23 grades
