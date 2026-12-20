@@ -11000,3 +11000,5 @@ scyther-dark-explorers-promo-4b108 | ONEREAD-DONE | 2026-12-21 | replaced 6 sale
 cofagrigus-dark-explorers-cracked-ice-52 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 8 from Alt; pop 11 grades
 umbreon-dark-explorers-reverse-holo-60 | ONEREAD-DONE | 2026-12-21 | replaced 20 sales (last 12 months + Alt's span per grade) with 59 from Alt; pop 20 grades
 rayquaza-ex-japanese-dragon-blade-53 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 17 from Alt; pop 11 grades
+white-kyurem-ex-japanese-cold-flare-62 | ONEREAD-DONE | 2026-12-21 | replaced 9 sales (last 12 months + Alt's span per grade) with 47 from Alt; pop 15 grades
+altaria-japanese-cold-flare-1st-edition-65 | ONEREAD-DONE | 2026-12-21 | replaced 15 sales (last 12 months + Alt's span per grade) with 44 from Alt; pop 24 grades

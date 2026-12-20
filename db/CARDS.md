@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 420115 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 420182 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -79684,11 +79684,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-03-15 at $95
 
 ## 2012 Pokémon Black and White Cold Flare Japanese Cold Rare White Kyurem Ex #062
-`white-kyurem-ex-japanese-cold-flare-62` · checked 2026-12-20 · https://alt.xyz/itm/7d6f4ec5-cdb8-4542-bec7-46b9b1cc4c3b/sold
+`white-kyurem-ex-japanese-cold-flare-62` · checked 2026-12-21 · https://alt.xyz/itm/7d6f4ec5-cdb8-4542-bec7-46b9b1cc4c3b/sold, https://alt.xyz/itm/8568c427-b0ea-49e0-8015-fc22e2203049/sold
 
-- **PSA 10**: 6 sales, newest 2026-11-16 at $2,100
-- **PSA 9**: 2 sales, newest 2026-12-03 at $410
-- **PSA 8**: 1 sale, newest 2026-10-20 at $315
+- **PSA 10**: 14 sales, newest 2026-11-16 at $2,100
+- **PSA 9**: 13 sales, newest 2026-12-03 at $410
+- **PSA 8**: 10 sales, newest 2026-10-20 at $315
+- **PSA 7**: 6 sales, newest 2026-08-10 at $155
+- **PSA 6**: 1 sale, newest 2026-02-13 at $144
+- **CGC 9**: 1 sale, newest 2026-08-23 at $156
+- **CGC 3.5**: 1 sale, newest 2026-11-29 at $49
+- **CGC Pristine 10**: 1 sale, newest 2026-01-10 at $600
 
 ## 2012 Pokémon Black and White Cold Flare Japanese Holo Terrakion #64
 `terrakion-japanese-cold-flare-holo-64` · checked 2026-12-20 · https://alt.xyz/itm/61864839-67cb-4b29-be62-9061a730f3d6/sold
@@ -81677,13 +81682,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-14 at $125
 
 ## 2012 Pokémon Cold Flare Japanese 1st Edition Altaria #065
-`altaria-japanese-cold-flare-1st-edition-65` · checked 2026-12-20 · https://alt.xyz/itm/f68821eb-eaa1-4afa-95e8-bbe8f3ef55c8/sold
+`altaria-japanese-cold-flare-1st-edition-65` · checked 2026-12-21 · https://alt.xyz/itm/f68821eb-eaa1-4afa-95e8-bbe8f3ef55c8/sold, https://alt.xyz/itm/87d9ee44-7b0e-40a9-bd5e-4d584f5273b3/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-10 at $1,380
-- **PSA 9**: 3 sales, newest 2026-12-06 at $432
-- **PSA 8**: 2 sales, newest 2026-11-14 at $355
-- **PSA 7**: 3 sales, newest 2026-12-16 at $201
+- **PSA 10**: 15 sales, newest 2026-12-10 at $1,380
+- **PSA 9**: 7 sales, newest 2026-12-06 at $432
+- **PSA 8**: 4 sales, newest 2026-11-14 at $355
+- **PSA 7**: 8 sales, newest 2026-12-16 at $201
+- **PSA 6**: 3 sales, newest 2026-05-02 at $93
+- **PSA 5**: 3 sales, newest 2024-05-19 at $35
+- **PSA 4**: 1 sale, newest 2025-07-20 at $48
 - **PSA 1**: 1 sale, newest 2026-10-01 at $150
+- **CGC 5**: 1 sale, newest 2026-08-02 at $62
+- **CGC Authentic**: 1 sale, newest 2026-06-28 at $46
 
 ## 2012 Pokémon Cold Flare Japanese 1st Edition Celebi Ex #60
 `celebi-ex-japanese-cold-flare-1st-edition-60` · checked 2026-12-20 · https://alt.xyz/itm/a6aa9243-1381-4ab3-a145-f98e5cc5f9c5/sold
