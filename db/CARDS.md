@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 411119 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 411161 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -74821,10 +74821,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 5.5**: 1 sale, newest 2026-11-01 at $700
 
 ## 2011 Pokémon Black and White Black Star Promos Spanish Tropical Beach #BW28
-`tropical-beach-star-spanish-promo-bw28` · checked 2026-12-20 · https://alt.xyz/itm/78b0e44d-61fb-4876-ad92-99c52dd02d37/sold
+`tropical-beach-star-spanish-promo-bw28` · checked 2026-12-20 · https://alt.xyz/itm/78b0e44d-61fb-4876-ad92-99c52dd02d37/sold, https://alt.xyz/itm/55127255-d81c-4e91-afc8-8776138fa2ff/sold
 
-- **PSA 8**: 1 sale, newest 2026-12-17 at $84
-- **PSA 6**: 1 sale, newest 2026-10-20 at $375
+- **PSA 9**: 1 sale, newest 2026-01-06 at $400
+- **PSA 8**: 2 sales, newest 2023-10-02 at $118
+- **PSA 7**: 1 sale, newest 2025-11-19 at $125
+- **PSA 6**: 6 sales, newest 2026-10-20 at $375
 
 ## 2011 Pokémon Black and White Black Star Promos Team Plasma Box Holo Giratina #BW74
 `giratina-star-promo-holo-bw74` · checked 2026-12-20 · https://alt.xyz/itm/b80f0fe6-3282-4b18-961c-cc7db57eabd1/sold, https://alt.xyz/itm/f0b644c5-4445-45bd-94a4-97496cc03e2b/sold
@@ -77384,10 +77386,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-08 at $168
 
 ## 2011 Pokémon Dark Rush 1st Edition Japanese Tornadus Ex #73
-`tornadus-ex-japanese-dark-rush-1st-edition-73` · checked 2026-12-20 · https://alt.xyz/itm/83b823b1-893d-48be-8a65-1df3cd061803/sold
+`tornadus-ex-japanese-dark-rush-1st-edition-73` · checked 2026-12-20 · https://alt.xyz/itm/83b823b1-893d-48be-8a65-1df3cd061803/sold, https://alt.xyz/itm/f59832bf-a5ff-4c2f-98a7-661e6e75692a/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-02 at $191
-- **PSA 9**: 1 sale, newest 2026-12-06 at $50
+- **PSA 10**: 16 sales, newest 2026-12-02 at $191
+- **PSA 9**: 16 sales, newest 2026-12-06 at $50
+- **PSA 8**: 4 sales, newest 2026-07-13 at $40
+- **CGC 10**: 1 sale, newest 2026-04-12 at $72
+- **CGC 9.5**: 1 sale, newest 2025-08-11 at $39
+- **CGC 9**: 2 sales, newest 2026-08-23 at $36
+- **CGC 8.5**: 1 sale, newest 2025-08-01 at $23
+- **CGC 7**: 1 sale, newest 2025-08-25 at $20
+- **CGC 7.5**: 1 sale, newest 2026-11-22 at $28
 
 ## 2011 Pokémon Dark Rush 1st Edition Japanese Venusaur #3
 `venusaur-japanese-dark-rush-1st-edition-3` · checked 2026-12-20 · https://alt.xyz/itm/296b3a1b-a787-4df7-96ad-0d210e2b74db/sold, https://alt.xyz/itm/cd407a82-0174-473e-a640-ed90660d8863/sold
