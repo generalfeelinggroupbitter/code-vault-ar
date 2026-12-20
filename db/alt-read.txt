@@ -10272,3 +10272,5 @@ chimchar-pop-series-8-reverse-holo-12 | ONEREAD-DONE | 2026-12-20 | replaced 2 s
 garchomp-ex-ur-gold-japanese-raging-surf-90 | ONEREAD-DONE | 2026-12-20 | replaced 0 sales (last 12 months + Alt's span per grade) with 74 from Alt; pop 20 grades
 gliscor-lv-x-japanese-diamond-pearl-heatran-half-deck-holo | ONEREAD-DONE | 2026-12-20 | replaced 32 sales (last 12 months + Alt's span per grade) with 45 from Alt; pop 9 grades
 grey-star-jigglypuff-corocoro-comics-promo-glossy-039 | ONEREAD-DONE | 2026-12-20 | replaced 17 sales (last 12 months + Alt's span per grade) with 85 from Alt; pop 23 grades
+jolteon-pop-series-3-holo-3 | ONEREAD-DONE | 2026-12-20 | replaced 1 sales (last 12 months + Alt's span per grade) with 2 from Alt
+kyogre-ex-corocoro-promo-001-adv-p | ONEREAD-DONE | 2026-12-20 | replaced 16 sales (last 12 months + Alt's span per grade) with 56 from Alt; pop 15 grades

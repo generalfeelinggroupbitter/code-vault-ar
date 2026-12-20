@@ -22,10 +22,16 @@
  "certs": {},
  "sales": [
   {
-   "d": "2026-11-02",
-   "g": "PSA 9",
-   "usd": 840.0,
-   "v": "Fanatics (auction)"
+   "d": "2024-08-04",
+   "g": "SGC 7",
+   "usd": 8,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2024-05-11",
+   "g": "SGC 7",
+   "usd": 10,
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2024-05-10",
@@ -41,7 +47,7 @@
   "Heritage",
   "eBay"
  ],
- "asOf": "2026-12-05",
+ "asOf": "2026-12-20",
  "story": [
   [
    "Origin",
@@ -55,5 +61,8 @@
    "Set",
    "POP Series 3 had a short life, roughly April to August 2006 after debuting at Regionals. Jolteon earned a spot on the booster wrapper, squeezed between its watery and fiery siblings."
   ]
+ ],
+ "sources": [
+  "https://alt.xyz/itm/df43f7fc-38de-4269-8e25-da4d3e0a9ad9/sold"
  ]
 }

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-4500 cards, 375792 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+4500 cards, 375833 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -47065,9 +47065,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 2 sales, newest 2026-05-21 at $60
 
 ## 2006 Pokémon POP Series 3 Jolteon #3 Holo
-`jolteon-pop-series-3-holo-3` · checked 2026-12-05 · -
+`jolteon-pop-series-3-holo-3` · checked 2026-12-20 · https://alt.xyz/itm/df43f7fc-38de-4269-8e25-da4d3e0a9ad9/sold
 
-- **PSA 9**: 2 sales, newest 2026-11-02 at $840
+- **PSA 9**: 1 sale, newest 2024-05-10 at $55
+- **SGC 7**: 2 sales, newest 2024-08-04 at $8
 
 ## 2006 Pokémon POP Series 3 Minun #4 Holo
 `minun-pop-series-3-holo-4` · checked 2026-12-16 · https://alt.xyz/itm/6c137831-1f31-4fe5-a1db-3040c75cc708/sold
@@ -82625,13 +82626,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-11-05 at $1,300
 
 ## Kyogre ex Corocoro Comic Promo #001/ADV-P
-`kyogre-ex-corocoro-promo-001-adv-p` · checked 2026-12-04 · Alt, Fanatics
+`kyogre-ex-corocoro-promo-001-adv-p` · checked 2026-12-20 · Alt, Fanatics, https://alt.xyz/itm/95662dfe-b4c5-4805-bf69-2fd278b55cb9/sold
 
-- **PSA 10**: 7 sales, newest 2026-11-26 at $2,160
-- **PSA 9**: 1 sale, newest 2026-11-29 at $315
-- **PSA 8**: 4 sales, newest 2026-11-02 at $300
+- **PSA 10**: 17 sales, newest 2026-12-17 at $1,169
+- **PSA 9**: 15 sales, newest 2026-12-08 at $251
+- **PSA 8**: 14 sales, newest 2026-12-18 at $137
+- **PSA 7**: 1 sale, newest 2023-10-22 at $21
+- **PSA 6**: 2 sales, newest 2023-12-17 at $16
+- **PSA 5**: 1 sale, newest 2026-12-08 at $56
+- **PSA 4**: 1 sale, newest 2026-07-31 at $72
+- **PSA 3**: 1 sale, newest 2026-12-03 at $21
+- **PSA 1**: 4 sales, newest 2026-10-02 at $50
 - **CGC 9**: 1 sale, newest 2025-09-15 at $38
-- **Raw**: 5 sales, newest 2026-11-26 at $14
+- **BGS 8**: 1 sale, newest 2026-02-01 at $23
 - **CGC Authentic**: 1 sale, newest 2025-03-17 at $14
 
 ## Pokémon Japanese Diamond & Pearl Cry From The Mysterious Giratina Holo
