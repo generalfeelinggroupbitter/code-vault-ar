@@ -11068,3 +11068,5 @@ articuno-ex-japanese-plasma-gale-16 | ONEREAD-DONE | 2026-12-21 | replaced 2 sal
 landorus-ex-boundaries-crossed-144 | ONEREAD-DONE | 2026-12-21 | replaced 17 sales (last 12 months + Alt's span per grade) with 61 from Alt; pop 24 grades
 pikachu-japanese-promo-163 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 15 from Alt; pop 12 grades
 vaporeon-dark-explorers-promo-25108 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 26 from Alt; pop 8 grades
+gyarados-japanese-half-deck-cracked-ice-holo-2 | ONEREAD-DONE | 2026-12-21 | replaced 17 sales (last 12 months + Alt's span per grade) with 62 from Alt; pop 17 grades
+reuniclus-japanese-dragon-blast-1st-edition-54 | ONEREAD-DONE | 2026-12-21 | replaced 4 sales (last 12 months + Alt's span per grade) with 34 from Alt; pop 13 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 422357 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 422432 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -82043,11 +82043,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-12-05 at $111
 
 ## 2012 Pokémon Dragon Blast 1st Edition Japanese Reuniclus #54
-`reuniclus-japanese-dragon-blast-1st-edition-54` · checked 2026-12-20 · https://alt.xyz/itm/a676bef0-31e0-47f7-9d09-1c30da585dac/sold
+`reuniclus-japanese-dragon-blast-1st-edition-54` · checked 2026-12-21 · https://alt.xyz/itm/a676bef0-31e0-47f7-9d09-1c30da585dac/sold, https://alt.xyz/itm/d00699a7-011c-440f-af8b-d83d3b1fd6c4/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-15 at $960
-- **PSA 9**: 1 sale, newest 2026-10-31 at $349
-- **PSA 8**: 1 sale, newest 2026-10-30 at $300
+- **PSA 10**: 14 sales, newest 2026-11-15 at $960
+- **PSA 9**: 7 sales, newest 2026-10-31 at $349
+- **PSA 8**: 5 sales, newest 2026-10-30 at $300
+- **PSA 7**: 4 sales, newest 2026-08-13 at $94
+- **PSA 6**: 1 sale, newest 2025-11-12 at $22
+- **PSA 5**: 1 sale, newest 2026-08-16 at $108
+- **BGS 9.5**: 1 sale, newest 2024-04-21 at $180
+- **CGC Pristine 10**: 1 sale, newest 2024-09-15 at $288
 
 ## 2012 Pokémon Dragon Blast 1st Edition Japanese Sigilyph #26
 `sigilyph-japanese-dragon-blast-1st-edition-26` · checked 2026-12-20 · https://alt.xyz/itm/0d179964-d361-475c-aef4-d358cb562fea/sold
@@ -82217,14 +82222,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-11-06 at $65
 
 ## 2012 Pokémon Half Deck Japanese Cracked Ice Holo Gyarados #2
-`gyarados-japanese-half-deck-cracked-ice-holo-2` · checked 2026-12-20 · https://alt.xyz/itm/6fd31e1e-b371-44c1-9f3d-5a4914b5ec2d/sold
+`gyarados-japanese-half-deck-cracked-ice-holo-2` · checked 2026-12-21 · https://alt.xyz/itm/6fd31e1e-b371-44c1-9f3d-5a4914b5ec2d/sold, https://alt.xyz/itm/b92f0809-1cb4-4893-94c0-2428be69fb79/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-21 at $960
-- **PSA 9**: 7 sales, newest 2026-12-14 at $80
-- **PSA 8**: 1 sale, newest 2026-10-23 at $75
-- **PSA 7**: 2 sales, newest 2026-11-26 at $50
+- **PSA 10**: 16 sales, newest 2026-11-21 at $960
+- **PSA 9**: 16 sales, newest 2026-12-14 at $80
+- **PSA 8**: 16 sales, newest 2026-10-31 at $33
+- **PSA 7**: 6 sales, newest 2026-11-26 at $50
 - **PSA 1**: 2 sales, newest 2026-10-23 at $197
 - **CGC 10**: 1 sale, newest 2026-11-13 at $333
+- **CGC 9**: 1 sale, newest 2026-02-25 at $30
+- **CGC 8.5**: 2 sales, newest 2026-05-04 at $81
+- **CGC 7**: 1 sale, newest 2025-12-21 at $19
+- **BGS 9**: 1 sale, newest 2026-04-12 at $58
 
 ## 2012 Pokémon Japanese Black & White Cold Flare Blastoise #14
 `blastoise-japanese-cold-flare-14` · checked 2026-12-20 · https://alt.xyz/itm/13c9a53b-b1a8-4abf-bdc7-cbc5ea2fb00a/sold
