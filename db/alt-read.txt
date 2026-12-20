@@ -10803,3 +10803,5 @@ victini-japanese-battle-theme-deck-coin-flip-deck-9 | ONEREAD-DONE | 2026-12-21 
 tornadus-emerging-powers-holo-89 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 32 from Alt; pop 18 grades
 tropical-beach-star-portuguese-promo-bw50 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 14 from Alt; pop 13 grades
 riolu-japanese-promo-104 | ONEREAD-DONE | 2026-12-21 | replaced 6 sales (last 12 months + Alt's span per grade) with 29 from Alt; pop 12 grades
+flareon-call-of-legends-reverse-holo-44 | ONEREAD-DONE | 2026-12-21 | replaced 6 sales (last 12 months + Alt's span per grade) with 19 from Alt; pop 15 grades
+pidgeotto-call-of-legends-reverse-holo-48 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 19 from Alt; pop 13 grades

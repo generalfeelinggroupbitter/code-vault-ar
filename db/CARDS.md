@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 411971 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 412000 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -76960,11 +76960,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 5.5**: 1 sale, newest 2026-01-18 at $20
 
 ## 2011 Pokémon Call of Legends Reverse Holo Flareon #44
-`flareon-call-of-legends-reverse-holo-44` · checked 2026-12-20 · https://alt.xyz/itm/55f56318-f9ce-440d-8a0a-95d6b34bc77d/sold
+`flareon-call-of-legends-reverse-holo-44` · checked 2026-12-21 · https://alt.xyz/itm/55f56318-f9ce-440d-8a0a-95d6b34bc77d/sold, https://alt.xyz/itm/22116c84-515f-440f-8c38-1937e3c9c2b0/sold
 
-- **PSA 8**: 1 sale, newest 2026-10-29 at $241
-- **CGC 9**: 4 sales, newest 2026-11-29 at $238
+- **PSA 8**: 2 sales, newest 2026-10-29 at $241
+- **CGC 10**: 3 sales, newest 2026-04-08 at $400
+- **CGC 9**: 8 sales, newest 2026-11-29 at $238
 - **CGC 8.5**: 1 sale, newest 2026-12-06 at $90
+- **CGC 8**: 2 sales, newest 2026-03-28 at $25
+- **CGC 4.5**: 1 sale, newest 2026-11-04 at $15
+- **CGC Authentic**: 2 sales, newest 2025-12-28 at $25
 
 ## 2011 Pokémon Call of Legends Reverse Holo Forretress #5
 `forretress-call-of-legends-reverse-holo-5` · checked 2026-12-20 · https://alt.xyz/itm/e1cca343-280b-4e3c-b4c5-5073b937c730/sold
@@ -77199,10 +77203,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 2 sales, newest 2026-09-19 at $35
 
 ## 2011 Pokémon Call of Legends Reverse Holo Pidgeotto #48
-`pidgeotto-call-of-legends-reverse-holo-48` · checked 2026-12-20 · https://alt.xyz/itm/f6c169c0-c613-4085-8731-868433b5406c/sold
+`pidgeotto-call-of-legends-reverse-holo-48` · checked 2026-12-21 · https://alt.xyz/itm/f6c169c0-c613-4085-8731-868433b5406c/sold, https://alt.xyz/itm/72d35466-6356-4cd3-9960-db110905f698/sold
 
-- **PSA 9**: 2 sales, newest 2026-10-25 at $239
-- **CGC 9**: 1 sale, newest 2026-11-29 at $51
+- **PSA 10**: 4 sales, newest 2026-09-20 at $2,070
+- **PSA 9**: 8 sales, newest 2026-10-25 at $239
+- **PSA 8**: 1 sale, newest 2025-09-23 at $11
+- **PSA 7**: 3 sales, newest 2026-12-19 at $16
+- **CGC 9**: 3 sales, newest 2026-11-29 at $51
 
 ## 2011 Pokémon Call of Legends Reverse Holo Pidgey #67
 `pidgey-call-of-legends-reverse-holo-67` · checked 2026-12-20 · https://alt.xyz/itm/3fc0607f-1328-400a-83e2-9ca0b6ab90bc/sold
