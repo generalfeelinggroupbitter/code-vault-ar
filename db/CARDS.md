@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 412715 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 412747 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -74413,9 +74413,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7**: 1 sale, newest 2026-10-25 at $396
 
 ## 2011 Emerging Powers English Cr. Ice Holo Power Play Theme Deck Krookodile #62
-`krookodile-emerging-powers-holo-62` · checked 2026-12-20 · https://alt.xyz/itm/2a9e0a50-4158-487c-bf70-3bfe71825c18/sold
+`krookodile-emerging-powers-holo-62` · checked 2026-12-21 · https://alt.xyz/itm/2a9e0a50-4158-487c-bf70-3bfe71825c18/sold, https://alt.xyz/itm/86dbbf6a-620e-4bf6-95cb-533a88b6b762/sold
 
-- **PSA 8**: 2 sales, newest 2026-11-12 at $78
+- **PSA 9**: 5 sales, newest 2026-05-04 at $35
+- **PSA 8**: 5 sales, newest 2026-11-12 at $78
+- **PSA 7**: 2 sales, newest 2024-10-13 at $25
+- **PSA 5**: 1 sale, newest 2022-03-30 at $4
+- **PSA 4**: 1 sale, newest 2021-09-27 at $10
+- **CGC 9**: 1 sale, newest 2025-11-02 at $7
 
 ## 2011 Hail Blizzard - Bw3 (Blue) Japanese 1st Edition Emboar #56
 `emboar-japanese-hail-blizzard-bw3-blue-1st-edition-56` · checked 2026-12-20 · https://alt.xyz/itm/6270c341-e1a7-4c48-866e-ad0930ece6d7/sold, https://alt.xyz/itm/34ac2fe7-d1a8-48df-8965-ef9bfdd6e12e/sold
@@ -75186,10 +75191,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2026-11-01 at $22
 
 ## 2011 Pokémon Black and White Emerging Powers Prerelease Staff Gigalith #53
-`gigalith-emerging-powers-staff-prerelease-53` · checked 2026-12-20 · https://alt.xyz/itm/b6393032-4dbb-4dac-a86d-f4e4323dc548/sold
+`gigalith-emerging-powers-staff-prerelease-53` · checked 2026-12-21 · https://alt.xyz/itm/b6393032-4dbb-4dac-a86d-f4e4323dc548/sold, https://alt.xyz/itm/67ea65ee-bb43-4d2a-bd70-a727e1cd3e48/sold
 
-- **PSA 7**: 3 sales, newest 2026-12-02 at $66
-- **CGC 9**: 2 sales, newest 2026-12-03 at $112
+- **PSA 9**: 3 sales, newest 2025-11-04 at $70
+- **PSA 8**: 8 sales, newest 2026-04-19 at $44
+- **PSA 7**: 5 sales, newest 2026-12-02 at $66
+- **PSA 6**: 1 sale, newest 2024-04-21 at $11
+- **CGC 9**: 3 sales, newest 2026-12-03 at $112
+- **CGC 8.5**: 2 sales, newest 2026-05-21 at $80
+- **CGC 7**: 1 sale, newest 2026-09-13 at $31
+- **CGC 6**: 1 sale, newest 2025-09-28 at $29
 
 ## 2011 Pokémon Black and White Hail Blizzard Japanese 1st Edition Holo Lucario #034
 `lucario-japanese-hail-blizzard-1st-edition-holo-34` · checked 2026-12-20 · https://alt.xyz/itm/2aabcee8-6b70-4ec5-84b8-a7589d0ce2a6/sold, https://alt.xyz/itm/2046e907-77e2-4fe2-9745-fc23d069e6c1/sold

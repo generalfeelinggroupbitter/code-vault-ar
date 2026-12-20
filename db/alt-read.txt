@@ -10838,3 +10838,5 @@ forretress-call-of-legends-reverse-holo-5 | ONEREAD-DONE | 2026-12-21 | replaced
 shaymin-japanese-psycho-drive-1st-edition-5 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 33 from Alt; pop 16 grades
 tepig-reverse-holo-16 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 11 from Alt; pop 11 grades
 vaporeon-call-of-legends-52 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 54 from Alt; pop 26 grades
+gigalith-emerging-powers-staff-prerelease-53 | ONEREAD-DONE | 2026-12-21 | replaced 5 sales (last 12 months + Alt's span per grade) with 24 from Alt; pop 14 grades
+krookodile-emerging-powers-holo-62 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 15 from Alt; pop 15 grades
