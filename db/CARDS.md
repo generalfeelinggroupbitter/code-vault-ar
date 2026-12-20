@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 408603 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 408673 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -75576,11 +75576,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2025-07-20 at $60
 
 ## 2011 Pokémon Call of Legends Eevee #56
-`eevee-call-of-legends-56` · checked 2026-12-20 · https://alt.xyz/itm/41f796e1-52cd-43c9-abc1-361f4855b86a/sold
+`eevee-call-of-legends-56` · checked 2026-12-20 · https://alt.xyz/itm/41f796e1-52cd-43c9-abc1-361f4855b86a/sold, https://alt.xyz/itm/239e4b4f-91cd-47fb-b337-4fd5a289b310/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-08 at $1,440
-- **PSA 9**: 1 sale, newest 2026-10-09 at $99
-- **PSA 7**: 1 sale, newest 2026-11-06 at $75
+- **PSA 10**: 8 sales, newest 2026-11-08 at $1,440
+- **PSA 9**: 6 sales, newest 2026-10-09 at $99
+- **PSA 8**: 8 sales, newest 2026-12-19 at $13
+- **PSA 7**: 2 sales, newest 2026-11-06 at $75
+- **PSA 4**: 1 sale, newest 2026-05-15 at $8
+- **CGC 10**: 2 sales, newest 2026-03-07 at $43
+- **CGC 9**: 4 sales, newest 2026-10-25 at $14
+- **CGC 8.5**: 5 sales, newest 2026-11-29 at $7
+- **CGC 8**: 1 sale, newest 2026-10-18 at $10
+- **CGC 7.5**: 1 sale, newest 2026-09-27 at $8
+- **CGC Authentic**: 6 sales, newest 2026-08-09 at $7
 
 ## 2011 Pokémon Call of Legends Feraligatr #25
 `feraligatr-call-of-legends-25` · checked 2026-12-20 · https://alt.xyz/itm/98eaf3c8-2a46-4cfa-b5e5-778386f700e1/sold
@@ -77071,10 +77079,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-10-25 at $169
 
 ## 2011 Pokémon Hail Blizzard 1st Edition Japanese Chandelure #57
-`chandelure-japanese-hail-blizzard-1st-edition-57` · checked 2026-12-20 · https://alt.xyz/itm/9dbbc492-1a26-4558-b84d-b1ade3412773/sold
+`chandelure-japanese-hail-blizzard-1st-edition-57` · checked 2026-12-20 · https://alt.xyz/itm/9dbbc492-1a26-4558-b84d-b1ade3412773/sold, https://alt.xyz/itm/33079d10-82cf-404a-b589-5b9bef91c5fc/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-10 at $1,110
-- **PSA 9**: 2 sales, newest 2026-11-22 at $408
+- **PSA 10**: 10 sales, newest 2026-12-10 at $1,110
+- **PSA 9**: 14 sales, newest 2026-11-22 at $408
+- **PSA 8**: 2 sales, newest 2024-08-23 at $100
+- **PSA 7**: 2 sales, newest 2026-09-02 at $118
+- **PSA 4**: 1 sale, newest 2026-06-14 at $124
+- **CGC 10**: 2 sales, newest 2026-08-11 at $400
+- **CGC 8.5**: 1 sale, newest 2024-07-02 at $100
+- **BGS 9**: 1 sale, newest 2025-03-12 at $120
 - **CGC 6**: 1 sale, newest 2026-11-01 at $67
 
 ## 2011 Pokémon Hail Blizzard 1st Edition Japanese Growlithe #9
