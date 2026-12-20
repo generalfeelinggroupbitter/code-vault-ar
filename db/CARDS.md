@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 423364 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 423482 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -79177,10 +79177,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2025-02-02 at $3
 
 ## 2012 Pokémon Black & White Dragon Vault Dratini #1
-`dratini-dragon-vault-1` · checked 2026-12-20 · https://alt.xyz/itm/5f4a755f-2a1f-4946-a6bc-cf53ea08cc48/sold
+`dratini-dragon-vault-1` · checked 2026-12-21 · https://alt.xyz/itm/5f4a755f-2a1f-4946-a6bc-cf53ea08cc48/sold, https://alt.xyz/itm/c598cf9b-c6aa-484f-8244-4162475c55f3/sold
 
-- **PSA 9**: 2 sales, newest 2026-10-21 at $640
-- **PSA 8**: 1 sale, newest 2026-12-08 at $180
+- **PSA 10**: 8 sales, newest 2026-06-07 at $1,260
+- **PSA 9**: 16 sales, newest 2026-10-21 at $640
+- **PSA 8**: 16 sales, newest 2026-12-08 at $180
+- **PSA 7**: 4 sales, newest 2026-09-06 at $24
+- **PSA 5**: 1 sale, newest 2024-02-23 at $9
+- **CGC 10**: 2 sales, newest 2026-05-20 at $140
+- **CGC 9**: 3 sales, newest 2026-12-06 at $31
+- **CGC 8.5**: 3 sales, newest 2026-06-28 at $13
+- **CGC 8**: 1 sale, newest 2025-12-24 at $15
+- **CGC 4**: 1 sale, newest 2025-07-25 at $15
+- **CGC 6**: 1 sale, newest 2026-11-10 at $11
 
 ## 2012 Pokémon Black & White Dragons Exalted Aggron #80
 `aggron-dragons-exalted-80` · checked 2026-12-21 · https://alt.xyz/itm/dc8ef970-2a8c-475a-99f1-ef6ff1babfb4/sold, https://alt.xyz/itm/7cdaf179-313a-4551-ae46-18583f42055d/sold
@@ -80125,11 +80134,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8.5**: 1 sale, newest 2024-03-04 at $105
 
 ## 2012 Pokémon Black and White Dark Explorers Promos Espeon #48108
-`espeon-dark-explorers-promo-48108` · checked 2026-12-20 · https://alt.xyz/itm/4a03acff-ade7-43d5-b5b4-e9b925d59227/sold
+`espeon-dark-explorers-promo-48108` · checked 2026-12-21 · https://alt.xyz/itm/4a03acff-ade7-43d5-b5b4-e9b925d59227/sold, https://alt.xyz/itm/33ed833a-a652-4935-97b3-b03e2b0bfed7/sold
 
-- **PSA 8**: 1 sale, newest 2026-10-14 at $327
-- **PSA 7**: 2 sales, newest 2026-12-18 at $130
-- **BGS 9**: 1 sale, newest 2026-10-01 at $650
+- **PSA 10**: 5 sales, newest 2026-09-20 at $6,900
+- **PSA 9**: 15 sales, newest 2026-09-02 at $449
+- **PSA 8**: 15 sales, newest 2026-10-14 at $327
+- **PSA 7**: 16 sales, newest 2026-12-18 at $130
+- **PSA 6**: 5 sales, newest 2026-08-28 at $250
+- **PSA 5**: 6 sales, newest 2026-06-26 at $100
+- **BGS 9**: 3 sales, newest 2026-10-01 at $650
+- **Factory Sealed**: 4 sales, newest 2026-11-06 at $75
 
 ## 2012 Pokémon Black and White Dark Explorers Promos Jolteon #37108
 `jolteon-dark-explorers-promo-37108` · checked 2026-12-20 · https://alt.xyz/itm/d8fbe038-199b-4355-901b-e931a8e5f98d/sold
