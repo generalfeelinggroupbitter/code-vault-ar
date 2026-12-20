@@ -10938,3 +10938,5 @@ rayquaza-ex-japanese-dragon-blade-1st-edition-53 | ONEREAD-DONE | 2026-12-21 | r
 victini-ex-plasma-storm-holo-131 | ONEREAD-DONE | 2026-12-21 | replaced 32 sales (last 12 months + Alt's span per grade) with 80 from Alt; pop 29 grades
 shinx-next-destinies-cracked-ice-43 | ONEREAD-DONE | 2026-12-21 | replaced 6 sales (last 12 months + Alt's span per grade) with 24 from Alt; pop 9 grades
 garchomp-japanese-nad-thunder-knuckle-1st-edition-57 | ONEREAD-DONE | 2026-12-21 | replaced 6 sales (last 12 months + Alt's span per grade) with 45 from Alt; pop 22 grades
+glaceon-dark-explorers-reverse-holo-30 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 13 grades
+ditto-boundaries-crossed-reverse-holo-108 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 14 from Alt; pop 14 grades

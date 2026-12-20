@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 417327 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 417351 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -79463,11 +79463,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-11-08 at $54
 
 ## 2012 Pokémon Black and White Boundaries Crossed Reverse Holo Ditto #108
-`ditto-boundaries-crossed-reverse-holo-108` · checked 2026-12-20 · https://alt.xyz/itm/cad53fcf-079c-475d-b6f3-915932abd8ee/sold
+`ditto-boundaries-crossed-reverse-holo-108` · checked 2026-12-21 · https://alt.xyz/itm/cad53fcf-079c-475d-b6f3-915932abd8ee/sold, https://alt.xyz/itm/0d30a2f4-c5e1-41a0-bc3c-cf549c18bc58/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-25 at $6,000
-- **PSA 8**: 1 sale, newest 2026-12-06 at $153
+- **PSA 10**: 3 sales, newest 2026-10-25 at $6,000
+- **PSA 9**: 5 sales, newest 2025-10-22 at $149
+- **PSA 8**: 4 sales, newest 2026-12-06 at $153
 - **PSA 7**: 1 sale, newest 2026-11-18 at $87
+- **CGC 8.5**: 1 sale, newest 2024-11-24 at $13
 
 ## 2012 Pokémon Black and White Boundaries Crossed Reverse Holo Pikachu #50
 `pikachu-boundaries-crossed-reverse-holo-50` · checked 2026-12-20 · https://alt.xyz/itm/abee4039-ceb4-40dd-a881-d81a96cb3296/sold
@@ -79927,9 +79929,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 2 sales, newest 2026-12-03 at $125
 
 ## 2012 Pokémon Black and White Dark Explorers Reverse Holo Glaceon #30
-`glaceon-dark-explorers-reverse-holo-30` · checked 2026-12-20 · https://alt.xyz/itm/153604a3-155b-4f6a-a417-4d86a59de851/sold
+`glaceon-dark-explorers-reverse-holo-30` · checked 2026-12-21 · https://alt.xyz/itm/153604a3-155b-4f6a-a417-4d86a59de851/sold, https://alt.xyz/itm/922327da-086e-4e08-99dd-3121e750225a/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-13 at $4,080
+- **PSA 10**: 7 sales, newest 2026-12-13 at $4,080
+- **PSA 9**: 5 sales, newest 2026-06-17 at $119
+- **PSA 8**: 1 sale, newest 2023-02-25 at $18
+- **PSA 6**: 1 sale, newest 2026-06-10 at $30
+- **CGC 10**: 1 sale, newest 2026-07-09 at $400
+- **CGC Authentic**: 1 sale, newest 2026-09-06 at $11
 
 ## 2012 Pokémon Black and White Dark Explorers Reverse Holo Groudon Ex #106
 `groudon-ex-dark-explorers-reverse-holo-106` · checked 2026-12-20 · https://alt.xyz/itm/a7b4674a-32b0-4e30-bf8a-ac97bcea8532/sold
