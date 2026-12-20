@@ -10551,3 +10551,5 @@ lugia-call-of-legends-reverse-holo-15 | ONEREAD-DONE | 2026-12-20 | replaced 38 
 ho-oh-call-of-legends-holo-9 | ONEREAD-DONE | 2026-12-20 | replaced 43 sales (last 12 months + Alt's span per grade) with 121 from Alt; pop 32 grades
 snorlax-call-of-legends-staff-prerelease-holo-33 | ONEREAD-DONE | 2026-12-20 | replaced 18 sales (last 12 months + Alt's span per grade) with 74 from Alt; pop 17 grades
 espeon-call-of-legends-holo-4 | ONEREAD-DONE | 2026-12-20 | replaced 54 sales (last 12 months + Alt's span per grade) with 126 from Alt; pop 31 grades
+entei-call-of-legends-holo-sl3 | ONEREAD-DONE | 2026-12-20 | replaced 54 sales (last 12 months + Alt's span per grade) with 150 from Alt; pop 33 grades
+ninetales-call-of-legends-holo-17 | ONEREAD-DONE | 2026-12-20 | replaced 15 sales (last 12 months + Alt's span per grade) with 113 from Alt; pop 26 grades
