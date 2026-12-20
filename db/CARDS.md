@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 408517 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 408603 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -75340,13 +75340,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 2 sales, newest 2026-11-16 at $101
 
 ## 2011 Pokémon Black and White Promos Landorus #BW43
-`landorus-promo-bw43` · checked 2026-12-20 · https://alt.xyz/itm/3b14087c-e511-4ff0-8d65-3d7bd0b2b322/sold
+`landorus-promo-bw43` · checked 2026-12-20 · https://alt.xyz/itm/3b14087c-e511-4ff0-8d65-3d7bd0b2b322/sold, https://alt.xyz/itm/0b5216f9-bf2b-491f-afd8-24480d699e37/sold
 
-- **PSA 9**: 1 sale, newest 2026-11-30 at $1,475
-- **PSA 8**: 1 sale, newest 2026-09-29 at $200
-- **PSA 7**: 3 sales, newest 2026-10-18 at $125
-- **PSA 6**: 1 sale, newest 2026-11-28 at $75
+- **PSA 9**: 6 sales, newest 2026-11-30 at $1,475
+- **PSA 8**: 6 sales, newest 2026-09-29 at $200
+- **PSA 7**: 7 sales, newest 2026-10-18 at $125
+- **PSA 6**: 8 sales, newest 2026-11-28 at $75
+- **PSA 5**: 2 sales, newest 2026-08-25 at $22
+- **PSA 4**: 2 sales, newest 2026-04-08 at $28
 - **CGC 9**: 1 sale, newest 2026-10-11 at $305
+- **CGC 8.5**: 1 sale, newest 2025-05-05 at $40
+- **CGC 8**: 3 sales, newest 2026-10-11 at $48
+- **CGC 7**: 4 sales, newest 2026-10-25 at $36
+- **BGS 8.5**: 1 sale, newest 2026-04-27 at $48
+- **CGC 5**: 1 sale, newest 2026-05-14 at $11
+- **CGC 7.5**: 1 sale, newest 2026-08-30 at $37
+- **CGC Authentic**: 1 sale, newest 2026-05-24 at $16
 
 ## 2011 Pokémon Black and White Promos Tropical Beach #BW28
 `tropical-beach-promo-bw28` · checked 2026-12-20 · https://alt.xyz/itm/394d21f6-7ee2-456f-943f-1c3f323e9ff7/sold
@@ -75555,10 +75564,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-03 at $125
 
 ## 2011 Pokémon Call of Legends Crosshatch-Play! Pokémon Fire Energy #89
-`fire-energy-call-of-legends-89` · checked 2026-12-20 · https://alt.xyz/itm/dfc260e9-dad2-4fd4-ae78-ad0caacbfe5b/sold
+`fire-energy-call-of-legends-89` · checked 2026-12-20 · https://alt.xyz/itm/dfc260e9-dad2-4fd4-ae78-ad0caacbfe5b/sold, https://alt.xyz/itm/d22fc299-f21c-4ae7-9b9e-b0cb90161beb/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-31 at $1,100
-- **PSA 8**: 1 sale, newest 2026-11-11 at $56
+- **PSA 10**: 16 sales, newest 2026-10-31 at $1,100
+- **PSA 9**: 15 sales, newest 2026-09-16 at $82
+- **PSA 8**: 10 sales, newest 2026-11-11 at $56
+- **PSA 7**: 3 sales, newest 2026-03-29 at $51
+- **PSA 5**: 1 sale, newest 2024-09-21 at $42
+- **CGC 10**: 5 sales, newest 2025-11-23 at $56
+- **CGC 9.5**: 1 sale, newest 2026-02-19 at $95
+- **CGC 8.5**: 1 sale, newest 2025-07-20 at $60
 
 ## 2011 Pokémon Call of Legends Eevee #56
 `eevee-call-of-legends-56` · checked 2026-12-20 · https://alt.xyz/itm/41f796e1-52cd-43c9-abc1-361f4855b86a/sold
