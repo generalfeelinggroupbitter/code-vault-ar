@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 417785 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 417911 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -80617,18 +80617,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9.5**: 1 sale, newest 2026-12-13 at $160
 
 ## 2012 Pokémon Black and White Next Destinies Regigigas Ex #99
-`regigigas-ex-next-destinies-99` · checked 2026-12-20 · https://alt.xyz/itm/0aef3ca3-38c5-4590-af56-c0f587bf1aa6/sold
+`regigigas-ex-next-destinies-99` · checked 2026-12-21 · https://alt.xyz/itm/0aef3ca3-38c5-4590-af56-c0f587bf1aa6/sold, https://alt.xyz/itm/b94d9232-7e66-4446-9b2d-7ccd1f20aed8/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-17 at $5,413
-- **PSA 8**: 2 sales, newest 2026-12-16 at $400
-- **PSA 7**: 2 sales, newest 2026-10-28 at $336
-- **PSA 6**: 2 sales, newest 2026-11-15 at $175
+- **PSA 9**: 12 sales, newest 2026-10-17 at $5,413
+- **PSA 8**: 15 sales, newest 2026-12-16 at $400
+- **PSA 7**: 15 sales, newest 2026-10-28 at $336
+- **PSA 6**: 13 sales, newest 2026-11-15 at $175
+- **PSA 5**: 1 sale, newest 2024-04-14 at $27
 - **PSA 4**: 1 sale, newest 2026-11-18 at $72
-- **PSA 1**: 2 sales, newest 2026-10-10 at $80
-- **CGC 9**: 1 sale, newest 2026-12-10 at $302
-- **CGC 8.5**: 3 sales, newest 2026-11-16 at $280
-- **CGC 6**: 1 sale, newest 2026-12-04 at $77
-- **CGC 6.5**: 1 sale, newest 2026-12-17 at $160
+- **PSA 1**: 8 sales, newest 2026-10-10 at $80
+- **CGC 9**: 3 sales, newest 2026-12-10 at $302
+- **CGC 8.5**: 5 sales, newest 2026-11-16 at $280
+- **BGS 8**: 1 sale, newest 2024-02-28 at $50
+- **CGC 4**: 1 sale, newest 2026-09-27 at $41
+- **CGC 5**: 1 sale, newest 2025-09-27 at $40
+- **CGC 5.5**: 1 sale, newest 2024-09-08 at $23
+- **CGC 6**: 2 sales, newest 2026-12-04 at $77
+- **CGC Authentic**: 1 sale, newest 2026-01-11 at $37
 
 ## 2012 Pokémon Black and White Next Destinies Reshiram Ex #22
 `reshiram-ex-next-destinies-22` · checked 2026-12-20 · https://alt.xyz/itm/8e52bb8d-72af-4c8d-a16e-d0251e998507/sold
@@ -82196,20 +82201,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8**: 1 sale, newest 2026-11-22 at $126
 
 ## 2012 Pokémon TCG Black & White Dragon Vault Promos Rayquaza #11
-`rayquaza-dragon-vault-promo-11` · checked 2026-12-20 · https://alt.xyz/itm/ea286638-23dd-4d11-9c57-c706fb674204/sold
+`rayquaza-dragon-vault-promo-11` · checked 2026-12-21 · https://alt.xyz/itm/ea286638-23dd-4d11-9c57-c706fb674204/sold, https://alt.xyz/itm/a7ae2136-a150-41c7-ae1a-ff92916bcc26/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-25 at $5,350
-- **PSA 8**: 13 sales, newest 2026-12-09 at $850
-- **PSA 7**: 6 sales, newest 2026-12-02 at $475
-- **PSA 6**: 7 sales, newest 2026-12-14 at $219
-- **PSA 4**: 2 sales, newest 2026-12-10 at $104
-- **PSA 3**: 1 sale, newest 2026-11-11 at $113
+- **PSA 10**: 5 sales, newest 2026-09-02 at $75,100
+- **PSA 9**: 16 sales, newest 2026-10-25 at $5,350
+- **PSA 8**: 15 sales, newest 2026-12-09 at $850
+- **PSA 7**: 14 sales, newest 2026-12-02 at $475
+- **PSA 6**: 16 sales, newest 2026-12-14 at $219
+- **PSA 5**: 2 sales, newest 2026-08-11 at $103
+- **PSA 4**: 4 sales, newest 2026-12-10 at $104
+- **PSA 3**: 3 sales, newest 2026-11-11 at $113
 - **PSA 1**: 1 sale, newest 2026-10-12 at $179
-- **CGC 8.5**: 1 sale, newest 2026-10-05 at $1,300
-- **CGC 8**: 1 sale, newest 2026-10-25 at $576
-- **CGC 7**: 1 sale, newest 2026-10-02 at $225
+- **CGC 10**: 2 sales, newest 2026-08-31 at $7,000
+- **CGC 9**: 2 sales, newest 2026-06-28 at $1,650
+- **CGC 8.5**: 3 sales, newest 2026-10-05 at $1,300
+- **CGC 8**: 3 sales, newest 2026-10-25 at $576
+- **CGC 7**: 4 sales, newest 2026-10-02 at $225
+- **BGS 9**: 1 sale, newest 2026-07-21 at $2,000
 - **BGS 8.5**: 1 sale, newest 2026-10-10 at $760
 - **BGS 8**: 1 sale, newest 2026-12-09 at $530
+- **CGC 5.5**: 1 sale, newest 2024-11-10 at $10
+- **CGC 6**: 1 sale, newest 2026-09-20 at $118
+- **CGC 7.5**: 1 sale, newest 2024-08-28 at $10
+- **CGC Authentic**: 1 sale, newest 2026-05-24 at $70
+- **PSA 8.5**: 1 sale, newest 2021-05-02 at $74
 
 ## 2012 Pokémon Team Plasma Battle Gift Set Japanese Giratina #002
 `giratina-japanese-team-plasma-battle-gift-set-2` · checked 2026-12-21 · https://alt.xyz/itm/e160057e-2715-44c9-936d-9b56c9b17314/sold, https://alt.xyz/itm/cbc607ad-98f3-42b8-92bc-702e862a744f/sold
