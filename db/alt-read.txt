@@ -10605,3 +10605,5 @@ full-art-groudon-ex-japanese-hail-blizzard-54 | ONEREAD-DONE | 2026-12-20 | repl
 oshawott-27 | ONEREAD-DONE | 2026-12-20 | replaced 5 sales (last 12 months + Alt's span per grade) with 60 from Alt; pop 15 grades
 samurott-holo-31 | ONEREAD-DONE | 2026-12-20 | replaced 16 sales (last 12 months + Alt's span per grade) with 69 from Alt; pop 18 grades
 palkia-call-of-legends-holo-sl8 | ONEREAD-DONE | 2026-12-20 | replaced 46 sales (last 12 months + Alt's span per grade) with 147 from Alt; pop 30 grades
+zekrom-holo-47 | ONEREAD-DONE | 2026-12-20 | replaced 22 sales (last 12 months + Alt's span per grade) with 97 from Alt; pop 24 grades
+reshiram-holo-26 | ONEREAD-DONE | 2026-12-20 | replaced 19 sales (last 12 months + Alt's span per grade) with 92 from Alt; pop 26 grades

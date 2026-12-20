@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 406167 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 406315 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -74885,16 +74885,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 5 sales, newest 2026-03-02 at $539
 
 ## 2011 Pokémon Black and White Holo Reshiram #26
-`reshiram-holo-26` · checked 2026-12-20 · https://alt.xyz/itm/4b424fd4-eb8b-47c3-95d9-0cee28bba0bd/sold
+`reshiram-holo-26` · checked 2026-12-20 · https://alt.xyz/itm/4b424fd4-eb8b-47c3-95d9-0cee28bba0bd/sold, https://alt.xyz/itm/01c2dfef-a3d2-4e81-9bc8-12045ab36ccc/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-03 at $2,713
-- **PSA 9**: 4 sales, newest 2026-11-29 at $300
-- **PSA 8**: 4 sales, newest 2026-11-22 at $138
-- **PSA 7**: 1 sale, newest 2026-11-15 at $110
-- **CGC 10**: 1 sale, newest 2026-10-10 at $280
-- **CGC 9.5**: 2 sales, newest 2026-10-25 at $110
-- **CGC 9**: 1 sale, newest 2026-11-15 at $76
+- **PSA 10**: 16 sales, newest 2026-12-03 at $2,713
+- **PSA 9**: 15 sales, newest 2026-11-29 at $305
+- **PSA 8**: 16 sales, newest 2026-11-22 at $138
+- **PSA 7**: 3 sales, newest 2026-11-15 at $110
+- **CGC 10**: 5 sales, newest 2026-10-10 at $280
+- **CGC 9.5**: 7 sales, newest 2026-10-25 at $110
+- **CGC 9**: 5 sales, newest 2026-11-15 at $76
+- **CGC 8.5**: 8 sales, newest 2026-09-02 at $17
+- **CGC 8**: 2 sales, newest 2026-12-13 at $19
+- **CGC 7**: 2 sales, newest 2026-09-02 at $16
 - **BGS 9.5**: 1 sale, newest 2026-09-23 at $133
+- **BGS 9**: 1 sale, newest 2026-04-26 at $12
+- **CGC 5**: 1 sale, newest 2025-10-12 at $7
+- **CGC Authentic**: 4 sales, newest 2026-11-04 at $14
+- **CGC Pristine 10**: 5 sales, newest 2026-11-08 at $2,040
+- **PSA Authentic**: 1 sale, newest 2025-07-03 at $90
 
 ## 2011 Pokémon Black and White Holo Samurott #31
 `samurott-holo-31` · checked 2026-12-20 · https://alt.xyz/itm/51599caa-b1c4-4aaf-bc56-68c6d6e2dfc9/sold, https://alt.xyz/itm/667b68f2-da8e-4f5f-a7d0-aa01f5886d81/sold, https://alt.xyz/itm/1cd56a80-77a6-4cf9-a667-4fff98ebc27b/sold
@@ -74959,13 +74967,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 4 sales, newest 2025-05-23 at $400
 
 ## 2011 Pokémon Black and White Holo Zekrom #47
-`zekrom-holo-47` · checked 2026-12-20 · https://alt.xyz/itm/16dee096-ed9c-403a-8e6e-fce5ec7ee2d3/sold
+`zekrom-holo-47` · checked 2026-12-20 · https://alt.xyz/itm/16dee096-ed9c-403a-8e6e-fce5ec7ee2d3/sold, https://alt.xyz/itm/c02d8d81-e20b-47fa-bf66-a82f8a0712ac/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-10 at $3,377
-- **PSA 9**: 7 sales, newest 2026-11-29 at $325
-- **PSA 8**: 4 sales, newest 2026-11-29 at $196
-- **CGC 10**: 1 sale, newest 2026-10-18 at $468
-- **CGC 9**: 5 sales, newest 2026-12-06 at $56
+- **PSA 10**: 16 sales, newest 2026-12-10 at $3,377
+- **PSA 9**: 16 sales, newest 2026-11-29 at $345
+- **PSA 8**: 15 sales, newest 2026-11-29 at $196
+- **PSA 7**: 6 sales, newest 2026-02-28 at $17
+- **PSA 6**: 2 sales, newest 2026-10-25 at $40
+- **PSA 4**: 1 sale, newest 2023-07-15 at $3
+- **CGC 10**: 3 sales, newest 2026-10-18 at $468
+- **CGC 9.5**: 4 sales, newest 2026-02-22 at $16
+- **CGC 9**: 14 sales, newest 2026-12-06 at $56
+- **CGC 8.5**: 3 sales, newest 2026-11-01 at $24
+- **CGC 7**: 2 sales, newest 2026-09-02 at $20
+- **CGC 5**: 2 sales, newest 2026-09-02 at $15
+- **CGC 6**: 1 sale, newest 2026-06-28 at $14
+- **CGC 7.5**: 1 sale, newest 2025-02-02 at $7
+- **CGC Pristine 10**: 11 sales, newest 2026-12-10 at $1,844
 
 ## 2011 Pokémon Black and White Holo Zoroark #71
 `zoroark-holo-71` · checked 2026-12-20 · https://alt.xyz/itm/48e5c0dd-e3cc-4af7-b85e-ada9fc75ac71/sold
