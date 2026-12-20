@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 408933 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 408988 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -74066,11 +74066,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-12-18 at $128
 
 ## 2011 Black & White Promos Japanese Battle Gift Set: Thundurus Vs Tornadus Victini #109
-`victini-japanese-promo-109` · checked 2026-12-20 · https://alt.xyz/itm/f99c3ba2-439a-4d8c-be69-5f147863175b/sold
+`victini-japanese-promo-109` · checked 2026-12-20 · https://alt.xyz/itm/f99c3ba2-439a-4d8c-be69-5f147863175b/sold, https://alt.xyz/itm/ffde127b-fc2d-476b-acc4-eb0029f1bd28/sold
 
-- **PSA 10**: 4 sales, newest 2026-10-18 at $797
-- **PSA 9**: 1 sale, newest 2026-11-05 at $150
-- **CGC 10**: 2 sales, newest 2026-12-05 at $123
+- **PSA 10**: 14 sales, newest 2026-10-18 at $797
+- **PSA 9**: 8 sales, newest 2026-11-05 at $150
+- **CGC 10**: 4 sales, newest 2026-12-05 at $123
 
 ## 2011 Black & White Promos Japanese Battle Gift Set: Thundurus Vs Tornadus Zekrom #111
 `zekrom-japanese-promo-111` · checked 2026-12-20 · https://alt.xyz/itm/7022fa6f-fcea-49fe-a08e-8c1c38b116f6/sold, https://alt.xyz/itm/dd9e3692-b6c0-4cc4-a0c0-508ba07f89e9/sold
@@ -76598,13 +76598,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2026-09-24 at $750
 
 ## 2011 Pokémon Call of Legends Reverse Holo Feraligatr #25
-`feraligatr-call-of-legends-reverse-holo-25` · checked 2026-12-20 · https://alt.xyz/itm/2d949a7a-6adc-4f87-b90f-9a7fa5b0e232/sold
+`feraligatr-call-of-legends-reverse-holo-25` · checked 2026-12-20 · https://alt.xyz/itm/2d949a7a-6adc-4f87-b90f-9a7fa5b0e232/sold, https://alt.xyz/itm/ca6df6fb-cded-46f0-b684-2abea14a3db2/sold
 
-- **PSA 9**: 2 sales, newest 2026-11-04 at $830
-- **PSA 8**: 1 sale, newest 2026-10-18 at $510
+- **PSA 10**: 3 sales, newest 2026-07-05 at $2,391
+- **PSA 9**: 11 sales, newest 2026-11-04 at $830
+- **PSA 8**: 16 sales, newest 2026-10-18 at $510
+- **PSA 7**: 1 sale, newest 2022-09-13 at $30
+- **PSA 6**: 1 sale, newest 2024-10-13 at $9
 - **CGC 9**: 1 sale, newest 2026-09-23 at $250
-- **CGC 8.5**: 2 sales, newest 2026-12-07 at $350
-- **CGC 8**: 1 sale, newest 2026-11-29 at $110
+- **CGC 8.5**: 5 sales, newest 2026-12-07 at $350
+- **CGC 8**: 3 sales, newest 2026-11-29 at $110
+- **BGS 8.5**: 1 sale, newest 2026-09-03 at $28
+- **CGC 5.5**: 1 sale, newest 2026-01-18 at $20
 
 ## 2011 Pokémon Call of Legends Reverse Holo Flareon #44
 `flareon-call-of-legends-reverse-holo-44` · checked 2026-12-20 · https://alt.xyz/itm/55f56318-f9ce-440d-8a0a-95d6b34bc77d/sold
