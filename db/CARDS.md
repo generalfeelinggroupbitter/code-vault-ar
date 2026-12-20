@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 422042 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 422101 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -78963,11 +78963,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6**: 1 sale, newest 2025-02-13 at $19
 
 ## 2012 Next Destinies English 2 White Bars To Left of Hp Holo Zoroark #102
-`zoroark-next-destinies-holo-102` · checked 2026-12-20 · https://alt.xyz/itm/df508555-8bda-43c3-8381-be12b84ddbfa/sold
+`zoroark-next-destinies-holo-102` · checked 2026-12-21 · https://alt.xyz/itm/df508555-8bda-43c3-8381-be12b84ddbfa/sold, https://alt.xyz/itm/f1966c8f-b86a-4e12-ba70-01a60185902a/sold
 
-- **PSA 7**: 3 sales, newest 2026-10-25 at $1,006
-- **PSA 6**: 3 sales, newest 2026-11-25 at $354
-- **CGC 8**: 1 sale, newest 2026-11-28 at $499
+- **PSA 9**: 1 sale, newest 2025-06-15 at $405
+- **PSA 8**: 6 sales, newest 2026-05-05 at $404
+- **PSA 7**: 4 sales, newest 2026-10-25 at $1,006
+- **PSA 6**: 6 sales, newest 2026-11-25 at $354
+- **PSA 4**: 1 sale, newest 2025-11-23 at $31
+- **PSA 3**: 3 sales, newest 2026-08-27 at $190
+- **CGC 8**: 3 sales, newest 2026-11-28 at $499
+- **CGC 7.5**: 1 sale, newest 2025-04-03 at $120
 
 ## 2012 Next Destinies English Cosmos Holo (Cos. Holo) Boundaries Crossed Blister Raichu #40
 `raichu-next-destinies-cosmos-holo-40` · checked 2026-12-20 · https://alt.xyz/itm/00e44f14-1d61-4aab-857b-e4d79e97d295/sold
@@ -82824,9 +82829,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 2 sales, newest 2024-12-05 at $50
 
 ## 2012 Pokémon Spiral Force Japanese 1st Edition Latios #39
-`latios-japanese-spiral-force-1st-edition-39` · checked 2026-12-20 · https://alt.xyz/itm/5732cb58-079f-448b-82c7-75993c7fa086/sold
+`latios-japanese-spiral-force-1st-edition-39` · checked 2026-12-21 · https://alt.xyz/itm/5732cb58-079f-448b-82c7-75993c7fa086/sold, https://alt.xyz/itm/10bc21e3-2afa-43c7-8fce-080ac382a53c/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-29 at $1,000
+- **PSA 10**: 16 sales, newest 2026-11-29 at $1,000
+- **PSA 9**: 9 sales, newest 2026-11-08 at $37
+- **PSA 8**: 5 sales, newest 2026-06-10 at $28
+- **PSA 7**: 4 sales, newest 2026-11-08 at $20
+- **PSA 6**: 1 sale, newest 2023-03-12 at $8
+- **CGC 10**: 2 sales, newest 2026-09-09 at $31
+- **CGC 9**: 2 sales, newest 2026-05-30 at $18
+- **CGC 8.5**: 1 sale, newest 2026-09-13 at $19
+- **CGC 8**: 3 sales, newest 2026-09-15 at $16
+- **CGC 7**: 1 sale, newest 2025-05-24 at $10
 
 ## 2012 Pokémon Spiral Force Japanese Holo 1st Edition Kingdra #38
 `kingdra-japanese-spiral-force-1st-edition-holo-38` · checked 2026-12-20 · https://alt.xyz/itm/ba213cd0-fa4c-41ec-9180-6a2766a45a85/sold
