@@ -10698,3 +10698,5 @@ lightning-energy-call-of-legends-promo-9195 | ONEREAD-DONE | 2026-12-20 | replac
 darumaka-japanese-promo-48 | ONEREAD-DONE | 2026-12-20 | replaced 2 sales (last 12 months + Alt's span per grade) with 7 from Alt; pop 4 grades
 grass-energy-call-of-legends-promo-holo-8895 | ONEREAD-DONE | 2026-12-20 | replaced 6 sales (last 12 months + Alt's span per grade) with 63 from Alt; pop 23 grades
 pikachu-japanese-hail-blizzard-1st-edition-23 | ONEREAD-DONE | 2026-12-20 | replaced 12 sales (last 12 months + Alt's span per grade) with 51 from Alt; pop 23 grades
+eevee-call-of-legends-reverse-holo-56 | ONEREAD-DONE | 2026-12-20 | replaced 12 sales (last 12 months + Alt's span per grade) with 55 from Alt; pop 20 grades
+lucario-call-of-legends-cracked-ice-holo-14 | ONEREAD-DONE | 2026-12-20 | replaced 6 sales (last 12 months + Alt's span per grade) with 73 from Alt; pop 21 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 409460 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 409570 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -74206,12 +74206,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2025-12-14 at $33
 
 ## 2011 Call of Legends English Reverse Holo Eevee #56
-`eevee-call-of-legends-reverse-holo-56` · checked 2026-12-20 · https://alt.xyz/itm/9d5aa9d1-9af1-45bd-966f-a2e5d1b6ab43/sold
+`eevee-call-of-legends-reverse-holo-56` · checked 2026-12-20 · https://alt.xyz/itm/9d5aa9d1-9af1-45bd-966f-a2e5d1b6ab43/sold, https://alt.xyz/itm/a56a2ddc-461a-450f-a2f9-0d116ef00e27/sold
 
-- **PSA 9**: 4 sales, newest 2026-12-09 at $735
-- **PSA 8**: 4 sales, newest 2026-12-14 at $143
-- **PSA 6**: 2 sales, newest 2026-11-09 at $71
-- **CGC 9.5**: 2 sales, newest 2026-10-18 at $840
+- **PSA 10**: 4 sales, newest 2026-09-20 at $13,800
+- **PSA 9**: 16 sales, newest 2026-12-09 at $735
+- **PSA 8**: 16 sales, newest 2026-12-14 at $143
+- **PSA 7**: 3 sales, newest 2026-06-19 at $49
+- **PSA 6**: 4 sales, newest 2026-11-09 at $71
+- **PSA 5**: 1 sale, newest 2022-09-14 at $15
+- **CGC 10**: 1 sale, newest 2026-04-10 at $400
+- **CGC 9.5**: 3 sales, newest 2026-10-18 at $840
+- **CGC 9**: 1 sale, newest 2026-09-26 at $191
+- **CGC 8.5**: 3 sales, newest 2025-12-19 at $35
+- **CGC 8**: 1 sale, newest 2026-03-18 at $38
+- **CGC 7.5**: 1 sale, newest 2024-11-10 at $11
+- **CGC Authentic**: 1 sale, newest 2026-06-28 at $20
 
 ## 2011 Call of Legends English Reverse Holo Fire Energy #89
 `fire-energy-call-of-legends-reverse-holo-89` · checked 2026-12-20 · https://alt.xyz/itm/7abce5b9-d658-4162-b927-c5e72f7f3807/sold
@@ -76530,12 +76539,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2025-11-16 at $312
 
 ## 2011 Pokémon Call of Legends Retort Theme Deck Cracked Ice Holo Lucario #14
-`lucario-call-of-legends-cracked-ice-holo-14` · checked 2026-12-20 · https://alt.xyz/itm/490bb914-bd60-4a83-bd70-9545d4164667/sold
+`lucario-call-of-legends-cracked-ice-holo-14` · checked 2026-12-20 · https://alt.xyz/itm/490bb914-bd60-4a83-bd70-9545d4164667/sold, https://alt.xyz/itm/98fc251d-4009-41d6-b9ba-214d3f78f145/sold
 
-- **PSA 8**: 2 sales, newest 2026-11-04 at $522
-- **PSA 4**: 1 sale, newest 2026-11-05 at $74
-- **CGC 8.5**: 2 sales, newest 2026-12-14 at $223
-- **CGC 7**: 1 sale, newest 2026-10-24 at $70
+- **PSA 10**: 13 sales, newest 2026-12-06 at $45,600
+- **PSA 9**: 13 sales, newest 2026-10-11 at $3,250
+- **PSA 8**: 15 sales, newest 2026-11-02 at $380
+- **PSA 7**: 14 sales, newest 2026-11-05 at $127
+- **PSA 6**: 2 sales, newest 2026-07-26 at $21
+- **CGC 10**: 3 sales, newest 2026-11-29 at $2,520
+- **CGC 9.5**: 2 sales, newest 2026-10-15 at $1,113
+- **CGC 9**: 2 sales, newest 2026-03-12 at $55
+- **CGC 8.5**: 3 sales, newest 2026-08-30 at $31
+- **CGC 8**: 1 sale, newest 2024-12-20 at $3
+- **BGS 9**: 3 sales, newest 2026-09-03 at $71
+- **BGS 8.5**: 1 sale, newest 2026-11-04 at $335
+- **CGC 5.5**: 1 sale, newest 2024-06-16 at $6
 
 ## 2011 Pokémon Call of Legends Reverse Foil Ho-Oh #9
 `ho-oh-call-of-legends-reverse-holo-9` · checked 2026-12-20 · https://alt.xyz/itm/9103e7f0-058b-406e-bc3c-aa8c8567ce9d/sold
