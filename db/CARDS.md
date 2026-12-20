@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 416871 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 416898 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -79878,16 +79878,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7**: 1 sale, newest 2025-07-07 at $6
 
 ## 2012 Pokémon Black and White Dark Explorers Reverse Holo Eevee #83
-`eevee-dark-explorers-reverse-holo-83` · checked 2026-12-20 · https://alt.xyz/itm/c637986a-2161-4ea7-b981-c6bc0c0341ac/sold
+`eevee-dark-explorers-reverse-holo-83` · checked 2026-12-21 · https://alt.xyz/itm/c637986a-2161-4ea7-b981-c6bc0c0341ac/sold, https://alt.xyz/itm/1abbd622-eb0d-4b91-a923-ef288d4d53de/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-29 at $8,700
-- **PSA 9**: 2 sales, newest 2026-10-19 at $255
+- **PSA 10**: 4 sales, newest 2026-10-29 at $8,700
+- **PSA 9**: 7 sales, newest 2026-10-19 at $255
+- **PSA 8**: 5 sales, newest 2026-04-26 at $21
 
 ## 2012 Pokémon Black and White Dark Explorers Reverse Holo Eevee #84
-`eevee-dark-explorers-reverse-holo-84` · checked 2026-12-20 · https://alt.xyz/itm/8ffed96a-d61d-4833-a736-b5d7b26bef73/sold
+`eevee-dark-explorers-reverse-holo-84` · checked 2026-12-21 · https://alt.xyz/itm/8ffed96a-d61d-4833-a736-b5d7b26bef73/sold, https://alt.xyz/itm/94389b4e-de3f-4db9-b55f-2d3da62aeccb/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-29 at $8,550
-- **PSA 9**: 1 sale, newest 2026-10-01 at $302
+- **PSA 10**: 6 sales, newest 2026-10-29 at $8,550
+- **PSA 9**: 7 sales, newest 2026-10-01 at $302
+- **PSA 8**: 5 sales, newest 2026-03-24 at $36
 - **PSA 6**: 1 sale, newest 2026-10-01 at $80
 
 ## 2012 Pokémon Black and White Dark Explorers Reverse Holo Espeon #48
