@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 420634 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 420748 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -82328,11 +82328,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-10-04 at $5,500
 
 ## 2012 Pokémon Next Destinies Test Print Without Text Mewtwo Ex
-`mewtwo-ex-next-destinies-test-print` · checked 2026-12-20 · https://alt.xyz/itm/01d16bf5-e92c-49c5-8e6a-08c240171303/sold
+`mewtwo-ex-next-destinies-test-print` · checked 2026-12-21 · https://alt.xyz/itm/01d16bf5-e92c-49c5-8e6a-08c240171303/sold, https://alt.xyz/itm/9ccb017d-ad24-40b2-bdad-af23cd13db29/sold
 
-- **CGC 8.5**: 2 sales, newest 2026-10-11 at $1,600
-- **CGC 8**: 2 sales, newest 2026-11-29 at $976
-- **CGC 7**: 1 sale, newest 2026-10-14 at $1,150
+- **PSA 10**: 4 sales, newest 2026-11-28 at $205,000
+- **PSA 9**: 12 sales, newest 2026-12-17 at $2,040
+- **PSA 8**: 9 sales, newest 2026-11-29 at $862
+- **PSA 7**: 16 sales, newest 2026-12-06 at $487
+- **PSA 6**: 16 sales, newest 2026-11-11 at $280
+- **PSA 5**: 9 sales, newest 2026-08-15 at $175
+- **PSA 4**: 3 sales, newest 2025-10-25 at $61
+- **PSA 3**: 3 sales, newest 2026-04-10 at $98
+- **PSA 2**: 1 sale, newest 2024-07-15 at $35
+- **PSA 1**: 7 sales, newest 2026-10-30 at $165
+- **CGC 9**: 15 sales, newest 2026-08-30 at $1,020
+- **CGC 8.5**: 5 sales, newest 2026-08-05 at $250
+- **CGC 8**: 3 sales, newest 2026-11-16 at $350
+- **BGS 9**: 3 sales, newest 2026-08-20 at $2,064
+- **BGS 8.5**: 1 sale, newest 2022-04-08 at $51
+- **BGS 8**: 2 sales, newest 2025-08-17 at $144
+- **BGS 7.5**: 2 sales, newest 2026-12-19 at $320
+- **CGC 4.5**: 1 sale, newest 2026-02-02 at $90
+- **CGC 5**: 1 sale, newest 2026-12-06 at $110
+- **CGC 6**: 1 sale, newest 2024-07-03 at $75
+- **CGC 6.5**: 1 sale, newest 2024-12-29 at $31
+- **CGC 7.5**: 2 sales, newest 2026-11-12 at $510
+- **SGC 5**: 1 sale, newest 2024-06-01 at $16
+- **SGC 9**: 1 sale, newest 2022-03-29 at $100
 
 ## 2012 Pokémon Plasma Gale 1st Edition Japanese Cobalion Ex #73
 `cobalion-ex-japanese-plasma-gale-1st-edition-73` · checked 2026-12-20 · https://alt.xyz/itm/f651a6f8-7f45-4012-9306-397e7aa9b97f/sold
