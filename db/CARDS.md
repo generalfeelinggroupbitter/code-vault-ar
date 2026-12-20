@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 409069 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 409180 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -75173,18 +75173,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-03 at $1,380
 
 ## 2011 Pokémon Black and White Japanese Promos Dark Rush Pack Umbreon #115BWP
-`umbreon-japanese-promo-115` · checked 2026-12-20 · https://alt.xyz/itm/88ea1b15-799c-4c86-a06b-ee8519be358e/sold
+`umbreon-japanese-promo-115` · checked 2026-12-20 · https://alt.xyz/itm/88ea1b15-799c-4c86-a06b-ee8519be358e/sold, https://alt.xyz/itm/053fb347-2ce1-4898-95b2-c8a08bba4370/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-17 at $715
-- **PSA 9**: 7 sales, newest 2026-11-26 at $178
-- **PSA 8**: 3 sales, newest 2026-10-21 at $78
-- **PSA 7**: 2 sales, newest 2026-12-08 at $67
-- **PSA 5**: 1 sale, newest 2026-11-07 at $73
+- **PSA 10**: 16 sales, newest 2026-12-01 at $470
+- **PSA 9**: 16 sales, newest 2026-11-26 at $178
+- **PSA 8**: 15 sales, newest 2026-10-21 at $78
+- **PSA 7**: 12 sales, newest 2026-12-08 at $67
+- **PSA 6**: 8 sales, newest 2026-12-06 at $43
+- **PSA 5**: 9 sales, newest 2026-11-07 at $73
+- **PSA 4**: 2 sales, newest 2026-10-11 at $41
 - **PSA 1**: 1 sale, newest 2026-11-04 at $59
-- **CGC 8.5**: 1 sale, newest 2026-12-08 at $72
+- **CGC 10**: 4 sales, newest 2026-05-31 at $252
+- **CGC 9**: 4 sales, newest 2026-11-24 at $54
+- **CGC 8.5**: 2 sales, newest 2026-12-08 at $72
+- **CGC 8**: 1 sale, newest 2025-02-07 at $48
 - **CGC 7**: 1 sale, newest 2026-12-09 at $115
-- **BGS 9.5**: 1 sale, newest 2026-10-03 at $440
+- **BGS 9.5**: 2 sales, newest 2026-10-03 at $440
 - **BGS 9**: 1 sale, newest 2026-12-15 at $175
+- **BGS 8.5**: 1 sale, newest 2023-09-13 at $45
+- **CGC 7.5**: 1 sale, newest 2023-12-18 at $24
+- **CGC Authentic**: 1 sale, newest 2026-06-14 at $54
+- **CGC Pristine 10**: 1 sale, newest 2026-09-04 at $650
+- **Factory Sealed**: 3 sales, newest 2026-11-05 at $200
+- **SGC 9**: 1 sale, newest 2025-09-30 at $39
 
 ## 2011 Pokémon Black and White Legendary Treasure Black Star Promo Holo Eevee #BW97
 `eevee-legendary-treasure-star-promo-holo-bw97` · checked 2026-12-20 · https://alt.xyz/itm/6b647942-a77c-4b71-9c7f-0c45744ec103/sold
@@ -75411,13 +75422,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2026-11-01 at $710
 
 ## 2011 Pokémon Black and White Psycho Drive Japanese 1st Edition Shaymin Ex #53
-`shaymin-ex-japanese-psycho-drive-1st-edition-53` · checked 2026-12-20 · https://alt.xyz/itm/594b2e83-f4ef-404e-8f80-a3395050ed38/sold
+`shaymin-ex-japanese-psycho-drive-1st-edition-53` · checked 2026-12-20 · https://alt.xyz/itm/594b2e83-f4ef-404e-8f80-a3395050ed38/sold, https://alt.xyz/itm/64dd3562-4f4c-488b-ad8a-9f3fe7a673c0/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-18 at $560
-- **PSA 9**: 5 sales, newest 2026-11-22 at $128
-- **PSA 8**: 1 sale, newest 2026-11-16 at $120
+- **PSA 10**: 16 sales, newest 2026-12-18 at $560
+- **PSA 9**: 16 sales, newest 2026-11-22 at $128
+- **PSA 8**: 7 sales, newest 2026-11-16 at $120
+- **PSA 7**: 5 sales, newest 2026-07-21 at $70
+- **PSA 6**: 2 sales, newest 2026-09-12 at $80
+- **PSA 3**: 1 sale, newest 2026-07-05 at $28
 - **PSA 1**: 1 sale, newest 2026-10-07 at $115
-- **CGC 10**: 1 sale, newest 2026-12-02 at $138
+- **CGC 10**: 5 sales, newest 2026-12-02 at $138
+- **CGC 9.5**: 1 sale, newest 2026-05-03 at $56
+- **CGC 9**: 2 sales, newest 2026-03-02 at $75
+- **CGC 4.5**: 1 sale, newest 2026-11-10 at $20
+- **CGC 6**: 1 sale, newest 2026-11-01 at $34
+- **CGC 7.5**: 1 sale, newest 2025-02-24 at $9
 
 ## 2011 Pokémon Black and White Psycho Drive Japanese Kyogre Ex #54
 `kyogre-ex-japanese-psycho-drive-54` · checked 2026-12-20 · https://alt.xyz/itm/99d8a189-316f-4ac4-8bad-68c9621d985e/sold
