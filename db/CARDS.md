@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 421887 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 421967 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -81327,13 +81327,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2024-11-16 at $27
 
 ## 2012 Pokémon Black and White Promo Japanese Eevee Collection Vaporeon #184BWP
-`vaporeon-japanese-promo-184` · checked 2026-12-20 · https://alt.xyz/itm/9a32ea00-fd56-4d29-9036-20846a6bfefc/sold
+`vaporeon-japanese-promo-184` · checked 2026-12-21 · https://alt.xyz/itm/9a32ea00-fd56-4d29-9036-20846a6bfefc/sold, https://alt.xyz/itm/2eed4662-5af9-44a1-a553-ea62df8f2416/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-23 at $910
-- **PSA 9**: 3 sales, newest 2026-10-18 at $330
-- **PSA 8**: 3 sales, newest 2026-12-13 at $113
-- **PSA 7**: 1 sale, newest 2026-11-12 at $90
-- **PSA 6**: 1 sale, newest 2026-11-19 at $50
+- **PSA 10**: 16 sales, newest 2026-11-23 at $910
+- **PSA 9**: 15 sales, newest 2026-10-18 at $330
+- **PSA 8**: 9 sales, newest 2026-12-13 at $113
+- **PSA 7**: 4 sales, newest 2026-11-12 at $90
+- **PSA 6**: 6 sales, newest 2026-11-19 at $50
+- **PSA 5**: 4 sales, newest 2026-11-20 at $34
+- **PSA 4**: 4 sales, newest 2026-02-26 at $50
+- **CGC 9**: 2 sales, newest 2026-03-14 at $62
+- **CGC 7**: 1 sale, newest 2023-11-24 at $37
+- **CGC 6**: 1 sale, newest 2023-12-17 at $30
+- **CGC Pristine 10**: 3 sales, newest 2025-08-10 at $355
 
 ## 2012 Pokémon Black and White Promo Japanese Espeon #187BWP
 `espeon-japanese-promo-187` · checked 2026-12-21 · https://alt.xyz/itm/809cdf61-6fd1-4e68-8f47-9012cc42e12d/sold, https://alt.xyz/itm/1db7f683-7167-4cf6-b5bb-58f75dec73d1/sold
@@ -82821,10 +82827,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 2 sales, newest 2026-11-05 at $52
 
 ## 2012 Pokémon TCG Black & White Dragon Vault Promos Druddigon #17
-`druddigon-dragon-vault-promo-17` · checked 2026-12-20 · https://alt.xyz/itm/ea98618d-99a1-40d2-a931-4624946836e5/sold
+`druddigon-dragon-vault-promo-17` · checked 2026-12-21 · https://alt.xyz/itm/ea98618d-99a1-40d2-a931-4624946836e5/sold, https://alt.xyz/itm/91147b12-db11-410f-97a0-ed0ce1ac8aee/sold
 
-- **PSA 9**: 1 sale, newest 2026-11-04 at $1,025
-- **PSA 8**: 1 sale, newest 2026-11-18 at $203
+- **PSA 9**: 7 sales, newest 2026-11-04 at $1,025
+- **PSA 8**: 13 sales, newest 2026-11-18 at $203
+- **PSA 7**: 2 sales, newest 2026-08-15 at $100
+- **PSA 6**: 2 sales, newest 2025-02-23 at $6
+- **CGC 9.5**: 1 sale, newest 2025-06-21 at $42
+- **CGC 8.5**: 2 sales, newest 2026-10-04 at $19
+- **CGC Authentic**: 3 sales, newest 2026-11-29 at $25
 
 ## 2012 Pokémon TCG Black & White Dragon Vault Promos Latias #9
 `latias-dragon-vault-promo-9` · checked 2026-12-20 · https://alt.xyz/itm/95bcbf19-6632-4d57-82b7-b7e1bbb64179/sold
