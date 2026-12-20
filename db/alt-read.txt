@@ -10783,3 +10783,5 @@ oshawott-star-promo-holo-bw03 | ONEREAD-DONE | 2026-12-20 | replaced 7 sales (la
 metal-energy-call-of-legends-promo-9595 | ONEREAD-DONE | 2026-12-20 | replaced 3 sales (last 12 months + Alt's span per grade) with 63 from Alt; pop 21 grades
 zorua-star-promo-bw12 | ONEREAD-DONE | 2026-12-20 | replaced 4 sales (last 12 months + Alt's span per grade) with 20 from Alt; pop 14 grades
 espeon-japanese-dark-rush-1st-edition-33 | ONEREAD-DONE | 2026-12-20 | replaced 4 sales (last 12 months + Alt's span per grade) with 48 from Alt; pop 13 grades
+klinklang-holo-cracked-ice-holo-76 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 35 from Alt; pop 17 grades
+darmanitan-prerelease-25 | ONEREAD-DONE | 2026-12-21 | replaced 5 sales (last 12 months + Alt's span per grade) with 27 from Alt; pop 11 grades

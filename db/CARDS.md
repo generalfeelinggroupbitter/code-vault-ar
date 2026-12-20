@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 411529 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 411584 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -74414,9 +74414,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-12-13 at $85
 
 ## 2011 Pokémon Black & White Cracked Ice Klinklang Holo #76
-`klinklang-holo-cracked-ice-holo-76` · checked 2026-12-20 · https://alt.xyz/itm/65f00716-4993-4d6e-9134-a33d00bd3555/sold
+`klinklang-holo-cracked-ice-holo-76` · checked 2026-12-21 · https://alt.xyz/itm/65f00716-4993-4d6e-9134-a33d00bd3555/sold, https://alt.xyz/itm/8612134a-a68f-49fb-94ed-03083f4b001b/sold
 
-- **PSA 8**: 2 sales, newest 2026-10-27 at $300
+- **PSA 10**: 1 sale, newest 2026-11-29 at $2,190
+- **PSA 9**: 11 sales, newest 2026-11-29 at $228
+- **PSA 8**: 14 sales, newest 2026-11-22 at $98
+- **PSA 7**: 1 sale, newest 2022-08-22 at $8
+- **PSA 6**: 1 sale, newest 2023-07-30 at $15
+- **CGC 9**: 1 sale, newest 2026-02-08 at $7
+- **CGC 8**: 2 sales, newest 2026-12-15 at $5
+- **BGS 9.5**: 1 sale, newest 2021-04-16 at $75
+- **CGC 6.5**: 2 sales, newest 2025-09-28 at $7
+- **CGC Authentic**: 1 sale, newest 2025-08-24 at $6
 
 ## 2011 Pokémon Black & White Crosshatch-2011 Pokémon League Oshawott #27
 `oshawott-27` · checked 2026-12-20 · https://alt.xyz/itm/6ae3ef3c-8cb8-444e-9adf-54e38b323def/sold, https://alt.xyz/itm/8c64b55a-19cc-41fb-af70-54f41f0a317f/sold
@@ -74503,12 +74512,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-11-15 at $103
 
 ## 2011 Pokémon Black & White Prerelease Darmanitan #25
-`darmanitan-prerelease-25` · checked 2026-12-20 · https://alt.xyz/itm/8f084817-8235-4561-9d04-73278aaf9050/sold
+`darmanitan-prerelease-25` · checked 2026-12-21 · https://alt.xyz/itm/8f084817-8235-4561-9d04-73278aaf9050/sold, https://alt.xyz/itm/70d8a0b5-739d-4838-90c3-55c1acb8e1a5/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-04 at $300
+- **PSA 10**: 5 sales, newest 2024-10-27 at $100
+- **PSA 9**: 11 sales, newest 2026-10-04 at $300
 - **PSA 8**: 2 sales, newest 2026-10-21 at $175
-- **PSA 7**: 1 sale, newest 2026-09-25 at $50
-- **CGC 8**: 1 sale, newest 2026-09-22 at $55
+- **PSA 7**: 2 sales, newest 2026-09-25 at $50
+- **CGC 9**: 1 sale, newest 2026-02-16 at $16
+- **CGC 8.5**: 3 sales, newest 2026-11-22 at $12
+- **CGC 8**: 2 sales, newest 2026-09-22 at $55
+- **CGC 7.5**: 1 sale, newest 2026-11-22 at $10
 
 ## 2011 Pokémon Black & White Promo Battle Road Autumn-2nd Place Victory Cup #BW30
 `victory-cup-promo-bw30` · checked 2026-12-20 · https://alt.xyz/itm/9b2a0988-73d2-42f6-a3a2-9e34077eab80/sold
