@@ -1,0 +1,37 @@
+{
+ "id": "beautifly-japanese-emerald-break-1st-edition-5",
+ "name": "2015 Pokémon Emerald Break 1st Edition Japanese Beautifly #5",
+ "game": "pokemon",
+ "match": [
+  "BEAUTIFLY",
+  "EMERALD BREAK",
+  "5"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-19",
+   "g": "PSA 10",
+   "usd": 195,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-30",
+   "g": "PSA 10",
+   "usd": 100,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/5876f8d5-5908-4450-b4af-56276abf4eff/sold"
+ ],
+ "note": "Era sweep 2015 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

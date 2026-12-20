@@ -1,0 +1,75 @@
+{
+ "id": "camerupt-ex-primal-clash-146",
+ "name": "2015 Pokémon XY Primal Clash Camerupt Ex #146",
+ "game": "pokemon",
+ "match": [
+  "CAMERUPT EX",
+  "PRIMAL CLASH",
+  "146"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-12",
+   "g": "PSA 8",
+   "usd": 53,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-12",
+   "g": "PSA 8",
+   "usd": 76,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-29",
+   "g": "PSA 10",
+   "usd": 18155,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-10-06",
+   "g": "PSA 8",
+   "usd": 90,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-05",
+   "g": "PSA 8",
+   "usd": 70,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-05",
+   "g": "PSA 8",
+   "usd": 99,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-26",
+   "g": "PSA 9",
+   "usd": 175,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-24",
+   "g": "PSA 9",
+   "usd": 179,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/35873a48-c7bc-4736-8585-62c738492477/sold"
+ ],
+ "note": "Era sweep 2015 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

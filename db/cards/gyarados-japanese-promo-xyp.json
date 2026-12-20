@@ -1,0 +1,65 @@
+{
+ "id": "gyarados-japanese-promo-xyp",
+ "name": "2015 Pokémon XY Promo Japanese Pokémon Center Hiroshima Gyarados #XYP",
+ "game": "pokemon",
+ "match": [
+  "GYARADOS"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-17",
+   "g": "PSA 10",
+   "usd": 6665,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-11-19",
+   "g": "PSA 10",
+   "usd": 6986,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-11-01",
+   "g": "PSA 10",
+   "usd": 7768,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-21",
+   "g": "PSA 9",
+   "usd": 3800,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-15",
+   "g": "PSA 10",
+   "usd": 9944,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-10-09",
+   "g": "PSA 10",
+   "usd": 8000,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-08",
+   "g": "BGS 10",
+   "usd": 8700,
+   "v": "Alt-reported Alt (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/4f1299db-da86-40f9-a17e-1276237cb600/sold"
+ ],
+ "note": "Era sweep 2015 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

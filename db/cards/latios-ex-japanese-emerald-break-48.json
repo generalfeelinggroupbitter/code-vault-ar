@@ -1,0 +1,55 @@
+{
+ "id": "latios-ex-japanese-emerald-break-48",
+ "name": "2015 Pokémon XY Emerald Break Japanese Latios Ex #48",
+ "game": "pokemon",
+ "match": [
+  "LATIOS EX",
+  "EMERALD BREAK",
+  "48"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-07",
+   "g": "PSA 10",
+   "usd": 286,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-25",
+   "g": "PSA 10",
+   "usd": 116,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-04",
+   "g": "PSA 10",
+   "usd": 91,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-26",
+   "g": "PSA 10",
+   "usd": 91,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-23",
+   "g": "PSA 10",
+   "usd": 91,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/9b28128d-9f7d-4264-8adc-d074fb8ed977/sold"
+ ],
+ "note": "Era sweep 2015 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

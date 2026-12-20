@@ -1,0 +1,43 @@
+{
+ "id": "reshiram-japanese-6-emerald-break-51",
+ "name": "2015 Pokémon XY 6 Emerald Break Unlimited Japanese Reshiram #51",
+ "game": "pokemon",
+ "match": [
+  "RESHIRAM",
+  "6 EMERALD BREAK",
+  "51"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-16",
+   "g": "PSA 10",
+   "usd": 140,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-06",
+   "g": "PSA 10",
+   "usd": 110,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-09-27",
+   "g": "PSA 10",
+   "usd": 70,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/12cdc58e-69d1-4ecc-a29d-cb137633c744/sold"
+ ],
+ "note": "Era sweep 2015 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

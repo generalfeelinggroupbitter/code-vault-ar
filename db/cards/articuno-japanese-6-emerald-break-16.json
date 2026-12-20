@@ -1,0 +1,49 @@
+{
+ "id": "articuno-japanese-6-emerald-break-16",
+ "name": "2015 Pokémon XY 6 Emerald Break Unlimited Japanese Articuno #16",
+ "game": "pokemon",
+ "match": [
+  "ARTICUNO",
+  "6 EMERALD BREAK",
+  "16"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-22",
+   "g": "PSA 10",
+   "usd": 106,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-24",
+   "g": "PSA 10",
+   "usd": 197,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-22",
+   "g": "PSA 10",
+   "usd": 149,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-05",
+   "g": "PSA 10",
+   "usd": 258,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/395194c4-034b-4085-8eef-b6fddb5f9d95/sold"
+ ],
+ "note": "Era sweep 2015 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

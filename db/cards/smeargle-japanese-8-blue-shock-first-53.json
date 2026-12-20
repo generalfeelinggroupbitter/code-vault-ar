@@ -1,0 +1,67 @@
+{
+ "id": "smeargle-japanese-8-blue-shock-first-53",
+ "name": "2015 Pokémon XY 8 Blue Shock First Edition Japanese Smeargle #53",
+ "game": "pokemon",
+ "match": [
+  "SMEARGLE",
+  "8 BLUE SHOCK FIRST",
+  "53"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-19",
+   "g": "PSA 10",
+   "usd": 276,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-27",
+   "g": "PSA 10",
+   "usd": 255,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-21",
+   "g": "PSA 10",
+   "usd": 148,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-04",
+   "g": "PSA 10",
+   "usd": 235,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-29",
+   "g": "PSA 10",
+   "usd": 450,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-25",
+   "g": "PSA 10",
+   "usd": 219,
+   "v": "Alt-reported CardHobby (auction)"
+  },
+  {
+   "d": "2026-10-14",
+   "g": "PSA 10",
+   "usd": 297,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/2f020bed-3765-4420-b5b7-3ae05feb8bb8/sold"
+ ],
+ "note": "Era sweep 2015 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

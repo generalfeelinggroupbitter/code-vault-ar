@@ -1,0 +1,43 @@
+{
+ "id": "flareon-japanese-bandit-ring-1st-edition-13",
+ "name": "2015 Pokémon Bandit Ring 1st Edition Japanese Flareon #13",
+ "game": "pokemon",
+ "match": [
+  "FLAREON",
+  "BANDIT RING",
+  "13"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-08",
+   "g": "PSA 10",
+   "usd": 71,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-12-02",
+   "g": "PSA 10",
+   "usd": 69,
+   "v": "Alt-reported CardHobby (auction)"
+  },
+  {
+   "d": "2026-10-28",
+   "g": "PSA 9",
+   "usd": 79,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/62e197ea-789b-44c9-b725-6c5d7873d528/sold"
+ ],
+ "note": "Era sweep 2015 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

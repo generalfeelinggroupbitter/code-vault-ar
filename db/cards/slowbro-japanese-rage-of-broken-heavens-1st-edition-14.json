@@ -1,0 +1,49 @@
+{
+ "id": "slowbro-japanese-rage-of-broken-heavens-1st-edition-14",
+ "name": "2015 Pokémon Rage of the Broken Heavens 1st Edition Japanese Slowbro #14",
+ "game": "pokemon",
+ "match": [
+  "SLOWBRO",
+  "RAGE OF BROKEN HEAVENS",
+  "14"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-08",
+   "g": "PSA 10",
+   "usd": 172,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-21",
+   "g": "PSA 10",
+   "usd": 153,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-10",
+   "g": "PSA 10",
+   "usd": 132,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-27",
+   "g": "PSA 10",
+   "usd": 200,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/bea518c7-c8b8-42a8-8400-698b97244f1c/sold"
+ ],
+ "note": "Era sweep 2015 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

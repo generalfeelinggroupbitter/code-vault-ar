@@ -1,0 +1,39 @@
+{
+ "id": "kyogre-ex-card-game-7-eleven-purchase-giveaway-152",
+ "name": "2015 Pokémon XY Pokémon Card Game and 7-Eleven Purchase Giveaway Kyogre Ex #152XYP",
+ "game": "pokemon",
+ "match": [
+  "KYOGRE EX",
+  "CARD GAME 7 ELEVEN PURCHASE GIVEAWAY",
+  "152XYP"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-20",
+   "g": "PSA 10",
+   "usd": 390,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-09-25",
+   "g": "PSA 10",
+   "usd": 280,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/b3607845-020b-47ca-99b4-09e4c8b17da7/sold"
+ ],
+ "note": "Era sweep 2015 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

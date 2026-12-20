@@ -1,0 +1,38 @@
+{
+ "id": "congratulations-welcome-to-the-pokemon-world-championships-2015-insert-cards",
+ "name": "2015 Pokémon Insert Cards Welcome Kit Congratulations! Welcome To the Pokémon World Championships 2015",
+ "game": "pokemon",
+ "match": [
+  "CONGRATULATIONS WELCOME TO THE POKEMON WORLD CHAMPIONSHIPS 2015",
+  "INSERT CARDS"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-01",
+   "g": "PSA 9",
+   "usd": 150,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-10-04",
+   "g": "PSA 9",
+   "usd": 151,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/995afaa9-1ccc-47c6-b11d-1e706f8ab746/sold"
+ ],
+ "note": "Era sweep 2015 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

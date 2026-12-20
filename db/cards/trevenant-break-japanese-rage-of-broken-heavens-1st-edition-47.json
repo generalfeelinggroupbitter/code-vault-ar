@@ -1,0 +1,37 @@
+{
+ "id": "trevenant-break-japanese-rage-of-broken-heavens-1st-edition-47",
+ "name": "2015 Pokémon Rage of the Broken Heavens 1st Edition Japanese Trevenant Break #47",
+ "game": "pokemon",
+ "match": [
+  "TREVENANT BREAK",
+  "RAGE OF BROKEN HEAVENS",
+  "47"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-08",
+   "g": "PSA 10",
+   "usd": 70,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-01",
+   "g": "PSA 10",
+   "usd": 72,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/1eab6f63-7649-4dba-97ac-8dc26e6322b1/sold"
+ ],
+ "note": "Era sweep 2015 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

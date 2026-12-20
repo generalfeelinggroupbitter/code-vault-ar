@@ -1,0 +1,39 @@
+{
+ "id": "electrode-reverse-foil-roaring-skies-reverse-holo-22",
+ "name": "2015 Pokémon XY Roaring Skies Reverse Holo Electrode Reverse Foil #22",
+ "game": "pokemon",
+ "match": [
+  "ELECTRODE REVERSE FOIL",
+  "ROARING SKIES",
+  "22"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-29",
+   "g": "PSA 8",
+   "usd": 200,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-05",
+   "g": "PSA 9",
+   "usd": 140,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/72d109ba-0b55-42e8-bbd3-00c232b4c48e/sold"
+ ],
+ "note": "Era sweep 2015 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

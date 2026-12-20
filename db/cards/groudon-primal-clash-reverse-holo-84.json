@@ -1,0 +1,39 @@
+{
+ "id": "groudon-primal-clash-reverse-holo-84",
+ "name": "2015 Pokémon XY Primal Clash Reverse Holo Groudon #84",
+ "game": "pokemon",
+ "match": [
+  "GROUDON",
+  "PRIMAL CLASH",
+  "84"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-03",
+   "g": "PSA 9",
+   "usd": 210,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-08",
+   "g": "CGC 9",
+   "usd": 55,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/83abb096-4087-4e04-bf84-b7d10d3adf4f/sold"
+ ],
+ "note": "Era sweep 2015 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

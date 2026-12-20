@@ -1,0 +1,38 @@
+{
+ "id": "pikachu-vs-lucario-pokken-tournament-promo",
+ "name": "2015 Pokémon Promo Pokken Tournament Bana Passport Pikachu Vs Lucario",
+ "game": "pokemon",
+ "match": [
+  "PIKACHU VS LUCARIO",
+  "POKKEN TOURNAMENT"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-18",
+   "g": "PSA 9",
+   "usd": 171,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-24",
+   "g": "PSA 9",
+   "usd": 150,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/26a568f9-a475-43d6-8ae1-52dd40f3768d/sold"
+ ],
+ "note": "Era sweep 2015 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

@@ -1,0 +1,37 @@
+{
+ "id": "doduo-japanese-red-flash-1st-edition-49",
+ "name": "2015 Pokémon Japanese XY Red Flash 1st Edition Doduo #49",
+ "game": "pokemon",
+ "match": [
+  "DODUO",
+  "RED FLASH",
+  "49"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-18",
+   "g": "PSA 10",
+   "usd": 65,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-19",
+   "g": "PSA 10",
+   "usd": 60,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/29d0ff0c-7cf6-4597-b637-8af94dbd3622/sold"
+ ],
+ "note": "Era sweep 2015 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

@@ -1,0 +1,39 @@
+{
+ "id": "luxray-break-double-mega-set-181",
+ "name": "2015 Pokémon XY Double Mega Break Set Luxray Break #181XYP",
+ "game": "pokemon",
+ "match": [
+  "LUXRAY BREAK",
+  "DOUBLE MEGA SET",
+  "181XYP"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-16",
+   "g": "PSA 10",
+   "usd": 140,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-09-27",
+   "g": "PSA 10",
+   "usd": 133,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/7252114d-1ab5-497e-9ebb-0c9776c37dbf/sold"
+ ],
+ "note": "Era sweep 2015 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

@@ -1,0 +1,39 @@
+{
+ "id": "gorebyss-primal-clash-reverse-holo-52",
+ "name": "2015 Pokémon XY Primal Clash Reverse Holo Gorebyss #52",
+ "game": "pokemon",
+ "match": [
+  "GOREBYSS",
+  "PRIMAL CLASH",
+  "52"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-09",
+   "g": "PSA 9",
+   "usd": 150,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-02",
+   "g": "PSA 9",
+   "usd": 60,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/212e453d-9c04-4a33-a1b5-cb2270a74b45/sold"
+ ],
+ "note": "Era sweep 2015 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

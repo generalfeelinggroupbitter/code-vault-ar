@@ -1,0 +1,37 @@
+{
+ "id": "absol-japanese-emerald-break-1st-edition-34",
+ "name": "2015 Pokémon Emerald Break Japanese 1st Edition Absol #34",
+ "game": "pokemon",
+ "match": [
+  "ABSOL",
+  "EMERALD BREAK",
+  "34"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-10",
+   "g": "PSA 10",
+   "usd": 138,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-10-26",
+   "g": "CGC 9",
+   "usd": 68,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/26d06f9c-e19c-4bba-9173-60452175d506/sold"
+ ],
+ "note": "Era sweep 2015 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

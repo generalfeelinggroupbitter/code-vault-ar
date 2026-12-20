@@ -1,0 +1,45 @@
+{
+ "id": "aerodactyl-ex-double-mega-break-set-182",
+ "name": "2015 Pokémon XY Double Mega Break Set Aerodactyl Ex #182XYP",
+ "game": "pokemon",
+ "match": [
+  "AERODACTYL EX",
+  "DOUBLE MEGA BREAK SET",
+  "182XYP"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-10",
+   "g": "PSA 10",
+   "usd": 119,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-04",
+   "g": "PSA 10",
+   "usd": 80,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-09-27",
+   "g": "PSA 10",
+   "usd": 66,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/1b9ab037-930d-42f1-a728-4d8977073ad0/sold"
+ ],
+ "note": "Era sweep 2015 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

@@ -1,0 +1,37 @@
+{
+ "id": "m-mewtwo-ex-japanese-break-26",
+ "name": "2015 Pokémon XY Break Japanese Blue Shock M Mewtwo Ex #026",
+ "game": "pokemon",
+ "match": [
+  "M MEWTWO EX",
+  "BREAK",
+  "26"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-06",
+   "g": "PSA 10",
+   "usd": 500,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-08",
+   "g": "PSA 10",
+   "usd": 212,
+   "v": "Alt-reported Alt (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/1a0e21f6-5ca5-462a-bca2-45fc59c31609/sold"
+ ],
+ "note": "Era sweep 2015 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

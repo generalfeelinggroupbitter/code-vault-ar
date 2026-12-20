@@ -1,0 +1,37 @@
+{
+ "id": "swablu-japanese-emerald-break-59",
+ "name": "2015 Pokémon Japanese XY Emerald Break Swablu #059",
+ "game": "pokemon",
+ "match": [
+  "SWABLU",
+  "EMERALD BREAK",
+  "59"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-24",
+   "g": "PSA 10",
+   "usd": 184,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-24",
+   "g": "PSA 10",
+   "usd": 200,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/542326e2-0036-417b-ab03-d709d7e64fe4/sold"
+ ],
+ "note": "Era sweep 2015 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

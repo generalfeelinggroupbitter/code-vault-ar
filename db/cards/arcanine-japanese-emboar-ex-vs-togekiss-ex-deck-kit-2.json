@@ -1,0 +1,37 @@
+{
+ "id": "arcanine-japanese-emboar-ex-vs-togekiss-ex-deck-kit-2",
+ "name": "2015 Pokémon Emboar-Ex Vs Togekiss-Ex Deck Kit Japanese Arcanine #002",
+ "game": "pokemon",
+ "match": [
+  "ARCANINE",
+  "EMBOAR EX VS TOGEKISS EX DECK KIT",
+  "2"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-17",
+   "g": "PSA 9",
+   "usd": 90,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-10",
+   "g": "PSA 9",
+   "usd": 100,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/48de3b6d-8ce3-4a97-bf14-147626be0c54/sold"
+ ],
+ "note": "Era sweep 2015 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

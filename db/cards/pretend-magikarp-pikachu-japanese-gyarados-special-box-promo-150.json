@@ -1,0 +1,43 @@
+{
+ "id": "pretend-magikarp-pikachu-japanese-gyarados-special-box-promo-150",
+ "name": "2015 Pokémon XY Pretend Magikarp and Pretend Gyarados Special Box Promo Japanese Pretend Magikarp Pikachu #150XYP",
+ "game": "pokemon",
+ "match": [
+  "PRETEND MAGIKARP PIKACHU",
+  "GYARADOS SPECIAL BOX",
+  "150XYP"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-15",
+   "g": "BGS 9.5",
+   "usd": 7800,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-15",
+   "g": "BGS 10",
+   "usd": 10500,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-18",
+   "g": "BGS 10",
+   "usd": 12000,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/2b8c8add-6c28-48c3-b176-22eeaa5d376a/sold"
+ ],
+ "note": "Era sweep 2015 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

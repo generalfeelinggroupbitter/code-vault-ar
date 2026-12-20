@@ -1,0 +1,39 @@
+{
+ "id": "kyogre-double-mega-break-set-177",
+ "name": "2015 Pokémon XY Double Mega Break Set Kyogre #177XYP",
+ "game": "pokemon",
+ "match": [
+  "KYOGRE",
+  "DOUBLE MEGA BREAK SET",
+  "177XYP"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-18",
+   "g": "PSA 10",
+   "usd": 150,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-12",
+   "g": "PSA 10",
+   "usd": 133,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/2d858f4d-189d-4467-917a-27c128a6ba5b/sold"
+ ],
+ "note": "Era sweep 2015 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

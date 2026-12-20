@@ -1,0 +1,39 @@
+{
+ "id": "sceptile-ex-star-hoenn-power-tins-promo-xy53",
+ "name": "2015 Pokémon XY Black Star Promo Hoenn Power Tins Sceptile Ex #XY53",
+ "game": "pokemon",
+ "match": [
+  "SCEPTILE EX",
+  "STAR HOENN POWER TINS",
+  "XY53"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-08",
+   "g": "PSA 10",
+   "usd": 7800,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-09-26",
+   "g": "PSA 9",
+   "usd": 85,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/e702b049-9c60-429a-8396-5ea85c23ab9b/sold"
+ ],
+ "note": "Era sweep 2015 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

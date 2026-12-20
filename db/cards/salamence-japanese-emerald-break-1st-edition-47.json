@@ -1,0 +1,37 @@
+{
+ "id": "salamence-japanese-emerald-break-1st-edition-47",
+ "name": "2015 Pokémon Emerald Break 1st Edition Japanese Salamence #47",
+ "game": "pokemon",
+ "match": [
+  "SALAMENCE",
+  "EMERALD BREAK",
+  "47"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-29",
+   "g": "PSA 10",
+   "usd": 220,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-18",
+   "g": "PSA 10",
+   "usd": 215,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/2746a86c-ac11-43c1-aa6f-dcff9b1e105e/sold"
+ ],
+ "note": "Era sweep 2015 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

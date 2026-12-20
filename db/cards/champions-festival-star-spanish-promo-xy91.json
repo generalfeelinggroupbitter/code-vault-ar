@@ -1,0 +1,39 @@
+{
+ "id": "champions-festival-star-spanish-promo-xy91",
+ "name": "2015 Pokémon XY Black Star Promos Spanish '15 Worlds Champions Festival #XY91",
+ "game": "pokemon",
+ "match": [
+  "CHAMPIONS FESTIVAL",
+  "STAR SPANISH",
+  "XY91"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-16",
+   "g": "CGC 8",
+   "usd": 173,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-28",
+   "g": "CGC 8",
+   "usd": 151,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/adc330cb-551d-4907-b7d1-fe9ca51d85b1/sold"
+ ],
+ "note": "Era sweep 2015 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

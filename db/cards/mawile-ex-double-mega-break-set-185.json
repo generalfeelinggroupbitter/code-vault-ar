@@ -1,0 +1,39 @@
+{
+ "id": "mawile-ex-double-mega-break-set-185",
+ "name": "2015 Pokémon XY Double Mega Break Set Mawile Ex #185XYP",
+ "game": "pokemon",
+ "match": [
+  "MAWILE EX",
+  "DOUBLE MEGA BREAK SET",
+  "185XYP"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-12",
+   "g": "PSA 10",
+   "usd": 76,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-30",
+   "g": "PSA 10",
+   "usd": 60,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/554b453b-d86b-4715-a0b7-39ca2436318a/sold"
+ ],
+ "note": "Era sweep 2015 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

@@ -1,0 +1,39 @@
+{
+ "id": "pikachu-art-academy-contest",
+ "name": "2015 Pokémon Art Academy Contest Winner Illustrator Me! Pikachu",
+ "game": "pokemon",
+ "match": [
+  "PIKACHU",
+  "ART ACADEMY CONTEST"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-29",
+   "g": "CGC 8.5",
+   "usd": 108000,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-10-22",
+   "g": "CGC 10",
+   "usd": 221650,
+   "v": "Alt-reported Alt (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/e37db5c6-7aa2-4b94-b086-b9b38a9a0e54/sold",
+  "https://alt.xyz/itm/36f67a63-8dcd-48cb-b45d-280d602f242d/sold"
+ ],
+ "note": "Era sweep 2015 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

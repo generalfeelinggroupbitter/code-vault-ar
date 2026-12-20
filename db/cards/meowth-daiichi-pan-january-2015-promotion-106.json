@@ -1,0 +1,39 @@
+{
+ "id": "meowth-daiichi-pan-january-2015-promotion-106",
+ "name": "2015 Pokémon XY Daiichi Pan January 2015 Pokémon Promotion Meowth #106XYP",
+ "game": "pokemon",
+ "match": [
+  "MEOWTH",
+  "DAIICHI PAN JANUARY 2015 PROMOTION",
+  "106XYP"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-08",
+   "g": "PSA 10",
+   "usd": 456,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-26",
+   "g": "PSA 10",
+   "usd": 670,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/95a696d9-d3fb-4936-b716-705b7a297e83/sold"
+ ],
+ "note": "Era sweep 2015 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

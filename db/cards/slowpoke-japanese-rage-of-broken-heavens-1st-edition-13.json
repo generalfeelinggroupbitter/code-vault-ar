@@ -1,0 +1,37 @@
+{
+ "id": "slowpoke-japanese-rage-of-broken-heavens-1st-edition-13",
+ "name": "2015 Pokémon Rage of the Broken Heavens 1st Edition Japanese Slowpoke #13",
+ "game": "pokemon",
+ "match": [
+  "SLOWPOKE",
+  "RAGE OF BROKEN HEAVENS",
+  "13"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-09-27",
+   "g": "PSA 10",
+   "usd": 161,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-27",
+   "g": "PSA 10",
+   "usd": 197,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/f60251f8-d1da-4a3d-8dab-7ce34ca1a501/sold"
+ ],
+ "note": "Era sweep 2015 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

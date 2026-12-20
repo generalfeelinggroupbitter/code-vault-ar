@@ -1,0 +1,37 @@
+{
+ "id": "mewtwo-ex-japanese-red-flash-27",
+ "name": "2015 Pokémon Japanese XY Red Flash Mewtwo Ex #27",
+ "game": "pokemon",
+ "match": [
+  "MEWTWO EX",
+  "RED FLASH",
+  "27"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-15",
+   "g": "PSA 10",
+   "usd": 300,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-10-04",
+   "g": "PSA 10",
+   "usd": 492,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/bd8ba1af-74e0-43b1-b12c-42e384a8976d/sold"
+ ],
+ "note": "Era sweep 2015 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

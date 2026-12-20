@@ -1,0 +1,39 @@
+{
+ "id": "rhyperior-primal-clash-77",
+ "name": "2015 Pokémon XY Primal Clash Rhyperior #77",
+ "game": "pokemon",
+ "match": [
+  "RHYPERIOR",
+  "PRIMAL CLASH",
+  "77"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-11",
+   "g": "PSA 10",
+   "usd": 4927,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-05",
+   "g": "PSA 9",
+   "usd": 147,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/da3d2f00-c93e-46ac-aac9-3817ba5f1963/sold"
+ ],
+ "note": "Era sweep 2015 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

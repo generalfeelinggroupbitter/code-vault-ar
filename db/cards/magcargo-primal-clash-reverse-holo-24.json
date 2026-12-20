@@ -1,0 +1,39 @@
+{
+ "id": "magcargo-primal-clash-reverse-holo-24",
+ "name": "2015 Pokémon XY Primal Clash Reverse Holo Magcargo #24",
+ "game": "pokemon",
+ "match": [
+  "MAGCARGO",
+  "PRIMAL CLASH",
+  "24"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-04",
+   "g": "PSA 9",
+   "usd": 65,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-03",
+   "g": "PSA 9",
+   "usd": 68,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/77e172f2-74ce-43a0-85e3-e655308a5ea7/sold"
+ ],
+ "note": "Era sweep 2015 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

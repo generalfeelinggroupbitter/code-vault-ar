@@ -1,0 +1,37 @@
+{
+ "id": "thundurus-ex-japanese-emerald-break-1st-edition-79",
+ "name": "2015 Pokémon XY Emerald Break Japanese 1st Edition Thundurus Ex #79",
+ "game": "pokemon",
+ "match": [
+  "THUNDURUS EX",
+  "EMERALD BREAK",
+  "79"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-04",
+   "g": "PSA 10",
+   "usd": 204,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-12-02",
+   "g": "CGC 9",
+   "usd": 70,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/6b9301f1-1d0f-4b23-a9bc-beca153d6746/sold"
+ ],
+ "note": "Era sweep 2015 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

@@ -1,0 +1,47 @@
+{
+ "id": "latios-ex-roaring-skies-holo-58",
+ "name": "2015 Pokémon XY Roaring Skies Holo Latios Ex #58",
+ "game": "pokemon",
+ "match": [
+  "LATIOS EX",
+  "ROARING SKIES",
+  "58"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-04",
+   "g": "PSA 8",
+   "usd": 68,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-12-03",
+   "g": "PSA 10",
+   "usd": 3690,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-10-07",
+   "g": "BGS 8.5",
+   "usd": 110,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/a719286f-7a71-40b2-b669-b88a83ae416d/sold",
+  "https://alt.xyz/itm/81cad5d5-c35d-415c-8ca9-6e67aee572ae/sold"
+ ],
+ "note": "Era sweep 2015 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

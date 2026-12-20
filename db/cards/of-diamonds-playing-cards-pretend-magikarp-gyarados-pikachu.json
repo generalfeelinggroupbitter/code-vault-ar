@@ -1,0 +1,38 @@
+{
+ "id": "of-diamonds-playing-cards-pretend-magikarp-gyarados-pikachu",
+ "name": "2015 Pokémon Playing Cards Pretend Magikarp & Gyarados Pikachu of Diamonds",
+ "game": "pokemon",
+ "match": [
+  "OF DIAMONDS",
+  "PLAYING CARDS PRETEND MAGIKARP GYARADOS PIKACHU"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-24",
+   "g": "PSA 10",
+   "usd": 58,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-15",
+   "g": "PSA 10",
+   "usd": 58,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/1dd468cb-9b9a-49c5-869d-f0fdfe32f895/sold"
+ ],
+ "note": "Era sweep 2015 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

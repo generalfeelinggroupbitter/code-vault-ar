@@ -1,0 +1,37 @@
+{
+ "id": "clefairy-japanese-rage-of-broken-heavens-1st-edition-61",
+ "name": "2015 Pokémon Rage of the Broken Heavens 1st Edition Japanese Clefairy #61",
+ "game": "pokemon",
+ "match": [
+  "CLEFAIRY",
+  "RAGE OF BROKEN HEAVENS",
+  "61"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-16",
+   "g": "PSA 9",
+   "usd": 70,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-09-24",
+   "g": "PSA 10",
+   "usd": 199,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/faf03b1e-ed5b-4371-a78a-33f7a391439c/sold"
+ ],
+ "note": "Era sweep 2015 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

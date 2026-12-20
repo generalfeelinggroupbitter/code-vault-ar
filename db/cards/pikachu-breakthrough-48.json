@@ -1,0 +1,40 @@
+{
+ "id": "pikachu-breakthrough-48",
+ "name": "2015 Pokémon XY Breakthrough Russian Pikachu #48",
+ "game": "pokemon",
+ "match": [
+  "PIKACHU",
+  "BREAKTHROUGH",
+  "48"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-22",
+   "g": "PSA 8",
+   "usd": 89,
+   "v": "Alt-reported Goldin (auction)"
+  },
+  {
+   "d": "2026-09-30",
+   "g": "PSA 8",
+   "usd": 53,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/c74f60d1-5f16-484b-9f55-2af6824f5dc1/sold",
+  "https://alt.xyz/itm/89267cc7-3b49-4f87-94c0-281065c8ad60/sold"
+ ],
+ "note": "Era sweep 2015 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

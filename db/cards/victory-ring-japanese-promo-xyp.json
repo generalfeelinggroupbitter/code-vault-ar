@@ -1,0 +1,35 @@
+{
+ "id": "victory-ring-japanese-promo-xyp",
+ "name": "2015 Pokémon XY Promos Japanese Battle Festa 3rd Place Victory Ring #XYP",
+ "game": "pokemon",
+ "match": [
+  "VICTORY RING"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-12",
+   "g": "PSA 10",
+   "usd": 29400,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-10-22",
+   "g": "PSA 10",
+   "usd": 28800,
+   "v": "Alt-reported Alt (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/3095cab1-01f8-4f62-936d-27af8aa07de6/sold"
+ ],
+ "note": "Era sweep 2015 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

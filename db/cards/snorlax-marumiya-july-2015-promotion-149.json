@@ -1,0 +1,39 @@
+{
+ "id": "snorlax-marumiya-july-2015-promotion-149",
+ "name": "2015 Pokémon XY Marumiya July 2015 Pokémon Promotion Snorlax #149XYP",
+ "game": "pokemon",
+ "match": [
+  "SNORLAX",
+  "MARUMIYA JULY 2015 PROMOTION",
+  "149XYP"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-15",
+   "g": "PSA 10",
+   "usd": 2650,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-03",
+   "g": "PSA 9",
+   "usd": 385,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/4d48c9aa-acb9-4865-b150-f3e65fa8b32c/sold"
+ ],
+ "note": "Era sweep 2015 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

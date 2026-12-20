@@ -1,0 +1,37 @@
+{
+ "id": "hydreigon-ex-japanese-6-emerald-break-50",
+ "name": "2015 Pokémon XY 6 Emerald Break Unlimited Japanese Hydreigon Ex #50",
+ "game": "pokemon",
+ "match": [
+  "HYDREIGON EX",
+  "6 EMERALD BREAK",
+  "50"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-05",
+   "g": "PSA 10",
+   "usd": 55,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-01",
+   "g": "PSA 10",
+   "usd": 75,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/e71a2a56-37ca-4945-8e1d-f9a078748d9f/sold"
+ ],
+ "note": "Era sweep 2015 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

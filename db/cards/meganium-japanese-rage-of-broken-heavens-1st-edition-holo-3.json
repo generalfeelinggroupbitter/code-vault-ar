@@ -1,0 +1,39 @@
+{
+ "id": "meganium-japanese-rage-of-broken-heavens-1st-edition-holo-3",
+ "name": "2015 Pokémon XY Rage of the Broken Heavens Japanese 1st Edition Holo Meganium #003",
+ "game": "pokemon",
+ "match": [
+  "MEGANIUM",
+  "RAGE OF BROKEN HEAVENS",
+  "3"
+ ],
+ "not": [
+  "REVERSE"
+ ],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-13",
+   "g": "PSA 10",
+   "usd": 52,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-15",
+   "g": "PSA 10",
+   "usd": 76,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/6df18167-f59f-400a-8beb-e87b9d7c2912/sold"
+ ],
+ "note": "Era sweep 2015 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

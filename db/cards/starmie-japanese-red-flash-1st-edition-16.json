@@ -1,0 +1,37 @@
+{
+ "id": "starmie-japanese-red-flash-1st-edition-16",
+ "name": "2015 Pokémon Red Flash Japanese 1st Edition Starmie #16",
+ "game": "pokemon",
+ "match": [
+  "STARMIE",
+  "RED FLASH",
+  "16"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-18",
+   "g": "PSA 10",
+   "usd": 56,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-11",
+   "g": "PSA 10",
+   "usd": 51,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/71ce81ce-ad45-4b11-a65e-2313f4b3a656/sold"
+ ],
+ "note": "Era sweep 2015 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

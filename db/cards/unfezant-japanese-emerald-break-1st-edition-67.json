@@ -1,0 +1,37 @@
+{
+ "id": "unfezant-japanese-emerald-break-1st-edition-67",
+ "name": "2015 Pokémon Emerald Break 1st Edition Japanese Unfezant #67",
+ "game": "pokemon",
+ "match": [
+  "UNFEZANT",
+  "EMERALD BREAK",
+  "67"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-18",
+   "g": "PSA 10",
+   "usd": 86,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-15",
+   "g": "PSA 10",
+   "usd": 93,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/db7b6751-12e7-475c-91a8-9a329cf66666/sold"
+ ],
+ "note": "Era sweep 2015 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

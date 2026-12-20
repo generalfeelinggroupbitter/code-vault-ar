@@ -1,0 +1,45 @@
+{
+ "id": "tyranitar-ex-japanese-bandit-ring-xy7-holo-89",
+ "name": "2015 Bandit Ring - Xy7 Japanese Super Rare Holo Tyranitar Ex #89",
+ "game": "pokemon",
+ "match": [
+  "TYRANITAR EX",
+  "BANDIT RING XY7",
+  "89"
+ ],
+ "not": [
+  "REVERSE"
+ ],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-19",
+   "g": "PSA 10",
+   "usd": 1550,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-04",
+   "g": "PSA 10",
+   "usd": 1035,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-04",
+   "g": "PSA 10",
+   "usd": 1410,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/21642b6c-c0f7-4c29-8a88-c5a6ab6e4776/sold"
+ ],
+ "note": "Era sweep 2015 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

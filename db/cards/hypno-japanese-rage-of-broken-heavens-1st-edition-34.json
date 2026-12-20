@@ -1,0 +1,43 @@
+{
+ "id": "hypno-japanese-rage-of-broken-heavens-1st-edition-34",
+ "name": "2015 Pokémon Rage of the Broken Heavens 1st Edition Japanese Hypno #34",
+ "game": "pokemon",
+ "match": [
+  "HYPNO",
+  "RAGE OF BROKEN HEAVENS",
+  "34"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-11",
+   "g": "PSA 10",
+   "usd": 290,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-10-09",
+   "g": "PSA 10",
+   "usd": 240,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-28",
+   "g": "PSA 10",
+   "usd": 285,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/d8938682-f57c-4caf-8980-f2a405291f98/sold"
+ ],
+ "note": "Era sweep 2015 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

@@ -1,0 +1,39 @@
+{
+ "id": "vespiquen-ex-ancient-origins-11",
+ "name": "2015 Pokémon XY Ancient Origins Vespiquen Ex #11",
+ "game": "pokemon",
+ "match": [
+  "VESPIQUEN EX",
+  "ANCIENT ORIGINS",
+  "11"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-02",
+   "g": "PSA 9",
+   "usd": 67,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-07",
+   "g": "PSA 9",
+   "usd": 79,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/1aa272b8-2bf0-4f3b-a708-cc01dffe55c7/sold"
+ ],
+ "note": "Era sweep 2015 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

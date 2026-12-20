@@ -1,0 +1,39 @@
+{
+ "id": "full-art-steven-korean-promo-58",
+ "name": "2015 Pokémon Korean XY Promo 2015 Korean World Championships Point Exchange Prize Full Art/Steven #58",
+ "game": "pokemon",
+ "match": [
+  "FULL ART STEVEN",
+  "KOREAN",
+  "58"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-16",
+   "g": "PSA 8",
+   "usd": 63,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-16",
+   "g": "PSA 9",
+   "usd": 66,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/1056ea07-ca29-45ec-905b-26c5a1177c8e/sold"
+ ],
+ "note": "Era sweep 2015 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

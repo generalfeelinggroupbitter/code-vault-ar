@@ -1,0 +1,37 @@
+{
+ "id": "tyranitar-ex-japanese-bandit-ring-42",
+ "name": "2015 Pokémon Bandit Ring Unlimited Japanese Tyranitar Ex #42",
+ "game": "pokemon",
+ "match": [
+  "TYRANITAR EX",
+  "BANDIT RING",
+  "42"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-28",
+   "g": "BGS 10",
+   "usd": 235,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-10-15",
+   "g": "PSA 10",
+   "usd": 143,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/e69e1d9e-439f-4f8e-87fb-6cd7181cea39/sold"
+ ],
+ "note": "Era sweep 2015 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

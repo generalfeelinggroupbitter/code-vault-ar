@@ -1,0 +1,37 @@
+{
+ "id": "volcarona-japanese-bandit-ring-xy7-18",
+ "name": "2015 Bandit Ring - Xy7 - Japanese Volcarona #018",
+ "game": "pokemon",
+ "match": [
+  "VOLCARONA",
+  "BANDIT RING XY7",
+  "18"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-06",
+   "g": "PSA 10",
+   "usd": 91,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-16",
+   "g": "PSA 10",
+   "usd": 53,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/cfb13405-2035-4eea-8060-b423bc70d981/sold"
+ ],
+ "note": "Era sweep 2015 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

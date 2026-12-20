@@ -1,0 +1,40 @@
+{
+ "id": "zoroark-breakthrough-holo-91",
+ "name": "2015 Pokémon XY Breakthrough Holo Zoroark #91",
+ "game": "pokemon",
+ "match": [
+  "ZOROARK",
+  "BREAKTHROUGH",
+  "91"
+ ],
+ "not": [
+  "REVERSE",
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-26",
+   "g": "PSA 9",
+   "usd": 104,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-09-30",
+   "g": "PSA 9",
+   "usd": 75,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/88543495-d17a-482c-ac61-359e89150e71/sold"
+ ],
+ "note": "Era sweep 2015 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

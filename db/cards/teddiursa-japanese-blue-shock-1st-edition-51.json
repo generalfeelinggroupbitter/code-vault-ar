@@ -1,0 +1,37 @@
+{
+ "id": "teddiursa-japanese-blue-shock-1st-edition-51",
+ "name": "2015 Pokémon Blue Shock 1st Edition Japanese Teddiursa #51",
+ "game": "pokemon",
+ "match": [
+  "TEDDIURSA",
+  "BLUE SHOCK",
+  "51"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-18",
+   "g": "PSA 10",
+   "usd": 81,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-27",
+   "g": "PSA 10",
+   "usd": 76,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/af1b46b7-e0c1-4973-91b4-be7aa85e1edc/sold"
+ ],
+ "note": "Era sweep 2015 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

@@ -1,0 +1,39 @@
+{
+ "id": "shiny-rayquaza-ex-star-promo-xy69",
+ "name": "2015 Pokémon TCG XY Black Star Promos Shiny Rayquaza Ex #XY69",
+ "game": "pokemon",
+ "match": [
+  "SHINY RAYQUAZA EX",
+  "STAR",
+  "XY69"
+ ],
+ "not": [
+  "JAPANESE"
+ ],
+ "lang": "en",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-22",
+   "g": "BGS 6.5",
+   "usd": 89,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-11-22",
+   "g": "BGS 7",
+   "usd": 106,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/32c3d88c-4540-4bf6-a439-39bbf7e42fdb/sold"
+ ],
+ "note": "Era sweep 2015 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

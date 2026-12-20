@@ -1,0 +1,37 @@
+{
+ "id": "lugia-ex-japanese-bandit-ring-68",
+ "name": "2015 Pokémon Japanese XY Bandit Ring Lugia Ex #68",
+ "game": "pokemon",
+ "match": [
+  "LUGIA EX",
+  "BANDIT RING",
+  "68"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-12-17",
+   "g": "PSA 10",
+   "usd": 160,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-08",
+   "g": "PSA 10",
+   "usd": 196,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/e78bdc00-9ca4-4f54-94c3-d112d89433d0/sold"
+ ],
+ "note": "Era sweep 2015 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

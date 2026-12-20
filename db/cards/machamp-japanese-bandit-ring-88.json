@@ -1,0 +1,37 @@
+{
+ "id": "machamp-japanese-bandit-ring-88",
+ "name": "2015 Pokémon Bandit Ring Japanese Machamp #88",
+ "game": "pokemon",
+ "match": [
+  "MACHAMP",
+  "BANDIT RING",
+  "88"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-10-15",
+   "g": "PSA 10",
+   "usd": 610,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-11",
+   "g": "PSA 10",
+   "usd": 400,
+   "v": "Alt-reported eBay (best offer)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/f141eb2a-0afb-4d6f-80f8-46aeab0a3c31/sold"
+ ],
+ "note": "Era sweep 2015 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

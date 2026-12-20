@@ -1,0 +1,37 @@
+{
+ "id": "axew-japanese-blue-shock-1st-edition-45",
+ "name": "2015 Pokémon Blue Shock 1st Edition Japanese Axew #45",
+ "game": "pokemon",
+ "match": [
+  "AXEW",
+  "BLUE SHOCK",
+  "45"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-21",
+   "g": "PSA 10",
+   "usd": 107,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-03",
+   "g": "PSA 10",
+   "usd": 200,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/deada56a-21dc-4497-a794-a0ccdd110ec0/sold"
+ ],
+ "note": "Era sweep 2015 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}

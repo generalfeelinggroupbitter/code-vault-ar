@@ -1,0 +1,37 @@
+{
+ "id": "virizion-japanese-bandit-ring-1st-edition-12",
+ "name": "2015 Pokémon Japanese XY Bandit Ring 1st Edition Virizion #12",
+ "game": "pokemon",
+ "match": [
+  "VIRIZION",
+  "BANDIT RING",
+  "12"
+ ],
+ "not": [],
+ "lang": "ja",
+ "nonHolo": false,
+ "why": "set-sweep",
+ "certs": {},
+ "sales": [
+  {
+   "d": "2026-11-01",
+   "g": "PSA 10",
+   "usd": 71,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-18",
+   "g": "PSA 10",
+   "usd": 108,
+   "v": "Alt-reported eBay (auction)"
+  }
+ ],
+ "searched": [
+  "Alt"
+ ],
+ "sources": [
+  "https://alt.xyz/itm/e88eb2da-10bf-469a-a0f0-b63eb55424a4/sold"
+ ],
+ "note": "Era sweep 2015 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
+ "asOf": "2026-12-20"
+}
