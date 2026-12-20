@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 408823 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 408909 verified sales. Updated 2026-12-20. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -74324,11 +74324,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 2 sales, newest 2026-11-12 at $78
 
 ## 2011 Hail Blizzard - Bw3 (Blue) Japanese 1st Edition Emboar #56
-`emboar-japanese-hail-blizzard-bw3-blue-1st-edition-56` · checked 2026-12-20 · https://alt.xyz/itm/6270c341-e1a7-4c48-866e-ad0930ece6d7/sold
+`emboar-japanese-hail-blizzard-bw3-blue-1st-edition-56` · checked 2026-12-20 · https://alt.xyz/itm/6270c341-e1a7-4c48-866e-ad0930ece6d7/sold, https://alt.xyz/itm/34ac2fe7-d1a8-48df-8965-ef9bfdd6e12e/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-22 at $750
+- **PSA 10**: 14 sales, newest 2026-11-22 at $750
+- **PSA 9**: 10 sales, newest 2026-05-05 at $220
+- **PSA 8**: 1 sale, newest 2026-04-22 at $230
+- **PSA 7**: 1 sale, newest 2023-11-06 at $63
+- **PSA 6**: 2 sales, newest 2023-04-20 at $70
 - **PSA 5**: 1 sale, newest 2026-10-08 at $79
-- **CGC 4**: 1 sale, newest 2026-11-01 at $56
+- **CGC 4**: 5 sales, newest 2026-11-01 at $56
+- **CGC Pristine 10**: 1 sale, newest 2024-09-15 at $276
 
 ## 2011 Hail Blizzard - Bw3 (Blue) Japanese 1st Edition Super Rare Kyurem Ex #53
 `kyurem-ex-japanese-hail-blizzard-bw3-blue-1st-edition-53` · checked 2026-12-20 · https://alt.xyz/itm/a2ef1282-de1f-4fbd-8c12-dce6e8722325/sold, https://alt.xyz/itm/1f19a401-5462-4b9c-9b29-b0f26b6cd389/sold
@@ -76865,18 +76870,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 1 sale, newest 2026-09-27 at $50
 
 ## 2011 Pokémon Call of Legends Reverse Holo Snorlax #33
-`snorlax-call-of-legends-reverse-holo-33` · checked 2026-12-20 · https://alt.xyz/itm/16ebb027-b18f-44a4-9152-0c3e06ccb7dd/sold
+`snorlax-call-of-legends-reverse-holo-33` · checked 2026-12-20 · https://alt.xyz/itm/16ebb027-b18f-44a4-9152-0c3e06ccb7dd/sold, https://alt.xyz/itm/90093e99-ecb4-4d8f-83ce-08d809048a54/sold
 
-- **PSA 9**: 1 sale, newest 2026-09-24 at $1,222
-- **PSA 8**: 12 sales, newest 2026-11-13 at $820
-- **PSA 7**: 6 sales, newest 2026-11-08 at $337
-- **PSA 6**: 1 sale, newest 2026-11-18 at $265
-- **PSA 4**: 1 sale, newest 2026-11-25 at $250
-- **CGC 9**: 3 sales, newest 2026-11-22 at $552
-- **CGC 8.5**: 1 sale, newest 2026-11-15 at $198
-- **CGC 8**: 1 sale, newest 2026-12-19 at $222
+- **PSA 10**: 10 sales, newest 2026-08-30 at $26,400
+- **PSA 9**: 15 sales, newest 2026-09-24 at $1,222
+- **PSA 8**: 15 sales, newest 2026-11-13 at $820
+- **PSA 7**: 16 sales, newest 2026-11-08 at $337
+- **PSA 6**: 8 sales, newest 2026-11-18 at $265
+- **PSA 4**: 2 sales, newest 2026-11-25 at $250
+- **PSA 1**: 1 sale, newest 2026-08-01 at $163
+- **CGC 9**: 5 sales, newest 2026-11-22 at $552
+- **CGC 8.5**: 4 sales, newest 2026-11-15 at $198
+- **CGC 8**: 4 sales, newest 2026-12-19 at $222
 - **CGC 7**: 2 sales, newest 2026-12-08 at $250
+- **CGC 4.5**: 1 sale, newest 2026-08-20 at $40
 - **CGC 6.5**: 2 sales, newest 2026-12-15 at $109
+- **CGC 7.5**: 1 sale, newest 2025-05-18 at $86
 
 ## 2011 Pokémon Call of Legends Reverse Holo Typhlosion #35
 `typhlosion-call-of-legends-reverse-holo-35` · checked 2026-12-20 · https://alt.xyz/itm/796b8291-d5a8-447b-bd28-5388b02b156f/sold

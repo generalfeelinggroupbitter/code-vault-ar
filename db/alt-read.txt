@@ -10680,3 +10680,5 @@ zoroark-japanese-psycho-drive-1st-edition-56 | ONEREAD-DONE | 2026-12-20 | repla
 lugia-call-of-legends-shiny-german-sl7 | ONEREAD-DONE | 2026-12-20 | replaced 2 sales (last 12 months + Alt's span per grade) with 3 from Alt; pop 16 grades
 tepig-15 | ONEREAD-DONE | 2026-12-20 | replaced 3 sales (last 12 months + Alt's span per grade) with 71 from Alt; pop 19 grades
 tropical-beach-star-world-championships-promo-bw50 | ONEREAD-DONE | 2026-12-20 | replaced 2 sales (last 12 months + Alt's span per grade) with 22 from Alt; pop 9 grades
+emboar-japanese-hail-blizzard-bw3-blue-1st-edition-56 | ONEREAD-DONE | 2026-12-20 | replaced 5 sales (last 12 months + Alt's span per grade) with 35 from Alt; pop 19 grades
+snorlax-call-of-legends-reverse-holo-33 | ONEREAD-DONE | 2026-12-20 | replaced 30 sales (last 12 months + Alt's span per grade) with 86 from Alt; pop 23 grades
