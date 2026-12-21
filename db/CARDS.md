@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 444346 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 444527 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -90946,21 +90946,34 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-11-25 at $760
 
 ## 2014 Pokémon XY Furious Fists Holo Dragonite Ex #108
-`dragonite-ex-furious-fists-holo-108` · checked 2026-12-20 · https://alt.xyz/itm/751d742a-7c80-4416-9b75-e435a87b0b9e/sold
+`dragonite-ex-furious-fists-holo-108` · checked 2026-12-21 · https://alt.xyz/itm/751d742a-7c80-4416-9b75-e435a87b0b9e/sold, https://alt.xyz/itm/4b379407-42f4-4aec-8aa0-f40204907139/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-29 at $72,000
-- **PSA 9**: 8 sales, newest 2026-12-13 at $1,025
+- **PSA 10**: 10 sales, newest 2026-11-29 at $72,000
+- **PSA 9**: 14 sales, newest 2026-12-13 at $1,025
 - **PSA 8**: 14 sales, newest 2026-11-28 at $610
-- **PSA 7**: 10 sales, newest 2026-12-14 at $360
-- **PSA 6**: 8 sales, newest 2026-12-16 at $109
-- **PSA 5**: 2 sales, newest 2026-11-25 at $73
-- **PSA 3**: 1 sale, newest 2026-10-13 at $100
-- **PSA 1**: 1 sale, newest 2026-12-01 at $128
-- **CGC 9**: 1 sale, newest 2026-10-04 at $886
-- **CGC 8.5**: 1 sale, newest 2026-10-03 at $250
-- **CGC 7**: 1 sale, newest 2026-10-07 at $169
+- **PSA 7**: 16 sales, newest 2026-12-14 at $360
+- **PSA 6**: 16 sales, newest 2026-12-16 at $109
+- **PSA 5**: 5 sales, newest 2026-11-25 at $73
+- **PSA 4**: 2 sales, newest 2023-04-20 at $6
+- **PSA 3**: 2 sales, newest 2026-10-13 at $100
+- **PSA 1**: 12 sales, newest 2026-12-01 at $128
+- **CGC 9.5**: 3 sales, newest 2026-09-13 at $396
+- **CGC 9**: 6 sales, newest 2026-12-20 at $400
+- **CGC 8.5**: 6 sales, newest 2026-10-03 at $250
+- **CGC 8**: 7 sales, newest 2026-03-01 at $94
+- **CGC 7**: 3 sales, newest 2026-10-07 at $169
+- **BGS 9**: 1 sale, newest 2026-05-16 at $500
+- **BGS 8**: 6 sales, newest 2026-05-03 at $225
 - **BGS 5**: 1 sale, newest 2026-12-07 at $79
+- **CGC 2.5**: 1 sale, newest 2026-04-12 at $252
+- **CGC 3**: 1 sale, newest 2025-03-07 at $13
+- **CGC 4.5**: 2 sales, newest 2026-11-08 at $40
+- **CGC 5**: 1 sale, newest 2024-12-11 at $13
 - **CGC 6**: 1 sale, newest 2026-10-29 at $125
+- **CGC 7.5**: 1 sale, newest 2026-05-03 at $91
+- **CGC Authentic**: 1 sale, newest 2026-03-08 at $44
+- **PSA 8.5**: 6 sales, newest 2026-04-26 at $185
+- **PSA Authentic**: 1 sale, newest 2024-12-31 at $175
 
 ## 2014 Pokémon XY Furious Fists Holo Dragonite Ex #74
 `dragonite-ex-furious-fists-holo-74` · checked 2026-12-20 · https://alt.xyz/itm/eb6c0ec1-ac02-4368-8d7a-d402a66197bf/sold
@@ -90994,26 +91007,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-11-04 at $110
 
 ## 2014 Pokémon XY Furious Fists Lucario Ex #107
-`lucario-ex-furious-fists-107` · checked 2026-12-20 · https://alt.xyz/itm/4ada7375-0b36-42cc-b2d3-c4a8a0150fa8/sold
+`lucario-ex-furious-fists-107` · checked 2026-12-21 · https://alt.xyz/itm/4ada7375-0b36-42cc-b2d3-c4a8a0150fa8/sold, https://alt.xyz/itm/331cc86b-9d6d-4c1b-849c-7f455b012588/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-22 at $73,080
-- **PSA 9**: 10 sales, newest 2026-11-27 at $1,780
-- **PSA 8**: 11 sales, newest 2026-12-01 at $840
-- **PSA 7**: 11 sales, newest 2026-12-15 at $184
-- **PSA 6**: 5 sales, newest 2026-12-03 at $93
-- **PSA 5**: 2 sales, newest 2026-11-08 at $185
-- **PSA 4**: 1 sale, newest 2026-10-07 at $59
-- **PSA 3**: 1 sale, newest 2026-12-14 at $128
-- **PSA 2**: 2 sales, newest 2026-10-25 at $75
-- **PSA 1**: 2 sales, newest 2026-10-11 at $77
-- **CGC 9.5**: 1 sale, newest 2026-10-08 at $2,400
-- **CGC 8.5**: 2 sales, newest 2026-12-10 at $255
-- **CGC 8**: 2 sales, newest 2026-10-16 at $299
-- **CGC 7**: 1 sale, newest 2026-10-14 at $175
+- **PSA 10**: 9 sales, newest 2026-10-22 at $73,080
+- **PSA 9**: 15 sales, newest 2026-11-27 at $1,780
+- **PSA 8**: 15 sales, newest 2026-12-01 at $900
+- **PSA 7**: 16 sales, newest 2026-12-20 at $178
+- **PSA 6**: 15 sales, newest 2026-12-03 at $93
+- **PSA 5**: 12 sales, newest 2026-11-08 at $185
+- **PSA 4**: 7 sales, newest 2026-10-07 at $59
+- **PSA 3**: 4 sales, newest 2026-12-14 at $128
+- **PSA 2**: 5 sales, newest 2026-10-25 at $75
+- **PSA 1**: 10 sales, newest 2026-10-11 at $120
+- **CGC 9.5**: 2 sales, newest 2026-10-08 at $2,400
+- **CGC 8.5**: 7 sales, newest 2026-12-10 at $255
+- **CGC 8**: 8 sales, newest 2026-10-16 at $299
+- **CGC 7**: 3 sales, newest 2026-10-14 at $175
 - **BGS 9**: 1 sale, newest 2026-11-17 at $4,000
-- **BGS 8.5**: 1 sale, newest 2026-10-05 at $300
-- **CGC 7.5**: 1 sale, newest 2026-11-09 at $125
-- **PSA 8.5**: 1 sale, newest 2026-11-13 at $1,400
+- **BGS 8.5**: 4 sales, newest 2026-10-05 at $300
+- **BGS 8**: 1 sale, newest 2025-01-17 at $70
+- **CGC 6**: 2 sales, newest 2025-12-14 at $31
+- **CGC 6.5**: 2 sales, newest 2026-08-30 at $60
+- **CGC 7.5**: 6 sales, newest 2026-11-09 at $125
+- **CGC Authentic**: 1 sale, newest 2026-10-18 at $113
+- **PSA 1.5**: 2 sales, newest 2026-05-24 at $275
+- **PSA 8.5**: 2 sales, newest 2026-11-13 at $1,400
+- **SGC 7.5**: 1 sale, newest 2022-02-27 at $30
 
 ## 2014 Pokémon XY Furious Fists M Heracross Ex #112
 `m-heracross-ex-furious-fists-112` · checked 2026-12-20 · https://alt.xyz/itm/f2a48416-7fdb-4887-a985-44787c5ee704/sold

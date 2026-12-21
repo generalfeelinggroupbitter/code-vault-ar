@@ -11652,3 +11652,5 @@ venusaur-ex-141 | ONEREAD-DONE | 2026-12-21 | replaced 57 sales (last 12 months 
 gengar-ex-phantom-forces-114 | ONEREAD-DONE | 2026-12-21 | replaced 175 sales (last 12 months + Alt's span per grade) with 315 from Alt; pop 48 grades
 dialga-ex-phantom-forces-holo-122 | ONEREAD-DONE | 2026-12-21 | replaced 111 sales (last 12 months + Alt's span per grade) with 261 from Alt; pop 43 grades
 blastoise-ex-142 | ONEREAD-DONE | 2026-12-21 | replaced 65 sales (last 12 months + Alt's span per grade) with 165 from Alt; pop 35 grades
+dragonite-ex-furious-fists-holo-108 | ONEREAD-DONE | 2026-12-21 | replaced 52 sales (last 12 months + Alt's span per grade) with 139 from Alt; pop 35 grades
+lucario-ex-furious-fists-107 | ONEREAD-DONE | 2026-12-21 | replaced 56 sales (last 12 months + Alt's span per grade) with 150 from Alt; pop 34 grades
