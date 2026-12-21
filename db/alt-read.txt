@@ -11975,3 +11975,5 @@ gengar-spirit-link-phantom-forces-reverse-holo-95 | ONEREAD-DONE | 2026-12-22 | 
 florges-ex-japanese-phantom-gate-1st-edition-60 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 17 from Alt; pop 4 grades
 regigigas-japanese-phantom-gate-1st-edition-74 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 13 from Alt; pop 9 grades
 milotic-japanese-tidal-storm-1st-edition-23 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 29 from Alt; pop 9 grades
+vulpix-japanese-gaia-volcano-1st-edition-12 | ONEREAD-DONE | 2026-12-22 | replaced 6 sales (last 12 months + Alt's span per grade) with 23 from Alt; pop 8 grades
+xerneas-star-promo-xy07 | ONEREAD-DONE | 2026-12-22 | replaced 4 sales (last 12 months + Alt's span per grade) with 69 from Alt; pop 28 grades

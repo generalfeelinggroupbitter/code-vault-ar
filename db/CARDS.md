@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 456842 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 456924 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -89964,9 +89964,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-10-18 at $32
 
 ## 2014 Pokémon Gaia Volcano 1st Edition Japanese Vulpix #12
-`vulpix-japanese-gaia-volcano-1st-edition-12` · checked 2026-12-20 · https://alt.xyz/itm/c47d6f29-d89c-4480-8fb5-abdd7ae697c5/sold
+`vulpix-japanese-gaia-volcano-1st-edition-12` · checked 2026-12-22 · https://alt.xyz/itm/c47d6f29-d89c-4480-8fb5-abdd7ae697c5/sold, https://alt.xyz/itm/afc77a3b-e818-4b76-ab64-305817ec6c03/sold
 
-- **PSA 10**: 6 sales, newest 2026-11-11 at $63
+- **PSA 10**: 12 sales, newest 2026-11-11 at $63
+- **PSA 9**: 3 sales, newest 2026-09-23 at $21
+- **PSA 8**: 1 sale, newest 2026-04-26 at $13
+- **PSA 7**: 1 sale, newest 2025-01-26 at $10
+- **CGC 10**: 1 sale, newest 2025-02-16 at $18
+- **CGC 9**: 3 sales, newest 2026-02-20 at $13
+- **CGC 8.5**: 1 sale, newest 2026-03-15 at $7
+- **CGC Pristine 10**: 1 sale, newest 2026-09-23 at $50
 
 ## 2014 Pokémon Gaia Volcano Japanese 1st Edition Double Rare M Aggron Ex #46
 `m-aggron-ex-japanese-gaia-volcano-1st-edition-46` · checked 2026-12-22 · https://alt.xyz/itm/013e7721-92fd-4c42-bf31-0a98db2d8579/sold, https://alt.xyz/itm/349e48e4-ffbb-4142-b51f-3552cd461e4c/sold
@@ -91167,11 +91174,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 10**: 1 sale, newest 2026-09-10 at $409
 
 ## 2014 Pokémon XY Black Star Promo Ex Xerneas #XY07
-`xerneas-star-promo-xy07` · checked 2026-12-20 · https://alt.xyz/itm/707adff7-1933-4d28-b834-b0f944589e88/sold
+`xerneas-star-promo-xy07` · checked 2026-12-22 · https://alt.xyz/itm/707adff7-1933-4d28-b834-b0f944589e88/sold, https://alt.xyz/itm/3a9c78c8-08bb-4142-a3c8-e63b8cdae9dc/sold
 
-- **PSA 8**: 1 sale, newest 2026-10-25 at $70
-- **PSA 7**: 2 sales, newest 2026-12-16 at $70
-- **PSA 6**: 1 sale, newest 2026-12-19 at $65
+- **PSA 10**: 5 sales, newest 2026-08-02 at $1,700
+- **PSA 9**: 5 sales, newest 2026-09-17 at $150
+- **PSA 8**: 9 sales, newest 2026-10-25 at $70
+- **PSA 7**: 15 sales, newest 2026-12-16 at $70
+- **PSA 6**: 6 sales, newest 2026-12-19 at $65
+- **PSA 5**: 3 sales, newest 2026-12-07 at $21
+- **PSA 4**: 1 sale, newest 2026-03-06 at $25
+- **PSA 3**: 4 sales, newest 2026-11-21 at $11
+- **PSA 2**: 1 sale, newest 2025-05-17 at $11
+- **PSA 1**: 1 sale, newest 2026-11-29 at $26
+- **CGC 9**: 1 sale, newest 2026-07-19 at $12
+- **CGC 8.5**: 3 sales, newest 2026-09-12 at $27
+- **CGC 8**: 4 sales, newest 2026-10-11 at $14
+- **CGC 7**: 1 sale, newest 2026-06-16 at $13
+- **BGS 4**: 1 sale, newest 2026-10-29 at $30
+- **CGC 6**: 2 sales, newest 2025-07-20 at $6
+- **CGC 7.5**: 3 sales, newest 2026-12-13 at $4
+- **CGC Authentic**: 4 sales, newest 2026-10-28 at $8
 
 ## 2014 Pokémon XY Black Star Promo Flashfire Dragalge #XY10
 `dragalge-star-promo-xy10` · checked 2026-12-20 · https://alt.xyz/itm/e0e9cf30-ce9d-4652-b098-06d04b26f31e/sold
