@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 441273 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 441316 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -88294,9 +88294,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 1 sale, newest 2026-11-12 at $100
 
 ## 2013 Pokémon Japanese Black & White Ex Battle Boost 1st Edition Kyurem Ex #36
-`kyurem-ex-japanese-battle-boost-1st-edition-36` · checked 2026-12-20 · https://alt.xyz/itm/e2078232-46bf-4d92-baeb-4026eacd6c84/sold
+`kyurem-ex-japanese-battle-boost-1st-edition-36` · checked 2026-12-21 · https://alt.xyz/itm/e2078232-46bf-4d92-baeb-4026eacd6c84/sold, https://alt.xyz/itm/cccc556a-843a-4d12-892f-784fcdeb3011/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-25 at $85
+- **PSA 10**: 15 sales, newest 2026-10-25 at $85
+- **PSA 9**: 2 sales, newest 2026-11-29 at $35
 
 ## 2013 Pokémon Japanese Black & White Ex Battle Boost 1st Edition Lugia Ex #86
 `lugia-ex-japanese-battle-boost-1st-edition-86` · checked 2026-12-21 · https://alt.xyz/itm/e1741c90-a5b0-4275-bade-b19d2f854ead/sold, https://alt.xyz/itm/c53e7f6d-f1cf-4239-b9cb-31aab5ee2cd0/sold
@@ -88529,9 +88530,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2025-03-16 at $34
 
 ## 2013 Pokémon Japanese XY X-1st Edition M Venusaur Ex #2
-`m-venusaur-ex-japanese-1st-edition-2` · checked 2026-12-20 · https://alt.xyz/itm/65415a73-5ad5-41f7-b309-79973edcbf06/sold
+`m-venusaur-ex-japanese-1st-edition-2` · checked 2026-12-21 · https://alt.xyz/itm/65415a73-5ad5-41f7-b309-79973edcbf06/sold, https://alt.xyz/itm/76fbff66-cc2b-4b51-b422-023a0e6fc078/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-15 at $150
+- **PSA 10**: 14 sales, newest 2026-11-15 at $150
+- **PSA 9**: 13 sales, newest 2026-10-08 at $45
+- **PSA 8**: 2 sales, newest 2026-03-05 at $25
+- **PSA 7**: 2 sales, newest 2025-06-01 at $25
+- **PSA 5**: 1 sale, newest 2026-12-06 at $13
 
 ## 2013 Pokémon Japanese XY Y Blastoise Ex #14
 `blastoise-ex-japanese-14` · checked 2026-12-20 · https://alt.xyz/itm/3acec94e-3be2-4162-b62a-5438e820ba87/sold
