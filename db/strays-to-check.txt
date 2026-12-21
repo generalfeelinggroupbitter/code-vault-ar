@@ -2459,3 +2459,8 @@ poke-tvs-ad-pikachu-japanese-break-promo-56 | PSA 8 | $81 | 2024-12-01 | Alt-rep
 delphox-ex-star-promo-holo-xy19 | PSA 8 | $6 | 2024-01-31 | Alt-reported eBay (auction) | grade median $26 | OPEN
 m-manectric-ex-phantom-forces-120 | CGC 8 | $6 | 2025-01-12 | Alt-reported eBay (auction) | grade median $32 | OPEN
 m-manectric-ex-phantom-forces-120 | PSA 8 | $8 | 2023-07-08 | Alt-reported eBay (auction) | grade median $52 | OPEN
+mewtwo-ex-promo-xy125 | PSA 6 | $20 | 2024-01-14 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $165 | OPEN
+mewtwo-ex-promo-xy125 | PSA 10 | $580 | 2023-04-19 | Alt-reported eBay (best offer) | grade median $9,300 | OPEN
+mewtwo-ex-promo-xy125 | PSA 10 | $306 | 2023-03-16 | Alt-reported Goldin (auction) | grade median $9,300 | OPEN
+mewtwo-ex-promo-xy125 | PSA 10 | $288 | 2023-03-12 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $9,300 | OPEN
+m-charizard-ex-flashfire-13 | PSA 1 | $8 | 2024-07-03 | Alt-reported eBay (auction) | grade median $66 | OPEN

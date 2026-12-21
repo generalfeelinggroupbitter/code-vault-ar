@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 448077 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 448311 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -90906,16 +90906,39 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-07-31 at $92
 
 ## 2014 Pokémon XY Flashfire M Charizard Ex #13
-`m-charizard-ex-flashfire-13` · checked 2026-12-20 · https://alt.xyz/itm/0090390e-f994-4216-8345-824834bb4330/sold
+`m-charizard-ex-flashfire-13` · checked 2026-12-21 · https://alt.xyz/itm/0090390e-f994-4216-8345-824834bb4330/sold, https://alt.xyz/itm/35a952e0-6a28-47e9-965f-2c971c998c55/sold
 
-- **PSA 10**: 11 sales, newest 2026-12-19 at $1,650
-- **PSA 9**: 16 sales, newest 2026-12-15 at $162
-- **PSA 8**: 8 sales, newest 2026-12-18 at $100
-- **PSA 7**: 1 sale, newest 2026-11-07 at $75
-- **PSA 6**: 3 sales, newest 2026-11-13 at $75
-- **PSA 5**: 1 sale, newest 2026-11-06 at $70
-- **PSA 1**: 3 sales, newest 2026-11-05 at $124
-- **CGC 9**: 1 sale, newest 2026-10-08 at $120
+- **PSA 10**: 16 sales, newest 2026-12-19 at $1,650
+- **PSA 9**: 13 sales, newest 2026-12-15 at $162
+- **PSA 8**: 16 sales, newest 2026-12-18 at $100
+- **PSA 7**: 14 sales, newest 2026-11-07 at $75
+- **PSA 6**: 16 sales, newest 2026-12-15 at $41
+- **PSA 5**: 10 sales, newest 2026-11-06 at $70
+- **PSA 4**: 3 sales, newest 2026-07-09 at $60
+- **PSA 3**: 2 sales, newest 2026-08-15 at $50
+- **PSA 2**: 4 sales, newest 2026-03-17 at $45
+- **PSA 1**: 14 sales, newest 2026-11-05 at $124
+- **CGC 10**: 2 sales, newest 2026-09-02 at $148
+- **CGC 9**: 6 sales, newest 2026-10-08 at $120
+- **CGC 8.5**: 9 sales, newest 2026-08-02 at $53
+- **CGC 8**: 5 sales, newest 2025-10-29 at $70
+- **CGC 7**: 2 sales, newest 2025-01-19 at $36
+- **BGS 10**: 2 sales, newest 2023-02-23 at $860
+- **BGS 9.5**: 5 sales, newest 2025-12-07 at $154
+- **BGS 9**: 6 sales, newest 2026-08-30 at $260
+- **BGS 8.5**: 6 sales, newest 2026-04-15 at $87
+- **BGS 5.5**: 2 sales, newest 2022-05-16 at $35
+- **BGS 7.5**: 1 sale, newest 2025-08-07 at $60
+- **CGC 1**: 1 sale, newest 2026-09-18 at $100
+- **CGC 4**: 3 sales, newest 2026-12-16 at $14
+- **CGC 4.5**: 1 sale, newest 2026-07-12 at $16
+- **CGC 5**: 2 sales, newest 2026-09-13 at $50
+- **CGC 7.5**: 2 sales, newest 2026-09-13 at $62
+- **CGC Authentic**: 1 sale, newest 2026-06-28 at $35
+- **SGC 6**: 1 sale, newest 2025-08-17 at $14
+- **SGC 7**: 1 sale, newest 2025-03-22 at $30
+- **SGC 8**: 3 sales, newest 2026-11-11 at $20
+- **SGC 8.5**: 2 sales, newest 2024-04-12 at $16
 
 ## 2014 Pokémon XY Flashfire M Charizard Ex #69
 `m-charizard-ex-flashfire-holo-69` · checked 2026-12-20 · https://alt.xyz/itm/cf619d0d-e56a-4116-979d-1b9d21c4d050/sold, https://alt.xyz/itm/06a5a75e-f5d8-42dd-95b9-0a76ee9f3def/sold, https://alt.xyz/itm/9594307b-966d-41a2-8b69-e5b16ed57007/sold
@@ -92198,12 +92221,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 4 sales, newest 2023-03-12 at $588
 
 ## 2014 Pokémon XY Promo Super Premium Collection Mewtwo Ex #XY125
-`mewtwo-ex-promo-xy125` · checked 2026-12-20 · https://alt.xyz/itm/6ac07db9-8a09-4e8c-9210-adf51884daa3/sold
+`mewtwo-ex-promo-xy125` · checked 2026-12-21 · https://alt.xyz/itm/6ac07db9-8a09-4e8c-9210-adf51884daa3/sold, https://alt.xyz/itm/9315c151-680b-4026-989a-78556827c023/sold
 
-- **PSA 9**: 6 sales, newest 2026-10-14 at $3,050
-- **PSA 8**: 8 sales, newest 2026-11-01 at $325
-- **PSA 7**: 5 sales, newest 2026-10-19 at $283
-- **PSA 6**: 8 sales, newest 2026-10-27 at $310
+- **PSA 10**: 14 sales, newest 2026-12-13 at $13,200
+- **PSA 9**: 16 sales, newest 2026-12-18 at $730
+- **PSA 8**: 14 sales, newest 2026-12-16 at $400
+- **PSA 7**: 12 sales, newest 2026-12-12 at $400
+- **PSA 6**: 13 sales, newest 2026-12-17 at $180
+- **PSA 5**: 2 sales, newest 2026-11-25 at $88
+- **PSA 1**: 3 sales, newest 2026-11-14 at $72
+- **CGC 9**: 5 sales, newest 2026-05-07 at $230
+- **CGC 8.5**: 15 sales, newest 2026-10-25 at $208
+- **CGC 8**: 16 sales, newest 2026-11-16 at $200
+- **BGS 9.5**: 1 sale, newest 2026-12-17 at $2,045
+- **BGS 8.5**: 2 sales, newest 2026-08-04 at $320
+- **BGS 8**: 2 sales, newest 2026-04-26 at $136
+- **CGC 4.5**: 2 sales, newest 2026-11-21 at $75
+- **CGC 5.5**: 1 sale, newest 2026-11-01 at $75
+- **CGC 6**: 3 sales, newest 2026-11-29 at $168
+- **CGC 7.5**: 5 sales, newest 2026-11-13 at $200
+- **CGC Authentic**: 1 sale, newest 2026-08-23 at $1,525
+- **PSA 7.5**: 2 sales, newest 2026-10-29 at $275
+- **SGC 6**: 1 sale, newest 2025-10-08 at $45
+- **SGC 9**: 4 sales, newest 2025-08-31 at $88
 
 ## 2014 Pokémon XY Promo the Lego Movie Exclusive Cosmos Holo Pikachu #42
 `pikachu-promo-cosmos-holo-42` · checked 2026-12-21 · https://alt.xyz/itm/5351f86f-cfdd-47f2-9c0d-170de5daa609/sold, https://alt.xyz/itm/3c3061d5-0cf3-4c2f-a9bd-6862e2958b43/sold
