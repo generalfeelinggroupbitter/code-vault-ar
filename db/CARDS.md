@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 455047 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 455108 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -89894,9 +89894,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 5 sales, newest 2026-12-13 at $96
 
 ## 2014 Pokémon Gaia Volcano Japanese 1st Edition Groudon Ex #39
-`groudon-ex-japanese-gaia-volcano-1st-edition-39` · checked 2026-12-20 · https://alt.xyz/itm/541d3b2e-f15b-42be-a8e7-94e65f95af03/sold
+`groudon-ex-japanese-gaia-volcano-1st-edition-39` · checked 2026-12-22 · https://alt.xyz/itm/541d3b2e-f15b-42be-a8e7-94e65f95af03/sold, https://alt.xyz/itm/906f06ba-f609-43bc-aaa0-b514fe976de5/sold
 
-- **PSA 10**: 9 sales, newest 2026-12-19 at $111
+- **PSA 10**: 16 sales, newest 2026-12-19 at $111
+- **PSA 9**: 3 sales, newest 2026-09-20 at $30
+- **PSA 8**: 1 sale, newest 2026-08-29 at $13
+- **PSA 5**: 1 sale, newest 2025-01-19 at $12
+- **CGC 10**: 6 sales, newest 2026-05-14 at $19
+- **CGC 9.5**: 1 sale, newest 2025-07-24 at $12
+- **BGS 9.5**: 1 sale, newest 2024-09-16 at $10
+- **BGS 9**: 2 sales, newest 2026-03-21 at $24
+- **CGC 6**: 1 sale, newest 2026-08-07 at $1
+- **CGC Pristine 10**: 2 sales, newest 2026-06-16 at $150
 
 ## 2014 Pokémon Gaia Volcano Japanese 1st Edition Holo Rhyperior #32
 `rhyperior-japanese-gaia-volcano-1st-edition-holo-32` · checked 2026-12-20 · https://alt.xyz/itm/e7c43ba1-76b1-4883-8dd8-f9a673c977c5/sold
@@ -90495,9 +90504,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-08 at $174
 
 ## 2014 Pokémon Tidal Storm 1st Edition Japanese Gardevoir Ex #50
-`gardevoir-ex-japanese-tidal-storm-1st-edition-50` · checked 2026-12-20 · https://alt.xyz/itm/f7cf5b14-2951-4d9e-b343-15b62f9653a7/sold
+`gardevoir-ex-japanese-tidal-storm-1st-edition-50` · checked 2026-12-22 · https://alt.xyz/itm/f7cf5b14-2951-4d9e-b343-15b62f9653a7/sold, https://alt.xyz/itm/48d22b0a-f316-4b3d-83f4-ceb9a5d4e095/sold
 
-- **PSA 10**: 6 sales, newest 2026-11-20 at $150
+- **PSA 10**: 16 sales, newest 2026-11-20 at $150
+- **PSA 9**: 15 sales, newest 2026-11-21 at $30
+- **PSA 8**: 1 sale, newest 2026-05-24 at $17
+- **CGC 10**: 4 sales, newest 2026-09-20 at $31
+- **CGC 9**: 3 sales, newest 2026-10-26 at $20
+- **CGC 6.5**: 1 sale, newest 2025-07-19 at $6
+- **CGC Pristine 10**: 2 sales, newest 2026-01-18 at $30
 
 ## 2014 Pokémon Tidal Storm 1st Edition Japanese Gardevoir Ex #75
 `gardevoir-ex-japanese-tidal-storm-1st-edition-75` · checked 2026-12-22 · https://alt.xyz/itm/8cd36413-4cc4-446d-a915-52ac12eb3f8c/sold, https://alt.xyz/itm/ed5c1537-9054-4125-bc96-1db5e173eeef/sold
