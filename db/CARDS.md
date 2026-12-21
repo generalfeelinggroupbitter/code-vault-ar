@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 462719 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 462840 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -94500,12 +94500,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-12-13 at $103
 
 ## 2015 Mcdonald's Collection 2015 English Confetti Holo Torchic #3
-`torchic-mcdonalds-collection-2015-holo-3` · checked 2026-12-20 · https://alt.xyz/itm/8081c98e-447d-4b99-9fcb-3b4793edbf23/sold
+`torchic-mcdonalds-collection-2015-holo-3` · checked 2026-12-22 · https://alt.xyz/itm/8081c98e-447d-4b99-9fcb-3b4793edbf23/sold, https://alt.xyz/itm/1096919c-955e-4954-9f5b-edf09ba6b965/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-07 at $6,800
+- **PSA 9**: 2 sales, newest 2026-10-07 at $6,800
 - **PSA 7**: 1 sale, newest 2026-11-18 at $350
-- **PSA 5**: 1 sale, newest 2026-11-25 at $225
-- **CGC 6**: 1 sale, newest 2026-10-24 at $65
+- **PSA 5**: 2 sales, newest 2026-11-25 at $225
+- **PSA 4**: 1 sale, newest 2026-11-20 at $41
+- **PSA 3**: 2 sales, newest 2025-08-26 at $8
+- **CGC 7**: 1 sale, newest 2026-03-15 at $15
+- **CGC 5.5**: 2 sales, newest 2026-05-24 at $15
+- **CGC 6**: 2 sales, newest 2026-10-24 at $65
+- **CGC 6.5**: 1 sale, newest 2026-10-18 at $25
+- **CGC 7.5**: 1 sale, newest 2025-04-01 at $16
 
 ## 2015 Omega Ruby Deck (Primal Groudon On Back) - Japanese Jigglypuff #7Â§
 `jigglypuff-japanese-omega-ruby-deck-primal-groudon-on-back-7` · checked 2026-12-20 · https://alt.xyz/itm/dbf43bf1-7c31-43b3-b581-786887046726/sold
@@ -98881,16 +98887,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8.5**: 1 sale, newest 2026-10-07 at $110
 
 ## 2015 Pokémon XY Roaring Skies Holo Rayquaza Ex #60
-`rayquaza-ex-roaring-skies-holo-60` · checked 2026-12-20 · https://alt.xyz/itm/97520798-ac7b-4e1e-9868-7958e411c954/sold
+`rayquaza-ex-roaring-skies-holo-60` · checked 2026-12-22 · https://alt.xyz/itm/97520798-ac7b-4e1e-9868-7958e411c954/sold, https://alt.xyz/itm/6423488c-eb12-4a26-97f9-20658983d854/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-25 at $3,670
-- **PSA 9**: 2 sales, newest 2026-12-08 at $315
-- **PSA 8**: 7 sales, newest 2026-11-20 at $132
-- **PSA 7**: 1 sale, newest 2026-10-26 at $100
+- **PSA 10**: 16 sales, newest 2026-11-25 at $3,670
+- **PSA 9**: 16 sales, newest 2026-12-08 at $315
+- **PSA 8**: 16 sales, newest 2026-11-20 at $132
+- **PSA 7**: 13 sales, newest 2026-12-19 at $39
+- **PSA 6**: 14 sales, newest 2026-12-20 at $16
+- **PSA 5**: 3 sales, newest 2026-05-07 at $25
+- **PSA 3**: 3 sales, newest 2026-04-21 at $28
 - **PSA 1**: 1 sale, newest 2026-12-16 at $220
-- **CGC 9**: 4 sales, newest 2026-12-02 at $56
-- **CGC 8**: 1 sale, newest 2026-11-10 at $99
+- **CGC 10**: 2 sales, newest 2025-12-04 at $66
+- **CGC 9.5**: 4 sales, newest 2026-05-19 at $99
+- **CGC 9**: 12 sales, newest 2026-12-02 at $56
+- **CGC 8.5**: 9 sales, newest 2026-04-29 at $24
+- **CGC 8**: 7 sales, newest 2026-11-10 at $99
+- **CGC 7**: 2 sales, newest 2026-09-13 at $18
 - **BGS 9.5**: 1 sale, newest 2026-12-03 at $293
+- **BGS 9**: 3 sales, newest 2026-09-06 at $110
+- **BGS 8.5**: 1 sale, newest 2026-08-25 at $30
+- **CGC 4.5**: 1 sale, newest 2025-10-05 at $20
+- **CGC 6.5**: 1 sale, newest 2025-02-02 at $10
+- **CGC 7.5**: 5 sales, newest 2026-07-12 at $17
+- **CGC Authentic**: 1 sale, newest 2026-09-22 at $175
 
 ## 2015 Pokémon XY Roaring Skies Holo Salamence #57
 `salamence-roaring-skies-holo-57` · checked 2026-12-20 · https://alt.xyz/itm/fcbfec54-2859-4eb6-974f-5851f9f1e221/sold
