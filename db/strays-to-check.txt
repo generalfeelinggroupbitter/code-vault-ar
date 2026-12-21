@@ -2403,3 +2403,5 @@ m-gengar-ex-phantom-forces-121 | CGC 7.5 | $80 | 2025-01-21 | Alt-reported eBay 
 m-gengar-ex-phantom-forces-121 | BGS 8 | $49 | 2024-11-21 | Alt-reported eBay (auction) | grade median $415 | OPEN
 m-gengar-ex-phantom-forces-121 | CGC 8.5 | $36 | 2024-03-24 | Alt-reported eBay (auction) | grade median $408 | OPEN
 gengar-ex-japanese-phantom-gate-90 | PSA 8 | $77 | 2022-12-19 | Alt-reported eBay (auction) | grade median $372 | OPEN
+charizard-ex-flashfire-holo-100 | PSA 4 | $18 | 2024-07-11 | Alt-reported eBay (auction) | grade median $85 | OPEN
+charizard-ex-flashfire-holo-100 | PSA 4 | $20 | 2024-07-10 | Alt-reported eBay (auction) | grade median $85 | OPEN
