@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 431092 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 431289 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -84836,14 +84836,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 2 sales, newest 2026-10-08 at $250
 
 ## 2013 Pokémon Black and White Legendary Treasures Holo Mewtwo Ex #54
-`mewtwo-ex-legendary-treasures-holo-54` · checked 2026-12-20 · https://alt.xyz/itm/9016a0ce-2b79-4f13-a3ac-c59cf451093e/sold
+`mewtwo-ex-legendary-treasures-holo-54` · checked 2026-12-21 · https://alt.xyz/itm/9016a0ce-2b79-4f13-a3ac-c59cf451093e/sold, https://alt.xyz/itm/5fc26f1d-5159-417e-af9c-db34f2d765c5/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-01 at $12,470
-- **PSA 9**: 3 sales, newest 2026-10-04 at $300
-- **PSA 8**: 4 sales, newest 2026-11-19 at $85
-- **PSA 7**: 1 sale, newest 2026-10-17 at $200
+- **PSA 10**: 9 sales, newest 2026-10-01 at $12,470
+- **PSA 9**: 15 sales, newest 2026-10-04 at $300
+- **PSA 8**: 15 sales, newest 2026-11-19 at $85
+- **PSA 7**: 15 sales, newest 2026-10-17 at $200
+- **PSA 6**: 6 sales, newest 2026-07-23 at $23
+- **PSA 5**: 1 sale, newest 2026-06-14 at $14
+- **PSA 4**: 1 sale, newest 2023-01-14 at $12
+- **PSA 1**: 1 sale, newest 2026-07-18 at $60
 - **CGC 10**: 1 sale, newest 2026-09-25 at $182
+- **CGC 9**: 2 sales, newest 2026-03-25 at $43
+- **CGC 8.5**: 4 sales, newest 2026-11-22 at $18
+- **CGC 8**: 4 sales, newest 2026-11-24 at $36
+- **CGC 7**: 1 sale, newest 2026-09-21 at $20
 - **BGS 8.5**: 1 sale, newest 2026-12-14 at $50
+- **CGC 7.5**: 2 sales, newest 2026-09-10 at $63
 
 ## 2013 Pokémon Black and White Legendary Treasures Holo Moltres #22
 `moltres-legendary-treasures-holo-22` · checked 2026-12-20 · https://alt.xyz/itm/877359bb-5de1-40d2-a395-5d223d6325b8/sold
@@ -85020,19 +85029,34 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2026-11-21 at $59
 
 ## 2013 Pokémon Black and White Legendary Treasures Radiant Collection Holo Meloetta Ex #RC25
-`meloetta-ex-legendary-treasures-radiant-collection-holo-rc25` · checked 2026-12-20 · https://alt.xyz/itm/1eb888dd-9bec-4927-8fd3-0e35244013e0/sold
+`meloetta-ex-legendary-treasures-radiant-collection-holo-rc25` · checked 2026-12-21 · https://alt.xyz/itm/1eb888dd-9bec-4927-8fd3-0e35244013e0/sold, https://alt.xyz/itm/52b55b5c-c609-4853-91ee-c7f8e5294d95/sold
 
-- **PSA 10**: 5 sales, newest 2026-10-16 at $10,842
-- **PSA 9**: 7 sales, newest 2026-11-27 at $310
-- **PSA 8**: 13 sales, newest 2026-12-11 at $125
-- **PSA 7**: 1 sale, newest 2026-09-29 at $65
-- **PSA 6**: 1 sale, newest 2026-11-17 at $60
-- **PSA 1**: 1 sale, newest 2026-11-25 at $60
-- **CGC 9.5**: 1 sale, newest 2026-12-17 at $61
-- **CGC 9**: 3 sales, newest 2026-11-04 at $100
-- **CGC 8**: 1 sale, newest 2026-10-24 at $59
-- **BGS 8.5**: 1 sale, newest 2026-10-18 at $60
-- **BGS 8**: 1 sale, newest 2026-11-08 at $53
+- **PSA 10**: 13 sales, newest 2026-10-16 at $10,842
+- **PSA 9**: 15 sales, newest 2026-11-27 at $310
+- **PSA 8**: 14 sales, newest 2026-12-11 at $125
+- **PSA 7**: 16 sales, newest 2026-12-05 at $32
+- **PSA 6**: 14 sales, newest 2026-11-17 at $60
+- **PSA 5**: 7 sales, newest 2026-12-16 at $14
+- **PSA 4**: 4 sales, newest 2026-12-19 at $11
+- **PSA 1**: 8 sales, newest 2026-11-25 at $60
+- **CGC 10**: 6 sales, newest 2026-07-16 at $178
+- **CGC 9.5**: 3 sales, newest 2026-12-17 at $61
+- **CGC 9**: 15 sales, newest 2026-11-04 at $100
+- **CGC 8.5**: 11 sales, newest 2026-06-17 at $70
+- **CGC 8**: 11 sales, newest 2026-11-16 at $24
+- **BGS 9**: 1 sale, newest 2023-09-16 at $12
+- **BGS 8.5**: 3 sales, newest 2026-10-18 at $60
+- **BGS 8**: 3 sales, newest 2026-11-15 at $55
+- **BGS 5**: 1 sale, newest 2026-10-22 at $30
+- **BGS 7**: 1 sale, newest 2026-11-24 at $28
+- **CGC 4.5**: 2 sales, newest 2026-08-16 at $14
+- **CGC 5**: 1 sale, newest 2026-08-16 at $16
+- **CGC 6.5**: 1 sale, newest 2026-09-20 at $16
+- **CGC 7.5**: 5 sales, newest 2026-12-03 at $45
+- **CGC Authentic**: 6 sales, newest 2026-10-04 at $31
+- **PSA 8.5**: 2 sales, newest 2026-06-14 at $100
+- **PSA Authentic**: 1 sale, newest 2022-11-03 at $820
+- **SGC 8**: 1 sale, newest 2023-09-20 at $8
 
 ## 2013 Pokémon Black and White Legendary Treasures Radiant Collection Minccino #RC18
 `minccino-legendary-treasures-rc18` · checked 2026-12-20 · https://alt.xyz/itm/f8f511d6-181a-41f9-8dbf-37bc314161ad/sold
