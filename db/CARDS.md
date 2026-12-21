@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 452375 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 452437 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -92247,14 +92247,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-01 at $75
 
 ## 2014 Pokémon XY Phantom Gate Japanese 1st Edition Gengar Ex #033
-`gengar-ex-japanese-phantom-gate-1st-edition-33` · checked 2026-12-20 · https://alt.xyz/itm/964ea0e9-56c1-4fe4-998c-55266f5f01b7/sold
+`gengar-ex-japanese-phantom-gate-1st-edition-33` · checked 2026-12-22 · https://alt.xyz/itm/964ea0e9-56c1-4fe4-998c-55266f5f01b7/sold, https://alt.xyz/itm/606b6afa-1187-4b9b-a644-296635d5c433/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-19 at $290
-- **PSA 9**: 6 sales, newest 2026-12-09 at $164
-- **PSA 7**: 1 sale, newest 2026-10-26 at $91
-- **CGC 10**: 4 sales, newest 2026-12-04 at $297
-- **CGC 8.5**: 2 sales, newest 2026-12-17 at $64
+- **PSA 9**: 15 sales, newest 2026-12-09 at $164
+- **PSA 8**: 12 sales, newest 2026-09-13 at $239
+- **PSA 7**: 2 sales, newest 2026-10-26 at $91
+- **PSA 6**: 6 sales, newest 2025-12-10 at $36
+- **PSA 4**: 2 sales, newest 2023-11-05 at $17
+- **CGC 10**: 14 sales, newest 2026-12-04 at $297
+- **CGC 9**: 4 sales, newest 2026-08-31 at $120
+- **CGC 8.5**: 2 sales, newest 2026-11-15 at $51
+- **CGC 8**: 2 sales, newest 2025-11-30 at $25
+- **BGS 9.5**: 4 sales, newest 2026-08-09 at $264
 - **BGS 9**: 1 sale, newest 2026-11-29 at $60
+- **CGC 7.5**: 2 sales, newest 2026-02-23 at $41
+- **CGC Pristine 10**: 13 sales, newest 2026-12-11 at $390
 
 ## 2014 Pokémon XY Phantom Gate Japanese 1st Edition Gengar Ex #090
 `gengar-ex-japanese-phantom-gate-1st-edition-90` · checked 2026-12-21 · https://alt.xyz/itm/068d4726-594b-4b61-a305-638cfda914cf/sold, https://alt.xyz/itm/5afd15ed-b4c8-4549-bcf8-312686d3321b/sold
@@ -92324,12 +92332,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-11-15 at $156
 
 ## 2014 Pokémon XY Promo Arcanine Break #XY180
-`arcanine-break-promo-xy180` · checked 2026-12-20 · https://alt.xyz/itm/300c8856-841f-4209-96ac-cef34b4efde1/sold
+`arcanine-break-promo-xy180` · checked 2026-12-22 · https://alt.xyz/itm/300c8856-841f-4209-96ac-cef34b4efde1/sold, https://alt.xyz/itm/bc01bbcc-f44f-4a32-948c-18ed3892584e/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-30 at $625
-- **PSA 8**: 1 sale, newest 2026-10-11 at $120
-- **PSA 5**: 1 sale, newest 2026-10-07 at $50
-- **CGC 7.5**: 1 sale, newest 2026-10-05 at $90
+- **SGC 8.5**: 1 sale, newest 2024-01-16 at $8
 
 ## 2014 Pokémon XY Promo Arceus #XY197
 `arceus-promo-xy197` · checked 2026-12-22 · https://alt.xyz/itm/15c3d2ad-fa7f-4695-8221-bf9ad5cfe1ca/sold, https://alt.xyz/itm/23731c8c-d6aa-4587-8ea5-cfa103c8c715/sold

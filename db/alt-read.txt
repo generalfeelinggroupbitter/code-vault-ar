@@ -11796,3 +11796,5 @@ mudkip-hoenn-collection-p-star-promo-xy38 | ONEREAD-DONE | 2026-12-22 | replaced
 machamp-ex-star-promo-xy108 | ONEREAD-DONE | 2026-12-22 | replaced 11 sales (last 12 months + Alt's span per grade) with 63 from Alt; pop 30 grades
 xerneas-ex-japanese-super-legend-set-yveltal-12 | ONEREAD-DONE | 2026-12-22 | replaced 18 sales (last 12 months + Alt's span per grade) with 61 from Alt; pop 21 grades
 m-gardevoir-ex-japanese-tidal-storm-76 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 13 from Alt; pop 6 grades
+gengar-ex-japanese-phantom-gate-1st-edition-33 | ONEREAD-DONE | 2026-12-22 | replaced 30 sales (last 12 months + Alt's span per grade) with 95 from Alt; pop 30 grades
+arcanine-break-promo-xy180 | ONEREAD-DONE | 2026-12-22 | replaced 4 sales (last 12 months + Alt's span per grade) with 1 from Alt
