@@ -11218,3 +11218,5 @@ zekrom-next-destinies-holo-50 | ONEREAD-DONE | 2026-12-21 | replaced 4 sales (la
 thundurus-ex-japanese-thunder-knuckle-20 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 6 from Alt; pop 4 grades
 white-kyurem-ex-japanese-cold-flare-1st-edition-41 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 33 from Alt; pop 20 grades
 scizor-boundaries-crossed-cosmos-holo-94 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 10 from Alt; pop 12 grades
+virizion-japanese-everyones-exciting-battle-collection-5 | ONEREAD-DONE | 2026-12-21 | replaced 4 sales (last 12 months + Alt's span per grade) with 23 from Alt; pop 3 grades
+battle-city-promo-bw39 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 45 from Alt; pop 19 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 426799 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 426860 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -79536,11 +79536,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 2 sales, newest 2026-07-20 at $18
 
 ## 2012 Pokémon Black & White Promo Mewtwo Collection Box Battle City #BW39
-`battle-city-promo-bw39` · checked 2026-12-20 · https://alt.xyz/itm/e619be24-bc7c-4a55-ba80-e16b790c53da/sold
+`battle-city-promo-bw39` · checked 2026-12-21 · https://alt.xyz/itm/e619be24-bc7c-4a55-ba80-e16b790c53da/sold, https://alt.xyz/itm/f3bad16e-d738-4ff5-bc53-2ec1fc7be246/sold
 
-- **PSA 8**: 1 sale, newest 2026-11-06 at $150
-- **PSA 6**: 1 sale, newest 2026-10-02 at $125
-- **CGC 8.5**: 1 sale, newest 2026-11-08 at $56
+- **PSA 10**: 2 sales, newest 2026-09-02 at $6,000
+- **PSA 9**: 11 sales, newest 2026-08-02 at $183
+- **PSA 8**: 6 sales, newest 2026-11-06 at $150
+- **PSA 7**: 3 sales, newest 2026-09-03 at $38
+- **PSA 6**: 4 sales, newest 2026-10-02 at $125
+- **PSA 5**: 2 sales, newest 2026-10-06 at $42
+- **CGC 10**: 1 sale, newest 2025-11-17 at $90
+- **CGC 9**: 2 sales, newest 2026-07-26 at $36
+- **CGC 8.5**: 2 sales, newest 2026-11-08 at $56
+- **CGC 8**: 1 sale, newest 2026-07-03 at $47
+- **BGS 8.5**: 1 sale, newest 2025-06-15 at $11
+- **CGC 4.5**: 2 sales, newest 2026-06-10 at $15
+- **CGC 5.5**: 1 sale, newest 2026-06-28 at $13
+- **CGC 6**: 1 sale, newest 2026-11-11 at $42
+- **CGC 6.5**: 1 sale, newest 2026-08-09 at $16
+- **PSA Authentic**: 5 sales, newest 2024-03-10 at $161
 
 ## 2012 Pokémon Black and White Boundaries Crossed Celebi Ex #9
 `celebi-ex-boundaries-crossed-9` · checked 2026-12-21 · https://alt.xyz/itm/4273ccba-2110-47b4-906d-4276af707191/sold, https://alt.xyz/itm/c14e606c-0b55-4511-b2b0-a185c9c56d5b/sold
@@ -82710,10 +82723,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2025-11-23 at $12
 
 ## 2012 Pokémon Everyone's Exciting Battle Collection Japanese Virizion #005
-`virizion-japanese-everyones-exciting-battle-collection-5` · checked 2026-12-20 · https://alt.xyz/itm/2840629d-6586-44ed-8e83-af4f492e751e/sold
+`virizion-japanese-everyones-exciting-battle-collection-5` · checked 2026-12-21 · https://alt.xyz/itm/2840629d-6586-44ed-8e83-af4f492e751e/sold, https://alt.xyz/itm/58c22c6b-7209-4c63-a1fe-ad54f4e51216/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-21 at $150
-- **PSA 9**: 1 sale, newest 2026-11-23 at $101
+- **PSA 10**: 15 sales, newest 2026-10-21 at $150
+- **PSA 9**: 7 sales, newest 2026-11-23 at $101
+- **PSA 8**: 1 sale, newest 2026-08-20 at $14
 
 ## 2012 Pokémon Everyone's Exciting Battle Collection Japanese Zoroark #035
 `zoroark-japanese-everyones-exciting-battle-collection-35` · checked 2026-12-21 · https://alt.xyz/itm/fce89a99-81ad-4ca3-b2bd-b8a9e512d237/sold, https://alt.xyz/itm/3a1dd40b-ecd8-463c-a3de-f86c4d3047ea/sold
