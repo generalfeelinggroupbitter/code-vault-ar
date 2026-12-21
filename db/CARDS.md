@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 452995 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 453037 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -90593,9 +90593,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 10**: 1 sale, newest 2026-12-17 at $203
 
 ## 2014 Pokémon XY 5 Tidal Storm Unlimited Japanese Kingdra R #53
-`kingdra-r-japanese-5-tidal-storm-53` · checked 2026-12-20 · https://alt.xyz/itm/8265d757-e5df-4063-825e-a71f46967e14/sold
+`kingdra-r-japanese-5-tidal-storm-53` · checked 2026-12-22 · https://alt.xyz/itm/8265d757-e5df-4063-825e-a71f46967e14/sold, https://alt.xyz/itm/e4b09783-41d8-45ee-aa0d-aa60b4fca859/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-09 at $456
+- **PSA 10**: 13 sales, newest 2026-11-09 at $456
+- **PSA 9**: 1 sale, newest 2025-03-25 at $31
+- **PSA 5**: 1 sale, newest 2026-07-18 at $16
+- **CGC 9**: 1 sale, newest 2026-07-16 at $16
+- **CGC 6.5**: 2 sales, newest 2026-04-05 at $16
 
 ## 2014 Pokémon XY 5 Tidal Storm Unlimited Japanese Kyogre Spirit Link #64
 `kyogre-spirit-link-japanese-5-tidal-storm-64` · checked 2026-12-20 · https://alt.xyz/itm/53c0d302-c9d2-4810-9b70-da2063fcaa77/sold
@@ -91815,9 +91819,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-08-21 at $15
 
 ## 2014 Pokémon XY Gaia Volcano Japanese 1st Edition Aggron Ex #75
-`aggron-ex-japanese-gaia-volcano-1st-edition-75` · checked 2026-12-20 · https://alt.xyz/itm/8dac02bb-1236-4601-93cb-3299dcdffa2f/sold
+`aggron-ex-japanese-gaia-volcano-1st-edition-75` · checked 2026-12-22 · https://alt.xyz/itm/8dac02bb-1236-4601-93cb-3299dcdffa2f/sold, https://alt.xyz/itm/98b722fb-058f-4189-9dff-b4604dbcccaf/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-17 at $203
+- **PSA 10**: 16 sales, newest 2026-12-17 at $203
+- **PSA 9**: 7 sales, newest 2026-06-25 at $190
+- **PSA 8**: 1 sale, newest 2025-08-03 at $61
+- **PSA 7**: 2 sales, newest 2025-11-02 at $21
+- **CGC 9**: 1 sale, newest 2025-08-25 at $59
+- **CGC Authentic**: 1 sale, newest 2026-06-28 at $14
 
 ## 2014 Pokémon XY Gaia Volcano Japanese 1st Edition Torchic #18
 `torchic-japanese-gaia-volcano-1st-edition-18` · checked 2026-12-20 · https://alt.xyz/itm/ab492e66-c691-4fa7-b407-02618eb3ab2e/sold, https://alt.xyz/itm/bbd84020-1d26-4ab0-a1a0-a964a67116ea/sold

@@ -11817,3 +11817,5 @@ swampert-japanese-tidal-storm-1st-edition-15 | ONEREAD-DONE | 2026-12-22 | repla
 trevenant-ex-japanese-gaia-volcano-1st-edition-71 | ONEREAD-DONE | 2026-12-22 | replaced 4 sales (last 12 months + Alt's span per grade) with 38 from Alt; pop 12 grades
 torchic-silver-m-metagross-ex-special-pack-103 | ONEREAD-DONE | 2026-12-22 | replaced 15 sales (last 12 months + Alt's span per grade) with 37 from Alt; pop 14 grades
 blastoise-ex-29 | ONEREAD-DONE | 2026-12-22 | replaced 9 sales (last 12 months + Alt's span per grade) with 74 from Alt; pop 32 grades
+aggron-ex-japanese-gaia-volcano-1st-edition-75 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 28 from Alt; pop 13 grades
+kingdra-r-japanese-5-tidal-storm-53 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 18 from Alt; pop 10 grades
