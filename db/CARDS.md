@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 451668 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 451912 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -89982,10 +89982,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 5 sales, newest 2026-11-22 at $87
 
 ## 2014 Pokémon Japanese XY Tidal Storm Gardevoir Ex #75
-`gardevoir-ex-japanese-tidal-storm-75` · checked 2026-12-20 · https://alt.xyz/itm/db2a27eb-e239-4d0a-be9f-3340b17d3c84/sold
+`gardevoir-ex-japanese-tidal-storm-75` · checked 2026-12-22 · https://alt.xyz/itm/db2a27eb-e239-4d0a-be9f-3340b17d3c84/sold, https://alt.xyz/itm/fac2fd28-ae5c-4433-b233-73502ae78fe3/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-29 at $630
-- **PSA 9**: 1 sale, newest 2026-11-29 at $193
+- **PSA 10**: 12 sales, newest 2026-11-29 at $630
+- **PSA 9**: 4 sales, newest 2026-11-29 at $193
 
 ## 2014 Pokémon Japanese XY Tidal Storm Ludicolo Holo #006
 `ludicolo-holo-japanese-tidal-storm-holo-6` · checked 2026-12-20 · https://alt.xyz/itm/f23add4e-c760-4506-a941-37fd1b06176f/sold
@@ -91822,10 +91822,41 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2021-03-10 at $24
 
 ## 2014 Pokémon XY M Venusaur Ex #2
-`m-venusaur-ex-2` · checked 2026-12-20 · https://alt.xyz/itm/ccce46f8-5cc2-4271-b37c-13c11ad73b3f/sold
+`m-venusaur-ex-2` · checked 2026-12-22 · https://alt.xyz/itm/ccce46f8-5cc2-4271-b37c-13c11ad73b3f/sold, https://alt.xyz/itm/0ec8384d-5a0a-488d-9fd9-383e30fdc183/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-18 at $576
-- **PSA 9**: 1 sale, newest 2026-11-04 at $75
+- **PSA 10**: 12 sales, newest 2026-12-18 at $141
+- **PSA 9**: 15 sales, newest 2026-12-17 at $30
+- **PSA 8**: 14 sales, newest 2026-12-18 at $18
+- **PSA 7**: 16 sales, newest 2026-12-01 at $25
+- **PSA 6**: 15 sales, newest 2026-09-08 at $26
+- **PSA 5**: 16 sales, newest 2026-12-03 at $22
+- **PSA 4**: 4 sales, newest 2025-09-17 at $5
+- **PSA 3**: 1 sale, newest 2022-03-13 at $9
+- **PSA 1**: 3 sales, newest 2026-04-08 at $20
+- **CGC 10**: 15 sales, newest 2026-12-18 at $68
+- **CGC 9.5**: 13 sales, newest 2026-11-08 at $23
+- **CGC 9**: 15 sales, newest 2026-12-16 at $80
+- **CGC 8.5**: 16 sales, newest 2026-12-15 at $20
+- **CGC 8**: 14 sales, newest 2026-10-18 at $14
+- **CGC 7**: 6 sales, newest 2026-11-15 at $17
+- **BGS 9.5**: 5 sales, newest 2026-02-18 at $30
+- **BGS 9**: 10 sales, newest 2026-07-19 at $22
+- **BGS 8**: 2 sales, newest 2022-10-15 at $17
+- **CGC 2.5**: 1 sale, newest 2025-03-09 at $13
+- **CGC 5**: 1 sale, newest 2025-11-19 at $5
+- **CGC 5.5**: 1 sale, newest 2024-08-21 at $4
+- **CGC 6**: 2 sales, newest 2026-05-24 at $10
+- **CGC 6.5**: 1 sale, newest 2025-08-31 at $15
+- **CGC 7.5**: 9 sales, newest 2026-12-09 at $7
+- **CGC Authentic**: 3 sales, newest 2026-11-09 at $10
+- **CGC Pristine 10**: 7 sales, newest 2026-11-29 at $106
+- **PSA 8.5**: 3 sales, newest 2022-09-29 at $17
+- **SGC 10**: 6 sales, newest 2026-09-30 at $50
+- **SGC 2**: 3 sales, newest 2025-09-01 at $8
+- **SGC 7**: 1 sale, newest 2026-05-04 at $6
+- **SGC 8.5**: 1 sale, newest 2023-08-23 at $9
+- **SGC 9**: 3 sales, newest 2025-09-17 at $15
+- **SGC 9.5**: 1 sale, newest 2025-09-22 at $25
 
 ## 2014 Pokémon XY Mega Lucario Fighting Box Hawlucha Ex #038XYP
 `hawlucha-ex-mega-lucario-fighting-box-38` · checked 2026-12-20 · https://alt.xyz/itm/cb0fef0e-52fd-49b0-9099-b31b6fb2e954/sold
