@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 433570 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 433609 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -84402,10 +84402,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 2**: 3 sales, newest 2026-02-01 at $49
 
 ## 2013 Pokémon Black & White Plasma Blast Lapras-Reverse #17
-`lapras-reverse-plasma-blast-reverse-holo-17` · checked 2026-12-20 · https://alt.xyz/itm/4a93abe1-e0d8-4d7e-ac68-c11d8242ecb0/sold
+`lapras-reverse-plasma-blast-reverse-holo-17` · checked 2026-12-21 · https://alt.xyz/itm/4a93abe1-e0d8-4d7e-ac68-c11d8242ecb0/sold, https://alt.xyz/itm/1d0c4d88-278f-492d-8eb3-07fac0e80d05/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-22 at $3,000
-- **PSA 9**: 1 sale, newest 2026-09-26 at $135
+- **PSA 10**: 3 sales, newest 2026-11-22 at $3,000
+- **PSA 9**: 2 sales, newest 2026-09-26 at $135
+- **PSA 8**: 3 sales, newest 2026-09-07 at $60
+- **PSA 5**: 1 sale, newest 2023-03-21 at $6
 
 ## 2013 Pokémon Black & White Plasma Blast Salamence-Reverse Foil #64
 `salamence-reverse-foil-plasma-blast-reverse-holo-64` · checked 2026-12-20 · https://alt.xyz/itm/69c68a17-3935-4021-8356-1422f3f366d5/sold
@@ -85577,11 +85579,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-10-11 at $180
 
 ## 2013 Pokémon Black and White Megalo Cannon Japanese Genesect Ex #78
-`genesect-ex-japanese-megalo-cannon-78` · checked 2026-12-20 · https://alt.xyz/itm/e67f257e-8cc8-46f1-8d18-d27698bb389f/sold
+`genesect-ex-japanese-megalo-cannon-78` · checked 2026-12-21 · https://alt.xyz/itm/e67f257e-8cc8-46f1-8d18-d27698bb389f/sold, https://alt.xyz/itm/6a488716-90fe-42b6-a0f0-4f07ab501481/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-18 at $1,649
-- **PSA 9**: 4 sales, newest 2026-10-10 at $400
-- **PSA 8**: 2 sales, newest 2026-12-11 at $326
+- **PSA 10**: 16 sales, newest 2026-12-18 at $1,649
+- **PSA 9**: 14 sales, newest 2026-10-10 at $400
+- **PSA 8**: 3 sales, newest 2026-12-11 at $326
+- **PSA 7**: 2 sales, newest 2026-05-24 at $128
+- **PSA 4**: 1 sale, newest 2026-01-10 at $64
+- **CGC 9**: 1 sale, newest 2026-09-06 at $174
+- **CGC 4.5**: 3 sales, newest 2025-04-27 at $14
+- **CGC 5**: 1 sale, newest 2026-11-29 at $44
+- **CGC Pristine 10**: 2 sales, newest 2026-08-06 at $1,380
 
 ## 2013 Pokémon Black and White Megalo Cannon Japanese Palkia Ex #54
 `palkia-ex-japanese-megalo-cannon-54` · checked 2026-12-20 · https://alt.xyz/itm/eb4957aa-cb7f-4283-b524-dbc0ba11e095/sold
