@@ -11654,3 +11654,5 @@ dialga-ex-phantom-forces-holo-122 | ONEREAD-DONE | 2026-12-21 | replaced 111 sal
 blastoise-ex-142 | ONEREAD-DONE | 2026-12-21 | replaced 65 sales (last 12 months + Alt's span per grade) with 165 from Alt; pop 35 grades
 dragonite-ex-furious-fists-holo-108 | ONEREAD-DONE | 2026-12-21 | replaced 52 sales (last 12 months + Alt's span per grade) with 139 from Alt; pop 35 grades
 lucario-ex-furious-fists-107 | ONEREAD-DONE | 2026-12-21 | replaced 56 sales (last 12 months + Alt's span per grade) with 150 from Alt; pop 34 grades
+m-charizard-ex-flashfire-107 | ONEREAD-DONE | 2026-12-21 | replaced 41 sales (last 12 months + Alt's span per grade) with 158 from Alt; pop 38 grades
+emolga-ex-143 | ONEREAD-DONE | 2026-12-21 | replaced 10 sales (last 12 months + Alt's span per grade) with 75 from Alt; pop 24 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 444527 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 444709 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -90852,19 +90852,33 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7**: 1 sale, newest 2026-10-14 at $50
 
 ## 2014 Pokémon XY Flashfire Ultra Rare M Charizard Ex #107
-`m-charizard-ex-flashfire-107` · checked 2026-12-20 · https://alt.xyz/itm/d2d77ef2-0bf4-4929-be15-be177e0c31ef/sold
+`m-charizard-ex-flashfire-107` · checked 2026-12-21 · https://alt.xyz/itm/d2d77ef2-0bf4-4929-be15-be177e0c31ef/sold, https://alt.xyz/itm/123888ab-9274-4bda-bdf8-0b8a7f4f85b8/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-22 at $9,300
-- **PSA 9**: 13 sales, newest 2026-12-07 at $974
-- **PSA 8**: 7 sales, newest 2026-11-21 at $126
-- **PSA 7**: 4 sales, newest 2026-11-29 at $260
-- **PSA 6**: 2 sales, newest 2026-12-01 at $82
-- **PSA 5**: 1 sale, newest 2026-09-24 at $113
-- **PSA 4**: 1 sale, newest 2026-12-06 at $53
-- **PSA 1**: 4 sales, newest 2026-12-17 at $140
-- **CGC 8**: 1 sale, newest 2026-12-09 at $115
-- **BGS 8**: 2 sales, newest 2026-12-16 at $90
-- **CGC 7.5**: 1 sale, newest 2026-12-15 at $240
+- **PSA 10**: 13 sales, newest 2026-11-22 at $9,300
+- **PSA 9**: 14 sales, newest 2026-12-07 at $974
+- **PSA 8**: 16 sales, newest 2026-11-21 at $126
+- **PSA 7**: 15 sales, newest 2026-11-29 at $260
+- **PSA 6**: 12 sales, newest 2026-12-01 at $82
+- **PSA 5**: 13 sales, newest 2026-09-24 at $113
+- **PSA 4**: 5 sales, newest 2026-12-06 at $53
+- **PSA 3**: 2 sales, newest 2025-08-18 at $80
+- **PSA 2**: 2 sales, newest 2026-10-20 at $47
+- **PSA 1**: 13 sales, newest 2026-12-17 at $140
+- **CGC 9**: 1 sale, newest 2025-04-06 at $120
+- **CGC 8.5**: 6 sales, newest 2026-09-06 at $165
+- **CGC 8**: 6 sales, newest 2026-12-09 at $115
+- **BGS 9.5**: 2 sales, newest 2026-08-16 at $483
+- **BGS 9**: 3 sales, newest 2026-04-23 at $427
+- **BGS 8.5**: 5 sales, newest 2026-06-16 at $200
+- **BGS 8**: 8 sales, newest 2026-12-16 at $90
+- **BGS 4**: 1 sale, newest 2021-07-29 at $24
+- **BGS 7**: 1 sale, newest 2021-07-29 at $50
+- **BGS 7.5**: 1 sale, newest 2021-07-29 at $41
+- **CGC 5.5**: 2 sales, newest 2025-11-15 at $79
+- **CGC 6.5**: 5 sales, newest 2026-08-16 at $132
+- **CGC 7.5**: 6 sales, newest 2026-12-15 at $240
+- **CGC Authentic**: 2 sales, newest 2025-08-31 at $74
+- **PSA 8.5**: 4 sales, newest 2023-11-27 at $95
 
 ## 2014 Pokémon XY Flashfire Ultra Rare M Charizard Ex #108
 `m-charizard-ex-flashfire-108` · checked 2026-12-20 · https://alt.xyz/itm/eb0245af-5aff-417a-a242-4bf4f3c6a037/sold, https://alt.xyz/itm/be36543a-c3a5-4642-9081-d111ed47d35c/sold
@@ -91910,15 +91924,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-11-17 at $449
 
 ## 2014 Pokémon XY Ultra Rare Emolga Ex #143
-`emolga-ex-143` · checked 2026-12-20 · https://alt.xyz/itm/6de85285-2273-4ae7-89ee-714288175bc5/sold, https://alt.xyz/itm/c08e5195-fe75-491f-aa45-38f1f9a734f2/sold
+`emolga-ex-143` · checked 2026-12-21 · https://alt.xyz/itm/6de85285-2273-4ae7-89ee-714288175bc5/sold, https://alt.xyz/itm/c08e5195-fe75-491f-aa45-38f1f9a734f2/sold, https://alt.xyz/itm/27af327d-db5e-41e8-84a4-1539aa22ccbd/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-22 at $50,400
-- **PSA 9**: 1 sale, newest 2026-11-02 at $511
-- **PSA 8**: 4 sales, newest 2026-11-01 at $70
-- **PSA 5**: 1 sale, newest 2026-10-10 at $50
-- **PSA 1**: 1 sale, newest 2026-09-27 at $60
-- **CGC 8.5**: 1 sale, newest 2026-10-28 at $100
-- **BGS 9**: 1 sale, newest 2026-10-01 at $216
+- **PSA 10**: 4 sales, newest 2026-10-22 at $50,400
+- **PSA 9**: 16 sales, newest 2026-11-02 at $511
+- **PSA 8**: 15 sales, newest 2026-11-01 at $70
+- **PSA 7**: 7 sales, newest 2026-06-25 at $108
+- **PSA 6**: 3 sales, newest 2026-05-31 at $17
+- **PSA 5**: 2 sales, newest 2026-10-10 at $50
+- **PSA 3**: 2 sales, newest 2026-06-19 at $40
+- **PSA 2**: 1 sale, newest 2025-09-18 at $30
+- **PSA 1**: 3 sales, newest 2026-09-27 at $60
+- **CGC 9**: 1 sale, newest 2026-06-25 at $75
+- **CGC 8.5**: 9 sales, newest 2026-10-28 at $100
+- **CGC 8**: 2 sales, newest 2025-04-27 at $17
+- **CGC 7**: 1 sale, newest 2026-06-15 at $24
+- **BGS 9**: 1 sale, newest 2026-03-05 at $78
+- **BGS 8.5**: 2 sales, newest 2022-07-25 at $16
+- **CGC 5**: 1 sale, newest 2024-06-06 at $7
+- **CGC 7.5**: 4 sales, newest 2026-08-04 at $30
+- **PSA 8.5**: 1 sale, newest 2024-12-16 at $20
 
 ## 2014 Pokémon XY Ultra Rare Yveltal Ex #144
 `yveltal-ex-144` · checked 2026-12-20 · https://alt.xyz/itm/e9988e5c-86a8-4d02-8e8e-59bb401b7650/sold, https://alt.xyz/itm/3d259263-3fc6-4ad3-bdbe-282541b8972f/sold
