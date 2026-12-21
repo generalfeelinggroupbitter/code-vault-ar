@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 441579 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 441628 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -86927,10 +86927,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 3 sales, newest 2026-01-11 at $8
 
 ## 2013 Pokémon Black and White Plasma Storm Reverse Holo Crobat #55
-`crobat-plasma-storm-reverse-holo-55` · checked 2026-12-20 · https://alt.xyz/itm/162454f6-f5d8-45cb-9516-f72f5d33a47e/sold
+`crobat-plasma-storm-reverse-holo-55` · checked 2026-12-21 · https://alt.xyz/itm/162454f6-f5d8-45cb-9516-f72f5d33a47e/sold, https://alt.xyz/itm/abb0f76b-be13-43a2-82c3-fe48e808e230/sold
 
-- **PSA 9**: 1 sale, newest 2026-12-06 at $150
-- **PSA 8**: 1 sale, newest 2026-12-06 at $73
+- **PSA 9**: 3 sales, newest 2026-12-06 at $150
+- **PSA 8**: 3 sales, newest 2026-12-06 at $73
+- **CGC 8.5**: 2 sales, newest 2026-05-24 at $14
+- **CGC Authentic**: 1 sale, newest 2025-09-14 at $11
 
 ## 2013 Pokémon Black and White Plasma Storm Reverse Holo Giratina #62
 `giratina-plasma-storm-reverse-holo-62` · checked 2026-12-21 · https://alt.xyz/itm/c1bcb894-1579-4787-9ed6-ad6e5b85bc84/sold, https://alt.xyz/itm/a6c61721-394b-4237-a39b-5a3e0a9832d2/sold
@@ -88091,9 +88093,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 11 sales, newest 2026-12-17 at $150
 
 ## 2013 Pokémon Hanafuda (2013) Japanese May Jynx
-`jynx-japanese-hanafuda-2013` · checked 2026-12-20 · https://alt.xyz/itm/d0e4e007-1cfa-4e76-909b-1a4ce99afbc9/sold
+`jynx-japanese-hanafuda-2013` · checked 2026-12-21 · https://alt.xyz/itm/d0e4e007-1cfa-4e76-909b-1a4ce99afbc9/sold, https://alt.xyz/itm/6aaff09e-2f46-42f7-ae71-d1052f5d9871/sold
 
-- **PSA 10**: 9 sales, newest 2026-12-08 at $150
+- **PSA 10**: 16 sales, newest 2026-12-08 at $150
+- **PSA 9**: 16 sales, newest 2026-12-10 at $47
+- **PSA 7**: 3 sales, newest 2026-01-11 at $12
+- **CGC 10**: 7 sales, newest 2026-11-24 at $26
+- **CGC Pristine 10**: 9 sales, newest 2026-08-30 at $42
 
 ## 2013 Pokémon Hanafuda (2013) Japanese May Psyduck/Oddish/Ditto
 `psyduck-oddish-ditto-japanese-hanafuda-2013` · checked 2026-12-21 · https://alt.xyz/itm/327f0535-de15-4668-84a8-0a71f18c2ed9/sold, https://alt.xyz/itm/c177881b-7079-4acd-adc9-e4bd7182a502/sold
