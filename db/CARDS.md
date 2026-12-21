@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 440065 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 440157 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -84690,10 +84690,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2025-08-10 at $270
 
 ## 2013 Pokémon Black & White Promo Plasma Blast Prerelease Porygon Z #BW84
-`porygon-z-promo-prerelease-bw84` · checked 2026-12-20 · https://alt.xyz/itm/2734eaa6-ced9-487b-b5bc-f6cb4b139b9f/sold
+`porygon-z-promo-prerelease-bw84` · checked 2026-12-21 · https://alt.xyz/itm/2734eaa6-ced9-487b-b5bc-f6cb4b139b9f/sold, https://alt.xyz/itm/b2689a28-19ff-404b-a803-3cb3fb4445f1/sold
 
-- **PSA 8**: 3 sales, newest 2026-11-17 at $225
-- **PSA 7**: 1 sale, newest 2026-10-03 at $75
+- **PSA 10**: 3 sales, newest 2026-04-26 at $3,360
+- **PSA 9**: 11 sales, newest 2026-05-23 at $171
+- **PSA 8**: 15 sales, newest 2026-11-17 at $225
+- **PSA 7**: 4 sales, newest 2026-10-03 at $75
+- **PSA 6**: 1 sale, newest 2025-12-11 at $14
+- **CGC 9**: 5 sales, newest 2026-08-01 at $100
+- **CGC 8.5**: 3 sales, newest 2026-04-20 at $50
+- **CGC 8**: 2 sales, newest 2026-04-15 at $43
+- **CGC 7**: 1 sale, newest 2025-09-25 at $25
+- **BGS 9**: 8 sales, newest 2025-12-30 at $50
+- **BGS 8.5**: 3 sales, newest 2026-07-26 at $98
+- **CGC 3.5**: 1 sale, newest 2026-04-15 at $20
+- **CGC 7.5**: 2 sales, newest 2026-07-12 at $31
+- **CGC Authentic**: 1 sale, newest 2025-11-16 at $17
 
 ## 2013 Pokémon Black & White Promo Plasma Freeze Prerelease Staff Metagross #BW75
 `metagross-promo-staff-prerelease-bw75` · checked 2026-12-21 · https://alt.xyz/itm/04d072d1-7add-4846-9461-7196bb4040b0/sold, https://alt.xyz/itm/f3066710-69b0-4380-8a14-8b005b43a211/sold
@@ -88564,9 +88576,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 2 sales, newest 2026-07-19 at $22,875
 
 ## 2013 Pokémon XY Collection Y Japanese 1st Edition Blastoise Ex #14
-`blastoise-ex-japanese-collection-1st-edition-14` · checked 2026-12-20 · https://alt.xyz/itm/0bb6ebb1-af43-4504-93f8-a296bd5bc6d6/sold
+`blastoise-ex-japanese-collection-1st-edition-14` · checked 2026-12-21 · https://alt.xyz/itm/0bb6ebb1-af43-4504-93f8-a296bd5bc6d6/sold, https://alt.xyz/itm/fa110e8f-d89a-4434-8702-720e15f694fc/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-07 at $56
+- **PSA 10**: 16 sales, newest 2026-12-07 at $56
+- **PSA 9**: 5 sales, newest 2026-12-15 at $32
+- **PSA 8**: 3 sales, newest 2025-10-08 at $30
+- **PSA 7**: 3 sales, newest 2025-01-05 at $8
+- **PSA 5**: 1 sale, newest 2026-11-12 at $3
+- **CGC 10**: 5 sales, newest 2026-12-13 at $29
+- **CGC 9**: 2 sales, newest 2026-09-15 at $18
+- **CGC Pristine 10**: 5 sales, newest 2026-10-03 at $60
+- **SGC 9.5**: 1 sale, newest 2024-03-16 at $18
 
 ## 2013 Pokémon XY Japanese Battle Festa Promos Absol Ex #XYP
 `absol-ex-japanese-promo-xyp` · checked 2026-12-21 · https://alt.xyz/itm/94152cef-87b9-4cee-bb9c-abf797057df5/sold, https://alt.xyz/itm/80cb90de-f8a6-4a80-93e1-70582b5dcf9b/sold
