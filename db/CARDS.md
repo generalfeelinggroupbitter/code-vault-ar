@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 439440 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 439528 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -85192,10 +85192,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-12-11 at $115
 
 ## 2013 Pokémon Black and White Legendary Treasures Holo Tornadus #108
-`tornadus-legendary-treasures-holo-108` · checked 2026-12-20 · https://alt.xyz/itm/9f34c05f-0a2d-4dc0-9a82-c2ac6670d613/sold
+`tornadus-legendary-treasures-holo-108` · checked 2026-12-21 · https://alt.xyz/itm/9f34c05f-0a2d-4dc0-9a82-c2ac6670d613/sold, https://alt.xyz/itm/4c1d12e1-3e19-4eae-ad61-3f43d0672c7e/sold
 
-- **PSA 9**: 1 sale, newest 2026-12-07 at $124
-- **CGC 10**: 1 sale, newest 2026-10-04 at $300
+- **PSA 10**: 2 sales, newest 2024-03-10 at $74
+- **PSA 9**: 16 sales, newest 2026-12-07 at $124
+- **PSA 8**: 8 sales, newest 2026-05-21 at $14
+- **PSA 7**: 1 sale, newest 2024-12-22 at $8
+- **PSA 6**: 2 sales, newest 2026-12-09 at $20
+- **CGC 10**: 5 sales, newest 2026-10-04 at $300
+- **CGC 9.5**: 1 sale, newest 2024-05-30 at $26
+- **CGC 9**: 6 sales, newest 2026-10-20 at $30
+- **CGC 8.5**: 1 sale, newest 2026-02-19 at $8
+- **CGC 6.5**: 2 sales, newest 2026-08-16 at $12
+- **CGC 7.5**: 1 sale, newest 2024-10-16 at $7
+- **CGC Authentic**: 1 sale, newest 2026-04-05 at $6
+- **SGC 9**: 1 sale, newest 2025-05-24 at $197
 
 ## 2013 Pokémon Black and White Legendary Treasures Holo Victini #23
 `victini-legendary-treasures-holo-23` · checked 2026-12-21 · https://alt.xyz/itm/8536602a-672e-4ae7-a883-205fc8a2bc56/sold, https://alt.xyz/itm/4d977ce5-d6b9-440f-a624-7c4a5c9af53a/sold
@@ -88685,9 +88696,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-04 at $100
 
 ## 2013 Pokémon XY Japanese X Pikachu #22
-`pikachu-japanese-22` · checked 2026-12-20 · https://alt.xyz/itm/ddf886b7-57ea-40b3-950d-97f06e86203e/sold
+`pikachu-japanese-22` · checked 2026-12-21 · https://alt.xyz/itm/ddf886b7-57ea-40b3-950d-97f06e86203e/sold, https://alt.xyz/itm/002fa58a-3f6a-4a75-99ef-219405a798be/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-11 at $158
+- **PSA 10**: 15 sales, newest 2026-12-11 at $200
+- **PSA 9**: 14 sales, newest 2026-12-18 at $40
+- **PSA 8**: 3 sales, newest 2026-08-11 at $27
+- **PSA 6**: 1 sale, newest 2025-08-08 at $18
+- **CGC 10**: 7 sales, newest 2026-09-03 at $52
+- **CGC 9**: 1 sale, newest 2025-04-13 at $8
+- **CGC 8.5**: 1 sale, newest 2025-12-07 at $14
+- **BGS 9**: 1 sale, newest 2026-12-13 at $16
+- **BGS 8.5**: 1 sale, newest 2026-05-16 at $51
+- **CGC Pristine 10**: 4 sales, newest 2026-04-29 at $195
 
 ## 2013 Pokémon XY Promo Clash of Ages Japanese Hoopa and the Clash of Ages Ticket Giveaway '15 July Hoopa #155XYP
 `hoopa-japanese-clash-of-ages-promo-155` · checked 2026-12-21 · https://alt.xyz/itm/475c49d7-5661-421f-9906-35d7cf5e8784/sold, https://alt.xyz/itm/4de74863-ba9c-4530-a92c-3f4ae3d889be/sold
