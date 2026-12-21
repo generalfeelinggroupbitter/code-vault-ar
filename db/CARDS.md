@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 432334 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 432418 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -85137,10 +85137,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-10-12 at $70
 
 ## 2013 Pokémon Black and White Legendary Treasures Radiant Collection Ralts #RC8
-`ralts-legendary-treasures-rc8` · checked 2026-12-20 · https://alt.xyz/itm/be0fbd8d-691b-413a-9b01-67ffdcaf317f/sold
+`ralts-legendary-treasures-rc8` · checked 2026-12-21 · https://alt.xyz/itm/be0fbd8d-691b-413a-9b01-67ffdcaf317f/sold, https://alt.xyz/itm/8598069e-ca41-4126-b3eb-667c5fc76a8b/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-13 at $6,400
-- **PSA 9**: 1 sale, newest 2026-10-11 at $450
+- **PSA 10**: 3 sales, newest 2026-10-13 at $6,400
+- **PSA 9**: 10 sales, newest 2026-10-11 at $450
+- **PSA 8**: 16 sales, newest 2026-12-13 at $39
+- **PSA 7**: 11 sales, newest 2026-11-11 at $40
+- **PSA 5**: 2 sales, newest 2025-04-16 at $10
+- **CGC 8.5**: 7 sales, newest 2026-12-07 at $25
+- **CGC 7**: 1 sale, newest 2026-01-18 at $11
+- **CGC Authentic**: 9 sales, newest 2026-10-25 at $7
 
 ## 2013 Pokémon Black and White Legendary Treasures Radiant Collection Reshiram #RC22
 `reshiram-legendary-treasures-rc22` · checked 2026-12-21 · https://alt.xyz/itm/eabc236d-41a2-47d3-97cf-0d2ecb871aa0/sold, https://alt.xyz/itm/1d1b17ea-ffcf-402d-a60d-020a44d7e314/sold
@@ -87206,11 +87212,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-09 at $1,000
 
 ## 2013 Pokémon Japanese Black & White Megalo Cannon Dialga Ex #80
-`dialga-ex-japanese-megalo-cannon-80` · checked 2026-12-20 · https://alt.xyz/itm/011a60a3-52ae-4af9-aaab-29176bc240d1/sold
+`dialga-ex-japanese-megalo-cannon-80` · checked 2026-12-21 · https://alt.xyz/itm/011a60a3-52ae-4af9-aaab-29176bc240d1/sold, https://alt.xyz/itm/c23dc227-a00c-4d12-b46e-70aa64f80114/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-07 at $3,312
-- **PSA 9**: 5 sales, newest 2026-12-17 at $1,000
-- **PSA 7**: 2 sales, newest 2026-11-15 at $359
+- **PSA 10**: 13 sales, newest 2026-12-07 at $3,312
+- **PSA 9**: 12 sales, newest 2026-12-17 at $1,000
+- **PSA 8**: 3 sales, newest 2026-08-05 at $550
+- **PSA 7**: 5 sales, newest 2026-11-15 at $359
+- **PSA 6**: 1 sale, newest 2026-09-21 at $330
+- **PSA 5**: 1 sale, newest 2025-10-28 at $150
+- **PSA 4**: 1 sale, newest 2023-12-17 at $22
+- **PSA 1**: 1 sale, newest 2026-02-03 at $125
+- **CGC 8.5**: 2 sales, newest 2026-08-30 at $408
+- **CGC 4.5**: 1 sale, newest 2025-03-16 at $20
 
 ## 2013 Pokémon Japanese Black & White Mewtwo Half Deck Mewtwo #1
 `mewtwo-japanese-half-deck-1` · checked 2026-12-20 · https://alt.xyz/itm/56a1fe0c-d73f-4529-b3d7-936d064e0bbf/sold

@@ -11324,3 +11324,5 @@ palkia-ex-plasma-blast-66 | ONEREAD-DONE | 2026-12-21 | replaced 4 sales (last 1
 genesect-ex-plasma-blast-11 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 35 from Alt; pop 17 grades
 gardevoir-legendary-treasures-rc10 | ONEREAD-DONE | 2026-12-21 | replaced 12 sales (last 12 months + Alt's span per grade) with 124 from Alt; pop 33 grades
 eevee-plasma-freeze-reverse-holo-89 | ONEREAD-DONE | 2026-12-21 | replaced 6 sales (last 12 months + Alt's span per grade) with 26 from Alt; pop 15 grades
+ralts-legendary-treasures-rc8 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 59 from Alt; pop 16 grades
+dialga-ex-japanese-megalo-cannon-80 | ONEREAD-DONE | 2026-12-21 | replaced 13 sales (last 12 months + Alt's span per grade) with 40 from Alt; pop 16 grades
