@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 450412 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 450484 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -91433,10 +91433,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 2 sales, newest 2025-07-04 at $30
 
 ## 2014 Pokémon XY Furious Fists Holo Seismitoad Ex #20
-`seismitoad-ex-furious-fists-holo-20` · checked 2026-12-20 · https://alt.xyz/itm/a4cd63e1-1e6a-4fdb-9896-8730f74ba94a/sold
+`seismitoad-ex-furious-fists-holo-20` · checked 2026-12-21 · https://alt.xyz/itm/a4cd63e1-1e6a-4fdb-9896-8730f74ba94a/sold, https://alt.xyz/itm/67e5ffbd-fde0-4aad-a0f3-e86fd937c855/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-22 at $1,200
-- **PSA 9**: 1 sale, newest 2026-11-04 at $110
+- **PSA 10**: 14 sales, newest 2026-11-22 at $1,200
+- **PSA 9**: 4 sales, newest 2026-11-04 at $110
+- **PSA 8**: 7 sales, newest 2026-02-01 at $17
+- **PSA 7**: 1 sale, newest 2025-11-07 at $11
+- **PSA 6**: 2 sales, newest 2026-09-24 at $17
+- **CGC 10**: 1 sale, newest 2025-05-25 at $8
+- **CGC 9**: 1 sale, newest 2025-06-22 at $20
+- **CGC 8.5**: 3 sales, newest 2026-02-01 at $7
+- **CGC 8**: 1 sale, newest 2026-05-11 at $11
+- **CGC 7**: 1 sale, newest 2026-01-11 at $9
+- **CGC 6**: 1 sale, newest 2025-06-09 at $4
 
 ## 2014 Pokémon XY Furious Fists Lucario Ex #107
 `lucario-ex-furious-fists-107` · checked 2026-12-21 · https://alt.xyz/itm/4ada7375-0b36-42cc-b2d3-c4a8a0150fa8/sold, https://alt.xyz/itm/331cc86b-9d6d-4c1b-849c-7f455b012588/sold
@@ -91511,10 +91520,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 1 sale, newest 2025-07-15 at $80
 
 ## 2014 Pokémon XY Furious Fists National Championships Staff Blaziken #14
-`blaziken-furious-fists-staff-14` · checked 2026-12-20 · https://alt.xyz/itm/efb70382-05f7-4968-9296-53b9330975ab/sold
+`blaziken-furious-fists-staff-14` · checked 2026-12-21 · https://alt.xyz/itm/efb70382-05f7-4968-9296-53b9330975ab/sold, https://alt.xyz/itm/c719a56d-a181-4178-a008-063b1a89285b/sold
 
-- **PSA 9**: 2 sales, newest 2026-11-25 at $760
-- **CGC 10**: 2 sales, newest 2026-10-21 at $1,200
+- **PSA 9**: 12 sales, newest 2026-11-25 at $760
+- **PSA 8**: 15 sales, newest 2025-12-09 at $170
+- **PSA 7**: 4 sales, newest 2026-07-09 at $264
+- **PSA 6**: 1 sale, newest 2025-10-10 at $55
+- **CGC 10**: 5 sales, newest 2026-10-21 at $1,200
+- **CGC 9.5**: 1 sale, newest 2025-03-25 at $40
+- **CGC 9**: 1 sale, newest 2024-07-11 at $20
+- **CGC 8.5**: 3 sales, newest 2026-08-25 at $500
+- **CGC 8**: 1 sale, newest 2024-09-30 at $90
+- **CGC 7.5**: 1 sale, newest 2023-10-22 at $23
 
 ## 2014 Pokémon XY Furious Fists Promos Politoed #18
 `politoed-furious-fists-promo-18` · checked 2026-12-20 · https://alt.xyz/itm/557070ae-a865-4012-95fd-7f1a9a7651cc/sold
