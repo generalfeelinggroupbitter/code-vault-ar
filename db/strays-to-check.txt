@@ -2355,3 +2355,4 @@ victini-ex-plasma-storm-131 | PSA 1 | $50 | 2025-11-06 | Alt-reported eBay (auct
 victini-ex-plasma-storm-131 | PSA 6 | $7 | 2024-08-30 | Alt-reported eBay (auction) | grade median $130 | OPEN
 victini-ex-plasma-storm-131 | CGC 9 | $43 | 2024-07-28 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $305 | OPEN
 victini-ex-plasma-storm-131 | CGC 9 | $21 | 2024-07-07 | Alt-reported eBay (auction) | grade median $305 | OPEN
+landorus-promo-bw79 | PSA 8 | $31 | 2023-02-26 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $190 | OPEN

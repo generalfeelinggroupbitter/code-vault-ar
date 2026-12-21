@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 439402 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 439419 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -84630,10 +84630,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 4 sales, newest 2026-10-28 at $17
 
 ## 2013 Pokémon Black & White Promo Landorus #BW79
-`landorus-promo-bw79` · checked 2026-12-20 · https://alt.xyz/itm/5e69abb1-e4b0-4351-ad66-e3eda1993ae2/sold
+`landorus-promo-bw79` · checked 2026-12-21 · https://alt.xyz/itm/5e69abb1-e4b0-4351-ad66-e3eda1993ae2/sold, https://alt.xyz/itm/7b59d6eb-df16-4c07-90f7-f6cfd9c3afef/sold
 
-- **PSA 8**: 1 sale, newest 2026-10-05 at $315
-- **PSA 6**: 2 sales, newest 2026-11-19 at $162
+- **PSA 8**: 6 sales, newest 2026-10-05 at $315
+- **PSA 7**: 3 sales, newest 2026-05-24 at $103
+- **PSA 6**: 3 sales, newest 2026-11-19 at $162
 
 ## 2013 Pokémon Black & White Promo Legendary Treasures Prerelease Staff Tornadus Ex #BW96
 `tornadus-ex-promo-staff-prerelease-bw96` · checked 2026-12-21 · https://alt.xyz/itm/b47798b9-f3b0-467f-9ed8-a2e7aa1a1619/sold, https://alt.xyz/itm/88c2de27-f4fd-43eb-b63f-7bb20289a7be/sold
@@ -85197,9 +85198,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-10-04 at $300
 
 ## 2013 Pokémon Black and White Legendary Treasures Holo Victini #23
-`victini-legendary-treasures-holo-23` · checked 2026-12-20 · https://alt.xyz/itm/8536602a-672e-4ae7-a883-205fc8a2bc56/sold
+`victini-legendary-treasures-holo-23` · checked 2026-12-21 · https://alt.xyz/itm/8536602a-672e-4ae7-a883-205fc8a2bc56/sold, https://alt.xyz/itm/4d977ce5-d6b9-440f-a624-7c4a5c9af53a/sold
 
-- **PSA 9**: 2 sales, newest 2026-12-06 at $201
+- **CGC 9.5**: 3 sales, newest 2026-10-18 at $14
+- **CGC 9**: 4 sales, newest 2026-10-13 at $10
+- **CGC 8.5**: 1 sale, newest 2026-03-22 at $8
+- **CGC Authentic**: 2 sales, newest 2026-12-13 at $6
 
 ## 2013 Pokémon Black and White Legendary Treasures Holo Zekrom #51
 `zekrom-legendary-treasures-holo-51` · checked 2026-12-21 · https://alt.xyz/itm/a2fe5503-52e4-4605-b1a6-b9fed7fbe4e9/sold, https://alt.xyz/itm/cb9c4a8c-bd41-4e8b-a180-5ae3931f1e57/sold
