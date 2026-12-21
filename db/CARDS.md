@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 454575 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 454637 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -89799,9 +89799,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-12-10 at $105
 
 ## 2014 Pokémon Gaia Volcano 1st Edition Japanese Flygon #54
-`flygon-japanese-gaia-volcano-1st-edition-54` · checked 2026-12-20 · https://alt.xyz/itm/6aa87860-3b00-465c-aab9-3ecfda7a1d4a/sold
+`flygon-japanese-gaia-volcano-1st-edition-54` · checked 2026-12-22 · https://alt.xyz/itm/6aa87860-3b00-465c-aab9-3ecfda7a1d4a/sold, https://alt.xyz/itm/e2f94ed7-d210-4a41-a380-3cc35d7d77cc/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-10 at $228
+- **PSA 10**: 13 sales, newest 2026-10-10 at $228
+- **PSA 9**: 4 sales, newest 2026-07-28 at $25
+- **PSA 8**: 1 sale, newest 2026-09-20 at $18
+- **PSA 7**: 1 sale, newest 2024-08-31 at $14
+- **CGC 10**: 2 sales, newest 2026-01-18 at $10
+- **CGC 9.5**: 1 sale, newest 2024-10-27 at $6
+- **CGC 9**: 1 sale, newest 2026-05-24 at $10
+- **CGC 8.5**: 2 sales, newest 2026-04-27 at $10
+- **CGC 8**: 1 sale, newest 2026-10-18 at $12
+- **BGS 9.5**: 2 sales, newest 2026-02-18 at $22
+- **BGS 9**: 1 sale, newest 2023-11-19 at $14
+- **CGC Pristine 10**: 1 sale, newest 2025-05-11 at $60
 
 ## 2014 Pokémon Gaia Volcano 1st Edition Japanese Hippowdon #42
 `hippowdon-japanese-gaia-volcano-1st-edition-42` · checked 2026-12-20 · https://alt.xyz/itm/9f110bd5-6851-4605-9c3e-501ad33b6bc4/sold
@@ -90056,10 +90067,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-01 at $61
 
 ## 2014 Pokémon Japanese XY Tidal Storm 1st Edition Kingdra #53
-`kingdra-japanese-tidal-storm-1st-edition-53` · checked 2026-12-20 · https://alt.xyz/itm/623322d0-295d-4ccf-81b4-1be4dfcc09ac/sold
+`kingdra-japanese-tidal-storm-1st-edition-53` · checked 2026-12-22 · https://alt.xyz/itm/623322d0-295d-4ccf-81b4-1be4dfcc09ac/sold, https://alt.xyz/itm/5f6c994e-aa44-47f5-8101-cd435694f1ac/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-16 at $200
-- **CGC 10**: 1 sale, newest 2026-12-13 at $58
+- **PSA 10**: 16 sales, newest 2026-10-16 at $200
+- **PSA 9**: 4 sales, newest 2026-06-22 at $49
+- **PSA 8**: 2 sales, newest 2026-11-08 at $44
+- **PSA 7**: 1 sale, newest 2023-06-30 at $6
+- **CGC 10**: 5 sales, newest 2026-12-13 at $58
+- **CGC 9.5**: 1 sale, newest 2026-05-24 at $18
+- **CGC Pristine 10**: 8 sales, newest 2026-11-15 at $138
 
 ## 2014 Pokémon Japanese XY Tidal Storm 1st Edition Swampert #14
 `swampert-japanese-tidal-storm-1st-edition-14` · checked 2026-12-20 · https://alt.xyz/itm/111d3e79-6641-4a89-af0b-c1197099ead8/sold
