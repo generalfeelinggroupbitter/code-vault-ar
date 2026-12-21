@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 428486 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 428717 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -85041,36 +85041,55 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 4 sales, newest 2026-10-16 at $250
 
 ## 2013 Pokémon Black and White Legendary Treasures Radiant Collection Ultra Rare Holo Mew Ex #RC24
-`mew-ex-legendary-treasures-radiant-collection-holo-rc24` · checked 2026-12-20 · https://alt.xyz/itm/8e796dc5-acca-411e-8dff-47f5652e9e97/sold
+`mew-ex-legendary-treasures-radiant-collection-holo-rc24` · checked 2026-12-21 · https://alt.xyz/itm/8e796dc5-acca-411e-8dff-47f5652e9e97/sold, https://alt.xyz/itm/e0227479-0c9f-4f02-9339-e1c664ba3011/sold
 
-- **PSA 10**: 12 sales, newest 2026-12-12 at $17,500
-- **PSA 9**: 16 sales, newest 2026-12-15 at $1,300
-- **PSA 8**: 16 sales, newest 2026-12-13 at $400
-- **PSA 7**: 16 sales, newest 2026-12-12 at $271
+- **PSA 10**: 15 sales, newest 2026-12-12 at $17,500
+- **PSA 9**: 15 sales, newest 2026-12-15 at $1,300
+- **PSA 8**: 14 sales, newest 2026-12-20 at $320
+- **PSA 7**: 15 sales, newest 2026-12-12 at $271
 - **PSA 6**: 16 sales, newest 2026-12-19 at $183
-- **PSA 5**: 15 sales, newest 2026-12-09 at $161
-- **PSA 4**: 3 sales, newest 2026-11-15 at $91
-- **PSA 3**: 3 sales, newest 2026-11-16 at $100
-- **PSA 2**: 3 sales, newest 2026-12-14 at $85
+- **PSA 5**: 14 sales, newest 2026-12-09 at $161
+- **PSA 4**: 14 sales, newest 2026-11-15 at $91
+- **PSA 3**: 16 sales, newest 2026-11-16 at $100
+- **PSA 2**: 16 sales, newest 2026-12-14 at $85
 - **PSA 1**: 16 sales, newest 2026-12-12 at $145
-- **CGC 10**: 1 sale, newest 2026-09-28 at $3,180
-- **CGC 9**: 5 sales, newest 2026-11-29 at $510
-- **CGC 8.5**: 6 sales, newest 2026-12-06 at $291
-- **CGC 8**: 12 sales, newest 2026-12-16 at $300
-- **CGC 7**: 2 sales, newest 2026-10-28 at $190
-- **BGS 9**: 5 sales, newest 2026-12-11 at $1,026
-- **BGS 8.5**: 5 sales, newest 2026-11-29 at $385
-- **BGS 8**: 1 sale, newest 2026-11-15 at $204
+- **CGC 10**: 11 sales, newest 2026-09-28 at $3,180
+- **CGC 9.5**: 2 sales, newest 2026-02-05 at $700
+- **CGC 9**: 15 sales, newest 2026-11-29 at $510
+- **CGC 8.5**: 16 sales, newest 2026-12-06 at $291
+- **CGC 8**: 16 sales, newest 2026-12-16 at $300
+- **CGC 7**: 15 sales, newest 2026-10-28 at $190
+- **BGS 9.5**: 2 sales, newest 2026-03-15 at $1,700
+- **BGS 9**: 15 sales, newest 2026-12-11 at $1,026
+- **BGS 8.5**: 15 sales, newest 2026-11-29 at $510
+- **BGS 8**: 7 sales, newest 2026-11-15 at $204
 - **BGS 5**: 1 sale, newest 2026-12-02 at $149
-- **BGS 7.5**: 1 sale, newest 2026-11-29 at $323
-- **CGC 4**: 2 sales, newest 2026-11-08 at $58
-- **CGC 5.5**: 1 sale, newest 2026-12-12 at $138
-- **CGC 6**: 3 sales, newest 2026-11-14 at $135
-- **CGC 6.5**: 1 sale, newest 2026-11-22 at $126
-- **CGC 7.5**: 1 sale, newest 2026-09-23 at $175
-- **PSA 1.5**: 1 sale, newest 2026-11-04 at $170
+- **BGS 6**: 1 sale, newest 2026-08-16 at $810
+- **BGS 7**: 1 sale, newest 2025-09-07 at $190
+- **BGS 7.5**: 4 sales, newest 2026-11-29 at $323
+- **CGC 2.5**: 5 sales, newest 2026-09-06 at $47
+- **CGC 3**: 1 sale, newest 2025-11-24 at $75
+- **CGC 4**: 5 sales, newest 2026-11-08 at $58
+- **CGC 4.5**: 2 sales, newest 2025-03-12 at $24
+- **CGC 5**: 2 sales, newest 2025-11-02 at $70
+- **CGC 5.5**: 6 sales, newest 2026-12-12 at $138
+- **CGC 6**: 10 sales, newest 2026-11-14 at $135
+- **CGC 6.5**: 9 sales, newest 2026-11-22 at $126
+- **CGC 7.5**: 14 sales, newest 2026-12-15 at $173
+- **CGC Authentic**: 7 sales, newest 2026-11-15 at $162
+- **Factory Sealed**: 1 sale, newest 2026-10-17 at $85
+- **PSA 1.5**: 2 sales, newest 2026-11-04 at $170
 - **PSA 5.5**: 1 sale, newest 2026-09-25 at $150
-- **PSA 8.5**: 1 sale, newest 2026-10-18 at $770
+- **PSA 7.5**: 2 sales, newest 2025-08-09 at $210
+- **PSA 8.5**: 5 sales, newest 2026-10-18 at $770
+- **PSA Authentic**: 1 sale, newest 2026-10-17 at $108
+- **SGC 6**: 1 sale, newest 2026-03-07 at $90
+- **SGC 7**: 3 sales, newest 2025-08-21 at $148
+- **SGC 7.5**: 1 sale, newest 2022-02-06 at $41
+- **SGC 8**: 3 sales, newest 2026-05-03 at $184
+- **SGC 8.5**: 2 sales, newest 2025-09-11 at $250
+- **SGC 9**: 3 sales, newest 2023-09-18 at $90
+- **SGC 9.5**: 7 sales, newest 2026-06-28 at $650
 
 ## 2013 Pokémon Black and White Legendary Treasures Radiant Collection Ursaring #RC16
 `ursaring-legendary-treasures-rc16` · checked 2026-12-20 · https://alt.xyz/itm/1547cdd9-e7fc-4861-b066-b6ab65a3f784/sold
@@ -85611,14 +85630,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2026-10-11 at $77
 
 ## 2013 Pokémon Black and White Plasma Freeze Promos Leafeon #11116
-`leafeon-plasma-freeze-promo-11116` · checked 2026-12-20 · https://alt.xyz/itm/39737c18-abe8-41bb-85ac-b910e52e6b8c/sold
+`leafeon-plasma-freeze-promo-11116` · checked 2026-12-21 · https://alt.xyz/itm/39737c18-abe8-41bb-85ac-b910e52e6b8c/sold, https://alt.xyz/itm/b3219abc-528f-4c81-9f90-6f9234b97378/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-18 at $29,400
-- **PSA 9**: 2 sales, newest 2026-11-12 at $848
-- **PSA 8**: 3 sales, newest 2026-10-13 at $499
-- **PSA 7**: 2 sales, newest 2026-10-09 at $250
+- **PSA 10**: 4 sales, newest 2026-10-18 at $29,400
+- **PSA 9**: 10 sales, newest 2026-11-12 at $848
+- **PSA 8**: 14 sales, newest 2026-10-13 at $499
+- **PSA 7**: 7 sales, newest 2026-10-09 at $250
+- **PSA 6**: 2 sales, newest 2024-03-24 at $9
+- **PSA 5**: 2 sales, newest 2026-09-08 at $38
+- **PSA 4**: 1 sale, newest 2025-11-28 at $16
 - **PSA 1**: 1 sale, newest 2026-10-20 at $75
 - **BGS 9**: 1 sale, newest 2026-10-27 at $522
+- **BGS 6**: 1 sale, newest 2025-07-14 at $9
 
 ## 2013 Pokémon Black and White Plasma Freeze Promos Zekrom #39116
 `zekrom-plasma-freeze-promo-39116` · checked 2026-12-20 · https://alt.xyz/itm/52ba4344-0e6f-481b-b074-50241801a06a/sold
