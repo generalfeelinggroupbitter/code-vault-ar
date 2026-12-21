@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 456316 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 456342 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -90267,9 +90267,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2025-07-20 at $8
 
 ## 2014 Pokémon Phantom Gate 1st Edition Japanese Chandelure #42
-`chandelure-japanese-phantom-gate-1st-edition-42` · checked 2026-12-20 · https://alt.xyz/itm/6a612b6a-8ed6-44fd-a9d8-163d8474bb31/sold
+`chandelure-japanese-phantom-gate-1st-edition-42` · checked 2026-12-22 · https://alt.xyz/itm/6a612b6a-8ed6-44fd-a9d8-163d8474bb31/sold, https://alt.xyz/itm/f3a8fd03-a76c-45d1-aa9a-41ab80400da0/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-19 at $64
+- **PSA 10**: 14 sales, newest 2026-11-19 at $64
+- **PSA 9**: 7 sales, newest 2026-11-19 at $27
+- **CGC 10**: 2 sales, newest 2026-10-04 at $22
+- **CGC Pristine 10**: 1 sale, newest 2026-10-25 at $15
 
 ## 2014 Pokémon Phantom Gate 1st Edition Japanese Feraligatr #17
 `feraligatr-japanese-phantom-gate-1st-edition-17` · checked 2026-12-22 · https://alt.xyz/itm/83810f04-5134-4656-9854-297a0a400b33/sold, https://alt.xyz/itm/d0f4f2d7-993e-405f-92d6-1d2d6a1f0a73/sold
@@ -90764,9 +90767,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 3 sales, newest 2026-08-21 at $54
 
 ## 2014 Pokémon Wild Blaze 1st Edition Japanese Spheal #19
-`spheal-japanese-wild-blaze-1st-edition-19` · checked 2026-12-20 · https://alt.xyz/itm/f29cdc6a-3ae0-4a96-9df6-9b354f826954/sold
+`spheal-japanese-wild-blaze-1st-edition-19` · checked 2026-12-22 · https://alt.xyz/itm/f29cdc6a-3ae0-4a96-9df6-9b354f826954/sold, https://alt.xyz/itm/e27a3a7e-6bc9-4fd0-8609-28f566de35f1/sold
 
-- **PSA 10**: 4 sales, newest 2026-10-10 at $106
+- **PSA 10**: 10 sales, newest 2026-10-10 at $106
+- **PSA 9**: 1 sale, newest 2026-10-10 at $21
 
 ## 2014 Pokémon Wild Blaze Japanese 1st Edition Charizard Ex #081
 `charizard-ex-japanese-wild-blaze-1st-edition-81` · checked 2026-12-21 · https://alt.xyz/itm/ae5e8f9d-2d2b-4da4-bb59-6f8f67c11dfe/sold, https://alt.xyz/itm/47d66503-5d87-4ec3-a9c7-8b25d1ae3055/sold
