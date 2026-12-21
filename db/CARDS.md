@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 433155 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 433221 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -86954,13 +86954,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-29 at $138
 
 ## 2013 Pokémon Ex Battle Boost Japanese 1st Edition Reshiram #094
-`reshiram-japanese-ex-battle-boost-1st-edition-94` · checked 2026-12-20 · https://alt.xyz/itm/7fa2a223-a50c-438d-8eda-624dea4c1671/sold
+`reshiram-japanese-ex-battle-boost-1st-edition-94` · checked 2026-12-21 · https://alt.xyz/itm/7fa2a223-a50c-438d-8eda-624dea4c1671/sold, https://alt.xyz/itm/455c9b54-3a61-4d39-98cb-1d2bb0e1b5d6/sold
 
-- **PSA 10**: 6 sales, newest 2026-11-22 at $3,152
-- **PSA 9**: 1 sale, newest 2026-11-06 at $1,157
-- **PSA 7**: 1 sale, newest 2026-12-03 at $500
-- **PSA 3**: 1 sale, newest 2026-10-15 at $130
-- **PSA 1**: 1 sale, newest 2026-10-25 at $158
+- **PSA 10**: 12 sales, newest 2026-11-22 at $3,152
+- **PSA 9**: 16 sales, newest 2026-11-06 at $1,157
+- **PSA 8**: 8 sales, newest 2026-01-20 at $348
+- **PSA 7**: 6 sales, newest 2026-12-03 at $500
+- **PSA 6**: 3 sales, newest 2023-10-01 at $91
+- **PSA 5**: 2 sales, newest 2025-01-15 at $65
+- **PSA 3**: 2 sales, newest 2026-10-15 at $130
+- **PSA 2**: 3 sales, newest 2026-08-01 at $102
+- **PSA 1**: 2 sales, newest 2026-10-25 at $158
+- **CGC 10**: 1 sale, newest 2025-03-23 at $710
+- **CGC 9**: 1 sale, newest 2026-09-06 at $300
+- **CGC 8**: 1 sale, newest 2025-08-08 at $203
+- **CGC 7**: 1 sale, newest 2025-05-18 at $165
+- **BGS 9**: 2 sales, newest 2026-04-12 at $510
+- **BGS 8.5**: 1 sale, newest 2023-05-13 at $119
+- **CGC 6.5**: 1 sale, newest 2025-12-28 at $114
+- **CGC 7.5**: 1 sale, newest 2026-01-25 at $228
 
 ## 2013 Pokémon Ex Battle Boost Japanese 1st Edition Reverse Foil Rayquaza #077
 `rayquaza-japanese-ex-battle-boost-1st-edition-reverse-holo-77` · checked 2026-12-20 · https://alt.xyz/itm/132eea53-ff46-4093-8ec3-9902d5a3e3e4/sold
@@ -87573,11 +87585,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-12-16 at $884,500
 
 ## 2013 Pokémon XY Japanese Promo Corocoro Ichiban! Salamence #124XYP
-`salamence-japanese-promo-124` · checked 2026-12-20 · https://alt.xyz/itm/511ee1f8-c3a2-4214-938d-a48130279c57/sold
+`salamence-japanese-promo-124` · checked 2026-12-21 · https://alt.xyz/itm/511ee1f8-c3a2-4214-938d-a48130279c57/sold, https://alt.xyz/itm/28ba135d-99f6-4582-b6ac-4a778e91c9ba/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-06 at $3,000
+- **PSA 10**: 12 sales, newest 2026-12-06 at $3,000
+- **PSA 9**: 1 sale, newest 2023-11-15 at $33
+- **PSA 8**: 1 sale, newest 2025-05-08 at $42
 - **PSA 6**: 1 sale, newest 2026-10-18 at $74
-- **CGC 9.5**: 2 sales, newest 2026-10-29 at $228
+- **PSA 1**: 1 sale, newest 2026-04-14 at $113
+- **CGC 10**: 1 sale, newest 2026-08-30 at $396
+- **CGC 9.5**: 3 sales, newest 2026-10-29 at $228
 
 ## 2013 Pokémon XY Japanese Promos Champions Festival #XYP
 `champions-festival-japanese-promo-xyp` · checked 2026-12-21 · https://alt.xyz/itm/60255e75-2f95-4992-a64e-5fe5a6a0e6ae/sold, https://alt.xyz/itm/faa9ec35-80c5-49ff-ae45-6dad5823c610/sold
