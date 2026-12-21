@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 446756 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 446918 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -90548,14 +90548,31 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 2 sales, newest 2026-09-26 at $108
 
 ## 2014 Pokémon XY Black Star Promo Holo Charizard Ex #XY17
-`charizard-ex-star-promo-holo-xy17` · checked 2026-12-20 · https://alt.xyz/itm/8380bcab-b8a6-4b7d-834d-429c0d7b0e8a/sold
+`charizard-ex-star-promo-holo-xy17` · checked 2026-12-21 · https://alt.xyz/itm/8380bcab-b8a6-4b7d-834d-429c0d7b0e8a/sold, https://alt.xyz/itm/6384fd47-b56c-4ea5-ac3d-91b49b7676b1/sold
 
-- **PSA 10**: 6 sales, newest 2026-11-15 at $4,201
-- **PSA 9**: 13 sales, newest 2026-11-29 at $450
+- **PSA 10**: 13 sales, newest 2026-12-20 at $3,600
+- **PSA 9**: 15 sales, newest 2026-12-06 at $384
 - **PSA 8**: 13 sales, newest 2026-12-15 at $84
-- **PSA 7**: 11 sales, newest 2026-12-11 at $55
-- **PSA 6**: 4 sales, newest 2026-11-23 at $51
-- **PSA 1**: 3 sales, newest 2026-12-04 at $120
+- **PSA 7**: 13 sales, newest 2026-12-11 at $55
+- **PSA 6**: 14 sales, newest 2026-11-23 at $51
+- **PSA 5**: 15 sales, newest 2026-12-02 at $29
+- **PSA 4**: 16 sales, newest 2026-08-12 at $30
+- **PSA 3**: 11 sales, newest 2026-10-08 at $12
+- **PSA 2**: 6 sales, newest 2026-10-03 at $33
+- **PSA 1**: 15 sales, newest 2026-12-04 at $120
+- **BGS 9.5**: 1 sale, newest 2022-04-13 at $225
+- **BGS 9**: 2 sales, newest 2025-08-19 at $110
+- **BGS 8.5**: 1 sale, newest 2024-01-13 at $20
+- **BGS 8**: 1 sale, newest 2025-10-25 at $65
+- **BGS 5**: 1 sale, newest 2021-11-12 at $16
+- **BGS 7.5**: 3 sales, newest 2026-09-05 at $73
+- **PSA 2.5**: 1 sale, newest 2025-01-22 at $15
+- **PSA 7.5**: 1 sale, newest 2026-04-28 at $90
+- **SGC 10**: 1 sale, newest 2025-05-30 at $427
+- **SGC 4.5**: 1 sale, newest 2024-06-20 at $4
+- **SGC 6**: 1 sale, newest 2025-05-24 at $15
+- **SGC 7**: 1 sale, newest 2024-02-24 at $21
+- **SGC 8.5**: 2 sales, newest 2026-06-17 at $28
 
 ## 2014 Pokémon XY Black Star Promo Holo Delphox Ex #XY19
 `delphox-ex-star-promo-holo-xy19` · checked 2026-12-20 · https://alt.xyz/itm/30e188de-0863-4632-9408-fa931148be3c/sold
@@ -91591,13 +91608,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 4 sales, newest 2026-10-31 at $60
 
 ## 2014 Pokémon XY Phantom Forces Manectric Ex #113
-`manectric-ex-phantom-forces-113` · checked 2026-12-20 · https://alt.xyz/itm/007fb38e-4a04-4b8a-9bc3-e4111d1fe3a9/sold
+`manectric-ex-phantom-forces-113` · checked 2026-12-21 · https://alt.xyz/itm/007fb38e-4a04-4b8a-9bc3-e4111d1fe3a9/sold, https://alt.xyz/itm/c01ac48d-5eef-4961-8c51-73ed278810d9/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-15 at $2,640
-- **PSA 9**: 2 sales, newest 2026-09-30 at $140
-- **PSA 8**: 1 sale, newest 2026-10-02 at $105
-- **PSA 7**: 2 sales, newest 2026-10-21 at $66
+- **PSA 10**: 15 sales, newest 2026-11-15 at $2,640
+- **PSA 9**: 16 sales, newest 2026-09-30 at $140
+- **PSA 8**: 15 sales, newest 2026-10-02 at $105
+- **PSA 7**: 14 sales, newest 2026-10-21 at $66
+- **PSA 6**: 3 sales, newest 2026-04-02 at $14
 - **CGC 10**: 2 sales, newest 2026-11-26 at $334
+- **CGC 9**: 1 sale, newest 2026-02-03 at $17
+- **CGC 8.5**: 4 sales, newest 2026-08-21 at $18
+- **CGC 8**: 1 sale, newest 2025-04-23 at $20
+- **CGC 7**: 1 sale, newest 2026-04-03 at $26
+- **CGC 7.5**: 1 sale, newest 2026-10-18 at $21
+- **PSA 8.5**: 1 sale, newest 2024-02-20 at $30
 
 ## 2014 Pokémon XY Phantom Forces Reverse Holo Gengar Spirit Link #95
 `gengar-spirit-link-phantom-forces-reverse-holo-95` · checked 2026-12-20 · https://alt.xyz/itm/4d847803-22aa-489e-9243-8a89d7ea700c/sold

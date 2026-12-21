@@ -11688,3 +11688,5 @@ charizard-ex-japanese-wild-blaze-81 | ONEREAD-DONE | 2026-12-21 | replaced 2 sal
 champions-festival-star-promo-staff-xy27 | ONEREAD-DONE | 2026-12-21 | replaced 5 sales (last 12 months + Alt's span per grade) with 12 from Alt; pop 4 grades
 blissey-phantom-forces-cosmos-holo-81 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 37 from Alt; pop 15 grades
 swampert-ex-star-promo-xy55 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 47 from Alt; pop 26 grades
+manectric-ex-phantom-forces-113 | ONEREAD-DONE | 2026-12-21 | replaced 10 sales (last 12 months + Alt's span per grade) with 74 from Alt; pop 26 grades
+charizard-ex-star-promo-holo-xy17 | ONEREAD-DONE | 2026-12-21 | replaced 50 sales (last 12 months + Alt's span per grade) with 148 from Alt; pop 27 grades
