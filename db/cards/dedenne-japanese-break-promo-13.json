@@ -20,10 +20,52 @@
    "v": "Alt-reported PWCC/Fanatics Collect (auction)"
   },
   {
-   "d": "2026-10-04",
+   "d": "2026-09-20",
+   "g": "CGC 9.5",
+   "usd": 22,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-09-13",
+   "g": "CGC 8.5",
+   "usd": 13,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-09-06",
    "g": "CGC 10",
-   "usd": 99,
-   "v": "Alt-reported eBay (best offer)"
+   "usd": 30,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-09-06",
+   "g": "CGC 9",
+   "usd": 13,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2025-12-21",
+   "g": "CGC 10",
+   "usd": 16,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2025-12-21",
+   "g": "CGC Pristine 10",
+   "usd": 48,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2024-11-23",
+   "g": "CGC 10",
+   "usd": 20,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2024-09-04",
+   "g": "CGC 10",
+   "usd": 20,
+   "v": "Alt-reported eBay (auction)"
   }
  ],
  "searched": [
@@ -31,8 +73,43 @@
  ],
  "sources": [
   "https://alt.xyz/itm/9bff5c3c-4737-447b-9af4-5a572d7d53bc/sold",
-  "https://alt.xyz/itm/0a5fb663-53cd-43ca-83b7-f5ddea515210/sold"
+  "https://alt.xyz/itm/0a5fb663-53cd-43ca-83b7-f5ddea515210/sold",
+  "https://alt.xyz/itm/6b01ef6c-6fae-4c9f-b1a5-8cc62639732d/sold"
  ],
  "note": "Era sweep 2013 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
- "asOf": "2026-12-20"
+ "asOf": "2026-12-21",
+ "pop": [
+  [
+   "CGC 10",
+   5
+  ],
+  [
+   "CGC 9.5",
+   2
+  ],
+  [
+   "CGC 9",
+   2
+  ],
+  [
+   "CGC 8.5",
+   4
+  ],
+  [
+   "CGC 8",
+   1
+  ],
+  [
+   "CGC 7.5",
+   1
+  ],
+  [
+   "CGC Pristine 10",
+   3
+  ],
+  [
+   "CGC Authentic",
+   1
+  ]
+ ]
 }

@@ -11627,3 +11627,5 @@ paras-parasect-japanese-hanafuda-2013 | ONEREAD-DONE | 2026-12-21 | replaced 12 
 palkia-ex-japanese-megalo-cannon-54 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 19 from Alt; pop 11 grades
 mesprit-japanese-megalo-cannon-1st-edition-29 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 26 from Alt; pop 12 grades
 electrode-star-promo-holo-bw76 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 9 from Alt; pop 14 grades
+victreebel-zubat-japanese-hanafuda | ONEREAD-DONE | 2026-12-21 | replaced 8 sales (last 12 months + Alt's span per grade) with 63 from Alt; pop 11 grades
+dedenne-japanese-break-promo-13 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 9 from Alt; pop 8 grades

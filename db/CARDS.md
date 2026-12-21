@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 443465 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 443527 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -88334,9 +88334,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 16 sales, newest 2026-08-02 at $55
 
 ## 2013 Pokémon Hanafuda Japanese November Victreebel/Zubat
-`victreebel-zubat-japanese-hanafuda` · checked 2026-12-20 · https://alt.xyz/itm/8fdf62e7-31da-4dc7-8993-5a15234bfa31/sold
+`victreebel-zubat-japanese-hanafuda` · checked 2026-12-21 · https://alt.xyz/itm/8fdf62e7-31da-4dc7-8993-5a15234bfa31/sold, https://alt.xyz/itm/f4e6b0dc-47b4-48ba-a00e-d2b749c270c4/sold
 
-- **PSA 10**: 8 sales, newest 2026-11-12 at $76
+- **PSA 10**: 14 sales, newest 2026-11-12 at $76
+- **PSA 9**: 15 sales, newest 2026-11-11 at $21
+- **PSA 8**: 5 sales, newest 2026-11-05 at $34
+- **PSA 7**: 2 sales, newest 2026-08-26 at $23
+- **PSA 6**: 1 sale, newest 2026-01-11 at $11
+- **CGC 10**: 12 sales, newest 2026-07-21 at $51
+- **CGC 9**: 1 sale, newest 2026-05-28 at $25
+- **CGC 8.5**: 2 sales, newest 2026-06-11 at $20
+- **CGC Pristine 10**: 11 sales, newest 2026-08-02 at $42
 
 ## 2013 Pokémon Hanafuda Kanto April Magmar/Pinsir
 `magmar-pinsir-hanafuda` · checked 2026-12-21 · https://alt.xyz/itm/3351075a-9c84-497a-a852-5b0ab5591db2/sold, https://alt.xyz/itm/f1a79922-57ff-49c1-a9ca-ace65f6c1b48/sold
@@ -89431,9 +89439,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2026-10-23 at $84
 
 ## 2013 XY & XY Break Promo Japanese Daiichi Pan September 2016 Pokémon Promotion Dedenne #13
-`dedenne-japanese-break-promo-13` · checked 2026-12-20 · https://alt.xyz/itm/9bff5c3c-4737-447b-9af4-5a572d7d53bc/sold, https://alt.xyz/itm/0a5fb663-53cd-43ca-83b7-f5ddea515210/sold
+`dedenne-japanese-break-promo-13` · checked 2026-12-21 · https://alt.xyz/itm/9bff5c3c-4737-447b-9af4-5a572d7d53bc/sold, https://alt.xyz/itm/0a5fb663-53cd-43ca-83b7-f5ddea515210/sold, https://alt.xyz/itm/6b01ef6c-6fae-4c9f-b1a5-8cc62639732d/sold
 
-- **CGC 10**: 2 sales, newest 2026-10-04 at $60
+- **CGC 10**: 5 sales, newest 2026-10-04 at $60
+- **CGC 9.5**: 1 sale, newest 2026-09-20 at $22
+- **CGC 9**: 1 sale, newest 2026-09-06 at $13
+- **CGC 8.5**: 1 sale, newest 2026-09-13 at $13
+- **CGC Pristine 10**: 1 sale, newest 2025-12-21 at $48
 
 ## 2014 Black Star Promos - XY - Portuguese Mythical Pokémon Collection (Holo) Victini #XY117
 `victini-star-portuguese-promo-holo-xy117` · checked 2026-12-20 · https://alt.xyz/itm/c8578f00-22d1-4108-8a98-958b229fa8fd/sold
