@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 443382 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 443435 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -86108,10 +86108,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-08-06 at $1,380
 
 ## 2013 Pokémon Black and White Megalo Cannon Japanese Palkia Ex #54
-`palkia-ex-japanese-megalo-cannon-54` · checked 2026-12-20 · https://alt.xyz/itm/eb4957aa-cb7f-4283-b524-dbc0ba11e095/sold
+`palkia-ex-japanese-megalo-cannon-54` · checked 2026-12-21 · https://alt.xyz/itm/eb4957aa-cb7f-4283-b524-dbc0ba11e095/sold, https://alt.xyz/itm/dc880c8c-27d3-427c-82cf-8c475b2eedd3/sold
 
-- **PSA 9**: 1 sale, newest 2026-09-25 at $75
-- **CGC 10**: 1 sale, newest 2026-11-02 at $100
+- **PSA 10**: 10 sales, newest 2026-09-14 at $240
+- **PSA 9**: 3 sales, newest 2026-09-25 at $75
+- **PSA 8**: 2 sales, newest 2026-07-09 at $30
+- **CGC 10**: 2 sales, newest 2026-11-02 at $100
+- **CGC 9**: 2 sales, newest 2026-07-07 at $20
 
 ## 2013 Pokémon Black and White Megalo Cannon Japanese Virizion #84
 `virizion-japanese-megalo-cannon-84` · checked 2026-12-21 · https://alt.xyz/itm/cb662e52-5fbf-4d03-8284-f27dc0f0e657/sold, https://alt.xyz/itm/5f439137-3c0c-4566-814b-455b580f38b4/sold
@@ -88203,9 +88206,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 10 sales, newest 2026-08-02 at $65
 
 ## 2013 Pokémon Hanafuda (2013) Japanese June Paras/Parasect
-`paras-parasect-japanese-hanafuda-2013` · checked 2026-12-20 · https://alt.xyz/itm/9c5815c6-423e-4fe6-ad45-397b9e480714/sold
+`paras-parasect-japanese-hanafuda-2013` · checked 2026-12-21 · https://alt.xyz/itm/9c5815c6-423e-4fe6-ad45-397b9e480714/sold, https://alt.xyz/itm/5ccdb7a7-ad24-4159-afe3-e2500a3fc071/sold
 
-- **PSA 10**: 12 sales, newest 2026-12-11 at $76
+- **PSA 10**: 16 sales, newest 2026-12-11 at $76
+- **PSA 9**: 11 sales, newest 2026-11-22 at $41
+- **PSA 8**: 3 sales, newest 2026-01-11 at $19
+- **PSA 7**: 2 sales, newest 2026-08-20 at $25
+- **CGC 10**: 4 sales, newest 2026-06-07 at $34
+- **CGC Pristine 10**: 12 sales, newest 2026-08-02 at $42
 
 ## 2013 Pokémon Hanafuda (2013) Japanese March Jigglypuff/Kangaskhan
 `jigglypuff-kangaskhan-japanese-hanafuda-2013` · checked 2026-12-21 · https://alt.xyz/itm/1146dad2-38cb-4980-b69e-2be873806f43/sold, https://alt.xyz/itm/2a5c0f4c-7e13-4438-881c-747d3eba107e/sold
