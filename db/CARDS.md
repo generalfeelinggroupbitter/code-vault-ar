@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 435123 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 435174 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -84409,11 +84409,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 2 sales, newest 2026-12-08 at $70
 
 ## 2013 Pokémon Black & White Legendary Treasures Cosmos-Mega Lucario Lucario #80
-`lucario-legendary-treasures-cosmos-80` · checked 2026-12-20 · https://alt.xyz/itm/cacfc62e-2125-46b1-bd74-afccb196567c/sold
+`lucario-legendary-treasures-cosmos-80` · checked 2026-12-21 · https://alt.xyz/itm/cacfc62e-2125-46b1-bd74-afccb196567c/sold, https://alt.xyz/itm/28e57e5b-e15f-42d6-94e9-2c31455f3b16/sold
 
-- **PSA 9**: 4 sales, newest 2026-11-22 at $1,200
-- **PSA 7**: 2 sales, newest 2026-11-27 at $270
-- **PSA 6**: 1 sale, newest 2026-10-03 at $269
+- **PSA 9**: 6 sales, newest 2026-11-22 at $1,531
+- **PSA 8**: 1 sale, newest 2024-02-06 at $50
+- **PSA 7**: 5 sales, newest 2026-11-27 at $270
+- **PSA 6**: 2 sales, newest 2026-10-03 at $269
+- **PSA 5**: 1 sale, newest 2025-04-08 at $26
+- **CGC 8.5**: 1 sale, newest 2023-12-11 at $48
+- **BGS 8.5**: 1 sale, newest 2025-10-25 at $180
 
 ## 2013 Pokémon Black & White Plasma Blast Cosmos-Error 2012 Blastoise #16
 `blastoise-plasma-blast-cosmos-error-16` · checked 2026-12-21 · https://alt.xyz/itm/1648dbd7-88e1-4ffc-b8f4-02f0aa95d8ae/sold, https://alt.xyz/itm/4cab43c3-cf2c-424a-8be1-91892bc1aa1b/sold, https://alt.xyz/itm/74f9ed60-5a7d-4252-a36b-5dd897ed4298/sold
@@ -86737,11 +86741,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2026-08-30 at $3,000
 
 ## 2013 Pokémon Black and White Shiny Collection Japanese 1st Edition Emolga #23
-`emolga-japanese-shiny-collection-1st-edition-23` · checked 2026-12-20 · https://alt.xyz/itm/244fa34c-fab9-4920-847d-dc4d1cce9b17/sold
+`emolga-japanese-shiny-collection-1st-edition-23` · checked 2026-12-21 · https://alt.xyz/itm/244fa34c-fab9-4920-847d-dc4d1cce9b17/sold, https://alt.xyz/itm/5a1771f9-c260-463c-97df-32801516b6b0/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-13 at $912
-- **PSA 9**: 4 sales, newest 2026-11-11 at $207
-- **PSA 8**: 3 sales, newest 2026-12-13 at $87
+- **PSA 10**: 16 sales, newest 2026-12-13 at $912
+- **PSA 9**: 16 sales, newest 2026-11-11 at $207
+- **PSA 8**: 8 sales, newest 2026-12-13 at $87
+- **PSA 7**: 5 sales, newest 2026-09-10 at $168
+- **PSA 6**: 1 sale, newest 2026-05-12 at $200
+- **PSA 5**: 1 sale, newest 2025-09-21 at $60
+- **BGS 10**: 2 sales, newest 2026-07-23 at $1,920
+- **BGS 9.5**: 4 sales, newest 2026-05-06 at $440
+- **CGC 6**: 1 sale, newest 2026-11-29 at $37
+- **CGC 7.5**: 1 sale, newest 2025-01-30 at $40
+- **CGC Pristine 10**: 1 sale, newest 2024-04-07 at $276
 
 ## 2013 Pokémon Black and White Shiny Collection Japanese 1st Edition Holo Eevee #14
 `eevee-japanese-shiny-collection-1st-edition-holo-14` · checked 2026-12-20 · https://alt.xyz/itm/66430ec4-c0b0-4bb8-9238-04c1c59e02d0/sold
