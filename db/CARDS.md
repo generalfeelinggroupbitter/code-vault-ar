@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 435959 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 436022 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -84553,12 +84553,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-10-13 at $50
 
 ## 2013 Pokémon Black & White Promo Lucario #BW85
-`lucario-promo-bw85` · checked 2026-12-20 · https://alt.xyz/itm/c6df008a-b851-4c29-ad2a-f2e25c90c310/sold
+`lucario-promo-bw85` · checked 2026-12-21 · https://alt.xyz/itm/c6df008a-b851-4c29-ad2a-f2e25c90c310/sold, https://alt.xyz/itm/a9c72316-ef19-4dc1-b4d8-f2a6e2225a3b/sold
 
-- **PSA 8**: 2 sales, newest 2026-10-07 at $608
+- **PSA 8**: 8 sales, newest 2026-10-07 at $1,000
+- **PSA 7**: 7 sales, newest 2026-03-03 at $405
+- **PSA 5**: 1 sale, newest 2023-12-29 at $100
+- **PSA 4**: 2 sales, newest 2026-03-03 at $149
 - **CGC 9**: 1 sale, newest 2026-11-23 at $1,200
 - **CGC 8.5**: 1 sale, newest 2026-11-08 at $312
 - **CGC 8**: 1 sale, newest 2026-09-27 at $405
+- **BGS 7.5**: 1 sale, newest 2025-12-25 at $330
+- **CGC 7.5**: 1 sale, newest 2025-08-10 at $270
 
 ## 2013 Pokémon Black & White Promo Plasma Blast Prerelease Porygon Z #BW84
 `porygon-z-promo-prerelease-bw84` · checked 2026-12-20 · https://alt.xyz/itm/2734eaa6-ced9-487b-b5bc-f6cb4b139b9f/sold
@@ -85800,11 +85805,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9.5**: 1 sale, newest 2026-10-19 at $62
 
 ## 2013 Pokémon Black and White Plasma Blast Holo Master Ball #94
-`master-ball-plasma-blast-holo-94` · checked 2026-12-20 · https://alt.xyz/itm/ef053ed7-7670-4b92-a282-a486a475747a/sold
+`master-ball-plasma-blast-holo-94` · checked 2026-12-21 · https://alt.xyz/itm/ef053ed7-7670-4b92-a282-a486a475747a/sold, https://alt.xyz/itm/c0a7e59a-8587-4a17-881a-20718a169b49/sold
 
-- **PSA 9**: 2 sales, newest 2026-11-04 at $807
-- **PSA 6**: 1 sale, newest 2026-10-10 at $150
+- **PSA 10**: 2 sales, newest 2024-08-10 at $595
+- **PSA 9**: 12 sales, newest 2026-11-04 at $807
+- **PSA 8**: 13 sales, newest 2026-10-03 at $6
+- **PSA 7**: 10 sales, newest 2026-10-13 at $37
+- **PSA 6**: 5 sales, newest 2026-10-10 at $150
+- **PSA 5**: 2 sales, newest 2023-12-11 at $28
+- **PSA 4**: 1 sale, newest 2026-03-12 at $12
 - **PSA 1**: 1 sale, newest 2026-10-15 at $54
+- **CGC 10**: 2 sales, newest 2026-08-06 at $170
+- **CGC 7.5**: 1 sale, newest 2026-10-29 at $15
 
 ## 2013 Pokémon Black and White Plasma Blast Holo Porygon Z #74
 `porygon-z-plasma-blast-holo-74` · checked 2026-12-21 · https://alt.xyz/itm/3bc7436d-b137-4438-9717-fc54c092bac8/sold, https://alt.xyz/itm/0d630bbd-6eef-46a2-b053-af3009447831/sold
