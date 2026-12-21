@@ -11793,3 +11793,4 @@ leafeon-korean-promo-65 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 
 pokemon-center-lady-japanese-wild-blaze-1st-edition-86 | ONEREAD-DONE | 2026-12-22 | replaced 5 sales (last 12 months + Alt's span per grade) with 35 from Alt; pop 17 grades
 gengar-ex-japanese-phantom-gate-xy4-33 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 17 from Alt; pop 6 grades
 mudkip-hoenn-collection-p-star-promo-xy38 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 19 from Alt; pop 19 grades
+machamp-ex-star-promo-xy108 | ONEREAD-DONE | 2026-12-22 | replaced 11 sales (last 12 months + Alt's span per grade) with 63 from Alt; pop 30 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 452269 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 452321 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -90932,12 +90932,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 5.5**: 1 sale, newest 2025-05-11 at $6
 
 ## 2014 Pokémon XY Black Star Promos Triple Power Tin Machamp Ex #XY108
-`machamp-ex-star-promo-xy108` · checked 2026-12-20 · https://alt.xyz/itm/4bb8e550-6562-4b09-965f-3d045e36fc2c/sold
+`machamp-ex-star-promo-xy108` · checked 2026-12-22 · https://alt.xyz/itm/4bb8e550-6562-4b09-965f-3d045e36fc2c/sold, https://alt.xyz/itm/af38c6b6-e055-4281-a081-798879e22e7b/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-14 at $440
-- **CGC 10**: 1 sale, newest 2026-11-01 at $54
+- **PSA 10**: 16 sales, newest 2026-12-14 at $440
+- **PSA 9**: 15 sales, newest 2026-10-11 at $45
+- **PSA 8**: 5 sales, newest 2026-06-29 at $14
+- **PSA 7**: 2 sales, newest 2026-08-02 at $14
+- **PSA 6**: 4 sales, newest 2026-11-08 at $16
+- **PSA 5**: 3 sales, newest 2026-05-06 at $8
+- **PSA 4**: 1 sale, newest 2026-03-07 at $12
+- **CGC 10**: 6 sales, newest 2026-11-01 at $54
+- **CGC 9**: 1 sale, newest 2026-12-12 at $19
+- **CGC 8.5**: 1 sale, newest 2025-05-13 at $10
+- **CGC 8**: 5 sales, newest 2026-10-25 at $19
 - **BGS 8.5**: 1 sale, newest 2026-10-11 at $375
 - **BGS 8**: 1 sale, newest 2026-10-09 at $300
+- **BGS 7.5**: 1 sale, newest 2026-07-22 at $123
+- **CGC 7.5**: 1 sale, newest 2026-11-01 at $16
 
 ## 2014 Pokémon XY Blastoise Ex #142
 `blastoise-ex-142` · checked 2026-12-21 · https://alt.xyz/itm/2dd10cb4-17f9-4187-9c84-51b2adb038f7/sold, https://alt.xyz/itm/123c5711-5a86-4bc4-9bac-8f19ae1968df/sold, https://alt.xyz/itm/aab9363f-ae2c-47f3-96e0-6972e6febc49/sold
