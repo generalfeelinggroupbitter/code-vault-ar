@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 454195 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 454291 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -91670,11 +91670,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 1 sale, newest 2026-10-24 at $85
 
 ## 2014 Pokémon XY Furious Fists Heracross Ex #105
-`heracross-ex-furious-fists-105` · checked 2026-12-20 · https://alt.xyz/itm/d065a86f-e7d4-4338-9c7e-667b8bd3fefb/sold
+`heracross-ex-furious-fists-105` · checked 2026-12-22 · https://alt.xyz/itm/d065a86f-e7d4-4338-9c7e-667b8bd3fefb/sold, https://alt.xyz/itm/bcc284cf-06c8-45fe-a95b-16c3065739e0/sold
 
-- **PSA 8**: 5 sales, newest 2026-11-26 at $125
-- **PSA 6**: 1 sale, newest 2026-11-22 at $75
-- **CGC 8.5**: 1 sale, newest 2026-11-16 at $85
+- **PSA 10**: 1 sale, newest 2022-03-13 at $552
+- **PSA 9**: 16 sales, newest 2026-07-12 at $117
+- **PSA 8**: 15 sales, newest 2026-11-26 at $125
+- **PSA 7**: 9 sales, newest 2026-08-16 at $40
+- **PSA 6**: 4 sales, newest 2026-11-22 at $75
+- **PSA 5**: 3 sales, newest 2026-05-04 at $23
+- **PSA 4**: 1 sale, newest 2026-07-22 at $28
+- **PSA 3**: 1 sale, newest 2021-06-28 at $18
+- **PSA 2**: 2 sales, newest 2026-10-08 at $20
+- **CGC 9**: 2 sales, newest 2025-10-15 at $100
+- **CGC 8.5**: 3 sales, newest 2026-11-16 at $85
+- **CGC 8**: 4 sales, newest 2026-06-21 at $38
+- **BGS 8.5**: 1 sale, newest 2025-06-30 at $60
+- **CGC 6**: 1 sale, newest 2026-08-16 at $16
+- **CGC 7.5**: 3 sales, newest 2026-12-13 at $20
+- **CGC Authentic**: 2 sales, newest 2026-08-09 at $16
 
 ## 2014 Pokémon XY Furious Fists Holo Blaziken #14
 `blaziken-furious-fists-holo-14` · checked 2026-12-21 · https://alt.xyz/itm/32726fa9-993b-40b1-8b30-11323e712a29/sold, https://alt.xyz/itm/e2ba987d-a34b-4488-8946-88d0c2c5c3da/sold, https://alt.xyz/itm/066ce192-cc4b-42df-9495-9c3093a21e70/sold
@@ -93330,10 +93343,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8.5**: 1 sale, newest 2024-06-23 at $193
 
 ## 2014 Pokémon XY Wild Blaze Japanese Holo 1st Edition Charizard Ex #11
-`charizard-ex-japanese-wild-blaze-1st-edition-holo-11` · checked 2026-12-20 · https://alt.xyz/itm/0dbad4f4-98e6-46f8-9b86-d850c3e605de/sold
+`charizard-ex-japanese-wild-blaze-1st-edition-holo-11` · checked 2026-12-22 · https://alt.xyz/itm/0dbad4f4-98e6-46f8-9b86-d850c3e605de/sold, https://alt.xyz/itm/3dec2e1b-ab89-4743-a868-5bedacbcb1a6/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-06 at $150
-- **PSA 8**: 1 sale, newest 2026-11-16 at $80
+- **PSA 10**: 16 sales, newest 2026-12-20 at $128
+- **PSA 9**: 16 sales, newest 2026-12-12 at $41
+- **PSA 8**: 8 sales, newest 2026-11-29 at $32
+- **PSA 7**: 1 sale, newest 2026-08-16 at $29
+- **PSA 6**: 5 sales, newest 2026-09-20 at $7
+- **PSA 5**: 5 sales, newest 2026-10-29 at $39
+- **BGS 9.5**: 1 sale, newest 2021-12-16 at $31
 
 ## 2014 Pokémon XY Xerneas Ex #146
 `xerneas-ex-146` · checked 2026-12-21 · https://alt.xyz/itm/f4cb09b8-2ff5-4c40-b190-9198984f8862/sold, https://alt.xyz/itm/3db62a48-cf96-42c1-9bec-5cd6e632d687/sold
