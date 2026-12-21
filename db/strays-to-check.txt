@@ -2092,3 +2092,6 @@ keldeo-japanese-promo-164 | PSA 10 | $42 | 2024-12-22 | Alt-reported eBay (aucti
 groudon-ex-dark-explorers-54 | PSA 9 | $25 | 2023-04-26 | Alt-reported eBay (auction) | grade median $112 | OPEN
 darkrai-ex-world-championships-promo-63 | PSA 9 | $14 | 2023-06-11 | Alt-reported eBay (auction) | grade median $107 | OPEN
 dratini-japanese-thunder-knuckle-1st-edition-38 | PSA 10 | $17 | 2023-08-26 | Alt-reported eBay (auction) | grade median $71 | OPEN
+slaking-japanese-dragon-blade-1st-edition-43 | PSA 10 | $20 | 2024-04-22 | Alt-reported eBay (auction) | grade median $86 | OPEN
+slaking-japanese-dragon-blade-1st-edition-43 | PSA 10 | $8 | 2023-12-24 | Alt-reported eBay (auction) | grade median $86 | OPEN
+slaking-japanese-dragon-blade-1st-edition-43 | PSA 10 | $18 | 2023-10-30 | Alt-reported eBay (auction) | grade median $86 | OPEN

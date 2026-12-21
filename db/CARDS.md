@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 427104 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 427175 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -82577,9 +82577,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2025-03-14 at $25
 
 ## 2012 Pokémon Dragon Blade 1st Edition Japanese Slaking #43
-`slaking-japanese-dragon-blade-1st-edition-43` · checked 2026-12-20 · https://alt.xyz/itm/9de8b0af-e6dc-4f45-b2f2-42841895b087/sold
+`slaking-japanese-dragon-blade-1st-edition-43` · checked 2026-12-21 · https://alt.xyz/itm/9de8b0af-e6dc-4f45-b2f2-42841895b087/sold, https://alt.xyz/itm/b4b72960-b851-43b6-9af1-75bdbf049295/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-19 at $130
+- **PSA 10**: 16 sales, newest 2026-11-19 at $130
+- **CGC 10**: 3 sales, newest 2026-04-07 at $20
+- **CGC 9**: 4 sales, newest 2025-11-07 at $11
+- **CGC Pristine 10**: 8 sales, newest 2026-10-21 at $85
 
 ## 2012 Pokémon Dragon Blade Japanese 1st Edition Ho-Oh Ex #51
 `ho-oh-ex-japanese-dragon-blade-1st-edition-51` · checked 2026-12-21 · https://alt.xyz/itm/47f67f12-0a33-4d48-bb1f-ed90064bf964/sold, https://alt.xyz/itm/21dc2a6e-3bf3-4594-98f3-8c42960ff371/sold
@@ -83619,9 +83622,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 1 sale, newest 2022-07-01 at $26
 
 ## 2012 Pokémon Spiral Force 1st Edition Japanese Jolteon #16
-`jolteon-japanese-spiral-force-1st-edition-16` · checked 2026-12-20 · https://alt.xyz/itm/c1640863-a39e-4d70-a766-4477f2084a56/sold
+`jolteon-japanese-spiral-force-1st-edition-16` · checked 2026-12-21 · https://alt.xyz/itm/c1640863-a39e-4d70-a766-4477f2084a56/sold, https://alt.xyz/itm/71c77913-a551-4dc0-a32c-6c4224bb6b75/sold
 
-- **PSA 9**: 2 sales, newest 2026-11-03 at $130
+- **PSA 10**: 9 sales, newest 2026-08-15 at $175
+- **PSA 9**: 14 sales, newest 2026-11-03 at $130
+- **PSA 8**: 10 sales, newest 2026-12-06 at $21
+- **PSA 7**: 1 sale, newest 2023-02-12 at $10
+- **CGC 10**: 1 sale, newest 2026-10-02 at $50
+- **CGC 9**: 4 sales, newest 2026-11-29 at $10
+- **CGC 8.5**: 3 sales, newest 2026-11-18 at $19
+- **CGC 8**: 1 sale, newest 2025-02-16 at $17
+- **CGC 3.5**: 1 sale, newest 2025-04-20 at $8
 
 ## 2012 Pokémon Spiral Force 1st Edition Japanese Sigilyph #57
 `sigilyph-japanese-spiral-force-1st-edition-57` · checked 2026-12-21 · https://alt.xyz/itm/39518681-212d-48f3-b84e-7fbcdd1fdb45/sold, https://alt.xyz/itm/f5396d46-970a-4c4d-934f-aeb007cde0e8/sold

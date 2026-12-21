@@ -11232,3 +11232,5 @@ vaporeon-japanese-thunder-knuckle-1st-edition-9 | ONEREAD-DONE | 2026-12-21 | re
 dratini-japanese-thunder-knuckle-1st-edition-38 | ONEREAD-DONE | 2026-12-21 | replaced 4 sales (last 12 months + Alt's span per grade) with 36 from Alt; pop 11 grades
 fraxure-japanese-expansion-pack-dragon-selection-1st-edition-14 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 35 from Alt; pop 16 grades
 registeel-ex-japanese-dragon-blade-1st-edition-34 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 28 from Alt; pop 15 grades
+slaking-japanese-dragon-blade-1st-edition-43 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 31 from Alt; pop 14 grades
+jolteon-japanese-spiral-force-1st-edition-16 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 44 from Alt; pop 16 grades
