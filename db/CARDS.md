@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 426217 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 426291 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -79480,11 +79480,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-10-25 at $62
 
 ## 2012 Pokémon Black & White Promo Crobat #BW51
-`crobat-promo-bw51` · checked 2026-12-20 · https://alt.xyz/itm/e1c65ccd-4a9e-42d1-8ce2-af0e6029a8b3/sold
+`crobat-promo-bw51` · checked 2026-12-21 · https://alt.xyz/itm/e1c65ccd-4a9e-42d1-8ce2-af0e6029a8b3/sold, https://alt.xyz/itm/aead5fb2-b32c-4b4e-92f8-ddcd6ef16475/sold
 
-- **PSA 8**: 1 sale, newest 2026-10-10 at $200
-- **CGC 9**: 1 sale, newest 2026-10-07 at $88
-- **CGC 8**: 1 sale, newest 2026-11-22 at $66
+- **PSA 9**: 2 sales, newest 2025-07-28 at $74
+- **PSA 8**: 11 sales, newest 2026-10-10 at $200
+- **PSA 7**: 5 sales, newest 2026-04-03 at $45
+- **CGC 9**: 6 sales, newest 2026-10-07 at $88
+- **CGC 8.5**: 4 sales, newest 2026-06-20 at $55
+- **CGC 8**: 8 sales, newest 2026-11-22 at $66
+- **CGC 7**: 8 sales, newest 2026-07-12 at $20
+- **CGC 6.5**: 4 sales, newest 2026-07-12 at $18
+- **CGC 7.5**: 8 sales, newest 2026-09-05 at $52
+- **CGC Authentic**: 8 sales, newest 2026-08-23 at $12
 
 ## 2012 Pokémon Black & White Promo Kyurem Ex #BW37
 `kyurem-ex-promo-bw37` · checked 2026-12-20 · https://alt.xyz/itm/82b4a018-309b-46eb-8560-7cc96cf0231c/sold
@@ -80498,10 +80505,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 4**: 1 sale, newest 2026-12-06 at $26
 
 ## 2012 Pokémon Black and White Dark Explorers Tornadus Ex #90
-`tornadus-ex-dark-explorers-90` · checked 2026-12-20 · https://alt.xyz/itm/4839dff5-b630-4828-be38-7bf6e3457b29/sold
+`tornadus-ex-dark-explorers-90` · checked 2026-12-21 · https://alt.xyz/itm/4839dff5-b630-4828-be38-7bf6e3457b29/sold, https://alt.xyz/itm/cdcaef56-6e7f-4279-b084-75a12d661e7e/sold
 
-- **PSA 9**: 3 sales, newest 2026-10-13 at $200
-- **PSA 8**: 1 sale, newest 2026-11-28 at $55
+- **PSA 9**: 6 sales, newest 2026-10-13 at $200
+- **PSA 8**: 7 sales, newest 2026-11-28 at $55
+- **CGC 9**: 1 sale, newest 2025-07-27 at $16
+- **CGC 8.5**: 1 sale, newest 2026-05-31 at $8
+- **CGC 7.5**: 1 sale, newest 2024-11-24 at $8
+- **PSA Authentic**: 1 sale, newest 2025-11-03 at $60
 
 ## 2012 Pokémon Black and White Dragon Blade Japanese 1st Edition Rayquaza Ex #53
 `rayquaza-ex-japanese-dragon-blade-1st-edition-53` · checked 2026-12-21 · https://alt.xyz/itm/058ec227-83b7-4d47-bc7e-25dd16fb03d9/sold, https://alt.xyz/itm/5833bae6-f17c-4be5-ad1d-5796dcb606e1/sold
