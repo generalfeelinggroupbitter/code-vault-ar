@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 434507 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 434552 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -85629,11 +85629,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 2 sales, newest 2025-11-20 at $278
 
 ## 2013 Pokémon Black and White Megalo Cannon Japanese 1st Edition Iris #82
-`iris-japanese-megalo-cannon-1st-edition-82` · checked 2026-12-20 · https://alt.xyz/itm/17650291-4587-4dee-bcc9-4736e1cfac55/sold
+`iris-japanese-megalo-cannon-1st-edition-82` · checked 2026-12-21 · https://alt.xyz/itm/17650291-4587-4dee-bcc9-4736e1cfac55/sold, https://alt.xyz/itm/f86f0117-ff97-4520-a40a-82a760fd6c28/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-31 at $2,000
-- **PSA 9**: 1 sale, newest 2026-11-04 at $320
-- **PSA 7**: 2 sales, newest 2026-11-21 at $230
+- **PSA 10**: 13 sales, newest 2026-10-31 at $2,000
+- **PSA 9**: 7 sales, newest 2026-11-04 at $320
+- **PSA 8**: 2 sales, newest 2025-07-27 at $412
+- **PSA 7**: 6 sales, newest 2026-11-21 at $230
+- **PSA 6**: 1 sale, newest 2023-06-25 at $408
+- **PSA 1**: 2 sales, newest 2026-10-14 at $111
+- **CGC 10**: 1 sale, newest 2026-06-20 at $3,050
+- **CGC 9.5**: 1 sale, newest 2025-12-14 at $713
+- **BGS 9.5**: 2 sales, newest 2025-12-30 at $811
+- **BGS 9**: 1 sale, newest 2026-01-03 at $510
+- **CGC Authentic**: 1 sale, newest 2026-07-19 at $65
 
 ## 2013 Pokémon Black and White Megalo Cannon Japanese 1st Edition Jirachi Ex #51
 `jirachi-ex-japanese-megalo-cannon-1st-edition-51` · checked 2026-12-20 · https://alt.xyz/itm/03dc033b-e47e-47e1-bbe4-ba3e63e04461/sold
@@ -85666,10 +85674,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-11-02 at $100
 
 ## 2013 Pokémon Black and White Megalo Cannon Japanese Virizion #84
-`virizion-japanese-megalo-cannon-84` · checked 2026-12-20 · https://alt.xyz/itm/cb662e52-5fbf-4d03-8284-f27dc0f0e657/sold
+`virizion-japanese-megalo-cannon-84` · checked 2026-12-21 · https://alt.xyz/itm/cb662e52-5fbf-4d03-8284-f27dc0f0e657/sold, https://alt.xyz/itm/5f439137-3c0c-4566-814b-455b580f38b4/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-10 at $2,026
-- **PSA 8**: 2 sales, newest 2026-12-11 at $299
+- **PSA 10**: 8 sales, newest 2026-12-10 at $2,026
+- **PSA 9**: 5 sales, newest 2026-06-16 at $325
+- **PSA 8**: 3 sales, newest 2026-12-11 at $299
 
 ## 2013 Pokémon Black and White Plasma Blast Dialga Ex #65
 `dialga-ex-plasma-blast-65` · checked 2026-12-21 · https://alt.xyz/itm/e6764b1c-e29a-4836-9c04-b45bdfe10760/sold, https://alt.xyz/itm/4497c1ff-50f0-49ba-8884-b3181c392488/sold
