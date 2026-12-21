@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 426388 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 426454 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -79185,10 +79185,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 4**: 1 sale, newest 2022-11-21 at $7
 
 ## 2012 Pokémon Black & White Dark Explorers Professor Program Professor Juniper #98
-`professor-juniper-dark-explorers-98` · checked 2026-12-20 · https://alt.xyz/itm/bf5f3960-e2e0-4aec-a54a-e7d0cad07674/sold
+`professor-juniper-dark-explorers-98` · checked 2026-12-21 · https://alt.xyz/itm/bf5f3960-e2e0-4aec-a54a-e7d0cad07674/sold, https://alt.xyz/itm/3c7693d0-3a5a-4d00-8241-1cdd02dcb1f7/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-04 at $186
-- **CGC 10**: 1 sale, newest 2026-12-13 at $183
+- **PSA 9**: 3 sales, newest 2026-10-04 at $186
+- **PSA 7**: 2 sales, newest 2023-11-12 at $28
+- **PSA 6**: 1 sale, newest 2023-10-22 at $9
+- **CGC 10**: 2 sales, newest 2026-12-13 at $183
+- **CGC Pristine 10**: 1 sale, newest 2026-10-02 at $850
 
 ## 2012 Pokémon Black & White Dragon Vault Bagon #6
 `bagon-dragon-vault-holo-6` · checked 2026-12-20 · https://alt.xyz/itm/0514cd1d-30e7-4d53-b386-7bab3ba81c40/sold, https://alt.xyz/itm/debe4b43-9e4f-47b2-ab5d-1c916d384685/sold, https://alt.xyz/itm/4b9c77dd-4364-4b03-a35f-f965380c9ed5/sold
@@ -80812,13 +80815,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-10-25 at $86
 
 ## 2012 Pokémon Black and White Dragons Exalted Giratina Ex #92
-`giratina-ex-dragons-exalted-92` · checked 2026-12-20 · https://alt.xyz/itm/e4ccd333-056d-408b-8344-0e34361cd9be/sold
+`giratina-ex-dragons-exalted-92` · checked 2026-12-21 · https://alt.xyz/itm/e4ccd333-056d-408b-8344-0e34361cd9be/sold, https://alt.xyz/itm/8d78557e-91f6-477b-9f3c-f99b715545e2/sold
 
-- **PSA 8**: 2 sales, newest 2026-11-15 at $77
-- **PSA 7**: 4 sales, newest 2026-11-15 at $60
-- **PSA 6**: 1 sale, newest 2026-10-14 at $57
-- **PSA 1**: 1 sale, newest 2026-10-12 at $112
-- **CGC 8.5**: 2 sales, newest 2026-11-07 at $55
+- **PSA 10**: 3 sales, newest 2026-07-05 at $3,000
+- **PSA 9**: 14 sales, newest 2026-06-13 at $96
+- **PSA 8**: 16 sales, newest 2026-11-15 at $77
+- **PSA 7**: 14 sales, newest 2026-11-15 at $60
+- **PSA 6**: 5 sales, newest 2026-11-30 at $40
+- **PSA 1**: 2 sales, newest 2026-10-12 at $112
+- **CGC 10**: 1 sale, newest 2025-03-08 at $60
+- **CGC 9.5**: 1 sale, newest 2025-11-19 at $90
+- **CGC 9**: 5 sales, newest 2026-05-07 at $48
+- **CGC 8.5**: 5 sales, newest 2026-11-07 at $55
+- **CGC 8**: 2 sales, newest 2026-08-24 at $40
+- **CGC 7.5**: 1 sale, newest 2025-01-19 at $15
 
 ## 2012 Pokémon Black and White Dragons Exalted Ho-Oh Ex #22
 `ho-oh-ex-dragons-exalted-22` · checked 2026-12-21 · https://alt.xyz/itm/7c17b0af-38a0-48e2-b490-37c99ad74e60/sold, https://alt.xyz/itm/586b5dbd-08a6-4c6d-9b3f-a030ae2a5362/sold
