@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 447685 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 447757 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -90482,10 +90482,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-09-29 at $1,200
 
 ## 2014 Pokémon XY Black Star Promo Evo Box Empoleon Break #XY134
-`empoleon-break-star-promo-xy134` · checked 2026-12-20 · https://alt.xyz/itm/46ee2d95-9170-465c-9236-e6825aa8d8bd/sold
+`empoleon-break-star-promo-xy134` · checked 2026-12-21 · https://alt.xyz/itm/46ee2d95-9170-465c-9236-e6825aa8d8bd/sold, https://alt.xyz/itm/29a77ffb-e289-4d0c-9e46-27d496afdfd1/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-22 at $4,000
-- **PSA 1**: 1 sale, newest 2026-10-30 at $96
+- **CGC 10**: 1 sale, newest 2026-12-18 at $800
+- **CGC 9**: 1 sale, newest 2026-07-16 at $11
+- **CGC 8.5**: 3 sales, newest 2026-11-06 at $65
+- **CGC 8**: 1 sale, newest 2026-08-03 at $6
 
 ## 2014 Pokémon XY Black Star Promo Ex Box Charizard Ex #XY17
 `charizard-ex-star-box-promo-xy17` · checked 2026-12-20 · https://alt.xyz/itm/203d3e06-3dfe-483a-b8dd-2d1244d304c4/sold
@@ -91244,14 +91246,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 7.5**: 1 sale, newest 2022-02-27 at $30
 
 ## 2014 Pokémon XY Furious Fists M Heracross Ex #112
-`m-heracross-ex-furious-fists-112` · checked 2026-12-20 · https://alt.xyz/itm/f2a48416-7fdb-4887-a985-44787c5ee704/sold
+`m-heracross-ex-furious-fists-112` · checked 2026-12-21 · https://alt.xyz/itm/f2a48416-7fdb-4887-a985-44787c5ee704/sold, https://alt.xyz/itm/1191c566-f85a-488f-9ad4-66653446c944/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-03 at $2,201
-- **PSA 9**: 5 sales, newest 2026-11-19 at $262
-- **PSA 8**: 3 sales, newest 2026-11-22 at $110
-- **PSA 7**: 1 sale, newest 2026-10-27 at $75
+- **PSA 10**: 15 sales, newest 2026-12-03 at $2,201
+- **PSA 9**: 16 sales, newest 2026-11-19 at $262
+- **PSA 8**: 15 sales, newest 2026-11-22 at $110
+- **PSA 7**: 5 sales, newest 2026-10-27 at $75
+- **PSA 6**: 6 sales, newest 2026-03-29 at $21
+- **PSA 5**: 2 sales, newest 2025-11-24 at $24
+- **PSA 2**: 1 sale, newest 2026-09-05 at $23
 - **PSA 1**: 1 sale, newest 2026-10-27 at $53
-- **CGC 9**: 2 sales, newest 2026-10-08 at $100
+- **CGC 9.5**: 1 sale, newest 2024-09-10 at $55
+- **CGC 9**: 5 sales, newest 2026-10-08 at $100
+- **CGC 8.5**: 13 sales, newest 2026-10-06 at $50
+- **BGS 9**: 1 sale, newest 2026-06-27 at $63
+- **CGC Authentic**: 1 sale, newest 2025-12-14 at $38
+- **PSA 8.5**: 1 sale, newest 2025-04-13 at $44
 
 ## 2014 Pokémon XY Furious Fists M Heracross Ex #5
 `m-heracross-ex-furious-fists-5` · checked 2026-12-20 · https://alt.xyz/itm/3f184cd1-7a29-4c9b-bce1-43fb218437e9/sold
