@@ -11557,3 +11557,5 @@ serperior-japanese-shiny-collection-1st-edition-holo-3 | ONEREAD-DONE | 2026-12-
 teddiursa-japanese-shiny-collection-15 | ONEREAD-DONE | 2026-12-21 | replaced 4 sales (last 12 months + Alt's span per grade) with 72 from Alt; pop 15 grades
 kirlia-japanese-shiny-collection-9 | ONEREAD-DONE | 2026-12-21 | replaced 6 sales (last 12 months + Alt's span per grade) with 74 from Alt; pop 15 grades
 reuniclus-japanese-megalo-cannon-1st-edition-36 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 11 from Alt; pop 5 grades
+articuno-japanese-ex-battle-boost-1st-edition-24 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 18 from Alt; pop 3 grades
+pokemon-enterprise-japanese-ex-battle-boost-1st-edition-98 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 37 from Alt; pop 11 grades

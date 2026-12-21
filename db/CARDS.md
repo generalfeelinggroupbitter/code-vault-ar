@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 440936 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 440986 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -88233,9 +88233,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 3 sales, newest 2026-11-01 at $51
 
 ## 2013 Pokémon Japanese Black & White Ex Battle Boost 1st Edition Articuno #24
-`articuno-japanese-ex-battle-boost-1st-edition-24` · checked 2026-12-20 · https://alt.xyz/itm/8ea32cd8-3029-418e-a9ef-bddc635bf34b/sold
+`articuno-japanese-ex-battle-boost-1st-edition-24` · checked 2026-12-21 · https://alt.xyz/itm/8ea32cd8-3029-418e-a9ef-bddc635bf34b/sold, https://alt.xyz/itm/a3ab790d-9615-43c4-85ae-798de7b3630f/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-10 at $195
+- **PSA 10**: 13 sales, newest 2026-10-10 at $195
+- **PSA 9**: 5 sales, newest 2026-11-01 at $40
 
 ## 2013 Pokémon Japanese Black & White Ex Battle Boost 1st Edition Charmander-Foil #9
 `charmander-foil-japanese-ex-battle-boost-1st-edition-9` · checked 2026-12-21 · https://alt.xyz/itm/fc9b77bd-28c6-4697-a565-09ad1812dc97/sold, https://alt.xyz/itm/0bde4871-48d6-4e6a-bd3a-d9860f10d32c/sold
@@ -88273,9 +88274,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 4**: 1 sale, newest 2026-08-02 at $19
 
 ## 2013 Pokémon Japanese Black & White Ex Battle Boost 1st Edition Pokémon Enterprise #98
-`pokemon-enterprise-japanese-ex-battle-boost-1st-edition-98` · checked 2026-12-20 · https://alt.xyz/itm/6f4b9ea9-bd5f-44d7-ba35-64845e71860a/sold
+`pokemon-enterprise-japanese-ex-battle-boost-1st-edition-98` · checked 2026-12-21 · https://alt.xyz/itm/6f4b9ea9-bd5f-44d7-ba35-64845e71860a/sold, https://alt.xyz/itm/1e76fcfe-314d-4e3a-854a-d9cae0110b74/sold
 
-- **PSA 9**: 2 sales, newest 2026-10-18 at $138
+- **PSA 10**: 15 sales, newest 2026-08-20 at $380
+- **PSA 9**: 16 sales, newest 2026-10-18 at $138
+- **PSA 8**: 3 sales, newest 2025-04-23 at $38
+- **PSA 7**: 2 sales, newest 2022-11-19 at $13
 - **PSA 6**: 1 sale, newest 2026-12-12 at $51
 
 ## 2013 Pokémon Japanese Black & White Ex Battle Boost 1st Edition Pokémon Enterprise #99
