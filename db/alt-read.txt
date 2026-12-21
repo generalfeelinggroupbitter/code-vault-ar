@@ -11848,3 +11848,5 @@ gym-medal-japanese-promo-xyp | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (las
 m-lucario-ex-japanese-3-rising-fist-53 | ONEREAD-DONE | 2026-12-22 | replaced 4 sales (last 12 months + Alt's span per grade) with 11 from Alt; pop 8 grades
 pokemon-fan-club-japanese-wild-blaze-1st-edition-87 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 32 from Alt; pop 9 grades
 champions-festival-promo-xy27 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 12 from Alt; pop 5 grades
+toxicroak-ex-japanese-wild-blaze-1st-edition-83 | ONEREAD-DONE | 2026-12-22 | replaced 5 sales (last 12 months + Alt's span per grade) with 41 from Alt; pop 15 grades
+goomy-japanese-promo-26 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 4 from Alt; pop 4 grades

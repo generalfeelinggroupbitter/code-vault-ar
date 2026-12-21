@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 453844 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 453882 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -89985,9 +89985,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-19 at $53
 
 ## 2014 Pokémon Japanese XY Promo Pokémon Card Gym Pack Goomy #26
-`goomy-japanese-promo-26` · checked 2026-12-20 · https://alt.xyz/itm/020a7343-1672-4c4d-be19-a716e5ce4364/sold
+`goomy-japanese-promo-26` · checked 2026-12-22 · https://alt.xyz/itm/020a7343-1672-4c4d-be19-a716e5ce4364/sold, https://alt.xyz/itm/09467c58-0cca-4433-bc5a-068dfea2aeeb/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-29 at $315
+- **PSA 10**: 3 sales, newest 2026-10-29 at $315
+- **PSA 9**: 1 sale, newest 2026-08-28 at $55
 
 ## 2014 Pokémon Japanese XY Promo Pokémon Card Gym Spheal #40
 `spheal-japanese-promo-40` · checked 2026-12-20 · https://alt.xyz/itm/77d61a3e-9f7d-4d15-9878-68400b341326/sold
@@ -90083,10 +90084,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2026-06-03 at $10
 
 ## 2014 Pokémon Japanese XY Wild Blaze 1st Edition Toxicroak Ex #83
-`toxicroak-ex-japanese-wild-blaze-1st-edition-83` · checked 2026-12-20 · https://alt.xyz/itm/1b7aeebb-2ed9-4539-9612-1019bde06026/sold
+`toxicroak-ex-japanese-wild-blaze-1st-edition-83` · checked 2026-12-22 · https://alt.xyz/itm/1b7aeebb-2ed9-4539-9612-1019bde06026/sold, https://alt.xyz/itm/f9d07de0-6b97-4c21-8c74-cd2082afef20/sold
 
-- **PSA 10**: 4 sales, newest 2026-10-18 at $325
-- **PSA 9**: 1 sale, newest 2026-09-27 at $54
+- **PSA 10**: 14 sales, newest 2026-10-18 at $325
+- **PSA 9**: 16 sales, newest 2026-09-27 at $54
+- **PSA 8**: 2 sales, newest 2026-09-16 at $50
+- **PSA 7**: 1 sale, newest 2024-05-05 at $22
+- **PSA 6**: 1 sale, newest 2026-08-19 at $35
+- **PSA 3**: 1 sale, newest 2025-02-15 at $20
+- **CGC 10**: 1 sale, newest 2025-06-08 at $52
+- **CGC 9**: 1 sale, newest 2025-12-24 at $25
+- **CGC 8.5**: 2 sales, newest 2026-03-08 at $38
+- **CGC 8**: 1 sale, newest 2026-09-13 at $14
+- **CGC Authentic**: 1 sale, newest 2026-06-28 at $17
 
 ## 2014 Pokémon Korean Bw Promo Eevee 2080 Toothbrush Set Leafeon #65
 `leafeon-korean-promo-65` · checked 2026-12-22 · https://alt.xyz/itm/3296deca-0a36-42f8-bb48-10d1b2ada99a/sold, https://alt.xyz/itm/b3dade2f-b29f-42d5-a142-545ff969d51a/sold
