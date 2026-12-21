@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 436798 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 436904 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -84100,10 +84100,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1**: 1 sale, newest 2026-04-04 at $100
 
 ## 2013 Black & White Promos Japanese Premium Holo Card Special Pack Black Kyurem Promo Black Kyurem #216
-`black-kyurem-japanese-promo-holo-216` · checked 2026-12-20 · https://alt.xyz/itm/dcbe7f97-89f6-486c-9b0f-1053d02c6880/sold
+`black-kyurem-japanese-promo-holo-216` · checked 2026-12-21 · https://alt.xyz/itm/dcbe7f97-89f6-486c-9b0f-1053d02c6880/sold, https://alt.xyz/itm/d31e01f1-89a4-4488-8355-3cb475128657/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-03 at $794
-- **PSA 7**: 1 sale, newest 2026-10-31 at $180
+- **PSA 10**: 16 sales, newest 2026-10-03 at $794
+- **PSA 9**: 8 sales, newest 2026-08-30 at $300
+- **PSA 8**: 1 sale, newest 2026-04-28 at $65
+- **PSA 7**: 2 sales, newest 2026-10-31 at $180
+- **CGC 9.5**: 1 sale, newest 2026-06-14 at $49
+- **CGC 9**: 2 sales, newest 2025-09-17 at $23
+- **CGC 5.5**: 1 sale, newest 2024-09-18 at $4
+- **CGC Authentic**: 1 sale, newest 2026-11-01 at $28
 
 ## 2013 Black & White Promos Japanese Premium Holo Card Special Pack White Kyurem Promo White Kyurem #217
 `white-kyurem-japanese-promo-holo-217` · checked 2026-12-20 · https://alt.xyz/itm/df8c3815-8716-4321-b24a-b5bc461e5a1b/sold
@@ -86928,12 +86934,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2024-04-07 at $276
 
 ## 2013 Pokémon Black and White Shiny Collection Japanese 1st Edition Holo Eevee #14
-`eevee-japanese-shiny-collection-1st-edition-holo-14` · checked 2026-12-20 · https://alt.xyz/itm/66430ec4-c0b0-4bb8-9238-04c1c59e02d0/sold
+`eevee-japanese-shiny-collection-1st-edition-holo-14` · checked 2026-12-21 · https://alt.xyz/itm/66430ec4-c0b0-4bb8-9238-04c1c59e02d0/sold, https://alt.xyz/itm/42e8de83-55f6-4043-8cc1-2ed079614978/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-15 at $387
-- **PSA 9**: 6 sales, newest 2026-12-15 at $73
-- **PSA 8**: 4 sales, newest 2026-11-28 at $114
-- **CGC 8.5**: 2 sales, newest 2026-11-11 at $52
+- **PSA 10**: 15 sales, newest 2026-12-15 at $387
+- **PSA 9**: 15 sales, newest 2026-12-15 at $73
+- **PSA 8**: 16 sales, newest 2026-11-28 at $114
+- **PSA 7**: 8 sales, newest 2026-08-02 at $38
+- **PSA 6**: 2 sales, newest 2025-10-07 at $15
+- **PSA 5**: 1 sale, newest 2023-05-07 at $14
+- **CGC 10**: 9 sales, newest 2026-08-15 at $350
+- **CGC 9.5**: 5 sales, newest 2026-02-15 at $48
+- **CGC 9**: 7 sales, newest 2026-05-21 at $75
+- **CGC 8.5**: 4 sales, newest 2026-11-11 at $52
+- **CGC 8**: 3 sales, newest 2025-03-30 at $13
+- **CGC 7**: 1 sale, newest 2026-09-20 at $16
+- **BGS 9.5**: 1 sale, newest 2026-06-07 at $183
+- **CGC 5.5**: 2 sales, newest 2026-06-05 at $33
+- **CGC 6.5**: 2 sales, newest 2026-11-11 at $24
+- **CGC Pristine 10**: 13 sales, newest 2026-11-06 at $550
 
 ## 2013 Pokémon Black and White Shiny Collection Japanese 1st Edition Holo Pikachu #007
 `pikachu-japanese-shiny-collection-1st-edition-holo-7` · checked 2026-12-21 · https://alt.xyz/itm/7adf1c5b-ae1c-4eb2-9344-a95e9df50b5a/sold, https://alt.xyz/itm/aea1694d-729b-42e2-b3df-fb520ef70920/sold
