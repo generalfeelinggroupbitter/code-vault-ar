@@ -11650,3 +11650,5 @@ no-1-trainer-world-championships | ONEREAD-DONE | 2026-12-21 | replaced 2 sales 
 rayquaza-steam-siege-three-pack-blister-promo-xy141 | ONEREAD-DONE | 2026-12-21 | replaced 50 sales (last 12 months + Alt's span per grade) with 115 from Alt; pop 36 grades
 venusaur-ex-141 | ONEREAD-DONE | 2026-12-21 | replaced 57 sales (last 12 months + Alt's span per grade) with 142 from Alt; pop 31 grades
 gengar-ex-phantom-forces-114 | ONEREAD-DONE | 2026-12-21 | replaced 175 sales (last 12 months + Alt's span per grade) with 315 from Alt; pop 48 grades
+dialga-ex-phantom-forces-holo-122 | ONEREAD-DONE | 2026-12-21 | replaced 111 sales (last 12 months + Alt's span per grade) with 261 from Alt; pop 43 grades
+blastoise-ex-142 | ONEREAD-DONE | 2026-12-21 | replaced 65 sales (last 12 months + Alt's span per grade) with 165 from Alt; pop 35 grades

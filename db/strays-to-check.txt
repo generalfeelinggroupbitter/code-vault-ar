@@ -2390,3 +2390,5 @@ gengar-ex-phantom-forces-114 | CGC 6 | $78 | 2024-01-16 | Alt-reported eBay (auc
 gengar-ex-phantom-forces-114 | BGS 8 | $130 | 2023-12-23 | Alt-reported eBay (best offer) | grade median $707 | OPEN
 gengar-ex-phantom-forces-114 | BGS 9 | $188 | 2023-10-13 | Alt-reported eBay (best offer) | grade median $1,830 | OPEN
 gengar-ex-phantom-forces-114 | BGS 9 | $170 | 2023-08-14 | Alt-reported eBay (best offer) | grade median $1,830 | OPEN
+dialga-ex-phantom-forces-holo-122 | BGS 9 | $315 | 2024-02-07 | Alt-reported eBay (auction) | grade median $1,300 | OPEN
+dialga-ex-phantom-forces-holo-122 | CGC 6 | $70 | 2024-02-03 | Alt-reported eBay (auction) | grade median $550 | OPEN

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 444096 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 444346 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -90660,25 +90660,37 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8**: 1 sale, newest 2026-10-09 at $300
 
 ## 2014 Pokémon XY Blastoise Ex #142
-`blastoise-ex-142` · checked 2026-12-20 · https://alt.xyz/itm/2dd10cb4-17f9-4187-9c84-51b2adb038f7/sold, https://alt.xyz/itm/123c5711-5a86-4bc4-9bac-8f19ae1968df/sold
+`blastoise-ex-142` · checked 2026-12-21 · https://alt.xyz/itm/2dd10cb4-17f9-4187-9c84-51b2adb038f7/sold, https://alt.xyz/itm/123c5711-5a86-4bc4-9bac-8f19ae1968df/sold, https://alt.xyz/itm/aab9363f-ae2c-47f3-96e0-6972e6febc49/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-22 at $78,000
-- **PSA 9**: 8 sales, newest 2026-12-13 at $1,050
-- **PSA 8**: 14 sales, newest 2026-12-13 at $325
-- **PSA 7**: 15 sales, newest 2026-12-04 at $190
-- **PSA 6**: 9 sales, newest 2026-12-15 at $141
-- **PSA 5**: 2 sales, newest 2026-12-08 at $130
-- **PSA 4**: 1 sale, newest 2026-12-11 at $71
-- **PSA 2**: 1 sale, newest 2026-10-11 at $86
-- **PSA 1**: 5 sales, newest 2026-11-29 at $66
-- **CGC 10**: 1 sale, newest 2026-10-10 at $5,000
-- **CGC 8.5**: 1 sale, newest 2026-10-25 at $240
-- **CGC 8**: 1 sale, newest 2026-10-18 at $198
-- **CGC 7**: 1 sale, newest 2026-10-04 at $138
-- **BGS 8**: 1 sale, newest 2026-12-12 at $154
-- **BGS 7.5**: 1 sale, newest 2026-12-14 at $350
+- **PSA 10**: 7 sales, newest 2026-10-22 at $78,000
+- **PSA 9**: 16 sales, newest 2026-12-13 at $1,050
+- **PSA 8**: 13 sales, newest 2026-12-13 at $325
+- **PSA 7**: 16 sales, newest 2026-12-04 at $190
+- **PSA 6**: 15 sales, newest 2026-12-15 at $141
+- **PSA 5**: 13 sales, newest 2026-12-08 at $130
+- **PSA 4**: 3 sales, newest 2026-12-11 at $71
+- **PSA 3**: 4 sales, newest 2026-12-01 at $26
+- **PSA 2**: 2 sales, newest 2026-10-11 at $86
+- **PSA 1**: 12 sales, newest 2026-11-29 at $66
+- **CGC 10**: 2 sales, newest 2026-10-10 at $5,000
+- **CGC 9**: 2 sales, newest 2026-06-05 at $449
+- **CGC 8.5**: 10 sales, newest 2026-10-25 at $240
+- **CGC 8**: 13 sales, newest 2026-10-18 at $198
+- **CGC 7**: 4 sales, newest 2026-10-04 at $138
+- **BGS 9.5**: 2 sales, newest 2026-09-09 at $4,272
+- **BGS 9**: 2 sales, newest 2023-04-26 at $55
+- **BGS 8.5**: 6 sales, newest 2026-08-21 at $238
+- **BGS 8**: 2 sales, newest 2026-12-12 at $154
+- **BGS 7**: 2 sales, newest 2025-05-25 at $50
+- **CGC 3**: 1 sale, newest 2025-08-25 at $38
+- **CGC 4**: 1 sale, newest 2024-01-06 at $40
 - **CGC 5**: 1 sale, newest 2026-10-18 at $56
+- **CGC 6.5**: 2 sales, newest 2024-11-30 at $26
+- **CGC 7.5**: 4 sales, newest 2026-09-20 at $138
+- **CGC Authentic**: 3 sales, newest 2026-11-15 at $113
 - **PSA 1.5**: 1 sale, newest 2026-10-06 at $175
+- **PSA 8.5**: 4 sales, newest 2025-03-14 at $84
+- **SGC 8**: 1 sale, newest 2023-07-14 at $51
 - **SGC 9**: 1 sale, newest 2026-10-06 at $152
 
 ## 2014 Pokémon XY Blastoise Ex #29
@@ -91251,30 +91263,42 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 5**: 1 sale, newest 2026-11-27 at $50
 
 ## 2014 Pokémon XY Phantom Forces Holo Dialga Ex #122
-`dialga-ex-phantom-forces-holo-122` · checked 2026-12-20 · https://alt.xyz/itm/69a89234-3431-4a80-97c4-571b311944a6/sold
+`dialga-ex-phantom-forces-holo-122` · checked 2026-12-21 · https://alt.xyz/itm/69a89234-3431-4a80-97c4-571b311944a6/sold, https://alt.xyz/itm/81e005a2-6ed7-4d6c-98ca-e8887fbe10d9/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-19 at $81,000
+- **PSA 10**: 14 sales, newest 2026-11-19 at $81,000
 - **PSA 9**: 16 sales, newest 2026-12-14 at $2,475
-- **PSA 8**: 9 sales, newest 2026-11-26 at $1,272
-- **PSA 7**: 15 sales, newest 2026-12-19 at $908
-- **PSA 6**: 15 sales, newest 2026-12-06 at $666
-- **PSA 5**: 9 sales, newest 2026-12-14 at $500
-- **PSA 4**: 2 sales, newest 2026-11-29 at $375
-- **PSA 3**: 5 sales, newest 2026-12-14 at $331
-- **PSA 2**: 2 sales, newest 2026-11-01 at $467
-- **PSA 1**: 6 sales, newest 2026-11-20 at $242
+- **PSA 8**: 16 sales, newest 2026-12-20 at $1,425
+- **PSA 7**: 13 sales, newest 2026-12-19 at $908
+- **PSA 6**: 14 sales, newest 2026-12-06 at $666
+- **PSA 5**: 14 sales, newest 2026-12-14 at $530
+- **PSA 4**: 14 sales, newest 2026-11-29 at $375
+- **PSA 3**: 16 sales, newest 2026-12-14 at $331
+- **PSA 2**: 7 sales, newest 2026-12-02 at $382
+- **PSA 1**: 16 sales, newest 2026-11-20 at $242
 - **CGC 10**: 1 sale, newest 2026-11-22 at $6,300
-- **CGC 8.5**: 6 sales, newest 2026-12-17 at $775
-- **CGC 8**: 3 sales, newest 2026-11-25 at $688
-- **CGC 7**: 1 sale, newest 2026-11-08 at $495
-- **BGS 9**: 2 sales, newest 2026-11-08 at $1,923
-- **BGS 8.5**: 5 sales, newest 2026-11-24 at $1,250
-- **BGS 8**: 2 sales, newest 2026-11-11 at $660
-- **CGC 3.5**: 1 sale, newest 2026-10-10 at $256
-- **CGC 5**: 1 sale, newest 2026-11-20 at $351
-- **CGC 6**: 3 sales, newest 2026-12-17 at $456
-- **CGC 7.5**: 2 sales, newest 2026-10-17 at $750
-- **PSA 8.5**: 1 sale, newest 2026-10-28 at $2,119
+- **CGC 9**: 4 sales, newest 2026-08-11 at $800
+- **CGC 8.5**: 16 sales, newest 2026-12-17 at $775
+- **CGC 8**: 15 sales, newest 2026-11-25 at $688
+- **CGC 7**: 6 sales, newest 2026-11-08 at $495
+- **BGS 9**: 11 sales, newest 2026-11-08 at $1,923
+- **BGS 8.5**: 15 sales, newest 2026-11-24 at $1,250
+- **BGS 8**: 10 sales, newest 2026-12-20 at $650
+- **BGS 7**: 1 sale, newest 2022-05-27 at $89
+- **BGS 7.5**: 2 sales, newest 2026-01-27 at $594
+- **CGC 1**: 2 sales, newest 2026-08-16 at $180
+- **CGC 3.5**: 2 sales, newest 2026-10-10 at $256
+- **CGC 4**: 2 sales, newest 2026-09-11 at $430
+- **CGC 4.5**: 1 sale, newest 2025-01-29 at $100
+- **CGC 5**: 2 sales, newest 2026-11-20 at $351
+- **CGC 6**: 4 sales, newest 2026-10-14 at $550
+- **CGC 6.5**: 2 sales, newest 2026-03-04 at $499
+- **CGC 7.5**: 14 sales, newest 2026-10-17 at $750
+- **CGC Authentic**: 2 sales, newest 2026-11-15 at $537
+- **PSA 8.5**: 3 sales, newest 2026-10-28 at $2,119
+- **SGC 7**: 2 sales, newest 2026-06-25 at $550
+- **SGC 8**: 2 sales, newest 2024-11-27 at $285
+- **SGC 8.5**: 1 sale, newest 2025-11-10 at $700
+- **SGC 9**: 1 sale, newest 2022-03-27 at $120
 
 ## 2014 Pokémon XY Phantom Forces Holo Dialga Ex #62
 `dialga-ex-phantom-forces-holo-62` · checked 2026-12-20 · https://alt.xyz/itm/58489725-f0b8-4d3f-a662-50252963ac66/sold
