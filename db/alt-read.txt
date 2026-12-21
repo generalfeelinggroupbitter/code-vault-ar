@@ -11680,3 +11680,5 @@ m-gengar-ex-phantom-forces-35 | ONEREAD-DONE | 2026-12-21 | replaced 87 sales (l
 blaziken-furious-fists-holo-14 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 44 from Alt; pop 18 grades
 weezing-star-evolutions-promo-holo-xy163 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 31 from Alt; pop 20 grades
 warm-pikachu-japanese-promo-95 | ONEREAD-DONE | 2026-12-21 | replaced 13 sales (last 12 months + Alt's span per grade) with 97 from Alt; pop 30 grades
+pikachu-japanese-battle-festa-promo-90 | ONEREAD-DONE | 2026-12-21 | replaced 39 sales (last 12 months + Alt's span per grade) with 123 from Alt; pop 35 grades
+gengar-ex-japanese-phantom-gate-1st-edition-90 | ONEREAD-DONE | 2026-12-21 | replaced 39 sales (last 12 months + Alt's span per grade) with 79 from Alt; pop 33 grades

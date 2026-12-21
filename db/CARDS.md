@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 446393 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 446517 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -90431,18 +90431,33 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-10-01 at $100
 
 ## 2014 Pokémon XY Battle Festa Promo Japanese Pikachu #090
-`pikachu-japanese-battle-festa-promo-90` · checked 2026-12-20 · https://alt.xyz/itm/5cf737a5-5429-45f4-8701-c93a02d2f2b4/sold
+`pikachu-japanese-battle-festa-promo-90` · checked 2026-12-21 · https://alt.xyz/itm/5cf737a5-5429-45f4-8701-c93a02d2f2b4/sold, https://alt.xyz/itm/aa7214d9-243a-4d9c-adc3-fdca331b68bf/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-15 at $7,000
-- **PSA 9**: 7 sales, newest 2026-12-19 at $2,600
-- **PSA 8**: 7 sales, newest 2026-12-17 at $1,577
-- **PSA 7**: 1 sale, newest 2026-11-09 at $1,725
-- **PSA 6**: 1 sale, newest 2026-09-27 at $1,350
-- **PSA 1**: 3 sales, newest 2026-11-01 at $1,200
-- **CGC 10**: 1 sale, newest 2026-10-11 at $3,669
-- **CGC 9**: 1 sale, newest 2026-09-27 at $2,973
-- **BGS 10**: 1 sale, newest 2026-09-30 at $9,345
+- **PSA 9**: 16 sales, newest 2026-12-19 at $2,600
+- **PSA 8**: 16 sales, newest 2026-12-17 at $1,577
+- **PSA 7**: 14 sales, newest 2026-11-09 at $1,725
+- **PSA 6**: 6 sales, newest 2026-09-27 at $1,350
+- **PSA 5**: 4 sales, newest 2026-08-24 at $1,525
+- **PSA 3**: 4 sales, newest 2025-10-05 at $456
+- **PSA 2**: 1 sale, newest 2025-03-29 at $370
+- **PSA 1**: 6 sales, newest 2026-11-01 at $1,200
+- **CGC 10**: 6 sales, newest 2026-10-11 at $3,669
+- **CGC 9.5**: 1 sale, newest 2025-08-26 at $1,900
+- **CGC 9**: 3 sales, newest 2026-09-27 at $2,973
+- **CGC 8**: 3 sales, newest 2026-02-01 at $1,725
+- **CGC 7**: 1 sale, newest 2026-06-11 at $1,625
+- **BGS 10**: 4 sales, newest 2026-09-30 at $9,345
+- **BGS 9.5**: 4 sales, newest 2023-01-18 at $430
+- **CGC 5**: 1 sale, newest 2025-12-01 at $631
 - **CGC 6**: 1 sale, newest 2026-11-11 at $1,206
+- **CGC 6.5**: 1 sale, newest 2023-08-04 at $270
+- **CGC Authentic**: 1 sale, newest 2025-09-14 at $1,170
+- **CGC Pristine 10**: 4 sales, newest 2025-11-04 at $3,230
+- **PSA 8.5**: 2 sales, newest 2025-12-23 at $1,400
+- **PSA Authentic**: 6 sales, newest 2026-11-29 at $1,980
+- **SGC 9**: 1 sale, newest 2025-11-06 at $786
+- **SGC 9.5**: 1 sale, newest 2023-09-13 at $550
 
 ## 2014 Pokémon XY Black Star Promo Charizard Ex #XY29
 `charizard-ex-star-promo-xy29` · checked 2026-12-20 · https://alt.xyz/itm/883ace72-85ef-46c7-87b0-23dbef80cbb8/sold
@@ -91659,16 +91674,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 1 sale, newest 2026-11-29 at $60
 
 ## 2014 Pokémon XY Phantom Gate Japanese 1st Edition Gengar Ex #090
-`gengar-ex-japanese-phantom-gate-1st-edition-90` · checked 2026-12-20 · https://alt.xyz/itm/068d4726-594b-4b61-a305-638cfda914cf/sold
+`gengar-ex-japanese-phantom-gate-1st-edition-90` · checked 2026-12-21 · https://alt.xyz/itm/068d4726-594b-4b61-a305-638cfda914cf/sold, https://alt.xyz/itm/5afd15ed-b4c8-4549-bcf8-312686d3321b/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-17 at $6,100
-- **PSA 9**: 11 sales, newest 2026-12-16 at $1,400
-- **PSA 8**: 7 sales, newest 2026-12-18 at $1,080
-- **PSA 7**: 1 sale, newest 2026-12-18 at $560
-- **PSA 6**: 1 sale, newest 2026-12-12 at $455
-- **PSA 5**: 1 sale, newest 2026-12-06 at $417
-- **PSA 4**: 1 sale, newest 2026-11-11 at $417
-- **PSA 1**: 1 sale, newest 2026-10-22 at $336
+- **PSA 10**: 13 sales, newest 2026-12-17 at $6,100
+- **PSA 9**: 16 sales, newest 2026-12-16 at $1,400
+- **PSA 8**: 16 sales, newest 2026-12-18 at $1,080
+- **PSA 7**: 3 sales, newest 2026-12-18 at $560
+- **PSA 6**: 8 sales, newest 2026-12-12 at $455
+- **PSA 5**: 2 sales, newest 2026-12-06 at $417
+- **PSA 4**: 3 sales, newest 2026-11-11 at $417
+- **PSA 3**: 3 sales, newest 2024-02-12 at $65
+- **PSA 2**: 2 sales, newest 2025-12-25 at $235
+- **PSA 1**: 3 sales, newest 2026-10-22 at $336
+- **CGC 10**: 1 sale, newest 2025-06-28 at $1,238
+- **CGC 9.5**: 2 sales, newest 2026-01-19 at $1,200
+- **CGC 9**: 1 sale, newest 2026-03-08 at $1,110
+- **BGS 9.5**: 3 sales, newest 2026-06-24 at $3,644
+- **BGS 9**: 1 sale, newest 2024-04-09 at $449
+- **BGS 6.5**: 1 sale, newest 2025-01-01 at $170
+- **CGC 6.5**: 1 sale, newest 2025-01-10 at $270
 
 ## 2014 Pokémon XY Phantom Gate Japanese 1st Edition M Gengar Ex #97
 `m-gengar-ex-japanese-phantom-gate-1st-edition-97` · checked 2026-12-20 · https://alt.xyz/itm/e882fe66-d533-43fc-9ec0-9c256ce25cd0/sold
