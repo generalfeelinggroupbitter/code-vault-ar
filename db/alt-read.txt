@@ -12021,3 +12021,5 @@ pretend-magikarp-pikachu-japanese-promo-holo-150 | ONEREAD-DONE | 2026-12-22 | r
 camerupt-ex-primal-clash-146 | ONEREAD-DONE | 2026-12-22 | replaced 8 sales (last 12 months + Alt's span per grade) with 71 from Alt; pop 25 grades
 ampharos-ex-ancient-origins-87 | ONEREAD-DONE | 2026-12-22 | replaced 42 sales (last 12 months + Alt's span per grade) with 89 from Alt; pop 29 grades
 gengar-breakthrough-holo-60 | ONEREAD-DONE | 2026-12-22 | replaced 75 sales (last 12 months + Alt's span per grade) with 160 from Alt; pop 34 grades
+m-latios-ex-roaring-skies-102 | ONEREAD-DONE | 2026-12-22 | replaced 53 sales (last 12 months + Alt's span per grade) with 133 from Alt; pop 36 grades
+pikachu-ex-star-promo-xy84 | ONEREAD-DONE | 2026-12-22 | replaced 50 sales (last 12 months + Alt's span per grade) with 110 from Alt; pop 22 grades
