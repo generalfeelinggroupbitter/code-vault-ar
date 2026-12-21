@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 431654 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 431779 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -85286,12 +85286,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 8**: 1 sale, newest 2025-10-20 at $320
 
 ## 2013 Pokémon Black and White Legendary Treasures Reshiram #28
-`reshiram-legendary-treasures-28` · checked 2026-12-20 · https://alt.xyz/itm/c7145944-ed7e-425d-87b6-0afa4162eb86/sold
+`reshiram-legendary-treasures-28` · checked 2026-12-21 · https://alt.xyz/itm/c7145944-ed7e-425d-87b6-0afa4162eb86/sold, https://alt.xyz/itm/d45d1d54-9981-43b8-b11e-99954503c3da/sold
 
-- **PSA 10**: 1 sale, newest 2026-09-28 at $10,000
-- **PSA 8**: 4 sales, newest 2026-12-16 at $154
-- **PSA 7**: 5 sales, newest 2026-11-16 at $125
-- **PSA 5**: 1 sale, newest 2026-10-27 at $65
+- **PSA 10**: 10 sales, newest 2026-09-28 at $10,000
+- **PSA 9**: 13 sales, newest 2026-09-09 at $285
+- **PSA 8**: 15 sales, newest 2026-12-16 at $154
+- **PSA 7**: 16 sales, newest 2026-11-16 at $125
+- **PSA 6**: 4 sales, newest 2026-03-21 at $14
+- **PSA 5**: 3 sales, newest 2026-10-27 at $65
+- **PSA 3**: 1 sale, newest 2025-11-27 at $17
+- **PSA 1**: 2 sales, newest 2026-07-18 at $70
+- **CGC 10**: 2 sales, newest 2025-08-31 at $77
+- **CGC 9**: 4 sales, newest 2026-04-28 at $55
+- **CGC 8.5**: 6 sales, newest 2026-10-19 at $35
+- **CGC 8**: 1 sale, newest 2026-10-18 at $36
+- **CGC 7**: 1 sale, newest 2025-12-30 at $18
+- **BGS 9.5**: 1 sale, newest 2024-11-13 at $88
+- **BGS 9**: 1 sale, newest 2026-01-13 at $27
+- **BGS 7.5**: 2 sales, newest 2026-02-04 at $23
+- **CGC 7.5**: 3 sales, newest 2026-09-06 at $12
+- **CGC Authentic**: 3 sales, newest 2026-11-23 at $10
+- **SGC 10**: 1 sale, newest 2026-04-19 at $80
+- **SGC 6**: 1 sale, newest 2024-01-02 at $7
 
 ## 2013 Pokémon Black and White Legendary Treasures Reshiram Ex #29
 `reshiram-ex-legendary-treasures-29` · checked 2026-12-20 · https://alt.xyz/itm/d056aec2-5539-456d-9a4e-b5ead8bea50f/sold
@@ -87316,12 +87332,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-11-22 at $320
 
 ## 2013 Pokémon Plasma Freeze Crosshatch Holo Staff State/Providence/Territorychampionships Leafeon #11
-`leafeon-plasma-freeze-staff-holo-11` · checked 2026-12-20 · https://alt.xyz/itm/a354f279-40ab-472c-ade2-4dbb07ef087c/sold
+`leafeon-plasma-freeze-staff-holo-11` · checked 2026-12-21 · https://alt.xyz/itm/a354f279-40ab-472c-ade2-4dbb07ef087c/sold, https://alt.xyz/itm/beb32078-b456-4bee-a23a-9ec809fc661d/sold
 
-- **PSA 10**: 1 sale, newest 2026-09-30 at $10,000
-- **PSA 9**: 1 sale, newest 2026-11-22 at $900
-- **PSA 8**: 3 sales, newest 2026-12-16 at $600
-- **CGC 9**: 2 sales, newest 2026-12-14 at $510
+- **PSA 10**: 8 sales, newest 2026-09-30 at $10,000
+- **PSA 9**: 14 sales, newest 2026-11-22 at $900
+- **PSA 8**: 16 sales, newest 2026-12-16 at $600
+- **PSA 7**: 4 sales, newest 2023-09-03 at $23
+- **PSA 6**: 1 sale, newest 2026-03-16 at $160
+- **CGC 9**: 5 sales, newest 2026-12-14 at $510
+- **CGC 8.5**: 4 sales, newest 2026-07-12 at $186
+- **SGC 10**: 1 sale, newest 2023-03-03 at $225
 
 ## 2013 Pokémon Plasma Freeze Holo Absol #67
 `absol-plasma-freeze-holo-67` · checked 2026-12-20 · https://alt.xyz/itm/143c0c53-304f-4d3a-b121-bad32d24a398/sold
