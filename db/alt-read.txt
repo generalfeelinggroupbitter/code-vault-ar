@@ -11611,3 +11611,5 @@ golem-weezing-hanafuda-kanto | ONEREAD-DONE | 2026-12-21 | replaced 12 sales (la
 m-blastoise-ex-japanese-collection-first-15 | ONEREAD-DONE | 2026-12-21 | replaced 7 sales (last 12 months + Alt's span per grade) with 39 from Alt; pop 21 grades
 grimer-porygon-hanafuda-kanto | ONEREAD-DONE | 2026-12-21 | replaced 11 sales (last 12 months + Alt's span per grade) with 37 from Alt; pop 5 grades
 goldeen-seaking-japanese-hanafuda-2013 | ONEREAD-DONE | 2026-12-21 | replaced 15 sales (last 12 months + Alt's span per grade) with 48 from Alt; pop 8 grades
+beedrill-weedle-japanese-hanafuda-2013 | ONEREAD-DONE | 2026-12-21 | replaced 12 sales (last 12 months + Alt's span per grade) with 51 from Alt; pop 8 grades
+thundurus-legendary-treasures-holo-50 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 28 from Alt; pop 20 grades

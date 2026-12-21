@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 442914 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 442979 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -85285,9 +85285,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 2 sales, newest 2026-08-09 at $6
 
 ## 2013 Pokémon Black and White Legendary Treasures Holo Thundurus #50
-`thundurus-legendary-treasures-holo-50` · checked 2026-12-20 · https://alt.xyz/itm/dc2312d0-0080-499b-9810-29f97345583a/sold
+`thundurus-legendary-treasures-holo-50` · checked 2026-12-21 · https://alt.xyz/itm/dc2312d0-0080-499b-9810-29f97345583a/sold, https://alt.xyz/itm/29161525-31a9-43a1-b4a6-f6ffdea3972d/sold
 
-- **PSA 9**: 2 sales, newest 2026-12-11 at $115
+- **PSA 10**: 2 sales, newest 2025-12-25 at $505
+- **PSA 9**: 13 sales, newest 2026-12-11 at $115
+- **PSA 8**: 7 sales, newest 2026-11-01 at $40
+- **PSA 7**: 3 sales, newest 2026-11-01 at $1
+- **CGC 10**: 1 sale, newest 2024-07-28 at $22
+- **BGS 7.5**: 1 sale, newest 2026-10-15 at $13
+- **CGC Authentic**: 1 sale, newest 2026-05-31 at $6
 
 ## 2013 Pokémon Black and White Legendary Treasures Holo Tornadus #108
 `tornadus-legendary-treasures-holo-108` · checked 2026-12-21 · https://alt.xyz/itm/9f34c05f-0a2d-4dc0-9a82-c2ac6670d613/sold, https://alt.xyz/itm/4c1d12e1-3e19-4eae-ad61-3f43d0672c7e/sold
@@ -88248,9 +88254,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 15 sales, newest 2026-08-02 at $53
 
 ## 2013 Pokémon Hanafuda (2013) Japanese September Beedrill/Weedle
-`beedrill-weedle-japanese-hanafuda-2013` · checked 2026-12-20 · https://alt.xyz/itm/52eccc96-d1d9-4ecf-a477-7bb167312f95/sold
+`beedrill-weedle-japanese-hanafuda-2013` · checked 2026-12-21 · https://alt.xyz/itm/52eccc96-d1d9-4ecf-a477-7bb167312f95/sold, https://alt.xyz/itm/8d5b8e4f-7765-4064-81db-9be55b288851/sold
 
-- **PSA 10**: 12 sales, newest 2026-11-24 at $115
+- **PSA 10**: 15 sales, newest 2026-11-24 at $115
+- **PSA 9**: 16 sales, newest 2026-09-22 at $30
+- **PSA 8**: 3 sales, newest 2026-11-27 at $35
+- **PSA 7**: 2 sales, newest 2026-07-19 at $24
+- **CGC 10**: 4 sales, newest 2026-04-12 at $37
+- **CGC Pristine 10**: 11 sales, newest 2026-10-30 at $94
 
 ## 2013 Pokémon Hanafuda Japanese March Nidoran
 `nidoran-japanese-hanafuda` · checked 2026-12-21 · https://alt.xyz/itm/908a7ff4-8e01-4377-92a8-da414eae00d9/sold, https://alt.xyz/itm/4313f6ea-fd4d-450a-b6d7-7e1689289a37/sold
