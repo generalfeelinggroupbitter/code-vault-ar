@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 431979 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 432109 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -85482,11 +85482,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 2 sales, newest 2026-12-11 at $299
 
 ## 2013 Pokémon Black and White Plasma Blast Dialga Ex #65
-`dialga-ex-plasma-blast-65` · checked 2026-12-20 · https://alt.xyz/itm/e6764b1c-e29a-4836-9c04-b45bdfe10760/sold
+`dialga-ex-plasma-blast-65` · checked 2026-12-21 · https://alt.xyz/itm/e6764b1c-e29a-4836-9c04-b45bdfe10760/sold, https://alt.xyz/itm/4497c1ff-50f0-49ba-8884-b3181c392488/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-29 at $4,200
-- **PSA 7**: 1 sale, newest 2026-11-26 at $75
-- **SGC 9.5**: 1 sale, newest 2026-09-22 at $76
+- **PSA 10**: 3 sales, newest 2026-11-29 at $4,200
+- **PSA 9**: 11 sales, newest 2026-03-21 at $80
+- **PSA 8**: 15 sales, newest 2026-09-30 at $112
+- **PSA 7**: 11 sales, newest 2026-11-26 at $75
+- **PSA 6**: 3 sales, newest 2026-09-24 at $25
+- **PSA 5**: 1 sale, newest 2024-10-11 at $8
+- **PSA 4**: 1 sale, newest 2023-12-30 at $10
+- **CGC 9**: 3 sales, newest 2026-08-30 at $55
+- **CGC 8.5**: 2 sales, newest 2026-09-12 at $45
+- **CGC 8**: 1 sale, newest 2026-04-12 at $16
+- **CGC 7**: 2 sales, newest 2026-06-10 at $45
+- **BGS 8.5**: 1 sale, newest 2022-11-14 at $13
+- **CGC 6.5**: 1 sale, newest 2025-08-17 at $23
+- **CGC Authentic**: 1 sale, newest 2026-06-21 at $16
+- **SGC 9.5**: 2 sales, newest 2026-09-22 at $76
 
 ## 2013 Pokémon Black and White Plasma Blast Genesect Ex #11
 `genesect-ex-plasma-blast-11` · checked 2026-12-20 · https://alt.xyz/itm/8b0b9541-c1e0-49ea-8a27-6b70bab977f1/sold
@@ -86458,18 +86470,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 4 sales, newest 2026-12-13 at $82
 
 ## 2013 Pokémon Black and White Shiny Collection Japanese 1st Edition Mew Ex #024
-`mew-ex-japanese-shiny-collection-1st-edition-24` · checked 2026-12-20 · https://alt.xyz/itm/6438aa0a-43f2-421e-9c0c-df56751290a0/sold
+`mew-ex-japanese-shiny-collection-1st-edition-24` · checked 2026-12-21 · https://alt.xyz/itm/6438aa0a-43f2-421e-9c0c-df56751290a0/sold, https://alt.xyz/itm/3e218b75-0b47-47df-8448-6031d9301a28/sold
 
 - **PSA 10**: 15 sales, newest 2026-12-13 at $4,300
-- **PSA 9**: 3 sales, newest 2026-11-27 at $1,025
-- **PSA 8**: 3 sales, newest 2026-12-18 at $643
-- **PSA 7**: 3 sales, newest 2026-12-19 at $300
-- **PSA 6**: 2 sales, newest 2026-11-08 at $500
-- **PSA 3**: 1 sale, newest 2026-09-24 at $230
-- **PSA 2**: 1 sale, newest 2026-12-07 at $103
-- **PSA 1**: 2 sales, newest 2026-12-15 at $200
+- **PSA 9**: 16 sales, newest 2026-11-27 at $1,025
+- **PSA 8**: 16 sales, newest 2026-12-18 at $643
+- **PSA 7**: 13 sales, newest 2026-12-19 at $300
+- **PSA 6**: 9 sales, newest 2026-11-08 at $500
+- **PSA 5**: 2 sales, newest 2024-04-07 at $36
+- **PSA 4**: 3 sales, newest 2026-07-29 at $183
+- **PSA 3**: 2 sales, newest 2026-12-19 at $98
+- **PSA 2**: 3 sales, newest 2026-12-07 at $103
+- **PSA 1**: 6 sales, newest 2026-12-15 at $200
+- **CGC 10**: 2 sales, newest 2026-09-07 at $2,849
+- **CGC 9**: 4 sales, newest 2026-04-15 at $731
+- **CGC 8**: 3 sales, newest 2026-08-05 at $450
 - **BGS 10**: 1 sale, newest 2026-11-01 at $8,100
+- **BGS 9.5**: 1 sale, newest 2023-10-22 at $492
+- **BGS 9**: 2 sales, newest 2026-07-23 at $575
+- **BGS 8.5**: 2 sales, newest 2025-06-30 at $250
+- **BGS 5.5**: 1 sale, newest 2024-02-04 at $43
+- **BGS 7.5**: 2 sales, newest 2026-04-05 at $222
+- **BGS Authentic**: 1 sale, newest 2026-07-21 at $203
 - **CGC 4.5**: 1 sale, newest 2026-11-08 at $162
+- **CGC 6.5**: 1 sale, newest 2026-07-19 at $260
+- **CGC Authentic**: 1 sale, newest 2026-12-05 at $191
+- **CGC Pristine 10**: 1 sale, newest 2024-04-07 at $1,140
 
 ## 2013 Pokémon Black and White Shiny Collection Japanese 1st Edition Shaymin Ex #21
 `shaymin-ex-japanese-shiny-collection-1st-edition-21` · checked 2026-12-20 · https://alt.xyz/itm/84bb8922-6903-4faf-b7b6-50b36af43818/sold

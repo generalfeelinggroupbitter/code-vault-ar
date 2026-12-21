@@ -2235,3 +2235,6 @@ leafeon-plasma-freeze-staff-holo-11 | PSA 9 | $70 | 2025-08-31 | Alt-reported eB
 leafeon-plasma-freeze-staff-holo-11 | PSA 9 | $82 | 2025-08-30 | Alt-reported eBay (auction) | grade median $365 | OPEN
 glaceon-plasma-freeze-staff-23 | PSA 8 | $35 | 2025-04-01 | Alt-reported eBay (auction) | grade median $202 | OPEN
 reshiram-ex-legendary-treasures-29 | PSA 6 | $3 | 2022-03-30 | Alt-reported eBay (auction) | grade median $15 | OPEN
+mew-ex-japanese-shiny-collection-1st-edition-24 | PSA 6 | $42 | 2024-12-01 | Alt-reported eBay (auction) | grade median $192 | OPEN
+mew-ex-japanese-shiny-collection-1st-edition-24 | PSA 7 | $67 | 2024-09-12 | Alt-reported Goldin (auction) | grade median $280 | OPEN
+mew-ex-japanese-shiny-collection-1st-edition-24 | PSA 1 | $30 | 2024-05-28 | Alt-reported eBay (best offer) | grade median $132 | OPEN
