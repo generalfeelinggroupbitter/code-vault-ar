@@ -12039,3 +12039,5 @@ mewtwo-spirit-link-breakthrough-reverse-holo-144 | ONEREAD-DONE | 2026-12-22 | r
 entei-ancient-origins-reverse-holo-15 | ONEREAD-DONE | 2026-12-22 | replaced 21 sales (last 12 months + Alt's span per grade) with 72 from Alt; pop 25 grades
 primal-kyogre-ex-clash-55 | ONEREAD-DONE | 2026-12-22 | replaced 42 sales (last 12 months + Alt's span per grade) with 146 from Alt; pop 35 grades
 deoxys-roaring-skies-holo-33 | ONEREAD-DONE | 2026-12-22 | replaced 8 sales (last 12 months + Alt's span per grade) with 64 from Alt; pop 20 grades
+groudon-ex-da-equipe-magma-double-crisis-portuguese-15 | ONEREAD-DONE | 2026-12-22 | replaced 7 sales (last 12 months + Alt's span per grade) with 41 from Alt; pop 15 grades
+gyarados-japanese-promo-xyp | ONEREAD-DONE | 2026-12-22 | replaced 7 sales (last 12 months + Alt's span per grade) with 40 from Alt; pop 17 grades

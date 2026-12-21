@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 461271 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 461338 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -97672,13 +97672,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 3 sales, newest 2026-10-29 at $715
 
 ## 2015 Pokémon XY Double Crisis Portuguese Groudon Ex Da Equipe Magma #15
-`groudon-ex-da-equipe-magma-double-crisis-portuguese-15` · checked 2026-12-20 · https://alt.xyz/itm/0be207f2-458b-4457-b405-de3d0d082842/sold
+`groudon-ex-da-equipe-magma-double-crisis-portuguese-15` · checked 2026-12-22 · https://alt.xyz/itm/0be207f2-458b-4457-b405-de3d0d082842/sold, https://alt.xyz/itm/b277176f-a521-4b22-af08-946826bf29cc/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-03 at $10,000
-- **PSA 9**: 2 sales, newest 2026-11-09 at $1,025
-- **PSA 8**: 1 sale, newest 2026-10-20 at $400
+- **PSA 10**: 8 sales, newest 2026-10-03 at $10,000
+- **PSA 9**: 15 sales, newest 2026-11-09 at $1,025
+- **PSA 8**: 6 sales, newest 2026-10-20 at $400
 - **PSA 7**: 2 sales, newest 2026-12-13 at $353
-- **CGC 9**: 1 sale, newest 2026-11-18 at $296
+- **PSA 6**: 3 sales, newest 2026-05-24 at $158
+- **PSA 5**: 4 sales, newest 2026-07-18 at $300
+- **PSA 1**: 1 sale, newest 2026-09-09 at $62
+- **CGC 9**: 2 sales, newest 2026-11-18 at $296
 
 ## 2015 Pokémon XY Double Crisis Portuguese Team Aqua's Kyogre Ex #6
 `team-aquas-kyogre-ex-double-crisis-portuguese-6` · checked 2026-12-20 · https://alt.xyz/itm/b3ded0f8-e185-4635-b5d3-efbda8c67525/sold
@@ -98461,11 +98464,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-09-23 at $74
 
 ## 2015 Pokémon XY Promo Japanese Pokémon Center Hiroshima Gyarados #XYP
-`gyarados-japanese-promo-xyp` · checked 2026-12-20 · https://alt.xyz/itm/4f1299db-da86-40f9-a17e-1276237cb600/sold
+`gyarados-japanese-promo-xyp` · checked 2026-12-22 · https://alt.xyz/itm/4f1299db-da86-40f9-a17e-1276237cb600/sold, https://alt.xyz/itm/f3a7a1cb-87d8-41c1-ada6-138107e630c0/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-17 at $6,665
-- **PSA 9**: 1 sale, newest 2026-10-21 at $3,800
-- **BGS 10**: 1 sale, newest 2026-10-08 at $8,700
+- **PSA 10**: 16 sales, newest 2026-12-17 at $6,665
+- **PSA 9**: 12 sales, newest 2026-12-20 at $2,235
+- **PSA 8**: 1 sale, newest 2022-06-12 at $669
+- **PSA 7**: 1 sale, newest 2023-12-08 at $1,000
+- **PSA 1**: 2 sales, newest 2025-09-14 at $900
+- **CGC 10**: 1 sale, newest 2023-07-30 at $2,100
+- **BGS 10**: 2 sales, newest 2026-10-08 at $8,700
+- **BGS 9.5**: 3 sales, newest 2023-10-28 at $1,506
+- **CGC Pristine 10**: 2 sales, newest 2025-04-09 at $2,750
 
 ## 2015 Pokémon XY Promo Japanese Pokémon Time Eevee Collection Sylveon #141XYP
 `sylveon-japanese-promo-141` · checked 2026-12-20 · https://alt.xyz/itm/4ea77ed3-23de-4827-9d23-78da0cee7234/sold
