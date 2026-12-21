@@ -11815,3 +11815,5 @@ m-kangaskhan-ex-japanese-wild-blaze-90 | ONEREAD-DONE | 2026-12-22 | replaced 6 
 sharpedo-ex-japanese-tidal-storm-1st-edition-74 | ONEREAD-DONE | 2026-12-22 | replaced 8 sales (last 12 months + Alt's span per grade) with 33 from Alt; pop 9 grades
 swampert-japanese-tidal-storm-1st-edition-15 | ONEREAD-DONE | 2026-12-22 | replaced 9 sales (last 12 months + Alt's span per grade) with 32 from Alt; pop 7 grades
 trevenant-ex-japanese-gaia-volcano-1st-edition-71 | ONEREAD-DONE | 2026-12-22 | replaced 4 sales (last 12 months + Alt's span per grade) with 38 from Alt; pop 12 grades
+torchic-silver-m-metagross-ex-special-pack-103 | ONEREAD-DONE | 2026-12-22 | replaced 15 sales (last 12 months + Alt's span per grade) with 37 from Alt; pop 14 grades
+blastoise-ex-29 | ONEREAD-DONE | 2026-12-22 | replaced 9 sales (last 12 months + Alt's span per grade) with 74 from Alt; pop 32 grades

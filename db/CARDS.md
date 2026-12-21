@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 452908 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 452995 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -91045,11 +91045,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 1 sale, newest 2026-10-06 at $152
 
 ## 2014 Pokémon XY Blastoise Ex #29
-`blastoise-ex-29` · checked 2026-12-20 · https://alt.xyz/itm/bc475850-ba71-458c-87b6-89621d1b032c/sold
+`blastoise-ex-29` · checked 2026-12-22 · https://alt.xyz/itm/bc475850-ba71-458c-87b6-89621d1b032c/sold, https://alt.xyz/itm/a4df35f9-76cd-4af3-83a3-c8efe80f2ce5/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-15 at $331
-- **PSA 9**: 3 sales, newest 2026-11-17 at $62
-- **CGC 10**: 1 sale, newest 2026-09-28 at $67
+- **PSA 10**: 14 sales, newest 2026-11-15 at $331
+- **PSA 9**: 14 sales, newest 2026-11-29 at $46
+- **PSA 8**: 14 sales, newest 2026-10-08 at $33
+- **PSA 7**: 3 sales, newest 2026-08-04 at $5
+- **PSA 6**: 1 sale, newest 2024-02-28 at $11
+- **PSA 4**: 3 sales, newest 2022-02-20 at $16
+- **PSA 3**: 1 sale, newest 2023-07-09 at $5
+- **PSA 2**: 1 sale, newest 2023-06-25 at $20
+- **PSA 1**: 2 sales, newest 2026-06-29 at $50
+- **CGC 10**: 3 sales, newest 2026-09-28 at $67
+- **CGC 9**: 3 sales, newest 2026-11-20 at $43
+- **CGC 8.5**: 3 sales, newest 2026-11-29 at $11
+- **CGC 8**: 3 sales, newest 2026-12-09 at $16
+- **BGS 3.5**: 1 sale, newest 2025-07-14 at $8
+- **BGS 7.5**: 1 sale, newest 2022-09-12 at $33
+- **CGC 6**: 2 sales, newest 2025-03-12 at $8
+- **CGC 7.5**: 1 sale, newest 2026-09-20 at $10
+- **SGC 10**: 1 sale, newest 2024-11-13 at $18
+- **SGC 3**: 2 sales, newest 2025-03-26 at $10
+- **SGC 9**: 1 sale, newest 2026-10-05 at $15
 
 ## 2014 Pokémon XY Cracked Ice Yveltal-Holo #78
 `yveltal-holo-cracked-ice-holo-78` · checked 2026-12-22 · https://alt.xyz/itm/f9034351-cadc-466a-9133-b2959000bc6f/sold, https://alt.xyz/itm/00d2047e-b7e3-4878-8347-21f3ac59ceb9/sold
@@ -92953,10 +92970,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 5 sales, newest 2026-10-13 at $63
 
 ## 2014 Pokémon XY Silver M Metagross Ex Special Pack Torchic #103XYP
-`torchic-silver-m-metagross-ex-special-pack-103` · checked 2026-12-20 · https://alt.xyz/itm/ec698b7b-b92b-4c69-80da-6f8e29995445/sold
+`torchic-silver-m-metagross-ex-special-pack-103` · checked 2026-12-22 · https://alt.xyz/itm/ec698b7b-b92b-4c69-80da-6f8e29995445/sold, https://alt.xyz/itm/15f34ca6-120d-451e-ba87-20580676d4c2/sold
 
-- **PSA 10**: 10 sales, newest 2026-11-28 at $349
-- **PSA 9**: 5 sales, newest 2026-10-18 at $69
+- **PSA 10**: 15 sales, newest 2026-11-28 at $349
+- **PSA 9**: 16 sales, newest 2026-12-20 at $37
+- **PSA 8**: 2 sales, newest 2026-03-29 at $14
+- **PSA 6**: 1 sale, newest 2024-02-18 at $12
+- **CGC 10**: 1 sale, newest 2026-02-11 at $29
+- **CGC 8.5**: 2 sales, newest 2026-09-04 at $19
 
 ## 2014 Pokémon XY Skarmory Ex #145
 `skarmory-ex-145` · checked 2026-12-21 · https://alt.xyz/itm/b405b267-50ca-4c39-868c-1e2b42a27499/sold, https://alt.xyz/itm/821a2e89-29ae-403a-9e2e-b98b90049d54/sold
