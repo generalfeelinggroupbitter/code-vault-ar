@@ -27,14 +27,31 @@
    "g": "CGC 9",
    "usd": 250,
    "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-07-20",
+   "g": "CGC 10",
+   "usd": 1100,
+   "v": "Alt-reported eBay (best offer)"
   }
  ],
  "searched": [
   "Alt"
  ],
  "sources": [
-  "https://alt.xyz/itm/c8578f00-22d1-4108-8a98-958b229fa8fd/sold"
+  "https://alt.xyz/itm/c8578f00-22d1-4108-8a98-958b229fa8fd/sold",
+  "https://alt.xyz/itm/daf62f6e-45f2-4afa-a356-d94ee6ef31d6/sold"
  ],
  "note": "Era sweep 2014 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
- "asOf": "2026-12-20"
+ "asOf": "2026-12-22",
+ "pop": [
+  [
+   "CGC 10",
+   1
+  ],
+  [
+   "CGC 9",
+   2
+  ]
+ ]
 }

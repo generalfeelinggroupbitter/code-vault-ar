@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 454472 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 454491 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -89522,8 +89522,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2025-12-21 at $48
 
 ## 2014 Black Star Promos - XY - Portuguese Mythical Pokémon Collection (Holo) Victini #XY117
-`victini-star-portuguese-promo-holo-xy117` · checked 2026-12-20 · https://alt.xyz/itm/c8578f00-22d1-4108-8a98-958b229fa8fd/sold
+`victini-star-portuguese-promo-holo-xy117` · checked 2026-12-22 · https://alt.xyz/itm/c8578f00-22d1-4108-8a98-958b229fa8fd/sold, https://alt.xyz/itm/daf62f6e-45f2-4afa-a356-d94ee6ef31d6/sold
 
+- **CGC 10**: 1 sale, newest 2026-07-20 at $1,100
 - **CGC 9**: 2 sales, newest 2026-12-06 at $250
 
 ## 2014 Black Star Promos - XY Russian Charizard Ex #XY28
@@ -93747,9 +93748,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 2 sales, newest 2026-11-06 at $710
 
 ## 2014 XY English Yveltal Ex #79
-`yveltal-ex-79` · checked 2026-12-20 · https://alt.xyz/itm/ac0904ef-6f24-44a3-8df2-a287f4d0619b/sold
+`yveltal-ex-79` · checked 2026-12-22 · https://alt.xyz/itm/ac0904ef-6f24-44a3-8df2-a287f4d0619b/sold, https://alt.xyz/itm/b11fa082-0867-4e5c-af1e-45aceb11bda3/sold
 
-- **PSA 9**: 2 sales, newest 2026-10-25 at $233
+- **PSA 10**: 14 sales, newest 2026-08-23 at $86
+- **PSA 9**: 3 sales, newest 2026-12-18 at $39
+- **CGC 10**: 1 sale, newest 2025-09-25 at $41
+- **CGC 9**: 1 sale, newest 2026-06-28 at $16
+- **CGC 8**: 1 sale, newest 2024-10-06 at $7
 
 ## 2015 Bandit Ring - Xy7 - Japanese Volcarona #018
 `volcarona-japanese-bandit-ring-xy7-18` · checked 2026-12-20 · https://alt.xyz/itm/cfb13405-2035-4eea-8060-b423bc70d981/sold
