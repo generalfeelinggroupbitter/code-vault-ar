@@ -2646,3 +2646,15 @@ mewtwo-star-promo-holo-xy100 | PSA 7 | $3 | 2023-03-26 | Alt-reported eBay (auct
 mewtwo-star-promo-holo-xy100 | PSA 9 | $25 | 2022-12-25 | Alt-reported eBay (auction) | grade median $290 | OPEN
 mewtwo-star-promo-holo-xy100 | PSA 5 | $2 | 2022-07-08 | Alt-reported eBay (auction) | grade median $10 | OPEN
 mewtwo-star-promo-holo-xy100 | PSA 7 | $8 | 2021-12-02 | Alt-reported eBay (auction) | grade median $33 | OPEN
+torchic-primal-clash-reverse-holo-26 | PSA 8 | $6 | 2024-12-19 | Alt-reported eBay (auction) | grade median $36 | OPEN
+torchic-primal-clash-reverse-holo-26 | PSA 9 | $11 | 2022-11-25 | Alt-reported eBay (auction) | grade median $110 | OPEN
+m-rayquaza-ex-ancient-origins-98 | CGC 8.5 | $199 | 2024-12-27 | Alt-reported eBay (auction) | grade median $852 | OPEN
+m-rayquaza-ex-ancient-origins-98 | PSA 3 | $50 | 2024-11-25 | Alt-reported eBay (auction) | grade median $280 | OPEN
+m-rayquaza-ex-ancient-origins-98 | BGS 8 | $150 | 2024-04-28 | Alt-reported eBay (best offer) | grade median $650 | OPEN
+m-rayquaza-ex-ancient-origins-98 | CGC 9 | $153 | 2024-03-27 | Alt-reported eBay (auction) | grade median $1,169 | OPEN
+m-rayquaza-ex-ancient-origins-98 | BGS 8.5 | $140 | 2024-02-14 | Alt-reported eBay (auction) | grade median $749 | OPEN
+m-rayquaza-ex-ancient-origins-98 | BGS 8 | $150 | 2023-12-21 | Alt-reported eBay (auction) | grade median $650 | OPEN
+m-rayquaza-ex-ancient-origins-98 | CGC Pristine 10 | $550 | 2023-08-05 | Alt-reported eBay (auction) | grade median $8,495 | OPEN
+m-rayquaza-ex-ancient-origins-98 | BGS 8.5 | $100 | 2022-08-23 | Alt-reported eBay (auction) | grade median $749 | OPEN
+m-rayquaza-ex-ancient-origins-98 | BGS 8.5 | $67 | 2022-08-03 | Alt-reported eBay (auction) | grade median $749 | OPEN
+m-rayquaza-ex-ancient-origins-98 | PSA 8.5 | $200 | 2021-05-23 | Alt-reported eBay (auction) | grade median $1,500 | OPEN

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 458999 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 459217 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -96157,31 +96157,55 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-12-07 at $70
 
 ## 2015 Pokémon XY Ancient Origins M Rayquaza Ex #98
-`m-rayquaza-ex-ancient-origins-98` · checked 2026-12-20 · https://alt.xyz/itm/8543625f-faab-4ad6-a9f2-6569babbd7e6/sold
+`m-rayquaza-ex-ancient-origins-98` · checked 2026-12-22 · https://alt.xyz/itm/8543625f-faab-4ad6-a9f2-6569babbd7e6/sold, https://alt.xyz/itm/890c3489-daee-4ca3-bbbd-f9f48160e8bd/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-19 at $10,076
-- **PSA 9**: 16 sales, newest 2026-12-19 at $1,475
-- **PSA 8**: 16 sales, newest 2026-12-18 at $899
-- **PSA 7**: 16 sales, newest 2026-12-19 at $570
-- **PSA 6**: 16 sales, newest 2026-12-06 at $450
-- **PSA 5**: 14 sales, newest 2026-11-30 at $395
-- **PSA 4**: 5 sales, newest 2026-12-17 at $400
-- **PSA 3**: 2 sales, newest 2026-12-02 at $375
-- **PSA 2**: 3 sales, newest 2026-10-14 at $370
-- **PSA 1**: 10 sales, newest 2026-12-13 at $264
-- **CGC 10**: 6 sales, newest 2026-12-03 at $2,275
-- **CGC 9**: 1 sale, newest 2026-10-12 at $2,000
-- **CGC 8.5**: 1 sale, newest 2026-10-23 at $1,100
-- **CGC 8**: 3 sales, newest 2026-12-15 at $615
-- **BGS 9.5**: 2 sales, newest 2026-10-25 at $5,300
-- **BGS 8.5**: 1 sale, newest 2026-10-04 at $1,025
-- **BGS 8**: 4 sales, newest 2026-12-13 at $610
-- **BGS 5**: 1 sale, newest 2026-11-06 at $500
+- **PSA 10**: 15 sales, newest 2026-12-19 at $10,076
+- **PSA 9**: 14 sales, newest 2026-12-19 at $1,475
+- **PSA 8**: 12 sales, newest 2026-12-10 at $900
+- **PSA 7**: 13 sales, newest 2026-12-20 at $551
+- **PSA 6**: 16 sales, newest 2026-12-20 at $450
+- **PSA 5**: 16 sales, newest 2026-11-30 at $395
+- **PSA 4**: 15 sales, newest 2026-12-17 at $400
+- **PSA 3**: 15 sales, newest 2026-12-02 at $375
+- **PSA 2**: 9 sales, newest 2026-10-14 at $370
+- **PSA 1**: 15 sales, newest 2026-12-20 at $365
+- **CGC 10**: 15 sales, newest 2026-12-03 at $2,275
+- **CGC 9.5**: 5 sales, newest 2026-08-12 at $2,376
+- **CGC 9**: 14 sales, newest 2026-10-12 at $2,000
+- **CGC 8.5**: 12 sales, newest 2026-10-23 at $1,100
+- **CGC 8**: 14 sales, newest 2026-12-15 at $615
+- **CGC 7**: 9 sales, newest 2025-11-12 at $599
+- **BGS 9.5**: 14 sales, newest 2026-10-25 at $5,300
+- **BGS 9**: 15 sales, newest 2026-08-02 at $2,250
+- **BGS 8.5**: 14 sales, newest 2026-10-04 at $1,025
+- **BGS 8**: 14 sales, newest 2026-12-13 at $610
+- **BGS 5**: 3 sales, newest 2026-11-06 at $500
+- **BGS 6.5**: 1 sale, newest 2025-12-14 at $240
+- **BGS 7**: 1 sale, newest 2026-08-30 at $430
+- **BGS 7.5**: 2 sales, newest 2025-08-23 at $550
 - **CGC 1.5**: 1 sale, newest 2026-12-13 at $132
+- **CGC 2**: 1 sale, newest 2026-04-12 at $193
+- **CGC 2.5**: 1 sale, newest 2026-07-10 at $340
+- **CGC 3**: 1 sale, newest 2026-04-26 at $180
+- **CGC 3.5**: 1 sale, newest 2026-06-10 at $359
+- **CGC 4**: 3 sales, newest 2026-04-26 at $312
 - **CGC 4.5**: 1 sale, newest 2026-11-23 at $450
-- **CGC 5**: 1 sale, newest 2026-11-23 at $420
-- **CGC 5.5**: 1 sale, newest 2026-10-11 at $480
-- **CGC 6**: 1 sale, newest 2026-09-23 at $550
+- **CGC 5**: 4 sales, newest 2026-11-23 at $420
+- **CGC 5.5**: 3 sales, newest 2026-10-11 at $480
+- **CGC 6**: 3 sales, newest 2026-09-23 at $550
+- **CGC 6.5**: 3 sales, newest 2026-05-06 at $490
+- **CGC 7.5**: 14 sales, newest 2026-09-13 at $480
+- **CGC Authentic**: 1 sale, newest 2026-04-19 at $630
+- **CGC Pristine 10**: 8 sales, newest 2026-07-23 at $14,100
+- **PSA 8.5**: 3 sales, newest 2026-05-31 at $1,980
+- **SGC 10**: 1 sale, newest 2026-08-21 at $3,550
+- **SGC 3**: 1 sale, newest 2025-04-14 at $150
+- **SGC 4**: 1 sale, newest 2024-12-12 at $65
+- **SGC 6**: 1 sale, newest 2025-08-31 at $451
+- **SGC 8**: 2 sales, newest 2025-12-27 at $540
+- **SGC 8.5**: 2 sales, newest 2025-06-04 at $265
+- **SGC 9**: 3 sales, newest 2025-04-13 at $250
+- **SGC 9.5**: 1 sale, newest 2022-03-01 at $175
 
 ## 2015 Pokémon XY Ancient Origins M Sceptile Ex #85
 `m-sceptile-ex-ancient-origins-85` · checked 2026-12-20 · https://alt.xyz/itm/ddc547c2-66c1-412e-b598-dfa826949d19/sold
@@ -98057,12 +98081,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8**: 1 sale, newest 2026-11-08 at $65
 
 ## 2015 Pokémon XY Primal Clash Reverse Foil Torchic #26
-`torchic-primal-clash-reverse-holo-26` · checked 2026-12-20 · https://alt.xyz/itm/020b4f7d-c34c-4393-85ab-b913f72f014d/sold, https://alt.xyz/itm/532c8f7b-6c2f-4997-a833-d68679a0a6a6/sold
+`torchic-primal-clash-reverse-holo-26` · checked 2026-12-22 · https://alt.xyz/itm/020b4f7d-c34c-4393-85ab-b913f72f014d/sold, https://alt.xyz/itm/532c8f7b-6c2f-4997-a833-d68679a0a6a6/sold, https://alt.xyz/itm/e42b660e-1f2b-4ef4-b143-ee6855901896/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-12 at $25,393
-- **PSA 8**: 1 sale, newest 2026-09-22 at $275
-- **PSA 7**: 2 sales, newest 2026-12-15 at $80
-- **CGC 9**: 2 sales, newest 2026-12-13 at $84
+- **PSA 10**: 6 sales, newest 2026-11-12 at $25,393
+- **PSA 9**: 10 sales, newest 2026-07-16 at $400
+- **PSA 8**: 7 sales, newest 2026-09-22 at $275
+- **PSA 7**: 4 sales, newest 2026-12-15 at $80
+- **PSA 5**: 1 sale, newest 2024-01-07 at $3
+- **PSA 4**: 1 sale, newest 2026-12-14 at $35
 
 ## 2015 Pokémon XY Primal Clash Reverse Holo Bunnelby #121
 `bunnelby-primal-clash-reverse-holo-121` · checked 2026-12-20 · https://alt.xyz/itm/998e21d6-bbb0-453a-a925-a96fd51a5cb9/sold

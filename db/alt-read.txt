@@ -12009,3 +12009,5 @@ m-gardevoir-ex-primal-clash-156 | ONEREAD-DONE | 2026-12-22 | replaced 25 sales 
 victory-ring-japanese-promo-xyp | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 3 from Alt; pop 1 grades
 mewtwo-star-promo-holo-xy100 | ONEREAD-DONE | 2026-12-22 | replaced 19 sales (last 12 months + Alt's span per grade) with 96 from Alt; pop 27 grades
 gyarados-ancient-origins-cosmos-holo-21 | ONEREAD-DONE | 2026-12-22 | replaced 48 sales (last 12 months + Alt's span per grade) with 223 from Alt; pop 44 grades
+torchic-primal-clash-reverse-holo-26 | ONEREAD-DONE | 2026-12-22 | replaced 6 sales (last 12 months + Alt's span per grade) with 29 from Alt; pop 10 grades
+m-rayquaza-ex-ancient-origins-98 | ONEREAD-DONE | 2026-12-22 | replaced 138 sales (last 12 months + Alt's span per grade) with 333 from Alt; pop 48 grades
