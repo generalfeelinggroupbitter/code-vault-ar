@@ -11981,3 +11981,5 @@ gym-badge-promo-xy203 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 mo
 poliwag-japanese-rising-fist-1st-edition-15 | ONEREAD-DONE | 2026-12-22 | replaced 6 sales (last 12 months + Alt's span per grade) with 17 from Alt; pop 5 grades
 butterfree-japanese-wild-blaze-1st-edition-3 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 8 from Alt; pop 3 grades
 dragalge-star-promo-xy10 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 29 from Alt; pop 17 grades
+lets-go-to-the-stadium-together-japanese-insert-cards | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 21 from Alt; pop 8 grades
+leafeon-japanese-rising-fist-1st-edition-7 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 18 from Alt; pop 5 grades

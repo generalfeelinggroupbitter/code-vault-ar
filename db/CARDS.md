@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 457023 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 457058 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -90025,10 +90025,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 1 sale, newest 2024-03-31 at $103
 
 ## 2014 Pokémon Japanese Insert Cards Lets Go To the Stadium Together!
-`lets-go-to-the-stadium-together-japanese-insert-cards` · checked 2026-12-20 · https://alt.xyz/itm/93a7ebca-c51d-4ed2-9c7f-59436f624a3b/sold
+`lets-go-to-the-stadium-together-japanese-insert-cards` · checked 2026-12-22 · https://alt.xyz/itm/93a7ebca-c51d-4ed2-9c7f-59436f624a3b/sold, https://alt.xyz/itm/91b4ae44-c03a-4ddf-9283-68b7dacf9334/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-09 at $58
-- **PSA 9**: 1 sale, newest 2026-12-16 at $61
+- **PSA 10**: 11 sales, newest 2026-12-09 at $58
+- **PSA 9**: 3 sales, newest 2026-12-16 at $61
+- **PSA 8**: 1 sale, newest 2025-06-21 at $108
+- **PSA 7**: 1 sale, newest 2026-11-17 at $14
+- **PSA 6**: 4 sales, newest 2026-03-27 at $11
+- **PSA 5**: 1 sale, newest 2025-05-06 at $9
 
 ## 2014 Pokémon Japanese XY Gaia Volcano 1st Edition Ninetales #13
 `ninetales-japanese-gaia-volcano-1st-edition-13` · checked 2026-12-22 · https://alt.xyz/itm/5dccc671-7d7f-444c-af9e-ea78b74a2be1/sold, https://alt.xyz/itm/0ee7a53b-9dec-4a8b-a71c-e077391d82f3/sold
@@ -90196,9 +90200,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 1 sale, newest 2026-08-28 at $250
 
 ## 2014 Pokémon Japanese XY Rising Fist 1st Edition Leafeon #7
-`leafeon-japanese-rising-fist-1st-edition-7` · checked 2026-12-20 · https://alt.xyz/itm/f5118e94-6cc1-4f72-9f20-1449b8f6717c/sold
+`leafeon-japanese-rising-fist-1st-edition-7` · checked 2026-12-22 · https://alt.xyz/itm/f5118e94-6cc1-4f72-9f20-1449b8f6717c/sold, https://alt.xyz/itm/d8e5731d-4cfe-471b-95af-0a29242442e6/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-01 at $61
+- **PSA 10**: 16 sales, newest 2026-11-01 at $61
+- **PSA 9**: 2 sales, newest 2026-01-17 at $12
 
 ## 2014 Pokémon Japanese XY Tidal Storm 1st Edition Kingdra #53
 `kingdra-japanese-tidal-storm-1st-edition-53` · checked 2026-12-22 · https://alt.xyz/itm/623322d0-295d-4ccf-81b4-1be4dfcc09ac/sold, https://alt.xyz/itm/5f6c994e-aa44-47f5-8101-cd435694f1ac/sold
