@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 427291 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 427323 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -82371,9 +82371,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-03-22 at $10
 
 ## 2012 Pokémon Bw Hydreigon Half Deck Japanese Hydreigon #009
-`hydreigon-japanese-half-deck-9` · checked 2026-12-20 · https://alt.xyz/itm/d2a7407b-c239-4291-8d70-2d89dff7ef3d/sold
+`hydreigon-japanese-half-deck-9` · checked 2026-12-21 · https://alt.xyz/itm/d2a7407b-c239-4291-8d70-2d89dff7ef3d/sold, https://alt.xyz/itm/5d0a7c3e-51f2-420d-8879-657acd5a5208/sold
 
-- **PSA 9**: 2 sales, newest 2026-09-23 at $100
+- **PSA 10**: 12 sales, newest 2026-07-26 at $126
+- **PSA 9**: 4 sales, newest 2026-09-23 at $100
+- **PSA 8**: 2 sales, newest 2025-03-30 at $12
+- **PSA 6**: 1 sale, newest 2023-09-17 at $3
+- **CGC 9**: 1 sale, newest 2025-11-30 at $11
+- **CGC 4.5**: 3 sales, newest 2026-11-02 at $8
+- **CGC 7.5**: 1 sale, newest 2026-09-20 at $8
 
 ## 2012 Pokémon Bw Keldeo Battle Strength Deck Japanese Psyduck #001
 `psyduck-japanese-keldeo-battle-strength-deck-1` · checked 2026-12-21 · https://alt.xyz/itm/229b9507-5e60-4df5-a3b4-f26ad2ddaff7/sold, https://alt.xyz/itm/45a8c1f7-e1c8-40c5-85ba-d82384c748d1/sold
@@ -83871,10 +83877,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-10-24 at $100
 
 ## 2012 Pokémon Thunder Knuckle 1st Edition Japanese Flareon #7
-`flareon-japanese-thunder-knuckle-1st-edition-7` · checked 2026-12-20 · https://alt.xyz/itm/cb937352-b467-420a-9beb-1fc52d6d3810/sold, https://alt.xyz/itm/c837eecc-750e-43ce-932b-984365e53633/sold
+`flareon-japanese-thunder-knuckle-1st-edition-7` · checked 2026-12-21 · https://alt.xyz/itm/cb937352-b467-420a-9beb-1fc52d6d3810/sold, https://alt.xyz/itm/c837eecc-750e-43ce-932b-984365e53633/sold, https://alt.xyz/itm/816de120-6601-411d-bc28-b5b2b0f9de05/sold
 
-- **PSA 8**: 1 sale, newest 2026-09-27 at $59
+- **PSA 10**: 2 sales, newest 2025-03-10 at $125
+- **PSA 8**: 1 sale, newest 2026-01-24 at $7
 - **CGC 10**: 1 sale, newest 2026-10-27 at $100
+- **CGC 9.5**: 3 sales, newest 2025-06-22 at $8
+- **CGC 9**: 1 sale, newest 2026-04-12 at $8
+- **CGC 8.5**: 2 sales, newest 2026-10-10 at $19
+- **BGS 9.5**: 1 sale, newest 2024-08-22 at $173
+- **CGC 5**: 1 sale, newest 2026-11-15 at $17
 
 ## 2012 Pokémon Thunder Knuckle 1st Edition Japanese Kyurem #16
 `kyurem-japanese-thunder-knuckle-1st-edition-16` · checked 2026-12-21 · https://alt.xyz/itm/114c2cff-1713-47a4-b3bf-699bb79742c0/sold, https://alt.xyz/itm/d73b2ad0-7c9e-42c6-854d-c81e3e5f5c58/sold
