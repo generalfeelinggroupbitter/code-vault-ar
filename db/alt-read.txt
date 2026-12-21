@@ -11613,3 +11613,5 @@ grimer-porygon-hanafuda-kanto | ONEREAD-DONE | 2026-12-21 | replaced 11 sales (l
 goldeen-seaking-japanese-hanafuda-2013 | ONEREAD-DONE | 2026-12-21 | replaced 15 sales (last 12 months + Alt's span per grade) with 48 from Alt; pop 8 grades
 beedrill-weedle-japanese-hanafuda-2013 | ONEREAD-DONE | 2026-12-21 | replaced 12 sales (last 12 months + Alt's span per grade) with 51 from Alt; pop 8 grades
 thundurus-legendary-treasures-holo-50 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 28 from Alt; pop 20 grades
+magmar-pinsir-hanafuda | ONEREAD-DONE | 2026-12-21 | replaced 9 sales (last 12 months + Alt's span per grade) with 52 from Alt; pop 10 grades
+tangela-japanese-hanafuda | ONEREAD-DONE | 2026-12-21 | replaced 8 sales (last 12 months + Alt's span per grade) with 59 from Alt; pop 9 grades

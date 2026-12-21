@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 442979 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 443073 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -88276,10 +88276,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 9 sales, newest 2026-11-29 at $200
 
 ## 2013 Pokémon Hanafuda Japanese November Tangela
-`tangela-japanese-hanafuda` · checked 2026-12-20 · https://alt.xyz/itm/034aa30e-ea83-4118-abae-4b2fc80917ab/sold
+`tangela-japanese-hanafuda` · checked 2026-12-21 · https://alt.xyz/itm/034aa30e-ea83-4118-abae-4b2fc80917ab/sold, https://alt.xyz/itm/57287a47-d7be-49e9-94ff-dc625cd2d953/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-07 at $110
-- **PSA 9**: 1 sale, newest 2026-11-17 at $75
+- **PSA 10**: 16 sales, newest 2026-12-07 at $110
+- **PSA 9**: 16 sales, newest 2026-11-17 at $75
+- **PSA 8**: 3 sales, newest 2026-09-29 at $41
+- **PSA 7**: 2 sales, newest 2026-02-01 at $18
+- **PSA 6**: 1 sale, newest 2026-04-03 at $16
+- **CGC 10**: 3 sales, newest 2026-05-20 at $40
+- **CGC 9**: 2 sales, newest 2026-07-09 at $18
+- **CGC Pristine 10**: 16 sales, newest 2026-08-02 at $55
 
 ## 2013 Pokémon Hanafuda Japanese November Victreebel/Zubat
 `victreebel-zubat-japanese-hanafuda` · checked 2026-12-20 · https://alt.xyz/itm/8fdf62e7-31da-4dc7-8993-5a15234bfa31/sold
@@ -88287,9 +88293,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 8 sales, newest 2026-11-12 at $76
 
 ## 2013 Pokémon Hanafuda Kanto April Magmar/Pinsir
-`magmar-pinsir-hanafuda` · checked 2026-12-20 · https://alt.xyz/itm/3351075a-9c84-497a-a852-5b0ab5591db2/sold
+`magmar-pinsir-hanafuda` · checked 2026-12-21 · https://alt.xyz/itm/3351075a-9c84-497a-a852-5b0ab5591db2/sold, https://alt.xyz/itm/f1a79922-57ff-49c1-a9ca-ace65f6c1b48/sold
 
-- **PSA 10**: 9 sales, newest 2026-12-01 at $110
+- **PSA 10**: 16 sales, newest 2026-12-19 at $95
+- **PSA 9**: 16 sales, newest 2026-11-15 at $18
+- **PSA 8**: 1 sale, newest 2025-01-25 at $11
+- **PSA 7**: 1 sale, newest 2025-04-29 at $20
+- **CGC 10**: 4 sales, newest 2026-03-22 at $37
+- **CGC 9.5**: 1 sale, newest 2025-10-26 at $21
+- **CGC Pristine 10**: 13 sales, newest 2026-08-10 at $100
 
 ## 2013 Pokémon Hanafuda Kanto April Pidgeot/Pidgey
 `pidgeot-pidgey-hanafuda` · checked 2026-12-21 · https://alt.xyz/itm/82f27238-294f-4328-9a02-ed6e3ab8c351/sold, https://alt.xyz/itm/49168c4e-e894-4c7a-a0c9-2f1a6310c969/sold
