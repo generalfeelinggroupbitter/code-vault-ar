@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 447514 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 447685 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -91558,11 +91558,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 1 sale, newest 2022-03-27 at $120
 
 ## 2014 Pokémon XY Phantom Forces Holo Dialga Ex #62
-`dialga-ex-phantom-forces-holo-62` · checked 2026-12-20 · https://alt.xyz/itm/58489725-f0b8-4d3f-a662-50252963ac66/sold
+`dialga-ex-phantom-forces-holo-62` · checked 2026-12-21 · https://alt.xyz/itm/58489725-f0b8-4d3f-a662-50252963ac66/sold, https://alt.xyz/itm/2c79344c-7018-4c93-b4a9-400be000791e/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-22 at $1,530
-- **PSA 9**: 1 sale, newest 2026-11-15 at $86
-- **PSA 8**: 1 sale, newest 2026-10-11 at $100
+- **PSA 10**: 16 sales, newest 2026-11-22 at $1,530
+- **PSA 9**: 15 sales, newest 2026-11-15 at $86
+- **PSA 8**: 16 sales, newest 2026-10-11 at $100
+- **PSA 7**: 6 sales, newest 2026-03-19 at $20
+- **PSA 6**: 3 sales, newest 2023-10-22 at $13
+- **PSA 5**: 2 sales, newest 2026-02-27 at $13
+- **PSA 1**: 2 sales, newest 2026-12-09 at $34
+- **CGC 10**: 1 sale, newest 2026-02-09 at $66
+- **CGC 9**: 5 sales, newest 2026-06-20 at $38
+- **CGC 8.5**: 11 sales, newest 2026-12-06 at $18
+- **BGS 9**: 2 sales, newest 2026-05-21 at $32
+- **CGC Authentic**: 3 sales, newest 2026-10-29 at $16
+- **PSA Authentic**: 1 sale, newest 2025-01-07 at $75
 
 ## 2014 Pokémon XY Phantom Forces Holo Feraligatr #17
 `feraligatr-phantom-forces-holo-17` · checked 2026-12-21 · https://alt.xyz/itm/4f878d88-4bdc-4cec-a626-e866fcc81537/sold, https://alt.xyz/itm/711c615b-ecfb-4f7f-97ec-821793e5110f/sold
@@ -91932,21 +91942,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-10-12 at $1,000
 
 ## 2014 Pokémon XY Promo Japanese New Mon Team Japan's Pikachu #50
-`team-japans-pikachu-japanese-promo-50` · checked 2026-12-20 · https://alt.xyz/itm/7cac5d62-a6d3-43a8-802d-546ae5416f2f/sold
+`team-japans-pikachu-japanese-promo-50` · checked 2026-12-21 · https://alt.xyz/itm/7cac5d62-a6d3-43a8-802d-546ae5416f2f/sold, https://alt.xyz/itm/3f903373-31d5-4065-9ff6-e430794a2ba8/sold
 
-- **PSA 10**: 13 sales, newest 2026-12-19 at $3,453
-- **PSA 9**: 9 sales, newest 2026-12-16 at $700
-- **PSA 8**: 7 sales, newest 2026-12-19 at $469
-- **PSA 7**: 1 sale, newest 2026-12-08 at $405
-- **PSA 6**: 3 sales, newest 2026-12-19 at $361
-- **PSA 5**: 3 sales, newest 2026-12-09 at $320
-- **PSA 4**: 2 sales, newest 2026-10-25 at $325
-- **PSA 3**: 1 sale, newest 2026-09-24 at $320
-- **PSA 2**: 1 sale, newest 2026-11-23 at $165
-- **PSA 1**: 3 sales, newest 2026-12-11 at $320
-- **CGC 8**: 1 sale, newest 2026-10-27 at $422
-- **BGS 10**: 1 sale, newest 2026-12-12 at $3,050
+- **PSA 10**: 15 sales, newest 2026-12-20 at $3,800
+- **PSA 9**: 15 sales, newest 2026-12-16 at $700
+- **PSA 8**: 11 sales, newest 2026-12-19 at $469
+- **PSA 7**: 14 sales, newest 2026-12-08 at $405
+- **PSA 6**: 16 sales, newest 2026-12-19 at $361
+- **PSA 5**: 16 sales, newest 2026-12-09 at $320
+- **PSA 4**: 13 sales, newest 2026-10-25 at $325
+- **PSA 3**: 9 sales, newest 2026-09-24 at $320
+- **PSA 2**: 3 sales, newest 2026-11-23 at $165
+- **PSA 1**: 10 sales, newest 2026-12-11 at $320
+- **CGC 10**: 1 sale, newest 2026-01-25 at $1,590
+- **CGC 9**: 2 sales, newest 2026-02-17 at $1,200
+- **CGC 8.5**: 1 sale, newest 2025-02-07 at $123
+- **CGC 8**: 3 sales, newest 2026-10-27 at $422
+- **CGC 7**: 1 sale, newest 2025-05-19 at $145
+- **BGS 10**: 3 sales, newest 2026-12-12 at $3,050
 - **CGC 4**: 1 sale, newest 2026-09-26 at $301
+- **CGC 6.5**: 1 sale, newest 2023-12-18 at $56
+- **CGC 7.5**: 1 sale, newest 2025-10-13 at $275
+- **CGC Authentic**: 1 sale, newest 2025-06-29 at $132
+- **CGC Pristine 10**: 1 sale, newest 2026-07-05 at $3,905
 
 ## 2014 Pokémon XY Promo Japanese Pikachu Outbreak #070
 `pikachu-outbreak-japanese-promo-70` · checked 2026-12-20 · https://alt.xyz/itm/38055fdc-8bba-4961-a307-ee3ac5a0c4d9/sold

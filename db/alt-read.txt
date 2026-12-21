@@ -11700,3 +11700,5 @@ greninja-ex-star-promo-xy20 | ONEREAD-DONE | 2026-12-21 | replaced 19 sales (las
 sylveon-furious-fists-reverse-holo-72 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 25 from Alt; pop 18 grades
 pikachu-japanese-xyp | ONEREAD-DONE | 2026-12-21 | replaced 5 sales (last 12 months + Alt's span per grade) with 31 from Alt; pop 13 grades
 m-kangaskhan-ex-flashfire-109 | ONEREAD-DONE | 2026-12-21 | replaced 13 sales (last 12 months + Alt's span per grade) with 95 from Alt; pop 27 grades
+team-japans-pikachu-japanese-promo-50 | ONEREAD-DONE | 2026-12-21 | replaced 46 sales (last 12 months + Alt's span per grade) with 138 from Alt; pop 37 grades
+dialga-ex-phantom-forces-holo-62 | ONEREAD-DONE | 2026-12-21 | replaced 4 sales (last 12 months + Alt's span per grade) with 83 from Alt; pop 26 grades
