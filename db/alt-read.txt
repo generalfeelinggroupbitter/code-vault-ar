@@ -11290,3 +11290,5 @@ blastoise-plasma-blast-cosmos-error-16 | ONEREAD-DONE | 2026-12-21 | replaced 11
 rayquaza-legendary-treasures-reverse-holo-93 | ONEREAD-DONE | 2026-12-21 | replaced 13 sales (last 12 months + Alt's span per grade) with 56 from Alt; pop 23 grades
 kyurem-plasma-freeze-holo-31 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 49 from Alt; pop 21 grades
 metagross-plasma-freeze-holo-52 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 35 from Alt; pop 20 grades
+pikachu-japanese-promo-229 | ONEREAD-DONE | 2026-12-21 | replaced 36 sales (last 12 months + Alt's span per grade) with 127 from Alt; pop 41 grades
+blastoise-plasma-blast-holo-16 | ONEREAD-DONE | 2026-12-21 | replaced 21 sales (last 12 months + Alt's span per grade) with 80 from Alt; pop 27 grades

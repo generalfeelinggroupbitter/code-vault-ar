@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 430135 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 430285 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -85353,14 +85353,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-09-30 at $100
 
 ## 2013 Pokémon Black and White Plasma Blast Holo Blastoise #16
-`blastoise-plasma-blast-holo-16` · checked 2026-12-20 · https://alt.xyz/itm/3daba091-6d13-4634-8e1b-2a80dcfa2e66/sold, https://alt.xyz/itm/8d24ab95-056e-4521-bf6c-c2f5e1449732/sold, https://alt.xyz/itm/6aeb06ed-42b8-47f8-b842-27b68bf1cb2d/sold
+`blastoise-plasma-blast-holo-16` · checked 2026-12-21 · https://alt.xyz/itm/3daba091-6d13-4634-8e1b-2a80dcfa2e66/sold, https://alt.xyz/itm/8d24ab95-056e-4521-bf6c-c2f5e1449732/sold, https://alt.xyz/itm/6aeb06ed-42b8-47f8-b842-27b68bf1cb2d/sold, https://alt.xyz/itm/ac55a065-05ca-423f-a6a7-3d00eadc24ac/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-15 at $5,748
-- **PSA 9**: 7 sales, newest 2026-12-06 at $372
-- **PSA 8**: 5 sales, newest 2026-12-18 at $250
-- **PSA 7**: 5 sales, newest 2026-12-11 at $99
-- **PSA 6**: 1 sale, newest 2026-11-24 at $100
-- **CGC 8.5**: 1 sale, newest 2026-12-03 at $225
+- **PSA 10**: 5 sales, newest 2026-11-15 at $5,748
+- **PSA 9**: 16 sales, newest 2026-12-06 at $372
+- **PSA 8**: 14 sales, newest 2026-12-18 at $250
+- **PSA 7**: 11 sales, newest 2026-11-15 at $90
+- **PSA 6**: 7 sales, newest 2026-09-08 at $22
+- **PSA 5**: 1 sale, newest 2025-06-05 at $7
+- **CGC 9**: 2 sales, newest 2026-09-14 at $190
+- **CGC 8.5**: 4 sales, newest 2026-12-03 at $225
+- **CGC 8**: 2 sales, newest 2026-09-17 at $50
+- **CGC 7**: 4 sales, newest 2026-11-06 at $30
+- **BGS 8.5**: 1 sale, newest 2022-08-22 at $11
+- **BGS 8**: 1 sale, newest 2026-11-07 at $34
+- **CGC 5**: 1 sale, newest 2026-09-14 at $15
+- **CGC 6.5**: 4 sales, newest 2026-06-10 at $15
+- **CGC 7.5**: 5 sales, newest 2026-10-11 at $25
+- **CGC Authentic**: 2 sales, newest 2026-08-10 at $13
 
 ## 2013 Pokémon Black and White Plasma Blast Holo Genesect Ex #97
 `genesect-ex-plasma-blast-holo-97` · checked 2026-12-21 · https://alt.xyz/itm/9d9d09e6-32e2-4ddd-823a-c34bd838c96c/sold, https://alt.xyz/itm/ad0f4606-dce9-418e-970f-8c1c4770db5e/sold
@@ -86116,17 +86126,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 1 sale, newest 2026-12-04 at $50
 
 ## 2013 Pokémon Black and White Promo Japanese 15th Anniversary Pikachu #229
-`pikachu-japanese-promo-229` · checked 2026-12-20 · https://alt.xyz/itm/81dff42c-a4d0-45dd-b615-9a663f5d47cc/sold
+`pikachu-japanese-promo-229` · checked 2026-12-21 · https://alt.xyz/itm/81dff42c-a4d0-45dd-b615-9a663f5d47cc/sold, https://alt.xyz/itm/adb5b9fb-45e3-44a4-83be-a835b6ab8b9c/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-17 at $12,500
-- **PSA 9**: 8 sales, newest 2026-12-16 at $3,050
-- **PSA 8**: 5 sales, newest 2026-12-16 at $2,000
-- **PSA 5**: 2 sales, newest 2026-12-06 at $1,590
-- **PSA 4**: 1 sale, newest 2026-10-11 at $1,894
-- **CGC 9.5**: 1 sale, newest 2026-12-17 at $2,880
-- **BGS 9**: 1 sale, newest 2026-12-13 at $2,383
+- **PSA 9**: 16 sales, newest 2026-12-16 at $3,050
+- **PSA 8**: 15 sales, newest 2026-12-16 at $2,000
+- **PSA 7**: 14 sales, newest 2026-09-10 at $2,400
+- **PSA 6**: 13 sales, newest 2026-03-05 at $1,336
+- **PSA 5**: 8 sales, newest 2026-12-06 at $1,590
+- **PSA 4**: 2 sales, newest 2026-10-11 at $1,894
+- **PSA 3**: 1 sale, newest 2025-07-06 at $328
+- **PSA 1**: 3 sales, newest 2025-05-19 at $450
+- **CGC 10**: 3 sales, newest 2026-08-04 at $6,800
+- **CGC 9.5**: 3 sales, newest 2026-12-17 at $2,880
+- **BGS 9.5**: 10 sales, newest 2026-09-17 at $5,369
+- **BGS 9**: 9 sales, newest 2026-12-13 at $2,383
+- **BGS 8.5**: 1 sale, newest 2024-05-26 at $504
 - **BGS 8**: 1 sale, newest 2026-11-29 at $1,410
+- **BGS 6.5**: 2 sales, newest 2026-07-23 at $2,726
+- **BGS 7**: 1 sale, newest 2025-06-06 at $610
+- **CGC 1.5**: 2 sales, newest 2026-03-31 at $700
 - **CGC 5.5**: 1 sale, newest 2026-09-30 at $1,619
+- **CGC 6**: 2 sales, newest 2026-05-24 at $1,440
+- **CGC 6.5**: 1 sale, newest 2026-05-10 at $2,300
+- **CGC Pristine 10**: 3 sales, newest 2026-08-06 at $17,640
 
 ## 2013 Pokémon Black and White Promo Japanese Ex Battle Boost Promo Genesect #231BWP
 `genesect-japanese-promo-231` · checked 2026-12-20 · https://alt.xyz/itm/f8651169-1d04-4b12-85d2-c031fd4e759c/sold
