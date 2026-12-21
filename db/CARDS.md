@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 450149 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 450212 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -92146,17 +92146,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **Factory Sealed**: 1 sale, newest 2026-12-07 at $900
 
 ## 2014 Pokémon XY Promo Japanese Illustration Collection Rayquaza #100XYP
-`rayquaza-japanese-promo-100` · checked 2026-12-20 · https://alt.xyz/itm/f7f74d33-cb8c-4312-ad36-cf8ff7348edd/sold
+`rayquaza-japanese-promo-100` · checked 2026-12-21 · https://alt.xyz/itm/f7f74d33-cb8c-4312-ad36-cf8ff7348edd/sold, https://alt.xyz/itm/95202a8d-0325-4255-9319-8b6673e8feef/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-10 at $570
-- **PSA 9**: 3 sales, newest 2026-11-19 at $180
-- **PSA 8**: 1 sale, newest 2026-10-26 at $250
-- **PSA 6**: 1 sale, newest 2026-11-15 at $61
-- **PSA 5**: 1 sale, newest 2026-10-29 at $128
-- **CGC 10**: 3 sales, newest 2026-10-14 at $350
-- **CGC 9**: 4 sales, newest 2026-10-31 at $100
+- **PSA 10**: 16 sales, newest 2026-12-19 at $575
+- **PSA 9**: 14 sales, newest 2026-11-19 at $180
+- **PSA 8**: 14 sales, newest 2026-10-26 at $250
+- **PSA 7**: 6 sales, newest 2026-04-26 at $348
+- **PSA 6**: 15 sales, newest 2026-12-17 at $42
+- **PSA 5**: 5 sales, newest 2026-10-29 at $128
+- **PSA 3**: 2 sales, newest 2026-01-18 at $61
+- **CGC 10**: 5 sales, newest 2026-10-14 at $350
+- **CGC 9**: 5 sales, newest 2026-10-31 at $100
 - **CGC 8.5**: 1 sale, newest 2026-11-16 at $100
-- **BGS 10**: 2 sales, newest 2026-10-29 at $566
+- **CGC 8**: 1 sale, newest 2026-02-16 at $85
+- **BGS 10**: 3 sales, newest 2026-10-29 at $588
+- **CGC Authentic**: 3 sales, newest 2026-05-02 at $1,525
+- **CGC Pristine 10**: 5 sales, newest 2026-03-01 at $500
 
 ## 2014 Pokémon XY Promo Japanese J-League Soccer 2nd Print Holo Pitch's Pikachu #XYP
 `pitchs-pikachu-japanese-promo-holo-xyp` · checked 2026-12-21 · https://alt.xyz/itm/ed0ab2bf-98a3-4283-8cff-7a55095e146b/sold, https://alt.xyz/itm/70fb0152-33f4-461d-8fbc-439ee8fd8819/sold
