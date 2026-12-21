@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 455290 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 455369 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -91498,10 +91498,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 3 sales, newest 2026-10-13 at $17
 
 ## 2014 Pokémon XY Flashfire Holo Pokémon Fan Club #106
-`pokemon-fan-club-flashfire-holo-106` · checked 2026-12-20 · https://alt.xyz/itm/102dc699-b3f9-47af-9430-6e1c0ebc6ae3/sold
+`pokemon-fan-club-flashfire-holo-106` · checked 2026-12-22 · https://alt.xyz/itm/102dc699-b3f9-47af-9430-6e1c0ebc6ae3/sold, https://alt.xyz/itm/e528e01e-57c1-4139-a980-d4cc6d016c24/sold
 
-- **PSA 9**: 2 sales, newest 2026-11-12 at $92
-- **PSA 8**: 3 sales, newest 2026-12-19 at $65
+- **PSA 10**: 11 sales, newest 2026-09-04 at $3,500
+- **PSA 9**: 15 sales, newest 2026-11-12 at $92
+- **PSA 8**: 16 sales, newest 2026-12-19 at $55
+- **PSA 7**: 15 sales, newest 2026-11-28 at $28
+- **PSA 6**: 1 sale, newest 2025-10-07 at $10
+- **PSA 5**: 3 sales, newest 2025-12-03 at $11
+- **PSA 4**: 1 sale, newest 2025-08-28 at $6
+- **PSA 1**: 1 sale, newest 2026-06-01 at $27
+- **CGC 9**: 4 sales, newest 2026-09-10 at $70
+- **CGC 8.5**: 2 sales, newest 2025-04-27 at $22
+- **CGC 8**: 2 sales, newest 2026-11-15 at $17
+- **CGC 7**: 1 sale, newest 2025-02-23 at $10
+- **BGS 9.5**: 1 sale, newest 2024-06-30 at $42
+- **BGS 7.5**: 1 sale, newest 2023-06-11 at $12
+- **CGC 5**: 1 sale, newest 2024-12-26 at $10
+- **CGC 6**: 1 sale, newest 2026-03-30 at $9
+- **CGC 6.5**: 1 sale, newest 2024-08-07 at $10
+- **CGC 7.5**: 3 sales, newest 2026-04-20 at $13
 - **PSA 8.5**: 1 sale, newest 2026-11-09 at $87
 
 ## 2014 Pokémon XY Flashfire Holo Toxicroak Ex #41
@@ -93842,9 +93858,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 5 sales, newest 2026-10-25 at $360
 
 ## 2014 Tidal Storm - Xy5 (Green) - Japanese Swampert #014
-`swampert-japanese-tidal-storm-xy5-green-14` · checked 2026-12-20 · https://alt.xyz/itm/eb2241b9-f14d-456d-b0e6-39b8a1ac4630/sold
+`swampert-japanese-tidal-storm-xy5-green-14` · checked 2026-12-22 · https://alt.xyz/itm/eb2241b9-f14d-456d-b0e6-39b8a1ac4630/sold, https://alt.xyz/itm/8628031c-c39c-42ea-a975-6a615ba3775d/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-06 at $180
+- **PSA 10**: 4 sales, newest 2026-12-06 at $180
+- **PSA 9**: 1 sale, newest 2026-10-16 at $36
+- **CGC 10**: 1 sale, newest 2026-04-12 at $20
 
 ## 2014 Tidal Storm - Xy5 (Green) Japanese 1st Edition Kyogre #31
 `kyogre-japanese-tidal-storm-xy5-green-1st-edition-31` · checked 2026-12-20 · https://alt.xyz/itm/5b7ea0c3-3e64-4775-95e5-bc9fe16b7a0d/sold
