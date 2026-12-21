@@ -11415,3 +11415,5 @@ squirtle-plasma-storm-reverse-holo-24 | ONEREAD-DONE | 2026-12-21 | replaced 5 s
 lugia-ex-japanese-battle-boost-86 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 13 grades
 shaymin-ex-japanese-shiny-collection-1st-edition-21 | ONEREAD-DONE | 2026-12-21 | replaced 30 sales (last 12 months + Alt's span per grade) with 79 from Alt; pop 21 grades
 infernape-plasma-storm-17 | ONEREAD-DONE | 2026-12-21 | replaced 5 sales (last 12 months + Alt's span per grade) with 5 from Alt; pop 15 grades
+virizion-japanese-megalo-cannon-bw9-holo-77 | ONEREAD-DONE | 2026-12-21 | replaced 4 sales (last 12 months + Alt's span per grade) with 27 from Alt; pop 15 grades
+glaceon-plasma-freeze-cracked-ice-23 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 40 from Alt; pop 10 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 436423 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 436483 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -84302,10 +84302,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 2 sales, newest 2026-09-14 at $325
 
 ## 2013 Megalo Cannon - Bw9 Japanese Super Rare Holo Virizion #77
-`virizion-japanese-megalo-cannon-bw9-holo-77` · checked 2026-12-20 · https://alt.xyz/itm/b4a7ff6a-9252-4ded-a34c-bc8baa0e73e0/sold
+`virizion-japanese-megalo-cannon-bw9-holo-77` · checked 2026-12-21 · https://alt.xyz/itm/b4a7ff6a-9252-4ded-a34c-bc8baa0e73e0/sold, https://alt.xyz/itm/e6ad67aa-e944-448d-9f26-ca742ea9b250/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-28 at $649
-- **PSA 8**: 1 sale, newest 2026-11-07 at $200
+- **PSA 10**: 11 sales, newest 2026-10-28 at $649
+- **PSA 9**: 8 sales, newest 2026-04-12 at $57
+- **PSA 8**: 5 sales, newest 2026-11-07 at $200
+- **CGC 10**: 1 sale, newest 2026-01-20 at $81
+- **CGC 5**: 1 sale, newest 2026-11-29 at $25
+- **CGC Pristine 10**: 1 sale, newest 2025-06-22 at $19
 
 ## 2013 Megalo Cannon - Bw9 Japanese Ultra Rare Holo Dusknoir #85
 `dusknoir-japanese-megalo-cannon-bw9-holo-85` · checked 2026-12-21 · https://alt.xyz/itm/6e0fc324-bee7-462c-bb20-3f5e254d3cbb/sold, https://alt.xyz/itm/f60ae514-5f04-468f-983c-e85770a0d28c/sold
@@ -84527,9 +84531,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-11-11 at $60
 
 ## 2013 Pokémon Black & White Plasma Freeze Plf-Cracked Ice Glaceon #23
-`glaceon-plasma-freeze-cracked-ice-23` · checked 2026-12-20 · https://alt.xyz/itm/7212c0d3-5123-4fa6-a598-e5bb61695aaa/sold
+`glaceon-plasma-freeze-cracked-ice-23` · checked 2026-12-21 · https://alt.xyz/itm/7212c0d3-5123-4fa6-a598-e5bb61695aaa/sold, https://alt.xyz/itm/d6f8d647-650c-46cb-a6b4-ac168022f5c3/sold
 
-- **PSA 9**: 3 sales, newest 2026-09-25 at $925
+- **PSA 10**: 1 sale, newest 2024-06-02 at $750
+- **PSA 9**: 16 sales, newest 2026-09-25 at $925
+- **PSA 8**: 10 sales, newest 2026-06-28 at $120
+- **PSA 7**: 6 sales, newest 2025-09-06 at $17
+- **PSA 6**: 2 sales, newest 2026-10-16 at $35
+- **PSA 5**: 3 sales, newest 2026-10-07 at $25
+- **PSA 4**: 2 sales, newest 2026-06-22 at $22
 
 ## 2013 Pokémon Black & White Plasma Storm Player Rewards Hypnotoxic Laser-Holo #123
 `hypnotoxic-laser-holo-plasma-storm-holo-123` · checked 2026-12-20 · https://alt.xyz/itm/046ee98a-f30d-42bc-a7a5-a8d08589ce4f/sold
