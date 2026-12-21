@@ -11593,3 +11593,5 @@ blastoise-ex-japanese-14 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12
 charmander-japanese-ex-battle-boost-9 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 11 from Alt; pop 3 grades
 meloetta-ex-japanese-shiny-collection-11 | ONEREAD-DONE | 2026-12-21 | replaced 12 sales (last 12 months + Alt's span per grade) with 79 from Alt; pop 23 grades
 exeggutor-mr-mime-poliwag-hanafuda-kanto | ONEREAD-DONE | 2026-12-21 | replaced 12 sales (last 12 months + Alt's span per grade) with 51 from Alt; pop 11 grades
+m-aerodactyl-ex-japanese-double-mega-break-set-mawile-luxray-break-promo-183 | ONEREAD-DONE | 2026-12-21 | replaced 4 sales (last 12 months + Alt's span per grade) with 36 from Alt; pop 17 grades
+chansey-lickitung-hanafuda-kanto | ONEREAD-DONE | 2026-12-21 | replaced 11 sales (last 12 months + Alt's span per grade) with 55 from Alt; pop 9 grades

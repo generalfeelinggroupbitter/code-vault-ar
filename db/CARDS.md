@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 442259 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 442335 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -88262,10 +88262,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 9 sales, newest 2026-08-02 at $62
 
 ## 2013 Pokémon Hanafuda Kanto February Chansey/Lickitung
-`chansey-lickitung-hanafuda-kanto` · checked 2026-12-20 · https://alt.xyz/itm/5bc70fed-6bc3-4559-8d91-3ece64b757f4/sold
+`chansey-lickitung-hanafuda-kanto` · checked 2026-12-21 · https://alt.xyz/itm/5bc70fed-6bc3-4559-8d91-3ece64b757f4/sold, https://alt.xyz/itm/a003c5c1-fe7d-4e81-a185-96e9b1c235b5/sold
 
-- **PSA 10**: 10 sales, newest 2026-12-10 at $135
-- **CGC 10**: 1 sale, newest 2026-10-13 at $95
+- **PSA 10**: 16 sales, newest 2026-12-10 at $135
+- **PSA 9**: 15 sales, newest 2026-11-28 at $31
+- **PSA 8**: 3 sales, newest 2025-02-18 at $11
+- **PSA 7**: 1 sale, newest 2025-05-28 at $25
+- **CGC 10**: 6 sales, newest 2026-10-13 at $95
+- **CGC Pristine 10**: 14 sales, newest 2026-11-24 at $59
 
 ## 2013 Pokémon Hanafuda Kanto February Golem/Weezing
 `golem-weezing-hanafuda-kanto` · checked 2026-12-20 · https://alt.xyz/itm/31c4ba3b-d932-473d-bdbd-96140cff2088/sold
@@ -89165,9 +89169,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS Black Label 10**: 2 sales, newest 2025-02-05 at $1,500
 
 ## 2013 Pokémon XY Promo Double Mega Break Set M Aerodactyl Ex M Mawile Ex Luxray Break Japanese M Aerodactyl Ex #183XYP
-`m-aerodactyl-ex-japanese-double-mega-break-set-mawile-luxray-break-promo-183` · checked 2026-12-20 · https://alt.xyz/itm/dbaf6462-8558-4bde-834d-f032e5db3e83/sold
+`m-aerodactyl-ex-japanese-double-mega-break-set-mawile-luxray-break-promo-183` · checked 2026-12-21 · https://alt.xyz/itm/dbaf6462-8558-4bde-834d-f032e5db3e83/sold, https://alt.xyz/itm/fc1b3551-d921-4c6a-9d25-39b150f079ca/sold
 
-- **PSA 10**: 4 sales, newest 2026-10-16 at $134
+- **PSA 10**: 16 sales, newest 2026-10-16 at $134
+- **PSA 9**: 10 sales, newest 2026-12-09 at $49
+- **PSA 8**: 1 sale, newest 2025-07-07 at $28
+- **PSA 5**: 2 sales, newest 2025-01-22 at $25
+- **PSA 1**: 1 sale, newest 2026-05-01 at $46
+- **CGC 10**: 1 sale, newest 2026-04-05 at $31
+- **CGC 8.5**: 1 sale, newest 2025-12-21 at $12
+- **CGC 8**: 1 sale, newest 2025-10-29 at $19
+- **CGC 7**: 1 sale, newest 2026-06-29 at $17
+- **CGC Pristine 10**: 2 sales, newest 2024-12-01 at $44
 
 ## 2013 Pokémon XY Promo Japanese Classroom Participation Prize Pikachu #001XYP
 `pikachu-japanese-promo-1` · checked 2026-12-21 · https://alt.xyz/itm/9f5c4f08-048a-42cd-a401-38820e59f01d/sold, https://alt.xyz/itm/034fa184-07cf-4795-a76b-1a6646c05dbb/sold
