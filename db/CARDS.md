@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 442335 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 442392 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -88290,10 +88290,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 7 sales, newest 2026-08-02 at $276
 
 ## 2013 Pokémon Hanafuda Kanto January Meowth/Tauros
-`meowth-tauros-hanafuda` · checked 2026-12-20 · https://alt.xyz/itm/544e09b4-d0c3-432e-a2c8-2a6ccc58c49b/sold
+`meowth-tauros-hanafuda` · checked 2026-12-21 · https://alt.xyz/itm/544e09b4-d0c3-432e-a2c8-2a6ccc58c49b/sold, https://alt.xyz/itm/40f95ed8-6fb3-4436-baba-995114db229d/sold
 
-- **PSA 10**: 13 sales, newest 2026-12-17 at $120
-- **PSA 8**: 1 sale, newest 2026-11-15 at $56
+- **PSA 10**: 16 sales, newest 2026-12-17 at $120
+- **PSA 9**: 16 sales, newest 2026-10-12 at $45
+- **PSA 8**: 4 sales, newest 2026-11-15 at $56
+- **PSA 7**: 2 sales, newest 2025-07-11 at $40
+- **CGC 10**: 5 sales, newest 2026-11-24 at $38
+- **CGC Pristine 10**: 16 sales, newest 2026-10-31 at $110
 
 ## 2013 Pokémon Hanafuda Kanto Japanese August Onyx/Geodude/Machamp/Electrode #NNO
 `onyx-geodude-machamp-electrode-japanese-hanafuda-kanto` · checked 2026-12-21 · https://alt.xyz/itm/730ede7f-79ce-49cb-a516-7cd310727d0c/sold, https://alt.xyz/itm/257bab65-632f-436a-b19b-5ae1c146c74c/sold
@@ -88822,9 +88826,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-12-10 at $1,380
 
 ## 2013 Pokémon Megalo Cannon Japanese 1st Edition Lapras #13
-`lapras-japanese-megalo-cannon-1st-edition-13` · checked 2026-12-20 · https://alt.xyz/itm/302fe0c3-72f1-4270-9d27-c333904ea71d/sold
+`lapras-japanese-megalo-cannon-1st-edition-13` · checked 2026-12-21 · https://alt.xyz/itm/302fe0c3-72f1-4270-9d27-c333904ea71d/sold, https://alt.xyz/itm/b9c9468b-9399-4133-96a2-592836cfe74e/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-11 at $97
+- **PSA 10**: 7 sales, newest 2026-10-11 at $97
+- **CGC 10**: 1 sale, newest 2026-03-01 at $18
+- **CGC 9**: 1 sale, newest 2025-11-11 at $11
+- **CGC 8.5**: 4 sales, newest 2026-08-21 at $12
+- **CGC Pristine 10**: 1 sale, newest 2026-06-14 at $31
 
 ## 2013 Pokémon Megalo Cannon Japanese 1st Edition Mesprit #29
 `mesprit-japanese-megalo-cannon-1st-edition-29` · checked 2026-12-20 · https://alt.xyz/itm/725ba13f-2524-4c96-8501-9eb2aa6aedac/sold
