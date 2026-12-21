@@ -11258,3 +11258,5 @@ gourgeist-japanese-promo-xyp | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (las
 lugia-ex-plasma-storm-134 | ONEREAD-DONE | 2026-12-21 | replaced 114 sales (last 12 months + Alt's span per grade) with 206 from Alt; pop 39 grades
 giratina-star-promo-bw74 | ONEREAD-DONE | 2026-12-21 | replaced 44 sales (last 12 months + Alt's span per grade) with 135 from Alt; pop 38 grades
 dialga-ex-plasma-blast-99 | ONEREAD-DONE | 2026-12-21 | replaced 62 sales (last 12 months + Alt's span per grade) with 131 from Alt; pop 36 grades
+no-2-trainer-promo-holo | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 22 from Alt; pop 5 grades
+darkrai-star-team-plasma-box-promo-bw73 | ONEREAD-DONE | 2026-12-21 | replaced 147 sales (last 12 months + Alt's span per grade) with 216 from Alt; pop 36 grades

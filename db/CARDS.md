@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 427773 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 427862 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -84516,27 +84516,34 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 2 sales, newest 2026-11-01 at $320
 
 ## 2013 Pokémon Black and White Black Star Promo Team Plasma Box Darkrai #BW73
-`darkrai-star-team-plasma-box-promo-bw73` · checked 2026-12-20 · https://alt.xyz/itm/2905f47b-3861-4a6e-bb2e-0408c5384d6e/sold
+`darkrai-star-team-plasma-box-promo-bw73` · checked 2026-12-21 · https://alt.xyz/itm/2905f47b-3861-4a6e-bb2e-0408c5384d6e/sold, https://alt.xyz/itm/a4c34e79-8f1d-4a73-bb0e-bcfcaa1f18f0/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-12 at $45,000
-- **PSA 9**: 16 sales, newest 2026-11-26 at $1,950
-- **PSA 8**: 16 sales, newest 2026-12-15 at $500
-- **PSA 7**: 16 sales, newest 2026-12-17 at $330
-- **PSA 6**: 14 sales, newest 2026-12-12 at $275
-- **PSA 5**: 4 sales, newest 2026-12-03 at $250
-- **PSA 4**: 2 sales, newest 2026-12-09 at $160
+- **PSA 10**: 14 sales, newest 2026-12-12 at $45,000
+- **PSA 9**: 11 sales, newest 2026-11-26 at $1,950
+- **PSA 8**: 14 sales, newest 2026-12-15 at $500
+- **PSA 7**: 12 sales, newest 2026-12-17 at $330
+- **PSA 6**: 15 sales, newest 2026-12-12 at $275
+- **PSA 5**: 16 sales, newest 2026-12-03 at $250
+- **PSA 4**: 8 sales, newest 2026-12-09 at $160
 - **PSA 3**: 4 sales, newest 2026-10-20 at $260
-- **PSA 1**: 5 sales, newest 2026-12-14 at $240
-- **CGC 10**: 13 sales, newest 2026-12-06 at $1,025
-- **CGC 9**: 16 sales, newest 2026-11-22 at $396
-- **CGC 8.5**: 12 sales, newest 2026-12-06 at $312
-- **CGC 8**: 13 sales, newest 2026-12-13 at $403
+- **PSA 1**: 9 sales, newest 2026-12-14 at $240
+- **CGC 10**: 15 sales, newest 2026-12-06 at $1,025
+- **CGC 9.5**: 16 sales, newest 2026-08-03 at $538
+- **CGC 9**: 15 sales, newest 2026-11-22 at $396
+- **CGC 8.5**: 16 sales, newest 2026-12-06 at $312
+- **CGC 8**: 16 sales, newest 2026-12-13 at $403
 - **CGC 7**: 2 sales, newest 2026-10-10 at $243
-- **BGS 8.5**: 1 sale, newest 2026-11-19 at $358
+- **BGS 8.5**: 2 sales, newest 2026-11-19 at $358
+- **BGS 8**: 2 sales, newest 2024-05-26 at $50
 - **CGC 4**: 1 sale, newest 2026-11-17 at $86
-- **CGC 6.5**: 1 sale, newest 2026-12-13 at $186
-- **CGC 7.5**: 2 sales, newest 2026-12-16 at $209
+- **CGC 4.5**: 1 sale, newest 2024-12-28 at $21
+- **CGC 5**: 1 sale, newest 2026-09-20 at $91
+- **CGC 6.5**: 4 sales, newest 2026-12-13 at $186
+- **CGC 7.5**: 12 sales, newest 2026-12-16 at $209
+- **CGC Authentic**: 3 sales, newest 2026-09-20 at $72
+- **CGC Pristine 10**: 5 sales, newest 2026-11-15 at $15,000
 - **PSA 8.5**: 1 sale, newest 2026-09-23 at $1,100
+- **SGC 8.5**: 1 sale, newest 2022-02-26 at $30
 
 ## 2013 Pokémon Black and White Black Star Promo Team Plasma Box Giratina #BW74
 `giratina-star-promo-bw74` · checked 2026-12-21 · https://alt.xyz/itm/b80f0fe6-3282-4b18-961c-cc7db57eabd1/sold, https://alt.xyz/itm/f0b644c5-4445-45bd-94a4-97496cc03e2b/sold
@@ -86866,10 +86873,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 2 sales, newest 2026-11-04 at $2,999
 
 ## 2013 Pokémon Promo Holo-World Championships No. 2 Trainer
-`no-2-trainer-promo-holo` · checked 2026-12-20 · https://alt.xyz/itm/a7d54b39-6c2c-4841-ae1c-74c2907475f8/sold
+`no-2-trainer-promo-holo` · checked 2026-12-21 · https://alt.xyz/itm/a7d54b39-6c2c-4841-ae1c-74c2907475f8/sold, https://alt.xyz/itm/9e652643-5f39-41ea-a432-19add0c71f4a/sold
 
-- **CGC 10**: 1 sale, newest 2026-11-01 at $144,000
-- **CGC 8.5**: 1 sale, newest 2026-12-01 at $30,000
+- **PSA 9**: 2 sales, newest 2021-10-28 at $65,000
+- **CGC 10**: 6 sales, newest 2026-11-01 at $144,000
+- **CGC 9.5**: 1 sale, newest 2026-02-15 at $30,387
+- **CGC 9**: 4 sales, newest 2026-04-19 at $37,210
+- **CGC 8.5**: 7 sales, newest 2026-12-01 at $30,000
+- **CGC 8**: 2 sales, newest 2026-07-19 at $22,875
 
 ## 2013 Pokémon XY Collection Y Japanese 1st Edition Blastoise Ex #14
 `blastoise-ex-japanese-collection-1st-edition-14` · checked 2026-12-20 · https://alt.xyz/itm/0bb6ebb1-af43-4504-93f8-a296bd5bc6d6/sold
