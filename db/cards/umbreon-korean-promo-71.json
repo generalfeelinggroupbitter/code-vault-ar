@@ -26,14 +26,65 @@
    "g": "CGC 10",
    "usd": 1300,
    "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-07-10",
+   "g": "PSA 10",
+   "usd": 3499,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-06-07",
+   "g": "PSA 10",
+   "usd": 1888,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-03-12",
+   "g": "PSA 10",
+   "usd": 2600,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-02-08",
+   "g": "PSA 10",
+   "usd": 3451,
+   "v": "Alt-reported eBay (auction)"
   }
  ],
  "searched": [
   "Alt"
  ],
  "sources": [
-  "https://alt.xyz/itm/65f47bfd-5a34-4536-92a4-0e68ba436e73/sold"
+  "https://alt.xyz/itm/65f47bfd-5a34-4536-92a4-0e68ba436e73/sold",
+  "https://alt.xyz/itm/011a5443-593e-4360-afc0-c391eb049a35/sold"
  ],
  "note": "Era sweep 2014 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
- "asOf": "2026-12-20"
+ "asOf": "2026-12-21",
+ "pop": [
+  [
+   "PSA 10",
+   10
+  ],
+  [
+   "PSA 9",
+   10
+  ],
+  [
+   "PSA 8",
+   4
+  ],
+  [
+   "PSA 7",
+   2
+  ],
+  [
+   "CGC 10",
+   1
+  ],
+  [
+   "CGC 8.5",
+   1
+  ]
+ ]
 }

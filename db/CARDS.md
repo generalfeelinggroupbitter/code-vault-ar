@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 450212 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 450216 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -89649,8 +89649,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-10-15 at $311
 
 ## 2014 Pokémon Black and White Promo Korean Eevee 2080 Toothbrush Set Umbreon #71
-`umbreon-korean-promo-71` · checked 2026-12-20 · https://alt.xyz/itm/65f47bfd-5a34-4536-92a4-0e68ba436e73/sold
+`umbreon-korean-promo-71` · checked 2026-12-21 · https://alt.xyz/itm/65f47bfd-5a34-4536-92a4-0e68ba436e73/sold, https://alt.xyz/itm/011a5443-593e-4360-afc0-c391eb049a35/sold
 
+- **PSA 10**: 4 sales, newest 2026-07-10 at $3,499
 - **PSA 9**: 1 sale, newest 2026-10-15 at $964
 - **CGC 10**: 1 sale, newest 2026-10-11 at $1,300
 
