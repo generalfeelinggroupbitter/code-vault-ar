@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 435174 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 435320 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -86404,10 +86404,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-10-11 at $26
 
 ## 2013 Pokémon Black and White Plasma Storm Black Kyurem Ex #95
-`black-kyurem-ex-plasma-storm-95` · checked 2026-12-20 · https://alt.xyz/itm/ac8dd1dd-80df-4b33-87e4-d0fe26bf9a7a/sold
+`black-kyurem-ex-plasma-storm-95` · checked 2026-12-21 · https://alt.xyz/itm/ac8dd1dd-80df-4b33-87e4-d0fe26bf9a7a/sold, https://alt.xyz/itm/2f5904ef-5e38-4a8c-bca0-ca5c092cbc81/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-06 at $480
-- **PSA 9**: 5 sales, newest 2026-12-11 at $85
+- **PSA 10**: 16 sales, newest 2026-12-06 at $480
+- **PSA 9**: 13 sales, newest 2026-12-11 at $85
+- **PSA 8**: 15 sales, newest 2026-08-29 at $23
+- **PSA 7**: 11 sales, newest 2026-12-13 at $22
+- **PSA 6**: 1 sale, newest 2026-09-28 at $18
+- **PSA 5**: 2 sales, newest 2026-05-10 at $16
+- **PSA 1**: 1 sale, newest 2026-06-23 at $35
+- **CGC 10**: 3 sales, newest 2026-08-21 at $80
+- **CGC 9**: 5 sales, newest 2026-06-28 at $23
+- **CGC 8.5**: 1 sale, newest 2024-08-11 at $12
+- **CGC 8**: 4 sales, newest 2026-11-15 at $18
+- **CGC 7**: 1 sale, newest 2026-08-30 at $8
+- **BGS 9**: 2 sales, newest 2024-01-05 at $17
+- **BGS 8.5**: 1 sale, newest 2022-07-24 at $21
+- **CGC 7.5**: 1 sale, newest 2026-10-11 at $13
+- **CGC Authentic**: 1 sale, newest 2026-11-01 at $6
+- **CGC Pristine 10**: 2 sales, newest 2026-10-06 at $1,650
 
 ## 2013 Pokémon Black and White Plasma Storm Cobalion Ex #133
 `cobalion-ex-plasma-storm-133` · checked 2026-12-20 · https://alt.xyz/itm/ed0f4f88-05c2-4b10-b002-ec86a36ad33e/sold
@@ -86829,10 +86844,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8.5**: 1 sale, newest 2026-12-15 at $67
 
 ## 2013 Pokémon Black and White Shiny Collection Japanese 1st Edition Torchic #005
-`torchic-japanese-shiny-collection-1st-edition-5` · checked 2026-12-20 · https://alt.xyz/itm/76db2636-c34e-494e-b9a4-f947e5370b25/sold
+`torchic-japanese-shiny-collection-1st-edition-5` · checked 2026-12-21 · https://alt.xyz/itm/76db2636-c34e-494e-b9a4-f947e5370b25/sold, https://alt.xyz/itm/80d89f58-b42f-401a-9252-0b96d47d929b/sold
 
-- **PSA 10**: 8 sales, newest 2026-11-08 at $780
-- **PSA 9**: 9 sales, newest 2026-11-26 at $81
+- **PSA 10**: 15 sales, newest 2026-11-08 at $780
+- **PSA 9**: 15 sales, newest 2026-11-26 at $81
+- **PSA 8**: 15 sales, newest 2026-09-19 at $31
+- **PSA 7**: 1 sale, newest 2026-05-24 at $16
+- **PSA 6**: 6 sales, newest 2026-12-06 at $22
+- **PSA 5**: 1 sale, newest 2023-09-13 at $10
+- **CGC 10**: 9 sales, newest 2026-09-06 at $91
+- **CGC 9.5**: 3 sales, newest 2026-01-18 at $13
+- **CGC 9**: 10 sales, newest 2026-11-06 at $32
+- **CGC 8.5**: 8 sales, newest 2026-12-12 at $20
+- **CGC 8**: 4 sales, newest 2026-09-13 at $11
+- **CGC 7**: 2 sales, newest 2026-11-22 at $17
+- **CGC 6.5**: 2 sales, newest 2026-11-14 at $17
+- **CGC Pristine 10**: 4 sales, newest 2026-11-15 at $436
 
 ## 2013 Pokémon Black and White Shiny Collection Japanese Audino #017
 `audino-japanese-shiny-collection-17` · checked 2026-12-20 · https://alt.xyz/itm/bafab1d6-b47a-48ad-a5a4-8e82a37cb959/sold
