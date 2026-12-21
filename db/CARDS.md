@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 456673 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 456691 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -90133,9 +90133,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 2 sales, newest 2026-07-02 at $56
 
 ## 2014 Pokémon Japanese XY Promo Pokémon Card Gym Pack Gallade Ex #84
-`gallade-ex-japanese-promo-84` · checked 2026-12-20 · https://alt.xyz/itm/8217c885-37fd-40b4-a5c8-3ed90449b622/sold
+`gallade-ex-japanese-promo-84` · checked 2026-12-22 · https://alt.xyz/itm/8217c885-37fd-40b4-a5c8-3ed90449b622/sold, https://alt.xyz/itm/4e0ad3bd-5406-4abd-9107-dbff617c543e/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-19 at $53
+- **PSA 10**: 9 sales, newest 2026-10-19 at $53
+- **PSA 9**: 2 sales, newest 2025-11-20 at $33
+- **PSA 8**: 1 sale, newest 2024-11-29 at $10
 
 ## 2014 Pokémon Japanese XY Promo Pokémon Card Gym Pack Goomy #26
 `goomy-japanese-promo-26` · checked 2026-12-22 · https://alt.xyz/itm/020a7343-1672-4c4d-be19-a716e5ce4364/sold, https://alt.xyz/itm/09467c58-0cca-4433-bc5a-068dfea2aeeb/sold
@@ -93905,9 +93907,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 4 sales, newest 2024-08-01 at $4
 
 ## 2014 Pokémon XY Xerneas Half Deck Japanese Mr. Mime #003
-`mr-mime-japanese-xerneas-half-deck-3` · checked 2026-12-20 · https://alt.xyz/itm/ab9d991f-62bc-439d-9e27-99ffc16cd5e2/sold
+`mr-mime-japanese-xerneas-half-deck-3` · checked 2026-12-22 · https://alt.xyz/itm/ab9d991f-62bc-439d-9e27-99ffc16cd5e2/sold, https://alt.xyz/itm/5a2e0f64-57c2-49c1-b33b-dd7d13c9849f/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-30 at $80
+- **PSA 10**: 7 sales, newest 2026-10-30 at $80
+- **PSA 9**: 1 sale, newest 2026-08-23 at $13
+- **CGC 10**: 2 sales, newest 2026-06-28 at $30
 
 ## 2014 Pokémon XY Xerneas Half Deck Japanese Wigglytuff #002
 `wigglytuff-japanese-xerneas-half-deck-2` · checked 2026-12-22 · https://alt.xyz/itm/6870f36b-5140-45c0-971e-1d76999d4811/sold, https://alt.xyz/itm/a00986e4-ed1b-44c4-a42b-e6888010320d/sold
