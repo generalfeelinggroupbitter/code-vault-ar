@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 442798 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 442855 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -87856,10 +87856,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-15 at $55
 
 ## 2013 Pokémon Collection Y First Edition Japanese M Blastoise Ex #15
-`m-blastoise-ex-japanese-collection-first-15` · checked 2026-12-20 · https://alt.xyz/itm/4ad6405b-5be0-4145-b692-ada9b27de2d1/sold
+`m-blastoise-ex-japanese-collection-first-15` · checked 2026-12-21 · https://alt.xyz/itm/4ad6405b-5be0-4145-b692-ada9b27de2d1/sold, https://alt.xyz/itm/e612a839-a6b7-416e-8f18-9a363950fa37/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-27 at $100
-- **PSA 9**: 2 sales, newest 2026-11-28 at $66
+- **PSA 10**: 16 sales, newest 2026-11-27 at $100
+- **PSA 9**: 12 sales, newest 2026-11-28 at $66
+- **PSA 8**: 2 sales, newest 2026-03-27 at $30
+- **PSA 7**: 1 sale, newest 2026-07-16 at $69
+- **PSA 6**: 2 sales, newest 2025-06-12 at $10
+- **CGC 10**: 4 sales, newest 2026-03-06 at $57
+- **CGC 9.5**: 1 sale, newest 2026-08-11 at $65
+- **CGC 9**: 1 sale, newest 2026-09-27 at $43
 
 ## 2013 Pokémon Collection Y First Edition Japanese Wigglytuff U #43
 `wigglytuff-u-japanese-collection-first-43` · checked 2026-12-20 · https://alt.xyz/itm/80017736-d7c5-418f-bb63-05e8f2cb7e9a/sold
@@ -88335,9 +88341,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 14 sales, newest 2026-11-24 at $59
 
 ## 2013 Pokémon Hanafuda Kanto February Golem/Weezing
-`golem-weezing-hanafuda-kanto` · checked 2026-12-20 · https://alt.xyz/itm/31c4ba3b-d932-473d-bdbd-96140cff2088/sold
+`golem-weezing-hanafuda-kanto` · checked 2026-12-21 · https://alt.xyz/itm/31c4ba3b-d932-473d-bdbd-96140cff2088/sold, https://alt.xyz/itm/7cd790ab-0612-451a-adcf-30f63a2cdae6/sold
 
-- **PSA 10**: 12 sales, newest 2026-12-04 at $100
+- **PSA 10**: 16 sales, newest 2026-12-04 at $100
+- **PSA 9**: 15 sales, newest 2026-11-15 at $26
+- **PSA 8**: 3 sales, newest 2026-05-25 at $50
+- **PSA 7**: 2 sales, newest 2026-08-20 at $25
+- **BGS 9.5**: 1 sale, newest 2024-09-16 at $26
 
 ## 2013 Pokémon Hanafuda Kanto January Dragonite/Gyarados
 `dragonite-gyarados-hanafuda` · checked 2026-12-21 · https://alt.xyz/itm/e8fa0bb1-87a1-40ce-b146-0384b85fe8fd/sold, https://alt.xyz/itm/f76baf92-7c5d-4f49-93d0-44aa79ea4e00/sold
