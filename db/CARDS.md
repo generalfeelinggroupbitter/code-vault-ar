@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 432687 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 432723 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -87375,14 +87375,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-11-15 at $50
 
 ## 2013 Pokémon Megalo Cannon 1st Edition Japanese Dialga Ex Sr #80
-`dialga-ex-sr-japanese-megalo-cannon-1st-edition-80` · checked 2026-12-20 · https://alt.xyz/itm/a55031c9-0cbe-4c51-b7de-2e2962a76706/sold
+`dialga-ex-sr-japanese-megalo-cannon-1st-edition-80` · checked 2026-12-21 · https://alt.xyz/itm/a55031c9-0cbe-4c51-b7de-2e2962a76706/sold, https://alt.xyz/itm/43f7d40d-5924-481d-a110-d472ec164b16/sold
 
-- **PSA 10**: 11 sales, newest 2026-12-15 at $2,500
-- **PSA 9**: 12 sales, newest 2026-12-09 at $861
-- **PSA 8**: 2 sales, newest 2026-11-14 at $666
-- **PSA 7**: 1 sale, newest 2026-12-11 at $288
-- **PSA 3**: 1 sale, newest 2026-10-08 at $124
-- **CGC 10**: 1 sale, newest 2026-11-24 at $1,308
+- **PSA 10**: 16 sales, newest 2026-12-19 at $2,500
+- **PSA 9**: 16 sales, newest 2026-12-09 at $861
+- **PSA 8**: 11 sales, newest 2026-11-14 at $666
+- **PSA 7**: 4 sales, newest 2026-12-11 at $288
+- **PSA 6**: 1 sale, newest 2025-02-12 at $40
+- **PSA 3**: 2 sales, newest 2026-10-08 at $124
+- **PSA 1**: 5 sales, newest 2026-08-16 at $169
+- **CGC 10**: 5 sales, newest 2026-11-24 at $1,308
+- **CGC 9**: 1 sale, newest 2025-08-31 at $143
+- **CGC 7**: 2 sales, newest 2025-09-04 at $158
+- **CGC Pristine 10**: 2 sales, newest 2024-09-21 at $146
 
 ## 2013 Pokémon Megalo Cannon 1st Edition Japanese Genesect Ex #10
 `genesect-ex-japanese-megalo-cannon-1st-edition-10` · checked 2026-12-20 · https://alt.xyz/itm/b85e2960-73f9-495e-8433-1f7944ff6e38/sold
@@ -87516,11 +87521,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9.5**: 2 sales, newest 2026-10-29 at $228
 
 ## 2013 Pokémon XY Japanese Promos Champions Festival #XYP
-`champions-festival-japanese-promo-xyp` · checked 2026-12-20 · https://alt.xyz/itm/60255e75-2f95-4992-a64e-5fe5a6a0e6ae/sold
+`champions-festival-japanese-promo-xyp` · checked 2026-12-21 · https://alt.xyz/itm/60255e75-2f95-4992-a64e-5fe5a6a0e6ae/sold, https://alt.xyz/itm/faa9ec35-80c5-49ff-ae45-6dad5823c610/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-30 at $5,200
-- **PSA 9**: 5 sales, newest 2026-12-06 at $420
-- **CGC 9**: 1 sale, newest 2026-12-11 at $477
+- **CGC 10**: 3 sales, newest 2026-12-13 at $1,290
+- **CGC 9**: 1 sale, newest 2026-11-29 at $990
+- **CGC 8.5**: 1 sale, newest 2024-02-20 at $636
+- **BGS 9**: 1 sale, newest 2026-11-19 at $1,085
+- **CGC Authentic**: 1 sale, newest 2025-11-30 at $372
 
 ## 2013 Pokémon XY Japanese Promos Darkrai #037XYP
 `darkrai-japanese-promo-37` · checked 2026-12-20 · https://alt.xyz/itm/d442da00-e2d4-474b-ae51-dce3d2e823f3/sold
