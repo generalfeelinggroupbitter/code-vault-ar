@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 439650 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 439657 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -84611,9 +84611,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 2 sales, newest 2026-10-15 at $300
 
 ## 2013 Pokémon Black & White Promo Genesect-Holo #BW86
-`genesect-holo-promo-holo-bw86` · checked 2026-12-20 · https://alt.xyz/itm/943336d6-ff76-45e9-9e64-4b3922822d4a/sold
+`genesect-holo-promo-holo-bw86` · checked 2026-12-21 · https://alt.xyz/itm/943336d6-ff76-45e9-9e64-4b3922822d4a/sold, https://alt.xyz/itm/0175eda8-c78c-41ff-9e95-d8a433e48e97/sold
 
-- **PSA 8**: 1 sale, newest 2026-09-30 at $270
+- **PSA 8**: 3 sales, newest 2026-09-30 at $270
+- **PSA 7**: 2 sales, newest 2026-09-18 at $180
 - **PSA 6**: 2 sales, newest 2026-12-04 at $101
 
 ## 2013 Pokémon Black & White Promo Keldeo Ex #BW61
@@ -88557,9 +88558,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-19 at $164
 
 ## 2013 Pokémon XY Japanese Promos Lass's Special #289XYP
-`lasss-special-japanese-promo-289` · checked 2026-12-20 · https://alt.xyz/itm/6927f99a-e74f-4b3b-8b33-4c0173936e0e/sold
+`lasss-special-japanese-promo-289` · checked 2026-12-21 · https://alt.xyz/itm/6927f99a-e74f-4b3b-8b33-4c0173936e0e/sold, https://alt.xyz/itm/5e8c65f9-b6b4-4fa8-a0fa-fe340e9ea904/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-16 at $275
+- **PSA 10**: 3 sales, newest 2026-12-16 at $275
+- **PSA 9**: 2 sales, newest 2026-10-14 at $7
 
 ## 2013 Pokémon XY Japanese Promos Magikarp #XYP
 `magikarp-japanese-promo-xyp` · checked 2026-12-21 · https://alt.xyz/itm/0e09e197-b782-4732-a8da-87bba4eac9ec/sold, https://alt.xyz/itm/39372446-bb00-4ea5-998f-a3f75fd42480/sold
