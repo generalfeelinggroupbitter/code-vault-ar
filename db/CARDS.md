@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 449447 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 449485 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -90273,11 +90273,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 16 sales, newest 2026-12-17 at $248
 
 ## 2014 Pokémon Tidal Storm Japanese 1st Edition Primal Kyogre Ex #73
-`primal-kyogre-ex-japanese-tidal-storm-1st-edition-73` · checked 2026-12-20 · https://alt.xyz/itm/1a2847a3-36e6-4cdc-b487-0bdbecc383c5/sold
+`primal-kyogre-ex-japanese-tidal-storm-1st-edition-73` · checked 2026-12-21 · https://alt.xyz/itm/1a2847a3-36e6-4cdc-b487-0bdbecc383c5/sold, https://alt.xyz/itm/4219d092-b877-4fbd-a6a4-85f1e0bc71fc/sold
 
-- **PSA 10**: 12 sales, newest 2026-12-01 at $1,080
-- **PSA 9**: 1 sale, newest 2026-09-26 at $284
+- **PSA 10**: 16 sales, newest 2026-12-01 at $1,080
+- **PSA 9**: 7 sales, newest 2026-09-26 at $284
+- **PSA 8**: 5 sales, newest 2026-02-22 at $104
+- **PSA 7**: 2 sales, newest 2026-08-18 at $178
+- **BGS 10**: 2 sales, newest 2024-07-21 at $320
+- **BGS 9.5**: 2 sales, newest 2026-06-16 at $546
 - **BGS 9**: 1 sale, newest 2026-11-08 at $276
+- **CGC Pristine 10**: 2 sales, newest 2026-09-27 at $999
 
 ## 2014 Pokémon Wild Blaze 1st Edition Japanese Butterfree #3
 `butterfree-japanese-wild-blaze-1st-edition-3` · checked 2026-12-20 · https://alt.xyz/itm/7220ed6e-f989-4e54-889c-c96ac3b9a840/sold
@@ -90431,10 +90436,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-12-13 at $147
 
 ## 2014 Pokémon XY 5 Tidal Storm Japanese Kyogre Ex #72
-`kyogre-ex-japanese-5-tidal-storm-72` · checked 2026-12-20 · https://alt.xyz/itm/25c0f80f-53e3-4a9d-8b29-6b3aba9611cf/sold
+`kyogre-ex-japanese-5-tidal-storm-72` · checked 2026-12-21 · https://alt.xyz/itm/25c0f80f-53e3-4a9d-8b29-6b3aba9611cf/sold, https://alt.xyz/itm/06c422ae-4be4-47d1-bb8a-85ade2c5378e/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-08 at $1,986
-- **PSA 8**: 1 sale, newest 2026-12-11 at $270
+- **PSA 10**: 8 sales, newest 2026-10-08 at $2,000
+- **PSA 9**: 4 sales, newest 2026-01-04 at $186
+- **PSA 8**: 2 sales, newest 2026-12-11 at $270
+- **PSA 6**: 1 sale, newest 2026-04-24 at $61
+- **PSA 4**: 2 sales, newest 2025-12-28 at $36
+- **BGS 9.5**: 1 sale, newest 2025-04-04 at $96
 
 ## 2014 Pokémon XY 5 Tidal Storm Unlimited Japanese Bidoof #58
 `bidoof-japanese-5-tidal-storm-58` · checked 2026-12-20 · https://alt.xyz/itm/e677dfdf-725a-4a1e-ba58-0856f34d7f8a/sold
