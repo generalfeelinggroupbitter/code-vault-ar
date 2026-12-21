@@ -11811,3 +11811,5 @@ mudkip-japanese-5-tidal-storm-12 | ONEREAD-DONE | 2026-12-22 | replaced 6 sales 
 m-gengar-ex-japanese-phantom-gate-xy4-1st-edition-97 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 4 from Alt; pop 10 grades
 camerupt-ex-japanese-gaia-volcano-xy5-yellow-1st-edition-72 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 39 from Alt; pop 10 grades
 victini-promo-xy189 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 57 from Alt; pop 18 grades
+m-kangaskhan-ex-japanese-wild-blaze-90 | ONEREAD-DONE | 2026-12-22 | replaced 6 sales (last 12 months + Alt's span per grade) with 35 from Alt; pop 15 grades
+sharpedo-ex-japanese-tidal-storm-1st-edition-74 | ONEREAD-DONE | 2026-12-22 | replaced 8 sales (last 12 months + Alt's span per grade) with 33 from Alt; pop 9 grades
