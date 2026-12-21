@@ -11834,3 +11834,5 @@ gengar-spirit-link-japanese-promo-55 | ONEREAD-DONE | 2026-12-22 | replaced 11 s
 florges-ex-phantom-forces-116 | ONEREAD-DONE | 2026-12-22 | replaced 4 sales (last 12 months + Alt's span per grade) with 74 from Alt; pop 26 grades
 hoenn-region-full-of-nature-scrap-5 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 22 from Alt; pop 6 grades
 tyrantrum-ex-star-promo-xy70 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 33 from Alt; pop 27 grades
+kyogre-ex-japanese-tidal-storm-1st-edition-31 | ONEREAD-DONE | 2026-12-22 | replaced 5 sales (last 12 months + Alt's span per grade) with 19 from Alt; pop 7 grades
+gym-badge-promo-xy204 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 78 from Alt; pop 18 grades

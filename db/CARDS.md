@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 453421 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 453511 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -90359,9 +90359,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-21 at $100
 
 ## 2014 Pokémon Tidal Storm 1st Edition Japanese Kyogre Ex #31
-`kyogre-ex-japanese-tidal-storm-1st-edition-31` · checked 2026-12-20 · https://alt.xyz/itm/31fdf4a2-1c21-4291-8e18-a78bbce3a101/sold
+`kyogre-ex-japanese-tidal-storm-1st-edition-31` · checked 2026-12-22 · https://alt.xyz/itm/31fdf4a2-1c21-4291-8e18-a78bbce3a101/sold, https://alt.xyz/itm/f97af523-d681-4f82-b653-626c28fab6ec/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-19 at $74
+- **PSA 10**: 16 sales, newest 2026-12-19 at $74
+- **PSA 9**: 3 sales, newest 2026-08-20 at $35
 
 ## 2014 Pokémon Tidal Storm 1st Edition Japanese Milotic #23
 `milotic-japanese-tidal-storm-1st-edition-23` · checked 2026-12-20 · https://alt.xyz/itm/c349b05e-8aa5-4378-b5c3-2a22b8f23d62/sold
@@ -92525,10 +92526,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 3 sales, newest 2026-12-18 at $70
 
 ## 2014 Pokémon XY Promo Gym Badge #XY204
-`gym-badge-promo-xy204` · checked 2026-12-20 · https://alt.xyz/itm/5170290f-51b9-4086-928d-3f9615f6177a/sold
+`gym-badge-promo-xy204` · checked 2026-12-22 · https://alt.xyz/itm/5170290f-51b9-4086-928d-3f9615f6177a/sold, https://alt.xyz/itm/d3f04bb5-362a-40d3-9ed1-c0b6661d692a/sold
 
-- **PSA 9**: 1 sale, newest 2026-11-08 at $100
+- **PSA 10**: 7 sales, newest 2026-08-09 at $630
+- **PSA 9**: 15 sales, newest 2026-11-08 at $100
+- **PSA 8**: 16 sales, newest 2026-06-04 at $112
+- **PSA 7**: 7 sales, newest 2026-11-26 at $45
 - **CGC 10**: 1 sale, newest 2026-11-10 at $380
+- **CGC 9**: 3 sales, newest 2026-06-01 at $60
+- **CGC 8.5**: 6 sales, newest 2026-06-21 at $50
+- **CGC 8**: 8 sales, newest 2026-06-23 at $45
+- **CGC 7**: 1 sale, newest 2025-05-21 at $35
+- **CGC 6.5**: 1 sale, newest 2026-04-23 at $26
+- **CGC 7.5**: 5 sales, newest 2026-05-05 at $40
+- **PSA Authentic**: 8 sales, newest 2026-11-09 at $142
 
 ## 2014 Pokémon XY Promo Holo Blastoise Ex #XY30
 `blastoise-ex-promo-holo-xy30` · checked 2026-12-22 · https://alt.xyz/itm/922fe875-d215-4e5c-8cad-991607f392d8/sold, https://alt.xyz/itm/643e6389-90f2-4bf4-a680-27fcf625f616/sold
