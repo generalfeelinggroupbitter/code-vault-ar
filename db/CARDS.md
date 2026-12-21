@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 426960 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 426984 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -79219,12 +79219,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-10-02 at $850
 
 ## 2012 Pokémon Black & White Dragon Vault Bagon #6
-`bagon-dragon-vault-holo-6` · checked 2026-12-20 · https://alt.xyz/itm/0514cd1d-30e7-4d53-b386-7bab3ba81c40/sold, https://alt.xyz/itm/debe4b43-9e4f-47b2-ab5d-1c916d384685/sold, https://alt.xyz/itm/4b9c77dd-4364-4b03-a35f-f965380c9ed5/sold
+`bagon-dragon-vault-holo-6` · checked 2026-12-21 · https://alt.xyz/itm/0514cd1d-30e7-4d53-b386-7bab3ba81c40/sold, https://alt.xyz/itm/debe4b43-9e4f-47b2-ab5d-1c916d384685/sold, https://alt.xyz/itm/4b9c77dd-4364-4b03-a35f-f965380c9ed5/sold, https://alt.xyz/itm/7625ab0b-48eb-4a82-8365-9478228cd7b8/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-19 at $1,860
-- **PSA 9**: 3 sales, newest 2026-11-10 at $199
-- **PSA 8**: 1 sale, newest 2026-12-01 at $70
-- **CGC 10**: 2 sales, newest 2026-11-10 at $130
+- **PSA 10**: 5 sales, newest 2026-11-19 at $1,860
+- **PSA 9**: 4 sales, newest 2026-07-27 at $110
+- **PSA 8**: 1 sale, newest 2025-01-13 at $10
+- **CGC 10**: 4 sales, newest 2026-11-10 at $130
+- **CGC 9**: 3 sales, newest 2026-09-24 at $34
+- **CGC 8.5**: 2 sales, newest 2026-02-01 at $18
 - **CGC 8**: 1 sale, newest 2026-11-29 at $80
 
 ## 2012 Pokémon Black & White Dragon Vault Cosmos Holo Salamence #8
@@ -83886,10 +83888,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 2 sales, newest 2026-05-31 at $37
 
 ## 2012 Pokémon World Championships Promo Pesadelo Prism Darkrai Ex #63
-`darkrai-ex-world-championships-promo-63` · checked 2026-12-20 · https://alt.xyz/itm/2238b176-6532-417b-8436-35d6e9f4fe05/sold
+`darkrai-ex-world-championships-promo-63` · checked 2026-12-21 · https://alt.xyz/itm/2238b176-6532-417b-8436-35d6e9f4fe05/sold, https://alt.xyz/itm/09a00d47-5bf2-47c6-b9a2-84f068bd9a1a/sold
 
-- **PSA 8**: 1 sale, newest 2026-10-04 at $142
+- **PSA 9**: 6 sales, newest 2026-08-18 at $200
+- **PSA 8**: 2 sales, newest 2026-10-04 at $142
 - **PSA 7**: 1 sale, newest 2026-10-01 at $70
+- **PSA 6**: 4 sales, newest 2026-10-07 at $31
+- **PSA 5**: 2 sales, newest 2026-05-11 at $16
 
 ## 2012 Pokémon World Championships Promo World Championships Staff Tropical Beach #BW50
 `tropical-beach-world-championships-promo-staff-bw50` · checked 2026-12-21 · https://alt.xyz/itm/cd5c9145-f2f8-4f4d-92de-13958399d883/sold, https://alt.xyz/itm/dc988c22-7b2d-4ba2-b9e7-00d14e4d5cd2/sold

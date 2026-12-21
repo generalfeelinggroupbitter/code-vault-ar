@@ -11226,3 +11226,5 @@ chandelure-next-destinies-holo-20 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales
 groudon-ex-dark-explorers-54 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 39 from Alt; pop 18 grades
 sigilyph-dragons-exalted-52 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 16 grades
 axew-japanese-expansion-pack-dragon-selection-1st-edition-12 | MACHINE-FAIL | 2026-12-21 | no exact match in Alt search; Alt showed: nothing
+bagon-dragon-vault-holo-6 | ONEREAD-DONE | 2026-12-21 | replaced 9 sales (last 12 months + Alt's span per grade) with 20 from Alt; pop 12 grades
+darkrai-ex-world-championships-promo-63 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 15 from Alt; pop 7 grades
