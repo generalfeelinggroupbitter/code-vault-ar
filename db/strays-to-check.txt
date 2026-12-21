@@ -2524,3 +2524,6 @@ regigigas-star-promo-xy82 | PSA 6 | $3 | 2025-12-07 | Alt-reported eBay (auction
 m-charizard-ex-flashfire-holo-69 | CGC 7.5 | $43 | 2024-12-10 | Alt-reported eBay (auction) | grade median $186 | OPEN
 m-charizard-ex-flashfire-holo-69 | BGS 8 | $52 | 2023-11-19 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $240 | OPEN
 m-charizard-ex-flashfire-holo-69 | BGS 9.5 | $152 | 2022-11-15 | Alt-reported eBay (auction) | grade median $700 | OPEN
+charizard-ex-japanese-promo-30 | PSA 3 | $7 | 2024-04-19 | Alt-reported eBay (auction) | grade median $38 | OPEN
+charizard-ex-japanese-promo-30 | PSA 1 | $18 | 2024-01-25 | Alt-reported eBay (auction) | grade median $100 | OPEN
+charizard-ex-japanese-promo-30 | PSA 2 | $4 | 2021-10-24 | Alt-reported eBay (auction) | grade median $31 | OPEN

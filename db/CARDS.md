@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 451417 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 451571 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -91750,15 +91750,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1**: 1 sale, newest 2024-01-23 at $322
 
 ## 2014 Pokémon XY Japanese Promo Corocoro Magazine Charizard Ex #030XYP
-`charizard-ex-japanese-promo-30` · checked 2026-12-20 · https://alt.xyz/itm/fafa4904-7753-4b0b-80ff-1c46750ced3a/sold
+`charizard-ex-japanese-promo-30` · checked 2026-12-22 · https://alt.xyz/itm/fafa4904-7753-4b0b-80ff-1c46750ced3a/sold, https://alt.xyz/itm/8d2fdf5c-9fce-47d9-84a3-2212e997988b/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-10 at $550
-- **PSA 9**: 12 sales, newest 2026-12-08 at $169
-- **PSA 8**: 6 sales, newest 2026-12-13 at $110
-- **PSA 7**: 1 sale, newest 2026-12-10 at $66
-- **PSA 6**: 1 sale, newest 2026-11-24 at $90
-- **PSA 3**: 1 sale, newest 2026-10-27 at $95
-- **PSA 1**: 7 sales, newest 2026-12-18 at $86
+- **PSA 10**: 15 sales, newest 2026-12-10 at $550
+- **PSA 9**: 16 sales, newest 2026-12-20 at $134
+- **PSA 8**: 16 sales, newest 2026-12-13 at $110
+- **PSA 7**: 16 sales, newest 2026-12-10 at $66
+- **PSA 6**: 15 sales, newest 2026-11-24 at $90
+- **PSA 5**: 14 sales, newest 2026-10-28 at $34
+- **PSA 4**: 2 sales, newest 2026-04-04 at $40
+- **PSA 3**: 6 sales, newest 2026-11-09 at $35
+- **PSA 2**: 3 sales, newest 2026-11-16 at $31
+- **PSA 1**: 15 sales, newest 2026-12-18 at $86
+- **CGC 4.5**: 1 sale, newest 2025-02-20 at $19
+- **Factory Sealed**: 4 sales, newest 2026-12-07 at $253
 
 ## 2014 Pokémon XY Japanese Promo V Jump November Gengar Spirit Link #055XYP
 `gengar-spirit-link-japanese-promo-55` · checked 2026-12-20 · https://alt.xyz/itm/e83ebca9-ee5f-435c-bc7e-e68d324ad757/sold
@@ -91786,12 +91791,31 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-12-16 at $165
 
 ## 2014 Pokémon XY M Blastoise Ex #30
-`m-blastoise-ex-30` · checked 2026-12-20 · https://alt.xyz/itm/ce95bd55-81fa-4741-87c0-400f88a76b7a/sold
+`m-blastoise-ex-30` · checked 2026-12-22 · https://alt.xyz/itm/ce95bd55-81fa-4741-87c0-400f88a76b7a/sold, https://alt.xyz/itm/e642253e-3a94-42d9-92c6-93bedc3864fc/sold
 
-- **PSA 10**: 13 sales, newest 2026-12-05 at $629
-- **PSA 9**: 5 sales, newest 2026-12-17 at $106
-- **PSA 8**: 3 sales, newest 2026-10-19 at $60
-- **PSA 7**: 1 sale, newest 2026-11-07 at $50
+- **PSA 10**: 14 sales, newest 2026-12-05 at $629
+- **PSA 9**: 15 sales, newest 2026-12-17 at $106
+- **PSA 8**: 15 sales, newest 2026-10-19 at $60
+- **PSA 7**: 10 sales, newest 2026-11-07 at $50
+- **PSA 6**: 8 sales, newest 2026-06-16 at $23
+- **PSA 5**: 6 sales, newest 2026-11-08 at $40
+- **PSA 4**: 1 sale, newest 2025-11-23 at $11
+- **PSA 3**: 1 sale, newest 2022-07-08 at $6
+- **PSA 2**: 1 sale, newest 2026-07-02 at $24
+- **PSA 1**: 3 sales, newest 2026-10-11 at $48
+- **CGC 10**: 1 sale, newest 2026-07-22 at $110
+- **CGC 9**: 3 sales, newest 2026-03-17 at $45
+- **CGC 8.5**: 4 sales, newest 2026-08-16 at $22
+- **CGC 8**: 4 sales, newest 2025-12-30 at $28
+- **BGS 9.5**: 1 sale, newest 2025-03-11 at $95
+- **BGS 9**: 1 sale, newest 2026-02-13 at $41
+- **BGS 8.5**: 1 sale, newest 2026-08-29 at $30
+- **BGS 8**: 1 sale, newest 2025-12-23 at $19
+- **CGC 6**: 1 sale, newest 2026-08-31 at $11
+- **CGC 6.5**: 1 sale, newest 2026-12-13 at $11
+- **CGC 7.5**: 1 sale, newest 2026-04-05 at $67
+- **CGC Authentic**: 3 sales, newest 2026-08-09 at $11
+- **PSA 8.5**: 1 sale, newest 2021-03-10 at $24
 
 ## 2014 Pokémon XY M Venusaur Ex #2
 `m-venusaur-ex-2` · checked 2026-12-20 · https://alt.xyz/itm/ccce46f8-5cc2-4271-b37c-13c11ad73b3f/sold

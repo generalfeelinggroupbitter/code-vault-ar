@@ -11773,3 +11773,5 @@ charizard-ex-flashfire-11 | ONEREAD-DONE | 2026-12-22 | replaced 41 sales (last 
 regigigas-star-promo-xy82 | ONEREAD-DONE | 2026-12-22 | replaced 11 sales (last 12 months + Alt's span per grade) with 81 from Alt; pop 31 grades
 flareon-korean-promo-66 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 3 from Alt; pop 5 grades
 m-charizard-ex-flashfire-holo-69 | ONEREAD-DONE | 2026-12-22 | replaced 145 sales (last 12 months + Alt's span per grade) with 323 from Alt; pop 53 grades
+m-blastoise-ex-30 | ONEREAD-DONE | 2026-12-22 | replaced 22 sales (last 12 months + Alt's span per grade) with 97 from Alt; pop 31 grades
+charizard-ex-japanese-promo-30 | ONEREAD-DONE | 2026-12-22 | replaced 44 sales (last 12 months + Alt's span per grade) with 123 from Alt; pop 22 grades
