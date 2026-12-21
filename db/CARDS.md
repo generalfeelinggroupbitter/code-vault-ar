@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 452636 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 452662 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -90494,10 +90494,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-10-07 at $75
 
 ## 2014 Pokémon World Championships Promo Plasma Power Latias Ex #85
-`latias-ex-world-championships-plasma-power-promo-85` · checked 2026-12-20 · https://alt.xyz/itm/c34bdeec-6c1e-4295-a4bd-390839a6a75e/sold
+`latias-ex-world-championships-plasma-power-promo-85` · checked 2026-12-22 · https://alt.xyz/itm/c34bdeec-6c1e-4295-a4bd-390839a6a75e/sold, https://alt.xyz/itm/04472139-c3df-426b-baed-8a6625bb696c/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-01 at $510
-- **PSA 9**: 2 sales, newest 2026-11-01 at $51
+- **PSA 10**: 2 sales, newest 2026-11-01 at $510
+- **PSA 9**: 6 sales, newest 2026-11-01 at $51
+- **PSA 8**: 1 sale, newest 2026-08-09 at $51
+- **PSA 6**: 1 sale, newest 2026-04-05 at $10
+- **CGC 8.5**: 1 sale, newest 2025-02-21 at $200
+- **CGC 8**: 1 sale, newest 2024-02-02 at $14
+- **CGC 3.5**: 1 sale, newest 2026-08-24 at $8
+- **CGC Authentic**: 1 sale, newest 2026-08-30 at $19
 
 ## 2014 Pokémon World Championships Punch Cancelled No. 1 Trainer
 `no-1-trainer-world-championships` · checked 2026-12-21 · https://alt.xyz/itm/77bf6fa6-c3bc-4d58-a6fa-24e20ea04c47/sold, https://alt.xyz/itm/33f7ccd0-c465-4d1a-94c9-0e787b21ce98/sold
@@ -93375,9 +93381,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-09-26 at $130
 
 ## 2014 XY & XY Break Promo Japanese Corocoro Ichiban! Pokémon Card Game XY Intense Fight Guide Lucario #66
-`lucario-japanese-break-promo-66` · checked 2026-12-20 · https://alt.xyz/itm/e40d1042-2a56-4c10-be8d-065de98103a9/sold
+`lucario-japanese-break-promo-66` · checked 2026-12-22 · https://alt.xyz/itm/e40d1042-2a56-4c10-be8d-065de98103a9/sold, https://alt.xyz/itm/14a13fd2-e5ad-444d-b807-543af7cd3662/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-02 at $525
+- **PSA 10**: 12 sales, newest 2026-10-02 at $525
+- **PSA 9**: 1 sale, newest 2026-05-28 at $60
+- **PSA 8**: 2 sales, newest 2025-12-06 at $75
+- **PSA 6**: 1 sale, newest 2024-02-12 at $6
+- **CGC 9**: 1 sale, newest 2025-10-19 at $16
 
 ## 2014 XY & XY Break Promo Japanese Pokémon Summer's Thanksgiving 2014 Participation Prize Poke Tv's Ad Pikachu #56
 `poke-tvs-ad-pikachu-japanese-break-promo-56` · checked 2026-12-21 · https://alt.xyz/itm/a646c8fd-d5cb-4074-a459-3999fc9e71a7/sold, https://alt.xyz/itm/079050b3-fa84-4f03-b38c-787e7cde9451/sold
