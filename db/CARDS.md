@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 432109 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 432202 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -84283,11 +84283,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-12-17 at $90
 
 ## 2013 Plasma Blast English Palkia Ex #66
-`palkia-ex-plasma-blast-66` · checked 2026-12-20 · https://alt.xyz/itm/a0942ec6-e572-433e-9f6a-717e029e7aa7/sold
+`palkia-ex-plasma-blast-66` · checked 2026-12-21 · https://alt.xyz/itm/a0942ec6-e572-433e-9f6a-717e029e7aa7/sold, https://alt.xyz/itm/a405d188-3a78-484b-8f09-dcede61528bc/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-18 at $8,100
-- **PSA 9**: 1 sale, newest 2026-10-04 at $1,000
-- **PSA 8**: 2 sales, newest 2026-10-11 at $100
+- **PSA 10**: 7 sales, newest 2026-10-18 at $8,100
+- **PSA 9**: 16 sales, newest 2026-10-04 at $1,000
+- **PSA 8**: 13 sales, newest 2026-10-11 at $100
+- **PSA 7**: 8 sales, newest 2026-10-05 at $79
+- **PSA 6**: 2 sales, newest 2026-06-28 at $30
+- **PSA 5**: 3 sales, newest 2026-10-28 at $48
+- **PSA 3**: 2 sales, newest 2022-07-23 at $7
+- **CGC 10**: 1 sale, newest 2026-06-08 at $150
+- **CGC 9**: 3 sales, newest 2026-09-13 at $70
+- **CGC 8.5**: 5 sales, newest 2026-11-30 at $38
+- **CGC 8**: 1 sale, newest 2026-11-14 at $80
+- **CGC 7**: 1 sale, newest 2026-10-16 at $25
+- **CGC 6.5**: 1 sale, newest 2026-10-11 at $16
+- **CGC Authentic**: 2 sales, newest 2026-08-02 at $12
 
 ## 2013 Plasma Freeze English Heatran Ex #109
 `heatran-ex-plasma-freeze-109` · checked 2026-12-21 · https://alt.xyz/itm/b9f940a6-4731-46f9-82b8-61b31c3903cb/sold, https://alt.xyz/itm/46ab20ec-ce18-4d87-a1ea-a10a1df5f1d4/sold
@@ -85501,11 +85512,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 2 sales, newest 2026-09-22 at $76
 
 ## 2013 Pokémon Black and White Plasma Blast Genesect Ex #11
-`genesect-ex-plasma-blast-11` · checked 2026-12-20 · https://alt.xyz/itm/8b0b9541-c1e0-49ea-8a27-6b70bab977f1/sold
+`genesect-ex-plasma-blast-11` · checked 2026-12-21 · https://alt.xyz/itm/8b0b9541-c1e0-49ea-8a27-6b70bab977f1/sold, https://alt.xyz/itm/71a8d802-53a5-4a17-8802-5e438e98ae33/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-06 at $8,000
-- **PSA 9**: 1 sale, newest 2026-10-07 at $400
-- **PSA 8**: 1 sale, newest 2026-09-30 at $100
+- **PSA 10**: 5 sales, newest 2026-10-06 at $8,000
+- **PSA 9**: 15 sales, newest 2026-10-07 at $400
+- **PSA 8**: 7 sales, newest 2026-09-30 at $100
+- **PSA 7**: 2 sales, newest 2026-06-01 at $35
+- **PSA 5**: 2 sales, newest 2023-04-26 at $12
+- **PSA 2**: 1 sale, newest 2026-05-06 at $10
+- **CGC 9**: 2 sales, newest 2026-09-04 at $45
+- **CGC 7.5**: 1 sale, newest 2026-10-31 at $24
 
 ## 2013 Pokémon Black and White Plasma Blast Holo Blastoise #16
 `blastoise-plasma-blast-holo-16` · checked 2026-12-21 · https://alt.xyz/itm/3daba091-6d13-4634-8e1b-2a80dcfa2e66/sold, https://alt.xyz/itm/8d24ab95-056e-4521-bf6c-c2f5e1449732/sold, https://alt.xyz/itm/6aeb06ed-42b8-47f8-b842-27b68bf1cb2d/sold, https://alt.xyz/itm/ac55a065-05ca-423f-a6a7-3d00eadc24ac/sold
