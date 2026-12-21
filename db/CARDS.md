@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 463691 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 463791 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -98180,12 +98180,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 5**: 1 sale, newest 2026-10-18 at $288
 
 ## 2015 Pokémon XY Japanese Emerald Break M Rayquaza Ex #86
-`m-rayquaza-ex-japanese-86` · checked 2026-12-20 · https://alt.xyz/itm/862d3d18-cf4c-487a-ae2a-022f890599e7/sold
+`m-rayquaza-ex-japanese-86` · checked 2026-12-22 · https://alt.xyz/itm/862d3d18-cf4c-487a-ae2a-022f890599e7/sold, https://alt.xyz/itm/f8ea3934-b95d-48f5-8b93-a26bf16fb367/sold
 
-- **PSA 10**: 9 sales, newest 2026-12-03 at $3,721
-- **PSA 9**: 1 sale, newest 2026-11-19 at $1,497
-- **PSA 4**: 1 sale, newest 2026-09-27 at $435
+- **PSA 10**: 16 sales, newest 2026-12-03 at $3,721
+- **PSA 9**: 9 sales, newest 2026-11-19 at $1,497
+- **PSA 8**: 1 sale, newest 2026-02-12 at $530
+- **PSA 7**: 1 sale, newest 2025-04-15 at $121
+- **PSA 4**: 2 sales, newest 2026-09-27 at $435
 - **CGC 8**: 1 sale, newest 2026-10-25 at $600
+- **CGC 7**: 1 sale, newest 2026-04-05 at $324
+- **BGS 10**: 1 sale, newest 2025-08-18 at $4,050
+- **BGS 9.5**: 2 sales, newest 2025-03-21 at $268
+- **CGC Authentic**: 1 sale, newest 2026-11-08 at $360
+- **CGC Pristine 10**: 3 sales, newest 2026-05-21 at $7,000
 
 ## 2015 Pokémon XY Japanese Promos Blue Shock Red Flash Skyla #164XYP
 `skyla-japanese-promo-164` · checked 2026-12-20 · https://alt.xyz/itm/0d4cf2a7-cf63-40c4-8af3-ba0fbb79155e/sold
@@ -98378,17 +98385,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 4 sales, newest 2026-10-10 at $72
 
 ## 2015 Pokémon XY Primal Clash Holo Kyogre Ex #54
-`kyogre-ex-primal-clash-holo-54` · checked 2026-12-20 · https://alt.xyz/itm/48b7e7f1-2ba4-4cca-bd12-8107d9048212/sold
+`kyogre-ex-primal-clash-holo-54` · checked 2026-12-22 · https://alt.xyz/itm/48b7e7f1-2ba4-4cca-bd12-8107d9048212/sold, https://alt.xyz/itm/5127aaee-17db-4e1d-935f-0e716b23eda7/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-19 at $4,500
-- **PSA 9**: 1 sale, newest 2026-10-10 at $190
-- **PSA 8**: 7 sales, newest 2026-11-27 at $75
-- **PSA 7**: 3 sales, newest 2026-11-07 at $50
+- **PSA 10**: 16 sales, newest 2026-10-19 at $4,500
+- **PSA 9**: 15 sales, newest 2026-10-10 at $190
+- **PSA 8**: 15 sales, newest 2026-11-27 at $75
+- **PSA 7**: 8 sales, newest 2026-11-07 at $50
+- **PSA 6**: 1 sale, newest 2026-03-22 at $13
+- **PSA 5**: 1 sale, newest 2024-02-08 at $9
 - **PSA 1**: 1 sale, newest 2026-09-27 at $84
-- **CGC 10**: 1 sale, newest 2026-09-25 at $250
-- **CGC 8**: 1 sale, newest 2026-11-20 at $146
+- **CGC 10**: 6 sales, newest 2026-09-25 at $250
+- **CGC 9**: 4 sales, newest 2026-07-19 at $36
+- **CGC 8.5**: 6 sales, newest 2026-09-15 at $40
+- **CGC 8**: 8 sales, newest 2026-11-20 at $146
 - **BGS 9**: 1 sale, newest 2026-09-30 at $51
-- **BGS 8.5**: 1 sale, newest 2026-12-07 at $75
+- **BGS 8.5**: 3 sales, newest 2026-12-07 at $75
+- **BGS 5.5**: 1 sale, newest 2026-04-08 at $23
+- **CGC 5.5**: 1 sale, newest 2026-04-02 at $9
+- **CGC 6**: 1 sale, newest 2026-10-25 at $16
+- **CGC 6.5**: 2 sales, newest 2026-11-22 at $12
+- **CGC 7.5**: 1 sale, newest 2026-02-01 at $8
 
 ## 2015 Pokémon XY Primal Clash Holo M Gardevoir Ex #106
 `m-gardevoir-ex-primal-clash-holo-106` · checked 2026-12-20 · https://alt.xyz/itm/bce764a6-6639-42e7-9d42-c6d101ba1fd1/sold
