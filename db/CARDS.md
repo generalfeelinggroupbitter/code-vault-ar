@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 429768 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 429883 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -85345,18 +85345,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-12-03 at $225
 
 ## 2013 Pokémon Black and White Plasma Blast Holo Genesect Ex #97
-`genesect-ex-plasma-blast-holo-97` · checked 2026-12-20 · https://alt.xyz/itm/9d9d09e6-32e2-4ddd-823a-c34bd838c96c/sold
+`genesect-ex-plasma-blast-holo-97` · checked 2026-12-21 · https://alt.xyz/itm/9d9d09e6-32e2-4ddd-823a-c34bd838c96c/sold, https://alt.xyz/itm/ad0f4606-dce9-418e-970f-8c1c4770db5e/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-29 at $25,200
-- **PSA 9**: 8 sales, newest 2026-12-02 at $780
-- **PSA 8**: 7 sales, newest 2026-12-09 at $800
-- **PSA 7**: 9 sales, newest 2026-12-15 at $321
-- **PSA 6**: 7 sales, newest 2026-12-12 at $251
-- **PSA 1**: 1 sale, newest 2026-11-24 at $240
-- **CGC 9**: 3 sales, newest 2026-11-01 at $400
-- **CGC 8.5**: 1 sale, newest 2026-10-04 at $492
-- **CGC 8**: 1 sale, newest 2026-12-03 at $305
-- **CGC 5**: 1 sale, newest 2026-10-19 at $106
+- **PSA 10**: 14 sales, newest 2026-10-29 at $25,200
+- **PSA 9**: 14 sales, newest 2026-12-02 at $780
+- **PSA 8**: 15 sales, newest 2026-12-09 at $800
+- **PSA 7**: 16 sales, newest 2026-12-15 at $321
+- **PSA 6**: 15 sales, newest 2026-12-12 at $251
+- **PSA 5**: 3 sales, newest 2026-04-26 at $104
+- **PSA 2**: 2 sales, newest 2026-08-05 at $103
+- **PSA 1**: 6 sales, newest 2026-11-24 at $240
+- **CGC 10**: 1 sale, newest 2025-02-09 at $186
+- **CGC 9.5**: 1 sale, newest 2026-09-10 at $799
+- **CGC 9**: 5 sales, newest 2026-11-01 at $400
+- **CGC 8.5**: 4 sales, newest 2026-10-04 at $492
+- **CGC 8**: 5 sales, newest 2026-12-03 at $305
+- **BGS 9**: 1 sale, newest 2025-09-20 at $400
+- **BGS 8.5**: 1 sale, newest 2026-05-24 at $400
+- **CGC 5**: 2 sales, newest 2026-10-19 at $106
+- **CGC 6**: 2 sales, newest 2026-07-19 at $229
+- **CGC 6.5**: 1 sale, newest 2026-07-12 at $108
+- **CGC 7.5**: 1 sale, newest 2026-09-06 at $186
 
 ## 2013 Pokémon Black and White Plasma Blast Holo Houndoom #56
 `houndoom-plasma-blast-holo-56` · checked 2026-12-20 · https://alt.xyz/itm/338933eb-8a37-40ec-9066-74a98eb67595/sold
@@ -85795,15 +85804,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 1 sale, newest 2026-10-01 at $70
 
 ## 2013 Pokémon Black and White Plasma Freeze Reverse Holo Espeon #48
-`espeon-plasma-freeze-reverse-holo-48` · checked 2026-12-20 · https://alt.xyz/itm/49a2a33d-d3eb-45ff-b5b6-02c1fd9cd3e6/sold
+`espeon-plasma-freeze-reverse-holo-48` · checked 2026-12-21 · https://alt.xyz/itm/49a2a33d-d3eb-45ff-b5b6-02c1fd9cd3e6/sold, https://alt.xyz/itm/9692834a-239c-485a-ae91-86c8bee7cb9c/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-18 at $25,800
-- **PSA 9**: 3 sales, newest 2026-11-05 at $2,656
-- **PSA 8**: 7 sales, newest 2026-12-08 at $366
-- **PSA 7**: 6 sales, newest 2026-11-11 at $350
-- **PSA 6**: 3 sales, newest 2026-12-16 at $180
+- **PSA 10**: 5 sales, newest 2026-10-18 at $25,800
+- **PSA 9**: 12 sales, newest 2026-11-05 at $2,656
+- **PSA 8**: 14 sales, newest 2026-12-08 at $366
+- **PSA 7**: 14 sales, newest 2026-11-11 at $350
+- **PSA 6**: 11 sales, newest 2026-12-16 at $180
+- **PSA 4**: 1 sale, newest 2022-07-09 at $15
 - **PSA 1**: 2 sales, newest 2026-10-10 at $125
+- **CGC 10**: 1 sale, newest 2026-03-08 at $465
+- **CGC 8.5**: 3 sales, newest 2026-06-28 at $42
+- **CGC 8**: 3 sales, newest 2026-03-22 at $43
 - **CGC 7**: 1 sale, newest 2026-09-30 at $109
+- **BGS 7**: 1 sale, newest 2022-01-19 at $18
+- **CGC 6**: 1 sale, newest 2026-11-29 at $48
+- **CGC 7.5**: 1 sale, newest 2026-07-26 at $24
 
 ## 2013 Pokémon Black and White Plasma Freeze Reverse Holo Flareon #12
 `flareon-plasma-freeze-reverse-holo-12` · checked 2026-12-20 · https://alt.xyz/itm/859646e4-65ab-455b-bdb5-3ba0d88b3152/sold
