@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 435320 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 435452 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -86626,11 +86626,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-11-10 at $264
 
 ## 2013 Pokémon Black and White Plasma Storm White Kyurem Ex #96
-`white-kyurem-ex-plasma-storm-96` · checked 2026-12-20 · https://alt.xyz/itm/518a3e38-5fcf-4adc-82e9-d1eecdd1840f/sold
+`white-kyurem-ex-plasma-storm-96` · checked 2026-12-21 · https://alt.xyz/itm/518a3e38-5fcf-4adc-82e9-d1eecdd1840f/sold, https://alt.xyz/itm/c2d36864-cde5-4e6e-b861-55b0a8fcbb03/sold
 
-- **PSA 10**: 13 sales, newest 2026-12-07 at $740
-- **PSA 9**: 5 sales, newest 2026-12-18 at $120
-- **CGC 10**: 1 sale, newest 2026-10-06 at $150
+- **PSA 10**: 15 sales, newest 2026-12-07 at $740
+- **PSA 9**: 16 sales, newest 2026-12-18 at $120
+- **PSA 8**: 16 sales, newest 2026-11-21 at $30
+- **PSA 7**: 8 sales, newest 2026-12-13 at $23
+- **PSA 6**: 3 sales, newest 2026-08-23 at $23
+- **CGC 10**: 2 sales, newest 2026-10-06 at $150
+- **CGC 9.5**: 1 sale, newest 2024-04-15 at $17
+- **CGC 9**: 7 sales, newest 2026-12-05 at $25
+- **CGC 8.5**: 1 sale, newest 2026-12-13 at $40
+- **CGC 8**: 1 sale, newest 2026-08-30 at $11
+- **BGS 9.5**: 1 sale, newest 2024-01-05 at $26
+- **CGC Authentic**: 2 sales, newest 2026-09-06 at $7
 
 ## 2013 Pokémon Black and White Promo Black Kyurem Ex #BW62
 `black-kyurem-ex-promo-bw62` · checked 2026-12-20 · https://alt.xyz/itm/0713e14e-7ca3-48b3-873f-9a7cd3637c40/sold
@@ -86779,17 +86788,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 2 sales, newest 2026-11-11 at $52
 
 ## 2013 Pokémon Black and White Shiny Collection Japanese 1st Edition Holo Pikachu #007
-`pikachu-japanese-shiny-collection-1st-edition-holo-7` · checked 2026-12-20 · https://alt.xyz/itm/7adf1c5b-ae1c-4eb2-9344-a95e9df50b5a/sold
+`pikachu-japanese-shiny-collection-1st-edition-holo-7` · checked 2026-12-21 · https://alt.xyz/itm/7adf1c5b-ae1c-4eb2-9344-a95e9df50b5a/sold, https://alt.xyz/itm/aea1694d-729b-42e2-b3df-fb520ef70920/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-06 at $1,026
-- **PSA 9**: 9 sales, newest 2026-12-11 at $271
-- **PSA 8**: 15 sales, newest 2026-12-17 at $89
-- **PSA 7**: 5 sales, newest 2026-12-06 at $59
-- **PSA 6**: 1 sale, newest 2026-12-19 at $103
-- **PSA 5**: 1 sale, newest 2026-12-16 at $120
-- **PSA 4**: 1 sale, newest 2026-10-13 at $165
-- **PSA 3**: 1 sale, newest 2026-12-16 at $130
-- **CGC 9**: 1 sale, newest 2026-11-29 at $104
+- **PSA 9**: 16 sales, newest 2026-12-11 at $271
+- **PSA 8**: 16 sales, newest 2026-12-17 at $89
+- **PSA 7**: 16 sales, newest 2026-12-06 at $59
+- **PSA 6**: 5 sales, newest 2026-12-19 at $103
+- **PSA 5**: 9 sales, newest 2026-12-16 at $120
+- **PSA 4**: 5 sales, newest 2026-12-19 at $101
+- **PSA 3**: 5 sales, newest 2026-12-16 at $130
+- **PSA 1**: 3 sales, newest 2026-09-03 at $150
+- **CGC 10**: 4 sales, newest 2026-02-15 at $490
+- **CGC 9.5**: 2 sales, newest 2026-05-10 at $222
+- **CGC 9**: 6 sales, newest 2026-11-29 at $104
+- **CGC 8.5**: 5 sales, newest 2026-05-14 at $136
+- **CGC 8**: 2 sales, newest 2025-09-10 at $100
+- **BGS 10**: 1 sale, newest 2023-04-30 at $264
+- **BGS 9.5**: 1 sale, newest 2023-01-22 at $65
+- **BGS 9**: 3 sales, newest 2025-04-16 at $31
+- **BGS 8.5**: 1 sale, newest 2024-04-15 at $29
+- **CGC 5**: 1 sale, newest 2024-04-28 at $11
+- **CGC 6**: 1 sale, newest 2026-10-22 at $41
+- **CGC 6.5**: 2 sales, newest 2024-06-16 at $35
+- **CGC 7.5**: 5 sales, newest 2026-05-11 at $128
+- **CGC Pristine 10**: 2 sales, newest 2026-11-26 at $1,499
+- **PSA Authentic**: 1 sale, newest 2025-03-24 at $61
 
 ## 2013 Pokémon Black and White Shiny Collection Japanese 1st Edition Holo Serperior #003
 `serperior-japanese-shiny-collection-1st-edition-holo-3` · checked 2026-12-20 · https://alt.xyz/itm/8924932b-8ad0-4337-b8d9-165e384c8da0/sold
