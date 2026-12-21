@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 425680 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 425745 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -79061,10 +79061,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2026-07-13 at $200
 
 ## 2012 Plasma Gale - Bw7 Japanese 1st Edition Line Holo Weezing #31
-`weezing-japanese-plasma-gale-bw7-1st-edition-holo-31` · checked 2026-12-20 · https://alt.xyz/itm/915a22f9-9605-4dba-85ab-a936a0474fe6/sold
+`weezing-japanese-plasma-gale-bw7-1st-edition-holo-31` · checked 2026-12-21 · https://alt.xyz/itm/915a22f9-9605-4dba-85ab-a936a0474fe6/sold, https://alt.xyz/itm/b1624220-41da-4ffc-9409-007294b811f4/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-07 at $275
-- **CGC 10**: 1 sale, newest 2026-11-05 at $75
+- **PSA 10**: 15 sales, newest 2026-10-07 at $275
+- **PSA 9**: 6 sales, newest 2026-09-21 at $67
+- **PSA 8**: 2 sales, newest 2026-11-15 at $40
+- **PSA 6**: 1 sale, newest 2026-07-03 at $19
+- **CGC 10**: 3 sales, newest 2026-11-05 at $75
+- **CGC 9.5**: 2 sales, newest 2025-03-02 at $10
+- **CGC Pristine 10**: 1 sale, newest 2025-12-09 at $70
 
 ## 2012 Plasma Gale - Bw7 Japanese Skyla #76
 `skyla-japanese-plasma-gale-bw7-76` · checked 2026-12-21 · https://alt.xyz/itm/c8858baa-2995-4b17-b692-6d77467e84a2/sold, https://alt.xyz/itm/328fb447-5cbc-4941-8d68-c6724f5b8e29/sold
@@ -79298,11 +79303,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-04-12 at $7
 
 ## 2012 Pokémon Black & White Dragons Exalted Hydreigon #97
-`hydreigon-dragons-exalted-97` · checked 2026-12-20 · https://alt.xyz/itm/7a330685-6d96-47e4-97ca-1f0e9f5a53bb/sold
+`hydreigon-dragons-exalted-97` · checked 2026-12-21 · https://alt.xyz/itm/7a330685-6d96-47e4-97ca-1f0e9f5a53bb/sold, https://alt.xyz/itm/b963a98d-dc3f-4c8f-9b39-49541431c4a3/sold
 
-- **PSA 9**: 2 sales, newest 2026-11-08 at $282
-- **PSA 8**: 1 sale, newest 2026-11-13 at $100
+- **PSA 10**: 12 sales, newest 2026-06-19 at $1,255
+- **PSA 9**: 16 sales, newest 2026-11-08 at $282
+- **PSA 8**: 6 sales, newest 2026-11-13 at $100
+- **PSA 7**: 1 sale, newest 2025-03-08 at $9
+- **PSA 6**: 1 sale, newest 2025-11-16 at $6
 - **CGC 10**: 1 sale, newest 2026-10-05 at $211
+- **CGC 9.5**: 1 sale, newest 2026-09-12 at $50
+- **CGC 8.5**: 1 sale, newest 2026-12-13 at $10
+- **CGC 8**: 2 sales, newest 2026-09-20 at $16
+- **CGC Pristine 10**: 1 sale, newest 2026-09-09 at $630
 
 ## 2012 Pokémon Black & White Dragons Exalted Sigilyph #52
 `sigilyph-dragons-exalted-52` · checked 2026-12-20 · https://alt.xyz/itm/f4697e2e-9f59-4bdf-aca2-d410034709f3/sold
