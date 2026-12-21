@@ -11587,3 +11587,5 @@ servine-japanese-shiny-collection-2 | ONEREAD-DONE | 2026-12-21 | replaced 4 sal
 shelgon-japanese-promo-194 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 38 from Alt; pop 12 grades
 onyx-geodude-machamp-electrode-japanese-hanafuda-kanto | ONEREAD-DONE | 2026-12-21 | replaced 8 sales (last 12 months + Alt's span per grade) with 50 from Alt; pop 11 grades
 chandelure-plasma-freeze-16 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 6 from Alt; pop 6 grades
+diancie-japanese-promo-92 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 31 from Alt; pop 13 grades
+noivern-japanese-promo-9 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 21 from Alt; pop 5 grades

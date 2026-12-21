@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 441958 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 442006 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -88589,9 +88589,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 1 sale, newest 2026-07-20 at $21
 
 ## 2013 Pokémon Japanese XY Promo Collection X Collection Y Noivern #9
-`noivern-japanese-promo-9` · checked 2026-12-20 · https://alt.xyz/itm/e64809b1-ec90-40ca-912f-9d95bef1254b/sold
+`noivern-japanese-promo-9` · checked 2026-12-21 · https://alt.xyz/itm/e64809b1-ec90-40ca-912f-9d95bef1254b/sold, https://alt.xyz/itm/c7b6ab6a-01d4-47e1-9f1d-e41d33ba3f2c/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-25 at $131
+- **PSA 10**: 16 sales, newest 2026-11-25 at $131
+- **PSA 9**: 3 sales, newest 2025-03-02 at $16
+- **PSA 7**: 1 sale, newest 2024-02-11 at $19
+- **PSA 6**: 1 sale, newest 2026-05-16 at $12
 
 ## 2013 Pokémon Japanese XY Promo Corocoro Super Hot Start-Up Garchomp Ex #10
 `garchomp-ex-japanese-promo-10` · checked 2026-12-21 · https://alt.xyz/itm/5e9761d7-b3cb-4f9e-8c1e-b05401155a49/sold, https://alt.xyz/itm/ade80bc1-de9b-4431-8003-da3ca73c09fe/sold
@@ -89085,10 +89088,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2025-08-01 at $500
 
 ## 2013 Pokémon XY Japanese Special Pack Promo Diancie #092XYP
-`diancie-japanese-promo-92` · checked 2026-12-20 · https://alt.xyz/itm/e45e36e0-a34f-40ad-8809-c9ea0e8cfa93/sold
+`diancie-japanese-promo-92` · checked 2026-12-21 · https://alt.xyz/itm/e45e36e0-a34f-40ad-8809-c9ea0e8cfa93/sold, https://alt.xyz/itm/8be6b5ab-6768-4a22-8314-85b8f054ef31/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-04 at $66
-- **PSA 9**: 1 sale, newest 2026-10-23 at $150
+- **PSA 10**: 15 sales, newest 2026-12-10 at $78
+- **PSA 9**: 5 sales, newest 2026-10-30 at $33
+- **PSA 8**: 1 sale, newest 2026-04-17 at $18
+- **PSA 7**: 1 sale, newest 2026-05-01 at $10
+- **CGC 10**: 4 sales, newest 2026-05-31 at $14
+- **CGC 9**: 1 sale, newest 2026-07-01 at $10
+- **CGC 7.5**: 1 sale, newest 2026-02-01 at $14
+- **CGC Pristine 10**: 3 sales, newest 2026-12-15 at $97
 
 ## 2013 Pokémon XY Japanese X M Venusaur Ex #2
 `m-venusaur-ex-japanese-2` · checked 2026-12-20 · https://alt.xyz/itm/35c05f12-f537-44d6-a3f0-d4603f9d391d/sold
