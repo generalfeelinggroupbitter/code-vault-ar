@@ -2625,3 +2625,13 @@ m-swampert-ex-star-promo-xy87 | PSA 8 | $24 | 2024-06-23 | Alt-reported PWCC/Fan
 m-swampert-ex-star-promo-xy87 | PSA 8 | $28 | 2023-12-29 | Alt-reported eBay (auction) | grade median $185 | OPEN
 m-swampert-ex-star-promo-xy87 | PSA 7 | $15 | 2022-03-22 | Alt-reported eBay (auction) | grade median $73 | OPEN
 latios-ex-roaring-skies-101 | PSA 5 | $10 | 2024-10-26 | Alt-reported eBay (best offer) | grade median $42 | OPEN
+m-rayquaza-ex-roaring-skies-105 | CGC 9 | $128 | 2024-07-02 | Alt-reported eBay (best offer) | grade median $630 | OPEN
+m-rayquaza-ex-roaring-skies-105 | CGC 6.5 | $40 | 2024-01-21 | Alt-reported eBay (best offer) | grade median $247 | OPEN
+m-rayquaza-ex-roaring-skies-105 | CGC 9 | $93 | 2023-10-29 | Alt-reported eBay (auction) | grade median $630 | OPEN
+m-rayquaza-ex-roaring-skies-105 | BGS 9.5 | $119 | 2022-09-11 | Alt-reported eBay (auction) | grade median $650 | OPEN
+m-rayquaza-ex-roaring-skies-105 | BGS 9.5 | $120 | 2022-06-25 | Alt-reported eBay (best offer) | grade median $650 | OPEN
+m-rayquaza-ex-roaring-skies-105 | BGS 9.5 | $110 | 2022-04-30 | Alt-reported eBay (auction) | grade median $650 | OPEN
+m-rayquaza-ex-roaring-skies-105 | BGS 9.5 | $152 | 2021-06-03 | Alt-reported eBay (auction) | grade median $650 | OPEN
+m-rayquaza-ex-roaring-skies-105 | PSA 8.5 | $90 | 2021-03-12 | Alt-reported eBay (best offer) | grade median $825 | OPEN
+gengar-breakthrough-reverse-holo-60 | PSA 10 | $300 | 2024-10-01 | Alt-reported eBay (auction) | grade median $3,000 | OPEN
+gengar-breakthrough-reverse-holo-60 | CGC 9 | $11 | 2024-07-13 | Alt-reported eBay (auction) | grade median $55 | OPEN
