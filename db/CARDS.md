@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 453255 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 453264 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -90504,11 +90504,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 2 sales, newest 2026-09-13 at $236
 
 ## 2014 Pokémon Wild Blaze Japanese Charizard #55
-`charizard-japanese-wild-blaze-55` · checked 2026-12-20 · https://alt.xyz/itm/f796f8bb-e113-44b8-a835-f701bba0bd01/sold
+`charizard-japanese-wild-blaze-55` · checked 2026-12-22 · https://alt.xyz/itm/f796f8bb-e113-44b8-a835-f701bba0bd01/sold, https://alt.xyz/itm/4beb5422-3409-4292-86f9-bc44f9d5017b/sold
 
-- **BGS 9.5**: 1 sale, newest 2026-10-04 at $400
-- **BGS 9**: 1 sale, newest 2026-10-18 at $245
-- **BGS 8**: 1 sale, newest 2026-11-11 at $97
+- **BGS 10**: 2 sales, newest 2023-12-08 at $550
+- **BGS 9.5**: 3 sales, newest 2026-10-04 at $400
+- **BGS 9**: 5 sales, newest 2026-10-18 at $245
+- **BGS 8**: 2 sales, newest 2026-11-11 at $97
 
 ## 2014 Pokémon Wild Blaze Japanese M Kangaskhan Ex #90
 `m-kangaskhan-ex-japanese-wild-blaze-90` · checked 2026-12-22 · https://alt.xyz/itm/80e5477a-c480-4d78-904d-eb8eb79ee49c/sold, https://alt.xyz/itm/eae25bc3-a4ef-412a-a8bb-4c91e91de79b/sold, https://alt.xyz/itm/5a4bf09f-a05c-4a0e-8bf3-fdf7783a5db5/sold

@@ -11829,3 +11829,4 @@ torchic-japanese-gaia-volcano-18 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales 
 torchic-japanese-gaia-volcano-1st-edition-18 | ONEREAD-DONE | 2026-12-22 | replaced 15 sales (last 12 months + Alt's span per grade) with 37 from Alt; pop 4 grades
 feraligatr-reverse-foil-phantom-forces-reverse-holo-17 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 9 from Alt; pop 5 grades
 aggron-ex-japanese-gaia-volcano-xy5-yellow-holo-76 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 30 from Alt; pop 14 grades
+charizard-japanese-wild-blaze-55 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 12 from Alt; pop 9 grades
