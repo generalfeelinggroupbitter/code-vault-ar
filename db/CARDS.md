@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 453941 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 454025 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -89743,10 +89743,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7.5**: 1 sale, newest 2026-03-11 at $120
 
 ## 2014 Pokémon Black Star Promos X Yveltal Ex #XY08
-`yveltal-ex-star-promo-xy08` · checked 2026-12-20 · https://alt.xyz/itm/2bc47d6f-18d7-44cb-b36c-8ad0325752a9/sold
+`yveltal-ex-star-promo-xy08` · checked 2026-12-22 · https://alt.xyz/itm/2bc47d6f-18d7-44cb-b36c-8ad0325752a9/sold, https://alt.xyz/itm/20d95eac-e87e-4b71-a429-4cb491002db8/sold
 
-- **PSA 8**: 1 sale, newest 2026-11-18 at $100
-- **PSA 7**: 5 sales, newest 2026-11-22 at $77
+- **PSA 10**: 4 sales, newest 2026-06-22 at $3,200
+- **PSA 9**: 14 sales, newest 2026-08-27 at $175
+- **PSA 8**: 16 sales, newest 2026-11-18 at $100
+- **PSA 7**: 10 sales, newest 2026-11-22 at $77
+- **PSA 6**: 8 sales, newest 2026-11-22 at $33
+- **PSA 5**: 9 sales, newest 2026-09-30 at $18
+- **PSA 1**: 2 sales, newest 2026-06-21 at $13
+- **CGC 9**: 1 sale, newest 2025-11-23 at $23
+- **CGC 8.5**: 3 sales, newest 2026-09-12 at $19
+- **CGC 8**: 4 sales, newest 2026-12-04 at $20
+- **BGS 9**: 1 sale, newest 2026-04-10 at $85
+- **CGC 5.5**: 1 sale, newest 2026-11-16 at $29
+- **CGC 6.5**: 1 sale, newest 2026-11-08 at $11
+- **CGC Authentic**: 4 sales, newest 2026-10-18 at $10
+- **PSA 7.5**: 1 sale, newest 2025-12-24 at $21
+- **PSA 8.5**: 1 sale, newest 2021-02-24 at $11
 
 ## 2014 Pokémon Card Game XY Mega Battle Deck 60: M Charizard Ex Japanese Charizard #001
 `charizard-japanese-card-game-mega-battle-deck-60-m-ex-1` · checked 2026-12-20 · https://alt.xyz/itm/4bd0f9cf-e2a9-454b-8b23-ca767c83df0e/sold
@@ -89975,9 +89989,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 3 sales, newest 2026-10-27 at $1,070
 
 ## 2014 Pokémon Japanese XY Promo Diglett #23
-`diglett-japanese-promo-23` · checked 2026-12-20 · https://alt.xyz/itm/bc78c0e5-bccf-4d7f-a7e0-eaae10c9ac1d/sold
+`diglett-japanese-promo-23` · checked 2026-12-22 · https://alt.xyz/itm/bc78c0e5-bccf-4d7f-a7e0-eaae10c9ac1d/sold, https://alt.xyz/itm/727b9ea4-d49c-4819-a6dd-dd04bb705b5f/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-12 at $103
+- **PSA 10**: 9 sales, newest 2026-12-12 at $103
+- **PSA 9**: 3 sales, newest 2026-08-25 at $120
+- **PSA 8**: 2 sales, newest 2026-07-02 at $56
 
 ## 2014 Pokémon Japanese XY Promo Pokémon Card Gym Pack Gallade Ex #84
 `gallade-ex-japanese-promo-84` · checked 2026-12-20 · https://alt.xyz/itm/8217c885-37fd-40b4-a5c8-3ed90449b622/sold

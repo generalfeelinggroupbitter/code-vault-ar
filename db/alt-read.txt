@@ -11854,3 +11854,5 @@ kingdra-star-promo-xy39 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 
 doctor-pikachu-japanese-scrap-cards-2014-nintendo-4 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 28 from Alt; pop 11 grades
 primal-kyogre-ex-japanese-tidal-storm-1st-edition-32 | ONEREAD-DONE | 2026-12-22 | replaced 18 sales (last 12 months + Alt's span per grade) with 35 from Alt; pop 20 grades
 gengar-spirit-link-phantom-forces-holo-95 | MACHINE-FAIL | 2026-12-22 | no exact match in Alt search; Alt showed: 2014 Pokemon XY Phantom Forces Reverse Holo Gengar Spirit Link #95
+yveltal-ex-star-promo-xy08 | ONEREAD-DONE | 2026-12-22 | replaced 6 sales (last 12 months + Alt's span per grade) with 80 from Alt; pop 33 grades
+diglett-japanese-promo-23 | ONEREAD-DONE | 2026-12-22 | replaced 4 sales (last 12 months + Alt's span per grade) with 14 from Alt; pop 4 grades
