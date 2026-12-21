@@ -11832,3 +11832,5 @@ aggron-ex-japanese-gaia-volcano-xy5-yellow-holo-76 | ONEREAD-DONE | 2026-12-22 |
 charizard-japanese-wild-blaze-55 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 12 from Alt; pop 9 grades
 gengar-spirit-link-japanese-promo-55 | ONEREAD-DONE | 2026-12-22 | replaced 11 sales (last 12 months + Alt's span per grade) with 48 from Alt; pop 16 grades
 florges-ex-phantom-forces-116 | ONEREAD-DONE | 2026-12-22 | replaced 4 sales (last 12 months + Alt's span per grade) with 74 from Alt; pop 26 grades
+hoenn-region-full-of-nature-scrap-5 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 22 from Alt; pop 6 grades
+tyrantrum-ex-star-promo-xy70 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 33 from Alt; pop 27 grades

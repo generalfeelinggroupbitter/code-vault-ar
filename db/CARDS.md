@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 453371 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 453421 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -90278,9 +90278,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-10-17 at $100
 
 ## 2014 Pokémon Scrap Special Illustration Hoenn Region Full of Nature #5
-`hoenn-region-full-of-nature-scrap-5` · checked 2026-12-20 · https://alt.xyz/itm/be9e8ff2-065b-4141-acf4-cbd877bc2e3a/sold
+`hoenn-region-full-of-nature-scrap-5` · checked 2026-12-22 · https://alt.xyz/itm/be9e8ff2-065b-4141-acf4-cbd877bc2e3a/sold, https://alt.xyz/itm/5c2b4b6a-41ce-4643-9f8f-c3e084427830/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-26 at $399
+- **PSA 10**: 16 sales, newest 2026-10-26 at $399
+- **PSA 9**: 2 sales, newest 2025-10-25 at $30
+- **PSA 8**: 2 sales, newest 2024-05-05 at $74
+- **PSA 7**: 1 sale, newest 2024-05-19 at $11
+- **PSA 6**: 1 sale, newest 2025-12-31 at $34
 
 ## 2014 Pokémon Scrap Special Illustration Mega Metagross/Steven #4
 `mega-metagross-steven-scrap-4` · checked 2026-12-20 · https://alt.xyz/itm/2e3fa690-d155-47f2-9a5f-f33989aaf0c4/sold
@@ -93404,11 +93408,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 4 sales, newest 2026-09-15 at $17
 
 ## 2014 Star Pokémon XY Black Promos Tyrantrum Ex #XY70
-`tyrantrum-ex-star-promo-xy70` · checked 2026-12-20 · https://alt.xyz/itm/d9ae01f5-aef1-47bb-b640-ce932ed452a8/sold
+`tyrantrum-ex-star-promo-xy70` · checked 2026-12-22 · https://alt.xyz/itm/d9ae01f5-aef1-47bb-b640-ce932ed452a8/sold, https://alt.xyz/itm/dabbd06f-0cbd-427e-a0d9-47fe1810a890/sold
 
-- **PSA 8**: 1 sale, newest 2026-10-26 at $399
-- **PSA 7**: 1 sale, newest 2026-10-24 at $150
-- **PSA 1**: 1 sale, newest 2026-12-01 at $70
+- **PSA 9**: 1 sale, newest 2025-03-11 at $60
+- **PSA 8**: 5 sales, newest 2026-10-26 at $399
+- **PSA 7**: 4 sales, newest 2026-10-24 at $150
+- **PSA 6**: 4 sales, newest 2026-07-02 at $60
+- **PSA 5**: 3 sales, newest 2026-09-29 at $50
+- **PSA 4**: 1 sale, newest 2026-10-16 at $30
+- **PSA 3**: 1 sale, newest 2021-06-28 at $16
+- **PSA 1**: 2 sales, newest 2026-12-01 at $70
+- **BGS 8**: 1 sale, newest 2022-06-06 at $37
+- **CGC 5**: 1 sale, newest 2025-02-06 at $9
+- **CGC 7.5**: 2 sales, newest 2025-09-17 at $75
+- **CGC Authentic**: 8 sales, newest 2026-09-13 at $10
 
 ## 2014 Star XY Black Promos Kingdra #XY39
 `kingdra-star-promo-xy39` · checked 2026-12-20 · https://alt.xyz/itm/e4ee2013-78bb-4075-8ee5-52369f5783d9/sold
