@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 434654 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 434701 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -84271,18 +84271,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-11-07 at $200
 
 ## 2013 Megalo Cannon - Bw9 Japanese Ultra Rare Holo Dusknoir #85
-`dusknoir-japanese-megalo-cannon-bw9-holo-85` · checked 2026-12-20 · https://alt.xyz/itm/6e0fc324-bee7-462c-bb20-3f5e254d3cbb/sold
+`dusknoir-japanese-megalo-cannon-bw9-holo-85` · checked 2026-12-21 · https://alt.xyz/itm/6e0fc324-bee7-462c-bb20-3f5e254d3cbb/sold, https://alt.xyz/itm/f60ae514-5f04-468f-983c-e85770a0d28c/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-13 at $1,590
-- **PSA 8**: 1 sale, newest 2026-12-02 at $290
+- **PSA 10**: 8 sales, newest 2026-12-13 at $1,590
+- **PSA 9**: 2 sales, newest 2024-03-10 at $65
+- **PSA 8**: 2 sales, newest 2026-12-02 at $290
+- **PSA 6**: 1 sale, newest 2023-03-05 at $52
 
 ## 2013 Megalo Cannon Japanese 1st Edition Jirachi Ex #79
-`jirachi-ex-japanese-megalo-cannon-1st-edition-79` · checked 2026-12-20 · https://alt.xyz/itm/74ff6ff5-3db7-46fe-88d5-588a5ed48167/sold
+`jirachi-ex-japanese-megalo-cannon-1st-edition-79` · checked 2026-12-21 · https://alt.xyz/itm/74ff6ff5-3db7-46fe-88d5-588a5ed48167/sold, https://alt.xyz/itm/8669f964-ad69-486a-98dc-e9d5a17ea217/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-15 at $1,740
-- **PSA 9**: 3 sales, newest 2026-11-08 at $500
-- **CGC 9**: 1 sale, newest 2026-10-09 at $246
+- **PSA 10**: 16 sales, newest 2026-11-15 at $1,740
+- **PSA 9**: 16 sales, newest 2026-11-08 at $500
+- **PSA 8**: 5 sales, newest 2026-08-09 at $189
+- **PSA 7**: 1 sale, newest 2026-03-11 at $140
+- **PSA 6**: 2 sales, newest 2026-02-20 at $77
+- **PSA 5**: 2 sales, newest 2026-07-06 at $75
+- **PSA 1**: 2 sales, newest 2026-02-04 at $87
+- **CGC 9**: 2 sales, newest 2026-10-09 at $246
 - **CGC 8.5**: 1 sale, newest 2026-11-08 at $134
+- **CGC Pristine 10**: 1 sale, newest 2026-04-28 at $1,300
 
 ## 2013 Plasma Blast English Holo Salamence #64
 `salamence-plasma-blast-holo-64` · checked 2026-12-20 · https://alt.xyz/itm/489c669b-9f3e-4766-a479-eafec8c0784c/sold
