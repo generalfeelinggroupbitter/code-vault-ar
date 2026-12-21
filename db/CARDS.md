@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 453037 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 453063 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -89770,9 +89770,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-10-29 at $110
 
 ## 2014 Pokémon Gaia Volcano 1st Edition Japanese Torchic #17
-`torchic-japanese-gaia-volcano-1st-edition-17` · checked 2026-12-20 · https://alt.xyz/itm/d1ac8726-0fb1-44ef-9526-e18f9d150a36/sold
+`torchic-japanese-gaia-volcano-1st-edition-17` · checked 2026-12-22 · https://alt.xyz/itm/d1ac8726-0fb1-44ef-9526-e18f9d150a36/sold, https://alt.xyz/itm/a7fcd910-9e48-4c79-85be-d7fc55eaa8f3/sold
 
-- **PSA 10**: 11 sales, newest 2026-11-05 at $450
+- **PSA 10**: 16 sales, newest 2026-11-05 at $450
+- **PSA 9**: 7 sales, newest 2026-11-20 at $30
+- **PSA 8**: 4 sales, newest 2026-08-28 at $70
+- **PSA 6**: 2 sales, newest 2026-08-31 at $14
 
 ## 2014 Pokémon Gaia Volcano 1st Edition Japanese Treecko #3
 `treecko-japanese-gaia-volcano-1st-edition-3` · checked 2026-12-20 · https://alt.xyz/itm/49c91dba-9d6d-4f4d-8949-d577c427e6af/sold
@@ -90566,10 +90569,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 6 sales, newest 2026-10-07 at $650
 
 ## 2014 Pokémon XY 5 Gaia Volcano Unlimited Japanese Teammates #77
-`teammates-japanese-5-gaia-volcano-77` · checked 2026-12-20 · https://alt.xyz/itm/40b1071c-2c33-48c0-a5c5-d8657f010ad3/sold
+`teammates-japanese-5-gaia-volcano-77` · checked 2026-12-22 · https://alt.xyz/itm/40b1071c-2c33-48c0-a5c5-d8657f010ad3/sold, https://alt.xyz/itm/847d4f40-34d6-40e0-b476-5c87d1746dc1/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-12 at $453
-- **PSA 9**: 1 sale, newest 2026-12-13 at $147
+- **PSA 10**: 5 sales, newest 2026-11-12 at $453
+- **PSA 9**: 4 sales, newest 2026-12-13 at $147
+- **PSA 7**: 1 sale, newest 2024-03-01 at $85
 
 ## 2014 Pokémon XY 5 Tidal Storm Japanese Kyogre Ex #72
 `kyogre-ex-japanese-5-tidal-storm-72` · checked 2026-12-21 · https://alt.xyz/itm/25c0f80f-53e3-4a9d-8b29-6b3aba9611cf/sold, https://alt.xyz/itm/06c422ae-4be4-47d1-bb8a-85ade2c5378e/sold
