@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 445767 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 445858 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -90647,17 +90647,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2024-10-06 at $2,070
 
 ## 2014 Pokémon XY Black Star Promos Altaria #XY46
-`altaria-star-promo-xy46` · checked 2026-12-20 · https://alt.xyz/itm/dd6ee601-c21d-4276-b4b0-eca74294460a/sold
+`altaria-star-promo-xy46` · checked 2026-12-21 · https://alt.xyz/itm/dd6ee601-c21d-4276-b4b0-eca74294460a/sold, https://alt.xyz/itm/d32c94a6-dfc7-4e3e-8fee-cd8165e6bd9a/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-16 at $15,000
-- **PSA 9**: 12 sales, newest 2026-12-16 at $335
-- **PSA 8**: 4 sales, newest 2026-11-28 at $250
-- **PSA 7**: 2 sales, newest 2026-11-23 at $185
-- **PSA 6**: 1 sale, newest 2026-12-04 at $75
-- **CGC 9**: 6 sales, newest 2026-12-14 at $150
-- **CGC 8.5**: 3 sales, newest 2026-12-12 at $130
-- **CGC 8**: 1 sale, newest 2026-11-29 at $104
+- **PSA 10**: 9 sales, newest 2026-10-16 at $15,000
+- **PSA 9**: 16 sales, newest 2026-12-16 at $335
+- **PSA 8**: 14 sales, newest 2026-11-28 at $250
+- **PSA 7**: 16 sales, newest 2026-11-23 at $185
+- **PSA 6**: 7 sales, newest 2026-12-04 at $75
+- **PSA 5**: 1 sale, newest 2024-05-05 at $32
+- **CGC 10**: 1 sale, newest 2026-08-21 at $405
+- **CGC 9**: 16 sales, newest 2026-12-14 at $150
+- **CGC 8.5**: 16 sales, newest 2026-12-12 at $130
+- **CGC 8**: 8 sales, newest 2026-11-29 at $104
+- **CGC 7**: 6 sales, newest 2026-09-20 at $56
+- **BGS 9**: 2 sales, newest 2026-04-07 at $240
+- **CGC 6**: 1 sale, newest 2026-05-03 at $70
 - **CGC 6.5**: 1 sale, newest 2026-11-11 at $80
+- **Factory Sealed**: 1 sale, newest 2026-11-22 at $1,790
+- **SGC 9.5**: 1 sale, newest 2022-02-14 at $65
 
 ## 2014 Pokémon XY Black Star Promos Chesnaught Ex #XY18
 `chesnaught-ex-star-promo-xy18` · checked 2026-12-20 · https://alt.xyz/itm/28452ec7-f0d2-4911-aa68-a798839590d4/sold
@@ -91001,9 +91008,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-12-06 at $128
 
 ## 2014 Pokémon XY Furious Fists Championships State, Providence, Territory-Staff Combusken #13
-`combusken-furious-fists-staff-13` · checked 2026-12-20 · https://alt.xyz/itm/0bdb6030-ace4-4add-813c-311a0e678e9c/sold
+`combusken-furious-fists-staff-13` · checked 2026-12-21 · https://alt.xyz/itm/0bdb6030-ace4-4add-813c-311a0e678e9c/sold, https://alt.xyz/itm/ec936478-188e-4d11-ad4c-cde2932cf5d6/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-13 at $4,320
+- **PSA 10**: 3 sales, newest 2026-12-13 at $4,320
+- **PSA 9**: 4 sales, newest 2025-02-17 at $42
+- **PSA 8**: 1 sale, newest 2024-01-19 at $23
 
 ## 2014 Pokémon XY Furious Fists Cracked Ice-Enchanted Echo Theme Deck Sylveon #72
 `sylveon-furious-fists-cracked-ice-72` · checked 2026-12-20 · https://alt.xyz/itm/297e34c0-1e5f-4364-a1e3-98a82becb685/sold
