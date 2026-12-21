@@ -2291,3 +2291,7 @@ dragonite-plasma-freeze-promo-cosmos-holo-83 | PSA 8 | $26 | 2024-05-11 | Alt-re
 dragonite-plasma-freeze-promo-cosmos-holo-83 | CGC 8.5 | $15 | 2024-05-06 | Alt-reported eBay (auction) | grade median $62 | OPEN
 dragonite-plasma-freeze-promo-cosmos-holo-83 | PSA 7 | $23 | 2024-01-06 | Alt-reported eBay (auction) | grade median $148 | OPEN
 pikachu-japanese-promo-1 | PSA 9 | $62 | 2023-09-07 | Alt-reported eBay (auction) | grade median $313 | OPEN
+team-flare-grunt-japanese-promo-xyp | PSA 8 | $4 | 2022-12-04 | Alt-reported eBay (auction) | grade median $30 | OPEN
+hoopa-japanese-clash-of-ages-promo-155 | BGS 9.5 | $86 | 2024-04-21 | Alt-reported eBay (auction) | grade median $500 | OPEN
+hoopa-japanese-clash-of-ages-promo-155 | BGS 9.5 | $40 | 2023-12-10 | Alt-reported eBay (auction) | grade median $500 | OPEN
+hoopa-japanese-clash-of-ages-promo-155 | BGS 9 | $41 | 2023-10-22 | Alt-reported eBay (auction) | grade median $275 | OPEN

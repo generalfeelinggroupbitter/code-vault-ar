@@ -11377,3 +11377,5 @@ virizion-japanese-megalo-cannon-84 | ONEREAD-DONE | 2026-12-21 | replaced 4 sale
 iris-japanese-megalo-cannon-1st-edition-82 | ONEREAD-DONE | 2026-12-21 | replaced 4 sales (last 12 months + Alt's span per grade) with 37 from Alt; pop 25 grades
 rayquaza-ex-japanese-emerald-break-chance-campaign-promo-122 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 15 from Alt; pop 7 grades
 pikachu-japanese-promo-1 | ONEREAD-DONE | 2026-12-21 | replaced 21 sales (last 12 months + Alt's span per grade) with 52 from Alt; pop 13 grades
+team-flare-grunt-japanese-promo-xyp | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 32 from Alt; pop 7 grades
+hoopa-japanese-clash-of-ages-promo-155 | ONEREAD-DONE | 2026-12-21 | replaced 4 sales (last 12 months + Alt's span per grade) with 34 from Alt; pop 15 grades

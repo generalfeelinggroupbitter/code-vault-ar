@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 434595 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 434654 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -87871,10 +87871,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8.5**: 2 sales, newest 2026-11-29 at $2,397
 
 ## 2013 Pokémon XY Japanese Promos Pokémon Game Show Mystery Card Battle Team Flare Grunt #XYP
-`team-flare-grunt-japanese-promo-xyp` · checked 2026-12-20 · https://alt.xyz/itm/0bb0cab8-4e7d-4840-8c6b-b93e2d2bed3d/sold
+`team-flare-grunt-japanese-promo-xyp` · checked 2026-12-21 · https://alt.xyz/itm/0bb0cab8-4e7d-4840-8c6b-b93e2d2bed3d/sold, https://alt.xyz/itm/17b510ba-19dd-44f8-acb4-81b1941f763b/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-13 at $825
-- **PSA 9**: 1 sale, newest 2026-11-01 at $65
+- **PSA 10**: 12 sales, newest 2026-12-13 at $825
+- **PSA 9**: 7 sales, newest 2026-11-01 at $65
+- **PSA 8**: 5 sales, newest 2026-04-27 at $30
+- **PSA 7**: 4 sales, newest 2024-03-31 at $12
+- **PSA 6**: 4 sales, newest 2026-08-28 at $47
 
 ## 2013 Pokémon XY Japanese Promos Poncho Wearing Pikachu #203XYP
 `poncho-wearing-pikachu-japanese-promo-203` · checked 2026-12-20 · https://alt.xyz/itm/cfeae1bf-a56b-4f3b-a760-eb442db9b6e4/sold
@@ -87911,10 +87914,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 5 sales, newest 2026-12-11 at $158
 
 ## 2013 Pokémon XY Promo Clash of Ages Japanese Hoopa and the Clash of Ages Ticket Giveaway '15 July Hoopa #155XYP
-`hoopa-japanese-clash-of-ages-promo-155` · checked 2026-12-20 · https://alt.xyz/itm/475c49d7-5661-421f-9906-35d7cf5e8784/sold
+`hoopa-japanese-clash-of-ages-promo-155` · checked 2026-12-21 · https://alt.xyz/itm/475c49d7-5661-421f-9906-35d7cf5e8784/sold, https://alt.xyz/itm/4de74863-ba9c-4530-a92c-3f4ae3d889be/sold
 
-- **BGS 10**: 1 sale, newest 2026-09-22 at $1,923
-- **BGS 9**: 3 sales, newest 2026-12-13 at $357
+- **BGS 10**: 6 sales, newest 2026-09-22 at $1,923
+- **BGS 9.5**: 11 sales, newest 2026-08-29 at $931
+- **BGS 9**: 5 sales, newest 2026-11-15 at $275
+- **BGS 8.5**: 5 sales, newest 2026-08-09 at $183
+- **BGS 8**: 2 sales, newest 2026-07-30 at $144
+- **BGS 5**: 1 sale, newest 2025-08-13 at $80
+- **BGS 5.5**: 1 sale, newest 2026-02-11 at $36
+- **BGS 7.5**: 1 sale, newest 2026-02-01 at $75
+- **BGS Black Label 10**: 2 sales, newest 2025-02-05 at $1,500
 
 ## 2013 Pokémon XY Promo Double Mega Break Set M Aerodactyl Ex M Mawile Ex Luxray Break Japanese M Aerodactyl Ex #183XYP
 `m-aerodactyl-ex-japanese-double-mega-break-set-mawile-luxray-break-promo-183` · checked 2026-12-20 · https://alt.xyz/itm/dbaf6462-8558-4bde-834d-f032e5db3e83/sold
