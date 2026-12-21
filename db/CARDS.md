@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 437442 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 437533 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -85079,10 +85079,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 2 sales, newest 2026-09-10 at $63
 
 ## 2013 Pokémon Black and White Legendary Treasures Holo Moltres #22
-`moltres-legendary-treasures-holo-22` · checked 2026-12-20 · https://alt.xyz/itm/877359bb-5de1-40d2-a395-5d223d6325b8/sold
+`moltres-legendary-treasures-holo-22` · checked 2026-12-21 · https://alt.xyz/itm/877359bb-5de1-40d2-a395-5d223d6325b8/sold, https://alt.xyz/itm/16a67f31-7885-4f63-a6ed-8773b4a2d564/sold
 
-- **PSA 9**: 2 sales, newest 2026-10-25 at $600
-- **PSA 8**: 2 sales, newest 2026-10-03 at $106
+- **PSA 10**: 7 sales, newest 2026-02-22 at $700
+- **PSA 9**: 13 sales, newest 2026-10-25 at $600
+- **PSA 8**: 16 sales, newest 2026-10-03 at $106
+- **PSA 7**: 6 sales, newest 2026-11-22 at $16
+- **PSA 6**: 1 sale, newest 2026-06-21 at $12
+- **PSA 4**: 2 sales, newest 2026-03-14 at $70
+- **CGC 10**: 2 sales, newest 2026-06-25 at $150
+- **CGC 9**: 4 sales, newest 2026-03-08 at $14
+- **CGC 8.5**: 4 sales, newest 2026-09-18 at $8
+- **CGC 7**: 1 sale, newest 2025-10-05 at $14
+- **CGC 7.5**: 2 sales, newest 2026-09-20 at $8
+- **CGC Authentic**: 2 sales, newest 2026-04-26 at $6
+- **CGC Pristine 10**: 1 sale, newest 2026-09-27 at $2,078
 
 ## 2013 Pokémon Black and White Legendary Treasures Holo Rayquaza #93
 `rayquaza-legendary-treasures-holo-93` · checked 2026-12-21 · https://alt.xyz/itm/ff97f981-3eff-4c17-b696-a656cba7a4cf/sold, https://alt.xyz/itm/fb7d25e1-36a3-4c0f-9c9f-ef29bfe31775/sold
@@ -87703,10 +87714,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 12 sales, newest 2026-12-04 at $100
 
 ## 2013 Pokémon Hanafuda Kanto January Dragonite/Gyarados
-`dragonite-gyarados-hanafuda` · checked 2026-12-20 · https://alt.xyz/itm/e8fa0bb1-87a1-40ce-b146-0384b85fe8fd/sold
+`dragonite-gyarados-hanafuda` · checked 2026-12-21 · https://alt.xyz/itm/e8fa0bb1-87a1-40ce-b146-0384b85fe8fd/sold, https://alt.xyz/itm/f76baf92-7c5d-4f49-93d0-44aa79ea4e00/sold
 
 - **PSA 10**: 14 sales, newest 2026-12-16 at $236
-- **PSA 9**: 4 sales, newest 2026-12-01 at $135
+- **PSA 9**: 16 sales, newest 2026-12-20 at $140
+- **PSA 8**: 6 sales, newest 2026-01-11 at $67
+- **PSA 7**: 3 sales, newest 2026-01-11 at $45
+- **PSA 4**: 1 sale, newest 2026-04-21 at $103
+- **CGC 10**: 3 sales, newest 2026-05-10 at $350
+- **CGC 9**: 1 sale, newest 2026-01-26 at $71
+- **BGS 9**: 1 sale, newest 2022-04-14 at $130
+- **CGC Pristine 10**: 7 sales, newest 2026-08-02 at $276
 
 ## 2013 Pokémon Hanafuda Kanto January Meowth/Tauros
 `meowth-tauros-hanafuda` · checked 2026-12-20 · https://alt.xyz/itm/544e09b4-d0c3-432e-a2c8-2a6ccc58c49b/sold
