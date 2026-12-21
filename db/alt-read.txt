@@ -11794,3 +11794,5 @@ pokemon-center-lady-japanese-wild-blaze-1st-edition-86 | ONEREAD-DONE | 2026-12-
 gengar-ex-japanese-phantom-gate-xy4-33 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 17 from Alt; pop 6 grades
 mudkip-hoenn-collection-p-star-promo-xy38 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 19 from Alt; pop 19 grades
 machamp-ex-star-promo-xy108 | ONEREAD-DONE | 2026-12-22 | replaced 11 sales (last 12 months + Alt's span per grade) with 63 from Alt; pop 30 grades
+xerneas-ex-japanese-super-legend-set-yveltal-12 | ONEREAD-DONE | 2026-12-22 | replaced 18 sales (last 12 months + Alt's span per grade) with 61 from Alt; pop 21 grades
+m-gardevoir-ex-japanese-tidal-storm-76 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 13 from Alt; pop 6 grades

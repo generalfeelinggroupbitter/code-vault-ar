@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 452321 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 452375 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -90000,10 +90000,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-19 at $225
 
 ## 2014 Pokémon Japanese XY Tidal Storm M Gardevoir Ex #76
-`m-gardevoir-ex-japanese-tidal-storm-76` · checked 2026-12-20 · https://alt.xyz/itm/cc7d2e4a-0a96-44ce-9765-65e66a7ac3a3/sold
+`m-gardevoir-ex-japanese-tidal-storm-76` · checked 2026-12-22 · https://alt.xyz/itm/cc7d2e4a-0a96-44ce-9765-65e66a7ac3a3/sold, https://alt.xyz/itm/ca237b6f-4889-43be-8676-2ce786877446/sold
 
-- **PSA 10**: 1 sale, newest 2026-09-23 at $634
-- **PSA 9**: 1 sale, newest 2026-10-11 at $180
+- **PSA 10**: 9 sales, newest 2026-09-23 at $634
+- **PSA 9**: 4 sales, newest 2026-10-11 at $180
 
 ## 2014 Pokémon Japanese XY Tidal Storm Tidal Storm Gardevoir Spirit Link #65
 `gardevoir-spirit-link-japanese-tidal-storm-65` · checked 2026-12-20 · https://alt.xyz/itm/5e2646bb-495f-4fa6-a111-05eae0a0e894/sold
@@ -93257,11 +93257,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-10-13 at $149
 
 ## 2014 TCG XY Super Legend Set Xerneas Ex & Yveltal Ex Japanese Xerneas Ex #012
-`xerneas-ex-japanese-super-legend-set-yveltal-12` · checked 2026-12-20 · https://alt.xyz/itm/c330a8ec-51c8-4b8b-9de1-6ed8d5bbc122/sold
+`xerneas-ex-japanese-super-legend-set-yveltal-12` · checked 2026-12-22 · https://alt.xyz/itm/c330a8ec-51c8-4b8b-9de1-6ed8d5bbc122/sold, https://alt.xyz/itm/f1e4d170-c610-4d10-837c-98772dd14ca1/sold
 
-- **PSA 10**: 12 sales, newest 2026-12-13 at $396
-- **PSA 9**: 3 sales, newest 2026-12-11 at $90
-- **CGC 10**: 3 sales, newest 2026-12-06 at $150
+- **PSA 10**: 15 sales, newest 2026-12-13 at $396
+- **PSA 9**: 16 sales, newest 2026-12-11 at $90
+- **PSA 8**: 3 sales, newest 2026-04-08 at $69
+- **PSA 7**: 2 sales, newest 2026-01-13 at $15
+- **PSA 6**: 2 sales, newest 2026-02-16 at $50
+- **CGC 10**: 7 sales, newest 2026-12-06 at $150
+- **CGC 9.5**: 3 sales, newest 2026-03-14 at $129
+- **CGC 9**: 1 sale, newest 2026-11-22 at $47
+- **CGC 8.5**: 5 sales, newest 2026-11-29 at $31
+- **CGC 8**: 1 sale, newest 2026-08-12 at $45
+- **BGS Black Label 10**: 1 sale, newest 2023-08-06 at $630
+- **CGC Pristine 10**: 5 sales, newest 2026-10-25 at $360
 
 ## 2014 Tidal Storm - Xy5 (Green) - Japanese Swampert #014
 `swampert-japanese-tidal-storm-xy5-green-14` · checked 2026-12-20 · https://alt.xyz/itm/eb2241b9-f14d-456d-b0e6-39b8a1ac4630/sold
