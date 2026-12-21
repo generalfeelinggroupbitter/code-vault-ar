@@ -2621,3 +2621,7 @@ zekrom-star-promo-xy76 | CGC 8 | $18 | 2024-12-21 | Alt-reported eBay (best offe
 zekrom-star-promo-xy76 | CGC 8 | $18 | 2024-11-05 | Alt-reported eBay (auction) | grade median $103 | OPEN
 zekrom-star-promo-xy76 | PSA 10 | $72 | 2023-06-08 | Alt-reported Goldin (auction) | grade median $9,147 | OPEN
 zekrom-star-promo-xy76 | PSA 10 | $250 | 2022-03-30 | Alt-reported eBay (best offer) | grade median $9,147 | OPEN
+m-swampert-ex-star-promo-xy87 | PSA 8 | $24 | 2024-06-23 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $185 | OPEN
+m-swampert-ex-star-promo-xy87 | PSA 8 | $28 | 2023-12-29 | Alt-reported eBay (auction) | grade median $185 | OPEN
+m-swampert-ex-star-promo-xy87 | PSA 7 | $15 | 2022-03-22 | Alt-reported eBay (auction) | grade median $73 | OPEN
+latios-ex-roaring-skies-101 | PSA 5 | $10 | 2024-10-26 | Alt-reported eBay (best offer) | grade median $42 | OPEN

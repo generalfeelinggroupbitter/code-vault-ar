@@ -12001,3 +12001,5 @@ gallade-ex-99 | ONEREAD-DONE | 2026-12-22 | replaced 17 sales (last 12 months + 
 gengar-breakthrough-cosmos-holo-60 | ONEREAD-DONE | 2026-12-22 | replaced 26 sales (last 12 months + Alt's span per grade) with 160 from Alt; pop 34 grades
 arceus-star-promo-xy83 | ONEREAD-DONE | 2026-12-22 | replaced 23 sales (last 12 months + Alt's span per grade) with 105 from Alt; pop 31 grades
 zekrom-star-promo-xy76 | ONEREAD-DONE | 2026-12-22 | replaced 55 sales (last 12 months + Alt's span per grade) with 132 from Alt; pop 31 grades
+m-swampert-ex-star-promo-xy87 | ONEREAD-DONE | 2026-12-22 | replaced 12 sales (last 12 months + Alt's span per grade) with 95 from Alt; pop 29 grades
+latios-ex-roaring-skies-101 | ONEREAD-DONE | 2026-12-22 | replaced 63 sales (last 12 months + Alt's span per grade) with 150 from Alt; pop 32 grades
