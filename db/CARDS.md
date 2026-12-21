@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 432418 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 432477 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -84778,14 +84778,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-12-17 at $270
 
 ## 2013 Pokémon Black and White Legendary Treasures Holo Darkrai Ex #88
-`darkrai-ex-legendary-treasures-holo-88` · checked 2026-12-20 · https://alt.xyz/itm/63446a78-a726-484f-b8fd-921b38f14755/sold
+`darkrai-ex-legendary-treasures-holo-88` · checked 2026-12-21 · https://alt.xyz/itm/63446a78-a726-484f-b8fd-921b38f14755/sold, https://alt.xyz/itm/4e80e83b-4819-4104-b365-63f3fb49cf0e/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-25 at $6,000
-- **PSA 9**: 2 sales, newest 2026-12-14 at $224
-- **PSA 8**: 2 sales, newest 2026-10-30 at $110
-- **PSA 7**: 3 sales, newest 2026-12-05 at $54
-- **PSA 6**: 1 sale, newest 2026-10-26 at $60
+- **PSA 10**: 14 sales, newest 2026-10-25 at $6,000
+- **PSA 9**: 16 sales, newest 2026-12-14 at $224
+- **PSA 8**: 15 sales, newest 2026-10-30 at $110
+- **PSA 7**: 10 sales, newest 2026-12-05 at $54
+- **PSA 6**: 7 sales, newest 2026-12-08 at $35
+- **PSA 5**: 2 sales, newest 2024-07-01 at $6
+- **CGC 10**: 2 sales, newest 2026-08-02 at $153
+- **CGC 9.5**: 1 sale, newest 2024-11-25 at $23
 - **CGC 9**: 1 sale, newest 2026-10-07 at $100
+- **CGC 8.5**: 3 sales, newest 2026-09-07 at $50
+- **CGC 8**: 5 sales, newest 2026-07-20 at $35
+- **CGC 6.5**: 1 sale, newest 2026-04-12 at $14
+- **CGC 7.5**: 2 sales, newest 2026-06-28 at $20
+- **CGC Authentic**: 2 sales, newest 2026-08-02 at $23
+- **SGC 8**: 1 sale, newest 2025-08-10 at $16
+- **SGC 9**: 1 sale, newest 2025-09-15 at $25
 
 ## 2013 Pokémon Black and White Legendary Treasures Holo Garchomp #96
 `garchomp-legendary-treasures-holo-96` · checked 2026-12-21 · https://alt.xyz/itm/35644291-22c6-4e02-bf64-9575a73097d3/sold, https://alt.xyz/itm/413ec2cd-4716-4f88-a64d-d05c94b595e2/sold
@@ -86197,18 +86207,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2026-12-03 at $52
 
 ## 2013 Pokémon Black and White Plasma Storm Holo Zapdos Ex #48
-`zapdos-ex-plasma-storm-holo-48` · checked 2026-12-20 · https://alt.xyz/itm/10373c7d-fc80-45b8-b2ac-cf91c8946150/sold, https://alt.xyz/itm/dad670f2-caa8-4e6c-bcdc-6a4b73da864e/sold
+`zapdos-ex-plasma-storm-holo-48` · checked 2026-12-21 · https://alt.xyz/itm/10373c7d-fc80-45b8-b2ac-cf91c8946150/sold, https://alt.xyz/itm/dad670f2-caa8-4e6c-bcdc-6a4b73da864e/sold, https://alt.xyz/itm/469e1932-c4e4-439d-8823-8e863dec5687/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-08 at $3,000
-- **PSA 9**: 12 sales, newest 2026-12-06 at $182
-- **PSA 8**: 3 sales, newest 2026-12-13 at $55
-- **PSA 6**: 1 sale, newest 2026-12-03 at $63
-- **PSA 5**: 1 sale, newest 2026-12-04 at $55
-- **CGC 10**: 1 sale, newest 2026-11-16 at $314
-- **CGC 9**: 2 sales, newest 2026-12-02 at $102
-- **CGC 8.5**: 1 sale, newest 2026-11-14 at $60
-- **BGS 9**: 1 sale, newest 2026-11-29 at $58
-- **CGC 7.5**: 1 sale, newest 2026-11-14 at $60
+- **CGC 9**: 1 sale, newest 2026-12-02 at $102
+- **CGC 8.5**: 3 sales, newest 2026-11-23 at $35
+- **CGC 8**: 4 sales, newest 2026-11-18 at $45
+- **CGC 5.5**: 2 sales, newest 2026-05-11 at $15
+- **CGC 7.5**: 3 sales, newest 2026-08-30 at $8
+- **CGC Authentic**: 1 sale, newest 2026-04-19 at $7
 
 ## 2013 Pokémon Black and White Plasma Storm Infernape #17
 `infernape-plasma-storm-17` · checked 2026-12-20 · https://alt.xyz/itm/ff220744-7d13-4c39-a57b-26a6b7ea3d1b/sold, https://alt.xyz/itm/fdc68c77-dbce-4fa5-a1c0-5a60b7accf57/sold
