@@ -11752,3 +11752,6 @@ aggron-ex-japanese-gaia-volcano-75 | ONEREAD-DONE | 2026-12-21 | replaced 2 sale
 rayquaza-japanese-promo-100 | ONEREAD-DONE | 2026-12-21 | replaced 32 sales (last 12 months + Alt's span per grade) with 95 from Alt; pop 22 grades
 umbreon-korean-promo-71 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 6 from Alt; pop 6 grades
 virizion-ex-plasma-blast-9 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 30 from Alt; pop 22 grades
+virizion-ex-plasma-blast-9 | MACHINE-FAIL | 2026-12-21 | no exact match in Alt search; Alt showed: 2013 Pokemon Black and White Plasma Blast Holo Virizion Ex #96
+groudon-ex-japanese-gaia-volcano-73 | MACHINE-FAIL | 2026-12-21 | no exact match in Alt search; Alt showed: 2014 Pokemon XY Gaia Volcano Japanese 1st Edition Super Rare Groudon #73
+machamp-star-promo-staff-xy13 | MACHINE-FAIL | 2026-12-21 | no exact match in Alt search; Alt showed: 2014 Pokemon XY Black Star Promo Furious Fists Prerelease Staff Machamp #XY13
