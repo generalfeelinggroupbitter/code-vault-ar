@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 454952 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 454991 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -93246,10 +93246,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2023-05-16 at $115
 
 ## 2014 Pokémon XY Reverse Holo Aegislash #86
-`aegislash-reverse-holo-86` · checked 2026-12-20 · https://alt.xyz/itm/5db517d5-5855-4798-90bc-515396013c7e/sold
+`aegislash-reverse-holo-86` · checked 2026-12-22 · https://alt.xyz/itm/5db517d5-5855-4798-90bc-515396013c7e/sold, https://alt.xyz/itm/68864b5f-cf50-4af3-8eb8-33dc2b2d4eb5/sold
 
-- **PSA 8**: 2 sales, newest 2026-11-18 at $175
+- **PSA 9**: 2 sales, newest 2021-11-20 at $100
+- **PSA 8**: 11 sales, newest 2026-11-18 at $175
+- **PSA 7**: 2 sales, newest 2024-05-12 at $18
 - **CGC 9**: 1 sale, newest 2026-10-25 at $200
+- **CGC 8.5**: 3 sales, newest 2026-04-15 at $41
+- **CGC 8**: 1 sale, newest 2026-05-31 at $70
+- **CGC Authentic**: 1 sale, newest 2026-06-21 at $49
 
 ## 2014 Pokémon XY Reverse Holo Pikachu #42
 `pikachu-reverse-holo-42` · checked 2026-12-22 · https://alt.xyz/itm/34467640-138d-4c28-b5f2-7e23834f499b/sold, https://alt.xyz/itm/1dc76a6f-c756-4832-9e0c-41f1b9d1484b/sold
@@ -93371,9 +93376,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS Black Label 10**: 1 sale, newest 2025-08-13 at $2,970
 
 ## 2014 Pokémon XY Tidal Storm Japanese 1st Edition Kyogre Spirit Link #64
-`kyogre-spirit-link-japanese-tidal-storm-1st-edition-64` · checked 2026-12-20 · https://alt.xyz/itm/8ee53bf0-307a-4cba-8064-5edfb2ff6550/sold
+`kyogre-spirit-link-japanese-tidal-storm-1st-edition-64` · checked 2026-12-22 · https://alt.xyz/itm/8ee53bf0-307a-4cba-8064-5edfb2ff6550/sold, https://alt.xyz/itm/5dbfb704-4ff1-414d-bab4-f6ed16b95654/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-30 at $150
+- **PSA 10**: 11 sales, newest 2026-11-30 at $150
+- **PSA 9**: 2 sales, newest 2024-07-27 at $5
+- **PSA 8**: 1 sale, newest 2025-10-07 at $20
+- **CGC 10**: 2 sales, newest 2026-01-18 at $12
+- **CGC 9**: 2 sales, newest 2026-03-17 at $15
+- **CGC Pristine 10**: 7 sales, newest 2026-11-22 at $31
 
 ## 2014 Pokémon XY Tidal Storm Japanese 1st Edition Primal Kyogre Ex #32
 `primal-kyogre-ex-japanese-tidal-storm-1st-edition-32` · checked 2026-12-22 · https://alt.xyz/itm/666148c9-adfb-4b93-a0ce-3307011f5de7/sold, https://alt.xyz/itm/665ba35e-bfb9-472c-a603-78599e4db0e5/sold

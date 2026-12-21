@@ -2566,3 +2566,6 @@ raichu-holo-43 | PSA 7 | $7 | 2022-04-21 | Alt-reported eBay (auction) | grade m
 excitement-to-connect-super-himitsukichi-scrap-2 | PSA 9 | $2 | 2026-03-21 | Alt-reported eBay (auction) | grade median $28 | OPEN
 excitement-to-connect-super-himitsukichi-scrap-2 | PSA 10 | $11 | 2024-01-04 | Alt-reported eBay (auction) | grade median $72 | OPEN
 pikachu-reverse-holo-42 | CGC 8.5 | $12 | 2024-12-29 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $62 | OPEN
+kyogre-spirit-link-japanese-tidal-storm-1st-edition-64 | PSA 10 | $25 | 2023-10-03 | Alt-reported eBay (auction) | grade median $110 | OPEN
+kyogre-spirit-link-japanese-tidal-storm-1st-edition-64 | PSA 10 | $19 | 2023-09-20 | Alt-reported eBay (auction) | grade median $110 | OPEN
+kyogre-spirit-link-japanese-tidal-storm-1st-edition-64 | PSA 10 | $27 | 2023-09-12 | Alt-reported eBay (auction) | grade median $110 | OPEN
