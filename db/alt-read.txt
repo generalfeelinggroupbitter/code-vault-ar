@@ -11553,3 +11553,5 @@ serperior-reverse-foil-japanese-ex-battle-boost-1st-edition-reverse-holo-4 | ONE
 wartortle-japanese-blastoise-kyurem-ex-deck-2 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 12 from Alt; pop 6 grades
 dewgong-lapras-hanafuda-kanto | ONEREAD-DONE | 2026-12-21 | replaced 11 sales (last 12 months + Alt's span per grade) with 58 from Alt; pop 11 grades
 krabby-venonat-venusaur-hanafuda-kanto | ONEREAD-DONE | 2026-12-21 | replaced 11 sales (last 12 months + Alt's span per grade) with 35 from Alt; pop 5 grades
+serperior-japanese-shiny-collection-1st-edition-holo-3 | ONEREAD-DONE | 2026-12-21 | replaced 13 sales (last 12 months + Alt's span per grade) with 72 from Alt; pop 16 grades
+teddiursa-japanese-shiny-collection-15 | ONEREAD-DONE | 2026-12-21 | replaced 4 sales (last 12 months + Alt's span per grade) with 72 from Alt; pop 15 grades
