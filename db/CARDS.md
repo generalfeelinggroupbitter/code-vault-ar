@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 451238 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 451417 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -89656,9 +89656,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 4 sales, newest 2026-11-01 at $64
 
 ## 2014 Pokémon Black and White Promo Korean Eevee 2080 Toothbrush Set Flareon #66
-`flareon-korean-promo-66` · checked 2026-12-20 · https://alt.xyz/itm/57df66ad-4a07-48c5-95df-c5da945f428c/sold
+`flareon-korean-promo-66` · checked 2026-12-22 · https://alt.xyz/itm/57df66ad-4a07-48c5-95df-c5da945f428c/sold, https://alt.xyz/itm/53a4e9db-2860-420a-8c64-58c379ec1b15/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-15 at $990
+- **PSA 10**: 2 sales, newest 2026-10-15 at $990
 - **CGC 10**: 1 sale, newest 2026-11-02 at $900
 
 ## 2014 Pokémon Black and White Promo Korean Eevee 2080 Toothbrush Set Jolteon #69
@@ -91134,30 +91134,56 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 8.5**: 2 sales, newest 2024-04-12 at $16
 
 ## 2014 Pokémon XY Flashfire M Charizard Ex #69
-`m-charizard-ex-flashfire-holo-69` · checked 2026-12-20 · https://alt.xyz/itm/cf619d0d-e56a-4116-979d-1b9d21c4d050/sold, https://alt.xyz/itm/06a5a75e-f5d8-42dd-95b9-0a76ee9f3def/sold, https://alt.xyz/itm/9594307b-966d-41a2-8b69-e5b16ed57007/sold
+`m-charizard-ex-flashfire-holo-69` · checked 2026-12-22 · https://alt.xyz/itm/cf619d0d-e56a-4116-979d-1b9d21c4d050/sold, https://alt.xyz/itm/06a5a75e-f5d8-42dd-95b9-0a76ee9f3def/sold, https://alt.xyz/itm/9594307b-966d-41a2-8b69-e5b16ed57007/sold, https://alt.xyz/itm/72e37b9f-700f-4273-ad7b-71840f07376e/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-19 at $1,500
-- **PSA 9**: 16 sales, newest 2026-12-13 at $288
-- **PSA 8**: 16 sales, newest 2026-12-15 at $240
-- **PSA 7**: 16 sales, newest 2026-12-13 at $120
-- **PSA 6**: 16 sales, newest 2026-12-19 at $128
-- **PSA 5**: 6 sales, newest 2026-12-12 at $104
-- **PSA 4**: 7 sales, newest 2026-12-11 at $76
-- **PSA 3**: 4 sales, newest 2026-12-15 at $65
-- **PSA 2**: 5 sales, newest 2026-12-18 at $75
-- **PSA 1**: 12 sales, newest 2026-11-29 at $94
-- **CGC 10**: 6 sales, newest 2026-12-18 at $550
-- **CGC 9**: 1 sale, newest 2026-11-11 at $203
-- **CGC 8.5**: 10 sales, newest 2026-12-08 at $138
-- **CGC 8**: 2 sales, newest 2026-12-15 at $122
-- **BGS 9.5**: 2 sales, newest 2026-11-16 at $1,000
-- **BGS 8.5**: 3 sales, newest 2026-11-21 at $166
-- **BGS 8**: 1 sale, newest 2026-12-15 at $197
-- **CGC 5.5**: 1 sale, newest 2026-12-09 at $104
-- **CGC 7.5**: 1 sale, newest 2026-11-22 at $186
-- **PSA 1.5**: 2 sales, newest 2026-12-13 at $153
+- **PSA 10**: 14 sales, newest 2026-12-19 at $1,581
+- **PSA 9**: 13 sales, newest 2026-12-17 at $380
+- **PSA 8**: 16 sales, newest 2026-12-19 at $250
+- **PSA 7**: 16 sales, newest 2026-12-13 at $269
+- **PSA 6**: 15 sales, newest 2026-12-19 at $128
+- **PSA 5**: 16 sales, newest 2026-12-12 at $104
+- **PSA 4**: 14 sales, newest 2026-12-11 at $76
+- **PSA 3**: 14 sales, newest 2026-12-15 at $65
+- **PSA 2**: 12 sales, newest 2026-12-18 at $75
+- **PSA 1**: 15 sales, newest 2026-12-20 at $66
+- **CGC 10**: 9 sales, newest 2026-12-18 at $550
+- **CGC 9.5**: 5 sales, newest 2026-09-14 at $450
+- **CGC 9**: 13 sales, newest 2026-11-11 at $203
+- **CGC 8.5**: 16 sales, newest 2026-11-13 at $200
+- **CGC 8**: 13 sales, newest 2026-12-15 at $122
+- **CGC 7**: 4 sales, newest 2026-09-20 at $185
+- **BGS 10**: 4 sales, newest 2025-06-02 at $3,001
+- **BGS 9.5**: 14 sales, newest 2026-11-16 at $1,000
+- **BGS 9**: 14 sales, newest 2026-08-10 at $350
+- **BGS 8.5**: 14 sales, newest 2026-11-21 at $166
+- **BGS 8**: 11 sales, newest 2026-12-15 at $197
+- **BGS 5.5**: 1 sale, newest 2021-07-29 at $50
+- **BGS 6**: 1 sale, newest 2023-10-15 at $36
+- **BGS 7**: 2 sales, newest 2026-05-03 at $153
+- **BGS 7.5**: 2 sales, newest 2022-02-21 at $50
+- **BGS Black Label 10**: 2 sales, newest 2026-03-08 at $15,867
+- **CGC 1.5**: 1 sale, newest 2025-07-10 at $90
+- **CGC 3**: 2 sales, newest 2025-06-22 at $40
+- **CGC 4**: 2 sales, newest 2026-07-28 at $125
+- **CGC 4.5**: 1 sale, newest 2026-02-01 at $86
+- **CGC 5.5**: 4 sales, newest 2026-12-09 at $104
+- **CGC 6**: 2 sales, newest 2026-09-09 at $69
+- **CGC 6.5**: 6 sales, newest 2026-12-20 at $159
+- **CGC 7.5**: 5 sales, newest 2026-11-22 at $186
+- **CGC Authentic**: 1 sale, newest 2026-07-10 at $150
+- **PSA 1.5**: 1 sale, newest 2026-12-13 at $153
 - **PSA 3.5**: 1 sale, newest 2026-10-01 at $103
 - **PSA 7.5**: 1 sale, newest 2026-10-18 at $251
+- **PSA 8.5**: 9 sales, newest 2026-06-18 at $390
+- **SGC 1**: 2 sales, newest 2025-11-07 at $150
+- **SGC 10**: 3 sales, newest 2024-08-31 at $350
+- **SGC 5**: 1 sale, newest 2024-11-17 at $50
+- **SGC 6**: 1 sale, newest 2025-01-15 at $70
+- **SGC 7**: 1 sale, newest 2022-08-01 at $50
+- **SGC 8**: 2 sales, newest 2025-10-07 at $325
+- **SGC 8.5**: 2 sales, newest 2024-12-01 at $90
+- **SGC 9**: 1 sale, newest 2023-06-06 at $100
+- **SGC 9.5**: 4 sales, newest 2026-01-07 at $275
 
 ## 2014 Pokémon XY Flashfire M Kangaskhan Ex #79
 `m-kangaskhan-ex-flashfire-79` · checked 2026-12-21 · https://alt.xyz/itm/eb5ceb3c-28f8-498c-b3aa-107c93174ce3/sold, https://alt.xyz/itm/50725763-f260-45fb-8653-5c4d5fc53094/sold

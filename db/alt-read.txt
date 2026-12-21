@@ -11771,3 +11771,5 @@ pikachu-japanese-break-promo-64 | ONEREAD-DONE | 2026-12-22 | replaced 17 sales 
 camerupt-ex-japanese-gaia-volcano-72 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 10 from Alt; pop 8 grades
 charizard-ex-flashfire-11 | ONEREAD-DONE | 2026-12-22 | replaced 41 sales (last 12 months + Alt's span per grade) with 293 from Alt; pop 43 grades
 regigigas-star-promo-xy82 | ONEREAD-DONE | 2026-12-22 | replaced 11 sales (last 12 months + Alt's span per grade) with 81 from Alt; pop 31 grades
+flareon-korean-promo-66 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 3 from Alt; pop 5 grades
+m-charizard-ex-flashfire-holo-69 | ONEREAD-DONE | 2026-12-22 | replaced 145 sales (last 12 months + Alt's span per grade) with 323 from Alt; pop 53 grades
