@@ -11270,3 +11270,5 @@ snorlax-plasma-storm-reverse-holo-101 | ONEREAD-DONE | 2026-12-21 | replaced 19 
 jolteon-sylveon-collection-star-promo-holo-bw91 | ONEREAD-DONE | 2026-12-21 | replaced 41 sales (last 12 months + Alt's span per grade) with 138 from Alt; pop 31 grades
 leafeon-plasma-freeze-promo-11116 | ONEREAD-DONE | 2026-12-21 | replaced 11 sales (last 12 months + Alt's span per grade) with 43 from Alt; pop 13 grades
 mew-ex-legendary-treasures-radiant-collection-holo-rc24 | ONEREAD-DONE | 2026-12-21 | replaced 166 sales (last 12 months + Alt's span per grade) with 365 from Alt; pop 52 grades
+rayquaza-legendary-treasures-holo-93 | ONEREAD-DONE | 2026-12-21 | replaced 37 sales (last 12 months + Alt's span per grade) with 126 from Alt; pop 35 grades
+garchomp-plasma-freeze-120 | ONEREAD-DONE | 2026-12-21 | replaced 34 sales (last 12 months + Alt's span per grade) with 127 from Alt; pop 28 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 428717 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 428899 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -84783,16 +84783,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 2 sales, newest 2026-10-03 at $106
 
 ## 2013 Pokémon Black and White Legendary Treasures Holo Rayquaza #93
-`rayquaza-legendary-treasures-holo-93` · checked 2026-12-20 · https://alt.xyz/itm/ff97f981-3eff-4c17-b696-a656cba7a4cf/sold
+`rayquaza-legendary-treasures-holo-93` · checked 2026-12-21 · https://alt.xyz/itm/ff97f981-3eff-4c17-b696-a656cba7a4cf/sold, https://alt.xyz/itm/fb7d25e1-36a3-4c0f-9c9f-ef29bfe31775/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-01 at $24,600
-- **PSA 9**: 12 sales, newest 2026-12-17 at $721
-- **PSA 8**: 7 sales, newest 2026-12-16 at $207
-- **PSA 7**: 7 sales, newest 2026-12-12 at $107
-- **CGC 8.5**: 3 sales, newest 2026-11-30 at $99
-- **CGC 8**: 1 sale, newest 2026-11-04 at $98
-- **CGC 6**: 2 sales, newest 2026-11-05 at $63
-- **CGC 6.5**: 1 sale, newest 2026-09-23 at $91
+- **PSA 10**: 16 sales, newest 2026-11-01 at $24,600
+- **PSA 9**: 14 sales, newest 2026-12-17 at $721
+- **PSA 8**: 15 sales, newest 2026-12-16 at $207
+- **PSA 7**: 16 sales, newest 2026-12-12 at $107
+- **PSA 6**: 15 sales, newest 2026-09-15 at $50
+- **PSA 4**: 1 sale, newest 2024-07-08 at $6
+- **PSA 3**: 1 sale, newest 2023-06-15 at $6
+- **CGC 10**: 2 sales, newest 2026-09-16 at $1,136
+- **CGC 9.5**: 1 sale, newest 2026-01-16 at $100
+- **CGC 9**: 8 sales, newest 2026-08-01 at $120
+- **CGC 8.5**: 5 sales, newest 2026-11-30 at $99
+- **CGC 8**: 5 sales, newest 2026-11-04 at $98
+- **CGC 7**: 4 sales, newest 2026-02-20 at $9
+- **BGS 8.5**: 1 sale, newest 2026-08-30 at $72
+- **CGC 6**: 3 sales, newest 2026-11-05 at $63
+- **CGC 6.5**: 3 sales, newest 2026-11-22 at $31
+- **CGC 7.5**: 5 sales, newest 2026-12-13 at $44
+- **CGC Authentic**: 8 sales, newest 2026-12-13 at $30
+- **CGC Pristine 10**: 1 sale, newest 2026-09-13 at $4,560
+- **PSA 7.5**: 1 sale, newest 2022-10-23 at $25
+- **PSA 8.5**: 1 sale, newest 2025-06-22 at $65
 
 ## 2013 Pokémon Black and White Legendary Treasures Holo Samurott #39
 `samurott-legendary-treasures-holo-39` · checked 2026-12-20 · https://alt.xyz/itm/5175a122-aec4-4dcd-87a1-bf3f28e10483/sold
@@ -85720,21 +85733,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-10-23 at $250
 
 ## 2013 Pokémon Black and White Plasma Freeze Secret Rare Garchomp #120
-`garchomp-plasma-freeze-120` · checked 2026-12-20 · https://alt.xyz/itm/294ee29a-38b8-45fc-80ad-07b6da45c5e7/sold
+`garchomp-plasma-freeze-120` · checked 2026-12-21 · https://alt.xyz/itm/294ee29a-38b8-45fc-80ad-07b6da45c5e7/sold, https://alt.xyz/itm/ec1bfa9e-9603-4005-ac74-b5b220d13552/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-29 at $22,875
-- **PSA 9**: 6 sales, newest 2026-12-10 at $2,238
-- **PSA 8**: 5 sales, newest 2026-11-28 at $1,225
-- **PSA 7**: 4 sales, newest 2026-11-01 at $720
-- **PSA 6**: 3 sales, newest 2026-11-29 at $504
-- **PSA 5**: 2 sales, newest 2026-10-24 at $550
-- **PSA 4**: 1 sale, newest 2026-12-02 at $355
-- **PSA 1**: 3 sales, newest 2026-11-20 at $314
-- **CGC 7**: 1 sale, newest 2026-11-24 at $675
-- **BGS 8.5**: 1 sale, newest 2026-12-04 at $1,785
+- **PSA 10**: 15 sales, newest 2026-11-29 at $22,875
+- **PSA 9**: 16 sales, newest 2026-12-10 at $2,238
+- **PSA 8**: 16 sales, newest 2026-11-28 at $1,225
+- **PSA 7**: 16 sales, newest 2026-11-01 at $720
+- **PSA 6**: 13 sales, newest 2026-11-29 at $504
+- **PSA 5**: 8 sales, newest 2026-10-24 at $550
+- **PSA 4**: 2 sales, newest 2026-12-02 at $355
+- **PSA 3**: 2 sales, newest 2024-03-29 at $45
+- **PSA 2**: 1 sale, newest 2026-02-26 at $150
+- **PSA 1**: 5 sales, newest 2026-11-20 at $314
+- **CGC 9**: 2 sales, newest 2026-05-19 at $920
+- **CGC 8.5**: 4 sales, newest 2025-10-01 at $499
+- **CGC 8**: 3 sales, newest 2026-01-01 at $400
+- **CGC 7**: 3 sales, newest 2026-11-24 at $675
+- **BGS 9**: 3 sales, newest 2026-07-29 at $2,450
+- **BGS 8.5**: 6 sales, newest 2026-12-04 at $1,785
 - **BGS 7.5**: 1 sale, newest 2026-11-11 at $787
-- **CGC 7.5**: 2 sales, newest 2026-11-16 at $621
-- **PSA 8.5**: 1 sale, newest 2026-10-18 at $3,350
+- **CGC 1**: 1 sale, newest 2026-01-16 at $230
+- **CGC 7.5**: 4 sales, newest 2026-11-16 at $621
+- **PSA 8.5**: 3 sales, newest 2026-10-18 at $3,350
+- **SGC 8**: 1 sale, newest 2024-08-14 at $153
+- **SGC 9.5**: 2 sales, newest 2022-10-03 at $425
 
 ## 2013 Pokémon Black and White Plasma Storm Articuno Ex #25
 `articuno-ex-plasma-storm-25` · checked 2026-12-20 · https://alt.xyz/itm/c33e7051-6f42-4593-ab6d-013e1830052e/sold
