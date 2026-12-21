@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 438005 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 438076 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -87684,10 +87684,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 11 sales, newest 2026-11-29 at $186
 
 ## 2013 Pokémon Hanafuda (2013) Japanese October Dodrio/Gengar/Seadra
-`dodrio-gengar-seadra-japanese-hanafuda-2013` · checked 2026-12-20 · https://alt.xyz/itm/702c7cb8-bf00-4bb5-88c0-cad94431d543/sold
+`dodrio-gengar-seadra-japanese-hanafuda-2013` · checked 2026-12-21 · https://alt.xyz/itm/702c7cb8-bf00-4bb5-88c0-cad94431d543/sold, https://alt.xyz/itm/c1f85244-dcf3-4b10-abb3-a67a61a6df57/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-16 at $250
-- **PSA 9**: 1 sale, newest 2026-11-11 at $150
+- **PSA 9**: 15 sales, newest 2026-11-11 at $150
+- **PSA 8**: 3 sales, newest 2025-01-21 at $34
+- **PSA 7**: 3 sales, newest 2026-07-30 at $145
+- **CGC 10**: 2 sales, newest 2026-08-30 at $1,600
+- **CGC Pristine 10**: 12 sales, newest 2026-10-25 at $530
 
 ## 2013 Pokémon Hanafuda (2013) Japanese October Starmie/Staryu
 `starmie-staryu-japanese-hanafuda-2013` · checked 2026-12-20 · https://alt.xyz/itm/acb23f5d-0368-4a03-b51a-1a1e523610ef/sold
@@ -88117,10 +88121,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2025-08-02 at $47
 
 ## 2013 Pokémon Megalo Cannon 1st Edition Japanese Houndoom #47
-`houndoom-japanese-megalo-cannon-1st-edition-47` · checked 2026-12-20 · https://alt.xyz/itm/2979753f-3b27-4951-9a37-5ce7d6c8e261/sold
+`houndoom-japanese-megalo-cannon-1st-edition-47` · checked 2026-12-21 · https://alt.xyz/itm/2979753f-3b27-4951-9a37-5ce7d6c8e261/sold, https://alt.xyz/itm/e7017da0-17a1-479b-aeaa-461feb27cd28/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-12 at $500
-- **PSA 9**: 1 sale, newest 2026-11-03 at $100
+- **PSA 10**: 16 sales, newest 2026-10-12 at $500
+- **PSA 9**: 15 sales, newest 2026-11-03 at $100
+- **PSA 8**: 1 sale, newest 2026-01-19 at $20
+- **PSA 6**: 1 sale, newest 2026-08-28 at $39
+- **CGC 10**: 3 sales, newest 2026-09-13 at $37
+- **CGC 8.5**: 1 sale, newest 2026-06-07 at $25
+- **BGS 9**: 1 sale, newest 2024-08-14 at $10
+- **CGC 7.5**: 1 sale, newest 2026-03-23 at $9
+- **CGC Pristine 10**: 1 sale, newest 2026-12-01 at $200
 
 ## 2013 Pokémon Megalo Cannon 1st Edition Japanese Machamp #41
 `machamp-japanese-megalo-cannon-1st-edition-41` · checked 2026-12-20 · https://alt.xyz/itm/07cd336a-4a48-4e22-9ea5-6db126776aa9/sold
