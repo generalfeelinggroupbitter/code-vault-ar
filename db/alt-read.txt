@@ -11212,3 +11212,5 @@ kyurem-ex-promo-bw37 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 mon
 keldeo-japanese-everyones-exciting-battle-collection-15 | ONEREAD-DONE | 2026-12-21 | replaced 4 sales (last 12 months + Alt's span per grade) with 30 from Alt; pop 3 grades
 flareon-dark-explorers-reverse-holo-12 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 19 from Alt; pop 15 grades
 garbodor-japanese-dragon-blast-1st-edition-28 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 15 from Alt; pop 6 grades
+dragonair-japanese-thunder-knuckle-1st-edition-39 | ONEREAD-DONE | 2026-12-21 | replaced 5 sales (last 12 months + Alt's span per grade) with 42 from Alt; pop 13 grades
+white-kyurem-boundaries-crossed-cracked-ice-102 | ONEREAD-DONE | 2026-12-21 | replaced 4 sales (last 12 months + Alt's span per grade) with 22 from Alt; pop 21 grades

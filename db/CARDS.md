@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 426700 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 426755 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -79137,11 +79137,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-09-13 at $10
 
 ## 2012 Pokémon Black & White Boundaries Crossed Cracked Ice White Kyurem #102
-`white-kyurem-boundaries-crossed-cracked-ice-102` · checked 2026-12-20 · https://alt.xyz/itm/0b625b16-d40c-42f6-9873-00ddec25b352/sold
+`white-kyurem-boundaries-crossed-cracked-ice-102` · checked 2026-12-21 · https://alt.xyz/itm/0b625b16-d40c-42f6-9873-00ddec25b352/sold, https://alt.xyz/itm/4f4c7902-e5e6-4632-ac7c-bfbec69f77b2/sold
 
-- **PSA 8**: 1 sale, newest 2026-11-28 at $153
+- **PSA 9**: 3 sales, newest 2026-01-19 at $105
+- **PSA 8**: 5 sales, newest 2026-11-28 at $153
 - **PSA 7**: 2 sales, newest 2026-11-01 at $108
+- **PSA 6**: 3 sales, newest 2025-02-23 at $14
+- **PSA 5**: 1 sale, newest 2026-07-09 at $30
 - **BGS 9**: 1 sale, newest 2026-11-08 at $100
+- **CGC 5.5**: 1 sale, newest 2026-08-09 at $13
+- **CGC 6**: 2 sales, newest 2026-10-11 at $15
+- **CGC 7.5**: 2 sales, newest 2026-06-23 at $10
+- **CGC Authentic**: 2 sales, newest 2026-11-08 at $16
 
 ## 2012 Pokémon Black & White Boundaries Crossed Holo Electivire #54
 `electivire-boundaries-crossed-holo-54` · checked 2026-12-21 · https://alt.xyz/itm/4ceb97c4-e123-4de9-8aa2-0efbfec0d71f/sold, https://alt.xyz/itm/81a46057-c706-4bb2-8fbf-ecd11f941075/sold
@@ -83183,11 +83190,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2025-12-12 at $60
 
 ## 2012 Pokémon Japanese Black and White Thunder Knuckle 1st Edition Dragonair #39
-`dragonair-japanese-thunder-knuckle-1st-edition-39` · checked 2026-12-20 · https://alt.xyz/itm/01acb518-617b-47f4-9330-188abccd5ee6/sold
+`dragonair-japanese-thunder-knuckle-1st-edition-39` · checked 2026-12-21 · https://alt.xyz/itm/01acb518-617b-47f4-9330-188abccd5ee6/sold, https://alt.xyz/itm/a6978bf5-a3ce-4d93-a2a2-1e8fa41774c0/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-08 at $75
-- **PSA 9**: 2 sales, newest 2026-10-24 at $80
-- **CGC 10**: 1 sale, newest 2026-10-24 at $55
+- **PSA 10**: 13 sales, newest 2026-11-08 at $75
+- **PSA 9**: 5 sales, newest 2026-10-24 at $80
+- **PSA 8**: 1 sale, newest 2026-12-06 at $24
+- **CGC 10**: 8 sales, newest 2026-10-24 at $55
+- **CGC 9.5**: 2 sales, newest 2025-11-25 at $17
+- **CGC 9**: 6 sales, newest 2026-02-20 at $14
+- **CGC 8.5**: 4 sales, newest 2026-03-01 at $10
+- **CGC 8**: 2 sales, newest 2025-04-06 at $19
+- **CGC Pristine 10**: 1 sale, newest 2026-02-09 at $50
 
 ## 2012 Pokémon Jpn B & W Holo 1st Edition Giratina #35
 `giratina-jpn-b-w-1st-edition-holo-35` · checked 2026-12-21 · https://alt.xyz/itm/aa7a31c8-dae5-432f-b444-dfcf45e29cf3/sold, https://alt.xyz/itm/e3c3a050-78e3-4c0b-8c8a-3c324586c5e4/sold
