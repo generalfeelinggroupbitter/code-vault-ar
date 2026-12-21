@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 426559 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 426603 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -78608,9 +78608,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-09-06 at $312
 
 ## 2012 Black & White Promos Japanese March 2012 Gym Challenge Pack Bulbasaur #124
-`bulbasaur-japanese-promo-124` · checked 2026-12-20 · https://alt.xyz/itm/d5cde846-2ab7-4aca-898b-d51b0818b967/sold
+`bulbasaur-japanese-promo-124` · checked 2026-12-21 · https://alt.xyz/itm/d5cde846-2ab7-4aca-898b-d51b0818b967/sold, https://alt.xyz/itm/a124ca3f-df3e-415f-af37-ceb22c8cd4f7/sold
 
-- **PSA 9**: 2 sales, newest 2026-11-15 at $174
+- **PSA 10**: 15 sales, newest 2026-09-23 at $670
+- **PSA 9**: 3 sales, newest 2026-11-15 at $174
+- **PSA 7**: 2 sales, newest 2025-08-17 at $26
+- **PSA 6**: 1 sale, newest 2025-02-26 at $24
+- **BGS 9.5**: 2 sales, newest 2024-11-13 at $40
 
 ## 2012 Black & White Promos Japanese March 2012 Gym Challenge Pack Jigglypuff #127
 `jigglypuff-japanese-promo-127` · checked 2026-12-21 · https://alt.xyz/itm/06d12945-c8c6-4623-a5b2-1bd7adf31537/sold, https://alt.xyz/itm/92ef2f3f-5a12-43c8-8200-315bd1a80bb0/sold
@@ -82161,9 +82165,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 4 sales, newest 2026-03-06 at $375
 
 ## 2012 Pokémon Bw Everyone's Exciting Battle Japanese Cobalion #040
-`cobalion-japanese-everyones-exciting-battle-40` · checked 2026-12-20 · https://alt.xyz/itm/1a71c548-2833-4e0c-9743-77e44dda7544/sold
+`cobalion-japanese-everyones-exciting-battle-40` · checked 2026-12-21 · https://alt.xyz/itm/1a71c548-2833-4e0c-9743-77e44dda7544/sold, https://alt.xyz/itm/9cb9b700-e464-45e6-b02b-2a2273a03867/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-12 at $171
+- **PSA 10**: 14 sales, newest 2026-11-12 at $171
+- **PSA 9**: 6 sales, newest 2026-11-15 at $25
+- **PSA 8**: 3 sales, newest 2026-09-14 at $35
+- **CGC 10**: 1 sale, newest 2026-10-25 at $35
+- **CGC 8.5**: 1 sale, newest 2026-09-15 at $14
 
 ## 2012 Pokémon Bw Everyone's Exciting Battle Japanese Meloetta #025
 `meloetta-japanese-everyones-exciting-battle-25` · checked 2026-12-21 · https://alt.xyz/itm/a6aa4acb-daad-4947-aaad-8b9a14182fe0/sold, https://alt.xyz/itm/ff0a846d-a56e-4318-9ef9-6bace9fc7f0c/sold
