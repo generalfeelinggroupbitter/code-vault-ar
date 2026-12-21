@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 441912 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 441958 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -84627,10 +84627,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2025-06-29 at $22
 
 ## 2013 Pokémon Black & White Plasma Freeze Plf-Battle Arena Chandelure #16
-`chandelure-plasma-freeze-16` · checked 2026-12-20 · https://alt.xyz/itm/d8e6dd73-5682-4fbd-a10d-3e96e6eb47d1/sold
+`chandelure-plasma-freeze-16` · checked 2026-12-21 · https://alt.xyz/itm/d8e6dd73-5682-4fbd-a10d-3e96e6eb47d1/sold, https://alt.xyz/itm/113110c7-6641-4704-9070-4547e5991fc8/sold
 
 - **PSA 9**: 1 sale, newest 2026-09-26 at $150
-- **PSA 8**: 1 sale, newest 2026-11-11 at $60
+- **PSA 8**: 2 sales, newest 2026-11-11 at $60
+- **PSA 7**: 1 sale, newest 2023-11-10 at $20
+- **PSA 6**: 1 sale, newest 2026-07-02 at $8
+- **PSA 5**: 1 sale, newest 2026-10-25 at $10
 
 ## 2013 Pokémon Black & White Plasma Freeze Plf-Cracked Ice Glaceon #23
 `glaceon-plasma-freeze-cracked-ice-23` · checked 2026-12-21 · https://alt.xyz/itm/7212c0d3-5123-4fa6-a598-e5bb61695aaa/sold, https://alt.xyz/itm/d6f8d647-650c-46cb-a6b4-ac168022f5c3/sold
@@ -88278,10 +88281,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-11-15 at $56
 
 ## 2013 Pokémon Hanafuda Kanto Japanese August Onyx/Geodude/Machamp/Electrode #NNO
-`onyx-geodude-machamp-electrode-japanese-hanafuda-kanto` · checked 2026-12-20 · https://alt.xyz/itm/730ede7f-79ce-49cb-a516-7cd310727d0c/sold
+`onyx-geodude-machamp-electrode-japanese-hanafuda-kanto` · checked 2026-12-21 · https://alt.xyz/itm/730ede7f-79ce-49cb-a516-7cd310727d0c/sold, https://alt.xyz/itm/257bab65-632f-436a-b19b-5ae1c146c74c/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-13 at $103
-- **PSA 9**: 1 sale, newest 2026-10-28 at $66
+- **PSA 10**: 16 sales, newest 2026-12-13 at $103
+- **PSA 9**: 15 sales, newest 2026-11-15 at $18
+- **PSA 8**: 2 sales, newest 2026-01-11 at $25
+- **PSA 7**: 2 sales, newest 2026-08-04 at $30
+- **CGC 10**: 4 sales, newest 2026-05-09 at $62
+- **CGC 9.5**: 1 sale, newest 2025-12-31 at $60
+- **CGC 9**: 1 sale, newest 2026-04-09 at $31
+- **CGC 8.5**: 2 sales, newest 2026-07-13 at $21
+- **CGC Pristine 10**: 7 sales, newest 2026-08-02 at $60
 
 ## 2013 Pokémon Hanafuda Kanto Japanese September Pikachu/Zapdos
 `pikachu-zapdos-japanese-hanafuda-kanto` · checked 2026-12-21 · https://alt.xyz/itm/4214ea79-56c6-4e89-83ef-54aac61bc798/sold, https://alt.xyz/itm/01dd90b0-3c42-4236-a9be-387497e9569e/sold
