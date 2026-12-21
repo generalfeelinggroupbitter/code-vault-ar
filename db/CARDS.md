@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 439528 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 439546 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -84060,10 +84060,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-06-14 at $37
 
 ## 2013 Black & White Promos Japanese Battle Carnival 2012 Autumn: Victory Cup 2012 Tympole #191
-`tympole-japanese-promo-191` · checked 2026-12-20 · https://alt.xyz/itm/8878221d-ab29-4e9b-9406-6325fb3d120e/sold
+`tympole-japanese-promo-191` · checked 2026-12-21 · https://alt.xyz/itm/8878221d-ab29-4e9b-9406-6325fb3d120e/sold, https://alt.xyz/itm/f915c289-11ef-4af8-8145-bcbf0ff4d8c1/sold
 
-- **PSA 10**: 1 sale, newest 2026-09-27 at $300
-- **PSA 9**: 1 sale, newest 2026-11-07 at $53
+- **PSA 10**: 10 sales, newest 2026-09-27 at $300
+- **PSA 9**: 5 sales, newest 2026-11-07 at $53
+- **PSA 8**: 3 sales, newest 2026-09-13 at $124
+- **CGC 9**: 1 sale, newest 2023-12-03 at $35
+- **CGC Pristine 10**: 1 sale, newest 2025-06-25 at $61
 
 ## 2013 Black & White Promos Japanese Eevee Collection Glaceon #185
 `glaceon-japanese-promo-185` · checked 2026-12-21 · https://alt.xyz/itm/9ee7dc64-5344-4c8b-9d95-2ea2d5195e22/sold, https://alt.xyz/itm/3bf931d2-01b8-4942-9842-6d2423f2e973/sold
@@ -84603,7 +84606,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 4**: 2 sales, newest 2026-06-22 at $22
 
 ## 2013 Pokémon Black & White Plasma Storm Player Rewards Hypnotoxic Laser-Holo #123
-`hypnotoxic-laser-holo-plasma-storm-holo-123` · checked 2026-12-20 · https://alt.xyz/itm/046ee98a-f30d-42bc-a7a5-a8d08589ce4f/sold
+`hypnotoxic-laser-holo-plasma-storm-holo-123` · checked 2026-12-21 · https://alt.xyz/itm/046ee98a-f30d-42bc-a7a5-a8d08589ce4f/sold, https://alt.xyz/itm/5967b745-a199-4e99-b0af-5714b5ea0eb6/sold
 
 - **PSA 8**: 2 sales, newest 2026-10-15 at $300
 
