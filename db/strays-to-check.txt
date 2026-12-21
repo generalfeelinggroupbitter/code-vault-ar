@@ -2717,3 +2717,15 @@ rayquaza-ex-star-promo-xy69 | CGC 9 | $40 | 2024-06-03 | Alt-reported eBay (auct
 rayquaza-ex-star-promo-xy69 | CGC 8 | $22 | 2024-05-05 | Alt-reported eBay (auction) | grade median $160 | OPEN
 rayquaza-ex-star-promo-xy69 | PSA 3 | $6 | 2023-06-22 | Alt-reported Goldin (auction) | grade median $52 | OPEN
 rayquaza-ex-star-promo-xy69 | PSA 10 | $1,341 | 2023-02-15 | Alt-reported eBay (auction) | grade median $8,750 | OPEN
+primal-groudon-ex-ancient-origins-97 | PSA 3 | $32 | 2025-04-18 | Alt-reported eBay (best offer) | grade median $130 | OPEN
+primal-groudon-ex-ancient-origins-97 | PSA 3 | $31 | 2024-09-07 | Alt-reported eBay (auction) | grade median $130 | OPEN
+primal-groudon-ex-ancient-origins-97 | PSA 3 | $20 | 2024-08-19 | Alt-reported eBay (auction) | grade median $130 | OPEN
+primal-groudon-ex-ancient-origins-97 | PSA 4 | $34 | 2024-07-07 | Alt-reported eBay (auction) | grade median $140 | OPEN
+primal-groudon-ex-ancient-origins-97 | CGC 9 | $74 | 2024-04-08 | Alt-reported eBay (auction) | grade median $350 | OPEN
+primal-groudon-ex-ancient-origins-97 | BGS 9.5 | $178 | 2024-03-10 | Alt-reported eBay (auction) | grade median $1,230 | OPEN
+primal-groudon-ex-ancient-origins-97 | SGC 9 | $100 | 2024-03-04 | Alt-reported eBay (auction) | grade median $428 | OPEN
+primal-groudon-ex-ancient-origins-97 | CGC 9 | $85 | 2023-12-22 | Alt-reported eBay (best offer) | grade median $350 | OPEN
+primal-groudon-ex-ancient-origins-97 | BGS 9.5 | $150 | 2023-07-09 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $1,230 | OPEN
+primal-groudon-ex-ancient-origins-97 | BGS 9.5 | $225 | 2023-06-29 | Alt-reported eBay (best offer) | grade median $1,230 | OPEN
+primal-groudon-ex-ancient-origins-97 | BGS 8.5 | $50 | 2022-08-16 | Alt-reported eBay (auction) | grade median $245 | OPEN
+pikachu-star-promo-xy89 | PSA 5 | $4 | 2024-02-18 | Alt-reported eBay (auction) | grade median $24 | OPEN
