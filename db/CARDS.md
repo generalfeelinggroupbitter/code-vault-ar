@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 456471 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 456566 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -91113,11 +91113,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2026-08-03 at $6
 
 ## 2014 Pokémon XY Black Star Promo Ex Box Charizard Ex #XY17
-`charizard-ex-star-box-promo-xy17` · checked 2026-12-20 · https://alt.xyz/itm/203d3e06-3dfe-483a-b8dd-2d1244d304c4/sold
+`charizard-ex-star-box-promo-xy17` · checked 2026-12-22 · https://alt.xyz/itm/203d3e06-3dfe-483a-b8dd-2d1244d304c4/sold, https://alt.xyz/itm/b8bd0e9f-0183-4b63-b920-b81686893826/sold
 
-- **CGC 8.5**: 6 sales, newest 2026-12-17 at $50
-- **CGC 8**: 1 sale, newest 2026-11-01 at $58
-- **CGC 6**: 2 sales, newest 2026-12-05 at $50
+- **CGC 9.5**: 2 sales, newest 2026-07-12 at $91
+- **CGC 9**: 8 sales, newest 2026-09-11 at $205
+- **CGC 8.5**: 14 sales, newest 2026-12-17 at $50
+- **CGC 8**: 9 sales, newest 2026-11-01 at $58
+- **CGC 7**: 1 sale, newest 2024-11-11 at $14
+- **CGC 2.5**: 3 sales, newest 2026-03-29 at $17
+- **CGC 3**: 2 sales, newest 2026-10-01 at $16
+- **CGC 4**: 2 sales, newest 2026-09-02 at $25
+- **CGC 4.5**: 3 sales, newest 2026-08-12 at $33
+- **CGC 5**: 5 sales, newest 2026-10-05 at $40
+- **CGC 5.5**: 6 sales, newest 2026-11-14 at $13
+- **CGC 6**: 4 sales, newest 2026-12-05 at $50
+- **CGC 6.5**: 7 sales, newest 2026-12-05 at $34
+- **CGC 7.5**: 14 sales, newest 2026-10-28 at $32
+- **CGC Authentic**: 8 sales, newest 2026-09-03 at $38
+- **SGC 10**: 1 sale, newest 2026-09-10 at $409
 
 ## 2014 Pokémon XY Black Star Promo Ex Xerneas #XY07
 `xerneas-star-promo-xy07` · checked 2026-12-20 · https://alt.xyz/itm/707adff7-1933-4d28-b834-b0f944589e88/sold
@@ -93872,9 +93885,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-30 at $80
 
 ## 2014 Pokémon XY Xerneas Half Deck Japanese Wigglytuff #002
-`wigglytuff-japanese-xerneas-half-deck-2` · checked 2026-12-20 · https://alt.xyz/itm/6870f36b-5140-45c0-971e-1d76999d4811/sold
+`wigglytuff-japanese-xerneas-half-deck-2` · checked 2026-12-22 · https://alt.xyz/itm/6870f36b-5140-45c0-971e-1d76999d4811/sold, https://alt.xyz/itm/a00986e4-ed1b-44c4-a42b-e6888010320d/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-09 at $65
+- **PSA 10**: 8 sales, newest 2026-12-09 at $65
+- **PSA 9**: 3 sales, newest 2026-10-11 at $15
+- **PSA 8**: 1 sale, newest 2026-10-25 at $14
+- **CGC 10**: 2 sales, newest 2026-06-28 at $24
+- **CGC 7.5**: 1 sale, newest 2026-06-28 at $8
+- **CGC Pristine 10**: 3 sales, newest 2026-08-16 at $36
 
 ## 2014 Pokémon XY Yveltal Half Deck Japanese Sandile #003
 `sandile-japanese-yveltal-half-deck-3` · checked 2026-12-20 · https://alt.xyz/itm/f9b2c1cc-d5b2-45de-8918-667f8d705dfa/sold
