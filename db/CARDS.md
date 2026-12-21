@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 426050 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 426088 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -79136,10 +79136,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2025-04-23 at $14
 
 ## 2012 Pokémon Black & White Dark Explorers 3rd Place Pokémon League Scyther-Holo #4
-`scyther-holo-dark-explorers-holo-4` · checked 2026-12-20 · https://alt.xyz/itm/e0085a77-6127-4bf1-af3d-53c5d648704e/sold
+`scyther-holo-dark-explorers-holo-4` · checked 2026-12-21 · https://alt.xyz/itm/e0085a77-6127-4bf1-af3d-53c5d648704e/sold, https://alt.xyz/itm/0908c15c-7094-4e69-aae9-f288b88335a6/sold
 
-- **PSA 9**: 1 sale, newest 2026-11-11 at $218
-- **PSA 8**: 1 sale, newest 2026-11-30 at $91
+- **SGC 9**: 1 sale, newest 2025-10-10 at $95
 
 ## 2012 Pokémon Black & White Dark Explorers Cracked Ice Cofagrigus #52
 `cofagrigus-dark-explorers-cracked-ice-52` · checked 2026-12-21 · https://alt.xyz/itm/cde59151-2cf1-4ec0-9072-4d78aba27103/sold, https://alt.xyz/itm/bf9b40d2-7401-4bb0-88ba-92593998fb4a/sold
@@ -83457,9 +83456,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 5.5**: 1 sale, newest 2026-11-01 at $44
 
 ## 2012 Pokémon Spiral Force 1st Edition Japanese Treecko #3
-`treecko-japanese-spiral-force-1st-edition-3` · checked 2026-12-20 · https://alt.xyz/itm/94f5718e-f704-4e0c-91f1-9e3e46d2a3b8/sold
+`treecko-japanese-spiral-force-1st-edition-3` · checked 2026-12-21 · https://alt.xyz/itm/94f5718e-f704-4e0c-91f1-9e3e46d2a3b8/sold, https://alt.xyz/itm/0849d72b-00e4-42ee-909b-102edc9a47d8/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-12 at $225
+- **PSA 10**: 9 sales, newest 2026-10-12 at $225
+- **PSA 9**: 10 sales, newest 2026-10-18 at $26
+- **PSA 8**: 2 sales, newest 2026-09-20 at $14
+- **PSA 7**: 1 sale, newest 2026-12-19 at $18
+- **CGC 10**: 11 sales, newest 2026-03-01 at $11
+- **CGC 9**: 5 sales, newest 2026-08-26 at $14
+- **CGC Pristine 10**: 4 sales, newest 2026-10-18 at $108
 
 ## 2012 Pokémon Spiral Force 1st Edition Japanese Zekrom #19
 `zekrom-japanese-spiral-force-1st-edition-19` · checked 2026-12-21 · https://alt.xyz/itm/44696dff-d78b-48ea-bcb6-095b30218744/sold, https://alt.xyz/itm/a478e7ac-c71e-4ef1-ab75-97efaa345da9/sold
