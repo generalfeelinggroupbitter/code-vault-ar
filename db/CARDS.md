@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 448311 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 448384 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -90606,16 +90606,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-11-01 at $204
 
 ## 2014 Pokémon XY Black Star Promo Holo Salamence #XY59
-`salamence-star-promo-holo-xy59` · checked 2026-12-20 · https://alt.xyz/itm/f991f9b3-5763-4074-b5da-c2f3ab6debeb/sold
+`salamence-star-promo-holo-xy59` · checked 2026-12-21 · https://alt.xyz/itm/f991f9b3-5763-4074-b5da-c2f3ab6debeb/sold, https://alt.xyz/itm/6bc36d2d-839d-48c0-9da5-db9db2e4b767/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-22 at $2,603
-- **PSA 8**: 9 sales, newest 2026-11-29 at $255
-- **PSA 7**: 12 sales, newest 2026-11-16 at $86
-- **PSA 6**: 3 sales, newest 2026-10-10 at $75
-- **PSA 5**: 2 sales, newest 2026-11-19 at $70
+- **PSA 9**: 6 sales, newest 2026-10-22 at $2,603
+- **PSA 8**: 16 sales, newest 2026-11-29 at $255
+- **PSA 7**: 15 sales, newest 2026-11-16 at $86
+- **PSA 6**: 9 sales, newest 2026-10-10 at $85
+- **PSA 5**: 4 sales, newest 2026-11-19 at $70
+- **PSA 4**: 2 sales, newest 2026-07-05 at $16
 - **PSA 1**: 2 sales, newest 2026-12-03 at $245
-- **CGC 8.5**: 1 sale, newest 2026-12-12 at $110
-- **CGC 7**: 1 sale, newest 2026-10-11 at $50
+- **CGC 9**: 2 sales, newest 2026-04-30 at $474
+- **CGC 8.5**: 7 sales, newest 2026-12-12 at $110
+- **CGC 8**: 1 sale, newest 2026-05-19 at $90
+- **CGC 7**: 2 sales, newest 2026-10-11 at $50
+- **BGS 3.5**: 1 sale, newest 2025-07-11 at $13
+- **CGC 6**: 1 sale, newest 2026-11-22 at $28
+- **CGC 7.5**: 5 sales, newest 2026-11-27 at $18
+- **CGC Authentic**: 4 sales, newest 2026-11-08 at $11
+- **PSA 7.5**: 3 sales, newest 2026-06-17 at $125
 
 ## 2014 Pokémon XY Black Star Promo Hoopa Ex Legendary Collection Hoopa Ex #XY85
 `hoopa-ex-star-legendary-collection-promo-xy85` · checked 2026-12-20 · https://alt.xyz/itm/d772bcf3-3070-41e1-8695-dc4d5d11224a/sold
@@ -90731,11 +90739,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2022-02-14 at $65
 
 ## 2014 Pokémon XY Black Star Promos Chesnaught Ex #XY18
-`chesnaught-ex-star-promo-xy18` · checked 2026-12-20 · https://alt.xyz/itm/28452ec7-f0d2-4911-aa68-a798839590d4/sold
+`chesnaught-ex-star-promo-xy18` · checked 2026-12-21 · https://alt.xyz/itm/28452ec7-f0d2-4911-aa68-a798839590d4/sold, https://alt.xyz/itm/369c7f2f-252a-4488-ae20-cec4777a540d/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-11 at $3,000
-- **PSA 9**: 1 sale, newest 2026-11-29 at $149
-- **PSA 8**: 1 sale, newest 2026-10-23 at $90
+- **PSA 10**: 2 sales, newest 2026-10-11 at $3,000
+- **PSA 9**: 11 sales, newest 2026-11-29 at $149
+- **PSA 8**: 2 sales, newest 2026-10-23 at $90
+- **PSA 7**: 3 sales, newest 2026-08-02 at $12
+- **PSA 6**: 2 sales, newest 2022-07-25 at $4
+- **PSA 5**: 1 sale, newest 2026-06-19 at $4
+- **CGC 9**: 2 sales, newest 2026-10-29 at $34
+- **CGC 8**: 3 sales, newest 2026-05-23 at $28
+- **CGC 5.5**: 1 sale, newest 2025-05-11 at $6
 
 ## 2014 Pokémon XY Black Star Promos Triple Power Tin Machamp Ex #XY108
 `machamp-ex-star-promo-xy108` · checked 2026-12-20 · https://alt.xyz/itm/4bb8e550-6562-4b09-965f-3d045e36fc2c/sold

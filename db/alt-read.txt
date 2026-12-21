@@ -11712,3 +11712,5 @@ m-manectric-ex-phantom-forces-120 | ONEREAD-DONE | 2026-12-21 | replaced 10 sale
 heracross-ex-furious-fists-holo-4 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 29 from Alt; pop 18 grades
 mewtwo-ex-promo-xy125 | ONEREAD-DONE | 2026-12-21 | replaced 27 sales (last 12 months + Alt's span per grade) with 134 from Alt; pop 36 grades
 m-charizard-ex-flashfire-13 | ONEREAD-DONE | 2026-12-21 | replaced 44 sales (last 12 months + Alt's span per grade) with 171 from Alt; pop 40 grades
+chesnaught-ex-star-promo-xy18 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 27 from Alt; pop 22 grades
+salamence-star-promo-holo-xy59 | ONEREAD-DONE | 2026-12-21 | replaced 31 sales (last 12 months + Alt's span per grade) with 80 from Alt; pop 27 grades
