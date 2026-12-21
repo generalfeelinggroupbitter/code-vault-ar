@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 437793 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 437862 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -87452,9 +87452,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-11-21 at $66
 
 ## 2013 Pokémon Collection Y Unlimited Japanese Yveltal #63
-`yveltal-japanese-collection-63` · checked 2026-12-20 · https://alt.xyz/itm/f4cb8dfa-8ab8-4644-ab6b-3dfc4bb81aa6/sold
+`yveltal-japanese-collection-63` · checked 2026-12-21 · https://alt.xyz/itm/f4cb8dfa-8ab8-4644-ab6b-3dfc4bb81aa6/sold, https://alt.xyz/itm/63a583e3-4c5d-4474-9473-c71f8d40668d/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-25 at $393
+- **PSA 10**: 14 sales, newest 2026-10-05 at $629
+- **PSA 9**: 16 sales, newest 2026-10-07 at $150
+- **PSA 8**: 4 sales, newest 2026-12-10 at $78
+- **CGC 10**: 2 sales, newest 2025-09-03 at $99
+- **CGC 9.5**: 1 sale, newest 2025-09-03 at $59
+- **CGC 9**: 2 sales, newest 2026-08-08 at $100
+- **CGC 8.5**: 2 sales, newest 2026-02-28 at $50
+- **CGC Authentic**: 1 sale, newest 2026-06-28 at $22
+- **CGC Pristine 10**: 1 sale, newest 2025-10-19 at $181
 
 ## 2013 Pokémon Ex Battle Boost 1st Edition Japanese Gible #78
 `gible-japanese-ex-battle-boost-1st-edition-78` · checked 2026-12-20 · https://alt.xyz/itm/b1f3eccf-9e33-4697-bf47-2c2cc276ff29/sold
@@ -87542,12 +87550,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 2 sales, newest 2026-11-05 at $106
 
 ## 2013 Pokémon Ex Battle Boost Unlimited Japanese Charizard #11
-`charizard-japanese-ex-battle-boost-11` · checked 2026-12-20 · https://alt.xyz/itm/5a64e2ac-2d29-496d-b847-2b2198dc90c2/sold
+`charizard-japanese-ex-battle-boost-11` · checked 2026-12-21 · https://alt.xyz/itm/5a64e2ac-2d29-496d-b847-2b2198dc90c2/sold, https://alt.xyz/itm/65f59cba-a662-4ee7-8b63-1e51a573a94d/sold
 
-- **PSA 10**: 1 sale, newest 2026-09-22 at $550
-- **PSA 9**: 2 sales, newest 2026-11-19 at $135
-- **PSA 6**: 1 sale, newest 2026-09-28 at $51
-- **PSA 4**: 1 sale, newest 2026-10-03 at $54
+- **PSA 10**: 15 sales, newest 2026-09-22 at $550
+- **PSA 9**: 10 sales, newest 2026-11-19 at $135
+- **PSA 8**: 3 sales, newest 2025-04-03 at $41
+- **PSA 6**: 2 sales, newest 2026-09-28 at $51
+- **PSA 4**: 3 sales, newest 2026-10-03 at $54
+- **CGC 8**: 1 sale, newest 2026-08-23 at $29
 
 ## 2013 Pokémon Ex Battle Boost Unlimited Japanese Reshiram #20
 `reshiram-japanese-ex-battle-boost-20` · checked 2026-12-20 · https://alt.xyz/itm/94d47739-bfb4-45b3-b0da-f0cc197324c4/sold

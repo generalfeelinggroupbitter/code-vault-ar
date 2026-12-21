@@ -11455,3 +11455,5 @@ piplup-legendary-treasures-rc6 | ONEREAD-DONE | 2026-12-21 | replaced 15 sales (
 emolga-ex-japanese-collection-xy1-red-62 | ONEREAD-DONE | 2026-12-21 | replaced 6 sales (last 12 months + Alt's span per grade) with 17 from Alt; pop 9 grades
 virizion-japanese-megalo-cannon-1st-edition-77 | ONEREAD-DONE | 2026-12-21 | replaced 8 sales (last 12 months + Alt's span per grade) with 47 from Alt; pop 18 grades
 magikarp-japanese-promo-210 | ONEREAD-DONE | 2026-12-21 | replaced 6 sales (last 12 months + Alt's span per grade) with 36 from Alt; pop 7 grades
+yveltal-japanese-collection-63 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 43 from Alt; pop 19 grades
+charizard-japanese-ex-battle-boost-11 | ONEREAD-DONE | 2026-12-21 | replaced 5 sales (last 12 months + Alt's span per grade) with 34 from Alt; pop 17 grades
