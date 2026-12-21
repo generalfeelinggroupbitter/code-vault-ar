@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 426760 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 426799 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -78746,9 +78746,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 1 sale, newest 2025-10-13 at $270
 
 ## 2012 Boundaries Crossed English Cosmos Holo (Cos. Holo) Furious Fists Two Pack Blister Scizor #94
-`scizor-boundaries-crossed-cosmos-holo-94` · checked 2026-12-20 · https://alt.xyz/itm/fbed49b9-19c6-4fef-9b6a-ca94df750492/sold
+`scizor-boundaries-crossed-cosmos-holo-94` · checked 2026-12-21 · https://alt.xyz/itm/fbed49b9-19c6-4fef-9b6a-ca94df750492/sold, https://alt.xyz/itm/268d8671-3dd4-42ba-8bf4-9b72f41beb25/sold
 
+- **PSA 7**: 6 sales, newest 2026-10-17 at $300
+- **PSA 6**: 1 sale, newest 2026-05-24 at $34
 - **PSA 5**: 2 sales, newest 2026-11-09 at $150
+- **CGC 7**: 1 sale, newest 2024-04-28 at $14
 
 ## 2012 Boundaries Crossed English Secret Rare Holo Rocky Helmet #153
 `rocky-helmet-boundaries-crossed-holo-153` · checked 2026-12-21 · https://alt.xyz/itm/a54bda70-b3a6-49a8-8acc-96e8299149f6/sold, https://alt.xyz/itm/85734886-0f8b-410c-9de6-d6e7cb1ae1db/sold
@@ -82395,9 +82398,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 4**: 1 sale, newest 2026-11-01 at $52
 
 ## 2012 Pokémon Cold Flare 1st Edition Japanese White Kyurem Ex #41
-`white-kyurem-ex-japanese-cold-flare-1st-edition-41` · checked 2026-12-20 · https://alt.xyz/itm/b5a1cf33-d2cb-4f1c-9417-f406ec210193/sold
+`white-kyurem-ex-japanese-cold-flare-1st-edition-41` · checked 2026-12-21 · https://alt.xyz/itm/b5a1cf33-d2cb-4f1c-9417-f406ec210193/sold, https://alt.xyz/itm/61247e46-9e55-4118-bdaa-b002cae217b5/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-14 at $125
+- **PSA 10**: 15 sales, newest 2026-12-14 at $125
+- **PSA 9**: 8 sales, newest 2026-11-30 at $45
+- **PSA 8**: 2 sales, newest 2026-02-15 at $33
+- **CGC 10**: 1 sale, newest 2026-12-13 at $31
+- **CGC 9**: 1 sale, newest 2026-09-13 at $13
+- **CGC 5.5**: 1 sale, newest 2025-01-26 at $2
+- **CGC 6.5**: 3 sales, newest 2024-09-29 at $6
+- **CGC 7.5**: 1 sale, newest 2026-11-01 at $12
+- **CGC Authentic**: 1 sale, newest 2026-07-19 at $7
 
 ## 2012 Pokémon Cold Flare Japanese 1st Edition Altaria #065
 `altaria-japanese-cold-flare-1st-edition-65` · checked 2026-12-21 · https://alt.xyz/itm/f68821eb-eaa1-4afa-95e8-bbe8f3ef55c8/sold, https://alt.xyz/itm/87d9ee44-7b0e-40a9-bd5e-4d584f5273b3/sold
