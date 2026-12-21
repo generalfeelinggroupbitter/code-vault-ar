@@ -12081,3 +12081,5 @@ latios-ex-star-promo-xy72 | ONEREAD-DONE | 2026-12-22 | replaced 35 sales (last 
 typhlosion-breakthrough-holo-20 | ONEREAD-DONE | 2026-12-22 | replaced 7 sales (last 12 months + Alt's span per grade) with 71 from Alt; pop 26 grades
 m-rayquaza-ex-japanese-86 | ONEREAD-DONE | 2026-12-22 | replaced 12 sales (last 12 months + Alt's span per grade) with 38 from Alt; pop 22 grades
 kyogre-ex-primal-clash-holo-54 | ONEREAD-DONE | 2026-12-22 | replaced 17 sales (last 12 months + Alt's span per grade) with 91 from Alt; pop 30 grades
+shaymin-ex-roaring-skies-106 | ONEREAD-DONE | 2026-12-22 | replaced 23 sales (last 12 months + Alt's span per grade) with 95 from Alt; pop 30 grades
+jirachi-roaring-skies-holo-42 | ONEREAD-DONE | 2026-12-22 | replaced 14 sales (last 12 months + Alt's span per grade) with 81 from Alt; pop 23 grades

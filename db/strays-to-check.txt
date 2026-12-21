@@ -2753,3 +2753,9 @@ m-rayquaza-ex-japanese-86 | PSA 9 | $119 | 2022-05-29 | Alt-reported eBay (aucti
 kyogre-ex-primal-clash-holo-54 | PSA 8 | $9 | 2026-02-16 | Alt-reported eBay (auction) | grade median $50 | OPEN
 kyogre-ex-primal-clash-holo-54 | PSA 8 | $11 | 2026-02-08 | Alt-reported eBay (auction) | grade median $50 | OPEN
 kyogre-ex-primal-clash-holo-54 | PSA 7 | $6 | 2023-05-31 | Alt-reported eBay (auction) | grade median $27 | OPEN
+shaymin-ex-roaring-skies-106 | CGC 8 | $8 | 2025-02-25 | Alt-reported eBay (auction) | grade median $35 | OPEN
+shaymin-ex-roaring-skies-106 | PSA 7 | $6 | 2024-05-24 | Alt-reported eBay (auction) | grade median $30 | OPEN
+shaymin-ex-roaring-skies-106 | PSA 5 | $6 | 2024-04-06 | Alt-reported eBay (auction) | grade median $30 | OPEN
+shaymin-ex-roaring-skies-106 | BGS 8.5 | $6 | 2022-09-04 | Alt-reported eBay (auction) | grade median $26 | OPEN
+jirachi-roaring-skies-holo-42 | PSA 7 | $2 | 2024-06-13 | Alt-reported eBay (auction) | grade median $8 | OPEN
+jirachi-roaring-skies-holo-42 | CGC 9 | $3 | 2024-05-07 | Alt-reported eBay (auction) | grade median $14 | OPEN

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 463791 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 463930 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -99021,12 +99021,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-06 at $1,170
 
 ## 2015 Pokémon XY Roaring Skies Holo Jirachi #42
-`jirachi-roaring-skies-holo-42` · checked 2026-12-20 · https://alt.xyz/itm/06689616-c61b-42af-9764-2c2678ff99bd/sold
+`jirachi-roaring-skies-holo-42` · checked 2026-12-22 · https://alt.xyz/itm/06689616-c61b-42af-9764-2c2678ff99bd/sold, https://alt.xyz/itm/b4449d75-d649-4a03-b8b4-3bdb6d2785d8/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-15 at $3,000
-- **PSA 9**: 5 sales, newest 2026-12-16 at $208
-- **PSA 8**: 3 sales, newest 2026-11-28 at $55
-- **PSA 7**: 1 sale, newest 2026-10-20 at $54
+- **PSA 10**: 16 sales, newest 2026-11-15 at $3,000
+- **PSA 9**: 16 sales, newest 2026-12-16 at $208
+- **PSA 8**: 15 sales, newest 2026-11-28 at $55
+- **PSA 7**: 10 sales, newest 2026-10-20 at $54
+- **PSA 6**: 1 sale, newest 2024-11-29 at $8
+- **PSA 5**: 2 sales, newest 2025-05-13 at $12
+- **CGC 10**: 2 sales, newest 2026-01-29 at $100
+- **CGC 9.5**: 2 sales, newest 2026-06-02 at $93
+- **CGC 9**: 10 sales, newest 2026-10-28 at $33
+- **CGC 8.5**: 4 sales, newest 2026-10-29 at $46
+- **CGC 8**: 1 sale, newest 2025-08-04 at $8
+- **BGS 7**: 1 sale, newest 2026-09-23 at $19
+- **CGC Authentic**: 1 sale, newest 2026-05-03 at $6
 
 ## 2015 Pokémon XY Roaring Skies Holo Latios Ex #58
 `latios-ex-roaring-skies-holo-58` · checked 2026-12-20 · https://alt.xyz/itm/a719286f-7a71-40b2-b669-b88a83ae416d/sold, https://alt.xyz/itm/81cad5d5-c35d-415c-8ca9-6e67aee572ae/sold
@@ -99385,15 +99394,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 1 sale, newest 2026-10-10 at $54
 
 ## 2015 Pokémon XY Roaring Skies Shaymin Ex #106
-`shaymin-ex-roaring-skies-106` · checked 2026-12-20 · https://alt.xyz/itm/afa66c8e-e74a-4d85-b98a-197266b2ebfd/sold
+`shaymin-ex-roaring-skies-106` · checked 2026-12-22 · https://alt.xyz/itm/afa66c8e-e74a-4d85-b98a-197266b2ebfd/sold, https://alt.xyz/itm/8483986d-f480-485c-9497-d142f4ecae2e/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-08 at $3,000
-- **PSA 9**: 13 sales, newest 2026-12-19 at $156
-- **PSA 8**: 3 sales, newest 2026-11-15 at $132
-- **PSA 7**: 2 sales, newest 2026-10-28 at $122
+- **PSA 10**: 13 sales, newest 2026-12-08 at $3,000
+- **PSA 9**: 16 sales, newest 2026-12-19 at $156
+- **PSA 8**: 15 sales, newest 2026-11-15 at $132
+- **PSA 7**: 15 sales, newest 2026-11-26 at $45
+- **PSA 6**: 11 sales, newest 2026-11-27 at $37
+- **PSA 5**: 4 sales, newest 2026-07-12 at $31
+- **PSA 3**: 1 sale, newest 2026-06-15 at $20
 - **CGC 9**: 1 sale, newest 2026-10-27 at $77
-- **BGS 8.5**: 1 sale, newest 2026-12-06 at $86
+- **CGC 8.5**: 2 sales, newest 2026-09-27 at $22
+- **CGC 8**: 3 sales, newest 2026-09-06 at $49
+- **CGC 7**: 1 sale, newest 2026-11-27 at $27
+- **BGS 9**: 1 sale, newest 2021-07-13 at $22
+- **BGS 8.5**: 4 sales, newest 2026-12-06 at $86
+- **CGC 5.5**: 1 sale, newest 2024-06-02 at $4
+- **CGC 7.5**: 1 sale, newest 2026-04-26 at $19
+- **CGC Authentic**: 3 sales, newest 2026-10-13 at $25
 - **PSA 8.5**: 1 sale, newest 2026-11-01 at $192
+- **SGC 8**: 1 sale, newest 2025-11-06 at $11
+- **SGC 8.5**: 1 sale, newest 2023-11-28 at $13
 
 ## 2015 Pokémon XY Roaring Skies Thundurus Ex #98
 `thundurus-ex-roaring-skies-98` · checked 2026-12-22 · https://alt.xyz/itm/238e515b-b85e-49bd-a39d-4fbd02c33cf4/sold, https://alt.xyz/itm/42573af1-52b2-4cd5-806d-461ab75f6198/sold
