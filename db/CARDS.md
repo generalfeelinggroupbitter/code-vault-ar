@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 454146 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 454195 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -90452,9 +90452,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-11-07 at $375
 
 ## 2014 Pokémon Tidal Storm Japanese 1st Edition Holo Azumarill #49
-`azumarill-japanese-tidal-storm-1st-edition-holo-49` · checked 2026-12-20 · https://alt.xyz/itm/ace888e2-0cbc-4ad1-b44e-9012e70fb279/sold
+`azumarill-japanese-tidal-storm-1st-edition-holo-49` · checked 2026-12-22 · https://alt.xyz/itm/ace888e2-0cbc-4ad1-b44e-9012e70fb279/sold, https://alt.xyz/itm/b9bbe506-986a-41a7-85da-2e6e3504530c/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-17 at $270
+- **PSA 10**: 16 sales, newest 2026-11-17 at $270
+- **PSA 9**: 1 sale, newest 2023-12-17 at $20
+- **CGC 10**: 4 sales, newest 2026-08-17 at $26
+- **CGC 9**: 2 sales, newest 2026-08-03 at $14
+- **CGC 7.5**: 1 sale, newest 2026-07-16 at $8
+- **CGC Pristine 10**: 4 sales, newest 2026-07-12 at $150
 
 ## 2014 Pokémon Tidal Storm Japanese 1st Edition M Gardevoir Ex #51
 `m-gardevoir-ex-japanese-tidal-storm-1st-edition-51` · checked 2026-12-20 · https://alt.xyz/itm/adafe3f4-4906-42f6-a43a-a11b2111a7ea/sold
@@ -92549,9 +92554,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 4**: 1 sale, newest 2026-07-26 at $420
 
 ## 2014 Pokémon XY Phantom Gate Japanese Ultra Rare 1st Edition M Manectric Ex #96
-`m-manectric-ex-japanese-phantom-gate-1st-edition-96` · checked 2026-12-20 · https://alt.xyz/itm/dbf6581e-2313-405a-9f3c-8a9c5d843fe4/sold
+`m-manectric-ex-japanese-phantom-gate-1st-edition-96` · checked 2026-12-22 · https://alt.xyz/itm/dbf6581e-2313-405a-9f3c-8a9c5d843fe4/sold, https://alt.xyz/itm/802b6bae-b219-46b5-aaaa-6da206bddd83/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-06 at $145
+- **PSA 10**: 16 sales, newest 2026-12-06 at $145
+- **PSA 9**: 8 sales, newest 2026-06-30 at $42
+- **PSA 8**: 2 sales, newest 2025-08-24 at $23
+- **PSA 6**: 1 sale, newest 2023-10-22 at $21
+- **BGS 9.5**: 1 sale, newest 2024-02-18 at $30
+- **CGC Pristine 10**: 2 sales, newest 2026-10-22 at $170
 
 ## 2014 Pokémon XY Pokémon Promo Japanese Gym Leader Finals Gym Medal #XYP
 `gym-medal-japanese-promo-xyp` · checked 2026-12-22 · https://alt.xyz/itm/42b7db2b-4c66-4112-9c4e-627404664243/sold, https://alt.xyz/itm/c935e507-0f82-417f-b5fb-ee30bff011cc/sold

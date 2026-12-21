@@ -11862,3 +11862,5 @@ m-heracross-ex-japanese-rising-fist-xy3-1st-edition-104 | ONEREAD-DONE | 2026-12
 m-diancie-ex-japanese-promo-93 | ONEREAD-DONE | 2026-12-22 | replaced 15 sales (last 12 months + Alt's span per grade) with 32 from Alt; pop 18 grades
 mega-metagross-steven-scrap-4 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 20 from Alt; pop 5 grades
 deoxys-ex-world-championships-promo-53 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 19 from Alt; pop 19 grades
+azumarill-japanese-tidal-storm-1st-edition-holo-49 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 28 from Alt; pop 10 grades
+m-manectric-ex-japanese-phantom-gate-1st-edition-96 | ONEREAD-DONE | 2026-12-22 | replaced 7 sales (last 12 months + Alt's span per grade) with 30 from Alt; pop 15 grades
