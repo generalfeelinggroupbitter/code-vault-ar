@@ -11467,3 +11467,5 @@ genesect-japanese-mewtwo-vs-deck-kit-half-deck-8 | ONEREAD-DONE | 2026-12-21 | r
 lucario-japanese-ex-battle-boost-1st-edition-64 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 20 from Alt; pop 9 grades
 dodrio-gengar-seadra-japanese-hanafuda-2013 | ONEREAD-DONE | 2026-12-21 | replaced 17 sales (last 12 months + Alt's span per grade) with 51 from Alt; pop 11 grades
 houndoom-japanese-megalo-cannon-1st-edition-47 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 40 from Alt; pop 17 grades
+champions-festival-star-promo-bw95 | ONEREAD-DONE | 2026-12-21 | replaced 16 sales (last 12 months + Alt's span per grade) with 119 from Alt; pop 25 grades
+porygon-z-japanese-promo-208 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 25 from Alt; pop 4 grades

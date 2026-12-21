@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 438076 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 438201 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -84763,13 +84763,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7.5**: 1 sale, newest 2025-10-20 at $512
 
 ## 2013 Pokémon Black and White Black Star Promo Worlds 13 Champions Festival #BW95
-`champions-festival-star-promo-bw95` · checked 2026-12-20 · https://alt.xyz/itm/8e0a0f45-46e9-4d1a-866b-3fdd126393d1/sold, https://alt.xyz/itm/f46da8c2-d51c-4506-8954-b9ad713c117b/sold, https://alt.xyz/itm/792baf63-6090-4b60-a7c7-a81e242faa52/sold
+`champions-festival-star-promo-bw95` · checked 2026-12-21 · https://alt.xyz/itm/8e0a0f45-46e9-4d1a-866b-3fdd126393d1/sold, https://alt.xyz/itm/f46da8c2-d51c-4506-8954-b9ad713c117b/sold, https://alt.xyz/itm/792baf63-6090-4b60-a7c7-a81e242faa52/sold, https://alt.xyz/itm/f5480a76-8cdd-4ca5-b15f-caaa9cfeb873/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-25 at $324
-- **PSA 8**: 1 sale, newest 2026-10-25 at $249
-- **CGC 9**: 3 sales, newest 2026-11-26 at $125
-- **CGC 8.5**: 9 sales, newest 2026-12-11 at $150
-- **CGC 8**: 2 sales, newest 2026-11-11 at $229
+- **PSA 10**: 3 sales, newest 2025-03-30 at $762
+- **PSA 9**: 6 sales, newest 2026-10-25 at $324
+- **PSA 8**: 15 sales, newest 2026-10-25 at $249
+- **PSA 7**: 6 sales, newest 2026-08-23 at $103
+- **PSA 6**: 1 sale, newest 2026-07-26 at $79
+- **PSA 5**: 1 sale, newest 2025-01-30 at $145
+- **CGC 10**: 15 sales, newest 2026-06-25 at $245
+- **CGC 9.5**: 15 sales, newest 2026-02-04 at $105
+- **CGC 9**: 16 sales, newest 2026-11-26 at $125
+- **CGC 8.5**: 16 sales, newest 2026-12-11 at $150
+- **CGC 8**: 15 sales, newest 2026-09-20 at $113
+- **CGC 7**: 1 sale, newest 2026-03-12 at $118
+- **BGS 9**: 1 sale, newest 2026-01-29 at $106
+- **CGC 6**: 1 sale, newest 2024-10-27 at $67
+- **CGC 7.5**: 5 sales, newest 2026-06-29 at $140
+- **CGC Pristine 10**: 2 sales, newest 2026-09-10 at $1,528
 
 ## 2013 Pokémon Black and White Black Star Promos Worlds 13-Staff Champions Festival #BW95
 `champions-festival-star-promo-staff-bw95` · checked 2026-12-21 · https://alt.xyz/itm/e5c2e34f-9a3a-4bb6-9fb5-58e17a634392/sold, https://alt.xyz/itm/83987df9-45c6-4915-959c-4db8d33c7227/sold
@@ -87977,11 +87988,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-12-03 at $180
 
 ## 2013 Pokémon Japanese Black & White Promo Megalo Cannon Booster Porygon Z #208
-`porygon-z-japanese-promo-208` · checked 2026-12-20 · https://alt.xyz/itm/48129b81-04cc-4b25-8532-8c4674b41205/sold
+`porygon-z-japanese-promo-208` · checked 2026-12-21 · https://alt.xyz/itm/48129b81-04cc-4b25-8532-8c4674b41205/sold, https://alt.xyz/itm/c53dbd46-6cb1-44cd-bdd4-456b97ada87b/sold
 
-- **PSA 10**: 1 sale, newest 2026-09-24 at $500
-- **PSA 9**: 1 sale, newest 2026-11-05 at $74
-- **PSA 8**: 1 sale, newest 2026-11-26 at $90
+- **PSA 10**: 11 sales, newest 2026-09-24 at $500
+- **PSA 9**: 7 sales, newest 2026-11-05 at $74
+- **PSA 8**: 6 sales, newest 2026-11-26 at $90
+- **PSA 6**: 1 sale, newest 2022-06-27 at $29
 
 ## 2013 Pokémon Japanese Black & White Promo Movie Commemoration Genesect Set Genesect #232
 `genesect-japanese-promo-232` · checked 2026-12-20 · https://alt.xyz/itm/5e915bf5-af07-4be4-8d59-d962c2cd8b9c/sold
