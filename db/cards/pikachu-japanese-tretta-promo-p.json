@@ -13,24 +13,81 @@
  "certs": {},
  "sales": [
   {
-   "d": "2026-10-15",
-   "g": "CGC 8",
-   "usd": 55,
-   "v": "Alt-reported Alt (auction)"
+   "d": "2026-11-29",
+   "g": "CGC 8.5",
+   "usd": 16,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
   },
   {
    "d": "2026-10-15",
    "g": "CGC 9",
    "usd": 59,
    "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-10-15",
+   "g": "CGC 8",
+   "usd": 55,
+   "v": "Alt-reported Alt (auction)"
+  },
+  {
+   "d": "2026-10-04",
+   "g": "CGC Pristine 10",
+   "usd": 516,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-09-20",
+   "g": "CGC Pristine 10",
+   "usd": 499,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-20",
+   "g": "CGC Pristine 10",
+   "usd": 480,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-08-19",
+   "g": "CGC 8",
+   "usd": 115,
+   "v": "Alt-reported eBay (best offer)"
   }
  ],
  "searched": [
   "Alt"
  ],
  "sources": [
-  "https://alt.xyz/itm/e5096727-9d67-4b00-8fb3-63fe341d2336/sold"
+  "https://alt.xyz/itm/e5096727-9d67-4b00-8fb3-63fe341d2336/sold",
+  "https://alt.xyz/itm/038e33d0-517c-4b16-ba39-00d7d566c3f8/sold"
  ],
  "note": "Era sweep 2012 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
- "asOf": "2026-12-20"
+ "asOf": "2026-12-21",
+ "pop": [
+  [
+   "CGC 10",
+   3
+  ],
+  [
+   "CGC 9",
+   4
+  ],
+  [
+   "CGC 8.5",
+   2
+  ],
+  [
+   "CGC 8",
+   1
+  ],
+  [
+   "CGC 6.5",
+   1
+  ],
+  [
+   "CGC Pristine 10",
+   8
+  ]
+ ]
 }

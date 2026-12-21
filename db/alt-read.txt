@@ -11250,3 +11250,5 @@ magikarp-japanese-garchomp-half-deck-1 | ONEREAD-DONE | 2026-12-21 | replaced 3 
 bagon-japanese-expansion-pack-dragon-selection-1st-edition-6 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 42 from Alt; pop 20 grades
 keldeo-japanese-cold-flare-1st-edition-19 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 19 from Alt; pop 8 grades
 n-japanese-promo-180 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 17 from Alt; pop 3 grades
+zapdos-next-destinies-reverse-holo-41 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 21 from Alt; pop 14 grades
+pikachu-japanese-tretta-promo-p | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 7 from Alt; pop 6 grades

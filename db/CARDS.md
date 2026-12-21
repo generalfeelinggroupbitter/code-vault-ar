@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 427487 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 427511 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -81457,10 +81457,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 3 sales, newest 2026-09-28 at $1,500
 
 ## 2012 Pokémon Black and White Next Destinies Reverse Foil Zapdos #41
-`zapdos-next-destinies-reverse-holo-41` · checked 2026-12-20 · https://alt.xyz/itm/db451eea-816b-4a9b-a3a9-91130db29b97/sold
+`zapdos-next-destinies-reverse-holo-41` · checked 2026-12-21 · https://alt.xyz/itm/db451eea-816b-4a9b-a3a9-91130db29b97/sold, https://alt.xyz/itm/7be0cbca-0d8e-4507-99d0-29dbbfea5689/sold
 
-- **PSA 7**: 1 sale, newest 2026-11-08 at $60
-- **CGC 9**: 1 sale, newest 2026-12-06 at $54
+- **PSA 10**: 5 sales, newest 2026-08-26 at $1,000
+- **PSA 9**: 6 sales, newest 2026-11-25 at $39
+- **PSA 8**: 2 sales, newest 2026-03-29 at $27
+- **PSA 7**: 3 sales, newest 2026-11-08 at $60
+- **PSA 5**: 1 sale, newest 2025-01-25 at $29
+- **PSA 3**: 1 sale, newest 2026-08-21 at $35
+- **CGC 9**: 2 sales, newest 2026-12-06 at $54
+- **TAG 9**: 1 sale, newest 2026-08-20 at $25
 
 ## 2012 Pokémon Black and White Next Destinies Reverse Holo Lucario #64
 `lucario-next-destinies-reverse-holo-64` · checked 2026-12-21 · https://alt.xyz/itm/2e89899d-da07-4d9a-8557-46c673f50388/sold, https://alt.xyz/itm/00d66a52-95bf-497b-91a2-c7b3977e3baf/sold
@@ -83619,10 +83625,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-01-15 at $86
 
 ## 2012 Pokémon Promo Tretta Japanese Pokémon Center Mega Tokyo Pikachu #P
-`pikachu-japanese-tretta-promo-p` · checked 2026-12-20 · https://alt.xyz/itm/e5096727-9d67-4b00-8fb3-63fe341d2336/sold
+`pikachu-japanese-tretta-promo-p` · checked 2026-12-21 · https://alt.xyz/itm/e5096727-9d67-4b00-8fb3-63fe341d2336/sold, https://alt.xyz/itm/038e33d0-517c-4b16-ba39-00d7d566c3f8/sold
 
 - **CGC 9**: 1 sale, newest 2026-10-15 at $59
-- **CGC 8**: 1 sale, newest 2026-10-15 at $55
+- **CGC 8.5**: 1 sale, newest 2026-11-29 at $16
+- **CGC 8**: 2 sales, newest 2026-10-15 at $55
+- **CGC Pristine 10**: 3 sales, newest 2026-10-04 at $516
 
 ## 2012 Pokémon Spiral Force 1st Edition Japanese Absol #33
 `absol-japanese-spiral-force-1st-edition-33` · checked 2026-12-21 · https://alt.xyz/itm/15cfb0da-17f9-47bc-84bc-eadc067f5ede/sold, https://alt.xyz/itm/79da3778-cdbb-4aee-8df1-12a38e611bcb/sold
