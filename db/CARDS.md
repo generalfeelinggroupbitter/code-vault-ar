@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 432723 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 432781 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -84438,13 +84438,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 3 sales, newest 2026-12-20 at $87
 
 ## 2013 Pokémon Black & White Plasma Freeze Leafeon-Reverse #11
-`leafeon-reverse-plasma-freeze-reverse-holo-11` · checked 2026-12-20 · https://alt.xyz/itm/379dd25c-4f04-47f4-92ad-552b0cdabc37/sold
+`leafeon-reverse-plasma-freeze-reverse-holo-11` · checked 2026-12-21 · https://alt.xyz/itm/379dd25c-4f04-47f4-92ad-552b0cdabc37/sold, https://alt.xyz/itm/65bfaf26-c41a-462f-93d5-2acfb1628ace/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-25 at $4,920
-- **PSA 9**: 4 sales, newest 2026-10-05 at $400
-- **PSA 6**: 2 sales, newest 2026-10-20 at $350
+- **PSA 10**: 3 sales, newest 2026-10-25 at $4,920
+- **PSA 9**: 14 sales, newest 2026-10-05 at $400
+- **PSA 8**: 12 sales, newest 2026-08-30 at $163
+- **PSA 7**: 4 sales, newest 2026-07-26 at $90
+- **PSA 6**: 3 sales, newest 2026-10-20 at $350
 - **PSA 5**: 1 sale, newest 2026-10-05 at $80
-- **PSA 1**: 1 sale, newest 2026-11-10 at $135
+- **PSA 1**: 2 sales, newest 2026-11-10 at $135
+- **CGC 9**: 1 sale, newest 2026-04-24 at $69
+- **CGC 8.5**: 2 sales, newest 2026-08-20 at $80
+- **CGC 8**: 1 sale, newest 2026-06-17 at $45
+- **CGC 6.5**: 1 sale, newest 2025-06-29 at $22
 
 ## 2013 Pokémon Black & White Plasma Freeze Plf-Battle Arena Chandelure #16
 `chandelure-plasma-freeze-16` · checked 2026-12-20 · https://alt.xyz/itm/d8e6dd73-5682-4fbd-a10d-3e96e6eb47d1/sold
@@ -87548,9 +87554,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-16 at $275
 
 ## 2013 Pokémon XY Japanese Promos Magikarp #XYP
-`magikarp-japanese-promo-xyp` · checked 2026-12-20 · https://alt.xyz/itm/0e09e197-b782-4732-a8da-87bba4eac9ec/sold
+`magikarp-japanese-promo-xyp` · checked 2026-12-21 · https://alt.xyz/itm/0e09e197-b782-4732-a8da-87bba4eac9ec/sold, https://alt.xyz/itm/39372446-bb00-4ea5-998f-a3f75fd42480/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-15 at $4,096
+- **PSA 10**: 16 sales, newest 2026-11-15 at $4,096
+- **PSA 9**: 4 sales, newest 2025-09-19 at $1,500
+- **PSA 7**: 1 sale, newest 2022-09-25 at $224
+- **PSA 6**: 2 sales, newest 2026-07-22 at $1,112
+- **PSA 5**: 1 sale, newest 2022-12-30 at $108
+- **BGS 9.5**: 1 sale, newest 2023-04-16 at $898
 
 ## 2013 Pokémon XY Japanese Promos Mega Tokyo's Pikachu #098XYP
 `mega-tokyos-pikachu-japanese-promo-98` · checked 2026-12-20 · https://alt.xyz/itm/b2ce1a68-b37b-426e-a88b-17aaf32cb18d/sold
