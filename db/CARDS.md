@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 438893 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 438992 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -86452,16 +86452,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-08-02 at $14
 
 ## 2013 Pokémon Black and White Plasma Freeze Leafeon #11
-`leafeon-plasma-freeze-holo-11` · checked 2026-12-20 · https://alt.xyz/itm/93199ae3-0fff-4041-85ee-afdfa23e61ab/sold, https://alt.xyz/itm/578b357e-3683-409e-a29f-56d28a665f98/sold, https://alt.xyz/itm/e2c30ca4-9622-4208-b36a-83aad577fbc1/sold
+`leafeon-plasma-freeze-holo-11` · checked 2026-12-21 · https://alt.xyz/itm/93199ae3-0fff-4041-85ee-afdfa23e61ab/sold, https://alt.xyz/itm/578b357e-3683-409e-a29f-56d28a665f98/sold, https://alt.xyz/itm/e2c30ca4-9622-4208-b36a-83aad577fbc1/sold, https://alt.xyz/itm/434de066-5a8f-4207-be7d-938b7b341488/sold
 
-- **PSA 9**: 2 sales, newest 2026-12-03 at $325
-- **PSA 8**: 5 sales, newest 2026-11-01 at $62
-- **PSA 5**: 1 sale, newest 2026-12-01 at $150
-- **CGC 10**: 1 sale, newest 2026-11-08 at $336
-- **CGC 9.5**: 1 sale, newest 2026-10-07 at $80
-- **CGC 9**: 1 sale, newest 2026-12-14 at $227
-- **CGC 8.5**: 2 sales, newest 2026-12-07 at $104
-- **CGC 6.5**: 1 sale, newest 2026-12-09 at $150
+- **PSA 10**: 8 sales, newest 2026-06-14 at $1,020
+- **PSA 9**: 16 sales, newest 2026-03-31 at $119
+- **PSA 8**: 16 sales, newest 2026-12-09 at $65
+- **PSA 7**: 4 sales, newest 2025-06-03 at $45
+- **PSA 6**: 1 sale, newest 2025-10-23 at $25
+- **CGC 10**: 2 sales, newest 2026-11-08 at $336
+- **CGC 9.5**: 4 sales, newest 2026-02-02 at $199
+- **CGC 9**: 16 sales, newest 2026-12-14 at $227
+- **CGC 8.5**: 10 sales, newest 2026-12-07 at $104
+- **CGC 7**: 2 sales, newest 2024-11-10 at $17
+- **CGC 6.5**: 2 sales, newest 2026-12-09 at $150
+- **CGC 7.5**: 3 sales, newest 2026-12-03 at $42
+- **CGC Authentic**: 1 sale, newest 2026-06-09 at $43
 
 ## 2013 Pokémon Black and White Plasma Freeze Promo Cosmos Holo XY Single Pack Blisters Exclusive Dragonite #83
 `dragonite-plasma-freeze-promo-cosmos-holo-83` · checked 2026-12-21 · https://alt.xyz/itm/464b6d0f-4405-46bf-a855-23d2e2e66756/sold, https://alt.xyz/itm/a43ab214-691a-4af4-87c1-67d7d660b98e/sold
@@ -88507,10 +88512,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8**: 2 sales, newest 2026-11-30 at $170
 
 ## 2013 Pokémon XY Japanese Promos Pokémon Card Gym Promotional Card Pack 1 February-April 2014 Greninja Ex #021XYP
-`greninja-ex-japanese-promo-21` · checked 2026-12-20 · https://alt.xyz/itm/f78d3e17-e0c7-4a26-a352-4d7a3c1bacfa/sold
+`greninja-ex-japanese-promo-21` · checked 2026-12-21 · https://alt.xyz/itm/f78d3e17-e0c7-4a26-a352-4d7a3c1bacfa/sold, https://alt.xyz/itm/33cf9055-99a6-43a8-a027-ed6a9f224380/sold
 
-- **PSA 10**: 13 sales, newest 2026-12-19 at $141
-- **PSA 9**: 1 sale, newest 2026-12-17 at $60
+- **PSA 10**: 15 sales, newest 2026-12-19 at $141
+- **PSA 9**: 4 sales, newest 2026-12-17 at $60
+- **PSA 8**: 8 sales, newest 2026-10-31 at $17
+- **PSA 7**: 5 sales, newest 2026-12-19 at $33
+- **PSA 6**: 1 sale, newest 2026-01-29 at $29
+- **PSA 5**: 1 sale, newest 2025-12-10 at $13
+- **BGS 10**: 3 sales, newest 2026-04-22 at $549
+- **BGS 9.5**: 4 sales, newest 2025-11-06 at $99
+- **BGS 9**: 1 sale, newest 2025-09-09 at $15
 
 ## 2013 Pokémon XY Japanese Promos Pokémon Center Booster Pack Psyduck #XYP
 `psyduck-japanese-promo-xyp` · checked 2026-12-21 · https://alt.xyz/itm/fe16ff48-59e6-4eb3-8d1f-8bb3889960b0/sold, https://alt.xyz/itm/9221963f-5042-410a-a7bc-94b76b37887f/sold
