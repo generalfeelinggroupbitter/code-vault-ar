@@ -11605,3 +11605,5 @@ torterra-plasma-storm-reverse-holo-3 | ONEREAD-DONE | 2026-12-21 | replaced 2 sa
 audino-japanese-shiny-collection-17 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 65 from Alt; pop 12 grades
 kingdra-plasma-freeze-holo-84 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 26 from Alt; pop 14 grades
 zekrom-legendary-treasures-holo-52 | ONEREAD-DONE | 2026-12-21 | replaced 6 sales (last 12 months + Alt's span per grade) with 67 from Alt; pop 26 grades
+raticate-rattata-japanese-hanafuda-2013 | ONEREAD-DONE | 2026-12-21 | replaced 12 sales (last 12 months + Alt's span per grade) with 47 from Alt; pop 10 grades
+exeggcute-rhyhorn-japanese-hanafuda-2013 | ONEREAD-DONE | 2026-12-21 | replaced 11 sales (last 12 months + Alt's span per grade) with 57 from Alt; pop 11 grades

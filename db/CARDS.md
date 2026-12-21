@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 442717 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 442798 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -88122,10 +88122,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 10 sales, newest 2026-09-15 at $110
 
 ## 2013 Pokémon Hanafuda (2013) Japanese July Exeggcute/Rhyhorn
-`exeggcute-rhyhorn-japanese-hanafuda-2013` · checked 2026-12-20 · https://alt.xyz/itm/3f6e3f60-6bf2-4d15-8d93-b13d706e4778/sold
+`exeggcute-rhyhorn-japanese-hanafuda-2013` · checked 2026-12-21 · https://alt.xyz/itm/3f6e3f60-6bf2-4d15-8d93-b13d706e4778/sold, https://alt.xyz/itm/deb28ec1-081b-4fc0-9a9e-bcbfbd2f99be/sold
 
-- **PSA 10**: 10 sales, newest 2026-12-07 at $72
-- **PSA 9**: 1 sale, newest 2026-11-04 at $50
+- **PSA 10**: 16 sales, newest 2026-12-07 at $120
+- **PSA 9**: 16 sales, newest 2026-11-12 at $21
+- **PSA 8**: 3 sales, newest 2026-01-11 at $15
+- **PSA 7**: 1 sale, newest 2025-05-04 at $18
+- **CGC 10**: 6 sales, newest 2026-05-10 at $42
+- **CGC 9**: 1 sale, newest 2026-04-12 at $12
+- **CGC 8.5**: 1 sale, newest 2026-03-22 at $12
+- **BGS 10**: 1 sale, newest 2024-09-16 at $32
+- **CGC Pristine 10**: 12 sales, newest 2026-11-17 at $75
 
 ## 2013 Pokémon Hanafuda (2013) Japanese July Kabuto/Omanyte
 `kabuto-omanyte-japanese-hanafuda-2013` · checked 2026-12-21 · https://alt.xyz/itm/44ce8f84-38e7-4b6a-baa7-2df4aa7528dc/sold, https://alt.xyz/itm/ec0c2dde-0915-460b-adb5-bf815951a0cd/sold
@@ -88161,10 +88168,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 10 sales, newest 2026-11-29 at $165
 
 ## 2013 Pokémon Hanafuda (2013) Japanese March Raticate/Rattata
-`raticate-rattata-japanese-hanafuda-2013` · checked 2026-12-20 · https://alt.xyz/itm/1514fe0f-0630-4181-a9be-2e955256e4e5/sold
+`raticate-rattata-japanese-hanafuda-2013` · checked 2026-12-21 · https://alt.xyz/itm/1514fe0f-0630-4181-a9be-2e955256e4e5/sold, https://alt.xyz/itm/12764e61-d283-4df3-b59c-da938d6fb1c0/sold
 
-- **PSA 10**: 11 sales, newest 2026-12-16 at $61
-- **CGC 10**: 1 sale, newest 2026-12-19 at $85
+- **PSA 10**: 15 sales, newest 2026-12-16 at $61
+- **PSA 9**: 14 sales, newest 2026-11-15 at $21
+- **PSA 8**: 2 sales, newest 2025-07-01 at $32
+- **PSA 6**: 1 sale, newest 2025-05-25 at $20
+- **CGC 10**: 8 sales, newest 2026-06-18 at $40
+- **CGC Pristine 10**: 7 sales, newest 2026-11-24 at $61
 
 ## 2013 Pokémon Hanafuda (2013) Japanese May Arbok/Slowpoke
 `arbok-slowpoke-japanese-hanafuda-2013` · checked 2026-12-21 · https://alt.xyz/itm/498aedef-f499-463c-871b-cd29c460279f/sold, https://alt.xyz/itm/529bd44d-5b01-49cb-a205-904dc5b109af/sold
