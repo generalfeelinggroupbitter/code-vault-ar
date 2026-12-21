@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 431432 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 431654 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -84988,18 +84988,37 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-10-10 at $59
 
 ## 2013 Pokémon Black and White Legendary Treasures Radiant Collection Eevee #RC14
-`eevee-legendary-treasures-radiant-collection-rc14` · checked 2026-12-20 · https://alt.xyz/itm/1a719179-8b21-4a37-9006-2f052ebfd7a2/sold
+`eevee-legendary-treasures-radiant-collection-rc14` · checked 2026-12-21 · https://alt.xyz/itm/1a719179-8b21-4a37-9006-2f052ebfd7a2/sold, https://alt.xyz/itm/8bf142cd-896e-4cc0-899f-ee75488e0659/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-22 at $10,000
-- **PSA 9**: 3 sales, newest 2026-10-17 at $382
-- **PSA 8**: 15 sales, newest 2026-12-13 at $100
-- **PSA 7**: 9 sales, newest 2026-12-17 at $63
-- **PSA 1**: 2 sales, newest 2026-10-20 at $120
-- **CGC 10**: 1 sale, newest 2026-10-11 at $728
-- **CGC 9**: 5 sales, newest 2026-11-04 at $155
-- **CGC 8.5**: 6 sales, newest 2026-12-09 at $72
-- **CGC 8**: 1 sale, newest 2026-10-28 at $70
-- **BGS 9**: 1 sale, newest 2026-10-15 at $225
+- **PSA 10**: 16 sales, newest 2026-11-22 at $10,000
+- **PSA 9**: 15 sales, newest 2026-10-17 at $382
+- **PSA 8**: 13 sales, newest 2026-12-13 at $100
+- **PSA 7**: 11 sales, newest 2026-12-17 at $63
+- **PSA 6**: 12 sales, newest 2026-11-05 at $35
+- **PSA 5**: 7 sales, newest 2026-11-29 at $34
+- **PSA 4**: 3 sales, newest 2026-10-17 at $25
+- **PSA 3**: 1 sale, newest 2026-02-17 at $38
+- **PSA 1**: 6 sales, newest 2026-10-20 at $120
+- **CGC 10**: 4 sales, newest 2026-10-11 at $728
+- **CGC 9.5**: 1 sale, newest 2026-05-01 at $150
+- **CGC 9**: 16 sales, newest 2026-11-04 at $155
+- **CGC 8.5**: 15 sales, newest 2026-12-09 at $72
+- **CGC 8**: 13 sales, newest 2026-10-28 at $70
+- **CGC 7**: 12 sales, newest 2026-12-13 at $32
+- **BGS 9.5**: 4 sales, newest 2025-05-18 at $75
+- **BGS 9**: 6 sales, newest 2026-10-15 at $225
+- **BGS 8.5**: 1 sale, newest 2026-09-23 at $46
+- **BGS 8**: 1 sale, newest 2026-05-03 at $43
+- **CGC 5**: 1 sale, newest 2023-12-25 at $6
+- **CGC 6**: 1 sale, newest 2024-11-21 at $15
+- **CGC 6.5**: 6 sales, newest 2026-09-02 at $34
+- **CGC 7.5**: 10 sales, newest 2026-12-13 at $30
+- **CGC Authentic**: 9 sales, newest 2026-11-08 at $11
+- **PSA 8.5**: 5 sales, newest 2026-05-04 at $110
+- **PSA Authentic**: 1 sale, newest 2023-07-03 at $225
+- **SGC 7**: 1 sale, newest 2025-02-22 at $10
+- **SGC 8**: 2 sales, newest 2025-02-22 at $14
+- **SGC 9.5**: 1 sale, newest 2025-07-27 at $150
 
 ## 2013 Pokémon Black and White Legendary Treasures Radiant Collection Emolga #RC23
 `emolga-legendary-treasures-radiant-collection-rc23` · checked 2026-12-21 · https://alt.xyz/itm/0000df84-a88f-4eea-86ef-b0c30694019e/sold, https://alt.xyz/itm/3afc9e37-3187-42da-9362-8dc06d5dced8/sold
@@ -85728,15 +85747,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7.5**: 1 sale, newest 2026-05-02 at $44
 
 ## 2013 Pokémon Black and White Plasma Freeze Holo Ghetsis #115
-`ghetsis-plasma-freeze-holo-115` · checked 2026-12-20 · https://alt.xyz/itm/b0f8fe6a-f71e-4f2c-9051-76d42da58463/sold
+`ghetsis-plasma-freeze-holo-115` · checked 2026-12-21 · https://alt.xyz/itm/b0f8fe6a-f71e-4f2c-9051-76d42da58463/sold, https://alt.xyz/itm/e5a5dfd0-dd4e-48a5-992c-904829811e82/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-18 at $7,800
-- **PSA 9**: 4 sales, newest 2026-12-07 at $525
-- **PSA 8**: 5 sales, newest 2026-12-17 at $118
-- **PSA 7**: 1 sale, newest 2026-11-08 at $67
-- **CGC 10**: 2 sales, newest 2026-12-06 at $630
+- **PSA 10**: 13 sales, newest 2026-10-18 at $7,800
+- **PSA 9**: 16 sales, newest 2026-12-07 at $525
+- **PSA 8**: 16 sales, newest 2026-12-17 at $118
+- **PSA 7**: 16 sales, newest 2026-11-08 at $67
+- **PSA 6**: 6 sales, newest 2026-08-23 at $75
+- **PSA 5**: 1 sale, newest 2025-01-01 at $20
+- **PSA 4**: 1 sale, newest 2026-05-02 at $59
+- **PSA 3**: 1 sale, newest 2024-08-06 at $10
+- **PSA 2**: 2 sales, newest 2023-02-06 at $17
+- **CGC 10**: 3 sales, newest 2026-12-06 at $630
+- **CGC 9**: 2 sales, newest 2025-07-27 at $105
+- **CGC 8.5**: 4 sales, newest 2025-12-15 at $109
+- **CGC 8**: 3 sales, newest 2026-11-16 at $42
+- **CGC 7**: 1 sale, newest 2025-03-02 at $20
 - **BGS 9.5**: 1 sale, newest 2026-11-11 at $255
 - **BGS 8.5**: 1 sale, newest 2026-09-27 at $350
+- **CGC 6.5**: 1 sale, newest 2025-02-23 at $12
+- **CGC Authentic**: 1 sale, newest 2025-11-09 at $67
 
 ## 2013 Pokémon Black and White Plasma Freeze Holo Kingdra #84
 `kingdra-plasma-freeze-holo-84` · checked 2026-12-20 · https://alt.xyz/itm/6021970e-7e9a-4649-bb11-2b359906c584/sold

@@ -11310,3 +11310,5 @@ flareon-plasma-freeze-reverse-holo-12 | ONEREAD-DONE | 2026-12-21 | replaced 11 
 virizion-legendary-treasures-15 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 24 from Alt; pop 18 grades
 porygon-z-plasma-blast-holo-74 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 41 from Alt; pop 21 grades
 reshiram-plasma-freeze-holo-17 | ONEREAD-DONE | 2026-12-21 | replaced 5 sales (last 12 months + Alt's span per grade) with 48 from Alt; pop 20 grades
+eevee-legendary-treasures-radiant-collection-rc14 | ONEREAD-DONE | 2026-12-21 | replaced 45 sales (last 12 months + Alt's span per grade) with 194 from Alt; pop 33 grades
+ghetsis-plasma-freeze-holo-115 | ONEREAD-DONE | 2026-12-21 | replaced 16 sales (last 12 months + Alt's span per grade) with 89 from Alt; pop 30 grades
