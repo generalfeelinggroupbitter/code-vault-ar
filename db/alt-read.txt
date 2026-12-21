@@ -12046,3 +12046,8 @@ pikachu-breakthrough-reverse-holo-48 | ONEREAD-DONE | 2026-12-22 | replaced 12 s
 tyranitar-ex-ancient-origins-91 | ONEREAD-DONE | 2026-12-22 | replaced 59 sales (last 12 months + Alt's span per grade) with 133 from Alt; pop 35 grades
 mewtwo-ex-breakthrough-158 | ONEREAD-DONE | 2026-12-22 | replaced 92 sales (last 12 months + Alt's span per grade) with 194 from Alt; pop 41 grades
 m-aggron-ex-japanese-gaia-volcano-xy5-yellow-46 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 12 from Alt; pop 7 grades
+yveltal-ex-japanese-super-legend-set-xerneas-5 | MACHINE-FAIL | 2026-12-22 | no exact match in Alt search; Alt showed: nothing (tried twice)
+eevee-reverse-furious-fists-reverse-holo-80 | MACHINE-FAIL | 2026-12-22 | no sales on https://alt.xyz/itm/ad1f6f8c-e7c0-478b-aca4-c86a4c0caf7d/sold
+sandile-japanese-yveltal-half-deck-3 | MACHINE-FAIL | 2026-12-22 | no sales in the last 12 months on https://alt.xyz/itm/58c77ac8-eb60-4750-92fe-c9a898dce27f/sold
+white-kyurem-star-promo-xy81 | MACHINE-FAIL | 2026-12-22 | no exact match in Alt search; Alt showed: 2025 Kakawow Phantom Disney Green Snow White #PDBGR30 /20
+mewtwo-ex-breakthrough-164 | MACHINE-FAIL | 2026-12-22 | no sales in the last 12 months on https://alt.xyz/itm/204c96b2-7961-4898-8649-45d3b44b444b/sold
