@@ -11505,3 +11505,5 @@ skarmory-ex-japanese-collection-1st-edition-62 | ONEREAD-DONE | 2026-12-21 | rep
 minccino-japanese-shiny-collection-18 | ONEREAD-DONE | 2026-12-21 | replaced 4 sales (last 12 months + Alt's span per grade) with 81 from Alt; pop 14 grades
 victini-legendary-treasures-holo-23 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 10 from Alt; pop 5 grades
 landorus-promo-bw79 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 12 from Alt; pop 9 grades
+eevee-plasma-freeze-reverse-holo-90 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 22 from Alt; pop 13 grades
+weezing-plasma-storm-58 | ONEREAD-DONE | 2026-12-21 | replaced 5 sales (last 12 months + Alt's span per grade) with 7 from Alt; pop 13 grades

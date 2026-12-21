@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 439419 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 439440 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -86586,11 +86586,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-05-19 at $40
 
 ## 2013 Pokémon Black and White Plasma Freeze Reverse Holo Eevee #90
-`eevee-plasma-freeze-reverse-holo-90` · checked 2026-12-20 · https://alt.xyz/itm/1148635c-57b7-4d66-a6b8-1ceb103427bb/sold
+`eevee-plasma-freeze-reverse-holo-90` · checked 2026-12-21 · https://alt.xyz/itm/1148635c-57b7-4d66-a6b8-1ceb103427bb/sold, https://alt.xyz/itm/4e28b145-906d-4840-9e3e-c2cfa584169b/sold
 
-- **PSA 9**: 1 sale, newest 2026-11-15 at $314
-- **PSA 8**: 1 sale, newest 2026-09-28 at $90
-- **PSA 7**: 1 sale, newest 2026-10-01 at $70
+- **PSA 9**: 7 sales, newest 2026-11-15 at $314
+- **PSA 8**: 7 sales, newest 2026-09-28 at $90
+- **PSA 7**: 4 sales, newest 2026-11-22 at $44
+- **CGC 8.5**: 2 sales, newest 2026-07-26 at $16
+- **CGC 8**: 1 sale, newest 2025-07-12 at $11
+- **CGC 7.5**: 1 sale, newest 2026-05-28 at $10
 
 ## 2013 Pokémon Black and White Plasma Freeze Reverse Holo Espeon #48
 `espeon-plasma-freeze-reverse-holo-48` · checked 2026-12-21 · https://alt.xyz/itm/49a2a33d-d3eb-45ff-b5b6-02c1fd9cd3e6/sold, https://alt.xyz/itm/9692834a-239c-485a-ae91-86c8bee7cb9c/sold
@@ -86949,10 +86952,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 2 sales, newest 2026-09-27 at $8
 
 ## 2013 Pokémon Black and White Plasma Storm Weezing #58
-`weezing-plasma-storm-58` · checked 2026-12-20 · https://alt.xyz/itm/aba9fc45-c8db-4229-a2c4-1844be671754/sold, https://alt.xyz/itm/ec400cff-bc3c-4c3d-afb5-bb309049867e/sold, https://alt.xyz/itm/abe92f1a-2a35-4b80-9dd1-5d5ee24b0e8f/sold
+`weezing-plasma-storm-58` · checked 2026-12-21 · https://alt.xyz/itm/aba9fc45-c8db-4229-a2c4-1844be671754/sold, https://alt.xyz/itm/ec400cff-bc3c-4c3d-afb5-bb309049867e/sold, https://alt.xyz/itm/abe92f1a-2a35-4b80-9dd1-5d5ee24b0e8f/sold, https://alt.xyz/itm/69deb738-6240-4cab-9787-1bf5f29479ef/sold
 
-- **PSA 9**: 4 sales, newest 2026-11-08 at $270
+- **PSA 3**: 1 sale, newest 2026-05-19 at $50
 - **CGC 10**: 1 sale, newest 2026-11-10 at $264
+- **CGC 8**: 1 sale, newest 2026-09-13 at $12
+- **CGC Authentic**: 4 sales, newest 2026-08-30 at $10
 
 ## 2013 Pokémon Black and White Plasma Storm White Kyurem Ex #96
 `white-kyurem-ex-plasma-storm-96` · checked 2026-12-21 · https://alt.xyz/itm/518a3e38-5fcf-4adc-82e9-d1eecdd1840f/sold, https://alt.xyz/itm/c2d36864-cde5-4e6e-b861-55b0a8fcbb03/sold
