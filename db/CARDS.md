@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 430285 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 430437 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -84517,17 +84517,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 2 sales, newest 2026-12-11 at $100
 
 ## 2013 Pokémon Black and White Black Star Promo Deoxys Ex #BW82
-`deoxys-ex-star-promo-bw82` · checked 2026-12-20 · https://alt.xyz/itm/06c237d3-cc39-46ba-b140-b0c4faa4c682/sold
+`deoxys-ex-star-promo-bw82` · checked 2026-12-21 · https://alt.xyz/itm/06c237d3-cc39-46ba-b140-b0c4faa4c682/sold, https://alt.xyz/itm/a6f89661-179a-4646-b499-11652765c7dd/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-12 at $17,599
-- **PSA 9**: 5 sales, newest 2026-11-22 at $870
-- **PSA 8**: 2 sales, newest 2026-09-28 at $72
-- **PSA 7**: 10 sales, newest 2026-12-19 at $96
-- **PSA 6**: 2 sales, newest 2026-12-02 at $104
-- **PSA 1**: 4 sales, newest 2026-12-14 at $76
-- **CGC 9**: 1 sale, newest 2026-12-11 at $375
-- **CGC 8.5**: 2 sales, newest 2026-10-04 at $126
-- **CGC 8**: 2 sales, newest 2026-10-04 at $60
+- **PSA 10**: 13 sales, newest 2026-11-12 at $17,599
+- **PSA 9**: 16 sales, newest 2026-11-22 at $870
+- **PSA 8**: 15 sales, newest 2026-09-28 at $72
+- **PSA 7**: 16 sales, newest 2026-12-19 at $96
+- **PSA 6**: 9 sales, newest 2026-12-02 at $104
+- **PSA 5**: 10 sales, newest 2026-12-16 at $32
+- **PSA 4**: 4 sales, newest 2026-12-10 at $25
+- **PSA 1**: 8 sales, newest 2026-12-14 at $76
+- **CGC 9**: 4 sales, newest 2026-12-11 at $375
+- **CGC 8.5**: 3 sales, newest 2026-10-04 at $126
+- **CGC 8**: 6 sales, newest 2026-10-04 at $60
+- **CGC 5.5**: 3 sales, newest 2026-10-04 at $25
+- **CGC 6.5**: 2 sales, newest 2026-10-21 at $40
+- **CGC 7.5**: 3 sales, newest 2026-04-08 at $25
+- **CGC Authentic**: 4 sales, newest 2026-09-13 at $14
+- **PSA 8.5**: 3 sales, newest 2025-01-17 at $30
 
 ## 2013 Pokémon Black and White Black Star Promo Genesect and the Legend Awakened Dvd Release Genesect #BW101
 `genesect-star-promo-bw101` · checked 2026-12-20 · https://alt.xyz/itm/cbaa11ec-3a42-4880-842d-bbfadc91545f/sold
@@ -84760,13 +84767,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 2 sales, newest 2026-10-25 at $67
 
 ## 2013 Pokémon Black and White Legendary Treasures Holo Lucario #80
-`lucario-legendary-treasures-holo-80` · checked 2026-12-20 · https://alt.xyz/itm/8f37bb26-c28f-4cce-aa07-79655eb52f04/sold
+`lucario-legendary-treasures-holo-80` · checked 2026-12-21 · https://alt.xyz/itm/8f37bb26-c28f-4cce-aa07-79655eb52f04/sold, https://alt.xyz/itm/1ed62c12-d7f9-4ea5-8578-79520ac2e857/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-08 at $17,400
-- **PSA 9**: 1 sale, newest 2026-11-15 at $430
-- **PSA 8**: 3 sales, newest 2026-11-26 at $213
-- **PSA 7**: 2 sales, newest 2026-11-23 at $70
-- **PSA 6**: 2 sales, newest 2026-10-09 at $160
+- **PSA 10**: 13 sales, newest 2026-11-08 at $17,400
+- **PSA 9**: 15 sales, newest 2026-11-15 at $430
+- **PSA 8**: 14 sales, newest 2026-11-26 at $213
+- **PSA 7**: 8 sales, newest 2026-11-23 at $70
+- **PSA 6**: 5 sales, newest 2026-10-09 at $160
+- **CGC 10**: 1 sale, newest 2025-11-07 at $21
+- **CGC 9.5**: 2 sales, newest 2026-07-10 at $260
+- **CGC 9**: 4 sales, newest 2026-04-09 at $70
+- **CGC 8.5**: 2 sales, newest 2026-08-18 at $99
+- **CGC 8**: 4 sales, newest 2026-09-06 at $14
+- **CGC 5.5**: 1 sale, newest 2025-10-01 at $20
+- **CGC 6.5**: 1 sale, newest 2026-09-06 at $16
+- **CGC Authentic**: 1 sale, newest 2026-05-29 at $375
 
 ## 2013 Pokémon Black and White Legendary Treasures Holo Mewtwo #53
 `mewtwo-legendary-treasures-holo-53` · checked 2026-12-21 · https://alt.xyz/itm/39f133af-9658-46af-92dd-04083ec286e1/sold, https://alt.xyz/itm/4f9f1e7f-631b-4e5b-99ae-63a72b787a19/sold
