@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 454491 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 454575 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -90148,9 +90148,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 5 sales, newest 2026-11-19 at $64
 
 ## 2014 Pokémon Phantom Gate 1st Edition Japanese Feraligatr #17
-`feraligatr-japanese-phantom-gate-1st-edition-17` · checked 2026-12-20 · https://alt.xyz/itm/83810f04-5134-4656-9854-297a0a400b33/sold
+`feraligatr-japanese-phantom-gate-1st-edition-17` · checked 2026-12-22 · https://alt.xyz/itm/83810f04-5134-4656-9854-297a0a400b33/sold, https://alt.xyz/itm/d0f4f2d7-993e-405f-92d6-1d2d6a1f0a73/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-21 at $232
+- **PSA 10**: 16 sales, newest 2026-10-21 at $232
+- **PSA 9**: 5 sales, newest 2026-03-03 at $30
+- **PSA 8**: 1 sale, newest 2026-07-24 at $19
+- **PSA 7**: 1 sale, newest 2023-12-01 at $10
+- **CGC 10**: 5 sales, newest 2026-05-03 at $14
+- **CGC 9**: 4 sales, newest 2026-05-03 at $10
+- **CGC 8.5**: 1 sale, newest 2026-10-25 at $13
+- **CGC 8**: 1 sale, newest 2026-10-25 at $16
+- **CGC 7.5**: 3 sales, newest 2026-05-17 at $8
+- **CGC Pristine 10**: 2 sales, newest 2026-04-02 at $100
 
 ## 2014 Pokémon Phantom Gate 1st Edition Japanese Gulpin #36
 `gulpin-japanese-phantom-gate-1st-edition-36` · checked 2026-12-20 · https://alt.xyz/itm/b0a44cc5-c3eb-416a-aee4-34ab1e05ede8/sold
@@ -92986,11 +92995,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 4 sales, newest 2026-07-29 at $12
 
 ## 2014 Pokémon XY Promo Salamence Ex #XY170
-`salamence-ex-promo-xy170` · checked 2026-12-20 · https://alt.xyz/itm/646f85ea-1450-4d0d-bf3b-81e030c94b67/sold
+`salamence-ex-promo-xy170` · checked 2026-12-22 · https://alt.xyz/itm/646f85ea-1450-4d0d-bf3b-81e030c94b67/sold, https://alt.xyz/itm/fdfb5b56-dea6-4c45-b349-a40a76770b42/sold
 
-- **PSA 9**: 1 sale, newest 2026-09-30 at $230
-- **PSA 7**: 1 sale, newest 2026-10-26 at $76
+- **PSA 10**: 10 sales, newest 2026-08-26 at $1,450
+- **PSA 9**: 16 sales, newest 2026-09-30 at $230
+- **PSA 8**: 4 sales, newest 2026-06-23 at $50
+- **PSA 7**: 6 sales, newest 2026-10-26 at $76
+- **PSA 5**: 1 sale, newest 2026-07-26 at $20
+- **PSA 2**: 1 sale, newest 2026-10-24 at $35
 - **CGC 9**: 1 sale, newest 2026-10-09 at $60
+- **CGC 8.5**: 4 sales, newest 2026-10-17 at $39
+- **BGS 5.5**: 5 sales, newest 2026-06-28 at $14
+- **CGC 6.5**: 1 sale, newest 2026-10-25 at $7
+- **CGC Authentic**: 1 sale, newest 2026-03-22 at $7
 
 ## 2014 Pokémon XY Promo Silver M Metagross Ex Special Pack Metagross Ex #101XYP
 `metagross-ex-silver-m-special-pack-promo-101` · checked 2026-12-22 · https://alt.xyz/itm/4ec26c14-1d1b-42fb-b1d1-f9916fddfc0b/sold, https://alt.xyz/itm/db0bfb04-d94f-47a5-9912-215d4ef97591/sold
