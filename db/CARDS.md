@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 454112 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 454146 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -90347,9 +90347,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 1 sale, newest 2025-12-31 at $34
 
 ## 2014 Pokémon Scrap Special Illustration Mega Metagross/Steven #4
-`mega-metagross-steven-scrap-4` · checked 2026-12-20 · https://alt.xyz/itm/2e3fa690-d155-47f2-9a5f-f33989aaf0c4/sold
+`mega-metagross-steven-scrap-4` · checked 2026-12-22 · https://alt.xyz/itm/2e3fa690-d155-47f2-9a5f-f33989aaf0c4/sold, https://alt.xyz/itm/dd3e7b3e-f008-4756-ba5b-c75a9d44a276/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-12 at $275
+- **PSA 10**: 13 sales, newest 2026-12-12 at $275
+- **PSA 9**: 4 sales, newest 2026-03-30 at $26
+- **PSA 8**: 2 sales, newest 2026-03-31 at $31
+- **PSA 7**: 1 sale, newest 2024-05-05 at $11
 
 ## 2014 Pokémon Scrap Special Illustration the Game On Stage, "Pokémon Contest Live!" #3
 `the-game-on-stage-pokemon-contest-live-scrap-3` · checked 2026-12-22 · https://alt.xyz/itm/f63005ee-7b88-461d-8f63-707abe785610/sold, https://alt.xyz/itm/7c1bf002-9b20-4e30-9eb0-00ddf298fdaa/sold
@@ -90603,10 +90606,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2025-03-16 at $18
 
 ## 2014 Pokémon World Championships Promo Plasma Power Deoxys Ex #53
-`deoxys-ex-world-championships-promo-53` · checked 2026-12-20 · https://alt.xyz/itm/8c458890-b9eb-4f57-bf80-beddfbcd270e/sold
+`deoxys-ex-world-championships-promo-53` · checked 2026-12-22 · https://alt.xyz/itm/8c458890-b9eb-4f57-bf80-beddfbcd270e/sold, https://alt.xyz/itm/ee746d3f-1f0e-431d-886e-be13f9978834/sold
 
-- **PSA 9**: 2 sales, newest 2026-11-24 at $275
-- **CGC 7.5**: 1 sale, newest 2026-10-07 at $75
+- **PSA 10**: 3 sales, newest 2024-07-02 at $40
+- **PSA 9**: 5 sales, newest 2026-11-24 at $275
+- **PSA 8**: 2 sales, newest 2026-07-17 at $37
+- **PSA 7**: 2 sales, newest 2026-04-26 at $19
+- **PSA 6**: 1 sale, newest 2022-06-08 at $10
+- **PSA 1**: 1 sale, newest 2024-09-20 at $15
+- **CGC 7**: 1 sale, newest 2026-10-07 at $31
+- **CGC 5**: 1 sale, newest 2024-10-13 at $6
+- **CGC 7.5**: 3 sales, newest 2026-10-07 at $75
 
 ## 2014 Pokémon World Championships Promo Plasma Power Latias Ex #85
 `latias-ex-world-championships-plasma-power-promo-85` · checked 2026-12-22 · https://alt.xyz/itm/c34bdeec-6c1e-4295-a4bd-390839a6a75e/sold, https://alt.xyz/itm/04472139-c3df-426b-baed-8a6625bb696c/sold

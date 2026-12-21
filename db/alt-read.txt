@@ -11860,3 +11860,5 @@ primal-kyogre-ex-japanese-5-tidal-storm-32 | ONEREAD-DONE | 2026-12-22 | replace
 torchic-japanese-rising-fist-1st-edition-12 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 23 from Alt; pop 10 grades
 m-heracross-ex-japanese-rising-fist-xy3-1st-edition-104 | ONEREAD-DONE | 2026-12-22 | replaced 4 sales (last 12 months + Alt's span per grade) with 30 from Alt; pop 11 grades
 m-diancie-ex-japanese-promo-93 | ONEREAD-DONE | 2026-12-22 | replaced 15 sales (last 12 months + Alt's span per grade) with 32 from Alt; pop 18 grades
+mega-metagross-steven-scrap-4 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 20 from Alt; pop 5 grades
+deoxys-ex-world-championships-promo-53 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 19 from Alt; pop 19 grades
