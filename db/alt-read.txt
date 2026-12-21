@@ -11916,3 +11916,5 @@ dialga-ex-japanese-metal-4 | ONEREAD-DONE | 2026-12-22 | replaced 16 sales (last
 totodile-japanese-phantom-gate-1st-edition-15 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 22 from Alt; pop 7 grades
 medicham-japanese-gaia-volcano-1st-edition-36 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 10 from Alt; pop 8 grades
 gardevoir-spirit-link-japanese-tidal-storm-65 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 4 from Alt; pop 3 grades
+professor-birchs-observations-japanese-tidal-storm-1st-edition-78 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 21 from Alt; pop 11 grades
+swampert-japanese-tidal-storm-1st-edition-14 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 19 from Alt; pop 4 grades

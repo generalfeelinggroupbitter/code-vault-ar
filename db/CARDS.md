@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 455590 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 455626 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -90155,9 +90155,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 8 sales, newest 2026-11-15 at $138
 
 ## 2014 Pokémon Japanese XY Tidal Storm 1st Edition Swampert #14
-`swampert-japanese-tidal-storm-1st-edition-14` · checked 2026-12-20 · https://alt.xyz/itm/111d3e79-6641-4a89-af0b-c1197099ead8/sold
+`swampert-japanese-tidal-storm-1st-edition-14` · checked 2026-12-22 · https://alt.xyz/itm/111d3e79-6641-4a89-af0b-c1197099ead8/sold, https://alt.xyz/itm/289a9122-ad62-4dcd-b5b7-416b48876996/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-30 at $131
+- **PSA 10**: 14 sales, newest 2026-11-30 at $131
+- **PSA 9**: 3 sales, newest 2026-08-11 at $20
+- **PSA 8**: 1 sale, newest 2026-09-06 at $14
+- **PSA 6**: 1 sale, newest 2026-09-19 at $11
 
 ## 2014 Pokémon Japanese XY Tidal Storm 1st Edition Swampert #15
 `swampert-japanese-tidal-storm-1st-edition-15` · checked 2026-12-22 · https://alt.xyz/itm/03af9ae2-1bbb-4544-b0e8-4695b92fbb43/sold, https://alt.xyz/itm/c4f15b29-91f9-4eda-b6ee-4ef55b29b421/sold
@@ -90607,9 +90610,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-30 at $100
 
 ## 2014 Pokémon Tidal Storm 1st Edition Japanese Professor Birchs Observations #78
-`professor-birchs-observations-japanese-tidal-storm-1st-edition-78` · checked 2026-12-20 · https://alt.xyz/itm/10d015cc-8c0a-45ce-88ee-7c1d72c9062f/sold
+`professor-birchs-observations-japanese-tidal-storm-1st-edition-78` · checked 2026-12-22 · https://alt.xyz/itm/10d015cc-8c0a-45ce-88ee-7c1d72c9062f/sold, https://alt.xyz/itm/90a35de9-e293-42e9-a41c-d687354e020b/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-16 at $157
+- **PSA 10**: 16 sales, newest 2026-10-16 at $157
+- **PSA 9**: 1 sale, newest 2024-11-03 at $37
+- **PSA 8**: 1 sale, newest 2021-02-20 at $20
+- **CGC 10**: 1 sale, newest 2025-06-21 at $51
+- **CGC Authentic**: 1 sale, newest 2025-03-16 at $22
+- **CGC Pristine 10**: 1 sale, newest 2026-04-26 at $130
 
 ## 2014 Pokémon Tidal Storm 1st Edition Japanese Sharpedo Ex #74
 `sharpedo-ex-japanese-tidal-storm-1st-edition-74` · checked 2026-12-22 · https://alt.xyz/itm/f1f162b9-0525-4d5b-bbde-52911cd416b0/sold, https://alt.xyz/itm/99e6e906-5830-4d4b-843a-8ca4a20a659c/sold
