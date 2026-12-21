@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 442633 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 442717 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -84338,12 +84338,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 3 sales, newest 2026-10-06 at $75
 
 ## 2013 Legendary Treasures English Holo Zekrom #52
-`zekrom-legendary-treasures-holo-52` · checked 2026-12-20 · https://alt.xyz/itm/20834cc7-a679-416d-a294-d1907f43f24f/sold
+`zekrom-legendary-treasures-holo-52` · checked 2026-12-21 · https://alt.xyz/itm/20834cc7-a679-416d-a294-d1907f43f24f/sold, https://alt.xyz/itm/ea459668-7696-494a-bdb9-b70eda89d974/sold
 
-- **PSA 9**: 2 sales, newest 2026-11-15 at $123
-- **PSA 8**: 2 sales, newest 2026-10-01 at $65
-- **PSA 7**: 1 sale, newest 2026-10-25 at $120
-- **PSA 6**: 1 sale, newest 2026-12-14 at $62
+- **PSA 10**: 14 sales, newest 2026-06-28 at $760
+- **PSA 9**: 14 sales, newest 2026-11-15 at $123
+- **PSA 8**: 16 sales, newest 2026-10-01 at $65
+- **PSA 7**: 7 sales, newest 2026-12-13 at $49
+- **PSA 6**: 6 sales, newest 2026-12-14 at $62
+- **CGC 9**: 3 sales, newest 2026-03-16 at $5
+- **CGC 8.5**: 2 sales, newest 2026-08-11 at $25
+- **CGC 8**: 2 sales, newest 2026-11-01 at $28
+- **CGC 7**: 1 sale, newest 2024-12-08 at $2
+- **CGC 7.5**: 1 sale, newest 2026-10-11 at $14
+- **CGC Authentic**: 1 sale, newest 2026-05-03 at $8
 
 ## 2013 Legendary Treasures English Reverse Holo Rayquaza #93
 `rayquaza-legendary-treasures-reverse-holo-93` · checked 2026-12-21 · https://alt.xyz/itm/56e59241-75db-4ce8-8b05-a50e53f44c06/sold, https://alt.xyz/itm/baf5a47d-034f-485f-8358-e207b052eb96/sold
@@ -86455,10 +86462,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2025-11-09 at $67
 
 ## 2013 Pokémon Black and White Plasma Freeze Holo Kingdra #84
-`kingdra-plasma-freeze-holo-84` · checked 2026-12-20 · https://alt.xyz/itm/6021970e-7e9a-4649-bb11-2b359906c584/sold
+`kingdra-plasma-freeze-holo-84` · checked 2026-12-21 · https://alt.xyz/itm/6021970e-7e9a-4649-bb11-2b359906c584/sold, https://alt.xyz/itm/fa85b596-6395-4966-90a7-ac19d8fb4370/sold
 
-- **PSA 9**: 2 sales, newest 2026-11-26 at $125
-- **PSA 8**: 1 sale, newest 2026-10-01 at $60
+- **PSA 10**: 3 sales, newest 2025-09-20 at $350
+- **PSA 9**: 10 sales, newest 2026-11-26 at $125
+- **PSA 8**: 5 sales, newest 2026-10-01 at $60
+- **CGC 10**: 1 sale, newest 2025-09-24 at $59
+- **CGC 9.5**: 1 sale, newest 2026-10-20 at $22
+- **CGC 9**: 1 sale, newest 2026-10-10 at $20
+- **CGC 8.5**: 3 sales, newest 2026-12-13 at $11
+- **BGS 8.5**: 1 sale, newest 2026-11-04 at $38
+- **CGC 6.5**: 1 sale, newest 2026-07-26 at $6
 
 ## 2013 Pokémon Black and White Plasma Freeze Holo Kyurem #31
 `kyurem-plasma-freeze-holo-31` · checked 2026-12-21 · https://alt.xyz/itm/f932cd4c-d3a9-427a-84a6-d60abb0ec139/sold, https://alt.xyz/itm/f03310e6-f1b2-4655-a548-8df18bddcaed/sold

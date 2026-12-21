@@ -11603,3 +11603,5 @@ hitmonchan-hitmonlee-japanese-hanafuda-2013 | ONEREAD-DONE | 2026-12-21 | replac
 pidgeot-pidgey-hanafuda | ONEREAD-DONE | 2026-12-21 | replaced 8 sales (last 12 months + Alt's span per grade) with 53 from Alt; pop 9 grades
 torterra-plasma-storm-reverse-holo-3 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 14 grades
 audino-japanese-shiny-collection-17 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 65 from Alt; pop 12 grades
+kingdra-plasma-freeze-holo-84 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 26 from Alt; pop 14 grades
+zekrom-legendary-treasures-holo-52 | ONEREAD-DONE | 2026-12-21 | replaced 6 sales (last 12 months + Alt's span per grade) with 67 from Alt; pop 26 grades
