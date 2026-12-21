@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 455991 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 456012 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -90951,7 +90951,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 2 sales, newest 2026-04-05 at $16
 
 ## 2014 Pokémon XY 5 Tidal Storm Unlimited Japanese Kyogre Spirit Link #64
-`kyogre-spirit-link-japanese-5-tidal-storm-64` · checked 2026-12-20 · https://alt.xyz/itm/53c0d302-c9d2-4810-9b70-da2063fcaa77/sold
+`kyogre-spirit-link-japanese-5-tidal-storm-64` · checked 2026-12-22 · https://alt.xyz/itm/53c0d302-c9d2-4810-9b70-da2063fcaa77/sold, https://alt.xyz/itm/bfe75efc-c74e-4379-94e8-efb54dd792a0/sold
 
 - **PSA 10**: 3 sales, newest 2026-11-19 at $130
 
@@ -92457,9 +92457,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2025-09-22 at $25
 
 ## 2014 Pokémon XY Mega Lucario Fighting Box Hawlucha Ex #038XYP
-`hawlucha-ex-mega-lucario-fighting-box-38` · checked 2026-12-20 · https://alt.xyz/itm/cb0fef0e-52fd-49b0-9099-b31b6fb2e954/sold
+`hawlucha-ex-mega-lucario-fighting-box-38` · checked 2026-12-22 · https://alt.xyz/itm/cb0fef0e-52fd-49b0-9099-b31b6fb2e954/sold, https://alt.xyz/itm/e206a482-0d9a-4d71-a176-c0091e0ceb90/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-09 at $130
+- **PSA 10**: 16 sales, newest 2026-11-09 at $130
+- **PSA 9**: 4 sales, newest 2026-06-19 at $16
+- **PSA 8**: 1 sale, newest 2025-07-13 at $17
+- **CGC 9**: 4 sales, newest 2026-08-30 at $10
+- **CGC 7.5**: 1 sale, newest 2026-05-03 at $8
 
 ## 2014 Pokémon XY Phantom Forces Cosmos Holo Crobat #33
 `crobat-phantom-forces-cosmos-holo-33` · checked 2026-12-20 · https://alt.xyz/itm/a5ff16d8-410e-49c0-9436-fec5c7ca1d4d/sold
