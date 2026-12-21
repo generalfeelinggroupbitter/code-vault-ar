@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 454381 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 454425 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -90681,10 +90681,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 5 sales, newest 2026-11-08 at $72
 
 ## 2014 Pokémon XY 5 Gaia Volcano Unlimited Japanese Primal Groudon Ex #40
-`primal-groudon-ex-japanese-5-gaia-volcano-40` · checked 2026-12-20 · https://alt.xyz/itm/19d85244-fa69-4c84-b991-a7ee701f9adc/sold
+`primal-groudon-ex-japanese-5-gaia-volcano-40` · checked 2026-12-22 · https://alt.xyz/itm/19d85244-fa69-4c84-b991-a7ee701f9adc/sold, https://alt.xyz/itm/94297842-b74e-4f13-9309-745432b11647/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-24 at $250
-- **PSA 9**: 1 sale, newest 2026-10-25 at $140
+- **PSA 10**: 16 sales, newest 2026-12-20 at $175
+- **PSA 9**: 5 sales, newest 2026-10-25 at $140
+- **PSA 8**: 1 sale, newest 2026-09-06 at $19
+- **BGS 10**: 2 sales, newest 2026-03-19 at $370
 
 ## 2014 Pokémon XY 5 Gaia Volcano Unlimited Japanese Primal Groudon Ex #74
 `primal-groudon-ex-japanese-5-gaia-volcano-74` · checked 2026-12-21 · https://alt.xyz/itm/8bc2a9ac-4ab0-4c7b-a545-e87d791be970/sold, https://alt.xyz/itm/8357b9d9-251d-490c-86c4-c949ce8b736b/sold
@@ -93183,10 +93185,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **Factory Sealed**: 1 sale, newest 2026-12-07 at $121
 
 ## 2014 Pokémon XY Silver M Metagross Ex Special Pack Mega Metagross Ex #102XYP
-`mega-metagross-ex-silver-m-special-pack-102` · checked 2026-12-20 · https://alt.xyz/itm/8e1138f7-7256-4dc1-9a51-1fa733b996a4/sold
+`mega-metagross-ex-silver-m-special-pack-102` · checked 2026-12-22 · https://alt.xyz/itm/8e1138f7-7256-4dc1-9a51-1fa733b996a4/sold, https://alt.xyz/itm/fd510d52-d7b5-4fb5-aebd-4bf07e6a4d95/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-08 at $199
-- **PSA 9**: 5 sales, newest 2026-10-13 at $63
+- **PSA 10**: 15 sales, newest 2026-12-08 at $199
+- **PSA 9**: 16 sales, newest 2026-10-25 at $49
+- **PSA 8**: 4 sales, newest 2026-06-21 at $26
+- **PSA 7**: 1 sale, newest 2026-07-07 at $11
+- **PSA 6**: 1 sale, newest 2026-04-21 at $42
+- **PSA 5**: 1 sale, newest 2026-10-18 at $13
+- **CGC 10**: 2 sales, newest 2025-05-19 at $70
+- **CGC 9**: 1 sale, newest 2025-03-14 at $35
+- **CGC Pristine 10**: 3 sales, newest 2026-06-20 at $200
 
 ## 2014 Pokémon XY Silver M Metagross Ex Special Pack Torchic #103XYP
 `torchic-silver-m-metagross-ex-special-pack-103` · checked 2026-12-22 · https://alt.xyz/itm/ec698b7b-b92b-4c69-80da-6f8e29995445/sold, https://alt.xyz/itm/15f34ca6-120d-451e-ba87-20580676d4c2/sold
