@@ -11361,3 +11361,5 @@ thundurus-ex-plasma-freeze-110 | ONEREAD-DONE | 2026-12-21 | replaced 45 sales (
 rayquaza-holo-portuguese-dragons-exalted-holo-128 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 4 from Alt; pop 5 grades
 charizard-japanese-ex-battle-boost-holo-11 | ONEREAD-DONE | 2026-12-21 | replaced 4 sales (last 12 months + Alt's span per grade) with 34 from Alt; pop 17 grades
 glaceon-plasma-freeze-holo-23 | ONEREAD-DONE | 2026-12-21 | replaced 38 sales (last 12 months + Alt's span per grade) with 117 from Alt; pop 21 grades
+exeggcute-japanese-megalo-cannon-1st-edition-83 | ONEREAD-DONE | 2026-12-21 | replaced 5 sales (last 12 months + Alt's span per grade) with 41 from Alt; pop 15 grades
+imakuni-reverse-foil-japanese-ex-battle-boost-1st-edition-reverse-holo-96 | ONEREAD-DONE | 2026-12-21 | replaced 4 sales (last 12 months + Alt's span per grade) with 14 from Alt; pop 7 grades

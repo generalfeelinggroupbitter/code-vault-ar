@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 433891 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 433937 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -87347,9 +87347,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-11-22 at $232
 
 ## 2013 Pokémon Japanese Black & White Ex Battle Boost 1st Edition Imakuni?-Reverse Foil #96
-`imakuni-reverse-foil-japanese-ex-battle-boost-1st-edition-reverse-holo-96` · checked 2026-12-20 · https://alt.xyz/itm/9e7c0430-7152-4650-89e0-6659e39e9908/sold
+`imakuni-reverse-foil-japanese-ex-battle-boost-1st-edition-reverse-holo-96` · checked 2026-12-21 · https://alt.xyz/itm/9e7c0430-7152-4650-89e0-6659e39e9908/sold, https://alt.xyz/itm/c911928e-0242-4b7d-92bf-d6848983c557/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-15 at $810
+- **PSA 10**: 7 sales, newest 2026-11-15 at $810
+- **PSA 9**: 3 sales, newest 2025-03-15 at $75
+- **PSA 8**: 3 sales, newest 2026-07-01 at $133
 - **PSA 6**: 1 sale, newest 2026-11-12 at $100
 
 ## 2013 Pokémon Japanese Black & White Ex Battle Boost 1st Edition Kyurem Ex #36
@@ -87603,10 +87605,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-11-08 at $50
 
 ## 2013 Pokémon Megalo Cannon Japanese 1st Edition Exeggcute #83
-`exeggcute-japanese-megalo-cannon-1st-edition-83` · checked 2026-12-20 · https://alt.xyz/itm/e992c063-bcd8-4859-9588-7fe2c0727d22/sold
+`exeggcute-japanese-megalo-cannon-1st-edition-83` · checked 2026-12-21 · https://alt.xyz/itm/e992c063-bcd8-4859-9588-7fe2c0727d22/sold, https://alt.xyz/itm/03d5d8ea-2943-449c-95dc-59e81d274bd8/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-10 at $1,440
-- **PSA 9**: 2 sales, newest 2026-12-05 at $215
+- **PSA 10**: 16 sales, newest 2026-12-10 at $1,440
+- **PSA 9**: 14 sales, newest 2026-12-05 at $215
+- **PSA 8**: 3 sales, newest 2025-11-30 at $107
+- **PSA 6**: 3 sales, newest 2026-04-19 at $70
+- **PSA 5**: 3 sales, newest 2024-12-01 at $40
+- **CGC 9**: 1 sale, newest 2026-07-19 at $110
+- **BGS 7**: 1 sale, newest 2024-05-19 at $48
 
 ## 2013 Pokémon Megalo Cannon Japanese 1st Edition Holo Virizion #84
 `virizion-japanese-megalo-cannon-1st-edition-holo-84` · checked 2026-12-20 · https://alt.xyz/itm/b9029bf2-b08b-47eb-bdb4-3dfa13c1988e/sold
