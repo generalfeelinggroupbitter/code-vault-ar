@@ -11676,3 +11676,5 @@ feraligatr-phantom-forces-holo-17 | ONEREAD-DONE | 2026-12-21 | replaced 6 sales
 warm-pikachu-japanese-promo-97 | ONEREAD-DONE | 2026-12-21 | replaced 17 sales (last 12 months + Alt's span per grade) with 93 from Alt; pop 26 grades
 dialga-ex-japanese-19 | ONEREAD-DONE | 2026-12-21 | replaced 25 sales (last 12 months + Alt's span per grade) with 81 from Alt; pop 27 grades
 seismitoad-ex-furious-fists-holo-106 | ONEREAD-DONE | 2026-12-21 | replaced 13 sales (last 12 months + Alt's span per grade) with 81 from Alt; pop 29 grades
+m-gengar-ex-phantom-forces-35 | ONEREAD-DONE | 2026-12-21 | replaced 87 sales (last 12 months + Alt's span per grade) with 225 from Alt; pop 45 grades
+blaziken-furious-fists-holo-14 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 44 from Alt; pop 18 grades

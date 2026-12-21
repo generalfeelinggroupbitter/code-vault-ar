@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 446101 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 446281 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -91048,10 +91048,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-11-16 at $85
 
 ## 2014 Pokémon XY Furious Fists Holo Blaziken #14
-`blaziken-furious-fists-holo-14` · checked 2026-12-20 · https://alt.xyz/itm/32726fa9-993b-40b1-8b30-11323e712a29/sold, https://alt.xyz/itm/e2ba987d-a34b-4488-8946-88d0c2c5c3da/sold
+`blaziken-furious-fists-holo-14` · checked 2026-12-21 · https://alt.xyz/itm/32726fa9-993b-40b1-8b30-11323e712a29/sold, https://alt.xyz/itm/e2ba987d-a34b-4488-8946-88d0c2c5c3da/sold, https://alt.xyz/itm/066ce192-cc4b-42df-9495-9c3093a21e70/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-19 at $10,278
-- **PSA 9**: 1 sale, newest 2026-11-25 at $760
+- **PSA 10**: 3 sales, newest 2026-04-26 at $1,200
+- **PSA 9**: 3 sales, newest 2026-11-25 at $760
+- **PSA 8**: 9 sales, newest 2026-05-09 at $100
+- **PSA 7**: 3 sales, newest 2026-09-15 at $55
+- **CGC 10**: 5 sales, newest 2026-10-19 at $233
+- **CGC 9.5**: 3 sales, newest 2026-10-21 at $188
+- **CGC 9**: 3 sales, newest 2026-09-16 at $174
+- **CGC 8.5**: 3 sales, newest 2026-04-05 at $31
+- **CGC 7**: 5 sales, newest 2026-04-26 at $32
+- **CGC 4**: 1 sale, newest 2026-12-03 at $13
+- **CGC 6.5**: 2 sales, newest 2024-09-29 at $12
+- **CGC 7.5**: 3 sales, newest 2026-05-17 at $70
+- **CGC Authentic**: 1 sale, newest 2026-02-03 at $35
 
 ## 2014 Pokémon XY Furious Fists Holo Dragonite Ex #108
 `dragonite-ex-furious-fists-holo-108` · checked 2026-12-21 · https://alt.xyz/itm/751d742a-7c80-4416-9b75-e435a87b0b9e/sold, https://alt.xyz/itm/4b379407-42f4-4aec-8aa0-f40204907139/sold
@@ -91491,27 +91502,40 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-10-16 at $60
 
 ## 2014 Pokémon XY Phantom Forces M Gengar Ex #35
-`m-gengar-ex-phantom-forces-35` · checked 2026-12-20 · https://alt.xyz/itm/2f910372-ce4d-4eb6-9ee3-0a1a91c35183/sold
+`m-gengar-ex-phantom-forces-35` · checked 2026-12-21 · https://alt.xyz/itm/2f910372-ce4d-4eb6-9ee3-0a1a91c35183/sold, https://alt.xyz/itm/b116b0e0-bc4e-4af3-bfd5-acfb339c2b34/sold
 
-- **PSA 10**: 8 sales, newest 2026-11-27 at $3,137
-- **PSA 9**: 13 sales, newest 2026-11-30 at $570
-- **PSA 8**: 16 sales, newest 2026-12-16 at $166
-- **PSA 7**: 16 sales, newest 2026-12-15 at $175
-- **PSA 6**: 8 sales, newest 2026-12-17 at $140
-- **PSA 5**: 4 sales, newest 2026-10-28 at $89
-- **PSA 4**: 1 sale, newest 2026-12-11 at $74
-- **PSA 2**: 2 sales, newest 2026-11-08 at $103
-- **PSA 1**: 5 sales, newest 2026-11-10 at $95
-- **CGC 10**: 1 sale, newest 2026-10-29 at $992
-- **CGC 9**: 2 sales, newest 2026-11-18 at $310
-- **CGC 8.5**: 1 sale, newest 2026-10-11 at $200
-- **CGC 8**: 1 sale, newest 2026-10-23 at $240
-- **CGC 7**: 2 sales, newest 2026-10-19 at $100
-- **BGS 9**: 1 sale, newest 2026-10-17 at $400
-- **BGS 8.5**: 2 sales, newest 2026-11-01 at $126
-- **CGC 6**: 2 sales, newest 2026-12-13 at $101
-- **CGC 7.5**: 1 sale, newest 2026-12-15 at $91
-- **PSA 8.5**: 1 sale, newest 2026-11-22 at $400
+- **PSA 10**: 15 sales, newest 2026-11-27 at $3,137
+- **PSA 9**: 14 sales, newest 2026-11-30 at $570
+- **PSA 8**: 16 sales, newest 2026-12-20 at $180
+- **PSA 7**: 14 sales, newest 2026-12-15 at $175
+- **PSA 6**: 14 sales, newest 2026-12-20 at $100
+- **PSA 5**: 14 sales, newest 2026-10-28 at $89
+- **PSA 4**: 11 sales, newest 2026-12-11 at $74
+- **PSA 3**: 6 sales, newest 2026-05-29 at $90
+- **PSA 2**: 5 sales, newest 2026-11-26 at $47
+- **PSA 1**: 16 sales, newest 2026-11-10 at $95
+- **CGC 10**: 4 sales, newest 2026-10-29 at $992
+- **CGC 9**: 13 sales, newest 2026-11-18 at $310
+- **CGC 8.5**: 16 sales, newest 2026-10-11 at $200
+- **CGC 8**: 13 sales, newest 2026-10-23 at $240
+- **CGC 7**: 4 sales, newest 2026-10-19 at $100
+- **BGS 9.5**: 4 sales, newest 2026-08-18 at $1,500
+- **BGS 9**: 7 sales, newest 2026-10-17 at $400
+- **BGS 8.5**: 8 sales, newest 2026-11-01 at $126
+- **BGS 8**: 2 sales, newest 2026-07-10 at $199
+- **BGS 7**: 2 sales, newest 2025-09-08 at $120
+- **BGS 7.5**: 1 sale, newest 2025-11-09 at $118
+- **CGC 1.5**: 1 sale, newest 2024-07-14 at $16
+- **CGC 4.5**: 2 sales, newest 2026-04-27 at $61
+- **CGC 5.5**: 2 sales, newest 2025-08-06 at $60
+- **CGC 6**: 3 sales, newest 2026-12-13 at $101
+- **CGC 7.5**: 5 sales, newest 2026-12-15 at $91
+- **CGC Authentic**: 4 sales, newest 2026-11-22 at $65
+- **PSA 1.5**: 1 sale, newest 2026-06-19 at $86
+- **PSA 7.5**: 1 sale, newest 2026-02-25 at $139
+- **PSA 8.5**: 4 sales, newest 2026-11-22 at $400
+- **SGC 10**: 1 sale, newest 2025-04-18 at $350
+- **SGC 5**: 2 sales, newest 2025-10-03 at $80
 
 ## 2014 Pokémon XY Phantom Forces Malamar Ex #115
 `malamar-ex-phantom-forces-115` · checked 2026-12-20 · https://alt.xyz/itm/f249b38a-a5ae-477f-ad7a-83bdad4550fe/sold
