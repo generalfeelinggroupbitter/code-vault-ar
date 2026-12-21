@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 432781 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 432875 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -84687,7 +84687,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-11-12 at $51
 
 ## 2013 Pokémon Black and White Japanese Reshiram Shiny Collection 1st Edition Signed Kagemaru Himeno #022
-`kagemaru-himeno-japanese-1st-edition-22` · checked 2026-12-20 · https://alt.xyz/itm/ebb36409-09df-4bed-b860-11e9bd5bd07e/sold
+`kagemaru-himeno-japanese-1st-edition-22` · checked 2026-12-21 · https://alt.xyz/itm/ebb36409-09df-4bed-b860-11e9bd5bd07e/sold, https://alt.xyz/itm/ef772686-9ed9-4710-a042-2c6d50acbb71/sold
 
 - **PSA 10**: 1 sale, newest 2026-10-08 at $4,848
 - **PSA 6**: 2 sales, newest 2026-10-25 at $2,800
@@ -86256,14 +86256,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-09-22 at $90
 
 ## 2013 Pokémon Black and White Plasma Storm Moltres Ex #14
-`moltres-ex-plasma-storm-14` · checked 2026-12-20 · https://alt.xyz/itm/833064db-6667-4af2-a29b-4d3a75479e6e/sold
+`moltres-ex-plasma-storm-14` · checked 2026-12-21 · https://alt.xyz/itm/833064db-6667-4af2-a29b-4d3a75479e6e/sold, https://alt.xyz/itm/43162cda-c221-4181-aab1-c4de7cfdc461/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-01 at $4,500
-- **PSA 9**: 2 sales, newest 2026-12-05 at $270
-- **PSA 8**: 5 sales, newest 2026-12-06 at $76
-- **PSA 7**: 1 sale, newest 2026-11-07 at $70
-- **PSA 1**: 1 sale, newest 2026-09-25 at $50
-- **CGC 9**: 1 sale, newest 2026-10-19 at $200
+- **PSA 10**: 15 sales, newest 2026-12-01 at $4,500
+- **PSA 9**: 14 sales, newest 2026-12-05 at $270
+- **PSA 8**: 16 sales, newest 2026-12-06 at $76
+- **PSA 7**: 11 sales, newest 2026-11-07 at $70
+- **PSA 6**: 12 sales, newest 2026-10-01 at $7
+- **PSA 5**: 10 sales, newest 2026-10-01 at $10
+- **PSA 1**: 4 sales, newest 2026-09-25 at $50
+- **CGC 9.5**: 2 sales, newest 2026-05-14 at $90
+- **CGC 9**: 4 sales, newest 2026-10-19 at $200
+- **CGC 8.5**: 4 sales, newest 2026-05-31 at $20
+- **CGC 8**: 4 sales, newest 2026-11-12 at $35
+- **BGS 8.5**: 1 sale, newest 2025-10-08 at $30
+- **BGS 8**: 1 sale, newest 2026-11-29 at $44
+- **CGC 6**: 1 sale, newest 2025-04-07 at $9
+- **CGC Authentic**: 8 sales, newest 2026-10-09 at $15
 
 ## 2013 Pokémon Black and White Plasma Storm Promo Cosmos Holo Gallade #61
 `gallade-plasma-storm-promo-cosmos-holo-61` · checked 2026-12-20 · https://alt.xyz/itm/56e2dbe1-762f-479a-b155-dd03b227ff5b/sold

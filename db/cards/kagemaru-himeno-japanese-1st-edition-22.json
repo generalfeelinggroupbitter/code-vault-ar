@@ -35,8 +35,19 @@
   "Alt"
  ],
  "sources": [
-  "https://alt.xyz/itm/ebb36409-09df-4bed-b860-11e9bd5bd07e/sold"
+  "https://alt.xyz/itm/ebb36409-09df-4bed-b860-11e9bd5bd07e/sold",
+  "https://alt.xyz/itm/ef772686-9ed9-4710-a042-2c6d50acbb71/sold"
  ],
  "note": "Era sweep 2013 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
- "asOf": "2026-12-20"
+ "asOf": "2026-12-21",
+ "pop": [
+  [
+   "PSA 10",
+   649
+  ],
+  [
+   "PSA 6",
+   86
+  ]
+ ]
 }
