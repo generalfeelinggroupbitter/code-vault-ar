@@ -11495,3 +11495,5 @@ leafeon-plasma-freeze-holo-11 | ONEREAD-DONE | 2026-12-21 | replaced 14 sales (l
 greninja-ex-japanese-promo-21 | ONEREAD-DONE | 2026-12-21 | replaced 14 sales (last 12 months + Alt's span per grade) with 42 from Alt; pop 11 grades
 victini-ex-plasma-storm-131 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 80 from Alt; pop 29 grades
 eevee-flareon-jolteon-vaporeon-hanafuda-kanto | ONEREAD-DONE | 2026-12-21 | replaced 11 sales (last 12 months + Alt's span per grade) with 52 from Alt; pop 11 grades
+zekrom-plasma-freeze-reverse-holo-39 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 9 from Alt; pop 11 grades
+jirachi-ex-japanese-megalo-cannon-1st-edition-51 | ONEREAD-DONE | 2026-12-21 | replaced 4 sales (last 12 months + Alt's span per grade) with 34 from Alt; pop 13 grades

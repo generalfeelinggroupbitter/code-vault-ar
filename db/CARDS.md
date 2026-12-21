@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 439111 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 439148 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -85884,10 +85884,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-07-19 at $65
 
 ## 2013 Pokémon Black and White Megalo Cannon Japanese 1st Edition Jirachi Ex #51
-`jirachi-ex-japanese-megalo-cannon-1st-edition-51` · checked 2026-12-20 · https://alt.xyz/itm/03dc033b-e47e-47e1-bbe4-ba3e63e04461/sold
+`jirachi-ex-japanese-megalo-cannon-1st-edition-51` · checked 2026-12-21 · https://alt.xyz/itm/03dc033b-e47e-47e1-bbe4-ba3e63e04461/sold, https://alt.xyz/itm/f05c7b53-7c58-4b22-a1f5-0f3a3bed2db4/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-02 at $208
-- **PSA 9**: 1 sale, newest 2026-12-13 at $62
+- **PSA 10**: 16 sales, newest 2026-12-02 at $208
+- **PSA 9**: 7 sales, newest 2026-12-13 at $62
+- **PSA 8**: 1 sale, newest 2026-06-21 at $52
+- **PSA 7**: 1 sale, newest 2025-07-06 at $8
+- **PSA 6**: 1 sale, newest 2026-03-29 at $10
+- **CGC 9**: 4 sales, newest 2026-10-22 at $49
+- **CGC 7**: 4 sales, newest 2026-08-30 at $23
 
 ## 2013 Pokémon Black and White Megalo Cannon Japanese 1st Edition Reuniclus #36
 `reuniclus-japanese-megalo-cannon-1st-edition-36` · checked 2026-12-20 · https://alt.xyz/itm/84033003-c730-4505-98e6-b6e4da805256/sold
@@ -86614,10 +86619,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 5**: 1 sale, newest 2024-04-14 at $13
 
 ## 2013 Pokémon Black and White Plasma Freeze Reverse Holo Zekrom #39
-`zekrom-plasma-freeze-reverse-holo-39` · checked 2026-12-20 · https://alt.xyz/itm/bddd5388-dd01-44b2-b023-4c1c9191ea73/sold
+`zekrom-plasma-freeze-reverse-holo-39` · checked 2026-12-21 · https://alt.xyz/itm/bddd5388-dd01-44b2-b023-4c1c9191ea73/sold, https://alt.xyz/itm/d6a8cebc-34f3-4736-ab84-bc4e25a117ea/sold
 
-- **PSA 9**: 1 sale, newest 2026-09-26 at $354
-- **PSA 8**: 1 sale, newest 2026-10-23 at $250
+- **PSA 9**: 3 sales, newest 2026-09-26 at $354
+- **PSA 8**: 5 sales, newest 2026-10-23 at $250
+- **CGC 9**: 1 sale, newest 2026-09-19 at $12
 
 ## 2013 Pokémon Black and White Plasma Freeze Secret Rare Garchomp #120
 `garchomp-plasma-freeze-120` · checked 2026-12-21 · https://alt.xyz/itm/294ee29a-38b8-45fc-80ad-07b6da45c5e7/sold, https://alt.xyz/itm/ec1bfa9e-9603-4005-ac74-b5b220d13552/sold
