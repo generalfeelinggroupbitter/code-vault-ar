@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 456990 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 457023 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -90789,9 +90789,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-09-27 at $999
 
 ## 2014 Pokémon Wild Blaze 1st Edition Japanese Butterfree #3
-`butterfree-japanese-wild-blaze-1st-edition-3` · checked 2026-12-20 · https://alt.xyz/itm/7220ed6e-f989-4e54-889c-c96ac3b9a840/sold
+`butterfree-japanese-wild-blaze-1st-edition-3` · checked 2026-12-22 · https://alt.xyz/itm/7220ed6e-f989-4e54-889c-c96ac3b9a840/sold, https://alt.xyz/itm/c622fc84-ad59-4672-8f17-0dae21a0dea9/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-02 at $51
+- **PSA 10**: 7 sales, newest 2026-11-02 at $51
+- **PSA 9**: 1 sale, newest 2026-06-09 at $11
 
 ## 2014 Pokémon Wild Blaze 1st Edition Japanese Espurr #37
 `espurr-japanese-wild-blaze-1st-edition-37` · checked 2026-12-22 · https://alt.xyz/itm/c2c5c579-5b75-42ce-a8ff-e4cdde7e9aa7/sold, https://alt.xyz/itm/6b700161-d62e-4ee0-a784-828dcf394238/sold
@@ -91198,10 +91199,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 4 sales, newest 2026-10-28 at $8
 
 ## 2014 Pokémon XY Black Star Promo Flashfire Dragalge #XY10
-`dragalge-star-promo-xy10` · checked 2026-12-20 · https://alt.xyz/itm/e0e9cf30-ce9d-4652-b098-06d04b26f31e/sold
+`dragalge-star-promo-xy10` · checked 2026-12-22 · https://alt.xyz/itm/e0e9cf30-ce9d-4652-b098-06d04b26f31e/sold, https://alt.xyz/itm/7b3251bd-8326-4c1d-9953-ba39ffe3a9fd/sold
 
-- **CGC 9.5**: 1 sale, newest 2026-11-07 at $60
-- **CGC 9**: 1 sale, newest 2026-11-22 at $62
+- **PSA 10**: 1 sale, newest 2023-04-04 at $102
+- **PSA 9**: 1 sale, newest 2025-08-30 at $21
+- **PSA 8**: 8 sales, newest 2026-05-18 at $44
+- **PSA 7**: 3 sales, newest 2026-09-09 at $18
+- **CGC 10**: 1 sale, newest 2025-12-02 at $21
+- **CGC 9.5**: 2 sales, newest 2026-11-07 at $60
+- **CGC 9**: 7 sales, newest 2026-11-22 at $62
+- **CGC 8.5**: 3 sales, newest 2026-10-12 at $16
+- **CGC 8**: 1 sale, newest 2026-03-15 at $25
+- **CGC 7**: 1 sale, newest 2026-12-13 at $31
+- **CGC Authentic**: 1 sale, newest 2026-09-13 at $159
 
 ## 2014 Pokémon XY Black Star Promo Furious Fists-Staff Machamp #XY13
 `machamp-star-promo-staff-xy13` · checked 2026-12-20 · https://alt.xyz/itm/515d923f-42ab-409a-a5ee-56f210b118dd/sold
