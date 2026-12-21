@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 439546 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 439609 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -86990,12 +86990,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 2 sales, newest 2026-09-06 at $7
 
 ## 2013 Pokémon Black and White Promo Black Kyurem Ex #BW62
-`black-kyurem-ex-promo-bw62` · checked 2026-12-20 · https://alt.xyz/itm/0713e14e-7ca3-48b3-873f-9a7cd3637c40/sold
+`black-kyurem-ex-promo-bw62` · checked 2026-12-21 · https://alt.xyz/itm/0713e14e-7ca3-48b3-873f-9a7cd3637c40/sold, https://alt.xyz/itm/c70bfba2-fa5a-46d7-9044-193efd2cf969/sold
 
-- **PSA 9**: 1 sale, newest 2026-11-07 at $290
-- **PSA 8**: 3 sales, newest 2026-12-11 at $100
-- **PSA 7**: 1 sale, newest 2026-10-25 at $72
-- **PSA 6**: 1 sale, newest 2026-12-04 at $50
+- **PSA 10**: 1 sale, newest 2025-04-28 at $400
+- **PSA 9**: 4 sales, newest 2026-11-07 at $290
+- **PSA 8**: 4 sales, newest 2026-12-11 at $100
+- **PSA 7**: 2 sales, newest 2026-10-25 at $72
+- **PSA 6**: 2 sales, newest 2026-12-04 at $50
+- **PSA 5**: 1 sale, newest 2025-11-16 at $13
+- **PSA 3**: 1 sale, newest 2026-06-02 at $20
+- **PSA 1**: 1 sale, newest 2026-01-25 at $22
+- **CGC 8**: 1 sale, newest 2026-06-15 at $14
+- **CGC 2**: 1 sale, newest 2026-07-12 at $12
+- **CGC Authentic**: 2 sales, newest 2026-08-23 at $6
 
 ## 2013 Pokémon Black and White Promo Japanese 15th Anniversary Pikachu #229
 `pikachu-japanese-promo-229` · checked 2026-12-21 · https://alt.xyz/itm/81dff42c-a4d0-45dd-b615-9a663f5d47cc/sold, https://alt.xyz/itm/adb5b9fb-45e3-44a4-83be-a835b6ab8b9c/sold
@@ -88246,12 +88253,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-25 at $131
 
 ## 2013 Pokémon Japanese XY Promo Corocoro Super Hot Start-Up Garchomp Ex #10
-`garchomp-ex-japanese-promo-10` · checked 2026-12-20 · https://alt.xyz/itm/5e9761d7-b3cb-4f9e-8c1e-b05401155a49/sold
+`garchomp-ex-japanese-promo-10` · checked 2026-12-21 · https://alt.xyz/itm/5e9761d7-b3cb-4f9e-8c1e-b05401155a49/sold, https://alt.xyz/itm/ade80bc1-de9b-4431-8003-da3ca73c09fe/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-08 at $205
-- **PSA 9**: 2 sales, newest 2026-11-21 at $66
-- **PSA 8**: 1 sale, newest 2026-11-15 at $69
-- **CGC 10**: 1 sale, newest 2026-10-15 at $80
+- **PSA 10**: 16 sales, newest 2026-12-08 at $205
+- **PSA 9**: 14 sales, newest 2026-11-21 at $66
+- **PSA 8**: 4 sales, newest 2026-11-15 at $69
+- **PSA 7**: 1 sale, newest 2022-12-13 at $7
+- **PSA 6**: 2 sales, newest 2025-01-01 at $11
+- **PSA 4**: 1 sale, newest 2026-05-04 at $14
+- **CGC 10**: 12 sales, newest 2026-10-15 at $80
+- **CGC 9.5**: 2 sales, newest 2026-05-30 at $27
+- **CGC 9**: 2 sales, newest 2026-03-30 at $25
+- **CGC 8.5**: 1 sale, newest 2026-02-12 at $12
+- **CGC 6.5**: 1 sale, newest 2025-03-23 at $12
+- **CGC Authentic**: 1 sale, newest 2026-05-24 at $14
 
 ## 2013 Pokémon Japanese XY X Arbok #025
 `arbok-japanese-25` · checked 2026-12-20 · https://alt.xyz/itm/e133c374-56e1-4eeb-83bb-89eb6ef78264/sold

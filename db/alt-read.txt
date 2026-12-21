@@ -11511,3 +11511,5 @@ pikachu-japanese-22 | ONEREAD-DONE | 2026-12-21 | replaced 5 sales (last 12 mont
 tornadus-legendary-treasures-holo-108 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 47 from Alt; pop 19 grades
 tympole-japanese-promo-191 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 20 from Alt; pop 11 grades
 hypnotoxic-laser-holo-plasma-storm-holo-123 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 2 from Alt; pop 1 grades
+black-kyurem-ex-promo-bw62 | ONEREAD-DONE | 2026-12-21 | replaced 6 sales (last 12 months + Alt's span per grade) with 20 from Alt; pop 27 grades
+garchomp-ex-japanese-promo-10 | ONEREAD-DONE | 2026-12-21 | replaced 8 sales (last 12 months + Alt's span per grade) with 57 from Alt; pop 16 grades
