@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 437282 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 437335 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -84810,10 +84810,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-10-21 at $55
 
 ## 2013 Pokémon Black and White Ex Battle Boost Japanese 1st Edition Imakuni #96
-`imakuni-japanese-ex-battle-boost-1st-edition-96` · checked 2026-12-20 · https://alt.xyz/itm/7bdb4529-92b5-4926-99d3-9a0db02f7315/sold
+`imakuni-japanese-ex-battle-boost-1st-edition-96` · checked 2026-12-21 · https://alt.xyz/itm/7bdb4529-92b5-4926-99d3-9a0db02f7315/sold, https://alt.xyz/itm/6d554813-c6d4-4ab4-b457-fa2da9db1126/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-03 at $630
-- **PSA 9**: 1 sale, newest 2026-10-10 at $110
+- **PSA 10**: 7 sales, newest 2026-12-03 at $630
+- **PSA 9**: 9 sales, newest 2026-10-10 at $110
+- **PSA 7**: 1 sale, newest 2026-10-26 at $39
 
 ## 2013 Pokémon Black and White Ex Battle Boost Japanese 1st Edition Zekrom #095
 `zekrom-japanese-ex-battle-boost-1st-edition-95` · checked 2026-12-21 · https://alt.xyz/itm/8202884b-c7fc-4eb8-ab91-3a0063c9d33b/sold, https://alt.xyz/itm/3a16d02c-4df6-4e4d-8483-70452668552d/sold
@@ -87375,11 +87376,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-11-05 at $51
 
 ## 2013 Pokémon Collection Y First Edition Japanese Yveltal #63
-`yveltal-japanese-collection-first-63` · checked 2026-12-20 · https://alt.xyz/itm/7d6afb75-3676-4813-9d05-04348352a40b/sold
+`yveltal-japanese-collection-first-63` · checked 2026-12-21 · https://alt.xyz/itm/7d6afb75-3676-4813-9d05-04348352a40b/sold, https://alt.xyz/itm/63a583e3-4c5d-4474-9473-c71f8d40668d/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-05 at $629
-- **PSA 9**: 1 sale, newest 2026-10-07 at $150
-- **PSA 8**: 2 sales, newest 2026-12-10 at $78
+- **PSA 10**: 14 sales, newest 2026-10-05 at $629
+- **PSA 9**: 16 sales, newest 2026-10-07 at $150
+- **PSA 8**: 4 sales, newest 2026-12-10 at $78
+- **CGC 10**: 2 sales, newest 2025-09-03 at $99
+- **CGC 9.5**: 1 sale, newest 2025-09-03 at $59
+- **CGC 9**: 2 sales, newest 2026-08-08 at $100
+- **CGC 8.5**: 2 sales, newest 2026-02-28 at $50
+- **CGC Authentic**: 1 sale, newest 2026-06-28 at $22
+- **CGC Pristine 10**: 1 sale, newest 2025-10-19 at $181
 
 ## 2013 Pokémon Collection Y Unlimited Japanese M Blastoise Ex #15
 `m-blastoise-ex-japanese-collection-15` · checked 2026-12-20 · https://alt.xyz/itm/3021d251-bd52-4b1e-9bd6-2a0aacf006a4/sold
