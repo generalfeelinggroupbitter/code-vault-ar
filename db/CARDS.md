@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 438201 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 438253 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -86083,10 +86083,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 2 sales, newest 2026-10-03 at $1,000
 
 ## 2013 Pokémon Black and White Plasma Blast Promos Blastoise #16c101
-`blastoise-plasma-blast-promo-16c101` · checked 2026-12-20 · https://alt.xyz/itm/6789391c-2ba3-4d37-893a-8afc54670585/sold
+`blastoise-plasma-blast-promo-16c101` · checked 2026-12-21 · https://alt.xyz/itm/6789391c-2ba3-4d37-893a-8afc54670585/sold, https://alt.xyz/itm/381ad944-6056-41f6-b459-c7e212d2c524/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-08 at $460
-- **PSA 8**: 1 sale, newest 2026-10-31 at $499
+- **PSA 10**: 4 sales, newest 2025-12-21 at $865
+- **PSA 9**: 12 sales, newest 2026-10-08 at $460
+- **PSA 8**: 11 sales, newest 2026-10-31 at $499
+- **PSA 7**: 5 sales, newest 2026-06-01 at $50
+- **PSA 6**: 1 sale, newest 2026-09-26 at $45
+- **CGC 8**: 1 sale, newest 2025-07-18 at $30
+- **CGC Authentic**: 1 sale, newest 2026-09-13 at $6
 
 ## 2013 Pokémon Black and White Plasma Blast Reverse Holo Accelgor #8
 `accelgor-plasma-blast-reverse-holo-8` · checked 2026-12-20 · https://alt.xyz/itm/c59418e8-e738-4456-a6e4-6088efcfe244/sold
@@ -88535,9 +88540,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **Factory Sealed**: 1 sale, newest 2026-04-22 at $270
 
 ## 2013 Pokémon XY Promos Japanese Battle Festa Sylveon #091XYP
-`sylveon-japanese-promo-91` · checked 2026-12-20 · https://alt.xyz/itm/2b0726bd-c454-43a9-a79d-a74ed887490a/sold
+`sylveon-japanese-promo-91` · checked 2026-12-21 · https://alt.xyz/itm/2b0726bd-c454-43a9-a79d-a74ed887490a/sold, https://alt.xyz/itm/3354dc41-f96c-42ec-a169-439db50cf90c/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-17 at $338
+- **PSA 10**: 16 sales, newest 2026-10-27 at $486
+- **PSA 9**: 3 sales, newest 2025-05-25 at $95
+- **PSA 8**: 1 sale, newest 2024-09-15 at $23
+- **CGC 8**: 1 sale, newest 2026-06-04 at $220
+- **BGS 9.5**: 1 sale, newest 2026-09-06 at $252
+- **CGC Pristine 10**: 1 sale, newest 2026-12-13 at $243
 
 ## 2013 Pokémon XY Sylveon Collection Black Star Promo Holo Sylveon #XY04
 `sylveon-collection-star-promo-holo-xy04` · checked 2026-12-21 · https://alt.xyz/itm/bc8e5366-1c29-4c7a-b913-0f46e44dbb31/sold, https://alt.xyz/itm/5d670146-2cd1-4be9-870e-468287e1b135/sold
