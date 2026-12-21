@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 450866 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 450916 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -89834,9 +89834,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 2 sales, newest 2026-09-14 at $100
 
 ## 2014 Pokémon Japanese XY Gaia Volcano Camerupt Ex #72
-`camerupt-ex-japanese-gaia-volcano-72` · checked 2026-12-20 · https://alt.xyz/itm/24554ed5-6118-4385-a12c-2e878066f29d/sold
+`camerupt-ex-japanese-gaia-volcano-72` · checked 2026-12-22 · https://alt.xyz/itm/24554ed5-6118-4385-a12c-2e878066f29d/sold, https://alt.xyz/itm/c3cf3075-44c6-4974-b5eb-25a4df68fc94/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-16 at $1,000
+- **PSA 10**: 7 sales, newest 2026-12-16 at $1,000
+- **PSA 9**: 1 sale, newest 2024-05-19 at $32
+- **PSA 8**: 1 sale, newest 2025-03-09 at $9
 - **CGC 10**: 1 sale, newest 2026-09-27 at $103
 
 ## 2014 Pokémon Japanese XY Gaia Volcano Full Art/Trevenant Ex #71
@@ -93094,11 +93096,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-11-25 at $100
 
 ## 2014 XY & XY Break Promo Japanese Black Mega Gardevoir Campaign Pikachu #64
-`pikachu-japanese-break-promo-64` · checked 2026-12-20 · https://alt.xyz/itm/bd2df3c1-0b53-4576-ad74-3bb7dc65b2fe/sold
+`pikachu-japanese-break-promo-64` · checked 2026-12-22 · https://alt.xyz/itm/bd2df3c1-0b53-4576-ad74-3bb7dc65b2fe/sold, https://alt.xyz/itm/b5db66cc-72e6-4dfb-a229-7bf7bf3e64fd/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-16 at $621
-- **PSA 9**: 2 sales, newest 2026-11-19 at $108
-- **PSA 1**: 12 sales, newest 2026-11-21 at $99
+- **PSA 10**: 16 sales, newest 2026-11-16 at $621
+- **PSA 9**: 11 sales, newest 2026-11-19 at $108
+- **PSA 8**: 5 sales, newest 2026-04-13 at $135
+- **PSA 7**: 1 sale, newest 2025-08-30 at $24
+- **PSA 6**: 1 sale, newest 2026-09-10 at $100
+- **PSA 5**: 1 sale, newest 2026-12-06 at $18
+- **PSA 3**: 1 sale, newest 2026-08-06 at $60
+- **PSA 1**: 16 sales, newest 2026-12-20 at $33
+- **CGC 9.5**: 1 sale, newest 2026-11-04 at $26
+- **CGC 9**: 3 sales, newest 2026-03-16 at $85
+- **CGC 6**: 1 sale, newest 2025-12-01 at $14
+- **CGC 7.5**: 1 sale, newest 2026-09-13 at $16
+- **CGC Pristine 10**: 2 sales, newest 2026-09-26 at $130
 
 ## 2014 XY & XY Break Promo Japanese Corocoro Ichiban! Pokémon Card Game XY Intense Fight Guide Lucario #66
 `lucario-japanese-break-promo-66` · checked 2026-12-20 · https://alt.xyz/itm/e40d1042-2a56-4c10-be8d-065de98103a9/sold
