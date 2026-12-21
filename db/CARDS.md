@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 449485 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 449618 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -90128,11 +90128,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-30 at $79
 
 ## 2014 Pokémon Rising Fist Japanese 1st Edition Dragonite Ex #100
-`dragonite-ex-japanese-rising-fist-1st-edition-100` · checked 2026-12-20 · https://alt.xyz/itm/0fbf17f2-f51e-414e-9ef4-3ea2e8690326/sold
+`dragonite-ex-japanese-rising-fist-1st-edition-100` · checked 2026-12-21 · https://alt.xyz/itm/0fbf17f2-f51e-414e-9ef4-3ea2e8690326/sold, https://alt.xyz/itm/a54e4954-5d4c-42ef-98fe-52457abcb5b3/sold
 
-- **PSA 10**: 13 sales, newest 2026-11-22 at $1,550
-- **PSA 9**: 6 sales, newest 2026-11-21 at $282
-- **PSA 8**: 2 sales, newest 2026-10-28 at $148
+- **PSA 10**: 16 sales, newest 2026-12-19 at $1,075
+- **PSA 9**: 14 sales, newest 2026-11-21 at $282
+- **PSA 8**: 15 sales, newest 2026-10-28 at $148
+- **PSA 7**: 3 sales, newest 2025-06-03 at $47
+- **PSA 6**: 1 sale, newest 2025-09-04 at $50
+- **PSA 5**: 2 sales, newest 2025-06-03 at $26
+- **PSA 4**: 1 sale, newest 2026-06-14 at $100
+- **CGC 10**: 3 sales, newest 2026-03-18 at $275
+- **CGC 9**: 3 sales, newest 2026-02-25 at $123
+- **CGC 8.5**: 1 sale, newest 2026-08-30 at $98
+- **BGS 9.5**: 2 sales, newest 2025-06-03 at $180
 
 ## 2014 Pokémon Rising Fist Japanese 1st Edition Fossil Researcher #101
 `fossil-researcher-japanese-rising-fist-1st-edition-101` · checked 2026-12-20 · https://alt.xyz/itm/cf55b40c-4412-4e84-93c3-7fef0a0f1041/sold
@@ -92437,10 +92445,31 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2026-10-24 at $490
 
 ## 2014 Pokémon XY Promo Venusaur Ex #XY28
-`venusaur-ex-promo-xy28` · checked 2026-12-20 · https://alt.xyz/itm/64d4b5c7-8b22-4f92-872f-1594ecd81e8c/sold
+`venusaur-ex-promo-xy28` · checked 2026-12-21 · https://alt.xyz/itm/64d4b5c7-8b22-4f92-872f-1594ecd81e8c/sold, https://alt.xyz/itm/ed6bff7f-a85a-4ef0-a6b0-8a1b69f5b526/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-17 at $434
-- **PSA 9**: 3 sales, newest 2026-11-16 at $61
+- **PSA 10**: 13 sales, newest 2026-12-17 at $434
+- **PSA 9**: 15 sales, newest 2026-11-16 at $61
+- **PSA 8**: 16 sales, newest 2026-12-18 at $35
+- **PSA 7**: 10 sales, newest 2026-12-08 at $10
+- **PSA 6**: 7 sales, newest 2026-12-18 at $20
+- **PSA 5**: 1 sale, newest 2026-09-17 at $15
+- **PSA 4**: 2 sales, newest 2025-10-27 at $4
+- **PSA 3**: 1 sale, newest 2026-02-14 at $26
+- **PSA 1**: 1 sale, newest 2026-12-04 at $16
+- **CGC 10**: 1 sale, newest 2025-02-02 at $11
+- **CGC 9.5**: 1 sale, newest 2026-07-12 at $13
+- **CGC 9**: 3 sales, newest 2026-10-28 at $15
+- **CGC 8.5**: 4 sales, newest 2026-02-01 at $14
+- **CGC 8**: 6 sales, newest 2026-10-25 at $16
+- **CGC 7**: 1 sale, newest 2026-07-19 at $10
+- **BGS 9.5**: 1 sale, newest 2026-08-24 at $75
+- **BGS 8.5**: 2 sales, newest 2023-11-05 at $1
+- **BGS 8**: 1 sale, newest 2025-01-19 at $4
+- **CGC 6**: 1 sale, newest 2025-07-08 at $12
+- **CGC 7.5**: 1 sale, newest 2026-02-20 at $14
+- **CGC Authentic**: 8 sales, newest 2026-11-07 at $8
+- **PSA 3.5**: 1 sale, newest 2021-06-28 at $13
+- **PSA 8.5**: 2 sales, newest 2021-09-02 at $25
 
 ## 2014 Pokémon XY Promo Victini #XY189
 `victini-promo-xy189` · checked 2026-12-20 · https://alt.xyz/itm/f8c1ff97-bbd3-43ee-bc8e-c048582a4876/sold
