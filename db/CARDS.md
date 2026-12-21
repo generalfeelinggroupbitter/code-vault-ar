@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 457140 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 457196 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -94563,9 +94563,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-10-11 at $52
 
 ## 2015 Pokémon Art Academy Competition Mireil Winner Primal Kyogre Ex
-`primal-kyogre-ex-art-academy-competition` · checked 2026-12-20 · https://alt.xyz/itm/3f108e53-dffe-47d5-b1e5-c145d9f324b7/sold
+`primal-kyogre-ex-art-academy-competition` · checked 2026-12-22 · https://alt.xyz/itm/3f108e53-dffe-47d5-b1e5-c145d9f324b7/sold, https://alt.xyz/itm/f9ce083f-9c21-4641-b02f-4c548c7bf412/sold
 
-- **PSA 9**: 2 sales, newest 2026-12-09 at $350,000
+- **PSA 9**: 6 sales, newest 2026-12-09 at $350,000
 - **PSA 7**: 1 sale, newest 2026-12-12 at $103,125
 
 ## 2015 Pokémon Art Academy Contest Winner Illustrator Me! Pikachu
@@ -97441,29 +97441,35 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 2 sales, newest 2026-12-13 at $450
 
 ## 2015 Pokémon XY Double Crisis Ultra Rare Team Aqua's Kyogre Ex #6
-`team-aquas-kyogre-ex-double-crisis-6` · checked 2026-12-20 · https://alt.xyz/itm/0f934938-53ff-4786-b537-24aa0d46ae8f/sold, https://alt.xyz/itm/7d3a57fb-fba4-4dc7-95ec-ef2a553dc793/sold
+`team-aquas-kyogre-ex-double-crisis-6` · checked 2026-12-22 · https://alt.xyz/itm/0f934938-53ff-4786-b537-24aa0d46ae8f/sold, https://alt.xyz/itm/7d3a57fb-fba4-4dc7-95ec-ef2a553dc793/sold, https://alt.xyz/itm/ed01b254-9236-4d45-b4ce-66aac05fd136/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-25 at $192,000
-- **PSA 9**: 16 sales, newest 2026-11-22 at $3,550
-- **PSA 8**: 16 sales, newest 2026-12-09 at $1,325
-- **PSA 7**: 16 sales, newest 2026-12-13 at $615
-- **PSA 6**: 16 sales, newest 2026-12-19 at $400
-- **PSA 5**: 16 sales, newest 2026-12-18 at $305
-- **PSA 4**: 7 sales, newest 2026-12-08 at $230
-- **PSA 3**: 3 sales, newest 2026-11-21 at $200
-- **PSA 2**: 9 sales, newest 2026-12-13 at $230
-- **PSA 1**: 12 sales, newest 2026-12-17 at $220
-- **CGC 8.5**: 1 sale, newest 2026-11-08 at $720
-- **CGC 8**: 6 sales, newest 2026-11-03 at $750
-- **CGC 7**: 2 sales, newest 2026-11-17 at $474
-- **BGS 9**: 3 sales, newest 2026-12-06 at $1,290
-- **BGS 8.5**: 6 sales, newest 2026-12-02 at $1,035
-- **BGS 8**: 2 sales, newest 2026-11-11 at $930
-- **CGC 3**: 2 sales, newest 2026-12-06 at $180
-- **CGC 5**: 1 sale, newest 2026-11-17 at $212
-- **CGC 5.5**: 2 sales, newest 2026-10-08 at $350
-- **CGC 6.5**: 4 sales, newest 2026-12-16 at $339
-- **CGC 7.5**: 8 sales, newest 2026-12-13 at $450
+- **PSA 10**: 4 sales, newest 2026-10-25 at $192,000
+- **PSA 9**: 15 sales, newest 2026-11-22 at $3,550
+- **PSA 8**: 14 sales, newest 2026-12-09 at $1,325
+- **PSA 7**: 16 sales, newest 2026-12-13 at $648
+- **PSA 6**: 15 sales, newest 2026-12-19 at $400
+- **PSA 5**: 15 sales, newest 2026-12-18 at $305
+- **PSA 4**: 14 sales, newest 2026-12-08 at $230
+- **PSA 3**: 16 sales, newest 2026-11-21 at $200
+- **PSA 2**: 16 sales, newest 2026-12-13 at $230
+- **PSA 1**: 16 sales, newest 2026-12-17 at $220
+- **BGS 9.5**: 4 sales, newest 2025-11-27 at $660
+- **BGS 9**: 13 sales, newest 2026-12-06 at $1,290
+- **BGS 8.5**: 14 sales, newest 2026-12-02 at $1,035
+- **BGS 8**: 8 sales, newest 2026-11-11 at $930
+- **BGS 3.5**: 1 sale, newest 2026-12-20 at $178
+- **BGS 4.5**: 1 sale, newest 2026-08-02 at $265
+- **BGS 6.5**: 1 sale, newest 2026-08-29 at $232
+- **BGS 7**: 1 sale, newest 2026-01-18 at $334
+- **BGS 7.5**: 2 sales, newest 2026-02-19 at $355
+- **PSA 1.5**: 2 sales, newest 2026-05-24 at $228
+- **PSA 8.5**: 6 sales, newest 2026-07-17 at $2,500
+- **PSA Authentic**: 1 sale, newest 2025-07-24 at $180
+- **SGC 1**: 1 sale, newest 2023-08-29 at $16
+- **SGC 7**: 2 sales, newest 2026-01-13 at $340
+- **SGC 8**: 1 sale, newest 2023-09-24 at $130
+- **SGC 8.5**: 2 sales, newest 2026-06-21 at $406
+- **SGC 9.5**: 2 sales, newest 2022-04-06 at $150
 
 ## 2015 Pokémon XY Double Mega Break Set Aerodactyl Ex #182XYP
 `aerodactyl-ex-double-mega-break-set-182` · checked 2026-12-20 · https://alt.xyz/itm/1b9ab037-930d-42f1-a728-4d8977073ad0/sold
