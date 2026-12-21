@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 450088 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 450134 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -92899,15 +92899,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-10-27 at $101
 
 ## 2014 Star Pokémon XY Black Promos Sableye #XY92
-`sableye-star-promo-xy92` · checked 2026-12-20 · https://alt.xyz/itm/cf46c98b-68d8-4d90-aa73-cc3f3aca4e9e/sold
+`sableye-star-promo-xy92` · checked 2026-12-21 · https://alt.xyz/itm/cf46c98b-68d8-4d90-aa73-cc3f3aca4e9e/sold, https://alt.xyz/itm/22f9fed9-444a-4b1b-a8de-71eb97aab5c7/sold
 
-- **PSA 9**: 1 sale, newest 2026-11-01 at $1,331
-- **PSA 8**: 4 sales, newest 2026-10-11 at $210
-- **PSA 7**: 3 sales, newest 2026-10-10 at $65
-- **PSA 6**: 2 sales, newest 2026-11-02 at $275
+- **PSA 9**: 6 sales, newest 2026-11-01 at $1,331
+- **PSA 8**: 15 sales, newest 2026-10-11 at $210
+- **PSA 7**: 11 sales, newest 2026-10-10 at $65
+- **PSA 6**: 10 sales, newest 2026-11-02 at $275
+- **PSA 5**: 1 sale, newest 2026-10-03 at $27
 - **PSA 1**: 1 sale, newest 2026-10-15 at $90
+- **CGC 9**: 1 sale, newest 2024-07-21 at $12
 - **CGC 8.5**: 1 sale, newest 2026-12-03 at $100
 - **CGC 8**: 1 sale, newest 2026-11-16 at $349
+- **CGC 7**: 2 sales, newest 2025-01-23 at $7
+- **BGS 9**: 1 sale, newest 2023-02-12 at $23
+- **CGC 6**: 2 sales, newest 2026-10-07 at $25
+- **CGC 6.5**: 1 sale, newest 2026-05-20 at $30
+- **CGC 7.5**: 2 sales, newest 2026-03-29 at $22
+- **CGC Authentic**: 4 sales, newest 2026-09-15 at $17
 
 ## 2014 Star Pokémon XY Black Promos Tyrantrum Ex #XY70
 `tyrantrum-ex-star-promo-xy70` · checked 2026-12-20 · https://alt.xyz/itm/d9ae01f5-aef1-47bb-b640-ce932ed452a8/sold
