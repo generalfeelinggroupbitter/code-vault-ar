@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 440575 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 440649 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -87690,9 +87690,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7**: 1 sale, newest 2025-10-05 at $13
 
 ## 2013 Pokémon Collection Y First Edition Japanese Lapras #18
-`lapras-japanese-collection-first-18` · checked 2026-12-20 · https://alt.xyz/itm/84fd408f-a5b6-484c-a1b4-d74a1ee3da25/sold
+`lapras-japanese-collection-first-18` · checked 2026-12-21 · https://alt.xyz/itm/84fd408f-a5b6-484c-a1b4-d74a1ee3da25/sold, https://alt.xyz/itm/9e0f8732-7749-4a2b-a8d7-1c6114de39fb/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-13 at $144
+- **PSA 10**: 16 sales, newest 2026-11-13 at $144
+- **PSA 9**: 1 sale, newest 2023-03-14 at $50
+- **CGC 10**: 2 sales, newest 2026-09-13 at $26
+- **CGC 9.5**: 2 sales, newest 2026-12-06 at $10
+- **CGC 8.5**: 3 sales, newest 2026-10-11 at $8
+- **CGC 8**: 1 sale, newest 2026-07-12 at $11
+- **CGC 7**: 1 sale, newest 2026-10-04 at $8
+- **CGC Pristine 10**: 5 sales, newest 2026-08-22 at $60
 
 ## 2013 Pokémon Collection Y First Edition Japanese Ledyba #4
 `ledyba-japanese-collection-first-4` · checked 2026-12-20 · https://alt.xyz/itm/c94ab307-9116-4670-968a-23724b28d1ee/sold
@@ -87912,10 +87919,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 10 sales, newest 2026-08-05 at $325
 
 ## 2013 Pokémon Hanafuda (2013) Japanese February Farfetch'D
-`farfetchd-japanese-hanafuda-2013` · checked 2026-12-20 · https://alt.xyz/itm/c19eb275-fa7b-4ddd-a0ea-3ed32f539358/sold
+`farfetchd-japanese-hanafuda-2013` · checked 2026-12-21 · https://alt.xyz/itm/c19eb275-fa7b-4ddd-a0ea-3ed32f539358/sold, https://alt.xyz/itm/0d349067-0511-483c-8d14-f343d0861872/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-13 at $120
-- **PSA 9**: 1 sale, newest 2026-10-19 at $77
+- **PSA 10**: 16 sales, newest 2026-12-13 at $120
+- **PSA 9**: 15 sales, newest 2026-11-15 at $48
+- **PSA 8**: 5 sales, newest 2026-07-06 at $28
+- **PSA 7**: 3 sales, newest 2025-07-22 at $45
+- **CGC 10**: 8 sales, newest 2026-07-12 at $77
+- **CGC 9**: 2 sales, newest 2026-04-12 at $19
+- **CGC Pristine 10**: 6 sales, newest 2026-05-03 at $47
 
 ## 2013 Pokémon Hanafuda (2013) Japanese February Hitmonchan/Hitmonlee
 `hitmonchan-hitmonlee-japanese-hanafuda-2013` · checked 2026-12-20 · https://alt.xyz/itm/4b6f409c-9b64-4e43-b308-a1fab980e687/sold

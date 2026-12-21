@@ -11547,3 +11547,5 @@ genesect-ex-japanese-megalo-cannon-1st-edition-10 | ONEREAD-DONE | 2026-12-21 | 
 m-blastoise-ex-japanese-collection-15 | ONEREAD-DONE | 2026-12-21 | replaced 7 sales (last 12 months + Alt's span per grade) with 39 from Alt; pop 21 grades
 ursaring-legendary-treasures-rc16 | ONEREAD-DONE | 2026-12-21 | replaced 5 sales (last 12 months + Alt's span per grade) with 68 from Alt; pop 21 grades
 purrloin-japanese-shiny-collection-13 | ONEREAD-DONE | 2026-12-21 | replaced 6 sales (last 12 months + Alt's span per grade) with 68 from Alt; pop 17 grades
+farfetchd-japanese-hanafuda-2013 | ONEREAD-DONE | 2026-12-21 | replaced 9 sales (last 12 months + Alt's span per grade) with 55 from Alt; pop 10 grades
+lapras-japanese-collection-first-18 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 31 from Alt; pop 13 grades
