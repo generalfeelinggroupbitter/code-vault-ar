@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 438992 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 439111 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -86895,10 +86895,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2025-10-03 at $1,326
 
 ## 2013 Pokémon Black and White Plasma Storm Victini Ex #131
-`victini-ex-plasma-storm-131` · checked 2026-12-20 · https://alt.xyz/itm/1f212683-43c4-4296-8c72-b6ef92c36091/sold
+`victini-ex-plasma-storm-131` · checked 2026-12-21 · https://alt.xyz/itm/1f212683-43c4-4296-8c72-b6ef92c36091/sold, https://alt.xyz/itm/5ee848a1-e231-4367-ab0f-7111c89da315/sold
 
-- **CGC 8**: 1 sale, newest 2026-10-11 at $228
+- **PSA 9**: 13 sales, newest 2026-11-19 at $1,620
+- **PSA 8**: 16 sales, newest 2026-12-04 at $330
+- **PSA 7**: 15 sales, newest 2026-10-25 at $680
+- **PSA 6**: 9 sales, newest 2026-10-02 at $200
+- **PSA 5**: 1 sale, newest 2026-01-18 at $47
+- **PSA 2**: 1 sale, newest 2026-10-14 at $71
+- **PSA 1**: 7 sales, newest 2026-10-31 at $206
+- **CGC 9**: 5 sales, newest 2026-12-16 at $400
+- **CGC 8.5**: 2 sales, newest 2026-11-12 at $203
+- **CGC 8**: 6 sales, newest 2026-11-16 at $158
 - **CGC 7**: 1 sale, newest 2026-10-04 at $360
+- **BGS 8**: 1 sale, newest 2026-09-28 at $265
+- **CGC 7.5**: 2 sales, newest 2025-10-24 at $95
+- **CGC Authentic**: 1 sale, newest 2026-09-06 at $41
 
 ## 2013 Pokémon Black and White Plasma Storm Victini Ex #18
 `victini-ex-plasma-storm-18` · checked 2026-12-21 · https://alt.xyz/itm/d8e7b059-17f0-4ab9-82f6-747bfad036d1/sold, https://alt.xyz/itm/d9d787d0-9cf8-483a-be15-345229c778ff/sold
@@ -87830,10 +87842,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-12-01 at $65
 
 ## 2013 Pokémon Hanafuda Kanto December Eevee/Flareon/Jolteon/Vaporeon
-`eevee-flareon-jolteon-vaporeon-hanafuda-kanto` · checked 2026-12-20 · https://alt.xyz/itm/0dde3cc4-fcb0-411d-9bed-963380b963c6/sold
+`eevee-flareon-jolteon-vaporeon-hanafuda-kanto` · checked 2026-12-21 · https://alt.xyz/itm/0dde3cc4-fcb0-411d-9bed-963380b963c6/sold, https://alt.xyz/itm/84bcaa26-3713-4d0c-b288-dbda72f42eec/sold
 
-- **PSA 10**: 9 sales, newest 2026-12-16 at $278
-- **PSA 9**: 2 sales, newest 2026-12-06 at $115
+- **PSA 10**: 16 sales, newest 2026-12-16 at $278
+- **PSA 9**: 15 sales, newest 2026-12-06 at $115
+- **PSA 8**: 4 sales, newest 2026-01-04 at $67
+- **PSA 7**: 1 sale, newest 2025-04-01 at $100
+- **PSA 6**: 1 sale, newest 2025-04-29 at $100
+- **CGC 10**: 2 sales, newest 2026-05-29 at $103
+- **CGC Pristine 10**: 13 sales, newest 2026-10-09 at $400
 
 ## 2013 Pokémon Hanafuda Kanto December Kanto Starters
 `kanto-starters-hanafuda` · checked 2026-12-21 · https://alt.xyz/itm/b6e81ee0-62af-4ffe-8905-1e272a6f05f8/sold, https://alt.xyz/itm/976f42f0-d3c9-49eb-89fe-e0b07cb6bc9e/sold
