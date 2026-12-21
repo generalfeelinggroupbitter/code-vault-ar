@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 455369 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 455434 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -90531,9 +90531,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 5 sales, newest 2026-11-30 at $94
 
 ## 2014 Pokémon Tidal Storm 1st Edition Japanese Eelektrik #38
-`eelektrik-japanese-tidal-storm-1st-edition-38` · checked 2026-12-20 · https://alt.xyz/itm/7d5047ac-d540-4abd-bce4-577c2d82eb66/sold
+`eelektrik-japanese-tidal-storm-1st-edition-38` · checked 2026-12-22 · https://alt.xyz/itm/7d5047ac-d540-4abd-bce4-577c2d82eb66/sold, https://alt.xyz/itm/933c0c1b-cc61-4838-9c20-9b9b322247a7/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-08 at $174
+- **PSA 10**: 3 sales, newest 2026-12-08 at $174
+- **PSA 9**: 1 sale, newest 2024-04-14 at $9
+- **CGC 10**: 5 sales, newest 2026-09-13 at $10
+- **CGC 9**: 4 sales, newest 2026-09-20 at $25
+- **CGC 8.5**: 8 sales, newest 2026-04-27 at $9
+- **CGC 8**: 3 sales, newest 2026-01-28 at $14
+- **CGC Pristine 10**: 1 sale, newest 2025-08-24 at $25
 
 ## 2014 Pokémon Tidal Storm 1st Edition Japanese Gardevoir Ex #50
 `gardevoir-ex-japanese-tidal-storm-1st-edition-50` · checked 2026-12-22 · https://alt.xyz/itm/f7cf5b14-2951-4d9e-b343-15b62f9653a7/sold, https://alt.xyz/itm/48d22b0a-f316-4b3d-83f4-ceb9a5d4e095/sold
@@ -93865,9 +93871,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-04-12 at $20
 
 ## 2014 Tidal Storm - Xy5 (Green) Japanese 1st Edition Kyogre #31
-`kyogre-japanese-tidal-storm-xy5-green-1st-edition-31` · checked 2026-12-20 · https://alt.xyz/itm/5b7ea0c3-3e64-4775-95e5-bc9fe16b7a0d/sold
+`kyogre-japanese-tidal-storm-xy5-green-1st-edition-31` · checked 2026-12-22 · https://alt.xyz/itm/5b7ea0c3-3e64-4775-95e5-bc9fe16b7a0d/sold, https://alt.xyz/itm/bf2406d1-91de-4498-a5fc-eacc21403e76/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-13 at $116
+- **PSA 10**: 16 sales, newest 2026-12-13 at $116
+- **PSA 9**: 10 sales, newest 2026-11-22 at $30
+- **PSA 8**: 3 sales, newest 2026-10-15 at $45
+- **PSA 7**: 1 sale, newest 2025-11-12 at $13
+- **PSA 6**: 3 sales, newest 2026-10-30 at $26
+- **CGC 10**: 3 sales, newest 2025-11-17 at $31
+- **CGC 9**: 4 sales, newest 2026-11-22 at $16
+- **CGC 7**: 1 sale, newest 2026-09-20 at $13
+- **CGC Authentic**: 1 sale, newest 2026-11-01 at $18
+- **CGC Pristine 10**: 7 sales, newest 2026-11-15 at $144
 
 ## 2014 Tidal Storm - Xy5 (Green) Japanese 1st Edition Manaphy #33
 `manaphy-japanese-tidal-storm-xy5-green-1st-edition-33` · checked 2026-12-20 · https://alt.xyz/itm/008322b4-8673-4145-8f5e-a2f18c787349/sold
