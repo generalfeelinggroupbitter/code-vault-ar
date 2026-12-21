@@ -11296,3 +11296,5 @@ deoxys-ex-star-promo-bw82 | ONEREAD-DONE | 2026-12-21 | replaced 29 sales (last 
 lucario-legendary-treasures-holo-80 | ONEREAD-DONE | 2026-12-21 | replaced 9 sales (last 12 months + Alt's span per grade) with 71 from Alt; pop 20 grades
 charizard-legendary-treasures-holo-19 | ONEREAD-DONE | 2026-12-21 | replaced 86 sales (last 12 months + Alt's span per grade) with 265 from Alt; pop 46 grades
 emolga-legendary-treasures-radiant-collection-rc23 | ONEREAD-DONE | 2026-12-21 | replaced 49 sales (last 12 months + Alt's span per grade) with 2 from Alt
+squirtle-plasma-blast-14 | ONEREAD-DONE | 2026-12-21 | replaced 8 sales (last 12 months + Alt's span per grade) with 65 from Alt; pop 22 grades
+deoxys-ex-53 | ONEREAD-DONE | 2026-12-21 | replaced 8 sales (last 12 months + Alt's span per grade) with 57 from Alt; pop 20 grades
