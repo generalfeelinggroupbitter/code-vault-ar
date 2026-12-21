@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 429015 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 429190 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -84726,12 +84726,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-10-07 at $100
 
 ## 2013 Pokémon Black and White Legendary Treasures Holo Garchomp #96
-`garchomp-legendary-treasures-holo-96` · checked 2026-12-20 · https://alt.xyz/itm/35644291-22c6-4e02-bf64-9575a73097d3/sold
+`garchomp-legendary-treasures-holo-96` · checked 2026-12-21 · https://alt.xyz/itm/35644291-22c6-4e02-bf64-9575a73097d3/sold, https://alt.xyz/itm/413ec2cd-4716-4f88-a64d-d05c94b595e2/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-10 at $36,000
-- **PSA 9**: 3 sales, newest 2026-11-26 at $499
-- **PSA 8**: 2 sales, newest 2026-10-14 at $94
-- **CGC 10**: 1 sale, newest 2026-11-06 at $635
+- **PSA 10**: 6 sales, newest 2026-12-10 at $36,000
+- **PSA 9**: 15 sales, newest 2026-11-26 at $499
+- **PSA 8**: 16 sales, newest 2026-10-14 at $94
+- **PSA 7**: 4 sales, newest 2026-08-09 at $23
+- **PSA 6**: 1 sale, newest 2025-11-30 at $7
+- **PSA 1**: 1 sale, newest 2026-12-13 at $23
+- **CGC 10**: 4 sales, newest 2026-11-06 at $635
+- **CGC 9**: 1 sale, newest 2025-10-05 at $16
+- **CGC 8**: 5 sales, newest 2026-10-14 at $28
+- **CGC 7.5**: 1 sale, newest 2026-09-06 at $13
+- **CGC Authentic**: 2 sales, newest 2026-05-10 at $11
 
 ## 2013 Pokémon Black and White Legendary Treasures Holo Hydreigon #99
 `hydreigon-legendary-treasures-holo-99` · checked 2026-12-20 · https://alt.xyz/itm/0d55a52f-4583-4b58-908c-c11a71cd1f05/sold
@@ -85201,20 +85208,39 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-10-02 at $66
 
 ## 2013 Pokémon Black and White Legendary Treasures Zekrom #115
-`zekrom-legendary-treasures-115` · checked 2026-12-20 · https://alt.xyz/itm/d270fde5-1f4d-433e-a04f-34530901b950/sold
+`zekrom-legendary-treasures-115` · checked 2026-12-21 · https://alt.xyz/itm/d270fde5-1f4d-433e-a04f-34530901b950/sold, https://alt.xyz/itm/be202056-c082-496c-8718-9e7e6b9a087c/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-29 at $17,690
-- **PSA 9**: 4 sales, newest 2026-11-12 at $1,980
-- **PSA 8**: 12 sales, newest 2026-11-29 at $408
-- **PSA 7**: 11 sales, newest 2026-12-18 at $300
-- **PSA 6**: 4 sales, newest 2026-12-06 at $168
-- **PSA 5**: 1 sale, newest 2026-11-25 at $170
-- **PSA 4**: 1 sale, newest 2026-12-04 at $150
-- **PSA 1**: 2 sales, newest 2026-11-19 at $135
-- **CGC 9**: 1 sale, newest 2026-10-07 at $599
-- **CGC 8.5**: 1 sale, newest 2026-11-16 at $355
-- **CGC 8**: 2 sales, newest 2026-12-17 at $315
-- **BGS 8.5**: 1 sale, newest 2026-11-11 at $401
+- **PSA 10**: 16 sales, newest 2026-11-29 at $17,690
+- **PSA 9**: 15 sales, newest 2026-11-12 at $1,980
+- **PSA 8**: 15 sales, newest 2026-11-29 at $408
+- **PSA 7**: 15 sales, newest 2026-12-18 at $300
+- **PSA 6**: 16 sales, newest 2026-12-06 at $225
+- **PSA 5**: 16 sales, newest 2026-11-25 at $170
+- **PSA 4**: 3 sales, newest 2026-12-04 at $150
+- **PSA 3**: 1 sale, newest 2025-09-13 at $81
+- **PSA 1**: 11 sales, newest 2026-11-19 at $135
+- **CGC 10**: 1 sale, newest 2026-07-16 at $8,843
+- **CGC 9**: 4 sales, newest 2026-10-07 at $599
+- **CGC 8.5**: 6 sales, newest 2026-11-16 at $355
+- **CGC 8**: 12 sales, newest 2026-12-17 at $315
+- **CGC 7**: 3 sales, newest 2025-08-04 at $162
+- **BGS 9**: 5 sales, newest 2025-09-11 at $650
+- **BGS 8.5**: 7 sales, newest 2026-11-11 at $401
+- **BGS 8**: 3 sales, newest 2024-08-09 at $90
+- **BGS 7**: 1 sale, newest 2025-12-31 at $270
+- **CGC 3**: 1 sale, newest 2025-12-21 at $79
+- **CGC 5.5**: 1 sale, newest 2024-10-20 at $40
+- **CGC 6.5**: 2 sales, newest 2025-07-09 at $200
+- **CGC 7.5**: 3 sales, newest 2025-08-08 at $175
+- **CGC Authentic**: 1 sale, newest 2026-08-02 at $264
+- **PSA 1.5**: 1 sale, newest 2026-07-08 at $350
+- **PSA 8.5**: 2 sales, newest 2026-02-15 at $420
+- **PSA Authentic**: 2 sales, newest 2026-08-20 at $149
+- **SGC 6**: 1 sale, newest 2023-09-20 at $39
+- **SGC 6.5**: 2 sales, newest 2025-06-16 at $118
+- **SGC 8**: 1 sale, newest 2025-08-16 at $450
+- **SGC 8.5**: 1 sale, newest 2024-11-05 at $165
+- **SGC 9**: 2 sales, newest 2025-11-20 at $278
 
 ## 2013 Pokémon Black and White Megalo Cannon Japanese 1st Edition Iris #82
 `iris-japanese-megalo-cannon-1st-edition-82` · checked 2026-12-20 · https://alt.xyz/itm/17650291-4587-4dee-bcc9-4736e1cfac55/sold

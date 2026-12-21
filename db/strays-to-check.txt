@@ -2183,3 +2183,5 @@ garchomp-plasma-freeze-120 | CGC 7.5 | $100 | 2024-01-25 | Alt-reported eBay (au
 latias-ex-plasma-freeze-holo-112 | CGC 8.5 | $80 | 2024-10-27 | Alt-reported eBay (auction) | grade median $372 | OPEN
 latias-ex-plasma-freeze-holo-112 | CGC 8 | $70 | 2024-09-20 | Alt-reported eBay (auction) | grade median $292 | OPEN
 latias-ex-plasma-freeze-holo-112 | PSA 5 | $16 | 2024-08-14 | Alt-reported eBay (auction) | grade median $104 | OPEN
+zekrom-legendary-treasures-115 | PSA 1 | $20 | 2025-08-01 | Alt-reported eBay (best offer) | grade median $138 | OPEN
+zekrom-legendary-treasures-115 | CGC 8 | $45 | 2024-04-03 | Alt-reported eBay (best offer) | grade median $316 | OPEN
