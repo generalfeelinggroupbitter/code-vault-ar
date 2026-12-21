@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 431006 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 431092 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -85484,14 +85484,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-11-26 at $338
 
 ## 2013 Pokémon Black and White Plasma Blast Holo Virizion Ex #96
-`virizion-ex-plasma-blast-holo-96` · checked 2026-12-20 · https://alt.xyz/itm/5490dbe1-aee0-49c6-aa94-38288b766afe/sold
+`virizion-ex-plasma-blast-holo-96` · checked 2026-12-21 · https://alt.xyz/itm/5490dbe1-aee0-49c6-aa94-38288b766afe/sold, https://alt.xyz/itm/97f61fec-b9db-4fbb-94b8-8b4bb19d8e5c/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-15 at $10,000
-- **PSA 9**: 5 sales, newest 2026-11-22 at $930
-- **PSA 8**: 6 sales, newest 2026-11-28 at $102
-- **PSA 7**: 1 sale, newest 2026-11-25 at $70
-- **PSA 6**: 1 sale, newest 2026-12-08 at $59
-- **CGC 8.5**: 1 sale, newest 2026-11-01 at $75
+- **PSA 10**: 11 sales, newest 2026-12-15 at $10,000
+- **PSA 9**: 16 sales, newest 2026-11-22 at $930
+- **PSA 8**: 14 sales, newest 2026-11-28 at $102
+- **PSA 7**: 5 sales, newest 2026-11-25 at $70
+- **PSA 6**: 3 sales, newest 2026-12-08 at $59
+- **PSA 5**: 3 sales, newest 2024-06-02 at $7
+- **PSA 3**: 3 sales, newest 2026-09-13 at $13
+- **PSA 1**: 1 sale, newest 2026-12-04 at $32
+- **CGC 9.5**: 2 sales, newest 2025-10-16 at $110
+- **CGC 8.5**: 7 sales, newest 2026-11-01 at $75
+- **CGC 8**: 3 sales, newest 2026-11-12 at $41
+- **CGC 7**: 3 sales, newest 2026-12-06 at $37
+- **BGS 9**: 1 sale, newest 2026-03-09 at $128
+- **CGC 6**: 1 sale, newest 2026-01-20 at $21
+- **CGC 6.5**: 2 sales, newest 2026-02-20 at $57
+- **CGC 7.5**: 3 sales, newest 2026-08-20 at $60
+- **CGC Authentic**: 1 sale, newest 2026-08-02 at $32
+- **PSA 8.5**: 1 sale, newest 2021-05-20 at $50
 
 ## 2013 Pokémon Black and White Plasma Blast Jirachi Ex #60
 `jirachi-ex-plasma-blast-60` · checked 2026-12-20 · https://alt.xyz/itm/99570c9c-431f-4324-a0ee-a7d88bdf075a/sold
@@ -87339,11 +87351,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-10-24 at $2,525
 
 ## 2013 Pokémon XY Japanese Promos Pokémon Center Mega Battle Poncho Wearing Pikachu #275XYP
-`poncho-wearing-pikachu-japanese-promo-275` · checked 2026-12-20 · https://alt.xyz/itm/80ff9b96-0647-4634-a59c-9acbbd4a5aa0/sold
+`poncho-wearing-pikachu-japanese-promo-275` · checked 2026-12-21 · https://alt.xyz/itm/80ff9b96-0647-4634-a59c-9acbbd4a5aa0/sold, https://alt.xyz/itm/cd2f9143-dfec-426b-ac8c-ff6646865fdb/sold
 
-- **PSA 10**: 10 sales, newest 2026-12-19 at $6,691
-- **PSA 9**: 1 sale, newest 2026-10-31 at $2,848
-- **BGS 8.5**: 1 sale, newest 2026-11-29 at $2,397
+- **PSA 10**: 16 sales, newest 2026-12-10 at $6,692
+- **PSA 9**: 10 sales, newest 2026-10-31 at $2,848
+- **PSA 8**: 4 sales, newest 2024-12-01 at $449
+- **BGS 9.5**: 1 sale, newest 2026-01-12 at $2,909
+- **BGS 9**: 2 sales, newest 2023-01-13 at $650
+- **BGS 8.5**: 2 sales, newest 2026-11-29 at $2,397
 
 ## 2013 Pokémon XY Japanese Promos Pokémon Game Show Mystery Card Battle Team Flare Grunt #XYP
 `team-flare-grunt-japanese-promo-xyp` · checked 2026-12-20 · https://alt.xyz/itm/0bb0cab8-4e7d-4840-8c6b-b93e2d2bed3d/sold
