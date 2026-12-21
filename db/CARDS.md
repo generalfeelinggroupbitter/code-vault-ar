@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 461647 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 461657 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -89554,10 +89554,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 2 sales, newest 2026-03-11 at $102
 
 ## 2014 Gaia Volcano - Xy5 (Yellow) - Japanese M Aggron Ex #046
-`m-aggron-ex-japanese-gaia-volcano-xy5-yellow-46` · checked 2026-12-20 · https://alt.xyz/itm/3d205830-cdb8-4265-8b48-9a7298824d0f/sold
+`m-aggron-ex-japanese-gaia-volcano-xy5-yellow-46` · checked 2026-12-22 · https://alt.xyz/itm/3d205830-cdb8-4265-8b48-9a7298824d0f/sold, https://alt.xyz/itm/4559ddf1-f5f7-4d64-b065-5eff7110ad8c/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-22 at $95
+- **PSA 10**: 8 sales, newest 2026-11-22 at $95
 - **PSA 9**: 1 sale, newest 2026-10-11 at $66
+- **CGC 10**: 1 sale, newest 2026-04-26 at $70
+- **CGC Pristine 10**: 2 sales, newest 2026-01-24 at $37
 
 ## 2014 Gaia Volcano - Xy5 (Yellow) Japanese 1st Edition Camerupt Ex #72
 `camerupt-ex-japanese-gaia-volcano-xy5-yellow-1st-edition-72` · checked 2026-12-22 · https://alt.xyz/itm/b24e1571-dedd-4f49-bf30-3f6c3866a476/sold, https://alt.xyz/itm/f81d2187-65f0-4f54-a00f-32d2a9fefed8/sold
