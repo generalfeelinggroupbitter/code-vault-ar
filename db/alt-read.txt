@@ -11930,3 +11930,4 @@ excadrill-japanese-gaia-volcano-1st-edition-49 | ONEREAD-DONE | 2026-12-22 | rep
 malamar-ex-phantom-forces-115 | ONEREAD-DONE | 2026-12-22 | replaced 8 sales (last 12 months + Alt's span per grade) with 58 from Alt; pop 28 grades
 ninetales-japanese-gaia-volcano-1st-edition-13 | ONEREAD-DONE | 2026-12-22 | replaced 4 sales (last 12 months + Alt's span per grade) with 7 from Alt; pop 5 grades
 xerneas-ex-japanese-super-legend-set-yveltal-11 | ONEREAD-DONE | 2026-12-22 | replaced 4 sales (last 12 months + Alt's span per grade) with 25 from Alt; pop 14 grades
+azumarill-japanese-tidal-storm-xy5-green-holo-49 | MACHINE-FAIL | 2026-12-22 | no exact match in Alt search; Alt showed: nothing (failed in both runs this shift)
