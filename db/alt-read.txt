@@ -11300,3 +11300,5 @@ squirtle-plasma-blast-14 | ONEREAD-DONE | 2026-12-21 | replaced 8 sales (last 12
 deoxys-ex-53 | ONEREAD-DONE | 2026-12-21 | replaced 8 sales (last 12 months + Alt's span per grade) with 57 from Alt; pop 20 grades
 shaymin-ex-legendary-treasures-radiant-collection-rc21 | ONEREAD-DONE | 2026-12-21 | replaced 66 sales (last 12 months + Alt's span per grade) with 208 from Alt; pop 37 grades
 zekrom-plasma-freeze-promo-39116 | ONEREAD-DONE | 2026-12-21 | replaced 5 sales (last 12 months + Alt's span per grade) with 18 from Alt; pop 20 grades
+sylveon-collection-star-promo-holo-xy04 | ONEREAD-DONE | 2026-12-21 | replaced 31 sales (last 12 months + Alt's span per grade) with 114 from Alt; pop 30 grades
+charizard-legendary-treasures-reverse-holo-19 | ONEREAD-DONE | 2026-12-21 | replaced 19 sales (last 12 months + Alt's span per grade) with 112 from Alt; pop 34 grades

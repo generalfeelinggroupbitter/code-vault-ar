@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 430830 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 431006 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -85258,15 +85258,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-10-31 at $123
 
 ## 2013 Pokémon Black and White Legendary Treasures Reverse Holo Charizard #19
-`charizard-legendary-treasures-reverse-holo-19` · checked 2026-12-20 · https://alt.xyz/itm/a0461e3c-7413-4aea-b37c-19055bb4a740/sold
+`charizard-legendary-treasures-reverse-holo-19` · checked 2026-12-21 · https://alt.xyz/itm/a0461e3c-7413-4aea-b37c-19055bb4a740/sold, https://alt.xyz/itm/77944277-703c-4b4e-aee6-6f210afbe02a/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-26 at $13,585
-- **PSA 9**: 4 sales, newest 2026-11-16 at $800
-- **PSA 8**: 5 sales, newest 2026-12-04 at $201
-- **PSA 7**: 4 sales, newest 2026-11-29 at $201
-- **PSA 6**: 2 sales, newest 2026-11-27 at $59
+- **PSA 10**: 10 sales, newest 2026-11-26 at $13,585
+- **PSA 9**: 15 sales, newest 2026-11-16 at $800
+- **PSA 8**: 16 sales, newest 2026-12-04 at $201
+- **PSA 7**: 15 sales, newest 2026-11-29 at $201
+- **PSA 6**: 15 sales, newest 2026-11-27 at $59
+- **PSA 5**: 11 sales, newest 2026-12-02 at $41
+- **PSA 4**: 1 sale, newest 2024-06-13 at $28
+- **PSA 3**: 1 sale, newest 2025-07-13 at $15
+- **PSA 1**: 1 sale, newest 2026-06-01 at $100
 - **CGC 9.5**: 1 sale, newest 2026-11-15 at $499
+- **CGC 9**: 2 sales, newest 2024-04-19 at $110
+- **CGC 8.5**: 5 sales, newest 2025-09-16 at $36
+- **CGC 8**: 5 sales, newest 2026-02-05 at $43
+- **BGS 8**: 1 sale, newest 2026-02-14 at $120
+- **CGC 6**: 1 sale, newest 2026-09-06 at $37
+- **CGC 6.5**: 1 sale, newest 2023-11-26 at $18
+- **CGC 7.5**: 4 sales, newest 2026-04-16 at $50
+- **PSA 7.5**: 1 sale, newest 2022-12-04 at $228
 - **PSA 8.5**: 1 sale, newest 2026-10-16 at $552
+- **SGC 7**: 1 sale, newest 2026-06-04 at $70
+- **SGC 8**: 2 sales, newest 2025-09-07 at $42
+- **SGC 8.5**: 2 sales, newest 2022-09-25 at $42
 
 ## 2013 Pokémon Black and White Legendary Treasures Reverse Holo Charmander #17
 `charmander-legendary-treasures-reverse-holo-17` · checked 2026-12-20 · https://alt.xyz/itm/dd44250c-d3c3-4bbd-b71a-4640e590c730/sold
@@ -87408,18 +87423,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-12-17 at $338
 
 ## 2013 Pokémon XY Sylveon Collection Black Star Promo Holo Sylveon #XY04
-`sylveon-collection-star-promo-holo-xy04` · checked 2026-12-20 · https://alt.xyz/itm/bc8e5366-1c29-4c7a-b913-0f46e44dbb31/sold
+`sylveon-collection-star-promo-holo-xy04` · checked 2026-12-21 · https://alt.xyz/itm/bc8e5366-1c29-4c7a-b913-0f46e44dbb31/sold, https://alt.xyz/itm/5d670146-2cd1-4be9-870e-468287e1b135/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-06 at $11,100
-- **PSA 9**: 5 sales, newest 2026-11-22 at $396
-- **PSA 8**: 4 sales, newest 2026-11-28 at $324
-- **PSA 7**: 8 sales, newest 2026-12-07 at $103
-- **PSA 6**: 2 sales, newest 2026-11-28 at $100
-- **PSA 5**: 4 sales, newest 2026-11-30 at $90
-- **CGC 9**: 1 sale, newest 2026-11-15 at $84
-- **CGC 8.5**: 3 sales, newest 2026-12-15 at $145
-- **CGC 8**: 1 sale, newest 2026-11-22 at $120
+- **PSA 10**: 9 sales, newest 2026-12-06 at $11,100
+- **PSA 9**: 16 sales, newest 2026-11-22 at $396
+- **PSA 8**: 15 sales, newest 2026-11-28 at $324
+- **PSA 7**: 16 sales, newest 2026-12-20 at $107
+- **PSA 6**: 12 sales, newest 2026-11-28 at $100
+- **PSA 5**: 15 sales, newest 2026-11-30 at $90
+- **PSA 4**: 2 sales, newest 2026-09-30 at $41
+- **CGC 9**: 5 sales, newest 2026-11-15 at $84
+- **CGC 8.5**: 8 sales, newest 2026-12-15 at $145
+- **CGC 8**: 5 sales, newest 2026-11-22 at $120
+- **CGC 7**: 2 sales, newest 2026-07-03 at $45
 - **BGS 9**: 1 sale, newest 2026-10-08 at $250
+- **BGS 8.5**: 1 sale, newest 2026-07-26 at $62
+- **BGS 6**: 1 sale, newest 2026-01-29 at $8
+- **CGC 5.5**: 1 sale, newest 2026-11-07 at $25
+- **CGC 6.5**: 2 sales, newest 2026-08-23 at $16
+- **CGC 7.5**: 2 sales, newest 2025-12-30 at $20
+- **CGC Authentic**: 1 sale, newest 2026-04-19 at $11
 
 ## 2013 Pokémon XY Y Collection Japanese Blastoise Ex #061
 `blastoise-ex-japanese-collection-61` · checked 2026-12-20 · https://alt.xyz/itm/7c544240-c89a-4abb-b265-d7c9cfe2c57c/sold
