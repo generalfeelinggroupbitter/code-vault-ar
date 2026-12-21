@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 441316 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 441375 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -85872,10 +85872,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 8.5**: 2 sales, newest 2022-09-25 at $42
 
 ## 2013 Pokémon Black and White Legendary Treasures Reverse Holo Charmander #17
-`charmander-legendary-treasures-reverse-holo-17` · checked 2026-12-20 · https://alt.xyz/itm/dd44250c-d3c3-4bbd-b71a-4640e590c730/sold
+`charmander-legendary-treasures-reverse-holo-17` · checked 2026-12-21 · https://alt.xyz/itm/dd44250c-d3c3-4bbd-b71a-4640e590c730/sold, https://alt.xyz/itm/c1565993-cc0d-49dd-a21d-551b3a30b530/sold
 
-- **PSA 9**: 1 sale, newest 2026-12-08 at $175
+- **PSA 10**: 3 sales, newest 2026-07-26 at $4,560
+- **PSA 9**: 6 sales, newest 2026-12-08 at $175
+- **PSA 8**: 5 sales, newest 2026-04-26 at $35
+- **PSA 7**: 1 sale, newest 2025-10-21 at $11
 - **PSA 6**: 1 sale, newest 2026-11-01 at $122
+- **CGC 10**: 1 sale, newest 2025-05-11 at $31
+- **CGC 9**: 1 sale, newest 2026-07-17 at $50
+- **CGC 8**: 1 sale, newest 2025-02-16 at $15
 
 ## 2013 Pokémon Black and White Legendary Treasures Reverse Holo Magikarp #30
 `magikarp-legendary-treasures-reverse-holo-30` · checked 2026-12-20 · https://alt.xyz/itm/53c8275d-d8f9-4bd9-9226-b158fd039b62/sold
@@ -88016,10 +88022,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-11-04 at $50
 
 ## 2013 Pokémon Hanafuda (2013) Japanese July Kabuto/Omanyte
-`kabuto-omanyte-japanese-hanafuda-2013` · checked 2026-12-20 · https://alt.xyz/itm/44ce8f84-38e7-4b6a-baa7-2df4aa7528dc/sold
+`kabuto-omanyte-japanese-hanafuda-2013` · checked 2026-12-21 · https://alt.xyz/itm/44ce8f84-38e7-4b6a-baa7-2df4aa7528dc/sold, https://alt.xyz/itm/ec0c2dde-0915-460b-adb5-bf815951a0cd/sold
 
-- **PSA 10**: 11 sales, newest 2026-12-15 at $135
-- **PSA 9**: 2 sales, newest 2026-11-12 at $58
+- **PSA 10**: 16 sales, newest 2026-12-15 at $135
+- **PSA 9**: 16 sales, newest 2026-12-07 at $22
+- **PSA 8**: 5 sales, newest 2026-01-04 at $25
+- **PSA 7**: 1 sale, newest 2025-05-04 at $20
+- **CGC 10**: 5 sales, newest 2025-11-01 at $51
+- **BGS 9.5**: 1 sale, newest 2024-09-16 at $23
+- **CGC Pristine 10**: 11 sales, newest 2026-08-02 at $55
 
 ## 2013 Pokémon Hanafuda (2013) Japanese June Goldeen/Seaking
 `goldeen-seaking-japanese-hanafuda-2013` · checked 2026-12-20 · https://alt.xyz/itm/372a6222-1598-476f-93f5-65159a41fba8/sold

@@ -11569,3 +11569,5 @@ white-kyurem-ex-japanese-battle-boost-ebb-1st-edition-85 | ONEREAD-DONE | 2026-1
 gible-japanese-ex-battle-boost-1st-edition-78 | ONEREAD-DONE | 2026-12-21 | replaced 4 sales (last 12 months + Alt's span per grade) with 29 from Alt; pop 9 grades
 m-venusaur-ex-japanese-1st-edition-2 | ONEREAD-DONE | 2026-12-21 | replaced 4 sales (last 12 months + Alt's span per grade) with 32 from Alt; pop 9 grades
 kyurem-ex-japanese-battle-boost-1st-edition-36 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 17 from Alt; pop 5 grades
+charmander-legendary-treasures-reverse-holo-17 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 19 from Alt; pop 16 grades
+kabuto-omanyte-japanese-hanafuda-2013 | ONEREAD-DONE | 2026-12-21 | replaced 13 sales (last 12 months + Alt's span per grade) with 55 from Alt; pop 8 grades
