@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 445977 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 446101 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -91098,15 +91098,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-11-26 at $50
 
 ## 2014 Pokémon XY Furious Fists Holo Seismitoad Ex #106
-`seismitoad-ex-furious-fists-holo-106` · checked 2026-12-20 · https://alt.xyz/itm/428d7f62-151a-441b-a752-d2b5386dd80e/sold
+`seismitoad-ex-furious-fists-holo-106` · checked 2026-12-21 · https://alt.xyz/itm/428d7f62-151a-441b-a752-d2b5386dd80e/sold, https://alt.xyz/itm/12c77125-c5c8-42f5-846b-c6799df8271a/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-26 at $11,400
-- **PSA 8**: 3 sales, newest 2026-12-01 at $100
-- **PSA 7**: 2 sales, newest 2026-10-06 at $132
-- **PSA 6**: 2 sales, newest 2026-10-10 at $60
+- **PSA 10**: 15 sales, newest 2026-11-26 at $11,400
+- **PSA 9**: 16 sales, newest 2026-09-21 at $200
+- **PSA 8**: 16 sales, newest 2026-12-01 at $100
+- **PSA 7**: 9 sales, newest 2026-10-06 at $134
+- **PSA 6**: 5 sales, newest 2026-10-10 at $60
+- **PSA 5**: 1 sale, newest 2025-09-01 at $21
+- **PSA 4**: 1 sale, newest 2024-08-25 at $5
+- **PSA 3**: 1 sale, newest 2025-05-27 at $26
+- **PSA 2**: 1 sale, newest 2024-12-08 at $17
 - **CGC 10**: 1 sale, newest 2026-10-29 at $1,372
 - **CGC 9.5**: 2 sales, newest 2026-11-29 at $79
+- **CGC 9**: 1 sale, newest 2026-05-10 at $52
+- **CGC 8.5**: 4 sales, newest 2026-10-11 at $32
+- **CGC 8**: 2 sales, newest 2026-08-30 at $29
+- **CGC 7**: 1 sale, newest 2026-09-20 at $18
 - **BGS 8.5**: 1 sale, newest 2026-11-08 at $72
+- **CGC 7.5**: 1 sale, newest 2026-11-11 at $15
+- **CGC Authentic**: 1 sale, newest 2026-04-05 at $14
+- **PSA 8.5**: 2 sales, newest 2025-07-04 at $30
 
 ## 2014 Pokémon XY Furious Fists Holo Seismitoad Ex #20
 `seismitoad-ex-furious-fists-holo-20` · checked 2026-12-20 · https://alt.xyz/itm/a4cd63e1-1e6a-4fdb-9896-8730f74ba94a/sold
@@ -91251,12 +91263,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 3 sales, newest 2026-12-10 at $150
 
 ## 2014 Pokémon XY Japanese Hyper Chain Metal Deck Dialga Ex #019
-`dialga-ex-japanese-19` · checked 2026-12-20 · https://alt.xyz/itm/2bd8e10e-6fe8-4c47-a1b0-b2ea7a16bee9/sold
+`dialga-ex-japanese-19` · checked 2026-12-21 · https://alt.xyz/itm/2bd8e10e-6fe8-4c47-a1b0-b2ea7a16bee9/sold, https://alt.xyz/itm/577e2537-432f-422c-8733-3864f7c312d7/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-16 at $5,250
-- **PSA 9**: 5 sales, newest 2026-11-25 at $1,200
-- **PSA 8**: 2 sales, newest 2026-11-25 at $929
-- **PSA 6**: 2 sales, newest 2026-12-15 at $345
+- **PSA 9**: 16 sales, newest 2026-11-25 at $1,200
+- **PSA 8**: 12 sales, newest 2026-11-25 at $929
+- **PSA 7**: 11 sales, newest 2026-09-02 at $650
+- **PSA 6**: 7 sales, newest 2026-12-15 at $345
+- **PSA 5**: 3 sales, newest 2025-09-07 at $178
+- **PSA 4**: 3 sales, newest 2026-07-04 at $380
+- **CGC 10**: 4 sales, newest 2025-10-12 at $1,170
+- **CGC 9**: 4 sales, newest 2026-06-15 at $1,000
+- **CGC 8.5**: 2 sales, newest 2025-11-02 at $375
+- **BGS 10**: 1 sale, newest 2021-12-08 at $480
+- **CGC Authentic**: 1 sale, newest 2025-10-19 at $312
+- **CGC Pristine 10**: 1 sale, newest 2026-10-25 at $4,440
 
 ## 2014 Pokémon XY Japanese Pokémon Center Promo M Gengar Ex #079XYP
 `m-gengar-ex-japanese-promo-79` · checked 2026-12-20 · https://alt.xyz/itm/4a4b5613-cf13-4718-9a34-f59e0614fc76/sold
