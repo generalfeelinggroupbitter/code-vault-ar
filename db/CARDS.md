@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 453221 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 453255 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -89572,10 +89572,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-01-12 at $600
 
 ## 2014 Gaia Volcano - Xy5 (Yellow) Japanese Super Rare Holo Aggron Ex #76
-`aggron-ex-japanese-gaia-volcano-xy5-yellow-holo-76` · checked 2026-12-20 · https://alt.xyz/itm/fdb4a155-2834-4ccb-bbc0-b81a3824f3d6/sold
+`aggron-ex-japanese-gaia-volcano-xy5-yellow-holo-76` · checked 2026-12-22 · https://alt.xyz/itm/fdb4a155-2834-4ccb-bbc0-b81a3824f3d6/sold, https://alt.xyz/itm/c37258a3-aaec-4ce8-b591-4ff1d12343c2/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-11 at $411
-- **PSA 9**: 1 sale, newest 2026-10-19 at $200
+- **PSA 10**: 16 sales, newest 2026-10-11 at $411
+- **PSA 9**: 9 sales, newest 2026-10-19 at $200
+- **PSA 8**: 1 sale, newest 2025-11-04 at $76
+- **PSA 2**: 1 sale, newest 2024-03-26 at $13
+- **CGC 10**: 2 sales, newest 2026-04-04 at $188
+- **CGC 8.5**: 1 sale, newest 2026-05-07 at $34
 
 ## 2014 M Charizard-Ex Battle Deck - Xya Japanese M Charizard Ex #2
 `m-charizard-ex-japanese-battle-deck-xya-2` · checked 2026-12-20 · https://alt.xyz/itm/5a870370-f87f-419d-84c4-d2fcdc0540aa/sold
@@ -92180,11 +92184,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 2 sales, newest 2026-07-28 at $7
 
 ## 2014 Pokémon XY Phantom Forces Holo Feraligatr-Reverse Foil #17
-`feraligatr-reverse-foil-phantom-forces-reverse-holo-17` · checked 2026-12-20 · https://alt.xyz/itm/a93a626a-7825-4cfe-9131-6049ad35873f/sold
+`feraligatr-reverse-foil-phantom-forces-reverse-holo-17` · checked 2026-12-22 · https://alt.xyz/itm/a93a626a-7825-4cfe-9131-6049ad35873f/sold, https://alt.xyz/itm/f687c3ee-a698-420f-938e-389d1f035d47/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-18 at $417
+- **PSA 9**: 6 sales, newest 2026-10-18 at $417
 - **PSA 8**: 1 sale, newest 2026-10-10 at $53
-- **PSA 7**: 1 sale, newest 2026-12-09 at $54
+- **PSA 7**: 2 sales, newest 2026-12-20 at $12
 
 ## 2014 Pokémon XY Phantom Forces Holo Head Ringer #97
 `head-ringer-phantom-forces-holo-97` · checked 2026-12-22 · https://alt.xyz/itm/845580f3-a82e-4bdd-96c9-bd7a042338a1/sold, https://alt.xyz/itm/8081999d-249a-4614-a570-85bfd9fd460b/sold
