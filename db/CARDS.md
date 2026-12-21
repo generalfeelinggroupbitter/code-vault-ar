@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 426317 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 426388 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -79697,10 +79697,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7**: 1 sale, newest 2024-04-28 at $14
 
 ## 2012 Pokémon Black and White Boundaries Crossed Holo Vileplume #3
-`vileplume-boundaries-crossed-holo-3` · checked 2026-12-20 · https://alt.xyz/itm/0fe7391b-e46a-4a67-8a03-4b73801a15b7/sold
+`vileplume-boundaries-crossed-holo-3` · checked 2026-12-21 · https://alt.xyz/itm/0fe7391b-e46a-4a67-8a03-4b73801a15b7/sold, https://alt.xyz/itm/5215d7b0-b557-49ab-8a28-8658c1423afa/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-06 at $100
-- **PSA 9**: 1 sale, newest 2026-10-29 at $200
+- **PSA 10**: 14 sales, newest 2026-10-27 at $45
+- **PSA 9**: 5 sales, newest 2026-10-29 at $200
+- **PSA 8**: 2 sales, newest 2026-07-20 at $20
+- **PSA 7**: 2 sales, newest 2026-11-01 at $18
+- **CGC 9**: 1 sale, newest 2026-11-01 at $16
+- **CGC 8.5**: 2 sales, newest 2026-08-24 at $25
 
 ## 2012 Pokémon Black and White Boundaries Crossed Keldeo Ex #49
 `keldeo-ex-boundaries-crossed-49` · checked 2026-12-21 · https://alt.xyz/itm/2ea09bf7-a6e5-40fe-b329-b672abff78ab/sold, https://alt.xyz/itm/e8fe818c-cba7-4c3e-9b7d-a46c84e8d222/sold
@@ -83557,10 +83561,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7**: 1 sale, newest 2025-05-24 at $10
 
 ## 2012 Pokémon Spiral Force Japanese Holo 1st Edition Kingdra #38
-`kingdra-japanese-spiral-force-1st-edition-holo-38` · checked 2026-12-20 · https://alt.xyz/itm/ba213cd0-fa4c-41ec-9180-6a2766a45a85/sold
+`kingdra-japanese-spiral-force-1st-edition-holo-38` · checked 2026-12-21 · https://alt.xyz/itm/ba213cd0-fa4c-41ec-9180-6a2766a45a85/sold, https://alt.xyz/itm/ed43ada0-dca3-4752-916b-e616f6d9d7dd/sold
 
-- **PSA 10**: 1 sale, newest 2026-09-24 at $190
-- **CGC 10**: 2 sales, newest 2026-11-05 at $52
+- **PSA 10**: 16 sales, newest 2026-09-24 at $190
+- **PSA 9**: 8 sales, newest 2026-10-04 at $34
+- **PSA 8**: 2 sales, newest 2026-10-12 at $25
+- **CGC 10**: 14 sales, newest 2026-11-05 at $52
+- **CGC 9.5**: 1 sale, newest 2023-09-10 at $12
+- **CGC 9**: 3 sales, newest 2026-08-11 at $25
+- **CGC 5**: 2 sales, newest 2026-11-11 at $4
+- **CGC 7.5**: 1 sale, newest 2026-08-30 at $10
+- **CGC Pristine 10**: 5 sales, newest 2026-11-05 at $160
 
 ## 2012 Pokémon TCG Black & White Dragon Vault Promos Druddigon #17
 `druddigon-dragon-vault-promo-17` · checked 2026-12-21 · https://alt.xyz/itm/ea98618d-99a1-40d2-a931-4624946836e5/sold, https://alt.xyz/itm/91147b12-db11-410f-97a0-ed0ce1ac8aee/sold
