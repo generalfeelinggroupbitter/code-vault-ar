@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 439981 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 440065 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -86609,11 +86609,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 3 sales, newest 2026-05-28 at $150
 
 ## 2013 Pokémon Black and White Plasma Freeze Reverse Holo Absol #67
-`absol-plasma-freeze-reverse-holo-67` · checked 2026-12-20 · https://alt.xyz/itm/1e3cfc81-e501-498a-941e-2de76820155d/sold
+`absol-plasma-freeze-reverse-holo-67` · checked 2026-12-21 · https://alt.xyz/itm/1e3cfc81-e501-498a-941e-2de76820155d/sold, https://alt.xyz/itm/948eda62-1a40-45f8-b6d3-40dc32c257ff/sold
 
-- **PSA 8**: 1 sale, newest 2026-11-27 at $136
+- **PSA 9**: 4 sales, newest 2024-08-24 at $18
+- **PSA 8**: 4 sales, newest 2026-11-27 at $136
 - **PSA 7**: 1 sale, newest 2026-11-11 at $180
 - **CGC 9.5**: 1 sale, newest 2026-12-19 at $230
+- **CGC 8.5**: 2 sales, newest 2024-11-17 at $7
 
 ## 2013 Pokémon Black and White Plasma Freeze Reverse Holo Eevee #89
 `eevee-plasma-freeze-reverse-holo-89` · checked 2026-12-21 · https://alt.xyz/itm/d2531ace-4a50-4b26-b75d-84807d68b7c0/sold, https://alt.xyz/itm/178d0e31-9d04-464e-a4a1-4d283b5944db/sold
@@ -87405,11 +87407,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-12-01 at $84
 
 ## 2013 Pokémon Black and White Shiny Collection Japanese Ursaring #016
-`ursaring-japanese-shiny-collection-16` · checked 2026-12-20 · https://alt.xyz/itm/7a231a2c-8ac0-4f30-bf93-5f737fd7b861/sold
+`ursaring-japanese-shiny-collection-16` · checked 2026-12-21 · https://alt.xyz/itm/7a231a2c-8ac0-4f30-bf93-5f737fd7b861/sold, https://alt.xyz/itm/62fcf60f-2bd9-4185-911b-992f538847b6/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-14 at $228
-- **PSA 9**: 1 sale, newest 2026-10-29 at $55
-- **CGC 10**: 4 sales, newest 2026-11-28 at $80
+- **PSA 10**: 16 sales, newest 2026-10-14 at $228
+- **PSA 9**: 16 sales, newest 2026-10-29 at $55
+- **PSA 8**: 8 sales, newest 2026-12-08 at $26
+- **PSA 7**: 1 sale, newest 2024-07-14 at $8
+- **PSA 6**: 1 sale, newest 2024-05-28 at $5
+- **CGC 10**: 16 sales, newest 2026-11-28 at $80
+- **CGC 9.5**: 3 sales, newest 2026-11-20 at $23
+- **CGC 9**: 9 sales, newest 2026-10-10 at $18
+- **CGC 8**: 4 sales, newest 2026-08-30 at $14
+- **CGC 7**: 1 sale, newest 2025-11-11 at $11
+- **CGC Pristine 10**: 7 sales, newest 2026-10-02 at $135
 
 ## 2013 Pokémon Black and White Sylveon Collection Black Star Promo Holo Eevee #BW94
 `eevee-sylveon-collection-star-promo-holo-bw94` · checked 2026-12-21 · https://alt.xyz/itm/1c90e6d1-c429-493c-bd4f-88c805d9d77c/sold, https://alt.xyz/itm/4ddc156d-a2a6-41b3-8bea-c33b306efa0e/sold

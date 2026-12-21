@@ -11533,3 +11533,5 @@ machamp-japanese-megalo-cannon-1st-edition-41 | ONEREAD-DONE | 2026-12-21 | repl
 gyarados-japanese-ex-battle-boost-1st-edition-23 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 38 from Alt; pop 10 grades
 magikarp-japanese-ex-battle-boost-1st-edition-22 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 39 from Alt; pop 12 grades
 charmander-foil-japanese-ex-battle-boost-1st-edition-9 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 12 from Alt; pop 6 grades
+absol-plasma-freeze-reverse-holo-67 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 12 from Alt; pop 16 grades
+ursaring-japanese-shiny-collection-16 | ONEREAD-DONE | 2026-12-21 | replaced 7 sales (last 12 months + Alt's span per grade) with 82 from Alt; pop 17 grades
