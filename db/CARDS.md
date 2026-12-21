@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 443276 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 443317 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -84600,9 +84600,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 5**: 1 sale, newest 2023-03-21 at $6
 
 ## 2013 Pokémon Black & White Plasma Blast Salamence-Reverse Foil #64
-`salamence-reverse-foil-plasma-blast-reverse-holo-64` · checked 2026-12-20 · https://alt.xyz/itm/69c68a17-3935-4021-8356-1422f3f366d5/sold
+`salamence-reverse-foil-plasma-blast-reverse-holo-64` · checked 2026-12-21 · https://alt.xyz/itm/69c68a17-3935-4021-8356-1422f3f366d5/sold, https://alt.xyz/itm/7b7176d9-9c2b-467e-94e8-9ccdf12b59ec/sold
 
-- **PSA 8**: 2 sales, newest 2026-09-27 at $106
+- **PSA 9**: 4 sales, newest 2026-09-01 at $185
+- **PSA 8**: 4 sales, newest 2026-09-27 at $106
+- **PSA 7**: 1 sale, newest 2026-10-26 at $35
 
 ## 2013 Pokémon Black & White Plasma Blast Squirtle #14
 `squirtle-plasma-blast-14` · checked 2026-12-21 · https://alt.xyz/itm/0a35dd99-11eb-4e27-a7f8-4572695399d5/sold, https://alt.xyz/itm/60308e57-9d4a-4246-bcb2-36fd29d83bc9/sold, https://alt.xyz/itm/9bf3b9d3-f974-45aa-b7ec-3715bdc502b2/sold, https://alt.xyz/itm/549741d1-035f-4458-b6eb-658cf72d5531/sold
@@ -85044,11 +85046,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 3 sales, newest 2026-08-09 at $6
 
 ## 2013 Pokémon Black and White Legendary Treasures Emboar #27
-`emboar-legendary-treasures-27` · checked 2026-12-20 · https://alt.xyz/itm/62d13d0a-8845-4c71-b846-849b3d8675ff/sold
+`emboar-legendary-treasures-27` · checked 2026-12-21 · https://alt.xyz/itm/62d13d0a-8845-4c71-b846-849b3d8675ff/sold, https://alt.xyz/itm/79741491-ef45-4c46-bdd8-acdae6d8f7f0/sold
 
-- **PSA 9**: 2 sales, newest 2026-11-27 at $103
-- **PSA 7**: 1 sale, newest 2026-10-25 at $66
+- **PSA 10**: 3 sales, newest 2023-08-06 at $106
+- **PSA 9**: 14 sales, newest 2026-11-27 at $103
+- **PSA 8**: 7 sales, newest 2026-10-10 at $49
+- **PSA 7**: 3 sales, newest 2026-10-25 at $66
+- **PSA 6**: 1 sale, newest 2025-09-12 at $20
+- **PSA 5**: 1 sale, newest 2026-11-19 at $9
+- **CGC 10**: 1 sale, newest 2026-05-10 at $69
 - **CGC 9.5**: 1 sale, newest 2026-12-12 at $57
+- **CGC 9**: 4 sales, newest 2026-09-06 at $10
+- **CGC 8.5**: 2 sales, newest 2026-09-23 at $45
+- **CGC 7.5**: 1 sale, newest 2026-08-30 at $18
 
 ## 2013 Pokémon Black and White Legendary Treasures Gyarados #31
 `gyarados-legendary-treasures-31` · checked 2026-12-21 · https://alt.xyz/itm/1a32c8c4-50ee-4dcc-bee2-cfe3d8a66d3c/sold, https://alt.xyz/itm/334afde5-8960-46dc-8257-617fdcfaca44/sold
