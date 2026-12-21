@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 456662 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 456673 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -90396,9 +90396,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2025-08-03 at $75
 
 ## 2014 Pokémon Rising Fist 1st Edition Japanese Clefable #66
-`clefable-japanese-rising-fist-1st-edition-66` · checked 2026-12-20 · https://alt.xyz/itm/a1f778bc-1baf-4594-816e-a089d45c03df/sold
+`clefable-japanese-rising-fist-1st-edition-66` · checked 2026-12-22 · https://alt.xyz/itm/a1f778bc-1baf-4594-816e-a089d45c03df/sold, https://alt.xyz/itm/d7f2dc70-c32e-4223-9067-c326d3b10717/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-05 at $81
+- **PSA 10**: 7 sales, newest 2026-12-05 at $81
+- **CGC 9**: 1 sale, newest 2026-10-11 at $10
+- **CGC Pristine 10**: 1 sale, newest 2025-02-26 at $25
 
 ## 2014 Pokémon Rising Fist 1st Edition Japanese Clefairy #65
 `clefairy-japanese-rising-fist-1st-edition-65` · checked 2026-12-22 · https://alt.xyz/itm/f96e2a41-62c1-4c10-a9ed-5773130e5947/sold, https://alt.xyz/itm/ac1c8659-d274-4c9a-8a56-80ff738233c2/sold
@@ -90763,9 +90765,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-02 at $51
 
 ## 2014 Pokémon Wild Blaze 1st Edition Japanese Espurr #37
-`espurr-japanese-wild-blaze-1st-edition-37` · checked 2026-12-20 · https://alt.xyz/itm/c2c5c579-5b75-42ce-a8ff-e4cdde7e9aa7/sold
+`espurr-japanese-wild-blaze-1st-edition-37` · checked 2026-12-22 · https://alt.xyz/itm/c2c5c579-5b75-42ce-a8ff-e4cdde7e9aa7/sold, https://alt.xyz/itm/6b700161-d62e-4ee0-a784-828dcf394238/sold
 
 - **PSA 10**: 2 sales, newest 2026-10-18 at $81
+- **PSA 9**: 2 sales, newest 2026-10-13 at $30
+- **CGC 8.5**: 1 sale, newest 2026-08-09 at $8
+- **CGC Pristine 10**: 1 sale, newest 2026-07-16 at $34
 
 ## 2014 Pokémon Wild Blaze 1st Edition Japanese Feebas #17
 `feebas-japanese-wild-blaze-1st-edition-17` · checked 2026-12-22 · https://alt.xyz/itm/2886687e-8d37-4bc8-b29f-50abc39c75ba/sold, https://alt.xyz/itm/ec7490a0-e4e8-4f6a-9012-ab6ac9c373d7/sold

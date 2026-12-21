@@ -11965,3 +11965,5 @@ hoenn-region-full-of-nature-japanese-scrap-cards-2014-nintendo-5 | ONEREAD-DONE 
 camerupt-ex-japanese-gaia-volcano-1st-edition-21 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 26 from Alt; pop 10 grades
 m-heracross-ex-furious-fists-5 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 71 from Alt; pop 26 grades
 scrafty-japanese-rising-fist-1st-edition-63 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 3 from Alt; pop 2 grades
+espurr-japanese-wild-blaze-1st-edition-37 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 6 from Alt; pop 8 grades
+clefable-japanese-rising-fist-1st-edition-66 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 9 from Alt; pop 7 grades
