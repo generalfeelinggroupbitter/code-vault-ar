@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 441628 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 441714 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -88088,9 +88088,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-12-19 at $85
 
 ## 2013 Pokémon Hanafuda (2013) Japanese May Arbok/Slowpoke
-`arbok-slowpoke-japanese-hanafuda-2013` · checked 2026-12-20 · https://alt.xyz/itm/498aedef-f499-463c-871b-cd29c460279f/sold
+`arbok-slowpoke-japanese-hanafuda-2013` · checked 2026-12-21 · https://alt.xyz/itm/498aedef-f499-463c-871b-cd29c460279f/sold, https://alt.xyz/itm/529bd44d-5b01-49cb-a205-904dc5b109af/sold
 
-- **PSA 10**: 11 sales, newest 2026-12-17 at $150
+- **PSA 10**: 16 sales, newest 2026-12-17 at $150
+- **PSA 9**: 15 sales, newest 2026-11-15 at $21
+- **PSA 8**: 1 sale, newest 2024-06-30 at $25
+- **PSA 7**: 3 sales, newest 2025-07-22 at $40
+- **CGC 10**: 5 sales, newest 2026-03-22 at $37
+- **CGC 9.5**: 2 sales, newest 2026-05-16 at $25
+- **CGC 9**: 2 sales, newest 2026-05-28 at $21
+- **CGC Pristine 10**: 11 sales, newest 2026-12-13 at $51
 
 ## 2013 Pokémon Hanafuda (2013) Japanese May Jynx
 `jynx-japanese-hanafuda-2013` · checked 2026-12-21 · https://alt.xyz/itm/d0e4e007-1cfa-4e76-909b-1a4ce99afbc9/sold, https://alt.xyz/itm/6aaff09e-2f46-42f7-ae71-d1052f5d9871/sold
@@ -88257,10 +88264,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 8 sales, newest 2026-08-15 at $175
 
 ## 2013 Pokémon Hanafuda Kanto July Arcanine/Primeape
-`arcanine-primeape-hanafuda-kanto` · checked 2026-12-20 · https://alt.xyz/itm/22582c69-c73b-4d82-b3f4-25f0c57f78f0/sold
+`arcanine-primeape-hanafuda-kanto` · checked 2026-12-21 · https://alt.xyz/itm/22582c69-c73b-4d82-b3f4-25f0c57f78f0/sold, https://alt.xyz/itm/da4461c4-5491-483d-bd3c-064dbfc92f6f/sold
 
-- **PSA 10**: 13 sales, newest 2026-12-17 at $145
-- **PSA 9**: 1 sale, newest 2026-10-02 at $103
+- **PSA 10**: 16 sales, newest 2026-12-17 at $145
+- **PSA 9**: 16 sales, newest 2026-11-15 at $28
+- **PSA 8**: 1 sale, newest 2025-01-21 at $11
+- **PSA 7**: 3 sales, newest 2026-04-07 at $35
+- **PSA 6**: 1 sale, newest 2024-11-18 at $15
+- **CGC 10**: 4 sales, newest 2026-05-03 at $30
+- **CGC Pristine 10**: 15 sales, newest 2026-11-09 at $165
 
 ## 2013 Pokémon Hanafuda Kanto June Krabby/Venonat/Venusaur
 `krabby-venonat-venusaur-hanafuda-kanto` · checked 2026-12-21 · https://alt.xyz/itm/c07ccce6-d037-43c9-a595-5a4c8e43f1c0/sold, https://alt.xyz/itm/35bbb938-5dd4-4691-8583-b38dd970adeb/sold

@@ -11579,3 +11579,5 @@ thundurus-ex-promo-bw81 | ONEREAD-DONE | 2026-12-21 | replaced 5 sales (last 12 
 psyduck-oddish-ditto-japanese-hanafuda-2013 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 15 from Alt; pop 5 grades
 jynx-japanese-hanafuda-2013 | ONEREAD-DONE | 2026-12-21 | replaced 9 sales (last 12 months + Alt's span per grade) with 51 from Alt; pop 8 grades
 crobat-plasma-storm-reverse-holo-55 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 9 from Alt; pop 12 grades
+arbok-slowpoke-japanese-hanafuda-2013 | ONEREAD-DONE | 2026-12-21 | replaced 11 sales (last 12 months + Alt's span per grade) with 55 from Alt; pop 9 grades
+arcanine-primeape-hanafuda-kanto | ONEREAD-DONE | 2026-12-21 | replaced 14 sales (last 12 months + Alt's span per grade) with 56 from Alt; pop 10 grades
