@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 456376 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 456390 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -90594,10 +90594,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 7.5**: 1 sale, newest 2026-09-28 at $50
 
 ## 2014 Pokémon Tidal Storm 1st Edition Japanese Bidoof #57
-`bidoof-japanese-tidal-storm-1st-edition-57` · checked 2026-12-20 · https://alt.xyz/itm/58e8b324-8e26-4321-8f36-9ed932b5a6eb/sold
+`bidoof-japanese-tidal-storm-1st-edition-57` · checked 2026-12-22 · https://alt.xyz/itm/58e8b324-8e26-4321-8f36-9ed932b5a6eb/sold, https://alt.xyz/itm/ef915f32-32e1-4dc9-9087-02023bd403d9/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-05 at $96
+- **PSA 10**: 6 sales, newest 2026-11-05 at $96
 - **CGC 10**: 1 sale, newest 2026-12-07 at $60
+- **CGC 8.5**: 2 sales, newest 2026-08-15 at $17
 
 ## 2014 Pokémon Tidal Storm 1st Edition Japanese Bidoof #58
 `bidoof-japanese-tidal-storm-1st-edition-58` · checked 2026-12-22 · https://alt.xyz/itm/9229fa84-fcc1-4fd3-92f7-8334ad15936d/sold, https://alt.xyz/itm/304eff55-debe-4a79-8b1d-4dd386476353/sold
@@ -90649,9 +90650,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-08-16 at $8
 
 ## 2014 Pokémon Tidal Storm 1st Edition Japanese Kingdra #52
-`kingdra-japanese-tidal-storm-1st-edition-52` · checked 2026-12-20 · https://alt.xyz/itm/4405a5a3-6ef6-4559-98d1-52d2f104c64d/sold
+`kingdra-japanese-tidal-storm-1st-edition-52` · checked 2026-12-22 · https://alt.xyz/itm/4405a5a3-6ef6-4559-98d1-52d2f104c64d/sold, https://alt.xyz/itm/b64b3065-82e1-40e7-b282-3c0d6a700f1b/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-21 at $100
+- **PSA 10**: 7 sales, newest 2026-10-21 at $100
+- **PSA 9**: 2 sales, newest 2026-10-13 at $25
+- **CGC 10**: 1 sale, newest 2026-01-18 at $22
 
 ## 2014 Pokémon Tidal Storm 1st Edition Japanese Kyogre Ex #31
 `kyogre-ex-japanese-tidal-storm-1st-edition-31` · checked 2026-12-22 · https://alt.xyz/itm/31fdf4a2-1c21-4291-8e18-a78bbce3a101/sold, https://alt.xyz/itm/f97af523-d681-4f82-b653-626c28fab6ec/sold

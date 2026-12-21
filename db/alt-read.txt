@@ -11953,3 +11953,5 @@ spheal-japanese-wild-blaze-1st-edition-19 | ONEREAD-DONE | 2026-12-22 | replaced
 chandelure-japanese-phantom-gate-1st-edition-42 | ONEREAD-DONE | 2026-12-22 | replaced 5 sales (last 12 months + Alt's span per grade) with 24 from Alt; pop 8 grades
 mr-mime-japanese-tidal-storm-1st-edition-46 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 19 from Alt; pop 6 grades
 ludicolo-japanese-5-tidal-storm-16 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 20 from Alt; pop 6 grades
+kingdra-japanese-tidal-storm-1st-edition-52 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 10 from Alt; pop 4 grades
+bidoof-japanese-tidal-storm-1st-edition-57 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 9 from Alt; pop 4 grades
