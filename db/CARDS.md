@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 439148 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 439196 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -84159,10 +84159,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 4 sales, newest 2026-11-04 at $70
 
 ## 2013 Black and White Shiny Collection Japanese Gardevoir #010
-`gardevoir-japanese-shiny-collection-10` · checked 2026-12-20 · https://alt.xyz/itm/ab107c62-d9ec-4529-9712-50c9d76fbe34/sold
+`gardevoir-japanese-shiny-collection-10` · checked 2026-12-21 · https://alt.xyz/itm/ab107c62-d9ec-4529-9712-50c9d76fbe34/sold, https://alt.xyz/itm/7e4a890a-66f4-4213-8825-dcdcca987ad9/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-09 at $300
-- **PSA 9**: 5 sales, newest 2026-12-08 at $66
+- **PSA 9**: 15 sales, newest 2026-12-08 at $66
+- **PSA 8**: 11 sales, newest 2026-09-11 at $37
+- **PSA 7**: 5 sales, newest 2026-10-06 at $43
+- **PSA 5**: 1 sale, newest 2023-05-14 at $19
+- **CGC 10**: 5 sales, newest 2026-05-04 at $132
+- **CGC 9**: 5 sales, newest 2026-12-07 at $47
+- **CGC 8.5**: 1 sale, newest 2026-09-06 at $19
+- **CGC 8**: 1 sale, newest 2026-09-19 at $18
+- **BGS 9.5**: 1 sale, newest 2025-04-30 at $35
+- **CGC Pristine 10**: 8 sales, newest 2026-09-16 at $349
 
 ## 2013 Black and White Shiny Collection Japanese Meloetta Ex #011
 `meloetta-ex-japanese-shiny-collection-11` · checked 2026-12-20 · https://alt.xyz/itm/35b24cf2-bf34-4add-b61a-8afc07ef3132/sold
@@ -86829,7 +86838,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2026-11-17 at $65
 
 ## 2013 Pokémon Black and White Plasma Storm Reverse Holo Riolu #76
-`riolu-plasma-storm-reverse-holo-76` · checked 2026-12-20 · https://alt.xyz/itm/ceab9371-cb6e-4f2a-a1e1-117677ff01f8/sold
+`riolu-plasma-storm-reverse-holo-76` · checked 2026-12-21 · https://alt.xyz/itm/ceab9371-cb6e-4f2a-a1e1-117677ff01f8/sold, https://alt.xyz/itm/bd2850af-8a5e-44bd-9b19-1f3fe16bcffd/sold
 
 - **CGC 10**: 1 sale, newest 2026-11-10 at $340
 - **CGC 9**: 1 sale, newest 2026-11-29 at $75
