@@ -2316,3 +2316,5 @@ eevee-japanese-promo-holo-235 | CGC 8 | $6 | 2025-06-15 | Alt-reported eBay (auc
 master-ball-plasma-blast-holo-94 | PSA 8 | $6 | 2026-10-03 | Alt-reported eBay (auction) | grade median $48 | OPEN
 emolga-japanese-promo-holo-236 | PSA 9 | $15 | 2024-06-29 | Alt-reported eBay (auction) | grade median $116 | OPEN
 emolga-japanese-promo-holo-236 | PSA 10 | $55 | 2021-11-18 | Alt-reported eBay (best offer) | grade median $300 | OPEN
+rayquaza-japanese-ex-battle-boost-1st-edition-77 | PSA 9 | $16 | 2025-01-24 | Alt-reported eBay (auction) | grade median $88 | OPEN
+rayquaza-japanese-ex-battle-boost-1st-edition-77 | PSA 9 | $17 | 2024-10-28 | Alt-reported eBay (auction) | grade median $88 | OPEN

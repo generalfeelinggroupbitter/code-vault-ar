@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 436139 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 436230 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -84259,9 +84259,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 2 sales, newest 2023-06-18 at $23
 
 ## 2013 Legendary Treasures English White Kyurem Ex #101
-`white-kyurem-ex-legendary-treasures-101` · checked 2026-12-20 · https://alt.xyz/itm/830549c5-40fd-422e-8f1a-50c5a59e7236/sold
+`white-kyurem-ex-legendary-treasures-101` · checked 2026-12-21 · https://alt.xyz/itm/830549c5-40fd-422e-8f1a-50c5a59e7236/sold, https://alt.xyz/itm/25114055-d1d4-4748-bb93-a1918e586ffb/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-11 at $1,033
+- **PSA 10**: 12 sales, newest 2026-12-11 at $1,033
+- **PSA 9**: 15 sales, newest 2026-04-05 at $17
+- **PSA 8**: 10 sales, newest 2026-10-28 at $30
+- **PSA 7**: 4 sales, newest 2025-07-29 at $20
+- **PSA 6**: 4 sales, newest 2026-07-10 at $20
+- **PSA 5**: 1 sale, newest 2026-10-20 at $20
+- **CGC 10**: 1 sale, newest 2025-06-06 at $32
+- **CGC 9.5**: 1 sale, newest 2025-08-31 at $17
+- **CGC 8.5**: 1 sale, newest 2026-01-04 at $11
+- **CGC 5.5**: 1 sale, newest 2025-06-16 at $10
+- **CGC 7.5**: 1 sale, newest 2026-10-04 at $23
+- **CGC Authentic**: 4 sales, newest 2026-10-25 at $5
 
 ## 2013 Megalo Cannon - Bw9 Japanese 1st Edition Dusknoir #85
 `dusknoir-japanese-megalo-cannon-bw9-1st-edition-85` · checked 2026-12-21 · https://alt.xyz/itm/e18a4720-2fa3-4e9f-ab94-5ec168242c65/sold, https://alt.xyz/itm/9e59dc7e-9a89-4bfc-b9ee-f9da4c582783/sold
@@ -87254,11 +87265,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-10-17 at $60
 
 ## 2013 Pokémon Ex Battle Boost 1st Edition Japanese Rayquaza #77
-`rayquaza-japanese-ex-battle-boost-1st-edition-77` · checked 2026-12-20 · https://alt.xyz/itm/3d59518d-5dae-495b-8049-77a5041202fa/sold
+`rayquaza-japanese-ex-battle-boost-1st-edition-77` · checked 2026-12-21 · https://alt.xyz/itm/3d59518d-5dae-495b-8049-77a5041202fa/sold, https://alt.xyz/itm/8cec21e8-7724-4ecb-b708-6e18648ea8c7/sold
 
-- **PSA 10**: 6 sales, newest 2026-11-07 at $600
-- **PSA 9**: 1 sale, newest 2026-12-13 at $128
+- **PSA 10**: 16 sales, newest 2026-11-07 at $600
+- **PSA 9**: 15 sales, newest 2026-12-13 at $128
+- **PSA 8**: 6 sales, newest 2026-06-07 at $87
+- **PSA 7**: 1 sale, newest 2026-11-28 at $31
+- **PSA 6**: 1 sale, newest 2026-06-07 at $25
+- **CGC 10**: 2 sales, newest 2026-04-29 at $256
+- **CGC 9**: 1 sale, newest 2024-12-15 at $16
+- **CGC 8.5**: 2 sales, newest 2026-04-29 at $72
 - **BGS 9.5**: 1 sale, newest 2026-10-04 at $540
+- **CGC 7.5**: 1 sale, newest 2026-03-26 at $11
 
 ## 2013 Pokémon Ex Battle Boost 1st Edition Japanese Riolu #63
 `riolu-japanese-ex-battle-boost-1st-edition-63` · checked 2026-12-20 · https://alt.xyz/itm/8b586ce3-4fce-4116-b9ff-5d990fd8c4a8/sold
