@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 455807 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 455881 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -89844,9 +89844,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-10-14 at $89
 
 ## 2014 Pokémon Gaia Volcano 1st Edition Japanese Excadrill #49
-`excadrill-japanese-gaia-volcano-1st-edition-49` · checked 2026-12-20 · https://alt.xyz/itm/4d66bc78-aa90-45ba-abb7-698ac0a5941a/sold
+`excadrill-japanese-gaia-volcano-1st-edition-49` · checked 2026-12-22 · https://alt.xyz/itm/4d66bc78-aa90-45ba-abb7-698ac0a5941a/sold, https://alt.xyz/itm/0d812f7b-c97b-4f6c-8da7-6b77fae7bc1d/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-10 at $105
+- **PSA 10**: 11 sales, newest 2026-12-10 at $105
+- **PSA 9**: 5 sales, newest 2026-03-09 at $3
+- **CGC 10**: 3 sales, newest 2026-10-18 at $12
+- **CGC 8.5**: 2 sales, newest 2026-10-14 at $28
+- **BGS 9.5**: 1 sale, newest 2023-11-26 at $25
+- **BGS 9**: 1 sale, newest 2023-11-26 at $11
+- **CGC Pristine 10**: 5 sales, newest 2026-11-21 at $100
 
 ## 2014 Pokémon Gaia Volcano 1st Edition Japanese Flygon #54
 `flygon-japanese-gaia-volcano-1st-edition-54` · checked 2026-12-22 · https://alt.xyz/itm/6aa87860-3b00-465c-aab9-3ecfda7a1d4a/sold, https://alt.xyz/itm/e2f94ed7-d210-4a41-a380-3cc35d7d77cc/sold
@@ -92630,10 +92636,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 5**: 2 sales, newest 2025-10-03 at $80
 
 ## 2014 Pokémon XY Phantom Forces Malamar Ex #115
-`malamar-ex-phantom-forces-115` · checked 2026-12-20 · https://alt.xyz/itm/f249b38a-a5ae-477f-ad7a-83bdad4550fe/sold
+`malamar-ex-phantom-forces-115` · checked 2026-12-22 · https://alt.xyz/itm/f249b38a-a5ae-477f-ad7a-83bdad4550fe/sold, https://alt.xyz/itm/8a38cb85-6abd-4f30-8c74-db11df843c54/sold
 
-- **PSA 9**: 4 sales, newest 2026-12-11 at $114
-- **PSA 8**: 4 sales, newest 2026-10-31 at $60
+- **PSA 10**: 9 sales, newest 2026-08-28 at $3,350
+- **PSA 9**: 16 sales, newest 2026-12-11 at $114
+- **PSA 8**: 16 sales, newest 2026-11-28 at $36
+- **PSA 7**: 3 sales, newest 2026-08-17 at $11
+- **PSA 6**: 3 sales, newest 2026-09-25 at $25
+- **CGC 10**: 2 sales, newest 2026-01-09 at $240
+- **CGC 9**: 3 sales, newest 2026-06-08 at $72
+- **CGC 8.5**: 1 sale, newest 2025-07-20 at $13
+- **CGC 8**: 1 sale, newest 2026-10-18 at $31
+- **BGS 8**: 1 sale, newest 2026-09-26 at $30
+- **CGC 7.5**: 1 sale, newest 2026-08-30 at $14
+- **CGC Authentic**: 2 sales, newest 2026-08-30 at $14
 
 ## 2014 Pokémon XY Phantom Forces Manectric Ex #113
 `manectric-ex-phantom-forces-113` · checked 2026-12-21 · https://alt.xyz/itm/007fb38e-4a04-4b8a-9bc3-e4111d1fe3a9/sold, https://alt.xyz/itm/c01ac48d-5eef-4961-8c51-73ed278810d9/sold

@@ -11926,3 +11926,5 @@ lucario-ex-japanese-rising-fist-1st-edition-52 | ONEREAD-DONE | 2026-12-22 | rep
 glaceon-japanese-rising-fist-1st-edition-19 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 19 from Alt; pop 5 grades
 m-gardevoir-ex-japanese-tidal-storm-1st-edition-51 | ONEREAD-DONE | 2026-12-22 | replaced 8 sales (last 12 months + Alt's span per grade) with 41 from Alt; pop 16 grades
 sceptile-japanese-gaia-volcano-1st-edition-6 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 35 from Alt; pop 12 grades
+excadrill-japanese-gaia-volcano-1st-edition-49 | ONEREAD-DONE | 2026-12-22 | replaced 4 sales (last 12 months + Alt's span per grade) with 28 from Alt; pop 12 grades
+malamar-ex-phantom-forces-115 | ONEREAD-DONE | 2026-12-22 | replaced 8 sales (last 12 months + Alt's span per grade) with 58 from Alt; pop 28 grades
