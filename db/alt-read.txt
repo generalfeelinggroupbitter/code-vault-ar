@@ -11989,3 +11989,5 @@ greninja-holo-41 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months 
 ash-pikachu-japanese-movie-pencil-board | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 3 from Alt
 team-aquas-kyogre-ex-double-crisis-6 | ONEREAD-DONE | 2026-12-22 | replaced 151 sales (last 12 months + Alt's span per grade) with 203 from Alt; pop 31 grades
 primal-kyogre-ex-art-academy-competition | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 7 from Alt; pop 8 grades
+pikachu-art-academy-contest | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 2 from Alt; pop 2 grades
+team-magmas-groudon-ex-double-crisis-15 | ONEREAD-DONE | 2026-12-22 | replaced 129 sales (last 12 months + Alt's span per grade) with 313 from Alt; pop 50 grades

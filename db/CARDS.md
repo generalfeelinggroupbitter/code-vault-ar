@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 457196 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 457380 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -94569,10 +94569,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 1 sale, newest 2026-12-12 at $103,125
 
 ## 2015 Pokémon Art Academy Contest Winner Illustrator Me! Pikachu
-`pikachu-art-academy-contest` · checked 2026-12-20 · https://alt.xyz/itm/e37db5c6-7aa2-4b94-b086-b9b38a9a0e54/sold, https://alt.xyz/itm/36f67a63-8dcd-48cb-b45d-280d602f242d/sold
+`pikachu-art-academy-contest` · checked 2026-12-22 · https://alt.xyz/itm/e37db5c6-7aa2-4b94-b086-b9b38a9a0e54/sold, https://alt.xyz/itm/36f67a63-8dcd-48cb-b45d-280d602f242d/sold, https://alt.xyz/itm/ba40c037-c308-4aff-983f-7b75eca6bd33/sold
 
-- **CGC 10**: 1 sale, newest 2026-10-22 at $221,650
-- **CGC 8.5**: 1 sale, newest 2026-10-29 at $108,000
+- **CGC 8.5**: 2 sales, newest 2026-10-29 at $108,000
 
 ## 2015 Pokémon Bandit Ring 1st Edition Japanese Ampharos Spirit Link U #74
 `ampharos-spirit-link-u-japanese-bandit-ring-1st-edition-74` · checked 2026-12-20 · https://alt.xyz/itm/0380b224-95fb-49ab-95b5-b749c4c93a73/sold
@@ -97414,31 +97413,53 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-10-30 at $110
 
 ## 2015 Pokémon XY Double Crisis Team Magma’S Groudon Ex #15
-`team-magmas-groudon-ex-double-crisis-15` · checked 2026-12-20 · https://alt.xyz/itm/9e28339e-4395-4fd9-8817-d7cda86b67be/sold
+`team-magmas-groudon-ex-double-crisis-15` · checked 2026-12-22 · https://alt.xyz/itm/9e28339e-4395-4fd9-8817-d7cda86b67be/sold, https://alt.xyz/itm/26a366fb-e621-442d-93b2-44c53e8b1b59/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-18 at $138,000
-- **PSA 9**: 9 sales, newest 2026-11-24 at $3,700
-- **PSA 8**: 16 sales, newest 2026-12-17 at $780
-- **PSA 7**: 16 sales, newest 2026-12-17 at $455
-- **PSA 6**: 16 sales, newest 2026-12-17 at $335
-- **PSA 5**: 11 sales, newest 2026-12-19 at $274
-- **PSA 4**: 7 sales, newest 2026-12-18 at $175
-- **PSA 3**: 12 sales, newest 2026-12-09 at $230
-- **PSA 2**: 4 sales, newest 2026-12-13 at $280
-- **PSA 1**: 6 sales, newest 2026-12-01 at $237
-- **CGC 10**: 2 sales, newest 2026-11-22 at $3,965
-- **CGC 8.5**: 1 sale, newest 2026-11-12 at $549
-- **CGC 8**: 4 sales, newest 2026-11-26 at $558
-- **CGC 7**: 1 sale, newest 2026-12-11 at $450
-- **BGS 9**: 2 sales, newest 2026-11-19 at $1,136
-- **BGS 8.5**: 5 sales, newest 2026-12-12 at $640
-- **BGS 8**: 4 sales, newest 2026-10-21 at $525
-- **BGS 7.5**: 1 sale, newest 2026-10-25 at $511
-- **CGC 2**: 2 sales, newest 2026-10-14 at $79
+- **PSA 10**: 13 sales, newest 2026-10-22 at $204,000
+- **PSA 9**: 15 sales, newest 2026-11-24 at $3,700
+- **PSA 8**: 16 sales, newest 2026-12-17 at $782
+- **PSA 7**: 15 sales, newest 2026-12-17 at $455
+- **PSA 6**: 14 sales, newest 2026-12-17 at $335
+- **PSA 5**: 15 sales, newest 2026-12-19 at $274
+- **PSA 4**: 14 sales, newest 2026-12-06 at $240
+- **PSA 3**: 16 sales, newest 2026-12-09 at $230
+- **PSA 2**: 16 sales, newest 2026-12-13 at $280
+- **PSA 1**: 15 sales, newest 2026-12-01 at $237
+- **CGC 10**: 4 sales, newest 2026-11-22 at $3,965
+- **CGC 9**: 10 sales, newest 2026-07-12 at $765
+- **CGC 8.5**: 15 sales, newest 2026-11-12 at $549
+- **CGC 8**: 16 sales, newest 2026-11-26 at $558
+- **CGC 7**: 9 sales, newest 2026-12-11 at $450
+- **BGS 10**: 1 sale, newest 2025-09-14 at $1,890
+- **BGS 9.5**: 1 sale, newest 2025-09-18 at $942
+- **BGS 9**: 8 sales, newest 2026-11-19 at $1,136
+- **BGS 8.5**: 16 sales, newest 2026-12-12 at $640
+- **BGS 8**: 11 sales, newest 2026-10-21 at $525
+- **BGS 6.5**: 1 sale, newest 2025-07-01 at $310
+- **BGS 7**: 1 sale, newest 2026-04-19 at $450
+- **BGS 7.5**: 2 sales, newest 2026-10-25 at $511
+- **CGC 1**: 1 sale, newest 2025-08-24 at $76
+- **CGC 2**: 5 sales, newest 2026-10-14 at $79
+- **CGC 3**: 1 sale, newest 2026-01-14 at $135
 - **CGC 3.5**: 1 sale, newest 2026-11-28 at $76
-- **CGC 5**: 1 sale, newest 2026-10-12 at $299
-- **CGC 5.5**: 2 sales, newest 2026-10-03 at $300
-- **CGC 7.5**: 2 sales, newest 2026-12-13 at $450
+- **CGC 4**: 2 sales, newest 2026-07-19 at $120
+- **CGC 4.5**: 3 sales, newest 2026-07-13 at $210
+- **CGC 5**: 3 sales, newest 2026-10-12 at $299
+- **CGC 5.5**: 6 sales, newest 2026-10-03 at $300
+- **CGC 6**: 2 sales, newest 2025-10-26 at $285
+- **CGC 6.5**: 3 sales, newest 2026-08-29 at $350
+- **CGC 7.5**: 15 sales, newest 2026-12-13 at $450
+- **CGC Authentic**: 2 sales, newest 2025-11-16 at $252
+- **PSA 2.5**: 1 sale, newest 2026-06-20 at $185
+- **PSA 6.5**: 1 sale, newest 2025-01-26 at $115
+- **PSA 7.5**: 1 sale, newest 2026-01-25 at $435
+- **PSA 8.5**: 5 sales, newest 2026-07-23 at $3,500
+- **SGC 5**: 1 sale, newest 2025-01-15 at $61
+- **SGC 7**: 1 sale, newest 2026-04-03 at $325
+- **SGC 8**: 2 sales, newest 2026-05-23 at $310
+- **SGC 8.5**: 4 sales, newest 2026-01-23 at $450
+- **SGC 9**: 6 sales, newest 2026-07-05 at $945
+- **SGC 9.5**: 3 sales, newest 2022-10-16 at $95
 
 ## 2015 Pokémon XY Double Crisis Ultra Rare Team Aqua's Kyogre Ex #6
 `team-aquas-kyogre-ex-double-crisis-6` · checked 2026-12-22 · https://alt.xyz/itm/0f934938-53ff-4786-b537-24aa0d46ae8f/sold, https://alt.xyz/itm/7d3a57fb-fba4-4dc7-95ec-ef2a553dc793/sold, https://alt.xyz/itm/ed01b254-9236-4d45-b4ce-66aac05fd136/sold

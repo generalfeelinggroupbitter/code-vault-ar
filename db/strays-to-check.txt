@@ -2586,3 +2586,11 @@ team-aquas-kyogre-ex-double-crisis-6 | BGS 9 | $316 | 2025-02-16 | Alt-reported 
 team-aquas-kyogre-ex-double-crisis-6 | BGS 8.5 | $175 | 2024-10-14 | Alt-reported eBay (auction) | grade median $958 | OPEN
 team-aquas-kyogre-ex-double-crisis-6 | BGS 8 | $150 | 2024-02-25 | Alt-reported eBay (best offer) | grade median $672 | OPEN
 team-aquas-kyogre-ex-double-crisis-6 | BGS 8.5 | $100 | 2022-03-31 | Alt-reported eBay (best offer) | grade median $958 | OPEN
+team-magmas-groudon-ex-double-crisis-15 | CGC 5.5 | $30 | 2025-04-19 | Alt-reported PWCC/Fanatics Collect (best offer) | grade median $242 | OPEN
+team-magmas-groudon-ex-double-crisis-15 | PSA 10 | $2,250 | 2024-04-14 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $9,327 | OPEN
+team-magmas-groudon-ex-double-crisis-15 | CGC 5 | $35 | 2024-03-12 | Alt-reported eBay (best offer) | grade median $199 | OPEN
+team-magmas-groudon-ex-double-crisis-15 | PSA 10 | $470 | 2023-05-07 | Alt-reported eBay (auction) | grade median $9,327 | OPEN
+team-magmas-groudon-ex-double-crisis-15 | SGC 8.5 | $42 | 2022-10-04 | Alt-reported eBay (auction) | grade median $260 | OPEN
+team-magmas-groudon-ex-double-crisis-15 | PSA 10 | $552 | 2022-05-08 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $9,327 | OPEN
+team-magmas-groudon-ex-double-crisis-15 | PSA 10 | $1,300 | 2021-12-14 | Alt-reported eBay (best offer) | grade median $9,327 | OPEN
+team-magmas-groudon-ex-double-crisis-15 | PSA 10 | $500 | 2021-07-30 | Alt-reported eBay (best offer) | grade median $9,327 | OPEN
