@@ -2738,3 +2738,11 @@ m-rayquaza-ex-roaring-skies-61 | PSA 4 | $6 | 2022-03-30 | Alt-reported eBay (au
 m-mewtwo-ex-breakthrough-160 | CGC 8 | $23 | 2024-10-29 | Alt-reported eBay (auction) | grade median $102 | OPEN
 m-mewtwo-ex-breakthrough-160 | PSA 5 | $15 | 2023-11-24 | Alt-reported Goldin (auction) | grade median $90 | OPEN
 m-mewtwo-ex-breakthrough-160 | PSA 5 | $18 | 2023-04-25 | Alt-reported eBay (auction) | grade median $90 | OPEN
+kyogre-primal-clash-reverse-holo-53 | PSA 8 | $15 | 2025-04-07 | Alt-reported eBay (auction) | grade median $72 | OPEN
+kyogre-primal-clash-reverse-holo-53 | PSA 8 | $8 | 2024-02-22 | Alt-reported eBay (auction) | grade median $72 | OPEN
+kyogre-primal-clash-reverse-holo-53 | PSA 9 | $7 | 2023-06-24 | Alt-reported eBay (auction) | grade median $60 | OPEN
+kyogre-primal-clash-reverse-holo-53 | PSA 9 | $13 | 2022-07-21 | Alt-reported eBay (auction) | grade median $60 | OPEN
+poncho-wearing-pikachu-japanese-promo | CGC 9 | $120 | 2024-10-06 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $645 | OPEN
+poncho-wearing-pikachu-japanese-promo | PSA 6 | $57 | 2024-02-11 | Alt-reported eBay (auction) | grade median $328 | OPEN
+poncho-wearing-pikachu-japanese-promo | PSA 5 | $30 | 2024-01-23 | Alt-reported eBay (auction) | grade median $458 | OPEN
+poncho-wearing-pikachu-japanese-promo | PSA 5 | $62 | 2023-03-12 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $458 | OPEN

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 463079 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 463282 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -95591,13 +95591,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 1**: 1 sale, newest 2026-10-19 at $70
 
 ## 2015 Pokémon Primal Clash Reverse Holo Kyogre #53
-`kyogre-primal-clash-reverse-holo-53` · checked 2026-12-20 · https://alt.xyz/itm/58f8076b-91f8-4722-83a3-61b516425f7a/sold
+`kyogre-primal-clash-reverse-holo-53` · checked 2026-12-22 · https://alt.xyz/itm/58f8076b-91f8-4722-83a3-61b516425f7a/sold, https://alt.xyz/itm/c79b62e4-e2fc-4b8a-9cd7-08fe7efb6932/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-05 at $5,144
-- **PSA 9**: 2 sales, newest 2026-10-25 at $168
-- **PSA 8**: 3 sales, newest 2026-11-18 at $110
-- **PSA 7**: 1 sale, newest 2026-10-18 at $50
-- **CGC 10**: 1 sale, newest 2026-11-22 at $203
+- **PSA 10**: 9 sales, newest 2026-11-05 at $5,144
+- **PSA 9**: 13 sales, newest 2026-10-25 at $168
+- **PSA 8**: 6 sales, newest 2026-11-18 at $110
+- **PSA 7**: 2 sales, newest 2026-10-18 at $50
+- **PSA 5**: 1 sale, newest 2026-10-25 at $29
+- **CGC 10**: 2 sales, newest 2026-11-22 at $203
+- **CGC 9.5**: 1 sale, newest 2026-07-30 at $17
+- **CGC 9**: 1 sale, newest 2025-09-28 at $36
+- **CGC 8.5**: 2 sales, newest 2025-11-25 at $30
+- **CGC Authentic**: 4 sales, newest 2026-09-09 at $18
 
 ## 2015 Pokémon Promo Pokken Tournament Bana Passport Pikachu Vs Lucario
 `pikachu-vs-lucario-pokken-tournament-promo` · checked 2026-12-20 · https://alt.xyz/itm/26a568f9-a475-43d6-8ae1-52dd40f3768d/sold
@@ -98635,15 +98640,33 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 4 sales, newest 2026-10-18 at $3,450
 
 ## 2015 Pokémon XY Promo Japanese Mega Campaign Business Card Charizard X Poncho Wearing Pikachu
-`poncho-wearing-pikachu-japanese-promo` · checked 2026-12-20 · https://alt.xyz/itm/6b140044-1d55-4dac-b781-04eb85770d0b/sold, https://alt.xyz/itm/9665ba76-02b7-484f-b217-7a7c09773863/sold, https://alt.xyz/itm/971147c6-3aac-48db-b812-9212d8403282/sold
+`poncho-wearing-pikachu-japanese-promo` · checked 2026-12-22 · https://alt.xyz/itm/6b140044-1d55-4dac-b781-04eb85770d0b/sold, https://alt.xyz/itm/9665ba76-02b7-484f-b217-7a7c09773863/sold, https://alt.xyz/itm/971147c6-3aac-48db-b812-9212d8403282/sold, https://alt.xyz/itm/7bc5ac7b-7d91-4135-96e5-3938c774ebc1/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-22 at $5,027
-- **PSA 9**: 6 sales, newest 2026-12-14 at $350
-- **PSA 8**: 2 sales, newest 2026-11-29 at $314
-- **PSA 7**: 1 sale, newest 2026-11-10 at $430
-- **PSA 6**: 1 sale, newest 2026-12-13 at $85
-- **CGC 10**: 7 sales, newest 2026-11-28 at $300
-- **CGC 9**: 2 sales, newest 2026-11-01 at $300
+- **PSA 10**: 16 sales, newest 2026-12-20 at $1,683
+- **PSA 9**: 13 sales, newest 2026-12-19 at $850
+- **PSA 8**: 16 sales, newest 2026-12-02 at $640
+- **PSA 7**: 15 sales, newest 2026-11-18 at $660
+- **PSA 6**: 16 sales, newest 2026-12-17 at $370
+- **PSA 5**: 12 sales, newest 2026-09-27 at $515
+- **PSA 4**: 4 sales, newest 2025-10-16 at $270
+- **PSA 3**: 1 sale, newest 2025-01-22 at $150
+- **PSA 2**: 2 sales, newest 2025-10-12 at $180
+- **PSA 1**: 9 sales, newest 2026-12-16 at $600
+- **CGC 10**: 15 sales, newest 2026-12-13 at $1,260
+- **CGC 9.5**: 3 sales, newest 2025-09-24 at $400
+- **CGC 9**: 10 sales, newest 2026-12-17 at $534
+- **CGC 8.5**: 9 sales, newest 2026-05-09 at $1,087
+- **CGC 8**: 2 sales, newest 2026-11-30 at $800
+- **BGS 10**: 10 sales, newest 2026-11-05 at $2,095
+- **BGS 9.5**: 6 sales, newest 2025-12-26 at $603
+- **BGS 9**: 3 sales, newest 2026-06-11 at $1,188
+- **BGS 8.5**: 1 sale, newest 2024-05-22 at $134
+- **BGS Black Label 10**: 5 sales, newest 2026-01-04 at $6,600
+- **CGC 7.5**: 3 sales, newest 2026-08-30 at $550
+- **CGC Authentic**: 2 sales, newest 2026-03-15 at $690
+- **CGC Pristine 10**: 15 sales, newest 2026-12-09 at $1,475
+- **PSA 8.5**: 3 sales, newest 2026-09-04 at $899
+- **SGC 10**: 2 sales, newest 2026-09-24 at $2,112
 
 ## 2015 Pokémon XY Promo Japanese Mega Campaign Business Card Charizard Y Pikachu
 `pikachu-japanese-promo` · checked 2026-12-20 · https://alt.xyz/itm/132ea643-d29f-46b0-9b81-fd1e45011d5f/sold
