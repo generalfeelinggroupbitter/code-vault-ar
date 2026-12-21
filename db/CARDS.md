@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 440450 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 440575 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -85753,10 +85753,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 7 sales, newest 2026-06-28 at $650
 
 ## 2013 Pokémon Black and White Legendary Treasures Radiant Collection Ursaring #RC16
-`ursaring-legendary-treasures-rc16` · checked 2026-12-20 · https://alt.xyz/itm/1547cdd9-e7fc-4861-b066-b6ab65a3f784/sold
+`ursaring-legendary-treasures-rc16` · checked 2026-12-21 · https://alt.xyz/itm/1547cdd9-e7fc-4861-b066-b6ab65a3f784/sold, https://alt.xyz/itm/f7728721-6ec1-4a97-b6ca-9fd85e4972e8/sold
 
-- **PSA 9**: 4 sales, newest 2026-10-14 at $180
-- **PSA 8**: 1 sale, newest 2026-10-22 at $70
+- **PSA 10**: 6 sales, newest 2026-01-14 at $348
+- **PSA 9**: 15 sales, newest 2026-10-14 at $180
+- **PSA 8**: 15 sales, newest 2026-10-22 at $70
+- **PSA 7**: 5 sales, newest 2026-10-25 at $22
+- **PSA 6**: 4 sales, newest 2026-06-21 at $22
+- **PSA 5**: 1 sale, newest 2026-10-25 at $21
+- **CGC 10**: 1 sale, newest 2025-02-19 at $45
+- **CGC 9.5**: 1 sale, newest 2026-06-16 at $100
+- **CGC 9**: 5 sales, newest 2026-07-19 at $29
+- **CGC 8.5**: 5 sales, newest 2026-10-11 at $30
+- **CGC 8**: 3 sales, newest 2026-09-13 at $16
+- **CGC 7.5**: 1 sale, newest 2026-12-06 at $11
+- **CGC Authentic**: 6 sales, newest 2026-11-26 at $9
 
 ## 2013 Pokémon Black and White Legendary Treasures Reshiram #114
 `reshiram-legendary-treasures-114` · checked 2026-12-21 · https://alt.xyz/itm/c6ada9e4-f9f6-4163-88a6-eac040c49e1b/sold, https://alt.xyz/itm/832dfe1f-8364-42dc-9f77-17450570e0b1/sold
@@ -87410,9 +87421,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2025-12-16 at $40
 
 ## 2013 Pokémon Black and White Shiny Collection Japanese Purrloin #013
-`purrloin-japanese-shiny-collection-13` · checked 2026-12-20 · https://alt.xyz/itm/0d8ac150-d34f-4505-a7c5-c0c53e82d3be/sold
+`purrloin-japanese-shiny-collection-13` · checked 2026-12-21 · https://alt.xyz/itm/0d8ac150-d34f-4505-a7c5-c0c53e82d3be/sold, https://alt.xyz/itm/6d4cd199-6b8a-4ea2-9213-5073b08163e6/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-18 at $185
+- **PSA 10**: 16 sales, newest 2026-12-18 at $185
+- **PSA 9**: 16 sales, newest 2026-12-12 at $40
+- **PSA 8**: 4 sales, newest 2026-07-17 at $30
+- **PSA 7**: 2 sales, newest 2023-08-06 at $11
+- **PSA 5**: 1 sale, newest 2024-08-12 at $10
+- **CGC 10**: 16 sales, newest 2026-10-22 at $42
+- **CGC 9.5**: 1 sale, newest 2026-05-17 at $13
+- **CGC 9**: 2 sales, newest 2026-05-17 at $17
+- **CGC 8**: 4 sales, newest 2026-08-26 at $15
+- **CGC 6.5**: 1 sale, newest 2026-09-20 at $8
+- **CGC Pristine 10**: 5 sales, newest 2026-08-13 at $155
 
 ## 2013 Pokémon Black and White Shiny Collection Japanese Ralts #008
 `ralts-japanese-shiny-collection-8` · checked 2026-12-20 · https://alt.xyz/itm/3c305d88-5d02-4d2c-ab4e-7a2fbfa52b38/sold
