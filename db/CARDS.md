@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 457058 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 457097 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -90339,9 +90339,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2025-08-17 at $18
 
 ## 2014 Pokémon Phantom Gate 1st Edition Japanese Krabby #13
-`krabby-japanese-phantom-gate-1st-edition-13` · checked 2026-12-20 · https://alt.xyz/itm/83b2dabd-8bb4-4d44-8028-d5b3cc1fd7b9/sold
+`krabby-japanese-phantom-gate-1st-edition-13` · checked 2026-12-22 · https://alt.xyz/itm/83b2dabd-8bb4-4d44-8028-d5b3cc1fd7b9/sold, https://alt.xyz/itm/a06e616d-863e-48b1-a873-8f637289f95f/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-23 at $52
+- **PSA 10**: 7 sales, newest 2026-10-23 at $58
+- **PSA 9**: 1 sale, newest 2025-12-03 at $20
 
 ## 2014 Pokémon Phantom Gate 1st Edition Japanese Manectric Ex #23
 `manectric-ex-japanese-phantom-gate-1st-edition-23` · checked 2026-12-22 · https://alt.xyz/itm/6a8c3373-46b8-4ada-ac79-058604d0da3f/sold, https://alt.xyz/itm/052db7dd-fdf5-4c5c-917e-0d5db8259d20/sold
@@ -91403,10 +91404,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 4 sales, newest 2026-11-09 at $77
 
 ## 2014 Pokémon XY Black Star Promo Pokémon League Holo Gym Badge Erika #XY206
-`gym-badge-erika-star-promo-holo-xy206` · checked 2026-12-20 · https://alt.xyz/itm/6b9a54f0-3d8c-44c7-abe5-144d0770362c/sold
+`gym-badge-erika-star-promo-holo-xy206` · checked 2026-12-22 · https://alt.xyz/itm/6b9a54f0-3d8c-44c7-abe5-144d0770362c/sold, https://alt.xyz/itm/61eefb0f-115e-4c86-bd21-5ff64ad6f771/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-07 at $60
+- **PSA 9**: 12 sales, newest 2026-10-07 at $60
+- **PSA 8**: 12 sales, newest 2025-06-02 at $20
+- **PSA 7**: 10 sales, newest 2026-04-22 at $210
 - **BGS 9**: 1 sale, newest 2026-10-05 at $55
+- **BGS 8.5**: 1 sale, newest 2025-05-12 at $38
 
 ## 2014 Pokémon XY Black Star Promo Primal Clash Prerelease Kingdra #XY39
 `kingdra-star-promo-prerelease-xy39` · checked 2026-12-22 · https://alt.xyz/itm/07125107-339d-4b2f-8883-ad706e4b07e5/sold, https://alt.xyz/itm/8e412634-9aa7-455e-9d0e-b785397e504b/sold
