@@ -11278,3 +11278,5 @@ garchomp-legendary-treasures-holo-96 | ONEREAD-DONE | 2026-12-21 | replaced 7 sa
 zekrom-legendary-treasures-115 | ONEREAD-DONE | 2026-12-21 | replaced 44 sales (last 12 months + Alt's span per grade) with 170 from Alt; pop 36 grades
 latios-ex-plasma-freeze-holo-113 | ONEREAD-DONE | 2026-12-21 | replaced 34 sales (last 12 months + Alt's span per grade) with 118 from Alt; pop 33 grades
 umbreon-plasma-freeze-reverse-holo-64 | ONEREAD-DONE | 2026-12-21 | replaced 31 sales (last 12 months + Alt's span per grade) with 90 from Alt; pop 25 grades
+mewtwo-legendary-treasures-holo-53 | ONEREAD-DONE | 2026-12-21 | replaced 27 sales (last 12 months + Alt's span per grade) with 130 from Alt; pop 30 grades
+reshiram-legendary-treasures-114 | ONEREAD-DONE | 2026-12-21 | replaced 59 sales (last 12 months + Alt's span per grade) with 172 from Alt; pop 41 grades

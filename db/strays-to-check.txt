@@ -2191,3 +2191,5 @@ latios-ex-plasma-freeze-holo-113 | CGC 8.5 | $60 | 2024-05-13 | Alt-reported eBa
 latios-ex-plasma-freeze-holo-113 | PSA 6 | $28 | 2024-04-07 | Alt-reported eBay (auction) | grade median $163 | OPEN
 latios-ex-plasma-freeze-holo-113 | BGS 9 | $77 | 2023-10-02 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $459 | OPEN
 latios-ex-plasma-freeze-holo-113 | PSA 6 | $30 | 2022-07-21 | Alt-reported eBay (best offer) | grade median $163 | OPEN
+mewtwo-legendary-treasures-holo-53 | PSA 6 | $3 | 2024-01-21 | Alt-reported eBay (auction) | grade median $25 | OPEN
+reshiram-legendary-treasures-114 | PSA 5 | $25 | 2023-04-29 | Alt-reported eBay (auction) | grade median $135 | OPEN
