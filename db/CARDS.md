@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 443797 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 443871 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -90345,9 +90345,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-11-01 at $51
 
 ## 2014 Pokémon World Championships Punch Cancelled No. 1 Trainer
-`no-1-trainer-world-championships` · checked 2026-12-20 · https://alt.xyz/itm/77bf6fa6-c3bc-4d58-a6fa-24e20ea04c47/sold
+`no-1-trainer-world-championships` · checked 2026-12-21 · https://alt.xyz/itm/77bf6fa6-c3bc-4d58-a6fa-24e20ea04c47/sold, https://alt.xyz/itm/33f7ccd0-c465-4d1a-94c9-0e787b21ce98/sold
 
-- **CGC 9**: 2 sales, newest 2026-10-29 at $26,400
+- **CGC 10**: 3 sales, newest 2026-09-09 at $68,320
+- **CGC 9.5**: 1 sale, newest 2026-08-09 at $42,700
+- **CGC 9**: 4 sales, newest 2026-10-29 at $26,400
+- **CGC 8.5**: 1 sale, newest 2026-08-03 at $26,840
+- **CGC 6.5**: 1 sale, newest 2026-08-09 at $32,025
+- **CGC Pristine 10**: 1 sale, newest 2026-09-09 at $74,420
 
 ## 2014 Pokémon XY 3 Rising Fist Unlimited Japanese M Lucario Ex #53
 `m-lucario-ex-japanese-3-rising-fist-53` · checked 2026-12-20 · https://alt.xyz/itm/89efebc6-c524-4efe-a02a-d0b280c7b628/sold
@@ -91692,25 +91697,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BBlack Label 10**: 1 sale, newest 2026-11-05 at $1,048
 
 ## 2014 Pokémon XY Promo Steam Siege Three Pack Blister Rayquaza #XY141
-`rayquaza-steam-siege-three-pack-blister-promo-xy141` · checked 2026-12-20 · https://alt.xyz/itm/661b4830-60ff-421c-afe6-7e43b1d10a7e/sold
+`rayquaza-steam-siege-three-pack-blister-promo-xy141` · checked 2026-12-21 · https://alt.xyz/itm/661b4830-60ff-421c-afe6-7e43b1d10a7e/sold, https://alt.xyz/itm/0bc8cd9a-3dff-4aeb-9fdc-00bbd977182f/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-02 at $100,000
-- **PSA 9**: 4 sales, newest 2026-11-11 at $1,913
-- **PSA 8**: 9 sales, newest 2026-12-08 at $499
-- **PSA 7**: 7 sales, newest 2026-12-18 at $189
-- **PSA 6**: 7 sales, newest 2026-12-16 at $72
-- **PSA 5**: 2 sales, newest 2026-12-03 at $90
+- **PSA 10**: 8 sales, newest 2026-12-02 at $100,000
+- **PSA 9**: 16 sales, newest 2026-11-11 at $1,913
+- **PSA 8**: 14 sales, newest 2026-12-08 at $499
+- **PSA 7**: 14 sales, newest 2026-12-18 at $189
+- **PSA 6**: 16 sales, newest 2026-12-16 at $72
+- **PSA 5**: 6 sales, newest 2026-12-20 at $90
 - **PSA 2**: 1 sale, newest 2026-11-11 at $100
-- **PSA 1**: 1 sale, newest 2026-10-12 at $112
+- **PSA 1**: 2 sales, newest 2026-10-12 at $112
 - **CGC 9**: 1 sale, newest 2026-09-30 at $499
 - **CGC 8.5**: 1 sale, newest 2026-12-13 at $98
-- **CGC 8**: 2 sales, newest 2026-12-02 at $183
-- **BGS 9**: 3 sales, newest 2026-11-29 at $162
+- **CGC 8**: 9 sales, newest 2026-12-02 at $183
+- **CGC 7**: 1 sale, newest 2026-03-06 at $30
+- **BGS 9**: 5 sales, newest 2026-11-29 at $162
 - **BGS 8.5**: 3 sales, newest 2026-11-22 at $377
 - **BGS 8**: 1 sale, newest 2026-10-06 at $103
-- **CGC 6**: 1 sale, newest 2026-11-20 at $115
-- **CGC 6.5**: 1 sale, newest 2026-10-08 at $100
-- **CGC 7.5**: 3 sales, newest 2026-11-15 at $150
+- **CGC 4.5**: 2 sales, newest 2025-04-27 at $7
+- **CGC 6**: 2 sales, newest 2026-11-20 at $115
+- **CGC 6.5**: 2 sales, newest 2026-10-08 at $100
+- **CGC 7.5**: 5 sales, newest 2026-11-15 at $150
+- **CGC Authentic**: 2 sales, newest 2026-08-16 at $31
+- **PSA Authentic**: 4 sales, newest 2023-03-12 at $588
 
 ## 2014 Pokémon XY Promo Super Premium Collection Mewtwo Ex #XY125
 `mewtwo-ex-promo-xy125` · checked 2026-12-20 · https://alt.xyz/itm/6ac07db9-8a09-4e8c-9210-adf51884daa3/sold
