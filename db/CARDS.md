@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 435488 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 435561 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -85569,11 +85569,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 1 sale, newest 2026-10-24 at $71
 
 ## 2013 Pokémon Black and White Legendary Treasures Reverse Holo Mewtwo #53
-`mewtwo-legendary-treasures-reverse-holo-53` · checked 2026-12-20 · https://alt.xyz/itm/0837cd0f-96bc-4443-9200-e779d78dfd39/sold
+`mewtwo-legendary-treasures-reverse-holo-53` · checked 2026-12-21 · https://alt.xyz/itm/0837cd0f-96bc-4443-9200-e779d78dfd39/sold, https://alt.xyz/itm/d7a52a94-bf23-4320-ae94-30763e5e9e80/sold
 
-- **PSA 9**: 3 sales, newest 2026-11-12 at $1,110
-- **PSA 8**: 2 sales, newest 2026-12-13 at $138
-- **PSA 7**: 1 sale, newest 2026-11-11 at $120
+- **PSA 10**: 4 sales, newest 2026-01-24 at $1,280
+- **PSA 9**: 14 sales, newest 2026-11-12 at $1,110
+- **PSA 8**: 9 sales, newest 2026-12-13 at $138
+- **PSA 7**: 4 sales, newest 2026-11-11 at $120
+- **PSA 5**: 3 sales, newest 2023-02-13 at $8
+- **CGC 10**: 1 sale, newest 2026-03-11 at $300
+- **CGC 8.5**: 1 sale, newest 2026-05-08 at $25
+- **CGC 8**: 1 sale, newest 2024-12-08 at $10
+- **CGC 7.5**: 1 sale, newest 2025-02-24 at $34
+- **CGC Authentic**: 1 sale, newest 2026-04-06 at $300
 
 ## 2013 Pokémon Black and White Legendary Treasures Reverse Holo Reshiram #28
 `reshiram-legendary-treasures-reverse-holo-28` · checked 2026-12-20 · https://alt.xyz/itm/3a810109-61ca-4b41-8b8c-f2c572d70979/sold
@@ -86510,12 +86517,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-05-24 at $14
 
 ## 2013 Pokémon Black and White Plasma Storm Reverse Holo Infernape #17
-`infernape-plasma-storm-reverse-holo-17` · checked 2026-12-20 · https://alt.xyz/itm/f1f7b090-1c1c-4c5b-8db1-2d9940aeaa63/sold
+`infernape-plasma-storm-reverse-holo-17` · checked 2026-12-21 · https://alt.xyz/itm/f1f7b090-1c1c-4c5b-8db1-2d9940aeaa63/sold, https://alt.xyz/itm/4a97cd49-1160-4747-a12e-eb4c7207afbb/sold
 
-- **PSA 9**: 2 sales, newest 2026-10-15 at $1,358
-- **PSA 8**: 2 sales, newest 2026-10-22 at $700
-- **PSA 7**: 1 sale, newest 2026-11-18 at $150
-- **CGC 8.5**: 1 sale, newest 2026-10-08 at $76
+- **PSA 10**: 1 sale, newest 2024-04-18 at $447
+- **PSA 9**: 9 sales, newest 2026-10-15 at $1,358
+- **PSA 8**: 11 sales, newest 2026-10-22 at $700
+- **PSA 7**: 11 sales, newest 2026-11-18 at $150
+- **PSA 6**: 1 sale, newest 2021-06-28 at $21
+- **CGC 10**: 2 sales, newest 2025-11-09 at $104
+- **CGC 9**: 3 sales, newest 2026-05-05 at $54
+- **CGC 8.5**: 2 sales, newest 2026-10-08 at $76
+- **CGC 8**: 2 sales, newest 2026-08-30 at $25
+- **CGC Authentic**: 3 sales, newest 2026-11-10 at $15
+- **CGC Pristine 10**: 1 sale, newest 2026-11-26 at $2,899
 
 ## 2013 Pokémon Black and White Plasma Storm Reverse Holo Liepard #84
 `liepard-plasma-storm-reverse-holo-84` · checked 2026-12-20 · https://alt.xyz/itm/37c4a4fd-02f4-4835-9592-ed7a662f922e/sold
