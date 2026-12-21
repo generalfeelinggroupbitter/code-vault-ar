@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 426088 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 426131 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -78777,9 +78777,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6**: 1 sale, newest 2026-07-25 at $7
 
 ## 2012 Bw Expansion Pack Dragon Selection 1st Edition Japanese Dratini #001
-`dratini-japanese-expansion-pack-dragon-selection-1st-edition-1` · checked 2026-12-20 · https://alt.xyz/itm/ca1b700b-cd45-4cda-865f-4a6016b7346c/sold
+`dratini-japanese-expansion-pack-dragon-selection-1st-edition-1` · checked 2026-12-21 · https://alt.xyz/itm/ca1b700b-cd45-4cda-865f-4a6016b7346c/sold, https://alt.xyz/itm/485d9be7-cad8-4ded-9674-5e8964f0f001/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-11 at $175
+- **PSA 10**: 14 sales, newest 2026-12-11 at $175
+- **PSA 9**: 6 sales, newest 2026-08-15 at $30
+- **CGC 9**: 2 sales, newest 2026-11-01 at $17
+- **CGC 8.5**: 2 sales, newest 2026-10-16 at $26
+- **CGC 8**: 4 sales, newest 2026-11-01 at $17
+- **CGC 7**: 1 sale, newest 2026-09-06 at $17
+- **CGC 5**: 1 sale, newest 2025-11-14 at $10
+- **CGC 6**: 1 sale, newest 2026-03-22 at $12
+- **CGC Pristine 10**: 2 sales, newest 2026-02-15 at $45
 
 ## 2012 Bw Expansion Pack Dragon Selection 1st Edition Japanese Fraxure #015
 `fraxure-japanese-expansion-pack-dragon-selection-1st-edition-15` · checked 2026-12-20 · https://alt.xyz/itm/01a4962b-9f3f-40b1-99bb-e52c0b58fdf8/sold
@@ -81051,10 +81059,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 8**: 1 sale, newest 2023-12-07 at $29
 
 ## 2012 Pokémon Black and White Dragons Exalted Reverse Holo Houndoom #75
-`houndoom-dragons-exalted-reverse-holo-75` · checked 2026-12-20 · https://alt.xyz/itm/50ca9857-354c-47cc-bba1-d607edfb751b/sold
+`houndoom-dragons-exalted-reverse-holo-75` · checked 2026-12-21 · https://alt.xyz/itm/50ca9857-354c-47cc-bba1-d607edfb751b/sold, https://alt.xyz/itm/e5f9d130-f21d-49da-968a-452c778ada2d/sold
 
-- **PSA 8**: 1 sale, newest 2026-10-11 at $204
+- **PSA 10**: 1 sale, newest 2024-04-30 at $69
+- **PSA 9**: 4 sales, newest 2026-06-06 at $115
+- **PSA 8**: 4 sales, newest 2026-10-11 at $204
+- **PSA 6**: 1 sale, newest 2022-06-25 at $6
+- **PSA 5**: 1 sale, newest 2022-09-05 at $12
+- **CGC 10**: 2 sales, newest 2025-10-18 at $97
 - **CGC 9**: 2 sales, newest 2026-12-11 at $175
+- **CGC 7.5**: 1 sale, newest 2026-02-08 at $6
 
 ## 2012 Pokémon Black and White Expansion Pack Dragon Selection Japanese 1st Edition Dragonair #004
 `dragonair-japanese-expansion-pack-dragon-selection-1st-edition-4` · checked 2026-12-21 · https://alt.xyz/itm/734a20dd-e3e9-4141-8b52-81dd13fba3c6/sold, https://alt.xyz/itm/8125bfe6-af93-449a-9c7e-2518b4369eab/sold
