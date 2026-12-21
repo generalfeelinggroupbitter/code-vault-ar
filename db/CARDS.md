@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 436586 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 436631 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -86514,14 +86514,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-10-06 at $1,650
 
 ## 2013 Pokémon Black and White Plasma Storm Cobalion Ex #133
-`cobalion-ex-plasma-storm-133` · checked 2026-12-20 · https://alt.xyz/itm/ed0f4f88-05c2-4b10-b002-ec86a36ad33e/sold
+`cobalion-ex-plasma-storm-133` · checked 2026-12-21 · https://alt.xyz/itm/ed0f4f88-05c2-4b10-b002-ec86a36ad33e/sold, https://alt.xyz/itm/69ca087a-17df-487c-b539-0c6bafaad507/sold
 
-- **PSA 9**: 4 sales, newest 2026-11-05 at $552
-- **PSA 8**: 9 sales, newest 2026-12-05 at $200
-- **PSA 7**: 4 sales, newest 2026-10-07 at $99
-- **CGC 9**: 1 sale, newest 2026-11-01 at $223
-- **CGC 8.5**: 2 sales, newest 2026-10-10 at $185
+- **PSA 10**: 1 sale, newest 2026-09-20 at $26,400
+- **PSA 9**: 16 sales, newest 2026-11-05 at $552
+- **PSA 8**: 14 sales, newest 2026-12-05 at $200
+- **PSA 7**: 12 sales, newest 2026-10-11 at $171
+- **PSA 6**: 4 sales, newest 2026-05-22 at $60
+- **PSA 1**: 3 sales, newest 2026-07-16 at $95
+- **CGC 9**: 3 sales, newest 2026-11-01 at $223
+- **CGC 8.5**: 4 sales, newest 2026-10-10 at $185
 - **CGC 8**: 1 sale, newest 2026-12-03 at $52
+- **CGC 7**: 1 sale, newest 2026-08-30 at $31
+- **BGS 8.5**: 1 sale, newest 2026-06-29 at $125
+- **CGC 6**: 1 sale, newest 2025-07-11 at $19
+- **CGC 7.5**: 2 sales, newest 2026-10-05 at $79
+- **PSA 8.5**: 1 sale, newest 2025-03-08 at $35
 
 ## 2013 Pokémon Black and White Plasma Storm Holo Zapdos Ex #48
 `zapdos-ex-plasma-storm-holo-48` · checked 2026-12-21 · https://alt.xyz/itm/10373c7d-fc80-45b8-b2ac-cf91c8946150/sold, https://alt.xyz/itm/dad670f2-caa8-4e6c-bcdc-6a4b73da864e/sold, https://alt.xyz/itm/469e1932-c4e4-439d-8823-8e863dec5687/sold
@@ -88113,10 +88121,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 1 sale, newest 2026-10-25 at $276
 
 ## 2013 Pokémon XY Japanese Promos Pikachu/(Pikachu Outbreak! At Yokohama Minatomirai) #069XYP
-`pikachu-pikachu-outbreak-at-yokohama-minatomirai-japanese-promo-69` · checked 2026-12-20 · https://alt.xyz/itm/e4c1a438-c853-4424-aacc-b412aaff7fa1/sold
+`pikachu-pikachu-outbreak-at-yokohama-minatomirai-japanese-promo-69` · checked 2026-12-21 · https://alt.xyz/itm/e4c1a438-c853-4424-aacc-b412aaff7fa1/sold, https://alt.xyz/itm/0c77180b-a5bf-4096-9694-0bf93ed4a81a/sold
 
-- **BGS 8.5**: 1 sale, newest 2026-10-24 at $898
-- **BGS 8**: 1 sale, newest 2026-11-30 at $170
+- **BGS 8.5**: 2 sales, newest 2026-10-24 at $898
+- **BGS 8**: 2 sales, newest 2026-11-30 at $170
 
 ## 2013 Pokémon XY Japanese Promos Pokémon Card Gym Promotional Card Pack 1 February-April 2014 Greninja Ex #021XYP
 `greninja-ex-japanese-promo-21` · checked 2026-12-20 · https://alt.xyz/itm/f78d3e17-e0c7-4a26-a352-4d7a3c1bacfa/sold

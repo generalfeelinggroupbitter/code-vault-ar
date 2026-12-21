@@ -11419,3 +11419,5 @@ virizion-japanese-megalo-cannon-bw9-holo-77 | ONEREAD-DONE | 2026-12-21 | replac
 glaceon-plasma-freeze-cracked-ice-23 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 40 from Alt; pop 10 grades
 venusaur-ex-japanese-collection-1st-edition-61 | ONEREAD-DONE | 2026-12-21 | replaced 9 sales (last 12 months + Alt's span per grade) with 57 from Alt; pop 22 grades
 black-kyurem-ex-legendary-treasures-100 | ONEREAD-DONE | 2026-12-21 | replaced 6 sales (last 12 months + Alt's span per grade) with 61 from Alt; pop 27 grades
+pikachu-pikachu-outbreak-at-yokohama-minatomirai-japanese-promo-69 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 4 from Alt; pop 6 grades
+cobalion-ex-plasma-storm-133 | ONEREAD-DONE | 2026-12-21 | replaced 21 sales (last 12 months + Alt's span per grade) with 64 from Alt; pop 24 grades
