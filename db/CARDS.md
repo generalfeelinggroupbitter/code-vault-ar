@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 458747 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 458999 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -95938,20 +95938,43 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2026-11-01 at $58
 
 ## 2015 Pokémon XY Ancient Origins Cosmos Collection Holo Gyarados #21
-`gyarados-ancient-origins-cosmos-holo-21` · checked 2026-12-20 · https://alt.xyz/itm/531d44ea-2cbc-4686-8b4f-e3e8a2803f6c/sold
+`gyarados-ancient-origins-cosmos-holo-21` · checked 2026-12-22 · https://alt.xyz/itm/531d44ea-2cbc-4686-8b4f-e3e8a2803f6c/sold, https://alt.xyz/itm/35ab3131-9097-4d51-a6ed-c3a1c7afdaab/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-18 at $26,400
-- **PSA 9**: 2 sales, newest 2026-11-19 at $2,040
-- **PSA 8**: 16 sales, newest 2026-12-19 at $580
-- **PSA 7**: 10 sales, newest 2026-12-16 at $425
-- **PSA 6**: 5 sales, newest 2026-10-18 at $180
-- **PSA 5**: 1 sale, newest 2026-12-06 at $86
-- **PSA 4**: 1 sale, newest 2026-10-18 at $126
-- **PSA 3**: 2 sales, newest 2026-10-10 at $100
-- **PSA 1**: 3 sales, newest 2026-12-14 at $180
-- **CGC 10**: 2 sales, newest 2026-12-03 at $2,029
-- **CGC 8**: 4 sales, newest 2026-11-28 at $350
-- **CGC 7**: 1 sale, newest 2026-10-12 at $270
+- **PSA 10**: 15 sales, newest 2026-12-20 at $2,400
+- **PSA 9**: 16 sales, newest 2026-12-20 at $371
+- **PSA 8**: 13 sales, newest 2026-12-15 at $195
+- **PSA 7**: 16 sales, newest 2026-12-20 at $104
+- **PSA 6**: 15 sales, newest 2026-12-15 at $59
+- **PSA 5**: 3 sales, newest 2026-07-29 at $74
+- **PSA 4**: 3 sales, newest 2026-06-27 at $105
+- **PSA 3**: 1 sale, newest 2026-03-15 at $17
+- **PSA 2**: 3 sales, newest 2026-11-12 at $27
+- **PSA 1**: 10 sales, newest 2026-10-13 at $112
+- **CGC 10**: 15 sales, newest 2026-11-07 at $426
+- **CGC 9.5**: 11 sales, newest 2026-12-10 at $222
+- **CGC 9**: 15 sales, newest 2026-12-14 at $125
+- **CGC 8.5**: 16 sales, newest 2026-11-22 at $60
+- **CGC 8**: 16 sales, newest 2026-10-25 at $101
+- **CGC 7**: 5 sales, newest 2026-08-06 at $50
+- **BGS 9.5**: 2 sales, newest 2023-05-29 at $200
+- **BGS 9**: 7 sales, newest 2026-11-24 at $215
+- **BGS 8.5**: 4 sales, newest 2026-10-09 at $207
+- **BGS 8**: 1 sale, newest 2026-05-20 at $135
+- **BGS 5**: 1 sale, newest 2026-11-26 at $250
+- **CGC 4**: 1 sale, newest 2026-03-30 at $51
+- **CGC 5.5**: 1 sale, newest 2026-08-30 at $30
+- **CGC 6**: 3 sales, newest 2026-12-16 at $47
+- **CGC 6.5**: 2 sales, newest 2026-03-07 at $28
+- **CGC 7.5**: 5 sales, newest 2026-09-14 at $49
+- **CGC Authentic**: 1 sale, newest 2025-07-06 at $22
+- **CGC Pristine 10**: 2 sales, newest 2026-12-02 at $4,000
+- **PSA 8.5**: 4 sales, newest 2026-10-19 at $287
+- **PSA Authentic**: 9 sales, newest 2026-10-18 at $228
+- **SGC 3**: 1 sale, newest 2025-08-02 at $13
+- **SGC 8**: 1 sale, newest 2024-04-16 at $13
+- **SGC 8.5**: 1 sale, newest 2026-03-18 at $100
+- **SGC 9**: 3 sales, newest 2023-07-16 at $38
+- **SGC 9.5**: 1 sale, newest 2024-06-18 at $50
 
 ## 2015 Pokémon XY Ancient Origins Cosmos Holo Champions Tin Gyarados #20
 `gyarados-ancient-origins-cosmos-holo-20` · checked 2026-12-20 · https://alt.xyz/itm/10a1d0f0-b734-43db-870f-e18a12e1831d/sold
@@ -96496,15 +96519,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1**: 1 sale, newest 2026-09-29 at $208
 
 ## 2015 Pokémon XY Black Star Promo Holo Mewtwo #XY100
-`mewtwo-star-promo-holo-xy100` · checked 2026-12-20 · https://alt.xyz/itm/194ac544-c980-47ad-890e-33174c2d4645/sold
+`mewtwo-star-promo-holo-xy100` · checked 2026-12-22 · https://alt.xyz/itm/194ac544-c980-47ad-890e-33174c2d4645/sold, https://alt.xyz/itm/a6d6d370-a978-4b2b-b7e1-fc48e1c2abf9/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-03 at $27,000
-- **PSA 9**: 3 sales, newest 2026-11-11 at $1,579
-- **PSA 8**: 5 sales, newest 2026-12-13 at $174
-- **PSA 7**: 4 sales, newest 2026-12-19 at $86
-- **PSA 6**: 2 sales, newest 2026-12-07 at $90
-- **PSA 4**: 1 sale, newest 2026-10-29 at $60
-- **CGC 9**: 1 sale, newest 2026-09-30 at $250
+- **PSA 10**: 6 sales, newest 2026-12-03 at $27,000
+- **PSA 9**: 16 sales, newest 2026-11-11 at $1,579
+- **PSA 8**: 13 sales, newest 2026-12-13 at $174
+- **PSA 7**: 15 sales, newest 2026-12-19 at $86
+- **PSA 6**: 10 sales, newest 2026-12-07 at $90
+- **PSA 5**: 4 sales, newest 2026-12-05 at $34
+- **PSA 4**: 3 sales, newest 2026-10-29 at $60
+- **CGC 9.5**: 1 sale, newest 2026-03-08 at $84
+- **CGC 9**: 3 sales, newest 2026-09-30 at $250
+- **CGC 8.5**: 6 sales, newest 2026-07-05 at $35
+- **CGC 8**: 1 sale, newest 2024-08-22 at $12
+- **CGC 7**: 2 sales, newest 2026-08-23 at $37
+- **CGC 6**: 2 sales, newest 2026-10-30 at $30
+- **CGC 6.5**: 3 sales, newest 2026-09-20 at $22
+- **CGC 7.5**: 7 sales, newest 2026-08-11 at $63
+- **CGC Authentic**: 4 sales, newest 2026-11-01 at $127
 
 ## 2015 Pokémon XY Black Star Promo Latias #XY78
 `latias-star-promo-xy78` · checked 2026-12-22 · https://alt.xyz/itm/7781d06c-0516-4d73-b1cc-15b0002e6d3a/sold, https://alt.xyz/itm/81729a13-cf58-477b-a5f1-fb18771273c8/sold
