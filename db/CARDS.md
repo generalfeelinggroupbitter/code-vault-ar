@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 460292 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 460429 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -96690,18 +96690,33 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 2 sales, newest 2026-10-25 at $315
 
 ## 2015 Pokémon XY Black Star Promo Powers Beyond Tins Rayquaza Ex #XY73
-`rayquaza-ex-star-promo-xy73` · checked 2026-12-20 · https://alt.xyz/itm/7481ae02-8b4e-4765-98ca-724c6ca38886/sold
+`rayquaza-ex-star-promo-xy73` · checked 2026-12-22 · https://alt.xyz/itm/7481ae02-8b4e-4765-98ca-724c6ca38886/sold, https://alt.xyz/itm/ef2c8a5f-de23-4dba-9bc8-61a037ed8887/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-19 at $5,301
-- **PSA 9**: 16 sales, newest 2026-12-18 at $472
-- **PSA 8**: 8 sales, newest 2026-12-14 at $103
-- **PSA 7**: 5 sales, newest 2026-12-01 at $175
-- **PSA 6**: 4 sales, newest 2026-12-06 at $55
-- **CGC 10**: 1 sale, newest 2026-11-08 at $410
-- **CGC 8.5**: 1 sale, newest 2026-12-06 at $81
-- **CGC 7**: 1 sale, newest 2026-11-01 at $312
+- **PSA 10**: 15 sales, newest 2026-12-19 at $5,301
+- **PSA 9**: 11 sales, newest 2026-12-18 at $472
+- **PSA 8**: 15 sales, newest 2026-12-14 at $103
+- **PSA 7**: 15 sales, newest 2026-12-01 at $175
+- **PSA 6**: 15 sales, newest 2026-12-06 at $55
+- **PSA 5**: 10 sales, newest 2026-08-29 at $28
+- **PSA 4**: 1 sale, newest 2025-05-06 at $15
+- **PSA 3**: 4 sales, newest 2026-08-13 at $30
+- **PSA 1**: 5 sales, newest 2026-07-14 at $113
+- **CGC 10**: 2 sales, newest 2026-11-08 at $410
+- **CGC 9**: 16 sales, newest 2026-09-10 at $500
+- **CGC 8.5**: 8 sales, newest 2026-12-06 at $81
+- **CGC 8**: 7 sales, newest 2026-09-20 at $70
+- **CGC 7**: 3 sales, newest 2026-11-22 at $34
+- **BGS 9**: 1 sale, newest 2026-01-22 at $70
+- **BGS 8.5**: 1 sale, newest 2023-05-15 at $28
 - **BGS 7.5**: 1 sale, newest 2026-10-15 at $115
+- **CGC 3**: 1 sale, newest 2026-08-30 at $13
+- **CGC 4**: 1 sale, newest 2025-08-18 at $10
+- **CGC 4.5**: 1 sale, newest 2024-09-04 at $3
+- **CGC 5**: 2 sales, newest 2026-07-19 at $14
 - **CGC 5.5**: 1 sale, newest 2026-11-18 at $53
+- **CGC 6.5**: 1 sale, newest 2026-07-21 at $21
+- **CGC 7.5**: 3 sales, newest 2026-07-25 at $85
+- **CGC Authentic**: 5 sales, newest 2026-11-08 at $36
 
 ## 2015 Pokémon XY Black Star Promo Premium Collection Absol Ex #XY62
 `absol-ex-star-promo-xy62` · checked 2026-12-20 · https://alt.xyz/itm/c74056d3-63e4-4d44-9170-e28109983850/sold
@@ -96981,11 +96996,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 4 sales, newest 2026-12-18 at $89
 
 ## 2015 Pokémon XY Breakthrough Cosmos Zoroark #91
-`zoroark-breakthrough-cosmos-91` · checked 2026-12-20 · https://alt.xyz/itm/1311739d-b8ef-42dc-8800-a896837aa4f6/sold
+`zoroark-breakthrough-cosmos-91` · checked 2026-12-22 · https://alt.xyz/itm/1311739d-b8ef-42dc-8800-a896837aa4f6/sold, https://alt.xyz/itm/31870b38-67b6-4bae-8aaa-333b65801cfb/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-02 at $15,000
-- **PSA 9**: 10 sales, newest 2026-11-01 at $365
-- **PSA 8**: 1 sale, newest 2026-09-27 at $51
+- **PSA 10**: 3 sales, newest 2023-01-31 at $34
+- **PSA 9**: 12 sales, newest 2026-10-26 at $104
+- **PSA 8**: 5 sales, newest 2026-11-29 at $35
+- **PSA 7**: 3 sales, newest 2026-05-13 at $15
+- **PSA 6**: 2 sales, newest 2026-06-18 at $21
+- **CGC 9.5**: 3 sales, newest 2026-10-05 at $35
+- **CGC 9**: 7 sales, newest 2026-10-12 at $29
+- **CGC 8.5**: 6 sales, newest 2026-09-13 at $8
+- **CGC 8**: 2 sales, newest 2026-12-13 at $20
+- **CGC 6.5**: 1 sale, newest 2026-05-31 at $8
+- **CGC Authentic**: 4 sales, newest 2026-04-21 at $5
 
 ## 2015 Pokémon XY Breakthrough Cosmos-Sun & Moon Guardians Rising Blister Raikou #55
 `raikou-breakthrough-cosmos-55` · checked 2026-12-20 · https://alt.xyz/itm/66a81094-0bf3-4891-8250-90d5b14e2aed/sold

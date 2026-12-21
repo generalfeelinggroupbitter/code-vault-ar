@@ -12025,3 +12025,5 @@ m-latios-ex-roaring-skies-102 | ONEREAD-DONE | 2026-12-22 | replaced 53 sales (l
 pikachu-ex-star-promo-xy84 | ONEREAD-DONE | 2026-12-22 | replaced 50 sales (last 12 months + Alt's span per grade) with 110 from Alt; pop 22 grades
 mewtwo-ex-breakthrough-163 | ONEREAD-DONE | 2026-12-22 | replaced 95 sales (last 12 months + Alt's span per grade) with 243 from Alt; pop 45 grades
 dragonite-roaring-skies-holo-52 | ONEREAD-DONE | 2026-12-22 | replaced 46 sales (last 12 months + Alt's span per grade) with 120 from Alt; pop 32 grades
+zoroark-breakthrough-cosmos-91 | ONEREAD-DONE | 2026-12-22 | replaced 12 sales (last 12 months + Alt's span per grade) with 48 from Alt; pop 18 grades
+rayquaza-ex-star-promo-xy73 | ONEREAD-DONE | 2026-12-22 | replaced 44 sales (last 12 months + Alt's span per grade) with 145 from Alt; pop 35 grades
