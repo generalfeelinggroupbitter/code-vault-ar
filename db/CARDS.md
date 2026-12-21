@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 450134 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 450149 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -89807,9 +89807,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-11-14 at $81
 
 ## 2014 Pokémon Japanese XY Gaia Volcano Aggron Ex #75
-`aggron-ex-japanese-gaia-volcano-75` · checked 2026-12-20 · https://alt.xyz/itm/7164ef48-1822-4c40-a215-339f93dbbd12/sold
+`aggron-ex-japanese-gaia-volcano-75` · checked 2026-12-21 · https://alt.xyz/itm/7164ef48-1822-4c40-a215-339f93dbbd12/sold, https://alt.xyz/itm/369bbc79-d3b4-4de7-a237-114ebb9f7406/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-16 at $1,300
+- **PSA 10**: 8 sales, newest 2026-12-16 at $1,300
+- **PSA 9**: 7 sales, newest 2026-09-15 at $148
+- **CGC 9**: 2 sales, newest 2026-09-14 at $100
 
 ## 2014 Pokémon Japanese XY Gaia Volcano Camerupt Ex #72
 `camerupt-ex-japanese-gaia-volcano-72` · checked 2026-12-20 · https://alt.xyz/itm/24554ed5-6118-4385-a12c-2e878066f29d/sold

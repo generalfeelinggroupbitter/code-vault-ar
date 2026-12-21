@@ -11748,3 +11748,4 @@ kyogre-ex-japanese-tidal-storm-1st-edition-72 | ONEREAD-DONE | 2026-12-21 | repl
 hoopa-star-promo-xy71 | ONEREAD-DONE | 2026-12-21 | replaced 5 sales (last 12 months + Alt's span per grade) with 64 from Alt; pop 28 grades
 m-charizard-ex-japanese-wild-blaze-1st-edition-55 | ONEREAD-DONE | 2026-12-21 | replaced 35 sales (last 12 months + Alt's span per grade) with 134 from Alt; pop 28 grades
 sableye-star-promo-xy92 | ONEREAD-DONE | 2026-12-21 | replaced 13 sales (last 12 months + Alt's span per grade) with 59 from Alt; pop 21 grades
+aggron-ex-japanese-gaia-volcano-75 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 17 from Alt; pop 5 grades
