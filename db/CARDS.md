@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 448518 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 448616 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -89570,13 +89570,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 2 sales, newest 2026-11-27 at $75
 
 ## 2014 Mcdonald's Collection 2014 English Confetti Holo Mahou Art Pikachu #5
-`pikachu-mcdonalds-collection-2014-holo-5` · checked 2026-12-20 · https://alt.xyz/itm/248002f4-f501-4657-93b2-e71048405530/sold
+`pikachu-mcdonalds-collection-2014-holo-5` · checked 2026-12-21 · https://alt.xyz/itm/248002f4-f501-4657-93b2-e71048405530/sold, https://alt.xyz/itm/e8b26206-495a-4b1d-b3b5-f251ca4f8102/sold
 
-- **PSA 9**: 1 sale, newest 2026-12-06 at $2,500
-- **PSA 8**: 2 sales, newest 2026-11-22 at $302
-- **PSA 6**: 1 sale, newest 2026-10-14 at $250
-- **PSA 3**: 1 sale, newest 2026-11-28 at $100
-- **PSA 1**: 1 sale, newest 2026-11-28 at $130
+- **PSA 9**: 6 sales, newest 2026-12-06 at $2,500
+- **PSA 8**: 11 sales, newest 2026-11-22 at $302
+- **PSA 7**: 3 sales, newest 2026-08-23 at $174
+- **PSA 6**: 2 sales, newest 2026-10-14 at $250
+- **PSA 5**: 6 sales, newest 2026-10-25 at $41
+- **PSA 4**: 3 sales, newest 2026-03-16 at $10
+- **PSA 3**: 3 sales, newest 2026-11-28 at $100
+- **PSA 1**: 2 sales, newest 2026-11-28 at $130
+- **CGC 8.5**: 1 sale, newest 2026-11-11 at $300
+- **CGC 6.5**: 1 sale, newest 2026-05-24 at $13
+- **CGC Authentic**: 3 sales, newest 2026-11-11 at $350
+- **Factory Sealed**: 3 sales, newest 2026-12-14 at $46
+- **PSA Authentic**: 1 sale, newest 2026-04-05 at $255
 
 ## 2014 Metal Pokémon Card Game XY Hyper Chain Deck Japanese Dialga Ex #004
 `dialga-ex-japanese-metal-4` · checked 2026-12-20 · https://alt.xyz/itm/d847ec14-71cb-4151-8bb0-5b3161cb0d6a/sold
@@ -90292,16 +90300,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-10-10 at $106
 
 ## 2014 Pokémon Wild Blaze Japanese 1st Edition Charizard Ex #081
-`charizard-ex-japanese-wild-blaze-1st-edition-81` · checked 2026-12-20 · https://alt.xyz/itm/ae5e8f9d-2d2b-4da4-bb59-6f8f67c11dfe/sold
+`charizard-ex-japanese-wild-blaze-1st-edition-81` · checked 2026-12-21 · https://alt.xyz/itm/ae5e8f9d-2d2b-4da4-bb59-6f8f67c11dfe/sold, https://alt.xyz/itm/47d66503-5d87-4ec3-a9c7-8b25d1ae3055/sold
 
-- **PSA 10**: 13 sales, newest 2026-12-03 at $1,711
-- **PSA 9**: 9 sales, newest 2026-12-16 at $642
-- **PSA 8**: 2 sales, newest 2026-11-29 at $187
-- **PSA 7**: 1 sale, newest 2026-12-04 at $314
-- **PSA 3**: 1 sale, newest 2026-09-28 at $111
-- **PSA 1**: 1 sale, newest 2026-12-12 at $138
-- **CGC 10**: 1 sale, newest 2026-10-23 at $2,599
-- **CGC 8.5**: 1 sale, newest 2026-10-22 at $399
+- **PSA 10**: 16 sales, newest 2026-12-03 at $1,999
+- **PSA 9**: 16 sales, newest 2026-12-16 at $642
+- **PSA 8**: 14 sales, newest 2026-11-29 at $187
+- **PSA 7**: 9 sales, newest 2026-12-04 at $314
+- **PSA 6**: 1 sale, newest 2021-08-29 at $71
+- **PSA 5**: 2 sales, newest 2026-05-24 at $108
+- **PSA 4**: 3 sales, newest 2025-10-04 at $179
+- **PSA 3**: 2 sales, newest 2026-09-28 at $111
+- **PSA 1**: 6 sales, newest 2026-12-12 at $138
+- **CGC 10**: 4 sales, newest 2026-10-23 at $2,599
+- **CGC 9.5**: 2 sales, newest 2025-12-10 at $670
+- **CGC 9**: 3 sales, newest 2025-11-11 at $175
+- **CGC 8.5**: 2 sales, newest 2026-10-22 at $399
+- **CGC 8**: 1 sale, newest 2025-04-06 at $155
+- **CGC 7**: 1 sale, newest 2026-03-04 at $158
+- **BGS 9.5**: 2 sales, newest 2022-11-20 at $829
+- **BGS 8.5**: 1 sale, newest 2021-12-07 at $87
+- **BGS 8**: 1 sale, newest 2021-12-07 at $81
+- **CGC 2**: 1 sale, newest 2026-07-19 at $179
+- **CGC Authentic**: 1 sale, newest 2026-07-12 at $110
 
 ## 2014 Pokémon Wild Blaze Japanese 1st Edition M Charizard Ex #055
 `m-charizard-ex-japanese-wild-blaze-1st-edition-55` · checked 2026-12-20 · https://alt.xyz/itm/e7a96d0c-acd7-491c-b164-f671adb6758d/sold
