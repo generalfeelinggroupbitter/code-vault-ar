@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 426291 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 426317 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -81737,9 +81737,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 10**: 1 sale, newest 2025-10-28 at $325
 
 ## 2012 Pokémon Black and White Promo Japanese Original Keldeo Card Get! Campaign Keldeo #162BWP
-`keldeo-japanese-promo-162` · checked 2026-12-20 · https://alt.xyz/itm/2b47f837-6d14-4091-ab82-7aa727b6dc13/sold
+`keldeo-japanese-promo-162` · checked 2026-12-21 · https://alt.xyz/itm/2b47f837-6d14-4091-ab82-7aa727b6dc13/sold, https://alt.xyz/itm/996b11b2-c05b-4571-9680-67992f917c5c/sold
 
-- **PSA 10**: 4 sales, newest 2026-10-08 at $200
+- **PSA 10**: 16 sales, newest 2026-10-08 at $200
+- **PSA 9**: 7 sales, newest 2026-07-30 at $12
+- **PSA 8**: 3 sales, newest 2026-10-06 at $17
+- **PSA 5**: 1 sale, newest 2021-07-28 at $20
+- **CGC 10**: 1 sale, newest 2026-09-13 at $18
+- **CGC 7.5**: 1 sale, newest 2026-02-08 at $6
 
 ## 2012 Pokémon Black and White Promo Japanese Pokémon Center #190
 `pokemon-center-japanese-promo-190` · checked 2026-12-21 · https://alt.xyz/itm/7adb3791-f3db-4293-9811-128c68750506/sold, https://alt.xyz/itm/c62cde31-fab8-4fcc-9f97-348fc9acc4e8/sold
@@ -82403,9 +82408,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 6 sales, newest 2026-09-21 at $250
 
 ## 2012 Pokémon Dragon Blade 1st Edition Japanese Hoppip #1
-`hoppip-japanese-dragon-blade-1st-edition-1` · checked 2026-12-20 · https://alt.xyz/itm/34ea5da8-4098-4d63-89a3-6440fdca7cc1/sold
+`hoppip-japanese-dragon-blade-1st-edition-1` · checked 2026-12-21 · https://alt.xyz/itm/34ea5da8-4098-4d63-89a3-6440fdca7cc1/sold, https://alt.xyz/itm/c9b8e1a8-414e-4382-ae75-a9417cb204c9/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-14 at $150
+- **PSA 10**: 2 sales, newest 2026-10-14 at $200
+- **CGC 10**: 1 sale, newest 2026-10-18 at $18
 
 ## 2012 Pokémon Dragon Blade 1st Edition Japanese Krookodile #55
 `krookodile-japanese-dragon-blade-1st-edition-55` · checked 2026-12-21 · https://alt.xyz/itm/f863c10c-90e9-462c-96a9-d0d03f31f439/sold, https://alt.xyz/itm/6dedee67-f31d-4ac4-8133-a792cd028c42/sold
