@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 454796 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 454847 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -90326,9 +90326,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2025-07-27 at $174
 
 ## 2014 Pokémon Rising Fist 1st Edition Japanese Magmar #10
-`magmar-japanese-rising-fist-1st-edition-10` · checked 2026-12-20 · https://alt.xyz/itm/b2358da9-82ca-46be-80e1-3bb0e47700f7/sold
+`magmar-japanese-rising-fist-1st-edition-10` · checked 2026-12-22 · https://alt.xyz/itm/b2358da9-82ca-46be-80e1-3bb0e47700f7/sold, https://alt.xyz/itm/5cded6d4-3310-4697-a08f-0c9b7ba20dc9/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-19 at $203
+- **PSA 10**: 13 sales, newest 2026-10-19 at $203
+- **PSA 9**: 11 sales, newest 2026-12-08 at $14
+- **PSA 8**: 5 sales, newest 2026-10-29 at $25
+- **PSA 7**: 1 sale, newest 2026-07-21 at $8
+- **CGC 10**: 3 sales, newest 2026-08-16 at $12
+- **CGC Pristine 10**: 1 sale, newest 2024-12-02 at $16
 
 ## 2014 Pokémon Rising Fist 1st Edition Japanese Poliwag #15
 `poliwag-japanese-rising-fist-1st-edition-15` · checked 2026-12-20 · https://alt.xyz/itm/f31fc6cc-9dcf-49da-a9af-e207933a3389/sold
@@ -91030,10 +91035,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-09-29 at $65
 
 ## 2014 Pokémon XY Black Star Promo Holo Krookodile Ex #XY25
-`krookodile-ex-star-promo-holo-xy25` · checked 2026-12-20 · https://alt.xyz/itm/ecbe6ed9-475e-4d6d-a590-da34cb281b8d/sold
+`krookodile-ex-star-promo-holo-xy25` · checked 2026-12-22 · https://alt.xyz/itm/ecbe6ed9-475e-4d6d-a590-da34cb281b8d/sold, https://alt.xyz/itm/1c5b36ae-04bd-48a0-ba70-78738b04a5da/sold
 
+- **PSA 10**: 2 sales, newest 2026-07-12 at $300
+- **PSA 9**: 2 sales, newest 2025-09-07 at $33
+- **PSA 8**: 1 sale, newest 2023-03-15 at $14
+- **PSA 7**: 3 sales, newest 2026-05-13 at $25
+- **PSA 6**: 2 sales, newest 2026-04-12 at $8
+- **PSA 5**: 3 sales, newest 2026-05-10 at $30
+- **PSA 4**: 1 sale, newest 2025-05-28 at $16
+- **PSA 2**: 1 sale, newest 2025-12-16 at $9
 - **PSA 1**: 1 sale, newest 2026-11-22 at $65
 - **CGC 10**: 1 sale, newest 2026-11-01 at $204
+- **CGC 8.5**: 1 sale, newest 2026-04-05 at $8
+- **CGC 8**: 2 sales, newest 2026-10-12 at $25
+- **CGC 5**: 2 sales, newest 2026-07-26 at $20
 
 ## 2014 Pokémon XY Black Star Promo Holo Salamence #XY59
 `salamence-star-promo-holo-xy59` · checked 2026-12-21 · https://alt.xyz/itm/f991f9b3-5763-4074-b5da-c2f3ab6debeb/sold, https://alt.xyz/itm/6bc36d2d-839d-48c0-9da5-db9db2e4b767/sold
