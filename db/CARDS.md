@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 427394 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 427398 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -79131,10 +79131,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-09-27 at $1,830
 
 ## 2012 Pokémon Black & White Boundaries Crossed Bcr-Cosmos Emboar-Holo #26
-`emboar-holo-boundaries-crossed-cosmos-holo-26` · checked 2026-12-20 · https://alt.xyz/itm/7a6c9f56-c29a-421d-b765-c7d7b9abde90/sold
+`emboar-holo-boundaries-crossed-cosmos-holo-26` · checked 2026-12-21 · https://alt.xyz/itm/7a6c9f56-c29a-421d-b765-c7d7b9abde90/sold, https://alt.xyz/itm/04baa9b2-8b87-4dec-8460-1e6a6a8bdb83/sold
 
-- **PSA 8**: 1 sale, newest 2026-10-25 at $80
+- **PSA 8**: 2 sales, newest 2026-10-25 at $80
 - **PSA 7**: 1 sale, newest 2026-10-06 at $55
+- **PSA 6**: 1 sale, newest 2022-11-18 at $11
 
 ## 2012 Pokémon Black & White Boundaries Crossed Cracked Ice Black Kyurem #100
 `black-kyurem-boundaries-crossed-cracked-ice-100` · checked 2026-12-21 · https://alt.xyz/itm/f9737c20-b7c8-4f57-b27b-56751f5a1cf5/sold, https://alt.xyz/itm/8cec9aab-07e7-42dc-953c-02cfd4e7e6fb/sold
@@ -82768,9 +82769,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 7**: 1 sale, newest 2023-11-11 at $31
 
 ## 2012 Pokémon Everyone's Exciting Battle Collection Japanese Aron #036
-`aron-japanese-everyones-exciting-battle-collection-36` · checked 2026-12-20 · https://alt.xyz/itm/8ea9ce9e-a3dd-44c4-b1fd-2e56784947a9/sold
+`aron-japanese-everyones-exciting-battle-collection-36` · checked 2026-12-21 · https://alt.xyz/itm/8ea9ce9e-a3dd-44c4-b1fd-2e56784947a9/sold, https://alt.xyz/itm/f225e5ae-be80-4903-ab0e-ddd08fa57b3e/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-27 at $86
+- **PSA 10**: 3 sales, newest 2026-10-27 at $86
+- **PSA 7**: 1 sale, newest 2026-10-12 at $26
 
 ## 2012 Pokémon Everyone's Exciting Battle Collection Japanese Keldeo #015
 `keldeo-japanese-everyones-exciting-battle-collection-15` · checked 2026-12-21 · https://alt.xyz/itm/e6064eb6-1ae0-45a8-a63a-c98cb73cda6c/sold, https://alt.xyz/itm/1ead62a3-b14c-47a5-b28e-346167ceb700/sold

@@ -11244,3 +11244,5 @@ hydreigon-japanese-half-deck-9 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (l
 flareon-japanese-thunder-knuckle-1st-edition-7 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 12 from Alt; pop 14 grades
 electrode-japanese-thunder-knuckle-1st-edition-18 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 47 from Alt; pop 14 grades
 shaymin-ex-next-destinies-holo-5 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 29 from Alt; pop 18 grades
+aron-japanese-everyones-exciting-battle-collection-36 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 4 from Alt; pop 3 grades
+emboar-holo-boundaries-crossed-cosmos-holo-26 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 4 from Alt; pop 6 grades
