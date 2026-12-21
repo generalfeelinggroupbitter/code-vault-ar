@@ -11499,3 +11499,5 @@ zekrom-plasma-freeze-reverse-holo-39 | ONEREAD-DONE | 2026-12-21 | replaced 2 sa
 jirachi-ex-japanese-megalo-cannon-1st-edition-51 | ONEREAD-DONE | 2026-12-21 | replaced 4 sales (last 12 months + Alt's span per grade) with 34 from Alt; pop 13 grades
 gardevoir-japanese-shiny-collection-10 | ONEREAD-DONE | 2026-12-21 | replaced 21 sales (last 12 months + Alt's span per grade) with 69 from Alt; pop 17 grades
 riolu-plasma-storm-reverse-holo-76 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 2 from Alt; pop 3 grades
+yveltal-japanese-promo-52 | ONEREAD-DONE | 2026-12-21 | replaced 8 sales (last 12 months + Alt's span per grade) with 35 from Alt; pop 14 grades
+pikachu-japanese-collection-1st-edition-22 | ONEREAD-DONE | 2026-12-21 | replaced 15 sales (last 12 months + Alt's span per grade) with 75 from Alt; pop 21 grades

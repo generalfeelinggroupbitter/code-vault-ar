@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 439196 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 439283 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -87511,10 +87511,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-07-04 at $950
 
 ## 2013 Pokémon Collection X Japanese 1st Edition Pikachu #22
-`pikachu-japanese-collection-1st-edition-22` · checked 2026-12-20 · https://alt.xyz/itm/4a5b73d3-91eb-4a81-837e-66e03c0cd170/sold
+`pikachu-japanese-collection-1st-edition-22` · checked 2026-12-21 · https://alt.xyz/itm/4a5b73d3-91eb-4a81-837e-66e03c0cd170/sold, https://alt.xyz/itm/6e72377d-5b03-49bd-ac2f-e64898c8893f/sold
 
-- **PSA 10**: 14 sales, newest 2026-12-13 at $127
-- **PSA 8**: 1 sale, newest 2026-09-27 at $57
+- **PSA 10**: 16 sales, newest 2026-12-13 at $270
+- **PSA 9**: 9 sales, newest 2026-11-08 at $48
+- **PSA 8**: 3 sales, newest 2026-12-16 at $27
+- **PSA 7**: 1 sale, newest 2026-08-13 at $24
+- **PSA 6**: 3 sales, newest 2026-10-28 at $16
+- **CGC 10**: 13 sales, newest 2026-12-17 at $21
+- **CGC 9.5**: 3 sales, newest 2026-07-28 at $35
+- **CGC 9**: 4 sales, newest 2026-08-09 at $60
+- **CGC 8.5**: 2 sales, newest 2026-05-15 at $18
+- **CGC 8**: 2 sales, newest 2026-02-19 at $11
+- **BGS 9.5**: 3 sales, newest 2024-09-22 at $18
+- **CGC 4.5**: 1 sale, newest 2025-05-22 at $12
+- **CGC Pristine 10**: 15 sales, newest 2026-12-16 at $83
 
 ## 2013 Pokémon Collection Y First Edition Japanese Emolga Ex #23
 `emolga-ex-japanese-collection-first-23` · checked 2026-12-20 · https://alt.xyz/itm/3cf59f92-4aea-465b-9939-0c99c1ecb6a4/sold
@@ -88623,10 +88634,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-10-01 at $59
 
 ## 2013 Pokémon XY Japanese Promos Yveltal #052XYP
-`yveltal-japanese-promo-52` · checked 2026-12-20 · https://alt.xyz/itm/019cd424-34cc-4a20-8c7b-071aa470d896/sold
+`yveltal-japanese-promo-52` · checked 2026-12-21 · https://alt.xyz/itm/019cd424-34cc-4a20-8c7b-071aa470d896/sold, https://alt.xyz/itm/4075eaa2-abe2-42c3-b9e3-606933c32f9b/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-12 at $186
-- **PSA 9**: 2 sales, newest 2026-11-10 at $140
+- **PSA 10**: 16 sales, newest 2026-12-12 at $186
+- **PSA 9**: 8 sales, newest 2026-11-10 at $140
+- **PSA 8**: 3 sales, newest 2026-04-20 at $30
+- **PSA 7**: 1 sale, newest 2024-06-09 at $14
+- **PSA 6**: 1 sale, newest 2026-04-11 at $13
+- **PSA 5**: 1 sale, newest 2026-05-23 at $21
+- **PSA 4**: 2 sales, newest 2025-07-14 at $10
+- **BGS 9.5**: 1 sale, newest 2023-10-22 at $49
+- **Factory Sealed**: 1 sale, newest 2026-12-16 at $36
+- **PSA Authentic**: 1 sale, newest 2025-08-01 at $500
 
 ## 2013 Pokémon XY Japanese Special Pack Promo Diancie #092XYP
 `diancie-japanese-promo-92` · checked 2026-12-20 · https://alt.xyz/itm/e45e36e0-a34f-40ad-8809-c9ea0e8cfa93/sold
