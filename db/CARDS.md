@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 436904 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 436971 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -87634,10 +87634,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-10-28 at $66
 
 ## 2013 Pokémon Hanafuda Kanto Japanese September Pikachu/Zapdos
-`pikachu-zapdos-japanese-hanafuda-kanto` · checked 2026-12-20 · https://alt.xyz/itm/4214ea79-56c6-4e89-83ef-54aac61bc798/sold
+`pikachu-zapdos-japanese-hanafuda-kanto` · checked 2026-12-21 · https://alt.xyz/itm/4214ea79-56c6-4e89-83ef-54aac61bc798/sold, https://alt.xyz/itm/01dd90b0-3c42-4236-a9be-387497e9569e/sold
 
-- **PSA 10**: 12 sales, newest 2026-12-12 at $443
-- **PSA 9**: 3 sales, newest 2026-12-01 at $200
+- **PSA 10**: 16 sales, newest 2026-12-12 at $443
+- **PSA 9**: 15 sales, newest 2026-12-01 at $200
+- **PSA 8**: 2 sales, newest 2026-01-11 at $79
+- **PSA 7**: 2 sales, newest 2025-07-12 at $76
+- **CGC 10**: 7 sales, newest 2026-06-02 at $450
+- **CGC Pristine 10**: 8 sales, newest 2026-08-15 at $175
 
 ## 2013 Pokémon Hanafuda Kanto July Arcanine/Primeape
 `arcanine-primeape-hanafuda-kanto` · checked 2026-12-20 · https://alt.xyz/itm/22582c69-c73b-4d82-b3f4-25f0c57f78f0/sold
@@ -87997,10 +88001,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 7**: 1 sale, newest 2024-05-19 at $48
 
 ## 2013 Pokémon Megalo Cannon Japanese 1st Edition Holo Virizion #84
-`virizion-japanese-megalo-cannon-1st-edition-holo-84` · checked 2026-12-20 · https://alt.xyz/itm/b9029bf2-b08b-47eb-bdb4-3dfa13c1988e/sold
+`virizion-japanese-megalo-cannon-1st-edition-holo-84` · checked 2026-12-21 · https://alt.xyz/itm/b9029bf2-b08b-47eb-bdb4-3dfa13c1988e/sold, https://alt.xyz/itm/c22aca26-e16c-4db1-ba60-d431b332b4c2/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-12 at $713
-- **PSA 8**: 1 sale, newest 2026-10-28 at $225
+- **PSA 10**: 16 sales, newest 2026-12-12 at $713
+- **PSA 9**: 6 sales, newest 2026-09-04 at $275
+- **PSA 8**: 7 sales, newest 2026-10-28 at $225
+- **CGC 8.5**: 1 sale, newest 2026-07-08 at $150
+- **CGC 8**: 2 sales, newest 2026-09-19 at $73
+- **CGC Pristine 10**: 2 sales, newest 2026-12-10 at $1,380
 
 ## 2013 Pokémon Megalo Cannon Japanese 1st Edition Lapras #13
 `lapras-japanese-megalo-cannon-1st-edition-13` · checked 2026-12-20 · https://alt.xyz/itm/302fe0c3-72f1-4270-9d27-c333904ea71d/sold

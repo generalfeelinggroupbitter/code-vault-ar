@@ -11429,3 +11429,5 @@ xerneas-ex-japanese-collection-xy1-blue-63 | ONEREAD-DONE | 2026-12-21 | replace
 blastoise-ex-japanese-collection-61 | MACHINE-FAIL | 2026-12-21 | no exact match in Alt search; Alt showed: 2013 Collection Y - Xy1 (Red) Japanese 1st Edition Blastoise Ex #61
 black-kyurem-japanese-promo-holo-216 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 32 from Alt; pop 10 grades
 eevee-japanese-shiny-collection-1st-edition-holo-14 | ONEREAD-DONE | 2026-12-21 | replaced 28 sales (last 12 months + Alt's span per grade) with 104 from Alt; pop 25 grades
+pikachu-zapdos-japanese-hanafuda-kanto | ONEREAD-DONE | 2026-12-21 | replaced 15 sales (last 12 months + Alt's span per grade) with 50 from Alt; pop 8 grades
+virizion-japanese-megalo-cannon-1st-edition-holo-84 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 34 from Alt; pop 17 grades
