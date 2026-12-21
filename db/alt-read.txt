@@ -11176,3 +11176,5 @@ flygon-holo-korean-freeze-bolt-holo-44 | ONEREAD-DONE | 2026-12-21 | replaced 2 
 dratini-japanese-expansion-pack-dragon-selection-1st-edition-2 | ONEREAD-DONE | 2026-12-21 | replaced 5 sales (last 12 months + Alt's span per grade) with 40 from Alt; pop 15 grades
 bagon-dragon-vault-staff-holo-6 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 19 from Alt; pop 6 grades
 sceptile-japanese-spiral-force-1st-edition-5 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 34 from Alt; pop 5 grades
+altaria-japanese-promo-148 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 20 from Alt; pop 5 grades
+celebi-ex-japanese-cold-flare-4 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 4 grades

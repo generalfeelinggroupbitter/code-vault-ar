@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 425829 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 425860 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -82711,9 +82711,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 5 sales, newest 2026-12-03 at $405
 
 ## 2012 Pokémon Japanese Black & White Cold Flare Celebi Ex #4
-`celebi-ex-japanese-cold-flare-4` · checked 2026-12-20 · https://alt.xyz/itm/6e56a771-3b82-445e-a171-e958a270f6c8/sold
+`celebi-ex-japanese-cold-flare-4` · checked 2026-12-21 · https://alt.xyz/itm/6e56a771-3b82-445e-a171-e958a270f6c8/sold, https://alt.xyz/itm/12c34dde-70ad-4faa-80a0-1075aff1e549/sold
 
-- **PSA 10**: 1 sale, newest 2026-09-29 at $255
+- **PSA 10**: 11 sales, newest 2026-09-29 at $255
+- **PSA 9**: 4 sales, newest 2026-12-06 at $38
 - **PSA 8**: 1 sale, newest 2026-11-10 at $69
 
 ## 2012 Pokémon Japanese Black & White Cold Flare Keldeo Ex #61
@@ -82896,10 +82897,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-11-05 at $40
 
 ## 2012 Pokémon Japanese Black & White Promo Battle Carnival/Spring Tournament Altaria #148
-`altaria-japanese-promo-148` · checked 2026-12-20 · https://alt.xyz/itm/01957428-4c7b-401a-bb40-e0fd6b2d6267/sold
+`altaria-japanese-promo-148` · checked 2026-12-21 · https://alt.xyz/itm/01957428-4c7b-401a-bb40-e0fd6b2d6267/sold, https://alt.xyz/itm/019bc5a7-3078-40d6-951d-60692222acfa/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-14 at $250
-- **PSA 9**: 1 sale, newest 2026-10-03 at $60
+- **PSA 10**: 14 sales, newest 2026-11-14 at $250
+- **PSA 9**: 6 sales, newest 2026-10-03 at $60
 
 ## 2012 Pokémon Japanese Black & White Promo Corocoro Ichiban! Snorlax #207
 `snorlax-japanese-promo-207` · checked 2026-12-21 · https://alt.xyz/itm/16cac455-f768-4f1f-af15-29c056549535/sold, https://alt.xyz/itm/0983fe57-1ab8-4e2e-bd39-bf99fc204890/sold
