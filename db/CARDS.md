@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 433318 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 433365 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -86054,10 +86054,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 7**: 1 sale, newest 2026-08-24 at $140
 
 ## 2013 Pokémon Black and White Plasma Freeze Latios Ex #86
-`latios-ex-plasma-freeze-86` · checked 2026-12-20 · https://alt.xyz/itm/92e86e44-b4c9-4205-bd8c-d17f85c85b40/sold
+`latios-ex-plasma-freeze-86` · checked 2026-12-21 · https://alt.xyz/itm/92e86e44-b4c9-4205-bd8c-d17f85c85b40/sold, https://alt.xyz/itm/4c84b0f6-4fdb-44bc-8bd8-6cc3b3292056/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-09 at $4,000
-- **PSA 9**: 3 sales, newest 2026-10-06 at $450
+- **PSA 10**: 8 sales, newest 2026-11-09 at $4,000
+- **PSA 9**: 16 sales, newest 2026-10-06 at $450
+- **PSA 8**: 14 sales, newest 2026-08-02 at $69
+- **PSA 7**: 5 sales, newest 2026-05-10 at $30
+- **PSA 6**: 2 sales, newest 2025-09-29 at $15
+- **PSA 1**: 1 sale, newest 2026-08-24 at $69
+- **CGC 10**: 3 sales, newest 2026-08-22 at $175
+- **CGC 9**: 1 sale, newest 2026-08-30 at $60
+- **CGC Authentic**: 1 sale, newest 2026-08-02 at $14
 
 ## 2013 Pokémon Black and White Plasma Freeze Leafeon #11
 `leafeon-plasma-freeze-holo-11` · checked 2026-12-20 · https://alt.xyz/itm/93199ae3-0fff-4041-85ee-afdfa23e61ab/sold, https://alt.xyz/itm/578b357e-3683-409e-a29f-56d28a665f98/sold, https://alt.xyz/itm/e2c30ca4-9622-4208-b36a-83aad577fbc1/sold
