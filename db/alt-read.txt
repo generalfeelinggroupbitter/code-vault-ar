@@ -11963,3 +11963,5 @@ charizard-ex-star-box-promo-xy17 | ONEREAD-DONE | 2026-12-22 | replaced 9 sales 
 wigglytuff-japanese-xerneas-half-deck-2 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 18 from Alt; pop 8 grades
 hoenn-region-full-of-nature-japanese-scrap-cards-2014-nintendo-5 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 5 from Alt; pop 4 grades
 camerupt-ex-japanese-gaia-volcano-1st-edition-21 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 26 from Alt; pop 10 grades
+m-heracross-ex-furious-fists-5 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 71 from Alt; pop 26 grades
+scrafty-japanese-rising-fist-1st-edition-63 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 3 from Alt; pop 2 grades

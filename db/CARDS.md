@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 456592 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 456662 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -90476,9 +90476,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 6 sales, newest 2026-11-21 at $60
 
 ## 2014 Pokémon Rising Fist 1st Edition Japanese Scrafty #63
-`scrafty-japanese-rising-fist-1st-edition-63` · checked 2026-12-20 · https://alt.xyz/itm/564ec650-f362-476a-929a-7e5690dee021/sold
+`scrafty-japanese-rising-fist-1st-edition-63` · checked 2026-12-22 · https://alt.xyz/itm/564ec650-f362-476a-929a-7e5690dee021/sold, https://alt.xyz/itm/f29db9e5-2fee-4031-bd79-18796cbcf378/sold
 
 - **PSA 10**: 2 sales, newest 2026-10-15 at $90
+- **PSA 9**: 1 sale, newest 2026-08-09 at $372
 
 ## 2014 Pokémon Rising Fist 1st Edition Japanese Torchic #12
 `torchic-japanese-rising-fist-1st-edition-12` · checked 2026-12-22 · https://alt.xyz/itm/83924384-2d6c-4d5d-a9d7-f7852a29a0ae/sold, https://alt.xyz/itm/adce3e1b-7012-4323-9341-d15e3ba514e4/sold
@@ -92218,9 +92219,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2025-04-13 at $44
 
 ## 2014 Pokémon XY Furious Fists M Heracross Ex #5
-`m-heracross-ex-furious-fists-5` · checked 2026-12-20 · https://alt.xyz/itm/3f184cd1-7a29-4c9b-bce1-43fb218437e9/sold
+`m-heracross-ex-furious-fists-5` · checked 2026-12-22 · https://alt.xyz/itm/3f184cd1-7a29-4c9b-bce1-43fb218437e9/sold, https://alt.xyz/itm/d2cae037-97dd-436e-8959-a7278134bb3a/sold
 
-- **PSA 9**: 2 sales, newest 2026-10-17 at $90
+- **PSA 10**: 14 sales, newest 2026-08-05 at $2,632
+- **PSA 9**: 16 sales, newest 2026-10-17 at $90
+- **PSA 8**: 16 sales, newest 2026-11-22 at $38
+- **PSA 7**: 9 sales, newest 2026-08-23 at $18
+- **PSA 6**: 3 sales, newest 2026-11-24 at $19
+- **PSA 5**: 2 sales, newest 2025-05-13 at $14
+- **PSA 4**: 5 sales, newest 2026-08-16 at $20
+- **PSA 1**: 1 sale, newest 2026-11-14 at $40
+- **CGC 8.5**: 2 sales, newest 2026-01-25 at $19
+- **CGC 8**: 1 sale, newest 2025-04-05 at $10
+- **CGC 5.5**: 1 sale, newest 2025-08-31 at $12
+- **PSA 8.5**: 1 sale, newest 2026-05-22 at $25
 
 ## 2014 Pokémon XY Furious Fists M Lucario Ex #55
 `m-lucario-ex-furious-fists-55` · checked 2026-12-21 · https://alt.xyz/itm/1563747a-75b4-4a3f-a299-7f1b73d3f638/sold, https://alt.xyz/itm/4fe65aab-739c-443b-ba27-c21464776197/sold
