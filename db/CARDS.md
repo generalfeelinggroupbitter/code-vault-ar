@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 445511 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 445634 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -90990,15 +90990,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 3 sales, newest 2026-11-07 at $359
 
 ## 2014 Pokémon XY Furious Fists Crosshatch City Championships Staff Holo Torchic #12
-`torchic-furious-fists-staff-holo-12` · checked 2026-12-20 · https://alt.xyz/itm/e24ce3c6-73ec-4bb3-bc4a-73d6abd0c333/sold
+`torchic-furious-fists-staff-holo-12` · checked 2026-12-21 · https://alt.xyz/itm/e24ce3c6-73ec-4bb3-bc4a-73d6abd0c333/sold, https://alt.xyz/itm/1484fb51-ae5b-4712-b1b9-3d9082af5cd8/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-01 at $17,400
-- **PSA 9**: 2 sales, newest 2026-12-13 at $590
-- **PSA 8**: 3 sales, newest 2026-11-01 at $279
-- **PSA 7**: 1 sale, newest 2026-12-13 at $178
-- **PSA 6**: 2 sales, newest 2026-10-18 at $203
+- **PSA 10**: 15 sales, newest 2026-11-01 at $17,400
+- **PSA 9**: 13 sales, newest 2026-12-13 at $590
+- **PSA 8**: 15 sales, newest 2026-11-01 at $279
+- **PSA 7**: 9 sales, newest 2026-12-13 at $178
+- **PSA 6**: 3 sales, newest 2026-10-18 at $203
+- **CGC 9.5**: 1 sale, newest 2024-12-08 at $43
+- **CGC 9**: 2 sales, newest 2025-07-26 at $70
+- **CGC 8.5**: 2 sales, newest 2025-04-25 at $23
 - **CGC 7**: 1 sale, newest 2026-12-06 at $192
-- **CGC 7.5**: 2 sales, newest 2026-11-28 at $85
+- **CGC 7.5**: 5 sales, newest 2026-11-28 at $85
 
 ## 2014 Pokémon XY Furious Fists Eevee-Reverse #80
 `eevee-reverse-furious-fists-reverse-holo-80` · checked 2026-12-20 · https://alt.xyz/itm/565571a7-108f-4e44-8ef7-5c9d166881fa/sold
@@ -91674,14 +91677,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-12-02 at $50
 
 ## 2014 Pokémon XY Promo Illustration Collection Japanese Cosplay Pikachu #099
-`cosplay-pikachu-japanese-illustration-collection-promo-99` · checked 2026-12-20 · https://alt.xyz/itm/c8edbb15-f46c-4239-b4b4-921b697321f7/sold
+`cosplay-pikachu-japanese-illustration-collection-promo-99` · checked 2026-12-21 · https://alt.xyz/itm/c8edbb15-f46c-4239-b4b4-921b697321f7/sold, https://alt.xyz/itm/ae23dc16-3456-4bf3-b4f1-3dc414961cc3/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-19 at $1,726
-- **PSA 8**: 1 sale, newest 2026-10-23 at $787
-- **PSA 7**: 1 sale, newest 2026-12-13 at $552
-- **PSA 6**: 5 sales, newest 2026-12-17 at $510
-- **PSA 5**: 1 sale, newest 2026-10-03 at $465
-- **BBlack Label 10**: 1 sale, newest 2026-10-29 at $18,744
+- **PSA 9**: 16 sales, newest 2026-08-29 at $630
+- **PSA 8**: 16 sales, newest 2026-10-23 at $787
+- **PSA 7**: 13 sales, newest 2026-12-13 at $552
+- **PSA 6**: 16 sales, newest 2026-12-17 at $510
+- **PSA 5**: 3 sales, newest 2026-10-03 at $465
+- **CGC 10**: 3 sales, newest 2026-09-19 at $1,816
+- **CGC 9**: 1 sale, newest 2025-06-09 at $300
+- **CGC 8.5**: 1 sale, newest 2025-05-12 at $200
+- **BGS 10**: 3 sales, newest 2026-04-26 at $3,000
+- **BGS 8.5**: 1 sale, newest 2025-04-26 at $338
+- **BGS Black Label 10**: 2 sales, newest 2026-10-29 at $18,744
+- **CGC Authentic**: 2 sales, newest 2026-04-05 at $810
+- **CGC Pristine 10**: 1 sale, newest 2026-01-21 at $1,475
+- **Factory Sealed**: 1 sale, newest 2026-12-07 at $900
 
 ## 2014 Pokémon XY Promo Japanese Illustration Collection Rayquaza #100XYP
 `rayquaza-japanese-promo-100` · checked 2026-12-20 · https://alt.xyz/itm/f7f74d33-cb8c-4312-ad36-cf8ff7348edd/sold

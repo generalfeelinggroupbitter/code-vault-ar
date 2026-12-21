@@ -11666,3 +11666,5 @@ xerneas-ex-146 | ONEREAD-DONE | 2026-12-21 | replaced 25 sales (last 12 months +
 skarmory-ex-145 | ONEREAD-DONE | 2026-12-21 | replaced 17 sales (last 12 months + Alt's span per grade) with 83 from Alt; pop 25 grades
 m-charizard-ex-flashfire-108 | ONEREAD-DONE | 2026-12-21 | replaced 94 sales (last 12 months + Alt's span per grade) with 269 from Alt; pop 51 grades
 mega-blaziken-ex-star-promo-xy86 | ONEREAD-DONE | 2026-12-21 | replaced 7 sales (last 12 months + Alt's span per grade) with 83 from Alt; pop 15 grades
+cosplay-pikachu-japanese-illustration-collection-promo-99 | ONEREAD-DONE | 2026-12-21 | replaced 25 sales (last 12 months + Alt's span per grade) with 95 from Alt; pop 26 grades
+torchic-furious-fists-staff-holo-12 | ONEREAD-DONE | 2026-12-21 | replaced 13 sales (last 12 months + Alt's span per grade) with 66 from Alt; pop 14 grades
