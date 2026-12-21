@@ -11306,3 +11306,5 @@ virizion-ex-plasma-blast-holo-96 | ONEREAD-DONE | 2026-12-21 | replaced 17 sales
 poncho-wearing-pikachu-japanese-promo-275 | ONEREAD-DONE | 2026-12-21 | replaced 12 sales (last 12 months + Alt's span per grade) with 35 from Alt; pop 13 grades
 meloetta-ex-legendary-treasures-radiant-collection-holo-rc25 | ONEREAD-DONE | 2026-12-21 | replaced 35 sales (last 12 months + Alt's span per grade) with 165 from Alt; pop 36 grades
 mewtwo-ex-legendary-treasures-holo-54 | ONEREAD-DONE | 2026-12-21 | replaced 11 sales (last 12 months + Alt's span per grade) with 78 from Alt; pop 27 grades
+flareon-plasma-freeze-reverse-holo-12 | ONEREAD-DONE | 2026-12-21 | replaced 11 sales (last 12 months + Alt's span per grade) with 51 from Alt; pop 19 grades
+virizion-legendary-treasures-15 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 24 from Alt; pop 18 grades

@@ -2225,3 +2225,7 @@ deoxys-ex-53 | PSA 7 | $7 | 2022-12-16 | Alt-reported eBay (auction) | grade med
 shaymin-ex-legendary-treasures-radiant-collection-rc21 | CGC 8.5 | $3 | 2024-12-20 | Alt-reported eBay (auction) | grade median $34 | OPEN
 sylveon-collection-star-promo-holo-xy04 | PSA 5 | $6 | 2023-10-22 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $30 | OPEN
 sylveon-collection-star-promo-holo-xy04 | PSA 10 | $118 | 2023-06-04 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $1,000 | OPEN
+flareon-plasma-freeze-reverse-holo-12 | PSA 7 | $18 | 2024-03-07 | Alt-reported eBay (auction) | grade median $91 | OPEN
+flareon-plasma-freeze-reverse-holo-12 | PSA 7 | $16 | 2024-03-07 | Alt-reported eBay (best offer) | grade median $91 | OPEN
+flareon-plasma-freeze-reverse-holo-12 | PSA 7 | $15 | 2022-09-06 | Alt-reported eBay (auction) | grade median $91 | OPEN
+virizion-legendary-treasures-15 | PSA 9 | $6 | 2025-11-16 | Alt-reported eBay (auction) | grade median $26 | OPEN

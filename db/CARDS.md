@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 431289 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 431351 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -85341,10 +85341,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 1 sale, newest 2026-10-25 at $52
 
 ## 2013 Pokémon Black and White Legendary Treasures Virizion #15
-`virizion-legendary-treasures-15` · checked 2026-12-20 · https://alt.xyz/itm/ae60399c-9816-49f0-a565-407a5f0ebafe/sold
+`virizion-legendary-treasures-15` · checked 2026-12-21 · https://alt.xyz/itm/ae60399c-9816-49f0-a565-407a5f0ebafe/sold, https://alt.xyz/itm/d7e8b8af-0a24-479e-9663-c7ea47830a54/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-08 at $10,800
-- **PSA 9**: 1 sale, newest 2026-10-09 at $150
+- **PSA 10**: 2 sales, newest 2026-11-08 at $10,800
+- **PSA 9**: 10 sales, newest 2026-10-09 at $150
+- **PSA 8**: 5 sales, newest 2026-07-12 at $50
+- **PSA 7**: 1 sale, newest 2025-02-09 at $10
+- **CGC 9**: 1 sale, newest 2026-08-03 at $30
+- **CGC 7**: 1 sale, newest 2026-09-13 at $11
+- **CGC 5.5**: 1 sale, newest 2025-04-06 at $7
+- **CGC 7.5**: 1 sale, newest 2026-09-06 at $11
+- **CGC Authentic**: 1 sale, newest 2026-10-23 at $5
+- **PSA 8.5**: 1 sale, newest 2021-06-28 at $25
 
 ## 2013 Pokémon Black and White Legendary Treasures Zapdos #46
 `zapdos-legendary-treasures-46` · checked 2026-12-20 · https://alt.xyz/itm/93ed7030-f707-4a27-90ec-9184cc9663ff/sold
@@ -85979,13 +85987,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-07-26 at $24
 
 ## 2013 Pokémon Black and White Plasma Freeze Reverse Holo Flareon #12
-`flareon-plasma-freeze-reverse-holo-12` · checked 2026-12-20 · https://alt.xyz/itm/859646e4-65ab-455b-bdb5-3ba0d88b3152/sold
+`flareon-plasma-freeze-reverse-holo-12` · checked 2026-12-21 · https://alt.xyz/itm/859646e4-65ab-455b-bdb5-3ba0d88b3152/sold, https://alt.xyz/itm/e8463a43-de28-4bed-89ff-1974a2529b06/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-25 at $11,400
-- **PSA 9**: 3 sales, newest 2026-11-15 at $432
-- **PSA 8**: 3 sales, newest 2026-11-15 at $274
-- **PSA 7**: 3 sales, newest 2026-11-24 at $325
-- **CGC 9**: 1 sale, newest 2026-11-24 at $120
+- **PSA 10**: 8 sales, newest 2026-10-25 at $11,400
+- **PSA 9**: 13 sales, newest 2026-11-15 at $432
+- **PSA 8**: 15 sales, newest 2026-11-15 at $274
+- **PSA 7**: 8 sales, newest 2026-11-24 at $325
+- **PSA 6**: 2 sales, newest 2026-06-23 at $45
+- **CGC 9**: 3 sales, newest 2026-11-24 at $120
+- **CGC 8.5**: 1 sale, newest 2025-12-14 at $22
+- **CGC 7**: 1 sale, newest 2024-04-07 at $8
 
 ## 2013 Pokémon Black and White Plasma Freeze Reverse Holo Kyurem #31
 `kyurem-plasma-freeze-reverse-holo-31` · checked 2026-12-20 · https://alt.xyz/itm/a104d22d-deb0-4cf3-8eb1-6f730b5a262e/sold
