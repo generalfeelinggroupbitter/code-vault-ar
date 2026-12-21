@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 462840 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 462911 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -95918,10 +95918,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 3 sales, newest 2026-12-10 at $82
 
 ## 2015 Pokémon XY 8 Blue Shock First Edition Japanese Mewtwo Ex #65
-`mewtwo-ex-japanese-8-blue-shock-first-65` · checked 2026-12-20 · https://alt.xyz/itm/79378069-8dc5-418c-afbc-39be576f37b0/sold
+`mewtwo-ex-japanese-8-blue-shock-first-65` · checked 2026-12-22 · https://alt.xyz/itm/79378069-8dc5-418c-afbc-39be576f37b0/sold, https://alt.xyz/itm/91fdf699-afc5-4c1d-9512-cf6de8bb86da/sold
 
-- **PSA 10**: 1 sale, newest 2026-09-23 at $6,200
-- **PSA 9**: 1 sale, newest 2026-10-06 at $700
+- **PSA 10**: 10 sales, newest 2026-09-23 at $6,200
+- **PSA 9**: 2 sales, newest 2026-10-06 at $700
+- **PSA 7**: 1 sale, newest 2024-02-11 at $69
+- **BGS 10**: 1 sale, newest 2025-01-08 at $406
 
 ## 2015 Pokémon XY 8 Blue Shock First Edition Japanese Mewtwo Spirit Link #56
 `mewtwo-spirit-link-japanese-8-blue-shock-first-56` · checked 2026-12-20 · https://alt.xyz/itm/4c862098-25ac-4bc6-9e95-3fded43bdffa/sold
@@ -98307,11 +98309,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-11-06 at $209
 
 ## 2015 Pokémon XY Primal Clash Holo Swampert #36
-`swampert-primal-clash-holo-36` · checked 2026-12-20 · https://alt.xyz/itm/c4698cdf-767d-48ca-b1b1-fa2be7ab294f/sold
+`swampert-primal-clash-holo-36` · checked 2026-12-22 · https://alt.xyz/itm/c4698cdf-767d-48ca-b1b1-fa2be7ab294f/sold, https://alt.xyz/itm/81eeced8-d84f-4def-b617-e72003a04006/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-14 at $6,500
-- **PSA 9**: 1 sale, newest 2026-11-08 at $610
-- **PSA 8**: 1 sale, newest 2026-09-24 at $75
+- **PSA 10**: 7 sales, newest 2026-12-14 at $6,500
+- **PSA 9**: 16 sales, newest 2026-11-08 at $610
+- **PSA 8**: 16 sales, newest 2026-09-24 at $75
+- **PSA 7**: 8 sales, newest 2026-10-06 at $40
+- **PSA 6**: 1 sale, newest 2026-05-20 at $25
+- **PSA 5**: 1 sale, newest 2026-08-02 at $21
+- **CGC 9.5**: 1 sale, newest 2023-12-19 at $35
+- **CGC 9**: 4 sales, newest 2026-09-08 at $52
+- **CGC 8.5**: 1 sale, newest 2026-07-09 at $55
+- **CGC 8**: 1 sale, newest 2025-07-27 at $14
+- **BGS 9**: 1 sale, newest 2023-02-09 at $25
+- **CGC 5.5**: 2 sales, newest 2026-05-31 at $10
+- **CGC 6**: 1 sale, newest 2026-12-08 at $40
+- **CGC 6.5**: 1 sale, newest 2026-07-19 at $10
+- **PSA 8.5**: 1 sale, newest 2025-07-07 at $50
 
 ## 2015 Pokémon XY Primal Clash Kyogre Ex #148
 `kyogre-ex-primal-clash-148` · checked 2026-12-22 · https://alt.xyz/itm/bc82f3ff-4822-460a-ad3e-f228237d7b31/sold, https://alt.xyz/itm/7727db80-9b3d-45a3-adc6-42cbb02aabc2/sold
