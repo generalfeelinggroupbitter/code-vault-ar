@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 427862 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 427995 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -85289,17 +85289,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-10-05 at $800
 
 ## 2013 Pokémon Black and White Plasma Blast Jirachi Ex #98
-`jirachi-ex-plasma-blast-98` · checked 2026-12-20 · https://alt.xyz/itm/e53278b7-4a5a-40bf-b4ef-1ea44af66708/sold
+`jirachi-ex-plasma-blast-98` · checked 2026-12-21 · https://alt.xyz/itm/e53278b7-4a5a-40bf-b4ef-1ea44af66708/sold, https://alt.xyz/itm/6bcb6898-4d25-4fbf-bd7c-e028ed83e1ee/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-12 at $13,750
-- **PSA 9**: 6 sales, newest 2026-12-05 at $904
-- **PSA 8**: 10 sales, newest 2026-11-30 at $500
-- **PSA 7**: 5 sales, newest 2026-11-23 at $205
-- **PSA 6**: 1 sale, newest 2026-10-11 at $153
-- **PSA 1**: 4 sales, newest 2026-12-16 at $150
-- **CGC 9.5**: 1 sale, newest 2026-09-23 at $850
-- **CGC 9**: 1 sale, newest 2026-11-22 at $243
+- **PSA 10**: 14 sales, newest 2026-12-12 at $13,750
+- **PSA 9**: 16 sales, newest 2026-12-05 at $904
+- **PSA 8**: 16 sales, newest 2026-11-30 at $500
+- **PSA 7**: 14 sales, newest 2026-11-23 at $205
+- **PSA 6**: 6 sales, newest 2026-10-11 at $153
+- **PSA 5**: 1 sale, newest 2026-04-14 at $70
+- **PSA 1**: 10 sales, newest 2026-12-16 at $150
+- **CGC 9.5**: 2 sales, newest 2026-09-23 at $850
+- **CGC 9**: 3 sales, newest 2026-11-22 at $243
 - **CGC 8.5**: 4 sales, newest 2026-12-15 at $188
+- **CGC 8**: 1 sale, newest 2026-08-25 at $81
+- **CGC 7**: 1 sale, newest 2024-10-08 at $35
+- **BGS 8.5**: 2 sales, newest 2026-02-23 at $250
+- **BGS 8**: 1 sale, newest 2023-12-17 at $33
+- **CGC Authentic**: 2 sales, newest 2026-09-27 at $126
 
 ## 2013 Pokémon Black and White Plasma Blast Palkia Ex #100
 `palkia-ex-plasma-blast-100` · checked 2026-12-20 · https://alt.xyz/itm/d1cbdaef-5090-434f-b7d4-eaf9f95682e9/sold
@@ -85388,24 +85394,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-11-05 at $285
 
 ## 2013 Pokémon Black and White Plasma Freeze Deoxys Ex #111
-`deoxys-ex-plasma-freeze-111` · checked 2026-12-20 · https://alt.xyz/itm/ec27d107-a2a6-406d-850b-cc14c9704519/sold
+`deoxys-ex-plasma-freeze-111` · checked 2026-12-21 · https://alt.xyz/itm/ec27d107-a2a6-406d-850b-cc14c9704519/sold, https://alt.xyz/itm/2bb7a357-80e6-46d1-9b6d-51e0b3c6ff58/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-16 at $52,460
-- **PSA 9**: 9 sales, newest 2026-11-22 at $2,520
-- **PSA 8**: 14 sales, newest 2026-12-13 at $900
-- **PSA 7**: 16 sales, newest 2026-12-18 at $660
-- **PSA 6**: 13 sales, newest 2026-12-17 at $520
-- **PSA 5**: 7 sales, newest 2026-11-29 at $500
-- **PSA 4**: 3 sales, newest 2026-11-26 at $375
-- **PSA 3**: 1 sale, newest 2026-11-18 at $260
-- **PSA 1**: 5 sales, newest 2026-11-29 at $214
-- **CGC 9**: 2 sales, newest 2026-11-22 at $930
-- **CGC 8**: 1 sale, newest 2026-09-22 at $580
-- **CGC 7**: 1 sale, newest 2026-11-15 at $610
+- **PSA 10**: 14 sales, newest 2026-12-16 at $52,460
+- **PSA 9**: 14 sales, newest 2026-11-22 at $2,520
+- **PSA 8**: 10 sales, newest 2026-12-13 at $900
+- **PSA 7**: 13 sales, newest 2026-12-18 at $660
+- **PSA 6**: 14 sales, newest 2026-12-17 at $600
+- **PSA 5**: 16 sales, newest 2026-11-29 at $500
+- **PSA 4**: 7 sales, newest 2026-11-26 at $375
+- **PSA 3**: 3 sales, newest 2026-11-18 at $260
+- **PSA 1**: 16 sales, newest 2026-11-29 at $214
+- **CGC 9.5**: 1 sale, newest 2023-12-03 at $250
+- **CGC 9**: 3 sales, newest 2026-11-22 at $930
+- **CGC 8.5**: 7 sales, newest 2026-07-12 at $480
+- **CGC 8**: 12 sales, newest 2026-09-22 at $580
+- **CGC 7**: 5 sales, newest 2026-11-15 at $610
+- **BGS 9.5**: 5 sales, newest 2025-11-09 at $1,200
+- **BGS 9**: 3 sales, newest 2026-03-29 at $1,150
+- **BGS 8.5**: 4 sales, newest 2026-06-21 at $930
 - **CGC 4.5**: 1 sale, newest 2026-12-13 at $222
 - **CGC 5**: 1 sale, newest 2026-10-22 at $500
-- **CGC 7.5**: 1 sale, newest 2026-10-11 at $485
-- **PSA 8.5**: 2 sales, newest 2026-10-18 at $4,600
+- **CGC 5.5**: 2 sales, newest 2026-08-16 at $300
+- **CGC 6.5**: 1 sale, newest 2026-03-01 at $204
+- **CGC 7.5**: 5 sales, newest 2026-10-11 at $485
+- **CGC Authentic**: 1 sale, newest 2026-10-10 at $383
+- **PSA 8.5**: 3 sales, newest 2026-10-18 at $4,600
 
 ## 2013 Pokémon Black and White Plasma Freeze Deoxys Ex #53
 `deoxys-ex-53` · checked 2026-12-20 · https://alt.xyz/itm/3326baf1-1ef9-47c8-8efd-868139939233/sold
