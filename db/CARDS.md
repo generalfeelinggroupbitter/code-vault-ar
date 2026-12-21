@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 449882 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 449907 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -89531,12 +89531,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-10-03 at $77
 
 ## 2014 Furious Fists English M Lucario Ex #113
-`m-lucario-ex-furious-fists-113` · checked 2026-12-20 · https://alt.xyz/itm/386e0e51-818f-450d-ba6e-7cfbe4122232/sold
+`m-lucario-ex-furious-fists-113` · checked 2026-12-21 · https://alt.xyz/itm/386e0e51-818f-450d-ba6e-7cfbe4122232/sold, https://alt.xyz/itm/ae007351-3b55-41ef-891e-1679172665e3/sold
 
-- **CGC 10**: 1 sale, newest 2026-10-13 at $1,500
-- **CGC 9**: 2 sales, newest 2026-10-29 at $375
-- **CGC 8.5**: 2 sales, newest 2026-10-29 at $160
-- **CGC 8**: 1 sale, newest 2026-10-29 at $140
+- **SGC 9**: 2 sales, newest 2026-03-11 at $102
 
 ## 2014 Gaia Volcano - Xy5 (Yellow) - Japanese M Aggron Ex #046
 `m-aggron-ex-japanese-gaia-volcano-xy5-yellow-46` · checked 2026-12-20 · https://alt.xyz/itm/3d205830-cdb8-4265-8b48-9a7298824d0f/sold
@@ -89781,10 +89778,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-11-21 at $98
 
 ## 2014 Pokémon Gaia Volcano Japanese 1st Edition Primal Groudon Ex #074
-`primal-groudon-ex-japanese-gaia-volcano-1st-edition-74` · checked 2026-12-20 · https://alt.xyz/itm/77e2d436-13d1-4d42-8420-fbeb62247ca1/sold
+`primal-groudon-ex-japanese-gaia-volcano-1st-edition-74` · checked 2026-12-21 · https://alt.xyz/itm/77e2d436-13d1-4d42-8420-fbeb62247ca1/sold, https://alt.xyz/itm/24f25f6c-a9af-49d7-89ea-c1641b5e25a0/sold
 
-- **PSA 10**: 7 sales, newest 2026-11-29 at $1,110
-- **PSA 9**: 3 sales, newest 2026-10-06 at $500
+- **PSA 10**: 16 sales, newest 2026-11-29 at $1,110
+- **PSA 9**: 15 sales, newest 2026-10-06 at $500
+- **PSA 8**: 3 sales, newest 2026-08-23 at $280
+- **PSA 6**: 2 sales, newest 2025-04-03 at $90
+- **PSA 1**: 1 sale, newest 2026-06-17 at $129
+- **CGC 8.5**: 1 sale, newest 2026-05-03 at $310
+- **BGS 9**: 1 sale, newest 2024-03-31 at $103
 
 ## 2014 Pokémon Japanese Insert Cards Lets Go To the Stadium Together!
 `lets-go-to-the-stadium-together-japanese-insert-cards` · checked 2026-12-20 · https://alt.xyz/itm/93a7ebca-c51d-4ed2-9c7f-59436f624a3b/sold
