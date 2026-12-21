@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 440395 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 440450 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -87704,10 +87704,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2025-10-19 at $181
 
 ## 2013 Pokémon Collection Y Unlimited Japanese M Blastoise Ex #15
-`m-blastoise-ex-japanese-collection-15` · checked 2026-12-20 · https://alt.xyz/itm/3021d251-bd52-4b1e-9bd6-2a0aacf006a4/sold
+`m-blastoise-ex-japanese-collection-15` · checked 2026-12-21 · https://alt.xyz/itm/3021d251-bd52-4b1e-9bd6-2a0aacf006a4/sold, https://alt.xyz/itm/e612a839-a6b7-416e-8f18-9a363950fa37/sold
 
-- **PSA 10**: 6 sales, newest 2026-11-07 at $154
-- **PSA 9**: 1 sale, newest 2026-11-21 at $66
+- **PSA 10**: 16 sales, newest 2026-11-27 at $100
+- **PSA 9**: 12 sales, newest 2026-11-28 at $66
+- **PSA 8**: 2 sales, newest 2026-03-27 at $30
+- **PSA 7**: 1 sale, newest 2026-07-16 at $69
+- **PSA 6**: 2 sales, newest 2025-06-12 at $10
+- **CGC 10**: 4 sales, newest 2026-03-06 at $57
+- **CGC 9.5**: 1 sale, newest 2026-08-11 at $65
+- **CGC 9**: 1 sale, newest 2026-09-27 at $43
 
 ## 2013 Pokémon Collection Y Unlimited Japanese Yveltal #63
 `yveltal-japanese-collection-63` · checked 2026-12-21 · https://alt.xyz/itm/f4cb8dfa-8ab8-4644-ab6b-3dfc4bb81aa6/sold, https://alt.xyz/itm/63a583e3-4c5d-4474-9473-c71f8d40668d/sold
@@ -88440,9 +88446,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2024-09-21 at $146
 
 ## 2013 Pokémon Megalo Cannon 1st Edition Japanese Genesect Ex #10
-`genesect-ex-japanese-megalo-cannon-1st-edition-10` · checked 2026-12-20 · https://alt.xyz/itm/b85e2960-73f9-495e-8433-1f7944ff6e38/sold
+`genesect-ex-japanese-megalo-cannon-1st-edition-10` · checked 2026-12-21 · https://alt.xyz/itm/b85e2960-73f9-495e-8433-1f7944ff6e38/sold, https://alt.xyz/itm/13b2b317-b54d-4eec-8e0e-ff63a373391b/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-01 at $210
+- **PSA 10**: 16 sales, newest 2026-11-01 at $210
+- **PSA 9**: 7 sales, newest 2026-03-21 at $16
+- **PSA 8**: 1 sale, newest 2026-03-21 at $10
+- **PSA 4**: 1 sale, newest 2026-09-12 at $20
+- **CGC 7.5**: 1 sale, newest 2026-06-07 at $16
 
 ## 2013 Pokémon Megalo Cannon 1st Edition Japanese Genesect Ex #78
 `genesect-ex-japanese-megalo-cannon-1st-edition-78` · checked 2026-12-21 · https://alt.xyz/itm/a2929ab2-1cfb-45d2-986c-1383cc4c8c8d/sold, https://alt.xyz/itm/4e6e255a-a506-401e-a79f-5aff13b4a62c/sold
