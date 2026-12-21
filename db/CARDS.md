@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 463345 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 463548 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -96557,14 +96557,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-11-04 at $60
 
 ## 2015 Pokémon XY Ancient Origins Sceptile Ex #84
-`sceptile-ex-ancient-origins-84` · checked 2026-12-20 · https://alt.xyz/itm/fa6e55a2-0e84-4900-9914-6550c41335ce/sold
+`sceptile-ex-ancient-origins-84` · checked 2026-12-22 · https://alt.xyz/itm/fa6e55a2-0e84-4900-9914-6550c41335ce/sold, https://alt.xyz/itm/e0c67df6-105e-4115-ab61-e412ff8d55c8/sold
 
-- **PSA 10**: 15 sales, newest 2026-12-06 at $1,740
-- **PSA 9**: 15 sales, newest 2026-12-19 at $208
-- **PSA 8**: 6 sales, newest 2026-10-30 at $210
-- **PSA 7**: 3 sales, newest 2026-10-16 at $106
-- **CGC 10**: 2 sales, newest 2026-09-30 at $510
-- **CGC 9**: 1 sale, newest 2026-10-13 at $179
+- **PSA 10**: 16 sales, newest 2026-12-06 at $1,740
+- **PSA 9**: 16 sales, newest 2026-12-19 at $208
+- **PSA 8**: 16 sales, newest 2026-10-30 at $210
+- **PSA 7**: 13 sales, newest 2026-10-16 at $106
+- **PSA 6**: 4 sales, newest 2026-10-07 at $20
+- **PSA 5**: 2 sales, newest 2026-11-02 at $31
+- **PSA 3**: 1 sale, newest 2026-09-10 at $50
+- **PSA 1**: 1 sale, newest 2025-02-17 at $40
+- **CGC 10**: 3 sales, newest 2026-09-30 at $510
+- **CGC 9**: 6 sales, newest 2026-10-13 at $179
+- **CGC 8.5**: 1 sale, newest 2026-03-17 at $60
+- **CGC 8**: 3 sales, newest 2026-09-20 at $70
+- **BGS 8**: 1 sale, newest 2025-12-15 at $35
+- **CGC 7.5**: 2 sales, newest 2026-11-01 at $47
+- **CGC Authentic**: 1 sale, newest 2025-10-12 at $30
+- **SGC 10**: 1 sale, newest 2025-07-26 at $250
 
 ## 2015 Pokémon XY Ancient Origins Tyranitar Ex #42
 `tyranitar-ex-ancient-origins-42` · checked 2026-12-20 · https://alt.xyz/itm/0738e78c-f96c-4d0a-a77f-2329e7a69948/sold
@@ -97310,21 +97320,41 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-10-27 at $63
 
 ## 2015 Pokémon XY Breakthrough M Mewtwo Ex #159
-`m-mewtwo-ex-breakthrough-159` · checked 2026-12-20 · https://alt.xyz/itm/2ef2690e-bf58-4262-a2df-6de0c17320ab/sold
+`m-mewtwo-ex-breakthrough-159` · checked 2026-12-22 · https://alt.xyz/itm/2ef2690e-bf58-4262-a2df-6de0c17320ab/sold, https://alt.xyz/itm/6c5e619f-4ba9-4d89-96a9-4c3f187f38ab/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-19 at $2,145
-- **PSA 9**: 16 sales, newest 2026-12-14 at $369
-- **PSA 8**: 16 sales, newest 2026-12-13 at $181
-- **PSA 7**: 9 sales, newest 2026-12-11 at $123
-- **PSA 6**: 5 sales, newest 2026-12-13 at $90
-- **PSA 1**: 2 sales, newest 2026-11-08 at $55
-- **CGC 9**: 3 sales, newest 2026-11-18 at $139
-- **CGC 8**: 2 sales, newest 2026-12-13 at $89
-- **CGC 7**: 1 sale, newest 2026-10-10 at $123
+- **PSA 10**: 14 sales, newest 2026-12-16 at $2,250
+- **PSA 9**: 13 sales, newest 2026-12-14 at $369
+- **PSA 8**: 13 sales, newest 2026-12-13 at $199
+- **PSA 7**: 14 sales, newest 2026-12-20 at $96
+- **PSA 6**: 16 sales, newest 2026-12-13 at $90
+- **PSA 5**: 14 sales, newest 2026-12-14 at $49
+- **PSA 4**: 11 sales, newest 2026-12-02 at $43
+- **PSA 3**: 5 sales, newest 2026-09-17 at $42
+- **PSA 2**: 2 sales, newest 2026-07-18 at $49
+- **PSA 1**: 16 sales, newest 2026-11-08 at $55
+- **CGC 10**: 9 sales, newest 2026-08-16 at $421
+- **CGC 9.5**: 8 sales, newest 2026-01-27 at $285
+- **CGC 9**: 15 sales, newest 2026-11-18 at $139
+- **CGC 8.5**: 16 sales, newest 2026-09-01 at $129
+- **CGC 8**: 14 sales, newest 2026-12-13 at $89
+- **CGC 7**: 2 sales, newest 2026-10-10 at $123
 - **BGS 10**: 1 sale, newest 2026-12-13 at $4,172
-- **BGS 9.5**: 2 sales, newest 2026-10-11 at $1,700
-- **BGS 9**: 2 sales, newest 2026-10-13 at $348
-- **BGS 8.5**: 1 sale, newest 2026-11-26 at $139
+- **BGS 9.5**: 5 sales, newest 2026-10-11 at $1,700
+- **BGS 9**: 10 sales, newest 2026-10-13 at $348
+- **BGS 8.5**: 9 sales, newest 2026-11-26 at $139
+- **BGS 8**: 3 sales, newest 2026-08-14 at $145
+- **BGS 7**: 1 sale, newest 2025-10-27 at $89
+- **CGC 3**: 1 sale, newest 2026-05-15 at $40
+- **CGC 5**: 2 sales, newest 2026-09-13 at $44
+- **CGC 6**: 1 sale, newest 2026-03-08 at $86
+- **CGC 6.5**: 1 sale, newest 2025-12-07 at $47
+- **CGC 7.5**: 7 sales, newest 2026-09-21 at $149
+- **CGC Authentic**: 4 sales, newest 2026-11-15 at $43
+- **PSA 8.5**: 2 sales, newest 2026-02-05 at $225
+- **SGC 10**: 1 sale, newest 2025-03-04 at $450
+- **SGC 7**: 1 sale, newest 2025-03-22 at $33
+- **SGC 8**: 1 sale, newest 2024-05-01 at $25
+- **SGC 9**: 2 sales, newest 2025-07-08 at $250
 
 ## 2015 Pokémon XY Breakthrough M Mewtwo Ex #160
 `m-mewtwo-ex-breakthrough-160` · checked 2026-12-22 · https://alt.xyz/itm/ca880e69-a7fe-4b75-9146-ba814f84227e/sold, https://alt.xyz/itm/d1813301-a352-49a6-85b6-84ad83e0c09f/sold

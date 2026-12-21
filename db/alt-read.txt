@@ -12075,3 +12075,5 @@ kyogre-primal-clash-reverse-holo-53 | ONEREAD-DONE | 2026-12-22 | replaced 10 sa
 poncho-wearing-pikachu-japanese-promo | ONEREAD-DONE | 2026-12-22 | replaced 21 sales (last 12 months + Alt's span per grade) with 193 from Alt; pop 32 grades
 raikou-breakthrough-reverse-holo-55 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 22 from Alt; pop 14 grades
 rhyperior-primal-clash-77 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 46 from Alt; pop 22 grades
+sceptile-ex-ancient-origins-84 | ONEREAD-DONE | 2026-12-22 | replaced 42 sales (last 12 months + Alt's span per grade) with 87 from Alt; pop 31 grades
+m-mewtwo-ex-breakthrough-159 | ONEREAD-DONE | 2026-12-22 | replaced 76 sales (last 12 months + Alt's span per grade) with 234 from Alt; pop 45 grades
