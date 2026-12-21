@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 453924 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 453941 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -93154,10 +93154,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-11-30 at $150
 
 ## 2014 Pokémon XY Tidal Storm Japanese 1st Edition Primal Kyogre Ex #32
-`primal-kyogre-ex-japanese-tidal-storm-1st-edition-32` · checked 2026-12-20 · https://alt.xyz/itm/666148c9-adfb-4b93-a0ce-3307011f5de7/sold
+`primal-kyogre-ex-japanese-tidal-storm-1st-edition-32` · checked 2026-12-22 · https://alt.xyz/itm/666148c9-adfb-4b93-a0ce-3307011f5de7/sold, https://alt.xyz/itm/665ba35e-bfb9-472c-a603-78599e4db0e5/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-17 at $234
-- **PSA 9**: 2 sales, newest 2026-12-12 at $69
+- **PSA 10**: 15 sales, newest 2026-12-17 at $234
+- **PSA 9**: 8 sales, newest 2026-12-12 at $69
+- **PSA 8**: 4 sales, newest 2026-11-22 at $4
+- **CGC 10**: 2 sales, newest 2026-08-26 at $111
+- **CGC 8.5**: 1 sale, newest 2026-12-19 at $54
+- **CGC Authentic**: 1 sale, newest 2026-11-01 at $26
+- **CGC Pristine 10**: 4 sales, newest 2026-08-30 at $258
 
 ## 2014 Pokémon XY Tidal Storm Japanese 1st Edition Wailord Ex #71
 `wailord-ex-japanese-tidal-storm-1st-edition-71` · checked 2026-12-22 · https://alt.xyz/itm/1a050e30-3106-427e-9f4b-3cabeefcc8fc/sold, https://alt.xyz/itm/35fcf4c8-9162-45b7-8080-bf9c146465d2/sold
