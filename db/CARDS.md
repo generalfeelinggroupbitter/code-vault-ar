@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 452437 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 452516 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -91129,10 +91129,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-11-09 at $87
 
 ## 2014 Pokémon XY Flashfire Holo Toxicroak Ex #41
-`toxicroak-ex-flashfire-holo-41` · checked 2026-12-20 · https://alt.xyz/itm/26237ab0-8d96-4b90-8c24-32019522111d/sold
+`toxicroak-ex-flashfire-holo-41` · checked 2026-12-22 · https://alt.xyz/itm/26237ab0-8d96-4b90-8c24-32019522111d/sold, https://alt.xyz/itm/e94cc1e2-d542-4e62-ac56-76f03df9176e/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-01 at $576
-- **PSA 9**: 1 sale, newest 2026-12-05 at $76
+- **PSA 10**: 8 sales, newest 2026-11-01 at $576
+- **PSA 9**: 16 sales, newest 2026-12-05 at $76
+- **PSA 8**: 13 sales, newest 2026-11-11 at $25
+- **PSA 7**: 2 sales, newest 2025-10-30 at $8
+- **PSA 6**: 1 sale, newest 2026-08-19 at $8
+- **PSA 5**: 1 sale, newest 2024-06-18 at $14
+- **PSA 4**: 1 sale, newest 2025-04-11 at $9
+- **CGC 8.5**: 1 sale, newest 2024-04-28 at $14
+- **CGC Authentic**: 5 sales, newest 2026-09-06 at $8
 
 ## 2014 Pokémon XY Flashfire Kangaskhan Ex #103
 `kangaskhan-ex-flashfire-103` · checked 2026-12-21 · https://alt.xyz/itm/0caba59f-3ea9-47cb-a395-58d474272123/sold, https://alt.xyz/itm/c6a2b0ea-7c89-4903-a0f5-7fa319b36a28/sold
@@ -91843,12 +91850,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-12-17 at $61
 
 ## 2014 Pokémon XY Japanese Super Legend Set Yveltal Ex #006
-`yveltal-ex-japanese-6` · checked 2026-12-20 · https://alt.xyz/itm/c4baa29a-51c6-47a9-bc36-81c8a95bb4d5/sold
+`yveltal-ex-japanese-6` · checked 2026-12-22 · https://alt.xyz/itm/c4baa29a-51c6-47a9-bc36-81c8a95bb4d5/sold, https://alt.xyz/itm/8f9f61d3-41a2-40c3-a8e4-0899b1180302/sold
 
-- **PSA 10**: 10 sales, newest 2026-12-18 at $330
-- **PSA 9**: 10 sales, newest 2026-11-13 at $85
-- **PSA 6**: 1 sale, newest 2026-10-11 at $62
-- **CGC 9**: 1 sale, newest 2026-11-22 at $54
+- **PSA 10**: 15 sales, newest 2026-12-18 at $330
+- **PSA 9**: 15 sales, newest 2026-11-13 at $85
+- **PSA 8**: 10 sales, newest 2026-11-01 at $49
+- **PSA 7**: 3 sales, newest 2025-12-20 at $54
+- **PSA 6**: 2 sales, newest 2026-10-11 at $62
+- **CGC 10**: 2 sales, newest 2025-10-26 at $110
+- **CGC 9.5**: 2 sales, newest 2026-07-23 at $53
+- **CGC 9**: 3 sales, newest 2026-11-22 at $54
+- **CGC 8.5**: 1 sale, newest 2026-04-12 at $42
+- **CGC Pristine 10**: 2 sales, newest 2025-10-30 at $300
 
 ## 2014 Pokémon XY Lizardon Mega Battle Participation Prize Delphox Ex #048XYP
 `delphox-ex-lizardon-mega-battle-participation-prize-48` · checked 2026-12-20 · https://alt.xyz/itm/31476d5e-9a76-49df-81ea-53f7f0117cce/sold
