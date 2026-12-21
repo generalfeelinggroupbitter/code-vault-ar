@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 440662 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 440733 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -88078,10 +88078,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 1 sale, newest 2026-03-28 at $150
 
 ## 2013 Pokémon Hanafuda Kanto Dewgong/Lapras #NNO
-`dewgong-lapras-hanafuda-kanto` · checked 2026-12-20 · https://alt.xyz/itm/30bdf140-87fa-46d0-84c2-f75e224ca15a/sold
+`dewgong-lapras-hanafuda-kanto` · checked 2026-12-21 · https://alt.xyz/itm/30bdf140-87fa-46d0-84c2-f75e224ca15a/sold, https://alt.xyz/itm/92a8894c-6064-4466-9181-15bfe59a9b0c/sold
 
-- **PSA 10**: 10 sales, newest 2026-12-15 at $200
-- **PSA 9**: 1 sale, newest 2026-10-20 at $60
+- **PSA 10**: 16 sales, newest 2026-12-15 at $200
+- **PSA 9**: 16 sales, newest 2026-12-08 at $45
+- **PSA 8**: 4 sales, newest 2025-03-23 at $31
+- **PSA 7**: 1 sale, newest 2025-06-04 at $45
+- **PSA 6**: 1 sale, newest 2026-04-06 at $33
+- **CGC 10**: 7 sales, newest 2026-07-13 at $60
+- **CGC 8.5**: 1 sale, newest 2025-04-19 at $26
+- **BGS 10**: 2 sales, newest 2025-08-22 at $66
+- **BGS 9**: 1 sale, newest 2022-04-14 at $28
+- **CGC Pristine 10**: 9 sales, newest 2026-08-02 at $62
 
 ## 2013 Pokémon Hanafuda Kanto February Chansey/Lickitung
 `chansey-lickitung-hanafuda-kanto` · checked 2026-12-20 · https://alt.xyz/itm/5bc70fed-6bc3-4559-8d91-3ece64b757f4/sold
@@ -88136,9 +88144,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-10-02 at $103
 
 ## 2013 Pokémon Hanafuda Kanto June Krabby/Venonat/Venusaur
-`krabby-venonat-venusaur-hanafuda-kanto` · checked 2026-12-20 · https://alt.xyz/itm/c07ccce6-d037-43c9-a595-5a4c8e43f1c0/sold
+`krabby-venonat-venusaur-hanafuda-kanto` · checked 2026-12-21 · https://alt.xyz/itm/c07ccce6-d037-43c9-a595-5a4c8e43f1c0/sold, https://alt.xyz/itm/35bbb938-5dd4-4691-8583-b38dd970adeb/sold
 
-- **PSA 10**: 11 sales, newest 2026-12-16 at $125
+- **PSA 10**: 16 sales, newest 2026-12-16 at $125
+- **PSA 9**: 15 sales, newest 2026-11-15 at $24
+- **PSA 8**: 2 sales, newest 2026-01-11 at $29
+- **PSA 6**: 2 sales, newest 2026-05-11 at $60
 
 ## 2013 Pokémon Hanafuda Kanto May Ditto/Oddish/Psyduck
 `ditto-oddish-psyduck-hanafuda` · checked 2026-12-21 · https://alt.xyz/itm/72fd9347-2587-4905-943a-6cf252e30c70/sold, https://alt.xyz/itm/0c8b15a8-60b4-447f-b266-f557c2d087b9/sold
