@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 443435 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 443465 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -84223,10 +84223,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 8 sales, newest 2026-11-07 at $250
 
 ## 2013 Black Star Promos - Black & White English Holo Plasma Freeze Single Pack Blisters Electrode #BW76
-`electrode-star-promo-holo-bw76` · checked 2026-12-20 · https://alt.xyz/itm/64428016-0591-4868-9c9a-f0bb2dbdde7f/sold
+`electrode-star-promo-holo-bw76` · checked 2026-12-21 · https://alt.xyz/itm/64428016-0591-4868-9c9a-f0bb2dbdde7f/sold, https://alt.xyz/itm/5e4afad8-198b-4374-b49d-f3ba6ee2ca16/sold
 
-- **PSA 7**: 1 sale, newest 2026-09-30 at $100
-- **PSA 6**: 2 sales, newest 2026-12-04 at $65
+- **PSA 9**: 1 sale, newest 2022-02-18 at $150
+- **PSA 8**: 1 sale, newest 2023-10-16 at $35
+- **PSA 7**: 3 sales, newest 2026-09-30 at $100
+- **PSA 6**: 3 sales, newest 2026-12-04 at $65
+- **CGC 8.5**: 1 sale, newest 2026-11-16 at $45
 
 ## 2013 Black Star Promos - Black & White English Red Genesect Collection Genesect #BW99
 `genesect-star-promo-bw99` · checked 2026-12-20 · https://alt.xyz/itm/93ee94e2-0985-4cbb-8dbe-38f9009796a0/sold
@@ -88984,10 +88987,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-06-14 at $31
 
 ## 2013 Pokémon Megalo Cannon Japanese 1st Edition Mesprit #29
-`mesprit-japanese-megalo-cannon-1st-edition-29` · checked 2026-12-20 · https://alt.xyz/itm/725ba13f-2524-4c96-8501-9eb2aa6aedac/sold
+`mesprit-japanese-megalo-cannon-1st-edition-29` · checked 2026-12-21 · https://alt.xyz/itm/725ba13f-2524-4c96-8501-9eb2aa6aedac/sold, https://alt.xyz/itm/e94a5daf-6ea5-4930-b117-dd6bf4e7bbcd/sold
 
-- **PSA 10**: 1 sale, newest 2026-09-22 at $100
-- **CGC 10**: 1 sale, newest 2026-10-23 at $55
+- **PSA 10**: 14 sales, newest 2026-09-22 at $100
+- **PSA 9**: 6 sales, newest 2025-11-20 at $7
+- **CGC 10**: 2 sales, newest 2026-10-23 at $55
+- **CGC 9.5**: 2 sales, newest 2025-06-29 at $16
+- **CGC 7**: 1 sale, newest 2026-10-15 at $8
+- **CGC Pristine 10**: 1 sale, newest 2025-06-01 at $20
 
 ## 2013 Pokémon Megalo Cannon Japanese Jirachi #79
 `jirachi-japanese-megalo-cannon-79` · checked 2026-12-21 · https://alt.xyz/itm/e63c6f7e-0162-42b5-8077-cb3226e03a24/sold, https://alt.xyz/itm/de15abfe-c4eb-4763-9acb-67a8d1984030/sold
