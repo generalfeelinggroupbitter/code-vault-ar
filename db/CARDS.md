@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 439860 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 439934 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -87732,9 +87732,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 2 sales, newest 2026-07-05 at $13
 
 ## 2013 Pokémon Ex Battle Boost Japanese 1st Edition Gyarados #23
-`gyarados-japanese-ex-battle-boost-1st-edition-23` · checked 2026-12-20 · https://alt.xyz/itm/56bc3211-bae4-405b-81ce-aca4230a903d/sold
+`gyarados-japanese-ex-battle-boost-1st-edition-23` · checked 2026-12-21 · https://alt.xyz/itm/56bc3211-bae4-405b-81ce-aca4230a903d/sold, https://alt.xyz/itm/0984e954-531c-4c4e-aa0f-2e3739befeb1/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-29 at $138
+- **PSA 10**: 16 sales, newest 2026-10-29 at $138
+- **PSA 9**: 13 sales, newest 2026-12-10 at $40
+- **PSA 8**: 2 sales, newest 2026-06-26 at $27
+- **PSA 7**: 1 sale, newest 2024-01-15 at $9
+- **CGC 10**: 1 sale, newest 2026-08-07 at $39
+- **CGC 9**: 2 sales, newest 2026-05-10 at $14
+- **CGC 8**: 3 sales, newest 2025-12-27 at $16
 
 ## 2013 Pokémon Ex Battle Boost Japanese 1st Edition Reshiram #094
 `reshiram-japanese-ex-battle-boost-1st-edition-94` · checked 2026-12-21 · https://alt.xyz/itm/7fa2a223-a50c-438d-8eda-624dea4c1671/sold, https://alt.xyz/itm/455c9b54-3a61-4d39-98cb-1d2bb0e1b5d6/sold
@@ -88404,9 +88410,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-12-01 at $200
 
 ## 2013 Pokémon Megalo Cannon 1st Edition Japanese Machamp #41
-`machamp-japanese-megalo-cannon-1st-edition-41` · checked 2026-12-20 · https://alt.xyz/itm/07cd336a-4a48-4e22-9ea5-6db126776aa9/sold
+`machamp-japanese-megalo-cannon-1st-edition-41` · checked 2026-12-21 · https://alt.xyz/itm/07cd336a-4a48-4e22-9ea5-6db126776aa9/sold, https://alt.xyz/itm/508d31f8-a7a0-477d-9aa4-5b78c89297b4/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-29 at $114
+- **PSA 10**: 16 sales, newest 2026-11-29 at $114
+- **PSA 9**: 9 sales, newest 2026-01-09 at $70
+- **PSA 8**: 3 sales, newest 2026-12-13 at $20
+- **CGC 10**: 5 sales, newest 2026-08-19 at $60
+- **CGC 9.5**: 2 sales, newest 2026-09-13 at $17
+- **CGC 9**: 3 sales, newest 2026-12-07 at $30
+- **CGC 5.5**: 1 sale, newest 2025-09-07 at $13
+- **CGC Pristine 10**: 3 sales, newest 2026-11-05 at $96
 
 ## 2013 Pokémon Megalo Cannon 1st Edition Japanese Palkia Ex #54
 `palkia-ex-japanese-megalo-cannon-1st-edition-54` · checked 2026-12-21 · https://alt.xyz/itm/2a8606d6-6003-4524-b600-c92492ddedf0/sold, https://alt.xyz/itm/694db76e-6f56-4d2f-a945-c9a25d7c646d/sold
