@@ -12077,3 +12077,5 @@ raikou-breakthrough-reverse-holo-55 | ONEREAD-DONE | 2026-12-22 | replaced 3 sal
 rhyperior-primal-clash-77 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 46 from Alt; pop 22 grades
 sceptile-ex-ancient-origins-84 | ONEREAD-DONE | 2026-12-22 | replaced 42 sales (last 12 months + Alt's span per grade) with 87 from Alt; pop 31 grades
 m-mewtwo-ex-breakthrough-159 | ONEREAD-DONE | 2026-12-22 | replaced 76 sales (last 12 months + Alt's span per grade) with 234 from Alt; pop 45 grades
+latios-ex-star-promo-xy72 | ONEREAD-DONE | 2026-12-22 | replaced 35 sales (last 12 months + Alt's span per grade) with 114 from Alt; pop 35 grades
+typhlosion-breakthrough-holo-20 | ONEREAD-DONE | 2026-12-22 | replaced 7 sales (last 12 months + Alt's span per grade) with 71 from Alt; pop 26 grades

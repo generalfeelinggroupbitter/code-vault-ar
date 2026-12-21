@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 463548 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 463691 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -94428,15 +94428,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 2 sales, newest 2026-10-28 at $500
 
 ## 2015 Black Star Promos - XY English Powers Beyond Tins Latios Ex #XY72
-`latios-ex-star-promo-xy72` · checked 2026-12-20 · https://alt.xyz/itm/80020257-f2ca-46de-90be-be55398ff8f9/sold
+`latios-ex-star-promo-xy72` · checked 2026-12-22 · https://alt.xyz/itm/80020257-f2ca-46de-90be-be55398ff8f9/sold, https://alt.xyz/itm/afd2482e-6b8b-4064-8ce7-8c06b7396e01/sold
 
-- **PSA 10**: 13 sales, newest 2026-12-13 at $1,956
-- **PSA 9**: 11 sales, newest 2026-12-14 at $275
-- **PSA 8**: 6 sales, newest 2026-11-15 at $200
-- **PSA 6**: 1 sale, newest 2026-11-29 at $55
-- **CGC 10**: 1 sale, newest 2026-11-29 at $270
-- **CGC 9.5**: 1 sale, newest 2026-11-25 at $239
-- **CGC 8.5**: 2 sales, newest 2026-12-04 at $75
+- **PSA 10**: 15 sales, newest 2026-12-13 at $1,956
+- **PSA 9**: 14 sales, newest 2026-12-14 at $275
+- **PSA 8**: 16 sales, newest 2026-11-15 at $200
+- **PSA 7**: 10 sales, newest 2026-10-08 at $25
+- **PSA 6**: 9 sales, newest 2026-11-29 at $55
+- **PSA 5**: 6 sales, newest 2026-07-27 at $20
+- **PSA 3**: 1 sale, newest 2025-03-11 at $9
+- **PSA 1**: 4 sales, newest 2026-10-18 at $38
+- **CGC 10**: 2 sales, newest 2026-11-29 at $270
+- **CGC 9.5**: 2 sales, newest 2026-11-25 at $239
+- **CGC 9**: 5 sales, newest 2026-07-12 at $16
+- **CGC 8.5**: 7 sales, newest 2026-12-04 at $75
+- **CGC 8**: 11 sales, newest 2026-11-29 at $26
+- **BGS 6.5**: 1 sale, newest 2023-12-05 at $2
+- **CGC 5**: 1 sale, newest 2025-08-04 at $11
+- **CGC 6**: 1 sale, newest 2025-09-24 at $20
+- **CGC 6.5**: 1 sale, newest 2026-11-11 at $12
+- **CGC 7.5**: 7 sales, newest 2026-12-19 at $20
+- **CGC Authentic**: 1 sale, newest 2026-06-21 at $10
 
 ## 2015 Black Star Promos English Holo Error Holo Pattern Groudon #XY52
 `groudon-star-promo-error-holo-xy52` · checked 2026-12-20 · https://alt.xyz/itm/5ca01fa4-3d3e-4c1f-86cb-0a74dcae7f89/sold
@@ -94455,11 +94467,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 2 sales, newest 2026-11-07 at $250
 
 ## 2015 Breakthrough English Holo Typhlosion #20
-`typhlosion-breakthrough-holo-20` · checked 2026-12-20 · https://alt.xyz/itm/1c112415-b150-46d5-882a-b57843486bfd/sold
+`typhlosion-breakthrough-holo-20` · checked 2026-12-22 · https://alt.xyz/itm/1c112415-b150-46d5-882a-b57843486bfd/sold, https://alt.xyz/itm/696b8603-a4b2-4ac9-8f54-752fdfe72541/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-07 at $2,500
-- **PSA 9**: 4 sales, newest 2026-10-06 at $132
-- **PSA 8**: 1 sale, newest 2026-10-24 at $80
+- **PSA 10**: 16 sales, newest 2026-12-20 at $1,425
+- **PSA 9**: 16 sales, newest 2026-10-06 at $140
+- **PSA 8**: 16 sales, newest 2026-10-24 at $80
+- **PSA 7**: 6 sales, newest 2025-05-28 at $10
+- **PSA 6**: 2 sales, newest 2025-10-09 at $25
+- **PSA 3**: 1 sale, newest 2021-12-12 at $4
+- **CGC 10**: 1 sale, newest 2026-02-21 at $52
+- **CGC 9.5**: 1 sale, newest 2024-12-22 at $25
+- **CGC 8.5**: 3 sales, newest 2026-09-12 at $13
+- **CGC 8**: 2 sales, newest 2025-11-01 at $25
+- **BGS 8.5**: 1 sale, newest 2023-02-14 at $35
+- **CGC 5**: 1 sale, newest 2026-12-02 at $26
+- **CGC 5.5**: 1 sale, newest 2024-09-27 at $9
+- **CGC 6.5**: 1 sale, newest 2026-10-11 at $17
+- **CGC 7.5**: 1 sale, newest 2025-05-04 at $16
+- **CGC Authentic**: 2 sales, newest 2026-04-05 at $7
 
 ## 2015 Breakthrough English M Glalie Ex #156
 `m-glalie-ex-breakthrough-156` · checked 2026-12-20 · https://alt.xyz/itm/fe1d38a2-24b5-4f37-b47e-130b0b6fe4ec/sold
