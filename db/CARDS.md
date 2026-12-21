@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 452582 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 452636 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -90353,9 +90353,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 8 sales, newest 2026-12-13 at $97
 
 ## 2014 Pokémon Tidal Storm Japanese 1st Edition Mudkip #12
-`mudkip-japanese-tidal-storm-1st-edition-12` · checked 2026-12-20 · https://alt.xyz/itm/4df59992-05b6-4bce-b4c2-1453f9fb0fd9/sold
+`mudkip-japanese-tidal-storm-1st-edition-12` · checked 2026-12-22 · https://alt.xyz/itm/4df59992-05b6-4bce-b4c2-1453f9fb0fd9/sold, https://alt.xyz/itm/484e8dcc-b57a-4da8-a10e-65ffb017ec62/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-17 at $248
+- **PSA 9**: 10 sales, newest 2026-12-15 at $32
+- **PSA 8**: 1 sale, newest 2026-09-30 at $50
+- **PSA 7**: 1 sale, newest 2026-07-24 at $45
+- **CGC 10**: 6 sales, newest 2026-10-25 at $29
+- **CGC Pristine 10**: 2 sales, newest 2026-10-04 at $222
 
 ## 2014 Pokémon Tidal Storm Japanese 1st Edition Primal Kyogre Ex #73
 `primal-kyogre-ex-japanese-tidal-storm-1st-edition-73` · checked 2026-12-21 · https://alt.xyz/itm/1a2847a3-36e6-4cdc-b487-0bdbecc383c5/sold, https://alt.xyz/itm/4219d092-b877-4fbd-a6a4-85f1e0bc71fc/sold
@@ -90808,13 +90813,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7.5**: 3 sales, newest 2026-06-17 at $125
 
 ## 2014 Pokémon XY Black Star Promo Hoopa Ex Legendary Collection Hoopa Ex #XY85
-`hoopa-ex-star-legendary-collection-promo-xy85` · checked 2026-12-20 · https://alt.xyz/itm/d772bcf3-3070-41e1-8695-dc4d5d11224a/sold
+`hoopa-ex-star-legendary-collection-promo-xy85` · checked 2026-12-22 · https://alt.xyz/itm/d772bcf3-3070-41e1-8695-dc4d5d11224a/sold, https://alt.xyz/itm/f2ed9b05-688e-4c60-b92d-4409372e6589/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-22 at $560
-- **PSA 8**: 9 sales, newest 2026-11-12 at $100
-- **PSA 7**: 1 sale, newest 2026-11-01 at $67
-- **BGS 8.5**: 1 sale, newest 2026-10-18 at $400
-- **PSA 8.5**: 3 sales, newest 2026-10-08 at $95
+- **PSA 10**: 1 sale, newest 2024-07-30 at $50
+- **PSA 9**: 14 sales, newest 2026-11-26 at $186
+- **PSA 8**: 10 sales, newest 2026-12-02 at $105
+- **PSA 7**: 6 sales, newest 2026-11-29 at $55
+- **PSA 6**: 2 sales, newest 2026-02-27 at $30
+- **PSA 5**: 1 sale, newest 2026-01-05 at $25
+- **PSA 4**: 1 sale, newest 2025-09-16 at $18
+- **PSA 2**: 1 sale, newest 2026-05-11 at $21
+- **PSA 1**: 2 sales, newest 2026-11-19 at $68
+- **CGC 9.5**: 1 sale, newest 2024-04-28 at $23
+- **CGC 8.5**: 1 sale, newest 2026-09-27 at $31
+- **CGC 8**: 1 sale, newest 2026-11-15 at $23
+- **BGS 8.5**: 2 sales, newest 2026-10-18 at $400
+- **CGC 7.5**: 1 sale, newest 2026-03-14 at $14
+- **CGC Authentic**: 1 sale, newest 2026-03-22 at $13
+- **PSA 8.5**: 4 sales, newest 2026-10-08 at $95
 
 ## 2014 Pokémon XY Black Star Promo Palkia #XY75
 `palkia-star-promo-xy75` · checked 2026-12-21 · https://alt.xyz/itm/714e1711-1d5f-4c17-9af3-4d7031add1fc/sold, https://alt.xyz/itm/249f4109-fe36-4754-8e9d-bd7c4569b86a/sold
