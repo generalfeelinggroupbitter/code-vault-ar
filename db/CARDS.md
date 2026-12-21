@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 433937 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 434141 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -85054,22 +85054,39 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-10-22 at $100
 
 ## 2013 Pokémon Black and White Legendary Treasures Promo Cosmos Mega Box Exclusive Holo Charizard #19
-`charizard-legendary-treasures-promo-cosmos-holo-19` · checked 2026-12-20 · https://alt.xyz/itm/90383872-89a7-40aa-90ea-59bd5b638057/sold
+`charizard-legendary-treasures-promo-cosmos-holo-19` · checked 2026-12-21 · https://alt.xyz/itm/90383872-89a7-40aa-90ea-59bd5b638057/sold, https://alt.xyz/itm/32adac11-27b5-40b6-ad7e-1a95c91b9716/sold
 
+- **PSA 10**: 4 sales, newest 2026-03-11 at $23,500
 - **PSA 9**: 16 sales, newest 2026-12-11 at $1,042
-- **PSA 8**: 16 sales, newest 2026-12-15 at $300
-- **PSA 7**: 16 sales, newest 2026-12-16 at $300
-- **PSA 6**: 6 sales, newest 2026-12-16 at $144
-- **PSA 5**: 3 sales, newest 2026-11-02 at $75
-- **PSA 4**: 1 sale, newest 2026-10-23 at $86
-- **PSA 1**: 2 sales, newest 2026-10-27 at $200
-- **CGC 9**: 1 sale, newest 2026-11-25 at $499
-- **CGC 8.5**: 1 sale, newest 2026-10-25 at $264
-- **CGC 8**: 3 sales, newest 2026-12-18 at $350
-- **CGC 7**: 1 sale, newest 2026-09-28 at $165
-- **BGS 8**: 1 sale, newest 2026-11-27 at $750
-- **CGC 6**: 1 sale, newest 2026-10-07 at $90
-- **CGC 7.5**: 1 sale, newest 2026-12-02 at $138
+- **PSA 8**: 14 sales, newest 2026-12-15 at $300
+- **PSA 7**: 14 sales, newest 2026-12-16 at $300
+- **PSA 6**: 16 sales, newest 2026-12-16 at $144
+- **PSA 5**: 16 sales, newest 2026-11-02 at $75
+- **PSA 4**: 15 sales, newest 2026-10-23 at $86
+- **PSA 3**: 10 sales, newest 2026-07-19 at $100
+- **PSA 2**: 5 sales, newest 2026-09-06 at $46
+- **PSA 1**: 16 sales, newest 2026-10-27 at $200
+- **CGC 10**: 4 sales, newest 2026-03-16 at $2,000
+- **CGC 9.5**: 1 sale, newest 2026-03-23 at $260
+- **CGC 9**: 12 sales, newest 2026-11-25 at $499
+- **CGC 8.5**: 8 sales, newest 2026-10-25 at $264
+- **CGC 8**: 16 sales, newest 2026-12-18 at $350
+- **CGC 7**: 14 sales, newest 2026-09-28 at $165
+- **BGS 8.5**: 3 sales, newest 2026-09-12 at $345
+- **BGS 8**: 2 sales, newest 2026-11-27 at $750
+- **CGC 5**: 5 sales, newest 2026-07-12 at $38
+- **CGC 5.5**: 2 sales, newest 2026-08-16 at $48
+- **CGC 6**: 9 sales, newest 2026-10-07 at $90
+- **CGC 6.5**: 8 sales, newest 2026-06-28 at $47
+- **CGC 7.5**: 10 sales, newest 2026-12-02 at $138
+- **CGC Authentic**: 4 sales, newest 2026-08-16 at $43
+- **PSA 8.5**: 5 sales, newest 2026-06-28 at $400
+- **PSA Authentic**: 9 sales, newest 2026-11-15 at $552
+- **SGC 5**: 1 sale, newest 2024-01-02 at $15
+- **SGC 6**: 2 sales, newest 2026-06-18 at $50
+- **SGC 8**: 1 sale, newest 2025-05-15 at $85
+- **SGC 8.5**: 2 sales, newest 2025-12-18 at $96
+- **SGC 9**: 2 sales, newest 2025-08-29 at $355
 
 ## 2013 Pokémon Black and White Legendary Treasures Promos Build-A-Bear Workshop Charmander #17
 `charmander-legendary-treasures-promo-17` · checked 2026-12-21 · https://alt.xyz/itm/5e854360-42cc-4494-806d-9285d49186a8/sold, https://alt.xyz/itm/9ebae150-2245-4995-b7be-7434020af7d8/sold
@@ -87633,10 +87650,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-10-23 at $55
 
 ## 2013 Pokémon Megalo Cannon Japanese Jirachi #79
-`jirachi-japanese-megalo-cannon-79` · checked 2026-12-20 · https://alt.xyz/itm/e63c6f7e-0162-42b5-8077-cb3226e03a24/sold
+`jirachi-japanese-megalo-cannon-79` · checked 2026-12-21 · https://alt.xyz/itm/e63c6f7e-0162-42b5-8077-cb3226e03a24/sold, https://alt.xyz/itm/de15abfe-c4eb-4763-9acb-67a8d1984030/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-06 at $1,600
-- **PSA 9**: 1 sale, newest 2026-11-22 at $320
+- **PSA 10**: 16 sales, newest 2026-12-06 at $1,600
+- **PSA 9**: 11 sales, newest 2026-11-22 at $320
+- **PSA 8**: 1 sale, newest 2023-05-21 at $74
+- **PSA 7**: 1 sale, newest 2026-05-31 at $106
+- **PSA 2**: 1 sale, newest 2026-07-23 at $100
+- **CGC 6**: 1 sale, newest 2023-12-10 at $7
+- **CGC 7.5**: 1 sale, newest 2026-04-19 at $60
 
 ## 2013 Pokémon Plasma Freeze Crosshatch Holo Staff State/Providence/Territorychampionships Leafeon #11
 `leafeon-plasma-freeze-staff-holo-11` · checked 2026-12-21 · https://alt.xyz/itm/a354f279-40ab-472c-ade2-4dbb07ef087c/sold, https://alt.xyz/itm/beb32078-b456-4bee-a23a-9ec809fc661d/sold
