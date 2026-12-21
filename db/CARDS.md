@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 434384 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 434507 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -85259,10 +85259,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-11-20 at $50
 
 ## 2013 Pokémon Black and White Legendary Treasures Radiant Collection Purrloin #RC13
-`purrloin-legendary-treasures-rc13` · checked 2026-12-20 · https://alt.xyz/itm/83153559-7bc4-44f8-8e21-2c64a9812fe8/sold
+`purrloin-legendary-treasures-rc13` · checked 2026-12-21 · https://alt.xyz/itm/83153559-7bc4-44f8-8e21-2c64a9812fe8/sold, https://alt.xyz/itm/de42caa7-72d7-4965-92d5-fdd5a5774c1e/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-12 at $2,150
-- **PSA 8**: 1 sale, newest 2026-10-12 at $70
+- **PSA 10**: 7 sales, newest 2026-12-12 at $2,150
+- **PSA 9**: 16 sales, newest 2026-07-28 at $92
+- **PSA 8**: 16 sales, newest 2026-10-12 at $70
+- **PSA 7**: 5 sales, newest 2026-07-31 at $24
+- **PSA 6**: 4 sales, newest 2026-10-29 at $18
+- **PSA 5**: 2 sales, newest 2026-10-25 at $33
+- **CGC 10**: 1 sale, newest 2025-01-22 at $45
+- **CGC 9**: 8 sales, newest 2026-12-06 at $34
+- **CGC 8.5**: 14 sales, newest 2026-12-06 at $16
+- **CGC 8**: 2 sales, newest 2026-11-16 at $23
+- **BGS 9**: 1 sale, newest 2023-04-03 at $16
+- **CGC Authentic**: 15 sales, newest 2026-10-11 at $8
 
 ## 2013 Pokémon Black and White Legendary Treasures Radiant Collection Ralts #RC8
 `ralts-legendary-treasures-rc8` · checked 2026-12-21 · https://alt.xyz/itm/be0fbd8d-691b-413a-9b01-67ffdcaf317f/sold, https://alt.xyz/itm/8598069e-ca41-4126-b3eb-667c5fc76a8b/sold
@@ -86666,11 +86676,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 3 sales, newest 2026-11-24 at $280
 
 ## 2013 Pokémon Black and White Promos Japanese Battle Carnival Mew #220
-`mew-japanese-promo-220` · checked 2026-12-20 · https://alt.xyz/itm/c634b3c4-3879-49b6-a21e-d9a9d92f14f2/sold
+`mew-japanese-promo-220` · checked 2026-12-21 · https://alt.xyz/itm/c634b3c4-3879-49b6-a21e-d9a9d92f14f2/sold, https://alt.xyz/itm/3c3b6b33-28d3-4c4b-8c2e-4c11d6416505/sold
 
-- **PSA 10**: 12 sales, newest 2026-12-16 at $1,025
-- **PSA 9**: 4 sales, newest 2026-12-04 at $362
-- **PSA 6**: 1 sale, newest 2026-10-21 at $399
+- **PSA 10**: 16 sales, newest 2026-12-16 at $1,025
+- **PSA 9**: 14 sales, newest 2026-12-04 at $362
+- **PSA 8**: 10 sales, newest 2026-09-01 at $460
+- **PSA 6**: 2 sales, newest 2026-10-21 at $399
+- **PSA 5**: 1 sale, newest 2021-07-21 at $63
+- **CGC 10**: 1 sale, newest 2025-10-05 at $200
+- **CGC 9**: 1 sale, newest 2026-03-01 at $324
+- **CGC 8.5**: 3 sales, newest 2025-09-11 at $150
+- **PSA Authentic**: 3 sales, newest 2024-10-16 at $807
 
 ## 2013 Pokémon Black and White Promos Japanese Battle Carnival Spring Darkrai Ex #BWP
 `darkrai-ex-japanese-promo-bwp` · checked 2026-12-20 · https://alt.xyz/itm/2dc19132-60e7-4987-96f1-8886d83bf5cc/sold

@@ -11371,3 +11371,5 @@ latias-ex-plasma-freeze-holo-85 | ONEREAD-DONE | 2026-12-21 | replaced 4 sales (
 golden-magikarp-center-nagoya-celebration-campaign-lottery-sticker | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 4 from Alt; pop 8 grades
 gyarados-legendary-treasures-31 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 35 from Alt; pop 20 grades
 genesect-ex-japanese-megalo-cannon-1st-edition-78 | ONEREAD-DONE | 2026-12-21 | replaced 11 sales (last 12 months + Alt's span per grade) with 43 from Alt; pop 18 grades
+purrloin-legendary-treasures-rc13 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 91 from Alt; pop 23 grades
+mew-japanese-promo-220 | ONEREAD-DONE | 2026-12-21 | replaced 17 sales (last 12 months + Alt's span per grade) with 51 from Alt; pop 22 grades
