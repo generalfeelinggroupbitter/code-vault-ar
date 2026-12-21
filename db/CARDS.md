@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 438447 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 438536 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -87534,10 +87534,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-18 at $193
 
 ## 2013 Pokémon Ex Battle Boost 1st Edition Japanese Ninetales #13
-`ninetales-japanese-ex-battle-boost-1st-edition-13` · checked 2026-12-20 · https://alt.xyz/itm/5b84cdfd-e95e-4ca7-9593-6c9cd50d4ebb/sold
+`ninetales-japanese-ex-battle-boost-1st-edition-13` · checked 2026-12-21 · https://alt.xyz/itm/5b84cdfd-e95e-4ca7-9593-6c9cd50d4ebb/sold, https://alt.xyz/itm/07b844aa-8894-4d54-a313-6da3a7582e3a/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-09 at $420
-- **CGC 10**: 1 sale, newest 2026-10-18 at $90
+- **PSA 10**: 16 sales, newest 2026-12-09 at $420
+- **PSA 9**: 6 sales, newest 2026-08-08 at $66
+- **PSA 8**: 1 sale, newest 2024-07-21 at $14
+- **CGC 10**: 7 sales, newest 2026-10-18 at $90
+- **CGC 9.5**: 1 sale, newest 2026-02-01 at $14
+- **CGC 8.5**: 1 sale, newest 2026-10-12 at $12
 
 ## 2013 Pokémon Ex Battle Boost 1st Edition Japanese Oshawott #29
 `oshawott-japanese-ex-battle-boost-1st-edition-29` · checked 2026-12-20 · https://alt.xyz/itm/70bcfbdf-6016-4518-8115-1112084b899d/sold
@@ -88060,11 +88064,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 5**: 1 sale, newest 2026-11-05 at $150
 
 ## 2013 Pokémon Japanese Shiny Collection 1st Edition Growlithe #4
-`growlithe-japanese-shiny-collection-1st-edition-4` · checked 2026-12-20 · https://alt.xyz/itm/418cd10f-503b-495a-97ce-20547c2ad63b/sold
+`growlithe-japanese-shiny-collection-1st-edition-4` · checked 2026-12-21 · https://alt.xyz/itm/418cd10f-503b-495a-97ce-20547c2ad63b/sold, https://alt.xyz/itm/646179e7-7b2b-4c2a-858b-9ec54a98c132/sold
 
-- **PSA 10**: 12 sales, newest 2026-12-08 at $308
-- **PSA 9**: 7 sales, newest 2026-12-18 at $157
-- **CGC 9**: 1 sale, newest 2026-11-01 at $50
+- **PSA 10**: 16 sales, newest 2026-12-08 at $308
+- **PSA 9**: 16 sales, newest 2026-12-18 at $157
+- **PSA 8**: 12 sales, newest 2026-06-14 at $49
+- **PSA 6**: 4 sales, newest 2026-10-25 at $27
+- **PSA 5**: 1 sale, newest 2026-08-20 at $21
+- **CGC 10**: 5 sales, newest 2026-05-24 at $108
+- **CGC 9.5**: 4 sales, newest 2026-05-20 at $50
+- **CGC 9**: 2 sales, newest 2026-11-01 at $50
+- **CGC 8.5**: 5 sales, newest 2026-07-26 at $28
+- **CGC 8**: 3 sales, newest 2026-07-19 at $22
+- **CGC 7**: 1 sale, newest 2026-03-22 at $11
+- **BGS 10**: 1 sale, newest 2024-06-09 at $98
+- **CGC 5.5**: 3 sales, newest 2026-05-03 at $18
+- **CGC 6.5**: 1 sale, newest 2026-09-20 at $22
+- **CGC 7.5**: 2 sales, newest 2025-07-13 at $20
+- **CGC Pristine 10**: 3 sales, newest 2026-03-27 at $230
 
 ## 2013 Pokémon Japanese XY Beginning Set Greninja-Holo #14
 `greninja-holo-japanese-beginning-set-holo-14` · checked 2026-12-21 · https://alt.xyz/itm/24b50e20-fabd-409e-9bcc-799bec80890e/sold, https://alt.xyz/itm/2122a0ed-4467-488e-9936-4fecc855243b/sold

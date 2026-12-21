@@ -11477,3 +11477,5 @@ kanto-starters-hanafuda | ONEREAD-DONE | 2026-12-21 | replaced 17 sales (last 12
 emolga-ex-japanese-collection-first-62 | ONEREAD-DONE | 2026-12-21 | replaced 7 sales (last 12 months + Alt's span per grade) with 38 from Alt; pop 13 grades
 piplup-japanese-shiny-collection-holo-6 | ONEREAD-DONE | 2026-12-21 | replaced 19 sales (last 12 months + Alt's span per grade) with 59 from Alt; pop 21 grades
 tornadus-ex-promo-staff-prerelease-bw96 | ONEREAD-DONE | 2026-12-21 | replaced 9 sales (last 12 months + Alt's span per grade) with 56 from Alt; pop 16 grades
+ninetales-japanese-ex-battle-boost-1st-edition-13 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 32 from Alt; pop 11 grades
+growlithe-japanese-shiny-collection-1st-edition-4 | ONEREAD-DONE | 2026-12-21 | replaced 20 sales (last 12 months + Alt's span per grade) with 79 from Alt; pop 24 grades
