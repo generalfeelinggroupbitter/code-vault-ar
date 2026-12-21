@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 437862 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 437878 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -85199,10 +85199,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 5**: 1 sale, newest 2025-05-13 at $7
 
 ## 2013 Pokémon Black and White Legendary Treasures Moltres-Reverse Foil #22
-`moltres-reverse-foil-legendary-treasures-reverse-holo-22` · checked 2026-12-20 · https://alt.xyz/itm/9af83ea9-6890-49cd-98f3-aa411ae75788/sold
+`moltres-reverse-foil-legendary-treasures-reverse-holo-22` · checked 2026-12-21 · https://alt.xyz/itm/9af83ea9-6890-49cd-98f3-aa411ae75788/sold, https://alt.xyz/itm/9b347e09-6f0c-489b-90e6-fea0bac3353c/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-16 at $550
-- **PSA 8**: 1 sale, newest 2026-10-22 at $100
+- **PSA 10**: 4 sales, newest 2025-02-06 at $161
+- **PSA 9**: 6 sales, newest 2026-10-16 at $550
+- **PSA 8**: 3 sales, newest 2026-10-22 at $100
+- **PSA 7**: 1 sale, newest 2022-02-21 at $41
 
 ## 2013 Pokémon Black and White Legendary Treasures Promo Cosmos Mega Box Exclusive Holo Charizard #19
 `charizard-legendary-treasures-promo-cosmos-holo-19` · checked 2026-12-21 · https://alt.xyz/itm/90383872-89a7-40aa-90ea-59bd5b638057/sold, https://alt.xyz/itm/32adac11-27b5-40b6-ad7e-1a95c91b9716/sold
@@ -87560,9 +87562,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2026-08-23 at $29
 
 ## 2013 Pokémon Ex Battle Boost Unlimited Japanese Reshiram #20
-`reshiram-japanese-ex-battle-boost-20` · checked 2026-12-20 · https://alt.xyz/itm/94d47739-bfb4-45b3-b0da-f0cc197324c4/sold
+`reshiram-japanese-ex-battle-boost-20` · checked 2026-12-21 · https://alt.xyz/itm/94d47739-bfb4-45b3-b0da-f0cc197324c4/sold, https://alt.xyz/itm/ad411700-e056-43f0-a4bb-65418422f148/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-11 at $500
+- **PSA 10**: 4 sales, newest 2026-12-11 at $500
+- **PSA 9**: 1 sale, newest 2026-08-15 at $127
+- **BGS 9.5**: 1 sale, newest 2022-05-01 at $46
 
 ## 2013 Pokémon Hanafuda (2013) - Japanese June Butterfree/Vileplume
 `butterfree-vileplume-japanese-hanafuda-2013` · checked 2026-12-20 · https://alt.xyz/itm/5e09af0c-6bd7-4687-a3dc-0648aee7412c/sold

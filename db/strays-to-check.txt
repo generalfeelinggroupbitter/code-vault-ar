@@ -2343,3 +2343,5 @@ magikarp-japanese-promo-210 | PSA 10 | $33 | 2024-08-11 | Alt-reported eBay (auc
 magikarp-japanese-promo-210 | PSA 10 | $40 | 2024-07-10 | Alt-reported eBay (best offer) | grade median $338 | OPEN
 magikarp-japanese-promo-210 | PSA 9 | $18 | 2024-06-09 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $82 | OPEN
 magikarp-japanese-promo-210 | PSA 8 | $10 | 2024-05-04 | Alt-reported eBay (auction) | grade median $44 | OPEN
+reshiram-japanese-ex-battle-boost-20 | PSA 10 | $68 | 2024-07-27 | Alt-reported eBay (auction) | grade median $284 | OPEN
+reshiram-japanese-ex-battle-boost-20 | PSA 10 | $65 | 2024-06-15 | Alt-reported eBay (auction) | grade median $284 | OPEN
