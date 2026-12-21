@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 442470 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 442557 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -88070,10 +88070,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 6 sales, newest 2026-05-03 at $47
 
 ## 2013 Pokémon Hanafuda (2013) Japanese February Hitmonchan/Hitmonlee
-`hitmonchan-hitmonlee-japanese-hanafuda-2013` · checked 2026-12-20 · https://alt.xyz/itm/4b6f409c-9b64-4e43-b308-a1fab980e687/sold
+`hitmonchan-hitmonlee-japanese-hanafuda-2013` · checked 2026-12-21 · https://alt.xyz/itm/4b6f409c-9b64-4e43-b308-a1fab980e687/sold, https://alt.xyz/itm/58a952d0-ed76-4517-9d21-d17bbd31cecd/sold
 
-- **PSA 10**: 13 sales, newest 2026-12-15 at $130
-- **PSA 9**: 1 sale, newest 2026-11-28 at $53
+- **PSA 10**: 16 sales, newest 2026-12-15 at $130
+- **PSA 9**: 16 sales, newest 2026-11-28 at $53
+- **PSA 8**: 3 sales, newest 2026-06-17 at $25
+- **PSA 7**: 2 sales, newest 2025-07-11 at $45
+- **CGC 10**: 7 sales, newest 2026-05-03 at $38
+- **CGC Pristine 10**: 12 sales, newest 2026-11-17 at $100
 
 ## 2013 Pokémon Hanafuda (2013) Japanese July Electabuzz/Scyther
 `electabuzz-scyther-japanese-hanafuda-2013` · checked 2026-12-21 · https://alt.xyz/itm/3f9c9fcb-035d-40c4-bbca-672661297756/sold, https://alt.xyz/itm/97291434-bcaf-41d7-bd12-32f58de34524/sold
@@ -88226,10 +88230,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 9 sales, newest 2026-12-01 at $110
 
 ## 2013 Pokémon Hanafuda Kanto April Pidgeot/Pidgey
-`pidgeot-pidgey-hanafuda` · checked 2026-12-20 · https://alt.xyz/itm/82f27238-294f-4328-9a02-ed6e3ab8c351/sold
+`pidgeot-pidgey-hanafuda` · checked 2026-12-21 · https://alt.xyz/itm/82f27238-294f-4328-9a02-ed6e3ab8c351/sold, https://alt.xyz/itm/49168c4e-e894-4c7a-a0c9-2f1a6310c969/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-17 at $78
-- **PSA 9**: 1 sale, newest 2026-12-01 at $65
+- **PSA 10**: 16 sales, newest 2026-12-17 at $78
+- **PSA 9**: 16 sales, newest 2026-12-06 at $16
+- **PSA 8**: 2 sales, newest 2026-09-20 at $41
+- **PSA 7**: 2 sales, newest 2026-08-07 at $30
+- **CGC 10**: 11 sales, newest 2026-08-02 at $23
+- **CGC 8**: 2 sales, newest 2026-07-09 at $26
+- **CGC Pristine 10**: 4 sales, newest 2026-10-13 at $139
 
 ## 2013 Pokémon Hanafuda Kanto December Eevee/Flareon/Jolteon/Vaporeon
 `eevee-flareon-jolteon-vaporeon-hanafuda-kanto` · checked 2026-12-21 · https://alt.xyz/itm/0dde3cc4-fcb0-411d-9bed-963380b963c6/sold, https://alt.xyz/itm/84bcaa26-3713-4d0c-b288-dbda72f42eec/sold
