@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 443871 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 444096 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -91356,31 +91356,47 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2026-12-07 at $66
 
 ## 2014 Pokémon XY Phantom Forces Ultra Rare Gengar Ex #114
-`gengar-ex-phantom-forces-114` · checked 2026-12-20 · https://alt.xyz/itm/3afb167a-c247-4dac-8ce4-a6520ac00100/sold
+`gengar-ex-phantom-forces-114` · checked 2026-12-21 · https://alt.xyz/itm/3afb167a-c247-4dac-8ce4-a6520ac00100/sold, https://alt.xyz/itm/c9a37db8-6866-4e1e-9d22-a96372bb8dc4/sold
 
-- **PSA 10**: 11 sales, newest 2026-12-18 at $43,200
-- **PSA 9**: 16 sales, newest 2026-12-06 at $4,440
-- **PSA 8**: 16 sales, newest 2026-12-16 at $1,400
-- **PSA 7**: 16 sales, newest 2026-12-19 at $752
-- **PSA 6**: 16 sales, newest 2026-12-16 at $520
-- **PSA 5**: 16 sales, newest 2026-12-16 at $403
-- **PSA 4**: 6 sales, newest 2026-12-16 at $420
-- **PSA 3**: 3 sales, newest 2026-11-22 at $305
-- **PSA 2**: 3 sales, newest 2026-12-14 at $263
+- **PSA 10**: 13 sales, newest 2026-12-03 at $71,438
+- **PSA 9**: 14 sales, newest 2026-12-06 at $4,440
+- **PSA 8**: 14 sales, newest 2026-12-16 at $1,400
+- **PSA 7**: 15 sales, newest 2026-12-19 at $752
+- **PSA 6**: 13 sales, newest 2026-12-16 at $520
+- **PSA 5**: 15 sales, newest 2026-12-16 at $403
+- **PSA 4**: 14 sales, newest 2026-12-16 at $420
+- **PSA 3**: 15 sales, newest 2026-12-20 at $255
+- **PSA 2**: 15 sales, newest 2026-12-14 at $263
 - **PSA 1**: 16 sales, newest 2026-12-15 at $360
-- **CGC 9**: 1 sale, newest 2026-11-01 at $1,850
-- **CGC 8.5**: 11 sales, newest 2026-12-06 at $923
-- **CGC 8**: 12 sales, newest 2026-12-13 at $576
-- **CGC 7**: 4 sales, newest 2026-11-15 at $364
-- **BGS 9**: 2 sales, newest 2026-12-13 at $2,640
-- **BGS 8.5**: 6 sales, newest 2026-12-17 at $1,200
-- **BGS 8**: 4 sales, newest 2026-11-20 at $836
-- **BGS 6.5**: 1 sale, newest 2026-12-06 at $432
-- **CGC 4**: 3 sales, newest 2026-10-08 at $285
-- **CGC 5**: 2 sales, newest 2026-12-18 at $275
-- **CGC 6**: 2 sales, newest 2026-12-15 at $442
-- **CGC 7.5**: 7 sales, newest 2026-11-22 at $456
-- **PSA 1.5**: 1 sale, newest 2026-10-08 at $530
+- **CGC 10**: 4 sales, newest 2026-04-14 at $7,495
+- **CGC 9.5**: 2 sales, newest 2026-01-07 at $1,900
+- **CGC 9**: 15 sales, newest 2026-11-01 at $1,850
+- **CGC 8.5**: 15 sales, newest 2026-12-06 at $923
+- **CGC 8**: 16 sales, newest 2026-12-13 at $576
+- **CGC 7**: 9 sales, newest 2026-11-15 at $364
+- **BGS 9**: 11 sales, newest 2026-12-13 at $2,640
+- **BGS 8.5**: 13 sales, newest 2026-12-17 at $1,200
+- **BGS 8**: 12 sales, newest 2026-11-20 at $836
+- **BGS 3.5**: 3 sales, newest 2025-09-06 at $255
+- **BGS 4**: 1 sale, newest 2025-04-10 at $200
+- **BGS 6.5**: 2 sales, newest 2026-12-06 at $432
+- **BGS 7**: 1 sale, newest 2026-03-10 at $500
+- **BGS 7.5**: 5 sales, newest 2026-04-21 at $605
+- **BGS Authentic**: 1 sale, newest 2026-07-06 at $170
+- **CGC 1**: 2 sales, newest 2026-08-31 at $250
+- **CGC 4**: 5 sales, newest 2026-10-08 at $285
+- **CGC 4.5**: 2 sales, newest 2025-08-22 at $260
+- **CGC 5**: 7 sales, newest 2026-09-27 at $252
+- **CGC 5.5**: 4 sales, newest 2026-09-14 at $499
+- **CGC 6**: 7 sales, newest 2026-12-15 at $442
+- **CGC 6.5**: 3 sales, newest 2026-09-02 at $550
+- **CGC 7.5**: 16 sales, newest 2026-11-22 at $456
+- **CGC Authentic**: 1 sale, newest 2026-05-03 at $372
+- **PSA 1.5**: 3 sales, newest 2026-10-08 at $530
+- **PSA 8.5**: 4 sales, newest 2026-06-08 at $1,825
+- **PSA Authentic**: 2 sales, newest 2025-11-17 at $960
+- **SGC 3**: 1 sale, newest 2025-09-01 at $206
+- **SGC 8**: 4 sales, newest 2025-12-30 at $685
 
 ## 2014 Pokémon XY Phantom Forces Ultra Rare M Gengar Ex #121
 `m-gengar-ex-phantom-forces-121` · checked 2026-12-20 · https://alt.xyz/itm/7905d31d-8b0c-4aaa-acb6-8d15221e3de1/sold
@@ -91877,19 +91893,31 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 3 sales, newest 2026-11-30 at $80
 
 ## 2014 Pokémon XY Venusaur Ex #141
-`venusaur-ex-141` · checked 2026-12-20 · https://alt.xyz/itm/4ebde3ca-c985-4c7c-bb1c-3633924b03eb/sold, https://alt.xyz/itm/228b5352-34de-4afd-9f1e-512afcebb9ae/sold
+`venusaur-ex-141` · checked 2026-12-21 · https://alt.xyz/itm/4ebde3ca-c985-4c7c-bb1c-3633924b03eb/sold, https://alt.xyz/itm/228b5352-34de-4afd-9f1e-512afcebb9ae/sold, https://alt.xyz/itm/2cddb78d-a4b5-4ce3-8676-b4d533bf1e98/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-01 at $30,600
+- **PSA 10**: 8 sales, newest 2026-11-01 at $30,600
 - **PSA 9**: 16 sales, newest 2026-12-06 at $504
-- **PSA 8**: 15 sales, newest 2026-12-13 at $188
-- **PSA 7**: 6 sales, newest 2026-11-17 at $225
-- **PSA 6**: 5 sales, newest 2026-11-23 at $150
-- **PSA 5**: 2 sales, newest 2026-10-09 at $85
-- **PSA 1**: 1 sale, newest 2026-10-31 at $81
-- **CGC 8.5**: 1 sale, newest 2026-10-19 at $137
-- **CGC 8**: 5 sales, newest 2026-12-17 at $167
-- **BGS 8.5**: 1 sale, newest 2026-09-23 at $225
-- **CGC 7.5**: 2 sales, newest 2026-11-23 at $159
+- **PSA 8**: 14 sales, newest 2026-12-13 at $188
+- **PSA 7**: 16 sales, newest 2026-11-17 at $225
+- **PSA 6**: 15 sales, newest 2026-11-23 at $150
+- **PSA 5**: 8 sales, newest 2026-10-09 at $85
+- **PSA 4**: 4 sales, newest 2026-12-01 at $24
+- **PSA 3**: 2 sales, newest 2026-11-29 at $31
+- **PSA 2**: 1 sale, newest 2026-05-09 at $29
+- **PSA 1**: 6 sales, newest 2026-10-31 at $81
+- **CGC 9**: 2 sales, newest 2024-11-16 at $95
+- **CGC 8.5**: 15 sales, newest 2026-10-19 at $137
+- **CGC 8**: 15 sales, newest 2026-12-06 at $89
+- **BGS 8.5**: 7 sales, newest 2026-03-24 at $140
+- **BGS 8**: 2 sales, newest 2025-10-09 at $60
+- **CGC 2.5**: 1 sale, newest 2026-11-08 at $16
+- **CGC 6**: 1 sale, newest 2025-09-01 at $41
+- **CGC 6.5**: 1 sale, newest 2026-06-11 at $44
+- **CGC 7.5**: 4 sales, newest 2026-11-23 at $159
+- **PSA 8.5**: 1 sale, newest 2025-07-08 at $150
+- **SGC 8**: 1 sale, newest 2023-06-28 at $30
+- **SGC 9**: 1 sale, newest 2023-12-19 at $26
+- **SGC 9.5**: 1 sale, newest 2022-03-02 at $90
 
 ## 2014 Pokémon XY Wild Blaze Japanese 1st Edition M Charizard Ex #88
 `m-charizard-ex-japanese-wild-blaze-1st-edition-88` · checked 2026-12-20 · https://alt.xyz/itm/4a8cdbe2-fd9b-410d-af16-14246a413063/sold

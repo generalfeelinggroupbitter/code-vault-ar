@@ -11648,3 +11648,5 @@ genesect-star-promo-bw99 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12
 squirtle-korean-blastoise-kyurem-ex-combo-deck-1 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 2 from Alt
 no-1-trainer-world-championships | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 11 from Alt; pop 5 grades
 rayquaza-steam-siege-three-pack-blister-promo-xy141 | ONEREAD-DONE | 2026-12-21 | replaced 50 sales (last 12 months + Alt's span per grade) with 115 from Alt; pop 36 grades
+venusaur-ex-141 | ONEREAD-DONE | 2026-12-21 | replaced 57 sales (last 12 months + Alt's span per grade) with 142 from Alt; pop 31 grades
+gengar-ex-phantom-forces-114 | ONEREAD-DONE | 2026-12-21 | replaced 175 sales (last 12 months + Alt's span per grade) with 315 from Alt; pop 48 grades
