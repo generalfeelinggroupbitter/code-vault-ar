@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 454719 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 454770 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -89779,9 +89779,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 2 sales, newest 2026-11-19 at $90
 
 ## 2014 Pokémon Gaia Volcano 1st Edition Japanese Aggron Ex #45
-`aggron-ex-japanese-gaia-volcano-1st-edition-45` · checked 2026-12-20 · https://alt.xyz/itm/6069d392-3db1-4ee7-bf00-8c3da9a6e676/sold
+`aggron-ex-japanese-gaia-volcano-1st-edition-45` · checked 2026-12-22 · https://alt.xyz/itm/6069d392-3db1-4ee7-bf00-8c3da9a6e676/sold, https://alt.xyz/itm/a296dbfd-a8d1-40c2-90ab-a27c645c6d99/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-16 at $211
+- **PSA 10**: 16 sales, newest 2026-12-16 at $211
+- **PSA 9**: 6 sales, newest 2026-07-21 at $40
+- **PSA 7**: 1 sale, newest 2023-07-17 at $8
+- **PSA 5**: 1 sale, newest 2022-03-13 at $1
+- **CGC 10**: 2 sales, newest 2025-07-27 at $16
+- **CGC 7**: 1 sale, newest 2026-04-27 at $10
+- **BGS 9.5**: 3 sales, newest 2026-10-17 at $23
+- **CGC 6**: 1 sale, newest 2024-10-13 at $9
+- **CGC 7.5**: 1 sale, newest 2025-08-11 at $13
+- **CGC Pristine 10**: 5 sales, newest 2026-02-09 at $31
 
 ## 2014 Pokémon Gaia Volcano 1st Edition Japanese Blaziken #20
 `blaziken-japanese-gaia-volcano-1st-edition-20` · checked 2026-12-20 · https://alt.xyz/itm/fdd2639e-f8a9-477d-9bb3-cae721f520e3/sold
@@ -89859,9 +89868,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 2 sales, newest 2026-08-31 at $14
 
 ## 2014 Pokémon Gaia Volcano 1st Edition Japanese Treecko #3
-`treecko-japanese-gaia-volcano-1st-edition-3` · checked 2026-12-20 · https://alt.xyz/itm/49c91dba-9d6d-4f4d-8949-d577c427e6af/sold
+`treecko-japanese-gaia-volcano-1st-edition-3` · checked 2026-12-22 · https://alt.xyz/itm/49c91dba-9d6d-4f4d-8949-d577c427e6af/sold, https://alt.xyz/itm/2a7281ba-77f6-408a-92ba-2b2f3c096191/sold
 
-- **PSA 10**: 8 sales, newest 2026-10-21 at $130
+- **PSA 10**: 12 sales, newest 2026-10-21 at $130
+- **PSA 9**: 3 sales, newest 2026-12-06 at $14
+- **PSA 8**: 1 sale, newest 2026-09-06 at $16
+- **CGC 10**: 3 sales, newest 2026-06-16 at $80
+- **CGC 9**: 1 sale, newest 2026-04-12 at $11
+- **CGC 8.5**: 1 sale, newest 2026-04-26 at $6
+- **CGC Pristine 10**: 4 sales, newest 2026-10-24 at $100
 
 ## 2014 Pokémon Gaia Volcano 1st Edition Japanese Trevenant Ex #11
 `trevenant-ex-japanese-gaia-volcano-1st-edition-11` · checked 2026-12-20 · https://alt.xyz/itm/f82ba0df-0b2d-497c-965a-9a6798ba65e6/sold

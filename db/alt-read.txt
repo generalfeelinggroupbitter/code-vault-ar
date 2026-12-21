@@ -11886,3 +11886,5 @@ ludicolo-holo-japanese-tidal-storm-holo-6 | ONEREAD-DONE | 2026-12-22 | replaced
 raichu-holo-43 | ONEREAD-DONE | 2026-12-22 | replaced 4 sales (last 12 months + Alt's span per grade) with 29 from Alt; pop 20 grades
 hydreigon-japanese-phantom-gate-1st-edition-65 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 19 from Alt; pop 8 grades
 victreebel-r-japanese-rising-fist-1st-edition-3 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 18 from Alt; pop 8 grades
+aggron-ex-japanese-gaia-volcano-1st-edition-45 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 37 from Alt; pop 14 grades
+treecko-japanese-gaia-volcano-1st-edition-3 | ONEREAD-DONE | 2026-12-22 | replaced 8 sales (last 12 months + Alt's span per grade) with 25 from Alt; pop 9 grades
