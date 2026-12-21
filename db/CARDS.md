@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 449989 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 450088 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -90362,18 +90362,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-07-12 at $110
 
 ## 2014 Pokémon Wild Blaze Japanese 1st Edition M Charizard Ex #055
-`m-charizard-ex-japanese-wild-blaze-1st-edition-55` · checked 2026-12-20 · https://alt.xyz/itm/e7a96d0c-acd7-491c-b164-f671adb6758d/sold
+`m-charizard-ex-japanese-wild-blaze-1st-edition-55` · checked 2026-12-21 · https://alt.xyz/itm/e7a96d0c-acd7-491c-b164-f671adb6758d/sold, https://alt.xyz/itm/a76b3cec-0e7c-4005-a7bd-578ce0422fa1/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-15 at $750
-- **PSA 9**: 6 sales, newest 2026-12-07 at $200
-- **PSA 8**: 4 sales, newest 2026-12-05 at $96
-- **PSA 7**: 1 sale, newest 2026-09-27 at $56
-- **PSA 1**: 2 sales, newest 2026-10-08 at $155
-- **CGC 10**: 1 sale, newest 2026-11-06 at $410
-- **CGC 9**: 1 sale, newest 2026-12-16 at $185
-- **CGC 8.5**: 2 sales, newest 2026-11-27 at $145
-- **CGC 8**: 1 sale, newest 2026-10-18 at $98
-- **CGC 5.5**: 1 sale, newest 2026-09-27 at $70
+- **PSA 9**: 16 sales, newest 2026-12-07 at $200
+- **PSA 8**: 16 sales, newest 2026-12-05 at $96
+- **PSA 7**: 14 sales, newest 2026-12-19 at $80
+- **PSA 6**: 11 sales, newest 2026-07-17 at $54
+- **PSA 5**: 10 sales, newest 2026-08-20 at $69
+- **PSA 4**: 3 sales, newest 2024-12-19 at $66
+- **PSA 2**: 1 sale, newest 2026-11-29 at $33
+- **PSA 1**: 12 sales, newest 2026-10-08 at $155
+- **CGC 10**: 5 sales, newest 2026-11-06 at $410
+- **CGC 9.5**: 2 sales, newest 2026-06-09 at $260
+- **CGC 9**: 4 sales, newest 2026-12-16 at $185
+- **CGC 8.5**: 5 sales, newest 2026-11-27 at $145
+- **CGC 8**: 2 sales, newest 2026-10-18 at $98
+- **BGS 9.5**: 1 sale, newest 2021-12-16 at $82
+- **CGC 4.5**: 1 sale, newest 2026-10-18 at $28
+- **CGC 5**: 1 sale, newest 2026-11-29 at $31
+- **CGC 5.5**: 2 sales, newest 2026-09-27 at $70
+- **CGC 6**: 2 sales, newest 2026-11-15 at $29
+- **CGC 7.5**: 1 sale, newest 2024-07-19 at $50
+- **CGC Authentic**: 2 sales, newest 2026-09-13 at $101
+- **CGC Pristine 10**: 5 sales, newest 2026-10-17 at $520
+- **SGC 10**: 1 sale, newest 2024-03-30 at $198
+- **SGC 9.5**: 1 sale, newest 2022-02-11 at $65
 
 ## 2014 Pokémon Wild Blaze Japanese 1st Edition M Charizard Ex #89
 `m-charizard-ex-japanese-wild-blaze-1st-edition-89` · checked 2026-12-21 · https://alt.xyz/itm/311035dd-00ee-4411-85bc-46fb043ebf86/sold, https://alt.xyz/itm/ef6c27b9-b793-4d8f-9190-0a876fbcab84/sold
