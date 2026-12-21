@@ -11872,3 +11872,5 @@ magnezone-ex-japanese-wild-blaze-xy2-1st-edition-82 | ONEREAD-DONE | 2026-12-22 
 bidoof-japanese-5-tidal-storm-58 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 6 from Alt; pop 5 grades
 primal-groudon-ex-japanese-5-gaia-volcano-40 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 24 from Alt; pop 9 grades
 mega-metagross-ex-silver-m-special-pack-102 | ONEREAD-DONE | 2026-12-22 | replaced 21 sales (last 12 months + Alt's span per grade) with 44 from Alt; pop 18 grades
+fossil-researcher-japanese-rising-fist-1st-edition-101 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 26 from Alt; pop 12 grades
+malamar-japanese-phantom-gate-1st-edition-91 | ONEREAD-DONE | 2026-12-22 | replaced 9 sales (last 12 months + Alt's span per grade) with 32 from Alt; pop 13 grades

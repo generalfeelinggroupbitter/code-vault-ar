@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 454425 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 454472 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -90313,9 +90313,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 2 sales, newest 2025-06-03 at $180
 
 ## 2014 Pokémon Rising Fist Japanese 1st Edition Fossil Researcher #101
-`fossil-researcher-japanese-rising-fist-1st-edition-101` · checked 2026-12-20 · https://alt.xyz/itm/cf55b40c-4412-4e84-93c3-7fef0a0f1041/sold
+`fossil-researcher-japanese-rising-fist-1st-edition-101` · checked 2026-12-22 · https://alt.xyz/itm/cf55b40c-4412-4e84-93c3-7fef0a0f1041/sold, https://alt.xyz/itm/91df34f8-e12d-4298-9e0c-9e77c5c57cd3/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-07 at $251
+- **PSA 10**: 15 sales, newest 2026-10-07 at $251
+- **PSA 9**: 3 sales, newest 2024-12-01 at $29
+- **PSA 8**: 3 sales, newest 2026-08-22 at $69
+- **CGC 9**: 2 sales, newest 2026-04-12 at $46
+- **BGS 9.5**: 1 sale, newest 2025-06-13 at $50
+- **CGC Authentic**: 1 sale, newest 2025-03-16 at $26
+- **CGC Pristine 10**: 1 sale, newest 2025-12-01 at $137
 
 ## 2014 Pokémon Scrap Cards (2014 Nintendo) - Japanese Costumed Pikachu Series Doctor Pikachu #04
 `doctor-pikachu-japanese-scrap-cards-2014-nintendo-4` · checked 2026-12-22 · https://alt.xyz/itm/d200cfbc-938f-4d32-99a1-73d8c9b7df50/sold, https://alt.xyz/itm/0e222e37-1caf-44b0-a285-5a4db33c85a9/sold
@@ -92564,10 +92570,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2024-05-31 at $102
 
 ## 2014 Pokémon XY Phantom Gate Japanese 1st Edition Malamar #91
-`malamar-japanese-phantom-gate-1st-edition-91` · checked 2026-12-20 · https://alt.xyz/itm/b899826f-17d5-46a3-bb25-7ddc70e66cbd/sold
+`malamar-japanese-phantom-gate-1st-edition-91` · checked 2026-12-22 · https://alt.xyz/itm/b899826f-17d5-46a3-bb25-7ddc70e66cbd/sold, https://alt.xyz/itm/e93e63f2-4e2b-44af-8867-3be6e299de5a/sold
 
-- **PSA 10**: 7 sales, newest 2026-11-12 at $196
-- **PSA 9**: 2 sales, newest 2026-10-21 at $60
+- **PSA 10**: 14 sales, newest 2026-11-12 at $196
+- **PSA 9**: 9 sales, newest 2026-10-21 at $60
+- **PSA 8**: 1 sale, newest 2026-11-08 at $15
+- **PSA 6**: 1 sale, newest 2026-01-12 at $12
+- **PSA 3**: 1 sale, newest 2026-03-31 at $6
+- **CGC 10**: 1 sale, newest 2026-04-12 at $23
+- **CGC 9.5**: 3 sales, newest 2026-10-20 at $26
+- **CGC 9**: 1 sale, newest 2025-11-10 at $28
+- **CGC Pristine 10**: 1 sale, newest 2025-08-04 at $110
 
 ## 2014 Pokémon XY Phantom Gate Japanese Gengar Ex #090
 `gengar-ex-japanese-phantom-gate-90` · checked 2026-12-21 · https://alt.xyz/itm/4d385d81-966a-42f6-8cb0-12a1dbcbcdf1/sold, https://alt.xyz/itm/762c87aa-956c-4787-8643-cae55f39e38c/sold
