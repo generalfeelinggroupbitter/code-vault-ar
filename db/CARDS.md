@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 432477 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 432557 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -86362,10 +86362,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7**: 1 sale, newest 2026-10-04 at $360
 
 ## 2013 Pokémon Black and White Plasma Storm Victini Ex #18
-`victini-ex-plasma-storm-18` · checked 2026-12-20 · https://alt.xyz/itm/d8e7b059-17f0-4ab9-82f6-747bfad036d1/sold
+`victini-ex-plasma-storm-18` · checked 2026-12-21 · https://alt.xyz/itm/d8e7b059-17f0-4ab9-82f6-747bfad036d1/sold, https://alt.xyz/itm/d9d787d0-9cf8-483a-be15-345229c778ff/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-01 at $3,960
-- **PSA 9**: 9 sales, newest 2026-12-18 at $59
+- **PSA 10**: 5 sales, newest 2026-11-01 at $3,960
+- **PSA 9**: 16 sales, newest 2026-12-18 at $59
+- **PSA 8**: 11 sales, newest 2026-10-06 at $50
+- **PSA 7**: 4 sales, newest 2026-11-22 at $20
+- **CGC 10**: 1 sale, newest 2026-03-08 at $198
+- **CGC 9.5**: 1 sale, newest 2026-06-28 at $16
+- **CGC 9**: 3 sales, newest 2026-11-16 at $12
+- **CGC 8.5**: 1 sale, newest 2025-03-15 at $13
+- **CGC 8**: 3 sales, newest 2026-10-06 at $16
+- **CGC 4**: 2 sales, newest 2025-11-30 at $10
+- **CGC 6**: 1 sale, newest 2026-01-21 at $30
+- **CGC 7.5**: 1 sale, newest 2025-12-04 at $7
+- **CGC Authentic**: 2 sales, newest 2026-09-27 at $8
 
 ## 2013 Pokémon Black and White Plasma Storm Weezing #58
 `weezing-plasma-storm-58` · checked 2026-12-20 · https://alt.xyz/itm/aba9fc45-c8db-4229-a2c4-1844be671754/sold, https://alt.xyz/itm/ec400cff-bc3c-4c3d-afb5-bb309049867e/sold, https://alt.xyz/itm/abe92f1a-2a35-4b80-9dd1-5d5ee24b0e8f/sold
@@ -87542,11 +87553,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-12-17 at $60
 
 ## 2013 Pokémon XY Japanese Promos Pokémon Center Booster Pack Psyduck #XYP
-`psyduck-japanese-promo-xyp` · checked 2026-12-20 · https://alt.xyz/itm/fe16ff48-59e6-4eb3-8d1f-8bb3889960b0/sold
+`psyduck-japanese-promo-xyp` · checked 2026-12-21 · https://alt.xyz/itm/fe16ff48-59e6-4eb3-8d1f-8bb3889960b0/sold, https://alt.xyz/itm/9221963f-5042-410a-a7bc-94b76b37887f/sold
 
-- **PSA 10**: 6 sales, newest 2026-11-14 at $3,450
-- **PSA 9**: 2 sales, newest 2026-11-09 at $2,025
-- **PSA 8**: 1 sale, newest 2026-10-24 at $2,525
+- **PSA 10**: 16 sales, newest 2026-12-13 at $3,257
+- **PSA 9**: 16 sales, newest 2026-12-03 at $1,974
+- **PSA 8**: 9 sales, newest 2026-12-17 at $2,025
+- **PSA 6**: 2 sales, newest 2024-12-08 at $144
+- **BGS 10**: 3 sales, newest 2026-05-10 at $5,655
+- **BGS 9**: 1 sale, newest 2025-02-17 at $280
+- **BGS 8**: 1 sale, newest 2024-10-17 at $83
+- **PSA Authentic**: 1 sale, newest 2026-11-22 at $5,160
 
 ## 2013 Pokémon XY Japanese Promos Pokémon Center Mega Battle Poncho Wearing Pikachu #275XYP
 `poncho-wearing-pikachu-japanese-promo-275` · checked 2026-12-21 · https://alt.xyz/itm/80ff9b96-0647-4634-a59c-9acbbd4a5aa0/sold, https://alt.xyz/itm/cd2f9143-dfec-426b-ac8c-ff6646865fdb/sold

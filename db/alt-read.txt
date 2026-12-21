@@ -11328,3 +11328,5 @@ ralts-legendary-treasures-rc8 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (la
 dialga-ex-japanese-megalo-cannon-80 | ONEREAD-DONE | 2026-12-21 | replaced 13 sales (last 12 months + Alt's span per grade) with 40 from Alt; pop 16 grades
 darkrai-ex-legendary-treasures-holo-88 | ONEREAD-DONE | 2026-12-21 | replaced 11 sales (last 12 months + Alt's span per grade) with 83 from Alt; pop 31 grades
 zapdos-ex-plasma-storm-holo-48 | ONEREAD-DONE | 2026-12-21 | replaced 27 sales (last 12 months + Alt's span per grade) with 14 from Alt; pop 13 grades
+psyduck-japanese-promo-xyp | ONEREAD-DONE | 2026-12-21 | replaced 9 sales (last 12 months + Alt's span per grade) with 49 from Alt; pop 15 grades
+victini-ex-plasma-storm-18 | ONEREAD-DONE | 2026-12-21 | replaced 11 sales (last 12 months + Alt's span per grade) with 51 from Alt; pop 21 grades
