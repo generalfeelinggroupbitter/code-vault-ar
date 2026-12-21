@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 433221 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 433318 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -84948,9 +84948,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2025-06-22 at $65
 
 ## 2013 Pokémon Black and White Legendary Treasures Holo Samurott #39
-`samurott-legendary-treasures-holo-39` · checked 2026-12-20 · https://alt.xyz/itm/5175a122-aec4-4dcd-87a1-bf3f28e10483/sold
+`samurott-legendary-treasures-holo-39` · checked 2026-12-21 · https://alt.xyz/itm/5175a122-aec4-4dcd-87a1-bf3f28e10483/sold, https://alt.xyz/itm/f32ddd45-c140-413b-a444-4cc5bbf61539/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-09 at $4,000
+- **PSA 10**: 10 sales, newest 2026-12-09 at $4,000
+- **PSA 9**: 11 sales, newest 2026-03-10 at $94
+- **PSA 8**: 5 sales, newest 2026-05-06 at $16
+- **CGC 8.5**: 1 sale, newest 2026-05-31 at $10
+- **CGC 8**: 1 sale, newest 2026-10-04 at $14
+- **CGC 1**: 1 sale, newest 2026-07-05 at $16
+- **CGC Authentic**: 2 sales, newest 2026-08-09 at $6
 
 ## 2013 Pokémon Black and White Legendary Treasures Holo Thundurus #50
 `thundurus-legendary-treasures-holo-50` · checked 2026-12-20 · https://alt.xyz/itm/dc2312d0-0080-499b-9810-29f97345583a/sold
@@ -86519,18 +86525,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2026-09-27 at $54
 
 ## 2013 Pokémon Black and White Promo Team Plasma Tin Lugia Ex #BW83
-`lugia-ex-promo-bw83` · checked 2026-12-20 · https://alt.xyz/itm/0bb7cd36-a1b6-42fe-9f33-d0a2c56c5714/sold
+`lugia-ex-promo-bw83` · checked 2026-12-21 · https://alt.xyz/itm/0bb7cd36-a1b6-42fe-9f33-d0a2c56c5714/sold, https://alt.xyz/itm/b81c6865-674d-4508-99bd-66665af93f4c/sold
 
-- **PSA 9**: 3 sales, newest 2026-10-31 at $4,000
-- **PSA 8**: 6 sales, newest 2026-11-14 at $420
-- **PSA 7**: 9 sales, newest 2026-12-02 at $245
-- **PSA 6**: 5 sales, newest 2026-12-17 at $100
-- **PSA 5**: 2 sales, newest 2026-12-11 at $77
-- **PSA 1**: 3 sales, newest 2026-12-08 at $146
-- **CGC 8**: 1 sale, newest 2026-11-19 at $120
+- **PSA 10**: 1 sale, newest 2023-03-07 at $1,500
+- **PSA 9**: 15 sales, newest 2026-10-31 at $4,000
+- **PSA 8**: 16 sales, newest 2026-11-14 at $420
+- **PSA 7**: 16 sales, newest 2026-12-02 at $245
+- **PSA 6**: 16 sales, newest 2026-12-17 at $100
+- **PSA 5**: 5 sales, newest 2026-12-11 at $77
+- **PSA 4**: 1 sale, newest 2024-12-07 at $16
+- **PSA 1**: 10 sales, newest 2026-12-08 at $146
+- **CGC 8.5**: 2 sales, newest 2026-08-26 at $145
+- **CGC 8**: 5 sales, newest 2026-11-19 at $120
 - **CGC 7**: 1 sale, newest 2026-11-01 at $82
+- **BGS 8.5**: 2 sales, newest 2026-03-24 at $90
 - **BGS 8**: 1 sale, newest 2026-10-29 at $216
-- **CGC 7.5**: 2 sales, newest 2026-11-24 at $280
+- **BGS 7.5**: 1 sale, newest 2026-11-28 at $112
+- **CGC 3**: 1 sale, newest 2026-03-28 at $26
+- **CGC 5**: 1 sale, newest 2026-03-23 at $33
+- **CGC 5.5**: 3 sales, newest 2026-08-09 at $22
+- **CGC 6.5**: 1 sale, newest 2026-06-15 at $36
+- **CGC 7.5**: 3 sales, newest 2026-11-24 at $280
 
 ## 2013 Pokémon Black and White Promos Japanese Battle Carnival Mew #220
 `mew-japanese-promo-220` · checked 2026-12-20 · https://alt.xyz/itm/c634b3c4-3879-49b6-a21e-d9a9d92f14f2/sold
