@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 427234 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 427268 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -78650,9 +78650,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2025-12-11 at $163
 
 ## 2012 Black & White Promos Japanese September 2012 Gym Challenge Pack Wartortle #166
-`wartortle-japanese-promo-166` · checked 2026-12-20 · https://alt.xyz/itm/b1a612a0-5827-4e18-b42c-0fe6761735d8/sold
+`wartortle-japanese-promo-166` · checked 2026-12-21 · https://alt.xyz/itm/b1a612a0-5827-4e18-b42c-0fe6761735d8/sold, https://alt.xyz/itm/32be7b6b-9bbc-40d0-99e2-c8b091afa1a7/sold
 
-- **PSA 9**: 2 sales, newest 2026-12-18 at $51
+- **PSA 10**: 5 sales, newest 2024-03-08 at $36
+- **PSA 9**: 10 sales, newest 2026-12-18 at $51
+- **PSA 8**: 2 sales, newest 2026-02-15 at $30
+- **PSA 7**: 1 sale, newest 2026-05-20 at $22
+- **CGC 9**: 2 sales, newest 2025-06-08 at $18
 
 ## 2012 Black Kyurem-Ex Battle Strength Deck -Bkb Japanese Zapdos Ex #7
 `zapdos-ex-japanese-kyurem-battle-strength-deck-bkb-7` · checked 2026-12-21 · https://alt.xyz/itm/aa20b640-c63b-4765-b523-0c9543229325/sold, https://alt.xyz/itm/27c4f1a8-0fa2-4f4a-b42a-a10cef800e82/sold
@@ -82434,9 +82438,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 3 sales, newest 2026-04-12 at $10
 
 ## 2012 Pokémon Cold Flare 1st Edition Japanese Sandshrew #31
-`sandshrew-japanese-cold-flare-1st-edition-31` · checked 2026-12-20 · https://alt.xyz/itm/4901d272-cae2-462b-92cf-49b17cb7fa20/sold
+`sandshrew-japanese-cold-flare-1st-edition-31` · checked 2026-12-21 · https://alt.xyz/itm/4901d272-cae2-462b-92cf-49b17cb7fa20/sold, https://alt.xyz/itm/acb276a4-6fb5-4e0a-977d-e35e18d42ef6/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-21 at $125
+- **PSA 10**: 7 sales, newest 2026-10-21 at $125
+- **PSA 9**: 1 sale, newest 2023-11-06 at $11
+- **CGC 10**: 3 sales, newest 2026-02-08 at $7
+- **CGC 9.5**: 1 sale, newest 2026-10-11 at $8
+- **CGC 9**: 5 sales, newest 2026-01-18 at $10
+- **CGC Pristine 10**: 1 sale, newest 2026-04-08 at $75
 
 ## 2012 Pokémon Cold Flare 1st Edition Japanese Terrakion #64
 `terrakion-japanese-cold-flare-1st-edition-64` · checked 2026-12-21 · https://alt.xyz/itm/f59e71db-5c24-4ecb-ab7b-64ecc2180d2b/sold, https://alt.xyz/itm/2bd2d5c2-624b-44bc-9f6b-b35c4a9d27d1/sold
