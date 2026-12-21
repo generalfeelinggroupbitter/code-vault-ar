@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 427455 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 427487 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -82452,9 +82452,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 2 sales, newest 2026-10-15 at $10
 
 ## 2012 Pokémon Cold Flare 1st Edition Japanese Keldeo #19
-`keldeo-japanese-cold-flare-1st-edition-19` · checked 2026-12-20 · https://alt.xyz/itm/86809338-2098-4224-92ea-37198101e45b/sold
+`keldeo-japanese-cold-flare-1st-edition-19` · checked 2026-12-21 · https://alt.xyz/itm/86809338-2098-4224-92ea-37198101e45b/sold, https://alt.xyz/itm/f8374dd1-e9cc-4423-a510-b559b56212f9/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-03 at $67
+- **PSA 10**: 12 sales, newest 2026-12-03 at $67
+- **PSA 9**: 4 sales, newest 2025-08-16 at $19
+- **PSA 7**: 1 sale, newest 2022-07-27 at $15
+- **CGC 8.5**: 2 sales, newest 2026-09-14 at $18
 
 ## 2012 Pokémon Cold Flare 1st Edition Japanese Psyduck #15
 `psyduck-japanese-cold-flare-1st-edition-15` · checked 2026-12-21 · https://alt.xyz/itm/8056016a-55b6-44b0-9a1c-86886ca86ccc/sold, https://alt.xyz/itm/c3c37536-5710-4b51-a667-19a444da481e/sold
@@ -83199,9 +83202,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-12-06 at $70
 
 ## 2012 Pokémon Japanese Black & White Promo Plasma Gale Booster Pack N #180
-`n-japanese-promo-180` · checked 2026-12-20 · https://alt.xyz/itm/957658b8-fc19-4f03-97c1-caf4e1508cd0/sold
+`n-japanese-promo-180` · checked 2026-12-21 · https://alt.xyz/itm/957658b8-fc19-4f03-97c1-caf4e1508cd0/sold, https://alt.xyz/itm/3a8a20ba-bf26-42bb-b0a6-0615160c2035/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-25 at $63
+- **PSA 10**: 10 sales, newest 2026-11-25 at $66
+- **PSA 9**: 6 sales, newest 2026-07-19 at $12
+- **PSA 8**: 1 sale, newest 2025-12-07 at $25
 
 ## 2012 Pokémon Japanese Black & White Promo Pokémon Center Keldeo #164
 `keldeo-japanese-promo-164` · checked 2026-12-21 · https://alt.xyz/itm/0cb01b34-94ab-41b5-9855-8531d60813b2/sold, https://alt.xyz/itm/e08d2643-2313-465f-8ebc-d36904ae67ba/sold
