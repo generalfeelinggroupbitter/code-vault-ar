@@ -12005,3 +12005,5 @@ m-swampert-ex-star-promo-xy87 | ONEREAD-DONE | 2026-12-22 | replaced 12 sales (l
 latios-ex-roaring-skies-101 | ONEREAD-DONE | 2026-12-22 | replaced 63 sales (last 12 months + Alt's span per grade) with 150 from Alt; pop 32 grades
 m-rayquaza-ex-roaring-skies-105 | ONEREAD-DONE | 2026-12-22 | replaced 123 sales (last 12 months + Alt's span per grade) with 269 from Alt; pop 47 grades
 gengar-breakthrough-reverse-holo-60 | ONEREAD-DONE | 2026-12-22 | replaced 22 sales (last 12 months + Alt's span per grade) with 79 from Alt; pop 27 grades
+m-gardevoir-ex-primal-clash-156 | ONEREAD-DONE | 2026-12-22 | replaced 25 sales (last 12 months + Alt's span per grade) with 100 from Alt; pop 28 grades
+victory-ring-japanese-promo-xyp | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 3 from Alt; pop 1 grades

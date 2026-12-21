@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 458671 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 458747 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -97930,16 +97930,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 2 sales, newest 2025-12-16 at $208
 
 ## 2015 Pokémon XY Primal Clash M Gardevoir Ex #156
-`m-gardevoir-ex-primal-clash-156` · checked 2026-12-20 · https://alt.xyz/itm/021143e3-a30e-4040-9f2f-d1ce22dbe617/sold
+`m-gardevoir-ex-primal-clash-156` · checked 2026-12-22 · https://alt.xyz/itm/021143e3-a30e-4040-9f2f-d1ce22dbe617/sold, https://alt.xyz/itm/12e0ef8e-2f6a-48cf-b425-a707dc8ccb9d/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-22 at $30,600
-- **PSA 9**: 7 sales, newest 2026-12-12 at $500
-- **PSA 8**: 3 sales, newest 2026-12-17 at $105
-- **PSA 7**: 8 sales, newest 2026-11-15 at $67
-- **PSA 6**: 1 sale, newest 2026-11-26 at $120
-- **PSA 5**: 1 sale, newest 2026-12-06 at $60
-- **CGC 9**: 1 sale, newest 2026-12-01 at $129
-- **CGC 8.5**: 2 sales, newest 2026-12-02 at $100
+- **PSA 10**: 8 sales, newest 2026-11-22 at $30,600
+- **PSA 9**: 14 sales, newest 2026-12-12 at $500
+- **PSA 8**: 14 sales, newest 2026-12-17 at $105
+- **PSA 7**: 13 sales, newest 2026-11-15 at $67
+- **PSA 6**: 15 sales, newest 2026-11-26 at $120
+- **PSA 5**: 10 sales, newest 2026-12-06 at $60
+- **PSA 3**: 1 sale, newest 2025-09-19 at $50
+- **CGC 9**: 4 sales, newest 2026-12-01 at $129
+- **CGC 8.5**: 7 sales, newest 2026-12-02 at $100
+- **CGC 8**: 2 sales, newest 2026-12-11 at $45
+- **CGC 7**: 2 sales, newest 2026-06-08 at $40
+- **BGS 9**: 1 sale, newest 2021-09-11 at $11
+- **BGS 8.5**: 2 sales, newest 2025-12-07 at $47
+- **CGC 5**: 1 sale, newest 2026-01-13 at $20
+- **CGC 7.5**: 4 sales, newest 2026-11-01 at $40
+- **CGC Authentic**: 1 sale, newest 2026-07-09 at $34
 - **SGC 8**: 1 sale, newest 2026-10-06 at $60
 
 ## 2015 Pokémon XY Primal Clash Primal Groudon Ex #151
@@ -98228,9 +98236,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 1 sale, newest 2026-11-04 at $550
 
 ## 2015 Pokémon XY Promos Japanese Battle Festa 3rd Place Victory Ring #XYP
-`victory-ring-japanese-promo-xyp` · checked 2026-12-20 · https://alt.xyz/itm/3095cab1-01f8-4f62-936d-27af8aa07de6/sold
+`victory-ring-japanese-promo-xyp` · checked 2026-12-22 · https://alt.xyz/itm/3095cab1-01f8-4f62-936d-27af8aa07de6/sold, https://alt.xyz/itm/1d174ceb-adf2-4d8d-a4f0-73d060847894/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-12 at $29,400
+- **PSA 10**: 3 sales, newest 2026-11-12 at $29,400
 
 ## 2015 Pokémon XY Promos Japanese Hoopa's Appearance Latias #145XYP
 `latias-japanese-promo-145` · checked 2026-12-20 · https://alt.xyz/itm/e0285b41-f2b7-476c-954e-61d91c4779a2/sold
