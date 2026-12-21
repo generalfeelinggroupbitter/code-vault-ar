@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 456566 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 456592 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -89839,9 +89839,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-06-30 at $50
 
 ## 2014 Pokémon Gaia Volcano 1st Edition Japanese Camerupt Ex #21
-`camerupt-ex-japanese-gaia-volcano-1st-edition-21` · checked 2026-12-20 · https://alt.xyz/itm/2e8243cf-5962-4b76-a9e0-3bf45143d745/sold
+`camerupt-ex-japanese-gaia-volcano-1st-edition-21` · checked 2026-12-22 · https://alt.xyz/itm/2e8243cf-5962-4b76-a9e0-3bf45143d745/sold, https://alt.xyz/itm/b8e95558-c714-492a-890e-92403f66d1ea/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-14 at $89
+- **PSA 10**: 12 sales, newest 2026-10-14 at $90
+- **PSA 9**: 4 sales, newest 2025-12-28 at $6
+- **PSA 7**: 1 sale, newest 2025-02-23 at $14
+- **CGC 10**: 3 sales, newest 2026-10-04 at $17
+- **CGC 9.5**: 1 sale, newest 2026-10-20 at $22
+- **CGC 9**: 2 sales, newest 2026-08-11 at $22
+- **CGC 8.5**: 1 sale, newest 2026-03-30 at $9
+- **BGS 9.5**: 2 sales, newest 2026-02-18 at $40
 
 ## 2014 Pokémon Gaia Volcano 1st Edition Japanese Excadrill #49
 `excadrill-japanese-gaia-volcano-1st-edition-49` · checked 2026-12-22 · https://alt.xyz/itm/4d66bc78-aa90-45ba-abb7-698ac0a5941a/sold, https://alt.xyz/itm/0d812f7b-c97b-4f6c-8da7-6b77fae7bc1d/sold
@@ -90542,9 +90549,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 2 sales, newest 2026-01-14 at $355
 
 ## 2014 Pokémon Scrap Cards (2014 Nintendo) - Japanese Oras Special Illustration Hoenn Region Full of Nature #05
-`hoenn-region-full-of-nature-japanese-scrap-cards-2014-nintendo-5` · checked 2026-12-20 · https://alt.xyz/itm/4d24f4b0-965c-433b-a51e-40eb08925113/sold
+`hoenn-region-full-of-nature-japanese-scrap-cards-2014-nintendo-5` · checked 2026-12-22 · https://alt.xyz/itm/4d24f4b0-965c-433b-a51e-40eb08925113/sold, https://alt.xyz/itm/06324b8d-979a-4ba4-9a92-58f148085e65/sold
 
-- **CGC 10**: 2 sales, newest 2026-11-10 at $94
+- **CGC 10**: 4 sales, newest 2026-11-10 at $94
+- **CGC 7.5**: 1 sale, newest 2026-06-28 at $12
 
 ## 2014 Pokémon Scrap Special Illustration Excitement To Connect! "Super Himitsukichi" #2
 `excitement-to-connect-super-himitsukichi-scrap-2` · checked 2026-12-22 · https://alt.xyz/itm/22df8039-35e4-46e6-931a-61a079e6bdaa/sold, https://alt.xyz/itm/57c86af8-4aaf-4cdf-9a46-1dea24a50f21/sold
