@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 459217 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 459403 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -97854,15 +97854,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 1 sale, newest 2026-11-15 at $7,800
 
 ## 2015 Pokémon XY Primal Clash Aggron Ex #153
-`aggron-ex-primal-clash-153` · checked 2026-12-20 · https://alt.xyz/itm/d03ab932-51a3-44d9-9651-a5f96eddd41c/sold
+`aggron-ex-primal-clash-153` · checked 2026-12-22 · https://alt.xyz/itm/d03ab932-51a3-44d9-9651-a5f96eddd41c/sold, https://alt.xyz/itm/a3bbdb80-7f12-4833-b0fe-cb577776d347/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-01 at $22,800
-- **PSA 9**: 6 sales, newest 2026-12-19 at $203
-- **PSA 8**: 4 sales, newest 2026-12-02 at $115
-- **PSA 7**: 5 sales, newest 2026-12-09 at $61
-- **PSA 6**: 1 sale, newest 2026-11-06 at $66
-- **CGC 9**: 1 sale, newest 2026-09-27 at $106
-- **CGC 8.5**: 2 sales, newest 2026-11-20 at $70
+- **PSA 10**: 15 sales, newest 2026-11-01 at $22,800
+- **PSA 9**: 16 sales, newest 2026-12-19 at $203
+- **PSA 8**: 15 sales, newest 2026-12-02 at $115
+- **PSA 7**: 16 sales, newest 2026-12-13 at $46
+- **PSA 6**: 13 sales, newest 2026-12-16 at $20
+- **PSA 5**: 4 sales, newest 2026-10-20 at $27
+- **PSA 4**: 4 sales, newest 2026-07-06 at $16
+- **PSA 1**: 1 sale, newest 2026-07-26 at $26
+- **CGC 9**: 4 sales, newest 2026-09-27 at $106
+- **CGC 8.5**: 6 sales, newest 2026-11-20 at $70
+- **CGC 8**: 1 sale, newest 2025-05-03 at $9
+- **CGC 7**: 1 sale, newest 2025-01-17 at $15
+- **BGS 8.5**: 1 sale, newest 2023-12-16 at $12
+- **BGS 8**: 2 sales, newest 2026-07-19 at $43
+- **CGC 6.5**: 1 sale, newest 2025-11-28 at $10
+- **CGC Authentic**: 2 sales, newest 2026-07-05 at $975
 
 ## 2015 Pokémon XY Primal Clash Camerupt Ex #146
 `camerupt-ex-primal-clash-146` · checked 2026-12-20 · https://alt.xyz/itm/35873a48-c7bc-4736-8585-62c738492477/sold
@@ -98633,15 +98642,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 2 sales, newest 2026-12-13 at $55
 
 ## 2015 Pokémon XY Roaring Skies Mega Gallade Ex #100
-`mega-gallade-ex-roaring-skies-100` · checked 2026-12-20 · https://alt.xyz/itm/9a9785dd-4e84-40fc-a42b-de46cf4f19e6/sold
+`mega-gallade-ex-roaring-skies-100` · checked 2026-12-22 · https://alt.xyz/itm/9a9785dd-4e84-40fc-a42b-de46cf4f19e6/sold, https://alt.xyz/itm/60731227-a08a-4ff7-8244-67717cf9b5eb/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-01 at $8,400
-- **PSA 9**: 8 sales, newest 2026-12-13 at $223
-- **PSA 8**: 9 sales, newest 2026-11-29 at $72
-- **PSA 7**: 1 sale, newest 2026-12-10 at $69
-- **PSA 5**: 1 sale, newest 2026-11-04 at $62
-- **CGC 9**: 1 sale, newest 2026-10-11 at $62
-- **CGC 8**: 1 sale, newest 2026-12-10 at $80
+- **PSA 10**: 14 sales, newest 2026-11-01 at $8,400
+- **PSA 9**: 15 sales, newest 2026-12-13 at $223
+- **PSA 8**: 16 sales, newest 2026-11-29 at $72
+- **PSA 7**: 14 sales, newest 2026-12-10 at $69
+- **PSA 6**: 15 sales, newest 2026-12-20 at $19
+- **PSA 5**: 11 sales, newest 2026-11-08 at $29
+- **PSA 4**: 3 sales, newest 2026-06-28 at $23
+- **PSA 3**: 2 sales, newest 2021-07-15 at $16
+- **PSA 1**: 5 sales, newest 2026-11-29 at $38
+- **CGC 9**: 6 sales, newest 2026-10-11 at $62
+- **CGC 8.5**: 8 sales, newest 2026-09-21 at $26
+- **CGC 8**: 4 sales, newest 2026-12-10 at $80
+- **CGC 7**: 1 sale, newest 2025-10-16 at $12
+- **BGS 9**: 4 sales, newest 2026-07-24 at $375
+- **BGS 8.5**: 2 sales, newest 2025-11-30 at $100
+- **CGC 5**: 1 sale, newest 2025-02-05 at $15
+- **CGC 5.5**: 1 sale, newest 2026-07-19 at $11
+- **CGC 6**: 1 sale, newest 2026-09-06 at $17
+- **CGC 6.5**: 1 sale, newest 2025-02-05 at $16
+- **CGC 7.5**: 4 sales, newest 2026-07-23 at $39
+- **CGC Authentic**: 1 sale, newest 2026-03-08 at $28
 
 ## 2015 Pokémon XY Roaring Skies Mega Gallade Ex #35
 `mega-gallade-ex-roaring-skies-35` · checked 2026-12-20 · https://alt.xyz/itm/501594dc-bd3d-4dde-b489-03c83318e86d/sold
