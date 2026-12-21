@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 426131 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 426217 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -79357,10 +79357,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-11-01 at $26
 
 ## 2012 Pokémon Black & White Next Destinies Cosmos Lucario #64
-`lucario-next-destinies-cosmos-64` · checked 2026-12-20 · https://alt.xyz/itm/0e9770d7-92a8-484a-9aad-af6ae3335c10/sold
+`lucario-next-destinies-cosmos-64` · checked 2026-12-21 · https://alt.xyz/itm/0e9770d7-92a8-484a-9aad-af6ae3335c10/sold, https://alt.xyz/itm/5d7a736f-4015-40bc-acae-42ab7b737a48/sold
 
-- **PSA 8**: 2 sales, newest 2026-10-25 at $150
-- **CGC 9**: 1 sale, newest 2026-10-07 at $150
+- **PSA 10**: 8 sales, newest 2026-11-19 at $8,700
+- **PSA 9**: 13 sales, newest 2026-12-02 at $325
+- **PSA 8**: 16 sales, newest 2026-11-02 at $61
+- **PSA 7**: 1 sale, newest 2023-12-30 at $28
+- **CGC 9**: 3 sales, newest 2026-04-14 at $45
+- **CGC 8.5**: 6 sales, newest 2026-12-04 at $26
+- **CGC 7.5**: 3 sales, newest 2026-03-14 at $3
 
 ## 2012 Pokémon Black & White Next Destinies Cracked Ice Shinx #43
 `shinx-next-destinies-cracked-ice-43` · checked 2026-12-21 · https://alt.xyz/itm/77bfe0dd-825d-400c-8827-2a14c4b4839c/sold, https://alt.xyz/itm/bec639cf-38ed-429a-acb7-062986d3cc96/sold
@@ -83417,10 +83422,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2025-03-17 at $200
 
 ## 2012 Pokémon Spiral Force 1st Edition Japanese Eevee #42
-`eevee-japanese-spiral-force-1st-edition-42` · checked 2026-12-20 · https://alt.xyz/itm/ac3e5f93-b020-44f5-ba83-b79ddd70e83e/sold
+`eevee-japanese-spiral-force-1st-edition-42` · checked 2026-12-21 · https://alt.xyz/itm/ac3e5f93-b020-44f5-ba83-b79ddd70e83e/sold, https://alt.xyz/itm/f2585770-6e15-4858-b659-d3c8fb3117af/sold
 
-- **PSA 10**: 5 sales, newest 2026-10-06 at $203
+- **PSA 10**: 16 sales, newest 2026-10-06 at $203
+- **PSA 9**: 5 sales, newest 2026-09-16 at $24
+- **PSA 8**: 6 sales, newest 2026-07-26 at $16
+- **PSA 7**: 1 sale, newest 2023-07-23 at $4
 - **PSA 1**: 1 sale, newest 2026-10-25 at $51
+- **CGC 10**: 13 sales, newest 2026-12-03 at $13
+- **CGC 9**: 1 sale, newest 2026-02-01 at $13
+- **CGC 7.5**: 1 sale, newest 2026-11-15 at $11
+- **CGC Pristine 10**: 1 sale, newest 2026-02-20 at $58
 
 ## 2012 Pokémon Spiral Force 1st Edition Japanese Glaceon #12
 `glaceon-japanese-spiral-force-1st-edition-12` · checked 2026-12-21 · https://alt.xyz/itm/3271e7a2-2866-48fb-9e27-9e436a763e20/sold, https://alt.xyz/itm/2d3a8e2e-17bd-4648-a3d5-51bb0411328e/sold
