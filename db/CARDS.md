@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 425948 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 425983 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -79376,9 +79376,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 2 sales, newest 2025-02-19 at $120
 
 ## 2012 Pokémon Black & White Next Destinies Incomplete Holo Error Zapdos-Holo #41
-`zapdos-holo-next-destinies-error-holo-41` · checked 2026-12-20 · https://alt.xyz/itm/91dd95ae-a060-4d16-bb55-d6a29265b806/sold
+`zapdos-holo-next-destinies-error-holo-41` · checked 2026-12-21 · https://alt.xyz/itm/91dd95ae-a060-4d16-bb55-d6a29265b806/sold, https://alt.xyz/itm/290a79c1-15ea-4fd8-bb9d-f9372056efc7/sold
 
-- **PSA 9**: 2 sales, newest 2026-10-07 at $244
+- **PSA 10**: 3 sales, newest 2026-06-28 at $1,613
+- **PSA 9**: 5 sales, newest 2026-10-07 at $244
+- **PSA 8**: 5 sales, newest 2026-03-31 at $38
+- **PSA 7**: 1 sale, newest 2024-06-16 at $16
+- **PSA 4**: 2 sales, newest 2023-10-14 at $12
+- **PSA 3**: 3 sales, newest 2025-10-09 at $30
 
 ## 2012 Pokémon Black & White Next Destinies Luxray #46
 `luxray-next-destinies-46` · checked 2026-12-21 · https://alt.xyz/itm/52df07d0-0dc8-4ed1-9b6d-14e7e0052736/sold, https://alt.xyz/itm/6f03a2ac-1470-46d4-8ad9-4f7fca3433de/sold
@@ -82638,9 +82643,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2025-08-04 at $186
 
 ## 2012 Pokémon Freeze Bolt 1st Edition Japanese Rocky Helmet #65
-`rocky-helmet-japanese-freeze-bolt-1st-edition-65` · checked 2026-12-20 · https://alt.xyz/itm/7f211456-f633-4c75-b3e4-e0e7378d5f5e/sold
+`rocky-helmet-japanese-freeze-bolt-1st-edition-65` · checked 2026-12-21 · https://alt.xyz/itm/7f211456-f633-4c75-b3e4-e0e7378d5f5e/sold, https://alt.xyz/itm/00b0c3df-5bea-41e2-8dbd-5ef5fd07aa07/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-07 at $250
+- **PSA 10**: 12 sales, newest 2026-10-07 at $250
+- **PSA 9**: 2 sales, newest 2024-02-25 at $21
+- **PSA 8**: 1 sale, newest 2021-08-22 at $17
+- **CGC 10**: 1 sale, newest 2026-08-01 at $70
+- **CGC 9**: 1 sale, newest 2024-10-06 at $40
+- **CGC 8**: 1 sale, newest 2026-04-26 at $7
+- **CGC Pristine 10**: 2 sales, newest 2026-06-27 at $200
 
 ## 2012 Pokémon Freeze Bolt Japanese 1st Edition Cresselia Ex #60
 `cresselia-ex-japanese-freeze-bolt-1st-edition-60` · checked 2026-12-21 · https://alt.xyz/itm/f78ee500-8f0a-4d50-999b-2384d39f036b/sold, https://alt.xyz/itm/fcd7893c-59e1-40d9-9668-c1934b9991c0/sold
