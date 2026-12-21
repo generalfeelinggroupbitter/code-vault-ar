@@ -11686,3 +11686,5 @@ toxicroak-ex-flashfire-102 | ONEREAD-DONE | 2026-12-21 | replaced 12 sales (last
 mega-lucario-ex-furious-fist-113 | ONEREAD-DONE | 2026-12-21 | replaced 34 sales (last 12 months + Alt's span per grade) with 92 from Alt; pop 16 grades
 charizard-ex-japanese-wild-blaze-81 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 21 from Alt; pop 9 grades
 champions-festival-star-promo-staff-xy27 | ONEREAD-DONE | 2026-12-21 | replaced 5 sales (last 12 months + Alt's span per grade) with 12 from Alt; pop 4 grades
+blissey-phantom-forces-cosmos-holo-81 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 37 from Alt; pop 15 grades
+swampert-ex-star-promo-xy55 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 47 from Alt; pop 26 grades

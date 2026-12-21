@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 446677 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 446756 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -89966,10 +89966,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-12-16 at $193
 
 ## 2014 Pokémon Phantom Forces Cosmos Holo Legacy Evolution Pin Collection Blissey #81
-`blissey-phantom-forces-cosmos-holo-81` · checked 2026-12-20 · https://alt.xyz/itm/4c2f4418-94b1-4a0c-87a8-55633eb694e9/sold
+`blissey-phantom-forces-cosmos-holo-81` · checked 2026-12-21 · https://alt.xyz/itm/4c2f4418-94b1-4a0c-87a8-55633eb694e9/sold, https://alt.xyz/itm/baafc1ff-63ef-4414-9ce6-5d782d9440a4/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-08 at $8,400
-- **PSA 8**: 2 sales, newest 2026-11-11 at $140
+- **PSA 10**: 2 sales, newest 2026-11-08 at $8,400
+- **PSA 9**: 13 sales, newest 2026-07-20 at $35
+- **PSA 8**: 13 sales, newest 2026-11-11 at $140
+- **PSA 7**: 3 sales, newest 2025-03-22 at $7
+- **PSA 6**: 1 sale, newest 2025-04-17 at $4
+- **CGC 8.5**: 3 sales, newest 2026-11-15 at $21
+- **CGC 6**: 1 sale, newest 2025-09-14 at $8
+- **CGC 6.5**: 1 sale, newest 2025-07-20 at $8
 
 ## 2014 Pokémon Phantom Gate 1st Edition Japanese Chandelure #42
 `chandelure-japanese-phantom-gate-1st-edition-42` · checked 2026-12-20 · https://alt.xyz/itm/6a612b6a-8ed6-44fd-a9d8-163d8474bb31/sold
@@ -90640,10 +90646,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-10-10 at $55
 
 ## 2014 Pokémon XY Black Star Promo Swampert Ex #XY55
-`swampert-ex-star-promo-xy55` · checked 2026-12-20 · https://alt.xyz/itm/49100d4b-944b-4018-a512-68bfbc73b96a/sold
+`swampert-ex-star-promo-xy55` · checked 2026-12-21 · https://alt.xyz/itm/49100d4b-944b-4018-a512-68bfbc73b96a/sold, https://alt.xyz/itm/95df31bd-9469-4320-b404-adbc1f34a855/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-09 at $7,800
-- **PSA 8**: 1 sale, newest 2026-09-26 at $51
+- **PSA 10**: 4 sales, newest 2026-10-09 at $7,800
+- **PSA 9**: 6 sales, newest 2026-07-11 at $90
+- **PSA 8**: 12 sales, newest 2026-11-07 at $45
+- **PSA 7**: 3 sales, newest 2026-10-08 at $35
+- **PSA 6**: 6 sales, newest 2026-11-28 at $43
+- **PSA 5**: 4 sales, newest 2025-12-11 at $20
+- **PSA 4**: 1 sale, newest 2024-09-29 at $13
+- **PSA 3**: 3 sales, newest 2025-07-22 at $10
+- **CGC 8.5**: 1 sale, newest 2025-10-09 at $8
+- **CGC 8**: 3 sales, newest 2026-11-12 at $25
+- **BGS 9**: 1 sale, newest 2026-09-02 at $180
+- **CGC 6**: 2 sales, newest 2026-11-19 at $14
+- **CGC Authentic**: 1 sale, newest 2026-03-22 at $7
 
 ## 2014 Pokémon XY Black Star Promo Worlds 14 Promo Staff Champions Festival #XY27
 `champions-festival-star-promo-staff-xy27` · checked 2026-12-21 · https://alt.xyz/itm/435d72a6-44d5-4707-b232-027846c8a7cb/sold, https://alt.xyz/itm/c9980dd2-8c3a-4b3b-992a-c917ba40d0f3/sold, https://alt.xyz/itm/4763a31f-7434-4a9e-9a46-24fd3edd223a/sold
