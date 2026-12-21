@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 441151 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 441225 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -87721,9 +87721,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 15 sales, newest 2026-12-16 at $83
 
 ## 2013 Pokémon Collection Y First Edition Japanese Emolga Ex #23
-`emolga-ex-japanese-collection-first-23` · checked 2026-12-20 · https://alt.xyz/itm/3cf59f92-4aea-465b-9939-0c99c1ecb6a4/sold
+`emolga-ex-japanese-collection-first-23` · checked 2026-12-21 · https://alt.xyz/itm/3cf59f92-4aea-465b-9939-0c99c1ecb6a4/sold, https://alt.xyz/itm/33b37f27-b1b5-46c1-90dd-97d2cc759084/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-06 at $180
+- **PSA 10**: 16 sales, newest 2026-10-06 at $180
+- **PSA 9**: 5 sales, newest 2026-09-05 at $48
+- **PSA 8**: 3 sales, newest 2025-10-03 at $14
+- **PSA 7**: 1 sale, newest 2024-10-23 at $15
+- **PSA 6**: 1 sale, newest 2023-12-10 at $7
+- **CGC 10**: 2 sales, newest 2025-09-29 at $40
+- **CGC Pristine 10**: 2 sales, newest 2025-12-21 at $42
 
 ## 2013 Pokémon Collection Y First Edition Japanese Emolga Ex #62
 `emolga-ex-japanese-collection-first-62` · checked 2026-12-21 · https://alt.xyz/itm/d7c51fa6-2faf-4817-8db9-0d87aed93a72/sold, https://alt.xyz/itm/d985d824-64d1-4e82-b689-e6377c09415b/sold
@@ -87934,10 +87940,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 13 sales, newest 2026-12-09 at $105
 
 ## 2013 Pokémon Hanafuda (2013) Japanese April Ninetales/Persian
-`ninetales-persian-japanese-hanafuda-2013` · checked 2026-12-20 · https://alt.xyz/itm/3e78663f-7ed1-48cb-80ef-31889366dca9/sold
+`ninetales-persian-japanese-hanafuda-2013` · checked 2026-12-21 · https://alt.xyz/itm/3e78663f-7ed1-48cb-80ef-31889366dca9/sold, https://alt.xyz/itm/0018d6d5-ca23-4326-8ce1-7bf64b0ea088/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-07 at $88
-- **PSA 8**: 1 sale, newest 2026-11-28 at $53
+- **PSA 10**: 16 sales, newest 2026-12-07 at $88
+- **PSA 9**: 9 sales, newest 2026-01-11 at $26
+- **PSA 8**: 3 sales, newest 2026-11-28 at $53
+- **PSA 6**: 2 sales, newest 2026-07-19 at $31
+- **CGC 10**: 8 sales, newest 2026-07-25 at $100
+- **CGC 8**: 2 sales, newest 2026-07-11 at $45
+- **CGC Pristine 10**: 15 sales, newest 2026-11-13 at $67
 
 ## 2013 Pokémon Hanafuda (2013) Japanese August Diglett/Dugtrio/Voltorb
 `diglett-dugtrio-voltorb-japanese-hanafuda-2013` · checked 2026-12-20 · https://alt.xyz/itm/70ba6e54-8083-4d84-8ef2-0829d49aac2b/sold
