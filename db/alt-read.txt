@@ -11357,3 +11357,5 @@ genesect-ex-japanese-megalo-cannon-78 | ONEREAD-DONE | 2026-12-21 | replaced 10 
 lapras-reverse-plasma-blast-reverse-holo-17 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 9 from Alt; pop 5 grades
 minccino-legendary-treasures-rc18 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 42 from Alt; pop 17 grades
 serperior-legendary-treasures-rc3 | ONEREAD-DONE | 2026-12-21 | replaced 12 sales (last 12 months + Alt's span per grade) with 93 from Alt; pop 25 grades
+thundurus-ex-plasma-freeze-110 | ONEREAD-DONE | 2026-12-21 | replaced 45 sales (last 12 months + Alt's span per grade) with 96 from Alt; pop 27 grades
+rayquaza-holo-portuguese-dragons-exalted-holo-128 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 4 from Alt; pop 5 grades

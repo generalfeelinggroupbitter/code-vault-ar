@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 433729 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 433782 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -84345,20 +84345,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2026-10-04 at $89
 
 ## 2013 Plasma Freeze English Thundurus Ex #110
-`thundurus-ex-plasma-freeze-110` · checked 2026-12-20 · https://alt.xyz/itm/b1a3ce85-73ce-4e3a-824c-1045041306d5/sold
+`thundurus-ex-plasma-freeze-110` · checked 2026-12-21 · https://alt.xyz/itm/b1a3ce85-73ce-4e3a-824c-1045041306d5/sold, https://alt.xyz/itm/9f1ba3ad-2a44-46a1-a22d-1e21b2218c15/sold
 
-- **PSA 9**: 12 sales, newest 2026-12-03 at $834
-- **PSA 8**: 13 sales, newest 2026-12-14 at $330
-- **PSA 7**: 7 sales, newest 2026-12-18 at $278
-- **PSA 6**: 2 sales, newest 2026-11-29 at $85
-- **PSA 4**: 1 sale, newest 2026-11-08 at $60
-- **PSA 1**: 2 sales, newest 2026-12-05 at $163
-- **CGC 10**: 1 sale, newest 2026-11-29 at $854
-- **CGC 8.5**: 2 sales, newest 2026-10-25 at $141
-- **CGC 8**: 2 sales, newest 2026-11-20 at $200
+- **PSA 10**: 10 sales, newest 2026-08-20 at $30,000
+- **PSA 9**: 15 sales, newest 2026-12-03 at $834
+- **PSA 8**: 15 sales, newest 2026-12-14 at $330
+- **PSA 7**: 15 sales, newest 2026-12-18 at $278
+- **PSA 6**: 8 sales, newest 2026-11-29 at $85
+- **PSA 5**: 3 sales, newest 2026-10-08 at $150
+- **PSA 4**: 2 sales, newest 2026-11-08 at $60
+- **PSA 3**: 2 sales, newest 2026-01-15 at $75
+- **PSA 1**: 4 sales, newest 2026-12-05 at $163
+- **CGC 10**: 3 sales, newest 2026-11-29 at $854
+- **CGC 9**: 2 sales, newest 2026-04-27 at $300
+- **CGC 8.5**: 7 sales, newest 2026-10-25 at $141
+- **CGC 8**: 4 sales, newest 2026-11-20 at $200
 - **BGS 9**: 1 sale, newest 2026-09-26 at $550
-- **BGS 8.5**: 1 sale, newest 2026-10-04 at $345
-- **CGC 7.5**: 1 sale, newest 2026-10-11 at $114
+- **BGS 8.5**: 2 sales, newest 2026-10-04 at $345
+- **CGC 7.5**: 3 sales, newest 2026-10-11 at $114
 
 ## 2013 Plasma Freeze English Tornadus Ex #114
 `tornadus-ex-plasma-freeze-114` · checked 2026-12-20 · https://alt.xyz/itm/5700e255-fd18-4784-b393-74399473fed3/sold
@@ -87641,9 +87645,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-11-26 at $59
 
 ## 2013 Pokémon Portuguese Black & White Dragons Exalted Rayquaza-Holo #128
-`rayquaza-holo-portuguese-dragons-exalted-holo-128` · checked 2026-12-20 · https://alt.xyz/itm/f92b35fe-9c58-463a-ac03-be14d15fecb0/sold
+`rayquaza-holo-portuguese-dragons-exalted-holo-128` · checked 2026-12-21 · https://alt.xyz/itm/f92b35fe-9c58-463a-ac03-be14d15fecb0/sold, https://alt.xyz/itm/548830c3-3250-4705-85c2-97be4603c955/sold
 
-- **PSA 8**: 2 sales, newest 2026-11-04 at $2,999
+- **PSA 8**: 4 sales, newest 2026-11-04 at $2,999
 
 ## 2013 Pokémon Promo Holo-World Championships No. 2 Trainer
 `no-2-trainer-promo-holo` · checked 2026-12-21 · https://alt.xyz/itm/a7d54b39-6c2c-4841-ae1c-74c2907475f8/sold, https://alt.xyz/itm/9e652643-5f39-41ea-a432-19add0c71f4a/sold
