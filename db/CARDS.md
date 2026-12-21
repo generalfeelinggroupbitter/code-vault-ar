@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 442855 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 442914 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -88152,11 +88152,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 11 sales, newest 2026-08-02 at $55
 
 ## 2013 Pokémon Hanafuda (2013) Japanese June Goldeen/Seaking
-`goldeen-seaking-japanese-hanafuda-2013` · checked 2026-12-20 · https://alt.xyz/itm/372a6222-1598-476f-93f5-65159a41fba8/sold
+`goldeen-seaking-japanese-hanafuda-2013` · checked 2026-12-21 · https://alt.xyz/itm/372a6222-1598-476f-93f5-65159a41fba8/sold, https://alt.xyz/itm/efd2ca7b-5f12-4254-82cb-cebff882d6d0/sold
 
-- **PSA 10**: 13 sales, newest 2026-12-12 at $78
-- **PSA 9**: 1 sale, newest 2026-11-17 at $65
-- **CGC 10**: 1 sale, newest 2026-12-19 at $68
+- **PSA 10**: 16 sales, newest 2026-12-12 at $78
+- **PSA 9**: 16 sales, newest 2026-11-17 at $65
+- **PSA 7**: 1 sale, newest 2025-11-29 at $54
+- **PSA 6**: 1 sale, newest 2026-04-01 at $21
+- **CGC 10**: 4 sales, newest 2026-12-19 at $50
+- **CGC Pristine 10**: 10 sales, newest 2026-08-02 at $65
 
 ## 2013 Pokémon Hanafuda (2013) Japanese June Paras/Parasect
 `paras-parasect-japanese-hanafuda-2013` · checked 2026-12-20 · https://alt.xyz/itm/9c5815c6-423e-4fe6-ad45-397b9e480714/sold
@@ -88424,10 +88427,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 10**: 1 sale, newest 2025-06-28 at $130
 
 ## 2013 Pokémon Hanafuda Kanto May Grimer/Porygon
-`grimer-porygon-hanafuda-kanto` · checked 2026-12-20 · https://alt.xyz/itm/65fd30e3-f8c0-43ca-94c2-07a22b585e5a/sold
+`grimer-porygon-hanafuda-kanto` · checked 2026-12-21 · https://alt.xyz/itm/65fd30e3-f8c0-43ca-94c2-07a22b585e5a/sold, https://alt.xyz/itm/1db0b540-a50d-4fa1-9fa7-54b6cfa3a351/sold
 
-- **PSA 10**: 10 sales, newest 2026-12-17 at $89
-- **PSA 9**: 1 sale, newest 2026-11-12 at $65
+- **PSA 10**: 16 sales, newest 2026-12-17 at $89
+- **PSA 9**: 16 sales, newest 2026-11-15 at $21
+- **PSA 8**: 4 sales, newest 2026-10-23 at $32
+- **PSA 6**: 1 sale, newest 2025-05-28 at $20
 
 ## 2013 Pokémon Hanafuda Kanto November Exeggutor/Mr. Mime/Poliwag
 `exeggutor-mr-mime-poliwag-hanafuda-kanto` · checked 2026-12-21 · https://alt.xyz/itm/df4f3c2f-d85f-4b5f-af83-ca47a074345a/sold, https://alt.xyz/itm/45bc567d-ea3a-491c-aa4c-8cfe62101278/sold
