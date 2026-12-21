@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 437533 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 437608 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -86888,10 +86888,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-08-06 at $17,640
 
 ## 2013 Pokémon Black and White Promo Japanese Ex Battle Boost Promo Genesect #231BWP
-`genesect-japanese-promo-231` · checked 2026-12-20 · https://alt.xyz/itm/f8651169-1d04-4b12-85d2-c031fd4e759c/sold
+`genesect-japanese-promo-231` · checked 2026-12-21 · https://alt.xyz/itm/f8651169-1d04-4b12-85d2-c031fd4e759c/sold, https://alt.xyz/itm/3a81ec7e-5f95-45db-b073-42d6e83eac4a/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-13 at $356
-- **PSA 9**: 1 sale, newest 2026-12-06 at $75
+- **PSA 10**: 15 sales, newest 2026-12-13 at $356
+- **PSA 9**: 10 sales, newest 2026-12-06 at $75
+- **PSA 8**: 5 sales, newest 2026-03-05 at $35
+- **PSA 7**: 2 sales, newest 2026-08-16 at $26
+- **PSA 5**: 1 sale, newest 2026-08-21 at $30
+- **CGC 10**: 2 sales, newest 2026-03-27 at $52
+- **CGC 9**: 2 sales, newest 2026-11-18 at $30
+- **CGC 8.5**: 2 sales, newest 2026-10-29 at $35
+- **CGC Authentic**: 2 sales, newest 2026-09-06 at $12
+- **CGC Pristine 10**: 2 sales, newest 2026-11-03 at $690
+- **Factory Sealed**: 1 sale, newest 2026-09-11 at $60
 
 ## 2013 Pokémon Black and White Promo Japanese Pokémon Fair 711 Holo Eevee #235BWP
 `eevee-japanese-promo-holo-235` · checked 2026-12-21 · https://alt.xyz/itm/ceb3d656-1bf1-4e8a-940b-be95db9ebaca/sold, https://alt.xyz/itm/5905752a-1c77-4561-b428-7e7712f8a418/sold
@@ -87551,10 +87560,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-11-11 at $161
 
 ## 2013 Pokémon Hanafuda (2013) Japanese December Charizard
-`charizard-japanese-hanafuda-2013` · checked 2026-12-20 · https://alt.xyz/itm/e0e4b181-7a62-4c6e-990c-9aced5c4521d/sold
+`charizard-japanese-hanafuda-2013` · checked 2026-12-21 · https://alt.xyz/itm/e0e4b181-7a62-4c6e-990c-9aced5c4521d/sold, https://alt.xyz/itm/564bb8b8-b631-402a-9554-33a94ff75197/sold
 
 - **PSA 10**: 15 sales, newest 2026-12-17 at $353
-- **PSA 9**: 7 sales, newest 2026-12-18 at $156
+- **PSA 9**: 16 sales, newest 2026-12-18 at $156
+- **PSA 8**: 7 sales, newest 2026-01-11 at $127
+- **PSA 7**: 5 sales, newest 2026-05-23 at $185
+- **CGC 10**: 3 sales, newest 2025-10-12 at $228
+- **CGC Pristine 10**: 10 sales, newest 2026-08-05 at $325
 
 ## 2013 Pokémon Hanafuda (2013) Japanese February Farfetch'D
 `farfetchd-japanese-hanafuda-2013` · checked 2026-12-20 · https://alt.xyz/itm/c19eb275-fa7b-4ddd-a0ea-3ed32f539358/sold

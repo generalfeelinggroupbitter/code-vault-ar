@@ -11447,3 +11447,5 @@ lugia-ex-plasma-storm-108 | ONEREAD-DONE | 2026-12-21 | replaced 6 sales (last 1
 zapdos-legendary-treasures-46 | ONEREAD-DONE | 2026-12-21 | replaced 5 sales (last 12 months + Alt's span per grade) with 23 from Alt; pop 16 grades
 moltres-legendary-treasures-holo-22 | ONEREAD-DONE | 2026-12-21 | replaced 4 sales (last 12 months + Alt's span per grade) with 61 from Alt; pop 28 grades
 dragonite-gyarados-hanafuda | ONEREAD-DONE | 2026-12-21 | replaced 18 sales (last 12 months + Alt's span per grade) with 52 from Alt; pop 10 grades
+charizard-japanese-hanafuda-2013 | ONEREAD-DONE | 2026-12-21 | replaced 22 sales (last 12 months + Alt's span per grade) with 56 from Alt; pop 11 grades
+genesect-japanese-promo-231 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 44 from Alt; pop 20 grades
