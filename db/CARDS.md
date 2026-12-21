@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 436682 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 436776 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -85927,9 +85927,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2021-05-20 at $50
 
 ## 2013 Pokémon Black and White Plasma Blast Jirachi Ex #60
-`jirachi-ex-plasma-blast-60` · checked 2026-12-20 · https://alt.xyz/itm/99570c9c-431f-4324-a0ee-a7d88bdf075a/sold
+`jirachi-ex-plasma-blast-60` · checked 2026-12-21 · https://alt.xyz/itm/99570c9c-431f-4324-a0ee-a7d88bdf075a/sold, https://alt.xyz/itm/5f52bb79-2aae-4440-891d-017918612765/sold
 
-- **PSA 9**: 2 sales, newest 2026-10-05 at $800
+- **PSA 10**: 3 sales, newest 2026-06-24 at $1,420
+- **PSA 9**: 14 sales, newest 2026-10-05 at $800
+- **PSA 8**: 12 sales, newest 2026-04-26 at $37
+- **PSA 7**: 3 sales, newest 2026-07-16 at $45
+- **PSA 5**: 1 sale, newest 2024-02-22 at $7
+- **PSA 4**: 2 sales, newest 2026-12-07 at $25
+- **PSA 1**: 1 sale, newest 2026-02-11 at $80
+- **CGC 9**: 1 sale, newest 2026-09-02 at $60
+- **CGC 8.5**: 3 sales, newest 2026-03-18 at $37
+- **CGC 8**: 1 sale, newest 2026-08-16 at $37
+- **CGC 6.5**: 1 sale, newest 2025-02-10 at $9
+- **CGC Authentic**: 3 sales, newest 2026-08-30 at $25
 
 ## 2013 Pokémon Black and White Plasma Blast Jirachi Ex #98
 `jirachi-ex-plasma-blast-98` · checked 2026-12-21 · https://alt.xyz/itm/e53278b7-4a5a-40bf-b4ef-1ea44af66708/sold, https://alt.xyz/itm/6bcb6898-4d25-4fbf-bd7c-e028ed83e1ee/sold
@@ -88005,13 +88016,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 10**: 1 sale, newest 2023-03-03 at $225
 
 ## 2013 Pokémon Plasma Freeze Holo Absol #67
-`absol-plasma-freeze-holo-67` · checked 2026-12-20 · https://alt.xyz/itm/143c0c53-304f-4d3a-b121-bad32d24a398/sold
+`absol-plasma-freeze-holo-67` · checked 2026-12-21 · https://alt.xyz/itm/143c0c53-304f-4d3a-b121-bad32d24a398/sold, https://alt.xyz/itm/51df23e4-d832-4cb9-b7b8-2bbdf843b89f/sold
 
-- **PSA 9**: 3 sales, newest 2026-10-08 at $800
-- **PSA 7**: 2 sales, newest 2026-11-26 at $115
+- **PSA 10**: 2 sales, newest 2024-09-28 at $150
+- **PSA 9**: 15 sales, newest 2026-10-08 at $800
+- **PSA 8**: 9 sales, newest 2026-08-22 at $70
+- **PSA 7**: 15 sales, newest 2026-11-26 at $115
+- **PSA 6**: 1 sale, newest 2026-03-08 at $30
+- **PSA 5**: 1 sale, newest 2025-09-07 at $10
+- **CGC 10**: 2 sales, newest 2026-09-09 at $510
 - **CGC 9.5**: 1 sale, newest 2026-10-19 at $265
-- **CGC 9**: 1 sale, newest 2026-12-06 at $183
-- **CGC 8.5**: 1 sale, newest 2026-11-26 at $59
+- **CGC 9**: 5 sales, newest 2026-12-06 at $183
+- **CGC 8.5**: 4 sales, newest 2026-11-26 at $59
+- **CGC 8**: 2 sales, newest 2026-10-11 at $26
+- **CGC 7.5**: 1 sale, newest 2024-06-30 at $30
+- **CGC Authentic**: 1 sale, newest 2025-11-30 at $6
 
 ## 2013 Pokémon Portuguese Black & White Dragons Exalted Rayquaza-Holo #128
 `rayquaza-holo-portuguese-dragons-exalted-holo-128` · checked 2026-12-21 · https://alt.xyz/itm/f92b35fe-9c58-463a-ac03-be14d15fecb0/sold, https://alt.xyz/itm/548830c3-3250-4705-85c2-97be4603c955/sold

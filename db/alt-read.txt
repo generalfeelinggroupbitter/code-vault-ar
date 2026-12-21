@@ -11423,3 +11423,5 @@ pikachu-pikachu-outbreak-at-yokohama-minatomirai-japanese-promo-69 | ONEREAD-DON
 cobalion-ex-plasma-storm-133 | ONEREAD-DONE | 2026-12-21 | replaced 21 sales (last 12 months + Alt's span per grade) with 64 from Alt; pop 24 grades
 champions-festival-star-promo-staff-bw95 | ONEREAD-DONE | 2026-12-21 | replaced 4 sales (last 12 months + Alt's span per grade) with 32 from Alt; pop 18 grades
 mew-mewtwo-hanafuda | ONEREAD-DONE | 2026-12-21 | replaced 20 sales (last 12 months + Alt's span per grade) with 43 from Alt; pop 7 grades
+absol-plasma-freeze-holo-67 | ONEREAD-DONE | 2026-12-21 | replaced 8 sales (last 12 months + Alt's span per grade) with 59 from Alt; pop 19 grades
+jirachi-ex-plasma-blast-60 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 45 from Alt; pop 20 grades
