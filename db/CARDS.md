@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 426603 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 426672 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -79509,11 +79509,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 8 sales, newest 2026-08-23 at $12
 
 ## 2012 Pokémon Black & White Promo Kyurem Ex #BW37
-`kyurem-ex-promo-bw37` · checked 2026-12-20 · https://alt.xyz/itm/82b4a018-309b-46eb-8560-7cc96cf0231c/sold
+`kyurem-ex-promo-bw37` · checked 2026-12-21 · https://alt.xyz/itm/82b4a018-309b-46eb-8560-7cc96cf0231c/sold, https://alt.xyz/itm/c5b43e3d-a0bc-45cc-bb9d-326ba8df7735/sold
 
-- **PSA 9**: 1 sale, newest 2026-12-08 at $170
-- **PSA 8**: 1 sale, newest 2026-10-06 at $100
-- **PSA 7**: 1 sale, newest 2026-10-25 at $62
+- **PSA 10**: 10 sales, newest 2026-08-27 at $2,000
+- **PSA 9**: 8 sales, newest 2026-12-08 at $170
+- **PSA 8**: 7 sales, newest 2026-10-06 at $100
+- **PSA 7**: 6 sales, newest 2026-10-25 at $62
+- **PSA 6**: 2 sales, newest 2026-07-27 at $20
+- **PSA 4**: 1 sale, newest 2026-07-26 at $15
+- **CGC 8.5**: 3 sales, newest 2026-10-11 at $18
+- **CGC 8**: 2 sales, newest 2026-10-25 at $18
+- **BGS 7.5**: 1 sale, newest 2023-12-17 at $10
+- **CGC 4**: 1 sale, newest 2025-09-21 at $8
+- **CGC 5**: 1 sale, newest 2025-06-08 at $8
+- **CGC Authentic**: 2 sales, newest 2026-10-15 at $410
+- **SGC 9.5**: 2 sales, newest 2026-07-20 at $18
 
 ## 2012 Pokémon Black & White Promo Mewtwo Collection Box Battle City #BW39
 `battle-city-promo-bw39` · checked 2026-12-20 · https://alt.xyz/itm/e619be24-bc7c-4a55-ba80-e16b790c53da/sold
@@ -82642,9 +82652,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-27 at $86
 
 ## 2012 Pokémon Everyone's Exciting Battle Collection Japanese Keldeo #015
-`keldeo-japanese-everyones-exciting-battle-collection-15` · checked 2026-12-20 · https://alt.xyz/itm/e6064eb6-1ae0-45a8-a63a-c98cb73cda6c/sold
+`keldeo-japanese-everyones-exciting-battle-collection-15` · checked 2026-12-21 · https://alt.xyz/itm/e6064eb6-1ae0-45a8-a63a-c98cb73cda6c/sold, https://alt.xyz/itm/1ead62a3-b14c-47a5-b28e-346167ceb700/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-03 at $161
+- **PSA 10**: 16 sales, newest 2026-12-03 at $161
+- **PSA 9**: 9 sales, newest 2026-11-15 at $22
+- **PSA 8**: 5 sales, newest 2025-09-27 at $26
 
 ## 2012 Pokémon Everyone's Exciting Battle Collection Japanese Marill #011
 `marill-japanese-everyones-exciting-battle-collection-11` · checked 2026-12-21 · https://alt.xyz/itm/701a3ba2-ad90-460c-b252-b43f477175d8/sold, https://alt.xyz/itm/a519e94b-e22c-4389-b8d5-8db0a0c33ae7/sold
