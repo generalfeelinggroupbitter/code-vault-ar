@@ -12037,3 +12037,5 @@ mewtwo-ex-breakthrough-157 | ONEREAD-DONE | 2026-12-22 | replaced 71 sales (last
 pretend-magikarp-pikachu-japanese-gyarados-special-box-promo-150 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 54 from Alt; pop 20 grades
 mewtwo-spirit-link-breakthrough-reverse-holo-144 | ONEREAD-DONE | 2026-12-22 | replaced 6 sales (last 12 months + Alt's span per grade) with 19 from Alt; pop 14 grades
 entei-ancient-origins-reverse-holo-15 | ONEREAD-DONE | 2026-12-22 | replaced 21 sales (last 12 months + Alt's span per grade) with 72 from Alt; pop 25 grades
+primal-kyogre-ex-clash-55 | ONEREAD-DONE | 2026-12-22 | replaced 42 sales (last 12 months + Alt's span per grade) with 146 from Alt; pop 35 grades
+deoxys-roaring-skies-holo-33 | ONEREAD-DONE | 2026-12-22 | replaced 8 sales (last 12 months + Alt's span per grade) with 64 from Alt; pop 20 grades
