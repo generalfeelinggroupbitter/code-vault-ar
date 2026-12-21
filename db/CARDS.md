@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 443751 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 443797 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -84232,9 +84232,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-11-16 at $45
 
 ## 2013 Black Star Promos - Black & White English Red Genesect Collection Genesect #BW99
-`genesect-star-promo-bw99` · checked 2026-12-20 · https://alt.xyz/itm/93ee94e2-0985-4cbb-8dbe-38f9009796a0/sold
+`genesect-star-promo-bw99` · checked 2026-12-21 · https://alt.xyz/itm/93ee94e2-0985-4cbb-8dbe-38f9009796a0/sold, https://alt.xyz/itm/21d4c762-3f02-4401-88fe-d51e0dd6f905/sold
 
-- **PSA 8**: 2 sales, newest 2026-09-28 at $55
+- **PSA 10**: 2 sales, newest 2024-12-22 at $825
+- **PSA 9**: 6 sales, newest 2025-10-18 at $80
+- **PSA 8**: 16 sales, newest 2026-09-28 at $55
+- **PSA 7**: 10 sales, newest 2026-10-12 at $40
+- **PSA 6**: 3 sales, newest 2026-10-04 at $35
+- **PSA 5**: 2 sales, newest 2026-10-04 at $30
+- **PSA 4**: 1 sale, newest 2026-10-04 at $30
+- **PSA 2**: 1 sale, newest 2026-10-04 at $30
+- **CGC 9**: 1 sale, newest 2026-10-04 at $24
+- **CGC 5.5**: 1 sale, newest 2026-02-22 at $10
+- **CGC 7.5**: 1 sale, newest 2025-09-02 at $11
+- **CGC Authentic**: 1 sale, newest 2026-09-20 at $14
+- **PSA 8.5**: 3 sales, newest 2025-04-13 at $21
 
 ## 2013 Blastoise + Kyurem-Ex Deck Japanese Wartortle #2
 `wartortle-japanese-blastoise-kyurem-ex-deck-2` · checked 2026-12-21 · https://alt.xyz/itm/d7f9c509-56ad-41f9-8d32-758a23bbfeae/sold, https://alt.xyz/itm/6049c54c-72c2-4d09-8903-be2cdd81101e/sold
@@ -88916,7 +88928,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 3 sales, newest 2026-11-28 at $225
 
 ## 2013 Pokémon Korean Blastoise + Kyurem Ex Combo Deck Blastoise + Kyurem Ex C.D. Squirtle #1
-`squirtle-korean-blastoise-kyurem-ex-combo-deck-1` · checked 2026-12-20 · https://alt.xyz/itm/383f8044-a4b0-468a-878f-990ccd40a3b8/sold
+`squirtle-korean-blastoise-kyurem-ex-combo-deck-1` · checked 2026-12-21 · https://alt.xyz/itm/383f8044-a4b0-468a-878f-990ccd40a3b8/sold, https://alt.xyz/itm/13af59ca-e216-4668-b7d2-c7da8445a15d/sold
 
 - **PSA 9**: 2 sales, newest 2026-11-15 at $50
 
