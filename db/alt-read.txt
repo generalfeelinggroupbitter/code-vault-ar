@@ -11463,3 +11463,5 @@ darkrai-japanese-promo-37 | ONEREAD-DONE | 2026-12-21 | replaced 23 sales (last 
 mewtwo-ex-japanese-battle-boost-1st-edition-45 | ONEREAD-DONE | 2026-12-21 | replaced 6 sales (last 12 months + Alt's span per grade) with 47 from Alt; pop 14 grades
 zekrom-japanese-ex-battle-boost-1st-edition-reverse-holo-43 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 3 from Alt; pop 4 grades
 full-art-shaymin-ex-korean-shiny-collection-21 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 4 from Alt; pop 5 grades
+genesect-japanese-mewtwo-vs-deck-kit-half-deck-8 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 22 from Alt; pop 13 grades
+lucario-japanese-ex-battle-boost-1st-edition-64 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 20 from Alt; pop 9 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 437968 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 438005 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -84187,9 +84187,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-15 at $83
 
 ## 2013 Bw Mewtwo Vs Genesect Deck Kit Genesect Half Deck Japanese Genesect #008
-`genesect-japanese-mewtwo-vs-deck-kit-half-deck-8` · checked 2026-12-20 · https://alt.xyz/itm/bcf69e80-39b5-476d-a7f0-5c11a21fcc25/sold
+`genesect-japanese-mewtwo-vs-deck-kit-half-deck-8` · checked 2026-12-21 · https://alt.xyz/itm/bcf69e80-39b5-476d-a7f0-5c11a21fcc25/sold, https://alt.xyz/itm/8422200e-b3d3-481e-990c-9376342999d7/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-27 at $315
+- **PSA 10**: 13 sales, newest 2026-11-27 at $315
+- **PSA 9**: 6 sales, newest 2025-11-16 at $38
+- **PSA 8**: 1 sale, newest 2025-04-25 at $24
+- **CGC 9**: 1 sale, newest 2026-03-22 at $18
+- **CGC 7.5**: 1 sale, newest 2026-10-27 at $39
 
 ## 2013 Carddass Pokémon the Movie: Genesect and the Legend Awakened Placard Crustle #VPC11
 `crustle-carddass-movie-genesect-legend-awakened-placard-vpc11` · checked 2026-12-20 · https://alt.xyz/itm/c5a4f1da-436c-4383-af71-d45ba605ec29/sold
@@ -87474,10 +87478,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 2 sales, newest 2026-11-25 at $96
 
 ## 2013 Pokémon Ex Battle Boost 1st Edition Japanese Lucario #64
-`lucario-japanese-ex-battle-boost-1st-edition-64` · checked 2026-12-20 · https://alt.xyz/itm/e4378341-a75c-46da-ba17-8d0e3ba75595/sold
+`lucario-japanese-ex-battle-boost-1st-edition-64` · checked 2026-12-21 · https://alt.xyz/itm/e4378341-a75c-46da-ba17-8d0e3ba75595/sold, https://alt.xyz/itm/d5aef639-744b-4637-afd7-25feabb17fdb/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-16 at $500
-- **PSA 8**: 1 sale, newest 2026-11-15 at $66
+- **PSA 10**: 9 sales, newest 2026-12-16 at $500
+- **PSA 9**: 3 sales, newest 2026-03-19 at $50
+- **PSA 8**: 2 sales, newest 2026-11-22 at $43
+- **PSA 7**: 1 sale, newest 2026-06-04 at $33
+- **CGC 10**: 3 sales, newest 2026-05-10 at $25
+- **CGC Authentic**: 1 sale, newest 2026-02-07 at $8
+- **CGC Pristine 10**: 1 sale, newest 2025-07-31 at $66
 
 ## 2013 Pokémon Ex Battle Boost 1st Edition Japanese Magikarp #22
 `magikarp-japanese-ex-battle-boost-1st-edition-22` · checked 2026-12-20 · https://alt.xyz/itm/b13c7e6f-7dc2-47ba-95ea-9b7e4fc85bf3/sold
