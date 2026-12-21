@@ -11939,3 +11939,5 @@ kyogre-spirit-link-japanese-5-tidal-storm-64 | ONEREAD-DONE | 2026-12-22 | repla
 hawlucha-ex-mega-lucario-fighting-box-38 | ONEREAD-DONE | 2026-12-22 | replaced 5 sales (last 12 months + Alt's span per grade) with 26 from Alt; pop 12 grades
 m-aggron-ex-japanese-gaia-volcano-1st-edition-46 | ONEREAD-DONE | 2026-12-22 | replaced 5 sales (last 12 months + Alt's span per grade) with 25 from Alt; pop 18 grades
 aggron-ex-japanese-5-gaia-volcano-45 | ONEREAD-DONE | 2026-12-22 | replaced 4 sales (last 12 months + Alt's span per grade) with 19 from Alt; pop 6 grades
+dragonite-ex-furious-fists-box-74 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 5 from Alt; pop 9 grades
+treecko-star-promo-xy36 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 15 from Alt; pop 16 grades
