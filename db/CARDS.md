@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 455511 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 455581 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -89626,9 +89626,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2026-04-05 at $255
 
 ## 2014 Metal Pokémon Card Game XY Hyper Chain Deck Japanese Dialga Ex #004
-`dialga-ex-japanese-metal-4` · checked 2026-12-20 · https://alt.xyz/itm/d847ec14-71cb-4151-8bb0-5b3161cb0d6a/sold
+`dialga-ex-japanese-metal-4` · checked 2026-12-22 · https://alt.xyz/itm/d847ec14-71cb-4151-8bb0-5b3161cb0d6a/sold, https://alt.xyz/itm/270349c3-f458-4d6f-b244-1c056e23ec09/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-18 at $135
+- **PSA 10**: 12 sales, newest 2026-12-18 at $135
+- **PSA 9**: 12 sales, newest 2026-12-12 at $33
+- **PSA 8**: 3 sales, newest 2024-01-07 at $20
+- **PSA 7**: 1 sale, newest 2023-12-25 at $13
+- **PSA 4**: 1 sale, newest 2025-10-20 at $10
+- **CGC 10**: 14 sales, newest 2026-11-20 at $40
+- **CGC 9.5**: 1 sale, newest 2026-04-12 at $8
+- **CGC 9**: 4 sales, newest 2026-09-07 at $7
+- **CGC 8.5**: 1 sale, newest 2026-10-18 at $11
+- **CGC Authentic**: 1 sale, newest 2026-08-06 at $15
+- **CGC Pristine 10**: 16 sales, newest 2026-12-05 at $61
 
 ## 2014 Phantom Forces English Florges Ex #116
 `florges-ex-phantom-forces-116` · checked 2026-12-22 · https://alt.xyz/itm/d1ebc45a-6113-4e71-aa46-dbaaa635559d/sold, https://alt.xyz/itm/ee1a3d5c-1091-40dd-bafa-7aac0bd3e664/sold
@@ -90287,9 +90297,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 5 sales, newest 2026-12-16 at $69
 
 ## 2014 Pokémon Phantom Gate 1st Edition Japanese Totodile #15
-`totodile-japanese-phantom-gate-1st-edition-15` · checked 2026-12-20 · https://alt.xyz/itm/5ebdc3e1-74c1-471c-8df7-b6769a4622f0/sold
+`totodile-japanese-phantom-gate-1st-edition-15` · checked 2026-12-22 · https://alt.xyz/itm/5ebdc3e1-74c1-471c-8df7-b6769a4622f0/sold, https://alt.xyz/itm/c038fb88-f8d1-4373-949b-7ae514fbd915/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-20 at $150
+- **PSA 10**: 10 sales, newest 2026-10-20 at $150
+- **PSA 9**: 5 sales, newest 2026-09-29 at $32
+- **PSA 8**: 2 sales, newest 2026-12-02 at $30
+- **CGC 10**: 1 sale, newest 2026-05-08 at $25
+- **CGC Pristine 10**: 4 sales, newest 2026-08-13 at $60
 
 ## 2014 Pokémon Phantom Gate Japanese 1st Edition M Gengar Ex #34
 `m-gengar-ex-japanese-phantom-gate-1st-edition-34` · checked 2026-12-22 · https://alt.xyz/itm/b1ef336d-9e13-4ee1-b46e-b0d618285fd9/sold, https://alt.xyz/itm/7578223f-7976-48d2-a54d-4f0f05386420/sold

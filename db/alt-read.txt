@@ -11912,3 +11912,5 @@ kyogre-japanese-tidal-storm-xy5-green-1st-edition-31 | ONEREAD-DONE | 2026-12-22
 eelektrik-japanese-tidal-storm-1st-edition-38 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 25 from Alt; pop 10 grades
 m-kangaskhan-ex-japanese-wild-blaze-xy2-1st-edition-65 | ONEREAD-DONE | 2026-12-22 | replaced 4 sales (last 12 months + Alt's span per grade) with 41 from Alt; pop 18 grades
 eevee-japanese-rising-fist-1st-edition-75 | ONEREAD-DONE | 2026-12-22 | replaced 6 sales (last 12 months + Alt's span per grade) with 46 from Alt; pop 14 grades
+dialga-ex-japanese-metal-4 | ONEREAD-DONE | 2026-12-22 | replaced 16 sales (last 12 months + Alt's span per grade) with 66 from Alt; pop 17 grades
+totodile-japanese-phantom-gate-1st-edition-15 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 22 from Alt; pop 7 grades
