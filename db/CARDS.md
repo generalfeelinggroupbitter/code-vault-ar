@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 457097 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 457140 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -90638,8 +90638,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-16 at $90
 
 ## 2014 Pokémon the Movie XY Pencil Board Japanese Ash Pikachu #NNO
-`ash-pikachu-japanese-movie-pencil-board` · checked 2026-12-20 · https://alt.xyz/itm/64cde664-c6c5-41da-8370-438b54d61ee8/sold
+`ash-pikachu-japanese-movie-pencil-board` · checked 2026-12-22 · https://alt.xyz/itm/64cde664-c6c5-41da-8370-438b54d61ee8/sold, https://alt.xyz/itm/62676787-b4a0-421f-8180-8db969d5679f/sold
 
+- **BGS 5**: 1 sale, newest 2026-09-17 at $40
 - **BGS 6.5**: 1 sale, newest 2026-09-28 at $50
 - **BGS 7.5**: 1 sale, newest 2026-09-28 at $50
 
@@ -92446,10 +92447,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-01-03 at $95
 
 ## 2014 Pokémon XY Holo Greninja #41
-`greninja-holo-41` · checked 2026-12-20 · https://alt.xyz/itm/032179c4-8eb4-4f0a-9697-af6d9983e48a/sold
+`greninja-holo-41` · checked 2026-12-22 · https://alt.xyz/itm/032179c4-8eb4-4f0a-9697-af6d9983e48a/sold, https://alt.xyz/itm/85e53306-9deb-4788-b02e-258e2d032ad3/sold
 
-- **PSA 8**: 1 sale, newest 2026-10-26 at $50
-- **CGC 9**: 1 sale, newest 2026-11-30 at $50
+- **PSA 10**: 1 sale, newest 2026-01-22 at $3,583
+- **PSA 9**: 12 sales, newest 2026-05-18 at $85
+- **PSA 8**: 13 sales, newest 2026-11-01 at $31
+- **PSA 7**: 1 sale, newest 2026-05-25 at $32
+- **PSA 6**: 4 sales, newest 2026-10-28 at $42
+- **PSA 4**: 1 sale, newest 2024-06-13 at $9
+- **CGC 9.5**: 1 sale, newest 2025-08-17 at $26
+- **CGC 9**: 3 sales, newest 2026-11-30 at $50
+- **CGC 8.5**: 1 sale, newest 2025-03-27 at $9
+- **CGC 8**: 2 sales, newest 2026-03-08 at $10
+- **CGC 7**: 1 sale, newest 2026-09-20 at $8
+- **CGC 7.5**: 1 sale, newest 2026-08-16 at $14
+- **CGC Authentic**: 2 sales, newest 2026-11-18 at $14
+- **PSA 3.5**: 1 sale, newest 2024-02-20 at $25
 
 ## 2014 Pokémon XY Holo Raichu #43
 `raichu-holo-43` · checked 2026-12-22 · https://alt.xyz/itm/71f87250-588a-4728-b5e5-440cda3fb9e2/sold, https://alt.xyz/itm/01ca0167-33cd-45bf-857c-fa4845772c71/sold

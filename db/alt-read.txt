@@ -11985,3 +11985,5 @@ lets-go-to-the-stadium-together-japanese-insert-cards | ONEREAD-DONE | 2026-12-2
 leafeon-japanese-rising-fist-1st-edition-7 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 18 from Alt; pop 5 grades
 gym-badge-erika-star-promo-holo-xy206 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 36 from Alt; pop 10 grades
 krabby-japanese-phantom-gate-1st-edition-13 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 8 from Alt; pop 2 grades
+greninja-holo-41 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 44 from Alt; pop 23 grades
+ash-pikachu-japanese-movie-pencil-board | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 3 from Alt

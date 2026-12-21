@@ -23,14 +23,21 @@
    "g": "BGS 7.5",
    "usd": 50,
    "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-17",
+   "g": "BGS 5",
+   "usd": 40,
+   "v": "Alt-reported eBay (auction)"
   }
  ],
  "searched": [
   "Alt"
  ],
  "sources": [
-  "https://alt.xyz/itm/64cde664-c6c5-41da-8370-438b54d61ee8/sold"
+  "https://alt.xyz/itm/64cde664-c6c5-41da-8370-438b54d61ee8/sold",
+  "https://alt.xyz/itm/62676787-b4a0-421f-8180-8db969d5679f/sold"
  ],
  "note": "Era sweep 2014 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
- "asOf": "2026-12-20"
+ "asOf": "2026-12-22"
 }
