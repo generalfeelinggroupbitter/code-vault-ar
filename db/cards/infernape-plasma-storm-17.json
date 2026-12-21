@@ -16,34 +16,34 @@
  "certs": {},
  "sales": [
   {
-   "d": "2026-11-14",
-   "g": "CGC 8",
-   "usd": 85,
+   "d": "2026-12-04",
+   "g": "CGC 7.5",
+   "usd": 29,
    "v": "Alt-reported eBay (best offer)"
   },
   {
-   "d": "2026-11-10",
-   "g": "CGC 10",
-   "usd": 970,
-   "v": "Alt-reported eBay (auction)"
+   "d": "2026-09-20",
+   "g": "CGC 8.5",
+   "usd": 8,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
   },
   {
-   "d": "2026-10-21",
-   "g": "PSA 8",
-   "usd": 215,
-   "v": "Alt-reported eBay (best offer)"
+   "d": "2026-06-06",
+   "g": "CGC Authentic",
+   "usd": 10,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
   },
   {
-   "d": "2026-09-30",
-   "g": "PSA 9",
-   "usd": 260,
-   "v": "Alt-reported eBay (auction)"
+   "d": "2025-07-13",
+   "g": "CGC 6",
+   "usd": 7,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
   },
   {
-   "d": "2026-09-26",
-   "g": "PSA 9",
-   "usd": 348,
-   "v": "Alt-reported eBay (auction)"
+   "d": "2025-07-06",
+   "g": "CGC Authentic",
+   "usd": 6,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
   }
  ],
  "searched": [
@@ -51,8 +51,71 @@
  ],
  "sources": [
   "https://alt.xyz/itm/ff220744-7d13-4c39-a57b-26a6b7ea3d1b/sold",
-  "https://alt.xyz/itm/fdc68c77-dbce-4fa5-a1c0-5a60b7accf57/sold"
+  "https://alt.xyz/itm/fdc68c77-dbce-4fa5-a1c0-5a60b7accf57/sold",
+  "https://alt.xyz/itm/2f49636e-6cfe-44dd-9022-16a8d3645ecf/sold"
  ],
  "note": "Era sweep 2013 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
- "asOf": "2026-12-20"
+ "asOf": "2026-12-21",
+ "pop": [
+  [
+   "CGC 10",
+   4
+  ],
+  [
+   "CGC 9.5",
+   2
+  ],
+  [
+   "CGC 9",
+   2
+  ],
+  [
+   "CGC 8.5",
+   16
+  ],
+  [
+   "CGC 8",
+   3
+  ],
+  [
+   "CGC 7.5",
+   2
+  ],
+  [
+   "CGC 7",
+   2
+  ],
+  [
+   "CGC 6.5",
+   1
+  ],
+  [
+   "CGC 6",
+   2
+  ],
+  [
+   "CGC 5.5",
+   3
+  ],
+  [
+   "CGC 5",
+   1
+  ],
+  [
+   "CGC 4.5",
+   1
+  ],
+  [
+   "CGC 4",
+   1
+  ],
+  [
+   "CGC 3.5",
+   1
+  ],
+  [
+   "CGC Authentic",
+   6
+  ]
+ ]
 }
