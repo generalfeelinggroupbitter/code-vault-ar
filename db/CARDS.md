@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 454291 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 454346 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -89673,9 +89673,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 2 sales, newest 2026-09-22 at $10
 
 ## 2014 Phantom Gate - Xy4 Japanese 1st Edition Florges Ex #92
-`florges-ex-japanese-phantom-gate-xy4-1st-edition-92` · checked 2026-12-20 · https://alt.xyz/itm/9395b0a5-4201-4188-8c2a-e8d0cb361b50/sold
+`florges-ex-japanese-phantom-gate-xy4-1st-edition-92` · checked 2026-12-22 · https://alt.xyz/itm/9395b0a5-4201-4188-8c2a-e8d0cb361b50/sold, https://alt.xyz/itm/89d8e837-db0d-406b-9516-5e6aafa3e674/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-22 at $143
+- **PSA 10**: 15 sales, newest 2026-11-22 at $143
+- **PSA 9**: 4 sales, newest 2026-07-25 at $35
+- **PSA 8**: 1 sale, newest 2023-06-18 at $21
+- **PSA 7**: 1 sale, newest 2026-06-19 at $36
+- **CGC 10**: 2 sales, newest 2026-04-12 at $45
+- **CGC 9.5**: 1 sale, newest 2026-01-28 at $36
+- **CGC 9**: 1 sale, newest 2026-04-12 at $33
+- **CGC 8.5**: 1 sale, newest 2026-03-05 at $27
+- **BGS 9.5**: 1 sale, newest 2024-10-20 at $51
+- **CGC Pristine 10**: 2 sales, newest 2026-12-04 at $99
 
 ## 2014 Phantom Gate - Xy4 Japanese 1st Edition M Gengar Ex #97
 `m-gengar-ex-japanese-phantom-gate-xy4-1st-edition-97` · checked 2026-12-22 · https://alt.xyz/itm/9f4831d5-c383-4dec-9598-1632631c9669/sold, https://alt.xyz/itm/78bf4a7b-2572-4d01-8481-bf8f7b3ff904/sold
@@ -90248,11 +90257,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-11-08 at $326
 
 ## 2014 Pokémon Rising Fist 1st Edition Japanese M Lucario Ex #53
-`m-lucario-ex-japanese-rising-fist-1st-edition-53` · checked 2026-12-20 · https://alt.xyz/itm/4409468e-aaac-42fa-b6b5-c162b6845df2/sold
+`m-lucario-ex-japanese-rising-fist-1st-edition-53` · checked 2026-12-22 · https://alt.xyz/itm/4409468e-aaac-42fa-b6b5-c162b6845df2/sold, https://alt.xyz/itm/223a545d-7563-4f5a-8de0-d89451ee3519/sold
 
-- **PSA 10**: 9 sales, newest 2026-11-29 at $148
-- **PSA 9**: 1 sale, newest 2026-11-16 at $74
-- **CGC 10**: 1 sale, newest 2026-10-09 at $99
+- **PSA 10**: 16 sales, newest 2026-11-29 at $148
+- **PSA 9**: 15 sales, newest 2026-11-16 at $74
+- **PSA 8**: 1 sale, newest 2026-09-24 at $13
+- **CGC 10**: 4 sales, newest 2026-11-16 at $40
+- **CGC 9**: 3 sales, newest 2026-08-06 at $26
+- **CGC 6.5**: 1 sale, newest 2025-07-27 at $12
+- **CGC Pristine 10**: 1 sale, newest 2025-07-27 at $174
 
 ## 2014 Pokémon Rising Fist 1st Edition Japanese Magmar #10
 `magmar-japanese-rising-fist-1st-edition-10` · checked 2026-12-20 · https://alt.xyz/itm/b2358da9-82ca-46be-80e1-3bb0e47700f7/sold
