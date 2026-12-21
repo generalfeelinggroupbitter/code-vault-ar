@@ -24,14 +24,141 @@
    "g": "CGC 10",
    "usd": 100,
    "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-14",
+   "g": "CGC 9",
+   "usd": 17,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-09-11",
+   "g": "PSA 9",
+   "usd": 45,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-04-12",
+   "g": "CGC 9",
+   "usd": 10,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-04-12",
+   "g": "CGC Pristine 10",
+   "usd": 37,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-04-05",
+   "g": "CGC 10",
+   "usd": 25,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-04-03",
+   "g": "PSA 10",
+   "usd": 140,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-03-29",
+   "g": "CGC 9.5",
+   "usd": 25,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-03-15",
+   "g": "PSA 10",
+   "usd": 28,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-03-02",
+   "g": "PSA 9",
+   "usd": 31,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2025-12-09",
+   "g": "PSA 9",
+   "usd": 25,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2025-02-16",
+   "g": "CGC 10",
+   "usd": 22,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2023-12-18",
+   "g": "PSA 10",
+   "usd": 23,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2023-11-21",
+   "g": "PSA 10",
+   "usd": 32,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2023-10-11",
+   "g": "PSA 7",
+   "usd": 13,
+   "v": "Alt-reported eBay (auction)"
   }
  ],
  "searched": [
   "Alt"
  ],
  "sources": [
-  "https://alt.xyz/itm/32170f05-9144-41b4-8fde-ee6507f50825/sold"
+  "https://alt.xyz/itm/32170f05-9144-41b4-8fde-ee6507f50825/sold",
+  "https://alt.xyz/itm/1d5c9553-639e-4806-80c2-bb95b21e0c63/sold"
  ],
  "note": "Era sweep 2012 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
- "asOf": "2026-12-20"
+ "asOf": "2026-12-21",
+ "pop": [
+  [
+   "PSA 10",
+   19
+  ],
+  [
+   "PSA 9",
+   18
+  ],
+  [
+   "PSA 8",
+   10
+  ],
+  [
+   "PSA 7",
+   1
+  ],
+  [
+   "PSA 6",
+   1
+  ],
+  [
+   "CGC 10",
+   3
+  ],
+  [
+   "CGC 9.5",
+   1
+  ],
+  [
+   "CGC 9",
+   1
+  ],
+  [
+   "CGC 7.5",
+   1
+  ],
+  [
+   "CGC Pristine 10",
+   2
+  ]
+ ]
 }

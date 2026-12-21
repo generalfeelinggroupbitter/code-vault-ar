@@ -11202,3 +11202,5 @@ giratina-ex-dragons-exalted-92 | ONEREAD-DONE | 2026-12-21 | replaced 10 sales (
 professor-juniper-dark-explorers-98 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 9 from Alt; pop 13 grades
 fraxure-japanese-expansion-pack-dragon-selection-1st-edition-15 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 30 from Alt; pop 14 grades
 meloetta-japanese-everyones-exciting-battle-25 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 29 from Alt; pop 3 grades
+mewtwo-ex-japanese-master-deck-build-box-14 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 10 grades
+voltorb-japanese-thunder-knuckle-1st-edition-17 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 10 from Alt; pop 8 grades

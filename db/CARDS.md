@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 426507 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 426529 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -79034,10 +79034,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2025-03-16 at $30
 
 ## 2012 Master Deck Build Box Ex Japanese Mewtwo Ex #14
-`mewtwo-ex-japanese-master-deck-build-box-14` · checked 2026-12-20 · https://alt.xyz/itm/32170f05-9144-41b4-8fde-ee6507f50825/sold
+`mewtwo-ex-japanese-master-deck-build-box-14` · checked 2026-12-21 · https://alt.xyz/itm/32170f05-9144-41b4-8fde-ee6507f50825/sold, https://alt.xyz/itm/1d5c9553-639e-4806-80c2-bb95b21e0c63/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-15 at $180
-- **CGC 10**: 1 sale, newest 2026-11-02 at $100
+- **PSA 10**: 5 sales, newest 2026-12-15 at $180
+- **PSA 9**: 3 sales, newest 2026-09-11 at $45
+- **PSA 7**: 1 sale, newest 2023-10-11 at $13
+- **CGC 10**: 3 sales, newest 2026-11-02 at $100
+- **CGC 9.5**: 1 sale, newest 2026-03-29 at $25
+- **CGC 9**: 2 sales, newest 2026-09-14 at $17
+- **CGC Pristine 10**: 1 sale, newest 2026-04-12 at $37
 
 ## 2012 Master Deck Build Box Ex Japanese Rayquaza Ex #25
 `rayquaza-ex-japanese-master-deck-build-box-25` · checked 2026-12-21 · https://alt.xyz/itm/04e4b08c-cc3f-4ca1-86e0-8ecee2dc4350/sold, https://alt.xyz/itm/be253f80-f1e5-4907-9cfa-c461479ee96e/sold
@@ -82070,9 +82075,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 1 sale, newest 2023-12-03 at $12
 
 ## 2012 Pokémon Black and White Thunder Knuckle Japanese 1st Edition Voltorb #17
-`voltorb-japanese-thunder-knuckle-1st-edition-17` · checked 2026-12-20 · https://alt.xyz/itm/aed1cb92-87cb-4593-afbe-e8fb535fd4b0/sold
+`voltorb-japanese-thunder-knuckle-1st-edition-17` · checked 2026-12-21 · https://alt.xyz/itm/aed1cb92-87cb-4593-afbe-e8fb535fd4b0/sold, https://alt.xyz/itm/d18cf924-5e42-43b0-9bdd-8c2ccd06f0fe/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-24 at $180
+- **PSA 10**: 3 sales, newest 2026-10-24 at $180
+- **CGC 10**: 3 sales, newest 2026-03-01 at $10
+- **CGC 9.5**: 1 sale, newest 2026-02-01 at $8
+- **CGC 8.5**: 1 sale, newest 2026-10-11 at $8
+- **CGC Pristine 10**: 2 sales, newest 2026-07-28 at $100
 
 ## 2012 Pokémon Black and White Thunder Knuckle Japanese Holo Umbreon #31
 `umbreon-japanese-thunder-knuckle-holo-31` · checked 2026-12-21 · https://alt.xyz/itm/a63a83e4-e670-4e75-9cdb-1b0dcf8c0033/sold, https://alt.xyz/itm/25b86d62-a453-4f61-8759-831de99fea07/sold
