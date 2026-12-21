@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 436022 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 436081 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -84073,12 +84073,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2023-11-24 at $33
 
 ## 2013 Black & White Promos Japanese Eevee Collection Leafeon #182
-`leafeon-japanese-promo-182` · checked 2026-12-20 · https://alt.xyz/itm/4dd1901f-5627-4a20-aec2-0ec6b9a8bba2/sold
+`leafeon-japanese-promo-182` · checked 2026-12-21 · https://alt.xyz/itm/4dd1901f-5627-4a20-aec2-0ec6b9a8bba2/sold, https://alt.xyz/itm/fcba48ed-e965-4ee0-b429-b74956e24196/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-14 at $1,050
-- **PSA 9**: 3 sales, newest 2026-12-09 at $106
-- **PSA 7**: 1 sale, newest 2026-12-13 at $78
-- **PSA 6**: 1 sale, newest 2026-11-24 at $110
+- **PSA 10**: 16 sales, newest 2026-12-14 at $1,050
+- **PSA 9**: 16 sales, newest 2026-12-09 at $106
+- **PSA 8**: 8 sales, newest 2025-12-09 at $65
+- **PSA 7**: 1 sale, newest 2026-07-12 at $98
+- **PSA 6**: 5 sales, newest 2026-11-24 at $110
+- **PSA 5**: 4 sales, newest 2026-11-20 at $38
+- **PSA 4**: 2 sales, newest 2025-11-02 at $25
+- **CGC 10**: 1 sale, newest 2025-10-19 at $252
+- **CGC 6.5**: 1 sale, newest 2023-11-24 at $21
+- **CGC 7.5**: 1 sale, newest 2026-09-11 at $199
 
 ## 2013 Black & White Promos Japanese February 2013 Gym Challenge Pack Scraggy #174
 `scraggy-japanese-promo-174` · checked 2026-12-20 · https://alt.xyz/itm/bc6aa3ef-904a-4d41-b384-e0a4d2e79748/sold
@@ -88156,9 +88162,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1**: 2 sales, newest 2026-11-07 at $160
 
 ## 2013 Pokémon XY Promo Japanese Classroom Participation Prize Raichu #002
-`raichu-japanese-promo-2` · checked 2026-12-20 · https://alt.xyz/itm/94205d76-e60a-427e-ab77-9c9fd51b0074/sold
+`raichu-japanese-promo-2` · checked 2026-12-21 · https://alt.xyz/itm/94205d76-e60a-427e-ab77-9c9fd51b0074/sold, https://alt.xyz/itm/d48a4f13-1cb5-45a9-9979-36038de8aaba/sold
 
-- **PSA 10**: 11 sales, newest 2026-12-17 at $525
+- **PSA 10**: 15 sales, newest 2026-12-13 at $540
+- **PSA 9**: 4 sales, newest 2026-08-30 at $183
+- **PSA 8**: 5 sales, newest 2025-05-21 at $45
 - **PSA 7**: 1 sale, newest 2026-10-02 at $240
 
 ## 2013 Pokémon XY Promos Emerald Break Chance Campaign Japanese Rayquaza Ex #122XYP
