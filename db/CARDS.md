@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 454025 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 454069 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -90270,9 +90270,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-15 at $90
 
 ## 2014 Pokémon Rising Fist 1st Edition Japanese Torchic #12
-`torchic-japanese-rising-fist-1st-edition-12` · checked 2026-12-20 · https://alt.xyz/itm/83924384-2d6c-4d5d-a9d7-f7852a29a0ae/sold
+`torchic-japanese-rising-fist-1st-edition-12` · checked 2026-12-22 · https://alt.xyz/itm/83924384-2d6c-4d5d-a9d7-f7852a29a0ae/sold, https://alt.xyz/itm/adce3e1b-7012-4323-9341-d15e3ba514e4/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-12 at $280
+- **PSA 10**: 16 sales, newest 2026-10-12 at $280
+- **PSA 9**: 2 sales, newest 2026-09-08 at $38
+- **CGC 10**: 2 sales, newest 2026-08-30 at $167
+- **CGC 8.5**: 1 sale, newest 2026-09-11 at $13
+- **CGC Authentic**: 1 sale, newest 2026-01-19 at $55
+- **CGC Pristine 10**: 1 sale, newest 2026-09-27 at $89
 
 ## 2014 Pokémon Rising Fist 1st Edition Japanese Victreebel R #3
 `victreebel-r-japanese-rising-fist-1st-edition-3` · checked 2026-12-20 · https://alt.xyz/itm/f744e977-08f0-4625-8e2e-85385bc88671/sold
@@ -90714,10 +90719,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 1 sale, newest 2026-08-28 at $25
 
 ## 2014 Pokémon XY 5 Tidal Storm Unlimited Japanese Primal Kyogre Ex #32
-`primal-kyogre-ex-japanese-5-tidal-storm-32` · checked 2026-12-20 · https://alt.xyz/itm/617bafad-5b1b-4b95-868b-a5594413c200/sold
+`primal-kyogre-ex-japanese-5-tidal-storm-32` · checked 2026-12-22 · https://alt.xyz/itm/617bafad-5b1b-4b95-868b-a5594413c200/sold, https://alt.xyz/itm/995dd561-adf3-4481-af5e-29dbb8a9513c/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-14 at $289
-- **CGC 10**: 1 sale, newest 2026-10-01 at $100
+- **PSA 10**: 16 sales, newest 2026-12-14 at $289
+- **PSA 9**: 3 sales, newest 2026-05-01 at $100
+- **PSA 8**: 1 sale, newest 2023-06-20 at $43
+- **CGC 10**: 3 sales, newest 2026-10-01 at $100
+- **BGS 9.5**: 1 sale, newest 2026-08-25 at $72
+- **CGC Pristine 10**: 2 sales, newest 2026-05-10 at $348
 
 ## 2014 Pokémon XY Battle Festa Promo Japanese Pikachu #090
 `pikachu-japanese-battle-festa-promo-90` · checked 2026-12-21 · https://alt.xyz/itm/5cf737a5-5429-45f4-8701-c93a02d2f2b4/sold, https://alt.xyz/itm/aa7214d9-243a-4d9c-adc3-fdca331b68bf/sold
