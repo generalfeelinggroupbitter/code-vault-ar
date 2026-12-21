@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 450527 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 450615 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -92824,12 +92824,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-11-04 at $193
 
 ## 2014 Pokémon XY Xerneas Ex #97
-`xerneas-ex-97` · checked 2026-12-20 · https://alt.xyz/itm/5ccffab9-ce25-4ac6-8b26-1adca0ea7871/sold
+`xerneas-ex-97` · checked 2026-12-22 · https://alt.xyz/itm/5ccffab9-ce25-4ac6-8b26-1adca0ea7871/sold, https://alt.xyz/itm/65e5976a-edd5-4702-9293-e62bd0256a43/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-17 at $184
-- **PSA 9**: 3 sales, newest 2026-10-09 at $111
-- **CGC 10**: 1 sale, newest 2026-10-04 at $62
-- **CGC 8**: 1 sale, newest 2026-10-04 at $143
+- **PSA 10**: 15 sales, newest 2026-12-19 at $59
+- **PSA 9**: 15 sales, newest 2026-11-09 at $35
+- **PSA 8**: 16 sales, newest 2026-11-06 at $14
+- **PSA 7**: 4 sales, newest 2026-10-04 at $16
+- **PSA 6**: 1 sale, newest 2026-11-27 at $10
+- **PSA 5**: 1 sale, newest 2026-10-06 at $9
+- **BGS 10**: 2 sales, newest 2024-09-05 at $26
+- **BGS 9.5**: 1 sale, newest 2022-04-19 at $19
+- **BGS 9**: 1 sale, newest 2023-02-12 at $12
+- **BGS 7.5**: 1 sale, newest 2025-07-11 at $8
+- **BGS Black Label 10**: 3 sales, newest 2026-03-29 at $730
+- **SGC 10**: 3 sales, newest 2022-09-13 at $40
+- **SGC 9.5**: 4 sales, newest 2024-08-01 at $4
 
 ## 2014 Pokémon XY Xerneas Half Deck Japanese Mr. Mime #003
 `mr-mime-japanese-xerneas-half-deck-3` · checked 2026-12-20 · https://alt.xyz/itm/ab9d991f-62bc-439d-9e27-99ffc16cd5e2/sold
@@ -92847,10 +92856,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-14 at $75
 
 ## 2014 Rising Fist - Xy3 Japanese 1st Edition Heracross #97
-`heracross-japanese-rising-fist-xy3-1st-edition-97` · checked 2026-12-20 · https://alt.xyz/itm/cea768bd-c5a8-4149-ba59-5abe110ffaeb/sold
+`heracross-japanese-rising-fist-xy3-1st-edition-97` · checked 2026-12-22 · https://alt.xyz/itm/cea768bd-c5a8-4149-ba59-5abe110ffaeb/sold, https://alt.xyz/itm/56d33d29-e797-4b12-8ba2-9df38faf7249/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-07 at $418
-- **PSA 9**: 3 sales, newest 2026-12-03 at $115
+- **PSA 10**: 14 sales, newest 2026-10-07 at $418
+- **PSA 9**: 14 sales, newest 2026-12-03 at $115
+- **PSA 8**: 2 sales, newest 2026-12-20 at $27
+- **PSA 7**: 1 sale, newest 2024-06-22 at $20
+- **CGC 10**: 1 sale, newest 2024-09-08 at $54
+- **CGC 9**: 1 sale, newest 2024-12-24 at $25
+- **CGC 8.5**: 2 sales, newest 2025-10-12 at $16
 
 ## 2014 Rising Fist - Xy3 Japanese 1st Edition Ultra Rare M Heracross Ex #104
 `m-heracross-ex-japanese-rising-fist-xy3-1st-edition-104` · checked 2026-12-20 · https://alt.xyz/itm/35fccf21-534f-47d9-b54d-2e49dc145b36/sold

@@ -11761,3 +11761,5 @@ seismitoad-ex-furious-fists-holo-20 | ONEREAD-DONE | 2026-12-21 | replaced 4 sal
 blaziken-furious-fists-staff-14 | ONEREAD-DONE | 2026-12-21 | replaced 4 sales (last 12 months + Alt's span per grade) with 44 from Alt; pop 16 grades
 full-art-trevenant-ex-japanese-gaia-volcano-71 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 5 from Alt; pop 3 grades
 darkrai-star-promo-xy22 | ONEREAD-DONE | 2026-12-21 | replaced 6 sales (last 12 months + Alt's span per grade) with 46 from Alt; pop 23 grades
+xerneas-ex-97 | ONEREAD-DONE | 2026-12-22 | replaced 8 sales (last 12 months + Alt's span per grade) with 67 from Alt; pop 15 grades
+heracross-japanese-rising-fist-xy3-1st-edition-97 | ONEREAD-DONE | 2026-12-22 | replaced 6 sales (last 12 months + Alt's span per grade) with 35 from Alt; pop 14 grades
