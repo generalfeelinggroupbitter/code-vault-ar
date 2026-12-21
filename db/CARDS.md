@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 427323 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 427394 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -81250,10 +81250,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 3 sales, newest 2026-03-14 at $3
 
 ## 2012 Pokémon Black and White Next Destinies Holo Shaymin Ex #5
-`shaymin-ex-next-destinies-holo-5` · checked 2026-12-20 · https://alt.xyz/itm/5c06f30e-e99c-4715-b0e0-3651daaf99ca/sold
+`shaymin-ex-next-destinies-holo-5` · checked 2026-12-21 · https://alt.xyz/itm/5c06f30e-e99c-4715-b0e0-3651daaf99ca/sold, https://alt.xyz/itm/ee2a1bc9-bc1a-472b-b42f-7c8940ff0fe6/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-01 at $99
+- **PSA 10**: 4 sales, newest 2025-01-25 at $55
+- **PSA 9**: 9 sales, newest 2026-10-01 at $99
+- **PSA 8**: 5 sales, newest 2026-04-17 at $19
+- **PSA 7**: 2 sales, newest 2024-11-17 at $6
+- **PSA 6**: 1 sale, newest 2025-03-15 at $11
+- **PSA 5**: 2 sales, newest 2026-07-29 at $25
+- **PSA 4**: 1 sale, newest 2026-06-20 at $19
 - **CGC 9**: 1 sale, newest 2026-11-26 at $50
+- **CGC 8**: 1 sale, newest 2025-10-23 at $7
+- **CGC 6**: 2 sales, newest 2026-10-31 at $26
+- **CGC Authentic**: 1 sale, newest 2026-05-08 at $100
 
 ## 2012 Pokémon Black and White Next Destinies Holo Vanilluxe #33
 `vanilluxe-next-destinies-holo-33` · checked 2026-12-21 · https://alt.xyz/itm/22dee444-a469-4383-a16d-9b4bd8c4e2af/sold, https://alt.xyz/itm/c6b9b664-f7df-490d-a6c1-0bfc8e14274e/sold
@@ -83871,10 +83880,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 6 sales, newest 2026-07-07 at $250
 
 ## 2012 Pokémon Thunder Knuckle 1st Edition Japanese Electrode #18
-`electrode-japanese-thunder-knuckle-1st-edition-18` · checked 2026-12-20 · https://alt.xyz/itm/032650b9-9e49-464a-958c-d6be98c23769/sold
+`electrode-japanese-thunder-knuckle-1st-edition-18` · checked 2026-12-21 · https://alt.xyz/itm/032650b9-9e49-464a-958c-d6be98c23769/sold, https://alt.xyz/itm/1d084572-993c-439a-af78-cbd0625e7bc3/sold
 
-- **PSA 9**: 2 sales, newest 2026-11-30 at $55
-- **CGC 10**: 1 sale, newest 2026-10-24 at $100
+- **PSA 10**: 16 sales, newest 2026-07-01 at $350
+- **PSA 9**: 11 sales, newest 2026-11-30 at $55
+- **PSA 6**: 1 sale, newest 2026-08-21 at $9
+- **CGC 10**: 5 sales, newest 2026-10-24 at $100
+- **CGC 9**: 1 sale, newest 2026-09-20 at $11
+- **CGC 8.5**: 2 sales, newest 2026-09-28 at $12
+- **CGC 7.5**: 4 sales, newest 2026-10-15 at $10
+- **CGC Pristine 10**: 7 sales, newest 2026-04-07 at $30
 
 ## 2012 Pokémon Thunder Knuckle 1st Edition Japanese Flareon #7
 `flareon-japanese-thunder-knuckle-1st-edition-7` · checked 2026-12-21 · https://alt.xyz/itm/cb937352-b467-420a-9beb-1fc52d6d3810/sold, https://alt.xyz/itm/c837eecc-750e-43ce-932b-984365e53633/sold, https://alt.xyz/itm/816de120-6601-411d-bc28-b5b2b0f9de05/sold

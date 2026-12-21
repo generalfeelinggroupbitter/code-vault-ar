@@ -11242,3 +11242,5 @@ eevee-eeveelutions-center-postcard-eievui-collection | ONEREAD-DONE | 2026-12-21
 meloetta-boundaries-crossed-holo-77 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 24 from Alt; pop 14 grades
 hydreigon-japanese-half-deck-9 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 24 from Alt; pop 16 grades
 flareon-japanese-thunder-knuckle-1st-edition-7 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 12 from Alt; pop 14 grades
+electrode-japanese-thunder-knuckle-1st-edition-18 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 47 from Alt; pop 14 grades
+shaymin-ex-next-destinies-holo-5 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 29 from Alt; pop 18 grades
