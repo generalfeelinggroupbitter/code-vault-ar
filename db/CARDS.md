@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 452851 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 452908 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -89829,10 +89829,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-10-01 at $57
 
 ## 2014 Pokémon Japanese XY Gaia Volcano 1st Edition Trevenant Ex #71
-`trevenant-ex-japanese-gaia-volcano-1st-edition-71` · checked 2026-12-20 · https://alt.xyz/itm/ebfbba2b-4378-4b6e-a81f-73b433998473/sold
+`trevenant-ex-japanese-gaia-volcano-1st-edition-71` · checked 2026-12-22 · https://alt.xyz/itm/ebfbba2b-4378-4b6e-a81f-73b433998473/sold, https://alt.xyz/itm/0e2e09e6-8303-4161-8f54-37dc3422454c/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-21 at $173
+- **PSA 10**: 16 sales, newest 2026-11-21 at $173
+- **PSA 9**: 16 sales, newest 2026-11-29 at $46
+- **PSA 8**: 1 sale, newest 2025-06-30 at $34
 - **CGC 10**: 1 sale, newest 2026-11-14 at $81
+- **CGC 9**: 3 sales, newest 2026-06-10 at $35
+- **CGC Pristine 10**: 1 sale, newest 2026-11-06 at $299
 
 ## 2014 Pokémon Japanese XY Gaia Volcano Aggron Ex #75
 `aggron-ex-japanese-gaia-volcano-75` · checked 2026-12-21 · https://alt.xyz/itm/7164ef48-1822-4c40-a215-339f93dbbd12/sold, https://alt.xyz/itm/369bbc79-d3b4-4de7-a237-114ebb9f7406/sold
@@ -89989,10 +89993,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-30 at $131
 
 ## 2014 Pokémon Japanese XY Tidal Storm 1st Edition Swampert #15
-`swampert-japanese-tidal-storm-1st-edition-15` · checked 2026-12-20 · https://alt.xyz/itm/03af9ae2-1bbb-4544-b0e8-4695b92fbb43/sold
+`swampert-japanese-tidal-storm-1st-edition-15` · checked 2026-12-22 · https://alt.xyz/itm/03af9ae2-1bbb-4544-b0e8-4695b92fbb43/sold, https://alt.xyz/itm/c4f15b29-91f9-4eda-b6ee-4ef55b29b421/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-20 at $330
-- **PSA 9**: 5 sales, newest 2026-11-22 at $87
+- **PSA 10**: 16 sales, newest 2026-11-20 at $330
+- **PSA 9**: 15 sales, newest 2026-11-22 at $87
+- **PSA 8**: 1 sale, newest 2025-12-26 at $12
 
 ## 2014 Pokémon Japanese XY Tidal Storm Gardevoir Ex #75
 `gardevoir-ex-japanese-tidal-storm-75` · checked 2026-12-22 · https://alt.xyz/itm/db2a27eb-e239-4d0a-be9f-3340b17d3c84/sold, https://alt.xyz/itm/fac2fd28-ae5c-4433-b233-73502ae78fe3/sold
