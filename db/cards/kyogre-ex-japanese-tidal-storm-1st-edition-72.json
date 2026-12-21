@@ -52,14 +52,14 @@
   {
    "d": "2026-10-24",
    "g": "PSA 10",
-   "usd": 1100,
-   "v": "Alt-reported eBay (auction)"
+   "usd": 1106,
+   "v": "Alt-reported eBay (best offer)"
   },
   {
    "d": "2026-10-24",
    "g": "PSA 10",
-   "usd": 1106,
-   "v": "Alt-reported eBay (best offer)"
+   "usd": 1100,
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-10-19",
@@ -82,14 +82,14 @@
   {
    "d": "2026-10-11",
    "g": "PSA 10",
-   "usd": 1050,
-   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+   "usd": 1200,
+   "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-10-11",
    "g": "PSA 10",
-   "usd": 1200,
-   "v": "Alt-reported eBay (auction)"
+   "usd": 1050,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
   },
   {
    "d": "2026-10-09",
@@ -123,14 +123,152 @@
   },
   {
    "d": "2026-09-27",
+   "g": "PSA 10",
+   "usd": 1125,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-27",
    "g": "PSA 9",
    "usd": 324,
    "v": "Alt-reported PWCC/Fanatics Collect (auction)"
   },
   {
-   "d": "2026-09-27",
-   "g": "PSA 10",
-   "usd": 1125,
+   "d": "2026-07-27",
+   "g": "PSA 9",
+   "usd": 249,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-05-24",
+   "g": "CGC 10",
+   "usd": 725,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-05-19",
+   "g": "PSA 9",
+   "usd": 216,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-05-06",
+   "g": "PSA 8",
+   "usd": 235,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-02-01",
+   "g": "CGC 10",
+   "usd": 297,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2025-09-19",
+   "g": "CGC 10",
+   "usd": 375,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2025-08-13",
+   "g": "BGS Black Label 10",
+   "usd": 2970,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2025-06-30",
+   "g": "CGC 10",
+   "usd": 375,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2025-05-25",
+   "g": "CGC 9",
+   "usd": 114,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2025-04-05",
+   "g": "PSA 8",
+   "usd": 111,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2025-03-31",
+   "g": "PSA 9",
+   "usd": 101,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2025-03-28",
+   "g": "PSA 9",
+   "usd": 170,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2025-03-26",
+   "g": "PSA 9",
+   "usd": 170,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2025-03-08",
+   "g": "PSA 9",
+   "usd": 153,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2025-02-09",
+   "g": "PSA 9",
+   "usd": 94,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2025-02-09",
+   "g": "CGC 9",
+   "usd": 71,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2024-04-02",
+   "g": "PSA 9",
+   "usd": 180,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2023-11-26",
+   "g": "PSA 9",
+   "usd": 110,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2023-10-16",
+   "g": "PSA 9",
+   "usd": 128,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2023-08-06",
+   "g": "PSA 8",
+   "usd": 120,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2023-07-27",
+   "g": "PSA 9",
+   "usd": 100,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2023-06-18",
+   "g": "PSA 9",
+   "usd": 138,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2022-08-15",
+   "g": "PSA 9",
+   "usd": 114,
    "v": "Alt-reported eBay (auction)"
   }
  ],
@@ -138,8 +276,83 @@
   "Alt"
  ],
  "sources": [
-  "https://alt.xyz/itm/4c85d053-9f29-440e-abf4-f02d1a9aea27/sold"
+  "https://alt.xyz/itm/4c85d053-9f29-440e-abf4-f02d1a9aea27/sold",
+  "https://alt.xyz/itm/398d1dc0-a9bf-4c6c-aef0-f1d5ca26eeb9/sold"
  ],
  "note": "Era sweep 2014 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
- "asOf": "2026-12-20"
+ "asOf": "2026-12-21",
+ "pop": [
+  [
+   "PSA 10",
+   484
+  ],
+  [
+   "PSA 9",
+   100
+  ],
+  [
+   "PSA 8",
+   30
+  ],
+  [
+   "PSA 7",
+   10
+  ],
+  [
+   "PSA 6",
+   12
+  ],
+  [
+   "PSA 5",
+   5
+  ],
+  [
+   "PSA 4",
+   4
+  ],
+  [
+   "PSA 3",
+   1
+  ],
+  [
+   "PSA 2",
+   1
+  ],
+  [
+   "BGS 10",
+   3
+  ],
+  [
+   "BGS 9.5",
+   11
+  ],
+  [
+   "BGS Black Label 10",
+   2
+  ],
+  [
+   "CGC 10",
+   8
+  ],
+  [
+   "CGC 9.5",
+   2
+  ],
+  [
+   "CGC 9",
+   3
+  ],
+  [
+   "CGC 8.5",
+   1
+  ],
+  [
+   "CGC 7",
+   1
+  ],
+  [
+   "CGC Pristine 10",
+   3
+  ]
+ ]
 }

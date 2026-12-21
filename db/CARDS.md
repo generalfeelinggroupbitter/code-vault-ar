@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 449907 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 449930 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -92586,11 +92586,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-08-23 at $11
 
 ## 2014 Pokémon XY Tidal Storm Japanese 1st Edition Kyogre Ex #72
-`kyogre-ex-japanese-tidal-storm-1st-edition-72` · checked 2026-12-20 · https://alt.xyz/itm/4c85d053-9f29-440e-abf4-f02d1a9aea27/sold
+`kyogre-ex-japanese-tidal-storm-1st-edition-72` · checked 2026-12-21 · https://alt.xyz/itm/4c85d053-9f29-440e-abf4-f02d1a9aea27/sold, https://alt.xyz/itm/398d1dc0-a9bf-4c6c-aef0-f1d5ca26eeb9/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-17 at $757
-- **PSA 9**: 3 sales, newest 2026-11-15 at $192
-- **PSA 8**: 1 sale, newest 2026-10-19 at $223
+- **PSA 9**: 16 sales, newest 2026-11-15 at $192
+- **PSA 8**: 4 sales, newest 2026-10-19 at $223
+- **CGC 10**: 4 sales, newest 2026-05-24 at $725
+- **CGC 9**: 2 sales, newest 2025-05-25 at $114
+- **BGS Black Label 10**: 1 sale, newest 2025-08-13 at $2,970
 
 ## 2014 Pokémon XY Tidal Storm Japanese 1st Edition Kyogre Spirit Link #64
 `kyogre-spirit-link-japanese-tidal-storm-1st-edition-64` · checked 2026-12-20 · https://alt.xyz/itm/8ee53bf0-307a-4cba-8064-5edfb2ff6550/sold
