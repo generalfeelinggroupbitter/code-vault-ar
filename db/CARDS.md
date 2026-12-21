@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 437037 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 437077 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -85157,9 +85157,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 6**: 1 sale, newest 2024-02-23 at $15
 
 ## 2013 Pokémon Black and White Legendary Treasures Meloetta #86
-`meloetta-legendary-treasures-86` · checked 2026-12-20 · https://alt.xyz/itm/0efb357c-c8b3-4b5d-ad57-25e7b4e235c0/sold
+`meloetta-legendary-treasures-86` · checked 2026-12-21 · https://alt.xyz/itm/0efb357c-c8b3-4b5d-ad57-25e7b4e235c0/sold, https://alt.xyz/itm/31df7a31-1757-4c89-97b3-b3ebd554141c/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-05 at $660
+- **PSA 10**: 3 sales, newest 2026-11-05 at $660
+- **PSA 9**: 1 sale, newest 2022-03-23 at $20
+- **PSA 8**: 1 sale, newest 2025-02-02 at $8
+- **PSA 7**: 1 sale, newest 2023-10-08 at $11
+- **PSA 5**: 1 sale, newest 2025-05-13 at $7
 
 ## 2013 Pokémon Black and White Legendary Treasures Moltres-Reverse Foil #22
 `moltres-reverse-foil-legendary-treasures-reverse-holo-22` · checked 2026-12-20 · https://alt.xyz/itm/9af83ea9-6890-49cd-98f3-aa411ae75788/sold
@@ -87000,10 +87004,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 13 sales, newest 2026-12-14 at $115
 
 ## 2013 Pokémon Black and White Shiny Collection Japanese 1st Edition Meloetta Ex #025
-`meloetta-ex-japanese-shiny-collection-1st-edition-25` · checked 2026-12-20 · https://alt.xyz/itm/df26d4c1-5bd2-46cd-aaa0-fb4fd19709bb/sold
+`meloetta-ex-japanese-shiny-collection-1st-edition-25` · checked 2026-12-21 · https://alt.xyz/itm/df26d4c1-5bd2-46cd-aaa0-fb4fd19709bb/sold, https://alt.xyz/itm/eccda4c7-0987-43d9-8270-efac7a5d9efc/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-16 at $430
-- **PSA 9**: 4 sales, newest 2026-12-13 at $82
+- **PSA 10**: 16 sales, newest 2026-12-16 at $430
+- **PSA 9**: 16 sales, newest 2026-12-13 at $82
+- **PSA 8**: 4 sales, newest 2026-11-15 at $44
+- **PSA 6**: 3 sales, newest 2026-01-19 at $50
+- **PSA 4**: 1 sale, newest 2026-05-24 at $19
+- **CGC 9**: 1 sale, newest 2025-03-30 at $35
+- **CGC 8.5**: 1 sale, newest 2026-11-28 at $45
+- **BGS 10**: 1 sale, newest 2026-06-07 at $932
+- **CGC Pristine 10**: 2 sales, newest 2026-09-13 at $500
 
 ## 2013 Pokémon Black and White Shiny Collection Japanese 1st Edition Mew Ex #024
 `mew-ex-japanese-shiny-collection-1st-edition-24` · checked 2026-12-21 · https://alt.xyz/itm/6438aa0a-43f2-421e-9c0c-df56751290a0/sold, https://alt.xyz/itm/3e218b75-0b47-47df-8448-6031d9301a28/sold
