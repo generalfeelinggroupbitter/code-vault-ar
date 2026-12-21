@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 455108 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 455242 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -89773,10 +89773,35 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2021-02-24 at $11
 
 ## 2014 Pokémon Card Game XY Mega Battle Deck 60: M Charizard Ex Japanese Charizard #001
-`charizard-japanese-card-game-mega-battle-deck-60-m-ex-1` · checked 2026-12-20 · https://alt.xyz/itm/4bd0f9cf-e2a9-454b-8b23-ca767c83df0e/sold
+`charizard-japanese-card-game-mega-battle-deck-60-m-ex-1` · checked 2026-12-22 · https://alt.xyz/itm/4bd0f9cf-e2a9-454b-8b23-ca767c83df0e/sold, https://alt.xyz/itm/52976d75-6c67-46c9-bb3e-9c97a9b97fe7/sold
 
-- **PSA 10**: 11 sales, newest 2026-12-02 at $94
-- **CGC 10**: 2 sales, newest 2026-11-19 at $90
+- **PSA 10**: 16 sales, newest 2026-12-20 at $129
+- **PSA 9**: 16 sales, newest 2026-11-29 at $41
+- **PSA 8**: 15 sales, newest 2026-12-03 at $22
+- **PSA 7**: 4 sales, newest 2025-04-06 at $25
+- **PSA 6**: 6 sales, newest 2026-09-14 at $18
+- **PSA 5**: 4 sales, newest 2026-01-20 at $35
+- **PSA 4**: 4 sales, newest 2026-03-05 at $10
+- **PSA 3**: 1 sale, newest 2026-06-11 at $20
+- **PSA 1**: 1 sale, newest 2026-01-24 at $29
+- **CGC 10**: 16 sales, newest 2026-11-19 at $90
+- **CGC 9.5**: 1 sale, newest 2025-06-01 at $28
+- **CGC 9**: 15 sales, newest 2026-07-23 at $13
+- **CGC 8.5**: 2 sales, newest 2026-03-31 at $37
+- **CGC 8**: 7 sales, newest 2026-05-10 at $17
+- **CGC 7**: 2 sales, newest 2026-12-06 at $16
+- **BGS 9.5**: 5 sales, newest 2025-11-12 at $32
+- **BGS 9**: 1 sale, newest 2026-11-29 at $13
+- **CGC 4**: 1 sale, newest 2025-11-21 at $18
+- **CGC 4.5**: 3 sales, newest 2026-10-18 at $12
+- **CGC 5**: 1 sale, newest 2026-12-01 at $5
+- **CGC 5.5**: 2 sales, newest 2026-10-02 at $7
+- **CGC 6**: 2 sales, newest 2026-10-18 at $13
+- **CGC 6.5**: 1 sale, newest 2024-02-28 at $3
+- **CGC 7.5**: 2 sales, newest 2025-04-15 at $25
+- **CGC Authentic**: 4 sales, newest 2026-08-15 at $17
+- **CGC Pristine 10**: 14 sales, newest 2026-12-06 at $190
+- **SGC 10**: 1 sale, newest 2023-06-25 at $21
 
 ## 2014 Pokémon Gaia Volcano 1st Edition Japanese Aggron Ex #45
 `aggron-ex-japanese-gaia-volcano-1st-edition-45` · checked 2026-12-22 · https://alt.xyz/itm/6069d392-3db1-4ee7-bf00-8c3da9a6e676/sold, https://alt.xyz/itm/a296dbfd-a8d1-40c2-90ab-a27c645c6d99/sold
@@ -90059,7 +90084,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-08-28 at $55
 
 ## 2014 Pokémon Japanese XY Promo Pokémon Card Gym Spheal #40
-`spheal-japanese-promo-40` · checked 2026-12-20 · https://alt.xyz/itm/77d61a3e-9f7d-4d15-9878-68400b341326/sold
+`spheal-japanese-promo-40` · checked 2026-12-22 · https://alt.xyz/itm/77d61a3e-9f7d-4d15-9878-68400b341326/sold, https://alt.xyz/itm/76e65a69-307f-410c-8845-8cddf5635923/sold
 
 - **PSA 10**: 1 sale, newest 2026-11-20 at $186
 - **PSA 9**: 1 sale, newest 2026-12-03 at $54
