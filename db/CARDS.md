@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 427047 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 427104 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -82297,9 +82297,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-08-23 at $145
 
 ## 2012 Pokémon Bw Expansion Pack Dragon Selection 1st Edition Japanese Fraxure #014
-`fraxure-japanese-expansion-pack-dragon-selection-1st-edition-14` · checked 2026-12-20 · https://alt.xyz/itm/6c2381c4-e509-4d10-976c-e74d08669473/sold
+`fraxure-japanese-expansion-pack-dragon-selection-1st-edition-14` · checked 2026-12-21 · https://alt.xyz/itm/6c2381c4-e509-4d10-976c-e74d08669473/sold, https://alt.xyz/itm/b16e2480-0001-46aa-ac67-d4ef3a8227d4/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-31 at $97
+- **PSA 10**: 16 sales, newest 2026-10-31 at $97
+- **PSA 9**: 10 sales, newest 2026-10-05 at $25
+- **PSA 8**: 1 sale, newest 2021-12-26 at $14
+- **PSA 7**: 2 sales, newest 2026-08-27 at $18
+- **CGC 10**: 2 sales, newest 2026-10-30 at $44
+- **CGC 9.5**: 2 sales, newest 2026-10-19 at $16
+- **CGC 9**: 1 sale, newest 2026-04-28 at $11
+- **CGC Pristine 10**: 1 sale, newest 2026-05-10 at $82
 
 ## 2012 Pokémon Bw Expansion Pack Dragon Selection 1st Edition Japanese Haxorus #016
 `haxorus-japanese-expansion-pack-dragon-selection-1st-edition-16` · checked 2026-12-21 · https://alt.xyz/itm/2594d1d2-b518-4de7-8b88-2367464a93c4/sold, https://alt.xyz/itm/1454e30c-676c-488d-8a99-30740495549c/sold
@@ -82556,9 +82563,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-06-26 at $705
 
 ## 2012 Pokémon Dragon Blade 1st Edition Japanese Registeel Ex #34
-`registeel-ex-japanese-dragon-blade-1st-edition-34` · checked 2026-12-20 · https://alt.xyz/itm/2cc380b4-5ece-4c02-b30a-2360af43903c/sold
+`registeel-ex-japanese-dragon-blade-1st-edition-34` · checked 2026-12-21 · https://alt.xyz/itm/2cc380b4-5ece-4c02-b30a-2360af43903c/sold, https://alt.xyz/itm/9863896f-de0b-4913-b331-3b3939f98ed1/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-30 at $68
+- **PSA 10**: 16 sales, newest 2026-11-30 at $68
+- **PSA 9**: 3 sales, newest 2025-02-05 at $12
+- **PSA 8**: 1 sale, newest 2024-09-24 at $28
+- **PSA 6**: 1 sale, newest 2023-11-26 at $7
+- **PSA 3**: 1 sale, newest 2022-10-17 at $23
+- **CGC 9.5**: 1 sale, newest 2025-06-29 at $11
+- **CGC 9**: 1 sale, newest 2024-08-15 at $4
+- **CGC 8**: 1 sale, newest 2024-09-01 at $8
+- **CGC 6.5**: 2 sales, newest 2026-11-06 at $14
+- **CGC Pristine 10**: 1 sale, newest 2025-03-14 at $25
 
 ## 2012 Pokémon Dragon Blade 1st Edition Japanese Slaking #43
 `slaking-japanese-dragon-blade-1st-edition-43` · checked 2026-12-20 · https://alt.xyz/itm/9de8b0af-e6dc-4f45-b2f2-42841895b087/sold
