@@ -11951,3 +11951,5 @@ crobat-phantom-forces-cosmos-holo-33 | ONEREAD-DONE | 2026-12-22 | replaced 3 sa
 az-phantom-forces-holo-117 | ONEREAD-DONE | 2026-12-22 | replaced 4 sales (last 12 months + Alt's span per grade) with 70 from Alt; pop 30 grades
 spheal-japanese-wild-blaze-1st-edition-19 | ONEREAD-DONE | 2026-12-22 | replaced 4 sales (last 12 months + Alt's span per grade) with 11 from Alt; pop 2 grades
 chandelure-japanese-phantom-gate-1st-edition-42 | ONEREAD-DONE | 2026-12-22 | replaced 5 sales (last 12 months + Alt's span per grade) with 24 from Alt; pop 8 grades
+mr-mime-japanese-tidal-storm-1st-edition-46 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 19 from Alt; pop 6 grades
+ludicolo-japanese-5-tidal-storm-16 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 20 from Alt; pop 6 grades

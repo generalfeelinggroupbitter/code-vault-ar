@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 456342 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 456376 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -90665,9 +90665,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-06 at $71
 
 ## 2014 Pokémon Tidal Storm 1st Edition Japanese Mr. Mime #46
-`mr-mime-japanese-tidal-storm-1st-edition-46` · checked 2026-12-20 · https://alt.xyz/itm/28e4f8be-5d72-42df-a29b-bcc0c094671f/sold
+`mr-mime-japanese-tidal-storm-1st-edition-46` · checked 2026-12-22 · https://alt.xyz/itm/28e4f8be-5d72-42df-a29b-bcc0c094671f/sold, https://alt.xyz/itm/4188bfac-0ac2-4e78-8ce9-5c44001ad61d/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-30 at $100
+- **PSA 10**: 13 sales, newest 2026-10-30 at $100
+- **PSA 9**: 3 sales, newest 2026-10-31 at $20
+- **CGC 10**: 1 sale, newest 2026-01-18 at $19
+- **CGC 8.5**: 1 sale, newest 2026-04-05 at $61
+- **CGC Pristine 10**: 1 sale, newest 2026-04-22 at $59
 
 ## 2014 Pokémon Tidal Storm 1st Edition Japanese Professor Birchs Observations #78
 `professor-birchs-observations-japanese-tidal-storm-1st-edition-78` · checked 2026-12-22 · https://alt.xyz/itm/10d015cc-8c0a-45ce-88ee-7c1d72c9062f/sold, https://alt.xyz/itm/90a35de9-e293-42e9-a41c-d687354e020b/sold
@@ -90984,9 +90988,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-11-19 at $130
 
 ## 2014 Pokémon XY 5 Tidal Storm Unlimited Japanese Ludicolo #16
-`ludicolo-japanese-5-tidal-storm-16` · checked 2026-12-20 · https://alt.xyz/itm/0d22d6c8-c008-4153-b17f-dffa90c9933f/sold
+`ludicolo-japanese-5-tidal-storm-16` · checked 2026-12-22 · https://alt.xyz/itm/0d22d6c8-c008-4153-b17f-dffa90c9933f/sold, https://alt.xyz/itm/b63e3b3e-7458-4b0e-8bd7-053cbc89d4cf/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-13 at $100
+- **PSA 10**: 15 sales, newest 2026-11-13 at $100
+- **PSA 9**: 2 sales, newest 2026-08-11 at $20
+- **PSA 8**: 1 sale, newest 2026-06-13 at $12
+- **CGC Authentic**: 1 sale, newest 2026-12-14 at $31
+- **CGC Pristine 10**: 1 sale, newest 2026-03-12 at $125
 
 ## 2014 Pokémon XY 5 Tidal Storm Unlimited Japanese Mudkip #12
 `mudkip-japanese-5-tidal-storm-12` · checked 2026-12-22 · https://alt.xyz/itm/f9864a85-82e9-4499-ba5c-7203e00190a8/sold, https://alt.xyz/itm/0309325b-5dac-4639-9590-622c3e3e850b/sold
