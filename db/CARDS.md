@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 436971 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 437037 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -84126,12 +84126,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-10-13 at $60
 
 ## 2013 Black & White Promos Japanese V Jump Magazine Salamence #195
-`salamence-japanese-promo-195` · checked 2026-12-20 · https://alt.xyz/itm/6aba7c3a-5f28-471a-989d-8bdb9909894a/sold
+`salamence-japanese-promo-195` · checked 2026-12-21 · https://alt.xyz/itm/6aba7c3a-5f28-471a-989d-8bdb9909894a/sold, https://alt.xyz/itm/4422a139-3be3-4bd8-8b2f-b93d6dad8009/sold
 
-- **PSA 10**: 7 sales, newest 2026-11-15 at $635
-- **PSA 9**: 4 sales, newest 2026-12-13 at $89
-- **PSA 8**: 1 sale, newest 2026-10-11 at $158
+- **PSA 10**: 16 sales, newest 2026-12-19 at $460
+- **PSA 9**: 14 sales, newest 2026-12-13 at $89
+- **PSA 8**: 14 sales, newest 2026-10-11 at $158
+- **PSA 7**: 5 sales, newest 2026-07-07 at $75
+- **PSA 6**: 2 sales, newest 2026-11-15 at $38
+- **PSA 5**: 1 sale, newest 2026-06-11 at $20
 - **CGC 9**: 1 sale, newest 2026-11-22 at $135
+- **CGC 7**: 2 sales, newest 2026-08-30 at $42
+- **CGC Pristine 10**: 1 sale, newest 2026-09-12 at $360
 
 ## 2013 Black & White Promos Japanese V Jump Magazine Shelgon #194
 `shelgon-japanese-promo-194` · checked 2026-12-20 · https://alt.xyz/itm/dd8eb6af-60a2-4230-8652-26e5885b8010/sold
@@ -86355,11 +86360,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 2 sales, newest 2026-12-13 at $37
 
 ## 2013 Pokémon Black and White Plasma Freeze Promo Psy Crusher Deck Leafeon #11c116
-`leafeon-plasma-freeze-promo-11c116` · checked 2026-12-20 · https://alt.xyz/itm/9b0eb37a-953f-4593-bea6-3a9646129216/sold
+`leafeon-plasma-freeze-promo-11c116` · checked 2026-12-21 · https://alt.xyz/itm/9b0eb37a-953f-4593-bea6-3a9646129216/sold, https://alt.xyz/itm/3741e7af-536a-40b1-a324-1b317e892575/sold
 
-- **PSA 7**: 1 sale, newest 2026-11-27 at $699
-- **CGC 8.5**: 1 sale, newest 2026-10-01 at $186
+- **PSA 10**: 1 sale, newest 2024-11-15 at $4,352
+- **PSA 9**: 6 sales, newest 2026-02-02 at $1,000
+- **PSA 8**: 5 sales, newest 2025-03-11 at $171
+- **PSA 7**: 3 sales, newest 2026-11-27 at $699
+- **PSA 6**: 1 sale, newest 2026-04-13 at $2,000
+- **CGC 8.5**: 3 sales, newest 2026-10-01 at $186
 - **CGC 8**: 1 sale, newest 2026-10-11 at $77
+- **CGC 7**: 1 sale, newest 2025-11-09 at $16
+- **CGC 6.5**: 2 sales, newest 2025-09-28 at $12
+- **CGC 7.5**: 1 sale, newest 2024-09-17 at $6
+- **CGC Authentic**: 2 sales, newest 2026-11-21 at $16
 
 ## 2013 Pokémon Black and White Plasma Freeze Promos Leafeon #11116
 `leafeon-plasma-freeze-promo-11116` · checked 2026-12-21 · https://alt.xyz/itm/39737c18-abe8-41bb-85ac-b910e52e6b8c/sold, https://alt.xyz/itm/b3219abc-528f-4c81-9f90-6f9234b97378/sold
