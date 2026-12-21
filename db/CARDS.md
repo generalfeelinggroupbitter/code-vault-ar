@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 443747 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 443751 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -86382,9 +86382,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-09-13 at $6
 
 ## 2013 Pokémon Black and White Plasma Blast Reverse Holo Accelgor #8
-`accelgor-plasma-blast-reverse-holo-8` · checked 2026-12-20 · https://alt.xyz/itm/c59418e8-e738-4456-a6e4-6088efcfe244/sold
+`accelgor-plasma-blast-reverse-holo-8` · checked 2026-12-21 · https://alt.xyz/itm/c59418e8-e738-4456-a6e4-6088efcfe244/sold, https://alt.xyz/itm/65b94f6f-80bf-4a4d-815c-603a153f62d7/sold
 
+- **PSA 9**: 1 sale, newest 2024-03-17 at $12
 - **PSA 8**: 2 sales, newest 2026-10-29 at $56
+- **PSA 7**: 1 sale, newest 2025-04-25 at $34
+- **PSA 6**: 1 sale, newest 2026-04-30 at $11
 
 ## 2013 Pokémon Black and White Plasma Blast Ultra Rare Dialga Ex #99
 `dialga-ex-plasma-blast-99` · checked 2026-12-21 · https://alt.xyz/itm/d8ff604f-9ea2-479e-9f9d-8108801be06a/sold, https://alt.xyz/itm/977be3c7-958a-4286-a33d-ccc78a58ed84/sold
@@ -87942,9 +87945,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 5 sales, newest 2026-08-22 at $60
 
 ## 2013 Pokémon Collection Y First Edition Japanese Ledyba #4
-`ledyba-japanese-collection-first-4` · checked 2026-12-20 · https://alt.xyz/itm/c94ab307-9116-4670-968a-23724b28d1ee/sold
+`ledyba-japanese-collection-first-4` · checked 2026-12-21 · https://alt.xyz/itm/c94ab307-9116-4670-968a-23724b28d1ee/sold, https://alt.xyz/itm/0df69c73-0d07-4c2a-ae96-e036bbe38b31/sold
 
 - **PSA 10**: 2 sales, newest 2026-10-15 at $55
+- **CGC 9**: 1 sale, newest 2026-10-18 at $8
 
 ## 2013 Pokémon Collection Y First Edition Japanese M Blastoise Ex #15
 `m-blastoise-ex-japanese-collection-first-15` · checked 2026-12-21 · https://alt.xyz/itm/4ad6405b-5be0-4145-b692-ada9b27de2d1/sold, https://alt.xyz/itm/e612a839-a6b7-416e-8f18-9a363950fa37/sold
