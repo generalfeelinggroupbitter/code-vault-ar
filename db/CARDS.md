@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 425860 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 425909 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -82575,9 +82575,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 5**: 1 sale, newest 2025-04-09 at $40
 
 ## 2012 Pokémon Everyone's Exciting Battle Collection Japanese Terrakion #030
-`terrakion-japanese-everyones-exciting-battle-collection-30` · checked 2026-12-20 · https://alt.xyz/itm/c118f6da-898c-4262-a86b-48874bf1ce1e/sold
+`terrakion-japanese-everyones-exciting-battle-collection-30` · checked 2026-12-21 · https://alt.xyz/itm/c118f6da-898c-4262-a86b-48874bf1ce1e/sold, https://alt.xyz/itm/f6bd2b0e-663f-4693-b0a1-8a673ccdde3e/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-10 at $67
+- **PSA 10**: 11 sales, newest 2026-12-10 at $67
+- **PSA 9**: 10 sales, newest 2026-12-03 at $16
+- **PSA 8**: 1 sale, newest 2025-11-23 at $12
 
 ## 2012 Pokémon Everyone's Exciting Battle Collection Japanese Virizion #005
 `virizion-japanese-everyones-exciting-battle-collection-5` · checked 2026-12-20 · https://alt.xyz/itm/2840629d-6586-44ed-8e83-af4f492e751e/sold
@@ -83208,9 +83210,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-08-26 at $188
 
 ## 2012 Pokémon Plasma Gale 1st Edition Japanese Victini Ex #12
-`victini-ex-japanese-plasma-gale-1st-edition-12` · checked 2026-12-20 · https://alt.xyz/itm/5950acfa-8495-492b-b8b0-0a8d50f5e28d/sold
+`victini-ex-japanese-plasma-gale-1st-edition-12` · checked 2026-12-21 · https://alt.xyz/itm/5950acfa-8495-492b-b8b0-0a8d50f5e28d/sold, https://alt.xyz/itm/177c743b-eafa-4ce5-9222-3131496fc75b/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-06 at $253
+- **PSA 10**: 16 sales, newest 2026-10-06 at $253
+- **PSA 9**: 11 sales, newest 2026-06-11 at $35
+- **PSA 8**: 1 sale, newest 2026-12-03 at $31
+- **PSA 7**: 1 sale, newest 2026-10-30 at $29
+- **CGC 10**: 2 sales, newest 2026-09-26 at $49
+- **CGC 8**: 1 sale, newest 2026-11-01 at $16
 
 ## 2012 Pokémon Plasma Gale 1st Edition Japanese Victini Ex #71
 `victini-ex-japanese-plasma-gale-1st-edition-71` · checked 2026-12-21 · https://alt.xyz/itm/7eb1e27f-da2c-4b86-8c5c-d251c775b3c7/sold, https://alt.xyz/itm/737fdca6-ede0-48e7-8b49-e97e9f6fd81c/sold
