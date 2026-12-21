@@ -11933,3 +11933,5 @@ xerneas-ex-japanese-super-legend-set-yveltal-11 | ONEREAD-DONE | 2026-12-22 | re
 azumarill-japanese-tidal-storm-xy5-green-holo-49 | MACHINE-FAIL | 2026-12-22 | no exact match in Alt search; Alt showed: nothing (failed in both runs this shift)
 politoed-furious-fists-promo-18 | ONEREAD-DONE | 2026-12-22 | replaced 4 sales (last 12 months + Alt's span per grade) with 48 from Alt; pop 20 grades
 rhyperior-japanese-gaia-volcano-1st-edition-holo-32 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 34 from Alt; pop 12 grades
+leafeon-furious-fists-reverse-holo-7 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 10 from Alt; pop 12 grades
+trevenant-japanese-promo-22 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 4 from Alt; pop 2 grades

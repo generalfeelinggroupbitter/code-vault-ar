@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 455981 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 455991 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -90133,9 +90133,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-12-03 at $54
 
 ## 2014 Pokémon Japanese XY Promo Trevenant #22
-`trevenant-japanese-promo-22` · checked 2026-12-20 · https://alt.xyz/itm/d9551783-d4af-4d14-b56b-076faef56c3d/sold
+`trevenant-japanese-promo-22` · checked 2026-12-22 · https://alt.xyz/itm/d9551783-d4af-4d14-b56b-076faef56c3d/sold, https://alt.xyz/itm/13bf47ab-c3a5-466b-b0e3-027c2a2897d5/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-14 at $69
+- **PSA 10**: 4 sales, newest 2026-11-14 at $69
 
 ## 2014 Pokémon Japanese XY Rising Fist 1st Edition Full Art/Lucario Ex #99
 `full-art-lucario-ex-japanese-rising-fist-1st-edition-99` · checked 2026-12-21 · https://alt.xyz/itm/5f0e0efc-4a52-45f8-ba92-1bf6390b46c9/sold, https://alt.xyz/itm/5da05627-27d5-49f6-abc4-609901b9ed12/sold
@@ -92199,10 +92199,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 2 sales, newest 2026-08-21 at $5
 
 ## 2014 Pokémon XY Furious Fists Reverse Holo Leafeon #7
-`leafeon-furious-fists-reverse-holo-7` · checked 2026-12-20 · https://alt.xyz/itm/789a46e5-b4c4-4575-903a-433767454c25/sold
+`leafeon-furious-fists-reverse-holo-7` · checked 2026-12-22 · https://alt.xyz/itm/789a46e5-b4c4-4575-903a-433767454c25/sold, https://alt.xyz/itm/8b566f97-eb6b-4ab8-9f3d-a9441b51962b/sold
 
-- **PSA 9**: 1 sale, newest 2026-12-08 at $135
-- **PSA 8**: 1 sale, newest 2026-10-09 at $54
+- **PSA 9**: 2 sales, newest 2026-12-08 at $135
+- **PSA 8**: 3 sales, newest 2026-10-09 at $54
+- **PSA 7**: 2 sales, newest 2026-10-12 at $45
+- **CGC 9**: 1 sale, newest 2026-07-12 at $22
+- **CGC 8.5**: 1 sale, newest 2026-10-18 at $26
+- **CGC 7**: 1 sale, newest 2025-03-07 at $5
 
 ## 2014 Pokémon XY Furious Fists Reverse Holo Pikachu #27
 `pikachu-furious-fists-reverse-holo-27` · checked 2026-12-22 · https://alt.xyz/itm/b629a04b-7c8f-4d2a-8373-b1ed4a88d4e0/sold, https://alt.xyz/itm/91ba7d6c-a4c3-4296-9833-006c3f1f3e89/sold, https://alt.xyz/itm/c9a1307b-ed16-4494-a38c-ebd41a04c61d/sold
