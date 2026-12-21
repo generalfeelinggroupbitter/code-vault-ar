@@ -11850,3 +11850,5 @@ pokemon-fan-club-japanese-wild-blaze-1st-edition-87 | ONEREAD-DONE | 2026-12-22 
 champions-festival-promo-xy27 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 12 from Alt; pop 5 grades
 toxicroak-ex-japanese-wild-blaze-1st-edition-83 | ONEREAD-DONE | 2026-12-22 | replaced 5 sales (last 12 months + Alt's span per grade) with 41 from Alt; pop 15 grades
 goomy-japanese-promo-26 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 4 from Alt; pop 4 grades
+kingdra-star-promo-xy39 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 20 from Alt; pop 15 grades
+doctor-pikachu-japanese-scrap-cards-2014-nintendo-4 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 28 from Alt; pop 11 grades

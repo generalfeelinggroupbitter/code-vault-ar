@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 453882 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 453924 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -90284,9 +90284,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-07 at $251
 
 ## 2014 Pokémon Scrap Cards (2014 Nintendo) - Japanese Costumed Pikachu Series Doctor Pikachu #04
-`doctor-pikachu-japanese-scrap-cards-2014-nintendo-4` · checked 2026-12-20 · https://alt.xyz/itm/d200cfbc-938f-4d32-99a1-73d8c9b7df50/sold
+`doctor-pikachu-japanese-scrap-cards-2014-nintendo-4` · checked 2026-12-22 · https://alt.xyz/itm/d200cfbc-938f-4d32-99a1-73d8c9b7df50/sold, https://alt.xyz/itm/0e222e37-1caf-44b0-a285-5a4db33c85a9/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-11 at $307
+- **PSA 10**: 15 sales, newest 2026-11-11 at $307
+- **PSA 9**: 4 sales, newest 2025-03-22 at $86
+- **PSA 8**: 2 sales, newest 2024-05-05 at $18
+- **PSA 7**: 2 sales, newest 2026-03-29 at $14
+- **PSA 4**: 1 sale, newest 2026-02-20 at $32
+- **CGC 10**: 1 sale, newest 2026-08-09 at $31
+- **CGC Pristine 10**: 3 sales, newest 2026-12-01 at $220
 
 ## 2014 Pokémon Scrap Cards (2014 Nintendo) - Japanese Costumed Pikachu Series Masked Pikachu #05
 `masked-pikachu-japanese-scrap-cards-2014-nintendo-5` · checked 2026-12-22 · https://alt.xyz/itm/37780c78-08b0-455b-8930-4d0babdf37ae/sold, https://alt.xyz/itm/6f5bac0c-ff60-456e-ba91-cf024bab9130/sold
@@ -93505,10 +93511,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 8 sales, newest 2026-09-13 at $10
 
 ## 2014 Star XY Black Promos Kingdra #XY39
-`kingdra-star-promo-xy39` · checked 2026-12-20 · https://alt.xyz/itm/e4ee2013-78bb-4075-8ee5-52369f5783d9/sold
+`kingdra-star-promo-xy39` · checked 2026-12-22 · https://alt.xyz/itm/e4ee2013-78bb-4075-8ee5-52369f5783d9/sold, https://alt.xyz/itm/2094ef8b-617d-4d2f-8252-73a6d7d8c7b0/sold
 
+- **PSA 9**: 5 sales, newest 2026-06-01 at $850
+- **PSA 8**: 3 sales, newest 2026-06-07 at $371
+- **PSA 7**: 5 sales, newest 2026-08-23 at $183
+- **PSA 6**: 3 sales, newest 2026-04-02 at $150
 - **CGC 8.5**: 1 sale, newest 2026-10-25 at $312
 - **CGC 8**: 1 sale, newest 2026-10-18 at $280
+- **BGS 8.5**: 1 sale, newest 2026-05-17 at $154
 - **CGC 7.5**: 1 sale, newest 2026-10-13 at $149
 
 ## 2014 TCG XY Super Legend Set Xerneas Ex & Yveltal Ex Japanese Xerneas Ex #012
