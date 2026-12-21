@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 453264 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 453371 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -89611,10 +89611,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 16 sales, newest 2026-12-18 at $135
 
 ## 2014 Phantom Forces English Florges Ex #116
-`florges-ex-phantom-forces-116` · checked 2026-12-20 · https://alt.xyz/itm/d1ebc45a-6113-4e71-aa46-dbaaa635559d/sold
+`florges-ex-phantom-forces-116` · checked 2026-12-22 · https://alt.xyz/itm/d1ebc45a-6113-4e71-aa46-dbaaa635559d/sold, https://alt.xyz/itm/ee1a3d5c-1091-40dd-bafa-7aac0bd3e664/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-02 at $210
-- **PSA 8**: 3 sales, newest 2026-12-17 at $400
+- **PSA 10**: 16 sales, newest 2026-09-06 at $4,200
+- **PSA 9**: 16 sales, newest 2026-11-08 at $315
+- **PSA 8**: 16 sales, newest 2026-12-17 at $400
+- **PSA 7**: 11 sales, newest 2026-11-17 at $45
+- **PSA 6**: 1 sale, newest 2026-10-30 at $35
+- **PSA 5**: 1 sale, newest 2021-11-24 at $9
+- **PSA 3**: 1 sale, newest 2022-01-30 at $18
+- **CGC 10**: 2 sales, newest 2026-01-09 at $179
+- **CGC 9**: 1 sale, newest 2026-04-11 at $60
+- **CGC 8.5**: 4 sales, newest 2026-11-22 at $25
+- **CGC 8**: 1 sale, newest 2026-04-19 at $11
+- **BGS 4.5**: 1 sale, newest 2025-09-28 at $11
+- **CGC 7.5**: 1 sale, newest 2026-10-18 at $19
+- **CGC Authentic**: 2 sales, newest 2026-08-27 at $27
 
 ## 2014 Phantom Forces English Holo Gengar Spirit Link Two Pack Blister Gengar Spirit Link #95
 `gengar-spirit-link-phantom-forces-holo-95` · checked 2026-12-20 · https://alt.xyz/itm/80e9696f-38dc-4cd6-89f4-176b706dee34/sold
@@ -91948,11 +91960,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **Factory Sealed**: 4 sales, newest 2026-12-07 at $253
 
 ## 2014 Pokémon XY Japanese Promo V Jump November Gengar Spirit Link #055XYP
-`gengar-spirit-link-japanese-promo-55` · checked 2026-12-20 · https://alt.xyz/itm/e83ebca9-ee5f-435c-bc7e-e68d324ad757/sold
+`gengar-spirit-link-japanese-promo-55` · checked 2026-12-22 · https://alt.xyz/itm/e83ebca9-ee5f-435c-bc7e-e68d324ad757/sold, https://alt.xyz/itm/c8ae4161-9203-44a6-80f0-825ed41b0402/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-16 at $350
-- **PSA 9**: 2 sales, newest 2026-10-09 at $189
-- **BGS 8.5**: 1 sale, newest 2026-10-25 at $198
+- **PSA 10**: 16 sales, newest 2026-12-19 at $132
+- **PSA 9**: 11 sales, newest 2026-12-20 at $60
+- **PSA 8**: 2 sales, newest 2026-06-21 at $47
+- **PSA 7**: 9 sales, newest 2026-06-22 at $75
+- **CGC 9**: 6 sales, newest 2026-06-21 at $186
+- **CGC 8.5**: 2 sales, newest 2026-03-03 at $30
+- **CGC Pristine 10**: 2 sales, newest 2026-11-24 at $115
 
 ## 2014 Pokémon XY Japanese Special Pack Promo Diancie Ex #092XYP
 `diancie-ex-japanese-promo-92` · checked 2026-12-20 · https://alt.xyz/itm/e45e36e0-a34f-40ad-8809-c9ea0e8cfa93/sold
