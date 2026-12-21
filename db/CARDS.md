@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 451571 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 451604 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -89662,9 +89662,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-11-02 at $900
 
 ## 2014 Pokémon Black and White Promo Korean Eevee 2080 Toothbrush Set Jolteon #69
-`jolteon-korean-promo-69` · checked 2026-12-20 · https://alt.xyz/itm/d1c94795-2159-47ce-88a1-df06c9e85cc1/sold
+`jolteon-korean-promo-69` · checked 2026-12-22 · https://alt.xyz/itm/d1c94795-2159-47ce-88a1-df06c9e85cc1/sold, https://alt.xyz/itm/5f27f98b-ea48-4353-b8ee-4325613190bf/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-15 at $935
+- **PSA 10**: 2 sales, newest 2026-10-15 at $935
 - **PSA 9**: 1 sale, newest 2026-10-15 at $311
 
 ## 2014 Pokémon Black and White Promo Korean Eevee 2080 Toothbrush Set Umbreon #71
@@ -91966,10 +91966,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 1 sale, newest 2026-12-09 at $54
 
 ## 2014 Pokémon XY Phantom Forces Holo Head Ringer #97
-`head-ringer-phantom-forces-holo-97` · checked 2026-12-20 · https://alt.xyz/itm/845580f3-a82e-4bdd-96c9-bd7a042338a1/sold
+`head-ringer-phantom-forces-holo-97` · checked 2026-12-22 · https://alt.xyz/itm/845580f3-a82e-4bdd-96c9-bd7a042338a1/sold, https://alt.xyz/itm/8081999d-249a-4614-a570-85bfd9fd460b/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-15 at $900
-- **PSA 9**: 1 sale, newest 2026-10-07 at $60
+- **PSA 10**: 9 sales, newest 2026-11-15 at $900
+- **PSA 9**: 11 sales, newest 2026-10-07 at $60
+- **PSA 8**: 6 sales, newest 2026-05-02 at $14
+- **PSA 7**: 1 sale, newest 2022-10-20 at $6
+- **CGC 9**: 1 sale, newest 2025-10-12 at $8
+- **CGC 8.5**: 1 sale, newest 2023-12-26 at $10
+- **CGC 8**: 1 sale, newest 2026-06-28 at $10
+- **CGC Authentic**: 4 sales, newest 2026-10-01 at $10
 
 ## 2014 Pokémon XY Phantom Forces Holo Regigigas #86
 `regigigas-phantom-forces-holo-86` · checked 2026-12-20 · https://alt.xyz/itm/4fa61ac0-3572-46c2-bdb8-09210c38e1a2/sold
