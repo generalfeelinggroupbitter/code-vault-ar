@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 434804 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 435123 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -87464,12 +87464,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-25 at $85
 
 ## 2013 Pokémon Japanese Black & White Ex Battle Boost 1st Edition Lugia Ex #86
-`lugia-ex-japanese-battle-boost-1st-edition-86` · checked 2026-12-20 · https://alt.xyz/itm/e1741c90-a5b0-4275-bade-b19d2f854ead/sold
+`lugia-ex-japanese-battle-boost-1st-edition-86` · checked 2026-12-21 · https://alt.xyz/itm/e1741c90-a5b0-4275-bade-b19d2f854ead/sold, https://alt.xyz/itm/c53e7f6d-f1cf-4239-b9cb-31aab5ee2cd0/sold
 
-- **PSA 10**: 10 sales, newest 2026-12-08 at $800
-- **PSA 9**: 3 sales, newest 2026-12-13 at $130
-- **PSA 8**: 1 sale, newest 2026-10-30 at $110
+- **PSA 10**: 16 sales, newest 2026-12-19 at $615
+- **PSA 9**: 16 sales, newest 2026-12-13 at $130
+- **PSA 8**: 7 sales, newest 2026-10-30 at $110
+- **PSA 7**: 2 sales, newest 2026-10-11 at $30
+- **PSA 6**: 2 sales, newest 2026-02-15 at $15
+- **PSA 2**: 1 sale, newest 2026-11-07 at $30
+- **CGC 10**: 1 sale, newest 2025-07-25 at $131
 - **CGC 9.5**: 1 sale, newest 2026-12-13 at $77
+- **CGC 9**: 2 sales, newest 2025-11-07 at $43
+- **CGC 8**: 1 sale, newest 2024-09-29 at $20
+- **CGC 4**: 1 sale, newest 2026-08-02 at $19
 
 ## 2013 Pokémon Japanese Black & White Ex Battle Boost 1st Edition Pokémon Enterprise #98
 `pokemon-enterprise-japanese-ex-battle-boost-1st-edition-98` · checked 2026-12-20 · https://alt.xyz/itm/6f4b9ea9-bd5f-44d7-ba35-64845e71860a/sold
@@ -87853,10 +87860,40 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 1 sale, newest 2023-04-16 at $898
 
 ## 2013 Pokémon XY Japanese Promos Mega Tokyo's Pikachu #098XYP
-`mega-tokyos-pikachu-japanese-promo-98` · checked 2026-12-20 · https://alt.xyz/itm/b2ce1a68-b37b-426e-a88b-17aaf32cb18d/sold
+`mega-tokyos-pikachu-japanese-promo-98` · checked 2026-12-21 · https://alt.xyz/itm/b2ce1a68-b37b-426e-a88b-17aaf32cb18d/sold, https://alt.xyz/itm/010c43e0-4996-4cd4-a6da-cbc31a6f5d61/sold
 
-- **BGS 9.5**: 1 sale, newest 2026-10-09 at $1,595
-- **BGS 9**: 1 sale, newest 2026-11-07 at $565
+- **PSA 10**: 13 sales, newest 2026-12-19 at $1,875
+- **PSA 9**: 16 sales, newest 2026-12-20 at $800
+- **PSA 8**: 14 sales, newest 2026-12-16 at $716
+- **PSA 7**: 15 sales, newest 2026-12-15 at $679
+- **PSA 6**: 15 sales, newest 2026-12-16 at $450
+- **PSA 5**: 13 sales, newest 2026-12-13 at $480
+- **PSA 4**: 16 sales, newest 2026-12-19 at $332
+- **PSA 3**: 15 sales, newest 2026-12-19 at $312
+- **PSA 2**: 16 sales, newest 2026-12-17 at $296
+- **PSA 1**: 12 sales, newest 2026-12-17 at $489
+- **CGC 10**: 16 sales, newest 2026-11-01 at $1,716
+- **CGC 9**: 14 sales, newest 2026-11-11 at $700
+- **CGC 8.5**: 4 sales, newest 2026-06-24 at $700
+- **CGC 8**: 16 sales, newest 2026-11-15 at $400
+- **CGC 7**: 12 sales, newest 2026-10-20 at $438
+- **BGS 10**: 3 sales, newest 2024-07-22 at $456
+- **BGS 9.5**: 6 sales, newest 2024-08-01 at $300
+- **BGS 9**: 4 sales, newest 2026-06-29 at $900
+- **BGS 8.5**: 4 sales, newest 2025-09-21 at $399
+- **BGS 7.5**: 1 sale, newest 2025-03-16 at $120
+- **BGS Black Label 10**: 7 sales, newest 2026-09-20 at $23,400
+- **CGC 2.5**: 1 sale, newest 2026-11-29 at $168
+- **CGC 4**: 1 sale, newest 2024-06-16 at $52
+- **CGC 5**: 5 sales, newest 2026-11-26 at $350
+- **CGC 5.5**: 7 sales, newest 2026-11-15 at $305
+- **CGC 6**: 7 sales, newest 2026-11-03 at $415
+- **CGC 6.5**: 4 sales, newest 2026-04-17 at $450
+- **CGC 7.5**: 12 sales, newest 2026-11-14 at $680
+- **CGC Authentic**: 6 sales, newest 2026-12-13 at $444
+- **CGC Pristine 10**: 6 sales, newest 2026-08-02 at $2,625
+- **PSA 8.5**: 3 sales, newest 2026-10-27 at $1,036
+- **PSA Authentic**: 2 sales, newest 2025-04-23 at $600
 
 ## 2013 Pokémon XY Japanese Promos Pikachu/(Mega Charizard X Poncho-Wearing Pikachu Special Box) #206XYP
 `pikachu-mega-charizard-x-poncho-wearing-pikachu-special-box-japanese-promo-206` · checked 2026-12-20 · https://alt.xyz/itm/b7f5a817-f9f2-41bd-8d2c-ad35828cdcbe/sold
