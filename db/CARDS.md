@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 454069 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 454112 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -92783,9 +92783,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2024-09-15 at $39
 
 ## 2014 Pokémon XY Promo Japanese Special Pack M Diancie Ex #093
-`m-diancie-ex-japanese-promo-93` · checked 2026-12-20 · https://alt.xyz/itm/e0feee33-0159-4db1-8d34-1130e98b60ab/sold
+`m-diancie-ex-japanese-promo-93` · checked 2026-12-22 · https://alt.xyz/itm/e0feee33-0159-4db1-8d34-1130e98b60ab/sold, https://alt.xyz/itm/365f0c9e-639d-450f-a7ab-25fefbb5e862/sold
 
-- **PSA 10**: 15 sales, newest 2026-12-01 at $140
+- **PSA 10**: 15 sales, newest 2026-12-01 at $175
+- **PSA 9**: 6 sales, newest 2026-08-13 at $40
+- **PSA 2**: 1 sale, newest 2026-11-04 at $14
+- **CGC 10**: 5 sales, newest 2026-07-09 at $12
+- **CGC 9**: 1 sale, newest 2025-04-06 at $13
+- **CGC 8.5**: 2 sales, newest 2026-08-02 at $6
+- **CGC Pristine 10**: 2 sales, newest 2026-08-23 at $49
 
 ## 2014 Pokémon XY Promo Japanese Uniqlo Kids Campaign Warm Pikachu #095
 `warm-pikachu-japanese-promo-95` · checked 2026-12-21 · https://alt.xyz/itm/52c36f80-50c6-46dc-9a6f-80e29a3e4f9c/sold, https://alt.xyz/itm/25ca7618-556c-406e-a28f-939374dd3b9d/sold
@@ -93376,9 +93382,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 2 sales, newest 2025-10-12 at $16
 
 ## 2014 Rising Fist - Xy3 Japanese 1st Edition Ultra Rare M Heracross Ex #104
-`m-heracross-ex-japanese-rising-fist-xy3-1st-edition-104` · checked 2026-12-20 · https://alt.xyz/itm/35fccf21-534f-47d9-b54d-2e49dc145b36/sold
+`m-heracross-ex-japanese-rising-fist-xy3-1st-edition-104` · checked 2026-12-22 · https://alt.xyz/itm/35fccf21-534f-47d9-b54d-2e49dc145b36/sold, https://alt.xyz/itm/3f6572d3-a45b-4856-ac01-e3e774b9b909/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-24 at $270
+- **PSA 10**: 16 sales, newest 2026-11-24 at $270
+- **PSA 9**: 8 sales, newest 2026-11-16 at $46
+- **PSA 7**: 1 sale, newest 2023-04-13 at $16
+- **CGC 10**: 2 sales, newest 2025-12-01 at $76
+- **CGC 9**: 1 sale, newest 2026-10-11 at $28
+- **CGC Pristine 10**: 2 sales, newest 2025-11-29 at $158
 
 ## 2014 Star Pokémon XY Black Promos Greninja Ex #XY20
 `greninja-ex-star-promo-xy20` · checked 2026-12-21 · https://alt.xyz/itm/7e5975da-3a86-4917-8efc-446c3e80aaad/sold, https://alt.xyz/itm/31397a7b-12bd-4967-9383-a889bd65a265/sold

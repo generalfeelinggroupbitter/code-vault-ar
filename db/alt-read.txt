@@ -11858,3 +11858,5 @@ yveltal-ex-star-promo-xy08 | ONEREAD-DONE | 2026-12-22 | replaced 6 sales (last 
 diglett-japanese-promo-23 | ONEREAD-DONE | 2026-12-22 | replaced 4 sales (last 12 months + Alt's span per grade) with 14 from Alt; pop 4 grades
 primal-kyogre-ex-japanese-5-tidal-storm-32 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 26 from Alt; pop 13 grades
 torchic-japanese-rising-fist-1st-edition-12 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 23 from Alt; pop 10 grades
+m-heracross-ex-japanese-rising-fist-xy3-1st-edition-104 | ONEREAD-DONE | 2026-12-22 | replaced 4 sales (last 12 months + Alt's span per grade) with 30 from Alt; pop 11 grades
+m-diancie-ex-japanese-promo-93 | ONEREAD-DONE | 2026-12-22 | replaced 15 sales (last 12 months + Alt's span per grade) with 32 from Alt; pop 18 grades
