@@ -11738,3 +11738,5 @@ groudon-japanese-gaia-volcano-xy5-yellow-1st-edition-73 | ONEREAD-DONE | 2026-12
 ditto-japanese-promo-holo-77 | ONEREAD-DONE | 2026-12-21 | replaced 19 sales (last 12 months + Alt's span per grade) with 41 from Alt; pop 17 grades
 pikachu-star-promo-xy95 | ONEREAD-DONE | 2026-12-21 | replaced 47 sales (last 12 months + Alt's span per grade) with 153 from Alt; pop 35 grades
 full-art-lucario-ex-japanese-rising-fist-1st-edition-99 | ONEREAD-DONE | 2026-12-21 | replaced 20 sales (last 12 months + Alt's span per grade) with 43 from Alt; pop 20 grades
+primal-kyogre-ex-japanese-tidal-storm-73 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 26 from Alt; pop 7 grades
+m-charizard-ex-japanese-wild-blaze-1st-edition-88 | ONEREAD-DONE | 2026-12-21 | replaced 11 sales (last 12 months + Alt's span per grade) with 40 from Alt; pop 18 grades

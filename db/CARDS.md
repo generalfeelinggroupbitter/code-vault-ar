@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 449801 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 449854 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -92598,10 +92598,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 3 sales, newest 2026-10-16 at $139
 
 ## 2014 Pokémon XY Tidal Storm Japanese Primal Kyogre Ex #73
-`primal-kyogre-ex-japanese-tidal-storm-73` · checked 2026-12-20 · https://alt.xyz/itm/5401cb18-c320-417d-8fbc-cefd76b34e73/sold
+`primal-kyogre-ex-japanese-tidal-storm-73` · checked 2026-12-21 · https://alt.xyz/itm/5401cb18-c320-417d-8fbc-cefd76b34e73/sold, https://alt.xyz/itm/68e05160-f838-440e-acf5-872c179271f8/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-03 at $1,661
-- **PSA 9**: 1 sale, newest 2026-11-17 at $449
+- **PSA 10**: 16 sales, newest 2026-12-03 at $1,661
+- **PSA 9**: 6 sales, newest 2026-11-17 at $449
+- **PSA 7**: 3 sales, newest 2026-05-28 at $230
+- **PSA 6**: 1 sale, newest 2023-11-19 at $41
 
 ## 2014 Pokémon XY Ultra Rare Emolga Ex #143
 `emolga-ex-143` · checked 2026-12-21 · https://alt.xyz/itm/6de85285-2273-4ae7-89ee-714288175bc5/sold, https://alt.xyz/itm/c08e5195-fe75-491f-aa45-38f1f9a734f2/sold, https://alt.xyz/itm/27af327d-db5e-41e8-84a4-1539aa22ccbd/sold
@@ -92677,12 +92679,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2022-03-02 at $90
 
 ## 2014 Pokémon XY Wild Blaze Japanese 1st Edition M Charizard Ex #88
-`m-charizard-ex-japanese-wild-blaze-1st-edition-88` · checked 2026-12-20 · https://alt.xyz/itm/4a8cdbe2-fd9b-410d-af16-14246a413063/sold
+`m-charizard-ex-japanese-wild-blaze-1st-edition-88` · checked 2026-12-21 · https://alt.xyz/itm/4a8cdbe2-fd9b-410d-af16-14246a413063/sold, https://alt.xyz/itm/11f6a4c2-b53c-47f0-83ce-2b3a79fb395e/sold
 
-- **PSA 10**: 8 sales, newest 2026-11-26 at $815
-- **PSA 9**: 1 sale, newest 2026-10-24 at $280
-- **PSA 8**: 1 sale, newest 2026-12-06 at $153
+- **PSA 10**: 16 sales, newest 2026-11-26 at $1,124
+- **PSA 9**: 6 sales, newest 2026-10-24 at $280
+- **PSA 8**: 6 sales, newest 2026-12-06 at $153
+- **PSA 7**: 2 sales, newest 2024-02-11 at $25
+- **PSA 6**: 2 sales, newest 2026-02-21 at $143
+- **PSA 4**: 1 sale, newest 2025-10-26 at $86
+- **PSA 3**: 1 sale, newest 2026-09-21 at $100
+- **PSA 1**: 2 sales, newest 2026-04-16 at $156
+- **CGC 8.5**: 1 sale, newest 2024-10-06 at $49
 - **CGC 8**: 1 sale, newest 2026-10-25 at $53
+- **CGC Authentic**: 1 sale, newest 2026-04-19 at $98
+- **CGC Pristine 10**: 1 sale, newest 2026-12-02 at $1,400
 
 ## 2014 Pokémon XY Wild Blaze Japanese Charizard Ex #81
 `charizard-ex-japanese-wild-blaze-81` · checked 2026-12-21 · https://alt.xyz/itm/c8829a20-5b4e-469e-9b91-7f00b9b6a7af/sold, https://alt.xyz/itm/d5af026a-755f-434b-b6b1-e94a20a807ad/sold
