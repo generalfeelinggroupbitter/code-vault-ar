@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 454346 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 454381 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -90710,9 +90710,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 1 sale, newest 2025-04-04 at $96
 
 ## 2014 Pokémon XY 5 Tidal Storm Unlimited Japanese Bidoof #58
-`bidoof-japanese-5-tidal-storm-58` · checked 2026-12-20 · https://alt.xyz/itm/e677dfdf-725a-4a1e-ba58-0856f34d7f8a/sold
+`bidoof-japanese-5-tidal-storm-58` · checked 2026-12-22 · https://alt.xyz/itm/e677dfdf-725a-4a1e-ba58-0856f34d7f8a/sold, https://alt.xyz/itm/49f6d304-5921-4649-b818-85862d030709/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-11 at $255
+- **PSA 10**: 3 sales, newest 2026-10-11 at $255
+- **PSA 9**: 1 sale, newest 2026-09-30 at $30
+- **CGC 10**: 1 sale, newest 2025-07-25 at $15
+- **CGC Pristine 10**: 1 sale, newest 2026-07-11 at $175
 
 ## 2014 Pokémon XY 5 Tidal Storm Unlimited Japanese Gardevoir Ex #51
 `gardevoir-ex-japanese-5-tidal-storm-51` · checked 2026-12-20 · https://alt.xyz/itm/7403efce-17f5-40a7-941a-f8630268f030/sold
@@ -93656,11 +93659,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-12-10 at $100
 
 ## 2014 Wild Blaze - Xy2 Japanese 1st Edition Magnezone Ex #82
-`magnezone-ex-japanese-wild-blaze-xy2-1st-edition-82` · checked 2026-12-20 · https://alt.xyz/itm/09c3e40c-a648-4adc-bf83-2d1f32a3f805/sold
+`magnezone-ex-japanese-wild-blaze-xy2-1st-edition-82` · checked 2026-12-22 · https://alt.xyz/itm/09c3e40c-a648-4adc-bf83-2d1f32a3f805/sold, https://alt.xyz/itm/8b83d471-7a57-4680-9d63-b6fbc22a8dde/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-09 at $257
-- **PSA 9**: 1 sale, newest 2026-11-04 at $100
-- **CGC 10**: 1 sale, newest 2026-11-16 at $100
+- **PSA 10**: 16 sales, newest 2026-12-09 at $257
+- **PSA 9**: 10 sales, newest 2026-11-04 at $100
+- **PSA 8**: 3 sales, newest 2026-09-02 at $21
+- **PSA 7**: 1 sale, newest 2026-06-17 at $23
+- **CGC 10**: 3 sales, newest 2026-11-16 at $100
+- **CGC 9.5**: 1 sale, newest 2026-04-12 at $22
+- **CGC 9**: 1 sale, newest 2025-06-08 at $19
 
 ## 2014 XY & XY Break Promo Japanese Battle Festa 2014 Gengar Spirit Link #55
 `gengar-spirit-link-japanese-break-promo-55` · checked 2026-12-22 · https://alt.xyz/itm/e6bb6b00-3815-4008-8bc4-4268e02a71c7/sold, https://alt.xyz/itm/c8ae4161-9203-44a6-80f0-825ed41b0402/sold

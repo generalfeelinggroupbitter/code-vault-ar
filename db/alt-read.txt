@@ -11868,3 +11868,5 @@ charizard-ex-japanese-wild-blaze-1st-edition-holo-11 | ONEREAD-DONE | 2026-12-22
 heracross-ex-furious-fists-105 | ONEREAD-DONE | 2026-12-22 | replaced 7 sales (last 12 months + Alt's span per grade) with 68 from Alt; pop 29 grades
 m-lucario-ex-japanese-rising-fist-1st-edition-53 | ONEREAD-DONE | 2026-12-22 | replaced 11 sales (last 12 months + Alt's span per grade) with 41 from Alt; pop 18 grades
 florges-ex-japanese-phantom-gate-xy4-1st-edition-92 | ONEREAD-DONE | 2026-12-22 | replaced 4 sales (last 12 months + Alt's span per grade) with 29 from Alt; pop 14 grades
+magnezone-ex-japanese-wild-blaze-xy2-1st-edition-82 | ONEREAD-DONE | 2026-12-22 | replaced 4 sales (last 12 months + Alt's span per grade) with 35 from Alt; pop 12 grades
+bidoof-japanese-5-tidal-storm-58 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 6 from Alt; pop 5 grades
