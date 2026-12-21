@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 426672 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 426700 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -80442,10 +80442,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6**: 1 sale, newest 2026-07-23 at $27
 
 ## 2012 Pokémon Black and White Dark Explorers Reverse Holo Flareon #12
-`flareon-dark-explorers-reverse-holo-12` · checked 2026-12-20 · https://alt.xyz/itm/934979b2-ccdb-4978-96c9-9a0b1671168f/sold
+`flareon-dark-explorers-reverse-holo-12` · checked 2026-12-21 · https://alt.xyz/itm/934979b2-ccdb-4978-96c9-9a0b1671168f/sold, https://alt.xyz/itm/c5537382-7e12-4052-bc0c-e61f7d17a7a3/sold
 
-- **PSA 8**: 1 sale, newest 2026-10-13 at $160
+- **PSA 10**: 1 sale, newest 2023-07-30 at $146
+- **PSA 9**: 7 sales, newest 2026-09-16 at $83
+- **PSA 8**: 6 sales, newest 2026-10-13 at $160
+- **PSA 5**: 1 sale, newest 2022-11-02 at $9
 - **CGC 8.5**: 2 sales, newest 2026-12-03 at $125
+- **CGC 7**: 1 sale, newest 2025-05-04 at $23
+- **CGC 6.5**: 1 sale, newest 2025-05-11 at $10
 
 ## 2012 Pokémon Black and White Dark Explorers Reverse Holo Glaceon #30
 `glaceon-dark-explorers-reverse-holo-30` · checked 2026-12-21 · https://alt.xyz/itm/153604a3-155b-4f6a-a417-4d86a59de851/sold, https://alt.xyz/itm/922327da-086e-4e08-99dd-3121e750225a/sold
@@ -82606,10 +82611,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2025-11-02 at $150
 
 ## 2012 Pokémon Dragon Blast Japanese 1st Edition Garbodor #28
-`garbodor-japanese-dragon-blast-1st-edition-28` · checked 2026-12-20 · https://alt.xyz/itm/8c11cf83-2c9f-413a-9c33-665bac11a8f4/sold
+`garbodor-japanese-dragon-blast-1st-edition-28` · checked 2026-12-21 · https://alt.xyz/itm/8c11cf83-2c9f-413a-9c33-665bac11a8f4/sold, https://alt.xyz/itm/c40643a4-202f-40ad-9e76-934030d36097/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-21 at $60
-- **CGC 10**: 1 sale, newest 2026-10-28 at $80
+- **PSA 10**: 7 sales, newest 2026-11-21 at $60
+- **PSA 9**: 1 sale, newest 2026-07-21 at $40
+- **PSA 8**: 1 sale, newest 2025-10-28 at $17
+- **CGC 10**: 3 sales, newest 2026-10-28 at $80
+- **CGC 9**: 3 sales, newest 2026-03-05 at $10
 
 ## 2012 Pokémon Dragon Blast Japanese 1st Edition Giratina Ex #39
 `giratina-ex-japanese-dragon-blast-1st-edition-39` · checked 2026-12-21 · https://alt.xyz/itm/341e2723-5cb8-490d-9dd4-bdc8eb70feb0/sold, https://alt.xyz/itm/7c29cc06-80fc-4f36-a32e-5f591906376a/sold
