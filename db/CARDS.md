@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 442557 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 442633 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -87034,9 +87034,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-09-06 at $8
 
 ## 2013 Pokémon Black and White Plasma Storm Reverse Holo Torterra #3
-`torterra-plasma-storm-reverse-holo-3` · checked 2026-12-20 · https://alt.xyz/itm/e6753f1a-bc22-4728-bfbf-ab427b1b08da/sold
+`torterra-plasma-storm-reverse-holo-3` · checked 2026-12-21 · https://alt.xyz/itm/e6753f1a-bc22-4728-bfbf-ab427b1b08da/sold, https://alt.xyz/itm/73a60a9b-24c0-4d97-b562-f7ef28131b76/sold
 
+- **PSA 10**: 2 sales, newest 2024-03-12 at $65
+- **PSA 9**: 4 sales, newest 2024-06-16 at $54
+- **PSA 8**: 2 sales, newest 2025-09-01 at $30
 - **PSA 7**: 2 sales, newest 2026-11-18 at $125
+- **CGC 10**: 2 sales, newest 2026-01-13 at $220
+- **CGC 9.5**: 1 sale, newest 2026-07-31 at $49
+- **CGC 9**: 2 sales, newest 2026-08-18 at $24
+- **CGC 8.5**: 1 sale, newest 2026-02-22 at $10
 
 ## 2013 Pokémon Black and White Plasma Storm Ultra Rare Lugia Ex #134
 `lugia-ex-plasma-storm-134` · checked 2026-12-21 · https://alt.xyz/itm/7c0fbc42-354d-46bd-b5ba-fc62792751ce/sold, https://alt.xyz/itm/6fce32b6-387f-4930-aa9b-3cac1498fd93/sold
@@ -87446,9 +87453,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 4 sales, newest 2026-11-15 at $436
 
 ## 2013 Pokémon Black and White Shiny Collection Japanese Audino #017
-`audino-japanese-shiny-collection-17` · checked 2026-12-20 · https://alt.xyz/itm/bafab1d6-b47a-48ad-a5a4-8e82a37cb959/sold
+`audino-japanese-shiny-collection-17` · checked 2026-12-21 · https://alt.xyz/itm/bafab1d6-b47a-48ad-a5a4-8e82a37cb959/sold, https://alt.xyz/itm/442c196f-466d-4718-baf0-b02ee3013d06/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-29 at $125
+- **PSA 10**: 15 sales, newest 2026-11-29 at $125
+- **PSA 9**: 15 sales, newest 2026-11-27 at $40
+- **PSA 8**: 3 sales, newest 2026-03-02 at $6
+- **PSA 7**: 1 sale, newest 2025-02-18 at $20
+- **PSA 6**: 1 sale, newest 2026-06-05 at $14
+- **CGC 10**: 16 sales, newest 2026-11-01 at $30
+- **CGC 9.5**: 2 sales, newest 2026-02-01 at $11
+- **CGC 9**: 2 sales, newest 2025-12-24 at $12
+- **CGC 8.5**: 6 sales, newest 2026-09-06 at $11
+- **CGC 8**: 3 sales, newest 2026-08-30 at $13
+- **CGC Pristine 10**: 1 sale, newest 2026-09-06 at $41
 
 ## 2013 Pokémon Black and White Shiny Collection Japanese Elesa #020
 `elesa-japanese-shiny-collection-20` · checked 2026-12-20 · https://alt.xyz/itm/86edcc65-afe8-4336-9591-8eff4b07c378/sold
