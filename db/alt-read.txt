@@ -11846,3 +11846,5 @@ groudon-ex-japanese-5-gaia-volcano-39 | ONEREAD-DONE | 2026-12-22 | replaced 5 s
 pansear-fates-collide-single-pack-blister-p-star-promo-xy131 | ONEREAD-DONE | 2026-12-22 | replaced 4 sales (last 12 months + Alt's span per grade) with 6 from Alt; pop 11 grades
 gym-medal-japanese-promo-xyp | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 24 from Alt; pop 7 grades
 m-lucario-ex-japanese-3-rising-fist-53 | ONEREAD-DONE | 2026-12-22 | replaced 4 sales (last 12 months + Alt's span per grade) with 11 from Alt; pop 8 grades
+pokemon-fan-club-japanese-wild-blaze-1st-edition-87 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 32 from Alt; pop 9 grades
+champions-festival-promo-xy27 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 12 from Alt; pop 5 grades

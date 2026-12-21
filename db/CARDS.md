@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 453805 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 453844 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -90469,9 +90469,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2025-03-16 at $168
 
 ## 2014 Pokémon Wild Blaze 1st Edition Japanese Pokémon Fan Club #87
-`pokemon-fan-club-japanese-wild-blaze-1st-edition-87` · checked 2026-12-20 · https://alt.xyz/itm/2562e90f-bc0e-4040-99f1-d7fc2cd08cd6/sold
+`pokemon-fan-club-japanese-wild-blaze-1st-edition-87` · checked 2026-12-22 · https://alt.xyz/itm/2562e90f-bc0e-4040-99f1-d7fc2cd08cd6/sold, https://alt.xyz/itm/138ea995-a1a6-491b-9c2e-09f14e5373e6/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-25 at $251
+- **PSA 10**: 16 sales, newest 2026-10-25 at $251
+- **PSA 9**: 13 sales, newest 2026-03-15 at $79
+- **PSA 8**: 3 sales, newest 2026-08-21 at $54
 
 ## 2014 Pokémon Wild Blaze 1st Edition Japanese Spheal #19
 `spheal-japanese-wild-blaze-1st-edition-19` · checked 2026-12-20 · https://alt.xyz/itm/f29cdc6a-3ae0-4a96-9df6-9b354f826954/sold
@@ -92547,10 +92549,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 3 sales, newest 2026-11-19 at $19
 
 ## 2014 Pokémon XY Promo Champions Festival #XY27
-`champions-festival-promo-xy27` · checked 2026-12-20 · https://alt.xyz/itm/7d8ea6b5-dc9a-4f17-a0da-e27170822c2a/sold
+`champions-festival-promo-xy27` · checked 2026-12-22 · https://alt.xyz/itm/7d8ea6b5-dc9a-4f17-a0da-e27170822c2a/sold, https://alt.xyz/itm/6cdb70c7-3a45-4fc3-a043-aa563b88194e/sold
 
-- **CGC 8**: 1 sale, newest 2026-11-15 at $322
-- **CGC 7**: 1 sale, newest 2026-10-16 at $326
+- **CGC 9**: 4 sales, newest 2026-11-22 at $5,520
+- **CGC 8.5**: 1 sale, newest 2024-12-29 at $2,520
+- **CGC 8**: 5 sales, newest 2026-11-20 at $31,100
+- **CGC 6**: 1 sale, newest 2025-08-30 at $1,595
+- **CGC 7.5**: 1 sale, newest 2024-10-06 at $2,070
 
 ## 2014 Pokémon XY Promo Gym Badge #XY203
 `gym-badge-promo-xy203` · checked 2026-12-20 · https://alt.xyz/itm/9f36a544-b028-45ef-b5ff-b65008f44f23/sold
