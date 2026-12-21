@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 448384 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 448518 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -90318,12 +90318,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 5.5**: 1 sale, newest 2026-09-27 at $70
 
 ## 2014 Pokémon Wild Blaze Japanese 1st Edition M Charizard Ex #89
-`m-charizard-ex-japanese-wild-blaze-1st-edition-89` · checked 2026-12-20 · https://alt.xyz/itm/311035dd-00ee-4411-85bc-46fb043ebf86/sold
+`m-charizard-ex-japanese-wild-blaze-1st-edition-89` · checked 2026-12-21 · https://alt.xyz/itm/311035dd-00ee-4411-85bc-46fb043ebf86/sold, https://alt.xyz/itm/ef6c27b9-b793-4d8f-9190-0a876fbcab84/sold
 
-- **PSA 10**: 8 sales, newest 2026-11-29 at $2,010
-- **PSA 9**: 2 sales, newest 2026-11-08 at $425
+- **PSA 10**: 12 sales, newest 2026-11-29 at $2,010
+- **PSA 9**: 15 sales, newest 2026-11-08 at $425
+- **PSA 8**: 15 sales, newest 2026-09-10 at $424
+- **PSA 7**: 3 sales, newest 2025-06-22 at $306
 - **PSA 6**: 1 sale, newest 2026-11-25 at $279
+- **PSA 5**: 6 sales, newest 2025-09-24 at $380
 - **PSA 4**: 1 sale, newest 2026-12-11 at $91
+- **CGC 9**: 3 sales, newest 2025-07-29 at $780
+- **CGC 8**: 2 sales, newest 2026-09-13 at $236
 
 ## 2014 Pokémon Wild Blaze Japanese Charizard #55
 `charizard-japanese-wild-blaze-55` · checked 2026-12-20 · https://alt.xyz/itm/f796f8bb-e113-44b8-a835-f701bba0bd01/sold
@@ -92054,13 +92059,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1**: 2 sales, newest 2026-12-18 at $145
 
 ## 2014 Pokémon XY Promo Japanese Pikachu Outbreak! #069XYP
-`pikachu-outbreak-japanese-promo-69` · checked 2026-12-20 · https://alt.xyz/itm/252a61e8-a844-4276-9096-79b7d75f3065/sold
+`pikachu-outbreak-japanese-promo-69` · checked 2026-12-21 · https://alt.xyz/itm/252a61e8-a844-4276-9096-79b7d75f3065/sold, https://alt.xyz/itm/fde2184f-d3d1-4d25-a852-73165645bdd0/sold
 
-- **PSA 10**: 7 sales, newest 2026-11-28 at $1,825
-- **PSA 9**: 6 sales, newest 2026-11-22 at $566
-- **PSA 8**: 1 sale, newest 2026-10-18 at $228
-- **PSA 7**: 4 sales, newest 2026-11-29 at $126
-- **PSA 6**: 1 sale, newest 2026-10-16 at $108
+- **PSA 10**: 16 sales, newest 2026-11-28 at $1,825
+- **PSA 9**: 15 sales, newest 2026-11-22 at $566
+- **PSA 8**: 16 sales, newest 2026-10-18 at $228
+- **PSA 7**: 13 sales, newest 2026-11-29 at $126
+- **PSA 6**: 16 sales, newest 2026-10-16 at $108
+- **PSA 5**: 15 sales, newest 2025-12-08 at $85
+- **PSA 4**: 8 sales, newest 2026-04-22 at $188
+- **PSA 3**: 5 sales, newest 2026-04-17 at $164
+- **PSA 1**: 2 sales, newest 2026-12-20 at $148
+- **PSA Authentic**: 1 sale, newest 2024-09-15 at $39
 
 ## 2014 Pokémon XY Promo Japanese Special Pack M Diancie Ex #093
 `m-diancie-ex-japanese-promo-93` · checked 2026-12-20 · https://alt.xyz/itm/e0feee33-0159-4db1-8d34-1130e98b60ab/sold

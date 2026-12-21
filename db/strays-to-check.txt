@@ -2465,3 +2465,7 @@ mewtwo-ex-promo-xy125 | PSA 10 | $306 | 2023-03-16 | Alt-reported Goldin (auctio
 mewtwo-ex-promo-xy125 | PSA 10 | $288 | 2023-03-12 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $9,300 | OPEN
 m-charizard-ex-flashfire-13 | PSA 1 | $8 | 2024-07-03 | Alt-reported eBay (auction) | grade median $66 | OPEN
 salamence-star-promo-holo-xy59 | PSA 9 | $70 | 2024-05-18 | Alt-reported eBay (auction) | grade median $1,362 | OPEN
+pikachu-outbreak-japanese-promo-69 | PSA 4 | $11 | 2023-11-05 | Alt-reported eBay (auction) | grade median $72 | OPEN
+m-charizard-ex-japanese-wild-blaze-1st-edition-89 | PSA 8 | $81 | 2023-07-02 | Alt-reported eBay (auction) | grade median $381 | OPEN
+m-charizard-ex-japanese-wild-blaze-1st-edition-89 | PSA 5 | $26 | 2022-08-15 | Alt-reported eBay (auction) | grade median $109 | OPEN
+m-charizard-ex-japanese-wild-blaze-1st-edition-89 | PSA 5 | $27 | 2021-09-12 | Alt-reported eBay (auction) | grade median $109 | OPEN

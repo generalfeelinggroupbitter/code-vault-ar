@@ -11714,3 +11714,5 @@ mewtwo-ex-promo-xy125 | ONEREAD-DONE | 2026-12-21 | replaced 27 sales (last 12 m
 m-charizard-ex-flashfire-13 | ONEREAD-DONE | 2026-12-21 | replaced 44 sales (last 12 months + Alt's span per grade) with 171 from Alt; pop 40 grades
 chesnaught-ex-star-promo-xy18 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 27 from Alt; pop 22 grades
 salamence-star-promo-holo-xy59 | ONEREAD-DONE | 2026-12-21 | replaced 31 sales (last 12 months + Alt's span per grade) with 80 from Alt; pop 27 grades
+pikachu-outbreak-japanese-promo-69 | ONEREAD-DONE | 2026-12-21 | replaced 19 sales (last 12 months + Alt's span per grade) with 107 from Alt; pop 13 grades
+m-charizard-ex-japanese-wild-blaze-1st-edition-89 | ONEREAD-DONE | 2026-12-21 | replaced 12 sales (last 12 months + Alt's span per grade) with 58 from Alt; pop 20 grades
