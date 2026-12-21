@@ -11355,3 +11355,5 @@ mewtwo-japanese-half-deck-1 | ONEREAD-DONE | 2026-12-21 | replaced 14 sales (las
 metagross-promo-staff-prerelease-bw75 | ONEREAD-DONE | 2026-12-21 | replaced 11 sales (last 12 months + Alt's span per grade) with 52 from Alt; pop 20 grades
 genesect-ex-japanese-megalo-cannon-78 | ONEREAD-DONE | 2026-12-21 | replaced 10 sales (last 12 months + Alt's span per grade) with 43 from Alt; pop 23 grades
 lapras-reverse-plasma-blast-reverse-holo-17 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 9 from Alt; pop 5 grades
+minccino-legendary-treasures-rc18 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 42 from Alt; pop 17 grades
+serperior-legendary-treasures-rc3 | ONEREAD-DONE | 2026-12-21 | replaced 12 sales (last 12 months + Alt's span per grade) with 93 from Alt; pop 25 grades

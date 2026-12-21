@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 433609 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 433729 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -85198,11 +85198,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 8**: 1 sale, newest 2023-09-20 at $8
 
 ## 2013 Pokémon Black and White Legendary Treasures Radiant Collection Minccino #RC18
-`minccino-legendary-treasures-rc18` · checked 2026-12-20 · https://alt.xyz/itm/f8f511d6-181a-41f9-8dbf-37bc314161ad/sold
+`minccino-legendary-treasures-rc18` · checked 2026-12-21 · https://alt.xyz/itm/f8f511d6-181a-41f9-8dbf-37bc314161ad/sold, https://alt.xyz/itm/5826ea24-cdb1-4dda-a85d-a8e5c2053932/sold
 
 - **PSA 10**: 1 sale, newest 2026-09-27 at $3,000
-- **PSA 9**: 1 sale, newest 2026-10-11 at $405
-- **CGC 10**: 1 sale, newest 2026-10-25 at $264
+- **PSA 9**: 5 sales, newest 2026-10-11 at $405
+- **PSA 8**: 14 sales, newest 2026-12-17 at $23
+- **PSA 7**: 3 sales, newest 2026-09-24 at $23
+- **CGC 10**: 2 sales, newest 2026-10-25 at $264
+- **CGC 9.5**: 1 sale, newest 2026-07-19 at $18
+- **CGC 8.5**: 4 sales, newest 2026-10-25 at $25
+- **CGC 8**: 3 sales, newest 2026-05-24 at $10
+- **CGC Authentic**: 9 sales, newest 2026-11-04 at $11
 
 ## 2013 Pokémon Black and White Legendary Treasures Radiant Collection Piplup #RC6
 `piplup-legendary-treasures-rc6` · checked 2026-12-20 · https://alt.xyz/itm/df09ecc9-bd3e-4b6d-8854-4fade22781e4/sold
@@ -85271,11 +85277,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 8.5**: 3 sales, newest 2024-09-11 at $50
 
 ## 2013 Pokémon Black and White Legendary Treasures Radiant Collection Serperior #RC3
-`serperior-legendary-treasures-rc3` · checked 2026-12-20 · https://alt.xyz/itm/ccbad480-eb9b-45c0-bbb8-70141fb6e13e/sold
+`serperior-legendary-treasures-rc3` · checked 2026-12-21 · https://alt.xyz/itm/ccbad480-eb9b-45c0-bbb8-70141fb6e13e/sold, https://alt.xyz/itm/bbcb31a5-0d68-408e-b617-a9c230e657f8/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-26 at $3,000
-- **PSA 9**: 7 sales, newest 2026-11-28 at $86
-- **PSA 8**: 2 sales, newest 2026-11-04 at $85
+- **PSA 10**: 13 sales, newest 2026-11-26 at $3,000
+- **PSA 9**: 16 sales, newest 2026-12-19 at $175
+- **PSA 8**: 16 sales, newest 2026-12-02 at $48
+- **PSA 7**: 15 sales, newest 2026-11-01 at $24
+- **PSA 6**: 3 sales, newest 2026-06-10 at $18
+- **PSA 5**: 2 sales, newest 2025-04-09 at $4
+- **PSA 4**: 1 sale, newest 2025-03-25 at $10
+- **CGC 10**: 2 sales, newest 2026-08-10 at $26
+- **CGC 9.5**: 1 sale, newest 2024-08-18 at $16
+- **CGC 9**: 5 sales, newest 2026-12-08 at $40
+- **CGC 8.5**: 6 sales, newest 2026-12-06 at $13
+- **CGC 8**: 4 sales, newest 2026-10-25 at $9
+- **CGC 7**: 1 sale, newest 2026-11-11 at $13
+- **CGC 6**: 1 sale, newest 2026-12-13 at $7
+- **CGC 6.5**: 1 sale, newest 2026-11-11 at $5
+- **CGC 7.5**: 2 sales, newest 2026-07-18 at $15
+- **CGC Authentic**: 4 sales, newest 2026-12-14 at $10
 
 ## 2013 Pokémon Black and White Legendary Treasures Radiant Collection Shaymin Ex #RC21
 `shaymin-ex-legendary-treasures-radiant-collection-rc21` · checked 2026-12-21 · https://alt.xyz/itm/d6380f73-9ebb-4b58-b308-6a91f32c8523/sold, https://alt.xyz/itm/2134ec5d-bc82-4919-8f63-416142e11720/sold
