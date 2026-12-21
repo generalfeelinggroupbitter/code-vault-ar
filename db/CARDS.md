@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 447161 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 447329 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -92014,12 +92014,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2025-05-25 at $216
 
 ## 2014 Pokémon XY Promo Japanese Uniqlo Kids Warm Pikachu #096
-`warm-pikachu-japanese-promo-96` · checked 2026-12-20 · https://alt.xyz/itm/5c592280-135e-4e4f-b63a-1627f638f60e/sold
+`warm-pikachu-japanese-promo-96` · checked 2026-12-21 · https://alt.xyz/itm/5c592280-135e-4e4f-b63a-1627f638f60e/sold, https://alt.xyz/itm/b12cfb84-3cf4-49d2-aca4-4da2af6bd7dc/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-04 at $5,300
-- **PSA 3**: 1 sale, newest 2026-10-04 at $405
-- **PSA 2**: 1 sale, newest 2026-10-07 at $480
-- **PSA 1**: 2 sales, newest 2026-12-13 at $298
+- **PSA 10**: 15 sales, newest 2026-10-04 at $5,300
+- **PSA 9**: 15 sales, newest 2026-08-02 at $1,290
+- **PSA 8**: 15 sales, newest 2026-08-27 at $911
+- **PSA 7**: 8 sales, newest 2026-03-02 at $680
+- **PSA 6**: 16 sales, newest 2026-09-06 at $395
+- **PSA 5**: 4 sales, newest 2026-03-02 at $405
+- **PSA 4**: 6 sales, newest 2026-06-28 at $605
+- **PSA 3**: 5 sales, newest 2026-10-04 at $405
+- **PSA 2**: 2 sales, newest 2026-10-07 at $480
+- **PSA 1**: 4 sales, newest 2026-12-13 at $298
+- **CGC 7**: 2 sales, newest 2024-12-13 at $285
+- **BGS 9.5**: 2 sales, newest 2022-02-27 at $344
+- **BGS 9**: 1 sale, newest 2022-08-07 at $411
+- **CGC 4.5**: 1 sale, newest 2025-05-25 at $98
+- **CGC 6.5**: 2 sales, newest 2026-09-02 at $425
+- **CGC Authentic**: 1 sale, newest 2026-11-08 at $372
+- **PSA Authentic**: 1 sale, newest 2025-07-02 at $1,550
 
 ## 2014 Pokémon XY Promo Japanese Uniqlo Kids Warm Pikachu #097
 `warm-pikachu-japanese-promo-97` · checked 2026-12-21 · https://alt.xyz/itm/03859715-ec5b-4f9a-bc71-790ea0be8edf/sold, https://alt.xyz/itm/807aebad-272e-497f-85ff-2c1c8a903f3f/sold
@@ -92045,11 +92058,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-11-29 at $76
 
 ## 2014 Pokémon XY Promo M Camerupt Ex #XY198a
-`m-camerupt-ex-promo-xy198a` · checked 2026-12-20 · https://alt.xyz/itm/5d7dcba6-aa2a-42f4-8698-2b3d73e56623/sold
+`m-camerupt-ex-promo-xy198a` · checked 2026-12-21 · https://alt.xyz/itm/5d7dcba6-aa2a-42f4-8698-2b3d73e56623/sold, https://alt.xyz/itm/c36bfc00-be02-40e6-b5ea-9bd4b842cba7/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-29 at $2,040
-- **PSA 9**: 8 sales, newest 2026-12-14 at $100
-- **PSA 8**: 5 sales, newest 2026-12-01 at $60
+- **PSA 10**: 16 sales, newest 2026-11-29 at $2,040
+- **PSA 9**: 16 sales, newest 2026-12-14 at $100
+- **PSA 8**: 15 sales, newest 2026-12-05 at $37
+- **PSA 7**: 12 sales, newest 2026-11-11 at $21
+- **PSA 6**: 4 sales, newest 2026-09-02 at $35
+- **PSA 1**: 1 sale, newest 2026-07-23 at $65
+- **CGC 9**: 9 sales, newest 2026-11-16 at $19
+- **CGC 8.5**: 5 sales, newest 2026-12-09 at $48
+- **CGC 8**: 2 sales, newest 2026-11-01 at $16
+- **CGC 7**: 1 sale, newest 2026-09-12 at $12
+- **BGS 9**: 4 sales, newest 2025-10-15 at $51
+- **BGS 8.5**: 1 sale, newest 2025-05-25 at $25
+- **CGC 5.5**: 1 sale, newest 2025-01-10 at $13
+- **CGC 6**: 2 sales, newest 2025-12-21 at $12
+- **CGC 7.5**: 1 sale, newest 2025-05-05 at $10
+- **PSA 8.5**: 1 sale, newest 2026-03-28 at $99
 
 ## 2014 Pokémon XY Promo Mewtwo Ex #XY183
 `mewtwo-ex-promo-xy183` · checked 2026-12-21 · https://alt.xyz/itm/fbebec0c-1cc9-4d5b-aa5d-3f3681a176a4/sold, https://alt.xyz/itm/945152cd-cf2b-4636-a2b7-b224a3b467ba/sold
