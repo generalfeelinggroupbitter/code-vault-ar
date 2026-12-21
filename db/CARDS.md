@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 460901 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 461047 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -97222,22 +97222,41 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-12-07 at $500
 
 ## 2015 Pokémon XY Breakthrough Mewtwo Ex #157
-`mewtwo-ex-breakthrough-157` · checked 2026-12-20 · https://alt.xyz/itm/18710908-532f-4504-9a37-99a17e2b6b6e/sold
+`mewtwo-ex-breakthrough-157` · checked 2026-12-22 · https://alt.xyz/itm/18710908-532f-4504-9a37-99a17e2b6b6e/sold, https://alt.xyz/itm/a94e7678-5073-4b71-9a16-d8b50e71897c/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-13 at $2,900
-- **PSA 9**: 16 sales, newest 2026-12-13 at $438
-- **PSA 8**: 16 sales, newest 2026-12-18 at $183
-- **PSA 7**: 9 sales, newest 2026-11-30 at $100
-- **PSA 6**: 2 sales, newest 2026-12-19 at $80
-- **PSA 4**: 1 sale, newest 2026-12-04 at $55
-- **PSA 1**: 3 sales, newest 2026-11-12 at $105
-- **CGC 10**: 1 sale, newest 2026-12-14 at $660
-- **CGC 9**: 1 sale, newest 2026-10-16 at $347
-- **CGC 8.5**: 2 sales, newest 2026-10-11 at $89
-- **CGC 8**: 1 sale, newest 2026-10-04 at $84
-- **BGS 8.5**: 1 sale, newest 2026-11-14 at $200
-- **BGS 8**: 1 sale, newest 2026-09-25 at $150
+- **PSA 10**: 11 sales, newest 2026-12-13 at $2,900
+- **PSA 9**: 15 sales, newest 2026-12-13 at $438
+- **PSA 8**: 15 sales, newest 2026-12-18 at $183
+- **PSA 7**: 14 sales, newest 2026-11-30 at $100
+- **PSA 6**: 15 sales, newest 2026-12-19 at $80
+- **PSA 5**: 7 sales, newest 2026-08-30 at $33
+- **PSA 4**: 3 sales, newest 2026-12-04 at $55
+- **PSA 3**: 2 sales, newest 2025-11-19 at $35
+- **PSA 1**: 16 sales, newest 2026-11-12 at $105
+- **CGC 10**: 3 sales, newest 2026-12-14 at $660
+- **CGC 9.5**: 2 sales, newest 2026-05-01 at $200
+- **CGC 9**: 12 sales, newest 2026-10-16 at $347
+- **CGC 8.5**: 13 sales, newest 2026-10-11 at $89
+- **CGC 8**: 3 sales, newest 2026-10-04 at $84
+- **CGC 7**: 4 sales, newest 2026-04-21 at $50
+- **BGS 9.5**: 1 sale, newest 2023-07-21 at $41
+- **BGS 9**: 2 sales, newest 2023-06-05 at $55
+- **BGS 8.5**: 4 sales, newest 2026-11-14 at $200
+- **BGS 8**: 2 sales, newest 2026-09-25 at $150
 - **BGS 7.5**: 1 sale, newest 2026-10-15 at $88
+- **CGC 3.5**: 2 sales, newest 2026-11-11 at $16
+- **CGC 5.5**: 1 sale, newest 2024-10-26 at $7
+- **CGC 6**: 1 sale, newest 2024-10-06 at $15
+- **CGC 6.5**: 1 sale, newest 2025-11-23 at $22
+- **CGC 7.5**: 3 sales, newest 2026-06-07 at $51
+- **CGC Authentic**: 1 sale, newest 2026-06-21 at $48
+- **CGC Pristine 10**: 1 sale, newest 2026-05-31 at $2,010
+- **PSA 8.5**: 4 sales, newest 2026-08-18 at $300
+- **PSA Authentic**: 1 sale, newest 2025-08-01 at $225
+- **SGC 7**: 2 sales, newest 2024-11-06 at $27
+- **SGC 8.5**: 2 sales, newest 2025-09-18 at $60
+- **SGC 9.5**: 1 sale, newest 2025-04-10 at $67
+- **TAG 10**: 1 sale, newest 2026-12-17 at $2,828
 
 ## 2015 Pokémon XY Breakthrough Mewtwo Ex #61
 `mewtwo-ex-breakthrough-61` · checked 2026-12-20 · https://alt.xyz/itm/1e9fcf57-ff5d-4a13-ad1c-d2b0c3647b44/sold
@@ -97976,10 +97995,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 3 sales, newest 2026-11-07 at $65
 
 ## 2015 Pokémon XY Pretend Magikarp and Pretend Gyarados Special Box Promo Japanese Pretend Magikarp Pikachu #150XYP
-`pretend-magikarp-pikachu-japanese-gyarados-special-box-promo-150` · checked 2026-12-20 · https://alt.xyz/itm/2b8c8add-6c28-48c3-b176-22eeaa5d376a/sold
+`pretend-magikarp-pikachu-japanese-gyarados-special-box-promo-150` · checked 2026-12-22 · https://alt.xyz/itm/2b8c8add-6c28-48c3-b176-22eeaa5d376a/sold, https://alt.xyz/itm/dd24e416-188d-4a16-a0a3-380848eda6b5/sold
 
-- **BGS 10**: 2 sales, newest 2026-11-15 at $10,500
-- **BGS 9.5**: 1 sale, newest 2026-11-15 at $7,800
+- **CGC 10**: 8 sales, newest 2025-10-26 at $3,720
+- **CGC 9**: 1 sale, newest 2025-05-18 at $2,500
+- **BGS 10**: 13 sales, newest 2026-11-15 at $10,500
+- **BGS 9.5**: 8 sales, newest 2026-11-15 at $7,800
+- **BGS 9**: 1 sale, newest 2023-11-27 at $1,201
+- **BGS Black Label 10**: 2 sales, newest 2026-08-09 at $158,600
+- **CGC 5.5**: 1 sale, newest 2026-04-28 at $3,850
+- **CGC 6**: 1 sale, newest 2025-12-18 at $2,903
+- **CGC 7.5**: 1 sale, newest 2026-03-08 at $3,800
+- **CGC Pristine 10**: 16 sales, newest 2026-12-16 at $8,400
+- **SGC 9.5**: 2 sales, newest 2026-09-06 at $5,122
 
 ## 2015 Pokémon XY Primal Clash Aggron Ex #153
 `aggron-ex-primal-clash-153` · checked 2026-12-22 · https://alt.xyz/itm/d03ab932-51a3-44d9-9651-a5f96eddd41c/sold, https://alt.xyz/itm/a3bbdb80-7f12-4833-b0fe-cb577776d347/sold
