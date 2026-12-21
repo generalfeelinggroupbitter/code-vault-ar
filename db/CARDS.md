@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 438748 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 438839 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -85193,9 +85193,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 2 sales, newest 2026-11-01 at $56
 
 ## 2013 Pokémon Black and White Legendary Treasures Holo Zoroark #90
-`zoroark-legendary-treasures-holo-90` · checked 2026-12-20 · https://alt.xyz/itm/708b00ea-bcf8-4207-99e8-66fc3cee1ab7/sold
+`zoroark-legendary-treasures-holo-90` · checked 2026-12-21 · https://alt.xyz/itm/708b00ea-bcf8-4207-99e8-66fc3cee1ab7/sold, https://alt.xyz/itm/24a31c5e-af9b-427d-87db-5dacaee413be/sold
 
-- **PSA 9**: 2 sales, newest 2026-10-09 at $385
+- **PSA 10**: 2 sales, newest 2025-09-27 at $700
+- **PSA 9**: 7 sales, newest 2026-10-09 at $385
+- **PSA 8**: 5 sales, newest 2026-07-12 at $50
+- **PSA 6**: 1 sale, newest 2024-05-12 at $11
+- **PSA 5**: 2 sales, newest 2026-11-01 at $4
+- **CGC 10**: 2 sales, newest 2025-12-31 at $65
+- **BGS 8.5**: 1 sale, newest 2024-10-13 at $16
+- **CGC 7.5**: 2 sales, newest 2025-06-01 at $7
 
 ## 2013 Pokémon Black and White Legendary Treasures Lugia Ex #102
 `lugia-ex-102` · checked 2026-12-21 · https://alt.xyz/itm/d8be609a-4a9b-4bf1-9b95-a0ad2da18fb3/sold, https://alt.xyz/itm/d03b03eb-4529-4294-8b4d-233f2b7f24c7/sold
@@ -88090,10 +88097,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-11-01 at $73
 
 ## 2013 Pokémon Japanese Meiji Promo Pikachu
-`pikachu-japanese-meiji-promo` · checked 2026-12-20 · https://alt.xyz/itm/5edeec47-523f-4f99-b5ce-547929bbb624/sold
+`pikachu-japanese-meiji-promo` · checked 2026-12-21 · https://alt.xyz/itm/5edeec47-523f-4f99-b5ce-547929bbb624/sold, https://alt.xyz/itm/8dd6de01-5f71-4ce5-ad37-2b5fab0a9ae0/sold
 
-- **PSA 9**: 1 sale, newest 2026-09-25 at $390
-- **PSA 5**: 1 sale, newest 2026-11-05 at $150
+- **PSA 10**: 7 sales, newest 2026-11-04 at $15,655
+- **PSA 9**: 16 sales, newest 2026-11-04 at $1,800
+- **PSA 8**: 14 sales, newest 2026-12-13 at $325
+- **PSA 7**: 16 sales, newest 2026-12-19 at $350
+- **PSA 6**: 9 sales, newest 2026-02-07 at $40
+- **PSA 5**: 3 sales, newest 2025-01-23 at $20
+- **PSA 4**: 2 sales, newest 2023-01-29 at $23
+- **CGC 9**: 1 sale, newest 2025-01-08 at $92
+- **CGC 8.5**: 1 sale, newest 2026-05-03 at $135
+- **CGC 8**: 2 sales, newest 2026-10-21 at $250
+- **BGS 9**: 1 sale, newest 2023-09-03 at $82
+- **BGS 8.5**: 1 sale, newest 2024-04-07 at $44
 
 ## 2013 Pokémon Japanese Shiny Collection 1st Edition Growlithe #4
 `growlithe-japanese-shiny-collection-1st-edition-4` · checked 2026-12-21 · https://alt.xyz/itm/418cd10f-503b-495a-97ce-20547c2ad63b/sold, https://alt.xyz/itm/646179e7-7b2b-4c2a-858b-9ec54a98c132/sold
