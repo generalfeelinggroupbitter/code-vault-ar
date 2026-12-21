@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 440986 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 441067 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -88028,9 +88028,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9.5**: 2 sales, newest 2026-12-09 at $150
 
 ## 2013 Pokémon Hanafuda (2013) Japanese November Abra/Drowzee/Gastly
-`abra-drowzee-gastly-japanese-hanafuda-2013` · checked 2026-12-20 · https://alt.xyz/itm/5d470059-bd2c-4280-9113-9c4e2688f684/sold
+`abra-drowzee-gastly-japanese-hanafuda-2013` · checked 2026-12-21 · https://alt.xyz/itm/5d470059-bd2c-4280-9113-9c4e2688f684/sold, https://alt.xyz/itm/344e1be9-0aff-480f-a5b3-c1db19c688c3/sold
 
-- **PSA 10**: 11 sales, newest 2026-11-29 at $186
+- **PSA 10**: 16 sales, newest 2026-11-29 at $186
+- **PSA 9**: 16 sales, newest 2026-11-11 at $39
+- **PSA 8**: 4 sales, newest 2026-06-29 at $50
+- **PSA 7**: 3 sales, newest 2026-08-04 at $30
+- **CGC 10**: 2 sales, newest 2026-04-29 at $70
+- **CGC 9.5**: 2 sales, newest 2026-04-05 at $50
+- **CGC 9**: 2 sales, newest 2026-03-17 at $41
+- **CGC 8.5**: 2 sales, newest 2026-05-06 at $33
+- **CGC Pristine 10**: 15 sales, newest 2026-09-27 at $100
 
 ## 2013 Pokémon Hanafuda (2013) Japanese October Dodrio/Gengar/Seadra
 `dodrio-gengar-seadra-japanese-hanafuda-2013` · checked 2026-12-21 · https://alt.xyz/itm/702c7cb8-bf00-4bb5-88c0-cad94431d543/sold, https://alt.xyz/itm/c1f85244-dcf3-4b10-abb3-a67a61a6df57/sold
@@ -88907,10 +88915,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 10**: 2 sales, newest 2026-09-24 at $2,112
 
 ## 2013 Pokémon XY Japanese Promos Xerneas #051XYP
-`xerneas-japanese-promo-51` · checked 2026-12-20 · https://alt.xyz/itm/23d17dcc-3e80-4aa7-967b-1da94af98fa5/sold
+`xerneas-japanese-promo-51` · checked 2026-12-21 · https://alt.xyz/itm/23d17dcc-3e80-4aa7-967b-1da94af98fa5/sold, https://alt.xyz/itm/2f7250a5-ff30-4394-b9ce-f3f4d5358a22/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-12 at $190
-- **PSA 9**: 1 sale, newest 2026-10-01 at $59
+- **PSA 10**: 16 sales, newest 2026-10-12 at $190
+- **PSA 9**: 7 sales, newest 2026-12-08 at $37
+- **PSA 8**: 1 sale, newest 2026-06-11 at $30
+- **PSA 7**: 1 sale, newest 2026-02-15 at $19
+- **PSA 6**: 5 sales, newest 2026-04-26 at $30
+- **PSA 5**: 1 sale, newest 2022-04-27 at $13
+- **BGS 9.5**: 2 sales, newest 2023-08-13 at $11
+- **Factory Sealed**: 1 sale, newest 2026-11-30 at $44
 
 ## 2013 Pokémon XY Japanese Promos Yveltal #052XYP
 `yveltal-japanese-promo-52` · checked 2026-12-21 · https://alt.xyz/itm/019cd424-34cc-4a20-8c7b-071aa470d896/sold, https://alt.xyz/itm/4075eaa2-abe2-42c3-b9e3-606933c32f9b/sold
