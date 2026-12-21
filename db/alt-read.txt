@@ -11262,3 +11262,5 @@ no-2-trainer-promo-holo | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 
 darkrai-star-team-plasma-box-promo-bw73 | ONEREAD-DONE | 2026-12-21 | replaced 147 sales (last 12 months + Alt's span per grade) with 216 from Alt; pop 36 grades
 deoxys-ex-plasma-freeze-111 | ONEREAD-DONE | 2026-12-21 | replaced 82 sales (last 12 months + Alt's span per grade) with 161 from Alt; pop 34 grades
 jirachi-ex-plasma-blast-98 | ONEREAD-DONE | 2026-12-21 | replaced 39 sales (last 12 months + Alt's span per grade) with 93 from Alt; pop 27 grades
+palkia-ex-plasma-blast-100 | ONEREAD-DONE | 2026-12-21 | replaced 55 sales (last 12 months + Alt's span per grade) with 134 from Alt; pop 34 grades
+espeon-sylveon-collection-star-promo-holo-bw92 | ONEREAD-DONE | 2026-12-21 | replaced 10 sales (last 12 months + Alt's span per grade) with 129 from Alt; pop 32 grades

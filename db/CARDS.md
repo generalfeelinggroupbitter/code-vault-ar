@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 427995 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 428193 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -85308,23 +85308,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 2 sales, newest 2026-09-27 at $126
 
 ## 2013 Pokémon Black and White Plasma Blast Palkia Ex #100
-`palkia-ex-plasma-blast-100` · checked 2026-12-20 · https://alt.xyz/itm/d1cbdaef-5090-434f-b7d4-eaf9f95682e9/sold
+`palkia-ex-plasma-blast-100` · checked 2026-12-21 · https://alt.xyz/itm/d1cbdaef-5090-434f-b7d4-eaf9f95682e9/sold, https://alt.xyz/itm/5789c8bb-782c-4824-bc5d-0705a02dc2a2/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-18 at $84,000
-- **PSA 9**: 8 sales, newest 2026-12-14 at $6,770
+- **PSA 10**: 15 sales, newest 2026-10-22 at $45,600
+- **PSA 9**: 14 sales, newest 2026-12-14 at $6,770
 - **PSA 8**: 16 sales, newest 2026-11-29 at $885
-- **PSA 7**: 9 sales, newest 2026-12-12 at $562
-- **PSA 6**: 5 sales, newest 2026-12-12 at $431
-- **PSA 5**: 3 sales, newest 2026-11-01 at $340
-- **PSA 4**: 1 sale, newest 2026-10-10 at $255
+- **PSA 7**: 14 sales, newest 2026-12-12 at $562
+- **PSA 6**: 16 sales, newest 2026-12-12 at $431
+- **PSA 5**: 11 sales, newest 2026-11-01 at $340
+- **PSA 4**: 5 sales, newest 2026-10-10 at $255
 - **PSA 3**: 1 sale, newest 2026-12-13 at $118
-- **PSA 1**: 2 sales, newest 2026-11-06 at $201
-- **CGC 9**: 2 sales, newest 2026-11-22 at $750
-- **CGC 8.5**: 2 sales, newest 2026-11-16 at $722
-- **BGS 8.5**: 1 sale, newest 2026-12-13 at $840
+- **PSA 2**: 1 sale, newest 2025-02-05 at $36
+- **PSA 1**: 10 sales, newest 2026-11-06 at $201
+- **CGC 9**: 4 sales, newest 2026-11-22 at $750
+- **CGC 8.5**: 4 sales, newest 2026-11-16 at $722
+- **BGS 9**: 1 sale, newest 2026-05-24 at $650
+- **BGS 8.5**: 4 sales, newest 2026-03-28 at $412
+- **BGS 8**: 2 sales, newest 2026-09-03 at $348
 - **BGS 3**: 1 sale, newest 2026-12-02 at $114
-- **CGC 7.5**: 1 sale, newest 2026-10-29 at $440
-- **SGC 9**: 1 sale, newest 2026-10-03 at $1,000
+- **CGC 4.5**: 1 sale, newest 2026-05-15 at $117
+- **CGC 5**: 1 sale, newest 2026-02-01 at $115
+- **CGC 6**: 2 sales, newest 2026-01-08 at $128
+- **CGC 6.5**: 1 sale, newest 2025-02-15 at $60
+- **CGC 7.5**: 6 sales, newest 2026-10-29 at $440
+- **PSA 8.5**: 1 sale, newest 2026-03-04 at $456
+- **SGC 5**: 1 sale, newest 2026-06-09 at $118
+- **SGC 9**: 2 sales, newest 2026-10-03 at $1,000
 
 ## 2013 Pokémon Black and White Plasma Blast Promos Blastoise #16c101
 `blastoise-plasma-blast-promo-16c101` · checked 2026-12-20 · https://alt.xyz/itm/6789391c-2ba3-4d37-893a-8afc54670585/sold
@@ -86121,13 +86130,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 3 sales, newest 2026-12-14 at $120
 
 ## 2013 Pokémon Black and White Sylveon Collection Black Star Promo Holo Espeon #BW92
-`espeon-sylveon-collection-star-promo-holo-bw92` · checked 2026-12-20 · https://alt.xyz/itm/d367ef7e-e445-4c6d-9b99-193db7683594/sold
+`espeon-sylveon-collection-star-promo-holo-bw92` · checked 2026-12-21 · https://alt.xyz/itm/d367ef7e-e445-4c6d-9b99-193db7683594/sold, https://alt.xyz/itm/471f6cd3-fcbf-4445-9aaa-f1add20cc36e/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-03 at $47,207
-- **PSA 9**: 5 sales, newest 2026-11-22 at $1,500
-- **PSA 7**: 1 sale, newest 2026-11-06 at $188
-- **BGS 9**: 1 sale, newest 2026-11-22 at $750
-- **CGC 7.5**: 1 sale, newest 2026-12-13 at $74
+- **PSA 10**: 4 sales, newest 2026-12-03 at $47,207
+- **PSA 9**: 16 sales, newest 2026-11-22 at $1,950
+- **PSA 8**: 15 sales, newest 2026-12-13 at $179
+- **PSA 7**: 14 sales, newest 2026-12-01 at $180
+- **PSA 6**: 13 sales, newest 2026-11-24 at $111
+- **PSA 5**: 8 sales, newest 2026-10-13 at $70
+- **PSA 4**: 1 sale, newest 2021-06-10 at $32
+- **PSA 3**: 1 sale, newest 2025-01-18 at $25
+- **PSA 2**: 2 sales, newest 2026-11-17 at $86
+- **CGC 10**: 1 sale, newest 2026-05-01 at $660
+- **CGC 9**: 9 sales, newest 2026-11-15 at $499
+- **CGC 8.5**: 11 sales, newest 2026-12-04 at $331
+- **CGC 8**: 12 sales, newest 2026-11-25 at $250
+- **BGS 9**: 2 sales, newest 2026-11-22 at $750
+- **BGS 8.5**: 2 sales, newest 2026-10-02 at $200
+- **CGC 5.5**: 2 sales, newest 2025-08-17 at $23
+- **CGC 6**: 2 sales, newest 2026-09-06 at $35
+- **CGC 6.5**: 3 sales, newest 2026-05-15 at $31
+- **CGC 7.5**: 7 sales, newest 2026-12-13 at $74
+- **PSA 8.5**: 2 sales, newest 2026-03-14 at $180
+- **SGC 9**: 1 sale, newest 2022-02-13 at $35
+- **TAG 4**: 1 sale, newest 2026-04-23 at $41
 
 ## 2013 Pokémon Black and White Sylveon Collection Black Star Promo Holo Jolteon #BW91
 `jolteon-sylveon-collection-star-promo-holo-bw91` · checked 2026-12-20 · https://alt.xyz/itm/90509a8b-2658-43b8-8fd0-1fc383a933f4/sold
