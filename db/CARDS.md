@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 462515 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 462603 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -97213,15 +97213,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-10-26 at $104
 
 ## 2015 Pokémon XY Breakthrough Houndoom Ex #153
-`houndoom-ex-breakthrough-153` · checked 2026-12-20 · https://alt.xyz/itm/a0e7fe33-7b41-4210-9eaf-ab2add2178dc/sold
+`houndoom-ex-breakthrough-153` · checked 2026-12-22 · https://alt.xyz/itm/a0e7fe33-7b41-4210-9eaf-ab2add2178dc/sold, https://alt.xyz/itm/cb71715d-075a-42e7-b3c2-099f8231346c/sold
 
-- **PSA 10**: 10 sales, newest 2026-11-18 at $4,050
-- **PSA 9**: 16 sales, newest 2026-12-19 at $202
-- **PSA 8**: 10 sales, newest 2026-10-31 at $121
-- **PSA 7**: 2 sales, newest 2026-12-13 at $57
-- **PSA 6**: 3 sales, newest 2026-11-06 at $60
-- **CGC 9**: 3 sales, newest 2026-10-25 at $82
-- **CGC 8.5**: 1 sale, newest 2026-10-15 at $55
+- **PSA 10**: 16 sales, newest 2026-12-17 at $4,205
+- **PSA 9**: 16 sales, newest 2026-12-20 at $214
+- **PSA 8**: 15 sales, newest 2026-10-31 at $121
+- **PSA 7**: 15 sales, newest 2026-12-13 at $57
+- **PSA 6**: 13 sales, newest 2026-11-06 at $60
+- **PSA 5**: 3 sales, newest 2026-10-13 at $37
+- **PSA 4**: 3 sales, newest 2026-12-02 at $25
+- **PSA 1**: 3 sales, newest 2026-08-04 at $31
+- **CGC 9.5**: 2 sales, newest 2024-05-27 at $30
+- **CGC 9**: 13 sales, newest 2026-10-25 at $82
+- **CGC 8.5**: 10 sales, newest 2026-10-15 at $55
+- **CGC 8**: 1 sale, newest 2026-11-01 at $36
+- **BGS 9.5**: 1 sale, newest 2024-04-21 at $150
+- **BGS 7.5**: 3 sales, newest 2026-11-01 at $35
+- **CGC 4**: 1 sale, newest 2024-04-07 at $7
+- **CGC 7.5**: 2 sales, newest 2026-08-23 at $29
+- **PSA 1.5**: 1 sale, newest 2026-06-03 at $20
+- **PSA 8.5**: 1 sale, newest 2021-12-17 at $40
 
 ## 2015 Pokémon XY Breakthrough Inverted Back Error Marowak Break #79
 `marowak-break-breakthrough-error-79` · checked 2026-12-20 · https://alt.xyz/itm/4ee85253-b249-476c-8429-3fe224e8b95d/sold
@@ -99125,10 +99136,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-11-01 at $223
 
 ## 2015 Pokémon XY Roaring Skies Reverse Holo Dragonair #50
-`dragonair-roaring-skies-reverse-holo-50` · checked 2026-12-20 · https://alt.xyz/itm/53da40ac-3044-44bc-aa5f-9c1a4e0f0fd8/sold
+`dragonair-roaring-skies-reverse-holo-50` · checked 2026-12-22 · https://alt.xyz/itm/53da40ac-3044-44bc-aa5f-9c1a4e0f0fd8/sold, https://alt.xyz/itm/009fb807-e94b-4848-bfc5-9860c1b037a6/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-03 at $7,200
+- **PSA 10**: 5 sales, newest 2026-12-03 at $7,200
+- **PSA 9**: 3 sales, newest 2026-03-22 at $40
+- **PSA 8**: 1 sale, newest 2024-05-12 at $11
+- **PSA 7**: 1 sale, newest 2026-11-29 at $14
 - **CGC 9.5**: 2 sales, newest 2026-12-03 at $125
+- **CGC 9**: 3 sales, newest 2026-09-22 at $27
+- **CGC 8**: 1 sale, newest 2026-11-17 at $12
+- **CGC 7.5**: 1 sale, newest 2026-10-11 at $11
+- **CGC Authentic**: 1 sale, newest 2026-06-21 at $10
 
 ## 2015 Pokémon XY Roaring Skies Reverse Holo Dragonite #51
 `dragonite-roaring-skies-reverse-holo-51` · checked 2026-12-22 · https://alt.xyz/itm/7558a429-e0b2-4499-8847-9296e3af129d/sold, https://alt.xyz/itm/2abc072f-f410-47c8-be7a-a291c5abaca9/sold

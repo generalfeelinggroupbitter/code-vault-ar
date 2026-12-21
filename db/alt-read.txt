@@ -12061,3 +12061,5 @@ gyarados-promo-staff-prerelease-xy60s | ONEREAD-DONE | 2026-12-22 | replaced 17 
 giratina-ex-ancient-origins-93 | ONEREAD-DONE | 2026-12-22 | replaced 79 sales (last 12 months + Alt's span per grade) with 142 from Alt; pop 32 grades
 sceptile-ex-star-hoenn-power-tins-promo-xy53 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 42 from Alt; pop 20 grades
 m-rayquaza-ex-roaring-skies-61 | ONEREAD-DONE | 2026-12-22 | replaced 88 sales (last 12 months + Alt's span per grade) with 225 from Alt; pop 39 grades
+dragonair-roaring-skies-reverse-holo-50 | ONEREAD-DONE | 2026-12-22 | replaced 4 sales (last 12 months + Alt's span per grade) with 18 from Alt; pop 14 grades
+houndoom-ex-breakthrough-153 | ONEREAD-DONE | 2026-12-22 | replaced 45 sales (last 12 months + Alt's span per grade) with 119 from Alt; pop 36 grades
