@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 459577 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 459675 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -96524,15 +96524,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 2 sales, newest 2026-10-30 at $699
 
 ## 2015 Pokémon XY Black Star Promo Black Kyurem #XY80
-`black-kyurem-star-promo-xy80` · checked 2026-12-20 · https://alt.xyz/itm/291a69db-8449-4344-98c7-fb97ebac137b/sold
+`black-kyurem-star-promo-xy80` · checked 2026-12-22 · https://alt.xyz/itm/291a69db-8449-4344-98c7-fb97ebac137b/sold, https://alt.xyz/itm/ef7ac10a-c33e-4423-b57d-d09306ac3689/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-04 at $21,000
-- **PSA 8**: 4 sales, newest 2026-11-20 at $600
+- **PSA 10**: 7 sales, newest 2026-10-04 at $21,000
+- **PSA 9**: 15 sales, newest 2026-09-08 at $800
+- **PSA 8**: 10 sales, newest 2026-11-20 at $600
 - **PSA 7**: 16 sales, newest 2026-12-19 at $73
-- **PSA 6**: 6 sales, newest 2026-12-17 at $269
-- **PSA 5**: 1 sale, newest 2026-10-16 at $61
-- **CGC 9**: 1 sale, newest 2026-11-04 at $193
-- **CGC 8.5**: 3 sales, newest 2026-12-06 at $175
+- **PSA 6**: 15 sales, newest 2026-12-17 at $269
+- **PSA 5**: 3 sales, newest 2026-10-16 at $61
+- **PSA 4**: 3 sales, newest 2026-07-29 at $40
+- **PSA 3**: 4 sales, newest 2026-11-04 at $21
+- **PSA 1**: 3 sales, newest 2026-09-01 at $120
+- **CGC 9**: 4 sales, newest 2026-11-04 at $193
+- **CGC 8.5**: 13 sales, newest 2026-12-06 at $175
+- **CGC 8**: 7 sales, newest 2026-04-12 at $42
+- **BGS 7**: 1 sale, newest 2023-04-23 at $10
+- **CGC 7.5**: 2 sales, newest 2026-08-17 at $75
+- **CGC Authentic**: 1 sale, newest 2026-08-09 at $18
+- **PSA 8.5**: 1 sale, newest 2026-03-30 at $100
 
 ## 2015 Pokémon XY Black Star Promo Hoenn Power Tins Sceptile Ex #XY53
 `sceptile-ex-star-hoenn-power-tins-promo-xy53` · checked 2026-12-20 · https://alt.xyz/itm/e702b049-9c60-429a-8396-5ea85c23ab9b/sold
@@ -97943,11 +97952,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-08 at $1,500
 
 ## 2015 Pokémon XY Primal Clash Holo Blaziken #28
-`blaziken-primal-clash-holo-28` · checked 2026-12-20 · https://alt.xyz/itm/869349df-96ed-4dc6-b288-a8286abcf1a8/sold
+`blaziken-primal-clash-holo-28` · checked 2026-12-22 · https://alt.xyz/itm/869349df-96ed-4dc6-b288-a8286abcf1a8/sold, https://alt.xyz/itm/4a9c0082-399a-4847-8934-cd65b9b2dfaf/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-12 at $20,000
-- **PSA 9**: 2 sales, newest 2026-11-12 at $177
-- **CGC 9**: 1 sale, newest 2026-12-17 at $94
+- **PSA 10**: 2 sales, newest 2026-12-12 at $20,000
+- **PSA 9**: 13 sales, newest 2026-11-12 at $177
+- **PSA 8**: 2 sales, newest 2026-04-08 at $15
+- **PSA 7**: 1 sale, newest 2024-06-02 at $12
+- **PSA 6**: 1 sale, newest 2026-02-26 at $10
+- **PSA 5**: 1 sale, newest 2026-12-12 at $25
+- **PSA 1**: 1 sale, newest 2026-08-26 at $45
+- **CGC 9.5**: 1 sale, newest 2025-09-06 at $20
+- **CGC 9**: 2 sales, newest 2026-12-17 at $94
+- **CGC 8.5**: 2 sales, newest 2026-11-01 at $11
+- **CGC 8**: 1 sale, newest 2025-03-18 at $10
+- **CGC Authentic**: 2 sales, newest 2026-10-01 at $5
 
 ## 2015 Pokémon XY Primal Clash Holo Kingdra #108
 `kingdra-primal-clash-holo-108` · checked 2026-12-20 · https://alt.xyz/itm/e0f7aa7f-2466-4b17-9721-cdb4173396e2/sold

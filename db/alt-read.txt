@@ -12015,3 +12015,5 @@ mega-gallade-ex-roaring-skies-100 | ONEREAD-DONE | 2026-12-22 | replaced 24 sale
 aggron-ex-primal-clash-153 | ONEREAD-DONE | 2026-12-22 | replaced 21 sales (last 12 months + Alt's span per grade) with 102 from Alt; pop 28 grades
 celebi-star-promo-xy93 | ONEREAD-DONE | 2026-12-22 | replaced 10 sales (last 12 months + Alt's span per grade) with 65 from Alt; pop 22 grades
 lugia-ex-ancient-origins-94 | ONEREAD-DONE | 2026-12-22 | replaced 127 sales (last 12 months + Alt's span per grade) with 246 from Alt; pop 44 grades
+black-kyurem-star-promo-xy80 | ONEREAD-DONE | 2026-12-22 | replaced 32 sales (last 12 months + Alt's span per grade) with 105 from Alt; pop 28 grades
+blaziken-primal-clash-holo-28 | ONEREAD-DONE | 2026-12-22 | replaced 4 sales (last 12 months + Alt's span per grade) with 29 from Alt; pop 19 grades
