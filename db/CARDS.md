@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 426860 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 426886 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -78996,9 +78996,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 4**: 1 sale, newest 2026-11-01 at $59
 
 ## 2012 Freeze Bolt - Bw6 (Blue) Japanese Landorus Ex #40
-`landorus-ex-japanese-freeze-bolt-bw6-blue-40` · checked 2026-12-20 · https://alt.xyz/itm/e314fd40-0ad5-4b41-9bd8-4dfdd2374edc/sold
+`landorus-ex-japanese-freeze-bolt-bw6-blue-40` · checked 2026-12-21 · https://alt.xyz/itm/e314fd40-0ad5-4b41-9bd8-4dfdd2374edc/sold, https://alt.xyz/itm/0170d928-e728-44f2-b633-352df1ad1506/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-04 at $140
+- **PSA 10**: 16 sales, newest 2026-11-04 at $150
+- **PSA 9**: 3 sales, newest 2024-06-17 at $28
+- **CGC 9**: 1 sale, newest 2026-09-13 at $11
+- **CGC Pristine 10**: 1 sale, newest 2026-01-15 at $70
 
 ## 2012 Freeze Bolt - Bw6 (Blue) Japanese Landorus Ex #61
 `landorus-ex-japanese-freeze-bolt-bw6-blue-61` · checked 2026-12-21 · https://alt.xyz/itm/f3d5c04a-3b68-4edd-bcdd-7ca4db1522ee/sold, https://alt.xyz/itm/44086d43-2548-4b8d-9f40-d17203639358/sold
@@ -83110,9 +83113,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-25 at $63
 
 ## 2012 Pokémon Japanese Black & White Promo Pokémon Center Keldeo #164
-`keldeo-japanese-promo-164` · checked 2026-12-20 · https://alt.xyz/itm/0cb01b34-94ab-41b5-9855-8531d60813b2/sold
+`keldeo-japanese-promo-164` · checked 2026-12-21 · https://alt.xyz/itm/0cb01b34-94ab-41b5-9855-8531d60813b2/sold, https://alt.xyz/itm/e08d2643-2313-465f-8ebc-d36904ae67ba/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-08 at $150
+- **PSA 10**: 6 sales, newest 2026-09-18 at $500
+- **PSA 9**: 2 sales, newest 2026-10-08 at $150
 - **PSA 8**: 1 sale, newest 2026-11-23 at $120
 
 ## 2012 Pokémon Japanese Black & White Promo Rayquaza EX #145 Holo (Super Rare Card Set Get!)
