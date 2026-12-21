@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 446651 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 446677 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -90646,11 +90646,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-09-26 at $51
 
 ## 2014 Pokémon XY Black Star Promo Worlds 14 Promo Staff Champions Festival #XY27
-`champions-festival-star-promo-staff-xy27` · checked 2026-12-20 · https://alt.xyz/itm/435d72a6-44d5-4707-b232-027846c8a7cb/sold, https://alt.xyz/itm/c9980dd2-8c3a-4b3b-992a-c917ba40d0f3/sold
+`champions-festival-star-promo-staff-xy27` · checked 2026-12-21 · https://alt.xyz/itm/435d72a6-44d5-4707-b232-027846c8a7cb/sold, https://alt.xyz/itm/c9980dd2-8c3a-4b3b-992a-c917ba40d0f3/sold, https://alt.xyz/itm/4763a31f-7434-4a9e-9a46-24fd3edd223a/sold
 
-- **PSA 9**: 2 sales, newest 2026-10-11 at $3,457
-- **CGC 8.5**: 1 sale, newest 2026-12-13 at $1,098
-- **CGC 8**: 2 sales, newest 2026-11-17 at $445
+- **CGC 8.5**: 3 sales, newest 2026-12-13 at $1,098
+- **CGC 8**: 7 sales, newest 2026-11-17 at $445
+- **CGC 7**: 1 sale, newest 2026-04-26 at $350
+- **CGC 7.5**: 1 sale, newest 2024-10-12 at $240
 
 ## 2014 Pokémon XY Black Star Promo Worlds 14-Quarter Finalist Champions Festival #XY27
 `champions-festival-star-promo-xy27` · checked 2026-12-21 · https://alt.xyz/itm/a0cea250-1301-432b-925a-5fbfc6afaddf/sold, https://alt.xyz/itm/e4b45f99-321e-4ce4-8417-0e9477fc7585/sold, https://alt.xyz/itm/7290b775-beaf-47aa-8945-7a77bfa0fab1/sold, https://alt.xyz/itm/6cdb70c7-3a45-4fc3-a043-aa563b88194e/sold
@@ -92244,10 +92245,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2026-10-25 at $53
 
 ## 2014 Pokémon XY Wild Blaze Japanese Charizard Ex #81
-`charizard-ex-japanese-wild-blaze-81` · checked 2026-12-20 · https://alt.xyz/itm/c8829a20-5b4e-469e-9b91-7f00b9b6a7af/sold
+`charizard-ex-japanese-wild-blaze-81` · checked 2026-12-21 · https://alt.xyz/itm/c8829a20-5b4e-469e-9b91-7f00b9b6a7af/sold, https://alt.xyz/itm/d5af026a-755f-434b-b6b1-e94a20a807ad/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-08 at $9,000
-- **PSA 9**: 1 sale, newest 2026-10-12 at $1,800
+- **PSA 10**: 11 sales, newest 2026-10-08 at $9,000
+- **PSA 9**: 7 sales, newest 2026-10-12 at $1,800
+- **BGS 9.5**: 2 sales, newest 2023-07-03 at $544
+- **BGS 8.5**: 1 sale, newest 2024-06-23 at $193
 
 ## 2014 Pokémon XY Wild Blaze Japanese Holo 1st Edition Charizard Ex #11
 `charizard-ex-japanese-wild-blaze-1st-edition-holo-11` · checked 2026-12-20 · https://alt.xyz/itm/0dbad4f4-98e6-46f8-9b86-d850c3e605de/sold

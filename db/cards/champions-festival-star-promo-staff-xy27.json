@@ -34,16 +34,58 @@
    "v": "Alt-reported Heritage (auction)"
   },
   {
-   "d": "2026-10-11",
-   "g": "PSA 9",
-   "usd": 3457,
+   "d": "2026-04-26",
+   "g": "CGC 7",
+   "usd": 350,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-03-29",
+   "g": "CGC 8",
+   "usd": 396,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-01-31",
+   "g": "CGC 8.5",
+   "usd": 320,
    "v": "Alt-reported eBay (best offer)"
   },
   {
-   "d": "2026-10-11",
-   "g": "PSA 9",
-   "usd": 8500,
-   "v": "Alt-reported eBay (best offer)"
+   "d": "2024-12-09",
+   "g": "CGC 8",
+   "usd": 167,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2024-10-12",
+   "g": "CGC 7.5",
+   "usd": 240,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2024-09-08",
+   "g": "CGC 8",
+   "usd": 192,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2024-08-08",
+   "g": "CGC 8.5",
+   "usd": 144,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2024-04-24",
+   "g": "CGC 8",
+   "usd": 145,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2024-01-14",
+   "g": "CGC 8",
+   "usd": 255,
+   "v": "Alt-reported eBay (auction)"
   }
  ],
  "searched": [
@@ -51,8 +93,27 @@
  ],
  "sources": [
   "https://alt.xyz/itm/435d72a6-44d5-4707-b232-027846c8a7cb/sold",
-  "https://alt.xyz/itm/c9980dd2-8c3a-4b3b-992a-c917ba40d0f3/sold"
+  "https://alt.xyz/itm/c9980dd2-8c3a-4b3b-992a-c917ba40d0f3/sold",
+  "https://alt.xyz/itm/4763a31f-7434-4a9e-9a46-24fd3edd223a/sold"
  ],
  "note": "Era sweep 2014 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
- "asOf": "2026-12-20"
+ "asOf": "2026-12-21",
+ "pop": [
+  [
+   "CGC 8.5",
+   7
+  ],
+  [
+   "CGC 8",
+   16
+  ],
+  [
+   "CGC 7.5",
+   8
+  ],
+  [
+   "CGC 7",
+   2
+  ]
+ ]
 }
