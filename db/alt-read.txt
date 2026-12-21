@@ -11682,3 +11682,5 @@ weezing-star-evolutions-promo-holo-xy163 | ONEREAD-DONE | 2026-12-21 | replaced 
 warm-pikachu-japanese-promo-95 | ONEREAD-DONE | 2026-12-21 | replaced 13 sales (last 12 months + Alt's span per grade) with 97 from Alt; pop 30 grades
 pikachu-japanese-battle-festa-promo-90 | ONEREAD-DONE | 2026-12-21 | replaced 39 sales (last 12 months + Alt's span per grade) with 123 from Alt; pop 35 grades
 gengar-ex-japanese-phantom-gate-1st-edition-90 | ONEREAD-DONE | 2026-12-21 | replaced 39 sales (last 12 months + Alt's span per grade) with 79 from Alt; pop 33 grades
+toxicroak-ex-flashfire-102 | ONEREAD-DONE | 2026-12-21 | replaced 12 sales (last 12 months + Alt's span per grade) with 88 from Alt; pop 26 grades
+mega-lucario-ex-furious-fist-113 | ONEREAD-DONE | 2026-12-21 | replaced 34 sales (last 12 months + Alt's span per grade) with 92 from Alt; pop 16 grades
