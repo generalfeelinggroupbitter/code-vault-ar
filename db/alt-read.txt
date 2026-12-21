@@ -11298,3 +11298,5 @@ charizard-legendary-treasures-holo-19 | ONEREAD-DONE | 2026-12-21 | replaced 86 
 emolga-legendary-treasures-radiant-collection-rc23 | ONEREAD-DONE | 2026-12-21 | replaced 49 sales (last 12 months + Alt's span per grade) with 2 from Alt
 squirtle-plasma-blast-14 | ONEREAD-DONE | 2026-12-21 | replaced 8 sales (last 12 months + Alt's span per grade) with 65 from Alt; pop 22 grades
 deoxys-ex-53 | ONEREAD-DONE | 2026-12-21 | replaced 8 sales (last 12 months + Alt's span per grade) with 57 from Alt; pop 20 grades
+shaymin-ex-legendary-treasures-radiant-collection-rc21 | ONEREAD-DONE | 2026-12-21 | replaced 66 sales (last 12 months + Alt's span per grade) with 208 from Alt; pop 37 grades
+zekrom-plasma-freeze-promo-39116 | ONEREAD-DONE | 2026-12-21 | replaced 5 sales (last 12 months + Alt's span per grade) with 18 from Alt; pop 20 grades

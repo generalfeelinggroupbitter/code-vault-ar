@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 430675 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 430830 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -85109,21 +85109,36 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 2 sales, newest 2026-11-04 at $85
 
 ## 2013 Pokémon Black and White Legendary Treasures Radiant Collection Shaymin Ex #RC21
-`shaymin-ex-legendary-treasures-radiant-collection-rc21` · checked 2026-12-20 · https://alt.xyz/itm/d6380f73-9ebb-4b58-b308-6a91f32c8523/sold
+`shaymin-ex-legendary-treasures-radiant-collection-rc21` · checked 2026-12-21 · https://alt.xyz/itm/d6380f73-9ebb-4b58-b308-6a91f32c8523/sold, https://alt.xyz/itm/2134ec5d-bc82-4919-8f63-416142e11720/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-19 at $7,214
+- **PSA 10**: 16 sales, newest 2026-11-19 at $7,214
 - **PSA 9**: 16 sales, newest 2026-12-07 at $350
 - **PSA 8**: 16 sales, newest 2026-12-19 at $100
-- **PSA 7**: 11 sales, newest 2026-12-18 at $60
-- **PSA 6**: 1 sale, newest 2026-11-01 at $65
-- **PSA 5**: 2 sales, newest 2026-10-10 at $50
-- **PSA 1**: 5 sales, newest 2026-12-02 at $80
-- **CGC 10**: 2 sales, newest 2026-11-04 at $1,000
-- **CGC 9.5**: 1 sale, newest 2026-11-09 at $620
-- **CGC 9**: 4 sales, newest 2026-11-18 at $86
-- **CGC 8**: 2 sales, newest 2026-11-18 at $85
-- **BGS 9**: 1 sale, newest 2026-11-22 at $384
+- **PSA 7**: 15 sales, newest 2026-12-05 at $136
+- **PSA 6**: 16 sales, newest 2026-12-12 at $35
+- **PSA 5**: 14 sales, newest 2026-10-10 at $50
+- **PSA 4**: 4 sales, newest 2026-10-12 at $46
+- **PSA 3**: 1 sale, newest 2026-04-11 at $30
+- **PSA 2**: 4 sales, newest 2026-06-21 at $24
+- **PSA 1**: 12 sales, newest 2026-12-02 at $80
+- **CGC 10**: 6 sales, newest 2026-11-04 at $1,000
+- **CGC 9.5**: 2 sales, newest 2026-11-09 at $620
+- **CGC 9**: 16 sales, newest 2026-11-18 at $86
+- **CGC 8.5**: 15 sales, newest 2026-06-06 at $40
+- **CGC 8**: 15 sales, newest 2026-11-18 at $85
+- **CGC 7**: 1 sale, newest 2025-07-13 at $28
+- **BGS 9**: 5 sales, newest 2026-11-22 at $384
 - **BGS 8.5**: 1 sale, newest 2026-10-22 at $285
+- **BGS 8**: 2 sales, newest 2025-12-11 at $88
+- **CGC 5**: 2 sales, newest 2026-08-16 at $24
+- **CGC 5.5**: 2 sales, newest 2026-10-04 at $35
+- **CGC 6**: 1 sale, newest 2026-03-08 at $17
+- **CGC 6.5**: 7 sales, newest 2026-11-11 at $31
+- **CGC 7.5**: 6 sales, newest 2026-11-08 at $40
+- **CGC Authentic**: 6 sales, newest 2026-08-30 at $31
+- **PSA 8.5**: 5 sales, newest 2026-07-06 at $80
+- **SGC 7**: 1 sale, newest 2026-01-17 at $35
+- **SGC 8.5**: 1 sale, newest 2026-10-25 at $43
 
 ## 2013 Pokémon Black and White Legendary Treasures Radiant Collection Snivy #RC1
 `snivy-legendary-treasures-rc1` · checked 2026-12-20 · https://alt.xyz/itm/fadb9706-935e-40a9-93d0-9594254a4d80/sold
@@ -85840,12 +85855,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 6**: 1 sale, newest 2025-07-14 at $9
 
 ## 2013 Pokémon Black and White Plasma Freeze Promos Zekrom #39116
-`zekrom-plasma-freeze-promo-39116` · checked 2026-12-20 · https://alt.xyz/itm/52ba4344-0e6f-481b-b074-50241801a06a/sold
+`zekrom-plasma-freeze-promo-39116` · checked 2026-12-21 · https://alt.xyz/itm/52ba4344-0e6f-481b-b074-50241801a06a/sold, https://alt.xyz/itm/b38d356d-99bb-45dd-8f29-1c21c4e3d0bc/sold
 
 - **PSA 10**: 1 sale, newest 2026-09-26 at $15,000
-- **PSA 9**: 1 sale, newest 2026-10-04 at $840
-- **PSA 6**: 2 sales, newest 2026-10-21 at $346
+- **PSA 9**: 2 sales, newest 2026-10-04 at $840
+- **PSA 8**: 1 sale, newest 2024-08-16 at $20
+- **PSA 7**: 1 sale, newest 2026-06-17 at $34
+- **PSA 6**: 3 sales, newest 2026-10-21 at $346
+- **PSA 3**: 1 sale, newest 2026-10-15 at $25
+- **CGC 9**: 1 sale, newest 2026-08-28 at $130
 - **BGS 8.5**: 1 sale, newest 2026-11-29 at $228
+- **CGC 5.5**: 3 sales, newest 2026-10-26 at $17
+- **CGC 7.5**: 2 sales, newest 2026-09-12 at $25
+- **CGC Authentic**: 1 sale, newest 2026-05-03 at $95
+- **PSA Authentic**: 1 sale, newest 2025-02-19 at $120
 
 ## 2013 Pokémon Black and White Plasma Freeze Reverse Foil Umbreon #64
 `umbreon-plasma-freeze-reverse-holo-64` · checked 2026-12-21 · https://alt.xyz/itm/de12c8b7-04f4-4149-9363-cc34426bdc89/sold, https://alt.xyz/itm/cac8b027-7ea0-45da-84cd-393cb46ebfee/sold
