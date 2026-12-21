@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 429190 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 429333 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -85586,20 +85586,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-09-30 at $143
 
 ## 2013 Pokémon Black and White Plasma Freeze Holo Latios Ex #113
-`latios-ex-plasma-freeze-holo-113` · checked 2026-12-20 · https://alt.xyz/itm/e5d96c76-5856-4aa7-af55-263f2860e436/sold
+`latios-ex-plasma-freeze-holo-113` · checked 2026-12-21 · https://alt.xyz/itm/e5d96c76-5856-4aa7-af55-263f2860e436/sold, https://alt.xyz/itm/77a034a9-fb57-47ef-a069-5f1e99a27ae9/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-11 at $30,600
-- **PSA 9**: 3 sales, newest 2026-12-03 at $2,041
-- **PSA 8**: 7 sales, newest 2026-12-13 at $555
-- **PSA 7**: 8 sales, newest 2026-11-20 at $474
-- **PSA 6**: 2 sales, newest 2026-12-08 at $193
-- **PSA 5**: 1 sale, newest 2026-10-06 at $240
-- **PSA 4**: 2 sales, newest 2026-11-30 at $140
-- **PSA 1**: 3 sales, newest 2026-12-13 at $170
-- **CGC 8.5**: 2 sales, newest 2026-11-16 at $410
-- **CGC 8**: 2 sales, newest 2026-10-25 at $310
-- **BGS 9**: 1 sale, newest 2026-11-22 at $1,108
-- **CGC 6.5**: 1 sale, newest 2026-11-06 at $183
+- **PSA 10**: 16 sales, newest 2026-10-11 at $30,600
+- **PSA 9**: 15 sales, newest 2026-12-03 at $2,041
+- **PSA 8**: 12 sales, newest 2026-12-13 at $555
+- **PSA 7**: 15 sales, newest 2026-11-20 at $474
+- **PSA 6**: 13 sales, newest 2026-12-08 at $193
+- **PSA 5**: 5 sales, newest 2026-10-06 at $240
+- **PSA 4**: 4 sales, newest 2026-11-30 at $140
+- **PSA 3**: 1 sale, newest 2025-11-06 at $40
+- **PSA 1**: 12 sales, newest 2026-12-13 at $170
+- **CGC 10**: 1 sale, newest 2026-04-08 at $3,000
+- **CGC 9**: 1 sale, newest 2026-09-17 at $900
+- **CGC 8.5**: 7 sales, newest 2026-11-16 at $410
+- **CGC 8**: 4 sales, newest 2026-10-25 at $310
+- **BGS 9**: 4 sales, newest 2026-11-22 at $1,108
+- **BGS 8.5**: 1 sale, newest 2024-10-27 at $135
+- **BGS 8**: 1 sale, newest 2026-01-23 at $400
+- **CGC 6**: 1 sale, newest 2025-08-05 at $129
+- **CGC 6.5**: 3 sales, newest 2026-11-06 at $183
+- **PSA 3.5**: 1 sale, newest 2025-03-26 at $45
+- **SGC 8.5**: 1 sale, newest 2023-06-07 at $34
 
 ## 2013 Pokémon Black and White Plasma Freeze Holo Metagross #52
 `metagross-plasma-freeze-holo-52` · checked 2026-12-20 · https://alt.xyz/itm/2c4aa2b8-3a86-4cc0-bc52-87510011da01/sold
@@ -85707,18 +85715,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8.5**: 1 sale, newest 2026-11-29 at $228
 
 ## 2013 Pokémon Black and White Plasma Freeze Reverse Foil Umbreon #64
-`umbreon-plasma-freeze-reverse-holo-64` · checked 2026-12-20 · https://alt.xyz/itm/de12c8b7-04f4-4149-9363-cc34426bdc89/sold
+`umbreon-plasma-freeze-reverse-holo-64` · checked 2026-12-21 · https://alt.xyz/itm/de12c8b7-04f4-4149-9363-cc34426bdc89/sold, https://alt.xyz/itm/cac8b027-7ea0-45da-84cd-393cb46ebfee/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-25 at $30,600
-- **PSA 9**: 2 sales, newest 2026-11-22 at $1,350
-- **PSA 8**: 14 sales, newest 2026-11-22 at $590
-- **PSA 7**: 7 sales, newest 2026-12-19 at $285
-- **PSA 6**: 1 sale, newest 2026-10-14 at $300
+- **PSA 10**: 4 sales, newest 2026-10-25 at $30,600
+- **PSA 9**: 16 sales, newest 2026-11-22 at $1,350
+- **PSA 8**: 15 sales, newest 2026-11-22 at $590
+- **PSA 7**: 16 sales, newest 2026-12-19 at $250
+- **PSA 6**: 10 sales, newest 2026-10-14 at $300
 - **PSA 5**: 1 sale, newest 2026-10-05 at $92
 - **PSA 4**: 2 sales, newest 2026-12-16 at $175
-- **PSA 1**: 1 sale, newest 2026-10-04 at $305
-- **CGC 8.5**: 1 sale, newest 2026-12-03 at $265
+- **PSA 1**: 3 sales, newest 2026-10-04 at $305
+- **CGC 9.5**: 3 sales, newest 2026-03-30 at $400
+- **CGC 9**: 8 sales, newest 2026-06-27 at $235
+- **CGC 8.5**: 5 sales, newest 2026-12-03 at $265
+- **CGC 8**: 3 sales, newest 2026-09-20 at $94
 - **CGC 6**: 1 sale, newest 2026-11-29 at $91
+- **CGC 7.5**: 3 sales, newest 2026-05-28 at $150
 
 ## 2013 Pokémon Black and White Plasma Freeze Reverse Holo Absol #67
 `absol-plasma-freeze-reverse-holo-67` · checked 2026-12-20 · https://alt.xyz/itm/1e3cfc81-e501-498a-941e-2de76820155d/sold

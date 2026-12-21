@@ -11276,3 +11276,5 @@ latias-ex-plasma-freeze-holo-112 | ONEREAD-DONE | 2026-12-21 | replaced 48 sales
 dragonite-plasma-freeze-holo-83 | ONEREAD-DONE | 2026-12-21 | replaced 34 sales (last 12 months + Alt's span per grade) with 73 from Alt; pop 28 grades
 garchomp-legendary-treasures-holo-96 | ONEREAD-DONE | 2026-12-21 | replaced 7 sales (last 12 months + Alt's span per grade) with 56 from Alt; pop 22 grades
 zekrom-legendary-treasures-115 | ONEREAD-DONE | 2026-12-21 | replaced 44 sales (last 12 months + Alt's span per grade) with 170 from Alt; pop 36 grades
+latios-ex-plasma-freeze-holo-113 | ONEREAD-DONE | 2026-12-21 | replaced 34 sales (last 12 months + Alt's span per grade) with 118 from Alt; pop 33 grades
+umbreon-plasma-freeze-reverse-holo-64 | ONEREAD-DONE | 2026-12-21 | replaced 31 sales (last 12 months + Alt's span per grade) with 90 from Alt; pop 25 grades

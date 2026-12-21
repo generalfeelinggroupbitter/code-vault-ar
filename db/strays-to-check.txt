@@ -2185,3 +2185,9 @@ latias-ex-plasma-freeze-holo-112 | CGC 8 | $70 | 2024-09-20 | Alt-reported eBay 
 latias-ex-plasma-freeze-holo-112 | PSA 5 | $16 | 2024-08-14 | Alt-reported eBay (auction) | grade median $104 | OPEN
 zekrom-legendary-treasures-115 | PSA 1 | $20 | 2025-08-01 | Alt-reported eBay (best offer) | grade median $138 | OPEN
 zekrom-legendary-treasures-115 | CGC 8 | $45 | 2024-04-03 | Alt-reported eBay (best offer) | grade median $316 | OPEN
+latios-ex-plasma-freeze-holo-113 | PSA 5 | $13 | 2024-08-18 | Alt-reported eBay (auction) | grade median $62 | OPEN
+latios-ex-plasma-freeze-holo-113 | PSA 4 | $30 | 2024-05-15 | Alt-reported eBay (auction) | grade median $150 | OPEN
+latios-ex-plasma-freeze-holo-113 | CGC 8.5 | $60 | 2024-05-13 | Alt-reported eBay (best offer) | grade median $405 | OPEN
+latios-ex-plasma-freeze-holo-113 | PSA 6 | $28 | 2024-04-07 | Alt-reported eBay (auction) | grade median $163 | OPEN
+latios-ex-plasma-freeze-holo-113 | BGS 9 | $77 | 2023-10-02 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $459 | OPEN
+latios-ex-plasma-freeze-holo-113 | PSA 6 | $30 | 2022-07-21 | Alt-reported eBay (best offer) | grade median $163 | OPEN
