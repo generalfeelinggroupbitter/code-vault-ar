@@ -11941,3 +11941,5 @@ m-aggron-ex-japanese-gaia-volcano-1st-edition-46 | ONEREAD-DONE | 2026-12-22 | r
 aggron-ex-japanese-5-gaia-volcano-45 | ONEREAD-DONE | 2026-12-22 | replaced 4 sales (last 12 months + Alt's span per grade) with 19 from Alt; pop 6 grades
 dragonite-ex-furious-fists-box-74 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 5 from Alt; pop 9 grades
 treecko-star-promo-xy36 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 15 from Alt; pop 16 grades
+snorlax-star-promo-xy179 | ONEREAD-DONE | 2026-12-22 | replaced 7 sales (last 12 months + Alt's span per grade) with 76 from Alt; pop 24 grades
+garchomp-ex-star-promo-holo-xy09 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 31 from Alt; pop 27 grades

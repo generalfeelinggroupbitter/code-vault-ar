@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 456063 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 456161 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -91184,10 +91184,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 2 sales, newest 2026-05-06 at $24
 
 ## 2014 Pokémon XY Black Star Promo Holo Garchomp Ex #XY09
-`garchomp-ex-star-promo-holo-xy09` · checked 2026-12-20 · https://alt.xyz/itm/6024bd77-0aa4-4f3c-8044-8f460bdb2ce3/sold
+`garchomp-ex-star-promo-holo-xy09` · checked 2026-12-22 · https://alt.xyz/itm/6024bd77-0aa4-4f3c-8044-8f460bdb2ce3/sold, https://alt.xyz/itm/d9582623-fd31-437b-a9dc-bdbbbbcdf73f/sold
 
-- **PSA 7**: 1 sale, newest 2026-10-25 at $123
+- **PSA 9**: 3 sales, newest 2023-11-01 at $22
+- **PSA 8**: 4 sales, newest 2026-07-27 at $70
+- **PSA 7**: 11 sales, newest 2026-10-25 at $123
+- **PSA 6**: 1 sale, newest 2026-08-06 at $32
+- **PSA 5**: 3 sales, newest 2023-01-01 at $8
+- **PSA 4**: 1 sale, newest 2024-08-25 at $6
+- **PSA 3**: 1 sale, newest 2021-06-28 at $13
+- **PSA 1**: 1 sale, newest 2026-04-29 at $70
 - **CGC 8.5**: 1 sale, newest 2026-09-29 at $65
+- **CGC 4.5**: 1 sale, newest 2026-03-21 at $5
+- **CGC 5.5**: 1 sale, newest 2024-12-15 at $7
+- **CGC 6**: 1 sale, newest 2026-08-02 at $11
+- **CGC Authentic**: 2 sales, newest 2026-04-19 at $6
 
 ## 2014 Pokémon XY Black Star Promo Holo Krookodile Ex #XY25
 `krookodile-ex-star-promo-holo-xy25` · checked 2026-12-22 · https://alt.xyz/itm/ecbe6ed9-475e-4d6d-a590-da34cb281b8d/sold, https://alt.xyz/itm/1c5b36ae-04bd-48a0-ba70-78738b04a5da/sold
@@ -91307,13 +91318,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 2 sales, newest 2021-07-11 at $90
 
 ## 2014 Pokémon XY Black Star Promo Snorlax Gx Box Snorlax #XY179
-`snorlax-star-promo-xy179` · checked 2026-12-20 · https://alt.xyz/itm/833291d8-dd85-4c5f-9901-a75ec7d6b9c1/sold
+`snorlax-star-promo-xy179` · checked 2026-12-22 · https://alt.xyz/itm/833291d8-dd85-4c5f-9901-a75ec7d6b9c1/sold, https://alt.xyz/itm/2cd4394d-cce3-43b1-af86-0d0eae442431/sold
 
-- **CGC 9**: 1 sale, newest 2026-09-25 at $111
-- **CGC 8.5**: 2 sales, newest 2026-12-10 at $80
-- **CGC 8**: 2 sales, newest 2026-12-06 at $53
+- **CGC 10**: 2 sales, newest 2025-09-07 at $300
+- **CGC 9.5**: 2 sales, newest 2026-06-16 at $250
+- **CGC 9**: 13 sales, newest 2026-09-25 at $111
+- **CGC 8.5**: 12 sales, newest 2026-12-10 at $80
+- **CGC 8**: 10 sales, newest 2026-12-06 at $53
+- **CGC 7**: 5 sales, newest 2026-10-04 at $34
 - **BGS 9**: 1 sale, newest 2026-10-24 at $93
-- **CGC 7.5**: 1 sale, newest 2026-10-10 at $55
+- **BGS 8.5**: 1 sale, newest 2025-12-10 at $35
+- **BGS 7.5**: 1 sale, newest 2026-01-29 at $24
+- **CGC 3.5**: 1 sale, newest 2026-10-18 at $17
+- **CGC 4**: 1 sale, newest 2026-10-25 at $13
+- **CGC 4.5**: 1 sale, newest 2026-12-09 at $40
+- **CGC 5.5**: 3 sales, newest 2026-06-09 at $50
+- **CGC 6.5**: 3 sales, newest 2026-07-27 at $35
+- **CGC 7.5**: 3 sales, newest 2026-10-10 at $55
+- **CGC Authentic**: 16 sales, newest 2026-11-22 at $90
+- **TAG 6**: 1 sale, newest 2026-04-09 at $47
 
 ## 2014 Pokémon XY Black Star Promo Swampert Ex #XY55
 `swampert-ex-star-promo-xy55` · checked 2026-12-21 · https://alt.xyz/itm/49100d4b-944b-4018-a512-68bfbc73b96a/sold, https://alt.xyz/itm/95df31bd-9469-4320-b404-adbc1f34a855/sold
