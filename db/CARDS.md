@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 438705 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 438748 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -87981,10 +87981,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 1 sale, newest 2026-12-12 at $51
 
 ## 2013 Pokémon Japanese Black & White Ex Battle Boost 1st Edition Pokémon Enterprise #99
-`pokemon-enterprise-japanese-ex-battle-boost-1st-edition-99` · checked 2026-12-20 · https://alt.xyz/itm/badfde48-5087-417c-8a29-c31ff5109bf0/sold
+`pokemon-enterprise-japanese-ex-battle-boost-1st-edition-99` · checked 2026-12-21 · https://alt.xyz/itm/badfde48-5087-417c-8a29-c31ff5109bf0/sold, https://alt.xyz/itm/3450577f-48b8-4342-bf49-d5f1fd1703ae/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-06 at $396
-- **PSA 9**: 1 sale, newest 2026-11-03 at $182
+- **PSA 10**: 16 sales, newest 2026-12-06 at $396
+- **PSA 9**: 11 sales, newest 2026-11-03 at $182
+- **PSA 8**: 3 sales, newest 2026-03-02 at $24
+- **PSA 7**: 1 sale, newest 2026-01-30 at $25
+- **PSA 6**: 1 sale, newest 2024-10-11 at $13
+- **PSA 5**: 1 sale, newest 2025-12-09 at $14
 
 ## 2013 Pokémon Japanese Black & White Ex Battle Boost 1st Edition Reverse Holo Zekrom #43
 `zekrom-japanese-ex-battle-boost-1st-edition-reverse-holo-43` · checked 2026-12-21 · https://alt.xyz/itm/1b06ee44-42aa-49e9-97d8-16c04c9d4d73/sold, https://alt.xyz/itm/0318cd09-cdf1-4d62-9a86-3589b4045d5b/sold
@@ -88355,9 +88359,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 5 sales, newest 2026-12-07 at $56
 
 ## 2013 Pokémon XY Japanese Battle Festa Promos Absol Ex #XYP
-`absol-ex-japanese-promo-xyp` · checked 2026-12-20 · https://alt.xyz/itm/94152cef-87b9-4cee-bb9c-abf797057df5/sold
+`absol-ex-japanese-promo-xyp` · checked 2026-12-21 · https://alt.xyz/itm/94152cef-87b9-4cee-bb9c-abf797057df5/sold, https://alt.xyz/itm/80cb90de-f8a6-4a80-93e1-70582b5dcf9b/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-01 at $201
+- **PSA 10**: 16 sales, newest 2026-12-01 at $201
+- **CGC 10**: 1 sale, newest 2026-03-06 at $120
 
 ## 2013 Pokémon XY Japanese Promo Art Academy Rina Gourgeist #XYP
 `gourgeist-japanese-promo-xyp` · checked 2026-12-21 · https://alt.xyz/itm/8c11c63a-6a9d-404f-9abd-921c49d33fd9/sold, https://alt.xyz/itm/d02d73d5-0805-4401-b05a-13b2d0edb824/sold
