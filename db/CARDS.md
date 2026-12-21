@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 443527 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 443617 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -84336,9 +84336,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2025-04-27 at $1,555
 
 ## 2013 Legendary Treasures English Holo Kyurem Ex #44
-`kyurem-ex-legendary-treasures-holo-44` · checked 2026-12-20 · https://alt.xyz/itm/ae03b9d8-05b8-4f7f-bb53-a70886c41e42/sold
+`kyurem-ex-legendary-treasures-holo-44` · checked 2026-12-21 · https://alt.xyz/itm/ae03b9d8-05b8-4f7f-bb53-a70886c41e42/sold, https://alt.xyz/itm/e315d5f3-91c6-4222-8ea4-39652fad9279/sold
 
-- **PSA 9**: 3 sales, newest 2026-10-06 at $75
+- **PSA 10**: 11 sales, newest 2026-06-28 at $630
+- **PSA 9**: 15 sales, newest 2026-10-06 at $89
+- **PSA 8**: 16 sales, newest 2026-10-17 at $20
+- **PSA 7**: 7 sales, newest 2026-07-25 at $7
+- **PSA 6**: 3 sales, newest 2026-12-19 at $28
+- **PSA 5**: 1 sale, newest 2025-03-09 at $15
+- **PSA 4**: 1 sale, newest 2026-09-03 at $11
+- **CGC 8.5**: 5 sales, newest 2026-11-15 at $10
+- **CGC 8**: 1 sale, newest 2026-10-18 at $20
+- **CGC 6.5**: 1 sale, newest 2025-10-19 at $8
+- **CGC 7.5**: 1 sale, newest 2024-12-08 at $3
 
 ## 2013 Legendary Treasures English Holo Zekrom #52
 `zekrom-legendary-treasures-holo-52` · checked 2026-12-21 · https://alt.xyz/itm/20834cc7-a679-416d-a294-d1907f43f24f/sold, https://alt.xyz/itm/ea459668-7696-494a-bdb9-b70eda89d974/sold
@@ -87800,10 +87810,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 4**: 1 sale, newest 2026-12-11 at $51
 
 ## 2013 Pokémon Collection X 1st Edition Japanese Raichu #23
-`raichu-japanese-collection-1st-edition-23` · checked 2026-12-20 · https://alt.xyz/itm/3939ddc7-c7af-487f-8429-c7b5e41352d0/sold
+`raichu-japanese-collection-1st-edition-23` · checked 2026-12-21 · https://alt.xyz/itm/3939ddc7-c7af-487f-8429-c7b5e41352d0/sold, https://alt.xyz/itm/9914dc23-d42e-4272-8dfd-6647c1c193d7/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-13 at $91
-- **PSA 9**: 1 sale, newest 2026-10-14 at $50
+- **PSA 10**: 13 sales, newest 2026-12-13 at $91
+- **PSA 9**: 3 sales, newest 2026-10-14 at $50
+- **PSA 8**: 1 sale, newest 2023-03-27 at $20
+- **PSA 7**: 1 sale, newest 2026-10-09 at $12
+- **PSA 6**: 1 sale, newest 2025-01-19 at $6
+- **CGC 9**: 3 sales, newest 2026-07-19 at $11
+- **CGC 5.5**: 1 sale, newest 2026-09-13 at $7
+- **CGC Authentic**: 1 sale, newest 2025-04-05 at $686
+- **CGC Pristine 10**: 9 sales, newest 2026-10-25 at $76
 
 ## 2013 Pokémon Collection X 1st Edition Japanese Skarmory Ex #62
 `skarmory-ex-japanese-collection-1st-edition-62` · checked 2026-12-21 · https://alt.xyz/itm/a05275bd-caef-422c-9f1c-8003c97575e9/sold, https://alt.xyz/itm/8450e959-a2a2-4a1b-87c8-8c92dfe6f320/sold
