@@ -26,14 +26,27 @@
    "g": "PSA 10",
    "usd": 255,
    "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2024-08-25",
+   "g": "PSA 10",
+   "usd": 31,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
   }
  ],
  "searched": [
   "Alt"
  ],
  "sources": [
-  "https://alt.xyz/itm/c5a4f1da-436c-4383-af71-d45ba605ec29/sold"
+  "https://alt.xyz/itm/c5a4f1da-436c-4383-af71-d45ba605ec29/sold",
+  "https://alt.xyz/itm/e6897ee4-be94-4431-8b7b-169d24d18c47/sold"
  ],
  "note": "Era sweep 2013 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
- "asOf": "2026-12-20"
+ "asOf": "2026-12-21",
+ "pop": [
+  [
+   "PSA 10",
+   7
+  ]
+ ]
 }

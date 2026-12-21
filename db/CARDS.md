@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 439774 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 439813 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -84223,9 +84223,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-10-27 at $39
 
 ## 2013 Carddass Pokémon the Movie: Genesect and the Legend Awakened Placard Crustle #VPC11
-`crustle-carddass-movie-genesect-legend-awakened-placard-vpc11` · checked 2026-12-20 · https://alt.xyz/itm/c5a4f1da-436c-4383-af71-d45ba605ec29/sold
+`crustle-carddass-movie-genesect-legend-awakened-placard-vpc11` · checked 2026-12-21 · https://alt.xyz/itm/c5a4f1da-436c-4383-af71-d45ba605ec29/sold, https://alt.xyz/itm/e6897ee4-be94-4431-8b7b-169d24d18c47/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-14 at $250
+- **PSA 10**: 3 sales, newest 2026-10-14 at $250
 
 ## 2013 Collection X - Xy1 (Blue) Japanese Skarmory Ex #62
 `skarmory-ex-japanese-collection-xy1-blue-62` · checked 2026-12-21 · https://alt.xyz/itm/83095c90-e585-4ff4-b182-e73d02c833bb/sold, https://alt.xyz/itm/02be95c4-0770-4624-8c21-0618301d7c88/sold
@@ -88065,10 +88065,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-10-20 at $52
 
 ## 2013 Pokémon Hanafuda Playing Cards Japanese October Ponyta/Rapidash
-`ponyta-rapidash-japanese-hanafuda-playing-cards` · checked 2026-12-20 · https://alt.xyz/itm/9e97f21b-92fa-4720-91cf-8289fcda8c8b/sold
+`ponyta-rapidash-japanese-hanafuda-playing-cards` · checked 2026-12-21 · https://alt.xyz/itm/9e97f21b-92fa-4720-91cf-8289fcda8c8b/sold, https://alt.xyz/itm/0b9a4a7b-ae45-42db-b1e4-fa007bbe35e6/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-10 at $155
-- **PSA 9**: 1 sale, newest 2026-11-11 at $51
+- **PSA 10**: 16 sales, newest 2026-12-16 at $113
+- **PSA 9**: 15 sales, newest 2026-11-11 at $51
+- **PSA 8**: 4 sales, newest 2026-01-11 at $25
+- **PSA 7**: 1 sale, newest 2025-04-29 at $25
+- **CGC 10**: 3 sales, newest 2026-05-17 at $36
+- **BGS 10**: 1 sale, newest 2024-09-16 at $56
+- **CGC Pristine 10**: 15 sales, newest 2026-11-08 at $110
 
 ## 2013 Pokémon Japanese B & W Promo Ex Battle Boost Tornadus Ex #230BWP
 `tornadus-ex-japanese-b-w-promo-230` · checked 2026-12-20 · https://alt.xyz/itm/3cc0aa89-6ff9-466c-9b4b-fe6cd1891353/sold
