@@ -11825,3 +11825,5 @@ pyroar-star-promo-xy26 | ONEREAD-DONE | 2026-12-22 | replaced 4 sales (last 12 m
 kingdra-star-promo-prerelease-xy39 | ONEREAD-DONE | 2026-12-22 | replaced 7 sales (last 12 months + Alt's span per grade) with 69 from Alt; pop 22 grades
 gengar-spirit-link-japanese-break-promo-55 | ONEREAD-DONE | 2026-12-22 | replaced 18 sales (last 12 months + Alt's span per grade) with 48 from Alt; pop 16 grades
 primal-groudon-ex-japanese-gaia-volcano-1st-edition-40 | ONEREAD-DONE | 2026-12-22 | replaced 12 sales (last 12 months + Alt's span per grade) with 32 from Alt; pop 16 grades
+torchic-japanese-gaia-volcano-18 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 18 from Alt; pop 8 grades
+torchic-japanese-gaia-volcano-1st-edition-18 | ONEREAD-DONE | 2026-12-22 | replaced 15 sales (last 12 months + Alt's span per grade) with 37 from Alt; pop 4 grades

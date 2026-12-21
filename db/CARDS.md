@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 453183 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 453221 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -91846,12 +91846,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-06-28 at $14
 
 ## 2014 Pokémon XY Gaia Volcano Japanese 1st Edition Torchic #18
-`torchic-japanese-gaia-volcano-1st-edition-18` · checked 2026-12-20 · https://alt.xyz/itm/ab492e66-c691-4fa7-b407-02618eb3ab2e/sold, https://alt.xyz/itm/bbd84020-1d26-4ab0-a1a0-a964a67116ea/sold
+`torchic-japanese-gaia-volcano-1st-edition-18` · checked 2026-12-22 · https://alt.xyz/itm/ab492e66-c691-4fa7-b407-02618eb3ab2e/sold, https://alt.xyz/itm/bbd84020-1d26-4ab0-a1a0-a964a67116ea/sold, https://alt.xyz/itm/5ab3e574-af5b-4794-bd53-8b2ec89b0841/sold
 
-- **PSA 10**: 11 sales, newest 2026-12-17 at $315
-- **PSA 9**: 2 sales, newest 2026-10-04 at $64
-- **PSA 8**: 1 sale, newest 2026-10-04 at $55
-- **CGC 10**: 1 sale, newest 2026-10-29 at $140
+- **PSA 10**: 16 sales, newest 2026-12-21 at $254
+- **PSA 9**: 15 sales, newest 2026-11-15 at $33
+- **PSA 8**: 6 sales, newest 2026-11-22 at $19
 
 ## 2014 Pokémon XY Gaia Volcano Japanese Groudon Ex #073
 `groudon-ex-japanese-gaia-volcano-73` · checked 2026-12-20 · https://alt.xyz/itm/545a15c7-e9cd-453e-a85a-2f34c45949e9/sold
@@ -91859,10 +91858,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-08 at $2,281
 
 ## 2014 Pokémon XY Gaia Volcano Japanese Torchic #18
-`torchic-japanese-gaia-volcano-18` · checked 2026-12-20 · https://alt.xyz/itm/4387b26e-1990-4149-aa30-1092a826af4b/sold
+`torchic-japanese-gaia-volcano-18` · checked 2026-12-22 · https://alt.xyz/itm/4387b26e-1990-4149-aa30-1092a826af4b/sold, https://alt.xyz/itm/28f31c99-03fd-472d-9afc-33a039414474/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-01 at $445
-- **PSA 9**: 1 sale, newest 2026-10-01 at $91
+- **PSA 10**: 8 sales, newest 2026-11-01 at $445
+- **PSA 9**: 4 sales, newest 2026-10-01 at $91
+- **CGC 9**: 3 sales, newest 2026-12-16 at $30
+- **CGC 8.5**: 1 sale, newest 2026-09-15 at $17
+- **CGC Pristine 10**: 2 sales, newest 2026-01-03 at $95
 
 ## 2014 Pokémon XY Holo Greninja #41
 `greninja-holo-41` · checked 2026-12-20 · https://alt.xyz/itm/032179c4-8eb4-4f0a-9697-af6d9983e48a/sold

@@ -2541,3 +2541,4 @@ victini-promo-xy189 | PSA 8 | $1 | 2021-05-11 | Alt-reported eBay (auction) | gr
 torchic-japanese-gaia-volcano-1st-edition-17 | PSA 8 | $2 | 2026-08-14 | Alt-reported eBay (auction) | grade median $13 | OPEN
 pyroar-star-promo-xy26 | PSA 9 | $11 | 2026-03-21 | Alt-reported eBay (auction) | grade median $62 | OPEN
 gengar-spirit-link-japanese-break-promo-55 | PSA 9 | $11 | 2025-07-07 | Alt-reported eBay (auction) | grade median $68 | OPEN
+torchic-japanese-gaia-volcano-1st-edition-18 | PSA 9 | $10 | 2024-04-14 | Alt-reported eBay (auction) | grade median $45 | OPEN
