@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 439609 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 439650 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -88162,10 +88162,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 7**: 1 sale, newest 2024-03-10 at $28
 
 ## 2013 Pokémon Japanese Black & White Promo Corocoro Magazine April Genesect #209
-`genesect-japanese-promo-209` · checked 2026-12-20 · https://alt.xyz/itm/c567ab4a-c3db-4d25-a4b7-641ba16224c5/sold
+`genesect-japanese-promo-209` · checked 2026-12-21 · https://alt.xyz/itm/c567ab4a-c3db-4d25-a4b7-641ba16224c5/sold, https://alt.xyz/itm/717c7f79-656c-42ce-9ece-89371b1893ab/sold
 
+- **PSA 10**: 6 sales, newest 2026-08-06 at $1,000
+- **PSA 9**: 1 sale, newest 2025-02-02 at $17
+- **PSA 8**: 2 sales, newest 2026-04-05 at $12
+- **PSA 6**: 3 sales, newest 2026-10-11 at $33
 - **PSA 1**: 1 sale, newest 2026-12-11 at $50
 - **CGC 10**: 1 sale, newest 2026-11-08 at $280
+- **CGC Pristine 10**: 1 sale, newest 2026-10-15 at $800
 
 ## 2013 Pokémon Japanese Black & White Promo Gym Challenge Caitlin #215
 `caitlin-japanese-promo-215` · checked 2026-12-20 · https://alt.xyz/itm/9343f903-822c-4521-a5b6-3af3b99f0690/sold
@@ -88367,10 +88372,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-11-29 at $114
 
 ## 2013 Pokémon Megalo Cannon 1st Edition Japanese Palkia Ex #54
-`palkia-ex-japanese-megalo-cannon-1st-edition-54` · checked 2026-12-20 · https://alt.xyz/itm/2a8606d6-6003-4524-b600-c92492ddedf0/sold
+`palkia-ex-japanese-megalo-cannon-1st-edition-54` · checked 2026-12-21 · https://alt.xyz/itm/2a8606d6-6003-4524-b600-c92492ddedf0/sold, https://alt.xyz/itm/694db76e-6f56-4d2f-a945-c9a25d7c646d/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-07 at $280
-- **CGC 10**: 1 sale, newest 2026-11-28 at $139
+- **PSA 10**: 15 sales, newest 2026-10-07 at $280
+- **PSA 9**: 10 sales, newest 2026-10-09 at $50
+- **PSA 8**: 1 sale, newest 2025-05-07 at $9
+- **PSA 6**: 1 sale, newest 2024-01-13 at $4
+- **CGC 10**: 2 sales, newest 2026-11-28 at $139
+- **BGS 9.5**: 1 sale, newest 2026-11-29 at $36
+- **CGC Pristine 10**: 1 sale, newest 2026-09-16 at $250
 
 ## 2013 Pokémon Megalo Cannon 1st Edition Japanese Palkia Ex #81
 `palkia-ex-japanese-megalo-cannon-1st-edition-81` · checked 2026-12-21 · https://alt.xyz/itm/d3cc16a1-9be1-4c1b-b889-9bbca0314486/sold, https://alt.xyz/itm/474e1ce7-5dcb-4955-aae1-adc35a7739ba/sold
