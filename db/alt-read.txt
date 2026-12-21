@@ -11549,3 +11549,5 @@ ursaring-legendary-treasures-rc16 | ONEREAD-DONE | 2026-12-21 | replaced 5 sales
 purrloin-japanese-shiny-collection-13 | ONEREAD-DONE | 2026-12-21 | replaced 6 sales (last 12 months + Alt's span per grade) with 68 from Alt; pop 17 grades
 farfetchd-japanese-hanafuda-2013 | ONEREAD-DONE | 2026-12-21 | replaced 9 sales (last 12 months + Alt's span per grade) with 55 from Alt; pop 10 grades
 lapras-japanese-collection-first-18 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 31 from Alt; pop 13 grades
+serperior-reverse-foil-japanese-ex-battle-boost-1st-edition-reverse-holo-4 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 5 from Alt; pop 3 grades
+wartortle-japanese-blastoise-kyurem-ex-deck-2 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 12 from Alt; pop 6 grades

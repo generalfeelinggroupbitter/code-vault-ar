@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 440649 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 440662 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -84218,9 +84218,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 2 sales, newest 2026-09-28 at $55
 
 ## 2013 Blastoise + Kyurem-Ex Deck Japanese Wartortle #2
-`wartortle-japanese-blastoise-kyurem-ex-deck-2` · checked 2026-12-20 · https://alt.xyz/itm/d7f9c509-56ad-41f9-8d32-758a23bbfeae/sold
+`wartortle-japanese-blastoise-kyurem-ex-deck-2` · checked 2026-12-21 · https://alt.xyz/itm/d7f9c509-56ad-41f9-8d32-758a23bbfeae/sold, https://alt.xyz/itm/6049c54c-72c2-4d09-8903-be2cdd81101e/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-15 at $83
+- **PSA 10**: 5 sales, newest 2026-11-15 at $83
+- **PSA 9**: 2 sales, newest 2026-04-26 at $26
+- **PSA 8**: 3 sales, newest 2026-09-27 at $23
+- **CGC 10**: 1 sale, newest 2025-12-30 at $39
+- **CGC 9**: 1 sale, newest 2025-02-16 at $8
 
 ## 2013 Bw Mewtwo Vs Genesect Deck Kit Genesect Half Deck Japanese Genesect #008
 `genesect-japanese-mewtwo-vs-deck-kit-half-deck-8` · checked 2026-12-21 · https://alt.xyz/itm/bcf69e80-39b5-476d-a7f0-5c11a21fcc25/sold, https://alt.xyz/itm/8422200e-b3d3-481e-990c-9376342999d7/sold
@@ -88249,9 +88253,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-11-16 at $200
 
 ## 2013 Pokémon Japanese Black & White Ex Battle Boost 1st Edition Serperior-Reverse Foil #4
-`serperior-reverse-foil-japanese-ex-battle-boost-1st-edition-reverse-holo-4` · checked 2026-12-20 · https://alt.xyz/itm/e2546e28-5bba-471b-9678-33c5a179c48e/sold
+`serperior-reverse-foil-japanese-ex-battle-boost-1st-edition-reverse-holo-4` · checked 2026-12-21 · https://alt.xyz/itm/e2546e28-5bba-471b-9678-33c5a179c48e/sold, https://alt.xyz/itm/cbfc0603-c54d-41a5-955b-196fce0b706d/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-23 at $200
+- **PSA 10**: 4 sales, newest 2026-10-23 at $200
+- **PSA 9**: 1 sale, newest 2023-11-05 at $21
 
 ## 2013 Pokémon Japanese Black & White Ex Battle Boost Charmander #9
 `charmander-japanese-ex-battle-boost-9` · checked 2026-12-20 · https://alt.xyz/itm/33fe50bc-833b-4d03-ba44-a2b0b10f69c3/sold
