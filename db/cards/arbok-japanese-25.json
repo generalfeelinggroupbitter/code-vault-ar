@@ -13,24 +13,43 @@
  "certs": {},
  "sales": [
   {
-   "d": "2026-11-05",
-   "g": "PSA 10",
-   "usd": 71,
-   "v": "Alt-reported eBay (auction)"
+   "d": "2026-12-13",
+   "g": "CGC 10",
+   "usd": 17,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
   },
   {
-   "d": "2026-10-03",
-   "g": "PSA 10",
-   "usd": 71,
-   "v": "Alt-reported eBay (auction)"
+   "d": "2026-09-12",
+   "g": "CGC Pristine 10",
+   "usd": 40,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
   }
  ],
  "searched": [
   "Alt"
  ],
  "sources": [
-  "https://alt.xyz/itm/e133c374-56e1-4eeb-83bb-89eb6ef78264/sold"
+  "https://alt.xyz/itm/e133c374-56e1-4eeb-83bb-89eb6ef78264/sold",
+  "https://alt.xyz/itm/29227d67-1d9e-4edf-9254-9ff5bf90d611/sold"
  ],
  "note": "Era sweep 2013 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
- "asOf": "2026-12-20"
+ "asOf": "2026-12-21",
+ "pop": [
+  [
+   "CGC 10",
+   1
+  ],
+  [
+   "CGC 8.5",
+   1
+  ],
+  [
+   "CGC Pristine 10",
+   1
+  ],
+  [
+   "CGC Authentic",
+   1
+  ]
+ ]
 }

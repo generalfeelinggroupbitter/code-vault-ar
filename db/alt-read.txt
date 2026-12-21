@@ -11638,3 +11638,5 @@ noibat-japanese-break-promo-8 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (la
 oshawott-japanese-ex-battle-boost-1st-edition-29 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 11 from Alt; pop 10 grades
 froakie-japanese-card-game-beginning-set-12 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 5 from Alt; pop 5 grades
 wigglytuff-u-japanese-collection-first-43 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 3 from Alt; pop 9 grades
+magikarp-legendary-treasures-reverse-holo-30 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 13 from Alt; pop 15 grades
+arbok-japanese-25 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 2 from Alt; pop 4 grades

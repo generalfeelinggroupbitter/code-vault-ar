@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 443683 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 443694 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -85985,10 +85985,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2025-02-16 at $15
 
 ## 2013 Pokémon Black and White Legendary Treasures Reverse Holo Magikarp #30
-`magikarp-legendary-treasures-reverse-holo-30` · checked 2026-12-20 · https://alt.xyz/itm/53c8275d-d8f9-4bd9-9226-b158fd039b62/sold
+`magikarp-legendary-treasures-reverse-holo-30` · checked 2026-12-21 · https://alt.xyz/itm/53c8275d-d8f9-4bd9-9226-b158fd039b62/sold, https://alt.xyz/itm/3750f966-71e8-466f-8dd9-0d53b2b5c2b0/sold
 
-- **PSA 8**: 1 sale, newest 2026-11-29 at $69
+- **PSA 9**: 3 sales, newest 2026-02-25 at $280
+- **PSA 8**: 5 sales, newest 2026-11-29 at $69
 - **PSA 7**: 1 sale, newest 2026-10-24 at $71
+- **CGC 9**: 2 sales, newest 2025-11-28 at $31
+- **CGC 8.5**: 2 sales, newest 2026-12-13 at $26
 
 ## 2013 Pokémon Black and White Legendary Treasures Reverse Holo Mewtwo #53
 `mewtwo-legendary-treasures-reverse-holo-53` · checked 2026-12-21 · https://alt.xyz/itm/0837cd0f-96bc-4443-9200-e779d78dfd39/sold, https://alt.xyz/itm/d7a52a94-bf23-4320-ae94-30763e5e9e80/sold
@@ -88830,9 +88833,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-05-24 at $14
 
 ## 2013 Pokémon Japanese XY X Arbok #025
-`arbok-japanese-25` · checked 2026-12-20 · https://alt.xyz/itm/e133c374-56e1-4eeb-83bb-89eb6ef78264/sold
+`arbok-japanese-25` · checked 2026-12-21 · https://alt.xyz/itm/e133c374-56e1-4eeb-83bb-89eb6ef78264/sold, https://alt.xyz/itm/29227d67-1d9e-4edf-9254-9ff5bf90d611/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-05 at $71
+- **CGC 10**: 1 sale, newest 2026-12-13 at $17
+- **CGC Pristine 10**: 1 sale, newest 2026-09-12 at $40
 
 ## 2013 Pokémon Japanese XY X Venusaur Ex #61
 `venusaur-ex-japanese-61` · checked 2026-12-21 · https://alt.xyz/itm/12227e09-637c-4c4a-bf87-1d8cfde87f60/sold, https://alt.xyz/itm/23037555-6e7f-4e97-bc10-d8d603f96c08/sold
