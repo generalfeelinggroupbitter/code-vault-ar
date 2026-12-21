@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 425600 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 425680 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -82437,10 +82437,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2025-08-06 at $95
 
 ## 2012 Pokémon Dragon Blast 1st Edition Japanese Ninetales #10
-`ninetales-japanese-dragon-blast-1st-edition-10` · checked 2026-12-20 · https://alt.xyz/itm/0dd156df-83b5-410c-b7a9-19546f82e2ac/sold
+`ninetales-japanese-dragon-blast-1st-edition-10` · checked 2026-12-21 · https://alt.xyz/itm/0dd156df-83b5-410c-b7a9-19546f82e2ac/sold, https://alt.xyz/itm/a5ab7a68-1069-47e8-b5a6-5653afd6d8d0/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-25 at $293
-- **PSA 9**: 2 sales, newest 2026-12-05 at $111
+- **PSA 10**: 16 sales, newest 2026-10-25 at $293
+- **PSA 9**: 13 sales, newest 2026-12-05 at $111
+- **PSA 8**: 2 sales, newest 2025-02-14 at $13
+- **CGC 10**: 1 sale, newest 2025-11-30 at $17
+- **CGC 9.5**: 1 sale, newest 2026-06-25 at $35
+- **CGC 9**: 2 sales, newest 2026-09-25 at $40
+- **CGC 8.5**: 1 sale, newest 2025-01-19 at $10
+- **BGS 10**: 3 sales, newest 2025-06-29 at $67
+- **BGS 9.5**: 2 sales, newest 2024-10-27 at $25
+- **CGC Authentic**: 1 sale, newest 2026-10-04 at $11
+- **CGC Pristine 10**: 3 sales, newest 2026-05-07 at $750
 
 ## 2012 Pokémon Dragon Blast 1st Edition Japanese Reuniclus #54
 `reuniclus-japanese-dragon-blast-1st-edition-54` · checked 2026-12-21 · https://alt.xyz/itm/a676bef0-31e0-47f7-9d09-1c30da585dac/sold, https://alt.xyz/itm/d00699a7-011c-440f-af8b-d83d3b1fd6c4/sold
@@ -83468,15 +83477,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-05-24 at $37
 
 ## 2012 Pokémon TCG Black & White Dragon Vault Promos Latios #10
-`latios-dragon-vault-promo-10` · checked 2026-12-20 · https://alt.xyz/itm/fa7dfeab-d93a-4633-a881-e4ed3c33fb0c/sold
+`latios-dragon-vault-promo-10` · checked 2026-12-21 · https://alt.xyz/itm/fa7dfeab-d93a-4633-a881-e4ed3c33fb0c/sold, https://alt.xyz/itm/62051529-d0ce-4757-8284-df2653325e54/sold
 
-- **PSA 8**: 1 sale, newest 2026-12-15 at $295
-- **PSA 7**: 1 sale, newest 2026-10-02 at $250
-- **PSA 6**: 3 sales, newest 2026-11-11 at $250
+- **PSA 9**: 11 sales, newest 2026-07-12 at $612
+- **PSA 8**: 14 sales, newest 2026-12-15 at $295
+- **PSA 7**: 4 sales, newest 2026-10-02 at $250
+- **PSA 6**: 4 sales, newest 2026-11-11 at $250
+- **PSA 5**: 2 sales, newest 2024-10-06 at $9
+- **PSA 4**: 1 sale, newest 2025-11-28 at $15
 - **PSA 1**: 1 sale, newest 2026-11-15 at $52
-- **CGC 8**: 2 sales, newest 2026-11-10 at $200
+- **CGC 8.5**: 1 sale, newest 2025-05-02 at $28
+- **CGC 8**: 4 sales, newest 2026-11-10 at $200
 - **CGC 7**: 1 sale, newest 2026-10-29 at $76
 - **BGS 8**: 1 sale, newest 2026-11-22 at $126
+- **CGC 7.5**: 1 sale, newest 2026-04-29 at $50
+- **CGC Authentic**: 2 sales, newest 2026-10-08 at $35
+- **PSA 7.5**: 1 sale, newest 2026-05-29 at $177
 
 ## 2012 Pokémon TCG Black & White Dragon Vault Promos Rayquaza #11
 `rayquaza-dragon-vault-promo-11` · checked 2026-12-21 · https://alt.xyz/itm/ea286638-23dd-4d11-9c57-c706fb674204/sold, https://alt.xyz/itm/a7ae2136-a150-41c7-ae1a-ff92916bcc26/sold

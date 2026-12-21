@@ -11168,3 +11168,5 @@ arcanine-next-destinies-prerelease-12 | ONEREAD-DONE | 2026-12-21 | replaced 12 
 garchomp-japanese-dragon-blade-1st-edition-40 | ONEREAD-DONE | 2026-12-21 | replaced 4 sales (last 12 months + Alt's span per grade) with 42 from Alt; pop 15 grades
 zoroark-dark-explorers-cracked-ice-holo-71 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 19 from Alt; pop 14 grades
 weezing-japanese-plasma-gale-31 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 9 from Alt; pop 4 grades
+latios-dragon-vault-promo-10 | ONEREAD-DONE | 2026-12-21 | replaced 10 sales (last 12 months + Alt's span per grade) with 48 from Alt; pop 22 grades
+ninetales-japanese-dragon-blast-1st-edition-10 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 45 from Alt; pop 18 grades
