@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 427613 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 427773 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -84539,21 +84539,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-09-23 at $1,100
 
 ## 2013 Pokémon Black and White Black Star Promo Team Plasma Box Giratina #BW74
-`giratina-star-promo-bw74` · checked 2026-12-20 · https://alt.xyz/itm/b80f0fe6-3282-4b18-961c-cc7db57eabd1/sold
+`giratina-star-promo-bw74` · checked 2026-12-21 · https://alt.xyz/itm/b80f0fe6-3282-4b18-961c-cc7db57eabd1/sold, https://alt.xyz/itm/f0b644c5-4445-45bd-94a4-97496cc03e2b/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-08 at $120,000
-- **PSA 9**: 8 sales, newest 2026-12-17 at $2,700
-- **PSA 8**: 10 sales, newest 2026-12-10 at $677
-- **PSA 7**: 5 sales, newest 2026-12-19 at $378
-- **PSA 6**: 3 sales, newest 2026-12-15 at $271
-- **PSA 5**: 4 sales, newest 2026-12-18 at $203
-- **PSA 4**: 1 sale, newest 2026-12-18 at $158
-- **PSA 1**: 1 sale, newest 2026-12-14 at $258
-- **CGC 9**: 2 sales, newest 2026-10-24 at $2,600
-- **CGC 8.5**: 1 sale, newest 2026-12-01 at $1,530
-- **CGC 7**: 2 sales, newest 2026-12-13 at $324
-- **CGC 6**: 1 sale, newest 2026-09-22 at $300
-- **CGC 7.5**: 2 sales, newest 2026-12-04 at $465
+- **PSA 10**: 9 sales, newest 2026-11-08 at $120,000
+- **PSA 9**: 14 sales, newest 2026-12-17 at $2,700
+- **PSA 8**: 15 sales, newest 2026-12-10 at $677
+- **PSA 7**: 12 sales, newest 2026-12-19 at $378
+- **PSA 6**: 15 sales, newest 2026-12-15 at $271
+- **PSA 5**: 15 sales, newest 2026-12-18 at $203
+- **PSA 4**: 8 sales, newest 2026-12-18 at $158
+- **PSA 3**: 3 sales, newest 2026-09-27 at $82
+- **PSA 1**: 5 sales, newest 2026-12-14 at $258
+- **CGC 9.5**: 1 sale, newest 2024-05-28 at $85
+- **CGC 9**: 5 sales, newest 2026-10-24 at $2,600
+- **CGC 8.5**: 8 sales, newest 2026-12-01 at $1,530
+- **CGC 8**: 7 sales, newest 2026-01-16 at $332
+- **CGC 7**: 6 sales, newest 2026-12-13 at $324
+- **BGS 8.5**: 2 sales, newest 2026-11-19 at $832
+- **BGS 8**: 1 sale, newest 2026-08-06 at $500
+- **BGS 5**: 1 sale, newest 2025-10-31 at $54
+- **BGS 7.5**: 1 sale, newest 2025-05-11 at $105
+- **CGC 6**: 3 sales, newest 2026-09-22 at $300
+- **CGC 7.5**: 3 sales, newest 2026-12-04 at $465
+- **PSA 7.5**: 1 sale, newest 2025-10-20 at $512
 
 ## 2013 Pokémon Black and White Black Star Promo Worlds 13 Champions Festival #BW95
 `champions-festival-star-promo-bw95` · checked 2026-12-20 · https://alt.xyz/itm/8e0a0f45-46e9-4d1a-866b-3fdd126393d1/sold, https://alt.xyz/itm/f46da8c2-d51c-4506-8954-b9ad713c117b/sold, https://alt.xyz/itm/792baf63-6090-4b60-a7c7-a81e242faa52/sold
@@ -85317,21 +85325,31 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 2 sales, newest 2026-10-29 at $56
 
 ## 2013 Pokémon Black and White Plasma Blast Ultra Rare Dialga Ex #99
-`dialga-ex-plasma-blast-99` · checked 2026-12-20 · https://alt.xyz/itm/d8ff604f-9ea2-479e-9f9d-8108801be06a/sold
+`dialga-ex-plasma-blast-99` · checked 2026-12-21 · https://alt.xyz/itm/d8ff604f-9ea2-479e-9f9d-8108801be06a/sold, https://alt.xyz/itm/977be3c7-958a-4286-a33d-ccc78a58ed84/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-08 at $168,000
-- **PSA 9**: 6 sales, newest 2026-12-03 at $2,281
-- **PSA 8**: 12 sales, newest 2026-12-17 at $636
+- **PSA 10**: 13 sales, newest 2026-11-08 at $168,000
+- **PSA 9**: 14 sales, newest 2026-12-03 at $2,940
+- **PSA 8**: 14 sales, newest 2026-12-17 at $636
 - **PSA 7**: 16 sales, newest 2026-12-12 at $510
-- **PSA 6**: 9 sales, newest 2026-12-16 at $385
-- **PSA 5**: 1 sale, newest 2026-12-13 at $234
-- **PSA 4**: 1 sale, newest 2026-10-12 at $228
-- **PSA 2**: 5 sales, newest 2026-12-06 at $84
-- **PSA 1**: 2 sales, newest 2026-11-14 at $184
-- **CGC 9**: 2 sales, newest 2026-11-22 at $630
-- **CGC 8.5**: 1 sale, newest 2026-10-02 at $750
-- **CGC 8**: 2 sales, newest 2026-12-03 at $353
-- **PSA 8.5**: 1 sale, newest 2026-11-08 at $1,110
+- **PSA 6**: 15 sales, newest 2026-12-16 at $385
+- **PSA 5**: 7 sales, newest 2026-12-13 at $234
+- **PSA 4**: 2 sales, newest 2026-10-12 at $228
+- **PSA 3**: 1 sale, newest 2025-06-07 at $61
+- **PSA 2**: 7 sales, newest 2026-12-06 at $84
+- **PSA 1**: 9 sales, newest 2026-11-14 at $184
+- **CGC 9.5**: 1 sale, newest 2025-10-21 at $925
+- **CGC 9**: 8 sales, newest 2026-11-22 at $630
+- **CGC 8.5**: 3 sales, newest 2026-10-02 at $750
+- **CGC 8**: 5 sales, newest 2026-12-03 at $353
+- **BGS 9**: 2 sales, newest 2024-09-08 at $130
+- **BGS 8.5**: 5 sales, newest 2026-07-29 at $374
+- **BGS 8**: 1 sale, newest 2026-07-03 at $525
+- **CGC 3.5**: 1 sale, newest 2026-03-04 at $90
+- **CGC 4.5**: 1 sale, newest 2025-02-07 at $40
+- **CGC 6**: 1 sale, newest 2026-01-08 at $138
+- **CGC 7.5**: 1 sale, newest 2025-08-10 at $250
+- **CGC Authentic**: 1 sale, newest 2026-02-08 at $264
+- **PSA 8.5**: 3 sales, newest 2026-11-08 at $1,110
 
 ## 2013 Pokémon Black and White Plasma Blast Virizion Ex #9
 `virizion-ex-plasma-blast-9` · checked 2026-12-20 · https://alt.xyz/itm/17ac73bd-20b3-4279-95d5-fde80d36c5bc/sold

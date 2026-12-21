@@ -2112,3 +2112,11 @@ lugia-ex-plasma-storm-134 | PSA 2 | $60 | 2024-04-27 | Alt-reported eBay (best o
 lugia-ex-plasma-storm-134 | BGS 8.5 | $138 | 2023-12-03 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $1,250 | OPEN
 lugia-ex-plasma-storm-134 | BGS 8 | $103 | 2023-10-02 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $875 | OPEN
 lugia-ex-plasma-storm-134 | PSA 4 | $46 | 2023-08-27 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $485 | OPEN
+giratina-star-promo-bw74 | PSA 5 | $32 | 2025-04-13 | Alt-reported eBay (auction) | grade median $225 | OPEN
+giratina-star-promo-bw74 | CGC 9 | $170 | 2025-02-17 | Alt-reported eBay (auction) | grade median $825 | OPEN
+giratina-star-promo-bw74 | CGC 7 | $70 | 2025-01-31 | Alt-reported eBay (best offer) | grade median $291 | OPEN
+giratina-star-promo-bw74 | CGC 8 | $31 | 2024-05-05 | Alt-reported eBay (auction) | grade median $166 | OPEN
+giratina-star-promo-bw74 | CGC 8 | $40 | 2023-12-20 | Alt-reported eBay (auction) | grade median $166 | OPEN
+giratina-star-promo-bw74 | PSA 10 | $500 | 2023-02-26 | Alt-reported eBay (best offer) | grade median $15,860 | OPEN
+giratina-star-promo-bw74 | PSA 10 | $1,200 | 2022-02-21 | Alt-reported eBay (best offer) | grade median $15,860 | OPEN
+dialga-ex-plasma-blast-99 | PSA 5 | $19 | 2022-03-21 | Alt-reported eBay (auction) | grade median $128 | OPEN
