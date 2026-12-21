@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 454660 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 454686 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -90098,9 +90098,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 4 sales, newest 2026-11-29 at $193
 
 ## 2014 Pokémon Japanese XY Tidal Storm Ludicolo Holo #006
-`ludicolo-holo-japanese-tidal-storm-holo-6` · checked 2026-12-20 · https://alt.xyz/itm/f23add4e-c760-4506-a941-37fd1b06176f/sold
+`ludicolo-holo-japanese-tidal-storm-holo-6` · checked 2026-12-22 · https://alt.xyz/itm/f23add4e-c760-4506-a941-37fd1b06176f/sold, https://alt.xyz/itm/7c8ea7ac-661a-4600-8208-bb8ef2ef1d52/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-19 at $225
+- **PSA 10**: 3 sales, newest 2026-10-19 at $225
 
 ## 2014 Pokémon Japanese XY Tidal Storm M Gardevoir Ex #76
 `m-gardevoir-ex-japanese-tidal-storm-76` · checked 2026-12-22 · https://alt.xyz/itm/cc7d2e4a-0a96-44ce-9765-65e66a7ac3a3/sold, https://alt.xyz/itm/ca237b6f-4889-43be-8676-2ce786877446/sold
@@ -92054,10 +92054,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-11-30 at $50
 
 ## 2014 Pokémon XY Holo Raichu #43
-`raichu-holo-43` · checked 2026-12-20 · https://alt.xyz/itm/71f87250-588a-4728-b5e5-440cda3fb9e2/sold
+`raichu-holo-43` · checked 2026-12-22 · https://alt.xyz/itm/71f87250-588a-4728-b5e5-440cda3fb9e2/sold, https://alt.xyz/itm/01ca0167-33cd-45bf-857c-fa4845772c71/sold
 
-- **PSA 8**: 1 sale, newest 2026-10-15 at $225
-- **PSA 7**: 3 sales, newest 2026-12-10 at $150
+- **PSA 8**: 4 sales, newest 2026-10-15 at $225
+- **PSA 7**: 6 sales, newest 2026-12-10 at $150
+- **PSA 6**: 2 sales, newest 2026-01-18 at $14
+- **CGC 9**: 5 sales, newest 2026-12-13 at $16
+- **CGC 8.5**: 3 sales, newest 2026-09-11 at $19
+- **CGC 8**: 1 sale, newest 2026-09-12 at $14
+- **CGC 6.5**: 1 sale, newest 2026-05-05 at $9
+- **CGC Authentic**: 4 sales, newest 2026-11-04 at $12
+- **PSA 8.5**: 3 sales, newest 2026-07-25 at $88
 
 ## 2014 Pokémon XY Japanese Hyper Chain Metal Deck Dialga Ex #019
 `dialga-ex-japanese-19` · checked 2026-12-21 · https://alt.xyz/itm/2bd8e10e-6fe8-4c47-a1b0-b2ea7a16bee9/sold, https://alt.xyz/itm/577e2537-432f-422c-8733-3864f7c312d7/sold

@@ -11882,3 +11882,5 @@ flygon-japanese-gaia-volcano-1st-edition-54 | ONEREAD-DONE | 2026-12-22 | replac
 kingdra-japanese-tidal-storm-1st-edition-53 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 37 from Alt; pop 13 grades
 hippowdon-japanese-gaia-volcano-1st-edition-42 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 6 from Alt; pop 10 grades
 jynx-japanese-rising-fist-1st-edition-35 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 21 from Alt; pop 8 grades
+ludicolo-holo-japanese-tidal-storm-holo-6 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 3 from Alt; pop 2 grades
+raichu-holo-43 | ONEREAD-DONE | 2026-12-22 | replaced 4 sales (last 12 months + Alt's span per grade) with 29 from Alt; pop 20 grades
