@@ -11225,3 +11225,4 @@ keldeo-japanese-promo-164 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 1
 chandelure-next-destinies-holo-20 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 25 from Alt; pop 6 grades
 groudon-ex-dark-explorers-54 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 39 from Alt; pop 18 grades
 sigilyph-dragons-exalted-52 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 16 grades
+axew-japanese-expansion-pack-dragon-selection-1st-edition-12 | MACHINE-FAIL | 2026-12-21 | no exact match in Alt search; Alt showed: nothing
