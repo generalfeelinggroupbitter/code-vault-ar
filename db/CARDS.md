@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 439657 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 439689 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -84861,10 +84861,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2026-02-22 at $2,938
 
 ## 2013 Pokémon Black and White Ex Battle Boost Japanese 1st Edition Charmander #9
-`charmander-japanese-ex-battle-boost-1st-edition-9` · checked 2026-12-20 · https://alt.xyz/itm/4b8f54e3-ae80-484e-b6e6-b3d21ab361bb/sold
+`charmander-japanese-ex-battle-boost-1st-edition-9` · checked 2026-12-21 · https://alt.xyz/itm/4b8f54e3-ae80-484e-b6e6-b3d21ab361bb/sold, https://alt.xyz/itm/a17af146-1fd0-4596-8d00-a39e0f8b361b/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-24 at $267
-- **PSA 9**: 1 sale, newest 2026-10-21 at $55
+- **CGC 10**: 5 sales, newest 2026-01-03 at $26
+- **CGC 9.5**: 3 sales, newest 2026-05-31 at $21
+- **CGC 9**: 1 sale, newest 2025-05-30 at $14
+- **CGC 8.5**: 1 sale, newest 2025-08-25 at $11
 
 ## 2013 Pokémon Black and White Ex Battle Boost Japanese 1st Edition Imakuni #96
 `imakuni-japanese-ex-battle-boost-1st-edition-96` · checked 2026-12-21 · https://alt.xyz/itm/7bdb4529-92b5-4926-99d3-9a0db02f7315/sold, https://alt.xyz/itm/6d554813-c6d4-4ab4-b457-fa2da9db1126/sold
@@ -85025,9 +85027,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 2 sales, newest 2023-12-27 at $90
 
 ## 2013 Pokémon Black and White Legendary Treasures Holo Cinccino #105
-`cinccino-legendary-treasures-holo-105` · checked 2026-12-20 · https://alt.xyz/itm/eb950830-8e6c-471d-b49f-719d2b8cf7f8/sold
+`cinccino-legendary-treasures-holo-105` · checked 2026-12-21 · https://alt.xyz/itm/eb950830-8e6c-471d-b49f-719d2b8cf7f8/sold, https://alt.xyz/itm/0e78eb68-6022-459b-b47d-efb802ec724d/sold
 
-- **PSA 9**: 2 sales, newest 2026-12-17 at $270
+- **PSA 10**: 3 sales, newest 2026-02-18 at $1,000
+- **PSA 9**: 6 sales, newest 2026-12-17 at $270
+- **PSA 8**: 8 sales, newest 2026-07-12 at $40
+- **PSA 7**: 2 sales, newest 2026-11-05 at $26
+- **PSA 6**: 2 sales, newest 2026-11-08 at $9
+- **CGC 10**: 2 sales, newest 2026-02-17 at $150
+- **CGC 8.5**: 1 sale, newest 2026-04-12 at $10
+- **CGC 8**: 1 sale, newest 2026-09-28 at $13
+- **CGC Authentic**: 1 sale, newest 2026-09-13 at $6
 
 ## 2013 Pokémon Black and White Legendary Treasures Holo Darkrai Ex #88
 `darkrai-ex-legendary-treasures-holo-88` · checked 2026-12-21 · https://alt.xyz/itm/63446a78-a726-484f-b8fd-921b38f14755/sold, https://alt.xyz/itm/4e80e83b-4819-4104-b365-63f3fb49cf0e/sold

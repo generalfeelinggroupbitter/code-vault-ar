@@ -11517,3 +11517,5 @@ palkia-ex-japanese-megalo-cannon-1st-edition-54 | ONEREAD-DONE | 2026-12-21 | re
 genesect-japanese-promo-209 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 15 from Alt; pop 12 grades
 lasss-special-japanese-promo-289 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 5 from Alt; pop 5 grades
 genesect-holo-promo-holo-bw86 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 7 from Alt; pop 7 grades
+cinccino-legendary-treasures-holo-105 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 26 from Alt; pop 15 grades
+charmander-japanese-ex-battle-boost-1st-edition-9 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 10 from Alt; pop 9 grades
