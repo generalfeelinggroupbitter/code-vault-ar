@@ -11338,3 +11338,5 @@ magikarp-japanese-promo-xyp | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last
 leafeon-reverse-plasma-freeze-reverse-holo-11 | ONEREAD-DONE | 2026-12-21 | replaced 9 sales (last 12 months + Alt's span per grade) with 44 from Alt; pop 18 grades
 moltres-ex-plasma-storm-14 | ONEREAD-DONE | 2026-12-21 | replaced 13 sales (last 12 months + Alt's span per grade) with 107 from Alt; pop 31 grades
 kagemaru-himeno-japanese-1st-edition-22 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 3 from Alt; pop 2 grades
+keldeo-ex-promo-bw61 | ONEREAD-DONE | 2026-12-21 | replaced 5 sales (last 12 months + Alt's span per grade) with 45 from Alt; pop 20 grades
+charmander-legendary-treasures-promo-17 | ONEREAD-DONE | 2026-12-21 | replaced 4 sales (last 12 months + Alt's span per grade) with 100 from Alt; pop 28 grades

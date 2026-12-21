@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 432875 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 433011 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -84475,10 +84475,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 2 sales, newest 2026-12-04 at $101
 
 ## 2013 Pokémon Black & White Promo Keldeo Ex #BW61
-`keldeo-ex-promo-bw61` · checked 2026-12-20 · https://alt.xyz/itm/9c79baf3-e4af-4abe-bb15-931c22919417/sold
+`keldeo-ex-promo-bw61` · checked 2026-12-21 · https://alt.xyz/itm/9c79baf3-e4af-4abe-bb15-931c22919417/sold, https://alt.xyz/itm/0f6a16de-42e3-4be6-acb5-5c5776e101a0/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-22 at $3,500
-- **PSA 9**: 3 sales, newest 2026-10-04 at $270
+- **PSA 10**: 7 sales, newest 2026-10-22 at $3,500
+- **PSA 9**: 13 sales, newest 2026-10-04 at $270
+- **PSA 8**: 6 sales, newest 2026-08-17 at $28
+- **PSA 7**: 7 sales, newest 2026-10-18 at $21
+- **PSA 6**: 2 sales, newest 2026-05-30 at $12
+- **PSA 5**: 1 sale, newest 2026-08-02 at $8
+- **CGC 8.5**: 1 sale, newest 2026-02-01 at $7
+- **CGC 8**: 1 sale, newest 2025-07-13 at $8
+- **CGC 7**: 1 sale, newest 2026-08-03 at $7
+- **CGC 5**: 1 sale, newest 2026-10-19 at $8
+- **CGC 7.5**: 1 sale, newest 2024-02-20 at $5
+- **CGC Authentic**: 4 sales, newest 2026-10-28 at $17
 
 ## 2013 Pokémon Black & White Promo Landorus #BW79
 `landorus-promo-bw79` · checked 2026-12-20 · https://alt.xyz/itm/5e69abb1-e4b0-4351-ad66-e3eda1993ae2/sold
@@ -85019,11 +85029,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-12-02 at $138
 
 ## 2013 Pokémon Black and White Legendary Treasures Promos Build-A-Bear Workshop Charmander #17
-`charmander-legendary-treasures-promo-17` · checked 2026-12-20 · https://alt.xyz/itm/5e854360-42cc-4494-806d-9285d49186a8/sold
+`charmander-legendary-treasures-promo-17` · checked 2026-12-21 · https://alt.xyz/itm/5e854360-42cc-4494-806d-9285d49186a8/sold, https://alt.xyz/itm/9ebae150-2245-4995-b7be-7434020af7d8/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-15 at $4,320
-- **PSA 9**: 1 sale, newest 2026-11-26 at $110
-- **PSA 8**: 2 sales, newest 2026-11-25 at $52
+- **PSA 10**: 16 sales, newest 2026-10-15 at $4,320
+- **PSA 9**: 16 sales, newest 2026-11-26 at $110
+- **PSA 8**: 15 sales, newest 2026-11-25 at $52
+- **PSA 7**: 9 sales, newest 2026-11-25 at $46
+- **PSA 6**: 1 sale, newest 2022-12-05 at $41
+- **PSA 5**: 1 sale, newest 2022-02-17 at $25
+- **PSA 4**: 3 sales, newest 2026-04-23 at $25
+- **CGC 10**: 4 sales, newest 2026-05-03 at $90
+- **CGC 9.5**: 1 sale, newest 2025-07-14 at $60
+- **CGC 9**: 4 sales, newest 2026-09-15 at $90
+- **CGC 8.5**: 7 sales, newest 2026-12-02 at $26
+- **CGC 8**: 1 sale, newest 2025-08-19 at $20
+- **BGS 9**: 3 sales, newest 2025-07-17 at $29
+- **CGC 6.5**: 1 sale, newest 2025-04-23 at $15
+- **CGC 7.5**: 1 sale, newest 2026-04-26 at $31
+- **Factory Sealed**: 16 sales, newest 2026-12-20 at $55
+- **PSA 8.5**: 1 sale, newest 2025-02-01 at $125
 
 ## 2013 Pokémon Black and White Legendary Treasures Radiant Collection Cinccino #RC19
 `cinccino-legendary-treasures-rc19` · checked 2026-12-20 · https://alt.xyz/itm/2c3a5107-1fe5-48b2-95c0-3176c6f7a503/sold
