@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 437608 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 437621 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -86524,11 +86524,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7**: 1 sale, newest 2024-04-07 at $8
 
 ## 2013 Pokémon Black and White Plasma Freeze Reverse Holo Kyurem #31
-`kyurem-plasma-freeze-reverse-holo-31` · checked 2026-12-20 · https://alt.xyz/itm/a104d22d-deb0-4cf3-8eb1-6f730b5a262e/sold
+`kyurem-plasma-freeze-reverse-holo-31` · checked 2026-12-21 · https://alt.xyz/itm/a104d22d-deb0-4cf3-8eb1-6f730b5a262e/sold, https://alt.xyz/itm/909fa202-8429-4fed-b7fa-8f1e114613dd/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-18 at $580
-- **PSA 8**: 2 sales, newest 2026-12-13 at $214
+- **PSA 9**: 6 sales, newest 2026-10-18 at $580
+- **PSA 8**: 3 sales, newest 2026-12-13 at $214
 - **PSA 7**: 1 sale, newest 2026-10-08 at $150
+- **PSA 6**: 1 sale, newest 2023-03-05 at $36
+- **PSA 5**: 1 sale, newest 2024-04-14 at $13
 
 ## 2013 Pokémon Black and White Plasma Freeze Reverse Holo Zekrom #39
 `zekrom-plasma-freeze-reverse-holo-39` · checked 2026-12-20 · https://alt.xyz/itm/bddd5388-dd01-44b2-b023-4c1c9191ea73/sold
@@ -87972,10 +87974,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-11-01 at $50
 
 ## 2013 Pokémon Japanese XY Beginning Set Greninja-Holo #14
-`greninja-holo-japanese-beginning-set-holo-14` · checked 2026-12-20 · https://alt.xyz/itm/24b50e20-fabd-409e-9bcc-799bec80890e/sold
+`greninja-holo-japanese-beginning-set-holo-14` · checked 2026-12-21 · https://alt.xyz/itm/24b50e20-fabd-409e-9bcc-799bec80890e/sold, https://alt.xyz/itm/2122a0ed-4467-488e-9936-4fecc855243b/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-27 at $590
-- **PSA 9**: 1 sale, newest 2026-09-27 at $258
+- **PSA 10**: 3 sales, newest 2026-10-27 at $590
+- **PSA 9**: 2 sales, newest 2026-09-27 at $258
+- **PSA 8**: 1 sale, newest 2026-05-28 at $29
+- **PSA 7**: 1 sale, newest 2026-07-20 at $21
 
 ## 2013 Pokémon Japanese XY Promo Collection X Collection Y Noivern #9
 `noivern-japanese-promo-9` · checked 2026-12-20 · https://alt.xyz/itm/e64809b1-ec90-40ca-912f-9d95bef1254b/sold
