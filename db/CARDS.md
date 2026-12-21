@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 439813 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 439860 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -87758,11 +87758,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-01-25 at $228
 
 ## 2013 Pokémon Ex Battle Boost Japanese 1st Edition Reverse Foil Rayquaza #077
-`rayquaza-japanese-ex-battle-boost-1st-edition-reverse-holo-77` · checked 2026-12-20 · https://alt.xyz/itm/132eea53-ff46-4093-8ec3-9902d5a3e3e4/sold
+`rayquaza-japanese-ex-battle-boost-1st-edition-reverse-holo-77` · checked 2026-12-21 · https://alt.xyz/itm/132eea53-ff46-4093-8ec3-9902d5a3e3e4/sold, https://alt.xyz/itm/ae25034d-c5b6-42f1-afad-449d976c39fd/sold
 
-- **PSA 9**: 1 sale, newest 2026-11-19 at $254
+- **PSA 10**: 7 sales, newest 2026-09-07 at $1,586
+- **PSA 9**: 5 sales, newest 2026-11-19 at $254
 - **PSA 8**: 1 sale, newest 2026-09-22 at $224
-- **CGC 9**: 2 sales, newest 2026-11-05 at $106
+- **PSA 7**: 2 sales, newest 2024-08-05 at $13
+- **CGC 9**: 3 sales, newest 2026-11-05 at $106
 
 ## 2013 Pokémon Ex Battle Boost Unlimited Japanese Charizard #11
 `charizard-japanese-ex-battle-boost-11` · checked 2026-12-21 · https://alt.xyz/itm/5a64e2ac-2d29-496d-b847-2b2198dc90c2/sold, https://alt.xyz/itm/65f59cba-a662-4ee7-8b63-1e51a573a94d/sold
@@ -88217,10 +88219,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 1 sale, newest 2022-06-27 at $29
 
 ## 2013 Pokémon Japanese Black & White Promo Movie Commemoration Genesect Set Genesect #232
-`genesect-japanese-promo-232` · checked 2026-12-20 · https://alt.xyz/itm/5e915bf5-af07-4be4-8d59-d962c2cd8b9c/sold
+`genesect-japanese-promo-232` · checked 2026-12-21 · https://alt.xyz/itm/5e915bf5-af07-4be4-8d59-d962c2cd8b9c/sold, https://alt.xyz/itm/69b1b4d0-a6aa-4895-ab78-bd620f366912/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-04 at $255
-- **PSA 9**: 2 sales, newest 2026-12-06 at $80
+- **PSA 10**: 16 sales, newest 2026-11-04 at $255
+- **PSA 9**: 12 sales, newest 2026-12-06 at $80
+- **PSA 8**: 4 sales, newest 2025-09-14 at $35
+- **CGC 10**: 2 sales, newest 2026-02-11 at $125
+- **CGC 5.5**: 1 sale, newest 2026-08-16 at $18
+- **CGC 7.5**: 1 sale, newest 2026-05-24 at $1
 
 ## 2013 Pokémon Japanese Black and White Ex Battle Boost 1st Edition Mewtwo Ex #45
 `mewtwo-ex-japanese-battle-boost-1st-edition-45` · checked 2026-12-21 · https://alt.xyz/itm/edc837c4-88e8-46c5-a460-80b46142407e/sold, https://alt.xyz/itm/7c336d13-0f40-47c5-b3e8-19067299664d/sold

@@ -11527,3 +11527,5 @@ white-kyurem-japanese-promo-holo-217 | ONEREAD-DONE | 2026-12-21 | replaced 3 sa
 serperior-japanese-promo-198 | ONEREAD-DONE | 2026-12-21 | replaced 5 sales (last 12 months + Alt's span per grade) with 59 from Alt; pop 17 grades
 ponyta-rapidash-japanese-hanafuda-playing-cards | ONEREAD-DONE | 2026-12-21 | replaced 17 sales (last 12 months + Alt's span per grade) with 55 from Alt; pop 9 grades
 crustle-carddass-movie-genesect-legend-awakened-placard-vpc11 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 3 from Alt; pop 1 grades
+genesect-japanese-promo-232 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 36 from Alt; pop 19 grades
+rayquaza-japanese-ex-battle-boost-1st-edition-reverse-holo-77 | ONEREAD-DONE | 2026-12-21 | replaced 4 sales (last 12 months + Alt's span per grade) with 18 from Alt; pop 8 grades
