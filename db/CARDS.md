@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 453511 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 453624 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -89582,11 +89582,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-05-07 at $34
 
 ## 2014 M Charizard-Ex Battle Deck - Xya Japanese M Charizard Ex #2
-`m-charizard-ex-japanese-battle-deck-xya-2` · checked 2026-12-20 · https://alt.xyz/itm/5a870370-f87f-419d-84c4-d2fcdc0540aa/sold
+`m-charizard-ex-japanese-battle-deck-xya-2` · checked 2026-12-22 · https://alt.xyz/itm/5a870370-f87f-419d-84c4-d2fcdc0540aa/sold, https://alt.xyz/itm/9533bb7c-b5a8-4d6e-9ad6-6f99b9c3435b/sold
 
-- **PSA 10**: 9 sales, newest 2026-12-08 at $192
-- **PSA 9**: 3 sales, newest 2026-11-13 at $80
-- **PSA 8**: 2 sales, newest 2026-11-27 at $75
+- **PSA 10**: 16 sales, newest 2026-12-08 at $192
+- **PSA 9**: 14 sales, newest 2026-12-03 at $42
+- **PSA 8**: 15 sales, newest 2026-11-27 at $75
+- **PSA 7**: 7 sales, newest 2026-06-22 at $40
+- **PSA 6**: 10 sales, newest 2026-11-22 at $22
+- **PSA 5**: 7 sales, newest 2026-10-15 at $34
+- **PSA 4**: 1 sale, newest 2026-05-04 at $29
+- **PSA 3**: 3 sales, newest 2026-11-06 at $20
+- **PSA 1**: 1 sale, newest 2026-03-28 at $53
+- **CGC 10**: 5 sales, newest 2026-11-20 at $140
+- **CGC 9**: 4 sales, newest 2026-11-22 at $26
+- **CGC 8.5**: 2 sales, newest 2025-12-01 at $30
+- **CGC 8**: 4 sales, newest 2026-02-05 at $26
+- **CGC 7**: 1 sale, newest 2024-12-31 at $15
+- **BGS 9.5**: 1 sale, newest 2021-12-16 at $40
+- **BGS 8.5**: 1 sale, newest 2024-03-24 at $16
+- **BGS 7.5**: 1 sale, newest 2023-11-05 at $29
+- **CGC 4.5**: 1 sale, newest 2026-10-18 at $18
+- **CGC 7.5**: 1 sale, newest 2026-05-10 at $11
+- **CGC Pristine 10**: 2 sales, newest 2024-11-22 at $140
+- **SGC 10**: 1 sale, newest 2023-06-25 at $36
+- **SGC 9**: 1 sale, newest 2022-04-05 at $30
 
 ## 2014 Mcdonald's Collection 2014 English Confetti Holo Mahou Art Pikachu #5
 `pikachu-mcdonalds-collection-2014-holo-5` · checked 2026-12-21 · https://alt.xyz/itm/248002f4-f501-4657-93b2-e71048405530/sold, https://alt.xyz/itm/e8b26206-495a-4b1d-b3b5-f251ca4f8102/sold
@@ -89674,10 +89693,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-03-18 at $171
 
 ## 2014 Phantom Gate Japanese 1st Edition Manectric Ex #89
-`manectric-ex-japanese-phantom-gate-1st-edition-89` · checked 2026-12-20 · https://alt.xyz/itm/1aa2ecd0-8ba9-436d-aea4-9c059de697b9/sold
+`manectric-ex-japanese-phantom-gate-1st-edition-89` · checked 2026-12-22 · https://alt.xyz/itm/1aa2ecd0-8ba9-436d-aea4-9c059de697b9/sold, https://alt.xyz/itm/cbb118b4-7798-4cbe-adac-42d6e330d64c/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-16 at $375
-- **PSA 9**: 4 sales, newest 2026-11-01 at $64
+- **PSA 10**: 16 sales, newest 2026-10-16 at $375
+- **PSA 9**: 14 sales, newest 2026-11-01 at $64
+- **PSA 8**: 1 sale, newest 2023-02-06 at $13
+- **CGC 10**: 1 sale, newest 2026-01-11 at $65
+- **CGC 9**: 1 sale, newest 2026-03-24 at $29
+- **CGC 8.5**: 1 sale, newest 2024-09-30 at $12
 
 ## 2014 Pokémon Black and White Promo Korean Eevee 2080 Toothbrush Set Flareon #66
 `flareon-korean-promo-66` · checked 2026-12-22 · https://alt.xyz/itm/57df66ad-4a07-48c5-95df-c5da945f428c/sold, https://alt.xyz/itm/53a4e9db-2860-420a-8c64-58c379ec1b15/sold
