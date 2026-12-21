@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 447997 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 448077 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -91189,10 +91189,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-10-23 at $300
 
 ## 2014 Pokémon XY Furious Fists Holo Heracross Ex #4
-`heracross-ex-furious-fists-holo-4` · checked 2026-12-20 · https://alt.xyz/itm/b61ab37a-3a1b-4863-ba3b-eadcbba581db/sold
+`heracross-ex-furious-fists-holo-4` · checked 2026-12-21 · https://alt.xyz/itm/b61ab37a-3a1b-4863-ba3b-eadcbba581db/sold, https://alt.xyz/itm/bd3fd58f-ed6a-46ad-a036-765930183607/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-18 at $3,240
-- **PSA 9**: 1 sale, newest 2026-11-26 at $50
+- **PSA 10**: 6 sales, newest 2026-10-18 at $3,240
+- **PSA 9**: 11 sales, newest 2026-11-26 at $50
+- **PSA 8**: 7 sales, newest 2026-11-25 at $11
+- **PSA 6**: 2 sales, newest 2026-11-13 at $20
+- **PSA 4**: 1 sale, newest 2026-09-05 at $16
+- **CGC 8**: 1 sale, newest 2026-08-11 at $29
+- **BGS 8.5**: 1 sale, newest 2024-09-01 at $20
 
 ## 2014 Pokémon XY Furious Fists Holo Seismitoad Ex #106
 `seismitoad-ex-furious-fists-holo-106` · checked 2026-12-21 · https://alt.xyz/itm/428d7f62-151a-441b-a752-d2b5386dd80e/sold, https://alt.xyz/itm/12c77125-c5c8-42f5-846b-c6799df8271a/sold
@@ -91766,13 +91771,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2026-07-05 at $150
 
 ## 2014 Pokémon XY Phantom Forces Ultra Rare M Manectric Ex #120
-`m-manectric-ex-phantom-forces-120` · checked 2026-12-20 · https://alt.xyz/itm/8a860fdf-8dc4-4441-87e6-9ffc61b2cae3/sold
+`m-manectric-ex-phantom-forces-120` · checked 2026-12-21 · https://alt.xyz/itm/8a860fdf-8dc4-4441-87e6-9ffc61b2cae3/sold, https://alt.xyz/itm/bc642e71-c4a1-4c39-96e6-34b1bd759de8/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-16 at $3,500
-- **PSA 9**: 6 sales, newest 2026-12-08 at $126
-- **PSA 8**: 1 sale, newest 2026-10-17 at $133
-- **PSA 7**: 1 sale, newest 2026-10-27 at $100
-- **PSA 5**: 1 sale, newest 2026-12-06 at $50
+- **PSA 10**: 7 sales, newest 2026-10-16 at $3,500
+- **PSA 9**: 14 sales, newest 2026-12-08 at $126
+- **PSA 8**: 16 sales, newest 2026-12-19 at $130
+- **PSA 7**: 8 sales, newest 2026-10-27 at $100
+- **PSA 6**: 3 sales, newest 2026-08-25 at $32
+- **PSA 5**: 2 sales, newest 2026-12-06 at $50
+- **PSA 1**: 2 sales, newest 2026-07-26 at $56
+- **CGC 8.5**: 1 sale, newest 2025-10-06 at $75
+- **CGC 8**: 8 sales, newest 2026-10-23 at $50
+- **CGC 7**: 1 sale, newest 2026-06-04 at $45
+- **CGC 5**: 1 sale, newest 2025-10-16 at $12
 
 ## 2014 Pokémon XY Phantom Gate Japanese 1st Edition Florges Ex #60
 `florges-ex-japanese-phantom-gate-1st-edition-60` · checked 2026-12-20 · https://alt.xyz/itm/7c668932-a578-48ab-9424-d7ecb3e87e48/sold
