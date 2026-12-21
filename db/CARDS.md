@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 450916 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 451238 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -90958,15 +90958,43 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-10-19 at $180
 
 ## 2014 Pokémon XY Flashfire Charizard Ex #11
-`charizard-ex-flashfire-11` · checked 2026-12-20 · https://alt.xyz/itm/e5218c4c-efd7-4340-bef9-93fdbbd9b1da/sold
+`charizard-ex-flashfire-11` · checked 2026-12-22 · https://alt.xyz/itm/e5218c4c-efd7-4340-bef9-93fdbbd9b1da/sold, https://alt.xyz/itm/03dd0386-aa17-46fa-ab1b-5770422b8875/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-19 at $405
 - **PSA 9**: 13 sales, newest 2026-12-15 at $60
-- **PSA 8**: 1 sale, newest 2026-10-04 at $52
-- **PSA 1**: 3 sales, newest 2026-12-17 at $66
-- **CGC 10**: 6 sales, newest 2026-10-27 at $100
-- **BGS 9.5**: 1 sale, newest 2026-12-10 at $275
-- **CGC 4.5**: 1 sale, newest 2026-09-23 at $70
+- **PSA 8**: 16 sales, newest 2026-12-12 at $35
+- **PSA 7**: 16 sales, newest 2026-09-30 at $29
+- **PSA 6**: 15 sales, newest 2026-08-30 at $15
+- **PSA 5**: 16 sales, newest 2026-12-19 at $18
+- **PSA 4**: 16 sales, newest 2026-09-01 at $25
+- **PSA 3**: 10 sales, newest 2026-08-27 at $27
+- **PSA 2**: 3 sales, newest 2026-11-08 at $16
+- **PSA 1**: 15 sales, newest 2026-12-17 at $66
+- **CGC 10**: 16 sales, newest 2026-12-20 at $139
+- **CGC 9.5**: 7 sales, newest 2026-11-22 at $37
+- **CGC 9**: 16 sales, newest 2026-12-01 at $45
+- **CGC 8.5**: 16 sales, newest 2026-10-18 at $19
+- **CGC 8**: 16 sales, newest 2026-12-06 at $17
+- **CGC 7**: 13 sales, newest 2026-12-08 at $14
+- **BGS 10**: 1 sale, newest 2023-07-02 at $135
+- **BGS 9.5**: 15 sales, newest 2026-12-10 at $275
+- **BGS 9**: 6 sales, newest 2026-02-12 at $22
+- **BGS 8.5**: 4 sales, newest 2025-11-27 at $10
+- **BGS 8**: 1 sale, newest 2023-10-20 at $12
+- **BGS 2.5**: 1 sale, newest 2025-10-05 at $10
+- **BGS 7.5**: 1 sale, newest 2025-06-09 at $12
+- **CGC 1.5**: 1 sale, newest 2025-07-27 at $12
+- **CGC 3**: 2 sales, newest 2025-12-01 at $6
+- **CGC 4**: 1 sale, newest 2024-11-11 at $4
+- **CGC 4.5**: 3 sales, newest 2026-12-09 at $43
+- **CGC 5**: 2 sales, newest 2026-11-03 at $20
+- **CGC 5.5**: 2 sales, newest 2026-07-11 at $10
+- **CGC 6**: 4 sales, newest 2026-09-25 at $9
+- **CGC 6.5**: 5 sales, newest 2026-11-01 at $27
+- **CGC 7.5**: 14 sales, newest 2026-10-27 at $28
+- **CGC Authentic**: 5 sales, newest 2026-09-30 at $12
+- **CGC Pristine 10**: 2 sales, newest 2026-10-27 at $306
+- **PSA 8.5**: 3 sales, newest 2025-07-28 at $22
 
 ## 2014 Pokémon XY Flashfire Holo Charizard Ex #100
 `charizard-ex-flashfire-holo-100` · checked 2026-12-21 · https://alt.xyz/itm/7a0cde57-ee13-41d5-9c23-68f6e4c3c9d5/sold, https://alt.xyz/itm/7715de51-2306-43e3-ae36-7ce1d9bf554e/sold
@@ -93008,14 +93036,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-12-10 at $50
 
 ## 2014 Star Pokémon XY Black Promos Regigigas #XY82
-`regigigas-star-promo-xy82` · checked 2026-12-20 · https://alt.xyz/itm/812bbf42-e41e-40be-9ae4-c690d26c0525/sold
+`regigigas-star-promo-xy82` · checked 2026-12-22 · https://alt.xyz/itm/812bbf42-e41e-40be-9ae4-c690d26c0525/sold, https://alt.xyz/itm/0eac2d41-75ce-4d0f-b675-317712adf85f/sold
 
-- **PSA 9**: 1 sale, newest 2026-09-23 at $1,000
-- **PSA 8**: 5 sales, newest 2026-10-14 at $160
-- **PSA 7**: 2 sales, newest 2026-10-09 at $53
-- **PSA 6**: 1 sale, newest 2026-10-13 at $51
-- **CGC 9**: 1 sale, newest 2026-10-18 at $200
-- **CGC 8.5**: 1 sale, newest 2026-10-27 at $101
+- **PSA 10**: 1 sale, newest 2021-10-28 at $260
+- **PSA 9**: 16 sales, newest 2026-11-29 at $800
+- **PSA 8**: 14 sales, newest 2026-11-20 at $265
+- **PSA 7**: 14 sales, newest 2026-11-27 at $60
+- **PSA 6**: 9 sales, newest 2026-12-10 at $35
+- **PSA 5**: 3 sales, newest 2026-05-10 at $21
+- **CGC 9**: 3 sales, newest 2026-10-18 at $200
+- **CGC 8.5**: 7 sales, newest 2026-10-27 at $101
+- **CGC 8**: 8 sales, newest 2026-03-18 at $45
+- **BGS 8**: 1 sale, newest 2026-08-02 at $80
+- **BGS 7**: 1 sale, newest 2023-04-23 at $10
+- **CGC 7.5**: 2 sales, newest 2026-11-08 at $30
+- **CGC Authentic**: 2 sales, newest 2026-08-23 at $31
 
 ## 2014 Star Pokémon XY Black Promos Sableye #XY92
 `sableye-star-promo-xy92` · checked 2026-12-21 · https://alt.xyz/itm/cf46c98b-68d8-4d90-aa73-cc3f3aca4e9e/sold, https://alt.xyz/itm/22f9fed9-444a-4b1b-a8de-71eb97aab5c7/sold

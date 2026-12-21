@@ -11769,3 +11769,5 @@ metagross-ex-silver-m-special-pack-promo-101 | ONEREAD-DONE | 2026-12-22 | repla
 blastoise-ex-promo-holo-xy30 | ONEREAD-DONE | 2026-12-22 | replaced 19 sales (last 12 months + Alt's span per grade) with 122 from Alt; pop 35 grades
 pikachu-japanese-break-promo-64 | ONEREAD-DONE | 2026-12-22 | replaced 17 sales (last 12 months + Alt's span per grade) with 60 from Alt; pop 18 grades
 camerupt-ex-japanese-gaia-volcano-72 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 10 from Alt; pop 8 grades
+charizard-ex-flashfire-11 | ONEREAD-DONE | 2026-12-22 | replaced 41 sales (last 12 months + Alt's span per grade) with 293 from Alt; pop 43 grades
+regigigas-star-promo-xy82 | ONEREAD-DONE | 2026-12-22 | replaced 11 sales (last 12 months + Alt's span per grade) with 81 from Alt; pop 31 grades
