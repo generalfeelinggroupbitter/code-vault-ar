@@ -2594,3 +2594,4 @@ team-magmas-groudon-ex-double-crisis-15 | SGC 8.5 | $42 | 2022-10-04 | Alt-repor
 team-magmas-groudon-ex-double-crisis-15 | PSA 10 | $552 | 2022-05-08 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $9,327 | OPEN
 team-magmas-groudon-ex-double-crisis-15 | PSA 10 | $1,300 | 2021-12-14 | Alt-reported eBay (best offer) | grade median $9,327 | OPEN
 team-magmas-groudon-ex-double-crisis-15 | PSA 10 | $500 | 2021-07-30 | Alt-reported eBay (best offer) | grade median $9,327 | OPEN
+primal-kyogre-ex-clash-149 | PSA 1 | $29 | 2023-12-16 | Alt-reported eBay (auction) | grade median $180 | OPEN

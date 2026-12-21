@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 457380 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 457567 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -97860,40 +97860,64 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 8**: 1 sale, newest 2026-10-06 at $60
 
 ## 2015 Pokémon XY Primal Clash Primal Groudon Ex #151
-`primal-groudon-ex-clash-151` · checked 2026-12-20 · https://alt.xyz/itm/1575a13f-5bc8-463c-bb5f-2f2a7c82f857/sold
+`primal-groudon-ex-clash-151` · checked 2026-12-22 · https://alt.xyz/itm/1575a13f-5bc8-463c-bb5f-2f2a7c82f857/sold, https://alt.xyz/itm/90df1734-40cb-4ad0-9e60-f2d9d43b23ad/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-04 at $180,000
-- **PSA 9**: 12 sales, newest 2026-12-13 at $960
-- **PSA 8**: 12 sales, newest 2026-12-13 at $315
-- **PSA 7**: 9 sales, newest 2026-12-01 at $280
-- **PSA 6**: 6 sales, newest 2026-12-15 at $170
-- **PSA 5**: 4 sales, newest 2026-12-04 at $180
-- **PSA 4**: 2 sales, newest 2026-11-14 at $56
-- **PSA 3**: 2 sales, newest 2026-12-15 at $110
-- **PSA 1**: 3 sales, newest 2026-12-13 at $76
-- **CGC 9**: 1 sale, newest 2026-09-27 at $588
-- **CGC 8**: 4 sales, newest 2026-12-18 at $214
+- **PSA 10**: 8 sales, newest 2026-10-04 at $180,000
+- **PSA 9**: 16 sales, newest 2026-12-13 at $960
+- **PSA 8**: 12 sales, newest 2026-12-13 at $560
+- **PSA 7**: 16 sales, newest 2026-12-02 at $250
+- **PSA 6**: 15 sales, newest 2026-12-15 at $170
+- **PSA 5**: 15 sales, newest 2026-12-04 at $180
+- **PSA 4**: 4 sales, newest 2026-11-14 at $56
+- **PSA 3**: 7 sales, newest 2026-12-15 at $110
+- **PSA 2**: 2 sales, newest 2026-06-10 at $100
+- **PSA 1**: 15 sales, newest 2026-12-13 at $76
+- **CGC 9**: 2 sales, newest 2026-09-27 at $588
+- **CGC 8.5**: 4 sales, newest 2025-10-26 at $251
+- **CGC 8**: 10 sales, newest 2026-12-18 at $214
 - **CGC 7**: 1 sale, newest 2026-10-25 at $198
-- **BGS 8.5**: 3 sales, newest 2026-10-19 at $405
-- **CGC 7.5**: 1 sale, newest 2026-11-15 at $113
+- **BGS 9**: 2 sales, newest 2025-05-03 at $205
+- **BGS 8.5**: 7 sales, newest 2026-10-19 at $405
+- **BGS 8**: 5 sales, newest 2026-07-23 at $160
+- **BGS 7.5**: 1 sale, newest 2026-02-20 at $160
+- **CGC 3.5**: 1 sale, newest 2025-06-30 at $45
+- **CGC 6**: 1 sale, newest 2024-11-11 at $27
+- **CGC 6.5**: 1 sale, newest 2026-07-24 at $45
+- **CGC 7.5**: 3 sales, newest 2026-11-15 at $113
+- **CGC Authentic**: 3 sales, newest 2026-12-13 at $58
+- **PSA Authentic**: 1 sale, newest 2025-07-23 at $172
+- **SGC 8**: 2 sales, newest 2024-09-04 at $49
 
 ## 2015 Pokémon XY Primal Clash Primal Kyogre Ex #149
-`primal-kyogre-ex-clash-149` · checked 2026-12-20 · https://alt.xyz/itm/23d8b271-de68-4b53-af1b-eca3d5c3a37d/sold
+`primal-kyogre-ex-clash-149` · checked 2026-12-22 · https://alt.xyz/itm/23d8b271-de68-4b53-af1b-eca3d5c3a37d/sold, https://alt.xyz/itm/ad58b23b-be87-4a22-a738-542fb74aa7c3/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-04 at $180,000
-- **PSA 9**: 5 sales, newest 2026-11-21 at $1,442
-- **PSA 8**: 14 sales, newest 2026-12-15 at $385
-- **PSA 7**: 11 sales, newest 2026-12-17 at $249
-- **PSA 6**: 9 sales, newest 2026-12-16 at $171
-- **PSA 5**: 1 sale, newest 2026-11-08 at $173
+- **PSA 10**: 5 sales, newest 2026-10-04 at $180,000
+- **PSA 9**: 15 sales, newest 2026-11-21 at $1,442
+- **PSA 8**: 16 sales, newest 2026-12-15 at $385
+- **PSA 7**: 14 sales, newest 2026-12-17 at $249
+- **PSA 6**: 15 sales, newest 2026-12-16 at $171
+- **PSA 5**: 11 sales, newest 2026-11-08 at $173
+- **PSA 4**: 3 sales, newest 2026-09-20 at $108
 - **PSA 3**: 1 sale, newest 2026-10-09 at $71
-- **PSA 2**: 1 sale, newest 2026-12-06 at $57
-- **PSA 1**: 1 sale, newest 2026-11-19 at $115
-- **CGC 8**: 1 sale, newest 2026-12-18 at $210
-- **BGS 8.5**: 1 sale, newest 2026-09-30 at $370
-- **BGS 8**: 1 sale, newest 2026-11-23 at $230
-- **CGC 6.5**: 1 sale, newest 2026-10-10 at $195
-- **CGC 7.5**: 1 sale, newest 2026-11-10 at $182
+- **PSA 2**: 3 sales, newest 2026-12-06 at $57
+- **PSA 1**: 8 sales, newest 2026-11-19 at $115
+- **CGC 9.5**: 1 sale, newest 2023-11-05 at $54
+- **CGC 9**: 1 sale, newest 2024-08-20 at $91
+- **CGC 8.5**: 6 sales, newest 2026-06-30 at $199
+- **CGC 8**: 8 sales, newest 2026-12-18 at $210
+- **BGS 9**: 3 sales, newest 2025-11-09 at $384
+- **BGS 8.5**: 5 sales, newest 2026-09-30 at $370
+- **BGS 8**: 5 sales, newest 2026-11-23 at $230
+- **BGS 7.5**: 3 sales, newest 2026-01-19 at $175
+- **CGC 5**: 1 sale, newest 2026-09-06 at $65
+- **CGC 5.5**: 1 sale, newest 2026-07-24 at $75
+- **CGC 6**: 1 sale, newest 2026-01-08 at $90
+- **CGC 6.5**: 3 sales, newest 2026-10-10 at $195
+- **CGC 7.5**: 9 sales, newest 2026-11-10 at $182
+- **PSA 1.5**: 2 sales, newest 2026-05-24 at $49
+- **PSA 8.5**: 1 sale, newest 2026-08-01 at $600
+- **SGC 4**: 1 sale, newest 2023-12-19 at $12
+- **SGC 8**: 1 sale, newest 2026-05-19 at $250
 
 ## 2015 Pokémon XY Primal Clash Primal Kyogre Ex #55
 `primal-kyogre-ex-clash-55` · checked 2026-12-20 · https://alt.xyz/itm/1713b1ae-1098-43b6-857e-e6b16a8d0068/sold
