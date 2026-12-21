@@ -11166,3 +11166,5 @@ hydreigon-japanese-dragon-blast-1st-edition-42 | ONEREAD-DONE | 2026-12-21 | rep
 black-kyurem-ex-japanese-freeze-bolt-1st-edition-45 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 22 from Alt; pop 10 grades
 arcanine-next-destinies-prerelease-12 | ONEREAD-DONE | 2026-12-21 | replaced 12 sales (last 12 months + Alt's span per grade) with 84 from Alt; pop 25 grades
 garchomp-japanese-dragon-blade-1st-edition-40 | ONEREAD-DONE | 2026-12-21 | replaced 4 sales (last 12 months + Alt's span per grade) with 42 from Alt; pop 15 grades
+zoroark-dark-explorers-cracked-ice-holo-71 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 19 from Alt; pop 14 grades
+weezing-japanese-plasma-gale-31 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 9 from Alt; pop 4 grades

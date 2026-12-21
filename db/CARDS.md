@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 425576 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 425600 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -79970,9 +79970,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-12-10 at $1,920
 
 ## 2012 Pokémon Black and White Dark Explorers Cracked Ice Holo Zoroark #71
-`zoroark-dark-explorers-cracked-ice-holo-71` · checked 2026-12-20 · https://alt.xyz/itm/51ad442f-f5ed-4589-99ef-72d874ca5aba/sold
+`zoroark-dark-explorers-cracked-ice-holo-71` · checked 2026-12-21 · https://alt.xyz/itm/51ad442f-f5ed-4589-99ef-72d874ca5aba/sold, https://alt.xyz/itm/c3f3ac22-55b2-4992-a662-ab947a32f6ec/sold
 
-- **PSA 9**: 2 sales, newest 2026-11-18 at $280
+- **PSA 10**: 5 sales, newest 2025-06-29 at $324
+- **PSA 9**: 4 sales, newest 2026-11-18 at $280
+- **PSA 8**: 5 sales, newest 2026-02-17 at $26
+- **PSA 6**: 1 sale, newest 2021-03-25 at $20
+- **CGC 9.5**: 1 sale, newest 2025-11-20 at $50
+- **CGC 8**: 2 sales, newest 2026-09-17 at $31
+- **CGC 6**: 1 sale, newest 2026-05-17 at $8
 
 ## 2012 Pokémon Black and White Dark Explorers Crosshatch Holo City Championships Eevee #84
 `eevee-dark-explorers-holo-84` · checked 2026-12-21 · https://alt.xyz/itm/507ba69e-f482-4a76-ad29-44e51ae1240d/sold, https://alt.xyz/itm/50685a11-3cc6-4d51-a9f0-1cb0239588a9/sold
@@ -82854,10 +82860,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2024-10-27 at $11
 
 ## 2012 Pokémon Japanese Black & White Plasma Gale Weezing #31
-`weezing-japanese-plasma-gale-31` · checked 2026-12-20 · https://alt.xyz/itm/a68dd14f-f098-4e04-9c3f-dd732b4e7139/sold
+`weezing-japanese-plasma-gale-31` · checked 2026-12-21 · https://alt.xyz/itm/a68dd14f-f098-4e04-9c3f-dd732b4e7139/sold, https://alt.xyz/itm/473443a1-dc20-4027-8cec-4638a6a48642/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-05 at $299
-- **PSA 9**: 1 sale, newest 2026-10-25 at $65
+- **PSA 10**: 5 sales, newest 2026-11-05 at $299
+- **PSA 9**: 3 sales, newest 2026-10-25 at $65
+- **PSA 8**: 1 sale, newest 2026-11-05 at $40
 
 ## 2012 Pokémon Japanese Black & White Promo Battle Carnival/Spring Tournament Altaria #148
 `altaria-japanese-promo-148` · checked 2026-12-20 · https://alt.xyz/itm/01957428-4c7b-401a-bb40-e0fd6b2d6267/sold
