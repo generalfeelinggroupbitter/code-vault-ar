@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 441525 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 441579 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -84750,11 +84750,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8.5**: 1 sale, newest 2025-11-13 at $50
 
 ## 2013 Pokémon Black & White Promo Thundurus Ex #BW81
-`thundurus-ex-promo-bw81` · checked 2026-12-20 · https://alt.xyz/itm/40eaa597-cfa1-4a54-94f1-bc1368bcb4ed/sold
+`thundurus-ex-promo-bw81` · checked 2026-12-21 · https://alt.xyz/itm/40eaa597-cfa1-4a54-94f1-bc1368bcb4ed/sold, https://alt.xyz/itm/b542fcc0-9dc6-4183-b894-777837fd3d41/sold
 
-- **PSA 9**: 1 sale, newest 2026-09-26 at $150
-- **PSA 8**: 3 sales, newest 2026-11-03 at $151
-- **PSA 7**: 1 sale, newest 2026-10-28 at $100
+- **PSA 9**: 8 sales, newest 2026-09-26 at $150
+- **PSA 8**: 9 sales, newest 2026-11-03 at $151
+- **PSA 7**: 6 sales, newest 2026-10-28 at $100
+- **PSA 6**: 5 sales, newest 2026-10-17 at $32
+- **PSA 5**: 2 sales, newest 2026-06-12 at $8
+- **PSA 3**: 1 sale, newest 2026-09-18 at $15
+- **PSA 1**: 2 sales, newest 2026-10-25 at $36
+- **CGC 9**: 1 sale, newest 2026-03-11 at $17
+- **CGC 8.5**: 1 sale, newest 2026-03-06 at $11
+- **CGC 8**: 1 sale, newest 2026-10-11 at $18
+- **CGC 5.5**: 1 sale, newest 2026-10-28 at $10
+- **CGC 6**: 2 sales, newest 2026-08-03 at $7
+- **CGC 6.5**: 1 sale, newest 2026-02-22 at $7
+- **CGC 7.5**: 1 sale, newest 2026-12-20 at $9
+- **CGC Authentic**: 1 sale, newest 2026-08-02 at $6
+- **SGC 6**: 4 sales, newest 2026-11-18 at $15
 
 ## 2013 Pokémon Black & White Promo White Kyurem Ex #BW63
 `white-kyurem-ex-promo-bw63` · checked 2026-12-20 · https://alt.xyz/itm/ab9233ad-9c52-4997-b2db-98f7623a77ae/sold
@@ -88083,9 +88096,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 9 sales, newest 2026-12-08 at $150
 
 ## 2013 Pokémon Hanafuda (2013) Japanese May Psyduck/Oddish/Ditto
-`psyduck-oddish-ditto-japanese-hanafuda-2013` · checked 2026-12-20 · https://alt.xyz/itm/327f0535-de15-4668-84a8-0a71f18c2ed9/sold
+`psyduck-oddish-ditto-japanese-hanafuda-2013` · checked 2026-12-21 · https://alt.xyz/itm/327f0535-de15-4668-84a8-0a71f18c2ed9/sold, https://alt.xyz/itm/c177881b-7079-4acd-adc9-e4bd7182a502/sold
 
-- **CGC 9.5**: 2 sales, newest 2026-12-09 at $150
+- **CGC 9.5**: 3 sales, newest 2026-12-09 at $150
+- **CGC Pristine 10**: 12 sales, newest 2026-11-24 at $177
 
 ## 2013 Pokémon Hanafuda (2013) Japanese November Abra/Drowzee/Gastly
 `abra-drowzee-gastly-japanese-hanafuda-2013` · checked 2026-12-21 · https://alt.xyz/itm/5d470059-bd2c-4280-9113-9c4e2688f684/sold, https://alt.xyz/itm/344e1be9-0aff-480f-a5b3-c1db19c688c3/sold

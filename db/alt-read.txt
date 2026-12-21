@@ -11575,3 +11575,5 @@ electabuzz-scyther-japanese-hanafuda-2013 | ONEREAD-DONE | 2026-12-21 | replaced
 krookodile-ex-japanese-promo-44 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 12 from Alt; pop 11 grades
 jigglypuff-kangaskhan-japanese-hanafuda-2013 | ONEREAD-DONE | 2026-12-21 | replaced 11 sales (last 12 months + Alt's span per grade) with 50 from Alt; pop 9 grades
 houndoom-plasma-blast-holo-56 | ONEREAD-DONE | 2026-12-21 | replaced 4 sales (last 12 months + Alt's span per grade) with 62 from Alt; pop 26 grades
+thundurus-ex-promo-bw81 | ONEREAD-DONE | 2026-12-21 | replaced 5 sales (last 12 months + Alt's span per grade) with 46 from Alt; pop 24 grades
+psyduck-oddish-ditto-japanese-hanafuda-2013 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 15 from Alt; pop 5 grades
