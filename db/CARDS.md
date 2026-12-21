@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 450735 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 450866 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -92194,15 +92194,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-11-10 at $380
 
 ## 2014 Pokémon XY Promo Holo Blastoise Ex #XY30
-`blastoise-ex-promo-holo-xy30` · checked 2026-12-20 · https://alt.xyz/itm/922fe875-d215-4e5c-8cad-991607f392d8/sold
+`blastoise-ex-promo-holo-xy30` · checked 2026-12-22 · https://alt.xyz/itm/922fe875-d215-4e5c-8cad-991607f392d8/sold, https://alt.xyz/itm/643e6389-90f2-4bf4-a680-27fcf625f616/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-03 at $750
-- **PSA 9**: 2 sales, newest 2026-10-11 at $108
-- **PSA 8**: 6 sales, newest 2026-12-10 at $140
-- **PSA 6**: 1 sale, newest 2026-10-12 at $57
-- **PSA 1**: 1 sale, newest 2026-10-08 at $50
-- **CGC 10**: 1 sale, newest 2026-10-02 at $125
-- **CGC 8.5**: 1 sale, newest 2026-12-02 at $50
+- **PSA 10**: 16 sales, newest 2026-12-03 at $750
+- **PSA 9**: 15 sales, newest 2026-10-11 at $108
+- **PSA 8**: 15 sales, newest 2026-12-10 at $140
+- **PSA 7**: 13 sales, newest 2026-10-08 at $35
+- **PSA 6**: 12 sales, newest 2026-10-12 at $57
+- **PSA 5**: 5 sales, newest 2026-08-22 at $10
+- **PSA 2**: 1 sale, newest 2026-12-08 at $30
+- **PSA 1**: 2 sales, newest 2026-10-08 at $50
+- **CGC 10**: 3 sales, newest 2026-10-02 at $125
+- **CGC 9**: 1 sale, newest 2025-09-12 at $20
+- **CGC 8.5**: 6 sales, newest 2026-12-02 at $50
+- **CGC 8**: 5 sales, newest 2026-04-12 at $10
+- **CGC 7**: 2 sales, newest 2026-12-09 at $12
+- **BGS 5**: 1 sale, newest 2025-07-10 at $12
+- **CGC 4**: 1 sale, newest 2024-08-14 at $7
+- **CGC 4.5**: 1 sale, newest 2023-12-01 at $15
+- **CGC 5**: 1 sale, newest 2026-12-13 at $8
+- **CGC 6**: 1 sale, newest 2025-03-10 at $10
+- **CGC 7.5**: 4 sales, newest 2026-07-12 at $13
+- **CGC Authentic**: 16 sales, newest 2026-12-06 at $12
+- **CGC Pristine 10**: 1 sale, newest 2024-11-15 at $65
 
 ## 2014 Pokémon XY Promo Illustration Collection Japanese Cosplay Pikachu #099
 `cosplay-pikachu-japanese-illustration-collection-promo-99` · checked 2026-12-21 · https://alt.xyz/itm/c8edbb15-f46c-4239-b4b4-921b697321f7/sold, https://alt.xyz/itm/ae23dc16-3456-4bf3-b4f1-3dc414961cc3/sold
@@ -92482,12 +92496,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-10-09 at $60
 
 ## 2014 Pokémon XY Promo Silver M Metagross Ex Special Pack Metagross Ex #101XYP
-`metagross-ex-silver-m-special-pack-promo-101` · checked 2026-12-20 · https://alt.xyz/itm/4ec26c14-1d1b-42fb-b1d1-f9916fddfc0b/sold
+`metagross-ex-silver-m-special-pack-promo-101` · checked 2026-12-22 · https://alt.xyz/itm/4ec26c14-1d1b-42fb-b1d1-f9916fddfc0b/sold, https://alt.xyz/itm/db0bfb04-d94f-47a5-9912-215d4ef97591/sold
 
-- **PSA 10**: 11 sales, newest 2026-12-14 at $125
-- **PSA 9**: 2 sales, newest 2026-10-31 at $75
-- **CGC 10**: 1 sale, newest 2026-12-13 at $55
-- **BBlack Label 10**: 1 sale, newest 2026-11-05 at $1,048
+- **PSA 10**: 16 sales, newest 2026-12-14 at $125
+- **PSA 9**: 13 sales, newest 2026-10-31 at $75
+- **PSA 8**: 3 sales, newest 2026-11-01 at $35
+- **PSA 7**: 2 sales, newest 2026-11-29 at $35
+- **PSA 6**: 3 sales, newest 2026-10-11 at $17
+- **CGC 10**: 3 sales, newest 2026-12-13 at $55
+- **CGC 9**: 2 sales, newest 2026-11-06 at $20
+- **BGS Black Label 10**: 1 sale, newest 2026-11-05 at $1,048
 
 ## 2014 Pokémon XY Promo Steam Siege Three Pack Blister Rayquaza #XY141
 `rayquaza-steam-siege-three-pack-blister-promo-xy141` · checked 2026-12-21 · https://alt.xyz/itm/661b4830-60ff-421c-afe6-7e43b1d10a7e/sold, https://alt.xyz/itm/0bc8cd9a-3dff-4aeb-9fdc-00bbd977182f/sold
