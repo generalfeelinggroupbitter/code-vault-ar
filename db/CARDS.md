@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 438310 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 438360 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -87433,11 +87433,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-06 at $180
 
 ## 2013 Pokémon Collection Y First Edition Japanese Emolga Ex #62
-`emolga-ex-japanese-collection-first-62` · checked 2026-12-20 · https://alt.xyz/itm/d7c51fa6-2faf-4817-8db9-0d87aed93a72/sold
+`emolga-ex-japanese-collection-first-62` · checked 2026-12-21 · https://alt.xyz/itm/d7c51fa6-2faf-4817-8db9-0d87aed93a72/sold, https://alt.xyz/itm/d985d824-64d1-4e82-b689-e6377c09415b/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-14 at $300
-- **PSA 9**: 1 sale, newest 2026-09-27 at $58
+- **PSA 10**: 16 sales, newest 2026-12-14 at $300
+- **PSA 9**: 14 sales, newest 2026-09-27 at $58
+- **PSA 8**: 4 sales, newest 2026-07-30 at $55
+- **PSA 7**: 1 sale, newest 2026-11-16 at $46
 - **CGC 10**: 1 sale, newest 2026-11-24 at $70
+- **CGC 8**: 1 sale, newest 2023-12-15 at $8
+- **CGC 7**: 1 sale, newest 2025-10-05 at $13
 
 ## 2013 Pokémon Collection Y First Edition Japanese Lapras #18
 `lapras-japanese-collection-first-18` · checked 2026-12-20 · https://alt.xyz/itm/84fd408f-a5b6-484c-a1b4-d74a1ee3da25/sold
@@ -87766,11 +87770,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-12-06 at $115
 
 ## 2013 Pokémon Hanafuda Kanto December Kanto Starters
-`kanto-starters-hanafuda` · checked 2026-12-20 · https://alt.xyz/itm/b6e81ee0-62af-4ffe-8905-1e272a6f05f8/sold
+`kanto-starters-hanafuda` · checked 2026-12-21 · https://alt.xyz/itm/b6e81ee0-62af-4ffe-8905-1e272a6f05f8/sold, https://alt.xyz/itm/976f42f0-d3c9-49eb-89fe-e0b07cb6bc9e/sold
 
-- **PSA 10**: 14 sales, newest 2026-12-16 at $248
-- **PSA 9**: 2 sales, newest 2026-11-18 at $81
-- **PSA 8**: 1 sale, newest 2026-10-18 at $155
+- **PSA 10**: 16 sales, newest 2026-12-16 at $248
+- **PSA 9**: 15 sales, newest 2026-11-18 at $81
+- **PSA 8**: 4 sales, newest 2026-10-18 at $155
+- **PSA 6**: 1 sale, newest 2025-04-29 at $80
 
 ## 2013 Pokémon Hanafuda Kanto December Mew/Mewtwo
 `mew-mewtwo-hanafuda` · checked 2026-12-21 · https://alt.xyz/itm/99fa1109-2bb9-4f80-a6b2-7ee65b95f904/sold, https://alt.xyz/itm/4f573cd8-6507-4cdf-8f94-49a05fa08774/sold

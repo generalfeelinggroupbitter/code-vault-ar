@@ -11473,3 +11473,5 @@ blastoise-plasma-blast-promo-16c101 | ONEREAD-DONE | 2026-12-21 | replaced 2 sal
 sylveon-japanese-promo-91 | ONEREAD-DONE | 2026-12-21 | replaced 4 sales (last 12 months + Alt's span per grade) with 23 from Alt; pop 13 grades
 reshiram-japanese-ex-battle-boost-ebb-94 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 14 from Alt; pop 17 grades
 fearow-snorlax-spearow-japanese-hanafuda-2013 | ONEREAD-DONE | 2026-12-21 | replaced 12 sales (last 12 months + Alt's span per grade) with 57 from Alt; pop 9 grades
+kanto-starters-hanafuda | ONEREAD-DONE | 2026-12-21 | replaced 17 sales (last 12 months + Alt's span per grade) with 36 from Alt; pop 5 grades
+emolga-ex-japanese-collection-first-62 | ONEREAD-DONE | 2026-12-21 | replaced 7 sales (last 12 months + Alt's span per grade) with 38 from Alt; pop 13 grades
