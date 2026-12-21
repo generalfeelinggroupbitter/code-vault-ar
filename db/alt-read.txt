@@ -11880,3 +11880,5 @@ feraligatr-japanese-phantom-gate-1st-edition-17 | ONEREAD-DONE | 2026-12-22 | re
 salamence-ex-promo-xy170 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 50 from Alt; pop 24 grades
 flygon-japanese-gaia-volcano-1st-edition-54 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 30 from Alt; pop 12 grades
 kingdra-japanese-tidal-storm-1st-edition-53 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 37 from Alt; pop 13 grades
+hippowdon-japanese-gaia-volcano-1st-edition-42 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 6 from Alt; pop 10 grades
+jynx-japanese-rising-fist-1st-edition-35 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 21 from Alt; pop 8 grades

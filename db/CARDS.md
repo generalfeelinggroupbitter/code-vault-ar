@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 454637 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 454660 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -89815,10 +89815,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2025-05-11 at $60
 
 ## 2014 Pokémon Gaia Volcano 1st Edition Japanese Hippowdon #42
-`hippowdon-japanese-gaia-volcano-1st-edition-42` · checked 2026-12-20 · https://alt.xyz/itm/9f110bd5-6851-4605-9c3e-501ad33b6bc4/sold
+`hippowdon-japanese-gaia-volcano-1st-edition-42` · checked 2026-12-22 · https://alt.xyz/itm/9f110bd5-6851-4605-9c3e-501ad33b6bc4/sold, https://alt.xyz/itm/8d32f991-95b5-43a1-abff-b0d6ead56517/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-13 at $225
+- **PSA 10**: 3 sales, newest 2026-11-13 at $225
 - **PSA 9**: 1 sale, newest 2026-12-13 at $175
+- **PSA 8**: 1 sale, newest 2026-08-03 at $16
+- **CGC 9**: 1 sale, newest 2025-12-18 at $8
 
 ## 2014 Pokémon Gaia Volcano 1st Edition Japanese Maxie's Hidden Ball Trick #78
 `maxies-hidden-ball-trick-japanese-gaia-volcano-1st-edition-78` · checked 2026-12-20 · https://alt.xyz/itm/34fcc38e-b18c-4d08-ae9a-75eb5cd2eec2/sold
@@ -90260,9 +90262,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-21 at $150
 
 ## 2014 Pokémon Rising Fist 1st Edition Japanese Jynx #35
-`jynx-japanese-rising-fist-1st-edition-35` · checked 2026-12-20 · https://alt.xyz/itm/e97d8316-ab1c-42c5-8a76-0fe8a00e3852/sold
+`jynx-japanese-rising-fist-1st-edition-35` · checked 2026-12-22 · https://alt.xyz/itm/e97d8316-ab1c-42c5-8a76-0fe8a00e3852/sold, https://alt.xyz/itm/6ba239a2-38ba-4c73-bdf2-3a888b92fadb/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-29 at $188
+- **PSA 10**: 13 sales, newest 2026-10-29 at $188
+- **PSA 9**: 3 sales, newest 2026-07-21 at $51
+- **PSA 8**: 1 sale, newest 2026-08-28 at $12
+- **CGC 10**: 1 sale, newest 2025-06-18 at $14
+- **CGC 9**: 2 sales, newest 2026-11-04 at $13
+- **CGC Pristine 10**: 1 sale, newest 2026-03-04 at $36
 
 ## 2014 Pokémon Rising Fist 1st Edition Japanese Lucario Ex #52
 `lucario-ex-japanese-rising-fist-1st-edition-52` · checked 2026-12-20 · https://alt.xyz/itm/d0983bac-c2c5-42a4-a2bd-8133abd0626f/sold
