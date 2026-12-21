@@ -11704,3 +11704,5 @@ team-japans-pikachu-japanese-promo-50 | ONEREAD-DONE | 2026-12-21 | replaced 46 
 dialga-ex-phantom-forces-holo-62 | ONEREAD-DONE | 2026-12-21 | replaced 4 sales (last 12 months + Alt's span per grade) with 83 from Alt; pop 26 grades
 m-heracross-ex-furious-fists-112 | ONEREAD-DONE | 2026-12-21 | replaced 15 sales (last 12 months + Alt's span per grade) with 83 from Alt; pop 25 grades
 empoleon-break-star-promo-xy134 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 6 from Alt; pop 11 grades
+greninja-japanese-promo-xyp | ONEREAD-DONE | 2026-12-21 | replaced 12 sales (last 12 months + Alt's span per grade) with 34 from Alt; pop 6 grades
+poke-tvs-ad-pikachu-japanese-break-promo-56 | ONEREAD-DONE | 2026-12-21 | replaced 21 sales (last 12 months + Alt's span per grade) with 83 from Alt; pop 25 grades

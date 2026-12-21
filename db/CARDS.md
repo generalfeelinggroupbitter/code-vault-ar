@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 447757 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 447841 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -91946,10 +91946,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 4.5**: 1 sale, newest 2026-10-04 at $300
 
 ## 2014 Pokémon XY Promo Japanese Lizardon Mega Battle 7 Play Point Prize Greninja #XYP
-`greninja-japanese-promo-xyp` · checked 2026-12-20 · https://alt.xyz/itm/8f7899e4-593b-4287-8108-94b9f350b885/sold
+`greninja-japanese-promo-xyp` · checked 2026-12-21 · https://alt.xyz/itm/8f7899e4-593b-4287-8108-94b9f350b885/sold, https://alt.xyz/itm/5da5bd9d-b3f6-4aba-a4f4-31dde65a9d4d/sold
 
-- **PSA 10**: 10 sales, newest 2026-12-17 at $2,400
-- **PSA 9**: 2 sales, newest 2026-10-12 at $1,000
+- **PSA 10**: 16 sales, newest 2026-12-17 at $2,500
+- **PSA 9**: 16 sales, newest 2026-10-12 at $1,000
+- **PSA 8**: 1 sale, newest 2023-10-07 at $90
+- **PSA 7**: 1 sale, newest 2023-09-18 at $220
 
 ## 2014 Pokémon XY Promo Japanese New Mon Team Japan's Pikachu #50
 `team-japans-pikachu-japanese-promo-50` · checked 2026-12-21 · https://alt.xyz/itm/7cac5d62-a6d3-43a8-802d-546ae5416f2f/sold, https://alt.xyz/itm/3f903373-31d5-4065-9ff6-e430794a2ba8/sold
@@ -92619,14 +92621,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-02 at $525
 
 ## 2014 XY & XY Break Promo Japanese Pokémon Summer's Thanksgiving 2014 Participation Prize Poke Tv's Ad Pikachu #56
-`poke-tvs-ad-pikachu-japanese-break-promo-56` · checked 2026-12-20 · https://alt.xyz/itm/a646c8fd-d5cb-4074-a459-3999fc9e71a7/sold
+`poke-tvs-ad-pikachu-japanese-break-promo-56` · checked 2026-12-21 · https://alt.xyz/itm/a646c8fd-d5cb-4074-a459-3999fc9e71a7/sold, https://alt.xyz/itm/079050b3-fa84-4f03-b38c-787e7cde9451/sold
 
-- **PSA 10**: 7 sales, newest 2026-11-16 at $2,500
-- **PSA 9**: 3 sales, newest 2026-11-08 at $700
-- **PSA 8**: 4 sales, newest 2026-11-22 at $278
-- **PSA 6**: 1 sale, newest 2026-10-23 at $449
-- **PSA 5**: 1 sale, newest 2026-11-29 at $244
-- **PSA 1**: 5 sales, newest 2026-12-18 at $237
+- **PSA 10**: 16 sales, newest 2026-11-16 at $2,500
+- **PSA 9**: 16 sales, newest 2026-11-08 at $700
+- **PSA 8**: 14 sales, newest 2026-11-22 at $278
+- **PSA 7**: 5 sales, newest 2026-09-20 at $305
+- **PSA 6**: 8 sales, newest 2026-10-23 at $449
+- **PSA 5**: 6 sales, newest 2026-11-29 at $244
+- **PSA 4**: 1 sale, newest 2024-11-23 at $28
+- **PSA 1**: 6 sales, newest 2026-12-18 at $237
+- **CGC 9**: 1 sale, newest 2025-01-26 at $69
+- **CGC 8.5**: 3 sales, newest 2026-03-24 at $285
+- **CGC 8**: 3 sales, newest 2026-03-01 at $288
+- **BGS 9.5**: 1 sale, newest 2023-12-17 at $265
+- **CGC 7.5**: 1 sale, newest 2026-03-18 at $115
+- **PSA Authentic**: 2 sales, newest 2026-11-06 at $710
 
 ## 2014 XY English Yveltal Ex #79
 `yveltal-ex-79` · checked 2026-12-20 · https://alt.xyz/itm/ac0904ef-6f24-44a3-8df2-a287f4d0619b/sold
