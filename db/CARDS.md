@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 463282 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 463345 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -97531,10 +97531,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 2 sales, newest 2022-09-25 at $840
 
 ## 2015 Pokémon XY Breakthrough Reverse Holo Raikou #55
-`raikou-breakthrough-reverse-holo-55` · checked 2026-12-20 · https://alt.xyz/itm/f00f94d1-0d79-430a-be6c-fff7dbf26cd3/sold
+`raikou-breakthrough-reverse-holo-55` · checked 2026-12-22 · https://alt.xyz/itm/f00f94d1-0d79-430a-be6c-fff7dbf26cd3/sold, https://alt.xyz/itm/b0fddf52-fb8e-4ca6-8f63-1691172f9c65/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-29 at $2,816
-- **PSA 9**: 1 sale, newest 2026-11-08 at $120
+- **PSA 10**: 12 sales, newest 2026-11-29 at $2,816
+- **PSA 9**: 5 sales, newest 2026-11-08 at $120
+- **PSA 8**: 1 sale, newest 2023-02-22 at $23
+- **PSA 7**: 2 sales, newest 2026-11-03 at $50
+- **PSA 6**: 1 sale, newest 2023-10-08 at $10
+- **CGC 10**: 1 sale, newest 2026-05-01 at $100
 
 ## 2015 Pokémon XY Breakthrough Russian Pikachu #48
 `pikachu-breakthrough-48` · checked 2026-12-20 · https://alt.xyz/itm/c74f60d1-5f16-484b-9f55-2af6824f5dc1/sold, https://alt.xyz/itm/89267cc7-3b49-4f87-94c0-281065c8ad60/sold
@@ -98556,10 +98560,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-10-01 at $79
 
 ## 2015 Pokémon XY Primal Clash Rhyperior #77
-`rhyperior-primal-clash-77` · checked 2026-12-20 · https://alt.xyz/itm/da3d2f00-c93e-46ac-aac9-3817ba5f1963/sold
+`rhyperior-primal-clash-77` · checked 2026-12-22 · https://alt.xyz/itm/da3d2f00-c93e-46ac-aac9-3817ba5f1963/sold, https://alt.xyz/itm/a57e0f32-5a12-4485-afdd-2c4c9c801d9d/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-11 at $4,927
-- **PSA 9**: 1 sale, newest 2026-10-05 at $147
+- **PSA 10**: 11 sales, newest 2026-10-11 at $4,927
+- **PSA 9**: 16 sales, newest 2026-10-05 at $147
+- **PSA 8**: 11 sales, newest 2026-12-06 at $36
+- **PSA 7**: 2 sales, newest 2026-01-04 at $15
+- **PSA 6**: 1 sale, newest 2026-10-06 at $25
+- **PSA 3**: 1 sale, newest 2026-07-31 at $10
+- **CGC 9**: 1 sale, newest 2026-07-19 at $12
+- **CGC 8.5**: 2 sales, newest 2026-11-11 at $25
+- **BGS 7**: 1 sale, newest 2023-04-23 at $6
 
 ## 2015 Pokémon XY Primal Clash Sharpedo Ex #152
 `sharpedo-ex-primal-clash-152` · checked 2026-12-20 · https://alt.xyz/itm/a9196bb9-df2b-4e5f-b184-41180d648212/sold

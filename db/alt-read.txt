@@ -12073,3 +12073,5 @@ blaziken-ex-star-promo-xy54 | ONEREAD-DONE | 2026-12-22 | replaced 5 sales (last
 m-mewtwo-ex-breakthrough-160 | ONEREAD-DONE | 2026-12-22 | replaced 94 sales (last 12 months + Alt's span per grade) with 212 from Alt; pop 44 grades
 kyogre-primal-clash-reverse-holo-53 | ONEREAD-DONE | 2026-12-22 | replaced 10 sales (last 12 months + Alt's span per grade) with 41 from Alt; pop 17 grades
 poncho-wearing-pikachu-japanese-promo | ONEREAD-DONE | 2026-12-22 | replaced 21 sales (last 12 months + Alt's span per grade) with 193 from Alt; pop 32 grades
+raikou-breakthrough-reverse-holo-55 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 22 from Alt; pop 14 grades
+rhyperior-primal-clash-77 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 46 from Alt; pop 22 grades
