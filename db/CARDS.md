@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 427175 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 427234 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -80141,11 +80141,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 2 sales, newest 2026-12-06 at $186
 
 ## 2012 Pokémon Black and White Dark Explorers Entei Ex #13
-`entei-ex-dark-explorers-13` · checked 2026-12-20 · https://alt.xyz/itm/2c287eae-f89a-4869-a807-39ac54ea3251/sold
+`entei-ex-dark-explorers-13` · checked 2026-12-21 · https://alt.xyz/itm/2c287eae-f89a-4869-a807-39ac54ea3251/sold, https://alt.xyz/itm/32de76a6-70aa-410f-9d29-b5467a4d6eaa/sold
 
-- **PSA 8**: 1 sale, newest 2026-11-19 at $126
+- **PSA 10**: 2 sales, newest 2024-03-24 at $113
+- **PSA 9**: 2 sales, newest 2023-06-11 at $16
+- **PSA 8**: 9 sales, newest 2026-11-19 at $126
 - **PSA 7**: 1 sale, newest 2026-10-06 at $81
-- **CGC 8.5**: 1 sale, newest 2026-11-01 at $105
+- **PSA 6**: 1 sale, newest 2026-04-26 at $17
+- **PSA 4**: 1 sale, newest 2026-07-22 at $18
+- **CGC 9**: 2 sales, newest 2026-02-08 at $27
+- **CGC 8.5**: 3 sales, newest 2026-11-01 at $105
+- **CGC 8**: 1 sale, newest 2025-10-26 at $50
+- **CGC 6.5**: 3 sales, newest 2026-10-11 at $31
+- **CGC 7.5**: 1 sale, newest 2025-11-15 at $40
 
 ## 2012 Pokémon Black and White Dark Explorers Groudon Ex #106
 `groudon-ex-dark-explorers-106` · checked 2026-12-21 · https://alt.xyz/itm/cd370e26-3861-40c9-a808-0cc55fa53c07/sold, https://alt.xyz/itm/170d6747-ed49-4fcd-afd3-3da582560b52/sold
@@ -81390,9 +81398,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-01-11 at $37
 
 ## 2012 Pokémon Black and White Next Destinies Reshiram Ex #22
-`reshiram-ex-next-destinies-22` · checked 2026-12-20 · https://alt.xyz/itm/8e52bb8d-72af-4c8d-a16e-d0251e998507/sold
+`reshiram-ex-next-destinies-22` · checked 2026-12-21 · https://alt.xyz/itm/8e52bb8d-72af-4c8d-a16e-d0251e998507/sold, https://alt.xyz/itm/9fe3e476-90cf-46a2-a618-e6500a4ede14/sold
 
-- **PSA 8**: 3 sales, newest 2026-12-13 at $105
+- **PSA 10**: 1 sale, newest 2024-09-18 at $255
+- **PSA 9**: 12 sales, newest 2026-05-29 at $100
+- **PSA 8**: 12 sales, newest 2026-12-13 at $105
+- **PSA 7**: 4 sales, newest 2026-08-30 at $25
+- **PSA 6**: 4 sales, newest 2026-03-29 at $10
+- **PSA 4**: 1 sale, newest 2023-04-23 at $7
+- **CGC 9**: 2 sales, newest 2026-08-16 at $16
+- **CGC 8.5**: 2 sales, newest 2025-03-21 at $10
+- **CGC 7**: 1 sale, newest 2026-05-11 at $11
 
 ## 2012 Pokémon Black and White Next Destinies Reshiram Ex #95
 `reshiram-ex-next-destinies-95` · checked 2026-12-21 · https://alt.xyz/itm/ad2bcf63-6f2d-475d-9795-ad8716a237f5/sold, https://alt.xyz/itm/3dfd7569-d9c3-4542-a018-05b8601315a0/sold
