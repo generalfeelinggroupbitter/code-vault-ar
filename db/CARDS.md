@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 433782 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 433891 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -84717,11 +84717,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 5**: 2 sales, newest 2026-06-06 at $93
 
 ## 2013 Pokémon Black and White Ex Battle Boost Japanese Holo Charizard #11
-`charizard-japanese-ex-battle-boost-holo-11` · checked 2026-12-20 · https://alt.xyz/itm/5524f8e9-d675-48a5-a3ad-a82181814c31/sold
+`charizard-japanese-ex-battle-boost-holo-11` · checked 2026-12-21 · https://alt.xyz/itm/5524f8e9-d675-48a5-a3ad-a82181814c31/sold, https://alt.xyz/itm/65f59cba-a662-4ee7-8b63-1e51a573a94d/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-11 at $2,850
-- **PSA 9**: 1 sale, newest 2026-10-18 at $168
-- **PSA 7**: 1 sale, newest 2026-10-19 at $175
+- **PSA 10**: 15 sales, newest 2026-09-22 at $550
+- **PSA 9**: 10 sales, newest 2026-11-19 at $135
+- **PSA 8**: 3 sales, newest 2025-04-03 at $41
+- **PSA 6**: 2 sales, newest 2026-09-28 at $51
+- **PSA 4**: 3 sales, newest 2026-10-03 at $54
+- **CGC 8**: 1 sale, newest 2026-08-23 at $29
 
 ## 2013 Pokémon Black and White Japanese Promo Gym Challenge Magikarp #210BWP
 `magikarp-japanese-promo-210` · checked 2026-12-20 · https://alt.xyz/itm/8d91aa15-66a2-434c-9938-cb4f83a76d97/sold
@@ -85855,18 +85858,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-10-16 at $70
 
 ## 2013 Pokémon Black and White Plasma Freeze City Championships Holo Glaceon #23
-`glaceon-plasma-freeze-holo-23` · checked 2026-12-20 · https://alt.xyz/itm/a83e95c9-c344-4acd-adf8-f8c708316a5a/sold, https://alt.xyz/itm/b99e4f8a-733b-4a54-9d8e-dce4f875913a/sold, https://alt.xyz/itm/7ac250fb-1d84-4c70-942f-31bf6c472165/sold
+`glaceon-plasma-freeze-holo-23` · checked 2026-12-21 · https://alt.xyz/itm/a83e95c9-c344-4acd-adf8-f8c708316a5a/sold, https://alt.xyz/itm/b99e4f8a-733b-4a54-9d8e-dce4f875913a/sold, https://alt.xyz/itm/7ac250fb-1d84-4c70-942f-31bf6c472165/sold, https://alt.xyz/itm/2458b841-287e-4d3a-bb04-4ea134be29f8/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-13 at $2,276
-- **PSA 9**: 8 sales, newest 2026-11-10 at $400
-- **PSA 8**: 7 sales, newest 2026-12-08 at $183
-- **PSA 7**: 3 sales, newest 2026-12-13 at $50
-- **PSA 5**: 1 sale, newest 2026-10-28 at $123
-- **PSA 1**: 1 sale, newest 2026-10-19 at $135
-- **CGC 9**: 4 sales, newest 2026-11-03 at $165
-- **CGC 8.5**: 4 sales, newest 2026-11-09 at $125
-- **CGC 8**: 3 sales, newest 2026-11-08 at $56
-- **CGC 7.5**: 1 sale, newest 2026-10-21 at $103
+- **PSA 10**: 14 sales, newest 2026-12-13 at $2,276
+- **PSA 9**: 15 sales, newest 2026-11-10 at $400
+- **PSA 8**: 16 sales, newest 2026-12-08 at $183
+- **PSA 7**: 15 sales, newest 2026-12-13 at $50
+- **PSA 6**: 6 sales, newest 2026-08-19 at $40
+- **PSA 5**: 1 sale, newest 2025-01-05 at $23
+- **CGC 10**: 5 sales, newest 2026-09-13 at $348
+- **CGC 9.5**: 4 sales, newest 2026-08-06 at $150
+- **CGC 9**: 16 sales, newest 2026-11-03 at $165
+- **CGC 8.5**: 14 sales, newest 2026-11-09 at $125
+- **CGC 8**: 6 sales, newest 2026-11-08 at $56
+- **CGC 6**: 1 sale, newest 2026-07-19 at $35
+- **CGC 6.5**: 1 sale, newest 2026-06-19 at $45
+- **CGC 7.5**: 2 sales, newest 2025-09-10 at $15
+- **CGC Authentic**: 1 sale, newest 2026-09-09 at $35
 
 ## 2013 Pokémon Black and White Plasma Freeze Crosshatch City Championships Staff Glaceon #23
 `glaceon-plasma-freeze-staff-23` · checked 2026-12-21 · https://alt.xyz/itm/508f6c86-4c8a-4051-b985-09c8220a18fa/sold, https://alt.xyz/itm/743eb54e-86c4-49e1-9319-279f38d66d58/sold
