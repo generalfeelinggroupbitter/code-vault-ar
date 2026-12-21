@@ -2595,3 +2595,12 @@ team-magmas-groudon-ex-double-crisis-15 | PSA 10 | $552 | 2022-05-08 | Alt-repor
 team-magmas-groudon-ex-double-crisis-15 | PSA 10 | $1,300 | 2021-12-14 | Alt-reported eBay (best offer) | grade median $9,327 | OPEN
 team-magmas-groudon-ex-double-crisis-15 | PSA 10 | $500 | 2021-07-30 | Alt-reported eBay (best offer) | grade median $9,327 | OPEN
 primal-kyogre-ex-clash-149 | PSA 1 | $29 | 2023-12-16 | Alt-reported eBay (auction) | grade median $180 | OPEN
+rayquaza-ex-roaring-skies-104 | CGC 8.5 | $70 | 2025-05-05 | Alt-reported eBay (best offer) | grade median $292 | OPEN
+rayquaza-ex-roaring-skies-104 | PSA 10 | $810 | 2023-09-27 | Alt-reported eBay (auction) | grade median $6,750 | OPEN
+rayquaza-ex-roaring-skies-104 | PSA 10 | $975 | 2023-07-12 | Alt-reported eBay (best offer) | grade median $6,750 | OPEN
+rayquaza-ex-roaring-skies-104 | BGS 8.5 | $55 | 2023-04-22 | Alt-reported eBay (auction) | grade median $472 | OPEN
+rayquaza-ex-roaring-skies-104 | BGS 7.5 | $35 | 2023-04-11 | Alt-reported eBay (auction) | grade median $180 | OPEN
+rayquaza-ex-roaring-skies-104 | PSA 10 | $760 | 2022-12-13 | Alt-reported eBay (best offer) | grade median $6,750 | OPEN
+latias-star-promo-xy78 | PSA 1 | $18 | 2026-12-11 | Alt-reported eBay (best offer) | grade median $96 | OPEN
+latias-star-promo-xy78 | CGC 8.5 | $25 | 2024-12-08 | Alt-reported eBay (best offer) | grade median $101 | OPEN
+latias-star-promo-xy78 | CGC 8.5 | $15 | 2024-05-05 | Alt-reported eBay (auction) | grade median $101 | OPEN
