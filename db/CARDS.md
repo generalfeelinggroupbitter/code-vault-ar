@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 459675 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 459798 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -97902,11 +97902,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 2 sales, newest 2026-07-05 at $975
 
 ## 2015 Pokémon XY Primal Clash Camerupt Ex #146
-`camerupt-ex-primal-clash-146` · checked 2026-12-20 · https://alt.xyz/itm/35873a48-c7bc-4736-8585-62c738492477/sold
+`camerupt-ex-primal-clash-146` · checked 2026-12-22 · https://alt.xyz/itm/35873a48-c7bc-4736-8585-62c738492477/sold, https://alt.xyz/itm/4cd4bdb5-2b12-4890-8823-a47a7c53ba21/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-29 at $18,155
-- **PSA 9**: 2 sales, newest 2026-09-26 at $175
-- **PSA 8**: 5 sales, newest 2026-12-12 at $53
+- **PSA 10**: 5 sales, newest 2026-10-29 at $18,155
+- **PSA 9**: 16 sales, newest 2026-09-26 at $175
+- **PSA 8**: 16 sales, newest 2026-12-12 at $53
+- **PSA 7**: 10 sales, newest 2026-10-21 at $46
+- **PSA 6**: 4 sales, newest 2026-10-13 at $32
+- **PSA 5**: 2 sales, newest 2024-09-30 at $6
+- **PSA 4**: 2 sales, newest 2026-04-13 at $20
+- **CGC 10**: 1 sale, newest 2026-08-09 at $103
+- **CGC 9**: 2 sales, newest 2026-08-18 at $75
+- **CGC 8.5**: 3 sales, newest 2026-10-04 at $28
+- **CGC 8**: 4 sales, newest 2026-09-02 at $24
+- **CGC 6**: 2 sales, newest 2026-03-23 at $5
+- **CGC 6.5**: 1 sale, newest 2025-10-19 at $10
+- **CGC 7.5**: 3 sales, newest 2026-10-18 at $28
 
 ## 2015 Pokémon XY Primal Clash Groudon Ex #150
 `groudon-ex-primal-clash-150` · checked 2026-12-22 · https://alt.xyz/itm/aafbe699-a7bd-431a-9a45-ee86d1a063f8/sold, https://alt.xyz/itm/07e946ba-35a3-4595-824f-7703592a498a/sold
@@ -98249,12 +98260,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-12-13 at $62
 
 ## 2015 Pokémon XY Promo Japanese Holo Pretend Magikarp Pikachu #150
-`pretend-magikarp-pikachu-japanese-promo-holo-150` · checked 2026-12-20 · https://alt.xyz/itm/5f3692c2-da97-40ae-847a-427bdfa9c39c/sold
+`pretend-magikarp-pikachu-japanese-promo-holo-150` · checked 2026-12-22 · https://alt.xyz/itm/5f3692c2-da97-40ae-847a-427bdfa9c39c/sold, https://alt.xyz/itm/435de117-bcd9-4eb6-ae2d-4106187db457/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-19 at $11,001
-- **PSA 9**: 5 sales, newest 2026-12-12 at $4,485
-- **PSA 8**: 1 sale, newest 2026-10-11 at $5,185
-- **PSA 7**: 2 sales, newest 2026-12-13 at $3,100
+- **PSA 10**: 16 sales, newest 2026-12-20 at $12,772
+- **PSA 9**: 15 sales, newest 2026-12-12 at $4,485
+- **PSA 8**: 14 sales, newest 2026-10-11 at $5,185
+- **PSA 7**: 6 sales, newest 2026-12-13 at $3,100
+- **PSA 6**: 1 sale, newest 2025-06-05 at $1,950
+- **PSA 5**: 1 sale, newest 2026-07-29 at $3,600
+- **PSA 4**: 2 sales, newest 2024-06-17 at $1,095
+- **PSA 2**: 2 sales, newest 2022-08-11 at $360
+- **BGS 10**: 12 sales, newest 2026-06-14 at $11,100
+- **BGS 9.5**: 9 sales, newest 2025-10-09 at $4,000
+- **BGS Black Label 10**: 1 sale, newest 2023-09-01 at $9,382
+- **PSA 8.5**: 1 sale, newest 2026-09-02 at $6,000
+- **PSA Authentic**: 4 sales, newest 2026-10-18 at $3,450
 
 ## 2015 Pokémon XY Promo Japanese Mega Campaign Business Card Charizard X Poncho Wearing Pikachu
 `poncho-wearing-pikachu-japanese-promo` · checked 2026-12-20 · https://alt.xyz/itm/6b140044-1d55-4dac-b781-04eb85770d0b/sold, https://alt.xyz/itm/9665ba76-02b7-484f-b217-7a7c09773863/sold, https://alt.xyz/itm/971147c6-3aac-48db-b812-9212d8403282/sold
