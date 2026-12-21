@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 449314 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 449447 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -89652,13 +89652,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-10-11 at $1,300
 
 ## 2014 Pokémon Black Star Promos Mega Metagross Ex Premium Collection M Metagross Ex #XY35
-`m-metagross-ex-star-promo-xy35` · checked 2026-12-20 · https://alt.xyz/itm/4aa653a2-4de8-4abe-a41b-525151b576b2/sold
+`m-metagross-ex-star-promo-xy35` · checked 2026-12-21 · https://alt.xyz/itm/4aa653a2-4de8-4abe-a41b-525151b576b2/sold, https://alt.xyz/itm/aecb06ad-c142-4beb-b735-28d907f5a336/sold
 
-- **PSA 9**: 4 sales, newest 2026-10-18 at $2,000
-- **PSA 8**: 5 sales, newest 2026-11-09 at $260
-- **PSA 7**: 6 sales, newest 2026-12-08 at $100
-- **PSA 6**: 2 sales, newest 2026-10-10 at $70
-- **PSA 1**: 4 sales, newest 2026-12-10 at $51
+- **PSA 9**: 16 sales, newest 2026-10-18 at $2,000
+- **PSA 8**: 13 sales, newest 2026-11-09 at $260
+- **PSA 7**: 14 sales, newest 2026-12-08 at $100
+- **PSA 6**: 14 sales, newest 2026-12-19 at $33
+- **PSA 5**: 6 sales, newest 2026-07-31 at $17
+- **PSA 4**: 2 sales, newest 2026-07-22 at $15
+- **PSA 3**: 3 sales, newest 2026-06-28 at $29
+- **PSA 2**: 1 sale, newest 2026-12-18 at $20
+- **PSA 1**: 8 sales, newest 2026-12-10 at $51
+- **CGC 8.5**: 5 sales, newest 2026-03-25 at $35
+- **CGC 8**: 4 sales, newest 2026-02-15 at $45
+- **CGC 7**: 3 sales, newest 2026-11-11 at $14
+- **CGC 2.5**: 1 sale, newest 2025-01-25 at $20
+- **CGC 4**: 1 sale, newest 2026-12-17 at $41
+- **CGC 6.5**: 1 sale, newest 2024-12-05 at $5
+- **CGC 7.5**: 2 sales, newest 2026-02-15 at $31
+- **PSA 7.5**: 1 sale, newest 2026-03-11 at $120
 
 ## 2014 Pokémon Black Star Promos X Yveltal Ex #XY08
 `yveltal-ex-star-promo-xy08` · checked 2026-12-20 · https://alt.xyz/itm/2bc47d6f-18d7-44cb-b36c-8ad0325752a9/sold
@@ -92091,14 +92103,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 10**: 2 sales, newest 2026-10-29 at $566
 
 ## 2014 Pokémon XY Promo Japanese J-League Soccer 2nd Print Holo Pitch's Pikachu #XYP
-`pitchs-pikachu-japanese-promo-holo-xyp` · checked 2026-12-20 · https://alt.xyz/itm/ed0ab2bf-98a3-4283-8cff-7a55095e146b/sold
+`pitchs-pikachu-japanese-promo-holo-xyp` · checked 2026-12-21 · https://alt.xyz/itm/ed0ab2bf-98a3-4283-8cff-7a55095e146b/sold, https://alt.xyz/itm/70fb0152-33f4-461d-8fbc-439ee8fd8819/sold
 
-- **PSA 10**: 7 sales, newest 2026-11-29 at $1,742
-- **PSA 9**: 5 sales, newest 2026-12-16 at $500
-- **PSA 4**: 1 sale, newest 2026-12-06 at $276
-- **PSA 3**: 1 sale, newest 2026-09-22 at $150
-- **CGC 8.5**: 2 sales, newest 2026-11-08 at $375
-- **CGC 4.5**: 1 sale, newest 2026-10-04 at $300
+- **PSA 10**: 16 sales, newest 2026-11-29 at $1,742
+- **PSA 9**: 16 sales, newest 2026-12-16 at $500
+- **PSA 8**: 10 sales, newest 2026-04-19 at $456
+- **PSA 7**: 4 sales, newest 2026-08-02 at $405
+- **PSA 6**: 5 sales, newest 2026-01-26 at $225
+- **PSA 5**: 6 sales, newest 2026-08-20 at $500
+- **PSA 4**: 2 sales, newest 2026-12-06 at $276
+- **PSA 3**: 2 sales, newest 2026-09-22 at $150
+- **CGC 10**: 1 sale, newest 2025-09-02 at $560
+- **CGC 9**: 1 sale, newest 2025-01-26 at $49
+- **CGC 8.5**: 3 sales, newest 2026-11-08 at $375
+- **BGS 10**: 3 sales, newest 2026-07-05 at $3,351
+- **BGS 9.5**: 3 sales, newest 2022-11-01 at $184
+- **CGC 4.5**: 3 sales, newest 2026-10-04 at $300
+- **SGC 10**: 1 sale, newest 2023-10-22 at $178
 
 ## 2014 Pokémon XY Promo Japanese Lizardon Mega Battle 7 Play Point Prize Greninja #XYP
 `greninja-japanese-promo-xyp` · checked 2026-12-21 · https://alt.xyz/itm/8f7899e4-593b-4287-8108-94b9f350b885/sold, https://alt.xyz/itm/5da5bd9d-b3f6-4aba-a4f4-31dde65a9d4d/sold
