@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 443073 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 443162 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -85062,11 +85062,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 2 sales, newest 2026-11-02 at $6
 
 ## 2013 Pokémon Black and White Legendary Treasures Holo Articuno #32
-`articuno-legendary-treasures-holo-32` · checked 2026-12-20 · https://alt.xyz/itm/ec5aeaba-e98e-4cb2-9965-e688f18abba3/sold
+`articuno-legendary-treasures-holo-32` · checked 2026-12-21 · https://alt.xyz/itm/ec5aeaba-e98e-4cb2-9965-e688f18abba3/sold, https://alt.xyz/itm/7ecc249b-3779-4485-9033-8a54ccedb484/sold
 
-- **PSA 9**: 1 sale, newest 2026-12-16 at $109
-- **PSA 8**: 2 sales, newest 2026-11-08 at $51
+- **PSA 10**: 16 sales, newest 2026-05-04 at $900
+- **PSA 9**: 16 sales, newest 2026-12-16 at $109
+- **PSA 8**: 16 sales, newest 2026-11-08 at $51
+- **PSA 7**: 4 sales, newest 2026-08-29 at $27
+- **PSA 6**: 4 sales, newest 2026-11-01 at $9
+- **PSA 5**: 1 sale, newest 2026-09-28 at $30
+- **PSA 4**: 2 sales, newest 2023-12-13 at $13
+- **CGC 10**: 1 sale, newest 2025-05-26 at $100
 - **CGC 9**: 1 sale, newest 2026-10-23 at $75
+- **CGC 8.5**: 3 sales, newest 2026-09-14 at $17
+- **CGC 7**: 1 sale, newest 2026-09-20 at $8
+- **CGC 7.5**: 2 sales, newest 2024-01-10 at $5
+- **CGC Authentic**: 1 sale, newest 2026-06-21 at $7
 
 ## 2013 Pokémon Black and White Legendary Treasures Holo Charizard #19
 `charizard-legendary-treasures-holo-19` · checked 2026-12-21 · https://alt.xyz/itm/b8f5eb52-f097-4a7c-9d12-f9137740451f/sold, https://alt.xyz/itm/4784079f-3b14-4aac-b0c4-6ccf87a0aa25/sold
@@ -88475,11 +88485,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 13 sales, newest 2026-11-25 at $67
 
 ## 2013 Pokémon Hanafuda Kanto September Magnemite/Sandslash
-`magnemite-sandslash-hanafuda-kanto` · checked 2026-12-20 · https://alt.xyz/itm/447bd856-b770-4139-a78d-ea57da684a9a/sold
+`magnemite-sandslash-hanafuda-kanto` · checked 2026-12-21 · https://alt.xyz/itm/447bd856-b770-4139-a78d-ea57da684a9a/sold, https://alt.xyz/itm/2dd668f5-b459-4fc0-b6e0-b35494ca427e/sold
 
-- **PSA 10**: 9 sales, newest 2026-12-07 at $75
-- **PSA 9**: 1 sale, newest 2026-10-20 at $70
-- **PSA 8**: 1 sale, newest 2026-10-20 at $52
+- **PSA 10**: 16 sales, newest 2026-12-07 at $75
+- **PSA 9**: 15 sales, newest 2026-11-10 at $47
+- **PSA 8**: 3 sales, newest 2026-10-20 at $52
+- **PSA 7**: 1 sale, newest 2025-05-04 at $20
+- **BGS 9.5**: 1 sale, newest 2024-09-16 at $26
 
 ## 2013 Pokémon Hanafuda Playing Cards Japanese October Ponyta/Rapidash
 `ponyta-rapidash-japanese-hanafuda-playing-cards` · checked 2026-12-21 · https://alt.xyz/itm/9e97f21b-92fa-4720-91cf-8289fcda8c8b/sold, https://alt.xyz/itm/0b9a4a7b-ae45-42db-b1e4-fa007bbe35e6/sold
