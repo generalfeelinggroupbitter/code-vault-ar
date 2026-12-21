@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 439934 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 439981 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -87689,9 +87689,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2025-07-31 at $66
 
 ## 2013 Pokémon Ex Battle Boost 1st Edition Japanese Magikarp #22
-`magikarp-japanese-ex-battle-boost-1st-edition-22` · checked 2026-12-20 · https://alt.xyz/itm/b13c7e6f-7dc2-47ba-95ea-9b7e4fc85bf3/sold
+`magikarp-japanese-ex-battle-boost-1st-edition-22` · checked 2026-12-21 · https://alt.xyz/itm/b13c7e6f-7dc2-47ba-95ea-9b7e4fc85bf3/sold, https://alt.xyz/itm/38be97b4-b1ec-4569-aabb-49eec43f8ad0/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-18 at $193
+- **PSA 10**: 15 sales, newest 2026-10-18 at $193
+- **PSA 9**: 16 sales, newest 2026-10-21 at $42
+- **PSA 8**: 4 sales, newest 2026-10-07 at $16
+- **PSA 7**: 1 sale, newest 2026-09-29 at $24
+- **CGC 10**: 1 sale, newest 2024-12-01 at $22
+- **CGC 9**: 1 sale, newest 2026-09-14 at $45
+- **CGC 8**: 1 sale, newest 2025-05-17 at $5
 
 ## 2013 Pokémon Ex Battle Boost 1st Edition Japanese Ninetales #13
 `ninetales-japanese-ex-battle-boost-1st-edition-13` · checked 2026-12-21 · https://alt.xyz/itm/5b84cdfd-e95e-4ca7-9593-6c9cd50d4ebb/sold, https://alt.xyz/itm/07b844aa-8894-4d54-a313-6da3a7582e3a/sold
@@ -88095,9 +88101,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-10 at $195
 
 ## 2013 Pokémon Japanese Black & White Ex Battle Boost 1st Edition Charmander-Foil #9
-`charmander-foil-japanese-ex-battle-boost-1st-edition-9` · checked 2026-12-20 · https://alt.xyz/itm/fc9b77bd-28c6-4697-a565-09ad1812dc97/sold
+`charmander-foil-japanese-ex-battle-boost-1st-edition-9` · checked 2026-12-21 · https://alt.xyz/itm/fc9b77bd-28c6-4697-a565-09ad1812dc97/sold, https://alt.xyz/itm/0bde4871-48d6-4e6a-bd3a-d9860f10d32c/sold
 
-- **PSA 9**: 2 sales, newest 2026-11-22 at $232
+- **PSA 10**: 6 sales, newest 2026-06-21 at $850
+- **PSA 9**: 5 sales, newest 2026-11-22 at $232
+- **PSA 6**: 1 sale, newest 2025-07-09 at $56
 
 ## 2013 Pokémon Japanese Black & White Ex Battle Boost 1st Edition Imakuni?-Reverse Foil #96
 `imakuni-reverse-foil-japanese-ex-battle-boost-1st-edition-reverse-holo-96` · checked 2026-12-21 · https://alt.xyz/itm/9e7c0430-7152-4650-89e0-6659e39e9908/sold, https://alt.xyz/itm/c911928e-0242-4b7d-92bf-d6848983c557/sold

@@ -11531,3 +11531,5 @@ genesect-japanese-promo-232 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last
 rayquaza-japanese-ex-battle-boost-1st-edition-reverse-holo-77 | ONEREAD-DONE | 2026-12-21 | replaced 4 sales (last 12 months + Alt's span per grade) with 18 from Alt; pop 8 grades
 machamp-japanese-megalo-cannon-1st-edition-41 | ONEREAD-DONE | 2026-12-21 | replaced 4 sales (last 12 months + Alt's span per grade) with 42 from Alt; pop 14 grades
 gyarados-japanese-ex-battle-boost-1st-edition-23 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 38 from Alt; pop 10 grades
+magikarp-japanese-ex-battle-boost-1st-edition-22 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 39 from Alt; pop 12 grades
+charmander-foil-japanese-ex-battle-boost-1st-edition-9 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 12 from Alt; pop 6 grades
