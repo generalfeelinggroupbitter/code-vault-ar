@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 443670 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 443679 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -88027,10 +88027,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-10-12 at $12
 
 ## 2013 Pokémon Ex Battle Boost 1st Edition Japanese Oshawott #29
-`oshawott-japanese-ex-battle-boost-1st-edition-29` · checked 2026-12-20 · https://alt.xyz/itm/70bcfbdf-6016-4518-8115-1112084b899d/sold
+`oshawott-japanese-ex-battle-boost-1st-edition-29` · checked 2026-12-21 · https://alt.xyz/itm/70bcfbdf-6016-4518-8115-1112084b899d/sold, https://alt.xyz/itm/8ec9bedb-9ac5-4afe-b11b-33881af8b20b/sold
 
-- **PSA 10**: 1 sale, newest 2026-09-27 at $84
-- **CGC 10**: 1 sale, newest 2026-10-17 at $60
+- **PSA 10**: 2 sales, newest 2026-12-20 at $115
+- **PSA 9**: 2 sales, newest 2026-12-15 at $30
+- **PSA 6**: 1 sale, newest 2026-09-06 at $10
+- **CGC 10**: 3 sales, newest 2026-10-17 at $60
+- **CGC 9**: 2 sales, newest 2026-10-11 at $11
+- **CGC 8.5**: 1 sale, newest 2025-06-22 at $6
 
 ## 2013 Pokémon Ex Battle Boost 1st Edition Japanese Rayquaza #77
 `rayquaza-japanese-ex-battle-boost-1st-edition-77` · checked 2026-12-21 · https://alt.xyz/itm/3d59518d-5dae-495b-8049-77a5041202fa/sold, https://alt.xyz/itm/8cec21e8-7724-4ecb-b708-6e18648ea8c7/sold
@@ -89459,7 +89463,7 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-10-22 at $1,250
 
 ## 2013 XY & XY Break Promo Japanese Collection X Collection Y Booster Box Noibat #8
-`noibat-japanese-break-promo-8` · checked 2026-12-20 · https://alt.xyz/itm/3eb3453a-4de0-4c44-99b4-4488e46aa41b/sold
+`noibat-japanese-break-promo-8` · checked 2026-12-21 · https://alt.xyz/itm/3eb3453a-4de0-4c44-99b4-4488e46aa41b/sold, https://alt.xyz/itm/e3fd0f9e-8401-4eff-96ec-9d70dac721de/sold
 
 - **CGC 10**: 1 sale, newest 2026-11-22 at $82
 - **CGC 8**: 1 sale, newest 2026-10-23 at $84

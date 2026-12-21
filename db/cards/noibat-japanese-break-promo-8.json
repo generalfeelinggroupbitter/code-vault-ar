@@ -30,8 +30,23 @@
   "Alt"
  ],
  "sources": [
-  "https://alt.xyz/itm/3eb3453a-4de0-4c44-99b4-4488e46aa41b/sold"
+  "https://alt.xyz/itm/3eb3453a-4de0-4c44-99b4-4488e46aa41b/sold",
+  "https://alt.xyz/itm/e3fd0f9e-8401-4eff-96ec-9d70dac721de/sold"
  ],
  "note": "Era sweep 2013 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
- "asOf": "2026-12-20"
+ "asOf": "2026-12-21",
+ "pop": [
+  [
+   "CGC 10",
+   4
+  ],
+  [
+   "CGC 8",
+   2
+  ],
+  [
+   "CGC Pristine 10",
+   2
+  ]
+ ]
 }
