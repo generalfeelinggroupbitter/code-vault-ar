@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 456390 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 456458 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -89939,9 +89939,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 4 sales, newest 2026-10-24 at $100
 
 ## 2014 Pokémon Gaia Volcano 1st Edition Japanese Trevenant Ex #11
-`trevenant-ex-japanese-gaia-volcano-1st-edition-11` · checked 2026-12-20 · https://alt.xyz/itm/f82ba0df-0b2d-497c-965a-9a6798ba65e6/sold
+`trevenant-ex-japanese-gaia-volcano-1st-edition-11` · checked 2026-12-22 · https://alt.xyz/itm/f82ba0df-0b2d-497c-965a-9a6798ba65e6/sold, https://alt.xyz/itm/89365efa-f124-4963-a4bb-ce737d5c6e5f/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-24 at $60
+- **PSA 10**: 16 sales, newest 2026-11-24 at $100
+- **PSA 9**: 1 sale, newest 2023-04-08 at $22
+- **CGC 10**: 4 sales, newest 2026-09-16 at $13
+- **BGS 9.5**: 2 sales, newest 2023-11-12 at $25
+- **CGC Pristine 10**: 1 sale, newest 2026-10-18 at $32
 
 ## 2014 Pokémon Gaia Volcano 1st Edition Japanese Vulpix #12
 `vulpix-japanese-gaia-volcano-1st-edition-12` · checked 2026-12-20 · https://alt.xyz/itm/c47d6f29-d89c-4480-8fb5-abdd7ae697c5/sold
@@ -93321,9 +93325,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 2 sales, newest 2025-10-05 at $405
 
 ## 2014 Pokémon XY Promo Keldeo #XY191
-`keldeo-promo-xy191` · checked 2026-12-20 · https://alt.xyz/itm/37e82372-55fb-4e6a-a81e-6668f2f6b421/sold
+`keldeo-promo-xy191` · checked 2026-12-22 · https://alt.xyz/itm/37e82372-55fb-4e6a-a81e-6668f2f6b421/sold, https://alt.xyz/itm/1d7b69f4-7cce-4d64-b7ca-559c099fd739/sold
 
-- **PSA 9**: 2 sales, newest 2026-11-29 at $76
+- **PSA 10**: 1 sale, newest 2026-01-12 at $500
+- **PSA 9**: 14 sales, newest 2026-11-29 at $76
+- **PSA 8**: 8 sales, newest 2026-10-06 at $40
+- **PSA 7**: 1 sale, newest 2024-09-23 at $20
+- **PSA 6**: 2 sales, newest 2025-05-07 at $4
+- **PSA 5**: 2 sales, newest 2023-12-24 at $6
+- **CGC 10**: 2 sales, newest 2026-04-30 at $90
+- **CGC 9**: 1 sale, newest 2026-10-25 at $25
+- **CGC 7.5**: 1 sale, newest 2025-09-09 at $2
+- **CGC Authentic**: 16 sales, newest 2026-10-11 at $7
+- **CGC Pristine 10**: 2 sales, newest 2026-12-14 at $2,000
 
 ## 2014 Pokémon XY Promo M Camerupt Ex #XY198a
 `m-camerupt-ex-promo-xy198a` · checked 2026-12-21 · https://alt.xyz/itm/5d7dcba6-aa2a-42f4-8698-2b3d73e56623/sold, https://alt.xyz/itm/c36bfc00-be02-40e6-b5ea-9bd4b842cba7/sold

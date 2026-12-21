@@ -11955,3 +11955,5 @@ mr-mime-japanese-tidal-storm-1st-edition-46 | ONEREAD-DONE | 2026-12-22 | replac
 ludicolo-japanese-5-tidal-storm-16 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 20 from Alt; pop 6 grades
 kingdra-japanese-tidal-storm-1st-edition-52 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 10 from Alt; pop 4 grades
 bidoof-japanese-tidal-storm-1st-edition-57 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 9 from Alt; pop 4 grades
+trevenant-ex-japanese-gaia-volcano-1st-edition-11 | ONEREAD-DONE | 2026-12-22 | replaced 4 sales (last 12 months + Alt's span per grade) with 24 from Alt; pop 13 grades
+keldeo-promo-xy191 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 50 from Alt; pop 23 grades
