@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 445634 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 445767 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -90783,12 +90783,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 2 sales, newest 2026-12-13 at $65
 
 ## 2014 Pokémon XY Flashfire Holo Magnezone Ex #101
-`magnezone-ex-flashfire-holo-101` · checked 2026-12-20 · https://alt.xyz/itm/e39acf12-e243-4b45-8974-61e537661be4/sold
+`magnezone-ex-flashfire-holo-101` · checked 2026-12-21 · https://alt.xyz/itm/e39acf12-e243-4b45-8974-61e537661be4/sold, https://alt.xyz/itm/711c7872-f60d-417d-b7f0-7b722db7c53b/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-15 at $15,000
-- **PSA 9**: 3 sales, newest 2026-11-22 at $248
-- **PSA 8**: 3 sales, newest 2026-11-15 at $74
+- **PSA 10**: 6 sales, newest 2026-11-15 at $15,000
+- **PSA 9**: 16 sales, newest 2026-11-22 at $248
+- **PSA 8**: 15 sales, newest 2026-11-15 at $74
+- **PSA 7**: 8 sales, newest 2026-10-12 at $40
+- **PSA 6**: 5 sales, newest 2026-12-09 at $24
+- **PSA 5**: 2 sales, newest 2026-04-19 at $13
+- **CGC 9**: 2 sales, newest 2026-01-28 at $24
+- **CGC 8.5**: 1 sale, newest 2026-09-20 at $12
+- **CGC 8**: 3 sales, newest 2026-11-01 at $21
 - **BGS 8.5**: 1 sale, newest 2026-10-18 at $60
+- **CGC 4.5**: 1 sale, newest 2026-09-06 at $8
+- **CGC Authentic**: 3 sales, newest 2026-10-13 at $17
 
 ## 2014 Pokémon XY Flashfire Holo Pokémon Fan Club #106
 `pokemon-fan-club-flashfire-holo-106` · checked 2026-12-20 · https://alt.xyz/itm/102dc699-b3f9-47af-9430-6e1c0ebc6ae3/sold
@@ -90804,13 +90812,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-12-05 at $76
 
 ## 2014 Pokémon XY Flashfire Kangaskhan Ex #103
-`kangaskhan-ex-flashfire-103` · checked 2026-12-20 · https://alt.xyz/itm/0caba59f-3ea9-47cb-a395-58d474272123/sold
+`kangaskhan-ex-flashfire-103` · checked 2026-12-21 · https://alt.xyz/itm/0caba59f-3ea9-47cb-a395-58d474272123/sold, https://alt.xyz/itm/c6a2b0ea-7c89-4903-a0f5-7fa319b36a28/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-25 at $17,400
-- **PSA 9**: 3 sales, newest 2026-10-29 at $500
-- **PSA 8**: 5 sales, newest 2026-11-15 at $72
-- **PSA 7**: 3 sales, newest 2026-10-28 at $75
-- **CGC 8.5**: 1 sale, newest 2026-10-14 at $155
+- **PSA 10**: 16 sales, newest 2026-10-25 at $17,400
+- **PSA 9**: 15 sales, newest 2026-10-29 at $500
+- **PSA 8**: 16 sales, newest 2026-11-15 at $72
+- **PSA 7**: 13 sales, newest 2026-10-28 at $75
+- **PSA 6**: 10 sales, newest 2026-08-16 at $35
+- **PSA 5**: 2 sales, newest 2026-05-16 at $25
+- **PSA 4**: 2 sales, newest 2026-05-01 at $9
+- **PSA 2**: 2 sales, newest 2026-08-13 at $10
+- **PSA 1**: 2 sales, newest 2026-09-16 at $70
+- **CGC 9**: 1 sale, newest 2025-11-23 at $97
+- **CGC 8.5**: 4 sales, newest 2026-10-14 at $155
+- **CGC 8**: 1 sale, newest 2026-05-16 at $30
+- **CGC 7**: 1 sale, newest 2026-11-22 at $31
+- **BGS 8**: 2 sales, newest 2026-10-28 at $46
+- **CGC 5**: 1 sale, newest 2025-11-12 at $20
+- **CGC 6**: 1 sale, newest 2025-10-04 at $17
+- **CGC 7.5**: 2 sales, newest 2026-10-18 at $28
+- **CGC Authentic**: 1 sale, newest 2025-11-09 at $13
+- **PSA 8.5**: 1 sale, newest 2026-07-31 at $92
 
 ## 2014 Pokémon XY Flashfire M Charizard Ex #13
 `m-charizard-ex-flashfire-13` · checked 2026-12-20 · https://alt.xyz/itm/0090390e-f994-4216-8345-824834bb4330/sold

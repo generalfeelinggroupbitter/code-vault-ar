@@ -11668,3 +11668,5 @@ m-charizard-ex-flashfire-108 | ONEREAD-DONE | 2026-12-21 | replaced 94 sales (la
 mega-blaziken-ex-star-promo-xy86 | ONEREAD-DONE | 2026-12-21 | replaced 7 sales (last 12 months + Alt's span per grade) with 83 from Alt; pop 15 grades
 cosplay-pikachu-japanese-illustration-collection-promo-99 | ONEREAD-DONE | 2026-12-21 | replaced 25 sales (last 12 months + Alt's span per grade) with 95 from Alt; pop 26 grades
 torchic-furious-fists-staff-holo-12 | ONEREAD-DONE | 2026-12-21 | replaced 13 sales (last 12 months + Alt's span per grade) with 66 from Alt; pop 14 grades
+magnezone-ex-flashfire-holo-101 | ONEREAD-DONE | 2026-12-21 | replaced 10 sales (last 12 months + Alt's span per grade) with 63 from Alt; pop 26 grades
+kangaskhan-ex-flashfire-103 | ONEREAD-DONE | 2026-12-21 | replaced 13 sales (last 12 months + Alt's span per grade) with 93 from Alt; pop 29 grades
