@@ -11821,3 +11821,5 @@ aggron-ex-japanese-gaia-volcano-1st-edition-75 | ONEREAD-DONE | 2026-12-22 | rep
 kingdra-r-japanese-5-tidal-storm-53 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 18 from Alt; pop 10 grades
 teammates-japanese-5-gaia-volcano-77 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 10 from Alt; pop 10 grades
 torchic-japanese-gaia-volcano-1st-edition-17 | ONEREAD-DONE | 2026-12-22 | replaced 11 sales (last 12 months + Alt's span per grade) with 29 from Alt; pop 5 grades
+pyroar-star-promo-xy26 | ONEREAD-DONE | 2026-12-22 | replaced 4 sales (last 12 months + Alt's span per grade) with 12 from Alt; pop 7 grades
+kingdra-star-promo-prerelease-xy39 | ONEREAD-DONE | 2026-12-22 | replaced 7 sales (last 12 months + Alt's span per grade) with 69 from Alt; pop 22 grades

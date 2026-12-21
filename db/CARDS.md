@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 453063 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 453133 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -90900,13 +90900,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 1 sale, newest 2026-10-05 at $55
 
 ## 2014 Pokémon XY Black Star Promo Primal Clash Prerelease Kingdra #XY39
-`kingdra-star-promo-prerelease-xy39` · checked 2026-12-20 · https://alt.xyz/itm/07125107-339d-4b2f-8883-ad706e4b07e5/sold
+`kingdra-star-promo-prerelease-xy39` · checked 2026-12-22 · https://alt.xyz/itm/07125107-339d-4b2f-8883-ad706e4b07e5/sold, https://alt.xyz/itm/8e412634-9aa7-455e-9d0e-b785397e504b/sold
 
-- **PSA 8**: 3 sales, newest 2026-11-18 at $400
-- **PSA 6**: 1 sale, newest 2026-11-08 at $71
-- **CGC 9**: 1 sale, newest 2026-10-02 at $88
-- **CGC 8**: 1 sale, newest 2026-12-19 at $220
-- **BGS 9**: 1 sale, newest 2026-10-04 at $350
+- **PSA 9**: 12 sales, newest 2026-09-19 at $499
+- **PSA 8**: 7 sales, newest 2026-11-18 at $400
+- **PSA 7**: 5 sales, newest 2026-08-09 at $150
+- **PSA 6**: 2 sales, newest 2026-11-08 at $71
+- **CGC 10**: 2 sales, newest 2025-07-25 at $140
+- **CGC 9.5**: 3 sales, newest 2026-06-25 at $175
+- **CGC 9**: 13 sales, newest 2026-10-02 at $88
+- **CGC 8.5**: 12 sales, newest 2026-02-21 at $25
+- **CGC 8**: 4 sales, newest 2026-12-19 at $220
+- **BGS 9**: 3 sales, newest 2026-10-04 at $350
+- **BGS 8.5**: 1 sale, newest 2025-11-13 at $26
+- **CGC 7.5**: 4 sales, newest 2026-07-11 at $80
+- **CGC Pristine 10**: 1 sale, newest 2026-04-20 at $369
 
 ## 2014 Pokémon XY Black Star Promo Primal Kyogre Collection Holo Kyogre #XY51
 `kyogre-star-primal-collection-promo-holo-xy51` · checked 2026-12-21 · https://alt.xyz/itm/cb94a59d-803f-4a56-a9df-5d5c58ef6b68/sold, https://alt.xyz/itm/1f8bf8bb-9f45-47c0-82f2-0877ebc8f1fb/sold
@@ -93322,10 +93330,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 8**: 5 sales, newest 2026-08-30 at $113
 
 ## 2014 Star Pokémon XY Black Promos Pyroar #XY26
-`pyroar-star-promo-xy26` · checked 2026-12-20 · https://alt.xyz/itm/727ed36d-14a8-4c60-82e0-d4d9225a8cb9/sold
+`pyroar-star-promo-xy26` · checked 2026-12-22 · https://alt.xyz/itm/727ed36d-14a8-4c60-82e0-d4d9225a8cb9/sold, https://alt.xyz/itm/09c84d2c-7d4a-4429-a5cf-ec5ba04b5ba1/sold
 
-- **PSA 9**: 3 sales, newest 2026-10-18 at $450
-- **PSA 8**: 1 sale, newest 2026-12-10 at $50
+- **PSA 10**: 3 sales, newest 2024-02-01 at $37
+- **PSA 9**: 4 sales, newest 2026-10-18 at $450
+- **PSA 8**: 2 sales, newest 2026-12-10 at $50
+- **PSA 7**: 1 sale, newest 2026-12-10 at $40
+- **PSA 6**: 1 sale, newest 2025-06-08 at $10
+- **PSA 5**: 1 sale, newest 2025-08-29 at $13
 
 ## 2014 Star Pokémon XY Black Promos Regigigas #XY82
 `regigigas-star-promo-xy82` · checked 2026-12-22 · https://alt.xyz/itm/812bbf42-e41e-40be-9ae4-c690d26c0525/sold, https://alt.xyz/itm/0eac2d41-75ce-4d0f-b675-317712adf85f/sold
