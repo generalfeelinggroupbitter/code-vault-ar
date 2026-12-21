@@ -11999,3 +11999,5 @@ kyogre-ex-primal-clash-148 | ONEREAD-DONE | 2026-12-22 | replaced 52 sales (last
 groudon-ex-primal-clash-150 | ONEREAD-DONE | 2026-12-22 | replaced 72 sales (last 12 months + Alt's span per grade) with 158 from Alt; pop 39 grades
 gallade-ex-99 | ONEREAD-DONE | 2026-12-22 | replaced 17 sales (last 12 months + Alt's span per grade) with 83 from Alt; pop 25 grades
 gengar-breakthrough-cosmos-holo-60 | ONEREAD-DONE | 2026-12-22 | replaced 26 sales (last 12 months + Alt's span per grade) with 160 from Alt; pop 34 grades
+arceus-star-promo-xy83 | ONEREAD-DONE | 2026-12-22 | replaced 23 sales (last 12 months + Alt's span per grade) with 105 from Alt; pop 31 grades
+zekrom-star-promo-xy76 | ONEREAD-DONE | 2026-12-22 | replaced 55 sales (last 12 months + Alt's span per grade) with 132 from Alt; pop 31 grades

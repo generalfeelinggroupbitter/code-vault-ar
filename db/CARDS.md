@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 458139 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 458298 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -96648,15 +96648,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 1 sale, newest 2026-10-18 at $288
 
 ## 2015 Pokémon XY Black Star Promos Arceus #XY83
-`arceus-star-promo-xy83` · checked 2026-12-20 · https://alt.xyz/itm/9c7caf05-e8d1-4440-9ed6-0d2c0e377869/sold
+`arceus-star-promo-xy83` · checked 2026-12-22 · https://alt.xyz/itm/9c7caf05-e8d1-4440-9ed6-0d2c0e377869/sold, https://alt.xyz/itm/c0dc3c93-3b3e-4be3-aee6-ff33cb712402/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-05 at $56,582
-- **PSA 9**: 6 sales, newest 2026-11-17 at $1,200
-- **PSA 8**: 5 sales, newest 2026-12-08 at $350
-- **PSA 7**: 5 sales, newest 2026-11-28 at $140
-- **PSA 6**: 2 sales, newest 2026-11-03 at $140
-- **PSA 1**: 2 sales, newest 2026-10-17 at $89
+- **PSA 10**: 6 sales, newest 2026-11-05 at $56,582
+- **PSA 9**: 16 sales, newest 2026-11-17 at $1,200
+- **PSA 8**: 15 sales, newest 2026-12-08 at $350
+- **PSA 7**: 16 sales, newest 2026-11-28 at $140
+- **PSA 6**: 16 sales, newest 2026-11-03 at $140
+- **PSA 5**: 2 sales, newest 2026-12-20 at $50
+- **PSA 4**: 2 sales, newest 2025-05-19 at $20
+- **PSA 1**: 3 sales, newest 2026-10-17 at $89
+- **CGC 9**: 2 sales, newest 2026-04-21 at $110
+- **CGC 8.5**: 11 sales, newest 2026-06-20 at $37
+- **CGC 8**: 10 sales, newest 2026-06-11 at $50
+- **CGC 4**: 1 sale, newest 2026-08-16 at $18
+- **CGC 6.5**: 1 sale, newest 2026-02-03 at $27
+- **CGC 7.5**: 2 sales, newest 2025-07-24 at $20
 - **PSA 7.5**: 1 sale, newest 2026-10-09 at $160
+- **TAG 7.5**: 1 sale, newest 2025-12-11 at $36
 
 ## 2015 Pokémon XY Black Star Promos Breakthrough Celebi #XY93
 `celebi-star-promo-xy93` · checked 2026-12-20 · https://alt.xyz/itm/5340ba8d-cb0f-47cf-b438-1c0e049bb9c6/sold
@@ -96712,20 +96721,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-10-14 at $375
 
 ## 2015 Pokémon XY Black Star Promos Zekrom #XY76
-`zekrom-star-promo-xy76` · checked 2026-12-20 · https://alt.xyz/itm/6525ed3d-f40d-49ea-8ef0-f64be19e7e2f/sold
+`zekrom-star-promo-xy76` · checked 2026-12-22 · https://alt.xyz/itm/6525ed3d-f40d-49ea-8ef0-f64be19e7e2f/sold, https://alt.xyz/itm/06cbcf17-c819-4125-b38c-a9d875fc9bb7/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-06 at $22,200
-- **PSA 9**: 5 sales, newest 2026-11-01 at $1,740
-- **PSA 8**: 16 sales, newest 2026-12-16 at $299
-- **PSA 7**: 5 sales, newest 2026-11-25 at $178
-- **PSA 6**: 13 sales, newest 2026-12-08 at $110
-- **PSA 5**: 1 sale, newest 2026-12-10 at $56
-- **PSA 3**: 1 sale, newest 2026-09-30 at $60
-- **PSA 1**: 4 sales, newest 2026-12-17 at $146
-- **CGC 9**: 2 sales, newest 2026-11-02 at $600
-- **CGC 8.5**: 2 sales, newest 2026-12-18 at $140
-- **CGC 8**: 3 sales, newest 2026-11-30 at $103
-- **CGC 6.5**: 1 sale, newest 2026-12-06 at $70
+- **PSA 10**: 6 sales, newest 2026-12-06 at $22,200
+- **PSA 9**: 15 sales, newest 2026-11-01 at $1,740
+- **PSA 8**: 15 sales, newest 2026-12-16 at $299
+- **PSA 7**: 15 sales, newest 2026-11-25 at $178
+- **PSA 6**: 15 sales, newest 2026-12-08 at $110
+- **PSA 5**: 5 sales, newest 2026-12-10 at $56
+- **PSA 4**: 5 sales, newest 2026-10-19 at $37
+- **PSA 3**: 2 sales, newest 2026-09-30 at $60
+- **PSA 1**: 12 sales, newest 2026-12-17 at $146
+- **CGC 10**: 3 sales, newest 2026-04-19 at $1,010
+- **CGC 9**: 6 sales, newest 2026-11-02 at $600
+- **CGC 8.5**: 11 sales, newest 2026-12-18 at $140
+- **CGC 8**: 11 sales, newest 2026-11-30 at $103
+- **CGC 7**: 2 sales, newest 2026-04-15 at $80
+- **CGC 3.5**: 1 sale, newest 2025-01-12 at $14
+- **CGC 4**: 1 sale, newest 2026-09-20 at $25
+- **CGC 5.5**: 1 sale, newest 2026-08-02 at $38
+- **CGC 6.5**: 2 sales, newest 2026-12-06 at $70
+- **CGC 7.5**: 2 sales, newest 2026-09-05 at $150
+- **CGC Authentic**: 2 sales, newest 2026-08-23 at $49
 
 ## 2015 Pokémon XY Blue Shock Japanese 1st Edition Holo Gengar #24
 `gengar-japanese-blue-shock-1st-edition-holo-24` · checked 2026-12-20 · https://alt.xyz/itm/41e06d74-eec4-4118-b7a4-bd94fcad7279/sold

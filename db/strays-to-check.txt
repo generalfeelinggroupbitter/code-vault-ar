@@ -2616,3 +2616,8 @@ gallade-ex-99 | PSA 10 | $59 | 2022-01-04 | Alt-reported eBay (auction) | grade 
 gengar-breakthrough-cosmos-holo-60 | CGC 9 | $16 | 2025-08-23 | Alt-reported eBay (auction) | grade median $70 | OPEN
 gengar-breakthrough-cosmos-holo-60 | CGC 8 | $7 | 2024-07-07 | Alt-reported eBay (auction) | grade median $38 | OPEN
 gengar-breakthrough-cosmos-holo-60 | CGC 9 | $16 | 2023-10-12 | Alt-reported eBay (auction) | grade median $70 | OPEN
+arceus-star-promo-xy83 | CGC 8.5 | $11 | 2024-06-07 | Alt-reported eBay (auction) | grade median $50 | OPEN
+zekrom-star-promo-xy76 | CGC 8 | $18 | 2024-12-21 | Alt-reported eBay (best offer) | grade median $103 | OPEN
+zekrom-star-promo-xy76 | CGC 8 | $18 | 2024-11-05 | Alt-reported eBay (auction) | grade median $103 | OPEN
+zekrom-star-promo-xy76 | PSA 10 | $72 | 2023-06-08 | Alt-reported Goldin (auction) | grade median $9,147 | OPEN
+zekrom-star-promo-xy76 | PSA 10 | $250 | 2022-03-30 | Alt-reported eBay (best offer) | grade median $9,147 | OPEN
