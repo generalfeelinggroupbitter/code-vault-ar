@@ -11636,3 +11636,5 @@ kyurem-legendary-treasures-holo-43 | ONEREAD-DONE | 2026-12-21 | replaced 2 sale
 elesa-japanese-shiny-collection-20 | MACHINE-FAIL | 2026-12-21 | no exact match in Alt search; Alt showed: nothing
 noibat-japanese-break-promo-8 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 2 from Alt; pop 3 grades
 oshawott-japanese-ex-battle-boost-1st-edition-29 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 11 from Alt; pop 10 grades
+froakie-japanese-card-game-beginning-set-12 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 5 from Alt; pop 5 grades
+wigglytuff-u-japanese-collection-first-43 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 3 from Alt; pop 9 grades

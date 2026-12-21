@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 443679 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 443683 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -87791,9 +87791,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6**: 1 sale, newest 2026-10-31 at $129
 
 ## 2013 Pokémon Card Game XY Beginning Set Japanese Froakie #012
-`froakie-japanese-card-game-beginning-set-12` · checked 2026-12-20 · https://alt.xyz/itm/21773109-2994-4c86-be47-aa0b2b28df6e/sold
+`froakie-japanese-card-game-beginning-set-12` · checked 2026-12-21 · https://alt.xyz/itm/21773109-2994-4c86-be47-aa0b2b28df6e/sold, https://alt.xyz/itm/fd550474-806f-4b5a-8a73-07f8155d804f/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-22 at $61
+- **PSA 10**: 4 sales, newest 2026-11-22 at $61
+- **CGC 10**: 1 sale, newest 2026-10-18 at $42
 
 ## 2013 Pokémon Card Game XY Beginning Set Japanese Greninja #014
 `greninja-japanese-card-game-beginning-set-14` · checked 2026-12-21 · https://alt.xyz/itm/fc70c958-ec87-467f-8451-559564d3dc11/sold, https://alt.xyz/itm/bae8dc08-cfb1-4540-98eb-b6a800c801b8/sold
@@ -87940,10 +87941,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-09-27 at $43
 
 ## 2013 Pokémon Collection Y First Edition Japanese Wigglytuff U #43
-`wigglytuff-u-japanese-collection-first-43` · checked 2026-12-20 · https://alt.xyz/itm/80017736-d7c5-418f-bb63-05e8f2cb7e9a/sold
+`wigglytuff-u-japanese-collection-first-43` · checked 2026-12-21 · https://alt.xyz/itm/80017736-d7c5-418f-bb63-05e8f2cb7e9a/sold, https://alt.xyz/itm/307998cf-ddbf-49c6-a275-2cc6725bdc3a/sold
 
 - **PSA 10**: 1 sale, newest 2026-11-05 at $75
 - **PSA 9**: 1 sale, newest 2026-11-05 at $51
+- **CGC 10**: 1 sale, newest 2025-01-01 at $15
 
 ## 2013 Pokémon Collection Y First Edition Japanese Yveltal #63
 `yveltal-japanese-collection-first-63` · checked 2026-12-21 · https://alt.xyz/itm/7d6afb75-3676-4813-9d05-04348352a40b/sold, https://alt.xyz/itm/63a583e3-4c5d-4474-9473-c71f8d40668d/sold
