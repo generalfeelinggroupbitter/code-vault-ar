@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 449183 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 449228 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -91049,9 +91049,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 5 sales, newest 2026-12-04 at $100
 
 ## 2014 Pokémon XY Flashfire Promo Jumbo M Charizard Ex #69
-`m-charizard-ex-flashfire-promo-69` · checked 2026-12-20 · https://alt.xyz/itm/98269a62-377d-47b6-967e-58e343e6d927/sold
+`m-charizard-ex-flashfire-promo-69` · checked 2026-12-21 · https://alt.xyz/itm/98269a62-377d-47b6-967e-58e343e6d927/sold, https://alt.xyz/itm/e0a2ff71-ba26-46c1-8ebc-0cc33ae8feb6/sold
 
-- **PSA 8**: 1 sale, newest 2026-11-27 at $2,199
+- **PSA 8**: 6 sales, newest 2026-11-27 at $2,199
+- **PSA 7**: 2 sales, newest 2025-10-04 at $470
+- **PSA 6**: 2 sales, newest 2024-12-07 at $100
+- **PSA 5**: 2 sales, newest 2023-02-27 at $325
+- **PSA 4**: 1 sale, newest 2024-01-06 at $125
 - **BGS 8**: 1 sale, newest 2026-12-10 at $912
 
 ## 2014 Pokémon XY Flashfire Russian Charizard Ex #100
@@ -91949,11 +91953,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2025-01-10 at $270
 
 ## 2014 Pokémon XY Phantom Gate Japanese 1st Edition M Gengar Ex #97
-`m-gengar-ex-japanese-phantom-gate-1st-edition-97` · checked 2026-12-20 · https://alt.xyz/itm/e882fe66-d533-43fc-9ec0-9c256ce25cd0/sold
+`m-gengar-ex-japanese-phantom-gate-1st-edition-97` · checked 2026-12-21 · https://alt.xyz/itm/e882fe66-d533-43fc-9ec0-9c256ce25cd0/sold, https://alt.xyz/itm/712df842-4e52-404a-842b-df32685df5cc/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-15 at $1,625
-- **PSA 9**: 1 sale, newest 2026-10-29 at $530
-- **PSA 6**: 1 sale, newest 2026-10-18 at $600
+- **PSA 10**: 16 sales, newest 2026-12-20 at $1,175
+- **PSA 9**: 8 sales, newest 2026-10-29 at $530
+- **PSA 8**: 6 sales, newest 2026-04-05 at $405
+- **PSA 7**: 1 sale, newest 2025-07-19 at $255
+- **PSA 6**: 2 sales, newest 2026-10-18 at $600
+- **PSA 5**: 1 sale, newest 2026-01-20 at $123
+- **BGS 10**: 1 sale, newest 2025-04-27 at $1,036
+- **BGS 9.5**: 1 sale, newest 2024-07-22 at $186
+- **BGS 9**: 1 sale, newest 2024-01-07 at $61
+- **CGC 7.5**: 1 sale, newest 2024-05-31 at $102
 
 ## 2014 Pokémon XY Phantom Gate Japanese 1st Edition Malamar #91
 `malamar-japanese-phantom-gate-1st-edition-91` · checked 2026-12-20 · https://alt.xyz/itm/b899826f-17d5-46a3-bb25-7ddc70e66cbd/sold
