@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 435452 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 435488 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -87053,9 +87053,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-22 at $61
 
 ## 2013 Pokémon Card Game XY Beginning Set Japanese Greninja #014
-`greninja-japanese-card-game-beginning-set-14` · checked 2026-12-20 · https://alt.xyz/itm/fc70c958-ec87-467f-8451-559564d3dc11/sold
+`greninja-japanese-card-game-beginning-set-14` · checked 2026-12-21 · https://alt.xyz/itm/fc70c958-ec87-467f-8451-559564d3dc11/sold, https://alt.xyz/itm/bae8dc08-cfb1-4540-98eb-b6a800c801b8/sold
 
-- **PSA 10**: 1 sale, newest 2026-09-24 at $1,375
+- **PSA 10**: 4 sales, newest 2026-09-24 at $1,375
 - **PSA 9**: 1 sale, newest 2026-10-04 at $120
 
 ## 2013 Pokémon Card Game XY Beginning Set Japanese Snorlax #026
@@ -87682,10 +87682,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-05 at $71
 
 ## 2013 Pokémon Japanese XY X Venusaur Ex #61
-`venusaur-ex-japanese-61` · checked 2026-12-20 · https://alt.xyz/itm/12227e09-637c-4c4a-bf87-1d8cfde87f60/sold
+`venusaur-ex-japanese-61` · checked 2026-12-21 · https://alt.xyz/itm/12227e09-637c-4c4a-bf87-1d8cfde87f60/sold, https://alt.xyz/itm/23037555-6e7f-4e97-bc10-d8d603f96c08/sold
 
-- **PSA 10**: 10 sales, newest 2026-12-19 at $900
-- **PSA 9**: 2 sales, newest 2026-10-27 at $242
+- **PSA 10**: 16 sales, newest 2026-12-19 at $900
+- **PSA 9**: 15 sales, newest 2026-10-27 at $242
+- **PSA 8**: 5 sales, newest 2026-09-05 at $70
+- **PSA 6**: 1 sale, newest 2023-09-24 at $24
+- **PSA 4**: 1 sale, newest 2026-05-09 at $61
+- **CGC 10**: 2 sales, newest 2026-08-20 at $250
+- **CGC 9.5**: 1 sale, newest 2025-08-14 at $120
+- **CGC 9**: 1 sale, newest 2026-06-25 at $60
+- **CGC 8.5**: 1 sale, newest 2026-08-30 at $55
+- **BGS 9**: 1 sale, newest 2023-11-12 at $74
+- **CGC Authentic**: 1 sale, newest 2025-03-16 at $34
 
 ## 2013 Pokémon Japanese XY X-1st Edition M Venusaur Ex #2
 `m-venusaur-ex-japanese-1st-edition-2` · checked 2026-12-20 · https://alt.xyz/itm/65415a73-5ad5-41f7-b309-79973edcbf06/sold
