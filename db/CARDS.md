@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 454847 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 454886 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -90419,10 +90419,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 2 sales, newest 2026-11-10 at $94
 
 ## 2014 Pokémon Scrap Special Illustration Excitement To Connect! "Super Himitsukichi" #2
-`excitement-to-connect-super-himitsukichi-scrap-2` · checked 2026-12-20 · https://alt.xyz/itm/22df8039-35e4-46e6-931a-61a079e6bdaa/sold
+`excitement-to-connect-super-himitsukichi-scrap-2` · checked 2026-12-22 · https://alt.xyz/itm/22df8039-35e4-46e6-931a-61a079e6bdaa/sold, https://alt.xyz/itm/57c86af8-4aaf-4cdf-9a46-1dea24a50f21/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-18 at $200
-- **PSA 9**: 1 sale, newest 2026-10-17 at $100
+- **PSA 10**: 15 sales, newest 2026-11-18 at $200
+- **PSA 9**: 7 sales, newest 2026-10-17 at $100
+- **PSA 8**: 2 sales, newest 2025-07-01 at $13
+- **PSA 7**: 1 sale, newest 2024-05-19 at $11
 
 ## 2014 Pokémon Scrap Special Illustration Hoenn Region Full of Nature #5
 `hoenn-region-full-of-nature-scrap-5` · checked 2026-12-22 · https://alt.xyz/itm/be9e8ff2-065b-4141-acf4-cbd877bc2e3a/sold, https://alt.xyz/itm/5c2b4b6a-41ce-4643-9f8f-c3e084427830/sold
@@ -90796,10 +90798,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-07-11 at $175
 
 ## 2014 Pokémon XY 5 Tidal Storm Unlimited Japanese Gardevoir Ex #51
-`gardevoir-ex-japanese-5-tidal-storm-51` · checked 2026-12-20 · https://alt.xyz/itm/7403efce-17f5-40a7-941a-f8630268f030/sold
+`gardevoir-ex-japanese-5-tidal-storm-51` · checked 2026-12-22 · https://alt.xyz/itm/7403efce-17f5-40a7-941a-f8630268f030/sold, https://alt.xyz/itm/b846d950-8837-4192-b978-de160377263a/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-22 at $65
+- **PSA 10**: 15 sales, newest 2026-11-22 at $65
+- **PSA 9**: 1 sale, newest 2025-10-23 at $40
+- **PSA 7**: 1 sale, newest 2026-09-27 at $20
+- **CGC 10**: 1 sale, newest 2026-05-20 at $60
+- **CGC 9**: 1 sale, newest 2026-01-20 at $23
 - **BGS 10**: 1 sale, newest 2026-12-17 at $203
+- **CGC Pristine 10**: 1 sale, newest 2026-11-29 at $55
 
 ## 2014 Pokémon XY 5 Tidal Storm Unlimited Japanese Kingdra R #53
 `kingdra-r-japanese-5-tidal-storm-53` · checked 2026-12-22 · https://alt.xyz/itm/8265d757-e5df-4063-825e-a71f46967e14/sold, https://alt.xyz/itm/e4b09783-41d8-45ee-aa0d-aa60b4fca859/sold
