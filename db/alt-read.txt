@@ -11381,3 +11381,5 @@ team-flare-grunt-japanese-promo-xyp | ONEREAD-DONE | 2026-12-21 | replaced 3 sal
 hoopa-japanese-clash-of-ages-promo-155 | ONEREAD-DONE | 2026-12-21 | replaced 4 sales (last 12 months + Alt's span per grade) with 34 from Alt; pop 15 grades
 dusknoir-japanese-megalo-cannon-bw9-holo-85 | ONEREAD-DONE | 2026-12-21 | replaced 5 sales (last 12 months + Alt's span per grade) with 13 from Alt; pop 7 grades
 jirachi-ex-japanese-megalo-cannon-1st-edition-79 | ONEREAD-DONE | 2026-12-21 | replaced 9 sales (last 12 months + Alt's span per grade) with 48 from Alt; pop 22 grades
+darkrai-ex-japanese-promo-bwp | ONEREAD-DONE | 2026-12-21 | replaced 7 sales (last 12 months + Alt's span per grade) with 29 from Alt; pop 14 grades
+victini-japanese-promo-holo-234 | ONEREAD-DONE | 2026-12-21 | replaced 5 sales (last 12 months + Alt's span per grade) with 24 from Alt; pop 13 grades

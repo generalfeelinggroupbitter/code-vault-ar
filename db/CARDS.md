@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 434701 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 434742 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -86706,15 +86706,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 3 sales, newest 2024-10-16 at $807
 
 ## 2013 Pokémon Black and White Promos Japanese Battle Carnival Spring Darkrai Ex #BWP
-`darkrai-ex-japanese-promo-bwp` · checked 2026-12-20 · https://alt.xyz/itm/2dc19132-60e7-4987-96f1-8886d83bf5cc/sold
+`darkrai-ex-japanese-promo-bwp` · checked 2026-12-21 · https://alt.xyz/itm/2dc19132-60e7-4987-96f1-8886d83bf5cc/sold, https://alt.xyz/itm/95c0e60d-cef3-4a4a-b674-62f2b98b2f5d/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-17 at $1,021
-- **PSA 9**: 1 sale, newest 2026-09-24 at $317
+- **PSA 10**: 15 sales, newest 2026-12-17 at $1,021
+- **PSA 9**: 3 sales, newest 2026-09-24 at $317
+- **PSA 8**: 2 sales, newest 2025-11-22 at $46
+- **PSA 7**: 1 sale, newest 2026-02-11 at $159
+- **PSA 6**: 2 sales, newest 2026-07-22 at $175
+- **CGC 10**: 2 sales, newest 2025-04-20 at $175
+- **CGC 9**: 1 sale, newest 2024-07-11 at $100
+- **CGC 8.5**: 2 sales, newest 2026-08-01 at $300
+- **CGC 6**: 1 sale, newest 2026-07-20 at $35
 
 ## 2013 Pokémon Black and White Promos Japanese Mewtwo Vs Genesect Deck Kit Purchase Holo Victini #234
-`victini-japanese-promo-holo-234` · checked 2026-12-20 · https://alt.xyz/itm/f6f9d664-2c6a-4d97-bc2e-8363b7d06cde/sold
+`victini-japanese-promo-holo-234` · checked 2026-12-21 · https://alt.xyz/itm/f6f9d664-2c6a-4d97-bc2e-8363b7d06cde/sold, https://alt.xyz/itm/02de6827-5c76-465c-a185-1d3b716b7bf9/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-08 at $1,350
+- **PSA 10**: 15 sales, newest 2026-12-08 at $1,350
+- **PSA 9**: 4 sales, newest 2026-07-02 at $374
+- **PSA 8**: 1 sale, newest 2022-02-13 at $29
+- **CGC 7.5**: 2 sales, newest 2026-08-23 at $48
+- **CGC Pristine 10**: 1 sale, newest 2026-08-28 at $850
+- **PSA Authentic**: 1 sale, newest 2026-08-30 at $3,000
 
 ## 2013 Pokémon Black and White Shiny Collection Japanese 1st Edition Emolga #23
 `emolga-japanese-shiny-collection-1st-edition-23` · checked 2026-12-20 · https://alt.xyz/itm/244fa34c-fab9-4920-847d-dc4d1cce9b17/sold
