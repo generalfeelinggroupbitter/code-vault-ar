@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 453133 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 453183 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -89758,10 +89758,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-05 at $160
 
 ## 2014 Pokémon Gaia Volcano 1st Edition Japanese Primal Groudon Ex #40
-`primal-groudon-ex-japanese-gaia-volcano-1st-edition-40` · checked 2026-12-20 · https://alt.xyz/itm/6f062e66-d7a5-468a-8688-90bd93f3359f/sold
+`primal-groudon-ex-japanese-gaia-volcano-1st-edition-40` · checked 2026-12-22 · https://alt.xyz/itm/6f062e66-d7a5-468a-8688-90bd93f3359f/sold, https://alt.xyz/itm/43ec6698-a1ca-4ae8-aeab-472fcde4a060/sold
 
-- **PSA 10**: 10 sales, newest 2026-12-11 at $174
-- **PSA 9**: 2 sales, newest 2026-12-17 at $52
+- **PSA 10**: 13 sales, newest 2026-12-11 at $174
+- **PSA 9**: 9 sales, newest 2026-12-17 at $52
+- **PSA 8**: 3 sales, newest 2026-12-20 at $41
+- **PSA 5**: 1 sale, newest 2026-08-15 at $50
+- **CGC 10**: 3 sales, newest 2025-11-23 at $43
+- **BGS 9.5**: 1 sale, newest 2023-11-12 at $43
+- **CGC Pristine 10**: 2 sales, newest 2026-04-30 at $240
 
 ## 2014 Pokémon Gaia Volcano 1st Edition Japanese Sceptile #6
 `sceptile-japanese-gaia-volcano-1st-edition-6` · checked 2026-12-20 · https://alt.xyz/itm/fba651d6-f1cf-435f-877d-6cf25d88e912/sold
@@ -93438,10 +93443,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-11-16 at $100
 
 ## 2014 XY & XY Break Promo Japanese Battle Festa 2014 Gengar Spirit Link #55
-`gengar-spirit-link-japanese-break-promo-55` · checked 2026-12-20 · https://alt.xyz/itm/e6bb6b00-3815-4008-8bc4-4268e02a71c7/sold
+`gengar-spirit-link-japanese-break-promo-55` · checked 2026-12-22 · https://alt.xyz/itm/e6bb6b00-3815-4008-8bc4-4268e02a71c7/sold, https://alt.xyz/itm/c8ae4161-9203-44a6-80f0-825ed41b0402/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-19 at $124
-- **PSA 9**: 2 sales, newest 2026-11-25 at $100
+- **PSA 10**: 16 sales, newest 2026-12-19 at $132
+- **PSA 9**: 11 sales, newest 2026-12-20 at $60
+- **PSA 8**: 2 sales, newest 2026-06-21 at $47
+- **PSA 7**: 9 sales, newest 2026-06-22 at $75
+- **CGC 9**: 6 sales, newest 2026-06-21 at $186
+- **CGC 8.5**: 2 sales, newest 2026-03-03 at $30
+- **CGC Pristine 10**: 2 sales, newest 2026-11-24 at $115
 
 ## 2014 XY & XY Break Promo Japanese Black Mega Gardevoir Campaign Pikachu #64
 `pikachu-japanese-break-promo-64` · checked 2026-12-22 · https://alt.xyz/itm/bd2df3c1-0b53-4576-ad74-3bb7dc65b2fe/sold, https://alt.xyz/itm/b5db66cc-72e6-4dfb-a229-7bf7bf3e64fd/sold
