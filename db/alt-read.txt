@@ -11977,3 +11977,5 @@ regigigas-japanese-phantom-gate-1st-edition-74 | ONEREAD-DONE | 2026-12-22 | rep
 milotic-japanese-tidal-storm-1st-edition-23 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 29 from Alt; pop 9 grades
 vulpix-japanese-gaia-volcano-1st-edition-12 | ONEREAD-DONE | 2026-12-22 | replaced 6 sales (last 12 months + Alt's span per grade) with 23 from Alt; pop 8 grades
 xerneas-star-promo-xy07 | ONEREAD-DONE | 2026-12-22 | replaced 4 sales (last 12 months + Alt's span per grade) with 69 from Alt; pop 28 grades
+gym-badge-promo-xy203 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 58 from Alt; pop 20 grades
+poliwag-japanese-rising-fist-1st-edition-15 | ONEREAD-DONE | 2026-12-22 | replaced 6 sales (last 12 months + Alt's span per grade) with 17 from Alt; pop 5 grades

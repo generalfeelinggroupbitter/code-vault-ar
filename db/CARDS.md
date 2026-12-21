@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 456924 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 456990 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -90495,9 +90495,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2024-12-02 at $16
 
 ## 2014 Pokémon Rising Fist 1st Edition Japanese Poliwag #15
-`poliwag-japanese-rising-fist-1st-edition-15` · checked 2026-12-20 · https://alt.xyz/itm/f31fc6cc-9dcf-49da-a9af-e207933a3389/sold
+`poliwag-japanese-rising-fist-1st-edition-15` · checked 2026-12-22 · https://alt.xyz/itm/f31fc6cc-9dcf-49da-a9af-e207933a3389/sold, https://alt.xyz/itm/31e86d24-5f7c-444d-a58b-be403fed8294/sold
 
-- **PSA 10**: 6 sales, newest 2026-11-21 at $60
+- **PSA 10**: 13 sales, newest 2026-11-22 at $39
+- **PSA 9**: 2 sales, newest 2026-09-20 at $23
+- **CGC 10**: 2 sales, newest 2026-10-18 at $14
 
 ## 2014 Pokémon Rising Fist 1st Edition Japanese Scrafty #63
 `scrafty-japanese-rising-fist-1st-edition-63` · checked 2026-12-22 · https://alt.xyz/itm/564ec650-f362-476a-929a-7e5690dee021/sold, https://alt.xyz/itm/f29db9e5-2fee-4031-bd79-18796cbcf378/sold
@@ -93139,9 +93141,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2024-10-06 at $2,070
 
 ## 2014 Pokémon XY Promo Gym Badge #XY203
-`gym-badge-promo-xy203` · checked 2026-12-20 · https://alt.xyz/itm/9f36a544-b028-45ef-b5ff-b65008f44f23/sold
+`gym-badge-promo-xy203` · checked 2026-12-22 · https://alt.xyz/itm/9f36a544-b028-45ef-b5ff-b65008f44f23/sold, https://alt.xyz/itm/7fd55b43-07a2-445a-8571-fb5f51735a90/sold
 
-- **PSA 9**: 3 sales, newest 2026-12-18 at $70
+- **PSA 10**: 5 sales, newest 2025-11-15 at $350
+- **PSA 9**: 16 sales, newest 2026-12-18 at $70
+- **PSA 8**: 15 sales, newest 2026-02-09 at $12
+- **PSA 7**: 6 sales, newest 2025-11-09 at $16
+- **PSA 5**: 1 sale, newest 2025-10-26 at $17
+- **PSA 3**: 1 sale, newest 2024-08-04 at $5
+- **CGC 9.5**: 1 sale, newest 2025-07-01 at $10
+- **CGC 9**: 2 sales, newest 2026-04-21 at $50
+- **CGC 8.5**: 5 sales, newest 2026-04-14 at $35
+- **CGC 8**: 4 sales, newest 2025-11-23 at $11
+- **CGC 7.5**: 2 sales, newest 2025-01-09 at $3
 
 ## 2014 Pokémon XY Promo Gym Badge #XY204
 `gym-badge-promo-xy204` · checked 2026-12-22 · https://alt.xyz/itm/5170290f-51b9-4086-928d-3f9615f6177a/sold, https://alt.xyz/itm/d3f04bb5-362a-40d3-9ed1-c0b6661d692a/sold
