@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 453777 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 453805 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -90592,9 +90592,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-09-09 at $74,420
 
 ## 2014 Pokémon XY 3 Rising Fist Unlimited Japanese M Lucario Ex #53
-`m-lucario-ex-japanese-3-rising-fist-53` · checked 2026-12-20 · https://alt.xyz/itm/89efebc6-c524-4efe-a02a-d0b280c7b628/sold
+`m-lucario-ex-japanese-3-rising-fist-53` · checked 2026-12-22 · https://alt.xyz/itm/89efebc6-c524-4efe-a02a-d0b280c7b628/sold, https://alt.xyz/itm/76e9d36b-a3b5-41c7-b4e7-662bd2f684fc/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-03 at $300
+- **PSA 10**: 7 sales, newest 2026-11-03 at $300
+- **PSA 8**: 1 sale, newest 2025-11-22 at $21
+- **CGC 10**: 1 sale, newest 2026-09-09 at $50
+- **BGS 9.5**: 2 sales, newest 2024-03-03 at $20
 
 ## 2014 Pokémon XY 5 Gaia Volcano Unlimited Japanese Aggron Ex #45
 `aggron-ex-japanese-5-gaia-volcano-45` · checked 2026-12-20 · https://alt.xyz/itm/08cec211-8960-4a69-9d87-61dd31db7ea8/sold
@@ -92498,10 +92501,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 7 sales, newest 2026-12-06 at $145
 
 ## 2014 Pokémon XY Pokémon Promo Japanese Gym Leader Finals Gym Medal #XYP
-`gym-medal-japanese-promo-xyp` · checked 2026-12-20 · https://alt.xyz/itm/42b7db2b-4c66-4112-9c4e-627404664243/sold
+`gym-medal-japanese-promo-xyp` · checked 2026-12-22 · https://alt.xyz/itm/42b7db2b-4c66-4112-9c4e-627404664243/sold, https://alt.xyz/itm/c935e507-0f82-417f-b5fb-ee30bff011cc/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-15 at $312
-- **PSA 9**: 1 sale, newest 2026-11-15 at $156
+- **PSA 10**: 16 sales, newest 2026-12-20 at $263
+- **PSA 9**: 6 sales, newest 2026-11-15 at $156
+- **PSA 8**: 2 sales, newest 2026-02-10 at $57
 
 ## 2014 Pokémon XY Promo Arcanine Break #XY180
 `arcanine-break-promo-xy180` · checked 2026-12-22 · https://alt.xyz/itm/300c8856-841f-4209-96ac-cef34b4efde1/sold, https://alt.xyz/itm/bc01bbcc-f44f-4a32-948c-18ed3892584e/sold
