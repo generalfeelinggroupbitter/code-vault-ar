@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 437724 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 437793 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -84848,11 +84848,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2026-08-23 at $29
 
 ## 2013 Pokémon Black and White Japanese Promo Gym Challenge Magikarp #210BWP
-`magikarp-japanese-promo-210` · checked 2026-12-20 · https://alt.xyz/itm/8d91aa15-66a2-434c-9938-cb4f83a76d97/sold
+`magikarp-japanese-promo-210` · checked 2026-12-21 · https://alt.xyz/itm/8d91aa15-66a2-434c-9938-cb4f83a76d97/sold, https://alt.xyz/itm/2b90332b-4da3-4368-85b5-bf2f74e85ac7/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-24 at $424
-- **PSA 9**: 2 sales, newest 2026-11-29 at $74
-- **PSA 8**: 1 sale, newest 2026-11-12 at $51
+- **PSA 10**: 16 sales, newest 2026-11-24 at $424
+- **PSA 9**: 14 sales, newest 2026-11-29 at $74
+- **PSA 8**: 4 sales, newest 2026-11-12 at $51
+- **PSA 7**: 1 sale, newest 2023-10-19 at $48
+- **PSA Authentic**: 1 sale, newest 2024-02-23 at $539
 
 ## 2013 Pokémon Black and White Japanese Reshiram Shiny Collection 1st Edition Signed Kagemaru Himeno #022
 `kagemaru-himeno-japanese-1st-edition-22` · checked 2026-12-21 · https://alt.xyz/itm/ebb36409-09df-4bed-b860-11e9bd5bd07e/sold, https://alt.xyz/itm/ef772686-9ed9-4710-a042-2c6d50acbb71/sold
@@ -88117,12 +88119,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 5 sales, newest 2026-08-06 at $1,529
 
 ## 2013 Pokémon Megalo Cannon 1st Edition Japanese Virizion #77
-`virizion-japanese-megalo-cannon-1st-edition-77` · checked 2026-12-20 · https://alt.xyz/itm/710d7d3e-5035-4d73-8443-d04b38aec8b3/sold
+`virizion-japanese-megalo-cannon-1st-edition-77` · checked 2026-12-21 · https://alt.xyz/itm/710d7d3e-5035-4d73-8443-d04b38aec8b3/sold, https://alt.xyz/itm/f4608e29-41c4-47c8-84ea-13d21f5953dc/sold
 
-- **PSA 10**: 4 sales, newest 2026-10-28 at $561
-- **PSA 9**: 2 sales, newest 2026-10-10 at $190
-- **CGC 10**: 1 sale, newest 2026-11-30 at $250
+- **PSA 10**: 14 sales, newest 2026-10-28 at $561
+- **PSA 9**: 15 sales, newest 2026-10-10 at $190
+- **PSA 8**: 7 sales, newest 2026-07-14 at $66
+- **PSA 7**: 2 sales, newest 2026-09-02 at $36
+- **PSA 6**: 1 sale, newest 2024-07-23 at $25
+- **CGC 10**: 3 sales, newest 2026-11-30 at $250
+- **CGC 9**: 1 sale, newest 2026-04-12 at $39
 - **CGC 8.5**: 1 sale, newest 2026-11-08 at $50
+- **CGC 5**: 1 sale, newest 2026-11-10 at $27
+- **CGC Pristine 10**: 2 sales, newest 2026-10-04 at $456
 
 ## 2013 Pokémon Megalo Cannon Japanese 1st Edition Exeggcute #83
 `exeggcute-japanese-megalo-cannon-1st-edition-83` · checked 2026-12-21 · https://alt.xyz/itm/e992c063-bcd8-4859-9588-7fe2c0727d22/sold, https://alt.xyz/itm/03d5d8ea-2943-449c-95dc-59e81d274bd8/sold

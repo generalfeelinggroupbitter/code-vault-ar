@@ -11453,3 +11453,5 @@ greninja-holo-japanese-beginning-set-holo-14 | ONEREAD-DONE | 2026-12-21 | repla
 kyurem-plasma-freeze-reverse-holo-31 | ONEREAD-DONE | 2026-12-21 | replaced 4 sales (last 12 months + Alt's span per grade) with 12 from Alt; pop 5 grades
 piplup-legendary-treasures-rc6 | ONEREAD-DONE | 2026-12-21 | replaced 15 sales (last 12 months + Alt's span per grade) with 107 from Alt; pop 23 grades
 emolga-ex-japanese-collection-xy1-red-62 | ONEREAD-DONE | 2026-12-21 | replaced 6 sales (last 12 months + Alt's span per grade) with 17 from Alt; pop 9 grades
+virizion-japanese-megalo-cannon-1st-edition-77 | ONEREAD-DONE | 2026-12-21 | replaced 8 sales (last 12 months + Alt's span per grade) with 47 from Alt; pop 18 grades
+magikarp-japanese-promo-210 | ONEREAD-DONE | 2026-12-21 | replaced 6 sales (last 12 months + Alt's span per grade) with 36 from Alt; pop 7 grades

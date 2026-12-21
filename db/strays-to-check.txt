@@ -2338,3 +2338,8 @@ lugia-ex-plasma-storm-108 | PSA 7 | $13 | 2025-06-09 | Alt-reported eBay (auctio
 lugia-ex-plasma-storm-108 | PSA 7 | $18 | 2025-04-19 | Alt-reported eBay (auction) | grade median $74 | OPEN
 kyurem-plasma-freeze-reverse-holo-31 | PSA 8 | $29 | 2025-12-14 | Alt-reported eBay (best offer) | grade median $145 | OPEN
 piplup-legendary-treasures-rc6 | PSA 6 | $8 | 2025-04-09 | Alt-reported eBay (auction) | grade median $40 | OPEN
+magikarp-japanese-promo-210 | PSA 9 | $17 | 2025-02-02 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $82 | OPEN
+magikarp-japanese-promo-210 | PSA 10 | $33 | 2024-08-11 | Alt-reported eBay (auction) | grade median $338 | OPEN
+magikarp-japanese-promo-210 | PSA 10 | $40 | 2024-07-10 | Alt-reported eBay (best offer) | grade median $338 | OPEN
+magikarp-japanese-promo-210 | PSA 9 | $18 | 2024-06-09 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $82 | OPEN
+magikarp-japanese-promo-210 | PSA 8 | $10 | 2024-05-04 | Alt-reported eBay (auction) | grade median $44 | OPEN
