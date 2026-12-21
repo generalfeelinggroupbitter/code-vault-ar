@@ -11718,3 +11718,5 @@ pikachu-outbreak-japanese-promo-69 | ONEREAD-DONE | 2026-12-21 | replaced 19 sal
 m-charizard-ex-japanese-wild-blaze-1st-edition-89 | ONEREAD-DONE | 2026-12-21 | replaced 12 sales (last 12 months + Alt's span per grade) with 58 from Alt; pop 20 grades
 charizard-ex-japanese-wild-blaze-1st-edition-81 | ONEREAD-DONE | 2026-12-21 | replaced 29 sales (last 12 months + Alt's span per grade) with 88 from Alt; pop 29 grades
 pikachu-mcdonalds-collection-2014-holo-5 | ONEREAD-DONE | 2026-12-21 | replaced 6 sales (last 12 months + Alt's span per grade) with 45 from Alt; pop 25 grades
+palkia-star-promo-xy75 | ONEREAD-DONE | 2026-12-21 | replaced 34 sales (last 12 months + Alt's span per grade) with 110 from Alt; pop 28 grades
+yveltal-ex-144 | ONEREAD-DONE | 2026-12-21 | replaced 36 sales (last 12 months + Alt's span per grade) with 109 from Alt; pop 31 grades

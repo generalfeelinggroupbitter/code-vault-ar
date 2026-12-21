@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 448616 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 448765 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -90660,15 +90660,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 3 sales, newest 2026-10-08 at $95
 
 ## 2014 Pokémon XY Black Star Promo Palkia #XY75
-`palkia-star-promo-xy75` · checked 2026-12-20 · https://alt.xyz/itm/714e1711-1d5f-4c17-9af3-4d7031add1fc/sold
+`palkia-star-promo-xy75` · checked 2026-12-21 · https://alt.xyz/itm/714e1711-1d5f-4c17-9af3-4d7031add1fc/sold, https://alt.xyz/itm/249f4109-fe36-4754-8e9d-bd7c4569b86a/sold
 
-- **PSA 9**: 6 sales, newest 2026-11-25 at $1,462
-- **PSA 8**: 11 sales, newest 2026-11-29 at $500
-- **PSA 7**: 8 sales, newest 2026-12-10 at $120
-- **PSA 6**: 5 sales, newest 2026-11-29 at $61
-- **PSA 1**: 1 sale, newest 2026-11-14 at $53
-- **CGC 8.5**: 1 sale, newest 2026-10-09 at $165
+- **PSA 10**: 8 sales, newest 2026-08-30 at $38,400
+- **PSA 9**: 16 sales, newest 2026-11-25 at $1,462
+- **PSA 8**: 14 sales, newest 2026-11-29 at $500
+- **PSA 7**: 15 sales, newest 2026-12-10 at $120
+- **PSA 6**: 9 sales, newest 2026-11-29 at $61
+- **PSA 5**: 5 sales, newest 2026-08-31 at $50
+- **PSA 4**: 2 sales, newest 2026-12-18 at $21
+- **PSA 3**: 1 sale, newest 2026-01-17 at $13
+- **PSA 1**: 2 sales, newest 2026-11-14 at $53
+- **CGC 9**: 5 sales, newest 2026-03-29 at $175
+- **CGC 8.5**: 14 sales, newest 2026-10-09 at $165
+- **CGC 8**: 8 sales, newest 2026-09-10 at $70
+- **CGC 7**: 1 sale, newest 2025-10-06 at $58
 - **BGS 8.5**: 2 sales, newest 2026-10-15 at $315
+- **BGS 8**: 1 sale, newest 2026-01-21 at $68
+- **CGC 5.5**: 2 sales, newest 2025-12-07 at $39
+- **CGC 6**: 1 sale, newest 2026-08-16 at $37
+- **CGC Authentic**: 4 sales, newest 2026-11-09 at $77
 
 ## 2014 Pokémon XY Black Star Promo Pokémon League Holo Gym Badge Erika #XY206
 `gym-badge-erika-star-promo-holo-xy206` · checked 2026-12-20 · https://alt.xyz/itm/6b9a54f0-3d8c-44c7-abe5-144d0770362c/sold
@@ -92460,19 +92471,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2024-12-16 at $20
 
 ## 2014 Pokémon XY Ultra Rare Yveltal Ex #144
-`yveltal-ex-144` · checked 2026-12-20 · https://alt.xyz/itm/e9988e5c-86a8-4d02-8e8e-59bb401b7650/sold, https://alt.xyz/itm/3d259263-3fc6-4ad3-bdbe-282541b8972f/sold
+`yveltal-ex-144` · checked 2026-12-21 · https://alt.xyz/itm/e9988e5c-86a8-4d02-8e8e-59bb401b7650/sold, https://alt.xyz/itm/3d259263-3fc6-4ad3-bdbe-282541b8972f/sold, https://alt.xyz/itm/655b0032-7a6c-4a47-8fb9-1191d6ed7db0/sold
 
-- **PSA 9**: 4 sales, newest 2026-10-22 at $1,400
-- **PSA 8**: 10 sales, newest 2026-10-22 at $405
-- **PSA 7**: 7 sales, newest 2026-11-22 at $110
-- **PSA 6**: 3 sales, newest 2026-12-04 at $125
-- **PSA 5**: 1 sale, newest 2026-12-09 at $59
-- **PSA 1**: 3 sales, newest 2026-11-20 at $90
-- **CGC 9**: 1 sale, newest 2026-09-26 at $200
-- **CGC 7**: 2 sales, newest 2026-12-09 at $81
-- **BGS 9**: 1 sale, newest 2026-11-15 at $185
-- **CGC 6**: 1 sale, newest 2026-11-03 at $100
-- **CGC 7.5**: 3 sales, newest 2026-11-30 at $80
+- **PSA 10**: 1 sale, newest 2025-01-30 at $1,500
+- **PSA 9**: 16 sales, newest 2026-10-22 at $1,400
+- **PSA 8**: 14 sales, newest 2026-10-22 at $475
+- **PSA 7**: 14 sales, newest 2026-11-22 at $110
+- **PSA 6**: 15 sales, newest 2026-12-04 at $125
+- **PSA 5**: 5 sales, newest 2026-12-09 at $59
+- **PSA 4**: 3 sales, newest 2026-01-23 at $25
+- **PSA 3**: 1 sale, newest 2023-11-11 at $13
+- **PSA 1**: 5 sales, newest 2026-11-20 at $90
+- **CGC 9**: 2 sales, newest 2026-09-26 at $200
+- **CGC 8.5**: 11 sales, newest 2026-09-01 at $125
+- **CGC 8**: 4 sales, newest 2026-07-16 at $71
+- **CGC 7**: 3 sales, newest 2026-12-09 at $81
+- **BGS 9**: 1 sale, newest 2022-06-06 at $27
+- **BGS 8.5**: 3 sales, newest 2026-04-12 at $60
+- **CGC 5**: 1 sale, newest 2025-03-06 at $28
+- **CGC 6**: 3 sales, newest 2026-11-27 at $46
+- **CGC 7.5**: 4 sales, newest 2026-11-30 at $80
+- **PSA 8.5**: 1 sale, newest 2025-04-27 at $100
+- **SGC 8**: 2 sales, newest 2026-05-02 at $90
 
 ## 2014 Pokémon XY Venusaur Ex #141
 `venusaur-ex-141` · checked 2026-12-21 · https://alt.xyz/itm/4ebde3ca-c985-4c7c-bb1c-3633924b03eb/sold, https://alt.xyz/itm/228b5352-34de-4afd-9f1e-512afcebb9ae/sold, https://alt.xyz/itm/2cddb78d-a4b5-4ce3-8676-b4d533bf1e98/sold
