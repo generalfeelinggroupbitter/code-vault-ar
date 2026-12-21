@@ -11288,3 +11288,5 @@ ampharos-promo-cosmos-holo-bw67 | ONEREAD-DONE | 2026-12-21 | replaced 9 sales (
 lugia-ex-102 | ONEREAD-DONE | 2026-12-21 | replaced 53 sales (last 12 months + Alt's span per grade) with 144 from Alt; pop 32 grades
 blastoise-plasma-blast-cosmos-error-16 | ONEREAD-DONE | 2026-12-21 | replaced 11 sales (last 12 months + Alt's span per grade) with 46 from Alt; pop 10 grades
 rayquaza-legendary-treasures-reverse-holo-93 | ONEREAD-DONE | 2026-12-21 | replaced 13 sales (last 12 months + Alt's span per grade) with 56 from Alt; pop 23 grades
+kyurem-plasma-freeze-holo-31 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 49 from Alt; pop 21 grades
+metagross-plasma-freeze-holo-52 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 35 from Alt; pop 20 grades

@@ -2211,3 +2211,5 @@ lugia-ex-102 | CGC 7.5 | $11 | 2025-05-11 | Alt-reported PWCC/Fanatics Collect (
 blastoise-plasma-blast-cosmos-error-16 | PSA 8 | $11 | 2023-09-16 | Alt-reported eBay (auction) | grade median $57 | OPEN
 rayquaza-legendary-treasures-reverse-holo-93 | BGS 8 | $24 | 2024-12-12 | Alt-reported eBay (auction) | grade median $138 | OPEN
 rayquaza-legendary-treasures-reverse-holo-93 | PSA 9 | $13 | 2023-10-23 | Alt-reported eBay (auction) | grade median $53 | OPEN
+kyurem-plasma-freeze-holo-31 | CGC 8.5 | $7 | 2026-11-15 | Alt-reported eBay (auction) | grade median $34 | OPEN
+metagross-plasma-freeze-holo-52 | CGC 9 | $8 | 2026-05-20 | Alt-reported PWCC/Fanatics Collect (best offer) | grade median $45 | OPEN
