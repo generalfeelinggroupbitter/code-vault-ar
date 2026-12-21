@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 453748 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 453777 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -90602,9 +90602,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-12-17 at $95
 
 ## 2014 Pokémon XY 5 Gaia Volcano Unlimited Japanese Groudon Ex #39
-`groudon-ex-japanese-5-gaia-volcano-39` · checked 2026-12-20 · https://alt.xyz/itm/77388a5f-0a2c-4c9e-b724-0b9e2d0a7396/sold
+`groudon-ex-japanese-5-gaia-volcano-39` · checked 2026-12-22 · https://alt.xyz/itm/77388a5f-0a2c-4c9e-b724-0b9e2d0a7396/sold, https://alt.xyz/itm/e3f87d72-2b82-446a-806f-b8e153917a66/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-06 at $136
+- **PSA 10**: 15 sales, newest 2026-12-06 at $136
+- **PSA 9**: 6 sales, newest 2026-05-14 at $38
+- **PSA 8**: 4 sales, newest 2026-07-19 at $21
+- **CGC 9**: 2 sales, newest 2026-12-17 at $36
+- **CGC Pristine 10**: 5 sales, newest 2026-11-08 at $72
 
 ## 2014 Pokémon XY 5 Gaia Volcano Unlimited Japanese Primal Groudon Ex #40
 `primal-groudon-ex-japanese-5-gaia-volcano-40` · checked 2026-12-20 · https://alt.xyz/itm/19d85244-fa69-4c84-b991-a7ee701f9adc/sold
@@ -93384,9 +93388,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 5 sales, newest 2026-10-14 at $100
 
 ## 2014 Star Pokémon XY Black Promos Pansear (Fates Collide Single Pack Blister) P #XY131
-`pansear-fates-collide-single-pack-blister-p-star-promo-xy131` · checked 2026-12-20 · https://alt.xyz/itm/570063d0-3355-4b44-b625-b1c589dd22c2/sold
+`pansear-fates-collide-single-pack-blister-p-star-promo-xy131` · checked 2026-12-22 · https://alt.xyz/itm/570063d0-3355-4b44-b625-b1c589dd22c2/sold, https://alt.xyz/itm/66ab1108-4576-454b-b505-b7b0e00cee06/sold
 
-- **BGS 8.5**: 4 sales, newest 2026-12-10 at $290
+- **BGS 8.5**: 5 sales, newest 2026-12-10 at $290
+- **BGS 5**: 1 sale, newest 2026-09-09 at $200
 
 ## 2014 Star Pokémon XY Black Promos Pikachu #XY95
 `pikachu-star-promo-xy95` · checked 2026-12-21 · https://alt.xyz/itm/cfc3d551-170e-49d2-810f-2308b877067f/sold, https://alt.xyz/itm/33d5a55c-c84b-4516-bda3-8fc80bf62f05/sold
