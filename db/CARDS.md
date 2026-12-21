@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 440282 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 440395 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -85391,11 +85391,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2025-02-01 at $125
 
 ## 2013 Pokémon Black and White Legendary Treasures Radiant Collection Cinccino #RC19
-`cinccino-legendary-treasures-rc19` · checked 2026-12-20 · https://alt.xyz/itm/2c3a5107-1fe5-48b2-95c0-3176c6f7a503/sold
+`cinccino-legendary-treasures-rc19` · checked 2026-12-21 · https://alt.xyz/itm/2c3a5107-1fe5-48b2-95c0-3176c6f7a503/sold, https://alt.xyz/itm/e0602cb4-d685-4047-99b3-d2f4df7305af/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-05 at $140
-- **PSA 8**: 4 sales, newest 2026-10-26 at $80
-- **CGC 9**: 1 sale, newest 2026-10-10 at $59
+- **PSA 10**: 9 sales, newest 2026-05-18 at $990
+- **PSA 9**: 16 sales, newest 2026-10-05 at $140
+- **PSA 8**: 16 sales, newest 2026-10-26 at $80
+- **PSA 7**: 11 sales, newest 2026-11-13 at $32
+- **PSA 6**: 7 sales, newest 2026-11-01 at $21
+- **PSA 5**: 1 sale, newest 2026-05-25 at $30
+- **CGC 9**: 4 sales, newest 2026-10-10 at $59
+- **CGC 8.5**: 6 sales, newest 2026-12-12 at $25
+- **CGC 8**: 10 sales, newest 2026-12-11 at $8
+- **CGC 7**: 1 sale, newest 2025-07-06 at $10
+- **BGS 9**: 2 sales, newest 2023-04-25 at $7
+- **CGC 6.5**: 1 sale, newest 2026-12-19 at $8
+- **CGC 7.5**: 9 sales, newest 2026-12-15 at $15
+- **CGC Authentic**: 11 sales, newest 2026-09-01 at $10
 
 ## 2013 Pokémon Black and White Legendary Treasures Radiant Collection Eevee #RC14
 `eevee-legendary-treasures-radiant-collection-rc14` · checked 2026-12-21 · https://alt.xyz/itm/1a719179-8b21-4a37-9006-2f052ebfd7a2/sold, https://alt.xyz/itm/8bf142cd-896e-4cc0-899f-ee75488e0659/sold
@@ -88131,10 +88142,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 15 sales, newest 2026-11-08 at $110
 
 ## 2013 Pokémon Japanese B & W Promo Ex Battle Boost Tornadus Ex #230BWP
-`tornadus-ex-japanese-b-w-promo-230` · checked 2026-12-20 · https://alt.xyz/itm/3cc0aa89-6ff9-466c-9b4b-fe6cd1891353/sold
+`tornadus-ex-japanese-b-w-promo-230` · checked 2026-12-21 · https://alt.xyz/itm/3cc0aa89-6ff9-466c-9b4b-fe6cd1891353/sold, https://alt.xyz/itm/72697f59-5e66-49ba-9d23-457a9e196a89/sold
 
-- **PSA 10**: 1 sale, newest 2026-09-29 at $217
-- **PSA 9**: 1 sale, newest 2026-11-01 at $51
+- **PSA 10**: 14 sales, newest 2026-09-29 at $217
+- **PSA 9**: 3 sales, newest 2026-11-01 at $51
 
 ## 2013 Pokémon Japanese Black & White Ex Battle Boost 1st Edition Articuno #24
 `articuno-japanese-ex-battle-boost-1st-edition-24` · checked 2026-12-20 · https://alt.xyz/itm/8ea32cd8-3029-418e-a9ef-bddc635bf34b/sold

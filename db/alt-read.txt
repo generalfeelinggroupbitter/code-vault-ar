@@ -11541,3 +11541,5 @@ pikachu-holo-korean-shiny-collection-holo-7 | ONEREAD-DONE | 2026-12-21 | replac
 lucario-plasma-storm-reverse-holo-78 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 11 from Alt; pop 11 grades
 cinccino-japanese-shiny-collection-19 | ONEREAD-DONE | 2026-12-21 | replaced 10 sales (last 12 months + Alt's span per grade) with 79 from Alt; pop 17 grades
 kyurem-ex-plasma-blast-holo-30 | ONEREAD-DONE | 2026-12-21 | replaced 4 sales (last 12 months + Alt's span per grade) with 37 from Alt; pop 18 grades
+tornadus-ex-japanese-b-w-promo-230 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 17 from Alt; pop 4 grades
+cinccino-legendary-treasures-rc19 | ONEREAD-DONE | 2026-12-21 | replaced 6 sales (last 12 months + Alt's span per grade) with 104 from Alt; pop 25 grades
