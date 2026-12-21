@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 461471 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 461647 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -96479,22 +96479,31 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2026-10-24 at $51
 
 ## 2015 Pokémon XY Ancient Origins Tyranitar Ex #91
-`tyranitar-ex-ancient-origins-91` · checked 2026-12-20 · https://alt.xyz/itm/2ae0c2d6-192f-4fe7-a988-8d57dcfcea5a/sold
+`tyranitar-ex-ancient-origins-91` · checked 2026-12-22 · https://alt.xyz/itm/2ae0c2d6-192f-4fe7-a988-8d57dcfcea5a/sold, https://alt.xyz/itm/34ed4559-d08d-4224-a988-6711ac4a49ce/sold
 
-- **PSA 10**: 13 sales, newest 2026-12-13 at $3,151
+- **PSA 10**: 14 sales, newest 2026-12-13 at $3,151
 - **PSA 9**: 16 sales, newest 2026-12-19 at $405
-- **PSA 8**: 7 sales, newest 2026-11-14 at $223
-- **PSA 7**: 4 sales, newest 2026-12-13 at $181
-- **PSA 6**: 2 sales, newest 2026-11-06 at $99
-- **PSA 5**: 1 sale, newest 2026-10-08 at $83
+- **PSA 8**: 14 sales, newest 2026-11-14 at $223
+- **PSA 7**: 14 sales, newest 2026-12-13 at $181
+- **PSA 6**: 9 sales, newest 2026-11-06 at $99
+- **PSA 5**: 4 sales, newest 2026-10-08 at $83
+- **PSA 4**: 1 sale, newest 2023-05-28 at $15
 - **PSA 2**: 1 sale, newest 2026-10-31 at $57
-- **PSA 1**: 1 sale, newest 2026-11-13 at $115
-- **CGC 10**: 1 sale, newest 2026-11-13 at $600
+- **PSA 1**: 4 sales, newest 2026-11-13 at $115
+- **CGC 10**: 6 sales, newest 2026-11-13 at $600
 - **CGC 9.5**: 2 sales, newest 2026-12-14 at $425
-- **CGC 9**: 3 sales, newest 2026-10-03 at $140
-- **CGC 8.5**: 5 sales, newest 2026-12-05 at $109
-- **BGS 9**: 1 sale, newest 2026-10-06 at $242
-- **BGS 8.5**: 2 sales, newest 2026-10-14 at $190
+- **CGC 9**: 12 sales, newest 2026-10-03 at $140
+- **CGC 8.5**: 13 sales, newest 2026-12-05 at $109
+- **CGC 8**: 3 sales, newest 2025-04-29 at $46
+- **BGS 9.5**: 3 sales, newest 2026-04-20 at $700
+- **BGS 9**: 5 sales, newest 2026-10-06 at $242
+- **BGS 8.5**: 5 sales, newest 2026-10-14 at $190
+- **BGS 8**: 1 sale, newest 2023-07-09 at $28
+- **CGC 7.5**: 1 sale, newest 2025-04-09 at $35
+- **CGC Authentic**: 2 sales, newest 2026-09-20 at $62
+- **PSA Authentic**: 1 sale, newest 2025-05-06 at $140
+- **SGC 7**: 1 sale, newest 2026-03-04 at $65
+- **SGC 8**: 1 sale, newest 2025-03-30 at $25
 
 ## 2015 Pokémon XY Ancient Origins Vespiquen Ex #11
 `vespiquen-ex-ancient-origins-11` · checked 2026-12-20 · https://alt.xyz/itm/1aa272b8-2bf0-4f3b-a708-cc01dffe55c7/sold
@@ -97413,25 +97422,38 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9.5**: 1 sale, newest 2026-10-12 at $60
 
 ## 2015 Pokémon XY Breakthrough Ultra Rare Mewtwo Ex #158
-`mewtwo-ex-breakthrough-158` · checked 2026-12-20 · https://alt.xyz/itm/87d973bf-42c4-44ca-ac74-49ce3c08d66d/sold
+`mewtwo-ex-breakthrough-158` · checked 2026-12-22 · https://alt.xyz/itm/87d973bf-42c4-44ca-ac74-49ce3c08d66d/sold, https://alt.xyz/itm/207c1b5e-980e-4e74-ab6f-d131a92b19ac/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-13 at $2,640
-- **PSA 9**: 16 sales, newest 2026-12-18 at $440
-- **PSA 8**: 16 sales, newest 2026-12-17 at $200
-- **PSA 7**: 11 sales, newest 2026-12-17 at $130
-- **PSA 6**: 7 sales, newest 2026-12-05 at $72
-- **PSA 5**: 1 sale, newest 2026-11-01 at $150
-- **PSA 4**: 2 sales, newest 2026-11-19 at $80
-- **PSA 2**: 1 sale, newest 2026-10-06 at $80
-- **PSA 1**: 6 sales, newest 2026-12-13 at $118
-- **CGC 10**: 1 sale, newest 2026-12-14 at $820
-- **CGC 9**: 4 sales, newest 2026-11-22 at $143
-- **CGC 8.5**: 3 sales, newest 2026-11-26 at $110
-- **CGC 8**: 4 sales, newest 2026-12-12 at $76
-- **CGC 7**: 1 sale, newest 2026-10-04 at $60
-- **BGS 8.5**: 1 sale, newest 2026-10-17 at $455
-- **CGC 6.5**: 1 sale, newest 2026-09-24 at $58
-- **CGC 7.5**: 1 sale, newest 2026-10-29 at $125
+- **PSA 10**: 15 sales, newest 2026-12-13 at $2,640
+- **PSA 9**: 13 sales, newest 2026-12-18 at $440
+- **PSA 8**: 15 sales, newest 2026-12-17 at $200
+- **PSA 7**: 16 sales, newest 2026-12-21 at $86
+- **PSA 6**: 16 sales, newest 2026-12-05 at $76
+- **PSA 5**: 5 sales, newest 2026-11-01 at $150
+- **PSA 4**: 3 sales, newest 2026-11-19 at $80
+- **PSA 3**: 1 sale, newest 2025-12-05 at $18
+- **PSA 2**: 2 sales, newest 2026-10-06 at $80
+- **PSA 1**: 16 sales, newest 2026-12-13 at $118
+- **CGC 10**: 10 sales, newest 2026-12-14 at $820
+- **CGC 9.5**: 2 sales, newest 2026-05-16 at $225
+- **CGC 9**: 15 sales, newest 2026-11-22 at $143
+- **CGC 8.5**: 16 sales, newest 2026-11-26 at $110
+- **CGC 8**: 12 sales, newest 2026-12-12 at $76
+- **CGC 7**: 3 sales, newest 2026-10-04 at $60
+- **BGS 9.5**: 3 sales, newest 2026-08-30 at $846
+- **BGS 9**: 4 sales, newest 2025-12-28 at $103
+- **BGS 8.5**: 3 sales, newest 2026-10-17 at $455
+- **BGS 8**: 2 sales, newest 2026-01-13 at $70
+- **BGS 7**: 1 sale, newest 2023-08-10 at $28
+- **CGC 6.5**: 3 sales, newest 2026-09-24 at $58
+- **CGC 7.5**: 4 sales, newest 2026-10-29 at $125
+- **CGC Authentic**: 5 sales, newest 2026-11-29 at $35
+- **CGC Pristine 10**: 2 sales, newest 2026-11-04 at $3,050
+- **PSA 1.5**: 1 sale, newest 2025-06-10 at $49
+- **PSA 7.5**: 1 sale, newest 2026-11-12 at $250
+- **PSA 8.5**: 1 sale, newest 2026-08-13 at $210
+- **PSA Authentic**: 3 sales, newest 2025-11-23 at $275
+- **SGC 9**: 1 sale, newest 2025-03-20 at $51
 
 ## 2015 Pokémon XY Breakthrough Yveltal-Reverse Foil #94
 `yveltal-reverse-foil-breakthrough-reverse-holo-94` · checked 2026-12-20 · https://alt.xyz/itm/a7f89b6d-cc7f-4c32-92df-7bd9be75059e/sold

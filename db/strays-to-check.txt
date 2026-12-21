@@ -2705,3 +2705,8 @@ rayquaza-ex-promo-xy66 | CGC 9 | $70 | 2026-02-08 | Alt-reported eBay (best offe
 rayquaza-ex-promo-xy66 | PSA 6 | $8 | 2023-04-16 | Alt-reported eBay (auction) | grade median $50 | OPEN
 pikachu-breakthrough-reverse-holo-48 | CGC 9 | $13 | 2026-07-06 | Alt-reported eBay (auction) | grade median $60 | OPEN
 pikachu-breakthrough-reverse-holo-48 | PSA 10 | $32 | 2021-08-12 | Alt-reported eBay (auction) | grade median $195 | OPEN
+tyranitar-ex-ancient-origins-91 | PSA 5 | $15 | 2024-09-16 | Alt-reported eBay (auction) | grade median $62 | OPEN
+tyranitar-ex-ancient-origins-91 | CGC 8.5 | $9 | 2024-08-18 | Alt-reported eBay (auction) | grade median $100 | OPEN
+tyranitar-ex-ancient-origins-91 | CGC 9 | $21 | 2024-07-28 | Alt-reported eBay (auction) | grade median $118 | OPEN
+tyranitar-ex-ancient-origins-91 | CGC 9 | $27 | 2024-04-14 | Alt-reported eBay (auction) | grade median $118 | OPEN
+mewtwo-ex-breakthrough-158 | CGC 8 | $16 | 2024-11-21 | Alt-reported eBay (auction) | grade median $73 | OPEN
