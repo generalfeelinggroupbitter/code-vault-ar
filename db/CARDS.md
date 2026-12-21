@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 443162 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 443276 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -88480,9 +88480,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 12 sales, newest 2026-11-03 at $100
 
 ## 2013 Pokémon Hanafuda Kanto October Cloyster/Tentacruel
-`cloyster-tentacruel-hanafuda-kanto` · checked 2026-12-20 · https://alt.xyz/itm/770cfcd0-6f90-4113-a1cf-a73d92643509/sold
+`cloyster-tentacruel-hanafuda-kanto` · checked 2026-12-21 · https://alt.xyz/itm/770cfcd0-6f90-4113-a1cf-a73d92643509/sold, https://alt.xyz/itm/3c53c35b-167d-4c35-b346-002c73a89cd7/sold
 
-- **PSA 10**: 13 sales, newest 2026-11-25 at $67
+- **PSA 10**: 15 sales, newest 2026-11-25 at $67
+- **PSA 9**: 16 sales, newest 2026-11-15 at $14
+- **PSA 8**: 6 sales, newest 2026-10-18 at $32
+- **PSA 7**: 3 sales, newest 2026-08-07 at $30
 
 ## 2013 Pokémon Hanafuda Kanto September Magnemite/Sandslash
 `magnemite-sandslash-hanafuda-kanto` · checked 2026-12-21 · https://alt.xyz/itm/447bd856-b770-4139-a78d-ea57da684a9a/sold, https://alt.xyz/itm/2dd668f5-b459-4fc0-b6e0-b35494ca427e/sold
@@ -89258,9 +89261,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-12-15 at $97
 
 ## 2013 Pokémon XY Japanese X M Venusaur Ex #2
-`m-venusaur-ex-japanese-2` · checked 2026-12-20 · https://alt.xyz/itm/35c05f12-f537-44d6-a3f0-d4603f9d391d/sold
+`m-venusaur-ex-japanese-2` · checked 2026-12-21 · https://alt.xyz/itm/35c05f12-f537-44d6-a3f0-d4603f9d391d/sold, https://alt.xyz/itm/6d0606b7-c368-4e5e-bd48-8de450923912/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-04 at $100
+- **PSA 10**: 16 sales, newest 2026-12-19 at $64
+- **PSA 9**: 15 sales, newest 2026-12-16 at $25
+- **PSA 8**: 14 sales, newest 2026-10-11 at $11
+- **PSA 7**: 2 sales, newest 2025-02-02 at $8
+- **PSA 5**: 1 sale, newest 2026-01-09 at $10
+- **PSA 4**: 1 sale, newest 2026-08-07 at $10
+- **CGC 9.5**: 1 sale, newest 2026-12-10 at $17
+- **BGS 10**: 16 sales, newest 2026-09-22 at $75
+- **BGS 9.5**: 16 sales, newest 2026-12-13 at $77
+- **BGS 9**: 3 sales, newest 2026-08-02 at $20
+- **BGS 8.5**: 1 sale, newest 2026-07-08 at $20
+- **BGS Black Label 10**: 3 sales, newest 2025-05-25 at $305
 
 ## 2013 Pokémon XY Japanese X Pikachu #22
 `pikachu-japanese-22` · checked 2026-12-21 · https://alt.xyz/itm/ddf886b7-57ea-40b3-950d-97f06e86203e/sold, https://alt.xyz/itm/002fa58a-3f6a-4a75-99ef-219405a798be/sold
