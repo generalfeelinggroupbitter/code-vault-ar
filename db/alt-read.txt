@@ -11589,3 +11589,5 @@ onyx-geodude-machamp-electrode-japanese-hanafuda-kanto | ONEREAD-DONE | 2026-12-
 chandelure-plasma-freeze-16 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 6 from Alt; pop 6 grades
 diancie-japanese-promo-92 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 31 from Alt; pop 13 grades
 noivern-japanese-promo-9 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 21 from Alt; pop 5 grades
+blastoise-ex-japanese-14 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 141 from Alt; pop 21 grades
+charmander-japanese-ex-battle-boost-9 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 11 from Alt; pop 3 grades

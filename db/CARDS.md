@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 442006 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 442153 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -88446,10 +88446,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2023-11-05 at $21
 
 ## 2013 Pokémon Japanese Black & White Ex Battle Boost Charmander #9
-`charmander-japanese-ex-battle-boost-9` · checked 2026-12-20 · https://alt.xyz/itm/33fe50bc-833b-4d03-ba44-a2b0b10f69c3/sold
+`charmander-japanese-ex-battle-boost-9` · checked 2026-12-21 · https://alt.xyz/itm/33fe50bc-833b-4d03-ba44-a2b0b10f69c3/sold, https://alt.xyz/itm/995e8b11-b584-444c-bcf7-ee38a489a136/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-10 at $141
-- **PSA 9**: 1 sale, newest 2026-10-26 at $59
+- **PSA 10**: 7 sales, newest 2026-12-10 at $141
+- **PSA 9**: 4 sales, newest 2026-10-26 at $59
 
 ## 2013 Pokémon Japanese Black & White Ex Battle Boost Lugia Ex #86
 `lugia-ex-japanese-battle-boost-86` · checked 2026-12-21 · https://alt.xyz/itm/8e581fb5-bce1-414f-8ae7-4bbd337ca308/sold, https://alt.xyz/itm/f6ad90df-00ce-4a03-b600-5eed070ab609/sold
@@ -88642,9 +88642,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 5**: 1 sale, newest 2026-12-06 at $13
 
 ## 2013 Pokémon Japanese XY Y Blastoise Ex #14
-`blastoise-ex-japanese-14` · checked 2026-12-20 · https://alt.xyz/itm/3acec94e-3be2-4162-b62a-5438e820ba87/sold
+`blastoise-ex-japanese-14` · checked 2026-12-21 · https://alt.xyz/itm/3acec94e-3be2-4162-b62a-5438e820ba87/sold, https://alt.xyz/itm/01c6b268-d12a-4838-b421-defbc4fe8b6b/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-08 at $149
+- **PSA 10**: 16 sales, newest 2026-12-20 at $83
+- **PSA 9**: 13 sales, newest 2026-12-05 at $54
+- **PSA 8**: 10 sales, newest 2026-07-13 at $56
+- **PSA 7**: 2 sales, newest 2025-05-11 at $11
+- **PSA 5**: 2 sales, newest 2025-02-04 at $15
+- **CGC 10**: 14 sales, newest 2026-12-15 at $26
+- **CGC 9.5**: 16 sales, newest 2026-10-18 at $38
+- **CGC 9**: 15 sales, newest 2026-12-13 at $23
+- **CGC 8.5**: 4 sales, newest 2026-10-18 at $46
+- **CGC 8**: 1 sale, newest 2025-01-25 at $10
+- **BGS 10**: 6 sales, newest 2026-12-20 at $142
+- **BGS 9.5**: 13 sales, newest 2026-07-29 at $70
+- **BGS 9**: 5 sales, newest 2026-02-22 at $19
+- **BGS Black Label 10**: 6 sales, newest 2026-10-05 at $1,300
+- **CGC Pristine 10**: 16 sales, newest 2026-12-19 at $139
+- **SGC 10**: 1 sale, newest 2026-12-13 at $42
+- **SGC 9.5**: 1 sale, newest 2024-04-18 at $20
 
 ## 2013 Pokémon Korean Black & White Shiny Collection Full Art/Shaymin Ex #21
 `full-art-shaymin-ex-korean-shiny-collection-21` · checked 2026-12-21 · https://alt.xyz/itm/d50e4bf4-0233-4c18-919a-be0563721902/sold, https://alt.xyz/itm/5a5bf3e7-e731-4b44-8671-bf749061df2e/sold
