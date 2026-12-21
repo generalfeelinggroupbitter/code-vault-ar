@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 438536 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 438630 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -84201,9 +84201,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-14 at $250
 
 ## 2013 Collection X - Xy1 (Blue) Japanese Skarmory Ex #62
-`skarmory-ex-japanese-collection-xy1-blue-62` · checked 2026-12-20 · https://alt.xyz/itm/83095c90-e585-4ff4-b182-e73d02c833bb/sold
+`skarmory-ex-japanese-collection-xy1-blue-62` · checked 2026-12-21 · https://alt.xyz/itm/83095c90-e585-4ff4-b182-e73d02c833bb/sold, https://alt.xyz/itm/02be95c4-0770-4624-8c21-0618301d7c88/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-09 at $417
+- **PSA 10**: 12 sales, newest 2026-10-09 at $417
+- **PSA 9**: 6 sales, newest 2026-05-09 at $55
+- **PSA 7**: 1 sale, newest 2025-08-20 at $20
+- **PSA 5**: 1 sale, newest 2026-04-02 at $5
+- **CGC 10**: 1 sale, newest 2026-09-12 at $100
+- **CGC 9.5**: 1 sale, newest 2026-04-12 at $22
+- **CGC 9**: 1 sale, newest 2026-04-12 at $23
+- **CGC 8**: 1 sale, newest 2026-07-03 at $15
+- **BGS 9.5**: 1 sale, newest 2024-03-08 at $38
 
 ## 2013 Collection X - Xy1 (Blue) Japanese Xerneas Ex #63
 `xerneas-ex-japanese-collection-xy1-blue-63` · checked 2026-12-21 · https://alt.xyz/itm/8ff89f1a-4859-4158-874b-40837e89e53b/sold, https://alt.xyz/itm/5da6e714-a087-4d5c-ad23-4588ad4c2f39/sold
@@ -87250,10 +87258,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-11-21 at $61
 
 ## 2013 Pokémon Black and White Shiny Collection Japanese Snivy #001
-`snivy-japanese-shiny-collection-1` · checked 2026-12-20 · https://alt.xyz/itm/81ba5c55-fd69-452a-82ef-3252e70bfad9/sold
+`snivy-japanese-shiny-collection-1` · checked 2026-12-21 · https://alt.xyz/itm/81ba5c55-fd69-452a-82ef-3252e70bfad9/sold, https://alt.xyz/itm/3446152e-a978-4127-b56d-6027bb0d5b72/sold
 
-- **PSA 10**: 7 sales, newest 2026-11-15 at $257
-- **CGC 10**: 1 sale, newest 2026-11-30 at $64
+- **PSA 10**: 16 sales, newest 2026-11-15 at $257
+- **PSA 9**: 12 sales, newest 2026-10-17 at $50
+- **PSA 8**: 8 sales, newest 2026-07-28 at $15
+- **PSA 7**: 1 sale, newest 2023-08-27 at $4
+- **PSA 5**: 2 sales, newest 2026-09-15 at $5
+- **CGC 10**: 7 sales, newest 2026-11-30 at $64
+- **CGC 9.5**: 15 sales, newest 2026-11-22 at $12
+- **CGC 9**: 8 sales, newest 2026-11-01 at $2
+- **CGC 8.5**: 1 sale, newest 2026-02-08 at $6
+- **CGC 8**: 3 sales, newest 2026-09-16 at $14
+- **CGC 6.5**: 1 sale, newest 2026-03-01 at $10
+- **CGC 7.5**: 4 sales, newest 2026-11-06 at $14
+- **CGC Pristine 10**: 1 sale, newest 2025-12-16 at $37
 
 ## 2013 Pokémon Black and White Shiny Collection Japanese Teddiursa #015
 `teddiursa-japanese-shiny-collection-15` · checked 2026-12-20 · https://alt.xyz/itm/8247bbf5-1a6b-45a2-a688-2d221d484865/sold
