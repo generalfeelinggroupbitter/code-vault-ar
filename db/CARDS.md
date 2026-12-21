@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 454886 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 454952 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -92216,9 +92216,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2025-10-30 at $300
 
 ## 2014 Pokémon XY Lizardon Mega Battle Participation Prize Delphox Ex #048XYP
-`delphox-ex-lizardon-mega-battle-participation-prize-48` · checked 2026-12-20 · https://alt.xyz/itm/31476d5e-9a76-49df-81ea-53f7f0117cce/sold
+`delphox-ex-lizardon-mega-battle-participation-prize-48` · checked 2026-12-22 · https://alt.xyz/itm/31476d5e-9a76-49df-81ea-53f7f0117cce/sold, https://alt.xyz/itm/bdb55aa2-7896-4fab-8b1d-335892b48f28/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-16 at $165
+- **PSA 10**: 16 sales, newest 2026-12-16 at $165
+- **PSA 9**: 9 sales, newest 2026-07-19 at $55
+- **PSA 8**: 1 sale, newest 2025-04-23 at $11
+- **PSA 7**: 3 sales, newest 2025-07-14 at $11
+- **PSA 4**: 1 sale, newest 2023-03-13 at $18
+- **CGC 9**: 2 sales, newest 2025-03-23 at $11
+- **CGC 8.5**: 2 sales, newest 2026-06-13 at $16
+- **CGC 5.5**: 1 sale, newest 2025-09-14 at $13
+- **CGC Pristine 10**: 1 sale, newest 2025-03-23 at $31
 
 ## 2014 Pokémon XY M Blastoise Ex #30
 `m-blastoise-ex-30` · checked 2026-12-22 · https://alt.xyz/itm/ce95bd55-81fa-4741-87c0-400f88a76b7a/sold, https://alt.xyz/itm/e642253e-3a94-42d9-92c6-93bedc3864fc/sold
@@ -93244,11 +93252,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-10-25 at $200
 
 ## 2014 Pokémon XY Reverse Holo Pikachu #42
-`pikachu-reverse-holo-42` · checked 2026-12-20 · https://alt.xyz/itm/34467640-138d-4c28-b5f2-7e23834f499b/sold
+`pikachu-reverse-holo-42` · checked 2026-12-22 · https://alt.xyz/itm/34467640-138d-4c28-b5f2-7e23834f499b/sold, https://alt.xyz/itm/1dc76a6f-c756-4832-9e0c-41f1b9d1484b/sold
 
-- **PSA 8**: 1 sale, newest 2026-10-25 at $200
-- **CGC 8.5**: 2 sales, newest 2026-10-27 at $100
-- **BGS 8.5**: 1 sale, newest 2026-10-05 at $51
+- **PSA 10**: 5 sales, newest 2026-08-18 at $8,000
+- **PSA 9**: 7 sales, newest 2026-05-03 at $205
+- **PSA 8**: 9 sales, newest 2026-10-25 at $200
+- **PSA 7**: 3 sales, newest 2026-02-07 at $20
+- **PSA 6**: 1 sale, newest 2022-05-03 at $29
+- **PSA 4**: 2 sales, newest 2023-09-28 at $7
+- **CGC 9.5**: 1 sale, newest 2025-03-20 at $17
+- **CGC 9**: 1 sale, newest 2026-05-05 at $69
+- **CGC 8.5**: 4 sales, newest 2026-10-27 at $100
+- **CGC 8**: 1 sale, newest 2025-11-29 at $16
+- **BGS 9**: 1 sale, newest 2025-08-31 at $13
+- **BGS 8.5**: 2 sales, newest 2026-11-29 at $32
 
 ## 2014 Pokémon XY Rising Fist Japanese 1st Edition Dragonite Ex #069
 `dragonite-ex-japanese-rising-fist-1st-edition-69` · checked 2026-12-22 · https://alt.xyz/itm/fe47b692-fd8c-410f-a026-e6e0695ca37f/sold, https://alt.xyz/itm/87039a6a-f401-46b2-87d2-97d7ad607d6d/sold
