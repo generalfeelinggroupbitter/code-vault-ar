@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 447841 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 447997 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -90583,9 +90583,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 8.5**: 2 sales, newest 2026-06-17 at $28
 
 ## 2014 Pokémon XY Black Star Promo Holo Delphox Ex #XY19
-`delphox-ex-star-promo-holo-xy19` · checked 2026-12-20 · https://alt.xyz/itm/30e188de-0863-4632-9408-fa931148be3c/sold
+`delphox-ex-star-promo-holo-xy19` · checked 2026-12-21 · https://alt.xyz/itm/30e188de-0863-4632-9408-fa931148be3c/sold, https://alt.xyz/itm/43830080-25d6-481b-bef9-1f56193f23d9/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-17 at $3,520
+- **PSA 10**: 8 sales, newest 2026-12-17 at $3,520
+- **PSA 9**: 10 sales, newest 2026-08-30 at $350
+- **PSA 8**: 7 sales, newest 2026-08-20 at $38
+- **PSA 7**: 1 sale, newest 2025-08-07 at $17
+- **PSA 5**: 1 sale, newest 2025-10-22 at $10
+- **PSA 3**: 1 sale, newest 2026-03-04 at $14
+- **CGC 7.5**: 2 sales, newest 2026-05-06 at $24
 
 ## 2014 Pokémon XY Black Star Promo Holo Garchomp Ex #XY09
 `garchomp-ex-star-promo-holo-xy09` · checked 2026-12-20 · https://alt.xyz/itm/6024bd77-0aa4-4f3c-8044-8f460bdb2ce3/sold
@@ -92189,15 +92195,31 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 8 sales, newest 2026-10-27 at $310
 
 ## 2014 Pokémon XY Promo the Lego Movie Exclusive Cosmos Holo Pikachu #42
-`pikachu-promo-cosmos-holo-42` · checked 2026-12-20 · https://alt.xyz/itm/5351f86f-cfdd-47f2-9c0d-170de5daa609/sold
+`pikachu-promo-cosmos-holo-42` · checked 2026-12-21 · https://alt.xyz/itm/5351f86f-cfdd-47f2-9c0d-170de5daa609/sold, https://alt.xyz/itm/3c3061d5-0cf3-4c2f-a9bd-6862e2958b43/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-10 at $2,500
-- **PSA 9**: 14 sales, newest 2026-11-26 at $155
-- **PSA 8**: 5 sales, newest 2026-11-27 at $51
-- **PSA 7**: 1 sale, newest 2026-10-11 at $50
+- **PSA 10**: 16 sales, newest 2026-12-10 at $2,500
+- **PSA 9**: 16 sales, newest 2026-11-26 at $155
+- **PSA 8**: 15 sales, newest 2026-12-13 at $44
+- **PSA 7**: 15 sales, newest 2026-12-13 at $23
+- **PSA 6**: 12 sales, newest 2026-12-13 at $20
+- **PSA 5**: 6 sales, newest 2026-05-08 at $13
 - **PSA 1**: 1 sale, newest 2026-10-13 at $101
 - **CGC 10**: 2 sales, newest 2026-11-29 at $52
-- **BGS 8.5**: 1 sale, newest 2026-11-28 at $57
+- **CGC 9.5**: 5 sales, newest 2026-11-19 at $36
+- **CGC 9**: 13 sales, newest 2026-12-13 at $17
+- **CGC 8.5**: 12 sales, newest 2026-12-13 at $8
+- **CGC 8**: 5 sales, newest 2026-11-08 at $8
+- **CGC 7**: 2 sales, newest 2026-09-20 at $8
+- **BGS 8.5**: 2 sales, newest 2026-11-28 at $57
+- **CGC 3.5**: 1 sale, newest 2025-01-23 at $10
+- **CGC 5.5**: 1 sale, newest 2026-11-22 at $8
+- **CGC 6.5**: 2 sales, newest 2026-10-22 at $12
+- **CGC 7.5**: 3 sales, newest 2026-10-18 at $8
+- **CGC Authentic**: 9 sales, newest 2026-08-15 at $7
+- **CGC Pristine 10**: 2 sales, newest 2026-11-19 at $317
+- **Factory Sealed**: 16 sales, newest 2026-12-19 at $38
+- **PSA 8.5**: 1 sale, newest 2025-05-15 at $20
+- **PSA Authentic**: 1 sale, newest 2026-10-24 at $490
 
 ## 2014 Pokémon XY Promo Venusaur Ex #XY28
 `venusaur-ex-promo-xy28` · checked 2026-12-20 · https://alt.xyz/itm/64d4b5c7-8b22-4f92-872f-1594ecd81e8c/sold
