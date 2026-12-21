@@ -2233,3 +2233,4 @@ ghetsis-plasma-freeze-holo-115 | PSA 6 | $4 | 2024-02-14 | Alt-reported eBay (au
 leafeon-plasma-freeze-staff-holo-11 | PSA 9 | $71 | 2025-09-04 | Alt-reported eBay (auction) | grade median $365 | OPEN
 leafeon-plasma-freeze-staff-holo-11 | PSA 9 | $70 | 2025-08-31 | Alt-reported eBay (auction) | grade median $365 | OPEN
 leafeon-plasma-freeze-staff-holo-11 | PSA 9 | $82 | 2025-08-30 | Alt-reported eBay (auction) | grade median $365 | OPEN
+glaceon-plasma-freeze-staff-23 | PSA 8 | $35 | 2025-04-01 | Alt-reported eBay (auction) | grade median $202 | OPEN

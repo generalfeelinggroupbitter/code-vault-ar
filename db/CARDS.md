@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 431779 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 431910 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -84670,18 +84670,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 2 sales, newest 2026-10-25 at $2,800
 
 ## 2013 Pokémon Black and White Japanese Shiny Collection 1st Edition Reshiram #022
-`reshiram-japanese-1st-edition-22` · checked 2026-12-20 · https://alt.xyz/itm/8360bb1d-a64c-4caf-84b7-6b9e71860dac/sold
+`reshiram-japanese-1st-edition-22` · checked 2026-12-21 · https://alt.xyz/itm/8360bb1d-a64c-4caf-84b7-6b9e71860dac/sold, https://alt.xyz/itm/33f8a751-1153-4e09-9a3b-cd5ccb3ee7a6/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-13 at $3,019
-- **PSA 9**: 3 sales, newest 2026-12-13 at $630
-- **PSA 8**: 1 sale, newest 2026-11-16 at $1,518
-- **PSA 7**: 1 sale, newest 2026-09-24 at $185
-- **PSA 5**: 1 sale, newest 2026-10-28 at $141
-- **CGC 10**: 1 sale, newest 2026-09-27 at $2,400
+- **PSA 10**: 14 sales, newest 2026-12-13 at $3,019
+- **PSA 9**: 16 sales, newest 2026-12-13 at $630
+- **PSA 8**: 16 sales, newest 2026-11-16 at $1,518
+- **PSA 7**: 14 sales, newest 2026-09-24 at $185
+- **PSA 6**: 5 sales, newest 2026-08-30 at $2,640
+- **PSA 5**: 5 sales, newest 2026-10-28 at $141
+- **PSA 4**: 1 sale, newest 2026-01-18 at $52
+- **PSA 1**: 3 sales, newest 2026-04-14 at $121
+- **CGC 10**: 3 sales, newest 2026-09-27 at $2,400
+- **CGC 8.5**: 1 sale, newest 2026-09-06 at $300
+- **CGC 8**: 3 sales, newest 2026-09-13 at $225
 - **CGC 7**: 1 sale, newest 2026-11-01 at $108
-- **BGS 8.5**: 2 sales, newest 2026-12-05 at $263
+- **BGS 9**: 3 sales, newest 2026-08-23 at $619
+- **BGS 8.5**: 5 sales, newest 2026-12-05 at $263
+- **BGS Authentic**: 2 sales, newest 2026-11-10 at $167
+- **CGC 1**: 1 sale, newest 2025-07-27 at $49
 - **CGC 4**: 1 sale, newest 2026-11-13 at $62
+- **CGC 5**: 1 sale, newest 2026-07-14 at $70
 - **CGC 7.5**: 1 sale, newest 2026-09-24 at $330
+- **CGC Authentic**: 2 sales, newest 2025-10-26 at $103
+- **CGC Pristine 10**: 1 sale, newest 2026-12-11 at $2,055
+- **PSA Authentic**: 1 sale, newest 2025-12-06 at $2,024
 
 ## 2013 Pokémon Black and White Legendary Treasures Black Kyurem Ex #100
 `black-kyurem-ex-legendary-treasures-100` · checked 2026-12-20 · https://alt.xyz/itm/a5e1d240-61a1-4f40-9060-a5798aee31a6/sold
@@ -85692,13 +85704,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-10-21 at $103
 
 ## 2013 Pokémon Black and White Plasma Freeze Crosshatch City Championships Staff Glaceon #23
-`glaceon-plasma-freeze-staff-23` · checked 2026-12-20 · https://alt.xyz/itm/508f6c86-4c8a-4051-b985-09c8220a18fa/sold
+`glaceon-plasma-freeze-staff-23` · checked 2026-12-21 · https://alt.xyz/itm/508f6c86-4c8a-4051-b985-09c8220a18fa/sold, https://alt.xyz/itm/743eb54e-86c4-49e1-9319-279f38d66d58/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-25 at $4,800
-- **PSA 9**: 5 sales, newest 2026-11-22 at $695
-- **PSA 8**: 3 sales, newest 2026-12-17 at $375
-- **PSA 7**: 3 sales, newest 2026-11-06 at $340
-- **CGC 8.5**: 1 sale, newest 2026-11-05 at $285
+- **PSA 10**: 16 sales, newest 2026-10-25 at $4,800
+- **PSA 9**: 13 sales, newest 2026-11-22 at $780
+- **PSA 8**: 16 sales, newest 2026-11-29 at $320
+- **PSA 7**: 7 sales, newest 2026-11-06 at $340
+- **PSA 6**: 5 sales, newest 2026-06-01 at $150
+- **CGC 9**: 4 sales, newest 2026-03-12 at $170
+- **CGC 8.5**: 7 sales, newest 2026-11-05 at $285
+- **CGC 8**: 3 sales, newest 2025-03-29 at $90
+- **CGC 7.5**: 1 sale, newest 2025-07-09 at $80
+- **TAG 7.5**: 1 sale, newest 2026-10-15 at $313
 
 ## 2013 Pokémon Black and White Plasma Freeze Deoxys Ex #111
 `deoxys-ex-plasma-freeze-111` · checked 2026-12-21 · https://alt.xyz/itm/ec27d107-a2a6-406d-850b-cc14c9704519/sold, https://alt.xyz/itm/2bb7a357-80e6-46d1-9b6d-51e0b3c6ff58/sold
