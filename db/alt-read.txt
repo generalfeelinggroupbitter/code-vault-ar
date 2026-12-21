@@ -11264,3 +11264,5 @@ deoxys-ex-plasma-freeze-111 | ONEREAD-DONE | 2026-12-21 | replaced 82 sales (las
 jirachi-ex-plasma-blast-98 | ONEREAD-DONE | 2026-12-21 | replaced 39 sales (last 12 months + Alt's span per grade) with 93 from Alt; pop 27 grades
 palkia-ex-plasma-blast-100 | ONEREAD-DONE | 2026-12-21 | replaced 55 sales (last 12 months + Alt's span per grade) with 134 from Alt; pop 34 grades
 espeon-sylveon-collection-star-promo-holo-bw92 | ONEREAD-DONE | 2026-12-21 | replaced 10 sales (last 12 months + Alt's span per grade) with 129 from Alt; pop 32 grades
+umbreon-plasma-freeze-holo-64 | ONEREAD-DONE | 2026-12-21 | replaced 77 sales (last 12 months + Alt's span per grade) with 151 from Alt; pop 33 grades
+heatran-ex-plasma-freeze-109 | ONEREAD-DONE | 2026-12-21 | replaced 39 sales (last 12 months + Alt's span per grade) with 108 from Alt; pop 28 grades
