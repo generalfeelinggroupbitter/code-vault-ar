@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 434742 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 434804 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -84344,13 +84344,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 2 sales, newest 2026-01-14 at $160
 
 ## 2013 Plasma Freeze English Reverse Holo Vaporeon #20
-`vaporeon-plasma-freeze-reverse-holo-20` · checked 2026-12-20 · https://alt.xyz/itm/7881ce99-ec92-449b-a9c5-cc845cd69848/sold
+`vaporeon-plasma-freeze-reverse-holo-20` · checked 2026-12-21 · https://alt.xyz/itm/7881ce99-ec92-449b-a9c5-cc845cd69848/sold, https://alt.xyz/itm/b400e0ac-f71d-4b80-8835-e7fe41ebb578/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-13 at $1,700
-- **PSA 8**: 2 sales, newest 2026-09-30 at $140
-- **PSA 7**: 3 sales, newest 2026-12-03 at $188
-- **PSA 6**: 2 sales, newest 2026-11-23 at $66
-- **CGC 8**: 1 sale, newest 2026-10-04 at $89
+- **PSA 9**: 14 sales, newest 2026-10-13 at $1,700
+- **PSA 8**: 12 sales, newest 2026-09-30 at $140
+- **PSA 7**: 8 sales, newest 2026-12-03 at $188
+- **PSA 6**: 4 sales, newest 2026-11-23 at $66
+- **PSA 5**: 3 sales, newest 2024-05-30 at $83
+- **PSA 1**: 1 sale, newest 2026-08-22 at $71
+- **CGC 9**: 2 sales, newest 2026-03-20 at $60
+- **CGC 8**: 4 sales, newest 2026-10-04 at $89
+- **CGC 7.5**: 1 sale, newest 2026-07-26 at $20
 
 ## 2013 Plasma Freeze English Thundurus Ex #110
 `thundurus-ex-plasma-freeze-110` · checked 2026-12-21 · https://alt.xyz/itm/b1a3ce85-73ce-4e3a-824c-1045041306d5/sold, https://alt.xyz/itm/9f1ba3ad-2a44-46a1-a22d-1e21b2218c15/sold
@@ -86457,10 +86461,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 8 sales, newest 2026-10-09 at $15
 
 ## 2013 Pokémon Black and White Plasma Storm Promo Cosmos Holo Gallade #61
-`gallade-plasma-storm-promo-cosmos-holo-61` · checked 2026-12-20 · https://alt.xyz/itm/56e2dbe1-762f-479a-b155-dd03b227ff5b/sold
+`gallade-plasma-storm-promo-cosmos-holo-61` · checked 2026-12-21 · https://alt.xyz/itm/56e2dbe1-762f-479a-b155-dd03b227ff5b/sold, https://alt.xyz/itm/6f1cd915-e908-48a0-8e1a-20d0a9954a90/sold
 
 - **PSA 9**: 1 sale, newest 2026-11-12 at $1,044
-- **CGC 10**: 1 sale, newest 2026-10-09 at $1,650
+- **PSA 8**: 1 sale, newest 2023-01-15 at $3
+- **CGC 10**: 2 sales, newest 2026-10-09 at $1,650
+- **CGC 9.5**: 5 sales, newest 2026-01-11 at $12
+- **CGC 9**: 12 sales, newest 2026-10-13 at $30
+- **CGC 8.5**: 3 sales, newest 2026-01-11 at $8
 
 ## 2013 Pokémon Black and White Plasma Storm Reverse Holo Crobat #55
 `crobat-plasma-storm-reverse-holo-55` · checked 2026-12-20 · https://alt.xyz/itm/162454f6-f5d8-45cb-9516-f72f5d33a47e/sold

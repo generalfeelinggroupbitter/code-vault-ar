@@ -11383,3 +11383,5 @@ dusknoir-japanese-megalo-cannon-bw9-holo-85 | ONEREAD-DONE | 2026-12-21 | replac
 jirachi-ex-japanese-megalo-cannon-1st-edition-79 | ONEREAD-DONE | 2026-12-21 | replaced 9 sales (last 12 months + Alt's span per grade) with 48 from Alt; pop 22 grades
 darkrai-ex-japanese-promo-bwp | ONEREAD-DONE | 2026-12-21 | replaced 7 sales (last 12 months + Alt's span per grade) with 29 from Alt; pop 14 grades
 victini-japanese-promo-holo-234 | ONEREAD-DONE | 2026-12-21 | replaced 5 sales (last 12 months + Alt's span per grade) with 24 from Alt; pop 13 grades
+vaporeon-plasma-freeze-reverse-holo-20 | ONEREAD-DONE | 2026-12-21 | replaced 9 sales (last 12 months + Alt's span per grade) with 49 from Alt; pop 22 grades
+gallade-plasma-storm-promo-cosmos-holo-61 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 24 from Alt; pop 16 grades
