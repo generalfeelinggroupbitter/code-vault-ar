@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 427268 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 427291 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -79738,10 +79738,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 2 sales, newest 2026-10-11 at $86
 
 ## 2012 Pokémon Black and White Boundaries Crossed Holo Meloetta #77
-`meloetta-boundaries-crossed-holo-77` · checked 2026-12-20 · https://alt.xyz/itm/6818a2e5-8149-47a5-928e-43459db433f9/sold
+`meloetta-boundaries-crossed-holo-77` · checked 2026-12-21 · https://alt.xyz/itm/6818a2e5-8149-47a5-928e-43459db433f9/sold, https://alt.xyz/itm/2b6d63df-cdfc-4d93-99f7-33491daf1711/sold
 
-- **PSA 9**: 1 sale, newest 2026-11-29 at $103
-- **CGC 9**: 1 sale, newest 2026-10-09 at $50
+- **PSA 10**: 7 sales, newest 2026-05-17 at $650
+- **PSA 9**: 6 sales, newest 2026-11-29 at $103
+- **PSA 8**: 2 sales, newest 2026-11-01 at $22
+- **PSA 7**: 1 sale, newest 2026-11-01 at $4
+- **PSA 4**: 3 sales, newest 2025-02-05 at $2
+- **CGC 9.5**: 1 sale, newest 2026-08-16 at $11
+- **CGC 9**: 4 sales, newest 2026-10-09 at $50
 
 ## 2012 Pokémon Black and White Boundaries Crossed Holo Samurott #41
 `samurott-boundaries-crossed-holo-41` · checked 2026-12-20 · https://alt.xyz/itm/bf8d5f44-4e24-4536-b3f1-c5df82c8bb96/sold
@@ -82388,8 +82393,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2025-09-07 at $26
 
 ## 2012 Pokémon Center Postcard Eievui Collection Eevee/Eeveelutions
-`eevee-eeveelutions-center-postcard-eievui-collection` · checked 2026-12-20 · https://alt.xyz/itm/8a41d7d5-2748-4163-9f0a-5e7bdf029ff2/sold
+`eevee-eeveelutions-center-postcard-eievui-collection` · checked 2026-12-21 · https://alt.xyz/itm/8a41d7d5-2748-4163-9f0a-5e7bdf029ff2/sold, https://alt.xyz/itm/d9a4a0d0-9470-4d02-a950-f63389938dd1/sold
 
+- **PSA 10**: 1 sale, newest 2025-07-17 at $180
 - **PSA 9**: 2 sales, newest 2026-12-13 at $76
 
 ## 2012 Pokémon Cold Flare 1st Edition Japanese Blastoise #14
