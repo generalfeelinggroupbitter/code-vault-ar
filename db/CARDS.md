@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 449930 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 449989 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -92799,9 +92799,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 8**: 1 sale, newest 2026-10-24 at $40
 
 ## 2014 Star Pokémon XY Black Promos Hoopa #XY71
-`hoopa-star-promo-xy71` · checked 2026-12-20 · https://alt.xyz/itm/3c08b565-f111-4803-b784-99e73d858d27/sold
+`hoopa-star-promo-xy71` · checked 2026-12-21 · https://alt.xyz/itm/3c08b565-f111-4803-b784-99e73d858d27/sold, https://alt.xyz/itm/c9d62fd1-53f4-475f-bab5-4bb5e48cbfe2/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-13 at $785
+- **PSA 10**: 15 sales, newest 2026-12-13 at $785
+- **PSA 9**: 16 sales, newest 2026-10-24 at $34
+- **PSA 8**: 8 sales, newest 2026-10-22 at $30
+- **PSA 7**: 3 sales, newest 2025-10-21 at $13
+- **PSA 6**: 2 sales, newest 2026-06-01 at $40
+- **PSA 1**: 1 sale, newest 2026-10-18 at $26
+- **CGC 10**: 1 sale, newest 2025-10-03 at $69
+- **CGC 9**: 3 sales, newest 2026-07-12 at $12
+- **CGC 8.5**: 5 sales, newest 2026-11-19 at $18
+- **CGC 8**: 2 sales, newest 2026-11-17 at $45
+- **CGC 4**: 1 sale, newest 2024-12-21 at $9
+- **CGC 7.5**: 7 sales, newest 2026-10-06 at $5
 
 ## 2014 Star Pokémon XY Black Promos Mega Blaziken Ex #XY86
 `mega-blaziken-ex-star-promo-xy86` · checked 2026-12-21 · https://alt.xyz/itm/cd1530a6-93af-4cb0-8601-4dc3f191d63f/sold, https://alt.xyz/itm/f30e8a85-f123-4130-be66-789f85c5d6b0/sold

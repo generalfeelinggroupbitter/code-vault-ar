@@ -11745,3 +11745,4 @@ charizard-ex-flashfire-russian-100 | ONEREAD-DONE | 2026-12-21 | replaced 3 sale
 m-lucario-ex-furious-fists-113 | ONEREAD-DONE | 2026-12-21 | replaced 6 sales (last 12 months + Alt's span per grade) with 2 from Alt
 primal-groudon-ex-japanese-gaia-volcano-1st-edition-74 | ONEREAD-DONE | 2026-12-21 | replaced 10 sales (last 12 months + Alt's span per grade) with 39 from Alt; pop 16 grades
 kyogre-ex-japanese-tidal-storm-1st-edition-72 | ONEREAD-DONE | 2026-12-21 | replaced 20 sales (last 12 months + Alt's span per grade) with 43 from Alt; pop 18 grades
+hoopa-star-promo-xy71 | ONEREAD-DONE | 2026-12-21 | replaced 5 sales (last 12 months + Alt's span per grade) with 64 from Alt; pop 28 grades
