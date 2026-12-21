@@ -11591,3 +11591,5 @@ diancie-japanese-promo-92 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 1
 noivern-japanese-promo-9 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 21 from Alt; pop 5 grades
 blastoise-ex-japanese-14 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 141 from Alt; pop 21 grades
 charmander-japanese-ex-battle-boost-9 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 11 from Alt; pop 3 grades
+meloetta-ex-japanese-shiny-collection-11 | ONEREAD-DONE | 2026-12-21 | replaced 12 sales (last 12 months + Alt's span per grade) with 79 from Alt; pop 23 grades
+exeggutor-mr-mime-poliwag-hanafuda-kanto | ONEREAD-DONE | 2026-12-21 | replaced 12 sales (last 12 months + Alt's span per grade) with 51 from Alt; pop 11 grades

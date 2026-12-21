@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 442153 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 442259 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -84206,10 +84206,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 8 sales, newest 2026-09-16 at $349
 
 ## 2013 Black and White Shiny Collection Japanese Meloetta Ex #011
-`meloetta-ex-japanese-shiny-collection-11` · checked 2026-12-20 · https://alt.xyz/itm/35b24cf2-bf34-4add-b61a-8afc07ef3132/sold
+`meloetta-ex-japanese-shiny-collection-11` · checked 2026-12-21 · https://alt.xyz/itm/35b24cf2-bf34-4add-b61a-8afc07ef3132/sold, https://alt.xyz/itm/2cf5ae4a-57e1-43aa-85fd-e32e2b216d04/sold
 
-- **PSA 10**: 9 sales, newest 2026-12-13 at $99
-- **PSA 9**: 3 sales, newest 2026-10-29 at $55
+- **PSA 10**: 15 sales, newest 2026-12-13 at $99
+- **PSA 9**: 16 sales, newest 2026-12-12 at $18
+- **PSA 8**: 9 sales, newest 2026-09-14 at $25
+- **PSA 7**: 3 sales, newest 2026-03-10 at $18
+- **PSA 6**: 1 sale, newest 2026-04-11 at $13
+- **CGC 10**: 16 sales, newest 2026-09-06 at $23
+- **CGC 9.5**: 1 sale, newest 2025-06-22 at $11
+- **CGC 9**: 3 sales, newest 2026-11-04 at $40
+- **CGC 8**: 3 sales, newest 2026-09-27 at $12
+- **BGS 9.5**: 2 sales, newest 2023-02-05 at $90
+- **CGC 5**: 1 sale, newest 2026-09-20 at $8
+- **CGC 7.5**: 1 sale, newest 2026-01-01 at $14
+- **CGC Pristine 10**: 8 sales, newest 2026-11-07 at $250
 
 ## 2013 Black Star Promos - Black & White English Holo Plasma Freeze Single Pack Blisters Electrode #BW76
 `electrode-star-promo-holo-bw76` · checked 2026-12-20 · https://alt.xyz/itm/64428016-0591-4868-9c9a-f0bb2dbdde7f/sold
@@ -88338,10 +88349,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-11-12 at $65
 
 ## 2013 Pokémon Hanafuda Kanto November Exeggutor/Mr. Mime/Poliwag
-`exeggutor-mr-mime-poliwag-hanafuda-kanto` · checked 2026-12-20 · https://alt.xyz/itm/df4f3c2f-d85f-4b5f-af83-ca47a074345a/sold
+`exeggutor-mr-mime-poliwag-hanafuda-kanto` · checked 2026-12-21 · https://alt.xyz/itm/df4f3c2f-d85f-4b5f-af83-ca47a074345a/sold, https://alt.xyz/itm/45bc567d-ea3a-491c-aa4c-8cfe62101278/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-11 at $123
-- **PSA 9**: 4 sales, newest 2026-11-10 at $59
+- **PSA 10**: 16 sales, newest 2026-12-11 at $123
+- **PSA 9**: 15 sales, newest 2026-11-10 at $59
+- **PSA 8**: 3 sales, newest 2025-05-28 at $40
+- **PSA 7**: 1 sale, newest 2025-06-05 at $43
+- **PSA 6**: 1 sale, newest 2025-05-07 at $23
+- **CGC 10**: 2 sales, newest 2025-10-25 at $66
+- **BGS 9.5**: 1 sale, newest 2024-09-16 at $26
+- **CGC Pristine 10**: 12 sales, newest 2026-11-03 at $100
 
 ## 2013 Pokémon Hanafuda Kanto October Cloyster/Tentacruel
 `cloyster-tentacruel-hanafuda-kanto` · checked 2026-12-20 · https://alt.xyz/itm/770cfcd0-6f90-4113-a1cf-a73d92643509/sold
