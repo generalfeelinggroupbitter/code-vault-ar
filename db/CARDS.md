@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 443317 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 443382 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -84798,9 +84798,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 6**: 4 sales, newest 2026-11-18 at $15
 
 ## 2013 Pokémon Black & White Promo White Kyurem Ex #BW63
-`white-kyurem-ex-promo-bw63` · checked 2026-12-20 · https://alt.xyz/itm/ab9233ad-9c52-4997-b2db-98f7623a77ae/sold
+`white-kyurem-ex-promo-bw63` · checked 2026-12-21 · https://alt.xyz/itm/ab9233ad-9c52-4997-b2db-98f7623a77ae/sold, https://alt.xyz/itm/bcb70db3-8606-47fa-9d4c-d6ecacc8e165/sold
 
-- **PSA 8**: 2 sales, newest 2026-12-11 at $100
+- **PSA 8**: 6 sales, newest 2026-12-11 at $100
+- **PSA 7**: 4 sales, newest 2026-09-30 at $40
+- **PSA 6**: 2 sales, newest 2026-10-25 at $46
+- **PSA 4**: 2 sales, newest 2025-11-16 at $16
+- **PSA 1**: 1 sale, newest 2026-10-18 at $25
+- **CGC 9**: 1 sale, newest 2024-03-17 at $14
+- **CGC 8.5**: 1 sale, newest 2026-06-28 at $17
+- **CGC 8**: 1 sale, newest 2026-06-15 at $14
+- **CGC Authentic**: 1 sale, newest 2026-09-20 at $210
 
 ## 2013 Pokémon Black and White Black Star Promo Deoxys Ex #BW82
 `deoxys-ex-star-promo-bw82` · checked 2026-12-21 · https://alt.xyz/itm/06c237d3-cc39-46ba-b140-b0c4faa4c682/sold, https://alt.xyz/itm/a6f89661-179a-4646-b499-11652765c7dd/sold
@@ -85756,9 +85764,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 8.5**: 1 sale, newest 2026-10-25 at $43
 
 ## 2013 Pokémon Black and White Legendary Treasures Radiant Collection Snivy #RC1
-`snivy-legendary-treasures-rc1` · checked 2026-12-20 · https://alt.xyz/itm/fadb9706-935e-40a9-93d0-9594254a4d80/sold
+`snivy-legendary-treasures-rc1` · checked 2026-12-21 · https://alt.xyz/itm/fadb9706-935e-40a9-93d0-9594254a4d80/sold, https://alt.xyz/itm/3c660419-1d52-46f7-82fa-116654668975/sold
 
-- **PSA 9**: 2 sales, newest 2026-12-13 at $100
+- **PSA 9**: 10 sales, newest 2026-12-13 at $100
+- **PSA 8**: 16 sales, newest 2026-12-06 at $15
+- **PSA 7**: 8 sales, newest 2026-11-13 at $23
+- **PSA 3**: 1 sale, newest 2025-05-13 at $7
+- **CGC 9**: 2 sales, newest 2026-11-27 at $30
+- **CGC 8.5**: 2 sales, newest 2026-11-29 at $20
+- **CGC 7**: 1 sale, newest 2025-04-16 at $6
+- **CGC Authentic**: 10 sales, newest 2026-11-03 at $6
 
 ## 2013 Pokémon Black and White Legendary Treasures Radiant Collection Torchic #RC5
 `torchic-legendary-treasures-rc5` · checked 2026-12-21 · https://alt.xyz/itm/e1b33b38-13ff-4b1a-8b45-e60ae042ecf7/sold, https://alt.xyz/itm/b4cfa6b1-2fab-4d37-b6d7-9fe6369db772/sold
