@@ -11180,3 +11180,5 @@ altaria-japanese-promo-148 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 
 celebi-ex-japanese-cold-flare-4 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 4 grades
 victini-ex-japanese-plasma-gale-1st-edition-12 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 32 from Alt; pop 12 grades
 terrakion-japanese-everyones-exciting-battle-collection-30 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 22 from Alt; pop 4 grades
+metagross-japanese-promo-197 | ONEREAD-DONE | 2026-12-21 | replaced 5 sales (last 12 months + Alt's span per grade) with 27 from Alt; pop 3 grades
+milotic-japanese-dragon-blade-1st-edition-11 | ONEREAD-DONE | 2026-12-21 | replaced 5 sales (last 12 months + Alt's span per grade) with 22 from Alt; pop 6 grades

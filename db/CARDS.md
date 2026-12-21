@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 425909 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 425948 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -82730,9 +82730,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 5**: 1 sale, newest 2026-09-13 at $61
 
 ## 2012 Pokémon Japanese Black & White Dragon Blade 1st Edition Milotic #11
-`milotic-japanese-dragon-blade-1st-edition-11` · checked 2026-12-20 · https://alt.xyz/itm/8618930a-0bcf-409f-b8f9-eba01cfc2efe/sold
+`milotic-japanese-dragon-blade-1st-edition-11` · checked 2026-12-21 · https://alt.xyz/itm/8618930a-0bcf-409f-b8f9-eba01cfc2efe/sold, https://alt.xyz/itm/831ad774-587b-47cc-a2ca-2aa2cfe34f34/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-29 at $185
+- **PSA 10**: 16 sales, newest 2026-11-29 at $185
+- **PSA 9**: 2 sales, newest 2026-01-26 at $32
+- **PSA 8**: 1 sale, newest 2024-02-29 at $25
+- **BGS 9**: 3 sales, newest 2026-05-15 at $42
 
 ## 2012 Pokémon Japanese Black & White Dragon Blade Dragon Blade Rayquaza Ex #53
 `rayquaza-ex-japanese-dragon-blade-53` · checked 2026-12-21 · https://alt.xyz/itm/a8c430a0-db12-401f-83fe-d6bedc0c66fd/sold, https://alt.xyz/itm/486bf654-6443-4e62-8829-300a1e2a75d8/sold
@@ -82940,9 +82943,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-07-08 at $510
 
 ## 2012 Pokémon Japanese Black & White Promo Metagross #197
-`metagross-japanese-promo-197` · checked 2026-12-20 · https://alt.xyz/itm/e137ff23-5882-4288-ae7b-9a7006d4a380/sold
+`metagross-japanese-promo-197` · checked 2026-12-21 · https://alt.xyz/itm/e137ff23-5882-4288-ae7b-9a7006d4a380/sold, https://alt.xyz/itm/96c8d129-952e-4a83-a337-d4bf3406b14a/sold
 
-- **PSA 9**: 4 sales, newest 2026-11-24 at $200
+- **PSA 10**: 14 sales, newest 2026-08-06 at $1,000
+- **PSA 9**: 12 sales, newest 2026-11-24 at $200
 - **PSA 8**: 1 sale, newest 2026-12-06 at $70
 
 ## 2012 Pokémon Japanese Black & White Promo Plasma Gale Booster Pack N #180
