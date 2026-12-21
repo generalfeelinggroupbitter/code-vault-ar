@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 436631 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 436682 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -84735,10 +84735,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 2 sales, newest 2026-11-11 at $229
 
 ## 2013 Pokémon Black and White Black Star Promos Worlds 13-Staff Champions Festival #BW95
-`champions-festival-star-promo-staff-bw95` · checked 2026-12-20 · https://alt.xyz/itm/e5c2e34f-9a3a-4bb6-9fb5-58e17a634392/sold
+`champions-festival-star-promo-staff-bw95` · checked 2026-12-21 · https://alt.xyz/itm/e5c2e34f-9a3a-4bb6-9fb5-58e17a634392/sold, https://alt.xyz/itm/83987df9-45c6-4915-959c-4db8d33c7227/sold
 
-- **PSA 6**: 1 sale, newest 2026-10-18 at $288
-- **CGC 8.5**: 3 sales, newest 2026-12-14 at $800
+- **PSA 10**: 1 sale, newest 2023-03-04 at $2,000
+- **PSA 9**: 4 sales, newest 2026-02-01 at $630
+- **PSA 8**: 7 sales, newest 2025-04-27 at $210
+- **PSA 7**: 3 sales, newest 2023-12-03 at $216
+- **PSA 6**: 3 sales, newest 2026-10-18 at $288
+- **PSA 5**: 1 sale, newest 2024-07-22 at $180
+- **CGC 10**: 2 sales, newest 2024-03-13 at $490
+- **CGC 9.5**: 1 sale, newest 2024-05-11 at $405
+- **CGC 9**: 3 sales, newest 2024-08-04 at $280
+- **CGC 8.5**: 5 sales, newest 2026-12-14 at $800
+- **CGC 5**: 1 sale, newest 2024-08-26 at $150
+- **CGC 7.5**: 1 sale, newest 2024-08-22 at $280
 
 ## 2013 Pokémon Black and White Ex Battle Boost Japanese 1st Edition Charizard #11
 `charizard-japanese-ex-battle-boost-1st-edition-11` · checked 2026-12-21 · https://alt.xyz/itm/3f506569-f2f9-466e-9999-072e1a796990/sold, https://alt.xyz/itm/f4f14214-24f5-4622-b3ec-ace78e7cd88e/sold
@@ -87548,10 +87558,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-10-18 at $155
 
 ## 2013 Pokémon Hanafuda Kanto December Mew/Mewtwo
-`mew-mewtwo-hanafuda` · checked 2026-12-20 · https://alt.xyz/itm/99fa1109-2bb9-4f80-a6b2-7ee65b95f904/sold
+`mew-mewtwo-hanafuda` · checked 2026-12-21 · https://alt.xyz/itm/99fa1109-2bb9-4f80-a6b2-7ee65b95f904/sold, https://alt.xyz/itm/4f573cd8-6507-4cdf-8f94-49a05fa08774/sold
 
-- **PSA 10**: 15 sales, newest 2026-12-17 at $400
-- **PSA 9**: 5 sales, newest 2026-12-05 at $115
+- **PSA 10**: 16 sales, newest 2026-12-17 at $400
+- **PSA 9**: 16 sales, newest 2026-12-05 at $115
+- **PSA 8**: 6 sales, newest 2026-06-17 at $128
+- **PSA 7**: 4 sales, newest 2026-04-21 at $158
+- **PSA 6**: 1 sale, newest 2026-03-28 at $150
 
 ## 2013 Pokémon Hanafuda Kanto Dewgong/Lapras #NNO
 `dewgong-lapras-hanafuda-kanto` · checked 2026-12-20 · https://alt.xyz/itm/30bdf140-87fa-46d0-84c2-f75e224ca15a/sold
