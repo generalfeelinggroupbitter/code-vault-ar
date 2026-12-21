@@ -11783,3 +11783,5 @@ m-venusaur-ex-2 | ONEREAD-DONE | 2026-12-22 | replaced 4 sales (last 12 months +
 gardevoir-ex-japanese-tidal-storm-75 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 7 grades
 wailord-ex-japanese-tidal-storm-1st-edition-71 | ONEREAD-DONE | 2026-12-22 | replaced 11 sales (last 12 months + Alt's span per grade) with 36 from Alt; pop 15 grades
 charizard-ex-flashfire-holo-12 | ONEREAD-DONE | 2026-12-22 | replaced 37 sales (last 12 months + Alt's span per grade) with 121 from Alt; pop 37 grades
+masked-pikachu-japanese-scrap-cards-2014-nintendo-5 | ONEREAD-DONE | 2026-12-22 | replaced 4 sales (last 12 months + Alt's span per grade) with 27 from Alt; pop 14 grades
+pikachu-furious-fists-reverse-holo-27 | ONEREAD-DONE | 2026-12-22 | replaced 8 sales (last 12 months + Alt's span per grade) with 52 from Alt; pop 17 grades
