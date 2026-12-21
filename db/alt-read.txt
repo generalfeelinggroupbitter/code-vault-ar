@@ -11583,3 +11583,5 @@ arbok-slowpoke-japanese-hanafuda-2013 | ONEREAD-DONE | 2026-12-21 | replaced 11 
 arcanine-primeape-hanafuda-kanto | ONEREAD-DONE | 2026-12-21 | replaced 14 sales (last 12 months + Alt's span per grade) with 56 from Alt; pop 10 grades
 nidoran-japanese-hanafuda | ONEREAD-DONE | 2026-12-21 | replaced 9 sales (last 12 months + Alt's span per grade) with 55 from Alt; pop 8 grades
 butterfree-vileplume-japanese-hanafuda-2013 | ONEREAD-DONE | 2026-12-21 | replaced 13 sales (last 12 months + Alt's span per grade) with 49 from Alt; pop 12 grades
+servine-japanese-shiny-collection-2 | ONEREAD-DONE | 2026-12-21 | replaced 4 sales (last 12 months + Alt's span per grade) with 85 from Alt; pop 15 grades
+shelgon-japanese-promo-194 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 38 from Alt; pop 12 grades

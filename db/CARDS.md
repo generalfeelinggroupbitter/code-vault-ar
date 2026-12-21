@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 441796 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 441912 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -84166,9 +84166,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-09-12 at $360
 
 ## 2013 Black & White Promos Japanese V Jump Magazine Shelgon #194
-`shelgon-japanese-promo-194` · checked 2026-12-20 · https://alt.xyz/itm/dd8eb6af-60a2-4230-8652-26e5885b8010/sold
+`shelgon-japanese-promo-194` · checked 2026-12-21 · https://alt.xyz/itm/dd8eb6af-60a2-4230-8652-26e5885b8010/sold, https://alt.xyz/itm/88f559c3-e132-403d-b160-01eb0c0a713d/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-12 at $130
+- **PSA 10**: 16 sales, newest 2026-12-20 at $72
+- **PSA 9**: 16 sales, newest 2026-12-20 at $15
+- **PSA 8**: 2 sales, newest 2026-12-20 at $14
+- **PSA 7**: 2 sales, newest 2026-12-18 at $18
+- **PSA 6**: 1 sale, newest 2026-11-15 at $11
+- **CGC 8**: 1 sale, newest 2026-12-13 at $7
 
 ## 2013 Black and White Shiny Collection Japanese Cinccino #019
 `cinccino-japanese-shiny-collection-19` · checked 2026-12-21 · https://alt.xyz/itm/fc734339-e60a-4076-b658-dd6c8af79b0a/sold, https://alt.xyz/itm/f10407ea-8690-4e52-94ef-adf2bd110064/sold
@@ -87514,9 +87519,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-11-30 at $69
 
 ## 2013 Pokémon Black and White Shiny Collection Japanese Servine #002
-`servine-japanese-shiny-collection-2` · checked 2026-12-20 · https://alt.xyz/itm/c47243bd-3fe9-4259-a4f2-d86a815af687/sold
+`servine-japanese-shiny-collection-2` · checked 2026-12-21 · https://alt.xyz/itm/c47243bd-3fe9-4259-a4f2-d86a815af687/sold, https://alt.xyz/itm/41fe2b0d-e09e-4031-a061-c801cc33c728/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-21 at $61
+- **PSA 10**: 16 sales, newest 2026-11-21 at $61
+- **PSA 9**: 16 sales, newest 2026-11-30 at $38
+- **PSA 8**: 8 sales, newest 2026-10-07 at $15
+- **PSA 7**: 1 sale, newest 2023-05-14 at $8
+- **PSA 6**: 2 sales, newest 2026-09-15 at $6
+- **PSA 5**: 2 sales, newest 2026-03-15 at $10
+- **CGC 10**: 16 sales, newest 2026-11-30 at $34
+- **CGC 9.5**: 5 sales, newest 2026-11-01 at $1
+- **CGC 9**: 12 sales, newest 2026-11-01 at $8
+- **CGC 8.5**: 3 sales, newest 2026-04-01 at $5
+- **CGC 8**: 2 sales, newest 2025-12-21 at $7
+- **CGC Authentic**: 1 sale, newest 2026-06-25 at $8
+- **CGC Pristine 10**: 1 sale, newest 2026-05-02 at $75
 
 ## 2013 Pokémon Black and White Shiny Collection Japanese Snivy #001
 `snivy-japanese-shiny-collection-1` · checked 2026-12-21 · https://alt.xyz/itm/81ba5c55-fd69-452a-82ef-3252e70bfad9/sold, https://alt.xyz/itm/3446152e-a978-4127-b56d-6027bb0d5b72/sold
