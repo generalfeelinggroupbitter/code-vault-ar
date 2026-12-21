@@ -11664,3 +11664,5 @@ charizard-ex-flashfire-holo-100 | ONEREAD-DONE | 2026-12-21 | replaced 91 sales 
 champions-festival-star-promo-xy27 | ONEREAD-DONE | 2026-12-21 | replaced 8 sales (last 12 months + Alt's span per grade) with 12 from Alt; pop 5 grades
 xerneas-ex-146 | ONEREAD-DONE | 2026-12-21 | replaced 25 sales (last 12 months + Alt's span per grade) with 110 from Alt; pop 29 grades
 skarmory-ex-145 | ONEREAD-DONE | 2026-12-21 | replaced 17 sales (last 12 months + Alt's span per grade) with 83 from Alt; pop 25 grades
+m-charizard-ex-flashfire-108 | ONEREAD-DONE | 2026-12-21 | replaced 94 sales (last 12 months + Alt's span per grade) with 269 from Alt; pop 51 grades
+mega-blaziken-ex-star-promo-xy86 | ONEREAD-DONE | 2026-12-21 | replaced 7 sales (last 12 months + Alt's span per grade) with 83 from Alt; pop 15 grades

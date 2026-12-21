@@ -2407,3 +2407,12 @@ charizard-ex-flashfire-holo-100 | PSA 4 | $18 | 2024-07-11 | Alt-reported eBay (
 charizard-ex-flashfire-holo-100 | PSA 4 | $20 | 2024-07-10 | Alt-reported eBay (auction) | grade median $85 | OPEN
 xerneas-ex-146 | PSA 10 | $225 | 2021-09-17 | Alt-reported eBay (auction) | grade median $2,700 | OPEN
 xerneas-ex-146 | PSA 5 | $2 | 2021-06-28 | Alt-reported eBay (auction) | grade median $50 | OPEN
+m-charizard-ex-flashfire-108 | PSA 3 | $64 | 2025-05-07 | Alt-reported eBay (best offer) | grade median $275 | OPEN
+m-charizard-ex-flashfire-108 | PSA 3 | $34 | 2021-08-28 | Alt-reported eBay (auction) | grade median $275 | OPEN
+mega-blaziken-ex-star-promo-xy86 | PSA 9 | $65 | 2024-06-29 | Alt-reported eBay (best offer) | grade median $900 | OPEN
+mega-blaziken-ex-star-promo-xy86 | PSA 10 | $413 | 2024-02-25 | Alt-reported eBay (auction) | grade median $17,700 | OPEN
+mega-blaziken-ex-star-promo-xy86 | PSA 7 | $13 | 2023-09-28 | Alt-reported eBay (auction) | grade median $130 | OPEN
+mega-blaziken-ex-star-promo-xy86 | PSA 7 | $3 | 2022-12-16 | Alt-reported eBay (auction) | grade median $130 | OPEN
+mega-blaziken-ex-star-promo-xy86 | PSA 9 | $30 | 2022-11-08 | Alt-reported eBay (auction) | grade median $900 | OPEN
+mega-blaziken-ex-star-promo-xy86 | PSA 10 | $204 | 2022-01-05 | Alt-reported eBay (best offer) | grade median $17,700 | OPEN
+mega-blaziken-ex-star-promo-xy86 | PSA 9 | $80 | 2021-05-15 | Alt-reported eBay (auction) | grade median $900 | OPEN

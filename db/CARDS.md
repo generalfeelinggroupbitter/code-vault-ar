@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 445260 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 445511 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -90918,24 +90918,47 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 4 sales, newest 2023-11-27 at $95
 
 ## 2014 Pokémon XY Flashfire Ultra Rare M Charizard Ex #108
-`m-charizard-ex-flashfire-108` · checked 2026-12-20 · https://alt.xyz/itm/eb0245af-5aff-417a-a242-4bf4f3c6a037/sold, https://alt.xyz/itm/be36543a-c3a5-4642-9081-d111ed47d35c/sold
+`m-charizard-ex-flashfire-108` · checked 2026-12-21 · https://alt.xyz/itm/eb0245af-5aff-417a-a242-4bf4f3c6a037/sold, https://alt.xyz/itm/be36543a-c3a5-4642-9081-d111ed47d35c/sold, https://alt.xyz/itm/47359553-eeed-4d0a-8959-4553797e59de/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-11 at $13,000
-- **PSA 9**: 16 sales, newest 2026-12-09 at $1,300
-- **PSA 8**: 9 sales, newest 2026-11-29 at $420
-- **PSA 7**: 13 sales, newest 2026-11-29 at $447
+- **PSA 10**: 16 sales, newest 2026-12-11 at $13,000
+- **PSA 9**: 15 sales, newest 2026-12-09 at $1,450
+- **PSA 8**: 14 sales, newest 2026-11-29 at $420
+- **PSA 7**: 16 sales, newest 2026-11-29 at $447
 - **PSA 6**: 16 sales, newest 2026-12-18 at $350
-- **PSA 5**: 6 sales, newest 2026-11-30 at $275
-- **PSA 4**: 2 sales, newest 2026-11-22 at $193
-- **PSA 2**: 2 sales, newest 2026-10-22 at $200
-- **PSA 1**: 13 sales, newest 2026-12-19 at $175
-- **CGC 8.5**: 1 sale, newest 2026-11-08 at $450
-- **CGC 8**: 2 sales, newest 2026-11-02 at $600
-- **BGS 9.5**: 1 sale, newest 2026-09-26 at $3,250
-- **BGS 9**: 2 sales, newest 2026-10-10 at $1,199
-- **BGS 8.5**: 1 sale, newest 2026-11-21 at $584
-- **BGS 8**: 1 sale, newest 2026-12-05 at $460
-- **CGC 6**: 2 sales, newest 2026-12-13 at $360
+- **PSA 5**: 15 sales, newest 2026-11-30 at $275
+- **PSA 4**: 14 sales, newest 2026-11-22 at $193
+- **PSA 3**: 9 sales, newest 2026-08-09 at $300
+- **PSA 2**: 10 sales, newest 2026-10-22 at $200
+- **PSA 1**: 16 sales, newest 2026-12-19 at $175
+- **CGC 10**: 4 sales, newest 2025-09-21 at $3,383
+- **CGC 9.5**: 1 sale, newest 2024-10-20 at $360
+- **CGC 9**: 7 sales, newest 2026-02-15 at $885
+- **CGC 8.5**: 11 sales, newest 2026-11-08 at $450
+- **CGC 8**: 16 sales, newest 2026-11-02 at $600
+- **CGC 7**: 1 sale, newest 2026-07-14 at $475
+- **BGS 9.5**: 6 sales, newest 2026-09-26 at $3,250
+- **BGS 9**: 14 sales, newest 2026-10-10 at $1,199
+- **BGS 8.5**: 16 sales, newest 2026-11-21 at $584
+- **BGS 8**: 2 sales, newest 2026-12-05 at $460
+- **BGS 1.5**: 1 sale, newest 2024-02-11 at $50
+- **BGS 6**: 1 sale, newest 2026-04-04 at $255
+- **BGS 7.5**: 1 sale, newest 2025-07-06 at $348
+- **CGC 1**: 1 sale, newest 2025-06-19 at $200
+- **CGC 4**: 1 sale, newest 2026-07-12 at $158
+- **CGC 4.5**: 2 sales, newest 2026-04-15 at $353
+- **CGC 5**: 3 sales, newest 2026-08-20 at $349
+- **CGC 5.5**: 3 sales, newest 2026-01-12 at $610
+- **CGC 6**: 4 sales, newest 2026-12-13 at $360
+- **CGC 6.5**: 3 sales, newest 2026-09-08 at $475
+- **CGC 7.5**: 4 sales, newest 2026-05-05 at $625
+- **CGC Authentic**: 1 sale, newest 2026-02-08 at $264
+- **PSA 1.5**: 2 sales, newest 2026-09-21 at $550
+- **PSA 8.5**: 15 sales, newest 2026-07-26 at $900
+- **PSA Authentic**: 1 sale, newest 2026-04-04 at $140
+- **SGC 1**: 1 sale, newest 2024-07-07 at $41
+- **SGC 7**: 1 sale, newest 2024-02-14 at $145
+- **SGC 8.5**: 4 sales, newest 2024-01-19 at $260
+- **SGC 9.5**: 1 sale, newest 2024-05-19 at $306
 
 ## 2014 Pokémon XY Furious Fist Ultra Rare Mega Lucario Ex #113
 `mega-lucario-ex-furious-fist-113` · checked 2026-12-20 · https://alt.xyz/itm/a4d1f758-4147-4d6d-95f9-8352c126ef25/sold
@@ -92143,12 +92166,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 5 sales, newest 2026-12-13 at $785
 
 ## 2014 Star Pokémon XY Black Promos Mega Blaziken Ex #XY86
-`mega-blaziken-ex-star-promo-xy86` · checked 2026-12-20 · https://alt.xyz/itm/cd1530a6-93af-4cb0-8601-4dc3f191d63f/sold
+`mega-blaziken-ex-star-promo-xy86` · checked 2026-12-21 · https://alt.xyz/itm/cd1530a6-93af-4cb0-8601-4dc3f191d63f/sold, https://alt.xyz/itm/f30e8a85-f123-4130-be66-789f85c5d6b0/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-19 at $17,700
-- **PSA 9**: 1 sale, newest 2026-10-01 at $2,099
-- **PSA 8**: 1 sale, newest 2026-10-12 at $440
-- **PSA 5**: 1 sale, newest 2026-11-01 at $75
+- **PSA 10**: 7 sales, newest 2026-11-19 at $17,700
+- **PSA 9**: 10 sales, newest 2026-10-01 at $2,099
+- **PSA 8**: 16 sales, newest 2026-10-12 at $440
+- **PSA 7**: 11 sales, newest 2026-02-11 at $200
+- **PSA 6**: 16 sales, newest 2026-08-18 at $135
+- **PSA 5**: 8 sales, newest 2026-11-01 at $75
+- **PSA 4**: 10 sales, newest 2026-08-26 at $31
+- **PSA 3**: 2 sales, newest 2026-08-16 at $32
+- **PSA 1**: 2 sales, newest 2026-08-26 at $130
+- **BGS 9**: 1 sale, newest 2026-08-30 at $909
 
 ## 2014 Star Pokémon XY Black Promos Mudkip/(Hoenn Collection) P #XY38
 `mudkip-hoenn-collection-p-star-promo-xy38` · checked 2026-12-20 · https://alt.xyz/itm/a6681244-4939-4bd9-ae94-5d6124613472/sold
