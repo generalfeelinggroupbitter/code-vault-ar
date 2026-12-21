@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 452662 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 452704 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -90253,9 +90253,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-12 at $275
 
 ## 2014 Pokémon Scrap Special Illustration the Game On Stage, "Pokémon Contest Live!" #3
-`the-game-on-stage-pokemon-contest-live-scrap-3` · checked 2026-12-20 · https://alt.xyz/itm/f63005ee-7b88-461d-8f63-707abe785610/sold
+`the-game-on-stage-pokemon-contest-live-scrap-3` · checked 2026-12-22 · https://alt.xyz/itm/f63005ee-7b88-461d-8f63-707abe785610/sold, https://alt.xyz/itm/7c1bf002-9b20-4e30-9eb0-00ddf298fdaa/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-17 at $333
+- **PSA 10**: 16 sales, newest 2026-12-17 at $333
+- **PSA 9**: 14 sales, newest 2026-03-24 at $32
+- **PSA 8**: 2 sales, newest 2025-11-14 at $70
+- **PSA 7**: 1 sale, newest 2025-09-13 at $31
+- **PSA 6**: 3 sales, newest 2024-05-19 at $12
 
 ## 2014 Pokémon TCG XY Super Legend Set Xerneas Ex & Yveltal Ex Japanese Xerneas Ex #011
 `xerneas-ex-japanese-super-legend-set-yveltal-11` · checked 2026-12-20 · https://alt.xyz/itm/845a05ec-669e-4c43-a085-eb98eccdff8a/sold
@@ -90585,9 +90589,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-11-13 at $100
 
 ## 2014 Pokémon XY 5 Tidal Storm Unlimited Japanese Mudkip #12
-`mudkip-japanese-5-tidal-storm-12` · checked 2026-12-20 · https://alt.xyz/itm/f9864a85-82e9-4499-ba5c-7203e00190a8/sold
+`mudkip-japanese-5-tidal-storm-12` · checked 2026-12-22 · https://alt.xyz/itm/f9864a85-82e9-4499-ba5c-7203e00190a8/sold, https://alt.xyz/itm/0309325b-5dac-4639-9590-622c3e3e850b/sold
 
-- **PSA 10**: 6 sales, newest 2026-11-11 at $109
+- **PSA 10**: 10 sales, newest 2026-11-11 at $109
+- **PSA 9**: 3 sales, newest 2026-11-19 at $36
+- **PSA 6**: 1 sale, newest 2026-08-28 at $25
 
 ## 2014 Pokémon XY 5 Tidal Storm Unlimited Japanese Primal Kyogre Ex #32
 `primal-kyogre-ex-japanese-5-tidal-storm-32` · checked 2026-12-20 · https://alt.xyz/itm/617bafad-5b1b-4b95-868b-a5594413c200/sold
