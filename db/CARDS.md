@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 441428 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 441525 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -86115,10 +86115,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-09-06 at $186
 
 ## 2013 Pokémon Black and White Plasma Blast Holo Houndoom #56
-`houndoom-plasma-blast-holo-56` · checked 2026-12-20 · https://alt.xyz/itm/338933eb-8a37-40ec-9066-74a98eb67595/sold
+`houndoom-plasma-blast-holo-56` · checked 2026-12-21 · https://alt.xyz/itm/338933eb-8a37-40ec-9066-74a98eb67595/sold, https://alt.xyz/itm/3d3d93dd-9b87-4a67-bcda-c0eab426fec5/sold
 
-- **PSA 9**: 2 sales, newest 2026-09-25 at $159
-- **CGC 9**: 1 sale, newest 2026-10-25 at $100
+- **PSA 10**: 6 sales, newest 2026-03-29 at $1,825
+- **PSA 9**: 16 sales, newest 2026-12-19 at $341
+- **PSA 8**: 14 sales, newest 2026-07-23 at $40
+- **PSA 7**: 10 sales, newest 2026-06-03 at $17
+- **PSA 6**: 2 sales, newest 2022-01-30 at $18
+- **PSA 5**: 2 sales, newest 2024-01-04 at $15
+- **CGC 9**: 4 sales, newest 2026-10-25 at $100
+- **CGC 8.5**: 2 sales, newest 2026-05-17 at $30
+- **CGC 8**: 2 sales, newest 2026-09-20 at $18
+- **CGC 6.5**: 3 sales, newest 2026-11-23 at $10
 - **SGC 9**: 1 sale, newest 2026-10-31 at $100
 
 ## 2013 Pokémon Black and White Plasma Blast Holo Kyurem Ex #30
@@ -88049,9 +88057,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 12 sales, newest 2026-12-11 at $76
 
 ## 2013 Pokémon Hanafuda (2013) Japanese March Jigglypuff/Kangaskhan
-`jigglypuff-kangaskhan-japanese-hanafuda-2013` · checked 2026-12-20 · https://alt.xyz/itm/1146dad2-38cb-4980-b69e-2be873806f43/sold
+`jigglypuff-kangaskhan-japanese-hanafuda-2013` · checked 2026-12-21 · https://alt.xyz/itm/1146dad2-38cb-4980-b69e-2be873806f43/sold, https://alt.xyz/itm/2a5c0f4c-7e13-4438-881c-747d3eba107e/sold
 
-- **PSA 10**: 11 sales, newest 2026-12-09 at $150
+- **PSA 10**: 16 sales, newest 2026-12-09 at $150
+- **PSA 9**: 15 sales, newest 2026-11-15 at $27
+- **PSA 8**: 7 sales, newest 2026-10-04 at $26
+- **PSA 7**: 1 sale, newest 2025-10-12 at $58
+- **CGC 9.5**: 1 sale, newest 2026-04-12 at $13
+- **CGC Pristine 10**: 10 sales, newest 2026-11-29 at $165
 
 ## 2013 Pokémon Hanafuda (2013) Japanese March Raticate/Rattata
 `raticate-rattata-japanese-hanafuda-2013` · checked 2026-12-20 · https://alt.xyz/itm/1514fe0f-0630-4181-a9be-2e955256e4e5/sold
