@@ -2159,3 +2159,12 @@ heatran-ex-plasma-freeze-109 | PSA 7 | $44 | 2025-08-03 | Alt-reported eBay (auc
 heatran-ex-plasma-freeze-109 | PSA 7 | $42 | 2025-02-09 | Alt-reported eBay (auction) | grade median $212 | OPEN
 heatran-ex-plasma-freeze-109 | PSA 6 | $12 | 2024-07-11 | Alt-reported eBay (auction) | grade median $110 | OPEN
 heatran-ex-plasma-freeze-109 | BGS 9 | $45 | 2024-01-28 | Alt-reported eBay (auction) | grade median $445 | OPEN
+snorlax-plasma-storm-reverse-holo-101 | PSA 9 | $130 | 2025-04-28 | Alt-reported eBay (best offer) | grade median $684 | OPEN
+jolteon-sylveon-collection-star-promo-holo-bw91 | PSA 7 | $24 | 2025-05-19 | Alt-reported eBay (auction) | grade median $100 | OPEN
+jolteon-sylveon-collection-star-promo-holo-bw91 | CGC 9 | $31 | 2025-03-23 | Alt-reported eBay (auction) | grade median $129 | OPEN
+jolteon-sylveon-collection-star-promo-holo-bw91 | PSA 7 | $23 | 2024-03-03 | Alt-reported eBay (auction) | grade median $100 | OPEN
+jolteon-sylveon-collection-star-promo-holo-bw91 | PSA 7 | $18 | 2024-01-25 | Alt-reported eBay (auction) | grade median $100 | OPEN
+jolteon-sylveon-collection-star-promo-holo-bw91 | PSA 7 | $20 | 2023-11-26 | Alt-reported eBay (auction) | grade median $100 | OPEN
+jolteon-sylveon-collection-star-promo-holo-bw91 | PSA 9 | $71 | 2023-10-22 | Alt-reported eBay (auction) | grade median $465 | OPEN
+jolteon-sylveon-collection-star-promo-holo-bw91 | PSA 6 | $11 | 2023-10-01 | Alt-reported eBay (auction) | grade median $58 | OPEN
+jolteon-sylveon-collection-star-promo-holo-bw91 | PSA 9 | $91 | 2023-09-09 | Alt-reported eBay (auction) | grade median $465 | OPEN
