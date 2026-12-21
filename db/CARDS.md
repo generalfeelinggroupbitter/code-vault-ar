@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 451604 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 451668 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -90261,10 +90261,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 6 sales, newest 2026-11-20 at $150
 
 ## 2014 Pokémon Tidal Storm 1st Edition Japanese Gardevoir Ex #75
-`gardevoir-ex-japanese-tidal-storm-1st-edition-75` · checked 2026-12-20 · https://alt.xyz/itm/8cd36413-4cc4-446d-a915-52ac12eb3f8c/sold
+`gardevoir-ex-japanese-tidal-storm-1st-edition-75` · checked 2026-12-22 · https://alt.xyz/itm/8cd36413-4cc4-446d-a915-52ac12eb3f8c/sold, https://alt.xyz/itm/ed5c1537-9054-4125-bc96-1db5e173eeef/sold
 
-- **PSA 10**: 6 sales, newest 2026-11-09 at $900
-- **PSA 9**: 1 sale, newest 2026-10-05 at $350
+- **PSA 10**: 16 sales, newest 2026-11-09 at $900
+- **PSA 9**: 8 sales, newest 2026-10-05 at $350
+- **PSA 8**: 1 sale, newest 2025-03-06 at $58
+- **CGC 10**: 1 sale, newest 2026-05-09 at $442
+- **BGS 10**: 1 sale, newest 2025-05-23 at $250
+- **CGC Pristine 10**: 1 sale, newest 2026-11-29 at $396
 
 ## 2014 Pokémon Tidal Storm 1st Edition Japanese Horsea #9
 `horsea-japanese-tidal-storm-1st-edition-9` · checked 2026-12-20 · https://alt.xyz/itm/3c837e11-4da7-4712-85cf-bd2601857da6/sold
@@ -91875,10 +91879,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG 6**: 1 sale, newest 2026-04-09 at $54
 
 ## 2014 Pokémon XY Phantom Forces Holo Aegislash Ex #65
-`aegislash-ex-phantom-forces-holo-65` · checked 2026-12-20 · https://alt.xyz/itm/21cf8f28-d78a-4d84-b9e5-0ca1c7619738/sold
+`aegislash-ex-phantom-forces-holo-65` · checked 2026-12-22 · https://alt.xyz/itm/21cf8f28-d78a-4d84-b9e5-0ca1c7619738/sold, https://alt.xyz/itm/d587a3e7-0707-439b-8100-74a98d19cad9/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-24 at $800
-- **PSA 9**: 1 sale, newest 2026-11-30 at $100
+- **PSA 10**: 11 sales, newest 2026-11-24 at $800
+- **PSA 9**: 11 sales, newest 2026-11-30 at $100
+- **PSA 8**: 6 sales, newest 2026-06-01 at $15
+- **PSA 6**: 1 sale, newest 2026-12-09 at $25
+- **CGC 9**: 6 sales, newest 2026-04-26 at $36
+- **CGC 8.5**: 3 sales, newest 2026-10-17 at $10
+- **CGC 8**: 4 sales, newest 2026-05-31 at $11
+- **CGC 6.5**: 2 sales, newest 2025-11-30 at $8
+- **CGC Authentic**: 2 sales, newest 2026-10-07 at $5
 
 ## 2014 Pokémon XY Phantom Forces Holo Az #117
 `az-phantom-forces-holo-117` · checked 2026-12-20 · https://alt.xyz/itm/9ede8eee-e34b-48f3-af30-cfa3ed4349d3/sold
