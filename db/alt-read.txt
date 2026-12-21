@@ -11561,3 +11561,5 @@ articuno-japanese-ex-battle-boost-1st-edition-24 | ONEREAD-DONE | 2026-12-21 | r
 pokemon-enterprise-japanese-ex-battle-boost-1st-edition-98 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 37 from Alt; pop 11 grades
 xerneas-japanese-promo-51 | ONEREAD-DONE | 2026-12-21 | replaced 4 sales (last 12 months + Alt's span per grade) with 34 from Alt; pop 10 grades
 abra-drowzee-gastly-japanese-hanafuda-2013 | ONEREAD-DONE | 2026-12-21 | replaced 11 sales (last 12 months + Alt's span per grade) with 62 from Alt; pop 9 grades
+ralts-japanese-shiny-collection-8 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 67 from Alt; pop 16 grades
+caitlin-japanese-promo-215 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 22 from Alt; pop 5 grades

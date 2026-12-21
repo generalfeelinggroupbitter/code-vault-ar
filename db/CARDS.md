@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 441067 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 441151 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -87463,9 +87463,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 5 sales, newest 2026-08-13 at $155
 
 ## 2013 Pokémon Black and White Shiny Collection Japanese Ralts #008
-`ralts-japanese-shiny-collection-8` · checked 2026-12-20 · https://alt.xyz/itm/3c305d88-5d02-4d2c-ab4e-7a2fbfa52b38/sold
+`ralts-japanese-shiny-collection-8` · checked 2026-12-21 · https://alt.xyz/itm/3c305d88-5d02-4d2c-ab4e-7a2fbfa52b38/sold, https://alt.xyz/itm/4e221b65-9723-4018-812c-4b307f1ffd2a/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-13 at $183
+- **PSA 10**: 16 sales, newest 2026-10-13 at $183
+- **PSA 9**: 14 sales, newest 2026-12-08 at $30
+- **PSA 8**: 4 sales, newest 2026-10-14 at $21
+- **PSA 6**: 1 sale, newest 2026-05-24 at $11
+- **PSA 5**: 2 sales, newest 2026-08-14 at $26
+- **CGC 10**: 16 sales, newest 2026-10-03 at $33
+- **CGC 9**: 5 sales, newest 2026-11-01 at $14
+- **CGC 8.5**: 1 sale, newest 2026-09-06 at $10
+- **CGC 8**: 2 sales, newest 2026-08-30 at $7
+- **CGC 6**: 1 sale, newest 2025-02-16 at $6
+- **CGC 6.5**: 1 sale, newest 2025-11-07 at $11
+- **CGC 7.5**: 1 sale, newest 2024-04-28 at $8
+- **CGC Pristine 10**: 3 sales, newest 2026-11-30 at $69
 
 ## 2013 Pokémon Black and White Shiny Collection Japanese Servine #002
 `servine-japanese-shiny-collection-2` · checked 2026-12-20 · https://alt.xyz/itm/c47243bd-3fe9-4259-a4f2-d86a815af687/sold
@@ -88370,9 +88382,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-10-15 at $800
 
 ## 2013 Pokémon Japanese Black & White Promo Gym Challenge Caitlin #215
-`caitlin-japanese-promo-215` · checked 2026-12-20 · https://alt.xyz/itm/9343f903-822c-4521-a5b6-3af3b99f0690/sold
+`caitlin-japanese-promo-215` · checked 2026-12-21 · https://alt.xyz/itm/9343f903-822c-4521-a5b6-3af3b99f0690/sold, https://alt.xyz/itm/d30b34a5-231a-46eb-8c8c-2d41ca496dd4/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-03 at $180
+- **PSA 10**: 16 sales, newest 2026-12-03 at $180
+- **PSA 9**: 4 sales, newest 2026-11-01 at $30
+- **PSA 7**: 2 sales, newest 2023-09-14 at $28
 
 ## 2013 Pokémon Japanese Black & White Promo Megalo Cannon Booster Porygon Z #208
 `porygon-z-japanese-promo-208` · checked 2026-12-21 · https://alt.xyz/itm/48129b81-04cc-4b25-8532-8c4674b41205/sold, https://alt.xyz/itm/c53dbd46-6cb1-44cd-bdd4-456b97ada87b/sold
