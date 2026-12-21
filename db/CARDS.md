@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 438253 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 438310 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -84251,10 +84251,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-10-17 at $70
 
 ## 2013 Ex Battle Boost - Ebb Japanese Reshiram #94
-`reshiram-japanese-ex-battle-boost-ebb-94` · checked 2026-12-20 · https://alt.xyz/itm/e5eff0b5-aad2-41fc-b11e-e224bf7ea4cf/sold
+`reshiram-japanese-ex-battle-boost-ebb-94` · checked 2026-12-21 · https://alt.xyz/itm/e5eff0b5-aad2-41fc-b11e-e224bf7ea4cf/sold, https://alt.xyz/itm/caccc3e7-0f08-481f-bf22-b3b6be076dbc/sold
 
-- **PSA 8**: 1 sale, newest 2026-11-22 at $460
+- **PSA 10**: 2 sales, newest 2023-03-22 at $1,100
+- **PSA 9**: 4 sales, newest 2025-06-21 at $548
+- **PSA 8**: 2 sales, newest 2026-11-22 at $460
+- **PSA 7**: 1 sale, newest 2025-10-30 at $145
+- **PSA 6**: 1 sale, newest 2026-03-16 at $130
 - **PSA 5**: 1 sale, newest 2026-11-05 at $180
+- **PSA 1**: 1 sale, newest 2026-07-12 at $60
+- **CGC 9**: 1 sale, newest 2025-10-20 at $286
+- **CGC Pristine 10**: 1 sale, newest 2025-04-27 at $1,555
 
 ## 2013 Legendary Treasures English Holo Kyurem Ex #44
 `kyurem-ex-legendary-treasures-holo-44` · checked 2026-12-20 · https://alt.xyz/itm/ae03b9d8-05b8-4f7f-bb53-a70886c41e42/sold
@@ -87610,10 +87617,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 9 sales, newest 2026-11-12 at $79
 
 ## 2013 Pokémon Hanafuda (2013) Japanese August Fearow/Snorlax/Spearow
-`fearow-snorlax-spearow-japanese-hanafuda-2013` · checked 2026-12-20 · https://alt.xyz/itm/64dd003a-1faa-4803-bf07-3c1c32018bed/sold
+`fearow-snorlax-spearow-japanese-hanafuda-2013` · checked 2026-12-21 · https://alt.xyz/itm/64dd003a-1faa-4803-bf07-3c1c32018bed/sold, https://alt.xyz/itm/82845f0a-5649-42d9-b593-7b7ccb1bf488/sold
 
-- **PSA 10**: 10 sales, newest 2026-12-15 at $356
-- **PSA 9**: 2 sales, newest 2026-11-11 at $161
+- **PSA 10**: 15 sales, newest 2026-12-15 at $356
+- **PSA 9**: 16 sales, newest 2026-11-11 at $161
+- **PSA 8**: 3 sales, newest 2026-04-15 at $70
+- **PSA 7**: 2 sales, newest 2025-11-20 at $80
+- **CGC 10**: 6 sales, newest 2026-04-25 at $139
+- **CGC 9**: 1 sale, newest 2024-11-03 at $40
+- **CGC Pristine 10**: 14 sales, newest 2026-08-28 at $222
 
 ## 2013 Pokémon Hanafuda (2013) Japanese December Charizard
 `charizard-japanese-hanafuda-2013` · checked 2026-12-21 · https://alt.xyz/itm/e0e4b181-7a62-4c6e-990c-9aced5c4521d/sold, https://alt.xyz/itm/564bb8b8-b631-402a-9554-33a94ff75197/sold
