@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 454686 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 454719 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -90185,9 +90185,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-01 at $98
 
 ## 2014 Pokémon Phantom Gate 1st Edition Japanese Hydreigon #65
-`hydreigon-japanese-phantom-gate-1st-edition-65` · checked 2026-12-20 · https://alt.xyz/itm/c643fde6-4dc7-4ce9-aaee-2c53712901e2/sold
+`hydreigon-japanese-phantom-gate-1st-edition-65` · checked 2026-12-22 · https://alt.xyz/itm/c643fde6-4dc7-4ce9-aaee-2c53712901e2/sold, https://alt.xyz/itm/f0e39d90-0297-4a8e-88f1-d6aa9aaa36b4/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-27 at $170
+- **PSA 10**: 5 sales, newest 2026-11-27 at $170
+- **PSA 9**: 7 sales, newest 2026-06-24 at $51
+- **PSA 8**: 1 sale, newest 2025-12-30 at $16
+- **CGC 9**: 2 sales, newest 2026-11-10 at $11
+- **CGC 8.5**: 3 sales, newest 2026-10-04 at $10
+- **CGC Pristine 10**: 1 sale, newest 2025-08-17 at $18
 
 ## 2014 Pokémon Phantom Gate 1st Edition Japanese Krabby #13
 `krabby-japanese-phantom-gate-1st-edition-13` · checked 2026-12-20 · https://alt.xyz/itm/83b2dabd-8bb4-4d44-8028-d5b3cc1fd7b9/sold
@@ -90326,9 +90331,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-09-27 at $89
 
 ## 2014 Pokémon Rising Fist 1st Edition Japanese Victreebel R #3
-`victreebel-r-japanese-rising-fist-1st-edition-3` · checked 2026-12-20 · https://alt.xyz/itm/f744e977-08f0-4625-8e2e-85385bc88671/sold
+`victreebel-r-japanese-rising-fist-1st-edition-3` · checked 2026-12-22 · https://alt.xyz/itm/f744e977-08f0-4625-8e2e-85385bc88671/sold, https://alt.xyz/itm/4e937454-8e17-4056-b39d-ad9d606de353/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-30 at $79
+- **PSA 10**: 6 sales, newest 2026-10-30 at $79
+- **PSA 9**: 2 sales, newest 2024-04-11 at $18
+- **CGC 10**: 3 sales, newest 2026-10-11 at $12
+- **CGC 8.5**: 2 sales, newest 2026-10-18 at $8
+- **CGC 8**: 1 sale, newest 2026-09-14 at $15
+- **CGC Pristine 10**: 4 sales, newest 2026-11-13 at $37
 
 ## 2014 Pokémon Rising Fist Japanese 1st Edition Dragonite Ex #100
 `dragonite-ex-japanese-rising-fist-1st-edition-100` · checked 2026-12-21 · https://alt.xyz/itm/0fbf17f2-f51e-414e-9ef4-3ea2e8690326/sold, https://alt.xyz/itm/a54e4954-5d4c-42ef-98fe-52457abcb5b3/sold
