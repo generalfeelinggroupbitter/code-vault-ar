@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 447329 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 447406 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -91311,11 +91311,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8.5**: 1 sale, newest 2026-09-27 at $186
 
 ## 2014 Pokémon XY Furious Fists Reverse Holo Sylveon #72
-`sylveon-furious-fists-reverse-holo-72` · checked 2026-12-20 · https://alt.xyz/itm/b138a122-edd3-4aa0-8d7b-e9a3fdeaa9c3/sold
+`sylveon-furious-fists-reverse-holo-72` · checked 2026-12-21 · https://alt.xyz/itm/b138a122-edd3-4aa0-8d7b-e9a3fdeaa9c3/sold, https://alt.xyz/itm/c169642a-bf61-4b1e-a2ed-2c9a89ca3987/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-15 at $4,920
-- **PSA 9**: 1 sale, newest 2026-10-17 at $600
-- **PSA 8**: 1 sale, newest 2026-11-15 at $78
+- **PSA 10**: 2 sales, newest 2026-11-15 at $4,920
+- **PSA 9**: 11 sales, newest 2026-10-17 at $600
+- **PSA 8**: 3 sales, newest 2026-11-15 at $78
+- **PSA 7**: 4 sales, newest 2026-07-29 at $50
+- **PSA 6**: 1 sale, newest 2025-03-11 at $22
+- **CGC 9**: 2 sales, newest 2026-02-22 at $16
+- **CGC 8.5**: 1 sale, newest 2025-11-30 at $8
+- **CGC Authentic**: 1 sale, newest 2026-08-21 at $15
 
 ## 2014 Pokémon XY Gaia Volcano Japanese 1st Edition Aggron Ex #75
 `aggron-ex-japanese-gaia-volcano-1st-edition-75` · checked 2026-12-20 · https://alt.xyz/itm/8dac02bb-1236-4601-93cb-3299dcdffa2f/sold
@@ -92416,13 +92421,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-11-24 at $270
 
 ## 2014 Star Pokémon XY Black Promos Greninja Ex #XY20
-`greninja-ex-star-promo-xy20` · checked 2026-12-20 · https://alt.xyz/itm/7e5975da-3a86-4917-8efc-446c3e80aaad/sold
+`greninja-ex-star-promo-xy20` · checked 2026-12-21 · https://alt.xyz/itm/7e5975da-3a86-4917-8efc-446c3e80aaad/sold, https://alt.xyz/itm/31397a7b-12bd-4967-9383-a889bd65a265/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-01 at $3,600
-- **PSA 9**: 3 sales, newest 2026-11-07 at $700
-- **PSA 8**: 10 sales, newest 2026-12-09 at $120
-- **PSA 7**: 1 sale, newest 2026-10-16 at $80
-- **CGC 8**: 1 sale, newest 2026-10-27 at $52
+- **PSA 10**: 16 sales, newest 2026-11-01 at $3,600
+- **PSA 9**: 14 sales, newest 2026-11-15 at $380
+- **PSA 8**: 16 sales, newest 2026-12-09 at $120
+- **PSA 7**: 7 sales, newest 2026-10-16 at $80
+- **PSA 6**: 4 sales, newest 2026-08-02 at $14
+- **PSA 5**: 3 sales, newest 2026-12-02 at $28
+- **PSA 4**: 1 sale, newest 2026-02-14 at $9
+- **CGC 8.5**: 4 sales, newest 2026-11-12 at $30
+- **CGC 8**: 4 sales, newest 2026-10-27 at $52
+- **BGS 8.5**: 1 sale, newest 2025-06-08 at $33
+- **CGC 6**: 1 sale, newest 2026-04-30 at $15
+- **CGC Authentic**: 1 sale, newest 2026-08-02 at $6
+- **SGC 5**: 1 sale, newest 2025-05-23 at $12
+- **SGC 8**: 1 sale, newest 2026-10-24 at $40
 
 ## 2014 Star Pokémon XY Black Promos Hoopa #XY71
 `hoopa-star-promo-xy71` · checked 2026-12-20 · https://alt.xyz/itm/3c08b565-f111-4803-b784-99e73d858d27/sold
