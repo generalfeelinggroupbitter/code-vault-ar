@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 452516 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 452582 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -90011,12 +90011,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-11-19 at $160
 
 ## 2014 Pokémon Japanese XY Wild Blaze 1st Edition Kangaskhan Ex #84
-`kangaskhan-ex-japanese-wild-blaze-1st-edition-84` · checked 2026-12-20 · https://alt.xyz/itm/6feaabe4-9128-4129-becf-2f1f592e09aa/sold
+`kangaskhan-ex-japanese-wild-blaze-1st-edition-84` · checked 2026-12-22 · https://alt.xyz/itm/6feaabe4-9128-4129-becf-2f1f592e09aa/sold, https://alt.xyz/itm/5aca69f7-1cd9-48b0-b3a9-c631aa94842c/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-06 at $568
-- **PSA 9**: 2 sales, newest 2026-11-21 at $69
-- **PSA 8**: 1 sale, newest 2026-11-16 at $65
-- **PSA 7**: 1 sale, newest 2026-11-09 at $52
+- **PSA 10**: 14 sales, newest 2026-10-11 at $384
+- **PSA 9**: 14 sales, newest 2026-11-21 at $69
+- **PSA 8**: 6 sales, newest 2026-11-22 at $42
+- **PSA 7**: 3 sales, newest 2026-11-09 at $52
+- **PSA 6**: 2 sales, newest 2025-05-05 at $11
+- **CGC 10**: 4 sales, newest 2026-07-01 at $83
+- **CGC 9.5**: 1 sale, newest 2024-05-11 at $40
+- **CGC 8.5**: 1 sale, newest 2026-10-26 at $16
+- **CGC 8**: 1 sale, newest 2026-06-19 at $24
+- **CGC 6.5**: 1 sale, newest 2026-06-03 at $10
 
 ## 2014 Pokémon Japanese XY Wild Blaze 1st Edition Toxicroak Ex #83
 `toxicroak-ex-japanese-wild-blaze-1st-edition-83` · checked 2026-12-20 · https://alt.xyz/itm/1b7aeebb-2ed9-4539-9612-1019bde06026/sold
@@ -90145,10 +90151,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 8 sales, newest 2026-12-13 at $56
 
 ## 2014 Pokémon Rising Fist 1st Edition Japanese M Lucario Ex #105
-`m-lucario-ex-japanese-rising-fist-1st-edition-105` · checked 2026-12-20 · https://alt.xyz/itm/872715d6-cfb1-4a06-a06f-add004677192/sold
+`m-lucario-ex-japanese-rising-fist-1st-edition-105` · checked 2026-12-22 · https://alt.xyz/itm/872715d6-cfb1-4a06-a06f-add004677192/sold, https://alt.xyz/itm/4bf5f994-6b54-4e24-bcf2-704d9af399ec/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-13 at $334
-- **PSA 9**: 1 sale, newest 2026-11-16 at $79
+- **PSA 10**: 16 sales, newest 2026-12-13 at $334
+- **PSA 9**: 3 sales, newest 2026-11-16 at $79
+- **PSA 8**: 3 sales, newest 2022-03-14 at $90
+- **PSA 7**: 1 sale, newest 2022-12-29 at $95
+- **PSA 6**: 1 sale, newest 2026-07-19 at $87
+- **PSA 5**: 1 sale, newest 2025-11-28 at $90
+- **CGC 8.5**: 1 sale, newest 2025-10-19 at $29
+- **BGS 9.5**: 1 sale, newest 2024-08-11 at $58
+- **CGC Pristine 10**: 2 sales, newest 2026-11-08 at $326
 
 ## 2014 Pokémon Rising Fist 1st Edition Japanese M Lucario Ex #53
 `m-lucario-ex-japanese-rising-fist-1st-edition-53` · checked 2026-12-20 · https://alt.xyz/itm/4409468e-aaac-42fa-b6b5-c162b6845df2/sold

@@ -11800,3 +11800,5 @@ gengar-ex-japanese-phantom-gate-1st-edition-33 | ONEREAD-DONE | 2026-12-22 | rep
 arcanine-break-promo-xy180 | ONEREAD-DONE | 2026-12-22 | replaced 4 sales (last 12 months + Alt's span per grade) with 1 from Alt
 yveltal-ex-japanese-6 | ONEREAD-DONE | 2026-12-22 | replaced 22 sales (last 12 months + Alt's span per grade) with 55 from Alt; pop 22 grades
 toxicroak-ex-flashfire-holo-41 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 48 from Alt; pop 23 grades
+m-lucario-ex-japanese-rising-fist-1st-edition-105 | ONEREAD-DONE | 2026-12-22 | replaced 4 sales (last 12 months + Alt's span per grade) with 29 from Alt; pop 18 grades
+kangaskhan-ex-japanese-wild-blaze-1st-edition-84 | ONEREAD-DONE | 2026-12-22 | replaced 6 sales (last 12 months + Alt's span per grade) with 47 from Alt; pop 15 grades
