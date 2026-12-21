@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 452088 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 452188 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -89954,10 +89954,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8.5**: 1 sale, newest 2024-04-14 at $81
 
 ## 2014 Pokémon Japanese XY Rising Fist 1st Edition Korrina #102
-`korrina-japanese-rising-fist-1st-edition-102` · checked 2026-12-20 · https://alt.xyz/itm/876e5f9e-a62a-40a4-8a90-c9e4178ef58b/sold
+`korrina-japanese-rising-fist-1st-edition-102` · checked 2026-12-22 · https://alt.xyz/itm/876e5f9e-a62a-40a4-8a90-c9e4178ef58b/sold, https://alt.xyz/itm/3900a032-9aeb-4b4f-a89e-09e549a1f18b/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-16 at $600
-- **PSA 9**: 1 sale, newest 2026-11-15 at $169
+- **PSA 10**: 16 sales, newest 2026-11-16 at $600
+- **PSA 9**: 11 sales, newest 2026-11-15 at $169
+- **PSA 8**: 1 sale, newest 2025-05-17 at $160
+- **PSA 7**: 1 sale, newest 2026-05-22 at $150
+- **PSA 3**: 1 sale, newest 2025-05-10 at $101
+- **BGS 9.5**: 1 sale, newest 2026-08-28 at $250
 
 ## 2014 Pokémon Japanese XY Rising Fist 1st Edition Leafeon #7
 `leafeon-japanese-rising-fist-1st-edition-7` · checked 2026-12-20 · https://alt.xyz/itm/f5118e94-6cc1-4f72-9f20-1449b8f6717c/sold
@@ -90087,15 +90091,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-20 at $150
 
 ## 2014 Pokémon Phantom Gate Japanese 1st Edition M Gengar Ex #34
-`m-gengar-ex-japanese-phantom-gate-1st-edition-34` · checked 2026-12-20 · https://alt.xyz/itm/b1ef336d-9e13-4ee1-b46e-b0d618285fd9/sold
+`m-gengar-ex-japanese-phantom-gate-1st-edition-34` · checked 2026-12-22 · https://alt.xyz/itm/b1ef336d-9e13-4ee1-b46e-b0d618285fd9/sold, https://alt.xyz/itm/7578223f-7976-48d2-a54d-4f0f05386420/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-18 at $403
-- **PSA 9**: 9 sales, newest 2026-12-06 at $174
-- **PSA 7**: 1 sale, newest 2026-12-07 at $73
-- **PSA 4**: 1 sale, newest 2026-12-05 at $52
-- **CGC 9**: 2 sales, newest 2026-12-13 at $118
-- **CGC 8.5**: 1 sale, newest 2026-10-08 at $105
+- **PSA 10**: 16 sales, newest 2026-12-20 at $411
+- **PSA 9**: 15 sales, newest 2026-12-06 at $174
+- **PSA 8**: 16 sales, newest 2026-09-06 at $174
+- **PSA 7**: 6 sales, newest 2026-12-07 at $73
+- **PSA 6**: 5 sales, newest 2026-04-01 at $80
+- **PSA 5**: 2 sales, newest 2025-03-22 at $36
+- **PSA 4**: 2 sales, newest 2026-12-05 at $52
+- **PSA 1**: 1 sale, newest 2026-07-12 at $57
+- **CGC 10**: 11 sales, newest 2026-08-30 at $252
+- **CGC 9**: 4 sales, newest 2026-12-13 at $118
+- **CGC 8.5**: 6 sales, newest 2026-10-08 at $105
+- **BGS 10**: 4 sales, newest 2025-08-25 at $1,025
+- **BGS 9.5**: 2 sales, newest 2025-09-09 at $670
 - **BGS 9**: 1 sale, newest 2026-11-01 at $100
+- **CGC 7.5**: 1 sale, newest 2025-11-30 at $65
+- **CGC Authentic**: 1 sale, newest 2026-11-29 at $91
+- **CGC Pristine 10**: 10 sales, newest 2026-12-01 at $700
 
 ## 2014 Pokémon Phantom Gate Japanese 1st Edition M Manectric Ex #24
 `m-manectric-ex-japanese-phantom-gate-1st-edition-24` · checked 2026-12-20 · https://alt.xyz/itm/c0edaa70-5881-4163-a80e-05e53df92f03/sold

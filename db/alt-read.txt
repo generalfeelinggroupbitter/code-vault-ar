@@ -11785,3 +11785,5 @@ wailord-ex-japanese-tidal-storm-1st-edition-71 | ONEREAD-DONE | 2026-12-22 | rep
 charizard-ex-flashfire-holo-12 | ONEREAD-DONE | 2026-12-22 | replaced 37 sales (last 12 months + Alt's span per grade) with 121 from Alt; pop 37 grades
 masked-pikachu-japanese-scrap-cards-2014-nintendo-5 | ONEREAD-DONE | 2026-12-22 | replaced 4 sales (last 12 months + Alt's span per grade) with 27 from Alt; pop 14 grades
 pikachu-furious-fists-reverse-holo-27 | ONEREAD-DONE | 2026-12-22 | replaced 8 sales (last 12 months + Alt's span per grade) with 52 from Alt; pop 17 grades
+korrina-japanese-rising-fist-1st-edition-102 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 31 from Alt; pop 13 grades
+m-gengar-ex-japanese-phantom-gate-1st-edition-34 | ONEREAD-DONE | 2026-12-22 | replaced 31 sales (last 12 months + Alt's span per grade) with 103 from Alt; pop 29 grades
