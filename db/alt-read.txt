@@ -11405,3 +11405,5 @@ lucario-promo-bw85 | ONEREAD-DONE | 2026-12-21 | replaced 5 sales (last 12 month
 master-ball-plasma-blast-holo-94 | ONEREAD-DONE | 2026-12-21 | replaced 4 sales (last 12 months + Alt's span per grade) with 49 from Alt; pop 23 grades
 raichu-japanese-promo-2 | ONEREAD-DONE | 2026-12-21 | replaced 12 sales (last 12 months + Alt's span per grade) with 25 from Alt; pop 9 grades
 leafeon-japanese-promo-182 | ONEREAD-DONE | 2026-12-21 | replaced 9 sales (last 12 months + Alt's span per grade) with 55 from Alt; pop 20 grades
+emolga-japanese-promo-holo-236 | ONEREAD-DONE | 2026-12-21 | replaced 5 sales (last 12 months + Alt's span per grade) with 23 from Alt; pop 15 grades
+blastoise-ex-japanese-collection-xy1-red-1st-edition-61 | ONEREAD-DONE | 2026-12-21 | replaced 28 sales (last 12 months + Alt's span per grade) with 68 from Alt; pop 30 grades

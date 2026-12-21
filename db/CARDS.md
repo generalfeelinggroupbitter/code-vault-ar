@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 436081 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 436139 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -84092,11 +84092,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-25 at $222
 
 ## 2013 Black & White Promos Japanese Pokémon Center TCG Purchase Bonus Holo Emolga #236
-`emolga-japanese-promo-holo-236` · checked 2026-12-20 · https://alt.xyz/itm/5d2f8762-f6bd-4ae1-bfa8-c631f6549843/sold
+`emolga-japanese-promo-holo-236` · checked 2026-12-21 · https://alt.xyz/itm/5d2f8762-f6bd-4ae1-bfa8-c631f6549843/sold, https://alt.xyz/itm/e80d9725-d508-4091-b8f7-7ad397076990/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-15 at $1,100
-- **PSA 9**: 2 sales, newest 2026-12-13 at $300
-- **PSA 8**: 1 sale, newest 2026-11-05 at $160
+- **PSA 10**: 13 sales, newest 2026-12-15 at $1,100
+- **PSA 9**: 5 sales, newest 2026-12-13 at $300
+- **PSA 8**: 4 sales, newest 2026-11-05 at $160
+- **PSA 1**: 1 sale, newest 2026-04-04 at $100
 
 ## 2013 Black & White Promos Japanese Premium Holo Card Special Pack Black Kyurem Promo Black Kyurem #216
 `black-kyurem-japanese-promo-holo-216` · checked 2026-12-20 · https://alt.xyz/itm/dcbe7f97-89f6-486c-9b0f-1053d02c6880/sold
@@ -84195,14 +84196,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-09-30 at $50
 
 ## 2013 Collection Y - Xy1 (Red) Japanese 1st Edition Blastoise Ex #61
-`blastoise-ex-japanese-collection-xy1-red-1st-edition-61` · checked 2026-12-20 · https://alt.xyz/itm/85086c50-6f9a-46b2-9a22-c1fb0514d3b3/sold
+`blastoise-ex-japanese-collection-xy1-red-1st-edition-61` · checked 2026-12-21 · https://alt.xyz/itm/85086c50-6f9a-46b2-9a22-c1fb0514d3b3/sold, https://alt.xyz/itm/68bb9847-3be4-4256-a9f7-82791ef8f047/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-14 at $702
-- **PSA 9**: 5 sales, newest 2026-12-02 at $181
-- **PSA 8**: 3 sales, newest 2026-12-13 at $181
+- **PSA 9**: 16 sales, newest 2026-12-02 at $300
+- **PSA 8**: 15 sales, newest 2026-12-13 at $179
+- **PSA 7**: 4 sales, newest 2024-12-20 at $23
+- **PSA 6**: 2 sales, newest 2026-03-08 at $90
+- **PSA 5**: 1 sale, newest 2025-02-04 at $16
 - **PSA 4**: 1 sale, newest 2026-11-22 at $123
-- **CGC 9**: 1 sale, newest 2026-10-28 at $276
+- **PSA 2**: 1 sale, newest 2025-11-28 at $36
+- **CGC 10**: 1 sale, newest 2025-11-02 at $228
+- **CGC 9**: 2 sales, newest 2026-10-28 at $276
+- **CGC 8.5**: 1 sale, newest 2026-11-10 at $86
+- **CGC 8**: 2 sales, newest 2025-10-05 at $79
+- **CGC 5**: 1 sale, newest 2026-04-14 at $100
+- **CGC 5.5**: 1 sale, newest 2026-08-30 at $54
 - **CGC 6.5**: 2 sales, newest 2026-10-25 at $70
+- **CGC Pristine 10**: 2 sales, newest 2026-12-19 at $975
 
 ## 2013 Ex Battle Boost - Ebb Japanese 1st Edition White Kyurem Ex #85
 `white-kyurem-ex-japanese-battle-boost-ebb-1st-edition-85` · checked 2026-12-20 · https://alt.xyz/itm/054a942f-1d25-4fbc-8f88-f0fde8683dbb/sold
