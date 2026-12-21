@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 429549 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 429768 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -85014,27 +85014,42 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-10-11 at $450
 
 ## 2013 Pokémon Black and White Legendary Treasures Radiant Collection Reshiram #RC22
-`reshiram-legendary-treasures-rc22` · checked 2026-12-20 · https://alt.xyz/itm/eabc236d-41a2-47d3-97cf-0d2ecb871aa0/sold
+`reshiram-legendary-treasures-rc22` · checked 2026-12-21 · https://alt.xyz/itm/eabc236d-41a2-47d3-97cf-0d2ecb871aa0/sold, https://alt.xyz/itm/1d1b17ea-ffcf-402d-a60d-020a44d7e314/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-06 at $13,200
-- **PSA 9**: 16 sales, newest 2026-12-11 at $745
+- **PSA 10**: 14 sales, newest 2026-12-06 at $13,200
+- **PSA 9**: 14 sales, newest 2026-12-11 at $745
 - **PSA 8**: 16 sales, newest 2026-12-17 at $263
-- **PSA 7**: 16 sales, newest 2026-12-15 at $147
-- **PSA 6**: 16 sales, newest 2026-12-18 at $103
-- **PSA 5**: 6 sales, newest 2026-12-04 at $56
-- **PSA 4**: 5 sales, newest 2026-12-15 at $96
-- **PSA 2**: 1 sale, newest 2026-11-15 at $96
-- **PSA 1**: 6 sales, newest 2026-12-01 at $130
-- **CGC 10**: 2 sales, newest 2026-12-05 at $2,025
-- **CGC 9**: 3 sales, newest 2026-11-15 at $350
-- **CGC 8.5**: 4 sales, newest 2026-10-26 at $210
-- **CGC 8**: 5 sales, newest 2026-11-08 at $132
-- **CGC 7**: 2 sales, newest 2026-12-17 at $150
-- **BGS 8.5**: 5 sales, newest 2026-12-17 at $319
-- **BGS 8**: 1 sale, newest 2026-10-23 at $222
-- **CGC 6**: 1 sale, newest 2026-10-04 at $96
-- **CGC 6.5**: 1 sale, newest 2026-09-29 at $71
-- **CGC 7.5**: 3 sales, newest 2026-12-13 at $120
+- **PSA 7**: 12 sales, newest 2026-12-15 at $147
+- **PSA 6**: 15 sales, newest 2026-12-18 at $103
+- **PSA 5**: 16 sales, newest 2026-12-04 at $56
+- **PSA 4**: 14 sales, newest 2026-12-15 at $96
+- **PSA 3**: 15 sales, newest 2026-09-13 at $165
+- **PSA 2**: 11 sales, newest 2026-11-15 at $96
+- **PSA 1**: 14 sales, newest 2026-12-20 at $115
+- **CGC 10**: 13 sales, newest 2026-12-05 at $2,025
+- **CGC 9.5**: 9 sales, newest 2026-06-01 at $600
+- **CGC 9**: 15 sales, newest 2026-11-15 at $350
+- **CGC 8.5**: 15 sales, newest 2026-10-26 at $210
+- **CGC 8**: 14 sales, newest 2026-11-08 at $132
+- **CGC 7**: 9 sales, newest 2026-11-09 at $150
+- **BGS 9.5**: 2 sales, newest 2026-04-12 at $1,100
+- **BGS 9**: 7 sales, newest 2026-07-03 at $650
+- **BGS 8.5**: 16 sales, newest 2026-12-17 at $319
+- **BGS 8**: 6 sales, newest 2026-10-23 at $222
+- **BGS 4.5**: 1 sale, newest 2025-06-19 at $51
+- **BGS 7.5**: 1 sale, newest 2026-05-23 at $135
+- **CGC 4**: 4 sales, newest 2026-06-20 at $57
+- **CGC 5**: 3 sales, newest 2026-06-13 at $45
+- **CGC 5.5**: 3 sales, newest 2026-09-13 at $82
+- **CGC 6**: 5 sales, newest 2026-10-04 at $96
+- **CGC 6.5**: 6 sales, newest 2026-09-29 at $71
+- **CGC 7.5**: 15 sales, newest 2026-12-13 at $120
+- **CGC Authentic**: 5 sales, newest 2026-08-16 at $86
+- **PSA 6.5**: 2 sales, newest 2026-04-20 at $90
+- **PSA 8.5**: 4 sales, newest 2026-02-14 at $345
+- **SGC 6**: 2 sales, newest 2025-01-31 at $49
+- **SGC 7**: 1 sale, newest 2023-10-23 at $22
+- **SGC 8.5**: 3 sales, newest 2024-09-11 at $50
 
 ## 2013 Pokémon Black and White Legendary Treasures Radiant Collection Serperior #RC3
 `serperior-legendary-treasures-rc3` · checked 2026-12-20 · https://alt.xyz/itm/ccbad480-eb9b-45c0-bbb8-70141fb6e13e/sold
@@ -85918,14 +85933,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-12-06 at $73
 
 ## 2013 Pokémon Black and White Plasma Storm Reverse Holo Giratina #62
-`giratina-plasma-storm-reverse-holo-62` · checked 2026-12-20 · https://alt.xyz/itm/c1bcb894-1579-4787-9ed6-ad6e5b85bc84/sold
+`giratina-plasma-storm-reverse-holo-62` · checked 2026-12-21 · https://alt.xyz/itm/c1bcb894-1579-4787-9ed6-ad6e5b85bc84/sold, https://alt.xyz/itm/a6c61721-394b-4237-a39b-5a3e0a9832d2/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-15 at $28,200
-- **PSA 9**: 1 sale, newest 2026-10-08 at $1,500
-- **PSA 8**: 4 sales, newest 2026-12-10 at $346
-- **PSA 7**: 6 sales, newest 2026-12-08 at $185
-- **PSA 6**: 1 sale, newest 2026-09-30 at $350
+- **PSA 10**: 6 sales, newest 2026-11-15 at $28,200
+- **PSA 9**: 10 sales, newest 2026-10-08 at $1,500
+- **PSA 8**: 12 sales, newest 2026-12-10 at $346
+- **PSA 7**: 12 sales, newest 2026-12-08 at $185
+- **PSA 6**: 2 sales, newest 2026-09-30 at $350
+- **PSA 5**: 2 sales, newest 2025-11-08 at $10
+- **CGC 10**: 1 sale, newest 2024-03-19 at $540
+- **CGC 8.5**: 2 sales, newest 2026-09-13 at $49
 - **CGC 7**: 1 sale, newest 2026-12-15 at $125
+- **CGC Authentic**: 1 sale, newest 2026-05-24 at $14
 
 ## 2013 Pokémon Black and White Plasma Storm Reverse Holo Infernape #17
 `infernape-plasma-storm-reverse-holo-17` · checked 2026-12-20 · https://alt.xyz/itm/f1f7b090-1c1c-4c5b-8db1-2d9940aeaa63/sold
