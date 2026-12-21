@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 440157 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 440180 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -86893,9 +86893,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 2 sales, newest 2026-06-10 at $40
 
 ## 2013 Pokémon Black and White Plasma Storm Reverse Holo Lucario #78
-`lucario-plasma-storm-reverse-holo-78` · checked 2026-12-20 · https://alt.xyz/itm/f950b79e-e710-443d-a48e-803dc49cb336/sold
+`lucario-plasma-storm-reverse-holo-78` · checked 2026-12-21 · https://alt.xyz/itm/f950b79e-e710-443d-a48e-803dc49cb336/sold, https://alt.xyz/itm/50cb8b04-5bbf-4ab6-892a-01a02a0149a9/sold
 
-- **PSA 8**: 1 sale, newest 2026-10-13 at $224
+- **PSA 9**: 3 sales, newest 2025-04-16 at $100
+- **PSA 8**: 5 sales, newest 2026-12-07 at $40
+- **CGC 10**: 1 sale, newest 2026-07-19 at $27
+- **CGC 9**: 1 sale, newest 2025-08-25 at $20
 - **CGC 8**: 1 sale, newest 2026-11-17 at $65
 
 ## 2013 Pokémon Black and White Plasma Storm Reverse Holo Riolu #76
@@ -88383,10 +88386,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-10-18 at $150
 
 ## 2013 Pokémon Korean Black & White Shiny Collection Pikachu-Holo #7
-`pikachu-holo-korean-shiny-collection-holo-7` · checked 2026-12-20 · https://alt.xyz/itm/5758e818-d374-45df-baf3-d2bbae82a1c2/sold
+`pikachu-holo-korean-shiny-collection-holo-7` · checked 2026-12-21 · https://alt.xyz/itm/5758e818-d374-45df-baf3-d2bbae82a1c2/sold, https://alt.xyz/itm/287e4b55-1a48-41c2-8b79-4f48a2c1de96/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-04 at $189
-- **PSA 8**: 1 sale, newest 2026-11-28 at $225
+- **PSA 10**: 4 sales, newest 2026-06-29 at $751
+- **PSA 9**: 9 sales, newest 2026-10-04 at $189
+- **PSA 8**: 3 sales, newest 2026-11-28 at $225
 
 ## 2013 Pokémon Korean Blastoise + Kyurem Ex Combo Deck Blastoise + Kyurem Ex C.D. Squirtle #1
 `squirtle-korean-blastoise-kyurem-ex-combo-deck-1` · checked 2026-12-20 · https://alt.xyz/itm/383f8044-a4b0-468a-878f-990ccd40a3b8/sold
