@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 451912 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 452021 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -91042,13 +91042,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2023-11-12 at $189
 
 ## 2014 Pokémon XY Flashfire Holo Charizard Ex #12
-`charizard-ex-flashfire-holo-12` · checked 2026-12-20 · https://alt.xyz/itm/a7482240-305f-485d-b810-27d22bc65fb6/sold, https://alt.xyz/itm/18bc3e08-8c70-4585-9186-d897d56c7304/sold
+`charizard-ex-flashfire-holo-12` · checked 2026-12-22 · https://alt.xyz/itm/a7482240-305f-485d-b810-27d22bc65fb6/sold, https://alt.xyz/itm/18bc3e08-8c70-4585-9186-d897d56c7304/sold, https://alt.xyz/itm/5d3dd465-8c24-46ff-9837-9be5e79132ba/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-13 at $396
 - **PSA 9**: 16 sales, newest 2026-12-10 at $62
-- **PSA 8**: 1 sale, newest 2026-11-13 at $79
-- **PSA 1**: 2 sales, newest 2026-10-11 at $80
-- **CGC 10**: 2 sales, newest 2026-12-13 at $65
+- **PSA 8**: 13 sales, newest 2026-12-02 at $25
+- **PSA 7**: 14 sales, newest 2026-08-22 at $30
+- **PSA 6**: 15 sales, newest 2026-10-13 at $31
+- **PSA 5**: 9 sales, newest 2026-05-20 at $19
+- **PSA 4**: 1 sale, newest 2024-08-25 at $7
+- **PSA 1**: 3 sales, newest 2026-10-11 at $80
+- **CGC 9.5**: 1 sale, newest 2025-02-24 at $20
+- **CGC 9**: 5 sales, newest 2026-05-28 at $25
+- **CGC 8.5**: 11 sales, newest 2026-03-08 at $22
+- **CGC 8**: 6 sales, newest 2026-10-17 at $19
+- **BGS 8.5**: 2 sales, newest 2025-08-17 at $13
+- **BGS Black Label 10**: 2 sales, newest 2024-05-26 at $2,550
+- **CGC 5**: 1 sale, newest 2025-06-08 at $14
+- **CGC 5.5**: 1 sale, newest 2025-05-25 at $8
+- **CGC 6.5**: 1 sale, newest 2024-10-17 at $2
+- **CGC 7.5**: 1 sale, newest 2026-06-06 at $20
+- **PSA 8.5**: 1 sale, newest 2023-06-05 at $33
+- **SGC 8.5**: 1 sale, newest 2026-04-08 at $20
+- **SGC 9.5**: 1 sale, newest 2026-03-05 at $50
 
 ## 2014 Pokémon XY Flashfire Holo Magnezone Ex #101
 `magnezone-ex-flashfire-holo-101` · checked 2026-12-21 · https://alt.xyz/itm/e39acf12-e243-4b45-8974-61e537661be4/sold, https://alt.xyz/itm/711c7872-f60d-417d-b7f0-7b722db7c53b/sold
@@ -92852,10 +92868,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-12-12 at $69
 
 ## 2014 Pokémon XY Tidal Storm Japanese 1st Edition Wailord Ex #71
-`wailord-ex-japanese-tidal-storm-1st-edition-71` · checked 2026-12-20 · https://alt.xyz/itm/1a050e30-3106-427e-9f4b-3cabeefcc8fc/sold
+`wailord-ex-japanese-tidal-storm-1st-edition-71` · checked 2026-12-22 · https://alt.xyz/itm/1a050e30-3106-427e-9f4b-3cabeefcc8fc/sold, https://alt.xyz/itm/35fcf4c8-9162-45b7-8080-bf9c146465d2/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-15 at $487
-- **PSA 9**: 3 sales, newest 2026-10-16 at $139
+- **PSA 10**: 16 sales, newest 2026-12-15 at $487
+- **PSA 9**: 16 sales, newest 2026-10-16 at $139
+- **BGS 9.5**: 2 sales, newest 2025-04-02 at $81
+- **CGC 7.5**: 1 sale, newest 2026-03-26 at $44
+- **CGC Pristine 10**: 1 sale, newest 2025-08-04 at $240
 
 ## 2014 Pokémon XY Tidal Storm Japanese Primal Kyogre Ex #73
 `primal-kyogre-ex-japanese-tidal-storm-73` · checked 2026-12-21 · https://alt.xyz/itm/5401cb18-c320-417d-8fbc-cefd76b34e73/sold, https://alt.xyz/itm/68e05160-f838-440e-acf5-872c179271f8/sold
