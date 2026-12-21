@@ -2735,3 +2735,6 @@ gyarados-promo-staff-prerelease-xy60s | PSA 7 | $145 | 2023-11-16 | Alt-reported
 m-rayquaza-ex-roaring-skies-61 | BGS 9.5 | $67 | 2024-06-30 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $516 | OPEN
 m-rayquaza-ex-roaring-skies-61 | SGC 8 | $10 | 2024-01-08 | Alt-reported eBay (best offer) | grade median $45 | OPEN
 m-rayquaza-ex-roaring-skies-61 | PSA 4 | $6 | 2022-03-30 | Alt-reported eBay (auction) | grade median $50 | OPEN
+m-mewtwo-ex-breakthrough-160 | CGC 8 | $23 | 2024-10-29 | Alt-reported eBay (auction) | grade median $102 | OPEN
+m-mewtwo-ex-breakthrough-160 | PSA 5 | $15 | 2023-11-24 | Alt-reported Goldin (auction) | grade median $90 | OPEN
+m-mewtwo-ex-breakthrough-160 | PSA 5 | $18 | 2023-04-25 | Alt-reported eBay (auction) | grade median $90 | OPEN
