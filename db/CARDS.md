@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 437878 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 437965 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -87977,11 +87977,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-12-06 at $80
 
 ## 2013 Pokémon Japanese Black and White Ex Battle Boost 1st Edition Mewtwo Ex #45
-`mewtwo-ex-japanese-battle-boost-1st-edition-45` · checked 2026-12-20 · https://alt.xyz/itm/edc837c4-88e8-46c5-a460-80b46142407e/sold
+`mewtwo-ex-japanese-battle-boost-1st-edition-45` · checked 2026-12-21 · https://alt.xyz/itm/edc837c4-88e8-46c5-a460-80b46142407e/sold, https://alt.xyz/itm/7c336d13-0f40-47c5-b3e8-19067299664d/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-08 at $546
-- **PSA 9**: 3 sales, newest 2026-11-16 at $75
-- **PSA 8**: 1 sale, newest 2026-10-31 at $65
+- **PSA 10**: 15 sales, newest 2026-11-08 at $546
+- **PSA 9**: 16 sales, newest 2026-11-16 at $75
+- **PSA 8**: 11 sales, newest 2026-10-31 at $65
+- **PSA 6**: 1 sale, newest 2025-06-13 at $22
+- **CGC 10**: 2 sales, newest 2026-03-01 at $35
+- **CGC 9**: 1 sale, newest 2025-09-05 at $26
+- **CGC 7.5**: 1 sale, newest 2025-03-25 at $14
 
 ## 2013 Pokémon Japanese Blastoise + Kyurem Ex Combo Deck Squirtle #1
 `squirtle-japanese-blastoise-kyurem-ex-combo-deck-1` · checked 2026-12-20 · https://alt.xyz/itm/db53b45b-188a-4201-bb55-bfdb2f709504/sold
@@ -88269,12 +88273,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2025-11-30 at $372
 
 ## 2013 Pokémon XY Japanese Promos Darkrai #037XYP
-`darkrai-japanese-promo-37` · checked 2026-12-20 · https://alt.xyz/itm/d442da00-e2d4-474b-ae51-dce3d2e823f3/sold
+`darkrai-japanese-promo-37` · checked 2026-12-21 · https://alt.xyz/itm/d442da00-e2d4-474b-ae51-dce3d2e823f3/sold, https://alt.xyz/itm/6ef424eb-bd9e-4e76-b189-851b37c3c2a4/sold
 
 - **PSA 10**: 15 sales, newest 2026-12-16 at $375
-- **PSA 9**: 6 sales, newest 2026-12-08 at $81
-- **PSA 8**: 1 sale, newest 2026-12-17 at $94
-- **CGC 8.5**: 1 sale, newest 2026-11-14 at $53
+- **PSA 9**: 13 sales, newest 2026-12-08 at $81
+- **PSA 8**: 13 sales, newest 2026-12-17 at $94
+- **PSA 7**: 1 sale, newest 2026-08-16 at $37
+- **PSA 6**: 2 sales, newest 2026-09-19 at $17
+- **PSA 5**: 3 sales, newest 2026-03-09 at $21
+- **PSA 4**: 1 sale, newest 2022-10-09 at $10
+- **PSA 3**: 2 sales, newest 2025-11-05 at $28
+- **CGC 10**: 3 sales, newest 2026-05-31 at $250
+- **CGC 8.5**: 3 sales, newest 2026-11-14 at $53
+- **CGC 8**: 3 sales, newest 2026-09-15 at $85
+- **CGC 7**: 1 sale, newest 2023-12-17 at $12
+- **BGS 8.5**: 1 sale, newest 2026-05-17 at $131
+- **BGS 8**: 1 sale, newest 2023-09-17 at $23
+- **CGC 5.5**: 1 sale, newest 2026-08-02 at $42
+- **CGC Pristine 10**: 6 sales, newest 2026-10-23 at $603
 
 ## 2013 Pokémon XY Japanese Promos Krookodile Ex #044XYP
 `krookodile-ex-japanese-promo-44` · checked 2026-12-20 · https://alt.xyz/itm/03e9db4a-c51b-4295-8118-be55fae076b0/sold
