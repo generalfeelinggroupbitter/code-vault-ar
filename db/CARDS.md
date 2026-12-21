@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 434320 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 434384 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -84788,10 +84788,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9.5**: 1 sale, newest 2026-12-12 at $57
 
 ## 2013 Pokémon Black and White Legendary Treasures Gyarados #31
-`gyarados-legendary-treasures-31` · checked 2026-12-20 · https://alt.xyz/itm/1a32c8c4-50ee-4dcc-bee2-cfe3d8a66d3c/sold
+`gyarados-legendary-treasures-31` · checked 2026-12-21 · https://alt.xyz/itm/1a32c8c4-50ee-4dcc-bee2-cfe3d8a66d3c/sold, https://alt.xyz/itm/334afde5-8960-46dc-8257-617fdcfaca44/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-26 at $2,350
-- **CGC 10**: 1 sale, newest 2026-11-24 at $133
+- **PSA 10**: 8 sales, newest 2026-10-26 at $2,350
+- **PSA 9**: 13 sales, newest 2026-08-28 at $31
+- **PSA 8**: 4 sales, newest 2026-08-27 at $23
+- **PSA 7**: 4 sales, newest 2026-12-19 at $16
+- **PSA 5**: 1 sale, newest 2025-02-02 at $23
+- **CGC 10**: 3 sales, newest 2026-11-24 at $133
+- **CGC Authentic**: 2 sales, newest 2026-11-02 at $6
 
 ## 2013 Pokémon Black and White Legendary Treasures Holo Articuno #32
 `articuno-legendary-treasures-holo-32` · checked 2026-12-20 · https://alt.xyz/itm/ec5aeaba-e98e-4cb2-9965-e688f18abba3/sold
@@ -87607,11 +87612,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-11-01 at $210
 
 ## 2013 Pokémon Megalo Cannon 1st Edition Japanese Genesect Ex #78
-`genesect-ex-japanese-megalo-cannon-1st-edition-78` · checked 2026-12-20 · https://alt.xyz/itm/a2929ab2-1cfb-45d2-986c-1383cc4c8c8d/sold
+`genesect-ex-japanese-megalo-cannon-1st-edition-78` · checked 2026-12-21 · https://alt.xyz/itm/a2929ab2-1cfb-45d2-986c-1383cc4c8c8d/sold, https://alt.xyz/itm/4e6e255a-a506-401e-a79f-5aff13b4a62c/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-30 at $1,176
-- **PSA 9**: 6 sales, newest 2026-11-07 at $400
-- **PSA 8**: 1 sale, newest 2026-11-18 at $300
+- **PSA 10**: 16 sales, newest 2026-11-30 at $1,176
+- **PSA 9**: 15 sales, newest 2026-11-07 at $400
+- **PSA 8**: 6 sales, newest 2026-11-18 at $300
+- **PSA 7**: 1 sale, newest 2023-03-15 at $30
+- **PSA 6**: 1 sale, newest 2025-12-24 at $90
+- **PSA 5**: 1 sale, newest 2023-06-25 at $24
+- **PSA 1**: 1 sale, newest 2025-11-27 at $109
+- **CGC 9.5**: 1 sale, newest 2025-08-02 at $75
+- **CGC 9**: 1 sale, newest 2025-08-02 at $47
 
 ## 2013 Pokémon Megalo Cannon 1st Edition Japanese Houndoom #47
 `houndoom-japanese-megalo-cannon-1st-edition-47` · checked 2026-12-20 · https://alt.xyz/itm/2979753f-3b27-4951-9a37-5ce7d6c8e261/sold
