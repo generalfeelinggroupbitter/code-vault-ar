@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 455626 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 455666 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -92558,10 +92558,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 4 sales, newest 2026-10-01 at $10
 
 ## 2014 Pokémon XY Phantom Forces Holo Regigigas #86
-`regigigas-phantom-forces-holo-86` · checked 2026-12-20 · https://alt.xyz/itm/4fa61ac0-3572-46c2-bdb8-09210c38e1a2/sold
+`regigigas-phantom-forces-holo-86` · checked 2026-12-22 · https://alt.xyz/itm/4fa61ac0-3572-46c2-bdb8-09210c38e1a2/sold, https://alt.xyz/itm/6f9b2576-cfaa-4e34-b0ff-b4c54f466fd4/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-03 at $153
-- **PSA 8**: 1 sale, newest 2026-10-16 at $60
+- **PSA 9**: 5 sales, newest 2026-10-03 at $153
+- **PSA 8**: 2 sales, newest 2026-10-16 at $60
+- **CGC 9.5**: 2 sales, newest 2025-05-04 at $12
+- **CGC 8**: 1 sale, newest 2025-05-18 at $7
+- **CGC 6**: 1 sale, newest 2024-10-13 at $2
+- **CGC Authentic**: 2 sales, newest 2026-07-31 at $5
 
 ## 2014 Pokémon XY Phantom Forces M Gengar Ex #35
 `m-gengar-ex-phantom-forces-35` · checked 2026-12-21 · https://alt.xyz/itm/2f910372-ce4d-4eb6-9ee3-0a1a91c35183/sold, https://alt.xyz/itm/b116b0e0-bc4e-4af3-bfd5-acfb339c2b34/sold
@@ -93420,9 +93424,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2025-02-09 at $19
 
 ## 2014 Pokémon XY Rising Fist Japanese 1st Edition M Heracross Ex #5
-`m-heracross-ex-japanese-rising-fist-1st-edition-5` · checked 2026-12-20 · https://alt.xyz/itm/7c224696-35da-4132-88cc-a49409d4696a/sold
+`m-heracross-ex-japanese-rising-fist-1st-edition-5` · checked 2026-12-22 · https://alt.xyz/itm/7c224696-35da-4132-88cc-a49409d4696a/sold, https://alt.xyz/itm/066d1f0c-33b0-4ab4-8f61-c0663bd8548c/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-10 at $155
+- **PSA 10**: 16 sales, newest 2026-11-10 at $155
+- **PSA 9**: 7 sales, newest 2026-09-03 at $41
+- **PSA 8**: 2 sales, newest 2026-12-06 at $21
+- **PSA 7**: 1 sale, newest 2026-10-13 at $20
+- **CGC 10**: 3 sales, newest 2026-11-12 at $21
+- **BGS 10**: 1 sale, newest 2026-05-11 at $175
+- **CGC Pristine 10**: 1 sale, newest 2026-03-22 at $79
 
 ## 2014 Pokémon XY Seven & I Diancie Movie Commemoration Set Diancie #054XYP
 `diancie-seven-i-movie-commemoration-set-54` · checked 2026-12-22 · https://alt.xyz/itm/d0357177-392b-49e0-81c1-0c2ae363afb3/sold, https://alt.xyz/itm/affea2d6-629e-4657-aae2-7952beda03cf/sold
