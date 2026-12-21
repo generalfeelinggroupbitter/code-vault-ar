@@ -11399,3 +11399,5 @@ infernape-plasma-storm-reverse-holo-17 | ONEREAD-DONE | 2026-12-21 | replaced 6 
 mewtwo-legendary-treasures-reverse-holo-53 | ONEREAD-DONE | 2026-12-21 | replaced 6 sales (last 12 months + Alt's span per grade) with 39 from Alt; pop 20 grades
 dusknoir-japanese-megalo-cannon-bw9-1st-edition-85 | ONEREAD-DONE | 2026-12-21 | replaced 6 sales (last 12 months + Alt's span per grade) with 34 from Alt; pop 16 grades
 poncho-wearing-pikachu-japanese-promo-203 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 193 from Alt; pop 32 grades
+glaceon-japanese-promo-185 | ONEREAD-DONE | 2026-12-21 | replaced 10 sales (last 12 months + Alt's span per grade) with 50 from Alt; pop 20 grades
+eevee-japanese-promo-holo-235 | ONEREAD-DONE | 2026-12-21 | replaced 51 sales (last 12 months + Alt's span per grade) with 190 from Alt; pop 36 grades

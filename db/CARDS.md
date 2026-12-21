@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 435780 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 435959 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -84062,12 +84062,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-11-07 at $53
 
 ## 2013 Black & White Promos Japanese Eevee Collection Glaceon #185
-`glaceon-japanese-promo-185` · checked 2026-12-20 · https://alt.xyz/itm/9ee7dc64-5344-4c8b-9d95-2ea2d5195e22/sold
+`glaceon-japanese-promo-185` · checked 2026-12-21 · https://alt.xyz/itm/9ee7dc64-5344-4c8b-9d95-2ea2d5195e22/sold, https://alt.xyz/itm/3bf931d2-01b8-4942-9842-6d2423f2e973/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-17 at $1,100
-- **PSA 9**: 2 sales, newest 2026-10-13 at $550
-- **PSA 8**: 1 sale, newest 2026-09-22 at $56
-- **PSA 7**: 1 sale, newest 2026-12-13 at $101
+- **PSA 10**: 16 sales, newest 2026-12-17 at $1,100
+- **PSA 9**: 16 sales, newest 2026-10-13 at $550
+- **PSA 8**: 10 sales, newest 2026-09-22 at $56
+- **PSA 7**: 3 sales, newest 2026-12-13 at $101
+- **PSA 6**: 3 sales, newest 2023-10-22 at $43
+- **PSA 4**: 1 sale, newest 2024-12-15 at $28
+- **CGC 7.5**: 1 sale, newest 2023-11-24 at $33
 
 ## 2013 Black & White Promos Japanese Eevee Collection Leafeon #182
 `leafeon-japanese-promo-182` · checked 2026-12-20 · https://alt.xyz/itm/4dd1901f-5627-4a20-aec2-0ec6b9a8bba2/sold
@@ -86702,19 +86705,34 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-12-06 at $75
 
 ## 2013 Pokémon Black and White Promo Japanese Pokémon Fair 711 Holo Eevee #235BWP
-`eevee-japanese-promo-holo-235` · checked 2026-12-20 · https://alt.xyz/itm/ceb3d656-1bf1-4e8a-940b-be95db9ebaca/sold
+`eevee-japanese-promo-holo-235` · checked 2026-12-21 · https://alt.xyz/itm/ceb3d656-1bf1-4e8a-940b-be95db9ebaca/sold, https://alt.xyz/itm/5905752a-1c77-4561-b428-7e7712f8a418/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-17 at $760
+- **PSA 10**: 15 sales, newest 2026-12-17 at $760
 - **PSA 9**: 16 sales, newest 2026-12-19 at $141
-- **PSA 8**: 5 sales, newest 2026-12-18 at $153
-- **PSA 7**: 2 sales, newest 2026-11-22 at $76
-- **PSA 2**: 1 sale, newest 2026-11-21 at $50
-- **PSA 1**: 6 sales, newest 2026-12-03 at $77
-- **CGC 10**: 1 sale, newest 2026-11-11 at $163
-- **CGC 8.5**: 1 sale, newest 2026-11-22 at $67
-- **CGC 8**: 1 sale, newest 2026-11-01 at $50
+- **PSA 8**: 16 sales, newest 2026-12-19 at $81
+- **PSA 7**: 15 sales, newest 2026-11-22 at $76
+- **PSA 6**: 15 sales, newest 2026-11-01 at $36
+- **PSA 5**: 13 sales, newest 2026-12-06 at $25
+- **PSA 4**: 6 sales, newest 2026-08-16 at $43
+- **PSA 3**: 2 sales, newest 2026-11-29 at $41
+- **PSA 2**: 6 sales, newest 2026-11-24 at $34
+- **PSA 1**: 13 sales, newest 2026-12-03 at $77
+- **CGC 10**: 7 sales, newest 2026-12-05 at $170
+- **CGC 9.5**: 1 sale, newest 2026-01-04 at $40
+- **CGC 9**: 3 sales, newest 2026-06-04 at $170
+- **CGC 8.5**: 7 sales, newest 2026-12-10 at $31
+- **CGC 8**: 11 sales, newest 2026-11-01 at $50
+- **CGC 7**: 2 sales, newest 2026-08-23 at $19
 - **BGS 9**: 1 sale, newest 2026-11-19 at $100
-- **CGC 6.5**: 1 sale, newest 2026-12-04 at $65
+- **CGC 2**: 4 sales, newest 2026-12-06 at $7
+- **CGC 2.5**: 1 sale, newest 2026-08-30 at $18
+- **CGC 3**: 1 sale, newest 2026-09-20 at $12
+- **CGC 5**: 3 sales, newest 2026-10-25 at $16
+- **CGC 5.5**: 4 sales, newest 2026-12-06 at $23
+- **CGC 6**: 4 sales, newest 2026-10-11 at $30
+- **CGC 6.5**: 10 sales, newest 2026-12-04 at $65
+- **CGC 7.5**: 10 sales, newest 2026-10-20 at $37
+- **CGC Authentic**: 4 sales, newest 2026-10-18 at $36
 
 ## 2013 Pokémon Black and White Promo Sylveon Collection Holo Glaceon #BW90
 `glaceon-sylveon-collection-promo-holo-bw90` · checked 2026-12-20 · https://alt.xyz/itm/dea33682-4da1-4fcf-a488-8fd38d377532/sold
