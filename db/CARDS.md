@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 455581 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 455590 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -89880,9 +89880,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-04-12 at $118
 
 ## 2014 Pokémon Gaia Volcano 1st Edition Japanese Medicham #36
-`medicham-japanese-gaia-volcano-1st-edition-36` · checked 2026-12-20 · https://alt.xyz/itm/ccb71389-a1d0-4648-98c3-fdabba8f737f/sold
+`medicham-japanese-gaia-volcano-1st-edition-36` · checked 2026-12-22 · https://alt.xyz/itm/ccb71389-a1d0-4648-98c3-fdabba8f737f/sold, https://alt.xyz/itm/954247ff-a111-49f4-b633-e700de5789c3/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-05 at $160
+- **PSA 10**: 4 sales, newest 2026-12-05 at $160
+- **PSA 9**: 1 sale, newest 2024-04-14 at $8
+- **CGC 10**: 1 sale, newest 2025-02-10 at $20
+- **CGC 9**: 1 sale, newest 2025-08-10 at $12
+- **CGC Pristine 10**: 3 sales, newest 2026-11-05 at $77
 
 ## 2014 Pokémon Gaia Volcano 1st Edition Japanese Primal Groudon Ex #40
 `primal-groudon-ex-japanese-gaia-volcano-1st-edition-40` · checked 2026-12-22 · https://alt.xyz/itm/6f062e66-d7a5-468a-8688-90bd93f3359f/sold, https://alt.xyz/itm/43ec6698-a1ca-4ae8-aeab-472fcde4a060/sold
@@ -90180,9 +90184,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 4 sales, newest 2026-10-11 at $180
 
 ## 2014 Pokémon Japanese XY Tidal Storm Tidal Storm Gardevoir Spirit Link #65
-`gardevoir-spirit-link-japanese-tidal-storm-65` · checked 2026-12-20 · https://alt.xyz/itm/5e2646bb-495f-4fa6-a111-05eae0a0e894/sold
+`gardevoir-spirit-link-japanese-tidal-storm-65` · checked 2026-12-22 · https://alt.xyz/itm/5e2646bb-495f-4fa6-a111-05eae0a0e894/sold, https://alt.xyz/itm/eaa8e8e6-6f31-4630-be54-d7d7620a6780/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-19 at $160
+- **PSA 10**: 4 sales, newest 2026-11-19 at $160
 
 ## 2014 Pokémon Japanese XY Wild Blaze 1st Edition Kangaskhan Ex #84
 `kangaskhan-ex-japanese-wild-blaze-1st-edition-84` · checked 2026-12-22 · https://alt.xyz/itm/6feaabe4-9128-4129-becf-2f1f592e09aa/sold, https://alt.xyz/itm/5aca69f7-1cd9-48b0-b3a9-c631aa94842c/sold
