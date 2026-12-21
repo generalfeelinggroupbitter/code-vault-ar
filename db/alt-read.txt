@@ -11519,3 +11519,7 @@ lasss-special-japanese-promo-289 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales 
 genesect-holo-promo-holo-bw86 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 7 from Alt; pop 7 grades
 cinccino-legendary-treasures-holo-105 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 26 from Alt; pop 15 grades
 charmander-japanese-ex-battle-boost-1st-edition-9 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 10 from Alt; pop 9 grades
+giratina-plasma-storm-holo-62 | MACHINE-FAIL | 2026-12-21 | no exact match in Alt search; Alt showed: 2013 Pokemon Black and White Plasma Storm Reverse Holo Giratina #62
+reshiram-legendary-treasures-reverse-holo-28 | MACHINE-FAIL | 2026-12-21 | no exact match in Alt search; Alt showed: 2013 Pokemon Black and White Legendary Treasures Holo Reshiram #28
+leafeon-sylveon-collection-holo-bw87 | MACHINE-FAIL | 2026-12-21 | no exact match in Alt search; Alt showed: 2013 Pokemon Black and White Sylveon Collection Leafeon #BW87 (x3)
+tornadus-ex-promo-prerelease-bw96 | MACHINE-FAIL | 2026-12-21 | no exact match in Alt search; Alt showed: 2013 Pokemon Black & White Promo Legendary Treasures Prerelease Staff Tornadus Ex #BW96
