@@ -2491,3 +2491,11 @@ m-metagross-ex-star-promo-xy35 | PSA 8 | $17 | 2023-10-09 | Alt-reported eBay (a
 m-metagross-ex-star-promo-xy35 | PSA 8 | $21 | 2022-11-07 | Alt-reported eBay (auction) | grade median $250 | OPEN
 m-metagross-ex-star-promo-xy35 | PSA 8 | $30 | 2022-05-03 | Alt-reported eBay (auction) | grade median $250 | OPEN
 m-metagross-ex-star-promo-xy35 | PSA 8 | $28 | 2021-05-12 | Alt-reported eBay (auction) | grade median $250 | OPEN
+pikachu-star-promo-xy95 | CGC 8.5 | $42 | 2025-05-22 | Alt-reported eBay (auction) | grade median $186 | OPEN
+pikachu-star-promo-xy95 | CGC 8.5 | $40 | 2025-03-27 | Alt-reported eBay (best offer) | grade median $186 | OPEN
+pikachu-star-promo-xy95 | CGC 7.5 | $14 | 2024-10-31 | Alt-reported eBay (auction) | grade median $105 | OPEN
+pikachu-star-promo-xy95 | CGC 8 | $5 | 2024-09-10 | Alt-reported eBay (best offer) | grade median $233 | OPEN
+pikachu-star-promo-xy95 | CGC 8.5 | $25 | 2024-04-19 | Alt-reported eBay (auction) | grade median $186 | OPEN
+pikachu-star-promo-xy95 | PSA 5 | $13 | 2023-10-29 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $65 | OPEN
+pikachu-star-promo-xy95 | BGS 8.5 | $25 | 2023-06-11 | Alt-reported eBay (auction) | grade median $113 | OPEN
+pikachu-star-promo-xy95 | SGC 8 | $16 | 2023-02-22 | Alt-reported eBay (auction) | grade median $71 | OPEN

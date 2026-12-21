@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 449672 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 449801 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -89914,12 +89914,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-14 at $69
 
 ## 2014 Pokémon Japanese XY Rising Fist 1st Edition Full Art/Lucario Ex #99
-`full-art-lucario-ex-japanese-rising-fist-1st-edition-99` · checked 2026-12-20 · https://alt.xyz/itm/5f0e0efc-4a52-45f8-ba92-1bf6390b46c9/sold
+`full-art-lucario-ex-japanese-rising-fist-1st-edition-99` · checked 2026-12-21 · https://alt.xyz/itm/5f0e0efc-4a52-45f8-ba92-1bf6390b46c9/sold, https://alt.xyz/itm/5da05627-27d5-49f6-abc4-609901b9ed12/sold
 
-- **PSA 10**: 14 sales, newest 2026-12-16 at $1,170
-- **PSA 9**: 3 sales, newest 2026-12-13 at $278
-- **PSA 8**: 1 sale, newest 2026-11-17 at $750
-- **CGC 10**: 2 sales, newest 2026-12-19 at $329
+- **PSA 10**: 16 sales, newest 2026-12-16 at $1,170
+- **PSA 9**: 14 sales, newest 2026-11-01 at $585
+- **PSA 8**: 3 sales, newest 2026-11-17 at $750
+- **PSA 7**: 1 sale, newest 2022-01-10 at $29
+- **PSA 4**: 2 sales, newest 2026-06-23 at $94
+- **CGC 10**: 4 sales, newest 2026-12-19 at $329
+- **CGC 9**: 1 sale, newest 2024-12-01 at $54
+- **CGC 8.5**: 1 sale, newest 2025-11-09 at $61
+- **BGS 8.5**: 1 sale, newest 2024-04-14 at $81
 
 ## 2014 Pokémon Japanese XY Rising Fist 1st Edition Korrina #102
 `korrina-japanese-rising-fist-1st-edition-102` · checked 2026-12-20 · https://alt.xyz/itm/876e5f9e-a62a-40a4-8a90-c9e4178ef58b/sold
@@ -92798,16 +92803,34 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8.5**: 4 sales, newest 2026-12-10 at $290
 
 ## 2014 Star Pokémon XY Black Promos Pikachu #XY95
-`pikachu-star-promo-xy95` · checked 2026-12-20 · https://alt.xyz/itm/cfc3d551-170e-49d2-810f-2308b877067f/sold
+`pikachu-star-promo-xy95` · checked 2026-12-21 · https://alt.xyz/itm/cfc3d551-170e-49d2-810f-2308b877067f/sold, https://alt.xyz/itm/33d5a55c-c84b-4516-bda3-8fc80bf62f05/sold
 
-- **PSA 9**: 7 sales, newest 2026-10-26 at $1,750
-- **PSA 8**: 15 sales, newest 2026-10-28 at $680
-- **PSA 7**: 14 sales, newest 2026-11-02 at $250
-- **PSA 6**: 4 sales, newest 2026-11-02 at $154
-- **PSA 5**: 2 sales, newest 2026-09-23 at $135
-- **PSA 4**: 1 sale, newest 2026-10-25 at $131
-- **PSA 1**: 3 sales, newest 2026-10-28 at $157
-- **CGC 8**: 1 sale, newest 2026-11-01 at $315
+- **PSA 10**: 10 sales, newest 2026-11-15 at $24,000
+- **PSA 9**: 15 sales, newest 2026-10-26 at $1,750
+- **PSA 8**: 14 sales, newest 2026-11-01 at $432
+- **PSA 7**: 14 sales, newest 2026-12-16 at $170
+- **PSA 6**: 14 sales, newest 2026-12-08 at $123
+- **PSA 5**: 15 sales, newest 2026-11-24 at $100
+- **PSA 4**: 3 sales, newest 2026-10-25 at $131
+- **PSA 3**: 2 sales, newest 2026-07-21 at $64
+- **PSA 2**: 1 sale, newest 2026-11-03 at $115
+- **PSA 1**: 7 sales, newest 2026-11-14 at $113
+- **CGC 10**: 1 sale, newest 2026-09-26 at $1,250
+- **CGC 9.5**: 2 sales, newest 2026-09-07 at $999
+- **CGC 9**: 6 sales, newest 2026-09-16 at $281
+- **CGC 8.5**: 10 sales, newest 2026-12-13 at $186
+- **CGC 8**: 3 sales, newest 2026-11-01 at $315
+- **CGC 7**: 3 sales, newest 2026-05-17 at $165
+- **BGS 9**: 1 sale, newest 2026-05-22 at $400
+- **BGS 8.5**: 4 sales, newest 2026-05-18 at $290
+- **BGS 8**: 2 sales, newest 2025-12-05 at $160
+- **CGC 6.5**: 3 sales, newest 2026-11-20 at $69
+- **CGC 7.5**: 7 sales, newest 2026-12-05 at $155
+- **CGC Authentic**: 7 sales, newest 2026-10-04 at $162
+- **PSA 6.5**: 2 sales, newest 2026-07-02 at $275
+- **SGC 5**: 1 sale, newest 2025-09-13 at $23
+- **SGC 6**: 1 sale, newest 2025-02-24 at $24
+- **SGC 8**: 5 sales, newest 2026-08-30 at $113
 
 ## 2014 Star Pokémon XY Black Promos Pyroar #XY26
 `pyroar-star-promo-xy26` · checked 2026-12-20 · https://alt.xyz/itm/727ed36d-14a8-4c60-82e0-d4d9225a8cb9/sold
