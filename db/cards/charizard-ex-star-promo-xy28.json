@@ -26,14 +26,39 @@
    "g": "CGC 8",
    "usd": 151,
    "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-05-14",
+   "g": "CGC 7.5",
+   "usd": 50,
+   "v": "Alt-reported eBay (auction)"
   }
  ],
  "searched": [
   "Alt"
  ],
  "sources": [
-  "https://alt.xyz/itm/b0d97fa8-1a6b-4968-9d88-e2580e8ea28f/sold"
+  "https://alt.xyz/itm/b0d97fa8-1a6b-4968-9d88-e2580e8ea28f/sold",
+  "https://alt.xyz/itm/348c00ae-0832-4968-b2fe-482d652b7e36/sold"
  ],
  "note": "Era sweep 2014 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
- "asOf": "2026-12-20"
+ "asOf": "2026-12-22",
+ "pop": [
+  [
+   "CGC 8.5",
+   1
+  ],
+  [
+   "CGC 8",
+   3
+  ],
+  [
+   "CGC 7.5",
+   3
+  ],
+  [
+   "CGC 5",
+   1
+  ]
+ ]
 }

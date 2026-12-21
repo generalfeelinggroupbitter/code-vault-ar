@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 455666 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 455691 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -89528,10 +89528,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 2 sales, newest 2026-12-06 at $250
 
 ## 2014 Black Star Promos - XY Russian Charizard Ex #XY28
-`charizard-ex-star-promo-xy28` · checked 2026-12-20 · https://alt.xyz/itm/b0d97fa8-1a6b-4968-9d88-e2580e8ea28f/sold
+`charizard-ex-star-promo-xy28` · checked 2026-12-22 · https://alt.xyz/itm/b0d97fa8-1a6b-4968-9d88-e2580e8ea28f/sold, https://alt.xyz/itm/348c00ae-0832-4968-b2fe-482d652b7e36/sold
 
 - **CGC 8**: 1 sale, newest 2026-10-13 at $151
 - **CGC 5**: 1 sale, newest 2026-12-13 at $62
+- **CGC 7.5**: 1 sale, newest 2026-05-14 at $50
 
 ## 2014 Furious Fists English Holo Lucario #54
 `lucario-furious-fists-holo-54` · checked 2026-12-20 · https://alt.xyz/itm/7675bea8-8206-402d-9bc1-bf31b92a8256/sold
@@ -90278,9 +90279,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-10-23 at $52
 
 ## 2014 Pokémon Phantom Gate 1st Edition Japanese Manectric Ex #23
-`manectric-ex-japanese-phantom-gate-1st-edition-23` · checked 2026-12-20 · https://alt.xyz/itm/6a8c3373-46b8-4ada-ac79-058604d0da3f/sold
+`manectric-ex-japanese-phantom-gate-1st-edition-23` · checked 2026-12-22 · https://alt.xyz/itm/6a8c3373-46b8-4ada-ac79-058604d0da3f/sold, https://alt.xyz/itm/052db7dd-fdf5-4c5c-917e-0d5db8259d20/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-16 at $151
+- **PSA 10**: 16 sales, newest 2026-12-16 at $151
+- **PSA 9**: 2 sales, newest 2025-11-16 at $29
+- **PSA 7**: 1 sale, newest 2024-02-02 at $2
+- **CGC 10**: 4 sales, newest 2026-11-03 at $27
+- **CGC Pristine 10**: 4 sales, newest 2025-09-14 at $28
 
 ## 2014 Pokémon Phantom Gate 1st Edition Japanese Regigigas #74
 `regigigas-japanese-phantom-gate-1st-edition-74` · checked 2026-12-20 · https://alt.xyz/itm/06a78177-388d-4887-bbdd-427abf8dda6d/sold
