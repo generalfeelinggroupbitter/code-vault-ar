@@ -11722,3 +11722,5 @@ palkia-star-promo-xy75 | ONEREAD-DONE | 2026-12-21 | replaced 34 sales (last 12 
 yveltal-ex-144 | ONEREAD-DONE | 2026-12-21 | replaced 36 sales (last 12 months + Alt's span per grade) with 109 from Alt; pop 31 grades
 m-lucario-ex-furious-fists-55 | ONEREAD-DONE | 2026-12-21 | replaced 32 sales (last 12 months + Alt's span per grade) with 91 from Alt; pop 33 grades
 charizard-ex-star-promo-xy29 | ONEREAD-DONE | 2026-12-21 | replaced 38 sales (last 12 months + Alt's span per grade) with 194 from Alt; pop 39 grades
+pikachu-outbreak-japanese-promo-70 | ONEREAD-DONE | 2026-12-21 | replaced 22 sales (last 12 months + Alt's span per grade) with 106 from Alt; pop 28 grades
+dragonite-ex-furious-fists-holo-74 | ONEREAD-DONE | 2026-12-21 | replaced 22 sales (last 12 months + Alt's span per grade) with 141 from Alt; pop 37 grades

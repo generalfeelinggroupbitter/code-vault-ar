@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 448980 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 449183 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -91280,12 +91280,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2024-12-31 at $175
 
 ## 2014 Pokémon XY Furious Fists Holo Dragonite Ex #74
-`dragonite-ex-furious-fists-holo-74` · checked 2026-12-20 · https://alt.xyz/itm/eb6c0ec1-ac02-4368-8d7a-d402a66197bf/sold
+`dragonite-ex-furious-fists-holo-74` · checked 2026-12-21 · https://alt.xyz/itm/eb6c0ec1-ac02-4368-8d7a-d402a66197bf/sold, https://alt.xyz/itm/ce1b8c38-113f-43fa-ad0a-8f765838d287/sold
 
-- **PSA 10**: 13 sales, newest 2026-11-18 at $1,001
-- **PSA 9**: 5 sales, newest 2026-12-04 at $50
-- **PSA 8**: 3 sales, newest 2026-12-06 at $60
-- **CGC 10**: 1 sale, newest 2026-10-23 at $300
+- **PSA 10**: 13 sales, newest 2026-12-20 at $900
+- **PSA 9**: 15 sales, newest 2026-12-04 at $50
+- **PSA 8**: 16 sales, newest 2026-12-06 at $60
+- **PSA 7**: 16 sales, newest 2026-11-26 at $32
+- **PSA 6**: 13 sales, newest 2026-11-28 at $21
+- **PSA 5**: 8 sales, newest 2026-07-12 at $9
+- **PSA 4**: 4 sales, newest 2026-11-07 at $8
+- **PSA 3**: 1 sale, newest 2025-08-27 at $11
+- **PSA 1**: 3 sales, newest 2026-11-26 at $35
+- **CGC 10**: 6 sales, newest 2026-10-23 at $300
+- **CGC 8.5**: 14 sales, newest 2026-12-17 at $35
+- **CGC 8**: 6 sales, newest 2026-11-17 at $23
+- **CGC 7**: 4 sales, newest 2026-11-08 at $11
+- **BGS 9.5**: 1 sale, newest 2022-07-24 at $30
+- **BGS 9**: 1 sale, newest 2024-10-19 at $13
+- **BGS 7.5**: 1 sale, newest 2023-10-07 at $5
+- **CGC 5**: 1 sale, newest 2026-10-03 at $7
+- **CGC 5.5**: 6 sales, newest 2026-12-11 at $13
+- **CGC 6**: 3 sales, newest 2026-11-08 at $7
+- **CGC 6.5**: 3 sales, newest 2026-10-31 at $25
+- **CGC 7.5**: 3 sales, newest 2026-04-19 at $11
+- **CGC Authentic**: 3 sales, newest 2026-08-17 at $14
 
 ## 2014 Pokémon XY Furious Fists Holo Heracross Ex #4
 `heracross-ex-furious-fists-holo-4` · checked 2026-12-21 · https://alt.xyz/itm/b61ab37a-3a1b-4863-ba3b-eadcbba581db/sold, https://alt.xyz/itm/bd3fd58f-ed6a-46ad-a036-765930183607/sold
@@ -92105,15 +92123,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-07-05 at $3,905
 
 ## 2014 Pokémon XY Promo Japanese Pikachu Outbreak #070
-`pikachu-outbreak-japanese-promo-70` · checked 2026-12-20 · https://alt.xyz/itm/38055fdc-8bba-4961-a307-ee3ac5a0c4d9/sold
+`pikachu-outbreak-japanese-promo-70` · checked 2026-12-21 · https://alt.xyz/itm/38055fdc-8bba-4961-a307-ee3ac5a0c4d9/sold, https://alt.xyz/itm/08660dd5-9832-46c0-89da-6562284a0be1/sold
 
-- **PSA 10**: 12 sales, newest 2026-11-29 at $1,777
-- **PSA 9**: 2 sales, newest 2026-10-24 at $675
-- **PSA 8**: 2 sales, newest 2026-10-21 at $330
-- **PSA 4**: 2 sales, newest 2026-11-17 at $119
-- **PSA 1**: 1 sale, newest 2026-12-15 at $141
+- **PSA 10**: 16 sales, newest 2026-11-29 at $1,777
+- **PSA 9**: 15 sales, newest 2026-10-24 at $675
+- **PSA 8**: 15 sales, newest 2026-10-28 at $391
+- **PSA 7**: 11 sales, newest 2026-05-28 at $250
+- **PSA 6**: 8 sales, newest 2026-03-15 at $139
+- **PSA 5**: 15 sales, newest 2026-07-12 at $144
+- **PSA 4**: 6 sales, newest 2026-11-17 at $119
+- **PSA 3**: 2 sales, newest 2026-01-02 at $40
+- **PSA 2**: 1 sale, newest 2025-03-18 at $27
+- **PSA 1**: 3 sales, newest 2026-12-20 at $223
+- **CGC 8**: 2 sales, newest 2024-09-29 at $19
 - **CGC 7**: 1 sale, newest 2026-11-15 at $130
-- **CGC 5**: 2 sales, newest 2026-11-11 at $105
+- **CGC 5**: 3 sales, newest 2026-11-11 at $105
+- **CGC 6**: 2 sales, newest 2025-11-23 at $42
+- **CGC 6.5**: 3 sales, newest 2026-08-09 at $175
+- **CGC 7.5**: 1 sale, newest 2026-06-14 at $186
+- **PSA Authentic**: 2 sales, newest 2026-07-14 at $305
 
 ## 2014 Pokémon XY Promo Japanese Pikachu Outbreak! #068XYP
 `pikachu-outbreak-japanese-promo-68` · checked 2026-12-20 · https://alt.xyz/itm/e55cdce7-91fc-4148-98f6-1d0110adc74d/sold
