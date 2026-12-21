@@ -11375,3 +11375,5 @@ purrloin-legendary-treasures-rc13 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales
 mew-japanese-promo-220 | ONEREAD-DONE | 2026-12-21 | replaced 17 sales (last 12 months + Alt's span per grade) with 51 from Alt; pop 22 grades
 virizion-japanese-megalo-cannon-84 | ONEREAD-DONE | 2026-12-21 | replaced 4 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 7 grades
 iris-japanese-megalo-cannon-1st-edition-82 | ONEREAD-DONE | 2026-12-21 | replaced 4 sales (last 12 months + Alt's span per grade) with 37 from Alt; pop 25 grades
+rayquaza-ex-japanese-emerald-break-chance-campaign-promo-122 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 15 from Alt; pop 7 grades
+pikachu-japanese-promo-1 | ONEREAD-DONE | 2026-12-21 | replaced 21 sales (last 12 months + Alt's span per grade) with 52 from Alt; pop 13 grades

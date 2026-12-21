@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 434552 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 434595 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -87922,13 +87922,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-10-16 at $134
 
 ## 2013 Pokémon XY Promo Japanese Classroom Participation Prize Pikachu #001XYP
-`pikachu-japanese-promo-1` · checked 2026-12-20 · https://alt.xyz/itm/9f5c4f08-048a-42cd-a401-38820e59f01d/sold
+`pikachu-japanese-promo-1` · checked 2026-12-21 · https://alt.xyz/itm/9f5c4f08-048a-42cd-a401-38820e59f01d/sold, https://alt.xyz/itm/034fa184-07cf-4795-a76b-1a6646c05dbb/sold
 
-- **PSA 10**: 13 sales, newest 2026-12-18 at $1,075
-- **PSA 9**: 4 sales, newest 2026-11-20 at $224
-- **PSA 8**: 2 sales, newest 2026-12-10 at $298
-- **PSA 6**: 1 sale, newest 2026-10-22 at $137
-- **PSA 1**: 1 sale, newest 2026-11-07 at $160
+- **PSA 10**: 16 sales, newest 2026-12-18 at $1,075
+- **PSA 9**: 9 sales, newest 2026-11-20 at $224
+- **PSA 8**: 12 sales, newest 2026-12-10 at $298
+- **PSA 7**: 2 sales, newest 2026-05-28 at $250
+- **PSA 6**: 5 sales, newest 2026-10-22 at $137
+- **PSA 5**: 3 sales, newest 2025-04-22 at $25
+- **PSA 4**: 1 sale, newest 2026-04-30 at $90
+- **PSA 3**: 1 sale, newest 2025-10-18 at $29
+- **PSA 2**: 1 sale, newest 2026-07-01 at $71
+- **PSA 1**: 2 sales, newest 2026-11-07 at $160
 
 ## 2013 Pokémon XY Promo Japanese Classroom Participation Prize Raichu #002
 `raichu-japanese-promo-2` · checked 2026-12-20 · https://alt.xyz/itm/94205d76-e60a-427e-ab77-9c9fd51b0074/sold
@@ -87937,10 +87942,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 1 sale, newest 2026-10-02 at $240
 
 ## 2013 Pokémon XY Promos Emerald Break Chance Campaign Japanese Rayquaza Ex #122XYP
-`rayquaza-ex-japanese-emerald-break-chance-campaign-promo-122` · checked 2026-12-20 · https://alt.xyz/itm/81eedc18-a3b3-4c70-9429-29ce32a45ed6/sold
+`rayquaza-ex-japanese-emerald-break-chance-campaign-promo-122` · checked 2026-12-21 · https://alt.xyz/itm/81eedc18-a3b3-4c70-9429-29ce32a45ed6/sold, https://alt.xyz/itm/983c3d39-62df-4c7d-b551-974a1b3f2412/sold
 
-- **BGS 10**: 1 sale, newest 2026-10-28 at $1,993
-- **BGS 9.5**: 2 sales, newest 2026-12-07 at $200
+- **BGS 10**: 3 sales, newest 2026-10-28 at $1,993
+- **BGS 9.5**: 9 sales, newest 2026-12-07 at $200
+- **BGS 9**: 2 sales, newest 2024-02-04 at $25
+- **Factory Sealed**: 1 sale, newest 2026-04-22 at $270
 
 ## 2013 Pokémon XY Promos Japanese Battle Festa Sylveon #091XYP
 `sylveon-japanese-promo-91` · checked 2026-12-20 · https://alt.xyz/itm/2b0726bd-c454-43a9-a79d-a74ed887490a/sold
