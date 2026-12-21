@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 454770 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 454796 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -89959,9 +89959,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-01-29 at $24
 
 ## 2014 Pokémon Japanese XY Phantom Gate 1st Edition Lysandre's Trump Card #95
-`lysandres-trump-card-japanese-phantom-gate-1st-edition-95` · checked 2026-12-20 · https://alt.xyz/itm/00a1facb-3c97-4553-a4cd-7eade47e01e8/sold
+`lysandres-trump-card-japanese-phantom-gate-1st-edition-95` · checked 2026-12-22 · https://alt.xyz/itm/00a1facb-3c97-4553-a4cd-7eade47e01e8/sold, https://alt.xyz/itm/d4c6a96f-50d2-4135-ba10-42bbb273cd41/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-20 at $150
+- **PSA 10**: 16 sales, newest 2026-10-20 at $150
+- **PSA 9**: 5 sales, newest 2026-10-03 at $27
+- **PSA 8**: 1 sale, newest 2025-07-01 at $48
+- **CGC 10**: 1 sale, newest 2026-04-12 at $71
+- **BGS 9.5**: 1 sale, newest 2023-11-19 at $75
+- **CGC Authentic**: 1 sale, newest 2025-03-16 at $49
 
 ## 2014 Pokémon Japanese XY Phantom Gate M Gengar Ex #34
 `m-gengar-ex-japanese-phantom-gate-34` · checked 2026-12-22 · https://alt.xyz/itm/65ec49e3-9d4a-48c6-b067-2e1a1c28b673/sold, https://alt.xyz/itm/9015ed81-2a8c-4fdd-bec0-394fa8140b4b/sold
@@ -90576,9 +90581,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-18 at $81
 
 ## 2014 Pokémon Wild Blaze 1st Edition Japanese Feebas #17
-`feebas-japanese-wild-blaze-1st-edition-17` · checked 2026-12-20 · https://alt.xyz/itm/2886687e-8d37-4bc8-b29f-50abc39c75ba/sold
+`feebas-japanese-wild-blaze-1st-edition-17` · checked 2026-12-22 · https://alt.xyz/itm/2886687e-8d37-4bc8-b29f-50abc39c75ba/sold, https://alt.xyz/itm/ec7490a0-e4e8-4f6a-9012-ab6ac9c373d7/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-25 at $110
+- **PSA 10**: 3 sales, newest 2026-10-25 at $110
+- **CGC 10**: 1 sale, newest 2026-04-18 at $17
+- **CGC Pristine 10**: 1 sale, newest 2026-04-18 at $25
 
 ## 2014 Pokémon Wild Blaze 1st Edition Japanese Pokémon Center Lady #86
 `pokemon-center-lady-japanese-wild-blaze-1st-edition-86` · checked 2026-12-22 · https://alt.xyz/itm/e0c20918-7bdd-479e-89b6-c760f17831b6/sold, https://alt.xyz/itm/783f36ab-d191-4db9-9e0b-e84c828d037a/sold
