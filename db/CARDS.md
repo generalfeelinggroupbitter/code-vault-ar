@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 438630 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 438661 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -87886,10 +87886,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 11 sales, newest 2026-12-16 at $125
 
 ## 2013 Pokémon Hanafuda Kanto May Ditto/Oddish/Psyduck
-`ditto-oddish-psyduck-hanafuda` · checked 2026-12-20 · https://alt.xyz/itm/72fd9347-2587-4905-943a-6cf252e30c70/sold
+`ditto-oddish-psyduck-hanafuda` · checked 2026-12-21 · https://alt.xyz/itm/72fd9347-2587-4905-943a-6cf252e30c70/sold, https://alt.xyz/itm/0c8b15a8-60b4-447f-b266-f557c2d087b9/sold
 
-- **PSA 10**: 13 sales, newest 2026-12-15 at $295
-- **PSA 9**: 3 sales, newest 2026-11-15 at $163
+- **PSA 10**: 16 sales, newest 2026-12-15 at $295
+- **PSA 9**: 15 sales, newest 2026-11-15 at $163
+- **PSA 8**: 3 sales, newest 2026-01-11 at $83
+- **PSA 6**: 1 sale, newest 2025-04-29 at $53
+- **SGC 10**: 1 sale, newest 2025-06-28 at $130
 
 ## 2013 Pokémon Hanafuda Kanto May Grimer/Porygon
 `grimer-porygon-hanafuda-kanto` · checked 2026-12-20 · https://alt.xyz/itm/65fd30e3-f8c0-43ca-94c2-07a22b585e5a/sold
@@ -88452,10 +88455,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 2 sales, newest 2025-04-23 at $600
 
 ## 2013 Pokémon XY Japanese Promos Pikachu/(Mega Charizard X Poncho-Wearing Pikachu Special Box) #206XYP
-`pikachu-mega-charizard-x-poncho-wearing-pikachu-special-box-japanese-promo-206` · checked 2026-12-20 · https://alt.xyz/itm/b7f5a817-f9f2-41bd-8d2c-ad35828cdcbe/sold
+`pikachu-mega-charizard-x-poncho-wearing-pikachu-special-box-japanese-promo-206` · checked 2026-12-21 · https://alt.xyz/itm/b7f5a817-f9f2-41bd-8d2c-ad35828cdcbe/sold, https://alt.xyz/itm/7f51acbb-bd96-4696-93cb-440c68755bf9/sold
 
-- **BGS 10**: 1 sale, newest 2026-12-13 at $400
-- **BGS 9.5**: 1 sale, newest 2026-10-25 at $276
+- **BGS 10**: 8 sales, newest 2026-12-13 at $400
+- **BGS 9.5**: 5 sales, newest 2026-10-25 at $276
 
 ## 2013 Pokémon XY Japanese Promos Pikachu/(Pikachu Outbreak! At Yokohama Minatomirai) #069XYP
 `pikachu-pikachu-outbreak-at-yokohama-minatomirai-japanese-promo-69` · checked 2026-12-21 · https://alt.xyz/itm/e4c1a438-c853-4424-aacc-b412aaff7fa1/sold, https://alt.xyz/itm/0c77180b-a5bf-4096-9694-0bf93ed4a81a/sold

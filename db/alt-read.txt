@@ -11481,3 +11481,5 @@ ninetales-japanese-ex-battle-boost-1st-edition-13 | ONEREAD-DONE | 2026-12-21 | 
 growlithe-japanese-shiny-collection-1st-edition-4 | ONEREAD-DONE | 2026-12-21 | replaced 20 sales (last 12 months + Alt's span per grade) with 79 from Alt; pop 24 grades
 snivy-japanese-shiny-collection-1 | ONEREAD-DONE | 2026-12-21 | replaced 8 sales (last 12 months + Alt's span per grade) with 79 from Alt; pop 17 grades
 skarmory-ex-japanese-collection-xy1-blue-62 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 25 from Alt; pop 15 grades
+ditto-oddish-psyduck-hanafuda | ONEREAD-DONE | 2026-12-21 | replaced 16 sales (last 12 months + Alt's span per grade) with 36 from Alt; pop 6 grades
+pikachu-mega-charizard-x-poncho-wearing-pikachu-special-box-japanese-promo-206 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 13 from Alt; pop 1 grades
