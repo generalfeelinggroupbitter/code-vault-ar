@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 455242 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 455290 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -89818,9 +89818,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 5 sales, newest 2026-02-09 at $31
 
 ## 2014 Pokémon Gaia Volcano 1st Edition Japanese Blaziken #20
-`blaziken-japanese-gaia-volcano-1st-edition-20` · checked 2026-12-20 · https://alt.xyz/itm/fdd2639e-f8a9-477d-9bb3-cae721f520e3/sold
+`blaziken-japanese-gaia-volcano-1st-edition-20` · checked 2026-12-22 · https://alt.xyz/itm/fdd2639e-f8a9-477d-9bb3-cae721f520e3/sold, https://alt.xyz/itm/01d8f3c7-e61e-4860-a8c5-68237bf5b67c/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-11 at $115
+- **PSA 10**: 15 sales, newest 2026-11-11 at $115
+- **PSA 9**: 5 sales, newest 2026-12-13 at $16
+- **CGC 10**: 3 sales, newest 2026-06-24 at $40
+- **CGC 9.5**: 2 sales, newest 2025-06-01 at $13
+- **BGS 9.5**: 4 sales, newest 2025-07-17 at $34
+- **CGC Pristine 10**: 2 sales, newest 2026-06-30 at $50
 
 ## 2014 Pokémon Gaia Volcano 1st Edition Japanese Camerupt Ex #21
 `camerupt-ex-japanese-gaia-volcano-1st-edition-21` · checked 2026-12-20 · https://alt.xyz/itm/2e8243cf-5962-4b76-a9e0-3bf45143d745/sold
@@ -89857,10 +89862,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2025-12-18 at $8
 
 ## 2014 Pokémon Gaia Volcano 1st Edition Japanese Maxie's Hidden Ball Trick #78
-`maxies-hidden-ball-trick-japanese-gaia-volcano-1st-edition-78` · checked 2026-12-20 · https://alt.xyz/itm/34fcc38e-b18c-4d08-ae9a-75eb5cd2eec2/sold
+`maxies-hidden-ball-trick-japanese-gaia-volcano-1st-edition-78` · checked 2026-12-22 · https://alt.xyz/itm/34fcc38e-b18c-4d08-ae9a-75eb5cd2eec2/sold, https://alt.xyz/itm/fed66ae7-8e54-4a3a-8438-087f466879eb/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-25 at $183
-- **PSA 9**: 1 sale, newest 2026-11-20 at $75
+- **PSA 10**: 16 sales, newest 2026-11-25 at $183
+- **PSA 9**: 3 sales, newest 2026-11-20 at $75
+- **PSA 8**: 1 sale, newest 2026-04-02 at $7
+- **CGC Pristine 10**: 1 sale, newest 2026-04-12 at $118
 
 ## 2014 Pokémon Gaia Volcano 1st Edition Japanese Medicham #36
 `medicham-japanese-gaia-volcano-1st-edition-36` · checked 2026-12-20 · https://alt.xyz/itm/ccb71389-a1d0-4648-98c3-fdabba8f737f/sold
