@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 455434 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 455511 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -93366,9 +93366,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-06-12 at $70
 
 ## 2014 Pokémon XY Rising Fist Japanese 1st Edition Eevee #75
-`eevee-japanese-rising-fist-1st-edition-75` · checked 2026-12-20 · https://alt.xyz/itm/0ef9ccb3-8f69-4210-8e0c-c207d757cf7c/sold
+`eevee-japanese-rising-fist-1st-edition-75` · checked 2026-12-22 · https://alt.xyz/itm/0ef9ccb3-8f69-4210-8e0c-c207d757cf7c/sold, https://alt.xyz/itm/9090b773-c6b7-4252-975a-8ac0135a3d25/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-13 at $125
+- **PSA 10**: 16 sales, newest 2026-12-13 at $125
+- **PSA 9**: 13 sales, newest 2026-10-12 at $26
+- **PSA 8**: 1 sale, newest 2026-04-02 at $4
+- **PSA 7**: 1 sale, newest 2024-03-10 at $8
+- **CGC 10**: 7 sales, newest 2026-06-16 at $33
+- **CGC 9**: 4 sales, newest 2026-10-25 at $10
+- **CGC 7**: 1 sale, newest 2026-11-19 at $12
+- **CGC Pristine 10**: 3 sales, newest 2026-10-13 at $125
 
 ## 2014 Pokémon XY Rising Fist Japanese 1st Edition Holo Sylveon #67
 `sylveon-japanese-rising-fist-1st-edition-holo-67` · checked 2026-12-22 · https://alt.xyz/itm/9d631bb3-33e7-43f8-861d-06bf7d8c9a36/sold, https://alt.xyz/itm/59ce2009-6683-456e-a652-bd27f504b20e/sold
@@ -93895,9 +93902,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-11-18 at $168
 
 ## 2014 Wild Blaze - Xy2 Japanese 1st Edition M Kangaskhan Ex #65
-`m-kangaskhan-ex-japanese-wild-blaze-xy2-1st-edition-65` · checked 2026-12-20 · https://alt.xyz/itm/6b4da26b-0845-49b7-aeaa-6b0e22d0d56d/sold
+`m-kangaskhan-ex-japanese-wild-blaze-xy2-1st-edition-65` · checked 2026-12-22 · https://alt.xyz/itm/6b4da26b-0845-49b7-aeaa-6b0e22d0d56d/sold, https://alt.xyz/itm/279d1add-a2fb-4821-8a2f-ea7e85b4838f/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-10 at $100
+- **PSA 10**: 16 sales, newest 2026-12-10 at $100
+- **PSA 9**: 11 sales, newest 2026-10-08 at $49
+- **PSA 8**: 1 sale, newest 2025-09-18 at $22
+- **CGC 10**: 1 sale, newest 2026-06-14 at $54
+- **CGC 9**: 1 sale, newest 2026-12-06 at $20
+- **CGC 7**: 1 sale, newest 2026-05-03 at $6
+- **BGS 9.5**: 4 sales, newest 2026-06-12 at $100
+- **CGC Pristine 10**: 6 sales, newest 2026-10-11 at $118
 
 ## 2014 Wild Blaze - Xy2 Japanese 1st Edition Magnezone Ex #82
 `magnezone-ex-japanese-wild-blaze-xy2-1st-edition-82` · checked 2026-12-22 · https://alt.xyz/itm/09c3e40c-a648-4adc-bf83-2d1f32a3f805/sold, https://alt.xyz/itm/8b83d471-7a57-4680-9d63-b6fbc22a8dde/sold
