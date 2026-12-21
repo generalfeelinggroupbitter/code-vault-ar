@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 426984 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 427047 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -83188,9 +83188,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2025-03-25 at $83
 
 ## 2012 Pokémon Japanese Black & White Thunder Knuckle 1st Edition Dratini #38
-`dratini-japanese-thunder-knuckle-1st-edition-38` · checked 2026-12-20 · https://alt.xyz/itm/509b4b73-d933-4cc9-91c2-052855c0687e/sold
+`dratini-japanese-thunder-knuckle-1st-edition-38` · checked 2026-12-21 · https://alt.xyz/itm/509b4b73-d933-4cc9-91c2-052855c0687e/sold, https://alt.xyz/itm/59d93b7f-6838-45fa-86aa-1812e2bb3cea/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-02 at $71
+- **PSA 10**: 15 sales, newest 2026-12-02 at $71
+- **PSA 9**: 1 sale, newest 2023-12-17 at $8
+- **PSA 8**: 2 sales, newest 2026-09-27 at $14
+- **CGC 10**: 10 sales, newest 2026-10-21 at $36
+- **CGC 9**: 5 sales, newest 2026-10-25 at $8
+- **CGC Pristine 10**: 3 sales, newest 2026-12-11 at $100
 
 ## 2012 Pokémon Japanese Black & White Thunder Knuckle Thundurus Ex #20
 `thundurus-ex-japanese-thunder-knuckle-20` · checked 2026-12-21 · https://alt.xyz/itm/5a746536-7ae0-4869-b48d-9139613142e3/sold, https://alt.xyz/itm/19d5609e-6e12-4327-8ff3-3ecae61ffd75/sold
@@ -83859,11 +83864,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2026-12-11 at $46
 
 ## 2012 Pokémon Thunder Knuckle 1st Edition Japanese Vaporeon #9
-`vaporeon-japanese-thunder-knuckle-1st-edition-9` · checked 2026-12-20 · https://alt.xyz/itm/8a513e2c-b50d-4742-96b0-8143a521a96b/sold
+`vaporeon-japanese-thunder-knuckle-1st-edition-9` · checked 2026-12-21 · https://alt.xyz/itm/8a513e2c-b50d-4742-96b0-8143a521a96b/sold, https://alt.xyz/itm/c7ce95eb-6e9e-4f28-afc3-6f2fce9bc730/sold
 
-- **PSA 9**: 1 sale, newest 2026-11-17 at $140
-- **CGC 10**: 1 sale, newest 2026-10-29 at $135
+- **PSA 10**: 7 sales, newest 2024-10-07 at $65
+- **PSA 9**: 16 sales, newest 2026-11-17 at $140
+- **PSA 8**: 1 sale, newest 2026-08-06 at $42
+- **PSA 7**: 3 sales, newest 2024-12-29 at $6
+- **CGC 10**: 5 sales, newest 2026-10-29 at $135
 - **CGC 9.5**: 1 sale, newest 2026-10-10 at $55
+- **CGC Authentic**: 1 sale, newest 2026-02-20 at $8
 
 ## 2012 Pokémon Thunder Knuckle Japanese 1st Edition Metagross #27
 `metagross-japanese-thunder-knuckle-1st-edition-27` · checked 2026-12-21 · https://alt.xyz/itm/421693ed-e183-43e1-84d1-4bfab3307157/sold, https://alt.xyz/itm/47fc5b4e-0eb1-47e2-9427-c0a918562fc0/sold
