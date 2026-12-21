@@ -2208,3 +2208,6 @@ genesect-ex-plasma-blast-holo-97 | CGC 9 | $75 | 2024-08-15 | Alt-reported eBay 
 genesect-ex-plasma-blast-holo-97 | PSA 10 | $360 | 2022-04-03 | Alt-reported eBay (best offer) | grade median $7,750 | OPEN
 genesect-ex-plasma-blast-holo-97 | PSA 10 | $356 | 2022-02-20 | Alt-reported eBay (auction) | grade median $7,750 | OPEN
 lugia-ex-102 | CGC 7.5 | $11 | 2025-05-11 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $75 | OPEN
+blastoise-plasma-blast-cosmos-error-16 | PSA 8 | $11 | 2023-09-16 | Alt-reported eBay (auction) | grade median $57 | OPEN
+rayquaza-legendary-treasures-reverse-holo-93 | BGS 8 | $24 | 2024-12-12 | Alt-reported eBay (auction) | grade median $138 | OPEN
+rayquaza-legendary-treasures-reverse-holo-93 | PSA 9 | $13 | 2023-10-23 | Alt-reported eBay (auction) | grade median $53 | OPEN

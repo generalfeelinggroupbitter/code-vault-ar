@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 429978 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 430056 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -84221,16 +84221,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 1 sale, newest 2026-12-14 at $62
 
 ## 2013 Legendary Treasures English Reverse Holo Rayquaza #93
-`rayquaza-legendary-treasures-reverse-holo-93` · checked 2026-12-20 · https://alt.xyz/itm/56e59241-75db-4ce8-8b05-a50e53f44c06/sold
+`rayquaza-legendary-treasures-reverse-holo-93` · checked 2026-12-21 · https://alt.xyz/itm/56e59241-75db-4ce8-8b05-a50e53f44c06/sold, https://alt.xyz/itm/baf5a47d-034f-485f-8358-e207b052eb96/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-01 at $21,000
-- **PSA 9**: 1 sale, newest 2026-09-28 at $1,200
-- **PSA 8**: 2 sales, newest 2026-11-29 at $405
+- **PSA 10**: 3 sales, newest 2026-11-01 at $21,000
+- **PSA 9**: 16 sales, newest 2026-09-28 at $1,200
+- **PSA 8**: 11 sales, newest 2026-11-29 at $405
 - **PSA 7**: 3 sales, newest 2026-12-09 at $155
-- **PSA 6**: 1 sale, newest 2026-11-07 at $128
-- **CGC 8**: 2 sales, newest 2026-11-08 at $115
-- **BGS 8**: 2 sales, newest 2026-10-24 at $288
+- **PSA 6**: 3 sales, newest 2026-11-07 at $128
+- **PSA 5**: 5 sales, newest 2026-08-01 at $70
+- **PSA 4**: 2 sales, newest 2026-08-29 at $50
+- **CGC 9.5**: 1 sale, newest 2024-12-29 at $37
+- **CGC 8.5**: 2 sales, newest 2026-07-06 at $200
+- **CGC 8**: 3 sales, newest 2026-11-08 at $115
+- **CGC 7**: 1 sale, newest 2025-04-16 at $20
+- **BGS 8**: 3 sales, newest 2026-10-24 at $288
 - **CGC 7.5**: 1 sale, newest 2026-11-03 at $114
+- **PSA 8.5**: 2 sales, newest 2023-06-18 at $23
 
 ## 2013 Legendary Treasures English White Kyurem Ex #101
 `white-kyurem-ex-legendary-treasures-101` · checked 2026-12-20 · https://alt.xyz/itm/830549c5-40fd-422e-8f1a-50c5a59e7236/sold
@@ -84366,15 +84372,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 1 sale, newest 2026-10-03 at $269
 
 ## 2013 Pokémon Black & White Plasma Blast Cosmos-Error 2012 Blastoise #16
-`blastoise-plasma-blast-cosmos-error-16` · checked 2026-12-20 · https://alt.xyz/itm/1648dbd7-88e1-4ffc-b8f4-02f0aa95d8ae/sold, https://alt.xyz/itm/4cab43c3-cf2c-424a-8be1-91892bc1aa1b/sold
+`blastoise-plasma-blast-cosmos-error-16` · checked 2026-12-21 · https://alt.xyz/itm/1648dbd7-88e1-4ffc-b8f4-02f0aa95d8ae/sold, https://alt.xyz/itm/4cab43c3-cf2c-424a-8be1-91892bc1aa1b/sold, https://alt.xyz/itm/74f9ed60-5a7d-4252-a36b-5dd897ed4298/sold
 
-- **PSA 10**: 1 sale, newest 2026-09-27 at $21,600
-- **PSA 9**: 1 sale, newest 2026-09-30 at $5,000
-- **PSA 8**: 2 sales, newest 2026-12-06 at $700
-- **PSA 7**: 3 sales, newest 2026-09-25 at $125
-- **PSA 6**: 2 sales, newest 2026-11-05 at $100
-- **PSA 5**: 1 sale, newest 2026-09-25 at $75
-- **SGC 7**: 1 sale, newest 2026-11-14 at $100
+- **PSA 10**: 2 sales, newest 2026-09-27 at $21,600
+- **PSA 9**: 12 sales, newest 2026-09-30 at $5,000
+- **PSA 8**: 13 sales, newest 2026-12-06 at $700
+- **PSA 7**: 9 sales, newest 2026-09-25 at $125
+- **PSA 6**: 4 sales, newest 2026-11-05 at $100
+- **PSA 5**: 3 sales, newest 2026-09-25 at $75
+- **PSA 2**: 3 sales, newest 2026-02-01 at $49
 
 ## 2013 Pokémon Black & White Plasma Blast Lapras-Reverse #17
 `lapras-reverse-plasma-blast-reverse-holo-17` · checked 2026-12-20 · https://alt.xyz/itm/4a93abe1-e0d8-4d7e-ac68-c11d8242ecb0/sold

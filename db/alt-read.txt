@@ -11286,3 +11286,5 @@ espeon-plasma-freeze-reverse-holo-48 | ONEREAD-DONE | 2026-12-21 | replaced 24 s
 genesect-ex-plasma-blast-holo-97 | ONEREAD-DONE | 2026-12-21 | replaced 40 sales (last 12 months + Alt's span per grade) with 109 from Alt; pop 30 grades
 ampharos-promo-cosmos-holo-bw67 | ONEREAD-DONE | 2026-12-21 | replaced 9 sales (last 12 months + Alt's span per grade) with 13 from Alt; pop 10 grades
 lugia-ex-102 | ONEREAD-DONE | 2026-12-21 | replaced 53 sales (last 12 months + Alt's span per grade) with 144 from Alt; pop 32 grades
+blastoise-plasma-blast-cosmos-error-16 | ONEREAD-DONE | 2026-12-21 | replaced 11 sales (last 12 months + Alt's span per grade) with 46 from Alt; pop 10 grades
+rayquaza-legendary-treasures-reverse-holo-93 | ONEREAD-DONE | 2026-12-21 | replaced 13 sales (last 12 months + Alt's span per grade) with 56 from Alt; pop 23 grades
