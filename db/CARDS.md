@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 460429 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 460559 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -96463,10 +96463,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-12-02 at $67
 
 ## 2015 Pokémon XY and Break Promo Japanese Gym Umbreon Night Battle Winner Umbreon #140
-`umbreon-japanese-break-promo-140` · checked 2026-12-20 · https://alt.xyz/itm/45010442-7977-4165-9649-b6522393647c/sold
+`umbreon-japanese-break-promo-140` · checked 2026-12-22 · https://alt.xyz/itm/45010442-7977-4165-9649-b6522393647c/sold, https://alt.xyz/itm/22681078-1500-4ab4-85d3-3901a450ef2a/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-08 at $8,288
-- **PSA 9**: 1 sale, newest 2026-11-15 at $6,300
+- **PSA 10**: 16 sales, newest 2026-12-08 at $8,288
+- **PSA 9**: 3 sales, newest 2026-11-15 at $6,300
+- **PSA 8**: 1 sale, newest 2026-06-10 at $4,799
+- **BGS 10**: 1 sale, newest 2026-08-02 at $15,600
+- **BGS 9.5**: 1 sale, newest 2025-05-25 at $1,890
+- **CGC Pristine 10**: 5 sales, newest 2026-10-29 at $10,033
 
 ## 2015 Pokémon XY Bandit Ring Japanese 1st Edition Holo Gyarados #021
 `gyarados-japanese-bandit-ring-1st-edition-holo-21` · checked 2026-12-20 · https://alt.xyz/itm/1174ebce-9468-40b7-8da9-861e21042057/sold
@@ -98935,14 +98939,33 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-10-06 at $55
 
 ## 2015 Pokémon XY Special Box Promo Japanese Holo Pretend Gyarados Pikachu #151
-`pretend-gyarados-pikachu-japanese-special-box-promo-holo-151` · checked 2026-12-20 · https://alt.xyz/itm/df1c89fd-d203-435f-8efc-6bee11e9fbbc/sold
+`pretend-gyarados-pikachu-japanese-special-box-promo-holo-151` · checked 2026-12-22 · https://alt.xyz/itm/df1c89fd-d203-435f-8efc-6bee11e9fbbc/sold, https://alt.xyz/itm/659866ee-366d-4903-af9c-122a118b7ce7/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-19 at $12,000
-- **PSA 9**: 2 sales, newest 2026-11-08 at $5,040
-- **PSA 8**: 3 sales, newest 2026-12-14 at $5,392
-- **PSA 1**: 1 sale, newest 2026-10-18 at $3,806
-- **BGS 10**: 2 sales, newest 2026-10-19 at $13,232
-- **BGS 8.5**: 1 sale, newest 2026-11-14 at $4,120
+- **PSA 10**: 14 sales, newest 2026-12-19 at $13,200
+- **PSA 9**: 15 sales, newest 2026-12-20 at $5,428
+- **PSA 8**: 11 sales, newest 2026-12-14 at $5,392
+- **PSA 7**: 6 sales, newest 2026-06-18 at $4,350
+- **PSA 6**: 2 sales, newest 2026-07-30 at $3,026
+- **PSA 5**: 2 sales, newest 2026-06-25 at $3,400
+- **PSA 4**: 4 sales, newest 2026-07-03 at $4,500
+- **PSA 1**: 2 sales, newest 2026-10-18 at $3,806
+- **CGC 10**: 9 sales, newest 2026-09-06 at $6,300
+- **CGC 9.5**: 1 sale, newest 2025-05-08 at $2,325
+- **CGC 8.5**: 1 sale, newest 2024-06-28 at $1,350
+- **CGC 8**: 2 sales, newest 2023-12-16 at $1,716
+- **BGS 10**: 12 sales, newest 2026-12-17 at $11,700
+- **BGS 9.5**: 13 sales, newest 2026-06-04 at $8,564
+- **BGS 9**: 1 sale, newest 2023-11-02 at $1,500
+- **BGS 8.5**: 2 sales, newest 2026-11-14 at $4,120
+- **BGS 7.5**: 1 sale, newest 2022-08-31 at $750
+- **BGS Black Label 10**: 6 sales, newest 2026-07-12 at $120,000
+- **CGC 5.5**: 1 sale, newest 2025-05-25 at $1,680
+- **CGC Authentic**: 2 sales, newest 2025-11-23 at $1,469
+- **CGC Pristine 10**: 15 sales, newest 2026-12-16 at $8,100
+- **PSA 5.5**: 1 sale, newest 2025-12-01 at $2,719
+- **PSA 8.5**: 1 sale, newest 2026-07-07 at $5,320
+- **PSA Authentic**: 6 sales, newest 2026-04-01 at $3,400
+- **SGC 9.5**: 2 sales, newest 2026-06-22 at $3,252
 
 ## 2015 Power Pokémon Card Game XY M Master Deck Style Build Box Japanese Charizard Ex #001
 `charizard-ex-japanese-power-1` · checked 2026-12-20 · https://alt.xyz/itm/6f5aeeba-f1b7-4d6d-8f2d-d8ce827ad5cc/sold
