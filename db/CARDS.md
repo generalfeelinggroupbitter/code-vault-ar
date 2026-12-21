@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 436230 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 436342 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -85253,15 +85253,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-08-22 at $2,000
 
 ## 2013 Pokémon Black and White Legendary Treasures Radiant Collection Growlithe #RC4
-`growlithe-legendary-treasures-rc4` · checked 2026-12-20 · https://alt.xyz/itm/1d59dc2a-8f56-4f08-a359-323dcb557bcc/sold
+`growlithe-legendary-treasures-rc4` · checked 2026-12-21 · https://alt.xyz/itm/1d59dc2a-8f56-4f08-a359-323dcb557bcc/sold, https://alt.xyz/itm/09229f37-fc51-450f-8f9d-20dfeeac7150/sold
 
-- **PSA 9**: 2 sales, newest 2026-10-26 at $350
-- **PSA 8**: 10 sales, newest 2026-12-17 at $109
-- **PSA 7**: 2 sales, newest 2026-12-18 at $65
-- **CGC 10**: 2 sales, newest 2026-12-06 at $186
-- **CGC 9**: 4 sales, newest 2026-12-17 at $100
-- **CGC 8.5**: 1 sale, newest 2026-10-19 at $65
-- **CGC 8**: 1 sale, newest 2026-11-21 at $59
+- **PSA 10**: 3 sales, newest 2026-03-29 at $2,375
+- **PSA 9**: 15 sales, newest 2026-10-26 at $350
+- **PSA 8**: 16 sales, newest 2026-12-17 at $109
+- **PSA 7**: 14 sales, newest 2026-12-18 at $65
+- **PSA 6**: 10 sales, newest 2026-11-03 at $34
+- **PSA 5**: 4 sales, newest 2026-08-18 at $16
+- **PSA 4**: 1 sale, newest 2023-05-04 at $10
+- **PSA 3**: 1 sale, newest 2026-03-15 at $17
+- **PSA 2**: 1 sale, newest 2026-10-11 at $38
+- **PSA 1**: 2 sales, newest 2026-07-28 at $110
+- **CGC 10**: 4 sales, newest 2026-12-06 at $186
+- **CGC 9.5**: 1 sale, newest 2026-02-28 at $99
+- **CGC 9**: 16 sales, newest 2026-12-17 at $100
+- **CGC 8.5**: 11 sales, newest 2026-10-25 at $49
+- **CGC 8**: 9 sales, newest 2026-11-21 at $59
+- **CGC 7**: 1 sale, newest 2025-08-24 at $10
+- **BGS 9**: 1 sale, newest 2023-09-25 at $100
+- **CGC 6**: 1 sale, newest 2025-08-24 at $10
+- **CGC 6.5**: 2 sales, newest 2025-11-27 at $15
+- **CGC 7.5**: 3 sales, newest 2026-01-18 at $11
+- **CGC Authentic**: 5 sales, newest 2026-09-06 at $20
+- **PSA 8.5**: 1 sale, newest 2026-07-27 at $50
 
 ## 2013 Pokémon Black and White Legendary Treasures Radiant Collection Holo Meloetta Ex #RC25
 `meloetta-ex-legendary-treasures-radiant-collection-holo-rc25` · checked 2026-12-21 · https://alt.xyz/itm/1eb888dd-9bec-4927-8fd3-0e35244013e0/sold, https://alt.xyz/itm/52b55b5c-c609-4853-91ee-c7f8e5294d95/sold
@@ -87279,9 +87294,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-03-26 at $11
 
 ## 2013 Pokémon Ex Battle Boost 1st Edition Japanese Riolu #63
-`riolu-japanese-ex-battle-boost-1st-edition-63` · checked 2026-12-20 · https://alt.xyz/itm/8b586ce3-4fce-4116-b9ff-5d990fd8c4a8/sold
+`riolu-japanese-ex-battle-boost-1st-edition-63` · checked 2026-12-21 · https://alt.xyz/itm/8b586ce3-4fce-4116-b9ff-5d990fd8c4a8/sold, https://alt.xyz/itm/b173c42c-6b17-48b6-8cc2-fa6a846267cf/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-16 at $200
+- **PSA 10**: 8 sales, newest 2026-11-16 at $1,000
+- **PSA 9**: 2 sales, newest 2026-06-04 at $14
+- **CGC 10**: 3 sales, newest 2026-10-11 at $19
+- **CGC 9**: 2 sales, newest 2026-07-05 at $13
 
 ## 2013 Pokémon Ex Battle Boost Japanese 1st Edition Gyarados #23
 `gyarados-japanese-ex-battle-boost-1st-edition-23` · checked 2026-12-20 · https://alt.xyz/itm/56bc3211-bae4-405b-81ce-aca4230a903d/sold

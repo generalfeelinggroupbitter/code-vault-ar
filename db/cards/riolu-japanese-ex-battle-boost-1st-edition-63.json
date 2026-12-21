@@ -16,8 +16,8 @@
   {
    "d": "2026-11-16",
    "g": "PSA 10",
-   "usd": 200,
-   "v": "Alt-reported eBay (auction)"
+   "usd": 1000,
+   "v": "Alt-reported eBay (best offer)"
   },
   {
    "d": "2026-11-16",
@@ -28,16 +28,115 @@
   {
    "d": "2026-11-16",
    "g": "PSA 10",
-   "usd": 1000,
+   "usd": 200,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-10-11",
+   "g": "CGC 10",
+   "usd": 19,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-08-16",
+   "g": "CGC 10",
+   "usd": 16,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-07-05",
+   "g": "CGC 9",
+   "usd": 13,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-06-04",
+   "g": "PSA 9",
+   "usd": 14,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-02-02",
+   "g": "PSA 9",
+   "usd": 8,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2025-11-21",
+   "g": "PSA 10",
+   "usd": 79,
    "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2025-10-20",
+   "g": "CGC 9",
+   "usd": 3,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2025-09-28",
+   "g": "CGC 10",
+   "usd": 14,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2024-10-13",
+   "g": "PSA 10",
+   "usd": 15,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2023-10-26",
+   "g": "PSA 10",
+   "usd": 73,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2023-09-03",
+   "g": "PSA 10",
+   "usd": 33,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2023-06-16",
+   "g": "PSA 10",
+   "usd": 36,
+   "v": "Alt-reported eBay (auction)"
   }
  ],
  "searched": [
   "Alt"
  ],
  "sources": [
-  "https://alt.xyz/itm/8b586ce3-4fce-4116-b9ff-5d990fd8c4a8/sold"
+  "https://alt.xyz/itm/8b586ce3-4fce-4116-b9ff-5d990fd8c4a8/sold",
+  "https://alt.xyz/itm/b173c42c-6b17-48b6-8cc2-fa6a846267cf/sold"
  ],
  "note": "Era sweep 2013 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
- "asOf": "2026-12-20"
+ "asOf": "2026-12-21",
+ "pop": [
+  [
+   "PSA 10",
+   19
+  ],
+  [
+   "PSA 9",
+   6
+  ],
+  [
+   "CGC 10",
+   3
+  ],
+  [
+   "CGC 9",
+   3
+  ],
+  [
+   "CGC 8",
+   2
+  ],
+  [
+   "CGC Authentic",
+   1
+  ]
+ ]
 }

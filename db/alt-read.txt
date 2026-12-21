@@ -11409,3 +11409,5 @@ emolga-japanese-promo-holo-236 | ONEREAD-DONE | 2026-12-21 | replaced 5 sales (l
 blastoise-ex-japanese-collection-xy1-red-1st-edition-61 | ONEREAD-DONE | 2026-12-21 | replaced 28 sales (last 12 months + Alt's span per grade) with 68 from Alt; pop 30 grades
 rayquaza-japanese-ex-battle-boost-1st-edition-77 | ONEREAD-DONE | 2026-12-21 | replaced 8 sales (last 12 months + Alt's span per grade) with 46 from Alt; pop 14 grades
 white-kyurem-ex-legendary-treasures-101 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 55 from Alt; pop 26 grades
+riolu-japanese-ex-battle-boost-1st-edition-63 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 15 from Alt; pop 6 grades
+growlithe-legendary-treasures-rc4 | ONEREAD-DONE | 2026-12-21 | replaced 22 sales (last 12 months + Alt's span per grade) with 122 from Alt; pop 35 grades
