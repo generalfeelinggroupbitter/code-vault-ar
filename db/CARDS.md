@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 456205 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 456316 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -92520,11 +92520,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-05-03 at $8
 
 ## 2014 Pokémon XY Phantom Forces Cosmos Holo Crobat #33
-`crobat-phantom-forces-cosmos-holo-33` · checked 2026-12-20 · https://alt.xyz/itm/a5ff16d8-410e-49c0-9436-fec5c7ca1d4d/sold
+`crobat-phantom-forces-cosmos-holo-33` · checked 2026-12-22 · https://alt.xyz/itm/a5ff16d8-410e-49c0-9436-fec5c7ca1d4d/sold, https://alt.xyz/itm/a9fbe9fc-d857-48ba-bdf0-66acbd17cf5d/sold
 
-- **PSA 8**: 1 sale, newest 2026-11-20 at $100
-- **PSA 7**: 1 sale, newest 2026-12-10 at $112
-- **PSA 6**: 1 sale, newest 2026-11-16 at $55
+- **PSA 10**: 1 sale, newest 2025-04-19 at $350
+- **PSA 9**: 15 sales, newest 2025-12-04 at $43
+- **PSA 8**: 16 sales, newest 2026-11-20 at $100
+- **PSA 7**: 4 sales, newest 2026-12-10 at $112
+- **PSA 6**: 2 sales, newest 2026-11-16 at $55
+- **CGC 10**: 1 sale, newest 2024-09-13 at $100
+- **CGC 9**: 1 sale, newest 2026-01-12 at $21
+- **CGC 8.5**: 3 sales, newest 2026-08-02 at $7
+- **CGC 8**: 4 sales, newest 2026-11-01 at $18
+- **CGC 5.5**: 1 sale, newest 2026-10-19 at $7
 
 ## 2014 Pokémon XY Phantom Forces Gengar EX #34/119
 `gengar-ex-phantom-forces-34` · checked 2026-12-16 · Alt, eBay (3-year), Goldin, Heritage, Fanatics, https://alt.xyz/itm/5356dac6-db99-4ebf-b50f-7a7f011f25c5/sold
@@ -92579,11 +92586,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 2 sales, newest 2026-10-07 at $5
 
 ## 2014 Pokémon XY Phantom Forces Holo Az #117
-`az-phantom-forces-holo-117` · checked 2026-12-20 · https://alt.xyz/itm/9ede8eee-e34b-48f3-af30-cfa3ed4349d3/sold
+`az-phantom-forces-holo-117` · checked 2026-12-22 · https://alt.xyz/itm/9ede8eee-e34b-48f3-af30-cfa3ed4349d3/sold, https://alt.xyz/itm/f9345860-2d28-43de-af40-9efd59181d14/sold
 
-- **PSA 9**: 2 sales, newest 2026-10-20 at $110
-- **PSA 8**: 1 sale, newest 2026-12-02 at $59
-- **PSA 5**: 1 sale, newest 2026-11-27 at $50
+- **PSA 10**: 4 sales, newest 2025-08-30 at $1,800
+- **PSA 9**: 15 sales, newest 2026-10-20 at $110
+- **PSA 8**: 16 sales, newest 2026-12-18 at $41
+- **PSA 7**: 10 sales, newest 2026-11-28 at $41
+- **PSA 6**: 7 sales, newest 2026-03-27 at $22
+- **PSA 5**: 2 sales, newest 2026-11-27 at $50
+- **PSA 4**: 1 sale, newest 2026-10-21 at $29
+- **PSA 1**: 1 sale, newest 2026-06-19 at $100
+- **CGC 9**: 1 sale, newest 2026-02-14 at $85
+- **CGC 8.5**: 1 sale, newest 2025-04-01 at $12
+- **CGC 8**: 3 sales, newest 2026-12-12 at $35
+- **CGC 7**: 1 sale, newest 2026-08-02 at $11
+- **BGS 8.5**: 1 sale, newest 2025-09-28 at $32
+- **CGC 4**: 1 sale, newest 2026-11-30 at $4
+- **CGC 4.5**: 1 sale, newest 2026-04-19 at $12
+- **CGC 6**: 2 sales, newest 2026-12-06 at $6
+- **CGC 7.5**: 2 sales, newest 2025-04-12 at $18
+- **CGC Pristine 10**: 1 sale, newest 2024-10-13 at $690
 
 ## 2014 Pokémon XY Phantom Forces Holo Dialga Ex #122
 `dialga-ex-phantom-forces-holo-122` · checked 2026-12-21 · https://alt.xyz/itm/69a89234-3431-4a80-97c4-571b311944a6/sold, https://alt.xyz/itm/81e005a2-6ed7-4d6c-98ca-e8887fbe10d9/sold
