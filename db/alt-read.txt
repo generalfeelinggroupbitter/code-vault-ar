@@ -11571,3 +11571,5 @@ m-venusaur-ex-japanese-1st-edition-2 | ONEREAD-DONE | 2026-12-21 | replaced 4 sa
 kyurem-ex-japanese-battle-boost-1st-edition-36 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 17 from Alt; pop 5 grades
 charmander-legendary-treasures-reverse-holo-17 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 19 from Alt; pop 16 grades
 kabuto-omanyte-japanese-hanafuda-2013 | ONEREAD-DONE | 2026-12-21 | replaced 13 sales (last 12 months + Alt's span per grade) with 55 from Alt; pop 8 grades
+electabuzz-scyther-japanese-hanafuda-2013 | ONEREAD-DONE | 2026-12-21 | replaced 12 sales (last 12 months + Alt's span per grade) with 55 from Alt; pop 10 grades
+krookodile-ex-japanese-promo-44 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 12 from Alt; pop 11 grades

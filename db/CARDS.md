@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 441375 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 441428 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -88009,11 +88009,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-11-28 at $53
 
 ## 2013 Pokémon Hanafuda (2013) Japanese July Electabuzz/Scyther
-`electabuzz-scyther-japanese-hanafuda-2013` · checked 2026-12-20 · https://alt.xyz/itm/3f9c9fcb-035d-40c4-bbca-672661297756/sold
+`electabuzz-scyther-japanese-hanafuda-2013` · checked 2026-12-21 · https://alt.xyz/itm/3f9c9fcb-035d-40c4-bbca-672661297756/sold, https://alt.xyz/itm/97291434-bcaf-41d7-bd12-32f58de34524/sold
 
-- **PSA 10**: 9 sales, newest 2026-12-06 at $81
-- **PSA 9**: 2 sales, newest 2026-12-18 at $65
-- **CGC 10**: 1 sale, newest 2026-11-08 at $86
+- **PSA 10**: 16 sales, newest 2026-12-06 at $81
+- **PSA 9**: 14 sales, newest 2026-12-18 at $65
+- **PSA 8**: 3 sales, newest 2026-04-21 at $55
+- **PSA 6**: 2 sales, newest 2025-10-10 at $18
+- **PSA 1**: 1 sale, newest 2024-08-14 at $21
+- **CGC 10**: 9 sales, newest 2026-11-08 at $86
+- **CGC Pristine 10**: 10 sales, newest 2026-09-15 at $110
 
 ## 2013 Pokémon Hanafuda (2013) Japanese July Exeggcute/Rhyhorn
 `exeggcute-rhyhorn-japanese-hanafuda-2013` · checked 2026-12-20 · https://alt.xyz/itm/3f6e3f60-6bf2-4d15-8d93-b13d706e4778/sold
@@ -88823,9 +88827,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 6 sales, newest 2026-10-23 at $603
 
 ## 2013 Pokémon XY Japanese Promos Krookodile Ex #044XYP
-`krookodile-ex-japanese-promo-44` · checked 2026-12-20 · https://alt.xyz/itm/03e9db4a-c51b-4295-8118-be55fae076b0/sold
+`krookodile-ex-japanese-promo-44` · checked 2026-12-21 · https://alt.xyz/itm/03e9db4a-c51b-4295-8118-be55fae076b0/sold, https://alt.xyz/itm/5fcbe570-805e-4a0b-8e83-397054f9dcb8/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-19 at $164
+- **PSA 10**: 7 sales, newest 2026-11-21 at $135
+- **PSA 9**: 1 sale, newest 2025-10-10 at $35
+- **CGC 10**: 1 sale, newest 2026-10-18 at $32
+- **BGS 9**: 1 sale, newest 2024-01-02 at $13
+- **CGC 7.5**: 1 sale, newest 2026-05-03 at $7
+- **CGC Pristine 10**: 1 sale, newest 2026-04-12 at $49
 
 ## 2013 Pokémon XY Japanese Promos Lass's Special #289XYP
 `lasss-special-japanese-promo-289` · checked 2026-12-21 · https://alt.xyz/itm/6927f99a-e74f-4b3b-8b33-4c0173936e0e/sold, https://alt.xyz/itm/5e8c65f9-b6b4-4fa8-a0fa-fe340e9ea904/sold
