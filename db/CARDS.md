@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 445109 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 445260 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -91938,13 +91938,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 5 sales, newest 2026-10-18 at $69
 
 ## 2014 Pokémon XY Skarmory Ex #145
-`skarmory-ex-145` · checked 2026-12-20 · https://alt.xyz/itm/b405b267-50ca-4c39-868c-1e2b42a27499/sold
+`skarmory-ex-145` · checked 2026-12-21 · https://alt.xyz/itm/b405b267-50ca-4c39-868c-1e2b42a27499/sold, https://alt.xyz/itm/821a2e89-29ae-403a-9e2e-b98b90049d54/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-22 at $22,800
-- **PSA 9**: 6 sales, newest 2026-12-07 at $106
-- **PSA 8**: 6 sales, newest 2026-11-17 at $108
-- **PSA 7**: 1 sale, newest 2026-11-27 at $90
-- **PSA 1**: 3 sales, newest 2026-12-18 at $67
+- **PSA 10**: 3 sales, newest 2026-10-22 at $22,800
+- **PSA 9**: 15 sales, newest 2026-12-07 at $106
+- **PSA 8**: 16 sales, newest 2026-11-17 at $108
+- **PSA 7**: 10 sales, newest 2026-11-30 at $41
+- **PSA 6**: 4 sales, newest 2026-10-13 at $31
+- **PSA 5**: 1 sale, newest 2025-12-26 at $18
+- **PSA 3**: 1 sale, newest 2024-08-25 at $7
+- **PSA 1**: 4 sales, newest 2026-12-18 at $73
+- **CGC 9**: 1 sale, newest 2026-07-06 at $50
+- **CGC 8.5**: 15 sales, newest 2026-11-11 at $49
+- **CGC 8**: 7 sales, newest 2026-10-18 at $25
+- **CGC 7**: 1 sale, newest 2025-07-04 at $20
+- **CGC 4.5**: 1 sale, newest 2026-12-06 at $6
+- **CGC 5.5**: 1 sale, newest 2026-12-13 at $8
+- **CGC 7.5**: 2 sales, newest 2026-08-30 at $23
+- **CGC Authentic**: 1 sale, newest 2026-08-23 at $11
 
 ## 2014 Pokémon XY Tidal Storm Japanese 1st Edition Kyogre Ex #72
 `kyogre-ex-japanese-tidal-storm-1st-edition-72` · checked 2026-12-20 · https://alt.xyz/itm/4c85d053-9f29-440e-abf4-f02d1a9aea27/sold
@@ -92061,17 +92072,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-11-16 at $80
 
 ## 2014 Pokémon XY Xerneas Ex #146
-`xerneas-ex-146` · checked 2026-12-20 · https://alt.xyz/itm/f4cb09b8-2ff5-4c40-b190-9198984f8862/sold
+`xerneas-ex-146` · checked 2026-12-21 · https://alt.xyz/itm/f4cb09b8-2ff5-4c40-b190-9198984f8862/sold, https://alt.xyz/itm/3db62a48-cf96-42c1-9bec-5cd6e632d687/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-13 at $25,100
-- **PSA 9**: 8 sales, newest 2026-12-19 at $801
-- **PSA 8**: 5 sales, newest 2026-12-14 at $320
-- **PSA 7**: 4 sales, newest 2026-11-30 at $175
-- **PSA 5**: 1 sale, newest 2026-10-13 at $50
-- **PSA 1**: 1 sale, newest 2026-10-31 at $108
-- **CGC 8.5**: 2 sales, newest 2026-10-12 at $189
-- **CGC 8**: 1 sale, newest 2026-09-28 at $206
-- **CGC 7.5**: 1 sale, newest 2026-09-27 at $54
+- **PSA 10**: 10 sales, newest 2026-12-13 at $25,100
+- **PSA 9**: 15 sales, newest 2026-12-19 at $801
+- **PSA 8**: 15 sales, newest 2026-12-14 at $320
+- **PSA 7**: 16 sales, newest 2026-11-30 at $175
+- **PSA 6**: 11 sales, newest 2026-05-27 at $60
+- **PSA 5**: 5 sales, newest 2026-10-13 at $50
+- **PSA 3**: 1 sale, newest 2026-07-19 at $24
+- **PSA 1**: 3 sales, newest 2026-10-31 at $108
+- **CGC 9**: 2 sales, newest 2024-08-31 at $48
+- **CGC 8.5**: 15 sales, newest 2026-10-12 at $189
+- **CGC 8**: 6 sales, newest 2026-09-28 at $206
+- **CGC 7**: 1 sale, newest 2026-07-17 at $70
+- **BGS 9**: 1 sale, newest 2022-11-13 at $41
+- **BGS 8.5**: 1 sale, newest 2025-12-11 at $50
+- **CGC 4.5**: 1 sale, newest 2024-07-07 at $7
+- **CGC 6**: 1 sale, newest 2026-11-29 at $43
+- **CGC 7.5**: 2 sales, newest 2026-09-27 at $54
+- **CGC Authentic**: 3 sales, newest 2026-09-27 at $22
 - **PSA 8.5**: 1 sale, newest 2026-11-04 at $193
 
 ## 2014 Pokémon XY Xerneas Ex #97
