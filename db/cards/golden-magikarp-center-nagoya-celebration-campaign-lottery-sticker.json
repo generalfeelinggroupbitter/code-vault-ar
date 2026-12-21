@@ -31,14 +31,55 @@
    "g": "PSA 10",
    "usd": 1800,
    "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2025-02-16",
+   "g": "PSA 5",
+   "usd": 110,
+   "v": "Alt-reported eBay (best offer)"
   }
  ],
  "searched": [
   "Alt"
  ],
  "sources": [
-  "https://alt.xyz/itm/1feefd77-ae15-4dab-8bd9-72f91dd865f2/sold"
+  "https://alt.xyz/itm/1feefd77-ae15-4dab-8bd9-72f91dd865f2/sold",
+  "https://alt.xyz/itm/bd5c12be-9853-41fe-80ee-8a1c6855fb96/sold"
  ],
  "note": "Era sweep 2013 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
- "asOf": "2026-12-20"
+ "asOf": "2026-12-21",
+ "pop": [
+  [
+   "PSA 10",
+   3
+  ],
+  [
+   "PSA 9",
+   3
+  ],
+  [
+   "PSA 8",
+   2
+  ],
+  [
+   "PSA 7",
+   1
+  ],
+  [
+   "PSA 6",
+   5
+  ],
+  [
+   "PSA 5",
+   2
+  ],
+  [
+   "PSA 4",
+   1
+  ],
+  [
+   "PSA 3",
+   1
+  ]
+ ]
 }

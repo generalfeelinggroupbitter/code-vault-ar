@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 434260 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 434320 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -86049,10 +86049,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 8.5**: 1 sale, newest 2025-01-08 at $120
 
 ## 2013 Pokémon Black and White Plasma Freeze Holo Latias Ex #85
-`latias-ex-plasma-freeze-holo-85` · checked 2026-12-20 · https://alt.xyz/itm/ecddb4de-c228-48cf-8861-0e9f12462944/sold
+`latias-ex-plasma-freeze-holo-85` · checked 2026-12-21 · https://alt.xyz/itm/ecddb4de-c228-48cf-8861-0e9f12462944/sold, https://alt.xyz/itm/03ceda0f-6d6e-441a-a2d5-594db7c54aee/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-13 at $2,500
-- **PSA 9**: 2 sales, newest 2026-09-30 at $143
+- **PSA 10**: 11 sales, newest 2026-10-13 at $2,500
+- **PSA 9**: 15 sales, newest 2026-09-30 at $143
+- **PSA 8**: 11 sales, newest 2026-04-18 at $30
+- **PSA 7**: 5 sales, newest 2026-04-25 at $17
+- **PSA 6**: 5 sales, newest 2026-05-10 at $16
+- **CGC 10**: 1 sale, newest 2025-02-08 at $39
+- **CGC 9.5**: 1 sale, newest 2024-07-22 at $37
+- **CGC 9**: 3 sales, newest 2025-06-08 at $23
+- **CGC 8.5**: 3 sales, newest 2026-09-28 at $30
+- **CGC 8**: 3 sales, newest 2026-03-11 at $27
+- **CGC 7**: 2 sales, newest 2026-10-11 at $31
+- **CGC 6.5**: 1 sale, newest 2026-03-06 at $7
+- **CGC 7.5**: 2 sales, newest 2026-09-06 at $13
 
 ## 2013 Pokémon Black and White Plasma Freeze Holo Latios Ex #113
 `latios-ex-plasma-freeze-holo-113` · checked 2026-12-21 · https://alt.xyz/itm/e5d96c76-5856-4aa7-af55-263f2860e436/sold, https://alt.xyz/itm/77a034a9-fb57-47ef-a069-5f1e99a27ae9/sold
@@ -86932,9 +86943,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-06 at $650
 
 ## 2013 Pokémon Center Nagoya Celebration Campaign Golden Magikarp Lottery Sticker Golden Magikarp
-`golden-magikarp-center-nagoya-celebration-campaign-lottery-sticker` · checked 2026-12-20 · https://alt.xyz/itm/1feefd77-ae15-4dab-8bd9-72f91dd865f2/sold
+`golden-magikarp-center-nagoya-celebration-campaign-lottery-sticker` · checked 2026-12-21 · https://alt.xyz/itm/1feefd77-ae15-4dab-8bd9-72f91dd865f2/sold, https://alt.xyz/itm/bd5c12be-9853-41fe-80ee-8a1c6855fb96/sold
 
 - **PSA 10**: 2 sales, newest 2026-10-14 at $2,500
+- **PSA 5**: 1 sale, newest 2025-02-16 at $110
 - **PSA 4**: 1 sale, newest 2026-12-11 at $51
 
 ## 2013 Pokémon Collection X 1st Edition Japanese Raichu #23

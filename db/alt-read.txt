@@ -11367,3 +11367,5 @@ jirachi-japanese-megalo-cannon-79 | ONEREAD-DONE | 2026-12-21 | replaced 5 sales
 charizard-legendary-treasures-promo-cosmos-holo-19 | ONEREAD-DONE | 2026-12-21 | replaced 69 sales (last 12 months + Alt's span per grade) with 246 from Alt; pop 40 grades
 dragonite-plasma-freeze-promo-cosmos-holo-83 | ONEREAD-DONE | 2026-12-21 | replaced 20 sales (last 12 months + Alt's span per grade) with 78 from Alt; pop 26 grades
 tornadus-ex-plasma-freeze-114 | ONEREAD-DONE | 2026-12-21 | replaced 27 sales (last 12 months + Alt's span per grade) with 88 from Alt; pop 31 grades
+latias-ex-plasma-freeze-holo-85 | ONEREAD-DONE | 2026-12-21 | replaced 4 sales (last 12 months + Alt's span per grade) with 63 from Alt; pop 24 grades
+golden-magikarp-center-nagoya-celebration-campaign-lottery-sticker | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 4 from Alt; pop 8 grades
