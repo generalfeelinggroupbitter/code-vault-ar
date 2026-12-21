@@ -11726,3 +11726,5 @@ pikachu-outbreak-japanese-promo-70 | ONEREAD-DONE | 2026-12-21 | replaced 22 sal
 dragonite-ex-furious-fists-holo-74 | ONEREAD-DONE | 2026-12-21 | replaced 22 sales (last 12 months + Alt's span per grade) with 141 from Alt; pop 37 grades
 m-gengar-ex-japanese-phantom-gate-1st-edition-97 | ONEREAD-DONE | 2026-12-21 | replaced 5 sales (last 12 months + Alt's span per grade) with 38 from Alt; pop 15 grades
 m-charizard-ex-flashfire-promo-69 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 14 from Alt; pop 10 grades
+primal-groudon-ex-japanese-5-gaia-volcano-74 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 21 from Alt; pop 16 grades
+pikachu-outbreak-japanese-promo-68 | ONEREAD-DONE | 2026-12-21 | replaced 19 sales (last 12 months + Alt's span per grade) with 87 from Alt; pop 14 grades

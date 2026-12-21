@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 449228 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 449314 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -90407,10 +90407,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-10-25 at $140
 
 ## 2014 Pokémon XY 5 Gaia Volcano Unlimited Japanese Primal Groudon Ex #74
-`primal-groudon-ex-japanese-5-gaia-volcano-74` · checked 2026-12-20 · https://alt.xyz/itm/8bc2a9ac-4ab0-4c7b-a545-e87d791be970/sold
+`primal-groudon-ex-japanese-5-gaia-volcano-74` · checked 2026-12-21 · https://alt.xyz/itm/8bc2a9ac-4ab0-4c7b-a545-e87d791be970/sold, https://alt.xyz/itm/8357b9d9-251d-490c-86c4-c949ce8b736b/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-29 at $2,190
-- **PSA 9**: 1 sale, newest 2026-10-07 at $650
+- **PSA 10**: 15 sales, newest 2026-11-29 at $2,190
+- **PSA 9**: 6 sales, newest 2026-10-07 at $650
 
 ## 2014 Pokémon XY 5 Gaia Volcano Unlimited Japanese Teammates #77
 `teammates-japanese-5-gaia-volcano-77` · checked 2026-12-20 · https://alt.xyz/itm/40b1071c-2c33-48c0-a5c5-d8657f010ad3/sold
@@ -92155,14 +92155,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 2 sales, newest 2026-07-14 at $305
 
 ## 2014 Pokémon XY Promo Japanese Pikachu Outbreak! #068XYP
-`pikachu-outbreak-japanese-promo-68` · checked 2026-12-20 · https://alt.xyz/itm/e55cdce7-91fc-4148-98f6-1d0110adc74d/sold
+`pikachu-outbreak-japanese-promo-68` · checked 2026-12-21 · https://alt.xyz/itm/e55cdce7-91fc-4148-98f6-1d0110adc74d/sold, https://alt.xyz/itm/9a0e1ead-f2b5-4ece-9085-c507a20d269e/sold
 
-- **PSA 10**: 6 sales, newest 2026-11-28 at $1,825
-- **PSA 9**: 1 sale, newest 2026-11-11 at $531
-- **PSA 8**: 5 sales, newest 2026-11-29 at $225
-- **PSA 7**: 2 sales, newest 2026-11-22 at $159
-- **PSA 6**: 3 sales, newest 2026-12-07 at $193
+- **PSA 10**: 16 sales, newest 2026-11-28 at $1,825
+- **PSA 9**: 15 sales, newest 2026-11-11 at $531
+- **PSA 8**: 15 sales, newest 2026-11-29 at $225
+- **PSA 7**: 7 sales, newest 2026-11-22 at $159
+- **PSA 6**: 16 sales, newest 2026-12-07 at $193
+- **PSA 5**: 9 sales, newest 2025-11-02 at $50
+- **PSA 4**: 4 sales, newest 2026-09-05 at $178
+- **PSA 3**: 2 sales, newest 2026-02-28 at $95
 - **PSA 1**: 2 sales, newest 2026-12-18 at $145
+- **PSA Authentic**: 1 sale, newest 2024-09-15 at $39
 
 ## 2014 Pokémon XY Promo Japanese Pikachu Outbreak! #069XYP
 `pikachu-outbreak-japanese-promo-69` · checked 2026-12-21 · https://alt.xyz/itm/252a61e8-a844-4276-9096-79b7d75f3065/sold, https://alt.xyz/itm/fde2184f-d3d1-4d25-a852-73165645bdd0/sold
