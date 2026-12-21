@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 432557 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 432687 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -84250,11 +84250,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-12-13 at $263
 
 ## 2013 Megalo Cannon - Bw9 Japanese Super Rare Holo Palkia #81
-`palkia-japanese-megalo-cannon-bw9-holo-81` · checked 2026-12-20 · https://alt.xyz/itm/5d2a2052-0000-42e2-a47e-4afa46407312/sold
+`palkia-japanese-megalo-cannon-bw9-holo-81` · checked 2026-12-21 · https://alt.xyz/itm/5d2a2052-0000-42e2-a47e-4afa46407312/sold, https://alt.xyz/itm/8caf3050-1761-4458-8de5-c839b9d0c9c2/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-27 at $2,800
-- **PSA 9**: 1 sale, newest 2026-11-29 at $449
-- **PSA 1**: 2 sales, newest 2026-12-12 at $105
+- **PSA 10**: 16 sales, newest 2026-11-27 at $2,800
+- **PSA 9**: 9 sales, newest 2026-11-29 at $449
+- **PSA 8**: 3 sales, newest 2025-05-04 at $95
+- **PSA 7**: 4 sales, newest 2025-12-20 at $134
+- **PSA 6**: 1 sale, newest 2023-10-01 at $43
+- **PSA 5**: 1 sale, newest 2025-02-12 at $30
+- **PSA 4**: 1 sale, newest 2023-12-17 at $17
+- **PSA 3**: 2 sales, newest 2026-07-24 at $199
+- **PSA 1**: 3 sales, newest 2026-12-12 at $105
+- **CGC 10**: 3 sales, newest 2026-04-26 at $860
+- **CGC 9**: 2 sales, newest 2026-09-14 at $325
 
 ## 2013 Megalo Cannon - Bw9 Japanese Super Rare Holo Virizion #77
 `virizion-japanese-megalo-cannon-bw9-holo-77` · checked 2026-12-20 · https://alt.xyz/itm/b4a7ff6a-9252-4ded-a34c-bc8baa0e73e0/sold
@@ -86180,15 +86188,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 2 sales, newest 2022-10-03 at $425
 
 ## 2013 Pokémon Black and White Plasma Storm Articuno Ex #25
-`articuno-ex-plasma-storm-25` · checked 2026-12-20 · https://alt.xyz/itm/c33e7051-6f42-4593-ab6d-013e1830052e/sold
+`articuno-ex-plasma-storm-25` · checked 2026-12-21 · https://alt.xyz/itm/c33e7051-6f42-4593-ab6d-013e1830052e/sold, https://alt.xyz/itm/c25bb007-cec9-46ad-8f6c-3b79be320498/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-15 at $2,520
-- **PSA 9**: 12 sales, newest 2026-12-09 at $215
-- **PSA 8**: 2 sales, newest 2026-12-06 at $82
-- **PSA 7**: 3 sales, newest 2026-12-16 at $91
-- **PSA 6**: 1 sale, newest 2026-10-05 at $75
-- **CGC 9**: 2 sales, newest 2026-11-10 at $101
-- **CGC 8.5**: 1 sale, newest 2026-11-16 at $51
+- **PSA 10**: 14 sales, newest 2026-11-15 at $2,520
+- **PSA 9**: 16 sales, newest 2026-12-09 at $396
+- **PSA 8**: 16 sales, newest 2026-12-06 at $82
+- **PSA 7**: 14 sales, newest 2026-12-16 at $91
+- **PSA 6**: 16 sales, newest 2026-12-13 at $30
+- **PSA 5**: 12 sales, newest 2026-12-11 at $30
+- **PSA 3**: 1 sale, newest 2024-11-26 at $10
+- **PSA 1**: 5 sales, newest 2026-09-01 at $43
+- **CGC 10**: 1 sale, newest 2026-04-24 at $450
+- **CGC 9.5**: 4 sales, newest 2026-06-05 at $51
+- **CGC 9**: 7 sales, newest 2026-11-10 at $101
+- **CGC 8.5**: 3 sales, newest 2026-11-16 at $51
+- **CGC 8**: 2 sales, newest 2026-06-28 at $23
+- **CGC 7**: 1 sale, newest 2026-10-04 at $25
+- **BGS 8.5**: 2 sales, newest 2026-03-08 at $78
+- **CGC 7.5**: 1 sale, newest 2026-10-11 at $26
 
 ## 2013 Pokémon Black and White Plasma Storm Black Kyurem Ex #95
 `black-kyurem-ex-plasma-storm-95` · checked 2026-12-20 · https://alt.xyz/itm/ac8dd1dd-80df-4b33-87e4-d0fe26bf9a7a/sold
