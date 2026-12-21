@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 437225 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 437282 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -84091,9 +84091,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-09-11 at $199
 
 ## 2013 Black & White Promos Japanese February 2013 Gym Challenge Pack Scraggy #174
-`scraggy-japanese-promo-174` · checked 2026-12-20 · https://alt.xyz/itm/bc6aa3ef-904a-4d41-b384-e0a4d2e79748/sold
+`scraggy-japanese-promo-174` · checked 2026-12-21 · https://alt.xyz/itm/bc6aa3ef-904a-4d41-b384-e0a4d2e79748/sold, https://alt.xyz/itm/02fcc8d3-142f-4615-b859-69796de9ecf6/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-25 at $222
+- **PSA 10**: 3 sales, newest 2026-10-25 at $222
+- **PSA 9**: 2 sales, newest 2024-11-10 at $16
+- **PSA 8**: 1 sale, newest 2026-04-14 at $21
+- **CGC 9.5**: 2 sales, newest 2026-11-09 at $29
+- **CGC 9**: 1 sale, newest 2026-09-06 at $18
+- **CGC 8**: 1 sale, newest 2026-02-08 at $6
 
 ## 2013 Black & White Promos Japanese Pokémon Center TCG Purchase Bonus Holo Emolga #236
 `emolga-japanese-promo-holo-236` · checked 2026-12-21 · https://alt.xyz/itm/5d2f8762-f6bd-4ae1-bfa8-c631f6549843/sold, https://alt.xyz/itm/e80d9725-d508-4091-b8f7-7ad397076990/sold
@@ -87314,12 +87319,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2025-08-17 at $357
 
 ## 2013 Pokémon Collection X 1st Edition Japanese Xerneas Ex #63
-`xerneas-ex-japanese-collection-1st-edition-63` · checked 2026-12-20 · https://alt.xyz/itm/859c2332-3849-453f-b094-c441479bfba0/sold
+`xerneas-ex-japanese-collection-1st-edition-63` · checked 2026-12-21 · https://alt.xyz/itm/859c2332-3849-453f-b094-c441479bfba0/sold, https://alt.xyz/itm/ee53a315-16c4-4b64-b3e0-878b5a2246c4/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-21 at $635
-- **PSA 9**: 2 sales, newest 2026-11-22 at $220
-- **PSA 8**: 2 sales, newest 2026-10-14 at $130
-- **PSA 7**: 1 sale, newest 2026-11-21 at $314
+- **PSA 10**: 14 sales, newest 2026-11-21 at $635
+- **PSA 9**: 13 sales, newest 2026-11-22 at $220
+- **PSA 8**: 10 sales, newest 2026-11-29 at $46
+- **PSA 7**: 5 sales, newest 2026-11-21 at $314
+- **PSA 6**: 1 sale, newest 2026-06-07 at $42
+- **PSA 4**: 1 sale, newest 2026-09-30 at $39
+- **CGC 10**: 3 sales, newest 2026-08-10 at $200
+- **CGC 9**: 3 sales, newest 2025-11-18 at $43
+- **CGC 8.5**: 1 sale, newest 2026-02-15 at $25
+- **CGC 8**: 1 sale, newest 2026-11-11 at $32
+- **CGC 6.5**: 1 sale, newest 2026-10-25 at $24
+- **CGC Pristine 10**: 2 sales, newest 2026-07-04 at $950
 
 ## 2013 Pokémon Collection X Japanese 1st Edition Pikachu #22
 `pikachu-japanese-collection-1st-edition-22` · checked 2026-12-20 · https://alt.xyz/itm/4a5b73d3-91eb-4a81-837e-66e03c0cd170/sold
