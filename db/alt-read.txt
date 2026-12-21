@@ -11222,3 +11222,5 @@ virizion-japanese-everyones-exciting-battle-collection-5 | ONEREAD-DONE | 2026-1
 battle-city-promo-bw39 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 45 from Alt; pop 19 grades
 landorus-ex-japanese-freeze-bolt-bw6-blue-40 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 21 from Alt; pop 8 grades
 keldeo-japanese-promo-164 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 9 from Alt; pop 4 grades
+chandelure-next-destinies-holo-20 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 25 from Alt; pop 6 grades
+groudon-ex-dark-explorers-54 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 39 from Alt; pop 18 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 426886 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 426946 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -80161,9 +80161,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 8.5**: 2 sales, newest 2024-09-01 at $226
 
 ## 2012 Pokémon Black and White Dark Explorers Groudon Ex #54
-`groudon-ex-dark-explorers-54` · checked 2026-12-20 · https://alt.xyz/itm/c5f41a6e-c873-4d00-af39-594256bb13c6/sold
+`groudon-ex-dark-explorers-54` · checked 2026-12-21 · https://alt.xyz/itm/c5f41a6e-c873-4d00-af39-594256bb13c6/sold, https://alt.xyz/itm/96df4c5b-91ad-49c9-84e8-9a71a7cb6f4b/sold
 
-- **PSA 8**: 2 sales, newest 2026-10-05 at $148
+- **PSA 10**: 3 sales, newest 2024-03-24 at $305
+- **PSA 9**: 8 sales, newest 2026-02-13 at $200
+- **PSA 8**: 15 sales, newest 2026-10-05 at $148
+- **PSA 7**: 11 sales, newest 2026-08-09 at $30
+- **PSA 6**: 1 sale, newest 2025-01-26 at $15
+- **CGC 8.5**: 1 sale, newest 2025-07-12 at $55
 
 ## 2012 Pokémon Black and White Dark Explorers Holo Blaziken #17
 `blaziken-dark-explorers-holo-17` · checked 2026-12-21 · https://alt.xyz/itm/126ed95d-c2d0-46d9-9a79-02c884dd7bd1/sold, https://alt.xyz/itm/8f5f78ff-6810-4c11-be46-5aedfe3227fe/sold
@@ -81185,9 +81190,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 2 sales, newest 2024-03-17 at $11
 
 ## 2012 Pokémon Black and White Next Destinies Holo Chandelure #20
-`chandelure-next-destinies-holo-20` · checked 2026-12-20 · https://alt.xyz/itm/a160effe-e57e-4ec3-9c23-6cd376c30d6e/sold
+`chandelure-next-destinies-holo-20` · checked 2026-12-21 · https://alt.xyz/itm/a160effe-e57e-4ec3-9c23-6cd376c30d6e/sold, https://alt.xyz/itm/5988045b-23c2-4825-bbbc-d99be9056352/sold
 
-- **PSA 9**: 2 sales, newest 2026-10-03 at $149
+- **PSA 10**: 4 sales, newest 2026-02-24 at $440
+- **PSA 9**: 14 sales, newest 2026-10-03 at $149
+- **PSA 8**: 5 sales, newest 2026-10-08 at $32
+- **PSA 7**: 2 sales, newest 2026-07-22 at $14
 
 ## 2012 Pokémon Black and White Next Destinies Holo Cracked Ice Luxray #46
 `luxray-next-destinies-cracked-ice-holo-46` · checked 2026-12-21 · https://alt.xyz/itm/628295fa-d1c1-490f-b654-0d33f121af36/sold, https://alt.xyz/itm/44a4296d-00e1-4635-a16a-29d1fa2dd535/sold
