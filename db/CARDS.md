@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 455881 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 455905 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -89991,10 +89991,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-12-16 at $61
 
 ## 2014 Pokémon Japanese XY Gaia Volcano 1st Edition Ninetales #13
-`ninetales-japanese-gaia-volcano-1st-edition-13` · checked 2026-12-20 · https://alt.xyz/itm/5dccc671-7d7f-444c-af9e-ea78b74a2be1/sold
+`ninetales-japanese-gaia-volcano-1st-edition-13` · checked 2026-12-22 · https://alt.xyz/itm/5dccc671-7d7f-444c-af9e-ea78b74a2be1/sold, https://alt.xyz/itm/0ee7a53b-9dec-4a8b-a71c-e077391d82f3/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-14 at $145
-- **PSA 9**: 1 sale, newest 2026-10-01 at $57
+- **CGC 10**: 4 sales, newest 2026-12-13 at $17
+- **CGC 9**: 1 sale, newest 2026-12-13 at $6
+- **CGC 8.5**: 2 sales, newest 2025-12-28 at $7
 
 ## 2014 Pokémon Japanese XY Gaia Volcano 1st Edition Trevenant Ex #71
 `trevenant-ex-japanese-gaia-volcano-1st-edition-71` · checked 2026-12-22 · https://alt.xyz/itm/ebfbba2b-4378-4b6e-a81f-73b433998473/sold, https://alt.xyz/itm/0e2e09e6-8303-4161-8f54-37dc3422454c/sold
@@ -90545,10 +90546,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 3 sales, newest 2024-05-19 at $12
 
 ## 2014 Pokémon TCG XY Super Legend Set Xerneas Ex & Yveltal Ex Japanese Xerneas Ex #011
-`xerneas-ex-japanese-super-legend-set-yveltal-11` · checked 2026-12-20 · https://alt.xyz/itm/845a05ec-669e-4c43-a085-eb98eccdff8a/sold
+`xerneas-ex-japanese-super-legend-set-yveltal-11` · checked 2026-12-22 · https://alt.xyz/itm/845a05ec-669e-4c43-a085-eb98eccdff8a/sold, https://alt.xyz/itm/73958106-6d99-40a0-a346-69c6e71db87e/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-26 at $109
-- **PSA 9**: 1 sale, newest 2026-10-28 at $55
+- **PSA 10**: 16 sales, newest 2026-10-26 at $109
+- **PSA 9**: 2 sales, newest 2026-10-28 at $55
+- **PSA 8**: 1 sale, newest 2026-11-14 at $33
+- **PSA 7**: 1 sale, newest 2026-07-15 at $44
+- **CGC 10**: 2 sales, newest 2026-11-20 at $40
+- **CGC 9**: 2 sales, newest 2026-09-17 at $20
+- **CGC Pristine 10**: 1 sale, newest 2026-11-01 at $40
 
 ## 2014 Pokémon TCG XY Super Legend Set Xerneas Ex & Yveltal Ex Japanese Yveltal Ex #005
 `yveltal-ex-japanese-super-legend-set-xerneas-5` · checked 2026-12-20 · https://alt.xyz/itm/e884e9ef-d274-4413-b83e-258e38dad766/sold
