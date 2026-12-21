@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 426755 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 426760 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -79443,11 +79443,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 2 sales, newest 2026-12-06 at $66
 
 ## 2012 Pokémon Black & White Next Destinies Voltage Vortex Theme Deck Zekrom #50
-`zekrom-next-destinies-holo-50` · checked 2026-12-20 · https://alt.xyz/itm/e5eaf50d-55f7-4a78-8d6d-4ca95a214eb8/sold, https://alt.xyz/itm/ee93d88f-884e-4d0e-a3b3-9f9f135824ae/sold, https://alt.xyz/itm/41ee27f0-adf1-4f2d-bb31-8714787d57f9/sold
+`zekrom-next-destinies-holo-50` · checked 2026-12-21 · https://alt.xyz/itm/e5eaf50d-55f7-4a78-8d6d-4ca95a214eb8/sold, https://alt.xyz/itm/ee93d88f-884e-4d0e-a3b3-9f9f135824ae/sold, https://alt.xyz/itm/41ee27f0-adf1-4f2d-bb31-8714787d57f9/sold, https://alt.xyz/itm/a7926eb9-3380-4df7-afc9-74a6a42ac510/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-07 at $8,877
-- **PSA 9**: 1 sale, newest 2026-10-26 at $147
-- **CGC 9**: 1 sale, newest 2026-11-12 at $153
+- **PSA 10**: 3 sales, newest 2026-10-07 at $8,877
+- **PSA 9**: 1 sale, newest 2026-05-01 at $200
+- **PSA 8**: 1 sale, newest 2026-06-15 at $42
 
 ## 2012 Pokémon Black & White Next Destinies Zapdos #41
 `zapdos-next-destinies-41` · checked 2026-12-21 · https://alt.xyz/itm/7f91097f-f3ce-4cb2-bcde-2b95e9dd6bc4/sold, https://alt.xyz/itm/e7769395-7f00-447a-88de-eb18a337afba/sold
@@ -83150,10 +83150,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-12-02 at $71
 
 ## 2012 Pokémon Japanese Black & White Thunder Knuckle Thundurus Ex #20
-`thundurus-ex-japanese-thunder-knuckle-20` · checked 2026-12-20 · https://alt.xyz/itm/5a746536-7ae0-4869-b48d-9139613142e3/sold
+`thundurus-ex-japanese-thunder-knuckle-20` · checked 2026-12-21 · https://alt.xyz/itm/5a746536-7ae0-4869-b48d-9139613142e3/sold, https://alt.xyz/itm/19d5609e-6e12-4327-8ff3-3ecae61ffd75/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-12 at $150
-- **PSA 9**: 1 sale, newest 2026-11-04 at $65
+- **PSA 10**: 4 sales, newest 2026-12-12 at $150
+- **PSA 9**: 2 sales, newest 2026-11-04 at $65
 
 ## 2012 Pokémon Japanese Black and White Dragon Selection 1st Edition Holo Latias #009
 `latias-japanese-dragon-selection-1st-edition-holo-9` · checked 2026-12-21 · https://alt.xyz/itm/9283974f-30b3-43d3-9b8c-6c19dea3dd51/sold, https://alt.xyz/itm/208665ea-1af7-4d0a-8279-a822348100c5/sold
