@@ -2604,3 +2604,10 @@ rayquaza-ex-roaring-skies-104 | PSA 10 | $760 | 2022-12-13 | Alt-reported eBay (
 latias-star-promo-xy78 | PSA 1 | $18 | 2026-12-11 | Alt-reported eBay (best offer) | grade median $96 | OPEN
 latias-star-promo-xy78 | CGC 8.5 | $25 | 2024-12-08 | Alt-reported eBay (best offer) | grade median $101 | OPEN
 latias-star-promo-xy78 | CGC 8.5 | $15 | 2024-05-05 | Alt-reported eBay (auction) | grade median $101 | OPEN
+kyogre-ex-primal-clash-148 | CGC 7 | $21 | 2024-11-26 | Alt-reported eBay (auction) | grade median $100 | OPEN
+kyogre-ex-primal-clash-148 | CGC 7.5 | $16 | 2024-10-17 | Alt-reported eBay (auction) | grade median $91 | OPEN
+kyogre-ex-primal-clash-148 | PSA 10 | $250 | 2022-07-09 | Alt-reported eBay (auction) | grade median $2,050 | OPEN
+groudon-ex-primal-clash-150 | PSA 5 | $12 | 2024-11-03 | Alt-reported eBay (auction) | grade median $75 | OPEN
+groudon-ex-primal-clash-150 | CGC 9 | $65 | 2024-10-22 | Alt-reported eBay (best offer) | grade median $270 | OPEN
+groudon-ex-primal-clash-150 | CGC 8.5 | $33 | 2024-05-05 | Alt-reported eBay (auction) | grade median $172 | OPEN
+groudon-ex-primal-clash-150 | CGC 7 | $13 | 2024-02-15 | Alt-reported eBay (auction) | grade median $61 | OPEN

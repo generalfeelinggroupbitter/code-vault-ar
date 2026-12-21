@@ -11995,3 +11995,5 @@ primal-groudon-ex-clash-151 | ONEREAD-DONE | 2026-12-22 | replaced 61 sales (las
 primal-kyogre-ex-clash-149 | ONEREAD-DONE | 2026-12-22 | replaced 49 sales (last 12 months + Alt's span per grade) with 143 from Alt; pop 42 grades
 rayquaza-ex-roaring-skies-104 | ONEREAD-DONE | 2026-12-22 | replaced 85 sales (last 12 months + Alt's span per grade) with 196 from Alt; pop 37 grades
 latias-star-promo-xy78 | ONEREAD-DONE | 2026-12-22 | replaced 61 sales (last 12 months + Alt's span per grade) with 152 from Alt; pop 33 grades
+kyogre-ex-primal-clash-148 | ONEREAD-DONE | 2026-12-22 | replaced 52 sales (last 12 months + Alt's span per grade) with 136 from Alt; pop 32 grades
+groudon-ex-primal-clash-150 | ONEREAD-DONE | 2026-12-22 | replaced 72 sales (last 12 months + Alt's span per grade) with 158 from Alt; pop 39 grades
