@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 456804 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 456842 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -90341,9 +90341,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 4 sales, newest 2025-09-14 at $28
 
 ## 2014 Pokémon Phantom Gate 1st Edition Japanese Regigigas #74
-`regigigas-japanese-phantom-gate-1st-edition-74` · checked 2026-12-20 · https://alt.xyz/itm/06a78177-388d-4887-bbdd-427abf8dda6d/sold
+`regigigas-japanese-phantom-gate-1st-edition-74` · checked 2026-12-22 · https://alt.xyz/itm/06a78177-388d-4887-bbdd-427abf8dda6d/sold, https://alt.xyz/itm/95252ad4-e2c0-4dce-b47b-d8607ccd6254/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-30 at $73
+- **PSA 10**: 5 sales, newest 2026-10-30 at $73
+- **PSA 9**: 2 sales, newest 2023-08-25 at $17
+- **CGC 10**: 2 sales, newest 2026-10-25 at $8
+- **CGC 9**: 2 sales, newest 2025-10-20 at $10
+- **CGC Pristine 10**: 2 sales, newest 2026-06-28 at $32
 
 ## 2014 Pokémon Phantom Gate 1st Edition Japanese Sr Az #93
 `az-japanese-phantom-gate-1st-edition-93` · checked 2026-12-22 · https://alt.xyz/itm/35cfc77d-2a0b-42aa-b714-c48d74cf8278/sold, https://alt.xyz/itm/6c0872ff-4078-402b-a56b-6c7dd0b2ac37/sold
@@ -90694,9 +90698,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 3 sales, newest 2026-08-20 at $35
 
 ## 2014 Pokémon Tidal Storm 1st Edition Japanese Milotic #23
-`milotic-japanese-tidal-storm-1st-edition-23` · checked 2026-12-20 · https://alt.xyz/itm/c349b05e-8aa5-4378-b5c3-2a22b8f23d62/sold
+`milotic-japanese-tidal-storm-1st-edition-23` · checked 2026-12-22 · https://alt.xyz/itm/c349b05e-8aa5-4378-b5c3-2a22b8f23d62/sold, https://alt.xyz/itm/47ad1b30-5893-45cb-99ec-7096091d3207/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-06 at $71
+- **PSA 10**: 16 sales, newest 2026-12-06 at $71
+- **PSA 9**: 7 sales, newest 2026-08-23 at $39
+- **PSA 7**: 1 sale, newest 2026-08-01 at $11
+- **CGC 10**: 1 sale, newest 2026-05-10 at $13
+- **CGC 8**: 1 sale, newest 2026-11-01 at $12
+- **CGC Pristine 10**: 3 sales, newest 2026-12-13 at $38
 
 ## 2014 Pokémon Tidal Storm 1st Edition Japanese Mr. Mime #46
 `mr-mime-japanese-tidal-storm-1st-edition-46` · checked 2026-12-22 · https://alt.xyz/itm/28e4f8be-5d72-42df-a29b-bcc0c094671f/sold, https://alt.xyz/itm/4188bfac-0ac2-4e78-8ce9-5c44001ad61d/sold
