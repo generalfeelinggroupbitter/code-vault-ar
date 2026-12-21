@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 462603 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 462719 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -94828,19 +94828,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-09-28 at $66
 
 ## 2015 Pokémon Black Star Promos XY Holo Rayquaza #XY64
-`rayquaza-star-promo-holo-xy64` · checked 2026-12-20 · https://alt.xyz/itm/d8cae349-fb1e-40b2-a271-a524a84f3898/sold
+`rayquaza-star-promo-holo-xy64` · checked 2026-12-22 · https://alt.xyz/itm/d8cae349-fb1e-40b2-a271-a524a84f3898/sold, https://alt.xyz/itm/89a62e65-59bd-4981-a6c7-53e8473a04cf/sold
 
-- **PSA 9**: 6 sales, newest 2026-12-03 at $3,620
-- **PSA 8**: 16 sales, newest 2026-12-18 at $503
-- **PSA 7**: 16 sales, newest 2026-12-18 at $153
-- **PSA 6**: 10 sales, newest 2026-12-17 at $101
-- **PSA 1**: 1 sale, newest 2026-10-13 at $112
-- **CGC 9**: 2 sales, newest 2026-11-22 at $355
-- **CGC 8.5**: 2 sales, newest 2026-10-01 at $365
-- **CGC 8**: 3 sales, newest 2026-10-02 at $120
-- **CGC 6**: 1 sale, newest 2026-11-18 at $75
-- **CGC 6.5**: 1 sale, newest 2026-12-07 at $130
-- **CGC 7.5**: 2 sales, newest 2026-11-22 at $59
+- **PSA 9**: 15 sales, newest 2026-12-03 at $3,620
+- **PSA 8**: 13 sales, newest 2026-12-18 at $503
+- **PSA 7**: 14 sales, newest 2026-12-18 at $173
+- **PSA 6**: 16 sales, newest 2026-12-17 at $101
+- **PSA 5**: 11 sales, newest 2026-08-23 at $36
+- **PSA 4**: 4 sales, newest 2026-08-26 at $33
+- **PSA 3**: 1 sale, newest 2026-12-05 at $37
+- **PSA 1**: 2 sales, newest 2026-10-13 at $112
+- **CGC 9**: 3 sales, newest 2026-11-22 at $355
+- **CGC 8.5**: 9 sales, newest 2026-10-01 at $365
+- **CGC 8**: 5 sales, newest 2026-10-02 at $120
+- **CGC 7**: 7 sales, newest 2026-07-26 at $135
+- **BGS 9**: 1 sale, newest 2026-07-02 at $779
+- **BGS 8**: 1 sale, newest 2025-06-08 at $34
+- **CGC 6**: 2 sales, newest 2026-11-18 at $75
+- **CGC 6.5**: 2 sales, newest 2026-12-07 at $130
+- **CGC 7.5**: 7 sales, newest 2026-11-22 at $59
+- **CGC Authentic**: 3 sales, newest 2025-09-14 at $18
+- **PSA Authentic**: 5 sales, newest 2026-03-15 at $2,136
 
 ## 2015 Pokémon Blue Shock 1st Edition Japanese Axew #45
 `axew-japanese-blue-shock-1st-edition-45` · checked 2026-12-20 · https://alt.xyz/itm/deada56a-21dc-4497-a794-a0ccdd110ec0/sold
@@ -96493,13 +96501,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-12-13 at $138
 
 ## 2015 Pokémon XY Ancient Origins Reverse Holo Vaporeon #22
-`vaporeon-ancient-origins-reverse-holo-22` · checked 2026-12-20 · https://alt.xyz/itm/69c28ef2-f6ec-440d-a9af-9040b979d6e4/sold
+`vaporeon-ancient-origins-reverse-holo-22` · checked 2026-12-22 · https://alt.xyz/itm/69c28ef2-f6ec-440d-a9af-9040b979d6e4/sold, https://alt.xyz/itm/a5e018fe-04b3-4c7d-aa00-44fc0cf5e139/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-13 at $1,560
-- **PSA 9**: 3 sales, newest 2026-12-08 at $139
-- **PSA 8**: 2 sales, newest 2026-10-03 at $80
-- **CGC 10**: 3 sales, newest 2026-11-22 at $82
-- **CGC 9.5**: 1 sale, newest 2026-10-11 at $75
+- **PSA 10**: 16 sales, newest 2026-12-13 at $1,560
+- **PSA 9**: 15 sales, newest 2026-12-08 at $139
+- **PSA 8**: 12 sales, newest 2026-10-03 at $100
+- **PSA 7**: 1 sale, newest 2026-04-30 at $25
+- **PSA 4**: 1 sale, newest 2024-02-25 at $3
+- **CGC 10**: 4 sales, newest 2026-11-22 at $82
+- **CGC 9.5**: 3 sales, newest 2026-10-11 at $75
+- **CGC 9**: 8 sales, newest 2026-10-15 at $45
+- **CGC 8.5**: 3 sales, newest 2026-10-18 at $14
+- **CGC 8**: 2 sales, newest 2026-08-23 at $9
+- **CGC Authentic**: 1 sale, newest 2026-08-16 at $7
+- **CGC Pristine 10**: 3 sales, newest 2026-12-06 at $1,230
 
 ## 2015 Pokémon XY Ancient Origins Sableye-Reverse #44
 `sableye-reverse-ancient-origins-reverse-holo-44` · checked 2026-12-20 · https://alt.xyz/itm/ecce8f4a-abc9-4f67-9ce9-df1db34330a2/sold
