@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 438839 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 438893 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -84723,9 +84723,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 3 sales, newest 2025-01-17 at $30
 
 ## 2013 Pokémon Black and White Black Star Promo Genesect and the Legend Awakened Dvd Release Genesect #BW101
-`genesect-star-promo-bw101` · checked 2026-12-20 · https://alt.xyz/itm/cbaa11ec-3a42-4880-842d-bbfadc91545f/sold
+`genesect-star-promo-bw101` · checked 2026-12-21 · https://alt.xyz/itm/cbaa11ec-3a42-4880-842d-bbfadc91545f/sold, https://alt.xyz/itm/c23b2f6a-23d2-46cc-8907-80fff508f423/sold
 
-- **PSA 7**: 2 sales, newest 2026-11-01 at $320
+- **PSA 9**: 5 sales, newest 2026-02-24 at $500
+- **PSA 8**: 5 sales, newest 2026-05-24 at $390
+- **PSA 7**: 3 sales, newest 2026-11-01 at $320
+- **PSA 6**: 1 sale, newest 2024-09-19 at $100
+- **PSA 5**: 1 sale, newest 2026-04-29 at $90
+- **CGC 9**: 1 sale, newest 2026-07-30 at $208
+- **CGC 8**: 1 sale, newest 2026-08-04 at $350
 
 ## 2013 Pokémon Black and White Black Star Promo Team Plasma Box Darkrai #BW73
 `darkrai-star-team-plasma-box-promo-bw73` · checked 2026-12-21 · https://alt.xyz/itm/2905f47b-3861-4a6e-bb2e-0408c5384d6e/sold, https://alt.xyz/itm/a4c34e79-8f1d-4a73-bb0e-bcfcaa1f18f0/sold
@@ -85187,10 +85193,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-12-06 at $201
 
 ## 2013 Pokémon Black and White Legendary Treasures Holo Zekrom #51
-`zekrom-legendary-treasures-holo-51` · checked 2026-12-20 · https://alt.xyz/itm/a2fe5503-52e4-4605-b1a6-b9fed7fbe4e9/sold
+`zekrom-legendary-treasures-holo-51` · checked 2026-12-21 · https://alt.xyz/itm/a2fe5503-52e4-4605-b1a6-b9fed7fbe4e9/sold, https://alt.xyz/itm/cb9c4a8c-bd41-4e8b-a180-5ae3931f1e57/sold
 
-- **PSA 9**: 3 sales, newest 2026-11-08 at $355
-- **PSA 8**: 2 sales, newest 2026-11-01 at $56
+- **PSA 10**: 7 sales, newest 2026-06-28 at $1,650
+- **PSA 9**: 16 sales, newest 2026-11-08 at $355
+- **PSA 8**: 8 sales, newest 2026-11-01 at $56
+- **PSA 7**: 2 sales, newest 2025-02-09 at $13
+- **PSA 6**: 2 sales, newest 2025-10-26 at $34
+- **CGC 9**: 3 sales, newest 2026-06-21 at $30
+- **CGC 6.5**: 1 sale, newest 2025-10-19 at $6
+- **CGC Authentic**: 5 sales, newest 2026-10-12 at $130
 
 ## 2013 Pokémon Black and White Legendary Treasures Holo Zoroark #90
 `zoroark-legendary-treasures-holo-90` · checked 2026-12-21 · https://alt.xyz/itm/708b00ea-bcf8-4207-99e8-66fc3cee1ab7/sold, https://alt.xyz/itm/24a31c5e-af9b-427d-87db-5dacaee413be/sold
