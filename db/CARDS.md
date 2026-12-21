@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 443617 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 443670 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -85207,9 +85207,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-09-29 at $600
 
 ## 2013 Pokémon Black and White Legendary Treasures Holo Kyurem #43
-`kyurem-legendary-treasures-holo-43` · checked 2026-12-20 · https://alt.xyz/itm/75a2ac0a-d3f2-436e-84d9-bd20428afac8/sold
+`kyurem-legendary-treasures-holo-43` · checked 2026-12-21 · https://alt.xyz/itm/75a2ac0a-d3f2-436e-84d9-bd20428afac8/sold, https://alt.xyz/itm/dce3de13-7ccc-417d-bd3a-f192268bd3d6/sold
 
-- **PSA 8**: 2 sales, newest 2026-10-25 at $67
+- **PSA 10**: 7 sales, newest 2025-12-25 at $666
+- **PSA 9**: 14 sales, newest 2026-05-01 at $50
+- **PSA 8**: 5 sales, newest 2026-10-25 at $67
+- **PSA 7**: 6 sales, newest 2026-10-25 at $46
+- **PSA 6**: 1 sale, newest 2026-11-10 at $14
+- **CGC 9**: 1 sale, newest 2025-06-13 at $22
+- **CGC 8.5**: 1 sale, newest 2025-08-17 at $12
+- **CGC 8**: 1 sale, newest 2026-10-30 at $25
+- **CGC 6.5**: 1 sale, newest 2026-09-13 at $14
 
 ## 2013 Pokémon Black and White Legendary Treasures Holo Lucario #80
 `lucario-legendary-treasures-holo-80` · checked 2026-12-21 · https://alt.xyz/itm/8f37bb26-c28f-4cce-aa07-79655eb52f04/sold, https://alt.xyz/itm/1ed62c12-d7f9-4ea5-8578-79520ac2e857/sold
@@ -88741,10 +88749,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2025-03-25 at $14
 
 ## 2013 Pokémon Japanese Blastoise + Kyurem Ex Combo Deck Squirtle #1
-`squirtle-japanese-blastoise-kyurem-ex-combo-deck-1` · checked 2026-12-20 · https://alt.xyz/itm/db53b45b-188a-4201-bb55-bfdb2f709504/sold
+`squirtle-japanese-blastoise-kyurem-ex-combo-deck-1` · checked 2026-12-21 · https://alt.xyz/itm/db53b45b-188a-4201-bb55-bfdb2f709504/sold, https://alt.xyz/itm/aaa3bc6c-7957-4532-a4a8-f32e0496443a/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-15 at $89
-- **PSA 9**: 1 sale, newest 2026-11-01 at $73
+- **PSA 10**: 10 sales, newest 2026-11-15 at $89
+- **PSA 9**: 5 sales, newest 2026-11-01 at $73
+- **PSA 8**: 5 sales, newest 2026-07-05 at $15
 
 ## 2013 Pokémon Japanese Meiji Promo Pikachu
 `pikachu-japanese-meiji-promo` · checked 2026-12-21 · https://alt.xyz/itm/5edeec47-523f-4f99-b5ce-547929bbb624/sold, https://alt.xyz/itm/8dd6de01-5f71-4ce5-ad37-2b5fab0a9ae0/sold

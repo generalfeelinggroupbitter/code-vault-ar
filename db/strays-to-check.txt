@@ -2377,3 +2377,5 @@ snivy-legendary-treasures-rc1 | PSA 7 | $2 | 2025-04-09 | Alt-reported eBay (auc
 snivy-legendary-treasures-rc1 | PSA 9 | $3 | 2024-06-21 | Alt-reported eBay (auction) | grade median $30 | OPEN
 raichu-japanese-collection-1st-edition-23 | CGC 9 | $11 | 2026-07-19 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $225 | OPEN
 kyurem-ex-legendary-treasures-holo-44 | PSA 9 | $5 | 2024-01-30 | Alt-reported eBay (auction) | grade median $36 | OPEN
+kyurem-legendary-treasures-holo-43 | PSA 7 | $2 | 2025-04-11 | Alt-reported eBay (auction) | grade median $13 | OPEN
+kyurem-legendary-treasures-holo-43 | PSA 9 | $3 | 2023-11-12 | Alt-reported eBay (auction) | grade median $25 | OPEN
