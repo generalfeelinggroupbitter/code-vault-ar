@@ -11808,3 +11808,4 @@ lucario-japanese-break-promo-66 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (
 latias-ex-world-championships-plasma-power-promo-85 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 14 from Alt; pop 15 grades
 the-game-on-stage-pokemon-contest-live-scrap-3 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 36 from Alt; pop 7 grades
 mudkip-japanese-5-tidal-storm-12 | ONEREAD-DONE | 2026-12-22 | replaced 6 sales (last 12 months + Alt's span per grade) with 14 from Alt; pop 4 grades
+m-gengar-ex-japanese-phantom-gate-xy4-1st-edition-97 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 4 from Alt; pop 10 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 452704 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 452706 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -89638,9 +89638,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-11-22 at $143
 
 ## 2014 Phantom Gate - Xy4 Japanese 1st Edition M Gengar Ex #97
-`m-gengar-ex-japanese-phantom-gate-xy4-1st-edition-97` · checked 2026-12-20 · https://alt.xyz/itm/9f4831d5-c383-4dec-9598-1632631c9669/sold
+`m-gengar-ex-japanese-phantom-gate-xy4-1st-edition-97` · checked 2026-12-22 · https://alt.xyz/itm/9f4831d5-c383-4dec-9598-1632631c9669/sold, https://alt.xyz/itm/78bf4a7b-2572-4d01-8481-bf8f7b3ff904/sold
 
-- **CGC 9**: 2 sales, newest 2026-10-25 at $500
+- **CGC 10**: 1 sale, newest 2025-03-23 at $307
+- **CGC 9**: 3 sales, newest 2026-10-25 at $500
 
 ## 2014 Phantom Gate - Xy4 Japanese Gengar Ex #33
 `gengar-ex-japanese-phantom-gate-xy4-33` · checked 2026-12-22 · https://alt.xyz/itm/a94ad73d-6ea7-458a-ad40-02e8d22afb6e/sold, https://alt.xyz/itm/71d4b8a6-036c-4cfd-9cfc-413ba3b95793/sold
