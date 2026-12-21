@@ -12031,3 +12031,5 @@ pretend-gyarados-pikachu-japanese-special-box-promo-holo-151 | ONEREAD-DONE | 20
 umbreon-japanese-break-promo-140 | ONEREAD-DONE | 2026-12-22 | replaced 4 sales (last 12 months + Alt's span per grade) with 27 from Alt; pop 14 grades
 dragonite-roaring-skies-reverse-holo-52 | ONEREAD-DONE | 2026-12-22 | replaced 14 sales (last 12 months + Alt's span per grade) with 70 from Alt; pop 24 grades
 entei-ancient-origins-holo-14 | ONEREAD-DONE | 2026-12-22 | replaced 13 sales (last 12 months + Alt's span per grade) with 60 from Alt; pop 16 grades
+hydreigon-ex-roaring-skies-103 | ONEREAD-DONE | 2026-12-22 | replaced 19 sales (last 12 months + Alt's span per grade) with 110 from Alt; pop 27 grades
+primal-kyogre-ex-ancient-origins-96 | ONEREAD-DONE | 2026-12-22 | replaced 92 sales (last 12 months + Alt's span per grade) with 240 from Alt; pop 45 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 460662 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 460901 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -96330,25 +96330,45 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-10-10 at $312
 
 ## 2015 Pokémon XY Ancient Origins Primal Kyogre Ex #96
-`primal-kyogre-ex-ancient-origins-96` · checked 2026-12-20 · https://alt.xyz/itm/b5900127-7016-4f50-8404-a395412f21d1/sold
+`primal-kyogre-ex-ancient-origins-96` · checked 2026-12-22 · https://alt.xyz/itm/b5900127-7016-4f50-8404-a395412f21d1/sold, https://alt.xyz/itm/6254d37e-4e0a-4404-82fc-d78dd5cc9ea5/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-13 at $4,150
-- **PSA 9**: 16 sales, newest 2026-12-19 at $1,015
-- **PSA 8**: 15 sales, newest 2026-12-02 at $350
-- **PSA 7**: 9 sales, newest 2026-12-13 at $288
-- **PSA 6**: 10 sales, newest 2026-12-18 at $220
-- **PSA 5**: 5 sales, newest 2026-12-02 at $270
-- **PSA 4**: 1 sale, newest 2026-11-09 at $170
-- **PSA 3**: 1 sale, newest 2026-11-01 at $136
-- **PSA 1**: 5 sales, newest 2026-11-28 at $107
-- **CGC 10**: 2 sales, newest 2026-11-22 at $1,355
-- **CGC 9**: 1 sale, newest 2026-11-01 at $650
-- **CGC 8.5**: 1 sale, newest 2026-12-10 at $330
-- **CGC 8**: 2 sales, newest 2026-11-04 at $310
-- **BGS 10**: 1 sale, newest 2026-11-01 at $5,400
-- **BGS 9.5**: 5 sales, newest 2026-10-18 at $1,575
-- **BGS 8.5**: 1 sale, newest 2026-10-28 at $435
-- **PSA 7.5**: 1 sale, newest 2026-10-19 at $350
+- **PSA 10**: 15 sales, newest 2026-12-13 at $4,150
+- **PSA 9**: 13 sales, newest 2026-12-19 at $1,015
+- **PSA 8**: 12 sales, newest 2026-12-02 at $350
+- **PSA 7**: 15 sales, newest 2026-12-13 at $288
+- **PSA 6**: 15 sales, newest 2026-12-18 at $220
+- **PSA 5**: 14 sales, newest 2026-12-02 at $270
+- **PSA 4**: 12 sales, newest 2026-11-09 at $170
+- **PSA 3**: 7 sales, newest 2026-11-01 at $136
+- **PSA 2**: 4 sales, newest 2026-06-03 at $135
+- **PSA 1**: 16 sales, newest 2026-11-28 at $107
+- **CGC 10**: 10 sales, newest 2026-11-22 at $1,355
+- **CGC 9.5**: 3 sales, newest 2026-09-05 at $700
+- **CGC 9**: 16 sales, newest 2026-11-01 at $650
+- **CGC 8.5**: 13 sales, newest 2026-12-10 at $330
+- **CGC 8**: 10 sales, newest 2026-11-04 at $310
+- **CGC 7**: 1 sale, newest 2025-09-24 at $280
+- **BGS 10**: 3 sales, newest 2026-11-01 at $5,400
+- **BGS 9.5**: 12 sales, newest 2026-10-18 at $1,575
+- **BGS 9**: 10 sales, newest 2026-08-30 at $522
+- **BGS 8.5**: 6 sales, newest 2026-10-28 at $435
+- **BGS 8**: 3 sales, newest 2026-07-26 at $325
+- **BGS 4.5**: 1 sale, newest 2026-09-13 at $100
+- **BGS 7**: 1 sale, newest 2022-03-27 at $32
+- **CGC 5.5**: 2 sales, newest 2026-04-02 at $170
+- **CGC 6**: 2 sales, newest 2025-02-03 at $75
+- **CGC 6.5**: 2 sales, newest 2026-09-07 at $180
+- **CGC 7.5**: 3 sales, newest 2026-06-28 at $168
+- **CGC Authentic**: 1 sale, newest 2025-11-16 at $174
+- **PSA 6.5**: 1 sale, newest 2026-08-30 at $223
+- **PSA 7.5**: 2 sales, newest 2026-10-19 at $350
+- **PSA 8.5**: 3 sales, newest 2026-06-21 at $506
+- **PSA Authentic**: 1 sale, newest 2026-03-15 at $161
+- **SGC 10**: 4 sales, newest 2025-08-18 at $1,325
+- **SGC 2**: 1 sale, newest 2025-07-04 at $80
+- **SGC 7**: 2 sales, newest 2026-07-28 at $225
+- **SGC 8.5**: 1 sale, newest 2025-09-16 at $280
+- **SGC 9**: 3 sales, newest 2026-04-17 at $585
 
 ## 2015 Pokémon XY Ancient Origins Promo Jumbo Shiny Ex Box M Rayquaza Ex #98
 `m-rayquaza-ex-ancient-origins-promo-98` · checked 2026-12-20 · https://alt.xyz/itm/3ec869be-cafa-4393-91fd-d42404551783/sold
@@ -99100,14 +99120,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 4 sales, newest 2026-12-08 at $66
 
 ## 2015 Roaring Skies English Hydreigon Ex #103
-`hydreigon-ex-roaring-skies-103` · checked 2026-12-20 · https://alt.xyz/itm/b55e9f23-db51-4789-a409-09d495b38731/sold
+`hydreigon-ex-roaring-skies-103` · checked 2026-12-22 · https://alt.xyz/itm/b55e9f23-db51-4789-a409-09d495b38731/sold, https://alt.xyz/itm/2a8f3dd1-544f-4ecd-832b-701bdaf1fc73/sold
 
-- **PSA 10**: 5 sales, newest 2026-10-24 at $12,410
-- **PSA 9**: 4 sales, newest 2026-10-23 at $949
-- **PSA 8**: 2 sales, newest 2026-10-25 at $150
-- **PSA 7**: 6 sales, newest 2026-12-11 at $60
-- **PSA 6**: 1 sale, newest 2026-11-06 at $89
-- **CGC 7.5**: 1 sale, newest 2026-09-22 at $60
+- **PSA 10**: 14 sales, newest 2026-10-24 at $12,410
+- **PSA 9**: 16 sales, newest 2026-10-23 at $949
+- **PSA 8**: 14 sales, newest 2026-10-25 at $150
+- **PSA 7**: 16 sales, newest 2026-12-11 at $60
+- **PSA 6**: 9 sales, newest 2026-11-08 at $25
+- **PSA 5**: 3 sales, newest 2026-06-20 at $25
+- **PSA 1**: 3 sales, newest 2026-11-08 at $37
+- **CGC 9**: 3 sales, newest 2026-09-21 at $46
+- **CGC 8.5**: 12 sales, newest 2026-09-21 at $20
+- **CGC 8**: 6 sales, newest 2026-08-30 at $26
+- **BGS 8.5**: 3 sales, newest 2026-06-04 at $49
+- **BGS 8**: 2 sales, newest 2026-07-19 at $40
+- **CGC 7.5**: 7 sales, newest 2026-09-27 at $28
+- **PSA 8.5**: 1 sale, newest 2023-06-06 at $23
+- **SGC 8**: 1 sale, newest 2023-03-19 at $16
 
 ## 2015 XY & XY Break Promo Japanese Corocoro Ichiban! August 2015 Sableye #147
 `sableye-japanese-break-promo-147` · checked 2026-12-20 · https://alt.xyz/itm/37fa18a5-52f9-4c0d-ba54-865fe62373e1/sold
