@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 440860 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 440936 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -85995,9 +85995,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7**: 4 sales, newest 2026-08-30 at $23
 
 ## 2013 Pokémon Black and White Megalo Cannon Japanese 1st Edition Reuniclus #36
-`reuniclus-japanese-megalo-cannon-1st-edition-36` · checked 2026-12-20 · https://alt.xyz/itm/84033003-c730-4505-98e6-b6e4da805256/sold
+`reuniclus-japanese-megalo-cannon-1st-edition-36` · checked 2026-12-21 · https://alt.xyz/itm/84033003-c730-4505-98e6-b6e4da805256/sold, https://alt.xyz/itm/f3a0120d-a17e-4571-866e-8a87ef5153d1/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-11 at $180
+- **PSA 10**: 5 sales, newest 2026-10-11 at $180
+- **PSA 8**: 1 sale, newest 2026-06-07 at $20
+- **CGC 10**: 3 sales, newest 2026-02-22 at $12
+- **CGC 9**: 1 sale, newest 2026-10-18 at $10
+- **CGC Pristine 10**: 1 sale, newest 2026-08-15 at $100
 
 ## 2013 Pokémon Black and White Megalo Cannon Japanese Genesect Ex #78
 `genesect-ex-japanese-megalo-cannon-78` · checked 2026-12-21 · https://alt.xyz/itm/e67f257e-8cc8-46f1-8d18-d27698bb389f/sold, https://alt.xyz/itm/6a488716-90fe-42b6-a0f0-4f07ab501481/sold
@@ -87414,10 +87418,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 4 sales, newest 2026-01-18 at $108
 
 ## 2013 Pokémon Black and White Shiny Collection Japanese Kirlia #009
-`kirlia-japanese-shiny-collection-9` · checked 2026-12-20 · https://alt.xyz/itm/19a22908-9320-411b-a550-a59c65ece71a/sold
+`kirlia-japanese-shiny-collection-9` · checked 2026-12-21 · https://alt.xyz/itm/19a22908-9320-411b-a550-a59c65ece71a/sold, https://alt.xyz/itm/57e5a169-1dea-41b1-9f22-6ed16565f6b0/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-03 at $200
-- **PSA 9**: 2 sales, newest 2026-10-14 at $55
+- **PSA 10**: 16 sales, newest 2026-11-03 at $200
+- **PSA 9**: 16 sales, newest 2026-12-08 at $36
+- **PSA 8**: 5 sales, newest 2026-06-30 at $15
+- **PSA 6**: 4 sales, newest 2026-07-28 at $15
+- **CGC 10**: 15 sales, newest 2026-08-30 at $25
+- **CGC 9**: 5 sales, newest 2026-11-08 at $13
+- **CGC 8.5**: 3 sales, newest 2026-09-06 at $10
+- **CGC 8**: 5 sales, newest 2026-10-20 at $18
+- **CGC 7.5**: 1 sale, newest 2026-03-26 at $13
+- **CGC Pristine 10**: 4 sales, newest 2026-04-16 at $66
 
 ## 2013 Pokémon Black and White Shiny Collection Japanese Minccino #018
 `minccino-japanese-shiny-collection-18` · checked 2026-12-21 · https://alt.xyz/itm/ede44ed4-4cee-46f7-990f-f5cdeb9ce42b/sold, https://alt.xyz/itm/f79f1eba-4605-4c60-bc35-8df3b0a0cb14/sold
