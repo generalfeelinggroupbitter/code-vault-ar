@@ -11523,3 +11523,5 @@ giratina-plasma-storm-holo-62 | MACHINE-FAIL | 2026-12-21 | no exact match in Al
 reshiram-legendary-treasures-reverse-holo-28 | MACHINE-FAIL | 2026-12-21 | no exact match in Alt search; Alt showed: 2013 Pokemon Black and White Legendary Treasures Holo Reshiram #28
 leafeon-sylveon-collection-holo-bw87 | MACHINE-FAIL | 2026-12-21 | no exact match in Alt search; Alt showed: 2013 Pokemon Black and White Sylveon Collection Leafeon #BW87 (x3)
 tornadus-ex-promo-prerelease-bw96 | MACHINE-FAIL | 2026-12-21 | no exact match in Alt search; Alt showed: 2013 Pokemon Black & White Promo Legendary Treasures Prerelease Staff Tornadus Ex #BW96
+white-kyurem-japanese-promo-holo-217 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 34 from Alt; pop 12 grades
+serperior-japanese-promo-198 | ONEREAD-DONE | 2026-12-21 | replaced 5 sales (last 12 months + Alt's span per grade) with 59 from Alt; pop 17 grades

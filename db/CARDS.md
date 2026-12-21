@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 439689 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 439774 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -84124,18 +84124,33 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-11-01 at $28
 
 ## 2013 Black & White Promos Japanese Premium Holo Card Special Pack White Kyurem Promo White Kyurem #217
-`white-kyurem-japanese-promo-holo-217` · checked 2026-12-20 · https://alt.xyz/itm/df8c3815-8716-4321-b24a-b5bc461e5a1b/sold
+`white-kyurem-japanese-promo-holo-217` · checked 2026-12-21 · https://alt.xyz/itm/df8c3815-8716-4321-b24a-b5bc461e5a1b/sold, https://alt.xyz/itm/608f8b51-0992-4a7e-a67e-2e98e3955a93/sold
 
-- **PSA 9**: 1 sale, newest 2026-11-02 at $262
-- **PSA 8**: 1 sale, newest 2026-10-10 at $98
+- **PSA 10**: 12 sales, newest 2026-07-18 at $1,100
+- **PSA 9**: 12 sales, newest 2026-11-02 at $262
+- **PSA 8**: 2 sales, newest 2026-10-10 at $98
+- **PSA 7**: 3 sales, newest 2026-05-22 at $25
+- **CGC 10**: 2 sales, newest 2025-11-29 at $51
 - **CGC 8.5**: 1 sale, newest 2026-10-06 at $120
+- **CGC 6**: 1 sale, newest 2025-12-12 at $5
+- **CGC Authentic**: 1 sale, newest 2026-10-31 at $14
 
 ## 2013 Black & White Promos Japanese Spiral Force Thunder Knuckle Campaign Pack Serperior #198
-`serperior-japanese-promo-198` · checked 2026-12-20 · https://alt.xyz/itm/5d7a918e-089a-4d50-af02-d72a6a265156/sold
+`serperior-japanese-promo-198` · checked 2026-12-21 · https://alt.xyz/itm/5d7a918e-089a-4d50-af02-d72a6a265156/sold, https://alt.xyz/itm/2d966314-9ab8-4f12-8f0a-ba9c94a89c8c/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-18 at $260
-- **PSA 9**: 1 sale, newest 2026-09-30 at $62
-- **PSA 8**: 1 sale, newest 2026-10-13 at $60
+- **PSA 10**: 16 sales, newest 2026-12-03 at $336
+- **PSA 9**: 16 sales, newest 2026-12-07 at $59
+- **PSA 8**: 2 sales, newest 2026-10-13 at $60
+- **PSA 7**: 2 sales, newest 2026-06-09 at $31
+- **PSA 5**: 1 sale, newest 2022-10-14 at $16
+- **CGC 10**: 8 sales, newest 2026-12-04 at $62
+- **CGC 9.5**: 1 sale, newest 2026-02-01 at $13
+- **CGC 9**: 4 sales, newest 2025-10-26 at $26
+- **CGC 8**: 2 sales, newest 2026-12-13 at $13
+- **CGC 6.5**: 1 sale, newest 2025-08-05 at $10
+- **CGC 7.5**: 1 sale, newest 2026-09-20 at $17
+- **CGC Authentic**: 1 sale, newest 2026-10-04 at $23
+- **CGC Pristine 10**: 4 sales, newest 2026-06-19 at $140
 
 ## 2013 Black & White Promos Japanese V Jump Magazine Salamence #195
 `salamence-japanese-promo-195` · checked 2026-12-21 · https://alt.xyz/itm/6aba7c3a-5f28-471a-989d-8bdb9909894a/sold, https://alt.xyz/itm/4422a139-3be3-4bd8-8b2f-b93d6dad8009/sold
