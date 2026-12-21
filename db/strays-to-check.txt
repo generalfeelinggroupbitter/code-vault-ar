@@ -2333,3 +2333,6 @@ genesect-japanese-promo-219 | PSA 9 | $10 | 2024-11-16 | Alt-reported eBay (auct
 torchic-legendary-treasures-rc5 | CGC 9 | $4 | 2024-09-11 | Alt-reported eBay (auction) | grade median $31 | OPEN
 xerneas-ex-japanese-collection-1st-edition-63 | PSA 8 | $11 | 2024-03-03 | Alt-reported eBay (auction) | grade median $84 | OPEN
 imakuni-japanese-ex-battle-boost-1st-edition-96 | PSA 9 | $11 | 2023-10-30 | Alt-reported eBay (auction) | grade median $50 | OPEN
+lugia-ex-plasma-storm-108 | PSA 7 | $15 | 2025-07-02 | Alt-reported eBay (auction) | grade median $74 | OPEN
+lugia-ex-plasma-storm-108 | PSA 7 | $13 | 2025-06-09 | Alt-reported eBay (auction) | grade median $74 | OPEN
+lugia-ex-plasma-storm-108 | PSA 7 | $18 | 2025-04-19 | Alt-reported eBay (auction) | grade median $74 | OPEN

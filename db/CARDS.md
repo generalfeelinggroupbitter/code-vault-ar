@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 437335 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 437442 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -85739,10 +85739,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2021-06-28 at $25
 
 ## 2013 Pokémon Black and White Legendary Treasures Zapdos #46
-`zapdos-legendary-treasures-46` · checked 2026-12-20 · https://alt.xyz/itm/93ed7030-f707-4a27-90ec-9184cc9663ff/sold
+`zapdos-legendary-treasures-46` · checked 2026-12-21 · https://alt.xyz/itm/93ed7030-f707-4a27-90ec-9184cc9663ff/sold, https://alt.xyz/itm/30b78f94-2b23-48e2-805b-0c5a3d7a8971/sold
 
-- **PSA 9**: 4 sales, newest 2026-11-01 at $610
-- **PSA 8**: 1 sale, newest 2026-10-02 at $66
+- **PSA 10**: 2 sales, newest 2022-07-18 at $51
+- **PSA 9**: 4 sales, newest 2026-09-19 at $16
+- **PSA 8**: 4 sales, newest 2026-12-19 at $16
+- **PSA 7**: 2 sales, newest 2025-04-19 at $11
+- **CGC 10**: 1 sale, newest 2026-08-19 at $31
+- **CGC 9.5**: 2 sales, newest 2026-10-18 at $20
+- **CGC 9**: 4 sales, newest 2026-12-13 at $29
+- **CGC 8.5**: 2 sales, newest 2026-12-07 at $14
+- **CGC Authentic**: 2 sales, newest 2026-11-19 at $5
 
 ## 2013 Pokémon Black and White Legendary Treasures Zekrom #115
 `zekrom-legendary-treasures-115` · checked 2026-12-21 · https://alt.xyz/itm/d270fde5-1f4d-433e-a04f-34530901b950/sold, https://alt.xyz/itm/be202056-c082-496c-8718-9e7e6b9a087c/sold
@@ -86622,12 +86629,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 2 sales, newest 2026-06-06 at $10
 
 ## 2013 Pokémon Black and White Plasma Storm Lugia Ex #108
-`lugia-ex-plasma-storm-108` · checked 2026-12-20 · https://alt.xyz/itm/e0ed9af4-3b73-4693-a3b4-40f500621a98/sold
+`lugia-ex-plasma-storm-108` · checked 2026-12-21 · https://alt.xyz/itm/e0ed9af4-3b73-4693-a3b4-40f500621a98/sold, https://alt.xyz/itm/b15184c1-b174-405b-842c-3bc224bc0f83/sold
 
-- **PSA 8**: 3 sales, newest 2026-10-21 at $500
-- **PSA 7**: 1 sale, newest 2026-09-26 at $74
-- **PSA 1**: 1 sale, newest 2026-10-06 at $200
-- **CGC 8.5**: 1 sale, newest 2026-09-22 at $90
+- **PSA 10**: 14 sales, newest 2026-11-01 at $18,600
+- **PSA 9**: 14 sales, newest 2026-12-13 at $860
+- **PSA 8**: 16 sales, newest 2026-12-20 at $350
+- **PSA 7**: 13 sales, newest 2026-12-12 at $153
+- **PSA 6**: 9 sales, newest 2026-12-18 at $90
+- **PSA 5**: 3 sales, newest 2026-12-13 at $76
+- **PSA 3**: 1 sale, newest 2026-08-01 at $30
+- **PSA 1**: 3 sales, newest 2026-10-06 at $200
+- **CGC 10**: 1 sale, newest 2023-11-13 at $85
+- **CGC 8.5**: 8 sales, newest 2026-11-12 at $173
+- **CGC 8**: 1 sale, newest 2026-09-02 at $65
+- **CGC 7**: 3 sales, newest 2025-08-07 at $40
+- **BGS 8**: 1 sale, newest 2026-08-20 at $41
+- **CGC 4.5**: 1 sale, newest 2026-10-12 at $40
+- **CGC 6**: 1 sale, newest 2024-10-20 at $10
+- **CGC 6.5**: 2 sales, newest 2026-08-30 at $25
+- **CGC 7.5**: 4 sales, newest 2026-12-01 at $199
 
 ## 2013 Pokémon Black and White Plasma Storm Moltres Ex #14
 `moltres-ex-plasma-storm-14` · checked 2026-12-21 · https://alt.xyz/itm/833064db-6667-4af2-a29b-4d3a75479e6e/sold, https://alt.xyz/itm/43162cda-c221-4181-aab1-c4de7cfdc461/sold
