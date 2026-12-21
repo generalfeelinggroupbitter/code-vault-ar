@@ -2670,3 +2670,6 @@ black-kyurem-star-promo-xy80 | CGC 8.5 | $7 | 2024-06-26 | Alt-reported eBay (au
 pretend-magikarp-pikachu-japanese-promo-holo-150 | PSA 8 | $455 | 2021-08-21 | Alt-reported eBay (auction) | grade median $3,040 | OPEN
 pretend-magikarp-pikachu-japanese-promo-holo-150 | PSA 8 | $500 | 2021-06-21 | Alt-reported eBay (auction) | grade median $3,040 | OPEN
 pretend-magikarp-pikachu-japanese-promo-holo-150 | PSA 8 | $450 | 2021-04-12 | Alt-reported eBay (best offer) | grade median $3,040 | OPEN
+gengar-breakthrough-holo-60 | CGC 9 | $16 | 2025-08-23 | Alt-reported eBay (auction) | grade median $70 | OPEN
+gengar-breakthrough-holo-60 | CGC 8 | $7 | 2024-07-07 | Alt-reported eBay (auction) | grade median $38 | OPEN
+gengar-breakthrough-holo-60 | CGC 9 | $16 | 2023-10-12 | Alt-reported eBay (auction) | grade median $70 | OPEN

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 459798 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 459930 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -95924,18 +95924,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 3 sales, newest 2026-12-12 at $121
 
 ## 2015 Pokémon XY Ancient Origins Ampharos Ex #87
-`ampharos-ex-ancient-origins-87` · checked 2026-12-20 · https://alt.xyz/itm/49c5fa52-ec2b-48b2-9bad-6a0ae7738385/sold
+`ampharos-ex-ancient-origins-87` · checked 2026-12-22 · https://alt.xyz/itm/49c5fa52-ec2b-48b2-9bad-6a0ae7738385/sold, https://alt.xyz/itm/f957b018-ccee-4660-814d-38d8931db4d7/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-13 at $2,190
-- **PSA 9**: 13 sales, newest 2026-12-06 at $223
-- **PSA 8**: 3 sales, newest 2026-11-25 at $108
-- **PSA 7**: 3 sales, newest 2026-12-12 at $63
-- **PSA 6**: 2 sales, newest 2026-11-06 at $80
-- **PSA 5**: 1 sale, newest 2026-11-01 at $79
-- **CGC 10**: 1 sale, newest 2026-11-04 at $539
-- **CGC 9**: 1 sale, newest 2026-10-09 at $85
-- **CGC 8.5**: 1 sale, newest 2026-10-25 at $94
-- **CGC 8**: 1 sale, newest 2026-11-01 at $58
+- **PSA 10**: 15 sales, newest 2026-12-13 at $2,190
+- **PSA 9**: 14 sales, newest 2026-12-06 at $246
+- **PSA 8**: 16 sales, newest 2026-11-25 at $108
+- **PSA 7**: 13 sales, newest 2026-12-12 at $63
+- **PSA 6**: 5 sales, newest 2026-11-06 at $80
+- **PSA 5**: 4 sales, newest 2026-11-01 at $79
+- **PSA 1**: 1 sale, newest 2026-08-17 at $75
+- **CGC 10**: 4 sales, newest 2026-11-04 at $539
+- **CGC 9**: 5 sales, newest 2026-10-09 at $85
+- **CGC 8.5**: 3 sales, newest 2026-10-25 at $94
+- **CGC 8**: 4 sales, newest 2026-11-01 at $58
+- **CGC 7**: 1 sale, newest 2025-06-05 at $24
+- **BGS 8.5**: 1 sale, newest 2025-09-28 at $37
+- **CGC 7.5**: 3 sales, newest 2026-12-07 at $23
 
 ## 2015 Pokémon XY Ancient Origins Cosmos Collection Holo Gyarados #21
 `gyarados-ancient-origins-cosmos-holo-21` · checked 2026-12-22 · https://alt.xyz/itm/531d44ea-2cbc-4686-8b4f-e3e8a2803f6c/sold, https://alt.xyz/itm/35ab3131-9097-4d51-a6ed-c3a1c7afdaab/sold
@@ -96971,23 +96975,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-12-13 at $100
 
 ## 2015 Pokémon XY Breakthrough Holo Gengar #60
-`gengar-breakthrough-holo-60` · checked 2026-12-20 · https://alt.xyz/itm/65264b83-5c03-4fc8-a88b-9ae04bccbf77/sold, https://alt.xyz/itm/407b483e-6f40-414f-a2c6-777a3debe9e0/sold
+`gengar-breakthrough-holo-60` · checked 2026-12-22 · https://alt.xyz/itm/65264b83-5c03-4fc8-a88b-9ae04bccbf77/sold, https://alt.xyz/itm/407b483e-6f40-414f-a2c6-777a3debe9e0/sold, https://alt.xyz/itm/0a5a009f-c44e-401b-bc50-b21c364cc1a4/sold
 
-- **PSA 10**: 6 sales, newest 2026-11-15 at $5,160
+- **PSA 10**: 16 sales, newest 2026-11-15 at $5,400
 - **PSA 9**: 16 sales, newest 2026-12-13 at $440
-- **PSA 8**: 16 sales, newest 2026-12-18 at $200
-- **PSA 7**: 16 sales, newest 2026-12-12 at $125
-- **PSA 6**: 6 sales, newest 2026-12-04 at $58
-- **PSA 5**: 4 sales, newest 2026-11-05 at $62
-- **PSA 1**: 1 sale, newest 2026-10-04 at $68
-- **CGC 10**: 1 sale, newest 2026-11-26 at $1,220
-- **CGC 9**: 3 sales, newest 2026-12-06 at $86
-- **CGC 8.5**: 1 sale, newest 2026-11-04 at $57
-- **CGC 8**: 1 sale, newest 2026-12-13 at $110
-- **CGC 7**: 1 sale, newest 2026-10-15 at $59
+- **PSA 8**: 15 sales, newest 2026-12-18 at $143
+- **PSA 7**: 14 sales, newest 2026-12-12 at $125
+- **PSA 6**: 15 sales, newest 2026-12-04 at $58
+- **PSA 5**: 5 sales, newest 2026-11-05 at $62
+- **PSA 4**: 2 sales, newest 2026-10-07 at $39
+- **PSA 3**: 2 sales, newest 2026-05-10 at $25
+- **PSA 1**: 4 sales, newest 2026-10-04 at $68
+- **CGC 10**: 7 sales, newest 2026-11-26 at $1,220
+- **CGC 9**: 16 sales, newest 2026-12-06 at $86
+- **CGC 8.5**: 14 sales, newest 2026-11-04 at $57
+- **CGC 8**: 6 sales, newest 2026-12-13 at $110
+- **CGC 7**: 3 sales, newest 2026-09-27 at $30
 - **BGS 9.5**: 1 sale, newest 2026-09-22 at $1,000
-- **BGS 8.5**: 1 sale, newest 2026-11-22 at $213
+- **BGS 9**: 4 sales, newest 2026-05-31 at $160
+- **BGS 8.5**: 3 sales, newest 2026-11-22 at $213
+- **CGC 4**: 1 sale, newest 2026-11-22 at $10
 - **CGC 5.5**: 1 sale, newest 2026-11-01 at $70
+- **CGC 6**: 1 sale, newest 2026-11-27 at $27
+- **CGC 6.5**: 2 sales, newest 2026-07-19 at $19
+- **CGC 7.5**: 7 sales, newest 2026-12-07 at $33
+- **CGC Authentic**: 4 sales, newest 2026-06-28 at $28
+- **PSA 8.5**: 1 sale, newest 2026-08-27 at $293
 
 ## 2015 Pokémon XY Breakthrough Holo Mismagius #66
 `mismagius-breakthrough-holo-66` · checked 2026-12-20 · https://alt.xyz/itm/99580b57-ef02-47e4-ac3f-ee934c4dd7f4/sold
