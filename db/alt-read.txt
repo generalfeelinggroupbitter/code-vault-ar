@@ -11351,3 +11351,5 @@ riolu-japanese-everyones-exciting-battle-26 | MACHINE-FAIL | 2026-12-21 | no exa
 hydreigon-legendary-treasures-holo-99 | MACHINE-FAIL | 2026-12-21 | no exact match in Alt search; Alt showed: 2022 Pokemon Sword and Shield Black Star Promo Ultra Premium Collection Charizard V #SWSH260 (1st pass); 2013 Pokemon Black and White Legendary Treasures Reverse Holo Hydreigon #99 (2nd pass, Reverse Holo only)
 palkia-ex-japanese-megalo-cannon-1st-edition-81 | ONEREAD-DONE | 2026-12-21 | replaced 8 sales (last 12 months + Alt's span per grade) with 56 from Alt; pop 21 grades
 charizard-japanese-ex-battle-boost-1st-edition-11 | ONEREAD-DONE | 2026-12-21 | replaced 9 sales (last 12 months + Alt's span per grade) with 71 from Alt; pop 28 grades
+mewtwo-japanese-half-deck-1 | ONEREAD-DONE | 2026-12-21 | replaced 14 sales (last 12 months + Alt's span per grade) with 68 from Alt; pop 25 grades
+metagross-promo-staff-prerelease-bw75 | ONEREAD-DONE | 2026-12-21 | replaced 11 sales (last 12 months + Alt's span per grade) with 52 from Alt; pop 20 grades

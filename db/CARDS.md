@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 433475 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 433570 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -84527,12 +84527,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 1 sale, newest 2026-10-03 at $75
 
 ## 2013 Pokémon Black & White Promo Plasma Freeze Prerelease Staff Metagross #BW75
-`metagross-promo-staff-prerelease-bw75` · checked 2026-12-20 · https://alt.xyz/itm/04d072d1-7add-4846-9461-7196bb4040b0/sold
+`metagross-promo-staff-prerelease-bw75` · checked 2026-12-21 · https://alt.xyz/itm/04d072d1-7add-4846-9461-7196bb4040b0/sold, https://alt.xyz/itm/f3066710-69b0-4380-8a14-8b005b43a211/sold
 
-- **PSA 9**: 3 sales, newest 2026-11-22 at $1,536
-- **PSA 8**: 4 sales, newest 2026-12-18 at $445
-- **CGC 9**: 3 sales, newest 2026-12-15 at $400
+- **PSA 10**: 1 sale, newest 2026-07-05 at $21,600
+- **PSA 9**: 16 sales, newest 2026-11-22 at $1,536
+- **PSA 8**: 16 sales, newest 2026-12-18 at $445
+- **PSA 7**: 6 sales, newest 2026-08-23 at $400
+- **PSA 6**: 1 sale, newest 2025-08-07 at $75
+- **CGC 9**: 4 sales, newest 2026-12-15 at $400
+- **CGC 8.5**: 2 sales, newest 2026-03-18 at $250
+- **CGC 8**: 3 sales, newest 2026-07-26 at $372
 - **BGS 9.5**: 1 sale, newest 2026-10-06 at $3,263
+- **CGC 6**: 1 sale, newest 2026-09-13 at $300
+- **CGC 7.5**: 1 sale, newest 2025-09-20 at $138
 
 ## 2013 Pokémon Black & White Promo Smooth Cosmos Holo Ampharos #BW67
 `ampharos-promo-cosmos-holo-bw67` · checked 2026-12-21 · https://alt.xyz/itm/742a7d15-df45-4bda-b530-48f239af8703/sold, https://alt.xyz/itm/b9dfb295-54d8-46a9-9217-363d6275363d/sold, https://alt.xyz/itm/a1ae729c-dd7a-4f4c-9878-db3f27988285/sold
@@ -87367,12 +87374,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 4.5**: 1 sale, newest 2025-03-16 at $20
 
 ## 2013 Pokémon Japanese Black & White Mewtwo Half Deck Mewtwo #1
-`mewtwo-japanese-half-deck-1` · checked 2026-12-20 · https://alt.xyz/itm/56a1fe0c-d73f-4529-b3d7-936d064e0bbf/sold
+`mewtwo-japanese-half-deck-1` · checked 2026-12-21 · https://alt.xyz/itm/56a1fe0c-d73f-4529-b3d7-936d064e0bbf/sold, https://alt.xyz/itm/48752cd5-0836-4098-9b2b-f2f44f22fb6a/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-15 at $2,649
-- **PSA 9**: 3 sales, newest 2026-12-07 at $390
-- **PSA 8**: 7 sales, newest 2026-12-16 at $255
+- **PSA 10**: 16 sales, newest 2026-11-15 at $2,649
+- **PSA 9**: 16 sales, newest 2026-12-07 at $390
+- **PSA 8**: 15 sales, newest 2026-12-16 at $255
+- **PSA 7**: 4 sales, newest 2025-12-28 at $18
+- **PSA 6**: 2 sales, newest 2024-11-23 at $25
+- **PSA 5**: 2 sales, newest 2026-08-16 at $53
 - **CGC 10**: 1 sale, newest 2026-11-15 at $660
+- **CGC 9**: 4 sales, newest 2026-07-04 at $295
+- **CGC 8.5**: 1 sale, newest 2026-03-19 at $125
+- **CGC 8**: 1 sale, newest 2025-07-24 at $95
+- **CGC Authentic**: 1 sale, newest 2026-04-04 at $35
+- **CGC Pristine 10**: 3 sales, newest 2026-11-02 at $2,901
+- **PSA Authentic**: 1 sale, newest 2023-01-22 at $59
+- **SGC 7**: 1 sale, newest 2024-03-10 at $28
 
 ## 2013 Pokémon Japanese Black & White Promo Corocoro Magazine April Genesect #209
 `genesect-japanese-promo-209` · checked 2026-12-20 · https://alt.xyz/itm/c567ab4a-c3db-4d25-a4b7-641ba16224c5/sold
