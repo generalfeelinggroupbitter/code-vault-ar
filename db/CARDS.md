@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 449854 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 449882 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -91099,11 +91099,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8**: 1 sale, newest 2026-12-10 at $912
 
 ## 2014 Pokémon XY Flashfire Russian Charizard Ex #100
-`charizard-ex-flashfire-russian-100` · checked 2026-12-20 · https://alt.xyz/itm/61899365-616f-4507-9c51-324f233d07d4/sold
+`charizard-ex-flashfire-russian-100` · checked 2026-12-21 · https://alt.xyz/itm/61899365-616f-4507-9c51-324f233d07d4/sold, https://alt.xyz/itm/1e43b3bb-5076-41ae-bbdf-bb714d9a2218/sold
 
-- **PSA 7**: 1 sale, newest 2026-11-22 at $311
+- **PSA 9**: 1 sale, newest 2024-05-29 at $1,000
+- **PSA 7**: 2 sales, newest 2026-11-22 at $311
 - **CGC 8.5**: 1 sale, newest 2026-11-11 at $1,500
-- **BGS 8**: 1 sale, newest 2026-10-15 at $287
+- **BGS 8**: 2 sales, newest 2026-10-15 at $287
 
 ## 2014 Pokémon XY Flashfire Secret Rare M Kangaskhan Ex #109
 `m-kangaskhan-ex-flashfire-109` · checked 2026-12-21 · https://alt.xyz/itm/159c70da-8128-4b34-b738-d93074b6e9f3/sold, https://alt.xyz/itm/dda97a95-95f1-41de-a858-2af514b1295d/sold
@@ -91244,10 +91245,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2024-01-19 at $23
 
 ## 2014 Pokémon XY Furious Fists Cracked Ice-Enchanted Echo Theme Deck Sylveon #72
-`sylveon-furious-fists-cracked-ice-72` · checked 2026-12-20 · https://alt.xyz/itm/297e34c0-1e5f-4364-a1e3-98a82becb685/sold
+`sylveon-furious-fists-cracked-ice-72` · checked 2026-12-21 · https://alt.xyz/itm/297e34c0-1e5f-4364-a1e3-98a82becb685/sold, https://alt.xyz/itm/306e4d59-5050-40e8-95fd-f8c7aeddad65/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-31 at $1,550
-- **PSA 7**: 3 sales, newest 2026-11-07 at $359
+- **PSA 9**: 8 sales, newest 2026-10-31 at $1,550
+- **PSA 8**: 5 sales, newest 2026-06-18 at $100
+- **PSA 7**: 6 sales, newest 2026-11-07 at $359
+- **PSA 6**: 1 sale, newest 2025-11-13 at $15
+- **PSA 5**: 1 sale, newest 2025-01-11 at $40
+- **PSA 4**: 1 sale, newest 2025-11-13 at $15
+- **CGC 9.5**: 2 sales, newest 2025-02-13 at $250
+- **CGC 8.5**: 1 sale, newest 2024-05-05 at $11
+- **CGC 8**: 2 sales, newest 2026-09-19 at $75
+- **CGC 6.5**: 1 sale, newest 2026-05-26 at $20
+- **CGC 7.5**: 1 sale, newest 2026-03-11 at $30
 
 ## 2014 Pokémon XY Furious Fists Crosshatch City Championships Staff Holo Torchic #12
 `torchic-furious-fists-staff-holo-12` · checked 2026-12-21 · https://alt.xyz/itm/e24ce3c6-73ec-4bb3-bc4a-73d6abd0c333/sold, https://alt.xyz/itm/1484fb51-ae5b-4712-b1b9-3d9082af5cd8/sold
