@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 436776 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 436798 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -84182,10 +84182,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-09 at $417
 
 ## 2013 Collection X - Xy1 (Blue) Japanese Xerneas Ex #63
-`xerneas-ex-japanese-collection-xy1-blue-63` · checked 2026-12-20 · https://alt.xyz/itm/8ff89f1a-4859-4158-874b-40837e89e53b/sold
+`xerneas-ex-japanese-collection-xy1-blue-63` · checked 2026-12-21 · https://alt.xyz/itm/8ff89f1a-4859-4158-874b-40837e89e53b/sold, https://alt.xyz/itm/5da6e714-a087-4d5c-ad23-4588ad4c2f39/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-10 at $800
-- **PSA 9**: 1 sale, newest 2026-09-27 at $106
+- **PSA 10**: 14 sales, newest 2026-10-10 at $800
+- **PSA 9**: 5 sales, newest 2026-09-27 at $106
+- **PSA 8**: 1 sale, newest 2026-03-18 at $60
+- **PSA 4**: 2 sales, newest 2026-10-28 at $23
+- **CGC 10**: 2 sales, newest 2025-07-31 at $109
 - **CGC 9**: 1 sale, newest 2026-10-27 at $125
 
 ## 2013 Collection Y - Xy1 (Red) - Japanese Emolga Ex #062
