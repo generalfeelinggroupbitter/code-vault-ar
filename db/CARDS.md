@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 429883 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 429978 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -84490,12 +84490,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 1 sale, newest 2026-10-06 at $3,263
 
 ## 2013 Pokémon Black & White Promo Smooth Cosmos Holo Ampharos #BW67
-`ampharos-promo-cosmos-holo-bw67` · checked 2026-12-20 · https://alt.xyz/itm/742a7d15-df45-4bda-b530-48f239af8703/sold, https://alt.xyz/itm/b9dfb295-54d8-46a9-9217-363d6275363d/sold
+`ampharos-promo-cosmos-holo-bw67` · checked 2026-12-21 · https://alt.xyz/itm/742a7d15-df45-4bda-b530-48f239af8703/sold, https://alt.xyz/itm/b9dfb295-54d8-46a9-9217-363d6275363d/sold, https://alt.xyz/itm/a1ae729c-dd7a-4f4c-9878-db3f27988285/sold
 
 - **PSA 10**: 1 sale, newest 2026-11-01 at $24,600
-- **PSA 9**: 1 sale, newest 2026-11-09 at $900
-- **PSA 8**: 3 sales, newest 2026-10-05 at $475
-- **PSA 7**: 4 sales, newest 2026-11-13 at $210
+- **PSA 9**: 8 sales, newest 2026-11-09 at $900
+- **PSA 8**: 2 sales, newest 2022-07-24 at $18
+- **PSA 7**: 1 sale, newest 2025-04-28 at $34
+- **BGS 8.5**: 1 sale, newest 2025-11-13 at $50
 
 ## 2013 Pokémon Black & White Promo Thundurus Ex #BW81
 `thundurus-ex-promo-bw81` · checked 2026-12-20 · https://alt.xyz/itm/40eaa597-cfa1-4a54-94f1-bc1368bcb4ed/sold
@@ -84860,20 +84861,31 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-10-09 at $385
 
 ## 2013 Pokémon Black and White Legendary Treasures Lugia Ex #102
-`lugia-ex-102` · checked 2026-12-20 · https://alt.xyz/itm/d8be609a-4a9b-4bf1-9b95-a0ad2da18fb3/sold
+`lugia-ex-102` · checked 2026-12-21 · https://alt.xyz/itm/d8be609a-4a9b-4bf1-9b95-a0ad2da18fb3/sold, https://alt.xyz/itm/d03b03eb-4529-4294-8b4d-233f2b7f24c7/sold
 
-- **PSA 10**: 13 sales, newest 2026-12-10 at $7,996
-- **PSA 9**: 8 sales, newest 2026-12-16 at $510
-- **PSA 8**: 13 sales, newest 2026-11-22 at $300
-- **PSA 7**: 7 sales, newest 2026-12-19 at $105
-- **PSA 6**: 1 sale, newest 2026-12-09 at $72
-- **PSA 5**: 2 sales, newest 2026-12-16 at $65
-- **PSA 1**: 1 sale, newest 2026-11-07 at $100
-- **CGC 9**: 1 sale, newest 2026-11-12 at $201
-- **CGC 8.5**: 1 sale, newest 2026-09-22 at $90
-- **CGC 8**: 3 sales, newest 2026-10-10 at $239
-- **CGC 7**: 1 sale, newest 2026-12-06 at $120
-- **CGC 7.5**: 2 sales, newest 2026-10-26 at $75
+- **PSA 10**: 15 sales, newest 2026-12-10 at $7,996
+- **PSA 9**: 13 sales, newest 2026-12-16 at $510
+- **PSA 8**: 14 sales, newest 2026-11-22 at $300
+- **PSA 7**: 16 sales, newest 2026-12-19 at $105
+- **PSA 6**: 15 sales, newest 2026-12-09 at $72
+- **PSA 5**: 7 sales, newest 2026-12-16 at $65
+- **PSA 4**: 2 sales, newest 2026-03-21 at $19
+- **PSA 1**: 5 sales, newest 2026-11-07 at $100
+- **CGC 10**: 1 sale, newest 2026-01-23 at $500
+- **CGC 9.5**: 2 sales, newest 2024-11-23 at $38
+- **CGC 9**: 15 sales, newest 2026-11-12 at $201
+- **CGC 8.5**: 10 sales, newest 2026-09-22 at $90
+- **CGC 8**: 9 sales, newest 2026-10-10 at $239
+- **CGC 7**: 3 sales, newest 2026-12-06 at $120
+- **BGS 9.5**: 1 sale, newest 2024-10-20 at $51
+- **BGS 9**: 3 sales, newest 2026-08-27 at $230
+- **BGS 8.5**: 1 sale, newest 2022-04-16 at $45
+- **CGC 4.5**: 2 sales, newest 2026-10-17 at $41
+- **CGC 6.5**: 2 sales, newest 2025-11-11 at $20
+- **CGC 7.5**: 3 sales, newest 2026-10-26 at $75
+- **CGC Authentic**: 3 sales, newest 2026-10-04 at $120
+- **SGC 5**: 1 sale, newest 2023-06-27 at $7
+- **SGC 6**: 1 sale, newest 2024-02-23 at $15
 
 ## 2013 Pokémon Black and White Legendary Treasures Meloetta #86
 `meloetta-legendary-treasures-86` · checked 2026-12-20 · https://alt.xyz/itm/0efb357c-c8b3-4b5d-ad57-25e7b4e235c0/sold

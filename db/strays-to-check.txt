@@ -2207,3 +2207,4 @@ genesect-ex-plasma-blast-holo-97 | PSA 5 | $23 | 2024-09-16 | Alt-reported eBay 
 genesect-ex-plasma-blast-holo-97 | CGC 9 | $75 | 2024-08-15 | Alt-reported eBay (auction) | grade median $569 | OPEN
 genesect-ex-plasma-blast-holo-97 | PSA 10 | $360 | 2022-04-03 | Alt-reported eBay (best offer) | grade median $7,750 | OPEN
 genesect-ex-plasma-blast-holo-97 | PSA 10 | $356 | 2022-02-20 | Alt-reported eBay (auction) | grade median $7,750 | OPEN
+lugia-ex-102 | CGC 7.5 | $11 | 2025-05-11 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $75 | OPEN

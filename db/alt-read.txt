@@ -11284,3 +11284,5 @@ giratina-plasma-storm-reverse-holo-62 | ONEREAD-DONE | 2026-12-21 | replaced 15 
 reshiram-legendary-treasures-rc22 | ONEREAD-DONE | 2026-12-21 | replaced 117 sales (last 12 months + Alt's span per grade) with 302 from Alt; pop 43 grades
 espeon-plasma-freeze-reverse-holo-48 | ONEREAD-DONE | 2026-12-21 | replaced 24 sales (last 12 months + Alt's span per grade) with 70 from Alt; pop 25 grades
 genesect-ex-plasma-blast-holo-97 | ONEREAD-DONE | 2026-12-21 | replaced 40 sales (last 12 months + Alt's span per grade) with 109 from Alt; pop 30 grades
+ampharos-promo-cosmos-holo-bw67 | ONEREAD-DONE | 2026-12-21 | replaced 9 sales (last 12 months + Alt's span per grade) with 13 from Alt; pop 10 grades
+lugia-ex-102 | ONEREAD-DONE | 2026-12-21 | replaced 53 sales (last 12 months + Alt's span per grade) with 144 from Alt; pop 32 grades
