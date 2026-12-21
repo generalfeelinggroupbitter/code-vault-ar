@@ -11838,3 +11838,5 @@ kyogre-ex-japanese-tidal-storm-1st-edition-31 | ONEREAD-DONE | 2026-12-22 | repl
 gym-badge-promo-xy204 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 78 from Alt; pop 18 grades
 manectric-ex-japanese-phantom-gate-1st-edition-89 | ONEREAD-DONE | 2026-12-22 | replaced 6 sales (last 12 months + Alt's span per grade) with 34 from Alt; pop 17 grades
 m-charizard-ex-japanese-battle-deck-xya-2 | ONEREAD-DONE | 2026-12-22 | replaced 14 sales (last 12 months + Alt's span per grade) with 99 from Alt; pop 23 grades
+dragonite-ex-japanese-rising-fist-1st-edition-69 | ONEREAD-DONE | 2026-12-22 | replaced 10 sales (last 12 months + Alt's span per grade) with 58 from Alt; pop 21 grades
+diancie-seven-i-movie-commemoration-set-54 | ONEREAD-DONE | 2026-12-22 | replaced 6 sales (last 12 months + Alt's span per grade) with 27 from Alt; pop 12 grades

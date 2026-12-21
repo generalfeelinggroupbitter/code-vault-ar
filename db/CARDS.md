@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 453624 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 453693 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -93023,10 +93023,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8.5**: 1 sale, newest 2026-10-05 at $51
 
 ## 2014 Pokémon XY Rising Fist Japanese 1st Edition Dragonite Ex #069
-`dragonite-ex-japanese-rising-fist-1st-edition-69` · checked 2026-12-20 · https://alt.xyz/itm/fe47b692-fd8c-410f-a026-e6e0695ca37f/sold
+`dragonite-ex-japanese-rising-fist-1st-edition-69` · checked 2026-12-22 · https://alt.xyz/itm/fe47b692-fd8c-410f-a026-e6e0695ca37f/sold, https://alt.xyz/itm/87039a6a-f401-46b2-87d2-97d7ad607d6d/sold
 
-- **PSA 10**: 9 sales, newest 2026-12-02 at $121
-- **CGC 8**: 1 sale, newest 2026-10-24 at $67
+- **PSA 10**: 16 sales, newest 2026-12-02 at $121
+- **PSA 9**: 16 sales, newest 2026-11-15 at $30
+- **PSA 8**: 1 sale, newest 2026-02-11 at $15
+- **PSA 5**: 2 sales, newest 2024-02-18 at $8
+- **CGC 10**: 10 sales, newest 2026-08-01 at $87
+- **CGC 9**: 2 sales, newest 2026-08-30 at $31
+- **CGC 8.5**: 1 sale, newest 2025-12-21 at $10
+- **CGC 8**: 3 sales, newest 2026-10-24 at $67
+- **BGS 10**: 1 sale, newest 2022-12-04 at $91
+- **CGC Authentic**: 3 sales, newest 2026-10-25 at $8
+- **CGC Pristine 10**: 3 sales, newest 2026-06-12 at $70
 
 ## 2014 Pokémon XY Rising Fist Japanese 1st Edition Eevee #75
 `eevee-japanese-rising-fist-1st-edition-75` · checked 2026-12-20 · https://alt.xyz/itm/0ef9ccb3-8f69-4210-8e0c-c207d757cf7c/sold
@@ -93045,10 +93054,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-10 at $155
 
 ## 2014 Pokémon XY Seven & I Diancie Movie Commemoration Set Diancie #054XYP
-`diancie-seven-i-movie-commemoration-set-54` · checked 2026-12-20 · https://alt.xyz/itm/d0357177-392b-49e0-81c1-0c2ae363afb3/sold
+`diancie-seven-i-movie-commemoration-set-54` · checked 2026-12-22 · https://alt.xyz/itm/d0357177-392b-49e0-81c1-0c2ae363afb3/sold, https://alt.xyz/itm/affea2d6-629e-4657-aae2-7952beda03cf/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-19 at $225
-- **PSA 9**: 2 sales, newest 2026-12-10 at $70
+- **PSA 10**: 16 sales, newest 2026-12-19 at $225
+- **PSA 9**: 6 sales, newest 2026-12-10 at $70
+- **PSA 7**: 3 sales, newest 2022-09-18 at $8
+- **PSA 6**: 1 sale, newest 2024-05-18 at $20
+- **Factory Sealed**: 1 sale, newest 2026-12-07 at $121
 
 ## 2014 Pokémon XY Silver M Metagross Ex Special Pack Mega Metagross Ex #102XYP
 `mega-metagross-ex-silver-m-special-pack-102` · checked 2026-12-20 · https://alt.xyz/itm/8e1138f7-7256-4dc1-9a51-1fa733b996a4/sold
