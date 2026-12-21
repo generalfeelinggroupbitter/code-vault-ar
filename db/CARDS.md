@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 457939 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 458139 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -96798,18 +96798,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-10-16 at $52
 
 ## 2015 Pokémon XY Breakthrough Cosmos Champions Tin Holo Gengar #60
-`gengar-breakthrough-cosmos-holo-60` · checked 2026-12-20 · https://alt.xyz/itm/518f1b6b-24b7-4d0f-98b3-f2b0f2d1377f/sold
+`gengar-breakthrough-cosmos-holo-60` · checked 2026-12-22 · https://alt.xyz/itm/518f1b6b-24b7-4d0f-98b3-f2b0f2d1377f/sold, https://alt.xyz/itm/0a5a009f-c44e-401b-bc50-b21c364cc1a4/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-18 at $66,000
-- **PSA 9**: 4 sales, newest 2026-12-08 at $771
-- **PSA 8**: 7 sales, newest 2026-11-09 at $511
-- **PSA 7**: 2 sales, newest 2026-10-09 at $145
-- **PSA 6**: 4 sales, newest 2026-12-08 at $70
-- **PSA 1**: 4 sales, newest 2026-11-25 at $60
-- **CGC 8.5**: 1 sale, newest 2026-10-16 at $207
-- **CGC 8**: 1 sale, newest 2026-10-24 at $160
-- **CGC 7**: 1 sale, newest 2026-10-18 at $74
-- **CGC 7.5**: 1 sale, newest 2026-09-22 at $119
+- **PSA 10**: 16 sales, newest 2026-11-15 at $5,400
+- **PSA 9**: 16 sales, newest 2026-12-13 at $440
+- **PSA 8**: 15 sales, newest 2026-12-18 at $143
+- **PSA 7**: 14 sales, newest 2026-12-12 at $125
+- **PSA 6**: 15 sales, newest 2026-12-04 at $58
+- **PSA 5**: 5 sales, newest 2026-11-05 at $62
+- **PSA 4**: 2 sales, newest 2026-10-07 at $39
+- **PSA 3**: 2 sales, newest 2026-05-10 at $25
+- **PSA 1**: 4 sales, newest 2026-10-04 at $68
+- **CGC 10**: 7 sales, newest 2026-11-26 at $1,220
+- **CGC 9**: 16 sales, newest 2026-12-06 at $86
+- **CGC 8.5**: 14 sales, newest 2026-11-04 at $57
+- **CGC 8**: 6 sales, newest 2026-12-13 at $110
+- **CGC 7**: 3 sales, newest 2026-09-27 at $30
+- **BGS 9.5**: 1 sale, newest 2026-09-22 at $1,000
+- **BGS 9**: 4 sales, newest 2026-05-31 at $160
+- **BGS 8.5**: 3 sales, newest 2026-11-22 at $213
+- **CGC 4**: 1 sale, newest 2026-11-22 at $10
+- **CGC 5.5**: 1 sale, newest 2026-11-01 at $70
+- **CGC 6**: 1 sale, newest 2026-11-27 at $27
+- **CGC 6.5**: 2 sales, newest 2026-07-19 at $19
+- **CGC 7.5**: 7 sales, newest 2026-12-07 at $33
+- **CGC Authentic**: 4 sales, newest 2026-06-28 at $28
+- **PSA 8.5**: 1 sale, newest 2026-08-27 at $293
 
 ## 2015 Pokémon XY Breakthrough Cosmos Vivillon #15
 `vivillon-breakthrough-cosmos-15` · checked 2026-12-20 · https://alt.xyz/itm/3ed50498-3e9d-4113-8fdc-80d925131667/sold
@@ -98295,12 +98309,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-10-07 at $60
 
 ## 2015 Pokémon XY Roaring Skies Gallade Ex #99
-`gallade-ex-99` · checked 2026-12-20 · https://alt.xyz/itm/8e6640ae-1520-47c6-820b-60358c5ea67c/sold
+`gallade-ex-99` · checked 2026-12-22 · https://alt.xyz/itm/8e6640ae-1520-47c6-820b-60358c5ea67c/sold, https://alt.xyz/itm/3d94e076-9508-4cdb-ab87-5d6a2a8c5f1f/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-06 at $13,200
-- **PSA 9**: 8 sales, newest 2026-11-30 at $302
-- **PSA 8**: 5 sales, newest 2026-11-08 at $180
-- **PSA 7**: 1 sale, newest 2026-11-01 at $90
+- **PSA 10**: 12 sales, newest 2026-12-06 at $13,200
+- **PSA 9**: 16 sales, newest 2026-11-30 at $302
+- **PSA 8**: 15 sales, newest 2026-11-08 at $180
+- **PSA 7**: 14 sales, newest 2026-11-01 at $90
+- **PSA 6**: 7 sales, newest 2026-08-02 at $36
+- **PSA 4**: 1 sale, newest 2026-03-27 at $25
+- **CGC 9**: 2 sales, newest 2025-07-27 at $25
+- **CGC 8.5**: 5 sales, newest 2026-08-12 at $40
+- **CGC 8**: 3 sales, newest 2026-11-14 at $39
+- **CGC 7**: 1 sale, newest 2026-08-30 at $17
+- **CGC 4.5**: 1 sale, newest 2026-08-16 at $11
+- **CGC 7.5**: 1 sale, newest 2025-04-13 at $12
+- **CGC Authentic**: 5 sales, newest 2026-11-08 at $6
 
 ## 2015 Pokémon XY Roaring Skies Holo Deoxys #33
 `deoxys-roaring-skies-holo-33` · checked 2026-12-20 · https://alt.xyz/itm/fe7c67c5-4e1a-4f93-898d-19fcd4fc64eb/sold

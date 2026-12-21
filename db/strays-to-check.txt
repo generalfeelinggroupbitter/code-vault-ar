@@ -2611,3 +2611,8 @@ groudon-ex-primal-clash-150 | PSA 5 | $12 | 2024-11-03 | Alt-reported eBay (auct
 groudon-ex-primal-clash-150 | CGC 9 | $65 | 2024-10-22 | Alt-reported eBay (best offer) | grade median $270 | OPEN
 groudon-ex-primal-clash-150 | CGC 8.5 | $33 | 2024-05-05 | Alt-reported eBay (auction) | grade median $172 | OPEN
 groudon-ex-primal-clash-150 | CGC 7 | $13 | 2024-02-15 | Alt-reported eBay (auction) | grade median $61 | OPEN
+gallade-ex-99 | PSA 8 | $5 | 2024-11-03 | Alt-reported eBay (auction) | grade median $38 | OPEN
+gallade-ex-99 | PSA 10 | $59 | 2022-01-04 | Alt-reported eBay (auction) | grade median $523 | OPEN
+gengar-breakthrough-cosmos-holo-60 | CGC 9 | $16 | 2025-08-23 | Alt-reported eBay (auction) | grade median $70 | OPEN
+gengar-breakthrough-cosmos-holo-60 | CGC 8 | $7 | 2024-07-07 | Alt-reported eBay (auction) | grade median $38 | OPEN
+gengar-breakthrough-cosmos-holo-60 | CGC 9 | $16 | 2023-10-12 | Alt-reported eBay (auction) | grade median $70 | OPEN
