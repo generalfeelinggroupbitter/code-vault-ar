@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 425745 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 425781 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -82144,10 +82144,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2025-12-28 at $84
 
 ## 2012 Pokémon Bw Expansion Pack Dragon Selection 1st Edition Japanese Dratini #002
-`dratini-japanese-expansion-pack-dragon-selection-1st-edition-2` · checked 2026-12-20 · https://alt.xyz/itm/af4614cb-4649-4b11-bf21-0012771c5985/sold
+`dratini-japanese-expansion-pack-dragon-selection-1st-edition-2` · checked 2026-12-21 · https://alt.xyz/itm/af4614cb-4649-4b11-bf21-0012771c5985/sold, https://alt.xyz/itm/eabb7826-0020-47e9-8887-e754d83ed8df/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-17 at $225
-- **CGC 10**: 1 sale, newest 2026-11-06 at $120
+- **PSA 10**: 16 sales, newest 2026-12-19 at $133
+- **PSA 9**: 10 sales, newest 2026-09-17 at $90
+- **CGC 10**: 7 sales, newest 2026-11-06 at $120
+- **CGC 9**: 1 sale, newest 2026-04-05 at $24
+- **CGC 8.5**: 2 sales, newest 2026-11-06 at $36
+- **CGC 8**: 2 sales, newest 2025-03-11 at $16
+- **CGC 7.5**: 1 sale, newest 2026-10-18 at $18
+- **CGC Pristine 10**: 1 sale, newest 2026-08-23 at $145
 
 ## 2012 Pokémon Bw Expansion Pack Dragon Selection 1st Edition Japanese Fraxure #014
 `fraxure-japanese-expansion-pack-dragon-selection-1st-edition-14` · checked 2026-12-20 · https://alt.xyz/itm/6c2381c4-e509-4d10-976c-e74d08669473/sold
@@ -83064,9 +83070,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 4.5**: 1 sale, newest 2024-10-13 at $6
 
 ## 2012 Pokémon Korean Black & White Freeze Bolt Flygon-Holo #44
-`flygon-holo-korean-freeze-bolt-holo-44` · checked 2026-12-20 · https://alt.xyz/itm/b9824e79-6891-4e77-9b8b-f254ad1a6789/sold
+`flygon-holo-korean-freeze-bolt-holo-44` · checked 2026-12-21 · https://alt.xyz/itm/b9824e79-6891-4e77-9b8b-f254ad1a6789/sold, https://alt.xyz/itm/4fe929f2-03d4-483e-8553-625eed3b8662/sold
 
-- **PSA 9**: 2 sales, newest 2026-11-25 at $71
+- **PSA 9**: 3 sales, newest 2026-11-25 at $71
 
 ## 2012 Pokémon Korean Black Star Promo Bw Expansion Pack 6th Release Commemorative Event Full Art/Rayquaza Ex #51
 `full-art-rayquaza-ex-korean-star-promo-51` · checked 2026-12-21 · https://alt.xyz/itm/68a96116-cbd3-4196-8bec-176ee303f47a/sold, https://alt.xyz/itm/8e9faef2-b4a2-46b5-bbf5-e4b7a8918ea6/sold

@@ -27,14 +27,27 @@
    "g": "PSA 9",
    "usd": 269,
    "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-06-29",
+   "g": "PSA 9",
+   "usd": 299,
+   "v": "Alt-reported eBay (best offer)"
   }
  ],
  "searched": [
   "Alt"
  ],
  "sources": [
-  "https://alt.xyz/itm/b9824e79-6891-4e77-9b8b-f254ad1a6789/sold"
+  "https://alt.xyz/itm/b9824e79-6891-4e77-9b8b-f254ad1a6789/sold",
+  "https://alt.xyz/itm/4fe929f2-03d4-483e-8553-625eed3b8662/sold"
  ],
  "note": "Era sweep 2012 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
- "asOf": "2026-12-20"
+ "asOf": "2026-12-21",
+ "pop": [
+  [
+   "PSA 9",
+   2
+  ]
+ ]
 }
