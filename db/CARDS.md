@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 436342 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 436374 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -86627,13 +86627,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 3 sales, newest 2026-10-08 at $180
 
 ## 2013 Pokémon Black and White Plasma Storm Reverse Holo Squirtle #24
-`squirtle-plasma-storm-reverse-holo-24` · checked 2026-12-20 · https://alt.xyz/itm/3a1a4df2-ead1-44af-9b2b-95869149f694/sold
+`squirtle-plasma-storm-reverse-holo-24` · checked 2026-12-21 · https://alt.xyz/itm/3a1a4df2-ead1-44af-9b2b-95869149f694/sold, https://alt.xyz/itm/f3407b5d-4f78-4c86-9d75-27618ede42d7/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-19 at $1,000
-- **PSA 7**: 1 sale, newest 2026-10-08 at $150
+- **PSA 9**: 5 sales, newest 2026-10-19 at $1,000
+- **PSA 8**: 7 sales, newest 2026-06-08 at $59
+- **PSA 7**: 2 sales, newest 2026-10-08 at $150
+- **PSA 6**: 1 sale, newest 2026-11-03 at $37
 - **PSA 5**: 1 sale, newest 2026-10-14 at $60
-- **CGC 9.5**: 1 sale, newest 2026-11-10 at $141
-- **CGC 8.5**: 1 sale, newest 2026-12-07 at $75
+- **CGC 9.5**: 2 sales, newest 2026-11-10 at $141
+- **CGC 9**: 1 sale, newest 2026-05-10 at $74
+- **CGC 8.5**: 2 sales, newest 2026-12-07 at $75
+- **CGC 7**: 1 sale, newest 2026-10-18 at $16
+- **CGC Authentic**: 1 sale, newest 2026-09-06 at $8
 
 ## 2013 Pokémon Black and White Plasma Storm Reverse Holo Torterra #3
 `torterra-plasma-storm-reverse-holo-3` · checked 2026-12-20 · https://alt.xyz/itm/e6753f1a-bc22-4728-bfbf-ab427b1b08da/sold
@@ -87674,9 +87679,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-10-26 at $59
 
 ## 2013 Pokémon Japanese Black & White Ex Battle Boost Lugia Ex #86
-`lugia-ex-japanese-battle-boost-86` · checked 2026-12-20 · https://alt.xyz/itm/8e581fb5-bce1-414f-8ae7-4bbd337ca308/sold
+`lugia-ex-japanese-battle-boost-86` · checked 2026-12-21 · https://alt.xyz/itm/8e581fb5-bce1-414f-8ae7-4bbd337ca308/sold, https://alt.xyz/itm/f6ad90df-00ce-4a03-b600-5eed070ab609/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-09 at $1,000
+- **PSA 10**: 9 sales, newest 2026-10-09 at $1,000
+- **PSA 9**: 3 sales, newest 2026-09-18 at $105
+- **PSA 8**: 2 sales, newest 2026-09-15 at $65
+- **CGC 4.5**: 2 sales, newest 2026-03-15 at $12
 
 ## 2013 Pokémon Japanese Black & White Megalo Cannon Dialga Ex #80
 `dialga-ex-japanese-megalo-cannon-80` · checked 2026-12-21 · https://alt.xyz/itm/011a60a3-52ae-4af9-aaab-29176bc240d1/sold, https://alt.xyz/itm/c23dc227-a00c-4d12-b46e-70aa64f80114/sold

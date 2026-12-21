@@ -11411,3 +11411,5 @@ rayquaza-japanese-ex-battle-boost-1st-edition-77 | ONEREAD-DONE | 2026-12-21 | r
 white-kyurem-ex-legendary-treasures-101 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 55 from Alt; pop 26 grades
 riolu-japanese-ex-battle-boost-1st-edition-63 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 15 from Alt; pop 6 grades
 growlithe-legendary-treasures-rc4 | ONEREAD-DONE | 2026-12-21 | replaced 22 sales (last 12 months + Alt's span per grade) with 122 from Alt; pop 35 grades
+squirtle-plasma-storm-reverse-holo-24 | ONEREAD-DONE | 2026-12-21 | replaced 5 sales (last 12 months + Alt's span per grade) with 23 from Alt; pop 17 grades
+lugia-ex-japanese-battle-boost-86 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 13 grades
