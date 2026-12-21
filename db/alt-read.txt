@@ -11246,3 +11246,5 @@ electrode-japanese-thunder-knuckle-1st-edition-18 | ONEREAD-DONE | 2026-12-21 | 
 shaymin-ex-next-destinies-holo-5 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 29 from Alt; pop 18 grades
 aron-japanese-everyones-exciting-battle-collection-36 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 4 from Alt; pop 3 grades
 emboar-holo-boundaries-crossed-cosmos-holo-26 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 4 from Alt; pop 6 grades
+magikarp-japanese-garchomp-half-deck-1 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 21 from Alt; pop 12 grades
+bagon-japanese-expansion-pack-dragon-selection-1st-edition-6 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 42 from Alt; pop 20 grades

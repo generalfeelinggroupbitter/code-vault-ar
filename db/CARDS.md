@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 427398 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 427455 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -82285,9 +82285,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-11-19 at $18
 
 ## 2012 Pokémon Bw Expansion Pack Dragon Selection 1st Edition Japanese Bagon #006
-`bagon-japanese-expansion-pack-dragon-selection-1st-edition-6` · checked 2026-12-20 · https://alt.xyz/itm/66cb6330-28e1-4760-8334-105f4878df48/sold
+`bagon-japanese-expansion-pack-dragon-selection-1st-edition-6` · checked 2026-12-21 · https://alt.xyz/itm/66cb6330-28e1-4760-8334-105f4878df48/sold, https://alt.xyz/itm/6f63fbb2-3b2f-4684-b767-d51789402c73/sold
 
-- **PSA 9**: 3 sales, newest 2026-12-10 at $65
+- **PSA 10**: 16 sales, newest 2026-09-12 at $275
+- **PSA 9**: 12 sales, newest 2026-12-10 at $65
+- **PSA 8**: 3 sales, newest 2025-12-07 at $13
+- **CGC 10**: 1 sale, newest 2025-08-10 at $8
+- **CGC 9**: 3 sales, newest 2026-11-15 at $16
+- **CGC 8**: 2 sales, newest 2026-11-22 at $13
+- **CGC 6**: 1 sale, newest 2026-09-06 at $8
+- **CGC Pristine 10**: 4 sales, newest 2026-09-28 at $140
 
 ## 2012 Pokémon Bw Expansion Pack Dragon Selection 1st Edition Japanese Dragonair #003
 `dragonair-japanese-expansion-pack-dragon-selection-1st-edition-3` · checked 2026-12-21 · https://alt.xyz/itm/32a6fddd-6854-4919-b245-3de3f21b4141/sold, https://alt.xyz/itm/31fa82e6-32bf-4a26-a521-eb8174da9f9c/sold
@@ -82927,10 +82934,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2025-11-23 at $204
 
 ## 2012 Pokémon Garchomp Half Deck Japanese Magikarp #001
-`magikarp-japanese-garchomp-half-deck-1` · checked 2026-12-20 · https://alt.xyz/itm/66d985fc-ff8f-4be2-b151-40e142343207/sold
+`magikarp-japanese-garchomp-half-deck-1` · checked 2026-12-21 · https://alt.xyz/itm/66d985fc-ff8f-4be2-b151-40e142343207/sold, https://alt.xyz/itm/9c030e3b-29a8-4d53-91af-bb813355f4f0/sold
 
-- **PSA 9**: 2 sales, newest 2026-12-03 at $64
-- **PSA 8**: 1 sale, newest 2026-11-06 at $65
+- **PSA 10**: 4 sales, newest 2025-02-27 at $100
+- **PSA 9**: 11 sales, newest 2026-12-03 at $64
+- **PSA 8**: 2 sales, newest 2026-11-06 at $65
+- **CGC 9**: 2 sales, newest 2025-11-01 at $25
+- **CGC Pristine 10**: 2 sales, newest 2026-08-30 at $62
 
 ## 2012 Pokémon Half Deck Japanese Cracked Ice Holo Gyarados #2
 `gyarados-japanese-half-deck-cracked-ice-holo-2` · checked 2026-12-21 · https://alt.xyz/itm/6fd31e1e-b371-44c1-9f3d-5a4914b5ec2d/sold, https://alt.xyz/itm/b92f0809-1cb4-4893-94c0-2428be69fb79/sold
