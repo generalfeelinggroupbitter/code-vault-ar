@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 426946 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 426960 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -79354,9 +79354,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-09-09 at $630
 
 ## 2012 Pokémon Black & White Dragons Exalted Sigilyph #52
-`sigilyph-dragons-exalted-52` · checked 2026-12-20 · https://alt.xyz/itm/f4697e2e-9f59-4bdf-aca2-d410034709f3/sold
+`sigilyph-dragons-exalted-52` · checked 2026-12-21 · https://alt.xyz/itm/f4697e2e-9f59-4bdf-aca2-d410034709f3/sold, https://alt.xyz/itm/bddad5de-96de-4da2-8755-afee1e27dd8a/sold
 
-- **PSA 9**: 2 sales, newest 2026-12-15 at $100
+- **PSA 10**: 1 sale, newest 2023-02-04 at $175
+- **PSA 9**: 10 sales, newest 2026-12-15 at $100
+- **PSA 8**: 3 sales, newest 2025-09-08 at $9
+- **PSA 7**: 1 sale, newest 2026-09-27 at $16
+- **CGC Authentic**: 1 sale, newest 2026-04-05 at $50
 
 ## 2012 Pokémon Black & White Dragons Exalted Slaking #103
 `slaking-dragons-exalted-103` · checked 2026-12-21 · https://alt.xyz/itm/de2ec9d9-31f8-40eb-83f0-2bb62b87666d/sold, https://alt.xyz/itm/2743cf36-5c56-41cf-96e8-eb50cd620384/sold
