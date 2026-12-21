@@ -11308,3 +11308,5 @@ meloetta-ex-legendary-treasures-radiant-collection-holo-rc25 | ONEREAD-DONE | 20
 mewtwo-ex-legendary-treasures-holo-54 | ONEREAD-DONE | 2026-12-21 | replaced 11 sales (last 12 months + Alt's span per grade) with 78 from Alt; pop 27 grades
 flareon-plasma-freeze-reverse-holo-12 | ONEREAD-DONE | 2026-12-21 | replaced 11 sales (last 12 months + Alt's span per grade) with 51 from Alt; pop 19 grades
 virizion-legendary-treasures-15 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 24 from Alt; pop 18 grades
+porygon-z-plasma-blast-holo-74 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 41 from Alt; pop 21 grades
+reshiram-plasma-freeze-holo-17 | ONEREAD-DONE | 2026-12-21 | replaced 5 sales (last 12 months + Alt's span per grade) with 48 from Alt; pop 20 grades

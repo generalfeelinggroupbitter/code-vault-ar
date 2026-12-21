@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 431351 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 431432 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -85510,10 +85510,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1**: 1 sale, newest 2026-10-15 at $54
 
 ## 2013 Pokémon Black and White Plasma Blast Holo Porygon Z #74
-`porygon-z-plasma-blast-holo-74` · checked 2026-12-20 · https://alt.xyz/itm/3bc7436d-b137-4438-9717-fc54c092bac8/sold
+`porygon-z-plasma-blast-holo-74` · checked 2026-12-21 · https://alt.xyz/itm/3bc7436d-b137-4438-9717-fc54c092bac8/sold, https://alt.xyz/itm/0d630bbd-6eef-46a2-b053-af3009447831/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-18 at $10,500
-- **PSA 9**: 2 sales, newest 2026-11-26 at $338
+- **PSA 10**: 6 sales, newest 2026-10-18 at $10,500
+- **PSA 9**: 12 sales, newest 2026-11-26 at $338
+- **PSA 8**: 10 sales, newest 2026-10-12 at $44
+- **PSA 7**: 2 sales, newest 2026-05-14 at $25
+- **PSA 5**: 3 sales, newest 2026-10-16 at $16
+- **CGC 9**: 2 sales, newest 2025-01-06 at $3
+- **CGC 8**: 1 sale, newest 2024-08-20 at $5
+- **CGC 7**: 2 sales, newest 2026-09-27 at $12
+- **BGS 9**: 1 sale, newest 2023-04-03 at $9
+- **BGS 8.5**: 1 sale, newest 2023-10-02 at $20
+- **CGC 7.5**: 1 sale, newest 2026-09-13 at $11
 
 ## 2013 Pokémon Black and White Plasma Blast Holo Virizion Ex #96
 `virizion-ex-plasma-blast-holo-96` · checked 2026-12-21 · https://alt.xyz/itm/5490dbe1-aee0-49c6-aa94-38288b766afe/sold, https://alt.xyz/itm/97f61fec-b9db-4fbb-94b8-8b4bb19d8e5c/sold
@@ -85823,12 +85832,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2025-03-13 at $6
 
 ## 2013 Pokémon Black and White Plasma Freeze Holo Reshiram #17
-`reshiram-plasma-freeze-holo-17` · checked 2026-12-20 · https://alt.xyz/itm/d6e85611-83cd-4788-ac26-018401918789/sold
+`reshiram-plasma-freeze-holo-17` · checked 2026-12-21 · https://alt.xyz/itm/d6e85611-83cd-4788-ac26-018401918789/sold, https://alt.xyz/itm/494dac1d-6fc6-4934-96b1-753eb6bddac5/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-05 at $10,301
-- **PSA 9**: 1 sale, newest 2026-11-01 at $415
-- **PSA 8**: 1 sale, newest 2026-10-24 at $200
+- **PSA 10**: 12 sales, newest 2026-11-05 at $10,301
+- **PSA 9**: 15 sales, newest 2026-11-01 at $415
+- **PSA 8**: 14 sales, newest 2026-10-24 at $200
 - **PSA 7**: 1 sale, newest 2026-10-07 at $125
+- **CGC 10**: 1 sale, newest 2025-12-14 at $51
+- **CGC 9**: 1 sale, newest 2025-08-17 at $11
+- **CGC 8**: 1 sale, newest 2026-12-17 at $45
+- **CGC 7**: 1 sale, newest 2025-10-05 at $8
+- **CGC Authentic**: 1 sale, newest 2026-03-08 at $8
+- **PSA Authentic**: 1 sale, newest 2026-01-23 at $60
 
 ## 2013 Pokémon Black and White Plasma Freeze Holo Tornadus Ex #98
 `tornadus-ex-plasma-freeze-holo-98` · checked 2026-12-20 · https://alt.xyz/itm/bd644a85-fe66-407c-ad54-fa42762b4470/sold
