@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 456190 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 456205 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -90331,9 +90331,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 1 sale, newest 2026-10-25 at $37
 
 ## 2014 Pokémon Phantom Gate 1st Edition Japanese Swalot #37
-`swalot-japanese-phantom-gate-1st-edition-37` · checked 2026-12-20 · https://alt.xyz/itm/7b5e5dfc-801b-42cb-a802-2c776ab080ae/sold
+`swalot-japanese-phantom-gate-1st-edition-37` · checked 2026-12-22 · https://alt.xyz/itm/7b5e5dfc-801b-42cb-a802-2c776ab080ae/sold, https://alt.xyz/itm/1e85f28f-b057-4de5-98df-8cb08e2aed69/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-16 at $69
+- **PSA 10**: 10 sales, newest 2026-12-16 at $69
+- **PSA 9**: 1 sale, newest 2026-06-28 at $14
+- **CGC 9.5**: 1 sale, newest 2025-08-17 at $11
+- **CGC Pristine 10**: 1 sale, newest 2026-03-31 at $95
 
 ## 2014 Pokémon Phantom Gate 1st Edition Japanese Totodile #15
 `totodile-japanese-phantom-gate-1st-edition-15` · checked 2026-12-22 · https://alt.xyz/itm/5ebdc3e1-74c1-471c-8df7-b6769a4622f0/sold, https://alt.xyz/itm/c038fb88-f8d1-4373-949b-7ae514fbd915/sold
@@ -94053,9 +94056,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 7 sales, newest 2026-11-15 at $144
 
 ## 2014 Tidal Storm - Xy5 (Green) Japanese 1st Edition Manaphy #33
-`manaphy-japanese-tidal-storm-xy5-green-1st-edition-33` · checked 2026-12-20 · https://alt.xyz/itm/008322b4-8673-4145-8f5e-a2f18c787349/sold
+`manaphy-japanese-tidal-storm-xy5-green-1st-edition-33` · checked 2026-12-22 · https://alt.xyz/itm/008322b4-8673-4145-8f5e-a2f18c787349/sold, https://alt.xyz/itm/96693b38-8003-41af-8d06-f32e192861ff/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-09 at $115
+- **PSA 10**: 6 sales, newest 2026-11-09 at $115
+- **PSA 9**: 2 sales, newest 2026-09-20 at $9
+- **CGC 8.5**: 1 sale, newest 2026-12-17 at $30
+- **BGS 7**: 1 sale, newest 2023-11-12 at $8
 
 ## 2014 Tidal Storm - Xy5 (Green) Japanese Holo Azumarill #49
 `azumarill-japanese-tidal-storm-xy5-green-holo-49` · checked 2026-12-20 · https://alt.xyz/itm/b595afa1-bad0-4afb-8eeb-3a8f83995b53/sold
