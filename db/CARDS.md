@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 460559 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 460662 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -96070,13 +96070,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-11-23 at $70
 
 ## 2015 Pokémon XY Ancient Origins Holo Guardians Rising Blister Entei #14
-`entei-ancient-origins-holo-14` · checked 2026-12-20 · https://alt.xyz/itm/cd076ad6-c7a3-4d94-af7c-17909704719e/sold
+`entei-ancient-origins-holo-14` · checked 2026-12-22 · https://alt.xyz/itm/cd076ad6-c7a3-4d94-af7c-17909704719e/sold, https://alt.xyz/itm/2f18ce3e-668a-40df-857a-546da017237e/sold
 
 - **PSA 10**: 1 sale, newest 2026-09-23 at $12,500
-- **PSA 9**: 7 sales, newest 2026-12-16 at $400
-- **PSA 8**: 2 sales, newest 2026-12-06 at $78
-- **PSA 7**: 2 sales, newest 2026-10-28 at $53
-- **CGC 9**: 1 sale, newest 2026-10-10 at $72
+- **PSA 9**: 16 sales, newest 2026-12-16 at $400
+- **PSA 8**: 14 sales, newest 2026-12-06 at $78
+- **PSA 7**: 7 sales, newest 2026-10-28 at $53
+- **PSA 6**: 6 sales, newest 2026-10-15 at $45
+- **PSA 5**: 1 sale, newest 2026-02-22 at $20
+- **PSA 4**: 2 sales, newest 2026-12-07 at $46
+- **CGC 9**: 4 sales, newest 2026-10-10 at $72
+- **CGC 8.5**: 2 sales, newest 2026-08-02 at $10
+- **CGC 8**: 1 sale, newest 2025-09-01 at $25
+- **CGC 7**: 3 sales, newest 2026-09-13 at $8
+- **CGC 6**: 1 sale, newest 2025-01-10 at $9
+- **CGC 6.5**: 1 sale, newest 2026-01-11 at $6
+- **CGC 7.5**: 1 sale, newest 2026-08-02 at $7
 
 ## 2015 Pokémon XY Ancient Origins Holo Gyarados #21
 `gyarados-ancient-origins-holo-21` · checked 2026-12-20 · https://alt.xyz/itm/99dbfa2a-1c5e-49a2-90cc-833bf1606d81/sold
@@ -98889,16 +98898,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-11-25 at $225
 
 ## 2015 Pokémon XY Roaring Skies Reverse Holo Dragonite #52
-`dragonite-roaring-skies-reverse-holo-52` · checked 2026-12-20 · https://alt.xyz/itm/29385b04-b87a-4c02-b55d-736596bbe245/sold
+`dragonite-roaring-skies-reverse-holo-52` · checked 2026-12-22 · https://alt.xyz/itm/29385b04-b87a-4c02-b55d-736596bbe245/sold, https://alt.xyz/itm/db29b212-304d-40ad-82c8-1f5f35b00a92/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-19 at $12,799
-- **PSA 9**: 2 sales, newest 2026-10-15 at $2,420
-- **PSA 8**: 3 sales, newest 2026-10-23 at $220
-- **PSA 7**: 2 sales, newest 2026-10-18 at $103
-- **PSA 6**: 1 sale, newest 2026-11-11 at $52
+- **PSA 10**: 2 sales, newest 2026-11-19 at $12,799
+- **PSA 9**: 16 sales, newest 2026-10-15 at $2,420
+- **PSA 8**: 15 sales, newest 2026-10-23 at $220
+- **PSA 7**: 9 sales, newest 2026-10-18 at $103
+- **PSA 6**: 4 sales, newest 2026-11-17 at $35
 - **PSA 5**: 1 sale, newest 2026-10-13 at $83
 - **CGC 10**: 3 sales, newest 2026-10-05 at $1,500
+- **CGC 9.5**: 1 sale, newest 2025-03-16 at $24
+- **CGC 9**: 6 sales, newest 2026-05-16 at $110
+- **CGC 8.5**: 5 sales, newest 2026-08-26 at $115
+- **CGC 8**: 4 sales, newest 2026-11-15 at $41
+- **BGS 9**: 1 sale, newest 2026-08-11 at $160
 - **CGC 6**: 1 sale, newest 2026-10-31 at $65
+- **CGC 6.5**: 1 sale, newest 2026-12-13 at $12
+- **CGC 7.5**: 1 sale, newest 2025-09-21 at $13
 
 ## 2015 Pokémon XY Roaring Skies Reverse Holo Electrode Reverse Foil #22
 `electrode-reverse-foil-roaring-skies-reverse-holo-22` · checked 2026-12-20 · https://alt.xyz/itm/72d109ba-0b55-42e8-bbd3-00c232b4c48e/sold
