@@ -11461,3 +11461,5 @@ reshiram-japanese-ex-battle-boost-20 | ONEREAD-DONE | 2026-12-21 | replaced 2 sa
 moltres-reverse-foil-legendary-treasures-reverse-holo-22 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 14 from Alt; pop 6 grades
 darkrai-japanese-promo-37 | ONEREAD-DONE | 2026-12-21 | replaced 23 sales (last 12 months + Alt's span per grade) with 69 from Alt; pop 28 grades
 mewtwo-ex-japanese-battle-boost-1st-edition-45 | ONEREAD-DONE | 2026-12-21 | replaced 6 sales (last 12 months + Alt's span per grade) with 47 from Alt; pop 14 grades
+zekrom-japanese-ex-battle-boost-1st-edition-reverse-holo-43 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 3 from Alt; pop 4 grades
+full-art-shaymin-ex-korean-shiny-collection-21 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 4 from Alt; pop 5 grades

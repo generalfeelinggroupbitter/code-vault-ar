@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 437965 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 437968 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -87896,9 +87896,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-11-03 at $182
 
 ## 2013 Pokémon Japanese Black & White Ex Battle Boost 1st Edition Reverse Holo Zekrom #43
-`zekrom-japanese-ex-battle-boost-1st-edition-reverse-holo-43` · checked 2026-12-20 · https://alt.xyz/itm/1b06ee44-42aa-49e9-97d8-16c04c9d4d73/sold
+`zekrom-japanese-ex-battle-boost-1st-edition-reverse-holo-43` · checked 2026-12-21 · https://alt.xyz/itm/1b06ee44-42aa-49e9-97d8-16c04c9d4d73/sold, https://alt.xyz/itm/0318cd09-cdf1-4d62-9a86-3589b4045d5b/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-05 at $530
+- **PSA 10**: 2 sales, newest 2026-10-05 at $530
 - **PSA 9**: 1 sale, newest 2026-11-16 at $200
 
 ## 2013 Pokémon Japanese Black & White Ex Battle Boost 1st Edition Serperior-Reverse Foil #4
@@ -88058,10 +88058,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-08 at $149
 
 ## 2013 Pokémon Korean Black & White Shiny Collection Full Art/Shaymin Ex #21
-`full-art-shaymin-ex-korean-shiny-collection-21` · checked 2026-12-20 · https://alt.xyz/itm/d50e4bf4-0233-4c18-919a-be0563721902/sold
+`full-art-shaymin-ex-korean-shiny-collection-21` · checked 2026-12-21 · https://alt.xyz/itm/d50e4bf4-0233-4c18-919a-be0563721902/sold, https://alt.xyz/itm/5a5bf3e7-e731-4b44-8671-bf749061df2e/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-11 at $516
-- **PSA 9**: 1 sale, newest 2026-10-18 at $150
+- **PSA 10**: 2 sales, newest 2026-10-11 at $516
+- **PSA 9**: 2 sales, newest 2026-10-18 at $150
 
 ## 2013 Pokémon Korean Black & White Shiny Collection Pikachu-Holo #7
 `pikachu-holo-korean-shiny-collection-holo-7` · checked 2026-12-20 · https://alt.xyz/itm/5758e818-d374-45df-baf3-d2bbae82a1c2/sold
