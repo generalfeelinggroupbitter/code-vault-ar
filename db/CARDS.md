@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 456012 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 456047 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -89949,9 +89949,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 6 sales, newest 2026-11-11 at $63
 
 ## 2014 Pokémon Gaia Volcano Japanese 1st Edition Double Rare M Aggron Ex #46
-`m-aggron-ex-japanese-gaia-volcano-1st-edition-46` · checked 2026-12-20 · https://alt.xyz/itm/013e7721-92fd-4c42-bf31-0a98db2d8579/sold
+`m-aggron-ex-japanese-gaia-volcano-1st-edition-46` · checked 2026-12-22 · https://alt.xyz/itm/013e7721-92fd-4c42-bf31-0a98db2d8579/sold, https://alt.xyz/itm/349e48e4-ffbb-4142-b51f-3552cd461e4c/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-13 at $96
+- **PSA 10**: 16 sales, newest 2026-12-13 at $96
+- **PSA 9**: 2 sales, newest 2026-05-09 at $54
+- **CGC 10**: 1 sale, newest 2026-03-08 at $31
+- **CGC 9.5**: 1 sale, newest 2026-05-03 at $16
+- **BGS 9.5**: 1 sale, newest 2023-11-12 at $19
+- **CGC Pristine 10**: 2 sales, newest 2026-07-25 at $64
+- **SGC 10**: 2 sales, newest 2024-06-21 at $25
 
 ## 2014 Pokémon Gaia Volcano Japanese 1st Edition Groudon Ex #39
 `groudon-ex-japanese-gaia-volcano-1st-edition-39` · checked 2026-12-22 · https://alt.xyz/itm/541d3b2e-f15b-42be-a8e7-94e65f95af03/sold, https://alt.xyz/itm/906f06ba-f609-43bc-aaa0-b514fe976de5/sold
@@ -90878,9 +90884,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 2 sales, newest 2024-03-03 at $20
 
 ## 2014 Pokémon XY 5 Gaia Volcano Unlimited Japanese Aggron Ex #45
-`aggron-ex-japanese-5-gaia-volcano-45` · checked 2026-12-20 · https://alt.xyz/itm/08cec211-8960-4a69-9d87-61dd31db7ea8/sold
+`aggron-ex-japanese-5-gaia-volcano-45` · checked 2026-12-22 · https://alt.xyz/itm/08cec211-8960-4a69-9d87-61dd31db7ea8/sold, https://alt.xyz/itm/56c85888-22fa-46e3-b1e3-4f7124fab1dc/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-17 at $95
+- **PSA 10**: 8 sales, newest 2026-12-17 at $95
+- **PSA 9**: 4 sales, newest 2026-08-19 at $36
+- **PSA 8**: 1 sale, newest 2026-04-02 at $11
+- **CGC 10**: 2 sales, newest 2026-11-01 at $19
+- **CGC 9.5**: 2 sales, newest 2025-12-26 at $8
+- **CGC Pristine 10**: 2 sales, newest 2026-10-11 at $66
 
 ## 2014 Pokémon XY 5 Gaia Volcano Unlimited Japanese Groudon Ex #39
 `groudon-ex-japanese-5-gaia-volcano-39` · checked 2026-12-22 · https://alt.xyz/itm/77388a5f-0a2c-4c9e-b724-0b9e2d0a7396/sold, https://alt.xyz/itm/e3f87d72-2b82-446a-806f-b8e153917a66/sold
