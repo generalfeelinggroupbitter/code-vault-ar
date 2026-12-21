@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 426454 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 426507 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -78790,9 +78790,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-02-15 at $45
 
 ## 2012 Bw Expansion Pack Dragon Selection 1st Edition Japanese Fraxure #015
-`fraxure-japanese-expansion-pack-dragon-selection-1st-edition-15` · checked 2026-12-20 · https://alt.xyz/itm/01a4962b-9f3f-40b1-99bb-e52c0b58fdf8/sold
+`fraxure-japanese-expansion-pack-dragon-selection-1st-edition-15` · checked 2026-12-21 · https://alt.xyz/itm/01a4962b-9f3f-40b1-99bb-e52c0b58fdf8/sold, https://alt.xyz/itm/9acb69db-64fe-46de-be82-7b388a217a16/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-09 at $140
+- **PSA 10**: 16 sales, newest 2026-11-09 at $140
+- **PSA 9**: 5 sales, newest 2026-11-01 at $30
+- **CGC 10**: 7 sales, newest 2026-10-14 at $40
+- **CGC Pristine 10**: 2 sales, newest 2026-01-29 at $50
 
 ## 2012 Bw National Pokedex Beginning Oshawott Half Deck Japanese Pikachu #013
 `pikachu-japanese-national-pokedex-beginning-oshawott-half-deck-13` · checked 2026-12-21 · https://alt.xyz/itm/39220518-0286-4950-86f3-96cdfa14a64a/sold, https://alt.xyz/itm/b1d6d712-c0f0-4669-8c1a-735ba265b90d/sold
@@ -82154,10 +82157,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-12 at $171
 
 ## 2012 Pokémon Bw Everyone's Exciting Battle Japanese Meloetta #025
-`meloetta-japanese-everyones-exciting-battle-25` · checked 2026-12-20 · https://alt.xyz/itm/a6aa4acb-daad-4947-aaad-8b9a14182fe0/sold
+`meloetta-japanese-everyones-exciting-battle-25` · checked 2026-12-21 · https://alt.xyz/itm/a6aa4acb-daad-4947-aaad-8b9a14182fe0/sold, https://alt.xyz/itm/ff0a846d-a56e-4318-9ef9-6bace9fc7f0c/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-18 at $163
-- **PSA 9**: 1 sale, newest 2026-10-11 at $52
+- **PSA 10**: 16 sales, newest 2026-10-18 at $163
+- **PSA 9**: 13 sales, newest 2026-10-11 at $52
 
 ## 2012 Pokémon Bw Everyone's Exciting Battle Japanese Riolu #026
 `riolu-japanese-everyones-exciting-battle-26` · checked 2026-12-20 · https://alt.xyz/itm/7aa13af5-b223-4659-b9a5-3bd135e25503/sold

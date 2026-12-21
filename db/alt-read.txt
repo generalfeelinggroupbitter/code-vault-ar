@@ -11200,3 +11200,5 @@ vileplume-boundaries-crossed-holo-3 | ONEREAD-DONE | 2026-12-21 | replaced 4 sal
 kingdra-japanese-spiral-force-1st-edition-holo-38 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 52 from Alt; pop 18 grades
 giratina-ex-dragons-exalted-92 | ONEREAD-DONE | 2026-12-21 | replaced 10 sales (last 12 months + Alt's span per grade) with 69 from Alt; pop 23 grades
 professor-juniper-dark-explorers-98 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 9 from Alt; pop 13 grades
+fraxure-japanese-expansion-pack-dragon-selection-1st-edition-15 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 30 from Alt; pop 14 grades
+meloetta-japanese-everyones-exciting-battle-25 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 29 from Alt; pop 3 grades
