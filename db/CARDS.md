@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 444765 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 444920 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -91470,25 +91470,36 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 8**: 4 sales, newest 2025-12-30 at $685
 
 ## 2014 Pokémon XY Phantom Forces Ultra Rare M Gengar Ex #121
-`m-gengar-ex-phantom-forces-121` · checked 2026-12-20 · https://alt.xyz/itm/7905d31d-8b0c-4aaa-acb6-8d15221e3de1/sold
+`m-gengar-ex-phantom-forces-121` · checked 2026-12-21 · https://alt.xyz/itm/7905d31d-8b0c-4aaa-acb6-8d15221e3de1/sold, https://alt.xyz/itm/2f27cd29-182c-4f62-b50b-5e3a76fcc872/sold
 
-- **PSA 10**: 7 sales, newest 2026-11-29 at $14,640
-- **PSA 9**: 11 sales, newest 2026-12-13 at $1,031
-- **PSA 8**: 9 sales, newest 2026-12-18 at $510
-- **PSA 7**: 16 sales, newest 2026-12-19 at $323
-- **PSA 6**: 10 sales, newest 2026-12-15 at $255
-- **PSA 5**: 3 sales, newest 2026-12-12 at $162
-- **PSA 4**: 2 sales, newest 2026-11-29 at $250
-- **PSA 2**: 1 sale, newest 2026-09-30 at $108
-- **PSA 1**: 4 sales, newest 2026-11-16 at $100
-- **CGC 9**: 2 sales, newest 2026-10-17 at $1,200
-- **CGC 8**: 2 sales, newest 2026-11-22 at $336
+- **PSA 10**: 15 sales, newest 2026-11-29 at $14,640
+- **PSA 9**: 16 sales, newest 2026-12-20 at $1,499
+- **PSA 8**: 16 sales, newest 2026-12-18 at $510
+- **PSA 7**: 15 sales, newest 2026-12-19 at $323
+- **PSA 6**: 15 sales, newest 2026-12-15 at $255
+- **PSA 5**: 15 sales, newest 2026-12-12 at $162
+- **PSA 4**: 9 sales, newest 2026-11-29 at $250
+- **PSA 3**: 10 sales, newest 2026-09-01 at $110
+- **PSA 2**: 6 sales, newest 2026-09-30 at $108
+- **PSA 1**: 15 sales, newest 2026-11-16 at $100
+- **CGC 9.5**: 2 sales, newest 2026-05-24 at $1,080
+- **CGC 9**: 5 sales, newest 2026-10-17 at $1,200
+- **CGC 8.5**: 10 sales, newest 2026-09-13 at $408
+- **CGC 8**: 15 sales, newest 2026-11-22 at $336
 - **CGC 7**: 1 sale, newest 2026-12-13 at $180
-- **BGS 9**: 1 sale, newest 2026-10-02 at $995
-- **BGS 8.5**: 1 sale, newest 2026-11-01 at $516
-- **BGS 8**: 1 sale, newest 2026-09-27 at $415
+- **BGS 9**: 2 sales, newest 2026-10-02 at $995
+- **BGS 8.5**: 8 sales, newest 2026-11-01 at $516
+- **BGS 8**: 3 sales, newest 2026-09-27 at $415
+- **BGS 7**: 1 sale, newest 2026-06-28 at $255
+- **BGS 7.5**: 1 sale, newest 2025-12-04 at $277
 - **CGC 4**: 1 sale, newest 2026-11-26 at $160
-- **CGC 7.5**: 1 sale, newest 2026-12-16 at $244
+- **CGC 4.5**: 2 sales, newest 2025-12-20 at $100
+- **CGC 5**: 1 sale, newest 2025-05-21 at $160
+- **CGC 6**: 1 sale, newest 2025-08-23 at $260
+- **CGC 7.5**: 6 sales, newest 2026-12-16 at $244
+- **CGC Authentic**: 2 sales, newest 2026-03-29 at $144
+- **PSA 8.5**: 2 sales, newest 2023-09-24 at $46
+- **PSA Authentic**: 1 sale, newest 2026-07-05 at $150
 
 ## 2014 Pokémon XY Phantom Forces Ultra Rare M Manectric Ex #120
 `m-manectric-ex-phantom-forces-120` · checked 2026-12-20 · https://alt.xyz/itm/8a860fdf-8dc4-4441-87e6-9ffc61b2cae3/sold
@@ -91540,14 +91551,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-10-21 at $60
 
 ## 2014 Pokémon XY Phantom Gate Japanese Gengar Ex #090
-`gengar-ex-japanese-phantom-gate-90` · checked 2026-12-20 · https://alt.xyz/itm/4d385d81-966a-42f6-8cb0-12a1dbcbcdf1/sold
+`gengar-ex-japanese-phantom-gate-90` · checked 2026-12-21 · https://alt.xyz/itm/4d385d81-966a-42f6-8cb0-12a1dbcbcdf1/sold, https://alt.xyz/itm/762c87aa-956c-4787-8643-cae55f39e38c/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-22 at $10,500
-- **PSA 9**: 1 sale, newest 2026-12-16 at $2,225
+- **PSA 10**: 16 sales, newest 2026-11-22 at $12,600
+- **PSA 9**: 9 sales, newest 2026-12-16 at $2,225
+- **PSA 8**: 6 sales, newest 2025-11-24 at $698
+- **PSA 6**: 1 sale, newest 2021-12-12 at $46
+- **PSA 2**: 1 sale, newest 2026-05-05 at $550
 - **CGC 10**: 1 sale, newest 2026-12-07 at $2,358
 - **CGC 9**: 1 sale, newest 2026-11-01 at $1,600
-- **BGS 9.5**: 1 sale, newest 2026-10-31 at $3,550
+- **CGC 8.5**: 1 sale, newest 2025-07-08 at $599
+- **BGS 9.5**: 4 sales, newest 2026-10-31 at $3,550
 - **BGS 9**: 1 sale, newest 2026-10-22 at $1,699
+- **CGC 4**: 1 sale, newest 2026-07-26 at $420
 
 ## 2014 Pokémon XY Phantom Gate Japanese Ultra Rare 1st Edition M Manectric Ex #96
 `m-manectric-ex-japanese-phantom-gate-1st-edition-96` · checked 2026-12-20 · https://alt.xyz/itm/dbf6581e-2313-405a-9f3c-8a9c5d843fe4/sold

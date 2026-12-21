@@ -11658,3 +11658,5 @@ m-charizard-ex-flashfire-107 | ONEREAD-DONE | 2026-12-21 | replaced 41 sales (la
 emolga-ex-143 | ONEREAD-DONE | 2026-12-21 | replaced 10 sales (last 12 months + Alt's span per grade) with 75 from Alt; pop 24 grades
 mudkip-star-promo-xy38 | ONEREAD-DONE | 2026-12-21 | replaced 5 sales (last 12 months + Alt's span per grade) with 19 from Alt; pop 19 grades
 kyogre-star-primal-collection-promo-holo-xy51 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 45 from Alt; pop 17 grades
+m-gengar-ex-phantom-forces-121 | ONEREAD-DONE | 2026-12-21 | replaced 73 sales (last 12 months + Alt's span per grade) with 196 from Alt; pop 37 grades
+gengar-ex-japanese-phantom-gate-90 | ONEREAD-DONE | 2026-12-21 | replaced 10 sales (last 12 months + Alt's span per grade) with 42 from Alt; pop 21 grades

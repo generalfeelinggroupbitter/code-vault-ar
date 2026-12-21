@@ -2399,3 +2399,7 @@ m-charizard-ex-flashfire-107 | PSA 5 | $8 | 2024-01-13 | Alt-reported eBay (best
 m-charizard-ex-flashfire-107 | PSA 5 | $20 | 2023-11-10 | Alt-reported eBay (best offer) | grade median $95 | OPEN
 kyogre-star-primal-collection-promo-holo-xy51 | PSA 10 | $50 | 2024-04-23 | Alt-reported eBay (best offer) | grade median $2,500 | OPEN
 kyogre-star-primal-collection-promo-holo-xy51 | PSA 9 | $10 | 2024-01-19 | Alt-reported eBay (auction) | grade median $350 | OPEN
+m-gengar-ex-phantom-forces-121 | CGC 7.5 | $80 | 2025-01-21 | Alt-reported eBay (best offer) | grade median $342 | OPEN
+m-gengar-ex-phantom-forces-121 | BGS 8 | $49 | 2024-11-21 | Alt-reported eBay (auction) | grade median $415 | OPEN
+m-gengar-ex-phantom-forces-121 | CGC 8.5 | $36 | 2024-03-24 | Alt-reported eBay (auction) | grade median $408 | OPEN
+gengar-ex-japanese-phantom-gate-90 | PSA 8 | $77 | 2022-12-19 | Alt-reported eBay (auction) | grade median $372 | OPEN
