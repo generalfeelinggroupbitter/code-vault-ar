@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 440180 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 440282 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -84171,10 +84171,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-12-12 at $130
 
 ## 2013 Black and White Shiny Collection Japanese Cinccino #019
-`cinccino-japanese-shiny-collection-19` · checked 2026-12-20 · https://alt.xyz/itm/fc734339-e60a-4076-b658-dd6c8af79b0a/sold
+`cinccino-japanese-shiny-collection-19` · checked 2026-12-21 · https://alt.xyz/itm/fc734339-e60a-4076-b658-dd6c8af79b0a/sold, https://alt.xyz/itm/f10407ea-8690-4e52-94ef-adf2bd110064/sold
 
-- **PSA 10**: 6 sales, newest 2026-11-16 at $220
-- **PSA 9**: 4 sales, newest 2026-11-04 at $70
+- **PSA 10**: 16 sales, newest 2026-11-16 at $220
+- **PSA 9**: 16 sales, newest 2026-11-04 at $70
+- **PSA 8**: 6 sales, newest 2026-05-24 at $19
+- **PSA 7**: 1 sale, newest 2025-12-03 at $11
+- **PSA 6**: 1 sale, newest 2021-09-29 at $40
+- **CGC 10**: 15 sales, newest 2026-07-02 at $60
+- **CGC 9.5**: 1 sale, newest 2026-02-01 at $13
+- **CGC 9**: 6 sales, newest 2026-11-29 at $40
+- **CGC 8.5**: 3 sales, newest 2026-09-22 at $20
+- **CGC 5**: 1 sale, newest 2026-10-26 at $6
+- **CGC Pristine 10**: 13 sales, newest 2026-11-13 at $120
 
 ## 2013 Black and White Shiny Collection Japanese Gardevoir #010
 `gardevoir-japanese-shiny-collection-10` · checked 2026-12-21 · https://alt.xyz/itm/ab107c62-d9ec-4529-9712-50c9d76fbe34/sold, https://alt.xyz/itm/7e4a890a-66f4-4213-8825-dcdcca987ad9/sold
@@ -86072,10 +86081,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 1 sale, newest 2026-10-31 at $100
 
 ## 2013 Pokémon Black and White Plasma Blast Holo Kyurem Ex #30
-`kyurem-ex-plasma-blast-holo-30` · checked 2026-12-20 · https://alt.xyz/itm/3e735635-c05a-42c9-9462-49ddc11505ff/sold
+`kyurem-ex-plasma-blast-holo-30` · checked 2026-12-21 · https://alt.xyz/itm/3e735635-c05a-42c9-9462-49ddc11505ff/sold, https://alt.xyz/itm/359672b6-a841-4fcc-a684-07c920d99900/sold
 
-- **PSA 9**: 3 sales, newest 2026-10-08 at $220
+- **PSA 10**: 2 sales, newest 2025-06-29 at $564
+- **PSA 9**: 13 sales, newest 2026-10-08 at $220
+- **PSA 8**: 13 sales, newest 2026-09-29 at $43
+- **PSA 7**: 2 sales, newest 2026-10-01 at $25
+- **PSA 6**: 1 sale, newest 2025-07-21 at $9
 - **CGC 9.5**: 1 sale, newest 2026-10-19 at $62
+- **CGC 8.5**: 1 sale, newest 2025-03-10 at $17
+- **CGC 7.5**: 2 sales, newest 2026-10-06 at $14
+- **CGC Authentic**: 2 sales, newest 2026-08-09 at $7
 
 ## 2013 Pokémon Black and White Plasma Blast Holo Master Ball #94
 `master-ball-plasma-blast-holo-94` · checked 2026-12-21 · https://alt.xyz/itm/ef053ed7-7670-4b92-a282-a486a475747a/sold, https://alt.xyz/itm/c0a7e59a-8587-4a17-881a-20718a169b49/sold
