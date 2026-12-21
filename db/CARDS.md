@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 437621 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 437724 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -84212,11 +84212,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-10-27 at $125
 
 ## 2013 Collection Y - Xy1 (Red) - Japanese Emolga Ex #062
-`emolga-ex-japanese-collection-xy1-red-62` · checked 2026-12-20 · https://alt.xyz/itm/4ca733f3-b348-4524-87e2-2063cf9cd77c/sold
+`emolga-ex-japanese-collection-xy1-red-62` · checked 2026-12-21 · https://alt.xyz/itm/4ca733f3-b348-4524-87e2-2063cf9cd77c/sold, https://alt.xyz/itm/ae6809e8-214a-438e-97b0-b91f9a3bf326/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-07 at $380
-- **PSA 9**: 1 sale, newest 2026-10-04 at $100
-- **PSA 8**: 1 sale, newest 2026-09-30 at $50
+- **PSA 10**: 10 sales, newest 2026-12-07 at $380
+- **PSA 9**: 2 sales, newest 2026-10-04 at $100
+- **PSA 8**: 3 sales, newest 2026-09-30 at $50
+- **PSA 7**: 1 sale, newest 2025-03-16 at $20
+- **CGC 10**: 1 sale, newest 2026-05-24 at $56
 
 ## 2013 Collection Y - Xy1 (Red) Japanese 1st Edition Blastoise Ex #61
 `blastoise-ex-japanese-collection-xy1-red-1st-edition-61` · checked 2026-12-21 · https://alt.xyz/itm/85086c50-6f9a-46b2-9a22-c1fb0514d3b3/sold, https://alt.xyz/itm/68bb9847-3be4-4256-a9f7-82791ef8f047/sold
@@ -85397,14 +85399,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 9 sales, newest 2026-11-04 at $11
 
 ## 2013 Pokémon Black and White Legendary Treasures Radiant Collection Piplup #RC6
-`piplup-legendary-treasures-rc6` · checked 2026-12-20 · https://alt.xyz/itm/df09ecc9-bd3e-4b6d-8854-4fade22781e4/sold
+`piplup-legendary-treasures-rc6` · checked 2026-12-21 · https://alt.xyz/itm/df09ecc9-bd3e-4b6d-8854-4fade22781e4/sold, https://alt.xyz/itm/f15c5b85-6b7e-44f7-ba69-79e22e331453/sold
 
-- **PSA 9**: 4 sales, newest 2026-12-17 at $401
-- **PSA 8**: 6 sales, newest 2026-11-04 at $150
-- **PSA 7**: 1 sale, newest 2026-10-16 at $95
-- **PSA 6**: 1 sale, newest 2026-10-16 at $52
-- **CGC 9**: 2 sales, newest 2026-12-06 at $69
-- **CGC 8.5**: 1 sale, newest 2026-11-20 at $50
+- **PSA 10**: 1 sale, newest 2023-03-31 at $150
+- **PSA 9**: 16 sales, newest 2026-12-17 at $401
+- **PSA 8**: 16 sales, newest 2026-11-04 at $150
+- **PSA 7**: 14 sales, newest 2026-10-16 at $95
+- **PSA 6**: 4 sales, newest 2026-11-04 at $29
+- **PSA 5**: 1 sale, newest 2026-03-05 at $15
+- **PSA 1**: 1 sale, newest 2026-06-29 at $125
+- **CGC 10**: 2 sales, newest 2025-08-24 at $103
+- **CGC 9.5**: 2 sales, newest 2024-06-19 at $40
+- **CGC 9**: 9 sales, newest 2026-12-06 at $69
+- **CGC 8.5**: 9 sales, newest 2026-11-20 at $50
+- **CGC 8**: 5 sales, newest 2026-10-10 at $35
+- **CGC 7**: 2 sales, newest 2026-11-25 at $25
+- **BGS 9**: 2 sales, newest 2026-04-24 at $35
+- **CGC 6.5**: 1 sale, newest 2026-08-02 at $7
+- **CGC 7.5**: 6 sales, newest 2026-12-13 at $11
+- **CGC Authentic**: 16 sales, newest 2026-11-29 at $13
 
 ## 2013 Pokémon Black and White Legendary Treasures Radiant Collection Purrloin #RC13
 `purrloin-legendary-treasures-rc13` · checked 2026-12-21 · https://alt.xyz/itm/83153559-7bc4-44f8-8e21-2c64a9812fe8/sold, https://alt.xyz/itm/de42caa7-72d7-4965-92d5-fdd5a5774c1e/sold

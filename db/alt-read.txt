@@ -11451,3 +11451,5 @@ charizard-japanese-hanafuda-2013 | ONEREAD-DONE | 2026-12-21 | replaced 22 sales
 genesect-japanese-promo-231 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 44 from Alt; pop 20 grades
 greninja-holo-japanese-beginning-set-holo-14 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 7 from Alt; pop 6 grades
 kyurem-plasma-freeze-reverse-holo-31 | ONEREAD-DONE | 2026-12-21 | replaced 4 sales (last 12 months + Alt's span per grade) with 12 from Alt; pop 5 grades
+piplup-legendary-treasures-rc6 | ONEREAD-DONE | 2026-12-21 | replaced 15 sales (last 12 months + Alt's span per grade) with 107 from Alt; pop 23 grades
+emolga-ex-japanese-collection-xy1-red-62 | ONEREAD-DONE | 2026-12-21 | replaced 6 sales (last 12 months + Alt's span per grade) with 17 from Alt; pop 9 grades
