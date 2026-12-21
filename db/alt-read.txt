@@ -11690,3 +11690,5 @@ blissey-phantom-forces-cosmos-holo-81 | ONEREAD-DONE | 2026-12-21 | replaced 3 s
 swampert-ex-star-promo-xy55 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 47 from Alt; pop 26 grades
 manectric-ex-phantom-forces-113 | ONEREAD-DONE | 2026-12-21 | replaced 10 sales (last 12 months + Alt's span per grade) with 74 from Alt; pop 26 grades
 charizard-ex-star-promo-holo-xy17 | ONEREAD-DONE | 2026-12-21 | replaced 50 sales (last 12 months + Alt's span per grade) with 148 from Alt; pop 27 grades
+torchic-furious-fists-promo-12111 | ONEREAD-DONE | 2026-12-21 | replaced 8 sales (last 12 months + Alt's span per grade) with 88 from Alt; pop 22 grades
+mewtwo-ex-promo-xy183 | ONEREAD-DONE | 2026-12-21 | replaced 17 sales (last 12 months + Alt's span per grade) with 38 from Alt; pop 15 grades

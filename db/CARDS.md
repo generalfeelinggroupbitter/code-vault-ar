@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 446918 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 447019 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -91267,12 +91267,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 4 sales, newest 2026-11-11 at $82
 
 ## 2014 Pokémon XY Furious Fists Promos Torchic #12111
-`torchic-furious-fists-promo-12111` · checked 2026-12-20 · https://alt.xyz/itm/a8c51cec-981b-440a-bb1b-bdd642d01230/sold
+`torchic-furious-fists-promo-12111` · checked 2026-12-21 · https://alt.xyz/itm/a8c51cec-981b-440a-bb1b-bdd642d01230/sold, https://alt.xyz/itm/c303a0bb-c914-4464-8fde-336a8286736f/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-15 at $2,520
-- **PSA 9**: 2 sales, newest 2026-10-28 at $266
-- **PSA 8**: 1 sale, newest 2026-09-30 at $175
-- **CGC 10**: 1 sale, newest 2026-10-11 at $449
+- **PSA 10**: 16 sales, newest 2026-11-15 at $2,520
+- **PSA 9**: 15 sales, newest 2026-10-28 at $266
+- **PSA 8**: 15 sales, newest 2026-09-30 at $175
+- **PSA 7**: 6 sales, newest 2026-05-02 at $24
+- **PSA 6**: 2 sales, newest 2026-12-06 at $32
+- **CGC 10**: 3 sales, newest 2026-10-11 at $449
+- **CGC 9**: 6 sales, newest 2026-05-03 at $35
+- **CGC 8.5**: 3 sales, newest 2026-12-06 at $36
+- **CGC 8**: 6 sales, newest 2026-09-22 at $28
+- **BGS 7.5**: 1 sale, newest 2026-01-29 at $10
+- **CGC 6.5**: 1 sale, newest 2026-12-14 at $27
+- **CGC 7.5**: 3 sales, newest 2025-03-15 at $8
+- **CGC Authentic**: 5 sales, newest 2026-10-01 at $115
+- **CGC Pristine 10**: 6 sales, newest 2026-12-17 at $887
 
 ## 2014 Pokémon XY Furious Fists Reverse Holo Clefairy #69
 `clefairy-furious-fists-reverse-holo-69` · checked 2026-12-20 · https://alt.xyz/itm/adf871b4-e96a-4b56-ac89-3584d6603e70/sold
@@ -92024,14 +92034,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 5 sales, newest 2026-12-01 at $60
 
 ## 2014 Pokémon XY Promo Mewtwo Ex #XY183
-`mewtwo-ex-promo-xy183` · checked 2026-12-20 · https://alt.xyz/itm/fbebec0c-1cc9-4d5b-aa5d-3f3681a176a4/sold
+`mewtwo-ex-promo-xy183` · checked 2026-12-21 · https://alt.xyz/itm/fbebec0c-1cc9-4d5b-aa5d-3f3681a176a4/sold, https://alt.xyz/itm/945152cd-cf2b-4636-a2b7-b224a3b467ba/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-13 at $2,220
-- **PSA 9**: 4 sales, newest 2026-11-03 at $300
-- **PSA 8**: 4 sales, newest 2026-12-02 at $50
-- **PSA 6**: 1 sale, newest 2026-11-12 at $60
-- **PSA 5**: 1 sale, newest 2026-11-28 at $53
-- **PSA 1**: 2 sales, newest 2026-10-18 at $71
+- **CGC 10**: 1 sale, newest 2025-09-22 at $280
+- **CGC 9**: 9 sales, newest 2026-10-25 at $80
+- **CGC 8.5**: 4 sales, newest 2026-09-21 at $24
+- **CGC 8**: 4 sales, newest 2026-10-15 at $60
+- **CGC 7**: 4 sales, newest 2026-06-21 at $25
+- **BGS 9**: 1 sale, newest 2023-12-17 at $20
+- **CGC 4**: 2 sales, newest 2025-12-14 at $13
+- **CGC 5**: 3 sales, newest 2026-09-22 at $35
+- **CGC 6.5**: 3 sales, newest 2026-12-13 at $12
+- **CGC 7.5**: 3 sales, newest 2026-12-06 at $13
+- **CGC Authentic**: 4 sales, newest 2026-07-29 at $12
 
 ## 2014 Pokémon XY Promo Salamence Ex #XY170
 `salamence-ex-promo-xy170` · checked 2026-12-20 · https://alt.xyz/itm/646f85ea-1450-4d0d-bf3b-81e030c94b67/sold
