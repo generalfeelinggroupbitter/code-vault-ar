@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 433365 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 433475 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -84651,12 +84651,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 3 sales, newest 2026-12-14 at $800
 
 ## 2013 Pokémon Black and White Ex Battle Boost Japanese 1st Edition Charizard #11
-`charizard-japanese-ex-battle-boost-1st-edition-11` · checked 2026-12-20 · https://alt.xyz/itm/3f506569-f2f9-466e-9999-072e1a796990/sold
+`charizard-japanese-ex-battle-boost-1st-edition-11` · checked 2026-12-21 · https://alt.xyz/itm/3f506569-f2f9-466e-9999-072e1a796990/sold, https://alt.xyz/itm/f4f14214-24f5-4622-b3ec-ace78e7cd88e/sold
 
-- **PSA 10**: 5 sales, newest 2026-10-19 at $600
-- **PSA 9**: 2 sales, newest 2026-10-23 at $148
-- **PSA 8**: 1 sale, newest 2026-10-11 at $125
+- **PSA 10**: 15 sales, newest 2026-10-19 at $600
+- **PSA 9**: 12 sales, newest 2026-12-01 at $49
+- **PSA 8**: 16 sales, newest 2026-10-11 at $125
+- **PSA 7**: 5 sales, newest 2026-09-04 at $100
+- **PSA 6**: 8 sales, newest 2026-07-31 at $70
+- **PSA 5**: 2 sales, newest 2024-04-07 at $6
+- **PSA 2**: 1 sale, newest 2021-05-24 at $28
 - **PSA 1**: 1 sale, newest 2026-12-10 at $57
+- **CGC 9**: 1 sale, newest 2026-08-05 at $100
+- **CGC 8.5**: 2 sales, newest 2026-12-13 at $37
+- **CGC 8**: 1 sale, newest 2026-11-23 at $31
+- **CGC 7**: 1 sale, newest 2024-04-28 at $12
+- **BGS 6**: 1 sale, newest 2023-11-19 at $25
+- **BGS 6.5**: 1 sale, newest 2023-11-19 at $19
+- **CGC 4**: 1 sale, newest 2026-12-02 at $30
+- **CGC Authentic**: 1 sale, newest 2026-07-01 at $17
+- **PSA 8.5**: 1 sale, newest 2025-06-07 at $23
+- **PSA Authentic**: 1 sale, newest 2026-02-22 at $2,938
 
 ## 2013 Pokémon Black and White Ex Battle Boost Japanese 1st Edition Charmander #9
 `charmander-japanese-ex-battle-boost-1st-edition-9` · checked 2026-12-20 · https://alt.xyz/itm/4b8f54e3-ae80-484e-b6e6-b3d21ab361bb/sold
@@ -87512,11 +87526,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-11-28 at $139
 
 ## 2013 Pokémon Megalo Cannon 1st Edition Japanese Palkia Ex #81
-`palkia-ex-japanese-megalo-cannon-1st-edition-81` · checked 2026-12-20 · https://alt.xyz/itm/d3cc16a1-9be1-4c1b-b889-9bbca0314486/sold
+`palkia-ex-japanese-megalo-cannon-1st-edition-81` · checked 2026-12-21 · https://alt.xyz/itm/d3cc16a1-9be1-4c1b-b889-9bbca0314486/sold, https://alt.xyz/itm/474e1ce7-5dcb-4955-aae1-adc35a7739ba/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-08 at $2,640
-- **PSA 8**: 2 sales, newest 2026-12-01 at $350
-- **PSA 1**: 1 sale, newest 2026-10-12 at $285
+- **PSA 10**: 15 sales, newest 2026-11-08 at $2,640
+- **PSA 9**: 16 sales, newest 2026-09-01 at $600
+- **PSA 8**: 13 sales, newest 2026-12-01 at $350
+- **PSA 6**: 1 sale, newest 2026-01-26 at $99
+- **PSA 1**: 3 sales, newest 2026-10-12 at $285
+- **CGC 10**: 2 sales, newest 2026-05-17 at $750
+- **CGC 7**: 1 sale, newest 2026-08-16 at $240
+- **CGC Pristine 10**: 5 sales, newest 2026-08-06 at $1,529
 
 ## 2013 Pokémon Megalo Cannon 1st Edition Japanese Virizion #77
 `virizion-japanese-megalo-cannon-1st-edition-77` · checked 2026-12-20 · https://alt.xyz/itm/710d7d3e-5035-4d73-8443-d04b38aec8b3/sold

@@ -11349,3 +11349,5 @@ lugia-ex-promo-bw83 | ONEREAD-DONE | 2026-12-21 | replaced 33 sales (last 12 mon
 latios-ex-plasma-freeze-86 | ONEREAD-DONE | 2026-12-21 | replaced 4 sales (last 12 months + Alt's span per grade) with 51 from Alt; pop 24 grades
 riolu-japanese-everyones-exciting-battle-26 | MACHINE-FAIL | 2026-12-21 | no exact match in Alt search; Alt showed: nothing (failed on both passes this shift)
 hydreigon-legendary-treasures-holo-99 | MACHINE-FAIL | 2026-12-21 | no exact match in Alt search; Alt showed: 2022 Pokemon Sword and Shield Black Star Promo Ultra Premium Collection Charizard V #SWSH260 (1st pass); 2013 Pokemon Black and White Legendary Treasures Reverse Holo Hydreigon #99 (2nd pass, Reverse Holo only)
+palkia-ex-japanese-megalo-cannon-1st-edition-81 | ONEREAD-DONE | 2026-12-21 | replaced 8 sales (last 12 months + Alt's span per grade) with 56 from Alt; pop 21 grades
+charizard-japanese-ex-battle-boost-1st-edition-11 | ONEREAD-DONE | 2026-12-21 | replaced 9 sales (last 12 months + Alt's span per grade) with 71 from Alt; pop 28 grades
