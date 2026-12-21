@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 436483 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 436586 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -84843,10 +84843,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2025-12-06 at $2,024
 
 ## 2013 Pokémon Black and White Legendary Treasures Black Kyurem Ex #100
-`black-kyurem-ex-legendary-treasures-100` · checked 2026-12-20 · https://alt.xyz/itm/a5e1d240-61a1-4f40-9060-a5798aee31a6/sold
+`black-kyurem-ex-legendary-treasures-100` · checked 2026-12-21 · https://alt.xyz/itm/a5e1d240-61a1-4f40-9060-a5798aee31a6/sold, https://alt.xyz/itm/832c2905-c46c-46a8-b2c7-8fd680ab8ca2/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-06 at $630
-- **PSA 9**: 3 sales, newest 2026-10-07 at $80
+- **PSA 10**: 16 sales, newest 2026-12-06 at $630
+- **PSA 9**: 15 sales, newest 2026-10-07 at $80
+- **PSA 8**: 14 sales, newest 2026-10-12 at $18
+- **PSA 7**: 5 sales, newest 2026-10-25 at $31
+- **PSA 6**: 1 sale, newest 2025-05-27 at $7
+- **PSA 5**: 1 sale, newest 2022-09-05 at $15
+- **CGC 10**: 1 sale, newest 2026-06-28 at $96
+- **CGC 8.5**: 3 sales, newest 2026-07-23 at $17
+- **CGC 8**: 2 sales, newest 2026-09-16 at $90
+- **CGC Authentic**: 3 sales, newest 2026-08-09 at $6
 
 ## 2013 Pokémon Black and White Legendary Treasures Emboar #27
 `emboar-legendary-treasures-27` · checked 2026-12-20 · https://alt.xyz/itm/62d13d0a-8845-4c71-b846-849b3d8675ff/sold
@@ -87197,12 +87205,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-10-07 at $70
 
 ## 2013 Pokémon Collection X 1st Edition Japanese Venusaur Ex #61
-`venusaur-ex-japanese-collection-1st-edition-61` · checked 2026-12-20 · https://alt.xyz/itm/7df2c7ca-80d2-4a56-af7e-8b8370e1f175/sold
+`venusaur-ex-japanese-collection-1st-edition-61` · checked 2026-12-21 · https://alt.xyz/itm/7df2c7ca-80d2-4a56-af7e-8b8370e1f175/sold, https://alt.xyz/itm/1c849bdc-0dbf-476c-92d4-0932431df918/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-23 at $900
-- **PSA 9**: 3 sales, newest 2026-12-13 at $220
-- **PSA 7**: 1 sale, newest 2026-10-09 at $125
+- **PSA 10**: 15 sales, newest 2026-11-23 at $900
+- **PSA 9**: 16 sales, newest 2026-12-13 at $217
+- **PSA 8**: 16 sales, newest 2026-09-09 at $70
+- **PSA 7**: 3 sales, newest 2026-10-09 at $125
 - **PSA 6**: 1 sale, newest 2026-11-08 at $52
+- **CGC 10**: 3 sales, newest 2026-02-18 at $190
+- **CGC 9**: 2 sales, newest 2026-01-11 at $63
+- **CGC Pristine 10**: 1 sale, newest 2025-08-17 at $357
 
 ## 2013 Pokémon Collection X 1st Edition Japanese Xerneas Ex #63
 `xerneas-ex-japanese-collection-1st-edition-63` · checked 2026-12-20 · https://alt.xyz/itm/859c2332-3849-453f-b094-c441479bfba0/sold

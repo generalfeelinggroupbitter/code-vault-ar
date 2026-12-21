@@ -11417,3 +11417,5 @@ shaymin-ex-japanese-shiny-collection-1st-edition-21 | ONEREAD-DONE | 2026-12-21 
 infernape-plasma-storm-17 | ONEREAD-DONE | 2026-12-21 | replaced 5 sales (last 12 months + Alt's span per grade) with 5 from Alt; pop 15 grades
 virizion-japanese-megalo-cannon-bw9-holo-77 | ONEREAD-DONE | 2026-12-21 | replaced 4 sales (last 12 months + Alt's span per grade) with 27 from Alt; pop 15 grades
 glaceon-plasma-freeze-cracked-ice-23 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 40 from Alt; pop 10 grades
+venusaur-ex-japanese-collection-1st-edition-61 | ONEREAD-DONE | 2026-12-21 | replaced 9 sales (last 12 months + Alt's span per grade) with 57 from Alt; pop 22 grades
+black-kyurem-ex-legendary-treasures-100 | ONEREAD-DONE | 2026-12-21 | replaced 6 sales (last 12 months + Alt's span per grade) with 61 from Alt; pop 27 grades
