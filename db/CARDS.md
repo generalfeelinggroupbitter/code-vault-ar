@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 448765 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 448980 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -90491,12 +90491,38 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2023-09-13 at $550
 
 ## 2014 Pokémon XY Black Star Promo Charizard Ex #XY29
-`charizard-ex-star-promo-xy29` · checked 2026-12-20 · https://alt.xyz/itm/883ace72-85ef-46c7-87b0-23dbef80cbb8/sold
+`charizard-ex-star-promo-xy29` · checked 2026-12-21 · https://alt.xyz/itm/883ace72-85ef-46c7-87b0-23dbef80cbb8/sold, https://alt.xyz/itm/38f2767f-1bb9-4811-a1fa-1141b355d2a6/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-18 at $1,125
-- **PSA 9**: 16 sales, newest 2026-12-07 at $195
-- **PSA 8**: 5 sales, newest 2026-12-13 at $53
-- **PSA 1**: 1 sale, newest 2026-10-15 at $75
+- **PSA 10**: 15 sales, newest 2026-12-18 at $1,125
+- **PSA 9**: 14 sales, newest 2026-12-07 at $195
+- **PSA 8**: 13 sales, newest 2026-12-13 at $53
+- **PSA 7**: 15 sales, newest 2026-11-07 at $45
+- **PSA 6**: 16 sales, newest 2026-12-20 at $30
+- **PSA 5**: 13 sales, newest 2026-11-05 at $46
+- **PSA 4**: 4 sales, newest 2026-08-07 at $30
+- **PSA 3**: 4 sales, newest 2026-06-01 at $20
+- **PSA 2**: 1 sale, newest 2025-06-16 at $15
+- **PSA 1**: 8 sales, newest 2026-11-14 at $42
+- **CGC 10**: 2 sales, newest 2025-03-01 at $68
+- **CGC 9.5**: 1 sale, newest 2026-12-19 at $38
+- **CGC 9**: 14 sales, newest 2026-11-04 at $28
+- **CGC 8.5**: 15 sales, newest 2026-12-19 at $19
+- **CGC 8**: 16 sales, newest 2026-11-25 at $25
+- **CGC 7**: 4 sales, newest 2026-10-24 at $31
+- **BGS 9.5**: 3 sales, newest 2022-04-15 at $60
+- **BGS 9**: 4 sales, newest 2026-02-22 at $40
+- **BGS 8.5**: 3 sales, newest 2024-07-08 at $17
+- **CGC 3.5**: 2 sales, newest 2026-04-08 at $29
+- **CGC 5.5**: 1 sale, newest 2026-12-15 at $26
+- **CGC 6**: 2 sales, newest 2026-04-26 at $12
+- **CGC 6.5**: 1 sale, newest 2025-05-11 at $12
+- **CGC 7.5**: 3 sales, newest 2026-09-13 at $6
+- **CGC Authentic**: 11 sales, newest 2026-09-27 at $13
+- **PSA 8.5**: 3 sales, newest 2026-02-26 at $19
+- **SGC 7**: 1 sale, newest 2024-06-23 at $10
+- **SGC 8**: 1 sale, newest 2024-09-03 at $8
+- **SGC 9**: 1 sale, newest 2024-12-12 at $11
+- **SGC 9.5**: 3 sales, newest 2024-11-30 at $18
 
 ## 2014 Pokémon XY Black Star Promo Darkrai #XY22
 `darkrai-star-promo-xy22` · checked 2026-12-20 · https://alt.xyz/itm/fa3c5c7c-a06d-4e0a-b8d4-bb77ed6c0853/sold
@@ -91353,15 +91379,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-10-17 at $90
 
 ## 2014 Pokémon XY Furious Fists M Lucario Ex #55
-`m-lucario-ex-furious-fists-55` · checked 2026-12-20 · https://alt.xyz/itm/1563747a-75b4-4a3f-a299-7f1b73d3f638/sold
+`m-lucario-ex-furious-fists-55` · checked 2026-12-21 · https://alt.xyz/itm/1563747a-75b4-4a3f-a299-7f1b73d3f638/sold, https://alt.xyz/itm/4fe65aab-739c-443b-ba27-c21464776197/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-06 at $1,825
-- **PSA 9**: 12 sales, newest 2026-11-23 at $257
-- **PSA 8**: 6 sales, newest 2026-11-15 at $160
-- **PSA 7**: 4 sales, newest 2026-10-29 at $60
-- **PSA 5**: 1 sale, newest 2026-10-13 at $60
-- **PSA 1**: 2 sales, newest 2026-10-28 at $73
-- **CGC 9**: 1 sale, newest 2026-10-26 at $60
+- **PSA 10**: 15 sales, newest 2026-12-06 at $1,825
+- **PSA 9**: 13 sales, newest 2026-11-23 at $257
+- **PSA 8**: 15 sales, newest 2026-11-15 at $160
+- **PSA 7**: 13 sales, newest 2026-10-29 at $80
+- **PSA 6**: 6 sales, newest 2026-07-27 at $32
+- **PSA 5**: 4 sales, newest 2026-10-13 at $60
+- **PSA 1**: 4 sales, newest 2026-10-28 at $73
+- **CGC 9**: 4 sales, newest 2026-10-26 at $60
+- **CGC 8.5**: 3 sales, newest 2026-08-16 at $29
+- **CGC 8**: 4 sales, newest 2026-02-08 at $22
+- **BGS 9**: 1 sale, newest 2025-02-21 at $110
+- **BGS 8.5**: 1 sale, newest 2025-02-23 at $40
+- **CGC 6**: 1 sale, newest 2026-08-16 at $17
+- **CGC 7.5**: 1 sale, newest 2026-03-31 at $16
+- **CGC Authentic**: 1 sale, newest 2025-08-31 at $52
+- **SGC 8.5**: 4 sales, newest 2026-07-02 at $135
+- **SGC 9**: 1 sale, newest 2025-07-15 at $80
 
 ## 2014 Pokémon XY Furious Fists National Championships Staff Blaziken #14
 `blaziken-furious-fists-staff-14` · checked 2026-12-20 · https://alt.xyz/itm/efb70382-05f7-4968-9296-53b9330975ab/sold
