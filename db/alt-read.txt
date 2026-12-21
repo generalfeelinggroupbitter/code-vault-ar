@@ -11204,3 +11204,5 @@ fraxure-japanese-expansion-pack-dragon-selection-1st-edition-15 | ONEREAD-DONE |
 meloetta-japanese-everyones-exciting-battle-25 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 29 from Alt; pop 3 grades
 mewtwo-ex-japanese-master-deck-build-box-14 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 10 grades
 voltorb-japanese-thunder-knuckle-1st-edition-17 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 10 from Alt; pop 8 grades
+marill-japanese-everyones-exciting-battle-collection-11 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 13 from Alt; pop 3 grades
+sigilyph-japanese-dragon-blast-1st-edition-26 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 22 from Alt; pop 9 grades

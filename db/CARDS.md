@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 426529 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 426559 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -82561,10 +82561,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2024-09-15 at $288
 
 ## 2012 Pokémon Dragon Blast 1st Edition Japanese Sigilyph #26
-`sigilyph-japanese-dragon-blast-1st-edition-26` · checked 2026-12-20 · https://alt.xyz/itm/0d179964-d361-475c-aef4-d358cb562fea/sold
+`sigilyph-japanese-dragon-blast-1st-edition-26` · checked 2026-12-21 · https://alt.xyz/itm/0d179964-d361-475c-aef4-d358cb562fea/sold, https://alt.xyz/itm/c21f599c-9b7b-447b-93da-4db4d510f29c/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-29 at $175
-- **CGC 10**: 1 sale, newest 2026-10-19 at $50
+- **PSA 10**: 6 sales, newest 2026-10-29 at $175
+- **PSA 9**: 6 sales, newest 2026-11-10 at $30
+- **CGC 10**: 6 sales, newest 2026-10-19 at $50
+- **CGC 9**: 1 sale, newest 2025-08-10 at $11
+- **CGC 8.5**: 1 sale, newest 2024-07-07 at $10
+- **CGC Pristine 10**: 2 sales, newest 2026-11-06 at $225
 
 ## 2012 Pokémon Dragon Blast 1st Edition Japanese Terrakion Ex #52
 `terrakion-ex-japanese-dragon-blast-1st-edition-52` · checked 2026-12-21 · https://alt.xyz/itm/fbcea8ad-8de2-495e-a38a-b068d5e5ed4f/sold, https://alt.xyz/itm/5fd684fb-f4af-405d-a941-c4a3b2ed1d86/sold
@@ -82635,9 +82639,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-12-03 at $161
 
 ## 2012 Pokémon Everyone's Exciting Battle Collection Japanese Marill #011
-`marill-japanese-everyones-exciting-battle-collection-11` · checked 2026-12-20 · https://alt.xyz/itm/701a3ba2-ad90-460c-b252-b43f477175d8/sold
+`marill-japanese-everyones-exciting-battle-collection-11` · checked 2026-12-21 · https://alt.xyz/itm/701a3ba2-ad90-460c-b252-b43f477175d8/sold, https://alt.xyz/itm/a519e94b-e22c-4389-b8d5-8db0a0c33ae7/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-16 at $145
+- **PSA 10**: 11 sales, newest 2026-12-16 at $145
+- **PSA 9**: 2 sales, newest 2026-06-04 at $21
 
 ## 2012 Pokémon Everyone's Exciting Battle Collection Japanese Pikachu #016
 `pikachu-japanese-everyones-exciting-battle-collection-16` · checked 2026-12-21 · https://alt.xyz/itm/aceafc0b-075b-4418-a5eb-6cd762bd8fed/sold, https://alt.xyz/itm/19bf014c-f2e9-41d8-957f-d5d8e763aaf8/sold
