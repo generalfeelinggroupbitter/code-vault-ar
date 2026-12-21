@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 456691 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 456776 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -89535,9 +89535,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-05-14 at $50
 
 ## 2014 Furious Fists English Holo Lucario #54
-`lucario-furious-fists-holo-54` · checked 2026-12-20 · https://alt.xyz/itm/7675bea8-8206-402d-9bc1-bf31b92a8256/sold
+`lucario-furious-fists-holo-54` · checked 2026-12-22 · https://alt.xyz/itm/7675bea8-8206-402d-9bc1-bf31b92a8256/sold, https://alt.xyz/itm/662f6431-6b2b-4330-a0b7-5ab91763f3ad/sold
 
-- **PSA 9**: 2 sales, newest 2026-10-03 at $77
+- **PSA 10**: 6 sales, newest 2025-07-30 at $250
+- **PSA 9**: 14 sales, newest 2026-10-03 at $77
+- **PSA 8**: 16 sales, newest 2026-08-21 at $20
+- **PSA 7**: 14 sales, newest 2026-11-22 at $42
+- **PSA 6**: 1 sale, newest 2026-11-28 at $23
+- **PSA 5**: 2 sales, newest 2025-09-07 at $18
+- **CGC 9**: 2 sales, newest 2026-09-11 at $19
+- **CGC 8.5**: 2 sales, newest 2026-08-16 at $24
+- **CGC Authentic**: 1 sale, newest 2026-08-09 at $7
+- **PSA Authentic**: 1 sale, newest 2024-01-13 at $99
 
 ## 2014 Furious Fists English M Lucario Ex #113
 `m-lucario-ex-furious-fists-113` · checked 2026-12-21 · https://alt.xyz/itm/386e0e51-818f-450d-ba6e-7cfbe4122232/sold, https://alt.xyz/itm/ae007351-3b55-41ef-891e-1679172665e3/sold
@@ -92479,9 +92488,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-11-24 at $115
 
 ## 2014 Pokémon XY Japanese Special Pack Promo Diancie Ex #092XYP
-`diancie-ex-japanese-promo-92` · checked 2026-12-20 · https://alt.xyz/itm/e45e36e0-a34f-40ad-8809-c9ea0e8cfa93/sold
+`diancie-ex-japanese-promo-92` · checked 2026-12-22 · https://alt.xyz/itm/e45e36e0-a34f-40ad-8809-c9ea0e8cfa93/sold, https://alt.xyz/itm/8be6b5ab-6768-4a22-8314-85b8f054ef31/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-17 at $61
+- **PSA 10**: 15 sales, newest 2026-12-10 at $78
+- **PSA 9**: 5 sales, newest 2026-10-30 at $33
+- **PSA 8**: 1 sale, newest 2026-04-17 at $18
+- **PSA 7**: 1 sale, newest 2026-05-01 at $10
+- **CGC 10**: 4 sales, newest 2026-05-31 at $14
+- **CGC 9**: 1 sale, newest 2026-07-01 at $10
+- **CGC 7.5**: 1 sale, newest 2026-02-01 at $14
+- **CGC Pristine 10**: 3 sales, newest 2026-12-15 at $97
 
 ## 2014 Pokémon XY Japanese Super Legend Set Yveltal Ex #006
 `yveltal-ex-japanese-6` · checked 2026-12-22 · https://alt.xyz/itm/c4baa29a-51c6-47a9-bc36-81c8a95bb4d5/sold, https://alt.xyz/itm/8f9f61d3-41a2-40c3-a8e4-0899b1180302/sold

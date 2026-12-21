@@ -11969,3 +11969,5 @@ espurr-japanese-wild-blaze-1st-edition-37 | ONEREAD-DONE | 2026-12-22 | replaced
 clefable-japanese-rising-fist-1st-edition-66 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 9 from Alt; pop 7 grades
 mr-mime-japanese-xerneas-half-deck-3 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 10 from Alt; pop 4 grades
 gallade-ex-japanese-promo-84 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 12 from Alt; pop 5 grades
+diancie-ex-japanese-promo-92 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 31 from Alt; pop 13 grades
+lucario-furious-fists-holo-54 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 59 from Alt; pop 27 grades
