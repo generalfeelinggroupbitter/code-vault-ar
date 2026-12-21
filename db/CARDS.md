@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 434141 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 434260 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -84365,18 +84365,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 3 sales, newest 2026-10-11 at $114
 
 ## 2013 Plasma Freeze English Tornadus Ex #114
-`tornadus-ex-plasma-freeze-114` · checked 2026-12-20 · https://alt.xyz/itm/5700e255-fd18-4784-b393-74399473fed3/sold
+`tornadus-ex-plasma-freeze-114` · checked 2026-12-21 · https://alt.xyz/itm/5700e255-fd18-4784-b393-74399473fed3/sold, https://alt.xyz/itm/36026bac-e022-4c9e-93af-ee4de145e2c7/sold
 
-- **PSA 9**: 3 sales, newest 2026-12-08 at $899
-- **PSA 8**: 10 sales, newest 2026-12-14 at $350
-- **PSA 7**: 5 sales, newest 2026-12-19 at $270
+- **PSA 10**: 11 sales, newest 2026-04-15 at $11,000
+- **PSA 9**: 14 sales, newest 2026-12-08 at $899
+- **PSA 8**: 15 sales, newest 2026-12-14 at $350
+- **PSA 7**: 16 sales, newest 2026-12-19 at $270
+- **PSA 6**: 3 sales, newest 2026-08-23 at $61
+- **PSA 5**: 1 sale, newest 2023-11-08 at $25
 - **PSA 4**: 1 sale, newest 2026-11-19 at $72
-- **PSA 2**: 1 sale, newest 2026-12-15 at $72
-- **PSA 1**: 1 sale, newest 2026-12-14 at $135
-- **CGC 9**: 3 sales, newest 2026-11-15 at $139
-- **BGS 9**: 1 sale, newest 2026-10-04 at $1,000
-- **BGS 8.5**: 1 sale, newest 2026-10-04 at $298
+- **PSA 3**: 1 sale, newest 2026-07-09 at $70
+- **PSA 2**: 2 sales, newest 2026-12-15 at $72
+- **PSA 1**: 5 sales, newest 2026-12-14 at $135
+- **CGC 9.5**: 2 sales, newest 2026-04-19 at $350
+- **CGC 9**: 4 sales, newest 2026-11-15 at $139
+- **CGC 8.5**: 3 sales, newest 2026-04-24 at $250
+- **CGC 8**: 2 sales, newest 2025-07-27 at $85
+- **BGS 9**: 2 sales, newest 2026-10-04 at $1,000
+- **BGS 8.5**: 2 sales, newest 2026-10-04 at $298
 - **CGC 6.5**: 1 sale, newest 2026-11-01 at $135
+- **CGC 7.5**: 2 sales, newest 2025-07-02 at $75
+- **CGC Authentic**: 1 sale, newest 2025-12-14 at $48
 
 ## 2013 Plasma Storm English Cr. Ice Holo Plasma Shadow Theme Deck Giratina #62
 `giratina-plasma-storm-holo-62` · checked 2026-12-20 · https://alt.xyz/itm/3305ddf2-7ba5-4b8f-8f7d-b8f7f2d27fef/sold
@@ -86157,15 +86166,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2026-12-09 at $150
 
 ## 2013 Pokémon Black and White Plasma Freeze Promo Cosmos Holo XY Single Pack Blisters Exclusive Dragonite #83
-`dragonite-plasma-freeze-promo-cosmos-holo-83` · checked 2026-12-20 · https://alt.xyz/itm/464b6d0f-4405-46bf-a855-23d2e2e66756/sold
+`dragonite-plasma-freeze-promo-cosmos-holo-83` · checked 2026-12-21 · https://alt.xyz/itm/464b6d0f-4405-46bf-a855-23d2e2e66756/sold, https://alt.xyz/itm/a43ab214-691a-4af4-87c1-67d7d660b98e/sold
 
-- **PSA 9**: 1 sale, newest 2026-09-23 at $2,549
-- **PSA 8**: 4 sales, newest 2026-11-29 at $343
-- **PSA 7**: 6 sales, newest 2026-12-03 at $225
-- **PSA 6**: 6 sales, newest 2026-12-18 at $142
+- **PSA 10**: 2 sales, newest 2026-08-20 at $20,000
+- **PSA 9**: 5 sales, newest 2026-09-23 at $2,549
+- **PSA 8**: 16 sales, newest 2026-11-29 at $343
+- **PSA 7**: 16 sales, newest 2026-12-03 at $225
+- **PSA 6**: 16 sales, newest 2026-12-18 at $142
+- **PSA 5**: 6 sales, newest 2026-02-06 at $20
 - **PSA 4**: 1 sale, newest 2026-11-03 at $295
+- **PSA 3**: 1 sale, newest 2026-07-21 at $28
 - **PSA 1**: 1 sale, newest 2026-10-10 at $220
-- **CGC 8.5**: 1 sale, newest 2026-10-07 at $199
+- **CGC 8.5**: 4 sales, newest 2026-10-07 at $199
+- **CGC 8**: 3 sales, newest 2026-09-19 at $125
+- **CGC 4.5**: 1 sale, newest 2024-11-25 at $8
+- **CGC 6.5**: 1 sale, newest 2026-07-22 at $140
+- **CGC 7.5**: 3 sales, newest 2026-05-04 at $79
+- **CGC Authentic**: 2 sales, newest 2026-12-13 at $37
 
 ## 2013 Pokémon Black and White Plasma Freeze Promo Psy Crusher Deck Leafeon #11c116
 `leafeon-plasma-freeze-promo-11c116` · checked 2026-12-20 · https://alt.xyz/itm/9b0eb37a-953f-4593-bea6-3a9646129216/sold
