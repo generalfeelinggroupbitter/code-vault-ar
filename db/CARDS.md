@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 438661 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 438705 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -86784,10 +86784,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-11-26 at $2,899
 
 ## 2013 Pokémon Black and White Plasma Storm Reverse Holo Liepard #84
-`liepard-plasma-storm-reverse-holo-84` · checked 2026-12-20 · https://alt.xyz/itm/37c4a4fd-02f4-4835-9592-ed7a662f922e/sold
+`liepard-plasma-storm-reverse-holo-84` · checked 2026-12-21 · https://alt.xyz/itm/37c4a4fd-02f4-4835-9592-ed7a662f922e/sold, https://alt.xyz/itm/dedb6207-0da1-4eac-9ac8-61f7e032cc75/sold
 
 - **PSA 9**: 2 sales, newest 2026-10-11 at $400
+- **PSA 8**: 1 sale, newest 2025-05-14 at $40
+- **PSA 7**: 1 sale, newest 2026-03-06 at $16
 - **CGC 10**: 1 sale, newest 2026-11-10 at $265
+- **CGC 9**: 2 sales, newest 2026-06-10 at $40
 
 ## 2013 Pokémon Black and White Plasma Storm Reverse Holo Lucario #78
 `lucario-plasma-storm-reverse-holo-78` · checked 2026-12-20 · https://alt.xyz/itm/f950b79e-e710-443d-a48e-803dc49cb336/sold
@@ -86992,13 +86995,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 4 sales, newest 2026-10-18 at $36
 
 ## 2013 Pokémon Black and White Promo Sylveon Collection Holo Glaceon #BW90
-`glaceon-sylveon-collection-promo-holo-bw90` · checked 2026-12-20 · https://alt.xyz/itm/dea33682-4da1-4fcf-a488-8fd38d377532/sold
+`glaceon-sylveon-collection-promo-holo-bw90` · checked 2026-12-21 · https://alt.xyz/itm/dea33682-4da1-4fcf-a488-8fd38d377532/sold, https://alt.xyz/itm/29abdc7f-67aa-4fcd-9bfd-e54d2ccb8d97/sold
 
-- **CGC 9**: 5 sales, newest 2026-11-25 at $136
-- **CGC 8.5**: 1 sale, newest 2026-11-08 at $86
-- **CGC 8**: 2 sales, newest 2026-12-13 at $74
-- **CGC 7**: 2 sales, newest 2026-11-04 at $57
-- **CGC 6.5**: 1 sale, newest 2026-09-27 at $54
+- **CGC 9.5**: 1 sale, newest 2026-09-16 at $700
+- **CGC 9**: 9 sales, newest 2026-11-25 at $136
+- **CGC 8.5**: 9 sales, newest 2026-11-08 at $86
+- **CGC 8**: 9 sales, newest 2026-12-13 at $74
+- **CGC 7**: 9 sales, newest 2026-11-04 at $57
+- **CGC 6.5**: 3 sales, newest 2026-09-27 at $54
+- **CGC 7.5**: 8 sales, newest 2026-05-03 at $35
+- **TAG 5**: 3 sales, newest 2026-06-18 at $30
 
 ## 2013 Pokémon Black and White Promo Team Plasma Tin Lugia Ex #BW83
 `lugia-ex-promo-bw83` · checked 2026-12-21 · https://alt.xyz/itm/0bb7cd36-a1b6-42fe-9f33-d0a2c56c5714/sold, https://alt.xyz/itm/b81c6865-674d-4508-99bd-66665af93f4c/sold
