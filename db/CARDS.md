@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 450244 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 450412 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -91109,10 +91109,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7.5**: 1 sale, newest 2026-10-18 at $251
 
 ## 2014 Pokémon XY Flashfire M Kangaskhan Ex #79
-`m-kangaskhan-ex-flashfire-79` · checked 2026-12-20 · https://alt.xyz/itm/eb5ceb3c-28f8-498c-b3aa-107c93174ce3/sold
+`m-kangaskhan-ex-flashfire-79` · checked 2026-12-21 · https://alt.xyz/itm/eb5ceb3c-28f8-498c-b3aa-107c93174ce3/sold, https://alt.xyz/itm/50725763-f260-45fb-8653-5c4d5fc53094/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-23 at $1,275
-- **PSA 9**: 5 sales, newest 2026-12-04 at $100
+- **PSA 10**: 15 sales, newest 2026-10-23 at $1,275
+- **PSA 9**: 16 sales, newest 2026-12-04 at $100
+- **PSA 8**: 14 sales, newest 2026-10-24 at $42
+- **PSA 7**: 14 sales, newest 2026-11-08 at $34
+- **PSA 6**: 6 sales, newest 2026-09-02 at $22
+- **PSA 5**: 3 sales, newest 2026-09-02 at $23
+- **PSA 4**: 3 sales, newest 2026-01-17 at $8
+- **PSA 3**: 1 sale, newest 2026-01-20 at $10
+- **PSA 1**: 2 sales, newest 2026-08-16 at $40
+- **CGC 9**: 5 sales, newest 2026-02-15 at $31
+- **CGC 8.5**: 3 sales, newest 2026-08-16 at $20
+- **CGC 8**: 4 sales, newest 2025-12-01 at $9
+- **CGC 7**: 2 sales, newest 2026-02-22 at $16
+- **BGS 8.5**: 1 sale, newest 2026-05-03 at $23
+- **CGC 7.5**: 2 sales, newest 2026-10-18 at $13
 
 ## 2014 Pokémon XY Flashfire Promo Jumbo M Charizard Ex #69
 `m-charizard-ex-flashfire-promo-69` · checked 2026-12-21 · https://alt.xyz/itm/98269a62-377d-47b6-967e-58e343e6d927/sold, https://alt.xyz/itm/e0a2ff71-ba26-46c1-8ebc-0cc33ae8feb6/sold
@@ -91612,16 +91625,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-10-25 at $4,440
 
 ## 2014 Pokémon XY Japanese Pokémon Center Promo M Gengar Ex #079XYP
-`m-gengar-ex-japanese-promo-79` · checked 2026-12-20 · https://alt.xyz/itm/4a4b5613-cf13-4718-9a34-f59e0614fc76/sold
+`m-gengar-ex-japanese-promo-79` · checked 2026-12-21 · https://alt.xyz/itm/4a4b5613-cf13-4718-9a34-f59e0614fc76/sold, https://alt.xyz/itm/3a327ac9-9f75-4acb-bd18-95d1b06f3041/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-14 at $650
-- **PSA 9**: 5 sales, newest 2026-11-27 at $203
-- **PSA 8**: 2 sales, newest 2026-12-19 at $147
-- **PSA 7**: 1 sale, newest 2026-11-11 at $110
-- **PSA 6**: 1 sale, newest 2026-12-06 at $178
-- **PSA 4**: 3 sales, newest 2026-12-19 at $70
+- **PSA 9**: 16 sales, newest 2026-12-19 at $290
+- **PSA 8**: 16 sales, newest 2026-12-19 at $147
+- **PSA 7**: 14 sales, newest 2026-11-11 at $110
+- **PSA 6**: 9 sales, newest 2026-12-06 at $178
+- **PSA 5**: 7 sales, newest 2026-05-03 at $107
+- **PSA 4**: 6 sales, newest 2026-12-19 at $70
+- **PSA 3**: 4 sales, newest 2026-04-21 at $139
+- **PSA 1**: 1 sale, newest 2026-04-02 at $161
+- **CGC 10**: 7 sales, newest 2025-12-14 at $341
+- **CGC 9.5**: 1 sale, newest 2025-11-06 at $449
+- **CGC 9**: 4 sales, newest 2026-04-05 at $186
+- **CGC 8.5**: 6 sales, newest 2026-04-13 at $220
 - **BGS 9.5**: 1 sale, newest 2026-10-15 at $492
 - **CGC 7.5**: 1 sale, newest 2026-11-10 at $125
+- **CGC Pristine 10**: 4 sales, newest 2026-12-20 at $560
+- **PSA 1.5**: 1 sale, newest 2026-01-17 at $195
 
 ## 2014 Pokémon XY Japanese Pokémon With You Wagon Giveaway Pikachu #XYP
 `pikachu-japanese-xyp` · checked 2026-12-21 · https://alt.xyz/itm/889efbc7-9257-47bc-a8fe-898b8d1843c1/sold, https://alt.xyz/itm/bf44b50c-dc6f-4dec-bea8-cd61740d7d12/sold

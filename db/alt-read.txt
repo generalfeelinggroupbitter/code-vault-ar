@@ -11755,3 +11755,5 @@ virizion-ex-plasma-blast-9 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 
 virizion-ex-plasma-blast-9 | MACHINE-FAIL | 2026-12-21 | no exact match in Alt search; Alt showed: 2013 Pokemon Black and White Plasma Blast Holo Virizion Ex #96
 groudon-ex-japanese-gaia-volcano-73 | MACHINE-FAIL | 2026-12-21 | no exact match in Alt search; Alt showed: 2014 Pokemon XY Gaia Volcano Japanese 1st Edition Super Rare Groudon #73
 machamp-star-promo-staff-xy13 | MACHINE-FAIL | 2026-12-21 | no exact match in Alt search; Alt showed: 2014 Pokemon XY Black Star Promo Furious Fists Prerelease Staff Machamp #XY13
+m-kangaskhan-ex-flashfire-79 | ONEREAD-DONE | 2026-12-21 | replaced 7 sales (last 12 months + Alt's span per grade) with 91 from Alt; pop 30 grades
+m-gengar-ex-japanese-promo-79 | ONEREAD-DONE | 2026-12-21 | replaced 30 sales (last 12 months + Alt's span per grade) with 114 from Alt; pop 29 grades

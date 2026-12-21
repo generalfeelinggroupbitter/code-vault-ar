@@ -2509,3 +2509,7 @@ sableye-star-promo-xy92 | PSA 9 | $9 | 2024-03-29 | Alt-reported eBay (auction) 
 sableye-star-promo-xy92 | PSA 9 | $18 | 2022-02-10 | Alt-reported eBay (auction) | grade median $188 | OPEN
 aggron-ex-japanese-gaia-volcano-75 | PSA 9 | $22 | 2024-06-25 | Alt-reported eBay (auction) | grade median $98 | OPEN
 rayquaza-japanese-promo-100 | CGC 9 | $27 | 2024-06-07 | Alt-reported eBay (auction) | grade median $119 | OPEN
+m-kangaskhan-ex-flashfire-79 | PSA 9 | $15 | 2024-10-01 | Alt-reported eBay (best offer) | grade median $65 | OPEN
+m-kangaskhan-ex-flashfire-79 | PSA 9 | $12 | 2023-12-19 | Alt-reported eBay (auction) | grade median $65 | OPEN
+m-gengar-ex-japanese-promo-79 | PSA 3 | $14 | 2024-09-02 | Alt-reported eBay (auction) | grade median $94 | OPEN
+m-gengar-ex-japanese-promo-79 | PSA 4 | $11 | 2023-10-15 | Alt-reported eBay (auction) | grade median $72 | OPEN
