@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 437150 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 437225 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -85514,12 +85514,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-12-13 at $100
 
 ## 2013 Pokémon Black and White Legendary Treasures Radiant Collection Torchic #RC5
-`torchic-legendary-treasures-rc5` · checked 2026-12-20 · https://alt.xyz/itm/e1b33b38-13ff-4b1a-8b45-e60ae042ecf7/sold
+`torchic-legendary-treasures-rc5` · checked 2026-12-21 · https://alt.xyz/itm/e1b33b38-13ff-4b1a-8b45-e60ae042ecf7/sold, https://alt.xyz/itm/b4cfa6b1-2fab-4d37-b6d7-9fe6369db772/sold
 
-- **PSA 9**: 3 sales, newest 2026-12-13 at $162
-- **PSA 8**: 4 sales, newest 2026-10-26 at $102
-- **CGC 10**: 1 sale, newest 2026-10-25 at $655
-- **CGC 9**: 4 sales, newest 2026-10-16 at $250
+- **PSA 10**: 3 sales, newest 2025-08-24 at $312
+- **PSA 9**: 16 sales, newest 2026-12-13 at $162
+- **PSA 8**: 14 sales, newest 2026-10-26 at $102
+- **PSA 7**: 12 sales, newest 2026-12-03 at $23
+- **PSA 6**: 1 sale, newest 2025-04-09 at $2
+- **PSA 5**: 1 sale, newest 2026-11-01 at $22
+- **CGC 10**: 3 sales, newest 2026-10-25 at $655
+- **CGC 9**: 11 sales, newest 2026-12-06 at $41
+- **CGC 8.5**: 6 sales, newest 2026-12-06 at $7
+- **CGC 7.5**: 2 sales, newest 2026-12-13 at $10
+- **CGC Authentic**: 8 sales, newest 2026-10-25 at $7
 
 ## 2013 Pokémon Black and White Legendary Treasures Radiant Collection Ultra Rare Holo Mew Ex #RC24
 `mew-ex-legendary-treasures-radiant-collection-holo-rc24` · checked 2026-12-21 · https://alt.xyz/itm/8e796dc5-acca-411e-8dff-47f5652e9e97/sold, https://alt.xyz/itm/e0227479-0c9f-4f02-9339-e1c664ba3011/sold
@@ -87267,9 +87274,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-10-04 at $120
 
 ## 2013 Pokémon Card Game XY Beginning Set Japanese Snorlax #026
-`snorlax-japanese-card-game-beginning-set-26` · checked 2026-12-20 · https://alt.xyz/itm/fc4a2696-d618-4d55-aedd-450bff57e9f7/sold
+`snorlax-japanese-card-game-beginning-set-26` · checked 2026-12-21 · https://alt.xyz/itm/fc4a2696-d618-4d55-aedd-450bff57e9f7/sold, https://alt.xyz/itm/85a56290-704d-42c2-8c98-62ef6ee25cac/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-06 at $650
+- **PSA 10**: 6 sales, newest 2026-12-06 at $650
+- **PSA 9**: 2 sales, newest 2025-12-14 at $33
+- **PSA 8**: 2 sales, newest 2024-04-22 at $250
+- **CGC 8.5**: 1 sale, newest 2026-01-04 at $29
+- **CGC 6.5**: 1 sale, newest 2025-10-19 at $13
 
 ## 2013 Pokémon Center Nagoya Celebration Campaign Golden Magikarp Lottery Sticker Golden Magikarp
 `golden-magikarp-center-nagoya-celebration-campaign-lottery-sticker` · checked 2026-12-21 · https://alt.xyz/itm/1feefd77-ae15-4dab-8bd9-72f91dd865f2/sold, https://alt.xyz/itm/bd5c12be-9853-41fe-80ee-8a1c6855fb96/sold
