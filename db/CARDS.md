@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 452188 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 452207 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -89853,9 +89853,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-20 at $150
 
 ## 2014 Pokémon Japanese XY Phantom Gate M Gengar Ex #34
-`m-gengar-ex-japanese-phantom-gate-34` · checked 2026-12-20 · https://alt.xyz/itm/65ec49e3-9d4a-48c6-b067-2e1a1c28b673/sold
+`m-gengar-ex-japanese-phantom-gate-34` · checked 2026-12-22 · https://alt.xyz/itm/65ec49e3-9d4a-48c6-b067-2e1a1c28b673/sold, https://alt.xyz/itm/9015ed81-2a8c-4fdd-bec0-394fa8140b4b/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-01 at $750
+- **PSA 10**: 16 sales, newest 2026-11-01 at $750
+- **PSA 9**: 1 sale, newest 2026-09-02 at $158
 
 ## 2014 Pokémon Japanese XY Promo Center Battle Charizard EX #75
 `battle-charizard-ex-xy-promo-center-75` · checked 2026-12-11 · https://alt.xyz/itm/a61fdea2-0ee2-4a87-a1d6-724f672e1a62/sold
@@ -90975,10 +90976,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-09-28 at $67
 
 ## 2014 Pokémon XY Cracked Ice Yveltal-Holo #78
-`yveltal-holo-cracked-ice-holo-78` · checked 2026-12-20 · https://alt.xyz/itm/f9034351-cadc-466a-9133-b2959000bc6f/sold
+`yveltal-holo-cracked-ice-holo-78` · checked 2026-12-22 · https://alt.xyz/itm/f9034351-cadc-466a-9133-b2959000bc6f/sold, https://alt.xyz/itm/00d2047e-b7e3-4878-8347-21f3ac59ceb9/sold
 
-- **PSA 9**: 2 sales, newest 2026-10-28 at $750
+- **PSA 10**: 2 sales, newest 2022-07-05 at $75
+- **PSA 9**: 4 sales, newest 2026-10-28 at $750
 - **PSA 8**: 1 sale, newest 2026-10-19 at $180
+- **PSA 7**: 1 sale, newest 2025-03-01 at $24
+- **PSA 6**: 1 sale, newest 2026-02-22 at $13
 
 ## 2014 Pokémon XY Flashfire Charizard Ex #11
 `charizard-ex-flashfire-11` · checked 2026-12-22 · https://alt.xyz/itm/e5218c4c-efd7-4340-bef9-93fdbbd9b1da/sold, https://alt.xyz/itm/03dd0386-aa17-46fa-ab1b-5770422b8875/sold
