@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 455905 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 455981 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -89968,10 +89968,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-06-16 at $150
 
 ## 2014 Pokémon Gaia Volcano Japanese 1st Edition Holo Rhyperior #32
-`rhyperior-japanese-gaia-volcano-1st-edition-holo-32` · checked 2026-12-20 · https://alt.xyz/itm/e7c43ba1-76b1-4883-8dd8-f9a673c977c5/sold
+`rhyperior-japanese-gaia-volcano-1st-edition-holo-32` · checked 2026-12-22 · https://alt.xyz/itm/e7c43ba1-76b1-4883-8dd8-f9a673c977c5/sold, https://alt.xyz/itm/fe88c5be-bc40-43c3-963e-00179c30d0da/sold
 
-- **PSA 10**: 1 sale, newest 2026-09-28 at $139
-- **CGC 10**: 1 sale, newest 2026-11-21 at $98
+- **PSA 10**: 15 sales, newest 2026-09-28 at $139
+- **PSA 9**: 4 sales, newest 2026-07-05 at $40
+- **CGC 10**: 5 sales, newest 2026-11-21 at $98
+- **CGC 9**: 2 sales, newest 2026-08-03 at $11
+- **CGC 8**: 1 sale, newest 2026-07-16 at $6
+- **BGS 9.5**: 2 sales, newest 2026-02-18 at $22
+- **BGS 9**: 2 sales, newest 2026-02-18 at $13
+- **CGC Authentic**: 1 sale, newest 2026-02-05 at $8
+- **CGC Pristine 10**: 2 sales, newest 2026-09-21 at $75
 
 ## 2014 Pokémon Gaia Volcano Japanese 1st Edition Primal Groudon Ex #074
 `primal-groudon-ex-japanese-gaia-volcano-1st-edition-74` · checked 2026-12-21 · https://alt.xyz/itm/77e2d436-13d1-4d42-8420-fbeb62247ca1/sold, https://alt.xyz/itm/24f25f6c-a9af-49d7-89ea-c1641b5e25a0/sold
@@ -92152,9 +92159,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2023-10-22 at $23
 
 ## 2014 Pokémon XY Furious Fists Promos Politoed #18
-`politoed-furious-fists-promo-18` · checked 2026-12-20 · https://alt.xyz/itm/557070ae-a865-4012-95fd-7f1a9a7651cc/sold
+`politoed-furious-fists-promo-18` · checked 2026-12-22 · https://alt.xyz/itm/557070ae-a865-4012-95fd-7f1a9a7651cc/sold, https://alt.xyz/itm/599942dc-2f77-47f1-a4e7-7a10d7c9e5f6/sold
 
-- **PSA 8**: 4 sales, newest 2026-11-11 at $82
+- **PSA 10**: 1 sale, newest 2021-10-16 at $178
+- **PSA 9**: 11 sales, newest 2026-02-25 at $33
+- **PSA 8**: 16 sales, newest 2026-11-11 at $82
+- **PSA 7**: 2 sales, newest 2025-05-21 at $15
+- **PSA 6**: 1 sale, newest 2022-05-05 at $8
+- **PSA 5**: 2 sales, newest 2025-01-15 at $30
+- **CGC 9**: 2 sales, newest 2026-06-07 at $41
+- **CGC 8**: 8 sales, newest 2026-10-27 at $45
+- **CGC 7**: 1 sale, newest 2024-12-15 at $7
+- **BGS 9**: 1 sale, newest 2026-09-02 at $75
+- **CGC 7.5**: 1 sale, newest 2026-03-03 at $16
+- **CGC Authentic**: 2 sales, newest 2026-05-21 at $99
 
 ## 2014 Pokémon XY Furious Fists Promos Torchic #12111
 `torchic-furious-fists-promo-12111` · checked 2026-12-21 · https://alt.xyz/itm/a8c51cec-981b-440a-bb1b-bdd642d01230/sold, https://alt.xyz/itm/c303a0bb-c914-4464-8fde-336a8286736f/sold
