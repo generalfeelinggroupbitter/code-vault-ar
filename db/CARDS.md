@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 443694 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 443747 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -86016,10 +86016,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-10-06 at $85
 
 ## 2013 Pokémon Black and White Legendary Treasures Terrakion #84
-`terrakion-legendary-treasures-84` · checked 2026-12-20 · https://alt.xyz/itm/fda15a50-59db-404a-be82-fe0a724a267b/sold
+`terrakion-legendary-treasures-84` · checked 2026-12-21 · https://alt.xyz/itm/fda15a50-59db-404a-be82-fe0a724a267b/sold, https://alt.xyz/itm/40b9ae2b-24fd-4b01-9c0e-1c6453b719b5/sold
 
-- **PSA 8**: 1 sale, newest 2026-10-20 at $57
+- **PSA 10**: 9 sales, newest 2026-08-09 at $990
+- **PSA 9**: 6 sales, newest 2026-06-12 at $40
+- **PSA 8**: 5 sales, newest 2026-10-20 at $57
 - **PSA 7**: 1 sale, newest 2026-10-25 at $52
+- **CGC 10**: 1 sale, newest 2024-10-06 at $13
+- **CGC 9**: 3 sales, newest 2026-09-14 at $18
+- **CGC 7.5**: 5 sales, newest 2026-12-09 at $6
+- **CGC Authentic**: 1 sale, newest 2026-05-31 at $6
+- **PSA 8.5**: 1 sale, newest 2021-06-28 at $24
 
 ## 2013 Pokémon Black and White Legendary Treasures Virizion #15
 `virizion-legendary-treasures-15` · checked 2026-12-21 · https://alt.xyz/itm/ae60399c-9816-49f0-a565-407a5f0ebafe/sold, https://alt.xyz/itm/d7e8b8af-0a24-479e-9663-c7ea47830a54/sold
@@ -86655,9 +86662,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2026-01-23 at $60
 
 ## 2013 Pokémon Black and White Plasma Freeze Holo Tornadus Ex #98
-`tornadus-ex-plasma-freeze-holo-98` · checked 2026-12-20 · https://alt.xyz/itm/bd644a85-fe66-407c-ad54-fa42762b4470/sold
+`tornadus-ex-plasma-freeze-holo-98` · checked 2026-12-21 · https://alt.xyz/itm/bd644a85-fe66-407c-ad54-fa42762b4470/sold, https://alt.xyz/itm/73893b14-9c76-491c-a0ce-237383a1cde3/sold
 
-- **PSA 8**: 2 sales, newest 2026-11-11 at $60
+- **PSA 10**: 4 sales, newest 2024-07-28 at $84
+- **PSA 9**: 7 sales, newest 2025-05-12 at $26
+- **PSA 8**: 6 sales, newest 2026-11-11 at $60
+- **PSA 7**: 1 sale, newest 2026-03-29 at $11
+- **PSA 6**: 1 sale, newest 2023-03-05 at $14
+- **CGC 9**: 2 sales, newest 2025-11-23 at $31
+- **CGC 8.5**: 1 sale, newest 2026-12-20 at $29
+- **CGC 7.5**: 1 sale, newest 2026-04-05 at $11
+- **CGC Authentic**: 2 sales, newest 2026-09-30 at $7
 
 ## 2013 Pokémon Black and White Plasma Freeze Holo Umbreon #64
 `umbreon-plasma-freeze-holo-64` · checked 2026-12-21 · https://alt.xyz/itm/ae1fdbc7-fd81-4ccd-9dbe-f8610da5b764/sold, https://alt.xyz/itm/c9649845-d03a-4715-be94-65373cecf9aa/sold, https://alt.xyz/itm/d2afb3e8-881a-4b8a-a5d6-9dd4c74e456f/sold
