@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 442392 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 442470 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -88027,9 +88027,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 15 sales, newest 2026-11-13 at $67
 
 ## 2013 Pokémon Hanafuda (2013) Japanese August Diglett/Dugtrio/Voltorb
-`diglett-dugtrio-voltorb-japanese-hanafuda-2013` · checked 2026-12-20 · https://alt.xyz/itm/70ba6e54-8083-4d84-8ef2-0829d49aac2b/sold
+`diglett-dugtrio-voltorb-japanese-hanafuda-2013` · checked 2026-12-21 · https://alt.xyz/itm/70ba6e54-8083-4d84-8ef2-0829d49aac2b/sold, https://alt.xyz/itm/b9f8ff18-f6e7-46c1-852c-627b27a408b9/sold
 
-- **PSA 10**: 9 sales, newest 2026-11-12 at $79
+- **PSA 10**: 16 sales, newest 2026-11-12 at $79
+- **PSA 9**: 7 sales, newest 2026-07-23 at $62
+- **PSA 8**: 3 sales, newest 2026-11-11 at $20
+- **PSA 7**: 3 sales, newest 2026-08-11 at $30
+- **CGC 10**: 6 sales, newest 2026-05-23 at $98
+- **CGC 9.5**: 1 sale, newest 2026-04-12 at $8
+- **CGC Pristine 10**: 8 sales, newest 2026-08-22 at $125
 
 ## 2013 Pokémon Hanafuda (2013) Japanese August Fearow/Snorlax/Spearow
 `fearow-snorlax-spearow-japanese-hanafuda-2013` · checked 2026-12-21 · https://alt.xyz/itm/64dd003a-1faa-4803-bf07-3c1c32018bed/sold, https://alt.xyz/itm/82845f0a-5649-42d9-b593-7b7ccb1bf488/sold
@@ -88176,9 +88182,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 12 sales, newest 2026-10-25 at $530
 
 ## 2013 Pokémon Hanafuda (2013) Japanese October Starmie/Staryu
-`starmie-staryu-japanese-hanafuda-2013` · checked 2026-12-20 · https://alt.xyz/itm/acb23f5d-0368-4a03-b51a-1a1e523610ef/sold
+`starmie-staryu-japanese-hanafuda-2013` · checked 2026-12-21 · https://alt.xyz/itm/acb23f5d-0368-4a03-b51a-1a1e523610ef/sold, https://alt.xyz/itm/4d13fbfe-0191-40af-bd7e-67a682138c7a/sold
 
-- **PSA 10**: 12 sales, newest 2026-12-17 at $70
+- **PSA 10**: 16 sales, newest 2026-12-17 at $70
+- **PSA 9**: 15 sales, newest 2026-12-06 at $21
+- **PSA 8**: 4 sales, newest 2026-01-11 at $28
+- **PSA 7**: 2 sales, newest 2025-06-08 at $20
+- **CGC 10**: 2 sales, newest 2026-05-03 at $25
+- **BGS 9.5**: 1 sale, newest 2024-09-16 at $20
+- **CGC Pristine 10**: 15 sales, newest 2026-08-02 at $53
 
 ## 2013 Pokémon Hanafuda (2013) Japanese September Beedrill/Weedle
 `beedrill-weedle-japanese-hanafuda-2013` · checked 2026-12-20 · https://alt.xyz/itm/52eccc96-d1d9-4ecf-a477-7bb167312f95/sold

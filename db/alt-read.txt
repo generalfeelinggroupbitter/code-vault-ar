@@ -11597,3 +11597,5 @@ m-aerodactyl-ex-japanese-double-mega-break-set-mawile-luxray-break-promo-183 | O
 chansey-lickitung-hanafuda-kanto | ONEREAD-DONE | 2026-12-21 | replaced 11 sales (last 12 months + Alt's span per grade) with 55 from Alt; pop 9 grades
 meowth-tauros-hanafuda | ONEREAD-DONE | 2026-12-21 | replaced 14 sales (last 12 months + Alt's span per grade) with 59 from Alt; pop 9 grades
 lapras-japanese-megalo-cannon-1st-edition-13 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 14 from Alt; pop 7 grades
+starmie-staryu-japanese-hanafuda-2013 | ONEREAD-DONE | 2026-12-21 | replaced 12 sales (last 12 months + Alt's span per grade) with 55 from Alt; pop 8 grades
+diglett-dugtrio-voltorb-japanese-hanafuda-2013 | ONEREAD-DONE | 2026-12-21 | replaced 9 sales (last 12 months + Alt's span per grade) with 44 from Alt; pop 11 grades
