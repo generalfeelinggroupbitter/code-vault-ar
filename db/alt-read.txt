@@ -11789,3 +11789,5 @@ korrina-japanese-rising-fist-1st-edition-102 | ONEREAD-DONE | 2026-12-22 | repla
 m-gengar-ex-japanese-phantom-gate-1st-edition-34 | ONEREAD-DONE | 2026-12-22 | replaced 31 sales (last 12 months + Alt's span per grade) with 103 from Alt; pop 29 grades
 m-gengar-ex-japanese-phantom-gate-34 | ONEREAD-DONE | 2026-12-22 | replaced 4 sales (last 12 months + Alt's span per grade) with 17 from Alt; pop 5 grades
 yveltal-holo-cracked-ice-holo-78 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 9 from Alt; pop 7 grades
+leafeon-korean-promo-65 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 4 from Alt; pop 3 grades
+pokemon-center-lady-japanese-wild-blaze-1st-edition-86 | ONEREAD-DONE | 2026-12-22 | replaced 5 sales (last 12 months + Alt's span per grade) with 35 from Alt; pop 17 grades

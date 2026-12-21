@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 452207 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 452238 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -90023,9 +90023,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-09-27 at $54
 
 ## 2014 Pokémon Korean Bw Promo Eevee 2080 Toothbrush Set Leafeon #65
-`leafeon-korean-promo-65` · checked 2026-12-20 · https://alt.xyz/itm/3296deca-0a36-42f8-bb48-10d1b2ada99a/sold
+`leafeon-korean-promo-65` · checked 2026-12-22 · https://alt.xyz/itm/3296deca-0a36-42f8-bb48-10d1b2ada99a/sold, https://alt.xyz/itm/b3dade2f-b29f-42d5-a142-545ff969d51a/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-04 at $711
+- **PSA 10**: 2 sales, newest 2026-11-04 at $711
 - **PSA 9**: 2 sales, newest 2026-12-16 at $193
 
 ## 2014 Pokémon Phantom Forces Cosmos Holo Legacy Evolution Pin Collection Blissey #81
@@ -90370,11 +90370,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-25 at $110
 
 ## 2014 Pokémon Wild Blaze 1st Edition Japanese Pokémon Center Lady #86
-`pokemon-center-lady-japanese-wild-blaze-1st-edition-86` · checked 2026-12-20 · https://alt.xyz/itm/e0c20918-7bdd-479e-89b6-c760f17831b6/sold
+`pokemon-center-lady-japanese-wild-blaze-1st-edition-86` · checked 2026-12-22 · https://alt.xyz/itm/e0c20918-7bdd-479e-89b6-c760f17831b6/sold, https://alt.xyz/itm/783f36ab-d191-4db9-9e0b-e84c828d037a/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-27 at $630
-- **PSA 9**: 1 sale, newest 2026-11-18 at $257
-- **PSA 7**: 1 sale, newest 2026-09-28 at $66
+- **PSA 10**: 16 sales, newest 2026-11-27 at $630
+- **PSA 9**: 12 sales, newest 2026-11-18 at $257
+- **PSA 8**: 2 sales, newest 2026-03-03 at $156
+- **PSA 7**: 3 sales, newest 2026-09-28 at $66
+- **PSA 5**: 1 sale, newest 2024-02-28 at $51
+- **CGC 8.5**: 1 sale, newest 2025-03-16 at $168
 
 ## 2014 Pokémon Wild Blaze 1st Edition Japanese Pokémon Fan Club #87
 `pokemon-fan-club-japanese-wild-blaze-1st-edition-87` · checked 2026-12-20 · https://alt.xyz/itm/2562e90f-bc0e-4040-99f1-d7fc2cd08cd6/sold
