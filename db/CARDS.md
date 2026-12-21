@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 456776 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 456804 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -92856,11 +92856,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2024-02-20 at $30
 
 ## 2014 Pokémon XY Phantom Forces Reverse Holo Gengar Spirit Link #95
-`gengar-spirit-link-phantom-forces-reverse-holo-95` · checked 2026-12-20 · https://alt.xyz/itm/4d847803-22aa-489e-9243-8a89d7ea700c/sold
+`gengar-spirit-link-phantom-forces-reverse-holo-95` · checked 2026-12-22 · https://alt.xyz/itm/4d847803-22aa-489e-9243-8a89d7ea700c/sold, https://alt.xyz/itm/a5b3501a-c49c-4d56-af35-fbeb26c21b40/sold
 
-- **PSA 7**: 1 sale, newest 2026-10-18 at $76
-- **CGC 9**: 1 sale, newest 2026-10-18 at $56
-- **CGC 8**: 1 sale, newest 2026-12-07 at $66
+- **PSA 9**: 2 sales, newest 2025-02-19 at $142
+- **PSA 8**: 5 sales, newest 2026-05-24 at $69
+- **PSA 7**: 4 sales, newest 2026-12-06 at $23
+- **PSA 6**: 1 sale, newest 2026-07-01 at $36
+- **CGC 9**: 2 sales, newest 2026-10-18 at $56
+- **CGC 8**: 2 sales, newest 2026-12-07 at $66
 
 ## 2014 Pokémon XY Phantom Forces Ultra Rare Gengar Ex #114
 `gengar-ex-phantom-forces-114` · checked 2026-12-21 · https://alt.xyz/itm/3afb167a-c247-4dac-8ce4-a6520ac00100/sold, https://alt.xyz/itm/c9a37db8-6866-4e1e-9d22-a96372bb8dc4/sold
@@ -92953,9 +92956,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 5**: 1 sale, newest 2025-10-16 at $12
 
 ## 2014 Pokémon XY Phantom Gate Japanese 1st Edition Florges Ex #60
-`florges-ex-japanese-phantom-gate-1st-edition-60` · checked 2026-12-20 · https://alt.xyz/itm/7c668932-a578-48ab-9424-d7ecb3e87e48/sold
+`florges-ex-japanese-phantom-gate-1st-edition-60` · checked 2026-12-22 · https://alt.xyz/itm/7c668932-a578-48ab-9424-d7ecb3e87e48/sold, https://alt.xyz/itm/9245d9df-7e04-480f-b5f1-b626c272b4a0/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-01 at $75
+- **PSA 10**: 16 sales, newest 2026-12-01 at $75
+- **PSA 9**: 1 sale, newest 2025-11-21 at $30
 
 ## 2014 Pokémon XY Phantom Gate Japanese 1st Edition Gengar Ex #033
 `gengar-ex-japanese-phantom-gate-1st-edition-33` · checked 2026-12-22 · https://alt.xyz/itm/964ea0e9-56c1-4fe4-998c-55266f5f01b7/sold, https://alt.xyz/itm/606b6afa-1187-4b9b-a644-296635d5c433/sold
