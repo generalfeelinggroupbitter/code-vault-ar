@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 425983 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 426050 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -82132,9 +82132,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 3 sales, newest 2026-12-10 at $65
 
 ## 2012 Pokémon Bw Expansion Pack Dragon Selection 1st Edition Japanese Dragonair #003
-`dragonair-japanese-expansion-pack-dragon-selection-1st-edition-3` · checked 2026-12-20 · https://alt.xyz/itm/32a6fddd-6854-4919-b245-3de3f21b4141/sold
+`dragonair-japanese-expansion-pack-dragon-selection-1st-edition-3` · checked 2026-12-21 · https://alt.xyz/itm/32a6fddd-6854-4919-b245-3de3f21b4141/sold, https://alt.xyz/itm/31fa82e6-32bf-4a26-a521-eb8174da9f9c/sold
 
-- **PSA 10**: 4 sales, newest 2026-10-01 at $180
+- **PSA 10**: 16 sales, newest 2026-12-19 at $167
+- **PSA 9**: 14 sales, newest 2026-06-30 at $33
+- **PSA 7**: 1 sale, newest 2024-05-03 at $9
+- **PSA 6**: 1 sale, newest 2024-12-28 at $16
+- **CGC 10**: 2 sales, newest 2026-04-05 at $20
+- **CGC 9.5**: 2 sales, newest 2026-11-13 at $30
+- **CGC 9**: 5 sales, newest 2026-11-01 at $26
+- **CGC 8**: 1 sale, newest 2026-05-02 at $12
+- **CGC 3**: 1 sale, newest 2025-07-14 at $7
+- **CGC 5.5**: 1 sale, newest 2026-03-22 at $11
+- **CGC 7.5**: 1 sale, newest 2026-09-06 at $14
+- **CGC Pristine 10**: 2 sales, newest 2026-10-31 at $158
 
 ## 2012 Pokémon Bw Expansion Pack Dragon Selection 1st Edition Japanese Dragonite #005
 `dragonite-japanese-expansion-pack-dragon-selection-1st-edition-5` · checked 2026-12-21 · https://alt.xyz/itm/ca9dba0f-e0c4-4be1-869a-4aac91155448/sold, https://alt.xyz/itm/b586e8f2-036d-459b-9b95-7aee415cdfea/sold
@@ -82624,10 +82635,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2025-06-28 at $15
 
 ## 2012 Pokémon Freeze Bolt 1st Edition Japanese Cresselia Ex #27
-`cresselia-ex-japanese-freeze-bolt-1st-edition-27` · checked 2026-12-20 · https://alt.xyz/itm/459de4e5-5bef-473b-862f-31f075488505/sold
+`cresselia-ex-japanese-freeze-bolt-1st-edition-27` · checked 2026-12-21 · https://alt.xyz/itm/459de4e5-5bef-473b-862f-31f075488505/sold, https://alt.xyz/itm/63ff9c6b-8e99-40a0-babd-34f89053e6d9/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-18 at $240
+- **PSA 10**: 16 sales, newest 2026-10-18 at $240
+- **PSA 9**: 3 sales, newest 2026-03-22 at $27
+- **PSA 6**: 1 sale, newest 2026-09-30 at $45
+- **PSA 2**: 1 sale, newest 2023-04-26 at $11
 - **CGC 10**: 1 sale, newest 2026-09-30 at $69
+- **CGC 9**: 3 sales, newest 2026-11-22 at $14
+- **CGC 8.5**: 1 sale, newest 2025-02-16 at $16
+- **CGC 8**: 1 sale, newest 2026-09-23 at $18
+- **CGC Pristine 10**: 1 sale, newest 2026-03-15 at $28
 
 ## 2012 Pokémon Freeze Bolt 1st Edition Japanese Landorus Ex #61
 `landorus-ex-japanese-freeze-bolt-1st-edition-61` · checked 2026-12-21 · https://alt.xyz/itm/dd30b4a2-a86e-4d2d-85f9-963bedda2db0/sold, https://alt.xyz/itm/56f3606c-5882-4273-a14d-bb7c484e7031/sold
