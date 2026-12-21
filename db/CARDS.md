@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 438360 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 438447 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -84619,12 +84619,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 2 sales, newest 2026-11-19 at $162
 
 ## 2013 Pokémon Black & White Promo Legendary Treasures Prerelease Staff Tornadus Ex #BW96
-`tornadus-ex-promo-staff-prerelease-bw96` · checked 2026-12-20 · https://alt.xyz/itm/b47798b9-f3b0-467f-9ed8-a2e7aa1a1619/sold
+`tornadus-ex-promo-staff-prerelease-bw96` · checked 2026-12-21 · https://alt.xyz/itm/b47798b9-f3b0-467f-9ed8-a2e7aa1a1619/sold, https://alt.xyz/itm/88c2de27-f4fd-43eb-b63f-7bb20289a7be/sold
 
-- **PSA 8**: 5 sales, newest 2026-11-16 at $223
-- **PSA 7**: 1 sale, newest 2026-10-05 at $275
-- **CGC 8.5**: 2 sales, newest 2026-12-11 at $210
-- **CGC 8**: 1 sale, newest 2026-10-13 at $190
+- **PSA 9**: 15 sales, newest 2026-01-17 at $157
+- **PSA 8**: 15 sales, newest 2026-11-16 at $223
+- **PSA 7**: 11 sales, newest 2026-10-05 at $275
+- **PSA 6**: 3 sales, newest 2026-09-06 at $71
+- **CGC 9**: 1 sale, newest 2024-04-13 at $46
+- **CGC 8.5**: 4 sales, newest 2026-12-11 at $210
+- **CGC 8**: 3 sales, newest 2026-10-13 at $190
+- **BGS 8.5**: 2 sales, newest 2025-10-16 at $190
+- **CGC 7.5**: 2 sales, newest 2026-07-12 at $70
 
 ## 2013 Pokémon Black & White Promo Legendary Treasures Prerelease Tornadus Ex #BW96
 `tornadus-ex-promo-prerelease-bw96` · checked 2026-12-20 · https://alt.xyz/itm/32e35b4c-f25a-481e-abd1-32ecb5144baa/sold
@@ -87203,11 +87208,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-09 at $99
 
 ## 2013 Pokémon Black and White Shiny Collection Japanese Holo Piplup #006
-`piplup-japanese-shiny-collection-holo-6` · checked 2026-12-20 · https://alt.xyz/itm/d2aac4ed-49da-4cf8-a354-57fcb4310153/sold
+`piplup-japanese-shiny-collection-holo-6` · checked 2026-12-21 · https://alt.xyz/itm/d2aac4ed-49da-4cf8-a354-57fcb4310153/sold, https://alt.xyz/itm/d8693343-dfcb-49a5-af77-2c4b86b0a074/sold
 
 - **PSA 10**: 13 sales, newest 2026-12-08 at $256
-- **PSA 9**: 5 sales, newest 2026-12-14 at $70
-- **CGC 10**: 1 sale, newest 2026-12-14 at $95
+- **PSA 9**: 16 sales, newest 2026-12-14 at $70
+- **PSA 8**: 9 sales, newest 2026-10-04 at $36
+- **PSA 7**: 1 sale, newest 2026-04-13 at $27
+- **PSA 6**: 2 sales, newest 2026-06-09 at $45
+- **CGC 10**: 6 sales, newest 2026-12-14 at $95
+- **CGC 9**: 2 sales, newest 2025-09-07 at $50
+- **CGC 8.5**: 4 sales, newest 2026-03-29 at $11
+- **BGS 7**: 1 sale, newest 2026-11-29 at $7
+- **CGC 5**: 1 sale, newest 2026-09-06 at $22
+- **CGC Pristine 10**: 4 sales, newest 2026-01-18 at $108
 
 ## 2013 Pokémon Black and White Shiny Collection Japanese Kirlia #009
 `kirlia-japanese-shiny-collection-9` · checked 2026-12-20 · https://alt.xyz/itm/19a22908-9320-411b-a550-a59c65ece71a/sold
