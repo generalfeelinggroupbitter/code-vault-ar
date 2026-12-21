@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 425781 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 425829 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -78909,10 +78909,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2025-01-31 at $300
 
 ## 2012 Dragon Vault English Crosshatch Holo (Cross. Holo) Regional Championships - Staff Bagon #6
-`bagon-dragon-vault-staff-holo-6` · checked 2026-12-20 · https://alt.xyz/itm/7a92100c-8e44-47af-86dc-6f4e728236e9/sold
+`bagon-dragon-vault-staff-holo-6` · checked 2026-12-21 · https://alt.xyz/itm/7a92100c-8e44-47af-86dc-6f4e728236e9/sold, https://alt.xyz/itm/eaa0a586-fa78-4f60-a5f6-55c9978fd3ca/sold
 
-- **CGC 8.5**: 1 sale, newest 2026-11-13 at $260
-- **CGC 7.5**: 1 sale, newest 2026-11-29 at $238
+- **PSA 10**: 2 sales, newest 2026-07-05 at $1,304
+- **PSA 9**: 7 sales, newest 2025-01-14 at $71
+- **PSA 8**: 3 sales, newest 2025-10-03 at $71
+- **PSA 7**: 7 sales, newest 2026-12-18 at $370
 
 ## 2012 Dragons Exalted English Giratina Ex #124
 `giratina-ex-dragons-exalted-124` · checked 2026-12-21 · https://alt.xyz/itm/31213b3a-2ad2-4639-9531-a6ea26713b0d/sold, https://alt.xyz/itm/a44aae0e-0467-439b-a36b-4d099fc346f5/sold
@@ -82980,10 +82982,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 1 sale, newest 2026-12-18 at $17
 
 ## 2012 Pokémon Japanese Black & White Spiral Force 1st Edition Sceptile #5
-`sceptile-japanese-spiral-force-1st-edition-5` · checked 2026-12-20 · https://alt.xyz/itm/296814c5-a2ca-4703-aa30-ddaf4e2b753b/sold
+`sceptile-japanese-spiral-force-1st-edition-5` · checked 2026-12-21 · https://alt.xyz/itm/296814c5-a2ca-4703-aa30-ddaf4e2b753b/sold, https://alt.xyz/itm/d08074ea-75ea-49ed-8dcd-1847e9513a30/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-26 at $259
-- **PSA 9**: 2 sales, newest 2026-12-07 at $50
+- **PSA 10**: 13 sales, newest 2026-10-26 at $259
+- **PSA 9**: 16 sales, newest 2026-12-07 at $50
+- **PSA 8**: 3 sales, newest 2026-09-20 at $17
+- **PSA 7**: 2 sales, newest 2026-07-05 at $6
 
 ## 2012 Pokémon Japanese Black & White Spiral Force 1st Edition Seismitoad #15
 `seismitoad-japanese-spiral-force-1st-edition-15` · checked 2026-12-20 · https://alt.xyz/itm/851c997f-503e-449a-a9b5-65b03f920d15/sold
