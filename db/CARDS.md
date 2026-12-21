@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 452706 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 452797 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -89549,9 +89549,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-10-11 at $66
 
 ## 2014 Gaia Volcano - Xy5 (Yellow) Japanese 1st Edition Camerupt Ex #72
-`camerupt-ex-japanese-gaia-volcano-xy5-yellow-1st-edition-72` · checked 2026-12-20 · https://alt.xyz/itm/b24e1571-dedd-4f49-bf30-3f6c3866a476/sold
+`camerupt-ex-japanese-gaia-volcano-xy5-yellow-1st-edition-72` · checked 2026-12-22 · https://alt.xyz/itm/b24e1571-dedd-4f49-bf30-3f6c3866a476/sold, https://alt.xyz/itm/f81d2187-65f0-4f54-a00f-32d2a9fefed8/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-16 at $491
+- **PSA 10**: 16 sales, newest 2026-10-16 at $491
+- **PSA 9**: 15 sales, newest 2026-04-18 at $106
+- **PSA 8**: 1 sale, newest 2023-07-16 at $20
+- **CGC 10**: 2 sales, newest 2026-09-05 at $100
+- **CGC 9.5**: 2 sales, newest 2025-12-03 at $39
+- **CGC 9**: 3 sales, newest 2026-09-27 at $22
 
 ## 2014 Gaia Volcano - Xy5 (Yellow) Japanese 1st Edition Super Rare Groudon #73
 `groudon-japanese-gaia-volcano-xy5-yellow-1st-edition-73` · checked 2026-12-21 · https://alt.xyz/itm/59dc6e66-62c2-4e57-b727-e2d9769c71fa/sold, https://alt.xyz/itm/e3b477d3-cced-44a2-a6c6-df0294543656/sold
@@ -92861,10 +92866,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 2 sales, newest 2021-09-02 at $25
 
 ## 2014 Pokémon XY Promo Victini #XY189
-`victini-promo-xy189` · checked 2026-12-20 · https://alt.xyz/itm/f8c1ff97-bbd3-43ee-bc8e-c048582a4876/sold
+`victini-promo-xy189` · checked 2026-12-22 · https://alt.xyz/itm/f8c1ff97-bbd3-43ee-bc8e-c048582a4876/sold, https://alt.xyz/itm/ebeabe23-a183-44dd-9a58-c5227ebe574b/sold
 
-- **PSA 9**: 1 sale, newest 2026-09-22 at $500
-- **PSA 8**: 2 sales, newest 2026-11-04 at $250
+- **PSA 10**: 1 sale, newest 2026-07-14 at $5,000
+- **PSA 9**: 12 sales, newest 2026-09-22 at $500
+- **PSA 8**: 14 sales, newest 2026-11-04 at $250
+- **PSA 7**: 3 sales, newest 2025-09-15 at $28
+- **PSA 6**: 1 sale, newest 2024-01-07 at $4
+- **PSA 5**: 3 sales, newest 2026-06-30 at $8
+- **CGC 8**: 1 sale, newest 2026-08-09 at $8
+- **CGC 4**: 1 sale, newest 2026-08-16 at $7
+- **CGC 6**: 4 sales, newest 2026-12-13 at $6
+- **CGC 7.5**: 4 sales, newest 2026-11-01 at $12
+- **CGC Authentic**: 13 sales, newest 2026-09-10 at $9
 
 ## 2014 Pokémon XY Promos Japanese Phantom Gate Holo Ditto #77
 `ditto-japanese-promo-holo-77` · checked 2026-12-21 · https://alt.xyz/itm/890eafcb-8baf-45b9-a3f4-4499ba9b8e92/sold, https://alt.xyz/itm/67899236-e445-41fe-a217-c42710faeb61/sold
