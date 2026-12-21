@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 456161 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 456190 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -90366,9 +90366,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 10 sales, newest 2026-12-01 at $700
 
 ## 2014 Pokémon Phantom Gate Japanese 1st Edition M Manectric Ex #24
-`m-manectric-ex-japanese-phantom-gate-1st-edition-24` · checked 2026-12-20 · https://alt.xyz/itm/c0edaa70-5881-4163-a80e-05e53df92f03/sold
+`m-manectric-ex-japanese-phantom-gate-1st-edition-24` · checked 2026-12-22 · https://alt.xyz/itm/c0edaa70-5881-4163-a80e-05e53df92f03/sold, https://alt.xyz/itm/49c391e7-3e95-4eeb-a1be-e0f92a7186b3/sold
 
-- **PSA 10**: 10 sales, newest 2026-11-22 at $53
+- **PSA 10**: 16 sales, newest 2026-11-22 at $53
+- **PSA 9**: 6 sales, newest 2026-09-30 at $42
+- **PSA 8**: 2 sales, newest 2025-02-14 at $15
+- **PSA 7**: 1 sale, newest 2023-11-21 at $16
+- **CGC 10**: 5 sales, newest 2026-08-29 at $52
+- **CGC 8.5**: 2 sales, newest 2026-04-15 at $8
+- **BGS 9.5**: 1 sale, newest 2026-08-02 at $49
+- **CGC Pristine 10**: 1 sale, newest 2025-08-03 at $75
 
 ## 2014 Pokémon Rising Fist 1st Edition Japanese Clefable #66
 `clefable-japanese-rising-fist-1st-edition-66` · checked 2026-12-20 · https://alt.xyz/itm/a1f778bc-1baf-4594-816e-a089d45c03df/sold
@@ -90628,9 +90635,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-11-29 at $396
 
 ## 2014 Pokémon Tidal Storm 1st Edition Japanese Horsea #9
-`horsea-japanese-tidal-storm-1st-edition-9` · checked 2026-12-20 · https://alt.xyz/itm/3c837e11-4da7-4712-85cf-bd2601857da6/sold
+`horsea-japanese-tidal-storm-1st-edition-9` · checked 2026-12-22 · https://alt.xyz/itm/3c837e11-4da7-4712-85cf-bd2601857da6/sold, https://alt.xyz/itm/2fdf1510-ead1-4432-9636-9078cdda6916/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-19 at $120
+- **PSA 10**: 5 sales, newest 2026-10-19 at $120
+- **PSA 9**: 1 sale, newest 2026-08-11 at $14
+- **CGC 9**: 1 sale, newest 2026-08-16 at $8
+- **CGC 8.5**: 1 sale, newest 2026-08-16 at $8
 
 ## 2014 Pokémon Tidal Storm 1st Edition Japanese Kingdra #52
 `kingdra-japanese-tidal-storm-1st-edition-52` · checked 2026-12-20 · https://alt.xyz/itm/4405a5a3-6ef6-4559-98d1-52d2f104c64d/sold

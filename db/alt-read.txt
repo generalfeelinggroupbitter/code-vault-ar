@@ -11943,3 +11943,5 @@ dragonite-ex-furious-fists-box-74 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales
 treecko-star-promo-xy36 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 15 from Alt; pop 16 grades
 snorlax-star-promo-xy179 | ONEREAD-DONE | 2026-12-22 | replaced 7 sales (last 12 months + Alt's span per grade) with 76 from Alt; pop 24 grades
 garchomp-ex-star-promo-holo-xy09 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 31 from Alt; pop 27 grades
+m-manectric-ex-japanese-phantom-gate-1st-edition-24 | ONEREAD-DONE | 2026-12-22 | replaced 10 sales (last 12 months + Alt's span per grade) with 34 from Alt; pop 18 grades
+horsea-japanese-tidal-storm-1st-edition-9 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 8 from Alt; pop 4 grades
