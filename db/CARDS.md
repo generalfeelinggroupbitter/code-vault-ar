@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 450216 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 450244 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -86429,10 +86429,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 3 sales, newest 2026-11-08 at $1,110
 
 ## 2013 Pokémon Black and White Plasma Blast Virizion Ex #9
-`virizion-ex-plasma-blast-9` · checked 2026-12-20 · https://alt.xyz/itm/17ac73bd-20b3-4279-95d5-fde80d36c5bc/sold
+`virizion-ex-plasma-blast-9` · checked 2026-12-21 · https://alt.xyz/itm/17ac73bd-20b3-4279-95d5-fde80d36c5bc/sold, https://alt.xyz/itm/950db742-0e42-469c-b007-fed8399e3f21/sold
 
-- **PSA 9**: 1 sale, newest 2026-09-28 at $75
-- **PSA 8**: 1 sale, newest 2026-10-16 at $70
+- **PSA 10**: 3 sales, newest 2026-09-04 at $2,999
+- **PSA 9**: 11 sales, newest 2026-09-28 at $75
+- **PSA 8**: 7 sales, newest 2026-10-16 at $70
+- **PSA 7**: 3 sales, newest 2026-10-25 at $46
+- **PSA 6**: 2 sales, newest 2026-12-18 at $40
+- **PSA 3**: 1 sale, newest 2026-05-28 at $15
+- **CGC 9**: 1 sale, newest 2026-08-16 at $19
+- **CGC 8.5**: 1 sale, newest 2025-11-26 at $18
+- **CGC 8**: 1 sale, newest 2026-02-01 at $14
 
 ## 2013 Pokémon Black and White Plasma Freeze City Championships Holo Glaceon #23
 `glaceon-plasma-freeze-holo-23` · checked 2026-12-21 · https://alt.xyz/itm/a83e95c9-c344-4acd-adf8-f8c708316a5a/sold, https://alt.xyz/itm/b99e4f8a-733b-4a54-9d8e-dce4f875913a/sold, https://alt.xyz/itm/7ac250fb-1d84-4c70-942f-31bf6c472165/sold, https://alt.xyz/itm/2458b841-287e-4d3a-bb04-4ea134be29f8/sold
