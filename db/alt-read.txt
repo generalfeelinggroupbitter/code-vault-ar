@@ -11957,3 +11957,5 @@ kingdra-japanese-tidal-storm-1st-edition-52 | ONEREAD-DONE | 2026-12-22 | replac
 bidoof-japanese-tidal-storm-1st-edition-57 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 9 from Alt; pop 4 grades
 trevenant-ex-japanese-gaia-volcano-1st-edition-11 | ONEREAD-DONE | 2026-12-22 | replaced 4 sales (last 12 months + Alt's span per grade) with 24 from Alt; pop 13 grades
 keldeo-promo-xy191 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 50 from Alt; pop 23 grades
+clefairy-japanese-rising-fist-1st-edition-65 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 11 from Alt; pop 9 grades
+gulpin-japanese-phantom-gate-1st-edition-36 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 7 from Alt; pop 3 grades

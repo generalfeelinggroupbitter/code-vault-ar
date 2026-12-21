@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 456458 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 456471 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -90293,9 +90293,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-04-02 at $100
 
 ## 2014 Pokémon Phantom Gate 1st Edition Japanese Gulpin #36
-`gulpin-japanese-phantom-gate-1st-edition-36` · checked 2026-12-20 · https://alt.xyz/itm/b0a44cc5-c3eb-416a-aee4-34ab1e05ede8/sold
+`gulpin-japanese-phantom-gate-1st-edition-36` · checked 2026-12-22 · https://alt.xyz/itm/b0a44cc5-c3eb-416a-aee4-34ab1e05ede8/sold, https://alt.xyz/itm/9309e69b-2f94-4776-ae8c-342fbedbe26e/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-01 at $98
+- **PSA 10**: 4 sales, newest 2026-11-01 at $98
+- **CGC Pristine 10**: 3 sales, newest 2026-09-30 at $31
 
 ## 2014 Pokémon Phantom Gate 1st Edition Japanese Hydreigon #65
 `hydreigon-japanese-phantom-gate-1st-edition-65` · checked 2026-12-22 · https://alt.xyz/itm/c643fde6-4dc7-4ce9-aaee-2c53712901e2/sold, https://alt.xyz/itm/f0e39d90-0297-4a8e-88f1-d6aa9aaa36b4/sold
@@ -90393,9 +90394,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-05 at $81
 
 ## 2014 Pokémon Rising Fist 1st Edition Japanese Clefairy #65
-`clefairy-japanese-rising-fist-1st-edition-65` · checked 2026-12-20 · https://alt.xyz/itm/f96e2a41-62c1-4c10-a9ed-5773130e5947/sold
+`clefairy-japanese-rising-fist-1st-edition-65` · checked 2026-12-22 · https://alt.xyz/itm/f96e2a41-62c1-4c10-a9ed-5773130e5947/sold, https://alt.xyz/itm/ac1c8659-d274-4c9a-8a56-80ff738233c2/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-11 at $69
+- **PSA 10**: 6 sales, newest 2026-10-11 at $69
+- **PSA 9**: 2 sales, newest 2026-10-04 at $18
+- **CGC 10**: 1 sale, newest 2026-10-04 at $22
+- **CGC 9**: 1 sale, newest 2026-09-18 at $15
+- **CGC Pristine 10**: 1 sale, newest 2025-02-26 at $25
 
 ## 2014 Pokémon Rising Fist 1st Edition Japanese Glaceon #19
 `glaceon-japanese-rising-fist-1st-edition-19` · checked 2026-12-22 · https://alt.xyz/itm/bf498a32-bc72-4b19-bd9e-09c7b9ac5104/sold, https://alt.xyz/itm/1885787c-104e-4204-9f8c-5ceaff59cd56/sold
