@@ -2251,3 +2251,12 @@ victini-ex-plasma-storm-18 | PSA 9 | $11 | 2022-06-06 | Alt-reported eBay (aucti
 victini-ex-plasma-storm-18 | PSA 9 | $17 | 2021-11-22 | Alt-reported eBay (auction) | grade median $74 | OPEN
 dialga-ex-sr-japanese-megalo-cannon-1st-edition-80 | CGC 10 | $153 | 2024-06-03 | Alt-reported eBay (auction) | grade median $700 | OPEN
 keldeo-ex-promo-bw61 | PSA 8 | $1 | 2023-10-11 | Alt-reported eBay (auction) | grade median $12 | OPEN
+eevee-sylveon-collection-star-promo-holo-bw94 | PSA 9 | $120 | 2024-12-17 | Alt-reported eBay (best offer) | grade median $925 | OPEN
+eevee-sylveon-collection-star-promo-holo-bw94 | CGC 8.5 | $12 | 2024-12-09 | Alt-reported eBay (auction) | grade median $115 | OPEN
+eevee-sylveon-collection-star-promo-holo-bw94 | PSA 9 | $115 | 2024-11-29 | Alt-reported eBay (best offer) | grade median $925 | OPEN
+eevee-sylveon-collection-star-promo-holo-bw94 | PSA 5 | $11 | 2024-08-25 | Alt-reported eBay (auction) | grade median $56 | OPEN
+eevee-sylveon-collection-star-promo-holo-bw94 | PSA 6 | $6 | 2024-08-25 | Alt-reported eBay (auction) | grade median $84 | OPEN
+eevee-sylveon-collection-star-promo-holo-bw94 | PSA 9 | $44 | 2024-06-22 | Alt-reported eBay (auction) | grade median $925 | OPEN
+eevee-sylveon-collection-star-promo-holo-bw94 | PSA 9 | $80 | 2024-06-18 | Alt-reported eBay (best offer) | grade median $925 | OPEN
+eevee-sylveon-collection-star-promo-holo-bw94 | PSA 9 | $150 | 2024-05-11 | Alt-reported eBay (best offer) | grade median $925 | OPEN
+eevee-sylveon-collection-star-promo-holo-bw94 | PSA 9 | $115 | 2024-05-11 | Alt-reported eBay (best offer) | grade median $925 | OPEN

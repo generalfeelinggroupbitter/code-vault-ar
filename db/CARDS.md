@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 433011 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 433155 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -84671,16 +84671,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-10-10 at $110
 
 ## 2013 Pokémon Black and White Ex Battle Boost Japanese 1st Edition Zekrom #095
-`zekrom-japanese-ex-battle-boost-1st-edition-95` · checked 2026-12-20 · https://alt.xyz/itm/8202884b-c7fc-4eb8-ab91-3a0063c9d33b/sold
+`zekrom-japanese-ex-battle-boost-1st-edition-95` · checked 2026-12-21 · https://alt.xyz/itm/8202884b-c7fc-4eb8-ab91-3a0063c9d33b/sold, https://alt.xyz/itm/3a16d02c-4df6-4e4d-8483-70452668552d/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-13 at $2,394
-- **PSA 9**: 1 sale, newest 2026-10-20 at $806
-- **PSA 8**: 1 sale, newest 2026-11-26 at $352
-- **PSA 7**: 1 sale, newest 2026-11-18 at $500
-- **PSA 6**: 2 sales, newest 2026-12-06 at $216
-- **PSA 5**: 1 sale, newest 2026-11-19 at $199
-- **PSA 1**: 2 sales, newest 2026-12-03 at $132
-- **CGC 8**: 1 sale, newest 2026-09-30 at $400
+- **PSA 10**: 16 sales, newest 2026-12-13 at $2,656
+- **PSA 9**: 16 sales, newest 2026-10-20 at $806
+- **PSA 8**: 10 sales, newest 2026-11-26 at $352
+- **PSA 7**: 7 sales, newest 2026-11-18 at $500
+- **PSA 6**: 5 sales, newest 2026-12-06 at $216
+- **PSA 5**: 5 sales, newest 2026-11-19 at $199
+- **PSA 4**: 2 sales, newest 2026-01-29 at $131
+- **PSA 3**: 3 sales, newest 2026-08-08 at $130
+- **PSA 2**: 1 sale, newest 2026-08-08 at $120
+- **PSA 1**: 5 sales, newest 2026-12-03 at $132
+- **CGC 9**: 2 sales, newest 2025-05-03 at $350
+- **CGC 8**: 3 sales, newest 2026-09-30 at $400
+- **BGS 8**: 2 sales, newest 2026-08-16 at $183
+- **CGC 4.5**: 1 sale, newest 2026-05-10 at $79
+- **CGC 5**: 2 sales, newest 2026-06-06 at $93
 
 ## 2013 Pokémon Black and White Ex Battle Boost Japanese Holo Charizard #11
 `charizard-japanese-ex-battle-boost-holo-11` · checked 2026-12-20 · https://alt.xyz/itm/5524f8e9-d675-48a5-a3ad-a82181814c31/sold
@@ -86694,23 +86701,36 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 4 sales, newest 2026-11-28 at $80
 
 ## 2013 Pokémon Black and White Sylveon Collection Black Star Promo Holo Eevee #BW94
-`eevee-sylveon-collection-star-promo-holo-bw94` · checked 2026-12-20 · https://alt.xyz/itm/1c90e6d1-c429-493c-bd4f-88c805d9d77c/sold
+`eevee-sylveon-collection-star-promo-holo-bw94` · checked 2026-12-21 · https://alt.xyz/itm/1c90e6d1-c429-493c-bd4f-88c805d9d77c/sold, https://alt.xyz/itm/4ddc156d-a2a6-41b3-8bea-c33b306efa0e/sold
 
-- **PSA 9**: 5 sales, newest 2026-12-06 at $1,680
-- **PSA 8**: 10 sales, newest 2026-12-14 at $325
-- **PSA 7**: 15 sales, newest 2026-12-14 at $164
-- **PSA 6**: 5 sales, newest 2026-11-14 at $123
-- **PSA 5**: 1 sale, newest 2026-11-24 at $98
-- **PSA 4**: 2 sales, newest 2026-11-26 at $54
+- **PSA 10**: 1 sale, newest 2024-07-21 at $3,000
+- **PSA 9**: 15 sales, newest 2026-12-06 at $1,680
+- **PSA 8**: 16 sales, newest 2026-12-14 at $325
+- **PSA 7**: 12 sales, newest 2026-12-14 at $199
+- **PSA 6**: 16 sales, newest 2026-11-14 at $123
+- **PSA 5**: 10 sales, newest 2026-11-24 at $98
+- **PSA 4**: 4 sales, newest 2026-11-26 at $54
+- **PSA 3**: 2 sales, newest 2026-08-28 at $45
 - **PSA 1**: 1 sale, newest 2026-11-13 at $180
-- **CGC 9**: 1 sale, newest 2026-10-04 at $993
-- **CGC 8.5**: 3 sales, newest 2026-11-08 at $162
-- **CGC 7**: 4 sales, newest 2026-12-13 at $74
-- **BGS 8.5**: 2 sales, newest 2026-12-17 at $437
-- **BGS 8**: 1 sale, newest 2026-10-25 at $450
+- **CGC 9**: 5 sales, newest 2026-10-04 at $993
+- **CGC 8.5**: 11 sales, newest 2026-11-08 at $162
+- **CGC 8**: 6 sales, newest 2026-08-02 at $120
+- **CGC 7**: 7 sales, newest 2026-12-13 at $74
+- **BGS 9**: 2 sales, newest 2026-09-17 at $750
+- **BGS 8.5**: 6 sales, newest 2026-12-17 at $437
+- **BGS 8**: 2 sales, newest 2026-10-25 at $450
+- **BGS 7.5**: 1 sale, newest 2025-09-07 at $37
+- **CGC 4.5**: 1 sale, newest 2026-10-15 at $40
+- **CGC 5**: 1 sale, newest 2026-12-13 at $41
+- **CGC 5.5**: 1 sale, newest 2026-09-13 at $46
 - **CGC 6**: 2 sales, newest 2026-11-25 at $90
-- **CGC 6.5**: 1 sale, newest 2026-09-27 at $82
-- **CGC 7.5**: 3 sales, newest 2026-12-14 at $120
+- **CGC 6.5**: 3 sales, newest 2026-09-27 at $82
+- **CGC 7.5**: 5 sales, newest 2026-12-14 at $120
+- **CGC Authentic**: 1 sale, newest 2026-11-01 at $76
+- **PSA Authentic**: 1 sale, newest 2026-05-03 at $340
+- **TAG**: 1 sale, newest 2026-04-23 at $104
+- **TAG 4**: 3 sales, newest 2026-09-17 at $40
+- **TAG 5**: 1 sale, newest 2026-04-23 at $48
 
 ## 2013 Pokémon Black and White Sylveon Collection Black Star Promo Holo Espeon #BW92
 `espeon-sylveon-collection-star-promo-holo-bw92` · checked 2026-12-21 · https://alt.xyz/itm/d367ef7e-e445-4c6d-9b99-193db7683594/sold, https://alt.xyz/itm/471f6cd3-fcbf-4445-9aaa-f1add20cc36e/sold

@@ -11340,3 +11340,5 @@ moltres-ex-plasma-storm-14 | ONEREAD-DONE | 2026-12-21 | replaced 13 sales (last
 kagemaru-himeno-japanese-1st-edition-22 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 3 from Alt; pop 2 grades
 keldeo-ex-promo-bw61 | ONEREAD-DONE | 2026-12-21 | replaced 5 sales (last 12 months + Alt's span per grade) with 45 from Alt; pop 20 grades
 charmander-legendary-treasures-promo-17 | ONEREAD-DONE | 2026-12-21 | replaced 4 sales (last 12 months + Alt's span per grade) with 100 from Alt; pop 28 grades
+zekrom-japanese-ex-battle-boost-1st-edition-95 | ONEREAD-DONE | 2026-12-21 | replaced 17 sales (last 12 months + Alt's span per grade) with 80 from Alt; pop 24 grades
+eevee-sylveon-collection-star-promo-holo-bw94 | ONEREAD-DONE | 2026-12-21 | replaced 56 sales (last 12 months + Alt's span per grade) with 137 from Alt; pop 36 grades
