@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 444709 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 444765 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -90508,13 +90508,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-10-09 at $1,875
 
 ## 2014 Pokémon XY Black Star Promo Hoenn Collection Mudkip #XY38
-`mudkip-star-promo-xy38` · checked 2026-12-20 · https://alt.xyz/itm/b323f2ea-0421-48f7-997e-ca9cf0c28a3e/sold
+`mudkip-star-promo-xy38` · checked 2026-12-21 · https://alt.xyz/itm/b323f2ea-0421-48f7-997e-ca9cf0c28a3e/sold, https://alt.xyz/itm/c3ffb3b6-3f36-4d6e-8c33-f2082d58d127/sold
 
 - **PSA 10**: 1 sale, newest 2026-11-15 at $43,200
-- **PSA 6**: 1 sale, newest 2026-12-14 at $148
+- **PSA 9**: 2 sales, newest 2026-09-07 at $1,225
+- **PSA 8**: 1 sale, newest 2023-03-15 at $11
+- **PSA 7**: 1 sale, newest 2024-06-29 at $10
+- **PSA 6**: 2 sales, newest 2026-12-14 at $148
+- **PSA 5**: 2 sales, newest 2021-10-12 at $15
 - **PSA 3**: 1 sale, newest 2026-11-29 at $56
 - **PSA 1**: 1 sale, newest 2026-11-19 at $57
-- **CGC 8**: 1 sale, newest 2026-11-07 at $495
+- **CGC 8**: 3 sales, newest 2026-11-07 at $495
+- **CGC Authentic**: 5 sales, newest 2026-10-14 at $100
 
 ## 2014 Pokémon XY Black Star Promo Hoenn Collection Treecko #XY36
 `treecko-star-promo-xy36` · checked 2026-12-20 · https://alt.xyz/itm/c74b2ae7-0d92-44b0-b30c-c46ddb1e5357/sold
@@ -90596,10 +90601,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 1 sale, newest 2026-10-04 at $350
 
 ## 2014 Pokémon XY Black Star Promo Primal Kyogre Collection Holo Kyogre #XY51
-`kyogre-star-primal-collection-promo-holo-xy51` · checked 2026-12-20 · https://alt.xyz/itm/cb94a59d-803f-4a56-a9df-5d5c58ef6b68/sold
+`kyogre-star-primal-collection-promo-holo-xy51` · checked 2026-12-21 · https://alt.xyz/itm/cb94a59d-803f-4a56-a9df-5d5c58ef6b68/sold, https://alt.xyz/itm/1f8bf8bb-9f45-47c0-82f2-0877ebc8f1fb/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-22 at $36,238
-- **PSA 9**: 2 sales, newest 2026-10-31 at $2,000
+- **PSA 10**: 9 sales, newest 2026-10-22 at $36,238
+- **PSA 9**: 15 sales, newest 2026-10-31 at $2,000
+- **PSA 8**: 11 sales, newest 2026-09-06 at $400
+- **PSA 7**: 1 sale, newest 2025-02-23 at $12
+- **PSA 6**: 1 sale, newest 2025-10-29 at $13
+- **PSA 5**: 1 sale, newest 2024-08-11 at $15
+- **CGC 8.5**: 2 sales, newest 2026-05-18 at $80
+- **CGC 8**: 1 sale, newest 2024-10-19 at $21
+- **CGC Authentic**: 1 sale, newest 2026-10-09 at $140
+- **PSA 7.5**: 1 sale, newest 2026-03-19 at $19
+- **PSA 8.5**: 2 sales, newest 2021-07-11 at $90
 
 ## 2014 Pokémon XY Black Star Promo Snorlax Gx Box Snorlax #XY179
 `snorlax-star-promo-xy179` · checked 2026-12-20 · https://alt.xyz/itm/833291d8-dd85-4c5f-9901-a75ec7d6b9c1/sold
