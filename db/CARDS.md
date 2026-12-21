@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 453693 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 453748 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -91843,9 +91843,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 6 sales, newest 2026-12-17 at $887
 
 ## 2014 Pokémon XY Furious Fists Reverse Holo Clefairy #69
-`clefairy-furious-fists-reverse-holo-69` · checked 2026-12-20 · https://alt.xyz/itm/adf871b4-e96a-4b56-ac89-3584d6603e70/sold
+`clefairy-furious-fists-reverse-holo-69` · checked 2026-12-22 · https://alt.xyz/itm/adf871b4-e96a-4b56-ac89-3584d6603e70/sold, https://alt.xyz/itm/9e65e0ab-5cf6-4f67-a855-50897e97fb2b/sold
 
 - **PSA 9**: 2 sales, newest 2026-12-04 at $350
+- **CGC Authentic**: 2 sales, newest 2026-08-21 at $5
 
 ## 2014 Pokémon XY Furious Fists Reverse Holo Leafeon #7
 `leafeon-furious-fists-reverse-holo-7` · checked 2026-12-20 · https://alt.xyz/itm/789a46e5-b4c4-4575-903a-433767454c25/sold
@@ -93043,10 +93044,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 6 sales, newest 2026-12-13 at $125
 
 ## 2014 Pokémon XY Rising Fist Japanese 1st Edition Holo Sylveon #67
-`sylveon-japanese-rising-fist-1st-edition-holo-67` · checked 2026-12-20 · https://alt.xyz/itm/9d631bb3-33e7-43f8-861d-06bf7d8c9a36/sold
+`sylveon-japanese-rising-fist-1st-edition-holo-67` · checked 2026-12-22 · https://alt.xyz/itm/9d631bb3-33e7-43f8-861d-06bf7d8c9a36/sold, https://alt.xyz/itm/59ce2009-6683-456e-a652-bd27f504b20e/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-13 at $350
-- **PSA 9**: 2 sales, newest 2026-10-29 at $140
+- **PSA 10**: 16 sales, newest 2026-12-13 at $350
+- **PSA 9**: 16 sales, newest 2026-10-29 at $140
+- **PSA 8**: 6 sales, newest 2026-09-13 at $23
+- **CGC 10**: 6 sales, newest 2026-05-10 at $26
+- **CGC 9.5**: 1 sale, newest 2025-03-30 at $24
+- **CGC 9**: 5 sales, newest 2026-10-25 at $19
+- **CGC 8.5**: 2 sales, newest 2026-09-06 at $14
+- **CGC 8**: 1 sale, newest 2024-12-01 at $14
+- **CGC 7**: 1 sale, newest 2026-01-25 at $12
+- **CGC Authentic**: 2 sales, newest 2026-10-18 at $12
+- **CGC Pristine 10**: 3 sales, newest 2026-09-20 at $98
+- **PSA 8.5**: 1 sale, newest 2025-02-09 at $19
 
 ## 2014 Pokémon XY Rising Fist Japanese 1st Edition M Heracross Ex #5
 `m-heracross-ex-japanese-rising-fist-1st-edition-5` · checked 2026-12-20 · https://alt.xyz/itm/7c224696-35da-4132-88cc-a49409d4696a/sold
