@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 439283 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 439402 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -87294,10 +87294,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-10-14 at $55
 
 ## 2013 Pokémon Black and White Shiny Collection Japanese Minccino #018
-`minccino-japanese-shiny-collection-18` · checked 2026-12-20 · https://alt.xyz/itm/ede44ed4-4cee-46f7-990f-f5cdeb9ce42b/sold
+`minccino-japanese-shiny-collection-18` · checked 2026-12-21 · https://alt.xyz/itm/ede44ed4-4cee-46f7-990f-f5cdeb9ce42b/sold, https://alt.xyz/itm/f79f1eba-4605-4c60-bc35-8df3b0a0cb14/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-30 at $270
-- **CGC 10**: 1 sale, newest 2026-12-18 at $68
+- **PSA 10**: 16 sales, newest 2026-11-30 at $270
+- **PSA 9**: 15 sales, newest 2026-09-09 at $25
+- **PSA 8**: 11 sales, newest 2026-12-18 at $47
+- **PSA 7**: 3 sales, newest 2026-11-22 at $20
+- **PSA 6**: 1 sale, newest 2022-06-02 at $25
+- **CGC 10**: 12 sales, newest 2026-12-18 at $68
+- **CGC 9.5**: 8 sales, newest 2026-01-18 at $12
+- **CGC 9**: 8 sales, newest 2026-01-25 at $11
+- **CGC 8.5**: 3 sales, newest 2026-10-04 at $22
+- **CGC 8**: 2 sales, newest 2026-11-28 at $26
+- **CGC 7**: 1 sale, newest 2026-09-06 at $16
+- **CGC Pristine 10**: 1 sale, newest 2025-12-16 at $40
 
 ## 2013 Pokémon Black and White Shiny Collection Japanese Purrloin #013
 `purrloin-japanese-shiny-collection-13` · checked 2026-12-20 · https://alt.xyz/itm/0d8ac150-d34f-4505-a7c5-c0c53e82d3be/sold
@@ -87477,10 +87487,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-10-14 at $50
 
 ## 2013 Pokémon Collection X 1st Edition Japanese Skarmory Ex #62
-`skarmory-ex-japanese-collection-1st-edition-62` · checked 2026-12-20 · https://alt.xyz/itm/a05275bd-caef-422c-9f1c-8003c97575e9/sold
+`skarmory-ex-japanese-collection-1st-edition-62` · checked 2026-12-21 · https://alt.xyz/itm/a05275bd-caef-422c-9f1c-8003c97575e9/sold, https://alt.xyz/itm/8450e959-a2a2-4a1b-87c8-8c92dfe6f320/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-25 at $325
-- **PSA 9**: 1 sale, newest 2026-10-07 at $70
+- **PSA 10**: 16 sales, newest 2026-10-25 at $325
+- **PSA 9**: 15 sales, newest 2026-10-07 at $70
+- **PSA 8**: 7 sales, newest 2026-01-14 at $19
+- **PSA 5**: 1 sale, newest 2025-10-25 at $30
+- **CGC 9**: 1 sale, newest 2025-10-12 at $22
+- **CGC 8.5**: 1 sale, newest 2026-01-25 at $18
+- **CGC 4**: 1 sale, newest 2026-04-13 at $9
+- **CGC 6.5**: 1 sale, newest 2026-10-11 at $22
+- **CGC Authentic**: 1 sale, newest 2026-06-28 at $11
 
 ## 2013 Pokémon Collection X 1st Edition Japanese Venusaur Ex #61
 `venusaur-ex-japanese-collection-1st-edition-61` · checked 2026-12-21 · https://alt.xyz/itm/7df2c7ca-80d2-4a56-af7e-8b8370e1f175/sold, https://alt.xyz/itm/1c849bdc-0dbf-476c-92d4-0932431df918/sold
