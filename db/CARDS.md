@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 460070 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 460292 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -94912,26 +94912,43 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-10-19 at $235
 
 ## 2015 Pokémon Breakthrough XY Secret Rare Mewtwo Ex #163
-`mewtwo-ex-breakthrough-163` · checked 2026-12-20 · https://alt.xyz/itm/5d1a260a-0804-48b3-9497-cc73eb54d696/sold
+`mewtwo-ex-breakthrough-163` · checked 2026-12-22 · https://alt.xyz/itm/5d1a260a-0804-48b3-9497-cc73eb54d696/sold, https://alt.xyz/itm/30b69f7a-7bb5-4385-b83a-220b72f91d70/sold
 
-- **PSA 10**: 15 sales, newest 2026-12-06 at $6,300
-- **PSA 9**: 16 sales, newest 2026-12-14 at $677
-- **PSA 8**: 16 sales, newest 2026-12-05 at $350
-- **PSA 7**: 16 sales, newest 2026-12-13 at $190
-- **PSA 6**: 7 sales, newest 2026-12-02 at $129
-- **PSA 5**: 1 sale, newest 2026-11-24 at $98
-- **PSA 2**: 1 sale, newest 2026-11-06 at $105
-- **PSA 1**: 4 sales, newest 2026-12-14 at $175
-- **CGC 9**: 1 sale, newest 2026-10-12 at $510
-- **CGC 8.5**: 6 sales, newest 2026-11-22 at $155
-- **CGC 8**: 3 sales, newest 2026-11-15 at $148
-- **CGC 7**: 1 sale, newest 2026-10-11 at $162
-- **BGS 9**: 2 sales, newest 2026-12-16 at $313
-- **BGS 8.5**: 1 sale, newest 2026-09-29 at $325
+- **PSA 10**: 16 sales, newest 2026-12-17 at $6,301
+- **PSA 9**: 15 sales, newest 2026-12-14 at $677
+- **PSA 8**: 13 sales, newest 2026-12-05 at $350
+- **PSA 7**: 14 sales, newest 2026-12-20 at $154
+- **PSA 6**: 15 sales, newest 2026-12-02 at $160
+- **PSA 5**: 14 sales, newest 2026-11-24 at $98
+- **PSA 4**: 6 sales, newest 2026-09-12 at $99
+- **PSA 3**: 4 sales, newest 2026-09-05 at $95
+- **PSA 2**: 9 sales, newest 2026-11-06 at $105
+- **PSA 1**: 15 sales, newest 2026-12-14 at $175
+- **CGC 10**: 6 sales, newest 2026-08-05 at $1,700
+- **CGC 9.5**: 1 sale, newest 2024-05-08 at $133
+- **CGC 9**: 15 sales, newest 2026-10-12 at $510
+- **CGC 8.5**: 16 sales, newest 2026-11-22 at $155
+- **CGC 8**: 15 sales, newest 2026-11-15 at $148
+- **CGC 7**: 5 sales, newest 2026-10-11 at $162
+- **BGS 9.5**: 2 sales, newest 2026-04-20 at $1,300
+- **BGS 9**: 10 sales, newest 2026-12-16 at $313
+- **BGS 8.5**: 8 sales, newest 2026-09-29 at $325
+- **BGS 8**: 1 sale, newest 2026-06-07 at $162
+- **BGS 2.5**: 2 sales, newest 2025-11-14 at $59
 - **BGS 6**: 1 sale, newest 2026-11-11 at $97
-- **CGC 6.5**: 1 sale, newest 2026-09-22 at $175
-- **CGC 7.5**: 2 sales, newest 2026-10-25 at $113
-- **SGC 9**: 1 sale, newest 2026-10-04 at $500
+- **BGS 7.5**: 3 sales, newest 2026-05-19 at $150
+- **CGC 1**: 1 sale, newest 2026-09-01 at $125
+- **CGC 5.5**: 2 sales, newest 2025-03-10 at $29
+- **CGC 6.5**: 4 sales, newest 2026-09-22 at $175
+- **CGC 7.5**: 7 sales, newest 2026-10-25 at $113
+- **CGC Authentic**: 8 sales, newest 2026-11-01 at $53
+- **CGC Pristine 10**: 3 sales, newest 2026-10-11 at $8,600
+- **PSA 1.5**: 2 sales, newest 2026-07-01 at $280
+- **PSA 8.5**: 1 sale, newest 2025-08-17 at $190
+- **SGC 7**: 1 sale, newest 2025-07-06 at $113
+- **SGC 8.5**: 3 sales, newest 2024-12-27 at $40
+- **SGC 9**: 4 sales, newest 2026-10-04 at $500
+- **SGC 9.5**: 1 sale, newest 2025-04-14 at $160
 
 ## 2015 Pokémon Card Game Noivern Break Evolution Pack Japanese Noivern #1
 `noivern-japanese-card-game-break-evolution-pack-1` · checked 2026-12-20 · https://alt.xyz/itm/a38047da-1362-4533-a5eb-621d4da89ed9/sold
@@ -98531,17 +98548,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 3 sales, newest 2026-12-03 at $50
 
 ## 2015 Pokémon XY Roaring Skies Holo Dragonite #52
-`dragonite-roaring-skies-holo-52` · checked 2026-12-20 · https://alt.xyz/itm/f8d5794e-6359-41a1-8b65-5def1d255cbe/sold
+`dragonite-roaring-skies-holo-52` · checked 2026-12-22 · https://alt.xyz/itm/f8d5794e-6359-41a1-8b65-5def1d255cbe/sold, https://alt.xyz/itm/1425364e-e23f-42bf-9dcd-958b6651236d/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-29 at $13,800
-- **PSA 9**: 16 sales, newest 2026-12-17 at $331
-- **PSA 8**: 11 sales, newest 2026-12-13 at $129
-- **PSA 7**: 9 sales, newest 2026-11-30 at $95
-- **PSA 6**: 3 sales, newest 2026-12-12 at $72
-- **PSA 1**: 2 sales, newest 2026-11-08 at $52
+- **PSA 10**: 16 sales, newest 2026-11-29 at $13,800
+- **PSA 9**: 15 sales, newest 2026-12-17 at $331
+- **PSA 8**: 14 sales, newest 2026-12-13 at $129
+- **PSA 7**: 14 sales, newest 2026-11-30 at $95
+- **PSA 6**: 13 sales, newest 2026-12-12 at $72
+- **PSA 5**: 2 sales, newest 2026-08-19 at $23
+- **PSA 3**: 1 sale, newest 2026-05-09 at $52
+- **PSA 1**: 3 sales, newest 2026-11-15 at $46
 - **CGC 9.5**: 1 sale, newest 2026-10-31 at $381
-- **CGC 9**: 1 sale, newest 2026-11-05 at $165
-- **CGC 8**: 1 sale, newest 2026-10-20 at $79
+- **CGC 9**: 6 sales, newest 2026-11-05 at $165
+- **CGC 8.5**: 9 sales, newest 2026-09-07 at $26
+- **CGC 8**: 7 sales, newest 2026-10-20 at $79
+- **CGC 7**: 1 sale, newest 2025-07-26 at $13
+- **BGS 9**: 3 sales, newest 2026-09-02 at $123
+- **BGS 8.5**: 2 sales, newest 2026-08-23 at $61
+- **CGC 1**: 1 sale, newest 2026-07-05 at $28
+- **CGC 4.5**: 1 sale, newest 2026-09-20 at $10
+- **CGC 6**: 4 sales, newest 2026-07-13 at $33
+- **CGC 7.5**: 2 sales, newest 2025-11-16 at $16
+- **CGC Authentic**: 5 sales, newest 2026-11-22 at $31
 
 ## 2015 Pokémon XY Roaring Skies Holo Gallade Ex #34
 `gallade-ex-roaring-skies-holo-34` · checked 2026-12-20 · https://alt.xyz/itm/9521f324-5311-4cd9-a79a-9705f9e7ceaf/sold

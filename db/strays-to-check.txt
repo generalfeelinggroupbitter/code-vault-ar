@@ -2677,3 +2677,11 @@ m-latios-ex-roaring-skies-102 | PSA 1 | $20 | 2025-01-20 | Alt-reported eBay (be
 m-latios-ex-roaring-skies-102 | BGS 9 | $21 | 2022-08-08 | Alt-reported eBay (auction) | grade median $152 | OPEN
 pikachu-ex-star-promo-xy84 | PSA 5 | $10 | 2025-03-18 | Alt-reported eBay (best offer) | grade median $50 | OPEN
 pikachu-ex-star-promo-xy84 | PSA 5 | $8 | 2023-06-13 | Alt-reported eBay (auction) | grade median $50 | OPEN
+mewtwo-ex-breakthrough-163 | BGS 7.5 | $31 | 2024-08-26 | Alt-reported eBay (auction) | grade median $150 | OPEN
+mewtwo-ex-breakthrough-163 | PSA 2 | $16 | 2022-09-25 | Alt-reported eBay (auction) | grade median $71 | OPEN
+dragonite-roaring-skies-holo-52 | PSA 6 | $5 | 2025-03-22 | Alt-reported eBay (auction) | grade median $27 | OPEN
+dragonite-roaring-skies-holo-52 | PSA 10 | $103 | 2024-08-30 | Alt-reported eBay (auction) | grade median $810 | OPEN
+dragonite-roaring-skies-holo-52 | CGC 8.5 | $4 | 2024-05-21 | Alt-reported eBay (auction) | grade median $31 | OPEN
+dragonite-roaring-skies-holo-52 | PSA 6 | $6 | 2023-09-28 | Alt-reported eBay (auction) | grade median $27 | OPEN
+dragonite-roaring-skies-holo-52 | PSA 10 | $80 | 2023-07-28 | Alt-reported eBay (best offer) | grade median $810 | OPEN
+dragonite-roaring-skies-holo-52 | PSA 10 | $108 | 2023-03-09 | Alt-reported eBay (auction) | grade median $810 | OPEN
