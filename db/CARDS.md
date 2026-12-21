@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 461047 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 461111 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -96378,13 +96378,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 5**: 1 sale, newest 2026-12-05 at $100
 
 ## 2015 Pokémon XY Ancient Origins Reverse Holo Entei #15
-`entei-ancient-origins-reverse-holo-15` · checked 2026-12-20 · https://alt.xyz/itm/430f1c8b-3612-4661-8768-c97bd7dafcd4/sold
+`entei-ancient-origins-reverse-holo-15` · checked 2026-12-22 · https://alt.xyz/itm/430f1c8b-3612-4661-8768-c97bd7dafcd4/sold, https://alt.xyz/itm/285d98ce-2681-42ab-b232-1eff0d42fd27/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-03 at $2,160
-- **PSA 9**: 9 sales, newest 2026-12-13 at $167
-- **PSA 8**: 4 sales, newest 2026-12-07 at $150
-- **PSA 7**: 1 sale, newest 2026-10-29 at $51
-- **CGC 9**: 1 sale, newest 2026-11-28 at $65
+- **PSA 10**: 12 sales, newest 2026-12-03 at $2,160
+- **PSA 9**: 16 sales, newest 2026-12-13 at $167
+- **PSA 8**: 14 sales, newest 2026-12-07 at $150
+- **PSA 7**: 2 sales, newest 2026-10-29 at $51
+- **PSA 6**: 4 sales, newest 2026-12-01 at $23
+- **PSA 5**: 2 sales, newest 2026-06-16 at $16
+- **CGC 10**: 4 sales, newest 2026-08-12 at $81
+- **CGC 9.5**: 1 sale, newest 2024-08-16 at $28
+- **CGC 9**: 5 sales, newest 2026-11-28 at $65
+- **CGC 8.5**: 2 sales, newest 2026-11-21 at $20
+- **CGC 8**: 2 sales, newest 2026-08-12 at $36
+- **CGC 7**: 3 sales, newest 2026-10-14 at $18
+- **CGC 7.5**: 2 sales, newest 2026-08-11 at $19
+- **CGC Authentic**: 2 sales, newest 2025-06-01 at $8
+- **CGC Pristine 10**: 1 sale, newest 2026-08-10 at $1,350
 
 ## 2015 Pokémon XY Ancient Origins Reverse Holo Gyarados #20
 `gyarados-ancient-origins-reverse-holo-20` · checked 2026-12-20 · https://alt.xyz/itm/35a964f3-a477-4524-82b5-ad482199b713/sold
@@ -97313,12 +97323,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2025-10-10 at $468
 
 ## 2015 Pokémon XY Breakthrough Reverse Foil Mewtwo Spirit Link #144
-`mewtwo-spirit-link-breakthrough-reverse-holo-144` · checked 2026-12-20 · https://alt.xyz/itm/2dc135a3-4cad-4566-9d75-60f884c5a329/sold
+`mewtwo-spirit-link-breakthrough-reverse-holo-144` · checked 2026-12-22 · https://alt.xyz/itm/2dc135a3-4cad-4566-9d75-60f884c5a329/sold, https://alt.xyz/itm/344a2020-a421-4eba-9514-97b1601537f2/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-03 at $5,300
-- **PSA 9**: 1 sale, newest 2026-09-30 at $423
-- **PSA 7**: 1 sale, newest 2026-10-07 at $71
-- **CGC 9**: 1 sale, newest 2026-09-22 at $81
+- **PSA 10**: 4 sales, newest 2026-12-03 at $11,741
+- **PSA 9**: 5 sales, newest 2026-09-30 at $423
+- **PSA 8**: 2 sales, newest 2026-07-07 at $37
+- **PSA 7**: 2 sales, newest 2026-10-07 at $71
+- **PSA 6**: 1 sale, newest 2026-08-10 at $38
+- **CGC 9**: 2 sales, newest 2026-09-22 at $81
+- **CGC 8.5**: 1 sale, newest 2026-06-29 at $75
+- **CGC 8**: 1 sale, newest 2026-09-12 at $19
+- **CGC 7.5**: 1 sale, newest 2026-09-12 at $14
 
 ## 2015 Pokémon XY Breakthrough Reverse Holo Cubone #77
 `cubone-breakthrough-reverse-holo-77` · checked 2026-12-20 · https://alt.xyz/itm/0b82e020-b000-483f-868d-70ec4bb62101/sold
