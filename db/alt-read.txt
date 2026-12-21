@@ -11435,3 +11435,5 @@ salamence-japanese-promo-195 | ONEREAD-DONE | 2026-12-21 | replaced 13 sales (la
 leafeon-plasma-freeze-promo-11c116 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 26 from Alt; pop 17 grades
 meloetta-ex-japanese-shiny-collection-1st-edition-25 | ONEREAD-DONE | 2026-12-21 | replaced 10 sales (last 12 months + Alt's span per grade) with 45 from Alt; pop 22 grades
 meloetta-legendary-treasures-86 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 7 from Alt; pop 5 grades
+salamence-plasma-blast-holo-64 | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 50 from Alt; pop 23 grades
+genesect-japanese-promo-219 | ONEREAD-DONE | 2026-12-21 | replaced 8 sales (last 12 months + Alt's span per grade) with 34 from Alt; pop 15 grades

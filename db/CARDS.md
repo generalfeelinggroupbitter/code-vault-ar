@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 437077 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 437150 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -84050,10 +84050,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-07-23 at $44
 
 ## 2013 Black & White Promos Japanese April 2013 Genesect Original Card Campaign Genesect #219
-`genesect-japanese-promo-219` · checked 2026-12-20 · https://alt.xyz/itm/af0ae09f-44a5-49ca-8401-2289e685eb5e/sold
+`genesect-japanese-promo-219` · checked 2026-12-21 · https://alt.xyz/itm/af0ae09f-44a5-49ca-8401-2289e685eb5e/sold, https://alt.xyz/itm/5b905c3d-147d-4974-bb2b-59d9ee483c9b/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-06 at $316
-- **PSA 9**: 5 sales, newest 2026-12-03 at $108
+- **PSA 10**: 12 sales, newest 2026-12-06 at $316
+- **PSA 9**: 13 sales, newest 2026-12-03 at $108
+- **PSA 8**: 3 sales, newest 2026-03-29 at $41
+- **PSA 6**: 1 sale, newest 2026-04-13 at $20
+- **CGC 10**: 4 sales, newest 2026-11-15 at $49
+- **CGC 9**: 1 sale, newest 2026-06-14 at $37
 
 ## 2013 Black & White Promos Japanese Battle Carnival 2012 Autumn: Victory Cup 2012 Tympole #191
 `tympole-japanese-promo-191` · checked 2026-12-20 · https://alt.xyz/itm/8878221d-ab29-4e9b-9406-6325fb3d120e/sold
@@ -84348,10 +84352,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-04-28 at $1,300
 
 ## 2013 Plasma Blast English Holo Salamence #64
-`salamence-plasma-blast-holo-64` · checked 2026-12-20 · https://alt.xyz/itm/489c669b-9f3e-4766-a479-eafec8c0784c/sold
+`salamence-plasma-blast-holo-64` · checked 2026-12-21 · https://alt.xyz/itm/489c669b-9f3e-4766-a479-eafec8c0784c/sold, https://alt.xyz/itm/8225a247-b671-49ae-a524-9cc6ed8d5d0a/sold
 
-- **PSA 9**: 2 sales, newest 2026-12-02 at $179
-- **PSA 8**: 1 sale, newest 2026-12-17 at $90
+- **PSA 10**: 4 sales, newest 2024-07-28 at $800
+- **PSA 9**: 12 sales, newest 2026-12-02 at $179
+- **PSA 8**: 14 sales, newest 2026-12-17 at $90
+- **PSA 7**: 4 sales, newest 2026-04-21 at $30
+- **PSA 6**: 1 sale, newest 2026-09-26 at $21
+- **PSA 4**: 2 sales, newest 2022-06-26 at $7
+- **CGC 9**: 1 sale, newest 2026-02-03 at $39
+- **CGC 8.5**: 4 sales, newest 2026-09-14 at $40
+- **CGC Authentic**: 7 sales, newest 2026-08-23 at $10
+- **PSA 8.5**: 1 sale, newest 2021-09-29 at $63
 
 ## 2013 Plasma Blast English Palkia Ex #66
 `palkia-ex-plasma-blast-66` · checked 2026-12-21 · https://alt.xyz/itm/a0942ec6-e572-433e-9f6a-717e029e7aa7/sold, https://alt.xyz/itm/a405d188-3a78-484b-8f09-dcede61528bc/sold

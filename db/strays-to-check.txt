@@ -2328,3 +2328,5 @@ absol-plasma-freeze-holo-67 | PSA 9 | $17 | 2024-08-04 | Alt-reported PWCC/Fanat
 salamence-japanese-promo-195 | PSA 9 | $13 | 2025-03-14 | Alt-reported eBay (auction) | grade median $87 | OPEN
 leafeon-plasma-freeze-promo-11c116 | CGC 8.5 | $18 | 2026-09-06 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $75 | OPEN
 meloetta-legendary-treasures-86 | PSA 10 | $55 | 2024-02-07 | Alt-reported eBay (best offer) | grade median $660 | OPEN
+salamence-plasma-blast-holo-64 | PSA 9 | $12 | 2025-02-03 | Alt-reported eBay (auction) | grade median $64 | OPEN
+genesect-japanese-promo-219 | PSA 9 | $10 | 2024-11-16 | Alt-reported eBay (auction) | grade median $100 | OPEN
