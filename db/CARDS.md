@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 462218 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 462338 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -96042,21 +96042,35 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-10-26 at $60
 
 ## 2015 Pokémon XY Ancient Origins Giratina Ex #93
-`giratina-ex-ancient-origins-93` · checked 2026-12-20 · https://alt.xyz/itm/d50c802c-c32e-4716-9ba6-7d66955596c8/sold
+`giratina-ex-ancient-origins-93` · checked 2026-12-22 · https://alt.xyz/itm/d50c802c-c32e-4716-9ba6-7d66955596c8/sold, https://alt.xyz/itm/6cade9bf-a60f-44bb-8c0e-271d1eb6f5f5/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-19 at $2,099
-- **PSA 9**: 16 sales, newest 2026-12-19 at $435
-- **PSA 8**: 14 sales, newest 2026-12-13 at $214
-- **PSA 7**: 14 sales, newest 2026-12-19 at $153
-- **PSA 6**: 4 sales, newest 2026-12-09 at $101
-- **PSA 5**: 3 sales, newest 2026-12-05 at $80
-- **PSA 1**: 4 sales, newest 2026-12-01 at $99
-- **CGC 10**: 1 sale, newest 2026-11-13 at $1,600
-- **CGC 9**: 1 sale, newest 2026-11-15 at $312
-- **CGC 8.5**: 2 sales, newest 2026-12-02 at $196
+- **PSA 10**: 13 sales, newest 2026-12-19 at $2,099
+- **PSA 9**: 13 sales, newest 2026-12-19 at $435
+- **PSA 8**: 11 sales, newest 2026-12-13 at $214
+- **PSA 7**: 16 sales, newest 2026-12-19 at $153
+- **PSA 6**: 16 sales, newest 2026-12-09 at $101
+- **PSA 5**: 8 sales, newest 2026-12-05 at $80
+- **PSA 4**: 3 sales, newest 2026-06-15 at $74
+- **PSA 2**: 3 sales, newest 2026-09-09 at $90
+- **PSA 1**: 15 sales, newest 2026-12-01 at $99
+- **CGC 10**: 5 sales, newest 2026-11-13 at $1,600
+- **CGC 9**: 4 sales, newest 2026-11-15 at $312
+- **CGC 8.5**: 5 sales, newest 2026-12-02 at $196
+- **CGC 8**: 3 sales, newest 2026-01-30 at $110
+- **BGS 9.5**: 2 sales, newest 2026-02-15 at $600
+- **BGS 9**: 4 sales, newest 2026-02-12 at $350
+- **BGS 8.5**: 3 sales, newest 2026-09-08 at $175
 - **CGC 6**: 1 sale, newest 2026-11-11 at $64
-- **CGC 7.5**: 2 sales, newest 2026-11-23 at $170
-- **SGC 9**: 1 sale, newest 2026-10-13 at $305
+- **CGC 6.5**: 1 sale, newest 2024-11-25 at $13
+- **CGC 7.5**: 4 sales, newest 2026-11-23 at $170
+- **CGC Authentic**: 2 sales, newest 2026-08-02 at $67
+- **CGC Pristine 10**: 1 sale, newest 2026-05-22 at $5,000
+- **PSA 8.5**: 1 sale, newest 2025-01-18 at $90
+- **SGC 6**: 2 sales, newest 2025-04-06 at $28
+- **SGC 7**: 1 sale, newest 2025-11-23 at $61
+- **SGC 8**: 1 sale, newest 2026-04-09 at $130
+- **SGC 9**: 3 sales, newest 2026-10-13 at $305
+- **SGC 9.5**: 1 sale, newest 2025-01-09 at $60
 
 ## 2015 Pokémon XY Ancient Origins Holo Entei #15
 `entei-ancient-origins-holo-15` · checked 2026-12-20 · https://alt.xyz/itm/0c76112f-45f2-44fb-aefa-36a906046edb/sold
@@ -98485,18 +98499,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 3 sales, newest 2026-11-24 at $95
 
 ## 2015 Pokémon XY Promo Ancient Origins Prerelease Staff Gyarados #XY60S
-`gyarados-promo-staff-prerelease-xy60s` · checked 2026-12-20 · https://alt.xyz/itm/d191a81b-b7f6-4b8d-955e-16a03dee8de3/sold
+`gyarados-promo-staff-prerelease-xy60s` · checked 2026-12-22 · https://alt.xyz/itm/d191a81b-b7f6-4b8d-955e-16a03dee8de3/sold, https://alt.xyz/itm/8994bd6e-fe71-4581-a2b8-ffcf461e90fd/sold
 
-- **PSA 9**: 5 sales, newest 2026-12-07 at $7,000
-- **PSA 8**: 2 sales, newest 2026-11-29 at $1,586
-- **PSA 7**: 1 sale, newest 2026-11-23 at $1,411
-- **PSA 6**: 2 sales, newest 2026-10-12 at $1,500
-- **PSA 5**: 2 sales, newest 2026-12-09 at $1,000
-- **CGC 8.5**: 1 sale, newest 2026-11-08 at $5,000
-- **CGC 8**: 1 sale, newest 2026-10-07 at $1,063
-- **BGS 9**: 1 sale, newest 2026-10-12 at $4,675
+- **PSA 10**: 1 sale, newest 2021-06-07 at $2,700
+- **PSA 9**: 14 sales, newest 2026-12-07 at $7,000
+- **PSA 8**: 15 sales, newest 2026-11-29 at $1,586
+- **PSA 7**: 15 sales, newest 2026-11-23 at $1,411
+- **PSA 6**: 3 sales, newest 2026-10-12 at $1,500
+- **PSA 5**: 7 sales, newest 2026-12-09 at $1,000
+- **CGC 9.5**: 1 sale, newest 2025-05-02 at $523
+- **CGC 8.5**: 2 sales, newest 2026-11-08 at $5,000
+- **CGC 8**: 6 sales, newest 2026-10-07 at $1,063
+- **BGS 9**: 3 sales, newest 2026-10-12 at $4,675
 - **BGS 8**: 1 sale, newest 2026-11-22 at $1,450
-- **CGC 7.5**: 1 sale, newest 2026-10-16 at $1,374
+- **CGC 7.5**: 3 sales, newest 2026-10-16 at $1,374
+- **PSA Authentic**: 3 sales, newest 2025-03-30 at $456
 
 ## 2015 Pokémon XY Promo Emerald Break Japanese Rayquaza Ex #122
 `rayquaza-ex-japanese-emerald-break-promo-122` · checked 2026-12-20 · https://alt.xyz/itm/06824523-9b8e-4246-83be-5e68d8ce89f1/sold

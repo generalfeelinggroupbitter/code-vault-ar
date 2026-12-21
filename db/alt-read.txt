@@ -12057,3 +12057,5 @@ rayquaza-ex-star-promo-xy69 | ONEREAD-DONE | 2026-12-22 | replaced 116 sales (la
 gyarados-ancient-origins-holo-21 | ONEREAD-DONE | 2026-12-22 | replaced 84 sales (last 12 months + Alt's span per grade) with 223 from Alt; pop 44 grades
 primal-groudon-ex-ancient-origins-97 | ONEREAD-DONE | 2026-12-22 | replaced 89 sales (last 12 months + Alt's span per grade) with 262 from Alt; pop 47 grades
 pikachu-star-promo-xy89 | ONEREAD-DONE | 2026-12-22 | replaced 7 sales (last 12 months + Alt's span per grade) with 55 from Alt; pop 24 grades
+gyarados-promo-staff-prerelease-xy60s | ONEREAD-DONE | 2026-12-22 | replaced 17 sales (last 12 months + Alt's span per grade) with 74 from Alt; pop 19 grades
+giratina-ex-ancient-origins-93 | ONEREAD-DONE | 2026-12-22 | replaced 79 sales (last 12 months + Alt's span per grade) with 142 from Alt; pop 32 grades
