@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 461338 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 461471 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -97349,12 +97349,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-11-04 at $67
 
 ## 2015 Pokémon XY Breakthrough Reverse Holo Pikachu #48
-`pikachu-breakthrough-reverse-holo-48` · checked 2026-12-20 · https://alt.xyz/itm/84032932-f3ab-457d-a413-2af536a92228/sold
+`pikachu-breakthrough-reverse-holo-48` · checked 2026-12-22 · https://alt.xyz/itm/84032932-f3ab-457d-a413-2af536a92228/sold, https://alt.xyz/itm/898361a2-0339-44e9-ad7c-46d3a057ebb4/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-30 at $7,000
-- **PSA 9**: 6 sales, newest 2026-11-29 at $208
-- **CGC 9**: 1 sale, newest 2026-11-05 at $131
-- **CGC 8.5**: 1 sale, newest 2026-10-11 at $56
+- **PSA 10**: 16 sales, newest 2026-11-30 at $7,000
+- **PSA 9**: 16 sales, newest 2026-11-29 at $208
+- **PSA 8**: 7 sales, newest 2026-07-07 at $35
+- **PSA 7**: 1 sale, newest 2025-01-07 at $23
+- **PSA 6**: 4 sales, newest 2026-11-08 at $25
+- **CGC 10**: 1 sale, newest 2026-01-22 at $125
+- **CGC 9**: 3 sales, newest 2026-11-05 at $131
+- **CGC 8.5**: 2 sales, newest 2026-10-11 at $56
+- **BGS 8**: 1 sale, newest 2026-08-26 at $22
+- **CGC 6.5**: 1 sale, newest 2024-08-11 at $13
+- **CGC Authentic**: 4 sales, newest 2026-10-25 at $22
+- **PSA 8.5**: 1 sale, newest 2022-02-06 at $25
+- **PSA Authentic**: 2 sales, newest 2022-09-25 at $840
 
 ## 2015 Pokémon XY Breakthrough Reverse Holo Raikou #55
 `raikou-breakthrough-reverse-holo-55` · checked 2026-12-20 · https://alt.xyz/itm/f00f94d1-0d79-430a-be6c-fff7dbf26cd3/sold
@@ -98511,19 +98520,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1.5**: 1 sale, newest 2026-11-15 at $69
 
 ## 2015 Pokémon XY Promo Rayquaza Ex #XY66
-`rayquaza-ex-promo-xy66` · checked 2026-12-20 · https://alt.xyz/itm/01f8a83a-59cb-4c1d-b21e-ff8440a78db9/sold
+`rayquaza-ex-promo-xy66` · checked 2026-12-22 · https://alt.xyz/itm/01f8a83a-59cb-4c1d-b21e-ff8440a78db9/sold, https://alt.xyz/itm/6c8d85a5-2010-4032-99ba-f0e5c7335ffc/sold
 
-- **PSA 9**: 2 sales, newest 2026-11-02 at $6,500
-- **PSA 8**: 1 sale, newest 2026-10-09 at $2,199
-- **PSA 7**: 1 sale, newest 2026-10-02 at $350
-- **PSA 6**: 3 sales, newest 2026-11-26 at $85
-- **PSA 5**: 2 sales, newest 2026-12-01 at $90
-- **PSA 4**: 1 sale, newest 2026-11-29 at $50
-- **PSA 3**: 1 sale, newest 2026-12-08 at $51
-- **PSA 1**: 3 sales, newest 2026-11-23 at $110
-- **CGC 9**: 1 sale, newest 2026-12-06 at $564
-- **CGC 8.5**: 1 sale, newest 2026-12-13 at $222
-- **CGC 7.5**: 1 sale, newest 2026-12-19 at $140
+- **PSA 9**: 10 sales, newest 2026-11-02 at $6,500
+- **PSA 8**: 15 sales, newest 2026-10-09 at $2,199
+- **PSA 7**: 13 sales, newest 2026-10-02 at $350
+- **PSA 6**: 12 sales, newest 2026-11-26 at $85
+- **PSA 5**: 15 sales, newest 2026-12-01 at $90
+- **PSA 4**: 5 sales, newest 2026-11-29 at $50
+- **PSA 3**: 2 sales, newest 2026-12-08 at $51
+- **PSA 1**: 6 sales, newest 2026-11-23 at $110
+- **CGC 9**: 6 sales, newest 2026-12-06 at $564
+- **CGC 8.5**: 2 sales, newest 2026-12-13 at $222
+- **CGC 8**: 2 sales, newest 2026-09-12 at $132
+- **CGC 3**: 1 sale, newest 2025-11-02 at $12
+- **CGC 4**: 1 sale, newest 2025-07-14 at $7
+- **CGC 5.5**: 1 sale, newest 2025-11-16 at $8
+- **CGC 6**: 2 sales, newest 2026-08-16 at $100
+- **CGC 6.5**: 2 sales, newest 2025-06-08 at $26
+- **CGC 7.5**: 2 sales, newest 2026-12-19 at $140
+- **CGC Authentic**: 3 sales, newest 2026-08-02 at $30
+- **SGC 6**: 3 sales, newest 2026-06-09 at $70
 - **SGC 9**: 1 sale, newest 2026-11-04 at $550
 
 ## 2015 Pokémon XY Promos Japanese Battle Festa 3rd Place Victory Ring #XYP

@@ -12041,3 +12041,5 @@ primal-kyogre-ex-clash-55 | ONEREAD-DONE | 2026-12-22 | replaced 42 sales (last 
 deoxys-roaring-skies-holo-33 | ONEREAD-DONE | 2026-12-22 | replaced 8 sales (last 12 months + Alt's span per grade) with 64 from Alt; pop 20 grades
 groudon-ex-da-equipe-magma-double-crisis-portuguese-15 | ONEREAD-DONE | 2026-12-22 | replaced 7 sales (last 12 months + Alt's span per grade) with 41 from Alt; pop 15 grades
 gyarados-japanese-promo-xyp | ONEREAD-DONE | 2026-12-22 | replaced 7 sales (last 12 months + Alt's span per grade) with 40 from Alt; pop 17 grades
+rayquaza-ex-promo-xy66 | ONEREAD-DONE | 2026-12-22 | replaced 18 sales (last 12 months + Alt's span per grade) with 104 from Alt; pop 29 grades
+pikachu-breakthrough-reverse-holo-48 | ONEREAD-DONE | 2026-12-22 | replaced 12 sales (last 12 months + Alt's span per grade) with 59 from Alt; pop 22 grades

@@ -2701,3 +2701,7 @@ primal-kyogre-ex-clash-55 | PSA 6 | $11 | 2022-09-09 | Alt-reported eBay (auctio
 deoxys-roaring-skies-holo-33 | CGC 10 | $17 | 2025-03-16 | Alt-reported eBay (auction) | grade median $76 | OPEN
 deoxys-roaring-skies-holo-33 | PSA 9 | $6 | 2023-10-22 | Alt-reported eBay (auction) | grade median $38 | OPEN
 groudon-ex-da-equipe-magma-double-crisis-portuguese-15 | PSA 10 | $153 | 2023-02-03 | Alt-reported eBay (auction) | grade median $2,910 | OPEN
+rayquaza-ex-promo-xy66 | CGC 9 | $70 | 2026-02-08 | Alt-reported eBay (best offer) | grade median $507 | OPEN
+rayquaza-ex-promo-xy66 | PSA 6 | $8 | 2023-04-16 | Alt-reported eBay (auction) | grade median $50 | OPEN
+pikachu-breakthrough-reverse-holo-48 | CGC 9 | $13 | 2026-07-06 | Alt-reported eBay (auction) | grade median $60 | OPEN
+pikachu-breakthrough-reverse-holo-48 | PSA 10 | $32 | 2021-08-12 | Alt-reported eBay (auction) | grade median $195 | OPEN
