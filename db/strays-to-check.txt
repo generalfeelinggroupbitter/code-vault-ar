@@ -2098,3 +2098,17 @@ slaking-japanese-dragon-blade-1st-edition-43 | PSA 10 | $18 | 2023-10-30 | Alt-r
 sandshrew-japanese-cold-flare-1st-edition-31 | PSA 10 | $15 | 2023-08-03 | Alt-reported eBay (auction) | grade median $88 | OPEN
 hydreigon-japanese-half-deck-9 | PSA 9 | $11 | 2023-05-08 | Alt-reported eBay (auction) | grade median $100 | OPEN
 n-japanese-promo-180 | PSA 9 | $2 | 2026-07-02 | Alt-reported eBay (auction) | grade median $13 | OPEN
+gourgeist-japanese-promo-xyp | PSA 10 | $33,600 | 2025-05-01 | Alt-reported Alt (auction) | grade median $459,500 | OPEN
+gourgeist-japanese-promo-xyp | PSA 10 | $34,500 | 2025-02-28 | Alt-reported eBay (auction) | grade median $459,500 | OPEN
+lugia-ex-plasma-storm-134 | CGC 9 | $372 | 2025-02-11 | Alt-reported eBay (auction) | grade median $2,280 | OPEN
+lugia-ex-plasma-storm-134 | BGS 8 | $200 | 2025-01-18 | Alt-reported eBay (auction) | grade median $875 | OPEN
+lugia-ex-plasma-storm-134 | BGS 8.5 | $190 | 2024-10-31 | Alt-reported eBay (best offer) | grade median $1,250 | OPEN
+lugia-ex-plasma-storm-134 | CGC 7.5 | $115 | 2024-09-02 | Alt-reported eBay (auction) | grade median $548 | OPEN
+lugia-ex-plasma-storm-134 | PSA 4 | $45 | 2024-09-01 | Alt-reported eBay (best offer) | grade median $485 | OPEN
+lugia-ex-plasma-storm-134 | CGC 5 | $85 | 2024-08-31 | Alt-reported eBay (best offer) | grade median $400 | OPEN
+lugia-ex-plasma-storm-134 | CGC 9 | $350 | 2024-08-24 | Alt-reported eBay (auction) | grade median $2,280 | OPEN
+lugia-ex-plasma-storm-134 | CGC 9 | $350 | 2024-08-02 | Alt-reported eBay (auction) | grade median $2,280 | OPEN
+lugia-ex-plasma-storm-134 | PSA 2 | $60 | 2024-04-27 | Alt-reported eBay (best offer) | grade median $298 | OPEN
+lugia-ex-plasma-storm-134 | BGS 8.5 | $138 | 2023-12-03 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $1,250 | OPEN
+lugia-ex-plasma-storm-134 | BGS 8 | $103 | 2023-10-02 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $875 | OPEN
+lugia-ex-plasma-storm-134 | PSA 4 | $46 | 2023-08-27 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $485 | OPEN

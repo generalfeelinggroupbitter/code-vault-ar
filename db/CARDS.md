@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 427520 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 427613 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -85785,28 +85785,38 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 2 sales, newest 2026-11-18 at $125
 
 ## 2013 Pokémon Black and White Plasma Storm Ultra Rare Lugia Ex #134
-`lugia-ex-plasma-storm-134` · checked 2026-12-20 · https://alt.xyz/itm/7c0fbc42-354d-46bd-b5ba-fc62792751ce/sold
+`lugia-ex-plasma-storm-134` · checked 2026-12-21 · https://alt.xyz/itm/7c0fbc42-354d-46bd-b5ba-fc62792751ce/sold, https://alt.xyz/itm/6fce32b6-387f-4930-aa9b-3cac1498fd93/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-06 at $408,000
-- **PSA 9**: 16 sales, newest 2026-12-06 at $4,150
-- **PSA 8**: 16 sales, newest 2026-12-13 at $2,640
-- **PSA 7**: 16 sales, newest 2026-12-19 at $1,542
-- **PSA 6**: 16 sales, newest 2026-12-13 at $905
-- **PSA 5**: 4 sales, newest 2026-10-12 at $1,275
-- **PSA 4**: 6 sales, newest 2026-11-23 at $765
+- **PSA 10**: 8 sales, newest 2026-12-06 at $408,000
+- **PSA 9**: 12 sales, newest 2026-12-19 at $4,050
+- **PSA 8**: 15 sales, newest 2026-12-13 at $2,640
+- **PSA 7**: 13 sales, newest 2026-12-19 at $1,542
+- **PSA 6**: 13 sales, newest 2026-12-13 at $894
+- **PSA 5**: 16 sales, newest 2026-10-12 at $1,275
+- **PSA 4**: 12 sales, newest 2026-11-23 at $765
 - **PSA 3**: 1 sale, newest 2026-11-28 at $450
-- **PSA 2**: 1 sale, newest 2026-11-27 at $450
-- **PSA 1**: 5 sales, newest 2026-11-27 at $600
-- **CGC 9**: 4 sales, newest 2026-12-05 at $3,400
-- **CGC 8.5**: 6 sales, newest 2026-12-18 at $1,532
-- **CGC 8**: 3 sales, newest 2026-12-01 at $1,999
-- **BGS 9**: 1 sale, newest 2026-10-04 at $24,000
-- **BGS 8.5**: 8 sales, newest 2026-12-03 at $1,495
-- **BGS 8**: 3 sales, newest 2026-11-29 at $1,080
+- **PSA 2**: 6 sales, newest 2026-11-27 at $450
+- **PSA 1**: 14 sales, newest 2026-11-27 at $600
+- **CGC 9**: 8 sales, newest 2026-12-05 at $3,400
+- **CGC 8.5**: 15 sales, newest 2026-12-18 at $1,532
+- **CGC 8**: 12 sales, newest 2026-12-01 at $1,999
+- **CGC 7**: 8 sales, newest 2026-05-01 at $618
+- **BGS 9**: 3 sales, newest 2026-10-04 at $24,000
+- **BGS 8.5**: 15 sales, newest 2026-12-03 at $1,800
+- **BGS 8**: 9 sales, newest 2026-11-29 at $1,080
 - **BGS 7**: 1 sale, newest 2026-11-18 at $680
-- **BGS 7.5**: 2 sales, newest 2026-12-03 at $962
-- **CGC 6**: 1 sale, newest 2026-11-29 at $1,050
-- **CGC 7.5**: 2 sales, newest 2026-10-19 at $3,000
+- **BGS 7.5**: 3 sales, newest 2026-12-03 at $962
+- **BGS Authentic**: 1 sale, newest 2026-07-04 at $495
+- **CGC 4.5**: 2 sales, newest 2025-11-20 at $236
+- **CGC 5**: 3 sales, newest 2026-06-08 at $456
+- **CGC 5.5**: 1 sale, newest 2026-03-20 at $496
+- **CGC 6**: 2 sales, newest 2026-11-29 at $1,050
+- **CGC 6.5**: 1 sale, newest 2025-02-19 at $155
+- **CGC 7.5**: 7 sales, newest 2026-10-19 at $3,000
+- **CGC Authentic**: 1 sale, newest 2026-05-31 at $372
+- **PSA 6.5**: 2 sales, newest 2025-12-07 at $464
+- **PSA 7.5**: 1 sale, newest 2021-12-27 at $105
+- **PSA 8.5**: 1 sale, newest 2025-10-03 at $1,326
 
 ## 2013 Pokémon Black and White Plasma Storm Victini Ex #131
 `victini-ex-plasma-storm-131` · checked 2026-12-20 · https://alt.xyz/itm/1f212683-43c4-4296-8c72-b6ef92c36091/sold
@@ -86854,9 +86864,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 5 sales, newest 2026-12-01 at $201
 
 ## 2013 Pokémon XY Japanese Promo Art Academy Rina Gourgeist #XYP
-`gourgeist-japanese-promo-xyp` · checked 2026-12-20 · https://alt.xyz/itm/8c11c63a-6a9d-404f-9abd-921c49d33fd9/sold
+`gourgeist-japanese-promo-xyp` · checked 2026-12-21 · https://alt.xyz/itm/8c11c63a-6a9d-404f-9abd-921c49d33fd9/sold, https://alt.xyz/itm/d02d73d5-0805-4401-b05a-13b2d0edb824/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-18 at $840,000
+- **PSA 10**: 4 sales, newest 2026-12-16 at $884,500
 
 ## 2013 Pokémon XY Japanese Promo Corocoro Ichiban! Salamence #124XYP
 `salamence-japanese-promo-124` · checked 2026-12-20 · https://alt.xyz/itm/511ee1f8-c3a2-4214-938d-a48130279c57/sold

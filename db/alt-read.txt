@@ -11254,3 +11254,5 @@ zapdos-next-destinies-reverse-holo-41 | ONEREAD-DONE | 2026-12-21 | replaced 2 s
 pikachu-japanese-tretta-promo-p | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 7 from Alt; pop 6 grades
 beldum-japanese-thunder-knuckle-1st-edition-25 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 8 from Alt; pop 8 grades
 seismitoad-japanese-spiral-force-1st-edition-15 | ONEREAD-DONE | 2026-12-21 | replaced 2 sales (last 12 months + Alt's span per grade) with 5 from Alt; pop 4 grades
+gourgeist-japanese-promo-xyp | ONEREAD-DONE | 2026-12-21 | replaced 3 sales (last 12 months + Alt's span per grade) with 4 from Alt; pop 2 grades
+lugia-ex-plasma-storm-134 | ONEREAD-DONE | 2026-12-21 | replaced 114 sales (last 12 months + Alt's span per grade) with 206 from Alt; pop 39 grades
