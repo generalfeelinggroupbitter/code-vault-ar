@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 441714 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 441796 verified sales. Updated 2026-12-21. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -87973,9 +87973,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 1 sale, newest 2022-05-01 at $46
 
 ## 2013 Pokémon Hanafuda (2013) - Japanese June Butterfree/Vileplume
-`butterfree-vileplume-japanese-hanafuda-2013` · checked 2026-12-20 · https://alt.xyz/itm/5e09af0c-6bd7-4687-a3dc-0648aee7412c/sold
+`butterfree-vileplume-japanese-hanafuda-2013` · checked 2026-12-21 · https://alt.xyz/itm/5e09af0c-6bd7-4687-a3dc-0648aee7412c/sold, https://alt.xyz/itm/224c6476-de27-4a68-ac93-04f069da9b89/sold
 
-- **PSA 10**: 13 sales, newest 2026-12-09 at $105
+- **PSA 10**: 16 sales, newest 2026-12-09 at $105
+- **PSA 9**: 15 sales, newest 2026-11-15 at $21
+- **PSA 8**: 3 sales, newest 2026-04-21 at $44
+- **PSA 7**: 1 sale, newest 2025-04-29 at $22
+- **PSA 6**: 2 sales, newest 2026-10-04 at $16
+- **CGC 10**: 2 sales, newest 2026-04-12 at $26
+- **CGC 9**: 1 sale, newest 2026-12-04 at $25
+- **CGC Pristine 10**: 9 sales, newest 2026-11-24 at $125
 
 ## 2013 Pokémon Hanafuda (2013) Japanese April Ninetales/Persian
 `ninetales-persian-japanese-hanafuda-2013` · checked 2026-12-21 · https://alt.xyz/itm/3e78663f-7ed1-48cb-80ef-31889366dca9/sold, https://alt.xyz/itm/0018d6d5-ca23-4326-8ce1-7bf64b0ea088/sold
@@ -88148,10 +88155,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 12 sales, newest 2026-11-24 at $115
 
 ## 2013 Pokémon Hanafuda Japanese March Nidoran
-`nidoran-japanese-hanafuda` · checked 2026-12-20 · https://alt.xyz/itm/908a7ff4-8e01-4377-92a8-da414eae00d9/sold
+`nidoran-japanese-hanafuda` · checked 2026-12-21 · https://alt.xyz/itm/908a7ff4-8e01-4377-92a8-da414eae00d9/sold, https://alt.xyz/itm/4313f6ea-fd4d-450a-b6d7-7e1689289a37/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-13 at $139
-- **PSA 9**: 1 sale, newest 2026-11-15 at $72
+- **PSA 10**: 16 sales, newest 2026-12-13 at $139
+- **PSA 9**: 15 sales, newest 2026-11-15 at $72
+- **PSA 8**: 5 sales, newest 2025-02-24 at $30
+- **PSA 7**: 2 sales, newest 2025-04-29 at $30
+- **CGC 10**: 6 sales, newest 2026-04-22 at $100
+- **CGC 8.5**: 1 sale, newest 2026-05-17 at $22
+- **BGS 9**: 1 sale, newest 2022-04-14 at $21
+- **CGC Pristine 10**: 9 sales, newest 2026-11-29 at $200
 
 ## 2013 Pokémon Hanafuda Japanese November Tangela
 `tangela-japanese-hanafuda` · checked 2026-12-20 · https://alt.xyz/itm/034aa30e-ea83-4118-abae-4b2fc80917ab/sold
