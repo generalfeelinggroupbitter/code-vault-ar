@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 452238 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 452269 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -89643,11 +89643,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 2 sales, newest 2026-10-25 at $500
 
 ## 2014 Phantom Gate - Xy4 Japanese Gengar Ex #33
-`gengar-ex-japanese-phantom-gate-xy4-33` · checked 2026-12-20 · https://alt.xyz/itm/a94ad73d-6ea7-458a-ad40-02e8d22afb6e/sold
+`gengar-ex-japanese-phantom-gate-xy4-33` · checked 2026-12-22 · https://alt.xyz/itm/a94ad73d-6ea7-458a-ad40-02e8d22afb6e/sold, https://alt.xyz/itm/71d4b8a6-036c-4cfd-9cfc-413ba3b95793/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-28 at $680
-- **PSA 9**: 1 sale, newest 2026-10-11 at $167
-- **PSA 8**: 1 sale, newest 2026-12-18 at $120
+- **PSA 10**: 10 sales, newest 2026-11-28 at $680
+- **PSA 9**: 3 sales, newest 2026-10-11 at $167
+- **PSA 8**: 2 sales, newest 2026-12-18 at $120
+- **PSA 4**: 1 sale, newest 2026-02-02 at $29
+- **CGC 8.5**: 1 sale, newest 2026-03-18 at $171
 
 ## 2014 Phantom Gate Japanese 1st Edition Manectric Ex #89
 `manectric-ex-japanese-phantom-gate-1st-edition-89` · checked 2026-12-20 · https://alt.xyz/itm/1aa2ecd0-8ba9-436d-aea4-9c059de697b9/sold
@@ -93139,9 +93141,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 1 sale, newest 2026-08-30 at $909
 
 ## 2014 Star Pokémon XY Black Promos Mudkip/(Hoenn Collection) P #XY38
-`mudkip-hoenn-collection-p-star-promo-xy38` · checked 2026-12-20 · https://alt.xyz/itm/a6681244-4939-4bd9-ae94-5d6124613472/sold
+`mudkip-hoenn-collection-p-star-promo-xy38` · checked 2026-12-22 · https://alt.xyz/itm/a6681244-4939-4bd9-ae94-5d6124613472/sold, https://alt.xyz/itm/c3ffb3b6-3f36-4d6e-8c33-f2082d58d127/sold
 
-- **BGS 8.5**: 2 sales, newest 2026-10-18 at $680
+- **PSA 10**: 1 sale, newest 2026-11-15 at $43,200
+- **PSA 9**: 2 sales, newest 2026-09-07 at $1,225
+- **PSA 8**: 1 sale, newest 2023-03-15 at $11
+- **PSA 7**: 1 sale, newest 2024-06-29 at $10
+- **PSA 6**: 2 sales, newest 2026-12-14 at $148
+- **PSA 5**: 2 sales, newest 2021-10-12 at $15
+- **PSA 3**: 1 sale, newest 2026-11-29 at $56
+- **PSA 1**: 1 sale, newest 2026-11-19 at $57
+- **CGC 8**: 3 sales, newest 2026-11-07 at $495
+- **CGC Authentic**: 5 sales, newest 2026-10-14 at $100
 
 ## 2014 Star Pokémon XY Black Promos Pansear (Fates Collide Single Pack Blister) P #XY131
 `pansear-fates-collide-single-pack-blister-p-star-promo-xy131` · checked 2026-12-20 · https://alt.xyz/itm/570063d0-3355-4b44-b625-b1c589dd22c2/sold
