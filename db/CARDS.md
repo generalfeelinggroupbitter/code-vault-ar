@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 450615 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 450735 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -89614,11 +89614,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 2 sales, newest 2026-10-31 at $75
 
 ## 2014 Phantom Forces English M Manectric Ex #24
-`m-manectric-ex-phantom-forces-24` · checked 2026-12-20 · https://alt.xyz/itm/1cc37e34-5c47-4020-9517-9245cdc01c2b/sold
+`m-manectric-ex-phantom-forces-24` · checked 2026-12-22 · https://alt.xyz/itm/1cc37e34-5c47-4020-9517-9245cdc01c2b/sold, https://alt.xyz/itm/01a95d29-b111-4182-896a-17ecfdec2531/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-18 at $1,050
-- **PSA 9**: 3 sales, newest 2026-11-08 at $59
+- **PSA 10**: 14 sales, newest 2026-10-26 at $1,400
+- **PSA 9**: 14 sales, newest 2026-12-04 at $70
+- **PSA 8**: 11 sales, newest 2026-06-25 at $29
+- **PSA 7**: 4 sales, newest 2026-11-19 at $12
+- **PSA 6**: 3 sales, newest 2026-03-21 at $11
+- **PSA 3**: 1 sale, newest 2025-09-30 at $18
+- **PSA 2**: 1 sale, newest 2026-09-21 at $18
+- **PSA 1**: 1 sale, newest 2026-07-04 at $50
 - **CGC 10**: 1 sale, newest 2026-09-22 at $150
+- **CGC 9**: 2 sales, newest 2025-12-11 at $34
+- **CGC 8.5**: 5 sales, newest 2026-11-08 at $18
+- **CGC 8**: 1 sale, newest 2026-08-16 at $8
+- **CGC 7**: 1 sale, newest 2024-12-27 at $30
+- **CGC 5**: 1 sale, newest 2026-05-03 at $8
+- **CGC 7.5**: 2 sales, newest 2026-09-22 at $10
 
 ## 2014 Phantom Gate - Xy4 Japanese 1st Edition Florges Ex #92
 `florges-ex-japanese-phantom-gate-xy4-1st-edition-92` · checked 2026-12-20 · https://alt.xyz/itm/9395b0a5-4201-4188-8c2a-e8d0cb361b50/sold
@@ -92131,13 +92143,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-10-05 at $90
 
 ## 2014 Pokémon XY Promo Arceus #XY197
-`arceus-promo-xy197` · checked 2026-12-20 · https://alt.xyz/itm/15c3d2ad-fa7f-4695-8221-bf9ad5cfe1ca/sold
+`arceus-promo-xy197` · checked 2026-12-22 · https://alt.xyz/itm/15c3d2ad-fa7f-4695-8221-bf9ad5cfe1ca/sold, https://alt.xyz/itm/23731c8c-d6aa-4587-8ea5-cfa103c8c715/sold
 
-- **PSA 9**: 5 sales, newest 2026-10-26 at $1,078
-- **PSA 8**: 1 sale, newest 2026-10-04 at $180
-- **CGC 10**: 1 sale, newest 2026-11-22 at $670
+- **PSA 10**: 1 sale, newest 2022-07-28 at $410
+- **PSA 9**: 15 sales, newest 2026-10-26 at $1,078
+- **PSA 8**: 14 sales, newest 2026-10-04 at $180
+- **PSA 7**: 5 sales, newest 2024-04-28 at $15
+- **PSA 6**: 1 sale, newest 2024-01-07 at $10
+- **PSA 5**: 1 sale, newest 2026-10-05 at $50
+- **PSA 4**: 2 sales, newest 2024-04-28 at $9
+- **CGC 10**: 10 sales, newest 2026-11-22 at $670
+- **CGC 9.5**: 3 sales, newest 2026-04-15 at $45
 - **CGC 9**: 1 sale, newest 2026-10-06 at $450
-- **CGC 8.5**: 3 sales, newest 2026-11-16 at $97
+- **CGC 8.5**: 8 sales, newest 2026-11-16 at $97
+- **CGC 7**: 1 sale, newest 2026-11-03 at $39
+- **CGC 6**: 1 sale, newest 2025-10-10 at $20
+- **CGC 7.5**: 1 sale, newest 2025-08-04 at $11
+- **CGC Authentic**: 10 sales, newest 2026-11-30 at $14
 
 ## 2014 Pokémon XY Promo Black Star Evolutions Holo Single Pack Blisters Weezing #XY163
 `weezing-star-evolutions-promo-holo-xy163` · checked 2026-12-21 · https://alt.xyz/itm/538ce64e-80dc-4f4f-9e22-6cb8859ce5cd/sold, https://alt.xyz/itm/ecdee8c5-7146-49bf-a1fd-a20af2d21199/sold

@@ -11763,3 +11763,5 @@ full-art-trevenant-ex-japanese-gaia-volcano-71 | ONEREAD-DONE | 2026-12-21 | rep
 darkrai-star-promo-xy22 | ONEREAD-DONE | 2026-12-21 | replaced 6 sales (last 12 months + Alt's span per grade) with 46 from Alt; pop 23 grades
 xerneas-ex-97 | ONEREAD-DONE | 2026-12-22 | replaced 8 sales (last 12 months + Alt's span per grade) with 67 from Alt; pop 15 grades
 heracross-japanese-rising-fist-xy3-1st-edition-97 | ONEREAD-DONE | 2026-12-22 | replaced 6 sales (last 12 months + Alt's span per grade) with 35 from Alt; pop 14 grades
+arceus-promo-xy197 | ONEREAD-DONE | 2026-12-22 | replaced 11 sales (last 12 months + Alt's span per grade) with 74 from Alt; pop 27 grades
+m-manectric-ex-phantom-forces-24 | ONEREAD-DONE | 2026-12-22 | replaced 5 sales (last 12 months + Alt's span per grade) with 62 from Alt; pop 26 grades
