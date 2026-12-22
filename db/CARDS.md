@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 477899 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 477931 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -99901,9 +99901,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 2 sales, newest 2022-04-06 at $150
 
 ## 2015 Pokémon XY Double Mega Break Set Aerodactyl Ex #182XYP
-`aerodactyl-ex-double-mega-break-set-182` · checked 2026-12-20 · https://alt.xyz/itm/1b9ab037-930d-42f1-a728-4d8977073ad0/sold
+`aerodactyl-ex-double-mega-break-set-182` · checked 2026-12-22 · https://alt.xyz/itm/1b9ab037-930d-42f1-a728-4d8977073ad0/sold, https://alt.xyz/itm/51fd8151-df2c-484e-a243-d46d4f472156/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-10 at $119
+- **PSA 10**: 16 sales, newest 2026-10-10 at $119
+- **PSA 9**: 2 sales, newest 2026-09-06 at $23
+- **PSA 8**: 1 sale, newest 2026-05-14 at $15
+- **CGC 9**: 1 sale, newest 2026-03-29 at $10
+- **CGC 8.5**: 1 sale, newest 2026-06-28 at $13
+- **CGC Pristine 10**: 6 sales, newest 2026-07-25 at $85
 
 ## 2015 Pokémon XY Double Mega Break Set Aerodactyl Spirit Link #187XYP
 `aerodactyl-spirit-link-double-mega-break-set-187` · checked 2026-12-22 · https://alt.xyz/itm/da778b1d-e8f8-4987-a235-23e86d4effba/sold, https://alt.xyz/itm/ac4c8c3a-6c73-4dc4-96cb-4263cd1cb0df/sold
@@ -100690,11 +100695,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-11-02 at $10
 
 ## 2015 Pokémon XY Primal Clash Reverse Holo Kyogre Spirit Link #132
-`kyogre-spirit-link-primal-clash-reverse-holo-132` · checked 2026-12-20 · https://alt.xyz/itm/f7cd3ae5-dfa0-4af0-bba3-9ecdd4e0b0f0/sold
+`kyogre-spirit-link-primal-clash-reverse-holo-132` · checked 2026-12-22 · https://alt.xyz/itm/f7cd3ae5-dfa0-4af0-bba3-9ecdd4e0b0f0/sold, https://alt.xyz/itm/a6020ea9-6a4c-45e7-9e2b-99b8846dbf50/sold
 
-- **PSA 9**: 1 sale, newest 2026-11-08 at $119
+- **PSA 9**: 3 sales, newest 2026-11-08 at $119
+- **PSA 8**: 2 sales, newest 2026-04-30 at $22
+- **CGC 10**: 1 sale, newest 2025-09-28 at $32
 - **CGC 9.5**: 1 sale, newest 2026-11-08 at $85
 - **CGC 9**: 1 sale, newest 2026-11-08 at $70
+- **CGC Authentic**: 3 sales, newest 2026-11-29 at $6
 
 ## 2015 Pokémon XY Primal Clash Reverse Holo Magcargo #24
 `magcargo-primal-clash-reverse-holo-24` · checked 2026-12-20 · https://alt.xyz/itm/77e172f2-74ce-43a0-85e3-e655308a5ea7/sold
