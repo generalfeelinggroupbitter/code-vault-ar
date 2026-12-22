@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 476130 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 476169 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -94921,9 +94921,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 4 sales, newest 2026-06-26 at $60
 
 ## 2015 Pokémon Bandit Ring Japanese 1st Edition Ampharos Ex #27
-`ampharos-ex-japanese-bandit-ring-1st-edition-27` · checked 2026-12-20 · https://alt.xyz/itm/c4bbdaf9-a1a9-4eef-80a1-8507a2c8c175/sold
+`ampharos-ex-japanese-bandit-ring-1st-edition-27` · checked 2026-12-22 · https://alt.xyz/itm/c4bbdaf9-a1a9-4eef-80a1-8507a2c8c175/sold, https://alt.xyz/itm/07c9b774-3771-4a57-8ab6-e1fad1950c97/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-13 at $80
+- **PSA 10**: 16 sales, newest 2026-12-13 at $80
+- **PSA 9**: 3 sales, newest 2025-01-12 at $20
+- **PSA 8**: 1 sale, newest 2026-09-14 at $27
+- **PSA 7**: 1 sale, newest 2024-12-20 at $3
+- **CGC 10**: 3 sales, newest 2025-09-17 at $13
+- **CGC 8.5**: 1 sale, newest 2026-09-14 at $12
 
 ## 2015 Pokémon Bandit Ring Japanese 1st Edition Ampharos Ex #85
 `ampharos-ex-japanese-bandit-ring-1st-edition-85` · checked 2026-12-22 · https://alt.xyz/itm/99b23620-ef6e-45ad-af17-9c5f718459cc/sold, https://alt.xyz/itm/2d17f03a-fe55-4385-9b45-a18930da6578/sold
@@ -95509,9 +95514,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 4 sales, newest 2026-03-29 at $91
 
 ## 2015 Pokémon Emerald Break 1st Edition Japanese Dratini #40
-`dratini-japanese-emerald-break-1st-edition-40` · checked 2026-12-20 · https://alt.xyz/itm/31638c16-1672-4fa8-af05-4e61288644c8/sold
+`dratini-japanese-emerald-break-1st-edition-40` · checked 2026-12-22 · https://alt.xyz/itm/31638c16-1672-4fa8-af05-4e61288644c8/sold, https://alt.xyz/itm/144667e8-d122-48fe-b439-1431f310a2a0/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-06 at $178
+- **PSA 10**: 14 sales, newest 2026-12-06 at $178
+- **PSA 9**: 2 sales, newest 2026-10-11 at $18
+- **PSA 8**: 3 sales, newest 2026-10-24 at $20
+- **CGC 9**: 4 sales, newest 2026-03-14 at $15
+- **CGC Pristine 10**: 3 sales, newest 2026-03-23 at $49
 
 ## 2015 Pokémon Emerald Break 1st Edition Japanese Dustox #8
 `dustox-japanese-emerald-break-1st-edition-8` · checked 2026-12-20 · https://alt.xyz/itm/662af0bd-9d38-4540-814a-621d4f07f4b3/sold
