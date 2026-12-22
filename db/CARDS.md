@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 468433 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 468531 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -94497,14 +94497,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 2 sales, newest 2026-04-05 at $7
 
 ## 2015 Breakthrough English M Glalie Ex #156
-`m-glalie-ex-breakthrough-156` · checked 2026-12-20 · https://alt.xyz/itm/fe1d38a2-24b5-4f37-b47e-130b0b6fe4ec/sold
+`m-glalie-ex-breakthrough-156` · checked 2026-12-22 · https://alt.xyz/itm/fe1d38a2-24b5-4f37-b47e-130b0b6fe4ec/sold, https://alt.xyz/itm/cb96caee-4304-44ea-969e-c3a7ef490e41/sold
 
-- **PSA 10**: 12 sales, newest 2026-12-15 at $820
-- **PSA 9**: 3 sales, newest 2026-11-03 at $175
-- **PSA 8**: 3 sales, newest 2026-11-08 at $57
-- **PSA 1**: 1 sale, newest 2026-11-17 at $85
-- **CGC 10**: 1 sale, newest 2026-10-16 at $306
-- **CGC 9**: 1 sale, newest 2026-10-13 at $90
+- **PSA 10**: 16 sales, newest 2026-12-15 at $820
+- **PSA 9**: 16 sales, newest 2026-12-20 at $81
+- **PSA 8**: 16 sales, newest 2026-11-13 at $50
+- **PSA 7**: 12 sales, newest 2026-10-25 at $25
+- **PSA 6**: 4 sales, newest 2026-11-08 at $28
+- **PSA 5**: 5 sales, newest 2026-12-05 at $18
+- **PSA 4**: 1 sale, newest 2026-02-20 at $16
+- **PSA 3**: 1 sale, newest 2026-06-13 at $10
+- **PSA 1**: 3 sales, newest 2026-12-06 at $44
+- **CGC 10**: 4 sales, newest 2026-10-16 at $306
+- **CGC 9**: 8 sales, newest 2026-11-22 at $22
+- **CGC 8.5**: 10 sales, newest 2026-11-28 at $24
+- **CGC 8**: 3 sales, newest 2026-11-10 at $100
+- **CGC 7**: 3 sales, newest 2026-08-02 at $13
+- **BGS 9.5**: 2 sales, newest 2025-06-24 at $330
+- **BGS 9**: 1 sale, newest 2025-09-14 at $77
+- **BGS 7.5**: 1 sale, newest 2026-04-27 at $30
+- **CGC 6.5**: 1 sale, newest 2026-06-28 at $13
+- **CGC 7.5**: 2 sales, newest 2026-10-18 at $10
+- **CGC Authentic**: 1 sale, newest 2026-09-06 at $7
+- **CGC Pristine 10**: 1 sale, newest 2026-04-12 at $350
+- **PSA 8.5**: 1 sale, newest 2022-01-22 at $22
 
 ## 2015 Emerald Break - Xy6 - Japanese Latios Spirit Link #074
 `latios-spirit-link-japanese-emerald-break-xy6-74` · checked 2026-12-20 · https://alt.xyz/itm/fced98c3-f460-434b-80d0-19cfb769e2d1/sold
@@ -96837,10 +96853,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-12-06 at $1,230
 
 ## 2015 Pokémon XY Ancient Origins Sableye-Reverse #44
-`sableye-reverse-ancient-origins-reverse-holo-44` · checked 2026-12-20 · https://alt.xyz/itm/ecce8f4a-abc9-4f67-9ce9-df1db34330a2/sold
+`sableye-reverse-ancient-origins-reverse-holo-44` · checked 2026-12-22 · https://alt.xyz/itm/ecce8f4a-abc9-4f67-9ce9-df1db34330a2/sold, https://alt.xyz/itm/4415442d-7724-41d2-a33a-307d4bd08e06/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-12 at $1,265
-- **PSA 9**: 1 sale, newest 2026-09-24 at $70
+- **PSA 10**: 4 sales, newest 2026-10-12 at $1,265
+- **PSA 9**: 3 sales, newest 2026-09-24 at $70
+- **PSA 7**: 1 sale, newest 2026-08-31 at $15
+- **PSA 6**: 1 sale, newest 2025-11-13 at $10
 
 ## 2015 Pokémon XY Ancient Origins Sceptile Ex #7
 `sceptile-ex-ancient-origins-7` · checked 2026-12-20 · https://alt.xyz/itm/8617b392-2df4-4899-a9f9-c0e0b70f1ddc/sold
