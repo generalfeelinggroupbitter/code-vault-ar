@@ -12317,3 +12317,5 @@ greninja-japanese-rage-of-broken-heavens-1st-edition-29 | ONEREAD-DONE | 2026-12
 black-kyurem-japanese-legendary-shine-collection-1st-edition-20 | ONEREAD-DONE | 2026-12-22 | replaced 29 sales (last 12 months + Alt's span per grade) with 77 from Alt; pop 29 grades
 gyarados-japanese-bandit-ring-1st-edition-20 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 58 from Alt; pop 15 grades
 dragonite-japanese-emerald-break-1st-edition-42 | ONEREAD-DONE | 2026-12-22 | replaced 9 sales (last 12 months + Alt's span per grade) with 32 from Alt; pop 13 grades
+primal-kyogre-ex-japanese-card-game-m-master-deck-speed-style-build-box-9 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 21 from Alt; pop 8 grades
+deoxys-japanese-emerald-break-1st-edition-29 | ONEREAD-DONE | 2026-12-22 | replaced 4 sales (last 12 months + Alt's span per grade) with 17 from Alt; pop 7 grades

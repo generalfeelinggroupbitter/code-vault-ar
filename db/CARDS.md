@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 473884 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 473915 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -95280,9 +95280,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-15 at $143
 
 ## 2015 Pokémon Card Game XY M Master Deck Speed Style Build Box Japanese Primal Kyogre Ex #009
-`primal-kyogre-ex-japanese-card-game-m-master-deck-speed-style-build-box-9` · checked 2026-12-20 · https://alt.xyz/itm/5af9752a-2433-4316-b835-141908e6cd7e/sold
+`primal-kyogre-ex-japanese-card-game-m-master-deck-speed-style-build-box-9` · checked 2026-12-22 · https://alt.xyz/itm/5af9752a-2433-4316-b835-141908e6cd7e/sold, https://alt.xyz/itm/d0a54468-61c7-4a77-9ed8-c0df87cb3804/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-08 at $214
+- **PSA 10**: 16 sales, newest 2026-12-08 at $214
+- **PSA 9**: 3 sales, newest 2026-01-23 at $59
+- **PSA 7**: 1 sale, newest 2025-02-26 at $8
+- **PSA 5**: 1 sale, newest 2023-11-16 at $12
 
 ## 2015 Pokémon Card Game XY M Master Deck Speed Style Build Box Japanese Sceptile #003
 `sceptile-japanese-card-game-m-master-deck-speed-style-build-box-3` · checked 2026-12-20 · https://alt.xyz/itm/ad369cd8-da88-431b-b507-7ea690f23648/sold
@@ -95363,10 +95366,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-19 at $195
 
 ## 2015 Pokémon Emerald Break 1st Edition Japanese Deoxys #29
-`deoxys-japanese-emerald-break-1st-edition-29` · checked 2026-12-20 · https://alt.xyz/itm/1e48804f-f281-4f30-8626-0ca880dc9a84/sold
+`deoxys-japanese-emerald-break-1st-edition-29` · checked 2026-12-22 · https://alt.xyz/itm/1e48804f-f281-4f30-8626-0ca880dc9a84/sold, https://alt.xyz/itm/1027e3a2-880d-41f9-98db-b42bb2de7dba/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-14 at $219
-- **PSA 9**: 1 sale, newest 2026-12-08 at $76
+- **CGC 10**: 5 sales, newest 2026-12-15 at $40
+- **CGC 9.5**: 1 sale, newest 2026-12-15 at $8
+- **CGC 9**: 6 sales, newest 2026-11-03 at $32
+- **CGC 8**: 1 sale, newest 2023-09-17 at $10
+- **CGC Pristine 10**: 4 sales, newest 2026-07-11 at $75
 
 ## 2015 Pokémon Emerald Break 1st Edition Japanese Dragonite #42
 `dragonite-japanese-emerald-break-1st-edition-42` · checked 2026-12-22 · https://alt.xyz/itm/6ca239eb-ca2a-4344-90d2-057c94406265/sold, https://alt.xyz/itm/adfd566d-6460-4569-9912-a209f0bc04e2/sold
