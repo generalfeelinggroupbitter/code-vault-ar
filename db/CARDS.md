@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 490552 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 490600 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -91536,11 +91536,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-09-13 at $159
 
 ## 2014 Pokémon XY Black Star Promo Furious Fists-Staff Machamp #XY13
-`machamp-star-promo-staff-xy13` · checked 2026-12-20 · https://alt.xyz/itm/515d923f-42ab-409a-a5ee-56f210b118dd/sold
+`machamp-star-promo-staff-xy13` · checked 2026-12-23 · https://alt.xyz/itm/515d923f-42ab-409a-a5ee-56f210b118dd/sold, https://alt.xyz/itm/0d5c88b2-ea87-4843-960f-cf8c29eb5181/sold
 
-- **PSA 9**: 3 sales, newest 2026-12-02 at $861
-- **PSA 8**: 2 sales, newest 2026-12-14 at $288
-- **CGC 8.5**: 1 sale, newest 2026-09-30 at $250
+- **PSA 10**: 1 sale, newest 2025-08-31 at $1,075
+- **PSA 9**: 8 sales, newest 2026-12-02 at $861
+- **PSA 8**: 7 sales, newest 2026-12-14 at $288
+- **PSA 7**: 5 sales, newest 2026-04-02 at $100
+- **PSA 6**: 2 sales, newest 2026-09-14 at $160
+- **PSA 5**: 1 sale, newest 2024-07-10 at $35
+- **CGC 9**: 1 sale, newest 2026-04-12 at $275
+- **CGC 8.5**: 4 sales, newest 2026-09-30 at $250
+- **BGS 9**: 1 sale, newest 2026-09-19 at $425
+- **CGC 7.5**: 2 sales, newest 2026-09-13 at $174
 
 ## 2014 Pokémon XY Black Star Promo Greninja #XY24
 `greninja-star-promo-xy24` · checked 2026-12-21 · https://alt.xyz/itm/798ebeff-cb71-4a8a-a187-31dd752eab1b/sold, https://alt.xyz/itm/a74d6c30-4077-41f8-984f-7b418849b8e7/sold
@@ -92409,10 +92416,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 5 sales, newest 2026-11-28 at $85
 
 ## 2014 Pokémon XY Furious Fists Eevee-Reverse #80
-`eevee-reverse-furious-fists-reverse-holo-80` · checked 2026-12-20 · https://alt.xyz/itm/565571a7-108f-4e44-8ef7-5c9d166881fa/sold
+`eevee-reverse-furious-fists-reverse-holo-80` · checked 2026-12-23 · https://alt.xyz/itm/565571a7-108f-4e44-8ef7-5c9d166881fa/sold, https://alt.xyz/itm/df5b6e3f-14ea-4527-b256-75fbb0243172/sold
 
-- **PSA 8**: 1 sale, newest 2026-10-04 at $85
-- **PSA 7**: 1 sale, newest 2026-10-24 at $85
+- **PSA 10**: 2 sales, newest 2024-05-22 at $150
+- **PSA 9**: 8 sales, newest 2026-03-29 at $135
+- **PSA 8**: 7 sales, newest 2026-11-15 at $35
+- **PSA 7**: 3 sales, newest 2026-10-24 at $85
+- **PSA 6**: 3 sales, newest 2026-09-29 at $26
+- **PSA 5**: 1 sale, newest 2026-07-15 at $16
 
 ## 2014 Pokémon XY Furious Fists Heracross Ex #105
 `heracross-ex-furious-fists-105` · checked 2026-12-22 · https://alt.xyz/itm/d065a86f-e7d4-4338-9c7e-667b8bd3fefb/sold, https://alt.xyz/itm/bcc284cf-06c8-45fe-a95b-16c3065739e0/sold
