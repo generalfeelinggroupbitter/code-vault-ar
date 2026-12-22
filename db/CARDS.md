@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 479477 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 479485 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -96075,9 +96075,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-06-21 at $125
 
 ## 2015 Pokémon Japanese XY Emerald Break Zapdos #21
-`zapdos-japanese-emerald-break-21` · checked 2026-12-20 · https://alt.xyz/itm/fe2b15d1-3b1b-4c66-8e6e-afe441737f4a/sold
+`zapdos-japanese-emerald-break-21` · checked 2026-12-22 · https://alt.xyz/itm/fe2b15d1-3b1b-4c66-8e6e-afe441737f4a/sold, https://alt.xyz/itm/84ed0863-c613-4f70-aace-3a201f815338/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-21 at $88
+- **PSA 10**: 8 sales, newest 2026-11-21 at $88
+- **PSA 9**: 2 sales, newest 2026-05-03 at $18
 
 ## 2015 Pokémon Japanese XY Promo Aurorus Ex #168
 `aurorus-ex-japanese-promo-168` · checked 2026-12-22 · https://alt.xyz/itm/ab330665-d9f2-4027-a1c9-25576d4f215d/sold, https://alt.xyz/itm/547b27d6-6155-4133-b32c-0a52c07320f8/sold
