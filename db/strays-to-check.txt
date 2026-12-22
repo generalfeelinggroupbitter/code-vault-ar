@@ -3086,3 +3086,5 @@ gengar-generations-reverse-holo-35 | PSA 1 | $33 | 2024-01-28 | Alt-reported eBa
 gengar-generations-reverse-holo-35 | PSA 10 | $125 | 2023-05-22 | Alt-reported eBay (best offer) | grade median $2,607 | OPEN
 okuge-sama-maiko-han-japanese-221 | PSA 7 | $43 | 2024-10-28 | Alt-reported eBay (best offer) | grade median $188 | OPEN
 shaymin-star-promo-xy115 | CGC 8 | $6 | 2023-11-22 | Alt-reported eBay (auction) | grade median $57 | OPEN
+luigi-pikachu-japanese-break-promo-296 | CGC Pristine 10 | $3,216 | 2024-07-15 | Alt-reported eBay (auction) | grade median $13,434 | OPEN
+luigi-pikachu-japanese-break-promo-296 | PSA 6 | $475 | 2021-05-11 | Alt-reported eBay (auction) | grade median $3,000 | OPEN

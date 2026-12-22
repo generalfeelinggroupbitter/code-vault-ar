@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 493787 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 493959 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -104996,17 +104996,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 8.5**: 1 sale, newest 2026-10-04 at $195
 
 ## 2016 Pokémon XY Black Star Promo Shiny Mega Holo Gyarados #XY109
-`gyarados-star-promo-holo-xy109` · checked 2026-12-22 · https://alt.xyz/itm/9bfd8724-a875-4d7c-870d-3782b98b57fa/sold
+`gyarados-star-promo-holo-xy109` · checked 2026-12-23 · https://alt.xyz/itm/9bfd8724-a875-4d7c-870d-3782b98b57fa/sold, https://alt.xyz/itm/4cc9e6d7-ee3a-41eb-aed5-bd1932c5b0bc/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-22 at $13,200
-- **PSA 9**: 6 sales, newest 2026-12-07 at $1,025
-- **PSA 8**: 14 sales, newest 2026-12-14 at $310
-- **PSA 7**: 7 sales, newest 2026-12-13 at $140
-- **PSA 6**: 3 sales, newest 2026-11-04 at $128
-- **PSA 1**: 1 sale, newest 2026-10-12 at $180
-- **CGC 9**: 1 sale, newest 2026-10-12 at $400
-- **CGC 8.5**: 1 sale, newest 2026-10-10 at $185
-- **BGS 9**: 1 sale, newest 2026-10-12 at $999
+- **PSA 10**: 15 sales, newest 2026-11-22 at $13,200
+- **PSA 9**: 16 sales, newest 2026-12-07 at $1,025
+- **PSA 8**: 16 sales, newest 2026-12-14 at $310
+- **PSA 7**: 16 sales, newest 2026-12-13 at $140
+- **PSA 6**: 15 sales, newest 2026-12-07 at $83
+- **PSA 5**: 5 sales, newest 2026-08-07 at $81
+- **PSA 4**: 1 sale, newest 2024-07-23 at $28
+- **PSA 2**: 1 sale, newest 2026-07-23 at $50
+- **PSA 1**: 2 sales, newest 2026-10-12 at $180
+- **CGC 9**: 6 sales, newest 2026-10-12 at $400
+- **CGC 8.5**: 5 sales, newest 2026-10-10 at $185
+- **CGC 8**: 4 sales, newest 2026-12-13 at $98
+- **CGC 7**: 2 sales, newest 2026-11-15 at $82
+- **BGS 9**: 3 sales, newest 2026-10-12 at $999
+- **BGS 8**: 1 sale, newest 2026-11-08 at $108
+- **BGS 6**: 2 sales, newest 2023-07-08 at $11
+- **CGC 4.5**: 1 sale, newest 2025-01-05 at $15
+- **CGC 5.5**: 1 sale, newest 2024-03-17 at $7
+- **CGC 6**: 3 sales, newest 2026-12-16 at $45
 - **CGC 7.5**: 1 sale, newest 2026-11-09 at $138
 
 ## 2016 Pokémon XY Black Star Promo Steam Siege Blisters Holo Floette #XY139
@@ -105260,15 +105270,33 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 5 sales, newest 2026-11-17 at $265
 
 ## 2016 Pokémon XY Break Promo Japanese Black Star Promo Special Box Luigi Pikachu #296
-`luigi-pikachu-japanese-break-promo-296` · checked 2026-12-22 · https://alt.xyz/itm/0bdaf895-a329-48a7-8626-0aa95db31a15/sold
+`luigi-pikachu-japanese-break-promo-296` · checked 2026-12-23 · https://alt.xyz/itm/0bdaf895-a329-48a7-8626-0aa95db31a15/sold, https://alt.xyz/itm/6ed46d04-81b3-48c6-b86d-c4cecd47e8c4/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-14 at $17,000
-- **PSA 9**: 16 sales, newest 2026-12-06 at $6,700
-- **PSA 8**: 5 sales, newest 2026-11-29 at $5,308
-- **PSA 1**: 1 sale, newest 2026-10-29 at $4,732
-- **BGS 10**: 2 sales, newest 2026-11-29 at $18,000
-- **BGS 9.5**: 3 sales, newest 2026-11-10 at $13,000
-- **BGS 9**: 1 sale, newest 2026-10-08 at $7,800
+- **PSA 9**: 12 sales, newest 2026-12-06 at $8,100
+- **PSA 8**: 15 sales, newest 2026-11-29 at $5,308
+- **PSA 7**: 7 sales, newest 2026-03-13 at $4,670
+- **PSA 6**: 7 sales, newest 2026-05-25 at $6,600
+- **PSA 5**: 1 sale, newest 2023-12-20 at $1,500
+- **PSA 4**: 1 sale, newest 2025-05-02 at $2,100
+- **PSA 3**: 1 sale, newest 2021-11-22 at $205
+- **PSA 1**: 4 sales, newest 2026-10-29 at $4,732
+- **CGC 10**: 13 sales, newest 2026-08-16 at $9,100
+- **CGC 9.5**: 1 sale, newest 2025-11-02 at $3,900
+- **CGC 9**: 1 sale, newest 2026-04-19 at $7,988
+- **CGC 8**: 1 sale, newest 2025-03-02 at $1,890
+- **BGS 10**: 15 sales, newest 2026-11-29 at $18,000
+- **BGS 9.5**: 16 sales, newest 2026-11-10 at $13,000
+- **BGS 9**: 8 sales, newest 2026-10-08 at $7,800
+- **BGS 3**: 1 sale, newest 2024-11-30 at $1,166
+- **BGS Black Label 10**: 2 sales, newest 2025-11-23 at $216,000
+- **CGC 6**: 1 sale, newest 2026-09-10 at $6,000
+- **CGC Pristine 10**: 8 sales, newest 2026-08-09 at $12,627
+- **PSA 8.5**: 1 sale, newest 2026-04-19 at $6,600
+- **PSA Authentic**: 2 sales, newest 2022-12-18 at $2,190
+- **SGC 9**: 1 sale, newest 2023-07-12 at $1,500
+- **SGC 9.5**: 1 sale, newest 2023-04-27 at $1,700
+- **TAG 6**: 1 sale, newest 2026-10-15 at $5,520
 
 ## 2016 Pokémon XY Break Promo Japanese Special Pack Holo Pikachu Libre #247
 `pikachu-libre-japanese-break-promo-holo-247` · checked 2026-12-22 · https://alt.xyz/itm/e73fa561-d740-4243-be9a-5c5acedaae3f/sold
