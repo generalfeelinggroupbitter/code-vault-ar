@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 517294 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 517326 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -103042,11 +103042,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 11 sales, newest 2026-12-17 at $183
 
 ## 2016 Expansion Pack 20th Anniversary - Cp6 Japanese 1st Edition M Blastoise Ex #93
-`m-blastoise-ex-japanese-expansion-pack-20th-anniversary-cp6-1st-edition-93` · checked 2026-12-22 · https://alt.xyz/itm/1029035f-2eaf-4f87-afe5-5fd84e353540/sold
+`m-blastoise-ex-japanese-expansion-pack-20th-anniversary-cp6-1st-edition-93` · checked 2026-12-23 · https://alt.xyz/itm/1029035f-2eaf-4f87-afe5-5fd84e353540/sold, https://alt.xyz/itm/cf959994-fad5-40cf-b3cc-3d7c2aa00594/sold
 
-- **PSA 10**: 9 sales, newest 2026-11-22 at $376
-- **PSA 9**: 1 sale, newest 2026-10-07 at $308
-- **CGC 10**: 1 sale, newest 2026-12-15 at $430
+- **PSA 10**: 16 sales, newest 2026-11-22 at $376
+- **PSA 9**: 12 sales, newest 2026-10-07 at $308
+- **PSA 7**: 1 sale, newest 2025-12-05 at $95
+- **CGC 10**: 2 sales, newest 2026-12-15 at $430
+- **CGC 9**: 1 sale, newest 2024-06-17 at $130
+- **BGS 10**: 1 sale, newest 2026-08-21 at $1,463
+- **BGS 9.5**: 3 sales, newest 2026-05-25 at $331
+- **CGC 7.5**: 1 sale, newest 2024-09-29 at $62
+- **CGC Pristine 10**: 4 sales, newest 2026-10-18 at $630
 
 ## 2016 Expansion Pack 20th Anniversary - Cp6 Japanese 1st Edition Starmie Break #30
 `starmie-break-japanese-expansion-pack-20th-anniversary-cp6-1st-edition-30` · checked 2026-12-22 · https://alt.xyz/itm/b6345140-209a-4900-a893-da56259771b3/sold
@@ -103951,9 +103957,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-10-04 at $455
 
 ## 2016 Pokémon Japanese XY Cruel Traitor Full Art/M Gardevoir Ex #57
-`full-art-m-gardevoir-ex-japanese-cruel-traitor-57` · checked 2026-12-22 · https://alt.xyz/itm/cc5a4dea-c6c3-4e48-aefd-30aeb01567e0/sold
+`full-art-m-gardevoir-ex-japanese-cruel-traitor-57` · checked 2026-12-23 · https://alt.xyz/itm/cc5a4dea-c6c3-4e48-aefd-30aeb01567e0/sold, https://alt.xyz/itm/005ecbc2-f6ba-47ca-92de-7c511866d1d0/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-05 at $826
+- **PSA 10**: 4 sales, newest 2026-12-05 at $826
 
 ## 2016 Pokémon Japanese XY Cruel Traitor Full Art/Magearna Ex #55
 `full-art-magearna-ex-japanese-cruel-traitor-55` · checked 2026-12-22 · https://alt.xyz/itm/c24a953b-5b6b-4b3c-96d5-c67eda7e6582/sold
