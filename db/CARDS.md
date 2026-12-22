@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 506683 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 506868 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -106081,18 +106081,44 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-12-17 at $300
 
 ## 2016 Pokémon XY Breakpoint M Gyarados Ex #115
-`m-gyarados-ex-breakpoint-115` · checked 2026-12-22 · https://alt.xyz/itm/e227d080-1f9e-49e3-a55d-abd3cd66b506/sold
+`m-gyarados-ex-breakpoint-115` · checked 2026-12-23 · https://alt.xyz/itm/e227d080-1f9e-49e3-a55d-abd3cd66b506/sold, https://alt.xyz/itm/3055472a-a769-4ef3-98d8-ccfbd2906101/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-21 at $1,625
+- **PSA 10**: 14 sales, newest 2026-12-21 at $1,625
 - **PSA 9**: 16 sales, newest 2026-12-21 at $203
-- **PSA 8**: 16 sales, newest 2026-12-15 at $145
-- **PSA 1**: 2 sales, newest 2026-11-12 at $120
-- **CGC 10**: 1 sale, newest 2026-10-05 at $600
-- **CGC 9.5**: 1 sale, newest 2026-11-15 at $141
-- **CGC 9**: 1 sale, newest 2026-10-22 at $200
-- **CGC 8.5**: 3 sales, newest 2026-11-12 at $138
-- **BGS 9.5**: 1 sale, newest 2026-11-15 at $564
-- **BGS 9**: 2 sales, newest 2026-10-28 at $330
+- **PSA 8**: 15 sales, newest 2026-12-20 at $110
+- **PSA 7**: 13 sales, newest 2026-12-08 at $83
+- **PSA 6**: 15 sales, newest 2026-12-15 at $90
+- **PSA 5**: 10 sales, newest 2026-11-08 at $68
+- **PSA 4**: 4 sales, newest 2026-10-22 at $70
+- **PSA 3**: 4 sales, newest 2026-04-11 at $39
+- **PSA 1**: 11 sales, newest 2026-11-12 at $120
+- **CGC 10**: 15 sales, newest 2026-10-05 at $600
+- **CGC 9.5**: 7 sales, newest 2026-11-15 at $141
+- **CGC 9**: 15 sales, newest 2026-12-16 at $105
+- **CGC 8.5**: 15 sales, newest 2026-11-12 at $138
+- **CGC 8**: 16 sales, newest 2026-11-12 at $85
+- **CGC 7**: 3 sales, newest 2026-10-18 at $76
+- **BGS 10**: 1 sale, newest 2026-05-10 at $2,575
+- **BGS 9.5**: 6 sales, newest 2026-11-15 at $564
+- **BGS 9**: 8 sales, newest 2026-10-28 at $330
+- **BGS 8.5**: 3 sales, newest 2025-10-08 at $200
+- **BGS 8**: 2 sales, newest 2026-09-13 at $121
+- **BGS 2**: 1 sale, newest 2025-05-03 at $40
+- **BGS Black Label 10**: 2 sales, newest 2026-08-06 at $12,245
+- **CGC 4.5**: 2 sales, newest 2026-07-25 at $40
+- **CGC 5.5**: 1 sale, newest 2025-08-10 at $51
+- **CGC 6**: 2 sales, newest 2026-12-13 at $49
+- **CGC 6.5**: 2 sales, newest 2026-11-30 at $55
+- **CGC 7.5**: 5 sales, newest 2026-08-30 at $84
+- **CGC Authentic**: 2 sales, newest 2026-10-10 at $81
+- **CGC Pristine 10**: 3 sales, newest 2026-07-27 at $1,700
+- **PSA 1.5**: 1 sale, newest 2026-07-31 at $105
+- **PSA Authentic**: 1 sale, newest 2026-04-02 at $240
+- **SGC 10**: 3 sales, newest 2026-02-15 at $280
+- **SGC 7**: 3 sales, newest 2026-12-08 at $27
+- **SGC 8**: 2 sales, newest 2024-07-24 at $17
+- **SGC 9**: 2 sales, newest 2025-12-12 at $150
+- **SGC 9.5**: 1 sale, newest 2022-03-02 at $35
 
 ## 2016 Pokémon XY Breakpoint M Gyarados Ex #27
 `m-gyarados-ex-breakpoint-27` · checked 2026-12-23 · https://alt.xyz/itm/417dbe8d-f85f-4325-9ae8-6fcf4efbb891/sold, https://alt.xyz/itm/68515987-b233-43bf-83ce-2eb1654b7e06/sold
@@ -106222,10 +106248,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 2 sales, newest 2026-11-08 at $140
 
 ## 2016 Pokémon XY Breakpoint Reverse Holo Gyarados Spirit Link #101
-`gyarados-spirit-link-breakpoint-reverse-holo-101` · checked 2026-12-22 · https://alt.xyz/itm/848a9938-9d16-41b3-af2c-def139f397f4/sold
+`gyarados-spirit-link-breakpoint-reverse-holo-101` · checked 2026-12-23 · https://alt.xyz/itm/848a9938-9d16-41b3-af2c-def139f397f4/sold, https://alt.xyz/itm/43c38301-1448-4971-bf0f-cfc9c4f80906/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-15 at $960
-- **PSA 9**: 2 sales, newest 2026-12-03 at $203
+- **PSA 10**: 3 sales, newest 2026-11-15 at $960
+- **PSA 9**: 10 sales, newest 2026-12-03 at $203
+- **PSA 8**: 2 sales, newest 2025-04-16 at $33
+- **PSA 7**: 1 sale, newest 2026-10-22 at $100
+- **PSA 6**: 1 sale, newest 2026-12-04 at $60
+- **CGC 9**: 1 sale, newest 2025-04-13 at $3
+- **CGC 8.5**: 1 sale, newest 2026-09-14 at $15
+- **CGC 8**: 1 sale, newest 2026-12-13 at $12
+- **CGC Authentic**: 2 sales, newest 2026-11-29 at $6
 
 ## 2016 Pokémon XY Breakpoint Reverse Holo Psyduck #16
 `psyduck-breakpoint-reverse-holo-16` · checked 2026-12-22 · https://alt.xyz/itm/94fc3b6c-49f2-45da-970b-f5fe22a4090b/sold

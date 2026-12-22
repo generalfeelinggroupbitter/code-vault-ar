@@ -3230,3 +3230,6 @@ scizor-ex-breakpoint-holo-76 | PSA 7 | $3 | 2024-08-31 | Alt-reported eBay (auct
 scizor-ex-breakpoint-holo-76 | PSA 5 | $1 | 2024-08-28 | Alt-reported eBay (auction) | grade median $10 | OPEN
 gyarados-ex-breakpoint-holo-26 | PSA 7 | $4 | 2025-03-22 | Alt-reported eBay (auction) | grade median $20 | OPEN
 volcarona-reverse-foil-steam-siege-reverse-holo-15 | PSA 9 | $7 | 2022-11-15 | Alt-reported eBay (auction) | grade median $31 | OPEN
+m-gyarados-ex-breakpoint-115 | CGC 8 | $16 | 2024-02-03 | Alt-reported eBay (auction) | grade median $86 | OPEN
+m-gyarados-ex-breakpoint-115 | CGC 8 | $21 | 2023-09-15 | Alt-reported eBay (auction) | grade median $86 | OPEN
+m-gyarados-ex-breakpoint-115 | PSA 5 | $12 | 2022-03-04 | Alt-reported eBay (auction) | grade median $63 | OPEN
