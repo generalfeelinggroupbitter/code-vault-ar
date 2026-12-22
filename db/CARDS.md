@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 471491 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 471549 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -94552,10 +94552,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2025-03-16 at $56
 
 ## 2015 Emerald Break - Xy6 Japanese Super Rare Holo Shaymin Ex #87
-`shaymin-ex-japanese-emerald-break-xy6-holo-87` · checked 2026-12-20 · https://alt.xyz/itm/59aea857-36e2-45a5-a477-1697d3407ddd/sold
+`shaymin-ex-japanese-emerald-break-xy6-holo-87` · checked 2026-12-22 · https://alt.xyz/itm/59aea857-36e2-45a5-a477-1697d3407ddd/sold, https://alt.xyz/itm/ebd63a7d-82c4-49b9-afc8-5691e2dc9b81/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-09 at $529
-- **CGC 10**: 1 sale, newest 2026-12-13 at $103
+- **PSA 10**: 15 sales, newest 2026-10-09 at $529
+- **PSA 9**: 8 sales, newest 2026-05-02 at $68
+- **PSA 7**: 1 sale, newest 2025-03-19 at $21
+- **PSA 6**: 1 sale, newest 2025-08-31 at $41
+- **CGC 10**: 2 sales, newest 2026-12-13 at $103
 
 ## 2015 Mcdonald's Collection 2015 English Confetti Holo Torchic #3
 `torchic-mcdonalds-collection-2015-holo-3` · checked 2026-12-22 · https://alt.xyz/itm/8081c98e-447d-4b99-9fcb-3b4793edbf23/sold, https://alt.xyz/itm/1096919c-955e-4954-9f5b-edf09ba6b965/sold
@@ -99101,10 +99104,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-11-05 at $50
 
 ## 2015 Pokémon XY Gym Promo Japanese All Night Party #139
-`all-night-party-japanese-gym-promo-139` · checked 2026-12-20 · https://alt.xyz/itm/d98caf07-6e77-468f-963a-59c0ff5b493d/sold
+`all-night-party-japanese-gym-promo-139` · checked 2026-12-22 · https://alt.xyz/itm/d98caf07-6e77-468f-963a-59c0ff5b493d/sold, https://alt.xyz/itm/cf891e74-30f2-4c71-88d2-9c3a8b4676b4/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-08 at $213
-- **PSA 9**: 3 sales, newest 2026-12-09 at $85
+- **PSA 10**: 15 sales, newest 2026-12-08 at $213
+- **PSA 9**: 16 sales, newest 2026-12-09 at $85
+- **PSA 8**: 11 sales, newest 2026-08-03 at $135
+- **PSA 7**: 4 sales, newest 2026-08-15 at $50
+- **CGC 10**: 2 sales, newest 2026-08-06 at $250
+- **CGC 9**: 3 sales, newest 2026-11-04 at $46
+- **CGC 8**: 1 sale, newest 2026-03-22 at $25
+- **BGS 10**: 1 sale, newest 2024-07-22 at $432
+- **CGC 7.5**: 1 sale, newest 2026-07-08 at $95
 
 ## 2015 Pokémon XY Hoopa Movie Commemoration Special Pack Japanese Holo Pikachu #156XYP
 `pikachu-japanese-hoopa-movie-commemoration-special-pack-holo-156` · checked 2026-12-22 · https://alt.xyz/itm/8a635f06-f12f-4ae3-a229-799fa3018a46/sold, https://alt.xyz/itm/8083b40d-edc9-4aa5-97eb-810dce7cde22/sold
