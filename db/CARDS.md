@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 471462 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 471491 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -96192,10 +96192,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-12-10 at $150
 
 ## 2015 Pokémon XY 6 Emerald Break Unlimited Japanese Shaymin Ex #87
-`shaymin-ex-japanese-6-emerald-break-87` · checked 2026-12-20 · https://alt.xyz/itm/f9d3863d-48e4-4d5b-a189-b592221cc6e6/sold
+`shaymin-ex-japanese-6-emerald-break-87` · checked 2026-12-22 · https://alt.xyz/itm/f9d3863d-48e4-4d5b-a189-b592221cc6e6/sold, https://alt.xyz/itm/ebd63a7d-82c4-49b9-afc8-5691e2dc9b81/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-08 at $537
-- **PSA 9**: 1 sale, newest 2026-11-18 at $141
+- **PSA 10**: 15 sales, newest 2026-10-09 at $529
+- **PSA 9**: 8 sales, newest 2026-05-02 at $68
+- **PSA 7**: 1 sale, newest 2025-03-19 at $21
+- **PSA 6**: 1 sale, newest 2025-08-31 at $41
+- **CGC 10**: 2 sales, newest 2026-12-13 at $103
 
 ## 2015 Pokémon XY 6 Emerald Break Unlimited Japanese Togekiss #39
 `togekiss-japanese-6-emerald-break-39` · checked 2026-12-20 · https://alt.xyz/itm/9179c399-1429-4c11-aead-4d5b41de4a01/sold
@@ -96250,9 +96253,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-12-17 at $50
 
 ## 2015 Pokémon XY 8 Red Flash Unlimited Japanese M Mewtwo Ex #28
-`m-mewtwo-ex-japanese-8-red-flash-28` · checked 2026-12-20 · https://alt.xyz/itm/083ba954-7381-44ea-a26a-ee15a243a52d/sold
+`m-mewtwo-ex-japanese-8-red-flash-28` · checked 2026-12-22 · https://alt.xyz/itm/083ba954-7381-44ea-a26a-ee15a243a52d/sold, https://alt.xyz/itm/368f899f-b2b5-4413-8b96-496bc5770adc/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-10 at $220
+- **PSA 10**: 6 sales, newest 2026-11-10 at $220
+- **PSA 8**: 1 sale, newest 2026-06-30 at $111
+- **PSA 7**: 1 sale, newest 2026-11-22 at $47
 
 ## 2015 Pokémon XY Ancient Origins Ampharos Ex #27
 `ampharos-ex-ancient-origins-27` · checked 2026-12-20 · https://alt.xyz/itm/95fe7681-f77c-4b0f-a3e9-8537a153e222/sold
