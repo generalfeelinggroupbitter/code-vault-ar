@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 478738 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 478823 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -96684,9 +96684,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-02-04 at $60
 
 ## 2015 Pokémon Red Flash 1st Edition Japanese Marowak Break #36
-`marowak-break-japanese-red-flash-1st-edition-36` · checked 2026-12-20 · https://alt.xyz/itm/23a85d32-4b0a-4ad5-b0bb-f22552d7ba7f/sold
+`marowak-break-japanese-red-flash-1st-edition-36` · checked 2026-12-22 · https://alt.xyz/itm/23a85d32-4b0a-4ad5-b0bb-f22552d7ba7f/sold, https://alt.xyz/itm/b9fbc7d6-589e-42b1-98ed-d8613806d497/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-15 at $69
+- **PSA 10**: 16 sales, newest 2026-12-15 at $69
+- **PSA 9**: 4 sales, newest 2026-10-18 at $42
+- **PSA 8**: 1 sale, newest 2026-02-15 at $16
+- **PSA 7**: 3 sales, newest 2026-11-30 at $30
+- **CGC 10**: 2 sales, newest 2026-11-02 at $35
+- **CGC 9**: 1 sale, newest 2026-09-20 at $10
+- **CGC 8.5**: 1 sale, newest 2025-06-22 at $7
+- **CGC 8**: 5 sales, newest 2026-07-05 at $17
+- **CGC Pristine 10**: 5 sales, newest 2026-07-24 at $96
 
 ## 2015 Pokémon Red Flash 1st Edition Japanese Mewtwo Spirit Link #57
 `mewtwo-spirit-link-japanese-red-flash-1st-edition-57` · checked 2026-12-22 · https://alt.xyz/itm/f538b6a6-4ae1-42c5-b386-76e92cdcb5c8/sold, https://alt.xyz/itm/5cfa69a7-bcf6-4fa4-b3e4-af860d72e99e/sold
@@ -99368,9 +99376,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-05-01 at $100
 
 ## 2015 Pokémon XY Breakthrough Russian Pikachu #48
-`pikachu-breakthrough-48` · checked 2026-12-20 · https://alt.xyz/itm/c74f60d1-5f16-484b-9f55-2af6824f5dc1/sold, https://alt.xyz/itm/89267cc7-3b49-4f87-94c0-281065c8ad60/sold
+`pikachu-breakthrough-48` · checked 2026-12-22 · https://alt.xyz/itm/c74f60d1-5f16-484b-9f55-2af6824f5dc1/sold, https://alt.xyz/itm/89267cc7-3b49-4f87-94c0-281065c8ad60/sold, https://alt.xyz/itm/66f9b095-1701-41a3-ac89-b51014ce7879/sold
 
-- **PSA 8**: 2 sales, newest 2026-11-22 at $89
+- **PSA 10**: 7 sales, newest 2026-08-02 at $800
+- **PSA 9**: 9 sales, newest 2026-08-13 at $20
+- **PSA 8**: 11 sales, newest 2026-09-30 at $53
+- **PSA 7**: 7 sales, newest 2026-09-13 at $15
+- **PSA 6**: 2 sales, newest 2026-07-30 at $17
+- **CGC 9**: 2 sales, newest 2026-12-15 at $16
+- **CGC 8.5**: 5 sales, newest 2026-09-03 at $17
+- **CGC 8**: 4 sales, newest 2026-10-18 at $11
+- **CGC 7**: 1 sale, newest 2026-07-19 at $10
+- **BGS 8**: 1 sale, newest 2023-09-25 at $7
+- **CGC 5.5**: 1 sale, newest 2026-08-13 at $13
+- **CGC 6**: 2 sales, newest 2026-07-19 at $7
+- **CGC Authentic**: 5 sales, newest 2026-10-18 at $7
 
 ## 2015 Pokémon XY Breakthrough Secret Rare Mewtwo Ex #164
 `mewtwo-ex-breakthrough-164` · checked 2026-12-20 · https://alt.xyz/itm/78d17b23-93a7-4649-a87d-f325bbdf3250/sold
