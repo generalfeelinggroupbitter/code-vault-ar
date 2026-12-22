@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 465548 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 465716 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -98533,13 +98533,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2023-01-08 at $100
 
 ## 2015 Pokémon XY Primal Clash Groudon Ex #85
-`groudon-ex-primal-clash-85` · checked 2026-12-20 · https://alt.xyz/itm/e5d5ad49-cf3c-4770-968f-86c938a42447/sold
+`groudon-ex-primal-clash-85` · checked 2026-12-22 · https://alt.xyz/itm/e5d5ad49-cf3c-4770-968f-86c938a42447/sold, https://alt.xyz/itm/36d16ed3-1829-451b-a110-59fcbbf954b1/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-08 at $3,000
-- **PSA 9**: 2 sales, newest 2026-10-30 at $400
-- **PSA 8**: 7 sales, newest 2026-11-22 at $51
-- **PSA 1**: 1 sale, newest 2026-11-11 at $96
-- **CGC 9**: 1 sale, newest 2026-11-07 at $75
+- **PSA 10**: 14 sales, newest 2026-11-08 at $3,000
+- **PSA 9**: 15 sales, newest 2026-10-30 at $400
+- **PSA 8**: 15 sales, newest 2026-11-22 at $56
+- **PSA 7**: 11 sales, newest 2026-10-21 at $44
+- **PSA 6**: 2 sales, newest 2026-10-14 at $20
+- **PSA 1**: 2 sales, newest 2026-11-11 at $96
+- **CGC 10**: 1 sale, newest 2025-11-28 at $38
+- **CGC 9.5**: 1 sale, newest 2026-05-31 at $75
+- **CGC 9**: 10 sales, newest 2026-11-07 at $75
+- **CGC 8.5**: 6 sales, newest 2026-05-31 at $8
+- **CGC 8**: 2 sales, newest 2025-07-13 at $10
+- **BGS 9**: 1 sale, newest 2023-12-17 at $25
+- **CGC Authentic**: 1 sale, newest 2026-11-04 at $10
 
 ## 2015 Pokémon XY Primal Clash Holo Aggron Ex #93
 `aggron-ex-primal-clash-holo-93` · checked 2026-12-20 · https://alt.xyz/itm/d77621a9-5c5c-453b-9c38-5538789f0ae0/sold
@@ -99546,24 +99554,35 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-08-19 at $800
 
 ## 2015 Pokémon XY Roaring Skies Rayquaza Ex #75
-`rayquaza-ex-roaring-skies-75` · checked 2026-12-20 · https://alt.xyz/itm/a53551d0-2d07-46c6-a8ec-99bf96eba15f/sold
+`rayquaza-ex-roaring-skies-75` · checked 2026-12-22 · https://alt.xyz/itm/a53551d0-2d07-46c6-a8ec-99bf96eba15f/sold, https://alt.xyz/itm/a2d0ef6d-2b13-492c-9c3a-1fe8009c03ba/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-17 at $1,380
-- **PSA 9**: 16 sales, newest 2026-12-19 at $203
-- **PSA 8**: 16 sales, newest 2026-12-13 at $74
-- **PSA 7**: 8 sales, newest 2026-11-11 at $86
-- **PSA 6**: 2 sales, newest 2026-12-17 at $100
-- **PSA 5**: 1 sale, newest 2026-10-11 at $91
+- **PSA 10**: 13 sales, newest 2026-12-17 at $1,380
+- **PSA 9**: 13 sales, newest 2026-12-19 at $203
+- **PSA 8**: 13 sales, newest 2026-12-13 at $74
+- **PSA 7**: 15 sales, newest 2026-11-11 at $86
+- **PSA 6**: 16 sales, newest 2026-12-17 at $100
+- **PSA 5**: 6 sales, newest 2026-10-11 at $91
 - **PSA 4**: 1 sale, newest 2026-10-02 at $56
-- **PSA 1**: 2 sales, newest 2026-12-03 at $110
-- **CGC 10**: 2 sales, newest 2026-12-07 at $650
-- **CGC 9**: 1 sale, newest 2026-12-09 at $75
-- **CGC 8.5**: 3 sales, newest 2026-12-06 at $62
-- **CGC 8**: 2 sales, newest 2026-11-22 at $57
-- **CGC 7**: 1 sale, newest 2026-09-26 at $50
-- **BGS 8.5**: 1 sale, newest 2026-12-03 at $52
+- **PSA 1**: 6 sales, newest 2026-12-03 at $110
+- **CGC 10**: 11 sales, newest 2026-12-07 at $650
+- **CGC 9.5**: 4 sales, newest 2026-08-02 at $221
+- **CGC 9**: 15 sales, newest 2026-12-09 at $75
+- **CGC 8.5**: 16 sales, newest 2026-12-13 at $40
+- **CGC 8**: 12 sales, newest 2026-11-29 at $47
+- **CGC 7**: 4 sales, newest 2026-11-15 at $31
+- **BGS 9**: 2 sales, newest 2025-07-20 at $78
+- **BGS 8.5**: 4 sales, newest 2026-12-03 at $52
+- **BGS Authentic**: 1 sale, newest 2023-05-16 at $25
 - **CGC 3.5**: 1 sale, newest 2026-11-03 at $75
-- **CGC 5**: 1 sale, newest 2026-10-06 at $55
+- **CGC 4.5**: 1 sale, newest 2026-04-12 at $8
+- **CGC 5**: 2 sales, newest 2026-10-06 at $55
+- **CGC 6.5**: 2 sales, newest 2025-11-21 at $13
+- **CGC 7.5**: 7 sales, newest 2026-09-13 at $24
+- **CGC Authentic**: 4 sales, newest 2026-08-23 at $29
+- **PSA 7.5**: 1 sale, newest 2025-06-01 at $14
+- **SGC 10**: 1 sale, newest 2025-07-29 at $200
+- **SGC 5.5**: 1 sale, newest 2024-06-20 at $4
+- **SGC 9.5**: 1 sale, newest 2022-01-30 at $24
 
 ## 2015 Pokémon XY Roaring Skies Reverse Holo Articuno #17
 `articuno-roaring-skies-reverse-holo-17` · checked 2026-12-20 · https://alt.xyz/itm/658abd83-0bd6-443e-8292-53a3ef991e2e/sold
