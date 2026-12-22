@@ -13037,3 +13037,5 @@ dark-mewtwo-japanese-pokken-tournament-amiibo | ONEREAD-DONE | 2026-12-23 | repl
 slowking-breakpoint-holo-21 | ONEREAD-DONE | 2026-12-23 | replaced 3 sales (last 12 months + Alt's span per grade) with 75 from Alt; pop 23 grades
 leafeon-ex-generations-10 | ONEREAD-DONE | 2026-12-23 | replaced 12 sales (last 12 months + Alt's span per grade) with 120 from Alt; pop 32 grades
 okuge-sama-and-maiko-han-pikachu-jp-center-kyoto-booster-pack-purchase-promo-221 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 29 from Alt; pop 20 grades
+greninja-break-breakpoint-41 | ONEREAD-DONE | 2026-12-23 | replaced 7 sales (last 12 months + Alt's span per grade) with 88 from Alt; pop 30 grades
+all-night-party-breakpoint-reverse-holo-96 | ONEREAD-DONE | 2026-12-23 | replaced 15 sales (last 12 months + Alt's span per grade) with 54 from Alt; pop 23 grades

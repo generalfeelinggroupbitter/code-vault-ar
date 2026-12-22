@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 510477 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 510597 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -106152,10 +106152,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 6 sales, newest 2026-12-13 at $1,025
 
 ## 2016 Pokémon XY Breakpoint Greninja Break #41
-`greninja-break-breakpoint-41` · checked 2026-12-22 · https://alt.xyz/itm/a4a8d7f5-a578-40e5-b466-de35646f5462/sold
+`greninja-break-breakpoint-41` · checked 2026-12-23 · https://alt.xyz/itm/a4a8d7f5-a578-40e5-b466-de35646f5462/sold, https://alt.xyz/itm/9381030c-0dcb-4ea2-a312-1c54ada9984f/sold
 
-- **PSA 10**: 4 sales, newest 2026-10-15 at $1,750
-- **PSA 9**: 3 sales, newest 2026-12-21 at $120
+- **PSA 10**: 13 sales, newest 2026-10-15 at $1,750
+- **PSA 9**: 16 sales, newest 2026-12-21 at $120
+- **PSA 8**: 16 sales, newest 2026-12-21 at $99
+- **PSA 7**: 7 sales, newest 2026-11-09 at $26
+- **PSA 6**: 6 sales, newest 2026-10-31 at $23
+- **PSA 5**: 1 sale, newest 2024-10-28 at $9
+- **CGC 10**: 1 sale, newest 2025-05-31 at $49
+- **CGC 9**: 6 sales, newest 2026-10-05 at $42
+- **CGC 8.5**: 12 sales, newest 2026-12-17 at $25
+- **CGC 8**: 4 sales, newest 2026-11-26 at $9
+- **BGS 8.5**: 1 sale, newest 2025-08-21 at $20
+- **BGS 7.5**: 1 sale, newest 2026-08-23 at $13
+- **PSA 8.5**: 1 sale, newest 2025-08-03 at $21
+- **SGC 8**: 3 sales, newest 2026-11-14 at $17
 
 ## 2016 Pokémon XY Breakpoint Gyarados Ex #114
 `gyarados-ex-breakpoint-114` · checked 2026-12-23 · https://alt.xyz/itm/2e26f2fe-6229-4548-ab20-0de32379acfd/sold, https://alt.xyz/itm/a12c664a-f496-45b9-856f-01f42be4e6fb/sold
@@ -106459,12 +106471,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-12-07 at $315
 
 ## 2016 Pokémon XY Breakpoint Reverse Foil All Night Party #96
-`all-night-party-breakpoint-reverse-holo-96` · checked 2026-12-22 · https://alt.xyz/itm/a674cc4d-bb9e-44df-b025-a4434f5ef8a8/sold
+`all-night-party-breakpoint-reverse-holo-96` · checked 2026-12-23 · https://alt.xyz/itm/a674cc4d-bb9e-44df-b025-a4434f5ef8a8/sold, https://alt.xyz/itm/0332369d-8624-4c40-a296-cd2de70bdabf/sold
 
-- **PSA 9**: 5 sales, newest 2026-10-18 at $710
-- **PSA 8**: 8 sales, newest 2026-12-06 at $180
-- **PSA 7**: 1 sale, newest 2026-11-04 at $205
+- **PSA 10**: 6 sales, newest 2026-07-08 at $4,150
+- **PSA 9**: 16 sales, newest 2026-10-18 at $710
+- **PSA 8**: 14 sales, newest 2026-12-06 at $180
+- **PSA 7**: 5 sales, newest 2026-11-04 at $205
+- **PSA 6**: 1 sale, newest 2025-06-09 at $28
 - **CGC 10**: 1 sale, newest 2026-10-10 at $1,750
+- **CGC 9**: 5 sales, newest 2026-05-30 at $50
+- **CGC 8.5**: 1 sale, newest 2026-06-26 at $85
+- **BGS 9**: 1 sale, newest 2026-04-09 at $70
+- **BGS 8**: 1 sale, newest 2026-11-29 at $49
+- **CGC 6.5**: 1 sale, newest 2026-05-31 at $30
+- **CGC 7.5**: 1 sale, newest 2026-08-16 at $28
+- **SGC 9.5**: 1 sale, newest 2026-06-04 at $275
 
 ## 2016 Pokémon XY Breakpoint Reverse Foil Suicune #30
 `suicune-breakpoint-reverse-holo-30` · checked 2026-12-23 · https://alt.xyz/itm/1f36cb20-8f11-421a-a898-414a32d295b9/sold, https://alt.xyz/itm/d5188c2d-6e5e-431b-972e-23bf7b5a1608/sold
