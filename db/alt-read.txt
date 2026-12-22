@@ -13164,3 +13164,5 @@ gengar-japanese-starter-pack-26 | ONEREAD-DONE | 2026-12-23 | replaced 11 sales 
 greninja-break-world-championships-promo-41 | ONEREAD-DONE | 2026-12-23 | replaced 4 sales (last 12 months + Alt's span per grade) with 6 from Alt; pop 17 grades
 pikachu-japanese-promo-206 | ONEREAD-DONE | 2026-12-23 | replaced 19 sales (last 12 months + Alt's span per grade) with 89 from Alt; pop 23 grades
 lugia-break-japanese-awakening-psychic-king-1st-edition-59 | ONEREAD-DONE | 2026-12-23 | replaced 15 sales (last 12 months + Alt's span per grade) with 46 from Alt; pop 18 grades
+zapdos-japanese-starter-pack-20 | ONEREAD-DONE | 2026-12-23 | replaced 9 sales (last 12 months + Alt's span per grade) with 48 from Alt; pop 17 grades
+giratina-ex-world-championships-promo-57 | ONEREAD-DONE | 2026-12-23 | replaced 4 sales (last 12 months + Alt's span per grade) with 33 from Alt; pop 16 grades

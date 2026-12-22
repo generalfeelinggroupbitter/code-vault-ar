@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 519246 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 519314 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -104375,10 +104375,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-29 at $271
 
 ## 2016 Pokémon Starter Pack Japanese Zapdos #20
-`zapdos-japanese-starter-pack-20` · checked 2026-12-22 · https://alt.xyz/itm/223a18b3-e7e6-4faf-8eee-0154aeb96f43/sold
+`zapdos-japanese-starter-pack-20` · checked 2026-12-23 · https://alt.xyz/itm/223a18b3-e7e6-4faf-8eee-0154aeb96f43/sold, https://alt.xyz/itm/3d1adf1f-c79a-42d2-ac78-37ecdfec6af4/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-20 at $370
-- **PSA 9**: 1 sale, newest 2026-12-05 at $136
+- **PSA 10**: 14 sales, newest 2026-12-20 at $370
+- **PSA 9**: 16 sales, newest 2026-12-22 at $146
+- **PSA 8**: 4 sales, newest 2026-11-18 at $70
+- **PSA 7**: 1 sale, newest 2025-03-12 at $25
+- **PSA 1**: 1 sale, newest 2025-12-30 at $100
+- **CGC 10**: 5 sales, newest 2025-04-08 at $70
+- **CGC 9**: 2 sales, newest 2026-04-12 at $75
+- **BGS 9.5**: 2 sales, newest 2026-07-17 at $155
+- **BGS 9**: 2 sales, newest 2026-10-28 at $100
+- **CGC Pristine 10**: 1 sale, newest 2026-03-01 at $434
 
 ## 2016 Pokémon Steam Siege Break Rare Yveltal Break #66
 `yveltal-break-steam-siege-66` · checked 2026-12-23 · https://alt.xyz/itm/842b6762-affa-4121-aa22-91b7a7a30f2c/sold, https://alt.xyz/itm/13c7c084-e0c6-4858-8c41-35135e851dd1/sold
@@ -104841,9 +104849,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-12-20 at $129
 
 ## 2016 Pokémon World Championships Promo Black Dragon Giratina Ex #57
-`giratina-ex-world-championships-promo-57` · checked 2026-12-22 · https://alt.xyz/itm/d54a1e11-c324-436b-9389-14bb95f9858c/sold
+`giratina-ex-world-championships-promo-57` · checked 2026-12-23 · https://alt.xyz/itm/d54a1e11-c324-436b-9389-14bb95f9858c/sold, https://alt.xyz/itm/6cacbec8-4d25-4888-a0b0-51455ad2d3df/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-06 at $425
+- **PSA 10**: 16 sales, newest 2026-12-06 at $425
+- **PSA 9**: 8 sales, newest 2026-10-15 at $92
+- **PSA 8**: 1 sale, newest 2024-03-17 at $21
+- **PSA 7**: 2 sales, newest 2026-09-23 at $20
+- **PSA 6**: 1 sale, newest 2024-04-25 at $6
+- **PSA 4**: 1 sale, newest 2025-11-19 at $25
+- **CGC 10**: 2 sales, newest 2026-10-18 at $47
+- **CGC 9**: 1 sale, newest 2025-07-06 at $13
+- **CGC 7.5**: 1 sale, newest 2025-07-06 at $10
 
 ## 2016 Pokémon World Championships Promo Ninja Blitz Greninja Break #41
 `greninja-break-world-championships-promo-41` · checked 2026-12-23 · https://alt.xyz/itm/95d032ce-d1ae-41c3-b4e6-f5cada15d9a8/sold, https://alt.xyz/itm/d1613e01-217d-4182-a479-82d871c62ba2/sold
