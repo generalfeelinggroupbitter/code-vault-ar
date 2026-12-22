@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 475577 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 475652 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -96625,9 +96625,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-11-16 at $140
 
 ## 2015 Pokémon XY 6 Emerald Break Unlimited Japanese Salamence #47
-`salamence-japanese-6-emerald-break-47` · checked 2026-12-20 · https://alt.xyz/itm/6cc21662-8acd-487d-af27-bcbfd3355df9/sold
+`salamence-japanese-6-emerald-break-47` · checked 2026-12-22 · https://alt.xyz/itm/6cc21662-8acd-487d-af27-bcbfd3355df9/sold, https://alt.xyz/itm/7432a82a-2618-463b-bd90-128d51ba10d3/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-10 at $150
+- **PSA 10**: 16 sales, newest 2026-12-10 at $150
+- **PSA 9**: 6 sales, newest 2026-09-01 at $32
+- **PSA 8**: 3 sales, newest 2026-11-26 at $27
+- **CGC 8.5**: 1 sale, newest 2026-04-10 at $128
+- **CGC 7**: 1 sale, newest 2024-11-24 at $9
+- **CGC Pristine 10**: 3 sales, newest 2026-11-09 at $100
 
 ## 2015 Pokémon XY 6 Emerald Break Unlimited Japanese Shaymin Ex #87
 `shaymin-ex-japanese-6-emerald-break-87` · checked 2026-12-22 · https://alt.xyz/itm/f9d3863d-48e4-4d5b-a189-b592221cc6e6/sold, https://alt.xyz/itm/ebd63a7d-82c4-49b9-afc8-5691e2dc9b81/sold
@@ -97635,9 +97640,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 15 sales, newest 2026-12-12 at $417
 
 ## 2015 Pokémon XY Bandit Ring Japanese 1st Edition Holo Porygon Z #67
-`porygon-z-japanese-bandit-ring-1st-edition-holo-67` · checked 2026-12-20 · https://alt.xyz/itm/72c7ce74-5bf0-4a02-aa9a-47822bb5421b/sold
+`porygon-z-japanese-bandit-ring-1st-edition-holo-67` · checked 2026-12-22 · https://alt.xyz/itm/72c7ce74-5bf0-4a02-aa9a-47822bb5421b/sold, https://alt.xyz/itm/58cb1f4e-0191-4702-baf5-2a85b917f2b4/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-30 at $100
+- **PSA 10**: 16 sales, newest 2026-10-30 at $100
+- **PSA 9**: 4 sales, newest 2026-10-04 at $22
+- **CGC 10**: 15 sales, newest 2026-12-06 at $29
+- **CGC 9**: 2 sales, newest 2026-08-07 at $21
+- **CGC Pristine 10**: 15 sales, newest 2026-06-28 at $54
 
 ## 2015 Pokémon XY Bandit Ring Japanese 1st Edition Hoopa Ex #87
 `hoopa-ex-japanese-bandit-ring-1st-edition-87` · checked 2026-12-22 · https://alt.xyz/itm/81659c6a-620f-4126-87b1-1111444272a3/sold, https://alt.xyz/itm/f5b77f47-1a2f-4377-9ded-98d2dc5f8aea/sold
