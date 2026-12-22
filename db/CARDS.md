@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 467559 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 467673 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -96312,12 +96312,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2024-06-18 at $50
 
 ## 2015 Pokémon XY Ancient Origins Holo Jolteon #26
-`jolteon-ancient-origins-holo-26` · checked 2026-12-20 · https://alt.xyz/itm/c6e3ac66-4552-4398-b0a4-da91addd4a31/sold
+`jolteon-ancient-origins-holo-26` · checked 2026-12-22 · https://alt.xyz/itm/c6e3ac66-4552-4398-b0a4-da91addd4a31/sold, https://alt.xyz/itm/6ebc91d5-ae3b-4fda-83c5-90f1e77e83be/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-02 at $1,625
-- **PSA 9**: 4 sales, newest 2026-12-11 at $87
-- **PSA 8**: 1 sale, newest 2026-11-19 at $50
+- **PSA 10**: 15 sales, newest 2026-10-02 at $1,625
+- **PSA 9**: 15 sales, newest 2026-12-11 at $87
+- **PSA 8**: 16 sales, newest 2026-11-19 at $50
+- **PSA 7**: 4 sales, newest 2026-11-12 at $45
+- **PSA 6**: 4 sales, newest 2026-07-06 at $19
+- **PSA 5**: 2 sales, newest 2022-05-23 at $10
 - **PSA 1**: 1 sale, newest 2026-11-01 at $84
+- **CGC 10**: 4 sales, newest 2026-08-30 at $200
+- **CGC 9.5**: 3 sales, newest 2026-01-24 at $15
+- **CGC 9**: 7 sales, newest 2026-10-25 at $25
+- **CGC 8.5**: 2 sales, newest 2025-12-03 at $16
+- **CGC 8**: 2 sales, newest 2026-12-06 at $31
+- **BGS 9.5**: 1 sale, newest 2025-02-09 at $40
+- **BGS 9**: 1 sale, newest 2025-06-07 at $15
+- **BGS 8.5**: 1 sale, newest 2026-01-29 at $7
+- **CGC Authentic**: 7 sales, newest 2026-11-09 at $10
 
 ## 2015 Pokémon XY Ancient Origins Hoopa Ex #36
 `hoopa-ex-ancient-origins-36` · checked 2026-12-20 · https://alt.xyz/itm/8c08127c-293e-4f8e-a5a8-ed99ea6c7826/sold
@@ -99432,11 +99444,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-10-18 at $59
 
 ## 2015 Pokémon XY Red Flash Japanese 1st Edition M Mewtwo Ex #63
-`m-mewtwo-ex-japanese-red-flash-1st-edition-63` · checked 2026-12-20 · https://alt.xyz/itm/6c9420f6-3c6c-4e79-9b06-fe7b01a1b57c/sold
+`m-mewtwo-ex-japanese-red-flash-1st-edition-63` · checked 2026-12-22 · https://alt.xyz/itm/6c9420f6-3c6c-4e79-9b06-fe7b01a1b57c/sold, https://alt.xyz/itm/283004be-3990-46ba-8b1c-0335afbeb405/sold
 
-- **PSA 10**: 9 sales, newest 2026-12-19 at $950
-- **PSA 8**: 1 sale, newest 2026-10-20 at $297
-- **CGC 10**: 1 sale, newest 2026-11-30 at $550
+- **PSA 10**: 16 sales, newest 2026-12-19 at $950
+- **PSA 9**: 15 sales, newest 2026-09-04 at $750
+- **PSA 8**: 6 sales, newest 2026-10-20 at $297
+- **PSA 7**: 2 sales, newest 2025-07-10 at $126
+- **PSA 3**: 1 sale, newest 2025-11-22 at $41
+- **CGC 10**: 3 sales, newest 2026-11-30 at $550
+- **CGC 9**: 2 sales, newest 2025-12-17 at $215
+- **BGS 9.5**: 1 sale, newest 2023-06-18 at $114
+- **CGC Pristine 10**: 1 sale, newest 2026-08-10 at $1,025
 
 ## 2015 Pokémon XY Red Flash Japanese 1st Edition Mewtwo Ex #62
 `mewtwo-ex-japanese-red-flash-1st-edition-62` · checked 2026-12-20 · https://alt.xyz/itm/ef29cf4a-afff-4f47-bb8b-281ca2101d7a/sold
