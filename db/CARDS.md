@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 473023 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 473155 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -95130,12 +95130,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-05-24 at $1,425
 
 ## 2015 Pokémon Breakthrough Giovanni's Scheme #162
-`giovannis-scheme-breakthrough-162` · checked 2026-12-20 · https://alt.xyz/itm/f582764d-0ac1-43b6-89dd-d000de15737e/sold
+`giovannis-scheme-breakthrough-162` · checked 2026-12-22 · https://alt.xyz/itm/f582764d-0ac1-43b6-89dd-d000de15737e/sold, https://alt.xyz/itm/4e22c5f4-073d-4c35-ada0-cab19d453a60/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-13 at $295
-- **PSA 9**: 2 sales, newest 2026-11-02 at $70
-- **PSA 8**: 1 sale, newest 2026-11-02 at $50
-- **CGC 10**: 1 sale, newest 2026-10-19 at $235
+- **PSA 10**: 16 sales, newest 2026-12-13 at $295
+- **PSA 9**: 14 sales, newest 2026-11-02 at $70
+- **PSA 8**: 16 sales, newest 2026-11-23 at $35
+- **PSA 7**: 15 sales, newest 2026-10-10 at $10
+- **PSA 6**: 8 sales, newest 2026-11-28 at $35
+- **PSA 5**: 5 sales, newest 2026-08-14 at $15
+- **PSA 2**: 1 sale, newest 2026-03-02 at $15
+- **PSA 1**: 1 sale, newest 2026-05-06 at $40
+- **CGC 10**: 6 sales, newest 2026-10-19 at $235
+- **CGC 9.5**: 2 sales, newest 2025-07-06 at $28
+- **CGC 9**: 8 sales, newest 2026-07-26 at $18
+- **CGC 8.5**: 4 sales, newest 2026-11-08 at $25
+- **CGC 8**: 2 sales, newest 2025-01-27 at $20
+- **BGS 9.5**: 1 sale, newest 2024-09-27 at $100
+- **BGS 9**: 2 sales, newest 2025-09-25 at $42
+- **BGS 8.5**: 1 sale, newest 2025-03-06 at $40
+- **CGC 5**: 3 sales, newest 2026-10-25 at $22
+- **CGC 6.5**: 1 sale, newest 2024-06-03 at $2
+- **CGC 7.5**: 6 sales, newest 2026-08-02 at $12
+- **CGC Authentic**: 3 sales, newest 2026-08-23 at $12
+- **PSA 8.5**: 1 sale, newest 2026-09-03 at $54
+- **PSA Authentic**: 2 sales, newest 2026-08-17 at $180
 
 ## 2015 Pokémon Breakthrough XY Secret Rare Mewtwo Ex #163
 `mewtwo-ex-breakthrough-163` · checked 2026-12-22 · https://alt.xyz/itm/5d1a260a-0804-48b3-9497-cc73eb54d696/sold, https://alt.xyz/itm/30b69f7a-7bb5-4385-b83a-220b72f91d70/sold
@@ -100116,10 +100134,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2025-04-09 at $2,750
 
 ## 2015 Pokémon XY Promo Japanese Pokémon Time Eevee Collection Sylveon #141XYP
-`sylveon-japanese-promo-141` · checked 2026-12-20 · https://alt.xyz/itm/4ea77ed3-23de-4827-9d23-78da0cee7234/sold
+`sylveon-japanese-promo-141` · checked 2026-12-22 · https://alt.xyz/itm/4ea77ed3-23de-4827-9d23-78da0cee7234/sold, https://alt.xyz/itm/254d1e2c-26a1-44c0-990f-b35134030ecb/sold
 
-- **PSA 10**: 13 sales, newest 2026-12-10 at $377
-- **PSA 9**: 4 sales, newest 2026-12-13 at $58
+- **PSA 10**: 16 sales, newest 2026-12-10 at $377
+- **PSA 9**: 16 sales, newest 2026-12-13 at $58
+- **PSA 8**: 9 sales, newest 2026-09-13 at $77
+- **PSA 6**: 1 sale, newest 2025-02-01 at $30
+- **BGS 10**: 1 sale, newest 2022-10-23 at $184
 
 ## 2015 Pokémon XY Promo Japanese the Archdjinni of the Rings Giveaway Hoopa #155
 `hoopa-japanese-promo-155` · checked 2026-12-22 · https://alt.xyz/itm/4fbe7bf9-8576-45d7-8154-fb287975ab88/sold, https://alt.xyz/itm/e0bb958c-ad47-462c-b075-920fb1c14eb0/sold
