@@ -12997,3 +12997,5 @@ clefairy-generations-promo-50 | ONEREAD-DONE | 2026-12-23 | replaced 18 sales (l
 suicune-breakpoint-holo-30 | ONEREAD-DONE | 2026-12-23 | replaced 6 sales (last 12 months + Alt's span per grade) with 103 from Alt; pop 31 grades
 meowstic-generations-rc15 | ONEREAD-DONE | 2026-12-23 | replaced 7 sales (last 12 months + Alt's span per grade) with 79 from Alt; pop 23 grades
 champions-festival-star-promo-staff-xy176 | ONEREAD-DONE | 2026-12-23 | replaced 8 sales (last 12 months + Alt's span per grade) with 90 from Alt; pop 13 grades
+meowth-generations-promo-53 | ONEREAD-DONE | 2026-12-23 | replaced 15 sales (last 12 months + Alt's span per grade) with 146 from Alt; pop 22 grades
+m-alakazam-ex-fates-collide-118 | ONEREAD-DONE | 2026-12-23 | replaced 42 sales (last 12 months + Alt's span per grade) with 203 from Alt; pop 44 grades

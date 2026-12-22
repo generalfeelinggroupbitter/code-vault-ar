@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 507443 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 507735 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -107617,12 +107617,38 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 1 sale, newest 2026-10-08 at $150
 
 ## 2016 Pokémon XY Fates Collide M Alakazam Ex #118
-`m-alakazam-ex-fates-collide-118` · checked 2026-12-22 · https://alt.xyz/itm/45902e38-525f-4d02-b150-b46811642077/sold
+`m-alakazam-ex-fates-collide-118` · checked 2026-12-23 · https://alt.xyz/itm/45902e38-525f-4d02-b150-b46811642077/sold, https://alt.xyz/itm/28715fde-beb4-4bd2-b36f-f6ebab520487/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-17 at $810
-- **PSA 9**: 16 sales, newest 2026-11-29 at $186
-- **PSA 8**: 9 sales, newest 2026-11-09 at $119
-- **CGC 10**: 1 sale, newest 2026-10-11 at $320
+- **PSA 10**: 15 sales, newest 2026-12-17 at $810
+- **PSA 9**: 11 sales, newest 2026-11-29 at $186
+- **PSA 8**: 15 sales, newest 2026-12-20 at $71
+- **PSA 7**: 14 sales, newest 2026-12-19 at $51
+- **PSA 6**: 16 sales, newest 2026-08-22 at $37
+- **PSA 5**: 5 sales, newest 2026-08-29 at $50
+- **PSA 4**: 5 sales, newest 2026-08-08 at $41
+- **PSA 3**: 3 sales, newest 2026-02-14 at $31
+- **PSA 2**: 3 sales, newest 2026-09-22 at $37
+- **PSA 1**: 13 sales, newest 2026-12-06 at $80
+- **CGC 10**: 15 sales, newest 2026-10-11 at $320
+- **CGC 9.5**: 4 sales, newest 2025-03-26 at $170
+- **CGC 9**: 16 sales, newest 2026-09-23 at $150
+- **CGC 8.5**: 12 sales, newest 2026-12-04 at $96
+- **CGC 8**: 7 sales, newest 2026-07-19 at $44
+- **CGC 7**: 3 sales, newest 2026-08-10 at $35
+- **BGS 9.5**: 10 sales, newest 2026-08-27 at $355
+- **BGS 9**: 11 sales, newest 2026-08-16 at $130
+- **BGS 8.5**: 2 sales, newest 2025-06-21 at $120
+- **BGS 8**: 5 sales, newest 2025-09-14 at $55
+- **CGC 4.5**: 1 sale, newest 2026-08-02 at $22
+- **CGC 5**: 2 sales, newest 2026-05-02 at $40
+- **CGC 5.5**: 3 sales, newest 2026-12-21 at $23
+- **CGC 6.5**: 1 sale, newest 2026-09-13 at $30
+- **CGC 7.5**: 4 sales, newest 2026-04-19 at $30
+- **CGC Pristine 10**: 1 sale, newest 2023-09-27 at $196
+- **PSA 8.5**: 2 sales, newest 2026-03-13 at $165
+- **SGC 7**: 2 sales, newest 2025-03-03 at $25
+- **SGC 8**: 1 sale, newest 2024-07-29 at $7
+- **SGC 9**: 1 sale, newest 2024-09-29 at $42
 
 ## 2016 Pokémon XY Fates Collide M Alakazam Ex #26
 `m-alakazam-ex-fates-collide-26` · checked 2026-12-22 · https://alt.xyz/itm/2f246b07-f401-4a41-9539-155ccd0023be/sold
@@ -108515,12 +108541,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-10-06 at $12
 
 ## 2016 Pokémon XY Generations Toys R US Promo Meowth #53
-`meowth-generations-promo-53` · checked 2026-12-22 · https://alt.xyz/itm/b7d8a5f2-0d1b-4970-a4b4-0140cc8b95d5/sold
+`meowth-generations-promo-53` · checked 2026-12-23 · https://alt.xyz/itm/b7d8a5f2-0d1b-4970-a4b4-0140cc8b95d5/sold, https://alt.xyz/itm/0d90b9c9-8176-4ce6-a359-877de824e71d/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-22 at $2,100
-- **PSA 9**: 9 sales, newest 2026-12-12 at $200
-- **PSA 8**: 2 sales, newest 2026-12-15 at $175
-- **CGC 10**: 2 sales, newest 2026-10-03 at $310
+- **PSA 10**: 16 sales, newest 2026-11-22 at $2,100
+- **PSA 9**: 16 sales, newest 2026-12-12 at $200
+- **PSA 8**: 15 sales, newest 2026-12-15 at $175
+- **PSA 7**: 6 sales, newest 2026-12-11 at $93
+- **PSA 6**: 10 sales, newest 2026-12-10 at $55
+- **PSA 5**: 2 sales, newest 2026-12-11 at $30
+- **CGC 10**: 16 sales, newest 2026-10-03 at $310
+- **CGC 9.5**: 8 sales, newest 2026-11-04 at $60
+- **CGC 9**: 14 sales, newest 2026-12-02 at $60
+- **CGC 8.5**: 16 sales, newest 2026-11-16 at $50
+- **CGC 8**: 12 sales, newest 2026-10-07 at $39
+- **CGC 7**: 1 sale, newest 2026-10-04 at $43
+- **BGS 9**: 1 sale, newest 2022-06-18 at $20
+- **CGC 7.5**: 1 sale, newest 2026-03-01 at $24
+- **Factory Sealed**: 12 sales, newest 2026-12-20 at $40
 
 ## 2016 Pokémon XY Japanese Pikachu Pokémon Center Kyoto Okuge-Sama/Maiko-Han #221XYP
 `okuge-sama-maiko-han-japanese-221` · checked 2026-12-23 · https://alt.xyz/itm/271accad-cccd-41e7-b343-e50bd224fc08/sold, https://alt.xyz/itm/f9234d32-0a61-4442-9d45-fb56885b6cc1/sold
