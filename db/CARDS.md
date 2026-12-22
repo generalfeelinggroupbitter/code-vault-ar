@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 477735 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 477837 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -98771,10 +98771,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2025-09-07 at $8
 
 ## 2015 Pokémon XY Breakthrough Holo Raikou #55
-`raikou-breakthrough-holo-55` · checked 2026-12-20 · https://alt.xyz/itm/b74a2122-8b22-435d-ac99-41eac59c544b/sold
+`raikou-breakthrough-holo-55` · checked 2026-12-22 · https://alt.xyz/itm/b74a2122-8b22-435d-ac99-41eac59c544b/sold, https://alt.xyz/itm/660df58d-dd72-492c-9094-aff8f8def4f9/sold
 
-- **PSA 9**: 6 sales, newest 2026-11-18 at $100
-- **PSA 6**: 2 sales, newest 2026-12-18 at $90
+- **PSA 10**: 9 sales, newest 2026-07-25 at $367
+- **PSA 9**: 16 sales, newest 2026-11-18 at $100
+- **PSA 8**: 5 sales, newest 2026-11-29 at $35
+- **PSA 7**: 12 sales, newest 2026-07-17 at $20
+- **PSA 6**: 6 sales, newest 2026-11-30 at $75
+- **CGC 9**: 2 sales, newest 2026-08-01 at $54
+- **CGC 8.5**: 2 sales, newest 2026-08-11 at $25
+- **CGC 8**: 1 sale, newest 2026-11-29 at $14
+- **CGC 7**: 3 sales, newest 2026-10-04 at $11
+- **BGS 9.5**: 1 sale, newest 2021-07-07 at $50
+- **BGS 9**: 2 sales, newest 2024-12-22 at $55
+- **CGC 3**: 1 sale, newest 2025-01-10 at $8
+- **CGC 5.5**: 1 sale, newest 2026-08-30 at $6
+- **CGC 7.5**: 1 sale, newest 2025-07-20 at $10
 
 ## 2015 Pokémon XY Breakthrough Holo Zoroark #91
 `zoroark-breakthrough-holo-91` · checked 2026-12-20 · https://alt.xyz/itm/88543495-d17a-482c-ac61-359e89150e71/sold
@@ -102123,9 +102135,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-03-29 at $28
 
 ## 2015 XY Concept Pack Legendary Shine Collection 1st Edition Japanese Meowth #022
-`meowth-japanese-concept-pack-legendary-shine-collection-1st-edition-22` · checked 2026-12-20 · https://alt.xyz/itm/e46c1e50-0072-4e8b-b566-f49781fdd850/sold
+`meowth-japanese-concept-pack-legendary-shine-collection-1st-edition-22` · checked 2026-12-22 · https://alt.xyz/itm/e46c1e50-0072-4e8b-b566-f49781fdd850/sold, https://alt.xyz/itm/a0648c38-1046-4ea0-9e0c-5fad9553b874/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-16 at $100
+- **PSA 10**: 16 sales, newest 2026-12-16 at $100
+- **PSA 9**: 11 sales, newest 2026-11-17 at $30
+- **PSA 8**: 5 sales, newest 2026-12-12 at $18
+- **CGC 10**: 4 sales, newest 2026-08-23 at $18
+- **CGC 8.5**: 3 sales, newest 2026-01-25 at $11
+- **CGC Authentic**: 3 sales, newest 2026-11-01 at $6
+- **CGC Pristine 10**: 13 sales, newest 2026-11-01 at $60
 
 ## 2015 XY Concept Pack Legendary Shine Collection Japanese Chespin #001
 `chespin-japanese-concept-pack-legendary-shine-collection-1` · checked 2026-12-22 · https://alt.xyz/itm/cedf866a-9b45-4503-9bf7-5b9e79418268/sold, https://alt.xyz/itm/3ef9552d-547a-4147-9545-3a72d86ab8ab/sold
