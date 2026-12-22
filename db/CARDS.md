@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 515979 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 516040 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -103247,10 +103247,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-11-13 at $120
 
 ## 2016 Pokémon Awakening Psychic King Japanese 1st Edition Umbreon Ex #42
-`umbreon-ex-japanese-awakening-psychic-king-1st-edition-42` · checked 2026-12-22 · https://alt.xyz/itm/0d897179-e17a-46e3-81fd-8ee44facf421/sold
+`umbreon-ex-japanese-awakening-psychic-king-1st-edition-42` · checked 2026-12-23 · https://alt.xyz/itm/0d897179-e17a-46e3-81fd-8ee44facf421/sold, https://alt.xyz/itm/0b32dbd6-9614-4859-a4d4-d61ece48bbe8/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-13 at $355
-- **PSA 9**: 1 sale, newest 2026-11-22 at $117
+- **PSA 10**: 15 sales, newest 2026-12-13 at $406
+- **PSA 9**: 15 sales, newest 2026-11-22 at $117
+- **PSA 8**: 6 sales, newest 2026-10-15 at $59
+- **PSA 4**: 1 sale, newest 2025-03-28 at $26
+- **CGC 10**: 4 sales, newest 2026-05-03 at $192
+- **CGC 8.5**: 1 sale, newest 2026-12-19 at $55
+- **CGC 8**: 2 sales, newest 2026-04-19 at $85
+- **BGS 9.5**: 1 sale, newest 2026-03-30 at $141
+- **CGC Pristine 10**: 7 sales, newest 2026-11-28 at $700
 
 ## 2016 Pokémon Awakening Psychic King Japanese 1st Edition Umbreon Ex #82
 `umbreon-ex-japanese-awakening-psychic-king-1st-edition-82` · checked 2026-12-23 · https://alt.xyz/itm/001c515f-0c11-4144-8be0-a5994d86175c/sold, https://alt.xyz/itm/331fbf1b-1235-41c3-88b2-4ab4ba66a226/sold
@@ -103849,9 +103856,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2023-10-05 at $11
 
 ## 2016 Pokémon Hanafuda Japanese Mario Pikachu March Luigi Pikachu
-`luigi-pikachu-japanese-hanafuda` · checked 2026-12-22 · https://alt.xyz/itm/432489d5-e55b-4b16-bac2-56ab816de271/sold
+`luigi-pikachu-japanese-hanafuda` · checked 2026-12-23 · https://alt.xyz/itm/432489d5-e55b-4b16-bac2-56ab816de271/sold, https://alt.xyz/itm/07633cbb-4f8d-411a-8217-73e532cc537a/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-23 at $570
+- **PSA 10**: 16 sales, newest 2026-11-23 at $570
+- **PSA 9**: 12 sales, newest 2026-06-27 at $300
+- **PSA 6**: 1 sale, newest 2026-01-04 at $158
+- **CGC 8.5**: 1 sale, newest 2025-08-24 at $162
+- **CGC Pristine 10**: 1 sale, newest 2025-06-08 at $456
 
 ## 2016 Pokémon Hanafuda Mario Pikachu December Ho-Oh/Mario Pikachu
 `ho-oh-mario-pikachu-hanafuda` · checked 2026-12-23 · https://alt.xyz/itm/a0a2b0ac-43fa-48fe-822d-ac7b22aba849/sold, https://alt.xyz/itm/185e4c29-47d0-4296-a855-78ed50b70b69/sold
