@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 475467 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 475535 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -96389,10 +96389,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 8 sales, newest 2026-12-15 at $69
 
 ## 2015 Pokémon Red Flash 1st Edition Japanese Mewtwo Spirit Link #57
-`mewtwo-spirit-link-japanese-red-flash-1st-edition-57` · checked 2026-12-20 · https://alt.xyz/itm/f538b6a6-4ae1-42c5-b386-76e92cdcb5c8/sold
+`mewtwo-spirit-link-japanese-red-flash-1st-edition-57` · checked 2026-12-22 · https://alt.xyz/itm/f538b6a6-4ae1-42c5-b386-76e92cdcb5c8/sold, https://alt.xyz/itm/5cfa69a7-bcf6-4fa4-b3e4-af860d72e99e/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-17 at $150
-- **CGC 10**: 1 sale, newest 2026-12-04 at $55
+- **PSA 10**: 16 sales, newest 2026-12-17 at $150
+- **PSA 9**: 3 sales, newest 2026-08-26 at $19
+- **PSA 8**: 1 sale, newest 2026-12-08 at $21
+- **CGC 10**: 4 sales, newest 2026-12-04 at $55
+- **CGC 9.5**: 2 sales, newest 2025-05-11 at $15
+- **CGC 9**: 2 sales, newest 2026-07-12 at $12
+- **CGC 8.5**: 1 sale, newest 2026-07-03 at $10
+- **CGC Pristine 10**: 12 sales, newest 2026-08-26 at $250
 
 ## 2015 Pokémon Red Flash 1st Edition Japanese Piplup #18
 `piplup-japanese-red-flash-1st-edition-18` · checked 2026-12-22 · https://alt.xyz/itm/27be199c-acad-4074-b66c-d6dc398970cd/sold, https://alt.xyz/itm/b4d1fa9c-ad23-41a9-83da-697adb7f8ee7/sold
@@ -99236,10 +99242,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-12-13 at $94
 
 ## 2015 Pokémon XY Concept Pack Magma Team Vs Aqua Team Double Crisis 1st Edition Japanese Team Aqua's Muk #008
-`team-aquas-muk-japanese-concept-pack-magma-vs-aqua-double-crisis-1st-edition-8` · checked 2026-12-20 · https://alt.xyz/itm/b9962998-651e-4418-8f60-0a50a00a8943/sold
+`team-aquas-muk-japanese-concept-pack-magma-vs-aqua-double-crisis-1st-edition-8` · checked 2026-12-22 · https://alt.xyz/itm/b9962998-651e-4418-8f60-0a50a00a8943/sold, https://alt.xyz/itm/864aa33a-2e52-42fe-b0e6-2f990a7dbfc5/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-30 at $200
-- **CGC 10**: 1 sale, newest 2026-10-18 at $84
+- **PSA 10**: 16 sales, newest 2026-11-30 at $200
+- **PSA 9**: 7 sales, newest 2026-07-28 at $27
+- **PSA 8**: 1 sale, newest 2026-08-09 at $14
+- **CGC 10**: 3 sales, newest 2026-10-18 at $84
+- **CGC 9.5**: 1 sale, newest 2025-03-02 at $10
+- **CGC 9**: 2 sales, newest 2026-09-11 at $22
+- **CGC 8.5**: 1 sale, newest 2026-10-25 at $16
+- **CGC 8**: 1 sale, newest 2026-10-25 at $10
+- **CGC Pristine 10**: 4 sales, newest 2026-04-08 at $33
 
 ## 2015 Pokémon XY Concept Pack Magma Team Vs Aqua Team Double Crisis 1st Edition Japanese Team Aqua's Poochyena #016
 `team-aquas-poochyena-japanese-double-crisis-1st-edition-16` · checked 2026-12-20 · https://alt.xyz/itm/b4a5f5da-9af8-4008-93a6-4f76b15f36bd/sold
