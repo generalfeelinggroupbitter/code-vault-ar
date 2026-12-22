@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 478867 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 478894 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -96426,9 +96426,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2024-09-08 at $17
 
 ## 2015 Pokémon Rage of the Broken Heavens 1st Edition Japanese Aegislash #43
-`aegislash-japanese-rage-of-broken-heavens-1st-edition-43` · checked 2026-12-20 · https://alt.xyz/itm/6d2eb7d1-ed79-4a3a-a807-ce2064c24eab/sold
+`aegislash-japanese-rage-of-broken-heavens-1st-edition-43` · checked 2026-12-22 · https://alt.xyz/itm/6d2eb7d1-ed79-4a3a-a807-ce2064c24eab/sold, https://alt.xyz/itm/8fdae8e0-190b-44e9-a4c6-cf3af6b9dc27/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-30 at $85
+- **PSA 10**: 8 sales, newest 2026-10-30 at $85
+- **CGC 10**: 2 sales, newest 2026-07-02 at $12
+- **CGC Pristine 10**: 1 sale, newest 2026-09-20 at $16
 
 ## 2015 Pokémon Rage of the Broken Heavens 1st Edition Japanese Clefairy #61
 `clefairy-japanese-rage-of-broken-heavens-1st-edition-61` · checked 2026-12-22 · https://alt.xyz/itm/faf03b1e-ed5b-4371-a78a-33f7a391439c/sold, https://alt.xyz/itm/1ad2f156-44a8-4106-b9fd-21e7f3a54147/sold
@@ -99788,9 +99790,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-11-04 at $90
 
 ## 2015 Pokémon XY Concept Pack Magma Team Vs Aqua Team Double Crisis 1st Edition Japanese Team Magma's Lairon #013
-`team-magmas-lairon-japanese-double-crisis-1st-edition-13` · checked 2026-12-20 · https://alt.xyz/itm/50cf9f69-d6cd-4207-b2f5-6d09243dcaf8/sold
+`team-magmas-lairon-japanese-double-crisis-1st-edition-13` · checked 2026-12-22 · https://alt.xyz/itm/50cf9f69-d6cd-4207-b2f5-6d09243dcaf8/sold, https://alt.xyz/itm/708aad1e-928a-4204-8c79-e1bd4a3bd217/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-18 at $76
+- **PSA 10**: 10 sales, newest 2026-10-18 at $76
+- **PSA 9**: 2 sales, newest 2026-12-06 at $24
+- **PSA 8**: 1 sale, newest 2026-08-03 at $13
+- **PSA 7**: 1 sale, newest 2026-06-19 at $12
+- **CGC 10**: 4 sales, newest 2026-11-01 at $37
+- **CGC Pristine 10**: 2 sales, newest 2026-07-02 at $29
 
 ## 2015 Pokémon XY Concept Pack Magma Team Vs Aqua Team Double Crisis 1st Edition Japanese Team Magma's Mightyena #019
 `team-magmas-mightyena-japanese-double-crisis-1st-edition-19` · checked 2026-12-22 · https://alt.xyz/itm/404df949-5521-4690-bba2-2f4799de1f76/sold, https://alt.xyz/itm/7d2d5fc8-9fca-4d45-8727-8342e709963a/sold
