@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 478555 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 478576 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -99703,9 +99703,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-08-02 at $53
 
 ## 2015 Pokémon XY Concept Pack Magma Team Vs Aqua Team Double Crisis 1st Edition Japanese Team Magma's Aron #012
-`team-magmas-aron-japanese-double-crisis-1st-edition-12` · checked 2026-12-20 · https://alt.xyz/itm/abe7b953-536c-4e0a-88f4-0fba4b8c4309/sold
+`team-magmas-aron-japanese-double-crisis-1st-edition-12` · checked 2026-12-22 · https://alt.xyz/itm/abe7b953-536c-4e0a-88f4-0fba4b8c4309/sold, https://alt.xyz/itm/dd91438e-25f5-43a8-b9ff-17c27a9fa467/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-18 at $81
+- **PSA 10**: 15 sales, newest 2026-10-18 at $81
+- **PSA 9**: 5 sales, newest 2026-10-11 at $26
+- **CGC 10**: 2 sales, newest 2026-10-11 at $17
+- **CGC Pristine 10**: 2 sales, newest 2026-03-22 at $38
 
 ## 2015 Pokémon XY Concept Pack Magma Team Vs Aqua Team Double Crisis 1st Edition Japanese Team Magma's Camerupt #002
 `team-magmas-camerupt-japanese-double-crisis-1st-edition-2` · checked 2026-12-20 · https://alt.xyz/itm/dc4ee334-1de1-4e84-9bd5-ba9cc3536713/sold
