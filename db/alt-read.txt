@@ -12277,3 +12277,5 @@ smeargle-japanese-8-blue-shock-first-53 | ONEREAD-DONE | 2026-12-22 | replaced 7
 mewtwo-spirit-link-japanese-8-blue-shock-first-56 | ONEREAD-DONE | 2026-12-22 | replaced 4 sales (last 12 months + Alt's span per grade) with 29 from Alt; pop 12 grades
 camerupt-ex-primal-clash-29 | ONEREAD-DONE | 2026-12-22 | replaced 5 sales (last 12 months + Alt's span per grade) with 65 from Alt; pop 26 grades
 reshiram-center-promotion-july-161 | ONEREAD-DONE | 2026-12-22 | replaced 10 sales (last 12 months + Alt's span per grade) with 35 from Alt; pop 13 grades
+m-scizor-ex-japanese-rage-of-broken-heavens-1st-edition-87 | ONEREAD-DONE | 2026-12-22 | replaced 5 sales (last 12 months + Alt's span per grade) with 32 from Alt; pop 14 grades
+manaphy-ex-japanese-rage-of-broken-heavens-1st-edition-83 | ONEREAD-DONE | 2026-12-22 | replaced 5 sales (last 12 months + Alt's span per grade) with 28 from Alt; pop 13 grades

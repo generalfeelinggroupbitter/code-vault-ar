@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 472843 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 472893 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -96050,10 +96050,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 6 sales, newest 2026-11-29 at $189
 
 ## 2015 Pokémon Rage of the Broken Heavens Japanese 1st Edition M Scizor Ex #87
-`m-scizor-ex-japanese-rage-of-broken-heavens-1st-edition-87` · checked 2026-12-20 · https://alt.xyz/itm/ced439b9-68c4-47c0-9772-74724b67ccfe/sold
+`m-scizor-ex-japanese-rage-of-broken-heavens-1st-edition-87` · checked 2026-12-22 · https://alt.xyz/itm/ced439b9-68c4-47c0-9772-74724b67ccfe/sold, https://alt.xyz/itm/3cb73adf-a558-45af-b628-de53fbc24fbd/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-06 at $434
-- **PSA 9**: 1 sale, newest 2026-11-21 at $150
+- **PSA 10**: 16 sales, newest 2026-12-06 at $434
+- **PSA 9**: 13 sales, newest 2026-11-21 at $150
+- **PSA 8**: 1 sale, newest 2026-09-13 at $51
+- **CGC 10**: 2 sales, newest 2026-08-25 at $196
 
 ## 2015 Pokémon Rage of the Broken Heavens Japanese 1st Edition Scizor Spirit Link #76
 `scizor-spirit-link-japanese-rage-of-broken-heavens-1st-edition-76` · checked 2026-12-20 · https://alt.xyz/itm/b9aa5a7f-d4b4-4e36-99a3-b6f38c33600a/sold
@@ -100208,11 +100210,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-13 at $52
 
 ## 2015 Pokémon XY Rage of the Broken Heavens Japanese 1st Edition Manaphy Ex #83
-`manaphy-ex-japanese-rage-of-broken-heavens-1st-edition-83` · checked 2026-12-20 · https://alt.xyz/itm/97972764-8cb9-44e1-81f4-875e9fffe512/sold
+`manaphy-ex-japanese-rage-of-broken-heavens-1st-edition-83` · checked 2026-12-22 · https://alt.xyz/itm/97972764-8cb9-44e1-81f4-875e9fffe512/sold, https://alt.xyz/itm/0aee9e68-7eab-43c8-be19-47feee63d61b/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-13 at $335
+- **PSA 10**: 16 sales, newest 2026-12-13 at $335
+- **PSA 9**: 2 sales, newest 2025-02-16 at $36
+- **PSA 8**: 1 sale, newest 2026-08-17 at $100
+- **PSA 7**: 1 sale, newest 2025-01-07 at $25
 - **CGC 10**: 1 sale, newest 2026-12-06 at $50
+- **CGC 9**: 1 sale, newest 2025-06-12 at $65
 - **CGC 8.5**: 1 sale, newest 2026-10-18 at $53
+- **CGC 7**: 1 sale, newest 2026-06-03 at $10
+- **BGS 9.5**: 1 sale, newest 2025-09-28 at $61
+- **CGC Pristine 10**: 3 sales, newest 2025-09-09 at $170
 
 ## 2015 Pokémon XY Rage of the Broken Heavens Japanese Secret Gyarados Ex #89
 `gyarados-ex-japanese-rage-of-broken-heavens-89` · checked 2026-12-22 · https://alt.xyz/itm/b1cca816-628d-4334-acba-93bf376d776a/sold, https://alt.xyz/itm/bf54ba2b-2d80-4d98-9cb1-e0561909181e/sold
