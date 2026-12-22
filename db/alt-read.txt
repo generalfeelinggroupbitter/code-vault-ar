@@ -12785,3 +12785,4 @@ blastoise-japanese-cold-flare-14 | ONEREAD-DONE | 2026-12-23 | replaced 5 sales 
 hydreigon-legendary-treasures-holo-99 | ONEREAD-DONE | 2026-12-23 | replaced 5 sales (last 12 months + Alt's span per grade) with 45 from Alt; pop 16 grades
 giratina-plasma-storm-holo-62 | ONEREAD-DONE | 2026-12-23 | replaced 7 sales (last 12 months + Alt's span per grade) with 26 from Alt; pop 22 grades
 reshiram-legendary-treasures-reverse-holo-28 | ONEREAD-DONE | 2026-12-23 | replaced 5 sales (last 12 months + Alt's span per grade) with 20 from Alt; pop 16 grades
+tornadus-ex-promo-prerelease-bw96 | ONEREAD-DONE | 2026-12-23 | replaced 4 sales (last 12 months + Alt's span per grade) with 34 from Alt; pop 19 grades

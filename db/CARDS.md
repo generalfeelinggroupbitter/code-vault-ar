@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 490522 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 490552 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -85037,12 +85037,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 2 sales, newest 2026-07-12 at $70
 
 ## 2013 Pokémon Black & White Promo Legendary Treasures Prerelease Tornadus Ex #BW96
-`tornadus-ex-promo-prerelease-bw96` · checked 2026-12-20 · https://alt.xyz/itm/32e35b4c-f25a-481e-abd1-32ecb5144baa/sold
+`tornadus-ex-promo-prerelease-bw96` · checked 2026-12-23 · https://alt.xyz/itm/32e35b4c-f25a-481e-abd1-32ecb5144baa/sold, https://alt.xyz/itm/640d81ba-7669-4543-adc8-01741e817171/sold
 
-- **PSA 9**: 1 sale, newest 2026-09-23 at $345
-- **PSA 7**: 1 sale, newest 2026-10-09 at $60
-- **CGC 8**: 1 sale, newest 2026-10-11 at $54
-- **CGC 7.5**: 1 sale, newest 2026-10-13 at $50
+- **PSA 9**: 2 sales, newest 2026-09-23 at $345
+- **PSA 8**: 2 sales, newest 2026-05-22 at $58
+- **PSA 7**: 3 sales, newest 2026-10-09 at $60
+- **CGC 9**: 2 sales, newest 2026-04-28 at $115
+- **CGC 8.5**: 3 sales, newest 2026-07-09 at $21
+- **CGC 8**: 2 sales, newest 2026-10-11 at $54
+- **CGC 7**: 6 sales, newest 2026-07-12 at $14
+- **CGC 5.5**: 1 sale, newest 2026-07-28 at $18
+- **CGC 6**: 1 sale, newest 2026-06-15 at $13
+- **CGC 6.5**: 5 sales, newest 2026-10-04 at $24
+- **CGC 7.5**: 7 sales, newest 2026-10-13 at $50
 
 ## 2013 Pokémon Black & White Promo Lucario #BW85
 `lucario-promo-bw85` · checked 2026-12-21 · https://alt.xyz/itm/c6df008a-b851-4c29-ad2a-f2e25c90c310/sold, https://alt.xyz/itm/a9c72316-ef19-4dc1-b4d8-f2a6e2225a3b/sold
