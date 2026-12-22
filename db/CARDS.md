@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 490426 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 490488 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -83257,9 +83257,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 1 sale, newest 2026-04-12 at $58
 
 ## 2012 Pokémon Japanese Black & White Cold Flare Blastoise #14
-`blastoise-japanese-cold-flare-14` · checked 2026-12-20 · https://alt.xyz/itm/13c9a53b-b1a8-4abf-bdc7-cbc5ea2fb00a/sold
+`blastoise-japanese-cold-flare-14` · checked 2026-12-23 · https://alt.xyz/itm/13c9a53b-b1a8-4abf-bdc7-cbc5ea2fb00a/sold, https://alt.xyz/itm/318bc4d3-993c-44d6-a792-2f7c3390aa91/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-03 at $405
+- **PSA 10**: 16 sales, newest 2026-12-03 at $405
+- **PSA 9**: 9 sales, newest 2026-09-08 at $135
+- **PSA 8**: 2 sales, newest 2026-08-15 at $35
 
 ## 2012 Pokémon Japanese Black & White Cold Flare Celebi Ex #4
 `celebi-ex-japanese-cold-flare-4` · checked 2026-12-21 · https://alt.xyz/itm/6e56a771-3b82-445e-a171-e958a270f6c8/sold, https://alt.xyz/itm/12c34dde-70ad-4faa-80a0-1075aff1e549/sold
@@ -85503,11 +85505,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 2 sales, newest 2026-05-10 at $11
 
 ## 2013 Pokémon Black and White Legendary Treasures Holo Hydreigon #99
-`hydreigon-legendary-treasures-holo-99` · checked 2026-12-20 · https://alt.xyz/itm/0d55a52f-4583-4b58-908c-c11a71cd1f05/sold
+`hydreigon-legendary-treasures-holo-99` · checked 2026-12-23 · https://alt.xyz/itm/0d55a52f-4583-4b58-908c-c11a71cd1f05/sold, https://alt.xyz/itm/adffc135-113e-4a1d-8e6f-5e4dc6572e62/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-22 at $6,000
-- **PSA 7**: 2 sales, newest 2026-10-25 at $56
+- **PSA 10**: 7 sales, newest 2026-10-22 at $6,000
+- **PSA 9**: 16 sales, newest 2026-06-28 at $56
+- **PSA 8**: 4 sales, newest 2026-09-13 at $30
+- **PSA 7**: 4 sales, newest 2026-10-25 at $62
 - **CGC 10**: 1 sale, newest 2026-09-29 at $600
+- **CGC 9**: 5 sales, newest 2026-08-24 at $34
+- **CGC 8.5**: 1 sale, newest 2026-08-23 at $12
+- **CGC 8**: 4 sales, newest 2025-10-26 at $8
+- **CGC 7.5**: 3 sales, newest 2026-11-01 at $13
 
 ## 2013 Pokémon Black and White Legendary Treasures Holo Kyurem #43
 `kyurem-legendary-treasures-holo-43` · checked 2026-12-21 · https://alt.xyz/itm/75a2ac0a-d3f2-436e-84d9-bd20428afac8/sold, https://alt.xyz/itm/dce3de13-7ccc-417d-bd3a-f192268bd3d6/sold
