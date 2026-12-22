@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 509866 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 509905 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -105956,11 +105956,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG 6**: 1 sale, newest 2026-10-15 at $5,520
 
 ## 2016 Pokémon XY Break Promo Japanese Special Pack Holo Pikachu Libre #247
-`pikachu-libre-japanese-break-promo-holo-247` · checked 2026-12-22 · https://alt.xyz/itm/e73fa561-d740-4243-be9a-5c5acedaae3f/sold
+`pikachu-libre-japanese-break-promo-holo-247` · checked 2026-12-23 · https://alt.xyz/itm/e73fa561-d740-4243-be9a-5c5acedaae3f/sold, https://alt.xyz/itm/0f56dd38-c7de-433f-aeb6-358be0e1093c/sold
 
-- **PSA 10**: 7 sales, newest 2026-11-29 at $1,867
-- **PSA 9**: 4 sales, newest 2026-12-05 at $400
-- **PSA 7**: 1 sale, newest 2026-10-18 at $165
+- **PSA 10**: 14 sales, newest 2026-11-29 at $1,867
+- **PSA 9**: 16 sales, newest 2026-12-05 at $400
+- **PSA 8**: 3 sales, newest 2025-03-06 at $67
+- **PSA 7**: 3 sales, newest 2026-10-18 at $165
+- **PSA 6**: 2 sales, newest 2023-01-29 at $25
+- **CGC 10**: 2 sales, newest 2025-12-07 at $348
+- **CGC 9.5**: 1 sale, newest 2025-12-07 at $180
+- **CGC 9**: 2 sales, newest 2026-02-18 at $288
+- **CGC 8.5**: 1 sale, newest 2024-10-11 at $73
+- **CGC 7**: 1 sale, newest 2024-09-29 at $19
+- **CGC Authentic**: 1 sale, newest 2026-01-03 at $460
+- **CGC Pristine 10**: 1 sale, newest 2025-08-22 at $860
+- **PSA 8.5**: 1 sale, newest 2026-01-21 at $610
+- **PSA Authentic**: 3 sales, newest 2026-11-29 at $840
 
 ## 2016 Pokémon XY Break Promo Special Box Japanese Holo Luigi Pikachu #295
 `luigi-pikachu-japanese-break-special-box-promo-holo-295` · checked 2026-12-23 · https://alt.xyz/itm/c900007c-7c2d-4b98-b5e1-f3d82c735bfc/sold, https://alt.xyz/itm/74ccf84a-0429-419b-8842-6982f722c260/sold
