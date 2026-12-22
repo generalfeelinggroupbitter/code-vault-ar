@@ -12353,3 +12353,5 @@ flygon-ex-japanese-break-promo-114 | ONEREAD-DONE | 2026-12-22 | replaced 3 sale
 mewtwo-ex-japanese-red-flash-1st-edition-27 | ONEREAD-DONE | 2026-12-22 | replaced 15 sales (last 12 months + Alt's span per grade) with 72 from Alt; pop 21 grades
 tyranitar-ex-japanese-bandit-ring-42 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 15 from Alt; pop 8 grades
 team-magmas-claydol-japanese-double-crisis-1st-edition-11 | ONEREAD-DONE | 2026-12-22 | replaced 4 sales (last 12 months + Alt's span per grade) with 37 from Alt; pop 10 grades
+lugia-ex-japanese-bandit-ring-1st-edition-68 | ONEREAD-DONE | 2026-12-22 | replaced 18 sales (last 12 months + Alt's span per grade) with 43 from Alt; pop 15 grades
+pikachu-card-game-raichu-break-evolution-pack-1 | ONEREAD-DONE | 2026-12-22 | replaced 14 sales (last 12 months + Alt's span per grade) with 56 from Alt; pop 19 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 474864 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 474931 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -94893,12 +94893,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 2 sales, newest 2023-07-02 at $120
 
 ## 2015 Pokémon Bandit Ring Japanese 1st Edition Lugia Ex #68
-`lugia-ex-japanese-bandit-ring-1st-edition-68` · checked 2026-12-20 · https://alt.xyz/itm/cf9321bd-72b8-4153-a647-f042b6cd48b6/sold
+`lugia-ex-japanese-bandit-ring-1st-edition-68` · checked 2026-12-22 · https://alt.xyz/itm/cf9321bd-72b8-4153-a647-f042b6cd48b6/sold, https://alt.xyz/itm/21b22b4d-d2ae-4b4e-8d21-aeaff7b65d98/sold
 
-- **PSA 10**: 15 sales, newest 2026-12-19 at $149
-- **PSA 9**: 1 sale, newest 2026-10-11 at $90
-- **CGC 10**: 1 sale, newest 2026-10-11 at $70
-- **CGC 9**: 1 sale, newest 2026-10-10 at $55
+- **PSA 10**: 16 sales, newest 2026-12-19 at $149
+- **PSA 9**: 11 sales, newest 2026-10-11 at $90
+- **PSA 8**: 4 sales, newest 2026-05-30 at $49
+- **PSA 7**: 1 sale, newest 2026-10-07 at $40
+- **PSA 6**: 1 sale, newest 2025-01-01 at $8
+- **PSA 5**: 1 sale, newest 2025-02-16 at $8
+- **CGC 10**: 4 sales, newest 2026-10-11 at $70
+- **CGC 9**: 2 sales, newest 2026-12-13 at $28
+- **CGC 8.5**: 1 sale, newest 2026-02-08 at $7
+- **BGS 9.5**: 1 sale, newest 2025-04-28 at $34
+- **CGC Pristine 10**: 1 sale, newest 2026-05-21 at $101
 
 ## 2015 Pokémon Bandit Ring Japanese 1st Edition Meowth #61
 `meowth-japanese-bandit-ring-1st-edition-61` · checked 2026-12-20 · https://alt.xyz/itm/4e6bc4f7-9832-490b-b9a4-3157eabf33e5/sold
@@ -95349,9 +95356,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 5 sales, newest 2026-12-10 at $76
 
 ## 2015 Pokémon Card Game XY Raichu Break Evolution Pack Pikachu #001
-`pikachu-card-game-raichu-break-evolution-pack-1` · checked 2026-12-20 · https://alt.xyz/itm/35994e52-edf3-4653-a33a-30faa1bd7f12/sold
+`pikachu-card-game-raichu-break-evolution-pack-1` · checked 2026-12-22 · https://alt.xyz/itm/35994e52-edf3-4653-a33a-30faa1bd7f12/sold, https://alt.xyz/itm/24276d35-eb7b-4ae6-90e2-f8402664fe52/sold
 
-- **PSA 10**: 14 sales, newest 2026-12-14 at $125
+- **PSA 10**: 15 sales, newest 2026-12-14 at $125
+- **PSA 9**: 16 sales, newest 2026-12-20 at $16
+- **PSA 8**: 3 sales, newest 2025-08-30 at $16
+- **PSA 7**: 1 sale, newest 2023-01-01 at $15
+- **PSA 6**: 1 sale, newest 2026-07-24 at $19
+- **CGC 10**: 6 sales, newest 2026-12-06 at $25
+- **CGC 9.5**: 2 sales, newest 2026-06-07 at $13
+- **CGC 9**: 1 sale, newest 2026-05-03 at $42
+- **CGC 7.5**: 2 sales, newest 2026-05-10 at $11
+- **CGC Pristine 10**: 9 sales, newest 2026-06-28 at $186
 
 ## 2015 Pokémon Card Game XY Raichu Break Evolution Pack Raichu #002
 `raichu-card-game-break-evolution-pack-2` · checked 2026-12-20 · https://alt.xyz/itm/d7b47add-1011-4270-b32d-e8f135ee8de1/sold
