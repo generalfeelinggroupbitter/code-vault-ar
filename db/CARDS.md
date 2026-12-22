@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 478701 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 478738 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -98765,9 +98765,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-08-27 at $293
 
 ## 2015 Pokémon XY Breakthrough Cosmos Vivillon #15
-`vivillon-breakthrough-cosmos-15` · checked 2026-12-20 · https://alt.xyz/itm/3ed50498-3e9d-4113-8fdc-80d925131667/sold
+`vivillon-breakthrough-cosmos-15` · checked 2026-12-22 · https://alt.xyz/itm/3ed50498-3e9d-4113-8fdc-80d925131667/sold, https://alt.xyz/itm/fc2bcb4c-fe2b-426e-b11c-98bbf97046b4/sold
 
-- **PSA 9**: 4 sales, newest 2026-12-18 at $89
+- **PSA 9**: 9 sales, newest 2026-12-20 at $100
+- **PSA 7**: 2 sales, newest 2026-08-04 at $14
+- **PSA 6**: 1 sale, newest 2026-04-14 at $3
+- **CGC 10**: 1 sale, newest 2026-07-12 at $6
+- **CGC 9**: 1 sale, newest 2024-04-28 at $7
+- **CGC 5**: 1 sale, newest 2024-07-03 at $4
 
 ## 2015 Pokémon XY Breakthrough Cosmos Zoroark #91
 `zoroark-breakthrough-cosmos-91` · checked 2026-12-22 · https://alt.xyz/itm/1311739d-b8ef-42dc-8800-a896837aa4f6/sold, https://alt.xyz/itm/31870b38-67b6-4bae-8aaa-333b65801cfb/sold
@@ -99494,9 +99499,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-04-24 at $14
 
 ## 2015 Pokémon XY Concept Pack Legendary Shine Collection 1st Edition Japanese Braixen #004
-`braixen-japanese-concept-pack-legendary-shine-collection-1st-edition-4` · checked 2026-12-20 · https://alt.xyz/itm/78c2fc16-f695-44f8-be0e-2db43edc4fff/sold
+`braixen-japanese-concept-pack-legendary-shine-collection-1st-edition-4` · checked 2026-12-22 · https://alt.xyz/itm/78c2fc16-f695-44f8-be0e-2db43edc4fff/sold, https://alt.xyz/itm/4d9937ed-da2d-47eb-97ae-c8c4c9f51b2a/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-03 at $89
+- **PSA 10**: 16 sales, newest 2026-12-03 at $89
+- **PSA 9**: 3 sales, newest 2026-08-28 at $80
+- **PSA 8**: 2 sales, newest 2024-06-06 at $26
+- **PSA 7**: 1 sale, newest 2026-08-23 at $25
+- **PSA 6**: 1 sale, newest 2026-11-27 at $10
+- **CGC 10**: 2 sales, newest 2025-10-19 at $17
+- **CGC 9**: 1 sale, newest 2026-04-19 at $8
+- **CGC 8.5**: 1 sale, newest 2026-04-19 at $8
+- **CGC Pristine 10**: 4 sales, newest 2026-08-23 at $37
 
 ## 2015 Pokémon XY Concept Pack Legendary Shine Collection 1st Edition Japanese Dedenne #010
 `dedenne-japanese-concept-pack-legendary-shine-collection-1st-edition-10` · checked 2026-12-22 · https://alt.xyz/itm/416282d2-2f0f-490b-97ae-eb6980790efb/sold, https://alt.xyz/itm/b424e6c4-510f-404c-914c-12a10a9cc036/sold
