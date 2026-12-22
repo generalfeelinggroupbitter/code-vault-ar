@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 467293 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 467414 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -96946,9 +96946,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2025-10-26 at $2,700
 
 ## 2015 Pokémon XY Bandit Ring Japanese Primal Kyogre Ex #93
-`primal-kyogre-ex-japanese-bandit-ring-93` · checked 2026-12-20 · https://alt.xyz/itm/d7d5d96f-5c2e-467c-ac26-846b78fad24e/sold
+`primal-kyogre-ex-japanese-bandit-ring-93` · checked 2026-12-22 · https://alt.xyz/itm/d7d5d96f-5c2e-467c-ac26-846b78fad24e/sold, https://alt.xyz/itm/77a8a16f-027f-4407-b608-47fc93b1979a/sold
 
-- **PSA 10**: 6 sales, newest 2026-11-05 at $990
+- **PSA 10**: 15 sales, newest 2026-11-05 at $990
+- **PSA 9**: 12 sales, newest 2026-05-01 at $400
+- **PSA 8**: 2 sales, newest 2023-05-14 at $59
+- **CGC Authentic**: 1 sale, newest 2025-08-04 at $82
+- **CGC Pristine 10**: 2 sales, newest 2026-03-14 at $1,200
 
 ## 2015 Pokémon XY Black Star Promo Ancient Origins Prerelease Holo Gyarados #XY60
 `gyarados-star-ancient-origins-promo-prerelease-holo-xy60` · checked 2026-12-22 · https://alt.xyz/itm/bb27b2b8-00a0-43b4-ad0b-e1d36a4a3ab6/sold, https://alt.xyz/itm/6717929d-0bd6-426d-95ea-1f7ea1264356/sold
@@ -97821,12 +97825,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG 10**: 1 sale, newest 2026-12-17 at $2,828
 
 ## 2015 Pokémon XY Breakthrough Mewtwo Ex #61
-`mewtwo-ex-breakthrough-61` · checked 2026-12-20 · https://alt.xyz/itm/1e9fcf57-ff5d-4a13-ad1c-d2b0c3647b44/sold
+`mewtwo-ex-breakthrough-61` · checked 2026-12-22 · https://alt.xyz/itm/1e9fcf57-ff5d-4a13-ad1c-d2b0c3647b44/sold, https://alt.xyz/itm/fc2a93bc-39a0-4f6a-b79e-85874b9a4424/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-06 at $1,410
-- **PSA 8**: 5 sales, newest 2026-11-11 at $80
-- **CGC 9**: 1 sale, newest 2026-10-22 at $52
-- **BGS 9.5**: 1 sale, newest 2026-10-11 at $270
+- **PSA 10**: 16 sales, newest 2026-12-06 at $1,410
+- **PSA 9**: 15 sales, newest 2026-09-13 at $120
+- **PSA 8**: 16 sales, newest 2026-11-26 at $30
+- **PSA 7**: 12 sales, newest 2026-11-11 at $43
+- **PSA 6**: 4 sales, newest 2026-10-20 at $20
+- **PSA 5**: 2 sales, newest 2026-11-11 at $30
+- **PSA 3**: 1 sale, newest 2026-02-20 at $11
+- **PSA 1**: 1 sale, newest 2026-09-15 at $56
+- **CGC 10**: 2 sales, newest 2025-04-13 at $30
+- **CGC 9.5**: 1 sale, newest 2026-09-12 at $11
+- **CGC 9**: 8 sales, newest 2026-10-22 at $52
+- **CGC 8.5**: 12 sales, newest 2026-11-04 at $27
+- **CGC 8**: 4 sales, newest 2026-08-11 at $26
+- **BGS 9.5**: 2 sales, newest 2026-10-11 at $270
+- **BGS 8**: 1 sale, newest 2022-01-19 at $25
+- **BGS 7.5**: 1 sale, newest 2026-08-26 at $10
+- **BGS Authentic**: 1 sale, newest 2026-02-20 at $24
+- **CGC 3.5**: 1 sale, newest 2025-03-10 at $7
+- **CGC Authentic**: 3 sales, newest 2026-03-29 at $14
+- **CGC Pristine 10**: 1 sale, newest 2026-09-25 at $1,000
+- **SGC 3.5**: 1 sale, newest 2024-06-20 at $2
+- **SGC 7**: 1 sale, newest 2025-04-25 at $12
 
 ## 2015 Pokémon XY Breakthrough Mewtwo Ex #62
 `mewtwo-ex-breakthrough-62` · checked 2026-12-20 · https://alt.xyz/itm/e96bca70-6bfb-4d5c-80c6-2bbbed38bbd4/sold
