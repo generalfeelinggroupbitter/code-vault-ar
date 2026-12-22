@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 516860 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 516955 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -108111,9 +108111,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-12-13 at $217
 
 ## 2016 Pokémon XY Evolutions Reverse Holo Koffing #50
-`koffing-evolutions-reverse-holo-50` · checked 2026-12-22 · https://alt.xyz/itm/d2d7ee13-a03b-482f-8395-9522984cfed3/sold
+`koffing-evolutions-reverse-holo-50` · checked 2026-12-23 · https://alt.xyz/itm/d2d7ee13-a03b-482f-8395-9522984cfed3/sold, https://alt.xyz/itm/6e289f6f-d8ef-448b-90e3-94ac795ad7ff/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-21 at $425
+- **PSA 10**: 15 sales, newest 2026-11-21 at $425
+- **PSA 9**: 16 sales, newest 2026-11-07 at $47
+- **PSA 8**: 16 sales, newest 2026-12-20 at $25
+- **PSA 7**: 5 sales, newest 2025-03-30 at $10
+- **PSA 5**: 3 sales, newest 2022-11-04 at $6
+- **PSA 1**: 1 sale, newest 2024-09-20 at $19
+- **CGC 10**: 5 sales, newest 2026-09-19 at $56
+- **CGC 9.5**: 5 sales, newest 2026-12-04 at $27
+- **CGC 9**: 6 sales, newest 2026-11-29 at $14
+- **CGC 8.5**: 8 sales, newest 2026-03-30 at $50
+- **CGC 8**: 2 sales, newest 2025-05-26 at $12
+- **CGC 6.5**: 2 sales, newest 2025-11-30 at $8
+- **CGC Authentic**: 7 sales, newest 2026-11-07 at $6
+- **PSA 8.5**: 1 sale, newest 2025-07-07 at $10
 
 ## 2016 Pokémon XY Evolutions Reverse Holo Machamp #59
 `machamp-evolutions-reverse-holo-59` · checked 2026-12-22 · https://alt.xyz/itm/6f72e727-e681-4791-8223-08a8c6cc8086/sold
@@ -110258,11 +110271,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 1 sale, newest 2025-08-27 at $346
 
 ## 2016 Pokémon XY Promo Worlds 16 - Top Thirty Two Champions Festival #XY176
-`champions-festival-promo-xy176` · checked 2026-12-22 · https://alt.xyz/itm/6f47d7c9-01b4-4472-82b1-1528e13605d0/sold
+`champions-festival-promo-xy176` · checked 2026-12-23 · https://alt.xyz/itm/6f47d7c9-01b4-4472-82b1-1528e13605d0/sold, https://alt.xyz/itm/a077f1b1-0436-4a81-b08a-88e98b15f84e/sold
 
-- **PSA 8**: 2 sales, newest 2026-11-22 at $720
-- **PSA 7**: 1 sale, newest 2026-12-17 at $813
-- **CGC 8**: 1 sale, newest 2026-10-28 at $830
+- **PSA 8**: 1 sale, newest 2024-11-10 at $3,960
+- **PSA 7**: 5 sales, newest 2026-09-18 at $17,781
+- **PSA 6**: 4 sales, newest 2026-12-17 at $10,313
 
 ## 2016 Pokémon XY Promo Xerneas Ex #XY149
 `xerneas-ex-promo-xy149` · checked 2026-12-23 · https://alt.xyz/itm/3024d180-3338-41ef-bfeb-c5515da038f9/sold, https://alt.xyz/itm/159e1b39-e1ab-405e-a647-f1d3d48b600a/sold

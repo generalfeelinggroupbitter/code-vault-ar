@@ -13127,3 +13127,5 @@ mega-salamence-ex-star-promo-xy171 | ONEREAD-DONE | 2026-12-23 | replaced 7 sale
 nidoking-evolutions-reverse-holo-45 | ONEREAD-DONE | 2026-12-23 | replaced 16 sales (last 12 months + Alt's span per grade) with 106 from Alt; pop 26 grades
 haunter-evolutions-reverse-holo-48 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 100 from Alt; pop 27 grades
 glaceon-ex-japanese-awakening-psychic-king-1st-edition-79 | ONEREAD-DONE | 2026-12-23 | replaced 9 sales (last 12 months + Alt's span per grade) with 34 from Alt; pop 14 grades
+koffing-evolutions-reverse-holo-50 | ONEREAD-DONE | 2026-12-23 | replaced 3 sales (last 12 months + Alt's span per grade) with 92 from Alt; pop 23 grades
+champions-festival-promo-xy176 | ONEREAD-DONE | 2026-12-23 | replaced 4 sales (last 12 months + Alt's span per grade) with 10 from Alt; pop 4 grades
