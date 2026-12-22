@@ -13117,3 +13117,5 @@ cyndaquil-japanese-break-promo-223 | ONEREAD-DONE | 2026-12-23 | replaced 6 sale
 ninetales-evolutions-reverse-holo-15 | ONEREAD-DONE | 2026-12-23 | replaced 11 sales (last 12 months + Alt's span per grade) with 124 from Alt; pop 27 grades
 ninetales-ex-generations-holo-13 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 77 from Alt; pop 23 grades
 m-gengar-ex-korean-premium-champion-pack-49 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 6 from Alt; pop 4 grades
+machamp-evolutions-staff-prerelease-holo-59 | ONEREAD-DONE | 2026-12-23 | replaced 5 sales (last 12 months + Alt's span per grade) with 53 from Alt; pop 15 grades
+m-gardevoir-ex-japanese-cruel-traitor-1st-edition-57 | ONEREAD-DONE | 2026-12-23 | replaced 6 sales (last 12 months + Alt's span per grade) with 25 from Alt; pop 7 grades

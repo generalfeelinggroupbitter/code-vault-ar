@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 516257 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 516324 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -103924,11 +103924,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-07 at $250
 
 ## 2016 Pokémon Japanese XY Cruel Traitor 1st Edition M Gardevoir Ex #57
-`m-gardevoir-ex-japanese-cruel-traitor-1st-edition-57` · checked 2026-12-22 · https://alt.xyz/itm/23530b9c-d3d8-4c88-949e-5a82befc488b/sold
+`m-gardevoir-ex-japanese-cruel-traitor-1st-edition-57` · checked 2026-12-23 · https://alt.xyz/itm/23530b9c-d3d8-4c88-949e-5a82befc488b/sold, https://alt.xyz/itm/04e710f2-9ac9-485f-afe1-f046ace82947/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-21 at $442
-- **PSA 9**: 2 sales, newest 2026-10-22 at $243
-- **PSA 8**: 1 sale, newest 2026-11-14 at $127
+- **PSA 10**: 16 sales, newest 2026-11-21 at $442
+- **PSA 9**: 5 sales, newest 2026-10-22 at $243
+- **PSA 8**: 3 sales, newest 2026-11-14 at $127
+- **PSA 7**: 1 sale, newest 2023-10-22 at $38
 
 ## 2016 Pokémon Japanese XY Cruel Traitor 1st Edition Nidoking #22
 `nidoking-japanese-cruel-traitor-1st-edition-22` · checked 2026-12-22 · https://alt.xyz/itm/e5345afd-daa9-42f2-98c4-0e6752a9940c/sold
@@ -107723,10 +107724,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2024-10-08 at $523
 
 ## 2016 Pokémon XY Evolutions Prerelease Staff Holo Machamp #59
-`machamp-evolutions-staff-prerelease-holo-59` · checked 2026-12-22 · https://alt.xyz/itm/2ea38df6-0070-45b4-888e-9dc66830a305/sold
+`machamp-evolutions-staff-prerelease-holo-59` · checked 2026-12-23 · https://alt.xyz/itm/2ea38df6-0070-45b4-888e-9dc66830a305/sold, https://alt.xyz/itm/eb035ce9-d1a1-4e1d-bd29-4203a88b6458/sold
 
-- **PSA 9**: 2 sales, newest 2026-11-01 at $468
-- **PSA 8**: 3 sales, newest 2026-12-06 at $675
+- **PSA 10**: 5 sales, newest 2026-01-27 at $5,000
+- **PSA 9**: 15 sales, newest 2026-11-01 at $468
+- **PSA 8**: 14 sales, newest 2026-12-06 at $675
+- **PSA 7**: 10 sales, newest 2026-07-12 at $321
+- **PSA 6**: 5 sales, newest 2026-07-09 at $131
+- **PSA 5**: 1 sale, newest 2022-11-26 at $86
+- **PSA 1**: 1 sale, newest 2026-07-13 at $600
+- **BGS 8.5**: 1 sale, newest 2025-06-30 at $219
+- **BGS 7**: 1 sale, newest 2026-03-28 at $295
 
 ## 2016 Pokémon XY Evolutions Prerelease Staff Holo Mewtwo #51
 `mewtwo-evolutions-staff-prerelease-holo-51` · checked 2026-12-23 · https://alt.xyz/itm/f04c8342-e371-443a-a1d3-ece02632138f/sold, https://alt.xyz/itm/4b6e9aed-aeeb-4a6a-826e-427da96dcc77/sold
