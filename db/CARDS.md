@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 490813 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 490840 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -95480,9 +95480,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 5**: 1 sale, newest 2024-03-25 at $25
 
 ## 2015 Pokémon Bandit Ring Japanese Jolteon #26
-`jolteon-japanese-bandit-ring-26` · checked 2026-12-20 · https://alt.xyz/itm/eb42b536-3267-40aa-9130-153d2f984fb6/sold
+`jolteon-japanese-bandit-ring-26` · checked 2026-12-23 · https://alt.xyz/itm/eb42b536-3267-40aa-9130-153d2f984fb6/sold, https://alt.xyz/itm/8e7e7d35-6ef2-45c2-8bd0-8aca00a15b0d/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-24 at $102
+- **PSA 10**: 13 sales, newest 2026-11-24 at $102
+- **PSA 9**: 5 sales, newest 2026-04-18 at $40
+- **CGC 10**: 1 sale, newest 2026-07-02 at $14
+- **CGC Pristine 10**: 2 sales, newest 2026-09-06 at $65
 
 ## 2015 Pokémon Bandit Ring Japanese Machamp #88
 `machamp-japanese-bandit-ring-88` · checked 2026-12-22 · https://alt.xyz/itm/f141eb2a-0afb-4d6f-80f8-46aeab0a3c31/sold, https://alt.xyz/itm/f81947b8-c196-4874-a412-12a2f8aa3e5f/sold
@@ -95957,9 +95960,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2021-10-28 at $13
 
 ## 2015 Pokémon Emboar-Ex Vs Togekiss-Ex Deck Kit Japanese Arcanine #002
-`arcanine-japanese-emboar-ex-vs-togekiss-ex-deck-kit-2` · checked 2026-12-20 · https://alt.xyz/itm/48de3b6d-8ce3-4a97-bf14-147626be0c54/sold
+`arcanine-japanese-emboar-ex-vs-togekiss-ex-deck-kit-2` · checked 2026-12-23 · https://alt.xyz/itm/48de3b6d-8ce3-4a97-bf14-147626be0c54/sold, https://alt.xyz/itm/32fd17d1-76e8-479f-804d-a0bce9c61f09/sold
 
-- **PSA 9**: 2 sales, newest 2026-10-17 at $90
+- **PSA 10**: 8 sales, newest 2026-09-18 at $160
+- **PSA 9**: 3 sales, newest 2026-10-17 at $90
+- **CGC 10**: 1 sale, newest 2026-12-10 at $45
 
 ## 2015 Pokémon Emerald Break 1st Edition Japanese Altaria #44
 `altaria-japanese-emerald-break-1st-edition-44` · checked 2026-12-22 · https://alt.xyz/itm/5f3ecc6c-dfee-4c59-84aa-53fe9d5525e4/sold, https://alt.xyz/itm/cff3602c-0f33-4da3-8d7e-d49fabbc37bb/sold
