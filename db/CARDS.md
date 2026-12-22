@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 464818 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 464852 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -94804,10 +94804,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-10-31 at $68
 
 ## 2015 Pokémon Bandit Ring Japanese Holo Gyarados #021
-`gyarados-japanese-bandit-ring-holo-21` · checked 2026-12-20 · https://alt.xyz/itm/593c8435-1960-48e8-8208-ca7f36c23bdb/sold
+`gyarados-japanese-bandit-ring-holo-21` · checked 2026-12-22 · https://alt.xyz/itm/593c8435-1960-48e8-8208-ca7f36c23bdb/sold, https://alt.xyz/itm/8ae6bc8d-2502-447d-be7b-0ba2623b23ea/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-16 at $417
-- **PSA 9**: 4 sales, newest 2026-11-22 at $103
+- **PSA 9**: 16 sales, newest 2026-11-22 at $103
+- **PSA 8**: 5 sales, newest 2026-08-09 at $89
+- **PSA 7**: 2 sales, newest 2026-09-02 at $58
+- **PSA 6**: 2 sales, newest 2026-04-02 at $69
+- **PSA 5**: 1 sale, newest 2024-03-25 at $25
 
 ## 2015 Pokémon Bandit Ring Japanese Jolteon #26
 `jolteon-japanese-bandit-ring-26` · checked 2026-12-20 · https://alt.xyz/itm/eb42b536-3267-40aa-9130-153d2f984fb6/sold
@@ -98691,11 +98695,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 4**: 1 sale, newest 2026-12-14 at $35
 
 ## 2015 Pokémon XY Primal Clash Reverse Holo Bunnelby #121
-`bunnelby-primal-clash-reverse-holo-121` · checked 2026-12-20 · https://alt.xyz/itm/998e21d6-bbb0-453a-a925-a96fd51a5cb9/sold
+`bunnelby-primal-clash-reverse-holo-121` · checked 2026-12-22 · https://alt.xyz/itm/998e21d6-bbb0-453a-a925-a96fd51a5cb9/sold, https://alt.xyz/itm/b882352d-1a1f-4c92-ab2d-54b62644b37e/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-11 at $3,916
-- **PSA 9**: 2 sales, newest 2026-11-13 at $89
-- **PSA 8**: 1 sale, newest 2026-10-24 at $55
+- **PSA 10**: 2 sales, newest 2026-10-11 at $3,916
+- **PSA 9**: 7 sales, newest 2026-11-13 at $89
+- **PSA 8**: 3 sales, newest 2026-12-04 at $18
+- **CGC 9**: 1 sale, newest 2026-11-13 at $25
+- **BGS 8.5**: 1 sale, newest 2023-04-23 at $11
+- **CGC 6.5**: 1 sale, newest 2025-10-05 at $7
+- **CGC 7.5**: 1 sale, newest 2026-08-02 at $7
 
 ## 2015 Pokémon XY Primal Clash Reverse Holo Gorebyss #52
 `gorebyss-primal-clash-reverse-holo-52` · checked 2026-12-20 · https://alt.xyz/itm/212e453d-9c04-4a33-a1b5-cb2270a74b45/sold

@@ -12099,3 +12099,5 @@ gyarados-ancient-origins-reverse-holo-20 | ONEREAD-DONE | 2026-12-22 | replaced 
 m-latios-ex-roaring-skies-59 | ONEREAD-DONE | 2026-12-22 | replaced 27 sales (last 12 months + Alt's span per grade) with 124 from Alt; pop 32 grades
 mega-rayquaza-ex-japanese-bandit-ring-1st-edition-95 | ONEREAD-DONE | 2026-12-22 | replaced 41 sales (last 12 months + Alt's span per grade) with 87 from Alt; pop 27 grades
 m-rayquaza-ex-roaring-skies-76 | ONEREAD-DONE | 2026-12-22 | replaced 45 sales (last 12 months + Alt's span per grade) with 202 from Alt; pop 35 grades
+gyarados-japanese-bandit-ring-holo-21 | ONEREAD-DONE | 2026-12-22 | replaced 20 sales (last 12 months + Alt's span per grade) with 42 from Alt; pop 11 grades
+bunnelby-primal-clash-reverse-holo-121 | ONEREAD-DONE | 2026-12-22 | replaced 4 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 15 grades
