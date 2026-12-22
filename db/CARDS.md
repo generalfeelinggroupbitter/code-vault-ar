@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 473193 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 473209 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -95565,9 +95565,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-01 at $71
 
 ## 2015 Pokémon Japanese XY Bandit Ring Ampharos Ex #85
-`ampharos-ex-japanese-bandit-ring-85` · checked 2026-12-20 · https://alt.xyz/itm/05e8b114-e39a-40c6-8706-4b8bcd9520e7/sold
+`ampharos-ex-japanese-bandit-ring-85` · checked 2026-12-22 · https://alt.xyz/itm/05e8b114-e39a-40c6-8706-4b8bcd9520e7/sold, https://alt.xyz/itm/575acb7a-ed91-48d2-a8bb-c3832e4e0964/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-05 at $650
+- **PSA 10**: 12 sales, newest 2026-12-05 at $650
+- **CGC 7**: 1 sale, newest 2026-06-03 at $14
 
 ## 2015 Pokémon Japanese XY Bandit Ring Full Art/Kyurem Ex #84
 `full-art-kyurem-ex-japanese-bandit-ring-84` · checked 2026-12-20 · https://alt.xyz/itm/bd8237ca-636e-42af-9466-424e45fea58d/sold
@@ -98595,11 +98596,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-09-12 at $14
 
 ## 2015 Pokémon XY Breakthrough Reverse Holo Cubone #77
-`cubone-breakthrough-reverse-holo-77` · checked 2026-12-20 · https://alt.xyz/itm/0b82e020-b000-483f-868d-70ec4bb62101/sold
+`cubone-breakthrough-reverse-holo-77` · checked 2026-12-22 · https://alt.xyz/itm/0b82e020-b000-483f-868d-70ec4bb62101/sold, https://alt.xyz/itm/a21f3afb-662e-4e56-b569-c877b56798bc/sold
 
-- **PSA 9**: 2 sales, newest 2026-11-24 at $400
-- **PSA 7**: 1 sale, newest 2026-10-07 at $120
+- **PSA 9**: 5 sales, newest 2026-12-20 at $210
+- **PSA 7**: 2 sales, newest 2026-10-07 at $120
+- **PSA 6**: 1 sale, newest 2026-08-13 at $86
 - **CGC 8**: 1 sale, newest 2026-10-04 at $59
+- **CGC 6**: 1 sale, newest 2026-08-02 at $26
+- **CGC 6.5**: 1 sale, newest 2025-12-09 at $35
 
 ## 2015 Pokémon XY Breakthrough Reverse Holo Haunter #59
 `haunter-breakthrough-reverse-holo-59` · checked 2026-12-22 · https://alt.xyz/itm/162a4cfe-c91d-4a28-9901-3c46cf88bfac/sold, https://alt.xyz/itm/81b21e12-6991-4f7e-a984-1cf79200d6ee/sold
