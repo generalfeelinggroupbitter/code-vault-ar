@@ -12389,3 +12389,5 @@ swablu-japanese-emerald-break-59 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales 
 swampert-ex-rayquaza-mega-battle-participation-prize-137 | ONEREAD-DONE | 2026-12-22 | replaced 8 sales (last 12 months + Alt's span per grade) with 35 from Alt; pop 10 grades
 electrode-reverse-foil-roaring-skies-reverse-holo-22 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 2 from Alt; pop 3 grades
 golduck-break-japanese-card-game-palkia-ex-combo-deck-3 | ONEREAD-DONE | 2026-12-22 | replaced 6 sales (last 12 months + Alt's span per grade) with 36 from Alt; pop 17 grades
+hoopa-ex-japanese-bandit-ring-xy7-36 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 7 from Alt; pop 9 grades
+team-magmas-zangoose-japanese-double-crisis-1st-edition-22 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 25 from Alt; pop 7 grades

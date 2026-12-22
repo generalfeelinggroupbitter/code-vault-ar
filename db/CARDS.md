@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 475751 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 475777 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -94397,9 +94397,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8**: 3 sales, newest 2026-06-05 at $120
 
 ## 2015 Bandit Ring - Xy7 Japanese Hoopa Ex #36
-`hoopa-ex-japanese-bandit-ring-xy7-36` · checked 2026-12-20 · https://alt.xyz/itm/5fbbac2e-5676-449b-bacc-4a33efd59161/sold
+`hoopa-ex-japanese-bandit-ring-xy7-36` · checked 2026-12-22 · https://alt.xyz/itm/5fbbac2e-5676-449b-bacc-4a33efd59161/sold, https://alt.xyz/itm/8f9746a6-d025-444e-be4b-6b7b1115aec8/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-24 at $200
+- **PSA 10**: 6 sales, newest 2026-11-24 at $200
+- **CGC Pristine 10**: 1 sale, newest 2026-01-08 at $80
 
 ## 2015 Bandit Ring - Xy7 Japanese Super Rare Holo Sceptile Ex #82
 `sceptile-ex-japanese-bandit-ring-xy7-holo-82` · checked 2026-12-22 · https://alt.xyz/itm/4a1e7107-8f9a-4f3f-8509-e08157434a36/sold, https://alt.xyz/itm/5e58b40f-05e1-4dc6-8644-18c8c945c7f0/sold
@@ -99328,9 +99329,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-12 at $77
 
 ## 2015 Pokémon XY Concept Pack Magma Team Vs Aqua Team Double Crisis 1st Edition Japanese Team Magma's Zangoose #022
-`team-magmas-zangoose-japanese-double-crisis-1st-edition-22` · checked 2026-12-20 · https://alt.xyz/itm/4454d198-ece9-4a89-9c53-eeb8848408af/sold
+`team-magmas-zangoose-japanese-double-crisis-1st-edition-22` · checked 2026-12-22 · https://alt.xyz/itm/4454d198-ece9-4a89-9c53-eeb8848408af/sold, https://alt.xyz/itm/ac7a0034-7db9-4069-a405-d429e71a83ae/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-10 at $133
+- **PSA 10**: 13 sales, newest 2026-11-10 at $133
+- **PSA 9**: 4 sales, newest 2026-08-04 at $26
+- **PSA 8**: 2 sales, newest 2026-05-29 at $20
+- **CGC 10**: 3 sales, newest 2026-04-19 at $18
+- **CGC 9**: 2 sales, newest 2026-05-17 at $15
+- **CGC Pristine 10**: 1 sale, newest 2026-11-04 at $100
 
 ## 2015 Pokémon XY Concept Pack Magma Team Vs Aqua Team Double Crisis Japanese 1st Edition Holo Team Magma's Aggron #014
 `team-magmas-aggron-japanese-double-crisis-1st-edition-holo-14` · checked 2026-12-20 · https://alt.xyz/itm/5ee2f2dc-80e2-4ef1-8d87-7844f886f053/sold
