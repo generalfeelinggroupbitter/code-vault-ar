@@ -13004,3 +13004,4 @@ bisharp-steam-siege-reverse-holo-64 | ONEREAD-DONE | 2026-12-23 | replaced 3 sal
 lugia-break-fates-collide-79 | ONEREAD-DONE | 2026-12-23 | replaced 36 sales (last 12 months + Alt's span per grade) with 165 from Alt; pop 35 grades
 pikachu-star-promo-sm234 | ONEREAD-DONE | 2026-12-23 | replaced 17 sales (last 12 months + Alt's span per grade) with 111 from Alt; pop 29 grades
 greninja-breakpoint-reverse-holo-40 | ONEREAD-DONE | 2026-12-23 | replaced 8 sales (last 12 months + Alt's span per grade) with 43 from Alt; pop 20 grades
+steelix-ex-steam-siege-108 | ONEREAD-DONE | 2026-12-23 | replaced 41 sales (last 12 months + Alt's span per grade) with 168 from Alt; pop 37 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 508144 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 508271 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -109344,13 +109344,37 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 1 sale, newest 2026-10-12 at $200
 
 ## 2016 Pokémon XY Steam Siege Steelix Ex #108
-`steelix-ex-steam-siege-108` · checked 2026-12-22 · https://alt.xyz/itm/ded6f9ca-74ae-4b4d-80eb-5581e17587df/sold
+`steelix-ex-steam-siege-108` · checked 2026-12-23 · https://alt.xyz/itm/ded6f9ca-74ae-4b4d-80eb-5581e17587df/sold, https://alt.xyz/itm/a0bc62cc-b1e9-4157-af33-720aab40fa61/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-21 at $642
-- **PSA 9**: 16 sales, newest 2026-12-06 at $120
-- **PSA 1**: 3 sales, newest 2026-11-19 at $155
-- **CGC 10**: 5 sales, newest 2026-11-16 at $150
-- **SGC 10**: 1 sale, newest 2026-10-12 at $299
+- **PSA 9**: 15 sales, newest 2026-12-20 at $72
+- **PSA 8**: 14 sales, newest 2026-11-15 at $84
+- **PSA 7**: 12 sales, newest 2026-12-09 at $36
+- **PSA 6**: 15 sales, newest 2026-10-09 at $28
+- **PSA 5**: 5 sales, newest 2026-12-13 at $25
+- **PSA 4**: 1 sale, newest 2026-12-20 at $8
+- **PSA 3**: 1 sale, newest 2026-12-02 at $16
+- **PSA 2**: 1 sale, newest 2026-05-28 at $15
+- **PSA 1**: 6 sales, newest 2026-11-19 at $155
+- **CGC 10**: 16 sales, newest 2026-11-16 at $150
+- **CGC 9.5**: 3 sales, newest 2024-10-30 at $15
+- **CGC 9**: 16 sales, newest 2026-12-13 at $32
+- **CGC 8.5**: 13 sales, newest 2026-11-24 at $30
+- **CGC 8**: 3 sales, newest 2026-07-19 at $25
+- **CGC 7**: 4 sales, newest 2026-12-07 at $35
+- **BGS 9.5**: 1 sale, newest 2022-11-27 at $25
+- **BGS 9**: 2 sales, newest 2026-05-20 at $40
+- **BGS 8.5**: 3 sales, newest 2026-10-25 at $74
+- **BGS 7**: 1 sale, newest 2026-11-09 at $32
+- **CGC 5**: 1 sale, newest 2026-10-17 at $16
+- **CGC 6**: 1 sale, newest 2026-07-19 at $11
+- **CGC 7.5**: 3 sales, newest 2026-11-20 at $19
+- **CGC Authentic**: 5 sales, newest 2026-03-29 at $12
+- **PSA 7.5**: 1 sale, newest 2025-06-08 at $29
+- **PSA 8.5**: 1 sale, newest 2024-10-12 at $19
+- **SGC 10**: 4 sales, newest 2026-10-12 at $299
+- **SGC 9**: 2 sales, newest 2025-11-18 at $15
+- **SGC 9.5**: 2 sales, newest 2024-03-08 at $15
 
 ## 2016 Pokémon XY Steam Siege Talonflame Break #21
 `talonflame-break-steam-siege-21` · checked 2026-12-22 · https://alt.xyz/itm/337d8a79-935b-4d46-a658-c830219ec3f6/sold
