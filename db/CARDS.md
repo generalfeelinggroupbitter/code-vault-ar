@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 496094 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 496413 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -102906,12 +102906,33 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 3 sales, newest 2026-12-09 at $158
 
 ## 2016 Black Star Promos - XY English Generations Elite Trainer Box Shaymin Ex #XY148
-`shaymin-ex-star-promo-xy148` · checked 2026-12-22 · https://alt.xyz/itm/b2c39bb7-dfa3-4816-bfe2-af9187600691/sold
+`shaymin-ex-star-promo-xy148` · checked 2026-12-23 · https://alt.xyz/itm/b2c39bb7-dfa3-4816-bfe2-af9187600691/sold, https://alt.xyz/itm/f7975a53-b1f4-4d27-96e6-763ad9824d48/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-03 at $15,000
-- **PSA 9**: 1 sale, newest 2026-10-04 at $750
-- **PSA 8**: 9 sales, newest 2026-12-20 at $120
-- **CGC 9**: 2 sales, newest 2026-11-13 at $298
+- **PSA 10**: 16 sales, newest 2026-11-03 at $15,000
+- **PSA 9**: 15 sales, newest 2026-10-04 at $750
+- **PSA 8**: 13 sales, newest 2026-12-20 at $120
+- **PSA 7**: 13 sales, newest 2026-11-29 at $105
+- **PSA 6**: 16 sales, newest 2026-11-15 at $65
+- **PSA 5**: 9 sales, newest 2026-12-07 at $95
+- **PSA 4**: 3 sales, newest 2026-11-10 at $80
+- **PSA 2**: 3 sales, newest 2026-11-15 at $43
+- **PSA 1**: 3 sales, newest 2026-08-06 at $130
+- **CGC 10**: 3 sales, newest 2026-09-13 at $600
+- **CGC 9.5**: 1 sale, newest 2026-06-14 at $106
+- **CGC 9**: 11 sales, newest 2026-11-13 at $298
+- **CGC 8.5**: 8 sales, newest 2026-08-21 at $85
+- **CGC 8**: 11 sales, newest 2026-12-03 at $65
+- **CGC 7**: 6 sales, newest 2026-08-25 at $60
+- **BGS 9**: 1 sale, newest 2024-09-09 at $100
+- **BGS 8.5**: 1 sale, newest 2022-08-21 at $22
+- **CGC 3**: 1 sale, newest 2026-04-19 at $11
+- **CGC 4.5**: 1 sale, newest 2023-10-01 at $10
+- **CGC 6**: 2 sales, newest 2026-03-22 at $35
+- **CGC 6.5**: 2 sales, newest 2026-05-31 at $55
+- **CGC 7.5**: 2 sales, newest 2026-12-13 at $53
+- **CGC Authentic**: 2 sales, newest 2026-11-24 at $37
+- **Factory Sealed**: 12 sales, newest 2026-12-19 at $85
+- **PSA 8.5**: 1 sale, newest 2026-09-09 at $225
 
 ## 2016 Black Star Promos - XY English Mega Aerodactyl-Ex Premium Collection M Aerodactyl Ex #XY98
 `m-aerodactyl-ex-star-promo-xy98` · checked 2026-12-22 · https://alt.xyz/itm/c7461f66-2eeb-4bec-b0bd-10ac382dd4b4/sold
@@ -106824,13 +106845,40 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 1 sale, newest 2026-12-15 at $165
 
 ## 2016 Pokémon XY Generations Radiant Collection Gardevoir Ex #RC30
-`gardevoir-ex-generations-rc30` · checked 2026-12-22 · https://alt.xyz/itm/5755dd54-1703-4e4d-91c9-216aee4be10e/sold
+`gardevoir-ex-generations-rc30` · checked 2026-12-23 · https://alt.xyz/itm/5755dd54-1703-4e4d-91c9-216aee4be10e/sold, https://alt.xyz/itm/0cee9422-944c-4d83-9bef-3be63cd974b9/sold
 
-- **PSA 10**: 14 sales, newest 2026-12-20 at $6,300
-- **PSA 9**: 16 sales, newest 2026-11-29 at $252
-- **PSA 8**: 16 sales, newest 2026-12-18 at $120
-- **BGS 8.5**: 1 sale, newest 2026-10-23 at $140
-- **PSA 8.5**: 1 sale, newest 2026-10-23 at $200
+- **PSA 10**: 12 sales, newest 2026-12-20 at $6,300
+- **PSA 9**: 15 sales, newest 2026-11-29 at $252
+- **PSA 8**: 14 sales, newest 2026-12-19 at $80
+- **PSA 7**: 16 sales, newest 2026-12-18 at $58
+- **PSA 6**: 14 sales, newest 2026-12-21 at $59
+- **PSA 5**: 16 sales, newest 2026-12-21 at $42
+- **PSA 4**: 2 sales, newest 2026-08-17 at $50
+- **PSA 2**: 1 sale, newest 2026-07-24 at $75
+- **PSA 1**: 16 sales, newest 2026-10-12 at $80
+- **CGC 10**: 2 sales, newest 2026-07-27 at $1,240
+- **CGC 9.5**: 5 sales, newest 2026-09-05 at $250
+- **CGC 9**: 14 sales, newest 2026-10-22 at $75
+- **CGC 8.5**: 15 sales, newest 2026-11-16 at $66
+- **CGC 8**: 14 sales, newest 2026-11-16 at $76
+- **CGC 7**: 8 sales, newest 2026-08-11 at $60
+- **BGS 9.5**: 1 sale, newest 2026-07-09 at $768
+- **BGS 9**: 3 sales, newest 2026-09-16 at $108
+- **BGS 8.5**: 14 sales, newest 2026-12-05 at $108
+- **BGS 8**: 2 sales, newest 2026-02-10 at $55
+- **CGC 5**: 1 sale, newest 2024-12-25 at $4
+- **CGC 6**: 3 sales, newest 2026-11-11 at $37
+- **CGC 6.5**: 5 sales, newest 2026-11-12 at $56
+- **CGC 7.5**: 9 sales, newest 2026-12-13 at $60
+- **CGC Authentic**: 7 sales, newest 2026-11-15 at $65
+- **CGC Pristine 10**: 2 sales, newest 2024-12-01 at $390
+- **PSA 2.5**: 1 sale, newest 2026-04-11 at $152
+- **PSA 7.5**: 1 sale, newest 2026-07-26 at $82
+- **PSA 8.5**: 5 sales, newest 2026-10-23 at $200
+- **SGC 5**: 2 sales, newest 2026-06-29 at $36
+- **SGC 8**: 3 sales, newest 2026-04-09 at $80
+- **SGC 9**: 1 sale, newest 2024-08-14 at $22
+- **SGC 9.5**: 1 sale, newest 2025-09-30 at $284
 
 ## 2016 Pokémon XY Generations Radiant Collection Jirachi #RC13
 `jirachi-generations-rc13` · checked 2026-12-22 · https://alt.xyz/itm/e48a1d32-e776-40dd-8a19-0f0ab5d8c1b6/sold

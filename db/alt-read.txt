@@ -12871,3 +12871,5 @@ charizard-evolutions-holo-11 | ONEREAD-DONE | 2026-12-23 | replaced 143 sales (l
 charizard-ex-star-promo-xy121 | ONEREAD-DONE | 2026-12-23 | replaced 123 sales (last 12 months + Alt's span per grade) with 375 from Alt; pop 51 grades
 chansey-evolutions-holo-70 | ONEREAD-DONE | 2026-12-23 | replaced 4 sales (last 12 months + Alt's span per grade) with 230 from Alt; pop 34 grades
 poncho-wearing-pikachu-special-box-rayquaza-poncho-wearing-pikachu-jp-star-promo | ONEREAD-DONE | 2026-12-23 | replaced 4 sales (last 12 months + Alt's span per grade) with 9 from Alt; pop 12 grades
+gardevoir-ex-generations-rc30 | ONEREAD-DONE | 2026-12-23 | replaced 48 sales (last 12 months + Alt's span per grade) with 225 from Alt; pop 42 grades
+shaymin-ex-star-promo-xy148 | ONEREAD-DONE | 2026-12-23 | replaced 14 sales (last 12 months + Alt's span per grade) with 156 from Alt; pop 32 grades
