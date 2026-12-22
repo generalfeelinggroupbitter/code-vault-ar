@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 502264 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 502492 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -103067,13 +103067,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-09-26 at $159
 
 ## 2016 Jumbo Promo Cards English Gengar Ex Box Gengar Ex #34
-`gengar-ex-jumbo-cards-promo-34` · checked 2026-12-22 · https://alt.xyz/itm/320abbb4-bb10-48c9-abf3-adc31850e7e0/sold
+`gengar-ex-jumbo-cards-promo-34` · checked 2026-12-23 · https://alt.xyz/itm/320abbb4-bb10-48c9-abf3-adc31850e7e0/sold, https://alt.xyz/itm/4011f4e5-b739-4834-b11e-47ce32a37884/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-12 at $4,500
-- **PSA 9**: 9 sales, newest 2026-12-21 at $270
-- **PSA 8**: 3 sales, newest 2026-12-01 at $255
-- **PSA 7**: 3 sales, newest 2026-11-28 at $121
-- **CGC 9**: 1 sale, newest 2026-12-09 at $118
+- **PSA 10**: 11 sales, newest 2026-12-12 at $4,500
+- **PSA 9**: 14 sales, newest 2026-12-21 at $270
+- **PSA 8**: 7 sales, newest 2026-12-01 at $255
+- **PSA 7**: 5 sales, newest 2026-12-18 at $102
+- **PSA 6**: 5 sales, newest 2026-12-11 at $90
+- **PSA 5**: 2 sales, newest 2026-11-20 at $84
+- **PSA 4**: 1 sale, newest 2026-11-22 at $92
+- **PSA 3**: 1 sale, newest 2023-10-08 at $55
+- **CGC 10**: 2 sales, newest 2025-08-14 at $299
+- **CGC 9**: 4 sales, newest 2026-12-09 at $118
+- **CGC 8.5**: 2 sales, newest 2026-04-13 at $50
+- **CGC 7**: 1 sale, newest 2026-04-22 at $43
 
 ## 2016 Mario Pikachu Deck - Japanese Ace of Diamonds #
 `ace-of-diamonds-japanese-mario-pikachu-deck` · checked 2026-12-22 · https://alt.xyz/itm/7ee974c4-d183-4b37-bbbf-6a3c00161c1a/sold
@@ -107582,18 +107589,40 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 3 sales, newest 2025-07-13 at $25
 
 ## 2016 Pokémon XY Generations Radiant Collection M Gardevoir Ex #RC31
-`m-gardevoir-ex-generations-rc31` · checked 2026-12-22 · https://alt.xyz/itm/f65ad571-c8d5-4575-81fc-eee4830cb203/sold
+`m-gardevoir-ex-generations-rc31` · checked 2026-12-23 · https://alt.xyz/itm/f65ad571-c8d5-4575-81fc-eee4830cb203/sold, https://alt.xyz/itm/f63be35e-eeaf-4a94-888a-0162c11c38e4/sold
 
-- **PSA 10**: 15 sales, newest 2026-11-15 at $2,640
-- **PSA 9**: 16 sales, newest 2026-12-20 at $220
-- **PSA 8**: 16 sales, newest 2026-12-08 at $120
-- **PSA 7**: 2 sales, newest 2026-12-06 at $115
-- **PSA 1**: 1 sale, newest 2026-10-16 at $120
-- **CGC 10**: 3 sales, newest 2026-11-11 at $1,183
-- **CGC 9**: 2 sales, newest 2026-12-12 at $140
-- **CGC 8.5**: 3 sales, newest 2026-11-03 at $119
-- **BGS 9.5**: 1 sale, newest 2026-11-30 at $1,750
-- **BGS 9**: 4 sales, newest 2026-11-26 at $143
+- **PSA 10**: 14 sales, newest 2026-11-15 at $2,640
+- **PSA 9**: 14 sales, newest 2026-12-20 at $220
+- **PSA 8**: 16 sales, newest 2026-12-14 at $115
+- **PSA 7**: 13 sales, newest 2026-12-21 at $110
+- **PSA 6**: 15 sales, newest 2026-12-10 at $68
+- **PSA 5**: 16 sales, newest 2026-12-11 at $36
+- **PSA 4**: 6 sales, newest 2026-05-13 at $60
+- **PSA 3**: 5 sales, newest 2026-10-28 at $47
+- **PSA 2**: 3 sales, newest 2026-08-08 at $90
+- **PSA 1**: 15 sales, newest 2026-12-18 at $80
+- **CGC 10**: 13 sales, newest 2026-11-11 at $1,183
+- **CGC 9.5**: 5 sales, newest 2026-09-02 at $250
+- **CGC 9**: 14 sales, newest 2026-12-13 at $89
+- **CGC 8.5**: 12 sales, newest 2026-12-07 at $72
+- **CGC 8**: 16 sales, newest 2026-11-23 at $76
+- **CGC 7**: 5 sales, newest 2026-09-22 at $90
+- **BGS 9.5**: 6 sales, newest 2026-11-30 at $1,750
+- **BGS 9**: 15 sales, newest 2026-11-26 at $143
+- **BGS 8.5**: 13 sales, newest 2026-09-20 at $140
+- **BGS 8**: 5 sales, newest 2026-07-02 at $140
+- **BGS 6**: 1 sale, newest 2021-10-01 at $38
+- **BGS 7**: 1 sale, newest 2025-10-13 at $81
+- **CGC 4.5**: 1 sale, newest 2025-01-06 at $20
+- **CGC 5**: 1 sale, newest 2025-10-29 at $71
+- **CGC 5.5**: 1 sale, newest 2026-11-02 at $57
+- **CGC 6**: 5 sales, newest 2026-09-20 at $55
+- **CGC 6.5**: 2 sales, newest 2026-06-16 at $60
+- **CGC 7.5**: 11 sales, newest 2026-11-28 at $63
+- **CGC Authentic**: 5 sales, newest 2026-12-02 at $48
+- **PSA 8.5**: 4 sales, newest 2026-07-01 at $133
+- **SGC 4**: 1 sale, newest 2025-07-23 at $40
+- **SGC 7**: 1 sale, newest 2026-01-24 at $65
 
 ## 2016 Pokémon XY Generations Radiant Collection Meowstic #RC15
 `meowstic-generations-rc15` · checked 2026-12-22 · https://alt.xyz/itm/a7cdf1b7-8948-4343-940a-d152fa15231a/sold

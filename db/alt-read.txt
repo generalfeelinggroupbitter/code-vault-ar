@@ -12941,3 +12941,5 @@ ashs-pikachu-star-i-choose-you-promo-sm113 | ONEREAD-DONE | 2026-12-23 | replace
 floette-generations-rc18 | ONEREAD-DONE | 2026-12-23 | replaced 3 sales (last 12 months + Alt's span per grade) with 74 from Alt; pop 23 grades
 floette-star-steam-siege-blisters-promo-holo-xy139 | ONEREAD-DONE | 2026-12-23 | replaced 4 sales (last 12 months + Alt's span per grade) with 25 from Alt; pop 22 grades
 white-kyurem-star-promo-prerelease-xy128 | ONEREAD-DONE | 2026-12-23 | replaced 4 sales (last 12 months + Alt's span per grade) with 32 from Alt; pop 13 grades
+m-gardevoir-ex-generations-rc31 | ONEREAD-DONE | 2026-12-23 | replaced 63 sales (last 12 months + Alt's span per grade) with 255 from Alt; pop 42 grades
+gengar-ex-jumbo-cards-promo-34 | ONEREAD-DONE | 2026-12-23 | replaced 19 sales (last 12 months + Alt's span per grade) with 55 from Alt; pop 23 grades
