@@ -12414,3 +12414,5 @@ hoopa-ex-japanese-concept-pack-legendary-shine-collection-12 | ONEREAD-DONE | 20
 m-gardevoir-ex-primal-clash-holo-106 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 90 from Alt; pop 27 grades
 golurk-japanese-bandit-ring-1st-edition-35 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 26 from Alt; pop 11 grades
 salamence-roaring-skies-holo-57 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 65 from Alt; pop 25 grades
+raichu-card-game-break-evolution-pack-2 | ONEREAD-DONE | 2026-12-22 | replaced 10 sales (last 12 months + Alt's span per grade) with 46 from Alt; pop 17 grades
+ampharos-spirit-link-u-japanese-bandit-ring-1st-edition-74 | ONEREAD-DONE | 2026-12-22 | replaced 4 sales (last 12 months + Alt's span per grade) with 28 from Alt; pop 11 grades
