@@ -13149,3 +13149,4 @@ kyogre-star-promo-sm129 | MACHINE-FAIL | 2026-12-23 | no exact match in Alt sear
 articuno-japanese-starter-pack-17 | ONEREAD-DONE | 2026-12-23 | replaced 13 sales (last 12 months + Alt's span per grade) with 46 from Alt; pop 20 grades
 rayquaza-ex-japanese-break-mythical-legendary-dream-shine-collection-34 | ONEREAD-DONE | 2026-12-23 | replaced 12 sales (last 12 months + Alt's span per grade) with 29 from Alt; pop 17 grades
 m-alakazam-ex-japanese-awakening-psychic-king-81 | ONEREAD-DONE | 2026-12-23 | replaced 6 sales (last 12 months + Alt's span per grade) with 41 from Alt; pop 14 grades
+gym-badge-brock-japanese-promo-holo-xyp | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 37 from Alt; pop 8 grades

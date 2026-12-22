@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 518144 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 518179 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -110231,10 +110231,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG 10**: 1 sale, newest 2026-10-15 at $2,226
 
 ## 2016 Pokémon XY Promo Japanese Pokémon Card Gym Holo Gym Badge Brock #XYP
-`gym-badge-brock-japanese-promo-holo-xyp` · checked 2026-12-22 · https://alt.xyz/itm/82d24cf9-f134-418f-83d4-2396552dc5cc/sold
+`gym-badge-brock-japanese-promo-holo-xyp` · checked 2026-12-23 · https://alt.xyz/itm/82d24cf9-f134-418f-83d4-2396552dc5cc/sold, https://alt.xyz/itm/43e1ec2a-2437-418b-bc32-9c4e6acaac84/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-12 at $750
-- **PSA 9**: 1 sale, newest 2026-12-06 at $142
+- **PSA 10**: 15 sales, newest 2026-10-12 at $750
+- **PSA 9**: 16 sales, newest 2026-12-06 at $142
+- **PSA 8**: 5 sales, newest 2024-12-29 at $20
+- **PSA 7**: 1 sale, newest 2025-03-08 at $50
 
 ## 2016 Pokémon XY Promo Japanese Pokémon Center Ampharos #269XYP
 `ampharos-japanese-promo-269` · checked 2026-12-22 · https://alt.xyz/itm/09c0f5c0-9bec-46ca-ae56-64f64a345900/sold
