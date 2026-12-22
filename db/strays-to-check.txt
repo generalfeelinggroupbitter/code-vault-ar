@@ -3325,3 +3325,5 @@ golduck-break-breakpoint-18 | PSA 7 | $1 | 2025-02-01 | Alt-reported eBay (aucti
 golduck-break-breakpoint-18 | PSA 8 | $2 | 2024-06-13 | Alt-reported eBay (auction) | grade median $14 | OPEN
 umbreon-gx-japanese-collection-sm1m-holo-69 | PSA 9 | $50 | 2021-11-05 | Alt-reported eBay (auction) | grade median $214 | OPEN
 umbreon-gx-japanese-collection-sm1m-holo-69 | PSA 9 | $46 | 2021-10-22 | Alt-reported eBay (auction) | grade median $214 | OPEN
+flying-pikachu-japanese-promo-292 | PSA 9 | $16 | 2025-06-06 | Alt-reported eBay (auction) | grade median $113 | OPEN
+flying-pikachu-japanese-promo-292 | PSA 8 | $6 | 2024-11-20 | Alt-reported eBay (auction) | grade median $40 | OPEN

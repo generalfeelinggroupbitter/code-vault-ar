@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 514933 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 515011 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -103977,11 +103977,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-10-07 at $3,750
 
 ## 2016 Pokémon Japanese XY Promo Corocoro Aniki Flying Pikachu #292
-`flying-pikachu-japanese-promo-292` · checked 2026-12-22 · https://alt.xyz/itm/18f296b5-ff18-430d-a483-86e2fbeffb3a/sold
+`flying-pikachu-japanese-promo-292` · checked 2026-12-23 · https://alt.xyz/itm/18f296b5-ff18-430d-a483-86e2fbeffb3a/sold, https://alt.xyz/itm/d6014d5f-5b44-4999-8558-edc25c511cb6/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-20 at $940
-- **PSA 9**: 3 sales, newest 2026-10-14 at $148
+- **PSA 10**: 16 sales, newest 2026-11-15 at $720
+- **PSA 9**: 16 sales, newest 2026-11-27 at $108
+- **PSA 8**: 9 sales, newest 2026-08-12 at $140
+- **PSA 7**: 3 sales, newest 2026-12-18 at $52
+- **PSA 6**: 3 sales, newest 2026-07-20 at $57
 - **CGC 10**: 1 sale, newest 2026-12-06 at $233
+- **CGC 9**: 1 sale, newest 2026-10-11 at $42
 
 ## 2016 Pokémon Japanese XY Promo Corocoro Ichiban! Victini #248
 `victini-japanese-promo-248` · checked 2026-12-23 · https://alt.xyz/itm/2cb9d871-83bd-4213-96e7-d3648ce68d02/sold, https://alt.xyz/itm/8728842a-b45b-4fbc-87d7-dd87367dc7f7/sold
@@ -109605,13 +109609,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 16 sales, newest 2026-12-13 at $198
 
 ## 2016 Pokémon XY Pokekyun Collection Japanese 1st Edition Flareon Ex #006
-`flareon-ex-japanese-pokekyun-collection-1st-edition-6` · checked 2026-12-22 · https://alt.xyz/itm/0ab1ff41-1edf-4441-842b-6a82f5bea654/sold
+`flareon-ex-japanese-pokekyun-collection-1st-edition-6` · checked 2026-12-23 · https://alt.xyz/itm/0ab1ff41-1edf-4441-842b-6a82f5bea654/sold, https://alt.xyz/itm/d9c89c68-777b-4a76-b56a-47b37a36f80b/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-13 at $813
-- **PSA 9**: 6 sales, newest 2026-12-14 at $230
-- **PSA 8**: 1 sale, newest 2026-11-08 at $157
-- **PSA 7**: 1 sale, newest 2026-12-15 at $187
-- **BGS 9.5**: 1 sale, newest 2026-10-25 at $250
+- **PSA 9**: 16 sales, newest 2026-12-14 at $230
+- **PSA 8**: 5 sales, newest 2026-11-08 at $157
+- **PSA 7**: 3 sales, newest 2026-12-15 at $187
+- **PSA 6**: 2 sales, newest 2026-07-12 at $158
+- **PSA 5**: 1 sale, newest 2026-05-02 at $154
+- **CGC 10**: 5 sales, newest 2026-06-20 at $355
+- **CGC 9.5**: 1 sale, newest 2026-05-19 at $350
+- **CGC 8.5**: 3 sales, newest 2025-07-06 at $75
+- **BGS 10**: 2 sales, newest 2024-07-22 at $252
+- **BGS 9.5**: 4 sales, newest 2026-10-25 at $250
+- **CGC Pristine 10**: 3 sales, newest 2026-04-28 at $999
+- **PSA Authentic**: 1 sale, newest 2024-01-13 at $130
 
 ## 2016 Pokémon XY Pokekyun Collection Japanese 1st Edition Flareon Ex #007
 `flareon-ex-japanese-pokekyun-collection-1st-edition-7` · checked 2026-12-23 · https://alt.xyz/itm/7e6a2787-f8e7-4035-8f3d-09c8f3763de5/sold, https://alt.xyz/itm/8d2db665-9d47-4573-9eed-0a445987b5bc/sold

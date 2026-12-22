@@ -13093,3 +13093,5 @@ chansey-evolutions-reverse-holo-70 | ONEREAD-DONE | 2026-12-23 | replaced 6 sale
 golduck-break-breakpoint-18 | ONEREAD-DONE | 2026-12-23 | replaced 6 sales (last 12 months + Alt's span per grade) with 73 from Alt; pop 25 grades
 umbreon-gx-japanese-collection-sm1m-holo-69 | ONEREAD-DONE | 2026-12-23 | replaced 5 sales (last 12 months + Alt's span per grade) with 34 from Alt; pop 19 grades
 gardevoir-ex-japanese-pokekyun-collection-1st-edition-19 | ONEREAD-DONE | 2026-12-23 | replaced 26 sales (last 12 months + Alt's span per grade) with 49 from Alt; pop 14 grades
+flying-pikachu-japanese-promo-292 | ONEREAD-DONE | 2026-12-23 | replaced 8 sales (last 12 months + Alt's span per grade) with 49 from Alt; pop 20 grades
+flareon-ex-japanese-pokekyun-collection-1st-edition-6 | ONEREAD-DONE | 2026-12-23 | replaced 25 sales (last 12 months + Alt's span per grade) with 62 from Alt; pop 24 grades
