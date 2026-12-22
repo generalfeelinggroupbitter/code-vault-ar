@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 469262 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 469333 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -97328,10 +97328,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 5 sales, newest 2026-11-08 at $36
 
 ## 2015 Pokémon XY Black Star Promo Premium Collection Absol Ex #XY62
-`absol-ex-star-promo-xy62` · checked 2026-12-20 · https://alt.xyz/itm/c74056d3-63e4-4d44-9170-e28109983850/sold
+`absol-ex-star-promo-xy62` · checked 2026-12-22 · https://alt.xyz/itm/c74056d3-63e4-4d44-9170-e28109983850/sold, https://alt.xyz/itm/07939172-534f-473e-a6fe-f2a694153a22/sold
 
-- **PSA 9**: 2 sales, newest 2026-10-28 at $676
-- **CGC 10**: 2 sales, newest 2026-10-07 at $1,000
+- **PSA 10**: 2 sales, newest 2026-06-28 at $1,925
+- **PSA 9**: 9 sales, newest 2026-10-28 at $676
+- **PSA 8**: 13 sales, newest 2026-04-18 at $57
+- **PSA 7**: 8 sales, newest 2026-08-31 at $38
+- **PSA 6**: 6 sales, newest 2026-03-05 at $11
+- **PSA 5**: 1 sale, newest 2026-08-08 at $22
+- **PSA 2**: 1 sale, newest 2026-04-24 at $12
+- **CGC 10**: 3 sales, newest 2026-10-07 at $1,000
+- **CGC 9.5**: 1 sale, newest 2026-03-30 at $34
+- **CGC 9**: 1 sale, newest 2026-09-12 at $28
+- **CGC 8.5**: 5 sales, newest 2026-10-30 at $35
+- **CGC 8**: 1 sale, newest 2025-07-12 at $16
+- **CGC 7**: 1 sale, newest 2026-08-11 at $23
+- **BGS 8**: 1 sale, newest 2023-12-17 at $12
+- **CGC 1**: 1 sale, newest 2026-07-05 at $21
+- **CGC 5.5**: 1 sale, newest 2026-03-30 at $8
+- **CGC 6**: 1 sale, newest 2026-05-04 at $11
+- **CGC 7.5**: 2 sales, newest 2026-09-02 at $13
+- **CGC Authentic**: 1 sale, newest 2026-04-12 at $6
+- **SGC 10**: 1 sale, newest 2024-02-11 at $25
 
 ## 2015 Pokémon XY Black Star Promo Premium Collection M Swampert Ex #XY87
 `m-swampert-ex-star-promo-xy87` · checked 2026-12-22 · https://alt.xyz/itm/798d3e0b-1652-4867-8c1e-f98994078d0a/sold, https://alt.xyz/itm/871aa86e-d652-49c7-b60a-f232c8d6e7db/sold
@@ -100235,11 +100253,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1**: 1 sale, newest 2026-10-13 at $77
 
 ## 2015 Pokémon XY Roaring Skies Reverse Holo Reshiram #63
-`reshiram-roaring-skies-reverse-holo-63` · checked 2026-12-20 · https://alt.xyz/itm/8437ee84-c20b-404d-b269-26a10cb364a2/sold
+`reshiram-roaring-skies-reverse-holo-63` · checked 2026-12-22 · https://alt.xyz/itm/8437ee84-c20b-404d-b269-26a10cb364a2/sold, https://alt.xyz/itm/f633d3fd-ca56-4756-a288-1b1752c8d8b3/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-02 at $1,000
-- **PSA 8**: 2 sales, newest 2026-12-13 at $60
-- **PSA 7**: 1 sale, newest 2026-10-10 at $54
+- **PSA 10**: 3 sales, newest 2026-10-02 at $1,000
+- **PSA 9**: 6 sales, newest 2026-03-06 at $16
+- **PSA 8**: 8 sales, newest 2026-12-13 at $60
+- **PSA 7**: 2 sales, newest 2026-10-10 at $54
 
 ## 2015 Pokémon XY Roaring Skies Shaymin Ex #106
 `shaymin-ex-roaring-skies-106` · checked 2026-12-22 · https://alt.xyz/itm/afa66c8e-e74a-4d85-b98a-197266b2ebfd/sold, https://alt.xyz/itm/8483986d-f480-485c-9497-d142f4ecae2e/sold
