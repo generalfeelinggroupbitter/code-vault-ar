@@ -44,14 +44,167 @@
    "g": "PSA 10",
    "usd": 1250,
    "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-09-24",
+   "g": "PSA 9",
+   "usd": 48,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-23",
+   "g": "PSA 9",
+   "usd": 40,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-07-22",
+   "g": "PSA 8",
+   "usd": 20,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-06-22",
+   "g": "PSA 8",
+   "usd": 12,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2025-11-30",
+   "g": "PSA 9",
+   "usd": 30,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2025-11-26",
+   "g": "PSA 10",
+   "usd": 225,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2025-11-21",
+   "g": "PSA 6",
+   "usd": 8,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2025-09-28",
+   "g": "PSA 9",
+   "usd": 18,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2025-07-26",
+   "g": "PSA 10",
+   "usd": 225,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2025-05-14",
+   "g": "PSA 10",
+   "usd": 190,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2025-04-12",
+   "g": "PSA 10",
+   "usd": 149,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2025-03-23",
+   "g": "PSA 10",
+   "usd": 180,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2025-03-23",
+   "g": "PSA 10",
+   "usd": 100,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2024-12-07",
+   "g": "PSA 9",
+   "usd": 10,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2024-07-09",
+   "g": "PSA 10",
+   "usd": 160,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2023-12-11",
+   "g": "PSA 10",
+   "usd": 118,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2023-09-24",
+   "g": "PSA 9",
+   "usd": 31,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2023-06-08",
+   "g": "PSA 10",
+   "usd": 19,
+   "v": "Alt-reported Goldin (auction)"
+  },
+  {
+   "d": "2023-02-21",
+   "g": "PSA 9",
+   "usd": 6,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2022-05-29",
+   "g": "PSA 10",
+   "usd": 40,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2021-08-31",
+   "g": "PSA 8",
+   "usd": 37,
+   "v": "Alt-reported eBay (best offer)"
   }
  ],
  "searched": [
   "Alt"
  ],
  "sources": [
-  "https://alt.xyz/itm/4aa32a53-92ad-4886-ab8a-643270b66b0a/sold"
+  "https://alt.xyz/itm/4aa32a53-92ad-4886-ab8a-643270b66b0a/sold",
+  "https://alt.xyz/itm/f654fa32-77d1-4b2a-b512-3173bfe4b794/sold"
  ],
  "note": "Era sweep 2015 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
- "asOf": "2026-12-20"
+ "asOf": "2026-12-22",
+ "pop": [
+  [
+   "PSA 10",
+   14
+  ],
+  [
+   "PSA 9",
+   20
+  ],
+  [
+   "PSA 8",
+   7
+  ],
+  [
+   "PSA 7",
+   2
+  ],
+  [
+   "PSA 6",
+   2
+  ],
+  [
+   "BGS 9",
+   1
+  ]
+ ]
 }

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 466042 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 466070 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -94571,10 +94571,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-11-22 at $129
 
 ## 2015 Origins Pokémon XY Ancient Volcarona-Reverse Foil #18
-`volcarona-reverse-foil-origins-reverse-holo-18` · checked 2026-12-20 · https://alt.xyz/itm/4aa32a53-92ad-4886-ab8a-643270b66b0a/sold
+`volcarona-reverse-foil-origins-reverse-holo-18` · checked 2026-12-22 · https://alt.xyz/itm/4aa32a53-92ad-4886-ab8a-643270b66b0a/sold, https://alt.xyz/itm/f654fa32-77d1-4b2a-b512-3173bfe4b794/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-08 at $2,640
-- **PSA 9**: 2 sales, newest 2026-11-03 at $173
+- **PSA 10**: 13 sales, newest 2026-11-08 at $2,640
+- **PSA 9**: 9 sales, newest 2026-11-03 at $173
+- **PSA 8**: 3 sales, newest 2026-07-22 at $20
+- **PSA 6**: 1 sale, newest 2025-11-21 at $8
 
 ## 2015 Pokémon Ancient Origins Kyurem Ex #25
 `kyurem-ex-ancient-origins-25` · checked 2026-12-20 · https://alt.xyz/itm/6b1f0570-b7c0-4d8c-a02c-3cbd24c3b139/sold
@@ -99925,10 +99927,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 8**: 1 sale, newest 2023-03-19 at $16
 
 ## 2015 XY & XY Break Promo Japanese Corocoro Ichiban! August 2015 Sableye #147
-`sableye-japanese-break-promo-147` · checked 2026-12-20 · https://alt.xyz/itm/37fa18a5-52f9-4c0d-ba54-865fe62373e1/sold
+`sableye-japanese-break-promo-147` · checked 2026-12-22 · https://alt.xyz/itm/37fa18a5-52f9-4c0d-ba54-865fe62373e1/sold, https://alt.xyz/itm/ec37bfea-8b70-4c6f-8bd3-1a097cc6bf26/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-03 at $1,225
+- **PSA 10**: 6 sales, newest 2026-12-03 at $1,225
+- **PSA 9**: 2 sales, newest 2026-07-16 at $410
 - **CGC 10**: 1 sale, newest 2026-09-27 at $288
+- **CGC Pristine 10**: 1 sale, newest 2026-04-26 at $705
 
 ## 2015 XY & XY Break Promo Japanese Feb. - April 2015 Gym Pack Flygon Ex #114
 `flygon-ex-japanese-break-promo-114` · checked 2026-12-20 · https://alt.xyz/itm/8e66c243-bdc3-4178-9dac-4f264969ff31/sold

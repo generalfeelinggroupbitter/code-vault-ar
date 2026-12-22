@@ -12121,3 +12121,5 @@ gyarados-ex-japanese-rage-of-broken-heavens-1st-edition-89 | ONEREAD-DONE | 2026
 golurk-origins-reverse-holo-35 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 25 from Alt; pop 13 grades
 groudon-star-promo-error-holo-xy52 | ONEREAD-DONE | 2026-12-22 | replaced 6 sales (last 12 months + Alt's span per grade) with 14 from Alt; pop 18 grades
 snorlax-marumiya-july-2015-promotion-149 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 9 from Alt; pop 12 grades
+volcarona-reverse-foil-origins-reverse-holo-18 | ONEREAD-DONE | 2026-12-22 | replaced 5 sales (last 12 months + Alt's span per grade) with 26 from Alt; pop 6 grades
+sableye-japanese-break-promo-147 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 10 from Alt; pop 9 grades
