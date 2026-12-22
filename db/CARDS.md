@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 475261 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 475304 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -95292,9 +95292,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-12-13 at $56
 
 ## 2015 Pokémon Card Game XY Break Blue Shock Unlimited Japanese Zoroark Break #037
-`zoroark-break-japanese-card-game-blue-shock-37` · checked 2026-12-20 · https://alt.xyz/itm/327d4185-6ef4-4be7-8996-af2aa75f6f33/sold
+`zoroark-break-japanese-card-game-blue-shock-37` · checked 2026-12-22 · https://alt.xyz/itm/327d4185-6ef4-4be7-8996-af2aa75f6f33/sold, https://alt.xyz/itm/cf61b989-4f26-44bc-9085-278d9692e951/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-09 at $211
+- **PSA 10**: 5 sales, newest 2026-11-09 at $211
+- **CGC 9.5**: 2 sales, newest 2026-11-15 at $18
+- **CGC 9**: 1 sale, newest 2026-10-18 at $22
 
 ## 2015 Pokémon Card Game XY Break Golduck Break + Palkia Ex Combo Deck Japanese Golduck Break #003
 `golduck-break-japanese-card-game-palkia-ex-combo-deck-3` · checked 2026-12-20 · https://alt.xyz/itm/a2efc576-b7c4-41f7-ac81-e56a94cbbc78/sold
@@ -96099,9 +96101,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-03 at $84
 
 ## 2015 Pokémon Playing Cards Pretend Gyarados/Magikarp/Pikachu Ace of Hearts
-`ace-of-hearts-playing-cards` · checked 2026-12-20 · https://alt.xyz/itm/e1097704-1b4b-4152-9216-0b53f949fde4/sold
+`ace-of-hearts-playing-cards` · checked 2026-12-22 · https://alt.xyz/itm/e1097704-1b4b-4152-9216-0b53f949fde4/sold, https://alt.xyz/itm/ac044636-ee10-4f10-b7f1-76155552b9a0/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-19 at $214
+- **PSA 10**: 16 sales, newest 2026-12-20 at $300
+- **PSA 9**: 14 sales, newest 2026-09-09 at $66
+- **PSA 8**: 3 sales, newest 2026-12-17 at $85
+- **PSA 7**: 2 sales, newest 2026-02-01 at $23
+- **PSA 6**: 3 sales, newest 2026-01-31 at $32
+- **PSA 5**: 1 sale, newest 2025-11-19 at $60
+- **PSA 4**: 1 sale, newest 2023-08-08 at $35
 
 ## 2015 Pokémon Playing Cards Pretend Magikarp & Gyarados Pikachu of Diamonds
 `of-diamonds-playing-cards-pretend-magikarp-gyarados-pikachu` · checked 2026-12-20 · https://alt.xyz/itm/1dd468cb-9b9a-49c5-869d-f0fdfe32f895/sold
