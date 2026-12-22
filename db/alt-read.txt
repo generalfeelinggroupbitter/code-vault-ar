@@ -12091,3 +12091,5 @@ team-magmas-groudon-ex-japanese-double-crisis-1st-edition-15 | ONEREAD-DONE | 20
 m-absol-ex-star-promo-xy63 | ONEREAD-DONE | 2026-12-22 | replaced 16 sales (last 12 months + Alt's span per grade) with 112 from Alt; pop 26 grades
 entei-ancient-origins-holo-15 | ONEREAD-DONE | 2026-12-22 | replaced 28 sales (last 12 months + Alt's span per grade) with 100 from Alt; pop 30 grades
 kyogre-star-promo-error-holo-xy51 | ONEREAD-DONE | 2026-12-22 | replaced 6 sales (last 12 months + Alt's span per grade) with 13 from Alt; pop 20 grades
+articuno-roaring-skies-cracked-ice-16 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 20 from Alt; pop 16 grades
+sceptile-primal-clash-holo-9 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 39 from Alt; pop 19 grades

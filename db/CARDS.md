@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 464330 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 464385 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -98476,10 +98476,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-12-11 at $50
 
 ## 2015 Pokémon XY Primal Clash Holo Sceptile #9
-`sceptile-primal-clash-holo-9` · checked 2026-12-20 · https://alt.xyz/itm/5af9d337-fe71-47ce-a2e4-2f19a5ae18ac/sold
+`sceptile-primal-clash-holo-9` · checked 2026-12-22 · https://alt.xyz/itm/5af9d337-fe71-47ce-a2e4-2f19a5ae18ac/sold, https://alt.xyz/itm/2857a064-4ae6-479e-9e74-303fbaa0a8dc/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-31 at $4,000
-- **PSA 9**: 1 sale, newest 2026-11-06 at $209
+- **PSA 10**: 10 sales, newest 2026-10-31 at $4,000
+- **PSA 9**: 16 sales, newest 2026-11-06 at $209
+- **PSA 8**: 6 sales, newest 2025-11-04 at $70
+- **PSA 7**: 1 sale, newest 2025-02-23 at $11
+- **PSA 4**: 1 sale, newest 2026-05-11 at $11
+- **CGC 9**: 2 sales, newest 2026-08-31 at $30
+- **CGC 8.5**: 1 sale, newest 2026-04-12 at $25
+- **BGS 9**: 1 sale, newest 2026-04-17 at $40
+- **BGS 8**: 1 sale, newest 2026-11-22 at $35
 
 ## 2015 Pokémon XY Primal Clash Holo Swampert #36
 `swampert-primal-clash-holo-36` · checked 2026-12-22 · https://alt.xyz/itm/c4698cdf-767d-48ca-b1b1-fa2be7ab294f/sold, https://alt.xyz/itm/81eeced8-d84f-4def-b617-e72003a04006/sold
@@ -99013,10 +99020,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1**: 1 sale, newest 2026-10-05 at $200
 
 ## 2015 Pokémon XY Roaring Skies Cracked Ice Articuno #16
-`articuno-roaring-skies-cracked-ice-16` · checked 2026-12-20 · https://alt.xyz/itm/5c609952-8339-4b11-ac6b-fd975dbd418b/sold
+`articuno-roaring-skies-cracked-ice-16` · checked 2026-12-22 · https://alt.xyz/itm/5c609952-8339-4b11-ac6b-fd975dbd418b/sold, https://alt.xyz/itm/43adb419-cdff-4bbd-95d0-d4b34d1d2e81/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-09 at $4,000
-- **PSA 8**: 1 sale, newest 2026-10-07 at $60
+- **PSA 10**: 4 sales, newest 2026-12-09 at $4,000
+- **PSA 9**: 1 sale, newest 2022-04-22 at $165
+- **PSA 8**: 4 sales, newest 2026-10-07 at $60
+- **PSA 7**: 7 sales, newest 2026-05-24 at $33
+- **PSA 6**: 1 sale, newest 2026-09-16 at $40
+- **CGC 8.5**: 2 sales, newest 2026-11-17 at $15
+- **CGC 7**: 1 sale, newest 2026-09-06 at $7
 
 ## 2015 Pokémon XY Roaring Skies Gallade Ex #99
 `gallade-ex-99` · checked 2026-12-22 · https://alt.xyz/itm/8e6640ae-1520-47c6-820b-60358c5ea67c/sold, https://alt.xyz/itm/3d94e076-9508-4cdb-ab87-5d6a2a8c5f1f/sold
