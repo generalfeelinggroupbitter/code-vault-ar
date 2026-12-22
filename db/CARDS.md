@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 477127 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 477152 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -95433,9 +95433,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 5**: 1 sale, newest 2023-11-16 at $12
 
 ## 2015 Pokémon Card Game XY M Master Deck Speed Style Build Box Japanese Sceptile #003
-`sceptile-japanese-card-game-m-master-deck-speed-style-build-box-3` · checked 2026-12-20 · https://alt.xyz/itm/ad369cd8-da88-431b-b507-7ea690f23648/sold
+`sceptile-japanese-card-game-m-master-deck-speed-style-build-box-3` · checked 2026-12-22 · https://alt.xyz/itm/ad369cd8-da88-431b-b507-7ea690f23648/sold, https://alt.xyz/itm/f759d127-387a-46cd-bb4e-cc4ce2c14c45/sold
 
 - **PSA 10**: 3 sales, newest 2026-11-10 at $150
+- **PSA 9**: 2 sales, newest 2024-06-11 at $26
 
 ## 2015 Pokémon Card Game XY M Master Deck Speed Style Build Box Japanese Seismitoad Ex #010
 `seismitoad-ex-japanese-card-game-m-master-deck-speed-style-build-box-10` · checked 2026-12-20 · https://alt.xyz/itm/d0a6c934-f936-475b-8b74-7636a12cd30e/sold
@@ -96375,9 +96376,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 5 sales, newest 2026-08-23 at $43
 
 ## 2015 Pokémon Rage of the Broken Heavens 1st Edition Japanese Ho-Oh Ex #68
-`ho-oh-ex-japanese-rage-of-broken-heavens-1st-edition-68` · checked 2026-12-20 · https://alt.xyz/itm/5e68907c-c126-46bb-b2db-13a1c97d8eea/sold
+`ho-oh-ex-japanese-rage-of-broken-heavens-1st-edition-68` · checked 2026-12-22 · https://alt.xyz/itm/5e68907c-c126-46bb-b2db-13a1c97d8eea/sold, https://alt.xyz/itm/68cd2b0c-8533-4c6b-9d3f-bf606939c706/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-13 at $81
+- **PSA 10**: 16 sales, newest 2026-12-13 at $81
+- **PSA 9**: 9 sales, newest 2026-05-06 at $15
+- **PSA 8**: 2 sales, newest 2026-08-18 at $20
+- **CGC 10**: 2 sales, newest 2026-07-07 at $40
+- **CGC 9.5**: 1 sale, newest 2025-03-08 at $30
+- **CGC 9**: 1 sale, newest 2025-03-14 at $25
 
 ## 2015 Pokémon Rage of the Broken Heavens 1st Edition Japanese Hypno #34
 `hypno-japanese-rage-of-broken-heavens-1st-edition-34` · checked 2026-12-22 · https://alt.xyz/itm/d8938682-f57c-4caf-8980-f2a405291f98/sold, https://alt.xyz/itm/a9e66dfb-b5ea-494e-b56f-7792281ae09b/sold
