@@ -12135,3 +12135,5 @@ giratina-ex-japanese-bandit-ring-91 | ONEREAD-DONE | 2026-12-22 | replaced 7 sal
 m-houndoom-ex-breakthrough-154 | ONEREAD-DONE | 2026-12-22 | replaced 61 sales (last 12 months + Alt's span per grade) with 168 from Alt; pop 34 grades
 raichu-breakthrough-50 | ONEREAD-DONE | 2026-12-22 | replaced 18 sales (last 12 months + Alt's span per grade) with 89 from Alt; pop 27 grades
 lugia-ex-ancient-origins-68 | ONEREAD-DONE | 2026-12-22 | replaced 43 sales (last 12 months + Alt's span per grade) with 155 from Alt; pop 36 grades
+mismagius-breakthrough-holo-66 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 9 from Alt; pop 11 grades
+giratina-ex-ancient-origins-57 | ONEREAD-DONE | 2026-12-22 | replaced 43 sales (last 12 months + Alt's span per grade) with 114 from Alt; pop 32 grades

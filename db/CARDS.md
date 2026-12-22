@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 466965 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 467043 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -96158,14 +96158,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 1 sale, newest 2026-10-17 at $53
 
 ## 2015 Pokémon XY Ancient Origins Giratina Ex #57
-`giratina-ex-ancient-origins-57` · checked 2026-12-20 · https://alt.xyz/itm/c589c146-6b91-418f-afff-4a1b875902f7/sold
+`giratina-ex-ancient-origins-57` · checked 2026-12-22 · https://alt.xyz/itm/c589c146-6b91-418f-afff-4a1b875902f7/sold, https://alt.xyz/itm/4f6cc102-fdbe-444b-8869-cc0e134da3a2/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-07 at $975
-- **PSA 9**: 16 sales, newest 2026-11-09 at $200
-- **PSA 8**: 4 sales, newest 2026-12-01 at $75
-- **PSA 7**: 2 sales, newest 2026-10-25 at $59
-- **CGC 10**: 4 sales, newest 2026-11-29 at $149
-- **CGC 8.5**: 1 sale, newest 2026-10-26 at $60
+- **PSA 10**: 15 sales, newest 2026-12-07 at $975
+- **PSA 9**: 14 sales, newest 2026-11-09 at $200
+- **PSA 8**: 15 sales, newest 2026-12-01 at $75
+- **PSA 7**: 14 sales, newest 2026-10-25 at $59
+- **PSA 6**: 8 sales, newest 2026-06-19 at $7
+- **PSA 5**: 2 sales, newest 2026-11-30 at $19
+- **PSA 4**: 2 sales, newest 2025-02-06 at $6
+- **PSA 2**: 1 sale, newest 2026-02-15 at $29
+- **PSA 1**: 1 sale, newest 2026-05-10 at $120
+- **CGC 10**: 9 sales, newest 2026-11-29 at $149
+- **CGC 9**: 8 sales, newest 2026-10-06 at $50
+- **CGC 8.5**: 11 sales, newest 2026-12-07 at $45
+- **CGC 8**: 2 sales, newest 2026-05-24 at $14
+- **CGC 7**: 2 sales, newest 2026-09-13 at $11
+- **BGS 8**: 1 sale, newest 2025-07-24 at $30
+- **CGC 6**: 1 sale, newest 2026-08-11 at $25
+- **CGC 6.5**: 2 sales, newest 2025-07-17 at $11
+- **CGC 7.5**: 1 sale, newest 2026-08-11 at $6
+- **CGC Authentic**: 3 sales, newest 2026-10-18 at $12
+- **CGC Pristine 10**: 1 sale, newest 2026-04-16 at $450
+- **SGC 10**: 1 sale, newest 2024-03-05 at $81
 
 ## 2015 Pokémon XY Ancient Origins Giratina Ex #93
 `giratina-ex-ancient-origins-93` · checked 2026-12-22 · https://alt.xyz/itm/d50c802c-c32e-4716-9ba6-7d66955596c8/sold, https://alt.xyz/itm/6cade9bf-a60f-44bb-8c0e-271d1eb6f5f5/sold
@@ -97507,10 +97522,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2026-08-27 at $293
 
 ## 2015 Pokémon XY Breakthrough Holo Mismagius #66
-`mismagius-breakthrough-holo-66` · checked 2026-12-20 · https://alt.xyz/itm/99580b57-ef02-47e4-ac3f-ee934c4dd7f4/sold
+`mismagius-breakthrough-holo-66` · checked 2026-12-22 · https://alt.xyz/itm/99580b57-ef02-47e4-ac3f-ee934c4dd7f4/sold, https://alt.xyz/itm/d3576ca1-e720-454e-a620-1ce94b783868/sold
 
-- **PSA 10**: 1 sale, newest 2026-09-28 at $2,000
-- **PSA 8**: 1 sale, newest 2026-11-08 at $99
+- **PSA 10**: 4 sales, newest 2026-09-28 at $2,000
+- **PSA 8**: 4 sales, newest 2026-11-08 at $99
+- **CGC 8.5**: 1 sale, newest 2025-09-07 at $8
 
 ## 2015 Pokémon XY Breakthrough Holo Raikou #55
 `raikou-breakthrough-holo-55` · checked 2026-12-20 · https://alt.xyz/itm/b74a2122-8b22-435d-ac99-41eac59c544b/sold
