@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 508109 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 508144 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -106330,12 +106330,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 2 sales, newest 2026-12-06 at $150
 
 ## 2016 Pokémon XY Breakpoint Reverse Holo Greninja #40
-`greninja-breakpoint-reverse-holo-40` · checked 2026-12-22 · https://alt.xyz/itm/bf0e699b-546a-4799-a195-3e8bef79e247/sold
+`greninja-breakpoint-reverse-holo-40` · checked 2026-12-23 · https://alt.xyz/itm/bf0e699b-546a-4799-a195-3e8bef79e247/sold, https://alt.xyz/itm/d043534f-4b59-4f67-a1ca-fce6cad3af66/sold
 
-- **PSA 9**: 2 sales, newest 2026-12-20 at $2,070
-- **PSA 7**: 4 sales, newest 2026-12-20 at $163
-- **PSA 6**: 1 sale, newest 2026-12-13 at $158
+- **PSA 9**: 8 sales, newest 2026-10-08 at $2,500
+- **PSA 8**: 5 sales, newest 2026-08-21 at $500
+- **PSA 7**: 16 sales, newest 2026-12-20 at $163
+- **PSA 6**: 4 sales, newest 2026-12-13 at $158
 - **PSA 5**: 1 sale, newest 2026-12-13 at $120
+- **CGC 9**: 5 sales, newest 2026-10-08 at $80
+- **CGC 8.5**: 2 sales, newest 2026-05-13 at $35
+- **CGC 7**: 1 sale, newest 2026-08-16 at $62
+- **CGC 7.5**: 1 sale, newest 2026-09-11 at $19
 
 ## 2016 Pokémon XY Breakpoint Reverse Holo Greninja Break #41
 `greninja-break-breakpoint-reverse-holo-41` · checked 2026-12-22 · https://alt.xyz/itm/e846952e-39eb-4890-998b-f79c133e59b9/sold
