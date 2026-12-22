@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 489811 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 489857 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -59338,9 +59338,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-07-05 at $130
 
 ## 2009 Legend Magmortar Battle Starter Deck Japanese Magmortar #004
-`magmortar-japanese-legend-battle-starter-deck-4` · checked 2026-12-16 · -
+`magmortar-japanese-legend-battle-starter-deck-4` · checked 2026-12-22 · https://alt.xyz/itm/bf14a5d7-55f0-4bd1-9a37-6fb24a2d5e25/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-04 at $350
+- **PSA 10**: 16 sales, newest 2026-11-27 at $255
+- **PSA 9**: 5 sales, newest 2026-10-30 at $21
+- **PSA 8**: 2 sales, newest 2026-09-13 at $11
+- **PSA 6**: 2 sales, newest 2026-11-23 at $15
+- **CGC 9**: 1 sale, newest 2026-05-17 at $8
+- **CGC 7**: 1 sale, newest 2025-09-21 at $8
+- **BGS 9.5**: 1 sale, newest 2026-02-01 at $36
 
 ## 2009 Legend Soulsilver Collection Reverse Foil 1st Edition Japanese Fisherman #067
 `fisherman-japanese-legend-collection-1st-edition-reverse-holo-67` · checked 2026-12-22 · https://alt.xyz/itm/a9760189-6882-4830-a6cc-b116cf00b6ab/sold
@@ -60528,9 +60534,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2025-07-29 at $385
 
 ## 2009 Pokémon Card Game Dpt Arceus Lv.X Deck: Grass & Fire Japanese Treecko #002
-`treecko-japanese-card-game-dpt-arceus-lv-deck-grass-fire-2` · checked 2026-12-16 · -
+`treecko-japanese-card-game-dpt-arceus-lv-deck-grass-fire-2` · checked 2026-12-22 · https://alt.xyz/itm/50a15102-6490-4dff-8245-af1bd9c98e58/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-21 at $380
+- **PSA 10**: 9 sales, newest 2026-10-21 at $380
+- **PSA 9**: 5 sales, newest 2026-12-06 at $28
+- **PSA 8**: 2 sales, newest 2026-10-04 at $20
+- **CGC 10**: 1 sale, newest 2026-08-16 at $25
+- **CGC 9.5**: 1 sale, newest 2024-01-15 at $1
+- **CGC Authentic**: 1 sale, newest 2026-02-20 at $7
+- **CGC Pristine 10**: 4 sales, newest 2025-04-23 at $72
 
 ## 2009 Pokémon Charizard Half Deck Japaese 1st Edition Holo Charizard G #001
 `charizard-g-half-deck-japaese-1st-edition-holo-1` · checked 2026-12-17 · https://alt.xyz/itm/1b1e068d-f7f8-4467-a087-fa7e1edeadfe/sold

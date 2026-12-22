@@ -12759,3 +12759,5 @@ ninetales-japanese-legend-collection-1st-edition-reverse-holo-13 | ONEREAD-DONE 
 lucario-japanese-mewtwo-lv-collection-pack-9 | ONEREAD-DONE | 2026-12-22 | replaced 9 sales (last 12 months + Alt's span per grade) with 59 from Alt; pop 21 grades
 charizard-platinum-arceus-promo-cracked-ice-holo-199 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 10 grades
 raichu-japanese-legend-collection-1st-edition-reverse-holo-33 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 10 from Alt; pop 10 grades
+treecko-japanese-card-game-dpt-arceus-lv-deck-grass-fire-2 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 23 from Alt; pop 8 grades
+magmortar-japanese-legend-battle-starter-deck-4 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 28 from Alt; pop 13 grades
