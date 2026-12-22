@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 479425 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 479458 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -94969,9 +94969,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2025-09-07 at $68
 
 ## 2015 Pokémon Bandit Ring 1st Edition Japanese Ralts #52
-`ralts-japanese-bandit-ring-1st-edition-52` · checked 2026-12-20 · https://alt.xyz/itm/3750f368-9c86-4826-b15b-171a107c2026/sold
+`ralts-japanese-bandit-ring-1st-edition-52` · checked 2026-12-22 · https://alt.xyz/itm/3750f368-9c86-4826-b15b-171a107c2026/sold, https://alt.xyz/itm/44e22d08-9f08-4c87-ab2d-9d38f0a023bf/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-10 at $55
+- **PSA 10**: 8 sales, newest 2026-10-10 at $57
+- **PSA 9**: 1 sale, newest 2026-01-21 at $25
+- **PSA 6**: 1 sale, newest 2024-05-12 at $6
+- **CGC 10**: 4 sales, newest 2026-12-13 at $7
+- **CGC 8.5**: 1 sale, newest 2026-04-19 at $6
+- **CGC Pristine 10**: 3 sales, newest 2026-12-13 at $25
 
 ## 2015 Pokémon Bandit Ring 1st Edition Japanese Sableye #44
 `sableye-japanese-bandit-ring-1st-edition-44` · checked 2026-12-22 · https://alt.xyz/itm/6c4d7479-5204-484e-802c-a6e24958feff/sold, https://alt.xyz/itm/f5a5a30a-d2eb-4fe6-8558-f39b2b409901/sold
@@ -95439,9 +95444,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2025-04-14 at $160
 
 ## 2015 Pokémon Card Game Noivern Break Evolution Pack Japanese Noivern #1
-`noivern-japanese-card-game-break-evolution-pack-1` · checked 2026-12-20 · https://alt.xyz/itm/a38047da-1362-4533-a5eb-621d4da89ed9/sold
+`noivern-japanese-card-game-break-evolution-pack-1` · checked 2026-12-22 · https://alt.xyz/itm/a38047da-1362-4533-a5eb-621d4da89ed9/sold, https://alt.xyz/itm/e54af3fc-2552-44e5-8f02-f3d7f8d9027f/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-13 at $56
+- **PSA 10**: 15 sales, newest 2026-12-20 at $21
+- **PSA 9**: 1 sale, newest 2024-12-01 at $6
+- **CGC 10**: 1 sale, newest 2026-10-18 at $10
+- **CGC 9**: 2 sales, newest 2026-12-04 at $10
+- **CGC Pristine 10**: 1 sale, newest 2026-07-02 at $19
 
 ## 2015 Pokémon Card Game XY Break Blue Shock Unlimited Japanese Zoroark Break #037
 `zoroark-break-japanese-card-game-blue-shock-37` · checked 2026-12-22 · https://alt.xyz/itm/327d4185-6ef4-4be7-8996-af2aa75f6f33/sold, https://alt.xyz/itm/cf61b989-4f26-44bc-9085-278d9692e951/sold
