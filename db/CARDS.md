@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 494181 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 494418 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -103375,21 +103375,35 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 2 sales, newest 2026-12-08 at $1,025
 
 ## 2016 Pokémon Expansion 20th Anniversary Collection Japanese 1st Edition Holo Charizard #011
-`charizard-japanese-expansion-20th-anniversary-collection-1st-edition-holo-11` · checked 2026-12-22 · https://alt.xyz/itm/078f2880-2ab7-4f34-afd3-30f24f9a76d4/sold
+`charizard-japanese-expansion-20th-anniversary-collection-1st-edition-holo-11` · checked 2026-12-23 · https://alt.xyz/itm/078f2880-2ab7-4f34-afd3-30f24f9a76d4/sold, https://alt.xyz/itm/cc1e9220-8c9b-4b64-85b4-045537c3c131/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-20 at $665
-- **PSA 9**: 16 sales, newest 2026-12-19 at $183
-- **PSA 8**: 7 sales, newest 2026-12-19 at $134
-- **PSA 7**: 2 sales, newest 2026-12-20 at $160
-- **PSA 5**: 2 sales, newest 2026-12-06 at $160
-- **CGC 10**: 11 sales, newest 2026-12-21 at $349
-- **CGC 9**: 2 sales, newest 2026-11-18 at $199
-- **CGC 8**: 3 sales, newest 2026-11-08 at $120
+- **PSA 10**: 14 sales, newest 2026-12-20 at $715
+- **PSA 9**: 13 sales, newest 2026-12-19 at $183
+- **PSA 8**: 15 sales, newest 2026-12-19 at $134
+- **PSA 7**: 14 sales, newest 2026-12-20 at $160
+- **PSA 6**: 15 sales, newest 2026-12-11 at $112
+- **PSA 5**: 8 sales, newest 2026-12-06 at $160
+- **PSA 4**: 3 sales, newest 2024-02-09 at $36
+- **PSA 3**: 3 sales, newest 2026-09-10 at $115
+- **PSA 1**: 2 sales, newest 2026-04-19 at $150
+- **CGC 10**: 14 sales, newest 2026-12-21 at $349
+- **CGC 9.5**: 4 sales, newest 2025-07-15 at $170
+- **CGC 9**: 8 sales, newest 2026-11-18 at $199
+- **CGC 8.5**: 9 sales, newest 2026-07-12 at $120
+- **CGC 8**: 10 sales, newest 2026-11-08 at $150
 - **CGC 7**: 1 sale, newest 2026-10-01 at $200
-- **BGS 10**: 3 sales, newest 2026-11-09 at $1,600
-- **BGS 9.5**: 8 sales, newest 2026-11-05 at $280
-- **BGS 9**: 2 sales, newest 2026-12-13 at $238
-- **BBlack Label 10**: 1 sale, newest 2026-11-15 at $18,600
+- **BGS 10**: 16 sales, newest 2026-11-09 at $1,600
+- **BGS 9.5**: 14 sales, newest 2026-11-05 at $280
+- **BGS 9**: 15 sales, newest 2026-12-13 at $238
+- **BGS 8.5**: 2 sales, newest 2025-02-07 at $110
+- **BGS 8**: 1 sale, newest 2024-05-19 at $55
+- **BGS 5**: 1 sale, newest 2024-09-27 at $50
+- **BGS 7**: 1 sale, newest 2025-04-27 at $348
+- **BGS Black Label 10**: 9 sales, newest 2026-11-15 at $18,600
+- **CGC 7.5**: 1 sale, newest 2024-09-27 at $51
+- **CGC Authentic**: 8 sales, newest 2026-10-09 at $2,000
+- **CGC Pristine 10**: 16 sales, newest 2026-12-13 at $600
+- **PSA Authentic**: 7 sales, newest 2026-11-15 at $2,130
 
 ## 2016 Pokémon Expansion 20th Anniversary Korean Holo Charizard #11
 `charizard-expansion-20th-anniversary-korean-holo-11` · checked 2026-12-22 · https://alt.xyz/itm/ad10726d-e887-49c4-803b-92d7129237a4/sold
@@ -105884,18 +105898,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 7 sales, newest 2026-12-12 at $150
 
 ## 2016 Pokémon XY Evolutions Prerelease Holo Charizard #11
-`charizard-evolutions-prerelease-holo-11` · checked 2026-12-22 · https://alt.xyz/itm/799f9983-e325-4190-9355-38ed6d684228/sold
+`charizard-evolutions-prerelease-holo-11` · checked 2026-12-23 · https://alt.xyz/itm/799f9983-e325-4190-9355-38ed6d684228/sold, https://alt.xyz/itm/7684b79c-404c-48bd-b929-c65582ca6e9a/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-08 at $18,600
-- **PSA 9**: 16 sales, newest 2026-12-09 at $816
-- **PSA 8**: 6 sales, newest 2026-12-04 at $610
-- **PSA 7**: 7 sales, newest 2026-11-21 at $511
-- **PSA 6**: 4 sales, newest 2026-12-07 at $315
+- **PSA 10**: 16 sales, newest 2026-11-08 at $18,600
+- **PSA 9**: 13 sales, newest 2026-12-09 at $816
+- **PSA 8**: 14 sales, newest 2026-12-04 at $610
+- **PSA 7**: 16 sales, newest 2026-11-21 at $511
+- **PSA 6**: 13 sales, newest 2026-12-07 at $315
+- **PSA 5**: 11 sales, newest 2026-01-15 at $280
+- **PSA 4**: 3 sales, newest 2024-03-09 at $200
+- **CGC 8.5**: 1 sale, newest 2025-09-07 at $1,350
 - **CGC 8**: 1 sale, newest 2026-11-22 at $1,350
 - **CGC 7**: 1 sale, newest 2026-11-04 at $1,375
-- **BGS 9**: 2 sales, newest 2026-12-18 at $900
-- **BGS 8**: 1 sale, newest 2026-10-01 at $580
-- **CGC 7.5**: 1 sale, newest 2026-12-20 at $1,890
+- **BGS 9.5**: 1 sale, newest 2021-04-11 at $1,375
+- **BGS 9**: 14 sales, newest 2026-12-18 at $900
+- **BGS 8.5**: 11 sales, newest 2025-10-25 at $429
+- **BGS 8**: 5 sales, newest 2026-10-01 at $580
+- **PSA 8.5**: 5 sales, newest 2026-07-20 at $341
+- **PSA Authentic**: 2 sales, newest 2026-10-11 at $1,680
 
 ## 2016 Pokémon XY Evolutions Prerelease Holo Machamp #59
 `machamp-evolutions-prerelease-holo-59` · checked 2026-12-22 · https://alt.xyz/itm/d7aff4b2-bb86-4f0b-97a9-b6885a8a4d4a/sold

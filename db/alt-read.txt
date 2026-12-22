@@ -12857,3 +12857,5 @@ luigi-pikachu-japanese-break-promo-296 | ONEREAD-DONE | 2026-12-23 | replaced 44
 gyarados-star-promo-holo-xy109 | ONEREAD-DONE | 2026-12-23 | replaced 37 sales (last 12 months + Alt's span per grade) with 116 from Alt; pop 25 grades
 sylveon-ex-generations-rc32 | ONEREAD-DONE | 2026-12-23 | replaced 105 sales (last 12 months + Alt's span per grade) with 267 from Alt; pop 46 grades
 flareon-ex-japanese-pokekyun-collection-1st-edition-7 | ONEREAD-DONE | 2026-12-23 | replaced 24 sales (last 12 months + Alt's span per grade) with 84 from Alt; pop 29 grades
+charizard-japanese-expansion-20th-anniversary-collection-1st-edition-holo-11 | ONEREAD-DONE | 2026-12-23 | replaced 74 sales (last 12 months + Alt's span per grade) with 224 from Alt; pop 40 grades
+charizard-evolutions-prerelease-holo-11 | ONEREAD-DONE | 2026-12-23 | replaced 40 sales (last 12 months + Alt's span per grade) with 127 from Alt; pop 27 grades
