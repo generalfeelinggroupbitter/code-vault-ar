@@ -12163,3 +12163,5 @@ mewtwo-ex-japanese-red-flash-1st-edition-65 | ONEREAD-DONE | 2026-12-22 | replac
 mewtwo-ex-japanese-red-flash-1st-edition-62 | ONEREAD-DONE | 2026-12-22 | replaced 18 sales (last 12 months + Alt's span per grade) with 45 from Alt; pop 22 grades
 latios-ex-japanese-emerald-break-82 | ONEREAD-DONE | 2026-12-22 | replaced 8 sales (last 12 months + Alt's span per grade) with 29 from Alt; pop 7 grades
 glalie-ex-breakthrough-155 | ONEREAD-DONE | 2026-12-22 | replaced 22 sales (last 12 months + Alt's span per grade) with 88 from Alt; pop 26 grades
+gyarados-ex-japanese-rage-of-broken-heavens-1st-edition-81 | ONEREAD-DONE | 2026-12-22 | replaced 10 sales (last 12 months + Alt's span per grade) with 46 from Alt; pop 21 grades
+m-tyranitar-ex-ancient-origins-43 | ONEREAD-DONE | 2026-12-22 | replaced 43 sales (last 12 months + Alt's span per grade) with 155 from Alt; pop 36 grades

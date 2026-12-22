@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 468285 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 468433 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -95759,10 +95759,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 5 sales, newest 2026-11-01 at $250
 
 ## 2015 Pokémon Rage of the Broken Heavens 1st Edition Japanese Gyarados Ex #81
-`gyarados-ex-japanese-rage-of-broken-heavens-1st-edition-81` · checked 2026-12-20 · https://alt.xyz/itm/2bb9a421-c8dd-4191-82a2-bf9c10389d6b/sold
+`gyarados-ex-japanese-rage-of-broken-heavens-1st-edition-81` · checked 2026-12-22 · https://alt.xyz/itm/2bb9a421-c8dd-4191-82a2-bf9c10389d6b/sold, https://alt.xyz/itm/92205290-6e5e-4fc2-bdb9-d76ef89acc57/sold
 
-- **PSA 10**: 9 sales, newest 2026-12-01 at $778
-- **CGC 9.5**: 1 sale, newest 2026-11-05 at $228
+- **PSA 10**: 16 sales, newest 2026-12-01 at $778
+- **PSA 9**: 16 sales, newest 2026-08-22 at $287
+- **PSA 8**: 1 sale, newest 2023-09-12 at $38
+- **PSA 6**: 1 sale, newest 2021-10-28 at $15
+- **CGC 9.5**: 2 sales, newest 2026-11-05 at $228
+- **CGC 9**: 1 sale, newest 2024-12-15 at $62
+- **BGS 10**: 1 sale, newest 2024-10-13 at $350
+- **BGS 9.5**: 4 sales, newest 2025-04-04 at $255
+- **BGS 9**: 1 sale, newest 2025-04-05 at $130
+- **BGS Black Label 10**: 3 sales, newest 2026-02-15 at $3,100
 
 ## 2015 Pokémon Rage of the Broken Heavens 1st Edition Japanese Gyarados Spirit Link U #75
 `gyarados-spirit-link-u-japanese-rage-of-broken-heavens-1st-edition-75` · checked 2026-12-20 · https://alt.xyz/itm/b3d69d14-7e72-4f8e-9779-19f48e4b1ff7/sold
@@ -96599,14 +96607,33 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG 5**: 1 sale, newest 2025-12-11 at $46
 
 ## 2015 Pokémon XY Ancient Origins M Tyranitar Ex #43
-`m-tyranitar-ex-ancient-origins-43` · checked 2026-12-20 · https://alt.xyz/itm/2ee0ee10-ef2c-4fdc-b907-c3f1ab7a4e14/sold
+`m-tyranitar-ex-ancient-origins-43` · checked 2026-12-22 · https://alt.xyz/itm/2ee0ee10-ef2c-4fdc-b907-c3f1ab7a4e14/sold, https://alt.xyz/itm/fa7d80cc-fe29-4eda-9035-00d6b63abbe0/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-14 at $800
-- **PSA 9**: 16 sales, newest 2026-12-10 at $92
-- **PSA 8**: 6 sales, newest 2026-11-06 at $70
-- **PSA 7**: 1 sale, newest 2026-10-07 at $64
-- **CGC 10**: 3 sales, newest 2026-11-01 at $204
-- **CGC 9**: 1 sale, newest 2026-10-24 at $60
+- **PSA 10**: 15 sales, newest 2026-12-20 at $395
+- **PSA 9**: 11 sales, newest 2026-12-10 at $92
+- **PSA 8**: 16 sales, newest 2026-12-13 at $48
+- **PSA 7**: 15 sales, newest 2026-11-16 at $35
+- **PSA 6**: 16 sales, newest 2026-12-10 at $23
+- **PSA 5**: 11 sales, newest 2026-12-08 at $35
+- **PSA 4**: 4 sales, newest 2026-05-20 at $10
+- **PSA 3**: 1 sale, newest 2025-07-07 at $15
+- **PSA 2**: 1 sale, newest 2026-08-17 at $24
+- **PSA 1**: 7 sales, newest 2026-08-23 at $34
+- **CGC 10**: 9 sales, newest 2026-11-01 at $204
+- **CGC 9**: 8 sales, newest 2026-10-24 at $60
+- **CGC 8.5**: 13 sales, newest 2026-12-08 at $25
+- **CGC 8**: 7 sales, newest 2026-09-09 at $25
+- **CGC 7**: 2 sales, newest 2026-02-09 at $19
+- **BGS 9.5**: 1 sale, newest 2024-08-18 at $36
+- **BGS 9**: 2 sales, newest 2024-03-03 at $16
+- **BGS 6.5**: 1 sale, newest 2026-11-06 at $40
+- **BGS 7**: 2 sales, newest 2026-08-23 at $15
+- **CGC 4.5**: 1 sale, newest 2024-12-04 at $8
+- **CGC 5.5**: 1 sale, newest 2024-06-03 at $17
+- **CGC 6.5**: 2 sales, newest 2025-03-31 at $7
+- **CGC 7.5**: 4 sales, newest 2026-11-19 at $41
+- **CGC Authentic**: 4 sales, newest 2026-09-20 at $12
+- **CGC Pristine 10**: 1 sale, newest 2026-03-01 at $288
 
 ## 2015 Pokémon XY Ancient Origins Machamp Ex #37
 `machamp-ex-ancient-origins-37` · checked 2026-12-20 · https://alt.xyz/itm/3e0adfd9-4404-4e38-8cf3-293804402f58/sold
