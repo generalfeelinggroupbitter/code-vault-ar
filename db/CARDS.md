@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 470123 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 470267 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -99002,14 +99002,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 11 sales, newest 2026-12-14 at $581
 
 ## 2015 Pokémon XY Legendary Shine Collection Japanese 1st Edition Zekrom #9
-`zekrom-japanese-legendary-shine-collection-1st-edition-9` · checked 2026-12-20 · https://alt.xyz/itm/9a1dee02-abd7-4527-9333-1e30880bb8c5/sold
+`zekrom-japanese-legendary-shine-collection-1st-edition-9` · checked 2026-12-22 · https://alt.xyz/itm/9a1dee02-abd7-4527-9333-1e30880bb8c5/sold, https://alt.xyz/itm/3994ceb9-8ad0-4243-9a09-5bdc2d92fbe7/sold
 
-- **PSA 10**: 16 sales, newest 2026-11-29 at $540
-- **PSA 9**: 14 sales, newest 2026-12-14 at $154
-- **PSA 8**: 3 sales, newest 2026-12-16 at $67
-- **PSA 6**: 1 sale, newest 2026-09-29 at $56
-- **CGC 9.5**: 1 sale, newest 2026-10-07 at $160
+- **PSA 10**: 14 sales, newest 2026-11-29 at $540
+- **PSA 9**: 16 sales, newest 2026-12-14 at $154
+- **PSA 8**: 16 sales, newest 2026-12-16 at $67
+- **PSA 7**: 2 sales, newest 2026-06-21 at $89
+- **PSA 6**: 2 sales, newest 2026-09-29 at $56
+- **PSA 5**: 1 sale, newest 2026-03-17 at $50
+- **PSA 4**: 1 sale, newest 2022-09-18 at $16
+- **PSA 1**: 1 sale, newest 2026-04-14 at $100
+- **CGC 10**: 3 sales, newest 2026-05-13 at $290
+- **CGC 9.5**: 2 sales, newest 2026-10-07 at $160
+- **CGC 9**: 1 sale, newest 2023-12-30 at $35
+- **CGC 8**: 1 sale, newest 2025-02-03 at $28
 - **BGS 9.5**: 1 sale, newest 2026-11-29 at $159
+- **CGC 6**: 2 sales, newest 2026-07-13 at $90
+- **CGC Authentic**: 1 sale, newest 2025-01-26 at $19
+- **CGC Pristine 10**: 7 sales, newest 2026-06-29 at $750
 
 ## 2015 Pokémon XY M Master Deck Japanese Build Power Style Box Primal Groudon Ex #017
 `primal-groudon-ex-japanese-m-master-deck-17` · checked 2026-12-20 · https://alt.xyz/itm/820c8e1f-4ccc-4a4a-b447-de335b28445e/sold
@@ -99830,12 +99840,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2025-07-24 at $800
 
 ## 2015 Pokémon XY Roaring Skies Cosmos Dragonite-Holo #52
-`dragonite-holo-roaring-skies-cosmos-holo-52` · checked 2026-12-20 · https://alt.xyz/itm/47623d91-611b-45ce-8f99-ae36f4f20f3b/sold
+`dragonite-holo-roaring-skies-cosmos-holo-52` · checked 2026-12-22 · https://alt.xyz/itm/47623d91-611b-45ce-8f99-ae36f4f20f3b/sold, https://alt.xyz/itm/b1fa5e26-7b7c-4e33-9f62-6276b8194f67/sold
 
-- **PSA 7**: 3 sales, newest 2026-10-24 at $799
-- **PSA 6**: 6 sales, newest 2026-12-13 at $103
-- **PSA 4**: 1 sale, newest 2026-11-15 at $190
-- **PSA 1**: 1 sale, newest 2026-10-05 at $200
+- **PSA 10**: 16 sales, newest 2026-11-29 at $13,800
+- **PSA 9**: 15 sales, newest 2026-12-17 at $331
+- **PSA 8**: 14 sales, newest 2026-12-13 at $129
+- **PSA 7**: 14 sales, newest 2026-11-30 at $95
+- **PSA 6**: 13 sales, newest 2026-12-12 at $72
+- **PSA 5**: 2 sales, newest 2026-08-19 at $23
+- **PSA 3**: 1 sale, newest 2026-05-09 at $52
+- **PSA 1**: 3 sales, newest 2026-11-15 at $46
+- **CGC 9.5**: 1 sale, newest 2026-10-31 at $381
+- **CGC 9**: 6 sales, newest 2026-11-05 at $165
+- **CGC 8.5**: 9 sales, newest 2026-09-07 at $26
+- **CGC 8**: 7 sales, newest 2026-10-20 at $79
+- **CGC 7**: 1 sale, newest 2025-07-26 at $13
+- **BGS 9**: 3 sales, newest 2026-09-02 at $123
+- **BGS 8.5**: 2 sales, newest 2026-08-23 at $61
+- **CGC 1**: 1 sale, newest 2026-07-05 at $28
+- **CGC 4.5**: 1 sale, newest 2026-09-20 at $10
+- **CGC 6**: 4 sales, newest 2026-07-13 at $33
+- **CGC 7.5**: 2 sales, newest 2025-11-16 at $16
+- **CGC Authentic**: 5 sales, newest 2026-11-22 at $31
 
 ## 2015 Pokémon XY Roaring Skies Cracked Ice Articuno #16
 `articuno-roaring-skies-cracked-ice-16` · checked 2026-12-22 · https://alt.xyz/itm/5c609952-8339-4b11-ac6b-fd975dbd418b/sold, https://alt.xyz/itm/43adb419-cdff-4bbd-95d0-d4b34d1d2e81/sold

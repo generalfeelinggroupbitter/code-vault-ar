@@ -12201,3 +12201,5 @@ sceptile-ex-ancient-origins-7 | ONEREAD-DONE | 2026-12-22 | replaced 9 sales (la
 groudon-star-promo-holo-xy52 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 46 from Alt; pop 23 grades
 m-rayquaza-ex-ancient-origins-promo-98 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 15 grades
 kyurem-ex-ancient-origins-25 | ONEREAD-DONE | 2026-12-22 | replaced 5 sales (last 12 months + Alt's span per grade) with 67 from Alt; pop 27 grades
+dragonite-holo-roaring-skies-cosmos-holo-52 | ONEREAD-DONE | 2026-12-22 | replaced 11 sales (last 12 months + Alt's span per grade) with 120 from Alt; pop 32 grades
+zekrom-japanese-legendary-shine-collection-1st-edition-9 | ONEREAD-DONE | 2026-12-22 | replaced 36 sales (last 12 months + Alt's span per grade) with 71 from Alt; pop 28 grades
