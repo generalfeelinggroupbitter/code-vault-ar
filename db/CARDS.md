@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 478457 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 478510 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -94846,10 +94846,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 6 sales, newest 2026-05-26 at $70
 
 ## 2015 Pokémon Bandit Ring 1st Edition Japanese Kyurem Ex #25
-`kyurem-ex-japanese-bandit-ring-1st-edition-25` · checked 2026-12-20 · https://alt.xyz/itm/f971c86d-1d13-4d10-996a-8703823afc8b/sold
+`kyurem-ex-japanese-bandit-ring-1st-edition-25` · checked 2026-12-22 · https://alt.xyz/itm/f971c86d-1d13-4d10-996a-8703823afc8b/sold, https://alt.xyz/itm/bb6d7d66-7870-4102-9e97-7611cf924b33/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-04 at $100
-- **CGC 10**: 1 sale, newest 2026-12-17 at $55
+- **PSA 10**: 14 sales, newest 2026-11-22 at $47
+- **PSA 8**: 3 sales, newest 2026-02-15 at $15
+- **CGC 10**: 2 sales, newest 2026-12-17 at $55
+- **CGC 9.5**: 1 sale, newest 2024-07-16 at $16
+- **SGC 10**: 2 sales, newest 2024-06-21 at $8
 
 ## 2015 Pokémon Bandit Ring 1st Edition Japanese Kyurem Ex #84
 `kyurem-ex-japanese-bandit-ring-1st-edition-84` · checked 2026-12-22 · https://alt.xyz/itm/702afab7-bd86-4b36-91b1-0a68e37054cf/sold, https://alt.xyz/itm/5281d730-bb6b-4f54-a914-bf2a4c43591a/sold
@@ -99489,9 +99492,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2025-12-10 at $50
 
 ## 2015 Pokémon XY Concept Pack Legendary Shine Collection 1st Edition Japanese Froakie #006
-`froakie-japanese-concept-pack-legendary-shine-collection-1st-edition-6` · checked 2026-12-20 · https://alt.xyz/itm/09395742-1179-40c3-a8f7-0147ff452ae6/sold
+`froakie-japanese-concept-pack-legendary-shine-collection-1st-edition-6` · checked 2026-12-22 · https://alt.xyz/itm/09395742-1179-40c3-a8f7-0147ff452ae6/sold, https://alt.xyz/itm/b0e7de9d-a071-4be3-8125-9117770ab309/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-18 at $91
+- **PSA 10**: 16 sales, newest 2026-10-18 at $91
+- **PSA 9**: 6 sales, newest 2026-10-18 at $24
+- **PSA 8**: 3 sales, newest 2026-03-02 at $36
+- **PSA 7**: 1 sale, newest 2026-09-06 at $13
+- **CGC 10**: 5 sales, newest 2026-12-07 at $21
+- **CGC 9**: 3 sales, newest 2026-12-04 at $15
+- **CGC Pristine 10**: 2 sales, newest 2025-03-14 at $20
 
 ## 2015 Pokémon XY Concept Pack Legendary Shine Collection 1st Edition Japanese Hippopotas #013
 `hippopotas-japanese-concept-pack-legendary-shine-collection-1st-edition-13` · checked 2026-12-20 · https://alt.xyz/itm/51c83773-903f-4566-b4d1-6060b1571f32/sold
