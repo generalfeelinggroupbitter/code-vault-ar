@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 510597 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 510771 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -107086,10 +107086,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 11 sales, newest 2026-12-10 at $118
 
 ## 2016 Pokémon XY Evolutions Holo Zapdos #42
-`zapdos-evolutions-holo-42` · checked 2026-12-22 · https://alt.xyz/itm/d4a22978-5c27-4e96-98a6-c8726566507b/sold
+`zapdos-evolutions-holo-42` · checked 2026-12-23 · https://alt.xyz/itm/d4a22978-5c27-4e96-98a6-c8726566507b/sold, https://alt.xyz/itm/11627cd9-0937-4202-abde-346e70e20755/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-14 at $680
-- **PSA 9**: 1 sale, newest 2026-10-29 at $180
+- **PSA 10**: 15 sales, newest 2026-12-14 at $680
+- **PSA 9**: 14 sales, newest 2026-12-14 at $48
+- **PSA 8**: 13 sales, newest 2026-12-20 at $30
+- **PSA 7**: 16 sales, newest 2026-12-17 at $25
+- **PSA 6**: 9 sales, newest 2026-03-16 at $10
+- **PSA 5**: 3 sales, newest 2026-09-04 at $20
+- **CGC 10**: 14 sales, newest 2026-11-08 at $67
+- **CGC 9.5**: 6 sales, newest 2026-08-07 at $17
+- **CGC 9**: 15 sales, newest 2026-12-09 at $14
+- **CGC 8.5**: 16 sales, newest 2026-12-14 at $25
+- **CGC 8**: 4 sales, newest 2026-08-16 at $11
+- **CGC 7**: 6 sales, newest 2026-12-18 at $14
+- **BGS 9.5**: 8 sales, newest 2026-07-29 at $30
+- **BGS 9**: 14 sales, newest 2026-03-01 at $22
+- **BGS 8.5**: 1 sale, newest 2022-07-12 at $16
+- **BGS 8**: 1 sale, newest 2023-11-05 at $8
+- **BGS 7.5**: 2 sales, newest 2026-08-21 at $25
+- **CGC 4.5**: 1 sale, newest 2026-03-01 at $9
+- **CGC 6**: 2 sales, newest 2026-10-25 at $11
+- **CGC 6.5**: 3 sales, newest 2026-12-03 at $11
+- **CGC 7.5**: 8 sales, newest 2026-10-20 at $38
+- **CGC Authentic**: 3 sales, newest 2026-07-26 at $6
+- **CGC Pristine 10**: 1 sale, newest 2025-01-15 at $400
+- **PSA 8.5**: 6 sales, newest 2026-08-09 at $24
 
 ## 2016 Pokémon XY Evolutions M Blastoise Ex #22
 `m-blastoise-ex-evolutions-22` · checked 2026-12-22 · https://alt.xyz/itm/47e439ae-f29f-49f1-a549-e9982de86043/sold
@@ -109885,11 +109907,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-06-21 at $22
 
 ## 2016 XY & XY Break Promo Japanese Corocoro Ichiban! February 2016 Suicune #205
-`suicune-japanese-break-promo-205` · checked 2026-12-22 · https://alt.xyz/itm/f918aa0e-c619-4a91-880c-76313f065ed7/sold
+`suicune-japanese-break-promo-205` · checked 2026-12-23 · https://alt.xyz/itm/f918aa0e-c619-4a91-880c-76313f065ed7/sold, https://alt.xyz/itm/ce5dad47-a485-4cb6-ac07-e4a49bcff4a6/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-04 at $1,710
-- **CGC 10**: 1 sale, newest 2026-12-16 at $159
-- **CGC 8.5**: 1 sale, newest 2026-09-24 at $350
+- **PSA 10**: 6 sales, newest 2026-10-04 at $1,710
+- **PSA 9**: 1 sale, newest 2025-01-17 at $31
+- **PSA 5**: 1 sale, newest 2023-09-04 at $25
+- **CGC 10**: 2 sales, newest 2026-12-16 at $159
+- **CGC 8.5**: 3 sales, newest 2026-11-29 at $52
 
 ## 2016 XY & XY Break Promo Japanese Double Mega Break Set: M Aerodactyl-Ex + M Mawile-Ex + Luxra M Mawile Ex #186
 `m-mawile-ex-japanese-break-promo-186` · checked 2026-12-22 · https://alt.xyz/itm/4a805cb4-2646-435f-ba69-21b592b9b9eb/sold
