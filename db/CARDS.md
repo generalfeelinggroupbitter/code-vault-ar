@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 467043 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 467120 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -96136,12 +96136,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2024-06-18 at $50
 
 ## 2015 Pokémon XY Ancient Origins Cosmos Holo Champions Tin Gyarados #20
-`gyarados-ancient-origins-cosmos-holo-20` · checked 2026-12-20 · https://alt.xyz/itm/10a1d0f0-b734-43db-870f-e18a12e1831d/sold
+`gyarados-ancient-origins-cosmos-holo-20` · checked 2026-12-22 · https://alt.xyz/itm/10a1d0f0-b734-43db-870f-e18a12e1831d/sold, https://alt.xyz/itm/f1a3e7b1-9ff1-4eed-b9ac-cfd4baff8c5c/sold
 
-- **PSA 9**: 2 sales, newest 2026-12-12 at $1,850
-- **PSA 8**: 2 sales, newest 2026-11-11 at $288
-- **PSA 7**: 2 sales, newest 2026-10-29 at $98
-- **CGC 7.5**: 1 sale, newest 2026-10-08 at $56
+- **PSA 9**: 12 sales, newest 2026-12-12 at $1,850
+- **PSA 8**: 14 sales, newest 2026-12-20 at $500
+- **PSA 7**: 5 sales, newest 2026-10-29 at $98
+- **PSA 6**: 4 sales, newest 2026-06-23 at $38
+- **CGC 9.5**: 2 sales, newest 2025-08-07 at $45
+- **CGC 9**: 2 sales, newest 2025-10-01 at $35
+- **CGC 8.5**: 6 sales, newest 2026-11-11 at $30
+- **CGC 8**: 2 sales, newest 2026-10-26 at $17
+- **CGC 4**: 1 sale, newest 2025-01-10 at $7
+- **CGC 7.5**: 2 sales, newest 2026-10-08 at $56
+- **CGC Authentic**: 1 sale, newest 2026-05-03 at $6
 
 ## 2015 Pokémon XY Ancient Origins Cosmos Holo Triple Effect Tin Vaporeon #22
 `vaporeon-ancient-origins-cosmos-holo-22` · checked 2026-12-20 · https://alt.xyz/itm/e2ea3c2d-6c92-4d05-ba79-450a75604fdf/sold
@@ -96890,11 +96897,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 9 sales, newest 2026-12-14 at $142
 
 ## 2015 Pokémon XY Bandit Ring Japanese 1st Edition Tyranitar Ex #89
-`tyranitar-ex-japanese-bandit-ring-1st-edition-89` · checked 2026-12-20 · https://alt.xyz/itm/ed56fcc4-a925-493d-a567-14fa8d79c7aa/sold
+`tyranitar-ex-japanese-bandit-ring-1st-edition-89` · checked 2026-12-22 · https://alt.xyz/itm/ed56fcc4-a925-493d-a567-14fa8d79c7aa/sold, https://alt.xyz/itm/046ad664-f504-414e-9c76-d76e61e2ecb0/sold
 
-- **PSA 10**: 12 sales, newest 2026-12-18 at $885
-- **PSA 9**: 3 sales, newest 2026-11-14 at $265
-- **PSA 5**: 1 sale, newest 2026-11-13 at $73
+- **PSA 10**: 16 sales, newest 2026-12-18 at $885
+- **PSA 9**: 16 sales, newest 2026-11-14 at $265
+- **PSA 8**: 2 sales, newest 2024-06-24 at $50
+- **PSA 7**: 1 sale, newest 2025-02-01 at $45
+- **PSA 6**: 2 sales, newest 2026-02-18 at $30
+- **PSA 5**: 2 sales, newest 2026-11-13 at $73
+- **CGC 10**: 5 sales, newest 2026-02-24 at $295
+- **CGC 9**: 1 sale, newest 2025-12-11 at $113
+- **CGC 8.5**: 1 sale, newest 2026-03-23 at $82
+- **CGC 8**: 1 sale, newest 2026-08-30 at $86
+- **BGS 9**: 1 sale, newest 2024-04-27 at $96
+- **CGC Pristine 10**: 1 sale, newest 2025-11-15 at $390
 
 ## 2015 Pokémon XY Bandit Ring Japanese Hoopa Ex #87
 `hoopa-ex-japanese-bandit-ring-87` · checked 2026-12-20 · https://alt.xyz/itm/ac0c7fef-32b0-4c23-be6b-7d8d22857bd3/sold
