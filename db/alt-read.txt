@@ -12311,3 +12311,5 @@ torchic-primal-clash-reverse-holo-25 | ONEREAD-DONE | 2026-12-22 | replaced 3 sa
 jirachi-japanese-emerald-break-xy6-35 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 30 from Alt; pop 11 grades
 dragonair-japanese-break-promo-132 | ONEREAD-DONE | 2026-12-22 | replaced 9 sales (last 12 months + Alt's span per grade) with 30 from Alt; pop 11 grades
 gallade-ex-japanese-6-emerald-break-80 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 22 from Alt; pop 10 grades
+tyrantrum-ex-japanese-break-promo-133 | ONEREAD-DONE | 2026-12-22 | replaced 4 sales (last 12 months + Alt's span per grade) with 28 from Alt; pop 10 grades
+steven-japanese-promo-121 | ONEREAD-DONE | 2026-12-22 | replaced 12 sales (last 12 months + Alt's span per grade) with 24 from Alt; pop 10 grades

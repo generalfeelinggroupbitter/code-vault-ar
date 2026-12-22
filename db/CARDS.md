@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 473696 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 473732 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -100301,11 +100301,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 1 sale, newest 2026-11-25 at $55
 
 ## 2015 Pokémon XY Promos Japanese Pokémon Center Steven #121XYP
-`steven-japanese-promo-121` · checked 2026-12-20 · https://alt.xyz/itm/6cda732b-71b2-47ef-97bf-c32e75bb752a/sold
+`steven-japanese-promo-121` · checked 2026-12-22 · https://alt.xyz/itm/6cda732b-71b2-47ef-97bf-c32e75bb752a/sold, https://alt.xyz/itm/e09e994c-ffa5-4403-87c7-52f82b957d1a/sold
 
-- **PSA 10**: 8 sales, newest 2026-11-26 at $280
-- **PSA 9**: 3 sales, newest 2026-12-06 at $89
-- **PSA 8**: 1 sale, newest 2026-09-23 at $115
+- **PSA 10**: 14 sales, newest 2026-11-26 at $280
+- **PSA 9**: 7 sales, newest 2026-12-06 at $89
+- **PSA 8**: 2 sales, newest 2026-09-23 at $115
+- **PSA 6**: 1 sale, newest 2024-01-20 at $104
 
 ## 2015 Pokémon XY Rage of the Broken Heavens Japanese 1st Edition Gyarados Ex #18
 `gyarados-ex-japanese-rage-of-broken-heavens-1st-edition-18` · checked 2026-12-20 · https://alt.xyz/itm/f0554acf-195d-463f-b7d0-26c9967269ca/sold
@@ -101321,9 +101322,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-03-29 at $126
 
 ## 2015 XY & XY Break Promo Japanese May - July 2015 Gym Pack Tyrantrum Ex #133
-`tyrantrum-ex-japanese-break-promo-133` · checked 2026-12-20 · https://alt.xyz/itm/6a56ddac-28e8-44e1-8ba0-4056a2de06b7/sold
+`tyrantrum-ex-japanese-break-promo-133` · checked 2026-12-22 · https://alt.xyz/itm/6a56ddac-28e8-44e1-8ba0-4056a2de06b7/sold, https://alt.xyz/itm/3f3d99ae-ba8d-49fe-8402-c2b4d3b495f4/sold
 
-- **PSA 10**: 4 sales, newest 2026-10-07 at $330
+- **PSA 10**: 16 sales, newest 2026-10-07 at $330
+- **PSA 9**: 4 sales, newest 2026-07-10 at $50
+- **PSA 8**: 2 sales, newest 2026-10-30 at $44
+- **CGC 10**: 6 sales, newest 2026-05-21 at $120
 
 ## 2015 XY & XY Break Promo Japanese Pokémon Center Promotion Team Aqua Grunt #119
 `team-aqua-grunt-japanese-break-promo-119` · checked 2026-12-20 · https://alt.xyz/itm/30ea3749-a2f5-4fea-beeb-f146d97220c6/sold
