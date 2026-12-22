@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 478246 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 478276 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -94765,9 +94765,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 7 sales, newest 2026-04-19 at $22
 
 ## 2015 Pokémon Bandit Ring 1st Edition Japanese Baltoy #32
-`baltoy-japanese-bandit-ring-1st-edition-32` · checked 2026-12-20 · https://alt.xyz/itm/05913137-c7f5-4dff-8e11-ea53674db92c/sold
+`baltoy-japanese-bandit-ring-1st-edition-32` · checked 2026-12-22 · https://alt.xyz/itm/05913137-c7f5-4dff-8e11-ea53674db92c/sold, https://alt.xyz/itm/9d0f3d5a-a63d-4aec-a0a9-35b253f72aaf/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-04 at $100
+- **PSA 10**: 4 sales, newest 2026-12-04 at $100
+- **PSA 9**: 1 sale, newest 2024-04-14 at $7
+- **CGC 10**: 3 sales, newest 2026-04-19 at $10
+- **CGC 9**: 9 sales, newest 2026-11-01 at $25
+- **CGC 8.5**: 1 sale, newest 2026-03-29 at $8
+- **CGC Pristine 10**: 8 sales, newest 2026-06-28 at $24
 
 ## 2015 Pokémon Bandit Ring 1st Edition Japanese Bellossom #4
 `bellossom-japanese-bandit-ring-1st-edition-4` · checked 2026-12-20 · https://alt.xyz/itm/d11b48dc-24a0-41f0-8304-796bb9654d5e/sold
@@ -95496,9 +95501,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-26 at $57
 
 ## 2015 Pokémon Card Game XY M Master Deck Speed Style Build Box Japanese Yveltal Ex #017
-`yveltal-ex-japanese-card-game-m-master-deck-speed-style-build-box-17` · checked 2026-12-20 · https://alt.xyz/itm/ec3e9d6c-bac3-4ac9-920b-2464dfee7b96/sold
+`yveltal-ex-japanese-card-game-m-master-deck-speed-style-build-box-17` · checked 2026-12-22 · https://alt.xyz/itm/ec3e9d6c-bac3-4ac9-920b-2464dfee7b96/sold, https://alt.xyz/itm/04c02daf-d447-4929-94d9-2c2a3a20847c/sold
 
-- **PSA 10**: 5 sales, newest 2026-10-17 at $99
+- **PSA 10**: 11 sales, newest 2026-10-17 at $99
+- **PSA 9**: 1 sale, newest 2026-01-27 at $34
 
 ## 2015 Pokémon Card Game XY Mega Battle Deck 60: M Rayquaza Ex Japanese Rayquaza Spirit Link #012
 `rayquaza-spirit-link-japanese-card-game-mega-battle-deck-60-m-ex-12` · checked 2026-12-22 · https://alt.xyz/itm/2ca3805e-1808-4da3-be09-5ff604fe92eb/sold, https://alt.xyz/itm/95879ac2-8e5e-46fd-b4b4-a3ec48066424/sold
