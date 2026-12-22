@@ -12157,3 +12157,5 @@ primal-groudon-ex-japanese-bandit-ring-1st-edition-94 | ONEREAD-DONE | 2026-12-2
 latios-star-promo-xy65 | ONEREAD-DONE | 2026-12-22 | replaced 5 sales (last 12 months + Alt's span per grade) with 66 from Alt; pop 22 grades
 tyranitar-ex-ancient-origins-42 | ONEREAD-DONE | 2026-12-22 | replaced 18 sales (last 12 months + Alt's span per grade) with 127 from Alt; pop 34 grades
 mewtwo-star-promo-cosmos-holo-xy101 | ONEREAD-DONE | 2026-12-22 | replaced 20 sales (last 12 months + Alt's span per grade) with 103 from Alt; pop 25 grades
+magneton-breakthrough-53 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 10 from Alt; pop 12 grades
+aggron-ex-primal-clash-holo-93 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 58 from Alt; pop 27 grades

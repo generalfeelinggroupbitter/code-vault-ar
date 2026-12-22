@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 468075 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 468139 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -97876,9 +97876,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2021-09-01 at $25
 
 ## 2015 Pokémon XY Breakthrough Magneton #53
-`magneton-breakthrough-53` · checked 2026-12-20 · https://alt.xyz/itm/45ac174d-ad5b-4bcd-9c56-7039c2582f85/sold
+`magneton-breakthrough-53` · checked 2026-12-22 · https://alt.xyz/itm/45ac174d-ad5b-4bcd-9c56-7039c2582f85/sold, https://alt.xyz/itm/e817612b-f20d-41ba-852b-73cb1a286c83/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-25 at $1,500
+- **PSA 6**: 1 sale, newest 2023-05-28 at $7
+- **CGC 9.5**: 1 sale, newest 2026-02-15 at $10
+- **CGC 9**: 3 sales, newest 2026-12-15 at $8
+- **CGC 8**: 3 sales, newest 2026-12-13 at $6
+- **CGC 6.5**: 1 sale, newest 2026-03-01 at $7
+- **CGC 7.5**: 1 sale, newest 2025-11-18 at $50
 
 ## 2015 Pokémon XY Breakthrough Marowak Break #79
 `marowak-break-breakthrough-79` · checked 2026-12-20 · https://alt.xyz/itm/443f2b30-7f23-4f92-835d-c55b6f984027/sold
@@ -98890,9 +98895,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-11-04 at $10
 
 ## 2015 Pokémon XY Primal Clash Holo Aggron Ex #93
-`aggron-ex-primal-clash-holo-93` · checked 2026-12-20 · https://alt.xyz/itm/d77621a9-5c5c-453b-9c38-5538789f0ae0/sold
+`aggron-ex-primal-clash-holo-93` · checked 2026-12-22 · https://alt.xyz/itm/d77621a9-5c5c-453b-9c38-5538789f0ae0/sold, https://alt.xyz/itm/78847354-5e50-4613-ba05-0fa0a66d0f34/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-08 at $1,500
+- **PSA 10**: 4 sales, newest 2026-10-08 at $1,500
+- **PSA 9**: 15 sales, newest 2026-09-13 at $24
+- **PSA 8**: 15 sales, newest 2026-12-12 at $24
+- **PSA 7**: 2 sales, newest 2026-11-30 at $19
+- **PSA 6**: 1 sale, newest 2025-01-27 at $11
+- **PSA 5**: 2 sales, newest 2026-05-25 at $17
+- **PSA 4**: 3 sales, newest 2026-08-06 at $2
+- **PSA 1**: 2 sales, newest 2026-06-23 at $53
+- **CGC 9**: 5 sales, newest 2026-05-25 at $50
+- **CGC 8.5**: 3 sales, newest 2026-08-27 at $13
+- **CGC 8**: 2 sales, newest 2025-05-25 at $7
+- **CGC 7**: 1 sale, newest 2026-11-08 at $7
+- **BGS 9.5**: 2 sales, newest 2025-09-22 at $150
+- **CGC 6.5**: 1 sale, newest 2023-10-10 at $8
 
 ## 2015 Pokémon XY Primal Clash Holo Blaziken #28
 `blaziken-primal-clash-holo-28` · checked 2026-12-22 · https://alt.xyz/itm/869349df-96ed-4dc6-b288-a8286abcf1a8/sold, https://alt.xyz/itm/4a9c0082-399a-4847-8934-cd65b9b2dfaf/sold
