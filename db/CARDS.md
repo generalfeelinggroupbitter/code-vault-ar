@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 513077 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 513396 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -105101,11 +105101,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-04-05 at $103
 
 ## 2016 Pokémon XY Black Star Promo Fates Collide Tyranitar #XY130
-`tyranitar-star-promo-xy130` · checked 2026-12-22 · https://alt.xyz/itm/4be14ab5-34d0-4958-bdd1-d26547c2fb76/sold
+`tyranitar-star-promo-xy130` · checked 2026-12-23 · https://alt.xyz/itm/4be14ab5-34d0-4958-bdd1-d26547c2fb76/sold, https://alt.xyz/itm/d179809d-e30c-415a-9917-5fe3b2decfb0/sold
 
-- **PSA 9**: 6 sales, newest 2026-12-21 at $550
-- **PSA 8**: 2 sales, newest 2026-12-07 at $184
-- **PSA 7**: 2 sales, newest 2026-11-21 at $170
+- **PSA 10**: 7 sales, newest 2026-03-07 at $1,500
+- **PSA 9**: 16 sales, newest 2026-12-21 at $550
+- **PSA 8**: 15 sales, newest 2026-12-07 at $184
+- **PSA 7**: 14 sales, newest 2026-12-14 at $115
+- **PSA 6**: 2 sales, newest 2026-08-04 at $123
+- **CGC 10**: 1 sale, newest 2025-01-29 at $205
+- **CGC 9**: 3 sales, newest 2026-05-10 at $56
+- **CGC 8.5**: 9 sales, newest 2026-11-06 at $69
+- **CGC 8**: 2 sales, newest 2026-07-12 at $34
+- **CGC 6**: 2 sales, newest 2026-05-14 at $45
+- **CGC 7.5**: 2 sales, newest 2026-07-12 at $20
+- **Factory Sealed**: 2 sales, newest 2026-12-18 at $209
 
 ## 2016 Pokémon XY Black Star Promo Holo Collector Chest M Gengar Ex #XY166
 `m-gengar-ex-star-promo-holo-xy166` · checked 2026-12-23 · https://alt.xyz/itm/279c9cfe-771f-4e68-9b52-22e5346fb64f/sold, https://alt.xyz/itm/1677e4b0-9c9c-4107-a9a3-8d4b96dbc196/sold
@@ -106958,15 +106967,45 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 2 sales, newest 2026-01-25 at $7
 
 ## 2016 Pokémon XY Evolutions Holo Dragonite Ex #106
-`dragonite-ex-evolutions-holo-106` · checked 2026-12-22 · https://alt.xyz/itm/61bc6871-a733-46c3-b882-12e456f01ba7/sold
+`dragonite-ex-evolutions-holo-106` · checked 2026-12-23 · https://alt.xyz/itm/61bc6871-a733-46c3-b882-12e456f01ba7/sold, https://alt.xyz/itm/7991b7c9-14ec-412e-8f98-796746eb9ff8/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-21 at $608
-- **PSA 9**: 16 sales, newest 2026-12-18 at $140
-- **PSA 8**: 3 sales, newest 2026-12-04 at $175
-- **PSA 1**: 1 sale, newest 2026-10-27 at $125
-- **CGC 10**: 16 sales, newest 2026-12-20 at $168
-- **CGC 9.5**: 3 sales, newest 2026-12-17 at $117
-- **BGS 9.5**: 5 sales, newest 2026-10-29 at $400
+- **PSA 10**: 14 sales, newest 2026-12-21 at $608
+- **PSA 9**: 14 sales, newest 2026-12-22 at $135
+- **PSA 8**: 12 sales, newest 2026-12-13 at $76
+- **PSA 7**: 13 sales, newest 2026-12-11 at $51
+- **PSA 6**: 16 sales, newest 2026-11-05 at $64
+- **PSA 5**: 14 sales, newest 2026-07-13 at $50
+- **PSA 4**: 4 sales, newest 2026-04-13 at $30
+- **PSA 3**: 4 sales, newest 2026-08-13 at $26
+- **PSA 2**: 3 sales, newest 2026-09-06 at $32
+- **PSA 1**: 16 sales, newest 2026-12-20 at $80
+- **CGC 10**: 15 sales, newest 2026-12-20 at $230
+- **CGC 9.5**: 16 sales, newest 2026-12-17 at $117
+- **CGC 9**: 14 sales, newest 2026-12-09 at $85
+- **CGC 8.5**: 16 sales, newest 2026-12-15 at $37
+- **CGC 8**: 16 sales, newest 2026-10-23 at $46
+- **CGC 7**: 1 sale, newest 2025-07-27 at $20
+- **BGS 10**: 2 sales, newest 2026-02-20 at $800
+- **BGS 9.5**: 15 sales, newest 2026-10-29 at $400
+- **BGS 9**: 14 sales, newest 2026-10-13 at $80
+- **BGS 8.5**: 12 sales, newest 2026-10-29 at $80
+- **BGS 8**: 10 sales, newest 2026-10-28 at $80
+- **BGS 7**: 1 sale, newest 2026-10-15 at $31
+- **CGC 3.5**: 1 sale, newest 2025-12-14 at $24
+- **CGC 4**: 1 sale, newest 2024-10-17 at $17
+- **CGC 5**: 2 sales, newest 2025-11-20 at $19
+- **CGC 5.5**: 1 sale, newest 2025-08-17 at $18
+- **CGC 6.5**: 6 sales, newest 2026-11-11 at $31
+- **CGC 7.5**: 12 sales, newest 2026-11-25 at $47
+- **CGC Authentic**: 5 sales, newest 2026-05-03 at $40
+- **CGC Pristine 10**: 8 sales, newest 2026-10-10 at $1,900
+- **PSA Authentic**: 1 sale, newest 2026-10-21 at $130
+- **SGC 10**: 9 sales, newest 2026-08-29 at $200
+- **SGC 6**: 1 sale, newest 2024-02-02 at $15
+- **SGC 8**: 2 sales, newest 2024-11-06 at $9
+- **SGC 8.5**: 4 sales, newest 2026-01-08 at $40
+- **SGC 9**: 13 sales, newest 2026-04-01 at $47
+- **SGC 9.5**: 6 sales, newest 2026-06-17 at $110
 
 ## 2016 Pokémon XY Evolutions Holo Gyarados #34
 `gyarados-evolutions-holo-34` · checked 2026-12-23 · https://alt.xyz/itm/024b1f81-5272-4905-b6e0-dd791e4bf570/sold, https://alt.xyz/itm/7d4a238e-a932-416a-b2a7-394b16103b0e/sold

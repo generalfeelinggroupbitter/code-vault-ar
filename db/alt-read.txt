@@ -13067,3 +13067,5 @@ mewtwo-ex-japanese-20th-anniversary-collection-1st-edition-95 | ONEREAD-DONE | 2
 m-blastoise-ex-generations-18 | ONEREAD-DONE | 2026-12-23 | replaced 9 sales (last 12 months + Alt's span per grade) with 132 from Alt; pop 33 grades
 m-scizor-ex-breakpoint-120 | ONEREAD-DONE | 2026-12-23 | replaced 34 sales (last 12 months + Alt's span per grade) with 157 from Alt; pop 35 grades
 absol-star-promo-xy178 | ONEREAD-DONE | 2026-12-23 | replaced 8 sales (last 12 months + Alt's span per grade) with 26 from Alt; pop 18 grades
+tyranitar-star-promo-xy130 | ONEREAD-DONE | 2026-12-23 | replaced 10 sales (last 12 months + Alt's span per grade) with 75 from Alt; pop 18 grades
+dragonite-ex-evolutions-holo-106 | ONEREAD-DONE | 2026-12-23 | replaced 60 sales (last 12 months + Alt's span per grade) with 314 from Alt; pop 45 grades

@@ -3302,3 +3302,7 @@ m-blastoise-ex-generations-18 | CGC 8.5 | $4 | 2023-09-10 | Alt-reported eBay (a
 m-scizor-ex-breakpoint-120 | CGC 8.5 | $4 | 2024-12-08 | Alt-reported eBay (auction) | grade median $54 | OPEN
 m-scizor-ex-breakpoint-120 | PSA 4 | $4 | 2024-08-25 | Alt-reported eBay (auction) | grade median $20 | OPEN
 absol-star-promo-xy178 | PSA 9 | $160 | 2026-05-05 | Alt-reported eBay (best offer) | grade median $1,044 | OPEN
+tyranitar-star-promo-xy130 | PSA 7 | $13 | 2024-01-06 | Alt-reported eBay (best offer) | grade median $54 | OPEN
+dragonite-ex-evolutions-holo-106 | CGC 9 | $10 | 2026-09-21 | Alt-reported eBay (auction) | grade median $78 | OPEN
+dragonite-ex-evolutions-holo-106 | BGS 9.5 | $21 | 2024-09-30 | Alt-reported eBay (auction) | grade median $180 | OPEN
+dragonite-ex-evolutions-holo-106 | PSA 5 | $2 | 2023-06-29 | Alt-reported eBay (best offer) | grade median $23 | OPEN
