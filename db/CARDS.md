@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 468608 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 468654 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -94837,13 +94837,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 4 sales, newest 2026-08-02 at $1,223
 
 ## 2015 Pokémon Bandit Ring Japanese 1st Edition Primal Kyogre Ex #93
-`primal-kyogre-ex-japanese-bandit-ring-1st-edition-93` · checked 2026-12-20 · https://alt.xyz/itm/5f7e0d69-974e-4fb8-8eea-cfa2b6ad0e96/sold
+`primal-kyogre-ex-japanese-bandit-ring-1st-edition-93` · checked 2026-12-22 · https://alt.xyz/itm/5f7e0d69-974e-4fb8-8eea-cfa2b6ad0e96/sold, https://alt.xyz/itm/a3c1d58d-6fda-4b97-a0f5-fdcb301ea486/sold
 
-- **PSA 10**: 10 sales, newest 2026-11-29 at $690
-- **PSA 9**: 6 sales, newest 2026-10-14 at $410
-- **PSA 7**: 2 sales, newest 2026-12-12 at $180
+- **PSA 10**: 14 sales, newest 2026-11-29 at $810
+- **PSA 9**: 15 sales, newest 2026-10-14 at $410
+- **PSA 8**: 9 sales, newest 2026-10-17 at $251
+- **PSA 7**: 5 sales, newest 2026-12-12 at $180
 - **PSA 4**: 1 sale, newest 2026-10-25 at $180
-- **BGS 9.5**: 1 sale, newest 2026-10-15 at $451
+- **CGC 10**: 3 sales, newest 2026-08-30 at $840
+- **CGC 9.5**: 1 sale, newest 2025-10-16 at $222
+- **CGC 9**: 1 sale, newest 2026-08-02 at $308
+- **CGC 8.5**: 1 sale, newest 2025-11-20 at $212
+- **BGS 10**: 4 sales, newest 2025-05-04 at $496
+- **BGS 9.5**: 4 sales, newest 2026-10-15 at $451
+- **BGS 9**: 2 sales, newest 2026-02-12 at $294
+- **BGS Black Label 10**: 2 sales, newest 2024-05-30 at $2,125
+- **CGC 5.5**: 1 sale, newest 2026-02-15 at $103
+- **CGC Pristine 10**: 3 sales, newest 2026-12-03 at $1,000
 
 ## 2015 Pokémon Bandit Ring Japanese 1st Edition Sceptile Ex #82
 `sceptile-ex-japanese-bandit-ring-1st-edition-82` · checked 2026-12-20 · https://alt.xyz/itm/527512f5-d1ac-454c-831e-25c966720bed/sold

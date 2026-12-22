@@ -12170,3 +12170,4 @@ m-glalie-ex-breakthrough-156 | ONEREAD-DONE | 2026-12-22 | replaced 21 sales (la
 m-sceptile-ex-japanese-bandit-ring-83 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 17 from Alt; pop 6 grades
 machamp-ex-ancient-origins-90 | ONEREAD-DONE | 2026-12-22 | replaced 39 sales (last 12 months + Alt's span per grade) with 96 from Alt; pop 30 grades
 darkrai-ex-japanese-rage-of-broken-heavens-85 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 8 from Alt; pop 4 grades
+primal-kyogre-ex-japanese-bandit-ring-1st-edition-93 | ONEREAD-DONE | 2026-12-22 | replaced 20 sales (last 12 months + Alt's span per grade) with 66 from Alt; pop 25 grades
