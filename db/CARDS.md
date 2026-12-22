@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 472134 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 472191 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -95564,10 +95564,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-12-07 at $70
 
 ## 2015 Pokémon Japanese XY Emerald Break Deoxys #29
-`deoxys-japanese-emerald-break-29` · checked 2026-12-20 · https://alt.xyz/itm/b6c44d7b-1e14-4231-bc1d-faa83540969c/sold
+`deoxys-japanese-emerald-break-29` · checked 2026-12-22 · https://alt.xyz/itm/b6c44d7b-1e14-4231-bc1d-faa83540969c/sold, https://alt.xyz/itm/240c2782-1071-4324-9da4-31d5d356ecac/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-01 at $492
-- **PSA 9**: 1 sale, newest 2026-10-11 at $124
+- **PSA 10**: 15 sales, newest 2026-10-01 at $492
+- **PSA 9**: 4 sales, newest 2026-12-20 at $21
+- **PSA 8**: 1 sale, newest 2026-07-25 at $19
+- **PSA 6**: 1 sale, newest 2026-08-22 at $11
+- **CGC 10**: 2 sales, newest 2026-03-26 at $20
+- **CGC Pristine 10**: 6 sales, newest 2026-11-02 at $335
 
 ## 2015 Pokémon Japanese XY Emerald Break Dragonite #42
 `dragonite-japanese-emerald-break-42` · checked 2026-12-20 · https://alt.xyz/itm/5707b93d-7478-4945-b1c3-2b0f5c38ff61/sold
@@ -95992,12 +95996,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-09-24 at $425
 
 ## 2015 Pokémon Rage of the Broken Heavens Japanese 1st Edition M Gyarados Ex #019
-`m-gyarados-ex-japanese-rage-of-broken-heavens-1st-edition-19` · checked 2026-12-20 · https://alt.xyz/itm/3b42bc39-3e1e-4d70-837d-ce63a77aaee8/sold
+`m-gyarados-ex-japanese-rage-of-broken-heavens-1st-edition-19` · checked 2026-12-22 · https://alt.xyz/itm/3b42bc39-3e1e-4d70-837d-ce63a77aaee8/sold, https://alt.xyz/itm/b6e6cbf6-94c9-4bc5-8f2c-d2c5badca896/sold
 
-- **PSA 10**: 15 sales, newest 2026-12-16 at $258
-- **PSA 9**: 3 sales, newest 2026-11-28 at $78
+- **PSA 10**: 14 sales, newest 2026-12-16 at $258
+- **PSA 9**: 14 sales, newest 2026-11-28 at $78
+- **PSA 8**: 7 sales, newest 2026-07-08 at $80
+- **PSA 7**: 1 sale, newest 2025-10-08 at $36
 - **PSA 4**: 1 sale, newest 2026-10-20 at $54
-- **CGC 8.5**: 2 sales, newest 2026-10-20 at $50
+- **CGC 10**: 4 sales, newest 2026-07-22 at $150
+- **CGC 9**: 3 sales, newest 2026-04-30 at $76
+- **CGC 8.5**: 3 sales, newest 2026-10-20 at $50
+- **CGC 6**: 1 sale, newest 2026-04-16 at $60
+- **CGC 6.5**: 1 sale, newest 2026-02-15 at $37
+- **CGC Pristine 10**: 1 sale, newest 2026-03-25 at $225
+- **SGC 10**: 1 sale, newest 2024-03-16 at $30
 
 ## 2015 Pokémon Rage of the Broken Heavens Japanese 1st Edition M Scizor Ex #58
 `m-scizor-ex-japanese-rage-of-broken-heavens-1st-edition-58` · checked 2026-12-20 · https://alt.xyz/itm/f2b53421-d91a-427d-a865-7318af0df786/sold
