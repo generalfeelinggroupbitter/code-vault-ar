@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 473961 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 474002 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -95335,10 +95335,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-11-06 at $62
 
 ## 2015 Pokémon Card Game XY Raichu Break Evolution Pack Raichu Break #003
-`raichu-break-card-game-evolution-pack-3` · checked 2026-12-20 · https://alt.xyz/itm/ebeb9360-3685-429b-83bd-91e8dade3eec/sold
+`raichu-break-card-game-evolution-pack-3` · checked 2026-12-22 · https://alt.xyz/itm/ebeb9360-3685-429b-83bd-91e8dade3eec/sold, https://alt.xyz/itm/831dc6e9-c1b5-4e30-914e-29d6fcb0faa1/sold
 
-- **PSA 10**: 10 sales, newest 2026-12-03 at $234
+- **PSA 10**: 15 sales, newest 2026-12-03 at $234
+- **PSA 9**: 5 sales, newest 2026-06-27 at $60
+- **PSA 8**: 1 sale, newest 2026-08-16 at $32
 - **CGC 10**: 1 sale, newest 2026-11-26 at $115
+- **CGC 6**: 1 sale, newest 2023-12-10 at $2
+- **CGC Pristine 10**: 8 sales, newest 2026-11-08 at $120
+- **PSA 8.5**: 1 sale, newest 2021-10-28 at $13
 
 ## 2015 Pokémon Emboar-Ex Vs Togekiss-Ex Deck Kit Japanese Arcanine #002
 `arcanine-japanese-emboar-ex-vs-togekiss-ex-deck-kit-2` · checked 2026-12-20 · https://alt.xyz/itm/48de3b6d-8ce3-4a97-bf14-147626be0c54/sold
@@ -96483,10 +96488,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2025-08-17 at $20
 
 ## 2015 Pokémon XY 8 Blue Shock First Edition Japanese Typhlosion #11
-`typhlosion-japanese-8-blue-shock-first-11` · checked 2026-12-20 · https://alt.xyz/itm/65b35154-cdd9-4132-96c7-b205b14a2f16/sold
+`typhlosion-japanese-8-blue-shock-first-11` · checked 2026-12-22 · https://alt.xyz/itm/65b35154-cdd9-4132-96c7-b205b14a2f16/sold, https://alt.xyz/itm/ef51ea25-128c-4893-ad00-74d1b79baa7b/sold
 
-- **PSA 10**: 9 sales, newest 2026-12-06 at $133
-- **PSA 9**: 1 sale, newest 2026-10-13 at $99
+- **PSA 10**: 16 sales, newest 2026-12-06 at $133
+- **PSA 9**: 6 sales, newest 2026-10-13 at $99
+- **PSA 8**: 2 sales, newest 2026-10-07 at $25
+- **CGC 10**: 2 sales, newest 2026-04-26 at $11
+- **CGC 9**: 2 sales, newest 2026-11-01 at $32
+- **CGC 7.5**: 2 sales, newest 2026-03-08 at $7
 
 ## 2015 Pokémon XY 8 Blue Shock First Edition Japanese Vivillon #8
 `vivillon-japanese-8-blue-shock-first-8` · checked 2026-12-20 · https://alt.xyz/itm/7bde1335-2ad1-4bd1-8a8b-b5048d297d79/sold
