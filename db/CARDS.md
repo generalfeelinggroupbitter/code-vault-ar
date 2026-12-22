@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 477388 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 477463 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -95714,10 +95714,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 2 sales, newest 2023-09-10 at $608
 
 ## 2015 Pokémon Emerald Break Japanese 1st Edition Absol #34
-`absol-japanese-emerald-break-1st-edition-34` · checked 2026-12-20 · https://alt.xyz/itm/26d06f9c-e19c-4bba-9173-60452175d506/sold
+`absol-japanese-emerald-break-1st-edition-34` · checked 2026-12-22 · https://alt.xyz/itm/26d06f9c-e19c-4bba-9173-60452175d506/sold, https://alt.xyz/itm/92aca6a9-a80f-407f-bc66-0101fb02e288/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-10 at $138
-- **CGC 9**: 1 sale, newest 2026-10-26 at $68
+- **PSA 10**: 16 sales, newest 2026-12-10 at $138
+- **PSA 9**: 2 sales, newest 2026-05-03 at $15
+- **CGC 10**: 6 sales, newest 2026-10-18 at $16
+- **CGC 9**: 6 sales, newest 2026-11-22 at $20
+- **CGC 7**: 1 sale, newest 2024-11-24 at $9
+- **CGC Pristine 10**: 1 sale, newest 2026-03-29 at $40
 
 ## 2015 Pokémon Emerald Break Japanese 1st Edition Gallade #80
 `gallade-japanese-emerald-break-1st-edition-80` · checked 2026-12-22 · https://alt.xyz/itm/77e0ef22-57ce-4bcf-abc1-4fc0f9c17769/sold, https://alt.xyz/itm/ecd8d21b-92e9-4529-8bb6-ec4f65aacd2d/sold
@@ -101778,9 +101782,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 2 sales, newest 2026-06-22 at $3,252
 
 ## 2015 Power Pokémon Card Game XY M Master Deck Style Build Box Japanese Charizard Ex #001
-`charizard-ex-japanese-power-1` · checked 2026-12-20 · https://alt.xyz/itm/6f5aeeba-f1b7-4d6d-8f2d-d8ce827ad5cc/sold
+`charizard-ex-japanese-power-1` · checked 2026-12-22 · https://alt.xyz/itm/6f5aeeba-f1b7-4d6d-8f2d-d8ce827ad5cc/sold, https://alt.xyz/itm/e8c0bfde-551b-48c2-a3f9-747789751c07/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-06 at $110
+- **PSA 10**: 16 sales, newest 2026-12-06 at $110
+- **PSA 9**: 14 sales, newest 2026-12-13 at $25
+- **PSA 8**: 3 sales, newest 2026-11-08 at $49
+- **PSA 7**: 1 sale, newest 2025-05-24 at $7
+- **CGC 10**: 4 sales, newest 2026-09-01 at $70
+- **CGC 9**: 2 sales, newest 2026-08-16 at $22
+- **BGS 10**: 1 sale, newest 2022-08-22 at $104
+- **BGS 9.5**: 1 sale, newest 2022-07-12 at $59
+- **CGC 7.5**: 1 sale, newest 2026-09-27 at $19
+- **CGC Authentic**: 2 sales, newest 2026-07-12 at $11
+- **CGC Pristine 10**: 5 sales, newest 2026-08-25 at $140
 
 ## 2015 Power Pokémon Card Game XY M Master Deck Style Build Box Japanese Gengar Ex #011
 `gengar-ex-japanese-power-11` · checked 2026-12-22 · https://alt.xyz/itm/8e8bcd3b-8aee-4985-b63e-2e399e22b2bb/sold, https://alt.xyz/itm/2284ebdb-ec43-4b79-b4e5-dadbb110d552/sold
