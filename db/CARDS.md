@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 477595 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 477657 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -94904,9 +94904,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-12-03 at $234
 
 ## 2015 Pokémon Bandit Ring 1st Edition Japanese Magikarp #19
-`magikarp-japanese-bandit-ring-1st-edition-19` · checked 2026-12-20 · https://alt.xyz/itm/2439e821-f0f9-4c8b-ba6c-425a51a5f078/sold
+`magikarp-japanese-bandit-ring-1st-edition-19` · checked 2026-12-22 · https://alt.xyz/itm/2439e821-f0f9-4c8b-ba6c-425a51a5f078/sold, https://alt.xyz/itm/c6568974-192c-48b7-894e-2d8d77b1d5be/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-09 at $113
+- **PSA 10**: 15 sales, newest 2026-11-09 at $113
+- **PSA 9**: 16 sales, newest 2026-12-08 at $28
+- **PSA 8**: 3 sales, newest 2026-10-16 at $23
+- **CGC 10**: 3 sales, newest 2026-04-12 at $17
+- **CGC 9.5**: 1 sale, newest 2025-10-29 at $13
+- **CGC 9**: 3 sales, newest 2026-07-26 at $13
+- **CGC Authentic**: 3 sales, newest 2026-02-20 at $8
+- **CGC Pristine 10**: 2 sales, newest 2026-04-19 at $79
 
 ## 2015 Pokémon Bandit Ring 1st Edition Japanese Metagross #50
 `metagross-japanese-bandit-ring-1st-edition-50` · checked 2026-12-22 · https://alt.xyz/itm/a0ff2c23-be00-45d5-acfc-226b1e65cda8/sold, https://alt.xyz/itm/a1f64797-040c-4d51-b5ab-aacfce6052ce/sold
@@ -99527,9 +99534,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2024-07-29 at $36
 
 ## 2015 Pokémon XY Concept Pack Magma Team Vs Aqua Team Double Crisis 1st Edition Japanese Team Aqua's Grimer #007
-`team-aquas-grimer-japanese-double-crisis-1st-edition-7` · checked 2026-12-20 · https://alt.xyz/itm/f611fa79-d8e5-4447-8267-6b8b22acb53f/sold
+`team-aquas-grimer-japanese-double-crisis-1st-edition-7` · checked 2026-12-22 · https://alt.xyz/itm/f611fa79-d8e5-4447-8267-6b8b22acb53f/sold, https://alt.xyz/itm/f840d9d1-81e1-429b-9cc2-201da23762e2/sold
 
-- **PSA 10**: 4 sales, newest 2026-10-15 at $128
+- **PSA 10**: 16 sales, newest 2026-10-15 at $128
+- **PSA 9**: 2 sales, newest 2026-06-25 at $16
+- **CGC 10**: 3 sales, newest 2026-11-01 at $26
+- **CGC Pristine 10**: 4 sales, newest 2026-10-20 at $49
 
 ## 2015 Pokémon XY Concept Pack Magma Team Vs Aqua Team Double Crisis 1st Edition Japanese Team Aqua's Mightyena #018
 `team-aquas-mightyena-japanese-double-crisis-1st-edition-18` · checked 2026-12-20 · https://alt.xyz/itm/159ea64e-0fbf-4737-b6ec-b2def7877013/sold
