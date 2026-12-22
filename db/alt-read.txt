@@ -12985,3 +12985,5 @@ scizor-ex-breakpoint-holo-76 | ONEREAD-DONE | 2026-12-23 | replaced 3 sales (las
 charizard-evolutions-reverse-holo-11 | ONEREAD-DONE | 2026-12-23 | replaced 85 sales (last 12 months + Alt's span per grade) with 459 from Alt; pop 51 grades
 rayquaza-japanese-promo-cracked-ice-232 | ONEREAD-DONE | 2026-12-23 | replaced 57 sales (last 12 months + Alt's span per grade) with 2 from Alt; pop 4 grades
 tyranitar-fates-collide-holo-56 | ONEREAD-DONE | 2026-12-23 | replaced 5 sales (last 12 months + Alt's span per grade) with 1 from Alt
+gyarados-ex-breakpoint-holo-26 | ONEREAD-DONE | 2026-12-23 | replaced 11 sales (last 12 months + Alt's span per grade) with 109 from Alt; pop 32 grades
+volcarona-reverse-foil-steam-siege-reverse-holo-15 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 25 from Alt; pop 4 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 506562 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 506683 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -106001,11 +106001,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2024-03-03 at $30
 
 ## 2016 Pokémon XY Breakpoint Holo Gyarados Ex #26
-`gyarados-ex-breakpoint-holo-26` · checked 2026-12-22 · https://alt.xyz/itm/43484706-6605-4e35-b6e3-75be4cfd41a3/sold
+`gyarados-ex-breakpoint-holo-26` · checked 2026-12-23 · https://alt.xyz/itm/43484706-6605-4e35-b6e3-75be4cfd41a3/sold, https://alt.xyz/itm/9a266d83-5a82-4aa1-a553-e6decf2e4150/sold
 
-- **PSA 10**: 9 sales, newest 2026-12-13 at $1,440
-- **PSA 9**: 1 sale, newest 2026-10-27 at $130
+- **PSA 10**: 15 sales, newest 2026-12-13 at $1,440
+- **PSA 9**: 16 sales, newest 2026-12-20 at $86
+- **PSA 8**: 15 sales, newest 2026-12-16 at $54
+- **PSA 7**: 15 sales, newest 2026-11-25 at $24
+- **PSA 6**: 5 sales, newest 2026-10-12 at $22
+- **PSA 5**: 5 sales, newest 2026-11-24 at $26
+- **PSA 4**: 1 sale, newest 2026-12-13 at $16
+- **PSA 3**: 3 sales, newest 2026-07-12 at $18
+- **PSA 1**: 3 sales, newest 2026-12-21 at $60
 - **CGC 10**: 1 sale, newest 2026-10-22 at $150
+- **CGC 9**: 10 sales, newest 2026-10-29 at $50
+- **CGC 8.5**: 7 sales, newest 2026-12-16 at $32
+- **CGC 8**: 6 sales, newest 2026-11-25 at $19
+- **BGS 9**: 1 sale, newest 2023-04-20 at $28
+- **BGS 8.5**: 1 sale, newest 2025-11-05 at $30
+- **BGS 8**: 1 sale, newest 2026-11-29 at $31
+- **BGS 7.5**: 1 sale, newest 2022-09-11 at $14
+- **CGC 6**: 1 sale, newest 2026-07-12 at $19
+- **CGC 6.5**: 1 sale, newest 2026-01-21 at $10
+- **CGC 7.5**: 1 sale, newest 2026-09-10 at $10
 
 ## 2016 Pokémon XY Breakpoint Holo Manaphy Ex #32
 `manaphy-ex-breakpoint-holo-32` · checked 2026-12-22 · https://alt.xyz/itm/f2291e72-4cef-4acb-b227-16bb59d2bc15/sold
@@ -108891,9 +108908,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 16 sales, newest 2026-12-21 at $125
 
 ## 2016 Pokémon XY Steam Siege 3rd Place Pokémon League Volcarona-Reverse Foil #15
-`volcarona-reverse-foil-steam-siege-reverse-holo-15` · checked 2026-12-22 · https://alt.xyz/itm/c7f049e2-7934-4b92-a76a-7b6332472cf3/sold
+`volcarona-reverse-foil-steam-siege-reverse-holo-15` · checked 2026-12-23 · https://alt.xyz/itm/c7f049e2-7934-4b92-a76a-7b6332472cf3/sold, https://alt.xyz/itm/706320c0-8c09-4a8a-8016-c3366646fcf0/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-06 at $2,640
+- **PSA 10**: 9 sales, newest 2026-12-06 at $2,640
+- **PSA 9**: 10 sales, newest 2026-10-12 at $96
+- **PSA 8**: 5 sales, newest 2026-04-19 at $49
+- **PSA 7**: 1 sale, newest 2022-11-15 at $6
 
 ## 2016 Pokémon XY Steam Siege Cosmos- 2017 Knock Out Collection Bisharp #64
 `bisharp-steam-siege-cosmos-64` · checked 2026-12-23 · https://alt.xyz/itm/f4507a3d-81fa-40a5-aefe-70d3a25bc9be/sold, https://alt.xyz/itm/ddf21b17-4f72-47f1-aac8-ea7714c71137/sold
