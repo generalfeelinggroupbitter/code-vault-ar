@@ -12351,3 +12351,5 @@ aerodactyl-spirit-link-double-mega-break-set-187 | ONEREAD-DONE | 2026-12-22 | r
 rayquaza-ex-japanese-m-mega-battle-deck-5 | ONEREAD-DONE | 2026-12-22 | replaced 23 sales (last 12 months + Alt's span per grade) with 76 from Alt; pop 28 grades
 flygon-ex-japanese-break-promo-114 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 23 from Alt; pop 8 grades
 mewtwo-ex-japanese-red-flash-1st-edition-27 | ONEREAD-DONE | 2026-12-22 | replaced 15 sales (last 12 months + Alt's span per grade) with 72 from Alt; pop 21 grades
+tyranitar-ex-japanese-bandit-ring-42 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 15 from Alt; pop 8 grades
+team-magmas-claydol-japanese-double-crisis-1st-edition-11 | ONEREAD-DONE | 2026-12-22 | replaced 4 sales (last 12 months + Alt's span per grade) with 37 from Alt; pop 10 grades
