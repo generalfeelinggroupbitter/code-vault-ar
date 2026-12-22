@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 497955 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 498102 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -106044,15 +106044,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-11-22 at $300
 
 ## 2016 Pokémon XY Evolutions Holo Prerelease Gyarados #34
-`gyarados-evolutions-prerelease-holo-34` · checked 2026-12-22 · https://alt.xyz/itm/e08e51b7-59a9-4a2a-9ac0-36ec28cd1c64/sold
+`gyarados-evolutions-prerelease-holo-34` · checked 2026-12-23 · https://alt.xyz/itm/e08e51b7-59a9-4a2a-9ac0-36ec28cd1c64/sold, https://alt.xyz/itm/9dae9720-da02-4cf6-b5db-a605b9cd72f6/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-10 at $9,605
-- **PSA 9**: 5 sales, newest 2026-11-16 at $578
-- **PSA 8**: 6 sales, newest 2026-11-23 at $290
-- **PSA 7**: 3 sales, newest 2026-11-12 at $160
-- **CGC 9**: 1 sale, newest 2026-11-16 at $270
-- **CGC 8.5**: 3 sales, newest 2026-12-09 at $133
-- **BGS 9**: 1 sale, newest 2026-12-12 at $350
+- **PSA 10**: 16 sales, newest 2026-12-10 at $9,605
+- **PSA 9**: 15 sales, newest 2026-11-16 at $578
+- **PSA 8**: 16 sales, newest 2026-11-23 at $290
+- **PSA 7**: 15 sales, newest 2026-11-12 at $160
+- **PSA 6**: 10 sales, newest 2026-08-31 at $33
+- **CGC 9**: 3 sales, newest 2026-11-16 at $270
+- **CGC 8.5**: 9 sales, newest 2026-12-09 at $133
+- **CGC 8**: 2 sales, newest 2025-12-11 at $45
+- **CGC 7**: 2 sales, newest 2025-11-10 at $76
+- **BGS 9**: 4 sales, newest 2026-12-12 at $350
+- **CGC 7.5**: 1 sale, newest 2024-07-28 at $37
+- **PSA 8.5**: 4 sales, newest 2023-04-07 at $38
+- **SGC 9**: 1 sale, newest 2025-02-05 at $100
 
 ## 2016 Pokémon XY Evolutions Holo Raichu #36
 `raichu-evolutions-holo-36` · checked 2026-12-23 · https://alt.xyz/itm/92d01918-79cb-4975-b1f9-a8a9423997d7/sold, https://alt.xyz/itm/1dc5d942-a936-4a54-ac63-bb64247b4870/sold
@@ -107197,10 +107203,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2025-09-27 at $70
 
 ## 2016 Pokémon XY Generations Reverse Holo Pikachu #26
-`pikachu-generations-reverse-holo-26` · checked 2026-12-22 · https://alt.xyz/itm/9f9126fd-9ac3-40a3-b31c-d19552ef9d0b/sold
+`pikachu-generations-reverse-holo-26` · checked 2026-12-23 · https://alt.xyz/itm/9f9126fd-9ac3-40a3-b31c-d19552ef9d0b/sold, https://alt.xyz/itm/c26f8855-54bb-4f61-aec9-2dedda4c25c2/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-08 at $3,120
-- **CGC 10**: 1 sale, newest 2026-11-25 at $153
+- **PSA 10**: 11 sales, newest 2026-11-08 at $3,120
+- **PSA 9**: 16 sales, newest 2026-10-13 at $50
+- **PSA 8**: 12 sales, newest 2026-12-15 at $60
+- **PSA 7**: 9 sales, newest 2026-10-23 at $50
+- **PSA 6**: 4 sales, newest 2026-07-21 at $26
+- **PSA 5**: 1 sale, newest 2023-11-19 at $10
+- **CGC 10**: 3 sales, newest 2026-11-25 at $153
+- **CGC 9**: 6 sales, newest 2026-10-25 at $42
+- **CGC 8.5**: 5 sales, newest 2026-10-25 at $38
+- **CGC 8**: 1 sale, newest 2026-09-13 at $13
+- **CGC 5**: 1 sale, newest 2026-04-14 at $16
+- **CGC 6.5**: 1 sale, newest 2025-07-20 at $14
+- **CGC 7.5**: 1 sale, newest 2026-12-19 at $12
+- **CGC Authentic**: 1 sale, newest 2026-10-06 at $12
 
 ## 2016 Pokémon XY Generations Toys R US Promo Meowth #53
 `meowth-generations-promo-53` · checked 2026-12-22 · https://alt.xyz/itm/b7d8a5f2-0d1b-4970-a4b4-0140cc8b95d5/sold
