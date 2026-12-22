@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 477308 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 477388 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -99334,10 +99334,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 5 sales, newest 2026-12-03 at $89
 
 ## 2015 Pokémon XY Concept Pack Legendary Shine Collection 1st Edition Japanese Dedenne #010
-`dedenne-japanese-concept-pack-legendary-shine-collection-1st-edition-10` · checked 2026-12-20 · https://alt.xyz/itm/416282d2-2f0f-490b-97ae-eb6980790efb/sold
+`dedenne-japanese-concept-pack-legendary-shine-collection-1st-edition-10` · checked 2026-12-22 · https://alt.xyz/itm/416282d2-2f0f-490b-97ae-eb6980790efb/sold, https://alt.xyz/itm/b424e6c4-510f-404c-914c-12a10a9cc036/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-16 at $137
-- **CGC 10**: 1 sale, newest 2026-10-19 at $55
+- **PSA 10**: 16 sales, newest 2026-12-16 at $137
+- **PSA 9**: 11 sales, newest 2026-04-19 at $25
+- **PSA 8**: 1 sale, newest 2023-06-24 at $11
+- **PSA 7**: 1 sale, newest 2026-09-20 at $14
+- **PSA 6**: 1 sale, newest 2026-01-13 at $14
+- **CGC 10**: 4 sales, newest 2026-10-19 at $55
+- **CGC 9**: 2 sales, newest 2026-08-23 at $17
+- **CGC 8.5**: 1 sale, newest 2024-07-01 at $7
+- **CGC 8**: 2 sales, newest 2026-07-05 at $8
+- **BGS 9.5**: 1 sale, newest 2026-09-03 at $21
+- **CGC Authentic**: 1 sale, newest 2026-11-04 at $4
+- **CGC Pristine 10**: 10 sales, newest 2026-11-22 at $43
 
 ## 2015 Pokémon XY Concept Pack Legendary Shine Collection 1st Edition Japanese Fennekin #003
 `fennekin-japanese-concept-pack-legendary-shine-collection-1st-edition-3` · checked 2026-12-20 · https://alt.xyz/itm/af31a241-b78b-4795-a431-da1e347258a1/sold
@@ -99355,10 +99365,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-19 at $77
 
 ## 2015 Pokémon XY Concept Pack Legendary Shine Collection 1st Edition Japanese Pancham #014
-`pancham-japanese-concept-pack-legendary-shine-collection-1st-edition-14` · checked 2026-12-20 · https://alt.xyz/itm/3cb95e0f-0cf6-46cf-bd4d-d5c9bd9cda07/sold
+`pancham-japanese-concept-pack-legendary-shine-collection-1st-edition-14` · checked 2026-12-22 · https://alt.xyz/itm/3cb95e0f-0cf6-46cf-bd4d-d5c9bd9cda07/sold, https://alt.xyz/itm/4123a1ad-86f8-4b70-862c-783a8087867b/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-19 at $140
-- **CGC 10**: 1 sale, newest 2026-12-15 at $64
+- **PSA 10**: 14 sales, newest 2026-10-19 at $140
+- **PSA 9**: 2 sales, newest 2026-02-13 at $10
+- **PSA 8**: 2 sales, newest 2025-10-16 at $6
+- **CGC 10**: 5 sales, newest 2026-12-15 at $64
+- **CGC 9**: 1 sale, newest 2025-06-02 at $2
+- **CGC 8.5**: 1 sale, newest 2026-08-02 at $13
+- **CGC 8**: 1 sale, newest 2026-07-19 at $11
+- **CGC 7**: 2 sales, newest 2026-07-28 at $7
+- **CGC Pristine 10**: 8 sales, newest 2026-11-17 at $64
 
 ## 2015 Pokémon XY Concept Pack Legendary Shine Collection 1st Edition Japanese Wobbuffet #011
 `wobbuffet-japanese-concept-pack-legendary-shine-collection-1st-edition-11` · checked 2026-12-20 · https://alt.xyz/itm/955c0b60-2f80-4d34-a4b2-f18e19d5bbec/sold

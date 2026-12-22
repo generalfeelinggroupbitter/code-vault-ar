@@ -12456,3 +12456,5 @@ mudkip-primal-clash-reverse-holo-33 | ONEREAD-DONE | 2026-12-22 | replaced 2 sal
 gastly-japanese-blue-shock-1st-edition-22 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 24 from Alt; pop 8 grades
 luxray-break-double-mega-set-181 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 26 from Alt; pop 9 grades
 reshiram-japanese-6-emerald-break-51 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 29 from Alt; pop 9 grades
+dedenne-japanese-concept-pack-legendary-shine-collection-1st-edition-10 | ONEREAD-DONE | 2026-12-22 | replaced 5 sales (last 12 months + Alt's span per grade) with 51 from Alt; pop 15 grades
+pancham-japanese-concept-pack-legendary-shine-collection-1st-edition-14 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 36 from Alt; pop 13 grades
