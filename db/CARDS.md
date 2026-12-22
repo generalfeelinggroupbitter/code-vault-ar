@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 476458 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 476514 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -95424,9 +95424,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 5 sales, newest 2026-10-17 at $99
 
 ## 2015 Pokémon Card Game XY Mega Battle Deck 60: M Rayquaza Ex Japanese Rayquaza Spirit Link #012
-`rayquaza-spirit-link-japanese-card-game-mega-battle-deck-60-m-ex-12` · checked 2026-12-20 · https://alt.xyz/itm/2ca3805e-1808-4da3-be09-5ff604fe92eb/sold
+`rayquaza-spirit-link-japanese-card-game-mega-battle-deck-60-m-ex-12` · checked 2026-12-22 · https://alt.xyz/itm/2ca3805e-1808-4da3-be09-5ff604fe92eb/sold, https://alt.xyz/itm/95879ac2-8e5e-46fd-b4b4-a3ec48066424/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-02 at $173
+- **PSA 10**: 14 sales, newest 2026-11-02 at $173
+- **PSA 9**: 7 sales, newest 2026-07-19 at $27
+- **PSA 8**: 2 sales, newest 2026-05-31 at $120
+- **PSA 7**: 1 sale, newest 2026-08-04 at $100
+- **PSA 6**: 1 sale, newest 2023-09-12 at $7
+- **PSA 4**: 1 sale, newest 2023-11-21 at $2
+- **CGC 10**: 1 sale, newest 2026-04-13 at $79
+- **CGC 9**: 1 sale, newest 2026-03-10 at $16
+- **CGC 8.5**: 1 sale, newest 2025-06-26 at $11
+- **CGC 8**: 1 sale, newest 2026-12-06 at $7
+- **CGC 7.5**: 1 sale, newest 2026-03-30 at $12
+- **CGC Pristine 10**: 3 sales, newest 2026-04-15 at $200
 
 ## 2015 Pokémon Card Game XY Mega Battle Deck 60: M Rayquaza Ex Japanese Zekrom #007
 `zekrom-japanese-card-game-mega-battle-deck-60-m-rayquaza-ex-7` · checked 2026-12-20 · https://alt.xyz/itm/271ff854-6231-4ab1-b2b9-d8e898194da6/sold
@@ -98283,8 +98294,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-11-10 at $7
 
 ## 2015 Pokémon XY Black Star Promos Spanish '15 Worlds Champions Festival #XY91
-`champions-festival-star-spanish-promo-xy91` · checked 2026-12-20 · https://alt.xyz/itm/adc330cb-551d-4907-b7d1-fe9ca51d85b1/sold
+`champions-festival-star-spanish-promo-xy91` · checked 2026-12-22 · https://alt.xyz/itm/adc330cb-551d-4907-b7d1-fe9ca51d85b1/sold, https://alt.xyz/itm/44fee505-6cf1-4fb1-9190-5a5fbb681b66/sold
 
+- **PSA 10**: 1 sale, newest 2023-10-02 at $138
+- **PSA 9**: 6 sales, newest 2024-07-27 at $70
+- **PSA 8**: 10 sales, newest 2026-05-20 at $74
+- **PSA 7**: 4 sales, newest 2026-09-19 at $37
+- **PSA 6**: 2 sales, newest 2023-10-16 at $19
+- **CGC 8.5**: 1 sale, newest 2025-01-12 at $36
 - **CGC 8**: 2 sales, newest 2026-12-16 at $173
 
 ## 2015 Pokémon XY Black Star Promos Worlds 15 Top Thirty Two Champions Festival #XY91
