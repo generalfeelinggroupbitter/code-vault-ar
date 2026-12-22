@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 471990 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 472021 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -94433,10 +94433,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-11-24 at $160
 
 ## 2015 Black Star Promos - XY English Breakthrough Collector Chest Chespin #XY88
-`chespin-star-promo-xy88` · checked 2026-12-20 · https://alt.xyz/itm/32c4e92c-5c06-4d45-b02b-aaf7fac4ab6b/sold
+`chespin-star-promo-xy88` · checked 2026-12-22 · https://alt.xyz/itm/32c4e92c-5c06-4d45-b02b-aaf7fac4ab6b/sold, https://alt.xyz/itm/271d399e-a792-45ba-911d-c0f24639b8ed/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-24 at $410
-- **PSA 8**: 2 sales, newest 2026-10-28 at $500
+- **PSA 9**: 2 sales, newest 2026-10-24 at $410
+- **PSA 8**: 3 sales, newest 2026-10-28 at $500
+- **PSA 7**: 1 sale, newest 2026-09-10 at $16
+- **PSA 6**: 1 sale, newest 2025-04-08 at $26
+- **PSA 5**: 2 sales, newest 2026-06-27 at $26
+- **CGC 9**: 1 sale, newest 2026-04-01 at $85
+- **CGC 7**: 1 sale, newest 2025-12-05 at $15
+- **CGC 7.5**: 1 sale, newest 2025-12-13 at $20
 
 ## 2015 Black Star Promos - XY English Powers Beyond Tins Latios Ex #XY72
 `latios-ex-star-promo-xy72` · checked 2026-12-22 · https://alt.xyz/itm/80020257-f2ca-46de-90be-be55398ff8f9/sold, https://alt.xyz/itm/afd2482e-6b8b-4064-8ce7-8c06b7396e01/sold
@@ -99725,10 +99731,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 2 sales, newest 2026-12-13 at $141
 
 ## 2015 Pokémon XY Primal Clash Reverse Holo Swampert #36
-`swampert-primal-clash-reverse-holo-36` · checked 2026-12-20 · https://alt.xyz/itm/5b64d741-d266-4bea-859a-ec080bdaa0c4/sold
+`swampert-primal-clash-reverse-holo-36` · checked 2026-12-22 · https://alt.xyz/itm/5b64d741-d266-4bea-859a-ec080bdaa0c4/sold, https://alt.xyz/itm/cf00193a-94a5-4f87-9638-f267b6060de9/sold
 
-- **PSA 9**: 1 sale, newest 2026-11-12 at $500
-- **PSA 8**: 1 sale, newest 2026-10-06 at $108
+- **PSA 10**: 2 sales, newest 2022-06-14 at $133
+- **PSA 9**: 6 sales, newest 2026-11-12 at $500
+- **PSA 8**: 6 sales, newest 2026-10-06 at $108
+- **PSA 7**: 2 sales, newest 2025-12-12 at $27
+- **PSA 6**: 3 sales, newest 2026-09-02 at $45
+- **CGC 9**: 1 sale, newest 2025-02-09 at $50
+- **CGC 8.5**: 1 sale, newest 2025-05-11 at $20
+- **CGC 7**: 1 sale, newest 2026-12-06 at $30
+- **CGC 5**: 1 sale, newest 2026-03-05 at $24
+- **CGC 6.5**: 1 sale, newest 2026-12-13 at $13
 
 ## 2015 Pokémon XY Primal Clash Reverse Holo Torchic #25
 `torchic-primal-clash-reverse-holo-25` · checked 2026-12-20 · https://alt.xyz/itm/86cc6956-f5e2-460b-b57a-cf79b500ef96/sold
