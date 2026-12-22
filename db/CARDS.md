@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 469953 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 470048 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -96935,11 +96935,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 6**: 1 sale, newest 2025-11-13 at $10
 
 ## 2015 Pokémon XY Ancient Origins Sceptile Ex #7
-`sceptile-ex-ancient-origins-7` · checked 2026-12-20 · https://alt.xyz/itm/8617b392-2df4-4899-a9f9-c0e0b70f1ddc/sold
+`sceptile-ex-ancient-origins-7` · checked 2026-12-22 · https://alt.xyz/itm/8617b392-2df4-4899-a9f9-c0e0b70f1ddc/sold, https://alt.xyz/itm/47f14d7d-f3fa-41a2-a0f0-1f7f01f71d69/sold
 
-- **PSA 10**: 6 sales, newest 2026-11-06 at $800
-- **PSA 9**: 2 sales, newest 2026-12-01 at $140
-- **PSA 8**: 1 sale, newest 2026-11-04 at $60
+- **PSA 10**: 14 sales, newest 2026-11-06 at $800
+- **PSA 9**: 14 sales, newest 2026-12-01 at $140
+- **PSA 8**: 9 sales, newest 2026-11-04 at $60
+- **PSA 7**: 2 sales, newest 2026-01-31 at $6
+- **PSA 6**: 1 sale, newest 2026-11-26 at $30
+- **PSA 5**: 1 sale, newest 2024-11-25 at $1
+- **PSA 4**: 1 sale, newest 2025-09-30 at $20
+- **CGC 10**: 1 sale, newest 2026-08-05 at $55
+- **CGC 9.5**: 1 sale, newest 2026-04-01 at $45
+- **CGC 9**: 4 sales, newest 2026-09-24 at $13
+- **CGC 8.5**: 4 sales, newest 2026-11-01 at $15
+- **CGC 8**: 2 sales, newest 2026-09-13 at $8
+- **BGS 8**: 1 sale, newest 2023-11-28 at $14
+- **CGC 7.5**: 2 sales, newest 2026-10-06 at $18
+- **CGC Authentic**: 1 sale, newest 2026-04-26 at $6
+- **CGC Pristine 10**: 3 sales, newest 2026-12-08 at $280
 
 ## 2015 Pokémon XY Ancient Origins Sceptile Ex #84
 `sceptile-ex-ancient-origins-84` · checked 2026-12-22 · https://alt.xyz/itm/fa6e55a2-0e84-4900-9914-6550c41335ce/sold, https://alt.xyz/itm/e0c67df6-105e-4115-ab61-e412ff8d55c8/sold
@@ -97212,11 +97225,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2025-08-31 at $38
 
 ## 2015 Pokémon XY Black Star Promo Holo Groudon #XY52
-`groudon-star-promo-holo-xy52` · checked 2026-12-20 · https://alt.xyz/itm/331472cb-b253-42c1-8e74-0727e69bf02c/sold
+`groudon-star-promo-holo-xy52` · checked 2026-12-22 · https://alt.xyz/itm/331472cb-b253-42c1-8e74-0727e69bf02c/sold, https://alt.xyz/itm/ead3cc02-1579-409b-a1ad-77f6f1e7d308/sold
 
-- **PSA 8**: 1 sale, newest 2026-10-08 at $800
-- **PSA 7**: 1 sale, newest 2026-11-18 at $317
+- **PSA 10**: 6 sales, newest 2026-09-20 at $156,000
+- **PSA 9**: 13 sales, newest 2026-09-10 at $550
+- **PSA 8**: 11 sales, newest 2026-10-08 at $800
+- **PSA 7**: 6 sales, newest 2026-11-18 at $317
+- **PSA 6**: 1 sale, newest 2026-05-08 at $19
+- **PSA 5**: 1 sale, newest 2026-03-28 at $11
+- **PSA 4**: 1 sale, newest 2026-03-19 at $23
 - **PSA 1**: 1 sale, newest 2026-09-29 at $208
+- **CGC 9**: 1 sale, newest 2025-04-14 at $27
+- **CGC 8**: 2 sales, newest 2026-09-20 at $36
+- **CGC 4**: 1 sale, newest 2025-01-26 at $10
+- **CGC Authentic**: 2 sales, newest 2026-09-07 at $18
 
 ## 2015 Pokémon XY Black Star Promo Holo Mewtwo #XY100
 `mewtwo-star-promo-holo-xy100` · checked 2026-12-22 · https://alt.xyz/itm/194ac544-c980-47ad-890e-33174c2d4645/sold, https://alt.xyz/itm/a6d6d370-a978-4b2b-b7e1-fc48e1c2abf9/sold
