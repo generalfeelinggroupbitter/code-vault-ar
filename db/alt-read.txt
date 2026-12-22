@@ -13129,3 +13129,5 @@ haunter-evolutions-reverse-holo-48 | ONEREAD-DONE | 2026-12-23 | replaced 2 sale
 glaceon-ex-japanese-awakening-psychic-king-1st-edition-79 | ONEREAD-DONE | 2026-12-23 | replaced 9 sales (last 12 months + Alt's span per grade) with 34 from Alt; pop 14 grades
 koffing-evolutions-reverse-holo-50 | ONEREAD-DONE | 2026-12-23 | replaced 3 sales (last 12 months + Alt's span per grade) with 92 from Alt; pop 23 grades
 champions-festival-promo-xy176 | ONEREAD-DONE | 2026-12-23 | replaced 4 sales (last 12 months + Alt's span per grade) with 10 from Alt; pop 4 grades
+pikachu-japanese-promo-8 | ONEREAD-DONE | 2026-12-23 | replaced 3 sales (last 12 months + Alt's span per grade) with 24 from Alt; pop 13 grades
+charizard-pokken-tournament-promo | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 5 from Alt; pop 2 grades

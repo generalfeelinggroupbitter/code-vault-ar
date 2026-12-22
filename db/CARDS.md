@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 516955 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 516979 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -104276,9 +104276,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2024-05-04 at $46
 
 ## 2016 Pokémon Promo Pokken Tournament Pokken Tnmt-Bana Passport Charizard
-`charizard-pokken-tournament-promo` · checked 2026-12-22 · https://alt.xyz/itm/e05b9621-d3c4-457b-b079-dd2bc2750516/sold
+`charizard-pokken-tournament-promo` · checked 2026-12-23 · https://alt.xyz/itm/e05b9621-d3c4-457b-b079-dd2bc2750516/sold, https://alt.xyz/itm/9dc3857c-e638-4fdf-85e6-92fddc4e1eb0/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-14 at $850
+- **PSA 10**: 5 sales, newest 2026-12-14 at $850
 
 ## 2016 Pokémon Promo Pokken Tournament Pokken Tnmt-Bana Passport Darkrai
 `darkrai-pokken-tournament-promo` · checked 2026-12-22 · https://alt.xyz/itm/5e98c041-18a8-4bc5-9a34-afabe1f34111/sold
@@ -110853,9 +110853,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-12-20 at $120
 
 ## 2016 Sun & Moon Promos Japanese Toys "R" US Sm Gx Starter Pikachu #8
-`pikachu-japanese-promo-8` · checked 2026-12-22 · https://alt.xyz/itm/c0fd35e6-487a-4abf-b85e-9ffb03f43a09/sold
+`pikachu-japanese-promo-8` · checked 2026-12-23 · https://alt.xyz/itm/c0fd35e6-487a-4abf-b85e-9ffb03f43a09/sold, https://alt.xyz/itm/92e70576-3793-4b72-9571-1bdd8e6e6a41/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-13 at $890
+- **PSA 10**: 14 sales, newest 2026-12-13 at $890
+- **PSA 9**: 5 sales, newest 2026-09-02 at $228
+- **PSA 8**: 3 sales, newest 2026-02-03 at $57
+- **CGC 8.5**: 2 sales, newest 2026-04-05 at $32
 
 ## 2016 World Championship Decks English Black Dragon Shuntu Sadahiro Darkrai Ex
 `darkrai-ex-world-championship-decks` · checked 2026-12-23 · https://alt.xyz/itm/0956cd0f-efed-49e3-b017-e0ee27454a4f/sold, https://alt.xyz/itm/bfb44f7e-a7ec-4d17-8acc-1c2ca42abe3d/sold
