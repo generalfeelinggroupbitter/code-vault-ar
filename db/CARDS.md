@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 466659 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 466782 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -94863,10 +94863,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 8 sales, newest 2026-11-05 at $966
 
 ## 2015 Pokémon Bandit Ring Unlimited Japanese Giratina Ex #91
-`giratina-ex-japanese-bandit-ring-91` · checked 2026-12-20 · https://alt.xyz/itm/c3b55d30-9787-45b7-9faa-9dc2782c497e/sold
+`giratina-ex-japanese-bandit-ring-91` · checked 2026-12-22 · https://alt.xyz/itm/c3b55d30-9787-45b7-9faa-9dc2782c497e/sold, https://alt.xyz/itm/1656088f-e06b-4e91-b951-696bd0f58604/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-16 at $1,500
-- **PSA 9**: 1 sale, newest 2026-10-18 at $500
+- **PSA 10**: 16 sales, newest 2026-12-16 at $1,500
+- **PSA 9**: 6 sales, newest 2026-10-18 at $500
+- **BGS 10**: 1 sale, newest 2024-08-22 at $531
 
 ## 2015 Pokémon Bandit Ring Unlimited Japanese Tyranitar Ex #42
 `tyranitar-ex-japanese-bandit-ring-42` · checked 2026-12-20 · https://alt.xyz/itm/e69e1d9e-439f-4f8e-87fb-6cd7181cea39/sold
@@ -97541,18 +97542,33 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-12-02 at $500
 
 ## 2015 Pokémon XY Breakthrough M Houndoom Ex #154
-`m-houndoom-ex-breakthrough-154` · checked 2026-12-20 · https://alt.xyz/itm/44c8ecc2-eac3-4cdc-a1b7-8f17d2ed8444/sold
+`m-houndoom-ex-breakthrough-154` · checked 2026-12-22 · https://alt.xyz/itm/44c8ecc2-eac3-4cdc-a1b7-8f17d2ed8444/sold, https://alt.xyz/itm/a3d66840-8713-41b3-b4b6-96e6511c6d1a/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-17 at $989
-- **PSA 9**: 16 sales, newest 2026-12-19 at $198
+- **PSA 10**: 16 sales, newest 2026-12-17 at $1,025
+- **PSA 9**: 14 sales, newest 2026-12-19 at $198
 - **PSA 8**: 15 sales, newest 2026-12-13 at $58
-- **PSA 7**: 5 sales, newest 2026-12-12 at $50
-- **PSA 5**: 2 sales, newest 2026-10-31 at $54
-- **PSA 1**: 2 sales, newest 2026-11-18 at $100
-- **CGC 10**: 1 sale, newest 2026-10-23 at $525
-- **CGC 9**: 1 sale, newest 2026-11-01 at $74
-- **BGS 8.5**: 2 sales, newest 2026-11-09 at $66
-- **BGS 8**: 1 sale, newest 2026-10-19 at $75
+- **PSA 7**: 15 sales, newest 2026-12-12 at $50
+- **PSA 6**: 16 sales, newest 2026-12-05 at $37
+- **PSA 5**: 7 sales, newest 2026-10-31 at $54
+- **PSA 4**: 3 sales, newest 2026-11-09 at $31
+- **PSA 1**: 12 sales, newest 2026-11-18 at $100
+- **CGC 10**: 11 sales, newest 2026-10-23 at $525
+- **CGC 9.5**: 1 sale, newest 2024-07-08 at $55
+- **CGC 9**: 13 sales, newest 2026-11-01 at $74
+- **CGC 8.5**: 11 sales, newest 2026-06-21 at $53
+- **CGC 8**: 7 sales, newest 2026-03-01 at $64
+- **CGC 7**: 1 sale, newest 2026-11-01 at $25
+- **BGS 9**: 1 sale, newest 2025-12-26 at $113
+- **BGS 8.5**: 5 sales, newest 2026-11-09 at $66
+- **BGS 8**: 5 sales, newest 2026-11-09 at $49
+- **BGS 6.5**: 1 sale, newest 2026-08-17 at $30
+- **CGC 5.5**: 3 sales, newest 2025-09-21 at $36
+- **CGC 6**: 1 sale, newest 2025-05-27 at $49
+- **CGC 6.5**: 1 sale, newest 2026-04-12 at $42
+- **CGC 7.5**: 4 sales, newest 2026-12-06 at $36
+- **CGC Authentic**: 3 sales, newest 2026-10-11 at $42
+- **PSA 8.5**: 1 sale, newest 2026-02-25 at $95
+- **SGC 6**: 1 sale, newest 2024-10-15 at $10
 
 ## 2015 Pokémon XY Breakthrough M Houndoom Ex #22
 `m-houndoom-ex-breakthrough-22` · checked 2026-12-20 · https://alt.xyz/itm/fc5dccca-0cce-4c5d-8a5a-cce32955f087/sold
