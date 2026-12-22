@@ -12893,3 +12893,5 @@ gyarados-evolutions-prerelease-holo-34 | ONEREAD-DONE | 2026-12-23 | replaced 20
 pikachu-generations-reverse-holo-26 | ONEREAD-DONE | 2026-12-23 | replaced 3 sales (last 12 months + Alt's span per grade) with 72 from Alt; pop 22 grades
 pikachu-generations-radiant-collection-rc29 | ONEREAD-DONE | 2026-12-23 | replaced 109 sales (last 12 months + Alt's span per grade) with 286 from Alt; pop 47 grades
 alakazam-ex-fates-collide-125 | ONEREAD-DONE | 2026-12-23 | replaced 112 sales (last 12 months + Alt's span per grade) with 320 from Alt; pop 47 grades
+pikachu-ex-japanese-expansion-20th-anniversary-1st-edition-94 | ONEREAD-DONE | 2026-12-23 | replaced 30 sales (last 12 months + Alt's span per grade) with 119 from Alt; pop 32 grades
+luigi-pikachu-japanese-break-special-box-promo-holo-295 | ONEREAD-DONE | 2026-12-23 | replaced 36 sales (last 12 months + Alt's span per grade) with 126 from Alt; pop 32 grades

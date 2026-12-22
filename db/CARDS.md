@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 498487 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 498666 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -103406,15 +103406,31 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-10-30 at $500
 
 ## 2016 Pokémon Ex Expansion 20th Anniversary Japanese 1st Edition Pikachu Ex #094
-`pikachu-ex-japanese-expansion-20th-anniversary-1st-edition-94` · checked 2026-12-22 · https://alt.xyz/itm/3d8b6a01-a8c9-4ce0-83b2-097bc5ba2e23/sold
+`pikachu-ex-japanese-expansion-20th-anniversary-1st-edition-94` · checked 2026-12-23 · https://alt.xyz/itm/3d8b6a01-a8c9-4ce0-83b2-097bc5ba2e23/sold, https://alt.xyz/itm/4e00203a-0524-4f35-b91f-f916f7dad3dd/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-13 at $4,950
-- **PSA 9**: 7 sales, newest 2026-11-29 at $1,440
-- **PSA 6**: 1 sale, newest 2026-10-16 at $711
-- **CGC 10**: 2 sales, newest 2026-12-21 at $2,275
-- **CGC 9**: 1 sale, newest 2026-10-24 at $1,750
-- **BGS 9.5**: 1 sale, newest 2026-10-02 at $5,000
-- **BGS 9**: 2 sales, newest 2026-12-08 at $1,025
+- **PSA 10**: 15 sales, newest 2026-12-21 at $5,654
+- **PSA 9**: 15 sales, newest 2026-11-29 at $1,440
+- **PSA 8**: 15 sales, newest 2026-09-09 at $1,050
+- **PSA 7**: 3 sales, newest 2026-07-12 at $802
+- **PSA 6**: 4 sales, newest 2026-10-16 at $711
+- **PSA 5**: 1 sale, newest 2026-07-30 at $548
+- **PSA 4**: 2 sales, newest 2026-06-22 at $400
+- **PSA 1**: 3 sales, newest 2026-02-26 at $450
+- **CGC 10**: 8 sales, newest 2026-12-21 at $2,275
+- **CGC 9.5**: 2 sales, newest 2025-12-08 at $1,252
+- **CGC 9**: 2 sales, newest 2026-10-24 at $1,750
+- **CGC 8.5**: 1 sale, newest 2026-07-05 at $1,270
+- **BGS 10**: 2 sales, newest 2026-08-09 at $8,540
+- **BGS 9.5**: 15 sales, newest 2026-10-02 at $5,000
+- **BGS 9**: 11 sales, newest 2026-12-08 at $1,025
+- **BGS 8.5**: 2 sales, newest 2026-07-26 at $1,588
+- **BGS 6.5**: 1 sale, newest 2025-05-04 at $643
+- **BGS Black Label 10**: 1 sale, newest 2025-12-04 at $78,000
+- **CGC 6.5**: 1 sale, newest 2026-03-24 at $899
+- **CGC Authentic**: 1 sale, newest 2025-07-27 at $420
+- **CGC Pristine 10**: 12 sales, newest 2026-12-02 at $6,300
+- **PSA Authentic**: 1 sale, newest 2026-10-25 at $1,175
+- **SGC 10**: 1 sale, newest 2026-01-18 at $3,200
 
 ## 2016 Pokémon Expansion 20th Anniversary Collection Japanese 1st Edition Holo Charizard #011
 `charizard-japanese-expansion-20th-anniversary-collection-1st-edition-holo-11` · checked 2026-12-23 · https://alt.xyz/itm/078f2880-2ab7-4f34-afd3-30f24f9a76d4/sold, https://alt.xyz/itm/cc1e9220-8c9b-4b64-85b4-045537c3c131/sold
@@ -105500,15 +105516,31 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 1 sale, newest 2026-10-18 at $165
 
 ## 2016 Pokémon XY Break Promo Special Box Japanese Holo Luigi Pikachu #295
-`luigi-pikachu-japanese-break-special-box-promo-holo-295` · checked 2026-12-22 · https://alt.xyz/itm/c900007c-7c2d-4b98-b5e1-f3d82c735bfc/sold
+`luigi-pikachu-japanese-break-special-box-promo-holo-295` · checked 2026-12-23 · https://alt.xyz/itm/c900007c-7c2d-4b98-b5e1-f3d82c735bfc/sold, https://alt.xyz/itm/74ccf84a-0429-419b-8842-6982f722c260/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-20 at $6,199
-- **PSA 9**: 14 sales, newest 2026-12-20 at $2,731
-- **PSA 5**: 1 sale, newest 2026-10-25 at $2,287
-- **CGC 10**: 1 sale, newest 2026-10-18 at $3,600
-- **BGS 10**: 1 sale, newest 2026-11-10 at $5,100
-- **BGS 9.5**: 2 sales, newest 2026-11-19 at $2,500
-- **BGS 9**: 1 sale, newest 2026-11-25 at $2,201
+- **PSA 9**: 13 sales, newest 2026-12-20 at $2,731
+- **PSA 8**: 16 sales, newest 2026-07-02 at $3,641
+- **PSA 7**: 4 sales, newest 2026-02-15 at $1,650
+- **PSA 6**: 2 sales, newest 2025-08-31 at $1,320
+- **PSA 5**: 5 sales, newest 2026-10-25 at $2,287
+- **PSA 3**: 1 sale, newest 2026-07-12 at $1,655
+- **CGC 10**: 5 sales, newest 2026-10-18 at $3,600
+- **CGC 9.5**: 1 sale, newest 2025-01-09 at $799
+- **CGC 9**: 2 sales, newest 2025-09-17 at $3,500
+- **CGC 7**: 2 sales, newest 2025-05-25 at $810
+- **BGS 10**: 15 sales, newest 2026-11-10 at $5,100
+- **BGS 9.5**: 14 sales, newest 2026-11-19 at $2,500
+- **BGS 9**: 7 sales, newest 2026-11-25 at $2,201
+- **CGC 6.5**: 3 sales, newest 2026-03-16 at $2,300
+- **CGC 7.5**: 1 sale, newest 2026-03-22 at $3,000
+- **CGC Authentic**: 1 sale, newest 2025-04-06 at $780
+- **CGC Pristine 10**: 9 sales, newest 2026-11-29 at $4,550
+- **PSA 8.5**: 1 sale, newest 2026-06-20 at $3,603
+- **PSA Authentic**: 4 sales, newest 2026-07-06 at $3,500
+- **SGC 10**: 1 sale, newest 2023-06-18 at $1,100
+- **SGC 9**: 2 sales, newest 2025-07-21 at $1,375
+- **TAG 4.5**: 1 sale, newest 2026-10-15 at $1,500
 
 ## 2016 Pokémon XY Breakpoint All Night Party #96
 `all-night-party-breakpoint-96` · checked 2026-12-22 · https://alt.xyz/itm/00fa3915-efee-48eb-9b21-15f9a2023595/sold
