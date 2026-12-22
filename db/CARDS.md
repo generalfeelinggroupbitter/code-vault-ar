@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 492546 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 492751 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -103461,15 +103461,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 1 sale, newest 2026-10-18 at $128
 
 ## 2016 Pokémon Generations Holo Gengar #35
-`gengar-generations-holo-35` · checked 2026-12-22 · https://alt.xyz/itm/eff69573-20e8-4cca-bdb4-7d963aa9b5be/sold
+`gengar-generations-holo-35` · checked 2026-12-23 · https://alt.xyz/itm/eff69573-20e8-4cca-bdb4-7d963aa9b5be/sold, https://alt.xyz/itm/c9194223-4acf-4093-8c80-05995e339541/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-29 at $11,100
-- **PSA 9**: 5 sales, newest 2026-12-18 at $849
-- **PSA 8**: 14 sales, newest 2026-12-16 at $141
-- **PSA 7**: 1 sale, newest 2026-11-24 at $144
-- **PSA 1**: 1 sale, newest 2026-10-08 at $150
-- **CGC 9**: 2 sales, newest 2026-12-11 at $160
-- **CGC 8.5**: 1 sale, newest 2026-10-19 at $140
+- **PSA 10**: 15 sales, newest 2026-11-29 at $11,100
+- **PSA 9**: 15 sales, newest 2026-12-18 at $849
+- **PSA 8**: 15 sales, newest 2026-12-16 at $141
+- **PSA 7**: 15 sales, newest 2026-12-13 at $30
+- **PSA 6**: 10 sales, newest 2026-12-13 at $50
+- **PSA 5**: 4 sales, newest 2026-11-02 at $38
+- **PSA 4**: 5 sales, newest 2026-11-13 at $27
+- **PSA 1**: 4 sales, newest 2026-10-08 at $150
+- **CGC 10**: 5 sales, newest 2026-04-05 at $450
+- **CGC 9.5**: 1 sale, newest 2024-11-25 at $42
+- **CGC 9**: 15 sales, newest 2026-12-11 at $160
+- **CGC 8.5**: 15 sales, newest 2026-10-19 at $140
+- **CGC 8**: 10 sales, newest 2026-11-24 at $45
+- **CGC 7**: 8 sales, newest 2026-11-22 at $78
+- **CGC 6.5**: 1 sale, newest 2026-10-04 at $24
+- **CGC 7.5**: 7 sales, newest 2026-11-02 at $84
+- **CGC Authentic**: 3 sales, newest 2026-10-04 at $41
+- **PSA 7.5**: 1 sale, newest 2021-04-06 at $23
+- **PSA Authentic**: 1 sale, newest 2025-03-22 at $45
 
 ## 2016 Pokémon Generations Holo Zapdos #29
 `zapdos-generations-holo-29` · checked 2026-12-22 · https://alt.xyz/itm/5b7e38c2-737c-473d-bee8-ffff050fca61/sold
@@ -105052,12 +105064,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-12-14 at $175
 
 ## 2016 Pokémon XY Black Star Promos Mythical Pokémon Collection Victini #XY117
-`victini-star-promo-xy117` · checked 2026-12-22 · https://alt.xyz/itm/f5a49608-5dad-4cbb-a1c0-b2a97d1c3989/sold
+`victini-star-promo-xy117` · checked 2026-12-23 · https://alt.xyz/itm/f5a49608-5dad-4cbb-a1c0-b2a97d1c3989/sold, https://alt.xyz/itm/7879f117-3102-4437-b005-3e5d65f3ebff/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-08 at $31,200
-- **PSA 9**: 9 sales, newest 2026-11-22 at $630
-- **PSA 8**: 7 sales, newest 2026-12-19 at $153
-- **PSA 1**: 2 sales, newest 2026-11-22 at $121
+- **PSA 10**: 2 sales, newest 2026-11-08 at $31,200
+- **PSA 9**: 14 sales, newest 2026-11-22 at $630
+- **PSA 8**: 16 sales, newest 2026-12-19 at $153
+- **PSA 7**: 15 sales, newest 2026-12-17 at $95
+- **PSA 6**: 14 sales, newest 2026-12-10 at $60
+- **PSA 5**: 2 sales, newest 2024-03-17 at $7
+- **PSA 4**: 1 sale, newest 2024-12-05 at $9
+- **PSA 3**: 1 sale, newest 2026-08-27 at $40
+- **PSA 1**: 5 sales, newest 2026-11-22 at $121
+- **CGC 9.5**: 1 sale, newest 2024-08-04 at $17
+- **CGC 9**: 2 sales, newest 2025-09-05 at $100
+- **CGC 8.5**: 9 sales, newest 2026-10-08 at $90
+- **CGC 8**: 3 sales, newest 2026-04-26 at $19
+- **CGC 7**: 1 sale, newest 2025-10-06 at $36
+- **CGC 4.5**: 2 sales, newest 2026-11-11 at $29
+- **CGC 6**: 4 sales, newest 2025-12-21 at $25
+- **CGC 7.5**: 4 sales, newest 2026-11-04 at $55
+- **CGC Authentic**: 5 sales, newest 2026-12-14 at $30
 
 ## 2016 Pokémon XY Black Star Promos Worlds 16 Staff Champions Festival #XY176
 `champions-festival-star-promo-staff-xy176` · checked 2026-12-22 · https://alt.xyz/itm/e7ea0a22-40f3-4b2f-bf5b-fb607aca4e60/sold

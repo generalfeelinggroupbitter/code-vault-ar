@@ -12839,3 +12839,5 @@ genesect-star-promo-xy119 | ONEREAD-DONE | 2026-12-23 | replaced 14 sales (last 
 mew-star-mythical-collection-promo-xy110 | ONEREAD-DONE | 2026-12-23 | replaced 89 sales (last 12 months + Alt's span per grade) with 210 from Alt; pop 38 grades
 magneton-evolutions-holo-38 | ONEREAD-DONE | 2026-12-23 | replaced 5 sales (last 12 months + Alt's span per grade) with 194 from Alt; pop 33 grades
 pikachu-japanese-pokekyun-collection-1st-edition-10 | ONEREAD-DONE | 2026-12-23 | replaced 26 sales (last 12 months + Alt's span per grade) with 67 from Alt; pop 21 grades
+victini-star-promo-xy117 | ONEREAD-DONE | 2026-12-23 | replaced 19 sales (last 12 months + Alt's span per grade) with 101 from Alt; pop 28 grades
+gengar-generations-holo-35 | ONEREAD-DONE | 2026-12-23 | replaced 27 sales (last 12 months + Alt's span per grade) with 150 from Alt; pop 30 grades
