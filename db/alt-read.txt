@@ -12484,3 +12484,5 @@ kyogre-spirit-link-primal-clash-reverse-holo-132 | ONEREAD-DONE | 2026-12-22 | r
 aerodactyl-ex-double-mega-break-set-182 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 27 from Alt; pop 13 grades
 fennekin-japanese-concept-pack-legendary-shine-collection-1st-edition-3 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 34 from Alt; pop 16 grades
 dustox-japanese-emerald-break-1st-edition-8 | ONEREAD-DONE | 2026-12-22 | replaced 4 sales (last 12 months + Alt's span per grade) with 9 from Alt; pop 4 grades
+trevenant-ex-primal-clash-145 | ONEREAD-DONE | 2026-12-22 | replaced 4 sales (last 12 months + Alt's span per grade) with 64 from Alt; pop 24 grades
+swellow-japanese-emerald-break-1st-edition-58 | ONEREAD-DONE | 2026-12-22 | replaced 5 sales (last 12 months + Alt's span per grade) with 30 from Alt; pop 11 grades

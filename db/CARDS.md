@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 477968 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 478053 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -95703,9 +95703,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-08-21 at $30
 
 ## 2015 Pokémon Emerald Break 1st Edition Japanese Swellow #58
-`swellow-japanese-emerald-break-1st-edition-58` · checked 2026-12-20 · https://alt.xyz/itm/32a40b35-8fe3-4787-8766-f83d3770a4e3/sold
+`swellow-japanese-emerald-break-1st-edition-58` · checked 2026-12-22 · https://alt.xyz/itm/32a40b35-8fe3-4787-8766-f83d3770a4e3/sold, https://alt.xyz/itm/57d5ff08-cdd7-4cdb-a0f5-5ea0c4149e03/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-19 at $68
+- **PSA 10**: 16 sales, newest 2026-12-19 at $68
+- **PSA 9**: 3 sales, newest 2026-10-11 at $22
+- **PSA 8**: 1 sale, newest 2025-12-28 at $6
+- **PSA 7**: 1 sale, newest 2026-11-27 at $10
+- **CGC 10**: 1 sale, newest 2026-05-21 at $16
+- **CGC 9**: 2 sales, newest 2026-09-13 at $8
+- **CGC Pristine 10**: 6 sales, newest 2026-11-05 at $70
 
 ## 2015 Pokémon Emerald Break 1st Edition Japanese Togekiss #39
 `togekiss-japanese-emerald-break-1st-edition-39` · checked 2026-12-22 · https://alt.xyz/itm/3802aa64-e642-48fb-8c5c-d651947a783c/sold, https://alt.xyz/itm/3e958de4-3557-4077-ae8b-61f72b5baa6a/sold
@@ -100802,10 +100808,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 1 sale, newest 2026-05-12 at $150
 
 ## 2015 Pokémon XY Primal Clash Trevenant Ex #145
-`trevenant-ex-primal-clash-145` · checked 2026-12-20 · https://alt.xyz/itm/abf1ed25-bcce-4be5-a933-10a95fed397a/sold
+`trevenant-ex-primal-clash-145` · checked 2026-12-22 · https://alt.xyz/itm/abf1ed25-bcce-4be5-a933-10a95fed397a/sold, https://alt.xyz/itm/054e54be-3c0a-429d-8745-8b154ed79e20/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-30 at $113
-- **PSA 8**: 3 sales, newest 2026-11-24 at $95
+- **PSA 10**: 4 sales, newest 2025-01-14 at $800
+- **PSA 9**: 14 sales, newest 2026-10-30 at $113
+- **PSA 8**: 15 sales, newest 2026-11-24 at $95
+- **PSA 7**: 11 sales, newest 2026-10-11 at $33
+- **PSA 6**: 5 sales, newest 2026-12-08 at $40
+- **PSA 5**: 2 sales, newest 2026-06-13 at $18
+- **PSA 4**: 1 sale, newest 2021-06-28 at $11
+- **PSA 1**: 1 sale, newest 2026-09-03 at $150
+- **CGC 9**: 1 sale, newest 2023-09-03 at $11
+- **CGC 8.5**: 4 sales, newest 2026-11-04 at $43
+- **CGC 8**: 4 sales, newest 2026-10-18 at $27
+- **CGC 5**: 1 sale, newest 2026-09-27 at $11
+- **CGC Authentic**: 1 sale, newest 2026-03-22 at $10
 
 ## 2015 Pokémon XY Promo Ancient Origins Prerelease Staff Gyarados #XY60S
 `gyarados-promo-staff-prerelease-xy60s` · checked 2026-12-22 · https://alt.xyz/itm/d191a81b-b7f6-4b8d-955e-16a03dee8de3/sold, https://alt.xyz/itm/8994bd6e-fe71-4581-a2b8-ffcf461e90fd/sold
