@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 479028 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 479073 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -99597,9 +99597,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2025-03-14 at $20
 
 ## 2015 Pokémon XY Concept Pack Legendary Shine Collection 1st Edition Japanese Hippopotas #013
-`hippopotas-japanese-concept-pack-legendary-shine-collection-1st-edition-13` · checked 2026-12-20 · https://alt.xyz/itm/51c83773-903f-4566-b4d1-6060b1571f32/sold
+`hippopotas-japanese-concept-pack-legendary-shine-collection-1st-edition-13` · checked 2026-12-22 · https://alt.xyz/itm/51c83773-903f-4566-b4d1-6060b1571f32/sold, https://alt.xyz/itm/81bffe0e-6669-407b-b9ea-8c4c1a357ccf/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-19 at $77
+- **PSA 10**: 16 sales, newest 2026-12-19 at $77
+- **PSA 9**: 6 sales, newest 2026-05-24 at $39
+- **PSA 8**: 5 sales, newest 2026-12-11 at $20
+- **CGC 10**: 3 sales, newest 2026-11-17 at $21
+- **CGC 9**: 2 sales, newest 2026-07-05 at $8
+- **CGC 8.5**: 2 sales, newest 2026-11-09 at $9
+- **CGC Pristine 10**: 4 sales, newest 2026-08-23 at $31
 
 ## 2015 Pokémon XY Concept Pack Legendary Shine Collection 1st Edition Japanese Pancham #014
 `pancham-japanese-concept-pack-legendary-shine-collection-1st-edition-14` · checked 2026-12-22 · https://alt.xyz/itm/3cb95e0f-0cf6-46cf-bd4d-d5c9bd9cda07/sold, https://alt.xyz/itm/4123a1ad-86f8-4b70-862c-783a8087867b/sold
@@ -99842,9 +99848,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-10-28 at $136
 
 ## 2015 Pokémon XY Concept Pack Magma Team Vs Aqua Team Double Crisis 1st Edition Japanese Team Magma's Secret Base #032
-`team-magmas-secret-base-japanese-double-crisis-1st-edition-32` · checked 2026-12-20 · https://alt.xyz/itm/80c49b90-0a1a-443b-849e-abb86ce2ea9a/sold
+`team-magmas-secret-base-japanese-double-crisis-1st-edition-32` · checked 2026-12-22 · https://alt.xyz/itm/80c49b90-0a1a-443b-849e-abb86ce2ea9a/sold, https://alt.xyz/itm/393858bb-daf8-4d01-940d-64965e86005e/sold
 
 - **PSA 10**: 2 sales, newest 2026-10-12 at $77
+- **PSA 9**: 1 sale, newest 2025-10-27 at $20
+- **CGC 10**: 2 sales, newest 2026-09-20 at $10
+- **CGC 9**: 2 sales, newest 2026-09-11 at $10
+- **CGC Pristine 10**: 4 sales, newest 2026-09-20 at $14
 
 ## 2015 Pokémon XY Concept Pack Magma Team Vs Aqua Team Double Crisis 1st Edition Japanese Team Magma's Zangoose #022
 `team-magmas-zangoose-japanese-double-crisis-1st-edition-22` · checked 2026-12-22 · https://alt.xyz/itm/4454d198-ece9-4a89-9c53-eeb8848408af/sold, https://alt.xyz/itm/ac7a0034-7db9-4069-a405-d429e71a83ae/sold
