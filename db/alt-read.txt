@@ -12965,3 +12965,5 @@ bisharp-steam-siege-cosmos-64 | ONEREAD-DONE | 2026-12-23 | replaced 14 sales (l
 charizard-ex-japanese-20th-anniversary-collection-1st-edition-90 | ONEREAD-DONE | 2026-12-23 | replaced 24 sales (last 12 months + Alt's span per grade) with 84 from Alt; pop 16 grades
 umbreon-star-promo-cosmos-holo-xy96 | ONEREAD-DONE | 2026-12-23 | replaced 77 sales (last 12 months + Alt's span per grade) with 178 from Alt; pop 34 grades
 glaceon-ex-fates-collide-116 | ONEREAD-DONE | 2026-12-23 | replaced 38 sales (last 12 months + Alt's span per grade) with 167 from Alt; pop 39 grades
+magikarp-evolutions-reverse-holo-33 | ONEREAD-DONE | 2026-12-23 | replaced 9 sales (last 12 months + Alt's span per grade) with 111 from Alt; pop 30 grades
+charizard-ex-generations-holo-11 | ONEREAD-DONE | 2026-12-23 | replaced 18 sales (last 12 months + Alt's span per grade) with 158 from Alt; pop 37 grades

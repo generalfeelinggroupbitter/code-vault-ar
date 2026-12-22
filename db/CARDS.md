@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 504657 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 504899 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -106989,11 +106989,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-25 at $264
 
 ## 2016 Pokémon XY Evolutions Reverse Holo Magikarp #33
-`magikarp-evolutions-reverse-holo-33` · checked 2026-12-22 · https://alt.xyz/itm/b53cf878-3478-47c7-a4cd-f743df8cded9/sold
+`magikarp-evolutions-reverse-holo-33` · checked 2026-12-23 · https://alt.xyz/itm/b53cf878-3478-47c7-a4cd-f743df8cded9/sold, https://alt.xyz/itm/328079db-9d32-4635-9519-227bb2f40b23/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-10 at $2,136
-- **PSA 9**: 3 sales, newest 2026-11-09 at $208
-- **CGC 10**: 2 sales, newest 2026-10-15 at $300
+- **PSA 10**: 16 sales, newest 2026-12-10 at $2,136
+- **PSA 9**: 14 sales, newest 2026-11-28 at $95
+- **PSA 8**: 16 sales, newest 2026-11-17 at $32
+- **PSA 7**: 16 sales, newest 2026-11-17 at $33
+- **PSA 6**: 5 sales, newest 2026-08-11 at $14
+- **PSA 4**: 1 sale, newest 2025-09-14 at $10
+- **CGC 10**: 12 sales, newest 2026-12-16 at $94
+- **CGC 9.5**: 2 sales, newest 2025-07-06 at $13
+- **CGC 9**: 6 sales, newest 2026-10-07 at $51
+- **CGC 8.5**: 8 sales, newest 2026-10-05 at $17
+- **CGC 8**: 5 sales, newest 2026-11-26 at $11
+- **BGS 9**: 1 sale, newest 2025-11-06 at $20
+- **BGS 8.5**: 2 sales, newest 2026-09-22 at $20
+- **CGC 6**: 1 sale, newest 2024-01-23 at $8
+- **CGC 7.5**: 1 sale, newest 2026-05-07 at $20
+- **CGC Authentic**: 3 sales, newest 2026-08-02 at $18
+- **SGC 10**: 1 sale, newest 2026-08-02 at $168
+- **SGC 7**: 1 sale, newest 2025-12-21 at $10
 
 ## 2016 Pokémon XY Evolutions Reverse Holo Metapod #4
 `metapod-evolutions-reverse-holo-4` · checked 2026-12-22 · https://alt.xyz/itm/4fcdb329-64c1-46ba-937e-e9d8c11584a7/sold
@@ -107528,11 +107543,36 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 2 sales, newest 2026-10-27 at $165
 
 ## 2016 Pokémon XY Generations Holo Charizard Ex #11
-`charizard-ex-generations-holo-11` · checked 2026-12-22 · https://alt.xyz/itm/cc64a336-fc68-4d8c-a1ed-bf2fab74dee0/sold
+`charizard-ex-generations-holo-11` · checked 2026-12-23 · https://alt.xyz/itm/cc64a336-fc68-4d8c-a1ed-bf2fab74dee0/sold, https://alt.xyz/itm/01060848-e42f-49f9-84ec-6505d35beb4d/sold
 
-- **PSA 10**: 10 sales, newest 2026-12-06 at $1,050
-- **PSA 9**: 7 sales, newest 2026-11-15 at $145
-- **CGC 10**: 1 sale, newest 2026-12-12 at $500
+- **PSA 10**: 15 sales, newest 2026-12-06 at $1,050
+- **PSA 9**: 16 sales, newest 2026-12-18 at $81
+- **PSA 8**: 16 sales, newest 2026-12-04 at $40
+- **PSA 7**: 16 sales, newest 2026-12-14 at $38
+- **PSA 6**: 16 sales, newest 2026-12-07 at $29
+- **PSA 5**: 6 sales, newest 2026-11-14 at $21
+- **PSA 4**: 2 sales, newest 2025-09-07 at $9
+- **PSA 3**: 1 sale, newest 2026-08-06 at $25
+- **PSA 2**: 2 sales, newest 2026-11-19 at $65
+- **PSA 1**: 5 sales, newest 2026-12-10 at $100
+- **CGC 10**: 7 sales, newest 2026-12-12 at $500
+- **CGC 9.5**: 1 sale, newest 2026-11-09 at $99
+- **CGC 9**: 9 sales, newest 2026-11-11 at $103
+- **CGC 8.5**: 15 sales, newest 2026-12-11 at $50
+- **CGC 8**: 12 sales, newest 2026-09-27 at $20
+- **CGC 7**: 1 sale, newest 2025-05-11 at $11
+- **BGS 9**: 2 sales, newest 2025-02-02 at $75
+- **BGS 8.5**: 2 sales, newest 2025-11-09 at $35
+- **CGC 4**: 1 sale, newest 2025-06-01 at $12
+- **CGC 6**: 1 sale, newest 2026-02-20 at $10
+- **CGC 7.5**: 3 sales, newest 2026-06-22 at $40
+- **CGC Authentic**: 2 sales, newest 2026-11-22 at $11
+- **PSA 6.5**: 1 sale, newest 2025-05-17 at $15
+- **PSA 7.5**: 1 sale, newest 2026-08-23 at $36
+- **PSA 8.5**: 1 sale, newest 2026-11-05 at $53
+- **PSA Authentic**: 1 sale, newest 2025-12-21 at $173
+- **SGC 7**: 1 sale, newest 2026-09-10 at $28
+- **SGC 9**: 2 sales, newest 2026-11-17 at $61
 
 ## 2016 Pokémon XY Generations Holo Diancie #RC22
 `diancie-generations-holo-rc22` · checked 2026-12-22 · https://alt.xyz/itm/85843c4e-6439-41bc-9ab8-84d21ed2b37c/sold
