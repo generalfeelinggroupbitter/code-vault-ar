@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 475777 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 475829 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -95202,12 +95202,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-10-12 at $100
 
 ## 2015 Pokémon Blue Shock Japanese 1st Edition M Mewtwo Ex #26
-`m-mewtwo-ex-japanese-blue-shock-1st-edition-26` · checked 2026-12-20 · https://alt.xyz/itm/00d09f12-8dcd-4a61-a5a3-5447f7f3be39/sold
+`m-mewtwo-ex-japanese-blue-shock-1st-edition-26` · checked 2026-12-22 · https://alt.xyz/itm/00d09f12-8dcd-4a61-a5a3-5447f7f3be39/sold, https://alt.xyz/itm/54ed9f37-ae8f-4748-af4a-2d86e92e2d45/sold
 
-- **PSA 10**: 11 sales, newest 2026-12-13 at $110
-- **PSA 9**: 2 sales, newest 2026-12-16 at $66
-- **CGC 9**: 1 sale, newest 2026-11-22 at $56
+- **PSA 10**: 16 sales, newest 2026-12-13 at $110
+- **PSA 9**: 16 sales, newest 2026-12-16 at $66
+- **PSA 8**: 1 sale, newest 2025-06-07 at $22
+- **PSA 7**: 1 sale, newest 2026-03-01 at $20
+- **PSA 4**: 1 sale, newest 2024-05-05 at $16
+- **CGC 10**: 2 sales, newest 2026-03-23 at $46
+- **CGC 9.5**: 1 sale, newest 2025-07-15 at $55
+- **CGC 9**: 3 sales, newest 2026-11-22 at $56
+- **CGC 8.5**: 1 sale, newest 2026-08-28 at $57
 - **BGS 9**: 1 sale, newest 2026-10-01 at $61
+- **CGC Pristine 10**: 4 sales, newest 2026-10-20 at $275
 
 ## 2015 Pokémon Blue Shock Japanese 1st Edition Mewtwo Ex #062
 `mewtwo-ex-japanese-blue-shock-1st-edition-62` · checked 2026-12-22 · https://alt.xyz/itm/c3c6365b-837e-4574-90e8-6d7c4b7b4ea4/sold, https://alt.xyz/itm/7b9b2508-bc3a-4a6f-87d2-7d26a93f68a7/sold
@@ -96179,10 +96186,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-30 at $85
 
 ## 2015 Pokémon Rage of the Broken Heavens 1st Edition Japanese Clefairy #61
-`clefairy-japanese-rage-of-broken-heavens-1st-edition-61` · checked 2026-12-20 · https://alt.xyz/itm/faf03b1e-ed5b-4371-a78a-33f7a391439c/sold
+`clefairy-japanese-rage-of-broken-heavens-1st-edition-61` · checked 2026-12-22 · https://alt.xyz/itm/faf03b1e-ed5b-4371-a78a-33f7a391439c/sold, https://alt.xyz/itm/1ad2f156-44a8-4106-b9fd-21e7f3a54147/sold
 
-- **PSA 10**: 1 sale, newest 2026-09-24 at $199
-- **PSA 9**: 1 sale, newest 2026-11-16 at $70
+- **PSA 10**: 11 sales, newest 2026-09-24 at $199
+- **PSA 9**: 4 sales, newest 2026-11-16 at $70
+- **CGC 10**: 4 sales, newest 2026-08-16 at $18
+- **CGC 9**: 1 sale, newest 2026-04-26 at $10
+- **CGC Pristine 10**: 2 sales, newest 2026-03-17 at $225
 
 ## 2015 Pokémon Rage of the Broken Heavens 1st Edition Japanese Garchomp #51
 `garchomp-japanese-rage-of-broken-heavens-1st-edition-51` · checked 2026-12-22 · https://alt.xyz/itm/106ba44f-b39e-4093-8b8a-d720a83545a8/sold, https://alt.xyz/itm/79842439-fb15-4306-bb07-145a57f9b2f7/sold
