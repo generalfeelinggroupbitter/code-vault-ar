@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 505976 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 506059 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -104224,10 +104224,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 1 sale, newest 2026-10-11 at $275
 
 ## 2016 Pokémon Sun and Moon Black Star Promos Oricorio #SM19
-`oricorio-star-promo-sm19` · checked 2026-12-22 · https://alt.xyz/itm/a8f97aaf-4c48-428c-ac9f-171701f0e85f/sold
+`oricorio-star-promo-sm19` · checked 2026-12-23 · https://alt.xyz/itm/a8f97aaf-4c48-428c-ac9f-171701f0e85f/sold, https://alt.xyz/itm/94c02d62-c6d9-4b75-a4cc-a02f388fbc63/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-13 at $2,000
+- **PSA 10**: 14 sales, newest 2026-11-13 at $3,000
+- **PSA 9**: 6 sales, newest 2025-11-20 at $70
+- **PSA 8**: 5 sales, newest 2026-12-13 at $33
+- **PSA 7**: 3 sales, newest 2026-12-13 at $16
+- **PSA 6**: 1 sale, newest 2024-12-23 at $4
 - **CGC 9.5**: 1 sale, newest 2026-10-13 at $125
+- **CGC 9**: 2 sales, newest 2026-08-09 at $48
+- **CGC 8.5**: 2 sales, newest 2026-06-30 at $64
+- **CGC 8**: 2 sales, newest 2026-11-19 at $80
+- **CGC 7.5**: 3 sales, newest 2026-10-30 at $60
 
 ## 2016 Pokémon Sun and Moon Black Star Promos Pikachu #SM234
 `pikachu-star-promo-sm234` · checked 2026-12-22 · https://alt.xyz/itm/ccb7a981-6337-4089-9a37-3195a532c659/sold
@@ -108604,10 +108612,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-19 at $318
 
 ## 2016 Pokémon XY Promo Japanese Let's Trade Please 20th Holo Charizard #280
-`charizard-japanese-promo-holo-280` · checked 2026-12-22 · https://alt.xyz/itm/135f38f3-93d9-4fd9-a35c-c50eadff6e82/sold
+`charizard-japanese-promo-holo-280` · checked 2026-12-23 · https://alt.xyz/itm/135f38f3-93d9-4fd9-a35c-c50eadff6e82/sold, https://alt.xyz/itm/46c30056-b4e1-4990-ad4f-fb928a49bbfb/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-13 at $1,230
-- **PSA 9**: 4 sales, newest 2026-11-29 at $642
+- **PSA 9**: 15 sales, newest 2026-11-29 at $642
+- **PSA 8**: 14 sales, newest 2026-07-19 at $510
+- **PSA 6**: 1 sale, newest 2023-05-08 at $250
+- **PSA 5**: 1 sale, newest 2023-03-12 at $123
+- **CGC 10**: 6 sales, newest 2026-02-15 at $873
+- **BGS 9.5**: 9 sales, newest 2026-09-13 at $1,007
+- **BGS Black Label 10**: 3 sales, newest 2024-02-01 at $3,850
+- **PSA 8.5**: 1 sale, newest 2022-01-06 at $143
+- **SGC 9**: 1 sale, newest 2025-06-19 at $135
 
 ## 2016 Pokémon XY Promo Japanese Limited Edition B Cd Ash-Greninja Ex #290
 `ash-greninja-ex-japanese-promo-290` · checked 2026-12-22 · https://alt.xyz/itm/dfa343fc-81a8-43cf-875c-4ad3667b8527/sold

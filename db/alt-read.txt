@@ -12977,3 +12977,5 @@ darkrai-ex-breakpoint-74 | ONEREAD-DONE | 2026-12-23 | replaced 11 sales (last 1
 m-gyarados-ex-breakpoint-27 | ONEREAD-DONE | 2026-12-23 | replaced 30 sales (last 12 months + Alt's span per grade) with 162 from Alt; pop 34 grades
 magikarp-generations-promo-22 | ONEREAD-DONE | 2026-12-23 | replaced 17 sales (last 12 months + Alt's span per grade) with 146 from Alt; pop 28 grades
 m-beedrill-ex-star-promo-xy158 | ONEREAD-DONE | 2026-12-23 | replaced 12 sales (last 12 months + Alt's span per grade) with 74 from Alt; pop 24 grades
+oricorio-star-promo-sm19 | ONEREAD-DONE | 2026-12-23 | replaced 3 sales (last 12 months + Alt's span per grade) with 39 from Alt; pop 11 grades
+charizard-japanese-promo-holo-280 | ONEREAD-DONE | 2026-12-23 | replaced 20 sales (last 12 months + Alt's span per grade) with 67 from Alt; pop 21 grades
