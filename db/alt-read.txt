@@ -12229,3 +12229,5 @@ machamp-japanese-bandit-ring-88 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (
 marowak-break-breakthrough-79 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 54 from Alt; pop 25 grades
 m-sceptile-ex-japanese-bandit-ring-1st-edition-83 | ONEREAD-DONE | 2026-12-22 | replaced 5 sales (last 12 months + Alt's span per grade) with 32 from Alt; pop 15 grades
 m-glalie-ex-breakthrough-35 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 77 from Alt; pop 30 grades
+gengar-ex-japanese-card-game-m-master-deck-10 | ONEREAD-DONE | 2026-12-22 | replaced 17 sales (last 12 months + Alt's span per grade) with 50 from Alt; pop 18 grades
+sharpedo-ex-primal-clash-152 | ONEREAD-DONE | 2026-12-22 | replaced 15 sales (last 12 months + Alt's span per grade) with 75 from Alt; pop 29 grades

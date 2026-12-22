@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 471220 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 471313 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -95183,11 +95183,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-12-17 at $100
 
 ## 2015 Pokémon Card Game XY M Master Deck Japanese Build Power Style Gengar Ex #010
-`gengar-ex-japanese-card-game-m-master-deck-10` · checked 2026-12-20 · https://alt.xyz/itm/72a5a01e-e16b-4036-b68c-25ef7e045df7/sold
+`gengar-ex-japanese-card-game-m-master-deck-10` · checked 2026-12-22 · https://alt.xyz/itm/72a5a01e-e16b-4036-b68c-25ef7e045df7/sold, https://alt.xyz/itm/35d025b9-a437-480e-b1ea-42d1873803d8/sold
 
-- **PSA 10**: 15 sales, newest 2026-12-11 at $442
-- **PSA 9**: 1 sale, newest 2026-12-06 at $140
+- **PSA 10**: 13 sales, newest 2026-12-11 at $442
+- **PSA 9**: 14 sales, newest 2026-12-06 at $140
+- **PSA 8**: 3 sales, newest 2026-09-06 at $56
+- **PSA 6**: 3 sales, newest 2026-09-18 at $58
+- **PSA 5**: 1 sale, newest 2026-04-18 at $55
 - **PSA 1**: 1 sale, newest 2026-10-17 at $108
+- **CGC 10**: 2 sales, newest 2025-02-23 at $70
+- **CGC 9**: 3 sales, newest 2026-05-10 at $74
+- **CGC 8.5**: 2 sales, newest 2026-08-23 at $60
+- **CGC 8**: 2 sales, newest 2026-01-28 at $42
+- **CGC Pristine 10**: 6 sales, newest 2026-12-13 at $276
 
 ## 2015 Pokémon Card Game XY M Master Deck Speed Style Build Box Japanese Dialga Ex #020
 `dialga-ex-japanese-card-game-m-master-deck-speed-style-build-box-20` · checked 2026-12-20 · https://alt.xyz/itm/6f6edd46-70c6-4d65-9b27-8be162118779/sold
@@ -99637,11 +99645,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 7**: 1 sale, newest 2023-04-23 at $6
 
 ## 2015 Pokémon XY Primal Clash Sharpedo Ex #152
-`sharpedo-ex-primal-clash-152` · checked 2026-12-20 · https://alt.xyz/itm/a9196bb9-df2b-4e5f-b184-41180d648212/sold
+`sharpedo-ex-primal-clash-152` · checked 2026-12-22 · https://alt.xyz/itm/a9196bb9-df2b-4e5f-b184-41180d648212/sold, https://alt.xyz/itm/52441839-612c-4ed3-8f6a-b98fd1b1c2e0/sold
 
-- **PSA 9**: 2 sales, newest 2026-11-08 at $586
-- **PSA 8**: 10 sales, newest 2026-12-12 at $60
-- **PSA 7**: 3 sales, newest 2026-12-02 at $60
+- **PSA 10**: 8 sales, newest 2026-08-02 at $6,300
+- **PSA 9**: 16 sales, newest 2026-11-08 at $590
+- **PSA 8**: 16 sales, newest 2026-12-12 at $60
+- **PSA 7**: 15 sales, newest 2026-12-02 at $60
+- **PSA 6**: 4 sales, newest 2026-11-27 at $32
+- **PSA 5**: 4 sales, newest 2026-05-16 at $31
+- **PSA 1**: 2 sales, newest 2026-08-13 at $92
+- **CGC 9**: 1 sale, newest 2026-02-22 at $66
+- **CGC 8.5**: 2 sales, newest 2026-02-08 at $24
+- **CGC 8**: 3 sales, newest 2026-10-04 at $46
+- **CGC 7.5**: 3 sales, newest 2026-03-22 at $31
+- **PSA 8.5**: 1 sale, newest 2025-02-21 at $45
 
 ## 2015 Pokémon XY Primal Clash Three Pack Blister Black Star Promo Holo Ditto #XY40
 `ditto-primal-clash-three-pack-blister-star-promo-holo-xy40` · checked 2026-12-22 · https://alt.xyz/itm/cb294edd-007f-4176-87bb-9b604ffc2a05/sold, https://alt.xyz/itm/225390e2-b8de-4f81-8cbf-9470678e4a06/sold
