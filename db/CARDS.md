@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 465900 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 465973 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -97481,11 +97481,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 1 sale, newest 2021-12-17 at $40
 
 ## 2015 Pokémon XY Breakthrough Inverted Back Error Marowak Break #79
-`marowak-break-breakthrough-error-79` · checked 2026-12-20 · https://alt.xyz/itm/4ee85253-b249-476c-8429-3fe224e8b95d/sold
+`marowak-break-breakthrough-error-79` · checked 2026-12-22 · https://alt.xyz/itm/4ee85253-b249-476c-8429-3fe224e8b95d/sold, https://alt.xyz/itm/79d63913-6e1c-496e-8091-7f158670e052/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-01 at $3,000
-- **PSA 9**: 1 sale, newest 2026-10-02 at $195
+- **PSA 10**: 2 sales, newest 2026-10-01 at $3,000
+- **PSA 9**: 6 sales, newest 2026-10-02 at $195
 - **PSA 8**: 1 sale, newest 2026-10-19 at $80
+- **PSA 7**: 1 sale, newest 2025-08-26 at $25
 
 ## 2015 Pokémon XY Breakthrough M Glalie Ex #35
 `m-glalie-ex-breakthrough-35` · checked 2026-12-20 · https://alt.xyz/itm/7e76038f-892e-4863-ac57-c21329671e75/sold
@@ -98985,14 +98986,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 10**: 2 sales, newest 2026-09-24 at $2,112
 
 ## 2015 Pokémon XY Promo Japanese Mega Campaign Business Card Charizard Y Pikachu
-`pikachu-japanese-promo` · checked 2026-12-20 · https://alt.xyz/itm/132ea643-d29f-46b0-9b81-fd1e45011d5f/sold
+`pikachu-japanese-promo` · checked 2026-12-22 · https://alt.xyz/itm/132ea643-d29f-46b0-9b81-fd1e45011d5f/sold, https://alt.xyz/itm/749ab4a8-242c-4aa7-94b4-3a013c5495e3/sold
 
-- **PSA 10**: 10 sales, newest 2026-12-17 at $1,337
-- **PSA 9**: 8 sales, newest 2026-12-06 at $312
-- **PSA 8**: 5 sales, newest 2026-11-01 at $356
-- **PSA 6**: 1 sale, newest 2026-12-06 at $86
-- **PSA 4**: 1 sale, newest 2026-11-24 at $175
-- **CGC 8**: 2 sales, newest 2026-12-18 at $250
+- **PSA 10**: 14 sales, newest 2026-12-19 at $1,726
+- **PSA 9**: 16 sales, newest 2026-08-29 at $630
+- **PSA 8**: 16 sales, newest 2026-12-21 at $685
+- **PSA 7**: 13 sales, newest 2026-12-13 at $552
+- **PSA 6**: 16 sales, newest 2026-12-17 at $510
+- **PSA 5**: 3 sales, newest 2026-10-03 at $465
+- **CGC 10**: 3 sales, newest 2026-09-19 at $1,816
+- **CGC 9**: 1 sale, newest 2025-06-09 at $300
+- **CGC 8.5**: 1 sale, newest 2025-05-12 at $200
+- **BGS 10**: 3 sales, newest 2026-04-26 at $3,000
+- **BGS 8.5**: 1 sale, newest 2025-04-26 at $338
+- **BGS Black Label 10**: 2 sales, newest 2026-10-29 at $18,744
+- **CGC Authentic**: 2 sales, newest 2026-04-05 at $810
+- **CGC Pristine 10**: 1 sale, newest 2026-01-21 at $1,475
+- **Factory Sealed**: 1 sale, newest 2026-12-07 at $900
 
 ## 2015 Pokémon XY Promo Japanese Pokémon Card Gym Hex Maniac #173XYP
 `hex-maniac-japanese-promo-173` · checked 2026-12-20 · https://alt.xyz/itm/2f63bd38-c896-4ffa-875f-c997472a3aed/sold
