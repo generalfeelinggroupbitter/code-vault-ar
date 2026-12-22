@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 476913 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 476937 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -95760,9 +95760,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-24 at $94
 
 ## 2015 Pokémon Insert Cards Welcome Kit Congratulations! Welcome To the Pokémon World Championships 2015
-`congratulations-welcome-to-the-pokemon-world-championships-2015-insert-cards` · checked 2026-12-20 · https://alt.xyz/itm/995afaa9-1ccc-47c6-b11d-1e706f8ab746/sold
+`congratulations-welcome-to-the-pokemon-world-championships-2015-insert-cards` · checked 2026-12-22 · https://alt.xyz/itm/995afaa9-1ccc-47c6-b11d-1e706f8ab746/sold, https://alt.xyz/itm/bf2bc4f8-5441-4ad1-9dca-2dde34e52329/sold
 
-- **PSA 9**: 2 sales, newest 2026-11-01 at $150
+- **PSA 10**: 3 sales, newest 2025-08-14 at $300
+- **PSA 9**: 4 sales, newest 2026-11-01 at $150
+- **PSA 7**: 1 sale, newest 2023-07-09 at $21
 
 ## 2015 Pokémon Japanese Golduck Break + Palkia Ex Combo Deck Misty's Vital Spirit #14
 `mistys-vital-spirit-japanese-golduck-break-palkia-ex-combo-deck-14` · checked 2026-12-20 · https://alt.xyz/itm/0eb12b0f-900d-4fbe-98ba-d54362ab5fa3/sold
@@ -96652,10 +96654,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 2 sales, newest 2026-12-05 at $100
 
 ## 2015 Pokémon Roaring Skies Reverse Holo Rayquaza Spirit Link #87
-`rayquaza-spirit-link-roaring-skies-reverse-holo-87` · checked 2026-12-20 · https://alt.xyz/itm/311e2f85-dfb1-4d0f-8e64-cc43d23acfc4/sold
+`rayquaza-spirit-link-roaring-skies-reverse-holo-87` · checked 2026-12-22 · https://alt.xyz/itm/311e2f85-dfb1-4d0f-8e64-cc43d23acfc4/sold, https://alt.xyz/itm/759cca03-6e17-42ce-a730-2fd283eb6585/sold
 
-- **PSA 7**: 1 sale, newest 2026-10-04 at $100
-- **PSA 6**: 1 sale, newest 2026-12-04 at $150
+- **PSA 9**: 6 sales, newest 2026-04-09 at $80
+- **PSA 8**: 3 sales, newest 2025-10-13 at $14
+- **PSA 7**: 2 sales, newest 2026-10-04 at $100
+- **PSA 6**: 2 sales, newest 2026-12-04 at $150
+- **CGC 8.5**: 1 sale, newest 2026-07-26 at $17
+- **CGC 8**: 2 sales, newest 2025-11-02 at $8
+- **CGC 6**: 1 sale, newest 2026-09-04 at $13
+- **CGC 7.5**: 2 sales, newest 2026-10-01 at $20
+- **CGC Authentic**: 1 sale, newest 2025-04-27 at $6
 
 ## 2015 Pokémon TCG XY Black Star Promos Shiny Rayquaza Ex #XY69
 `shiny-rayquaza-ex-star-promo-xy69` · checked 2026-12-20 · https://alt.xyz/itm/32c3d88c-4540-4bf6-a439-39bbf7e42fdb/sold
