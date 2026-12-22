@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 509671 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 509830 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -104098,10 +104098,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 16 sales, newest 2026-12-19 at $203
 
 ## 2016 Pokémon Premium Trainer XY Collection Promo Shauna #111a
-`shauna-premium-trainer-collection-promo-111` · checked 2026-12-22 · https://alt.xyz/itm/3c5f454e-aff5-4a13-a884-7188f1563712/sold
+`shauna-premium-trainer-collection-promo-111` · checked 2026-12-23 · https://alt.xyz/itm/3c5f454e-aff5-4a13-a884-7188f1563712/sold, https://alt.xyz/itm/f70355f5-a5a7-44e1-8dfb-8b98435e6c82/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-08 at $1,440
-- **PSA 9**: 6 sales, newest 2026-12-05 at $200
+- **PSA 10**: 13 sales, newest 2026-11-08 at $1,440
+- **PSA 9**: 15 sales, newest 2026-12-05 at $200
+- **PSA 8**: 16 sales, newest 2026-12-12 at $59
+- **PSA 7**: 16 sales, newest 2026-12-21 at $47
+- **PSA 6**: 9 sales, newest 2026-12-14 at $30
+- **PSA 4**: 1 sale, newest 2026-05-24 at $50
+- **PSA 1**: 1 sale, newest 2026-02-12 at $106
+- **CGC 9.5**: 1 sale, newest 2026-01-13 at $99
+- **CGC 9**: 11 sales, newest 2026-09-21 at $75
+- **CGC 8.5**: 9 sales, newest 2026-11-16 at $34
+- **CGC 8**: 7 sales, newest 2026-10-08 at $79
+- **BGS 9**: 2 sales, newest 2024-03-16 at $76
+- **BGS 8.5**: 1 sale, newest 2025-10-15 at $55
+- **BGS 4.5**: 1 sale, newest 2025-08-29 at $8
+- **CGC 4.5**: 1 sale, newest 2023-12-03 at $16
+- **CGC 6**: 1 sale, newest 2025-08-22 at $43
+- **CGC 7.5**: 2 sales, newest 2025-04-10 at $30
+- **CGC Authentic**: 1 sale, newest 2026-04-26 at $62
+- **PSA 7.5**: 1 sale, newest 2025-06-07 at $45
+- **PSA 8.5**: 4 sales, newest 2026-09-23 at $250
+- **SGC 9**: 1 sale, newest 2024-05-04 at $39
+- **SGC 9.5**: 1 sale, newest 2024-05-04 at $46
 
 ## 2016 Pokémon Promo Pokken Tournament Pokken Tnmt-Bana Passport Charizard
 `charizard-pokken-tournament-promo` · checked 2026-12-22 · https://alt.xyz/itm/e05b9621-d3c4-457b-b079-dd2bc2750516/sold
@@ -109368,10 +109388,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 13 sales, newest 2026-12-19 at $216
 
 ## 2016 Pokémon XY Steam Siege Holo Ampharos #40
-`ampharos-steam-siege-holo-40` · checked 2026-12-22 · https://alt.xyz/itm/116f6b7c-6575-49de-b99d-853845e5e1f6/sold
+`ampharos-steam-siege-holo-40` · checked 2026-12-23 · https://alt.xyz/itm/116f6b7c-6575-49de-b99d-853845e5e1f6/sold, https://alt.xyz/itm/7599cc63-a33c-4a7f-b4ea-ead9d9bbe60b/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-08 at $2,000
-- **PSA 9**: 4 sales, newest 2026-12-07 at $129
+- **PSA 10**: 14 sales, newest 2026-12-08 at $2,000
+- **PSA 9**: 15 sales, newest 2026-12-07 at $129
+- **PSA 8**: 11 sales, newest 2026-11-20 at $64
+- **PSA 7**: 7 sales, newest 2026-04-23 at $29
+- **PSA 5**: 1 sale, newest 2025-03-14 at $7
+- **PSA 3**: 1 sale, newest 2026-03-14 at $8
+- **CGC 10**: 1 sale, newest 2026-03-11 at $47
+- **CGC 9**: 1 sale, newest 2024-07-01 at $10
+- **CGC 8.5**: 2 sales, newest 2026-11-01 at $18
+- **CGC 8**: 1 sale, newest 2026-08-02 at $10
+- **CGC 7**: 1 sale, newest 2025-05-18 at $8
+- **CGC 6.5**: 1 sale, newest 2026-05-05 at $8
+- **CGC Authentic**: 2 sales, newest 2026-03-22 at $6
 
 ## 2016 Pokémon XY Steam Siege Holo Bisharp #64
 `bisharp-steam-siege-holo-64` · checked 2026-12-23 · https://alt.xyz/itm/5228b5b1-d12c-4fd5-9e52-0aea611f4096/sold, https://alt.xyz/itm/e225ac52-8f39-4180-a685-b879e5871d14/sold
