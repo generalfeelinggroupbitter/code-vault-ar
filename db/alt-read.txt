@@ -12765,3 +12765,8 @@ eevee-japanese-leafeon-vs-metagross-expert-deck-online-leafeon-deck-7 | ONEREAD-
 ursaring-japanese-legend-collection-1st-edition-reverse-holo-60 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 14 from Alt; pop 9 grades
 dialga-japanese-mewtwo-lv-collection-pack-10 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 36 from Alt; pop 14 grades
 tyranitar-unleashed-holo-88 | ONEREAD-DONE | 2026-12-22 | replaced 84 sales (last 12 months + Alt's span per grade) with 175 from Alt; pop 39 grades
+flygon-lv-x-japanese-bonds-to-end-of-time-holo-73 | MACHINE-FAIL | 2026-12-22 | no exact match in Alt search; Alt showed: 2008 Pokemon Bonds To the End of Time Japanese 1st Edition Holo Flygon Lv X #73 (x3)
+shaymin-japanese-stormfront-11 | MACHINE-FAIL | 2026-12-22 | no exact match in Alt search; Alt showed: 2008 Intense Fight In the Destroyed Sky Japanese Holo Shaymin #11
+gengar-lv-x-japanese-advent-of-arceus-holo-43 | MACHINE-FAIL | 2026-12-22 | no exact match in Alt search; Alt showed: 2009 Pokemon Advent of Arceus Japanese 1st Edition Holo Gengar Lv X #043 (x2) / 2009 Pokemon Advent of Arceus Japanese 1st Edition Holo Gengar Level X #43
+milotic-japanese-beat-of-frontier-34 | MACHINE-FAIL | 2026-12-22 | no exact match in Alt search; Alt showed: 2009 Pokemon Beat of the Frontier Japanese Holo 1st Edition Milotic #34
+umbreon-japanese-legend-promo-54 | MACHINE-FAIL | 2026-12-22 | no exact match in Alt search; Alt showed: nothing
