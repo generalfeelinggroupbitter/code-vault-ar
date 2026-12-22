@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 491650 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 491882 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -104373,18 +104373,39 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1**: 2 sales, newest 2026-10-28 at $270
 
 ## 2016 Pokémon XY Black Star Promo Ash Greninja Ex Box Ash Greninja Ex #XY133
-`ash-greninja-ex-star-promo-xy133` · checked 2026-12-22 · https://alt.xyz/itm/764faf3a-6d69-4453-bc71-9cad6f978855/sold, https://alt.xyz/itm/e000de2f-8cfc-40b1-ae99-081abad9005d/sold
+`ash-greninja-ex-star-promo-xy133` · checked 2026-12-23 · https://alt.xyz/itm/764faf3a-6d69-4453-bc71-9cad6f978855/sold, https://alt.xyz/itm/e000de2f-8cfc-40b1-ae99-081abad9005d/sold, https://alt.xyz/itm/f8cbad14-6ac9-4b88-b725-c274d6f304be/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-15 at $48,000
-- **PSA 9**: 4 sales, newest 2026-12-20 at $1,400
-- **PSA 8**: 16 sales, newest 2026-12-17 at $204
-- **PSA 7**: 9 sales, newest 2026-12-19 at $160
-- **PSA 4**: 1 sale, newest 2026-12-16 at $142
-- **PSA 1**: 2 sales, newest 2026-12-13 at $130
+- **PSA 10**: 10 sales, newest 2026-10-15 at $48,000
+- **PSA 9**: 14 sales, newest 2026-12-20 at $1,400
+- **PSA 8**: 15 sales, newest 2026-12-17 at $204
+- **PSA 7**: 14 sales, newest 2026-12-19 at $160
+- **PSA 6**: 15 sales, newest 2026-12-20 at $100
+- **PSA 5**: 15 sales, newest 2026-12-20 at $75
+- **PSA 4**: 15 sales, newest 2026-12-16 at $142
+- **PSA 3**: 10 sales, newest 2026-12-09 at $53
+- **PSA 2**: 3 sales, newest 2026-12-06 at $50
+- **PSA 1**: 16 sales, newest 2026-12-20 at $75
 - **CGC 10**: 1 sale, newest 2026-10-06 at $1,899
-- **CGC 8**: 2 sales, newest 2026-12-10 at $169
+- **CGC 9.5**: 1 sale, newest 2026-05-12 at $1,460
+- **CGC 8.5**: 6 sales, newest 2026-03-29 at $86
+- **CGC 8**: 8 sales, newest 2026-12-10 at $169
+- **CGC 7**: 2 sales, newest 2025-09-07 at $44
+- **BGS 9**: 2 sales, newest 2024-07-10 at $38
+- **BGS 8**: 1 sale, newest 2025-06-27 at $54
+- **BGS 3.5**: 1 sale, newest 2021-12-07 at $47
+- **BGS 7**: 1 sale, newest 2022-06-06 at $34
+- **CGC 4**: 4 sales, newest 2026-10-11 at $24
+- **CGC 5**: 5 sales, newest 2026-12-18 at $18
+- **CGC 5.5**: 1 sale, newest 2026-11-11 at $20
+- **CGC 6**: 1 sale, newest 2026-11-11 at $31
+- **CGC 6.5**: 2 sales, newest 2025-09-18 at $50
+- **CGC 7.5**: 4 sales, newest 2026-09-19 at $103
+- **CGC Authentic**: 5 sales, newest 2026-10-25 at $70
 - **PSA 1.5**: 1 sale, newest 2026-11-27 at $179
-- **PSA 8.5**: 3 sales, newest 2026-11-01 at $1,025
+- **PSA 8.5**: 5 sales, newest 2026-11-01 at $1,025
+- **PSA Authentic**: 4 sales, newest 2026-12-13 at $156
+- **SGC 5**: 1 sale, newest 2025-05-24 at $20
+- **SGC 7**: 1 sale, newest 2026-08-11 at $21
 
 ## 2016 Pokémon XY Black Star Promo Battle Heart Tins Magearna Ex #XY175
 `magearna-ex-star-promo-xy175` · checked 2026-12-22 · https://alt.xyz/itm/1bbd7bc4-21bb-4b51-8ea8-8d2fabbce6a0/sold
@@ -104856,19 +104877,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-11-11 at $203
 
 ## 2016 Pokémon XY Black Star Promo Super Premium Collection Mewtwo Ex #XY125
-`mewtwo-ex-star-promo-xy125` · checked 2026-12-22 · https://alt.xyz/itm/6ac07db9-8a09-4e8c-9210-adf51884daa3/sold
+`mewtwo-ex-star-promo-xy125` · checked 2026-12-23 · https://alt.xyz/itm/6ac07db9-8a09-4e8c-9210-adf51884daa3/sold, https://alt.xyz/itm/6e690a17-9768-4b88-bd92-1ba5420f10c0/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-13 at $13,200
-- **PSA 9**: 12 sales, newest 2026-12-20 at $1,000
-- **PSA 8**: 9 sales, newest 2026-12-16 at $400
-- **PSA 7**: 3 sales, newest 2026-12-12 at $400
-- **PSA 6**: 4 sales, newest 2026-12-17 at $180
-- **CGC 8.5**: 2 sales, newest 2026-10-25 at $208
-- **CGC 8**: 2 sales, newest 2026-12-20 at $120
+- **PSA 10**: 14 sales, newest 2026-12-13 at $13,200
+- **PSA 9**: 15 sales, newest 2026-12-20 at $1,000
+- **PSA 8**: 14 sales, newest 2026-12-16 at $400
+- **PSA 7**: 12 sales, newest 2026-12-12 at $400
+- **PSA 6**: 13 sales, newest 2026-12-17 at $180
+- **PSA 5**: 2 sales, newest 2026-11-25 at $88
+- **PSA 1**: 3 sales, newest 2026-11-14 at $72
+- **CGC 9**: 5 sales, newest 2026-05-07 at $230
+- **CGC 8.5**: 15 sales, newest 2026-10-25 at $208
+- **CGC 8**: 14 sales, newest 2026-11-16 at $200
 - **BGS 9.5**: 1 sale, newest 2026-12-17 at $2,045
-- **CGC 6**: 1 sale, newest 2026-11-29 at $168
-- **CGC 7.5**: 1 sale, newest 2026-11-13 at $200
-- **PSA 7.5**: 1 sale, newest 2026-10-29 at $275
+- **BGS 8.5**: 2 sales, newest 2026-08-04 at $320
+- **BGS 8**: 2 sales, newest 2026-04-26 at $136
+- **CGC 4.5**: 2 sales, newest 2026-11-21 at $75
+- **CGC 5.5**: 1 sale, newest 2026-11-01 at $75
+- **CGC 6**: 3 sales, newest 2026-11-29 at $168
+- **CGC 7.5**: 5 sales, newest 2026-11-13 at $200
+- **CGC Authentic**: 1 sale, newest 2026-08-23 at $1,525
+- **PSA 7.5**: 2 sales, newest 2026-10-29 at $275
+- **SGC 6**: 1 sale, newest 2025-10-08 at $45
+- **SGC 9**: 4 sales, newest 2025-08-31 at $88
 
 ## 2016 Pokémon XY Black Star Promo Three Pack Blister Holo Giratina #XY184
 `giratina-star-promo-holo-xy184` · checked 2026-12-23 · https://alt.xyz/itm/b478b047-8eaf-494b-968c-083b3b7bf0d6/sold, https://alt.xyz/itm/572928cb-4855-44cf-92b5-118c0fae0406/sold

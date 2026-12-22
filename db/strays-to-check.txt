@@ -3031,3 +3031,7 @@ giratina-star-promo-holo-xy184 | PSA 9 | $57 | 2026-03-18 | Alt-reported eBay (a
 giratina-star-promo-holo-xy184 | PSA 5 | $4 | 2026-03-15 | Alt-reported eBay (auction) | grade median $16 | OPEN
 giratina-star-promo-holo-xy184 | PSA 6 | $2 | 2024-05-31 | Alt-reported eBay (auction) | grade median $12 | OPEN
 giratina-star-promo-holo-xy184 | PSA 10 | $145 | 2021-04-27 | Alt-reported eBay (auction) | grade median $7,713 | OPEN
+mewtwo-ex-star-promo-xy125 | PSA 6 | $20 | 2024-01-14 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $165 | OPEN
+mewtwo-ex-star-promo-xy125 | PSA 10 | $580 | 2023-04-19 | Alt-reported eBay (best offer) | grade median $9,300 | OPEN
+mewtwo-ex-star-promo-xy125 | PSA 10 | $306 | 2023-03-16 | Alt-reported Goldin (auction) | grade median $9,300 | OPEN
+mewtwo-ex-star-promo-xy125 | PSA 10 | $288 | 2023-03-12 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $9,300 | OPEN
