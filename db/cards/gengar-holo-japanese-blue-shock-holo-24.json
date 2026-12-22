@@ -18,8 +18,8 @@
   {
    "d": "2026-12-10",
    "g": "PSA 10",
-   "usd": 989,
-   "v": "Alt-reported eBay (best offer)"
+   "usd": 1500,
+   "v": "Alt-reported Alt (auction)"
   },
   {
    "d": "2026-12-10",
@@ -30,8 +30,8 @@
   {
    "d": "2026-12-10",
    "g": "PSA 10",
-   "usd": 1500,
-   "v": "Alt-reported Alt (auction)"
+   "usd": 989,
+   "v": "Alt-reported eBay (best offer)"
   },
   {
    "d": "2026-11-11",
@@ -42,13 +42,13 @@
   {
    "d": "2026-10-07",
    "g": "PSA 10",
-   "usd": 465,
+   "usd": 1811,
    "v": "Alt-reported eBay (auction)"
   },
   {
    "d": "2026-10-07",
    "g": "PSA 10",
-   "usd": 1811,
+   "usd": 465,
    "v": "Alt-reported eBay (auction)"
   },
   {
@@ -56,14 +56,111 @@
    "g": "PSA 10",
    "usd": 1600,
    "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-08-23",
+   "g": "PSA 10",
+   "usd": 3000,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-08-19",
+   "g": "PSA 10",
+   "usd": 3250,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-08-07",
+   "g": "PSA 10",
+   "usd": 3000,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-07-16",
+   "g": "PSA 10",
+   "usd": 930,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-07-16",
+   "g": "PSA 9",
+   "usd": 131,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-07-16",
+   "g": "PSA 8",
+   "usd": 69,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-06-21",
+   "g": "PSA 10",
+   "usd": 405,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-04-29",
+   "g": "BGS 9.5",
+   "usd": 300,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-03-29",
+   "g": "PSA 10",
+   "usd": 891,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2024-12-25",
+   "g": "BGS 9.5",
+   "usd": 45,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2022-02-13",
+   "g": "PSA 9",
+   "usd": 39,
+   "v": "Alt-reported eBay (auction)"
   }
  ],
  "searched": [
   "Alt"
  ],
  "sources": [
-  "https://alt.xyz/itm/504d90a3-0690-45f5-a79f-31d272f025a5/sold"
+  "https://alt.xyz/itm/504d90a3-0690-45f5-a79f-31d272f025a5/sold",
+  "https://alt.xyz/itm/ede1280b-64e7-4c40-88e2-eacec0a6c35d/sold"
  ],
  "note": "Era sweep 2015 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
- "asOf": "2026-12-20"
+ "asOf": "2026-12-22",
+ "pop": [
+  [
+   "PSA 10",
+   50
+  ],
+  [
+   "PSA 9",
+   19
+  ],
+  [
+   "PSA 8",
+   2
+  ],
+  [
+   "PSA 7",
+   2
+  ],
+  [
+   "PSA 6",
+   1
+  ],
+  [
+   "BGS 9.5",
+   9
+  ],
+  [
+   "BGS 8.5",
+   1
+  ]
+ ]
 }
