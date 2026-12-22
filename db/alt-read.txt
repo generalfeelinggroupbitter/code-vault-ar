@@ -12133,3 +12133,5 @@ hoopa-japanese-promo-155 | ONEREAD-DONE | 2026-12-22 | replaced 159 sales (last 
 ditto-primal-clash-three-pack-blister-star-promo-holo-xy40 | ONEREAD-DONE | 2026-12-22 | replaced 50 sales (last 12 months + Alt's span per grade) with 112 from Alt; pop 21 grades
 giratina-ex-japanese-bandit-ring-91 | ONEREAD-DONE | 2026-12-22 | replaced 7 sales (last 12 months + Alt's span per grade) with 23 from Alt; pop 10 grades
 m-houndoom-ex-breakthrough-154 | ONEREAD-DONE | 2026-12-22 | replaced 61 sales (last 12 months + Alt's span per grade) with 168 from Alt; pop 34 grades
+raichu-breakthrough-50 | ONEREAD-DONE | 2026-12-22 | replaced 18 sales (last 12 months + Alt's span per grade) with 89 from Alt; pop 27 grades
+lugia-ex-ancient-origins-68 | ONEREAD-DONE | 2026-12-22 | replaced 43 sales (last 12 months + Alt's span per grade) with 155 from Alt; pop 36 grades

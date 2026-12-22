@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 466782 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 466965 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -96339,15 +96339,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 1 sale, newest 2026-05-18 at $90
 
 ## 2015 Pokémon XY Ancient Origins Lugia Ex #68
-`lugia-ex-ancient-origins-68` · checked 2026-12-20 · https://alt.xyz/itm/a571721d-411f-4b29-99cd-a6f57fca7377/sold
+`lugia-ex-ancient-origins-68` · checked 2026-12-22 · https://alt.xyz/itm/a571721d-411f-4b29-99cd-a6f57fca7377/sold, https://alt.xyz/itm/b828d2ab-aaa7-43aa-9d2a-992d41b0af3b/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-13 at $736
-- **PSA 9**: 14 sales, newest 2026-12-06 at $210
-- **PSA 8**: 7 sales, newest 2026-12-01 at $100
-- **PSA 7**: 3 sales, newest 2026-10-21 at $66
-- **PSA 6**: 1 sale, newest 2026-11-08 at $56
-- **CGC 10**: 1 sale, newest 2026-10-25 at $320
-- **CGC 9**: 1 sale, newest 2026-12-18 at $85
+- **PSA 10**: 14 sales, newest 2026-12-13 at $743
+- **PSA 9**: 16 sales, newest 2026-12-06 at $210
+- **PSA 8**: 16 sales, newest 2026-12-01 at $100
+- **PSA 7**: 16 sales, newest 2026-10-21 at $70
+- **PSA 6**: 16 sales, newest 2026-12-06 at $38
+- **PSA 5**: 7 sales, newest 2026-06-28 at $18
+- **PSA 4**: 2 sales, newest 2026-03-21 at $14
+- **PSA 3**: 1 sale, newest 2026-05-28 at $10
+- **PSA 2**: 2 sales, newest 2026-08-21 at $20
+- **PSA 1**: 4 sales, newest 2026-09-05 at $45
+- **CGC 10**: 7 sales, newest 2026-10-25 at $320
+- **CGC 9.5**: 4 sales, newest 2026-06-08 at $49
+- **CGC 9**: 5 sales, newest 2026-12-18 at $85
+- **CGC 8.5**: 11 sales, newest 2026-07-23 at $20
+- **CGC 8**: 15 sales, newest 2026-07-22 at $40
+- **CGC 7**: 3 sales, newest 2026-11-12 at $20
+- **BGS 9**: 1 sale, newest 2022-08-06 at $29
+- **BGS 5**: 1 sale, newest 2026-09-27 at $10
+- **BGS 7.5**: 2 sales, newest 2022-08-23 at $23
+- **CGC 5.5**: 2 sales, newest 2026-09-22 at $28
+- **CGC 6**: 1 sale, newest 2026-08-09 at $8
+- **CGC 6.5**: 1 sale, newest 2026-05-26 at $10
+- **CGC 7.5**: 5 sales, newest 2026-10-27 at $20
+- **CGC Authentic**: 3 sales, newest 2026-04-27 at $11
 
 ## 2015 Pokémon XY Ancient Origins Lugia Ex #94
 `lugia-ex-ancient-origins-94` · checked 2026-12-22 · https://alt.xyz/itm/2643b9e1-1855-4b49-aaec-bddd28007ebe/sold, https://alt.xyz/itm/e77769a2-3ddd-4b4d-968f-e48effdfbf83/sold
@@ -97765,13 +97782,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-12-03 at $56
 
 ## 2015 Pokémon XY Breakthrough Raichu #50
-`raichu-breakthrough-50` · checked 2026-12-20 · https://alt.xyz/itm/7eadff71-30f8-4b65-9688-3e056483627a/sold
+`raichu-breakthrough-50` · checked 2026-12-22 · https://alt.xyz/itm/7eadff71-30f8-4b65-9688-3e056483627a/sold, https://alt.xyz/itm/d0ec5d63-f51e-44f1-89e7-2e0f7fc86d8a/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-16 at $898
-- **PSA 9**: 2 sales, newest 2026-11-11 at $175
-- **PSA 7**: 2 sales, newest 2026-10-10 at $125
-- **CGC 10**: 4 sales, newest 2026-10-05 at $199
-- **CGC 9**: 2 sales, newest 2026-11-19 at $65
+- **PSA 10**: 15 sales, newest 2026-12-16 at $898
+- **PSA 9**: 16 sales, newest 2026-11-11 at $243
+- **PSA 8**: 15 sales, newest 2026-12-05 at $33
+- **PSA 7**: 8 sales, newest 2026-10-10 at $125
+- **PSA 6**: 6 sales, newest 2026-05-27 at $21
+- **PSA 5**: 2 sales, newest 2026-10-15 at $25
+- **CGC 10**: 8 sales, newest 2026-10-05 at $216
+- **CGC 9.5**: 1 sale, newest 2026-05-07 at $35
+- **CGC 9**: 6 sales, newest 2026-11-19 at $65
+- **CGC 8**: 1 sale, newest 2026-10-25 at $20
+- **CGC 7**: 2 sales, newest 2026-09-22 at $4
+- **BGS 9.5**: 2 sales, newest 2025-02-02 at $20
+- **CGC 3.5**: 1 sale, newest 2026-10-07 at $25
+- **CGC 6**: 2 sales, newest 2026-08-09 at $11
+- **CGC 7.5**: 1 sale, newest 2025-06-29 at $8
+- **CGC Pristine 10**: 2 sales, newest 2026-10-11 at $1,600
+- **SGC 9**: 1 sale, newest 2024-09-12 at $10
 
 ## 2015 Pokémon XY Breakthrough Reverse Foil Gengar #60
 `gengar-breakthrough-reverse-holo-60` · checked 2026-12-22 · https://alt.xyz/itm/0835f559-4800-4ef0-a780-6754f0a9287c/sold, https://alt.xyz/itm/2536535a-60d3-4076-9941-2a300e67dd34/sold
