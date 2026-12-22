@@ -12861,3 +12861,5 @@ charizard-japanese-expansion-20th-anniversary-collection-1st-edition-holo-11 | O
 charizard-evolutions-prerelease-holo-11 | ONEREAD-DONE | 2026-12-23 | replaced 40 sales (last 12 months + Alt's span per grade) with 127 from Alt; pop 27 grades
 snorlax-fates-collide-reverse-holo-77 | ONEREAD-DONE | 2026-12-23 | replaced 7 sales (last 12 months + Alt's span per grade) with 49 from Alt; pop 18 grades
 venusaur-ex-star-promo-xy123 | ONEREAD-DONE | 2026-12-23 | replaced 100 sales (last 12 months + Alt's span per grade) with 216 from Alt; pop 42 grades
+poncho-wearing-pikachu-japanese-special-box-promo-230 | ONEREAD-DONE | 2026-12-23 | replaced 50 sales (last 12 months + Alt's span per grade) with 160 from Alt; pop 40 grades
+raichu-evolutions-holo-36 | ONEREAD-DONE | 2026-12-23 | replaced 6 sales (last 12 months + Alt's span per grade) with 195 from Alt; pop 35 grades

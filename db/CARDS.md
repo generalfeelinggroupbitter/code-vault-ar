@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 494576 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 494875 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -105804,11 +105804,42 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 1 sale, newest 2026-12-12 at $350
 
 ## 2016 Pokémon XY Evolutions Holo Raichu #36
-`raichu-evolutions-holo-36` · checked 2026-12-22 · https://alt.xyz/itm/92d01918-79cb-4975-b1f9-a8a9423997d7/sold
+`raichu-evolutions-holo-36` · checked 2026-12-23 · https://alt.xyz/itm/92d01918-79cb-4975-b1f9-a8a9423997d7/sold, https://alt.xyz/itm/1dc5d942-a936-4a54-ac63-bb64247b4870/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-26 at $18,000
-- **PSA 9**: 1 sale, newest 2026-12-05 at $255
-- **CGC 10**: 2 sales, newest 2026-12-02 at $165
+- **PSA 10**: 15 sales, newest 2026-11-26 at $18,000
+- **PSA 9**: 13 sales, newest 2026-12-08 at $90
+- **PSA 8**: 16 sales, newest 2026-12-21 at $41
+- **PSA 7**: 16 sales, newest 2026-12-15 at $21
+- **PSA 6**: 14 sales, newest 2026-08-29 at $15
+- **PSA 5**: 2 sales, newest 2026-03-26 at $11
+- **PSA 4**: 2 sales, newest 2026-01-26 at $8
+- **PSA 3**: 1 sale, newest 2026-02-08 at $15
+- **PSA 1**: 1 sale, newest 2026-02-02 at $41
+- **CGC 10**: 12 sales, newest 2026-12-17 at $103
+- **CGC 9.5**: 10 sales, newest 2026-12-20 at $32
+- **CGC 9**: 15 sales, newest 2026-12-07 at $35
+- **CGC 8.5**: 14 sales, newest 2026-12-13 at $16
+- **CGC 8**: 10 sales, newest 2026-09-12 at $13
+- **CGC 7**: 1 sale, newest 2026-06-29 at $8
+- **BGS 9.5**: 4 sales, newest 2025-12-24 at $75
+- **BGS 9**: 12 sales, newest 2023-10-31 at $30
+- **BGS 8.5**: 1 sale, newest 2025-06-18 at $50
+- **BGS 8**: 1 sale, newest 2022-05-27 at $6
+- **BGS 7.5**: 3 sales, newest 2024-09-11 at $11
+- **CGC 4.5**: 1 sale, newest 2025-02-18 at $6
+- **CGC 5.5**: 1 sale, newest 2026-02-15 at $10
+- **CGC 6.5**: 1 sale, newest 2025-03-09 at $16
+- **CGC 7.5**: 8 sales, newest 2026-10-04 at $20
+- **CGC Authentic**: 3 sales, newest 2026-10-16 at $8
+- **CGC Pristine 10**: 1 sale, newest 2025-03-30 at $799
+- **PSA 8.5**: 4 sales, newest 2026-09-11 at $25
+- **SGC 5**: 1 sale, newest 2024-04-02 at $9
+- **SGC 8**: 1 sale, newest 2024-08-15 at $8
+- **SGC 8.5**: 3 sales, newest 2025-11-12 at $20
+- **SGC 9**: 1 sale, newest 2026-09-19 at $249
+- **SGC 9.5**: 1 sale, newest 2025-03-19 at $30
+- **TAG 7.5**: 4 sales, newest 2026-12-03 at $16
+- **TAG 8.5**: 2 sales, newest 2026-10-08 at $10
 
 ## 2016 Pokémon XY Evolutions Holo Slowbro Ex #26
 `slowbro-ex-evolutions-holo-26` · checked 2026-12-22 · https://alt.xyz/itm/95ebe332-a6da-4b9a-9f38-931c6905f5f6/sold
@@ -107222,17 +107253,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 2 sales, newest 2025-11-06 at $1,721
 
 ## 2016 Pokémon XY Special Box Promo Japanese Rayquaza Poncho Wearing Pikachu Box Poncho Wearing Pikachu #230
-`poncho-wearing-pikachu-japanese-special-box-promo-230` · checked 2026-12-22 · https://alt.xyz/itm/8d4e51a1-115b-45c4-863c-8bddcabe4259/sold
+`poncho-wearing-pikachu-japanese-special-box-promo-230` · checked 2026-12-23 · https://alt.xyz/itm/8d4e51a1-115b-45c4-863c-8bddcabe4259/sold, https://alt.xyz/itm/b316f7a9-b7f5-46a3-b40a-0eacbfe131b8/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-21 at $13,800
-- **PSA 9**: 16 sales, newest 2026-12-20 at $5,800
-- **PSA 8**: 7 sales, newest 2026-11-29 at $4,200
-- **PSA 6**: 1 sale, newest 2026-10-04 at $5,500
-- **CGC 10**: 3 sales, newest 2026-12-17 at $6,650
-- **CGC 9.5**: 1 sale, newest 2026-12-04 at $4,983
-- **BGS 10**: 2 sales, newest 2026-11-15 at $12,600
-- **BGS 9.5**: 3 sales, newest 2026-11-15 at $8,025
-- **BGS 8.5**: 1 sale, newest 2026-10-08 at $4,896
+- **PSA 10**: 16 sales, newest 2026-12-17 at $14,400
+- **PSA 9**: 12 sales, newest 2026-12-20 at $6,400
+- **PSA 8**: 15 sales, newest 2026-11-29 at $4,200
+- **PSA 7**: 11 sales, newest 2026-09-22 at $5,780
+- **PSA 6**: 14 sales, newest 2026-10-04 at $5,500
+- **PSA 5**: 7 sales, newest 2026-04-25 at $3,750
+- **PSA 4**: 2 sales, newest 2026-02-15 at $2,225
+- **PSA 2**: 1 sale, newest 2026-07-25 at $4,000
+- **PSA 1**: 3 sales, newest 2026-07-19 at $3,850
+- **CGC 10**: 13 sales, newest 2026-12-17 at $6,650
+- **CGC 9.5**: 2 sales, newest 2026-12-04 at $4,983
+- **CGC 9**: 2 sales, newest 2026-05-14 at $6,123
+- **BGS 10**: 15 sales, newest 2026-11-15 at $12,600
+- **BGS 9.5**: 15 sales, newest 2026-11-15 at $8,025
+- **BGS 9**: 7 sales, newest 2026-05-03 at $5,520
+- **BGS 8.5**: 3 sales, newest 2026-10-08 at $4,896
+- **BGS Black Label 10**: 2 sales, newest 2024-03-12 at $14,827
+- **CGC Authentic**: 1 sale, newest 2025-08-31 at $1,950
+- **CGC Pristine 10**: 10 sales, newest 2026-12-13 at $12,800
+- **PSA 8.5**: 1 sale, newest 2026-09-13 at $5,280
+- **PSA Authentic**: 5 sales, newest 2026-09-30 at $5,000
+- **SGC 10**: 1 sale, newest 2022-05-09 at $836
+- **SGC 9**: 1 sale, newest 2025-11-06 at $1,670
+- **SGC 9.5**: 1 sale, newest 2025-09-12 at $4,000
 
 ## 2016 Pokémon XY Starter Pack Japanese Articuno #017
 `articuno-japanese-starter-pack-17` · checked 2026-12-22 · https://alt.xyz/itm/c003c7e7-1854-447b-a848-b7f889823829/sold
