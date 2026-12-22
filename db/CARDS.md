@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 463930 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 463970 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -96668,12 +96668,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-10-30 at $100
 
 ## 2015 Pokémon XY Bandit Ring Japanese 1st Edition Hoopa Ex #87
-`hoopa-ex-japanese-bandit-ring-1st-edition-87` · checked 2026-12-20 · https://alt.xyz/itm/81659c6a-620f-4126-87b1-1111444272a3/sold
+`hoopa-ex-japanese-bandit-ring-1st-edition-87` · checked 2026-12-22 · https://alt.xyz/itm/81659c6a-620f-4126-87b1-1111444272a3/sold, https://alt.xyz/itm/f5b77f47-1a2f-4377-9ded-98d2dc5f8aea/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-16 at $510
-- **PSA 9**: 3 sales, newest 2026-12-03 at $199
+- **PSA 10**: 14 sales, newest 2026-10-16 at $510
+- **PSA 9**: 15 sales, newest 2026-12-03 at $199
+- **PSA 8**: 2 sales, newest 2026-05-19 at $101
 - **CGC 9.5**: 1 sale, newest 2026-10-28 at $89
-- **BBlack Label 10**: 1 sale, newest 2026-10-08 at $4,272
+- **BGS Black Label 10**: 1 sale, newest 2026-10-08 at $4,272
 
 ## 2015 Pokémon XY Bandit Ring Japanese 1st Edition M Tyranitar Ex #90
 `m-tyranitar-ex-japanese-bandit-ring-1st-edition-90` · checked 2026-12-20 · https://alt.xyz/itm/440c6ce3-cc18-474c-8529-9f2df428911b/sold
@@ -98143,11 +98144,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-09-29 at $255
 
 ## 2015 Pokémon XY Emerald Break Japanese Rayquaza Ex #85
-`rayquaza-ex-japanese-emerald-break-85` · checked 2026-12-20 · https://alt.xyz/itm/2be53b0e-a2d8-48d9-93d3-e384a9322a11/sold
+`rayquaza-ex-japanese-emerald-break-85` · checked 2026-12-22 · https://alt.xyz/itm/2be53b0e-a2d8-48d9-93d3-e384a9322a11/sold, https://alt.xyz/itm/63c8f637-b1cb-49de-b1c3-980096eb725c/sold
 
-- **PSA 10**: 14 sales, newest 2026-12-06 at $2,205
-- **PSA 9**: 1 sale, newest 2026-12-14 at $474
-- **PSA 7**: 1 sale, newest 2026-09-24 at $799
+- **PSA 10**: 15 sales, newest 2026-12-06 at $2,205
+- **PSA 9**: 9 sales, newest 2026-12-14 at $474
+- **PSA 8**: 3 sales, newest 2026-02-07 at $126
+- **PSA 7**: 2 sales, newest 2026-09-24 at $799
+- **CGC 8.5**: 1 sale, newest 2026-05-10 at $305
+- **BGS 9.5**: 1 sale, newest 2023-10-14 at $270
 
 ## 2015 Pokémon XY Fire Lightning Battle Strength Set Ninetales Ex #193XYP
 `ninetales-ex-fire-lightning-battle-strength-set-193` · checked 2026-12-20 · https://alt.xyz/itm/68be7aa4-7c21-4d7b-b581-a8516f9e2f31/sold
