@@ -14,15 +14,33 @@
  "certs": {},
  "sales": [
   {
-   "d": "2026-11-19",
-   "g": "PSA 10",
-   "usd": 195,
-   "v": "Alt-reported eBay (best offer)"
+   "d": "2026-10-25",
+   "g": "CGC 8.5",
+   "usd": 11,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
   },
   {
-   "d": "2026-10-30",
-   "g": "PSA 10",
-   "usd": 100,
+   "d": "2026-10-15",
+   "g": "CGC Authentic",
+   "usd": 8,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-10-04",
+   "g": "CGC Pristine 10",
+   "usd": 62,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-08-17",
+   "g": "CGC Pristine 10",
+   "usd": 94,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-02-15",
+   "g": "CGC Pristine 10",
+   "usd": 47,
    "v": "Alt-reported eBay (best offer)"
   }
  ],
@@ -30,8 +48,35 @@
   "Alt"
  ],
  "sources": [
-  "https://alt.xyz/itm/5876f8d5-5908-4450-b4af-56276abf4eff/sold"
+  "https://alt.xyz/itm/5876f8d5-5908-4450-b4af-56276abf4eff/sold",
+  "https://alt.xyz/itm/f4292beb-ecb0-4706-8489-5edc705f102f/sold"
  ],
  "note": "Era sweep 2015 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
- "asOf": "2026-12-20"
+ "asOf": "2026-12-22",
+ "pop": [
+  [
+   "CGC 10",
+   1
+  ],
+  [
+   "CGC 9.5",
+   2
+  ],
+  [
+   "CGC 8.5",
+   1
+  ],
+  [
+   "CGC 8",
+   1
+  ],
+  [
+   "CGC Authentic",
+   2
+  ],
+  [
+   "CGC Pristine 10",
+   3
+  ]
+ ]
 }

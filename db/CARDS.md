@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 475873 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 475894 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -95463,9 +95463,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-10-04 at $103
 
 ## 2015 Pokémon Emerald Break 1st Edition Japanese Beautifly #5
-`beautifly-japanese-emerald-break-1st-edition-5` · checked 2026-12-20 · https://alt.xyz/itm/5876f8d5-5908-4450-b4af-56276abf4eff/sold
+`beautifly-japanese-emerald-break-1st-edition-5` · checked 2026-12-22 · https://alt.xyz/itm/5876f8d5-5908-4450-b4af-56276abf4eff/sold, https://alt.xyz/itm/f4292beb-ecb0-4706-8489-5edc705f102f/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-19 at $195
+- **CGC 8.5**: 1 sale, newest 2026-10-25 at $11
+- **CGC Authentic**: 1 sale, newest 2026-10-15 at $8
+- **CGC Pristine 10**: 3 sales, newest 2026-10-04 at $62
 
 ## 2015 Pokémon Emerald Break 1st Edition Japanese Deoxys #29
 `deoxys-japanese-emerald-break-1st-edition-29` · checked 2026-12-22 · https://alt.xyz/itm/1e48804f-f281-4f30-8626-0ca880dc9a84/sold, https://alt.xyz/itm/1027e3a2-880d-41f9-98db-b42bb2de7dba/sold
@@ -95578,9 +95580,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-18 at $86
 
 ## 2015 Pokémon Emerald Break 1st Edition Japanese Wally #89
-`wally-japanese-emerald-break-1st-edition-89` · checked 2026-12-20 · https://alt.xyz/itm/ff91042c-09fb-4bc2-ad09-5956ab75b3fc/sold
+`wally-japanese-emerald-break-1st-edition-89` · checked 2026-12-22 · https://alt.xyz/itm/ff91042c-09fb-4bc2-ad09-5956ab75b3fc/sold, https://alt.xyz/itm/63c07fc4-866a-45f4-80af-057f45b6cb1b/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-01 at $105
+- **PSA 10**: 15 sales, newest 2026-11-01 at $105
+- **PSA 9**: 2 sales, newest 2026-04-08 at $111
+- **CGC 10**: 1 sale, newest 2026-04-12 at $63
+- **CGC 8.5**: 1 sale, newest 2024-08-05 at $40
+- **BGS 9**: 1 sale, newest 2023-09-09 at $156
 
 ## 2015 Pokémon Emerald Break 1st Edition Japanese Winona #88
 `winona-japanese-emerald-break-1st-edition-88` · checked 2026-12-22 · https://alt.xyz/itm/29419a69-6142-4593-84b7-f5ec126c0897/sold, https://alt.xyz/itm/16e85472-0923-47c2-9f6e-2ce80b3e8df7/sold
