@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 472541 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 472589 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -94384,12 +94384,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-10-04 at $63
 
 ## 2015 Bandit Ring - Xy7 Japanese 1st Edition Super Rare M Ampharos Ex #86
-`m-ampharos-ex-japanese-bandit-ring-xy7-1st-edition-86` · checked 2026-12-20 · https://alt.xyz/itm/d1652e58-0eed-40e7-8eda-e01fa1d90605/sold
+`m-ampharos-ex-japanese-bandit-ring-xy7-1st-edition-86` · checked 2026-12-22 · https://alt.xyz/itm/d1652e58-0eed-40e7-8eda-e01fa1d90605/sold, https://alt.xyz/itm/bcd90d76-d1c2-4322-b472-9e8c80a1dbc5/sold
 
-- **PSA 10**: 10 sales, newest 2026-12-11 at $350
-- **PSA 9**: 1 sale, newest 2026-10-20 at $153
+- **PSA 10**: 16 sales, newest 2026-12-11 at $350
+- **PSA 9**: 6 sales, newest 2026-10-20 at $153
+- **PSA 8**: 2 sales, newest 2025-10-05 at $47
 - **PSA 7**: 1 sale, newest 2026-10-09 at $56
+- **PSA 6**: 1 sale, newest 2025-06-03 at $70
+- **CGC 10**: 1 sale, newest 2025-11-28 at $200
 - **CGC 9**: 1 sale, newest 2026-09-27 at $110
+- **CGC 8.5**: 1 sale, newest 2025-10-12 at $29
+- **CGC 8**: 3 sales, newest 2026-06-05 at $120
 
 ## 2015 Bandit Ring - Xy7 Japanese Hoopa Ex #36
 `hoopa-ex-japanese-bandit-ring-xy7-36` · checked 2026-12-20 · https://alt.xyz/itm/5fbbac2e-5676-449b-bacc-4a33efd59161/sold
@@ -96059,10 +96064,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-11-15 at $58
 
 ## 2015 Pokémon Red Flash 1st Edition Japanese M Houndoom Ex #61
-`m-houndoom-ex-japanese-red-flash-1st-edition-61` · checked 2026-12-20 · https://alt.xyz/itm/ed3550ac-1909-45b8-af35-71456bcaa694/sold
+`m-houndoom-ex-japanese-red-flash-1st-edition-61` · checked 2026-12-22 · https://alt.xyz/itm/ed3550ac-1909-45b8-af35-71456bcaa694/sold, https://alt.xyz/itm/b52d4972-1775-40bf-9f1b-5eb8b584a801/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-13 at $326
-- **PSA 9**: 4 sales, newest 2026-10-18 at $98
+- **PSA 10**: 16 sales, newest 2026-12-13 at $326
+- **PSA 9**: 16 sales, newest 2026-10-18 at $98
+- **PSA 8**: 1 sale, newest 2025-05-17 at $25
+- **PSA 7**: 1 sale, newest 2025-10-08 at $68
+- **PSA 5**: 1 sale, newest 2026-06-19 at $100
+- **CGC 10**: 2 sales, newest 2026-01-05 at $290
+- **CGC 9.5**: 1 sale, newest 2025-08-11 at $79
+- **BGS 9.5**: 1 sale, newest 2025-12-21 at $104
 
 ## 2015 Pokémon Red Flash 1st Edition Japanese Magneton #24
 `magneton-japanese-red-flash-1st-edition-24` · checked 2026-12-20 · https://alt.xyz/itm/f33ac888-ab1b-4be2-984e-441505bbceb7/sold
