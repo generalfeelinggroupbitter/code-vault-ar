@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 478525 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 478555 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -95288,9 +95288,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-10-10 at $80
 
 ## 2015 Pokémon Blue Shock Japanese 1st Edition M Glalie Ex #15
-`m-glalie-ex-japanese-blue-shock-1st-edition-15` · checked 2026-12-20 · https://alt.xyz/itm/60e1a67c-35c8-41a9-a87a-3e71d5350ced/sold
+`m-glalie-ex-japanese-blue-shock-1st-edition-15` · checked 2026-12-22 · https://alt.xyz/itm/60e1a67c-35c8-41a9-a87a-3e71d5350ced/sold, https://alt.xyz/itm/a90d634c-6189-4565-bb63-49db675563e7/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-18 at $100
+- **PSA 10**: 16 sales, newest 2026-12-18 at $100
+- **PSA 9**: 3 sales, newest 2026-07-30 at $44
+- **PSA 8**: 1 sale, newest 2026-07-16 at $23
+- **CGC 10**: 2 sales, newest 2026-02-21 at $40
+- **CGC Pristine 10**: 2 sales, newest 2026-08-09 at $45
 
 ## 2015 Pokémon Blue Shock Japanese 1st Edition M Glalie Ex #61
 `m-glalie-ex-japanese-blue-shock-1st-edition-61` · checked 2026-12-22 · https://alt.xyz/itm/d63086a2-c09f-4a9c-b447-1343f18c95e5/sold, https://alt.xyz/itm/95d8bd0f-66d7-4c8b-b564-6baf61e15cda/sold
@@ -97001,9 +97005,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-09-12 at $49
 
 ## 2015 Pokémon XY 8 Blue Shock First Edition Japanese Xerneas #44
-`xerneas-japanese-8-blue-shock-first-44` · checked 2026-12-20 · https://alt.xyz/itm/40ca1e7e-4564-48fb-84c1-748111c61c85/sold
+`xerneas-japanese-8-blue-shock-first-44` · checked 2026-12-22 · https://alt.xyz/itm/40ca1e7e-4564-48fb-84c1-748111c61c85/sold, https://alt.xyz/itm/c89d9f5f-857e-430b-9cec-2846bce08020/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-08 at $79
+- **PSA 10**: 13 sales, newest 2026-11-08 at $79
+- **PSA 8**: 1 sale, newest 2026-08-03 at $14
+- **CGC 10**: 1 sale, newest 2026-10-11 at $12
+- **CGC 9**: 1 sale, newest 2026-10-25 at $10
 
 ## 2015 Pokémon XY 8 Blue Shock First Edition Japanese Zoroark #36
 `zoroark-japanese-8-blue-shock-first-36` · checked 2026-12-22 · https://alt.xyz/itm/5ca92b74-2751-419f-a6d0-0113afca90f1/sold, https://alt.xyz/itm/80e5a105-0524-49f7-bf5f-487a93b027ab/sold

@@ -12510,3 +12510,5 @@ froakie-japanese-concept-pack-legendary-shine-collection-1st-edition-6 | ONEREAD
 kyurem-ex-japanese-bandit-ring-1st-edition-25 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 22 from Alt; pop 13 grades
 togepi-japanese-emerald-break-36 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 7 from Alt; pop 6 grades
 mewtwo-ex-battle-arena-decks-vs-darkrai-54 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 13 from Alt; pop 10 grades
+m-glalie-ex-japanese-blue-shock-1st-edition-15 | ONEREAD-DONE | 2026-12-22 | replaced 7 sales (last 12 months + Alt's span per grade) with 24 from Alt; pop 13 grades
+xerneas-japanese-8-blue-shock-first-44 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 7 grades
