@@ -12790,3 +12790,5 @@ machamp-star-promo-staff-xy13 | ONEREAD-DONE | 2026-12-23 | replaced 6 sales (la
 eevee-reverse-furious-fists-reverse-holo-80 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 24 from Alt; pop 8 grades
 white-kyurem-star-promo-xy81 | ONEREAD-DONE | 2026-12-23 | replaced 26 sales (last 12 months + Alt's span per grade) with 75 from Alt; pop 26 grades
 mewtwo-ex-breakthrough-164 | ONEREAD-DONE | 2026-12-23 | replaced 101 sales (last 12 months + Alt's span per grade) with 232 from Alt; pop 41 grades
+mewtwo-ex-japanese-red-flash-27 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 7 from Alt; pop 3 grades
+entei-japanese-bandit-ring-1st-edition-15 | ONEREAD-DONE | 2026-12-23 | replaced 11 sales (last 12 months + Alt's span per grade) with 38 from Alt; pop 8 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 490780 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 490812 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -95125,10 +95125,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 16 sales, newest 2026-12-11 at $62
 
 ## 2015 Pokémon Bandit Ring 1st Edition Japanese Entei #15
-`entei-japanese-bandit-ring-1st-edition-15` · checked 2026-12-20 · https://alt.xyz/itm/699c2933-1817-4fed-9c71-4153e1aad788/sold
+`entei-japanese-bandit-ring-1st-edition-15` · checked 2026-12-23 · https://alt.xyz/itm/699c2933-1817-4fed-9c71-4153e1aad788/sold, https://alt.xyz/itm/f1a599b3-990a-4bb7-b588-002e22c71aa6/sold
 
-- **PSA 10**: 10 sales, newest 2026-11-24 at $232
-- **PSA 9**: 1 sale, newest 2026-10-09 at $80
+- **PSA 10**: 16 sales, newest 2026-11-24 at $232
+- **PSA 9**: 16 sales, newest 2026-12-06 at $33
+- **PSA 8**: 3 sales, newest 2026-04-01 at $40
+- **PSA 6**: 1 sale, newest 2026-08-31 at $23
+- **PSA Authentic**: 2 sales, newest 2026-09-24 at $375
 
 ## 2015 Pokémon Bandit Ring 1st Edition Japanese Flareon #13
 `flareon-japanese-bandit-ring-1st-edition-13` · checked 2026-12-22 · https://alt.xyz/itm/62e197ea-789b-44c9-b725-6c5d7873d528/sold, https://alt.xyz/itm/774f6d2b-6ee8-4e91-89ea-758c41ab3368/sold
@@ -96584,9 +96587,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2025-07-22 at $24
 
 ## 2015 Pokémon Japanese XY Red Flash Mewtwo Ex #27
-`mewtwo-ex-japanese-red-flash-27` · checked 2026-12-20 · https://alt.xyz/itm/bd8ba1af-74e0-43b1-b12c-42e384a8976d/sold
+`mewtwo-ex-japanese-red-flash-27` · checked 2026-12-23 · https://alt.xyz/itm/bd8ba1af-74e0-43b1-b12c-42e384a8976d/sold, https://alt.xyz/itm/740e37ed-3621-4d24-8b01-934b69f40902/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-15 at $300
+- **PSA 10**: 5 sales, newest 2026-11-15 at $300
+- **PSA 9**: 2 sales, newest 2026-03-14 at $51
 
 ## 2015 Pokémon Korean XY Promo 2015 Korean World Championships Point Exchange Prize Full Art/Steven #58
 `full-art-steven-korean-promo-58` · checked 2026-12-22 · https://alt.xyz/itm/1056ea07-ca29-45ec-905b-26c5a1177c8e/sold, https://alt.xyz/itm/113b9d66-1d94-4d07-85f2-252764a17dcd/sold
