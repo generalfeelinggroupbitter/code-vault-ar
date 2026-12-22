@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 477152 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 477189 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -94921,9 +94921,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-10 at $55
 
 ## 2015 Pokémon Bandit Ring 1st Edition Japanese Sableye #44
-`sableye-japanese-bandit-ring-1st-edition-44` · checked 2026-12-20 · https://alt.xyz/itm/6c4d7479-5204-484e-802c-a6e24958feff/sold
+`sableye-japanese-bandit-ring-1st-edition-44` · checked 2026-12-22 · https://alt.xyz/itm/6c4d7479-5204-484e-802c-a6e24958feff/sold, https://alt.xyz/itm/f5a5a30a-d2eb-4fe6-8558-f39b2b409901/sold
 
-- **PSA 10**: 11 sales, newest 2026-11-20 at $60
+- **PSA 10**: 16 sales, newest 2026-11-20 at $60
+- **PSA 9**: 2 sales, newest 2026-06-28 at $46
+- **PSA 8**: 1 sale, newest 2026-10-25 at $18
+- **CGC 10**: 2 sales, newest 2026-02-02 at $19
+- **CGC 9**: 3 sales, newest 2026-10-11 at $12
+- **CGC Authentic**: 3 sales, newest 2026-10-10 at $12
+- **CGC Pristine 10**: 5 sales, newest 2026-09-27 at $55
 
 ## 2015 Pokémon Bandit Ring 1st Edition Japanese Tyranitar Spirit Link #75
 `tyranitar-spirit-link-japanese-bandit-ring-1st-edition-75` · checked 2026-12-20 · https://alt.xyz/itm/2c1790bc-2c78-46ba-a012-a7fdb9ea0bdf/sold
@@ -97881,9 +97887,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-05-06 at $3,800
 
 ## 2015 Pokémon XY Bandit Ring Japanese 1st Edition Sceptile Ex #008
-`sceptile-ex-japanese-bandit-ring-1st-edition-8` · checked 2026-12-20 · https://alt.xyz/itm/a320a9f6-a2e4-445b-bc47-3007c09c6e73/sold
+`sceptile-ex-japanese-bandit-ring-1st-edition-8` · checked 2026-12-22 · https://alt.xyz/itm/a320a9f6-a2e4-445b-bc47-3007c09c6e73/sold, https://alt.xyz/itm/3110421f-2938-4e3d-9d10-60f9a466eecc/sold
 
-- **PSA 10**: 9 sales, newest 2026-12-14 at $142
+- **PSA 10**: 16 sales, newest 2026-12-20 at $74
+- **PSA 9**: 4 sales, newest 2026-06-17 at $43
+- **PSA 8**: 3 sales, newest 2026-04-23 at $20
+- **PSA 6**: 1 sale, newest 2026-04-02 at $11
+- **PSA 5**: 1 sale, newest 2025-10-18 at $11
 
 ## 2015 Pokémon XY Bandit Ring Japanese 1st Edition Tyranitar Ex #89
 `tyranitar-ex-japanese-bandit-ring-1st-edition-89` · checked 2026-12-22 · https://alt.xyz/itm/ed56fcc4-a925-493d-a567-14fa8d79c7aa/sold, https://alt.xyz/itm/046ad664-f504-414e-9c76-d76e61e2ecb0/sold
