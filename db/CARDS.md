@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 465973 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 466027 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -94550,9 +94550,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-10-13 at $180
 
 ## 2015 Origins Pokémon XY Ancient Reverse Foil Golurk #35
-`golurk-origins-reverse-holo-35` · checked 2026-12-20 · https://alt.xyz/itm/4d0bfc04-27a6-4774-aec0-6bae7046cc9a/sold
+`golurk-origins-reverse-holo-35` · checked 2026-12-22 · https://alt.xyz/itm/4d0bfc04-27a6-4774-aec0-6bae7046cc9a/sold, https://alt.xyz/itm/e50ff354-4582-4dac-ac7c-52b402823c16/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-06 at $2,750
+- **PSA 10**: 11 sales, newest 2026-10-06 at $2,750
+- **PSA 9**: 6 sales, newest 2025-12-30 at $30
+- **PSA 8**: 1 sale, newest 2026-06-14 at $25
+- **CGC 9.5**: 1 sale, newest 2026-11-25 at $35
+- **CGC 9**: 3 sales, newest 2026-09-13 at $11
+- **CGC 8.5**: 1 sale, newest 2025-03-18 at $10
+- **CGC 8**: 1 sale, newest 2024-11-21 at $3
+- **CGC 7.5**: 1 sale, newest 2026-06-24 at $5
 
 ## 2015 Origins Pokémon XY Ancient Reverse Foil Registeel #51
 `registeel-origins-reverse-holo-51` · checked 2026-12-20 · https://alt.xyz/itm/46a36736-d22d-409f-b67e-7eaa043785a3/sold
@@ -99108,14 +99115,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 2 sales, newest 2026-10-20 at $117
 
 ## 2015 Pokémon XY Rage of the Broken Heavens Japanese 1st Edition Gyarados Ex #89
-`gyarados-ex-japanese-rage-of-broken-heavens-1st-edition-89` · checked 2026-12-20 · https://alt.xyz/itm/05d8bf4e-43b0-4b55-94f3-a8fb719ea0d4/sold
+`gyarados-ex-japanese-rage-of-broken-heavens-1st-edition-89` · checked 2026-12-22 · https://alt.xyz/itm/05d8bf4e-43b0-4b55-94f3-a8fb719ea0d4/sold, https://alt.xyz/itm/9860231e-19c5-4ba1-be96-e49b2d2fd17c/sold
 
-- **PSA 10**: 16 sales, newest 2026-11-28 at $1,325
-- **PSA 9**: 4 sales, newest 2026-12-13 at $435
-- **PSA 8**: 1 sale, newest 2026-11-24 at $219
+- **PSA 10**: 16 sales, newest 2026-12-20 at $1,564
+- **PSA 9**: 16 sales, newest 2026-12-13 at $435
+- **PSA 8**: 5 sales, newest 2026-11-24 at $219
+- **PSA 7**: 1 sale, newest 2023-03-23 at $63
 - **PSA 6**: 1 sale, newest 2026-11-30 at $233
-- **CGC 8.5**: 1 sale, newest 2026-10-18 at $240
+- **PSA 5**: 1 sale, newest 2024-03-24 at $45
+- **CGC 10**: 3 sales, newest 2025-03-30 at $243
+- **CGC 9**: 1 sale, newest 2026-02-26 at $275
+- **CGC 8.5**: 2 sales, newest 2026-10-18 at $240
+- **CGC 8**: 1 sale, newest 2025-05-25 at $103
 - **CGC 7**: 1 sale, newest 2026-11-23 at $123
+- **BGS 10**: 1 sale, newest 2026-08-19 at $2,550
+- **CGC 7.5**: 1 sale, newest 2025-03-20 at $120
+- **CGC Pristine 10**: 5 sales, newest 2026-12-17 at $1,346
 
 ## 2015 Pokémon XY Rage of the Broken Heavens Japanese 1st Edition Holo Meganium #003
 `meganium-japanese-rage-of-broken-heavens-1st-edition-holo-3` · checked 2026-12-20 · https://alt.xyz/itm/6df18167-f59f-400a-8beb-e87b9d7c2912/sold

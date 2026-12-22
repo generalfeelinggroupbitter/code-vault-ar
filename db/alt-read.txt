@@ -12117,3 +12117,5 @@ m-sceptile-ex-ancient-origins-85 | ONEREAD-DONE | 2026-12-22 | replaced 61 sales
 team-aquas-kyogre-ex-japanese-double-crisis-1st-edition-6 | ONEREAD-DONE | 2026-12-22 | replaced 49 sales (last 12 months + Alt's span per grade) with 135 from Alt; pop 38 grades
 marowak-break-breakthrough-error-79 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 10 from Alt; pop 6 grades
 pikachu-japanese-promo | ONEREAD-DONE | 2026-12-22 | replaced 27 sales (last 12 months + Alt's span per grade) with 93 from Alt; pop 26 grades
+gyarados-ex-japanese-rage-of-broken-heavens-1st-edition-89 | ONEREAD-DONE | 2026-12-22 | replaced 24 sales (last 12 months + Alt's span per grade) with 55 from Alt; pop 26 grades
+golurk-origins-reverse-holo-35 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 25 from Alt; pop 13 grades
