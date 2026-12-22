@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 473915 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 473961 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -99142,11 +99142,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 3**: 2 sales, newest 2026-03-19 at $20
 
 ## 2015 Pokémon XY Double Crisis Holo Team Aqua's Sharpedo #21
-`team-aquas-sharpedo-double-crisis-holo-21` · checked 2026-12-20 · https://alt.xyz/itm/06e07804-7678-42bd-812b-5f72dfc73cfc/sold
+`team-aquas-sharpedo-double-crisis-holo-21` · checked 2026-12-22 · https://alt.xyz/itm/06e07804-7678-42bd-812b-5f72dfc73cfc/sold, https://alt.xyz/itm/f9952497-5cbe-49ff-980d-ac707247fab5/sold
 
-- **PSA 9**: 1 sale, newest 2026-11-15 at $305
-- **PSA 8**: 1 sale, newest 2026-11-11 at $75
-- **PSA 7**: 1 sale, newest 2026-10-27 at $71
+- **PSA 9**: 10 sales, newest 2026-11-15 at $305
+- **PSA 8**: 6 sales, newest 2026-11-11 at $75
+- **PSA 7**: 4 sales, newest 2026-10-27 at $71
+- **PSA 6**: 1 sale, newest 2025-09-08 at $20
+- **CGC 9**: 1 sale, newest 2025-10-23 at $45
+- **CGC 8**: 2 sales, newest 2026-08-23 at $19
+- **CGC Authentic**: 1 sale, newest 2026-10-13 at $7
 
 ## 2015 Pokémon XY Double Crisis Japanese 1st Edition Team Aqua's Kyogre Ex #6
 `team-aquas-kyogre-ex-japanese-double-crisis-1st-edition-6` · checked 2026-12-22 · https://alt.xyz/itm/96fe7d53-dd62-4b0a-ab87-511a9bd6fba3/sold, https://alt.xyz/itm/cda19c25-3b2e-41b2-98cb-693f2b5863e0/sold
@@ -100423,11 +100427,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 8 sales, newest 2026-12-11 at $103
 
 ## 2015 Pokémon XY Red Flash Japanese 1st Edition Giovanni's Scheme #64
-`giovannis-scheme-japanese-red-flash-1st-edition-64` · checked 2026-12-20 · https://alt.xyz/itm/d715aa8e-dd30-4b89-85b5-fe53c2db950b/sold
+`giovannis-scheme-japanese-red-flash-1st-edition-64` · checked 2026-12-22 · https://alt.xyz/itm/d715aa8e-dd30-4b89-85b5-fe53c2db950b/sold, https://alt.xyz/itm/d9fc8f5d-3ac7-4ed7-86ea-54c7eee97698/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-25 at $274
-- **PSA 9**: 1 sale, newest 2026-11-27 at $180
-- **CGC 10**: 1 sale, newest 2026-11-15 at $62
+- **PSA 10**: 16 sales, newest 2026-10-25 at $274
+- **PSA 9**: 6 sales, newest 2026-11-27 at $180
+- **PSA 8**: 2 sales, newest 2025-02-18 at $113
+- **PSA 5**: 1 sale, newest 2025-09-25 at $16
+- **CGC 10**: 2 sales, newest 2026-11-15 at $62
+- **CGC 8.5**: 1 sale, newest 2025-07-20 at $41
+- **CGC Pristine 10**: 1 sale, newest 2026-04-12 at $436
 
 ## 2015 Pokémon XY Red Flash Japanese 1st Edition Houndoom Ex #9
 `houndoom-ex-japanese-red-flash-1st-edition-9` · checked 2026-12-20 · https://alt.xyz/itm/68dbabe9-37ee-45a0-acb8-3425e85e18db/sold
