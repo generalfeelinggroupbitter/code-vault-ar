@@ -13105,3 +13105,5 @@ delphox-break-fates-collide-14 | ONEREAD-DONE | 2026-12-23 | replaced 3 sales (l
 yveltal-ex-jp-break-dream-shine-1st-edition-37 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 12 from Alt; pop 10 grades
 hitmonchan-evolutions-reverse-holo-62 | ONEREAD-DONE | 2026-12-23 | replaced 8 sales (last 12 months + Alt's span per grade) with 84 from Alt; pop 25 grades
 magearna-ex-steam-siege-110 | ONEREAD-DONE | 2026-12-23 | replaced 16 sales (last 12 months + Alt's span per grade) with 109 from Alt; pop 33 grades
+regirock-ex-fates-collide-43 | ONEREAD-DONE | 2026-12-23 | replaced 3 sales (last 12 months + Alt's span per grade) with 56 from Alt; pop 24 grades
+charizard-ex-jumbo-cards-promo-11 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 36 from Alt; pop 24 grades

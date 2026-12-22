@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 515639 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 515726 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -103069,10 +103069,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-15 at $585
 
 ## 2016 Jumbo Promo Cards English Charizard Ex Box - Fire Blast Charizard Ex #11
-`charizard-ex-jumbo-cards-promo-11` · checked 2026-12-22 · https://alt.xyz/itm/171ab7c5-5ec7-476b-995d-d656783d2ab8/sold
+`charizard-ex-jumbo-cards-promo-11` · checked 2026-12-23 · https://alt.xyz/itm/171ab7c5-5ec7-476b-995d-d656783d2ab8/sold, https://alt.xyz/itm/6d86e58e-c2ce-4891-b96f-331d7b71559d/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-09 at $1,025
-- **PSA 9**: 1 sale, newest 2026-09-26 at $159
+- **PSA 10**: 9 sales, newest 2026-11-09 at $1,025
+- **PSA 9**: 12 sales, newest 2026-09-26 at $159
+- **PSA 8**: 9 sales, newest 2026-12-12 at $72
+- **PSA 7**: 1 sale, newest 2025-05-25 at $18
+- **PSA 6**: 2 sales, newest 2023-09-12 at $50
+- **PSA 5**: 2 sales, newest 2022-06-04 at $45
+- **CGC 10**: 1 sale, newest 2026-04-09 at $350
 
 ## 2016 Jumbo Promo Cards English Gengar Ex Box Gengar Ex #34
 `gengar-ex-jumbo-cards-promo-34` · checked 2026-12-23 · https://alt.xyz/itm/320abbb4-bb10-48c9-abf3-adc31850e7e0/sold, https://alt.xyz/itm/4011f4e5-b739-4834-b11e-47ce32a37884/sold
@@ -108598,9 +108603,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-10-06 at $550
 
 ## 2016 Pokémon XY Fates Collide Regirock Ex #43
-`regirock-ex-fates-collide-43` · checked 2026-12-22 · https://alt.xyz/itm/18ff962f-0967-4d3b-8a86-7a36199e001c/sold
+`regirock-ex-fates-collide-43` · checked 2026-12-23 · https://alt.xyz/itm/18ff962f-0967-4d3b-8a86-7a36199e001c/sold, https://alt.xyz/itm/81ac12ba-c2b6-4386-af1b-acaf75d8f0b8/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-30 at $782
+- **PSA 10**: 16 sales, newest 2026-11-30 at $782
+- **PSA 9**: 15 sales, newest 2026-03-25 at $26
+- **PSA 8**: 10 sales, newest 2026-11-25 at $21
+- **PSA 7**: 1 sale, newest 2026-05-12 at $11
+- **PSA 6**: 3 sales, newest 2026-06-22 at $8
+- **CGC 10**: 1 sale, newest 2026-10-18 at $85
+- **CGC 9.5**: 1 sale, newest 2026-04-13 at $27
+- **CGC 9**: 4 sales, newest 2026-07-05 at $15
+- **CGC 8**: 3 sales, newest 2026-10-11 at $10
+- **BGS 9**: 1 sale, newest 2022-08-06 at $15
+- **CGC 7.5**: 1 sale, newest 2026-06-28 at $13
 
 ## 2016 Pokémon XY Fates Collide Reverse Holo Altaria Ex #83
 `altaria-ex-fates-collide-reverse-holo-83` · checked 2026-12-22 · https://alt.xyz/itm/448a1bcc-a36e-46a3-824d-6eb38612fe5a/sold
