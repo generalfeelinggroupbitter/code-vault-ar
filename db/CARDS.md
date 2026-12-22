@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 516178 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 516257 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -104072,9 +104072,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-12-01 at $120
 
 ## 2016 Pokémon Korean Premium Champion Pack M Gengar Ex #49
-`m-gengar-ex-korean-premium-champion-pack-49` · checked 2026-12-22 · https://alt.xyz/itm/707bca74-80c6-4e43-bde3-91514e746842/sold
+`m-gengar-ex-korean-premium-champion-pack-49` · checked 2026-12-23 · https://alt.xyz/itm/707bca74-80c6-4e43-bde3-91514e746842/sold, https://alt.xyz/itm/c7377f66-3956-44c2-9d20-3d1cf0a0e090/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-27 at $400
+- **PSA 10**: 4 sales, newest 2026-11-27 at $400
+- **PSA 9**: 2 sales, newest 2026-07-05 at $68
 
 ## 2016 Pokémon Mario Pikachu Hanafuda Jirachi/Swampert #NNO
 `jirachi-swampert-mario-pikachu-hanafuda` · checked 2026-12-22 · https://alt.xyz/itm/e98caa82-0cac-474f-bc1b-bd08a78a97c4/sold
@@ -108973,9 +108974,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2022-05-05 at $83
 
 ## 2016 Pokémon XY Generations Holo Ninetales Ex #13
-`ninetales-ex-generations-holo-13` · checked 2026-12-22 · https://alt.xyz/itm/d2166a73-1b00-44d8-968b-1c8bae7ed7ca/sold
+`ninetales-ex-generations-holo-13` · checked 2026-12-23 · https://alt.xyz/itm/d2166a73-1b00-44d8-968b-1c8bae7ed7ca/sold, https://alt.xyz/itm/a158b5d6-b4ba-4ff0-b7b5-b3a82718f245/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-25 at $771
+- **PSA 10**: 16 sales, newest 2026-10-25 at $771
+- **PSA 9**: 15 sales, newest 2026-09-05 at $45
+- **PSA 8**: 16 sales, newest 2026-09-04 at $36
+- **PSA 7**: 9 sales, newest 2026-11-20 at $20
+- **PSA 6**: 2 sales, newest 2026-09-29 at $11
+- **CGC 10**: 1 sale, newest 2025-12-18 at $17
+- **CGC 9**: 6 sales, newest 2026-11-12 at $23
+- **CGC 8.5**: 3 sales, newest 2026-11-11 at $20
+- **CGC 8**: 3 sales, newest 2026-11-12 at $25
+- **CGC 7**: 1 sale, newest 2025-05-27 at $7
+- **BGS 8.5**: 1 sale, newest 2025-09-14 at $5
+- **CGC 7.5**: 1 sale, newest 2025-01-17 at $7
+- **CGC Authentic**: 3 sales, newest 2026-10-25 at $7
 
 ## 2016 Pokémon XY Generations Holo Venusaur Ex #1
 `venusaur-ex-generations-holo-1` · checked 2026-12-23 · https://alt.xyz/itm/4f68a93f-2f93-437a-82b9-ccce171428f3/sold, https://alt.xyz/itm/920e490e-1e09-4b4b-94d2-dbdb8943e107/sold
