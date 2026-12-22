@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 490104 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 490150 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -67085,10 +67085,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-12-06 at $66
 
 ## 2010 Clash At the Summit - L3 - Japanese 1st Edition Reverse Holo Cubone #046
-`cubone-japanese-clash-at-summit-l3-1st-edition-reverse-holo-46` · checked 2026-12-17 · https://alt.xyz/itm/4bc08359-e8e5-47cc-a36a-37aac6b4442c/sold
+`cubone-japanese-clash-at-summit-l3-1st-edition-reverse-holo-46` · checked 2026-12-22 · https://alt.xyz/itm/4bc08359-e8e5-47cc-a36a-37aac6b4442c/sold, https://alt.xyz/itm/272bb6a2-eb68-44bf-9446-980a764a2c7c/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-10 at $800
-- **PSA 9**: 2 sales, newest 2026-10-20 at $155
+- **PSA 10**: 11 sales, newest 2026-10-10 at $800
+- **PSA 9**: 7 sales, newest 2026-10-20 at $155
+- **PSA 8**: 1 sale, newest 2026-06-18 at $115
+- **CGC 9**: 1 sale, newest 2026-04-12 at $25
 
 ## 2010 Clash At the Summit - L3 - Japanese Magmortar #014
 `magmortar-japanese-clash-at-summit-l3-14` · checked 2026-12-20 · https://alt.xyz/itm/18ed38b1-3cec-40ab-ad94-ed59909468d2/sold, https://alt.xyz/itm/afddf05c-010b-41df-a130-b47dec0f81c2/sold
@@ -67174,12 +67176,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2025-03-02 at $16
 
 ## 2010 Heartgold & Soulsilver English Cosmos Holo Mind Flood Theme Deck Feraligatr #20
-`feraligatr-cosmos-holo-20` · checked 2026-12-17 · https://alt.xyz/itm/8a91dec8-0b68-4211-8663-3637722288d2/sold
+`feraligatr-cosmos-holo-20` · checked 2026-12-22 · https://alt.xyz/itm/8a91dec8-0b68-4211-8663-3637722288d2/sold, https://alt.xyz/itm/56493e59-d286-4b3e-82de-1d8034a25a16/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-05 at $1,250
-- **PSA 7**: 1 sale, newest 2026-10-12 at $100
+- **PSA 10**: 1 sale, newest 2023-10-15 at $141
+- **PSA 9**: 12 sales, newest 2026-10-05 at $1,250
+- **PSA 8**: 8 sales, newest 2026-07-25 at $74
+- **PSA 7**: 5 sales, newest 2026-10-12 at $100
 - **PSA 6**: 2 sales, newest 2026-10-13 at $100
-- **CGC 8.5**: 4 sales, newest 2026-10-14 at $68
+- **CGC 9.5**: 1 sale, newest 2024-12-28 at $98
+- **CGC 9**: 1 sale, newest 2024-02-19 at $35
+- **CGC 8.5**: 6 sales, newest 2026-11-13 at $41
+- **CGC 8**: 2 sales, newest 2026-06-14 at $50
+- **CGC 1**: 1 sale, newest 2026-07-05 at $21
 
 ## 2010 Heartgold & Soulsilver English Holo Azumarill #2
 `azumarill-holo-2` · checked 2026-12-19 · https://alt.xyz/itm/275910ef-a7ef-46ab-9dc5-c686e112620b/sold, https://alt.xyz/itm/8b03681d-f8e0-414c-938a-495fa81404a5/sold
