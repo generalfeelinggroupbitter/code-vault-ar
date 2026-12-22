@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 471720 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 471826 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -95440,11 +95440,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-04-05 at $511
 
 ## 2015 Pokémon Emerald Break Japanese 1st Edition Rayquaza Ex #61
-`rayquaza-ex-japanese-emerald-break-1st-edition-61` · checked 2026-12-20 · https://alt.xyz/itm/fd57deeb-0647-48ee-929a-adcb7ebd688f/sold
+`rayquaza-ex-japanese-emerald-break-1st-edition-61` · checked 2026-12-22 · https://alt.xyz/itm/fd57deeb-0647-48ee-929a-adcb7ebd688f/sold, https://alt.xyz/itm/f8eaab16-53b1-4924-a78b-eccb29e11691/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-17 at $222
-- **PSA 9**: 2 sales, newest 2026-12-09 at $55
-- **CGC 10**: 1 sale, newest 2026-10-20 at $500
+- **PSA 9**: 12 sales, newest 2026-12-09 at $55
+- **PSA 8**: 3 sales, newest 2026-05-29 at $87
+- **PSA 7**: 3 sales, newest 2026-07-29 at $72
+- **PSA 5**: 1 sale, newest 2023-10-24 at $8
+- **CGC 10**: 8 sales, newest 2026-10-20 at $500
+- **CGC 9.5**: 1 sale, newest 2026-01-09 at $26
+- **CGC 9**: 1 sale, newest 2026-05-31 at $50
+- **CGC 8.5**: 1 sale, newest 2026-05-31 at $26
+- **CGC 8**: 1 sale, newest 2026-05-13 at $26
+- **BGS 10**: 1 sale, newest 2022-12-04 at $110
+- **BGS 9.5**: 3 sales, newest 2026-08-30 at $156
+- **CGC Pristine 10**: 3 sales, newest 2026-12-11 at $500
 
 ## 2015 Pokémon Emerald Break Xy6 Japanese 1st Edition M Rayquaza Ex #62
 `m-rayquaza-ex-japanese-emerald-break-xy6-1st-edition-62` · checked 2026-12-20 · https://alt.xyz/itm/9ebab193-661f-4fac-aa52-1c5acb507bce/sold
@@ -96801,10 +96811,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-03-01 at $288
 
 ## 2015 Pokémon XY Ancient Origins Machamp Ex #37
-`machamp-ex-ancient-origins-37` · checked 2026-12-20 · https://alt.xyz/itm/3e0adfd9-4404-4e38-8cf3-293804402f58/sold
+`machamp-ex-ancient-origins-37` · checked 2026-12-22 · https://alt.xyz/itm/3e0adfd9-4404-4e38-8cf3-293804402f58/sold, https://alt.xyz/itm/83595f58-8a0b-4495-b3de-d84b9e88fc35/sold
 
-- **PSA 10**: 5 sales, newest 2026-10-15 at $500
+- **PSA 10**: 16 sales, newest 2026-10-15 at $500
+- **PSA 9**: 16 sales, newest 2026-12-18 at $22
+- **PSA 8**: 12 sales, newest 2026-05-19 at $20
+- **PSA 7**: 3 sales, newest 2024-10-02 at $4
+- **PSA 6**: 2 sales, newest 2026-04-28 at $14
+- **PSA 5**: 1 sale, newest 2022-12-18 at $10
 - **PSA 1**: 1 sale, newest 2026-11-13 at $50
+- **CGC 10**: 5 sales, newest 2026-11-08 at $24
+- **CGC 9**: 3 sales, newest 2026-03-14 at $14
+- **CGC 8.5**: 3 sales, newest 2026-11-23 at $13
+- **CGC 8**: 3 sales, newest 2026-08-19 at $13
+- **BGS 9.5**: 2 sales, newest 2026-11-27 at $46
+- **CGC 5**: 1 sale, newest 2026-11-06 at $17
+- **CGC 7.5**: 1 sale, newest 2025-08-05 at $5
+- **CGC Authentic**: 7 sales, newest 2026-05-24 at $6
+- **CGC Pristine 10**: 1 sale, newest 2025-12-21 at $82
 
 ## 2015 Pokémon XY Ancient Origins Machamp Ex #90
 `machamp-ex-ancient-origins-90` · checked 2026-12-22 · https://alt.xyz/itm/03176d4e-7937-48f2-bf42-bf8a2c76e274/sold, https://alt.xyz/itm/eb5172fe-6110-4dd3-be6d-c974d595f1d0/sold
