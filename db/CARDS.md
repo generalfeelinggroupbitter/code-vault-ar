@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 502215 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 502264 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -102900,10 +102900,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-12-10 at $138
 
 ## 2016 Black Star Promos - XY English Fates Collide Prerelease White Kyurem #XY128
-`white-kyurem-star-promo-prerelease-xy128` · checked 2026-12-22 · https://alt.xyz/itm/5006ac62-7ee4-4a9d-a5e9-d206c2226448/sold
+`white-kyurem-star-promo-prerelease-xy128` · checked 2026-12-23 · https://alt.xyz/itm/5006ac62-7ee4-4a9d-a5e9-d206c2226448/sold, https://alt.xyz/itm/30ec4cee-b267-4a8b-9c38-b8f36b15a8e7/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-15 at $4,560
-- **PSA 9**: 3 sales, newest 2026-12-09 at $158
+- **PSA 10**: 2 sales, newest 2026-11-15 at $4,560
+- **PSA 9**: 13 sales, newest 2026-12-09 at $158
+- **PSA 8**: 10 sales, newest 2026-10-22 at $82
+- **PSA 7**: 4 sales, newest 2026-12-19 at $44
+- **CGC 8**: 2 sales, newest 2026-06-23 at $19
+- **Factory Sealed**: 1 sale, newest 2026-12-03 at $39
 
 ## 2016 Black Star Promos - XY English Generations Elite Trainer Box Shaymin Ex #XY148
 `shaymin-ex-star-promo-xy148` · checked 2026-12-23 · https://alt.xyz/itm/b2c39bb7-dfa3-4816-bfe2-af9187600691/sold, https://alt.xyz/itm/f7975a53-b1f4-4d27-96e6-763ad9824d48/sold
@@ -105359,10 +105363,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-11-09 at $138
 
 ## 2016 Pokémon XY Black Star Promo Steam Siege Blisters Holo Floette #XY139
-`floette-star-steam-siege-blisters-promo-holo-xy139` · checked 2026-12-22 · https://alt.xyz/itm/41100c9a-b4c8-4efc-bac3-1b7e9c3e7e9f/sold
+`floette-star-steam-siege-blisters-promo-holo-xy139` · checked 2026-12-23 · https://alt.xyz/itm/41100c9a-b4c8-4efc-bac3-1b7e9c3e7e9f/sold, https://alt.xyz/itm/0966fcd2-7a90-4302-b725-a34433b53f4f/sold
 
 - **PSA 10**: 1 sale, newest 2026-11-01 at $4,560
-- **PSA 9**: 3 sales, newest 2026-12-01 at $250
+- **PSA 9**: 10 sales, newest 2026-12-01 at $250
+- **PSA 8**: 3 sales, newest 2026-10-29 at $83
+- **PSA 7**: 2 sales, newest 2026-07-11 at $20
+- **PSA 6**: 2 sales, newest 2025-10-04 at $12
+- **CGC 9**: 1 sale, newest 2026-12-06 at $35
+- **CGC 8.5**: 1 sale, newest 2026-10-25 at $6
+- **CGC 6.5**: 2 sales, newest 2026-12-14 at $7
+- **CGC 7.5**: 1 sale, newest 2025-09-02 at $10
+- **CGC Authentic**: 1 sale, newest 2026-01-25 at $7
+- **CGC Pristine 10**: 1 sale, newest 2026-07-05 at $260
 
 ## 2016 Pokémon XY Black Star Promo Super Premium Collection Mew and Mewtwo Mew Ex #XY126
 `mew-ex-star-super-premium-collection-mewtwo-promo-xy126` · checked 2026-12-23 · https://alt.xyz/itm/4cc0a8ab-5fd1-4a15-ae42-8c4e8a7d7036/sold, https://alt.xyz/itm/5d9c7b90-ae7a-474b-bb05-be18cd5b5a18/sold

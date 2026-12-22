@@ -3195,3 +3195,6 @@ charmander-generations-rc3 | CGC 9 | $4 | 2025-04-11 | Alt-reported eBay (auctio
 kingdra-ex-fates-collide-122 | PSA 6 | $5 | 2022-11-20 | Alt-reported eBay (auction) | grade median $28 | OPEN
 alakazam-ex-fates-collide-117 | PSA 5 | $11 | 2024-11-20 | Alt-reported eBay (auction) | grade median $45 | OPEN
 floette-generations-rc18 | PSA 7 | $2 | 2023-05-08 | Alt-reported eBay (auction) | grade median $13 | OPEN
+floette-star-steam-siege-blisters-promo-holo-xy139 | PSA 9 | $9 | 2025-11-27 | Alt-reported eBay (auction) | grade median $50 | OPEN
+floette-star-steam-siege-blisters-promo-holo-xy139 | PSA 9 | $5 | 2024-03-10 | Alt-reported eBay (auction) | grade median $50 | OPEN
+floette-star-steam-siege-blisters-promo-holo-xy139 | PSA 9 | $9 | 2022-12-22 | Alt-reported eBay (auction) | grade median $50 | OPEN

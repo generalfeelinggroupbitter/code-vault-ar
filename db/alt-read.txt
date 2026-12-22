@@ -12939,3 +12939,5 @@ m-charizard-ex-generations-holo-12 | ONEREAD-DONE | 2026-12-23 | replaced 68 sal
 umbreon-ex-japanese-awakening-psychic-king-1st-edition-82 | ONEREAD-DONE | 2026-12-23 | replaced 10 sales (last 12 months + Alt's span per grade) with 41 from Alt; pop 21 grades
 ashs-pikachu-star-i-choose-you-promo-sm113 | ONEREAD-DONE | 2026-12-23 | replaced 7 sales (last 12 months + Alt's span per grade) with 115 from Alt; pop 30 grades
 floette-generations-rc18 | ONEREAD-DONE | 2026-12-23 | replaced 3 sales (last 12 months + Alt's span per grade) with 74 from Alt; pop 23 grades
+floette-star-steam-siege-blisters-promo-holo-xy139 | ONEREAD-DONE | 2026-12-23 | replaced 4 sales (last 12 months + Alt's span per grade) with 25 from Alt; pop 22 grades
+white-kyurem-star-promo-prerelease-xy128 | ONEREAD-DONE | 2026-12-23 | replaced 4 sales (last 12 months + Alt's span per grade) with 32 from Alt; pop 13 grades
