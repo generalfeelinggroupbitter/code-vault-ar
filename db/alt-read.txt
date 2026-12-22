@@ -13069,3 +13069,5 @@ m-scizor-ex-breakpoint-120 | ONEREAD-DONE | 2026-12-23 | replaced 34 sales (last
 absol-star-promo-xy178 | ONEREAD-DONE | 2026-12-23 | replaced 8 sales (last 12 months + Alt's span per grade) with 26 from Alt; pop 18 grades
 tyranitar-star-promo-xy130 | ONEREAD-DONE | 2026-12-23 | replaced 10 sales (last 12 months + Alt's span per grade) with 75 from Alt; pop 18 grades
 dragonite-ex-evolutions-holo-106 | ONEREAD-DONE | 2026-12-23 | replaced 60 sales (last 12 months + Alt's span per grade) with 314 from Alt; pop 45 grades
+dragonite-ex-japanese-20th-anniversary-collection-98 | ONEREAD-DONE | 2026-12-23 | replaced 14 sales (last 12 months + Alt's span per grade) with 51 from Alt; pop 21 grades
+gardevoir-ex-pokekyun-collection-20 | ONEREAD-DONE | 2026-12-23 | replaced 21 sales (last 12 months + Alt's span per grade) with 52 from Alt; pop 25 grades
