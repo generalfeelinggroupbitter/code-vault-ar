@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 473619 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 473656 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -94549,10 +94549,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-12-07 at $90
 
 ## 2015 Emerald Break - Xy6 Japanese Jirachi #35
-`jirachi-japanese-emerald-break-xy6-35` · checked 2026-12-20 · https://alt.xyz/itm/c5f54861-16ee-4cbd-bd99-8bbe87b81983/sold
+`jirachi-japanese-emerald-break-xy6-35` · checked 2026-12-22 · https://alt.xyz/itm/c5f54861-16ee-4cbd-bd99-8bbe87b81983/sold, https://alt.xyz/itm/4590556d-20a9-4516-8073-685eb267af7f/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-11 at $350
-- **PSA 9**: 1 sale, newest 2026-09-24 at $66
+- **PSA 10**: 16 sales, newest 2026-12-02 at $252
+- **PSA 9**: 9 sales, newest 2026-09-24 at $66
+- **PSA 5**: 1 sale, newest 2026-10-21 at $21
+- **CGC 10**: 1 sale, newest 2026-10-25 at $44
+- **CGC 9**: 1 sale, newest 2026-11-01 at $16
+- **CGC Pristine 10**: 2 sales, newest 2026-04-11 at $100
 
 ## 2015 Emerald Break - Xy6 Japanese Super Rare Holo M Latios Ex #83
 `m-latios-ex-japanese-emerald-break-xy6-holo-83` · checked 2026-12-22 · https://alt.xyz/itm/0aaca552-ea2c-4d3e-9ef3-13f24259b748/sold, https://alt.xyz/itm/5b31d1b6-11ed-4e63-a083-d76d05e49286/sold
@@ -100005,11 +100009,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2026-12-13 at $13
 
 ## 2015 Pokémon XY Primal Clash Reverse Holo Torchic #25
-`torchic-primal-clash-reverse-holo-25` · checked 2026-12-20 · https://alt.xyz/itm/86cc6956-f5e2-460b-b57a-cf79b500ef96/sold
+`torchic-primal-clash-reverse-holo-25` · checked 2026-12-22 · https://alt.xyz/itm/86cc6956-f5e2-460b-b57a-cf79b500ef96/sold, https://alt.xyz/itm/99303cae-f5a0-4f3d-b897-4ae54056ba6d/sold
 
-- **PSA 8**: 1 sale, newest 2026-09-30 at $118
+- **PSA 9**: 1 sale, newest 2021-04-14 at $26
+- **PSA 8**: 4 sales, newest 2026-09-30 at $118
+- **PSA 7**: 2 sales, newest 2026-07-17 at $15
 - **CGC 10**: 1 sale, newest 2026-11-16 at $350
-- **CGC 9**: 1 sale, newest 2026-10-01 at $79
+- **CGC 9**: 3 sales, newest 2026-10-01 at $79
+- **CGC 8**: 1 sale, newest 2026-01-04 at $12
+- **BGS 8.5**: 1 sale, newest 2026-03-15 at $20
 
 ## 2015 Pokémon XY Primal Clash Rhyperior #77
 `rhyperior-primal-clash-77` · checked 2026-12-22 · https://alt.xyz/itm/da3d2f00-c93e-46ac-aac9-3817ba5f1963/sold, https://alt.xyz/itm/a57e0f32-5a12-4485-afdd-2c4c9c801d9d/sold
