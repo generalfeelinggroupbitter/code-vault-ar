@@ -2909,3 +2909,6 @@ kingdra-primal-clash-holo-108 | PSA 7 | $8 | 2023-10-29 | Alt-reported eBay (auc
 kingdra-primal-clash-holo-108 | PSA 8 | $6 | 2022-06-18 | Alt-reported eBay (auction) | grade median $51 | OPEN
 groudon-primal-clash-holo-84 | PSA 7 | $3 | 2024-07-08 | Alt-reported eBay (auction) | grade median $30 | OPEN
 groudon-primal-clash-holo-84 | PSA 8 | $13 | 2023-03-06 | Alt-reported eBay (auction) | grade median $148 | OPEN
+garchomp-japanese-rage-of-broken-heavens-1st-edition-51 | PSA 9 | $4 | 2024-01-30 | Alt-reported eBay (auction) | grade median $25 | OPEN
+m-mewtwo-ex-japanese-red-flash-xy8-red-1st-edition-28 | PSA 10 | $40 | 2026-11-21 | Alt-reported eBay (auction) | grade median $182 | OPEN
+m-mewtwo-ex-japanese-red-flash-xy8-red-1st-edition-28 | CGC Pristine 10 | $50 | 2023-11-12 | Alt-reported eBay (auction) | grade median $238 | OPEN

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 474323 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 474395 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -96060,9 +96060,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-11-16 at $70
 
 ## 2015 Pokémon Rage of the Broken Heavens 1st Edition Japanese Garchomp #51
-`garchomp-japanese-rage-of-broken-heavens-1st-edition-51` · checked 2026-12-20 · https://alt.xyz/itm/106ba44f-b39e-4093-8b8a-d720a83545a8/sold
+`garchomp-japanese-rage-of-broken-heavens-1st-edition-51` · checked 2026-12-22 · https://alt.xyz/itm/106ba44f-b39e-4093-8b8a-d720a83545a8/sold, https://alt.xyz/itm/79842439-fb15-4306-bb07-145a57f9b2f7/sold
 
-- **PSA 10**: 4 sales, newest 2026-10-22 at $270
+- **PSA 10**: 15 sales, newest 2026-10-22 at $270
+- **PSA 9**: 5 sales, newest 2026-08-12 at $36
+- **PSA 8**: 1 sale, newest 2026-07-19 at $13
+- **CGC 10**: 4 sales, newest 2026-09-13 at $12
+- **CGC 9**: 3 sales, newest 2026-04-26 at $6
+- **CGC 8**: 1 sale, newest 2025-07-20 at $7
+- **CGC Pristine 10**: 10 sales, newest 2026-11-10 at $125
 
 ## 2015 Pokémon Rage of the Broken Heavens 1st Edition Japanese Greninja #29
 `greninja-japanese-rage-of-broken-heavens-1st-edition-29` · checked 2026-12-22 · https://alt.xyz/itm/cfcf425f-c13f-4e22-8e97-1ec6f5d381fc/sold, https://alt.xyz/itm/ee573531-7b1f-4fe1-8b74-d1960643c0a7/sold
@@ -101379,10 +101385,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 5 sales, newest 2026-11-20 at $118
 
 ## 2015 Red Flash - Xy8 (Red) Japanese 1st Edition M Mewtwo Ex #28
-`m-mewtwo-ex-japanese-red-flash-xy8-red-1st-edition-28` · checked 2026-12-20 · https://alt.xyz/itm/3969109b-8712-4dd7-b9b4-94149a6ad29d/sold
+`m-mewtwo-ex-japanese-red-flash-xy8-red-1st-edition-28` · checked 2026-12-22 · https://alt.xyz/itm/3969109b-8712-4dd7-b9b4-94149a6ad29d/sold, https://alt.xyz/itm/e5d3b17d-2d8f-4a6a-ae77-d0117138572d/sold
 
-- **PSA 10**: 10 sales, newest 2026-12-13 at $115
-- **PSA 9**: 4 sales, newest 2026-12-08 at $66
+- **PSA 10**: 14 sales, newest 2026-12-13 at $115
+- **PSA 9**: 15 sales, newest 2026-12-08 at $66
+- **PSA 8**: 6 sales, newest 2026-08-09 at $87
+- **PSA 7**: 1 sale, newest 2025-09-09 at $36
+- **PSA 5**: 1 sale, newest 2026-11-23 at $45
+- **CGC 10**: 6 sales, newest 2026-08-23 at $61
+- **CGC 9**: 2 sales, newest 2025-12-12 at $58
+- **CGC 7.5**: 1 sale, newest 2025-11-17 at $25
+- **CGC Pristine 10**: 5 sales, newest 2026-12-13 at $110
 
 ## 2015 Roaring Skies English Hydreigon Ex #103
 `hydreigon-ex-roaring-skies-103` · checked 2026-12-22 · https://alt.xyz/itm/b55e9f23-db51-4789-a409-09d495b38731/sold, https://alt.xyz/itm/2a8f3dd1-544f-4ecd-832b-701bdaf1fc73/sold

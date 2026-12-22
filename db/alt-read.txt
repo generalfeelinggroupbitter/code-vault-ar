@@ -12335,3 +12335,5 @@ piplup-japanese-red-flash-1st-edition-18 | ONEREAD-DONE | 2026-12-22 | replaced 
 kingdra-primal-clash-holo-108 | ONEREAD-DONE | 2026-12-22 | replaced 10 sales (last 12 months + Alt's span per grade) with 64 from Alt; pop 23 grades
 espeon-ex-japanese-rage-of-broken-heavens-1st-edition-35 | ONEREAD-DONE | 2026-12-22 | replaced 9 sales (last 12 months + Alt's span per grade) with 35 from Alt; pop 6 grades
 groudon-primal-clash-holo-84 | ONEREAD-DONE | 2026-12-22 | replaced 4 sales (last 12 months + Alt's span per grade) with 17 from Alt; pop 14 grades
+garchomp-japanese-rage-of-broken-heavens-1st-edition-51 | ONEREAD-DONE | 2026-12-22 | replaced 4 sales (last 12 months + Alt's span per grade) with 39 from Alt; pop 12 grades
+m-mewtwo-ex-japanese-red-flash-xy8-red-1st-edition-28 | ONEREAD-DONE | 2026-12-22 | replaced 14 sales (last 12 months + Alt's span per grade) with 51 from Alt; pop 17 grades
