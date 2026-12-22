@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 488774 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 488827 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -52860,12 +52860,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-12-13 at $126
 
 ## 2008 Pokémon Diamond and Pearl Black Star Promos Top 32 World 08 Tropical Wind #DP25
-`tropical-wind-star-promo-dp25` · checked 2026-12-16 · -
+`tropical-wind-star-promo-dp25` · checked 2026-12-22 · https://alt.xyz/itm/8a4ff246-601a-4e33-966c-8cad88c5b59e/sold
 
-- **PSA 7**: 1 sale, newest 2026-11-05 at $226
-- **CGC 9**: 2 sales, newest 2026-10-16 at $1,000
-- **CGC 8**: 7 sales, newest 2026-12-11 at $504
-- **CGC 6.5**: 1 sale, newest 2026-11-28 at $560
+- **PSA 9**: 5 sales, newest 2024-01-30 at $233
+- **PSA 8**: 14 sales, newest 2025-10-12 at $264
+- **PSA 7**: 1 sale, newest 2021-03-06 at $300
+- **PSA 6**: 1 sale, newest 2022-07-07 at $411
+- **PSA 5**: 1 sale, newest 2023-05-04 at $250
+- **CGC 9**: 1 sale, newest 2023-12-29 at $455
+- **CGC 8.5**: 10 sales, newest 2026-01-29 at $399
+- **CGC 8**: 3 sales, newest 2026-12-11 at $504
+- **PSA 8.5**: 1 sale, newest 2021-12-12 at $896
 
 ## 2008 Pokémon Diamond and Pearl Burger King Collection Reverse Holo Pachirisu #35
 `pachirisu-burger-king-collection-reverse-holo-35` · checked 2026-12-17 · https://alt.xyz/itm/82861204-46bb-4e42-bfda-9bce9fb3be67/sold
@@ -58909,10 +58914,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-10-03 at $350
 
 ## 2008 Pokémon Stormfront Japanese Holo Heatran Lv.X #015
-`heatran-lv-x-japanese-stormfront-holo-15` · checked 2026-12-16 · -
+`heatran-lv-x-japanese-stormfront-holo-15` · checked 2026-12-22 · https://alt.xyz/itm/e9616ffa-c64b-4644-ba36-9d4313763dcb/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-29 at $1,160
-- **PSA 9**: 1 sale, newest 2026-09-27 at $163
+- **PSA 10**: 16 sales, newest 2026-10-29 at $1,160
+- **PSA 9**: 7 sales, newest 2026-09-27 at $163
+- **PSA 8**: 5 sales, newest 2025-12-27 at $32
+- **PSA 7**: 1 sale, newest 2026-07-17 at $40
+- **PSA 6**: 1 sale, newest 2026-09-04 at $47
 
 ## 2008 Pokémon Stormfront Japanese Holo Raichu Lv X #26
 `raichu-lv-x-japanese-stormfront-holo-26` · checked 2026-12-22 · https://alt.xyz/itm/a89fa335-5f81-4bf7-a85d-bd4ce6aa42ef/sold
