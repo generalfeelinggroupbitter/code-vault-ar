@@ -3341,3 +3341,5 @@ ninetales-evolutions-reverse-holo-15 | CGC 7.5 | $1 | 2026-08-14 | Alt-reported 
 ninetales-ex-generations-holo-13 | PSA 8 | $5 | 2025-03-22 | Alt-reported eBay (auction) | grade median $23 | OPEN
 hydreigon-break-steam-siege-87 | PSA 8 | $3 | 2023-06-16 | Alt-reported eBay (auction) | grade median $20 | OPEN
 champions-festival-promo-xy176 | PSA 7 | $207 | 2024-11-30 | Alt-reported Goldin (auction) | grade median $4,560 | OPEN
+sylveon-ex-japanese-pokekyun-collection-1st-edition-25 | PSA 8 | $34 | 2022-12-25 | Alt-reported eBay (auction) | grade median $158 | OPEN
+m-steelix-ex-steam-siege-109 | PSA 5 | $1 | 2026-12-21 | Alt-reported eBay (auction) | grade median $14 | OPEN

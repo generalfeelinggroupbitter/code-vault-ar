@@ -13131,3 +13131,5 @@ koffing-evolutions-reverse-holo-50 | ONEREAD-DONE | 2026-12-23 | replaced 3 sale
 champions-festival-promo-xy176 | ONEREAD-DONE | 2026-12-23 | replaced 4 sales (last 12 months + Alt's span per grade) with 10 from Alt; pop 4 grades
 pikachu-japanese-promo-8 | ONEREAD-DONE | 2026-12-23 | replaced 3 sales (last 12 months + Alt's span per grade) with 24 from Alt; pop 13 grades
 charizard-pokken-tournament-promo | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 5 from Alt; pop 2 grades
+sylveon-ex-japanese-pokekyun-collection-1st-edition-25 | ONEREAD-DONE | 2026-12-23 | replaced 22 sales (last 12 months + Alt's span per grade) with 42 from Alt; pop 16 grades
+m-steelix-ex-steam-siege-109 | ONEREAD-DONE | 2026-12-23 | replaced 17 sales (last 12 months + Alt's span per grade) with 163 from Alt; pop 39 grades
