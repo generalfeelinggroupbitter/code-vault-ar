@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 509905 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 510021 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -103683,11 +103683,33 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 8**: 1 sale, newest 2024-09-29 at $11
 
 ## 2016 Pokémon Generations Jolteon Ex #28
-`jolteon-ex-generations-28` · checked 2026-12-22 · https://alt.xyz/itm/4b318b13-06ab-4102-a608-af5a4771cd35/sold
+`jolteon-ex-generations-28` · checked 2026-12-23 · https://alt.xyz/itm/4b318b13-06ab-4102-a608-af5a4771cd35/sold, https://alt.xyz/itm/23285865-065b-427b-8527-450b9a76e6ad/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-08 at $929
-- **PSA 9**: 1 sale, newest 2026-10-22 at $158
-- **BGS 9.5**: 1 sale, newest 2026-10-08 at $235
+- **PSA 10**: 16 sales, newest 2026-12-08 at $929
+- **PSA 9**: 13 sales, newest 2026-10-22 at $158
+- **PSA 8**: 15 sales, newest 2026-12-10 at $87
+- **PSA 7**: 16 sales, newest 2026-12-02 at $40
+- **PSA 6**: 6 sales, newest 2026-09-12 at $15
+- **PSA 5**: 4 sales, newest 2025-12-22 at $8
+- **PSA 1**: 2 sales, newest 2026-09-09 at $89
+- **CGC 10**: 1 sale, newest 2026-05-20 at $50
+- **CGC 9.5**: 2 sales, newest 2026-10-13 at $40
+- **CGC 9**: 3 sales, newest 2026-11-11 at $72
+- **CGC 8.5**: 15 sales, newest 2026-11-11 at $23
+- **CGC 8**: 10 sales, newest 2026-10-28 at $35
+- **CGC 7**: 1 sale, newest 2025-06-24 at $9
+- **BGS 9.5**: 2 sales, newest 2026-10-08 at $235
+- **BGS 9**: 1 sale, newest 2022-07-29 at $21
+- **BGS 8.5**: 2 sales, newest 2026-01-11 at $40
+- **BGS 8**: 2 sales, newest 2026-05-20 at $20
+- **CGC 5**: 1 sale, newest 2026-07-26 at $10
+- **CGC 5.5**: 1 sale, newest 2024-06-07 at $8
+- **CGC 6**: 1 sale, newest 2025-01-01 at $14
+- **CGC 6.5**: 3 sales, newest 2026-08-13 at $25
+- **CGC 7.5**: 2 sales, newest 2026-11-16 at $40
+- **CGC Authentic**: 4 sales, newest 2026-11-08 at $11
+- **PSA 7.5**: 1 sale, newest 2026-08-04 at $100
+- **PSA 8.5**: 2 sales, newest 2026-01-06 at $55
 
 ## 2016 Pokémon Generations Promo Toys R US Pikachu #26
 `pikachu-generations-promo-26` · checked 2026-12-23 · https://alt.xyz/itm/3f970c3e-6617-475f-b5a3-34ac3ece92ce/sold, https://alt.xyz/itm/180ab023-8c64-4b1a-9879-514aa1685434/sold

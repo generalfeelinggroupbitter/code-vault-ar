@@ -13030,3 +13030,4 @@ shauna-premium-trainer-collection-promo-111 | ONEREAD-DONE | 2026-12-23 | replac
 arcanine-breakpoint-reverse-holo-11 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 20 grades
 ho-oh-mario-pikachu-hanafuda | ONEREAD-DONE | 2026-12-23 | replaced 6 sales (last 12 months + Alt's span per grade) with 28 from Alt; pop 14 grades
 pikachu-libre-japanese-break-promo-holo-247 | ONEREAD-DONE | 2026-12-23 | replaced 12 sales (last 12 months + Alt's span per grade) with 51 from Alt; pop 23 grades
+jolteon-ex-generations-28 | ONEREAD-DONE | 2026-12-23 | replaced 10 sales (last 12 months + Alt's span per grade) with 126 from Alt; pop 35 grades
