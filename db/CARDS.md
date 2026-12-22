@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 464074 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 464251 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -94863,14 +94863,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 4**: 1 sale, newest 2024-07-28 at $3
 
 ## 2015 Pokémon Black Star Promos Mega Premium Collection M Absol Ex #XY63
-`m-absol-ex-star-promo-xy63` · checked 2026-12-20 · https://alt.xyz/itm/0f9a71e0-1fe1-48ef-96ed-d4619b20c305/sold
+`m-absol-ex-star-promo-xy63` · checked 2026-12-22 · https://alt.xyz/itm/0f9a71e0-1fe1-48ef-96ed-d4619b20c305/sold, https://alt.xyz/itm/209cebc2-2b22-4490-8419-c3eb0038ae96/sold
 
-- **PSA 10**: 5 sales, newest 2026-12-13 at $2,225
-- **PSA 9**: 5 sales, newest 2026-11-15 at $118
-- **PSA 8**: 3 sales, newest 2026-12-01 at $100
-- **PSA 7**: 1 sale, newest 2026-12-03 at $136
-- **PSA 1**: 1 sale, newest 2026-10-01 at $51
-- **CGC 8.5**: 1 sale, newest 2026-09-28 at $66
+- **PSA 10**: 15 sales, newest 2026-12-13 at $2,225
+- **PSA 9**: 14 sales, newest 2026-11-15 at $118
+- **PSA 8**: 14 sales, newest 2026-12-01 at $100
+- **PSA 7**: 15 sales, newest 2026-12-03 at $136
+- **PSA 6**: 7 sales, newest 2026-12-03 at $32
+- **PSA 5**: 3 sales, newest 2026-07-10 at $46
+- **PSA 4**: 6 sales, newest 2026-08-02 at $14
+- **PSA 3**: 2 sales, newest 2026-07-07 at $35
+- **PSA 2**: 1 sale, newest 2026-04-26 at $30
+- **PSA 1**: 8 sales, newest 2026-12-18 at $20
+- **CGC 9**: 4 sales, newest 2026-02-04 at $158
+- **CGC 8.5**: 6 sales, newest 2026-09-28 at $66
+- **CGC 8**: 5 sales, newest 2026-06-18 at $78
+- **CGC 7**: 4 sales, newest 2026-09-20 at $19
+- **CGC 4**: 2 sales, newest 2026-09-20 at $10
+- **CGC 6**: 1 sale, newest 2025-11-14 at $10
+- **CGC 6.5**: 2 sales, newest 2026-04-09 at $11
+- **CGC 7.5**: 2 sales, newest 2026-09-20 at $23
+- **CGC Authentic**: 1 sale, newest 2026-08-02 at $10
 
 ## 2015 Pokémon Black Star Promos XY Holo Rayquaza #XY64
 `rayquaza-star-promo-holo-xy64` · checked 2026-12-22 · https://alt.xyz/itm/d8cae349-fb1e-40b2-a271-a524a84f3898/sold, https://alt.xyz/itm/89a62e65-59bd-4981-a6c7-53e8473a04cf/sold
@@ -97921,16 +97934,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 7.5**: 1 sale, newest 2026-12-11 at $700
 
 ## 2015 Pokémon XY Double Crisis Japanese 1st Edition Team Magma's Groudon Ex #015
-`team-magmas-groudon-ex-japanese-double-crisis-1st-edition-15` · checked 2026-12-20 · https://alt.xyz/itm/50ae945b-c444-461d-8354-6d8c64aff0fe/sold
+`team-magmas-groudon-ex-japanese-double-crisis-1st-edition-15` · checked 2026-12-22 · https://alt.xyz/itm/50ae945b-c444-461d-8354-6d8c64aff0fe/sold, https://alt.xyz/itm/89c36ef5-953b-4047-8cdc-f68227daecf7/sold
 
-- **PSA 10**: 16 sales, newest 2026-11-29 at $2,275
-- **PSA 9**: 16 sales, newest 2026-12-16 at $810
-- **PSA 8**: 12 sales, newest 2026-12-15 at $387
-- **PSA 6**: 1 sale, newest 2026-10-17 at $450
-- **PSA 5**: 1 sale, newest 2026-11-01 at $144
-- **PSA 1**: 1 sale, newest 2026-10-11 at $200
-- **CGC 10**: 2 sales, newest 2026-12-06 at $843
-- **BGS 9.5**: 3 sales, newest 2026-10-29 at $715
+- **PSA 10**: 16 sales, newest 2026-11-29 at $2,640
+- **PSA 9**: 14 sales, newest 2026-12-20 at $792
+- **PSA 8**: 16 sales, newest 2026-12-15 at $387
+- **PSA 7**: 13 sales, newest 2026-08-02 at $302
+- **PSA 6**: 8 sales, newest 2026-10-17 at $450
+- **PSA 5**: 5 sales, newest 2026-11-01 at $144
+- **PSA 4**: 3 sales, newest 2026-04-04 at $153
+- **PSA 3**: 4 sales, newest 2026-08-16 at $84
+- **PSA 2**: 1 sale, newest 2026-12-20 at $120
+- **PSA 1**: 8 sales, newest 2026-10-11 at $200
+- **CGC 10**: 15 sales, newest 2026-12-06 at $843
+- **CGC 9.5**: 3 sales, newest 2025-11-23 at $460
+- **CGC 9**: 4 sales, newest 2026-02-15 at $465
+- **CGC 8.5**: 1 sale, newest 2024-07-15 at $140
+- **BGS 10**: 1 sale, newest 2025-08-04 at $1,735
+- **BGS 9.5**: 8 sales, newest 2026-10-29 at $715
+- **BGS 9**: 1 sale, newest 2026-03-04 at $510
+- **CGC 2**: 1 sale, newest 2024-10-06 at $23
+- **CGC 5.5**: 3 sales, newest 2026-03-10 at $206
+- **CGC 7.5**: 4 sales, newest 2026-09-20 at $193
+- **CGC Pristine 10**: 4 sales, newest 2026-05-30 at $3,500
 
 ## 2015 Pokémon XY Double Crisis Portuguese Groudon Ex Da Equipe Magma #15
 `groudon-ex-da-equipe-magma-double-crisis-portuguese-15` · checked 2026-12-22 · https://alt.xyz/itm/0be207f2-458b-4457-b405-de3d0d082842/sold, https://alt.xyz/itm/b277176f-a521-4b22-af08-946826bf29cc/sold
