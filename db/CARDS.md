@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 470503 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 470657 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -94871,11 +94871,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 3 sales, newest 2026-12-03 at $1,000
 
 ## 2015 Pokémon Bandit Ring Japanese 1st Edition Sceptile Ex #82
-`sceptile-ex-japanese-bandit-ring-1st-edition-82` · checked 2026-12-20 · https://alt.xyz/itm/527512f5-d1ac-454c-831e-25c966720bed/sold
+`sceptile-ex-japanese-bandit-ring-1st-edition-82` · checked 2026-12-22 · https://alt.xyz/itm/527512f5-d1ac-454c-831e-25c966720bed/sold, https://alt.xyz/itm/3d90a1e6-a5b9-42ca-ae6b-2f097d72b1b2/sold
 
-- **PSA 10**: 4 sales, newest 2026-10-20 at $750
-- **PSA 9**: 4 sales, newest 2026-11-12 at $150
+- **PSA 10**: 15 sales, newest 2026-10-20 at $750
+- **PSA 9**: 16 sales, newest 2026-11-12 at $150
+- **PSA 8**: 1 sale, newest 2026-05-31 at $42
+- **PSA 7**: 1 sale, newest 2023-10-23 at $16
+- **CGC 10**: 2 sales, newest 2025-08-01 at $72
 - **CGC 9.5**: 1 sale, newest 2026-10-05 at $100
+- **CGC 9**: 3 sales, newest 2026-08-28 at $87
+- **BGS 9.5**: 1 sale, newest 2023-09-17 at $47
 
 ## 2015 Pokémon Bandit Ring Japanese 1st Edition Tyranitar Ex #42
 `tyranitar-ex-japanese-bandit-ring-1st-edition-42` · checked 2026-12-20 · https://alt.xyz/itm/014beb10-ff23-40f9-8793-ba8e6ef847c4/sold
@@ -97737,14 +97742,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1**: 1 sale, newest 2026-11-08 at $56
 
 ## 2015 Pokémon XY Breakthrough Brigette #161
-`brigette-breakthrough-161` · checked 2026-12-20 · https://alt.xyz/itm/4f1373b6-863f-4842-a068-c582e3de7aeb/sold
+`brigette-breakthrough-161` · checked 2026-12-22 · https://alt.xyz/itm/4f1373b6-863f-4842-a068-c582e3de7aeb/sold, https://alt.xyz/itm/ee174c07-72ae-48df-b7ee-4b9b7b921bb5/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-23 at $650
-- **PSA 9**: 2 sales, newest 2026-12-16 at $58
-- **PSA 8**: 6 sales, newest 2026-11-29 at $50
-- **CGC 10**: 1 sale, newest 2026-10-21 at $320
-- **CGC 9.5**: 1 sale, newest 2026-11-02 at $90
-- **CGC 8.5**: 1 sale, newest 2026-10-16 at $52
+- **PSA 10**: 15 sales, newest 2026-11-23 at $650
+- **PSA 9**: 16 sales, newest 2026-12-20 at $37
+- **PSA 8**: 15 sales, newest 2026-11-29 at $50
+- **PSA 7**: 16 sales, newest 2026-10-31 at $43
+- **PSA 6**: 15 sales, newest 2026-12-15 at $36
+- **PSA 5**: 3 sales, newest 2025-12-08 at $29
+- **PSA 4**: 2 sales, newest 2025-05-03 at $10
+- **PSA 3**: 2 sales, newest 2026-12-02 at $8
+- **CGC 10**: 4 sales, newest 2026-10-21 at $320
+- **CGC 9.5**: 3 sales, newest 2026-11-02 at $90
+- **CGC 9**: 3 sales, newest 2026-04-09 at $59
+- **CGC 8.5**: 10 sales, newest 2026-10-16 at $52
+- **CGC 8**: 9 sales, newest 2026-12-10 at $28
+- **CGC 7**: 5 sales, newest 2026-09-13 at $20
+- **BGS 9.5**: 3 sales, newest 2025-11-09 at $65
+- **BGS 9**: 5 sales, newest 2026-10-11 at $43
+- **BGS 8**: 2 sales, newest 2026-10-04 at $29
+- **BGS 7**: 3 sales, newest 2025-12-19 at $24
+- **BGS 7.5**: 1 sale, newest 2023-07-05 at $30
+- **CGC 6.5**: 1 sale, newest 2026-09-20 at $18
+- **CGC 7.5**: 2 sales, newest 2026-09-13 at $19
+- **PSA 8.5**: 1 sale, newest 2026-03-08 at $72
 
 ## 2015 Pokémon XY Breakthrough Cosmos Champions Tin Holo Gengar #60
 `gengar-breakthrough-cosmos-holo-60` · checked 2026-12-22 · https://alt.xyz/itm/518f1b6b-24b7-4d0f-98b3-f2b0f2d1377f/sold, https://alt.xyz/itm/0a5a009f-c44e-401b-bc50-b21c364cc1a4/sold
