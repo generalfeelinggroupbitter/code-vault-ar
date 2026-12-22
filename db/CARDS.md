@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 475417 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 475467 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -96371,9 +96371,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 1 sale, newest 2025-12-21 at $104
 
 ## 2015 Pokémon Red Flash 1st Edition Japanese Magneton #24
-`magneton-japanese-red-flash-1st-edition-24` · checked 2026-12-20 · https://alt.xyz/itm/f33ac888-ab1b-4be2-984e-441505bbceb7/sold
+`magneton-japanese-red-flash-1st-edition-24` · checked 2026-12-22 · https://alt.xyz/itm/f33ac888-ab1b-4be2-984e-441505bbceb7/sold, https://alt.xyz/itm/8181cd67-d9d9-43bc-81f8-20905e58dd43/sold
 
-- **PSA 10**: 4 sales, newest 2026-10-18 at $131
+- **PSA 10**: 12 sales, newest 2026-10-18 at $131
+- **PSA 9**: 3 sales, newest 2026-05-06 at $25
+- **CGC 8.5**: 1 sale, newest 2025-06-22 at $6
+- **CGC Pristine 10**: 5 sales, newest 2026-07-05 at $60
 
 ## 2015 Pokémon Red Flash 1st Edition Japanese Marowak #35
 `marowak-japanese-red-flash-1st-edition-35` · checked 2026-12-20 · https://alt.xyz/itm/96c810ec-7232-4223-9c51-c9a200a5cf8b/sold
@@ -99642,10 +99645,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 6.5**: 1 sale, newest 2024-04-28 at $37
 
 ## 2015 Pokémon XY Emerald Break Japanese 1st Edition Thundurus Ex #79
-`thundurus-ex-japanese-emerald-break-1st-edition-79` · checked 2026-12-20 · https://alt.xyz/itm/6b9301f1-1d0f-4b23-a9bc-beca153d6746/sold
+`thundurus-ex-japanese-emerald-break-1st-edition-79` · checked 2026-12-22 · https://alt.xyz/itm/6b9301f1-1d0f-4b23-a9bc-beca153d6746/sold, https://alt.xyz/itm/bf0b6701-04ab-4127-93f4-e2aaf34f42eb/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-04 at $204
+- **PSA 10**: 13 sales, newest 2026-12-04 at $204
+- **PSA 9**: 16 sales, newest 2026-12-20 at $51
+- **PSA 8**: 1 sale, newest 2025-04-27 at $41
+- **CGC 10**: 2 sales, newest 2026-01-01 at $88
 - **CGC 9**: 1 sale, newest 2026-12-02 at $70
+- **BGS 10**: 1 sale, newest 2025-06-02 at $189
+- **CGC Pristine 10**: 1 sale, newest 2025-08-04 at $168
 
 ## 2015 Pokémon XY Emerald Break Japanese Holo 1st Edition Jirachi #35
 `jirachi-japanese-emerald-break-1st-edition-holo-35` · checked 2026-12-22 · https://alt.xyz/itm/e6387cf1-680a-495b-854c-d28ba0de8ca8/sold, https://alt.xyz/itm/47cac931-99ee-4c08-afa8-70a284d33447/sold
