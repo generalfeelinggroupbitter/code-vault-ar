@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 492316 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 492546 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -105570,11 +105570,36 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-10-29 at $190
 
 ## 2016 Pokémon XY Evolutions Holo Magneton #38
-`magneton-evolutions-holo-38` · checked 2026-12-22 · https://alt.xyz/itm/b709e788-4000-4732-bed0-4b5b60d6b13c/sold
+`magneton-evolutions-holo-38` · checked 2026-12-23 · https://alt.xyz/itm/b709e788-4000-4732-bed0-4b5b60d6b13c/sold, https://alt.xyz/itm/ad1eb56d-9220-44e2-82ac-268cc4575d06/sold
 
-- **PSA 10**: 1 sale, newest 2026-09-28 at $33,000
-- **CGC 10**: 3 sales, newest 2026-11-01 at $450
-- **CGC 9.5**: 1 sale, newest 2026-10-09 at $150
+- **PSA 10**: 13 sales, newest 2026-09-28 at $33,000
+- **PSA 9**: 11 sales, newest 2026-12-21 at $41
+- **PSA 8**: 16 sales, newest 2026-12-21 at $13
+- **PSA 7**: 16 sales, newest 2026-11-07 at $15
+- **PSA 6**: 14 sales, newest 2026-10-22 at $30
+- **PSA 5**: 2 sales, newest 2026-07-14 at $13
+- **PSA 4**: 1 sale, newest 2026-02-28 at $8
+- **PSA 3**: 2 sales, newest 2025-10-13 at $9
+- **CGC 10**: 14 sales, newest 2026-11-01 at $450
+- **CGC 9.5**: 10 sales, newest 2026-10-09 at $150
+- **CGC 9**: 15 sales, newest 2026-12-13 at $26
+- **CGC 8.5**: 14 sales, newest 2026-12-16 at $2
+- **CGC 8**: 15 sales, newest 2026-12-17 at $14
+- **CGC 7**: 2 sales, newest 2025-09-28 at $13
+- **BGS 9**: 5 sales, newest 2026-07-24 at $8
+- **BGS 8.5**: 2 sales, newest 2026-10-26 at $20
+- **BGS 8**: 2 sales, newest 2025-08-31 at $8
+- **CGC 5**: 2 sales, newest 2026-04-12 at $7
+- **CGC 5.5**: 2 sales, newest 2026-07-26 at $6
+- **CGC 6**: 2 sales, newest 2025-12-14 at $10
+- **CGC 6.5**: 3 sales, newest 2025-12-07 at $7
+- **CGC 7.5**: 13 sales, newest 2026-06-09 at $10
+- **CGC Authentic**: 7 sales, newest 2026-12-13 at $6
+- **CGC Pristine 10**: 1 sale, newest 2026-12-13 at $1,680
+- **PSA 8.5**: 6 sales, newest 2025-12-07 at $11
+- **SGC 8**: 1 sale, newest 2024-09-26 at $11
+- **SGC 9**: 2 sales, newest 2025-04-20 at $4
+- **TAG 9**: 1 sale, newest 2026-12-10 at $28
 
 ## 2016 Pokémon XY Evolutions Holo Mew #53
 `mew-evolutions-holo-53` · checked 2026-12-22 · https://alt.xyz/itm/29c02829-cc28-40b5-b78b-d6a4b96522f8/sold
@@ -106658,14 +106683,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-10-30 at $120
 
 ## 2016 Pokémon XY Pokekyun Collection Japanese 1st Edition Pikachu #010
-`pikachu-japanese-pokekyun-collection-1st-edition-10` · checked 2026-12-22 · https://alt.xyz/itm/382307ba-ac6f-4141-b1f7-a59e5f12fd85/sold
+`pikachu-japanese-pokekyun-collection-1st-edition-10` · checked 2026-12-23 · https://alt.xyz/itm/382307ba-ac6f-4141-b1f7-a59e5f12fd85/sold, https://alt.xyz/itm/40cc91d6-8e58-4ba1-9734-32831e2f27e8/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-18 at $3,299
-- **PSA 9**: 6 sales, newest 2026-12-13 at $916
-- **PSA 8**: 1 sale, newest 2026-11-15 at $812
+- **PSA 9**: 16 sales, newest 2026-12-13 at $916
+- **PSA 8**: 12 sales, newest 2026-11-15 at $812
+- **PSA 6**: 4 sales, newest 2026-07-22 at $530
+- **PSA 5**: 1 sale, newest 2026-07-04 at $610
+- **PSA 4**: 1 sale, newest 2026-03-10 at $390
 - **PSA 3**: 1 sale, newest 2026-10-15 at $510
+- **BGS 10**: 7 sales, newest 2026-09-23 at $3,400
+- **BGS 9.5**: 2 sales, newest 2026-08-21 at $2,000
 - **BGS 9**: 1 sale, newest 2026-10-04 at $810
-- **BBlack Label 10**: 1 sale, newest 2026-10-29 at $32,326
+- **BGS 8**: 1 sale, newest 2025-02-17 at $171
+- **BGS Black Label 10**: 2 sales, newest 2026-10-29 at $32,326
+- **PSA Authentic**: 3 sales, newest 2025-11-22 at $2,300
 
 ## 2016 Pokémon XY Pokekyun Collection Japanese 1st Edition Sylveon Ex #025
 `sylveon-ex-japanese-pokekyun-collection-1st-edition-25` · checked 2026-12-22 · https://alt.xyz/itm/b44a2218-f5a4-42ef-944e-c4a430a685e1/sold
