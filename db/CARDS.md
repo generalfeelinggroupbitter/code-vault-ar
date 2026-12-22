@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 504899 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 505087 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -103014,14 +103014,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 2 sales, newest 2026-12-17 at $179
 
 ## 2016 Evolutions English Prerelease Promo Charizard #11
-`charizard-evolutions-promo-prerelease-11` · checked 2026-12-22 · https://alt.xyz/itm/44fb49ed-626b-4488-ae46-baae7eac248f/sold
+`charizard-evolutions-promo-prerelease-11` · checked 2026-12-23 · https://alt.xyz/itm/44fb49ed-626b-4488-ae46-baae7eac248f/sold, https://alt.xyz/itm/21813b3a-307a-41d3-a36f-eb20d546d5a1/sold
 
 - **CGC 10**: 1 sale, newest 2026-10-08 at $3,500
-- **CGC 9.5**: 1 sale, newest 2026-11-29 at $1,020
-- **CGC 9**: 4 sales, newest 2026-11-16 at $720
-- **CGC 8.5**: 4 sales, newest 2026-12-20 at $576
-- **CGC 8**: 2 sales, newest 2026-11-09 at $596
-- **CGC 7**: 1 sale, newest 2026-12-06 at $310
+- **CGC 9.5**: 2 sales, newest 2026-11-29 at $1,020
+- **CGC 9**: 10 sales, newest 2026-11-16 at $720
+- **CGC 8.5**: 10 sales, newest 2026-12-14 at $600
+- **CGC 8**: 7 sales, newest 2026-11-09 at $596
+- **CGC 7**: 4 sales, newest 2026-12-06 at $310
+- **CGC 6.5**: 1 sale, newest 2025-03-16 at $350
+- **CGC 7.5**: 3 sales, newest 2026-09-06 at $444
 
 ## 2016 Evolutions English Reverse Holo Ponyta #19
 `ponyta-evolutions-reverse-holo-19` · checked 2026-12-22 · https://alt.xyz/itm/f616a165-b0a7-40ae-8e02-322463a46181/sold
@@ -106425,10 +106427,35 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2022-06-21 at $27
 
 ## 2016 Pokémon XY Evolutions Holo Machamp #59
-`machamp-evolutions-holo-59` · checked 2026-12-22 · https://alt.xyz/itm/d0f35526-fff4-4127-a571-c097c878d076/sold
+`machamp-evolutions-holo-59` · checked 2026-12-23 · https://alt.xyz/itm/d0f35526-fff4-4127-a571-c097c878d076/sold, https://alt.xyz/itm/b458fc27-415c-4f31-b1b9-522bc2636cf0/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-25 at $2,550
-- **PSA 9**: 1 sale, newest 2026-10-29 at $190
+- **PSA 10**: 15 sales, newest 2026-11-25 at $2,550
+- **PSA 9**: 16 sales, newest 2026-12-12 at $48
+- **PSA 8**: 16 sales, newest 2026-12-19 at $21
+- **PSA 7**: 15 sales, newest 2026-11-22 at $12
+- **PSA 6**: 11 sales, newest 2026-06-24 at $10
+- **PSA 5**: 1 sale, newest 2025-08-15 at $9
+- **PSA 4**: 2 sales, newest 2026-07-09 at $15
+- **PSA 3**: 1 sale, newest 2025-05-13 at $6
+- **CGC 10**: 9 sales, newest 2026-10-08 at $70
+- **CGC 9.5**: 5 sales, newest 2025-04-23 at $11
+- **CGC 9**: 15 sales, newest 2026-12-20 at $25
+- **CGC 8.5**: 16 sales, newest 2026-12-03 at $13
+- **CGC 8**: 8 sales, newest 2026-05-06 at $9
+- **BGS 9.5**: 1 sale, newest 2022-07-12 at $26
+- **BGS 9**: 11 sales, newest 2026-07-05 at $22
+- **BGS 8.5**: 7 sales, newest 2025-09-11 at $35
+- **BGS 8**: 2 sales, newest 2023-04-10 at $153
+- **CGC 4.5**: 1 sale, newest 2026-11-10 at $10
+- **CGC 6**: 2 sales, newest 2026-11-29 at $22
+- **CGC 6.5**: 2 sales, newest 2026-06-28 at $13
+- **CGC Authentic**: 1 sale, newest 2026-03-22 at $7
+- **CGC Pristine 10**: 3 sales, newest 2026-03-29 at $492
+- **PSA 7.5**: 1 sale, newest 2026-05-30 at $23
+- **PSA 8.5**: 2 sales, newest 2023-01-22 at $13
+- **SGC 8**: 2 sales, newest 2024-09-26 at $18
+- **SGC 8.5**: 2 sales, newest 2024-09-26 at $18
+- **SGC 9**: 1 sale, newest 2024-01-02 at $10
 
 ## 2016 Pokémon XY Evolutions Holo Magneton #38
 `magneton-evolutions-holo-38` · checked 2026-12-23 · https://alt.xyz/itm/b709e788-4000-4732-bed0-4b5b60d6b13c/sold, https://alt.xyz/itm/ad1eb56d-9220-44e2-82ac-268cc4575d06/sold

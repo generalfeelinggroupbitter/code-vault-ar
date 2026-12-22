@@ -12967,3 +12967,5 @@ umbreon-star-promo-cosmos-holo-xy96 | ONEREAD-DONE | 2026-12-23 | replaced 77 sa
 glaceon-ex-fates-collide-116 | ONEREAD-DONE | 2026-12-23 | replaced 38 sales (last 12 months + Alt's span per grade) with 167 from Alt; pop 39 grades
 magikarp-evolutions-reverse-holo-33 | ONEREAD-DONE | 2026-12-23 | replaced 9 sales (last 12 months + Alt's span per grade) with 111 from Alt; pop 30 grades
 charizard-ex-generations-holo-11 | ONEREAD-DONE | 2026-12-23 | replaced 18 sales (last 12 months + Alt's span per grade) with 158 from Alt; pop 37 grades
+charizard-evolutions-promo-prerelease-11 | ONEREAD-DONE | 2026-12-23 | replaced 13 sales (last 12 months + Alt's span per grade) with 38 from Alt; pop 10 grades
+machamp-evolutions-holo-59 | ONEREAD-DONE | 2026-12-23 | replaced 5 sales (last 12 months + Alt's span per grade) with 168 from Alt; pop 38 grades

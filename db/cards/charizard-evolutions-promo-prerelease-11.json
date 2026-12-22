@@ -16,12 +16,6 @@
  "certs": {},
  "sales": [
   {
-   "d": "2026-12-20",
-   "g": "CGC 8.5",
-   "usd": 576,
-   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
-  },
-  {
    "d": "2026-12-14",
    "g": "CGC 8.5",
    "usd": 600,
@@ -53,8 +47,8 @@
   },
   {
    "d": "2026-11-09",
-   "g": "CGC 8",
-   "usd": 596,
+   "g": "CGC 9",
+   "usd": 710,
    "v": "Alt-reported eBay (auction)"
   },
   {
@@ -65,8 +59,8 @@
   },
   {
    "d": "2026-11-09",
-   "g": "CGC 9",
-   "usd": 710,
+   "g": "CGC 8",
+   "usd": 596,
    "v": "Alt-reported eBay (auction)"
   },
   {
@@ -92,14 +86,213 @@
    "g": "CGC 9",
    "usd": 1120,
    "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-09-11",
+   "g": "CGC 7",
+   "usd": 550,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-09-06",
+   "g": "CGC 7.5",
+   "usd": 444,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-08-20",
+   "g": "CGC 7.5",
+   "usd": 550,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-07-15",
+   "g": "CGC 8",
+   "usd": 1000,
+   "v": "Alt-reported PWCC/Fanatics Collect (best offer)"
+  },
+  {
+   "d": "2026-07-11",
+   "g": "CGC 8",
+   "usd": 685,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-06-14",
+   "g": "CGC 9.5",
+   "usd": 1290,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-02-26",
+   "g": "CGC 8.5",
+   "usd": 710,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-02-13",
+   "g": "CGC 8",
+   "usd": 600,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-01-26",
+   "g": "CGC 9",
+   "usd": 650,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-01-25",
+   "g": "CGC 9",
+   "usd": 650,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2025-10-14",
+   "g": "CGC 9",
+   "usd": 650,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2025-09-15",
+   "g": "CGC 8.5",
+   "usd": 450,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2025-08-29",
+   "g": "CGC 9",
+   "usd": 550,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2025-07-20",
+   "g": "CGC 7",
+   "usd": 312,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2025-07-10",
+   "g": "CGC 8.5",
+   "usd": 330,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2025-04-10",
+   "g": "CGC 9",
+   "usd": 400,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2025-03-16",
+   "g": "CGC 6.5",
+   "usd": 350,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2025-03-09",
+   "g": "CGC 9",
+   "usd": 355,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2025-03-04",
+   "g": "CGC 7.5",
+   "usd": 252,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2025-01-28",
+   "g": "CGC 8.5",
+   "usd": 420,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2024-11-28",
+   "g": "CGC 8.5",
+   "usd": 300,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2024-11-20",
+   "g": "CGC 8.5",
+   "usd": 381,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2024-08-11",
+   "g": "CGC 7",
+   "usd": 310,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2024-05-20",
+   "g": "CGC 8.5",
+   "usd": 344,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2023-12-09",
+   "g": "CGC 8",
+   "usd": 360,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2023-10-26",
+   "g": "CGC 8",
+   "usd": 280,
+   "v": "Alt-reported eBay (auction)"
   }
  ],
  "searched": [
   "Alt"
  ],
  "sources": [
-  "https://alt.xyz/itm/44fb49ed-626b-4488-ae46-baae7eac248f/sold"
+  "https://alt.xyz/itm/44fb49ed-626b-4488-ae46-baae7eac248f/sold",
+  "https://alt.xyz/itm/21813b3a-307a-41d3-a36f-eb20d546d5a1/sold"
  ],
  "note": "Era sweep 2016 (Alt sold listings, last 90 days, $117+ so far; $50-117 still to search), owner 22 Dec 17:24.",
- "asOf": "2026-12-22"
+ "asOf": "2026-12-23",
+ "pop": [
+  [
+   "CGC 10",
+   2
+  ],
+  [
+   "CGC 9.5",
+   2
+  ],
+  [
+   "CGC 9",
+   23
+  ],
+  [
+   "CGC 8.5",
+   64
+  ],
+  [
+   "CGC 8",
+   46
+  ],
+  [
+   "CGC 7.5",
+   18
+  ],
+  [
+   "CGC 7",
+   12
+  ],
+  [
+   "CGC 6.5",
+   6
+  ],
+  [
+   "CGC 6",
+   3
+  ],
+  [
+   "CGC 5.5",
+   1
+  ]
+ ]
 }
