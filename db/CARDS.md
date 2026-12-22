@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 506868 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 507032 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -103107,15 +103107,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 5 sales, newest 2026-10-27 at $131
 
 ## 2016 Pokemo XY Pokekyun Collection Japanese 1st Edition Sylveon Ex #026
-`sylveon-ex-japanese-pokemo-pokekyun-collection-1st-edition-26` · checked 2026-12-22 · https://alt.xyz/itm/8e0b9cd7-2325-4138-964c-7cd422828432/sold
+`sylveon-ex-japanese-pokemo-pokekyun-collection-1st-edition-26` · checked 2026-12-23 · https://alt.xyz/itm/8e0b9cd7-2325-4138-964c-7cd422828432/sold, https://alt.xyz/itm/d8851be1-73c4-434d-bae8-051974ded684/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-20 at $1,877
-- **PSA 9**: 6 sales, newest 2026-12-10 at $676
-- **PSA 8**: 2 sales, newest 2026-11-07 at $693
-- **PSA 5**: 1 sale, newest 2026-12-01 at $350
-- **CGC 10**: 1 sale, newest 2026-11-19 at $900
+- **PSA 10**: 16 sales, newest 2026-12-20 at $2,000
+- **PSA 9**: 15 sales, newest 2026-12-10 at $676
+- **PSA 8**: 14 sales, newest 2026-11-07 at $693
+- **PSA 7**: 1 sale, newest 2023-07-21 at $300
+- **PSA 6**: 2 sales, newest 2026-08-25 at $710
+- **PSA 5**: 2 sales, newest 2026-12-01 at $350
+- **PSA 4**: 1 sale, newest 2024-05-03 at $126
+- **PSA 1**: 1 sale, newest 2025-02-03 at $220
+- **CGC 10**: 4 sales, newest 2026-11-19 at $900
 - **CGC 9**: 1 sale, newest 2026-10-14 at $750
 - **CGC 8**: 1 sale, newest 2026-12-06 at $450
+- **BGS 10**: 4 sales, newest 2026-11-05 at $1,956
+- **BGS 9.5**: 2 sales, newest 2025-01-10 at $525
+- **CGC Authentic**: 1 sale, newest 2026-01-18 at $324
+- **CGC Pristine 10**: 11 sales, newest 2026-08-23 at $2,725
+- **SGC 10**: 1 sale, newest 2026-07-12 at $1,342
 
 ## 2016 Pokken Tournament Amiibo Japanese Dark Mewtwo
 `dark-mewtwo-japanese-pokken-tournament-amiibo` · checked 2026-12-22 · https://alt.xyz/itm/f2db3874-6757-4f6b-a1fa-aa4c6e7d51d2/sold
@@ -104472,11 +104481,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 10**: 1 sale, newest 2026-09-28 at $120
 
 ## 2016 Pokémon XY 20th Anniversary Collection Japanese 1st Edition Holo Gyarados #32
-`gyarados-japanese-20th-anniversary-collection-1st-edition-holo-32` · checked 2026-12-22 · https://alt.xyz/itm/0fe0a26e-4008-4207-a61d-d9ad1de3cfe3/sold
+`gyarados-japanese-20th-anniversary-collection-1st-edition-holo-32` · checked 2026-12-23 · https://alt.xyz/itm/0fe0a26e-4008-4207-a61d-d9ad1de3cfe3/sold, https://alt.xyz/itm/6beaab03-3bdd-4c0d-85e9-b58d86b28fab/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-12 at $116
-- **CGC 10**: 2 sales, newest 2026-10-19 at $119
-- **BBlack Label 10**: 1 sale, newest 2026-11-19 at $2,730
+- **PSA 10**: 14 sales, newest 2026-12-13 at $113
+- **PSA 9**: 15 sales, newest 2026-12-06 at $38
+- **PSA 8**: 8 sales, newest 2026-09-13 at $38
+- **PSA 7**: 1 sale, newest 2023-03-04 at $15
+- **PSA 5**: 1 sale, newest 2026-06-28 at $40
+- **CGC 10**: 16 sales, newest 2026-11-28 at $60
+- **CGC 9.5**: 4 sales, newest 2026-10-03 at $45
+- **CGC 9**: 9 sales, newest 2026-05-07 at $33
+- **CGC 8.5**: 8 sales, newest 2026-11-01 at $18
+- **CGC 8**: 2 sales, newest 2026-11-29 at $11
+- **CGC 7**: 1 sale, newest 2024-06-16 at $11
+- **BGS 10**: 15 sales, newest 2026-02-12 at $86
+- **BGS 9.5**: 15 sales, newest 2026-12-13 at $38
+- **BGS 9**: 3 sales, newest 2026-12-05 at $34
+- **BGS Black Label 10**: 3 sales, newest 2026-11-19 at $2,730
+- **CGC Authentic**: 2 sales, newest 2026-08-08 at $554
+- **CGC Pristine 10**: 16 sales, newest 2026-11-26 at $100
+- **SGC 10**: 1 sale, newest 2022-02-09 at $60
 
 ## 2016 Pokémon XY 20th Anniversary Collection Japanese 1st Edition Holo Hitmonchan #60
 `hitmonchan-japanese-20th-anniversary-collection-1st-edition-holo-60` · checked 2026-12-22 · https://alt.xyz/itm/ccc819de-28a2-4a24-b859-ddb82609eca7/sold

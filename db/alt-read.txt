@@ -12989,3 +12989,5 @@ gyarados-ex-breakpoint-holo-26 | ONEREAD-DONE | 2026-12-23 | replaced 11 sales (
 volcarona-reverse-foil-steam-siege-reverse-holo-15 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 25 from Alt; pop 4 grades
 gyarados-spirit-link-breakpoint-reverse-holo-101 | ONEREAD-DONE | 2026-12-23 | replaced 4 sales (last 12 months + Alt's span per grade) with 22 from Alt; pop 11 grades
 m-gyarados-ex-breakpoint-115 | ONEREAD-DONE | 2026-12-23 | replaced 59 sales (last 12 months + Alt's span per grade) with 226 from Alt; pop 43 grades
+sylveon-ex-japanese-pokemo-pokekyun-collection-1st-edition-26 | ONEREAD-DONE | 2026-12-23 | replaced 28 sales (last 12 months + Alt's span per grade) with 77 from Alt; pop 30 grades
+gyarados-japanese-20th-anniversary-collection-1st-edition-holo-32 | ONEREAD-DONE | 2026-12-23 | replaced 19 sales (last 12 months + Alt's span per grade) with 134 from Alt; pop 24 grades
