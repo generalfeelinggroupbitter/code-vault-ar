@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 475361 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 475417 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -100692,10 +100692,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 1 sale, newest 2026-11-10 at $60
 
 ## 2015 Pokémon XY Red Flash Japanese 1st Edition M Houndoom Ex #10
-`m-houndoom-ex-japanese-red-flash-1st-edition-10` · checked 2026-12-20 · https://alt.xyz/itm/f42b6c99-1f96-48a1-b087-35b1702f0a0e/sold
+`m-houndoom-ex-japanese-red-flash-1st-edition-10` · checked 2026-12-22 · https://alt.xyz/itm/f42b6c99-1f96-48a1-b087-35b1702f0a0e/sold, https://alt.xyz/itm/ebd79145-fefe-4321-82f5-a6665154ad24/sold
 
-- **PSA 10**: 12 sales, newest 2026-12-03 at $112
-- **PSA 9**: 1 sale, newest 2026-10-18 at $59
+- **PSA 10**: 16 sales, newest 2026-12-03 at $112
+- **PSA 9**: 13 sales, newest 2026-11-19 at $23
+- **PSA 8**: 4 sales, newest 2026-10-04 at $23
+- **PSA 6**: 2 sales, newest 2025-02-12 at $14
+- **PSA 5**: 3 sales, newest 2026-05-21 at $28
+- **CGC 10**: 4 sales, newest 2026-12-05 at $45
+- **CGC 8.5**: 1 sale, newest 2026-02-26 at $21
+- **CGC 8**: 1 sale, newest 2025-07-27 at $20
+- **BGS 10**: 2 sales, newest 2025-12-21 at $81
+- **BGS 9.5**: 4 sales, newest 2026-05-22 at $104
+- **CGC Pristine 10**: 5 sales, newest 2026-10-14 at $200
 
 ## 2015 Pokémon XY Red Flash Japanese 1st Edition M Mewtwo Ex #63
 `m-mewtwo-ex-japanese-red-flash-1st-edition-63` · checked 2026-12-22 · https://alt.xyz/itm/6c9420f6-3c6c-4e79-9b06-fe7b01a1b57c/sold, https://alt.xyz/itm/283004be-3990-46ba-8b1c-0335afbeb405/sold
@@ -101653,10 +101662,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 6 sales, newest 2026-05-21 at $120
 
 ## 2015 XY & XY Break Promo Japanese Pokémon Center Promotion Team Aqua Grunt #119
-`team-aqua-grunt-japanese-break-promo-119` · checked 2026-12-20 · https://alt.xyz/itm/30ea3749-a2f5-4fea-beeb-f146d97220c6/sold
+`team-aqua-grunt-japanese-break-promo-119` · checked 2026-12-22 · https://alt.xyz/itm/30ea3749-a2f5-4fea-beeb-f146d97220c6/sold, https://alt.xyz/itm/462cf560-20d8-4e97-b6b6-46ad038250f5/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-19 at $131
-- **PSA 9**: 1 sale, newest 2026-09-27 at $71
+- **PSA 10**: 12 sales, newest 2026-11-19 at $131
+- **PSA 9**: 4 sales, newest 2026-09-27 at $71
+- **CGC 8.5**: 1 sale, newest 2026-03-29 at $28
 
 ## 2015 XY Concept Pack Legendary Shine Collection 1st Edition Japanese Meowth #022
 `meowth-japanese-concept-pack-legendary-shine-collection-1st-edition-22` · checked 2026-12-20 · https://alt.xyz/itm/e46c1e50-0072-4e8b-b566-f49781fdd850/sold
