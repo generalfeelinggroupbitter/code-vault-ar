@@ -12867,3 +12867,5 @@ tyranitar-star-promo-staff-prerelease-xy130 | ONEREAD-DONE | 2026-12-23 | replac
 keldeo-star-promo-holo-xy118 | ONEREAD-DONE | 2026-12-23 | replaced 9 sales (last 12 months + Alt's span per grade) with 98 from Alt; pop 27 grades
 zapdos-generations-holo-29 | ONEREAD-DONE | 2026-12-23 | replaced 30 sales (last 12 months + Alt's span per grade) with 141 from Alt; pop 32 grades
 darkrai-star-promo-xy114 | ONEREAD-DONE | 2026-12-23 | replaced 49 sales (last 12 months + Alt's span per grade) with 178 from Alt; pop 34 grades
+charizard-evolutions-holo-11 | ONEREAD-DONE | 2026-12-23 | replaced 143 sales (last 12 months + Alt's span per grade) with 505 from Alt; pop 53 grades
+charizard-ex-star-promo-xy121 | ONEREAD-DONE | 2026-12-23 | replaced 123 sales (last 12 months + Alt's span per grade) with 375 from Alt; pop 51 grades
