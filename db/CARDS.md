@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 497671 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 497955 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -106770,21 +106770,41 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8.5**: 2 sales, newest 2026-11-01 at $491
 
 ## 2016 Pokémon XY Fates Collide Ultra Rare Umbreon Ex #119
-`umbreon-ex-fates-collide-119` · checked 2026-12-22 · https://alt.xyz/itm/49653d48-9ae4-4007-832a-6edc2ef90d0f/sold
+`umbreon-ex-fates-collide-119` · checked 2026-12-23 · https://alt.xyz/itm/49653d48-9ae4-4007-832a-6edc2ef90d0f/sold, https://alt.xyz/itm/570f1204-6329-4609-9987-916b0dff3e5c/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-21 at $3,600
-- **PSA 9**: 16 sales, newest 2026-12-20 at $408
-- **PSA 8**: 16 sales, newest 2026-12-20 at $158
-- **PSA 7**: 16 sales, newest 2026-12-19 at $119
-- **PSA 6**: 2 sales, newest 2026-11-19 at $139
-- **PSA 5**: 3 sales, newest 2026-11-12 at $123
-- **PSA 3**: 1 sale, newest 2026-12-05 at $200
-- **PSA 1**: 4 sales, newest 2026-12-03 at $150
-- **CGC 10**: 7 sales, newest 2026-11-19 at $660
-- **CGC 9**: 7 sales, newest 2026-12-06 at $153
-- **CGC 8.5**: 4 sales, newest 2026-12-02 at $125
-- **CGC 8**: 4 sales, newest 2026-10-24 at $141
-- **BGS 9**: 2 sales, newest 2026-12-09 at $262
+- **PSA 10**: 13 sales, newest 2026-12-19 at $4,151
+- **PSA 9**: 14 sales, newest 2026-12-19 at $390
+- **PSA 8**: 16 sales, newest 2026-12-20 at $172
+- **PSA 7**: 15 sales, newest 2026-12-19 at $119
+- **PSA 6**: 12 sales, newest 2026-12-20 at $99
+- **PSA 5**: 15 sales, newest 2026-12-07 at $99
+- **PSA 4**: 15 sales, newest 2026-12-15 at $100
+- **PSA 3**: 7 sales, newest 2026-12-05 at $200
+- **PSA 2**: 4 sales, newest 2026-12-20 at $38
+- **PSA 1**: 15 sales, newest 2026-12-16 at $110
+- **CGC 10**: 14 sales, newest 2026-11-19 at $660
+- **CGC 9.5**: 5 sales, newest 2026-02-08 at $336
+- **CGC 9**: 16 sales, newest 2026-12-06 at $153
+- **CGC 8.5**: 15 sales, newest 2026-12-02 at $125
+- **CGC 8**: 16 sales, newest 2026-12-02 at $87
+- **CGC 7**: 4 sales, newest 2026-04-22 at $120
+- **BGS 9.5**: 7 sales, newest 2026-08-03 at $821
+- **BGS 9**: 10 sales, newest 2026-12-09 at $262
+- **BGS 8.5**: 11 sales, newest 2026-08-10 at $151
+- **BGS 8**: 4 sales, newest 2026-05-31 at $114
+- **BGS Authentic**: 1 sale, newest 2026-09-15 at $34
+- **CGC 2.5**: 2 sales, newest 2026-10-04 at $29
+- **CGC 4.5**: 2 sales, newest 2026-10-25 at $62
+- **CGC 6**: 1 sale, newest 2025-10-04 at $100
+- **CGC 6.5**: 7 sales, newest 2026-11-09 at $80
+- **CGC 7.5**: 9 sales, newest 2026-07-09 at $125
+- **CGC Authentic**: 7 sales, newest 2026-11-15 at $66
+- **CGC Pristine 10**: 1 sale, newest 2026-10-30 at $7,500
+- **PSA 1.5**: 1 sale, newest 2026-09-19 at $233
+- **SGC 10**: 1 sale, newest 2026-04-29 at $690
+- **SGC 7**: 1 sale, newest 2026-06-20 at $100
+- **SGC 8.5**: 1 sale, newest 2022-09-16 at $45
+- **SGC 9.5**: 1 sale, newest 2024-04-10 at $76
 
 ## 2016 Pokémon XY Fates Collide Umbreon Ex #55
 `umbreon-ex-fates-collide-55` · checked 2026-12-22 · https://alt.xyz/itm/c61ffc15-8492-4c80-8265-bfc8794bedf7/sold
@@ -106890,12 +106910,31 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-10-16 at $130
 
 ## 2016 Pokémon XY Generations Radiant Collection Dedenne #RC10
-`dedenne-generations-rc10` · checked 2026-12-22 · https://alt.xyz/itm/9549410f-2867-4708-b8d3-7a30448e07b8/sold
+`dedenne-generations-rc10` · checked 2026-12-23 · https://alt.xyz/itm/9549410f-2867-4708-b8d3-7a30448e07b8/sold, https://alt.xyz/itm/67b862c1-cbd8-402f-94cc-897a45c0b27a/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-29 at $9,976
-- **PSA 9**: 8 sales, newest 2026-12-14 at $161
-- **CGC 10**: 1 sale, newest 2026-10-01 at $300
-- **CGC 9**: 1 sale, newest 2026-12-16 at $150
+- **PSA 10**: 15 sales, newest 2026-10-29 at $9,976
+- **PSA 9**: 16 sales, newest 2026-12-14 at $161
+- **PSA 8**: 14 sales, newest 2026-12-20 at $70
+- **PSA 7**: 15 sales, newest 2026-11-15 at $55
+- **PSA 6**: 6 sales, newest 2025-11-28 at $10
+- **PSA 5**: 1 sale, newest 2026-04-21 at $27
+- **PSA 1**: 1 sale, newest 2026-10-27 at $75
+- **CGC 10**: 2 sales, newest 2026-10-01 at $300
+- **CGC 9.5**: 3 sales, newest 2026-05-03 at $58
+- **CGC 9**: 10 sales, newest 2026-12-16 at $150
+- **CGC 8.5**: 15 sales, newest 2026-11-12 at $48
+- **CGC 8**: 9 sales, newest 2026-11-15 at $17
+- **CGC 7**: 1 sale, newest 2026-11-08 at $18
+- **BGS 9**: 2 sales, newest 2026-11-28 at $51
+- **BGS 8.5**: 2 sales, newest 2025-08-05 at $15
+- **CGC 4.5**: 1 sale, newest 2026-05-11 at $17
+- **CGC 5.5**: 1 sale, newest 2025-11-02 at $10
+- **CGC 6**: 1 sale, newest 2026-10-13 at $16
+- **CGC 6.5**: 2 sales, newest 2026-08-30 at $12
+- **CGC 7.5**: 4 sales, newest 2026-10-27 at $18
+- **CGC Authentic**: 7 sales, newest 2026-11-15 at $14
+- **PSA 8.5**: 2 sales, newest 2025-05-08 at $25
+- **TAG 7**: 1 sale, newest 2026-08-13 at $25
 
 ## 2016 Pokémon XY Generations Radiant Collection Flareon Ex #RC28
 `flareon-ex-generations-radiant-collection-rc28` · checked 2026-12-23 · https://alt.xyz/itm/7980b0db-2bfa-4150-9ecd-fa180fe98b36/sold, https://alt.xyz/itm/1c417537-3088-420e-88ce-83120ce53ea5/sold
