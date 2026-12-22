@@ -12103,3 +12103,5 @@ gyarados-japanese-bandit-ring-holo-21 | ONEREAD-DONE | 2026-12-22 | replaced 20 
 bunnelby-primal-clash-reverse-holo-121 | ONEREAD-DONE | 2026-12-22 | replaced 4 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 15 grades
 primal-groudon-ex-clash-86 | ONEREAD-DONE | 2026-12-22 | replaced 28 sales (last 12 months + Alt's span per grade) with 122 from Alt; pop 39 grades
 gyarados-ancient-origins-reverse-holo-21 | ONEREAD-DONE | 2026-12-22 | replaced 53 sales (last 12 months + Alt's span per grade) with 153 from Alt; pop 31 grades
+latios-ex-roaring-skies-holo-58 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 95 from Alt; pop 27 grades
+hoopa-ex-ancient-origins-89 | ONEREAD-DONE | 2026-12-22 | replaced 29 sales (last 12 months + Alt's span per grade) with 95 from Alt; pop 33 grades

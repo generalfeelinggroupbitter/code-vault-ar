@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 465046 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 465204 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -96255,16 +96255,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-10-31 at $74
 
 ## 2015 Pokémon XY Ancient Origins Hoopa Ex #89
-`hoopa-ex-ancient-origins-89` · checked 2026-12-20 · https://alt.xyz/itm/e62677c5-5f74-40a2-8029-0772af57e257/sold
+`hoopa-ex-ancient-origins-89` · checked 2026-12-22 · https://alt.xyz/itm/e62677c5-5f74-40a2-8029-0772af57e257/sold, https://alt.xyz/itm/a5166773-4eec-4564-ad6d-e18b812dbdf5/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-18 at $1,525
-- **PSA 9**: 13 sales, newest 2026-12-04 at $170
-- **PSA 8**: 3 sales, newest 2026-12-12 at $130
+- **PSA 10**: 15 sales, newest 2026-12-18 at $1,525
+- **PSA 9**: 14 sales, newest 2026-12-04 at $170
+- **PSA 8**: 16 sales, newest 2026-12-12 at $130
+- **PSA 7**: 13 sales, newest 2026-09-17 at $38
+- **PSA 6**: 4 sales, newest 2026-11-16 at $18
 - **PSA 1**: 1 sale, newest 2026-10-17 at $67
+- **CGC 10**: 2 sales, newest 2026-08-16 at $300
 - **CGC 9.5**: 1 sale, newest 2026-10-26 at $125
-- **CGC 9**: 2 sales, newest 2026-10-22 at $75
-- **CGC 8.5**: 1 sale, newest 2026-10-25 at $67
+- **CGC 9**: 12 sales, newest 2026-10-22 at $75
+- **CGC 8.5**: 5 sales, newest 2026-10-25 at $67
+- **CGC 8**: 3 sales, newest 2025-12-18 at $15
+- **CGC 7**: 1 sale, newest 2026-05-03 at $25
+- **BGS 9.5**: 2 sales, newest 2026-07-28 at $199
 - **BGS 8.5**: 1 sale, newest 2026-10-11 at $85
+- **CGC 4**: 1 sale, newest 2024-12-04 at $6
+- **CGC 5.5**: 1 sale, newest 2025-11-09 at $13
+- **CGC 6.5**: 1 sale, newest 2026-05-31 at $37
+- **CGC Authentic**: 1 sale, newest 2025-12-18 at $14
+- **TAG**: 1 sale, newest 2025-12-11 at $19
 
 ## 2015 Pokémon XY Ancient Origins Kyurem Ex #86
 `kyurem-ex-ancient-origins-86` · checked 2026-12-22 · https://alt.xyz/itm/40f0b429-d617-4a00-a60e-b9a3a35c508d/sold, https://alt.xyz/itm/7058236e-b976-4fb6-857d-b5f0a549ce18/sold
@@ -99182,11 +99193,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 1 sale, newest 2026-05-03 at $6
 
 ## 2015 Pokémon XY Roaring Skies Holo Latios Ex #58
-`latios-ex-roaring-skies-holo-58` · checked 2026-12-20 · https://alt.xyz/itm/a719286f-7a71-40b2-b669-b88a83ae416d/sold, https://alt.xyz/itm/81cad5d5-c35d-415c-8ca9-6e67aee572ae/sold
+`latios-ex-roaring-skies-holo-58` · checked 2026-12-22 · https://alt.xyz/itm/a719286f-7a71-40b2-b669-b88a83ae416d/sold, https://alt.xyz/itm/81cad5d5-c35d-415c-8ca9-6e67aee572ae/sold, https://alt.xyz/itm/c5868269-2e71-47c3-87ac-46babe0bb6f2/sold
 
-- **PSA 10**: 1 sale, newest 2026-12-03 at $3,690
-- **PSA 8**: 1 sale, newest 2026-12-04 at $68
-- **BGS 8.5**: 1 sale, newest 2026-10-07 at $110
+- **PSA 10**: 8 sales, newest 2026-12-03 at $3,690
+- **PSA 9**: 15 sales, newest 2026-08-12 at $44
+- **PSA 8**: 16 sales, newest 2026-12-04 at $68
+- **PSA 7**: 13 sales, newest 2026-11-06 at $37
+- **PSA 6**: 4 sales, newest 2026-10-17 at $40
+- **PSA 4**: 1 sale, newest 2026-09-25 at $9
+- **PSA 3**: 1 sale, newest 2025-04-04 at $12
+- **CGC 10**: 3 sales, newest 2026-01-24 at $38
+- **CGC 9**: 10 sales, newest 2026-05-11 at $25
+- **CGC 8.5**: 10 sales, newest 2026-07-13 at $20
+- **CGC 8**: 5 sales, newest 2026-07-23 at $10
+- **CGC 7**: 1 sale, newest 2026-04-27 at $10
+- **BGS 8.5**: 1 sale, newest 2026-04-29 at $25
+- **CGC 1**: 1 sale, newest 2026-07-05 at $27
+- **CGC 2.5**: 1 sale, newest 2025-02-02 at $7
+- **CGC 5**: 1 sale, newest 2026-11-10 at $7
+- **CGC 6**: 1 sale, newest 2026-09-02 at $22
+- **CGC 7.5**: 1 sale, newest 2026-10-25 at $18
+- **PSA 8.5**: 1 sale, newest 2022-04-05 at $30
+- **PSA Authentic**: 1 sale, newest 2025-02-06 at $70
 
 ## 2015 Pokémon XY Roaring Skies Holo Rayquaza Ex #60
 `rayquaza-ex-roaring-skies-holo-60` · checked 2026-12-22 · https://alt.xyz/itm/97520798-ac7b-4e1e-9868-7958e411c954/sold, https://alt.xyz/itm/6423488c-eb12-4a26-97f9-20658983d854/sold
