@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 476169 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 476313 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -100192,10 +100192,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-02-01 at $8
 
 ## 2015 Pokémon XY Primal Clash Holo M Gardevoir Ex #106
-`m-gardevoir-ex-primal-clash-holo-106` · checked 2026-12-20 · https://alt.xyz/itm/bce764a6-6639-42e7-9d42-c6d101ba1fd1/sold
+`m-gardevoir-ex-primal-clash-holo-106` · checked 2026-12-22 · https://alt.xyz/itm/bce764a6-6639-42e7-9d42-c6d101ba1fd1/sold, https://alt.xyz/itm/eae20e6c-a9eb-4a32-93ce-cdd33d850672/sold
 
-- **PSA 9**: 1 sale, newest 2026-10-08 at $176
-- **PSA 8**: 1 sale, newest 2026-12-11 at $50
+- **PSA 10**: 12 sales, newest 2026-03-09 at $759
+- **PSA 9**: 16 sales, newest 2026-10-08 at $176
+- **PSA 8**: 15 sales, newest 2026-12-13 at $35
+- **PSA 7**: 10 sales, newest 2026-10-28 at $42
+- **PSA 6**: 4 sales, newest 2026-09-17 at $22
+- **PSA 5**: 3 sales, newest 2026-11-25 at $40
+- **PSA 4**: 1 sale, newest 2024-08-16 at $10
+- **PSA 1**: 2 sales, newest 2026-02-17 at $38
+- **CGC 10**: 1 sale, newest 2025-10-05 at $65
+- **CGC 9**: 11 sales, newest 2026-09-17 at $30
+- **CGC 8.5**: 8 sales, newest 2026-07-15 at $26
+- **CGC 8**: 4 sales, newest 2026-06-17 at $49
+- **CGC 6.5**: 1 sale, newest 2026-03-23 at $14
+- **CGC 7.5**: 2 sales, newest 2025-10-11 at $35
 
 ## 2015 Pokémon XY Primal Clash Holo Sceptile #9
 `sceptile-primal-clash-holo-9` · checked 2026-12-22 · https://alt.xyz/itm/5af9d337-fe71-47ce-a2e4-2f19a5ae18ac/sold, https://alt.xyz/itm/2857a064-4ae6-479e-9e74-303fbaa0a8dc/sold
@@ -101829,10 +101841,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 4 sales, newest 2026-09-13 at $19
 
 ## 2015 XY Concept Pack Legendary Shine Collection Japanese Hoopa Ex #012
-`hoopa-ex-japanese-concept-pack-legendary-shine-collection-12` · checked 2026-12-20 · https://alt.xyz/itm/3ef4c708-15f3-401b-91c9-e28387e6e7c3/sold
+`hoopa-ex-japanese-concept-pack-legendary-shine-collection-12` · checked 2026-12-22 · https://alt.xyz/itm/3ef4c708-15f3-401b-91c9-e28387e6e7c3/sold, https://alt.xyz/itm/e00a48e8-0c52-4104-a557-502f78616d46/sold
 
-- **PSA 10**: 9 sales, newest 2026-12-13 at $99
-- **PSA 9**: 2 sales, newest 2026-12-07 at $70
+- **PSA 10**: 16 sales, newest 2026-12-13 at $99
+- **PSA 9**: 16 sales, newest 2026-12-10 at $41
+- **PSA 8**: 5 sales, newest 2026-11-06 at $45
+- **PSA 7**: 3 sales, newest 2026-01-21 at $40
+- **PSA 6**: 1 sale, newest 2024-11-29 at $12
+- **PSA 5**: 1 sale, newest 2023-04-17 at $11
+- **PSA 4**: 1 sale, newest 2022-02-24 at $6
+- **PSA 1**: 1 sale, newest 2026-04-14 at $100
+- **CGC 10**: 8 sales, newest 2026-05-09 at $120
+- **CGC 9**: 2 sales, newest 2025-12-07 at $12
+- **CGC 6.5**: 1 sale, newest 2026-08-02 at $10
+- **CGC Pristine 10**: 11 sales, newest 2026-11-05 at $150
+- **PSA 8.5**: 1 sale, newest 2026-08-18 at $31
 
 ## 2016 Pokémon Japanese Sun & Moon Promo Center Sapporo's Pikachu #5
 `sapporo-pikachu-sm-promo-center-5` · checked 2026-12-11 · https://alt.xyz/itm/2903d2ee-0d6d-4a39-9b63-b2a3d7054d5d/sold

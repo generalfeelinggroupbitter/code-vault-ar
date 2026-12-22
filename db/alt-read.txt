@@ -12410,3 +12410,5 @@ ampharos-ex-japanese-bandit-ring-1st-edition-27 | ONEREAD-DONE | 2026-12-22 | re
 entei-japanese-bandit-ring-1st-edition-15 | MACHINE-FAIL | 2026-12-22 | no exact match in Alt search; Alt showed: 2015 Pokemon Bandit Ring 1st Edition Japanese Entei R #15
 altaria-japanese-emerald-break-60 | MACHINE-FAIL | 2026-12-22 | no exact match in Alt search; Alt showed: 2015 Pokemon Emerald Break 1st Edition Japanese Altaria #60
 hydreigon-japanese-card-game-m-master-deck-speed-style-build-box-24 | MACHINE-FAIL | 2026-12-22 | no exact match in Alt search; Alt showed: nothing
+hoopa-ex-japanese-concept-pack-legendary-shine-collection-12 | ONEREAD-DONE | 2026-12-22 | replaced 11 sales (last 12 months + Alt's span per grade) with 67 from Alt; pop 22 grades
+m-gardevoir-ex-primal-clash-holo-106 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 90 from Alt; pop 27 grades
