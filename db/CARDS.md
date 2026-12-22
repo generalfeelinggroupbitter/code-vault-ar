@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 478160 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 478189 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -96836,9 +96836,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-05 at $55
 
 ## 2015 Pokémon XY 6 Emerald Break Unlimited Japanese M Gallade Ex #31
-`m-gallade-ex-japanese-6-emerald-break-31` · checked 2026-12-20 · https://alt.xyz/itm/aaf4a054-1234-43ea-9b7c-3c8d9b2947b5/sold
+`m-gallade-ex-japanese-6-emerald-break-31` · checked 2026-12-22 · https://alt.xyz/itm/aaf4a054-1234-43ea-9b7c-3c8d9b2947b5/sold, https://alt.xyz/itm/c2c4c6f5-e311-4346-9ac2-1ea7856808ae/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-11 at $100
+- **PSA 10**: 14 sales, newest 2026-11-11 at $100
+- **PSA 9**: 4 sales, newest 2026-10-23 at $35
+- **CGC 9**: 1 sale, newest 2025-04-30 at $16
+- **CGC 8**: 3 sales, newest 2025-01-31 at $6
+- **CGC 7**: 1 sale, newest 2026-11-15 at $16
 
 ## 2015 Pokémon XY 6 Emerald Break Unlimited Japanese M Latios Ex #49
 `m-latios-ex-japanese-6-emerald-break-49` · checked 2026-12-22 · https://alt.xyz/itm/f6f0c8e7-383f-418a-9d47-0ec38cbc04fd/sold, https://alt.xyz/itm/aa511865-41e3-4049-ab73-78a0ace3ade5/sold
@@ -102161,9 +102165,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2024-10-13 at $22
 
 ## 2015 XY & XY Break Promo Japanese Feb. - April 2015 Gym Pack Rhydon #113
-`rhydon-japanese-break-promo-113` · checked 2026-12-20 · https://alt.xyz/itm/f8644057-f358-44f8-841c-c7ddc3735ad5/sold
+`rhydon-japanese-break-promo-113` · checked 2026-12-22 · https://alt.xyz/itm/f8644057-f358-44f8-841c-c7ddc3735ad5/sold, https://alt.xyz/itm/f4ebec0c-d9ac-4923-a935-23c304a73b59/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-02 at $100
+- **PSA 10**: 8 sales, newest 2026-11-02 at $100
+- **PSA 8**: 1 sale, newest 2026-08-27 at $25
+- **CGC Pristine 10**: 1 sale, newest 2025-08-04 at $32
 
 ## 2015 XY & XY Break Promo Japanese Feb. - April 2015 Gym Pack Swablu #116
 `swablu-japanese-break-promo-116` · checked 2026-12-22 · https://alt.xyz/itm/a96e0b0a-81e0-4051-bec7-1dc5e21e762b/sold, https://alt.xyz/itm/a33b1e5d-d21d-48e7-9347-bde79d254506/sold
