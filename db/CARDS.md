@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 497451 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 497671 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -105934,10 +105934,33 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC Authentic**: 1 sale, newest 2024-11-27 at $75
 
 ## 2016 Pokémon XY Evolutions Holo Clefairy #63
-`clefairy-evolutions-holo-63` · checked 2026-12-22 · https://alt.xyz/itm/ec2452a5-203a-44e4-9c8b-d5eca56c7b4d/sold
+`clefairy-evolutions-holo-63` · checked 2026-12-23 · https://alt.xyz/itm/ec2452a5-203a-44e4-9c8b-d5eca56c7b4d/sold, https://alt.xyz/itm/31ed8109-b9ad-41b2-9b11-fda3dd920ddc/sold
 
-- **PSA 10**: 1 sale, newest 2026-09-28 at $10,000
-- **CGC 10**: 6 sales, newest 2026-11-29 at $203
+- **PSA 10**: 10 sales, newest 2026-09-28 at $10,000
+- **PSA 9**: 16 sales, newest 2026-12-08 at $37
+- **PSA 8**: 13 sales, newest 2026-12-19 at $12
+- **PSA 7**: 15 sales, newest 2026-12-19 at $11
+- **PSA 6**: 12 sales, newest 2026-11-16 at $18
+- **PSA 5**: 2 sales, newest 2023-07-18 at $4
+- **CGC 10**: 16 sales, newest 2026-11-29 at $203
+- **CGC 9.5**: 4 sales, newest 2026-04-05 at $12
+- **CGC 9**: 16 sales, newest 2026-11-04 at $20
+- **CGC 8.5**: 14 sales, newest 2026-10-20 at $12
+- **CGC 8**: 10 sales, newest 2026-02-01 at $7
+- **CGC 7**: 1 sale, newest 2026-05-05 at $6
+- **BGS 9.5**: 1 sale, newest 2026-09-11 at $35
+- **BGS 9**: 2 sales, newest 2024-10-13 at $15
+- **CGC 4**: 1 sale, newest 2025-11-30 at $7
+- **CGC 6**: 1 sale, newest 2026-11-01 at $11
+- **CGC 6.5**: 2 sales, newest 2026-01-11 at $7
+- **CGC 7.5**: 2 sales, newest 2026-02-17 at $8
+- **CGC Authentic**: 4 sales, newest 2026-08-09 at $12
+- **CGC Pristine 10**: 2 sales, newest 2025-11-30 at $513
+- **PSA 8.5**: 1 sale, newest 2021-08-03 at $26
+- **SGC 6**: 1 sale, newest 2024-01-07 at $3
+- **SGC 8**: 2 sales, newest 2026-12-02 at $9
+- **SGC 9**: 1 sale, newest 2024-11-15 at $13
+- **SGC 9.5**: 2 sales, newest 2026-01-25 at $7
 
 ## 2016 Pokémon XY Evolutions Holo Dragonite Ex #106
 `dragonite-ex-evolutions-holo-106` · checked 2026-12-22 · https://alt.xyz/itm/61bc6871-a733-46c3-b882-12e456f01ba7/sold
@@ -106672,13 +106695,27 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-12-13 at $1,350
 
 ## 2016 Pokémon XY Fates Collide Reverse Holo Lugia #78
-`lugia-fates-collide-reverse-holo-78` · checked 2026-12-22 · https://alt.xyz/itm/74d7fd19-cdb7-4582-a2ad-e63cffa1466a/sold
+`lugia-fates-collide-reverse-holo-78` · checked 2026-12-23 · https://alt.xyz/itm/74d7fd19-cdb7-4582-a2ad-e63cffa1466a/sold, https://alt.xyz/itm/42ad830b-313e-42af-884e-d14957de12f0/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-02 at $9,999
-- **PSA 9**: 3 sales, newest 2026-12-09 at $370
-- **PSA 8**: 5 sales, newest 2026-12-02 at $240
-- **PSA 7**: 1 sale, newest 2026-11-18 at $125
-- **CGC 7**: 1 sale, newest 2026-11-03 at $199
+- **PSA 10**: 15 sales, newest 2026-10-02 at $9,999
+- **PSA 9**: 13 sales, newest 2026-12-09 at $370
+- **PSA 8**: 15 sales, newest 2026-12-02 at $240
+- **PSA 7**: 8 sales, newest 2026-12-13 at $60
+- **PSA 6**: 4 sales, newest 2026-10-10 at $85
+- **PSA 5**: 2 sales, newest 2026-06-08 at $28
+- **PSA 3**: 1 sale, newest 2024-09-26 at $6
+- **CGC 10**: 1 sale, newest 2026-08-25 at $199
+- **CGC 9**: 9 sales, newest 2026-10-13 at $111
+- **CGC 8.5**: 4 sales, newest 2026-10-04 at $70
+- **CGC 8**: 5 sales, newest 2026-12-15 at $15
+- **CGC 7**: 2 sales, newest 2026-11-03 at $199
+- **BGS 9.5**: 1 sale, newest 2024-08-08 at $35
+- **BGS 9**: 1 sale, newest 2026-03-30 at $72
+- **BGS 8.5**: 1 sale, newest 2025-07-10 at $7
+- **CGC 5**: 1 sale, newest 2026-10-14 at $25
+- **CGC 6.5**: 1 sale, newest 2024-02-18 at $2
+- **PSA Authentic**: 2 sales, newest 2024-11-25 at $420
+- **SGC 10**: 1 sale, newest 2023-07-02 at $68
 
 ## 2016 Pokémon XY Fates Collide Reverse Holo Mew #29
 `mew-fates-collide-reverse-holo-29` · checked 2026-12-22 · https://alt.xyz/itm/f74078d4-30fb-4a18-bb76-7a5c5109705b/sold
