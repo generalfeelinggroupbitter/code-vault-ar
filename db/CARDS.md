@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 472893 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 472968 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -95715,10 +95715,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-10-20 at $55
 
 ## 2015 Pokémon Japanese XY Promo Pokémon Card Gym Tyranitar #287
-`tyranitar-japanese-promo-287` · checked 2026-12-20 · https://alt.xyz/itm/947cb882-12b7-4be0-9e8c-4fef16f4bfe2/sold
+`tyranitar-japanese-promo-287` · checked 2026-12-22 · https://alt.xyz/itm/947cb882-12b7-4be0-9e8c-4fef16f4bfe2/sold, https://alt.xyz/itm/4133e308-19fa-4028-b1f0-dd7f75cad9e8/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-15 at $203
-- **PSA 9**: 1 sale, newest 2026-10-18 at $56
+- **PSA 10**: 16 sales, newest 2026-11-15 at $203
+- **PSA 9**: 5 sales, newest 2026-10-18 at $56
+- **PSA 8**: 2 sales, newest 2026-01-04 at $31
+- **PSA 6**: 2 sales, newest 2026-08-19 at $30
+- **CGC 9**: 3 sales, newest 2026-08-30 at $20
+- **CGC 8.5**: 1 sale, newest 2026-11-14 at $40
+- **CGC Authentic**: 3 sales, newest 2026-11-17 at $13
+- **CGC Pristine 10**: 1 sale, newest 2026-05-10 at $240
 
 ## 2015 Pokémon Japanese XY Promo Strong Cute Pikachu Mega Campaign Business Cards Sableye Poncho Wearing Pikachu
 `poncho-wearing-pikachu-japanese-strong-cute-mega-campaign-promo` · checked 2026-12-22 · https://alt.xyz/itm/4ad881ba-25ec-4cab-b204-36aeef93b2eb/sold, https://alt.xyz/itm/aa9c82f8-e081-42d5-8740-13035ab9cbcd/sold, https://alt.xyz/itm/782d57a8-0d7e-4a3e-86aa-af6e6fb4f428/sold, https://alt.xyz/itm/060ae0e4-0180-4131-bc5e-a1a935b68f7a/sold
@@ -95803,11 +95809,26 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-10-27 at $65
 
 ## 2015 Pokémon Legendary Shine Collection Japanese 1st Edition White Kyurem #021
-`white-kyurem-japanese-legendary-shine-collection-1st-edition-21` · checked 2026-12-20 · https://alt.xyz/itm/ff412bbc-1e35-4389-b676-01bc56d68964/sold
+`white-kyurem-japanese-legendary-shine-collection-1st-edition-21` · checked 2026-12-22 · https://alt.xyz/itm/ff412bbc-1e35-4389-b676-01bc56d68964/sold, https://alt.xyz/itm/7e22b6bb-651d-41b2-a976-59693bd1e939/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-11 at $208
-- **PSA 9**: 13 sales, newest 2026-12-20 at $81
-- **PSA 7**: 1 sale, newest 2026-10-08 at $60
+- **PSA 10**: 15 sales, newest 2026-12-11 at $208
+- **PSA 9**: 14 sales, newest 2026-12-20 at $81
+- **PSA 8**: 14 sales, newest 2026-10-25 at $43
+- **PSA 7**: 3 sales, newest 2026-10-08 at $60
+- **PSA 6**: 2 sales, newest 2024-08-04 at $13
+- **PSA 5**: 1 sale, newest 2026-06-03 at $59
+- **PSA 3**: 1 sale, newest 2026-10-28 at $25
+- **PSA 1**: 1 sale, newest 2026-04-14 at $100
+- **CGC 10**: 6 sales, newest 2026-09-19 at $209
+- **CGC 9**: 2 sales, newest 2026-04-19 at $56
+- **CGC 8.5**: 7 sales, newest 2026-11-17 at $37
+- **CGC 8**: 2 sales, newest 2025-03-30 at $13
+- **CGC 7**: 2 sales, newest 2026-04-12 at $17
+- **BGS 9.5**: 1 sale, newest 2024-05-05 at $51
+- **BGS 9**: 1 sale, newest 2026-08-17 at $40
+- **BGS 8**: 1 sale, newest 2025-09-14 at $94
+- **CGC 6**: 1 sale, newest 2025-02-23 at $13
+- **CGC Pristine 10**: 2 sales, newest 2026-12-02 at $299
 
 ## 2015 Pokémon M Rayquaza Ex Mega Battle Deck Japanese Rayquaza Ex #5
 `rayquaza-ex-japanese-m-mega-battle-deck-5` · checked 2026-12-20 · https://alt.xyz/itm/9eadb225-e719-49d9-a160-444e3bb5a000/sold

@@ -12279,3 +12279,5 @@ camerupt-ex-primal-clash-29 | ONEREAD-DONE | 2026-12-22 | replaced 5 sales (last
 reshiram-center-promotion-july-161 | ONEREAD-DONE | 2026-12-22 | replaced 10 sales (last 12 months + Alt's span per grade) with 35 from Alt; pop 13 grades
 m-scizor-ex-japanese-rage-of-broken-heavens-1st-edition-87 | ONEREAD-DONE | 2026-12-22 | replaced 5 sales (last 12 months + Alt's span per grade) with 32 from Alt; pop 14 grades
 manaphy-ex-japanese-rage-of-broken-heavens-1st-edition-83 | ONEREAD-DONE | 2026-12-22 | replaced 5 sales (last 12 months + Alt's span per grade) with 28 from Alt; pop 13 grades
+tyranitar-japanese-promo-287 | ONEREAD-DONE | 2026-12-22 | replaced 4 sales (last 12 months + Alt's span per grade) with 33 from Alt; pop 14 grades
+white-kyurem-japanese-legendary-shine-collection-1st-edition-21 | ONEREAD-DONE | 2026-12-22 | replaced 30 sales (last 12 months + Alt's span per grade) with 76 from Alt; pop 25 grades
