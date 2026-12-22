@@ -12513,3 +12513,9 @@ mewtwo-ex-battle-arena-decks-vs-darkrai-54 | ONEREAD-DONE | 2026-12-22 | replace
 m-glalie-ex-japanese-blue-shock-1st-edition-15 | ONEREAD-DONE | 2026-12-22 | replaced 7 sales (last 12 months + Alt's span per grade) with 24 from Alt; pop 13 grades
 xerneas-japanese-8-blue-shock-first-44 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 16 from Alt; pop 7 grades
 team-magmas-aron-japanese-double-crisis-1st-edition-12 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 24 from Alt; pop 9 grades
+team-magmas-aggron-japanese-double-crisis-1st-edition-holo-14 | MACHINE-FAIL | 2026-12-22 | no exact match in Alt search; Alt showed: nothing
+team-magmas-poochyena-japanese-double-crisis-1st-edition-17 | MACHINE-FAIL | 2026-12-22 | no exact match in Alt search; Alt showed: nothing
+shuppet-japanese-emerald-break-26 | MACHINE-FAIL | 2026-12-22 | no exact match in Alt search; Alt showed: 2015 Pokemon Emerald Break 1st Edition Japanese Shuppet #26
+jolteon-japanese-bandit-ring-26 | MACHINE-FAIL | 2026-12-22 | no exact match in Alt search; Alt showed: 2015 Pokemon Bandit Ring 1st Edition Japanese Jolteon #26
+dialga-ex-japanese-card-game-m-master-deck-speed-style-build-box-20 | MACHINE-FAIL | 2026-12-22 | no exact match in Alt search; Alt showed: nothing
+arcanine-japanese-emboar-ex-vs-togekiss-ex-deck-kit-2 | MACHINE-FAIL | 2026-12-22 | no exact match in Alt search; Alt showed: nothing
