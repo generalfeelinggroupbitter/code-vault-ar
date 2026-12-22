@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 489665 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 489724 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -59343,9 +59343,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-10-04 at $350
 
 ## 2009 Legend Soulsilver Collection Reverse Foil 1st Edition Japanese Fisherman #067
-`fisherman-japanese-legend-collection-1st-edition-reverse-holo-67` · checked 2026-12-16 · -
+`fisherman-japanese-legend-collection-1st-edition-reverse-holo-67` · checked 2026-12-22 · https://alt.xyz/itm/a9760189-6882-4830-a6cc-b116cf00b6ab/sold
 
-- **PSA 10**: 2 sales, newest 2026-09-29 at $264
+- **PSA 10**: 9 sales, newest 2026-09-29 at $264
+- **PSA 9**: 11 sales, newest 2026-05-02 at $42
+- **CGC 10**: 1 sale, newest 2026-05-11 at $300
+- **CGC Pristine 10**: 1 sale, newest 2025-06-22 at $94
 
 ## 2009 Legend Soulsilver Collection Reverse Foil 1st Edition Japanese Ninetales #013
 `ninetales-japanese-legend-collection-1st-edition-reverse-holo-13` · checked 2026-12-16 · -
@@ -66862,10 +66865,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-04-19 at $228
 
 ## 2009 TCG Movie Commemoration Random Pack Japanese Meowth M #17
-`meowth-m-japanese-movie-commemoration-random-pack-17` · checked 2026-12-16 · -
+`meowth-m-japanese-movie-commemoration-random-pack-17` · checked 2026-12-22 · https://alt.xyz/itm/726612b4-1e2b-404c-81d5-617456b84404/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-11 at $471
-- **PSA 9**: 4 sales, newest 2026-10-23 at $352
+- **PSA 9**: 14 sales, newest 2026-12-06 at $150
+- **PSA 8**: 4 sales, newest 2026-08-27 at $85
+- **PSA 7**: 3 sales, newest 2026-07-19 at $56
+- **PSA 6**: 1 sale, newest 2026-11-26 at $125
+- **CGC 10**: 6 sales, newest 2026-05-10 at $264
+- **CGC 9.5**: 2 sales, newest 2025-11-23 at $70
+- **CGC 9**: 6 sales, newest 2026-11-15 at $84
+- **CGC 8.5**: 1 sale, newest 2025-06-22 at $16
+- **CGC 8**: 1 sale, newest 2025-12-10 at $14
+- **CGC 5**: 1 sale, newest 2025-07-20 at $24
+- **CGC Authentic**: 2 sales, newest 2026-06-28 at $82
+- **CGC Pristine 10**: 2 sales, newest 2026-08-09 at $528
 
 ## 2009 World Championships Decks Queengar Gengar #NNO
 `gengar-world-championships-decks-queengar` · checked 2026-12-22 · https://alt.xyz/itm/02747649-22b5-4fb7-bcb7-f601c0141a3f/sold
