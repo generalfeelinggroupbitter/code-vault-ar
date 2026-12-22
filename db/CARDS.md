@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 503854 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 504316 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -105491,13 +105491,31 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2023-06-30 at $30
 
 ## 2016 Pokémon XY Black Star Promo Triple Power Tin Gyarados Ex #XY106
-`gyarados-ex-star-triple-power-tin-promo-xy106` · checked 2026-12-22 · https://alt.xyz/itm/9700820a-4309-48e3-8bda-0af47d81d3c3/sold
+`gyarados-ex-star-triple-power-tin-promo-xy106` · checked 2026-12-23 · https://alt.xyz/itm/9700820a-4309-48e3-8bda-0af47d81d3c3/sold, https://alt.xyz/itm/80b62606-1654-44d4-bdb9-2f1304e2d3a1/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-21 at $946
-- **PSA 9**: 16 sales, newest 2026-12-13 at $144
-- **PSA 1**: 1 sale, newest 2026-11-04 at $130
-- **CGC 10**: 1 sale, newest 2026-10-11 at $777
+- **PSA 9**: 14 sales, newest 2026-12-13 at $183
+- **PSA 8**: 15 sales, newest 2026-12-07 at $35
+- **PSA 7**: 16 sales, newest 2026-12-16 at $76
+- **PSA 6**: 12 sales, newest 2026-12-06 at $45
+- **PSA 5**: 5 sales, newest 2026-06-23 at $27
+- **PSA 3**: 1 sale, newest 2025-12-14 at $21
+- **PSA 2**: 1 sale, newest 2023-06-19 at $20
+- **PSA 1**: 5 sales, newest 2026-11-04 at $130
+- **CGC 10**: 5 sales, newest 2026-10-11 at $777
+- **CGC 9**: 10 sales, newest 2026-11-16 at $105
+- **CGC 8.5**: 15 sales, newest 2026-12-06 at $37
+- **CGC 8**: 8 sales, newest 2026-12-13 at $25
+- **CGC 7**: 2 sales, newest 2026-11-16 at $36
+- **BGS 10**: 2 sales, newest 2025-06-07 at $650
 - **BGS 9**: 1 sale, newest 2026-11-27 at $175
+- **BGS 8.5**: 2 sales, newest 2024-01-28 at $24
+- **BGS 7.5**: 1 sale, newest 2026-06-22 at $3
+- **CGC 4.5**: 1 sale, newest 2026-10-18 at $30
+- **CGC 6**: 3 sales, newest 2026-12-06 at $14
+- **CGC 6.5**: 1 sale, newest 2024-08-17 at $6
+- **CGC 7.5**: 3 sales, newest 2026-10-18 at $21
+- **CGC Pristine 10**: 1 sale, newest 2026-07-22 at $760
 
 ## 2016 Pokémon XY Black Star Promo Triple Power Tin Mewtwo Ex #XY107
 `mewtwo-ex-star-promo-xy107` · checked 2026-12-22 · https://alt.xyz/itm/bdf12d20-38fc-4ee3-8c48-0ffce832b783/sold
@@ -106609,14 +106627,51 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2026-10-07 at $200
 
 ## 2016 Pokémon XY Evolutions M Charizard Ex #13
-`m-charizard-ex-evolutions-13` · checked 2026-12-22 · https://alt.xyz/itm/9eac3fee-c522-4da8-b0ac-24ef317dac01/sold
+`m-charizard-ex-evolutions-13` · checked 2026-12-23 · https://alt.xyz/itm/9eac3fee-c522-4da8-b0ac-24ef317dac01/sold, https://alt.xyz/itm/b02ff143-af95-4ae7-bf7b-a0d3cee599e7/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-21 at $160
-- **PSA 9**: 1 sale, newest 2026-10-29 at $125
-- **CGC 10**: 3 sales, newest 2026-10-31 at $130
-- **BGS 9.5**: 1 sale, newest 2026-12-20 at $157
-- **BGS 9**: 1 sale, newest 2026-10-13 at $290
-- **BBlack Label 10**: 1 sale, newest 2026-11-19 at $3,768
+- **PSA 10**: 16 sales, newest 2026-12-21 at $200
+- **PSA 9**: 16 sales, newest 2026-12-22 at $77
+- **PSA 8**: 13 sales, newest 2026-12-19 at $45
+- **PSA 7**: 14 sales, newest 2026-11-23 at $45
+- **PSA 6**: 15 sales, newest 2026-12-07 at $75
+- **PSA 5**: 15 sales, newest 2026-11-09 at $30
+- **PSA 4**: 12 sales, newest 2026-03-04 at $23
+- **PSA 3**: 5 sales, newest 2026-08-23 at $35
+- **PSA 2**: 2 sales, newest 2026-12-20 at $15
+- **PSA 1**: 16 sales, newest 2026-11-14 at $54
+- **CGC 10**: 14 sales, newest 2026-12-02 at $91
+- **CGC 9.5**: 16 sales, newest 2026-11-12 at $75
+- **CGC 9**: 13 sales, newest 2026-12-17 at $78
+- **CGC 8.5**: 15 sales, newest 2026-12-13 at $44
+- **CGC 8**: 11 sales, newest 2026-11-11 at $46
+- **CGC 7**: 12 sales, newest 2026-12-16 at $20
+- **BGS 10**: 14 sales, newest 2026-07-07 at $675
+- **BGS 9.5**: 15 sales, newest 2026-12-20 at $157
+- **BGS 9**: 14 sales, newest 2026-10-21 at $36
+- **BGS 8.5**: 13 sales, newest 2026-10-25 at $27
+- **BGS 8**: 3 sales, newest 2026-10-27 at $46
+- **BGS 6**: 1 sale, newest 2023-12-09 at $16
+- **BGS 6.5**: 1 sale, newest 2021-07-29 at $31
+- **BGS 7**: 2 sales, newest 2025-12-14 at $38
+- **BGS Authentic**: 1 sale, newest 2025-05-20 at $80
+- **BGS Black Label 10**: 6 sales, newest 2026-11-19 at $3,768
+- **CGC 4**: 1 sale, newest 2025-04-26 at $22
+- **CGC 4.5**: 1 sale, newest 2026-09-25 at $23
+- **CGC 5.5**: 2 sales, newest 2026-12-11 at $25
+- **CGC 6**: 5 sales, newest 2026-08-02 at $20
+- **CGC 6.5**: 6 sales, newest 2026-09-13 at $29
+- **CGC 7.5**: 16 sales, newest 2026-07-19 at $63
+- **CGC Authentic**: 1 sale, newest 2026-04-19 at $26
+- **CGC Pristine 10**: 15 sales, newest 2026-12-06 at $500
+- **PSA 8.5**: 6 sales, newest 2026-08-20 at $43
+- **SGC 10**: 16 sales, newest 2026-09-04 at $86
+- **SGC 10.5**: 1 sale, newest 2023-02-19 at $140
+- **SGC 7**: 1 sale, newest 2023-08-08 at $21
+- **SGC 7.5**: 1 sale, newest 2022-01-14 at $16
+- **SGC 8**: 1 sale, newest 2025-02-22 at $29
+- **SGC 8.5**: 5 sales, newest 2025-12-08 at $60
+- **SGC 9**: 12 sales, newest 2026-08-29 at $40
+- **SGC 9.5**: 15 sales, newest 2026-10-04 at $46
 
 ## 2016 Pokémon XY Evolutions M Pidgeot Ex #105
 `m-pidgeot-ex-evolutions-105` · checked 2026-12-22 · https://alt.xyz/itm/564dbe54-85a3-4342-80cb-2c78dad9cb40/sold

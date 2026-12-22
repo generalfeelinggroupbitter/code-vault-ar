@@ -12959,3 +12959,5 @@ mewtwo-evolutions-cracked-ice-51 | ONEREAD-DONE | 2026-12-23 | replaced 28 sales
 mew-fates-collide-holo-29 | ONEREAD-DONE | 2026-12-23 | replaced 33 sales (last 12 months + Alt's span per grade) with 154 from Alt; pop 32 grades
 magikarp-star-shiny-mega-gyarados-promo-holo-xy143 | ONEREAD-DONE | 2026-12-23 | replaced 74 sales (last 12 months + Alt's span per grade) with 216 from Alt; pop 41 grades
 pretend-grunt-pikachu-japanese-promo-14 | ONEREAD-DONE | 2026-12-23 | replaced 33 sales (last 12 months + Alt's span per grade) with 74 from Alt; pop 32 grades
+m-charizard-ex-evolutions-13 | ONEREAD-DONE | 2026-12-23 | replaced 23 sales (last 12 months + Alt's span per grade) with 380 from Alt; pop 52 grades
+gyarados-ex-star-triple-power-tin-promo-xy106 | ONEREAD-DONE | 2026-12-23 | replaced 35 sales (last 12 months + Alt's span per grade) with 140 from Alt; pop 35 grades
