@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 475693 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 475721 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -95768,9 +95768,9 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-11-01 at $120
 
 ## 2015 Pokémon Japanese XY Emerald Break Swablu #059
-`swablu-japanese-emerald-break-59` · checked 2026-12-20 · https://alt.xyz/itm/542326e2-0036-417b-ab03-d709d7e64fe4/sold
+`swablu-japanese-emerald-break-59` · checked 2026-12-22 · https://alt.xyz/itm/542326e2-0036-417b-ab03-d709d7e64fe4/sold, https://alt.xyz/itm/8bf5b982-9cea-420f-9b4a-927898649b1f/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-24 at $184
+- **PSA 10**: 3 sales, newest 2026-11-24 at $200
 
 ## 2015 Pokémon Japanese XY Emerald Break Togepi #036
 `togepi-japanese-emerald-break-36` · checked 2026-12-20 · https://alt.xyz/itm/2f4ad0a9-a9e9-454b-9d5e-32348fe6fdcc/sold
@@ -100709,9 +100709,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 5**: 1 sale, newest 2026-10-09 at $162
 
 ## 2015 Pokémon XY Rayquaza Mega Battle Participation Prize Swampert Ex #137XYP
-`swampert-ex-rayquaza-mega-battle-participation-prize-137` · checked 2026-12-20 · https://alt.xyz/itm/d9b65e7d-b340-410a-9875-06510834da7f/sold
+`swampert-ex-rayquaza-mega-battle-participation-prize-137` · checked 2026-12-22 · https://alt.xyz/itm/d9b65e7d-b340-410a-9875-06510834da7f/sold, https://alt.xyz/itm/17e290ca-41af-44fd-9107-194b5374d62a/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-11 at $103
+- **PSA 10**: 16 sales, newest 2026-12-11 at $103
+- **PSA 9**: 15 sales, newest 2026-09-16 at $36
+- **PSA 8**: 1 sale, newest 2024-01-28 at $16
+- **PSA 7**: 2 sales, newest 2024-09-19 at $17
+- **CGC Pristine 10**: 1 sale, newest 2024-10-29 at $79
 
 ## 2015 Pokémon XY Red Flash Japanese 1st Edition Giovanni's Scheme #64
 `giovannis-scheme-japanese-red-flash-1st-edition-64` · checked 2026-12-22 · https://alt.xyz/itm/d715aa8e-dd30-4b89-85b5-fe53c2db950b/sold, https://alt.xyz/itm/d9fc8f5d-3ac7-4ed7-86ea-54c7eee97698/sold
