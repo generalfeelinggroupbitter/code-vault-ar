@@ -13045,3 +13045,5 @@ darkrai-japanese-mythical-legendary-dream-shine-collection-1st-edition-24 | ONER
 double-colorless-energy-evolutions-reverse-holo-90 | ONEREAD-DONE | 2026-12-23 | replaced 3 sales (last 12 months + Alt's span per grade) with 61 from Alt; pop 17 grades
 gyarados-evolutions-reverse-holo-34 | ONEREAD-DONE | 2026-12-23 | replaced 26 sales (last 12 months + Alt's span per grade) with 144 from Alt; pop 34 grades
 volcanion-ex-steam-siege-107 | ONEREAD-DONE | 2026-12-23 | replaced 19 sales (last 12 months + Alt's span per grade) with 123 from Alt; pop 32 grades
+suicune-star-promo-sm149 | ONEREAD-DONE | 2026-12-23 | replaced 8 sales (last 12 months + Alt's span per grade) with 43 from Alt; pop 12 grades
+moltres-star-promo-staff-prerelease-xy127 | ONEREAD-DONE | 2026-12-23 | replaced 5 sales (last 12 months + Alt's span per grade) with 53 from Alt; pop 19 grades

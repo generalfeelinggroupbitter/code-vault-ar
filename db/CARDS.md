@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 511107 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 511190 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -104440,11 +104440,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG**: 1 sale, newest 2026-05-21 at $61
 
 ## 2016 Pokémon Sun and Moon Black Star Promos Suicune #SM149
-`suicune-star-promo-sm149` · checked 2026-12-22 · https://alt.xyz/itm/e396634f-dc03-497f-8ef0-20df11b7b297/sold
+`suicune-star-promo-sm149` · checked 2026-12-23 · https://alt.xyz/itm/e396634f-dc03-497f-8ef0-20df11b7b297/sold, https://alt.xyz/itm/e30e38e0-fff5-458d-a5c9-cbcf80f91e20/sold
 
-- **PSA 9**: 3 sales, newest 2026-11-09 at $677
-- **PSA 8**: 2 sales, newest 2026-10-19 at $292
-- **PSA 7**: 3 sales, newest 2026-12-14 at $350
+- **PSA 10**: 1 sale, newest 2024-02-12 at $800
+- **PSA 9**: 15 sales, newest 2026-11-09 at $677
+- **PSA 8**: 14 sales, newest 2026-10-19 at $292
+- **PSA 7**: 7 sales, newest 2026-12-14 at $350
+- **PSA 6**: 3 sales, newest 2025-12-19 at $37
+- **BGS 9**: 2 sales, newest 2026-03-24 at $270
+- **PSA Authentic**: 1 sale, newest 2026-10-30 at $875
 
 ## 2016 Pokémon Sun and Moon Black Star Promos Team Up Prerelease Nidoqueen #SM160
 `nidoqueen-star-promo-prerelease-sm160` · checked 2026-12-22 · https://alt.xyz/itm/bb5b3c6c-7c01-4947-aeff-40996ec6140c/sold
@@ -105008,12 +105012,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 7**: 2 sales, newest 2026-10-19 at $203
 
 ## 2016 Pokémon XY Black Star Promo Fates Collide Prerelease Staff Moltres #XY127
-`moltres-star-promo-staff-prerelease-xy127` · checked 2026-12-22 · https://alt.xyz/itm/448ce1da-b2ff-4f79-8505-d3ea8139ebe0/sold
+`moltres-star-promo-staff-prerelease-xy127` · checked 2026-12-23 · https://alt.xyz/itm/448ce1da-b2ff-4f79-8505-d3ea8139ebe0/sold, https://alt.xyz/itm/3f28e6d4-a274-4623-b7cc-d1dcf3249b1b/sold
 
-- **PSA 9**: 2 sales, newest 2026-10-13 at $1,500
-- **PSA 8**: 1 sale, newest 2026-11-08 at $386
-- **PSA 7**: 1 sale, newest 2026-11-05 at $475
-- **CGC 8**: 1 sale, newest 2026-10-28 at $250
+- **PSA 9**: 14 sales, newest 2026-10-13 at $1,500
+- **PSA 8**: 15 sales, newest 2026-11-08 at $386
+- **PSA 7**: 9 sales, newest 2026-11-05 at $475
+- **PSA 2**: 1 sale, newest 2026-09-06 at $165
+- **CGC 9**: 2 sales, newest 2025-12-15 at $220
+- **CGC 8.5**: 1 sale, newest 2026-06-21 at $280
+- **CGC 8**: 8 sales, newest 2026-10-28 at $250
+- **CGC 7**: 1 sale, newest 2026-04-12 at $86
+- **BGS 8.5**: 1 sale, newest 2026-04-30 at $236
+- **CGC 7.5**: 1 sale, newest 2026-04-05 at $103
 
 ## 2016 Pokémon XY Black Star Promo Fates Collide Tyranitar #XY130
 `tyranitar-star-promo-xy130` · checked 2026-12-22 · https://alt.xyz/itm/4be14ab5-34d0-4958-bdd1-d26547c2fb76/sold
