@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 515405 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 515470 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -106119,9 +106119,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2025-12-31 at $2,000
 
 ## 2016 Pokémon XY Break Mythical and Legendary Dream Shine Collection Japanese 1st Edition Yveltal Ex #037
-`yveltal-ex-jp-break-dream-shine-1st-edition-37` · checked 2026-12-22 · https://alt.xyz/itm/138db122-7a8b-4e7a-ac30-21a2e1f18600/sold
+`yveltal-ex-jp-break-dream-shine-1st-edition-37` · checked 2026-12-23 · https://alt.xyz/itm/138db122-7a8b-4e7a-ac30-21a2e1f18600/sold, https://alt.xyz/itm/a215b1cf-4609-4c63-bfad-5e9670f3427d/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-19 at $930
+- **PSA 10**: 9 sales, newest 2026-11-19 at $930
+- **PSA 9**: 2 sales, newest 2026-08-30 at $300
+- **CGC Pristine 10**: 1 sale, newest 2024-05-17 at $560
 
 ## 2016 Pokémon XY Break Mythical and Legendary Dream Shine Collection Japanese Latios Ex #033
 `latios-ex-japanese-break-mythical-legendary-dream-shine-collection-33` · checked 2026-12-22 · https://alt.xyz/itm/812b6faa-a4bc-461c-9213-76d3392ccade/sold
@@ -108286,9 +108288,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 4 sales, newest 2026-08-09 at $11
 
 ## 2016 Pokémon XY Fates Collide Delphox Break #14
-`delphox-break-fates-collide-14` · checked 2026-12-22 · https://alt.xyz/itm/a06f47d7-7aa5-4dfa-bfcc-c4d1549738cc/sold
+`delphox-break-fates-collide-14` · checked 2026-12-23 · https://alt.xyz/itm/a06f47d7-7aa5-4dfa-bfcc-c4d1549738cc/sold, https://alt.xyz/itm/b0d60655-1bfb-4b42-9f91-9a03428e37c3/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-04 at $1,049
+- **PSA 10**: 16 sales, newest 2026-11-04 at $1,049
+- **PSA 9**: 15 sales, newest 2026-11-27 at $39
+- **PSA 8**: 11 sales, newest 2026-10-13 at $25
+- **PSA 7**: 2 sales, newest 2026-04-24 at $20
+- **PSA 6**: 1 sale, newest 2026-05-27 at $13
+- **PSA 5**: 1 sale, newest 2026-10-13 at $21
+- **PSA 4**: 1 sale, newest 2026-07-15 at $8
+- **CGC 10**: 1 sale, newest 2026-08-09 at $23
+- **CGC 9**: 2 sales, newest 2026-05-22 at $7
+- **CGC 8.5**: 4 sales, newest 2026-09-06 at $7
+- **CGC 7.5**: 1 sale, newest 2025-07-09 at $3
+- **CGC Authentic**: 3 sales, newest 2026-06-07 at $8
 
 ## 2016 Pokémon XY Fates Collide Diancie Ex #72
 `diancie-ex-fates-collide-72` · checked 2026-12-22 · https://alt.xyz/itm/8de3f312-5050-4b0c-9b48-06ef9be530ed/sold
