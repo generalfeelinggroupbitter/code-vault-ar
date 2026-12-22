@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 475973 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 476016 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -95622,10 +95622,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-11-08 at $300
 
 ## 2015 Pokémon Emerald Break Japanese 1st Edition Latios Ex #48
-`latios-ex-japanese-emerald-break-1st-edition-48` · checked 2026-12-20 · https://alt.xyz/itm/9945ddf8-67b3-4ad0-a018-82c2806f501e/sold
+`latios-ex-japanese-emerald-break-1st-edition-48` · checked 2026-12-22 · https://alt.xyz/itm/9945ddf8-67b3-4ad0-a018-82c2806f501e/sold, https://alt.xyz/itm/f4495b16-f513-4f1e-87ec-56aa0fe13fd8/sold
 
-- **PSA 10**: 9 sales, newest 2026-11-20 at $120
-- **CGC 10**: 1 sale, newest 2026-10-08 at $75
+- **PSA 10**: 12 sales, newest 2026-11-20 at $120
+- **PSA 9**: 10 sales, newest 2026-10-11 at $31
+- **PSA 8**: 1 sale, newest 2026-04-26 at $26
+- **PSA 6**: 1 sale, newest 2025-02-02 at $25
+- **CGC 10**: 2 sales, newest 2026-10-08 at $75
+- **CGC 9**: 4 sales, newest 2026-12-06 at $20
+- **CGC 8.5**: 1 sale, newest 2026-01-02 at $16
+- **CGC Pristine 10**: 2 sales, newest 2026-05-01 at $85
 
 ## 2015 Pokémon Emerald Break Japanese 1st Edition M Latios Ex #83
 `m-latios-ex-japanese-emerald-break-1st-edition-83` · checked 2026-12-22 · https://alt.xyz/itm/17bd9933-d4e8-4224-adec-4fb6fac19e5c/sold, https://alt.xyz/itm/73659dd3-e621-48db-a3d7-5d41fe3080f2/sold
@@ -99835,9 +99841,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 2 sales, newest 2025-01-27 at $28
 
 ## 2015 Pokémon XY Japanese Blue Shock 1st Edition Zoroark Break #37
-`zoroark-break-japanese-1st-edition-37` · checked 2026-12-20 · https://alt.xyz/itm/34adcd7a-129c-4910-b7f9-1f1cc6f6e36f/sold
+`zoroark-break-japanese-1st-edition-37` · checked 2026-12-22 · https://alt.xyz/itm/34adcd7a-129c-4910-b7f9-1f1cc6f6e36f/sold, https://alt.xyz/itm/97f04382-959e-4d07-8986-1ad1000f1c71/sold
 
-- **PSA 10**: 8 sales, newest 2026-11-27 at $80
+- **PSA 10**: 16 sales, newest 2026-11-27 at $80
+- **PSA 9**: 3 sales, newest 2026-10-15 at $28
+- **CGC 10**: 6 sales, newest 2026-11-08 at $13
+- **CGC Pristine 10**: 3 sales, newest 2026-12-02 at $182
 
 ## 2015 Pokémon XY Japanese Break Promo 7-Eleven Limited Bento Box Pikachu #154
 `pikachu-japanese-break-promo-154` · checked 2026-12-22 · https://alt.xyz/itm/ff7e71b4-9848-4f8c-8b1a-84b1eb8999b3/sold, https://alt.xyz/itm/1db81643-b2ba-4234-8c8e-41788f479c39/sold

@@ -12399,3 +12399,5 @@ beautifly-japanese-emerald-break-1st-edition-5 | ONEREAD-DONE | 2026-12-22 | rep
 wally-japanese-emerald-break-1st-edition-89 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 20 from Alt; pop 11 grades
 mewtwo-ex-japanese-blue-shock-1st-edition-25 | ONEREAD-DONE | 2026-12-22 | replaced 14 sales (last 12 months + Alt's span per grade) with 69 from Alt; pop 23 grades
 machamp-japanese-bandit-ring-1st-edition-37 | ONEREAD-DONE | 2026-12-22 | replaced 5 sales (last 12 months + Alt's span per grade) with 29 from Alt; pop 12 grades
+zoroark-break-japanese-1st-edition-37 | ONEREAD-DONE | 2026-12-22 | replaced 8 sales (last 12 months + Alt's span per grade) with 28 from Alt; pop 12 grades
+latios-ex-japanese-emerald-break-1st-edition-48 | ONEREAD-DONE | 2026-12-22 | replaced 10 sales (last 12 months + Alt's span per grade) with 33 from Alt; pop 12 grades
