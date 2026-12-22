@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 478988 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 479028 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -94978,10 +94978,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 5 sales, newest 2026-09-27 at $55
 
 ## 2015 Pokémon Bandit Ring 1st Edition Japanese Tyranitar Spirit Link #75
-`tyranitar-spirit-link-japanese-bandit-ring-1st-edition-75` · checked 2026-12-20 · https://alt.xyz/itm/2c1790bc-2c78-46ba-a012-a7fdb9ea0bdf/sold
+`tyranitar-spirit-link-japanese-bandit-ring-1st-edition-75` · checked 2026-12-22 · https://alt.xyz/itm/2c1790bc-2c78-46ba-a012-a7fdb9ea0bdf/sold, https://alt.xyz/itm/5d6ba519-6cf4-467c-865c-1cab366d9f07/sold
 
-- **PSA 10**: 6 sales, newest 2026-11-19 at $62
-- **PSA 9**: 1 sale, newest 2026-10-23 at $54
+- **PSA 10**: 16 sales, newest 2026-11-19 at $62
+- **PSA 9**: 5 sales, newest 2026-10-23 at $54
+- **CGC 10**: 5 sales, newest 2026-12-13 at $8
+- **CGC 9**: 2 sales, newest 2026-04-04 at $18
+- **CGC Pristine 10**: 3 sales, newest 2026-12-13 at $25
 
 ## 2015 Pokémon Bandit Ring 1st Edition Japanese Wooper #38
 `wooper-japanese-bandit-ring-1st-edition-38` · checked 2026-12-22 · https://alt.xyz/itm/29166de1-da53-49ce-9b71-1a348ed22bdc/sold, https://alt.xyz/itm/a5ccc375-111c-421f-b961-cf5f5a49a020/sold
@@ -102287,9 +102290,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2024-11-09 at $180
 
 ## 2015 Rage of the Broken Heavens - Xy9 Japanese 1st Edition Raticate Break #66
-`raticate-break-japanese-rage-of-broken-heavens-xy9-1st-edition-66` · checked 2026-12-20 · https://alt.xyz/itm/4b85a53f-9b32-40a2-87f6-bc109e70a2eb/sold
+`raticate-break-japanese-rage-of-broken-heavens-xy9-1st-edition-66` · checked 2026-12-22 · https://alt.xyz/itm/4b85a53f-9b32-40a2-87f6-bc109e70a2eb/sold, https://alt.xyz/itm/dd1e8f4f-5e1d-4dd5-aa62-6eb2dbf9ac9e/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-02 at $78
+- **PSA 10**: 9 sales, newest 2026-12-02 at $78
+- **PSA 9**: 2 sales, newest 2026-09-05 at $11
+- **CGC 10**: 5 sales, newest 2026-07-16 at $11
+- **CGC Pristine 10**: 2 sales, newest 2026-10-22 at $150
 
 ## 2015 Red Flash - Xy8 (Red) - Japanese 1st Edition Houndoom Spirit Link #056
 `houndoom-spirit-link-japanese-red-flash-xy8-red-1st-edition-56` · checked 2026-12-22 · https://alt.xyz/itm/d8bccf5a-cd10-4eed-a811-14523a357c23/sold, https://alt.xyz/itm/faf26672-4644-4200-a969-d630ccd38422/sold
