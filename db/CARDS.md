@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 503423 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 503671 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -106156,12 +106156,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-11-01 at $220
 
 ## 2016 Pokémon XY Evolutions Cracked Ice Mewtwo #51
-`mewtwo-evolutions-cracked-ice-51` · checked 2026-12-22 · https://alt.xyz/itm/d5424503-4fb7-4cde-aa6b-2af6ae2ce60d/sold
+`mewtwo-evolutions-cracked-ice-51` · checked 2026-12-23 · https://alt.xyz/itm/d5424503-4fb7-4cde-aa6b-2af6ae2ce60d/sold, https://alt.xyz/itm/b50bd101-9361-4a10-8606-3fd83c604060/sold
 
-- **PSA 10**: 8 sales, newest 2026-12-07 at $1,300
-- **PSA 9**: 16 sales, newest 2026-12-06 at $255
-- **PSA 8**: 3 sales, newest 2026-12-03 at $190
-- **PSA 6**: 1 sale, newest 2026-11-04 at $130
+- **PSA 10**: 14 sales, newest 2026-12-07 at $1,300
+- **PSA 9**: 11 sales, newest 2026-12-06 at $255
+- **PSA 8**: 13 sales, newest 2026-12-10 at $97
+- **PSA 7**: 12 sales, newest 2026-12-16 at $106
+- **PSA 6**: 14 sales, newest 2026-12-07 at $41
+- **PSA 5**: 14 sales, newest 2026-12-18 at $50
+- **PSA 4**: 3 sales, newest 2025-09-23 at $35
+- **PSA 3**: 13 sales, newest 2025-09-12 at $25
+- **PSA 2**: 1 sale, newest 2022-09-25 at $1
+- **PSA 1**: 5 sales, newest 2026-12-14 at $110
+- **CGC 10**: 4 sales, newest 2025-02-28 at $100
+- **CGC 9.5**: 2 sales, newest 2025-11-30 at $16
+- **CGC 9**: 8 sales, newest 2026-11-02 at $109
+- **CGC 8.5**: 12 sales, newest 2026-11-29 at $23
+- **CGC 8**: 5 sales, newest 2026-10-12 at $25
+- **CGC 4.5**: 3 sales, newest 2026-08-16 at $16
+- **CGC 5.5**: 2 sales, newest 2025-04-17 at $6
+- **CGC 6.5**: 1 sale, newest 2026-12-06 at $6
+- **CGC 7.5**: 1 sale, newest 2025-01-24 at $16
+- **CGC Authentic**: 11 sales, newest 2026-12-13 at $6
+- **PSA Authentic**: 1 sale, newest 2026-11-01 at $500
+- **SGC 10**: 1 sale, newest 2023-02-23 at $25
+- **SGC 7**: 1 sale, newest 2026-10-18 at $7
+- **SGC 9.5**: 3 sales, newest 2026-04-22 at $50
 
 ## 2016 Pokémon XY Evolutions Dragonite Ex #72
 `dragonite-ex-evolutions-72` · checked 2026-12-22 · https://alt.xyz/itm/b491f3b3-bbe9-4328-88bf-a1ee5bba68e9/sold
@@ -107119,12 +107139,31 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 8 sales, newest 2026-11-29 at $435
 
 ## 2016 Pokémon XY Fates Collide Holo Mew #29
-`mew-fates-collide-holo-29` · checked 2026-12-22 · https://alt.xyz/itm/474e9f52-6a00-4c81-94f1-f3753b2f2a5f/sold
+`mew-fates-collide-holo-29` · checked 2026-12-23 · https://alt.xyz/itm/474e9f52-6a00-4c81-94f1-f3753b2f2a5f/sold, https://alt.xyz/itm/0e1a125e-0c22-4469-ba9d-cddd125bc776/sold
 
 - **PSA 10**: 15 sales, newest 2026-12-13 at $1,625
-- **PSA 9**: 16 sales, newest 2026-11-27 at $154
-- **CGC 10**: 1 sale, newest 2026-11-01 at $1,050
-- **CGC 9**: 1 sale, newest 2026-11-04 at $161
+- **PSA 9**: 14 sales, newest 2026-12-11 at $105
+- **PSA 8**: 14 sales, newest 2026-12-16 at $50
+- **PSA 7**: 16 sales, newest 2026-12-21 at $45
+- **PSA 6**: 7 sales, newest 2026-09-06 at $12
+- **PSA 5**: 1 sale, newest 2026-11-30 at $30
+- **PSA 1**: 1 sale, newest 2026-05-05 at $50
+- **CGC 10**: 10 sales, newest 2026-11-01 at $1,050
+- **CGC 9.5**: 3 sales, newest 2026-09-06 at $50
+- **CGC 9**: 16 sales, newest 2026-12-15 at $35
+- **CGC 8.5**: 16 sales, newest 2026-11-10 at $23
+- **CGC 8**: 6 sales, newest 2026-10-24 at $35
+- **CGC 7**: 3 sales, newest 2026-10-18 at $17
+- **BGS 9.5**: 4 sales, newest 2024-01-13 at $25
+- **BGS 9**: 4 sales, newest 2026-07-21 at $33
+- **BGS 8.5**: 1 sale, newest 2026-10-21 at $35
+- **CGC 6**: 2 sales, newest 2026-11-28 at $9
+- **CGC 6.5**: 4 sales, newest 2026-12-13 at $16
+- **CGC 7.5**: 4 sales, newest 2026-12-13 at $10
+- **CGC Authentic**: 9 sales, newest 2026-10-25 at $10
+- **CGC Pristine 10**: 1 sale, newest 2026-04-16 at $556
+- **PSA Authentic**: 2 sales, newest 2026-11-01 at $536
+- **SGC 9.5**: 1 sale, newest 2026-06-01 at $55
 
 ## 2016 Pokémon XY Fates Collide Holo Tyranitar #56
 `tyranitar-fates-collide-holo-56` · checked 2026-12-22 · https://alt.xyz/itm/7117241f-49d2-4605-8f8d-a05ef439f700/sold
