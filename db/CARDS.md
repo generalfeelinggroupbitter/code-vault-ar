@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 498102 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 498487 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -106753,27 +106753,51 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-10-31 at $179
 
 ## 2016 Pokémon XY Fates Collide Secret Rare Alakazam Ex #125
-`alakazam-ex-fates-collide-125` · checked 2026-12-22 · https://alt.xyz/itm/089473e5-a5b6-403c-96f9-7fec447624be/sold
+`alakazam-ex-fates-collide-125` · checked 2026-12-23 · https://alt.xyz/itm/089473e5-a5b6-403c-96f9-7fec447624be/sold, https://alt.xyz/itm/6609b5a8-744b-403f-95d4-9318f9860ae4/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-16 at $4,650
+- **PSA 10**: 14 sales, newest 2026-12-16 at $4,650
 - **PSA 9**: 16 sales, newest 2026-12-18 at $492
-- **PSA 8**: 16 sales, newest 2026-12-18 at $216
-- **PSA 7**: 16 sales, newest 2026-12-15 at $125
-- **PSA 6**: 9 sales, newest 2026-12-02 at $130
-- **PSA 5**: 1 sale, newest 2026-11-04 at $150
-- **PSA 1**: 5 sales, newest 2026-12-05 at $150
-- **CGC 10**: 5 sales, newest 2026-12-10 at $632
-- **CGC 9.5**: 1 sale, newest 2026-11-11 at $800
-- **CGC 9**: 3 sales, newest 2026-12-20 at $280
-- **CGC 8.5**: 5 sales, newest 2026-12-19 at $200
-- **CGC 8**: 5 sales, newest 2026-12-21 at $132
-- **BGS 9.5**: 1 sale, newest 2026-10-07 at $3,000
-- **BGS 9**: 1 sale, newest 2026-12-12 at $351
-- **BGS 8.5**: 6 sales, newest 2026-12-06 at $172
-- **BGS 8**: 1 sale, newest 2026-12-03 at $174
-- **CGC 6.5**: 1 sale, newest 2026-11-01 at $149
-- **CGC 7.5**: 2 sales, newest 2026-12-06 at $150
-- **PSA 8.5**: 2 sales, newest 2026-11-01 at $491
+- **PSA 8**: 14 sales, newest 2026-12-18 at $261
+- **PSA 7**: 15 sales, newest 2026-12-15 at $125
+- **PSA 6**: 14 sales, newest 2026-12-20 at $110
+- **PSA 5**: 15 sales, newest 2026-11-28 at $73
+- **PSA 4**: 8 sales, newest 2026-11-29 at $91
+- **PSA 3**: 8 sales, newest 2026-11-04 at $107
+- **PSA 2**: 6 sales, newest 2026-08-23 at $105
+- **PSA 1**: 14 sales, newest 2026-12-14 at $110
+- **CGC 10**: 15 sales, newest 2026-12-10 at $632
+- **CGC 9.5**: 9 sales, newest 2026-11-11 at $800
+- **CGC 9**: 16 sales, newest 2026-12-20 at $280
+- **CGC 8.5**: 15 sales, newest 2026-12-19 at $200
+- **CGC 8**: 15 sales, newest 2026-12-06 at $116
+- **CGC 7**: 16 sales, newest 2026-10-11 at $108
+- **BGS 9.5**: 4 sales, newest 2026-10-07 at $3,000
+- **BGS 9**: 13 sales, newest 2026-12-12 at $351
+- **BGS 8.5**: 14 sales, newest 2026-12-06 at $172
+- **BGS 8**: 9 sales, newest 2026-12-03 at $174
+- **BGS 7**: 1 sale, newest 2023-07-15 at $52
+- **BGS 7.5**: 1 sale, newest 2025-06-21 at $130
+- **BGS Authentic**: 1 sale, newest 2025-11-04 at $153
+- **CGC 3**: 1 sale, newest 2026-10-29 at $50
+- **CGC 3.5**: 1 sale, newest 2026-11-15 at $60
+- **CGC 4**: 3 sales, newest 2026-10-23 at $56
+- **CGC 5**: 2 sales, newest 2026-09-22 at $95
+- **CGC 5.5**: 3 sales, newest 2025-02-27 at $50
+- **CGC 6**: 3 sales, newest 2024-12-26 at $18
+- **CGC 6.5**: 6 sales, newest 2026-11-01 at $149
+- **CGC 7.5**: 16 sales, newest 2026-12-06 at $150
+- **CGC Authentic**: 4 sales, newest 2026-03-24 at $792
+- **CGC Pristine 10**: 3 sales, newest 2026-11-11 at $3,938
+- **PSA 1.5**: 2 sales, newest 2026-09-19 at $199
+- **PSA 2.5**: 1 sale, newest 2025-12-28 at $120
+- **PSA 8.5**: 6 sales, newest 2026-11-01 at $491
+- **PSA Authentic**: 5 sales, newest 2026-04-30 at $710
+- **SGC 5**: 1 sale, newest 2026-07-18 at $55
+- **SGC 7**: 2 sales, newest 2025-08-31 at $66
+- **SGC 8**: 4 sales, newest 2025-10-12 at $150
+- **SGC 8.5**: 1 sale, newest 2024-03-09 at $26
+- **SGC 9**: 2 sales, newest 2026-05-21 at $200
+- **TAG 8.5**: 1 sale, newest 2025-12-11 at $103
 
 ## 2016 Pokémon XY Fates Collide Ultra Rare Umbreon Ex #119
 `umbreon-ex-fates-collide-119` · checked 2026-12-23 · https://alt.xyz/itm/49653d48-9ae4-4007-832a-6edc2ef90d0f/sold, https://alt.xyz/itm/570f1204-6329-4609-9987-916b0dff3e5c/sold
@@ -107087,25 +107111,51 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 2 sales, newest 2026-10-01 at $130
 
 ## 2016 Pokémon XY Generations Radiant Collection Pikachu #RC29
-`pikachu-generations-radiant-collection-rc29` · checked 2026-12-22 · https://alt.xyz/itm/a12335b9-3f70-4eb1-b44a-16a5ae8f984d/sold
+`pikachu-generations-radiant-collection-rc29` · checked 2026-12-23 · https://alt.xyz/itm/a12335b9-3f70-4eb1-b44a-16a5ae8f984d/sold, https://alt.xyz/itm/152b8d48-0033-4a50-b354-c783270cdc97/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-09 at $6,500
-- **PSA 9**: 16 sales, newest 2026-12-20 at $405
-- **PSA 8**: 16 sales, newest 2026-12-21 at $140
-- **PSA 7**: 16 sales, newest 2026-12-04 at $125
-- **PSA 6**: 5 sales, newest 2026-12-14 at $120
-- **PSA 1**: 4 sales, newest 2026-12-04 at $130
-- **CGC 10**: 3 sales, newest 2026-12-10 at $539
-- **CGC 9.5**: 1 sale, newest 2026-10-23 at $450
-- **CGC 9**: 6 sales, newest 2026-11-30 at $169
-- **CGC 8.5**: 11 sales, newest 2026-12-15 at $179
-- **CGC 8**: 2 sales, newest 2026-12-06 at $132
-- **BGS 9.5**: 1 sale, newest 2026-11-08 at $810
-- **BGS 9**: 1 sale, newest 2026-10-25 at $455
-- **BGS 8.5**: 5 sales, newest 2026-11-29 at $132
-- **BGS 8**: 4 sales, newest 2026-11-15 at $134
+- **PSA 10**: 11 sales, newest 2026-12-09 at $6,500
+- **PSA 9**: 14 sales, newest 2026-12-20 at $405
+- **PSA 8**: 16 sales, newest 2026-12-21 at $208
+- **PSA 7**: 15 sales, newest 2026-12-20 at $106
+- **PSA 6**: 14 sales, newest 2026-12-15 at $82
+- **PSA 5**: 14 sales, newest 2026-12-10 at $90
+- **PSA 4**: 10 sales, newest 2026-12-21 at $73
+- **PSA 2**: 3 sales, newest 2026-07-26 at $47
+- **PSA 1**: 16 sales, newest 2026-12-04 at $130
+- **CGC 10**: 6 sales, newest 2026-12-10 at $539
+- **CGC 9.5**: 3 sales, newest 2026-10-23 at $450
+- **CGC 9**: 15 sales, newest 2026-11-30 at $169
+- **CGC 8.5**: 15 sales, newest 2026-12-15 at $179
+- **CGC 8**: 14 sales, newest 2026-12-07 at $90
+- **CGC 7**: 9 sales, newest 2026-10-04 at $101
+- **BGS 9.5**: 6 sales, newest 2026-11-08 at $810
+- **BGS 9**: 13 sales, newest 2026-10-25 at $455
+- **BGS 8.5**: 14 sales, newest 2026-11-29 at $132
+- **BGS 8**: 7 sales, newest 2026-11-15 at $134
+- **BGS 4**: 1 sale, newest 2026-08-08 at $50
+- **BGS 5.5**: 1 sale, newest 2026-01-24 at $45
+- **BGS 7**: 1 sale, newest 2026-07-12 at $103
 - **BGS 7.5**: 1 sale, newest 2026-10-29 at $170
-- **PSA 8.5**: 1 sale, newest 2026-10-24 at $435
+- **CGC 4**: 2 sales, newest 2026-01-13 at $75
+- **CGC 5.5**: 2 sales, newest 2026-09-13 at $50
+- **CGC 6**: 2 sales, newest 2026-10-04 at $67
+- **CGC 6.5**: 4 sales, newest 2026-06-11 at $89
+- **CGC 7.5**: 15 sales, newest 2026-12-06 at $108
+- **CGC Authentic**: 9 sales, newest 2026-11-15 at $144
+- **Factory Sealed**: 1 sale, newest 2026-09-10 at $76
+- **PSA 7.5**: 1 sale, newest 2026-07-12 at $126
+- **PSA 8.5**: 6 sales, newest 2026-10-24 at $435
+- **PSA Authentic**: 6 sales, newest 2026-07-16 at $400
+- **SGC 10**: 1 sale, newest 2025-08-24 at $525
+- **SGC 6**: 1 sale, newest 2025-11-23 at $51
+- **SGC 7**: 5 sales, newest 2025-07-28 at $71
+- **SGC 8**: 4 sales, newest 2025-04-02 at $26
+- **SGC 8.5**: 1 sale, newest 2023-10-15 at $20
+- **SGC 9**: 3 sales, newest 2025-06-17 at $95
+- **SGC 9.5**: 1 sale, newest 2023-12-15 at $30
+- **TAG**: 1 sale, newest 2026-04-16 at $106
+- **TAG 7.5**: 1 sale, newest 2026-04-02 at $79
+- **TAG 8.5**: 1 sale, newest 2026-04-02 at $96
 
 ## 2016 Pokémon XY Generations Radiant Collection Raichu #RC9
 `raichu-generations-rc9` · checked 2026-12-22 · https://alt.xyz/itm/5e636b76-7e00-4044-8e47-c999042f803d/sold
