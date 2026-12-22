@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 478616 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 478642 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -94827,9 +94827,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 8 sales, newest 2026-08-12 at $65
 
 ## 2015 Pokémon Bandit Ring 1st Edition Japanese Hoopa Ex #36
-`hoopa-ex-japanese-bandit-ring-1st-edition-36` · checked 2026-12-20 · https://alt.xyz/itm/d3663069-9824-44c6-b578-66caa6961b3a/sold
+`hoopa-ex-japanese-bandit-ring-1st-edition-36` · checked 2026-12-22 · https://alt.xyz/itm/d3663069-9824-44c6-b578-66caa6961b3a/sold, https://alt.xyz/itm/5437d457-1f56-4a34-9eba-4e8eee7360bc/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-02 at $73
+- **PSA 10**: 16 sales, newest 2026-12-02 at $73
+- **PSA 9**: 1 sale, newest 2026-04-26 at $13
+- **PSA 8**: 2 sales, newest 2025-12-24 at $12
+- **PSA 5**: 2 sales, newest 2025-02-16 at $12
+- **CGC 9**: 1 sale, newest 2026-06-28 at $21
+- **CGC 8.5**: 1 sale, newest 2026-11-17 at $11
+- **CGC Pristine 10**: 1 sale, newest 2026-10-10 at $60
 
 ## 2015 Pokémon Bandit Ring 1st Edition Japanese Jolteon #26
 `jolteon-japanese-bandit-ring-1st-edition-26` · checked 2026-12-22 · https://alt.xyz/itm/47537a53-a635-46da-b9e9-7bec27432b5b/sold, https://alt.xyz/itm/6b91891c-88b9-4b01-8d40-ad5f807a0049/sold
@@ -95241,9 +95247,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 1 sale, newest 2026-03-15 at $17
 
 ## 2015 Pokémon Blue Shock 1st Edition Japanese Beheeyem #30
-`beheeyem-japanese-blue-shock-1st-edition-30` · checked 2026-12-20 · https://alt.xyz/itm/259d215d-14ae-494f-81eb-d029c23c1054/sold
+`beheeyem-japanese-blue-shock-1st-edition-30` · checked 2026-12-22 · https://alt.xyz/itm/259d215d-14ae-494f-81eb-d029c23c1054/sold, https://alt.xyz/itm/baf93bfc-e9cf-4aaf-bb07-e52369981353/sold
 
-- **PSA 10**: 5 sales, newest 2026-10-10 at $73
+- **PSA 10**: 8 sales, newest 2026-10-10 at $73
+- **PSA 9**: 2 sales, newest 2026-08-23 at $20
 
 ## 2015 Pokémon Blue Shock 1st Edition Japanese Glalie Ex #60
 `glalie-ex-japanese-blue-shock-1st-edition-60` · checked 2026-12-22 · https://alt.xyz/itm/29cf7186-d727-434c-905c-d40da3b5be13/sold, https://alt.xyz/itm/6de58f41-2dc3-4d2a-8f16-81189ba41894/sold
