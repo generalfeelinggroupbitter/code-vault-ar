@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 508271 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 508456 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -104737,12 +104737,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2022-03-29 at $100
 
 ## 2016 Pokémon XY Awakening Psychic King Japanese 1st Edition Alakazam Ex #88
-`alakazam-ex-japanese-awakening-psychic-king-1st-edition-88` · checked 2026-12-22 · https://alt.xyz/itm/e43a1af6-aa1f-4488-bddd-2c02ecaa74d0/sold
+`alakazam-ex-japanese-awakening-psychic-king-1st-edition-88` · checked 2026-12-23 · https://alt.xyz/itm/e43a1af6-aa1f-4488-bddd-2c02ecaa74d0/sold, https://alt.xyz/itm/99943eba-13f2-4465-b308-18f90e11a26a/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-16 at $1,500
-- **PSA 9**: 7 sales, newest 2026-12-11 at $455
-- **PSA 6**: 1 sale, newest 2026-10-23 at $158
+- **PSA 9**: 16 sales, newest 2026-12-11 at $455
+- **PSA 8**: 9 sales, newest 2026-08-19 at $353
+- **PSA 7**: 3 sales, newest 2023-12-22 at $31
+- **PSA 6**: 2 sales, newest 2026-10-23 at $158
+- **PSA 1**: 1 sale, newest 2026-07-24 at $115
+- **CGC 10**: 4 sales, newest 2026-06-08 at $982
+- **CGC 9**: 3 sales, newest 2026-08-16 at $324
+- **CGC 8.5**: 1 sale, newest 2026-09-13 at $264
 - **CGC 7**: 1 sale, newest 2026-09-27 at $156
+- **BGS 10**: 4 sales, newest 2026-08-30 at $4,200
+- **BGS 9.5**: 4 sales, newest 2025-12-18 at $658
+- **BGS 9**: 2 sales, newest 2025-03-14 at $220
+- **BGS 8**: 1 sale, newest 2026-08-20 at $181
+- **CGC 7.5**: 1 sale, newest 2025-03-20 at $120
+- **CGC Pristine 10**: 3 sales, newest 2026-08-10 at $2,025
 
 ## 2016 Pokémon XY Awakening Psychic King Japanese Holo Lugia #58
 `lugia-japanese-awakening-psychic-king-holo-58` · checked 2026-12-22 · https://alt.xyz/itm/2357aff5-f646-4598-b157-507900907b3a/sold
@@ -107899,13 +107911,35 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9.5**: 1 sale, newest 2024-04-10 at $76
 
 ## 2016 Pokémon XY Fates Collide Umbreon Ex #55
-`umbreon-ex-fates-collide-55` · checked 2026-12-22 · https://alt.xyz/itm/c61ffc15-8492-4c80-8265-bfc8794bedf7/sold
+`umbreon-ex-fates-collide-55` · checked 2026-12-23 · https://alt.xyz/itm/c61ffc15-8492-4c80-8265-bfc8794bedf7/sold, https://alt.xyz/itm/90d8444c-ff40-4214-83fc-c2a38b2caa4c/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-14 at $1,550
-- **PSA 9**: 16 sales, newest 2026-12-15 at $280
-- **PSA 8**: 4 sales, newest 2026-12-09 at $151
-- **CGC 10**: 3 sales, newest 2026-12-18 at $599
-- **CGC 9**: 2 sales, newest 2026-10-27 at $165
+- **PSA 10**: 15 sales, newest 2026-12-14 at $1,550
+- **PSA 9**: 15 sales, newest 2026-12-15 at $280
+- **PSA 8**: 14 sales, newest 2026-12-19 at $71
+- **PSA 7**: 15 sales, newest 2026-12-11 at $80
+- **PSA 6**: 13 sales, newest 2026-12-13 at $55
+- **PSA 5**: 9 sales, newest 2026-09-13 at $44
+- **PSA 4**: 2 sales, newest 2026-06-18 at $71
+- **PSA 3**: 1 sale, newest 2026-08-23 at $61
+- **PSA 1**: 6 sales, newest 2026-11-18 at $45
+- **CGC 10**: 13 sales, newest 2026-10-07 at $550
+- **CGC 9.5**: 6 sales, newest 2026-09-03 at $238
+- **CGC 9**: 15 sales, newest 2026-12-14 at $90
+- **CGC 8.5**: 16 sales, newest 2026-10-21 at $115
+- **CGC 8**: 9 sales, newest 2026-12-02 at $36
+- **CGC 7**: 4 sales, newest 2026-05-17 at $50
+- **BGS 10**: 1 sale, newest 2026-02-15 at $819
+- **BGS 9.5**: 1 sale, newest 2024-02-08 at $31
+- **BGS 9**: 3 sales, newest 2026-02-12 at $46
+- **BGS 8.5**: 3 sales, newest 2026-10-16 at $70
+- **BGS 8**: 2 sales, newest 2026-01-25 at $50
+- **CGC 5.5**: 1 sale, newest 2025-07-27 at $13
+- **CGC 6.5**: 2 sales, newest 2026-09-20 at $40
+- **CGC 7.5**: 5 sales, newest 2026-10-10 at $40
+- **CGC Authentic**: 4 sales, newest 2026-09-27 at $22
+- **CGC Pristine 10**: 2 sales, newest 2026-12-13 at $1,226
+- **PSA 8.5**: 2 sales, newest 2025-08-26 at $61
+- **PSA Authentic**: 1 sale, newest 2025-05-14 at $175
 
 ## 2016 Pokémon XY Generations Holo Charizard Ex #11
 `charizard-ex-generations-holo-11` · checked 2026-12-23 · https://alt.xyz/itm/cc64a336-fc68-4d8c-a1ed-bf2fab74dee0/sold, https://alt.xyz/itm/01060848-e42f-49f9-84ec-6505d35beb4d/sold
