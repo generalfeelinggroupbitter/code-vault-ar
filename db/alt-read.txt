@@ -12249,3 +12249,5 @@ rayquaza-ex-japanese-emerald-break-1st-edition-61 | ONEREAD-DONE | 2026-12-22 | 
 machamp-ex-ancient-origins-37 | ONEREAD-DONE | 2026-12-22 | replaced 6 sales (last 12 months + Alt's span per grade) with 77 from Alt; pop 23 grades
 dragonite-japanese-emerald-break-holo-43 | ONEREAD-DONE | 2026-12-22 | replaced 14 sales (last 12 months + Alt's span per grade) with 50 from Alt; pop 17 grades
 hoopa-ex-ancient-origins-36 | ONEREAD-DONE | 2026-12-22 | replaced 12 sales (last 12 months + Alt's span per grade) with 60 from Alt; pop 24 grades
+slowking-japanese-rage-of-broken-heavens-1st-edition-15 | ONEREAD-DONE | 2026-12-22 | replaced 5 sales (last 12 months + Alt's span per grade) with 36 from Alt; pop 10 grades
+champions-festival-world-championship-xy91 | ONEREAD-DONE | 2026-12-22 | replaced 5 sales (last 12 months + Alt's span per grade) with 54 from Alt; pop 18 grades

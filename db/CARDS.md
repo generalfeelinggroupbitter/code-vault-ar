@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 471910 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 471990 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -95925,9 +95925,17 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-11-08 at $172
 
 ## 2015 Pokémon Rage of the Broken Heavens 1st Edition Japanese Slowking #15
-`slowking-japanese-rage-of-broken-heavens-1st-edition-15` · checked 2026-12-20 · https://alt.xyz/itm/530afaae-7de6-4805-bd1a-52e8657003b8/sold
+`slowking-japanese-rage-of-broken-heavens-1st-edition-15` · checked 2026-12-22 · https://alt.xyz/itm/530afaae-7de6-4805-bd1a-52e8657003b8/sold, https://alt.xyz/itm/caa77ffa-96f7-4935-b7aa-dc7eca3eb949/sold
 
-- **PSA 10**: 5 sales, newest 2026-11-19 at $214
+- **PSA 10**: 16 sales, newest 2026-11-19 at $214
+- **PSA 9**: 5 sales, newest 2026-11-19 at $45
+- **PSA 8**: 4 sales, newest 2026-10-22 at $15
+- **PSA 7**: 1 sale, newest 2026-04-28 at $23
+- **PSA 6**: 1 sale, newest 2026-07-17 at $20
+- **CGC 10**: 1 sale, newest 2026-04-19 at $20
+- **CGC 9.5**: 1 sale, newest 2026-12-04 at $15
+- **CGC 9**: 1 sale, newest 2026-10-10 at $50
+- **CGC Pristine 10**: 6 sales, newest 2026-07-19 at $160
 
 ## 2015 Pokémon Rage of the Broken Heavens 1st Edition Japanese Slowpoke #13
 `slowpoke-japanese-rage-of-broken-heavens-1st-edition-13` · checked 2026-12-20 · https://alt.xyz/itm/f60251f8-d1da-4a3d-8dab-7ce34ca1a501/sold
@@ -96131,12 +96139,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 7**: 1 sale, newest 2026-11-22 at $106
 
 ## 2015 Pokémon World Championship Champions Festival #XY91
-`champions-festival-world-championship-xy91` · checked 2026-12-20 · https://alt.xyz/itm/6b20237e-7709-49f6-996b-20e0a252c0df/sold
+`champions-festival-world-championship-xy91` · checked 2026-12-22 · https://alt.xyz/itm/6b20237e-7709-49f6-996b-20e0a252c0df/sold, https://alt.xyz/itm/a55a4c42-9dbd-44f0-9ba2-6982faf38666/sold
 
-- **PSA 8**: 1 sale, newest 2026-10-04 at $500
-- **PSA 7**: 1 sale, newest 2026-11-25 at $228
-- **CGC 8.5**: 1 sale, newest 2026-10-03 at $229
-- **CGC 8**: 2 sales, newest 2026-12-11 at $255
+- **PSA 9**: 10 sales, newest 2025-03-23 at $103
+- **PSA 8**: 10 sales, newest 2026-10-04 at $500
+- **PSA 7**: 9 sales, newest 2026-11-25 at $228
+- **PSA 6**: 4 sales, newest 2026-09-20 at $223
+- **PSA 5**: 1 sale, newest 2026-03-12 at $74
+- **PSA 3**: 1 sale, newest 2023-11-25 at $150
+- **CGC 10**: 1 sale, newest 2024-01-16 at $295
+- **CGC 9**: 3 sales, newest 2026-09-07 at $450
+- **CGC 8.5**: 7 sales, newest 2026-10-03 at $229
+- **CGC 8**: 3 sales, newest 2026-12-11 at $255
+- **BGS 9**: 3 sales, newest 2025-03-02 at $103
+- **CGC 7.5**: 2 sales, newest 2024-04-04 at $103
 
 ## 2015 Pokémon XY 6 Emerald Break Japanese 1st Edition Latios Ex #82
 `latios-ex-japanese-6-emerald-break-1st-edition-82` · checked 2026-12-22 · https://alt.xyz/itm/d82caf02-13d4-4425-89ac-c13ebdacd4e9/sold, https://alt.xyz/itm/a9f19f5c-3f15-47c3-b5ca-e9ede6552b45/sold
