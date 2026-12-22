@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 476614 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 476668 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -94361,10 +94361,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-06 at $91
 
 ## 2015 Bandit Ring - Xy7 Japanese 1st Edition Giratina Ex #57
-`giratina-ex-japanese-bandit-ring-xy7-1st-edition-57` · checked 2026-12-20 · https://alt.xyz/itm/0a4b369a-2613-486f-a331-4fd470aa7a93/sold
+`giratina-ex-japanese-bandit-ring-xy7-1st-edition-57` · checked 2026-12-22 · https://alt.xyz/itm/0a4b369a-2613-486f-a331-4fd470aa7a93/sold, https://alt.xyz/itm/30e9d5ba-eba2-4fd6-bcea-ce9b729d24ba/sold
 
-- **PSA 10**: 12 sales, newest 2026-12-13 at $148
+- **PSA 10**: 16 sales, newest 2026-12-13 at $153
+- **PSA 9**: 10 sales, newest 2026-06-12 at $60
+- **PSA 8**: 4 sales, newest 2026-01-20 at $20
 - **CGC 10**: 1 sale, newest 2026-12-11 at $117
+- **CGC 9.5**: 1 sale, newest 2024-07-29 at $30
+- **CGC 9**: 1 sale, newest 2026-01-20 at $27
+- **CGC 8**: 1 sale, newest 2024-09-01 at $10
+- **BGS 9.5**: 2 sales, newest 2025-03-03 at $43
+- **CGC Authentic**: 1 sale, newest 2026-11-01 at $11
+- **CGC Pristine 10**: 1 sale, newest 2024-11-10 at $48
 
 ## 2015 Bandit Ring - Xy7 Japanese 1st Edition Giratina Ex #91
 `giratina-ex-japanese-bandit-ring-xy7-1st-edition-91` · checked 2026-12-22 · https://alt.xyz/itm/e9270289-7670-45c5-bd49-1a55acd2bf98/sold, https://alt.xyz/itm/e6c0119f-5519-4cd4-b094-6a06d159f29b/sold
@@ -95620,9 +95628,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 5 sales, newest 2026-12-19 at $68
 
 ## 2015 Pokémon Emerald Break 1st Edition Japanese Togekiss #39
-`togekiss-japanese-emerald-break-1st-edition-39` · checked 2026-12-20 · https://alt.xyz/itm/3802aa64-e642-48fb-8c5c-d651947a783c/sold
+`togekiss-japanese-emerald-break-1st-edition-39` · checked 2026-12-22 · https://alt.xyz/itm/3802aa64-e642-48fb-8c5c-d651947a783c/sold, https://alt.xyz/itm/3e958de4-3557-4077-ae8b-61f72b5baa6a/sold
 
-- **PSA 10**: 4 sales, newest 2026-10-14 at $129
+- **PSA 10**: 16 sales, newest 2026-10-14 at $129
+- **PSA 9**: 1 sale, newest 2026-09-24 at $25
+- **PSA 8**: 2 sales, newest 2026-08-17 at $16
+- **PSA 6**: 1 sale, newest 2025-12-28 at $3
+- **CGC 10**: 6 sales, newest 2026-08-14 at $19
+- **CGC 9.5**: 1 sale, newest 2025-10-12 at $10
+- **CGC 9**: 3 sales, newest 2026-08-17 at $14
+- **CGC 8.5**: 1 sale, newest 2026-08-03 at $6
+- **CGC 8**: 1 sale, newest 2026-07-16 at $4
+- **CGC Pristine 10**: 1 sale, newest 2026-12-07 at $45
 
 ## 2015 Pokémon Emerald Break 1st Edition Japanese Togepi #36
 `togepi-japanese-emerald-break-1st-edition-36` · checked 2026-12-20 · https://alt.xyz/itm/c343c276-e879-4b05-bd9a-b0192715ec40/sold
