@@ -12869,3 +12869,5 @@ zapdos-generations-holo-29 | ONEREAD-DONE | 2026-12-23 | replaced 30 sales (last
 darkrai-star-promo-xy114 | ONEREAD-DONE | 2026-12-23 | replaced 49 sales (last 12 months + Alt's span per grade) with 178 from Alt; pop 34 grades
 charizard-evolutions-holo-11 | ONEREAD-DONE | 2026-12-23 | replaced 143 sales (last 12 months + Alt's span per grade) with 505 from Alt; pop 53 grades
 charizard-ex-star-promo-xy121 | ONEREAD-DONE | 2026-12-23 | replaced 123 sales (last 12 months + Alt's span per grade) with 375 from Alt; pop 51 grades
+chansey-evolutions-holo-70 | ONEREAD-DONE | 2026-12-23 | replaced 4 sales (last 12 months + Alt's span per grade) with 230 from Alt; pop 34 grades
+poncho-wearing-pikachu-special-box-rayquaza-poncho-wearing-pikachu-jp-star-promo | ONEREAD-DONE | 2026-12-23 | replaced 4 sales (last 12 months + Alt's span per grade) with 9 from Alt; pop 12 grades

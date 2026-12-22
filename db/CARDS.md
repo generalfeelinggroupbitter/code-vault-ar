@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 495863 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 496094 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -105767,11 +105767,37 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 16 sales, newest 2026-12-14 at $190
 
 ## 2016 Pokémon XY Evolutions Holo Chansey #70
-`chansey-evolutions-holo-70` · checked 2026-12-22 · https://alt.xyz/itm/2cdba652-3624-4b48-9b73-e769504930a6/sold
+`chansey-evolutions-holo-70` · checked 2026-12-23 · https://alt.xyz/itm/2cdba652-3624-4b48-9b73-e769504930a6/sold, https://alt.xyz/itm/13bc4f3b-d0a2-45ff-af24-a29eb4af315b/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-10 at $8,028
-- **PSA 8**: 1 sale, newest 2026-12-16 at $134
-- **CGC 10**: 1 sale, newest 2026-10-05 at $250
+- **PSA 10**: 15 sales, newest 2026-12-10 at $8,028
+- **PSA 9**: 12 sales, newest 2026-12-21 at $40
+- **PSA 8**: 16 sales, newest 2026-12-16 at $134
+- **PSA 7**: 15 sales, newest 2026-12-06 at $14
+- **PSA 6**: 16 sales, newest 2026-10-26 at $18
+- **PSA 5**: 6 sales, newest 2026-06-28 at $9
+- **PSA 4**: 1 sale, newest 2026-10-12 at $15
+- **PSA 2**: 1 sale, newest 2026-03-13 at $12
+- **CGC 10**: 16 sales, newest 2026-11-12 at $114
+- **CGC 9.5**: 16 sales, newest 2026-10-19 at $50
+- **CGC 9**: 14 sales, newest 2026-11-22 at $17
+- **CGC 8.5**: 16 sales, newest 2026-12-02 at $10
+- **CGC 8**: 16 sales, newest 2026-12-06 at $10
+- **CGC 7**: 5 sales, newest 2026-02-17 at $9
+- **BGS 9.5**: 6 sales, newest 2026-10-29 at $80
+- **BGS 9**: 14 sales, newest 2025-12-21 at $25
+- **BGS 8.5**: 5 sales, newest 2026-02-18 at $11
+- **BGS 8**: 3 sales, newest 2026-11-05 at $9
+- **BGS 7**: 1 sale, newest 2022-09-24 at $20
+- **CGC 4.5**: 1 sale, newest 2025-03-30 at $6
+- **CGC 5.5**: 2 sales, newest 2026-07-09 at $12
+- **CGC 6**: 3 sales, newest 2026-01-25 at $10
+- **CGC 6.5**: 8 sales, newest 2026-09-18 at $23
+- **CGC 7.5**: 12 sales, newest 2026-03-08 at $8
+- **CGC Pristine 10**: 3 sales, newest 2026-08-06 at $1,500
+- **PSA 8.5**: 3 sales, newest 2025-09-01 at $16
+- **SGC 8.5**: 2 sales, newest 2025-05-29 at $11
+- **SGC 9**: 1 sale, newest 2024-01-22 at $7
+- **SGC 9.5**: 1 sale, newest 2023-11-12 at $11
 
 ## 2016 Pokémon XY Evolutions Holo Charizard #11
 `charizard-evolutions-holo-11` · checked 2026-12-23 · https://alt.xyz/itm/9eb57a2b-6b13-4313-a6b0-e0621b57d51a/sold, https://alt.xyz/itm/3714d7bd-5813-45a6-962a-9aa1ce30e063/sold
@@ -107634,10 +107660,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS Black Label 10**: 1 sale, newest 2026-11-29 at $40,260
 
 ## 2016 Star Pokémon Card Game Xy-P Black Promos Japanese Poncho-Wearing Pikachu/(Special Box: Rayquaza Poncho-Wearing Pikachu) #231XYP
-`poncho-wearing-pikachu-special-box-rayquaza-poncho-wearing-pikachu-jp-star-promo` · checked 2026-12-22 · https://alt.xyz/itm/66904a64-3726-4899-9623-9aa81f88c63e/sold
+`poncho-wearing-pikachu-special-box-rayquaza-poncho-wearing-pikachu-jp-star-promo` · checked 2026-12-23 · https://alt.xyz/itm/66904a64-3726-4899-9623-9aa81f88c63e/sold, https://alt.xyz/itm/3366a28e-d881-4a63-b3e6-98859f70f237/sold
 
 - **BGS 10**: 1 sale, newest 2026-11-22 at $15,128
-- **BGS 9**: 3 sales, newest 2026-10-25 at $4,920
+- **BGS 9.5**: 2 sales, newest 2026-09-03 at $9,000
+- **BGS 9**: 6 sales, newest 2026-10-25 at $4,920
 
 ## 2016 Starter Pack - 20th Japanese M Blastoise Ex #74
 `m-blastoise-ex-japanese-starter-pack-20th-74` · checked 2026-12-22 · https://alt.xyz/itm/5841455c-2845-4d98-8806-a7bcc1a938be/sold
