@@ -12897,3 +12897,5 @@ pikachu-ex-japanese-expansion-20th-anniversary-1st-edition-94 | ONEREAD-DONE | 2
 luigi-pikachu-japanese-break-special-box-promo-holo-295 | ONEREAD-DONE | 2026-12-23 | replaced 36 sales (last 12 months + Alt's span per grade) with 126 from Alt; pop 32 grades
 jirachi-generations-rc13 | ONEREAD-DONE | 2026-12-23 | replaced 18 sales (last 12 months + Alt's span per grade) with 163 from Alt; pop 32 grades
 raichu-generations-rc9 | ONEREAD-DONE | 2026-12-23 | replaced 4 sales (last 12 months + Alt's span per grade) with 77 from Alt; pop 21 grades
+ninetales-evolutions-holo-15 | ONEREAD-DONE | 2026-12-23 | replaced 11 sales (last 12 months + Alt's span per grade) with 147 from Alt; pop 32 grades
+pikachu-star-promo-holo-sm157 | ONEREAD-DONE | 2026-12-23 | replaced 6 sales (last 12 months + Alt's span per grade) with 69 from Alt; pop 25 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 498884 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 499083 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -104051,11 +104051,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 7.5**: 1 sale, newest 2026-10-01 at $120
 
 ## 2016 Pokémon Sun and Moon Black Star Promo Holo Pokeball Collection Pikachu #SM157
-`pikachu-star-promo-holo-sm157` · checked 2026-12-22 · https://alt.xyz/itm/4a1c4ee3-aa87-4047-8a11-52f8bad8cd87/sold
+`pikachu-star-promo-holo-sm157` · checked 2026-12-23 · https://alt.xyz/itm/4a1c4ee3-aa87-4047-8a11-52f8bad8cd87/sold, https://alt.xyz/itm/9129724a-e5a8-433e-b4ca-422c79da380d/sold
 
-- **PSA 10**: 4 sales, newest 2026-12-21 at $7,000
-- **PSA 9**: 1 sale, newest 2026-10-06 at $500
-- **PSA 8**: 1 sale, newest 2026-11-24 at $118
+- **PSA 10**: 9 sales, newest 2026-12-21 at $7,000
+- **PSA 9**: 16 sales, newest 2026-10-06 at $500
+- **PSA 8**: 15 sales, newest 2026-11-24 at $118
+- **PSA 7**: 7 sales, newest 2026-12-10 at $41
+- **PSA 6**: 3 sales, newest 2026-01-11 at $20
+- **PSA 5**: 1 sale, newest 2025-09-24 at $10
+- **PSA 4**: 2 sales, newest 2025-10-31 at $42
+- **CGC 9**: 2 sales, newest 2026-04-06 at $48
+- **CGC 8.5**: 5 sales, newest 2026-11-23 at $100
+- **CGC 8**: 4 sales, newest 2026-06-17 at $30
+- **CGC Authentic**: 5 sales, newest 2026-11-24 at $31
 
 ## 2016 Pokémon Sun and Moon Black Star Promo Holo Snorlax #XY179
 `snorlax-star-promo-holo-xy179` · checked 2026-12-23 · https://alt.xyz/itm/ba432ee8-2542-4a43-8530-1c79c3e68d7e/sold, https://alt.xyz/itm/0c9897bc-c19d-4d12-9d83-86baea13cfe6/sold
@@ -106065,9 +106073,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-10-13 at $300
 
 ## 2016 Pokémon XY Evolutions Holo Ninetales #15
-`ninetales-evolutions-holo-15` · checked 2026-12-22 · https://alt.xyz/itm/3985ce0b-7272-462a-aa2d-8c468bb046e5/sold
+`ninetales-evolutions-holo-15` · checked 2026-12-23 · https://alt.xyz/itm/3985ce0b-7272-462a-aa2d-8c468bb046e5/sold, https://alt.xyz/itm/be6640cf-d06d-490b-82f1-caa0335eb65d/sold
 
-- **PSA 10**: 11 sales, newest 2026-11-19 at $1,482
+- **PSA 10**: 16 sales, newest 2026-11-19 at $1,482
+- **PSA 9**: 16 sales, newest 2026-12-21 at $45
+- **PSA 8**: 11 sales, newest 2026-12-13 at $24
+- **PSA 7**: 16 sales, newest 2026-12-15 at $25
+- **PSA 6**: 15 sales, newest 2026-12-10 at $5
+- **PSA 5**: 2 sales, newest 2022-04-11 at $14
+- **PSA 4**: 1 sale, newest 2025-05-13 at $10
+- **CGC 10**: 10 sales, newest 2026-06-17 at $58
+- **CGC 9.5**: 2 sales, newest 2025-06-08 at $17
+- **CGC 9**: 14 sales, newest 2026-12-13 at $19
+- **CGC 8.5**: 15 sales, newest 2026-11-10 at $10
+- **CGC 8**: 7 sales, newest 2026-09-23 at $75
+- **BGS 9.5**: 2 sales, newest 2022-08-28 at $16
+- **BGS 9**: 3 sales, newest 2026-04-14 at $25
+- **BGS 8.5**: 3 sales, newest 2026-10-25 at $30
+- **BGS 7.5**: 2 sales, newest 2025-05-04 at $20
+- **CGC 4.5**: 1 sale, newest 2025-01-30 at $3
+- **CGC 5.5**: 2 sales, newest 2026-02-20 at $15
+- **CGC 6**: 1 sale, newest 2025-06-08 at $7
+- **CGC 6.5**: 2 sales, newest 2026-06-14 at $10
+- **CGC 7.5**: 1 sale, newest 2026-02-01 at $8
+- **CGC Authentic**: 1 sale, newest 2026-05-03 at $6
+- **CGC Pristine 10**: 1 sale, newest 2025-07-27 at $154
+- **PSA 8.5**: 3 sales, newest 2026-07-20 at $48
 
 ## 2016 Pokémon XY Evolutions Holo Poliwrath #25
 `poliwrath-evolutions-holo-25` · checked 2026-12-22 · https://alt.xyz/itm/9d22559e-1203-4e49-92c4-f80f0f3733dc/sold
