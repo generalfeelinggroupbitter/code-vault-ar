@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 506152 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 506621 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -106019,10 +106019,25 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-12-02 at $153
 
 ## 2016 Pokémon XY Breakpoint Holo Scizor Ex #76
-`scizor-ex-breakpoint-holo-76` · checked 2026-12-22 · https://alt.xyz/itm/b5adaa90-38dc-410d-bac6-84f6e763e20b/sold
+`scizor-ex-breakpoint-holo-76` · checked 2026-12-23 · https://alt.xyz/itm/b5adaa90-38dc-410d-bac6-84f6e763e20b/sold, https://alt.xyz/itm/abaa8ad3-8e9c-445a-8f49-153049beaaaa/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-11 at $1,650
-- **PSA 9**: 1 sale, newest 2026-10-27 at $160
+- **PSA 10**: 16 sales, newest 2026-10-11 at $1,650
+- **PSA 9**: 16 sales, newest 2026-12-03 at $40
+- **PSA 8**: 14 sales, newest 2026-10-03 at $30
+- **PSA 7**: 8 sales, newest 2026-11-24 at $25
+- **PSA 6**: 9 sales, newest 2026-08-28 at $15
+- **PSA 5**: 5 sales, newest 2026-02-01 at $29
+- **PSA 4**: 1 sale, newest 2023-12-03 at $11
+- **PSA 1**: 2 sales, newest 2024-11-04 at $14
+- **CGC 10**: 2 sales, newest 2025-12-28 at $26
+- **CGC 9**: 1 sale, newest 2025-03-09 at $15
+- **CGC 8.5**: 7 sales, newest 2026-11-17 at $17
+- **CGC 8**: 5 sales, newest 2026-09-22 at $9
+- **CGC 7**: 2 sales, newest 2026-01-25 at $8
+- **CGC 1.5**: 1 sale, newest 2025-10-26 at $8
+- **CGC 5.5**: 2 sales, newest 2026-01-18 at $7
+- **CGC 6.5**: 1 sale, newest 2024-08-22 at $3
+- **CGC 7.5**: 6 sales, newest 2026-09-30 at $16
 
 ## 2016 Pokémon XY Breakpoint Holo Slowking #21
 `slowking-breakpoint-holo-21` · checked 2026-12-22 · https://alt.xyz/itm/f02baa3c-8387-4edd-bebc-d6d4db89f28b/sold
@@ -107012,24 +107027,55 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 6 sales, newest 2026-12-10 at $480
 
 ## 2016 Pokémon XY Evolutions Reverse Holo Charizard #11
-`charizard-evolutions-reverse-holo-11` · checked 2026-12-22 · https://alt.xyz/itm/ac64a57f-7b23-4862-9af7-060eb7ec987d/sold
+`charizard-evolutions-reverse-holo-11` · checked 2026-12-23 · https://alt.xyz/itm/ac64a57f-7b23-4862-9af7-060eb7ec987d/sold, https://alt.xyz/itm/7e45289f-4d0a-49db-b135-5faf7bf7b95a/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-20 at $1,282
-- **PSA 9**: 16 sales, newest 2026-12-21 at $215
-- **PSA 8**: 16 sales, newest 2026-12-16 at $135
-- **PSA 7**: 4 sales, newest 2026-11-28 at $130
-- **PSA 6**: 4 sales, newest 2026-12-16 at $276
-- **PSA 3**: 1 sale, newest 2026-09-25 at $150
-- **PSA 1**: 3 sales, newest 2026-10-15 at $160
-- **CGC 10**: 2 sales, newest 2026-12-20 at $878
-- **CGC 9.5**: 1 sale, newest 2026-11-22 at $117
-- **CGC 9**: 13 sales, newest 2026-12-18 at $120
-- **CGC 8.5**: 1 sale, newest 2026-12-16 at $200
-- **CGC 8**: 1 sale, newest 2026-10-06 at $180
-- **BGS 9.5**: 2 sales, newest 2026-10-29 at $600
-- **BGS 9**: 2 sales, newest 2026-12-19 at $160
-- **PSA 7.5**: 2 sales, newest 2026-11-22 at $125
-- **SGC 9.5**: 1 sale, newest 2026-09-26 at $200
+- **PSA 10**: 16 sales, newest 2026-12-22 at $1,700
+- **PSA 9**: 13 sales, newest 2026-12-18 at $186
+- **PSA 8**: 13 sales, newest 2026-12-19 at $86
+- **PSA 7**: 15 sales, newest 2026-12-20 at $80
+- **PSA 6**: 15 sales, newest 2026-12-16 at $276
+- **PSA 5**: 16 sales, newest 2026-12-06 at $90
+- **PSA 4**: 16 sales, newest 2026-12-11 at $60
+- **PSA 3**: 11 sales, newest 2026-11-19 at $44
+- **PSA 2**: 9 sales, newest 2026-08-26 at $40
+- **PSA 1**: 16 sales, newest 2026-11-29 at $91
+- **CGC 10**: 13 sales, newest 2026-12-20 at $878
+- **CGC 9.5**: 14 sales, newest 2026-11-22 at $117
+- **CGC 9**: 13 sales, newest 2026-12-20 at $106
+- **CGC 8.5**: 14 sales, newest 2026-12-16 at $200
+- **CGC 8**: 16 sales, newest 2026-12-14 at $80
+- **CGC 7**: 11 sales, newest 2026-12-09 at $78
+- **BGS 9.5**: 14 sales, newest 2026-10-29 at $600
+- **BGS 9**: 15 sales, newest 2026-12-19 at $160
+- **BGS 8.5**: 15 sales, newest 2026-11-08 at $89
+- **BGS 8**: 16 sales, newest 2026-12-13 at $84
+- **BGS 5**: 2 sales, newest 2024-05-19 at $26
+- **BGS 6.5**: 1 sale, newest 2026-06-01 at $76
+- **BGS 7**: 5 sales, newest 2026-11-13 at $63
+- **BGS 7.5**: 14 sales, newest 2026-10-05 at $77
+- **CGC 4**: 3 sales, newest 2026-12-05 at $46
+- **CGC 4.5**: 1 sale, newest 2026-05-06 at $52
+- **CGC 5**: 1 sale, newest 2024-06-03 at $23
+- **CGC 5.5**: 4 sales, newest 2026-06-01 at $60
+- **CGC 6**: 10 sales, newest 2026-11-15 at $56
+- **CGC 6.5**: 8 sales, newest 2026-10-28 at $57
+- **CGC 7.5**: 13 sales, newest 2026-11-25 at $100
+- **CGC Authentic**: 10 sales, newest 2026-11-08 at $62
+- **PSA 1.5**: 1 sale, newest 2026-06-01 at $450
+- **PSA 7.5**: 4 sales, newest 2026-11-22 at $125
+- **PSA 8.5**: 16 sales, newest 2026-08-22 at $115
+- **PSA Authentic**: 15 sales, newest 2026-11-08 at $1,474
+- **SGC 10**: 11 sales, newest 2026-09-13 at $194
+- **SGC 2**: 1 sale, newest 2023-12-10 at $16
+- **SGC 4.5**: 1 sale, newest 2025-05-28 at $27
+- **SGC 5**: 2 sales, newest 2026-08-25 at $90
+- **SGC 6**: 3 sales, newest 2023-11-05 at $30
+- **SGC 6.5**: 1 sale, newest 2022-01-30 at $43
+- **SGC 7**: 4 sales, newest 2024-05-05 at $32
+- **SGC 8**: 6 sales, newest 2025-03-07 at $39
+- **SGC 8.5**: 11 sales, newest 2026-03-12 at $71
+- **SGC 9**: 15 sales, newest 2026-04-15 at $125
+- **SGC 9.5**: 15 sales, newest 2026-09-26 at $200
 
 ## 2016 Pokémon XY Evolutions Reverse Holo Charizard Spirit Link #75
 `charizard-spirit-link-evolutions-reverse-holo-75` · checked 2026-12-22 · https://alt.xyz/itm/7cdcc555-b00f-4e74-a027-e8102bb030a6/sold
