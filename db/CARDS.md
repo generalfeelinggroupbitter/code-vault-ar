@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 490386 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 490426 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -79129,11 +79129,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2026-11-10 at $35
 
 ## 2012 Cold Flare - Bw6 (Orange) Japanese Holo Ditto #42
-`ditto-japanese-cold-flare-bw6-orange-holo-42` · checked 2026-12-20 · https://alt.xyz/itm/c2464742-8c9a-47d4-98cf-e2c3a7135bad/sold
+`ditto-japanese-cold-flare-bw6-orange-holo-42` · checked 2026-12-23 · https://alt.xyz/itm/c2464742-8c9a-47d4-98cf-e2c3a7135bad/sold, https://alt.xyz/itm/fed781f7-da15-485c-8344-78b4cd5b871e/sold
 
-- **PSA 10**: 9 sales, newest 2026-10-31 at $1,303
-- **PSA 9**: 1 sale, newest 2026-11-28 at $120
-- **CGC 10**: 1 sale, newest 2026-10-11 at $250
+- **PSA 10**: 15 sales, newest 2026-10-31 at $1,303
+- **PSA 9**: 7 sales, newest 2026-11-28 at $120
+- **PSA 8**: 2 sales, newest 2026-03-12 at $20
+- **CGC 10**: 2 sales, newest 2026-10-11 at $250
+- **CGC 9.5**: 1 sale, newest 2026-09-13 at $77
 
 ## 2012 Dark Explorers English Crosshatch Holo (Cross. Holo) City Championships - Staff Eevee #84
 `eevee-dark-explorers-staff-holo-84` · checked 2026-12-21 · https://alt.xyz/itm/be49ff0f-8d0a-417a-8e6f-f7deb917f117/sold, https://alt.xyz/itm/dc3e0b3a-e1f6-4c8f-8cdb-041b0507f272/sold
@@ -80033,10 +80035,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 4 sales, newest 2026-10-09 at $50
 
 ## 2012 Pokémon Black and White Boundaries Crossed Holo Samurott #41
-`samurott-boundaries-crossed-holo-41` · checked 2026-12-20 · https://alt.xyz/itm/bf8d5f44-4e24-4536-b3f1-c5df82c8bb96/sold
+`samurott-boundaries-crossed-holo-41` · checked 2026-12-23 · https://alt.xyz/itm/bf8d5f44-4e24-4536-b3f1-c5df82c8bb96/sold, https://alt.xyz/itm/6a3a2816-ab83-4b4e-8ae5-56e422c10f1b/sold
 
-- **PSA 10**: 1 sale, newest 2026-09-24 at $3,000
-- **PSA 9**: 1 sale, newest 2026-10-15 at $325
+- **PSA 10**: 5 sales, newest 2026-09-24 at $3,000
+- **PSA 9**: 5 sales, newest 2026-12-20 at $103
+- **PSA 8**: 4 sales, newest 2026-11-01 at $13
+- **PSA 7**: 1 sale, newest 2026-11-01 at $1
+- **CGC 9**: 4 sales, newest 2026-11-09 at $17
+- **CGC 8.5**: 1 sale, newest 2025-08-07 at $18
+- **BGS 9**: 3 sales, newest 2024-04-22 at $9
+- **CGC 6.5**: 3 sales, newest 2026-06-14 at $1
 
 ## 2012 Pokémon Black and White Boundaries Crossed Holo Scizor #94
 `scizor-boundaries-crossed-holo-94` · checked 2026-12-21 · https://alt.xyz/itm/13ad9b35-ed28-4880-923e-0eddb8b4c1d6/sold, https://alt.xyz/itm/268d8671-3dd4-42ba-8bf4-9b72f41beb25/sold
