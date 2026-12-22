@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 476668 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 476709 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -96462,9 +96462,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 2 sales, newest 2026-08-25 at $196
 
 ## 2015 Pokémon Rage of the Broken Heavens Japanese 1st Edition Scizor Spirit Link #76
-`scizor-spirit-link-japanese-rage-of-broken-heavens-1st-edition-76` · checked 2026-12-20 · https://alt.xyz/itm/b9aa5a7f-d4b4-4e36-99a3-b6f38c33600a/sold
+`scizor-spirit-link-japanese-rage-of-broken-heavens-1st-edition-76` · checked 2026-12-22 · https://alt.xyz/itm/b9aa5a7f-d4b4-4e36-99a3-b6f38c33600a/sold, https://alt.xyz/itm/39fe5308-88df-453e-b575-1381bca8cb82/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-21 at $52
+- **PSA 10**: 16 sales, newest 2026-12-14 at $48
+- **PSA 9**: 3 sales, newest 2026-11-19 at $25
+- **PSA 8**: 1 sale, newest 2026-12-08 at $27
+- **CGC 10**: 5 sales, newest 2026-04-12 at $26
+- **CGC 9.5**: 1 sale, newest 2025-05-25 at $6
+- **CGC 8.5**: 1 sale, newest 2026-09-14 at $11
+- **CGC Pristine 10**: 3 sales, newest 2025-12-29 at $71
 
 ## 2015 Pokémon Rage of the Broken Heavens Japanese Darkrai Ex #85
 `darkrai-ex-japanese-rage-of-broken-heavens-85` · checked 2026-12-22 · https://alt.xyz/itm/739e45ba-1eaf-4475-b3c5-cf26fbc62b1c/sold, https://alt.xyz/itm/69acfd31-8c6c-4cfd-9574-78b9ac383f70/sold
@@ -101654,9 +101660,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-03 at $74
 
 ## 2015 Power Pokémon Card Game XY M Master Deck Style Build Box Japanese Lucario Ex #018
-`lucario-ex-japanese-power-18` · checked 2026-12-20 · https://alt.xyz/itm/8f4f03ba-2a2f-49f8-a62f-d9314620a760/sold
+`lucario-ex-japanese-power-18` · checked 2026-12-22 · https://alt.xyz/itm/8f4f03ba-2a2f-49f8-a62f-d9314620a760/sold, https://alt.xyz/itm/25ae321b-f9bf-415b-b0b3-5eb2bcf0977f/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-01 at $88
+- **PSA 10**: 16 sales, newest 2026-11-01 at $88
+- **PSA 9**: 1 sale, newest 2024-10-06 at $33
+- **CGC Pristine 10**: 1 sale, newest 2026-09-08 at $55
 
 ## 2015 Power Pokémon Card Game XY M Master Deck Style Build Box Japanese Xerneas #022
 `xerneas-japanese-power-22` · checked 2026-12-20 · https://alt.xyz/itm/dd97e3ff-52ba-4586-b65a-97d5375ee687/sold

@@ -12424,3 +12424,5 @@ houndoom-ex-japanese-red-flash-1st-edition-9 | ONEREAD-DONE | 2026-12-22 | repla
 wally-japanese-emerald-break-xy6-1st-edition-89 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 33 from Alt; pop 11 grades
 giratina-ex-japanese-bandit-ring-xy7-1st-edition-57 | ONEREAD-DONE | 2026-12-22 | replaced 13 sales (last 12 months + Alt's span per grade) with 38 from Alt; pop 15 grades
 togekiss-japanese-emerald-break-1st-edition-39 | ONEREAD-DONE | 2026-12-22 | replaced 4 sales (last 12 months + Alt's span per grade) with 33 from Alt; pop 16 grades
+scizor-spirit-link-japanese-rage-of-broken-heavens-1st-edition-76 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 30 from Alt; pop 8 grades
+lucario-ex-japanese-power-18 | ONEREAD-DONE | 2026-12-22 | replaced 4 sales (last 12 months + Alt's span per grade) with 18 from Alt; pop 8 grades
