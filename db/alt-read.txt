@@ -12935,3 +12935,5 @@ volcarona-japanese-bandit-ring-xy7-18 | MACHINE-FAIL | 2026-12-23 | no exact mat
 hex-maniac-japanese-promo-173 | MACHINE-FAIL | 2026-12-23 | no exact match in Alt search; Alt showed: nothing
 pikachu-evolutions-cracked-ice-holo-35 | MACHINE-FAIL | 2026-12-23 | no exact match in Alt search; Alt showed: 2016 Pokemon XY Evolutions Pikachu #35
 charles-martinet-japanese-special-box-promo-holo-295 | MACHINE-FAIL | 2026-12-23 | no exact match in Alt search; Alt showed: nothing
+m-charizard-ex-generations-holo-12 | ONEREAD-DONE | 2026-12-23 | replaced 68 sales (last 12 months + Alt's span per grade) with 287 from Alt; pop 48 grades
+umbreon-ex-japanese-awakening-psychic-king-1st-edition-82 | ONEREAD-DONE | 2026-12-23 | replaced 10 sales (last 12 months + Alt's span per grade) with 41 from Alt; pop 21 grades
