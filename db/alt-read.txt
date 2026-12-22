@@ -12341,3 +12341,5 @@ shinx-double-mega-break-set-178 | ONEREAD-DONE | 2026-12-22 | replaced 5 sales (
 tyranitar-ex-japanese-bandit-ring-1st-edition-42 | ONEREAD-DONE | 2026-12-22 | replaced 8 sales (last 12 months + Alt's span per grade) with 39 from Alt; pop 16 grades
 jirachi-japanese-card-gym-promo-129 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 27 from Alt; pop 11 grades
 gyarados-ex-japanese-rage-of-broken-heavens-1st-edition-18 | ONEREAD-DONE | 2026-12-22 | replaced 15 sales (last 12 months + Alt's span per grade) with 47 from Alt; pop 20 grades
+articuno-japanese-6-emerald-break-16 | ONEREAD-DONE | 2026-12-22 | replaced 4 sales (last 12 months + Alt's span per grade) with 20 from Alt; pop 5 grades
+glalie-ex-japanese-blue-shock-1st-edition-60 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 28 from Alt; pop 11 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 474510 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 474551 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -95098,9 +95098,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 5 sales, newest 2026-10-10 at $73
 
 ## 2015 Pokémon Blue Shock 1st Edition Japanese Glalie Ex #60
-`glalie-ex-japanese-blue-shock-1st-edition-60` · checked 2026-12-20 · https://alt.xyz/itm/29cf7186-d727-434c-905c-d40da3b5be13/sold
+`glalie-ex-japanese-blue-shock-1st-edition-60` · checked 2026-12-22 · https://alt.xyz/itm/29cf7186-d727-434c-905c-d40da3b5be13/sold, https://alt.xyz/itm/6de58f41-2dc3-4d2a-8f16-81189ba41894/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-13 at $205
+- **PSA 10**: 16 sales, newest 2026-12-13 at $205
+- **PSA 9**: 5 sales, newest 2026-09-09 at $95
+- **PSA 8**: 1 sale, newest 2026-04-02 at $19
+- **CGC 10**: 1 sale, newest 2025-11-26 at $56
+- **CGC 9.5**: 1 sale, newest 2025-08-20 at $39
+- **CGC 7.5**: 1 sale, newest 2026-10-25 at $23
+- **CGC Pristine 10**: 3 sales, newest 2026-10-04 at $156
 
 ## 2015 Pokémon Blue Shock 1st Edition Japanese Teddiursa #51
 `teddiursa-japanese-blue-shock-1st-edition-51` · checked 2026-12-20 · https://alt.xyz/itm/af1b46b7-e0c1-4973-91b4-be7aa85e1edc/sold
@@ -96409,9 +96415,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 9**: 1 sale, newest 2026-12-06 at $37
 
 ## 2015 Pokémon XY 6 Emerald Break Unlimited Japanese Articuno #16
-`articuno-japanese-6-emerald-break-16` · checked 2026-12-20 · https://alt.xyz/itm/395194c4-034b-4085-8eef-b6fddb5f9d95/sold
+`articuno-japanese-6-emerald-break-16` · checked 2026-12-22 · https://alt.xyz/itm/395194c4-034b-4085-8eef-b6fddb5f9d95/sold, https://alt.xyz/itm/cd9b0716-e7a7-4ea7-a232-6062fbce0fcb/sold
 
-- **PSA 10**: 4 sales, newest 2026-11-22 at $106
+- **PSA 10**: 15 sales, newest 2026-11-22 at $106
+- **PSA 9**: 2 sales, newest 2026-11-04 at $46
+- **PSA 8**: 2 sales, newest 2024-11-28 at $19
+- **BGS 9.5**: 1 sale, newest 2026-02-03 at $26
 
 ## 2015 Pokémon XY 6 Emerald Break Unlimited Japanese Dratini #40
 `dratini-japanese-6-emerald-break-40` · checked 2026-12-20 · https://alt.xyz/itm/aba5be15-55b8-4bd5-8d01-a96b150d17bb/sold
