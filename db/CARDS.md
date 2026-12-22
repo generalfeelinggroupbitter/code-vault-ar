@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 478510 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 478525 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -95157,10 +95157,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 2 sales, newest 2026-11-06 at $182
 
 ## 2015 Pokémon Battle Arena Decks: Mewtwo Vs. Darkrai Mewtwo Ex #54
-`mewtwo-ex-battle-arena-decks-vs-darkrai-54` · checked 2026-12-20 · https://alt.xyz/itm/1b3e8ad8-c18f-40d0-b3d3-bea225f71948/sold
+`mewtwo-ex-battle-arena-decks-vs-darkrai-54` · checked 2026-12-22 · https://alt.xyz/itm/1b3e8ad8-c18f-40d0-b3d3-bea225f71948/sold, https://alt.xyz/itm/5862c0c3-6e09-44f7-af37-221c4f18dd55/sold
 
-- **PSA 7**: 2 sales, newest 2026-12-11 at $59
+- **PSA 8**: 4 sales, newest 2026-08-08 at $62
+- **PSA 7**: 4 sales, newest 2026-12-11 at $59
+- **PSA 6**: 1 sale, newest 2026-01-23 at $10
 - **PSA 5**: 1 sale, newest 2026-11-01 at $100
+- **PSA 2**: 1 sale, newest 2026-11-19 at $16
+- **PSA 1**: 2 sales, newest 2026-11-08 at $26
 
 ## 2015 Pokémon Black Star Promo Hoenn Power Tin Blaziken Ex #XY54
 `blaziken-ex-star-promo-xy54` · checked 2026-12-22 · https://alt.xyz/itm/c53f2b03-c60e-4225-9676-e1530716eaf5/sold, https://alt.xyz/itm/0228e23f-5e68-4b05-bd68-b30464c66a17/sold
@@ -95996,9 +96000,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-11-24 at $200
 
 ## 2015 Pokémon Japanese XY Emerald Break Togepi #036
-`togepi-japanese-emerald-break-36` · checked 2026-12-20 · https://alt.xyz/itm/2f4ad0a9-a9e9-454b-9d5e-32348fe6fdcc/sold
+`togepi-japanese-emerald-break-36` · checked 2026-12-22 · https://alt.xyz/itm/2f4ad0a9-a9e9-454b-9d5e-32348fe6fdcc/sold, https://alt.xyz/itm/6f70a449-93eb-4c88-a514-95b3d557e6ed/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-22 at $96
+- **PSA 10**: 4 sales, newest 2026-11-22 at $96
+- **CGC 9**: 1 sale, newest 2026-06-28 at $19
+- **CGC Pristine 10**: 2 sales, newest 2026-06-21 at $125
 
 ## 2015 Pokémon Japanese XY Emerald Break Zapdos #21
 `zapdos-japanese-emerald-break-21` · checked 2026-12-20 · https://alt.xyz/itm/fe2b15d1-3b1b-4c66-8e6e-afe441737f4a/sold
