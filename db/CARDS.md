@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 477687 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 477735 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -95077,10 +95077,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Pristine 10**: 6 sales, newest 2026-07-25 at $56
 
 ## 2015 Pokémon Bandit Ring Japanese 1st Edition Vaporeon #22
-`vaporeon-japanese-bandit-ring-1st-edition-22` · checked 2026-12-20 · https://alt.xyz/itm/aced142c-e3cc-4413-b0c7-30139b68a42d/sold
+`vaporeon-japanese-bandit-ring-1st-edition-22` · checked 2026-12-22 · https://alt.xyz/itm/aced142c-e3cc-4413-b0c7-30139b68a42d/sold, https://alt.xyz/itm/207fee1c-1242-4a87-9c73-0e16f3abb2cf/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-21 at $115
-- **CGC 10**: 1 sale, newest 2026-09-27 at $50
+- **PSA 10**: 15 sales, newest 2026-10-21 at $125
+- **PSA 9**: 5 sales, newest 2026-11-17 at $25
+- **CGC 10**: 8 sales, newest 2026-10-25 at $6
+- **CGC 9.5**: 1 sale, newest 2024-02-07 at $7
+- **CGC 9**: 4 sales, newest 2026-09-21 at $10
+- **CGC 8.5**: 1 sale, newest 2026-10-04 at $10
+- **CGC 8**: 1 sale, newest 2025-11-02 at $10
+- **CGC 7.5**: 1 sale, newest 2026-10-11 at $8
+- **CGC Authentic**: 3 sales, newest 2026-02-20 at $8
+- **CGC Pristine 10**: 4 sales, newest 2026-10-02 at $89
 
 ## 2015 Pokémon Bandit Ring Japanese Holo Entei #15
 `entei-japanese-bandit-ring-holo-15` · checked 2026-12-22 · https://alt.xyz/itm/07d63bcd-a837-42e7-9262-bf44d5d4109c/sold, https://alt.xyz/itm/9d0f3f03-6cbb-4dc2-af42-e418ba3f6189/sold
@@ -95441,9 +95449,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 7 sales, newest 2026-12-13 at $51
 
 ## 2015 Pokémon Card Game XY M Master Deck Speed Style Build Box Japanese Kyogre Spirit Link #038
-`kyogre-spirit-link-japanese-card-game-m-master-deck-speed-style-build-box-38` · checked 2026-12-20 · https://alt.xyz/itm/36b4d2ba-23d0-458f-b47e-fdf1ebce843b/sold
+`kyogre-spirit-link-japanese-card-game-m-master-deck-speed-style-build-box-38` · checked 2026-12-22 · https://alt.xyz/itm/36b4d2ba-23d0-458f-b47e-fdf1ebce843b/sold, https://alt.xyz/itm/1a0c10b8-11e6-41ff-96b9-a9ea2b0a7500/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-12 at $114
+- **PSA 10**: 7 sales, newest 2026-12-12 at $114
+- **CGC Pristine 10**: 4 sales, newest 2026-11-24 at $44
 
 ## 2015 Pokémon Card Game XY M Master Deck Speed Style Build Box Japanese Pikachu #011
 `pikachu-japanese-card-game-m-master-deck-speed-style-build-box-11` · checked 2026-12-22 · https://alt.xyz/itm/c4b3c032-9a1a-4e00-989d-d10d10ee2e3e/sold, https://alt.xyz/itm/96061c5a-98a6-4390-b281-d2148ad3897b/sold
