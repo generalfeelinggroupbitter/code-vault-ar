@@ -3181,3 +3181,7 @@ sylveon-ex-generations-radiant-collection-rc21 | BGS 8.5 | $8 | 2023-04-02 | Alt
 sylveon-ex-generations-radiant-collection-rc21 | PSA 5 | $10 | 2022-05-23 | Alt-reported eBay (auction) | grade median $48 | OPEN
 flareon-ex-generations-radiant-collection-rc6 | PSA 5 | $11 | 2024-08-17 | Alt-reported eBay (auction) | grade median $49 | OPEN
 flareon-ex-generations-radiant-collection-rc6 | BGS 9 | $23 | 2023-06-15 | Alt-reported Goldin (auction) | grade median $126 | OPEN
+volcarona-steam-siege-reverse-holo-15 | PSA 9 | $7 | 2022-11-15 | Alt-reported eBay (auction) | grade median $31 | OPEN
+pikachu-ex-star-promo-xy174 | CGC 8.5 | $6 | 2024-09-01 | Alt-reported eBay (auction) | grade median $26 | OPEN
+pikachu-ex-star-promo-xy174 | CGC 9 | $10 | 2024-04-05 | Alt-reported eBay (best offer) | grade median $81 | OPEN
+pikachu-ex-star-promo-xy174 | PSA 7 | $2 | 2024-04-03 | Alt-reported eBay (auction) | grade median $17 | OPEN

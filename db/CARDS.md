@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 500897 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 501032 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -102941,16 +102941,32 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 1 sale, newest 2026-11-12 at $150
 
 ## 2016 Black Star Promos - XY Promo Battle Heart Tins Pikachu Ex #XY174
-`pikachu-ex-star-promo-xy174` · checked 2026-12-22 · https://alt.xyz/itm/6095a7a1-d699-4ca7-9ad1-2d7a39995c5f/sold
+`pikachu-ex-star-promo-xy174` · checked 2026-12-23 · https://alt.xyz/itm/6095a7a1-d699-4ca7-9ad1-2d7a39995c5f/sold, https://alt.xyz/itm/d009e939-c150-4d97-a3a9-df57119307a4/sold
 
-- **PSA 10**: 3 sales, newest 2026-11-22 at $2,070
-- **PSA 9**: 16 sales, newest 2026-12-18 at $345
-- **PSA 8**: 7 sales, newest 2026-12-21 at $200
-- **PSA 7**: 1 sale, newest 2026-12-03 at $142
-- **PSA 1**: 2 sales, newest 2026-11-06 at $150
-- **CGC 10**: 1 sale, newest 2026-10-25 at $1,000
-- **CGC 9.5**: 1 sale, newest 2026-11-15 at $196
-- **CGC 8.5**: 1 sale, newest 2026-10-30 at $180
+- **PSA 10**: 12 sales, newest 2026-11-22 at $2,130
+- **PSA 9**: 14 sales, newest 2026-12-18 at $350
+- **PSA 8**: 11 sales, newest 2026-12-21 at $200
+- **PSA 7**: 15 sales, newest 2026-12-20 at $47
+- **PSA 6**: 14 sales, newest 2026-11-08 at $49
+- **PSA 5**: 7 sales, newest 2026-12-13 at $44
+- **PSA 4**: 2 sales, newest 2025-10-18 at $17
+- **PSA 2**: 3 sales, newest 2026-11-08 at $32
+- **PSA 1**: 12 sales, newest 2026-11-14 at $99
+- **CGC 10**: 5 sales, newest 2026-10-25 at $1,000
+- **CGC 9.5**: 2 sales, newest 2026-11-15 at $196
+- **CGC 9**: 6 sales, newest 2026-11-04 at $80
+- **CGC 8.5**: 12 sales, newest 2026-12-06 at $40
+- **CGC 8**: 8 sales, newest 2026-12-20 at $75
+- **CGC 7**: 2 sales, newest 2026-12-03 at $30
+- **BGS 8**: 2 sales, newest 2023-06-04 at $20
+- **BGS 4.5**: 1 sale, newest 2025-10-14 at $35
+- **BGS 6**: 2 sales, newest 2022-06-26 at $15
+- **CGC 5**: 3 sales, newest 2026-09-03 at $22
+- **CGC 5.5**: 1 sale, newest 2025-04-30 at $7
+- **CGC 7.5**: 6 sales, newest 2026-11-14 at $51
+- **CGC Authentic**: 1 sale, newest 2026-09-13 at $22
+- **SGC 9**: 2 sales, newest 2025-03-09 at $16
+- **SGC 9.5**: 1 sale, newest 2026-05-27 at $185
 
 ## 2016 Breakpoint English Cosmos Holo (Cos. Holo) Legacy Evolution Pin Collection Slowking #21
 `slowking-breakpoint-cosmos-holo-21` · checked 2026-12-22 · https://alt.xyz/itm/10db26ae-36f6-4835-b5a0-83d52779515e/sold
@@ -108236,9 +108252,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 12 sales, newest 2026-12-19 at $450
 
 ## 2016 Pokémon XY Steam Siege Reverse Holo Volcarona #15
-`volcarona-steam-siege-reverse-holo-15` · checked 2026-12-22 · https://alt.xyz/itm/277c9371-6c86-4f46-8e05-55d1f3e29f01/sold
+`volcarona-steam-siege-reverse-holo-15` · checked 2026-12-23 · https://alt.xyz/itm/277c9371-6c86-4f46-8e05-55d1f3e29f01/sold, https://alt.xyz/itm/706320c0-8c09-4a8a-8016-c3366646fcf0/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-01 at $5,400
+- **PSA 10**: 9 sales, newest 2026-12-06 at $2,640
+- **PSA 9**: 10 sales, newest 2026-10-12 at $96
+- **PSA 8**: 5 sales, newest 2026-04-19 at $49
+- **PSA 7**: 1 sale, newest 2022-11-15 at $6
 
 ## 2016 Pokémon XY Steam Siege Secret Rare Gardevoir Ex #116
 `gardevoir-ex-steam-siege-116` · checked 2026-12-22 · https://alt.xyz/itm/80def754-ec69-40e1-8b02-1326c8da7cb2/sold

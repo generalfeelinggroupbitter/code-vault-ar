@@ -12917,3 +12917,5 @@ gyarados-ex-breakpoint-123 | ONEREAD-DONE | 2026-12-23 | replaced 125 sales (las
 sylveon-ex-generations-radiant-collection-rc21 | ONEREAD-DONE | 2026-12-23 | replaced 45 sales (last 12 months + Alt's span per grade) with 179 from Alt; pop 38 grades
 flareon-ex-generations-radiant-collection-rc6 | ONEREAD-DONE | 2026-12-23 | replaced 48 sales (last 12 months + Alt's span per grade) with 224 from Alt; pop 42 grades
 umbreon-star-portuguese-promo-cosmos-holo-xy96 | ONEREAD-DONE | 2026-12-23 | replaced 3 sales (last 12 months + Alt's span per grade) with 12 from Alt; pop 6 grades
+volcarona-steam-siege-reverse-holo-15 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 25 from Alt; pop 4 grades
+pikachu-ex-star-promo-xy174 | ONEREAD-DONE | 2026-12-23 | replaced 32 sales (last 12 months + Alt's span per grade) with 144 from Alt; pop 35 grades
