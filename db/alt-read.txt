@@ -13019,3 +13019,5 @@ mewtwo-ex-star-promo-xy107 | ONEREAD-DONE | 2026-12-23 | replaced 24 sales (last
 gardevoir-ex-steam-siege-111 | ONEREAD-DONE | 2026-12-23 | replaced 27 sales (last 12 months + Alt's span per grade) with 141 from Alt; pop 32 grades
 yveltal-star-promo-xy150 | ONEREAD-DONE | 2026-12-23 | replaced 10 sales (last 12 months + Alt's span per grade) with 63 from Alt; pop 26 grades
 darkrai-ex-world-championship-decks | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 13 from Alt; pop 12 grades
+volcanion-ex-steam-siege-115 | ONEREAD-DONE | 2026-12-23 | replaced 30 sales (last 12 months + Alt's span per grade) with 155 from Alt; pop 34 grades
+mew-japanese-break-mythical-legendary-dream-shine-collection-1st-edition-17 | ONEREAD-DONE | 2026-12-23 | replaced 42 sales (last 12 months + Alt's span per grade) with 127 from Alt; pop 28 grades

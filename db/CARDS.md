@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 509342 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 509552 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -105822,18 +105822,29 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 16 sales, newest 2026-12-07 at $173
 
 ## 2016 Pokémon XY Break Mythical and Legendary Dream Shine Collection Japanese 1st Edition Mew #017
-`mew-japanese-break-mythical-legendary-dream-shine-collection-1st-edition-17` · checked 2026-12-22 · https://alt.xyz/itm/0b586f6a-6828-4084-ac36-c3992ef582dd/sold
+`mew-japanese-break-mythical-legendary-dream-shine-collection-1st-edition-17` · checked 2026-12-23 · https://alt.xyz/itm/0b586f6a-6828-4084-ac36-c3992ef582dd/sold, https://alt.xyz/itm/acb9ff54-4c59-44b8-8eca-b1c270407b21/sold
 
 - **PSA 10**: 16 sales, newest 2026-12-19 at $1,500
-- **PSA 9**: 16 sales, newest 2026-12-20 at $361
-- **PSA 8**: 1 sale, newest 2026-10-15 at $281
-- **PSA 7**: 2 sales, newest 2026-11-01 at $293
+- **PSA 9**: 14 sales, newest 2026-12-20 at $361
+- **PSA 8**: 16 sales, newest 2026-10-15 at $281
+- **PSA 7**: 14 sales, newest 2026-11-01 at $293
+- **PSA 6**: 7 sales, newest 2026-08-16 at $312
+- **PSA 5**: 5 sales, newest 2026-08-13 at $301
+- **PSA 3**: 1 sale, newest 2024-12-29 at $78
+- **PSA 2**: 1 sale, newest 2025-10-25 at $54
 - **PSA 1**: 1 sale, newest 2026-10-11 at $133
-- **CGC 10**: 2 sales, newest 2026-11-06 at $1,000
-- **CGC 8.5**: 1 sale, newest 2026-12-03 at $280
-- **BGS 9.5**: 1 sale, newest 2026-11-22 at $650
-- **BGS 9**: 1 sale, newest 2026-10-04 at $456
-- **CGC 5**: 1 sale, newest 2026-10-18 at $156
+- **CGC 10**: 15 sales, newest 2026-11-06 at $1,000
+- **CGC 9**: 5 sales, newest 2026-07-16 at $490
+- **CGC 8.5**: 2 sales, newest 2026-12-03 at $280
+- **CGC 8**: 3 sales, newest 2026-06-28 at $384
+- **BGS 10**: 4 sales, newest 2023-11-26 at $396
+- **BGS 9.5**: 8 sales, newest 2026-11-22 at $650
+- **BGS 9**: 3 sales, newest 2026-10-04 at $456
+- **BGS 8**: 1 sale, newest 2024-11-24 at $34
+- **CGC 5**: 2 sales, newest 2026-10-18 at $156
+- **CGC Authentic**: 2 sales, newest 2025-07-13 at $86
+- **CGC Pristine 10**: 6 sales, newest 2026-03-01 at $1,637
+- **PSA Authentic**: 1 sale, newest 2025-12-31 at $2,000
 
 ## 2016 Pokémon XY Break Mythical and Legendary Dream Shine Collection Japanese 1st Edition Yveltal Ex #037
 `yveltal-ex-jp-break-dream-shine-1st-edition-37` · checked 2026-12-22 · https://alt.xyz/itm/138db122-7a8b-4e7a-ac30-21a2e1f18600/sold
@@ -109510,12 +109521,33 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 9**: 6 sales, newest 2026-02-28 at $100
 
 ## 2016 Pokémon XY Steam Siege Secret Volcanion Ex #115
-`volcanion-ex-steam-siege-115` · checked 2026-12-22 · https://alt.xyz/itm/add07842-1cec-4792-a3bc-526bd8c5ca11/sold
+`volcanion-ex-steam-siege-115` · checked 2026-12-23 · https://alt.xyz/itm/add07842-1cec-4792-a3bc-526bd8c5ca11/sold, https://alt.xyz/itm/ceb2f6d1-4b86-411a-85b2-ee0f5ac35ea4/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-10 at $712
-- **PSA 9**: 12 sales, newest 2026-12-01 at $130
-- **CGC 10**: 1 sale, newest 2026-10-04 at $146
-- **BGS 9.5**: 1 sale, newest 2026-10-12 at $200
+- **PSA 10**: 15 sales, newest 2026-12-10 at $712
+- **PSA 9**: 13 sales, newest 2026-12-20 at $76
+- **PSA 8**: 13 sales, newest 2026-11-09 at $56
+- **PSA 7**: 14 sales, newest 2026-12-06 at $34
+- **PSA 6**: 11 sales, newest 2026-12-13 at $18
+- **PSA 5**: 7 sales, newest 2026-08-31 at $35
+- **PSA 4**: 1 sale, newest 2026-08-28 at $26
+- **PSA 3**: 1 sale, newest 2026-03-18 at $25
+- **PSA 1**: 5 sales, newest 2026-11-16 at $60
+- **CGC 10**: 13 sales, newest 2026-10-04 at $146
+- **CGC 9.5**: 1 sale, newest 2025-03-30 at $51
+- **CGC 9**: 12 sales, newest 2026-11-05 at $85
+- **CGC 8.5**: 11 sales, newest 2026-11-14 at $55
+- **CGC 8**: 16 sales, newest 2026-11-26 at $34
+- **CGC 7**: 3 sales, newest 2025-08-16 at $25
+- **BGS 9.5**: 3 sales, newest 2026-10-12 at $200
+- **BGS 9**: 3 sales, newest 2026-10-28 at $95
+- **BGS 8.5**: 4 sales, newest 2026-11-12 at $71
+- **CGC 4**: 1 sale, newest 2026-08-16 at $14
+- **CGC 5**: 1 sale, newest 2026-02-22 at $12
+- **CGC 5.5**: 1 sale, newest 2024-10-20 at $4
+- **CGC 6.5**: 1 sale, newest 2026-11-11 at $16
+- **CGC 7.5**: 3 sales, newest 2026-08-02 at $23
+- **CGC Authentic**: 1 sale, newest 2026-11-01 at $13
+- **PSA 8.5**: 1 sale, newest 2023-10-12 at $33
 
 ## 2016 Pokémon XY Steam Siege Steelix Ex #108
 `steelix-ex-steam-siege-108` · checked 2026-12-23 · https://alt.xyz/itm/ded6f9ca-74ae-4b4d-80eb-5581e17587df/sold, https://alt.xyz/itm/a0bc62cc-b1e9-4157-af33-720aab40fa61/sold
