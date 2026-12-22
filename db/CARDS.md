@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 468531 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 468602 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -95453,10 +95453,10 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-11-24 at $90
 
 ## 2015 Pokémon Japanese XY Bandit Ring M Sceptile Ex #83
-`m-sceptile-ex-japanese-bandit-ring-83` · checked 2026-12-20 · https://alt.xyz/itm/1d734c1d-912e-49cf-89e5-55c8bd2d1560/sold
+`m-sceptile-ex-japanese-bandit-ring-83` · checked 2026-12-22 · https://alt.xyz/itm/1d734c1d-912e-49cf-89e5-55c8bd2d1560/sold, https://alt.xyz/itm/99448397-0809-44c2-8b9f-b3ca1894bd80/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-09 at $1,200
-- **PSA 9**: 1 sale, newest 2026-10-27 at $103
+- **PSA 10**: 15 sales, newest 2026-12-09 at $1,200
+- **PSA 9**: 2 sales, newest 2026-12-20 at $145
 
 ## 2015 Pokémon Japanese XY Blue Shock Blue Shock Gengar-Holo #24
 `gengar-holo-japanese-blue-shock-holo-24` · checked 2026-12-22 · https://alt.xyz/itm/504d90a3-0690-45f5-a79f-31d272f025a5/sold, https://alt.xyz/itm/ede1280b-64e7-4c40-88e2-eacec0a6c35d/sold
@@ -96658,15 +96658,28 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 1**: 1 sale, newest 2026-11-13 at $50
 
 ## 2015 Pokémon XY Ancient Origins Machamp Ex #90
-`machamp-ex-ancient-origins-90` · checked 2026-12-20 · https://alt.xyz/itm/03176d4e-7937-48f2-bf42-bf8a2c76e274/sold
+`machamp-ex-ancient-origins-90` · checked 2026-12-22 · https://alt.xyz/itm/03176d4e-7937-48f2-bf42-bf8a2c76e274/sold, https://alt.xyz/itm/eb5172fe-6110-4dd3-be6d-c974d595f1d0/sold
 
-- **PSA 10**: 13 sales, newest 2026-12-03 at $1,440
+- **PSA 10**: 14 sales, newest 2026-12-03 at $1,440
 - **PSA 9**: 12 sales, newest 2026-12-18 at $141
-- **PSA 8**: 7 sales, newest 2026-12-10 at $100
-- **PSA 7**: 2 sales, newest 2026-12-08 at $50
-- **CGC 10**: 1 sale, newest 2026-11-15 at $198
-- **CGC 9.5**: 3 sales, newest 2026-10-25 at $90
+- **PSA 8**: 15 sales, newest 2026-12-10 at $100
+- **PSA 7**: 16 sales, newest 2026-12-12 at $36
+- **PSA 6**: 3 sales, newest 2026-09-14 at $11
+- **PSA 5**: 1 sale, newest 2026-07-06 at $28
+- **PSA 4**: 1 sale, newest 2026-12-04 at $10
+- **PSA 3**: 1 sale, newest 2025-05-27 at $26
+- **PSA 1**: 1 sale, newest 2021-06-28 at $39
+- **CGC 10**: 2 sales, newest 2026-11-15 at $198
+- **CGC 9.5**: 5 sales, newest 2026-10-25 at $90
+- **CGC 9**: 4 sales, newest 2026-08-02 at $22
+- **CGC 8.5**: 6 sales, newest 2026-12-10 at $30
+- **CGC 8**: 6 sales, newest 2026-06-05 at $22
+- **CGC 7**: 3 sales, newest 2026-12-06 at $32
+- **BGS 9.5**: 2 sales, newest 2025-11-01 at $400
 - **BGS 8.5**: 1 sale, newest 2026-09-27 at $60
+- **CGC 6.5**: 1 sale, newest 2026-01-21 at $16
+- **CGC 7.5**: 1 sale, newest 2026-11-08 at $29
+- **CGC Authentic**: 1 sale, newest 2025-10-05 at $10
 
 ## 2015 Pokémon XY Ancient Origins Primal Groudon Ex #97
 `primal-groudon-ex-ancient-origins-97` · checked 2026-12-22 · https://alt.xyz/itm/1e33c021-2b5e-448f-ad16-d296a459fa14/sold, https://alt.xyz/itm/326c2095-a808-4340-a2d9-4ca110fdef78/sold

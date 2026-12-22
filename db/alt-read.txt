@@ -12167,3 +12167,5 @@ gyarados-ex-japanese-rage-of-broken-heavens-1st-edition-81 | ONEREAD-DONE | 2026
 m-tyranitar-ex-ancient-origins-43 | ONEREAD-DONE | 2026-12-22 | replaced 43 sales (last 12 months + Alt's span per grade) with 155 from Alt; pop 36 grades
 sableye-reverse-ancient-origins-reverse-holo-44 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 9 from Alt; pop 5 grades
 m-glalie-ex-breakthrough-156 | ONEREAD-DONE | 2026-12-22 | replaced 21 sales (last 12 months + Alt's span per grade) with 112 from Alt; pop 31 grades
+m-sceptile-ex-japanese-bandit-ring-83 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 17 from Alt; pop 6 grades
+machamp-ex-ancient-origins-90 | ONEREAD-DONE | 2026-12-22 | replaced 39 sales (last 12 months + Alt's span per grade) with 96 from Alt; pop 30 grades
