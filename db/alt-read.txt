@@ -12957,3 +12957,5 @@ charizard-ex-japanese-p-star-promo-276 | ONEREAD-DONE | 2026-12-23 | replaced 2 
 yveltal-generations-radiant-collection-rc16 | ONEREAD-DONE | 2026-12-23 | replaced 3 sales (last 12 months + Alt's span per grade) with 88 from Alt; pop 22 grades
 mewtwo-evolutions-cracked-ice-51 | ONEREAD-DONE | 2026-12-23 | replaced 28 sales (last 12 months + Alt's span per grade) with 155 from Alt; pop 32 grades
 mew-fates-collide-holo-29 | ONEREAD-DONE | 2026-12-23 | replaced 33 sales (last 12 months + Alt's span per grade) with 154 from Alt; pop 32 grades
+magikarp-star-shiny-mega-gyarados-promo-holo-xy143 | ONEREAD-DONE | 2026-12-23 | replaced 74 sales (last 12 months + Alt's span per grade) with 216 from Alt; pop 41 grades
+pretend-grunt-pikachu-japanese-promo-14 | ONEREAD-DONE | 2026-12-23 | replaced 33 sales (last 12 months + Alt's span per grade) with 74 from Alt; pop 32 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 503671 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 503854 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -104310,14 +104310,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-12-19 at $153
 
 ## 2016 Pokémon Sun and Moon Promo Japanese Special Box Pretend Grunt Pikachu #014
-`pretend-grunt-pikachu-japanese-promo-14` · checked 2026-12-22 · https://alt.xyz/itm/5ee2a224-00a3-41a4-a128-93f97072287b/sold
+`pretend-grunt-pikachu-japanese-promo-14` · checked 2026-12-23 · https://alt.xyz/itm/5ee2a224-00a3-41a4-a128-93f97072287b/sold, https://alt.xyz/itm/70ab3fa2-8baa-4fac-a8f9-af8a0f959111/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-20 at $2,520
-- **PSA 9**: 10 sales, newest 2026-12-20 at $1,025
-- **PSA 8**: 1 sale, newest 2026-11-21 at $850
+- **PSA 10**: 16 sales, newest 2026-12-19 at $2,501
+- **PSA 9**: 13 sales, newest 2026-12-20 at $1,025
+- **PSA 8**: 4 sales, newest 2026-11-21 at $850
 - **PSA 7**: 1 sale, newest 2026-12-03 at $700
-- **CGC 10**: 4 sales, newest 2026-12-12 at $1,535
-- **BGS 9.5**: 1 sale, newest 2026-11-03 at $1,800
+- **PSA 6**: 1 sale, newest 2025-06-01 at $300
+- **PSA 2**: 1 sale, newest 2026-03-01 at $550
+- **CGC 10**: 10 sales, newest 2026-12-12 at $1,535
+- **CGC 9.5**: 1 sale, newest 2026-01-23 at $1,200
+- **CGC 9**: 4 sales, newest 2025-10-15 at $849
+- **BGS 10**: 6 sales, newest 2026-08-30 at $2,880
+- **BGS 9.5**: 12 sales, newest 2026-11-03 at $1,800
+- **BGS 9**: 3 sales, newest 2025-09-28 at $726
+- **BGS Authentic**: 1 sale, newest 2023-03-27 at $141
+- **CGC Authentic**: 1 sale, newest 2025-03-02 at $240
 
 ## 2016 Pokémon Sun and Moon Promo Japanese Special Box Pretend Grunt Pikachu Pretend Team Skull Pikachu #013
 `pretend-team-skull-pikachu-japanese-promo-13` · checked 2026-12-23 · https://alt.xyz/itm/9991d697-27a7-4d77-bc00-2d234d59b4a2/sold, https://alt.xyz/itm/de50965c-687f-4c66-b7a5-e2379f891a43/sold
@@ -105333,18 +105341,37 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-22 at $770
 
 ## 2016 Pokémon XY Black Star Promo Shiny Mega Gyarados Holo Magikarp #XY143
-`magikarp-star-shiny-mega-gyarados-promo-holo-xy143` · checked 2026-12-22 · https://alt.xyz/itm/f7fdc3a5-9866-4b59-a44b-59ce36abac07/sold
+`magikarp-star-shiny-mega-gyarados-promo-holo-xy143` · checked 2026-12-23 · https://alt.xyz/itm/f7fdc3a5-9866-4b59-a44b-59ce36abac07/sold, https://alt.xyz/itm/ea4e7e31-10c6-4c1f-81ac-5d051b673704/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-20 at $2,200
-- **PSA 9**: 16 sales, newest 2026-12-20 at $145
+- **PSA 10**: 11 sales, newest 2026-12-20 at $2,200
+- **PSA 9**: 15 sales, newest 2026-12-20 at $145
 - **PSA 8**: 16 sales, newest 2026-12-22 at $120
-- **PSA 7**: 3 sales, newest 2026-11-30 at $124
-- **PSA 1**: 5 sales, newest 2026-12-08 at $170
-- **CGC 10**: 6 sales, newest 2026-12-02 at $649
-- **CGC 9.5**: 3 sales, newest 2026-10-19 at $215
-- **CGC 9**: 7 sales, newest 2026-11-23 at $160
-- **CGC 8.5**: 1 sale, newest 2026-10-11 at $126
+- **PSA 7**: 16 sales, newest 2026-12-21 at $89
+- **PSA 6**: 15 sales, newest 2026-12-20 at $46
+- **PSA 5**: 16 sales, newest 2026-12-20 at $70
+- **PSA 4**: 4 sales, newest 2026-12-16 at $81
+- **PSA 3**: 2 sales, newest 2026-07-29 at $203
+- **PSA 2**: 3 sales, newest 2026-12-08 at $68
+- **PSA 1**: 13 sales, newest 2026-12-08 at $170
+- **CGC 10**: 15 sales, newest 2026-12-02 at $649
+- **CGC 9.5**: 6 sales, newest 2026-10-19 at $215
+- **CGC 9**: 16 sales, newest 2026-12-13 at $93
+- **CGC 8.5**: 15 sales, newest 2026-12-18 at $65
+- **CGC 8**: 15 sales, newest 2026-11-25 at $90
+- **CGC 7**: 5 sales, newest 2026-07-26 at $74
+- **BGS 9.5**: 6 sales, newest 2024-09-15 at $50
+- **BGS 9**: 4 sales, newest 2025-08-02 at $103
 - **BGS 8.5**: 1 sale, newest 2026-10-04 at $195
+- **BGS 8**: 1 sale, newest 2022-08-29 at $30
+- **BGS 5.5**: 1 sale, newest 2025-01-21 at $25
+- **CGC 5.5**: 1 sale, newest 2025-04-19 at $12
+- **CGC 6**: 2 sales, newest 2026-04-21 at $100
+- **CGC 6.5**: 2 sales, newest 2026-12-06 at $36
+- **CGC 7.5**: 1 sale, newest 2026-01-17 at $69
+- **CGC Authentic**: 2 sales, newest 2026-06-07 at $48
+- **Factory Sealed**: 10 sales, newest 2026-12-21 at $110
+- **PSA 8.5**: 1 sale, newest 2026-05-09 at $175
+- **TAG**: 1 sale, newest 2026-04-16 at $74
 
 ## 2016 Pokémon XY Black Star Promo Shiny Mega Holo Gyarados #XY109
 `gyarados-star-promo-holo-xy109` · checked 2026-12-23 · https://alt.xyz/itm/9bfd8724-a875-4d7c-870d-3782b98b57fa/sold, https://alt.xyz/itm/4cc9e6d7-ee3a-41eb-aed5-bd1932c5b0bc/sold
