@@ -12881,3 +12881,5 @@ meloetta-promo-xy120 | ONEREAD-DONE | 2026-12-23 | replaced 9 sales (last 12 mon
 poncho-wearing-pikachu-japanese-promo-274 | ONEREAD-DONE | 2026-12-23 | replaced 7 sales (last 12 months + Alt's span per grade) with 52 from Alt; pop 17 grades
 froslass-generations-rc8 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 92 from Alt; pop 26 grades
 charizard-ex-japanese-game-art-collection-promo-276 | ONEREAD-DONE | 2026-12-23 | replaced 30 sales (last 12 months + Alt's span per grade) with 143 from Alt; pop 33 grades
+snorlax-star-promo-holo-xy179 | ONEREAD-DONE | 2026-12-23 | replaced 12 sales (last 12 months + Alt's span per grade) with 76 from Alt; pop 24 grades
+champions-festival-star-promo-xy176 | ONEREAD-DONE | 2026-12-23 | replaced 12 sales (last 12 months + Alt's span per grade) with 10 from Alt; pop 4 grades

@@ -3137,3 +3137,5 @@ meloetta-promo-xy120 | PSA 10 | $53 | 2022-10-30 | Alt-reported eBay (auction) |
 froslass-generations-rc8 | PSA 6 | $3 | 2025-10-30 | Alt-reported eBay (auction) | grade median $17 | OPEN
 froslass-generations-rc8 | PSA 8 | $3 | 2024-02-24 | Alt-reported eBay (auction) | grade median $16 | OPEN
 charizard-ex-japanese-game-art-collection-promo-276 | PSA 8 | $492 | 2023-06-18 | Alt-reported PWCC/Fanatics Collect (auction) | grade median $2,700 | OPEN
+snorlax-star-promo-holo-xy179 | CGC 8 | $7 | 2025-11-02 | Alt-reported eBay (auction) | grade median $30 | OPEN
+champions-festival-star-promo-xy176 | PSA 7 | $207 | 2024-11-30 | Alt-reported Goldin (auction) | grade median $4,560 | OPEN
