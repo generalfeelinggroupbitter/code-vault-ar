@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 479291 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 479324 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -95728,10 +95728,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 1 sale, newest 2024-11-24 at $120
 
 ## 2015 Pokémon Emerald Break 1st Edition Japanese Natu #24
-`natu-japanese-emerald-break-1st-edition-24` · checked 2026-12-20 · https://alt.xyz/itm/43fb7ed1-f16d-48cb-a2db-78b0e1235be3/sold
+`natu-japanese-emerald-break-1st-edition-24` · checked 2026-12-22 · https://alt.xyz/itm/43fb7ed1-f16d-48cb-a2db-78b0e1235be3/sold, https://alt.xyz/itm/1e9ac330-e087-4d3e-8662-70fc7b374363/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-06 at $70
-- **PSA 9**: 1 sale, newest 2026-10-18 at $56
+- **PSA 10**: 5 sales, newest 2026-10-06 at $70
+- **PSA 9**: 3 sales, newest 2026-10-18 at $56
+- **PSA 8**: 2 sales, newest 2026-10-11 at $18
+- **CGC 10**: 1 sale, newest 2026-08-31 at $19
+- **CGC Pristine 10**: 1 sale, newest 2025-06-16 at $28
 
 ## 2015 Pokémon Emerald Break 1st Edition Japanese Reshiram #51
 `reshiram-japanese-emerald-break-1st-edition-51` · checked 2026-12-22 · https://alt.xyz/itm/948ac4fe-bf96-4ae5-8a0b-9aeccb650ea9/sold, https://alt.xyz/itm/1e7ed459-2e87-4629-af7f-58198bbf10bc/sold
@@ -100944,9 +100947,16 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC Authentic**: 3 sales, newest 2026-11-29 at $6
 
 ## 2015 Pokémon XY Primal Clash Reverse Holo Magcargo #24
-`magcargo-primal-clash-reverse-holo-24` · checked 2026-12-20 · https://alt.xyz/itm/77e172f2-74ce-43a0-85e3-e655308a5ea7/sold
+`magcargo-primal-clash-reverse-holo-24` · checked 2026-12-22 · https://alt.xyz/itm/77e172f2-74ce-43a0-85e3-e655308a5ea7/sold, https://alt.xyz/itm/b4d22f5d-2769-4ce7-90ab-a50f5278a603/sold
 
-- **PSA 9**: 2 sales, newest 2026-12-04 at $65
+- **PSA 9**: 11 sales, newest 2026-12-04 at $65
+- **PSA 8**: 6 sales, newest 2026-09-03 at $40
+- **CGC 10**: 1 sale, newest 2024-09-07 at $16
+- **CGC 9.5**: 1 sale, newest 2026-11-06 at $45
+- **CGC 9**: 3 sales, newest 2026-08-24 at $80
+- **CGC 8.5**: 1 sale, newest 2025-12-21 at $14
+- **CGC 7.5**: 1 sale, newest 2026-11-29 at $7
+- **CGC Authentic**: 1 sale, newest 2026-10-23 at $5
 
 ## 2015 Pokémon XY Primal Clash Reverse Holo Mudkip #33
 `mudkip-primal-clash-reverse-holo-33` · checked 2026-12-22 · https://alt.xyz/itm/5da89ff0-5bc9-46ab-9378-78f7b4348b16/sold, https://alt.xyz/itm/cfbd8036-564d-40e4-809a-7738481923d9/sold
