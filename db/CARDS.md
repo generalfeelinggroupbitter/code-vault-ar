@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 476709 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 476752 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -95232,10 +95232,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 7 sales, newest 2026-12-18 at $100
 
 ## 2015 Pokémon Blue Shock Japanese 1st Edition M Glalie Ex #61
-`m-glalie-ex-japanese-blue-shock-1st-edition-61` · checked 2026-12-20 · https://alt.xyz/itm/d63086a2-c09f-4a9c-b447-1343f18c95e5/sold
+`m-glalie-ex-japanese-blue-shock-1st-edition-61` · checked 2026-12-22 · https://alt.xyz/itm/d63086a2-c09f-4a9c-b447-1343f18c95e5/sold, https://alt.xyz/itm/95d8bd0f-66d7-4c8b-b564-6baf61e15cda/sold
 
-- **PSA 10**: 4 sales, newest 2026-10-29 at $165
-- **PSA 9**: 1 sale, newest 2026-10-12 at $100
+- **PSA 10**: 15 sales, newest 2026-10-29 at $165
+- **PSA 9**: 8 sales, newest 2026-10-12 at $100
+- **PSA 8**: 1 sale, newest 2026-09-02 at $41
+- **PSA 5**: 1 sale, newest 2026-03-31 at $14
+- **BGS 8.5**: 1 sale, newest 2025-10-02 at $42
+- **CGC Pristine 10**: 1 sale, newest 2025-03-21 at $123
 
 ## 2015 Pokémon Blue Shock Japanese 1st Edition M Mewtwo Ex #26
 `m-mewtwo-ex-japanese-blue-shock-1st-edition-26` · checked 2026-12-22 · https://alt.xyz/itm/00d09f12-8dcd-4a61-a5a3-5447f7f3be39/sold, https://alt.xyz/itm/54ed9f37-ae8f-4748-af4a-2d86e92e2d45/sold
@@ -95399,9 +95403,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-12-12 at $114
 
 ## 2015 Pokémon Card Game XY M Master Deck Speed Style Build Box Japanese Pikachu #011
-`pikachu-japanese-card-game-m-master-deck-speed-style-build-box-11` · checked 2026-12-20 · https://alt.xyz/itm/c4b3c032-9a1a-4e00-989d-d10d10ee2e3e/sold
+`pikachu-japanese-card-game-m-master-deck-speed-style-build-box-11` · checked 2026-12-22 · https://alt.xyz/itm/c4b3c032-9a1a-4e00-989d-d10d10ee2e3e/sold, https://alt.xyz/itm/96061c5a-98a6-4390-b281-d2148ad3897b/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-15 at $143
+- **PSA 10**: 16 sales, newest 2026-12-15 at $143
+- **PSA 9**: 4 sales, newest 2026-06-28 at $50
+- **PSA 8**: 3 sales, newest 2026-11-03 at $34
 
 ## 2015 Pokémon Card Game XY M Master Deck Speed Style Build Box Japanese Primal Kyogre Ex #009
 `primal-kyogre-ex-japanese-card-game-m-master-deck-speed-style-build-box-9` · checked 2026-12-22 · https://alt.xyz/itm/5af9752a-2433-4316-b835-141908e6cd7e/sold, https://alt.xyz/itm/d0a54468-61c7-4a77-9ed8-c0df87cb3804/sold
