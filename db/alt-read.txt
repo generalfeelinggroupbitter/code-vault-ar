@@ -12921,3 +12921,5 @@ volcarona-steam-siege-reverse-holo-15 | ONEREAD-DONE | 2026-12-23 | replaced 2 s
 pikachu-ex-star-promo-xy174 | ONEREAD-DONE | 2026-12-23 | replaced 32 sales (last 12 months + Alt's span per grade) with 144 from Alt; pop 35 grades
 suicune-breakpoint-reverse-holo-30 | ONEREAD-DONE | 2026-12-23 | replaced 3 sales (last 12 months + Alt's span per grade) with 61 from Alt; pop 20 grades
 pikachu-star-promo-holo-xy202 | ONEREAD-DONE | 2026-12-23 | replaced 14 sales (last 12 months + Alt's span per grade) with 96 from Alt; pop 28 grades
+m-mawile-ex-star-promo-xy104 | ONEREAD-DONE | 2026-12-23 | replaced 3 sales (last 12 months + Alt's span per grade) with 46 from Alt; pop 27 grades
+espeon-gx-star-premium-collection-promo-holo-sm35 | ONEREAD-DONE | 2026-12-23 | replaced 13 sales (last 12 months + Alt's span per grade) with 67 from Alt; pop 23 grades

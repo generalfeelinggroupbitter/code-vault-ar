@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 501172 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 501269 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -104189,12 +104189,22 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 11 sales, newest 2026-11-28 at $126
 
 ## 2016 Pokémon Sun and Moon Black Star Promos Premium Collection Holo Espeon Gx #SM35
-`espeon-gx-star-premium-collection-promo-holo-sm35` · checked 2026-12-22 · https://alt.xyz/itm/2297a088-e9c8-4f0f-9bb1-2ea84e401d3a/sold
+`espeon-gx-star-premium-collection-promo-holo-sm35` · checked 2026-12-23 · https://alt.xyz/itm/2297a088-e9c8-4f0f-9bb1-2ea84e401d3a/sold, https://alt.xyz/itm/9de6aa45-931c-411c-a39e-1d5f05ee4afa/sold
 
-- **PSA 10**: 2 sales, newest 2026-11-05 at $5,100
-- **PSA 9**: 6 sales, newest 2026-12-15 at $450
-- **PSA 8**: 4 sales, newest 2026-11-17 at $240
-- **PSA 7**: 1 sale, newest 2026-10-18 at $179
+- **PSA 10**: 8 sales, newest 2026-11-05 at $5,100
+- **PSA 9**: 16 sales, newest 2026-12-15 at $450
+- **PSA 8**: 16 sales, newest 2026-11-17 at $240
+- **PSA 7**: 5 sales, newest 2026-11-26 at $115
+- **PSA 6**: 2 sales, newest 2026-11-29 at $61
+- **PSA 4**: 1 sale, newest 2026-10-29 at $46
+- **PSA 1**: 1 sale, newest 2026-10-15 at $79
+- **CGC 9**: 2 sales, newest 2025-08-31 at $17
+- **CGC 8.5**: 3 sales, newest 2025-12-03 at $23
+- **CGC 8**: 2 sales, newest 2026-11-30 at $14
+- **BGS 8**: 1 sale, newest 2025-11-13 at $25
+- **CGC 6**: 1 sale, newest 2026-08-09 at $12
+- **CGC 7.5**: 1 sale, newest 2025-06-08 at $13
+- **CGC Authentic**: 8 sales, newest 2026-11-29 at $25
 
 ## 2016 Pokémon Sun and Moon Black Star Promos Prerelease Staff Passimian #SM12
 `passimian-star-promo-staff-prerelease-sm12` · checked 2026-12-22 · https://alt.xyz/itm/3c72c045-44e1-4cf2-bb57-730b4ca28ce1/sold
@@ -105426,11 +105436,21 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 1 sale, newest 2026-11-15 at $6,832
 
 ## 2016 Pokémon XY Black Star Promos Mega Mawile Ex Premium Collection M Mawile Ex #XY104
-`m-mawile-ex-star-promo-xy104` · checked 2026-12-22 · https://alt.xyz/itm/42536756-e08a-4383-805d-de3e810a02b6/sold
+`m-mawile-ex-star-promo-xy104` · checked 2026-12-23 · https://alt.xyz/itm/42536756-e08a-4383-805d-de3e810a02b6/sold, https://alt.xyz/itm/bed271e0-f706-4ee6-962b-0c26dfc0b2cc/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-01 at $5,160
-- **PSA 9**: 1 sale, newest 2026-11-22 at $522
-- **PSA 8**: 1 sale, newest 2026-12-14 at $175
+- **PSA 10**: 4 sales, newest 2026-11-01 at $5,160
+- **PSA 9**: 13 sales, newest 2026-11-22 at $522
+- **PSA 8**: 2 sales, newest 2026-12-14 at $175
+- **PSA 7**: 3 sales, newest 2026-06-28 at $37
+- **PSA 6**: 4 sales, newest 2026-06-07 at $22
+- **PSA 5**: 6 sales, newest 2026-09-02 at $18
+- **PSA 4**: 3 sales, newest 2026-04-03 at $22
+- **PSA 3**: 2 sales, newest 2022-06-11 at $10
+- **CGC 8.5**: 2 sales, newest 2026-04-26 at $25
+- **CGC 5**: 2 sales, newest 2026-12-08 at $17
+- **CGC 5.5**: 2 sales, newest 2026-09-22 at $10
+- **CGC 6**: 1 sale, newest 2026-06-16 at $14
+- **CGC 7.5**: 2 sales, newest 2026-05-24 at $44
 
 ## 2016 Pokémon XY Black Star Promos Mythical Pokémon Collection Victini #XY117
 `victini-star-promo-xy117` · checked 2026-12-23 · https://alt.xyz/itm/f5a49608-5dad-4cbb-a1c0-b2a97d1c3989/sold, https://alt.xyz/itm/7879f117-3102-4437-b005-3e5d65f3ebff/sold
