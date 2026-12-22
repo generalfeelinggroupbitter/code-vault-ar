@@ -12488,3 +12488,5 @@ trevenant-ex-primal-clash-145 | ONEREAD-DONE | 2026-12-22 | replaced 4 sales (la
 swellow-japanese-emerald-break-1st-edition-58 | ONEREAD-DONE | 2026-12-22 | replaced 5 sales (last 12 months + Alt's span per grade) with 30 from Alt; pop 11 grades
 treecko-japanese-card-game-m-master-deck-speed-style-build-box-1 | ONEREAD-DONE | 2026-12-22 | replaced 6 sales (last 12 months + Alt's span per grade) with 17 from Alt; pop 2 grades
 team-aquas-poochyena-japanese-double-crisis-1st-edition-16 | ONEREAD-DONE | 2026-12-22 | replaced 4 sales (last 12 months + Alt's span per grade) with 23 from Alt; pop 9 grades
+chesnaught-break-japanese-red-flash-1st-edition-6 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 28 from Alt; pop 14 grades
+togekiss-roaring-skies-holo-46 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 54 from Alt; pop 24 grades

@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 478083 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 478160 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -96589,9 +96589,12 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2025-01-17 at $50
 
 ## 2015 Pokémon Red Flash 1st Edition Japanese Chesnaught Break #6
-`chesnaught-break-japanese-red-flash-1st-edition-6` · checked 2026-12-20 · https://alt.xyz/itm/276a4838-4e00-4ad9-9f54-0e05e7a84e0b/sold
+`chesnaught-break-japanese-red-flash-1st-edition-6` · checked 2026-12-22 · https://alt.xyz/itm/276a4838-4e00-4ad9-9f54-0e05e7a84e0b/sold, https://alt.xyz/itm/0d7e8fff-bfce-4196-a908-d94eb35ffdc8/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-10 at $110
+- **PSA 10**: 13 sales, newest 2026-10-10 at $110
+- **PSA 9**: 5 sales, newest 2026-12-03 at $25
+- **CGC 10**: 2 sales, newest 2026-09-20 at $14
+- **CGC Pristine 10**: 8 sales, newest 2026-08-14 at $80
 
 ## 2015 Pokémon Red Flash 1st Edition Japanese Cubone #34
 `cubone-japanese-red-flash-1st-edition-34` · checked 2026-12-22 · https://alt.xyz/itm/7dd1e20d-aeb3-4d11-8ac9-0948d0a5fcfd/sold, https://alt.xyz/itm/c94ddad0-1bb5-48d1-b57c-1f98870af770/sold
@@ -101452,9 +101455,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA Authentic**: 1 sale, newest 2025-10-09 at $57
 
 ## 2015 Pokémon XY Roaring Skies Holo Togekiss #46
-`togekiss-roaring-skies-holo-46` · checked 2026-12-20 · https://alt.xyz/itm/35b4a27a-be25-48d8-9ee8-dab40b627805/sold
+`togekiss-roaring-skies-holo-46` · checked 2026-12-22 · https://alt.xyz/itm/35b4a27a-be25-48d8-9ee8-dab40b627805/sold, https://alt.xyz/itm/d5779ea2-f64d-4750-8077-49b6c670679b/sold
 
-- **PSA 9**: 3 sales, newest 2026-12-19 at $70
+- **PSA 10**: 10 sales, newest 2026-07-26 at $427
+- **PSA 9**: 16 sales, newest 2026-12-19 at $70
+- **PSA 8**: 11 sales, newest 2026-09-24 at $43
+- **PSA 7**: 1 sale, newest 2023-12-31 at $9
+- **PSA 6**: 2 sales, newest 2026-08-17 at $19
+- **PSA 5**: 2 sales, newest 2026-07-22 at $16
+- **CGC 10**: 1 sale, newest 2025-07-27 at $22
+- **CGC 9**: 2 sales, newest 2026-02-18 at $25
+- **CGC 8.5**: 3 sales, newest 2025-04-26 at $8
+- **CGC 8**: 1 sale, newest 2025-09-14 at $8
+- **CGC 7.5**: 3 sales, newest 2026-11-15 at $11
+- **CGC Authentic**: 2 sales, newest 2026-09-27 at $7
 
 ## 2015 Pokémon XY Roaring Skies Latios Ex #101
 `latios-ex-roaring-skies-101` · checked 2026-12-22 · https://alt.xyz/itm/b2a0069d-416a-4fc0-b613-14bbaae12e0b/sold, https://alt.xyz/itm/fa2df7c4-13f8-46dc-80ea-b8ae59dd4995/sold
