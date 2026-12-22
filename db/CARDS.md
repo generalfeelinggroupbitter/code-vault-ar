@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 501699 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 501786 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -106539,16 +106539,24 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 8**: 4 sales, newest 2026-11-22 at $128
 
 ## 2016 Pokémon XY Evolutions Prerelease Holo Mewtwo #51
-`mewtwo-evolutions-prerelease-holo-51` · checked 2026-12-22 · https://alt.xyz/itm/452e593a-6e68-4ea9-aa98-cb03924b427b/sold
+`mewtwo-evolutions-prerelease-holo-51` · checked 2026-12-23 · https://alt.xyz/itm/452e593a-6e68-4ea9-aa98-cb03924b427b/sold, https://alt.xyz/itm/68095ac9-d5d0-46dd-aed9-2eec9fd159b6/sold
 
-- **PSA 10**: 1 sale, newest 2026-10-25 at $4,920
-- **PSA 9**: 3 sales, newest 2026-11-28 at $450
-- **PSA 8**: 6 sales, newest 2026-12-18 at $300
-- **PSA 7**: 2 sales, newest 2026-11-18 at $300
-- **PSA 6**: 2 sales, newest 2026-10-23 at $223
-- **CGC 9**: 2 sales, newest 2026-11-16 at $265
-- **CGC 8.5**: 1 sale, newest 2026-11-16 at $243
-- **CGC 8**: 1 sale, newest 2026-11-12 at $166
+- **PSA 10**: 15 sales, newest 2026-10-25 at $4,920
+- **PSA 9**: 14 sales, newest 2026-11-28 at $450
+- **PSA 8**: 16 sales, newest 2026-12-18 at $300
+- **PSA 7**: 16 sales, newest 2026-11-18 at $300
+- **PSA 6**: 7 sales, newest 2026-10-23 at $223
+- **PSA 5**: 2 sales, newest 2026-06-14 at $110
+- **PSA 4**: 1 sale, newest 2023-06-28 at $63
+- **CGC 9**: 4 sales, newest 2026-11-16 at $265
+- **CGC 8.5**: 10 sales, newest 2026-11-16 at $243
+- **CGC 8**: 4 sales, newest 2026-11-12 at $166
+- **CGC 7**: 1 sale, newest 2025-06-01 at $75
+- **BGS 9**: 4 sales, newest 2024-04-14 at $168
+- **BGS 8.5**: 5 sales, newest 2026-06-14 at $240
+- **BGS 7.5**: 2 sales, newest 2024-10-20 at $84
+- **CGC 7.5**: 2 sales, newest 2025-10-04 at $120
+- **CGC Authentic**: 2 sales, newest 2026-04-02 at $145
 
 ## 2016 Pokémon XY Evolutions Prerelease Staff Holo Charizard #11
 `charizard-evolutions-staff-prerelease-holo-11` · checked 2026-12-23 · https://alt.xyz/itm/b056b385-1c60-4a2d-8495-79dbbe8eb773/sold, https://alt.xyz/itm/afa9855e-bd1c-47a3-886e-e8b714fcd097/sold
