@@ -20,15 +20,21 @@
    "v": "Alt-reported eBay (auction)"
   },
   {
-   "d": "2026-11-08",
-   "g": "PSA 10",
-   "usd": 197,
-   "v": "Alt-reported eBay (auction)"
+   "d": "2026-11-22",
+   "g": "CGC 10",
+   "usd": 42,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
   },
   {
    "d": "2026-11-08",
    "g": "PSA 10",
    "usd": 202,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-11-08",
+   "g": "PSA 10",
+   "usd": 197,
    "v": "Alt-reported eBay (auction)"
   },
   {
@@ -66,14 +72,181 @@
    "g": "PSA 9",
    "usd": 91,
    "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-09-09",
+   "g": "PSA 9",
+   "usd": 75,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-08-07",
+   "g": "PSA 9",
+   "usd": 33,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-07-29",
+   "g": "PSA 10",
+   "usd": 141,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-07-24",
+   "g": "PSA 10",
+   "usd": 150,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-04-04",
+   "g": "PSA 10",
+   "usd": 170,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-03-29",
+   "g": "CGC 10",
+   "usd": 37,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-03-29",
+   "g": "CGC Pristine 10",
+   "usd": 126,
+   "v": "Alt-reported PWCC/Fanatics Collect (auction)"
+  },
+  {
+   "d": "2026-03-23",
+   "g": "PSA 10",
+   "usd": 155,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-03-23",
+   "g": "PSA 10",
+   "usd": 145,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-03-23",
+   "g": "PSA 10",
+   "usd": 140,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-03-21",
+   "g": "PSA 10",
+   "usd": 140,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-03-09",
+   "g": "PSA 10",
+   "usd": 147,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2026-02-08",
+   "g": "PSA 8",
+   "usd": 40,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2026-01-21",
+   "g": "PSA 10",
+   "usd": 68,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2025-12-22",
+   "g": "PSA 9",
+   "usd": 66,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2025-08-17",
+   "g": "PSA 9",
+   "usd": 11,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2025-03-14",
+   "g": "PSA 9",
+   "usd": 35,
+   "v": "Alt-reported eBay (best offer)"
+  },
+  {
+   "d": "2024-07-21",
+   "g": "PSA 9",
+   "usd": 41,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2024-03-17",
+   "g": "PSA 8",
+   "usd": 12,
+   "v": "Alt-reported eBay (auction)"
+  },
+  {
+   "d": "2023-11-22",
+   "g": "PSA 9",
+   "usd": 30,
+   "v": "Alt-reported eBay (auction)"
   }
  ],
  "searched": [
   "Alt"
  ],
  "sources": [
-  "https://alt.xyz/itm/32fea809-25db-495e-abe2-e023d1cb2aae/sold"
+  "https://alt.xyz/itm/32fea809-25db-495e-abe2-e023d1cb2aae/sold",
+  "https://alt.xyz/itm/613f4cab-7a78-4e72-ba33-2473ee699cf5/sold"
  ],
  "note": "Era sweep 2015 (Alt sold listings, last 90 days, $50+), owner 20 Dec 13:05: find all missing cards first.",
- "asOf": "2026-12-20"
+ "asOf": "2026-12-22",
+ "pop": [
+  [
+   "PSA 10",
+   71
+  ],
+  [
+   "PSA 9",
+   24
+  ],
+  [
+   "PSA 8.5",
+   1
+  ],
+  [
+   "PSA 8",
+   6
+  ],
+  [
+   "PSA 7",
+   1
+  ],
+  [
+   "PSA 6",
+   1
+  ],
+  [
+   "PSA 5",
+   1
+  ],
+  [
+   "CGC 10",
+   3
+  ],
+  [
+   "CGC 9",
+   5
+  ],
+  [
+   "CGC 8.5",
+   1
+  ],
+  [
+   "CGC Pristine 10",
+   3
+  ]
+ ]
 }

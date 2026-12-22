@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 473656 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 473696 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -96337,10 +96337,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 3 sales, newest 2026-11-07 at $153
 
 ## 2015 Pokémon XY 6 Emerald Break Unlimited Japanese Gallade Ex #80
-`gallade-ex-japanese-6-emerald-break-80` · checked 2026-12-20 · https://alt.xyz/itm/d1cb5afd-8af4-466e-8ce6-76091a8be4e4/sold
+`gallade-ex-japanese-6-emerald-break-80` · checked 2026-12-22 · https://alt.xyz/itm/d1cb5afd-8af4-466e-8ce6-76091a8be4e4/sold, https://alt.xyz/itm/c5f600d8-e46b-4c43-bf7e-595d420c8a98/sold
 
-- **PSA 10**: 2 sales, newest 2026-12-06 at $343
+- **PSA 10**: 14 sales, newest 2026-12-06 at $343
+- **PSA 9**: 5 sales, newest 2025-10-26 at $23
+- **PSA 8**: 1 sale, newest 2026-08-30 at $45
 - **CGC 9.5**: 1 sale, newest 2026-11-11 at $70
+- **CGC 9**: 1 sale, newest 2026-03-24 at $21
 
 ## 2015 Pokémon XY 6 Emerald Break Unlimited Japanese Hydreigon Ex #50
 `hydreigon-ex-japanese-6-emerald-break-50` · checked 2026-12-20 · https://alt.xyz/itm/e71a2a56-37ca-4945-8e1d-f9a078748d9f/sold
@@ -101309,11 +101312,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 1 sale, newest 2026-11-17 at $50
 
 ## 2015 XY & XY Break Promo Japanese May - July 2015 Gym Pack Dragonair #132
-`dragonair-japanese-break-promo-132` · checked 2026-12-20 · https://alt.xyz/itm/32fea809-25db-495e-abe2-e023d1cb2aae/sold
+`dragonair-japanese-break-promo-132` · checked 2026-12-22 · https://alt.xyz/itm/32fea809-25db-495e-abe2-e023d1cb2aae/sold, https://alt.xyz/itm/613f4cab-7a78-4e72-ba33-2473ee699cf5/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-03 at $190
-- **PSA 9**: 1 sale, newest 2026-09-26 at $91
-- **CGC 10**: 1 sale, newest 2026-11-01 at $115
+- **PSA 10**: 16 sales, newest 2026-12-03 at $190
+- **PSA 9**: 8 sales, newest 2026-09-26 at $91
+- **PSA 8**: 2 sales, newest 2026-02-08 at $40
+- **CGC 10**: 3 sales, newest 2026-11-22 at $42
+- **CGC Pristine 10**: 1 sale, newest 2026-03-29 at $126
 
 ## 2015 XY & XY Break Promo Japanese May - July 2015 Gym Pack Tyrantrum Ex #133
 `tyrantrum-ex-japanese-break-promo-133` · checked 2026-12-20 · https://alt.xyz/itm/6a56ddac-28e8-44e1-8ba0-4056a2de06b7/sold
