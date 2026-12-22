@@ -12999,3 +12999,5 @@ meowstic-generations-rc15 | ONEREAD-DONE | 2026-12-23 | replaced 7 sales (last 1
 champions-festival-star-promo-staff-xy176 | ONEREAD-DONE | 2026-12-23 | replaced 8 sales (last 12 months + Alt's span per grade) with 90 from Alt; pop 13 grades
 meowth-generations-promo-53 | ONEREAD-DONE | 2026-12-23 | replaced 15 sales (last 12 months + Alt's span per grade) with 146 from Alt; pop 22 grades
 m-alakazam-ex-fates-collide-118 | ONEREAD-DONE | 2026-12-23 | replaced 42 sales (last 12 months + Alt's span per grade) with 203 from Alt; pop 44 grades
+snorlax-gx-star-promo-holo-sm05 | ONEREAD-DONE | 2026-12-23 | replaced 23 sales (last 12 months + Alt's span per grade) with 154 from Alt; pop 35 grades
+bisharp-steam-siege-reverse-holo-64 | ONEREAD-DONE | 2026-12-23 | replaced 3 sales (last 12 months + Alt's span per grade) with 23 from Alt; pop 15 grades
