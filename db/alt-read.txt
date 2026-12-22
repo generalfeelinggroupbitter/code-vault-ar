@@ -12253,3 +12253,5 @@ slowking-japanese-rage-of-broken-heavens-1st-edition-15 | ONEREAD-DONE | 2026-12
 champions-festival-world-championship-xy91 | ONEREAD-DONE | 2026-12-22 | replaced 5 sales (last 12 months + Alt's span per grade) with 54 from Alt; pop 18 grades
 chespin-star-promo-xy88 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 12 from Alt; pop 15 grades
 swampert-primal-clash-reverse-holo-36 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 24 from Alt; pop 20 grades
+m-aggron-ex-primal-clash-154 | ONEREAD-DONE | 2026-12-22 | replaced 22 sales (last 12 months + Alt's span per grade) with 101 from Alt; pop 32 grades
+greninja-japanese-promo-cracked-ice-209 | ONEREAD-DONE | 2026-12-22 | replaced 13 sales (last 12 months + Alt's span per grade) with 47 from Alt; pop 21 grades
