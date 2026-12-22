@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 492089 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 492316 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -104617,14 +104617,30 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 8.5**: 1 sale, newest 2026-10-15 at $125
 
 ## 2016 Pokémon XY Black Star Promo Mythical Pokémon Collection Genesect #XY119
-`genesect-star-promo-xy119` · checked 2026-12-22 · https://alt.xyz/itm/0d063141-2e25-4d47-b5d9-96df50f8533f/sold
+`genesect-star-promo-xy119` · checked 2026-12-23 · https://alt.xyz/itm/0d063141-2e25-4d47-b5d9-96df50f8533f/sold, https://alt.xyz/itm/266b2387-fc3d-4d36-82f4-5df219607eb0/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-06 at $7,930
-- **PSA 9**: 5 sales, newest 2026-11-13 at $550
-- **PSA 8**: 1 sale, newest 2026-10-12 at $190
+- **PSA 10**: 12 sales, newest 2026-12-06 at $7,930
+- **PSA 9**: 16 sales, newest 2026-11-13 at $550
+- **PSA 8**: 15 sales, newest 2026-10-12 at $190
+- **PSA 7**: 14 sales, newest 2026-11-24 at $50
+- **PSA 6**: 16 sales, newest 2026-08-13 at $17
+- **PSA 5**: 6 sales, newest 2026-07-30 at $18
+- **PSA 4**: 5 sales, newest 2026-12-10 at $15
+- **PSA 1**: 2 sales, newest 2026-08-22 at $81
+- **CGC 9.5**: 1 sale, newest 2024-12-14 at $25
+- **CGC 9**: 3 sales, newest 2026-08-03 at $75
+- **CGC 8.5**: 6 sales, newest 2026-08-05 at $19
+- **CGC 8**: 7 sales, newest 2026-11-08 at $44
+- **CGC 7**: 1 sale, newest 2025-11-04 at $15
 - **BGS 9.5**: 1 sale, newest 2026-10-18 at $1,950
-- **BGS 9**: 1 sale, newest 2026-11-08 at $555
-- **BGS 8.5**: 3 sales, newest 2026-11-29 at $268
+- **BGS 9**: 2 sales, newest 2026-11-08 at $555
+- **BGS 8.5**: 3 sales, newest 2026-11-29 at $350
+- **CGC 4**: 1 sale, newest 2026-11-10 at $4
+- **CGC 5.5**: 1 sale, newest 2026-08-02 at $17
+- **CGC 6**: 2 sales, newest 2026-11-11 at $16
+- **CGC 6.5**: 4 sales, newest 2026-12-07 at $12
+- **CGC Authentic**: 1 sale, newest 2026-08-23 at $18
+- **PSA 8.5**: 1 sale, newest 2026-09-05 at $115
 
 ## 2016 Pokémon XY Black Star Promo Mythical Pokémon Collection Holo Jirachi #XY112
 `jirachi-star-promo-holo-xy112` · checked 2026-12-22 · https://alt.xyz/itm/08923ac3-289f-4320-8402-1beabfd105a5/sold
@@ -104650,20 +104666,41 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-05 at $4,120
 
 ## 2016 Pokémon XY Black Star Promo Mythical Pokémon Collection Mew #XY110
-`mew-star-mythical-collection-promo-xy110` · checked 2026-12-22 · https://alt.xyz/itm/303ceecb-3ce8-47a4-95d7-87cb41160bab/sold
+`mew-star-mythical-collection-promo-xy110` · checked 2026-12-23 · https://alt.xyz/itm/303ceecb-3ce8-47a4-95d7-87cb41160bab/sold, https://alt.xyz/itm/77ff6c5d-12af-4893-a8ca-3e06599365a6/sold
 
-- **PSA 10**: 7 sales, newest 2026-12-12 at $10,000
-- **PSA 9**: 16 sales, newest 2026-12-20 at $618
+- **PSA 10**: 15 sales, newest 2026-12-12 at $10,000
+- **PSA 9**: 14 sales, newest 2026-12-20 at $618
 - **PSA 8**: 16 sales, newest 2026-12-19 at $226
 - **PSA 7**: 16 sales, newest 2026-12-21 at $158
-- **PSA 6**: 6 sales, newest 2026-12-20 at $150
-- **PSA 5**: 1 sale, newest 2026-12-05 at $120
-- **PSA 4**: 1 sale, newest 2026-11-12 at $170
-- **PSA 1**: 3 sales, newest 2026-12-05 at $180
-- **CGC 10**: 3 sales, newest 2026-12-06 at $1,950
-- **CGC 9**: 4 sales, newest 2026-11-17 at $550
-- **CGC 8.5**: 5 sales, newest 2026-11-17 at $155
-- **CGC 8**: 11 sales, newest 2026-12-13 at $210
+- **PSA 6**: 15 sales, newest 2026-12-20 at $150
+- **PSA 5**: 15 sales, newest 2026-12-05 at $120
+- **PSA 4**: 3 sales, newest 2026-11-12 at $170
+- **PSA 3**: 4 sales, newest 2026-12-01 at $79
+- **PSA 2**: 1 sale, newest 2023-06-10 at $20
+- **PSA 1**: 9 sales, newest 2026-12-05 at $180
+- **CGC 10**: 5 sales, newest 2026-12-06 at $1,950
+- **CGC 9.5**: 3 sales, newest 2026-06-28 at $500
+- **CGC 9**: 15 sales, newest 2026-11-17 at $550
+- **CGC 8.5**: 15 sales, newest 2026-11-17 at $155
+- **CGC 8**: 14 sales, newest 2026-12-13 at $210
+- **CGC 7**: 6 sales, newest 2026-11-11 at $113
+- **BGS 9**: 3 sales, newest 2021-10-14 at $140
+- **BGS 8.5**: 2 sales, newest 2025-12-16 at $120
+- **BGS 8**: 1 sale, newest 2023-12-05 at $26
+- **BGS 7.5**: 1 sale, newest 2026-01-29 at $88
+- **CGC 5**: 1 sale, newest 2026-12-20 at $62
+- **CGC 6**: 3 sales, newest 2026-04-05 at $70
+- **CGC 6.5**: 2 sales, newest 2026-10-18 at $103
+- **CGC 7.5**: 16 sales, newest 2026-11-08 at $106
+- **CGC Authentic**: 2 sales, newest 2026-08-27 at $125
+- **CGC Pristine 10**: 2 sales, newest 2026-02-26 at $3,250
+- **PSA 7.5**: 1 sale, newest 2026-01-20 at $80
+- **PSA Authentic**: 4 sales, newest 2026-09-19 at $76
+- **SGC 10**: 2 sales, newest 2026-07-23 at $630
+- **SGC 6**: 1 sale, newest 2025-05-24 at $21
+- **SGC 8.5**: 1 sale, newest 2023-12-27 at $16
+- **SGC 9**: 1 sale, newest 2024-04-15 at $32
+- **SGC 9.5**: 1 sale, newest 2023-05-31 at $32
 
 ## 2016 Pokémon XY Black Star Promo Pokémon League Gym Badge Sabrina #XY208
 `gym-badge-sabrina-star-promo-xy208` · checked 2026-12-22 · https://alt.xyz/itm/55fce732-6c5c-4eaf-916f-00a6b14ea242/sold

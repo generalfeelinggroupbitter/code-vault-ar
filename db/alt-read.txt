@@ -12835,3 +12835,5 @@ mew-ex-star-super-premium-collection-mewtwo-promo-xy126 | ONEREAD-DONE | 2026-12
 luigi-pikachu-stamp-mario-pikachu-luigi-pikachu-special-box-jp-star-promo-295 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 4 from Alt; pop 10 grades
 ho-oh-star-promo-holo-xy153 | ONEREAD-DONE | 2026-12-23 | replaced 3 sales (last 12 months + Alt's span per grade) with 51 from Alt; pop 18 grades
 mario-pikachu-japanese-star-promo-294 | ONEREAD-DONE | 2026-12-23 | replaced 48 sales (last 12 months + Alt's span per grade) with 144 from Alt; pop 34 grades
+genesect-star-promo-xy119 | ONEREAD-DONE | 2026-12-23 | replaced 14 sales (last 12 months + Alt's span per grade) with 120 from Alt; pop 29 grades
+mew-star-mythical-collection-promo-xy110 | ONEREAD-DONE | 2026-12-23 | replaced 89 sales (last 12 months + Alt's span per grade) with 210 from Alt; pop 38 grades
