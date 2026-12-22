@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 494418 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 494576 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -104965,24 +104965,41 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **TAG 6**: 1 sale, newest 2026-08-20 at $468
 
 ## 2016 Pokémon XY Black Star Promo Red and Blue Collection Venusaur Ex #XY123
-`venusaur-ex-star-promo-xy123` · checked 2026-12-22 · https://alt.xyz/itm/a574aa79-3a35-49a7-ba80-434fc8f01d79/sold
+`venusaur-ex-star-promo-xy123` · checked 2026-12-23 · https://alt.xyz/itm/a574aa79-3a35-49a7-ba80-434fc8f01d79/sold, https://alt.xyz/itm/c8041898-a3eb-45b3-8f21-05c83254ddb2/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-20 at $16,200
-- **PSA 9**: 12 sales, newest 2026-11-29 at $1,110
-- **PSA 8**: 16 sales, newest 2026-12-17 at $461
+- **PSA 10**: 15 sales, newest 2026-12-10 at $16,110
+- **PSA 9**: 16 sales, newest 2026-11-29 at $1,110
+- **PSA 8**: 14 sales, newest 2026-12-17 at $461
 - **PSA 7**: 16 sales, newest 2026-12-21 at $266
 - **PSA 6**: 16 sales, newest 2026-12-20 at $204
-- **PSA 5**: 8 sales, newest 2026-11-25 at $150
-- **PSA 4**: 3 sales, newest 2026-11-24 at $159
+- **PSA 5**: 15 sales, newest 2026-11-25 at $150
+- **PSA 4**: 4 sales, newest 2026-11-24 at $159
+- **PSA 3**: 6 sales, newest 2026-12-19 at $88
 - **PSA 2**: 2 sales, newest 2026-10-31 at $225
-- **PSA 1**: 6 sales, newest 2026-12-03 at $115
-- **CGC 9**: 1 sale, newest 2026-10-22 at $750
-- **CGC 8.5**: 3 sales, newest 2026-11-30 at $365
-- **CGC 8**: 4 sales, newest 2026-12-13 at $198
-- **BGS 8.5**: 1 sale, newest 2026-10-07 at $579
-- **CGC 6**: 2 sales, newest 2026-10-27 at $168
-- **CGC 6.5**: 3 sales, newest 2026-12-09 at $154
-- **PSA 8.5**: 1 sale, newest 2026-11-15 at $387
+- **PSA 1**: 15 sales, newest 2026-12-03 at $115
+- **CGC 9.5**: 1 sale, newest 2025-09-21 at $750
+- **CGC 9**: 5 sales, newest 2026-10-22 at $750
+- **CGC 8.5**: 16 sales, newest 2026-11-30 at $365
+- **CGC 8**: 16 sales, newest 2026-12-13 at $198
+- **CGC 7**: 10 sales, newest 2026-08-21 at $225
+- **BGS 9**: 1 sale, newest 2026-07-08 at $825
+- **BGS 8.5**: 2 sales, newest 2026-10-07 at $579
+- **BGS 8**: 5 sales, newest 2026-03-29 at $250
+- **BGS 4**: 1 sale, newest 2025-07-10 at $45
+- **BGS 7**: 2 sales, newest 2025-08-31 at $158
+- **BGS 7.5**: 1 sale, newest 2025-10-19 at $205
+- **CGC 3**: 1 sale, newest 2026-11-15 at $77
+- **CGC 5**: 1 sale, newest 2025-11-26 at $77
+- **CGC 5.5**: 2 sales, newest 2026-10-10 at $71
+- **CGC 6**: 3 sales, newest 2026-10-27 at $168
+- **CGC 6.5**: 7 sales, newest 2026-12-09 at $154
+- **CGC 7.5**: 14 sales, newest 2026-09-20 at $198
+- **CGC Authentic**: 2 sales, newest 2026-02-14 at $81
+- **PSA 8.5**: 2 sales, newest 2026-11-15 at $387
+- **SGC 3**: 1 sale, newest 2023-02-27 at $15
+- **SGC 7**: 1 sale, newest 2024-04-14 at $56
+- **SGC 8**: 2 sales, newest 2026-02-26 at $170
+- **TAG 8**: 1 sale, newest 2026-04-23 at $210
 
 ## 2016 Pokémon XY Black Star Promo Shiny Kalos Tin Yveltal #XY150
 `yveltal-star-promo-xy150` · checked 2026-12-22 · https://alt.xyz/itm/0d30fd66-199f-43b6-9d09-a76fc8266300/sold
@@ -106405,13 +106422,19 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9**: 1 sale, newest 2026-12-17 at $204
 
 ## 2016 Pokémon XY Fates Collide Reverse Holo Snorlax #77
-`snorlax-fates-collide-reverse-holo-77` · checked 2026-12-22 · https://alt.xyz/itm/76693865-dd8f-4d7b-bc26-622d9442044f/sold
+`snorlax-fates-collide-reverse-holo-77` · checked 2026-12-23 · https://alt.xyz/itm/76693865-dd8f-4d7b-bc26-622d9442044f/sold, https://alt.xyz/itm/d9ba6544-ab6c-4949-9673-00844737c081/sold
 
-- **PSA 10**: 1 sale, newest 2026-09-27 at $18,600
-- **PSA 9**: 2 sales, newest 2026-11-25 at $361
-- **PSA 8**: 2 sales, newest 2026-11-09 at $168
-- **PSA 7**: 1 sale, newest 2026-10-16 at $300
-- **CGC 9**: 1 sale, newest 2026-12-13 at $162
+- **PSA 10**: 5 sales, newest 2026-09-27 at $18,600
+- **PSA 9**: 16 sales, newest 2026-11-25 at $361
+- **PSA 8**: 7 sales, newest 2026-11-09 at $176
+- **PSA 7**: 4 sales, newest 2026-11-17 at $81
+- **PSA 6**: 2 sales, newest 2026-10-08 at $60
+- **CGC 10**: 4 sales, newest 2026-05-08 at $230
+- **CGC 9**: 4 sales, newest 2026-12-13 at $162
+- **CGC 8.5**: 3 sales, newest 2026-07-05 at $50
+- **CGC 8**: 2 sales, newest 2026-04-10 at $55
+- **CGC 7.5**: 1 sale, newest 2026-09-15 at $50
+- **CGC Authentic**: 1 sale, newest 2026-02-22 at $220
 
 ## 2016 Pokémon XY Fates Collide Reverse Holo Tyranitar #56
 `tyranitar-fates-collide-reverse-holo-56` · checked 2026-12-22 · https://alt.xyz/itm/442fb5c8-d371-4ee1-a590-0fc197d4134e/sold
