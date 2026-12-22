@@ -12371,3 +12371,5 @@ metagross-japanese-bandit-ring-1st-edition-50 | ONEREAD-DONE | 2026-12-22 | repl
 leafeon-ex-japanese-promo-192 | ONEREAD-DONE | 2026-12-22 | replaced 12 sales (last 12 months + Alt's span per grade) with 20 from Alt; pop 15 grades
 ace-of-hearts-playing-cards | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 40 from Alt; pop 9 grades
 zoroark-break-japanese-card-game-blue-shock-37 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 8 from Alt; pop 6 grades
+m-scizor-ex-japanese-rage-of-broken-heavens-1st-edition-58 | ONEREAD-DONE | 2026-12-22 | replaced 6 sales (last 12 months + Alt's span per grade) with 37 from Alt; pop 16 grades
+groudon-primal-clash-reverse-holo-84 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 28 from Alt; pop 20 grades

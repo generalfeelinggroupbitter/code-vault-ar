@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 475304 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 475361 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -96315,9 +96315,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 10**: 1 sale, newest 2024-03-16 at $30
 
 ## 2015 Pokémon Rage of the Broken Heavens Japanese 1st Edition M Scizor Ex #58
-`m-scizor-ex-japanese-rage-of-broken-heavens-1st-edition-58` · checked 2026-12-20 · https://alt.xyz/itm/f2b53421-d91a-427d-a865-7318af0df786/sold
+`m-scizor-ex-japanese-rage-of-broken-heavens-1st-edition-58` · checked 2026-12-22 · https://alt.xyz/itm/f2b53421-d91a-427d-a865-7318af0df786/sold, https://alt.xyz/itm/11e97d83-a9c7-4c80-bd31-d7f287c944d3/sold
 
-- **PSA 10**: 6 sales, newest 2026-11-29 at $189
+- **PSA 10**: 16 sales, newest 2026-11-29 at $189
+- **PSA 9**: 15 sales, newest 2026-12-11 at $25
+- **PSA 8**: 1 sale, newest 2026-09-13 at $17
+- **PSA 6**: 1 sale, newest 2023-06-12 at $21
+- **CGC 10**: 3 sales, newest 2026-07-29 at $32
+- **CGC Pristine 10**: 1 sale, newest 2025-11-02 at $55
 
 ## 2015 Pokémon Rage of the Broken Heavens Japanese 1st Edition M Scizor Ex #87
 `m-scizor-ex-japanese-rage-of-broken-heavens-1st-edition-87` · checked 2026-12-22 · https://alt.xyz/itm/ced439b9-68c4-47c0-9772-74724b67ccfe/sold, https://alt.xyz/itm/3cb73adf-a558-45af-b628-de53fbc24fbd/sold
@@ -100251,10 +100256,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 9**: 2 sales, newest 2026-10-09 at $150
 
 ## 2015 Pokémon XY Primal Clash Reverse Holo Groudon #84
-`groudon-primal-clash-reverse-holo-84` · checked 2026-12-20 · https://alt.xyz/itm/83abb096-4087-4e04-bf84-b7d10d3adf4f/sold
+`groudon-primal-clash-reverse-holo-84` · checked 2026-12-22 · https://alt.xyz/itm/83abb096-4087-4e04-bf84-b7d10d3adf4f/sold, https://alt.xyz/itm/051bb1ac-d716-4d5e-a0bf-5140aade9235/sold
 
-- **PSA 9**: 1 sale, newest 2026-11-03 at $210
+- **PSA 10**: 2 sales, newest 2024-10-22 at $22
+- **PSA 9**: 13 sales, newest 2026-11-03 at $210
+- **PSA 8**: 2 sales, newest 2026-01-28 at $50
+- **PSA 7**: 2 sales, newest 2026-03-31 at $85
+- **PSA 6**: 3 sales, newest 2026-08-31 at $25
 - **CGC 9**: 1 sale, newest 2026-10-08 at $55
+- **CGC 8.5**: 2 sales, newest 2026-12-06 at $16
+- **CGC 8**: 1 sale, newest 2025-11-26 at $22
+- **CGC 4.5**: 1 sale, newest 2026-03-20 at $3
+- **CGC Authentic**: 1 sale, newest 2026-11-02 at $10
 
 ## 2015 Pokémon XY Primal Clash Reverse Holo Kyogre Spirit Link #132
 `kyogre-spirit-link-primal-clash-reverse-holo-132` · checked 2026-12-20 · https://alt.xyz/itm/f7cd3ae5-dfa0-4af0-bba3-9ecdd4e0b0f0/sold
