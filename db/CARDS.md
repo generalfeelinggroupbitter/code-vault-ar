@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 473155 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 473193 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -95437,10 +95437,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 2 sales, newest 2026-11-01 at $105
 
 ## 2015 Pokémon Emerald Break 1st Edition Japanese Winona #88
-`winona-japanese-emerald-break-1st-edition-88` · checked 2026-12-20 · https://alt.xyz/itm/29419a69-6142-4593-84b7-f5ec126c0897/sold
+`winona-japanese-emerald-break-1st-edition-88` · checked 2026-12-22 · https://alt.xyz/itm/29419a69-6142-4593-84b7-f5ec126c0897/sold, https://alt.xyz/itm/16e85472-0923-47c2-9f6e-2ce80b3e8df7/sold
 
-- **PSA 10**: 3 sales, newest 2026-10-18 at $312
-- **BGS 10**: 1 sale, newest 2026-11-29 at $312
+- **PSA 10**: 16 sales, newest 2026-10-18 at $312
+- **PSA 9**: 6 sales, newest 2025-01-09 at $150
+- **PSA 8**: 4 sales, newest 2026-03-20 at $180
+- **PSA 6**: 1 sale, newest 2025-09-29 at $58
+- **CGC 10**: 1 sale, newest 2025-10-12 at $111
+- **BGS 10**: 2 sales, newest 2026-11-29 at $312
+- **BGS 9.5**: 2 sales, newest 2023-09-10 at $608
 
 ## 2015 Pokémon Emerald Break Japanese 1st Edition Absol #34
 `absol-japanese-emerald-break-1st-edition-34` · checked 2026-12-20 · https://alt.xyz/itm/26d06f9c-e19c-4bba-9173-60452175d506/sold
@@ -95722,9 +95727,13 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 10**: 1 sale, newest 2026-09-24 at $2,112
 
 ## 2015 Pokémon Japanese XY Promo Pokémon Card Gym Pack Fearow #115
-`fearow-japanese-promo-115` · checked 2026-12-20 · https://alt.xyz/itm/0bd8da93-9be3-4872-8a31-847fc7b09240/sold
+`fearow-japanese-promo-115` · checked 2026-12-22 · https://alt.xyz/itm/0bd8da93-9be3-4872-8a31-847fc7b09240/sold, https://alt.xyz/itm/1b348bf5-15a7-4c61-bebe-9ef4211b8589/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-19 at $400
+- **PSA 10**: 8 sales, newest 2026-12-19 at $400
+- **PSA 9**: 1 sale, newest 2026-05-17 at $70
+- **PSA 8**: 1 sale, newest 2025-09-15 at $43
+- **CGC 9**: 1 sale, newest 2026-09-06 at $20
+- **CGC 8.5**: 2 sales, newest 2026-09-04 at $19
 
 ## 2015 Pokémon Japanese XY Promo Pokémon Card Gym Pack Vulpix #110
 `vulpix-japanese-promo-110` · checked 2026-12-20 · https://alt.xyz/itm/a09fe9d3-a1e2-4ccb-9f29-4b9da507a3b3/sold

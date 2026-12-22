@@ -12285,3 +12285,5 @@ dialga-japanese-legendary-shine-collection-1st-edition-17 | ONEREAD-DONE | 2026-
 gengar-ex-japanese-power-11 | ONEREAD-DONE | 2026-12-22 | replaced 7 sales (last 12 months + Alt's span per grade) with 6 from Alt; pop 9 grades
 giovannis-scheme-breakthrough-162 | ONEREAD-DONE | 2026-12-22 | replaced 12 sales (last 12 months + Alt's span per grade) with 118 from Alt; pop 33 grades
 sylveon-japanese-promo-141 | ONEREAD-DONE | 2026-12-22 | replaced 17 sales (last 12 months + Alt's span per grade) with 43 from Alt; pop 10 grades
+winona-japanese-emerald-break-1st-edition-88 | ONEREAD-DONE | 2026-12-22 | replaced 4 sales (last 12 months + Alt's span per grade) with 32 from Alt; pop 15 grades
+fearow-japanese-promo-115 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 13 from Alt; pop 12 grades
