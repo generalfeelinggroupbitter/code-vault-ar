@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 510201 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 510342 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -103127,12 +103127,23 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **SGC 10**: 1 sale, newest 2026-07-12 at $1,342
 
 ## 2016 Pokken Tournament Amiibo Japanese Dark Mewtwo
-`dark-mewtwo-japanese-pokken-tournament-amiibo` · checked 2026-12-22 · https://alt.xyz/itm/f2db3874-6757-4f6b-a1fa-aa4c6e7d51d2/sold
+`dark-mewtwo-japanese-pokken-tournament-amiibo` · checked 2026-12-23 · https://alt.xyz/itm/f2db3874-6757-4f6b-a1fa-aa4c6e7d51d2/sold, https://alt.xyz/itm/d8a0dfa8-60b2-4f7a-9ca6-00d018ec18b2/sold
 
-- **PSA 10**: 11 sales, newest 2026-12-16 at $789
-- **PSA 9**: 11 sales, newest 2026-12-12 at $255
-- **PSA 8**: 1 sale, newest 2026-10-15 at $140
-- **PSA 6**: 1 sale, newest 2026-10-01 at $139
+- **PSA 10**: 16 sales, newest 2026-12-16 at $789
+- **PSA 9**: 15 sales, newest 2026-12-12 at $255
+- **PSA 8**: 15 sales, newest 2026-11-05 at $110
+- **PSA 7**: 10 sales, newest 2026-12-20 at $63
+- **PSA 6**: 13 sales, newest 2026-12-06 at $31
+- **PSA 5**: 6 sales, newest 2026-11-25 at $47
+- **PSA 4**: 2 sales, newest 2025-11-24 at $42
+- **CGC 10**: 2 sales, newest 2025-08-09 at $240
+- **CGC 9**: 5 sales, newest 2025-04-20 at $69
+- **CGC 8.5**: 3 sales, newest 2025-04-06 at $22
+- **CGC 8**: 1 sale, newest 2026-09-13 at $67
+- **CGC 7**: 1 sale, newest 2024-04-28 at $34
+- **CGC 6**: 1 sale, newest 2025-03-10 at $40
+- **Factory Sealed**: 2 sales, newest 2026-12-18 at $140
+- **PSA 8.5**: 1 sale, newest 2026-02-07 at $114
 
 ## 2016 Pokékyun Collection - Cp3 - Korean Holo Sylveon Ex #025
 `sylveon-ex-pokekyun-collection-cp3-korean-holo-25` · checked 2026-12-22 · https://alt.xyz/itm/d3c94e36-8817-44e6-a792-0a29cce1a31f/sold
@@ -106275,10 +106286,20 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 6 sales, newest 2026-09-30 at $16
 
 ## 2016 Pokémon XY Breakpoint Holo Slowking #21
-`slowking-breakpoint-holo-21` · checked 2026-12-22 · https://alt.xyz/itm/f02baa3c-8387-4edd-bebc-d6d4db89f28b/sold
+`slowking-breakpoint-holo-21` · checked 2026-12-23 · https://alt.xyz/itm/f02baa3c-8387-4edd-bebc-d6d4db89f28b/sold, https://alt.xyz/itm/d14af400-6e92-4cc2-af91-c3eefacebace/sold
 
-- **PSA 10**: 1 sale, newest 2026-11-08 at $1,775
-- **PSA 9**: 2 sales, newest 2026-12-07 at $153
+- **PSA 10**: 13 sales, newest 2026-11-08 at $1,775
+- **PSA 9**: 16 sales, newest 2026-12-07 at $153
+- **PSA 8**: 15 sales, newest 2026-10-07 at $100
+- **PSA 7**: 7 sales, newest 2026-10-29 at $44
+- **PSA 6**: 1 sale, newest 2025-06-18 at $14
+- **CGC 10**: 1 sale, newest 2025-06-08 at $36
+- **CGC 9**: 7 sales, newest 2026-11-08 at $20
+- **CGC 8.5**: 6 sales, newest 2026-09-22 at $30
+- **CGC 8**: 3 sales, newest 2026-12-19 at $17
+- **CGC 7**: 1 sale, newest 2026-09-12 at $15
+- **CGC 7.5**: 4 sales, newest 2026-09-14 at $25
+- **CGC Authentic**: 1 sale, newest 2026-09-13 at $8
 
 ## 2016 Pokémon XY Breakpoint Holo Suicune #30
 `suicune-breakpoint-holo-30` · checked 2026-12-23 · https://alt.xyz/itm/0ae645d1-3327-42f2-9c84-cacd7db181ea/sold, https://alt.xyz/itm/bcd544e7-7bed-4b69-9e4b-2eae9bfd66dc/sold

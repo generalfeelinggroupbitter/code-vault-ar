@@ -13033,3 +13033,5 @@ pikachu-libre-japanese-break-promo-holo-247 | ONEREAD-DONE | 2026-12-23 | replac
 jolteon-ex-generations-28 | ONEREAD-DONE | 2026-12-23 | replaced 10 sales (last 12 months + Alt's span per grade) with 126 from Alt; pop 35 grades
 lugia-japanese-awakening-psychic-king-holo-58 | ONEREAD-DONE | 2026-12-23 | replaced 2 sales (last 12 months + Alt's span per grade) with 13 from Alt; pop 7 grades
 m-gardevoir-ex-steam-siege-112 | ONEREAD-DONE | 2026-12-23 | replaced 35 sales (last 12 months + Alt's span per grade) with 204 from Alt; pop 41 grades
+dark-mewtwo-japanese-pokken-tournament-amiibo | ONEREAD-DONE | 2026-12-23 | replaced 24 sales (last 12 months + Alt's span per grade) with 93 from Alt; pop 19 grades
+slowking-breakpoint-holo-21 | ONEREAD-DONE | 2026-12-23 | replaced 3 sales (last 12 months + Alt's span per grade) with 75 from Alt; pop 23 grades
