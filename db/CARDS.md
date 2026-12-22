@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-7107 cards, 501595 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+7107 cards, 501699 verified sales. Updated 2026-12-23. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -106824,13 +106824,34 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **BGS 9.5**: 1 sale, newest 2026-10-12 at $210
 
 ## 2016 Pokémon XY Fates Collide Alakazam Ex #117
-`alakazam-ex-fates-collide-117` · checked 2026-12-22 · https://alt.xyz/itm/88611c68-a1a3-4b27-a221-1ad2490dc3e3/sold
+`alakazam-ex-fates-collide-117` · checked 2026-12-23 · https://alt.xyz/itm/88611c68-a1a3-4b27-a221-1ad2490dc3e3/sold, https://alt.xyz/itm/83ceedff-8b78-4605-83f4-7f845584715f/sold
 
-- **PSA 10**: 16 sales, newest 2026-12-17 at $893
-- **PSA 9**: 16 sales, newest 2026-12-21 at $160
-- **PSA 8**: 6 sales, newest 2026-11-13 at $150
-- **CGC 10**: 6 sales, newest 2026-12-21 at $255
-- **CGC 9**: 1 sale, newest 2026-10-27 at $145
+- **PSA 10**: 15 sales, newest 2026-12-17 at $893
+- **PSA 9**: 11 sales, newest 2026-12-21 at $160
+- **PSA 8**: 16 sales, newest 2026-11-21 at $135
+- **PSA 7**: 14 sales, newest 2026-12-19 at $45
+- **PSA 6**: 6 sales, newest 2026-12-03 at $30
+- **PSA 5**: 3 sales, newest 2026-12-13 at $45
+- **PSA 1**: 3 sales, newest 2026-10-15 at $100
+- **CGC 10**: 10 sales, newest 2026-12-21 at $255
+- **CGC 9**: 16 sales, newest 2026-11-01 at $86
+- **CGC 8.5**: 16 sales, newest 2026-12-22 at $44
+- **CGC 8**: 7 sales, newest 2026-10-27 at $52
+- **CGC 7**: 2 sales, newest 2026-09-20 at $23
+- **BGS 9**: 8 sales, newest 2026-10-07 at $114
+- **BGS 8.5**: 3 sales, newest 2026-03-05 at $47
+- **BGS 8**: 1 sale, newest 2026-11-07 at $42
+- **BGS 6.5**: 1 sale, newest 2023-09-01 at $3
+- **BGS 7**: 1 sale, newest 2024-09-28 at $10
+- **BGS 7.5**: 1 sale, newest 2026-07-19 at $22
+- **CGC 5.5**: 4 sales, newest 2026-09-22 at $49
+- **CGC 6.5**: 1 sale, newest 2025-12-21 at $21
+- **CGC Authentic**: 2 sales, newest 2026-09-27 at $13
+- **CGC Pristine 10**: 3 sales, newest 2026-11-05 at $1,088
+- **SGC 10**: 1 sale, newest 2024-01-02 at $125
+- **SGC 8.5**: 2 sales, newest 2026-08-08 at $30
+- **SGC 9**: 1 sale, newest 2024-11-28 at $19
+- **SGC 9.5**: 1 sale, newest 2025-09-06 at $90
 
 ## 2016 Pokémon XY Fates Collide Alakazam Ex #25
 `alakazam-ex-fates-collide-25` · checked 2026-12-22 · https://alt.xyz/itm/65906e60-f0f8-40af-b95f-c0074a3d1353/sold
