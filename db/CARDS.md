@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 471056 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 471119 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -94938,9 +94938,11 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 4 sales, newest 2026-11-24 at $102
 
 ## 2015 Pokémon Bandit Ring Japanese Machamp #88
-`machamp-japanese-bandit-ring-88` · checked 2026-12-20 · https://alt.xyz/itm/f141eb2a-0afb-4d6f-80f8-46aeab0a3c31/sold
+`machamp-japanese-bandit-ring-88` · checked 2026-12-22 · https://alt.xyz/itm/f141eb2a-0afb-4d6f-80f8-46aeab0a3c31/sold, https://alt.xyz/itm/f81947b8-c196-4874-a412-12a2f8aa3e5f/sold
 
-- **PSA 10**: 2 sales, newest 2026-10-15 at $610
+- **PSA 10**: 11 sales, newest 2026-10-15 at $610
+- **PSA 9**: 2 sales, newest 2026-04-04 at $52
+- **CGC 10**: 1 sale, newest 2026-03-19 at $100
 
 ## 2015 Pokémon Bandit Ring Japanese Primal Groudon Ex #94
 `primal-groudon-ex-japanese-bandit-ring-94` · checked 2026-12-22 · https://alt.xyz/itm/a4969dc4-ccb5-412a-8f30-1c9d0b539e69/sold, https://alt.xyz/itm/4e2f1d60-3f39-40e7-9e19-8530667be428/sold
@@ -98161,9 +98163,18 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 7.5**: 1 sale, newest 2025-11-18 at $50
 
 ## 2015 Pokémon XY Breakthrough Marowak Break #79
-`marowak-break-breakthrough-79` · checked 2026-12-20 · https://alt.xyz/itm/443f2b30-7f23-4f92-835d-c55b6f984027/sold
+`marowak-break-breakthrough-79` · checked 2026-12-22 · https://alt.xyz/itm/443f2b30-7f23-4f92-835d-c55b6f984027/sold, https://alt.xyz/itm/b0d31f39-048b-4ff7-85a8-31adfeb2ae07/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-07 at $500
+- **PSA 10**: 16 sales, newest 2026-12-07 at $500
+- **PSA 9**: 15 sales, newest 2026-05-05 at $55
+- **PSA 8**: 7 sales, newest 2026-10-02 at $30
+- **PSA 7**: 3 sales, newest 2026-09-17 at $25
+- **PSA 6**: 1 sale, newest 2026-08-08 at $17
+- **CGC 10**: 2 sales, newest 2025-04-20 at $9
+- **CGC 9**: 3 sales, newest 2025-06-29 at $8
+- **CGC 8.5**: 5 sales, newest 2026-11-26 at $29
+- **CGC 6.5**: 1 sale, newest 2026-10-11 at $25
+- **CGC 7.5**: 1 sale, newest 2025-07-12 at $8
 
 ## 2015 Pokémon XY Breakthrough Mewtwo Ex #157
 `mewtwo-ex-breakthrough-157` · checked 2026-12-22 · https://alt.xyz/itm/18710908-532f-4504-9a37-99a17e2b6b6e/sold, https://alt.xyz/itm/a94e7678-5073-4b71-9a16-d8b50e71897c/sold

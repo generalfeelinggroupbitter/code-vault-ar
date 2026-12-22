@@ -12225,3 +12225,5 @@ gardevoir-ex-primal-clash-155 | ONEREAD-DONE | 2026-12-22 | replaced 15 sales (l
 brigette-japanese-blue-shock-1st-edition-64 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 28 from Alt; pop 17 grades
 vaporeon-ancient-origins-cosmos-holo-22 | ONEREAD-DONE | 2026-12-22 | replaced 4 sales (last 12 months + Alt's span per grade) with 27 from Alt; pop 6 grades
 latias-japanese-promo-145 | ONEREAD-DONE | 2026-12-22 | replaced 6 sales (last 12 months + Alt's span per grade) with 32 from Alt; pop 18 grades
+machamp-japanese-bandit-ring-88 | ONEREAD-DONE | 2026-12-22 | replaced 2 sales (last 12 months + Alt's span per grade) with 14 from Alt; pop 6 grades
+marowak-break-breakthrough-79 | ONEREAD-DONE | 2026-12-22 | replaced 3 sales (last 12 months + Alt's span per grade) with 54 from Alt; pop 25 grades
