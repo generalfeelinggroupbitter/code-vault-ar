@@ -1,6 +1,6 @@
 # Code Vault comps database
 
-6528 cards, 467673 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
+6528 cards, 467733 verified sales. Updated 2026-12-22. Built from Alt, eBay (3-year), Goldin, Heritage and Fanatics.
 
 Each card lists every grade: sales on file (count, newest sale), or *none found* when it was searched with no sale. Grades not listed have not been searched yet.
 
@@ -94367,10 +94367,15 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **CGC 10**: 1 sale, newest 2026-12-11 at $117
 
 ## 2015 Bandit Ring - Xy7 Japanese 1st Edition Giratina Ex #91
-`giratina-ex-japanese-bandit-ring-xy7-1st-edition-91` · checked 2026-12-20 · https://alt.xyz/itm/e9270289-7670-45c5-bd49-1a55acd2bf98/sold
+`giratina-ex-japanese-bandit-ring-xy7-1st-edition-91` · checked 2026-12-22 · https://alt.xyz/itm/e9270289-7670-45c5-bd49-1a55acd2bf98/sold, https://alt.xyz/itm/e6c0119f-5519-4cd4-b094-6a06d159f29b/sold
 
-- **PSA 10**: 6 sales, newest 2026-12-06 at $987
-- **PSA 9**: 6 sales, newest 2026-12-13 at $335
+- **PSA 10**: 14 sales, newest 2026-12-06 at $987
+- **PSA 9**: 16 sales, newest 2026-12-13 at $335
+- **PSA 8**: 1 sale, newest 2023-07-14 at $70
+- **PSA 7**: 1 sale, newest 2026-06-27 at $138
+- **CGC 10**: 2 sales, newest 2026-04-16 at $500
+- **BGS 9**: 1 sale, newest 2024-05-26 at $103
+- **CGC Pristine 10**: 1 sale, newest 2026-07-11 at $1,225
 
 ## 2015 Bandit Ring - Xy7 Japanese 1st Edition Porygon #64
 `porygon-japanese-bandit-ring-xy7-1st-edition-64` · checked 2026-12-20 · https://alt.xyz/itm/269ac4c7-09b5-4d04-a9a3-7abc015062b0/sold
@@ -95361,13 +95366,14 @@ Each card lists every grade: sales on file (count, newest sale), or *none found*
 - **PSA 10**: 7 sales, newest 2026-12-17 at $249
 
 ## 2015 Pokémon Japanese Strong Cute Pikachu Mega Campaign Business Cards Business Card-Charizard X Pikachu
-`pikachu-japanese-strong-cute-mega-campaign-business-cards` · checked 2026-12-20 · https://alt.xyz/itm/6d0fbfdd-7ff2-4831-aa68-cd38363892d7/sold, https://alt.xyz/itm/22c29d32-8ec0-4510-9b1f-cfda9a5afe33/sold
+`pikachu-japanese-strong-cute-mega-campaign-business-cards` · checked 2026-12-22 · https://alt.xyz/itm/6d0fbfdd-7ff2-4831-aa68-cd38363892d7/sold, https://alt.xyz/itm/22c29d32-8ec0-4510-9b1f-cfda9a5afe33/sold, https://alt.xyz/itm/2b829ebb-6763-4c43-afe2-da021761f69c/sold
 
-- **PSA 10**: 3 sales, newest 2026-12-06 at $1,230
-- **PSA 9**: 7 sales, newest 2026-12-06 at $288
-- **PSA 8**: 2 sales, newest 2026-10-18 at $174
-- **PSA 6**: 1 sale, newest 2026-11-12 at $127
-- **PSA 5**: 1 sale, newest 2026-12-17 at $235
+- **PSA 10**: 11 sales, newest 2026-12-09 at $500
+- **PSA 9**: 16 sales, newest 2026-12-13 at $251
+- **PSA 8**: 12 sales, newest 2026-10-11 at $169
+- **PSA 7**: 3 sales, newest 2026-07-19 at $251
+- **PSA 6**: 7 sales, newest 2026-12-21 at $105
+- **PSA 4**: 1 sale, newest 2026-12-17 at $49
 
 ## 2015 Pokémon Japanese Strong Cute Pikachu Mega Campaign Business Cards Business Card-Lucario Mega Lucario Pikachu
 `mega-lucario-pikachu-japanese-strong-cute-campaign-business-cards` · checked 2026-12-20 · https://alt.xyz/itm/51d58124-a7b5-4890-8f44-7025de0deab6/sold
